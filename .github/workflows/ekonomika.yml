@@ -1,0 +1,49 @@
+name: Экономика Испании — посты в очередь канала
+
+# 28.11.2026, решение Евгения: отдельный канал «Испания: экономика и цены | Kalmykov Group» (t.me/ispaniya_ekonomika).
+# Задача Claude кладёт посты в ekonomika/vhod/*.txt → здесь к каждому подбирается фото из «Брокер/Посты/Фото»
+# и пост встаёт в очередь sait/ekonomika/_data.json. Публикует по одному с перерывом sait/functions/tg/econ-sync.js
+# (его дёргает novosti-sait.yml каждые 20 минут). Репозиторий публичный — минуты GitHub не считаются.
+
+on:
+  push:
+    branches: [main]
+    paths: ["ekonomika/vhod/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: {group: ekonomika, cancel-in-progress: false}
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/rclone
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - name: Список фото
+        run: |
+          rclone lsf "montazh:Брокер/Посты/Фото" --files-only --max-depth 1 > foto.txt || true
+          rclone lsf "montazh:Брокер/Посты/Фото/использованные" --files-only --max-depth 1 | sed 's#^#использованные/#' >> foto.txt || true
+          echo "::notice::фото в списке: $(wc -l < foto.txt)"
+      - name: Посты в очередь
+        run: |
+          pip install -q pillow
+          python3 tools/ekonomika_build.py foto.txt
+      - name: Сохранить
+        run: |
+          git add sait/ekonomika
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "kalmykov-robot"; git config user.email "robot@kalmykovgroup.com"
+          git commit -qm "Экономика: посты в очередь [skip ci]"
+          for i in 1 2 3; do git pull -q --rebase --autostash && git push -q && break; sleep 5; done
+      - name: Сразу в канал (если перерыв прошёл)
+        run: |
+          sleep 20
+          curl -s --max-time 60 https://kalmykovgroup.com/tg/econ-sync || echo "::warning::канал не ответил"
