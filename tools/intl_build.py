@@ -238,7 +238,7 @@ def trip_block(lang, trip):
              + ('Hotels and apartments, free cancellation' if en else 'Hoteles y apartamentos, cancelación gratis') + '</span></a>\n'
              f'<a href="{hs}" target="_blank" rel="sponsored noopener"><span class="fire" style="background-image:url(https://images.unsplash.com/photo-1544016768-982d1554f0b9?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70)"></span><span><b>'
              + ('Travel insurance</b><br>Compare plans with HelloSafe' if en else 'Seguro de viaje</b><br>Compara planes con HelloSafe') + '</span></a>\n')
-    b = re.sub(r'(<a href="https://www\.discovercars\.com[^"]*"[^>]*><span class="fire">🚗</span>.*?</a>\n)', lambda m: m.group(1) + extra, b, count=1, flags=re.S)
+    b = re.sub(r'(<a href="https://www\.discovercars\.com[^"]*"[^>]*><span class="fire"[^>]*></span>.*?</a>\n)', lambda m: m.group(1) + extra, b, count=1, flags=re.S)
     # 28.11.2026 (Евгений): в карточке «Отели» на главных EN/ES — Booking вместо Trip.com, Trip.com — строкой «сравнить»
     m = re.search(r'<section class="hp" data-p="ho">.*?</section>', b, re.S)
     if m:
@@ -261,7 +261,8 @@ def write_css():
 
 def page_head(lang, title, desc, canon, alts, extra=''):
     _, links, _, _ = home_assets()
-    links += f'<link rel="stylesheet" href="/intl.css?v={TODAY}">'
+    import hashlib   # 28.11.2026: версия CSS по содержимому — новый стиль приходит сразу, без старого кэша
+    links += f'<link rel="stylesheet" href="/intl.css?v={hashlib.md5((SITE / "intl.css").read_bytes()).hexdigest()[:8]}">'
     return (f'<!doctype html>\n<html lang="{UI[lang]["html_lang"]}">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
             f'<title>{esc(title)}</title>\n<meta name="description" content="{esc(desc)}">\n'
