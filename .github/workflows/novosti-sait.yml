@@ -70,3 +70,5 @@ jobs:
           curl -s --max-time 60 https://kalmykovgroup.com/tg/news-sync || echo "::warning::канал не ответил"
           # 18.11.2026: прогрев людей в боте (через 7 дней после шпаргалки про аренду), sait/functions/tg/drip.js
           curl -s --max-time 60 https://kalmykovgroup.com/tg/drip || echo "::warning::прогрев не ответил"
+          # 28.11.2026: канал «Испания: экономика и цены» (t.me/ispaniya_ekonomika) — по одному посту из очереди, перерыв 75 минут (sait/functions/tg/econ-sync.js)
+          curl -s --max-time 60 https://kalmykovgroup.com/tg/econ-sync || echo "::warning::канал экономики не ответил"
