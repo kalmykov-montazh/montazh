@@ -35,9 +35,15 @@ const SERVICES = {
   'gaid-en': 'https://kalmykovgroup.com/en/guides/',
 };
 const SITE = 'https://kalmykovgroup.com';
-export async function onRequestGet({ params, env }) {
+// 29.11.2026 (решение Евгения): откуда клик — ?src=<метка> (nov — канал новостей, ek — канал экономики и т. п.).
+// Общий счётчик go:<ключ> как был, плюс отдельный go:<ключ>:<метка>
+export async function onRequestGet({ params, env, request }) {
   if (SERVICES[params.key]) {
-    if (env.BOT_KV) { const n = parseInt(await env.BOT_KV.get('go:' + params.key) || '0', 10) + 1; await env.BOT_KV.put('go:' + params.key, String(n)); }
+    if (env.BOT_KV) {
+      const n = parseInt(await env.BOT_KV.get('go:' + params.key) || '0', 10) + 1; await env.BOT_KV.put('go:' + params.key, String(n));
+      const src = (new URL(request.url).searchParams.get('src') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 20);
+      if (src) { const k = 'go:' + params.key + ':' + src; const m = parseInt(await env.BOT_KV.get(k) || '0', 10) + 1; await env.BOT_KV.put(k, String(m)); }
+    }
     return Response.redirect(SERVICES[params.key], 302);
   }
   const g = GUIDES[params.key];

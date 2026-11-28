@@ -7,6 +7,9 @@ const ECON = '@ispaniya_ekonomika';
 const RAW = 'https://raw.githubusercontent.com/kalmykov-montazh/montazh/main/sait/';
 const SITE = 'https://kalmykovgroup.com';
 const GAP = 75 * 60e3;
+// 29.11.2026: свои пригласительные ссылки, чтобы видеть, кто откуда пришёл (таблица — файл проекта «Канал «Испания: экономика и цены» — как устроен»)
+const NEWS_FROM_EK = 'https://t.me/+aEHPp86pHfVkZmI0'; // канал новостей ← из канала экономики
+const EK_FROM_NEWS = 'https://t.me/+_I_NsC6SU4U3NDVk'; // канал экономики ← из тизеров в канале новостей
 const PER_DAY = 8; // предохранитель, не план: сколько сильных новостей — столько и выходит
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
@@ -59,8 +62,8 @@ export async function onRequestGet({ env }) {
     const ad = pickAd(it, await env.BOT_KV.get('eadlast'));
     const emo = it.srochno ? '🚨' : (it.emo || '💶');
     const pic = it.img ? RAW + it.img : '';
-    const foot = `<a href="${SITE}/go/${ad[0]}">${ad[1]}</a><br/>` +
-      `📰 <a href="https://t.me/ispaniya_zakony">Новости и законы Испании — каждый день</a><br/>` +
+    const foot = `<a href="${SITE}/go/${ad[0]}?src=ek">${ad[1]}</a><br/>` +
+      `📰 <a href="${NEWS_FROM_EK}">Новости и законы Испании — каждый день</a><br/>` +
       `🇪🇸 <a href="${SITE}">Всё для жизни в Испании — kalmykovgroup.com</a><br/>` +
       `🔹 <a href="https://t.me/ispaniya_ekonomika">Подписаться на канал</a>`;
     const html = (pic ? `<img src="${pic}"/>` : '') + `<h2>${emo} ${esc(it.title.toUpperCase())}</h2><p> </p>` +
@@ -93,7 +96,7 @@ export async function onRequestGet({ env }) {
     if (!t) await env.BOT_KV.delete('eteaser-wait');
     else if (now - nlast < 40 * 60e3) log.push('тизер ждёт: рядом новость');
     else {
-      const link = mid ? `https://t.me/ispaniya_ekonomika/${mid}` : 'https://t.me/ispaniya_ekonomika';
+      const link = EK_FROM_NEWS; // 29.11.2026: пригласительная ссылка «Канал новостей» — видно, сколько подписалось из тизеров
       const teaser = t.teaser || (t.paras || [])[0] || '';
       const html = `<h2>💶 ${esc(t.title)}</h2><p>${md(teaser)}<br/><br/><b><a href="${link}">Подробно — в канале «Испания: экономика и цены»</a></b></p>`;
       let r = await tg(env, 'sendRichMessage', { chat_id: env.NEWS_CHANNEL, rich_message: { html } });
