@@ -50,6 +50,7 @@ Si también vas a Portugal, Francia o Italia, elige un plan de Europa. Con un pl
 
 ## Qué eSIM elegir
 
+- **Simbye** — planes para España, Europa y más de 190 países. Con nuestro código **KALMYKOV** tienes un 15 % de descuento en todas las eSIM, se aplica solo con este enlace. [Ver planes de Simbye](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3169689&clickref=es-esim-guia&ued=https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV%3Fredirect%3D%2Fes)
 - **Yesim** — planes para España y Europa, y también globales si España es una parada de un viaje más largo. [Ver planes de Yesim](https://yesim.tpk.ro/yAGmI4AL)
 - **Airalo** — la tienda de eSIM más conocida, con planes solo de España o de toda Europa y una app sencilla. [Ver planes de Airalo](https://airalo.tpk.ro/TzviVL3v)
 

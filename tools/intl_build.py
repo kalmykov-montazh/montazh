@@ -83,6 +83,10 @@ def partners(lang):
                      'Fixed price, driver meets you with a name sign' if en else 'Precio fijo, el conductor te espera con un cartel'),
         'pickup': ('Welcome Pickups', 'https://tpk.ro/JMVdf3FU?erid=2VtzqvbScDV',
                    'English-speaking driver waiting at arrivals' if en else 'Conductor esperando en la zona de llegadas'),
+        # 28.11.2026: Simbye (Awin, 20 %) с промокодом KALMYKOV −15 % — первым в блоке eSIM
+        'simbye': ('Simbye — 15% off, code KALMYKOV' if en else 'Simbye — 15 % de descuento, código KALMYKOV',
+                   'https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3169689&clickref=' + lang + '-esim-book&ued=' + ('https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV' if en else 'https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV%3Fredirect%3D%2Fes'),
+                   'eSIM for Spain and 190+ countries. The discount is applied through this link' if en else 'eSIM para España y más de 190 países. El descuento se aplica con este enlace'),
         'esim': yesim(lang),   # 28.11.2026: до 28.02.2027 — акция −20%
         'esim2': ('Airalo', 'https://airalo.tpk.ro/VEBEeOcy?erid=2VtzqveQanB',
                   'The best-known eSIM store: Spain or all of Europe' if en else 'La tienda de eSIM más conocida: España o toda Europa'),
@@ -140,7 +144,7 @@ def relink_all():
                 f.write_text(s, encoding='utf-8'); n += 1
     return n
 
-CTA_ALIAS = {'hotels': ['booking', 'hotels'], 'tours': ['tours', 'tours2'], 'esim': ['esim', 'esim2'], 'transfer': ['transfer', 'pickup'], 'car': ['car', 'car2'],
+CTA_ALIAS = {'hotels': ['booking', 'hotels'], 'tours': ['tours', 'tours2'], 'esim': ['simbye', 'esim', 'esim2'], 'transfer': ['transfer', 'pickup'], 'car': ['car', 'car2'],
              'car_vlc': ['car_vlc', 'car2']}
 
 # ── тексты интерфейса ─────────────────────────────────────────────────────────────────────────
@@ -223,6 +227,18 @@ def trip_block(lang, trip):
     b = b.replace('www.discovercars.com/ru/', 'www.discovercars.com/' + ('' if en else 'es/'))
     b = b.replace('locale=ru', f'locale={lang}')
     b = b.replace('aviasales.tpk.ro/Y9TqwkLa?erid=2VtzqvviSsy', f'www.aviasales.com/?marker=809770.{lang}&amp;locale={lang}&amp;currency=eur')
+    # 28.11.2026: Simbye (Awin, промокод KALMYKOV) — своя метка и язык; HelloSafe (страховка в поездку) и Booking — плитки в полосе акций
+    from urllib.parse import quote as _q
+    b = re.sub(r'https://www\.awin1\.com/cread\.php\?awinmid=107814&amp;awinaffid=3169689&amp;clickref=ru-promo&amp;ued=[^"]+',
+               'https://www.awin1.com/cread.php?awinmid=107814&amp;awinaffid=3169689&amp;clickref=' + lang + '-promo&amp;ued='
+               + _q('https://simbye.com/discount/KALMYKOV' + ('' if en else '?redirect=/es'), safe=''), b)
+    bk = booking(lang)
+    hs = ('https://www.awin1.com/cread.php?awinmid=128757&amp;awinaffid=3169689&amp;clickref=' + lang + '-promo')
+    extra = (f'<a href="{bk[1]}" target="_blank" rel="sponsored noopener"><span class="fire">🏨</span><span><b>{esc(bk[0])}</b><br>'
+             + ('Hotels and apartments, free cancellation' if en else 'Hoteles y apartamentos, cancelación gratis') + '</span></a>\n'
+             f'<a href="{hs}" target="_blank" rel="sponsored noopener"><span class="fire">🛡</span><span><b>'
+             + ('Travel insurance</b><br>Compare plans with HelloSafe' if en else 'Seguro de viaje</b><br>Compara planes con HelloSafe') + '</span></a>\n')
+    b = re.sub(r'(<a href="https://www\.discovercars\.com[^"]*"[^>]*><span class="fire">🚗</span>.*?</a>\n)', lambda m: m.group(1) + extra, b, count=1, flags=re.S)
     miss = [x for x in miss if x in b]
     return b, miss
 
