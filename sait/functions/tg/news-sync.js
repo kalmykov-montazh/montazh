@@ -108,7 +108,7 @@ export async function onRequestGet({ env }) {
     const url = `${SITE}/novosti/${it.slug}`;
     const link = `<a href="${url}">Подробно, что делать и источники — на сайте</a>`;
     const ad = pickAd(it, await env.BOT_KV.get('adlast'));
-    const svc = `<a href="${SITE}/go/${ad[0]}">${ad[1]}</a>`;
+    const svc = `<a href="${SITE}/go/${ad[0]}?src=nov">${ad[1]}</a>`;
     const foot = '\n\n' + (svc ? svc + '\n' : '') + SITE_LINE;
     let r;
     // 17.11.2026 (Евгений: «красивое название, как у Нестеренко»): rich-сообщение — крупный заголовок, фото, текст, ссылка
@@ -119,7 +119,7 @@ export async function onRequestGet({ env }) {
     let pic = it.img ? SITE + it.img : '';
     if (pic) { const wide = pic.replace('/novosti/img/', '/novosti/img-wide/'); if ((await fetch(wide, { method: 'HEAD' })).ok) pic = wide; }
     const html = (pic ? `<img src="${pic}"/>` : '') + `<h2>${rubric(it)} ${esc(it.title)}</h2><p>\u00a0</p>` +
-      `<p>${paras.map(esc).join('<br/><br/>')}<br/><br/><b>${link}</b><br/><br/>${svc ? svc + '<br/>' : ''}${SITE_LINE}<br/>🔹 <a href="https://t.me/ispaniya_zakony">Подписаться на канал</a></p>`;
+      `<p>${paras.map(esc).join('<br/><br/>')}<br/><br/><b>${link}</b><br/><br/>${svc ? svc + '<br/>' : ''}${SITE_LINE}<br/>💶 <a href="https://t.me/+_I_NsC6SU4U3NDVk">Экономика и цены Испании — отдельный канал</a><br/>🔹 <a href="https://t.me/ispaniya_zakony">Подписаться на канал</a></p>`;
     r = await (await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/sendRichMessage`, {
       method: 'POST', headers: { 'content-type': 'application/json' },
       body: JSON.stringify({ chat_id: env.NEWS_CHANNEL, rich_message: { html } }),
