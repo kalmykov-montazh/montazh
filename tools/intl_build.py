@@ -250,6 +250,9 @@ def trip_block(lang, trip):
             sec = sec.replace('</ul></section>', '<li>' + ('Compare prices on ' if en else 'Compara precios en ')
                               + f'<a href="{trip.group(0)}" target="_blank" rel="sponsored noopener">Trip.com</a></li></ul></section>')
         b = b.replace(m.group(0), sec)
+    # 28.11.2026: плитка с фото «Отели» в сетке — тоже Booking
+    b = re.sub(r'<a href="https://trip\.tpk\.ro/[^"]*"( target="_blank" rel="sponsored noopener"><i class="tph"[^>]*></i>(?:<em[^>]*>[^<]*</em>)?<b>[^<]*</b><span>)Trip\.com — [^<]*</span>',
+               lambda m: f'<a href="{bk[1]}"' + m.group(1) + ('Booking.com — hotels and apartments' if en else 'Booking.com — hoteles y apartamentos') + '</span>', b, count=1)
     miss = [x for x in miss if x in b]
     return b, miss
 
