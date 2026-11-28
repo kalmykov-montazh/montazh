@@ -234,11 +234,22 @@ def trip_block(lang, trip):
                + _q('https://simbye.com/discount/KALMYKOV' + ('' if en else '?redirect=/es'), safe=''), b)
     bk = booking(lang)
     hs = ('https://www.awin1.com/cread.php?awinmid=128757&amp;awinaffid=3169689&amp;clickref=' + lang + '-promo')
-    extra = (f'<a href="{bk[1]}" target="_blank" rel="sponsored noopener"><span class="fire">🏨</span><span><b>{esc(bk[0])}</b><br>'
+    extra = (f'<a href="{bk[1]}" target="_blank" rel="sponsored noopener"><span class="fire" style="background-image:url(https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70)"></span><span><b>{esc(bk[0])}</b><br>'
              + ('Hotels and apartments, free cancellation' if en else 'Hoteles y apartamentos, cancelación gratis') + '</span></a>\n'
-             f'<a href="{hs}" target="_blank" rel="sponsored noopener"><span class="fire">🛡</span><span><b>'
+             f'<a href="{hs}" target="_blank" rel="sponsored noopener"><span class="fire" style="background-image:url(https://images.unsplash.com/photo-1544016768-982d1554f0b9?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70)"></span><span><b>'
              + ('Travel insurance</b><br>Compare plans with HelloSafe' if en else 'Seguro de viaje</b><br>Compara planes con HelloSafe') + '</span></a>\n')
     b = re.sub(r'(<a href="https://www\.discovercars\.com[^"]*"[^>]*><span class="fire">🚗</span>.*?</a>\n)', lambda m: m.group(1) + extra, b, count=1, flags=re.S)
+    # 28.11.2026 (Евгений): в карточке «Отели» на главных EN/ES — Booking вместо Trip.com, Trip.com — строкой «сравнить»
+    m = re.search(r'<section class="hp" data-p="ho">.*?</section>', b, re.S)
+    if m:
+        sec = m.group(0)
+        sec = re.sub(r'<small>[^<]*</small>', '<small>' + ('Booking.com · hotels &amp; apartments' if en else 'Booking.com · hoteles y apartamentos') + '</small>', sec, count=1)
+        trip = re.search(r'https://trip\.tpk\.ro/[\w]+(?:\?erid=\w+)?', sec)
+        sec = re.sub(r'https://trip\.tpk\.ro/[\w]+(?:\?erid=\w+)?', bk[1], sec)
+        if trip:
+            sec = sec.replace('</ul></section>', '<li>' + ('Compare prices on ' if en else 'Compara precios en ')
+                              + f'<a href="{trip.group(0)}" target="_blank" rel="sponsored noopener">Trip.com</a></li></ul></section>')
+        b = b.replace(m.group(0), sec)
     miss = [x for x in miss if x in b]
     return b, miss
 
@@ -390,6 +401,11 @@ def home_page(lang, items):
             + f'<section class="art"><h2 style="margin-top:0">{u["about_h"]}</h2><p style="margin:0">{u["about"]}</p></section>'
             + foot(lang) + '</div>'
             + '<script>(function(){var h=document.getElementById("hub");if(h){h.querySelectorAll(".hub-tabs button").forEach(function(b){b.addEventListener("click",function(){h.querySelectorAll(".hub-tabs button").forEach(function(x){x.classList.toggle("on",x===b)});h.querySelectorAll(".hp").forEach(function(p){p.classList.toggle("on",p.dataset.p===b.dataset.t)})})})}})()</script>'
+            + '<script>(function(){var n=new Date(),M=n.getMonth()+1,D=n.getDate(),q=(location.search.match(/fest=(\\w+)/)||[])[1];'
+            + 'if(!(q==="ny"||M===12||(M===11&&D>=28)||(M===1&&D<=6)))return;var b=document.body;b.classList.add("fest2-ny","fest2-on");'
+            + 'function sw(el,src){if(!el)return;var p=new Image();p.onload=function(){el.src=src;el.classList.add("fest2img")};p.src=src}'
+            + 'sw(document.querySelector(".cover img"),"/prazdniki/cover_ny.jpg");sw(document.querySelector(".avatar"),"/prazdniki/ava_ny.jpg");'
+            + 'var s=document.createElement("script");s.src="/prazdniki/ny.js?v=4";b.appendChild(s)})()</script>'
             + flf + '</body></html>\n')
     return head + body, miss
 

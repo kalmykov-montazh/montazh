@@ -512,7 +512,7 @@ nav.socials#socials b{color:#fff!important;font-size:13.5px!important;font-weigh
 .promo{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 0 12px;padding-bottom:2px;scrollbar-width:none}.promo::-webkit-scrollbar{display:none}
 .promo a{flex:0 0 auto;scroll-snap-align:start;display:flex;align-items:center;gap:9px;background:#ffd54a;color:#16294a;text-decoration:none;border-radius:14px;padding:9px 12px;font-size:13px;line-height:1.25;max-width:330px}
 .promo a b{font-size:14px}.promo .code{font:800 13px/1 ui-monospace,monospace;background:#16294a;color:#ffd54a;border-radius:8px;padding:5px 7px;white-space:nowrap;cursor:pointer}
-.promo .fire{font-size:22px}
+.promo .fire{flex:0 0 44px;width:44px;height:44px;border-radius:11px;background:#16294a center/cover no-repeat;box-shadow:0 2px 6px rgba(0,0,0,.18)}
 .trip-g a{position:relative}.trip-g .bdg{position:absolute;top:7px;left:7px;z-index:1;font:800 10.5px/1 var(--display);letter-spacing:.03em;text-transform:uppercase;font-style:normal;background:#ffd54a;color:#16294a;border-radius:7px;padding:4px 6px}.trip-g .bdg.new{background:#22c55e;color:#fff}
 @media (max-width:600px){.trip-g{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:9px!important;padding-bottom:4px;scrollbar-width:none}.trip-g::-webkit-scrollbar{display:none}.trip-g a{flex:0 0 44%;scroll-snap-align:start}.trip-g i.tph{height:78px}.trip-swipe{display:block!important}}
 @media (min-width:601px) and (max-width:1000px){.profile{flex-wrap:wrap!important;align-items:center!important}.profile .who{flex:1 1 0!important;min-width:0}.profile>.soc2.mini{flex:1 1 100%!important;margin:10px 0 0!important}}
