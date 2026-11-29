@@ -4,7 +4,8 @@
 # Используется из proverka_stykov.py: rezy(plan, raw_audio, sr) → список резов со временем на шкале основы.
 import numpy as np
 
-SPEED = 1.2
+import os
+SPEED = float(os.environ.get('SPEED', '1.2'))   # 29.11.2026: своя скорость ролика (novyj "speed")
 
 def db_frames(a, sr, ms=5):
     fr = int(sr * ms / 1000); n = len(a) // fr

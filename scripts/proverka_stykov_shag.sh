@@ -12,6 +12,8 @@ if [ ! -f "$G/encoder.int8.onnx" ]; then
 fi
 mkdir -p sty; rm -f sty/*.json
 export GIGAAM="$G" WORDS="" PLAN="" SKLEIKA=""
+# 29.11.2026: своя скорость ролика из novyj/<ключ>.json (поле "speed"), иначе 1.2
+export SPEED=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get('speed',1.2))" "$GITHUB_WORKSPACE/novyj/$KEY.json" 2>/dev/null || echo 1.2)
 rclone copyto "montazh:Брокер/работа/$KEY/osnova_words.json" sty/words.json 2>/dev/null && export WORDS=sty/words.json
 rclone copyto "montazh:Брокер/работа/$KEY/plan.json" sty/plan.json 2>/dev/null && export PLAN=sty/plan.json
 rclone copyto "montazh:Брокер/работа/$KEY/skleika.json" sty/skleika.json 2>/dev/null && export SKLEIKA=sty/skleika.json
