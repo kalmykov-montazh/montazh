@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+29.11 Больничный по позапрошлой зарплате | https://kalmykovgroup.com/novosti/2026-11-29-s-1-dekabrya-bolnichnyy-schitayut-po-zarplate-za-pozaproshly | полная
 28.11 Casa 47 лотерея 312 квартир | https://kalmykovgroup.com/novosti/2026-11-28-gosudarstvo-razygraet-312-kvartir-arenda-ot-350-evro-dogovor | полная
 28.11 Трансфер из аэропорта скидка 5 | https://kalmykovgroup.com/novosti/2026-11-28-transfer-iz-aeroporta-kak-ne-stoyat-v-ocheredi-na-taksi-posl | полная
 28.11 Завтра выборы что взять | https://kalmykovgroup.com/novosti/2026-11-28-zavtra-vybory-chto-vzyat-s-soboy-i-skolko-chasov-dadut-na-ra | полная
@@ -38,4 +39,3 @@
 13.11 Единый учёт собак и кошек | https://kalmykovgroup.com/novosti/2026-11-13-u-sobak-i-koshek-v-ispanii-budet-edinyy-uchet-pravila-so-2-y | полная
 13.11 Бензин скидка в декабре | https://kalmykovgroup.com/novosti/2026-11-13-reshaetsya-skolko-budet-stoit-polnyy-bak-v-dekabre | полная
 13.11 Договор аренды разбор | https://kalmykovgroup.com/novosti/2026-11-13-novye-pravila-arendy-chto-iz-nih-realno-rabotaet-na-vas-resh | коротко
-12.11 Аренда итог голосования | https://kalmykovgroup.com/novosti/2026-11-12-potolok-arendy-2-ostaetsya-bessrochnyh-dogovorov-ne-budet | коротко
