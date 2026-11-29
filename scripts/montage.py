@@ -8,6 +8,13 @@ import json, os, re, subprocess, sys
 RAW, OUT = sys.argv[1], sys.argv[2]
 MODEL = os.environ.get('WMODEL', '/home/claude/edit/model.bin')
 SPEED = 1.2
+# 29.11.2026 (Евгений, распаковка балисы): скорость можно задать для одного ролика — поле "speed" в novyj/<ключ>.json
+# (ключ = имя папки работы OUT) или переменная SPEED. Без них — как всегда 1.2.
+try:
+    _nj = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'novyj', os.path.basename(os.path.normpath(sys.argv[2])) + '.json')
+    if os.environ.get('SPEED'): SPEED = float(os.environ['SPEED'])
+    elif os.path.exists(_nj): SPEED = float(json.load(open(_nj, encoding='utf-8')).get('speed', 1.2))
+except Exception: pass
 os.makedirs(OUT, exist_ok=True)
 W, H = 1080, 1920
 FONT = 'Inter Black'
