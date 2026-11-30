@@ -14,7 +14,7 @@ Seats from the **UK are down 1.3%** on last December, and from the **US down abo
 - **A small drop isn't a shortage.** A 1–3% cut still leaves the main routes to Madrid, Barcelona, Málaga, Alicante and the Canary Islands well served. It mostly means fewer extra flights on the busiest days.
 - **Book Christmas and New Year dates soon.** 19–23 December and 2–6 January are the peak days, and with a little less capacity the cheap seats on them go faster. More seats overall doesn't mean cheaper fares on your route.
 - **Compare nearby airports.** If Valencia is pricey, look at Alicante; for the Costa del Sol, Málaga or even Seville. One extra hour by car or train can save a fair amount.
-- **Flying from the US?** Check one-stop options via London, Paris, Lisbon or Rome too. Italy is adding the most capacity to Spain this month.
+- **Flying from the US?** Check one-stop options via London, Paris, Lisbon or Rome too. Italy shows the biggest growth in seats to Spain this month.
 - **Sort your transfer before you land.** Taxis and buses at airports are busiest in the holiday weeks, so book ahead if you arrive late
 
 Sources:
