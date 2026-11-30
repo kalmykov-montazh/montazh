@@ -6,7 +6,7 @@
 #
 # Статьи: sait/en/_src/<адрес>.md и sait/es/_src/<адрес>.md — формат как в «Полезном» (tools/polezno_build.py):
 #   шапка «ключ: значение» до строки «---»: title, description, date (ГГГГ-ММ-ДД), tema, kind (guide|news),
-#   cta (через запятую: flights, hotels, car, transfer, esim, tours, claim, trains) — кнопки сервисов внизу статьи,
+#   cta (через запятую: flights, hotels, car, transfer, esim, tours, claim, trains, storage) — кнопки сервисов внизу статьи,
 #   alt_ru / alt_en / alt_es — адрес той же статьи на другом языке (для переключателя и hreflang).
 #   Текст: «## Заголовок», абзацы через пустую строку, «- пункт», «1. шаг», «> плашка», **жирный**, [текст](ссылка)
 #
@@ -101,6 +101,11 @@ def partners(lang):
         # До 01.12.2026 включительно — ссылка с промокодом Чёрной пятницы (−10%, Tools → Promo codes),
         # потом сама переключается на обычную ссылку и обычную подпись
         'citypass': gocity(lang),
+        # 30.11.2026: Radical Storage — камеры хранения (гайд «Luggage storage in Valencia»), ставка 10% с 01.12.2026.
+        # Ссылки своих проектов: EN 605856, ES 605857
+        'storage': ('Radical Storage', 'https://radicalstorage.tpk.ro/' + ('pXSE2KQv' if en else 'HnXUo3lB'),
+                    'Leave your bags in a verified shop or café near stations, the Old Town or the port, free cancellation' if en else
+                    'Deja tus maletas en una tienda o cafetería verificada cerca de estaciones, el centro o el puerto, cancelación gratuita'),
         'car2': ('Economybookings', 'https://economybookings.tpk.ro/P0O35S8l',
                  'Another car rental comparison, airports and cities' if en else 'Otro comparador de alquiler de coches, aeropuertos y ciudades'),
     }
