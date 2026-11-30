@@ -118,6 +118,13 @@ export async function onRequestGet({ env }) {
     // 17.11.2026 (Евгений выбрал вариант 1): фото 16:9 на всю ширину, крупный заголовок, пустая строка, текст
     let pic = it.img ? SITE + it.img : '';
     if (pic) { const wide = pic.replace('/novosti/img/', '/novosti/img-wide/'); if ((await fetch(wide, { method: 'HEAD' })).ok) pic = wide; }
+    // 30.11.2026 (Евгений: «чтобы выкладывало всё как полагается»): «Мост в декабре» ушёл текстом — пост в 11:59, картинка на сайте с 12:00.
+    // Фото обязательно: картинки ещё нет на сайте — не шлём, ждём следующий проход (20 мин). Через 4 часа без своей — общая og.jpg.
+    if (pic && !(await fetch(pic, { method: 'HEAD', cf: { cacheTtl: 0 } })).ok) {
+      if (!isRedo && now - Date.parse(it.published) < 4 * 3600e3) { posted.push('ждёт фото на сайте: ' + it.slug); continue; }
+      pic = '';
+    }
+    if (!pic) pic = SITE + '/og.jpg';
     const html = (pic ? `<img src="${pic}"/>` : '') + `<h2>${rubric(it)} ${esc(it.title)}</h2><p>\u00a0</p>` +
       `<p>${paras.map(esc).join('<br/><br/>')}<br/><br/><b>${link}</b><br/><br/>${svc ? svc + '<br/>' : ''}${SITE_LINE}<br/>💶 <a href="https://t.me/+_I_NsC6SU4U3NDVk">Экономика и цены Испании — отдельный канал</a><br/>🔹 <a href="https://t.me/ispaniya_zakony">Подписаться на канал</a></p>`;
     r = await (await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/sendRichMessage`, {
@@ -125,12 +132,12 @@ export async function onRequestGet({ env }) {
       body: JSON.stringify({ chat_id: env.NEWS_CHANNEL, rich_message: { html } }),
     })).json();
     if (!r.ok) posted.push('rich не вышел: ' + r.description);
-    if (r.ok) {} else if (it.img) {
+    if (r.ok) {} else if (pic) {
       const head = `<b>${esc(it.title)}</b>\n\n`;
       const caption = head + esc(short(it.paras || [], 1000 - head.length - 70 - foot.length)) + '\n\n' + link + foot;
       r = await (await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/sendPhoto`, {
         method: 'POST', headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ chat_id: env.NEWS_CHANNEL, photo: SITE + it.img, caption, parse_mode: 'HTML' }),
+        body: JSON.stringify({ chat_id: env.NEWS_CHANNEL, photo: pic, caption, parse_mode: 'HTML' }),
       })).json();
     } else {
       const text = `<b>${esc(it.title)}</b>\n\n${esc(short(it.paras || []))}\n\n${link}${foot}`;
@@ -150,7 +157,10 @@ export async function onRequestGet({ env }) {
       .sort((a, b) => Date.parse(a.published) - Date.parse(b.published));
     if (week.length >= 3) {
       const items2 = week.map(it => `<li><a href="${SITE}/novosti/${it.slug}">${esc(it.title.replace(/^\d+ [а-я]+: /i, ''))}</a></li>`).join('');
-      const html = `<h2>🗓 Испания за неделю: главное</h2><ul>${items2}</ul><p>Все новости с подробностями — <a href="${SITE}/novosti/">на сайте</a></p>`;
+      // 30.11.2026: итог недели тоже с фото — картинка последней новости недели, нет — общая og.jpg
+      let wpic = SITE + '/og.jpg';
+      for (const it of week.slice().reverse()) { if (it.img && (await fetch(SITE + it.img, { method: 'HEAD' })).ok) { wpic = SITE + it.img; break; } }
+      const html = `<img src="${wpic}"/><h2>🗓 Испания за неделю: главное</h2><ul>${items2}</ul><p>Все новости с подробностями — <a href="${SITE}/novosti/">на сайте</a></p>`;
       const r = await (await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/sendRichMessage`, {
         method: 'POST', headers: { 'content-type': 'application/json' },
         body: JSON.stringify({ chat_id: env.NEWS_CHANNEL, rich_message: { html } }),
