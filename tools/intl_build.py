@@ -244,8 +244,9 @@ def trip_block(lang, trip):
     hs = ('https://www.awin1.com/cread.php?awinmid=128757&amp;awinaffid=3169689&amp;clickref=' + lang + '-promo')
     extra = (f'<a href="{bk[1]}" target="_blank" rel="sponsored noopener"><span class="fire" style="background-image:url(https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70)"></span><span><b>{esc(bk[0])}</b><br>'
              + ('Hotels and apartments, free cancellation' if en else 'Hoteles y apartamentos, cancelación gratis') + '</span></a>\n'
-             f'<a href="{hs}" target="_blank" rel="sponsored noopener"><span class="fire" style="background-image:url(https://images.unsplash.com/photo-1544016768-982d1554f0b9?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70)"></span><span><b>'
-             + ('Travel insurance</b><br>Compare plans with HelloSafe' if en else 'Seguro de viaje</b><br>Compara planes con HelloSafe') + '</span></a>\n')
+             # 01.12.2026: HelloSafe (Awin 128757) закрывается — страховка в поездку временно ведёт на /strahovka/ (Анна)
+             '<a href="/strahovka/"><span class="fire" style="background-image:url(https://images.unsplash.com/photo-1544016768-982d1554f0b9?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70)"></span><span><b>'
+             + ('Travel insurance</b><br>A specialist in Spain picks the right plan for you' if en else 'Seguro de viaje</b><br>Una especialista en España te ayuda a elegir') + '</span></a>\n')
     b = re.sub(r'(<a href="https://www\.discovercars\.com[^"]*"[^>]*><span class="fire"[^>]*></span>.*?</a>\n)', lambda m: m.group(1) + extra, b, count=1, flags=re.S)
     # 28.11.2026 (Евгений): в карточке «Отели» на главных EN/ES — Booking вместо Trip.com, Trip.com — строкой «сравнить»
     m = re.search(r'<section class="hp" data-p="ho">.*?</section>', b, re.S)
