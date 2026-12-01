@@ -106,6 +106,9 @@ def partners(lang):
         'storage': ('Radical Storage', 'https://radicalstorage.tpk.ro/' + ('pXSE2KQv' if en else 'HnXUo3lB'),
                     'Leave your bags in a verified shop or café near stations, the Old Town or the port, free cancellation' if en else
                     'Deja tus maletas en una tienda o cafetería verificada cerca de estaciones, el centro o el puerto, cancelación gratuita'),
+        # 01.12.2026: Omio (поезда и автобусы, 6%, кука 30 дн.) — проекты EN 605856 / ES 605857, cta: trains
+        'trains': ('Omio', 'https://omio.tpk.ro/' + ('scakTqoP' if en else 'qltNwyWX'),
+                   'Trains and buses across Spain and Europe in one search' if en else 'Trenes y autobuses por España y Europa en una sola búsqueda'),
         'car2': ('Economybookings', 'https://economybookings.tpk.ro/P0O35S8l',
                  'Another car rental comparison, airports and cities' if en else 'Otro comparador de alquiler de coches, aeropuertos y ciudades'),
     }
@@ -258,6 +261,35 @@ def trip_block(lang, trip):
     # 28.11.2026: плитка с фото «Отели» в сетке — тоже Booking
     b = re.sub(r'<a href="https://trip\.tpk\.ro/[^"]*"( target="_blank" rel="sponsored noopener"><i class="tph"[^>]*></i>(?:<em[^>]*>[^<]*</em>)?<b>[^<]*</b><span>)Trip\.com — [^<]*</span>',
                lambda m: f'<a href="{bk[1]}"' + m.group(1) + ('Booking.com — hotels and apartments' if en else 'Booking.com — hoteles y apartamentos') + '</span>', b, count=1)
+    # 01.12.2026 (Евгений: «ставим сразу»): Travelpayouts подключил к EN/ES все программы — 6 новых плиток в сетке
+    U = 'https://images.unsplash.com/'
+    def tile(href, img, title, sub):
+        return (f'<a href="{href}" target="_blank" rel="sponsored noopener"><i class="tph" style="background-image:url({U}{img}?auto=format&fit=crop&w=400&h=220&q=70)"></i>'
+                f'<b>{title}</b><span>{sub}</span></a>')
+    gc = gocity(lang)
+    tiles = ''.join([
+        tile('https://omio.tpk.ro/' + ('scakTqoP' if en else 'qltNwyWX'), 'photo-1544620347-c4fd4a3d5957',
+             'Trains &amp; buses' if en else 'Trenes y autobuses', 'Omio — rail and coach across Spain' if en else 'Omio — tren y bus por España'),
+        tile('https://viator.tpk.ro/' + ('UFudzZpf' if en else 'VGcVd3bS'), 'photo-1488646953014-85cb44e25828',
+             'Guided tours' if en else 'Tours guiados', 'Viator — Valencia, Barcelona, Madrid'),
+        tile('https://tripadvisor.tpk.ro/' + ('nOfuRelA' if en else 'I3ix07fc'), 'photo-1539037116277-4db20889f2d4',
+             'Things to do' if en else 'Qué hacer', 'Tripadvisor — top-rated activities' if en else 'Tripadvisor — actividades mejor valoradas'),
+        tile(gc[1], 'photo-1583422409516-2895a77efded',
+             'Barcelona city pass' if en else 'Pase de Barcelona', 'Go City — top sights on one pass' if en else 'Go City — museos y visitas en un pase'),
+        tile('https://agoda.tpk.ro/' + ('SgITqKpQ' if en else 'XqmweqHG'), 'photo-1551882547-ff40c63fe5fa',
+             'More hotel deals' if en else 'Más ofertas de hoteles', 'Agoda — hotels and apartments' if en else 'Agoda — hoteles y apartamentos'),
+        tile('https://expedia.tpk.ro/' + ('wzUPtJ6y' if en else 'xmAwGILg'), 'photo-1500835556837-99ac94a94552',
+             'Flight + hotel' if en else 'Vuelo + hotel', 'Expedia — package deals' if en else 'Expedia — paquetes de viaje'),
+    ])
+    i = b.find('<div class="trip-g">')
+    if i >= 0:
+        j = b.find('</div>', i)
+        b = b[:j] + tiles + b[j:]
+    # 01.12.2026: GetYourGuide Black Friday (письмо Travelpayouts 01.12): до −40%, 1–6 декабря
+    b = re.sub(r'(<a href="https://getyourguide\.tpk\.ro/[^"]*"[^>]*?)data-until="2026-12-01"(.*?)<b>[^<]*</b><br>[^<]*</span>',
+               lambda m: m.group(1) + 'data-until="2026-12-06"' + m.group(2)
+               + ('<b>Tours up to −40%</b><br>GetYourGuide, Black Friday, until 6 December</span>' if en
+                  else '<b>Tours hasta −40 %</b><br>GetYourGuide, Black Friday, hasta el 6 de diciembre</span>'), b, count=1, flags=re.S)
     miss = [x for x in miss if x in b]
     return b, miss
 
