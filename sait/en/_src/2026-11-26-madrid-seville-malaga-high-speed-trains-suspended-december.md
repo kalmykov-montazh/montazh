@@ -3,7 +3,7 @@ description: No high-speed trains between Madrid and Andalusia since the October
 date: 2026-11-26
 tema: Travel
 kind: news
-cta: flights, car, hotels
+cta: trains, flights, car, hotels
 ---
 The high-speed line between Madrid and Andalusia is still closed, and the low-cost operator **Ouigo** has now cancelled all its trains on the route until **at least Thursday 3 December**. The line has been shut since the serious accident near Urda (Toledo) on **28 October**. A judge allowed the rail infrastructure company Adif to start rebuilding the damaged track on **19 November**, but Adif says it still has no official date for when the works will finish. If you planned to take the train from Madrid to Córdoba, Seville or Málaga in the next couple of weeks, this affects you.
 

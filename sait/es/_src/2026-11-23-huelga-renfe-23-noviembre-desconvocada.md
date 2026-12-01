@@ -3,7 +3,7 @@ description: Semaf desconvocó la huelga de maquinistas del 23 de noviembre tras
 date: 2026-11-23
 tema: Viajes
 kind: news
-cta: car, hotels, flights
+cta: trains, car, hotels, flights
 ---
 La huelga de maquinistas convocada por el sindicato Semaf para el **lunes 23 de noviembre de 2026** no se celebra. El sindicato la desconvocó el 20 de noviembre, después de firmar un acuerdo con Renfe y el Ministerio de Transportes la noche del jueves 19. Si tenías un viaje en Cercanías, Media Distancia, Larga Distancia o AVE para este lunes, los trenes funcionan con su horario habitual y no hay servicios mínimos.
 
