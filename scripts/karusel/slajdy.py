@@ -16,6 +16,10 @@
 # заполнением экрана» и занизил показ): рилсы больше НЕ собираем из слайда 4:5 с размытыми полосами.
 # --reel рисует те же слайды сразу 1080×1920: фото на весь кадр, текст в безопасной зоне Reels —
 # не выше 260 (шапка), не ниже 1480 (подпись, имя, музыка), справа 170 свободно (кнопки лайк/коммент).
+#
+# 02.12.2026 (разбор обложек 01.12: мелкий текст внизу — 120–170 просмотров): режим "verh": true в spec.json —
+# заголовок крупно в ВЕРХНЕЙ трети, тёмный градиент сверху вниз. 4:5 — текст с 200 (обложка) / 130 (остальные),
+# не выше 120 (сетка 3:4 режет сверху ~70). 9:16 — с 300/280 (шапка Reels до 260). Длинные строки — перенос на 2 строки.
 import os, sys, json
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
@@ -25,8 +29,10 @@ FD = os.path.join(ROOT, "fonts")
 
 # размеры: карусель 4:5 и рилс 9:16
 FMT = {
-    "45":  dict(W=1080, H=1350, x=50, right=50, plashka_y=90, first_top=820, other_top=950, bottom=None),
-    "916": dict(W=1080, H=1920, x=60, right=170, plashka_y=260, first_top=None, other_top=None, bottom=1480),
+    "45":  dict(W=1080, H=1350, x=50, right=50, plashka_y=90, first_top=820, other_top=950, bottom=None,
+                verh_first=205, verh_other=130),
+    "916": dict(W=1080, H=1920, x=60, right=170, plashka_y=260, first_top=None, other_top=None, bottom=1480,
+                verh_first=380, verh_other=300),
 }
 
 
@@ -68,6 +74,15 @@ def shade(im, top, W, H, bottom=None):
     im = im.convert("RGBA"); im.alpha_composite(ov); return im
 
 
+def shade_top(im, end, W, H):
+    """02.12: тёмный градиент сверху — под текст в верхней трети."""
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
+    for y in range(0, min(H, end + 280)):
+        a = 225 if y < end else max(0, int(225 * (1 - (y - end) / 280)))
+        od.line((0, y, W, y), fill=(14, 14, 16, a))
+    im = im.convert("RGBA"); im.alpha_composite(ov); return im
+
+
 def plashka(d, txt, y0, maxw):
     f = fit(d, txt, 52, maxw - 56, 34); b = d.textbbox((0, 0), txt, font=f)
     d.rounded_rectangle((40, y0, 40 + b[2] + 56, y0 + 86), radius=12, fill=YEL)
@@ -75,6 +90,7 @@ def plashka(d, txt, y0, maxw):
 
 
 def layout_first(d, s, c, W):
+    if c.get("verh_on"): c = dict(c, bottom=1)
     """Список элементов первого слайда: (тип, текст/строки, шрифт, высота)."""
     mw = W - c["x"] - c["right"]; el = [("bar", None, None, 40)]
     lb, fb = wrap2(d, s.get("big", ""), 150, mw, 90) if c["bottom"] else ([s.get("big", "")], fit(d, s.get("big", ""), 150, mw, 90))
@@ -88,6 +104,7 @@ def layout_first(d, s, c, W):
 
 
 def layout_other(d, s, c, W):
+    if c.get("verh_on"): c = dict(c, bottom=1)
     mw = W - c["x"] - c["right"]; el = [("bar", None, None, 36)]
     t = s.get("title", "")
     lt, ft = wrap2(d, t, 92, mw, 50) if c["bottom"] else ([t], fit(d, t, 92, mw, 50))
@@ -117,12 +134,20 @@ def draw(d, el, x, y, first):
 def render(spec, out, fmt="45"):
     c = FMT[fmt]; W, H = c["W"], c["H"]
     sp = json.load(open(spec, encoding="utf-8")); base = os.path.dirname(os.path.abspath(spec))
+    if sp.get("verh"): c = dict(c, verh_on=True)
     os.makedirs(out, exist_ok=True)
     for i, s in enumerate(sp["slides"], 1):
         im = bg(os.path.join(base, s["photo"]), W, H)
         probe = ImageDraw.Draw(im)
         el = layout_first(probe, s, c, W) if i == 1 else layout_other(probe, s, c, W)
         hgt = sum(e[3] for e in el)
+        if c.get("verh_on"):                              # 02.12: текст в верхней трети
+            top = c["verh_first"] if i == 1 else c["verh_other"]
+            im = shade_top(im, top + hgt, W, H); d = ImageDraw.Draw(im)
+            if i == 1 and sp.get("plashka"): plashka(d, sp["plashka"], c["plashka_y"], W - 40 - c["right"])
+            draw(d, el, c["x"], top, i == 1)
+            im.convert("RGB").save(os.path.join(out, f"{i:02d}.jpg"), quality=92)
+            print("слайд", i, fmt, "verh"); continue
         if c["bottom"]:                                   # рилс: блок текста заканчивается на 1480
             top = c["bottom"] - hgt
         else:
