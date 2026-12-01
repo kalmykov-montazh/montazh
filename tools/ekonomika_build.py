@@ -48,16 +48,94 @@ def parse(text):
 
 REMOTE = 'montazh:Брокер/Посты/Фото/'
 
+# 01.12.2026, Евгений: к посту «Свет 1 декабря» ушло случайное фото — мясо на харьковском рынке. «Ставь нормальные фотки:
+# домик какой-то, вид Валенсии». Теперь фото выбирается ПО ТЕМЕ поста из разметки «_темы фото.json», а не случайно.
+# Порядок: «@фото: имя.jpg» → «@фото-тема: дом, город» → тема по словам текста → спокойный вид Валенсии (дома, улицы, море).
+TAGS_REMOTE = REMOTE + '_темы фото.json'
+# никогда не берём: еда, рынок, люди крупным планом, архив (Харьков, Египет), протесты, праздники, реклама и т.п.
+BAN = {'не публиковать', 'дубль кадра', 'архив', 'украина', 'харьков', 'египет', 'турция', 'греция', 'чехия', 'франция',
+       'дьяковцы', 'война', 'еда', 'мясо', 'рыба', 'морепродукты', 'фрукты', 'напитки', 'рынок', 'центральный рынок',
+       'шашлык', 'кухня', 'кафе', 'кофе', 'дети', 'я', 'протест', 'палатки', 'полиция', 'каннабис', 'салон красоты',
+       'парикмахерская', 'здоровье', 'аптека', 'мусор', 'хэллоуин', 'балиса', 'обменка', 'реклама', 'табличка',
+       'толпа', 'праздник', 'фиесты', 'парад', 'концерт', 'традиции', 'рождество', 'украшения', 'чёрная пятница',
+       'одежда', 'бассейн', 'отель', 'документы'}
+# спокойный вид Валенсии — запасной вариант и основа для «дом/свет/ипотека»
+NICE = {'город', 'улица', 'валенсия', 'архитектура', 'дом', 'жильё', 'недвижимость', 'площадь', 'парк', 'море',
+        'пальмы', 'закат', 'небо', 'набережная', 'деревья', 'испания', 'история'}
+# тема поста по словам → какие теги фото подходят (магазин/цены — только для постов про магазины и продукты)
+TOPICS = [
+    (('свет', 'электр', 'квт', 'газ', 'отоплен', 'энерг', 'pvpc', 'счёт', 'счет'), {'дом', 'жильё', 'город', 'улица', 'вечер', 'ночь'}),
+    (('ипотек', 'euribor', 'евribor', 'жиль', 'квартир', 'аренд', 'дом', 'недвиж', 'новострой'), {'дом', 'жильё', 'недвижимость', 'город', 'улица'}),
+    (('бензин', 'дизел', 'топлив', 'заправк', 'машин', 'авто', 'дорог', 'транспорт', 'автобус', 'поезд', 'renfe'), {'транспорт', 'авто', 'машина', 'автобус'}),
+    (('магазин', 'супермаркет', 'продукт', 'корзин', 'меркадон', 'mercadona', 'инфляц', 'цены на'), {'магазин', 'покупки', 'цены', 'Меркадона'}),
+    (('пенси', 'зарплат', 'налог', 'ндс', 'iva', 'irpf', 'больничн', 'пособи', 'минималк', 'бюджет', 'ввп', 'дефицит', 'безработ'),
+     {'город', 'архитектура', 'история', 'площадь', 'госучреждение', 'валенсия'}),
+    (('туризм', 'турист', 'отпуск', 'отдых', 'пляж', 'море', 'самолёт', 'самолет', 'аэропорт', 'перелёт'), {'море', 'пляж', 'набережная', 'пальмы', 'путешествия'}),
+]
+# эти теги допустимы только к своей теме (иначе фото «Меркадона» не уйдёт к посту про пенсии)
+ONLY_OWN = {'магазин', 'покупки', 'цены', 'Меркадона', 'техника', 'электроника', 'транспорт', 'авто', 'машина', 'автобус',
+            'пляж', 'путешествия', 'госучреждение'}
 
-def pick_photo(listing, used):
-    """listing — файл со списком (rclone lsf) «Фото» и «Фото/использованные»; берём фото, которого ещё не было в канале"""
+
+def _load_tags():
+    tmp = Path('/tmp/ek_tags.json')
+    try:
+        subprocess.run(['rclone', 'copyto', TAGS_REMOTE, str(tmp)], check=True, timeout=120)
+        return json.loads(tmp.read_text('utf-8'))
+    except Exception as e:
+        print(f'::warning::разметка фото не скачалась: {e}')
+        return {}
+
+
+def _wanted(meta, title, paras):
+    if meta.get('фото-тема'):
+        return {t.strip() for t in re.split(r'[,;]', meta['фото-тема']) if t.strip()}, 'по @фото-тема'
+    low = (title + ' ' + ' '.join(paras)).lower().replace('ё', 'е')
+    best, hits = set(), 0
+    for stems, tags in TOPICS:
+        n = sum(low.count(st.replace('ё', 'е')) for st in stems)
+        if n > hits:
+            best, hits = tags, n
+    return best, ('по словам текста' if best else 'вид Валенсии')
+
+
+def pick_photo(listing, used, meta=None, title='', paras=()):
+    """listing — список (rclone lsf) «Фото» и «Фото/использованные». Фото по теме поста, без еды, рынков и архива"""
+    meta = meta or {}
     names = [l.strip() for l in Path(listing).read_text('utf-8').splitlines()
              if l.strip().lower().endswith(('.jpg', '.jpeg', '.png', '.webp'))]
-    fresh = [n for n in names if n.split('/')[-1] not in used]
-    pool = fresh or names
-    if not pool:
+    if meta.get('фото'):
+        exact = [n for n in names if n.split('/')[-1] == meta['фото']]
+        if exact:
+            rel = exact[0]
+            tmp = Path('/tmp/ek_src' + Path(rel).suffix.lower())
+            subprocess.run(['rclone', 'copyto', REMOTE + rel, str(tmp)], check=True, timeout=180)
+            print(f'::notice::фото {rel} — указано в посте')
+            return rel, tmp
+    tags = _load_tags()
+    wanted, how = _wanted(meta, title, paras)
+    scored = []
+    for n in names:
+        t = set(tags.get(n.split('/')[-1], []))
+        if not t or t & BAN:
+            continue                      # без разметки и «запрещённые» не берём никогда
+        foreign = (t & ONLY_OWN) - wanted
+        if foreign:
+            continue                      # магазин/транспорт/пляж — только к своей теме
+        hit = len(t & wanted)
+        nice = len(t & NICE)
+        if wanted and hit == 0 and not (t & NICE):
+            continue
+        scored.append((hit * 3 + min(nice, 3), n, t))
+    if not scored:
+        print('::warning::подходящего фото нет — пост без своего фото (econ-sync поставит общую картинку)')
         return None
-    rel = random.choice(pool)
+    fresh = [x for x in scored if x[1].split('/')[-1] not in used]
+    pool = fresh or scored
+    top = max(x[0] for x in pool)
+    cand = [x for x in pool if x[0] >= top - 1]   # лучшие по теме, среди них случайное — чтобы не повторяться
+    sc, rel, t = random.choice(cand)
+    print(f'::notice::фото {rel} [{", ".join(sorted(t))}] ← {how} ({", ".join(sorted(wanted)) or "—"})')
     tmp = Path('/tmp/ek_src' + Path(rel).suffix.lower())
     subprocess.run(['rclone', 'copyto', REMOTE + rel, str(tmp)], check=True, timeout=180)
     return rel, tmp
@@ -95,7 +173,7 @@ def main():
         img = ''
         ph = None
         try:
-            got = pick_photo(foto_dir, used) if foto_dir else None
+            got = pick_photo(foto_dir, used, meta, title, paras) if foto_dir else None
             if got:
                 ph = got[0].split('/')[-1]
                 wide(got[1], OUT / 'img' / f'{slug}.jpg')
