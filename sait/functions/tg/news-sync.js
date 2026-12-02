@@ -1,3 +1,4 @@
+import { pickAd } from '../../_kg/ads.js';
 // Новости сайта → Telegram-канал новостей (17.11.2026, решение Евгения: в канал идут ВСЕ новости, что вышли в Facebook и на сайт — обычно 2–3, бывает 4; по воскресеньям вечером — итог недели).
 // Вызывает задача novosti-sait.yml после каждой сборки сайта: GET https://kalmykovgroup.com/tg/news-sync
 // Переменные Cloudflare: TG_TOKEN, NEWS_CHANNEL (@имя канала). Бот должен быть админом канала.
@@ -27,38 +28,8 @@ const RUBRICS = [
 const rubric = it => it.emo || (RUBRICS.find(([, re]) => re.test((it.title + ' ' + (it.desc || '')).toLowerCase())) || ['🇪🇸'])[0];
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
-// 22.11.2026 (решение Евгения): под новостью — одна строка с услугой (с 23.11 — по кругу, см. ROTA) и одна постоянная на сайт. Ссылки через /go/ — со счётчиком
-const SVC = [
-  [/внж|временн\S* защит|арраиго|arraigo|легализац|гражданств|extranjer|миграцион|\bnie\b|\btie\b|налогов|декларац|наследств|адвокат|юрист/, 'yuristy', '⚖️ Бесплатная консультация юриста: ВНЖ, временная защита, налоги'],
-  [/(отмен|задерж)\S*.{0,15}(рейс|вылет)|забаст\S*.{0,40}(аэропорт|авиа|пилот|ryanair|vueling|iberia)/, 'kompensaciya', '✈️ Задержали или отменили рейс — проверьте, положена ли компенсация'],
-  [/рейс|самол[её]т|аэропорт|авиа|лоукост|ryanair|vueling|iberia|wizz/, 'bilety', '✈️ Дешёвые авиабилеты из Испании'],
-  // 02.12.2026 (Евгений): автобусы НЕ ставим нигде (Unitiki открывает Москву), пока не договоримся с нормальным европейским перевозчиком (KLR Bus, FlixBus) — тогда вернуть
-  // [/поезд|железн|электрич|автобус|renfe|\bave\b/, 'avtobus', '🚌 Билеты на автобусы по Испании и Европе'],
-  [/машин|авто|водител|дтп|\bdgt\b|прав[ао]? |бензин|трасс|itv|парков/, 'avto', '🚗 Аренда авто по Испании и Европе'],
-  [/страхов|аренд|квартир|жиль|ипотек|хозяин|жилец|недвижим|окупас|комунидад/, 'strahovka', '🛡 Страховка квартиры, здоровья, жизни — напишите специалисту'],
-  [/роуминг|мобильн|связь|интернет|сим-карт|\besim\b/, 'simbye', '📲 eSIM −15% по промокоду KALMYKOV — интернет в поездке'],
-  [/отпуск|турист|туризм|отел|путешеств|праздник|пасх|рождеств/, 'oteli', '🏨 Отели по всему миру'],
-];
-// 23.11.2026 (решение Евгения): реклама в каждой новости разная — по кругу. Подходит по теме и не повторяет прошлую — берём по теме,
-// иначе следующая из круга. Последняя показанная — ключ KV «adlast»
-const ROTA = [
-  ['avto', '🚗 Аренда авто по Испании и Европе'],
-  ['bilety', '✈️ Дешёвые авиабилеты из Испании'],
-  ['strahovka', '🛡 Страховка квартиры, здоровья, жизни — напишите специалисту'],
-  ['oteli', '🏨 Отели по всему миру'],
-  ['simbye', '📲 eSIM −15% по промокоду KALMYKOV — интернет в поездке'],
-  ['transfer', '🚕 Трансфер из аэропорта — заранее и по фиксированной цене'],
-  ['ekskursii', '🎟 Экскурсии и билеты в музеи'],
-  // ['avtobus', '🚌 Билеты на автобусы по Испании и Европе'],   // 02.12.2026 (Евгений): автобусы НЕ ставим нигде (Unitiki открывает Москву), пока не договоримся с нормальным европейским перевозчиком (KLR Bus, FlixBus) — тогда вернуть
-  ['yuristy', '⚖️ Бесплатная консультация юриста: ВНЖ, временная защита, налоги'],   // 26.11.2026: юристы (Алина) — в круге и по теме
-];
-function pickAd(it, last) {
-  const t = (it.title + ' ' + (it.desc || '')).toLowerCase();
-  const m = SVC.find(([re]) => re.test(t));
-  if (m && m[1] !== last) return [m[1], m[2]];
-  const i = ROTA.findIndex(([k]) => k === last);
-  return ROTA[(i + 1) % ROTA.length];
-}
+// 02.12.2026 (решение Евгения): реклама под новостью — сначала по теме, иначе по большому кругу. Список и темы — sait/_kg/ads.js
+// (раньше здесь были SVC и ROTA: 22.11 по теме, 23.11 по кругу, 26.11 юристы, 02.12 убраны автобусы)
 const SITE_LINE = `🇪🇸 <a href="${SITE}">Всё для жизни в Испании — kalmykovgroup.com</a>`;
 export async function onRequestGet({ env }) {
   if (!env.TG_TOKEN || !env.NEWS_CHANNEL || !env.BOT_KV) return new Response('нет настроек', { status: 200 });
@@ -108,7 +79,7 @@ export async function onRequestGet({ env }) {
     if (!isRedo && now - lastAt < GAP) { posted.push('ждёт перерыв: ' + it.slug); break; }
     const url = `${SITE}/novosti/${it.slug}`;
     const link = `<a href="${url}">Подробно, что делать и источники — на сайте</a>`;
-    const ad = pickAd(it, await env.BOT_KV.get('adlast'));
+    const ad = pickAd(it.title + ' ' + (it.desc || ''), await env.BOT_KV.get('adlast'), await env.BOT_KV.get('adrota'), false);
     const svc = `<a href="${SITE}/go/${ad[0]}?src=nov">${ad[1]}</a>`;
     const foot = '\n\n' + (svc ? svc + '\n' : '') + SITE_LINE;
     let r;
@@ -147,7 +118,7 @@ export async function onRequestGet({ env }) {
         body: JSON.stringify({ chat_id: env.NEWS_CHANNEL, text, parse_mode: 'HTML', link_preview_options: { is_disabled: true } }),
       })).json();
     }
-    if (r.ok) { await env.BOT_KV.put('adlast', ad[0]); if (!isRedo) { lastAt = now; await env.BOT_KV.put('nlast', String(now), { expirationTtl: 2 * 86400 }); } await env.BOT_KV.put('news:' + it.slug, day); await env.BOT_KV.put('msg:' + it.slug, String(r.result.message_id), { expirationTtl: 60 * 86400 }); if (!isRedo) done++; await env.BOT_KV.put('nday:' + day, String(done), { expirationTtl: 3 * 86400 }); posted.push(it.slug); }
+    if (r.ok) { await env.BOT_KV.put('adlast', ad[3]); await env.BOT_KV.put('adrota', String(ad[2])); if (!isRedo) { lastAt = now; await env.BOT_KV.put('nlast', String(now), { expirationTtl: 2 * 86400 }); } await env.BOT_KV.put('news:' + it.slug, day); await env.BOT_KV.put('msg:' + it.slug, String(r.result.message_id), { expirationTtl: 60 * 86400 }); if (!isRedo) done++; await env.BOT_KV.put('nday:' + day, String(done), { expirationTtl: 3 * 86400 }); posted.push(it.slug); }
     else posted.push('ошибка: ' + r.description);
   }
   // Воскресенье после 19:00 по Испании — итог недели (один раз)
