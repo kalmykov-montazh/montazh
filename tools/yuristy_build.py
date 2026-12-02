@@ -3,6 +3,7 @@
 # Один источник текста на 4 языка: блок в «Поездках» на главной (RU/UA/EN/ES) и страница «Все услуги юристов».
 #   блок:      между <!--lw--> и <!--/lw--> в sait/index.html (RU); ua_build.py, intl_build.py ставят свой язык через block(lang)
 #   страницы:  sait/yuristy/index.html (RU), sait/yuristy/ua.html (UA), sait/en/lawyers/index.html, sait/es/abogados/index.html
+# 03.12.2026: RU/UA — кнопка «Получить бесплатную консультацию» → форма /yuristy/zayavka/ (functions/p/yuristy-zayavka.js) + строка WhatsApp; EN/ES — как раньше.
 # Кнопки: WhatsApp /p/yuristy-wa?src=...&lang=.. (номер ЮР-N, строка в таблицу «Заявки — Юристы»), Telegram /p/yuristy-tg (бот).
 # Цен НЕ ставим (решение 25.11). Название компании не пишем — человек идёт к юристу через наши кнопки.
 # python3 tools/yuristy_build.py
@@ -22,7 +23,7 @@ T = {
   chips=[('🛂', 'ВНЖ цифрового кочевника'), ('🔁', 'Продление и смена ВНЖ'), ('💼', 'Аутономо: открыть и вести'), ('🧾', 'Налоги и декларации'),
          ('🏠', 'Покупка жилья с юристом'), ('🏢', 'Открыть компанию'), ('📜', 'Наследство в Испании'), ('⚖️', 'Адвокаты: семья, суд, налоги')],
   trust='10 лет в Испании · 35+ юристов и налоговиков · 4 000+ дел', langs='Говорят по-русски, по-украински, по-испански и по-английски',
-  wa='WhatsApp', tg='Telegram', all='Все услуги юристов →', back='← На главную', home='/', tgon=True,
+  wa='WhatsApp', tg='Telegram', form='Получить бесплатную консультацию', orwa='или написать сразу в WhatsApp →', all='Все услуги юристов →', back='← На главную', home='/', tgon=True,
   h1='Юристы в Испании: бесплатная консультация', intro='Проверенная юридическая компания, с которой я работаю. Напишите в WhatsApp или Telegram — юрист разберёт вашу ситуацию бесплатно и скажет, что делать и сколько это стоит',
   cats=[
    ('🛂 ВНЖ и документы', ['Модификация временной защиты на ВНЖ — по контракту или как ЧП (аутономо)', 'ВНЖ цифрового кочевника — для работы на иностранную компанию или как ЧП (аутономо)', 'Виза высококвалифицированного специалиста', 'ВНЖ предпринимателя и стартапа', 'Перевод сотрудника в испанскую компанию', 'Студенческая виза', 'Продление и смена вида ВНЖ', 'Массовая легализация', 'Гражданство Испании']),
@@ -41,7 +42,7 @@ T = {
   chips=[('🛂', 'ВНЖ цифрового кочівника'), ('🔁', 'Продовження і зміна ВНЖ'), ('💼', 'Автономо: відкрити і вести'), ('🧾', 'Податки і декларації'),
          ('🏠', 'Купівля житла з юристом'), ('🏢', 'Відкрити компанію'), ('📜', 'Спадщина в Іспанії'), ('⚖️', 'Адвокати: сім\'я, суд, податки')],
   trust='10 років в Іспанії · 35+ юристів і податківців · 4 000+ справ', langs='Говорять українською, російською, іспанською та англійською',
-  wa='WhatsApp', tg='Telegram', all='Усі послуги юристів →', back='← На головну', home='/ua', tgon=True,
+  wa='WhatsApp', tg='Telegram', form='Отримати безкоштовну консультацію', orwa='або написати одразу у WhatsApp →', all='Усі послуги юристів →', back='← На головну', home='/ua', tgon=True,
   h1='Юристи в Іспанії: безкоштовна консультація', intro='Перевірена юридична компанія, з якою я працюю. Напишіть у WhatsApp або Telegram — юрист безкоштовно розбере вашу ситуацію і скаже, що робити і скільки це коштує',
   cats=[
    ('🛂 ВНЖ і документи', ['Модифікація тимчасового захисту на ВНЖ — за контрактом або як ФОП', 'ВНЖ цифрового кочівника — для роботи на іноземну компанію або як ФОП', 'Віза висококваліфікованого спеціаліста', 'ВНЖ підприємця і стартапу', 'Переведення працівника в іспанську компанію', 'Студентська віза', 'Продовження і зміна виду ВНЖ', 'Масова легалізація', 'Громадянство Іспанії']),
@@ -102,6 +103,10 @@ def wa_link(lang, src):
 
 def buttons(lang, src):
     d = T[lang]
+    if d.get('form'):  # 03.12.2026 (Евгений): RU/UA — большая кнопка на форму заявки /yuristy/zayavka/, под ней строка WhatsApp
+        fl = f'/yuristy/zayavka/?src={src}' + ('' if lang == 'ru' else f'&amp;lang={lang}')
+        return (f'<div class="lwbtns one"><a class="lwb lwform" href="{fl}">{esc(d["form"])}</a></div>'
+                f'<a class="lwor" href="{wa_link(lang, src)}" target="_blank" rel="noopener">{esc(d["orwa"])}</a>')
     b = f'<a class="lwb lwwa" href="{wa_link(lang, src)}" target="_blank" rel="noopener">{WA_ICO}{esc(d["wa"])}</a>'
     if d['tgon']:
         b += f'<a class="lwb lwtg" href="/p/yuristy-tg?src={src}' + ('' if lang == 'ru' else f'&amp;lang={lang}') + f'" target="_blank" rel="noopener">{TG_ICO}{esc(d["tg"])}</a>'
@@ -140,6 +145,7 @@ BLOCK_CSS = '''<style>/* 26.11.2026: юристы-партнёры в «Поез
 .lwbtns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto}.lwbtns.one{grid-template-columns:1fr}
 .lwb{display:flex;align-items:center;justify-content:center;gap:7px;padding:13px 8px;border-radius:999px;border:3px solid #111;font:900 16px var(--display);text-decoration:none;box-shadow:0 4px 0 #111}
 .lwb:active{transform:translateY(3px);box-shadow:0 1px 0 #111}.lwwa{background:#25d366;color:#0b1426}.lwtg{background:#2aabee;color:#fff}
+.lwform{background:linear-gradient(180deg,#ffd35c,#f2a91c);color:#3a2600;font-size:17px;padding:15px 10px;text-align:center}.lwor{display:block;text-align:center;margin-top:9px;color:#7fe3a4;font:700 13.5px var(--body);text-decoration:underline}
 .lwall{display:block;text-align:center;margin-top:9px;padding:11px;border-radius:999px;border:2px solid #ffd54a;color:#ffd54a;font:800 15px var(--body);text-decoration:none}
 @media(max-width:900px){.tw{display:flex;flex-direction:column}.tw>.lw{order:2}.tw>.trip-g{order:1}}
 @media(max-width:600px){.lwk{font-size:12.5px;padding:7px 12px}.lwfree{font-size:22px}.lwhl b{font-size:18px}}
