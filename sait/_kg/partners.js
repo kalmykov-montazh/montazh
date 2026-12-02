@@ -35,6 +35,19 @@ export const PARTNERS = {
       es: '¡Hola, Alina! Quiero una consulta gratuita con un abogado. Solicitud {num}',
     },
   },
+  // 02.12.2026: ипотека — Максим Жосан (Harbor One). Заявки идут через форму kalmykovgroup.com/ipoteka/ (functions/ipoteka/zayavka.js)
+  // в свою таблицу «Заявки — Ипотека (Максим)»; здесь — номер ИП-N и подключение Максима к боту (start=reg_ipoteka)
+  ipoteka: {
+    prefix: 'ИП', who: 'Максим', topic: 'ипотека',
+    wa: '34624908002',                       // телефон Максима из переписки 01.12.2026
+    tg: 'https://t.me/+34624908002',
+    wat: {
+      ru: 'Здравствуйте, Максим! Интересует ипотека. Заявка {num}',
+      ua: 'Добрий день, Максиме! Цікавить іпотека. Заявка {num}',
+      en: 'Hello Maxim! I am interested in a mortgage. Request {num}',
+      es: '¡Hola, Maxim! Me interesa una hipoteca. Solicitud {num}',
+    },
+  },
 };
 
 export async function nextNumber(env, key) {
