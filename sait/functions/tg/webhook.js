@@ -16,7 +16,7 @@ const SITE = 'https://kalmykovgroup.com';
 // Прогрев (решение Евгения 18.11.2026): сразу после PDF — следующая шпаргалка по теме первой кнопкой
 const NEXT = { chek: 'lovushki', lovushki: 'chek', otkazy: 'chek', klimat: 'otkazy', shtrafy: 'vnzh', vnzh: 'shtrafy' };
 
-const MENU = Object.entries(GUIDES).filter(([k, g]) => !g.hidden).map(([k, g]) => [{ text: g.btn || g.title, callback_data: 'g:' + k }]).concat([[{ text: '📰 Новости и законы Испании — каждый день', url: 'https://t.me/+DF-daga43CM5MzVk' }]]);
+const MENU = Object.entries(GUIDES).filter(([k, g]) => !g.hidden).map(([k, g]) => [{ text: g.btn || g.title, callback_data: 'g:' + k }]).concat([[{ text: '📰 Новости и законы Испании — каждый день', url: 'https://t.me/+DF-daga43CM5MzVk' }], [{ text: '💶 Экономика и цены Испании — каждый день', url: 'https://t.me/+mycffc-5M0Q4MTlk' }]]);
 
 async function hookSecret(env) {
   const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('kalmykov-bot:' + env.TG_TOKEN));
@@ -42,7 +42,7 @@ async function sendGuide(env, chat, key) {
   const extra = g.ua ? 'Шукаєте житло? Свіжі варіанти оренди та продажу — в моєму каналі @kalmykov_realty' : g.rent
     ? 'Ищете квартиру? Свежие варианты аренды и продажи — в моём канале @kalmykov_realty'
     : 'Если будут вопросы по Испании, пишите сюда, отвечу';
-  const news = g.ua ? '\n\nНовини та закони Іспанії щодня — в каналі https://t.me/+DF-daga43CM5MzVk' : '\n\nНовости и законы Испании каждый день — в канале https://t.me/+DF-daga43CM5MzVk';
+  const news = g.ua ? '\n\nНовини та закони Іспанії щодня — в каналі https://t.me/+DF-daga43CM5MzVk\nЕкономіка й ціни Іспанії — в каналі https://t.me/+mycffc-5M0Q4MTlk' : '\n\nНовости и законы Испании каждый день — в канале https://t.me/+DF-daga43CM5MzVk\nЭкономика и цены Испании — в канале https://t.me/+mycffc-5M0Q4MTlk';  // 02.12.2026: оба канала на равных
   await tg(env, 'sendMessage', {
     chat_id: chat, text: extra + news + (NEXT[key] ? `\n\nСледом пригодится: «${GUIDES[NEXT[key]].btn || GUIDES[NEXT[key]].title}»` : '') + '\n\nДругие шпаргалки — по кнопкам ниже',
     reply_markup: { inline_keyboard: NEXT[key] ? [[{ text: '👉 ' + (GUIDES[NEXT[key]].btn || GUIDES[NEXT[key]].title), callback_data: 'g:' + NEXT[key] }]].concat(MENU) : MENU },
