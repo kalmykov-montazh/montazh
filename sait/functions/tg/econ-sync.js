@@ -1,3 +1,4 @@
+import { pickAd } from '../../_kg/ads.js';
 // Канал «Испания: экономика и цены | Kalmykov Group» — t.me/ispaniya_ekonomika (решение Евгения 28.11.2026).
 // Очередь — sait/ekonomika/_data.json (собирает .github/workflows/ekonomika.yml из постов задачи Claude).
 // Вызов: GET https://kalmykovgroup.com/tg/econ-sync — из novosti-sait.yml каждые 20 минут и сразу после ekonomika.yml.
@@ -13,31 +14,7 @@ const EK_FROM_NEWS = 'https://t.me/+_I_NsC6SU4U3NDVk'; // канал эконо�
 const PER_DAY = 8; // предохранитель, не план: сколько сильных новостей — столько и выходит
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
-// Реклама по кругу (как в канале новостей): подходит по теме и не повторяет прошлую — по теме, иначе следующая из круга
-const SVC = [
-  [/ипотек|страхов|квартир|аренд|жиль|недвижим/, 'strahovka', '🛡 Страховка квартиры, здоровья, жизни — напишите специалисту'],
-  [/налог|декларац|наследств|autónomo|автономо|irpf|hacienda|налогов|пособ|пенси|легализ/, 'yuristy', '⚖️ Бесплатная консультация юриста: налоги, ВНЖ, документы'],
-  [/бензин|дизел|топлив|машин|авто|itv|dgt/, 'avto', '🚗 Аренда авто по Испании и Европе'],
-  [/роуминг|мобильн|связь|интернет|esim/, 'simbye', '📲 eSIM −15% по промокоду KALMYKOV — интернет в поездке'],
-  [/авиа|рейс|аэропорт|самол/, 'bilety', '✈️ Дешёвые авиабилеты из Испании'],
-  [/турист|туризм|отел|путешеств|отпуск/, 'oteli', '🏨 Отели по всему миру'],
-];
-const ROTA = [
-  ['strahovka', '🛡 Страховка квартиры, здоровья, жизни — напишите специалисту'],
-  ['yuristy', '⚖️ Бесплатная консультация юриста: налоги, ВНЖ, документы'],
-  ['simbye', '📲 eSIM −15% по промокоду KALMYKOV — интернет в поездке'],
-  ['oteli', '🏨 Отели по всему миру'],
-  ['avto', '🚗 Аренда авто по Испании и Европе'],
-  ['bilety', '✈️ Дешёвые авиабилеты из Испании'],
-];
-function pickAd(it, last) {
-  if (it.ad) { const r = ROTA.find(([k]) => k === it.ad); if (r) return r; }
-  const t = (it.title + ' ' + (it.paras || []).join(' ')).toLowerCase();
-  const m = SVC.find(([re]) => re.test(t));
-  if (m && m[1] !== last) return [m[1], m[2]];
-  const i = ROTA.findIndex(([k]) => k === last);
-  return ROTA[(i + 1) % ROTA.length];
-}
+// 02.12.2026 (решение Евгения): реклама — сначала по теме, иначе по большому кругу. Список и темы — sait/_kg/ads.js
 async function tg(env, method, body) {
   return (await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/${method}`, {
     method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body),
@@ -59,7 +36,7 @@ export async function onRequestGet({ env }) {
   else if (now - lastAt < GAP) log.push('ждёт перерыв: ' + it.slug);
   else if (done >= PER_DAY) log.push('дневной предохранитель');
   else {
-    const ad = pickAd(it, await env.BOT_KV.get('eadlast'));
+    const ad = pickAd(it.title + ' ' + (it.paras || []).join(' '), await env.BOT_KV.get('eadlast'), await env.BOT_KV.get('eadrota'), true, it.ad);
     const emo = it.srochno ? '🚨' : (it.emo || '💶');
     const pic = it.img ? RAW + it.img : '';
     const foot = `<a href="${SITE}/go/${ad[0]}?src=ek">${ad[1]}</a><br/>` +
@@ -81,7 +58,7 @@ export async function onRequestGet({ env }) {
       await env.BOT_KV.put('econ:' + it.slug, day, { expirationTtl: 30 * 86400 });
       await env.BOT_KV.put('emsg:' + it.slug, String(r.result.message_id), { expirationTtl: 30 * 86400 });
       await env.BOT_KV.put('elast', String(now), { expirationTtl: 2 * 86400 });
-      await env.BOT_KV.put('eadlast', ad[0]);
+      await env.BOT_KV.put('eadlast', ad[3]); await env.BOT_KV.put('eadrota', String(ad[2]));
       await env.BOT_KV.put('eday:' + day, String(done + 1), { expirationTtl: 3 * 86400 });
       log.push('вышел: ' + it.slug);
       if (it.news && !(await env.BOT_KV.get('eteaser:' + day))) await env.BOT_KV.put('eteaser-wait', it.slug, { expirationTtl: 86400 });

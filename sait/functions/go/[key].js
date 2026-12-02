@@ -9,6 +9,8 @@ const GUIDES = {
   klimat:   { slug: 'gde-zhit-v-ispanii-klimat-i-arenda', title: 'Где жить в Испании: климат и аренда по регионам', rent: true },
 };
 // 22.11.2026: короткие ссылки на услуги для постов и каналов — kalmykovgroup.com/go/<услуга>. Партнёра меняем здесь, старые посты не трогаем
+// WhatsApp Евгения с подставленным текстом
+const WA = t => 'https://wa.me/34624916605?text=' + encodeURIComponent(t);
 const SERVICES = {
   avto: 'https://www.discovercars.com/?a_aid=kalmykovgroup',
   bilety: 'https://aviasales.tpk.ro/Y9TqwkLa?erid=2VtzqvviSsy',
@@ -27,6 +29,33 @@ const SERVICES = {
   // 28.11.2026: Simbye eSIM через Awin (20%, промокод KALMYKOV −15%, засчитывается и без клика), HelloSafe — страховка в поездку (Awin)
   simbye: 'https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3169689&clickref=go&ued=https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV',
   'strahovka-poezdka': 'https://kalmykovgroup.com/strahovka/', // 01.12.2026: HelloSafe (Awin) закрывается — временно на Анну
+  // 02.12.2026 (решение Евгения): весь большой круг рекламы под постами каналов (sait/_kg/ads.js). Поездки — партнёрские ссылки Travelpayouts.
+  muzei: 'https://getyourguide.tpk.ro/uFPhTm0U?erid=2VtzqwNw26b',
+  tiqets: 'https://tiqets.tpk.ro/jCDU7hSV?erid=2VtzqvcvbVq',
+  audiogid: 'https://wegotrip.tpk.ro/c3P0dkTd?erid=2VtzqvrGV2w',
+  sputnik: 'https://sputnik8.tpk.ro/Ynxcbe82?erid=2Vtzqw76MrP',
+  vio: 'https://vio.tpk.ro/3Z4xFINZ?erid=2VtzqwWLxWK',
+  airalo: 'https://airalo.tpk.ro/VEBEeOcy?erid=2VtzqveQanB',
+  economybookings: 'https://economybookings.tpk.ro/P0O35S8l',
+  qeeq: 'https://qeeq.tpk.ro/0lb2IDVw?erid=2VtzqvpnVkb',
+  autoeurope: 'https://autoeurope.tpk.ro/JZXJeunA?erid=2VtzqvskUKH',
+  getrentacar: 'https://getrentacar.tpk.ro/Dqsx6PVW?erid=2VtzqvirYdD',
+  welcome: 'https://tpk.ro/JMVdf3FU?erid=2VtzqvbScDV',
+  aviaapp: 'https://aviasales.tpk.ro/A5JgFzoU?erid=2VtzqvviSsy',
+  // Партнёры, у которых ещё нет своей кнопки, — пока WhatsApp Евгения с готовым текстом (он передаёт вручную).
+  // Появится контакт партнёра — заменить адрес здесь, все старые посты сами поведут к нему
+  ipoteka: WA('Здравствуйте! Интересует ипотека в Испании'),            // Максим — ждём его форму
+  rastamozhka: WA('Здравствуйте! Интересует растаможка авто / покупка машины'), // Дима — кнопки WhatsApp/Telegram доделать
+  investory: WA('Здравствуйте! Интересуют квартиры с жильцами и с торгов для инвестиций'), // Макс Белявский
+  oae: WA('Здравствуйте! Интересует недвижимость в ОАЭ'),
+  mebel: WA('Здравствуйте! Интересует мебель на заказ'),               // Владимир Гой
+  remont: WA('Здравствуйте! Интересует ремонт под ключ'),
+  kondicionery: WA('Здравствуйте! Интересует установка или чистка кондиционера'), // Антон Илларионов
+  legalizaciya: WA('Здравствуйте! Интересует, как законно завести деньги на испанский счёт'), // Данил
+  upravlenie: WA('Здравствуйте! Интересует управление квартирой'),      // Серёга
+  razbor: WA('Здравствуйте! Нужен разбор договора'),
+  bbva: 'https://kalmykovgroup.com/#h-bonus',
+  cheklist: 'https://t.me/kalmykov_spain_bot?start=chek_kanal',
   // 22.11.2026: платные гайды — своя ссылка на каждый язык, счётчик переходов go:gaid-<язык> в KV.
   // Пока гайды не продаются (до автономо) — ведут на страницы «скоро». Со страницей оплаты — заменить адрес здесь;
   // в платёжке тоже держать отдельный товар/цену на каждый язык, чтобы продажи считались по языкам.
