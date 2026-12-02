@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+02.12 Бары и рестораны минус 126 тысяч | https://kalmykovgroup.com/novosti/2026-12-02-bary-i-restorany-za-noyabr-otpustili-126-tysyach-rabotnikov | полная
 01.12 Пенсии правительство в отставке | https://kalmykovgroup.com/novosti/2026-12-01-pravitelstvo-v-otstavke-a-pensii-s-yanvarya-vse-ravno-podnim | полная
 01.12 IVA 10 процентов посуточная аренда | https://kalmykovgroup.com/novosti/2026-12-01-kvartira-posutochno-i-do-30-nochey-s-segodnya-dorozhe-na-10 | полная
 30.11 Euríbor ипотека плюс 90 евро | https://kalmykovgroup.com/novosti/2026-11-30-ipoteka-podorozhaet-pochti-na-90-evro-v-mesyats | полная
@@ -38,4 +39,3 @@
 16.11 Рождество 200 тысяч на работу | https://kalmykovgroup.com/novosti/2026-11-16-k-rozhdestvu-v-ispanii-naberut-200-tysyach-chelovek-na-vreme | полная
 16.11 Помидоры и ягоды дороже | https://kalmykovgroup.com/novosti/2026-11-16-pomidory-za-god-podorozhali-na-21-yagody-na-54-a-kofe-stal-d | полная
 15.11 Сбой в США права пассажиров | https://kalmykovgroup.com/novosti/2026-11-15-reys-v-ssha-otmenili-iz-za-sboya-600-ne-dadut-no-koe-chto-po | полная
-15.11 Горничные пенсия в 60 | https://kalmykovgroup.com/novosti/2026-11-15-gornichnym-v-otelyah-hotyat-dat-pensiyu-v-60-i-priznat-ih-bo | полная
