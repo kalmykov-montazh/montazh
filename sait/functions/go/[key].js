@@ -55,6 +55,7 @@ const SERVICES = {
   upravlenie: WA('Здравствуйте! Интересует управление квартирой'),      // Серёга
   razbor: WA('Здравствуйте! Нужен разбор договора'),
   bbva: 'https://kalmykovgroup.com/#h-bonus',
+  montazh: 'https://kalmykovgroup.com/montazh/',   // приложение для монтажа (Accio), реферальный код на странице
   cheklist: 'https://t.me/kalmykov_spain_bot?start=chek_kanal',
   // 22.11.2026: платные гайды — своя ссылка на каждый язык, счётчик переходов go:gaid-<язык> в KV.
   // Пока гайды не продаются (до автономо) — ведут на страницы «скоро». Со страницей оплаты — заменить адрес здесь;
