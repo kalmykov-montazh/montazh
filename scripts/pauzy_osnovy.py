@@ -31,6 +31,13 @@ while i < len(rs):
         i = j
     else:
         i += 1
+# соседние паузы, между которыми нет начала слова (шум машины посреди паузы), — одна пауза
+m = []
+for c in cuts:
+    if m and c[0] - m[-1][1] < 1.2 and not any(m[-1][1] - KEEP < s < c[0] + KEEP for s in starts):
+        m[-1] = (m[-1][0], c[1])
+    else: m.append(c)
+cuts = m
 print(f'шум {floor:.1f} дБ, голос {speech:.1f} дБ, порог {thr:.1f} дБ; пауз: {len(cuts)}')
 for c0, c1 in cuts: print(f'ПАУЗА {c0:.2f}–{c1:.2f} ({c1 - c0:.2f} с): {" ".join(w["w"] for w in W if c0 - 2 <= w["s"] <= c1 + 2)}')
 if OUT == '-' or not cuts: sys.exit(0)
