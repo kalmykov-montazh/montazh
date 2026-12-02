@@ -31,6 +31,10 @@ while i < len(rs):
         i = j
     else:
         i += 1
+# ручные места (нашла приёмка — ПАУЗА в готовом ролике): CUTS="116.5-117.2,…" на шкале основы
+import os
+if os.environ.get('CUTS'):
+    cuts = sorted(cuts + [tuple(map(float, x.split('-'))) for x in os.environ['CUTS'].split(',') if x])
 # соседние паузы, между которыми нет начала слова (шум машины посреди паузы), — одна пауза
 m = []
 for c in cuts:
