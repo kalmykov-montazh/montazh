@@ -43,6 +43,7 @@ const A = {
   bbva: '💳 Счёт в BBVA и бонус до 450 € по коду приглашения',
   cheklist: '📋 Бесплатный чек-лист: 10 пунктов до подписи договора аренды',
   razbor: '📝 Разбор договора аренды или покупки — от 50 €',
+  montazh: '🎬 Монтаж роликов через Telegram-бота — 200 бесплатных кредитов',   // 02.12.2026: Accio, реферальная страница /montazh/
 };
 
 // Круг: поездки вперемешку с партнёрами, чтобы подряд не шло 5 прокатов машин
@@ -50,7 +51,7 @@ const ROTA_KEYS = [
   'avto', 'ipoteka', 'bilety', 'cheklist', 'oteli', 'rastamozhka', 'simbye', 'yuristy', 'muzei', 'investory',
   'transfer', 'bbva', 'ekskursii', 'mebel', 'bagazh', 'strahovka', 'audiogid', 'razbor', 'vio', 'oae',
   'economybookings', 'remont', 'airalo', 'legalizaciya', 'tiqets', 'kondicionery', 'welcome', 'upravlenie',
-  'sputnik', 'aviaapp', 'qeeq', 'esim', 'autoeurope', 'getrentacar',
+  'sputnik', 'aviaapp', 'montazh', 'qeeq', 'esim', 'autoeurope', 'getrentacar',
 ];
 export const ROTA = ROTA_KEYS.map(k => [k, A[k]]);
 
@@ -70,6 +71,7 @@ const TOPIC_NEWS = [
   [/ремонт\S* (квартир|дом|жиль)|строител/, 'remont'],
   [/мебел|кухн/, 'mebel'],
   [/эмират|оаэ|дуба[йе]/, 'oae'],
+  [/монтаж|блогер|tiktok|тикток|youtube|ютуб|instagram|инстаграм|соцсет/, 'montazh'],
   [/страхов/, 'strahovka'],
   [/рейс|самол[её]т|аэропорт|авиа|лоукост|ryanair|vueling|iberia|wizz/, 'bilety'],
   [/машин|авто|водител|дтп|\bdgt\b|прав[ао]? |бензин|трасс|itv|парков/, 'avto'],
