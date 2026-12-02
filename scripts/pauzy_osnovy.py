@@ -14,9 +14,9 @@ raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', V, '-ac', '1', '-ar', str(S
 a = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
 D = len(a) / SR
 r = np.array([20 * np.log10(np.sqrt(np.mean(a[i:i + ST] ** 2)) + 1e-9) for i in range(0, len(a) - ST, ST)])
-rs = np.convolve(r, np.ones(5) / 5, mode='same')   # сглаживание 250 мс
-floor, speech = np.percentile(rs, 10), np.percentile(rs, 60)
-thr = floor + 0.35 * (speech - floor)
+rs = np.convolve(r, np.ones(7) / 7, mode='same')   # сглаживание 350 мс
+floor, speech = np.percentile(rs, 10), np.percentile(rs, 85)
+thr = floor + 0.4 * (speech - floor)
 W = json.load(open(WJ, encoding='utf-8'))
 starts = [w['s'] for w in W]
 cuts = []
