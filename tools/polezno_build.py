@@ -17,7 +17,7 @@ SITE = Path(__file__).resolve().parent.parent / 'sait'
 DIR = SITE / 'polezno'
 SRC = DIR / '_src'
 BASE = 'https://kalmykovgroup.com'
-TG_SITE = 'https://t.me/+yhlXtzU1hcU4OGNk'   # пригласительная «Сайт» канала новостей
+TG_SITE = 'https://t.me/+ulrttlJoXAM0ZWM8'   # пригласительная «Сайт — статьи» канала новостей (02.12.2026)
 MONTHS = ['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря']
 GAIDY = [  # большие гайды с PDF (раздел /gaidy/, делались вручную)
     ('/gaidy/shtrafy-v-ispanii', 'Штрафы в Испании: 15 самых частых'),

@@ -172,6 +172,10 @@ _PROMO_JS = ('<script>(function(){var P=' + __import__('json').dumps([[k, l, ICO
              'document.querySelectorAll(".ytb").forEach(function(b){b.addEventListener("click",function(){b.innerHTML=\'<iframe src="https://www.youtube-nocookie.com/embed/\'+b.dataset.id+\'?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="YouTube"></iframe>\'},{once:true})})})();</script>')
 
 
+# 02.12.2026: своя пригласительная канала экономики для статей сайта (решение Евгения)
+ECON_ART = 'https://t.me/+-fJO1lCefBRiN2Fk'
+
+
 def promo_card(key=None, label=None):
     """key задан — плашка по теме новости; нет — меняется при каждом заходе"""
     if key:
@@ -182,7 +186,7 @@ def promo_card(key=None, label=None):
 
 def help_card(wa_text, title='Нужна помощь в Испании?', tg=True):
     wa = 'https://wa.me/34624916605?text=' + _up.quote(wa_text)
-    t = (f'<a class="btn navy" href="https://t.me/+yhlXtzU1hcU4OGNk" target="_blank" rel="noopener" style="margin-top:12px">{TG}Новости Испании в Telegram</a>' if tg else '')
+    t = (f'<a class="btn navy" href="https://t.me/+ulrttlJoXAM0ZWM8" target="_blank" rel="noopener" style="margin-top:12px">{TG}Новости Испании в Telegram</a><a class="btn navy" href="https://t.me/+-fJO1lCefBRiN2Fk" target="_blank" rel="noopener" style="margin-top:8px">{TG}Экономика и цены Испании — в Telegram</a>' if tg else '')
     return (f'<div class="card help"><h2>{title}</h2><ul><li>Аренда и покупка жилья</li><li>Разбор договора удалённо</li>'
             f'<li>Проверенные юристы по ВНЖ и документам</li></ul><a class="btn blk" href="{wa}" target="_blank" rel="noopener">{WA}Написать в WhatsApp</a>{t}</div>')
 
@@ -201,7 +205,8 @@ def _with_side(s, main_start, main_end, side):
 def redesign(s):  # новость — переопределено: плашка по теме или меняющаяся
     s = s.replace('</style>', CSS + '</style>', 1)
     s = re.sub(r'<p style="margin:0 0 14px"><a class="go" href="(https://t\.me/[^"]+)"[^>]*>[^<]*</a></p>',
-               lambda m: f'<a class="btn navy" href="{m.group(1)}" target="_blank" rel="noopener">{TG}Новости Испании каждый день — в Telegram</a>', s, count=1)
+               lambda m: f'<a class="btn navy" href="{m.group(1)}" target="_blank" rel="noopener">{TG}Новости Испании каждый день — в Telegram</a>'
+                         f'<a class="btn navy" href="{ECON_ART}" target="_blank" rel="noopener">{TG}Экономика и цены Испании — в Telegram</a>', s, count=1)
     a1 = s.index('<article'); a2 = s.index('</article>') + len('</article>')
     end = s.index('<p class="note">')
     rest = s[a2:end]
@@ -240,7 +245,7 @@ def redesign_polezno(s):  # статья «Полезное» — переопр
 def redesign_index(s, kind='novosti'):  # списки — переопределено: узкий список слева, колонка справа
     s = s.replace('</style>', INDEX_CSS + CSS + '.w{max-width:1180px}.lay{grid-template-columns:minmax(0,1fr) 400px}</style>', 1)
     s = re.sub(r'<p style="margin:0 0 12px"><a class="go" href="(https://t\.me/[^"]+)"[^>]*>([^<]*)</a></p>',
-               lambda m: f'<a class="btn navy" href="{m.group(1)}" target="_blank" rel="noopener">{TG}{m.group(2)}</a>', s, count=1)
+               lambda m: f'<a class="btn navy" href="{m.group(1)}" target="_blank" rel="noopener">{TG}{m.group(2)}</a>', s, count=2)
     b = s.index('class="back"'); b = s.index('</a>', b) + len('</a>\n')
     e = max(s.rfind('<p class="muted">'), s.rfind('<p class="note">'))
     if e < b: e = s.rindex('</div></body>')
