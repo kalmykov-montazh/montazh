@@ -73,7 +73,7 @@ $('frm').addEventListener('submit',function(e){e.preventDefault();
   if(!stage)return er.textContent='Выберите этап покупки';
   if(!$('ok').checked)return er.textContent='Отметьте согласие на обработку данных';
   er.textContent='';$('go').disabled=true;$('go').textContent='Отправляю…';
-  fetch('/ipoteka/zayavka',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({name:name,mail:mail,phone:phone,how:how,tgu:tgu,stage:stage,note:$('nt').value,src:src,ok:true,website:$('ws').value})})
+  fetch('/p/ipoteka-zayavka',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({name:name,mail:mail,phone:phone,how:how,tgu:tgu,stage:stage,note:$('nt').value,src:src,ok:true,website:$('ws').value})})
   .then(function(r){if(!r.ok)throw 0;$('frm').style.display='none';$('dn').style.display='block';try{gtag('event','generate_lead',{partner:'ipoteka'})}catch(x){}})
   .catch(function(){$('go').disabled=false;$('go').textContent='Отправить заявку';er.textContent='Не отправилось, попробуйте ещё раз'});
 });
