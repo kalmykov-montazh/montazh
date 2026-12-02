@@ -15,6 +15,13 @@ try:
     if os.environ.get('SPEED'): SPEED = float(os.environ['SPEED'])
     elif os.path.exists(_nj): SPEED = float(json.load(open(_nj, encoding='utf-8')).get('speed', 1.2))
 except Exception: pass
+# 02.12.2026 (разговорные ролики в кафе): шумный фон — тишина по звуку не находится, весь ролик одним куском и паузы не режутся.
+# Порог тишины для одного ролика — поле "sil_db" в novyj/<ключ>.json (например -21) или переменная SIL_DB. Без них — как всегда -30.
+SIL_DB = -30.0
+try:
+    if os.environ.get('SIL_DB'): SIL_DB = float(os.environ['SIL_DB'])
+    elif os.path.exists(_nj): SIL_DB = float(json.load(open(_nj, encoding='utf-8')).get('sil_db', -30))
+except Exception: pass
 os.makedirs(OUT, exist_ok=True)
 W, H = 1080, 1920
 FONT = 'Inter Black'
@@ -44,7 +51,7 @@ GRADE = os.environ.get('GRADE', '')   # без добавленной сочно
 TM = TM + GRADE
 
 # 1. паузы по звуку
-log = subprocess.run(['ffmpeg', '-i', wav, '-af', 'silencedetect=noise=-30dB:d=0.22', '-f', 'null', '-'],
+log = subprocess.run(['ffmpeg', '-i', wav, '-af', f'silencedetect=noise={SIL_DB:g}dB:d=0.22', '-f', 'null', '-'],
                      capture_output=True, text=True).stderr
 starts = [float(x) for x in re.findall(r'silence_start: ([\d.]+)', log)]
 ends = [float(x) for x in re.findall(r'silence_end: ([\d.]+)', log)]
