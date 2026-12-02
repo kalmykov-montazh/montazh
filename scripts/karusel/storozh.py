@@ -138,6 +138,9 @@ for name in [x.rstrip('/') for x in rc('lsf', '--dirs-only', ROOT, check=False).
         res = json.loads(rc('cat', f'{F}/_отправлено.json'))
     except Exception:
         continue
+    if not cfg.get('at'):                                   # 02.12.2026: папка без времени не ломает весь обход
+        print(name, 'карусель: нет времени выхода (at) — пропускаю')
+        continue
     at = datetime.datetime.fromisoformat(cfg['at'])
     if not (datetime.timedelta(0) < now - at < datetime.timedelta(hours=48)):
         continue
