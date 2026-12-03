@@ -21,6 +21,7 @@ const P = {
   razbor:  { text: '📝 Разбор договора до подписи — 50 €', callback_data: 'razbor' },
   yuristy: { text: '⚖️ Юрист: бесплатная консультация', url: SITE + '/yuristy/zayavka/?src=bot' },
   ipoteka: { text: '🏦 Ипотека: бесплатная оценка', url: SITE + '/ipoteka/?src=bot' },
+  rastamozhka: { text: '🚙 Растаможка и авто: оставить заявку', url: SITE + '/rastamozhka/?src=bot' }, // 03.12.2026 Дмитрий Поплавский
   bbva:    { text: '💳 Счёт BBVA с бонусом до 450 €', url: SITE + '/go/bbva?src=bot' },
   avto:    { text: '🚗 Аренда авто без депозита', url: SITE + '/go/avto?src=bot' },
   esim:    { text: '📶 Интернет в поездке (eSIM)', url: SITE + '/go/simbye?src=bot' },
@@ -32,7 +33,7 @@ const BY_GUIDE = {
   chek: ['razbor', 'realty'], chekua: ['razbor', 'realty'], lovushki: ['razbor', 'realty'], otkazy: ['razbor', 'realty'], klimat: ['realty', 'yuristy'],
   zadatok: ['ipoteka', 'yuristy'], vnzh: ['yuristy', 'bbva'], shtrafy: ['avto', 'yuristy'],
 };
-const BY_SEG = { rent: ['razbor', 'realty'], buy: ['ipoteka', 'yuristy'], move: ['yuristy', 'bbva'], live: ['bbva', 'yuristy'], trip: ['avto', 'esim'] };
+const BY_SEG = { rent: ['razbor', 'realty'], buy: ['ipoteka', 'yuristy'], move: ['yuristy', 'bbva', 'rastamozhka'], live: ['bbva', 'yuristy', 'rastamozhka'], trip: ['avto', 'esim'] };
 
 export function partnerRows(keys) { return (keys || []).filter(k => P[k]).map(k => [P[k]]); }
 export function guideRows(key) { return partnerRows(BY_GUIDE[key]); }
