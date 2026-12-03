@@ -1,8 +1,9 @@
 import { PARTNERS, nextNumber, logLead } from '../../_kg/partners.js';
+import { segQuestion, segAnswer, guideRows, shareRow, humanRow, RAZBOR_TEXT, HUMAN_TEXT } from '../../_kg/botplus.js'; // 03.12.2026: доработка бота
 // Публичный бот: выдаёт PDF-шпаргалки с сайта и запоминает людей (лиды).
 // Переменные в Cloudflare Pages: TG_TOKEN (секрет, вносит Евгений), ADMIN_USERNAME (Kalmykov_broker). Секрет вебхука выводится из токена.
 // Хранилище KV с привязкой BOT_KV.
-const GUIDES = {
+export const GUIDES = {
   chek:     { slug: 'chek-list-arenda', title: 'Чек-лист: 10 пунктов проверить до подписи договора аренды', rent: true, nopage: true, btn: '✅ Чек-лист: 10 пунктов до подписи договора' },
   chekua:   { slug: 'chek-list-arenda-ua', title: 'Чек-лист: 10 пунктів перевірити до підпису договору оренди', rent: true, nopage: true, ua: true, hidden: true },
   shtrafy:  { slug: 'shtrafy-v-ispanii', title: 'Штрафы в Испании: 15 самых частых для приезжих', rent: false },
@@ -14,7 +15,7 @@ const GUIDES = {
 };
 const SITE = 'https://kalmykovgroup.com';
 // Прогрев (решение Евгения 18.11.2026): сразу после PDF — следующая шпаргалка по теме первой кнопкой
-const NEXT = { chek: 'lovushki', lovushki: 'chek', otkazy: 'chek', klimat: 'otkazy', shtrafy: 'vnzh', vnzh: 'shtrafy' };
+export const NEXT = { chek: 'lovushki', lovushki: 'chek', otkazy: 'chek', klimat: 'otkazy', shtrafy: 'vnzh', vnzh: 'shtrafy' };
 
 const MENU = Object.entries(GUIDES).filter(([k, g]) => !g.hidden).map(([k, g]) => [{ text: g.btn || g.title, callback_data: 'g:' + k }]).concat([[{ text: '📰 Новости и законы Испании — каждый день', url: 'https://t.me/+DF-daga43CM5MzVk' }], [{ text: '💶 Экономика и цены Испании — каждый день', url: 'https://t.me/+mycffc-5M0Q4MTlk' }]]);
 
@@ -30,7 +31,7 @@ async function tg(env, method, body) {
   return r.json();
 }
 
-async function sendGuide(env, chat, key) {
+async function sendGuide(env, chat, key, u) {
   const g = GUIDES[key];
   if (!g) return sendMenu(env, chat);
   if (g.text) { await tg(env, 'sendMessage', { chat_id: chat, text: g.text }); } else
@@ -45,8 +46,10 @@ async function sendGuide(env, chat, key) {
   const news = g.ua ? '\n\nНовини та закони Іспанії щодня — в каналі https://t.me/+DF-daga43CM5MzVk\nЕкономіка й ціни Іспанії — в каналі https://t.me/+mycffc-5M0Q4MTlk' : '\n\nНовости и законы Испании каждый день — в канале https://t.me/+DF-daga43CM5MzVk\nЭкономика и цены Испании — в канале https://t.me/+mycffc-5M0Q4MTlk';  // 02.12.2026: оба канала на равных
   await tg(env, 'sendMessage', {
     chat_id: chat, text: extra + news + (NEXT[key] ? `\n\nСледом пригодится: «${GUIDES[NEXT[key]].btn || GUIDES[NEXT[key]].title}»` : '') + '\n\nДругие шпаргалки — по кнопкам ниже',
-    reply_markup: { inline_keyboard: NEXT[key] ? [[{ text: '👉 ' + (GUIDES[NEXT[key]].btn || GUIDES[NEXT[key]].title), callback_data: 'g:' + NEXT[key] }]].concat(MENU) : MENU },
+    reply_markup: { inline_keyboard: (NEXT[key] ? [[{ text: '👉 ' + (GUIDES[NEXT[key]].btn || GUIDES[NEXT[key]].title), callback_data: 'g:' + NEXT[key] }]] : []).concat(g.ua ? [] : guideRows(key), MENU, u ? [shareRow(u.id, key)] : [], [humanRow()]) },
   });
+  // 03.12.2026: первый раз — вопрос «Вы сейчас…», дальше шпаргалки и партнёры под человека
+  if (u && !u.seg && !u.segq && !g.ua) { await tg(env, 'sendMessage', Object.assign({ chat_id: chat }, segQuestion())); u.segq = 1; if (env.BOT_KV) await env.BOT_KV.put('u:' + u.id, JSON.stringify(u)); }
 }
 
 async function sendMenu(env, chat) {
@@ -67,6 +70,8 @@ async function remember(env, from, key, src) {
   if (src && !u.src) u.src = src; // откуда пришёл впервые: site, ig, fb, tt, yt…
   // Прогрев: через 7 дней после первой шпаргалки про аренду — одно сообщение (отправляет /tg/drip)
   if (key && GUIDES[key] && GUIDES[key].rent && !GUIDES[key].ua && !u.d7) u.d7 = Date.now() + 7 * 864e5;
+  // 03.12.2026: цепочка — через 1 день следующая шпаргалка, через 3 дня предложение по теме (/tg/drip)
+  if (key && GUIDES[key] && !GUIDES[key].ua && !u.c1) { u.c1 = Date.now() + 864e5; u.c3 = Date.now() + 3 * 864e5; }
   u.last = now;
   await env.BOT_KV.put('u:' + id, JSON.stringify(u));
   // Евгению — уведомление о каждом новом человеке
@@ -74,6 +79,9 @@ async function remember(env, from, key, src) {
     const admin = await env.BOT_KV.get('admin');
     if (admin) await tg(env, 'sendMessage', { chat_id: admin, text: `🆕 Новый в боте: ${u.name}${u.username ? ' @' + u.username : ''}, взял: ${key || 'меню'}${src ? ', откуда: ' + src : ''}` });
   }
+  // 03.12.2026: пришёл по ссылке друга (?start=…_ref<id>) — счётчик приглашённых
+  if (!old && src && /^ref\d+$/.test(src) && src.slice(3) !== id) { const rk = 'ref:' + src.slice(3); await env.BOT_KV.put(rk, String(Number(await env.BOT_KV.get(rk) || 0) + 1)); }
+  return u;
 }
 
 
@@ -138,19 +146,22 @@ export async function onRequestPost({ request, env }) {
       else if (text.startsWith('/start')) {
         // ?start=<ключ>_<метка источника>, например chek_site, shtrafy_ig
         const [key = '', src = ''] = (text.split(' ')[1] || '').split('_');
-        await remember(env, m.from, key, src);
-        if (GUIDES[key]) await sendGuide(env, chat, key); else await sendMenu(env, chat);
+        const u = await remember(env, m.from, key, src);
+        if (GUIDES[key]) await sendGuide(env, chat, key, u); else { await sendMenu(env, chat); if (u && !u.seg && !u.segq) { await tg(env, 'sendMessage', Object.assign({ chat_id: chat }, segQuestion())); u.segq = 1; await env.BOT_KV.put('u:' + u.id, JSON.stringify(u)); } }
       } else if (text === '/partners' && m.from && m.from.username === env.ADMIN_USERNAME) {
         const lines = [];
         for (const k of Object.keys(PARTNERS)) { const c = await env.BOT_KV.get('pchat3:' + k); lines.push(`${PARTNERS[k].topic} (${PARTNERS[k].who}): ${c ? 'подключён, чат ' + c : 'не подключён'}`); }
         await tg(env, 'sendMessage', { chat_id: chat, text: lines.join('\n') });
+      } else if ((text === '/digest_on' || text === '/digest_off') && m.from && m.from.username === env.ADMIN_USERNAME) {
+        await env.BOT_KV.put('digest_on', text === '/digest_on' ? '1' : '0');
+        await tg(env, 'sendMessage', { chat_id: chat, text: text === '/digest_on' ? 'Новости недели будут уходить всем по воскресеньям' : 'Новости недели — только вам превью' });
       } else if (text === '/stat' && m.from && m.from.username === env.ADMIN_USERNAME) {
         const list = await env.BOT_KV.list({ prefix: 'u:' });
-        const cnt = {}, srcs = {};
-        for (const k of list.keys) { const u = await env.BOT_KV.get(k.name, 'json'); (u.guides.length ? u.guides : ['меню']).forEach(g => cnt[g] = (cnt[g] || 0) + 1); const sr = u.src || 'без метки'; srcs[sr] = (srcs[sr] || 0) + 1; }
+        const cnt = {}, srcs = {}, segs = {};
+        for (const k of list.keys) { const u = await env.BOT_KV.get(k.name, 'json'); (u.guides.length ? u.guides : ['меню']).forEach(g => cnt[g] = (cnt[g] || 0) + 1); const sr = u.src || 'без метки'; srcs[sr] = (srcs[sr] || 0) + 1; const sg = u.seg || 'не ответил'; segs[sg] = (segs[sg] || 0) + 1; }
         const dl = {};
         for (const k of Object.keys(GUIDES)) dl[k] = (await env.BOT_KV.get('dl:' + k)) || 0;
-        await tg(env, 'sendMessage', { chat_id: chat, text: `Людей в боте: ${list.keys.length}\nПо шпаргалкам: ${JSON.stringify(cnt)}\nОткуда пришли: ${JSON.stringify(srcs)}\nСкачали с сайта без бота: ${JSON.stringify(dl)}` });
+        await tg(env, 'sendMessage', { chat_id: chat, text: `Людей в боте: ${list.keys.length}\nПо шпаргалкам: ${JSON.stringify(cnt)}\nОткуда пришли: ${JSON.stringify(srcs)}\nКто они: ${JSON.stringify(segs)}\nСкачали с сайта без бота: ${JSON.stringify(dl)}` });
       } else {
         // Любое сообщение человека — Евгению, чтобы ответил сам
         const admin = env.BOT_KV && await env.BOT_KV.get('admin');
@@ -159,10 +170,32 @@ export async function onRequestPost({ request, env }) {
         if (String(chat) !== admin) await tg(env, 'sendMessage', { chat_id: chat, text: 'Получил, отвечу лично. А пока шпаргалки — по кнопкам', reply_markup: { inline_keyboard: MENU } });
       }
     } else if (up.callback_query) {
-      const q = up.callback_query, key = (q.data || '').replace('g:', '');
+      const q = up.callback_query, data = q.data || '', qc = q.message.chat.id;
       await tg(env, 'answerCallbackQuery', { callback_query_id: q.id });
-      await remember(env, q.from, key);
-      await sendGuide(env, q.message.chat.id, key);
+      const admin = env.BOT_KV && await env.BOT_KV.get('admin');
+      const who = [q.from.first_name, q.from.last_name].filter(Boolean).join(' ') + (q.from.username ? ' @' + q.from.username : '');
+      if (data.startsWith('seg:')) {
+        // 03.12.2026: ответ на «Вы сейчас…»
+        const seg = data.slice(4), u = await remember(env, q.from, '');
+        if (u && env.BOT_KV) { u.seg = seg; await env.BOT_KV.put('u:' + u.id, JSON.stringify(u)); }
+        const a = segAnswer(seg, GUIDES); if (a) await tg(env, 'sendMessage', Object.assign({ chat_id: qc }, a));
+      } else if (data === 'razbor') {
+        await remember(env, q.from, '');
+        await tg(env, 'sendMessage', { chat_id: qc, text: RAZBOR_TEXT });
+        if (admin) await tg(env, 'sendMessage', { chat_id: admin, text: `📝 Интересуется разбором договора: ${who}` });
+      } else if (data === 'human') {
+        await remember(env, q.from, '');
+        await tg(env, 'sendMessage', { chat_id: qc, text: HUMAN_TEXT });
+        if (admin) await tg(env, 'sendMessage', Object.assign({ chat_id: admin, text: `🙋 Просит живого человека: ${who}` }, q.from.username ? { reply_markup: { inline_keyboard: [[{ text: 'Написать', url: 'https://t.me/' + q.from.username }]] } } : {}));
+      } else if (data === 'stop') {
+        const u = await remember(env, q.from, '');
+        if (u && env.BOT_KV) { u.stop = true; await env.BOT_KV.put('u:' + u.id, JSON.stringify(u)); }
+        await tg(env, 'sendMessage', { chat_id: qc, text: 'Хорошо, новости недели больше не пришлю. Шпаргалки — по-прежнему по кнопкам', reply_markup: { inline_keyboard: MENU } });
+      } else {
+        const key = data.replace('g:', '');
+        const u = await remember(env, q.from, key);
+        await sendGuide(env, qc, key, u);
+      }
     }
   } catch (e) { /* не роняем вебхук, Telegram иначе будет повторять */ }
   return new Response('ok');
