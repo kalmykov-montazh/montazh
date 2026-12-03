@@ -48,6 +48,19 @@ export const PARTNERS = {
       es: '¡Hola, Maxim! Me interesa una hipoteca. Solicitud {num}',
     },
   },
+  // 03.12.2026: растаможка и авто — Дмитрий Поплавский (партнёр, НЕ брат Евгения). Заявки через форму kalmykovgroup.com/rastamozhka/
+  // (functions/p/rastamozhka-zayavka.js) в таблицу «Заявки — Растаможка и авто (Дмитрий)»; здесь — номер АВТ-N и подключение к боту (start=reg_rastamozhka)
+  rastamozhka: {
+    prefix: 'АВТ', who: 'Дмитрий', topic: 'растаможка и авто',
+    wa: '380503950035',                      // телефон Дмитрия (Telegram @Dima_Odessa)
+    tg: 'https://t.me/Dima_Odessa',
+    wat: {
+      ru: 'Здравствуйте, Дмитрий! Интересует растаможка / авто. Заявка {num}',
+      ua: 'Добрий день, Дмитре! Цікавить розмитнення / авто. Заявка {num}',
+      en: 'Hello Dmitry! I am interested in car customs / car services. Request {num}',
+      es: '¡Hola, Dmitry! Me interesa la matriculación / servicios de coche. Solicitud {num}',
+    },
+  },
 };
 
 export async function nextNumber(env, key) {
