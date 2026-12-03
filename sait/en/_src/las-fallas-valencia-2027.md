@@ -7,6 +7,8 @@ alt_es: fallas-2027-donde-alojarse
 ---
 Las Fallas is Valencia's biggest festival and one of the most spectacular in Europe. Every year in March the city fills with giant sculptures, fireworks and parades, and on the last night almost all of them are burned.
 
+How the festival works, from ninots and the mascletà to why everything burns, is explained in our guide [What is Las Fallas](/en/guides/what-are-las-fallas-valencia-explained).
+
 ## When is Fallas 2027
 
 The main days are **15 to 19 March 2027**, with events throughout the first weeks of March.

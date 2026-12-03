@@ -7,6 +7,8 @@ alt_en: las-fallas-valencia-2027
 ---
 Cada marzo Valencia se llena de pólvora, música y monumentos de cartón de varios pisos de altura que la última noche arden en plena calle. Son las Fallas, y en 2027 la noche final cae en **viernes, 19 de marzo**.
 
+Cómo funciona la fiesta, de los ninots y la mascletà a por qué se quema todo, lo explicamos en [qué son las Fallas de Valencia](/es/guias/que-son-las-fallas-de-valencia).
+
 ## Fechas clave de 2027
 
 - **1–19 de marzo**: todos los días a las 14:00, **mascletà** en la Plaza del Ayuntamiento. No son fuegos para mirar: es un estruendo rítmico que se siente en el pecho.
