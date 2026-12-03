@@ -1,6 +1,8 @@
 // /tg/drip — прогрев людей в боте. Вызывает задача GitHub novosti-sait.yml каждые ~20 минут.
 // Шлёт одно сообщение через 7 дней после первой шпаргалки про аренду (поле u.d7 ставит webhook.js).
 // Решение Евгения 18.11.2026: через неделю — предложение разбора договора. Пишем только с 10:00 до 20:00 по Мадриду.
+import { GUIDES, NEXT } from './webhook.js';
+import { chainStep1, chainStep3, digestText, digestKeyboard, weekId } from '../../_kg/botplus.js'; // 03.12.2026: цепочка 1 и 3 день, новости недели
 const DAY7_ON = true; // «да» Евгения 18.11.2026 01:29
 const TEXT7 = [
   'Добрый день! Неделю назад вы брали у меня чек-лист по аренде',
@@ -21,11 +23,32 @@ export async function onRequestGet({ env }) {
   if (!DAY7_ON) return new Response('day7 off');
   if (h < 10 || h >= 20) return new Response('quiet hours');
   const now = Date.now(); let sent = 0, cursor;
+  const wd = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Madrid', weekday: 'short' }).format(new Date());
+  const wk = weekId(), admin = await env.BOT_KV.get('admin'), digestAll = (await env.BOT_KV.get('digest_on')) === '1';
+  const digest = (wd === 'Sun' && h >= 12) ? await digestText() : null;
   do {
     const list = await env.BOT_KV.list({ prefix: 'u:', cursor });
     for (const k of list.keys) {
       const u = await env.BOT_KV.get(k.name, 'json');
-      if (!u || !u.d7 || u.d7done || u.d7 > now) continue;
+      if (!u) continue;
+      // 03.12.2026: цепочка — день 1 (следующая шпаргалка) и день 3 (предложение по теме)
+      for (const [f, step] of [['c1', chainStep1], ['c3', chainStep3]]) {
+        if (sent >= 25 || !u[f] || u[f + 'done'] || u[f] > now) continue;
+        if (now - u[f] > 3 * 864e5) { u[f + 'done'] = 'просрочено'; await env.BOT_KV.put(k.name, JSON.stringify(u)); continue; }
+        const msg = f === 'c1' ? chainStep1(u, GUIDES, NEXT) : chainStep3(u);
+        if (!msg) { u[f + 'done'] = 'нечего'; await env.BOT_KV.put(k.name, JSON.stringify(u)); continue; }
+        const rr = await tg(env, 'sendMessage', Object.assign({ chat_id: u.id }, msg));
+        u[f + 'done'] = rr.ok ? new Date().toISOString() : 'ошибка: ' + (rr.description || '');
+        await env.BOT_KV.put(k.name, JSON.stringify(u));
+        if (rr.ok) sent++;
+      }
+      // новости недели: воскресенье 12–19 по Мадриду
+      if (digest && sent < 25 && !u.stop && u.dg !== wk && (digestAll || String(u.id) === admin)) {
+        const rr = await tg(env, 'sendMessage', { chat_id: u.id, text: digestAll ? digest : 'ПРЕВЬЮ новостей недели (сейчас уходит только вам; всем — команда /digest_on)\n\n' + digest, reply_markup: digestKeyboard(), disable_web_page_preview: true });
+        u.dg = wk; await env.BOT_KV.put(k.name, JSON.stringify(u)); if (rr.ok) sent++;
+      }
+      if (u.d7 && !u.d7done && u.c3done && !String(u.c3done).startsWith('ошибка') && u.c3done !== 'просрочено') { u.d7done = 'заменён цепочкой 03.12'; await env.BOT_KV.put(k.name, JSON.stringify(u)); }
+      if (!u.d7 || u.d7done || u.d7 > now) continue;
       if (now - u.d7 > 14 * 864e5) { u.d7done = 'просрочено'; await env.BOT_KV.put(k.name, JSON.stringify(u)); continue; }
       const r = await tg(env, 'sendMessage', { chat_id: u.id, text: TEXT7 });
       u.d7done = r.ok ? new Date().toISOString() : 'ошибка: ' + (r.description || '');
