@@ -25,7 +25,10 @@ export async function onRequestGet({ env }) {
   const now = Date.now(); let sent = 0, cursor;
   const wd = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Madrid', weekday: 'short' }).format(new Date());
   const wk = weekId(), admin = await env.BOT_KV.get('admin'), digestAll = (await env.BOT_KV.get('digest_on')) === '1';
-  const digest = (wd === 'Sun' && h >= 12) ? await digestText() : null;
+  // 03.12.2026 (Евгений: «пару раз в месяц»): 1-е воскресенье месяца — 3 новости, 3-е воскресенье — полезное и предложение по теме человека
+  const dom = Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Madrid', day: 'numeric' }).format(new Date()));
+  const kind = (wd === 'Sun' && h >= 12) ? (dom <= 7 ? 'news' : (dom >= 15 && dom <= 21 ? 'offer' : '')) : '';
+  const digest = kind === 'news' ? await digestText() : null;
   do {
     const list = await env.BOT_KV.list({ prefix: 'u:', cursor });
     for (const k of list.keys) {
@@ -42,10 +45,16 @@ export async function onRequestGet({ env }) {
         await env.BOT_KV.put(k.name, JSON.stringify(u));
         if (rr.ok) sent++;
       }
-      // новости недели: воскресенье 12–19 по Мадриду
-      if (digest && sent < 25 && !u.stop && u.dg !== wk && (digestAll || String(u.id) === admin)) {
-        const rr = await tg(env, 'sendMessage', { chat_id: u.id, text: digestAll ? digest : 'ПРЕВЬЮ новостей недели (сейчас уходит только вам; всем — команда /digest_on)\n\n' + digest, reply_markup: digestKeyboard(), disable_web_page_preview: true });
-        u.dg = wk; await env.BOT_KV.put(k.name, JSON.stringify(u)); if (rr.ok) sent++;
+      // касание 2 раза в месяц (воскресенье после 12:00 по Мадриду): пока нет /digest_on — только превью Евгению
+      if (kind && sent < 25 && !u.stop && u.dg !== wk && (digestAll || String(u.id) === admin)) {
+        let msg = null;
+        if (kind === 'news' && digest) msg = { text: digest, reply_markup: digestKeyboard(), disable_web_page_preview: true };
+        if (kind === 'offer') { msg = chainStep3(u); msg.text = msg.text.replace('Добрый день! ', 'Добрый день! Пара полезных вещей на этот месяц. '); msg.reply_markup.inline_keyboard.push([{ text: '🔕 Не присылать подборки', callback_data: 'stop' }]); }
+        if (msg) {
+          if (!digestAll) msg.text = 'ПРЕВЬЮ (сейчас уходит только вам; всем — команда /digest_on)\n\n' + msg.text;
+          const rr = await tg(env, 'sendMessage', Object.assign({ chat_id: u.id }, msg)); if (rr.ok) sent++;
+        }
+        u.dg = wk; await env.BOT_KV.put(k.name, JSON.stringify(u));
       }
       if (u.d7 && !u.d7done && u.c3done && !String(u.c3done).startsWith('ошибка') && u.c3done !== 'просрочено') { u.d7done = 'заменён цепочкой 03.12'; await env.BOT_KV.put(k.name, JSON.stringify(u)); }
       if (!u.d7 || u.d7done || u.d7 > now) continue;
