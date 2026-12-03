@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+03.12 Срок на операцию по закону | https://kalmykovgroup.com/novosti/2026-12-03-u-ocheredi-na-operatsiyu-est-predelnyy-srok-i-o-nem-malo-kto | полная
 03.12 Бензин минус 6 центов | https://kalmykovgroup.com/novosti/2026-12-03-litr-benzina-za-nedelyu-podeshevel-na-6-tsentov-uzhe-1-497 | коротко
 03.12 Новая аренда плюс 6 процентов | https://kalmykovgroup.com/novosti/2026-12-03-snyat-novuyu-kvartiru-za-god-stalo-dorozhe-na-6 | полная
 02.12 Очередь на операцию 900 тысяч | https://kalmykovgroup.com/novosti/2026-12-02-ochered-na-operatsiyu-v-ispanii-vyrosla-pochti-do-900-tysyac | полная
@@ -38,4 +39,3 @@
 18.11 Пенсии взносы не успевают | https://kalmykovgroup.com/novosti/2026-11-18-pensii-s-yanvarya-podnimut-a-vznosy-za-nimi-ne-uspevayut | полная
 18.11 Один родитель двое детей многодетная | https://kalmykovgroup.com/novosti/2026-11-18-odin-roditel-i-dvoe-detey-teper-mnogodetnaya-semya | полная
 17.11 Минималка 1286 евро | https://kalmykovgroup.com/novosti/2026-11-17-minimalka-s-yanvarya-1-286-evro-eto-plyus-65-evro-v-kazhduyu | полная
-17.11 Железная дорога бастует сегодня | https://kalmykovgroup.com/novosti/2026-11-17-zheleznaya-doroga-bastuet-do-polunochi-vot-chto-segodnya-hod | полная
