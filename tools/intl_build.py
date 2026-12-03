@@ -422,6 +422,23 @@ def list_page(lang, items):
             f'<div class="topbar"><a href="/{lang}/" >{u["home"]}</a>{langsw(lang, alts)}</div>'
             f'<section class="art"><h1>{u["arts_h"]}</h1>{alist(lang, items)}</section>' + foot(lang) + '</div></body></html>\n')
 
+# 03.12.2026: «Проверенные специалисты» на EN/ES — юристы и ипотечный брокер (Максим работает с испано- и англоязычными)
+SPEC = {
+ 'en': ('Trusted specialists', 'Mortgage broker', 'FREE ASSESSMENT', 'Mortgage in Spain',
+        'For residents and non-residents. Compares offers from several banks and takes you all the way to the notary',
+        ['Banks compared', 'Non-residents, Digital Nomad', 'Already refused by a bank', 'Financing up to 90–100%'], 'Send a request →', '/en/mortgage/'),
+ 'es': ('Especialistas de confianza', 'Bróker hipotecario', 'ESTUDIO GRATIS', 'Hipoteca en España',
+        'Para residentes y no residentes. Compara ofertas de varios bancos y te acompaña hasta el notario',
+        ['Comparativa de bancos', 'No residentes, Nómada Digital', 'Si un banco ya te la denegó', 'Financiación hasta el 90–100 %'], 'Enviar solicitud →', '/es/hipoteca/'),
+}
+def specialists(lang):
+    h, k, f, t, p, chips, b, url = SPEC[lang]
+    import yuristy_build
+    card = (f'<a class="sp" href="{url}?src=main"><span class="spk">{k}</span><b class="spf">{f}</b><b class="sph">{t}</b>'
+            f'<span class="spp">{p}</span><span class="spc">' + ''.join(f'<i>{c}</i>' for c in chips) + f'</span><span class="spb">{b}</span></a>')
+    return (f'<section class="pz pzup" aria-labelledby="h-pz"><h2 class="pzh" id="h-pz">{h}</h2><div class="tw">'
+            + yuristy_build.insert('<!--lw--><!--/lw-->', lang) + f'<div class="spg">{card}</div></div></section>')
+
 def home_page(lang, items):
     u = UI[lang]
     styles, links, trip, flf = home_assets()
@@ -436,7 +453,7 @@ def home_page(lang, items):
             f'<div class="cover">{langsw(lang, alts)}<img src="/cover.jpg" alt="Costa Blanca"></div>'
             f'<div class="profile"><img class="avatar" src="/photo.jpeg" alt="{u["name"]}"><div class="who"><h1>{u["name"]}</h1>'
             f'<p class="path"><b class="brand">Kalmykov Group</b> · {u["tagline"]}</p><p class="subs">{u["subs"]}</p></div></div></div>'
-            + tb
+            + specialists(lang) + tb
             + (f'<div class="teaser"><b>{u["teaser_h"]}</b>{u["teaser"]}</div>' if u.get('teaser_h') else '')
             + f'<section class="art" id="guides"><h2 style="margin-top:0">{u["arts_h"]}</h2>{alist(lang, guides, 8)}<p style="margin:12px 0 0"><a href="/{lang}/{u["art"]}/" style="font-weight:700">{u["all_arts"]}</a></p></section>'
             + (f'<section class="art"><h2 style="margin-top:0">{u["news_h"]}</h2>{alist(lang, news, 5)}</section>' if news else '')
@@ -516,7 +533,7 @@ def main():
         (d / 'legal.html').write_text(legal_page(lang), encoding='utf-8')
         urls += [(f'/{lang}/', TODAY), (f'/{lang}/{UI[lang]["art"]}/', TODAY)]
         report.append(f'{lang}: {len(items)} статей' + (f', без перевода в блоке «Поездки»: {miss}' if miss else ''))
-    urls += [('/en/lawyers/', TODAY), ('/es/abogados/', TODAY)]  # 26.11.2026: страницы юристов (tools/yuristy_build.py)
+    urls += [('/en/lawyers/', TODAY), ('/es/abogados/', TODAY), ('/en/mortgage/', TODAY), ('/es/hipoteca/', TODAY)]  # 26.11.2026: страницы юристов (tools/yuristy_build.py)
     update_sitemap(urls)
     print('; '.join(report))
     print('ссылки EN/ES:', relink_all())
@@ -525,6 +542,7 @@ def main():
     except Exception as e: print('beacon:', e)
     try:  # 26.11.2026: кнопка «Наверх» на всех страницах (tools/naverh.py)
         import yuristy_build; yuristy_build.main()
+        import ipoteka_build; ipoteka_build.main()   # 03.12.2026: форма ипотеки на UA/EN/ES
         import naverh; print('наверх:', naverh.add_all())
         import ga; print('аналитика:', ga.add_all())   # 26.11.2026: Google Analytics + согласие на cookie (tools/ga.py)
     except Exception as e: print('naverh:', e)
