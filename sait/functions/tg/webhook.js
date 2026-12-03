@@ -157,11 +157,11 @@ export async function onRequestPost({ request, env }) {
         await tg(env, 'sendMessage', { chat_id: chat, text: text === '/digest_on' ? 'Новости недели будут уходить всем по воскресеньям' : 'Новости недели — только вам превью' });
       } else if (text === '/stat' && m.from && m.from.username === env.ADMIN_USERNAME) {
         const list = await env.BOT_KV.list({ prefix: 'u:' });
-        const cnt = {}, srcs = {}, segs = {};
-        for (const k of list.keys) { const u = await env.BOT_KV.get(k.name, 'json'); (u.guides.length ? u.guides : ['меню']).forEach(g => cnt[g] = (cnt[g] || 0) + 1); const sr = u.src || 'без метки'; srcs[sr] = (srcs[sr] || 0) + 1; const sg = u.seg || 'не ответил'; segs[sg] = (segs[sg] || 0) + 1; }
+        const cnt = {}, srcs = {}, segs = {}; let blocked = 0, stopped = 0;
+        for (const k of list.keys) { const u = await env.BOT_KV.get(k.name, 'json'); (u.guides.length ? u.guides : ['меню']).forEach(g => cnt[g] = (cnt[g] || 0) + 1); const sr = u.src || 'без метки'; srcs[sr] = (srcs[sr] || 0) + 1; const sg = u.seg || 'не ответил'; segs[sg] = (segs[sg] || 0) + 1; if (u.stop) stopped++; if (['c1done', 'c3done', 'd7done'].some(f => /blocked|deactivated|not found/i.test(String(u[f] || '')))) blocked++; }
         const dl = {};
         for (const k of Object.keys(GUIDES)) dl[k] = (await env.BOT_KV.get('dl:' + k)) || 0;
-        await tg(env, 'sendMessage', { chat_id: chat, text: `Людей в боте: ${list.keys.length}\nПо шпаргалкам: ${JSON.stringify(cnt)}\nОткуда пришли: ${JSON.stringify(srcs)}\nКто они: ${JSON.stringify(segs)}\nСкачали с сайта без бота: ${JSON.stringify(dl)}` });
+        await tg(env, 'sendMessage', { chat_id: chat, text: `Людей в боте: ${list.keys.length}\nПо шпаргалкам: ${JSON.stringify(cnt)}\nОткуда пришли: ${JSON.stringify(srcs)}\nКто они: ${JSON.stringify(segs)}\nУдалили бот (видно, когда бот пытался написать): ${blocked}\nОтписались от подборок: ${stopped}\nСкачали с сайта без бота: ${JSON.stringify(dl)}` });
       } else {
         // Любое сообщение человека — Евгению, чтобы ответил сам
         const admin = env.BOT_KV && await env.BOT_KV.get('admin');
