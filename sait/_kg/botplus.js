@@ -1,0 +1,106 @@
+// Бот @kalmykov_spain_bot — доработка 03.12.2026 (Евгений: «делаем всё»).
+// 1) вопрос «Вы сейчас…» после первой шпаргалки → свой набор шпаргалок и партнёров
+// 2) цепочка: через 1 день следующая шпаргалка, через 3 дня предложение по теме (шлёт /tg/drip)
+// 3) под шпаргалками — кнопки партнёров по теме
+// 4) «Нужен живой человек» — уведомление Евгению с контактом
+// 5) «Переслать другу» — своя ссылка ?start=<шпаргалка>_ref<id>, счётчик приглашённых
+// 6) раз в неделю (вс) — 3 новости недели с сайта; пока Евгений не скажет /digest_on, приходит только ему превью
+const SITE = 'https://kalmykovgroup.com';
+const BOT = 'kalmykov_spain_bot';
+
+export const SEGS = {
+  rent: { btn: '🔑 Снимаю жильё', guides: ['lovushki', 'otkazy', 'chek'] },
+  buy:  { btn: '🏠 Покупаю жильё', guides: ['zadatok'] },
+  move: { btn: '✈️ Только переезжаю', guides: ['vnzh', 'klimat'] },
+  live: { btn: '🇪🇸 Уже живу в Испании', guides: ['shtrafy', 'vnzh'] },
+  trip: { btn: '🧳 Путешествую по Испании', guides: ['shtrafy'] },
+};
+
+// Кнопки партнёров (ссылки через /go/ — со счётчиком переходов)
+const P = {
+  razbor:  { text: '📝 Разбор договора до подписи — 50 €', callback_data: 'razbor' },
+  yuristy: { text: '⚖️ Юрист: бесплатная консультация', url: SITE + '/yuristy/zayavka/?src=bot' },
+  ipoteka: { text: '🏦 Ипотека: бесплатная оценка', url: SITE + '/ipoteka/?src=bot' },
+  bbva:    { text: '💳 Счёт BBVA с бонусом до 450 €', url: SITE + '/go/bbva?src=bot' },
+  avto:    { text: '🚗 Аренда авто без депозита', url: SITE + '/go/avto?src=bot' },
+  esim:    { text: '📶 Интернет в поездке (eSIM)', url: SITE + '/go/simbye?src=bot' },
+  realty:  { text: '🏘 Квартиры: аренда и продажа', url: 'https://t.me/kalmykov_realty' },
+};
+
+// Какие партнёры под какой шпаргалкой
+const BY_GUIDE = {
+  chek: ['razbor', 'realty'], chekua: ['razbor', 'realty'], lovushki: ['razbor', 'realty'], otkazy: ['razbor', 'realty'], klimat: ['realty', 'yuristy'],
+  zadatok: ['ipoteka', 'yuristy'], vnzh: ['yuristy', 'bbva'], shtrafy: ['avto', 'yuristy'],
+};
+const BY_SEG = { rent: ['razbor', 'realty'], buy: ['ipoteka', 'yuristy'], move: ['yuristy', 'bbva'], live: ['bbva', 'yuristy'], trip: ['avto', 'esim'] };
+
+export function partnerRows(keys) { return (keys || []).filter(k => P[k]).map(k => [P[k]]); }
+export function guideRows(key) { return partnerRows(BY_GUIDE[key]); }
+
+export function shareRow(uid, key) {
+  const link = `https://t.me/${BOT}?start=${key || 'menu'}_ref${uid}`;
+  const txt = 'Бесплатные шпаргалки по жизни в Испании: аренда, документы, штрафы. Мне пригодилось';
+  return [{ text: '🤝 Переслать другу', url: 'https://t.me/share/url?url=' + encodeURIComponent(link) + '&text=' + encodeURIComponent(txt) }];
+}
+export const humanRow = () => [{ text: '🙋 Нужен живой человек', callback_data: 'human' }];
+
+export function segQuestion() {
+  return {
+    text: 'Чтобы присылать только то, что вам пригодится, подскажите: вы сейчас…',
+    reply_markup: { inline_keyboard: Object.entries(SEGS).map(([k, s]) => [{ text: s.btn, callback_data: 'seg:' + k }]) },
+  };
+}
+
+const SEG_TEXT = {
+  rent: 'Понял, вы снимаете. Вот что чаще всего нужно на этом шаге: шпаргалки по ловушкам и отказам, а перед подписью можно отдать мне договор на разбор',
+  buy: 'Понял, вы покупаете. Перед задатком пригодится шпаргалка ниже, а с ипотекой и проверкой сделки помогут проверенные специалисты',
+  move: 'Понял, вы переезжаете. Ниже шпаргалки по документам и выбору региона, а по ВНЖ юрист бесплатно разберёт вашу ситуацию',
+  live: 'Понял, вы уже здесь. Ниже то, что пригодится в быту: штрафы, документы и банк с бонусом за открытие счёта',
+  trip: 'Понял, вы путешествуете. Ниже шпаргалка по штрафам для водителей и сервисы для поездки',
+};
+export function segAnswer(seg, GUIDES) {
+  const s = SEGS[seg]; if (!s) return null;
+  const rows = s.guides.filter(g => GUIDES[g]).map(g => [{ text: '👉 ' + (GUIDES[g].btn || GUIDES[g].title), callback_data: 'g:' + g }]);
+  return { text: SEG_TEXT[seg], reply_markup: { inline_keyboard: rows.concat(partnerRows(BY_SEG[seg])) } };
+}
+
+export const RAZBOR_TEXT = 'Разбор договора до подписи: читаю ваш договор по пунктам и пишу, где он расходится с законом и что попросить поменять. Письменный разбор — 50 €, сопровождение переписки по договору — 50 €\n\nПришлите договор сюда файлом или фото и напишите слово «договор», я отвечу лично';
+export const HUMAN_TEXT = 'Напишите сюда одним сообщением, что нужно. Я получу и отвечу лично';
+
+// ——— цепочка для /tg/drip ———
+export function chainStep1(u, GUIDES, NEXT) {
+  // через 1 день: следующая шпаргалка по теме, которую человек ещё не брал
+  const pool = (SEGS[u.seg] ? SEGS[u.seg].guides : []).concat(NEXT[u.guides[0]] || [], ['lovushki', 'shtrafy', 'vnzh']);
+  const g = pool.find(k => GUIDES[k] && !GUIDES[k].hidden && !u.guides.includes(k));
+  if (!g) return null;
+  return {
+    text: `Добрый день! Вчера вы брали у меня шпаргалку. Вот ещё одна, которая обычно нужна следом: «${GUIDES[g].btn || GUIDES[g].title}»`,
+    reply_markup: { inline_keyboard: [[{ text: '👉 Прислать', callback_data: 'g:' + g }]].concat([humanRow()]) },
+  };
+}
+const OFFER = {
+  rent: 'Вы уже нашли квартиру? Если договор на руках, пришлите его мне до подписи: разберу по пунктам, что в нём не по закону и что попросить поменять. Это 50 €',
+  buy: 'Покупка — самый дорогой шаг. Два бесплатных шага до задатка: оценка по ипотеке у брокера, с которым работаю, и консультация юриста по сделке',
+  move: 'С документами на переезд лучше сразу к юристу. Первая консультация бесплатная: разберут вашу ситуацию и скажут, что делать и сколько стоит',
+  live: 'Пара вещей, которые экономят деньги: счёт в BBVA с бонусом до 450 € по моему коду и бесплатная консультация юриста по налогам и аутономо',
+  trip: 'Если едете на машине, сервис ниже сравнивает все прокатные компании сразу и показывает, где берут дебетовую карту. А eSIM избавит от роуминга',
+};
+export function chainStep3(u) {
+  const seg = SEGS[u.seg] ? u.seg : ((u.guides || []).some(g => ['chek', 'lovushki', 'otkazy'].includes(g)) ? 'rent' : 'move');
+  return { text: 'Добрый день! ' + OFFER[seg], reply_markup: { inline_keyboard: partnerRows(BY_SEG[seg]).concat([humanRow()]) } };
+}
+
+// ——— дайджест раз в неделю ———
+export async function digestText() {
+  const r = await fetch(SITE + '/novosti/_data.json', { cf: { cacheTtl: 600 } });
+  if (!r.ok) return null;
+  const d = await r.json();
+  const week = Date.now() - 7 * 864e5;
+  const items = Object.values(d).filter(x => x && x.slug && Date.parse(x.published) > week)
+    .sort((a, b) => Date.parse(b.published) - Date.parse(a.published)).slice(0, 3);
+  if (!items.length) return null;
+  const lines = items.map((x, i) => `${i + 1}. ${x.title}\n${SITE}/novosti/${x.slug}`);
+  return 'Главное за неделю в Испании\n\n' + lines.join('\n\n') + '\n\nВсе новости каждый день — в канале https://t.me/+DF-daga43CM5MzVk';
+}
+export const digestKeyboard = () => ({ inline_keyboard: [partnerRows(['bbva'])[0], [{ text: '🔕 Не присылать новости недели', callback_data: 'stop' }]] });
+export function weekId() { const d = new Date(); return d.getUTCFullYear() + '-' + Math.floor((Date.parse(d.toISOString().slice(0, 10)) / 864e5 + 3) / 7); }
