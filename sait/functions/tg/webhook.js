@@ -161,7 +161,10 @@ export async function onRequestPost({ request, env }) {
         for (const k of list.keys) { const u = await env.BOT_KV.get(k.name, 'json'); (u.guides.length ? u.guides : ['меню']).forEach(g => cnt[g] = (cnt[g] || 0) + 1); const sr = u.src || 'без метки'; srcs[sr] = (srcs[sr] || 0) + 1; const sg = u.seg || 'не ответил'; segs[sg] = (segs[sg] || 0) + 1; if (u.stop) stopped++; if (['c1done', 'c3done', 'd7done'].some(f => /blocked|deactivated|not found/i.test(String(u[f] || '')))) blocked++; }
         const dl = {};
         for (const k of Object.keys(GUIDES)) dl[k] = (await env.BOT_KV.get('dl:' + k)) || 0;
-        await tg(env, 'sendMessage', { chat_id: chat, text: `Людей в боте: ${list.keys.length}\nПо шпаргалкам: ${JSON.stringify(cnt)}\nОткуда пришли: ${JSON.stringify(srcs)}\nКто они: ${JSON.stringify(segs)}\nУдалили бот (видно, когда бот пытался написать): ${blocked}\nОтписались от подборок: ${stopped}\nСкачали с сайта без бота: ${JSON.stringify(dl)}` });
+        // 03.12.2026: нажатия на главной за 7 дней (/p/clk): chek — чек-лист, chekm — мобильная кнопка чек-листа, razbor — WhatsApp разбора, razbortg — Telegram разбора
+        const ck = {}, since = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10), cl = await env.BOT_KV.list({ prefix: 'clk:' });
+        for (const k of cl.keys) { const [, bt, d] = k.name.split(':'); if (d >= since) ck[bt] = (ck[bt] || 0) + Number(await env.BOT_KV.get(k.name) || 0); }
+        await tg(env, 'sendMessage', { chat_id: chat, text: `Людей в боте: ${list.keys.length}\nПо шпаргалкам: ${JSON.stringify(cnt)}\nОткуда пришли: ${JSON.stringify(srcs)}\nКто они: ${JSON.stringify(segs)}\nУдалили бот (видно, когда бот пытался написать): ${blocked}\nОтписались от подборок: ${stopped}\nСкачали с сайта без бота: ${JSON.stringify(dl)}\nНажатия на главной за 7 дней: ${JSON.stringify(ck)}` });
       } else {
         // Любое сообщение человека — Евгению, чтобы ответил сам
         const admin = env.BOT_KV && await env.BOT_KV.get('admin');
