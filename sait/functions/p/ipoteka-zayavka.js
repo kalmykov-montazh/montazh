@@ -36,6 +36,9 @@ export async function onRequestPost({ request, env, waitUntil }) {
   const stage = STAGES.includes(d.stage) ? d.stage : '';
   const note = String(d.note || '').replace(/\r/g, '').trim().slice(0, 1500);
   const src = String(d.src || 'site').replace(/[^a-z0-9]/gi, '').slice(0, 20) || 'site';
+  // 03.12.2026: форма на 4 языках (ipoteka/ua.html, en/mortgage/, es/hipoteca/) — язык клиента в карточку и в «Откуда»
+  const LN = { ua: 'украинский', en: 'английский', es: 'испанский' };
+  const lang = LN[d.lang] ? d.lang : 'ru';
   if (name.length < 2 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail) || phone.replace(/\D/g, '').length < 8 || !stage || !d.ok
       || (how === 'Telegram' && tgu.length < 3)) return json({ error: 'fields' }, 400);
 
@@ -45,10 +48,10 @@ export async function onRequestPost({ request, env, waitUntil }) {
 
   const b = new URLSearchParams();
   b.set('entry.' + E.num, num); b.set('entry.' + E.name, name); b.set('entry.' + E.phone, phone); b.set('entry.' + E.mail, mail);
-  b.set('entry.' + E.how, howFull); b.set('entry.' + E.stage, stage); b.set('entry.' + E.note, note); b.set('entry.' + E.src, src);
+  b.set('entry.' + E.how, howFull); b.set('entry.' + E.stage, stage); b.set('entry.' + E.note, note); b.set('entry.' + E.src, lang === 'ru' ? src : src + ' · ' + lang.toUpperCase());
   const log = fetch(`https://docs.google.com/forms/d/e/${FORM}/formResponse`, { method: 'POST', body: b }).catch(() => {});
 
-  const card = `🆕 Заявка ${num} от Kalmykov Group\nТема: ипотека\nИмя: ${name}\nТелефон: ${phone}\nПочта: ${mail}\nКак связаться: ${howFull}\nЭтап: ${stage}${note ? '\nКомментарий: ' + note : ''}`;
+  const card = `🆕 Заявка ${num} от Kalmykov Group\nТема: ипотека${lang === 'ru' ? '' : '\nЯзык клиента: ' + LN[lang]}\nИмя: ${name}\nТелефон: ${phone}\nПочта: ${mail}\nКак связаться: ${howFull}\nЭтап: ${stage}${note ? '\nКомментарий: ' + note : ''}`;
   const kb = [[{ text: 'WhatsApp', url: 'https://wa.me/' + phone.replace(/\D/g, '') }]];
   if (tgu) kb[0].push({ text: 'Telegram', url: 'https://t.me/' + tgu });
   const send = (chat, text) => fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/sendMessage`, {

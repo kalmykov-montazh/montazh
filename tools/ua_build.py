@@ -52,6 +52,7 @@ def build(check=False):
         ('<meta property="og:url" content="https://kalmykovgroup.com/">', '<meta property="og:url" content="https://kalmykovgroup.com/ua">'),
         ('/go/chek"', '/go/chekua"'), ('start=chek_site', 'start=chekua_site'),
         ('chek-list-arenda.pdf', 'chek-list-arenda-ua.pdf'),
+        ('href="/ipoteka/?src=main"', 'href="/ipoteka/ua?src=main"'), ('"/ipoteka/"]', '"/ipoteka/ua"]'),  # 03.12.2026: форма ипотеки на украинском
     ]
     for a, b in fix: s = s.replace(a, b)
     import yuristy_build; s = yuristy_build.insert(s, 'ua')   # 26.11.2026: блок юристов на украинском
