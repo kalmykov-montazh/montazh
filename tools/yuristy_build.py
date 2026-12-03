@@ -3,7 +3,7 @@
 # Один источник текста на 4 языка: блок в «Поездках» на главной (RU/UA/EN/ES) и страница «Все услуги юристов».
 #   блок:      между <!--lw--> и <!--/lw--> в sait/index.html (RU); ua_build.py, intl_build.py ставят свой язык через block(lang)
 #   страницы:  sait/yuristy/index.html (RU), sait/yuristy/ua.html (UA), sait/en/lawyers/index.html, sait/es/abogados/index.html
-# 03.12.2026: RU/UA — кнопка «Получить бесплатную консультацию» → форма /yuristy/zayavka/ (functions/p/yuristy-zayavka.js) + строка WhatsApp; EN/ES — как раньше.
+# 03.12.2026: RU/UA/EN/ES — кнопка «Получить бесплатную консультацию» → форма /yuristy/zayavka/?lang=.. (functions/p/yuristy-zayavka.js) + зелёная кнопка WhatsApp под ней.
 # Кнопки: WhatsApp /p/yuristy-wa?src=...&lang=.. (номер ЮР-N, строка в таблицу «Заявки — Юристы»), Telegram /p/yuristy-tg (бот).
 # Цен НЕ ставим (решение 25.11). Название компании не пишем — человек идёт к юристу через наши кнопки.
 # python3 tools/yuristy_build.py
@@ -61,7 +61,7 @@ T = {
   chips=[('🧾', 'Spanish taxes and returns'), ('⭐', 'Beckham Law tax regime'), ('🏠', 'Non-resident property tax'), ('🛂', 'Digital Nomad Visa'),
          ('💼', 'Self-employed (autónomo)'), ('🏢', 'Company setup'), ('📜', 'Inheritance in Spain'), ('⚖️', 'Lawyers: family, court, tax')],
   trust='10 years in Spain · 35+ lawyers and tax advisers · 4,000+ cases', langs='They work in English, Spanish, Russian and Ukrainian',
-  wa='WhatsApp', tg='Telegram', all='All legal services →', back='← Home', home='/en/', tgon=True,
+  wa='WhatsApp', tg='Telegram', form='Get a free consultation', orwa='or message on WhatsApp right away →', all='All legal services →', back='← Home', home='/en/', tgon=True,
   h1='Lawyers in Spain: free consultation', intro='A law firm we work with and trust. Message them on WhatsApp or Telegram: a lawyer will look at your case for free and tell you what to do and what it costs',
   cats=[
    ('🏠 Property and inheritance', ['Buying or selling property: review of the deposit contract (arras), the sale contract, charges and debts', 'Inheritance of property in Spain']),
@@ -80,7 +80,7 @@ T = {
   chips=[('🛂', 'Residencia y arraigo'), ('🇪🇸', 'Nacionalidad española'), ('🔁', 'Renovación y modificación'), ('🎓', 'Visado de estudiante'),
          ('💻', 'Visado nómada digital'), ('🧾', 'Impuestos y declaraciones'), ('💼', 'Alta de autónomo y gestoría'), ('🏠', 'Compra de vivienda segura')],
   trust='10 años en España · 35+ abogados y asesores fiscales · 4 000+ casos', langs='Atienden en español, inglés, ruso y ucraniano',
-  wa='WhatsApp', tg='Telegram', all='Todos los servicios →', back='← Inicio', home='/es/', tgon=True,
+  wa='WhatsApp', tg='Telegram', form='Pedir consulta gratuita', orwa='o escribir directamente por WhatsApp →', all='Todos los servicios →', back='← Inicio', home='/es/', tgon=True,
   h1='Abogados en España: consulta gratuita', intro='Un despacho con el que trabajamos y en el que confiamos. Escríbeles por WhatsApp o Telegram: un abogado revisa tu caso gratis y te dice qué hacer y cuánto cuesta',
   cats=[
    ('🛂 Residencia y documentos', ['Regularización extraordinaria', 'Arraigo y renovaciones de residencia', 'Cambio de tipo de residencia (modificación)', 'Nacionalidad española', 'Visado de estudiante', 'Visado nómada digital', 'Visado de profesional altamente cualificado', 'Residencia de emprendedor', 'Traslado intraempresarial']),
@@ -145,7 +145,7 @@ BLOCK_CSS = '''<style>/* 26.11.2026: юристы-партнёры в «Поез
 .lwbtns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto}.lwbtns.one{grid-template-columns:1fr}
 .lwb{display:flex;align-items:center;justify-content:center;gap:7px;padding:13px 8px;border-radius:999px;border:3px solid #111;font:900 16px var(--display);text-decoration:none;box-shadow:0 4px 0 #111}
 .lwb:active{transform:translateY(3px);box-shadow:0 1px 0 #111}.lwwa{background:#25d366;color:#0b1426}.lwtg{background:#2aabee;color:#fff}
-.lwform{background:linear-gradient(180deg,#ffd35c,#f2a91c);color:#3a2600;font-size:17px;padding:15px 10px;text-align:center}.lwor{display:block;text-align:center;margin-top:9px;color:#7fe3a4;font:700 13.5px var(--body);text-decoration:underline}
+.lwform{background:linear-gradient(180deg,#ffd35c,#f2a91c);color:#3a2600;font-size:17px;padding:15px 10px;text-align:center}.lwor{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:10px;padding:11px 12px;border:2px solid #25d366;border-radius:14px;background:rgba(37,211,102,.16);color:#fff;font:800 15px/1.2 var(--body);text-decoration:none;box-shadow:0 0 0 3px rgba(37,211,102,.15)}.lwor::before{content:"";flex:0 0 22px;height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2325d366' d='M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.1.3.6 1.1 1.4 1.8 1 .9 1.8 1.1 2.1 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.8.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2Z'/%3E%3C/svg%3E") center/contain no-repeat}.lwor:hover{background:rgba(37,211,102,.28)}
 .lwall{display:block;text-align:center;margin-top:9px;padding:11px;border-radius:999px;border:2px solid #ffd54a;color:#ffd54a;font:800 15px var(--body);text-decoration:none}
 @media(max-width:900px){.tw{display:flex;flex-direction:column}.tw>.lw{order:2}.tw>.trip-g{order:1}}
 @media(max-width:600px){.lwk{font-size:12.5px;padding:7px 12px}.lwfree{font-size:22px}.lwhl b{font-size:18px}}
