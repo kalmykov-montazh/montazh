@@ -26,7 +26,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   const topic = TOPICS.includes(d.topic) ? d.topic : '';
   const note = String(d.note || '').replace(/\r/g, '').trim().slice(0, 1500);
   const src = String(d.src || 'site').replace(/[^a-z0-9]/gi, '').slice(0, 20) || 'site';
-  const lang = d.lang === 'ua' ? 'ua' : 'ru';
+  const lang = ['ua', 'en', 'es'].includes(d.lang) ? d.lang : 'ru';
   if (name.length < 2 || phone.replace(/\D/g, '').length < 8 || !how || !d.ok || (how === 'Telegram' && tgu.length < 3)
       || (mail && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail))) return json({ error: 'fields' }, 400);
 
@@ -44,7 +44,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
     return fetch(`https://docs.google.com/forms/d/e/${p.form}/formResponse`, { method: 'POST', body: b }).catch(() => {});
   })();
 
-  const card = `🆕 Заявка ${num} от Kalmykov Group\nТема: юристы${topic ? ' — ' + topic : ''}${lang === 'ru' ? '' : '\nЯзык клиента: UA'}\nИмя: ${name}\nТелефон: ${phone}${mail ? '\nПочта: ' + mail : ''}\nГде ответить: ${howFull}${note ? '\nСитуация: ' + note : ''}\nКлиент оставил заявку на сайте и ждёт ответа`;
+  const card = `🆕 Заявка ${num} от Kalmykov Group\nТема: юристы${topic ? ' — ' + topic : ''}${lang === 'ru' ? '' : '\nЯзык клиента: ' + lang.toUpperCase()}\nИмя: ${name}\nТелефон: ${phone}${mail ? '\nПочта: ' + mail : ''}\nГде ответить: ${howFull}${note ? '\nСитуация: ' + note : ''}\nКлиент оставил заявку на сайте и ждёт ответа`;
   const kb = [[{ text: 'WhatsApp', url: 'https://wa.me/' + phone.replace(/\D/g, '') }]];
   if (tgu) kb[0].push({ text: 'Telegram', url: 'https://t.me/' + tgu });
   const send = (chat, text) => fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/sendMessage`, {
