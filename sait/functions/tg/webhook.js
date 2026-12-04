@@ -141,7 +141,7 @@ export async function onRequestPost({ request, env }) {
       const m = up.message, chat = m.chat.id, text = (m.text || '').trim();
       if (m.from && env.ADMIN_USERNAME && m.from.username === env.ADMIN_USERNAME && env.BOT_KV) await env.BOT_KV.put('admin', String(chat));
       // 04.12.2026: Евгений присылает PDF платного гайда с подписью «/setfile arenda» — бот запоминает файл
-      if (m.document && m.from && m.from.username === env.ADMIN_USERNAME && /^\/setfile\s+\w+/.test(m.caption || '')) {
+      if (m.document && m.from && (m.from.username === env.ADMIN_USERNAME || OWN.includes((m.from.username || '').toLowerCase())) && /^\/setfile\s+\w+/.test(m.caption || '')) {
         const k = (m.caption.split(/\s+/)[1] || '').toLowerCase();
         if (PAID[k]) { await env.BOT_KV.put('pf:' + k, m.document.file_id); await tg(env, 'sendMessage', { chat_id: chat, text: `✅ Файл для «${PAID[k].title}» сохранён. Покупатели получат именно его` }); }
         else await tg(env, 'sendMessage', { chat_id: chat, text: 'Не знаю такой гайд. Есть: ' + Object.keys(PAID).join(', ') });
@@ -177,7 +177,7 @@ export async function onRequestPost({ request, env }) {
       } else if ((text === '/digest_on' || text === '/digest_off') && m.from && m.from.username === env.ADMIN_USERNAME) {
         await env.BOT_KV.put('digest_on', text === '/digest_on' ? '1' : '0');
         await tg(env, 'sendMessage', { chat_id: chat, text: text === '/digest_on' ? 'Новости недели будут уходить всем по воскресеньям' : 'Новости недели — только вам превью' });
-      } else if (text === '/sales' && m.from && m.from.username === env.ADMIN_USERNAME) {
+      } else if (text === '/sales' && m.from && (m.from.username === env.ADMIN_USERNAME || OWN.includes((m.from.username || '').toLowerCase()))) {
         const sl = await env.BOT_KV.list({ prefix: 'sale:' }); const rows = [];
         for (const k of sl.keys) { const x = await env.BOT_KV.get(k.name, 'json'); if (x) rows.push(`${x.at.slice(0, 10)} ${PAID[x.key] ? PAID[x.key].title : x.key} ${x.sum} ${x.name || ''} ${x.email || ''}${x.sent ? '' : ' (вручную)'}`); }
         const files = []; for (const k of Object.keys(PAID)) files.push(`${k}: ${(await env.BOT_KV.get('pf:' + k)) ? 'файл есть' : 'ФАЙЛА НЕТ'}`);
