@@ -158,8 +158,9 @@ export async function onRequestPost({ request, env }) {
         return new Response('ok');
       }
       if (pl === 'paid') {
-        await remember(env, m.from, '');
-        await tg(env, 'sendMessage', { chat_id: chat, text: 'Оплата прошла. Гайд придёт сюда в течение минуты. Если не пришёл, напишите сюда, пришлю лично', reply_markup: { inline_keyboard: MENU } });
+        const u = await remember(env, m.from, '');
+        const got = u && (u.bought || []).length;
+        await tg(env, 'sendMessage', { chat_id: chat, text: got ? 'Оплата прошла, гайд уже выше в этом чате. Сохраните его, чтобы был под рукой' : 'Оплата прошла. Гайд придёт сюда в течение минуты. Если не пришёл, напишите сюда, пришлю лично', reply_markup: { inline_keyboard: MENU } });
         return new Response('ok');
       }
       const pm = pl.match(/^p_([a-z]+)(?:_([a-z0-9]*))?(?:_(ru|ua|en|es))?$/i), rm = pl.match(/^reg_([a-z]+)$/i);
