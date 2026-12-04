@@ -32,6 +32,19 @@ export const PAID = {
       'Цена 19 €. Оплата картой, Apple Pay или Google Pay. Оба файла, русский и украинский, придут сюда сразу после оплаты',
     upd: 'Когда поменяются правила, пришлю обновлённую версию сюда же',
   },
+  // 04.12.2026: видеогайд — пока «скоро» (Евгений дозаписывает). Кнопка висит, люди встают в лист ожидания (KV wait:video:<id>).
+  // Когда будет готов: товар в Stripe 29 €, plink и url сюда, soon убрать, файл/ссылку — /setfile video
+  video: {
+    title: 'Видеогайд «Договор аренды без ловушек»',
+    price: '29 €',
+    live: true,
+    soon: true,
+    plink: '',
+    url: '',
+    btn: '🎬 Видеогайд «Договор без ловушек» — скоро',
+    offer: 'Видеогайд «Договор аренды без ловушек» — разбираю договор аренды по пунктам на экране: что законно, что нет и что просить поменять до подписи.\n\n' +
+      'Выходит на днях, цена 29 €. Нажмите кнопку ниже — пришлю сюда первым, как только выйдет',
+  },
 };
 
 // Все ключи файлов, которые можно загрузить через /setfile
@@ -50,6 +63,7 @@ export function payUrl(key, tgId) {
 
 export function offerMsg(key, tgId) {
   const p = PAID[key];
+  if (p.soon) return { text: p.offer, reply_markup: { inline_keyboard: [[{ text: '🔔 Сообщить, когда выйдет', callback_data: 'wait:' + key }]] } };
   return { text: p.offer, reply_markup: { inline_keyboard: [[{ text: `💳 Оплатить ${p.price}`, url: payUrl(key, tgId) }]] } };
 }
 

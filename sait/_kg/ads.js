@@ -43,15 +43,19 @@ const A = {
   bbva: '💳 Счёт в BBVA и бонус до 450 € по коду приглашения',
   cheklist: '📋 Бесплатный чек-лист: 10 пунктов до подписи договора аренды',
   razbor: '📝 Разбор договора аренды или покупки — от 50 €',
+  // 04.12.2026: платные гайды (Евгений: «все три везде крутятся, чередуются»), ссылки /go/priehal, /go/arendagaid, /go/videogaid → бот
+  priehal: '📗 Гайд «Приехал в Испанию»: защита, TIE, прописка, банк — всё по шагам, с телефонами',
+  'arendagaid': '📘 Гайд «Аренда жилья в Испании»: что проверить, прежде чем отдать деньги',
+  videogaid: '🎬 Видеогайд «Договор аренды без ловушек» — скоро, запишитесь первыми',
   montazh: '🎬 Монтаж роликов через Telegram-бота — 200 бесплатных кредитов',   // 02.12.2026: Accio, реферальная страница /montazh/
 };
 
 // Круг: поездки вперемешку с партнёрами, чтобы подряд не шло 5 прокатов машин
 const ROTA_KEYS = [
-  'avto', 'ipoteka', 'bilety', 'cheklist', 'oteli', 'rastamozhka', 'simbye', 'yuristy', 'muzei', 'investory',
-  'transfer', 'bbva', 'ekskursii', 'mebel', 'bagazh', 'strahovka', 'audiogid', 'razbor', 'vio', 'oae',
-  'economybookings', 'remont', 'airalo', 'legalizaciya', 'tiqets', 'kondicionery', 'welcome', 'upravlenie',
-  'sputnik', 'aviaapp', 'montazh', 'qeeq', 'esim', 'autoeurope', 'getrentacar',
+  'avto', 'ipoteka', 'priehal', 'bilety', 'cheklist', 'oteli', 'rastamozhka', 'arendagaid', 'simbye', 'yuristy', 'muzei', 'investory',
+  'transfer', 'bbva', 'videogaid', 'ekskursii', 'mebel', 'bagazh', 'strahovka', 'priehal', 'audiogid', 'razbor', 'vio', 'oae',
+  'economybookings', 'arendagaid', 'remont', 'airalo', 'legalizaciya', 'tiqets', 'kondicionery', 'welcome', 'upravlenie',
+  'sputnik', 'videogaid', 'aviaapp', 'montazh', 'qeeq', 'esim', 'autoeurope', 'getrentacar',
 ];
 export const ROTA = ROTA_KEYS.map(k => [k, A[k]]);
 
@@ -63,9 +67,12 @@ const TOPIC_NEWS = [
   [/окупас|okupa|торг(и|ах|ов)\b|аукцион|инвестор|жильц\S* (не|без)/, 'investory'],
   [/легализац|происхожден\S* (денег|средств)|перевести деньги|перевод\S* денег/, 'legalizaciya'],
   [/внж|временн\S* защит|арраиго|arraigo|гражданств|extranjer|миграцион|\bnie\b|\btie\b|налог|декларац|наследств|адвокат|юрист/, 'yuristy'],
+  [/временн\S* защит|\bnie\b|\btie\b|прописк|empadron|переезд|приехал|украин\S* беженц|creade/, 'priehal'],
   [/открыть сч[её]т|банковск\S* сч[её]т|\bbbva\b|банк\S* (комисс|карт)/, 'bbva'],
   [/договор\S* (аренд|купл|покуп)/, 'razbor'],
+  [/договор\S* (аренд|купл|покуп)/, 'videogaid'],
   [/аренд\S* (квартир|жиль)|залог|хозяин|арендатор|жилец|съ[её]м/, 'cheklist'],
+  [/аренд\S* (квартир|жиль)|залог|хозяин|арендатор|жилец|съ[её]м/, 'arendagaid'],
   [/сдава\S* квартир|туристическ\S* квартир|посуточн/, 'upravlenie'],
   [/кондиционер|жар[аы]\b|зно[йя]/, 'kondicionery'],
   [/ремонт\S* (квартир|дом|жиль)|строител/, 'remont'],
@@ -87,6 +94,7 @@ const TOPIC_ECON = [
   [/банк|сч[её]т|вклад|депозит|\bbbva\b/, 'bbva'],
   [/окупас|торг(и|ах|ов)\b|аукцион|инвестор|цен\S* (на )?жиль|покупк\S* жиль|недвижим/, 'investory'],
   [/аренд|залог|хозяин|арендатор/, 'cheklist'],
+  [/аренд|залог|хозяин|арендатор/, 'arendagaid'],
   [/страхов/, 'strahovka'],
   [/кондиционер/, 'kondicionery'],
   [/бензин|дизел|топлив|машин|авто|itv|dgt/, 'avto'],

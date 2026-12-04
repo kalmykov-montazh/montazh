@@ -71,6 +71,16 @@ const SITE = 'https://kalmykovgroup.com';
 // 29.11.2026 (решение Евгения): откуда клик — ?src=<метка> (nov — канал новостей, ek — канал экономики и т. п.).
 // Общий счётчик go:<ключ> как был, плюс отдельный go:<ключ>:<метка>
 export async function onRequestGet({ params, env, request }) {
+  // 04.12.2026: платные гайды — в бот с меткой источника (?src=nov → start=buy-pervye_nov), счётчик go:<ключ> и go:<ключ>:<метка>
+  const BUY = { priehal: 'pervye', 'arendagaid': 'arenda', videogaid: 'video' };
+  if (BUY[params.key]) {
+    const src = (new URL(request.url).searchParams.get('src') || 'go').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20) || 'go';
+    if (env.BOT_KV) {
+      const n = parseInt(await env.BOT_KV.get('go:' + params.key) || '0', 10) + 1; await env.BOT_KV.put('go:' + params.key, String(n));
+      const k = 'go:' + params.key + ':' + src; const m = parseInt(await env.BOT_KV.get(k) || '0', 10) + 1; await env.BOT_KV.put(k, String(m));
+    }
+    return Response.redirect(`https://t.me/kalmykov_spain_bot?start=buy-${BUY[params.key]}_${src}`, 302);
+  }
   if (SERVICES[params.key]) {
     if (env.BOT_KV) {
       const n = parseInt(await env.BOT_KV.get('go:' + params.key) || '0', 10) + 1; await env.BOT_KV.put('go:' + params.key, String(n));
