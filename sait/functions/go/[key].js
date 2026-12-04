@@ -57,6 +57,8 @@ const SERVICES = {
   bbva: 'https://kalmykovgroup.com/#h-bonus',
   montazh: 'https://kalmykovgroup.com/montazh/',   // приложение для монтажа (Accio), реферальный код на странице
   cheklist: 'https://t.me/kalmykov_spain_bot?start=chek_kanal',
+  // 04.12.2026: вебинар ProSpain 15.12.2026 (налоги и ВНЖ), реферальная ссылка Евгения
+  vebinar: 'https://prospainconsult.com/tax?utm_source=kalmykov-realty&utm_term=webinar_15.12.2026_tax',
   // 22.11.2026: платные гайды — своя ссылка на каждый язык, счётчик переходов go:gaid-<язык> в KV.
   // Пока гайды не продаются (до автономо) — ведут на страницы «скоро». Со страницей оплаты — заменить адрес здесь;
   // в платёжке тоже держать отдельный товар/цену на каждый язык, чтобы продажи считались по языкам.
