@@ -1,0 +1,68 @@
+[
+ {
+  "folder": "Украинские права в Испании",
+  "sborka": "готово: k/Украинские права в Испании/reel.mp4  27.4 с, слайдов 8, ВО ВЕСЬ ЭКРАН 9:16, музыка — трек 2",
+  "zvuk": "mean_volume: -19.5 dB max_volume: -1.0 dB",
+  "dlit": 27.4,
+  "blotato": {
+   "instagram": {
+    "id": "663de029-07d1-4fe6-8a4a-2eaa1c394832",
+    "account": "80093",
+    "target": {
+     "targetType": "instagram",
+     "mediaType": "reel"
+    }
+   },
+   "tiktok": {
+    "id": "c86218de-83b6-420d-9cdf-048eef3b8cd2",
+    "account": "65164",
+    "target": {
+     "targetType": "tiktok",
+     "privacyLevel": "PUBLIC_TO_EVERYONE",
+     "disabledComments": false,
+     "disabledDuet": false,
+     "disabledStitch": false,
+     "isBrandedContent": false,
+     "isYourBrand": false,
+     "isAiGenerated": false,
+     "isDraft": false,
+     "autoAddMusic": false
+    }
+   }
+  },
+  "fb_zadanie": "2026-12-06_2000_fb_РИЛС Украинские права в Испании.json"
+ },
+ {
+  "folder": "Автономо — первый год",
+  "sborka": "готово: k/Автономо — первый год/reel.mp4  27.4 с, слайдов 8, ВО ВЕСЬ ЭКРАН 9:16, музыка — трек 3",
+  "zvuk": "mean_volume: -18.6 dB max_volume: -1.2 dB",
+  "dlit": 27.4,
+  "blotato": {
+   "instagram": {
+    "id": "ff0e5522-d4dd-423d-96e8-23c8a6875cc3",
+    "account": "80093",
+    "target": {
+     "targetType": "instagram",
+     "mediaType": "reel"
+    }
+   },
+   "tiktok": {
+    "id": "e1790939-0cf4-4b0e-a2a2-90ead0e5015f",
+    "account": "65164",
+    "target": {
+     "targetType": "tiktok",
+     "privacyLevel": "PUBLIC_TO_EVERYONE",
+     "disabledComments": false,
+     "disabledDuet": false,
+     "disabledStitch": false,
+     "isBrandedContent": false,
+     "isYourBrand": false,
+     "isAiGenerated": false,
+     "isDraft": false,
+     "autoAddMusic": false
+    }
+   }
+  },
+  "fb_zadanie": "2026-12-07_2000_fb_РИЛС Автономо — первый год.json"
+ }
+]
