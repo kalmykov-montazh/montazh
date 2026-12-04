@@ -1,3 +1,4 @@
+// STRIPE_WHSEC вписан Евгением 04.12.2026 20:35
 // Платные гайды (04.12.2026). Ссылки — Stripe Payment Links, файл — в Telegram (file_id в KV pf:<ключ>).
 // Загрузить/заменить файл: Евгений с аккаунта Kalmykov_broker присылает боту PDF с подписью /setfile arenda
 export const PAID = {
