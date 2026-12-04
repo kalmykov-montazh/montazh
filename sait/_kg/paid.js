@@ -14,8 +14,28 @@ export const PAID = {
       'что должно и чего не должно быть в договоре, день заезда, подорожание и продление, выезд и возврат залога, ' +
       'временные договоры по новым правилам, словарик и чек-лист на одну страницу для печати.\n\n' +
       'Цена 19 €. Оплата картой, Apple Pay или Google Pay. PDF придёт сюда, в этот чат, сразу после оплаты',
+    upd: 'Когда поменяются законы по аренде, пришлю обновлённую версию сюда же',
+  },
+  // 04.12.2026: третий гайд, один товар — два файла (RU и UA). Загрузка: /setfile pervye (RU) и /setfile pervyeua (UA)
+  pervye: {
+    title: 'Гайд «Приехал в Испанию: что делать по порядку»',
+    price: '19 €',
+    live: false, // включаем после тестовой покупки и «да» Евгения
+    plink: 'plink_1Uj53G3Ip4no8kRhuF4GM2Bt',
+    url: 'https://buy.stripe.com/4gM5kw7PibYx6Rs3ma1wY01',
+    btn: '📗 Гайд «Приехал в Испанию» — 19 €',
+    files: ['pervye', 'pervyeua'],
+    offer: 'Гайд «Приехал в Испанию: что делать по порядку» — первые шаги от защиты до прописки, на русском и украинском.\n\n' +
+      'Внутри: как и где подать на временную защиту (адреса и телефоны по городам), NIE и карта TIE, прописка, испанский номер и интернет, ' +
+      'номер соцстраха, врач и медицинская карта, банк, школа и садик, работа, права и машина на украинских номерах, язык, помощь, ' +
+      'переход на ВНЖ. Отдельная страница с важными телефонами и консульствами, словарик и чек-лист на первые 30 дней.\n\n' +
+      'Цена 19 €. Оплата картой, Apple Pay или Google Pay. Оба файла, русский и украинский, придут сюда сразу после оплаты',
+    upd: 'Когда поменяются правила, пришлю обновлённую версию сюда же',
   },
 };
+
+// Все ключи файлов, которые можно загрузить через /setfile
+export const FILE_KEYS = Object.entries(PAID).flatMap(([k, p]) => p.files || [k]);
 
 async function tg(env, method, body) {
   const r = await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/${method}`, {
@@ -33,13 +53,18 @@ export function offerMsg(key, tgId) {
   return { text: p.offer, reply_markup: { inline_keyboard: [[{ text: `💳 Оплатить ${p.price}`, url: payUrl(key, tgId) }]] } };
 }
 
-// Отправить купленный гайд человеку. true — ушло
+// Отправить купленный гайд человеку (все его файлы). true — ушло всё
 export async function sendPaid(env, chat, key) {
-  const fid = await env.BOT_KV.get('pf:' + key);
-  if (!fid) return false;
-  const r = await tg(env, 'sendDocument', {
-    chat_id: chat, document: fid,
-    caption: `${PAID[key].title}\n\nОплата прошла, гайд ваш. Сохраните его. Когда поменяются законы по аренде, пришлю обновлённую версию сюда же`,
-  });
-  return !!(r && r.ok);
+  const p = PAID[key], keys = p.files || [key];
+  let ok = true;
+  for (let i = 0; i < keys.length; i++) {
+    const fid = await env.BOT_KV.get('pf:' + keys[i]);
+    if (!fid) { ok = false; continue; }
+    const r = await tg(env, 'sendDocument', {
+      chat_id: chat, document: fid,
+      caption: i === 0 ? `${p.title}\n\nОплата прошла, гайд ваш. Сохраните его. ${p.upd || ''}`.trim() : undefined,
+    });
+    if (!(r && r.ok)) ok = false;
+  }
+  return ok;
 }
