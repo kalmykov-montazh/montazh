@@ -219,6 +219,13 @@ export async function onRequestPost({ request, env }) {
           await tg(env, 'sendMessage', Object.assign({ chat_id: qc }, offerMsg(k, q.from.id)));
           if (admin && String(qc) !== admin) await tg(env, 'sendMessage', { chat_id: admin, text: `👀 Смотрит платный гайд: ${who}` });
         }
+      } else if (data.startsWith('wait:')) {
+        // 04.12.2026: лист ожидания видеогайда
+        const k = PAID[data.slice(5)] ? data.slice(5) : 'video';
+        await remember(env, q.from, '');
+        if (env.BOT_KV) await env.BOT_KV.put(`wait:${k}:${q.from.id}`, new Date().toISOString());
+        await tg(env, 'sendMessage', { chat_id: qc, text: 'Записал. Как только видеогайд выйдет, пришлю сюда первым' });
+        if (admin && String(qc) !== admin) await tg(env, 'sendMessage', { chat_id: admin, text: `🔔 Ждёт видеогайд: ${who}` });
       } else if (data === 'razbor') {
         await remember(env, q.from, '');
         await tg(env, 'sendMessage', { chat_id: qc, text: RAZBOR_TEXT });

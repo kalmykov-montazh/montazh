@@ -100,6 +100,26 @@ def date_ru(iso, lang='ru'):
 
 def wa(text): return 'https://wa.me/34624916605?text=' + urllib.parse.quote(text)
 
+# 04.12.2026 (Евгений): статьи продают платные гайды. Ключ шапки «gaid: priehal | arendagaid | videogaid» (через запятую),
+# нет ключа — по теме: Аренда → гайд по аренде и видеогайд, Документы → «Приехал в Испанию». Ссылка /go/<ключ>?src=st → бот
+GAID_BOX = {
+    'priehal': ('📗', 'Гайд «Приехал в Испанию: что делать по порядку»', 'Защита, NIE и TIE, прописка, врач, банк, школа, работа и права. Все телефоны и адреса на одной странице, на русском и украинском', '19 € · купить в Telegram-боте'),
+    'arendagaid': ('📘', 'Гайд «Аренда жилья в Испании»', 'Как проверить хозяина и квартиру, что должно быть в договоре, сколько денег нужно на заезд, как вернуть залог при выезде. Чек-лист для печати', '19 € · купить в Telegram-боте'),
+    'videogaid': ('🎬', 'Видеогайд «Договор аренды без ловушек»', 'Разбираю договор аренды по пунктам на экране: что законно, что нет и что попросить поменять до подписи', 'Скоро · узнать первым'),
+}
+GAID_BY_TEMA = {'Аренда': ['arendagaid', 'videogaid'], 'Документы': ['priehal']}
+
+def gaid_box(a):
+    keys = [k.strip() for k in a.get('gaid', '').split(',') if k.strip() in GAID_BOX] or GAID_BY_TEMA.get(a.get('tema', ''), [])
+    if not keys: return ''
+    cards = ''.join(
+        f'<a href="/go/{k}?src=st" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #E3E8EF;border-radius:16px;padding:14px 16px;margin-top:10px;text-decoration:none;color:#17243A">'
+        f'<b style="display:block;font-size:16px;margin-bottom:4px">{i} {esc(t)}</b><span style="display:block;font-size:14px;color:#667085;line-height:1.45">{esc(d)}</span>'
+        f'<span style="display:inline-block;margin-top:10px;background:#101F3B;color:#fff;border-radius:10px;padding:7px 12px;font-size:13.5px;font-weight:700">{esc(b)} →</span></a>'
+        for k in keys for i, t, d, b in [GAID_BOX[k]])
+    return ('<div class="card" style="background:#F6EBD0;border:1px solid #E8D29A"><h2 style="margin-top:0">Хотите всё по шагам, без поиска по форумам?</h2>'
+            '<p style="margin:0">В статье коротко. В гайде подробно, с телефонами, ссылками и чек-листом. PDF придёт в Telegram сразу после оплаты</p>' + cards + '</div>\n')
+
 CSS = '''*{box-sizing:border-box}body{margin:0;background:#eef1f5;color:#16233a;font:17px/1.65 Manrope,Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 .w{max-width:820px;margin:0 auto;padding:20px 16px 90px}a{color:#2f6fd6}.back{display:inline-block;margin-bottom:14px;font-weight:700;text-decoration:none}
 .card{background:#fff;border-radius:20px;padding:26px;box-shadow:0 2px 10px rgba(22,41,74,.07);margin-bottom:16px}
@@ -167,7 +187,7 @@ def article(a, items, lang='ru', ua_ok=False):
     return (head(a['title'], a.get('description', ''), canon, ld, alt_links(a, ua_ok)) +
             f'<body><div class="w"><a class="back" href="/polezno/">← Полезное</a>\n'
             f'<article class="card"><a class="tag" href="/polezno/#{esc(a["tema"])}">{esc(a["tema"])}</a><h1>{esc(a["title"])}</h1>'
-            f'<p class="date">{date_ru(a.get("updated", a["date"]), lang)} · {"Євген Калмиков, Валенсія" if lang == "uk" else "Евгений Калмыков, Валенсия"}</p>\n{video}{render(body)}\n</article>\n'
+            f'<p class="date">{date_ru(a.get("updated", a["date"]), lang)} · {"Євген Калмиков, Валенсія" if lang == "uk" else "Евгений Калмыков, Валенсия"}</p>\n{video}{render(body)}{gaid_box(a)}\n</article>\n'
             f'<div class="cta2"><b>Остались вопросы по своей ситуации?</b>Напишите — дам контакт проверенного специалиста по вашему вопросу. '
             f'<div class="btns">{"".join(btns)}</div></div>\n'
             f'<div class="card more"><h2 style="margin-top:0">Ещё по теме</h2>{more}</div>\n'
