@@ -97,6 +97,13 @@ def partners(lang):
                   'Tours, tickets and day trips with free cancellation' if en else 'Tours, entradas y excursiones con cancelación gratuita'),
         'claim': ('Compensair', 'https://compensair.tpk.ro/lAi8i3Do?erid=2VtzqvygRSf',
                   'Check in 2 minutes if you are owed up to €600' if en else 'Comprueba en 2 minutos si te corresponden hasta 600 €'),
+        # 04.12.2026: AirHelp TravelPass (20,8 %, решение Евгения) — годовая защита поездок. Промокод −9 % до 31.12.2026
+        # работает ТОЛЬКО через спецссылку из Tools → Promo codes (код TPO9 публично не показывать — правило Travelpayouts).
+        # Ссылки своих проектов: EN 605856, ES 605857. После 31.12 — заменить на обычную ссылку программы
+        'travelpass': ('AirHelp TravelPass' + (' — 9% off until 31 December' if en else ' — 9 % de descuento hasta el 31 de diciembre'),
+                       'https://airhelp.tpk.ro/' + ('ONt7x4Vb' if en else '281jUPyU'),
+                       'Annual trip protection: delay payouts, lounges and Fast Track, eSIM' if en else
+                       'Protección anual de viajes: pagos por retrasos, salas VIP y Fast Track, eSIM'),
         # 26.11.2026: Go City — городские пропуска (музеи и экскурсии одним билетом), ссылки проектов EN/ES.
         # До 01.12.2026 включительно — ссылка с промокодом Чёрной пятницы (−10%, Tools → Promo codes),
         # потом сама переключается на обычную ссылку и обычную подпись
@@ -152,8 +159,30 @@ def relink_all():
                 f.write_text(s, encoding='utf-8'); n += 1
     return n
 
+# 04.12.2026: карточка AirHelp TravelPass в полосе акций главной EN/ES — сразу после Compensair, сама скрывается после 31.12
+TP_PROMO = {
+  'en': ('https://airhelp.tpk.ro/ONt7x4Vb', 'Trip protection −9%', 'AirHelp TravelPass, until 31 December'),
+  'es': ('https://airhelp.tpk.ro/281jUPyU', 'Protección de viajes −9 %', 'AirHelp TravelPass, hasta el 31 de diciembre'),
+}
+def travelpass_promo():
+    import re as _re
+    n = 0
+    for lang, (url, b, sub) in TP_PROMO.items():
+        f = SITE / lang / 'index.html'
+        if not f.exists(): continue
+        s = f.read_text(encoding='utf-8')
+        if 'airhelp.tpk.ro' in s: continue
+        card = (f'<a href="{url}" target="_blank" rel="sponsored noopener" data-until="2026-12-31"><span class="fire" '
+                'style="background-image:url(https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70)"></span>'
+                f'<span><b>{b}</b><br>{sub}</span></a>')
+        m = _re.search(r'<a href="https://compensair\.tpk\.ro/[^"]+"[^>]*>.*?</a>', s)
+        if not m: continue
+        s = s[:m.end()] + '\n' + card + s[m.end():]
+        f.write_text(s, encoding='utf-8'); n += 1
+    return n
+
 CTA_ALIAS = {'hotels': ['booking', 'hotels'], 'tours': ['tours', 'tours2'], 'esim': ['simbye', 'esim', 'esim2'], 'transfer': ['transfer', 'pickup'], 'car': ['car', 'car2'],
-             'car_vlc': ['car_vlc', 'car2']}
+             'car_vlc': ['car_vlc', 'car2'], 'claim': ['claim', 'travelpass']}
 
 # ── тексты интерфейса ─────────────────────────────────────────────────────────────────────────
 UI = {
@@ -537,6 +566,7 @@ def main():
     update_sitemap(urls)
     print('; '.join(report))
     print('ссылки EN/ES:', relink_all())
+    print('TravelPass в полосе акций:', travelpass_promo())
     try:  # 24.11.2026: счётчик Cloudflare Web Analytics во все страницы сайта (tools/beacon.py)
         import beacon; print('счётчик:', beacon.add_all())
     except Exception as e: print('beacon:', e)
