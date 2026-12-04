@@ -1,5 +1,5 @@
 import { PARTNERS, nextNumber, logLead } from '../../_kg/partners.js';
-import { PAID, offerMsg, sendPaid } from '../../_kg/paid.js'; // 04.12.2026: платные гайды через Stripe
+import { PAID, FILE_KEYS, offerMsg, sendPaid } from '../../_kg/paid.js'; // 04.12.2026: платные гайды через Stripe
 import { segQuestion, segAnswer, guideRows, shareRow, humanRow, RAZBOR_TEXT, HUMAN_TEXT } from '../../_kg/botplus.js'; // 03.12.2026: доработка бота
 // Публичный бот: выдаёт PDF-шпаргалки с сайта и запоминает людей (лиды).
 // Переменные в Cloudflare Pages: TG_TOKEN (секрет, вносит Евгений), ADMIN_USERNAME (Kalmykov_broker). Секрет вебхука выводится из токена.
@@ -143,8 +143,8 @@ export async function onRequestPost({ request, env }) {
       // 04.12.2026: Евгений присылает PDF платного гайда с подписью «/setfile arenda» — бот запоминает файл
       if (m.document && m.from && (m.from.username === env.ADMIN_USERNAME || OWN.includes((m.from.username || '').toLowerCase())) && /^\/setfile\s+\w+/.test(m.caption || '')) {
         const k = (m.caption.split(/\s+/)[1] || '').toLowerCase();
-        if (PAID[k]) { await env.BOT_KV.put('pf:' + k, m.document.file_id); await tg(env, 'sendMessage', { chat_id: chat, text: `✅ Файл для «${PAID[k].title}» сохранён. Покупатели получат именно его` }); }
-        else await tg(env, 'sendMessage', { chat_id: chat, text: 'Не знаю такой гайд. Есть: ' + Object.keys(PAID).join(', ') });
+        if (FILE_KEYS.includes(k)) { const t = (PAID[k] || Object.values(PAID).find(p => (p.files || []).includes(k))).title; await env.BOT_KV.put('pf:' + k, m.document.file_id); await tg(env, 'sendMessage', { chat_id: chat, text: `✅ Файл ${k} для «${t}» сохранён. Покупатели получат именно его` }); }
+        else await tg(env, 'sendMessage', { chat_id: chat, text: 'Не знаю такой гайд. Есть: ' + FILE_KEYS.join(', ') });
         return new Response('ok');
       }
       const pl = text.startsWith('/start') ? (text.split(' ')[1] || '') : '';
@@ -181,7 +181,7 @@ export async function onRequestPost({ request, env }) {
       } else if (text === '/sales' && m.from && (m.from.username === env.ADMIN_USERNAME || OWN.includes((m.from.username || '').toLowerCase()))) {
         const sl = await env.BOT_KV.list({ prefix: 'sale:' }); const rows = [];
         for (const k of sl.keys) { const x = await env.BOT_KV.get(k.name, 'json'); if (x) rows.push(`${x.at.slice(0, 10)} ${PAID[x.key] ? PAID[x.key].title : x.key} ${x.sum} ${x.name || ''} ${x.email || ''}${x.sent ? '' : ' (вручную)'}`); }
-        const files = []; for (const k of Object.keys(PAID)) files.push(`${k}: ${(await env.BOT_KV.get('pf:' + k)) ? 'файл есть' : 'ФАЙЛА НЕТ'}`);
+        const files = []; for (const k of FILE_KEYS) files.push(`${k}: ${(await env.BOT_KV.get('pf:' + k)) ? 'файл есть' : 'ФАЙЛА НЕТ'}`);
         await tg(env, 'sendMessage', { chat_id: chat, text: `Продаж: ${rows.length}\n${rows.sort().join('\n')}\n\nФайлы: ${files.join(', ')}` });
       } else if (text === '/stat' && m.from && m.from.username === env.ADMIN_USERNAME) {
         const list = await env.BOT_KV.list({ prefix: 'u:' });
