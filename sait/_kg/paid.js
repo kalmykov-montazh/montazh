@@ -5,7 +5,7 @@ export const PAID = {
   arenda: {
     title: 'Гайд «Аренда жилья в Испании»',
     price: '19 €',
-    live: false, // true — кнопка появится в меню бота у всех. Включаем, когда PDF загружен и проверена покупка
+    live: true, // true — кнопка появится в меню бота у всех. Включаем, когда PDF загружен и проверена покупка
     plink: 'plink_1Uj1KS3Ip4no8kRhWYpvXz1N',
     url: 'https://buy.stripe.com/28E14gc5y6Ed6Rs7Cq1wY00',
     btn: '📘 Гайд «Аренда жилья в Испании» — 19 €',
