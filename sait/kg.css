@@ -201,7 +201,7 @@ a.rztg svg{width:16px;height:16px;fill:#229ed9}
 .lwch span{display:flex;align-items:center;gap:9px;padding:10px 12px;border-radius:10px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);font-size:13.5px;font-weight:600;line-height:1.3;color:#fff}
 .lwch span::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--gold)}
 .lwch i{display:none}
-.lwtr{margin:18px 0 2px;font-size:13.5px;font-weight:600;color:#fff;opacity:.92}
+.lwtr{margin:auto 0 2px;padding-top:22px;font-size:13.5px;font-weight:600;color:#fff;opacity:.92}
 .lwlg{margin:0 0 20px;font-size:13px;color:rgba(255,255,255,.6)}
 .lwbtns{display:grid;gap:10px}
 .lwform{width:100%;min-height:50px;font-size:15.5px;white-space:normal;text-align:center}

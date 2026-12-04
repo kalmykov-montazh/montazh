@@ -26,7 +26,7 @@ head = re.sub(r'<link rel="stylesheet" href="https://fonts\.googleapis\.com/css2
 head = re.sub(r'<link rel="stylesheet" href="https://fonts\.googleapis\.com/css2\?family=Unbounded[^>]*>',
               '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
               '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">\n'
-              '<link rel="stylesheet" href="/kg.css?v=1">\n<meta name="robots" content="noindex">', head)
+              '<link rel="stylesheet" href="/kg.css?v=2">\n<meta name="robots" content="noindex">', head)
 # 2. старые стили внутри <body> тоже убираем — всё в kg.css
 body = re.sub(r'<style[^>]*>.*?</style>', '', body, flags=re.S)
 s = head + '</head>' + body
