@@ -35,7 +35,7 @@ export async function onRequestPost({ request, env }) {
   const ev = JSON.parse(raw);
   if (ev.type !== 'checkout.session.completed' && ev.type !== 'checkout.session.async_payment_succeeded') return new Response('skip');
   const s = ev.data.object;
-  if (s.payment_status !== 'paid') return new Response('not paid yet');
+  if (s.payment_status !== 'paid' && s.payment_status !== 'no_payment_required') return new Response('not paid yet');
   // Один и тот же платёж — только один раз
   if (await env.BOT_KV.get('sale:' + s.id)) return new Response('dup');
   const key = Object.keys(PAID).find(k => PAID[k].plink === s.payment_link) || 'arenda';
