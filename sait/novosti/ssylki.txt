@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+04.12 Барселона аэропорт забастовка досмотра | https://kalmykovgroup.com/novosti/2026-12-04-v-aeroportu-barselony-bastuet-dosmotr-ocheredi-doshli-do-dve | полная
 04.12 Цены жилья INE | https://kalmykovgroup.com/novosti/2026-12-04-zhile-za-god-podorozhalo-na-11-9-slabee-vsego-pochti-za-dva | полная
 04.12 Мост 7,5 миллиона поездок | https://kalmykovgroup.com/novosti/2026-12-04-s-15-00-nachinaetsya-most-na-trassah-zhdut-7-5-milliona-poez | полная
 04.12 Рождественский стол дороже | https://kalmykovgroup.com/novosti/2026-12-04-produkty-k-rozhdestvu-za-god-podorozhali-na-8-6-silnee-vsego | коротко
@@ -38,4 +39,3 @@
 20.11 Airbnb посуду мыть не надо | https://kalmykovgroup.com/novosti/2026-11-20-hozyaeva-airbnb-bolshe-ne-mogut-zastavlyat-gostey-myt-posudu | полная
 20.11 Бензин минус 16 процентов | https://kalmykovgroup.com/novosti/2026-11-20-benzin-za-7-nedel-podeshevel-na-16-a-dizel-vse-esche-kusaets | полная
 19.11 Счёт за свет самый дорогой | https://kalmykovgroup.com/novosti/2026-11-19-schet-za-svet-za-noyabr-budet-samym-dorogim-za-4-goda | полная
-19.11 Зарплаты коллег можно узнать | https://kalmykovgroup.com/novosti/2026-11-19-srednie-zarplaty-kolleg-teper-mozhno-zaprosit-u-kompanii | полная
