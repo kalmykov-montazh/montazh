@@ -20,7 +20,7 @@ export const PAID = {
   pervye: {
     title: 'Гайд «Приехал в Испанию: что делать по порядку»',
     price: '19 €',
-    live: false, // включаем после тестовой покупки и «да» Евгения
+    live: true, // 04.12.2026 23:42 — тест прошёл, «да» Евгения
     plink: 'plink_1Uj53G3Ip4no8kRhuF4GM2Bt',
     url: 'https://buy.stripe.com/4gM5kw7PibYx6Rs3ma1wY01',
     btn: '📗 Гайд «Приехал в Испанию» — 19 €',
