@@ -1,0 +1,54 @@
+name: Украинская версия новостей (робот, Claude API)
+
+# 05.12.2026, решение Евгения: регулярные тексты переносим с задач Claude на робота + API,
+# чтобы не тратить недельный лимит. Платится из бесплатных API-кредитов подписки Ultra (200 $ в месяц).
+# Первая работа — перевод новостей на украинский (tools/perevod_ua.py, модель Opus 5.5).
+# ПРОВЕРКА: пока пишет в «Брокер/Посты/Новости UA робот (проверка)» — робот публикации эту папку не читает,
+# задача «FB: новости дня» продолжает делать украинскую версию сама. Claude сравнивает качество,
+# после «ок» Евгения папку меняем на «Новости UA», а украинскую версию из задачи убираем.
+# Запускается будильником (budilnik.yml) каждые 20 минут; новых новостей нет — выходит за секунды.
+
+on:
+  schedule:
+    - cron: "11 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: {group: perevod-ua, cancel-in-progress: false}
+
+env:
+  KUDA: "Брокер/Посты/Новости UA робот (проверка)"
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/rclone
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - name: Скачать свежие русские новости
+        run: |
+          mkdir -p n
+          for d in "Новости утро" "Новости день" "Новости вечер"; do
+            rclone copy "montazh:Брокер/Посты/$d" n --include "000 *.txt" --max-depth 1 --max-age 2d || true
+          done
+          rclone mkdir "montazh:$KUDA" || true
+          rclone lsf "montazh:$KUDA" --include "*.txt" --max-depth 1 > gotovo.txt || true
+          echo "русских: $(ls n | wc -l), уже переведено: $(wc -l < gotovo.txt)"
+      - name: Перевести
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then echo "::warning::секрет ANTHROPIC_API_KEY ещё не добавлен — пропуск"; exit 0; fi
+          python3 tools/perevod_ua.py n gotovo.txt out
+      - name: Положить на Диск
+        run: |
+          [ -d out ] && [ -n "$(ls -A out)" ] || { echo "новых переводов нет"; exit 0; }
+          rclone copy out "montazh:$KUDA" --max-depth 1
+          ls out
