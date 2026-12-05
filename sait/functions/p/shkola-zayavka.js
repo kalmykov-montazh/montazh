@@ -12,7 +12,7 @@
 import { nextNumber } from '../../_kg/partners.js';
 
 // Адрес веб-приложения Apps Script «Школы — заявки» (аккаунт evgeniy030982). Пусто — пока не развёрнут: заявка только админу в бот.
-const SCRIPT_URL = '';
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbx7YqbieDuLXDAb46pAXBXW7zHEKEcT71p8pVZWC10RoXV064SMiTWcc_mOeCq-uI518g/exec';
 
 const SCHOOLS = {
   aip:      { name: 'AIP Language Institute', mail: 'reservas@aipidiomas.es' },
