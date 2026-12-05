@@ -1,4 +1,6 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+05.12 Сборы за свет минус 5,6 | https://kalmykovgroup.com/novosti/2026-12-05-sbory-v-schete-za-svet-s-yanvarya-mogut-snizit-na-5-6 | коротко
+05.12 Свет сборы минус 5,6 процента | https://kalmykovgroup.com/novosti/2026-12-05-chast-scheta-za-svet-s-yanvarya-stanet-deshevle-na-5-6 | полная
 05.12 Парковка по размеру машины | https://kalmykovgroup.com/novosti/2026-12-05-platit-za-parkovku-po-razmeru-mashiny-poka-ne-nachal-ni-odin | полная
 04.12 Барселона аэропорт забастовка досмотра | https://kalmykovgroup.com/novosti/2026-12-04-v-aeroportu-barselony-bastuet-dosmotr-ocheredi-doshli-do-dve | полная
 04.12 Цены жилья INE | https://kalmykovgroup.com/novosti/2026-12-04-zhile-za-god-podorozhalo-na-11-9-slabee-vsego-pochti-za-dva | полная
@@ -37,5 +39,3 @@
 22.11 Залог за бутылки не начался | https://kalmykovgroup.com/novosti/2026-11-22-zalog-10-tsentov-za-butylku-dolzhen-byl-nachatsya-segodnya-n | полная
 21.11 Airbnb 20 дней хозяевам | https://kalmykovgroup.com/novosti/2026-11-21-airbnb-dal-hozyaevam-20-dney-chtoby-ubrat-lishnie-pravila | полная
 21.11 Чёрная пятница фото цен | https://kalmykovgroup.com/novosti/2026-11-21-do-chernoy-pyatnitsy-6-dney-samoe-vremya-sfotografirovat-tse | полная
-20.11 Airbnb посуду мыть не надо | https://kalmykovgroup.com/novosti/2026-11-20-hozyaeva-airbnb-bolshe-ne-mogut-zastavlyat-gostey-myt-posudu | полная
-20.11 Бензин минус 16 процентов | https://kalmykovgroup.com/novosti/2026-11-20-benzin-za-7-nedel-podeshevel-na-16-a-dizel-vse-esche-kusaets | полная
