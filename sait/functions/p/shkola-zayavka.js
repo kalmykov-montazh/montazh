@@ -1,0 +1,83 @@
+// /p/shkola-zayavka — форма заявки в языковую школу (kalmykovgroup.com/shkoly/), 05.12.2026.
+// Решение Евгения 30.11.2026: на сайте три школы — AIP, Euroace, Españolé. Контакт школы на сайте не показываем.
+// Контакты и поля — «Языковые школы — контакты для заявок по трём школам (05.12.2026)»:
+//   AIP      — письмо на reservas@aipidiomas.es, поля: имя, дата рождения, почта (Мартина 05.12.2026)
+//   Euroace  — письмо на escuela@euroace.net, поля пока те же, что у AIP (Марсела ещё не прислала; Евгений 05.12: «потом подкорректируем»)
+//   Españolé — Любе в WhatsApp +34 650 268 515 (её мобильный из переписки 23.11; Евгений 05.12: «вставляй пока её мобильный»),
+//              поля Любы: имя и фамилия, телефон, как связаться (Telegram / WhatsApp / звонок), по желанию возраст 16+
+// Заявка: номер ШК-N → Apps Script «Школы — заявки» (письмо школе «Alumno de Kalmykov Group» со студентом в копии + строка в таблицу школы)
+// → карточка админу в бот. Для Españolé в карточке кнопка «Отправить Любе в WhatsApp» (пока Люба не подключена к уведомлениям).
+// Имя, начинающееся с «ТЕСТ», — проба: номер ШК-ТЕСТ, школе письмо не уходит (скрипт пишет только в таблицу с пометкой), карточка админу.
+// Лежит в /p/, потому что NetX передаёт на Cloudflare только /p/, /go/, /tg/.
+import { nextNumber } from '../../_kg/partners.js';
+
+// Адрес веб-приложения Apps Script «Школы — заявки» (аккаунт evgeniy030982). Пусто — пока не развёрнут: заявка только админу в бот.
+const SCRIPT_URL = '';
+
+const SCHOOLS = {
+  aip:      { name: 'AIP Language Institute', mail: 'reservas@aipidiomas.es' },
+  euroace:  { name: 'Euroace', mail: 'escuela@euroace.net' },
+  espanole: { name: 'Españolé International House', wa: '34650268515' },
+};
+const HOW = ['WhatsApp', 'Telegram', 'Звонок', 'Email'];
+const GOALS = ['Учебная виза / ВНЖ через учёбу', 'Уже живу в Испании, нужен испанский', 'Экзамен DELE', 'Летний лагерь для ребёнка', 'Пока не знаю, нужна консультация'];
+const line = (s, n) => String(s || '').replace(/[\r\n\t]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, n);
+
+export async function onRequestPost({ request, env, waitUntil }) {
+  const json = (o, st = 200) => new Response(JSON.stringify(o), { status: st, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
+  let d = {};
+  try { d = await request.json(); } catch (e) { return json({ error: 'bad' }, 400); }
+  if (d.website) return json({ ok: true }); // ловушка для роботов
+  const key = SCHOOLS[d.school] ? d.school : '';
+  const name = line(d.name, 80);
+  const mail = line(d.mail, 120).toLowerCase();
+  const phone = String(d.phone || '').replace(/[^0-9+]/g, '').slice(0, 20);
+  const born = /^\d{4}-\d{2}-\d{2}$/.test(d.born || '') ? d.born : '';
+  const how = HOW.includes(d.how) ? d.how : '';
+  const tgu = String(d.tgu || '').replace(/^@/, '').replace(/[^a-zA-Z0-9_]/g, '').slice(0, 40);
+  const goal = GOALS.includes(d.goal) ? d.goal : '';
+  const note = String(d.note || '').replace(/\r/g, '').trim().slice(0, 1000);
+  const src = String(d.src || 'site').replace(/[^a-z0-9]/gi, '').slice(0, 20) || 'site';
+  const okMail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail);
+  const okPhone = phone.replace(/\D/g, '').length >= 8;
+  // AIP и Euroace: имя, дата рождения, почта. Españolé: имя, телефон (почта по желанию)
+  const bad = !key || name.length < 2 || !d.ok
+    || (key !== 'espanole' && (!born || !okMail))
+    || (key === 'espanole' && !okPhone)
+    || (mail && !okMail)
+    || (how === 'Telegram' && tgu.length < 3);
+  if (bad) return json({ error: 'fields' }, 400);
+
+  const s = SCHOOLS[key];
+  const test = /^тест/i.test(name);
+  const num = test ? 'ШК-ТЕСТ' : await nextNumber(env, 'shkoly');
+  const howFull = how ? how + (how === 'Telegram' ? ' @' + tgu : '') : '';
+  const bornRu = born ? born.split('-').reverse().join('.') : '';
+
+  const row = { num, school: key, schoolName: s.name, to: s.mail || '', name, born: bornRu, mail, phone, how: howFull, goal, note, src, test };
+  const toScript = SCRIPT_URL ? fetch(SCRIPT_URL, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(row), redirect: 'follow' })
+    .then(r => r.ok).catch(() => false) : Promise.resolve(false);
+
+  const card = `🆕 Заявка ${num} — языковая школа\nШкола: ${s.name}\nИмя: ${name}${bornRu ? '\nДата рождения: ' + bornRu : ''}${mail ? '\nПочта: ' + mail : ''}${phone ? '\nТелефон: ' + phone : ''}${howFull ? '\nКак связаться: ' + howFull : ''}${goal ? '\nЦель: ' + goal : ''}${note ? '\nКомментарий: ' + note : ''}\nОткуда: ${src}`;
+  const kb = [];
+  if (s.wa) {
+    const t = `Hola, Liuba! Новая заявка от Kalmykov Group ${num}\nИмя: ${name}\nТелефон: ${phone}${howFull ? '\nКак связаться: ' + howFull : ''}${goal ? '\nЦель: ' + goal : ''}${note ? '\n' + note : ''}`;
+    kb.push([{ text: 'Отправить Любе в WhatsApp', url: 'https://wa.me/' + s.wa + '?text=' + encodeURIComponent(t) }]);
+  }
+  if (phone) kb.push([{ text: 'WhatsApp клиента', url: 'https://wa.me/' + phone.replace(/\D/g, '') }]);
+  const send = (chat, text) => fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/sendMessage`, {
+    method: 'POST', headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ chat_id: chat, text, reply_markup: kb.length ? { inline_keyboard: kb } : undefined }),
+  }).catch(() => {});
+  const notify = (async () => {
+    const sent = await toScript;
+    if (!env.TG_TOKEN || !env.BOT_KV) return;
+    const admin = await env.BOT_KV.get('admin');
+    const tail = test ? '\n(проба — школе не ушло)'
+      : s.mail ? (sent ? '\n✅ Письмо школе ушло, строка в таблице' : '\n⚠️ Письмо школе НЕ ушло — переслать вручную на ' + s.mail)
+      : '\n👉 Нажмите «Отправить Любе в WhatsApp»';
+    if (admin) await send(admin, card + tail);
+  })();
+  if (typeof waitUntil === 'function') waitUntil(notify); else await notify;
+  return json({ ok: true });
+}

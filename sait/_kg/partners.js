@@ -62,6 +62,12 @@ export const PARTNERS = {
       es: '¡Hola, Dmitry! Me interesa la matriculación / servicios de coche. Solicitud {num}',
     },
   },
+  // 05.12.2026: языковые школы (решение Евгения 30.11, контакты 05.12 — «Языковые школы — контакты для заявок по трём школам»).
+  // Заявки через форму kalmykovgroup.com/shkoly/ (functions/p/shkola-zayavka.js): письмо школе «Alumno de Kalmykov Group» со студентом
+  // в копии + строка в таблицу школы (Apps Script «Школы — заявки»); Españolé — Любе в WhatsApp. Номер ШК-N общий на все школы.
+  shkoly: {
+    prefix: 'ШК', who: 'школа', topic: 'языковая школа',
+  },
 };
 
 export async function nextNumber(env, key) {
