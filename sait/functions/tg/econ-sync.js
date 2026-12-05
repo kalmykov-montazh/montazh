@@ -15,6 +15,14 @@ const PER_DAY = 8; // предохранитель, не план: скольк�
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
 // 02.12.2026 (решение Евгения): реклама — сначала по теме, иначе по большому кругу. Список и темы — sait/_kg/ads.js
+// 05.12.2026 (Евгений): нет своей картинки — фото из архива (картинки прошлых постов и новостей), не og.jpg с портретом
+async function poolPic(data, seed) {
+  let pool = data.filter(x => x.img).map(x => RAW + x.img);
+  if (!pool.length) { const nd = await fetch(SITE + '/novosti/_data.json').then(r => r.json()).catch(() => ({})); pool = Object.values(nd).filter(x => x.img).map(x => SITE + x.img); }
+  if (!pool.length) return '';
+  let h = 0; for (const ch of String(seed)) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  return pool[h % pool.length];
+}
 async function tg(env, method, body) {
   return (await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/${method}`, {
     method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body),
@@ -38,7 +46,7 @@ export async function onRequestGet({ env }) {
   else {
     const ad = pickAd(it.title + ' ' + (it.paras || []).join(' '), await env.BOT_KV.get('eadlast'), await env.BOT_KV.get('eadrota'), true, it.ad);
     const emo = it.srochno ? '🚨' : (it.emo || '💶');
-    const pic = it.img ? RAW + it.img : '';
+    const pic = it.img ? RAW + it.img : await poolPic(data, it.slug);
     const foot = `<a href="${SITE}/go/${ad[0]}?src=ek">${ad[1]}</a><br/>` +
       `📰 <a href="${NEWS_FROM_EK}">Новости и законы Испании — каждый день</a><br/>` +
       `🇪🇸 <a href="${SITE}">Всё для жизни в Испании — kalmykovgroup.com</a><br/>` +
@@ -80,7 +88,7 @@ export async function onRequestGet({ env }) {
       const link = EK_FROM_NEWS; // 29.11.2026: пригласительная ссылка «Канал новостей» — видно, сколько подписалось из тизеров
       const teaser = t.teaser || (t.paras || [])[0] || '';
       // 30.11.2026 (Евгений): в канале новостей всё с фото — анонс с картинкой поста экономики, нет её — общая og.jpg
-      let tpic = SITE + '/og.jpg';
+      let tpic = (await poolPic(data, t.slug)) || SITE + '/og.jpg';
       if (t.img && (await fetch(RAW + t.img, { method: 'HEAD' })).ok) tpic = RAW + t.img;
       const html = `<img src="${tpic}"/><h2>💶 ${esc(t.title)}</h2><p>${md(teaser)}<br/><br/><b><a href="${link}">Подробно — в канале «Испания: экономика и цены»</a></b></p>`;
       let r = await tg(env, 'sendRichMessage', { chat_id: env.NEWS_CHANNEL, rich_message: { html } });

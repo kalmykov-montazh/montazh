@@ -26,6 +26,14 @@ const RUBRICS = [
   ['💶', /цен[аыу]|налог|пособ|зарплат|подорож|деньг|пенси|€|евро\b|ипц|инфляц/],
 ];
 const rubric = it => it.emo || (RUBRICS.find(([, re]) => re.test((it.title + ' ' + (it.desc || '')).toLowerCase())) || ['🇪🇸'])[0];
+// 05.12.2026 (Евгений: «вместо фотографии идёт моя фотография… везде ставь какую-то из фотоархива»):
+// своей картинки нет — берём фото из архива (картинки прошлых новостей сайта, это фото из нашего архива), а не og.jpg с портретом
+function poolPic(data, seed) {
+  const pool = Object.values(data).filter(x => x.img).map(x => x.img);
+  if (!pool.length) return '';
+  let h = 0; for (const ch of String(seed)) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  return SITE + pool[h % pool.length];
+}
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 // 02.12.2026 (решение Евгения): реклама под новостью — сначала по теме, иначе по большому кругу. Список и темы — sait/_kg/ads.js
@@ -37,6 +45,12 @@ export async function onRequestGet({ env }) {
   const now = Date.now();
   const day = new Date(now + 3600e3).toISOString().slice(0, 10); // день по Испании (зима)
   let done = parseInt(await env.BOT_KV.get('nday:' + day) || '0', 10);
+  // 05.12.2026, «да» Евгения: одна новость про свет вышла в канал трижды — убираем дубли 90 (тизер 16:45) и 92 (FB5 20:57), оставляем 91
+  if (!(await env.BOT_KV.get('del:2026-12-05'))) {
+    const res = [];
+    for (const id of [90, 92]) res.push(await (await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/deleteMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: env.NEWS_CHANNEL, message_id: id }) })).json());
+    await env.BOT_KV.put('del:2026-12-05', JSON.stringify(res), { expirationTtl: 30 * 86400 });
+  }
   // Перевыложить вручную: в Cloudflare KV (kalmykov-bot) ключ «redo» = слаги через запятую. Выкладывает их сейчас, ключ стирает (17.11.2026)
   // Сменить аватар канала: ключ KV «setphoto» = адрес картинки на сайте (17.11.2026)
   // Логотип ES (17.11.2026): ставится один раз, флаг logo:v2
@@ -96,7 +110,7 @@ export async function onRequestGet({ env }) {
       if (!isRedo && now - Date.parse(it.published) < 4 * 3600e3) { posted.push('ждёт фото на сайте: ' + it.slug); continue; }
       pic = '';
     }
-    if (!pic) pic = SITE + '/og.jpg';
+    if (!pic) pic = poolPic(data, it.slug) || SITE + '/og.jpg';
     const html = (pic ? `<img src="${pic}"/>` : '') + `<h2>${rubric(it)} ${esc(it.title)}</h2><p>\u00a0</p>` +
       `<p>${paras.map(esc).join('<br/><br/>')}<br/><br/><b>${link}</b><br/><br/>${svc ? svc + '<br/>' : ''}${SITE_LINE}<br/>💶 <a href="https://t.me/+_I_NsC6SU4U3NDVk">Экономика и цены Испании — отдельный канал</a><br/>🔹 <a href="https://t.me/ispaniya_zakony">Подписаться на канал</a></p>`;
     r = await (await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/sendRichMessage`, {
@@ -130,7 +144,7 @@ export async function onRequestGet({ env }) {
     if (week.length >= 3) {
       const items2 = week.map(it => `<li><a href="${SITE}/novosti/${it.slug}">${esc(it.title.replace(/^\d+ [а-я]+: /i, ''))}</a></li>`).join('');
       // 30.11.2026: итог недели тоже с фото — картинка последней новости недели, нет — общая og.jpg
-      let wpic = SITE + '/og.jpg';
+      let wpic = poolPic(data, 'week' + day) || SITE + '/og.jpg';
       for (const it of week.slice().reverse()) { if (it.img && (await fetch(SITE + it.img, { method: 'HEAD' })).ok) { wpic = SITE + it.img; break; } }
       const html = `<img src="${wpic}"/><h2>🗓 Испания за неделю: главное</h2><ul>${items2}</ul><p>Все новости с подробностями — <a href="${SITE}/novosti/">на сайте</a></p>`;
       const r = await (await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/sendRichMessage`, {
