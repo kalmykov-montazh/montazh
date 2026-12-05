@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+05.12 Парковка по размеру машины | https://kalmykovgroup.com/novosti/2026-12-05-platit-za-parkovku-po-razmeru-mashiny-poka-ne-nachal-ni-odin | полная
 04.12 Барселона аэропорт забастовка досмотра | https://kalmykovgroup.com/novosti/2026-12-04-v-aeroportu-barselony-bastuet-dosmotr-ocheredi-doshli-do-dve | полная
 04.12 Цены жилья INE | https://kalmykovgroup.com/novosti/2026-12-04-zhile-za-god-podorozhalo-na-11-9-slabee-vsego-pochti-za-dva | полная
 04.12 Мост 7,5 миллиона поездок | https://kalmykovgroup.com/novosti/2026-12-04-s-15-00-nachinaetsya-most-na-trassah-zhdut-7-5-milliona-poez | полная
@@ -38,4 +39,3 @@
 21.11 Чёрная пятница фото цен | https://kalmykovgroup.com/novosti/2026-11-21-do-chernoy-pyatnitsy-6-dney-samoe-vremya-sfotografirovat-tse | полная
 20.11 Airbnb посуду мыть не надо | https://kalmykovgroup.com/novosti/2026-11-20-hozyaeva-airbnb-bolshe-ne-mogut-zastavlyat-gostey-myt-posudu | полная
 20.11 Бензин минус 16 процентов | https://kalmykovgroup.com/novosti/2026-11-20-benzin-za-7-nedel-podeshevel-na-16-a-dizel-vse-esche-kusaets | полная
-19.11 Счёт за свет самый дорогой | https://kalmykovgroup.com/novosti/2026-11-19-schet-za-svet-za-noyabr-budet-samym-dorogim-za-4-goda | полная
