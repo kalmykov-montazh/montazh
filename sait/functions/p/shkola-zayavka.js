@@ -38,6 +38,8 @@ export async function onRequestPost({ request, env, waitUntil }) {
   const goal = GOALS.includes(d.goal) ? d.goal : '';
   const note = String(d.note || '').replace(/\r/g, '').trim().slice(0, 1000);
   const src = String(d.src || 'site').replace(/[^a-z0-9]/gi, '').slice(0, 20) || 'site';
+  const SRC = { site: 'сайт', main: 'главная сайта', tg: 'Telegram', tgnews: 'Telegram — новости', tgeko: 'Telegram — экономика', tgmlm: 'Telegram — «Третий раз с нуля»', bot: 'бот @kalmykov_spain_bot', fb: 'Facebook', fbg: 'Facebook — группы', ig: 'Instagram', igdm: 'Instagram — личка', tt: 'TikTok', yt: 'YouTube', th: 'Threads', wa: 'WhatsApp', ms: 'Messenger', dm: 'личка' };
+  const srcName = (SRC[src.toLowerCase()] || src) + (SRC[src.toLowerCase()] ? ' (' + src + ')' : '');
   const okMail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail);
   const okPhone = phone.replace(/\D/g, '').length >= 8;
   // AIP и Euroace: имя, дата рождения, почта. Españolé: имя, телефон (почта по желанию)
@@ -54,11 +56,11 @@ export async function onRequestPost({ request, env, waitUntil }) {
   const howFull = how ? how + (how === 'Telegram' ? ' @' + tgu : '') : '';
   const bornRu = born ? born.split('-').reverse().join('.') : '';
 
-  const row = { num, school: key, schoolName: s.name, to: s.mail || '', name, born: bornRu, mail, phone, how: howFull, goal, note, src, test };
+  const row = { num, school: key, schoolName: s.name, to: s.mail || '', name, born: bornRu, mail, phone, how: howFull, goal, note, src: srcName, test };
   const toScript = SCRIPT_URL ? fetch(SCRIPT_URL, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(row), redirect: 'follow' })
     .then(r => r.ok).catch(() => false) : Promise.resolve(false);
 
-  const card = `🆕 Заявка ${num} — языковая школа\nШкола: ${s.name}\nИмя: ${name}${bornRu ? '\nДата рождения: ' + bornRu : ''}${mail ? '\nПочта: ' + mail : ''}${phone ? '\nТелефон: ' + phone : ''}${howFull ? '\nКак связаться: ' + howFull : ''}${goal ? '\nЦель: ' + goal : ''}${note ? '\nКомментарий: ' + note : ''}\nОткуда: ${src}`;
+  const card = `🆕 Заявка ${num} — языковая школа\nШкола: ${s.name}\nИмя: ${name}${bornRu ? '\nДата рождения: ' + bornRu : ''}${mail ? '\nПочта: ' + mail : ''}${phone ? '\nТелефон: ' + phone : ''}${howFull ? '\nКак связаться: ' + howFull : ''}${goal ? '\nЦель: ' + goal : ''}${note ? '\nКомментарий: ' + note : ''}\nОткуда: ${srcName}`;
   const kb = [];
   if (s.wa) {
     const t = `Hola, Liuba! Новая заявка от Kalmykov Group ${num}\nИмя: ${name}\nТелефон: ${phone}${howFull ? '\nКак связаться: ' + howFull : ''}${goal ? '\nЦель: ' + goal : ''}${note ? '\n' + note : ''}`;
