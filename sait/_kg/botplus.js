@@ -75,7 +75,7 @@ export function chainStep1(u, GUIDES, NEXT) {
   const g = pool.find(k => GUIDES[k] && !GUIDES[k].hidden && !u.guides.includes(k));
   if (!g) return null;
   return {
-    text: `Добрый день! Вчера вы брали у меня шпаргалку. Вот ещё одна, которая обычно нужна следом: «${GUIDES[g].btn || GUIDES[g].title}»`,
+    text: `Добрый день! Вчера вы брали у меня шпаргалку. Вот ещё одна, которая обычно нужна следом: «${GUIDES[g].btn || GUIDES[g].title}»\n\nА цены, зарплаты и деньги в Испании — в канале https://t.me/+mycffc-5M0Q4MTlk`, link_preview_options: { is_disabled: true },
     reply_markup: { inline_keyboard: [[{ text: '👉 Прислать', callback_data: 'g:' + g }]].concat([humanRow()]) },
   };
 }
