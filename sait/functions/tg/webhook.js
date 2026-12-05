@@ -41,13 +41,14 @@ async function sendGuide(env, chat, key, u) {
     document: `${SITE}/gaidy/${g.slug}.pdf`,
     caption: g.ua ? `${g.title}\n\nЗбережіть, щоб був під рукою` : g.nopage ? `${g.title}\n\nСохраните, чтобы был под рукой` : `${g.title}\n\nСохраните, чтобы была под рукой. Подробнее на сайте: ${SITE}/gaidy/${g.slug}`,
   });
-  const extra = g.ua ? 'Шукаєте житло? Свіжі варіанти оренди та продажу — в моєму каналі @kalmykov_realty' : g.rent
-    ? 'Ищете квартиру? Свежие варианты аренды и продажи — в моём канале @kalmykov_realty'
-    : 'Если будут вопросы по Испании, пишите сюда, отвечу';
-  const news = g.ua ? '\n\nНовини та закони Іспанії щодня — в каналі https://t.me/+DF-daga43CM5MzVk\nЕкономіка й ціни Іспанії — в каналі https://t.me/+mycffc-5M0Q4MTlk' : '\n\nНовости и законы Испании каждый день — в канале https://t.me/+DF-daga43CM5MzVk\nЭкономика и цены Испании — в канале https://t.me/+mycffc-5M0Q4MTlk';  // 02.12.2026: оба канала на равных
+  // 05.12.2026 (решение Евгения): коротко — следующая шпаргалка, один канал, 4 кнопки, без большой карточки. Экономика — в цепочке через день
+  const nx = NEXT[key] ? (GUIDES[NEXT[key]].btn || GUIDES[NEXT[key]].title).replace(/^[^А-Яа-яЁёІіЇїЄє]+/, '') : '';
+  const text = g.ua
+    ? 'Новини та закони Іспанії щодня — в каналі https://t.me/+DF-daga43CM5MzVk'
+    : (nx ? `Следом пригодится шпаргалка «${nx}» 👇\n\n` : '') + 'Новости и законы Испании каждый день — в канале https://t.me/+DF-daga43CM5MzVk';
   await tg(env, 'sendMessage', {
-    chat_id: chat, text: extra + news + (NEXT[key] ? `\n\nСледом пригодится: «${GUIDES[NEXT[key]].btn || GUIDES[NEXT[key]].title}»` : '') + '\n\nДругие шпаргалки — по кнопкам ниже',
-    reply_markup: { inline_keyboard: (NEXT[key] ? [[{ text: '👉 ' + (GUIDES[NEXT[key]].btn || GUIDES[NEXT[key]].title), callback_data: 'g:' + NEXT[key] }]] : []).concat(g.ua ? [] : guideRows(key), MENU, u ? [shareRow(u.id, key)] : [], [humanRow()]) },
+    chat_id: chat, text, link_preview_options: { is_disabled: true },
+    reply_markup: { inline_keyboard: (NEXT[key] && !g.ua ? [[{ text: '👉 ' + nx, callback_data: 'g:' + NEXT[key] }]] : []).concat(g.ua ? [] : guideRows(key), [[{ text: '📚 Все шпаргалки и гайды', callback_data: 'menu' }]]) },
   });
   // 03.12.2026: первый раз — вопрос «Вы сейчас…», дальше шпаргалки и партнёры под человека
   if (u && !u.seg && !u.segq && !g.ua) { await tg(env, 'sendMessage', Object.assign({ chat_id: chat }, segQuestion())); u.segq = 1; if (env.BOT_KV) await env.BOT_KV.put('u:' + u.id, JSON.stringify(u)); }
@@ -226,6 +227,8 @@ export async function onRequestPost({ request, env }) {
         if (env.BOT_KV) await env.BOT_KV.put(`wait:${k}:${q.from.id}`, new Date().toISOString());
         await tg(env, 'sendMessage', { chat_id: qc, text: 'Записал. Как только видеогайд выйдет, пришлю сюда первым' });
         if (admin && String(qc) !== admin) await tg(env, 'sendMessage', { chat_id: admin, text: `🔔 Ждёт видеогайд: ${who}` });
+      } else if (data === 'menu') {
+        await sendMenu(env, qc);
       } else if (data === 'razbor') {
         await remember(env, q.from, '');
         await tg(env, 'sendMessage', { chat_id: qc, text: RAZBOR_TEXT });
