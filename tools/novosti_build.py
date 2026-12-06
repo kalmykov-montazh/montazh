@@ -72,6 +72,33 @@ def save_ua_titles(m):
     if all(d.get(k) == v for k, v in m.items()): return
     d.update(m); p.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding='utf-8')
 
+def ua_titles_api(items):
+    """Переводит заголовки без 'ua' через Claude API. Возвращает True, если что-то добавилось"""
+    import os, urllib.request
+    key = os.environ.get('ANTHROPIC_API_KEY')
+    todo = [it for it in items if not it.get('ua')]
+    if not key or not todo: return False
+    num = '\n'.join(f'{i+1}. {it["title"]}' for i, it in enumerate(todo))
+    prompt = ('Переведи заголовки новостей про Испанию с русского на украинский: жива українська мова, без суржика і русизмів, '
+              'дати («6 декабря:») теж перекласти («6 грудня:»), числа, відсотки, назви і абревіатури (ВНЖ, NIE, TIE, DGT) не міняти, нічого не додавати. '
+              'Відповідь — тільки рядки у форматі «номер. переклад», стільки ж рядків, скільки заголовків.\n\n' + num)
+    body = json.dumps({'model': os.environ.get('PEREVOD_MODEL', 'claude-opus-5-5'), 'max_tokens': 4000,
+                       'messages': [{'role': 'user', 'content': prompt}]}).encode()
+    req = urllib.request.Request('https://api.anthropic.com/v1/messages', data=body, headers={
+        'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json'})
+    out = json.loads(urllib.request.urlopen(req, timeout=120).read())
+    text = ''.join(b.get('text', '') for b in out.get('content', []))
+    got = {}
+    for line in text.splitlines():
+        m = re.match(r'\s*(\d+)[.)]\s*(.+)', line)
+        if m: got[int(m.group(1))] = m.group(2).strip()
+    n = 0
+    for i, it in enumerate(todo):
+        t = got.get(i + 1)
+        if t and len(t) < 300: it['ua'] = t; n += 1
+    print('украинских заголовков через API:', n, 'из', len(todo))
+    return n > 0
+
 def parse_extra(text):
     """Файл «Новости сайт/ДД.ММ тема.txt»: разделы @что делать: / @подробнее: / @источники: (строки «ссылка | название»)"""
     sec, out = None, {'todo': [], 'more': [], 'src': []}
@@ -394,6 +421,11 @@ def main(src_dir, removed_list, extra_dir=None):
             h = parse(f.read_text(encoding='utf-8', errors='replace'))[1]
             ua = clean_title(h) if h else ''
             if ua and not data[k].get('ua'): data[k]['ua'] = ua; changed = True
+    # 06.12.2026 (Евгений «да» на перевод): у кого украинского заголовка так и нет — переводит Claude API одним запросом
+    # (секрет ANTHROPIC_API_KEY, кредиты Ultra). Только свежие 30 — те, что видны на главной и в списках
+    try:
+        if ua_titles_api(sorted(data.values(), key=lambda x: x['published'], reverse=True)[:30]): changed = True
+    except Exception as e: print('ua_titles_api:', e)
     save_ua_titles({it['title']: it['ua'] for it in data.values() if it.get('ua')})
     if attach_photos(data): changed = True
     items = sorted(data.values(), key=lambda x: x['published'], reverse=True)
