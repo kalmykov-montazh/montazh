@@ -54,14 +54,18 @@ const A = {
   espanole: '🇪🇸 Испанский в Валенсии — школа Españolé: курсы от 16 лет, жильё от школы, экзамен DELE',
   aip: '🎓 Учебная виза в Испанию — годовой курс испанского в AIP Language Institute',
   euroace: '🗣 Разговорный испанский вечером после работы — школа Euroace в Валенсии',
+  // 06.12.2026: VPN (CJ) — свои сайты, банк и ТВ из Испании, защита в общественном Wi-Fi
+  vpn: '🔐 VPN NordVPN: свои сайты, банк и ТВ из Испании, защита в кафе и аэропорту',
+  surfshark: '🛡 VPN Surfshark: одна подписка на все телефоны и ноутбуки семьи',
+  hidemy: '🕶 VPN HideMy.name: сайт и поддержка на русском',
 };
 
 // Круг: поездки вперемешку с партнёрами, чтобы подряд не шло 5 прокатов машин
 const ROTA_KEYS = [
   'avto', 'ipoteka', 'priehal', 'bilety', 'cheklist', 'oteli', 'rastamozhka', 'arendagaid', 'simbye', 'yuristy', 'espanole', 'muzei', 'investory',
-  'transfer', 'bbva', 'aip', 'videogaid', 'ekskursii', 'mebel', 'bagazh', 'strahovka', 'priehal', 'audiogid', 'razbor', 'euroace', 'vio', 'oae',
-  'economybookings', 'arendagaid', 'remont', 'airalo', 'legalizaciya', 'tiqets', 'kondicionery', 'espanole', 'welcome', 'upravlenie',
-  'sputnik', 'videogaid', 'aviaapp', 'montazh', 'qeeq', 'esim', 'autoeurope', 'getrentacar',
+  'transfer', 'vpn', 'bbva', 'aip', 'videogaid', 'ekskursii', 'mebel', 'bagazh', 'strahovka', 'priehal', 'audiogid', 'razbor', 'euroace', 'vio', 'oae',
+  'economybookings', 'surfshark', 'arendagaid', 'remont', 'airalo', 'legalizaciya', 'tiqets', 'kondicionery', 'espanole', 'welcome', 'upravlenie',
+  'sputnik', 'hidemy', 'videogaid', 'aviaapp', 'montazh', 'qeeq', 'esim', 'autoeurope', 'getrentacar',
 ];
 export const ROTA = ROTA_KEYS.map(k => [k, A[k]]);
 
@@ -87,6 +91,7 @@ const TOPIC_NEWS = [
   [/учебн\S* виз|студенческ\S* виз|виз\S* (на |для )?учеб|поступ\S* в (вуз|университет)/, 'aip'],
   [/испанск\S* (язык|курс)|курс\S* испанск|учить испанск|языков\S* школ|школ\S* испанск|\bdele\b/, 'espanole'],
   [/испанск\S* (язык|курс)|курс\S* испанск|учить испанск|языков\S* школ|\bdele\b/, 'euroace'],
+  [/\bvpn\b|\bвпн\b|блокир\S* (сайт|доступ|приложен)|wi-?fi|вайфай|кибератак|хакер|утечк\S* данных/, 'vpn'],
   [/монтаж|блогер|tiktok|тикток|youtube|ютуб|instagram|инстаграм|соцсет/, 'montazh'],
   [/страхов/, 'strahovka'],
   [/рейс|самол[её]т|аэропорт|авиа|лоукост|ryanair|vueling|iberia|wizz/, 'bilety'],
@@ -107,6 +112,7 @@ const TOPIC_ECON = [
   [/страхов/, 'strahovka'],
   [/кондиционер/, 'kondicionery'],
   [/бензин|дизел|топлив|машин|авто|itv|dgt/, 'avto'],
+  [/\bvpn\b|\bвпн\b|блокир\S* (сайт|доступ|приложен)|wi-?fi|вайфай|кибератак|хакер|утечк\S* данных/, 'vpn'],
   [/роуминг|мобильн|связь|интернет|esim/, 'simbye'],
   [/авиа|рейс|аэропорт|самол/, 'bilety'],
   [/турист|туризм|отел|путешеств|отпуск/, 'oteli'],
