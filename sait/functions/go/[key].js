@@ -27,6 +27,11 @@ const SERVICES = {
   yuristy: 'https://kalmykovgroup.com/yuristy/',   // 26.11.2026: юристы-партнёры (Алина, ProSpain)
   poezdki: 'https://kalmykovgroup.com/poezdki/',
   // 28.11.2026: Simbye eSIM через Awin (20%, промокод KALMYKOV −15%, засчитывается и без клика), HelloSafe — страховка в поездку (Awin)
+  // 06.12.2026: VPN через CJ (одобрены сразу): NordVPN 40%, Surfshark 40%, HideMy.name 25% с продажи. /go/vpn — основной (NordVPN)
+  vpn: 'https://www.tkqlhce.com/click-101952002-15545954',
+  nordvpn: 'https://www.tkqlhce.com/click-101952002-15545954',
+  surfshark: 'https://www.dpbolvw.net/click-101952002-15438560',
+  hidemy: 'https://www.tkqlhce.com/click-101952002-15618461',
   simbye: 'https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3169689&clickref=go&ued=https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV',
   'strahovka-poezdka': 'https://kalmykovgroup.com/strahovka/', // 01.12.2026: HelloSafe (Awin) закрывается — временно на Анну
   // 02.12.2026 (решение Евгения): весь большой круг рекламы под постами каналов (sait/_kg/ads.js). Поездки — партнёрские ссылки Travelpayouts.
