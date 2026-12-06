@@ -183,6 +183,7 @@ def wa(text):
 def page(title, desc, canon, body, extra=''):
     return f"""<!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{canon}">
@@ -262,8 +263,14 @@ def article_html(it):
         body = body.replace(f"<article class=\"card\"><h1>", f"<article class=\"card\"><img src=\"{it['img']}\" alt=\"\" style=\"width:100%;border-radius:12px;margin:0 0 14px;display:block\" loading=\"lazy\"><h1>", 1)
     html_ = page(it['title'] + ' — новости Испании', it['desc'], f"{BASE}/novosti/{it['slug']}", body, extra)
     if it.get('img'):
-        html_ = html_.replace(f'content="{BASE}/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">', f'content="{BASE}{it["img"]}">')
-        html_ = html_.replace(f"\"image\": [\"{BASE}/og.jpg\"]", f"\"image\": [\"{BASE}{it['img']}\"]")
+        # 06.12.2026: для Google Discover — широкое фото 1200×675 в превью и в разметке (если есть), вертикальное — вторым
+        wide = f"/novosti/img-wide/{it['slug']}.jpg"
+        if (NEWS / 'img-wide' / f"{it['slug']}.jpg").exists():
+            html_ = html_.replace(f'content="{BASE}/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">', f'content="{BASE}{wide}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="675">')
+            html_ = html_.replace(f"\"image\": [\"{BASE}/og.jpg\"]", f"\"image\": [\"{BASE}{wide}\", \"{BASE}{it['img']}\"]")
+        else:
+            html_ = html_.replace(f'content="{BASE}/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">', f'content="{BASE}{it["img"]}">')
+            html_ = html_.replace(f"\"image\": [\"{BASE}/og.jpg\"]", f"\"image\": [\"{BASE}{it['img']}\"]")
     return html_
 
 def index_html(items):
@@ -335,14 +342,15 @@ def attach_photos(data, zhurnal='zhurnal.txt'):
             it['img'] = f"/novosti/img/{it['slug']}.jpg"; it['photo'] = name; changed = True
             # 17.11.2026: горизонтальная копия 16:9 для Telegram-канала (фото на всю ширину, без белых полос)
             try:
-                from PIL import Image
+                from PIL import Image, ImageOps
                 (NEWS / 'img-wide').mkdir(exist_ok=True)
-                im = Image.open(str(out)); w, h = im.size; nh = int(w * 9 / 16)
+                im = ImageOps.exif_transpose(Image.open('/tmp/ph_src')).convert('RGB'); w, h = im.size; nh = int(w * 9 / 16)   # 06.12.2026: из оригинала, 1200×675 для Discover
                 if nh > h:
                     nw = int(h * 16 / 9); l = (w - nw) // 2; c = im.crop((l, 0, l + nw, h))
                 else:
                     t = (h - nh) // 2; c = im.crop((0, t, w, t + nh))
-                c.convert('RGB').save(str(NEWS / 'img-wide' / f"{it['slug']}.jpg"), 'JPEG', quality=86)
+                c = c.convert('RGB').resize((1200, 675), Image.LANCZOS)
+                c.save(str(NEWS / 'img-wide' / f"{it['slug']}.jpg"), 'JPEG', quality=86)
             except Exception as e3:
                 print('широкое фото не вышло:', str(e3)[:80])
             print('фото', it['slug'], '←', name)
