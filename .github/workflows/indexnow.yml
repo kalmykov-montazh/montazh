@@ -1,0 +1,118 @@
+name: IndexNow — новые страницы сайта в Bing и Яндекс
+
+# 06.12.2026, решение Евгения: каждая новая или изменённая страница kalmykovgroup.com сама уходит в Bing и Яндекс (IndexNow).
+# Ключ: sait/d520f665d600465d8e6c4e0dd24ff4c9.txt (06.12 Bing ответил 202).
+# Как работает: берём .html из sait/, изменённые с последнего отправленного коммита (logs/indexnow.last),
+# превращаем в адреса сайта (без .html, index.html → папка/), ждём 4 минуты (хостинг забирает с GitHub раз в 3 минуты)
+# и шлём пачкой на api.indexnow.org. Ответ — в аннотацию запуска и в logs/indexnow.log.
+# Запасной заход каждый час: коммиты роботов (новости на сайт) идут через GITHUB_TOKEN и событие push не запускают,
+# поэтому раз в час добираем всё, что изменилось с прошлой отправки. Вручную: Run workflow, поле urls — адреса через пробел.
+
+on:
+  push:
+    branches: [main]
+    paths: ["sait/**"]
+  schedule:
+    - cron: "37 * * * *"
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Доп. адреса через пробел (необязательно)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency: {group: indexnow, cancel-in-progress: false}
+
+jobs:
+  send:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      HOST: kalmykovgroup.com
+      KEY: d520f665d600465d8e6c4e0dd24ff4c9
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 300
+      - name: Собрать адреса
+        id: urls
+        env:
+          EXTRA_URLS: ${{ github.event.inputs.urls }}
+        run: |
+          mkdir -p logs
+          HEAD_SHA=$(git rev-parse HEAD)
+          BASE=""
+          [ -f logs/indexnow.last ] && BASE=$(tr -d ' \n' < logs/indexnow.last)
+          if [ -z "$BASE" ] && [ "${{ github.event_name }}" = "push" ]; then BASE="${{ github.event.before }}"; fi
+          if [ -n "$BASE" ] && ! git cat-file -e "$BASE^{commit}" 2>/dev/null; then
+            echo "::warning::коммит $BASE не найден в истории, беру последние 20 коммитов"; BASE=$(git rev-parse HEAD~20 2>/dev/null || echo "")
+          fi
+          : > urls.txt
+          if [ -n "$BASE" ] && [ "$BASE" != "$HEAD_SHA" ]; then
+            git diff --name-only --diff-filter=AMR "$BASE" "$HEAD_SHA" -- 'sait/*.html' 'sait/**/*.html' > files.txt || true
+          else
+            : > files.txt
+          fi
+          while IFS= read -r f; do
+            [ -z "$f" ] && continue
+            p="${f#sait/}"
+            case "/$p" in
+              */_*|/functions/*|/p/*|/go/*|/google*.html|*/404.html) continue ;;
+            esac
+            p="${p%.html}"
+            if [ "$p" = "index" ]; then p=""; elif [ "${p##*/}" = "index" ]; then p="${p%index}"; fi
+            echo "https://$HOST/$p" >> urls.txt
+          done < files.txt
+          for u in $EXTRA_URLS; do case "$u" in https://$HOST/*) echo "$u" >> urls.txt ;; esac; done
+          sort -u urls.txt -o urls.txt
+          echo "n=$(grep -c . urls.txt || true)" >> "$GITHUB_OUTPUT"
+          echo "head=$HEAD_SHA" >> "$GITHUB_OUTPUT"
+          echo "Адресов: $(grep -c . urls.txt || true)"; cat urls.txt
+      - name: Подождать, пока сайт заберёт свежие страницы
+        if: steps.urls.outputs.n != '0'
+        run: sleep 240
+      - name: Отправить в IndexNow
+        if: steps.urls.outputs.n != '0'
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, datetime
+          urls = [u.strip() for u in open('urls.txt', encoding='utf-8') if u.strip()]
+          host, key = os.environ['HOST'], os.environ['KEY']
+          lines = []
+          now = (datetime.datetime.utcnow() + datetime.timedelta(hours=1)).strftime('%Y-%m-%d %H:%M')
+          for i in range(0, len(urls), 9000):
+              part = urls[i:i + 9000]
+              body = json.dumps({'host': host, 'key': key, 'keyLocation': f'https://{host}/{key}.txt', 'urlList': part}).encode()
+              req = urllib.request.Request('https://api.indexnow.org/indexnow', data=body,
+                                           headers={'Content-Type': 'application/json; charset=utf-8'})
+              try:
+                  code = urllib.request.urlopen(req, timeout=60).status
+              except urllib.error.HTTPError as e:
+                  code = e.code
+              except Exception as e:
+                  code = f'ошибка {e}'
+              ok = code in (200, 202)
+              lines.append(f'{now} | {"OK" if ok else "ОШИБКА"} {code} | {len(part)} адр. | ' + ' '.join(part))
+              print(('::notice::' if ok else '::error::') + f'IndexNow ответ {code}, адресов {len(part)}: ' + ' '.join(part)[:900])
+          with open('logs/indexnow.log', 'a', encoding='utf-8') as f:
+              f.write('\n'.join(lines) + '\n')
+          if any('ОШИБКА' in l for l in lines):
+              open('indexnow.failed', 'w').close()
+          PY
+      - name: Нечего отправлять
+        if: steps.urls.outputs.n == '0'
+        run: echo "::notice::IndexNow — новых страниц нет"
+      - name: Записать журнал и отметку
+        if: always()
+        run: |
+          # не ушло — отметку не двигаем, адреса уйдут следующим заходом
+          if [ ! -f indexnow.failed ] && [ -n "${{ steps.urls.outputs.head }}" ]; then echo "${{ steps.urls.outputs.head }}" > logs/indexnow.last; fi
+          git add logs/ 2>/dev/null || true
+          if git diff --cached --quiet; then [ -f indexnow.failed ] && exit 1; exit 0; fi
+          git config user.name "kalmykov-robot"; git config user.email "robot@kalmykovgroup.com"
+          git commit -qm "IndexNow: журнал $(date -u +%F\ %H:%M)"
+          for i in 1 2 3; do git pull -q --rebase --autostash && git push -q && break; sleep 5; done
+          if [ -f indexnow.failed ]; then echo "::error::IndexNow не принял — повтор в следующий заход"; exit 1; fi
