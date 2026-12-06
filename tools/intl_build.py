@@ -473,6 +473,15 @@ def specialists(lang):
             + yuristy_build.insert('<!--lw--><!--/lw-->', lang) + f'<div class="spg">{card}</div></div></section>')
 
 def home_page(lang, items):
+    # 06.12.2026: главные EN/ES — новый дизайн kg.css (tools/intl_home.py). Старая сборка ниже — запасная, если новая упадёт.
+    try:
+        import intl_home
+        return intl_home.page(lang, items, sys.modules[__name__])
+    except Exception as e:
+        print('intl_home:', lang, e)
+    return home_page_legacy(lang, items)
+
+def home_page_legacy(lang, items):
     u = UI[lang]
     styles, links, trip, flf = home_assets()
     tb, miss = trip_block(lang, trip)
@@ -566,6 +575,11 @@ def main():
         (d / 'legal.html').write_text(legal_page(lang), encoding='utf-8')
         urls += [(f'/{lang}/', TODAY), (f'/{lang}/{UI[lang]["art"]}/', TODAY)]
         report.append(f'{lang}: {len(items)} статей' + (f', без перевода в блоке «Поездки»: {miss}' if miss else ''))
+    try:  # 06.12.2026: языковые школы на EN/ES (tools/shkoly_intl.py)
+        import shkoly_intl
+        for lang in ('en', 'es'): shkoly_intl.build(lang)
+        urls += [(f'/{shkoly_intl.DIR[l]}/{p}', TODAY) for l in ('en', 'es') for p in shkoly_intl.PAGES]
+    except Exception as e: print('shkoly_intl:', e)
     urls += [('/en/lawyers/', TODAY), ('/es/abogados/', TODAY), ('/en/mortgage/', TODAY), ('/es/hipoteca/', TODAY)]  # 26.11.2026: страницы юристов (tools/yuristy_build.py)
     update_sitemap(urls)
     print('; '.join(report))
