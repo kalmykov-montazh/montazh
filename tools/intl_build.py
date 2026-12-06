@@ -358,6 +358,7 @@ def page_head(lang, title, desc, canon, alts, extra=''):
     links += f'<link rel="stylesheet" href="/intl.css?v={hashlib.md5((SITE / "intl.css").read_bytes()).hexdigest()[:8]}">'
     return (f'<!doctype html>\n<html lang="{UI[lang]["html_lang"]}">\n<head>\n<meta charset="utf-8">\n<meta name="yandex-verification" content="e8fb6e7bd373e00e">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
+            '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">\n'
             f'<title>{esc(title)}</title>\n<meta name="description" content="{esc(desc)}">\n'
             f'<link rel="canonical" href="{BASE}{canon}">\n{hreflang(alts)}\n'
             f'<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">'

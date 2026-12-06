@@ -137,7 +137,7 @@ h1{font-size:28px;line-height:1.25;color:#16294a;margin:0 0 8px}.card h2{font-si
 @media (max-width:640px){h1{font-size:23px}.card{padding:18px}}'''
 
 def head(title, desc, canon, ld, alts=''):
-    return (f'<!doctype html>\n<html lang="ru"><head><meta charset="utf-8"><meta name="yandex-verification" content="e8fb6e7bd373e00e"><meta name="viewport" content="width=device-width,initial-scale=1">\n'
+    return (f'<!doctype html>\n<html lang="ru"><head><meta charset="utf-8"><meta name="yandex-verification" content="e8fb6e7bd373e00e"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">\n'
             f'<title>{esc(title)}</title><meta name="description" content="{esc(desc)}">\n'
             f'<link rel="canonical" href="{canon}">{alts}<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">\n'
             f'<meta property="og:image" content="{BASE}/og.jpg"><meta name="twitter:card" content="summary_large_image"><meta property="og:url" content="{canon}">\n'
