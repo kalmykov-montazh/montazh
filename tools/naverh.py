@@ -12,7 +12,9 @@ ARIA = {'uk': 'Вгору', 'en': 'Back to top', 'es': 'Volver arriba'}
 
 
 def snippet():
-    s = (SITE / 'index.html').read_text(encoding='utf-8')
+    # 06.12.2026: главная на kg.css без inline-стилей — образец кнопки берём из снимка главной до редизайна
+    legacy = Path(__file__).resolve().parent / 'home_legacy.html'
+    s = (legacy if legacy.exists() else SITE / 'index.html').read_text(encoding='utf-8')
     i = s.index('<!-- 24.11.2026: кнопка «Наверх»')
     j = s.index('</script>', s.index('id="naverh"')) + len('</script>')
     return s[i:j]

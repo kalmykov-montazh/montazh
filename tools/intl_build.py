@@ -237,7 +237,11 @@ def hreflang(alts):
 
 # ── стили главной (берём из index.html, чтобы дизайн совпадал) ──────────────────────────────
 def home_assets():
-    s = (SITE / 'index.html').read_text(encoding='utf-8')
+    # 06.12.2026: русская главная перешла на дизайн-систему kg.css (tools/redesign_apply.py) и больше не несёт
+    # inline-стилей и старой разметки «Поездок». EN/ES пока собираются из снимка главной до редизайна
+    # (tools/home_legacy.html), чтобы /en/ и /es/ не сломались. Новые акции в «Поездках» для EN/ES — править в снимке.
+    legacy = Path(__file__).resolve().parent / 'home_legacy.html'
+    s = (legacy if legacy.exists() else SITE / 'index.html').read_text(encoding='utf-8')
     head = s[s.index('<head>'):s.index('</head>')]
     styles = ''.join(re.findall(r'<style\b[^>]*>.*?</style>', head, re.S))
     links = ''.join(re.findall(r'<link rel="(?:preconnect|stylesheet)"[^>]*>', head))
@@ -574,6 +578,7 @@ def main():
         import yuristy_build; yuristy_build.main()
         import ipoteka_build; ipoteka_build.main()   # 03.12.2026: форма ипотеки на UA/EN/ES
         import naverh; print('наверх:', naverh.add_all())
+        import kg_pages; print('kg-pages.css:', kg_pages.add_all())   # 06.12.2026: внутренние страницы RU/UA на дизайн-системе
         import ga; print('аналитика:', ga.add_all())   # 26.11.2026: Google Analytics + согласие на cookie (tools/ga.py)
     except Exception as e: print('naverh:', e)
     try:  # 26.11.2026: окошко «имя, фамилия, телефон» перед WhatsApp к партнёру (tools/waform.py)
