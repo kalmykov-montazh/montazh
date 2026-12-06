@@ -2660,7 +2660,8 @@
    ]
   },
   "img": "/novosti/img/2026-11-27-na-prazdniki-za-granitsu-kak-ne-otdat-polpoezdki-za-mobilnyy.jpg",
-  "photo": "20261122_000920.jpg"
+  "photo": "20261122_000920.jpg",
+  "ua": "На свята за кордон: як не віддати пів поїздки за мобільний інтернет"
  },
  "27.11 Пенсии с января плюс 3,5": {
   "slug": "2026-11-27-pensii-s-yanvarya-podnimut-na-3-5-minimalnye-na-8-8",
@@ -2857,7 +2858,8 @@
   "source": "000 28.11 В Валенсии началось Рождество.txt",
   "emo": "",
   "img": "/novosti/img/2026-11-28-v-kontse-noyabrya-valensiya-budto-pereklyuchaetsya-v-etu-pya.jpg",
-  "photo": "20261127_203809_bf354174.jpg"
+  "photo": "20261127_203809_bf354174.jpg",
+  "ua": "Наприкінці листопада Валенсія ніби перемикається. Цієї п'ятниці ввечері центру було не впізнати"
  },
  "28.11 Завтра выборы что взять": {
   "slug": "2026-11-28-zavtra-vybory-chto-vzyat-s-soboy-i-skolko-chasov-dadut-na-ra",
@@ -2995,7 +2997,8 @@
      "Как добраться из аэропорта Валенсии в центр"
     ]
    ]
-  }
+  },
+  "ua": "Трансфер з аеропорту: як не стояти в черзі на таксі після перельоту й заощадити 5%"
  },
  "28.11 Casa 47 лотерея 312 квартир": {
   "slug": "2026-11-28-gosudarstvo-razygraet-312-kvartir-arenda-ot-350-evro-dogovor",
@@ -3281,7 +3284,8 @@
      "Demócrata — первые результаты 29N и явка"
     ]
    ]
-  }
+  },
+  "ua": "29 листопада: Вибори в Іспанії — попередні результати, у PP і Vox разом 184 місця"
  },
  "30.11 Выборы итоги": {
   "slug": "2026-11-30-itogi-vyborov-v-ispanii-u-pp-132-mesta-u-psoe-116-u-vox-52",
@@ -3921,7 +3925,8 @@
   "source": "000 02.12 Скидка на свет социальный тариф.txt",
   "emo": "",
   "img": "/novosti/img/2026-12-02-skidka-na-svet-dlya-uyazvimyh-semey-s-yanvarya-mozhet-upast.jpg",
-  "photo": "20261006_184126_0baf43b9.jpg"
+  "photo": "20261006_184126_0baf43b9.jpg",
+  "ua": "Знижка на світло для вразливих родин із січня може впасти з 57,5% до 50%"
  },
  "03.12 Новая аренда плюс 6 процентов": {
   "slug": "2026-12-03-snyat-novuyu-kvartiru-za-god-stalo-dorozhe-na-6",
@@ -4035,7 +4040,8 @@
   "source": "000 03.12 Бензин минус 6 центов.txt",
   "emo": "",
   "img": "/novosti/img/2026-12-03-litr-benzina-za-nedelyu-podeshevel-na-6-tsentov-uzhe-1-497.jpg",
-  "photo": "20251223_112252.jpg"
+  "photo": "20251223_112252.jpg",
+  "ua": "Літр бензину за тиждень подешевшав на 6 центів, уже 1,497 €"
  },
  "03.12 Срок на операцию по закону": {
   "slug": "2026-12-03-u-ocheredi-na-operatsiyu-est-predelnyy-srok-i-o-nem-malo-kto",
@@ -4240,7 +4246,8 @@
   "source": "000 04.12 Рождественский стол дороже.txt",
   "emo": "",
   "img": "/novosti/img/2026-12-04-produkty-k-rozhdestvu-za-god-podorozhali-na-8-6-silnee-vsego.jpg",
-  "photo": "20261007_222729.jpg"
+  "photo": "20261007_222729.jpg",
+  "ua": "Продукти до Різдва за рік подорожчали на 8,6%, найбільше з 2018 року"
  },
  "04.12 Цены жилья INE": {
   "slug": "2026-12-04-zhile-za-god-podorozhalo-na-11-9-slabee-vsego-pochti-za-dva",
@@ -4487,7 +4494,8 @@
   "source": "000 05.12 Сборы за свет минус 5,6.txt",
   "emo": "",
   "img": "/novosti/img/2026-12-05-sbory-v-schete-za-svet-s-yanvarya-mogut-snizit-na-5-6.jpg",
-  "photo": "20260830_194708.jpg"
+  "photo": "20260830_194708.jpg",
+  "ua": "Збори в рахунку за світло з січня можуть знизити на 5,6%"
  },
  "05.12 Свет сборы минус 5,6 процента": {
   "slug": "2026-12-05-chast-scheta-za-svet-s-yanvarya-stanet-deshevle-na-5-6",
