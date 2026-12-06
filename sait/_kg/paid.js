@@ -45,6 +45,23 @@ export const PAID = {
     offer: 'Видеогайд «Договор аренды без ловушек» — разбираю договор аренды по пунктам на экране: что законно, что нет и что просить поменять до подписи.\n\n' +
       'Выходит на днях, цена 29 €. Нажмите кнопку ниже — пришлю сюда первым, как только выйдет',
   },
+  // 06.12.2026: гайд по аренде на испанском и английском — продаётся на сайте ES/EN без Telegram.
+  // Оплата → Stripe возвращает на kalmykovgroup.pages.dev/dl?l=es|en&s=<сессия> → страница отдаёт PDF (functions/dl.js).
+  // В меню бота не показываем (live: false). Файлы: /setfile arendaes и /setfile arendaen
+  arendaes: {
+    title: 'Guía «Alquilar vivienda en España» (ES)',
+    price: '19 €', live: false, web: true, lang: 'es',
+    plink: 'plink_1Ujjdx3Ip4no8kRhoxg9Nhdy',
+    url: 'https://buy.stripe.com/dRmfZa8TmbYx6Rs09Y1wY02',
+    file: 'Guia-Alquilar-vivienda-en-Espana-Kalmykov-Group.pdf',
+  },
+  arendaen: {
+    title: 'Guide “Renting a home in Spain” (EN)',
+    price: '19 €', live: false, web: true, lang: 'en',
+    plink: 'plink_1Ujjg13Ip4no8kRhLMSV1L2R',
+    url: 'https://buy.stripe.com/4gMdR24D6bYx3Fg7Cq1wY03',
+    file: 'Guide-Renting-a-home-in-Spain-Kalmykov-Group.pdf',
+  },
 };
 
 // Все ключи файлов, которые можно загрузить через /setfile
