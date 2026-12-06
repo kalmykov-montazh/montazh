@@ -1,0 +1,145 @@
+# Pinterest: вертикальные картинки 1000×1500 и RSS-ленты для автопинов (решение Евгения 06.12.2026)
+# Pinterest (бизнес-аккаунт Kalmykov Group, hola@kalmykovgroup.com) сам забирает ленты раз в сутки
+# и делает пины на свои доски: каждая лента — своя доска.
+#   sait/pins/rss-ru.xml   — гайды /polezno/ (RU)
+#   sait/pins/rss-en.xml   — гайды /en/guides/
+#   sait/pins/rss-es.xml   — гайды /es/guias/
+#   sait/pins/rss-news.xml — новости /novosti/
+# Картинка пина: фото (у новости — её фото, у статьи — одно из фото Валенсии по очереди), затемнение,
+# крупный заголовок, внизу kalmykovgroup.com. Готовые картинки не пересоздаются.
+# Запуск: python3 tools/pins_build.py  (робот .github/workflows/pins.yml)
+import html, json, re, hashlib, datetime
+from pathlib import Path
+from email.utils import format_datetime
+from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageFilter
+
+ROOT = Path(__file__).resolve().parent.parent
+SITE = ROOT / 'sait'
+OUT = SITE / 'pins'
+IMG = OUT / 'img'
+BASE = 'https://kalmykovgroup.com'
+FONT = str(ROOT / 'fonts' / 'montserrat-800.ttf')
+W, H = 1000, 1500
+LIMIT = 60
+
+FEEDS = {
+    'ru': ('polezno', 'Kalmykov Group — гайды по жизни в Испании', 'ru'),
+    'en': ('en/guides', 'Kalmykov Group — Spain travel guides', 'en'),
+    'es': ('es/guias', 'Kalmykov Group — guías de viaje por España', 'es'),
+    'news': ('novosti', 'Kalmykov Group — новости Испании', 'ru'),
+}
+SKIP = {'index'}
+
+def meta(s, name, attr='name'):
+    m = re.search(rf'<meta {attr}="{re.escape(name)}" content="([^"]*)"', s)
+    return html.unescape(m.group(1)) if m else ''
+
+def parse(p):
+    s = p.read_text(encoding='utf-8', errors='ignore')
+    if 'noindex' in (meta(s, 'robots') or ''):
+        return None
+    t = re.search(r'<title>(.*?)</title>', s, re.S)
+    title = html.unescape(t.group(1)).strip() if t else p.stem
+    title = re.sub(r'\s+[—|-]\s+(новости Испании|Kalmykov Group.*|kalmykovgroup\.com)$', '', title)
+    title = re.sub(r'^\d{1,2} [а-яё]+:\s*', '', title)   # дата новости в начале — пин живёт годами
+    title = title[:1].upper() + title[1:]
+    d = re.search(r'"datePublished":\s*"([^"]+)"', s)
+    m = re.search(r'"dateModified":\s*"([^"]+)"', s)
+    date = (d.group(1) if d else '') or datetime.date.fromtimestamp(p.stat().st_mtime).isoformat()
+    og = meta(s, 'og:image', 'property')
+    return {'title': title, 'desc': meta(s, 'description'), 'date': date, 'og': og}
+
+def to_dt(x):
+    try:
+        if len(x) == 10:
+            return datetime.datetime.fromisoformat(x + 'T09:00:00+01:00')
+        return datetime.datetime.fromisoformat(x)
+    except Exception:
+        return datetime.datetime.now(datetime.timezone.utc)
+
+def photo_pool():
+    pool = sorted((SITE / 'novosti' / 'img').glob('*.jpg'))
+    return pool or [SITE / 'cover.jpg']
+
+def wrap(draw, text, font, width):
+    words, lines, cur = text.split(), [], ''
+    for w in words:
+        t = (cur + ' ' + w).strip()
+        if draw.textlength(t, font=font) <= width:
+            cur = t
+        else:
+            if cur: lines.append(cur)
+            cur = w
+    if cur: lines.append(cur)
+    return lines
+
+def make_pin(title, src, out):
+    im = ImageOps.exif_transpose(Image.open(src)).convert('RGB')
+    im = ImageOps.fit(im, (W, H), Image.LANCZOS)
+    shade = Image.new('L', (1, H))
+    for y in range(H):
+        shade.putpixel((0, y), int(70 + 150 * (y / H) ** 1.3))
+    dark = Image.new('RGB', (W, H), (8, 10, 16))
+    im = Image.composite(dark, im, shade.resize((W, H)))
+    d = ImageDraw.Draw(im)
+    size = 86
+    while size > 44:
+        f = ImageFont.truetype(FONT, size)
+        lines = wrap(d, title, f, W - 120)
+        if len(lines) <= 6: break
+        size -= 6
+    lh = int(size * 1.18)
+    y = H - 230 - lh * len(lines)
+    d.rectangle([60, y - 40, 200, y - 30], fill=(255, 213, 74))
+    for ln in lines:
+        d.text((60, y), ln, font=f, fill='white')
+        y += lh
+    fb = ImageFont.truetype(FONT, 38)
+    d.text((60, H - 120), 'kalmykovgroup.com', font=fb, fill=(255, 213, 74))
+    out.parent.mkdir(parents=True, exist_ok=True)
+    im.save(out, 'JPEG', quality=74, optimize=True)
+
+def build():
+    OUT.mkdir(exist_ok=True)
+    pool = photo_pool()
+    for key, (path, ftitle, lang) in FEEDS.items():
+        items = []
+        for p in (SITE / path).glob('*.html'):
+            if p.stem in SKIP: continue
+            it = parse(p)
+            if not it: continue
+            it['url'] = f'{BASE}/{path}/{p.stem}'
+            it['slug'] = p.stem
+            items.append(it)
+        items.sort(key=lambda x: x['date'], reverse=True)
+        items = items[:LIMIT]
+        rows = []
+        for it in items:
+            out = IMG / key / f"{it['slug']}.jpg"
+            if not out.exists():
+                src = None
+                if key == 'news':
+                    c = SITE / 'novosti' / 'img' / f"{it['slug']}.jpg"
+                    src = c if c.exists() else None
+                if src is None:
+                    h = int(hashlib.md5(it['slug'].encode()).hexdigest(), 16)
+                    src = pool[h % len(pool)]
+                try:
+                    make_pin(it['title'], src, out)
+                except Exception as e:
+                    print('картинка не вышла', it['slug'], str(e)[:80]); continue
+            img = f"{BASE}/pins/img/{key}/{it['slug']}.jpg"
+            pub = format_datetime(to_dt(it['date']))
+            rows.append(f"<item><title>{html.escape(it['title'])}</title><link>{it['url']}?src=pin</link>"
+                        f"<guid isPermaLink=\"false\">{it['url']}</guid><pubDate>{pub}</pubDate>"
+                        f"<description>{html.escape(it['desc'])}</description>"
+                        f"<enclosure url=\"{img}\" type=\"image/jpeg\" length=\"{out.stat().st_size}\"/>"
+                        f"<media:content url=\"{img}\" medium=\"image\" type=\"image/jpeg\" width=\"{W}\" height=\"{H}\"/></item>")
+        xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">'
+               f'<channel><title>{html.escape(ftitle)}</title><link>{BASE}/</link><description>{html.escape(ftitle)}</description>'
+               f'<language>{lang}</language>' + ''.join(rows) + '</channel></rss>\n')
+        (OUT / f'rss-{key}.xml').write_text(xml, encoding='utf-8')
+        print(key, len(rows))
+
+if __name__ == '__main__':
+    build()

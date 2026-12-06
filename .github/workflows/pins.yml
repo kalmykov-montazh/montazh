@@ -1,0 +1,37 @@
+name: Pinterest — картинки пинов и RSS-ленты
+
+# 06.12.2026, решение Евгения: Pinterest (бизнес-аккаунт Kalmykov Group) сам делает пины из RSS-лент сайта.
+# Робот рисует вертикальные картинки 1000×1500 для новых статей и новостей и обновляет ленты sait/pins/rss-*.xml.
+# Каждый час (новости на сайт пишет робот через GITHUB_TOKEN — push-события не будет) и на push в статьи.
+
+on:
+  push:
+    branches: [main]
+    paths: ["sait/polezno/**", "sait/en/guides/**", "sait/es/guias/**", "sait/novosti/**", "tools/pins_build.py"]
+  schedule:
+    - cron: "52 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: {group: pins, cancel-in-progress: false}
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Картинки и ленты
+        run: |
+          pip install -q pillow
+          python3 tools/pins_build.py
+      - name: Сохранить
+        run: |
+          git add sait/pins
+          if git diff --cached --quiet; then echo "::notice::новых пинов нет"; exit 0; fi
+          git config user.name "kalmykov-robot"; git config user.email "robot@kalmykovgroup.com"
+          git commit -qm "Pinterest: пины и ленты $(date -u +%F\ %H:%M)"
+          for i in 1 2 3; do git pull -q --rebase --autostash && git push -q && break; sleep 5; done
+          echo "::notice::$(git log -1 --stat --format=%s | tail -1)"
