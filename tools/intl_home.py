@@ -234,16 +234,16 @@ GUIDES = {
              tag='PDF · 19 págs.', small='GUÍA · PDF', cover='Alquilar vivienda en España', title='Alquilar vivienda en España',
              d='Qué comprobar antes de pagar: propietario, contrato, fianza, estafas, entrada y salida. Leyes de diciembre de 2026, contactos y checklist',
              buy='Comprar →', alt='También en inglés', alt_url='https://buy.stripe.com/4gMdR24D6bYx3Fg7Cq1wY03?utm_source=site&utm_medium=home_es_en',
-             soon=[('ngb3', 'Fallas 2027', 'Guía de las Fallas 2027', 'Mascletàs, cremà, dónde verlo, dónde dormir y cómo moverse', '9 €'),
-                   ('ngb1', 'Nacionalidad y arraigo', 'Nacionalidad y arraigo para latinoamericanos', 'Requisitos, plazos y documentos paso a paso', '19 €')],
+             live2=('ngb3', 'Fallas 2027', 'Guía de las Fallas 2027', 'Calendario día a día, mascletà, ruta de fallas, Nit del Foc y cremà, dónde dormir y cómo moverse. Con fotos reales', '9 €', 'https://buy.stripe.com/fZu8wI4D6geNcbMg8W1wY04?utm_source=site&utm_medium=home_es', 'PDF · 14 págs.'),
+             soon=[('ngb1', 'Nacionalidad y arraigo', 'Nacionalidad y arraigo para latinoamericanos', 'Requisitos, plazos y documentos paso a paso', '19 €')],
              soon_t='Próximamente'),
   'en': dict(eye='Kalmykov Group products', h='Our guides', s='Instant PDF after payment. Card, Apple Pay or Google Pay',
              url='https://buy.stripe.com/4gMdR24D6bYx3Fg7Cq1wY03?utm_source=site&utm_medium=home_en',
              tag='PDF · 19 pages', small='GUIDE · PDF', cover='Renting a home in Spain', title='Renting a home in Spain',
              d='What to check before you pay: landlord, contract, deposit, scams, moving in and out. Law as of December 2026, contacts and checklist',
              buy='Buy now →', alt='Also in Spanish', alt_url='https://buy.stripe.com/dRmfZa8TmbYx6Rs09Y1wY02?utm_source=site&utm_medium=home_en_es',
-             soon=[('ngb3', 'Fallas 2027', 'Las Fallas 2027 guide', 'Mascletàs, the cremà, where to watch, where to stay, getting around', '€9'),
-                   ('ngb1', 'Moving from UK/US', 'Moving to Spain from the UK or US', 'Visas, NIE, bank, health and the first 30 days', '€19')],
+             live2=('ngb3', 'Fallas 2027', 'Las Fallas 2027 guide', 'Day-by-day calendar, mascletà, falla route, Nit del Foc and cremà, where to stay and getting around. With real photos', '€9', 'https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05?utm_source=site&utm_medium=home_en', 'PDF · 14 pages'),
+             soon=[('ngb1', 'Moving from UK/US', 'Moving to Spain from the UK or US', 'Visas, NIE, bank, health and the first 30 days', '€19')],
              soon_t='Coming soon'),
 }
 ICON = {'ngb2': '<path d="M4 28h40M8 28V15L24 4l16 11v13M18 28v-8h12v8M14 18h4M30 18h4"/>',
@@ -258,6 +258,10 @@ def guides(lang):
     main = (f'<a class="ngc" href="{g["url"]}" target="_blank" rel="noopener">{book("ngb2", g["small"], g["cover"])}'
             f'<div><span class="ngt">{g["tag"]}</span><h3>{g["title"]}</h3><p>{g["d"]}</p>'
             f'<div class="ngr"><span class="ngp">{"19 €" if lang == "es" else "€19"}</span><span class="ngk">{g["buy"]}</span></div></div></a>')
+    c2, cv2, t2, d2, pr2, u2, tg2 = g['live2']
+    main += (f'<a class="ngc" href="{u2}" target="_blank" rel="noopener">{book(c2, g["small"], cv2)}'
+             f'<div><span class="ngt">{tg2}</span><h3>{t2}</h3><p>{d2}</p>'
+             f'<div class="ngr"><span class="ngp">{pr2}</span><span class="ngk">{g["buy"]}</span></div></div></a>')
     soon = ''.join(f'<div class="ngc">{book(c, g["small"], cv)}<div><span class="ngt">{g["soon_t"]}</span><h3>{t}</h3><p>{d}</p>'
                    f'<div class="ngr"><span class="ngp">{pr}</span><span class="ngk soon">{g["soon_t"]}</span></div></div></div>' for c, cv, t, d, pr in g['soon'])
     return (f'<div class="kg-block kg-own"><section class="ng" aria-labelledby="h-ng"><div class="kg-sh"><div><p class="kg-eye">{g["eye"]}</p>'
