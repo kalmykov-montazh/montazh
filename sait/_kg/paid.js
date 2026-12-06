@@ -62,6 +62,21 @@ export const PAID = {
     url: 'https://buy.stripe.com/4gMdR24D6bYx3Fg7Cq1wY03',
     file: 'Guide-Renting-a-home-in-Spain-Kalmykov-Group.pdf',
   },
+  // 06.12.2026: гайд «Fallas 2027» ES/EN, 9 €, с фото Евгения (Фальяс 2026). Файлы: /setfile fallases и /setfile fallasen
+  fallases: {
+    title: 'Guía «Fallas 2027 en Valencia» (ES)',
+    price: '9 €', live: false, web: true, lang: 'es',
+    plink: 'plink_1UjkKH3Ip4no8kRhPJ37e40d',
+    url: 'https://buy.stripe.com/fZu8wI4D6geNcbMg8W1wY04',
+    file: 'Guia-Fallas-2027-Valencia-Kalmykov-Group.pdf',
+  },
+  fallasen: {
+    title: 'Guide “Las Fallas 2027 in Valencia” (EN)',
+    price: '9 €', live: false, web: true, lang: 'en',
+    plink: 'plink_1UjkLt3Ip4no8kRhfQUnieyM',
+    url: 'https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05',
+    file: 'Guide-Las-Fallas-2027-Valencia-Kalmykov-Group.pdf',
+  },
 };
 
 // Все ключи файлов, которые можно загрузить через /setfile

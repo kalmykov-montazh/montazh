@@ -39,10 +39,16 @@ SKIP = {'index'}
 PRODUCTS = {
     'es': [dict(slug='guia-alquilar-vivienda-espana', url=f'{BASE}/es/', date='2026-12-06',
                 title='Guía PDF: alquilar vivienda en España sin sorpresas',
-                desc='Qué comprobar antes de pagar: propietario, contrato, fianza, estafas, entrada y salida. Leyes de diciembre de 2026, contactos y checklist. 19 €')],
+                desc='Qué comprobar antes de pagar: propietario, contrato, fianza, estafas, entrada y salida. Leyes de diciembre de 2026, contactos y checklist. 19 €'),
+           dict(slug='guia-fallas-2027-valencia', srcs=['fallas_20260313_225509.jpg','fallas_20260313_214621.jpg','fallas_20260319_221651.jpg','fallas_20260313_222246.jpg'], url=f'{BASE}/es/', date='2026-12-06',
+                title='Guía PDF de las Fallas 2027 en Valencia: qué ver y cuándo',
+                desc='Calendario día a día, mascletà, ruta de fallas, Nit del Foc, cremà, dónde dormir y cómo moverte. Con fotos reales. 9 €')],
     'en': [dict(slug='guide-renting-home-spain', url=f'{BASE}/en/', date='2026-12-06',
                 title='PDF guide: renting a home in Spain without nasty surprises',
-                desc='What to check before you pay: landlord, contract, deposit, scams, moving in and out. Spanish law as of December 2026, contacts and checklist. €19')],
+                desc='What to check before you pay: landlord, contract, deposit, scams, moving in and out. Spanish law as of December 2026, contacts and checklist. €19'),
+           dict(slug='guide-las-fallas-2027-valencia', srcs=['fallas_20260313_225509.jpg','fallas_20260313_214621.jpg','fallas_20260319_221651.jpg','fallas_20260313_222246.jpg'], url=f'{BASE}/en/', date='2026-12-06',
+                title='Las Fallas 2027 in Valencia: PDF guide, what to see and when',
+                desc='Day-by-day calendar, mascletà, falla route, Nit del Foc, cremà, where to stay and getting around. With real photos. €9')],
     'ru': [dict(slug='gaid-arenda-zhilya-v-ispanii', url=f'{BASE}/', date='2026-12-06',
                 title='Гайд: аренда жилья в Испании — что проверить до оплаты',
                 desc='Хозяин, договор, залог, мошенники, заезд и выезд. Законы декабря 2026, чек-лист. PDF 19 €'),
@@ -128,6 +134,8 @@ def pin_row(key, it, v, pool, when):
         if key == 'news' and not v:
             c = SITE / 'novosti' / 'img' / f"{it['slug']}.jpg"
             src = c if c.exists() else None
+        if src is None and it.get('srcs'):
+            src = ROOT / 'tools' / 'pin_src' / it['srcs'][v % len(it['srcs'])]
         if src is None:
             h = int(hashlib.md5((it['slug'] + str(v)).encode()).hexdigest(), 16)
             src = pool[h % len(pool)]
