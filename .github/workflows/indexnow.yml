@@ -110,7 +110,7 @@ jobs:
         run: |
           # не ушло — отметку не двигаем, адреса уйдут следующим заходом
           if [ ! -f indexnow.failed ] && [ -n "${{ steps.urls.outputs.head }}" ]; then echo "${{ steps.urls.outputs.head }}" > logs/indexnow.last; fi
-          git add logs/ 2>/dev/null || true
+          git add -f logs/indexnow.last logs/indexnow.log 2>/dev/null || true
           if git diff --cached --quiet; then [ -f indexnow.failed ] && exit 1; exit 0; fi
           git config user.name "kalmykov-robot"; git config user.email "robot@kalmykovgroup.com"
           git commit -qm "IndexNow: журнал $(date -u +%F\ %H:%M)"
