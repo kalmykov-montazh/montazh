@@ -55,7 +55,7 @@ def build(check=False):
         ('href="/ipoteka/?src=main"', 'href="/ipoteka/ua?src=main"'), ('"/ipoteka/"]', '"/ipoteka/ua"]'),  # 03.12.2026: форма ипотеки на украинском
     ]
     for a, b in fix: s = s.replace(a, b)
-    import yuristy_build; s = yuristy_build.insert(s, 'ua')   # 26.11.2026: блок юристов на украинском
+    import yuristy_build; s = yuristy_build.insert(s, 'ua').replace('⚖️ ', '')   # 26.11.2026: блок юристов на украинском (06.12: без эмодзи)
     # переключатель языков: активный — UA
     s = re.sub(r'(<nav class="langsw"[^>]*>)(.*?)(</nav>)', lambda m: m.group(1) + re.sub(r' class="on"', '', m.group(2)).replace('href="ua.html"', 'class="on" href="ua.html"', 1).replace('href="/ua"', 'class="on" href="/ua"', 1) + m.group(3), s, flags=re.S)
     (SITE / 'ua.html').write_text(s, encoding='utf-8')

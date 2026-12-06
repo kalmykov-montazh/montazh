@@ -4,7 +4,13 @@
    data-until — до какого момента показывать, время по Мадриду (Europe/Madrid), формат ГГГГ-ММ-ДДTЧЧ:ММ.
    data-from   — с какого момента показывать (необязательно).
    Баннер в HTML стоит с hidden: если дата прошла или скрипт не загрузился, устаревший анонс не мелькнёт.
-   Для следующего события: поменять текст, ссылку и data-until. */
+   Для следующего события: поменять текст, ссылку и data-until.
+
+   v2 06.12.2026 (редизайн):
+   - data-max="10" (и data-max-m="6" для телефона) на контейнере — показывать не больше N карточек (подборка сервисов на главной
+     может расти, лишние и просроченные не показываются, сетка не ломается);
+   - <span data-svc-count>20</span> — число сервисов в полном каталоге /poezdki/ считается само,
+     текст «Все N сервисов» обновляется без правки главной. */
 (function(){
   function madridNow(){
     try{
@@ -24,5 +30,22 @@
       if(on){el.hidden=false}else{el.remove()}
     });
   }
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+  function cap(){
+    document.querySelectorAll('[data-max]').forEach(function(box){
+      var mm=box.getAttribute('data-max-m'),max=+((mm&&window.innerWidth<700)?mm:box.getAttribute('data-max'))||0,n=0;if(!max)return;
+      Array.prototype.forEach.call(box.children,function(c){
+        if(c.hidden||getComputedStyle(c).display==='none')return;
+        n++;if(n>max)c.hidden=true;
+      });
+    });
+  }
+  function count(){
+    var els=document.querySelectorAll('[data-svc-count]');if(!els.length||!window.fetch)return;
+    var go=function(){fetch('/poezdki/',{credentials:'omit'}).then(function(r){return r.ok?r.text():''}).then(function(t){
+      var n=(t.match(/class="it[ "]/g)||[]).length;if(n>=5)els.forEach(function(e){e.textContent=n});
+    }).catch(function(){})};
+    if('requestIdleCallback' in window)requestIdleCallback(go,{timeout:4000});else setTimeout(go,1500);
+  }
+  function all(){run();cap();count()}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);else all();
 })();

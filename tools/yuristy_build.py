@@ -191,8 +191,10 @@ def insert(html, lang):
 def main():
     p = SITE / 'index.html'
     s = p.read_text(encoding='utf-8')
-    s = insert(s, 'ru')
-    if '/* 26.11.2026: юристы-партнёры' not in s:
+    s = insert(s, 'ru').replace('⚖️ ', '')
+    if '/kg.css' in s:
+        pass   # 06.12.2026: главная на дизайн-системе kg.css — старые стили блока юристов не добавляем
+    elif '/* 26.11.2026: юристы-партнёры' not in s:
         s = s.replace('</head>', BLOCK_CSS + '\n</head>', 1)
     else:
         s = re.sub(r'<style>/\* 26\.11\.2026: юристы-партнёры.*?</style>', lambda m: BLOCK_CSS, s, flags=re.S)

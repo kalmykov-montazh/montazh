@@ -1,0 +1,1326 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Евгений Калмыков, Валенсия. Переезд в Испанию: юрист, ВНЖ, аренда, ипотека, растаможка, ремонт и другие проверенные специалисты. Все мои соцсети">
+<meta property="og:title" content="Евгений Калмыков · Жизнь в Испании">
+<meta property="og:description" content="Переезд в Испанию: проверенные специалисты и все мои соцсети">
+<meta property="og:image" content="https://kalmykovgroup.com/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<link rel="canonical" href="https://kalmykovgroup.com/">
+<link rel="alternate" hreflang="ru" href="https://kalmykovgroup.com/">
+<link rel="alternate" hreflang="uk" href="https://kalmykovgroup.com/ua">
+<link rel="alternate" hreflang="en" href="https://kalmykovgroup.com/en/">
+<link rel="alternate" hreflang="es" href="https://kalmykovgroup.com/es/">
+<title>Евгений Калмыков — аренда, покупка и переезд в Валенсию, Испания</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lobster&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;500;700&display=swap">
+<style>
+/* Широкая страница: обложка (море Валенсии) → соцсети ровными плитками → услуги сеткой с мягким тоном → «Скоро» */
+:root{
+  --bg:#f6efe3; --surface:#fffaf3; --fg:#22313a; --muted:#6d6a63; --line:#eadcc6;
+  --ink:#0f4c6e; --sea:#0f5a80; --accent:#c4552f; --accent-ink:#ffffff; --sun:#f2b544;
+  --display:"Unbounded","Manrope",system-ui,sans-serif;
+  --body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#14191d; --surface:#1d2429; --fg:#f1ede6; --muted:#a8a296; --line:#2f3840;
+  --ink:#0d1a26; --sea:#6cb7dd; --accent:#e27350; --accent-ink:#ffffff; --sun:#f2b544; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#14191d; --surface:#1d2429; --fg:#f1ede6; --muted:#a8a296; --line:#2f3840;
+  --ink:#0d1a26; --sea:#6cb7dd; --accent:#e27350; --accent-ink:#ffffff; --sun:#f2b544; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.5}
+.wrap{max-width:1440px;margin:0 auto;padding-block:20px 48px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  display:flex;flex-direction:column;gap:32px}
+.draft{font-size:13px;color:var(--muted);border:1px dashed var(--line);border-radius:10px;padding:8px 14px;margin:0}
+
+/* Обложка: небо, море, солнце — пока без фото */
+.cover img{display:block;width:100%;height:100%;object-fit:cover}
+.cover{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:1600/520;max-width:100%;
+  background:linear-gradient(180deg,#f6c99a 0%,#e9a774 38%,#3f6f93 38.5%,#24496b 70%,#1a3550 100%)}
+.cover .sun{position:absolute;left:62%;top:10%;width:14%;aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle,#fff3df 0%,#ffd8a8 45%,rgba(255,216,168,0) 70%)}
+.cover .glint{position:absolute;left:58%;top:40%;width:22%;height:40%;
+  background:repeating-linear-gradient(180deg,rgba(255,230,200,.35) 0 2px,transparent 2px 9px);
+  -webkit-mask:radial-gradient(ellipse at top,#000 20%,transparent 70%);mask:radial-gradient(ellipse at top,#000 20%,transparent 70%)}
+.cover .word{position:absolute;left:4%;top:12%;font-family:var(--display);font-weight:700;
+  font-size:clamp(14px,2.4vw,26px);letter-spacing:.14em;text-transform:uppercase;color:rgba(31,51,71,.55)}
+.profile{display:flex;gap:20px;align-items:flex-end;margin-top:-64px;padding-inline:24px;position:relative;flex-wrap:wrap}
+.avatar{flex:none;width:132px;height:132px;border-radius:50%;object-fit:cover;border:5px solid var(--bg);background:var(--ink)}
+.who{min-width:0;flex:1 1 280px;padding-top:72px;padding-bottom:6px}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(24px,3.4vw,36px);line-height:1.1;margin:0;text-wrap:balance}
+.path{margin:6px 0 0;color:var(--muted);font-size:15px}
+
+/* Соцсети: ровные плитки, цвет только в значке */
+.socials{display:grid;grid-template-columns:repeat(8,1fr);gap:8px}
+@media (max-width:1000px){.socials{grid-template-columns:repeat(4,1fr)}}
+.socials a{display:flex;align-items:center;gap:7px;padding:7px 6px 7px 7px;border-radius:12px;min-width:0;
+  background:var(--surface);border:1px solid var(--line);color:var(--fg);text-decoration:none;transition:border-color .15s,transform .15s}
+.socials .ic{flex:none;width:36px;height:36px;border-radius:9px;display:grid;place-items:center;
+  background:var(--c);color:#fff;font-weight:700;font-size:15px}
+.socials .ic svg{width:21px;height:21px;fill:currentColor}
+.socials b{display:block;font-size:13.5px;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.socials small{display:none!important}
+.socials small{display:block;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.socials span{min-width:0}
+.socials a:hover,.socials a:focus-visible{border-color:var(--c);transform:translateY(-1px);outline:none}
+.socials a.main{background:color-mix(in srgb,var(--c) 9%,var(--surface));border-color:color-mix(in srgb,var(--c) 35%,var(--line))}
+@media (prefers-reduced-motion:reduce){.socials a{transition:none}}
+
+/* Услуги */
+.head{display:flex;flex-direction:column;gap:4px}
+h2{font-family:var(--display);font-weight:500;font-size:22px;margin:0}
+.lead{margin:0;color:var(--muted);max-width:65ch}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.filters button{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:var(--surface);color:var(--fg);
+  border-radius:999px;padding:6px 14px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{display:flex;flex-direction:column;gap:6px;text-align:left;font:inherit;color:var(--fg);cursor:pointer;text-decoration:none;min-width:0;
+  background:color-mix(in srgb,var(--t) 6%,var(--surface));border:1px solid color-mix(in srgb,var(--t) 18%,var(--line));border-radius:14px;padding:18px}
+.card:hover,.card:focus-visible{border-color:var(--t);outline:none}
+.tag{align-self:flex-start;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--t)}
+.card b{font-size:16px}
+.card span{color:var(--muted);font-size:14px}
+.card em .l{font-style:normal}
+.card em{margin-top:auto;padding-top:8px;font-style:normal;font-weight:700;font-size:13px;color:var(--t)}
+
+/* Скоро */
+.soon{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.soon div{padding:16px 18px;border:1px dashed var(--line);border-radius:14px;display:flex;flex-direction:column;gap:4px}
+.soon small{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.soon span{color:var(--muted);font-size:14px}
+/* Мой разбор — сразу под соцсетями */
+.consult{display:flex;flex-direction:column;gap:12px;padding:22px;border-radius:18px;
+  background:color-mix(in srgb,var(--accent) 9%,var(--surface));border:1px solid color-mix(in srgb,var(--accent) 40%,var(--line))}
+.consult .kick{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.consult ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.consult li{padding-left:18px;position:relative;font-size:15px;line-height:1.45}
+.consult li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.consult .prices{display:flex;flex-direction:column;gap:8px}
+.consult .prices p{margin:0;padding:10px 12px;border-radius:10px;background:var(--surface);border:1px solid var(--line);display:flex;flex-direction:column;gap:2px}
+.consult .prices b{font-size:15px}
+.consult .prices span{font-size:13px;color:var(--muted)}
+.consult .note{margin:0;font-size:13px;color:var(--muted);line-height:1.45}
+.consult .go{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:16px;text-decoration:none;
+  border-radius:12px;padding:13px 20px;background:var(--accent);color:var(--accent-ink)}
+.consult .go svg{width:18px;height:18px;fill:currentColor}
+@media (max-width:600px){.consult{padding:16px;gap:10px}.consult li{font-size:14px}.consult .go{align-self:stretch;justify-content:center}}
+
+/* Для партнёров */
+.partners{display:flex;flex-direction:column;gap:12px;padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.psteps{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px;line-height:1.45}.psteps b{color:var(--fg)}.psteps .gold{color:#b8860b;font-weight:800}
+.pbtns{display:flex;flex-wrap:wrap;gap:10px}
+.pbtns a{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;text-decoration:none;border-radius:12px;padding:12px 18px;border:1px solid var(--line);color:var(--fg);background:var(--bg)}
+.pbtns a.pmain{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.pbtns a:hover,.pbtns a:focus-visible{border-color:var(--accent);outline:none}
+.pbtns svg{width:18px;height:18px;fill:currentColor}
+@media (max-width:600px){.pbtns a{flex:1 1 100%;justify-content:center}}
+/* ===== Новое 11.11: цвета, чек-лист, обо мне, вопросы, значки услуг ===== */
+h1,h2{color:var(--sea)}
+.consult h2{color:var(--fg)}
+.checklist{display:flex;gap:18px;align-items:center;padding:20px 22px;border-radius:18px;
+  background:linear-gradient(120deg,#0f5a80,#1683a8);color:#fff;box-shadow:0 10px 30px rgba(15,90,128,.25)}
+.checklist .doc{flex:none;width:64px;height:76px;border-radius:10px;background:#fff;display:grid;place-items:center;
+  box-shadow:0 6px 14px rgba(0,0,0,.18);transform:rotate(-6deg)}
+.checklist .doc svg{width:36px;height:36px;fill:#0f5a80}
+.checklist .tx{flex:1;min-width:0}
+.checklist .free{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  background:var(--sun);color:#3a2a00;border-radius:999px;padding:3px 10px;margin-bottom:6px}
+.checklist h2{color:#fff;margin:0 0 4px;font-size:21px}
+.checklist p{margin:0;opacity:.92;font-size:15px}
+.checklist .get{flex:none;display:inline-flex;align-items:center;gap:8px;background:var(--sun);color:#2b1f00;font-weight:700;
+  font-size:16px;text-decoration:none;border-radius:12px;padding:14px 20px;box-shadow:0 4px 0 #c98f1c}
+.checklist .get:hover{filter:brightness(1.05)}
+.checklist .get svg{width:18px;height:18px;fill:currentColor}
+.about{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;padding:22px;border-radius:18px;background:var(--surface);border:1px solid var(--line)}
+.about img{width:92px;height:92px;border-radius:50%;object-fit:cover}
+.about h2{margin:0 0 6px}
+.about p{margin:0;color:var(--fg);line-height:1.55}
+.faq{display:flex;flex-direction:column;gap:8px}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-size:20px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:10px 0 0;color:var(--muted)}
+.card .ci{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:color-mix(in srgb,var(--t) 14%,var(--surface));color:var(--t);margin-bottom:2px}
+.card .ci svg{width:19px;height:19px;fill:currentColor}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.reveal.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+/* вариант Б: деловая шапка без картинки */
+.hero-b{display:flex;gap:22px;align-items:center;padding:24px;border-radius:20px;background:var(--surface);border:1px solid var(--line)}
+.hero-b img{width:120px;height:120px;border-radius:50%;object-fit:cover;flex:none}
+.hero-b .t{flex:1;min-width:0}
+.hero-b h1{margin:0}
+.hero-b p{margin:6px 0 14px;color:var(--muted)}
+.hero-b .btns{display:flex;flex-wrap:wrap;gap:10px}
+.hero-b .btns a{display:inline-flex;align-items:center;gap:8px;font-weight:700;text-decoration:none;border-radius:12px;padding:11px 16px;font-size:15px}
+.hero-b .b1{background:var(--accent);color:#fff}
+.hero-b .b2{background:var(--sun);color:#2b1f00}
+/* вариант В: узкая полоска моря */
+.v-c .cover{aspect-ratio:1600/230}
+.v-c .cover img{object-position:center 66%}
+.v-c .profile{margin-top:-58px}
+@media (max-width:600px){
+  .checklist{flex-direction:column;align-items:flex-start;padding:18px;gap:12px}
+  .checklist .doc{display:none}
+  .checklist .get{align-self:stretch;justify-content:center}
+  .about{grid-template-columns:1fr;text-align:left}
+  .about img{display:none}
+  .hero-b{flex-direction:column;align-items:flex-start;padding:18px}
+  .hero-b img{width:88px;height:88px}
+  .hero-b .btns a{flex:1 1 100%;justify-content:center}
+  .v-c .cover{aspect-ratio:1600/330}
+  .v-c .profile{margin-top:-30px}
+  .checklist h2{font-size:18px}
+  .checklist p{font-size:14px}
+}
+.card .ci{width:44px;height:44px;border-radius:12px}
+.card .ci svg{width:25px;height:25px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.steps li{display:flex;gap:10px;align-items:flex-start;padding:12px;border-radius:12px;background:var(--surface);border:1px dashed color-mix(in srgb,var(--accent) 45%,var(--line));padding-left:12px}
+.steps li::before{display:none}
+.steps b{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff;font-size:14px}
+.steps span{font-size:14px;line-height:1.4}
+.gorow{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.tgalt{color:var(--sea);font-weight:700;font-size:15px}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media (max-width:600px){.steps{grid-template-columns:1fr}.gorow{flex-direction:column;align-items:stretch}.tgalt{text-align:center}}
+footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+
+/* Окно заявки */
+dialog{border:0;border-radius:16px;padding:0;width:min(460px,calc(100% - 32px));background:var(--surface);color:var(--fg)}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+dialog form{padding:22px;display:flex;flex-direction:column;gap:12px}
+dialog h3{font-family:var(--display);font-weight:500;font-size:18px;margin:0}
+.bot{font-size:14px;color:var(--muted);margin:0}
+label{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
+input,textarea{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;width:100%}
+input:focus,textarea:focus{outline:2px solid var(--accent);border-color:transparent}
+textarea{min-height:90px;resize:vertical}
+.consent{flex-direction:row;align-items:flex-start;gap:8px}
+.consent input{width:auto;margin-top:3px}
+.row{display:flex;gap:8px;justify-content:flex-end}
+.row button{font:inherit;font-weight:700;border:0;border-radius:10px;padding:11px 18px;cursor:pointer}
+.send{background:var(--accent);color:var(--accent-ink)}
+.close{background:transparent;color:var(--muted)}
+button:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+.ok{color:var(--fg);font-weight:700;margin:0}
+/* Кнопка WhatsApp: на компьютере плавает справа внизу, на телефоне — во всю ширину */
+.stickywa{display:flex;position:fixed;right:24px;bottom:24px;z-index:10;align-items:center;gap:8px;padding:14px 22px;
+  border-radius:999px;background:#1f9d55;color:#fff;font-weight:700;font-size:16px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.stickywa:hover{background:#178a49}
+.stickywa svg{width:20px;height:20px;fill:currentColor}
+.wrap{padding-bottom:110px}
+@media (max-width:600px){
+  .wrap{gap:18px;padding-top:12px;padding-bottom:96px}
+  /* шапка: обложка ниже, фото и имя рядом */
+  .cover{aspect-ratio:2.4/1;border-radius:14px}
+  .profile{margin-top:-30px;padding-inline:6px;gap:12px;flex-wrap:nowrap;align-items:flex-end}
+  .avatar{width:72px;height:72px;border-width:3px}
+  .who{padding:32px 0 2px;flex:1 1 auto;align-self:flex-end}
+  .card em .l{display:none}
+  h1{font-size:20px}
+  .path{font-size:13px;margin-top:2px;line-height:1.35}
+  /* соцсети: одна строка круглых значков */
+  .socials{grid-template-columns:repeat(8,1fr);gap:6px}
+  .socials a{padding:0;border:0;background:none;justify-content:center}
+  .socials a.main{background:none}
+  .socials span{display:none}
+  .socials .ic{width:100%;max-width:42px;height:auto;aspect-ratio:1;border-radius:50%}
+  .socials .ic svg{width:19px;height:19px}
+  /* услуги: заголовок короче, фильтры в одну строку с прокруткой, карточки по 2 */
+  h2{font-size:18px}
+  .lead{font-size:14px;line-height:1.4}
+  .filters{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}
+  .filters::-webkit-scrollbar{display:none}
+  .filters button{flex:none}
+  .grid{grid-template-columns:1fr 1fr;gap:8px}
+  .card{padding:12px;gap:4px;border-radius:12px}
+  .tag{font-size:10px}
+  .card b{font-size:14px;line-height:1.25}
+  .card span{font-size:12px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .card em{font-size:12px;padding-top:4px}
+  .soon{grid-template-columns:1fr}
+  .stickywa{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:10;
+    align-items:center;justify-content:center;gap:8px;padding:14px;border-radius:14px;background:#1f9d55;color:#fff;
+    font-weight:700;font-size:16px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+  .stickywa svg{width:20px;height:20px;fill:currentColor}
+}
+
+/* соцсети: круглые цветные значки с подписью снизу */
+.socials{display:flex!important;flex-wrap:wrap;justify-content:center;gap:18px 26px}
+.socials a{flex-direction:column;gap:6px;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;width:76px;align-items:center}
+.socials .ic{width:56px!important;height:56px!important;border-radius:50%!important;box-shadow:0 6px 14px rgba(0,0,0,.12)}
+.socials .ic svg{width:26px!important;height:26px!important}
+.socials a:hover .ic{transform:translateY(-3px)}
+.socials .ic{transition:transform .15s}
+.socials span{display:block!important}
+.socials b{font-size:12.5px!important;font-weight:700;color:var(--fg);text-align:center}
+@media (max-width:600px){.socials{gap:12px 8px;justify-content:space-between}.socials a{width:40px}.socials .ic{width:40px!important;height:40px!important}.socials .ic svg{width:20px!important;height:20px!important}.socials span{display:none!important}}
+
+/* чек-лист 2.0 */
+.checklist .ckalt{display:block;margin-top:10px;font-size:12.5px;color:#5a4630}.checklist .ckalt a{color:#5a4630}
+.checklist{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;padding:26px 28px;border-radius:22px;position:relative;overflow:hidden;
+  background:radial-gradient(circle at 85% 20%,#fff3c4 0,transparent 45%),linear-gradient(120deg,#ffd166 0%,#ff9f5a 60%,#ff7a59 100%);color:#2a1a0e;box-shadow:0 14px 34px rgba(255,122,89,.28)}
+.checklist .doc{display:none}
+.checklist .free{background:#1d2b44;color:#ffd166}
+.checklist h2{color:#2a1a0e;font-size:24px;margin:6px 0}
+.checklist p{color:#3d2a17;opacity:1;margin:0 0 14px}
+.checklist .get{background:#1d2b44;color:#fff;box-shadow:0 5px 0 #0c1526;display:inline-flex}
+.checklist .get:hover{transform:translateY(-1px)}
+.checklist .paper{width:250px;background:#fff;border-radius:12px;padding:16px 16px 12px;transform:rotate(3deg);box-shadow:0 16px 30px rgba(0,0,0,.18);display:flex;flex-direction:column;gap:7px}
+.checklist .paper b{font-size:14px;color:#1d2b44;border-bottom:2px solid #ffd166;padding-bottom:6px}
+.checklist .paper i{font-style:normal;font-size:13px;color:#2a3a4a}
+.checklist .paper i.blur{filter:blur(2.5px);opacity:.7}
+.checklist .paper span{font-size:12px;font-weight:700;color:#ff7a59}
+@media (max-width:600px){.checklist{grid-template-columns:1fr;padding:20px}.checklist .paper{display:none}.checklist h2{font-size:19px}.checklist .get{display:flex;justify-content:center}}
+
+:root{--bg:#eef1f5!important;--surface:#ffffff!important;--fg:#16233a!important;--muted:#5f6b7a!important;--line:#dde3ea!important;--sea:#16294a!important;--accent:#ff6b4a!important}
+body{background:var(--bg)}
+h1,h2{color:#16294a}
+.card{background:#fff!important;border:0!important;box-shadow:0 2px 10px rgba(22,41,74,.07)}
+.card:hover{box-shadow:0 10px 26px rgba(22,41,74,.14)}
+.card .ci{background:var(--t)!important;color:#fff!important;border-radius:50%!important}
+.consult{background:#16294a!important;border:0!important;color:#fff}
+.consult h2,.consult li{color:#fff!important}
+.consult .kick{color:#ffd166!important}
+.consult .note{color:#c9d3e0!important}
+.steps li,.consult .prices p{background:rgba(255,255,255,.07)!important;border-color:rgba(255,255,255,.18)!important}
+.consult .prices span{color:#c9d3e0!important}
+.steps span{color:#fff}
+.tgalt{color:#8fd3ff!important}
+.socials a{background:#fff;border:0;box-shadow:0 1px 4px rgba(22,41,74,.07)}
+.about,.faq details,.soon div,.partners{background:#fff;border-color:transparent}
+
+.bonus{margin:28px 0;padding:24px 26px;border-radius:20px;background:#fff;border:2px solid #0050b3;box-shadow:0 10px 26px rgba(0,40,110,.10)}
+.bonus .bkick{display:inline-block;background:#0050b3;color:#fff;font-size:12px;font-weight:700;padding:5px 10px;border-radius:99px;letter-spacing:.3px}
+.bonus h2{margin:10px 0 8px;font-size:22px;color:#0b2a55}
+.bonus ul{margin:0 0 14px;padding-left:20px;color:#2a3a4a;line-height:1.55}
+.bonus .code{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:#eef4ff;border:1px dashed #0050b3;border-radius:14px;padding:12px 14px}
+.bonus .code small{display:block;font-size:12px;color:#5a6b80}
+.bonus .code b{font-size:22px;letter-spacing:2px;color:#0b2a55;font-family:ui-monospace,Consolas,monospace}
+.bonus button{background:#0050b3;color:#fff;border:0;border-radius:12px;padding:12px 18px;font-weight:700;font-size:15px;cursor:pointer;box-shadow:0 4px 0 #003070}
+.bonus button.ok{background:#1f9d55;box-shadow:0 4px 0 #136b39}
+.bonus .how{margin:12px 0 0;font-size:13px;color:#64707b}
+@media (max-width:600px){.bonus{padding:20px}.bonus h2{font-size:19px}.bonus .code{flex-direction:column;align-items:stretch;text-align:center}.bonus button{width:100%}}
+@media (max-width:600px){.socials{flex-wrap:nowrap!important;gap:0!important;justify-content:space-between!important}.socials a{width:38px!important}.socials .ic{width:38px!important;height:38px!important}.socials .ic svg{width:19px!important;height:19px!important}}
+
+.stats{display:flex;justify-content:center;gap:10px;margin:14px 0 4px;flex-wrap:wrap}
+.stats div{background:#fff;border-radius:14px;padding:10px 16px;text-align:center;box-shadow:0 1px 4px rgba(22,41,74,.07);min-width:150px}
+.stats b{display:block;font-size:20px;color:#16294a}
+.stats span{font-size:12.5px;color:#5f6b7a}
+@media (max-width:600px){.stats{gap:6px;flex-wrap:nowrap}.stats div{min-width:0;flex:1;padding:8px 6px}.stats b{font-size:16px}.stats span{font-size:11px;line-height:1.25;display:block}}
+.match,.calc{margin:28px 0;padding:24px 26px;border-radius:20px;background:#fff;box-shadow:0 2px 10px rgba(22,41,74,.07)}
+.match{border-top:6px solid #ff6b4a}.calc{border-top:6px solid #16294a}
+.mkick{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;color:#ff6b4a}
+.calc .mkick{color:#2f6fd6}
+.match h2,.calc h2{margin:6px 0 4px;font-size:23px;color:#16294a}
+.match .lead,.calc .lead{margin:0 0 14px}
+.q{margin:14px 0 0}.q>b{display:block;font-size:14.5px;margin-bottom:8px;color:#16233a}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{border:1.5px solid #dde3ea;background:#f5f7fa;color:#16233a;border-radius:99px;padding:9px 15px;font:inherit;font-size:14.5px;font-weight:600;cursor:pointer}
+.chips button[aria-pressed="true"]{background:#16294a;border-color:#16294a;color:#fff}
+.chips button.no[aria-pressed="true"]{background:#9aa4b2;border-color:#9aa4b2}
+.q input{width:100%;max-width:340px;border:1.5px solid #dde3ea;border-radius:12px;padding:11px 13px;font:inherit;font-size:16px;background:#f5f7fa}
+.q input:focus{outline:2px solid #ff6b4a;border-color:transparent}
+.mnote{margin:16px 0 0;padding:12px 14px;border-radius:12px;background:#fff4e5;color:#7a4b00;font-size:14px}
+.mgo,.calc .go{margin-top:18px;display:inline-flex}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.cin label b{display:block;font-size:14.5px;margin-bottom:8px}
+.cin label input{width:100%;border:1.5px solid #dde3ea;border-radius:12px;padding:11px 13px;font:inherit;font-size:18px;font-weight:700;background:#f5f7fa}
+.cout{background:#16294a;color:#fff;border-radius:16px;padding:18px 18px 14px}
+.cout table{width:100%;border-collapse:collapse;font-size:14.5px}
+.cout td{padding:6px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.cout td:last-child{text-align:right;white-space:nowrap;font-weight:700}
+.cout .tot td{border:0;padding-top:12px;font-size:17px;color:#ffd166}
+.cout p{margin:10px 0 0;font-size:13px;color:#c9d3e0}
+.cnote{margin:14px 0 0;font-size:12.5px;color:#64707b;line-height:1.5}
+@media (max-width:700px){.cgrid{grid-template-columns:1fr}.match,.calc{padding:20px}.match h2,.calc h2{font-size:20px}.mgo,.calc .go{display:flex;justify-content:center}}
+.dgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:28px}
+.dcard{display:flex;flex-direction:column;gap:3px;background:#fff;border-radius:16px;padding:16px 18px;text-decoration:none;color:#16233a;box-shadow:0 2px 10px rgba(22,41,74,.07);transition:transform .15s}
+.dcard:hover{transform:translateY(-3px)}
+.dcard small{font-size:12px;color:#5f6b7a;letter-spacing:.3px}
+.dcard b{font-size:18px;color:#16294a}
+.dcard span{font-size:14px;color:#5f6b7a}
+.dcard em{font-style:normal;font-weight:700;color:#ff6b4a;margin-top:6px}
+.dcard i{font-style:normal;font-size:13.5px;font-weight:700;color:#2f6fd6;margin-top:2px}
+@media (max-width:700px){.dgrid{grid-template-columns:1fr 1fr;gap:8px}.dcard{padding:13px}.dcard b{font-size:16px}.dcard span{font-size:12.5px}}
+.vgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:28px}
+.yt{position:relative;border:0;padding:0;border-radius:16px;overflow:hidden;background:#000;cursor:pointer;aspect-ratio:16/9;font:inherit;text-align:left}
+.yt img{width:100%;height:100%;object-fit:cover;display:block;opacity:.85}
+.yt b{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;color:#fff;font-size:15px;background:linear-gradient(transparent,rgba(0,0,0,.8))}
+.yt .play{position:absolute;left:50%;top:45%;width:64px;height:44px;margin:-22px 0 0 -32px;border-radius:12px;background:#f00}
+.yt .play::after{content:"";position:absolute;left:26px;top:13px;border-left:16px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent}
+.yt iframe{width:100%;height:100%;border:0;display:block}
+@media (max-width:700px){.vgrid{grid-template-columns:1fr}}
+.reviews{margin:28px 0}.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.review{margin:0;background:#fff;border-radius:16px;padding:10px;box-shadow:0 2px 10px rgba(22,41,74,.07)}
+.review img{width:100%;border-radius:10px;display:block}.review figcaption{font-size:13px;color:#5f6b7a;padding:6px 4px 0}
+@media (max-width:700px){.rgrid{grid-template-columns:1fr}}
+.mgo,.calc .go{align-items:center;justify-content:center;gap:8px;background:#ff6b4a;color:#fff!important;text-decoration:none!important;font-weight:700;font-size:16px;border-radius:14px;padding:14px 22px;box-shadow:0 5px 0 #c94a2f}
+.mgo:hover,.calc .go:hover{transform:translateY(-1px)}
+
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 6px}
+.tiles>*{display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;background:#fff;border:0;border-radius:18px;padding:16px;font:inherit;color:#16233a;text-decoration:none;cursor:pointer;box-shadow:0 2px 10px rgba(22,41,74,.08);transition:transform .15s,box-shadow .15s}
+.tiles>*:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(22,41,74,.14)}
+.tiles i{font-style:normal;font-size:26px;line-height:1;margin-bottom:6px}
+.tiles b{font-size:16px;color:#16294a}.tiles span{font-size:13px;color:#5f6b7a}
+.tiles>*:first-child{background:#ff6b4a}.tiles>*:first-child b,.tiles>*:first-child span{color:#fff}
+@media (max-width:700px){.tiles{grid-template-columns:1fr 1fr;gap:8px}.tiles>*{padding:13px}.tiles b{font-size:14.5px}.tiles span{font-size:12px}.tiles i{font-size:22px}}
+dialog.sheet{border:0;padding:0;border-radius:22px;width:min(760px,94vw);max-height:90vh;background:#fff;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+dialog.sheet::backdrop{background:rgba(10,20,40,.55)}
+dialog.sheet>section{margin:0;box-shadow:none;border-radius:0}
+dialog.sheet .x{position:sticky;top:10px;float:right;margin:10px 10px 0 0;z-index:2;width:38px;height:38px;border-radius:50%;border:0;background:#eef1f5;font-size:17px;cursor:pointer;color:#16233a}
+.distw{padding:24px 26px}.distw .dgrid{margin-bottom:0}.distw h2{margin:0 0 4px;color:#16294a}
+@media (max-width:700px){dialog.sheet{width:100vw;max-width:100vw;max-height:92vh;margin:auto 0 0;border-radius:22px 22px 0 0}dialog.sheet[open]{animation:up .25s ease-out}.distw{padding:20px}}
+@keyframes up{from{transform:translateY(40px);opacity:.4}to{transform:none;opacity:1}}
+.myobj{display:flex;width:fit-content;max-width:100%;align-items:center;gap:6px;margin:10px 0 0;padding:10px 16px;border-radius:12px;background:#16294a;color:#fff;font-weight:700;text-decoration:none}.myobj small{font-weight:400;opacity:.8}
+.card .cimg{margin:-18px -18px 6px;height:124px;border-radius:14px 14px 0 0;background:#16294a center/cover no-repeat;position:relative;display:flex;align-items:flex-end;padding:12px 16px;overflow:hidden}
+.card .cimg::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,22,44,.05) 25%,rgba(10,22,44,.82))}
+.card .cimg b{position:relative;color:#fff!important;font-size:19px;line-height:1.2;text-shadow:0 1px 4px rgba(0,0,0,.45)}
+.card.wide .cimg{height:170px}.card.wide .cimg b{font-size:24px}
+@media (max-width:700px){.card .cimg{margin:-12px -12px 4px;height:96px;padding:8px 10px;border-radius:12px 12px 0 0}.card .cimg b{font-size:14.5px}.card.wide .cimg{height:130px}.card.wide .cimg b{font-size:19px}}
+.card.wide{grid-column:1/-1}
+.card.wide>span{max-width:760px}
+.card .pts{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 0;padding:0;list-style:none}
+.card .pts li{font-size:13px;padding:5px 10px;border-radius:999px;background:color-mix(in srgb,var(--t) 10%,#fff);color:#16294a}
+@media (max-width:700px){.card.wide>span{-webkit-line-clamp:unset;display:block}.card .pts li{font-size:12px;padding:4px 8px}}
+.grid:not(.all) .card:nth-child(n+10){display:none}
+.secs{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:10px}
+.sec{position:relative;display:flex;flex-direction:column;gap:4px;text-align:left;font:inherit;color:#fff;cursor:pointer;border:0;border-radius:16px;overflow:hidden;min-height:170px;padding:14px 16px;justify-content:flex-end;background:#16294a}
+.sec i{position:absolute;inset:0;background:center/cover no-repeat}
+.sec i::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,22,44,.1) 20%,rgba(10,22,44,.88))}
+.sec b,.sec small,.sec em{position:relative}
+.sec b{font-size:21px;font-family:var(--display)}
+.sec small{font-size:12.5px;opacity:.9;line-height:1.3}
+.sec em{font-style:normal;font-size:12px;font-weight:700;color:#f5c518;margin-top:2px}
+.sec:hover,.sec:focus-visible{outline:3px solid var(--t);outline-offset:2px}
+.secback{display:flex;align-items:center;gap:12px;margin:4px 0 10px}
+.secback button{font:inherit;font-weight:700;font-size:14px;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:8px 14px;cursor:pointer}
+.secback b{font-family:var(--display);font-size:20px}
+.card.soon{opacity:.78}
+.card .soonb{align-self:flex-start;font-style:normal;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;background:#f5c518;color:#16294a;border-radius:6px;padding:2px 8px}
+.grid:not(.all) .card:nth-child(n+10){display:flex}
+.grid .card[hidden]{display:none!important}
+@media (max-width:700px){.secs{grid-template-columns:1fr 1fr;gap:8px}.sec{min-height:140px;padding:10px 12px}.sec b{font-size:17px}.sec small{font-size:11px}}
+.allsvc{display:block;margin:12px auto 28px;background:#fff;border:1.5px solid #16294a;color:#16294a;font:inherit;font-weight:700;border-radius:12px;padding:12px 22px;cursor:pointer}
+.grid.all+.allsvc{display:none}
+.vgrid{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:6px}
+.vgrid .yt{flex:0 0 46%;scroll-snap-align:start}
+@media (max-width:700px){.vgrid .yt{flex-basis:82%}}
+.soon{display:flex!important;overflow-x:auto;gap:10px;scroll-snap-type:x mandatory}
+.soon div{flex:0 0 260px;scroll-snap-align:start;padding:12px 14px!important}
+.mbar{display:none}
+@media (max-width:600px){.stickywa{display:none!important}.mbar{display:flex;position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:20;gap:8px}
+ .mbar>*{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:14px;padding:14px 8px;font:inherit;font-weight:700;font-size:15px;text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+ .mbar a{background:#1fa855;color:#fff}.mbar a svg{width:18px;height:18px;fill:currentColor}.mbar button{background:#16294a;color:#fff}
+ body{padding-bottom:80px}}
+.savec{display:flex;justify-content:center;margin:24px auto 0;max-width:340px;background:#fff;border-radius:14px;padding:13px;font-weight:700;color:#16294a;text-decoration:none;box-shadow:0 2px 10px rgba(22,41,74,.08)}
+footer .legal a{color:#5f6b7a}
+
+
+.langsw{position:absolute;left:12px;top:12px;z-index:5;display:flex;background:rgba(255,255,255,.92);border-radius:99px;padding:3px;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.langsw a{padding:5px 11px;border-radius:99px;font-size:13px;font-weight:800;color:#16294a;text-decoration:none}
+.langsw a.on{background:#16294a;color:#fff}
+
+/* 13.11.2026: соцсети — прямоугольники на всю строку; плитки — с фото */
+nav.socials#socials{display:grid!important;grid-template-columns:repeat(8,1fr)!important;gap:8px!important;flex-wrap:initial!important}
+nav.socials#socials a{width:auto!important;flex-direction:row!important;align-items:center!important;justify-content:center!important;gap:8px!important;padding:11px 8px!important;border-radius:12px!important;background:var(--c)!important;box-shadow:0 3px 10px color-mix(in srgb,var(--c) 35%,transparent)!important;color:#fff!important;transition:transform .15s,box-shadow .15s}
+nav.socials#socials a:hover{transform:translateY(-2px)!important;box-shadow:0 8px 18px color-mix(in srgb,var(--c) 45%,transparent)!important}
+nav.socials#socials .ic{width:auto!important;height:auto!important;max-width:none!important;aspect-ratio:auto!important;border-radius:0!important;background:none!important;box-shadow:none!important;color:#fff}
+nav.socials#socials .ic svg{width:20px!important;height:20px!important;fill:#fff}
+nav.socials#socials span{display:block!important}
+nav.socials#socials b{color:#fff!important;font-size:13.5px!important;font-weight:700}
+@media (max-width:1000px){nav.socials#socials{grid-template-columns:repeat(4,1fr)!important}}
+@media (max-width:600px){nav.socials#socials{gap:6px!important}nav.socials#socials a{flex-direction:column!important;padding:9px 2px 8px!important;gap:4px!important;width:auto!important}nav.socials#socials .ic{width:auto!important;height:auto!important}nav.socials#socials .ic svg{width:17px!important;height:17px!important}nav.socials#socials span{display:block!important}nav.socials#socials b{font-size:11.5px!important;white-space:nowrap;overflow:visible}}
+.tiles>*{padding:0!important;overflow:hidden;background:#fff!important}
+.tiles>*:first-child{outline:3px solid #ff6b4a;outline-offset:-3px}
+.tiles>*:first-child b{color:#16294a!important}.tiles>*:first-child span{color:#5f6b7a!important}
+.tiles i.timg{display:block;width:100%;height:96px;margin:0!important;background:#16294a center/cover no-repeat;position:relative}
+.tiles i.timg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,22,44,0) 40%,rgba(10,22,44,.35))}
+.tiles b,.tiles span{padding:0 14px}.tiles b{padding-top:10px}.tiles span{padding-bottom:13px}
+@media (max-width:700px){.tiles i.timg{height:78px}.tiles b{padding:8px 11px 0}.tiles span{padding:0 11px 11px}}
+
+
+/* 18.11.2026: соцсети — две группы, три варианта вида (?soc=a|b|c) */
+.soc2{display:flex;flex-direction:column;gap:14px}
+.soc2 h3{margin:0 0 8px;font:700 13px/1.2 var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.soc2 .row{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.soc2 a{color:var(--fg);text-decoration:none;min-width:0;position:relative}
+.soc2 .av{flex:none;position:relative;display:grid;place-items:center;border-radius:50%;background:var(--c);color:#fff}
+.soc2 .av img{width:100%;height:100%;border-radius:inherit;object-fit:cover;display:block}
+.soc2 .av svg{width:55%;height:55%;fill:#fff}
+.soc2 .av .tgb{position:absolute;right:-3px;bottom:-3px;width:20px;height:20px;border-radius:50%;background:#229ed9;border:2px solid #fff;display:grid;place-items:center}
+.soc2 .av .tgb svg{width:11px;height:11px}
+.soc2 b{display:block;font-size:14.5px;line-height:1.2}
+.soc2 small{display:block;color:var(--muted);font-size:12.5px;line-height:1.25;margin-top:2px}
+.soc2 a[data-k=ig] .av{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fd5949 45%,#d6249f 60%,#285aeb 90%)}
+/* A — карточки */
+.soc-a .soc2 a{display:flex;align-items:center;gap:11px;padding:11px 12px;border-radius:16px;background:#fff;box-shadow:0 1px 3px rgba(22,41,74,.08),0 4px 14px rgba(22,41,74,.06);transition:transform .15s,box-shadow .15s}
+.soc-a .soc2 a:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(22,41,74,.13)}
+.soc-a .soc2 .av{width:46px;height:46px}
+@media (max-width:760px){.soc-a .soc2 .row{grid-template-columns:repeat(2,1fr);gap:8px}.soc-a .soc2 a{padding:9px 10px;gap:9px}.soc-a .soc2 .av{width:40px;height:40px}.soc-a .soc2 b{font-size:13.5px}.soc-a .soc2 small{font-size:11.5px}}
+/* B — значки как на телефоне */
+.soc-b .soc2 .row{gap:6px}
+.soc-b .soc2 a{display:flex;flex-direction:column;align-items:center;text-align:center;gap:7px;padding:6px 2px}
+.soc-b .soc2 .av{width:68px;height:68px;border-radius:20px;box-shadow:0 6px 16px color-mix(in srgb,var(--c) 35%,transparent);transition:transform .15s}
+.soc-b .soc2 .av img{border-radius:20px}
+.soc-b .soc2 a:hover .av{transform:translateY(-3px) scale(1.04)}
+.soc-b .soc2 .av .tgb{right:-5px;bottom:-5px;width:24px;height:24px}.soc-b .soc2 .av .tgb svg{width:13px;height:13px}
+.soc-b .soc2 b{font-size:13.5px}
+@media (max-width:600px){.soc-b .soc2 .av{width:58px;height:58px;border-radius:17px}.soc-b .soc2 .av img{border-radius:17px}.soc-b .soc2 b{font-size:12px}.soc-b .soc2 small{font-size:10.5px}}
+/* C — кнопки-полоски */
+.soc-c .soc2 .row{grid-template-columns:repeat(2,1fr);gap:8px}
+.soc-c .soc2 a{display:flex;align-items:center;gap:12px;padding:8px 16px 8px 8px;border-radius:999px;background:#fff;border:2px solid color-mix(in srgb,var(--c) 55%,#fff);transition:background .15s}
+.soc-c .soc2 a::after{content:"→";margin-left:auto;font-weight:700;color:var(--c)}
+.soc-c .soc2 a:hover{background:color-mix(in srgb,var(--c) 8%,#fff)}
+.soc-c .soc2 .av{width:42px;height:42px}
+.soc-c .soc2 span{display:flex;flex-direction:column;min-width:0}
+@media (max-width:600px){.soc-c .soc2 .row{grid-template-columns:1fr;gap:7px}}
+@media (prefers-color-scheme:dark){.soc-a .soc2 a,.soc-c .soc2 a{background:var(--surface)}}
+
+/* праздники v2: своя обложка, аватар, открытка */
+.fcard{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);z-index:4;width:max-content;max-width:min(520px,60%);padding:10px 18px 10px 14px;border-radius:16px;background:rgba(255,255,255,.93);box-shadow:0 10px 30px rgba(0,0,0,.25);display:flex;gap:12px;align-items:center;backdrop-filter:blur(4px)}
+.fcard i{font-style:normal;font-size:28px;line-height:1}
+.fcard b{display:block;font-family:Lobster,"Brush Script MT",cursive;font-weight:400;font-size:25px;line-height:1.1;color:#b3122a}
+.fcard span{display:block;font-size:13.5px;color:#36414f;margin-top:2px}
+.fest2-hw .fcard b{color:#d35400}.fest2-fl .fcard b{color:#c0392b}.fest2-ea .fcard b{color:#2e7d32}
+.fest2-on .avatar{object-position:center 12%}
+@media (max-width:600px){.fcard{position:static;transform:none;width:auto;max-width:none;margin:12px 0 0;padding:10px 14px;box-shadow:0 4px 14px rgba(22,41,74,.12)}.fcard b{font-size:21px}.fcard span{font-size:12.5px}.fcard i{font-size:24px}}
+.cover img.fest2img{animation:fin 1.2s ease-out}
+@keyframes fin{from{opacity:.4;filter:saturate(.6)}to{opacity:1;filter:none}}
+
+/* 22.11.2026: компактная шапка, блок поездок наверху */
+.profile .stats{margin:0 0 6px auto;flex:0 1 auto;justify-content:flex-end;flex-wrap:nowrap;gap:8px}
+.profile .stats div{min-width:0;padding:6px 9px}.profile .stats b{font-size:16px}.profile .stats span{font-size:10.5px;display:block;line-height:1.2;max-width:92px}
+@media (min-width:601px){.profile .who h1{white-space:nowrap}.profile .who{flex:1 1 auto}}
+@media (max-width:600px){.profile{flex-wrap:wrap}.profile .stats{flex:1 1 100%;margin:8px 0 0;justify-content:space-between}.profile .stats div{flex:1;padding:6px 4px}.profile .stats b{font-size:15px}.profile .stats span{font-size:10.5px}}
+.trip{margin:16px 0 8px;padding:18px 18px 12px;border-radius:22px;background:linear-gradient(135deg,#0b5ed7,#16294a 70%);color:#fff;box-shadow:0 10px 28px rgba(11,94,215,.25)}
+.trip-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.trip h2{margin:0;font:800 22px/1.2 var(--display);color:#fff}.trip-h a{color:#ffd54a;font-weight:700;text-decoration:none;white-space:nowrap}
+.trip-g{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.trip-g a{display:flex;flex-direction:column;gap:2px;background:#fff;color:#16233a;text-decoration:none;border-radius:16px;padding:12px;transition:transform .15s}
+.trip-g a:hover{transform:translateY(-3px)}.trip-g i{font-style:normal;font-size:26px;line-height:1;margin-bottom:4px}
+.trip-g b{font-size:14.5px;line-height:1.2;color:#16294a}.trip-g span{font-size:12px;color:#5f6b7a;line-height:1.25}
+.trip-n{margin:10px 0 0;font-size:11px;opacity:.7}
+@media (max-width:900px){.trip-g{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:600px){.trip{padding:14px 12px 10px}.trip h2{font-size:18px}.trip-g{gap:7px}.trip-g a{padding:9px}.trip-g i{font-size:22px}.trip-g b{font-size:13px}.trip-g span{font-size:11px}}
+.soc2{gap:6px}.soc2 h3{margin:0 0 6px}
+.soc-b .soc2 .row{grid-template-columns:repeat(8,1fr);gap:4px}
+.soc-b .soc2 a{gap:4px;padding:2px}
+.soc-b .soc2 .av{width:48px;height:48px;border-radius:14px}.soc-b .soc2 .av img{border-radius:14px}
+.soc-b .soc2 small{display:none}.soc-b .soc2 b{font-size:11.5px;line-height:1.15}
+@media (max-width:600px){.soc-b .soc2 .row{grid-template-columns:repeat(4,1fr);gap:6px 4px}.soc-b .soc2 .av{width:44px;height:44px;border-radius:13px}.soc-b .soc2 .av img{border-radius:13px}.soc-b .soc2 b{font-size:10.5px}}
+.trip-g a{padding:0;overflow:hidden}.trip-g i.tph{display:block;height:86px;margin:0;background:#16294a center/cover no-repeat}.trip-g b{padding:9px 11px 0}.trip-g span{padding:0 11px 11px}
+@media (max-width:600px){.trip-g i.tph{height:64px}.trip-g b{padding:7px 8px 0}.trip-g span{padding:0 8px 9px}}
+@media (min-width:701px){.tiles{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:600px){.profile .avatar{width:76px;height:76px;align-self:flex-start;margin-top:22px}.profile .who{flex:1 1 0;min-width:0;padding-top:34px}.profile .who h1{font-size:24px}}
+.trip{background:linear-gradient(135deg,#1f74e8,#1a3f86 75%)!important;border:3px solid #ffd54a;box-shadow:0 0 0 6px rgba(255,213,74,.22),0 14px 34px rgba(11,94,215,.30)!important}
+.trip-g a{border:2px solid #0f2a5c;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+/* 22.11.2026: поиск билетов, акции, карусель, карта цен, подписчики */
+.subs{margin:4px 0 0;font-size:13px;color:var(--muted,#5f6b7a)}.subs b{color:var(--fg,#16294a)}
+.trip-sf{background:#fff;border-radius:16px;padding:10px 10px 4px;margin:0 0 12px;color:#16233a;min-height:96px}
+.trip-sf-t{font:800 15px/1.2 var(--display);color:#16294a;margin:2px 4px 6px}
+.promo{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 0 12px;padding-bottom:2px;scrollbar-width:none}.promo::-webkit-scrollbar{display:none}
+.promo a{flex:0 0 auto;scroll-snap-align:start;display:flex;align-items:center;gap:9px;background:#ffd54a;color:#16294a;text-decoration:none;border-radius:14px;padding:9px 12px;font-size:13px;line-height:1.25;max-width:330px}
+.promo a b{font-size:14px}.promo .code{font:800 13px/1 ui-monospace,monospace;background:#16294a;color:#ffd54a;border-radius:8px;padding:5px 7px;white-space:nowrap;cursor:pointer}
+.promo .fire{flex:0 0 44px;width:44px;height:44px;border-radius:11px;background:#16294a center/cover no-repeat;box-shadow:0 2px 6px rgba(0,0,0,.18)}
+.trip-g a{position:relative}.trip-g .bdg{position:absolute;top:7px;left:7px;z-index:1;font:800 10.5px/1 var(--display);letter-spacing:.03em;text-transform:uppercase;font-style:normal;background:#ffd54a;color:#16294a;border-radius:7px;padding:4px 6px}.trip-g .bdg.new{background:#22c55e;color:#fff}
+@media (max-width:600px){.trip-g{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:9px!important;padding-bottom:4px;scrollbar-width:none}.trip-g::-webkit-scrollbar{display:none}.trip-g a{flex:0 0 44%;scroll-snap-align:start}.trip-g i.tph{height:78px}.trip-swipe{display:block!important}}
+@media (min-width:601px) and (max-width:1000px){.profile{flex-wrap:wrap!important;align-items:center!important}.profile .who{flex:1 1 0!important;min-width:0}.profile>.soc2.mini{flex:1 1 100%!important;margin:10px 0 0!important}}
+
+/* 22.11.2026 v2: хаб поиска, eSIM, анимации */
+.cover{position:relative}
+.hub{margin:0 0 12px}
+.hub-tabs{display:none;gap:6px;margin:0 0 8px;overflow-x:auto;scrollbar-width:none}.hub-tabs::-webkit-scrollbar{display:none}
+.hub-tabs button{flex:0 0 auto;border:0;border-radius:99px;padding:9px 14px;font:700 14px/1 var(--display);background:rgba(255,255,255,.16);color:#fff;cursor:pointer;transition:background .2s,transform .2s}
+.hub-tabs button.on{background:#ffd54a;color:#16294a;transform:translateY(-1px)}
+.hub-g{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hp{background:#fff;color:#16233a;border-radius:18px;padding:12px 12px 6px;min-height:180px;box-shadow:0 6px 18px rgba(0,0,0,.15);transition:transform .25s,box-shadow .25s}
+.hp:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.hp h3{margin:2px 4px 8px;font:800 16px/1.2 var(--display);color:#16294a}.hp h3 small{display:block;font:500 12px/1.3 inherit;color:#5f6b7a;margin-top:2px}
+@media (min-width:901px){.hp[data-p="ho"],.hp[data-p="tr"]{grid-column:span 2;min-height:0}}
+.hp-btn{display:block;margin:8px 4px 8px;text-align:center;border-radius:12px;padding:11px;background:#eef4ff;color:#1f74e8;font-weight:800;text-decoration:none}
+@media (max-width:900px){.hp[data-p="ho"]{overflow-x:auto}}
+.hp-n{margin:4px 4px 6px;font-size:12px;color:#5f6b7a}
+.carf{display:grid;gap:10px;margin:4px 4px 8px}
+.carf label{display:grid;gap:5px;font-size:12px;color:#5f6b7a}
+.carf select{font:600 15px/1.2 inherit;padding:12px;border:1px solid #c4c4c4;border-radius:12px;background:#fff;color:#16294a}
+.carf button{position:relative;overflow:hidden;border:0;border-radius:12px;padding:14px;font:800 15px/1 var(--display);background:#1f74e8;color:#fff;cursor:pointer}
+.carf button::after,.esim-pop a::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);animation:shine 3.2s infinite}
+@keyframes shine{0%{left:-60%}55%,100%{left:130%}}
+.ticks{list-style:none;margin:0 4px 6px;padding:0;font-size:12.5px;color:#334}.ticks li{padding-left:20px;position:relative;margin:3px 0}.ticks li::before{content:"✓";position:absolute;left:2px;color:#16a34a;font-weight:800}
+@media (max-width:900px){.hub-tabs{display:flex}.hub-g{grid-template-columns:1fr}.hp{display:none}.hp.on{display:block;animation:fadeup .35s ease}}
+.esim-pill{position:absolute;right:12px;top:12px;z-index:6;border:0;border-radius:99px;padding:8px 13px;font:700 13.5px/1 var(--display);background:#ffd54a;color:#16294a;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25);animation:pulse 2.2s infinite}
+.esim-pill b{color:#d61f1f}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,213,74,.75)}70%{box-shadow:0 0 0 12px rgba(255,213,74,0)}100%{box-shadow:0 0 0 0 rgba(255,213,74,0)}}
+.esim-pop[hidden]{display:none!important}.esim-pop{position:fixed;right:14px;top:64px;z-index:60;width:min(290px,80vw);display:grid;gap:7px;background:#fff;color:#16233a;border-radius:16px;padding:14px;box-shadow:0 16px 40px rgba(0,0,0,.3);animation:fadeup .25s ease}
+.esim-pop .code{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;border:2px dashed #16294a;background:#fff7d1;color:#16294a;border-radius:12px;padding:10px 12px;cursor:pointer;font:inherit}.esim-pop .code b{font:900 20px/1 ui-monospace,monospace;letter-spacing:1px}.esim-pop .code i{font-style:normal;font-weight:800;font-size:13px;background:#16294a;color:#ffd54a;border-radius:8px;padding:7px 9px;white-space:nowrap}.esim-pop .code.ok{border-color:#1a9c4a;background:#e3f8ea}.esim-pop .code.ok i{background:#1a9c4a;color:#fff}.esim-pop .ep-big{font-size:21px;font-weight:900;color:#d61f1f;line-height:1.15}.esim-pop .ep-st{font-size:13px;color:#3a4658}.esim-pop .ep-st b{color:#16233a}
+.esim-pop a{position:relative;overflow:hidden;text-align:center;border-radius:12px;padding:11px;background:#1f74e8;color:#fff;font-weight:800;text-decoration:none}
+.esim-pop small{font-size:10.5px;color:#7a8594}
+@keyframes fadeup{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+.trip-g a{transition:transform .25s,box-shadow .25s}.trip-g a:hover{transform:translateY(-5px) rotate(-.6deg);box-shadow:0 14px 26px rgba(0,0,0,.3)}
+.trip-g i.tph{transition:transform .5s}.trip-g a:hover i.tph{transform:scale(1.08)}
+.trip-g .bdg{animation:wig 3s infinite}
+@keyframes wig{0%,88%,100%{transform:none}92%{transform:rotate(-6deg) scale(1.08)}96%{transform:rotate(6deg) scale(1.08)}}
+.promo a{transition:transform .2s}.promo a:hover{transform:translateY(-2px) scale(1.02)}
+.trip{position:relative}.trip::before{content:"";position:absolute;inset:-3px;border-radius:24px;padding:3px;background:linear-gradient(90deg,#ffd54a,#fff3b0,#ffd54a,#f5b400,#ffd54a);background-size:300% 100%;animation:border 6s linear infinite;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+@keyframes border{to{background-position:300% 0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+.savec{display:flex!important;align-items:center;justify-content:center;gap:12px;max-width:440px!important;white-space:nowrap;background:linear-gradient(135deg,#ffd54a,#ffb300)!important;color:#16294a!important;border-radius:18px!important;padding:14px 20px!important;font:800 16px/1.2 var(--display)!important;box-shadow:0 10px 26px rgba(255,179,0,.35)!important;position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.savec:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 16px 34px rgba(255,179,0,.5)!important}
+.savec-i{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:#16294a;flex:none;animation:wig 3.5s infinite}
+.savec::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.6),transparent);animation:shine 3.2s infinite}
+@keyframes shine{0%{left:-60%}55%,100%{left:130%}}@keyframes wig{0%,88%,100%{transform:none}92%{transform:rotate(-6deg) scale(1.08)}96%{transform:rotate(6deg) scale(1.08)}}
+.carf button,.hp-btn{background:linear-gradient(135deg,#4caf50,#2e7d32)!important;color:#fff!important;box-shadow:0 6px 16px rgba(46,125,50,.35);transition:transform .2s,box-shadow .2s}
+.carf button:hover,.hp-btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(46,125,50,.45)}
+.hp-btn{position:relative;overflow:hidden}.hp-btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);animation:shine 3.2s infinite}
+@media (min-width:901px){.trw{max-height:118px;overflow:hidden;transition:max-height .35s}.trw:focus-within{max-height:260px}}
+
+/* 22.11 v3: свой цвет кнопки у каждого сервиса */
+.carf button{background:linear-gradient(135deg,#2f8cff,#0b4fb3)!important;border:2px solid rgba(255,255,255,.7)!important;outline:3px solid rgba(31,116,232,.35);box-shadow:0 8px 20px rgba(11,79,179,.4)!important}
+.hp-btn{background:linear-gradient(135deg,#9b5cff,#5b21b6)!important;border:2px solid rgba(255,255,255,.7);outline:3px solid rgba(124,58,237,.3);box-shadow:0 8px 20px rgba(91,33,182,.35)!important}
+.hp[data-p="fl"]{box-shadow:0 0 0 3px rgba(245,124,0,.0),0 6px 18px rgba(0,0,0,.15);animation:glowO 2.8s infinite}
+.hp[data-p="tr"]{animation:glowG 2.8s infinite}
+.hp[data-p="car"]{animation:glowB 2.8s infinite}.hp[data-p="ho"]{animation:glowV 2.8s infinite}
+@keyframes glowO{0%,100%{box-shadow:0 0 0 2px rgba(245,124,0,.35),0 6px 18px rgba(0,0,0,.15)}50%{box-shadow:0 0 0 4px rgba(245,124,0,.75),0 8px 26px rgba(245,124,0,.35)}}
+@keyframes glowG{0%,100%{box-shadow:0 0 0 2px rgba(104,159,56,.35),0 6px 18px rgba(0,0,0,.15)}50%{box-shadow:0 0 0 4px rgba(104,159,56,.75),0 8px 26px rgba(104,159,56,.35)}}
+@keyframes glowB{0%,100%{box-shadow:0 0 0 2px rgba(31,116,232,.35),0 6px 18px rgba(0,0,0,.15)}50%{box-shadow:0 0 0 4px rgba(31,116,232,.75),0 8px 26px rgba(31,116,232,.35)}}
+@keyframes glowV{0%,100%{box-shadow:0 0 0 2px rgba(124,58,237,.35),0 6px 18px rgba(0,0,0,.15)}50%{box-shadow:0 0 0 4px rgba(124,58,237,.75),0 8px 26px rgba(124,58,237,.35)}}
+.hub-tabs button[data-t="fl"].on{background:#F57C00;color:#fff}.hub-tabs button[data-t="car"].on{background:#1f74e8;color:#fff}.hub-tabs button[data-t="ho"].on{background:#7c3aed;color:#fff}.hub-tabs button[data-t="tr"].on{background:#689f38;color:#fff}
+
+/* 22.11 v4: единые оранжевые формы */
+@media (min-width:901px){.hp[data-p="ho"],.hp[data-p="tr"]{grid-column:auto!important}}
+.hp{animation:none!important}
+.carf button,.hp-btn{background:linear-gradient(135deg,#ffab40,#f57c00 55%,#e65100)!important;color:#fff!important;border:2px solid rgba(255,255,255,.85)!important;outline:3px solid rgba(245,124,0,.35)!important;box-shadow:0 8px 22px rgba(230,81,0,.4)!important;text-shadow:0 1px 2px rgba(0,0,0,.25);letter-spacing:.02em}
+.carf button:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(230,81,0,.55)!important}
+.carf input{font:600 15px/1.2 inherit;padding:12px;border:1px solid #c4c4c4;border-radius:12px;background:#fff;color:#16294a;width:100%;box-sizing:border-box;min-width:0}
+.carf input:focus,.carf select:focus{outline:2px solid #f57c00;border-color:#f57c00}
+.flf{position:relative}.flf .r2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.flf .r3{display:grid;grid-template-columns:1fr 1fr .8fr;gap:8px}
+.ac{position:absolute;left:0;right:0;top:74px;z-index:20;background:#fff;border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.25);overflow:hidden}
+.ac[hidden]{display:none}.ac div{padding:10px 12px;cursor:pointer;font-size:14px;color:#16294a;display:flex;justify-content:space-between;gap:8px}.ac div:hover,.ac div.on{background:#fff3e0}.ac small{color:#7a8594}
+.hub-tabs button.on{background:#f57c00!important;color:#fff!important}
+.hp:hover{box-shadow:0 0 0 3px rgba(245,124,0,.6),0 14px 30px rgba(0,0,0,.25)}
+@media (max-width:420px){.flf .r3{grid-template-columns:1fr 1fr}.flf .r3 label:last-child{grid-column:span 2}}
+
+/* 22.11 v5: иконки и узкие кнопки */
+.hp h3{display:flex;align-items:center;gap:11px}.hp h3 .ht{display:block}
+.hi{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:14px;color:#fff;box-shadow:0 6px 14px rgba(0,0,0,.18)}
+.hi svg{width:24px;height:24px}
+
+.hp:hover .hi{animation:wig 1s}
+.hub-tabs .ti{display:inline-grid;vertical-align:-4px;margin-right:6px}.hub-tabs .ti svg{width:18px;height:18px}
+.carf button{justify-self:start;min-width:230px;width:auto;padding:13px 26px!important}
+@media (max-width:480px){.carf button{justify-self:stretch;min-width:0}}
+
+/* 22.11 v6: кнопки по центру, заголовок, темы ?t=1/2/3 */
+.carf button{justify-self:center!important}
+.trip-h{flex-direction:column;align-items:center;text-align:center;gap:4px}
+.trip h2#h-trip{font:900 30px/1.15 var(--display)!important;letter-spacing:.01em;background:linear-gradient(90deg,#ffe082,#ffd54a 40%,#ffb300);-webkit-background-clip:text;background-clip:text;color:transparent!important;filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
+.trip-h a{font-size:14px}
+@media (max-width:600px){.trip h2#h-trip{font-size:23px!important}}
+html[data-t="1"] .trip{background:linear-gradient(135deg,#ff8a65,#ff5e62 55%,#c2185b)!important;border-color:#ffd54a!important}
+html[data-t="1"] .hp{background:#fff7ec}
+html[data-t="1"] .trip h2#h-trip{background:linear-gradient(90deg,#fff,#fff3c4);-webkit-background-clip:text;background-clip:text}
+html[data-t="2"] .trip{background:linear-gradient(135deg,#14b8a6,#0f8b8d 55%,#0b5e6b)!important;border-color:#ffb347!important;box-shadow:0 0 0 6px rgba(255,179,71,.25),0 14px 34px rgba(15,139,141,.35)!important}
+html[data-t="2"] .hp{background:#fdf6e3}
+html[data-t="2"] .carf select,html[data-t="2"] .carf input{background:#fffdf7}
+html[data-t="3"] .trip{background:linear-gradient(135deg,#1c2238,#111528)!important;border-color:#ff8a00!important;box-shadow:0 0 0 6px rgba(255,138,0,.2),0 14px 34px rgba(0,0,0,.45)!important}
+html[data-t="3"] .hp{background:#242b47;color:#fff}
+html[data-t="3"] .hp h3{color:#fff}html[data-t="3"] .hp h3 small,html[data-t="3"] .carf label{color:#aab3cc}
+html[data-t="3"] .ticks{color:#d7dcea}
+html[data-t="3"] .carf select,html[data-t="3"] .carf input{background:#1a2036;color:#fff;border-color:#3a4366}
+html[data-t="3"] .trip h2#h-trip{background:linear-gradient(90deg,#ffb74d,#ff8a00);-webkit-background-clip:text;background-clip:text}
+
+/* 22.11 v7: шапка профиля */
+.profile{background:linear-gradient(135deg,#ffffff,#fff6e8);border-radius:22px;padding:14px 18px 14px 14px;margin-top:-22px;position:relative;z-index:2;box-shadow:0 10px 30px rgba(22,41,74,.12);border:1px solid rgba(255,179,0,.35)}
+.profile .avatar{border:4px solid #fff;box-shadow:0 0 0 3px #ffb300,0 8px 18px rgba(0,0,0,.2)}
+.profile .who h1{background:linear-gradient(90deg,#16294a,#1f74e8);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:900;letter-spacing:.01em}
+.profile .path{color:#16294a!important;font-weight:600;font-size:15px;opacity:1}
+.profile .path .brand{display:inline-block;background:linear-gradient(135deg,#ffab40,#f57c00);color:#fff!important;border-radius:8px;padding:2px 8px;margin-right:4px;font-weight:800;box-shadow:0 3px 8px rgba(245,124,0,.35)}
+.subs{display:inline-flex;align-items:center;gap:6px;margin-top:6px!important;background:#16294a;color:#fff!important;border-radius:99px;padding:5px 12px;font-size:13px!important;font-weight:600}
+.subs::before{content:"";width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.7);animation:pulseg 1.8s infinite}
+.subs b{color:#ffd54a!important;font-weight:900}
+@keyframes pulseg{0%{box-shadow:0 0 0 0 rgba(34,197,94,.7)}70%{box-shadow:0 0 0 8px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+@media (max-width:600px){.profile{margin-top:-14px;padding:10px 12px}.profile .path{font-size:13.5px}.subs{font-size:11.5px!important;white-space:nowrap;padding:4px 10px}}
+
+/* 22.11 v8 */
+.profile .who h1{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;color:#0f1d3a!important;text-shadow:0 3px 0 #ffd54a}
+.profile .path .brand{background:#16294a!important;color:#ffd54a!important;border-radius:99px!important;padding:4px 12px!important;box-shadow:none!important;font-weight:800}
+.trip-h{margin-bottom:16px}
+.trip h2#h-trip{display:inline-block;background:#0b1426!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;filter:none!important;padding:10px 26px;border-radius:18px;border:2px solid #d4a24c;box-shadow:0 8px 22px rgba(0,0,0,.35)}
+.trip h2#h-trip .gl{background:linear-gradient(180deg,#fffbe6 0%,#ffe27a 30%,#ffc93c 60%,#e0a43a 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:.6px #000;paint-order:stroke fill;filter:drop-shadow(0 2px 0 #000)}
+.hp h3 .ht{color:#0a0f1c!important;font-weight:900;font-size:18px}.hp h3 small{color:#3b4658!important;font-weight:600}
+.hi{width:52px!important;height:52px!important;border-radius:16px!important;background-color:#16294a!important;background-size:cover!important;background-position:center!important;background-repeat:no-repeat!important;border:3px solid #fff;box-shadow:0 0 0 2px #ffb300,0 6px 14px rgba(0,0,0,.25)!important}
+@media (min-width:901px){.promo{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));overflow:visible}.promo a{max-width:none!important}}
+.profile{background:linear-gradient(135deg,#e6efff 0%,#f3ecff 50%,#fdeccf 100%)!important;border-color:rgba(31,116,232,.25)!important}
+.profile .who h1{text-shadow:none!important}
+.trip h2#h-trip .gl{-webkit-text-stroke:0!important;filter:none!important;paint-order:normal!important}
+
+/* 22.11 v9: заголовки карточек на плашке, золотая обводка кнопок, фоны ?bg= */
+.hp h3{flex-direction:column;justify-content:center;text-align:center;gap:8px!important}
+.hp h3 .ht{display:inline-block;background:#0b1426;border:2px solid #d4a24c;border-radius:14px;padding:6px 18px;box-shadow:0 5px 14px rgba(0,0,0,.25);color:#ffd54a!important;font-size:17px!important}
+.hp h3 .ht small{display:block;color:#cfd6e4!important;font-size:11.5px!important;font-weight:600;margin-top:1px}
+.carf button{border:2px solid #d4a24c!important;outline:2px solid #0b1426!important;outline-offset:0}
+html[data-bg="1"] .trip{background:linear-gradient(135deg,#1b2a52,#3a2a6e)!important}
+html[data-bg="2"] .trip{background:linear-gradient(135deg,#0f4c5c,#13806f)!important}
+html[data-bg="3"] .trip{background:linear-gradient(135deg,#7a2e12,#c2410c)!important}
+html[data-bg="4"] .trip{background:linear-gradient(135deg,#3b1d6e,#8a2e7c)!important}
+.hp h3 .hi{display:none!important}.hp h3{gap:0!important;margin-bottom:10px!important}
+
+/* 22.11 v10: фон «Ночь» основным, светлые плашки карточек, шапка компактнее */
+/* 22.11 v11: фон «Бирюза» (бывший ?bg=2) основным */
+.trip{background:linear-gradient(135deg,#0f4c5c,#13806f)!important}
+.hp h3 .ht{background:linear-gradient(135deg,#1d3a7a,#2c4596)!important;border:2px solid #d4a24c!important;color:#ffd54a!important;box-shadow:0 4px 12px rgba(0,0,0,.22)!important;-webkit-text-stroke:3px #000;paint-order:stroke fill;text-shadow:0 2px 0 #000,0 0 10px rgba(255,190,60,.55)}.hp h3 .ht small{color:#fff!important;-webkit-text-stroke:0!important;text-shadow:none!important;font-weight:600!important;opacity:1!important}
+
+.profile{align-items:center!important;padding-top:10px!important;padding-bottom:10px!important}
+.profile .who{padding-top:0!important}.profile .avatar{margin-top:0!important;align-self:center!important}
+@media (max-width:600px){.profile{margin-top:8px!important}.subs{white-space:normal!important;font-size:11px!important}}
+.carf button{outline:3.5px solid #0b1426!important;outline-offset:0!important}
+@media (min-width:1001px){.profile .who{flex:0 1 auto!important;min-width:300px!important}.profile>.soc2.mini{flex:1 1 auto!important;margin-left:18px!important}.profile>.soc2.mini .row{display:grid!important;grid-template-columns:repeat(8,minmax(0,1fr));width:100%;box-sizing:border-box;gap:10px!important;padding:8px 12px!important;justify-items:center}.profile>.soc2.mini .av{width:100%!important;max-width:70px;height:auto!important;aspect-ratio:1/1}.profile>.soc2.mini .av img{width:100%!important;height:100%!important}}
+.profile .avatar{border:4px solid #e0a43a!important;box-shadow:0 8px 18px rgba(0,0,0,.2)!important}
+.trip-g>a{border:2px solid #f3d27a!important;box-shadow:0 0 0 2px #0b1426,0 8px 18px rgba(0,0,0,.35)!important}
+.savec{border:2.5px solid #0b1426!important;box-shadow:0 0 0 2px #d4a24c,0 8px 18px rgba(0,0,0,.18)!important}
+.profile>.soc2.mini h3{display:block!important;margin:0 0 8px!important;text-align:center;font-size:28px!important;font-weight:900!important;letter-spacing:.3px;color:#0f1d3a!important;text-transform:none}
+.profile>.soc2.mini h3::after{content:" ↓";color:#0f1d3a;font-weight:900}
+@media (max-width:600px){.profile>.soc2.mini h3{font-size:22px!important;margin:0 0 5px!important}}
+.avapp{display:flex;align-items:center;gap:12px;margin:14px auto 4px;max-width:620px;padding:10px 14px;border-radius:16px;background:linear-gradient(135deg,#1d3a7a,#2c4596);border:2px solid #f3d27a;box-shadow:0 0 0 2px #0b1426,0 8px 18px rgba(0,0,0,.3);color:#fff;text-decoration:none}
+.avapp .avi{font-size:26px}.avapp b{display:block;color:#ffd54a;font-size:16px}.avapp small{display:block;color:#fff;font-size:12.5px;opacity:.95}
+.avapp>span:nth-child(2){flex:1}.avapp .avgo{background:linear-gradient(135deg,#ffab40,#f57c00,#e65100);color:#fff;font-weight:900;padding:8px 14px;border-radius:12px;border:2px solid #0b1426;white-space:nowrap}
+.trip-swipe{display:none;margin:6px 0 0;font-size:11.5px;opacity:.8;text-align:right}
+.trip-map{margin:14px 0 0}.trip-map h3{margin:0 0 8px;font:800 17px/1.2 var(--display);color:#fff}.trip-map .mapbox{background:#fff;border-radius:16px;overflow:hidden;min-height:300px}.trip-map iframe{width:100%!important;max-width:100%}
+
+.profile>.soc2.mini{margin:0 0 10px auto;flex:none;align-self:flex-end}
+@media (max-width:600px){.profile>.soc2.mini{flex:1 1 100%;margin:8px 0 0}}
+.profile>.soc2.mini .row{gap:12px!important;padding:9px 14px!important;border-radius:20px!important}
+.profile>.soc2.mini .av{width:52px!important;height:52px!important;border-radius:15px!important}.profile>.soc2.mini .av img{border-radius:15px!important}
+.profile>.soc2.mini .av .tgb{width:19px!important;height:19px!important}.profile>.soc2.mini .av .tgb svg{width:11px!important;height:11px!important}
+@media (max-width:600px){.profile>.soc2.mini .row{gap:7px!important;padding:6px 8px!important}.profile>.soc2.mini .av{width:36px!important;height:36px!important;border-radius:11px!important}}
+.soc2.mini{margin-top:8px;display:block}.soc2.mini h3{display:none}
+.soc-b .soc2.mini .row,.soc2.mini .row{display:inline-flex;flex-wrap:wrap;gap:6px;padding:6px 10px;background:#fff;border-radius:999px;box-shadow:0 2px 8px rgba(22,41,74,.10)}
+.soc-b .soc2.mini a,.soc2.mini a{padding:0;gap:0}.soc2.mini a>span{display:none}
+.soc-b .soc2.mini .av,.soc2.mini .av{width:34px;height:34px;border-radius:50%;box-shadow:none}.soc-b .soc2.mini .av img,.soc2.mini .av img{border-radius:50%}
+.soc-b .soc2.mini .av .tgb{width:14px;height:14px;right:-2px;bottom:-2px;border-width:1.5px}.soc-b .soc2.mini .av .tgb svg{width:8px;height:8px}
+.soc2.mini .av svg{max-width:60%}
+@media (min-width:601px){.profile{flex-wrap:nowrap;align-items:flex-end}.profile .who{flex:1 1 auto;min-width:0}.profile .stats{flex:none;margin-bottom:10px}}
+@media (max-width:600px){.soc-b .soc2.mini .row,.soc2.mini .row{gap:3px;padding:4px 6px;flex-wrap:nowrap}.soc-b .soc2.mini .av,.soc2.mini .av{width:24px;height:24px}.soc-b .soc2.mini .av .tgb{width:11px;height:11px}}
+.path .brand{color:var(--fg,#16294a);font-weight:800}
+.consult{margin-top:14px;padding:18px 20px;gap:9px}.consult .steps,.consult .note{display:none}
+@media (min-width:801px){.consult ul{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.consult .prices{flex-direction:row}.consult .prices p{flex:1}}
+.consult li{font-size:14px}
+.soc-b .soc2.mini .av,.soc2.mini .av{width:44px;height:44px;border-radius:13px}.soc-b .soc2.mini .av img,.soc2.mini .av img{border-radius:13px}
+.soc-b .soc2.mini .row,.soc2.mini .row{gap:8px;padding:7px 10px;border-radius:18px}
+.soc-b .soc2.mini .av .tgb{width:16px;height:16px}
+@media (max-width:600px){.soc-b .soc2.mini .row,.soc2.mini .row{flex-wrap:wrap!important;gap:6px;padding:6px 8px}.soc-b .soc2.mini .av,.soc2.mini .av{width:36px!important;height:36px!important;border-radius:11px}.soc-b .soc2.mini .av img{border-radius:11px}}
+@media (max-width:600px){.profile>.soc2.mini .row{display:grid!important;grid-template-columns:repeat(8,minmax(0,1fr));width:100%;box-sizing:border-box;gap:5px!important;padding:6px!important}.profile>.soc2.mini .av{width:100%!important;height:auto!important;aspect-ratio:1/1;border-radius:10px!important}.profile>.soc2.mini .av img{border-radius:10px!important}.profile>.soc2.mini .av .tgb{width:13px!important;height:13px!important;right:-2px!important;bottom:-2px!important}.profile>.soc2.mini .av .tgb svg{width:7px!important;height:7px!important}}
+.soc-b .soc2 .av .tgb{right:-3px;bottom:-3px;width:18px;height:18px}.soc-b .soc2 .av .tgb svg{width:10px;height:10px}
+/* 22.11 v12: плашки карточек — чёрный глянец + золото (вариант 3) */
+.hp h3 .ht{background:linear-gradient(180deg,#2b2b2b,#0c0c0c)!important;border:2px solid #d4a24c!important;color:#ffcf40!important;border-radius:14px!important;padding:6px 18px!important;font-weight:900!important;-webkit-text-stroke:3px #000;paint-order:stroke fill;text-shadow:0 2px 0 #000,0 0 12px rgba(255,190,60,.5)}
+.hp h3 .ht small{color:#e9dcc0!important;-webkit-text-stroke:0!important;text-shadow:none!important;font-weight:700!important}
+/* 22.11 v13: заголовок «Поездки» — как плашки карточек (чёрный глянец + золото) */
+.trip h2#h-trip{background:linear-gradient(180deg,#2b2b2b,#0c0c0c)!important;border-color:#d4a24c!important}
+.trip h2#h-trip .gl{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;color:#ffcf40!important;-webkit-text-stroke:3px #000!important;paint-order:stroke fill!important;filter:none!important;text-shadow:0 2px 0 #000,0 0 12px rgba(255,190,60,.5)}
+</style>
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0a0a0d">
+<script src="/pwa.js?v=4" defer></script>
+<style>.tp-advertiser-info{font:11px/1.45 system-ui,sans-serif!important;color:#8b8f94!important;opacity:.75;text-align:center;max-width:760px;margin:0 auto!important;padding:10px 16px 96px!important}.tp-advertiser-info div{font-size:11px!important}
+/* 23.11.2026: телефон — кнопки не разъезжаются при крупном шрифте (Facebook-браузер), нижняя панель в стиле сайта */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.mbar>*{flex:1 1 0!important;min-width:0!important;white-space:nowrap;overflow:hidden;font-size:16px!important;font-weight:900!important;padding:12px 6px!important;border-radius:14px!important;
+ border:3px solid #d4a24c!important;color:#ffd54a!important;text-shadow:0 2px 0 #000;box-shadow:inset 0 0 0 2px #0c0c0c,0 8px 20px rgba(0,0,0,.3)!important}
+.mbar>* span{overflow:hidden;text-overflow:ellipsis}
+.mbar a{background:linear-gradient(180deg,#333,#0c0c0c)!important}
+.mbar button{background:linear-gradient(135deg,#21418a,#16294a)!important}
+.mbar a svg{fill:none}
+.hp h3 .ht{max-width:100%}
+.hp h3 .ht small{font-family:Manrope,Inter,system-ui,sans-serif!important;font-size:12.5px!important;line-height:1.3!important;white-space:normal}
+@media(max-width:600px){.hp h3 .ht{font-size:18px!important;padding:8px 14px!important}}
+
+.wrap,.wrap>*,.hub,.hub-g,.hp,.trip,section{min-width:0;max-width:100%}
+.hub-tabs{overflow-x:auto;scrollbar-width:none}.hub-tabs::-webkit-scrollbar{display:none}.hub-tabs>*{flex:0 0 auto}
+html,body{overflow-x:hidden}
+
+.savec{white-space:normal!important;max-width:min(440px,calc(100% - 24px))!important;text-align:left;font-size:clamp(15px,4.4vw,19px)!important;line-height:1.25}
+.pbtns a{font-size:19px!important;font-weight:900!important;padding:15px 16px!important;border-radius:16px!important;border:3px solid #d4a24c!important;color:#ffd54a!important;text-shadow:0 2px 0 #000;
+ background:linear-gradient(135deg,#21418a,#16294a)!important;box-shadow:inset 0 0 0 2px #0e1b33,0 8px 20px rgba(22,41,74,.25)!important}
+.pbtns a.pmain{background:linear-gradient(180deg,#333,#0c0c0c)!important;box-shadow:inset 0 0 0 2px #0c0c0c,0 8px 20px rgba(0,0,0,.25)!important}
+.pbtns svg{width:24px!important;height:24px!important;fill:#25d366!important}
+.newsbox a{text-decoration:none!important;color:#16294a!important;font-weight:700}.newsbox a:hover{color:#b8860b!important}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://kalmykovgroup.com/#org", "name": "Kalmykov Group", "alternateName": ["Kalmykov Realty", "Калмыков Групп Валенсия"], "url": "https://kalmykovgroup.com/", "logo": "https://kalmykovgroup.com/icon-512.png", "description": "Проект Евгения Калмыкова в Валенсии (Испания): помощь с арендой и покупкой жилья, новости и законы Испании для приезжих, проверенные специалисты (юристы, ипотека, страхование) и сервисы для поездок — билеты, отели, аренда авто, eSIM. Не связан с ООО «Калмыков Групп» (Москва)", "telephone": "+34 624 916 605", "email": "evgeniy030982@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Valencia", "addressRegion": "Comunidad Valenciana", "addressCountry": "ES"}, "areaServed": {"@type": "Country", "name": "Spain"}, "knowsLanguage": ["ru", "uk", "es"], "founder": {"@type": "Person", "name": "Евгений Калмыков", "alternateName": "Ievgen Kalmykov", "url": "https://kalmykovgroup.com/"}, "sameAs": ["https://www.instagram.com/kalmykov.rieltor.valencia", "https://www.facebook.com/kalmykov.rieltor.valencia/", "https://www.tiktok.com/@kalmykov_evgeniy", "https://www.youtube.com/@StartSpainLife", "https://t.me/kalmykov_realty", "https://t.me/ispaniya_zakony"]}</script>
+<script>(function(){var q=new URLSearchParams(location.search),t=q.get("t"),b=q.get("bg");if(t&&/^[123]$/.test(t))document.documentElement.dataset.t=t;if(b&&/^[1-4]$/.test(b))document.documentElement.dataset.bg=b})()</script>
+<style>
+html{scroll-behavior:smooth}#razbor{scroll-margin-top:14px}
+.go3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0 14px}
+.go3 a{display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:20px;text-decoration:none;color:#fff;position:relative;border:3px solid #111;box-shadow:0 6px 0 #111,0 10px 22px rgba(0,0,0,.25);transition:transform .15s}
+.go3 a:hover{transform:translateY(-2px)}.go3 a:active{transform:translateY(3px);box-shadow:0 2px 0 #111}
+.go3 .im{flex:none;width:58px;height:58px;border-radius:16px;background:#16294a center/cover no-repeat;border:2.5px solid #111;box-shadow:0 3px 0 #111}
+.go3 .t{display:flex;flex-direction:column;gap:3px;min-width:0}
+.go3 b{font-family:var(--display);font-size:15px;line-height:1.2;font-weight:700}
+.go3 .t span{font-size:12.5px;opacity:.95;line-height:1.3}
+.go3 .ar{margin-left:auto;flex:none;width:30px;height:30px;border-radius:50%;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;line-height:1}
+.go3 .pr{position:absolute;top:-10px;right:14px;background:linear-gradient(#ffd35c,#f2a91c);color:#3a2600;font-weight:800;font-size:11.5px;padding:3px 10px;border-radius:99px;border:2px solid #111;box-shadow:0 2px 0 #111}
+.go3 .g1{background:linear-gradient(135deg,#e2683f,#c4452a)}
+.go3 .g2{background:linear-gradient(135deg,#1f74e8,#0f4c6e)}
+.go3 .g3{background:linear-gradient(135deg,#1f8a6a,#0f5a4a)}
+@media(max-width:860px){.go3{grid-template-columns:1fr;gap:12px}}
+</style><style>/* 26.11.2026 v3: заголовок по центру, «Все сервисы» ближе к правому краю */
+@media(min-width:601px){html body .trip .trip-h{display:grid!important;grid-template-columns:1fr auto 1fr!important;justify-content:stretch!important}html body .trip .trip-h h2#h-trip{grid-column:2}html body .trip .trip-h a.allsv{grid-column:3;justify-self:end;margin-right:7%}}
+html body .trip{padding-top:12px!important}html body .trip .trip-h{margin:0 0 12px!important;align-items:center!important}html body .trip .trip-h h2#h-trip,html body .trip .trip-h a.allsv{align-self:center;margin-top:0!important;margin-bottom:0!important}
+.tw6>.trip-g{grid-template-columns:repeat(3,1fr)!important}
+</style>
+<style>/* 26.11.2026 v2: «Все сервисы» справа от заголовка, яркая мигающая кнопка (Евгений) */
+.trip .trip-h{display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:center!important;justify-content:center!important;gap:14px!important;margin-bottom:10px!important;text-align:left!important}
+.trip h2#h-trip{font-size:26px!important;padding:8px 20px!important;margin:0!important}
+.allsv,.trip .trip-h a.allsv{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;padding:11px 20px;border-radius:999px;border:3px solid #111!important;color:#fff!important;font:900 17px/1.1 var(--display)!important;text-decoration:none;white-space:nowrap;text-shadow:0 1px 0 #000,0 0 6px rgba(0,0,0,.45);background:linear-gradient(100deg,#ff1744,#ff6d00 35%,#ffc400 50%,#ff6d00 65%,#ff1744)!important;background-size:250% 100%!important;box-shadow:0 4px 0 #111,0 0 0 0 rgba(255,61,0,.7);animation:allsvbg 2.6s linear infinite,allsvp 1.6s ease-out infinite;position:relative;overflow:hidden}
+@keyframes allsvbg{0%{background-position:0% 0}100%{background-position:250% 0}}
+@keyframes allsvp{0%{box-shadow:0 4px 0 #111,0 0 0 0 rgba(255,61,0,.75)}70%{box-shadow:0 4px 0 #111,0 0 0 12px rgba(255,61,0,0)}100%{box-shadow:0 4px 0 #111,0 0 0 0 rgba(255,61,0,0)}}
+.allsv:active{transform:translateY(3px)}
+@media(max-width:600px){.trip .trip-h{gap:8px!important}.trip h2#h-trip{font-size:17px!important;padding:7px 10px!important;border-radius:14px!important}.allsv,.trip .trip-h a.allsv{font-size:13.5px!important;padding:9px 11px;gap:4px;white-space:normal;text-align:center;max-width:118px;line-height:1.15!important}}
+@media(prefers-reduced-motion:reduce){.allsv,a.trip-all,.trip-g a.tg-all{animation:none!important}}
+/* карточка «Ещё N» в ряду и кнопка на всю ширину — тот же яркий стиль */
+.trip-g a.tg-all{background:linear-gradient(140deg,#ff1744,#ff6d00 45%,#ffc400)!important;color:#fff!important;flex-direction:column;justify-content:center;align-items:center;text-align:center;border:3px solid #111!important;gap:6px;display:flex!important;animation:allsvp 1.6s ease-out infinite}
+.trip-g a.tg-all b{color:#fff!important;font-size:20px;text-shadow:0 1px 0 #000,0 0 6px rgba(0,0,0,.4)}.trip-g a.tg-all span{color:#fff!important;font-weight:700;text-shadow:0 1px 0 #000}.trip-g a.tg-all .tga{font-size:34px;line-height:1}
+a.trip-all{display:flex;align-items:center;justify-content:center;gap:10px;margin:14px 0 4px;padding:15px 18px;border-radius:999px;background:linear-gradient(100deg,#ff1744,#ff6d00 35%,#ffc400 50%,#ff6d00 65%,#ff1744);background-size:250% 100%;color:#fff;border:3px solid #111;font:900 19px/1.25 var(--display);text-decoration:none;text-align:center;text-shadow:0 1px 0 #000,0 0 6px rgba(0,0,0,.45);animation:allsvbg 2.6s linear infinite,allsvp 1.6s ease-out infinite}
+a.trip-all small{display:block;font:700 13px/1.3 var(--body);opacity:.95}
+a.trip-all:active{transform:translateY(4px)}
+@media(max-width:600px){a.trip-all{font-size:16px;padding:12px 14px;border-radius:22px}}
+</style>
+<style>/* 26.11.2026: юристы-партнёры в «Поездках» — слева, сервисы справа (Евгений) */
+.tw{display:grid;grid-template-columns:minmax(360px,5fr) 8fr;gap:12px;align-items:stretch;margin-top:12px}
+.tw>.trip-g{grid-template-columns:repeat(4,1fr)!important;grid-auto-rows:1fr;margin:0}
+.tw>.trip-g a{min-height:0}
+.tw>.trip-g i.tph{flex:1 1 auto;height:auto!important;min-height:64px}
+.tw>.trip-g a b{font-size:14px}
+.tw>.trip-g a span{padding-bottom:9px}
+.lw{grid-row:1;background:radial-gradient(120% 80% at 100% 0,#1d3a6b 0,#0b1426 55%);color:#fff;border:3px solid #d4a24c;border-radius:22px;padding:16px 15px 15px;box-shadow:0 0 0 5px rgba(212,162,76,.18),0 12px 28px rgba(0,0,0,.35);display:flex;flex-direction:column}
+.lwk{align-self:center;font:900 14px/1.1 var(--body);letter-spacing:.06em;text-transform:uppercase;color:#0b1426;background:linear-gradient(180deg,#ffe27a,#ffc93c 55%,#e0a43a);border:2px solid #111;border-radius:999px;padding:8px 16px;box-shadow:0 3px 0 #111;text-align:center}
+.lwfree{margin:12px 0 3px;text-align:center;padding:12px 8px;border-radius:16px;background:linear-gradient(100deg,#00c853,#64dd17 45%,#b2ff59 50%,#64dd17 55%,#00c853);background-size:250% 100%;border:3px solid #111;color:#0b1426;font:900 24px/1.05 var(--display);box-shadow:0 5px 0 #111;animation:lwbg 2.8s linear infinite,lwpl 1.7s ease-out infinite}
+@keyframes lwbg{to{background-position:250% 0}}@keyframes lwpl{0%{box-shadow:0 5px 0 #111,0 0 0 0 rgba(100,221,23,.8)}70%{box-shadow:0 5px 0 #111,0 0 0 13px rgba(100,221,23,0)}100%{box-shadow:0 5px 0 #111,0 0 0 0 rgba(100,221,23,0)}}
+.lwfs{text-align:center;font-size:13.5px;opacity:.92;margin:7px 0 11px;color:#fff}
+.lwhl{background:linear-gradient(180deg,#2b2b2b,#0c0c0c);border:2px solid #d4a24c;border-radius:14px;padding:11px 12px;margin-bottom:11px}
+.lwhl b{display:block;font:900 19px/1.15 var(--display);color:#ffcf40;text-shadow:0 2px 0 #000}.lwhl span{display:block;font-size:13px;line-height:1.4;margin-top:4px;opacity:.92}
+.lwch{display:grid;grid-template-columns:1fr 1fr;gap:7px}.lwch span{display:flex;gap:7px;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:11px;padding:8px 9px;font:700 13px/1.2 var(--body);color:#fff}.lwch i{font-style:normal;font-size:17px}
+.lwtr{font-size:12.5px;text-align:center;margin:12px 0 2px;color:#ffd54a;font-weight:700}.lwlg{font-size:12.5px;text-align:center;opacity:.8;margin:0 0 12px;color:#fff}
+.lwbtns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto}.lwbtns.one{grid-template-columns:1fr}
+.lwb{display:flex;align-items:center;justify-content:center;gap:7px;padding:13px 8px;border-radius:999px;border:3px solid #111;font:900 16px var(--display);text-decoration:none;box-shadow:0 4px 0 #111}
+.lwb:active{transform:translateY(3px);box-shadow:0 1px 0 #111}.lwwa{background:#25d366;color:#0b1426}.lwtg{background:#2aabee;color:#fff}
+.lwform{background:linear-gradient(180deg,#ffd35c,#f2a91c);color:#3a2600;font-size:17px;padding:15px 10px;text-align:center}.lwor{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:10px;padding:11px 12px;border:2px solid #25d366;border-radius:14px;background:rgba(37,211,102,.16);color:#fff;font:800 15px/1.2 var(--body);text-decoration:none;box-shadow:0 0 0 3px rgba(37,211,102,.15)}.lwor::before{content:"";flex:0 0 22px;height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2325d366' d='M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.1.3.6 1.1 1.4 1.8 1 .9 1.8 1.1 2.1 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.8.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2Z'/%3E%3C/svg%3E") center/contain no-repeat}.lwor:hover{background:rgba(37,211,102,.28)}
+.lwall{display:block;text-align:center;margin-top:9px;padding:11px;border-radius:999px;border:2px solid #ffd54a;color:#ffd54a;font:800 15px var(--body);text-decoration:none}
+@media(max-width:900px){.tw{display:flex;flex-direction:column}.tw>.lw{order:2}.tw>.trip-g{order:1}}
+@media(max-width:600px){.lwk{font-size:12.5px;padding:7px 12px}.lwfree{font-size:22px}.lwhl b{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.lwfree{animation:none}}
+</style>
+<!-- GA4 26.11.2026 --><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}var kgc=null;try{kgc=localStorage.getItem('kg_cookies')}catch(e){}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});if(kgc==='yes')gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});gtag('js',new Date());gtag('config','G-6XKHV3W9L5');</script><script async src="https://www.googletagmanager.com/gtag/js?id=G-6XKHV3W9L5"></script><style id="spg-css">.spcode{display:flex;justify-content:space-between;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px dashed #ffd54a;border-radius:10px;padding:7px 10px}.spcode small{font-size:11.5px;opacity:.85}.spcode b{font:800 14px ui-monospace,monospace;color:#ffd54a;letter-spacing:.04em}button.spb{cursor:pointer;width:100%}.spn{font-size:11px;opacity:.7;text-align:center}.tw>.spg{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:min-content;gap:12px;align-content:start}.sp{display:flex;flex-direction:column;gap:7px;background:radial-gradient(120% 80% at 100% 0,#1d3a6b 0,#0b1426 55%);color:#fff;border:3px solid #d4a24c;border-radius:22px;padding:14px;text-decoration:none;box-shadow:0 0 0 5px rgba(212,162,76,.18),0 12px 28px rgba(0,0,0,.35);transition:transform .2s}.sp:hover{transform:translateY(-3px)}.spk{align-self:center;font:900 12.5px/1.1 var(--body);letter-spacing:.05em;text-transform:uppercase;color:#0b1426;background:linear-gradient(#ffe27a,#ffc93c 55%,#e0a43a);border:2px solid #111;border-radius:999px;padding:6px 12px;box-shadow:0 3px 0 #111}.spf{text-align:center;padding:8px 6px;border-radius:13px;background:linear-gradient(100deg,#00c853,#64dd17 45%,#b2ff59 50%,#64dd17 55%,#00c853) 0 0/250% 100%;border:3px solid #111;color:#0b1426;font:900 17px/1.05 var(--display);box-shadow:0 4px 0 #111;animation:lwbg 2.8s linear infinite}.sph{font:900 18px/1.15 var(--display);color:#ffcf40;text-align:center}.spp{font-size:12.5px;line-height:1.35;opacity:.92;text-align:center}.spc{display:grid;grid-template-columns:1fr 1fr;gap:5px}.spc i{font-style:normal;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:9px;padding:6px 7px;font:700 11.5px/1.2 var(--body)}.spb{margin-top:auto;text-align:center;padding:11px 8px;border-radius:999px;border:3px solid #111;background:linear-gradient(#ffd35c,#f2a91c);color:#3a2600;font:900 15px var(--display);box-shadow:0 4px 0 #111}@media(max-width:900px){.tw>.spg{order:3}}@media(max-width:600px){.tw>.spg{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){.spf{animation:none}}</style><style id="svc-hide">/* 03.12.2026 (Евгений): блок «Всё для жизни в Испании» с разделами пока скрыт, услуги добавляем отдельными плашками по мере договорённостей */section[aria-labelledby="h-help"],#secback,#grid,#allsvc{display:none!important}</style><style id="carin-css">.carf .ticks.carin{margin:4px 0 8px}</style>
+<style id="lwor-fix">/* 03.12.2026: строка WhatsApp под кнопкой юристов — заметная зелёная кнопка */a.lwor{display:flex!important;align-items:center;justify-content:center;gap:8px;margin:10px 0 0!important;padding:11px 12px;border:2px solid #25d366;border-radius:14px;background:rgba(37,211,102,.16);color:#fff!important;font:800 15px/1.2 var(--body,system-ui)!important;text-decoration:none!important;box-shadow:0 0 0 3px rgba(37,211,102,.15)}a.lwor::before{content:"";flex:0 0 22px;height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2325d366' d='M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.1.3.6 1.1 1.4 1.8 1 .9 1.8 1.1 2.1 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.8.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2Z'/%3E%3C/svg%3E") center/contain no-repeat}a.lwor:hover{background:rgba(37,211,102,.28)}</style><style id="spg-fill">/* 03.12.2026: карточки справа от юристов на всю высоту, 4-е место — растаможка (Дима) */@media(min-width:901px){.tw>.spg{grid-auto-rows:1fr;align-content:stretch}.tw>.spg>.sp{justify-content:space-between}.tw>.spg .sph{font-size:20px}.tw>.spg .spp{font-size:13.5px}}</style>
+<style id="cktop-css">.checklist.cktop{margin:14px auto 4px}</style>
+<style id="tw2-css">/* 03.12.2026: второй ряд плашек под юристами (страховка + 2 места под новых партнёров) */.tw2{display:grid;grid-template-columns:minmax(360px,5fr) 4fr 4fr;gap:12px;margin-top:12px}.tw2>.sp{justify-content:space-between}.tw2 .sph{font-size:20px}.tw2 .spp{font-size:13.5px}@media(max-width:900px){.tw2{grid-template-columns:1fr 1fr}}@media(max-width:600px){.tw2{grid-template-columns:1fr}}</style><style id="toprow-css">/* 03.12.2026: наверху чек-лист + мой разбор договора рядом */.toprow{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:14px;align-items:stretch;margin:14px 0 4px}.toprow>.checklist.cktop{margin:0}.rz{background:#fff;border:2px solid #ffd166;border-radius:20px;padding:18px 18px 14px;display:flex;flex-direction:column;gap:9px;box-shadow:0 10px 24px rgba(22,41,74,.12);color:#16294a}.rzk{align-self:flex-start;background:#16294a;color:#ffd166;font:900 12.5px/1 var(--body,system-ui);letter-spacing:.05em;text-transform:uppercase;padding:7px 12px;border-radius:999px}.rz h2{margin:0;font-size:20px;line-height:1.2;color:#16294a}.rzs{margin:0;font-size:14px;line-height:1.4;color:#3a4a5e}.rzp{display:grid;grid-template-columns:1fr 1fr;gap:8px}.rzp div{background:#fff7e0;border-radius:12px;padding:9px 10px;display:flex;flex-direction:column;gap:3px}.rzp b{font:900 22px/1 var(--display,system-ui);color:#e65100}.rzp span{font-size:12.5px;line-height:1.3;color:#3a4a5e}a.rzgo{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px;border-radius:14px;background:#25d366;color:#fff!important;font:800 16px/1.2 var(--body,system-ui);text-decoration:none;box-shadow:0 4px 0 #128c4a;margin-top:auto}a.rzgo svg{width:20px;height:20px;fill:currentColor}a.rztg{text-align:center;color:#1f74e8;font-weight:700;font-size:14px;text-decoration:none}.rzn{margin:0;font-size:12px;line-height:1.35;color:#64707b}@media(max-width:900px){.toprow{grid-template-columns:1fr}}</style><style id="pz-css">/* 03.12.2026: партнёры на светлом фоне для контраста + стрелка «жми» на «Все сервисы» */.pz{margin:16px -18px -12px;padding:16px 18px 14px;background:#fff;border-radius:0 0 19px 19px;border-top:3px solid #ffd54a}.pz>.tw{margin-top:0}.pz .trip-n{color:#5a6470!important}@media(max-width:600px){.pz{margin:14px -12px -10px;padding:12px}}.allsv .arr{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;margin-left:4px;border-radius:50%;background:#fff;color:#e65100;text-shadow:none;font-size:16px;line-height:1;animation:arrnudge 1s ease-in-out infinite;flex:0 0 auto}@keyframes arrnudge{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}@media(prefers-reduced-motion:reduce){.allsv .arr{animation:none}}</style><style id="rz-fill">/* 03.12.2026: разбор договора — заливка как у чек-листа, цены на белом */.rz{background:radial-gradient(circle at 15% 15%,#fff3c4 0,transparent 45%),linear-gradient(240deg,#ffd166 0%,#ff9f5a 60%,#ff7a59 100%)!important;border:0!important;box-shadow:0 14px 34px rgba(255,122,89,.28)!important;border-radius:22px!important;color:#2a1a0e}.rz h2{color:#2a1a0e!important}.rzs{color:#3d2a17!important}.rzk{background:#1d2b44!important;color:#ffd166!important}.rzp div{background:#fff!important;box-shadow:0 4px 12px rgba(42,26,14,.12)}.rzp b{color:#d84315!important}.rzp span{color:#2a1a0e!important}a.rztg{color:#1d2b44!important}.rzn{color:#5a4630!important}</style><style id="rz-v3">/* 03.12.2026 02:54: кнопка разбора компактнее, значки WhatsApp и Telegram заметнее; плашки партнёров светлее */a.rzgo{align-self:center;padding:9px 20px!important;font-size:15px!important;border-radius:999px!important}a.rzgo svg{width:24px!important;height:24px!important;padding:3px;background:#fff;fill:#25d366!important;border-radius:50%}a.rztg{display:inline-flex;align-items:center;justify-content:center;gap:6px;align-self:center}a.rztg svg{width:20px;height:20px;padding:3px;background:#2aabee;color:#fff;fill:#fff;border-radius:50%}.rzn a{color:#1d2b44;font-weight:800;white-space:nowrap}.sp,.lw{background:radial-gradient(120% 80% at 100% 0,#3d6bb3 0,#1f4078 62%)!important;box-shadow:0 0 0 4px rgba(212,162,76,.16),0 8px 20px rgba(22,41,74,.22)!important}.lwhl{background:linear-gradient(180deg,#244780,#1a3666)!important}</style><style id="pzup-css">/* 03.12.2026: партнёры подняты над поездками (решение Евгения 03:01) */.pz.pzup{margin:14px 0 8px;padding:16px 18px 18px;background:#fff;border-radius:22px;border:0;box-shadow:0 10px 26px rgba(22,41,74,.10)}.pzh{margin:0 0 12px;text-align:center;font:900 22px/1.2 var(--display,system-ui);color:#16294a}@media(max-width:600px){.pz.pzup{padding:12px}.pzh{font-size:19px}}</style><style id="rz-list">/* 03.12.2026 03:04: в разборе конкретные случаи из практики */.rzl{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}.rzl li{position:relative;padding-left:22px;font-size:14px;line-height:1.35;color:#2a1a0e}.rzl li::before{content:"✓";position:absolute;left:2px;top:0;color:#d84315;font-weight:900}.rzs{font-weight:700}</style><style id="clr-a">/* 03.12.2026 03:12: вариант A — тёмно-синие плашки, чёрная рамка, жёлтая тень; верх жёлтый с синей тенью */.sp,.lw{background:#16294a!important;border:3px solid #111!important;box-shadow:6px 6px 0 #ffb703!important;border-radius:18px!important}.lwhl{background:#0f1f3a!important}.checklist.cktop,.rz{border:3px solid #111!important;box-shadow:6px 6px 0 #16294a!important}</style><style id="top-compact">/* 03.12.2026 03:15: верх вдвое ниже — чек-лист узкий слева, разбор широкий справа в 3 строки */@media(min-width:901px){.toprow{grid-template-columns:minmax(0,1fr) minmax(0,2fr)!important;gap:16px!important;align-items:stretch}.toprow .checklist.cktop{padding:16px 18px!important;min-height:0!important;grid-template-columns:1fr!important;display:flex!important;align-items:center}.toprow .checklist.cktop .paper{display:none!important}.toprow .checklist.cktop h2{font-size:19px!important;line-height:1.2!important;margin:6px 0!important}.toprow .checklist.cktop p{font-size:13.5px!important;margin:0 0 10px!important}.toprow .checklist.cktop .ckalt{display:none!important}.rz{display:grid!important;grid-template-columns:auto 1fr 1fr 250px;column-gap:12px;row-gap:10px;padding:14px 16px!important;align-items:center}.rzk{grid-column:1;grid-row:1}.rz h2{grid-column:2/5;grid-row:1;font-size:19px!important}.rzs{display:none!important}.rzl{grid-column:1/5;grid-row:2;display:grid!important;grid-template-columns:repeat(3,1fr);gap:8px!important}.rzl li{background:rgba(255,255,255,.7);border:2px solid #111;border-radius:12px;padding:8px 10px 8px 28px!important;font-size:13.5px!important;font-weight:700;line-height:1.3!important}.rzl li::before{left:10px!important;top:8px!important}.rzp{grid-column:1/4;grid-row:3}.rzp div{padding:7px 10px!important;flex-direction:row!important;align-items:center;gap:8px!important;border:2px solid #111}.rzp b{font-size:20px!important;white-space:nowrap}.rzp span{font-size:12px!important}a.rzgo{grid-column:4;grid-row:3;align-self:center!important;justify-self:stretch;margin:0!important;white-space:nowrap}.rzn{grid-column:1/4;grid-row:4}a.rztg{grid-column:4;grid-row:4}}</style><style id="clr-b">/* 03.12.2026 03:22: цены синие, галочки в синих кружках, плашки с голубым контуром вместо жёлтой тени, заголовок специалистов без эмодзи с оранжевой чертой */.rzp b{color:#16294a!important}.rzl li{background:#fff!important;padding-left:34px!important}.rzl li::before{content:"✓"!important;position:absolute;left:8px!important;top:50%!important;transform:translateY(-50%);width:19px;height:19px;border-radius:50%;background:#1f74e8;color:#fff!important;font:900 12px/19px system-ui!important;text-align:center}.sp,.lw{border:2px solid #0b1730!important;box-shadow:0 0 0 4px #7fa8ff,0 14px 26px rgba(22,41,74,.28)!important}.pzh{color:#1c1c1c!important;font:900 30px/1.15 var(--display,system-ui)!important;letter-spacing:-.01em;margin:4px 0 22px!important}.pzh::after{content:"";display:block;width:96px;height:6px;margin:10px auto 0;border-radius:6px;background:linear-gradient(90deg,#ff7a59,#ffb703)}@media(max-width:600px){.pzh{font-size:24px!important}}</style><style id="no-emoji">/* 03.12.2026 03:26: без эмодзи у специалистов (просьба Евгения) */.lwch i{display:none!important}</style><style id="pzh-tight">/* 03.12.2026 03:27: заголовок специалистов меньше, черта на всю ширину надписи, отступ от верхних карточек меньше */.pz.pzup{margin-top:10px!important;padding-top:10px!important}.pzh{display:table!important;margin:0 auto 12px!important;font-size:22px!important}.pzh::after{width:100%!important;height:4px!important;margin:5px 0 0!important}</style><style id="clr-c">/* 03.12.2026 03:30: выбор Евгения — цены вариант 1 (тёмно-синие плашки, жёлтые цены, красно-оранжевые галочки), рамки карточек Y (чёрная с тенью) */.rzp div{background:#16294a!important}.rzp b{color:#ffd166!important}.rzp span{color:#fff!important}.rzl li::before{background:#ff5a36!important}.sp,.lw{border:3px solid #111!important;box-shadow:5px 5px 0 #111!important}.tw,.spg,.tw2{gap:18px!important}</style><style id="web1512-css">/* 03.12.2026: вебинар ProSpain 15.12 (Евгений), снять после эфира */.sp.web1512{padding-top:12px}.sp.web1512 img{width:100%;border-radius:12px;border:2px solid #111;display:block;margin:0 0 8px}.ywb.web1512{display:block;margin:12px 0 16px;border-radius:18px;overflow:hidden;border:3px solid #111;box-shadow:5px 5px 0 #111;text-decoration:none;background:#16294a;color:#fff}.ywb.web1512 img{width:100%;display:block}.ywb.web1512 span{display:block;padding:12px 14px;font:800 16px/1.3 system-ui}.ywb.web1512 span b{color:#ffd166}</style></head>
+<body class="v-c">
+<div class="wrap">
+
+  <div>
+    <div class="cover"><nav class="langsw" aria-label="Язык"><a class="on" href="index.html" lang="ru">RU</a><a href="/ua" lang="uk" hreflang="uk">UA</a><a href="/en/" lang="en" hreflang="en">EN</a><a href="/es/" lang="es" hreflang="es">ES</a></nav><button class="esim-pill" id="esimPill" aria-expanded="false">📶 eSIM <b>−15%</b></button><img src="cover.jpg" alt="Побережье Коста-Бланки"></div><div class="esim-pop" id="esimPop" hidden><b>📶 Интернет в поездке без роуминга</b><span class="ep-big">По нашему промокоду −15%</span><span class="ep-st">eSIM Simbye: 190+ стран, сайт на русском</span><span class="ep-st"><b>1.</b> Нажмите на промокод — он скопируется:</span><button type="button" class="code" data-code="KALMYKOV"><b>KALMYKOV</b><i>📋 Скопировать</i></button><span class="ep-st"><b>2.</b> Перейдите на сайт. Скидка обычно ставится сама, если нет — вставьте промокод при оплате</span><a href="https://www.awin1.com/cread.php?awinmid=107814&amp;awinaffid=3169689&amp;clickref=ru-pill&amp;ued=https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV%3Fredirect%3D%2Fru" target="_blank" rel="sponsored noopener">Перейти и выбрать eSIM →</a><small>Реклама. Партнёрская ссылка</small></div>
+    <div class="profile">
+      <img class="avatar" src="photo.jpeg" alt="Евгений Калмыков">
+      <div class="who">
+        <h1>Евгений Калмыков</h1>
+        <p class="path"><b class="brand">Kalmykov Group</b> · Живу в Испании, езжу по миру</p>
+        <p class="subs">Нас читают <b>20 000+</b> человек в соцсетях</p>
+      </div>
+      <nav class="soc2 mini" aria-label="Соцсети" id="soc2"></nav>
+    </div>
+  </div>
+
+
+
+<!-- чек-лист — наш продукт, первым блоком -->
+  <div class="toprow"><section class="checklist cktop" aria-labelledby="h-check">
+    <div class="tx">
+      <span class="free">Бесплатно</span>
+      <h2 id="h-check">Чек-лист: 10 пунктов проверить до подписи договора аренды</h2>
+      <p>Чтобы не потерять залог и не нарваться на «хозяина», который им не является</p>
+      <a class="get" id="checkgo" href="https://t.me/kalmykov_spain_bot?start=chek_site" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M21.9 4.3 18.6 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.2-8.3c.4-.4-.1-.6-.6-.2L6 13.6l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.5 3c.9-.3 1.7.2 1.4 1.3Z"/></svg>Получить чек-лист в Telegram</a>
+      <small class="ckalt">Бот пришлёт PDF сразу и сохранит его у вас в чате.</small>
+    </div>
+    <div class="paper" aria-hidden="true">
+      <b>Чек-лист арендатора</b>
+      <i>✓ Кто собственник — nota simple</i>
+      <i>✓ Сумма залога по закону</i>
+      <i>✓ Опись квартиры при въезде</i>
+      <i class="blur">✓ Срок и досрочный выезд</i>
+      <i class="blur">✓ Индексация цены</i>
+      <span>ещё 5 пунктов</span>
+    </div>
+  </section><aside id="razbor" class="rz" aria-labelledby="h-rz"><span class="rzk">Разбор договора</span><h2 id="h-rz">Спор с хозяином или жильцами? Помогу договориться без суда</h2><p class="rzs">Чаще всего ко мне обращаются, когда:</p><ul class="rzl"><li>Съезжаете раньше срока и боитесь за залог</li><li>Жильцы съехали, а по залогу спор</li><li>Подписываете договор или вносите задаток</li></ul><div class="rzp"><div><b>50&nbsp;€</b><span>Письменный разбор договора</span></div><div><b>100&nbsp;€</b><span>Разбор и сопровождение переписки с арендатором или арендодателем. Срок обговариваем заранее</span></div></div><a class="rzgo" id="consultgo" target="_blank" rel="noopener">Записаться на разбор</a><a class="rztg" href="https://t.me/Kalmykov_broker" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.6 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.2-8.3c.4-.4-.1-.6-.6-.2L6 13.6l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.5 3c.9-.3 1.7.2 1.4 1.3Z"/></svg>или написать в Telegram</a><p class="rzn">Если дело уже дошло до бурофакса или суда, подключаем проверенных юристов. <a href="/yuristy/zayavka/?src=razbor">Контакты юристов →</a></p></aside></div>
+<!--nashi-gaidy 04.12.2026 вариант A--><section class="ng" aria-labelledby="h-ng"><style>.ng{margin:16px 0 4px}.ng h2{margin:0 0 2px;font-size:22px}.ng .ngs{color:var(--text-2,#667085);font-size:14px;margin:0 0 12px}.ngw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.ngc{background:#fff;border:1px solid var(--border,#E3E8EF);border-radius:18px;padding:16px;box-shadow:0 6px 20px rgba(16,31,59,.06);display:flex;gap:14px;text-decoration:none;color:inherit;transition:transform .2s}.ngc:hover{transform:translateY(-2px)}.ngb{width:62px;height:84px;border-radius:5px 9px 9px 5px;flex:none;color:#fff;font-size:9px;padding:8px 6px;font-weight:800;line-height:1.25;box-shadow:inset 6px 0 0 rgba(0,0,0,.18)}.ngb1{background:linear-gradient(160deg,#1f6b4a,#2f9a6a)}.ngb2{background:linear-gradient(160deg,#12324a,#1f5a7a)}.ngb3{background:linear-gradient(160deg,#6b3b1f,#c07a3a)}.ngc h3{margin:0 0 4px;font-size:15.5px;line-height:1.25}.ngc p{margin:0 0 10px;font-size:12.8px;color:var(--text-2,#667085);line-height:1.4}.ngr{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.ngp{font-weight:800;font-size:18px}.ngk{background:var(--navy,#101F3B);color:#fff;border-radius:10px;padding:7px 12px;font-size:12.8px;font-weight:700}.ngk.soon{background:var(--gold-soft,#F6EBD0);color:#8A6A1E}@media(max-width:860px){.ngw{grid-template-columns:1fr}}</style><h2 id="h-ng">📚 Наши гайды</h2><p class="ngs">PDF приходит в Telegram сразу после оплаты. Картой, Apple Pay или Google Pay</p><div class="ngw"><a class="ngc" href="https://t.me/kalmykov_spain_bot?start=buy-pervye_site" target="_blank" rel="noopener"><div class="ngb ngb1">ПРИЕХАЛ<br>В ИСПАНИЮ<br><br>RU · UA</div><div><h3>Приехал в Испанию: что делать по порядку</h3><p>Защита, TIE, прописка, банк, школа, работа. Телефоны и адреса по городам</p><div class="ngr"><span class="ngp">19 €</span><span class="ngk">Купить в боте →</span></div></div></a><a class="ngc" href="https://t.me/kalmykov_spain_bot?start=buy-arenda_site" target="_blank" rel="noopener"><div class="ngb ngb2">АРЕНДА<br>ЖИЛЬЯ<br>В ИСПАНИИ</div><div><h3>Аренда жилья в Испании</h3><p>Что проверить, прежде чем отдать деньги: хозяин, договор, залог, заезд и выезд</p><div class="ngr"><span class="ngp">19 €</span><span class="ngk">Купить в боте →</span></div></div></a><a class="ngc" href="https://t.me/kalmykov_spain_bot?start=buy-video_site" target="_blank" rel="noopener"><div class="ngb ngb3">ВИДЕО-<br>ГАЙД<br>ДОГОВОР</div><div><h3>Видеогайд «Договор без ловушек»</h3><p>Разбираю договор аренды по пунктам на экране</p><div class="ngr"><span class="ngp">29 €</span><span class="ngk soon">Скоро · узнать первым</span></div></div></a></div></section><!--/nashi-gaidy--><!--shkoly 05.12.2026: языковые школы — широкая полоса между гайдами и специалистами (решение Евгения)--><section class="shk" aria-labelledby="h-shk"><style>.shk{margin:18px 0 6px;background:linear-gradient(135deg,#101F3B,#1d3a6b);border-radius:22px;padding:22px 24px;color:#fff;box-shadow:0 10px 30px rgba(16,31,59,.18)}.shk h2{margin:0 0 4px;font-size:24px;color:#fff}.shk .shks{margin:0 0 16px;color:#c9d6ee;font-size:15px}.shkw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) 220px;gap:12px;align-items:stretch}.shkc{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:14px 16px;text-decoration:none;color:#fff;display:flex;flex-direction:column;gap:6px;transition:transform .2s,background .2s}.shkc:hover{transform:translateY(-2px);background:rgba(255,255,255,.14)}.shkc b{font-size:16px}.shkc span{font-size:13px;color:#d7e0f1;line-height:1.4}.shkc i{font-style:normal;align-self:flex-start;margin-top:auto;font-size:12px;font-weight:800;background:#F6EBD0;color:#8A6A1E;border-radius:999px;padding:4px 10px}.shkb{display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(#ffd35c,#f2a91c);color:#111;border-radius:16px;font-weight:800;font-size:17px;text-decoration:none;padding:16px;box-shadow:0 5px 0 #b07a10}.shkb:active{transform:translateY(3px);box-shadow:0 2px 0 #b07a10}@media(max-width:900px){.shkw{grid-template-columns:1fr}.shk{padding:18px}.shk h2{font-size:21px}}</style><h2 id="h-shk">🎓 Учёба и испанский в Валенсии</h2><p class="shks">Учебная виза, экзамен DELE, курсы для тех, кто уже живёт здесь. Три школы, с которыми мы работаем напрямую</p><div class="shkw"><a class="shkc" href="/shkoly/aip/?src=main"><b>AIP Language Institute</b><span>Годовой курс для учебной визы и подготовка к DELE</span><i>Учебная виза</i></a><a class="shkc" href="/shkoly/espanole/?src=main"><b>Españolé International House</b><span>Курсы от 16 лет, жильё от школы, летний лагерь для детей</span><i>Всё включено</i></a><a class="shkc" href="/shkoly/euroace/?src=main"><b>Euroace</b><span>Разговорный испанский и частные уроки, можно вечером после работы</span><i>Для живущих здесь</i></a><a class="shkb" href="/shkoly/?src=main">Подобрать школу →</a></div></section><!--/shkoly-->
+<section class="pz pzup" aria-labelledby="h-pz"><h2 class="pzh" id="h-pz">Проверенные специалисты</h2><div class="tw"><!--lw--><aside class="lw" aria-label="Юридическая компания-партнёр"><span class="lwk">⚖️ Юридическая компания-партнёр</span><div class="lwfree">БЕСПЛАТНАЯ КОНСУЛЬТАЦИЯ</div><p class="lwfs">Юрист разберёт вашу ситуацию и скажет, что делать</p><div class="lwhl"><b>Модификация: временная защита → ВНЖ</b><span>По трудовому контракту или как ЧП (аутономо). Без бизнес-плана, если работаете аутономо больше 6 месяцев</span></div><div class="lwch"><span><i>🛂</i>ВНЖ цифрового кочевника</span><span><i>🔁</i>Продление и смена ВНЖ</span><span><i>💼</i>Аутономо: открыть и вести</span><span><i>🧾</i>Налоги и декларации</span><span><i>🏠</i>Покупка жилья с юристом</span><span><i>🏢</i>Открыть компанию</span><span><i>📜</i>Наследство в Испании</span><span><i>⚖️</i>Адвокаты: семья, суд, налоги</span></div><p class="lwtr">10 лет в Испании · 35+ юристов и налоговиков · 4 000+ дел</p><p class="lwlg">Говорят по-русски, по-украински, по-испански и по-английски</p><div class="lwbtns one"><a class="lwb lwform" href="/yuristy/zayavka/?src=main">Получить бесплатную консультацию</a></div><a class="lwor" href="/p/yuristy-wa?src=main" target="_blank" rel="noopener">или написать сразу в WhatsApp →</a><a class="lwall" href="/yuristy/">Все услуги юристов →</a></aside><!--/lw--><div class="spg"><a class="sp" href="/ipoteka/?src=main"><span class="spk">Ипотечный брокер</span><b class="spf">ОЦЕНКА БЕСПЛАТНО</b><b class="sph">Ипотека в Испании</b><span class="spp">Резидентам и нерезидентам. Сравнит предложения банков и проведёт до нотариуса</span><span class="spc"><i>Сравнение банков</i><i>Нерезиденты, Digital Nomad</i><i>Уже отказали в банке</i><i>Финансирование до 90–100%</i></span><span class="spb">Оставить заявку →</span></a><a class="sp" href="/montazh/?src=main"><span class="spk">Монтаж роликов</span><b class="spf">200 КРЕДИТОВ В ПОДАРОК</b><b class="sph">Ролик из видео за минуты</b><span class="spp">Telegram-бот сам убирает паузы, ставит субтитры, плашки и обложку</span><span class="spc"><i>Субтитры и плашки</i><i>Лучшие дубли</i><i>Обложка и звук</i><i>2–3 ролика бесплатно</i></span><span class="spb">Попробовать →</span></a><div class="sp spbank"><span class="spk">Банк BBVA</span><b class="spf">ДО 450 € БОНУСА</b><b class="sph" id="h-bonus">Счёт в BBVA с бонусом</b><span class="spp">До 50 € за покупки картой в первые 45 дней и ещё 400 €, если на счёт приходит зарплата или пенсия от 800 €</span><span class="spcode"><small>Код приглашения</small><b id="bbvacode">14C70020F574B9</b></span><button type="button" class="spb" id="copybbva">Скопировать код</button><span class="spn">Введите код при открытии счёта в приложении BBVA. Условия задаёт банк</span></div><a class="sp" href="/rastamozhka/?src=main"><span class="spk">Растаможка и авто</span><b class="spf">ВСЁ ПОД КЛЮЧ</b><b class="sph">Машина на испанских номерах</b><span class="spp">Растаможка авто из Украины и других стран вне ЕС, перерегистрация машин из Европы, ITV, обмен прав, пригон и покупка на аукционах</span><span class="spc"><i>Растаможка из Украины</i><i>Перерегистрация из ЕС</i><i>ITV и обмен прав</i><i>Перегон по Европе</i><i>Покупка на аукционах</i><i>Испанские номера</i></span><span class="spb">Оставить заявку →</span></a></div></div><div class="tw2"><a class="sp" href="/strahovka/?src=main"><span class="spk">Страхование</span><b class="spf">ВСЕ ВИДЫ СТРАХОВОК</b><b class="sph">Страховка в Испании</b><span class="spp">Здоровье для ВНЖ и визы, квартира или дом, неуплата аренды, страховка всего дома, жизнь и накопления</span><span class="spc"><i>Здоровье для ВНЖ</i><i>Жильё и аренда</i><i>Неуплата аренды</i><i>Комунидад дома</i><i>Жизнь и пенсия</i><i>Путешествия</i></span><span class="spb">Оставить заявку →</span></a><a class="sp web1512" href="https://prospainconsult.com/tax?utm_source=kalmykov-realty&amp;utm_term=webinar_15.12.2026_tax" target="_blank" rel="noopener"><img src="https://fs-thb03.getcourse.ru/fileservice/file/thumbnail/h/5da8894aca09b967d16447637c53f7a7.png/s/s1200x/a/961179/sc/119" alt="" loading="lazy"><span class="spk">Бесплатный эфир с адвокатом</span><b class="spf">15 ДЕКАБРЯ · 17:00 МАДРИД</b><b class="sph">Налоги и ВНЖ в 2027 году</b><span class="spp">Когда Испания берёт налог с доходов по всему миру. Для тех, кто уже живёт здесь, и кто только едет</span><span class="spc"><i>Налоговое резидентство</i><i>Доходы за границей</i><i>Какой ВНЖ выбрать</i><i>Ответы на вопросы</i></span><span class="spb">Зарегистрироваться →</span></a></div></section><!--trip--><section class="trip" aria-labelledby="h-trip"><div class="trip-h"><h2 id="h-trip"><span class="gl">Поездки дешевле: билеты, отели, авто</span></h2><a class="allsv" href="/poezdki/">Все сервисы<span class="arr">➜</span></a></div><div class="hub" id="hub">
+<div class="hub-tabs" role="tablist"><button class="on" data-t="fl"><i class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg></i>Билеты</button><button data-t="car"><i class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><path d="M9 17h6"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></i>Авто</button><button data-t="ho"><i class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8"/><path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M12 4v6"/><path d="M2 18h20"/></svg></i>Отели</button><button data-t="tr"><i class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2h4"/><path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8"/><path d="M7 14h.01"/><path d="M17 14h.01"/><path d="M5 18v2"/><path d="M19 18v2"/><rect x="3" y="10" width="18" height="8" rx="2"/></svg></i>Трансфер</button></div>
+<div class="hub-g">
+<section class="hp on" data-p="fl"><h3><span class="hi hi-fl" style="background-image:url(https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&amp;fit=crop&amp;w=160&amp;h=160&amp;q=70)"></span><span class="ht">Авиабилеты <small>Aviasales · все авиакомпании сразу</small></span></h3>
+<form class="carf flf" id="flf" autocomplete="off"><div class="r2"><label>Откуда<input name="o" value="Валенсия" data-code="VLC" required></label><label>Куда<input name="d" placeholder="Город или аэропорт" required></label></div>
+<div class="r3"><label>Туда<input type="date" name="d1" required></label><label>Обратно<input type="date" name="d2"></label><label>Пассажиры<select name="n"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label></div>
+<button type="submit">Найти билеты</button><div class="ac" id="flac" hidden></div></form>
+<ul class="ticks"><li>Сравнивает сотни авиакомпаний и агентств</li><li>Покупка на сайте авиакомпании или агентства</li></ul></section>
+<section class="hp" data-p="car"><h3><span class="hi hi-car" style="background-image:url(https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&amp;fit=crop&amp;w=160&amp;h=160&amp;q=70)"></span><span class="ht">Аренда авто <small>DiscoverCars · 164 страны</small></span></h3>
+<form class="carf" onsubmit="window.open(this.c.value,'_blank','noopener');return false"><label>Где забрать машину<select name="c"><option value="https://www.discovercars.com/ru/spain/valencia/vlc?a_aid=kalmykovgroup">Валенсия — аэропорт</option><option value="https://www.discovercars.com/ru/spain/valencia?a_aid=kalmykovgroup">Валенсия — город</option><option value="https://www.discovercars.com/ru/spain/alicante/alc?a_aid=kalmykovgroup">Аликанте — аэропорт</option><option value="https://www.discovercars.com/ru/spain/barcelona?a_aid=kalmykovgroup">Барселона</option><option value="https://www.discovercars.com/ru/spain/madrid?a_aid=kalmykovgroup">Мадрид</option><option value="https://www.discovercars.com/ru/spain/malaga?a_aid=kalmykovgroup">Малага</option><option value="https://www.discovercars.com/ru/portugal/lisbon?a_aid=kalmykovgroup">Лиссабон</option><option value="https://www.discovercars.com/ru/italy-mainland/rome?a_aid=kalmykovgroup">Рим</option><option value="https://www.discovercars.com/ru/?a_aid=kalmykovgroup">Другой город — 164 страны</option></select></label><ul class="ticks carin"><li>Бесплатная отмена за 48 часов</li><li>Все сборы видны сразу, без сюрпризов на стойке</li><li>Видно, где берут дебетовую карту</li></ul><button type="submit">Найти машину</button></form></section>
+<section class="hp" data-p="ho"><h3><span class="hi hi-ho" style="background-image:url(https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&amp;fit=crop&amp;w=160&amp;h=160&amp;q=70)"></span><span class="ht">Отели и жильё <small>Trip.com · отели по всему миру</small></span></h3>
+<form class="carf" onsubmit="window.open(this.c.value,'_blank','noopener');return false"><label>Где ищем жильё<select name="c"><option value="https://trip.tpk.ro/h7bJ0rc1?erid=2Vtzqwjgr3R">Валенсия</option><option value="https://trip.tpk.ro/uSJdIAwK?erid=2Vtzqwjgr3R">Другой город или страна</option></select></label><button type="submit">Найти отель</button></form>
+<ul class="ticks"><li>Даты и гостей выберете на следующем шаге</li><li>Много вариантов с бесплатной отменой</li></ul></section>
+<section class="hp" data-p="tr"><h3><span class="hi hi-tr" style="background-image:url(https://images.unsplash.com/photo-1556122071-e404eaedb77f?auto=format&amp;fit=crop&amp;w=160&amp;h=160&amp;q=70)"></span><span class="ht">Трансфер <small>Kiwitaxi · фиксированная цена</small></span></h3>
+<form class="carf" onsubmit="window.open(this.c.value,'_blank','noopener');return false"><label>Откуда забрать<select name="c"><option value="https://kiwitaxi.tpk.ro/tFXbV8DW?erid=2VtzqvZxcw9">Валенсия и аэропорт</option><option value="https://kiwitaxi.tpk.ro/nmvjy52X?erid=2VtzqvZxcw9">Аликанте</option><option value="https://kiwitaxi.tpk.ro/hZWgyn6u?erid=2VtzqvZxcw9">Барселона</option><option value="https://kiwitaxi.tpk.ro/zHLRijVY?erid=2VtzqvZxcw9">Мадрид</option><option value="https://kiwitaxi.tpk.ro/gqeFYqIK?erid=2VtzqvZxcw9">Малага</option><option value="https://kiwitaxi.tpk.ro/MxN3zjHJ?erid=2VtzqvZxcw9">Другой город — 100+ стран</option></select></label><button type="submit">Найти трансфер</button></form>
+<ul class="ticks"><li>Водитель встречает с табличкой</li><li>Цена известна заранее, ожидание рейса бесплатно</li></ul></section>
+</div></div><div class="promo" id="promo">
+<a href="https://www.awin1.com/cread.php?awinmid=107814&amp;awinaffid=3169689&amp;clickref=ru-promo&amp;ued=https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV%3Fredirect%3D%2Fru" target="_blank" rel="sponsored noopener"><span class="fire" style="background-image:url(https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70)"></span><span><b>eSIM Simbye −15%</b><br>Наш промокод, 190+ стран</span><span class="code" data-code="KALMYKOV">KALMYKOV</span></a>
+<a href="https://airalo.tpk.ro/EhQQaywr?erid=2VtzqveQanB" target="_blank" rel="sponsored noopener" data-until="2026-11-30"><span class="fire" style="background-image:url(https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70)"></span><span><b>eSIM Airalo −25%</b><br>Чёрная пятница, до 30 ноября</span><span class="code" data-code="BLACK25">BLACK25</span></a>
+<a href="https://getyourguide.tpk.ro/YzOdxjGC?erid=2VtzqwNw26b" target="_blank" rel="sponsored noopener" data-until="2026-12-01"><span class="fire" style="background-image:url(https://images.unsplash.com/photo-1511527661048-7fe73d85e9a4?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70)"></span><span><b>Экскурсии до −50%</b><br>GetYourGuide, Чёрная пятница</span></a>
+<a href="https://yesim.tpk.ro/Tg44P92E?erid=2VtzqxXaoY3" target="_blank" rel="sponsored noopener" data-until="2027-02-01"><span class="fire" style="background-image:url(https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70)"></span><span><b>eSIM Yesim −20%</b><br>Интернет в поездке, до 1 февраля</span></a>
+<a href="https://kiwitaxi.tpk.ro/BZ25O3ly?erid=2Vtzqxgsaaj" target="_blank" rel="sponsored noopener" data-until="2026-12-31"><span class="fire" style="background-image:url(https://images.unsplash.com/photo-1556122071-e404eaedb77f?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70)"></span><span><b>Трансфер Kiwitaxi −5%</b><br>Из аэропорта, до 31 декабря</span></a>
+<a href="https://compensair.tpk.ro/lAi8i3Do?erid=2VtzqvygRSf" target="_blank" rel="sponsored noopener"><span class="fire" style="background-image:url(https://images.unsplash.com/photo-1530521954074-e64f6810b32d?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70)"></span><span><b>Рейс задержали или отменили?</b><br>Проверьте, положена ли компенсация</span></a>
+<a href="https://www.discovercars.com/ru/spain/valencia/vlc?a_aid=kalmykovgroup" target="_blank" rel="sponsored noopener"><span class="fire" style="background-image:url(https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70)"></span><span><b>Машина в аэропорту Валенсии</b><br>DiscoverCars, бесплатная отмена</span></a>
+<a href="https://tripster.tpk.ro/tejFlUxc?erid=2Vtzqw2eQ1M" target="_blank" rel="sponsored noopener"><span class="fire" style="background-image:url(https://images.unsplash.com/photo-1511527661048-7fe73d85e9a4?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70)"></span><span><b>Экскурсии на русском</b><br>Валенсия, Барселона, Мадрид</span></a>
+<a href="https://tiqets.tpk.ro/jCDU7hSV?erid=2VtzqvcvbVq" target="_blank" rel="sponsored noopener"><span class="fire" style="background-image:url(https://images.unsplash.com/photo-1554907984-15263bfd63bd?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70)"></span><span><b>Музеи без очереди</b><br>Билеты на достопримечательности</span></a>
+<a href="https://radicalstorage.tpk.ro/fQvALFGI?erid=2VtzqvuETbd" target="_blank" rel="sponsored noopener"><span class="fire" style="background-image:url(https://images.unsplash.com/photo-1565026057447-bc90a3dceb87?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70)"></span><span><b>Камера хранения</b><br>Оставить чемодан в городе на пару часов</span></a>
+<a href="https://vio.tpk.ro/3Z4xFINZ?erid=2VtzqwWLxWK" target="_blank" rel="sponsored noopener"><span class="fire" style="background-image:url(https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70)"></span><span><b>Сравнить цену отеля</b><br>Где тот же отель дешевле</span></a>
+<a href="https://wegotrip.tpk.ro/c3P0dkTd?erid=2VtzqvrGV2w" target="_blank" rel="sponsored noopener"><span class="fire" style="background-image:url(https://images.unsplash.com/photo-1511527661048-7fe73d85e9a4?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70)"></span><span><b>Аудиогид по городу</b><br>Гуляете сами, рассказ в наушниках</span></a>
+</div><a class="trip-all" href="/poezdki/"><span>🧳</span><span>Все 20 сервисов для поездки →<small>Всё для поездки на одной странице: билеты, жильё, машины, экскурсии</small></span></a><p class="trip-n">Реклама. Партнёрские ссылки — для вас цена как на сайте сервиса</p></section><!--/trip--><script>(function(){var t=new Date().toISOString().slice(0,10);document.querySelectorAll('#promo [data-until]').forEach(function(a){if(a.dataset.until<t)a.remove()});document.querySelectorAll('#promo .code').forEach(function(c){c.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();try{navigator.clipboard.writeText(c.dataset.code);c.textContent='Скопировано';setTimeout(function(){c.textContent=c.dataset.code},1500)}catch(_){}})});var m=document.getElementById('mapbox');if(!m)return;function go(){if(m.dataset.done)return;m.dataset.done=1;var s=document.createElement('script');s.async=1;s.charset='utf-8';s.src=m.dataset.src;m.appendChild(s)}if('IntersectionObserver' in window){var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){go();o.disconnect()}},{rootMargin:'300px'});o.observe(m)}else go()})()</script>
+  
+
+
+
+
+
+
+
+  <section class="head" aria-labelledby="h-help">
+    <h2 id="h-help">Всё для жизни в Испании — в одном месте</h2>
+    <p class="lead">Свои квартиры сдаю и продаю сам. По остальному — люди, которых я проверил. Выберите раздел, потом услугу — откроется WhatsApp, напишите коротко свою ситуацию</p>
+    <a class="myobj" href="https://t.me/kalmykov_realty" target="_blank" rel="noopener">🏠 Мои объекты <small>(аренда и продажа)</small> →</a>
+    <div class="secs" id="filters"></div>
+  </section>
+  <div class="secback" id="secback" hidden><button type="button" id="secbackbtn">← Все разделы</button><b id="secname"></b></div>
+  <div class="grid" id="grid" hidden></div>
+  <button type="button" class="allsvc" id="allsvc" hidden>Ещё</button>
+
+
+
+
+  <section class="head" aria-labelledby="h-vid"><h2 id="h-vid">Главное в видео</h2>
+    <p class="lead">Разборы на YouTube — документы, медицина, аренда</p></section>
+  <div class="vgrid">
+    <button type="button" class="yt" data-id="C5Y5ka8njw8" aria-label="Смотреть: Временная защита → ВНЖ на 4 года и ПМЖ"><img src="https://i.ytimg.com/vi/C5Y5ka8njw8/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span><b>Временная защита → ВНЖ на 4 года и ПМЖ</b></button>
+    <button type="button" class="yt" data-id="6a1WSjx0vUY" aria-label="Смотреть: Медицина в Испании 2026"><img src="https://i.ytimg.com/vi/6a1WSjx0vUY/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span><b>Медицина в Испании 2026</b></button>
+    <button type="button" class="yt" data-id="n4-DJCyKB9k" aria-label="Смотреть: 17 ловушек при аренде в Испании"><img src="https://i.ytimg.com/vi/n4-DJCyKB9k/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span><b>17 ловушек при аренде в Испании</b></button>
+    <button type="button" class="yt" data-id="GFh4QCWANTo" aria-label="Смотреть: 15 штрафов в Испании"><img src="https://i.ytimg.com/vi/GFh4QCWANTo/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span><b>15 штрафов в Испании</b></button>
+  </div>
+
+  <!-- 03.12.2026: чек-лист перенесён наверх, над поездками (Евгений) -->
+  <section class="about reveal" aria-labelledby="h-about">
+    <img src="photo.jpeg" alt="">
+    <div>
+      <h2 id="h-about">Коротко обо мне</h2>
+      <p>Живу в Валенсии с 2025 года. Больше года изучаю испанские законы об аренде и покупке жилья, проходил курсы риэлторов, постоянно работаю с договорами. До Испании — 10 лет в банке, дошёл до управляющего, потом свой бизнес. На сообщения отвечаю сам, без менеджеров. Где нужен юрист или другой специалист — передаю людям, которых проверил</p>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews" aria-labelledby="h-rev" hidden>
+    <h2 id="h-rev">Отзывы</h2>
+    <div class="rgrid" id="rgrid"><!-- сюда: <figure class="review"><img src="otzyvy/1.jpg" alt="Отзыв"><figcaption>Аренда, Валенсия</figcaption></figure> --></div>
+  </section>
+
+  <section class="head" aria-labelledby="h-faq"><h2 id="h-faq">Частые вопросы</h2></section>
+  <div class="faq reveal">
+    <details><summary>Вы юрист?</summary><p>Нет. Я разбираю договор и помогаю решить ситуацию без суда. Если дело всё же идёт в суд — даю контакты проверенных юристов</p></details>
+    <details><summary>Работаете только в Валенсии?</summary><p>Разбор и переписка — онлайн, по всей Испании. Присылаете договор в WhatsApp, я отвечаю письменно</p></details>
+    <details><summary>Договор на испанском — разберёте?</summary><p>Да. Почти все договоры здесь на испанском — объясню по-русски, что в нём написано и на что смотреть</p></details>
+    <details><summary>Как быстро отвечаете?</summary><p>В максимально короткие сроки, как только смогу. Если срочно — так и напишите</p></details>
+    <details><summary>Сколько стоит?</summary><p>Разбор договора письменно — 50 €. Сопровождение переписки по договору — 50 €. Чек-лист — бесплатно</p></details>
+  </div>
+
+  <!-- 03.12.2026: блок BBVA перенесён плашкой к юристам (Евгений) -->
+
+  <section class="partners" aria-labelledby="h-partners">
+    <h2 id="h-partners">Делаете своё дело в Испании хорошо? Давайте работать вместе</h2>
+    <p class="lead">Ко мне каждый день приходят люди, которые переезжают или уже живут в Испании, — и не только в Валенсии. Им нужны проверенные специалисты</p>
+    <ol class="psteps">
+      <li><b>Знакомимся</b> — созваниваемся, вы рассказываете о себе и своей работе</li>
+      <li><b>Размещаю информацию о вас</b> и ваших услугах на нашем сайте <span class="gold">kalmykovgroup.com</span> и рассказываю о вас в соцсетях</li>
+      <li><b>Клиенты приходят</b> к вам с пометкой <span class="gold">«от Kalmykov Group»</span> — сразу видно, откуда человек</li>
+      <li><b>Платите только за результат</b> — процент с закрытой сделки, условия обсуждаем лично</li>
+    </ol>
+    <div class="pbtns" id="pbtns"></div>
+  </section>
+
+  <dialog class="sheet" id="dlg-match"><button type="button" class="x" aria-label="Закрыть">✕</button>
+  <section class="match" aria-labelledby="h-match">
+    <span class="mkick">Заявка за 1 минуту</span>
+    <h2 id="h-match">Квартира: снять, купить, продать, сдать</h2>
+    <p class="lead">Ответьте на пару вопросов — сообщение сложится само. Подойдёт моя квартира — предложу. Нет — передам агенту, с которым работаю</p>
+    <a class="myobj" href="https://t.me/kalmykov_realty" target="_blank" rel="noopener">🏠 Мои объекты <small>(аренда и продажа)</small> →</a>
+    <div class="q" data-q="goal"><b>Что нужно?</b><div class="chips">
+      <button type="button" data-v="Снять">Снять</button><button type="button" data-v="Купить">Купить</button><button type="button" data-v="Продать">Продать</button><button type="button" data-v="Сдать">Сдать свою</button></div></div>
+
+    <div class="branch" data-for="Снять" hidden>
+      <div class="q"><b>Доход семьи в месяц, €</b><input type="number" inputmode="numeric" min="0" step="100" id="m_inc" placeholder="например, 2500"></div>
+      <div class="q" data-q="src"><b>Откуда доход?</b><div class="chips">
+        <button type="button" data-v="контракт в Испании">Контракт в Испании</button><button type="button" data-v="автоном в Испании">Автоном в Испании</button><button type="button" data-v="Украина">Украина</button><button type="button" data-v="другая страна">Другая страна</button><button type="button" data-v="нет дохода" class="no">Нет дохода</button></div></div>
+      <div class="q" data-q="rb"><b>Бюджет аренды в месяц</b><div class="chips">
+        <button type="button" data-v="до 900 €">до 900 €</button><button type="button" data-v="900–1200 €">900–1200 €</button><button type="button" data-v="1200–1500 €">1200–1500 €</button><button type="button" data-v="от 1500 €">от 1500 €</button></div></div>
+      <div class="q" data-q="rw"><b>Когда въезд?</b><div class="chips">
+        <button type="button" data-v="в этом месяце">В этом месяце</button><button type="button" data-v="через 1–2 месяца">Через 1–2 месяца</button><button type="button" data-v="позже">Позже</button></div></div>
+    </div>
+
+    <div class="branch" data-for="Купить" hidden>
+      <div class="q" data-q="bb"><b>Бюджет покупки</b><div class="chips">
+        <button type="button" data-v="до 150 000 €">до 150 000 €</button><button type="button" data-v="150–250 тыс. €">150–250 тыс. €</button><button type="button" data-v="250–400 тыс. €">250–400 тыс. €</button><button type="button" data-v="от 400 000 €">от 400 000 €</button></div></div>
+      <div class="q" data-q="bm"><b>Нужна ипотека?</b><div class="chips">
+        <button type="button" data-v="да">Да</button><button type="button" data-v="нет, свои деньги">Нет, свои деньги</button><button type="button" data-v="не знаю">Не знаю</button></div></div>
+      <div class="q" data-q="bw"><b>Когда планируете?</b><div class="chips">
+        <button type="button" data-v="в ближайший месяц">В ближайший месяц</button><button type="button" data-v="за 3 месяца">За 3 месяца</button><button type="button" data-v="через полгода и позже">Через полгода и позже</button></div></div>
+    </div>
+
+    <div class="branch" data-for="Продать" hidden>
+      <div class="q" data-q="st"><b>Что продаёте?</b><div class="chips">
+        <button type="button" data-v="квартиру">Квартиру</button><button type="button" data-v="дом">Дом</button><button type="button" data-v="коммерческое помещение">Коммерческое</button></div></div>
+      <div class="q" data-q="sw"><b>Когда хотите продать?</b><div class="chips">
+        <button type="button" data-v="срочно">Срочно</button><button type="button" data-v="за 3 месяца">За 3 месяца</button><button type="button" data-v="не спешу">Не спешу</button></div></div>
+    </div>
+
+    <div class="branch" data-for="Сдать" hidden>
+      <div class="q"><b>Площадь, м²</b><input type="number" inputmode="numeric" id="m_m2" placeholder="например, 80"></div>
+      <div class="q"><b>Желаемая цена в месяц, €</b><input type="number" inputmode="numeric" step="50" id="m_rent" placeholder="например, 1200"></div>
+      <div class="q" data-q="from"><b>Когда свободна?</b><div class="chips">
+        <button type="button" data-v="уже свободна">Уже свободна</button><button type="button" data-v="в этом месяце">В этом месяце</button><button type="button" data-v="позже">Позже</button></div></div>
+    </div>
+
+    <div class="q area" hidden><b>Район или город</b><input type="text" id="m_area" placeholder="например, Русафа или «не важно»"></div>
+    <div id="m_pre" hidden>
+      <p class="mnote" id="m_no">Сейчас почти на все квартиры в аренду требуют подтверждённый доход. Без дохода варианты бывают, но редко — обычно с оплатой вперёд за полгода или за год</p>
+      <div class="q" data-q="pre"><b>Готовы оплатить вперёд?</b><div class="chips">
+        <button type="button" data-v="да, за полгода">Да, за полгода</button><button type="button" data-v="да, за год">Да, за год</button><button type="button" data-v="нет">Нет</button></div></div>
+    </div>
+    <a class="go mgo" id="m_go" target="_blank" rel="noopener" hidden>Отправить в WhatsApp</a>
+  </section>
+  </dialog>
+  <dialog class="sheet" id="dlg-calc"><button type="button" class="x" aria-label="Закрыть">✕</button>
+  <section class="calc" aria-labelledby="h-calc">
+    <span class="mkick">Калькулятор</span>
+    <h2 id="h-calc">Сколько стоит купить квартиру в Валенсии</h2>
+    <p class="lead">Налоги и расходы сверху цены квартиры. Расчёт примерный — точные суммы будут при сделке</p>
+    <div class="cgrid">
+      <div class="cin">
+        <label><b>Цена квартиры, €</b><input type="number" id="c_price" value="200000" min="10000" step="5000" inputmode="numeric"></label>
+        <div class="q" data-q="ctype"><b>Квартира</b><div class="chips">
+          <button type="button" data-v="old" aria-pressed="true">Вторичка</button><button type="button" data-v="new">Новостройка</button></div></div>
+        <div class="q" data-q="cmort"><b>Ипотека</b><div class="chips">
+          <button type="button" data-v="no" aria-pressed="true">Без ипотеки</button><button type="button" data-v="yes">С ипотекой</button></div></div>
+      </div>
+      <div class="cout" id="c_out"></div>
+    </div>
+    <p class="cnote">Ставки Валенсийского сообщества с 1 июня 2026: налог на покупку вторички (ITP) — 9 %, дороже 1 млн € — 11 %; новостройка — IVA 10 % + 1,4 % (AJD). Молодым до 35 лет, многодетным и некоторым другим положены сниженные ставки. Суммы примерные и могут немного отличаться — точный расчёт будет при сделке</p>
+    <a class="go" id="c_go" target="_blank" rel="noopener">Обсудить покупку в WhatsApp</a>
+  </section>
+  </dialog>
+  <dialog class="sheet" id="dlg-dist"><button type="button" class="x" aria-label="Закрыть">✕</button>
+  <nav class="tiles" aria-label="Чем помочь">
+    <button type="button" data-open="dlg-match"><i class="timg" style="background-image:url(https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=600&h=300&q=70)"></i><b>Квартиры в Валенсии</b><span>Сдаю и продаю свои, помогу найти под вас</span></button>
+    <a href="#h-consult"><i class="timg" style="background-image:url(https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=600&h=300&q=70)"></i><b>Разобрать договор аренды или покупки</b><span>Письменный разбор, от 50 €</span></a>
+    <button type="button" data-open="dlg-dist"><i class="timg" style="background-image:url(https://images.unsplash.com/photo-1526578664097-be6599f42415?auto=format&fit=crop&w=600&h=300&q=70)"></i><b>Районы Валенсии</b><span>Где сколько стоит аренда, плюсы и минусы</span></button>
+  </nav>
+  <section class="distw" aria-labelledby="h-dist"><h2 id="h-dist">Районы Валенсии</h2>
+    <p class="lead">Цены аренды квартиры 70 м² — примерно, по данным Idealista за октябрь 2026</p>
+  <div class="dgrid">
+      <a class="dcard" href="/rayony/ruzafa"><small>Ruzafa</small><b>Русафа</b><span>Кафе, рынок, жизнь в центре</span><em>≈ 1 300 € / мес</em><i>Подробнее →</i></a>
+      <a class="dcard" href="/rayony/benimaclet"><small>Benimaclet</small><b>Бенимаклет</b><span>Студенты и спокойная жизнь</span><em>≈ 1 020 € / мес</em><i>Подробнее →</i></a>
+      <a class="dcard" href="/rayony/campanar"><small>Campanar</small><b>Кампанар</b><span>Новые дома и парки</span><em>≈ 1 250 € / мес</em><i>Подробнее →</i></a>
+      <a class="dcard" href="/rayony/cabanyal"><small>Cabanyal</small><b>Кабаньяль</b><span>Жизнь у моря</span><em>≈ 1 160 € / мес</em><i>Подробнее →</i></a>
+      <a class="dcard" href="/rayony/patraix"><small>Patraix</small><b>Патраикс</b><span>Спокойно и доступно</span><em>≈ 950 € / мес</em><i>Подробнее →</i></a>
+      <a class="dcard" href="/rayony/algiros"><small>Algirós</small><b>Алжирос</b><span>Университеты и трамвай</span><em>≈ 1 040 € / мес</em><i>Подробнее →</i></a>
+  </div>
+  </section>
+  </dialog>
+
+  <div class="mbar"><a id="mbar_wa" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true" style="width:24px;height:24px;flex:none"><circle cx="16" cy="16" r="16" fill="#25d366"/><path fill="#fff" d="M16 6.5a9.4 9.4 0 0 0-8 14.3L6.8 25l4.3-1.1A9.4 9.4 0 1 0 16 6.5zm0 17.2c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-2.6.7.7-2.5-.2-.3a7.8 7.8 0 1 1 6.5 3.4zm4.3-5.8c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.4 6.4 0 0 1-3.2-2.8c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1l-.5-.4z"/></svg><span>WhatsApp</span></a><button type="button" data-open="dlg-match"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:22px;height:22px;flex:none"><path fill="#ffd54a" d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3z"/></svg><span>Квартира</span></button></div>
+  <a class="stickywa" id="stickywa" target="_blank" rel="noopener">Написать в WhatsApp</a>
+
+  <a class="savec" href="kalmykov.vcf" download="Евгений Калмыков.vcf"><span class="savec-i"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg></span>Сохранить мой контакт в телефон</a>
+  <!--novosti--><section class="newsbox" style="background:var(--surface);border-radius:20px;padding:20px 24px"><h2 style="margin:0 0 10px;font-family:var(--display);font-size:20px">Новости Испании</h2><ul style="margin:0;padding-left:20px;line-height:1.6"><li><a href="/novosti/2026-12-05-sbory-v-schete-za-svet-s-yanvarya-mogut-snizit-na-5-6">Сборы в счёте за свет с января могут снизить на 5,6%</a></li><li><a href="/novosti/2026-12-05-chast-scheta-za-svet-s-yanvarya-stanet-deshevle-na-5-6">5 декабря: Часть счёта за свет с января станет дешевле на 5,6%</a></li><li><a href="/novosti/2026-12-05-platit-za-parkovku-po-razmeru-mashiny-poka-ne-nachal-ni-odin">5 декабря: Платить за парковку по размеру машины пока не начал ни один город</a></li><li><a href="/novosti/2026-12-04-v-aeroportu-barselony-bastuet-dosmotr-ocheredi-doshli-do-dve">4 декабря: В аэропорту Барселоны бастует досмотр, очереди дошли до дверей терминала</a></li><li><a href="/novosti/2026-12-04-zhile-za-god-podorozhalo-na-11-9-slabee-vsego-pochti-za-dva">4 декабря: жильё за год подорожало на 11,9%, слабее всего почти за два года</a></li></ul><p style="margin:12px 0 0"><a href="/novosti/" style="font-weight:700">Все новости →</a> · <a href="https://t.me/+Ow5lAwMxPdQ1MjVk" target="_blank" rel="noopener" style="font-weight:700">Новости каждый день в Telegram →</a> · <a href="https://t.me/+_gxh2mNrs7c3NmRk" target="_blank" rel="noopener" style="font-weight:700">Экономика и цены в Telegram →</a></p></section><!--/novosti-->
+  <!--gaidy--><section class="newsbox" style="background:var(--surface);border-radius:20px;padding:20px 24px;margin-top:16px"><h2 style="margin:0 0 10px;font-family:var(--display);font-size:20px">Полезное о жизни в Испании</h2><ul style="margin:0;padding-left:20px;line-height:1.6"><li><a href="/polezno/mozhet-li-hozyain-voyti-v-kvartiru-bez-razresheniya">Может ли хозяин войти в съёмную квартиру без разрешения жильца в Испании</a></li><li><a href="/polezno/bazovyy-schet-v-banke-ispanii-3-evro">Базовый счёт в банке Испании: не дороже 3 евро в месяц, и отказать почти не могут</a></li><li><a href="/polezno/kak-proverit-hozyaina-kvartiry-v-ispanii">Как проверить хозяина квартиры в Испании, прежде чем отдать залог</a></li><li><a href="/polezno/vremennaya-zashchita-v-ispanii-gde-podat-2026">Временная защита в Испании в 2026 году: где подать и что делать в первые дни</a></li><li><a href="/polezno/falyas-v-valensii-chto-eto-i-kak-ustroeno">Фальяс 2027 в Валенсии: что это за праздник и как всё устроено — фальи, ниноты, масклета, кремá</a></li></ul><p style="margin:12px 0 0"><a href="/polezno/" style="font-weight:700">Все статьи →</a> · <a href="/gaidy/" style="font-weight:700">Гайды с PDF →</a></p></section><!--/gaidy-->
+  <!-- 03.12.2026: карта Aviasales пока внизу (Евгений) -->
+<div class="mapdown" style="margin:18px 0"><div class="trip-map"><h3>🗺 Куда дёшево из Валенсии</h3><div class="mapbox" id="mapbox" data-src="https://tpemb.com/content?currency=eur&amp;trs=604874&amp;shmarker=809770.map&amp;lat=39.4699&amp;lng=-0.3763&amp;powered_by=true&amp;search_host=www.aviasales.com%2Fsearch&amp;locale=ru&amp;origin=VLC&amp;value_min=0&amp;value_max=1000000&amp;round_trip=true&amp;only_direct=false&amp;radius=1&amp;draggable=true&amp;disable_zoom=false&amp;show_logo=false&amp;scrollwheel=false&amp;primary=%231F74E8&amp;secondary=%231F74E8&amp;light=%23ffffff&amp;width=1500&amp;height=380&amp;zoom=4&amp;promo_id=4054&amp;campaign_id=100"></div></div></div><a class="avapp" href="https://aviasales.tpk.ro/A5JgFzoU?erid=2VtzqvviSsy" target="_blank" rel="sponsored noopener"><span class="avi">📲</span><span><b>Приложение Aviasales</b><small>Следите за ценами — уведомит, когда билет подешевеет</small></span><span class="avgo">Скачать</span></a><style id="mapdown-fix">.mapdown .trip-map h3{color:#16294a}.mapdown .avapp{margin-top:12px}</style><script>/* 03.12.2026: карта Aviasales внизу — своя загрузка (старый загрузчик стоял выше карты и не находил её) */(function(){var m=document.getElementById('mapbox');if(!m||m.dataset.done)return;function go(){if(m.dataset.done)return;m.dataset.done=1;var s=document.createElement('script');s.async=1;s.charset='utf-8';s.src=m.dataset.src.replace(/width=\d+/,'width='+Math.max(320,Math.round(m.clientWidth)));m.appendChild(s)}if('IntersectionObserver' in window){var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){go();o.disconnect()}},{rootMargin:'300px'});o.observe(m)}else go()})()</script>
+<footer><span>Kalmykov Group · Валенсия, Испания</span><span class="legal"><a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a> · <a href="cookies.html">Cookies</a></span></footer>
+</div>
+
+
+<script>
+const ICON={
+  tg:'<svg viewBox="0 0 24 24"><path d="M21.5 3.6 2.9 10.8c-1 .4-1 1.6 0 1.9l4.6 1.5 1.8 5.6c.3.8 1.3 1 1.9.4l2.6-2.4 4.6 3.4c.7.5 1.7.1 1.9-.8l3-14.6c.2-1-.8-1.8-1.8-1.4ZM9.9 14.6l-.4 3.6-1.4-4.5 9.4-6.3-7.6 7.2Z"/></svg>',
+  yt:'<svg viewBox="0 0 24 24"><path d="M22.6 7.2a2.8 2.8 0 0 0-2-2C18.9 4.7 12 4.7 12 4.7s-6.9 0-8.6.5a2.8 2.8 0 0 0-2 2C1 8.9 1 12 1 12s0 3.1.4 4.8a2.8 2.8 0 0 0 2 2c1.7.5 8.6.5 8.6.5s6.9 0 8.6-.5a2.8 2.8 0 0 0 2-2c.4-1.7.4-4.8.4-4.8s0-3.1-.4-4.8ZM9.8 15.2V8.8l5.7 3.2-5.7 3.2Z"/></svg>',
+  ig:'<svg viewBox="0 0 24 24"><path d="M12 7.3A4.7 4.7 0 1 0 16.7 12 4.7 4.7 0 0 0 12 7.3Zm0 7.8a3.1 3.1 0 1 1 3.1-3.1 3.1 3.1 0 0 1-3.1 3.1Zm6-8a1.1 1.1 0 1 1-1.1-1.1A1.1 1.1 0 0 1 18 7.1ZM12 3.6c2.7 0 3 0 4.1.1 2.8.1 4.1 1.4 4.2 4.2.1 1.1.1 1.4.1 4.1s0 3-.1 4.1c-.1 2.8-1.4 4.1-4.2 4.2-1.1.1-1.4.1-4.1.1s-3 0-4.1-.1c-2.8-.1-4.1-1.4-4.2-4.2-.1-1.1-.1-1.4-.1-4.1s0-3 .1-4.1C3.8 5.1 5.1 3.8 7.9 3.7c1.1-.1 1.4-.1 4.1-.1Z"/></svg>',
+  fb:'<svg viewBox="0 0 24 24"><path d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1Z"/></svg>',
+  tt:'<svg viewBox="0 0 24 24"><path d="M16.6 3h-3.1v12.3a2.7 2.7 0 1 1-2.7-2.7c.3 0 .5 0 .8.1V9.5a5.8 5.8 0 1 0 5 5.8V9.1a7.5 7.5 0 0 0 4.4 1.4V7.4a4.4 4.4 0 0 1-4.4-4.4Z"/></svg>',
+  wa:'<svg viewBox="0 0 24 24"><path d="M12 2.5A9.4 9.4 0 0 0 3.9 16.6L2.5 21.5l5-1.3A9.4 9.4 0 1 0 12 2.5Zm5.5 13.3c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7a11.6 11.6 0 0 1-4.6-4.1c-.4-.5-1.1-1.5-1.1-2.9a3.1 3.1 0 0 1 1-2.3 1 1 0 0 1 .8-.4h.5c.2 0 .4 0 .6.5l.9 2c0 .2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6a8.7 8.7 0 0 0 1.6 2 7.9 7.9 0 0 0 2.3 1.4c.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3a2.4 2.4 0 0 1-.2 1.4Z"/></svg>',
+  home:'<svg viewBox="0 0 24 24"><path d="M12 3 2 11.5h3V21h5.5v-6h3v6H19v-9.5h3L12 3Z"/></svg>',
+  cam:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/></svg>'
+};
+const TGI='<svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.6 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.2-8.3c.4-.4-.1-.6-.6-.2L6 13.6l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.5 3c.9-.3 1.7.2 1.4 1.3Z"/></svg>';
+const socTG=[
+  ["snova","Доход, который едет с тобой","Путешествия и доход","https://t.me/tretiy_raz_s_nulya"],
+  ["novosti","Новости Испании","Законы и главное за день","https://t.me/+yhlXtzU1hcU4OGNk"],
+  ["obekty","Квартиры в Валенсии","Аренда и продажа","https://t.me/kalmykov_realty"],
+  ["ekonomika","Экономика Испании","Цены, бензин, налоги","https://t.me/+ajmJ5ou_VAk4ZTU0"]
+];
+const socSO=[
+  ["yt","#e62117","YouTube","Жизнь в Испании","https://www.youtube.com/@StartSpainLife/videos"],
+  ["ig","#c13584","Instagram","Валенсия каждый день","https://www.instagram.com/kalmykov.rieltor.valencia"],
+  ["fb","#1877f2","Facebook","Посты и ролики","https://www.facebook.com/kalmykov.rieltor.valencia/"],
+  ["tt","#111","TikTok","Короткие видео","https://tiktok.com/@kalmykov_evgeniy"]
+];
+(function(){
+  const v=(location.search.match(/[?&]soc=([abc])/)||[])[1]||"b";document.body.classList.add("soc-"+v);
+  const box=document.getElementById("soc2");
+  const mk=(h,items)=>{const g=document.createElement("div");g.innerHTML="<h3>"+h+"</h3>";const r=document.createElement("div");r.className="row";items.forEach(x=>r.appendChild(x));g.appendChild(r);box.appendChild(g)};
+  const a=(k,c,av,t,s,href)=>{const e=document.createElement("a");e.href=href;e.target="_blank";e.rel="noopener";e.dataset.k=k;e.title=t;e.style.setProperty("--c",c);e.innerHTML='<i class="av">'+av+'</i><span><b>'+t+'</b><small>'+s+'</small></span>';return e};
+  mk("Мои соцсети",socTG.map(([k,t,s,h])=>a(k,"#229ed9",'<img src="/soc/'+k+'.jpg" alt="" loading="lazy" width="72" height="72"><i class="tgb">'+TGI+'</i>',t,s,h)).concat(socSO.map(([k,c,t,s,h])=>a(k,c,ICON[k],t,s,h))));
+})();
+
+const G={home:["Жильё","#d9691a","1714919286244-6f3f6cce6e65"],doc:["Документы","#2f6fd6","1758518731462-d091b0b4ed0d"],money:["Деньги","#1f9a5a","1501167786227-4cba60f6d58f"],car:["Транспорт","#b5452f","1662577629898-484e7eb1d0d2"],house:["Дом","#0f8f8f","1704040686428-7534b262d0d8"],trip:["Путешествия","#2a7fb8","1436491865332-7a61a109cc05"],life:["Жизнь","#c2410c","1503676260728-1c00da094a0b"],more:["Ещё","#7a52c7","1763571294142-54993a594420"]};
+const services=[
+  ["home","Снять квартиру в аренду","Свои квартиры сдаю сам, свежие — в Telegram-канале. Нужен подбор под ваш бюджет и район — передам агенту, с которым работаю"],
+  ["home","Купить или продать квартиру в Испании","Свои квартиры продаю сам. Ищете другое — подключу проверенных агентов. Нужна ипотека — есть специалист"],
+  ["home","Управление вашей квартирой","Хотите сдавать квартиру, но не заниматься жильцами и поломками сами — возьмут на себя"],
+  ["home","Квартиры с жильцами и с торгов — для инвесторов","Покупка квартир с жильцами, после торгов и под перепродажу. Работаю с партнёром, который ведёт такие сделки"],
+  ["home","Купить недвижимость в ОАЭ","Хотите купить в Эмиратах — подключу партнёра, он 6 лет работает брокером в агентстве ОАЭ"],
+  ["doc","Юристы: ВНЖ, налоги, бизнес","Переезжаете с бизнесом или своей компанией? Важно с самого начала выбрать правильный ВНЖ: от него зависит налоговое резидентство — когда, как и сколько вы будете платить. Ошибка на въезде потом годами вылазит. Юристы, с которыми я работаю, разберут вашу ситуацию целиком",null,["Какой ВНЖ подходит именно вам","Digital Nomad, стартап, no lucrativa","Переход с временной защиты на ВНЖ","Продление и модификация ВНЖ","Налоги и резидентство, режим Бекхема","Компания, ФОП или ЧП в Испании","Административные и уголовные дела"]],
+  ["doc","Запись на приём в госорганы (ситу)","Помощь с записью: ВНЖ, отпечатки, NIE и другие учреждения"],
+  ["doc","Гестория и автономо","Открыть автономо, вести отчётность и налоги",null,null,1],
+  ["doc","Переводы документов","Присяжный перевод для госорганов и банков",null,null,1],
+  ["money","Ипотека в Испании","Ипотечный брокер подберёт банк и условия. Резидентам и нерезидентам, первичная оценка бесплатно","/ipoteka/"],
+  ["money","Страхование: здоровье, жильё, жизнь","Здоровье (и для ВНЖ), жильё и аренда, комунидад, жизнь, накопления, ритуальная, животные, путешествия. Напишите агенту в WhatsApp или Telegram","/strahovka/"],
+  ["money","Легализация денег в Испании","Юристы помогут законно завести ваши деньги на испанский счёт и подтвердить, откуда они"],
+  ["money","Банк: бонус до 450 € в BBVA","Открыть счёт по моему коду приглашения — условия и код ниже на странице","#h-bonus"],
+  ["car","Растаможка авто с украинскими номерами","Перевести машину на испанские номера: документы и все шаги"],
+  ["car","Купить машину","Подбор и проверка авто перед покупкой",null,null,1],
+  ["car","Аренда авто","Машина на время — в Испании и не только",null,null,1],
+  ["house","Ремонт под ключ","Мастера, которым доверяю. Ремонт квартир и домов в Валенсии"],
+  ["house","Мебель на заказ","Кухни и шкафы под ваши размеры: проект и изготовление"],
+  ["house","Кондиционеры: установка и чистка","По всей провинции Валенсия и на Коста-Бланке"],
+  ["house","Шторы, ролеты, всё для окон","Подберут, сошьют и установят"],
+  ["house","Переезд и грузчики","Перевезти вещи по городу и между городами",null,null,1],
+  ["trip","Автобусы в Украину и по Европе","Билеты на автобусы — скоро прямо с сайта",null,null,1],
+  ["trip","Отели и перелёты дешевле","Как экономить на поездках — скоро",null,null,1],
+  ["life","Школы и садики","Как устроить ребёнка в школу",null,null,1],
+  ["life","Испанский и репетиторы","Языковые курсы и репетиторы для детей и взрослых",null,null,1],
+  ["life","Врачи и медицина","Частные клиники и страховая медицина",null,null,1],
+  ["life","Связь и интернет","Мобильный, домашний интернет, электричество",null,null,1],
+  ["more","Монтаж роликов через бота","Telegram-бот сам монтирует видео: субтитры, обложки. По моему коду SYVWJSSP — 200 кредитов","/montazh/"],
+  ["more","Другой вопрос","Не нашли нужное? Напишите, что нужно, — подскажу, к кому обратиться"]
+];
+// 03.12.2026 (Евгений): «скоро» не показываем, юристы и ипотека вынесены отдельными плашками у блока поездок
+services.splice(0,services.length,...services.filter(x=>!x[5]&&!/^(Юрист|Ипотек|Іпотек)/.test(x[1])));
+const GI={
+  doc:'<svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm8 1.5V8h4.5L14 3.5ZM7 12v2h10v-2H7Zm0 4v2h7v-2H7Z"/></svg>',
+  money:'<svg viewBox="0 0 24 24"><path d="M3 6h18v12H3V6Zm9 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6ZM5 8v2a2 2 0 0 0 2-2H5Zm12 0a2 2 0 0 0 2 2V8h-2ZM5 14v2h2a2 2 0 0 0-2-2Zm14 0a2 2 0 0 0-2 2h2v-2Z"/></svg>',
+  home:'<svg viewBox="0 0 24 24"><path d="M12 3 2 11.5h3V21h5.5v-6h3v6H19v-9.5h3L12 3Z"/></svg>',
+  house:'<svg viewBox="0 0 24 24"><path d="M22 7.5 16.5 2l-2 2 1.3 1.3-7.6 7.6L6.9 11.6l-2 2 1.4 1.4L2 19.3 4.7 22 9 17.7l1.4 1.4 2-2-1.3-1.3 7.6-7.6 1.3 1.3 2-2Z"/></svg>',
+  more:'<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 15h-2v-2h2v2Zm2.1-7.7-.9.9c-.7.7-1.2 1.3-1.2 2.8h-2v-.5c0-1.1.5-2.1 1.2-2.8l1.2-1.3c.4-.4.6-.9.6-1.4a2 2 0 0 0-4 0H8a4 4 0 0 1 8 0c0 .9-.4 1.7-.9 2.3Z"/></svg>'
+};
+const SI={
+ law:'<svg viewBox="0 0 24 24"><path d="M13 7.83c.85-.3 1.53-.98 1.83-1.83H18l-3 7c0 1.66 1.57 3 3.5 3s3.5-1.34 3.5-3l-3-7h2V4h-6.17c-.41-1.17-1.52-2-2.83-2s-2.42.83-2.83 2H3v2h2l-3 7c0 1.66 1.57 3 3.5 3S9 14.66 9 13L6 6h3.17c.3.85.98 1.53 1.83 1.83V19H2v2h20v-2h-9V7.83zM20.37 13h-3.74l1.87-4.36L20.37 13zm-13 0H3.63L5.5 8.64 7.37 13zM12 6c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1z"/></svg>',
+ bank:'<svg viewBox="0 0 24 24"><path d="M12 2 2 7v2h20V7L12 2ZM4 11v7h3v-7H4Zm6.5 0v7h3v-7h-3ZM17 11v7h3v-7h-3ZM2 20v2h20v-2H2Z"/></svg>',
+ car:'<svg viewBox="0 0 24 24"><path d="M5 11l1.6-4.5A2 2 0 0 1 8.5 5h7a2 2 0 0 1 1.9 1.5L19 11a2 2 0 0 1 2 2v5h-2v2h-3v-2H8v2H5v-2H3v-5a2 2 0 0 1 2-2Zm2.2 0h9.6l-1.1-3.5H8.3L7.2 11ZM6.5 13a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Zm11 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Z"/></svg>',
+ mort:'<svg viewBox="0 0 24 24"><path d="M12 3 2 11.5h3V21h14v-9.5h3L12 3Zm-2.5 8a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3Zm5 4a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3Zm.6-3.6 1 1-6.2 6.2-1-1 6.2-6.2Z"/></svg>',
+ key:'<svg viewBox="0 0 24 24"><path d="M7 14a5 5 0 1 1 4.6-7H22v4h-2v3h-3v-3h-5.4A5 5 0 0 1 7 14Zm0-3a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/></svg>',
+ manage:'<svg viewBox="0 0 24 24"><path d="M12 3 2 11.5h3V21h6v-2.1a5 5 0 0 1 0-5.8V11h2v2.1a5 5 0 0 1 6 0V11.5h3L12 3Zm4 11a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm0 2a1 1 0 1 1 0 2 1 1 0 0 1 0-2Z"/></svg>',
+ tools:'<svg viewBox="0 0 24 24"><path d="M14.7 3.3a5 5 0 0 0-6.4 6.4L2 16v4h4l6.3-6.3a5 5 0 0 0 6.4-6.4l-3 3-2.8-.6-.6-2.8 3-3-.6-.6Z"/></svg>',
+ sofa:'<svg viewBox="0 0 24 24"><path d="M6 6h12a2 2 0 0 1 2 2v2.2a2.5 2.5 0 0 1 2 2.4V18h-2v2h-2v-2H6v2H4v-2H2v-5.4a2.5 2.5 0 0 1 2-2.4V8a2 2 0 0 1 2-2Zm0 4.2c1.2.3 2 1.3 2 2.4V14h8v-1.4c0-1.1.8-2.1 2-2.4V8H6v2.2Z"/></svg>',
+ window:'<svg viewBox="0 0 24 24"><path d="M3 3h18v2h-1v14h1v2H3v-2h1V5H3V3Zm3 2v14h5V5H6Zm7 0v14h5V5h-5Z"/></svg>',
+ snow:'<svg viewBox="0 0 24 24"><path d="M11 2h2v4.2l2.5-1.5 1 1.7L13 8.5V11h2.5l2.1-3.5 1.7 1L17.8 11H22v2h-4.2l1.5 2.5-1.7 1L15.5 13H13v2.5l3.5 2.1-1 1.7L13 17.8V22h-2v-4.2l-2.5 1.5-1-1.7 3.5-2.1V13H8.5l-2.1 3.5-1.7-1L6.2 13H2v-2h4.2L4.7 8.5l1.7-1L8.5 11H11V8.5L7.5 6.4l1-1.7L11 6.2V2Z"/></svg>',
+ cal:'<svg viewBox="0 0 24 24"><path d="M7 2h2v2h6V2h2v2h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2V2ZM5 9v11h14V9H5Zm2 2h4v4H7v-4Z"/></svg>',
+ video:'<svg viewBox="0 0 24 24"><path d="M4 5h11a2 2 0 0 1 2 2v2.5l4-2.5v10l-4-2.5V17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/></svg>',
+ sale:'<svg viewBox="0 0 24 24"><path d="M21.4 11.6 12.4 2.6A2 2 0 0 0 11 2H4a2 2 0 0 0-2 2v7c0 .55.22 1.05.59 1.42l9 9a2 2 0 0 0 2.82 0l7-7a2 2 0 0 0 0-2.82ZM6.5 8A1.5 1.5 0 1 1 8 6.5 1.5 1.5 0 0 1 6.5 8Z"/></svg>',
+ ask:'<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 15h-2v-2h2v2Zm2.1-7.7-.9.9c-.7.7-1.2 1.3-1.2 2.8h-2v-.5c0-1.1.5-2.1 1.2-2.8l1.2-1.3c.4-.4.6-.9.6-1.4a2 2 0 0 0-4 0H8a4 4 0 0 1 8 0c0 .9-.4 1.7-.9 2.3Z"/></svg>'
+};
+const pickIcon=t=>/Купить/.test(t)?SI.sale:/Юрист/.test(t)?SI.law:/ОА[ЭЕ]/.test(t)?SI.sale:/Легализ/.test(t)?SI.bank:/Растамож/.test(t)?SI.car:/Ипотек/.test(t)?SI.mort:/аренд/i.test(t)?SI.key:/Управлен/.test(t)?SI.manage:/Ремонт/.test(t)?SI.tools:/Мебель/.test(t)?SI.sofa:/Шторы/.test(t)?SI.window:/Кондиц/.test(t)?SI.snow:/ситу/i.test(t)?SI.cal:/Монтаж/.test(t)?SI.video:SI.ask;
+const IMGS=[[/Юрист/,"1758518731462-d091b0b4ed0d"],[/ОА[ЭЕ]/,"1512453979798-5ea266f8880c"],[/Купит/,"1629199159634-28a88785cee5"],[/Ипотек|Іпотек/,"1501167786227-4cba60f6d58f"],[/аренд|оренд/i,"1714919286244-6f3f6cce6e65"],[/Легализ|Легаліз/,"1621280336935-ed7cae618aac"],[/Растамож|Розмитн/,"1662577629898-484e7eb1d0d2"],[/Ремонт/,"1704040686428-7534b262d0d8"],[/Управл/,"1758840742715-e477247b7248"],[/Мебел|Меблі/,"1786053538161-501fbdd89629"],[/Штор/,"1631510390389-c1e4fb20ff31"],[/Кондиц|Кондиці/,"1762341123870-d706f257a12e"],[/ситу/i,"1581553673739-c4906b5d0de8"],[/Монтаж/,"1492619375914-88005aa9e8fb"],[/./,"1763571294142-54993a594420"]];
+const pickImg=t=>"https://images.unsplash.com/photo-"+IMGS.find(x=>x[0].test(t))[1]+"?auto=format&fit=crop&w=800&q=70";
+const grid=document.getElementById("grid");
+services.forEach(([g,t,h,link,pts,soon])=>{
+  const el=document.createElement("a");
+  el.className=(pts?"card wide":"card")+(soon?" soon":"");el.dataset.g=g;el.style.setProperty("--t",G[g][1]);
+  const wa="https://wa.me/34624916605?text="+encodeURIComponent("Здравствуйте! Пишу с сайта. Интересует: "+t+".\nМоя ситуация: ");
+  el.href=link||wa;const own=!!link&&link[0]==="/"&&link!=="/montazh/";if(!(link&&link[0]==="#")&&!own){el.target="_blank";el.rel="noopener"}
+  el.innerHTML=`<div class="cimg" style="background-image:url(${pickImg(t)})"><b>${t}</b></div><span>${h}</span>${pts?'<ul class="pts">'+pts.map(x=>"<li>"+x+"</li>").join("")+"</ul>":""}${soon?'<i class="soonb">Скоро</i>':""}<em>${soon?"Спросить в WhatsApp →":link?(link[0]==="#"?"Подробнее ↓":own?"Написать специалисту →":"Открыть бота →"):'<i class="l">Написать в </i>WhatsApp →'}</em>`;
+  grid.appendChild(el);
+});
+const fl=document.getElementById("filters"),sb=document.getElementById("secback"),sn=document.getElementById("secname");
+const showSec=k=>{fl.hidden=!!k;sb.hidden=!k;grid.hidden=!k;if(k){sn.textContent=G[k][0];grid.querySelectorAll(".card").forEach(c=>c.hidden=!(c.dataset.g===k||c.textContent.indexOf("Другой вопрос")===0));sb.scrollIntoView({behavior:"smooth",block:"start"})}};
+Object.entries(G).forEach(([k,v])=>{
+  const list=services.filter(x=>x[0]===k);if(!list.length)return;
+  const b=document.createElement("button");b.type="button";b.className="sec";b.style.setProperty("--t",v[1]);
+  b.innerHTML=`<i style="background-image:url(https://images.unsplash.com/photo-${v[2]}?auto=format&fit=crop&w=700&q=70)"></i><b>${v[0]}</b><small>${list.map(x=>x[1].split(/[:(—]/)[0].replace(/ в Испании| с украинскими номерами| вашей квартирой| и с торгов/g,"").trim()).slice(0,4).join(" · ")}</small><em>${(n=>n?n+" "+(n%10==1&&n%100!=11?"услуга":n%10>=2&&n%10<=4&&(n%100<10||n%100>=20)?"услуги":"услуг")+(list.some(x=>x[5])?" · скоро ещё":""):"скоро")(list.filter(x=>!x[5]).length)}</em>`;
+  b.onclick=()=>showSec(k);fl.appendChild(b);
+});
+document.getElementById("secbackbtn").onclick=()=>{showSec(null);document.getElementById("h-help").scrollIntoView({behavior:"smooth"})};
+
+const pb=document.getElementById("pbtns");
+[["pmain","Обсудить сотрудничество","Сотрудничество с Kalmykov Group.\nЧем занимаюсь: \nГород: \nКонтакт: "],
+ ["","Реклама","Реклама.\nЧто рекламируете: \nГде хотите (сайт, YouTube, Instagram, Telegram): "]
+].forEach(([cls,t,msg])=>{
+  const a=document.createElement("a");if(cls)a.className=cls;
+  a.href="https://wa.me/34624916605?text="+encodeURIComponent(msg);a.target="_blank";a.rel="noopener";
+  a.innerHTML=ICON.wa+t;pb.appendChild(a);
+});
+
+const cg=document.getElementById("consultgo");
+cg.href="https://wa.me/34624916605?text="+encodeURIComponent("Здравствуйте! Пишу с сайта. Разбор договора.\nМой вопрос: ");
+cg.insertAdjacentHTML("afterbegin",ICON.wa);
+document.querySelectorAll(".consult,.grid,.soon,.partners").forEach(e=>e.classList.add("reveal"));
+try{const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("on");io.unobserve(x.target)}}),{threshold:.08});
+document.querySelectorAll(".reveal").forEach(e=>io.observe(e));}catch(e){document.querySelectorAll(".reveal").forEach(x=>x.classList.add("on"))}
+const sk=document.getElementById("stickywa");
+sk.href="https://wa.me/34624916605?text="+encodeURIComponent("Здравствуйте! Пишу с сайта.\nМоя ситуация: ");
+sk.insertAdjacentHTML("afterbegin",ICON.wa);
+</script>
+
+<script>
+(function(){var b=document.getElementById('copybbva');if(!b)return;b.addEventListener('click',function(){var c=document.getElementById('bbvacode').textContent;
+function done(){b.textContent='Скопировано ✓';b.classList.add('ok');setTimeout(function(){b.textContent='Скопировать код';b.classList.remove('ok')},2500)}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(c).then(done,fallback)}else fallback();
+function fallback(){var t=document.createElement('textarea');t.value=c;document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(t);done()}})})();
+</script>
+<script>
+(function(){
+var WA="https://wa.me/34624916605?text=";
+function chips(root,cb){root.querySelectorAll('.q[data-q] .chips').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});cb&&cb()})})}
+function val(root,q){var b=root.querySelector('.q[data-q="'+q+'"] button[aria-pressed="true"]');return b?b.dataset.v:''}
+/* подбор */
+var M=document.querySelector('.match');
+if(M){var go=document.getElementById('m_go'),no=document.getElementById('m_no'),area=M.querySelector('.area');
+ function upd(){var g=val(M,'goal');M.querySelectorAll('.branch').forEach(function(b){b.hidden=b.dataset.for!==g});area.hidden=!g;
+  var noinc=g==='Снять'&&val(M,'src')==='нет дохода';document.getElementById('m_pre').hidden=!noinc;go.hidden=!g;area.querySelector('b').textContent=g==='Сдать'||g==='Продать'?'Адрес или район':'Район или город';
+  var a=document.getElementById('m_area').value.trim(),L=['Здравствуйте! Пишу с сайта. Квартира.'];
+  if(g==='Снять'){var inc=document.getElementById('m_inc').value;L.push('Хочу снять квартиру.');L.push('Доход семьи: '+(inc?inc+' € в месяц':'—')+(val(M,'src')?', '+val(M,'src'):''));if(noinc)L.push('Оплата вперёд: '+(val(M,'pre')||'—'));L.push('Бюджет: '+(val(M,'rb')||'—'));L.push('Въезд: '+(val(M,'rw')||'—'))}
+  if(g==='Купить'){L.push('Хочу купить.');L.push('Бюджет: '+(val(M,'bb')||'—'));L.push('Ипотека: '+(val(M,'bm')||'—'));L.push('Когда: '+(val(M,'bw')||'—'))}
+  if(g==='Продать'){L.push('Хочу продать '+(val(M,'st')||'недвижимость')+'.');L.push('Когда: '+(val(M,'sw')||'—'))}
+  if(g==='Сдать'){var m2=document.getElementById('m_m2').value,rt=document.getElementById('m_rent').value;L.push('Хочу сдать свою квартиру.');L.push('Площадь: '+(m2?m2+' м²':'—'));L.push('Цена: '+(rt?rt+' € в месяц':'—'));L.push('Свободна: '+(val(M,'from')||'—'))}L.push((g==='Сдать'||g==='Продать'?'Адрес/район: ':'Район: ')+(a||'—'));go.href=WA+encodeURIComponent(L.join('\n'))}
+ chips(M,upd);M.addEventListener('input',upd);upd()}
+/* калькулятор */
+var C=document.querySelector('.calc');
+if(C){var out=document.getElementById('c_out'),pr=document.getElementById('c_price'),cg=document.getElementById('c_go');
+ function f(n){return Math.round(n).toLocaleString('ru-RU').replace(/ /g,' ')+' €'}
+ function calc(){var p=+pr.value||0,isNew=val(C,'ctype')==='new',mort=val(C,'cmort')==='yes',rows=[],lo=0,hi=0;
+  if(isNew){rows.push(['IVA 10 %',p*.10,p*.10]);rows.push(['AJD 1,4 %',p*.014,p*.014])}
+  else{var r=p>1e6?.11:.09;rows.push(['Налог ITP '+(r*100)+' %',p*r,p*r])}
+  rows.push(['Нотариус',600,1000]);rows.push(['Регистрация',400,700]);rows.push(['Гестория (оформление)',300,500]);
+  if(mort)rows.push(['Оценка для банка',300,500]);
+  rows.forEach(function(x){lo+=x[1];hi+=x[2]});
+  var h='<table>'+rows.map(function(x){return '<tr><td>'+x[0]+'</td><td>'+(x[1]===x[2]?f(x[1]):f(x[1])+' – '+f(x[2]))+'</td></tr>'}).join('')+
+   '<tr class="tot"><td>Расходы сверху</td><td>'+f(lo)+' – '+f(hi)+'</td></tr></table>';
+  if(mort)h+='<p>С ипотекой банк обычно даёт до 80 % цены (нерезидентам — меньше). Свои деньги примерно: '+f(p*.2+lo)+' – '+f(p*.2+hi)+'</p>';
+  else h+='<p>Всего с квартирой примерно: '+f(p+lo)+' – '+f(p+hi)+'</p>';
+  out.innerHTML=h;
+  cg.href=WA+encodeURIComponent('Здравствуйте! Пишу с сайта. Покупка.\nЦена около '+f(p)+', '+(isNew?'новостройка':'вторичка')+', '+(mort?'нужна ипотека':'без ипотеки')+'.\nМой вопрос: ')}
+ chips(C,calc);pr.addEventListener('input',calc);calc()}
+/* ролики: грузим плеер только по нажатию */
+document.querySelectorAll('.yt').forEach(function(b){b.addEventListener('click',function(){b.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="YouTube"></iframe>'},{once:true})});
+/* отзывы: показываем блок, только когда есть хоть один */
+var R=document.getElementById('reviews');if(R&&R.querySelector('.review'))R.hidden=false;
+})();
+</script>
+<script>
+(function(){
+function op(id){var d=document.getElementById(id);if(d&&d.showModal){d.showModal();d.scrollTop=0}}
+document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){op(b.dataset.open)})});
+document.querySelectorAll('dialog.sheet').forEach(function(d){
+ d.querySelector('.x').addEventListener('click',function(){d.close()});
+ d.addEventListener('click',function(e){if(e.target===d)d.close()})});
+var g=document.getElementById('grid'),a=document.getElementById('allsvc');
+if(a)a.addEventListener('click',function(){g.classList.add('all')});
+var fl=document.getElementById('filters');if(fl)fl.addEventListener('click',function(e){if(e.target.closest('button'))g.classList.add('all')});
+var mw=document.getElementById('mbar_wa');if(mw){mw.href="https://wa.me/34624916605?text="+encodeURIComponent("Здравствуйте! Пишу с сайта.\nМоя ситуация: ");
+ mw.insertAdjacentHTML('afterbegin','<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1a15 15 0 0 1-6.4-5.6c-.5-.7-1-1.6-1-2.6 0-1 .5-1.5.7-1.7.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.2.3-.1.5.5.9 1.2 1.8 2 2.4.9.8 1.7 1 1.9 1.1.2.1.4.1.5-.1l.8-.9c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.5.3.1.2.1.8-.2 1.4Z"/></svg>')}
+})();
+</script>
+<script>
+(function(){
+/* праздники v2: сам включается по дате. Проверка: ?fest=ny / hw / fl / ea */
+var T={"ny1": ["🎄", "С наступающим!", "Тёплого Нового года и уюта в вашем доме в Испании"], "xm": ["🎄", "¡Feliz Navidad!", "С Рождеством — пусть в доме будет тепло и спокойно"], "ny2": ["✨", "С Новым годом!", "Пусть этот год будет вашим годом в Испании"], "re": ["👑", "Día de Reyes", "С праздником Трёх королей!"], "hw": ["🎃", "Счастливого Хэллоуина!", "Без страшных сюрпризов в договорах"], "fl": ["🎆", "Фальяс в Валенсии!", "Салют, огни и праздник на весь город"], "ea": ["🌷", "Со Светлой Пасхой!", "Мира и тепла вашему дому"]};
+var IMG={ny:{cover:'prazdniki/cover_ny.jpg',ava:'prazdniki/ava_ny.jpg'},hw:{cover:'prazdniki/cover_hw.jpg'},fl:{cover:'prazdniki/cover_fl.jpg'},ea:{cover:'prazdniki/cover_ea.jpg'}};
+function easter(y,orth){var a,b,c,d,e,m,day;
+ if(orth){a=y%4;b=y%7;c=y%19;d=(19*c+15)%30;e=(2*a+4*b-d+34)%7;m=Math.floor((d+e+114)/31);day=((d+e+114)%31)+1;return new Date(y,m-1,day+13)}
+ a=y%19;b=Math.floor(y/100);c=y%100;d=Math.floor(b/4);e=b%4;var f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,mm=Math.floor((a+11*h+22*l)/451);
+ m=Math.floor((h+l-7*mm+114)/31);day=((h+l-7*mm+114)%31)+1;return new Date(y,m-1,day)}
+function near(d,ref,b,a){var t=(d-ref)/864e5;return t>=-b&&t<=a}
+var n=new Date(),y=n.getFullYear(),M=n.getMonth()+1,D=n.getDate(),f=null,k=null;
+var q=(location.search.match(/fest=(\w+)/)||[])[1];
+if(q){f=q;k={ny:'ny1',hw:'hw',fl:'fl',ea:'ea'}[q]}
+else if(M===12&&D>=24&&D<=26){f='ny';k='xm'}
+else if(M===12||(M===11&&D>=28)){f='ny';k='ny1'}
+else if(M===1&&D<=5){f='ny';k='ny2'}
+else if(M===1&&D===6){f='ny';k='re'}
+else if((M===10&&D>=28)||(M===11&&D===1)){f='hw';k='hw'}
+else if(M===3&&D>=15&&D<=19){f='fl';k='fl'}
+else{var t0=new Date(y,M-1,D);if(near(t0,easter(y,false),3,1)||near(t0,easter(y,true),1,1)){f='ea';k='ea'}}
+if(!f||!T[k])return;
+document.body.classList.add('fest2-'+f);
+var cv=document.querySelector('.cover'),im=cv&&cv.querySelector('img'),set=IMG[f]||{};
+function swap(el,src){if(!el||!src)return;var p=new Image();p.onload=function(){el.src=src;el.classList.add('fest2img')};p.src=src}
+swap(im,set.cover);swap(document.querySelector('.avatar'),set.ava);
+document.body.classList.add('fest2-on');var t=T[k],h='<div class="fcard"><i>'+t[0]+'</i><div><b>'+t[1]+'</b><span>'+t[2]+'</span></div></div>';var pr=document.querySelector('.profile');if(window.matchMedia('(max-width:600px)').matches&&pr){pr.insertAdjacentHTML('afterend',h)}else if(cv){cv.insertAdjacentHTML('beforeend',h)}
+})();
+</script>
+<script>
+/* 13.11.2026: откуда пришёл человек (короткие ссылки /ig /fb /tt…) — дописывается в сообщение WhatsApp */
+(function(){
+var N={ig:'Instagram',fb:'Facebook',tt:'TikTok',yt:'YouTube',tg:'Telegram',th:'Threads',ob:'Telegram «Объекты»',kr:'Telegram «Кружочки»',nz:'Telegram «Новости»',x:'X',bs:'Bluesky',wa:'WhatsApp',gm:'Google Карты',li:'LinkedIn',cx:'Cylex',hf:'Hotfrog'};
+var k=(location.pathname.match(/^\/(ig|fb|tt|yt|tg|th|ob|kr|x|bs|wa|gm)(-ua)?\/?$/)||[])[1]||(location.search.match(/[?&]src=(\w+)/)||[])[1];
+try{if(k&&N[k])sessionStorage.setItem('src',k);else k=sessionStorage.getItem('src')}catch(e){}
+if(!k||!N[k])return;
+var tag=' (из '+N[k]+')';
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me/"]');if(!a)return;
+ var h=a.getAttribute('href');if(h.indexOf('%20(%D0%B8%D0%B7%20')>-1)return;
+ var m=h.match(/text=([^&]*)/);
+ if(m){var t=decodeURIComponent(m[1]);t=/Пишу с сайта|Пишу з сайту/.test(t)?t.replace(/(Пишу с сайта|Пишу з сайту)/,'$1'+tag):t+'\n(с сайта'+tag+')';a.setAttribute('href',h.replace(m[0],'text='+encodeURIComponent(t)))}
+ else a.setAttribute('href',h+(h.indexOf('?')>-1?'&':'?')+'text='+encodeURIComponent('Здравствуйте! Пишу с сайта'+tag+'.'));
+},true);
+})();
+</script>
+<script>(function(){
+var h=document.getElementById('hub');if(h){h.querySelectorAll('.hub-tabs button').forEach(function(b){b.addEventListener('click',function(){h.querySelectorAll('.hub-tabs button').forEach(function(x){x.classList.toggle('on',x===b)});h.querySelectorAll('.hp').forEach(function(p){p.classList.toggle('on',p.dataset.p===b.dataset.t)})})})}
+var P=document.getElementById('esimPill'),Q=document.getElementById('esimPop');if(P&&Q){if(1){P.addEventListener('click',function(e){e.stopPropagation();Q.hidden=!Q.hidden;P.setAttribute('aria-expanded',!Q.hidden)});document.addEventListener('click',function(e){if(!Q.contains(e.target))Q.hidden=true});var c=Q.querySelector('.code'),ci=c.querySelector('i'),ct=ci.textContent;c.addEventListener('click',function(e){e.stopPropagation();try{navigator.clipboard.writeText('KALMYKOV')}catch(_){}c.classList.add('ok');ci.textContent='✅ Скопировано';setTimeout(function(){c.classList.remove('ok');ci.textContent=ct},2500)})}}
+var S=document.querySelector('.subs b');if(S&&'IntersectionObserver' in window){var n=20000,st=null;function f(t){if(!st)st=t;var k=Math.min(1,(t-st)/1400);S.textContent=Math.round(n*(1-Math.pow(1-k,3))).toLocaleString('ru-RU')+(k<1?'':'+');if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+if('IntersectionObserver' in window){var els=document.querySelectorAll('.wrap section, .wrap .tiles, .wrap .card');var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}})},{rootMargin:'0px 0px -40px 0px'});els.forEach(function(el){if(el.closest('.hub')||el.getBoundingClientRect().top<innerHeight)return;el.classList.add('rv');o.observe(el)})}
+})()</script>
+<script>(function(){var f=document.getElementById('flf');if(!f)return;var ac=document.getElementById('flac'),t,cur=null;
+function iso(d){return d.toISOString().slice(0,10)}var a=new Date();a.setDate(a.getDate()+7);f.d1.value=iso(a);f.d1.min=iso(new Date());f.d2.min=f.d1.value;f.d1.addEventListener('change',function(){f.d2.min=f.d1.value});
+function look(inp){clearTimeout(t);var q=inp.value.trim();inp.dataset.code='';if(q.length<2){ac.hidden=true;return}t=setTimeout(function(){fetch('https://autocomplete.travelpayouts.com/places2?term='+encodeURIComponent(q)+'&locale=ru&types[]=city&types[]=airport').then(function(r){return r.json()}).then(function(j){ac.innerHTML='';cur=inp;ac.style.top=(inp.closest('label').offsetTop+inp.closest('label').offsetHeight+2)+'px';j.slice(0,6).forEach(function(x){var d=document.createElement('div');d.innerHTML='<span>'+x.name+(x.type=='airport'&&x.city_name?' ('+x.city_name+')':'')+', '+(x.country_name||'')+'</span><small>'+x.code+'</small>';d.onmousedown=function(e){e.preventDefault();inp.value=x.name;inp.dataset.code=x.code;ac.hidden=true};ac.appendChild(d)});ac.hidden=!j.length;if(j[0])inp.dataset.first=j[0].code})},220)}
+[f.o,f.d].forEach(function(i){i.addEventListener('input',function(){look(i)});i.addEventListener('blur',function(){setTimeout(function(){ac.hidden=true},150)})});
+function dm(v){return v.slice(8,10)+v.slice(5,7)}
+f.addEventListener('submit',function(e){e.preventDefault();var o=f.o.dataset.code||f.o.dataset.first,d=f.d.dataset.code||f.d.dataset.first;if(!o){f.o.focus();return}if(!d){f.d.focus();return}var u='https://www.aviasales.com/search/'+o+dm(f.d1.value)+d+(f.d2.value?dm(f.d2.value):'')+f.n.value+'?marker=809770.form&locale=ru&currency=eur';window.open(u,'_blank','noopener')})})()</script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ef679be80f984a5b876121ecba20c470"}'></script><!-- End Cloudflare Web Analytics --><!-- 24.11.2026: кнопка «Наверх» (Евгений) -->
+<style>
+#naverh{position:fixed;right:22px;bottom:96px;z-index:60;display:flex;flex-direction:column;align-items:center;gap:1px;width:62px;height:62px;justify-content:center;border-radius:18px;background:linear-gradient(#ffd35c,#f2a91c);color:#111;border:3px solid #111;box-shadow:0 5px 0 #111,0 10px 20px rgba(0,0,0,.25);font-family:var(--body);font-weight:800;font-size:11px;cursor:pointer;opacity:0;transform:translateY(20px) scale(.8);pointer-events:none;transition:opacity .25s,transform .25s}
+#naverh.on{opacity:1;transform:none;pointer-events:auto}
+#naverh:active{transform:translateY(4px);box-shadow:0 1px 0 #111}
+#naverh svg{width:24px;height:24px;animation:nvh 1.6s ease-in-out infinite}
+@keyframes nvh{0%,100%{transform:translateY(2px)}50%{transform:translateY(-3px)}}
+@media(max-width:760px){#naverh{right:12px;bottom:calc(86px + env(safe-area-inset-bottom));width:56px;height:56px}}
+</style>
+<button id="naverh" type="button" aria-label="Наверх"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11l6-6 6 6"/><path d="M6 18l6-6 6 6"/></svg>Наверх</button>
+<script>(function(){var b=document.getElementById("naverh");if(!b)return;function f(){b.classList.toggle("on",window.scrollY>700)}window.addEventListener("scroll",f,{passive:true});f();b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"})})})()</script>
+<!-- GA4 26.11.2026 --><div id="kgck" style="display:none;position:fixed;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:70;max-width:520px;margin:0 auto;background:#0b1426;color:#fff;border:2px solid #d4a24c;border-radius:16px;padding:12px 14px;font:14px/1.4 Inter,system-ui,sans-serif;box-shadow:0 10px 28px rgba(0,0,0,.35)"><span><span id="kgckt"></span>. <a id="kgckm" href="/cookies" style="color:#ffd54a"></a></span><span style="display:flex;gap:8px;margin-top:10px"><button type="button" data-v="yes" style="flex:1;padding:9px;border-radius:999px;border:2px solid #111;background:#ffd54a;color:#111;font-weight:800;cursor:pointer"></button><button type="button" data-v="no" style="flex:1;padding:9px;border-radius:999px;border:2px solid #ffd54a;background:transparent;color:#ffd54a;font-weight:700;cursor:pointer"></button></span></div><script>(function(){var b=document.getElementById('kgck');if(!b)return;var T={"ru": ["Сайт использует cookie Google Analytics, чтобы понимать, откуда приходят посетители", "Принять", "Отклонить", "Подробнее"], "uk": ["Сайт використовує cookie Google Analytics, щоб розуміти, звідки приходять відвідувачі", "Прийняти", "Відхилити", "Докладніше"], "en": ["We use Google Analytics cookies to understand where our visitors come from", "Accept", "Decline", "Details"], "es": ["Usamos cookies de Google Analytics para saber de dónde vienen nuestros visitantes", "Aceptar", "Rechazar", "Más info"]};var l=(document.documentElement.lang||'ru').slice(0,2);var t=T[l]||T.ru;document.getElementById('kgckt').textContent=t[0];document.getElementById('kgckm').textContent=t[3];var bs=b.querySelectorAll('button');bs[0].textContent=t[1];bs[1].textContent=t[2];var v=null;try{v=localStorage.getItem('kg_cookies')}catch(e){}if(!v)b.style.display='block';bs.forEach(function(x){x.addEventListener('click',function(){var a=x.dataset.v;try{localStorage.setItem('kg_cookies',a)}catch(e){}if(a==='yes'&&window.gtag)gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});b.style.display='none'})})})()</script><script src="/waform.js" defer></script><style id="ck-boost">/* 03.12.2026 03:25: счётчик под чек-листом, мобильная кнопка чек-листа, счёт нажатий */.ckcnt{display:inline-flex;align-items:center;margin:8px 0 0 8px;font:800 13px/1.2 var(--body,system-ui);color:#2a1a0e;background:#fff;border:2px solid #111;border-radius:999px;padding:5px 11px;vertical-align:middle}.stickyck{display:none}@media(max-width:900px){.stickyck.on{display:flex;position:fixed;left:12px;bottom:14px;z-index:60;align-items:center;gap:6px;padding:11px 15px;border-radius:999px;background:linear-gradient(240deg,#ffd166,#ff7a59);color:#2a1a0e!important;font:800 14px/1 var(--body,system-ui);text-decoration:none;border:2px solid #111;box-shadow:0 6px 16px rgba(0,0,0,.25)}}</style><a class="stickyck" id="stickyck" target="_blank" rel="noopener">Чек-лист бесплатно</a><script>(function(){var b=function(k){try{navigator.sendBeacon("/p/clk?k="+k)}catch(e){}};var cg=document.getElementById("checkgo"),sk=document.getElementById("stickyck");if(!cg||!sk)return;cg.addEventListener("click",function(){b("chek")});sk.href=cg.href.replace("_site","_mob");sk.addEventListener("click",function(){b("chekm")});var c=document.getElementById("consultgo");c&&c.addEventListener("click",function(){b("razbor")});var t=document.querySelector(".rztg");t&&t.addEventListener("click",function(){b("razbortg")});try{new IntersectionObserver(function(e){sk.classList.toggle("on",!e[0].isIntersecting)}).observe(cg)}catch(e){sk.classList.add("on")}fetch("/p/chek-count").then(function(r){return r.json()}).then(function(d){if(d&&d.n>=20)cg.insertAdjacentHTML("afterend",'<span class="ckcnt">Уже забрали: '+d.n+"</span>")}).catch(function(){})})();</script><script>(function(){if(Date.now()>Date.parse("2026-12-15T18:30:00+01:00"))document.querySelectorAll(".web1512").forEach(function(e){e.remove()})})()</script></body>
+</html>

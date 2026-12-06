@@ -167,7 +167,7 @@ def page(title, desc, canon, body, extra=''):
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#0a0a0d">
 <script src="/pwa.js" defer></script>
-<style>{CSS}</style>{extra}{DRIVE}</head>
+<style>{CSS}</style>{extra}{DRIVE}<link rel="stylesheet" href="/kg-pages.css?v=1"></head>
 <body><div class="w">
 {body}
 </div></body></html>
