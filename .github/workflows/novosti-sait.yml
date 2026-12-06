@@ -50,11 +50,13 @@ jobs:
         run: |
           pip install -q pillow 2>/dev/null || true
           UA_DIR=u python3 tools/novosti_build.py n udal.txt e
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - name: Отправить на сайт
         run: |
           sed -e 's/^\[montazh\]/[ves]/' -e '/^root_folder_id/d' ~/.config/rclone/rclone.conf >> ~/.config/rclone/rclone.conf
           rclone rcat --drive-root-folder-id 0ACQfNt8pejbNUk9PVA "ves:_ссылки_новостей.txt" < _ссылки_новостей.txt || echo "::warning::ссылки не записались"
-          git add sait/novosti sait/index.html sait/sitemap.xml
+          git add sait/novosti sait/index.html sait/sitemap.xml sait/ua.html sait/_i18n/ua-titles.json   # 06.12.2026: украинская главная и её заголовки тоже уходят на сайт
           if git diff --cached --quiet; then echo "::notice::новых новостей нет"; exit 0; fi
           git config user.name "kalmykov-robot"; git config user.email "robot@kalmykovgroup.com"
           git commit -qm "Новости на сайт: $(date -u +%F\ %H:%M)"
