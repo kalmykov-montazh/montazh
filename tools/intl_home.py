@@ -1,0 +1,271 @@
+#!/usr/bin/env python3
+# Главные /en/ и /es/ в новом дизайне kg.css (06.12.2026, решение Евгения: «в этот формат красивый»).
+# Что есть на EN/ES: языковые школы, юристы, ипотечный брокер, счёт BBVA с кодом, сервисы для поездок, статьи и новости.
+# Чего нет (решение Евгения 06.12.2026): гайдов, консультаций и разбора договоров, эфира с адвокатом, монтажа роликов.
+# Страховка (Анна) — только когда подтвердит, что работает с англо- и испаноговорящими: тогда поставить карточку в SPEC_EXTRA.
+# Блок «Поездки» берётся из русской главной (между <!--trip--> и <!--/trip-->) и переводится по _i18n/<lang>.json + TRIP_X.
+# Вызывается из tools/intl_build.py (home_page).
+import re, json
+from pathlib import Path
+
+SITE = Path(__file__).resolve().parent.parent / 'sait'
+I18N = SITE / '_i18n'
+U = 'https://images.unsplash.com/'
+
+TRIP_X = {
+ 'en': {'Путешествия': 'Travel', 'Полезные сервисы для поездок': 'Useful travel services',
+        'Билеты, отели, машины, трансферы, eSIM и экскурсии. Цена как на сайте самого сервиса': 'Flights, hotels, car hire, transfers, eSIM and tours. Same price as on the service’s own website',
+        'Музеи без очереди': 'Skip-the-line museums', 'Билеты на достопримечательности': 'Tickets to top sights',
+        'Камера хранения': 'Luggage storage', 'Оставить чемодан в городе на пару часов': 'Leave your suitcase in town for a few hours',
+        'Сравнить цену отеля': 'Compare hotel prices', 'Где тот же отель дешевле': 'Find the same hotel for less',
+        'Аудиогид по городу': 'City audio guide', 'Гуляете сами, рассказ в наушниках': 'Explore on your own with a story in your headphones',
+        'Куда дёшево из Валенсии': 'Cheap flights from Valencia'},
+ 'es': {'Путешествия': 'Viajes', 'Полезные сервисы для поездок': 'Servicios útiles para viajar',
+        'Билеты, отели, машины, трансферы, eSIM и экскурсии. Цена как на сайте самого сервиса': 'Vuelos, hoteles, coches, traslados, eSIM y excursiones. El mismo precio que en la web del servicio',
+        'Музеи без очереди': 'Museos sin colas', 'Билеты на достопримечательности': 'Entradas a los principales monumentos',
+        'Камера хранения': 'Consigna de equipaje', 'Оставить чемодан в городе на пару часов': 'Deja la maleta en la ciudad unas horas',
+        'Сравнить цену отеля': 'Comparar precios de hotel', 'Где тот же отель дешевле': 'Dónde sale más barato el mismo hotel',
+        'Аудиогид по городу': 'Audioguía de la ciudad', 'Гуляете сами, рассказ в наушниках': 'Pasea a tu aire con la historia en los auriculares',
+        'Куда дёшево из Валенсии': 'Vuelos baratos desde Valencia'},
+}
+
+TX = {
+ 'en': dict(
+   nav=[('#h-shk', 'Spanish schools'), ('#h-pz', 'Specialists'), ('#h-trip', 'Travel'), ('/en/guides/', 'Guides')],
+   hero_t='Living in Spain, made easier', hero_d='Spanish schools in Valencia, trusted lawyers and a mortgage broker, plus the travel services we use ourselves',
+   b1='Spanish schools', b2='Trusted specialists',
+   tag='Valencia, Spain · life and travel in Spain', subs='<b>20,000+</b> people follow us on social media', loc='en-GB',
+   shk_eye='Partners · education', shk_h='Study Spanish in Valencia',
+   shk_s='Student visa, DELE exam, summer camps for kids and courses for people already living here. Three schools we work with directly',
+   shk=[('espanole', 'Españolé International House', 'Official DELE exam centre, courses from age 16, school accommodation, summer camp for kids', 'All-inclusive'),
+        ('aip', 'AIP Language Institute', 'One-year course for a student visa and DELE preparation', 'Student visa'),
+        ('euroace', 'Euroace', 'Conversational Spanish and private lessons, also in the evening after work', 'For residents')],
+   shk_req='Request to', shk_b='Help me choose →', shk_bs='Not sure which one fits? Compare the three schools on one page',
+   pz_eye='Partners', pz_h='Trusted specialists',
+   bbva=('BBVA bank', 'UP TO €450 BONUS', 'BBVA account with a bonus',
+         'Up to €50 for card purchases in the first 45 days and another €400 if a salary or pension of €800+ is paid into the account',
+         'Invitation code', 'Copy code', 'Copied ✓', 'Enter the code when you open the account in the BBVA app. The terms are set by the bank'),
+   news_h='Spain news', guides_h='Guides for travelling to and living in Spain', all_g='All guides →',
+   about_h='About us',
+   f_partners='Partners', f_read='Read', f_lawyers='Lawyers', f_mort='Mortgage', f_schools='Language schools', f_guides='Guides', f_city='Valencia, Spain',
+ ),
+ 'es': dict(
+   nav=[('#h-shk', 'Escuelas de español'), ('#h-pz', 'Especialistas'), ('#h-trip', 'Viajes'), ('/es/guias/', 'Guías')],
+   hero_t='Vivir en España, más fácil', hero_d='Escuelas de español en Valencia, abogados y bróker hipotecario de confianza, y los servicios de viaje que usamos nosotros',
+   b1='Escuelas de español', b2='Especialistas de confianza',
+   tag='Valencia, España · vida y viajes en España', subs='<b>20 000+</b> personas nos siguen en redes', loc='es-ES',
+   shk_eye='Socios · formación', shk_h='Estudiar español en Valencia',
+   shk_s='Examen DELE, visado de estudiante, campamentos de verano para niños y cursos para quien ya vive aquí. Tres escuelas con las que trabajamos directamente',
+   shk=[('espanole', 'Españolé International House', 'Centro examinador oficial del DELE, cursos desde 16 años, alojamiento y campamento de verano para niños', 'DELE y campamentos'),
+        ('aip', 'AIP Language Institute', 'Curso anual para el visado de estudiante y preparación del DELE', 'Visado de estudiante'),
+        ('euroace', 'Euroace', 'Español conversacional y clases particulares, también por la tarde', 'Para residentes')],
+   shk_req='Solicitud a', shk_b='Ayúdame a elegir →', shk_bs='¿No sabes cuál te conviene? Compara las tres escuelas en una página',
+   pz_eye='Socios', pz_h='Especialistas de confianza',
+   bbva=('Banco BBVA', 'HASTA 450 € DE BONIFICACIÓN', 'Cuenta BBVA con bonificación',
+         'Hasta 50 € por compras con tarjeta en los primeros 45 días y otros 400 € si domicilias una nómina o pensión desde 800 €',
+         'Código de invitación', 'Copiar código', 'Copiado ✓', 'Introduce el código al abrir la cuenta en la app de BBVA. Las condiciones las fija el banco'),
+   news_h='Noticias de España', guides_h='Guías para viajar y vivir en España', all_g='Todas las guías →',
+   about_h='Quiénes somos',
+   f_partners='Socios', f_read='Leer', f_lawyers='Abogados', f_mort='Hipoteca', f_schools='Escuelas de español', f_guides='Guías', f_city='Valencia, España',
+ ),
+}
+SCH_DIR = {'en': '/en/schools/', 'es': '/es/escuelas/'}
+LAW = {'en': '/en/lawyers/', 'es': '/es/abogados/'}
+MORT = {'en': '/en/mortgage/', 'es': '/es/hipoteca/'}
+FEST = {
+ 'en': {"ny1": ["🎄", "Season’s greetings!", "A warm New Year in your home in Spain"], "xm": ["🎄", "¡Feliz Navidad!", "Merry Christmas and a peaceful home"],
+        "ny2": ["✨", "Happy New Year!", "May this be your year in Spain"], "re": ["👑", "Día de Reyes", "Happy Three Kings’ Day!"],
+        "hw": ["🎃", "Happy Halloween!", "No scary surprises this year"], "fl": ["🎆", "Fallas in Valencia!", "Fireworks, lights and a city-wide party"],
+        "ea": ["🌷", "Happy Easter!", "Peace and warmth to your home"]},
+ 'es': {"ny1": ["🎄", "¡Felices fiestas!", "Un Año Nuevo cálido en tu casa en España"], "xm": ["🎄", "¡Feliz Navidad!", "Que en tu casa haya calma y calor"],
+        "ny2": ["✨", "¡Feliz Año Nuevo!", "Que este sea tu año en España"], "re": ["👑", "Día de Reyes", "¡Feliz Día de Reyes!"],
+        "hw": ["🎃", "¡Feliz Halloween!", "Sin sustos este año"], "fl": ["🎆", "¡Fallas en Valencia!", "Fuegos, luces y fiesta en toda la ciudad"],
+        "ea": ["🌷", "¡Felices Pascuas!", "Paz y calor para tu hogar"]},
+}
+
+
+def esc(s): return s.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;').replace('"', '&quot;')
+
+
+def fire(href, img, title, sub, until=''):
+    u = f' data-until="{until}"' if until else ''
+    return (f'<a href="{href}" target="_blank" rel="sponsored noopener"{u}><span class="fire" style="background-image:url({U}{img}?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70)"></span>'
+            f'<span><b>{title}</b><br>{sub}</span></a>\n')
+
+
+def trip(lang, ru, ib):
+    from ua_build import translate
+    en = lang == 'en'
+    t = ru[ru.index('<!--trip-->'):ru.index('<!--/trip-->') + len('<!--/trip-->')]
+    d = json.loads((I18N / f'{lang}.json').read_text(encoding='utf-8')); d.update(TRIP_X[lang])
+    b, miss = translate(t, d)
+    # своих страниц каталога сервисов на EN/ES нет — кнопки «Все N сервисов» убираем
+    b = re.sub(r'<a class="allsv".*?</a>', '', b, flags=re.S)
+    b = re.sub(r'<a class="trip-all".*?</a>', '', b, flags=re.S)
+    # русские экскурсии (Tripster) → Viator; ссылки сервисов на языке страницы
+    b = re.sub(r'<a href="https://tripster\.tpk\.ro/[^"]*".*?</a>\n',
+               fire('https://viator.tpk.ro/' + ('UFudzZpf' if en else 'VGcVd3bS'), 'photo-1488646953014-85cb44e25828',
+                    'Guided tours' if en else 'Tours guiados', 'Viator — Valencia, Barcelona, Madrid'), b, flags=re.S)
+    b = b.replace('www.discovercars.com/ru/', 'www.discovercars.com/' + ('' if en else 'es/')).replace('locale=ru', f'locale={lang}')
+    b = b.replace('aviasales.tpk.ro/Y9TqwkLa?erid=2VtzqvviSsy', f'www.aviasales.com/?marker=809770.{lang}&amp;locale={lang}&amp;currency=eur')
+    from urllib.parse import quote as _q
+    b = re.sub(r'https://www\.awin1\.com/cread\.php\?awinmid=107814&amp;awinaffid=3169689&amp;clickref=ru-promo&amp;ued=[^"]+',
+               'https://www.awin1.com/cread.php?awinmid=107814&amp;awinaffid=3169689&amp;clickref=' + lang + '-promo&amp;ued='
+               + _q('https://simbye.com/discount/KALMYKOV' + ('' if en else '?redirect=/es'), safe=''), b)
+    # GetYourGuide Black Friday — до 6 декабря (письмо Travelpayouts 01.12)
+    b = re.sub(r'(<a href="https://getyourguide\.tpk\.ro/[^"]*"[^>]*?)data-until="2026-12-01"(.*?)<b>[^<]*</b><br>[^<]*</span>',
+               lambda m: m.group(1) + 'data-until="2026-12-06"' + m.group(2)
+               + ('<b>Tours up to −40%</b><br>GetYourGuide, Black Friday, until 6 December</span>' if en
+                  else '<b>Tours hasta −40 %</b><br>GetYourGuide, Black Friday, hasta el 6 de diciembre</span>'), b, count=1, flags=re.S)
+    # Отели: Booking вместо Trip.com, Trip.com — строкой «сравнить»
+    bk = ib.booking(lang)
+    m = re.search(r'<section class="hp" data-p="ho">.*?</section>', b, re.S)
+    if m:
+        sec = m.group(0)
+        sec = re.sub(r'<small>[^<]*</small>', '<small>' + ('Booking.com · hotels &amp; apartments' if en else 'Booking.com · hoteles y apartamentos') + '</small>', sec, count=1)
+        tr = re.search(r'https://trip\.tpk\.ro/\w+(?:\?erid=\w+)?', sec)
+        sec = re.sub(r'https://trip\.tpk\.ro/\w+(?:\?erid=\w+)?', bk[1], sec)
+        if tr:
+            sec = sec.replace('</ul></section>', '<li>' + ('Compare prices on ' if en else 'Compara precios en ')
+                              + f'<a href="{tr.group(0)}" target="_blank" rel="sponsored noopener">Trip.com</a></li></ul></section>')
+        b = b.replace(m.group(0), sec)
+    # международные сервисы Travelpayouts EN/ES (01.12.2026) — в полосу подборки; лишние скрывает kg-event.js (data-max)
+    gc = ib.gocity(lang)
+    extra = ''.join([
+        fire(bk[1], 'photo-1566073771259-6a8506099945', esc(bk[0]), 'Hotels and apartments, free cancellation' if en else 'Hoteles y apartamentos, cancelación gratis'),
+        fire('https://omio.tpk.ro/' + ('scakTqoP' if en else 'qltNwyWX'), 'photo-1544620347-c4fd4a3d5957',
+             'Trains &amp; buses' if en else 'Trenes y autobuses', 'Omio — rail and coach across Spain' if en else 'Omio — tren y bus por España'),
+        fire('https://tripadvisor.tpk.ro/' + ('nOfuRelA' if en else 'I3ix07fc'), 'photo-1539037116277-4db20889f2d4',
+             'Things to do' if en else 'Qué hacer', 'Tripadvisor — top-rated activities' if en else 'Tripadvisor — actividades mejor valoradas'),
+        fire(gc[1], 'photo-1583422409516-2895a77efded', 'Barcelona city pass' if en else 'Pase de Barcelona',
+             'Go City — top sights on one pass' if en else 'Go City — museos y visitas en un pase'),
+        fire('https://agoda.tpk.ro/' + ('SgITqKpQ' if en else 'XqmweqHG'), 'photo-1551882547-ff40c63fe5fa',
+             'More hotel deals' if en else 'Más ofertas de hoteles', 'Agoda — hotels and apartments' if en else 'Agoda — hoteles y apartamentos'),
+        fire('https://expedia.tpk.ro/' + ('wzUPtJ6y' if en else 'xmAwGILg'), 'photo-1500835556837-99ac94a94552',
+             'Flight + hotel' if en else 'Vuelo + hotel', 'Expedia — package deals' if en else 'Expedia — paquetes de viaje'),
+    ])
+    # Booking и поезда — сразу после машины, остальное — в конец подборки
+    head, tail = extra.split('\n', 2)[:2], extra.split('\n', 2)[2]
+    b = re.sub(r'(<a href="https://www\.discovercars\.com[^"]*"[^>]*><span class="fire".*?</a>\n)', lambda mm: mm.group(1) + '\n'.join(head) + '\n', b, count=1, flags=re.S)
+    i = b.index('</div><div class="hub"')
+    b = b[:i] + tail + b[i:]
+    b = b.replace('data-max="10" data-max-m="6"', 'data-max="12" data-max-m="6"')
+    miss = [x for x in miss if x in b]
+    return b, miss
+
+
+def mapdown(lang, ru):
+    from ua_build import translate
+    m = re.search(r'<div class="kg-block"><div class="mapdown".*?</script>', ru, re.S)
+    if not m: return '', []
+    d = json.loads((I18N / f'{lang}.json').read_text(encoding='utf-8')); d.update(TRIP_X[lang])
+    b, miss = translate(m.group(0), d)
+    b = b.replace('locale=ru', f'locale={lang}').replace('shmarker=809770.map', f'shmarker=809770.{lang}map')
+    # приложение Aviasales оставляем (решение 22.11.2026), но ссылка русского проекта — на международную
+    b = b.replace('https://aviasales.tpk.ro/A5JgFzoU?erid=2VtzqvviSsy', f'https://www.aviasales.com/?marker=809770.{lang}app&amp;locale={lang}')
+    return b, miss
+
+
+def schools(lang):
+    x = TX[lang]; base = SCH_DIR[lang]
+    cards = ''.join(f'<a class="shkc" href="{base}{k}/?src=main"><b>{n}</b><span>{d}</span><i>{c}</i><em>{x["shk_req"]} {n.split()[0]} →</em></a>' for k, n, d, c in x['shk'])
+    return (f'<section class="shk" aria-labelledby="h-shk"><div class="kg-sh"><div><p class="kg-eye">{x["shk_eye"]}</p><h2 id="h-shk">{x["shk_h"]}</h2>'
+            f'<p class="shks">{x["shk_s"]}</p></div></div><div class="shkw">{cards}'
+            f'<a class="shkb" href="{base}?src=main">{x["shk_b"]}<small>{x["shk_bs"]}</small></a></div></section>')
+
+
+def specialists(lang, ib):
+    import yuristy_build
+    x = TX[lang]
+    h, k, f, t, p, chips, btn, url = ib.SPEC[lang]
+    mort = (f'<a class="sp" href="{url}?src=main"><span class="spk">{k}</span><b class="spf">{f}</b><b class="sph">{t}</b>'
+            f'<span class="spp">{p}</span><span class="spc">' + ''.join(f'<i>{c}</i>' for c in chips) + f'</span><span class="spb">{btn}</span></a>')
+    k, f, t, p, cl, cb, ok, n = x['bbva']
+    bank = (f'<div class="sp spbank"><span class="spk">{k}</span><b class="spf">{f}</b><b class="sph" id="h-bonus">{t}</b><span class="spp">{p}</span>'
+            f'<span class="spcode"><small>{cl}</small><b id="bbvacode">14C70020F574B9</b></span><button type="button" class="spb" id="copybbva">{cb}</button>'
+            f'<span class="spn">{n}</span></div>')
+    js = ("<script>(function(){var b=document.getElementById('copybbva');if(!b)return;b.addEventListener('click',function(){var c=document.getElementById('bbvacode').textContent;"
+          f"function done(){{b.textContent='{ok}';b.classList.add('ok');setTimeout(function(){{b.textContent='{cb}';b.classList.remove('ok')}},1800)}}"
+          "try{navigator.clipboard.writeText(c).then(done,done)}catch(e){done()}})})()</script>")
+    lw = yuristy_build.insert('<!--lw--><!--/lw-->', lang)
+    return (f'<section class="pz pzup" aria-labelledby="h-pz"><div class="kg-sh"><div><p class="kg-eye">{x["pz_eye"]}</p><h2 class="pzh" id="h-pz">{x["pz_h"]}</h2></div></div>'
+            f'<div class="pzrow">{lw}<div style="display:flex;flex-direction:column;gap:14px">{mort}{bank}</div></div></section>' + js)
+
+
+def reads(lang, items, ib):
+    x = TX[lang]; u = ib.UI[lang]
+    box = 'style="background:var(--surface);border-radius:20px;padding:20px 24px"'
+    def ul(lst): return '<ul style="margin:0;padding-left:20px;line-height:1.6">' + ''.join(f'<li><a href="{ib.art_url(lang, a["slug"])}">{esc(a["title"])}</a></li>' for a in lst) + '</ul>'
+    guides = [a for a in items if a['kind'] != 'news'][:6]; news = [a for a in items if a['kind'] == 'news'][:5]
+    h2 = 'style="margin:0 0 10px;font-family:var(--display);font-size:20px"'
+    out = '<div class="kg-reads">'
+    out += (f'<section class="newsbox" {box}><h2 {h2}>{x["guides_h"]}</h2>{ul(guides)}'
+            f'<p style="margin:12px 0 0"><a href="/{lang}/{u["art"]}/" style="font-weight:700">{x["all_g"]}</a></p></section>')
+    if news:
+        out += f'<section class="newsbox" {box[:-1]};margin-top:16px"><h2 {h2}>{x["news_h"]}</h2>{ul(news)}</section>'
+    out += (f'<section class="newsbox" {box[:-1]};grid-column:1/-1"><h2 {h2}>{x["about_h"]}</h2><div style="margin:0 0 8px;line-height:1.6">{u["about"]}</div>'
+            f'<div style="font-size:13px;color:#5b6578">{u["ad"]}</div></section></div>')
+    if u.get('teaser_h'):
+        out = f'<div class="kg-block"><section class="newsbox" {box}><h2 {h2}>{u["teaser_h"]}</h2><div style="line-height:1.6">{u["teaser"]}</div></section></div>' + out
+    return out
+
+
+def footer(lang, ib):
+    x = TX[lang]; u = ib.UI[lang]
+    soc = ''.join(f'<a href="{h}" target="_blank" rel="noopener">{n}</a>' for n, h in ib.SOC)
+    return (f'<footer><div class="kg-foot"><div><b class="kg-brand">Kalmykov <i>Group</i></b><p>{x["f_city"]}</p>'
+            f'<a href="mailto:hola@kalmykovgroup.com">hola@kalmykovgroup.com</a></div>'
+            f'<div><b>{x["f_partners"]}</b><a href="{SCH_DIR[lang]}">{x["f_schools"]}</a><a href="{LAW[lang]}">{x["f_lawyers"]}</a><a href="{MORT[lang]}">{x["f_mort"]}</a></div>'
+            f'<div><b>{x["f_read"]}</b><a href="/{lang}/{u["art"]}/">{x["f_guides"]}</a></div>'
+            f'<div><b>{u["socials"]}</b>{soc}</div>'
+            f'</div><div class="kg-legal"><span>© 2026 Kalmykov Group · {x["f_city"]}</span><span class="legal"><a href="/{lang}/legal.html">{u["legal"]}</a></span></div></footer>')
+
+
+def page(lang, items, ib):
+    x = TX[lang]; u = ib.UI[lang]
+    ru = (SITE / 'index.html').read_text(encoding='utf-8')
+    alts = {'ru': '/', 'ua': '/ua', 'en': '/en/', 'es': '/es/'}
+    ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "Kalmykov Group", "url": ib.BASE + f'/{lang}/', "inLanguage": lang}
+    links = re.findall(r'<link rel="(?:preconnect|stylesheet)"[^>]*>', ru[:ru.index('</head>')])
+    title = u['title'].split(' — ')[0] + ' — ' + ('Spanish schools, lawyers, mortgage and travel in Spain' if lang == 'en' else 'escuelas de español, abogados, hipoteca y viajes en España')
+    desc = x['hero_d']
+    head = (f'<!doctype html>\n<html lang="{lang}">\n<head>\n<meta charset="utf-8">\n'
+            '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
+            f'<title>{esc(title)}</title>\n<meta name="description" content="{esc(desc)}">\n'
+            f'<link rel="canonical" href="{ib.BASE}/{lang}/">\n{ib.hreflang(alts)}\n'
+            f'<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">'
+            f'<meta property="og:type" content="website"><meta property="og:locale" content="{u["og"]}">'
+            f'<meta property="og:url" content="{ib.BASE}/{lang}/"><meta property="og:image" content="{ib.BASE}/og.jpg">'
+            '<meta name="twitter:card" content="summary_large_image">\n'
+            '<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png">\n'
+            + ''.join(links) + f'\n<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n</head>\n')
+    nav = ''.join(f'<a href="{h}">{t}</a>' for h, t in x['nav'])
+    top = (f'<header class="kg-top"><a class="kg-logo" href="/{lang}/"><img src="/favicon.svg" alt="" width="30" height="30"><span>Kalmykov <i>Group</i></span></a>'
+           f'<nav class="kg-nav" aria-label="Sections">{nav}</nav>{ib.langsw(lang, alts)}</header>')
+    hero = (f'<div><div class="cover"><img src="/cover.jpg" alt="Costa Blanca"><div class="kg-hero"><p class="kg-hero-k">Kalmykov Group</p>'
+            f'<p class="kg-hero-t">{x["hero_t"]}</p><p class="kg-hero-d">{x["hero_d"]}</p><div class="kg-hero-b">'
+            f'<a class="kg-btn kg-gold" href="#h-shk">{x["b1"]}</a><a class="kg-btn kg-ghost" href="#h-pz">{x["b2"]}</a></div></div></div>'
+            f'<div class="profile" style="grid-template-columns:auto minmax(0,1fr)"><img class="avatar" src="/photo.jpeg" alt="{u["name"]}"><div class="who"><h1>{u["name"]}</h1>'
+            f'<p class="path"><b class="brand">Kalmykov Group</b> · {x["tag"]}</p><p class="subs">{x["subs"]}</p></div></div></div>')
+    tb, miss = trip(lang, ru, ib)
+    after = re.match(r'\s*<script>.*?</script>', ru[ru.index('<!--/trip-->') + len('<!--/trip-->'):], re.S)
+    if after:
+        tb += after.group(0).replace("'Скопировано'", "'" + ('Copied' if lang == 'en' else 'Copiado') + "'")
+    mp, miss2 = mapdown(lang, ru)
+    # общий скрипт главной: вкладки «Поездок», счётчик подписчиков, плавное появление блоков
+    js = [m.group(0) for m in re.finditer(r'<script>\(function\(\)\{\nvar h=document\.getElementById\(\'hub\'\).*?</script>', ru, re.S)]
+    js = js[0].replace("'ru-RU'", f"'{x['loc']}'") if js else ''
+    flf = [m.group(0) for m in re.finditer(r"<script>\(function\(\)\{var f=document\.getElementById\('flf'\).*?</script>", ru, re.S)]
+    flf = flf[0].replace('locale=ru', f'locale={lang}').replace('marker=809770.form', f'marker=809770.{lang}form') if flf else ''
+    fest = [m.group(0) for m in re.finditer(r'<script>\s*\(function\(\)\{\s*/\* праздники v2.*?</script>', ru, re.S)]
+    if fest:
+        fest = re.sub(r'var T=\{.*?\};', 'var T=' + json.dumps(FEST[lang], ensure_ascii=False) + ';', fest[0], count=1, flags=re.S)
+        fest = fest.replace("'prazdniki/", "'/prazdniki/").replace('/* праздники v2: сам включается по дате. Проверка: ?fest=ny / hw / fl / ea */', '')
+        fest = fest.replace("document.body.classList.add('fest2-on');", "document.body.classList.add('fest2-on');if(f==='ny'){var s=document.createElement('script');s.src='/prazdniki/ny.js?v=5';document.body.appendChild(s)}")
+    else:
+        fest = ''
+    body = ('<body class="v-c">\n<div class="wrap">\n' + top + hero
+            + schools(lang) + specialists(lang, ib) + tb
+            + reads(lang, items, ib) + mp + footer(lang, ib) + '\n</div>\n'
+            + '<script src="/kg-event.js?v=2" defer></script>' + js + flf + fest + '\n</body></html>\n')
+    return head + body, miss + miss2
