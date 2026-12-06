@@ -6,6 +6,7 @@
    Баннер в HTML стоит с hidden: если дата прошла или скрипт не загрузился, устаревший анонс не мелькнёт.
    Для следующего события: поменять текст, ссылку и data-until.
 
+   v3 06.12.2026: обратный отсчёт .kg-ev-cd (см. countdown ниже).
    v2 06.12.2026 (редизайн):
    - data-max="10" (и data-max-m="6" для телефона) на контейнере — показывать не больше N карточек (подборка сервисов на главной
      может расти, лишние и просроченные не показываются, сетка не ломается);
@@ -46,6 +47,22 @@
     }).catch(function(){})};
     if('requestIdleCallback' in window)requestIdleCallback(go,{timeout:4000});else setTimeout(go,1500);
   }
-  function all(){run();cap();count()}
+  /* v3 06.12.2026: обратный отсчёт до начала события — <span class="kg-ev-cd" data-to="2026-12-15T17:00:00+01:00">
+     с четырьмя <i><b>…</b>подпись</i> (дни, часы, минуты, секунды). Время с поясом Мадрида (зимой +01:00, летом +02:00).
+     Когда событие началось — отсчёт прячется, баннер остаётся до data-until. */
+  function countdown(){
+    document.querySelectorAll('.kg-ev-cd[data-to]').forEach(function(el){
+      var to=Date.parse(el.getAttribute('data-to')),b=el.querySelectorAll('b');if(isNaN(to)||b.length<4)return;
+      function p(n){return n<10?'0'+n:''+n}
+      function tick(){
+        var s=Math.floor((to-Date.now())/1000);
+        if(s<=0){el.hidden=true;clearInterval(t);return}
+        b[0].textContent=Math.floor(s/86400);b[1].textContent=p(Math.floor(s%86400/3600));
+        b[2].textContent=p(Math.floor(s%3600/60));b[3].textContent=p(s%60);
+      }
+      var t=setInterval(tick,1000);tick();
+    });
+  }
+  function all(){run();cap();count();countdown()}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);else all();
 })();

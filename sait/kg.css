@@ -169,7 +169,7 @@ a.kg-topwa svg{width:18px;height:18px;fill:currentColor}
 .fest2-on .avatar{object-position:center 12%}
 
 /* ---------- 6. Баннер события (kg-event) — компактная полоса, сам исчезает после даты ---------- */
-.kg-event{position:relative;overflow:hidden;display:grid;grid-template-columns:auto auto 1fr auto auto;align-items:center;gap:18px;
+.kg-event{position:relative;overflow:hidden;display:grid;grid-template-columns:auto auto 1fr auto auto auto;align-items:center;gap:18px;
   min-height:64px;padding:11px 14px 11px 18px;border-radius:14px;color:#fff;text-decoration:none;
   background:radial-gradient(120% 180% at 100% 0,rgba(214,177,92,.16) 0,rgba(214,177,92,0) 45%),linear-gradient(100deg,var(--navy-d),var(--navy) 55%,var(--navy-2));
   border:1px solid rgba(214,177,92,.32);box-shadow:0 10px 26px rgba(11,22,43,.14);animation:kgIn .6s var(--ease) both}
@@ -184,6 +184,14 @@ a.kg-topwa svg{width:18px;height:18px;fill:currentColor}
 .kg-ev-when b{font-size:14.5px;font-weight:700;color:#fff}
 .kg-ev-when span{font-size:12.5px;color:var(--gold)}
 .kg-event .kg-ev-btn{min-height:42px}
+/* обратный отсчёт до события (06.12.2026) */
+.kg-ev-cd{display:flex;flex-direction:column;align-items:center;gap:5px}
+.kg-ev-cd[hidden]{display:none}
+.kg-ev-cd small{font:800 10px/1 var(--font);letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.kg-cd-n{display:flex;gap:5px}
+.kg-cd-n i{font-style:normal;display:flex;flex-direction:column;align-items:center;min-width:44px;padding:6px 4px 5px;border-radius:9px;
+  background:rgba(214,177,92,.12);border:1px solid rgba(214,177,92,.4);font-size:10.5px;font-weight:600;color:rgba(255,255,255,.7);line-height:1.1}
+.kg-cd-n b{font-size:19px;font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums;letter-spacing:-.01em;line-height:1.1}
 .kg-ev-btn i{font-style:normal;transition:transform .2s}
 .kg-ev-btn:hover i{transform:translateX(3px)}
 
@@ -593,6 +601,7 @@ dialog .go{margin-top:18px;width:100%}
   .kg-ev-tx{grid-column:2;grid-row:2}
   .kg-ev-when{grid-column:3;grid-row:1;border:0;padding:0}
   .kg-event .kg-ev-btn{grid-column:3;grid-row:2}
+  .kg-ev-cd{grid-column:2;grid-row:3;flex-direction:row;justify-self:start}
   .rz{grid-template-columns:1fr 1fr}
   .rzp{grid-column:1/-1;grid-row:auto}
   a.rzgo{grid-column:1;grid-row:auto}
@@ -658,7 +667,9 @@ dialog .go{margin-top:18px;width:100%}
   .kg-ev-when b{font-size:13px}.kg-ev-when span{font-size:12px}
   .kg-ev-tx{grid-column:1/-1;grid-row:2}
   .kg-ev-tx b{font-size:16px}
-  .kg-event .kg-ev-btn{grid-column:1/-1;grid-row:3;width:100%;min-height:42px;margin-top:4px}
+  .kg-event .kg-ev-btn{grid-column:1/-1;grid-row:4;width:100%;min-height:42px;margin-top:4px}
+  .kg-ev-cd{grid-column:1/-1;grid-row:3;flex-direction:row;justify-content:space-between;margin-top:4px}
+  .kg-cd-n{flex:1;justify-content:flex-end}.kg-cd-n i{flex:1;max-width:64px}
   .ng .kg-sh{padding:16px;min-height:0;background:linear-gradient(180deg,rgba(255,255,255,.92),#fff 70%),url(/cover.jpg) center top/cover no-repeat}
   .ngw{grid-template-columns:1fr;gap:10px}
   .ngc{grid-template-columns:96px minmax(0,1fr);gap:12px;min-height:164px;padding:14px 14px 14px 10px}
