@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 # Главные /en/ и /es/ в новом дизайне kg.css (06.12.2026, решение Евгения: «в этот формат красивый»).
 # Что есть на EN/ES: языковые школы, юристы, ипотечный брокер, счёт BBVA с кодом, сервисы для поездок, статьи и новости.
-# Чего нет (решение Евгения 06.12.2026): гайдов, консультаций и разбора договоров, эфира с адвокатом, монтажа роликов.
+# 06.12.2026 вечер (Евгений): платный гайд по аренде ES/EN 19 € — блок «Наши гайды» в самом верху (guides()), оплата Stripe, PDF со страницы /dl.
+# Чего нет (решение Евгения 06.12.2026): консультаций и разбора договоров, эфира с адвокатом, монтажа роликов.
 # Страховка (Анна) — только когда подтвердит, что работает с англо- и испаноговорящими: тогда поставить карточку в SPEC_EXTRA.
 # Блок «Поездки» берётся из русской главной (между <!--trip--> и <!--/trip-->) и переводится по _i18n/<lang>.json + TRIP_X.
 # Вызывается из tools/intl_build.py (home_page).
@@ -226,6 +227,43 @@ def footer(lang, ib):
             f'</div><div class="kg-legal"><span>© 2026 Kalmykov Group · {x["f_city"]}</span><span class="legal"><a href="/{lang}/legal.html">{u["legal"]}</a></span></div></footer>')
 
 
+# 06.12.2026: платные гайды ES/EN — книжки как на русской главной (классы .ng* из kg.css)
+GUIDES = {
+  'es': dict(eye='Productos de Kalmykov Group', h='Nuestras guías', s='PDF al instante tras el pago. Tarjeta, Apple Pay o Google Pay',
+             url='https://buy.stripe.com/dRmfZa8TmbYx6Rs09Y1wY02?utm_source=site&utm_medium=home_es',
+             tag='PDF · 19 págs.', small='GUÍA · PDF', cover='Alquilar vivienda en España', title='Alquilar vivienda en España',
+             d='Qué comprobar antes de pagar: propietario, contrato, fianza, estafas, entrada y salida. Leyes de diciembre de 2026, contactos y checklist',
+             buy='Comprar →', alt='También en inglés', alt_url='https://buy.stripe.com/4gMdR24D6bYx3Fg7Cq1wY03?utm_source=site&utm_medium=home_es_en',
+             soon=[('ngb3', 'Fallas 2027', 'Guía de las Fallas 2027', 'Mascletàs, cremà, dónde verlo, dónde dormir y cómo moverse', '9 €'),
+                   ('ngb1', 'Nacionalidad y arraigo', 'Nacionalidad y arraigo para latinoamericanos', 'Requisitos, plazos y documentos paso a paso', '19 €')],
+             soon_t='Próximamente'),
+  'en': dict(eye='Kalmykov Group products', h='Our guides', s='Instant PDF after payment. Card, Apple Pay or Google Pay',
+             url='https://buy.stripe.com/4gMdR24D6bYx3Fg7Cq1wY03?utm_source=site&utm_medium=home_en',
+             tag='PDF · 19 pages', small='GUIDE · PDF', cover='Renting a home in Spain', title='Renting a home in Spain',
+             d='What to check before you pay: landlord, contract, deposit, scams, moving in and out. Law as of December 2026, contacts and checklist',
+             buy='Buy now →', alt='Also in Spanish', alt_url='https://buy.stripe.com/dRmfZa8TmbYx6Rs09Y1wY02?utm_source=site&utm_medium=home_en_es',
+             soon=[('ngb3', 'Fallas 2027', 'Las Fallas 2027 guide', 'Mascletàs, the cremà, where to watch, where to stay, getting around', '€9'),
+                   ('ngb1', 'Moving from UK/US', 'Moving to Spain from the UK or US', 'Visas, NIE, bank, health and the first 30 days', '€19')],
+             soon_t='Coming soon'),
+}
+ICON = {'ngb2': '<path d="M4 28h40M8 28V15L24 4l16 11v13M18 28v-8h12v8M14 18h4M30 18h4"/>',
+        'ngb3': '<path d="M24 3c4 6 8 9 8 15a8 8 0 0 1-16 0c0-4 3-6 4-10 2 3 4 4 4 7M10 28h28"/>',
+        'ngb1': '<path d="M2 28h44M6 28V17h6v11M14 28V10l5-4 5 4v18M26 28V14h7v14M35 28V8h3V5h2v3h2v20"/>'}
+
+def guides(lang):
+    g = GUIDES[lang]
+    def book(cls, small, cover):
+        return (f'<div class="ngbk" aria-hidden="true"><div class="ngb {cls}"><small>{small}</small><b>{cover}</b><i class="ngl"></i>'
+                f'<svg viewBox="0 0 48 30" aria-hidden="true">{ICON[cls]}</svg><em>Kalmykov Group</em></div></div>')
+    main = (f'<a class="ngc" href="{g["url"]}" target="_blank" rel="noopener">{book("ngb2", g["small"], g["cover"])}'
+            f'<div><span class="ngt">{g["tag"]}</span><h3>{g["title"]}</h3><p>{g["d"]}</p>'
+            f'<div class="ngr"><span class="ngp">{"19 €" if lang == "es" else "€19"}</span><span class="ngk">{g["buy"]}</span></div></div></a>')
+    soon = ''.join(f'<div class="ngc">{book(c, g["small"], cv)}<div><span class="ngt">{g["soon_t"]}</span><h3>{t}</h3><p>{d}</p>'
+                   f'<div class="ngr"><span class="ngp">{pr}</span><span class="ngk soon">{g["soon_t"]}</span></div></div></div>' for c, cv, t, d, pr in g['soon'])
+    return (f'<div class="kg-block kg-own"><section class="ng" aria-labelledby="h-ng"><div class="kg-sh"><div><p class="kg-eye">{g["eye"]}</p>'
+            f'<h2 id="h-ng">{g["h"]}</h2><p class="ngs">{g["s"]} · <a href="{g["alt_url"]}" target="_blank" rel="noopener">{g["alt"]}</a></p></div></div>'
+            f'<div class="ngw">{main}{soon}</div></section></div>')
+
 def page(lang, items, ib):
     x = TX[lang]; u = ib.UI[lang]
     ru = (SITE / 'index.html').read_text(encoding='utf-8')
@@ -270,7 +308,7 @@ def page(lang, items, ib):
     else:
         fest = ''
     body = ('<body class="v-c">\n<div class="wrap">\n' + top + hero
-            + schools(lang) + specialists(lang, ib) + tb
+            + guides(lang) + schools(lang) + specialists(lang, ib) + tb
             + reads(lang, items, ib) + mp + footer(lang, ib) + '\n</div>\n'
             + '<script src="/kg-event.js?v=2" defer></script>' + js + flf + fest + '\n</body></html>\n')
     return head + body, miss + miss2
