@@ -594,6 +594,7 @@ def main():
         import naverh; print('наверх:', naverh.add_all())
         import kg_pages; print('kg-pages.css:', kg_pages.add_all())   # 06.12.2026: внутренние страницы RU/UA на дизайн-системе
         import ga; print('аналитика:', ga.add_all())   # 26.11.2026: Google Analytics + согласие на cookie (tools/ga.py)
+        import partnery; print('партнёрские коды:', partnery.add_all())   # 06.12.2026: Awin + Skimlinks после согласия (tools/partnery.py)
     except Exception as e: print('naverh:', e)
     try:  # 26.11.2026: окошко «имя, фамилия, телефон» перед WhatsApp к партнёру (tools/waform.py)
         import waform; print('окошко WhatsApp:', waform.add_all())
