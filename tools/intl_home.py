@@ -143,6 +143,9 @@ def trip(lang, ru, ib):
              'More hotel deals' if en else 'Más ofertas de hoteles', 'Agoda — hotels and apartments' if en else 'Agoda — hoteles y apartamentos'),
         fire('https://expedia.tpk.ro/' + ('wzUPtJ6y' if en else 'xmAwGILg'), 'photo-1500835556837-99ac94a94552',
              'Flight + hotel' if en else 'Vuelo + hotel', 'Expedia — package deals' if en else 'Expedia — paquetes de viaje'),
+        # 06.12.2026: VPN через CJ (NordVPN 40 %) — для экспатов и туристов: свои сайты, банк, ТВ, защита в Wi-Fi
+        fire('https://www.tkqlhce.com/click-101952002-15545954', 'photo-1563986768609-322da13575f3',
+             'VPN for travel' if en else 'VPN para viajar', 'NordVPN — your home sites and TV abroad, safe on public Wi-Fi' if en else 'NordVPN — tus webs y tu TV desde fuera, seguro en wifi pública'),
     ])
     # Booking и поезда — сразу после машины, остальное — в конец подборки
     head, tail = extra.split('\n', 2)[:2], extra.split('\n', 2)[2]
