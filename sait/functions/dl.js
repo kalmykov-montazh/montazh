@@ -7,9 +7,11 @@ import { PAID } from '../_kg/paid.js';
 const TXT = {
   es: { t: 'Tu guía', wait: 'Estamos confirmando el pago. Esta página se actualiza sola en unos segundos…',
         ok: '¡Pago recibido! Tu guía está lista.', btn: 'Descargar PDF', keep: 'Guarda el archivo en tu móvil u ordenador. Puedes volver a esta página y descargarlo de nuevo.',
+        second: '🎁 Código para tu segunda guía con un 50 % de descuento: <b>' + 'VTOROY50' + '</b>. Introdúcelo al pagar cualquier otra de nuestras guías.',
         late: 'El pago todavía no aparece. Si ya pagaste, escríbenos por WhatsApp y te enviamos la guía al momento:', bad: 'Enlace no válido.' },
   en: { t: 'Your guide', wait: 'Confirming your payment. This page refreshes by itself in a few seconds…',
         ok: 'Payment received! Your guide is ready.', btn: 'Download PDF', keep: 'Save the file to your phone or computer. You can come back to this page and download it again.',
+        second: '🎁 Code for your second guide at 50 % off: <b>' + 'VTOROY50' + '</b>. Enter it at checkout for any of our other guides.',
         late: 'We can’t see the payment yet. If you have paid, message us on WhatsApp and we’ll send the guide straight away:', bad: 'Invalid link.' },
 };
 
@@ -39,7 +41,7 @@ export async function onRequestGet({ request, env }) {
   }
   const p = PAID[sale.key];
   if (u.searchParams.get('f') !== '1') {
-    return page(L, `<h1>${T.ok}</h1><p>${p.title}</p><a class="b" href="/dl?l=${L}&s=${s}&f=1">${T.btn}</a><p>${T.keep}</p><p><a href="https://kalmykovgroup.com/${L === 'es' ? 'es/' : 'en/'}">kalmykovgroup.com</a></p>`);
+    return page(L, `<h1>${T.ok}</h1><p>${p.title}</p><a class="b" href="/dl?l=${L}&s=${s}&f=1">${T.btn}</a><p>${T.keep}</p><p>${T.second}</p><p><a href="https://kalmykovgroup.com/${L === 'es' ? 'es/' : 'en/'}">kalmykovgroup.com</a></p>`);
   }
   // отдаём файл из Telegram
   const fid = await env.BOT_KV.get('pf:' + sale.key);

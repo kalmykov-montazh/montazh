@@ -1,5 +1,5 @@
 import { PARTNERS, nextNumber, logLead } from '../../_kg/partners.js';
-import { PAID, FILE_KEYS, offerMsg, sendPaid } from '../../_kg/paid.js'; // 04.12.2026: платные гайды через Stripe
+import { PAID, FILE_KEYS, offerMsg, sendPaid, btnText } from '../../_kg/paid.js'; // 04.12.2026: платные гайды через Stripe
 import { segQuestion, segAnswer, guideRows, shareRow, humanRow, RAZBOR_TEXT, HUMAN_TEXT } from '../../_kg/botplus.js'; // 03.12.2026: доработка бота
 // Публичный бот: выдаёт PDF-шпаргалки с сайта и запоминает людей (лиды).
 // Переменные в Cloudflare Pages: TG_TOKEN (секрет, вносит Евгений), ADMIN_USERNAME (Kalmykov_broker). Секрет вебхука выводится из токена.
@@ -18,7 +18,7 @@ const SITE = 'https://kalmykovgroup.com';
 // Прогрев (решение Евгения 18.11.2026): сразу после PDF — следующая шпаргалка по теме первой кнопкой
 export const NEXT = { chek: 'lovushki', lovushki: 'chek', otkazy: 'chek', klimat: 'otkazy', shtrafy: 'vnzh', vnzh: 'shtrafy' };
 
-const MENU = Object.entries(GUIDES).filter(([k, g]) => !g.hidden).map(([k, g]) => [{ text: g.btn || g.title, callback_data: 'g:' + k }]).concat(Object.entries(PAID).filter(([k, p]) => p.live).map(([k, p]) => [{ text: p.btn, callback_data: 'buy:' + k }]), [[{ text: '📰 Новости и законы Испании — каждый день', url: 'https://t.me/+DF-daga43CM5MzVk' }], [{ text: '💶 Экономика и цены Испании — каждый день', url: 'https://t.me/+mycffc-5M0Q4MTlk' }]]);
+const MENU = Object.entries(GUIDES).filter(([k, g]) => !g.hidden).map(([k, g]) => [{ text: g.btn || g.title, callback_data: 'g:' + k }]).concat(Object.entries(PAID).filter(([k, p]) => p.live).map(([k, p]) => [{ text: btnText(p), callback_data: 'buy:' + k }]), [[{ text: '📰 Новости и законы Испании — каждый день', url: 'https://t.me/+DF-daga43CM5MzVk' }], [{ text: '💶 Экономика и цены Испании — каждый день', url: 'https://t.me/+mycffc-5M0Q4MTlk' }]]);
 
 async function hookSecret(env) {
   const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('kalmykov-bot:' + env.TG_TOKEN));

@@ -49,6 +49,9 @@ export const PAID = {
   fallas: {
     title: 'Гайд «Фальяс 2027 в Валенсии»',
     price: '9 €',
+    // 06.12.2026 решение Евгения: ранняя цена до 31.01.2027 — промокод FALLAS2027 (−45 %, 4,95 €) подставляется в ссылку сам.
+    // Купон в Stripe сам перестаёт действовать 31.01 23:59; после этой даты кнопка и цена сами возвращаются к 9 €
+    promo: 'FALLAS2027', promoUntil: '2027-02-01T00:00:00+01:00', promoPrice: '4,95 €', promoNote: 'до 31 января, потом 9 €',
     live: true,
     plink: 'plink_1UjkXz3Ip4no8kRhVQTby5f2',
     url: 'https://buy.stripe.com/fZu3co3z2aUt2Bcf4S1wY06',
@@ -82,14 +85,14 @@ export const PAID = {
     title: 'Guía «Fallas 2027 en Valencia» (ES)',
     price: '9 €', live: false, web: true, lang: 'es',
     plink: 'plink_1UjkKH3Ip4no8kRhPJ37e40d',
-    url: 'https://buy.stripe.com/fZu8wI4D6geNcbMg8W1wY04',
+    url: 'https://buy.stripe.com/fZu8wI4D6geNcbMg8W1wY04?prefilled_promo_code=FALLAS2027',
     file: 'Guia-Fallas-2027-Valencia-Kalmykov-Group.pdf',
   },
   fallasen: {
     title: 'Guide “Las Fallas 2027 in Valencia” (EN)',
     price: '9 €', live: false, web: true, lang: 'en',
     plink: 'plink_1UjkLt3Ip4no8kRhfQUnieyM',
-    url: 'https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05',
+    url: 'https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05?prefilled_promo_code=FALLAS2027',
     file: 'Guide-Las-Fallas-2027-Valencia-Kalmykov-Group.pdf',
   },
 };
@@ -104,14 +107,29 @@ async function tg(env, method, body) {
   return r.json();
 }
 
+// 06.12.2026: акции. Пока действует ранняя цена — показываем её и подставляем промокод в ссылку оплаты
+export function promoOn(p) {
+  return !!(p.promo && p.promoUntil && Date.now() < Date.parse(p.promoUntil));
+}
+export function curPrice(p) {
+  return promoOn(p) ? p.promoPrice : p.price;
+}
+export function btnText(p) {
+  return promoOn(p) ? p.btn.replace(p.price, `${p.promoPrice} вместо ${p.price}`) : p.btn;
+}
+// 06.12.2026: после любой покупки — код на второй гайд со скидкой 50 % (купон «Второй гайд — скидка 50 %» в Stripe)
+export const SECOND_CODE = 'VTOROY50';
+
 export function payUrl(key, tgId) {
-  return PAID[key].url + '?client_reference_id=tg' + tgId;
+  const p = PAID[key];
+  return p.url + '?client_reference_id=tg' + tgId + (promoOn(p) ? '&prefilled_promo_code=' + p.promo : '');
 }
 
 export function offerMsg(key, tgId) {
   const p = PAID[key];
   if (p.soon) return { text: p.offer, reply_markup: { inline_keyboard: [[{ text: '🔔 Сообщить, когда выйдет', callback_data: 'wait:' + key }]] } };
-  return { text: p.offer, reply_markup: { inline_keyboard: [[{ text: `💳 Оплатить ${p.price}`, url: payUrl(key, tgId) }]] } };
+  const text = promoOn(p) ? p.offer.replace(`Цена ${p.price}.`, `Ранняя цена ${p.promoPrice} вместо ${p.price}, ${p.promoNote}.`) : p.offer;
+  return { text, reply_markup: { inline_keyboard: [[{ text: `💳 Оплатить ${curPrice(p)}`, url: payUrl(key, tgId) }]] } };
 }
 
 // Отправить купленный гайд человеку (все его файлы). true — ушло всё
@@ -123,7 +141,8 @@ export async function sendPaid(env, chat, key) {
     if (!fid) { ok = false; continue; }
     const r = await tg(env, 'sendDocument', {
       chat_id: chat, document: fid,
-      caption: i === 0 ? `${p.title}\n\nОплата прошла, гайд ваш. Сохраните его. ${p.upd || ''}`.trim() : undefined,
+      caption: i === 0 ? `${p.title}\n\nОплата прошла, гайд ваш. Сохраните его. ${p.upd || ''}`.trim() +
+        `\n\n🎁 Код на второй наш гайд со скидкой 50 %: ${SECOND_CODE}. Введите его при оплате любого другого гайда` : undefined,
     });
     if (!(r && r.ok)) ok = false;
   }

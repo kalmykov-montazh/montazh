@@ -434,10 +434,10 @@ def alts_for(lang, a):
 # 06.12.2026: наши платные гайды и витрина Amazon в статьях EN/ES (Фальяс → гайд 9 €, жильё/переезд → гайд по аренде + витрина)
 SHOP_AMZ = 'https://www.amazon.es/shop/kalmykov.rieltor.valencia'
 PROMO_TX = {
-  'es': dict(fal=('🔥 Guía PDF «Fallas 2027 en Valencia»', 'Calendario día a día, mascletà, ruta de fallas, Nit del Foc y cremà, dónde dormir y cómo moverte. Con fotos reales', '9 € · Comprar', 'https://buy.stripe.com/fZu8wI4D6geNcbMg8W1wY04?utm_source=site&utm_medium=art_es'),
+  'es': dict(fal=('🔥 Guía PDF «Fallas 2027 en Valencia»', 'Calendario día a día, mascletà, ruta de fallas, Nit del Foc y cremà, dónde dormir y cómo moverte. Con fotos reales', '4,95 € hasta el 31/01 (luego 9 €) · Comprar', 'https://buy.stripe.com/fZu8wI4D6geNcbMg8W1wY04?utm_source=site&utm_medium=art_es&prefilled_promo_code=FALLAS2027'),
              ren=('📘 Guía PDF «Alquilar vivienda en España»', 'Qué comprobar antes de pagar: propietario, contrato, fianza, estafas, entrada y salida. Leyes de diciembre de 2026', '19 € · Comprar', 'https://buy.stripe.com/dRmfZa8TmbYx6Rs09Y1wY02?utm_source=site&utm_medium=art_es'),
              amz=('🛒 Primer piso en España: lo que de verdad necesitas', 'Deshumidificador, calefactor, ventilador, burletes, regletas y adaptadores. Nuestra selección en Amazon.es con buenas opiniones', 'Ver en Amazon', 'Enlace de afiliado: el precio es el mismo para ti')),
-  'en': dict(fal=('🔥 PDF guide “Las Fallas 2027 in Valencia”', 'Day-by-day calendar, mascletà, falla route, Nit del Foc and cremà, where to stay and getting around. With real photos', '€9 · Buy', 'https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05?utm_source=site&utm_medium=art_en'),
+  'en': dict(fal=('🔥 PDF guide “Las Fallas 2027 in Valencia”', 'Day-by-day calendar, mascletà, falla route, Nit del Foc and cremà, where to stay and getting around. With real photos', '€4.95 until 31 Jan (then €9) · Buy', 'https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05?utm_source=site&utm_medium=art_en&prefilled_promo_code=FALLAS2027'),
              ren=('📘 PDF guide “Renting a home in Spain”', 'What to check before you pay: landlord, contract, deposit, scams, moving in and out. Spanish law as of December 2026', '€19 · Buy', 'https://buy.stripe.com/4gMdR24D6bYx3Fg7Cq1wY03?utm_source=site&utm_medium=art_en'),
              amz=('🛒 First flat in Spain: what you actually need', 'Dehumidifier, heater, fan, draught excluders, power strips and UK/US plug adapters. Our well-reviewed picks on Amazon.es', 'See on Amazon', 'Affiliate link: same price for you')),
 }
