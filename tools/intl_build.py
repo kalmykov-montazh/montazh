@@ -122,6 +122,19 @@ def partners(lang):
                 'Usa la banca, las plataformas y las webs de tu país desde fuera, y navega seguro en wifi pública'),
         'vpn2': ('Surfshark', 'https://www.dpbolvw.net/click-101952002-15438560',
                  'Cheaper VPN, one plan for every device in the family' if en else 'VPN más barata, una suscripción para todos los dispositivos de la familia'),
+        # 06.12.2026: Addrevenue (канал 3472925, все языки) — для гайдов EN/ES
+        'insurance2': ('Fit 2 Trip', 'https://addrevenue.io/t?a=987640&c=3472925',
+                       'Travel insurance online in a couple of minutes' if en else 'Seguro de viaje online en un par de minutos'),
+        'esim3': ('Amigo eSIM', 'https://addrevenue.io/t?a=987928&c=3472925',
+                  'Mobile data abroad without roaming' if en else 'Datos móviles en el extranjero sin roaming'),
+        'english': ('Talkual', 'https://addrevenue.io/t?a=987553&c=3472925',
+                    'Online English classes with a teacher' if en else 'Clases de inglés online con profesor'),
+        'waxmuseum': ('Barcelona Wax Museum' if en else 'Museo de Cera de Barcelona', 'https://addrevenue.io/t?a=987700&c=3472925',
+                      'Tickets online, on the Ramblas' if en else 'Entradas online, en las Ramblas'),
+        'pets': ('Petplan', 'https://addrevenue.io/t?a=986089&c=3472925&l=561',
+                 'Dog and cat insurance in Spain' if en else 'Seguro para perros y gatos en España'),
+        'pets2': ('Petgood', 'https://addrevenue.io/t?a=985509&c=3472925',
+                  'Pet food and supplies delivered in Spain' if en else 'Comida y accesorios para mascotas con envío en España'),
         'car2': ('Economybookings', 'https://economybookings.tpk.ro/P0O35S8l',
                  'Another car rental comparison, airports and cities' if en else 'Otro comparador de alquiler de coches, aeropuertos y ciudades'),
     }
@@ -188,7 +201,7 @@ def travelpass_promo():
     return n
 
 CTA_ALIAS = {'hotels': ['booking', 'hotels'], 'tours': ['tours', 'tours2'], 'esim': ['simbye', 'esim', 'esim2'], 'transfer': ['transfer', 'pickup'], 'car': ['car', 'car2'],
-             'car_vlc': ['car_vlc', 'car2'], 'claim': ['claim', 'travelpass'], 'vpn': ['vpn', 'vpn2']}
+             'car_vlc': ['car_vlc', 'car2'], 'claim': ['claim', 'travelpass'], 'vpn': ['vpn', 'vpn2'], 'pets': ['pets', 'pets2'], 'insurance': ['insurance2']}
 
 # ── тексты интерфейса ─────────────────────────────────────────────────────────────────────────
 UI = {
