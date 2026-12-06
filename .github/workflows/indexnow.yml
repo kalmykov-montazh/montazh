@@ -60,7 +60,7 @@ jobs:
             [ -z "$f" ] && continue
             p="${f#sait/}"
             case "/$p" in
-              */_*|/functions/*|/p/*|/go/*|/google*.html|*/404.html) continue ;;
+              */_*|/functions/*|/p/*|/go/*|/google*.html|/yandex_*.html|*/404.html) continue ;;
             esac
             p="${p%.html}"
             if [ "$p" = "index" ]; then p=""; elif [ "${p##*/}" = "index" ]; then p="${p%index}"; fi

@@ -343,7 +343,7 @@ def page_head(lang, title, desc, canon, alts, extra=''):
     _, links, _, _ = home_assets()
     import hashlib   # 28.11.2026: версия CSS по содержимому — новый стиль приходит сразу, без старого кэша
     links += f'<link rel="stylesheet" href="/intl.css?v={hashlib.md5((SITE / "intl.css").read_bytes()).hexdigest()[:8]}">'
-    return (f'<!doctype html>\n<html lang="{UI[lang]["html_lang"]}">\n<head>\n<meta charset="utf-8">\n'
+    return (f'<!doctype html>\n<html lang="{UI[lang]["html_lang"]}">\n<head>\n<meta charset="utf-8">\n<meta name="yandex-verification" content="e8fb6e7bd373e00e">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
             f'<title>{esc(title)}</title>\n<meta name="description" content="{esc(desc)}">\n'
             f'<link rel="canonical" href="{BASE}{canon}">\n{hreflang(alts)}\n'
