@@ -35,6 +35,21 @@ FEEDS = {
 # 06.12.2026: отдельная доска Фальяс — статьи всех языков, где в адресе или заголовке есть фальяс
 FALLAS = re.compile(r'fall|фальяс|фальяс|falles', re.I)
 SKIP = {'index'}
+# 06.12.2026: пины на наши платные гайды — ведут на главную своего языка, где блок «Наши гайды» стоит первым
+PRODUCTS = {
+    'es': [dict(slug='guia-alquilar-vivienda-espana', url=f'{BASE}/es/', date='2026-12-06',
+                title='Guía PDF: alquilar vivienda en España sin sorpresas',
+                desc='Qué comprobar antes de pagar: propietario, contrato, fianza, estafas, entrada y salida. Leyes de diciembre de 2026, contactos y checklist. 19 €')],
+    'en': [dict(slug='guide-renting-home-spain', url=f'{BASE}/en/', date='2026-12-06',
+                title='PDF guide: renting a home in Spain without nasty surprises',
+                desc='What to check before you pay: landlord, contract, deposit, scams, moving in and out. Spanish law as of December 2026, contacts and checklist. €19')],
+    'ru': [dict(slug='gaid-arenda-zhilya-v-ispanii', url=f'{BASE}/', date='2026-12-06',
+                title='Гайд: аренда жилья в Испании — что проверить до оплаты',
+                desc='Хозяин, договор, залог, мошенники, заезд и выезд. Законы декабря 2026, чек-лист. PDF 19 €'),
+           dict(slug='gaid-priehal-v-ispaniyu', url=f'{BASE}/', date='2026-12-06',
+                title='Гайд: приехал в Испанию — что делать по порядку',
+                desc='Защита, TIE, прописка, банк, школа, работа. Телефоны и адреса по городам. PDF 19 €')],
+}
 
 def meta(s, name, attr='name'):
     m = re.search(rf'<meta {attr}="{re.escape(name)}" content="([^"]*)"', s)
@@ -142,7 +157,7 @@ def build():
             it['slug'] = p.stem
             items.append(it)
         items.sort(key=lambda x: x['date'], reverse=True)
-        items = items[:LIMIT]
+        items = PRODUCTS.get(key, []) + items[:LIMIT]
         rows = []
         now = datetime.datetime.now(datetime.timezone.utc)
         for it in items:
