@@ -65,6 +65,9 @@ const A = {
   amigo: '📶 eSIM Amigo — интернет в поездке без роуминга',
   talkual: '🇬🇧 Английский онлайн с преподавателем — для взрослых в Испании',
   vosk: '🗿 Музей восковых фигур Барселоны — билеты онлайн',
+  // 06.12.2026: гайд «Фальяс 2027» 9 € (бот) и витрина Amazon «Первая квартира в Испании» (партнёрская)
+  fallasgaid: '🔥 Гайд «Фальяс 2027 в Валенсии»: что смотреть, когда и где жить — 9 €',
+  amazon: '🛒 Что купить в съёмную квартиру в Испании — подборка на Amazon (партнёрская ссылка)',
 };
 
 // Круг: поездки вперемешку с партнёрами, чтобы подряд не шло 5 прокатов машин
@@ -73,11 +76,13 @@ const ROTA_KEYS = [
   'transfer', 'vpn', 'bbva', 'aip', 'videogaid', 'ekskursii', 'fit2trip', 'mebel', 'bagazh', 'strahovka', 'priehal', 'audiogid', 'razbor', 'euroace', 'talkual', 'vio', 'oae',
   'economybookings', 'surfshark', 'arendagaid', 'remont', 'airalo', 'legalizaciya', 'tiqets', 'kondicionery', 'petgood', 'espanole', 'welcome', 'upravlenie',
   'sputnik', 'hidemy', 'videogaid', 'aviaapp', 'montazh', 'qeeq', 'esim', 'vosk', 'autoeurope', 'amigo', 'getrentacar',
+  'fallasgaid', 'amazon',
 ];
 export const ROTA = ROTA_KEYS.map(k => [k, A[k]]);
 
 // По теме: первое совпадение, которое не повторяет прошлую рекламу
 const TOPIC_NEWS = [
+  [/фальяс|фалья|fallas|falles|масклет|mascl/, 'fallasgaid'],
   [/(отмен|задерж)\S*.{0,15}(рейс|вылет)|забаст\S*.{0,40}(аэропорт|авиа|пилот|ryanair|vueling|iberia)/, 'kompensaciya'],
   [/ипотек|euribor|еврибор/, 'ipoteka'],
   [/растамож|украинск\S* номер|перерегистрац|покупк\S* (авто|машин)|купить (авто|машин)/, 'rastamozhka'],
@@ -94,6 +99,7 @@ const TOPIC_NEWS = [
   [/кондиционер|жар[аы]\b|зно[йя]/, 'kondicionery'],
   [/ремонт\S* (квартир|дом|жиль)|строител/, 'remont'],
   [/мебел|кухн/, 'mebel'],
+  [/сырост|плесен|отоплен|обогрев|осушител|холодно в квартир/, 'amazon'],
   [/эмират|оаэ|дуба[йе]/, 'oae'],
   [/учебн\S* виз|студенческ\S* виз|виз\S* (на |для )?учеб|поступ\S* в (вуз|университет)/, 'aip'],
   [/испанск\S* (язык|курс)|курс\S* испанск|учить испанск|языков\S* школ|школ\S* испанск|\bdele\b/, 'espanole'],
@@ -113,6 +119,7 @@ const TOPIC_NEWS = [
   [/отпуск|турист|туризм|отел|путешеств|праздник|пасх|рождеств|мост/, 'oteli'],
 ];
 const TOPIC_ECON = [
+  [/фальяс|fallas/, 'fallasgaid'],
   [/ипотек|euribor/, 'ipoteka'],
   [/легализац|происхожден\S* (денег|средств)|перевести деньги|перевод\S* денег/, 'legalizaciya'],
   [/налог|декларац|наследств|autónomo|автономо|irpf|hacienda|пособ|пенси/, 'yuristy'],
