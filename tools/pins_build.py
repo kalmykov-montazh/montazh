@@ -21,6 +21,10 @@ BASE = 'https://kalmykovgroup.com'
 FONT = str(ROOT / 'fonts' / 'montserrat-800.ttf')
 W, H = 1000, 1500
 LIMIT = 60
+# 06.12.2026: 3–5 картинок на статью (разные фото) — Pinterest любит свежие пины на ту же ссылку.
+# Вариант N появляется в ленте через STEP*N дней после статьи, чтобы пины шли постепенно, а не пачкой
+VARIANTS = 4
+STEP = 6
 
 FEEDS = {
     'ru': ('polezno', 'Kalmykov Group — гайды по жизни в Испании', 'ru'),
@@ -28,6 +32,8 @@ FEEDS = {
     'es': ('es/guias', 'Kalmykov Group — guías de viaje por España', 'es'),
     'news': ('novosti', 'Kalmykov Group — новости Испании', 'ru'),
 }
+# 06.12.2026: отдельная доска Фальяс — статьи всех языков, где в адресе или заголовке есть фальяс
+FALLAS = re.compile(r'fall|фальяс|фальяс|falles', re.I)
 SKIP = {'index'}
 
 def meta(s, name, attr='name'):
@@ -99,9 +105,33 @@ def make_pin(title, src, out):
     out.parent.mkdir(parents=True, exist_ok=True)
     im.save(out, 'JPEG', quality=74, optimize=True)
 
+def pin_row(key, it, v, pool, when):
+    name = it['slug'] + (f'-v{v + 1}' if v else '')
+    out = IMG / key / f"{name}.jpg"
+    if not out.exists():
+        src = None
+        if key == 'news' and not v:
+            c = SITE / 'novosti' / 'img' / f"{it['slug']}.jpg"
+            src = c if c.exists() else None
+        if src is None:
+            h = int(hashlib.md5((it['slug'] + str(v)).encode()).hexdigest(), 16)
+            src = pool[h % len(pool)]
+        try:
+            make_pin(it['title'], src, out)
+        except Exception as e:
+            print('картинка не вышла', name, str(e)[:80]); return None
+    img = f"{BASE}/pins/img/{key}/{name}.jpg"
+    link = f"{it['url']}?src=pin" + (f"&v={v + 1}" if v else '')
+    return (f"<item><title>{html.escape(it['title'])}</title><link>{html.escape(link)}</link>"
+            f"<guid isPermaLink=\"false\">{it['url']}#{v + 1}</guid><pubDate>{format_datetime(when)}</pubDate>"
+            f"<description>{html.escape(it['desc'])}</description>"
+            f"<enclosure url=\"{img}\" type=\"image/jpeg\" length=\"{out.stat().st_size}\"/>"
+            f"<media:content url=\"{img}\" medium=\"image\" type=\"image/jpeg\" width=\"{W}\" height=\"{H}\"/></item>")
+
 def build():
     OUT.mkdir(exist_ok=True)
     pool = photo_pool()
+    fallas = []
     for key, (path, ftitle, lang) in FEEDS.items():
         items = []
         for p in (SITE / path).glob('*.html'):
@@ -114,32 +144,28 @@ def build():
         items.sort(key=lambda x: x['date'], reverse=True)
         items = items[:LIMIT]
         rows = []
+        now = datetime.datetime.now(datetime.timezone.utc)
         for it in items:
-            out = IMG / key / f"{it['slug']}.jpg"
-            if not out.exists():
-                src = None
-                if key == 'news':
-                    c = SITE / 'novosti' / 'img' / f"{it['slug']}.jpg"
-                    src = c if c.exists() else None
-                if src is None:
-                    h = int(hashlib.md5(it['slug'].encode()).hexdigest(), 16)
-                    src = pool[h % len(pool)]
-                try:
-                    make_pin(it['title'], src, out)
-                except Exception as e:
-                    print('картинка не вышла', it['slug'], str(e)[:80]); continue
-            img = f"{BASE}/pins/img/{key}/{it['slug']}.jpg"
-            pub = format_datetime(to_dt(it['date']))
-            rows.append(f"<item><title>{html.escape(it['title'])}</title><link>{it['url']}?src=pin</link>"
-                        f"<guid isPermaLink=\"false\">{it['url']}</guid><pubDate>{pub}</pubDate>"
-                        f"<description>{html.escape(it['desc'])}</description>"
-                        f"<enclosure url=\"{img}\" type=\"image/jpeg\" length=\"{out.stat().st_size}\"/>"
-                        f"<media:content url=\"{img}\" medium=\"image\" type=\"image/jpeg\" width=\"{W}\" height=\"{H}\"/></item>")
+            dt = to_dt(it['date'])
+            nv = VARIANTS if key != 'news' else 1
+            for v in range(nv):
+                if v and now < dt + datetime.timedelta(days=STEP * v):
+                    continue
+                r = pin_row(key, it, v, pool, dt + datetime.timedelta(days=STEP * v))
+                if r: rows.append(r)
         xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">'
                f'<channel><title>{html.escape(ftitle)}</title><link>{BASE}/</link><description>{html.escape(ftitle)}</description>'
                f'<language>{lang}</language>' + ''.join(rows) + '</channel></rss>\n')
         (OUT / f'rss-{key}.xml').write_text(xml, encoding='utf-8')
         print(key, len(rows))
+        if key != 'news':
+            fallas.extend((key, it) for it in items if FALLAS.search(it['slug'] + ' ' + it['title']))
+    rows = [r for key, it in fallas for r in [pin_row(key, it, 0, pool, to_dt(it['date']))] if r]
+    xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">'
+           f'<channel><title>Fallas 2027 Valencia — Kalmykov Group</title><link>{BASE}/</link><description>Fallas 2027 Valencia</description>'
+           '<language>en</language>' + ''.join(r.replace('</guid>', '-fallas</guid>') for r in rows) + '</channel></rss>\n')
+    (OUT / 'rss-fallas.xml').write_text(xml, encoding='utf-8')
+    print('fallas', len(rows))
 
 if __name__ == '__main__':
     build()
