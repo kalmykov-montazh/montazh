@@ -116,6 +116,12 @@ def partners(lang):
         # 01.12.2026: Omio (поезда и автобусы, 6%, кука 30 дн.) — проекты EN 605856 / ES 605857, cta: trains
         'trains': ('Omio', 'https://omio.tpk.ro/' + ('scakTqoP' if en else 'qltNwyWX'),
                    'Trains and buses across Spain and Europe in one search' if en else 'Trenes y autobuses por España y Europa en una sola búsqueda'),
+        # 06.12.2026: VPN (CJ) — NordVPN 40 %, Surfshark 40 %
+        'vpn': ('NordVPN', 'https://www.tkqlhce.com/click-101952002-15545954',
+                'Use your home banking, streaming and sites from Spain, and stay safe on public Wi-Fi' if en else
+                'Usa la banca, las plataformas y las webs de tu país desde fuera, y navega seguro en wifi pública'),
+        'vpn2': ('Surfshark', 'https://www.dpbolvw.net/click-101952002-15438560',
+                 'Cheaper VPN, one plan for every device in the family' if en else 'VPN más barata, una suscripción para todos los dispositivos de la familia'),
         'car2': ('Economybookings', 'https://economybookings.tpk.ro/P0O35S8l',
                  'Another car rental comparison, airports and cities' if en else 'Otro comparador de alquiler de coches, aeropuertos y ciudades'),
     }
@@ -182,7 +188,7 @@ def travelpass_promo():
     return n
 
 CTA_ALIAS = {'hotels': ['booking', 'hotels'], 'tours': ['tours', 'tours2'], 'esim': ['simbye', 'esim', 'esim2'], 'transfer': ['transfer', 'pickup'], 'car': ['car', 'car2'],
-             'car_vlc': ['car_vlc', 'car2'], 'claim': ['claim', 'travelpass']}
+             'car_vlc': ['car_vlc', 'car2'], 'claim': ['claim', 'travelpass'], 'vpn': ['vpn', 'vpn2']}
 
 # ── тексты интерфейса ─────────────────────────────────────────────────────────────────────────
 UI = {
