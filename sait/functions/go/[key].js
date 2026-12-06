@@ -27,6 +27,13 @@ const SERVICES = {
   yuristy: 'https://kalmykovgroup.com/yuristy/',   // 26.11.2026: юристы-партнёры (Алина, ProSpain)
   poezdki: 'https://kalmykovgroup.com/poezdki/',
   // 28.11.2026: Simbye eSIM через Awin (20%, промокод KALMYKOV −15%, засчитывается и без клика), HelloSafe — страховка в поездку (Awin)
+  // 06.12.2026: Addrevenue (канал сайта 3472925, работают на всех языках): питомцы, страховка в поездку, eSIM, английский онлайн, музей восковых фигур Барселоны
+  petplan: 'https://addrevenue.io/t?a=986089&c=3472925&l=561',
+  petgood: 'https://addrevenue.io/t?a=985509&c=3472925',
+  fit2trip: 'https://addrevenue.io/t?a=987640&c=3472925',
+  amigo: 'https://addrevenue.io/t?a=987928&c=3472925',
+  talkual: 'https://addrevenue.io/t?a=987553&c=3472925',
+  vosk: 'https://addrevenue.io/t?a=987700&c=3472925',
   // 06.12.2026: VPN через CJ (одобрены сразу): NordVPN 40%, Surfshark 40%, HideMy.name 25% с продажи. /go/vpn — основной (NordVPN)
   vpn: 'https://www.tkqlhce.com/click-101952002-15545954',
   nordvpn: 'https://www.tkqlhce.com/click-101952002-15545954',

@@ -58,14 +58,21 @@ const A = {
   vpn: '🔐 VPN NordVPN: свои сайты, банк и ТВ из Испании, защита в кафе и аэропорту',
   surfshark: '🛡 VPN Surfshark: одна подписка на все телефоны и ноутбуки семьи',
   hidemy: '🕶 VPN HideMy.name: сайт и поддержка на русском',
+  // 06.12.2026: Addrevenue
+  petplan: '🐶 Страховка для собаки или кошки в Испании — лечение и ответственность',
+  petgood: '🦴 Корм, лакомства и всё для питомца с доставкой по Испании',
+  fit2trip: '🧳 Страховка в поездку онлайн — оформляется за пару минут',
+  amigo: '📶 eSIM Amigo — интернет в поездке без роуминга',
+  talkual: '🇬🇧 Английский онлайн с преподавателем — для взрослых в Испании',
+  vosk: '🗿 Музей восковых фигур Барселоны — билеты онлайн',
 };
 
 // Круг: поездки вперемешку с партнёрами, чтобы подряд не шло 5 прокатов машин
 const ROTA_KEYS = [
-  'avto', 'ipoteka', 'priehal', 'bilety', 'cheklist', 'oteli', 'rastamozhka', 'arendagaid', 'simbye', 'yuristy', 'espanole', 'muzei', 'investory',
-  'transfer', 'vpn', 'bbva', 'aip', 'videogaid', 'ekskursii', 'mebel', 'bagazh', 'strahovka', 'priehal', 'audiogid', 'razbor', 'euroace', 'vio', 'oae',
-  'economybookings', 'surfshark', 'arendagaid', 'remont', 'airalo', 'legalizaciya', 'tiqets', 'kondicionery', 'espanole', 'welcome', 'upravlenie',
-  'sputnik', 'hidemy', 'videogaid', 'aviaapp', 'montazh', 'qeeq', 'esim', 'autoeurope', 'getrentacar',
+  'avto', 'ipoteka', 'priehal', 'petplan', 'bilety', 'cheklist', 'oteli', 'rastamozhka', 'arendagaid', 'simbye', 'yuristy', 'espanole', 'muzei', 'investory',
+  'transfer', 'vpn', 'bbva', 'aip', 'videogaid', 'ekskursii', 'fit2trip', 'mebel', 'bagazh', 'strahovka', 'priehal', 'audiogid', 'razbor', 'euroace', 'talkual', 'vio', 'oae',
+  'economybookings', 'surfshark', 'arendagaid', 'remont', 'airalo', 'legalizaciya', 'tiqets', 'kondicionery', 'petgood', 'espanole', 'welcome', 'upravlenie',
+  'sputnik', 'hidemy', 'videogaid', 'aviaapp', 'montazh', 'qeeq', 'esim', 'vosk', 'autoeurope', 'amigo', 'getrentacar',
 ];
 export const ROTA = ROTA_KEYS.map(k => [k, A[k]]);
 
@@ -93,6 +100,10 @@ const TOPIC_NEWS = [
   [/испанск\S* (язык|курс)|курс\S* испанск|учить испанск|языков\S* школ|\bdele\b/, 'euroace'],
   [/\bvpn\b|\bвпн\b|блокир\S* (сайт|доступ|приложен)|wi-?fi|вайфай|кибератак|хакер|утечк\S* данных/, 'vpn'],
   [/монтаж|блогер|tiktok|тикток|youtube|ютуб|instagram|инстаграм|соцсет/, 'montazh'],
+  [/собак|кошк|питом|ветеринар|животн|\bпс[ауо]\b/, 'petplan'],
+  [/собак|кошк|питом|корм/, 'petgood'],
+  [/английск/, 'talkual'],
+  [/страхов\S* (в поездк|путешеств|для визы)|шенген/, 'fit2trip'],
   [/страхов/, 'strahovka'],
   [/рейс|самол[её]т|аэропорт|авиа|лоукост|ryanair|vueling|iberia|wizz/, 'bilety'],
   [/машин|авто|водител|дтп|\bdgt\b|прав[ао]? |бензин|трасс|itv|парков/, 'avto'],
@@ -109,6 +120,7 @@ const TOPIC_ECON = [
   [/окупас|торг(и|ах|ов)\b|аукцион|инвестор|цен\S* (на )?жиль|покупк\S* жиль|недвижим/, 'investory'],
   [/аренд|залог|хозяин|арендатор/, 'cheklist'],
   [/аренд|залог|хозяин|арендатор/, 'arendagaid'],
+  [/собак|кошк|питом|ветеринар/, 'petplan'],
   [/страхов/, 'strahovka'],
   [/кондиционер/, 'kondicionery'],
   [/бензин|дизел|топлив|машин|авто|itv|dgt/, 'avto'],

@@ -173,7 +173,10 @@ def schools(lang):
     cards = ''.join(f'<a class="shkc" href="{base}{k}/?src=main"><b>{n}</b><span>{d}</span><i>{c}</i><em>{x["shk_req"]} {n.split()[0]} →</em></a>' for k, n, d, c in x['shk'])
     return (f'<section class="shk" aria-labelledby="h-shk"><div class="kg-sh"><div><p class="kg-eye">{x["shk_eye"]}</p><h2 id="h-shk">{x["shk_h"]}</h2>'
             f'<p class="shks">{x["shk_s"]}</p></div></div><div class="shkw">{cards}'
-            f'<a class="shkb" href="{base}?src=main">{x["shk_b"]}<small>{x["shk_bs"]}</small></a></div></section>')
+            f'<a class="shkb" href="{base}?src=main">{x["shk_b"]}<small>{x["shk_bs"]}</small></a></div>'
+            # 06.12.2026: английский онлайн (Talkual, Addrevenue) — только на испанской
+            + ('<p class="shks" style="margin-top:14px">¿Prefieres mejorar tu inglés? <a href="https://addrevenue.io/t?a=987553&amp;c=3472925" target="_blank" rel="sponsored noopener" style="font-weight:700">Clases de inglés online con profesor — Talkual →</a></p>' if lang == 'es' else '')
+            + '</section>')
 
 
 def specialists(lang, ib):
