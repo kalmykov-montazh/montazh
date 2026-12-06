@@ -19,14 +19,16 @@ TRIP_X = {
         'Камера хранения': 'Luggage storage', 'Оставить чемодан в городе на пару часов': 'Leave your suitcase in town for a few hours',
         'Сравнить цену отеля': 'Compare hotel prices', 'Где тот же отель дешевле': 'Find the same hotel for less',
         'Аудиогид по городу': 'City audio guide', 'Гуляете сами, рассказ в наушниках': 'Explore on your own with a story in your headphones',
-        'Куда дёшево из Валенсии': 'Cheap flights from Valencia'},
+        'Куда дёшево из Валенсии': 'Cheap flights from Valencia',
+        'Свои сайты, банк и ТВ из Испании': 'Your home banking, sites and TV from abroad'},
  'es': {'Путешествия': 'Viajes', 'Полезные сервисы для поездок': 'Servicios útiles para viajar',
         'Билеты, отели, машины, трансферы, eSIM и экскурсии. Цена как на сайте самого сервиса': 'Vuelos, hoteles, coches, traslados, eSIM y excursiones. El mismo precio que en la web del servicio',
         'Музеи без очереди': 'Museos sin colas', 'Билеты на достопримечательности': 'Entradas a los principales monumentos',
         'Камера хранения': 'Consigna de equipaje', 'Оставить чемодан в городе на пару часов': 'Deja la maleta en la ciudad unas horas',
         'Сравнить цену отеля': 'Comparar precios de hotel', 'Где тот же отель дешевле': 'Dónde sale más barato el mismo hotel',
         'Аудиогид по городу': 'Audioguía de la ciudad', 'Гуляете сами, рассказ в наушниках': 'Pasea a tu aire con la historia en los auriculares',
-        'Куда дёшево из Валенсии': 'Vuelos baratos desde Valencia'},
+        'Куда дёшево из Валенсии': 'Vuelos baratos desde Valencia',
+        'Свои сайты, банк и ТВ из Испании': 'Tu banca, tus webs y tu TV desde fuera'},
 }
 
 TX = {
@@ -135,9 +137,6 @@ def trip(lang, ru, ib):
         fire(bk[1], 'photo-1566073771259-6a8506099945', esc(bk[0]), 'Hotels and apartments, free cancellation' if en else 'Hoteles y apartamentos, cancelación gratis'),
         fire('https://omio.tpk.ro/' + ('scakTqoP' if en else 'qltNwyWX'), 'photo-1544620347-c4fd4a3d5957',
              'Trains &amp; buses' if en else 'Trenes y autobuses', 'Omio — rail and coach across Spain' if en else 'Omio — tren y bus por España'),
-        # 06.12.2026 (видно сразу, Евгений 17:11 «не вижу»): VPN через CJ (NordVPN 40 %) — для экспатов и туристов: свои сайты, банк, ТВ, защита в Wi-Fi
-        fire('https://www.tkqlhce.com/click-101952002-15545954', 'photo-1563986768609-322da13575f3',
-             'VPN for travel' if en else 'VPN para viajar', 'NordVPN — your home sites and TV abroad, safe on public Wi-Fi' if en else 'NordVPN — tus webs y tu TV desde fuera, seguro en wifi pública'),
         fire('https://tripadvisor.tpk.ro/' + ('nOfuRelA' if en else 'I3ix07fc'), 'photo-1539037116277-4db20889f2d4',
              'Things to do' if en else 'Qué hacer', 'Tripadvisor — top-rated activities' if en else 'Tripadvisor — actividades mejor valoradas'),
         fire(gc[1], 'photo-1583422409516-2895a77efded', 'Barcelona city pass' if en else 'Pase de Barcelona',
@@ -148,7 +147,7 @@ def trip(lang, ru, ib):
              'Flight + hotel' if en else 'Vuelo + hotel', 'Expedia — package deals' if en else 'Expedia — paquetes de viaje'),
     ])
     # Booking и поезда — сразу после машины, остальное — в конец подборки
-    head, tail = extra.split('\n', 3)[:3], extra.split('\n', 3)[3]
+    head, tail = extra.split('\n', 2)[:2], extra.split('\n', 2)[2]
     b = re.sub(r'(<a href="https://www\.discovercars\.com[^"]*"[^>]*><span class="fire".*?</a>\n)', lambda mm: mm.group(1) + '\n'.join(head) + '\n', b, count=1, flags=re.S)
     i = b.index('</div><div class="hub"')
     b = b[:i] + tail + b[i:]
