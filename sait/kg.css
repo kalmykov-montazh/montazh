@@ -731,3 +731,6 @@ dialog .go{margin-top:18px;width:100%}
   .who h1{font-size:19px}
   .kg-top .langsw a{min-width:26px;padding:0 4px}
 }
+/* 06.12.2026: кнопка каталога специалистов под рядом избранных */
+a.trip-all.spec-all{margin-top:14px}
+.pz .kg-sh{align-items:flex-end}
