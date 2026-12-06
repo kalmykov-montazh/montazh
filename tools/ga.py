@@ -13,10 +13,10 @@ SKIP = {'tg-test', 'montazh'}
 MARK = '<!-- GA4 26.11.2026 -->'
 
 TXT = {
-    'ru': ('Сайт использует cookie Google Analytics, чтобы понимать, откуда приходят посетители', 'Принять', 'Отклонить', 'Подробнее'),
-    'uk': ('Сайт використовує cookie Google Analytics, щоб розуміти, звідки приходять відвідувачі', 'Прийняти', 'Відхилити', 'Докладніше'),
-    'en': ('We use Google Analytics cookies to understand where our visitors come from', 'Accept', 'Decline', 'Details'),
-    'es': ('Usamos cookies de Google Analytics para saber de dónde vienen nuestros visitantes', 'Aceptar', 'Rechazar', 'Más info'),
+    'ru': ('Сайт использует cookie Google Analytics и партнёрских ссылок, чтобы понимать, откуда приходят посетители', 'Принять', 'Отклонить', 'Подробнее'),
+    'uk': ('Сайт використовує cookie Google Analytics і партнерських посилань, щоб розуміти, звідки приходять відвідувачі', 'Прийняти', 'Відхилити', 'Докладніше'),
+    'en': ('We use Google Analytics and affiliate-link cookies to understand where our visitors come from', 'Accept', 'Decline', 'Details'),
+    'es': ('Usamos cookies de Google Analytics y de enlaces de afiliados para saber de dónde vienen nuestros visitantes', 'Aceptar', 'Rechazar', 'Más info'),
 }
 
 
