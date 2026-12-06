@@ -126,33 +126,39 @@ a.kg-topwa svg{width:18px;height:18px;fill:currentColor}
 .esim-pill b{color:var(--navy);background:var(--gold);border-radius:6px;padding:3px 6px;font-weight:800}
 .esim-pill:hover{background:rgba(11,22,43,.65)}
 
-/* 5.3 Профиль основателя: одна строка — фото, имя, соцсети */
+/* 5.3 Профиль основателя + соцсети: три зоны — профиль ~28 %, Telegram ~40 %, видео-соцсети ~32 % */
 .profile{position:relative;z-index:4;margin:14px 0 0;background:#fff;border:1px solid var(--border);border-radius:var(--r-lg);box-shadow:var(--sh-1);
-  padding:14px 18px;display:grid;grid-template-columns:auto minmax(220px,auto) minmax(0,1fr);column-gap:18px;align-items:center}
-.avatar{width:72px;height:72px;border-radius:50%;object-fit:cover;display:block;background:var(--navy);border:3px solid #fff;box-shadow:0 0 0 1px var(--gold),0 6px 16px rgba(16,31,59,.14)}
+  padding:18px 20px;display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,2.55fr);column-gap:18px;align-items:center}
+.avatar{width:92px;height:92px;border-radius:50%;object-fit:cover;display:block;background:var(--navy);border:3px solid #fff;box-shadow:0 0 0 2px var(--gold),0 8px 20px rgba(16,31,59,.16)}
 .who{min-width:0}
-.who h1{margin:0;font-size:22px;line-height:1.2}
-.path{margin:4px 0 0;color:var(--text-2);font-size:14px}
+.who h1{margin:0;font-size:23px;line-height:1.2}
+.path{margin:5px 0 0;color:var(--text-2);font-size:14px;line-height:1.45}
 .path .brand{color:var(--navy);font-weight:800}
-.subs{display:inline-block;margin:8px 0 0;padding:4px 10px;border-radius:999px;background:var(--gold-soft);color:var(--navy);font-size:12.5px;font-weight:500}
-.subs::before{content:"";display:inline-block;vertical-align:middle;margin:-2px 7px 0 0;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.subs{display:inline-block;margin:10px 0 0;padding:6px 12px;border-radius:999px;background:var(--gold-soft);color:var(--navy);font-size:13px;font-weight:600}
+.subs::before{content:"";display:inline-block;vertical-align:middle;margin:-2px 7px 0 0;width:7px;height:7px;border-radius:50%;background:var(--gold)}
 .subs b{font-weight:800}
-/* соцсети — горизонтальные прямоугольники: значок + название */
-.soc2{min-width:0;padding-left:18px;border-left:1px solid var(--border)}
-.soc2 h3{margin:0 0 8px;font:700 11px/1.2 var(--font);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.soc2 .row{display:flex;flex-wrap:wrap;gap:8px}
-.soc2 a{display:inline-flex;flex-direction:row;align-items:center;gap:8px;min-width:0;max-width:220px;height:42px;padding:0 12px 0 5px;border-radius:10px;border:1px solid var(--border);background:#FAFBFC;
+.soc2{min-width:0;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px;padding-left:18px;border-left:1px solid var(--border)}
+.soc2>div{min-width:0}
+.soc2 h3{margin:0 0 8px;font:800 11px/1.2 var(--font);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.soc2 .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.soc2 a{display:flex;align-items:center;gap:10px;min-width:0;height:58px;padding:0 12px 0 9px;border-radius:12px;border:1px solid var(--border);background:#FAFBFC;
   color:var(--text);text-decoration:none;transition:background .2s,border-color .2s,box-shadow .2s,transform .2s var(--ease)}
 .soc2 a:hover{background:#fff;border-color:#CED6E2;box-shadow:var(--sh-1);transform:translateY(-1px)}
-.soc2 .av{flex:none;position:relative;width:32px;height:32px;border-radius:8px;display:grid;place-items:center;background:var(--c);color:#fff}
+.soc2 .av{flex:none;position:relative;width:40px;height:40px;border-radius:10px;display:grid;place-items:center;background:var(--c);color:#fff}
 .soc2 .av img{width:100%;height:100%;border-radius:inherit;object-fit:cover;display:block}
-.soc2 .av svg{width:58%;height:58%;fill:#fff}
-.soc2 a[data-k=ig] .av{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fd5949 45%,#d6249f 60%,#285aeb 90%)}
-.soc2 .av .tgb{position:absolute;right:-4px;bottom:-4px;width:15px;height:15px;border-radius:50%;background:#229ed9;border:2px solid #fff;display:grid;place-items:center}
-.soc2 .av .tgb svg{width:7px;height:7px}
+.soc2 .av svg{width:56%;height:56%;fill:#fff}
+.soc2 .av .tgb{position:absolute;right:-4px;bottom:-4px;width:16px;height:16px;border-radius:50%;background:#229ed9;border:2px solid #fff;display:grid;place-items:center}
+.soc2 .av .tgb svg{width:8px;height:8px}
 .soc2 a>span{min-width:0;display:block}
-.soc2 b{display:block;font-size:13px;line-height:1.2;font-weight:700;color:var(--navy);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.soc2 small{display:none}
+.soc2 b{display:block;font-size:13.5px;line-height:1.25;font-weight:700;color:var(--navy);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.soc2 small{display:block;font-size:11.5px;line-height:1.3;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
+/* видео-соцсети — плашки в фирменных цветах */
+.soc2 .soc-so a{height:54px;border:0;background:var(--c);color:#fff}
+.soc2 .soc-so a[data-k=ig]{background:linear-gradient(100deg,#F58529 0%,#DD2A7B 45%,#8134AF 75%,#515BD4 100%)}
+.soc2 .soc-so a:hover{filter:brightness(1.06);box-shadow:0 8px 18px rgba(16,31,59,.16)}
+.soc2 .soc-so .av,.soc2 .soc-so a[data-k=ig] .av{width:32px;height:32px;border-radius:8px;background:rgba(255,255,255,.18)}
+.soc2 .soc-so b{color:#fff;font-size:14.5px}
+.soc2 .soc-so small{color:rgba(255,255,255,.85)}
 
 /* 5.4 Сезонная открытка в Hero — маленькая плашка, только в праздники (скрипт праздников v2) */
 .fcard{position:absolute;right:16px;bottom:16px;z-index:3;display:flex;align-items:center;gap:10px;max-width:360px;padding:9px 14px;border-radius:12px;
@@ -182,29 +188,42 @@ a.kg-topwa svg{width:18px;height:18px;fill:currentColor}
 .kg-ev-btn:hover i{transform:translateX(3px)}
 
 /* ---------- 7. Уровень 1 — собственные продукты и услуги Kalmykov Group ---------- */
-/* 7.1 Наши гайды — цифровые товары; сетка растёт сама: 3, 4, 6, 10 карточек */
+/* 7.1 Наши гайды — витрина цифровых товаров; сетка растёт сама: 3, 4, 6, 10 карточек */
 .ng{margin:0}
-.ng .kg-sh{margin-bottom:12px}
-.ngw{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:14px}
-.ngc{position:relative;display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;align-items:stretch;padding:14px;border-radius:var(--r-lg);background:#fff;border:1px solid var(--border);box-shadow:var(--sh-1);
+.ng .kg-sh{position:relative;overflow:hidden;margin:0 0 14px;padding:22px 26px;min-height:118px;border-radius:var(--r-lg);border:1px solid var(--border);box-shadow:var(--sh-1);
+  background:linear-gradient(90deg,#fff 0,#fff 42%,rgba(255,255,255,.55) 62%,rgba(255,255,255,0) 82%),url(/cover.jpg) right 62%/62% auto no-repeat,#fff}
+.ng .kg-sh::after{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--navy),var(--gold) 60%,transparent)}
+.ng .kg-sh h2{font-size:clamp(24px,2.2vw,30px)}
+.ngw{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:14px}
+.ngc{position:relative;display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;align-items:stretch;min-height:244px;padding:20px;border-radius:16px;background:#fff;border:1px solid #E3E8F0;box-shadow:var(--sh-1);
   color:var(--text);text-decoration:none;transition:transform .25s var(--ease),box-shadow .25s var(--ease),border-color .25s}
 .ngc:hover{transform:translateY(-2px);box-shadow:var(--sh-2);border-color:#D5DCE6}
-.ngb{position:relative;overflow:hidden;min-height:136px;border-radius:8px 12px 12px 8px;padding:14px 12px 12px 16px;color:#fff;font:800 12px/1.2 var(--font);letter-spacing:.04em;
-  box-shadow:inset 5px 0 0 rgba(0,0,0,.18),0 8px 18px rgba(16,31,59,.18);display:flex;flex-direction:column;justify-content:flex-start}
-.ngb::after{content:"Kalmykov Group";position:absolute;left:16px;bottom:10px;font:700 8.5px/1 var(--font);letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
-.ngb1{background:linear-gradient(160deg,#16294A,#0B162B)}
-.ngb2{background:linear-gradient(160deg,#1E4A6E,#102A44)}
-.ngb3{background:linear-gradient(160deg,#5A3A22,#2E1D10)}
-.ngc>div:last-child{display:flex;flex-direction:column;min-width:0}
-.ngc h3{margin:0 0 6px;font-size:17px;line-height:1.3;font-weight:800;color:var(--navy)}
-.ngc p{margin:0 0 12px;font-size:13.5px;line-height:1.5;color:var(--text-2)}
+/* книга в 3D: обложка, корешок, обрез страниц */
+.ngbk{display:grid;place-items:center;perspective:900px}
+.ngb{position:relative;width:124px;height:184px;padding:16px 12px 12px 18px;border-radius:3px 7px 7px 3px;color:#fff;display:flex;flex-direction:column;overflow:hidden;
+  transform:rotateY(-24deg) rotateX(3deg);transform-origin:left center;transition:transform .35s var(--ease);
+  box-shadow:inset 5px 0 0 rgba(0,0,0,.28),inset 7px 0 8px rgba(255,255,255,.06),3px 3px 0 -1px #F4EFE3,5px 5px 0 -1px #E2DBCB,7px 7px 0 -1px #F4EFE3,9px 9px 0 -1px #D9D1BF,16px 20px 26px rgba(16,31,59,.30)}
+.ngb::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,rgba(255,255,255,.18) 0,rgba(255,255,255,0) 38%)}
+.ngc:hover .ngb{transform:rotateY(-14deg) rotateX(2deg)}
+.ngb small{font:800 8.5px/1 var(--font);letter-spacing:.16em;color:var(--gold)}
+.ngb b{margin-top:12px;font:800 16px/1.14 var(--font);letter-spacing:-.01em}
+.ngb .ngl{display:block;width:26px;height:2px;margin-top:10px;background:var(--gold)}
+.ngb svg{width:62px;height:40px;margin-top:auto;fill:none;stroke:var(--gold);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+.ngb em{margin-top:8px;font:700 8px/1.2 var(--font);letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.75);font-style:normal}
+.ngb1{background:linear-gradient(160deg,#1B3153,#0B162B)}
+.ngb2{background:linear-gradient(160deg,#1E5A6E,#0E2E3C)}
+.ngb3{background:linear-gradient(160deg,#6B4426,#2E1D10)}
+.ngc>div:last-child{display:flex;flex-direction:column;min-width:0;padding-top:2px}
+.ngt{align-self:flex-start;margin-bottom:8px;padding:4px 9px;border-radius:7px;background:var(--gold-soft);color:var(--gold-ink);font:800 10.5px/1 var(--font);letter-spacing:.1em;text-transform:uppercase}
+.ngc h3{margin:0 0 6px;font-size:17.5px;line-height:1.3;font-weight:700;color:var(--navy)}
+.ngc p{margin:0 0 14px;font-size:13.5px;line-height:1.5;color:var(--text-2)}
 .ngr{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.ngp{font:800 24px/1 var(--font);color:var(--navy);letter-spacing:-.02em}
-.ngk{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:10px;background:var(--navy);color:#fff;font:700 14px/1 var(--font);transition:background .2s}
+.ngp{font:800 26px/1 var(--font);color:var(--navy);letter-spacing:-.02em;white-space:nowrap}
+.ngk{display:inline-flex;align-items:center;height:43px;padding:0 16px;border-radius:11px;background:var(--navy);color:#fff;font:700 14px/1 var(--font);white-space:nowrap;transition:background .2s}
 .ngc:hover .ngk{background:var(--navy-2)}
 .ngk.soon{background:var(--gold-soft);color:var(--gold-ink)}
 .ngc:hover .ngk.soon{background:#F1E1BA}
-.ngs{margin:0;color:var(--text-2);font-size:14.5px}
+.ngs{margin:4px 0 0;color:var(--text-2);font-size:14.5px}
 
 /* 7.2 Разбор договора (консультация) + бесплатный чек-лист */
 .toprow{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:14px;align-items:stretch}
@@ -272,7 +291,7 @@ a.rztg svg{width:16px;height:16px;fill:#229ed9}
 /* ряд 1: юристы на две колонки + страхование третьей карточкой справа */
 .pzrow{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:14px;align-items:stretch;margin:0 0 14px}
 /* ряд 2 и дальше: остальные партнёры, сетка перестраивается сама при любом количестве */
-.spg{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;grid-auto-rows:auto;align-items:start}
+.spg{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;grid-auto-rows:auto;align-items:stretch}
 
 /* Тип A+ — флагман: юридическая компания */
 .lw{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:22px;row-gap:0;align-content:start;
@@ -347,7 +366,8 @@ a.allsv:hover .arr{transform:translateX(3px)}
 .hp .hi{flex:none;width:36px;height:36px;border-radius:10px;background:var(--navy) center/cover no-repeat}
 .hp .ht{display:block;font-size:16px;font-weight:800;color:var(--navy);line-height:1.2}
 .hp .ht small{display:block;margin-top:3px;font-size:12.5px;font-weight:500;color:var(--text-2)}
-.carf{position:relative;display:flex;flex-direction:column;gap:10px;margin:0}
+.carf{position:relative;display:flex;flex-direction:column;gap:10px;margin:0;flex:1 1 auto}
+.carf button{margin-top:auto!important;height:46px}
 .carf .r2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .carf .r3{display:grid;grid-template-columns:1fr 1fr .7fr;gap:8px}
 .carf label{display:flex;flex-direction:column;gap:6px;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);min-width:0}
@@ -357,7 +377,7 @@ a.allsv:hover .arr{transform:translateX(3px)}
 .carf input:focus,.carf select:focus{outline:none;border-color:var(--gold);background:#fff;box-shadow:0 0 0 3px rgba(214,177,92,.22)}
 .carf button{width:100%;margin-top:2px;border:0}
 .carf button::after{display:none}
-.hp .ticks{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.hp .ticks{min-height:84px;list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
 .carf .ticks.carin{margin:0}
 .ticks li{position:relative;padding-left:22px;font-size:13px;line-height:1.4;color:var(--text-2)}
 .ticks li::before{content:"";position:absolute;left:2px;top:5px;width:10px;height:6px;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(-45deg)}
@@ -394,13 +414,13 @@ a.trip-all::after{content:"→";flex:none;width:42px;height:42px;border-radius:5
 .esim-pop small{font-size:11px;color:var(--muted)}
 
 /* ---------- 10. Видео ---------- */
-.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.vgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .yt{position:relative;display:flex;flex-direction:column;border:1px solid var(--border);padding:0;margin:0;border-radius:var(--r-lg);overflow:hidden;background:#fff;cursor:pointer;font:inherit;text-align:left;box-shadow:var(--sh-1);transition:transform .25s var(--ease),box-shadow .25s}
 .yt:hover{transform:translateY(-3px);box-shadow:var(--sh-2)}
 .yt img{width:100%;aspect-ratio:16/9;height:auto;object-fit:cover;display:block;transition:transform .5s var(--ease)}
 .yt:hover img{transform:scale(1.04)}
 
-.yt b{display:block;padding:12px 14px 14px;color:var(--navy);font-size:15px;font-weight:700;line-height:1.35}
+.yt b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;padding:12px 14px 14px;color:var(--navy);font-size:15px;font-weight:700;line-height:1.35}
 .yt .play{position:absolute;left:14px;top:14px;z-index:2;width:44px;height:44px;margin:0;border-radius:50%;background:rgba(255,255,255,.92);box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .2s}
 .yt .play::after{content:"";position:absolute;left:17px;top:13px;border-left:13px solid var(--navy);border-top:9px solid transparent;border-bottom:9px solid transparent}
 .yt:hover .play{transform:scale(1.08)}
@@ -562,7 +582,7 @@ dialog .go{margin-top:18px;width:100%}
    ===================================================================== */
 @media (max-width:1279px){
   .profile{grid-template-columns:auto minmax(0,1fr)}
-  .soc2{grid-column:1/-1;margin-top:12px;padding:12px 0 0;border-left:0;border-top:1px solid var(--border)}
+  .soc2{grid-column:1/-1;margin-top:14px;padding:14px 0 0;border-left:0;border-top:1px solid var(--border)}
   .hub-g{grid-template-columns:repeat(2,minmax(0,1fr))}
   .pzrow{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
   .lw{grid-template-columns:1fr;grid-template-areas:"k" "f" "s" "h" "ch" "tr" "lg" "b" "or" "all"}
@@ -592,9 +612,8 @@ dialog .go{margin-top:18px;width:100%}
   .hub-g{grid-template-columns:1fr}
   .hp{display:none}
   .hp.on{display:flex;animation:kgIn .35s var(--ease)}
-  .vgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:6px;scrollbar-width:none}
-  .vgrid::-webkit-scrollbar{display:none}
-  .vgrid .yt{flex:0 0 46%;scroll-snap-align:start}
+  .hp .ticks{min-height:0}
+  .vgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .kg-duo{grid-template-columns:1fr}
   .partners{grid-template-columns:1fr;grid-template-areas:"h" "l" "s" "b"}
   .kg-reads{grid-template-columns:1fr}
@@ -620,10 +639,18 @@ dialog .go{margin-top:18px;width:100%}
   .avatar{width:60px;height:60px}
   .who h1{font-size:20px}
   .path{font-size:13px}
-  .soc2{margin-top:10px}
-  .soc2 .row{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -14px;padding:0 14px 2px}
-  .soc2 .row::-webkit-scrollbar{display:none}
-  .soc2 a{flex:none;scroll-snap-align:start;max-width:200px}
+  .avatar{width:76px;height:76px}
+  .soc2{grid-template-columns:1fr;gap:12px;margin-top:12px;padding-top:12px}
+  /* Telegram — вертикальный список; видео-соцсети — 2×2 */
+  .soc2>div:first-child .row{grid-template-columns:1fr;gap:6px}
+  .soc2>div:first-child a{height:44px;padding:0 12px 0 6px}
+  .soc2>div:first-child .av{width:32px;height:32px;border-radius:8px}
+  .soc2>div:first-child small{display:none}
+  .soc2>div:first-child a::after{content:"";flex:none;margin-left:auto;width:18px;height:18px;border-radius:50%;background:#229ed9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M21.9 4.3 18.6 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.2-8.3c.4-.4-.1-.6-.6-.2L6 13.6l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.5 3c.9-.3 1.7.2 1.4 1.3Z'/%3E%3C/svg%3E") center/10px no-repeat}
+  .soc2>div:first-child .tgb{display:none}
+  .soc2 .soc-so a{height:50px;padding:0 8px}
+  .soc2 .soc-so b{font-size:13.5px}
+  .soc2 .soc-so small{font-size:10.5px}
   .kg-event{grid-template-columns:1fr auto;gap:6px 12px;padding:12px 12px 12px 16px;min-height:0}
   .kg-ev-ic{display:none}
   .kg-ev-tag{grid-column:1;grid-row:1}
@@ -632,14 +659,18 @@ dialog .go{margin-top:18px;width:100%}
   .kg-ev-tx{grid-column:1/-1;grid-row:2}
   .kg-ev-tx b{font-size:16px}
   .kg-event .kg-ev-btn{grid-column:1/-1;grid-row:3;width:100%;min-height:42px;margin-top:4px}
+  .ng .kg-sh{padding:16px;min-height:0;background:linear-gradient(180deg,rgba(255,255,255,.92),#fff 70%),url(/cover.jpg) center top/cover no-repeat}
   .ngw{grid-template-columns:1fr;gap:10px}
-  .ngc{grid-template-columns:84px minmax(0,1fr);gap:12px;padding:12px}
-  .ngb{min-height:112px;font-size:10.5px;padding:10px 8px 8px 12px}
-  .ngb::after{left:12px;font-size:7px}
-  .ngc h3{font-size:15.5px}
-  .ngc p{font-size:13px;margin-bottom:10px}
+  .ngc{grid-template-columns:96px minmax(0,1fr);gap:12px;min-height:164px;padding:14px 14px 14px 10px}
+  .ngb{width:86px;height:130px;padding:11px 8px 8px 12px;transform:rotateY(-20deg)}
+  .ngb small{font-size:6.5px}.ngb b{font-size:11.5px;margin-top:8px}.ngb .ngl{width:18px;margin-top:6px}
+  .ngb svg{width:40px;height:26px}.ngb em{font-size:6px;margin-top:5px}
+  .ngc p{display:none}
+  .ngt{margin-bottom:6px}
+  .ngc h3{font-size:15px;margin-bottom:8px}
+  .ngr{flex-wrap:wrap;gap:8px}
   .ngp{font-size:21px}
-  .ngk{min-height:38px;padding:0 12px;font-size:13.5px}
+  .ngk{height:40px;padding:0 12px;font-size:13.5px;flex:1 1 auto;justify-content:center}
   .checklist.cktop{padding:18px}
   .rz{grid-template-columns:1fr;padding:18px}
   .rzl{grid-template-columns:1fr}
@@ -658,7 +689,9 @@ dialog .go{margin-top:18px;width:100%}
   .carf .r3{grid-template-columns:1fr 1fr}
   .carf .r3 label:last-child{grid-column:1/-1}
   .promo{grid-template-columns:1fr;gap:8px}
-  .vgrid .yt{flex-basis:80%}
+  .vgrid{gap:10px}
+  .yt b{font-size:13px;padding:9px 10px 11px}
+  .yt .play{width:34px;height:34px;left:8px;top:8px}.yt .play::after{left:13px;top:10px;border-left-width:10px;border-top-width:7px;border-bottom-width:7px}
   .about{grid-template-columns:auto 1fr;padding:16px;gap:12px}
   .about img{width:56px;height:56px}
   .faq{padding:0 14px}
