@@ -3,7 +3,9 @@
 // проходит примерно за 3–4 дня. Ссылки только наши короткие /go/<ключ> со счётчиком (sait/functions/go/[key].js):
 // где у партнёра ещё нет своего контакта — /go/ ведёт в WhatsApp Евгения, потом меняем одну строку в [key].js, и старые посты сами ведут к партнёру.
 // НЕ СТАВИМ (02.12.2026): автобусы (Unitiki — Москва; вернуть, когда будет KLR/FlixBus), шторы (Инга — сначала обсудить), запись в госорганы,
-// языковая школа (позже), гестория, переводы, переезд, школы, испанский, врачи, связь — партнёров нет.
+// гестория, переводы, переезд, врачи, связь — партнёров нет.
+// 06.12.2026: языковые школы в круге (Евгений: «добавляй школы все по кругу… за каждым добавлением партнёра добавлять их ссылочку в этот круг»).
+// Españolé дважды за круг (с ней дружим, снимаем ролики), AIP и Euroace по разу.
 
 const A = {
   // поездки
@@ -48,13 +50,17 @@ const A = {
   'arendagaid': '📘 Гайд «Аренда жилья в Испании»: что проверить, прежде чем отдать деньги',
   videogaid: '🎬 Видеогайд «Договор аренды без ловушек» — скоро, запишитесь первыми',
   montazh: '🎬 Монтаж роликов через Telegram-бота — 200 бесплатных кредитов',   // 02.12.2026: Accio, реферальная страница /montazh/
+  // 06.12.2026: языковые школы Валенсии — у каждой своя страница с формой, заявка сразу в школу (/go/<школа> → /shkoly/<школа>/)
+  espanole: '🇪🇸 Испанский в Валенсии — школа Españolé: курсы от 16 лет, жильё от школы, экзамен DELE',
+  aip: '🎓 Учебная виза в Испанию — годовой курс испанского в AIP Language Institute',
+  euroace: '🗣 Разговорный испанский вечером после работы — школа Euroace в Валенсии',
 };
 
 // Круг: поездки вперемешку с партнёрами, чтобы подряд не шло 5 прокатов машин
 const ROTA_KEYS = [
-  'avto', 'ipoteka', 'priehal', 'bilety', 'cheklist', 'oteli', 'rastamozhka', 'arendagaid', 'simbye', 'yuristy', 'muzei', 'investory',
-  'transfer', 'bbva', 'videogaid', 'ekskursii', 'mebel', 'bagazh', 'strahovka', 'priehal', 'audiogid', 'razbor', 'vio', 'oae',
-  'economybookings', 'arendagaid', 'remont', 'airalo', 'legalizaciya', 'tiqets', 'kondicionery', 'welcome', 'upravlenie',
+  'avto', 'ipoteka', 'priehal', 'bilety', 'cheklist', 'oteli', 'rastamozhka', 'arendagaid', 'simbye', 'yuristy', 'espanole', 'muzei', 'investory',
+  'transfer', 'bbva', 'aip', 'videogaid', 'ekskursii', 'mebel', 'bagazh', 'strahovka', 'priehal', 'audiogid', 'razbor', 'euroace', 'vio', 'oae',
+  'economybookings', 'arendagaid', 'remont', 'airalo', 'legalizaciya', 'tiqets', 'kondicionery', 'espanole', 'welcome', 'upravlenie',
   'sputnik', 'videogaid', 'aviaapp', 'montazh', 'qeeq', 'esim', 'autoeurope', 'getrentacar',
 ];
 export const ROTA = ROTA_KEYS.map(k => [k, A[k]]);
@@ -78,6 +84,9 @@ const TOPIC_NEWS = [
   [/ремонт\S* (квартир|дом|жиль)|строител/, 'remont'],
   [/мебел|кухн/, 'mebel'],
   [/эмират|оаэ|дуба[йе]/, 'oae'],
+  [/учебн\S* виз|студенческ\S* виз|виз\S* (на |для )?учеб|поступ\S* в (вуз|университет)/, 'aip'],
+  [/испанск\S* (язык|курс)|курс\S* испанск|учить испанск|языков\S* школ|школ\S* испанск|\bdele\b/, 'espanole'],
+  [/испанск\S* (язык|курс)|курс\S* испанск|учить испанск|языков\S* школ|\bdele\b/, 'euroace'],
   [/монтаж|блогер|tiktok|тикток|youtube|ютуб|instagram|инстаграм|соцсет/, 'montazh'],
   [/страхов/, 'strahovka'],
   [/рейс|самол[её]т|аэропорт|авиа|лоукост|ryanair|vueling|iberia|wizz/, 'bilety'],

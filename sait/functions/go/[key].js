@@ -56,6 +56,11 @@ const SERVICES = {
   razbor: WA('Здравствуйте! Нужен разбор договора'),
   bbva: 'https://kalmykovgroup.com/#h-bonus',
   montazh: 'https://kalmykovgroup.com/montazh/',   // приложение для монтажа (Accio), реферальный код на странице
+  // 06.12.2026: языковые школы — у каждой своя страница с формой; метка ?src= уходит в заявку школы (столбец «Откуда»)
+  espanole: 'https://kalmykovgroup.com/shkoly/espanole/',
+  aip: 'https://kalmykovgroup.com/shkoly/aip/',
+  euroace: 'https://kalmykovgroup.com/shkoly/euroace/',
+  shkoly: 'https://kalmykovgroup.com/shkoly/',
   cheklist: 'https://t.me/kalmykov_spain_bot?start=chek_kanal',
   // 04.12.2026: вебинар ProSpain 15.12.2026 (налоги и ВНЖ), реферальная ссылка Евгения
   vebinar: 'https://prospainconsult.com/tax?utm_source=kalmykov-realty&utm_term=webinar_15.12.2026_tax',
@@ -86,6 +91,12 @@ export async function onRequestGet({ params, env, request }) {
       const n = parseInt(await env.BOT_KV.get('go:' + params.key) || '0', 10) + 1; await env.BOT_KV.put('go:' + params.key, String(n));
       const src = (new URL(request.url).searchParams.get('src') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 20);
       if (src) { const k = 'go:' + params.key + ':' + src; const m = parseInt(await env.BOT_KV.get(k) || '0', 10) + 1; await env.BOT_KV.put(k, String(m)); }
+    }
+    // 06.12.2026: школам передаём метку источника (nov → tgnews, ek → tgeko), чтобы в заявке было видно, откуда человек
+    if (/^(espanole|aip|euroace|shkoly)$/.test(params.key)) {
+      const raw = (new URL(request.url).searchParams.get('src') || 'go').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20) || 'go';
+      const src = ({ nov: 'tgnews', ek: 'tgeko' })[raw] || raw;
+      return Response.redirect(SERVICES[params.key] + '?src=' + src, 302);
     }
     return Response.redirect(SERVICES[params.key], 302);
   }
