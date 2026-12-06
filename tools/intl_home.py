@@ -135,6 +135,9 @@ def trip(lang, ru, ib):
         fire(bk[1], 'photo-1566073771259-6a8506099945', esc(bk[0]), 'Hotels and apartments, free cancellation' if en else 'Hoteles y apartamentos, cancelación gratis'),
         fire('https://omio.tpk.ro/' + ('scakTqoP' if en else 'qltNwyWX'), 'photo-1544620347-c4fd4a3d5957',
              'Trains &amp; buses' if en else 'Trenes y autobuses', 'Omio — rail and coach across Spain' if en else 'Omio — tren y bus por España'),
+        # 06.12.2026 (видно сразу, Евгений 17:11 «не вижу»): VPN через CJ (NordVPN 40 %) — для экспатов и туристов: свои сайты, банк, ТВ, защита в Wi-Fi
+        fire('https://www.tkqlhce.com/click-101952002-15545954', 'photo-1563986768609-322da13575f3',
+             'VPN for travel' if en else 'VPN para viajar', 'NordVPN — your home sites and TV abroad, safe on public Wi-Fi' if en else 'NordVPN — tus webs y tu TV desde fuera, seguro en wifi pública'),
         fire('https://tripadvisor.tpk.ro/' + ('nOfuRelA' if en else 'I3ix07fc'), 'photo-1539037116277-4db20889f2d4',
              'Things to do' if en else 'Qué hacer', 'Tripadvisor — top-rated activities' if en else 'Tripadvisor — actividades mejor valoradas'),
         fire(gc[1], 'photo-1583422409516-2895a77efded', 'Barcelona city pass' if en else 'Pase de Barcelona',
@@ -143,16 +146,13 @@ def trip(lang, ru, ib):
              'More hotel deals' if en else 'Más ofertas de hoteles', 'Agoda — hotels and apartments' if en else 'Agoda — hoteles y apartamentos'),
         fire('https://expedia.tpk.ro/' + ('wzUPtJ6y' if en else 'xmAwGILg'), 'photo-1500835556837-99ac94a94552',
              'Flight + hotel' if en else 'Vuelo + hotel', 'Expedia — package deals' if en else 'Expedia — paquetes de viaje'),
-        # 06.12.2026: VPN через CJ (NordVPN 40 %) — для экспатов и туристов: свои сайты, банк, ТВ, защита в Wi-Fi
-        fire('https://www.tkqlhce.com/click-101952002-15545954', 'photo-1563986768609-322da13575f3',
-             'VPN for travel' if en else 'VPN para viajar', 'NordVPN — your home sites and TV abroad, safe on public Wi-Fi' if en else 'NordVPN — tus webs y tu TV desde fuera, seguro en wifi pública'),
     ])
     # Booking и поезда — сразу после машины, остальное — в конец подборки
-    head, tail = extra.split('\n', 2)[:2], extra.split('\n', 2)[2]
+    head, tail = extra.split('\n', 3)[:3], extra.split('\n', 3)[3]
     b = re.sub(r'(<a href="https://www\.discovercars\.com[^"]*"[^>]*><span class="fire".*?</a>\n)', lambda mm: mm.group(1) + '\n'.join(head) + '\n', b, count=1, flags=re.S)
     i = b.index('</div><div class="hub"')
     b = b[:i] + tail + b[i:]
-    b = b.replace('data-max="10" data-max-m="6"', 'data-max="12" data-max-m="6"')
+    b = b.replace('data-max="10" data-max-m="6"', 'data-max="13" data-max-m="7"')
     miss = [x for x in miss if x in b]
     return b, miss
 
