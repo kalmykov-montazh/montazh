@@ -105,12 +105,30 @@ def wa(text): return 'https://wa.me/34624916605?text=' + urllib.parse.quote(text
 GAID_BOX = {
     'priehal': ('📗', 'Гайд «Приехал в Испанию: что делать по порядку»', 'Защита, NIE и TIE, прописка, врач, банк, школа, работа и права. Все телефоны и адреса на одной странице, на русском и украинском', '19 € · купить в Telegram-боте'),
     'arendagaid': ('📘', 'Гайд «Аренда жилья в Испании»', 'Как проверить хозяина и квартиру, что должно быть в договоре, сколько денег нужно на заезд, как вернуть залог при выезде. Чек-лист для печати', '19 € · купить в Telegram-боте'),
+    'fallasgaid': ('🔥', 'Гайд «Фальяс 2027 в Валенсии»', 'Календарь по дням, как смотреть масклету, маршрут по лучшим фальям, Ночь огня и сожжение, где жить и как передвигаться. С живыми фото, на русском и украинском', '9 € · купить в Telegram-боте'),
     'videogaid': ('🎬', 'Видеогайд «Договор аренды без ловушек»', 'Разбираю договор аренды по пунктам на экране: что законно, что нет и что попросить поменять до подписи', 'Скоро · узнать первым'),
 }
 GAID_BY_TEMA = {'Аренда': ['arendagaid', 'videogaid'], 'Документы': ['priehal']}
+# 06.12.2026: витрина Amazon (подборка «Primer piso en España») — в статьях про аренду и быт, с пометкой «партнёрская ссылка»
+AMAZON_SHOP = 'https://www.amazon.es/shop/kalmykov.rieltor.valencia'
+AMAZON_TEMY = {'Аренда', 'Быт', 'Жизнь', 'Покупка', 'Оренда', 'Життя'}
+def amazon_box(a, lang='ru'):
+    if a.get('tema', '') not in {'Аренда', 'Оренда', 'Быт', 'Покупка'} and not re.search(r'otklyucheniya|kvartir|hozyain|zalog|pereezd', a.get('slug', '')): return ''
+    if lang == 'uk':
+        return ('<div class="card" style="border:1px solid #E3E8EF"><h2 style="margin-top:0">🛒 Що купити в орендовану квартиру</h2>'
+            '<p style="margin:0 0 12px">Осушувач від вогкості, обігрівач на зиму, вентилятор на літо, ущільнювачі для вікон, подовжувачі й перехідники. '
+            'Зібрали перевірені речі з добрими відгуками в одну добірку на Amazon Іспанії, з доставкою додому</p>'
+            f'<a class="go" href="{AMAZON_SHOP}?src=st" target="_blank" rel="sponsored noopener">Відкрити добірку на Amazon →</a>'
+            '<p style="margin:10px 0 0;font-size:13px;color:#667085">Партнерське посилання: ціна для вас та сама, Amazon платить нам невеликий відсоток</p></div>\n')
+    return ('<div class="card" style="border:1px solid #E3E8EF"><h2 style="margin-top:0">🛒 Что купить в съёмную квартиру</h2>'
+            '<p style="margin:0 0 12px">Осушитель от сырости, обогреватель на зиму, вентилятор на лето, уплотнители для окон, удлинители и переходники. '
+            'Собрали проверенные вещи с хорошими отзывами в одну подборку на Amazon Испании, с доставкой на дом</p>'
+            f'<a class="go" href="{AMAZON_SHOP}?src=st" target="_blank" rel="sponsored noopener">Открыть подборку на Amazon →</a>'
+            '<p style="margin:10px 0 0;font-size:13px;color:#667085">Партнёрская ссылка: цена для вас та же, Amazon платит нам небольшой процент</p></div>\n')
 
 def gaid_box(a):
     keys = [k.strip() for k in a.get('gaid', '').split(',') if k.strip() in GAID_BOX] or GAID_BY_TEMA.get(a.get('tema', ''), [])
+    if re.search(r'фальяс|fallas|falles', (a.get('slug', '') + a.get('title', '')), re.I) and 'fallasgaid' not in keys: keys = ['fallasgaid'] + keys
     if not keys: return ''
     cards = ''.join(
         f'<a href="/go/{k}?src=st" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #E3E8EF;border-radius:16px;padding:14px 16px;margin-top:10px;text-decoration:none;color:#17243A">'
@@ -187,7 +205,7 @@ def article(a, items, lang='ru', ua_ok=False):
     return (head(a['title'], a.get('description', ''), canon, ld, alt_links(a, ua_ok)) +
             f'<body><div class="w"><a class="back" href="/polezno/">← Полезное</a>\n'
             f'<article class="card"><a class="tag" href="/polezno/#{esc(a["tema"])}">{esc(a["tema"])}</a><h1>{esc(a["title"])}</h1>'
-            f'<p class="date">{date_ru(a.get("updated", a["date"]), lang)} · {"Євген Калмиков, Валенсія" if lang == "uk" else "Евгений Калмыков, Валенсия"}</p>\n{video}{render(body)}{gaid_box(a)}\n</article>\n'
+            f'<p class="date">{date_ru(a.get("updated", a["date"]), lang)} · {"Євген Калмиков, Валенсія" if lang == "uk" else "Евгений Калмыков, Валенсия"}</p>\n{video}{render(body)}{gaid_box(a)}{amazon_box(a, lang)}\n</article>\n'
             f'<div class="cta2"><b>Остались вопросы по своей ситуации?</b>Напишите — дам контакт проверенного специалиста по вашему вопросу. '
             f'<div class="btns">{"".join(btns)}</div></div>\n'
             f'<div class="card more"><h2 style="margin-top:0">Ещё по теме</h2>{more}</div>\n'

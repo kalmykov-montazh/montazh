@@ -89,7 +89,7 @@ const SITE = 'https://kalmykovgroup.com';
 // Общий счётчик go:<ключ> как был, плюс отдельный go:<ключ>:<метка>
 export async function onRequestGet({ params, env, request }) {
   // 04.12.2026: платные гайды — в бот с меткой источника (?src=nov → start=buy-pervye_nov), счётчик go:<ключ> и go:<ключ>:<метка>
-  const BUY = { priehal: 'pervye', 'arendagaid': 'arenda', videogaid: 'video' };
+  const BUY = { priehal: 'pervye', 'arendagaid': 'arenda', videogaid: 'video', fallasgaid: 'fallas' };
   if (BUY[params.key]) {
     const src = (new URL(request.url).searchParams.get('src') || 'go').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20) || 'go';
     if (env.BOT_KV) {
