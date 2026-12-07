@@ -297,7 +297,7 @@ def trip_block(lang, trip):
     extra = (f'<a href="{bk[1]}" target="_blank" rel="sponsored noopener"><span class="fire" style="background-image:url(https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70)"></span><span><b>{esc(bk[0])}</b><br>'
              + ('Hotels and apartments, free cancellation' if en else 'Hoteles y apartamentos, cancelación gratis') + '</span></a>\n'
              # 01.12.2026: HelloSafe (Awin 128757) закрывается — страховка в поездку временно ведёт на /strahovka/ (Анна)
-             '<a href="/strahovka/"><span class="fire" style="background-image:url(https://images.unsplash.com/photo-1544016768-982d1554f0b9?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70)"></span><span><b>'
+             '<a href="' + ('/en/insurance/' if en else '/es/seguros/') + '"><span class="fire" style="background-image:url(https://images.unsplash.com/photo-1544016768-982d1554f0b9?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70)"></span><span><b>'
              + ('Travel insurance</b><br>A specialist in Spain picks the right plan for you' if en else 'Seguro de viaje</b><br>Una especialista en España te ayuda a elegir') + '</span></a>\n')
     b = re.sub(r'(<a href="https://www\.discovercars\.com[^"]*"[^>]*><span class="fire"[^>]*></span>.*?</a>\n)', lambda m: m.group(1) + extra, b, count=1, flags=re.S)
     # 28.11.2026 (Евгений): в карточке «Отели» на главных EN/ES — Booking вместо Trip.com, Trip.com — строкой «сравнить»
@@ -626,6 +626,10 @@ def main():
         for lang in ('en', 'es'): shkoly_intl.build(lang)
         urls += [(f'/{shkoly_intl.DIR[l]}/{p}', TODAY) for l in ('en', 'es') for p in shkoly_intl.PAGES]
     except Exception as e: print('shkoly_intl:', e)
+    try:  # 07.12.2026: страховка (Анна) на EN/ES (tools/strahovka_intl.py)
+        import strahovka_intl; strahovka_intl.main()
+        urls += [('/en/insurance/', TODAY), ('/es/seguros/', TODAY)]
+    except Exception as e: print('strahovka_intl:', e)
     urls += [('/en/lawyers/', TODAY), ('/es/abogados/', TODAY), ('/en/mortgage/', TODAY), ('/es/hipoteca/', TODAY)]  # 26.11.2026: страницы юристов (tools/yuristy_build.py)
     update_sitemap(urls)
     print('; '.join(report))

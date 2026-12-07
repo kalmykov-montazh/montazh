@@ -75,6 +75,13 @@ TX = {
 SCH_DIR = {'en': '/en/schools/', 'es': '/es/escuelas/'}
 LAW = {'en': '/en/lawyers/', 'es': '/es/abogados/'}
 MORT = {'en': '/en/mortgage/', 'es': '/es/hipoteca/'}
+INS = {'en': '/en/insurance/', 'es': '/es/seguros/'}   # 07.12.2026: страховка — Анна (tools/strahovka_intl.py)
+INS_CARD = {
+ 'en': ('Insurance agent', 'IN 6 LANGUAGES', 'Insurance in Spain', 'Home, rented property and unpaid rent, community of owners, health for residency, life. Anna finds the right policy',
+        ['Home', 'Unpaid rent', 'Community', 'Health'], 'Write on WhatsApp →'),
+ 'es': ('Agente de seguros', 'EN 6 IDIOMAS', 'Seguros en España', 'Hogar, vivienda en alquiler e impago, comunidad de propietarios, salud para la residencia, vida. Anna te ayuda a elegir la póliza',
+        ['Hogar', 'Impago', 'Comunidad', 'Salud'], 'Escribir por WhatsApp →'),
+}
 FEST = {
  'en': {"ny1": ["🎄", "Season’s greetings!", "A warm New Year in your home in Spain"], "xm": ["🎄", "¡Feliz Navidad!", "Merry Christmas and a peaceful home"],
         "ny2": ["✨", "Happy New Year!", "May this be your year in Spain"], "re": ["👑", "Día de Reyes", "Happy Three Kings’ Day!"],
@@ -194,8 +201,11 @@ def specialists(lang, ib):
           f"function done(){{b.textContent='{ok}';b.classList.add('ok');setTimeout(function(){{b.textContent='{cb}';b.classList.remove('ok')}},1800)}}"
           "try{navigator.clipboard.writeText(c).then(done,done)}catch(e){done()}})})()</script>")
     lw = yuristy_build.insert('<!--lw--><!--/lw-->', lang)
+    k2, f2, t2, p2, c2, b2 = INS_CARD[lang]
+    ins = (f'<a class="sp" href="{INS[lang]}"><span class="spk">{k2}</span><b class="spf">{f2}</b><b class="sph">{t2}</b>'
+           f'<span class="spp">{p2}</span><span class="spc">' + ''.join(f'<i>{c}</i>' for c in c2) + f'</span><span class="spb">{b2}</span></a>')
     return (f'<section class="pz pzup" aria-labelledby="h-pz"><div class="kg-sh"><div><p class="kg-eye">{x["pz_eye"]}</p><h2 class="pzh" id="h-pz">{x["pz_h"]}</h2></div></div>'
-            f'<div class="pzrow">{lw}<div style="display:flex;flex-direction:column;gap:14px">{mort}{bank}</div></div></section>' + js)
+            f'<div class="pzrow">{lw}<div style="display:flex;flex-direction:column;gap:14px">{mort}{ins}{bank}</div></div></section>' + js)
 
 
 def reads(lang, items, ib):
@@ -221,7 +231,7 @@ def footer(lang, ib):
     soc = ''.join(f'<a href="{h}" target="_blank" rel="noopener">{n}</a>' for n, h in ib.SOC)
     return (f'<footer><div class="kg-foot"><div><b class="kg-brand">Kalmykov <i>Group</i></b><p>{x["f_city"]}</p>'
             f'<a href="mailto:hola@kalmykovgroup.com">hola@kalmykovgroup.com</a></div>'
-            f'<div><b>{x["f_partners"]}</b><a href="{SCH_DIR[lang]}">{x["f_schools"]}</a><a href="{LAW[lang]}">{x["f_lawyers"]}</a><a href="{MORT[lang]}">{x["f_mort"]}</a></div>'
+            f'<div><b>{x["f_partners"]}</b><a href="{SCH_DIR[lang]}">{x["f_schools"]}</a><a href="{LAW[lang]}">{x["f_lawyers"]}</a><a href="{MORT[lang]}">{x["f_mort"]}</a><a href="{INS[lang]}">{"Insurance" if lang == "en" else "Seguros"}</a></div>'
             f'<div><b>{x["f_read"]}</b><a href="/{lang}/{u["art"]}/">{x["f_guides"]}</a></div>'
             f'<div><b>{u["socials"]}</b>{soc}</div>'
             f'</div><div class="kg-legal"><span>© 2026 Kalmykov Group · {x["f_city"]}</span><span class="legal"><a href="/{lang}/legal.html">{u["legal"]}</a></span></div></footer>')
