@@ -42,6 +42,8 @@ const SERVICES = {
   vpechatleniya: 'https://addrevenue.io/t?a=985583&c=3472925',
   kemping: 'https://addrevenue.io/t?a=986005&c=3472925',
   nordpass: 'https://addrevenue.io/t?a=984738&c=3472925',
+  // 07.12.2026 вечер: Vixxar (Addrevenue, одобрен на всех 6 площадках) — веганская косметика и подарочные наборы, доставка по Европе
+  kosmetika: 'https://addrevenue.io/t?a=988331&c=3472925',
   // 07.12.2026: Rentcarla (Addrevenue, 12 % частичная оплата / 5 % полная) — только в статьи-сравнения проката, главный прокат остаётся DiscoverCars (/go/avto)
   rentcarla: 'https://addrevenue.io/t?a=988475&c=3472925',
   // 07.12.2026: English Army — одежда для болельщиков (10 %), только в товарные статьи
