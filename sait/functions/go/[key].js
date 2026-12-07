@@ -35,6 +35,13 @@ const SERVICES = {
   amigo: 'https://addrevenue.io/t?a=987928&c=3472925',
   talkual: 'https://addrevenue.io/t?a=987553&c=3472925',
   vosk: 'https://addrevenue.io/t?a=987700&c=3472925',
+  // 07.12.2026: Addrevenue, одобрены сразу — подарки к праздникам, поездки, пароли
+  vino: 'https://addrevenue.io/t?a=987247&c=3472925',
+  chay: 'https://addrevenue.io/t?a=988574&c=3472925',
+  podarok: 'https://addrevenue.io/t?a=988661&c=3472925',
+  vpechatleniya: 'https://addrevenue.io/t?a=985583&c=3472925',
+  kemping: 'https://addrevenue.io/t?a=986005&c=3472925',
+  nordpass: 'https://addrevenue.io/t?a=984738&c=3472925',
   // 06.12.2026: VPN через CJ (одобрены сразу): NordVPN 40%, Surfshark 40%, HideMy.name 25% с продажи. /go/vpn — основной (NordVPN)
   vpn: 'https://www.tkqlhce.com/click-101952002-15545954',
   nordvpn: 'https://www.tkqlhce.com/click-101952002-15545954',

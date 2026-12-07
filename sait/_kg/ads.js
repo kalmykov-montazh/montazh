@@ -65,6 +65,13 @@ const A = {
   amigo: '📶 eSIM Amigo — интернет в поездке без роуминга',
   talkual: '🇬🇧 Английский онлайн с преподавателем — для взрослых в Испании',
   vosk: '🗿 Музей восковых фигур Барселоны — билеты онлайн',
+  // 07.12.2026: Addrevenue — подарки к праздникам, кемпинги, пароли
+  vino: '🍷 Вино к праздникам с доставкой по Испании — 8Wines',
+  chay: '🍵 Чай и подарочные наборы к Новому году — Moychay Barcelona',
+  podarok: '💐 Подарок с доставкой по Испании вместо букета — En Vez de Flores',
+  vpechatleniya: '🎁 Подарок-впечатление: ужин, СПА, приключения — Repagalia',
+  kemping: '🏕 Кемпинги и глэмпинги в Испании и Европе — Campcation',
+  nordpass: '🔑 NordPass: все пароли семьи в одном надёжном месте',
   // 06.12.2026: гайд «Фальяс 2027» 9 € (бот) и витрина Amazon «Первая квартира в Испании» (партнёрская)
   fallasgaid: '🔥 Гайд «Фальяс 2027 в Валенсии»: что смотреть, когда и где жить — 4,95 € до 31 января',
   amazon: '🛒 Что купить в съёмную квартиру в Испании — подборка на Amazon (партнёрская ссылка)',
@@ -76,13 +83,18 @@ const ROTA_KEYS = [
   'transfer', 'vpn', 'bbva', 'aip', 'videogaid', 'ekskursii', 'fit2trip', 'mebel', 'bagazh', 'strahovka', 'priehal', 'audiogid', 'razbor', 'euroace', 'talkual', 'vio', 'oae',
   'economybookings', 'surfshark', 'arendagaid', 'remont', 'airalo', 'legalizaciya', 'tiqets', 'kondicionery', 'petgood', 'espanole', 'welcome', 'upravlenie',
   'sputnik', 'hidemy', 'videogaid', 'aviaapp', 'montazh', 'qeeq', 'esim', 'vosk', 'autoeurope', 'amigo', 'getrentacar',
-  'fallasgaid', 'amazon',
+  'fallasgaid', 'amazon', 'vpechatleniya', 'kemping', 'vino', 'nordpass', 'chay', 'podarok',
 ];
 export const ROTA = ROTA_KEYS.map(k => [k, A[k]]);
 
 // По теме: первое совпадение, которое не повторяет прошлую рекламу
 const TOPIC_NEWS = [
   [/фальяс|фалья|fallas|falles|масклет|mascl/, 'fallasgaid'],
+  // 07.12.2026: подарки к праздникам (Addrevenue)
+  [/подар|рождеств|новогодн|нов\S* год|корол\S* маг|три корол|reyes|сочельник/, 'vpechatleniya'],
+  [/(^|[^а-яё])вин[оау]([^а-яё]|$)|винн|винодел|cava/, 'vino'],
+  [/кемпинг|глэмпинг|палатк|автодом/, 'kemping'],
+  [/парол|взлом\S* (аккаунт|почт)|фишинг/, 'nordpass'],
   [/(отмен|задерж)\S*.{0,15}(рейс|вылет)|забаст\S*.{0,40}(аэропорт|авиа|пилот|ryanair|vueling|iberia)/, 'kompensaciya'],
   [/ипотек|euribor|еврибор/, 'ipoteka'],
   [/растамож|украинск\S* номер|перерегистрац|покупк\S* (авто|машин)|купить (авто|машин)/, 'rastamozhka'],
@@ -119,6 +131,8 @@ const TOPIC_NEWS = [
   [/отпуск|турист|туризм|отел|путешеств|праздник|пасх|рождеств|мост/, 'oteli'],
 ];
 const TOPIC_ECON = [
+  [/подар|рождеств|новогодн|нов\S* год|корол\S* маг|три корол|reyes/, 'vpechatleniya'],
+  [/(^|[^а-яё])вин[оау]([^а-яё]|$)|винн|винодел/, 'vino'],
   [/фальяс|fallas/, 'fallasgaid'],
   [/ипотек|euribor/, 'ipoteka'],
   [/легализац|происхожден\S* (денег|средств)|перевести деньги|перевод\S* денег/, 'legalizaciya'],
