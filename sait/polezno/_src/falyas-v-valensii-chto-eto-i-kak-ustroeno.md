@@ -122,7 +122,7 @@ alt_es: que-son-las-fallas-de-valencia
 Фальяс это самый загруженный момент года в Валенсии. Город принимает огромный поток туристов, отели дорожают и разбираются заранее.
 
 1. Решите, какие дни нужны. Если хочется увидеть всё, приезжайте к вечеру 15 марта и уезжайте 20-го. Только кремá: 18–20 марта.
-2. Бронируйте жильё как можно раньше, лучше с бесплатной отменой. Сравнить отели и апартаменты удобно на [Trip.com](https://trip.tpk.ro/uSJdIAwK?erid=2Vtzqwjgr3R).
+2. Бронируйте жильё как можно раньше, лучше с бесплатной отменой. Сравнить отели и апартаменты удобно на [Trip.com](https://trip.tpk.ro/uSJdIAwK?erid=2Vtzqwjgr3R). Какой район выбрать и сколько стоит ночь, разобрали в гайде [где жить на Фальяс 2027](/polezno/gde-zhit-na-falyas-v-valensii).
 3. Купите билеты на самолёт заранее, в марте Валенсия популярна. Цены по датам видно на [Aviasales](https://aviasales.tpk.ro/Y9TqwkLa?erid=2VtzqvviSsy).
 4. Продумайте дорогу из аэропорта. Метро работает, но в дни праздника там толпы. С чемоданами спокойнее трансфер с фиксированной ценой через [Kiwitaxi](https://kiwitaxi.tpk.ro/MxN3zjHJ?erid=2VtzqvZxcw9), подробно в гайде [как добраться из аэропорта Валенсии в центр](/polezno/kak-dobratsya-iz-aeroporta-valensii-v-tsentr).
 5. Интернет нужен с первой минуты: карты, программа, связь со своими в толпе. eSIM ставится до вылета, у [Simbye](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3169689&clickref=ru-fallas-gayd&ued=https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV%3Fredirect%3D%2Fru) по промокоду KALMYKOV скидка 15%. Сравнение тарифов в статье [какую eSIM взять в Испанию](/polezno/kakuyu-esim-vzyat-v-ispaniyu).
