@@ -3,7 +3,6 @@ description: When Fallas 2027 takes place, the key days (mascletà, the flower o
 date: 2026-11-22
 tema: Travel
 cta: hotels, flights, transfer, esim
-alt_es: fallas-2027-donde-alojarse
 ---
 Las Fallas is Valencia's biggest festival and one of the most spectacular in Europe. Every year in March the city fills with giant sculptures, fireworks and parades, and on the last night almost all of them are burned.
 
@@ -20,7 +19,7 @@ The main days are **15 to 19 March 2027**, with events throughout the first week
 
 ## Where to stay
 
-Hotels fill up and prices rise sharply for Fallas week, so book as early as you can. Staying in the centre puts you close to everything but it is noisy day and night. Areas a short metro ride away (Benimaclet, Campanar, near the beach in Cabanyal) are calmer and often cheaper.
+Hotels fill up and prices rise sharply for Fallas week, so book as early as you can. Staying in the centre puts you close to everything but it is noisy day and night. Areas a short metro ride away (Benimaclet, Campanar, near the beach in Cabanyal) are calmer and often cheaper. Every area, real 2026 prices and when to book are in our guide [where to stay for Las Fallas 2027](/en/guides/where-to-stay-las-fallas-valencia).
 
 ## Getting around
 
