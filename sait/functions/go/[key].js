@@ -42,6 +42,10 @@ const SERVICES = {
   vpechatleniya: 'https://addrevenue.io/t?a=985583&c=3472925',
   kemping: 'https://addrevenue.io/t?a=986005&c=3472925',
   nordpass: 'https://addrevenue.io/t?a=984738&c=3472925',
+  // 07.12.2026: Rentcarla (Addrevenue, 12 % частичная оплата / 5 % полная) — только в статьи-сравнения проката, главный прокат остаётся DiscoverCars (/go/avto)
+  rentcarla: 'https://addrevenue.io/t?a=988475&c=3472925',
+  // 07.12.2026: English Army — одежда для болельщиков (10 %), только в товарные статьи
+  englisharmy: 'https://addrevenue.io/t?a=987903&c=3472925',
   // 06.12.2026: VPN через CJ (одобрены сразу): NordVPN 40%, Surfshark 40%, HideMy.name 25% с продажи. /go/vpn — основной (NordVPN)
   vpn: 'https://www.tkqlhce.com/click-101952002-15545954',
   nordvpn: 'https://www.tkqlhce.com/click-101952002-15545954',
