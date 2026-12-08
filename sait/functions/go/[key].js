@@ -25,6 +25,7 @@ const SERVICES = {
   muzei: 'https://getyourguide.tpk.ro/uFPhTm0U?erid=2VtzqwNw26b',
   strahovka: 'https://kalmykovgroup.com/strahovka/',
   amazon: 'https://www.amazon.es/shop/kalmykov.rieltor.valencia',   // 06.12.2026: витрина Amazon Influencer
+  v16: 'https://www.amazon.es/s?k=baliza+v16+homologada+dgt&tag=kalmykovgroup-21', // 08.12.2026: балисы V16 под роликами про маячок (Евгений)
   yuristy: 'https://kalmykovgroup.com/yuristy/',   // 26.11.2026: юристы-партнёры (Алина, ProSpain)
   poezdki: 'https://kalmykovgroup.com/poezdki/',
   // 28.11.2026: Simbye eSIM через Awin (20%, промокод KALMYKOV −15%, засчитывается и без клика), HelloSafe — страховка в поездку (Awin)
