@@ -142,9 +142,9 @@ export async function onRequestPost({ request, env }) {
       const m = up.message, chat = m.chat.id, text = (m.text || '').trim();
       if (m.from && env.ADMIN_USERNAME && m.from.username === env.ADMIN_USERNAME && env.BOT_KV) await env.BOT_KV.put('admin', String(chat));
       // 04.12.2026: Евгений присылает PDF платного гайда с подписью «/setfile arenda» — бот запоминает файл
-      if (m.document && m.from && (m.from.username === env.ADMIN_USERNAME || OWN.includes((m.from.username || '').toLowerCase())) && /^\/setfile\s+\w+/.test(m.caption || '')) {
+      if ((m.document || m.video) && m.from && (m.from.username === env.ADMIN_USERNAME || OWN.includes((m.from.username || '').toLowerCase())) && /^\/setfile\s+\w+/.test(m.caption || '')) {
         const k = (m.caption.split(/\s+/)[1] || '').toLowerCase();
-        if (FILE_KEYS.includes(k)) { const t = (PAID[k] || Object.values(PAID).find(p => (p.files || []).includes(k))).title; await env.BOT_KV.put('pf:' + k, m.document.file_id); await tg(env, 'sendMessage', { chat_id: chat, text: `✅ Файл ${k} для «${t}» сохранён. Покупатели получат именно его` }); }
+        if (FILE_KEYS.includes(k)) { const t = (PAID[k] || Object.values(PAID).find(p => (p.files || []).includes(k))).title; await env.BOT_KV.put('pf:' + k, m.video ? 'v:' + m.video.file_id : m.document.file_id); await tg(env, 'sendMessage', { chat_id: chat, text: `✅ Файл ${k} для «${t}» сохранён. Покупатели получат именно его` }); }
         else await tg(env, 'sendMessage', { chat_id: chat, text: 'Не знаю такой гайд. Есть: ' + FILE_KEYS.join(', ') });
         return new Response('ok');
       }
