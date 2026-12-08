@@ -76,9 +76,26 @@ export async function onRequestPost({ request, env, waitUntil }) {
     if (!env.TG_TOKEN || !env.BOT_KV) return;
     const admin = await env.BOT_KV.get('admin');
     const tail = test ? '\n(проба — школе не ушло)'
-      : s.mail ? (sent ? '\n✅ Письмо школе ушло, строка в таблице' + (s.wa ? '\nПо желанию продублируйте Любе в WhatsApp кнопкой' : '') : '\n⚠️ Письмо школе НЕ ушло — переслать вручную на ' + s.mail + (s.wa ? ' или кнопкой в WhatsApp' : ''))
+      : s.mail ? (sent ? '\n✅ Письмо школе ушло, строка в таблице'  : '\n⚠️ Письмо школе НЕ ушло — переслать вручную на ' + s.mail + (s.wa ? ' или кнопкой в WhatsApp' : ''))
       : '\n👉 Нажмите «Отправить Любе в WhatsApp»';
-    if (admin) await send(admin, card + tail);
+    // 08.12.2026: Españolé — карточка Любе в Telegram сама (если она подключилась к боту по ссылке reg_espanole)
+    let toLiuba = false;
+    if (key === 'espanole' && !test) {
+      const lchat = await env.BOT_KV.get('pchat3:espanole');
+      if (lchat) {
+        const lcard = `🆕 Новый студент от Kalmykov Group — заявка ${num}\nИмя: ${name}${phone ? '\nТелефон: ' + phone : ''}${howFull ? '\nКак удобно связаться: ' + howFull : ''}${mail ? '\nПочта: ' + mail : ''}${goal ? '\nЦель: ' + goal : ''}${note ? '\nКомментарий: ' + note : ''}\nКопия заявки ушла вам на почту`;
+        const lkb = [];
+        if (phone) lkb.push([{ text: 'WhatsApp студента', url: 'https://wa.me/' + phone.replace(/\D/g, '') }]);
+        if (how === 'Telegram' && tgu) lkb.push([{ text: 'Telegram студента', url: 'https://t.me/' + tgu }]);
+        const r = await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/sendMessage`, {
+          method: 'POST', headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ chat_id: lchat, text: lcard, reply_markup: lkb.length ? { inline_keyboard: lkb } : undefined }),
+        }).then(x => x.ok).catch(() => false);
+        toLiuba = r;
+      }
+    }
+    const tgTail = key === 'espanole' && !test ? (toLiuba ? '\n✅ Любе в Telegram ушло' : '\n⚠️ Любе в Telegram НЕ ушло (не подключена к боту) — кнопка WhatsApp ниже') : '';
+    if (admin) await send(admin, card + tail + tgTail);
   })();
   if (typeof waitUntil === 'function') waitUntil(notify); else await notify;
   return json({ ok: true });

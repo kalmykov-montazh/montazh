@@ -68,6 +68,12 @@ export const PARTNERS = {
   shkoly: {
     prefix: 'ШК', who: 'школа', topic: 'языковая школа',
   },
+  // 08.12.2026 (Евгений): заявки Españolé — Любе в Telegram автоматически. Здесь только для подключения к боту:
+  // Люба один раз жмёт t.me/kalmykov_spain_bot?start=reg_espanole, бот запоминает её чат (pchat3:espanole).
+  // Сами заявки — functions/p/shkola-zayavka.js (номер ШК-N), этой записью номера не выдаются.
+  espanole: {
+    prefix: 'ШК', who: 'Люба', topic: 'школа Españolé',
+  },
 };
 
 export async function nextNumber(env, key) {
