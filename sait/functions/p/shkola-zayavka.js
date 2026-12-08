@@ -6,7 +6,7 @@
 //   Españolé — Любе в WhatsApp +34 650 268 515 (её мобильный из переписки 23.11; Евгений 05.12: «вставляй пока её мобильный»),
 //              поля Любы: имя и фамилия, телефон, как связаться (Telegram / WhatsApp / звонок), по желанию возраст 16+
 // Заявка: номер ШК-N → Apps Script «Школы — заявки» (письмо школе «Alumno de Kalmykov Group» со студентом в копии + строка в таблицу школы)
-// → карточка админу в бот. Для Españolé в карточке кнопка «Отправить Любе в WhatsApp» (пока Люба не подключена к уведомлениям).
+// → карточка админу в бот. Españolé с 08.12.2026: письмо уходит Любе на liuba@ihvalencia.com само; кнопка «Отправить Любе в WhatsApp» — запасная.
 // Имя, начинающееся с «ТЕСТ», — проба: номер ШК-ТЕСТ, школе письмо не уходит (скрипт пишет только в таблицу с пометкой), карточка админу.
 // Лежит в /p/, потому что NetX передаёт на Cloudflare только /p/, /go/, /tg/.
 import { nextNumber } from '../../_kg/partners.js';
@@ -17,7 +17,7 @@ const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbx7YqbieDuLXDAb46pAX
 const SCHOOLS = {
   aip:      { name: 'AIP Language Institute', mail: 'reservas@aipidiomas.es' },
   euroace:  { name: 'Euroace', mail: 'escuela@euroace.net' },
-  espanole: { name: 'Españolé International House', wa: '34650268515' },
+  espanole: { name: 'Españolé International House', mail: 'liuba@ihvalencia.com', wa: '34650268515' }, // 08.12.2026 Евгений: заявки сразу Любе, не через меня
 };
 const HOW = ['WhatsApp', 'Telegram', 'Звонок', 'Email'];
 const GOALS = ['Учебная виза / ВНЖ через учёбу', 'Уже живу в Испании, нужен испанский', 'Экзамен DELE', 'Летний лагерь для ребёнка', 'Пока не знаю, нужна консультация'];
@@ -76,7 +76,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
     if (!env.TG_TOKEN || !env.BOT_KV) return;
     const admin = await env.BOT_KV.get('admin');
     const tail = test ? '\n(проба — школе не ушло)'
-      : s.mail ? (sent ? '\n✅ Письмо школе ушло, строка в таблице' : '\n⚠️ Письмо школе НЕ ушло — переслать вручную на ' + s.mail)
+      : s.mail ? (sent ? '\n✅ Письмо школе ушло, строка в таблице' + (s.wa ? '\nПо желанию продублируйте Любе в WhatsApp кнопкой' : '') : '\n⚠️ Письмо школе НЕ ушло — переслать вручную на ' + s.mail + (s.wa ? ' или кнопкой в WhatsApp' : ''))
       : '\n👉 Нажмите «Отправить Любе в WhatsApp»';
     if (admin) await send(admin, card + tail);
   })();
