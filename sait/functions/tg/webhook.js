@@ -1,5 +1,5 @@
 import { PARTNERS, nextNumber, logLead } from '../../_kg/partners.js';
-import { PAID, FILE_KEYS, offerMsg, sendPaid, btnText } from '../../_kg/paid.js'; // 04.12.2026: платные гайды через Stripe
+import { PAID, FILE_KEYS, offerMsg, sendPaid, btnText, payUrl } from '../../_kg/paid.js'; // 04.12.2026: платные гайды через Stripe
 import { segQuestion, segAnswer, guideRows, shareRow, humanRow, RAZBOR_TEXT, HUMAN_TEXT } from '../../_kg/botplus.js'; // 03.12.2026: доработка бота
 // Публичный бот: выдаёт PDF-шпаргалки с сайта и запоминает людей (лиды).
 // Переменные в Cloudflare Pages: TG_TOKEN (секрет, вносит Евгений), ADMIN_USERNAME (Kalmykov_broker). Секрет вебхука выводится из токена.
@@ -179,6 +179,18 @@ export async function onRequestPost({ request, env }) {
       } else if ((text === '/digest_on' || text === '/digest_off') && m.from && m.from.username === env.ADMIN_USERNAME) {
         await env.BOT_KV.put('digest_on', text === '/digest_on' ? '1' : '0');
         await tg(env, 'sendMessage', { chat_id: chat, text: text === '/digest_on' ? 'Новости недели будут уходить всем по воскресеньям' : 'Новости недели — только вам превью' });
+      } else if ((text === '/waitlist' || text === '/waitsend') && m.from && (m.from.username === env.ADMIN_USERNAME || OWN.includes((m.from.username || '').toLowerCase()))) {
+        // 08.12.2026: лист ожидания видеогайда. /waitlist — сколько и кто; /waitsend — разослать (каждому один раз, потом ключ wait: удаляется)
+        const wl = await env.BOT_KV.list({ prefix: 'wait:video:' }); const who = []; let sent = 0, fail = 0;
+        for (const k of wl.keys) {
+          const id = k.name.split(':')[2]; const u = await env.BOT_KV.get('u:' + id, 'json') || {};
+          who.push(`${[u.first_name, u.last_name].filter(Boolean).join(' ') || u.name || id}${u.username ? ' @' + u.username : ''}`);
+          if (text === '/waitsend') {
+            const r = await tg(env, 'sendMessage', { chat_id: id, text: 'Видеогайд «Договор без ловушек» вышел, вы просили сообщить первым.\n\n6 коротких видео, таблица с калькулятором залога, фразы хозяину на испанском и учебный договор. Проверяете свой договор сами, за один вечер.\n\nЦена 29 €, всё придёт сюда сразу после оплаты', reply_markup: { inline_keyboard: [[{ text: '💳 Оплатить 29 €', url: payUrl('video', id) }]] } });
+            if (r && r.ok) { sent++; await env.BOT_KV.put('waitsent:video:' + id, new Date().toISOString()); await env.BOT_KV.delete(k.name); } else fail++;
+          }
+        }
+        await tg(env, 'sendMessage', { chat_id: chat, text: text === '/waitlist' ? `Ждут видеогайд: ${who.length}\n${who.join('\n')}` : `Разослано: ${sent}, не дошло: ${fail}\n${who.join('\n')}` });
       } else if (text === '/sales' && m.from && (m.from.username === env.ADMIN_USERNAME || OWN.includes((m.from.username || '').toLowerCase()))) {
         const sl = await env.BOT_KV.list({ prefix: 'sale:' }); const rows = [];
         for (const k of sl.keys) { const x = await env.BOT_KV.get(k.name, 'json'); if (x) rows.push(`${x.at.slice(0, 10)} ${PAID[x.key] ? PAID[x.key].title : x.key} ${x.sum} ${x.name || ''} ${x.email || ''}${x.sent ? '' : ' (вручную)'}`); }
