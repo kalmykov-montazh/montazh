@@ -74,6 +74,12 @@ const A = {
   nordpass: '🔑 NordPass: все пароли семьи в одном надёжном месте',
   // 07.12.2026 вечер: Vixxar (Addrevenue)
   kosmetika: '🎀 Натуральная косметика и подарочные наборы с доставкой по Испании — Vixxar',
+  // 08.12.2026: AliExpress (CJ), кука 3 дня — засчитывается любая покупка за 3 дня после перехода
+  alinovym: '🛍 AliExpress: скидки на первый заказ, доставка в Испанию',
+  alisklad: '📦 AliExpress со склада в Испании — привезут за несколько дней',
+  alidom: '🏠 Мелочи для дома с AliExpress — дешевле, чем в магазинах',
+  aliavto: '🚗 Автотовары с AliExpress: держатели, регистраторы, чехлы',
+  alitech: '🔋 Пауэрбанки, зарядки и чехлы для телефона с AliExpress',
   // 06.12.2026: гайд «Фальяс 2027» 9 € (бот) и витрина Amazon «Первая квартира в Испании» (партнёрская)
   fallasgaid: '🔥 Гайд «Фальяс 2027 в Валенсии»: что смотреть, когда и где жить — 4,95 € до 31 января',
   amazon: '🛒 Что купить в съёмную квартиру в Испании — подборка на Amazon (партнёрская ссылка)',
@@ -86,6 +92,8 @@ const ROTA_KEYS = [
   'economybookings', 'surfshark', 'arendagaid', 'remont', 'airalo', 'legalizaciya', 'tiqets', 'kondicionery', 'petgood', 'espanole', 'welcome', 'upravlenie',
   'sputnik', 'hidemy', 'videogaid', 'aviaapp', 'montazh', 'qeeq', 'esim', 'vosk', 'autoeurope', 'amigo', 'getrentacar',
   'fallasgaid', 'amazon', 'vpechatleniya', 'kemping', 'vino', 'nordpass', 'chay', 'podarok', 'kosmetika',
+  // 08.12.2026: AliExpress — 5 раз за круг вперемешку
+  'alinovym', 'avto', 'alidom', 'oteli', 'alisklad', 'espanole', 'alitech', 'ipoteka', 'aliavto',
 ];
 export const ROTA = ROTA_KEYS.map(k => [k, A[k]]);
 
@@ -97,6 +105,10 @@ const TOPIC_NEWS = [
   [/(^|[^а-яё])вин[оау]([^а-яё]|$)|винн|винодел|cava/, 'vino'],
   [/кемпинг|глэмпинг|палатк|автодом/, 'kemping'],
   [/косметик|уход\S* за (кож|волос)|крем\S* для (лиц|рук)|шампун|парфюм|духи/, 'kosmetika'],
+  // 08.12.2026: AliExpress по теме
+  [/aliexpress|алиэкспресс|алиэкспрес|temu|shein|посылк\S* из кита|покупк\S* в интернет|онлайн-покупк|чёрн\S* пятниц|черн\S* пятниц|распродаж/, 'alinovym'],
+  [/отключени\S* (свет|электр)|блэкаут|апагон|apag[oó]n|пауэрбанк|зарядк/, 'alitech'],
+  [/видеорегистратор|автотовар|держател\S* для телефон/, 'aliavto'],
   [/парол|взлом\S* (аккаунт|почт)|фишинг/, 'nordpass'],
   [/(отмен|задерж)\S*.{0,15}(рейс|вылет)|забаст\S*.{0,40}(аэропорт|авиа|пилот|ryanair|vueling|iberia)/, 'kompensaciya'],
   [/ипотек|euribor|еврибор/, 'ipoteka'],

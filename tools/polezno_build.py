@@ -126,6 +126,39 @@ def amazon_box(a, lang='ru'):
             f'<a class="go" href="{AMAZON_SHOP}?src=st" target="_blank" rel="sponsored noopener">Открыть подборку на Amazon →</a>'
             '<p style="margin:10px 0 0;font-size:13px;color:#667085">Партнёрская ссылка: цена для вас та же, Amazon платит нам небольшой процент</p></div>\n')
 
+# 08.12.2026: AliExpress (CJ) — блок в КАЖДОЙ статье, раздел подбирается по теме. Ссылки /go/ali* со счётчиком, кука 3 дня:
+# засчитывается любая покупка за 3 дня после перехода, поэтому ведём на раздел, а не на один товар
+ALI = {
+    'alitech': (('🔋', 'Пауэрбанки, фонари и зарядки', 'Пауэрбанки, налобные фонари, кемпинговые лампы и зарядки для телефона на AliExpress обычно в 2–3 раза дешевле, чем в магазинах Испании'),
+                ('🔋', 'Павербанки, ліхтарі та зарядки', 'Павербанки, налобні ліхтарі, кемпінгові лампи та зарядки для телефона на AliExpress зазвичай у 2–3 рази дешевші, ніж у магазинах Іспанії')),
+    'alidom': (('🏠', 'Мелочи для дома дешевле', 'Органайзеры, крючки, уплотнители для окон, ночники, коврики и всё, чего не хватает в съёмной квартире. На AliExpress то же самое заметно дешевле'),
+               ('🏠', 'Дрібниці для дому дешевше', 'Органайзери, гачки, ущільнювачі для вікон, нічники, килимки й усе, чого бракує в орендованій квартирі. На AliExpress те саме помітно дешевше')),
+    'aliavto': (('🚗', 'Автотовары с AliExpress', 'Держатели для телефона, видеорегистраторы, чехлы на сиденья, зарядки в прикуриватель и аптечки. Часто в разы дешевле, чем на заправках и в автосалонах'),
+                ('🚗', 'Автотовари з AliExpress', 'Тримачі для телефона, відеореєстратори, чохли на сидіння, зарядки в прикурювач і аптечки. Часто в рази дешевше, ніж на заправках і в автосалонах')),
+    'alinovym': (('🎁', 'Подарки на AliExpress', 'Игрушки, гаджеты, украшения и мелочи на подарок. Новым покупателям AliExpress даёт скидки на первый заказ, заказывать лучше заранее'),
+                 ('🎁', 'Подарунки на AliExpress', 'Іграшки, гаджети, прикраси й дрібниці на подарунок. Новим покупцям AliExpress дає знижки на перше замовлення, замовляти краще заздалегідь')),
+    'alisklad': (('📦', 'AliExpress со склада в Испании', 'Часть товаров AliExpress лежит на складах в Испании и приезжает за несколько дней, без долгого ожидания из Китая'),
+                 ('📦', 'AliExpress зі складу в Іспанії', 'Частина товарів AliExpress лежить на складах в Іспанії й приїжджає за кілька днів, без довгого очікування з Китаю')),
+}
+def ali_key(a):
+    t = (a.get('slug', '') + ' ' + a.get('title', '')).lower()
+    if re.search(r'otklyucheniya|kemping|svet|esim|fonar', t): return 'alitech'
+    if re.search(r'avto|mayachok|mashin|lodk', t): return 'aliavto'
+    if re.search(r'podark|korol|rozhdestv|novyy-god', t): return 'alinovym'
+    if a.get('tema', '') in {'Аренда', 'Оренда', 'Быт', 'Покупка'} or re.search(r'kvartir|hozyain|zalog|pereezd|propisk', t): return 'alidom'
+    return 'alisklad'
+def ali_box(a, lang='ru'):
+    k = ali_key(a); i, t, d = ALI[k][1 if lang == 'uk' else 0]
+    btn = 'Дивитися на AliExpress' if lang == 'uk' else 'Смотреть на AliExpress'
+    btn2 = 'Знижки новим покупцям' if lang == 'uk' else 'Скидки новым покупателям'
+    note = ('Партнерське посилання: ціна для вас та сама, AliExpress платить нам невеликий відсоток' if lang == 'uk'
+            else 'Партнёрская ссылка: цена для вас та же, AliExpress платит нам небольшой процент')
+    second = '' if k == 'alinovym' else f' <a class="go" href="/go/alinovym?src=st" target="_blank" rel="sponsored noopener" style="background:#fff;color:#101F3B;border:1px solid #101F3B">{btn2} →</a>'
+    return (f'<div class="card" style="border:1px solid #E3E8EF"><h2 style="margin-top:0">{i} {esc(t)}</h2>'
+            f'<p style="margin:0 0 12px">{esc(d)}</p>'
+            f'<a class="go" href="/go/{k}?src=st" target="_blank" rel="sponsored noopener">{btn} →</a>{second}'
+            f'<p style="margin:10px 0 0;font-size:13px;color:#667085">{note}</p></div>\n')
+
 def gaid_box(a):
     keys = [k.strip() for k in a.get('gaid', '').split(',') if k.strip() in GAID_BOX] or GAID_BY_TEMA.get(a.get('tema', ''), [])
     if re.search(r'фальяс|fallas|falles', (a.get('slug', '') + a.get('title', '')), re.I) and 'fallasgaid' not in keys: keys = ['fallasgaid'] + keys
@@ -205,7 +238,7 @@ def article(a, items, lang='ru', ua_ok=False):
     return (head(a['title'], a.get('description', ''), canon, ld, alt_links(a, ua_ok)) +
             f'<body><div class="w"><a class="back" href="/polezno/">← Полезное</a>\n'
             f'<article class="card"><a class="tag" href="/polezno/#{esc(a["tema"])}">{esc(a["tema"])}</a><h1>{esc(a["title"])}</h1>'
-            f'<p class="date">{date_ru(a.get("updated", a["date"]), lang)} · {"Євген Калмиков, Валенсія" if lang == "uk" else "Евгений Калмыков, Валенсия"}</p>\n{video}{render(body)}{gaid_box(a)}{amazon_box(a, lang)}\n</article>\n'
+            f'<p class="date">{date_ru(a.get("updated", a["date"]), lang)} · {"Євген Калмиков, Валенсія" if lang == "uk" else "Евгений Калмыков, Валенсия"}</p>\n{video}{render(body)}{gaid_box(a)}{amazon_box(a, lang)}{ali_box(a, lang)}\n</article>\n'
             f'<div class="cta2"><b>Остались вопросы по своей ситуации?</b>Напишите — дам контакт проверенного специалиста по вашему вопросу. '
             f'<div class="btns">{"".join(btns)}</div></div>\n'
             f'<div class="card more"><h2 style="margin-top:0">Ещё по теме</h2>{more}</div>\n'
