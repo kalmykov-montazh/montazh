@@ -38,8 +38,7 @@ export const PAID = {
   video: {
     title: 'Видеогайд «Договор без ловушек»',
     price: '29 €',
-    live: true,
-    soon: true,
+    live: true, // 08.12.2026 ~02:00 — запуск по «да» Евгения
     plink: 'plink_1UkCYq3Ip4no8kRhjYRjgyS5',
     url: 'https://buy.stripe.com/6oU4gsd9CgeN8ZA7Cq1wY07',
     protect: true,
