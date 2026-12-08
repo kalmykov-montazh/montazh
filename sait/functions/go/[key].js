@@ -44,6 +44,15 @@ const SERVICES = {
   nordpass: 'https://addrevenue.io/t?a=984738&c=3472925',
   // 07.12.2026 вечер: Vixxar (Addrevenue, одобрен на всех 6 площадках) — веганская косметика и подарочные наборы, доставка по Европе
   kosmetika: 'https://addrevenue.io/t?a=988331&c=3472925',
+  // 08.12.2026: AliExpress через CJ (CID 7711902). Диплинков на любой товар CJ не даёт — только готовые ссылки AliExpress (id после 101952002-).
+  // Кука 3 дня: что человек купит за 3 дня после перехода, засчитывается нам. 8 % — аксессуары к телефонам, дом и сад, одежда, детское; 6 % прочее; 2 % техника
+  ali: 'https://www.anrdoezrs.net/click-101952002-17242061',            // главная
+  alinovym: 'https://www.anrdoezrs.net/click-101952002-17242065',       // скидки новичкам до 70 % (без срока)
+  alisklad: 'https://www.anrdoezrs.net/click-101952002-17242118',       // со склада в Испании (Local Shipping), быстрая доставка
+  alidom: 'https://www.anrdoezrs.net/click-101952002-17242063',         // дом и мебель
+  aliavto: 'https://www.anrdoezrs.net/click-101952002-17242069',        // автотовары
+  alitech: 'https://www.anrdoezrs.net/click-101952002-17242082',        // телефоны, аксессуары, электроника
+  alirasprodazha: 'https://www.anrdoezrs.net/click-101952002-17242131', // распродажа до 90 %
   // 07.12.2026: Rentcarla (Addrevenue, 12 % частичная оплата / 5 % полная) — только в статьи-сравнения проката, главный прокат остаётся DiscoverCars (/go/avto)
   rentcarla: 'https://addrevenue.io/t?a=988475&c=3472925',
   // 07.12.2026: English Army — одежда для болельщиков (10 %), только в товарные статьи
