@@ -20,6 +20,14 @@ const SCHOOLS = {
   espanole: { name: 'Españolé International House', mail: 'liuba@ihvalencia.com', wa: '34650268515' }, // 08.12.2026 Евгений: заявки сразу Любе, не через меня
 };
 const HOW = ['WhatsApp', 'Telegram', 'Звонок', 'Email'];
+// 08.12.2026: цель для школы (письмо и таблица) — по-испански с русским, в карточке админу — по-русски
+const GOAL_ES = {
+  'Учебная виза / ВНЖ через учёбу': 'Visado de estudiante / Учебная виза',
+  'Уже живу в Испании, нужен испанский': 'Ya vive en España, quiere aprender español / Уже живёт в Испании',
+  'Экзамен DELE': 'Examen DELE / Экзамен DELE',
+  'Летний лагерь для ребёнка': 'Campamento de verano para un niño / Летний лагерь',
+  'Пока не знаю, нужна консультация': 'Aún no lo sabe, necesita asesoramiento / Нужна консультация',
+};
 const GOALS = ['Учебная виза / ВНЖ через учёбу', 'Уже живу в Испании, нужен испанский', 'Экзамен DELE', 'Летний лагерь для ребёнка', 'Пока не знаю, нужна консультация'];
 const line = (s, n) => String(s || '').replace(/[\r\n\t]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, n);
 
@@ -56,7 +64,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   const howFull = how ? how + (how === 'Telegram' ? ' @' + tgu : '') : '';
   const bornRu = born ? born.split('-').reverse().join('.') : '';
 
-  const row = { num, school: key, schoolName: s.name, to: s.mail || '', name, born: bornRu, mail, phone, how: howFull, goal, note, src: srcName, test };
+  const row = { num, school: key, schoolName: s.name, to: s.mail || '', name, born: bornRu, mail, phone, how: howFull.replace('Звонок', 'Llamada / Звонок'), goal: GOAL_ES[goal] || goal, note, src: srcName, test };
   const toScript = SCRIPT_URL ? fetch(SCRIPT_URL, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(row), redirect: 'follow' })
     .then(r => r.ok).catch(() => false) : Promise.resolve(false);
 
