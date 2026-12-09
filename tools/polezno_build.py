@@ -35,6 +35,8 @@ def inline(s):
     def link(m):
         url = html.unescape(m.group(2))
         ext = url.startswith('http') and 'kalmykovgroup.com' not in url
+        if url.startswith('/go/'):  # 09.12.2026: партнёрские /go/ в тексте — новая вкладка и rel=sponsored
+            return f'<a href="{esc(url)}" target="_blank" rel="sponsored noopener">{m.group(1)}</a>'
         return f'<a href="{esc(url)}"' + (' target="_blank" rel="noopener"' if ext else '') + f'>{m.group(1)}</a>'
     return re.sub(r'\[([^\]]+)\]\(([^)\s]+)\)', link, s)
 
@@ -159,6 +161,54 @@ def ali_box(a, lang='ru'):
             f'<a class="go" href="/go/{k}?src=st" target="_blank" rel="sponsored noopener">{btn} →</a>{second}'
             f'<p style="margin:10px 0 0;font-size:13px;color:#667085">{note}</p></div>\n')
 
+# 09.12.2026 (Евгений: «чтобы на разных статьях была реклама разных партнёрств»): второй блок покупок — партнёр по теме статьи,
+# нет темы — по адресу статьи (детерминированно), чтобы в разных статьях стояли разные партнёры. Ключ шапки «partner_box: <ключ>» перебивает выбор.
+# Ссылки — наши /go/<ключ> со счётчиком (sait/functions/go/[key].js)
+PBOX = {
+    'tehnika': (('📱', 'Техника Xiaomi, OPPO и гаджеты дешевле', 'Телефоны, планшеты, роутеры, роботы-пылесосы, экшн-камеры и мелкая техника в интернет-магазине Gshopper. Многие модели там заметно дешевле, чем в магазинах Испании, а на часть товаров есть промокоды', 'Смотреть на Gshopper', 'Gshopper'),
+                ('📱', 'Техніка Xiaomi, OPPO і гаджети дешевше', 'Телефони, планшети, роутери, роботи-пилососи, екшн-камери й дрібна техніка в інтернет-магазині Gshopper. Багато моделей там помітно дешевші, ніж у магазинах Іспанії, а на частину товарів є промокоди', 'Дивитися на Gshopper', 'Gshopper')),
+    'odezhda': (('👗', 'Недорогая одежда с доставкой в Испанию', 'Одежда, обувь, сумки и вещи для дома в интернет-магазине Newchic. Доставляют по Испании и всей Европе, цены ниже, чем в обычных магазинах', 'Смотреть на Newchic', 'Newchic'),
+                ('👗', 'Недорогий одяг з доставкою в Іспанію', 'Одяг, взуття, сумки й речі для дому в інтернет-магазині Newchic. Доставляють по Іспанії та всій Європі, ціни нижчі, ніж у звичайних магазинах', 'Дивитися на Newchic', 'Newchic')),
+    'kosmetika': (('🎀', 'Натуральная косметика и подарочные наборы', 'Веганская косметика и готовые подарочные наборы Vixxar с доставкой по Испании. Удобно, когда нужен подарок, а времени ходить по магазинам нет', 'Смотреть на Vixxar', 'Vixxar'),
+                  ('🎀', 'Натуральна косметика й подарункові набори', 'Веганська косметика та готові подарункові набори Vixxar з доставкою по Іспанії. Зручно, коли потрібен подарунок, а часу ходити магазинами немає', 'Дивитися на Vixxar', 'Vixxar')),
+    'petgood': (('🦴', 'Корм и всё для питомца с доставкой', 'Корм, лакомства, лежанки и игрушки для собак и кошек в магазине Petgood. Привозят по Испании, не нужно тащить мешки корма из супермаркета', 'Смотреть на Petgood', 'Petgood'),
+                ('🦴', 'Корм і все для улюбленця з доставкою', 'Корм, ласощі, лежанки й іграшки для собак і котів у магазині Petgood. Привозять по Іспанії, не треба тягати мішки корму із супермаркету', 'Дивитися на Petgood', 'Petgood')),
+    'fit2trip': (('🧳', 'Страховка в поездку онлайн', 'Если едете из Испании в другую страну, медицинскую страховку на поездку можно оформить онлайн за пару минут в Fit 2 Trip. Полис придёт на почту', 'Оформить страховку', 'Fit 2 Trip'),
+                 ('🧳', 'Страховка в подорож онлайн', 'Якщо їдете з Іспанії в іншу країну, медичну страховку на поїздку можна оформити онлайн за кілька хвилин у Fit 2 Trip. Поліс прийде на пошту', 'Оформити страховку', 'Fit 2 Trip')),
+    'vpechatleniya': (('🎁', 'Подарок-впечатление вместо вещи', 'Ужин в ресторане, СПА, полёт на воздушном шаре или приключение на выходные. Сертификаты Repagalia по всей Испании, человек сам выбирает дату', 'Выбрать впечатление', 'Repagalia'),
+                      ('🎁', 'Подарунок-враження замість речі', 'Вечеря в ресторані, СПА, політ на повітряній кулі чи пригода на вихідні. Сертифікати Repagalia по всій Іспанії, людина сама обирає дату', 'Обрати враження', 'Repagalia')),
+    'nordpass': (('🔑', 'Все пароли в одном надёжном месте', 'Когда у вас десяток кабинетов (банк, Cl@ve, налоговая, школа, коммуналка), пароли легко потерять. NordPass хранит их надёжно и подставляет сам', 'Попробовать NordPass', 'NordPass'),
+                 ('🔑', 'Усі паролі в одному надійному місці', 'Коли у вас десяток кабінетів (банк, Cl@ve, податкова, школа, комуналка), паролі легко загубити. NordPass зберігає їх надійно й підставляє сам', 'Спробувати NordPass', 'NordPass')),
+    'talkual': (('🇬🇧', 'Английский онлайн с преподавателем', 'Если в Испании нужен ещё и английский для работы или учёбы, в Talkual занятия идут онлайн с живым преподавателем, в удобное время', 'Смотреть Talkual', 'Talkual'),
+                ('🇬🇧', 'Англійська онлайн з викладачем', 'Якщо в Іспанії потрібна ще й англійська для роботи чи навчання, у Talkual заняття йдуть онлайн з живим викладачем, у зручний час', 'Дивитися Talkual', 'Talkual')),
+}
+PBOX_RULES = [
+    (r'sobak|koshk|pitom|zhivotn', 'petgood'),
+    (r'podark|korol|rozhdestv|novyy-god', 'kosmetika'),
+    (r'aeroport|dobratsya|arenda-avto|strahovka-pri-arende|kamery', 'fit2trip'),
+    (r'esim|otklyucheniya|svet|mayachok|hozyain', 'tehnika'),
+    (r'arenda-kvartiry|zalog', 'odezhda'),
+    (r'studencheskaya|lager|kurs', 'talkual'),
+    (r'nie-i-tie|propiska|vremennaya-zashchita|bazovyy-schet', 'nordpass'),
+    (r'falyas', 'odezhda'),
+]
+PBOX_POOL = ['tehnika', 'odezhda', 'vpechatleniya', 'kosmetika', 'nordpass']
+def pbox_key(a):
+    k = a.get('partner_box', '').strip()
+    if k in PBOX: return k
+    t = a.get('slug', '')
+    for rx, k in PBOX_RULES:
+        if re.search(rx, t): return k
+    return PBOX_POOL[sum(map(ord, t)) % len(PBOX_POOL)]
+def partner_box(a, lang='ru'):
+    k = pbox_key(a); i, t, d, btn, brand = PBOX[k][1 if lang == 'uk' else 0]
+    note = (f'Партнерське посилання: ціна для вас та сама, {brand} платить нам невеликий відсоток' if lang == 'uk'
+            else f'Партнёрская ссылка: цена для вас та же, {brand} платит нам небольшой процент')
+    return (f'<div class="card" style="border:1px solid #E3E8EF"><h2 style="margin-top:0">{i} {esc(t)}</h2>'
+            f'<p style="margin:0 0 12px">{esc(d)}</p>'
+            f'<a class="go" href="/go/{k}?src=st" target="_blank" rel="sponsored noopener">{btn} →</a>'
+            f'<p style="margin:10px 0 0;font-size:13px;color:#667085">{note}</p></div>\n')
+
 def gaid_box(a):
     keys = [k.strip() for k in a.get('gaid', '').split(',') if k.strip() in GAID_BOX] or GAID_BY_TEMA.get(a.get('tema', ''), [])
     if re.search(r'фальяс|fallas|falles', (a.get('slug', '') + a.get('title', '')), re.I) and 'fallasgaid' not in keys: keys = ['fallasgaid'] + keys
@@ -238,7 +288,7 @@ def article(a, items, lang='ru', ua_ok=False):
     return (head(a['title'], a.get('description', ''), canon, ld, alt_links(a, ua_ok)) +
             f'<body><div class="w"><a class="back" href="/polezno/">← Полезное</a>\n'
             f'<article class="card"><a class="tag" href="/polezno/#{esc(a["tema"])}">{esc(a["tema"])}</a><h1>{esc(a["title"])}</h1>'
-            f'<p class="date">{date_ru(a.get("updated", a["date"]), lang)} · {"Євген Калмиков, Валенсія" if lang == "uk" else "Евгений Калмыков, Валенсия"}</p>\n{video}{render(body)}{gaid_box(a)}{amazon_box(a, lang)}{ali_box(a, lang)}\n</article>\n'
+            f'<p class="date">{date_ru(a.get("updated", a["date"]), lang)} · {"Євген Калмиков, Валенсія" if lang == "uk" else "Евгений Калмыков, Валенсия"}</p>\n{video}{render(body)}{gaid_box(a)}{amazon_box(a, lang)}{ali_box(a, lang)}{partner_box(a, lang)}\n</article>\n'
             f'<div class="cta2"><b>Остались вопросы по своей ситуации?</b>Напишите — дам контакт проверенного специалиста по вашему вопросу. '
             f'<div class="btns">{"".join(btns)}</div></div>\n'
             f'<div class="card more"><h2 style="margin-top:0">Ещё по теме</h2>{more}</div>\n'
