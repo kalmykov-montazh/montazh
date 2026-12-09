@@ -138,7 +138,7 @@ alt_es: que-son-las-fallas-de-valencia
 
 > Главное на Фальяс: шум, толпа и огонь. Всё остальное мелочи
 
-- Беруши или детские наушники. На масклету без них с детьми лучше не идти.
+- Беруши или детские наушники. На масклету без них с детьми лучше не идти. Если дома таких нет, посмотрите [детские защитные наушники на Amazon](https://www.amazon.es/s?k=orejeras+antiruido+ninos&tag=kalmykovgroup-21) и [беруши на Amazon](https://www.amazon.es/s?k=tapones+oidos+ruido&tag=kalmykovgroup-21), заказывать лучше заранее, в марте их разбирают.
 - Удобная обувь. За день легко пройти 15–20 км.
 - Одежда, которую не жалко: на кремá летит пепел и искры.
 - Сумка на молнии спереди. В толпе работают карманники, особенно на площади Ayuntamiento и в метро.
@@ -177,4 +177,4 @@ alt_es: que-son-las-fallas-de-valencia
 
 Как можно раньше. Отели рядом с центром на 15–19 марта разбирают за несколько месяцев, цены в эти даты заметно выше обычных. Берите варианты с бесплатной отменой.
 
-Реклама. Ссылки на Trip.com, Aviasales, Kiwitaxi, Simbye, Radical Storage, Tripster, GetYourGuide и DiscoverCars партнёрские: для вас цена такая же, как на сайте сервиса
+Реклама. Ссылки на Trip.com, Aviasales, Kiwitaxi, Simbye, Radical Storage, Tripster, GetYourGuide, DiscoverCars и Amazon партнёрские: для вас цена такая же, как на сайте сервиса
