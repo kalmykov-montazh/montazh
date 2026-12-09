@@ -339,9 +339,24 @@ def proverka_novosti(otvet):
     return (ok1 and ok2 and len(shapka) <= 95), "\n".join(otchet)
 
 
+def popolnit_zapasku(papka, lezhit):
+    """Правило 08.12.2026: в «Новости утро» и «Новости вечер» всегда лежит запаска (сильный пост «С-…»),
+    чтобы слот не пропал, если новость не написана. Нет запаски — переносим ранний «С-…» из «Новости день» (если там 3+)."""
+    if any(not x.startswith("000 ") and x.endswith(".txt") for x in lezhit):
+        return
+    den = sorted(x for x in rclone_ls(f"{POSTY}/Новости день") if x.startswith("С-"))
+    if len(den) < 3 or DRY:
+        return
+    nov = den[0].replace(" ", " запаска ", 1)
+    sh("rclone", "moveto", f"{POSTY}/Новости день/{den[0]}", f"{POSTY}/{papka}/{nov}")
+    log(f"  запаска в «{papka}»: {nov}")
+
+
 def slot_novost(slot, st):
     papka = "Новости утро" if slot == "utro" else "Новости вечер"
     druga = "утро" if slot == "vecher" else "вечер"
+    for p in ("Новости утро", "Новости вечер"):
+        popolnit_zapasku(p, rclone_ls(f"{POSTY}/{p}"))
     lezhit = rclone_ls(f"{POSTY}/{papka}")
     if any(x.startswith(f"000 {DM} ") for x in lezhit):
         zhurnal(f"{slot}: в «{papka}» уже есть новость за {DM} — пропуск")
