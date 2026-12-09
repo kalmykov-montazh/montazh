@@ -122,6 +122,14 @@ def partners(lang):
                 'Usa la banca, las plataformas y las webs de tu país desde fuera, y navega seguro en wifi pública'),
         'vpn2': ('Surfshark', 'https://www.dpbolvw.net/click-101952002-15438560',
                  'Cheaper VPN, one plan for every device in the family' if en else 'VPN más barata, una suscripción para todos los dispositivos de la familia'),
+        # 09.12.2026: покупки — Gshopper (техника), Newchic (одежда, рынок ES), AliExpress (CJ); cta: tech, clothes, ali
+        'tech': ('Gshopper', 'https://kalmykovgroup.com/go/tehnika?src=art_' + lang,
+                 'Xiaomi, OPPO phones, tablets, routers and robot vacuums, often cheaper than in Spanish shops. Choose Global Version' if en else
+                 'Móviles Xiaomi y OPPO, tablets, routers y robots aspiradores, a menudo más baratos que en tienda. Elige Global Version'),
+        'clothes': ('Newchic', 'https://kalmykovgroup.com/go/odezhda?src=art_' + lang,
+                    'Affordable clothes, shoes and home items delivered to Spain' if en else 'Ropa, calzado y cosas para casa a buen precio con envío a España'),
+        'ali': ('AliExpress', 'https://kalmykovgroup.com/go/alinovym?src=art_' + lang,
+                'Chargers, cables, accessories and small items, discount on your first order' if en else 'Cargadores, cables, complementos y cosas pequeñas, descuento en el primer pedido'),
         # 06.12.2026: Addrevenue (канал 3472925, все языки) — для гайдов EN/ES
         'insurance2': ('Fit 2 Trip', 'https://addrevenue.io/t?a=987640&c=3472925',
                        'Travel insurance online in a couple of minutes' if en else 'Seguro de viaje online en un par de minutos'),

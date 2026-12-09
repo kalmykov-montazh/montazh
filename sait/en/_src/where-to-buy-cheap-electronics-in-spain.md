@@ -1,0 +1,38 @@
+title: Where to buy electronics cheaper in Spain: Amazon, Gshopper, AliExpress or shops
+description: Where to buy phones, laptops and gadgets in Spain for less, how Amazon, Gshopper and AliExpress compare, how to avoid a Chinese-version phone and surprise VAT on delivery
+date: 2026-12-09
+tema: Living
+kind: guide
+cta: tech,ali
+alt_ru: gde-kupit-tehniku-deshevle-v-ispanii
+alt_es: donde-comprar-tecnologia-mas-barata-en-espana
+---
+Electronics in Spain often cost more than people expect, and many newcomers notice it the first time they shop for a phone or a laptop. If you buy a phone, laptop, router or robot vacuum in a shopping centre, you usually pay more than you need to. The same models online are often 20–30% cheaper, sometimes more. Below I explain where people in Spain who watch their money buy electronics, how these shops differ and how to avoid a phone that won't work properly here.
+
+> In short, Amazon Spain is best when you want fast delivery and easy returns. Gshopper is the cheapest place for Xiaomi and OPPO gadgets, but you need to check the phone version. Small things like chargers, cables and cases are cheapest on AliExpress
+
+## Why shops are more expensive
+
+The price in a shopping centre includes rent, staff and 21% VAT. An online shop has no rent to pay, so the same box costs less. During sales, for example on Black Friday or from 7 January after Three Kings Day, the gap gets even bigger, because online shops cut prices first.
+
+## Amazon Spain when you need it fast and returnable
+
+Amazon delivers in 1–2 days, and you can return most items within 30 days without giving a reason. If something breaks, Spanish law gives you a 3-year guarantee on electronics bought from an EU seller. So expensive things you can't afford to lose, like a laptop or a washing machine, are safer to buy there. The price can be higher than in Chinese shops, but you get peace of mind.
+
+## Gshopper when you want Xiaomi or OPPO for less
+
+[Gshopper](/go/tehnika?src=st) sells phones, tablets, routers, action cameras and robot vacuums from Xiaomi, OPPO, Vivo and other Chinese brands. Prices are often lower than in Spanish shops, and many models have a promo code right on the product page.
+
+If you buy a phone there, check one thing in the product name. When it says Global Version, it's the international model with Google services and English and Spanish menus. When it says CN Version, it's the Chinese domestic model, and the apps you're used to may be missing. For life in Spain, choose the global version and the phone will work straight out of the box.
+
+## AliExpress for small things
+
+Chargers, cables, cases, car phone holders, bulbs and extension leads on [AliExpress](/go/alitech?src=st) are usually two or three times cheaper than in shops. Some items are stored in Spanish warehouses and arrive in a few days, while the rest ships from China in about two weeks. Expensive electronics are risky there because returns to China take a long time, but small things are a good buy.
+
+## Customs and VAT on orders from China
+
+Since 2021, 21% VAT is charged on every parcel from outside the EU, even the cheapest one. Big platforms like AliExpress and Gshopper usually add this VAT at checkout, so you pay nothing extra on delivery. When a seller hasn't included it, the courier will ask you to pay the VAT plus a handling fee, and the parcel ends up costing more than you planned. Before you pay, check that the basket says VAT is included.
+
+## How not to overpay
+
+Before buying, compare the same model in two or three places. Check who gives the guarantee and where you return the item if it doesn't suit you. Buy electronics you need for years from an EU seller, and order gadgets and small items from China without worry. That way you save money and keep your nerves intact
