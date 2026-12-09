@@ -246,15 +246,18 @@ GUIDES = {
              buy='Comprar →', alt='También en inglés', alt_url='https://buy.stripe.com/4gMdR24D6bYx3Fg7Cq1wY03?utm_source=site&utm_medium=home_es_en',
              live2=('ngb3', 'Fallas 2027', 'Guía de las Fallas 2027', 'Calendario día a día, mascletà, ruta de fallas, Nit del Foc y cremà, dónde dormir y cómo moverse. Con fotos reales', '4,95 € hasta 31/01', 'https://buy.stripe.com/fZu8wI4D6geNcbMg8W1wY04?utm_source=site&utm_medium=home_es&prefilled_promo_code=FALLAS2027', 'PDF · 14 págs.'),
              soon=[('ngb1', 'Nacionalidad y arraigo', 'Nacionalidad y arraigo para latinoamericanos', 'Requisitos, plazos y documentos paso a paso', '19 €')],
-             soon_t='Próximamente'),
+             soon_t='Próximamente',
+             etsy_s='En Etsy también el Checklist de Mudanza, la Chuleta de Trámites y el Pack Mudanza'),
   'en': dict(eye='Kalmykov Group products', h='Our guides', s='Instant PDF after payment. Card, Apple Pay or Google Pay',
              url='https://buy.stripe.com/4gMdR24D6bYx3Fg7Cq1wY03?utm_source=site&utm_medium=home_en',
              tag='PDF · 19 pages', small='GUIDE · PDF', cover='Renting a home in Spain', title='Renting a home in Spain',
              d='What to check before you pay: landlord, contract, deposit, scams, moving in and out. Law as of December 2026, contacts and checklist',
              buy='Buy now →', alt='Also in Spanish', alt_url='https://buy.stripe.com/dRmfZa8TmbYx6Rs09Y1wY02?utm_source=site&utm_medium=home_en_es',
              live2=('ngb3', 'Fallas 2027', 'Las Fallas 2027 guide', 'Day-by-day calendar, mascletà, falla route, Nit del Foc and cremà, where to stay and getting around. With real photos', '€4.95 until 31 Jan', 'https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05?utm_source=site&utm_medium=home_en&prefilled_promo_code=FALLAS2027', 'PDF · 14 pages'),
-             soon=[('ngb1', 'Moving from UK/US', 'Moving to Spain from the UK or US', 'Visas, NIE, bank, health and the first 30 days', '€19')],
-             soon_t='Coming soon'),
+             soon=[],
+             soon_t='Coming soon',
+             etsy=('ngb1', 'Moving from UK/US', 'Moving to Spain from the UK or USA', 'Visa routes, documents from home, tax, pensions, healthcare and driving, with a checklist for every step', '€9.90', 'https://www.etsy.com/listing/4636346688?ref=kalmykovgroup_site', 'PDF · 16 pages · on Etsy', 'PLANNER · PDF', 'Buy on Etsy →'),
+             etsy_s='Also on Etsy'),
 }
 ICON = {'ngb2': '<path d="M4 28h40M8 28V15L24 4l16 11v13M18 28v-8h12v8M14 18h4M30 18h4"/>',
         'ngb3': '<path d="M24 3c4 6 8 9 8 15a8 8 0 0 1-16 0c0-4 3-6 4-10 2 3 4 4 4 7M10 28h28"/>',
@@ -272,10 +275,16 @@ def guides(lang):
     main += (f'<a class="ngc" href="{u2}" target="_blank" rel="noopener">{book(c2, g["small"], cv2)}'
              f'<div><span class="ngt">{tg2}</span><h3>{t2}</h3><p>{d2}</p>'
              f'<div class="ngr"><span class="ngp">{pr2}</span><span class="ngk">{g["buy"]}</span></div></div></a>')
+    # 09.12.2026: товары, которые продаются только на Etsy (Великобритания и США), и ссылка на магазин Etsy
+    if g.get('etsy'):
+        c3, cv3, t3, d3, pr3, u3, tg3, sm3, b3 = g['etsy']
+        main += (f'<a class="ngc" href="{u3}" target="_blank" rel="noopener">{book(c3, sm3, cv3)}'
+                 f'<div><span class="ngt">{tg3}</span><h3>{t3}</h3><p>{d3}</p>'
+                 f'<div class="ngr"><span class="ngp">{pr3}</span><span class="ngk">{b3}</span></div></div></a>')
     soon = ''.join(f'<div class="ngc">{book(c, g["small"], cv)}<div><span class="ngt">{g["soon_t"]}</span><h3>{t}</h3><p>{d}</p>'
                    f'<div class="ngr"><span class="ngp">{pr}</span><span class="ngk soon">{g["soon_t"]}</span></div></div></div>' for c, cv, t, d, pr in g['soon'])
     return (f'<div class="kg-block kg-own"><section class="ng" aria-labelledby="h-ng"><div class="kg-sh"><div><p class="kg-eye">{g["eye"]}</p>'
-            f'<h2 id="h-ng">{g["h"]}</h2><p class="ngs">{g["s"]} · <a href="{g["alt_url"]}" target="_blank" rel="noopener">{g["alt"]}</a></p></div></div>'
+            f'<h2 id="h-ng">{g["h"]}</h2><p class="ngs">{g["s"]} · <a href="{g["alt_url"]}" target="_blank" rel="noopener">{g["alt"]}</a> · <a class="kg-etsy" href="https://kalmykovgroup.etsy.com" target="_blank" rel="noopener">{g["etsy_s"]}</a></p></div></div>'
             f'<div class="ngw">{main}{soon}</div></section></div>')
 
 # 09.12.2026: блок «Покупки» на EN/ES главных (Евгений: «все, что подключается, — на сайт»). Только магазины с доставкой по Испании.
