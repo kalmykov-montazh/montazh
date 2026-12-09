@@ -1,4 +1,4 @@
-title: Dónde comprar tecnología más barata en España: Amazon, Gshopper, AliExpress o tienda
+title: Dónde comprar tecnología más barata en España: comparamos Amazon, PcComponentes, Gshopper y AliExpress
 description: Dónde comprar móviles, portátiles y gadgets más baratos en España, en qué se diferencian Amazon, Gshopper y AliExpress, cómo evitar la versión china del móvil y pagar IVA al recibirlo
 date: 2026-12-09
 tema: Vida
@@ -9,7 +9,7 @@ alt_en: where-to-buy-cheap-electronics-in-spain
 ---
 La tecnología en las tiendas físicas de España suele salir más cara de lo necesario, y se nota en cuanto comparas precios. Si compras un móvil, un portátil, un router o un robot aspirador en un centro comercial, normalmente pagas de más. Los mismos modelos en internet cuestan a menudo un 20–30 % menos, y a veces todavía menos. Aquí te cuento dónde compra tecnología en España la gente que mira cada euro, en qué se diferencian estas tiendas y cómo evitar un móvil que luego no funciona bien.
 
-> En resumen, Amazon España es lo mejor cuando quieres entrega rápida y devolución sin problemas. Gshopper es donde más baratos salen los gadgets de Xiaomi y OPPO, pero hay que mirar la versión del móvil. Las cosas pequeñas como cargadores, cables y fundas salen más baratas en AliExpress
+> En resumen, Amazon España es lo mejor cuando quieres entrega rápida y devolución sin problemas. Gshopper es útil cuando el modelo de Xiaomi u OPPO que buscas no se vende en las tiendas de España, pero hay que mirar la versión del móvil. Las cosas pequeñas como cargadores, cables y fundas salen más baratas en AliExpress
 
 ## Por qué en las tiendas es más caro
 
@@ -21,13 +21,22 @@ Amazon entrega en 1–2 días y la mayoría de productos se pueden devolver en 3
 
 ## Gshopper cuando quieres Xiaomi u OPPO más barato
 
-[Gshopper](/go/tehnika?src=st) vende móviles, tablets, routers, cámaras de acción y robots aspiradores de Xiaomi, OPPO, Vivo y otras marcas chinas. Los precios suelen ser más bajos que en las tiendas de España, y muchos modelos tienen un código de descuento en la misma página del producto.
+[Gshopper](/go/tehnika?src=st) vende móviles, tablets, routers, cámaras de acción y robots aspiradores de Xiaomi, OPPO, Vivo y otras marcas chinas. Tiene modelos que no encuentras en las tiendas de España, y muchos productos llevan un código de descuento en la misma página.
 
 Al comprar un móvil ahí, fíjate en una cosa del nombre. Cuando pone Global Version, es el modelo internacional con los servicios de Google y el menú en español. Cuando pone CN Version, es el modelo para el mercado chino, y puede que falten las aplicaciones de siempre. Para usarlo en España, elige la versión global y el móvil funcionará nada más sacarlo de la caja.
 
 ## AliExpress para las cosas pequeñas
 
 Cargadores, cables, fundas, soportes para el coche, bombillas y alargadores en [AliExpress](/go/alitech?src=st) cuestan dos o tres veces menos que en tienda. Parte de los productos está en almacenes de España y llega en pocos días, y el resto viene de China en unas dos semanas. Comprar tecnología cara ahí es arriesgado porque devolver a China lleva mucho tiempo, pero para cosas pequeñas merece la pena.
+
+## Comparamos precios el 9 de diciembre de 2026
+
+Para no hablar en general, miramos dos productos de Xiaomi que se venden en España y también en Gshopper.
+
+- Móvil POCO X8s 12/512 GB, versión global. En PcComponentes costaba 485 € en oferta, con un precio habitual de 799 €. En Gshopper el mismo móvil costaba 599 dólares
+- Altavoz Xiaomi Sound Outdoor. En PcComponentes se vendía entre 56 y 60 €, y en Gshopper a 79 dólares
+
+Así que en los modelos que se venden oficialmente en España, las tiendas españolas salen más baratas en rebajas. Gshopper compensa cuando el modelo o la versión que quieres no está a la venta en España o se ha agotado. Antes de comprar, mira el precio en dos o tres tiendas, son cinco minutos.
 
 ## Aduana e IVA en pedidos desde China
 

@@ -9,15 +9,15 @@ alt_es: ropa-barata-online-con-envio-a-espana
 ---
 Clothes in Spain vary a lot in price, and the difference between a high street shop and an online order can be two or three times. When you need to dress the family for a new season, buy a winter coat or get shoes for children who grow out of them every six months, it pays to know where to buy what. Below I explain where people in Spain buy affordable clothes, when to expect the sales and how to get the size right when ordering online.
 
-> In short, everyday clothes are cheapest on Newchic and AliExpress. High street shops like Zara and Primark are worth it during the sales from 7 January and in early July
+> In short, Newchic is handy for affordable women's clothing, and AliExpress for accessories and sportswear for the whole family. High street shops like Zara and Primark are worth it during the sales from 7 January and in early July
 
 ## When the sales are in Spain
 
 Spain has two big sales seasons a year. Winter sales start on 7 January, right after Three Kings Day, and summer sales start in early July. During these weeks prices in normal shops drop by 30–50%, and by the end of the sales discounts reach 70%. Black Friday at the end of November also brings discounts both in shops and online.
 
-## Newchic for affordable clothes with delivery
+## Newchic for affordable women's clothing with delivery
 
-[Newchic](/go/odezhda?src=st) sells clothes, shoes, bags and home items at prices well below shopping centres. They deliver to Spain and the rest of Europe, so the order comes to your door and you don't have to go to the post office. The shop is handy when you need lots of basic things at once, such as T-shirts, loungewear, pyjamas or an autumn jacket.
+[Newchic](/go/odezhda?src=st) sells women's clothing: blouses, dresses, trousers, hoodies and outerwear. On 9 December 2026 dresses and trousers there cost $14–39, and jackets and coats $16–42. Prices are shown in dollars, and your bank converts them to euros when you pay. They deliver to Spain and the rest of Europe, so the order comes to your door and you don't have to go to the post office.
 
 ## AliExpress for small items and accessories
 
