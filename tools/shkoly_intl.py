@@ -111,6 +111,7 @@ def build(lang):
     left = set()
     for pg in PAGES:
         s = (SITE / 'shkoly' / pg / 'index.html').read_text(encoding='utf-8')
+        import kg_v2; s = kg_v2.strip(s)   # 10.12.2026: образец без шапки v2
         # цели: значение остаётся русским (сервер принимает только его), подпись — на языке страницы
         for ru, tr in zip(GOALS, GOAL_T[lang]):
             s = s.replace(f'<option>{ru}</option>', f'<option value="@@G{GOALS.index(ru)}@@">{tr}</option>')
@@ -137,3 +138,6 @@ if __name__ == '__main__':
     for lang in ('en', 'es'):
         left = build(lang)
         print(lang, 'готово; без перевода:', left[:20])
+    try:  # 10.12.2026: единый вид v2 (tools/kg_v2.py)
+        import kg_v2; kg_v2.run_all()
+    except Exception as e: print('kg_v2:', e)

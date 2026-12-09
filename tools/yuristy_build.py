@@ -215,3 +215,6 @@ def main():
 
 if __name__ == '__main__':
     main()
+    try:  # 10.12.2026: единый вид v2 (tools/kg_v2.py)
+        import kg_v2; kg_v2.run_all()
+    except Exception as e: print('kg_v2:', e)

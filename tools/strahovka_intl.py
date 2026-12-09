@@ -81,6 +81,7 @@ def build(lang, src):
 
 def main():
     src = (SITE / 'strahovka' / 'index.html').read_text(encoding='utf-8')
+    import kg_v2; src = kg_v2.strip(src)   # 10.12.2026: образец без шапки v2
     for lang, f in OUT.items():
         s, left = build(lang, src)
         f.parent.mkdir(parents=True, exist_ok=True)
@@ -90,3 +91,6 @@ def main():
 
 if __name__ == '__main__':
     main()
+    try:  # 10.12.2026: единый вид v2 (tools/kg_v2.py)
+        import kg_v2; kg_v2.run_all()
+    except Exception as e: print('kg_v2:', e)

@@ -462,3 +462,6 @@ def main(src_dir, removed_list, extra_dir=None):
 
 if __name__ == '__main__':
     main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None, sys.argv[3] if len(sys.argv) > 3 else None)
+    try:  # 10.12.2026: единый вид v2 (tools/kg_v2.py)
+        import kg_v2; kg_v2.run_all()
+    except Exception as e: print('kg_v2:', e)
