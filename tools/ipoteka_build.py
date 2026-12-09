@@ -163,6 +163,7 @@ def build(lang, src):
 def main():
     ru = SITE / 'ipoteka' / 'index.html'
     src = ru.read_text(encoding='utf-8')
+    import kg_v2; src = kg_v2.strip(src)   # 10.12.2026: образец без шапки v2
     # русская: тоже с hreflang на все языки
     r = re.sub(r'<link rel="alternate" hreflang[^>]*>', '', src).replace('<link rel="canonical"', alts() + '<link rel="canonical"', 1)
     ru.write_text(r, encoding='utf-8')
@@ -181,3 +182,6 @@ def main():
 
 if __name__ == '__main__':
     main()
+    try:  # 10.12.2026: единый вид v2 (tools/kg_v2.py)
+        import kg_v2; kg_v2.run_all()
+    except Exception as e: print('kg_v2:', e)

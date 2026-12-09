@@ -671,6 +671,9 @@ def main():
     try:  # 26.11.2026: окошко «имя, фамилия, телефон» перед WhatsApp к партнёру (tools/waform.py)
         import waform; print('окошко WhatsApp:', waform.add_all())
     except Exception as e: print('waform:', e)
+    try:  # 10.12.2026: единый вид v2 всех внутренних страниц и статей (tools/kg_v2.py, одобрено Евгением) — последним шагом
+        import kg_v2; kg_v2.run_all()
+    except Exception as e: print('kg_v2:', e)
 
 if __name__ == '__main__':
     main()
