@@ -1,0 +1,636 @@
+#!/usr/bin/env python3
+"""Робот новостей через Claude API (решение Евгения 09.12.2026 18:33: «переносим новости, экономику и EN/ES на GitHub»).
+
+Раньше эту работу делали задачи по расписанию Claude и тратили недельный лимит. Теперь пишет робот,
+платится бонусными API-кредитами (как перевод на украинский, tools/perevod_ua.py).
+
+Слоты (время Мадрида), каждый раз в день:
+  utro    08:40–11:00  новость дня → «Брокер/Посты/Новости утро/000 ДД.ММ тема.txt» + «Новости сайт/ДД.ММ тема.txt»
+  vecher  16:40–19:00  то же → «Новости вечер»
+  ek1..4  09:20, 13:20, 17:20, 21:20  посты канала экономики → ekonomika/vhod/*.txt (+ раз в день «пятая новость» в Facebook)
+  enes    12:35–18:00  1 новость EN + 1 ES → sait/en/_src, sait/es/_src
+Будильник (budilnik.yml) запускает робота каждые 20 минут, робот делает один ближайший несделанный слот.
+
+Каждый текст проходит scripts/proverka_teksta.py; есть СТОП — модель правит, до 3 раз. Не прошёл — не публикуем
+(для новости остаётся запаска в папке, правило 08.12.2026).
+
+Запуск: python3 tools/novosti_robot.py [slot|auto] [--dry]
+"""
+import datetime
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
+import time
+import urllib.error
+import urllib.request
+import zoneinfo
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+TZ = zoneinfo.ZoneInfo("Europe/Madrid")
+MODEL = os.environ.get("ROBOT_MODEL", "claude-opus-5-5")
+API = "https://api.anthropic.com/v1/messages"
+STATE = ROOT / "robot" / "novosti_sostoyanie.json"
+ZHURNAL = ROOT / "robot" / "novosti_zhurnal.md"
+GOLOS = (ROOT / "robot" / "pravila" / "golos.md").read_text(encoding="utf-8")
+PROVERKA = ROOT / "scripts" / "proverka_teksta.py"
+POSTY = "montazh:Брокер/Посты"
+ZADANIYA = "montazh:Брокер/К публикации/_задания"
+
+SLOTS = [  # имя, начало, конец
+    ("utro", "08:40", "11:00"),
+    ("ek1", "09:20", "12:00"),
+    ("enes", "12:35", "18:00"),
+    ("ek2", "13:20", "16:00"),
+    ("vecher", "16:40", "19:00"),
+    ("ek3", "17:20", "20:00"),
+    ("ek4", "21:20", "23:30"),
+]
+
+DRY = "--dry" in sys.argv
+NOW = datetime.datetime.now(TZ)
+DAY = NOW.strftime("%Y-%m-%d")
+DM = NOW.strftime("%d.%m")
+MES = ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"]
+
+
+# ---------- служебное ----------
+def log(s):
+    print(s, flush=True)
+
+
+def sh(*cmd, check=False):
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    if check and r.returncode:
+        raise RuntimeError(f"{' '.join(cmd)}: {r.stderr[:500]}")
+    return r.stdout
+
+
+def rclone_ls(path, age=None):
+    cmd = ["rclone", "lsf", path, "--files-only", "--max-depth", "1"]
+    if age:
+        cmd += ["--max-age", age]
+    return [l.strip() for l in sh(*cmd).splitlines() if l.strip()]
+
+
+def rclone_put(text, path):
+    if DRY:
+        path = path.replace("montazh:Брокер/Посты/", "montazh:Брокер/Посты/_проба робота/").replace(
+            "montazh:Брокер/К публикации/_задания/", "montazh:Брокер/Посты/_проба робота/_задания/")
+    r = subprocess.run(["rclone", "rcat", path], input=text.encode("utf-8"), capture_output=True)
+    if r.returncode:
+        raise RuntimeError(f"rclone rcat {path}: {r.stderr.decode()[:300]}")
+    log(f"  записал: {path}")
+
+
+def load_state():
+    try:
+        return json.loads(STATE.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def save_state(st):
+    if DRY:
+        return
+    # храним 14 дней
+    granica = (NOW - datetime.timedelta(days=14)).strftime("%Y-%m-%d")
+    st = {k: v for k, v in st.items() if k[:10] >= granica}
+    STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def zhurnal(stroka):
+    log("ЖУРНАЛ: " + stroka)
+    if DRY:
+        return
+    if not ZHURNAL.exists():
+        ZHURNAL.write_text("# Робот новостей — журнал (с 09.12.2026)\n\n", encoding="utf-8")
+    with ZHURNAL.open("a", encoding="utf-8") as f:
+        f.write(f"- {NOW:%d.%m %H:%M} | {stroka}\n")
+
+
+VKL = ROOT / "robot" / "novosti_vkl.txt"  # «да» — робот работает по будильнику; иначе только ручной запуск
+
+
+def vybrat_slot(st):
+    if not (VKL.exists() and VKL.read_text(encoding="utf-8").strip().lower().startswith("да")):
+        return None
+    hm = NOW.strftime("%H:%M")
+    for name, a, b in SLOTS:
+        if a <= hm <= b and st.get(f"{DAY} {name}") in (None, "oshibka"):
+            return name
+    return None
+
+
+# ---------- Claude API ----------
+def claude(system, messages, search=True, max_tokens=8000):
+    kluch = os.environ.get("ANTHROPIC_API_KEY", "")
+    if not kluch:
+        raise RuntimeError("нет секрета ANTHROPIC_API_KEY")
+    msgs = list(messages)
+    tools = [{"type": "web_search_20250305", "name": "web_search", "max_uses": 10}] if search else []
+    for _ in range(6):  # pause_turn у долгого поиска — продолжаем
+        telo = {"model": MODEL, "max_tokens": max_tokens, "system": system, "messages": msgs}
+        if tools:
+            telo["tools"] = tools
+        otvet = None
+        for popytka in range(3):
+            req = urllib.request.Request(API, data=json.dumps(telo).encode(), headers={
+                "x-api-key": kluch, "anthropic-version": "2023-06-01", "content-type": "application/json"})
+            try:
+                with urllib.request.urlopen(req, timeout=600) as r:
+                    otvet = json.load(r)
+                break
+            except urllib.error.HTTPError as e:
+                soob = e.read().decode(errors="replace")[:400]
+                log(f"::warning::API {e.code}: {soob}")
+                if e.code in (400, 401, 403, 404):
+                    raise
+            except Exception as e:
+                log(f"::warning::сбой сети: {e}")
+            time.sleep(30 * (popytka + 1))
+        if otvet is None:
+            raise RuntimeError("API не ответил за 3 попытки")
+        isp = otvet.get("usage", {})
+        log(f"  токены: вход {isp.get('input_tokens')}, выход {isp.get('output_tokens')}, "
+            f"поисков {isp.get('server_tool_use', {}).get('web_search_requests')}")
+        msgs.append({"role": "assistant", "content": otvet["content"]})
+        if otvet.get("stop_reason") == "pause_turn":
+            continue
+        tekst = "".join(c.get("text", "") for c in otvet["content"] if c.get("type") == "text")
+        return tekst.strip(), msgs
+    raise RuntimeError("модель не закончила ответ")
+
+
+def proverit(tekst, statya=False):
+    with tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False, encoding="utf-8") as f:
+        f.write(tekst)
+        put = f.name
+    cmd = [sys.executable, str(PROVERKA), put] + (["--statya"] if statya else [])
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    os.unlink(put)
+    return r.returncode == 0, r.stdout
+
+
+def bez_meta(t):
+    return "\n".join(l for l in t.splitlines() if not l.startswith("@")).strip()
+
+
+def bez_frontmatter(t):
+    return t.split("\n---\n", 1)[1] if "\n---\n" in t else t
+
+
+def sekcii(t):
+    """Разбор ответа: ===ИМЯ=== блоки и строки «КЛЮЧ: значение» вне блоков."""
+    bloki, cur, keys = {}, None, {}
+    for l in t.splitlines():
+        m = re.match(r"^===\s*([^=]+?)\s*===\s*$", l.strip())
+        if m:
+            cur = m.group(1).upper()
+            if cur == "КОНЕЦ":
+                cur = None
+                continue
+            bloki.setdefault(cur, [])
+            bloki[cur].append([])
+            continue
+        if cur:
+            bloki[cur][-1].append(l)
+        else:
+            m = re.match(r"^([А-ЯЁA-Z_0-9]+):\s*(.*)$", l.strip())
+            if m:
+                keys[m.group(1)] = m.group(2).strip()
+    bloki = {k: ["\n".join(x).strip() for x in v] for k, v in bloki.items()}
+    return bloki, keys
+
+
+def chistka(t):
+    t = re.sub(r"[ \t]+\n", "\n", t.strip())
+    t = re.sub(r"\n{3,}", "\n\n", t)
+    if t.endswith(".") and not t.endswith(".."):
+        t = t[:-1]
+    return t
+
+
+def s_proverkoi(system, user, proverka, tries=3):
+    """Пишет, проверяет скриптом, просит исправить. proverka(ответ) -> (ok, отчёт)."""
+    otvet, msgs = claude(system, [{"role": "user", "content": user}])
+    for i in range(tries):
+        ok, otchet = proverka(otvet)
+        if ok:
+            return otvet, True
+        log(f"  проверка {i + 1}: СТОП\n{otchet}")
+        if i == tries - 1:
+            break
+        msgs.append({"role": "user", "content":
+                     "Скрипт проверки текста нашёл ошибки. Исправь их, сохрани смысл, факты, цифры и формат ответа целиком "
+                     "(все блоки ===…=== и строки КЛЮЧ: как раньше). Ничего не ищи заново, если не нужно.\n\n" + otchet})
+        otvet, msgs = claude(system, msgs, search=False)
+    return otvet, False
+
+
+# ---------- общий контекст ----------
+def kontekst_novostei():
+    opub = rclone_ls(f"{POSTY}/Опубликовано", "8d")
+    opub = [x for x in opub if re.search(r"000 |С-|002-", x)][-60:]
+    v_ocheredi = []
+    for d in ("Новости утро", "Новости вечер", "Новости день"):
+        v_ocheredi += [f"{d}/{x}" for x in rclone_ls(f"{POSTY}/{d}")]
+    ek = []
+    try:
+        data = json.loads((ROOT / "sait/ekonomika/_data.json").read_text(encoding="utf-8"))
+        granica = (NOW - datetime.timedelta(days=7)).strftime("%Y%m%d")
+        ek = [f"{x.get('slug', '')[:8]} {x.get('title', '')}" for x in data if x.get("slug", "")[:8] >= granica]
+    except Exception as e:
+        log(f"::warning::не прочитал _data.json экономики: {e}")
+    ssylki = ""
+    try:
+        with urllib.request.urlopen("https://kalmykovgroup.com/novosti/ssylki.txt", timeout=30) as r:
+            ssylki = "\n".join(r.read().decode("utf-8", "replace").splitlines()[-40:])
+    except Exception as e:
+        log(f"::warning::ssylki.txt: {e}")
+    return (f"ВЫШЛО В FACEBOOK ЗА 8 ДНЕЙ (имена файлов):\n" + "\n".join(opub) +
+            f"\n\nЛЕЖИТ В ОЧЕРЕДИ:\n" + "\n".join(v_ocheredi) +
+            f"\n\nКАНАЛ ЭКОНОМИКИ ЗА 7 ДНЕЙ (дата заголовок):\n" + "\n".join(ek) +
+            f"\n\nНОВОСТИ НА САЙТЕ (последние строки ssylki.txt):\n{ssylki}")
+
+
+# ---------- новость дня ----------
+NEWS_RULES = """
+## Задача: новость дня для Facebook Евгения (план «1000 $ с монетизации Facebook»)
+В день 2 новости (утро и вечер), обе самые сильные. Утро и вечер — разные темы. Робот публикации сам выпустит пост в профиль,
+в 9 групп, на сайт и в Telegram-канал новостей, украинскую версию сделает другой робот.
+
+ПЛАНКА — берём, только если новость проходит хотя бы 2 из 4:
+1) о ней сегодня говорит вся Испания (первые полосы El País, El Mundo, RTVE, 20minutos);
+2) касается миллионов людей по всей стране (деньги, жильё, работа, документы, транспорт, цены, налоги, пенсии, ВНЖ);
+3) люди будут спорить в комментариях;
+4) событие крупное: всеобщая забастовка, выборы и решения правительства, Сеута и Мелилья, крупный закон, громкие цены, большие праздники и события страны.
+Залетали: забастовка (164 тыс. просмотров), «горничные, пенсия в 60» (24 тыс.), единый учёт собак и кошек (10 тыс.).
+Не залетали: шестой подряд пост про жилищный декрет, мелкие региональные решения, индексы без истории.
+Одна тема не чаще раза в 2–3 дня, только с новым фактом. Жильё не больше 1 в день. Тот же факт, что уже вышел у нас или в канале экономики, НЕ брать.
+Подача — разные углы: кошелёк, «было — стало», кому выгодно и кому нет, что сделать до какой даты, пример одной семьи, сравнение регионов.
+Громкая беда за 12 часов (крупная авария, катастрофа, наводнение, пожар с жертвами, теракт) — вместо новости пост-сочувствие 400–800 знаков:
+что случилось простыми словами без числа погибших и подробностей, живые слова поддержки без пафоса, практическое (рейсы, дороги, 112), без политики.
+Сеута — только бытовая и денежная сторона. Регион — только если новость реально громкая и в нём (строка @регион: город).
+
+ТЕКСТ: 1 500–2 500 знаков без шапки, без воды: каждый абзац добавляет факт, цифру, «было — стало», расчёт для семьи или что будет дальше.
+Структура: шапка → первый абзац цепляет без кликбейта → что случилось простыми словами → что это значит для читателя → пример с цифрами →
+что дальше или что делать → концовка (эмоция и плавный подвод без прямого вопроса, без точки).
+ШАПКА — первая строка: «ДД месяца: Суть с цифрой», до 90 знаков, после двоеточия С БОЛЬШОЙ БУКВЫ, без точки. Мигалка 🚨 в начале — только если
+касается почти всех и срочно. Обычная — можно одно спокойное эмодзи по теме (🏠 💶 🚆 📄) или без него.
+Каждую цифру сверить по 2+ источникам (официальные: BOE, INE, Moncloa, министерства + крупные СМИ). Расходятся — брать официальный, спорное не писать.
+Каждую сумму однозначно: в месяц или в год.
+
+ПОЛНАЯ ВЕРСИЯ ДЛЯ САЙТА (отдельный блок): разделы
+@что делать:
+- 2–5 пунктов, что сделать читателю
+@подробнее:
+2–4 абзаца с деталями, которые не влезли в пост (условия, сроки, кого не касается)
+@источники:
+https://реальный-адрес | Название источника
+(только реальные адреса из твоего поиска, 2–4 штуки)
+
+ФОРМАТ ОТВЕТА (строго, без markdown и пояснений):
+РЕШЕНИЕ: НОВОСТЬ   (или РЕШЕНИЕ: НЕТ, если сильной новости нет — тогда больше ничего не писать, кроме строки ПРИЧИНА: …)
+ИМЯ: 3–5 слов темы по-русски, без знаков препинания
+ЖУРНАЛ: рубрика | угол подачи | по каким пунктам планки прошла | источники через запятую
+===ПОСТ===
+@тема: новости
+@фото-тема: 2–3 темы для фото (город, дом, транспорт, документы, магазин, море, улица, архитектура)
+(@регион: город — только если нужно)
+
+Шапка
+
+Текст абзацами через пустую строку
+===САЙТ===
+@что делать:
+…
+@подробнее:
+…
+@источники:
+…
+===КОНЕЦ===
+"""
+
+
+def proverka_novosti(otvet):
+    bloki, keys = sekcii(otvet)
+    if keys.get("РЕШЕНИЕ", "").upper().startswith("НЕТ"):
+        return True, ""
+    post = (bloki.get("ПОСТ") or [""])[0]
+    sait = (bloki.get("САЙТ") or [""])[0]
+    if not post or not keys.get("ИМЯ"):
+        return False, "СТОП (исправить):\n  - нет блока ===ПОСТ=== или строки ИМЯ:"
+    telo = bez_meta(post).split("\n", 1)
+    shapka, telo = telo[0], (telo[1] if len(telo) > 1 else "")
+    otchet = []
+    ok1, o1 = proverit(chistka(telo))
+    if not ok1:
+        otchet.append("ПОСТ:\n" + o1)
+    if len(shapka) > 95:
+        otchet.append(f"ПОСТ: шапка длиннее 90 знаков ({len(shapka)})")
+    ok2, o2 = proverit(re.sub(r"(?m)^@\S+:\s*$", "", sait), statya=True)
+    if not ok2:
+        otchet.append("САЙТ:\n" + o2)
+    return (ok1 and ok2 and len(shapka) <= 95), "\n".join(otchet)
+
+
+def slot_novost(slot, st):
+    papka = "Новости утро" if slot == "utro" else "Новости вечер"
+    druga = "утро" if slot == "vecher" else "вечер"
+    lezhit = rclone_ls(f"{POSTY}/{papka}")
+    if any(x.startswith(f"000 {DM} ") for x in lezhit):
+        zhurnal(f"{slot}: в «{papka}» уже есть новость за {DM} — пропуск")
+        return "uzhe"
+    kont = kontekst_novostei()
+    user = (f"Сегодня {NOW.day} {MES[NOW.month - 1]} {NOW.year}, {NOW:%H:%M} по Мадриду. Слот: {'утро' if slot == 'utro' else 'вечер'} "
+            f"(вторая новость дня — {druga}, темы должны быть разными).\n\n{kont}\n\n"
+            "Найди поиском главные новости Испании за сегодня и вчера (6–10 запросов: сначала главные полосы крупных изданий, потом по темам "
+            "деньги, жильё, документы и ВНЖ, транспорт и забастовки, цены, налоги, пенсии). Отбери 3–5 кандидатов, оцени по планке, возьми самого "
+            "сильного, которого у нас ещё не было. Напиши новость по правилам и ответь строго в формате.")
+    system = GOLOS + "\n" + NEWS_RULES
+    otvet, ok = s_proverkoi(system, user, proverka_novosti)
+    bloki, keys = sekcii(otvet)
+    if keys.get("РЕШЕНИЕ", "").upper().startswith("НЕТ"):
+        zapaska(papka, lezhit, keys.get("ПРИЧИНА", ""))
+        return "net"
+    if not ok:
+        zhurnal(f"{slot}: текст не прошёл проверку за 3 раза — не публикую, выйдет запаска")
+        zapaska(papka, lezhit, "не прошла проверка")
+        return "stop"
+    imya = re.sub(r"[^\w ёЁ-]", "", keys["ИМЯ"]).strip()[:60]
+    post = chistka(bloki["ПОСТ"][0])
+    sait = bloki.get("САЙТ", [""])[0].strip()
+    rclone_put(post + "\n", f"{POSTY}/{papka}/000 {DM} {imya}.txt")
+    if sait:
+        rclone_put(sait + "\n", f"{POSTY}/Новости сайт/{DM} {imya}.txt")
+    shapka = bez_meta(post).split("\n", 1)[0]
+    zhurnal(f"{'утро' if slot == 'utro' else 'вечер'} | {shapka} | {keys.get('ЖУРНАЛ', '')} | "
+            f"знаков {len(bez_meta(post))} | проверка: скрипт чисто")
+    return "ok"
+
+
+def zapaska(papka, lezhit, prichina):
+    """Нет сильной новости: в папке должна лежать запаска (сильный пост «С-…»). Нет — переносим ранний «С-…» из «Новости день»."""
+    if any(not x.startswith("000 ") and x.endswith(".txt") for x in lezhit):
+        zhurnal(f"сильной новости нет ({prichina}) — в «{papka}» уже лежит запаска, выйдет она")
+        return
+    den = sorted(x for x in rclone_ls(f"{POSTY}/Новости день") if x.startswith("С-"))
+    if len(den) < 2:
+        zhurnal(f"сильной новости нет ({prichina}), запаски нет, в «Новости день» меньше 2 постов — слот пустой")
+        return
+    if not DRY:
+        sh("rclone", "moveto", f"{POSTY}/Новости день/{den[0]}", f"{POSTY}/{papka}/{den[0]}")
+    zhurnal(f"сильной новости нет ({prichina}) — слот отдан сильному посту «{den[0]}»")
+
+
+# ---------- экономика ----------
+EK_RULES = """
+## Задача: посты для Telegram-канала «Испания: экономика и цены | Kalmykov Group» (t.me/ispaniya_ekonomika)
+Канал про то, что бьёт по кошельку живущих в Испании: бензин, свет, цены в магазинах, зарплаты, налоги, пенсии, пособия, ипотека и Euribor,
+аренда, курс евро. Робот сам подберёт фото, поставит в очередь и опубликует.
+
+ОТБОР — 3 из 4: кошелёк; касается многих; свежее и с цифрой; понятно, что изменится и что делать. Сколько сильных — столько постов,
+обычно 0–3 за заход, не больше 4. Нет сильных — 0 постов, это нормально.
+Крипта и мировые рынки — только со связкой на Испанию («нефть выросла — бензин может подорожать»), крипты не больше одного поста в день,
+без советов покупать или продавать. Не берём войну и Россию, повтор темы за 7 дней без новой цифры, тот же факт, что уже есть у новостей дня.
+Каждую цифру — минимум по двум источникам (INE, BOE, Banco de España, Moncloa, CNMC, El Economista, Expansión, Cinco Días, El País, Idealista, OCU).
+
+ТЕКСТ: заголовок одной строкой до 90 знаков без точки. Тело 500–1100 знаков, 4–7 коротких абзацев через пустую строку. Как Евгений рассказал бы
+знакомому: что случилось, сколько, когда, кого касается. Условия «если — то» полными фразами. Без «я», без «обратитесь к специалисту».
+Последняя строка — плавная мысль или что дальше, без прямого вопроса и без точки.
+
+ФОРМАТ ОТВЕТА (строго): для каждого поста блок
+===ПОСТ===
+ФАЙЛ: тема-латиницей-через-дефис
+@значок: один из ⛽ 💡 🛒 💶 🏠 📉 📈 🧾 👴 ₿ 🗳
+@срочно: нет   (да — только если касается почти всех и сегодня-завтра)
+@в_новости: да или нет   (да — максимум у одного поста, самого интересного)
+@тизер: 1–2 строки для канала новостей
+@фото-тема: дома, улицы города, архитектура, площади, море, магазин, транспорт (еда и рынки — только для постов про цены на еду)
+
+Заголовок
+
+Абзацы
+===КОНЕЦ===
+Если разрешено и есть очень сильный пост — ещё блок
+===FB5===
+Тот же смысл для Facebook, 700–1 300 знаков: шапка одной строкой с цифрой и эмодзи значка (до 90 знаков), пустая строка, текст.
+Предпоследний абзац ровно такой: Такие новости про деньги коротко и каждый день — в нашем канале «Испания: экономика и цены», ссылка в первом комментарии
+Последняя строка — плавная мысль без точки.
+===КОНЕЦ===
+Нет сильных — ответ одной строкой: ПОСТОВ: 0, ПРИЧИНА: …
+"""
+
+
+def proverka_ek(otvet):
+    bloki, _ = sekcii(otvet)
+    otchet, ok = [], True
+    for i, p in enumerate(bloki.get("ПОСТ", [])):
+        telo = bez_meta("\n".join(l for l in p.splitlines() if not l.startswith("ФАЙЛ:")))
+        zag, _, telo = telo.partition("\n")
+        g, o = proverit(chistka(telo))
+        if not g:
+            ok = False
+            otchet.append(f"ПОСТ {i + 1}:\n{o}")
+        if len(zag) > 95:
+            ok = False
+            otchet.append(f"ПОСТ {i + 1}: заголовок длиннее 90 знаков")
+    for p in bloki.get("FB5", []):
+        telo = p.split("\n", 1)[1] if "\n" in p else p
+        telo = telo.replace("«Испания: экономика и цены»", "Испания экономика и цены").replace(" — в нашем канале", " в нашем канале")
+        g, o = proverit(chistka(telo))
+        if not g:
+            ok = False
+            otchet.append(f"FB5:\n{o}")
+    return ok, "\n".join(otchet)
+
+
+def slot_ek(slot, st):
+    data = []
+    try:
+        data = json.loads((ROOT / "sait/ekonomika/_data.json").read_text(encoding="utf-8"))
+    except Exception:
+        pass
+    segodnya = NOW.strftime("%Y%m%d")
+    news_segodnya = any(x.get("news") and x.get("slug", "")[:8] == segodnya for x in data)
+    fb5_bylo = any(k.startswith(DAY) and v == "fb5" for k, v in st.items())
+    kont = kontekst_novostei()
+    prosh = {"ek1": "за ночь с 21:20", "ek2": "с 9:20", "ek3": "с 13:20", "ek4": "с 17:20"}[slot]
+    user = (f"Сегодня {NOW.day} {MES[NOW.month - 1]} {NOW.year}, {NOW:%H:%M} по Мадриду. Ищи экономические новости Испании {prosh} "
+            f"(5–8 запросов).\n\n{kont}\n\n"
+            f"Тизер в канал новостей сегодня {'УЖЕ БЫЛ — у всех постов @в_новости: нет' if news_segodnya else 'ещё не было'}. "
+            f"Пятая новость в Facebook (FB5) сегодня {'УЖЕ БЫЛА — блок FB5 не делать' if fb5_bylo else 'ещё не была — можно одну, для самого сильного поста; тогда у этого поста @в_новости: нет'}.\n"
+            "Ответь строго в формате.")
+    otvet, ok = s_proverkoi(GOLOS + "\n" + EK_RULES, user, proverka_ek)
+    bloki, keys = sekcii(otvet)
+    posty = bloki.get("ПОСТ", [])
+    if not posty:
+        zhurnal(f"экономика {slot}: постов нет ({keys.get('ПРИЧИНА', otvet[:120])})")
+        return "net"
+    if not ok:
+        zhurnal(f"экономика {slot}: тексты не прошли проверку за 3 раза — не публикую")
+        return "stop"
+    vhod = ROOT / "ekonomika" / "vhod"
+    vhod.mkdir(parents=True, exist_ok=True)
+    news_dano = news_segodnya
+    zagolovki = []
+    for i, p in enumerate(posty):
+        stroki = p.splitlines()
+        fail = next((l.split(":", 1)[1].strip() for l in stroki if l.startswith("ФАЙЛ:")), f"post-{i + 1}")
+        fail = re.sub(r"[^a-z0-9-]", "", fail.lower())[:50] or f"post-{i + 1}"
+        tekst = "\n".join(l for l in stroki if not l.startswith("ФАЙЛ:")).strip()
+        if re.search(r"(?m)^@в_новости:\s*да", tekst):  # тизер максимум один в день
+            if news_dano or bloki.get("FB5"):
+                tekst = re.sub(r"(?m)^@в_новости:.*$", "@в_новости: нет", tekst)
+            news_dano = True
+        imya = f"{NOW + datetime.timedelta(minutes=i):%Y-%m-%d_%H%M}_{fail}.txt"
+        if DRY:
+            rclone_put(chistka(tekst) + "\n", f"{POSTY}/_проба робота/экономика/{imya}")
+        else:
+            (vhod / imya).write_text(chistka(tekst) + "\n", encoding="utf-8")
+        zagolovki.append(bez_meta(tekst).split("\n", 1)[0])
+    fb5 = "нет"
+    if bloki.get("FB5") and not fb5_bylo:
+        fb = chistka(bloki["FB5"][0])
+        shapka = fb.split("\n", 1)[0]
+        tema = re.sub(r"[^\w ёЁ-]", "", shapka).strip()[:50]
+        rclone_put(f"@тема: новости\n@фото-тема: город, дом\n\n{fb}\n", f"{POSTY}/Новости утро/000 {DM} {tema}.txt")
+        at = None
+        for hh in ("09:20", "14:20", "21:00"):
+            t = datetime.datetime.combine(NOW.date(), datetime.time(int(hh[:2]), int(hh[3:])), TZ)
+            if t >= NOW + datetime.timedelta(minutes=15):
+                at = t
+                break
+        if at is None:
+            at = datetime.datetime.combine(NOW.date() + datetime.timedelta(days=1), datetime.time(9, 20), TZ)
+        job = {"platform": "fbtext", "kind": "news", "day": f"{at:%Y-%m-%d}", "slot": "СРОЧНО", "at": f"{at:%Y-%m-%d %H:%M}"}
+        rclone_put(json.dumps(job, ensure_ascii=False), f"{ZADANIYA}/{NOW:%Y-%m-%d_%H%M}_fbtext_news_срочно.json")
+        st[f"{DAY} fb5"] = "fb5"
+        fb5 = f"да, выйдет {at:%d.%m %H:%M}"
+    zhurnal(f"экономика {slot}: {len(posty)} пост(ов): {' / '.join(zagolovki)} | FB5 {fb5} | проверка: скрипт чисто")
+    return "ok"
+
+
+# ---------- EN / ES ----------
+ENES_RULES = """
+## Задача: 1 новость на английском и 1 на испанском для сайта kalmykovgroup.com (/en/ и /es/)
+Международный сайт про поездки по Испании и жизнь там, зарабатывает на международных сервисах (перелёты, отели, авто, трансферы, eSIM,
+экскурсии, компенсация за рейс). Новости дают трафик из Google в моменте.
+- EN — британцы и американцы, которые едут в Испанию или живут там: перелёты, забастовки транспорта, аэропорты, правила въезда (EES, ETIAS),
+  туристический налог, правила для туристических квартир, погода и события, которые меняют поездку, праздники, цены
+- ES — латиноамериканцы и испанцы: перелёты Латинская Америка — Испания, миграционные новости как факт, документы, транспорт и забастовки, праздники, цены
+Свежие новости за 1–3 дня, каждый факт по 2+ источникам. Политику, оценки, «кто прав» не писать — только что изменилось и что делать читателю.
+EN и ES — не перевод друг друга, каждая под свою аудиторию (можно одна тема, если важна обеим). Темы не повторять (список ниже).
+Текст 1200–2500 знаков: первый абзац — что случилось и для кого важно; «## What it means for you» / «## Qué significa para ti» — что делать;
+в конце «Sources:» / «Fuentes:» со ссылками [название](адрес). Английский — естественный британский, испанский — нейтральный, на «tú».
+Пиши так же по-человечески и легко, как Евгений по-русски: целые фразы, без пустых связок (let's be honest, here's the thing, seamos sinceros, ojo,
+te lo cuento), без кавычек, кроме прямой речи, тире максимум одно на 1500 знаков, без «not X, but Y» / «no X, sino Y». Без «я», без Claude и ИИ.
+Последняя строка без точки.
+
+ФОРМАТ ОТВЕТА (строго):
+===EN===
+ФАЙЛ: короткий-адрес-латиницей
+title: как ищут в Google, до ~90 знаков
+description: до 160 знаков
+date: ГГГГ-ММ-ДД (сегодня)
+tema: Travel | Life | Money | Documents
+kind: news
+cta: 1–3 из flights, hotels, car, car_vlc, transfer, esim, tours, claim
+---
+текст
+===ES===
+(так же)
+===КОНЕЦ===
+"""
+
+
+def proverka_enes(otvet):
+    bloki, _ = sekcii(otvet)
+    otchet, ok = [], True
+    for yaz in ("EN", "ES"):
+        b = (bloki.get(yaz) or [""])[0]
+        if "\n---\n" not in b:
+            ok = False
+            otchet.append(f"{yaz}: нет шапки с --- или блока")
+            continue
+        g, o = proverit(bez_frontmatter(b), statya=True)
+        if not g:
+            ok = False
+            otchet.append(f"{yaz}:\n{o}")
+    return ok, "\n".join(otchet)
+
+
+def slot_enes(slot, st):
+    sp = {}
+    for yaz in ("en", "es"):
+        d = ROOT / "sait" / yaz / "_src"
+        sp[yaz] = sorted(x.name for x in d.glob("*.md"))[-40:] if d.exists() else []
+    user = (f"Сегодня {DAY}. Уже есть на сайте (не повторять темы):\nEN: {', '.join(sp['en'])}\nES: {', '.join(sp['es'])}\n\n"
+            "Найди поиском свежие новости (5–8 запросов), напиши EN и ES и ответь строго в формате.")
+    otvet, ok = s_proverkoi(GOLOS + "\n" + ENES_RULES, user, proverka_enes)
+    if not ok:
+        zhurnal("EN/ES: не прошли проверку за 3 раза — не публикую")
+        return "stop"
+    bloki, _ = sekcii(otvet)
+    imena = []
+    for yaz in ("EN", "ES"):
+        b = bloki[yaz][0]
+        stroki = b.splitlines()
+        fail = next((l.split(":", 1)[1].strip() for l in stroki if l.startswith("ФАЙЛ:")), "news")
+        fail = re.sub(r"[^a-z0-9-]", "", fail.lower())[:70] or "news"
+        tekst = "\n".join(l for l in stroki if not l.startswith("ФАЙЛ:")).strip()
+        tekst = re.sub(r"(?m)^date:.*$", f"date: {DAY}", tekst)
+        imya = f"{DAY}-{fail}.md"
+        if DRY:
+            rclone_put(chistka(tekst) + "\n", f"{POSTY}/_проба робота/{yaz}/{imya}")
+        else:
+            (ROOT / "sait" / yaz.lower() / "_src" / imya).write_text(chistka(tekst) + "\n", encoding="utf-8")
+        title = next((l[6:].strip() for l in stroki if l.startswith("title:")), "")
+        imena.append(f"{yaz} «{title}»")
+    if not DRY:
+        r = subprocess.run([sys.executable, str(ROOT / "tools" / "intl_build.py")], capture_output=True, text=True)
+        if r.returncode:
+            log(f"::warning::intl_build.py: {r.stderr[-800:]}")
+    zhurnal(f"EN/ES: {' / '.join(imena)} | проверка: скрипт чисто")
+    return "ok"
+
+
+# ---------- запуск ----------
+def main():
+    arg = next((a for a in sys.argv[1:] if not a.startswith("--")), "auto")
+    st = load_state()
+    slot = vybrat_slot(st) if arg == "auto" else arg
+    if not slot:
+        log("сейчас слотов нет — выход")
+        return
+    log(f"слот: {slot}{' (проба, в «_проба робота»)' if DRY else ''}")
+    prezhde = st.get(f"{DAY} {slot}")
+    if not DRY:  # отмечаем сразу, чтобы параллельный запуск не взял тот же слот
+        st[f"{DAY} {slot}"] = "v rabote"
+        save_state(st)
+    try:
+        if slot in ("utro", "vecher"):
+            itog = slot_novost(slot, st)
+        elif slot.startswith("ek"):
+            itog = slot_ek(slot, st)
+        elif slot == "enes":
+            itog = slot_enes(slot, st)
+        else:
+            raise SystemExit(f"неизвестный слот {slot}")
+    except Exception as e:
+        itog = "oshibka2" if prezhde == "oshibka" else "oshibka"  # одна повторная попытка через 20 минут
+        zhurnal(f"{slot}: ОШИБКА {e}")
+        log(f"::error::{slot}: {e}")
+    st[f"{DAY} {slot}"] = itog
+    save_state(st)
+    log(f"::notice::робот новостей: {slot} → {itog}")
+    if itog.startswith("oshibka"):
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

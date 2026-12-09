@@ -1,0 +1,71 @@
+name: Робот новостей — новости дня, экономика, EN/ES (Claude API)
+
+# 09.12.2026, решение Евгения: новости дня (утро и вечер), посты канала экономики и новости EN/ES на сайт
+# переносим с задач Claude на робота с API, чтобы не тратить недельный лимит. Платится бонусными API-кредитами.
+# Слоты и правила — в шапке tools/novosti_robot.py, голос — robot/pravila/golos.md, проверка — scripts/proverka_teksta.py.
+# Запускает будильник (budilnik.yml) каждые 20 минут; робот сам решает, какой слот пора делать.
+# Журнал — robot/novosti_zhurnal.md. Проба без публикации: Run workflow → slot=utro, dry=да (кладёт в «Брокер/Посты/_проба робота»).
+
+on:
+  schedule:
+    - cron: "43 7,15 * * *"
+  workflow_dispatch:
+    inputs:
+      slot: {description: "auto, utro, vecher, ek1, ek2, ek3, ek4, enes", default: "auto"}
+      dry: {description: "проба: да или нет", default: "нет"}
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: {group: novosti-robot, cancel-in-progress: false}
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Есть ли слот
+        id: slot
+        run: |
+          s="${{ github.event.inputs.slot || 'auto' }}"
+          if [ "$s" = "auto" ]; then
+            python3 - <<'EOF' > slot.txt
+          import importlib.util, sys
+          sys.argv = ["x", "auto"]
+          spec = importlib.util.spec_from_file_location("r", "tools/novosti_robot.py"); r = importlib.util.module_from_spec(spec); spec.loader.exec_module(r)
+          print(r.vybrat_slot(r.load_state()) or "")
+          EOF
+            s=$(cat slot.txt)
+          fi
+          echo "slot=$s" >> "$GITHUB_OUTPUT"
+          [ -n "$s" ] && echo "::notice::слот: $s" || echo "слотов сейчас нет"
+      - uses: ./.github/actions/rclone
+        if: steps.slot.outputs.slot != ''
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - name: Написать
+        if: steps.slot.outputs.slot != ''
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          pip install -q pillow >/dev/null 2>&1 || true
+          dry=""; [ "${{ github.event.inputs.dry }}" = "да" ] && dry="--dry"
+          python3 tools/novosti_robot.py "${{ steps.slot.outputs.slot }}" $dry
+      - name: Сохранить
+        if: always() && steps.slot.outputs.slot != ''
+        run: |
+          git add robot/novosti_sostoyanie.json robot/novosti_zhurnal.md ekonomika/vhod sait 2>/dev/null || true
+          if git diff --cached --quiet; then exit 0; fi
+          econ=$(git diff --cached --name-only | grep -c '^ekonomika/vhod/' || true)
+          git config user.name "kalmykov-robot"; git config user.email "robot@kalmykovgroup.com"
+          git commit -qm "Робот новостей: ${{ steps.slot.outputs.slot }}"
+          for i in 1 2 3 4; do git pull -q --rebase --autostash && git push -q && break; sleep 7; done
+          # пуш встроенным ключом сам не запускает другие workflow — запускаем руками
+          [ "$econ" -gt 0 ] && gh workflow run ekonomika.yml --ref main && echo "::notice::экономика: запустил постановку в очередь"
+          git diff HEAD~1 --name-only | grep -q '^sait/' && gh workflow run indexnow.yml --ref main 2>/dev/null || true
