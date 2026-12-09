@@ -124,10 +124,10 @@ def partners(lang):
                  'Cheaper VPN, one plan for every device in the family' if en else 'VPN más barata, una suscripción para todos los dispositivos de la familia'),
         # 09.12.2026: покупки — Gshopper (техника), Newchic (одежда, рынок ES), AliExpress (CJ); cta: tech, clothes, ali
         'tech': ('Gshopper', 'https://kalmykovgroup.com/go/tehnika?src=art_' + lang,
-                 'Xiaomi, OPPO phones, tablets, routers and robot vacuums, often cheaper than in Spanish shops. Choose Global Version' if en else
-                 'Móviles Xiaomi y OPPO, tablets, routers y robots aspiradores, a menudo más baratos que en tienda. Elige Global Version'),
+                 'Xiaomi, OPPO and Vivo phones, tablets and robot vacuums, including models not sold in Spain. Choose Global Version and compare prices first' if en else
+                 'Móviles Xiaomi, OPPO y Vivo, tablets y robots aspiradores, incluso modelos que no se venden en España. Elige Global Version y compara precios'),
         'clothes': ('Newchic', 'https://kalmykovgroup.com/go/odezhda?src=art_' + lang,
-                    'Affordable clothes, shoes and home items delivered to Spain' if en else 'Ropa, calzado y cosas para casa a buen precio con envío a España'),
+                    "Affordable women's clothing, about $14–42 per item, delivered to Spain" if en else 'Ropa de mujer a buen precio, unos 14–42 dólares por prenda, con envío a España'),
         'ali': ('AliExpress', 'https://kalmykovgroup.com/go/alinovym?src=art_' + lang,
                 'Chargers, cables, accessories and small items, discount on your first order' if en else 'Cargadores, cables, complementos y cosas pequeñas, descuento en el primer pedido'),
         # 06.12.2026: Addrevenue (канал 3472925, все языки) — для гайдов EN/ES
