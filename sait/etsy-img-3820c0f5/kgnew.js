@@ -29,8 +29,8 @@ rec.stop();await new Promise(r=>rec.onstop=r);
 const vid=new File([new Blob(ch,{type:'video/mp4'})],KEY.replace('_','-')+'-video.mp4',{type:'video/mp4'});log.push('video '+Math.round(vid.size/1024)+'KB');
 // 4. upload photos + video
 const dt=new DataTransfer();blobs.forEach((b,i)=>dt.items.add(new File([b],FNAME+'-'+(i+1)+'.jpg',{type:'image/jpeg'})));
-let mi=[...document.querySelectorAll('input[type=file]')].find(i=>/image\/jpeg/.test(i.accept));mi.files=dt.files;mi.dispatchEvent(new Event('change',{bubbles:true}));await sl(6000);
-const dv=new DataTransfer();dv.items.add(vid);mi=[...document.querySelectorAll('input[type=file]')].find(i=>/video\/mp4/.test(i.accept));mi.files=dv.files;mi.dispatchEvent(new Event('change',{bubbles:true}));await sl(8000);
+let mi=[...document.querySelectorAll('input[type=file]')].find(i=>/image\/jpeg/.test(i.accept))||document.querySelector('input[type=file]');mi.files=dt.files;mi.dispatchEvent(new Event('change',{bubbles:true}));await sl(6000);
+const dv=new DataTransfer();dv.items.add(vid);mi=[...document.querySelectorAll('input[type=file]')].find(i=>/video\/mp4/.test(i.accept))||document.querySelector('input[type=file]');mi.files=dv.files;mi.dispatchEvent(new Event('change',{bubbles:true}));await sl(8000);
 // 5. texts
 setv(document.querySelector('#listing-title-input'),TITLE);
 const ds=document.querySelector('#listing-description-textarea')||document.querySelector('textarea[name=description]');setv(ds,DESC);
