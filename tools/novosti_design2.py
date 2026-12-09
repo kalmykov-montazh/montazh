@@ -129,7 +129,7 @@ ICONS['transfer'] = f'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="{G
 ICONS['vpn'] = ICONS['strahovka']
 ICONS['fit2trip'] = ICONS['strahovka']
 ICONS['petplan'] = ICONS['strahovka']
-ICONS['vpechatleniya'] = ICONS['vino'] = ICONS['kosmetika'] = ICONS.get('priehal', ICONS['strahovka'])
+ICONS['vpechatleniya'] = ICONS['vino'] = ICONS['kosmetika'] = ICONS['tehnika'] = ICONS['odezhda'] = ICONS.get('priehal', ICONS['strahovka'])
 ICONS['bagazh'] = f'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="{G}" d="M9 2h6a1 1 0 0 1 1 1v3h1a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3v1h-2v-1H9v1H7v-1a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h1V3a1 1 0 0 1 1-1zm1 2v2h4V4zM8 10v7h2v-7zm6 0v7h2v-7z"/></svg>'
 
 # 04.12.2026: платные гайды — тоже в плашки (Евгений: «все три везде крутятся»), /go/<ключ> ведёт в бот
@@ -160,6 +160,9 @@ PROMOS = [
     ('vpechatleniya', 'Подарок-впечатление к праздникам'),
     ('vino', 'Вино к праздникам с доставкой по Испании'),
     ('kosmetika', 'Натуральная косметика в подарок к праздникам'),
+    # 09.12.2026: Addrevenue — Gshopper и Newchic
+    ('tehnika', 'Xiaomi, OPPO и гаджеты дешевле, чем в магазинах'),
+    ('odezhda', 'Недорогая одежда и обувь с доставкой по Испании'),
     # ('avtobus', 'Билеты на автобусы по Испании и Европе'),   # 02.12.2026 (Евгений): автобусы НЕ ставим нигде (Unitiki открывает Москву), пока не договоримся с нормальным европейским перевозчиком (KLR Bus, FlixBus) — тогда вернуть
 ]
 

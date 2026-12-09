@@ -74,6 +74,9 @@ const A = {
   nordpass: '🔑 NordPass: все пароли семьи в одном надёжном месте',
   // 07.12.2026 вечер: Vixxar (Addrevenue)
   kosmetika: '🎀 Натуральная косметика и подарочные наборы с доставкой по Испании — Vixxar',
+  // 09.12.2026: Addrevenue — Gshopper (техника) и Newchic (одежда)
+  tehnika: '📱 Xiaomi, OPPO, роутеры и гаджеты дешевле, чем в магазинах Испании — Gshopper',
+  odezhda: '👗 Недорогая одежда и обувь с доставкой по Испании — Newchic',
   // 08.12.2026: AliExpress (CJ), кука 3 дня — засчитывается любая покупка за 3 дня после перехода
   alinovym: '🛍 AliExpress: скидки на первый заказ, доставка в Испанию',
   alisklad: '📦 AliExpress со склада в Испании — привезут за несколько дней',
@@ -94,6 +97,8 @@ const ROTA_KEYS = [
   'fallasgaid', 'amazon', 'vpechatleniya', 'kemping', 'vino', 'nordpass', 'chay', 'podarok', 'kosmetika',
   // 08.12.2026: AliExpress — 5 раз за круг вперемешку
   'alinovym', 'avto', 'alidom', 'oteli', 'alisklad', 'espanole', 'alitech', 'ipoteka', 'aliavto',
+  // 09.12.2026: Gshopper и Newchic — по 2 раза за круг
+  'tehnika', 'bilety', 'odezhda', 'yuristy', 'tehnika', 'priehal', 'odezhda',
 ];
 export const ROTA = ROTA_KEYS.map(k => [k, A[k]]);
 
@@ -108,6 +113,8 @@ const TOPIC_NEWS = [
   // 08.12.2026: AliExpress по теме
   [/aliexpress|алиэкспресс|алиэкспрес|temu|shein|посылк\S* из кита|покупк\S* в интернет|онлайн-покупк|чёрн\S* пятниц|черн\S* пятниц|распродаж/, 'alinovym'],
   [/отключени\S* (свет|электр)|блэкаут|апагон|apag[oó]n|пауэрбанк|зарядк/, 'alitech'],
+  [/смартфон|телефон\S* (xiaomi|oppo|samsung)|xiaomi|гаджет|планшет|ноутбук|роутер|робот-пылесос|электроник|техник\S* (дешевл|подорож|цен)/, 'tehnika'],
+  [/одежд|обув|куртк|пуховик|модн|\bzara\b|primark|распродаж\S* одежд|сезон\S* скид/, 'odezhda'],
   [/видеорегистратор|автотовар|держател\S* для телефон/, 'aliavto'],
   [/парол|взлом\S* (аккаунт|почт)|фишинг/, 'nordpass'],
   [/(отмен|задерж)\S*.{0,15}(рейс|вылет)|забаст\S*.{0,40}(аэропорт|авиа|пилот|ryanair|vueling|iberia)/, 'kompensaciya'],
