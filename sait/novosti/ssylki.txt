@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+09.12 Поезда в Андалусию с 17 декабря | https://kalmykovgroup.com/novosti/2026-12-09-skorostnye-poezda-iz-madrida-v-andalusiyu-ne-prodayut-do-17 | полная
 09.12 Зарплаты плюс 2,8 цены плюс 4,1 | https://kalmykovgroup.com/novosti/2026-12-09-zarplaty-v-ispanii-za-god-vyrosli-na-2-8-a-tseny-v-noyabre-n | коротко
 09.12 Лотерея сколько остаётся после налога | https://kalmykovgroup.com/novosti/2026-12-09-skolko-ostaetsya-ot-vyigrysha-v-rozhdestvenskoy-loteree-posl | полная
 08.12 Новое правительство в январе | https://kalmykovgroup.com/novosti/2026-12-08-novoe-pravitelstvo-v-ispanii-zhdut-ne-ranshe-serediny-yanvar | полная
@@ -38,4 +39,3 @@
 26.11 Восемь из десяти не потянут аренду | https://kalmykovgroup.com/novosti/2026-11-26-pochti-8-iz-10-arendatorov-ne-potyanut-novuyu-kvartiru-v-svo | полная
 25.11 Мадрид против декрета об аренде | https://kalmykovgroup.com/novosti/2026-11-25-madrid-idet-v-konstitutsionnyy-sud-protiv-dekreta-ob-arende | полная
 25.11 Автономо налог меньше НДС раз в год | https://kalmykovgroup.com/novosti/2026-11-25-avtonomo-nalog-menshe-a-nds-mozhno-podavat-raz-v-god | полная
-24.11 Скидки на транспорт весь 2027 | https://kalmykovgroup.com/novosti/2026-11-24-skidki-na-elektrichki-i-avtobusy-ostavili-na-ves-2027-god | полная
