@@ -31,7 +31,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TZ = zoneinfo.ZoneInfo("Europe/Madrid")
-MODEL = os.environ.get("ROBOT_MODEL", "claude-opus-5-5")
+MODEL = os.environ.get("ROBOT_MODEL", "claude-opus-5-5")          # новости дня
+MODEL_DESHEVLE = os.environ.get("ROBOT_MODEL_EK", "claude-sonnet-5-5")  # экономика и EN/ES
 API = "https://api.anthropic.com/v1/messages"
 STATE = ROOT / "robot" / "novosti_sostoyanie.json"
 ZHURNAL = ROOT / "robot" / "novosti_zhurnal.md"
@@ -126,14 +127,14 @@ def vybrat_slot(st):
 
 
 # ---------- Claude API ----------
-def claude(system, messages, search=True, max_tokens=8000):
+def claude(system, messages, search=True, max_tokens=8000, model=None, poiskov=6):
     kluch = os.environ.get("ANTHROPIC_API_KEY", "")
     if not kluch:
         raise RuntimeError("нет секрета ANTHROPIC_API_KEY")
     msgs = list(messages)
-    tools = [{"type": "web_search_20250305", "name": "web_search", "max_uses": 10}] if search else []
+    tools = [{"type": "web_search_20250305", "name": "web_search", "max_uses": poiskov}] if search else []
     for _ in range(6):  # pause_turn у долгого поиска — продолжаем
-        telo = {"model": MODEL, "max_tokens": max_tokens, "system": system, "messages": msgs}
+        telo = {"model": model or MODEL, "max_tokens": max_tokens, "system": system, "messages": msgs}
         if tools:
             telo["tools"] = tools
         otvet = None
@@ -214,9 +215,9 @@ def chistka(t):
     return t
 
 
-def s_proverkoi(system, user, proverka, tries=3):
+def s_proverkoi(system, user, proverka, tries=3, model=None, poiskov=6):
     """Пишет, проверяет скриптом, просит исправить. proverka(ответ) -> (ok, отчёт)."""
-    otvet, msgs = claude(system, [{"role": "user", "content": user}])
+    otvet, msgs = claude(system, [{"role": "user", "content": user}], model=model, poiskov=poiskov)
     for i in range(tries):
         ok, otchet = proverka(otvet)
         if ok:
@@ -224,10 +225,10 @@ def s_proverkoi(system, user, proverka, tries=3):
         log(f"  проверка {i + 1}: СТОП\n{otchet}")
         if i == tries - 1:
             break
-        msgs.append({"role": "user", "content":
-                     "Скрипт проверки текста нашёл ошибки. Исправь их, сохрани смысл, факты, цифры и формат ответа целиком "
-                     "(все блоки ===…=== и строки КЛЮЧ: как раньше). Ничего не ищи заново, если не нужно.\n\n" + otchet})
-        otvet, msgs = claude(system, msgs, search=False)
+        # правка — новым коротким разговором без результатов поиска (дешевле в разы)
+        pravka = ("Вот твой готовый ответ:\n\n" + otvet + "\n\nСкрипт проверки текста нашёл ошибки. Исправь их, сохрани смысл, "
+                  "факты, цифры и формат ответа целиком (все блоки ===…=== и строки КЛЮЧ: как раньше). Пришли ответ целиком.\n\n" + otchet)
+        otvet, _ = claude(system, [{"role": "user", "content": pravka}], search=False, model=model)
     return otvet, False
 
 
@@ -348,7 +349,7 @@ def slot_novost(slot, st):
     kont = kontekst_novostei()
     user = (f"Сегодня {NOW.day} {MES[NOW.month - 1]} {NOW.year}, {NOW:%H:%M} по Мадриду. Слот: {'утро' if slot == 'utro' else 'вечер'} "
             f"(вторая новость дня — {druga}, темы должны быть разными).\n\n{kont}\n\n"
-            "Найди поиском главные новости Испании за сегодня и вчера (6–10 запросов: сначала главные полосы крупных изданий, потом по темам "
+            "Найди поиском главные новости Испании за сегодня и вчера (до 6 запросов: сначала главные полосы крупных изданий, потом по темам "
             "деньги, жильё, документы и ВНЖ, транспорт и забастовки, цены, налоги, пенсии). Отбери 3–5 кандидатов, оцени по планке, возьми самого "
             "сильного, которого у нас ещё не было. Напиши новость по правилам и ответь строго в формате.")
     system = GOLOS + "\n" + NEWS_RULES
@@ -461,11 +462,11 @@ def slot_ek(slot, st):
     kont = kontekst_novostei()
     prosh = {"ek1": "за ночь с 21:20", "ek2": "с 9:20", "ek3": "с 13:20", "ek4": "с 17:20"}[slot]
     user = (f"Сегодня {NOW.day} {MES[NOW.month - 1]} {NOW.year}, {NOW:%H:%M} по Мадриду. Ищи экономические новости Испании {prosh} "
-            f"(5–8 запросов).\n\n{kont}\n\n"
+            f"(до 5 запросов).\n\n{kont}\n\n"
             f"Тизер в канал новостей сегодня {'УЖЕ БЫЛ — у всех постов @в_новости: нет' if news_segodnya else 'ещё не было'}. "
             f"Пятая новость в Facebook (FB5) сегодня {'УЖЕ БЫЛА — блок FB5 не делать' if fb5_bylo else 'ещё не была — можно одну, для самого сильного поста; тогда у этого поста @в_новости: нет'}.\n"
             "Ответь строго в формате.")
-    otvet, ok = s_proverkoi(GOLOS + "\n" + EK_RULES, user, proverka_ek)
+    otvet, ok = s_proverkoi(GOLOS + "\n" + EK_RULES, user, proverka_ek, model=MODEL_DESHEVLE, poiskov=5)
     bloki, keys = sekcii(otvet)
     posty = bloki.get("ПОСТ", [])
     if not posty:
@@ -570,8 +571,8 @@ def slot_enes(slot, st):
         d = ROOT / "sait" / yaz / "_src"
         sp[yaz] = sorted(x.name for x in d.glob("*.md"))[-40:] if d.exists() else []
     user = (f"Сегодня {DAY}. Уже есть на сайте (не повторять темы):\nEN: {', '.join(sp['en'])}\nES: {', '.join(sp['es'])}\n\n"
-            "Найди поиском свежие новости (5–8 запросов), напиши EN и ES и ответь строго в формате.")
-    otvet, ok = s_proverkoi(GOLOS + "\n" + ENES_RULES, user, proverka_enes)
+            "Найди поиском свежие новости (до 5 запросов), напиши EN и ES и ответь строго в формате.")
+    otvet, ok = s_proverkoi(GOLOS + "\n" + ENES_RULES, user, proverka_enes, model=MODEL_DESHEVLE, poiskov=5)
     if not ok:
         zhurnal("EN/ES: не прошли проверку за 3 раза — не публикую")
         return "stop"
