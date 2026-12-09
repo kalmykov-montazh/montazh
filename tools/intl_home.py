@@ -278,6 +278,31 @@ def guides(lang):
             f'<h2 id="h-ng">{g["h"]}</h2><p class="ngs">{g["s"]} · <a href="{g["alt_url"]}" target="_blank" rel="noopener">{g["alt"]}</a></p></div></div>'
             f'<div class="ngw">{main}{soon}</div></section></div>')
 
+# 09.12.2026: блок «Покупки» на EN/ES главных (Евгений: «все, что подключается, — на сайт»). Только магазины с доставкой по Испании.
+SHOP = {
+ 'en': ('Shopping', 'Shop in Spain for less', 'Electronics, clothes, gifts and home items. Online shops that work well in Spain',
+        [('tehnika', '📱', 'Xiaomi and OPPO for less', 'Phones, routers, robot vacuums · Gshopper'),
+         ('odezhda', '👗', 'Affordable clothes and shoes', 'Delivered across Spain · Newchic'),
+         ('alinovym', '🛍', 'AliExpress', 'First-order discount, Spanish warehouse'),
+         ('amazon', '🛒', 'First flat in Spain', 'Our picks on Amazon.es'),
+         ('vpechatleniya', '🎁', 'Experience gifts', 'Dinners, spa, adventures · Repagalia'),
+         ('nordpass', '🔑', 'All your passwords in one place', 'Bank, tax office, school · NordPass')],
+        'Ad. Affiliate links, the price is the same for you'),
+ 'es': ('Compras', 'Compra más barato en España', 'Tecnología, ropa, regalos y cosas para casa. Tiendas online que funcionan bien en España',
+        [('tehnika', '📱', 'Xiaomi y OPPO más baratos', 'Móviles, routers, robots aspiradores · Gshopper'),
+         ('odezhda', '👗', 'Ropa y calzado a buen precio', 'Envío a toda España · Newchic'),
+         ('alinovym', '🛍', 'AliExpress', 'Descuento en el primer pedido, almacén en España'),
+         ('amazon', '🛒', 'Tu primer piso en España', 'Nuestra selección en Amazon.es'),
+         ('vpechatleniya', '🎁', 'Regala experiencias', 'Cenas, spa, aventuras · Repagalia'),
+         ('nordpass', '🔑', 'Todas tus contraseñas en un sitio', 'Banco, Hacienda, colegio · NordPass')],
+        'Publicidad. Enlaces de afiliado, para ti el precio es el mismo'),
+}
+def shop(lang):
+    eye, h, lead, cards, note = SHOP[lang]
+    rows = ''.join(f'<a href="/go/{k}?src=home_{lang}" target="_blank" rel="sponsored noopener"><span class="fire" style="display:flex;align-items:center;justify-content:center;font-size:24px;background:#F3F5F9">{e}</span><span><b>{t}</b><br>{d}</span></a>\n' for k, e, t, d in cards)
+    return (f'<section class="trip" aria-labelledby="h-shop" style="margin-top:16px"><div class="trip-h"><div><p class="kg-eye">{eye}</p><h2 id="h-shop">{h}</h2><p class="lead">{lead}</p></div></div>'
+            f'<div class="promo">\n{rows}</div><p class="trip-n">{note}</p></section>')
+
 def page(lang, items, ib):
     x = TX[lang]; u = ib.UI[lang]
     ru = (SITE / 'index.html').read_text(encoding='utf-8')
@@ -322,7 +347,7 @@ def page(lang, items, ib):
     else:
         fest = ''
     body = ('<body class="v-c">\n<div class="wrap">\n' + top + hero
-            + guides(lang) + schools(lang) + specialists(lang, ib) + tb
+            + guides(lang) + schools(lang) + specialists(lang, ib) + tb + shop(lang)
             + reads(lang, items, ib) + mp + footer(lang, ib) + '\n</div>\n'
             + '<script src="/kg-event.js?v=2" defer></script>' + js + flf + fest + '\n</body></html>\n')
     return head + body, miss + miss2
