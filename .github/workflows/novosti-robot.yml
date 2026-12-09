@@ -8,7 +8,7 @@ name: Робот новостей — новости дня, экономика,
 
 on:
   schedule:
-    - cron: "43 7,15 * * *"
+    - cron: "7,37 * * * *"   # запасной пуск, если будильник оборвался (без слота робот выходит за секунды)
   workflow_dispatch:
     inputs:
       slot: {description: "auto, utro, vecher, ek1, ek2, ek3, ek4, enes", default: "auto"}
