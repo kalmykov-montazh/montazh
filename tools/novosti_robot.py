@@ -490,7 +490,7 @@ def slot_ek(slot, st):
             news_dano = True
         imya = f"{NOW + datetime.timedelta(minutes=i):%Y-%m-%d_%H%M}_{fail}.txt"
         if DRY:
-            rclone_put(chistka(tekst) + "\n", f"{POSTY}/_проба робота/экономика/{imya}")
+            rclone_put(chistka(tekst) + "\n", f"{POSTY}/экономика/{imya}")
         else:
             (vhod / imya).write_text(chistka(tekst) + "\n", encoding="utf-8")
         zagolovki.append(bez_meta(tekst).split("\n", 1)[0])
@@ -582,12 +582,12 @@ def slot_enes(slot, st):
         b = bloki[yaz][0]
         stroki = b.splitlines()
         fail = next((l.split(":", 1)[1].strip() for l in stroki if l.startswith("ФАЙЛ:")), "news")
-        fail = re.sub(r"[^a-z0-9-]", "", fail.lower())[:70] or "news"
+        fail = re.sub(r"^\d{4}-\d\d-\d\d-", "", re.sub(r"[^a-z0-9-]", "", fail.lower()))[:70] or "news"
         tekst = "\n".join(l for l in stroki if not l.startswith("ФАЙЛ:")).strip()
         tekst = re.sub(r"(?m)^date:.*$", f"date: {DAY}", tekst)
         imya = f"{DAY}-{fail}.md"
         if DRY:
-            rclone_put(chistka(tekst) + "\n", f"{POSTY}/_проба робота/{yaz}/{imya}")
+            rclone_put(chistka(tekst) + "\n", f"{POSTY}/{yaz}/{imya}")
         else:
             (ROOT / "sait" / yaz.lower() / "_src" / imya).write_text(chistka(tekst) + "\n", encoding="utf-8")
         title = next((l[6:].strip() for l in stroki if l.startswith("title:")), "")
