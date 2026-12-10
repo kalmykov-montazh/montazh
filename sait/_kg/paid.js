@@ -116,11 +116,12 @@ export const PAID = {
     file: 'Guide-Las-Fallas-2027-Valencia-Kalmykov-Group.pdf',
   },
   // 10.12.2026: гайд «Покупка жилья в Испании 2027» RU + UA + калькулятор (Google Таблицы). Файлы: /setfile pokupka (RU) и /setfile pokupkaua (UA)
-  // STRIPE: создать ссылку после «да» Евгения, вписать plink и url, убрать soon, live: true
   pokupka: {
     title: 'Гайд «Покупка жилья в Испании 2027»',
     price: '19 €',
-    live: false, soon: true,
+    live: false, soon: true, // 10.12.2026: ссылка Stripe создана. Когда Евгений загрузит файлы (/setfile pokupka, pokupkaua) — soon убрать, live: true
+    plink: 'plink_1Ul9DQ3Ip4no8kRhrY4H7w5S',
+    url: 'https://buy.stripe.com/dRm5kwglO6Ed7Vw5ui1wY08',
     btn: '🏠 Гайд «Покупка жилья в Испании 2027» — 19 €',
     files: ['pokupka', 'pokupkaua'],
     offer: 'Гайд «Покупка жилья в Испании 2027» ведёт от первого просмотра до ключей, на русском и украинском.\n\n' +
@@ -137,7 +138,9 @@ export const PAID = {
   poisk: {
     title: 'Таблица поиска квартиры в Испании',
     price: '5 €',
-    live: false, soon: true,
+    live: false, soon: true, // 10.12.2026: ссылка Stripe создана. Когда Евгений загрузит файлы (/setfile poisk, poiskua) — soon убрать, live: true
+    plink: 'plink_1Ul9Ep3Ip4no8kRh8M9X8Mnh',
+    url: 'https://buy.stripe.com/aFa14g8Tmd2B1x88Gu1wY09',
     btn: '🔑 Таблица поиска квартиры — 5 €',
     files: ['poisk', 'poiskua'],
     offer: 'Таблица поиска квартиры в Google Таблицах, на русском и украинском.\n\n' +
