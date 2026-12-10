@@ -59,6 +59,27 @@ const SERVICES = {
   tekstil: 'https://clk.tradedoubler.com/click?p=402671&a=3512101&g=26197174',
   // 10.12.2026: Awin одобрил ALLPOWERS ES — зарядные станции, пауэрбанки, солнечные панели; 5 %, кука 30 дней (проверено в Chrome Евгения → iallpowers.es)
   zaryad: 'https://www.awin1.com/cread.php?awinmid=107468&awinaffid=3169689&clickref=go',
+  // 10.12.2026 вечер: Tradedoubler (site 3512101) одобрил пачку, ссылки p+a без баннера (проверено в Chrome Евгения, Avast пропускает)
+  axa: 'https://clk.tradedoubler.com/click?p=343758&a=3512101',          // AXA — страховка в поездку
+  iati: 'https://clk.tradedoubler.com/click?p=403039&a=3512101',         // IATI Seguros — страховка в поездку (ES)
+  iatiglobal: 'https://clk.tradedoubler.com/click?p=403043&a=3512101',   // IATI Insurance — то же на английском
+  destinia: 'https://clk.tradedoubler.com/click?p=17509&a=3512101',      // Destinia — отели, перелёты, пакеты
+  ferryhopper: 'https://clk.tradedoubler.com/click?p=377714&a=3512101',  // Ferryhopper — паромы
+  gocity: 'https://clk.tradedoubler.com/click?p=383652&a=3512101',       // Go City — городские карты музеев
+  trainline: 'https://clk.tradedoubler.com/click?p=374691&a=3512101',    // Trainline — поезда по Европе
+  saily: 'https://clk.tradedoubler.com/click?p=391440&a=3512101',        // Saily — eSIM от Nord
+  ecoflow: 'https://clk.tradedoubler.com/click?p=361163&a=3512101',      // EcoFlow — зарядные станции
+  electrolux: 'https://clk.tradedoubler.com/click?p=396967&a=3512101',   // Electrolux — бытовая техника
+  philips: 'https://clk.tradedoubler.com/click?p=402068&a=3512101',      // Philips — техника для дома, аэрогрили
+  rowenta: 'https://clk.tradedoubler.com/click?p=331320&a=3512101',      // Rowenta — пылесосы, утюги
+  tefal: 'https://clk.tradedoubler.com/click?p=331322&a=3512101',        // Tefal — сковородки, кухня
+  ohgar: 'https://clk.tradedoubler.com/click?p=321024&a=3512101',        // Oh'Gar — посуда и всё для кухни
+  tiendanimal: 'https://clk.tradedoubler.com/click?p=306110&a=3512101',  // Tiendanimal — всё для питомцев
+  audible: 'https://clk.tradedoubler.com/click?p=364989&a=3512101',      // Audible — аудиокниги
+  // 10.12.2026 вечер: Addrevenue — Sangean (радиоприёмники, в том числе на батарейках и с ручной зарядкой)
+  radio: 'https://addrevenue.io/t?a=988315&c=3472925',
+  // 10.12.2026 вечер: CJ — NOTINO.es (духи и косметика), диплинк CJ (проверено в Chrome: notino.es с cjevent)
+  notino: 'https://www.anrdoezrs.net/links/101952002/type/dlg/https://www.notino.es/',
   ali: 'https://www.anrdoezrs.net/click-101952002-17242061',            // главная
   alinovym: 'https://www.anrdoezrs.net/click-101952002-17242065',       // скидки новичкам до 70 % (без срока)
   alisklad: 'https://www.anrdoezrs.net/click-101952002-17242118',       // со склада в Испании (Local Shipping), быстрая доставка
