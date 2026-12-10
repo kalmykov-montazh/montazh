@@ -752,3 +752,6 @@ a.trip-all.spec-all{margin-top:14px}
 .ngpr{white-space:nowrap}
 .ngold{font-size:.62em;font-weight:700;color:var(--text-2);opacity:.75;margin-right:4px}
 @media (max-width:640px){.ngdl{font-size:10.5px}}
+
+/* 10.12.2026: витрина гайдов — 3 на виду, остальные в «Ещё гайды» */
+.ngmore{margin-top:14px}.ngmore>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 18px;border-radius:11px;border:1px solid #E3E8F0;background:#fff;color:var(--navy);font:700 14.5px/1 var(--font)}.ngmore>summary::-webkit-details-marker{display:none}.ngmore>summary:after{content:"▾";transition:transform .2s}.ngmore[open]>summary:after{transform:rotate(180deg)}.ngmore>.ngw{margin-top:14px}

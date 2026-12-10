@@ -250,6 +250,8 @@ GUIDES = {
              buy='Comprar →', alt='También en inglés', alt_url='https://buy.stripe.com/4gMdR24D6bYx3Fg7Cq1wY03?utm_source=site&utm_medium=home_es_en',
              live2=('ngb3', 'Fallas 2027', 'Guía de las Fallas 2027', 'Calendario día a día, mascletà, ruta de fallas, Nit del Foc y cremà, dónde dormir y cómo moverse. Con fotos reales', '4,95 € hasta 31/01', 'https://buy.stripe.com/fZu8wI4D6geNcbMg8W1wY04?utm_source=site&utm_medium=home_es&prefilled_promo_code=FALLAS2027', 'PDF · 14 págs.'),
              soon=[('ngb1', 'Nacionalidad y arraigo', 'Nacionalidad y arraigo para latinoamericanos', 'Requisitos, plazos y documentos paso a paso', '19 €')],
+             etsy_more=[('ngb2', 'Comprar vivienda 2027', 'Comprar vivienda en España 2027', 'Guía de 20 páginas y calculadora de gastos. Impuestos de las 17 comunidades, hipoteca y comprobaciones antes de las arras', '24,90 €', 'https://www.etsy.com/listing/4636577752?ref=kalmykovgroup_site', 'PDF + Google Sheets · en Etsy', 'GUÍA + TABLA', 'Comprar en Etsy →'),
+                    ('ngb1', 'Buscar piso', 'Tabla para buscar piso', 'Compara hasta 30 pisos por puntos, dinero para entrar, preguntas en la visita y documentos del inquilino', '5,90 €', 'https://www.etsy.com/listing/4636579210?ref=kalmykovgroup_site', 'Google Sheets · en Etsy', 'TABLA', 'Comprar en Etsy →')], more='Más guías',
              soon_t='Próximamente',
              etsy_s='En Etsy también el Checklist de Mudanza, la Chuleta de Trámites y el Pack Mudanza'),
   'en': dict(eye='Kalmykov Group products', h='Our guides', s='Instant PDF after payment. Card, Apple Pay or Google Pay',
@@ -259,11 +261,13 @@ GUIDES = {
              buy='Buy now →', alt='Also in Spanish', alt_url='https://buy.stripe.com/dRmfZa8TmbYx6Rs09Y1wY02?utm_source=site&utm_medium=home_en_es',
              live2=('ngb3', 'Fallas 2027', 'Las Fallas 2027 guide', 'Day-by-day calendar, mascletà, falla route, Nit del Foc and cremà, where to stay and getting around. With real photos', '€4.95 until 31 Jan', 'https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05?utm_source=site&utm_medium=home_en&prefilled_promo_code=FALLAS2027', 'PDF · 14 pages'),
              soon=[],
+             etsy_more=[('ngb2', 'Buying a home 2027', 'Buying a Home in Spain 2027', '20-page guide and a cost calculator. Taxes for all 17 regions, mortgage and checks before the deposit', '€24.90', 'https://www.etsy.com/listing/4636577037?ref=kalmykovgroup_site', 'PDF + Google Sheets · on Etsy', 'GUIDE + SHEET', 'Buy on Etsy →'),
+                    ('ngb1', 'Apartment search', 'Apartment Search Tracker', 'Compare up to 30 flats by score, move-in money, viewing questions and tenant documents', '€5.90', 'https://www.etsy.com/listing/4636578381?ref=kalmykovgroup_site', 'Google Sheets · on Etsy', 'GOOGLE SHEET', 'Buy on Etsy →')], more='More guides',
              soon_t='Coming soon',
              etsy=('ngb1', 'Moving from UK/US', 'Moving to Spain from the UK or USA', 'Visa routes, documents from home, tax, pensions, healthcare and driving, with a checklist for every step', '€9.90', 'https://www.etsy.com/listing/4636346688?ref=kalmykovgroup_site', 'PDF · 16 pages · on Etsy', 'PLANNER · PDF', 'Buy on Etsy →'),
              etsy_s='Also on Etsy'),
 }
-ICON = {'ngb2': '<path d="M4 28h40M8 28V15L24 4l16 11v13M18 28v-8h12v8M14 18h4M30 18h4"/>',
+ICON = {'ngb4': '<path d="M6 4h36v24H6zM6 12h36M6 20h36M18 4v24M30 4v24"/>', 'ngb2': '<path d="M4 28h40M8 28V15L24 4l16 11v13M18 28v-8h12v8M14 18h4M30 18h4"/>',
         'ngb3': '<path d="M24 3c4 6 8 9 8 15a8 8 0 0 1-16 0c0-4 3-6 4-10 2 3 4 4 4 7M10 28h28"/>',
         'ngb1': '<path d="M2 28h44M6 28V17h6v11M14 28V10l5-4 5 4v18M26 28V14h7v14M35 28V8h3V5h2v3h2v20"/>'}
 
@@ -287,9 +291,16 @@ def guides(lang):
                  f'<div class="ngr"><span class="ngp">{pr3}</span><span class="ngk">{b3}</span></div></div></a>')
     soon = ''.join(f'<div class="ngc">{book(c, g["small"], cv)}<div><span class="ngt">{g["soon_t"]}</span><h3>{t}</h3><p>{d}</p>'
                    f'<div class="ngr"><span class="ngp">{pr}</span><span class="ngk soon">{g["soon_t"]}</span></div></div></div>' for c, cv, t, d, pr in g['soon'])
+    # 10.12.2026: 3 карточки на виду, остальные в свёрнутом блоке (покупка жилья и таблица поиска — на Etsy)
+    more = ''
+    for c4, cv4, t4, d4, pr4, u4, tg4, sm4, b4 in g.get('etsy_more', []):
+        more += (f'<a class="ngc" href="{u4}" target="_blank" rel="noopener">{book(c4, sm4, cv4)}'
+                 f'<div><span class="ngt">{tg4}</span><h3>{t4}</h3><p>{d4}</p>'
+                 f'<div class="ngr"><span class="ngp">{pr4}</span><span class="ngk">{b4}</span></div></div></a>')
+    if more: more = f'<details class="ngmore"><summary>{g["more"]}</summary><div class="ngw">{more}</div></details>'
     return (f'<div class="kg-block kg-own"><section class="ng" aria-labelledby="h-ng"><div class="kg-sh"><div><p class="kg-eye">{g["eye"]}</p>'
             f'<h2 id="h-ng">{g["h"]}</h2><p class="ngs">{g["s"]} · <a href="{g["alt_url"]}" target="_blank" rel="noopener">{g["alt"]}</a> · <a class="kg-etsy" href="https://kalmykovgroup.etsy.com" target="_blank" rel="noopener">{g["etsy_s"]}</a></p></div></div>'
-            f'<div class="ngw">{main}{soon}</div></section></div>')
+            f'<div class="ngw">{main}{soon}</div>{more}</section></div>')
 
 # 09.12.2026: блок «Покупки» на EN/ES главных (Евгений: «все, что подключается, — на сайт»). Только магазины с доставкой по Испании.
 SHOP = {
