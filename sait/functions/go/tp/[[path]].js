@@ -7,7 +7,7 @@
 export async function onRequestGet({ params, request }) {
   const p = Array.isArray(params.path) ? params.path : String(params.path || '').split('/');
   const sub = (p[0] || '').toLowerCase(), code = p[1] || '';
-  if (!/^[a-z0-9-]{1,40}$/.test(sub) || !/^[A-Za-z0-9]{3,24}$/.test(code)) return new Response('Not found', { status: 404 });
+  if (!(sub === '_' || /^[a-z0-9-]{1,40}$/.test(sub)) || !/^[A-Za-z0-9]{3,24}$/.test(code)) return new Response('Not found', { status: 404 });
   const erid = new URL(request.url).searchParams.get('erid') || '';
   const short = `https://${sub === '_' ? '' : sub + '.'}tpk.ro/${code}` + (/^[A-Za-z0-9]{4,30}$/.test(erid) ? `?erid=${erid}` : '');
   const cache = caches.default;
