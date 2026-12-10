@@ -299,6 +299,7 @@ def trip_block(lang, trip):
     b = b.replace('www.discovercars.com/ru/', 'www.discovercars.com/' + ('' if en else 'es/'))
     b = b.replace('locale=ru', f'locale={lang}')
     b = b.replace('aviasales.tpk.ro/Y9TqwkLa?erid=2VtzqvviSsy', f'www.aviasales.com/?marker=809770.{lang}&amp;locale={lang}&amp;currency=eur')
+    b = b.replace('kalmykovgroup.com/go/tp/aviasales/Y9TqwkLa?erid=2VtzqvviSsy', f'www.aviasales.com/?marker=809770.{lang}&amp;locale={lang}&amp;currency=eur')   # 10.12.2026: та же ссылка в виде /go/tp/
     # 28.11.2026: Simbye (Awin, промокод KALMYKOV) — своя метка и язык; HelloSafe (страховка в поездку) и Booking — плитки в полосе акций
     from urllib.parse import quote as _q
     b = re.sub(r'https://www\.awin1\.com/cread\.php\?awinmid=107814&amp;awinaffid=3169689&amp;clickref=ru-promo&amp;ued=[^"]+',
