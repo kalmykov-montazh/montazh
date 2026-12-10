@@ -152,6 +152,55 @@ export const PAID = {
       'На русском:\nhttps://docs.google.com/spreadsheets/d/1r0cMMQg8sTrxWe7gMWVnpk3KVya8W8t1KevQUFY7l6I/copy\n\n' +
       'На украинском:\nhttps://docs.google.com/spreadsheets/d/13Rh7u4bLmst8uOnmrrU2tbubJXTBO9qt3N4nEHZYaoA/copy',
   },
+  // 10.12.2026: таблица хозяина квартиры RU + UA (Google Таблицы). Файлы (PDF доступа): /setfile hozyain (RU) и /setfile hozyainua (UA)
+  hozyain: {
+    title: 'Таблица хозяина квартиры в Испании 2027',
+    price: '9 €',
+    live: false, soon: true, // когда Евгений загрузит файлы — soon убрать, live: true
+    plink: 'plink_1Ul9cA3Ip4no8kRhJ7A4RQFh',
+    url: 'https://buy.stripe.com/6oU5kwglO9Qpb7IaOC1wY0a',
+    btn: '🏘 Таблица хозяина квартиры — 9 €',
+    files: ['hozyain', 'hozyainua'],
+    offer: 'Таблица хозяина квартиры в Испании 2027 в Google Таблицах, на русском и украинском.\n\n' +
+      'Внутри 8 листов: до 5 квартир, аренда по месяцам и долги, расходы по категориям, амортизация 3 %, чистый доход и доходность, ' +
+      'облагаемая часть для резидентов, налог нерезидента 19 % или 24 % с разбивкой по кварталам, журнал ремонта с отметкой 15 дней ' +
+      'и правила 2027 года по залогу, гарантиям и повышению аренды с учётом нового закона.\n\n' +
+      'Цена 9 €. Оплата картой, Apple Pay или Google Pay. Ссылки на таблицу придут сюда сразу после оплаты',
+    upd: 'Когда поменяются правила, пришлю обновлённую версию сюда же',
+    after: 'Таблица хозяина квартиры. Откройте ссылку и нажмите «Создать копию», копия будет ваша.\n\n' +
+      'На русском:\nhttps://docs.google.com/spreadsheets/d/1HfTSeDun1UoYNw-uMTenxt8n0bvRGXBlOyXCuC3VgsE/copy\n\n' +
+      'На украинском:\nhttps://docs.google.com/spreadsheets/d/1JZmqK442ZT-cSXRzeIpl9cYGenlgsXBaC4wtH7nkSrU/copy',
+  },
+  // 10.12.2026: разговорник «Испанский для жизни в Испании» RU + UA. Файлы: /setfile ispanskiy (RU) и /setfile ispanskiyua (UA)
+  ispanskiy: {
+    title: 'Гайд «Испанский для жизни в Испании»',
+    price: '6 €',
+    live: false, soon: true, // когда Евгений загрузит файлы — soon убрать, live: true
+    plink: 'plink_1Ul9dM3Ip4no8kRhdrywuD6j',
+    url: 'https://buy.stripe.com/fZu4gs2uY6Ed1x8g8W1wY0b',
+    btn: '🗣 Испанский для жизни — 6 €',
+    files: ['ispanskiy', 'ispanskiyua'],
+    offer: 'Гайд «Испанский для жизни в Испании», на русском и украинском.\n\n' +
+      'Внутри 100 фраз по 12 ситуациям: врач, аптека и экстренные случаи, банк, аренда, поломки дома, миграционная служба, мэрия и прописка, ' +
+      'школа, звонки, магазины, работа. У каждой фразы есть произношение русскими буквами с ударением, а в конце словарик, числа и дни недели.\n\n' +
+      'Цена 6 €. Оплата картой, Apple Pay или Google Pay. Оба файла придут сюда сразу после оплаты',
+    upd: '',
+  },
+  // 10.12.2026: гид «Валенсия за 3 дня» RU + UA. Файлы: /setfile valencia (RU) и /setfile valenciaua (UA)
+  valencia: {
+    title: 'Гид «Валенсия за 3 дня»',
+    price: '6 €',
+    live: false, soon: true, // когда Евгений загрузит файлы — soon убрать, live: true
+    plink: 'plink_1Ul9eY3Ip4no8kRhY3dQ036v',
+    url: 'https://buy.stripe.com/5kQcMYfhK9Qp8ZAg8W1wY0c',
+    btn: '🌴 Валенсия за 3 дня — 6 €',
+    files: ['valencia', 'valenciaua'],
+    offer: 'Гид «Валенсия за 3 дня», на русском и украинском.\n\n' +
+      'Внутри маршрут по дням (старый город, Город искусств и наук, пляж, Альбуфера и Русафа), транспорт из аэропорта и по городу, ' +
+      'что попробовать, Фальяс 2027, бюджет на 3 дня, полезные мелочи, список вещей и страницы планировщика.\n\n' +
+      'Цена 6 €. Оплата картой, Apple Pay или Google Pay. Оба файла придут сюда сразу после оплаты',
+    upd: 'Когда выйдет программа Фальяс 2027, пришлю обновлённую версию сюда же',
+  },
 };
 
 // Все ключи файлов, которые можно загрузить через /setfile
