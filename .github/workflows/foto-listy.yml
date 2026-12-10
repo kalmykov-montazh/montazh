@@ -1,0 +1,71 @@
+name: Фото из архива по теме — листы для просмотра (Claude)
+
+# 10.12.2026: для новых каруселей. Берёт из «Брокер/Посты/Фото» снимки, у которых в «_темы фото.json» есть слово из tags,
+# кладёт листы с именами файлов в зашифрованный архив (репозиторий публичный — фото открыто не кладём) в ветку tmp-foto.
+
+on:
+  workflow_dispatch:
+    inputs:
+      key:
+        description: "Ключ шифрования"
+        required: true
+      tags:
+        description: "Слова тем через | (например апельсины|цитрус)"
+        required: true
+      limit:
+        description: "Сколько фото не больше"
+        required: false
+        default: "40"
+
+permissions:
+  contents: write
+
+jobs:
+  f:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/rclone
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - env:
+          KEY: ${{ inputs.key }}
+          TAGS: ${{ inputs.tags }}
+          LIM: ${{ inputs.limit }}
+        run: |
+          echo "::add-mask::$KEY"
+          pip install -q pillow
+          mkdir -p src out
+          rclone copyto "montazh:Брокер/Посты/Фото/_темы фото.json" temy.json
+          python3 - <<'PY'
+          import json, os
+          d = json.load(open('temy.json', encoding='utf-8'))
+          tags = [t.strip().lower() for t in os.environ['TAGS'].split('|') if t.strip()]
+          sel = [k for k, v in d.items() if 'не публиковать' not in v and any(t in ' '.join(v).lower() for t in tags)]
+          sel = sel[:int(os.environ.get('LIM') or 40)]
+          open('need.txt', 'w', encoding='utf-8').write('\n'.join(sel))
+          print('::notice::отобрано', len(sel))
+          PY
+          rclone copy "montazh:Брокер/Посты/Фото" src --files-from need.txt
+          rclone copy "montazh:Брокер/Посты/Фото/использованные" src --files-from need.txt
+          python3 - <<'PY'
+          from PIL import Image, ImageOps, ImageDraw
+          import os
+          names = [l for l in open('need.txt', encoding='utf-8').read().split('\n') if l and os.path.exists('src/' + l)]
+          tw, th, cols = 360, 480, 4
+          for p in range(0, len(names), 12):
+              chunk = names[p:p + 12]; rows = (len(chunk) + cols - 1) // cols
+              s = Image.new('RGB', (cols * tw, rows * (th + 22)), 'white'); dr = ImageDraw.Draw(s)
+              for i, n in enumerate(chunk):
+                  im = ImageOps.exif_transpose(Image.open('src/' + n)).convert('RGB'); im.thumbnail((tw, th))
+                  x, y = (i % cols) * tw, (i // cols) * (th + 22)
+                  s.paste(im, (x, y + 22)); dr.text((x + 3, y + 4), n, fill='black')
+              s.save(f'out/list_{p // 12 + 1:02d}.jpg', quality=82)
+          PY
+          tar czf p.tgz out && openssl enc -aes-256-cbc -pbkdf2 -salt -in p.tgz -out p.enc -pass env:KEY
+          mkdir g && cd g && cp ../p.enc . && git init -q && git checkout -q -b tmp-foto
+          git config user.name bot; git config user.email bot@x; git add -A; git commit -qm "f $GITHUB_RUN_ID"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" tmp-foto
