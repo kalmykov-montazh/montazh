@@ -26,6 +26,7 @@ SRC = ROOT / "obmen-korysne" / "_src"
 ZHURNAL = ROOT / "robot" / "korysne_zhurnal.md"
 OCHERED = ROOT / "robot" / "indeksaciya_ochered.md"
 DRY = "--dry" in sys.argv
+nr.METKA = "korysne" + ("-dry" if DRY else "")  # учёт расхода API
 NOW = nr.NOW
 
 SSYLKI = """Партнёрские ссылки (только эти, только через наш адрес t.php; короткие tpk.ro не ставить никогда):
@@ -213,7 +214,7 @@ def main():
             "опт, злотий, як обміняти великі суми, долар старого зразка). В статье про поездку ОБЯЗАТЕЛЬНО перелёты (Aviasales) "
             "+ аренда авто (GetRentacar или Economybookings) + 1–3 сервиса по теме. Сначала найди свежие цифры поиском.\n\n"
             + FORMAT.format(day=day))
-    otvet, ok = s_proverkoi(SYSTEM, user, proverka, tries=3, model=nr.MODEL, poiskov=8)
+    otvet, ok = s_proverkoi(SYSTEM, user, proverka, tries=3, model=nr.MODEL, poiskov=6)
     slug, fajl = razobrat(otvet)
     if not ok or not fajl:
         zapisat_zhurnal(f"НЕ ВЫШЛА: проверка не пройдена за 3 попытки ({(slug or '?')})")

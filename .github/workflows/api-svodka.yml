@@ -1,0 +1,19 @@
+name: Расход API — сводка за неделю
+on:
+  schedule:
+    - cron: "47 6 * * 1"   # пн 07:47 по Мадриду (зимой), до задачи Claude в понедельник
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  svodka:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/api_svodka.py
+      - run: |
+          git add robot/api_rashod_nedelya.md
+          git diff --cached --quiet && exit 0
+          git config user.name "kalmykov-robot"; git config user.email "robot@kalmykovgroup.com"
+          git commit -qm "Расход API: сводка за неделю"
+          for i in 1 2 3; do git pull -q --rebase --autostash && git push -q && break; sleep 5; done

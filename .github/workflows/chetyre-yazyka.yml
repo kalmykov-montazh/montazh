@@ -34,7 +34,7 @@ jobs:
       - name: Сохранить
         if: always()
         run: |
-          git add sait robot/chetyre_yazyka_zhurnal.md robot/indeksaciya_ochered.md 2>/dev/null || true
+          git add robot/api_rashod.csv sait robot/chetyre_yazyka_zhurnal.md robot/indeksaciya_ochered.md 2>/dev/null || true
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "kalmykov-robot"; git config user.email "robot@kalmykovgroup.com"
           git commit -qm "4 языка: статья за ночь (робот)"

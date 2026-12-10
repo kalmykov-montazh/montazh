@@ -24,6 +24,7 @@ S = ROOT / "sait"
 ZHURNAL = ROOT / "robot" / "chetyre_yazyka_zhurnal.md"
 OCHERED = ROOT / "robot" / "indeksaciya_ochered.md"
 DRY = "--dry" in sys.argv
+nr.METKA = "4yazyka" + ("-dry" if DRY else "")  # учёт расхода API
 NOW = nr.NOW
 NO_INTL = ("rastamozhka",)
 
