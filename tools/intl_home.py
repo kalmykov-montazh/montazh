@@ -187,8 +187,7 @@ def schools(lang):
     return (f'<section class="shk" aria-labelledby="h-shk"><div class="kg-sh"><div><p class="kg-eye">{x["shk_eye"]}</p><h2 id="h-shk">{x["shk_h"]}</h2>'
             f'<p class="shks">{x["shk_s"]}</p></div></div><div class="shkw">{cards}'
             f'<a class="shkb" href="{base}?src=main">{x["shk_b"]}<small>{x["shk_bs"]}</small></a></div>'
-            # 06.12.2026: английский онлайн (Talkual, Addrevenue) — только на испанской
-            + ('<p class="shks" style="margin-top:14px">¿Prefieres mejorar tu inglés? <a href="https://addrevenue.io/t?a=987553&amp;c=3472925" target="_blank" rel="sponsored noopener" style="font-weight:700">Clases de inglés online con profesor — Talkual →</a></p>' if lang == 'es' else '')
+            # 10.12.2026: строка «Clases de inglés… Talkual» убрана — Talkual это фрукты, не английский
             + '</section>')
 
 

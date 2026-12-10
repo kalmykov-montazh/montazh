@@ -63,7 +63,8 @@ Una tarjeta regalo de una tienda es un regalo totalmente normal para un adulto.
 
 - **Una experiencia.** Una cena, un spa, un paseo en barco, un taller, un vuelo en globo. Repagalia las vende en caja regalo y la persona elige fecha y lugar: [experiencias de Repagalia](https://addrevenue.io/t?a=985583&c=3472925). Perfecto cuando no sabes qué necesita
 - **Un regalo a domicilio.** En Vez de Flores manda a casa packs en lugar de un ramo (dulces, vino, cosmética) a cualquier punto de España: [regalos con envío a domicilio](https://addrevenue.io/t?a=988661&c=3472925)
-- **Un curso.** Un mes de inglés online con Talkual ([inglés online](https://addrevenue.io/t?a=987553&c=3472925)). Para un peque o un adolescente, un regalo para el verano como un [campamento de español en Valencia](/es/guias/campamento-de-verano-espanol-valencia-ninos-adolescentes)
+- **Un perfume o una joya.** English Army vende perfumes de grandes marcas, pendientes y collares con envío a toda la UE: [perfumes y joyas en English Army](https://addrevenue.io/t?a=987903&c=3472925)
+- **Un curso.** Clases de español en una escuela de tu ciudad. Para un peque o un adolescente, un regalo para el verano como un [campamento de español en Valencia](/es/guias/campamento-de-verano-espanol-valencia-ninos-adolescentes)
 - **Auriculares, un altavoz inteligente o un lector de libros**: [tecnología en Amazon](https://www.amazon.es/s?k=regalos+tecnologia&tag=kalmykovgroup-21)
 - **Un viaje.** Un fin de semana en otra ciudad o los billetes para ver a la familia. Compara [vuelos en Aviasales](https://www.aviasales.com/?marker=809770.es&locale=es&currency=eur) y hoteles en [Trip.com](https://kalmykovgroup.com/go/tp/trip/uSJdIAwK?erid=2Vtzqwjgr3R)
 

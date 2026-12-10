@@ -27,17 +27,17 @@ SHOP = [
     ('vino', 'Подарки', 'Вино к праздникам', 'С доставкой по Испании · 8Wines', 'photo-1510812431401-41d2bd2722f3'),
     ('nordpass', 'Сервисы', 'Все пароли в одном месте', 'Банк, Cl@ve, налоговая · NordPass', 'photo-1614064641938-3bbee52942c7'),
     ('amazonofertas', 'Amazon', 'Скидки дня на Amazon', 'Товары со скидкой, меняются каждый день', 'photo-1607082349566-187342175e2f'),
-    ('alisklad', 'AliExpress', 'AliExpress со склада в Испании', 'Быстрая доставка, без таможни', 'photo-1586528116311-ad8dd3c8310d'),
+    ('alisklad', 'AliExpress', 'AliExpress в Испании', 'Ищите товары с отправкой из Испании', 'photo-1586528116311-ad8dd3c8310d'),
     ('alidom', 'AliExpress', 'AliExpress: дом и кухня', 'Мелочи для квартиры и сада', 'photo-1556911220-bff31c812dba'),
     ('alitech', 'AliExpress', 'AliExpress: электроника', 'Аксессуары к телефону, гаджеты', 'photo-1498049794561-7780e7231661'),
-    ('alirasprodazha', 'AliExpress', 'AliExpress: распродажа', 'Скидки до −90% на подборку', 'photo-1607083206869-4c7672e72a8a'),
+    ('alirasprodazha', 'AliExpress', 'AliExpress на испанском', 'Акции и купоны меняются каждый день', 'photo-1607083206869-4c7672e72a8a'),
     ('aliavto', 'AliExpress', 'AliExpress: всё для машины', 'Держатели, видеорегистраторы, чехлы', 'photo-1503376780353-7e6692767b70'),
     ('v16', 'Для машины', 'Маячок V16 для машины', 'Обязателен в Испании с 2026 года · Amazon', 'photo-1494976388531-d1058494cdd8'),
     ('podarok', 'Подарки', 'Подарки вместо цветов', 'Наборы с доставкой · En Vez de Flores', 'photo-1513201099705-a9746e1e201f'),
     ('chay', 'Еда', 'Чай из Китая с доставкой', 'Магазин в Барселоне · Мой Чай', 'photo-1556679343-c7306c1976bc'),
     ('talkual', 'Еда', 'Фрукты и овощи с фермы', 'Коробки с доставкой · Talkual', 'photo-1610832958506-aa56368176cf'),
     ('petplan', 'Питомцы', 'Страховка для собаки или кошки', 'Лечение и обязательная ответственность · Petplan', 'photo-1450778869180-41d0601e046e'),
-    ('englisharmy', 'Учёба', 'Английский онлайн', 'Уроки с преподавателем · English Army', 'photo-1503676260728-1c00da094a0b'),
+    ('englisharmy', 'Красота', 'Духи, украшения и одежда', 'Известные марки с доставкой по ЕС · English Army', 'photo-1588405748880-12d1d2a59f75'),   # 10.12.2026: это магазин духов, серёжек и одежды, НЕ английский (проверено на english.army)
     # 10.12.2026: Tradedoubler — Minspira 8 %, Resuinsa Home 10 %
     ('tekstil', 'Для дома', 'Постельное бельё и полотенца', 'Испанский производитель · Resuinsa Home', 'photo-1522771739844-6a9f6d5f14af'),
     ('lampy', 'Для дома', 'Лампы и свет для дома', 'С доставкой по Испании · Minspira', 'photo-1507473885765-e6ed057f782c'),
@@ -57,17 +57,17 @@ SHOP_X = {
     'vino': ('Gifts', 'Wine for the holidays', 'Delivered across Spain · 8Wines', 'Regalos', 'Vino para las fiestas', 'Envío a toda España · 8Wines'),
     'nordpass': ('Services', 'All your passwords in one place', 'Bank, Cl@ve, tax office · NordPass', 'Servicios', 'Todas tus contraseñas en un sitio', 'Banco, Cl@ve, Hacienda · NordPass'),
     'amazonofertas': ('Amazon', 'Amazon deals of the day', 'Discounts that change every day', 'Amazon', 'Ofertas del día en Amazon', 'Descuentos que cambian cada día'),
-    'alisklad': ('AliExpress', 'AliExpress from a Spanish warehouse', 'Fast delivery, no customs', 'AliExpress', 'AliExpress desde almacén en España', 'Envío rápido, sin aduana'),
+    'alisklad': ('AliExpress', 'AliExpress in Spain', 'Look for items shipped from Spain', 'AliExpress', 'AliExpress en España', 'Busca productos con envío desde España'),
     'alidom': ('AliExpress', 'AliExpress: home and kitchen', 'Small things for the flat and garden', 'AliExpress', 'AliExpress: hogar y cocina', 'Pequeñas cosas para el piso y el jardín'),
     'alitech': ('AliExpress', 'AliExpress: electronics', 'Phone accessories and gadgets', 'AliExpress', 'AliExpress: electrónica', 'Accesorios para el móvil y gadgets'),
-    'alirasprodazha': ('AliExpress', 'AliExpress: sale', 'Up to −90% on a selection', 'AliExpress', 'AliExpress: rebajas', 'Hasta −90 % en una selección'),
+    'alirasprodazha': ('AliExpress', 'AliExpress Spain', 'Deals and coupons change every day', 'AliExpress', 'AliExpress España', 'Ofertas y cupones que cambian cada día'),
     'aliavto': ('AliExpress', 'AliExpress: car accessories', 'Phone holders, dashcams, seat covers', 'AliExpress', 'AliExpress: todo para el coche', 'Soportes, cámaras para coche, fundas'),
     'v16': ('For the car', 'V16 warning light', 'Mandatory in Spain since 2026 · Amazon', 'Para el coche', 'Baliza V16 para el coche', 'Obligatoria en España desde 2026 · Amazon'),
     'podarok': ('Gifts', 'Gifts instead of flowers', 'Delivered gift boxes · En Vez de Flores', 'Regalos', 'Regalos en vez de flores', 'Cajas regalo con envío · En Vez de Flores'),
     'chay': ('Food', 'Tea delivered in Spain', 'Tea shop in Barcelona · Moychay', 'Comida', 'Té con envío en España', 'Tienda de té en Barcelona · Moychay'),
     'talkual': ('Food', 'Fruit and vegetables from the farm', 'Delivered boxes · Talkual', 'Comida', 'Fruta y verdura de la huerta', 'Cajas a domicilio · Talkual'),
     'petplan': ('Pets', 'Dog or cat insurance', 'Vet care and mandatory liability · Petplan', 'Mascotas', 'Seguro para perro o gato', 'Veterinario y responsabilidad obligatoria · Petplan'),
-    'englisharmy': ('Learning', 'English online', 'Lessons with a teacher · English Army', 'Aprender', 'Inglés online', 'Clases con profesor · English Army'),
+    'englisharmy': ('Beauty', 'Perfume, jewellery and fashion', 'Big brands delivered across the EU · English Army', 'Belleza', 'Perfumes, joyas y moda', 'Grandes marcas con envío a la UE · English Army'),
     'tekstil': ('For home', 'Bed linen and towels', 'Spanish maker · Resuinsa Home', 'Para casa', 'Ropa de cama y toallas', 'Fabricante español · Resuinsa Home'),
     'lampy': ('For home', 'Lamps and lighting for your home', 'Delivered across Spain · Minspira', 'Para casa', 'Lámparas e iluminación para casa', 'Envío a toda España · Minspira'),
 }
@@ -131,17 +131,15 @@ PIN = {'amazones', 'alinovym'}   # всегда на виду (Евгений 10
 
 # 10.12.2026 (Евгений: «яркие плашки со скидками, бегущая строка… чтобы человек клацал»). ТОЛЬКО НАСТОЯЩИЕ скидки,
 # подтверждённые у партнёра. Скидка кончилась — убрать отсюда (у бегущей строки есть дата «до», после неё строка прячется сама).
-DEAL = {'alinovym': '−70%', 'alirasprodazha': 'до −90%', 'amazonofertas': 'Скидки дня'}
+DEAL = {'alinovym': '−70%', 'amazonofertas': 'Скидки дня'}   # 10.12.2026: «до −90%» убрано — страница распродажи AliExpress закрыта (wh_offline)
 # 10.12.2026: значки на EN/ES главной — на языке страницы (раньше там была кириллица)
-DEAL_X = {'en': {'alirasprodazha': 'up to −90%', 'amazonofertas': 'Deals of the day'},
-          'es': {'alirasprodazha': 'hasta −90%', 'amazonofertas': 'Ofertas del día'}}
+DEAL_X = {'en': {'amazonofertas': 'Deals of the day'},
+          'es': {'amazonofertas': 'Ofertas del día'}}
 # (ключ /go, текст, до какой даты включительно ГГГГ-ММ-ДД или '')
 TICKER = [
     ('alinovym', '🔥 AliExpress: до −70% на первый заказ для новых покупателей', ''),
     ('amazonofertas', '⚡ Скидки дня на Amazon Испании — каждый день новые', ''),
     ('simbye', '📶 eSIM для поездок −15% по промокоду KALMYKOV', ''),
-    ('alirasprodazha', '🛍 Распродажа AliExpress: скидки до −90% на подборку', ''),
-    ('alisklad', '🚚 AliExpress со склада в Испании: доставка за несколько дней, без таможни', ''),
 ]
 
 
