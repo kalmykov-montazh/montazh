@@ -63,6 +63,30 @@ def log(s):
     print(s, flush=True)
 
 
+# 10.12.2026: учёт расхода API (решение Евгения: «замеряй, сколько ушло за неделю в таком-то режиме»)
+RASHOD = ROOT / "robot" / "api_rashod.csv"
+METKA = "novosti"  # кто тратит: novosti-<слот>, korysne, 4yazyka
+CENY = {"opus": (4.0, 20.0), "sonnet": (2.0, 10.0), "haiku": (1.0, 5.0)}  # $ за 1 млн вход/выход, 10.12.2026
+
+
+def rashod(model, isp):
+    try:
+        cena = next((v for k, v in CENY.items() if k in model), CENY["opus"])
+        vh = isp.get("input_tokens") or 0
+        cr = isp.get("cache_read_input_tokens") or 0
+        cw = isp.get("cache_creation_input_tokens") or 0
+        vy = isp.get("output_tokens") or 0
+        po = (isp.get("server_tool_use") or {}).get("web_search_requests") or 0
+        usd = (vh * cena[0] + cr * cena[0] * 0.1 + cw * cena[0] * 1.25 + vy * cena[1]) / 1e6 + po * 0.01
+        novyi = not RASHOD.exists()
+        with RASHOD.open("a", encoding="utf-8") as f:
+            if novyi:
+                f.write("vremya,metka,model,vhod,kesh_chtenie,kesh_zapis,vyhod,poiskov,usd\n")
+            f.write(f"{datetime.datetime.now(TZ):%Y-%m-%d %H:%M},{METKA},{model},{vh},{cr},{cw},{vy},{po},{usd:.4f}\n")
+    except Exception as e:
+        log(f"::warning::учёт расхода: {e}")
+
+
 def sh(*cmd, check=False):
     r = subprocess.run(cmd, capture_output=True, text=True)
     if check and r.returncode:
@@ -134,7 +158,10 @@ def claude(system, messages, search=True, max_tokens=8000, model=None, poiskov=6
     msgs = list(messages)
     tools = [{"type": "web_search_20250305", "name": "web_search", "max_uses": poiskov}] if search else []
     for _ in range(6):  # pause_turn у долгого поиска — продолжаем
-        telo = {"model": model or MODEL, "max_tokens": max_tokens, "system": system, "messages": msgs}
+        # 10.12.2026: кэш промптов — правила (system) API запоминает на 5 минут, повтор стоит в 10 раз дешевле
+        telo = {"model": model or MODEL, "max_tokens": max_tokens,
+                "system": [{"type": "text", "text": system, "cache_control": {"type": "ephemeral"}}],
+                "messages": msgs}
         if tools:
             telo["tools"] = tools
         otvet = None
@@ -157,7 +184,9 @@ def claude(system, messages, search=True, max_tokens=8000, model=None, poiskov=6
             raise RuntimeError("API не ответил за 3 попытки")
         isp = otvet.get("usage", {})
         log(f"  токены: вход {isp.get('input_tokens')}, выход {isp.get('output_tokens')}, "
-            f"поисков {isp.get('server_tool_use', {}).get('web_search_requests')}")
+            f"поисков {isp.get('server_tool_use', {}).get('web_search_requests')}, "
+            f"кэш чтение {isp.get('cache_read_input_tokens')}, кэш запись {isp.get('cache_creation_input_tokens')}")
+        rashod(model or MODEL, isp)
         msgs.append({"role": "assistant", "content": otvet["content"]})
         if otvet.get("stop_reason") == "pause_turn":
             continue
@@ -372,11 +401,11 @@ def slot_novost(slot, st):
     kont = kontekst_novostei()
     user = (f"Сегодня {NOW.day} {MES[NOW.month - 1]} {NOW.year}, {NOW:%H:%M} по Мадриду. Слот: {'утро' if slot == 'utro' else 'вечер'} "
             f"(вторая новость дня — {druga}, темы должны быть разными).\n\n{kont}\n\n"
-            "Найди поиском главные новости Испании за сегодня и вчера (до 6 запросов: сначала главные полосы крупных изданий, потом по темам "
+            "Найди поиском главные новости Испании за сегодня и вчера (до 4 запросов: сначала главные полосы крупных изданий, потом по темам "
             "деньги, жильё, документы и ВНЖ, транспорт и забастовки, цены, налоги, пенсии). Отбери 3–5 кандидатов, оцени по планке, возьми самого "
             "сильного, которого у нас ещё не было. Напиши новость по правилам и ответь строго в формате.")
     system = GOLOS + "\n" + NEWS_RULES
-    otvet, ok = s_proverkoi(system, user, proverka_novosti)
+    otvet, ok = s_proverkoi(system, user, proverka_novosti, poiskov=4)
     bloki, keys = sekcii(otvet)
     if keys.get("РЕШЕНИЕ", "").upper().startswith("НЕТ"):
         zapaska(papka, lezhit, keys.get("ПРИЧИНА", ""))
@@ -594,8 +623,8 @@ def slot_enes(slot, st):
         d = ROOT / "sait" / yaz / "_src"
         sp[yaz] = sorted(x.name for x in d.glob("*.md"))[-40:] if d.exists() else []
     user = (f"Сегодня {DAY}. Уже есть на сайте (не повторять темы):\nEN: {', '.join(sp['en'])}\nES: {', '.join(sp['es'])}\n\n"
-            "Найди поиском свежие новости (до 5 запросов), напиши EN и ES и ответь строго в формате.")
-    otvet, ok = s_proverkoi(GOLOS + "\n" + ENES_RULES, user, proverka_enes, model=MODEL_DESHEVLE, poiskov=5)
+            "Найди поиском свежие новости (до 4 запросов), напиши EN и ES и ответь строго в формате.")
+    otvet, ok = s_proverkoi(GOLOS + "\n" + ENES_RULES, user, proverka_enes, model=MODEL_DESHEVLE, poiskov=4)
     if not ok:
         zhurnal("EN/ES: не прошли проверку за 3 раза — не публикую")
         return "stop"
@@ -628,6 +657,7 @@ def main():
     arg = next((a for a in sys.argv[1:] if not a.startswith("--")), "auto")
     st = load_state()
     slot = vybrat_slot(st) if arg == "auto" else arg
+    globals()["METKA"] = f"novosti-{slot}" + ("-dry" if DRY else "")
     if not slot:
         log("сейчас слотов нет — выход")
         return
