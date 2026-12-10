@@ -55,6 +55,24 @@ SSYLKI_INTL = """ССЫЛКИ В EN/ES-ВЕРСИИ (правило сайта):
 Если статья про чисто российско-украинскую тему (растаможка и т. п.) — сделай общую версию для иностранца в Испании."""
 
 
+
+def s_proverkoi(system, user, proverka, tries=3, model=None, poiskov=6, max_tokens=20000):
+    """Как в novosti_robot, но с большим лимитом вывода (статья UA+RU не влезает в 8000 токенов)."""
+    otvet, _ = nr.claude(system, [{"role": "user", "content": user}], model=model, poiskov=poiskov,
+                         search=poiskov > 0, max_tokens=max_tokens)
+    for i in range(tries):
+        ok, otchet = proverka(otvet)
+        if ok:
+            return otvet, True
+        nr.log(f"  проверка {i + 1}: СТОП\n{otchet}")
+        if i == tries - 1:
+            break
+        pravka = ("Вот твой готовый ответ:\n\n" + otvet + "\n\nПроверка нашла ошибки. Исправь их, сохрани смысл, факты, "
+                  "ссылки и формат целиком (строки-ключи и блоки ===…=== как раньше). Пришли ответ целиком, от начала до ===КОНЕЦ===.\n\n"
+                  + otchet)
+        otvet, _ = nr.claude(system, [{"role": "user", "content": pravka}], search=False, model=model, max_tokens=max_tokens)
+    return otvet, False
+
 def log(s):
     nr.log(s)
 
@@ -177,8 +195,8 @@ def napisat(lang, slug, ru_text, ru_body):
                  "\n".join(p.stem for p in sorted(papka.glob("*.md"))) + "\n\n" + SSYLKI_INTL + "\n\n"
     user = (f"Сделай {lang}-версию этой русской статьи сайта (адрес RU: {slug}).\n\n{spisok}"
             f"РУССКАЯ СТАТЬЯ (шапка и текст):\n\n{ru_text}\n\n" + FORMAT[lang].format(day=day))
-    otvet, ok = nr.s_proverkoi(SYSTEM, user, proverka_lang(lang, ru_body), tries=3,
-                               model=nr.MODEL_DESHEVLE, poiskov=2)
+    otvet, ok = s_proverkoi(SYSTEM, user, proverka_lang(lang, ru_body), tries=3,
+                               model=nr.MODEL_DESHEVLE, poiskov=0)
     return (razobrat(otvet) if ok else None)
 
 
