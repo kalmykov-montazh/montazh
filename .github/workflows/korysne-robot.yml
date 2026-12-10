@@ -1,0 +1,38 @@
+name: Робот статей «Корисне» обменки (Claude API)
+
+# 10.12.2026, эконом-режим: заменяет задачу Claude «Обменка: статьи «Корисне» на сайт (вт, чт, вс 14:43)».
+# Пишет одну статью UA+RU, проверяет скриптом, собирает articles.json и пушит — сайт заберёт с GitHub сам (кеш 20 минут).
+# Индексация Google — задача Claude раз в неделю по robot/indeksaciya_ochered.md. Журнал — robot/korysne_zhurnal.md.
+
+on:
+  schedule:
+    - cron: "43 13 * * 0,2,4"   # вс, вт, чт 14:43 по Мадриду (зимой)
+  workflow_dispatch:
+    inputs:
+      dry: {description: "проба без записи: да или нет", default: "нет"}
+
+permissions:
+  contents: write
+
+concurrency: {group: korysne-robot, cancel-in-progress: false}
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - name: Написать статью
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          dry=""; [ "${{ github.event.inputs.dry }}" = "да" ] && dry="--dry"
+          python3 tools/korysne_robot.py $dry
+      - name: Сохранить
+        if: always()
+        run: |
+          git add obmen-korysne robot/korysne_zhurnal.md robot/indeksaciya_ochered.md 2>/dev/null || true
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "kalmykov-robot"; git config user.email "robot@kalmykovgroup.com"
+          git commit -qm "Корисне: новая статья (робот)"
+          for i in 1 2 3 4; do git pull -q --rebase --autostash && git push -q && break; sleep 7; done
