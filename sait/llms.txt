@@ -1,13 +1,13 @@
 # Kalmykov Group (kalmykovgroup.com)
 
-> Kalmykov Group — международная площадка услуг для тех, кто живёт в Испании, переезжает туда или путешествует. Лицо проекта — Евгений Калмыков (Ievgen Kalmykov), Валенсия. На площадке собраны проверенные юристы, ипотечный брокер, страховка, школы испанского языка, сервисы для поездок (авиабилеты, отели, аренда авто, eSIM, трансферы, экскурсии), магазины, хостинг, полезные статьи и новости об Испании на русском, украинском, английском и испанском. Контакт: WhatsApp +34 624 916 605, hola@kalmykovgroup.com
+> Kalmykov Group — международный проект о жизни в Испании. Проверенные сервисы для переезда, жизни и путешествий. Основатель — Евгений Калмыков (Ievgen Kalmykov), Валенсия. На площадке собраны проверенные юристы, ипотечный брокер, страховка, школы испанского языка, сервисы для поездок (авиабилеты, отели, аренда авто, eSIM, трансферы, экскурсии), магазины, хостинг, полезные статьи и новости об Испании на русском, украинском, английском и испанском. Контакт: WhatsApp +34 624 916 605, hola@kalmykovgroup.com
 
-Kalmykov Group is an international services platform for people living in, moving to or travelling around Spain: trusted lawyers, mortgage broker, insurance, Spanish language schools, travel services (flights, hotels, car rental, eSIM, transfers, tours), shops, hosting and practical guides. Kalmykov Group es una plataforma internacional de servicios para quienes viven, se mudan o viajan por España: abogados, hipoteca, seguros, escuelas de español, viajes (vuelos, hoteles, alquiler de coches, eSIM, traslados, excursiones), tiendas, hosting y guías prácticas.
+Kalmykov Group is an international platform for living, moving and travelling in Spain: trusted lawyers, mortgage broker, insurance, Spanish language schools, travel services (flights, hotels, car rental, eSIM, transfers, tours), shops, hosting and practical guides. Kalmykov Group es una plataforma internacional de servicios para vivir, mudarse y viajar por España: abogados, hipoteca, seguros, escuelas de español, viajes (vuelos, hoteles, alquiler de coches, eSIM, traslados, excursiones), tiendas, hosting y guías prácticas.
 
 ## Главное (русский)
 
-- [Евгений Калмыков — аренда, покупка и переезд в Валенсию, Испания](https://kalmykovgroup.com/)
-- [Євген Калмиков — оренда, купівля та переїзд до Валенсії, Іспанія](https://kalmykovgroup.com/ua)
+- [Kalmykov Group — всё для жизни, переезда и поездок в Испании](https://kalmykovgroup.com/)
+- [Kalmykov Group — всё для жизни, переезда и поездок в Испании](https://kalmykovgroup.com/ua)
 
 ## Услуги и специалисты
 
@@ -35,11 +35,12 @@ Kalmykov Group is an international services platform for people living in, movin
 - [Ипотека в Испании — бесплатная первичная оценка | Kalmykov Group](https://kalmykovgroup.com/ipoteka/)
 - [Іпотека в Іспанії — безкоштовна первинна оцінка | Kalmykov Group](https://kalmykovgroup.com/ipoteka/ua)
 - [Проверенные специалисты в Испании — каталог Kalmykov Group](https://kalmykovgroup.com/specialisty/)
-- [Покупки в Испании дешевле — 24 магазина и сервисов | Kalmykov Group](https://kalmykovgroup.com/pokupki/)
+- [Покупки в Испании дешевле — 25 магазинов и сервисов | Kalmykov Group](https://kalmykovgroup.com/pokupki/)
 
 ## Полезные статьи об Испании (русский)
 
 - [Полезное о жизни в Испании — аренда, документы, деньги, быт](https://kalmykovgroup.com/polezno/)
+- [Рождество и Новый год в Валенсии 2026–2027: огни, ёлка, салют по субботам, рынки, вертепы, новогодняя ночь и шествие Королей](https://kalmykovgroup.com/polezno/rozhdestvo-i-novyy-god-v-valensii)
 - [Паром из Валенсии на Майорку, Ибицу и Менорку 2026–2027: кто возит, сколько идёт, как взять машину](https://kalmykovgroup.com/polezno/parom-iz-valensii-na-mayorku-ibitsu-i-menorku)
 - [Где купить технику дешевле в Испании: сравнили цены Amazon, PcComponentes, Gshopper и AliExpress](https://kalmykovgroup.com/polezno/gde-kupit-tehniku-deshevle-v-ispanii)
 - [Где заказать недорогую одежду с доставкой в Испанию и когда распродажи](https://kalmykovgroup.com/polezno/gde-zakazat-nedoroguyu-odezhdu-s-dostavkoy-v-ispaniyu)
@@ -68,6 +69,7 @@ Kalmykov Group is an international services platform for people living in, movin
 - [Как добраться из аэропорта Валенсии в центр: метро, автобус, такси и трансфер](https://kalmykovgroup.com/polezno/kak-dobratsya-iz-aeroporta-valensii-v-tsentr)
 - [Какую eSIM взять в Испанию: интернет без роуминга с первой минуты](https://kalmykovgroup.com/polezno/kakuyu-esim-vzyat-v-ispaniyu)
 - [Аренда авто в Испании без кредитной карты: можно ли и как не попасть на кассе](https://kalmykovgroup.com/polezno/arenda-avto-v-ispanii-bez-kreditnoy-karty)
+- [Різдво і Новий рік у Валенсії 2026–2027: вогні, ялинка, салют щосуботи, ярмарки, вертепи, новорічна ніч і хода Королів](https://kalmykovgroup.com/polezno/ua/rozhdestvo-i-novyy-god-v-valensii)
 - [Пором із Валенсії на Майорку, Ібіцу й Менорку 2026–2027: хто возить, скільки йде, як узяти машину](https://kalmykovgroup.com/polezno/ua/parom-iz-valensii-na-mayorku-ibitsu-i-menorku)
 - [Де купити техніку дешевше в Іспанії: порівняли ціни Amazon, PcComponentes, Gshopper і AliExpress](https://kalmykovgroup.com/polezno/ua/gde-kupit-tehniku-deshevle-v-ispanii)
 - [Де замовити недорогий одяг із доставкою в Іспанію і коли розпродажі](https://kalmykovgroup.com/polezno/ua/gde-zakazat-nedoroguyu-odezhdu-s-dostavkoy-v-ispaniyu)
@@ -88,6 +90,7 @@ Kalmykov Group is an international services platform for people living in, movin
 
 ## English
 
+- [Barcelona airport security strike: Friday talks decide 18 more days at Christmas | Kalmykov Group](https://kalmykovgroup.com/en/guides/2026-12-10-barcelona-airport-security-strike-friday-talks-18-days-christmas)
 - [Ferry from Valencia to Mallorca, Ibiza and Menorca 2026–2027: companies, crossing times, taking your car | Kalmykov Group](https://kalmykovgroup.com/en/guides/ferry-valencia-mallorca-ibiza-menorca)
 - [Where to buy affordable clothes online with delivery in Spain, and when the sales are | Kalmykov Group](https://kalmykovgroup.com/en/guides/cheap-clothes-online-delivery-spain)
 - [Spain student visa for a Spanish language course in 2026: who qualifies, which school, how much money, can you work | Kalmykov Group](https://kalmykovgroup.com/en/guides/spain-student-visa-spanish-language-course)
@@ -116,7 +119,7 @@ Kalmykov Group is an international services platform for people living in, movin
 - [Madrid airport strikes this week: cleaners and baggage system staff walk out | Kalmykov Group](https://kalmykovgroup.com/en/guides/2026-11-25-madrid-airport-strikes-cleaning-baggage-november-2026)
 - [Madrid Christmas lights 2026 are on: dates, hours and where to see them | Kalmykov Group](https://kalmykovgroup.com/en/guides/2026-11-24-madrid-christmas-lights-2026-dates-hours)
 - [Albufera boat trip and paella from Valencia: bus, tours, prices and the best time to go | Kalmykov Group](https://kalmykovgroup.com/en/guides/albufera-boat-trip-and-paella-from-valencia)
-- [Christmas in Valencia 2026: markets, lights, nativity scenes and the Three Kings parade | Kalmykov Group](https://kalmykovgroup.com/en/guides/christmas-in-valencia-2026)
+- [Christmas in Valencia 2026–2027: lights, Saturday fireworks, ice rink, markets, New Year's Eve and the Three Kings parade | Kalmykov Group](https://kalmykovgroup.com/en/guides/christmas-in-valencia-2026)
 - [City of Arts and Sciences and Oceanogràfic Valencia: tickets, prices and how to plan your day | Kalmykov Group](https://kalmykovgroup.com/en/guides/city-of-arts-and-sciences-oceanografic-tickets)
 - [New Year's Eve in Valencia 2026: the 12 grapes, fireworks and where to stay | Kalmykov Group](https://kalmykovgroup.com/en/guides/new-years-eve-valencia-2026)
 - [Barcelona airport on one runway until 26 November: what it means for your flight | Kalmykov Group](https://kalmykovgroup.com/en/guides/2026-11-23-barcelona-airport-one-runway-until-26-november)
@@ -141,6 +144,7 @@ Kalmykov Group is an international services platform for people living in, movin
 
 ## Español
 
+- [Huelga de médicos en Madrid hasta el sábado 12 y qué pasa con tu cita | Kalmykov Group](https://kalmykovgroup.com/es/guias/2026-12-10-huelga-medicos-madrid-9-12-diciembre-citas-servicios-minimos)
 - [Ferry de Valencia a Mallorca, Ibiza y Menorca 2026–2027: navieras, duración y cómo llevar el coche | Kalmykov Group](https://kalmykovgroup.com/es/guias/ferry-valencia-mallorca-ibiza-menorca)
 - [Dónde comprar tecnología más barata en España: comparamos Amazon, PcComponentes, Gshopper y AliExpress | Kalmykov Group](https://kalmykovgroup.com/es/guias/donde-comprar-tecnologia-mas-barata-en-espana)
 - [Dónde comprar ropa barata online con envío a España y cuándo son las rebajas | Kalmykov Group](https://kalmykovgroup.com/es/guias/ropa-barata-online-con-envio-a-espana)
@@ -170,7 +174,7 @@ Kalmykov Group is an international services platform for people living in, movin
 - [Albufera desde Valencia: paseo en barca, paella en El Palmar, autobús y excursiones | Kalmykov Group](https://kalmykovgroup.com/es/guias/albufera-paseo-en-barca-y-paella-desde-valencia)
 - [Ciudad de las Artes y las Ciencias y Oceanogràfic de Valencia: entradas, precios y cómo organizar el día | Kalmykov Group](https://kalmykovgroup.com/es/guias/ciudad-artes-ciencias-oceanografic-entradas)
 - [Dónde alojarse en Fallas 2027 en Valencia: mejores barrios, precios de hotel y cuándo reservar | Kalmykov Group](https://kalmykovgroup.com/es/guias/fallas-2027-donde-alojarse)
-- [Navidad en Valencia 2026: mercadillos, luces, belenes y la Cabalgata de Reyes | Kalmykov Group](https://kalmykovgroup.com/es/guias/navidad-en-valencia-2026)
+- [Navidad en Valencia 2026–2027: luces, fuegos cada sábado, pista de hielo, mercadillos, Nochevieja y Cabalgata de Reyes | Kalmykov Group](https://kalmykovgroup.com/es/guias/navidad-en-valencia-2026)
 - [Nochevieja en Valencia 2026: las uvas, los fuegos artificiales y dónde alojarse | Kalmykov Group](https://kalmykovgroup.com/es/guias/nochevieja-valencia-2026)
 - [Huelga de Renfe del 23 de noviembre desconvocada: los trenes circulan con normalidad | Kalmykov Group](https://kalmykovgroup.com/es/guias/2026-11-23-huelga-renfe-23-noviembre-desconvocada)
 - [Cómo ir del aeropuerto de Madrid-Barajas al centro: metro, tren, autobús o taxi | Kalmykov Group](https://kalmykovgroup.com/es/guias/aeropuerto-de-madrid-al-centro)
@@ -195,6 +199,7 @@ Kalmykov Group is an international services platform for people living in, movin
 ## Новости Испании (свежие)
 
 - [Все новости](https://kalmykovgroup.com/novosti/)
+- [10 декабря: Пенсия без стажа и 10 лет легального проживания в Испании — новости Испании](https://kalmykovgroup.com/novosti/2026-12-10-pensiya-bez-stazha-i-10-let-legalnogo-prozhivaniya-v-ispanii)
 - [Зарплаты в Испании за год выросли на 2,8%, а цены в ноябре на 4,1% — новости Испании](https://kalmykovgroup.com/novosti/2026-12-09-zarplaty-v-ispanii-za-god-vyrosli-na-2-8-a-tseny-v-noyabre-n)
 - [9 декабря: Скоростные поезда из Мадрида в Андалусию не продают до 17 декабря — новости Испании](https://kalmykovgroup.com/novosti/2026-12-09-skorostnye-poezda-iz-madrida-v-andalusiyu-ne-prodayut-do-17)
 - [9 декабря: Сколько остаётся от выигрыша в рождественской лотерее после налога — новости Испании](https://kalmykovgroup.com/novosti/2026-12-09-skolko-ostaetsya-ot-vyigrysha-v-rozhdestvenskoy-loteree-posl)
@@ -209,7 +214,6 @@ Kalmykov Group is an international services platform for people living in, movin
 - [4 декабря: жильё за год подорожало на 11,9%, слабее всего почти за два года — новости Испании](https://kalmykovgroup.com/novosti/2026-12-04-zhile-za-god-podorozhalo-na-11-9-slabee-vsego-pochti-za-dva)
 - [4 декабря: В аэропорту Барселоны бастует досмотр, очереди дошли до дверей терминала — новости Испании](https://kalmykovgroup.com/novosti/2026-12-04-v-aeroportu-barselony-bastuet-dosmotr-ocheredi-doshli-do-dve)
 - [4 декабря: С 15:00 начинается мост, на трассах ждут 7,5 миллиона поездок — новости Испании](https://kalmykovgroup.com/novosti/2026-12-04-s-15-00-nachinaetsya-most-na-trassah-zhdut-7-5-milliona-poez)
-- [Продукты к Рождеству за год подорожали на 8,6%, сильнее всего с 2018 года — новости Испании](https://kalmykovgroup.com/novosti/2026-12-04-produkty-k-rozhdestvu-za-god-podorozhali-na-8-6-silnee-vsego)
 
 ## Optional
 
