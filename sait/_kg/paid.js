@@ -119,7 +119,7 @@ export const PAID = {
   pokupka: {
     title: 'Гайд «Покупка жилья в Испании 2027»',
     price: '19 €',
-    live: false, soon: true, // 10.12.2026: ссылка Stripe создана. Когда Евгений загрузит файлы (/setfile pokupka, pokupkaua) — soon убрать, live: true
+    live: true, // 10.12.2026 21:31 — «да» Евгения, файлы в боте, перепроверено
     plink: 'plink_1Ul9DQ3Ip4no8kRhrY4H7w5S',
     url: 'https://buy.stripe.com/dRm5kwglO6Ed7Vw5ui1wY08',
     btn: '🏠 Гайд «Покупка жилья в Испании 2027» — 19 €',
@@ -138,14 +138,14 @@ export const PAID = {
   poisk: {
     title: 'Таблица поиска квартиры в Испании',
     price: '5 €',
-    live: false, soon: true, // 10.12.2026: ссылка Stripe создана. Когда Евгений загрузит файлы (/setfile poisk, poiskua) — soon убрать, live: true
+    live: true, // 10.12.2026 21:31 — «да» Евгения, файлы в боте, перепроверено
     plink: 'plink_1Ul9Ep3Ip4no8kRh8M9X8Mnh',
     url: 'https://buy.stripe.com/aFa14g8Tmd2B1x88Gu1wY09',
     btn: '🔑 Таблица поиска квартиры — 5 €',
     files: ['poisk', 'poiskua'],
     offer: 'Таблица поиска квартиры в Google Таблицах, на русском и украинском.\n\n' +
-      'Внутри 8 листов: сравнение до 30 квартир по баллам, цена за метр и сумма в месяц со счетами, деньги на въезд, проверка бюджета, ' +
-      '20 вопросов на просмотре, документы арендатора, журнал звонков и список на день въезда.\n\n' +
+      'Внутри 9 листов: сравнение до 30 квартир по баллам, цена за метр и сумма в месяц со счетами, деньги на въезд, проверка бюджета, ' +
+      '20 вопросов на просмотре, документы арендатора, права арендатора по закону 2027 года, журнал звонков и список на день въезда.\n\n' +
       'Цена 5 €. Оплата картой, Apple Pay или Google Pay. Ссылки на таблицу придут сюда сразу после оплаты',
     upd: '',
     after: 'Таблица поиска квартиры. Откройте ссылку и нажмите «Создать копию», копия будет ваша.\n\n' +
@@ -156,7 +156,7 @@ export const PAID = {
   hozyain: {
     title: 'Таблица хозяина квартиры в Испании 2027',
     price: '9 €',
-    live: false, soon: true, // когда Евгений загрузит файлы — soon убрать, live: true
+    live: true, // 10.12.2026 21:31 — «да» Евгения, файлы в боте, перепроверено
     plink: 'plink_1Ul9cA3Ip4no8kRhJ7A4RQFh',
     url: 'https://buy.stripe.com/6oU5kwglO9Qpb7IaOC1wY0a',
     btn: '🏘 Таблица хозяина квартиры — 9 €',
@@ -175,7 +175,7 @@ export const PAID = {
   ispanskiy: {
     title: 'Гайд «Испанский для жизни в Испании»',
     price: '6 €',
-    live: false, soon: true, // когда Евгений загрузит файлы — soon убрать, live: true
+    live: true, // 10.12.2026 21:31 — «да» Евгения, файлы в боте, перепроверено
     plink: 'plink_1Ul9dM3Ip4no8kRhdrywuD6j',
     url: 'https://buy.stripe.com/fZu4gs2uY6Ed1x8g8W1wY0b',
     btn: '🗣 Испанский для жизни — 6 €',
@@ -190,7 +190,7 @@ export const PAID = {
   valencia: {
     title: 'Гид «Валенсия за 3 дня»',
     price: '6 €',
-    live: false, soon: true, // когда Евгений загрузит файлы — soon убрать, live: true
+    live: true, // 10.12.2026 21:31 — «да» Евгения, файлы в боте, перепроверено
     plink: 'plink_1Ul9eY3Ip4no8kRhY3dQ036v',
     url: 'https://buy.stripe.com/5kQcMYfhK9Qp8ZAg8W1wY0c',
     btn: '🌴 Валенсия за 3 дня — 6 €',
