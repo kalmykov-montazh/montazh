@@ -19,6 +19,9 @@ STATE = QUEUE / '_истории.json'                # {ключ: "ГГГГ-М�
 TMP = Path(__file__).resolve().parent / '_tmp_фото'
 W, H = 1080, 1920
 REST_DAYS = 60
+# выкл. 25.11.2026 по решению Евгения: авто-истории к вышедшим новостям, сильным постам и ночному длинному не делаем.
+# Картинки из «Сторис\Очередь» робот ставит как раньше. Вернуть — True. Копия до правки — stories.py.bak-2511st
+AUTO_TEXT_STORIES = False
 
 FONTS_B = [r'C:\Windows\Fonts\segoeuib.ttf', r'C:\Windows\Fonts\arialbd.ttf',
            '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf']
@@ -173,6 +176,9 @@ def _publish_one(page, key, img):
 
 def after_text(page, j):
     """Вызывается из publish.py сразу после вышедшего текста (новость, сильный пост, ночной длинный)."""
+    if not AUTO_TEXT_STORIES:                      # выкл. 25.11.2026 по решению Евгения: к постам истории не ставим
+        _queue(page)                               # «Сторис\\Очередь» (личные истории, Актуальное) — работает как раньше
+        return
     files = sorted(f for f in tp.DONE.glob('*.txt') if f.name[:10] == f'{datetime.date.today():%Y-%m-%d}'
                    or f.name[:10] == f'{datetime.date.today() - datetime.timedelta(days=1):%Y-%m-%d}')
     if not files:

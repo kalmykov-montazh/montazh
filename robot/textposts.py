@@ -70,9 +70,19 @@ NEWS4_WINDOWS = [('news', '11:10', '12:10'), ('news_day', '14:50', '15:40'), ('l
 STRONG_FROM = datetime.date(2026, 11, 18)
 STRONG_WINDOWS = [('news', '11:10', '12:10'), ('news_day', '21:30', '22:30'), ('long', '25:30', '26:45'),
                   ('news_evening', '17:50', '19:40')]
+# 24.11.2026 15:09, «да» Евгения: с 30.11 третий сильный пост днём 14:30–15:30 (испанский обед), тест на неделю.
+# Слот 4, вид «news_day» — берёт следующий «С-…» из той же папки «Новости день». Копия до правки — textposts.py.bak-2411s3
+STRONG3_FROM = datetime.date(2026, 11, 25)   # 25.11.2026 01:54–02:15: Евгений — третий сильный с сегодня (было 30.11). Копия до правки — textposts.py.bak-2511s3now
+STRONG3_WINDOWS = STRONG_WINDOWS + [('news_day', '14:30', '15:30')]
+# 04.12.2026 ~13:05, «да» Евгения (разбор просадки 02–03.12): дневной сильный 14:30–15:30 УБРАН с 04.12.
+# Совпало: с 25.11 (третий слот) просмотры дня упали со 115–250 тыс. до 47–110 тыс., хиты месяца все 21:40–01:50.
+# Остаются: новость утро, новость вечер, сильный 21:30–22:30, длинный 01:30–02:45. Копия до правки — textposts.py.bak-0412s3off
+STRONG3_OFF_FROM = datetime.date(2026, 12, 4)
 TEXT_GAP = 120                            # минут минимум между двумя текстами
 
 def _windows(day):
+    if STRONG3_FROM <= day < STRONG3_OFF_FROM:
+        return STRONG3_WINDOWS
     if day >= STRONG_FROM:
         return STRONG_WINDOWS
     if day >= NEWS4_FROM:
@@ -182,6 +192,24 @@ def _replace_photo_jobs(days, now):
         days[f'{ds} 1'] = {'вид': 'news_day', 'время': f'{at:%H:%M}', 'статус': 'задание'}
         log(f"РАСКЛАДКА текст news_day {at:%Y-%m-%d %H:%M} (вместо фото-поста {e.get('время', '')})")
 
+def _drop_strong3_jobs(days, now):
+    """04.12.2026: с STRONG3_OFF_FROM дневного сильного (слот 4) нет — снять уже созданные задания слота 4."""
+    for f in list(QUEUE.glob('*_fbtext_*.json')):
+        try: j = json.loads(f.read_text(encoding='utf-8-sig'))
+        except Exception: continue
+        if j.get('slot') != 4:
+            continue
+        try: day = datetime.date.fromisoformat(j['day'])
+        except Exception: continue
+        if day < STRONG3_OFF_FROM:
+            continue
+        key = f"{j['day']} 4"
+        if days.get(key, {}).get('статус') not in (None, 'задание'):
+            continue
+        f.unlink(missing_ok=True)
+        days.pop(key, None)
+        log(f"ДНЕВНОЙ СИЛЬНЫЙ УБРАН: снял {j.get('kind')} {j['at']} (слот 4, день {j['day']})")
+
 def _move_strong_jobs(days, now):
     """18.11.2026, вариант Б: уже созданные задания слотов 1 и 2 с 18.11, стоящие вне новых окон, — снять,
     plan() сразу поставит их заново в новое окно."""
@@ -208,8 +236,13 @@ def _move_strong_jobs(days, now):
         log(f"ВАРИАНТ Б: снял {j.get('kind')} {j['at']} (слот {j['slot']}, день {j['day']}) — поставлю в {a}–{b}")
 
 LATE_MIN = 90                       # опоздали больше чем на 90 минут (компьютер был выключен) — пропускаем
-COOLDOWN = {'испания': 3, 'общая': 1}   # через сколько дней группу можно взять снова
-PROVEN, MEDIUM, TESTS = 5, 1, 3   # решение Евгения 25.10.2026: 5 сильных + 1 средняя + 3 на тест
+COOLDOWN = {'испания': 4, 'общая': 1}   # через сколько дней группу можно взять снова (07.12.2026: испанские и украинские — 4 дня, строго; было 5 с 01.12)
+PROVEN, MEDIUM, TESTS = 5, 1, 3   # решение Евгения 25.10.2026: 5 сильных + 1 средняя + 3 на тест (темы «общая», «юмор»)
+# 01.12.2026, Евгений: ускоренный тест групп — посты про Испанию 2 сильные + 2 средние + 5 тестовых,
+# украинская версия (6 групп) — 2 + 1 + 3. Временно, пока не пройдём все живые испанские группы.
+MIX = {'новости': (2, 2, 5), 'испания': (2, 2, 5)}
+MIX_UA = (2, 1, 3)
+SPAIN_MIN_COOLDOWN = 4               # 07.12.2026, Евгений: испанская (и украинская) группа — не чаще раза в 4 дня, без послаблений (было 5)
 # фоны-картинки из «Настройки фона» (Евгению нравятся не однотонные, а «небо/море»-подобные):
 # по порядку в окне «Выбор фона»: 0–21 «Декоративные», 22–29 «Градиентные», дальше «Сплошные» — их не берём.
 # Без сердечек и конфетти (16–19).
@@ -243,6 +276,8 @@ def plan():
     except Exception as e: log(f"ОШИБКА дневная новость: раскладка ({str(e)[:150]})")
     try: _move_strong_jobs(days, now)           # 18.11.2026: вариант Б — сильные посты вечером и ночью
     except Exception as e: log(f"ОШИБКА вариант Б: перенос ({str(e)[:150]})")
+    try: _drop_strong3_jobs(days, now)          # 04.12.2026: дневной сильный 14:30 убран
+    except Exception as e: log(f"ОШИБКА снятие дневного сильного ({str(e)[:150]})")
     for add in (0, 1):
         day = now.date() + datetime.timedelta(days=add)
         ds = day.isoformat()
@@ -484,7 +519,7 @@ def move_to_trash():
 # Робот переносит их в «Брокер\На удаление\Разное ДД.ММ» и очищает список. ТОЛЬКО перенос, ничего не удаляем.
 # Разрешено брать только из папки Монтаж! и из «Загрузок» Евгения — чужие места не трогаем.
 ANY_DEL_LIST = ROOT / 'Общее' / 'Робот' / '_на удаление (любые).txt'
-ANY_DEL_ALLOWED = [ROOT, Path.home() / 'Downloads']
+ANY_DEL_ALLOWED = [ROOT, Path.home() / 'Downloads', ROOT.parent]  # 22.11.2026: весь «Мой диск» (чистка по разрешению Евгения)
 
 def move_any_to_trash():
     if not ANY_DEL_LIST.exists():
@@ -636,12 +671,24 @@ def _days_since(g, today):
     last = max(p['дата'] for p in g['посты'])
     return (today - datetime.date.fromisoformat(last)).days
 
+
+def _status(g, today=None):
+    """30.11.2026, Евгений: статус «пауза» до даты «пауза_до» (немой режим в группе), потом — «статус_после»."""
+    st = g.get('статус')
+    if st == 'пауза' and g.get('пауза_до'):
+        d = today or datetime.date.today()
+        if d.isoformat() >= g['пауза_до']:
+            return g.get('статус_после') or 'средняя'
+    return st
+
 # Какие жанры групп подходят теме поста (решение Евгения 27.10.2026: новости не в шутки).
 # main — сколько групп своего типа, other — сколько другого; жанры — из каких групп «общего» типа можно брать.
 TOPIC_RULES = {
-    'новости': {'main': 'испания', 'quota': {'испания': 9, 'общая': 0}, 'genres': {'испания', 'эмиграция', 'интересное'}},
-    'испания': {'main': 'испания', 'quota': {'испания': 5, 'общая': 4}, 'genres': {'испания', 'эмиграция', 'мудрость', 'интересное'}},
-    'общая':   {'main': 'общая',   'quota': {'общая': 5, 'испания': 4}, 'genres': {'испания', 'эмиграция', 'мудрость', 'интересное', 'юмор'}},
+    # 18.11.2026, Евгений: посты про Испанию (новости, цены, законы, магазины) — ТОЛЬКО в испанские группы.
+    # Чек из Меркадоны ушёл в «NEL NEWS MONTREAL» («нафига нам это») — общие и зарубежные группы такие посты не получают.
+    'новости': {'main': 'испания', 'quota': {'испания': 9, 'общая': 0}, 'genres': {'испания'}},
+    'испания': {'main': 'испания', 'quota': {'испания': 9, 'общая': 0}, 'genres': {'испания'}},
+    'общая':   {'main': 'общая',   'quota': {'общая': 5, 'испания': 4}, 'genres': {'испания', 'мудрость', 'интересное', 'юмор'}},
     'юмор':    {'main': 'общая',   'quota': {'общая': 6, 'испания': 3}, 'genres': {'испания', 'юмор', 'интересное'}},
 }
 HUMOR_RE = (r'юмор|шут|смех|анекдот|сарказм|ирони|прикол|позитив|улыбн|улыбк|весел|забавн|21\+|18\+|\+18|\+21|24\+|'
@@ -650,7 +697,9 @@ HUMOR_RE = (r'юмор|шут|смех|анекдот|сарказм|ирони|
 WISDOM_RE = (r'мудр|мысл|цитат|афоризм|слова|душ|жизн|счаст|философ|хайям|синдром успеха|в точку|калейдоскоп|истори|'
              r'судьб|любов|чувств|предава|никогда|след в|крик|волк|тишин|кофе|огон|денёчк|женщин|детств|чердак|старост|'
              r'нам ведь|написано|бандит|эмоци|психолог|статус')
-ABROAD_RE = r'герман|deutsch|литв|вільнюс|vilnius|бельги|австрали|мюнхен|ирланд|латинск|польш|чехи|израил|канад|сша|usa'
+ABROAD_RE = (r'герман|deutsch|литв|вільнюс|vilnius|бельги|австрали|мюнхен|ирланд|латинск|польш|чехи|израил|канад|сша|usa|'
+             r'montreal|монреал|atlanta|атлант|miami|майами|флорид|нью-йорк|new york|кипр|пафос|гамбург|берлин|европ|латви|эстони|'
+             r'харьков|киев|москв|парагва|нидерланд|london|лондон|итали|франци|португал|турци|грузи|дубай')
 
 def genre_of(name, typ):
     """Жанр группы по названию; руками поставленный «жанр» в реестре не трогаем."""
@@ -674,13 +723,15 @@ def topic_of(meta, path):
     return 'общая'
 
 def choose_groups(available, topic, day, region=None, lang='ru', ua_skip=False):
-    """9 групп: 5 проверенных (сильных) + 1 средняя + 3 тестовые (решение 25.10.2026).
-    Типы и квоты — по теме, см. TOPIC_RULES; жанр группы должен подходить теме (27.10.2026):
-    новости — только испанские (+ эмиграция/интересное, если не хватило), никогда не юмор.
-    Наборы за день не пересекаются; испанская группа — не чаще раза в 3 дня, общая — раз в день.
-    Статусы «слабая», «вышла», «мёртвая», «не для постов» робот не берёт.
-    12.11.2026: region — строка «@регион: тенериф, канар» из текста новости; группы, в названии которых
-    есть одно из слов, идут первыми внутри каждого уровня (проверенные, средняя, тест)."""
+    """Набор групп на пост.
+    Темы «новости», «испания» (01.12.2026, ускоренный тест): 2 сильные + 2 средние + 5 тестовых;
+    украинская версия — 2 + 1 + 3 (6 групп, UA_LIMIT). Темы «общая», «юмор» — как было, 5 + 1 + 3.
+    Типы и квоты — по теме, см. TOPIC_RULES; жанр группы должен подходить теме (27.10.2026).
+    Наборы за день не пересекаются. Испанская и украинская группа — не чаще раза в 4 дня (07.12.2026, было 5), БЕЗ послаблений
+    (01.12.2026, жалоба «вас много во всех группах»); общая — раз в день, послабление как раньше.
+    Не хватает групп с перерывом — пост уходит в меньшее число групп.
+    Статусы «слабая», «вышла», «мёртвая», «не для постов», «удалена» робот не берёт.
+    12.11.2026: region — группы, в названии которых есть слово региона, идут первыми внутри уровня."""
     reg = _jload(GROUPS, {})
     reg_words = [w.strip().lower() for w in re.split(r'[,;]', region or '') if w.strip()]
     available = list(dict.fromkeys(available))   # одинаковые названия — один раз
@@ -688,10 +739,11 @@ def choose_groups(available, topic, day, region=None, lang='ru', ua_skip=False):
         if n not in reg:
             typ = 'испания' if re.search(SPAIN_RE, n, re.I) else 'общая'
             reg[n] = {'тип': typ, 'жанр': genre_of(n, typ),
-                      'статус': 'не для постов' if re.search(ADS_RE, n, re.I) else 'тест',
+                      'статус': 'не для постов' if (re.search(ADS_RE, n, re.I) or (typ != 'испания' and re.search(ABROAD_RE, n, re.I))) else 'тест',   # 18.11.2026: зарубежные группы — не для постов
                       'посты': [], 'добавлена': day}
             if typ == 'испания' and re.search(UA_NAME_RE, n) and not re.search(UA_NOT_RE, n, re.I):
                 reg[n]['язык'] = 'ua'            # 14.11.2026: украинская группа — для украинских версий новостей
+                reg[n]['перерыв'] = SPAIN_MIN_COOLDOWN
             log(f"новая группа в тест: {n} ({reg[n]['жанр']})")
     for n, g in reg.items():
         if 'жанр' not in g:
@@ -704,13 +756,30 @@ def choose_groups(available, topic, day, region=None, lang='ru', ua_skip=False):
     main = rule['main']
     other = 'общая' if main == 'испания' else 'испания'
     quota = dict(rule['quota'])
+    if lang == 'ua':
+        n_proven, n_medium, n_tests = MIX_UA
+    else:
+        n_proven, n_medium, n_tests = MIX.get(topic, (PROVEN, MEDIUM, TESTS))
+    size = n_proven + n_medium + n_tests
+    if sum(quota.values()) > size:           # квоты типов под размер набора (у новостей всё в «испания»)
+        quota[main] = max(0, size - quota[other])
+
+    def _cooldown(g, typ, relax):
+        own = g.get('перерыв') if (lang == 'ua' or g.get('язык') != 'ua') else None
+        if typ == 'испания' or g.get('язык') == 'ua':   # 07.12.2026: испанские и украинские — не чаще раза в 4 дня, строго
+            return max(own or 0, SPAIN_MIN_COOLDOWN, COOLDOWN.get(typ, 1))
+        if own and lang != 'ua':             # 30.11.2026, Евгений: свой перерыв у русской группы (после немого режима) не ослабляем
+            return own
+        return (own or COOLDOWN.get(typ, 1)) - relax
 
     def pool(typ, status, relax, taken):
+        if lang == 'ua':                     # 18.11.2026, Евгений: украинские группы строго по ротации, без послаблений
+            relax = 0
         out = [n for n in available if n in reg and n not in used_today and n not in taken
-               and reg[n]['тип'] == typ and reg[n]['статус'] == status
+               and reg[n]['тип'] == typ and _status(reg[n], today) == status
                and reg[n].get('жанр', 'интересное') in genres
                and ((reg[n].get('язык') == 'ua') if lang == 'ua' else not (ua_skip and reg[n].get('язык') == 'ua'))
-               and _days_since(reg[n], today) >= COOLDOWN.get(typ, 1) - relax
+               and _days_since(reg[n], today) >= _cooldown(reg[n], typ, relax)
                and _likes_ok(reg[n], day, today)]
         def key(n):
             g = reg[n]
@@ -718,9 +787,9 @@ def choose_groups(available, topic, day, region=None, lang='ru', ua_skip=False):
             pref = 0 if (topic == 'юмор' and g.get('жанр') == 'юмор') else 1
             if reg_words:                    # 12.11.2026: группы региона новости — первыми
                 pref = 0 if any(w in n.lower() for w in reg_words) else 1
-            if status == 'тест':             # 06.11.2026: сначала повтор (1–2 поста, прошлый 7+ дней назад), потом новые
+            if status == 'тест':             # 06.11.2026: сначала повтор (1–2 поста, прошлый SPAIN_MIN_COOLDOWN+ дней назад), потом новые
                 np_ = len(g.get('посты', []))
-                due = 0 if 1 <= np_ <= 2 and _days_since(g, today) >= 7 else (1 if np_ == 0 else 2)
+                due = 0 if 1 <= np_ <= 2 and _days_since(g, today) >= SPAIN_MIN_COOLDOWN else (1 if np_ == 0 else 2)
                 return (pref, due, np_, random.random())
             return (pref, top if main == 'испания' else 99, -_days_since(g, today), random.random())
         return sorted(out, key=key)
@@ -729,50 +798,34 @@ def choose_groups(available, topic, day, region=None, lang='ru', ua_skip=False):
         log(f"регион новости: {', '.join(reg_words)}")
 
     def room(typ):
-        return quota[typ] - sum(1 for n in picked if reg[n]['тип'] == typ)
+        return quota.get(typ, 0) - sum(1 for n in picked if reg[n]['тип'] == typ)
+
+    def take(status, need):
+        """Взять need групп статуса status: сначала основной тип, потом другой; перерыв ослабляется только у общих."""
+        got = 0
+        for typ in (main, other):
+            for relax in (0, 1, 2):
+                k = min(need - got, room(typ))
+                if k <= 0:
+                    break
+                add = pool(typ, status, relax, picked)[:k]
+                picked.extend(add)
+                got += len(add)
+                if relax == 1 and typ == 'общая':
+                    log(f'«{typ}»: групп с перерывом не хватает, ослабляю перерыв')
+        return got
 
     picked = []
-    # 1) три тестовые: основной тип, другой, основной (если места нет — что найдётся)
-    for typ in (main, other, main):
-        if sum(1 for n in picked if reg[n]['статус'] == 'тест') >= TESTS:
-            break
-        for t2 in (typ, other if typ == main else main):
-            if room(t2) <= 0:
-                continue
-            t = []
-            for relax in (0, 1, 2):
-                t = pool(t2, 'тест', relax, picked)[:1]
-                if t:
-                    break
-            if t:
-                picked += t
-                break
-    # 2) одна средняя: сначала основной тип
-    for typ in (main, other):
-        if room(typ) <= 0:
-            continue
-        m = []
-        for relax in (0, 1, 2):
-            m = pool(typ, 'средняя', relax, picked)[:MEDIUM]
-            if m:
-                break
-        if m:
-            picked += m
-            break
-    # 3) остальное — проверенные, по квотам типов
-    for typ in (main, other):
-        for relax in (0, 1, 2):
-            need = room(typ)
-            if need <= 0:
-                break
-            picked += pool(typ, 'проверенная', relax, picked)[:need]
-            if relax == 1:
-                log(f'«{typ}»: групп с перерывом не хватает, ослабляю перерыв')
-    if len(picked) < 9:                      # одного типа не хватило — добираем чем есть (жанр всё равно по теме)
+    # 1) тестовые, 2) средние, 3) сильные (проверенные)
+    take('тест', n_tests)
+    take('средняя', n_medium)
+    take('проверенная', n_proven)
+    if len(picked) < size:                   # какого-то уровня не хватило — добираем другими (перерыв испанских не ослабляется)
         for status in ('проверенная', 'средняя', 'тест'):
-            for typ in (main, other):
-                picked += pool(typ, status, 2, picked)[:9 - len(picked)]
-    return picked[:9]
+            take(status, size - len(picked))
+    if len(picked) < size:
+        log(f'групп с перерывом {SPAIN_MIN_COOLDOWN} дней хватило на {len(picked)} из {size}')
+    return picked[:size]
 
 ADS_RE = r'недвиж|нерухом|inmob|property|apartament|alquil|аренд|оренд|квартир|комнат|работ|робот|ваканс|trabajo|объявлен|обьявлен|оголош|anunci|реклам|из рук в руки|купи|куплю|барахол|площадка|грузопер|перевез|перевоз|transporte|ремонт|reforma|строит|construc|услуги|послуги|страхов|бизнес|бізнес|доска'
 SPAIN_RE = (r'испан|españ|spain|валенс|valenc|торрев|torrev|аликан|alican|барсел|barcel|мадрид|малаг|марбел|мурси|мурсі|тенериф|іспан|валенсі|sagunt|сагунт|кальпе|'
@@ -920,13 +973,54 @@ def _discard(page):
         if b.count():
             human_click(page, b.last); break
 
+def _ua_only(page, j):
+    """28.11.2026 (решение Евгения): дослать ТОЛЬКО украинскую версию новости, которая не ушла в украинские группы.
+    Задание: {"platform":"fbtext","kind":"ua_only","file":"<имя файла в «Новости UA»>","ua_kind":"news_evening","day":..,"slot":"UA","at":..}.
+    Лента и русские группы не трогаются. Отметка в шапка_группы.json с тем же ключом «<имя> UA» — дубля не будет."""
+    ua_path = NEWS_UA / j['file']
+    if not ua_path.exists():
+        raise RuntimeError(f"нет текста в «Посты\\Новости UA»: {j['file']}")
+    meta, text = _parse(ua_path)
+    text, _cut = fb_clean(text)
+    photo = _pick_photo(meta, text)
+    j['_meta'] = meta
+    kind = j.get('ua_kind', 'news_evening')
+    global _UA_FEW
+    _UA_FEW = False
+    _window(page, 'normal')
+    try:
+        warm_up(page)
+        ok = _headline_groups(page, j, kind, ua_path, text, 'новости', photo, lang='ua')
+    finally:
+        _window(page, 'minimized')
+    if not ok and _UA_FEW and not j.get('dry') and j.get('defer', 0) < 2:
+        _ua_defer(j['file'], kind, j.get('defer', 0))   # 30.11.2026: групп мало — на завтра, сегодняшние повторы не нужны
+        raise DryRun()                                  # задание закрывается без «ГОТОВО» и без «ОШИБКА»
+    if not ok:
+        raise RuntimeError('украинская версия не ушла — см. строку «ШАПКА UA» выше')
+    (DONE / 'UA').mkdir(exist_ok=True)
+    shutil.move(str(ua_path), str(DONE / 'UA' / f'{datetime.datetime.now():%Y-%m-%d %H%M} {ua_path.name}'))
+    log(f"ШАПКА UA: дослал отдельно «{ua_path.name[:50]}»")
+    try:
+        _window(page, 'normal')
+        _group_comments(page, text.split('\n')[0], '', _groups_of_post(ua_path.name, [], ua=True), 'ua')
+    finally:
+        _window(page, 'minimized')
+
 def publish(page, j):
     kind = j['kind']
+    if kind == 'ua_only':                      # 28.11.2026: дослать только украинскую версию
+        return _ua_only(page, j)
     path = _next_text(kind)
     if not path:
         raise RuntimeError(f"нет текста в «Посты!\\{FOLDER_NAMES.get(kind, 'Длинные')}» — слот пропущен")
     meta, text = _parse(path)
     text, cut = fb_clean(text)                 # 14.11.2026: ссылок в тексте FB нет — первым комментарием
+    # 07.12.2026, Евгений: пост уходит и в группы, а там первого комментария нет — фраза висела впустую.
+    # Убираем «ссылку оставлю/ссылка в первом комментарии», ставим нейтральную, понятную и в ленте, и в группах.
+    # 09.12.2026 (Евгений «да», разбор притока в каналы): в ПРОФИЛЕ фраза остаётся — там первый комментарий есть,
+    # и она ведёт людей к ссылке на канал. Убираем её только в текстах для групп — в _headline_groups (_strip_fc).
+    # Копия до правки — textposts.py.bak-0912tg
     if cut and not j.get('dry'):
         fb_note_comment(text.split('\n')[0], cut, f"текст {kind}")
     topic = topic_of(meta, path)
@@ -1013,9 +1107,9 @@ def _group_links(page, need):
     log(f"ШАПКА: страница «Ваши группы» — ссылок {len(found)}, новых в реестр {new}")
     return links
 
-def _load_gpicker(page):
+def _load_gpicker(page, wait_ms=20000):
     """Окно «Добавить группы» → «Выберите группы»: догружаем список колесом, как в профиле."""
-    page.locator('[role="dialog"]').filter(has_text=G_TITLE).last.wait_for(timeout=20000)
+    page.locator('[role="dialog"]').filter(has_text=G_TITLE).last.wait_for(timeout=wait_ms)
     count, same = 0, 0
     for _ in range(120):
         r = page.evaluate(G_SCROLLER)
@@ -1052,9 +1146,25 @@ def _tick(page, rows_js, names):
             log(f'не отметилась группа: {n}')
     return picked
 
-def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip=False):
+class _ComposerGone(RuntimeError):
+    pass
+
+# 09.12.2026: фраза «ссылка в первом комментарии» (рус. и укр.) — только для профиля. В группах её убираем.
+_FC_CORE = (r'(?:а\s+)?(?:[Сс]сылк[уаи]|[Пп]осилання)(?:\s+на\s+(?:него|неё|канал|нього|неї))?'
+            r'(?:\s+(?:оставлю|залишу|будет|буде|есть|є))?\s+(?:в|у)\s+(?:первом|першому)\s+ком+ентар(?:ии|ия|і|ю)')
+_FC_SENT = re.compile(r'(?<=[.!?»])\s*' + _FC_CORE + r'\.?')     # отдельным предложением — убираем целиком
+_FC_PART = re.compile(r'\s*[,;]\s*' + _FC_CORE)                  # хвостом «…, ссылка в первом комментарии»
+def _strip_fc(t):
+    t2 = _FC_SENT.sub('', t or '')
+    t2 = _FC_PART.sub('', t2)
+    if t2 != t:
+        log('ГРУППЫ: убрал фразу про первый комментарий из текста для групп (там комментария нет)')
+    return t2
+
+def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip=False, _again=False):
     """True — группы получили пост (сейчас или раньше), профиль публикуем без раскидки. False — старый способ.
     14.11.2026: lang='ua' — украинская версия в украинские группы (до UA_LIMIT), ua_skip — русская без украинских групп."""
+    text = _strip_fc(text)    # 09.12.2026: в группах нашего первого комментария нет — фразу про него убираем
     done = _jload(HEAD_MARK, {})
     key = path.name + (' UA' if lang == 'ua' else '')
     tag = 'ШАПКА UA' if lang == 'ua' else 'ШАПКА'
@@ -1071,9 +1181,12 @@ def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip
     step, sent = 'выбор групп', False
     try:
         reg = _jload(GROUPS, {})
-        avail = [n for n, g in reg.items() if g.get('статус') in ('проверенная', 'средняя', 'тест')]
+        avail = [n for n, g in reg.items() if _status(g) in ('проверенная', 'средняя', 'тест')]
         plan9 = choose_groups(avail, topic, j['day'], (j.get('_meta') or {}).get('регион'), lang, ua_skip)[:limit]
         if len(plan9) < 2:
+            if lang == 'ua':
+                global _UA_FEW
+                _UA_FEW = True               # 30.11.2026: украинских групп с перерывом 3 дня к вечеру не хватает — перенос на завтра
             raise RuntimeError(f'групп для новости мало ({len(plan9)})')
         step = 'ссылка первой группы'
         links = _group_links(page, plan9)
@@ -1082,13 +1195,50 @@ def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip
         cands = sorted([n for n in plan9 if n in links], key=lambda n: (order.get(reg.get(n, {}).get('статус'), 9), plan9.index(n)))
         if not cands:
             raise RuntimeError('ни у одной из выбранных групп нет ссылки')
-        first = cands[0]
         step = 'окно поста в группе'
-        page.goto(links[first], wait_until='domcontentloaded')
-        pause(6, 10)
-        human_click(page, page.get_by_text('Напишите что-нибудь', exact=False).first)
-        dlg = page.locator('[role="dialog"]').filter(has=page.locator('[role="textbox"]')).last
-        dlg.wait_for(timeout=60000)
+        first, dlg, bad = None, None, []
+        for cand in cands[:3]:                    # 27.11.2026: окно не открылось в первой группе — пробуем следующую (до 3)
+            try:
+                page.goto(links[cand], wait_until='domcontentloaded')
+                pause(6, 10)
+                opener = None
+                for sel in (page.get_by_text('Напишите что-нибудь', exact=False),
+                            page.get_by_role('button', name=re.compile(r'Напишите|Создать публикацию|Напишіть', re.I)),
+                            page.get_by_text('Напишіть щось', exact=False)):
+                    if sel.count():
+                        opener = sel.first; break
+                if opener is None:
+                    # 01.12.2026, Евгений: заглушка «Этот контент сейчас недоступен» — нас удалили из группы
+                    # или её нет. Сразу статус «удалена» в реестре, больше не выбираем.
+                    if page.get_by_text('Этот контент сейчас недоступен', exact=False).count() or \
+                       page.get_by_text('This content isn', exact=False).count():
+                        try:
+                            rg = _jload(GROUPS, {})
+                            if cand in rg:
+                                rg[cand]['статус'] = 'удалена'
+                                rg[cand]['заметка'] = f"{datetime.date.today():%d.%m.%Y}: «Этот контент сейчас недоступен» — убрана роботом из ротации"
+                                _jsave(GROUPS, rg)
+                        except Exception:
+                            pass
+                        log(f"{tag}: группа «{cand}» недоступна (нас удалили или её нет) — убрал из ротации, статус «удалена»")
+                        raise RuntimeError('группа недоступна — статус «удалена»')
+                    raise RuntimeError('нет поля «Напишите что-нибудь»')
+                human_click(page, opener)
+                d = page.locator('[role="dialog"]').filter(has=page.locator('[role="textbox"]')).last
+                d.wait_for(timeout=40000)
+                first, dlg = cand, d
+                break
+            except Exception as e:
+                m = str(e).splitlines()[0][:100] if str(e) else type(e).__name__
+                bad.append(cand)
+                log(f"{tag}: окно поста не открылось в группе «{cand}» ({m}) — пробую следующую")
+                try: page.screenshot(path=str(QUEUE / f'_скрин {tag} {datetime.datetime.now():%Y-%m-%d %H%M}.png'))
+                except Exception: pass
+                try: page.keyboard.press('Escape')
+                except Exception: pass
+        if dlg is None:
+            raise RuntimeError(f"окно поста не открылось ни в одной из {len(bad)} групп: {'; '.join(bad)}")
+        plan9 = [n for n in plan9 if n not in bad]
         pause(2, 4)
         att = dlg.get_by_role('button', name='Удалить вложение из публикации')
         if att.count():
@@ -1119,10 +1269,40 @@ def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip
             inp.first.set_input_files(str(photo_4x5(photo)))
             pause(6, 10)
         step = '«Добавить группы»'
-        add = dlg.locator('[aria-label="Добавить группы"]')
-        human_click(page, add.first if add.count() else dlg.get_by_text('Добавить группы', exact=True).first)
-        pause(3, 5)
-        names = _load_gpicker(page)
+        # 04.12.2026 (Евгений: «чини»): 03.12–04.12 окно «Выберите группы» то открывалось, то нет (Timeout 20000ms),
+        # чаще сразу после фото. Теперь до 3 попыток: ждём, прокручиваем кнопку в вид, жмём снова, ждём дольше;
+        # на каждую неудачу — строка в журнал и скрин. Копия до правки — textposts.py.bak-0412add
+        names = None
+        # 04.12.2026 вечер (Евгений: «чини», UA «Мост»): скрин 14:13 показал — после первого нажатия окно поста
+        # закрылось целиком, вторая попытка 60 с искала кнопку в пустоте и роняла всё. Теперь перед каждой попыткой
+        # проверяем, что окно поста на месте; закрылось — открываем пост в группе заново (один раз).
+        # Копия до правки — textposts.py.bak-0412gone
+        for tryn in range(3):
+            dlg = page.locator('[role="dialog"]').filter(has=page.locator('[role="textbox"]')).last
+            if not dlg.count() or not dlg.is_visible():
+                raise _ComposerGone('окно поста закрылось после «Добавить группы»')
+            add = dlg.locator('[aria-label="Добавить группы"]')
+            tgt = add.first if add.count() else dlg.get_by_text('Добавить группы', exact=True).first
+            try: tgt.scroll_into_view_if_needed(timeout=5000)
+            except Exception: pass
+            pause(1, 2)
+            if not tgt.count():
+                raise _ComposerGone('в окне поста нет кнопки «Добавить группы»')
+            human_click(page, tgt)
+            pause(3, 5)
+            try:
+                names = _load_gpicker(page, 20000 if tryn == 0 else 35000)
+                if tryn:
+                    log(f"{tag}: окно «Выберите группы» открылось с попытки {tryn + 1}")
+                break
+            except Exception as e:
+                m = str(e).splitlines()[0][:100] if str(e) else type(e).__name__
+                log(f"{tag}: окно «Выберите группы» не открылось, попытка {tryn + 1} из 3 ({m})")
+                try: page.screenshot(path=str(QUEUE / f'_скрин {tag} группы {datetime.datetime.now():%Y-%m-%d %H%M}.png'))
+                except Exception: pass
+                if tryn == 2:
+                    raise
+                pause(6, 10)
         others = [n for n in plan9 if n != first and n in names]
         if len(others) < limit - 1:                                # кого-то из выбранных нет в окне — добираем по тем же правилам
             more = [n for n in choose_groups(names, topic, j['day'], (j.get('_meta') or {}).get('регион'), lang, ua_skip) if n != first and n not in others]
@@ -1154,12 +1334,72 @@ def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip
         if sent:
             log(f"{tag}: пост в группы отправлен, потом сбой ({msg})")
             return True
+        if isinstance(e, _ComposerGone) and not _again and not j.get('dry'):
+            log(f"{tag}: {msg} — открываю пост в группе заново (повтор 1 из 1)")
+            try: _discard(page)
+            except Exception: pass
+            pause(5, 9)
+            return _headline_groups(page, j, kind, path, text, topic, photo, lang, ua_skip, _again=True)
         log(f"{tag}: не вышло — {step}: {msg}" + ('' if lang == 'ua' else ', ушло старым способом'))
         try: _discard(page)
         except Exception: pass
         if j.get('dry'):
             raise DryRun()
         return False
+
+_UA_FEW = False
+UA_DEFER_TIMES = ('12:40', '13:50', '16:30', '20:10', '21:50')
+
+def _ua_defer(name, ua_kind, defer=0):
+    """30.11.2026 (Евгений: «чини»): украинская версия не ушла, потому что свободных украинских групп мало
+    (перерыв 3 дня, к вечеру все заняты). Сегодня повторять бесполезно — ставлю задание ua_only на завтра,
+    на свободное время (не ближе 40 минут к другим заданиям дня). Уже стоит ua_only на этот файл — второй не ставлю.
+    Копия до правки — textposts.py.bak-3011few"""
+    for f in QUEUE.glob('*_fbtext_ua_only*.json'):
+        try:
+            if json.loads(f.read_text(encoding='utf-8-sig')).get('file') == name:
+                log(f"ШАПКА UA: досылка «{name[:40]}» уже стоит ({f.name[:16]})")
+                return f.name[:16]
+        except Exception:
+            pass
+    day = datetime.date.today() + datetime.timedelta(days=1)
+    busy = []
+    for f in QUEUE.glob(f'{day:%Y-%m-%d}_*.json'):
+        m = re.match(r'\d{4}-\d{2}-\d{2}_(\d{2})(\d{2})_', f.name)
+        if m:
+            busy.append(int(m.group(1)) * 60 + int(m.group(2)))
+    pick = None
+    for t in UA_DEFER_TIMES:
+        mins = int(t[:2]) * 60 + int(t[3:])
+        if all(abs(mins - b) >= 40 for b in busy):
+            pick = t; break
+    if not pick:
+        pick = UA_DEFER_TIMES[-1]
+    job = {'platform': 'fbtext', 'kind': 'ua_only', 'file': name, 'ua_kind': ua_kind,
+           'day': f'{day:%Y-%m-%d}', 'slot': 'UA', 'at': f'{day:%Y-%m-%d} {pick}', 'defer': defer + 1}
+    words = '_'.join(re.sub(r'^000 \d\d\.\d\d ', '', Path(name).stem).split()[:3])
+    (QUEUE / f"{day:%Y-%m-%d}_{pick.replace(':', '')}_fbtext_ua_only_{words}.json").write_text(
+        json.dumps(job, ensure_ascii=False), encoding='utf-8')
+    log(f"ШАПКА UA: групп мало — досылка «{name[:40]}» поставлена на {day:%d.%m} {pick}")
+    return pick
+
+def _ua_groups(page, j, kind, path, topic, photo, ua_path):
+    """30.11.2026: вынесено из _publish без изменений — украинская версия в украинские группы."""
+    try:
+        ua_meta, ua_text = _parse(ua_path)
+        ua_text, _cut = fb_clean(ua_text)
+        global _UA_FEW
+        _UA_FEW = False
+        ok = _headline_groups(page, j, kind, path, ua_text, topic, photo, lang='ua')
+        if ok:
+            (DONE / 'UA').mkdir(exist_ok=True)
+            shutil.move(str(ua_path), str(DONE / 'UA' / f'{datetime.datetime.now():%Y-%m-%d %H%M} {ua_path.name}'))
+        elif _UA_FEW and not j.get('dry'):
+            _ua_defer(ua_path.name, kind)
+    except DryRun:
+        raise
+    except Exception as e:
+        log(f"ШАПКА UA: сбой — {str(e).splitlines()[0][:150] if str(e) else type(e).__name__}")
 
 def _publish(page, j, kind, path, text, topic, photo, bg):
     warm_up(page)
@@ -1169,20 +1409,13 @@ def _publish(page, j, kind, path, text, topic, photo, bg):
         head_on = False                      # решение Евгения 12.11 14:10: дневная 12.11 — по-старому, шапка с вечерней
     ua_path = NEWS_UA / path.name
     ua_on = head_on and ua_path.exists()       # 14.11.2026: есть украинская версия — украинские группы получат её
-    if head_on:                              # 12.11.2026: новости — в группы с шапкой «Заголовок 1»
+    # 30.11.2026 (решение Евгения «да»): срочный выпуск (slot «СРОЧНО») — СНАЧАЛА профиль, потом группы и UA.
+    # Обычные новости — как было (группы, потом профиль). Копия до правки — textposts.py.bak-3011urgent
+    urgent = head_on and str(j.get('slot')) == 'СРОЧНО' and not j.get('dry')
+    if head_on and not urgent:               # 12.11.2026: новости — в группы с шапкой «Заголовок 1»
         groups_done = _headline_groups(page, j, kind, path, text, topic, photo, ua_skip=ua_on)
-    if ua_on and not j.get('dry'):
-        try:
-            ua_meta, ua_text = _parse(ua_path)
-            ua_text, _cut = fb_clean(ua_text)
-            ok = _headline_groups(page, j, kind, path, ua_text, topic, photo, lang='ua')
-            if ok:
-                (DONE / 'UA').mkdir(exist_ok=True)
-                shutil.move(str(ua_path), str(DONE / 'UA' / f'{datetime.datetime.now():%Y-%m-%d %H%M} {ua_path.name}'))
-        except DryRun:
-            raise
-        except Exception as e:
-            log(f"ШАПКА UA: сбой — {str(e).splitlines()[0][:150] if str(e) else type(e).__name__}")
+    if ua_on and not urgent and not j.get('dry'):
+        _ua_groups(page, j, kind, path, topic, photo, ua_path)
     page.goto('https://www.facebook.com/me', wait_until='domcontentloaded')
     pause(5, 9)
     human_click(page, page.get_by_text('Что у вас нового?').first)
@@ -1213,6 +1446,18 @@ def _publish(page, j, kind, path, text, topic, photo, bg):
     human_click(page, dlg.get_by_role('button', name='Далее', exact=True).first)
     pause(3, 5)
 
+    if urgent:                               # 30.11.2026: срочно — профиль первым, потом группы с шапкой и UA
+        human_click(page, page.get_by_role('button', name='Опубликовать', exact=True).last)
+        log('СРОЧНО: профиль опубликован первым, дальше группы')
+        pause(10, 15)
+        try:
+            _headline_groups(page, j, kind, path, text, topic, photo, ua_skip=ua_on)
+        except Exception as e:
+            log(f"СРОЧНО: группы — сбой {str(e).splitlines()[0][:150] if str(e) else type(e).__name__}")
+        if ua_on:
+            _ua_groups(page, j, kind, path, topic, photo, ua_path)
+        _after_post(j, kind, path, text, photo, up, [], bg, page, note='лента ПЕРВОЙ (срочно), группы — шапкой, см. строку ШАПКА')
+        return
     if groups_done:                          # 12.11.2026: группы уже получили пост с шапкой — профиль без раскидки
         human_click(page, page.get_by_role('button', name='Опубликовать', exact=True).last)
         _after_post(j, kind, path, text, photo, up, [], bg, page, note='лента (группы — шапкой, см. строку ШАПКА)')
@@ -1273,6 +1518,250 @@ def _after_post(j, kind, path, text, photo, up, picked, bg, page, note=None, top
     else:
         log(f"ТЕКСТ {kind} {topic} «{title[:50]}»{extra} → лента + {len(picked)} групп: {'; '.join(picked)}")
     _verify(page, title)
+    _channel_comment(page, title, kind, path, text)
+    # 09.12.2026: и в группах — комментарий с каналом под нашей копией поста (русские, потом украинские)
+    if kind in NEWS_KINDS + ('long',) and not j.get('dry'):
+        _group_comments(page, title, text, _groups_of_post(path.name, picked), 'ru')
+        ua_groups = _groups_of_post(path.name, [], ua=True)
+        if ua_groups:
+            ua_title = title                       # шапка украинской версии — из файла в «Опубликовано\UA»
+            try:
+                ua_files = sorted((DONE / 'UA').glob(f'* {path.name}'))
+                if ua_files:
+                    ua_title = fb_clean(_parse(ua_files[-1])[1])[0].split('\n')[0]
+            except Exception:
+                ua_title = title
+            _group_comments(page, ua_title, '', ua_groups, 'ua')
+
+# ---------- ПЕРВЫЙ КОММЕНТАРИЙ С TELEGRAM-КАНАЛОМ (решение Евгения 19.11.2026 00:28–00:41) ----------
+# Сразу после выхода поста в профиле — наш комментарий. Новость (файл «000 …») — только канал новостей,
+# ссылку на статью сайта потом дописывает в этот же комментарий задача «FB: ответы на ВСЕ комментарии» (п. 3а).
+# Сильный пост и ночной длинный — сайт + канал (вариант 2). Только профиль, в группах не ставим.
+# Ошибка здесь пост не трогает: пишем в журнал, задача комментариев догонит. Копия до правки — textposts.py.bak-1911ch
+CH_NEWS = ('Хотите видеть все новости и изменения в законах Испании в одном месте, без ленты Facebook? '
+           'Они каждый день в моём Telegram-канале: https://t.me/+jQXI5hT-S0I3M2Y0')
+CH_STRONG = ('Всё про жизнь и переезд в Испанию — на моём сайте: https://kalmykovgroup.com/fb',
+             'Новости Испании каждый день — в Telegram-канале: https://t.me/+_Xe4Lyrwmr5jOGY0')
+CH_MARKS = ('t.me/+jQXI5hT', 't.me/+_Xe4Lyrwmr5jOGY0', 'kalmykovgroup.com',
+            't.me/+96RzqD_ylsVlM2I8', 't.me/+XwgVaSFMcjQ2Y2Q0')
+
+# 02.12.2026 (решение Евгения): денежная тема — канал экономики ПЕРВОЙ строкой, вторая — канал новостей
+# (новость) или сайт (сильный пост). Не больше двух ссылок. Копия до правки — textposts.py.bak-0212econ
+CH_ECON_NEWS = 'Цены, свет, бензин, налоги и пенсии в Испании коротко каждый день в канале про экономику: https://t.me/+96RzqD_ylsVlM2I8'
+CH_ECON_STRONG = 'Цены, налоги и пенсии в Испании коротко и с цифрами в моём канале про экономику: https://t.me/+XwgVaSFMcjQ2Y2Q0'
+CH_NEWS_2 = 'А все новости и законы Испании в другом моём канале: https://t.me/+jQXI5hT-S0I3M2Y0'
+MONEY_RE = re.compile(r'подорож|дешев|\bцен[аыуе]\b|\bцены\b|\bсвет[ауе]?\b|электр|бензин|дизел|топлив|зарплат|налог|пенси|ипотек|euribor|еврибор|инфляц|меркадон|ндс|\biva\b|irpf|кредит|пособи|счёт за|счет за|евро в месяц', re.I)
+
+# 02.12.2026 20:08 (решение Евгения «канал экономики на равных с новостным»): под НЕденежной новостью и сильным
+# постом каналы чередуются через раз — новости, экономика, новости… Счётчик — файл _каналы_чередование.txt рядом.
+# Копия до правки — textposts.py.bak-0212ravno
+CH_ECON_ALT_NEWS = ('Цены, налоги, зарплаты и всё, что касается кошелька в Испании, коротко каждый день '
+                    'в моём Telegram-канале про экономику: https://t.me/+96RzqD_ylsVlM2I8')
+CH_ECON_ALT_STRONG = 'Цены и деньги в Испании каждый день — в Telegram-канале про экономику: https://t.me/+XwgVaSFMcjQ2Y2Q0'
+_ALT_FILE = Path(__file__).with_name('_каналы_чередование.txt')
+
+def _next_channel():
+    try:
+        last = _ALT_FILE.read_text(encoding='utf-8').strip() if _ALT_FILE.exists() else 'econ'
+    except Exception:
+        last = 'econ'
+    nxt = 'news' if last == 'econ' else 'econ'
+    try:
+        _ALT_FILE.write_text(nxt, encoding='utf-8')
+    except Exception:
+        pass
+    return nxt
+
+def _is_money(title, text):
+    head = (title or '') + ' ' + (text or '')[:600]
+    return bool(MONEY_RE.search(title or '')) or len(MONEY_RE.findall(head)) >= 3
+
+def _channel_comment(page, title, kind, path, text=''):
+    try:
+        if kind not in NEWS_KINDS + ('long',):
+            return
+        is_news = path.name.startswith('000')
+        money = _is_money(title, text)
+        # 09.12.2026 (Евгений «да», разбор притока): Telegram ВСЕГДА первой строкой — превью Facebook делает
+        # из первой ссылки, у сильных постов раньше было превью сайта, и канал терялся. Новость не про деньги —
+        # всегда канал новостей (чередование с экономикой под новостями убрано). Сильные посты — через раз.
+        if money:
+            lines = [CH_ECON_NEWS, CH_NEWS_2] if is_news else [CH_ECON_STRONG, CH_STRONG[0]]
+        elif is_news:
+            lines = [CH_NEWS]
+        elif _next_channel() == 'econ':
+            lines = [CH_ECON_ALT_STRONG, CH_STRONG[0]]
+        else:
+            lines = [CH_STRONG[1], CH_STRONG[0]]
+        norm = lambda t: re.sub(r'\s+', ' ', t or '').strip()
+        key = re.sub(r'^[^0-9A-Za-zА-Яа-яЁёІіЇїЄєҐґ]+', '', norm(title))[:28]
+        page.goto('https://www.facebook.com/me', wait_until='domcontentloaded')
+        pause(8, 12)
+        href = None
+        for _ in range(6):
+            href = page.evaluate("""(key) => {
+              const norm = t => (t || '').replace(/\\s+/g, ' ');
+              for (const a of document.querySelectorAll('[aria-posinset]')) {
+                if (!norm(a.innerText).includes(key)) continue;
+                const l = [...a.querySelectorAll('a[href]')].map(x => x.href)
+                  .find(h => /\\/posts\\/pfbid|story_fbid|\\/permalink\\//.test(h));
+                if (l) return l.split('?')[0];
+              }
+              return null;
+            }""", key)
+            if href:
+                break
+            page.mouse.wheel(0, random.randint(700, 1100))
+            pause(2, 4)
+        if not href:
+            log(f"ОШИБКА комментарий канал: пост «{key}» не нашёл в ленте — поставит задача комментариев")
+            return
+        page.goto(href, wait_until='domcontentloaded')
+        pause(8, 12)
+        body = page.inner_text('body')
+        if any(m in body for m in CH_MARKS):
+            log(f"комментарий канал: под «{key}» уже есть наша ссылка — пропускаю")
+            return
+        tb = page.get_by_role('textbox', name=re.compile('Комментировать как')).last
+        tb.wait_for(timeout=30000)
+        human_click(page, tb)
+        for i, line in enumerate(lines):
+            if i:
+                page.keyboard.press('Shift+Enter'); time.sleep(0.4)
+                page.keyboard.press('Shift+Enter'); time.sleep(0.4)
+            page.keyboard.insert_text(line)
+            pause(0.8, 1.6)
+        got = norm(tb.inner_text())
+        if 't.me/+' not in got:
+            log(f"ОШИБКА комментарий канал: текст не встал в поле под «{key}» — не отправляю")
+            return
+        page.keyboard.press('Enter')
+        pause(6, 9)
+        if 't.me/+' in page.inner_text('body'):
+            log(f"ГОТОВО комментарий канал: «{key}» ({'новость' if is_news else 'сильный пост'}{', деньги → экономика' if money else (', экономика по очереди' if 'про экономику' in lines[0] else '')}) {href}")
+        else:
+            log(f"ОШИБКА комментарий канал: после Enter ссылки не видно под «{key}» — проверит задача комментариев")
+    except Exception as e:
+        log(f"ОШИБКА комментарий канал: {str(e).splitlines()[0][:150] if str(e) else type(e).__name__}")
+
+# ---------- КОММЕНТАРИЙ С TELEGRAM-КАНАЛОМ В ГРУППАХ (решение Евгения 09.12.2026 17:37: «если можно — делай, докручивай робота») ----------
+# После выхода поста в группах — наш комментарий с каналом под копией поста в нескольких группах.
+# Одна ссылка (только канал), своя пригласительная «FB группы — комментарии», чтобы видеть приток отдельно.
+# Осторожно со спамом (19.11.2026 Facebook просил проверку после ~20 ссылок подряд): не больше GC_PER_POST групп
+# на пост, не больше GC_DAY за сутки, пауза 40–90 с, сначала проверенные группы. Блок, капча, «checkpoint» —
+# стоп до конца дня (файл _группы_комменты.json). Группа с полем «без ссылок» в реестре — пропуск.
+# Пост на модерации (не виден на странице «мои публикации в группе») — пропуск. Копия до правки — textposts.py.bak-0912grp
+MY_FB_ID = '61576419612412'
+GC_NEWS = 'https://t.me/+guWgewAzde9jMTlk'      # канал новостей, ссылка «FB группы — комментарии»
+GC_ECON = 'https://t.me/+F_5PWfE-6XtlM2Fk'      # канал экономики, ссылка «FB группы — комментарии»
+GC_PER_POST, GC_PER_POST_UA, GC_DAY = 4, 3, 20
+GC_FILE = Path(__file__).with_name('_группы_комменты.json')
+GC_RU_NEWS = ('Все новости и изменения в законах Испании каждый день собираю в своём Telegram-канале: {u}',
+              'Если хотите получать такие новости про Испанию каждый день, они есть в моём Telegram-канале: {u}',
+              'Новости и законы Испании коротко и каждый день, без ленты Facebook, в Telegram-канале: {u}')
+GC_RU_ECON = ('Цены, налоги, зарплаты и пенсии в Испании коротко каждый день в моём канале про экономику: {u}',
+              'Если следите за ценами и деньгами в Испании, всё это каждый день в моём Telegram-канале: {u}')
+GC_UA_NEWS = ('Усі новини та зміни в законах Іспанії щодня збираю у своєму Telegram-каналі: {u}',
+              'Якщо хочете отримувати такі новини про Іспанію щодня, вони є в моєму Telegram-каналі: {u}')
+GC_STOP_WORDS = ('Действие заблокировано', 'Вы временно заблокированы', 'Подтвердите, что это вы',
+                 'подтвердите, что вы', 'Ваш комментарий не опубликован', 'Мы ограничиваем', 'Дія заблокована')
+
+def _gc_state():
+    st = _jload(GC_FILE, {})
+    today = f'{datetime.date.today():%Y-%m-%d}'
+    if st.get('день') != today:
+        st = {'день': today, 'сделано': 0, 'стоп': False}
+    return st
+
+def _group_comments(page, title, text, groups, lang='ru'):
+    """Комментарий с каналом под нашей копией поста в группах. Ошибка здесь ничего не ломает — только журнал."""
+    try:
+        groups = [g for g in (groups or []) if g]
+        if not groups:
+            return
+        st = _gc_state()
+        if st.get('стоп'):
+            log('ГРУППЫ коммент: сегодня стоп (был блок или проверка) — пропускаю')
+            return
+        money = lang == 'ru' and _is_money(title, text)
+        if lang == 'ua':
+            line = random.choice(GC_UA_NEWS).format(u=GC_NEWS)
+        elif money:
+            line = random.choice(GC_RU_ECON).format(u=GC_ECON)
+        else:
+            line = random.choice(GC_RU_NEWS).format(u=GC_NEWS)
+        reg = _jload(GROUPS, {})
+        order = {'проверенная': 0, 'средняя': 1, 'тест': 2}
+        cands = [g for g in groups if reg.get(g, {}).get('ссылка') and not reg.get(g, {}).get('без ссылок')]
+        cands.sort(key=lambda g: (order.get(reg[g].get('статус'), 9), groups.index(g)))
+        limit = GC_PER_POST_UA if lang == 'ua' else GC_PER_POST
+        norm = lambda t: re.sub(r'\s+', ' ', t or '').strip()
+        key = re.sub(r'^[^0-9A-Za-zА-Яа-яЁёІіЇїЄєҐґ]+', '', norm(title))[:28]
+        done_here = 0
+        for g in cands:
+            if done_here >= limit or st['сделано'] >= GC_DAY:
+                break
+            url = reg[g]['ссылка'].split('?')[0].rstrip('/') + f'/user/{MY_FB_ID}/'
+            try:
+                page.goto(url, wait_until='domcontentloaded')
+                pause(7, 11)
+                body = page.inner_text('body')
+                if 'checkpoint' in page.url or any(w in body for w in GC_STOP_WORDS):
+                    st['стоп'] = True; _jsave(GC_FILE, st)
+                    log(f'ГРУППЫ коммент: Facebook показал блок или проверку в «{g}» — стоп на сегодня')
+                    return
+                art = None
+                for _ in range(3):
+                    loc = page.locator('[role="article"]').filter(has_text=key)
+                    if loc.count():
+                        art = loc.first; break
+                    page.mouse.wheel(0, random.randint(600, 900)); pause(2, 3)
+                if art is None:
+                    log(f'ГРУППЫ коммент: в «{g}» поста «{key}» не видно (модерация или не вышел) — пропуск')
+                    continue
+                if any(m in art.inner_text() for m in CH_MARKS + ('t.me/+guWg', 't.me/+F_5P')):
+                    log(f'ГРУППЫ коммент: в «{g}» наша ссылка уже есть — пропуск')
+                    continue
+                tb = art.get_by_role('textbox', name=re.compile('Комментировать как|Коментувати як|Comment as'))
+                if not tb.count():
+                    log(f'ГРУППЫ коммент: в «{g}» нет поля комментария (закрыты) — пропуск')
+                    continue
+                tb = tb.first
+                tb.scroll_into_view_if_needed(timeout=8000)
+                human_click(page, tb)
+                pause(0.8, 1.6)
+                page.keyboard.insert_text(line)
+                pause(1, 2)
+                if 't.me/+' not in norm(tb.inner_text()):
+                    log(f'ГРУППЫ коммент: текст не встал в поле в «{g}» — не отправляю')
+                    page.keyboard.press('Control+A'); page.keyboard.press('Delete')
+                    continue
+                page.keyboard.press('Enter')
+                pause(6, 9)
+                body = page.inner_text('body')
+                if any(w in body for w in GC_STOP_WORDS):
+                    st['стоп'] = True; _jsave(GC_FILE, st)
+                    log(f'ГРУППЫ коммент: после отправки в «{g}» Facebook показал блок — стоп на сегодня')
+                    return
+                if line.split('://')[-1][:20] in body:
+                    done_here += 1; st['сделано'] += 1; _jsave(GC_FILE, st)
+                    log(f"ГОТОВО ГРУППЫ коммент: «{key}» в «{g}» ({'экономика' if money else 'новости'}{', UA' if lang == 'ua' else ''}), за день {st['сделано']}")
+                else:
+                    log(f'ГРУППЫ коммент: после Enter ссылки не видно в «{g}» — не повторяю')
+            except Exception as e:
+                log(f"ГРУППЫ коммент: «{g}» — сбой {str(e).splitlines()[0][:120] if str(e) else type(e).__name__}")
+            pause(40, 90)
+    except Exception as e:
+        log(f"ОШИБКА ГРУППЫ коммент: {str(e).splitlines()[0][:150] if str(e) else type(e).__name__}")
+
+def _groups_of_post(path_name, picked, ua=False):
+    """Куда ушёл пост: «Поделиться в группах» (picked) или шапкой (шапка_группы.json: первая + группы)."""
+    if picked and not ua:
+        return list(picked)
+    rec = _jload(HEAD_MARK, {}).get(path_name + (' UA' if ua else ''))
+    if not rec:
+        return []
+    return [rec.get('первая')] + list(rec.get('группы') or [])
 
 def _crosspost(kind, text, path, meta):
     """После выхода в Facebook — задание в «Соцсети» (Threads; коротыш ещё X и Bluesky). «@соцсети: нет» — не копировать."""

@@ -37,9 +37,22 @@ NEW2_FROM = datetime.date(2026, 11, 11)
 NEW2_WINDOWS = [('10:00', '10:50'), ('12:40', '13:40'), ('15:50', '17:00'), ('20:30', '21:40')]
 NEW2_BASE = ['10:25', '13:10', '16:25', '21:05']
 
+# РЕШЕНИЕ Евгения 26.11.2026 21:22 («с завтрашнего дня ставим по 5»): с 27.11 пять рилсов в день.
+# Пятое окно — утро 08:45–09:15 (тексты FB не ближе 45 мин: первая новость 11:10). Номера 0–3 прежние,
+# пятое окно — номер 4, чтобы уже разложенные 27–29.11 не сдвинулись. Копия до правки — planner.py.bak2611five.
+# Через неделю (~04.12) — срез YouTube и всех сетей: стало хуже или нет («Просмотры упали — разбор…»).
+NEW3_FROM = datetime.date(2026, 11, 27)
+# РЕШЕНИЕ Евгения 26.11.2026 ~22:30 («давай 6 в день, с 7 утра до 11 вечера, промежуток 2–3 часа, плавающее окно»): с 27.11 шесть рилсов в день.
+# Окна: 07:00–07:40 / 09:40–10:50 / 12:40–13:40 / 15:50–16:50 / 18:40–19:30 / 21:20–22:40. Уже разложенные 27–29.11 по старым окнам
+# relayout_1111() переставляет сам по порядку (i-й по времени ролик дня — в i-е окно), Blotato переносится следом. Копия до правки — planner.py.bak2611six.
+NEW3_WINDOWS = [('07:00', '07:40'), ('09:40', '10:50'), ('12:40', '13:40'), ('15:50', '16:50'), ('18:40', '19:30'), ('21:20', '22:40')]
+NEW3_BASE = ['07:20', '10:15', '13:10', '16:20', '19:05', '22:00']
+
 from common import pack_guard                # 10.11.2026: без упаковки не ставим
 
 def _base(day):
+    if day >= NEW3_FROM:
+        return NEW3_BASE
     if day >= NEW2_FROM:
         return NEW2_BASE
     if day >= NEW_FROM:
@@ -50,8 +63,9 @@ def _slots(day):
     if day >= NEW2_FROM:
         import random
         m = lambda t: int(t[:2]) * 60 + int(t[3:5])
+        wins = NEW3_WINDOWS if day >= NEW3_FROM else NEW2_WINDOWS
         return [(lambda x: f"{x // 60:02d}:{x % 60:02d}")(random.Random(f"{day.isoformat()}-{i}-v1111").randint(m(a), m(b)))
-                for i, (a, b) in enumerate(NEW2_WINDOWS)]
+                for i, (a, b) in enumerate(wins)]
     if day >= NEW_FROM:
         import random
         out = []
@@ -138,7 +152,7 @@ def _in_window(day, hhmm):
     if day < NEW2_FROM:
         return True
     m = lambda t: int(t[:2]) * 60 + int(t[3:5])
-    return any(m(a) <= m(hhmm) <= m(b) for a, b in NEW2_WINDOWS)
+    return any(m(a) <= m(hhmm) <= m(b) for a, b in (NEW3_WINDOWS if day >= NEW3_FROM else NEW2_WINDOWS))
 
 def relayout_1111():
     """10.11.2026: ролики FB, уже разложенные на 11.11 и дальше по старым окнам, — на те же дни и номера слотов,
@@ -172,8 +186,8 @@ def relayout_1111():
             if v.get('status') != 'задание' or v.get('mode') != 'live' or _in_window(d, t) or k not in jobs:
                 continue
             old_at = datetime.datetime.combine(d, datetime.time(*map(int, t.split(':'))))
-            si = rank if len(items) <= 4 else _slot_index(d, t)
-            nt = slots[min(si, 3)]
+            si = rank if len(items) <= len(slots) else _slot_index(d, t)
+            nt = slots[min(si, len(slots) - 1)]
             new_at = datetime.datetime.combine(d, datetime.time(*map(int, nt.split(':'))))
             if old_at < earliest or new_at < earliest:
                 continue                      # скоро выход — не трогаем

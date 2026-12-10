@@ -289,6 +289,8 @@ def run_jobs():
                         textposts.mark(j, 'готово')
                         log(f"ГОТОВО текст {j['kind']} {j['at']}")
                         # 18.11.2026: история к вышедшей новости / сильному посту / ночному длинному — сам робот
+                        # выкл. 25.11.2026 по решению Евгения: авто-история к посту выключена флагом stories.AUTO_TEXT_STORIES,
+                        # вызов оставлен — через него идут картинки из «Сторис\Очередь». Копия до правки — publish.py.bak-2511st
                         if j.get('kind') in textposts.NEWS_KINDS + ('long',) and not j.get('dry'):
                             try:
                                 import stories
