@@ -132,6 +132,9 @@ PIN = {'amazones', 'alinovym'}   # всегда на виду (Евгений 10
 # 10.12.2026 (Евгений: «яркие плашки со скидками, бегущая строка… чтобы человек клацал»). ТОЛЬКО НАСТОЯЩИЕ скидки,
 # подтверждённые у партнёра. Скидка кончилась — убрать отсюда (у бегущей строки есть дата «до», после неё строка прячется сама).
 DEAL = {'alinovym': '−70%', 'alirasprodazha': 'до −90%', 'amazonofertas': 'Скидки дня'}
+# 10.12.2026: значки на EN/ES главной — на языке страницы (раньше там была кириллица)
+DEAL_X = {'en': {'alirasprodazha': 'up to −90%', 'amazonofertas': 'Deals of the day'},
+          'es': {'alirasprodazha': 'hasta −90%', 'amazonofertas': 'Ofertas del día'}}
 # (ключ /go, текст, до какой даты включительно ГГГГ-ММ-ДД или '')
 TICKER = [
     ('alinovym', '🔥 AliExpress: до −70% на первый заказ для новых покупателей', ''),
@@ -160,7 +163,8 @@ def ticker():
 
 
 def card(k, sec, t, sub, ph, src='home'):
-    deal = ('<span class="deal">%s</span>' % html.escape(DEAL[k])) if k in DEAL else ''
+    lx = DEAL_X.get(src.rsplit('_', 1)[-1], {})
+    deal = ('<span class="deal">%s</span>' % html.escape(lx.get(k, DEAL[k]))) if k in DEAL else ''
     return ('<a href="/go/%s?src=%s" target="_blank" rel="sponsored noopener" data-k="%s"%s>%s<span class="fire" style="background-image:url(%s)"></span>'
             '<span><b>%s</b><br>%s</span></a>' % (k, src, k, ' data-pin' if k in PIN else '', deal, html.escape(U % (ph, 120, 120)), html.escape(t), html.escape(sub)))
 

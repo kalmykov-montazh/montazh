@@ -4,6 +4,7 @@ description: Как взять машину в прокат в Испании и
 date: 2026-11-26
 tema: Транспорт
 alt_en: no-deposit-car-rental-without-credit-card-discovercars
+alt_es: alquiler-coche-sin-fianza-sin-tarjeta-de-credito-discovercars
 ---
 Взять машину в прокат без залога и без кредитной карты сегодня можно, и не только в Испании. В DiscoverCars для этого есть отдельный вариант брони — No Deposit («без депозита»): вы полностью оплачиваете аренду онлайн, а на стойке показываете только права и паспорт. С карты ничего не блокируют, потому что карту там вообще не просят.
 
