@@ -18,7 +18,18 @@ const SITE = 'https://kalmykovgroup.com';
 // Прогрев (решение Евгения 18.11.2026): сразу после PDF — следующая шпаргалка по теме первой кнопкой
 export const NEXT = { chek: 'lovushki', lovushki: 'chek', otkazy: 'chek', klimat: 'otkazy', shtrafy: 'vnzh', vnzh: 'shtrafy' };
 
-const MENU = Object.entries(GUIDES).filter(([k, g]) => !g.hidden).map(([k, g]) => [{ text: g.btn || g.title, callback_data: 'g:' + k }]).concat(Object.entries(PAID).filter(([k, p]) => p.live).map(([k, p]) => [{ text: btnText(p), callback_data: 'buy:' + k }]), [[{ text: '📰 Новости и законы Испании — каждый день', url: 'https://t.me/+DF-daga43CM5MzVk' }], [{ text: '💶 Экономика и цены Испании — каждый день', url: 'https://t.me/+mycffc-5M0Q4MTlk' }]]);
+// 10.12.2026 (решение Евгения): меню короткое — 3 бесплатные шпаргалки и 2 платных гайда, чередуются по дням и людям; остальное за кнопками «Все…»
+const FREE_ROWS = Object.entries(GUIDES).filter(([k, g]) => !g.hidden).map(([k, g]) => [{ text: g.btn || g.title, callback_data: 'g:' + k }]);
+const PAID_ROWS = () => Object.entries(PAID).filter(([k, p]) => p.live).map(([k, p]) => [{ text: btnText(p), callback_data: 'buy:' + k }]);
+const NEWS_ROW = [{ text: '📰 Новости и законы Испании — каждый день', url: 'https://t.me/+DF-daga43CM5MzVk' }];
+function pick(rows, n, seed) { if (rows.length <= n) return rows; const out = []; for (let i = 0; i < n; i++) out.push(rows[(seed + i) % rows.length]); return out; }
+function shortMenu(chat) {
+  const seed = Math.floor(Date.now() / 86400000) + (Number(String(chat).slice(-3)) || 0);
+  const paid = PAID_ROWS();
+  return pick(FREE_ROWS, 3, seed).concat([[{ text: '📚 Все бесплатные шпаргалки (' + FREE_ROWS.length + ')', callback_data: 'allfree' }]],
+    pick(paid, 2, seed * 3), [[{ text: '🛒 Все платные гайды (' + paid.length + ')', callback_data: 'allpaid' }]], [NEWS_ROW]);
+}
+const MENU = FREE_ROWS.concat(PAID_ROWS(), [NEWS_ROW]);
 
 async function hookSecret(env) {
   const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('kalmykov-bot:' + env.TG_TOKEN));
@@ -57,8 +68,8 @@ async function sendGuide(env, chat, key, u) {
 async function sendMenu(env, chat) {
   await tg(env, 'sendMessage', {
     chat_id: chat,
-    text: 'Добрый день! Я Евгений Калмыков, живу в Валенсии. Здесь бесплатные шпаргалки по жизни в Испании. Выберите, какую прислать',
-    reply_markup: { inline_keyboard: MENU },
+    text: 'Добрый день! Здесь бесплатные шпаргалки и гайды по жизни в Испании. Выберите, что прислать 👇',
+    reply_markup: { inline_keyboard: shortMenu(chat) },
   });
 }
 
@@ -161,7 +172,7 @@ export async function onRequestPost({ request, env }) {
       if (pl === 'paid') {
         const u = await remember(env, m.from, '');
         const got = u && (u.bought || []).length;
-        await tg(env, 'sendMessage', { chat_id: chat, text: got ? 'Оплата прошла, гайд уже выше в этом чате. Сохраните его, чтобы был под рукой' : 'Оплата прошла. Гайд придёт сюда в течение минуты. Если не пришёл, напишите сюда, пришлю лично', reply_markup: { inline_keyboard: MENU } });
+        await tg(env, 'sendMessage', { chat_id: chat, text: got ? 'Оплата прошла, гайд уже выше в этом чате. Сохраните его, чтобы был под рукой' : 'Оплата прошла. Гайд придёт сюда в течение минуты. Если не пришёл, напишите сюда, пришлю лично', reply_markup: { inline_keyboard: shortMenu(chat) } });
         return new Response('ok');
       }
       const pm = pl.match(/^p_([a-z]+)(?:_([a-z0-9]*))?(?:_(ru|ua|en|es))?$/i), rm = pl.match(/^reg_([a-z]+)$/i);
@@ -211,7 +222,7 @@ export async function onRequestPost({ request, env }) {
         const admin = env.BOT_KV && await env.BOT_KV.get('admin');
         if (admin && String(chat) !== admin) await tg(env, 'forwardMessage', { chat_id: admin, from_chat_id: chat, message_id: m.message_id });
         await remember(env, m.from, '');
-        if (String(chat) !== admin) await tg(env, 'sendMessage', { chat_id: chat, text: 'Получил, отвечу лично. А пока шпаргалки — по кнопкам', reply_markup: { inline_keyboard: MENU } });
+        if (String(chat) !== admin) await tg(env, 'sendMessage', { chat_id: chat, text: 'Получил, отвечу лично. А пока шпаргалки — по кнопкам', reply_markup: { inline_keyboard: shortMenu(chat) } });
       }
     } else if (up.callback_query) {
       const q = up.callback_query, data = q.data || '', qc = q.message.chat.id;
@@ -241,6 +252,10 @@ export async function onRequestPost({ request, env }) {
         if (admin && String(qc) !== admin) await tg(env, 'sendMessage', { chat_id: admin, text: `🔔 Ждёт видеогайд: ${who}` });
       } else if (data === 'menu') {
         await sendMenu(env, qc);
+      } else if (data === 'allfree') {
+        await tg(env, 'sendMessage', { chat_id: qc, text: 'Все бесплатные шпаргалки. Выберите, какую прислать', reply_markup: { inline_keyboard: FREE_ROWS.concat([[{ text: '⬅️ Назад', callback_data: 'menu' }]]) } });
+      } else if (data === 'allpaid') {
+        await tg(env, 'sendMessage', { chat_id: qc, text: 'Платные гайды и таблицы. PDF или ссылка приходят сюда сразу после оплаты', reply_markup: { inline_keyboard: PAID_ROWS().concat([[{ text: '⬅️ Назад', callback_data: 'menu' }]]) } });
       } else if (data === 'razbor') {
         await remember(env, q.from, '');
         await tg(env, 'sendMessage', { chat_id: qc, text: RAZBOR_TEXT });
@@ -252,7 +267,7 @@ export async function onRequestPost({ request, env }) {
       } else if (data === 'stop') {
         const u = await remember(env, q.from, '');
         if (u && env.BOT_KV) { u.stop = true; await env.BOT_KV.put('u:' + u.id, JSON.stringify(u)); }
-        await tg(env, 'sendMessage', { chat_id: qc, text: 'Хорошо, новости недели больше не пришлю. Шпаргалки — по-прежнему по кнопкам', reply_markup: { inline_keyboard: MENU } });
+        await tg(env, 'sendMessage', { chat_id: qc, text: 'Хорошо, новости недели больше не пришлю. Шпаргалки — по-прежнему по кнопкам', reply_markup: { inline_keyboard: shortMenu(qc) } });
       } else {
         const key = data.replace('g:', '');
         const u = await remember(env, q.from, key);
