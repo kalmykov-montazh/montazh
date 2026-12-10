@@ -129,9 +129,40 @@ def intl_catalog_page(lang):
 PIN = {'amazones', 'alinovym'}   # всегда на виду (Евгений 10.12.2026: Amazon и AliExpress все знают)
 
 
+# 10.12.2026 (Евгений: «яркие плашки со скидками, бегущая строка… чтобы человек клацал»). ТОЛЬКО НАСТОЯЩИЕ скидки,
+# подтверждённые у партнёра. Скидка кончилась — убрать отсюда (у бегущей строки есть дата «до», после неё строка прячется сама).
+DEAL = {'alinovym': '−70%', 'alirasprodazha': 'до −90%', 'amazonofertas': 'Скидки дня'}
+# (ключ /go, текст, до какой даты включительно ГГГГ-ММ-ДД или '')
+TICKER = [
+    ('alinovym', '🔥 AliExpress: до −70% на первый заказ для новых покупателей', ''),
+    ('amazonofertas', '⚡ Скидки дня на Amazon Испании — каждый день новые', ''),
+    ('simbye', '📶 eSIM для поездок −15% по промокоду KALMYKOV', ''),
+    ('alirasprodazha', '🛍 Распродажа AliExpress: скидки до −90% на подборку', ''),
+    ('alisklad', '🚚 AliExpress со склада в Испании: доставка за несколько дней, без таможни', ''),
+]
+
+
+def ticker():
+    import datetime
+    today = datetime.date.today().isoformat()
+    items = ''.join('<a href="/go/%s?src=tick" target="_blank" rel="sponsored noopener"%s>%s</a>'
+                    % (k, (' data-until="%s"' % u) if u else '', html.escape(t)) for k, t, u in TICKER if not u or u >= today)
+    css = ('<style>.kg-tick{position:relative;overflow:hidden;margin:0 0 14px;border-radius:12px;background:linear-gradient(90deg,#d50000,#ff6d00);border:2px solid #111;box-shadow:0 4px 14px rgba(213,0,0,.25)}'
+           '.kg-tick .tr{display:flex;width:max-content;animation:kgtick 38s linear infinite}.kg-tick:hover .tr{animation-play-state:paused}'
+           '.kg-tick a{flex:0 0 auto;padding:10px 26px;color:#fff;font:800 15px/1.2 var(--body,sans-serif);text-decoration:none;white-space:nowrap;text-shadow:0 1px 0 rgba(0,0,0,.35)}'
+           '.kg-tick a:hover{text-decoration:underline}@keyframes kgtick{from{transform:translateX(0)}to{transform:translateX(-50%)}}'
+           '@media(prefers-reduced-motion:reduce){.kg-tick .tr{animation:none;flex-wrap:wrap;width:auto}}'
+           '.promo a{position:relative}.promo .deal{position:absolute;top:-8px;right:-6px;background:#d50000;color:#fff;font:900 12px/1 var(--body,sans-serif);padding:5px 8px;border-radius:999px;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.3);transform:rotate(6deg);animation:kgdeal 1.8s ease-in-out infinite}'
+           '@keyframes kgdeal{0%,100%{transform:rotate(6deg) scale(1)}50%{transform:rotate(6deg) scale(1.12)}}</style>')
+    js = ('<script>(function(){var d=new Date().toISOString().slice(0,10);document.querySelectorAll(".kg-tick a[data-until]").forEach(function(a){if(a.dataset.until<d)a.remove()})})()</script>')
+    # строка дублируется, чтобы бежала без разрыва
+    return '%s<div class="kg-tick" aria-label="Скидки сейчас"><div class="tr">%s%s</div></div>%s' % (css, items, items.replace('<a ', '<a aria-hidden="true" tabindex="-1" '), js)
+
+
 def card(k, sec, t, sub, ph, src='home'):
-    return ('<a href="/go/%s?src=%s" target="_blank" rel="sponsored noopener" data-k="%s"%s><span class="fire" style="background-image:url(%s)"></span>'
-            '<span><b>%s</b><br>%s</span></a>' % (k, src, k, ' data-pin' if k in PIN else '', html.escape(U % (ph, 120, 120)), html.escape(t), html.escape(sub)))
+    deal = ('<span class="deal">%s</span>' % html.escape(DEAL[k])) if k in DEAL else ''
+    return ('<a href="/go/%s?src=%s" target="_blank" rel="sponsored noopener" data-k="%s"%s>%s<span class="fire" style="background-image:url(%s)"></span>'
+            '<span><b>%s</b><br>%s</span></a>' % (k, src, k, ' data-pin' if k in PIN else '', deal, html.escape(U % (ph, 120, 120)), html.escape(t), html.escape(sub)))
 
 
 def mag(n):
@@ -144,10 +175,10 @@ def home_block():
     cards = '\n'.join(card(*s) for s in SHOP)
     return ('<!--shop--><section class="trip" aria-labelledby="h-shop" style="margin-top:16px"><div class="trip-h"><div><p class="kg-eye">Покупки</p>'
             '<h2 id="h-shop">Покупки в Испании дешевле</h2><p class="lead">Техника, одежда, подарки и всё для дома. Магазины, которыми удобно пользоваться в Испании</p></div>'
-            '<a class="allsv" href="/pokupki/"><span>Все %s</span><span class="arr">➜</span></a></div>'
+            '<a class="allsv" href="/pokupki/"><span>Все %s</span><span class="arr">➜</span></a></div>@@TICK@@'
             '<div class="promo" id="shop" data-max="10" data-max-m="6" data-rotate="week">\n%s\n</div>'
             '<a class="trip-all" href="/pokupki/"><span></span><span><b>Все %s и сервисов →</b><small>Техника, одежда, AliExpress, подарки, питомцы, всё для дома и машины</small></span></a>'
-            '<p class="trip-n">Реклама. Партнёрские ссылки — для вас цена как на сайте магазина</p></section><!--/shop-->' % (mag(n), cards, mag(n)))
+            '<p class="trip-n">Реклама. Партнёрские ссылки — для вас цена как на сайте магазина</p></section><!--/shop-->' % (mag(n), cards.replace('%', '%%'), mag(n))).replace('%%', '%').replace('@@TICK@@', ticker())
 
 
 def catalog_page():
