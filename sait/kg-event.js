@@ -31,6 +31,20 @@
       if(on){el.hidden=false}else{el.remove()}
     });
   }
+  /* 10.12.2026 (Евгений): подборки на главной меняются раз в неделю — data-rotate="week" на контейнере.
+     Карточки с data-until (акции до даты) и data-pin остаются первыми, остальные перемешиваются по номеру недели,
+     дальше cap() показывает первые N. Так за месяц каждая карточка побывает наверху, а клики (/go/…?src=home)
+     покажут, что заходит лучше. */
+  function rotate(){
+    var d=new Date(),y=d.getUTCFullYear(),w=Math.floor((Date.UTC(y,d.getUTCMonth(),d.getUTCDate())-Date.UTC(y,0,1))/6048e5);
+    document.querySelectorAll('[data-rotate="week"]').forEach(function(box){
+      var seed=(y*100+w)*2654435761%4294967296,rnd=function(){seed=(seed*1664525+1013904223)%4294967296;return seed/4294967296};
+      var kids=Array.prototype.slice.call(box.children),fixed=[],free=[];
+      kids.forEach(function(c){(c.hasAttribute('data-until')||c.hasAttribute('data-pin')?fixed:free).push(c)});
+      for(var i=free.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1)),t=free[i];free[i]=free[j];free[j]=t}
+      fixed.concat(free).forEach(function(c){box.appendChild(c)});
+    });
+  }
   function cap(){
     document.querySelectorAll('[data-max]').forEach(function(box){
       var mm=box.getAttribute('data-max-m'),max=+((mm&&window.innerWidth<700)?mm:box.getAttribute('data-max'))||0,n=0;if(!max)return;
@@ -63,6 +77,6 @@
       var t=setInterval(tick,1000);tick();
     });
   }
-  function all(){run();cap();count();countdown()}
+  function all(){run();rotate();cap();count();countdown()}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);else all();
 })();
