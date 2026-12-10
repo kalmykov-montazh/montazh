@@ -43,6 +43,17 @@ SHOP = [
     ('lampy', 'Для дома', 'Лампы и свет для дома', 'С доставкой по Испании · Minspira', 'photo-1507473885765-e6ed057f782c'),
     # 10.12.2026: Awin — ALLPOWERS 5 %, кука 30 дней
     ('zaryad', 'Для дома', 'Зарядные станции на случай отключения света', 'Свет, роутер и телефоны без электричества · ALLPOWERS', 'photo-1509391366360-2e959784a276'),
+    # 10.12.2026 вечер: CJ — NOTINO; Addrevenue — Sangean; Tradedoubler — техника, кухня, питомцы, аудиокниги
+    ('notino', 'Красота', 'Духи и косметика NOTINO', 'Больше 80 000 товаров, доставка по Испании', 'photo-1622618991746-fe6004db3a47'),
+    ('radio', 'Для дома', 'Радиоприёмники Sangean', 'Есть на батарейках, на случай отключения света', 'photo-1590602847861-f357a9332bbc'),
+    ('ecoflow', 'Для дома', 'Зарядные станции EcoFlow', 'Для дома, дачи и кемпинга · EcoFlow', 'photo-1504280390367-361c6d9f38f4'),
+    ('electrolux', 'Техника', 'Холодильники, стиральные машины, плиты', 'Официальный магазин Electrolux', 'photo-1584568694244-14fbdf83bd30'),
+    ('philips', 'Техника', 'Аэрогрили, кофемашины, утюги', 'Официальный магазин Philips', 'photo-1574269909862-7e1d70bb8078'),
+    ('rowenta', 'Техника', 'Пылесосы и утюги Rowenta', 'Официальный магазин в Испании', 'photo-1558317374-067fb5f30001'),
+    ('tefal', 'Для дома', 'Сковородки и техника для кухни', 'Официальный магазин Tefal', 'photo-1556909114-f6e7ad7d3136'),
+    ('ohgar', 'Для дома', 'Посуда и всё для кухни', 'Известные марки и скидки · Oh\'Gar', 'photo-1610701596007-11502861dcfa'),
+    ('tiendanimal', 'Питомцы', 'Корм, игрушки и лежанки', 'Большой магазин для питомцев · Tiendanimal', 'photo-1592194996308-7b43878e84a6'),
+    ('audible', 'Сервисы', 'Аудиокниги и подкасты', 'Слушать в дороге и учить язык · Audible', 'photo-1484704849700-f032a568e944'),
 ]
 
 # 10.12.2026 (Евгений: «чтобы продавалось с любого языка, особенно испанский»): EN и ES — тот же список, те же фото.
@@ -73,6 +84,16 @@ SHOP_X = {
     'tekstil': ('For home', 'Bed linen and towels', 'Spanish maker · Resuinsa Home', 'Para casa', 'Ropa de cama y toallas', 'Fabricante español · Resuinsa Home'),
     'lampy': ('For home', 'Lamps and lighting for your home', 'Delivered across Spain · Minspira', 'Para casa', 'Lámparas e iluminación para casa', 'Envío a toda España · Minspira'),
     'zaryad': ('For home', 'Portable power stations for power cuts', 'Lights, router and phones without mains power · ALLPOWERS', 'Para casa', 'Estaciones de energía para un apagón', 'Luz, router y móviles sin corriente · ALLPOWERS'),
+    'notino': ('Beauty', 'NOTINO perfume and cosmetics', 'Over 80,000 products, delivery across Spain', 'Belleza', 'Perfumes y cosmética NOTINO', 'Más de 80 000 productos, envío a toda España'),
+    'radio': ('For home', 'Sangean radios', 'Battery models too, handy in a power cut', 'Para casa', 'Radios Sangean', 'También a pilas, útiles en un apagón'),
+    'ecoflow': ('For home', 'EcoFlow power stations', 'For home, the countryside and camping · EcoFlow', 'Para casa', 'Estaciones de energía EcoFlow', 'Para casa, el campo y el camping · EcoFlow'),
+    'electrolux': ('Tech', 'Fridges, washing machines, cookers', 'Official Electrolux shop', 'Tecnología', 'Frigoríficos, lavadoras y placas', 'Tienda oficial de Electrolux'),
+    'philips': ('Tech', 'Air fryers, coffee machines, irons', 'Official Philips shop', 'Tecnología', 'Freidoras de aire, cafeteras y planchas', 'Tienda oficial de Philips'),
+    'rowenta': ('Tech', 'Rowenta vacuums and irons', 'Official shop in Spain', 'Tecnología', 'Aspiradoras y planchas Rowenta', 'Tienda oficial en España'),
+    'tefal': ('For home', 'Pans and kitchen appliances', 'Official Tefal shop', 'Para casa', 'Sartenes y pequeño electrodoméstico', 'Tienda oficial de Tefal'),
+    'ohgar': ('For home', 'Cookware and kitchen essentials', "Big brands and deals · Oh'Gar", 'Para casa', 'Menaje y todo para la cocina', "Grandes marcas y ofertas · Oh'Gar"),
+    'tiendanimal': ('Pets', 'Food, toys and beds for pets', 'Big pet shop · Tiendanimal', 'Mascotas', 'Comida, juguetes y camas para mascotas', 'Gran tienda de mascotas · Tiendanimal'),
+    'audible': ('Services', 'Audiobooks and podcasts', 'Listen on the go and learn a language · Audible', 'Servicios', 'Audiolibros y pódcasts', 'Para escuchar en el camino y aprender idiomas · Audible'),
 }
 INTL = {
     'en': dict(dir='/en/shopping/', eye='Shopping', h='Shop in Spain for less', lead='Electronics, clothes, gifts and everything for the home. Online shops that work well in Spain',

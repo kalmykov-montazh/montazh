@@ -26,11 +26,14 @@ def sections(lang):
             ('booking', 'Hotels and apartments, many with free cancellation', 'Hoteles y apartamentos, muchos con cancelación gratuita'),
             ('hotels', 'Hotels worldwide, often cheaper than elsewhere, app and website', 'Hoteles en todo el mundo, a menudo más baratos, web y app'),
             (('Agoda', ag), 'Another big hotel site, good prices in Asia and Europe', 'Otra gran web de hoteles, buenos precios en Asia y Europa'),
-            (('Expedia', ex), 'Flight and hotel together, package deals save money', 'Vuelo y hotel juntos, los paquetes salen más baratos')]),
+            (('Expedia', ex), 'Flight and hotel together, package deals save money', 'Vuelo y hotel juntos, los paquetes salen más baratos'),
+            (('Destinia', '/go/destinia?src=katalog-' + lang), 'Spanish booking site for hotels and flights, book both in one order', 'Web española de hoteles y vuelos, reserva los dos en un solo pedido')]),
         ('Trains and buses', 'Trenes y autobuses', 'photo-1544620347-c4fd4a3d5957', [
-            ('trains', 'Trains and coaches across Spain and Europe in one search', 'Trenes y autobuses por España y Europa en una sola búsqueda')]),
+            ('trains', 'Trains and coaches across Spain and Europe in one search', 'Trenes y autobuses por España y Europa en una sola búsqueda'),
+            (('Trainline', '/go/trainline?src=katalog-' + lang), 'Renfe, Iryo, Ouigo and European trains in one search, compare prices and journey times', 'Renfe, Iryo, Ouigo y trenes de Europa en una búsqueda, compara precios y duración')]),
         ('Ferries', 'Ferris', 'photo-1500514966906-fe245eea9344', [
-            ('ferry', 'Ferries to Mallorca, Ibiza, Menorca, Morocco, Italy and the Canaries, compare companies and take your car', 'Ferris a Mallorca, Ibiza, Menorca, Marruecos, Italia y Canarias, compara navieras y lleva tu coche')]),
+            ('ferry', 'Ferries to Mallorca, Ibiza, Menorca, Morocco, Italy and the Canaries, compare companies and take your car', 'Ferris a Mallorca, Ibiza, Menorca, Marruecos, Italia y Canarias, compara navieras y lleva tu coche'),
+            (('Ferryhopper', '/go/ferryhopper?src=katalog-' + lang), 'Another ferry site: Balearics, Greece, Italy, Morocco. Handy to compare prices', 'Otra web de ferris: Baleares, Grecia, Italia, Marruecos. Útil para comparar precios')]),
         ('Car rental', 'Alquiler de coches', 'photo-1449965408869-eaa3f722e40d', [
             ('car', 'All rental companies in one search, free cancellation up to 48 h', 'Todas las empresas de alquiler en una búsqueda, cancelación gratuita hasta 48 h'),
             ('car2', 'Another rental comparison site, often cheaper for long rentals', 'Otro comparador de alquiler, a menudo más barato para alquileres largos')]),
@@ -41,7 +44,8 @@ def sections(lang):
             ('simbye', 'eSIM for 190+ countries, discount with code KALMYKOV', 'eSIM para más de 190 países, descuento con el código KALMYKOV'),
             ('esim', 'eSIM for 200+ countries, set up in a couple of minutes', 'eSIM para más de 200 países, se instala en un par de minutos'),
             ('esim2', 'The best-known eSIM shop, packs by country or for all of Europe', 'La tienda de eSIM más conocida, paquetes por país o para toda Europa'),
-            ('esim3', 'Mobile data abroad without roaming', 'Datos móviles en el extranjero sin roaming')]),
+            ('esim3', 'Mobile data abroad without roaming', 'Datos móviles en el extranjero sin roaming'),
+            (('Saily', '/go/saily?src=katalog-' + lang), 'eSIM from the makers of NordVPN, plans by country or for all of Europe', 'eSIM de los creadores de NordVPN, planes por país o para toda Europa')]),
         ('VPN', 'VPN', 'photo-1563986768609-322da13575f3', [
             ('vpn', 'Your home banking, streaming and sites from abroad, safe on public Wi-Fi', 'La banca, las plataformas y las webs de tu país desde fuera, seguro en wifi pública'),
             ('vpn2', 'Cheaper VPN, one plan for every device in the family', 'VPN más barata, una suscripción para todos los dispositivos de la familia')]),
@@ -50,9 +54,12 @@ def sections(lang):
             ('tours2', 'Guided tours in Valencia, Barcelona, Madrid and worldwide', 'Tours guiados en Valencia, Barcelona, Madrid y todo el mundo'),
             (('Tripadvisor', ta), 'Top-rated things to do, with reviews from travellers', 'Las actividades mejor valoradas, con opiniones de viajeros'),
             ('citypass', 'Barcelona city pass: top sights on one ticket', 'Pase de Barcelona: museos y visitas en una sola entrada'),
-            ('waxmuseum', 'Barcelona Wax Museum, tickets online', 'Museo de Cera de Barcelona, entradas online')]),
+            ('waxmuseum', 'Barcelona Wax Museum, tickets online', 'Museo de Cera de Barcelona, entradas online'),
+            (('Go City', '/go/gocity?src=katalog-' + lang), 'One pass for museums and tours in Barcelona, Madrid and other cities, cheaper if you plan to see a lot', 'Un pase para museos y visitas en Barcelona, Madrid y otras ciudades, sale más barato si vas a ver mucho')]),
         ('Travel insurance', 'Seguro de viaje', 'photo-1527631746610-bca00a040d60', [
-            ('insurance2', 'Travel medical insurance online in a couple of minutes', 'Seguro médico de viaje online en un par de minutos')]),
+            ('insurance2', 'Travel medical insurance online in a couple of minutes', 'Seguro médico de viaje online en un par de minutos'),
+            (('IATI' if lang == 'es' else 'IATI Insurance', '/go/' + ('iati' if lang == 'es' else 'iatiglobal') + '?src=katalog-' + lang), 'Travel medical insurance, options for long trips and visas', 'Seguro médico de viaje, opciones para viajes largos y visados'),
+            (('AXA', '/go/axa?src=katalog-' + lang), 'Travel insurance from a big insurer, policy by email right after payment', 'Seguro de viaje de una gran aseguradora, la póliza llega por email al pagar')]),
         ('Flight delayed or cancelled', 'Vuelo retrasado o cancelado', 'photo-1530521954074-e64f6810b32d', [
             ('claim', 'Under EU rules a delay of 3+ hours may entitle you to compensation. They check and claim for you', 'Con las normas de la UE, un retraso de 3 horas o más puede dar derecho a compensación. Lo revisan y reclaman por ti'),
             ('travelpass', 'Automatic protection for delays on your trips', 'Protección automática ante retrasos en tus viajes')]),
