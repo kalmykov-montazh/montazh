@@ -118,6 +118,7 @@ def trip(lang, ru, ib):
                     'Guided tours' if en else 'Tours guiados', 'Viator — Valencia, Barcelona, Madrid'), b, flags=re.S)
     b = b.replace('www.discovercars.com/ru/', 'www.discovercars.com/' + ('' if en else 'es/')).replace('locale=ru', f'locale={lang}')
     b = b.replace('aviasales.tpk.ro/Y9TqwkLa?erid=2VtzqvviSsy', f'www.aviasales.com/?marker=809770.{lang}&amp;locale={lang}&amp;currency=eur')
+    b = b.replace('kalmykovgroup.com/go/tp/aviasales/Y9TqwkLa?erid=2VtzqvviSsy', f'www.aviasales.com/?marker=809770.{lang}&amp;locale={lang}&amp;currency=eur')   # 10.12.2026: та же ссылка в виде /go/tp/
     from urllib.parse import quote as _q
     b = re.sub(r'https://www\.awin1\.com/cread\.php\?awinmid=107814&amp;awinaffid=3169689&amp;clickref=ru-promo&amp;ued=[^"]+',
                'https://www.awin1.com/cread.php?awinmid=107814&amp;awinaffid=3169689&amp;clickref=' + lang + '-promo&amp;ued='
