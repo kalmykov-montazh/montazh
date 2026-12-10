@@ -1,4 +1,6 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+10.12 Пост-услуга хозяин вернуть квартиру | https://kalmykovgroup.com/novosti/2026-12-10-esli-hozyain-govorit-chto-kvartira-nuzhna-ego-synu-a-po-dogo | коротко
+10.12 Цифровой евро ЕС договорился о запуске в 2029 году | https://kalmykovgroup.com/novosti/2026-12-10-tsifrovoy-evro-es-dogovorilsya-o-zapuske-v-2029-godu-limit-o | коротко
 10.12 Рекордная налоговая нагрузка ОЭСР | https://kalmykovgroup.com/novosti/2026-12-10-nalogi-i-vznosy-v-ispanii-doshli-do-rekorda-37-6-vvp-za-2025 | полная
 10.12 Пенсия без стажа условия | https://kalmykovgroup.com/novosti/2026-12-10-pensiya-bez-stazha-i-10-let-legalnogo-prozhivaniya-v-ispanii | полная
 09.12 Поезда в Андалусию с 17 декабря | https://kalmykovgroup.com/novosti/2026-12-09-skorostnye-poezda-iz-madrida-v-andalusiyu-ne-prodayut-do-17 | полная
@@ -37,5 +39,3 @@
 27.11 Чёрная пятница 6 из 100 | https://kalmykovgroup.com/novosti/2026-11-27-chernaya-pyatnitsa-a-nastoyaschih-skidok-vsego-6-iz-100 | полная
 27.11 eSIM для поездок скидка 20 | https://kalmykovgroup.com/novosti/2026-11-27-na-prazdniki-za-granitsu-kak-ne-otdat-polpoezdki-za-mobilnyy | полная
 27.11 Пенсии с января плюс 3,5 | https://kalmykovgroup.com/novosti/2026-11-27-pensii-s-yanvarya-podnimut-na-3-5-minimalnye-na-8-8 | полная
-26.11 Минималка без налога госслужащим плюс | https://kalmykovgroup.com/novosti/2026-11-26-s-yanvarya-minimalka-bez-naloga-a-gossluzhaschim-plyus-4-5 | полная
-26.11 Восемь из десяти не потянут аренду | https://kalmykovgroup.com/novosti/2026-11-26-pochti-8-iz-10-arendatorov-ne-potyanut-novuyu-kvartiru-v-svo | полная
