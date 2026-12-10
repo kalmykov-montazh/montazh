@@ -176,7 +176,6 @@ _TH_TOPIC = [
     ('(отмен|задерж)\\S*.{0,15}(рейс|вылет)|забаст\\S*.{0,40}(аэропорт|авиа|пилот|ryanair|vueling|iberia)', 'kompensaciya'),
     ('ипотек|euribor|еврибор', 'ipoteka'),
     ('растамож|украинск\\S* номер|перерегистрац|покупк\\S* (авто|машин)|купить (авто|машин)', 'rastamozhka'),
-    ('окупас|okupa|торг(и|ах|ов)\\b|аукцион|инвестор|жильц\\S* (не|без)', 'investory'),
     ('легализац|происхожден\\S* (денег|средств)|перевести деньги|перевод\\S* денег', 'legalizaciya'),
     ('внж|временн\\S* защит|арраиго|arraigo|гражданств|extranjer|миграцион|\\bnie\\b|\\btie\\b|налог|декларац|наследств|адвокат|юрист', 'yuristy'),
     ('временн\\S* защит|\\bnie\\b|\\btie\\b|прописк|empadron|переезд|приехал|украин\\S* беженц|creade', 'priehal'),
@@ -190,7 +189,6 @@ _TH_TOPIC = [
     ('ремонт\\S* (квартир|дом|жиль)|строител', 'remont'),
     ('мебел|кухн', 'mebel'),
     ('сырост|плесен|отоплен|обогрев|осушител|холодно в квартир', 'amazon'),
-    ('эмират|оаэ|дуба[йе]', 'oae'),
     ('учебн\\S* виз|студенческ\\S* виз|виз\\S* (на |для )?учеб|поступ\\S* в (вуз|университет)', 'aip'),
     ('испанск\\S* (язык|курс)|курс\\S* испанск|учить испанск|языков\\S* школ|школ\\S* испанск|\\bdele\\b', 'espanole'),
     ('испанск\\S* (язык|курс)|курс\\S* испанск|учить испанск|языков\\S* школ|\\bdele\\b', 'euroace'),
@@ -209,7 +207,7 @@ _TH_TOPIC = [
     ('цен[аыу]|св[её]т\\b|зарплат|пенси|меркадон|деньг|\\bевро\\b', 'ekonomika'),
     ('закон|новост|забастов', 'novosti'),
 ]
-_TH_RING = ["avto", "ipoteka", "priehal", "petplan", "bilety", "cheklist", "oteli", "rastamozhka", "arendagaid", "ekonomika", "simbye", "yuristy", "espanole", "muzei", "investory", "transfer", "vpn", "bbva", "aip", "novosti", "videogaid", "ekskursii", "fit2trip", "mebel", "bagazh", "strahovka", "priehal", "audiogid", "razbor", "ekonomika", "euroace", "talkual", "vio", "oae", "economybookings", "surfshark", "arendagaid", "remont", "airalo", "novosti", "legalizaciya", "tiqets", "kondicionery", "petgood", "espanole", "welcome", "upravlenie", "sputnik", "hidemy", "ekonomika", "videogaid", "aviaapp", "montazh", "qeeq", "esim", "vosk", "autoeurope", "amigo", "getrentacar", "novosti", "fallasgaid", "amazon", "sait"]
+_TH_RING = ["avto", "ipoteka", "priehal", "petplan", "bilety", "cheklist", "oteli", "rastamozhka", "arendagaid", "ekonomika", "simbye", "yuristy", "espanole", "muzei", "transfer", "vpn", "bbva", "aip", "novosti", "videogaid", "ekskursii", "fit2trip", "mebel", "bagazh", "strahovka", "priehal", "audiogid", "razbor", "ekonomika", "euroace", "talkual", "vio", "economybookings", "surfshark", "arendagaid", "remont", "airalo", "novosti", "legalizaciya", "tiqets", "kondicionery", "petgood", "espanole", "welcome", "upravlenie", "sputnik", "hidemy", "ekonomika", "videogaid", "aviaapp", "montazh", "qeeq", "esim", "vosk", "autoeurope", "amigo", "getrentacar", "novosti", "fallasgaid", "amazon", "sait"]
 
 # 08.12.2026 (решение Евгения): текстовые посты в Threads залетают чаще роликов — под ними только денежная реклама
 _TH_MONEY = ["yuristy", "espanole", "arendagaid", "ipoteka", "videogaid", "cheklist", "euroace", "priehal", "strahovka", "yuristy", "espanole", "aip", "legalizaciya", "videogaid"]  # 08.12.2026: + видеогайд 29 € (дважды)

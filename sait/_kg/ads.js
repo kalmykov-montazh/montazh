@@ -117,10 +117,11 @@ const A = {
   alirasprodazha: '🛍 AliExpress на испанском — акции и купоны каждый день',
 };
 
+// 10.12.2026 23:02 (Евгений): недвижимость из рекламы убрана — нет 'investory' (Макс) и 'oae' (вернуть oae, когда будет кнопка Яны). Хозяевам — только 'upravlenie'
 // Круг: поездки вперемешку с партнёрами, чтобы подряд не шло 5 прокатов машин
 const ROTA_KEYS = [
-  'avto', 'ipoteka', 'priehal', 'petplan', 'bilety', 'cheklist', 'oteli', 'rastamozhka', 'arendagaid', 'simbye', 'yuristy', 'espanole', 'muzei', 'investory',
-  'transfer', 'vpn', 'bbva', 'aip', 'videogaid', 'ekskursii', 'fit2trip', 'mebel', 'bagazh', 'strahovka', 'priehal', 'audiogid', 'razbor', 'euroace', 'talkual', 'vio', 'oae',
+  'avto', 'ipoteka', 'priehal', 'petplan', 'bilety', 'cheklist', 'oteli', 'rastamozhka', 'arendagaid', 'simbye', 'yuristy', 'espanole', 'muzei',
+  'transfer', 'vpn', 'bbva', 'aip', 'videogaid', 'ekskursii', 'fit2trip', 'mebel', 'bagazh', 'strahovka', 'priehal', 'audiogid', 'razbor', 'euroace', 'talkual', 'vio',
   'economybookings', 'surfshark', 'arendagaid', 'remont', 'airalo', 'legalizaciya', 'tiqets', 'kondicionery', 'petgood', 'espanole', 'welcome', 'upravlenie',
   'sputnik', 'hidemy', 'videogaid', 'aviaapp', 'montazh', 'qeeq', 'esim', 'vosk', 'autoeurope', 'amigo', 'getrentacar',
   'fallasgaid', 'amazon', 'vpechatleniya', 'kemping', 'vino', 'nordpass', 'chay', 'podarok', 'kosmetika',
@@ -174,7 +175,6 @@ const TOPIC_NEWS = [
   [/(отмен|задерж)\S*.{0,15}(рейс|вылет)|забаст\S*.{0,40}(аэропорт|авиа|пилот|ryanair|vueling|iberia)/, 'kompensaciya'],
   [/ипотек|euribor|еврибор/, 'ipoteka'],
   [/растамож|украинск\S* номер|перерегистрац|покупк\S* (авто|машин)|купить (авто|машин)/, 'rastamozhka'],
-  [/окупас|okupa|торг(и|ах|ов)\b|аукцион|инвестор|жильц\S* (не|без)/, 'investory'],
   [/легализац|происхожден\S* (денег|средств)|перевести деньги|перевод\S* денег/, 'legalizaciya'],
   [/внж|временн\S* защит|арраиго|arraigo|гражданств|extranjer|миграцион|\bnie\b|\btie\b|налог|декларац|наследств|адвокат|юрист/, 'yuristy'],
   [/временн\S* защит|\bnie\b|\btie\b|прописк|empadron|переезд|приехал|украин\S* беженц|creade/, 'priehal'],
@@ -188,7 +188,6 @@ const TOPIC_NEWS = [
   [/ремонт\S* (квартир|дом|жиль)|строител/, 'remont'],
   [/мебел|кухн/, 'mebel'],
   [/сырост|плесен|отоплен|обогрев|осушител|холодно в квартир/, 'amazon'],
-  [/эмират|оаэ|дуба[йе]/, 'oae'],
   [/учебн\S* виз|студенческ\S* виз|виз\S* (на |для )?учеб|поступ\S* в (вуз|университет)/, 'aip'],
   [/испанск\S* (язык|курс)|курс\S* испанск|учить испанск|языков\S* школ|школ\S* испанск|\bdele\b/, 'espanole'],
   [/испанск\S* (язык|курс)|курс\S* испанск|учить испанск|языков\S* школ|\bdele\b/, 'euroace'],
@@ -214,7 +213,6 @@ const TOPIC_ECON = [
   [/легализац|происхожден\S* (денег|средств)|перевести деньги|перевод\S* денег/, 'legalizaciya'],
   [/налог|декларац|наследств|autónomo|автономо|irpf|hacienda|пособ|пенси/, 'yuristy'],
   [/банк|сч[её]т|вклад|депозит|\bbbva\b/, 'bbva'],
-  [/окупас|торг(и|ах|ов)\b|аукцион|инвестор|цен\S* (на )?жиль|покупк\S* жиль|недвижим/, 'investory'],
   [/аренд|залог|хозяин|арендатор/, 'cheklist'],
   [/аренд|залог|хозяин|арендатор/, 'arendagaid'],
   [/собак|кошк|питом|ветеринар/, 'petplan'],
