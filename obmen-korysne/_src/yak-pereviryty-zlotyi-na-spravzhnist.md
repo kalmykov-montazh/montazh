@@ -110,7 +110,7 @@ NBP окремо радить у разі сумніву порівняти ку
 
 У Польщі майже скрізь можна платити карткою, але трохи готівки в злотих зручно мати на дрібниці, маленькі кафе і ринки.
 
-Квитки на літак з Польщі далі по Європі зручно порівняти по всіх авіакомпаніях одразу на [Aviasales](https://aviasales.tpk.ro/kqcuiFhL?erid=2VtzqvviSsy). Ціни на готелі різних сайтів бронювання показує [Vio.com](https://vio.tpk.ro/Kv0gY6yp?erid=2VtzqwWLxWK). Інтернет без дорогого роумінгу дає eSIM [Airalo](https://airalo.tpk.ro/hpwIoKAX?erid=2VtzqveQanB), її можна купити ще вдома і ввімкнути після перетину кордону.
+Квитки на літак з Польщі далі по Європі зручно порівняти по всіх авіакомпаніях одразу на [Aviasales](https://obmen-gagarina.site/t.php?s=aviasales&c=kqcuiFhL&erid=2VtzqvviSsy). Ціни на готелі різних сайтів бронювання показує [Vio.com](https://obmen-gagarina.site/t.php?s=vio&c=Kv0gY6yp&erid=2VtzqwWLxWK). Інтернет без дорогого роумінгу дає eSIM [Airalo](https://obmen-gagarina.site/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB), її можна купити ще вдома і ввімкнути після перетину кордону.
 
 Реклама. Посилання партнерські: для вас ціна така ж, як на сайті сервісу
 
@@ -238,7 +238,7 @@ NBP отдельно советует при сомнении сравнить �
 
 В Польше почти везде можно платить картой, но немного наличных в злотых удобно иметь на мелочи, маленькие кафе и рынки.
 
-Билеты на самолёт из Польши дальше по Европе удобно сравнить по всем авиакомпаниям сразу на [Aviasales](https://aviasales.tpk.ro/kqcuiFhL?erid=2VtzqvviSsy). Цены на отели разных сайтов бронирования показывает [Vio.com](https://vio.tpk.ro/Kv0gY6yp?erid=2VtzqwWLxWK). Интернет без дорогого роуминга даёт eSIM [Airalo](https://airalo.tpk.ro/hpwIoKAX?erid=2VtzqveQanB), её можно купить ещё дома и включить после пересечения границы.
+Билеты на самолёт из Польши дальше по Европе удобно сравнить по всем авиакомпаниям сразу на [Aviasales](https://obmen-gagarina.site/t.php?s=aviasales&c=kqcuiFhL&erid=2VtzqvviSsy). Цены на отели разных сайтов бронирования показывает [Vio.com](https://obmen-gagarina.site/t.php?s=vio&c=Kv0gY6yp&erid=2VtzqwWLxWK). Интернет без дорогого роуминга даёт eSIM [Airalo](https://obmen-gagarina.site/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB), её можно купить ещё дома и включить после пересечения границы.
 
 Реклама. Ссылки партнёрские: для вас цена такая же, как на сайте сервиса
 
