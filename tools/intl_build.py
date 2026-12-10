@@ -480,12 +480,18 @@ PROMO_TX = {
              ren=('📘 Guía PDF «Alquilar vivienda en España»', 'Qué comprobar antes de pagar: propietario, contrato, fianza, estafas, entrada y salida. Leyes de diciembre de 2026', '19 € · Comprar', 'https://buy.stripe.com/dRmfZa8TmbYx6Rs09Y1wY02?utm_source=site&utm_medium=art_es'),
              etsy=dict(fal=('https://kalmykovgroup.etsy.com/listing/4634074665', '¿Prefieres Etsy? Comprar en Etsy →'),
                        ren=('https://kalmykovgroup.etsy.com/listing/4634077443', '¿Prefieres Etsy? Comprar en Etsy →'),
+                       ll=('📊 Tabla del Propietario 2027', 'Rentas por meses, gastos, amortización, modelo 210 por trimestres, reparaciones en 15 días y las normas de 2027. Google Sheets para hasta 5 viviendas', '9,90 € · En Etsy', 'https://kalmykovgroup.etsy.com/listing/4637306548'),
+                       vl=('🌴 Guía Valencia en 3 días', 'Ruta hora a hora, qué comer, transporte, Fallas 2027, presupuesto y planificador. PDF para imprimir', '6,90 € · En Etsy', 'https://kalmykovgroup.etsy.com/listing/4637309379'),
+                       sp=('🗣 Spanish Cheat Sheet for Living in Spain (en inglés)', '100 frases para el médico, el banco, el alquiler, el colegio y extranjería, con pronunciación fácil. PDF para imprimir', '6,90 € · En Etsy', 'https://kalmykovgroup.etsy.com/listing/4637307875'),
                        mov=('🧳 Checklist y Planificador de Mudanza a España 2027', 'De 3 meses antes al primer año: trámites, NIE, TIE, padrón, visita de pisos, presupuesto y calendario. PDF imprimible de 16 páginas', '7,90 € · En Etsy', 'https://kalmykovgroup.etsy.com/listing/4635942282')),
              amz=('🛒 Primer piso en España: lo que de verdad necesitas', 'Deshumidificador, calefactor, ventilador, burletes, regletas y adaptadores. Nuestra selección en Amazon.es con buenas opiniones', 'Ver en Amazon', 'Enlace de afiliado: el precio es el mismo para ti')),
   'en': dict(fal=('🔥 PDF guide “Las Fallas 2027 in Valencia”', 'Day-by-day calendar, mascletà, falla route, Nit del Foc and cremà, where to stay and getting around. With real photos', '€4.95 until 31 Jan (then €9) · Buy', 'https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05?utm_source=site&utm_medium=art_en&prefilled_promo_code=FALLAS2027'),
              ren=('📘 PDF guide “Renting a home in Spain”', 'What to check before you pay: landlord, contract, deposit, scams, moving in and out. Spanish law as of December 2026', '€19 · Buy', 'https://buy.stripe.com/4gMdR24D6bYx3Fg7Cq1wY03?utm_source=site&utm_medium=art_en'),
              etsy=dict(fal=('https://kalmykovgroup.etsy.com/listing/4634073821', 'Prefer Etsy? Buy on Etsy →'),
                        ren=('https://kalmykovgroup.etsy.com/listing/4634081214', 'Prefer Etsy? Buy on Etsy →'),
+                       ll=('📊 Landlord Spreadsheet Spain 2027', 'Rent by month, costs, depreciation, Modelo 210 by quarter, 15-day repairs and the 2027 rules. Google Sheets for up to 5 flats', '€9.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4637305474'),
+                       vl=('🌴 Valencia in 3 Days Travel Guide', 'Hour by hour route, what to eat, getting around, Fallas 2027, budget and a trip planner. Printable PDF', '€6.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4637308284'),
+                       sp=('🗣 Spanish Cheat Sheet for Living in Spain', '100 phrases for the doctor, the bank, renting, school and the immigration office, with easy pronunciation. Printable PDF', '€6.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4637307875'),
                        mov=('🧳 Moving to Spain Checklist and Planner 2027', 'From 3 months before to year one: visa route, NIE, TIE, padrón, flat viewings, budget and renewal calendar. Printable 16-page PDF', '€7.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4635940385'),
                        uk=('🇬🇧🇺🇸 Moving to Spain from the UK or USA 2027', 'Visa routes, documents from home, tax, pensions, healthcare and driving, step by step. Printable 16-page PDF', '€9.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4636346688')),
              amz=('🛒 First flat in Spain: what you actually need', 'Dehumidifier, heater, fan, draught excluders, power strips and UK/US plug adapters. Our well-reviewed picks on Amazon.es', 'See on Amazon', 'Affiliate link: same price for you')),
@@ -503,6 +509,10 @@ def promo_box(lang, a):
     def elink(x):  # 09.12.2026: вторая кнопка «Купить на Etsy» под нашим гайдом
         return f'<a class="kg-etsy" href="{x[0]}" target="_blank" rel="noopener" style="display:inline-block;margin:-6px 0 14px;font-size:14px;font-weight:700;color:#F1641E;text-decoration:none">{x[1]}</a>'
     if re.search(r'fall', key): out += card(t['fal'], t['fal'][3]) + (elink(E['fal']) if 'fal' in E else '')
+    # 11.12.2026: новые товары Etsy — хозяин, Валенсия за 3 дня, испанские фразы
+    if re.search(r'landlord|propietario|casero', key) and 'll' in E: out += card(E['ll'], E['ll'][3])
+    if re.search(r'3-days|3-dias|in 3 days|en 3 d', key) and 'vl' in E: out += card(E['vl'], E['vl'][3])
+    if re.search(r'phrases|frases', key) and 'sp' in E: out += card(E['sp'], E['sp'][3])
     if re.search(r'\buk\b|brit|brexit|american|usa|\bus\b|90-180|etias|ees', key) and 'uk' in E:
         out += card(E['uk'], E['uk'][3])
     if re.search(r'mudan|moving|move-to|primeros|first-steps|\bnie\b|\btie\b|padron|empadron|visa\b|visado|residen|nomad|tramit|paperwork', key) and 'mov' in E:
