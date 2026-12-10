@@ -1,0 +1,45 @@
+name: Новая карусель из фото-архива (для Claude)
+
+# 10.12.2026: собирает карусель + рилс из karuseli/novye_1012/pachka.json, кладёт в «Брокер/Посты/Карусели/<название>»
+# (слайды, reel/, reel.mp4, spec.json, karusel.json, _отправлено.json). НИЧЕГО не публикует — ставит задача «Карусели».
+# Кадры для проверки — зашифрованно в ветку tmp-kar (репозиторий публичный).
+
+on:
+  workflow_dispatch:
+    inputs:
+      file:
+        description: "Файл пачки"
+        required: true
+        default: "karuseli/novye_1012/pachka.json"
+      key:
+        description: "Ключ шифрования"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  k:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/rclone
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - env:
+          KEY: ${{ inputs.key }}
+          F: ${{ inputs.file }}
+          DST: montazh:Брокер/Посты/Карусели
+        run: |
+          echo "::add-mask::$KEY"
+          which ffmpeg > /dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null; }
+          pip install -q pillow numpy
+          python3 scripts/karusel/novye_pachka.py "$F" 2>&1 | tee log.txt | tail -20 || true
+          mkdir -p pics; cp log.txt pics/
+          tar czf p.tgz pics && openssl enc -aes-256-cbc -pbkdf2 -salt -in p.tgz -out p.enc -pass env:KEY
+          mkdir g && cd g && cp ../p.enc . && git init -q && git checkout -q -b tmp-kar
+          git config user.name bot; git config user.email bot@x; git add -A; git commit -qm "k $GITHUB_RUN_ID"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" tmp-kar
