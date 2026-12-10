@@ -1,0 +1,41 @@
+name: Контроль каналов — новость дня и подписчики (без Claude)
+
+# 10.12.2026, эконом-режим: заменяет задачу Claude «Канал новостей: проверка (15:37)».
+# Каждый день ~15:37 по Мадриду. Журнал — robot/kontrol_kanalov.md.
+# Новость дня не вышла в канал — запуск падает (красный), GitHub шлёт письмо о сбое.
+
+on:
+  schedule:
+    - cron: "37 14 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: {group: kontrol-kanalov, cancel-in-progress: false}
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Проверить
+        id: k
+        continue-on-error: true
+        run: python3 tools/kontrol_kanalov.py
+      - name: Сохранить журнал
+        run: |
+          git config user.name "kontrol-kanalov"
+          git config user.email "robot@kalmykovgroup.com"
+          git add robot/kontrol_kanalov.md
+          git commit -q -m "Контроль каналов $(date +%d.%m)" || exit 0
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && break
+            sleep 5
+          done
+      - name: Итог
+        if: steps.k.outcome == 'failure'
+        run: |
+          echo "::error::Новость дня не вышла в канал — смотри robot/kontrol_kanalov.md"
+          exit 1
