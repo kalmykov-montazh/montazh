@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+10.12 Рекордная налоговая нагрузка ОЭСР | https://kalmykovgroup.com/novosti/2026-12-10-nalogi-i-vznosy-v-ispanii-doshli-do-rekorda-37-6-vvp-za-2025 | полная
 10.12 Пенсия без стажа условия | https://kalmykovgroup.com/novosti/2026-12-10-pensiya-bez-stazha-i-10-let-legalnogo-prozhivaniya-v-ispanii | полная
 09.12 Поезда в Андалусию с 17 декабря | https://kalmykovgroup.com/novosti/2026-12-09-skorostnye-poezda-iz-madrida-v-andalusiyu-ne-prodayut-do-17 | полная
 09.12 Зарплаты плюс 2,8 цены плюс 4,1 | https://kalmykovgroup.com/novosti/2026-12-09-zarplaty-v-ispanii-za-god-vyrosli-na-2-8-a-tseny-v-noyabre-n | коротко
@@ -38,4 +39,3 @@
 27.11 Пенсии с января плюс 3,5 | https://kalmykovgroup.com/novosti/2026-11-27-pensii-s-yanvarya-podnimut-na-3-5-minimalnye-na-8-8 | полная
 26.11 Минималка без налога госслужащим плюс | https://kalmykovgroup.com/novosti/2026-11-26-s-yanvarya-minimalka-bez-naloga-a-gossluzhaschim-plyus-4-5 | полная
 26.11 Восемь из десяти не потянут аренду | https://kalmykovgroup.com/novosti/2026-11-26-pochti-8-iz-10-arendatorov-ne-potyanut-novuyu-kvartiru-v-svo | полная
-25.11 Мадрид против декрета об аренде | https://kalmykovgroup.com/novosti/2026-11-25-madrid-idet-v-konstitutsionnyy-sud-protiv-dekreta-ob-arende | полная
