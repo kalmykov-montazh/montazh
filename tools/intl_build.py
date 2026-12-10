@@ -100,8 +100,9 @@ def partners(lang):
         # 04.12.2026: AirHelp TravelPass (20,8 %, решение Евгения) — годовая защита поездок. Промокод −9 % до 31.12.2026
         # работает ТОЛЬКО через спецссылку из Tools → Promo codes (код TPO9 публично не показывать — правило Travelpayouts).
         # Ссылки своих проектов: EN 605856, ES 605857. После 31.12 — заменить на обычную ссылку программы
-        'travelpass': ('AirHelp TravelPass' + (' — 9% off until 31 December' if en else ' — 9 % de descuento hasta el 31 de diciembre'),
-                       'https://airhelp.tpk.ro/' + ('ONt7x4Vb' if en else '281jUPyU'),
+        # 10.12.2026: спецссылки с промокодом (airhelp.tpk.ro/ONt7x4Vb, 281jUPyU) перестали открываться — обычные полные ссылки программы, без обещания скидки
+        'travelpass': ('AirHelp TravelPass',
+                       'https://tp.media/r?campaign_id=120&marker=809770&p=9139&trs=605856&u=https%3A%2F%2Fwww.airhelp.com%2Fen%2F' if en else 'https://tp.media/r?campaign_id=120&marker=809770&p=9139&trs=605857&u=https%3A%2F%2Fwww.airhelp.com%2Fes%2F',
                        'Annual trip protection: delay payouts, lounges and Fast Track, eSIM' if en else
                        'Protección anual de viajes: pagos por retrasos, salas VIP y Fast Track, eSIM'),
         # 26.11.2026: Go City — городские пропуска (музеи и экскурсии одним билетом), ссылки проектов EN/ES.
@@ -192,8 +193,8 @@ def relink_all():
 
 # 04.12.2026: карточка AirHelp TravelPass в полосе акций главной EN/ES — сразу после Compensair, сама скрывается после 31.12
 TP_PROMO = {
-  'en': ('https://kalmykovgroup.com/go/tp/airhelp/ONt7x4Vb', 'Trip protection −9%', 'AirHelp TravelPass, until 31 December'),
-  'es': ('https://kalmykovgroup.com/go/tp/airhelp/281jUPyU', 'Protección de viajes −9 %', 'AirHelp TravelPass, hasta el 31 de diciembre'),
+  'en': ('https://tp.media/r?campaign_id=120&marker=809770&p=9139&trs=605856&u=https%3A%2F%2Fwww.airhelp.com%2Fen%2F', 'Trip protection', 'AirHelp TravelPass: delays, lounges, eSIM'),
+  'es': ('https://tp.media/r?campaign_id=120&marker=809770&p=9139&trs=605857&u=https%3A%2F%2Fwww.airhelp.com%2Fes%2F', 'Protección de viajes', 'AirHelp TravelPass: retrasos, salas VIP, eSIM'),
 }
 def travelpass_promo():
     import re as _re
@@ -202,11 +203,11 @@ def travelpass_promo():
         f = SITE / lang / 'index.html'
         if not f.exists(): continue
         s = f.read_text(encoding='utf-8')
-        if 'airhelp.tpk.ro' in s: continue
+        if 'airhelp.tpk.ro' in s or 'campaign_id=120&' in s or 'campaign_id=120&amp;' in s: continue
         card = (f'<a href="{url}" target="_blank" rel="sponsored noopener" data-until="2026-12-31"><span class="fire" '
                 'style="background-image:url(https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70)"></span>'
                 f'<span><b>{b}</b><br>{sub}</span></a>')
-        m = _re.search(r'<a href="https://compensair\.tpk\.ro/[^"]+"[^>]*>.*?</a>', s)
+        m = _re.search(r'<a href="https://(?:compensair\.tpk\.ro/|kalmykovgroup\.com/go/tp/compensair/)[^"]+"[^>]*>.*?</a>', s)
         if not m: continue
         s = s[:m.end()] + '\n' + card + s[m.end():]
         f.write_text(s, encoding='utf-8'); n += 1
