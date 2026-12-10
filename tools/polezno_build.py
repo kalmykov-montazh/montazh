@@ -181,8 +181,16 @@ PBOX = {
                  ('🔑', 'Усі паролі в одному надійному місці', 'Коли у вас десяток кабінетів (банк, Cl@ve, податкова, школа, комуналка), паролі легко загубити. NordPass зберігає їх надійно й підставляє сам', 'Спробувати NordPass', 'NordPass')),
     'talkual': (('🇬🇧', 'Английский онлайн с преподавателем', 'Если в Испании нужен ещё и английский для работы или учёбы, в Talkual занятия идут онлайн с живым преподавателем, в удобное время', 'Смотреть Talkual', 'Talkual'),
                 ('🇬🇧', 'Англійська онлайн з викладачем', 'Якщо в Іспанії потрібна ще й англійська для роботи чи навчання, у Talkual заняття йдуть онлайн з живим викладачем, у зручний час', 'Дивитися Talkual', 'Talkual')),
+    # 10.12.2026: Tradedoubler — паромы Direct Ferries, свет Minspira, текстиль Resuinsa Home
+    'paromy': (('⛴', 'Паромы на острова и в соседние страны', 'Если собираетесь на Майорку, Ибицу, в Марокко или Италию, на Direct Ferries можно сразу сравнить рейсы и цены разных паромных компаний и взять билет вместе с машиной', 'Смотреть паромы', 'Direct Ferries'),
+               ('⛴', 'Пороми на острови й у сусідні країни', 'Якщо збираєтеся на Майорку, Ібіцу, у Марокко чи Італію, на Direct Ferries можна одразу порівняти рейси й ціни різних поромних компаній і взяти квиток разом з машиною', 'Дивитися пороми', 'Direct Ferries')),
+    'lampy': (('💡', 'Лампы и свет для дома', 'Когда въезжаете в съёмную квартиру, часто не хватает нормального света. В магазине Minspira лампы потолочные, настольные и напольные с доставкой по Испании', 'Смотреть на Minspira', 'Minspira'),
+              ('💡', 'Лампи й світло для дому', 'Коли заїжджаєте в орендовану квартиру, часто бракує нормального світла. У магазині Minspira лампи стельові, настільні й підлогові з доставкою по Іспанії', 'Дивитися на Minspira', 'Minspira')),
+    'tekstil': (('🛏', 'Постельное бельё и полотенца', 'Квартиры в Испании сдают без постельного, поэтому его покупают сразу после переезда. Испанский производитель Resuinsa Home продаёт бельё, полотенца и пледы с доставкой', 'Смотреть Resuinsa Home', 'Resuinsa Home'),
+                ('🛏', 'Постільна білизна й рушники', 'Квартири в Іспанії здають без постільної білизни, тому її купують одразу після переїзду. Іспанський виробник Resuinsa Home продає білизну, рушники й пледи з доставкою', 'Дивитися Resuinsa Home', 'Resuinsa Home')),
 }
 PBOX_RULES = [
+    (r'parom|baleary|mayork|ibits|menork|marokko|seuta|melil|kanary', 'paromy'),
     (r'sobak|koshk|pitom|zhivotn', 'petgood'),
     (r'podark|korol|rozhdestv|novyy-god', 'kosmetika'),
     (r'aeroport|dobratsya|arenda-avto|strahovka-pri-arende|kamery', 'fit2trip'),
@@ -191,8 +199,9 @@ PBOX_RULES = [
     (r'studencheskaya|lager|kurs', 'talkual'),
     (r'nie-i-tie|propiska|vremennaya-zashchita|bazovyy-schet', 'nordpass'),
     (r'falyas', 'odezhda'),
+    (r'pereezd|vyezd|kvartir', 'tekstil'),
 ]
-PBOX_POOL = ['tehnika', 'odezhda', 'vpechatleniya', 'kosmetika', 'nordpass']
+PBOX_POOL = ['tehnika', 'odezhda', 'vpechatleniya', 'kosmetika', 'nordpass', 'lampy', 'tekstil']
 def pbox_key(a):
     k = a.get('partner_box', '').strip()
     if k in PBOX: return k
