@@ -57,6 +57,8 @@ const SERVICES = {
   paromy: 'https://clk.tradedoubler.com/click?p=327261&a=3512101&g=25884648',
   lampy: 'https://clk.tradedoubler.com/click?p=392618&a=3512101&g=26093538',
   tekstil: 'https://clk.tradedoubler.com/click?p=402671&a=3512101&g=26197174',
+  // 10.12.2026: Awin одобрил ALLPOWERS ES — зарядные станции, пауэрбанки, солнечные панели; 5 %, кука 30 дней (проверено в Chrome Евгения → iallpowers.es)
+  zaryad: 'https://www.awin1.com/cread.php?awinmid=107468&awinaffid=3169689&clickref=go',
   ali: 'https://www.anrdoezrs.net/click-101952002-17242061',            // главная
   alinovym: 'https://www.anrdoezrs.net/click-101952002-17242065',       // скидки новичкам до 70 % (без срока)
   alisklad: 'https://www.anrdoezrs.net/click-101952002-17242118',       // со склада в Испании (Local Shipping), быстрая доставка

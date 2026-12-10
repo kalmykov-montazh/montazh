@@ -41,6 +41,8 @@ SHOP = [
     # 10.12.2026: Tradedoubler — Minspira 8 %, Resuinsa Home 10 %
     ('tekstil', 'Для дома', 'Постельное бельё и полотенца', 'Испанский производитель · Resuinsa Home', 'photo-1522771739844-6a9f6d5f14af'),
     ('lampy', 'Для дома', 'Лампы и свет для дома', 'С доставкой по Испании · Minspira', 'photo-1507473885765-e6ed057f782c'),
+    # 10.12.2026: Awin — ALLPOWERS 5 %, кука 30 дней
+    ('zaryad', 'Для дома', 'Зарядные станции на случай отключения света', 'Свет, роутер и телефоны без электричества · ALLPOWERS', 'photo-1509391366360-2e959784a276'),
 ]
 
 # 10.12.2026 (Евгений: «чтобы продавалось с любого языка, особенно испанский»): EN и ES — тот же список, те же фото.
@@ -70,6 +72,7 @@ SHOP_X = {
     'englisharmy': ('Beauty', 'Perfume, jewellery and fashion', 'Big brands delivered across the EU · English Army', 'Belleza', 'Perfumes, joyas y moda', 'Grandes marcas con envío a la UE · English Army'),
     'tekstil': ('For home', 'Bed linen and towels', 'Spanish maker · Resuinsa Home', 'Para casa', 'Ropa de cama y toallas', 'Fabricante español · Resuinsa Home'),
     'lampy': ('For home', 'Lamps and lighting for your home', 'Delivered across Spain · Minspira', 'Para casa', 'Lámparas e iluminación para casa', 'Envío a toda España · Minspira'),
+    'zaryad': ('For home', 'Portable power stations for power cuts', 'Lights, router and phones without mains power · ALLPOWERS', 'Para casa', 'Estaciones de energía para un apagón', 'Luz, router y móviles sin corriente · ALLPOWERS'),
 }
 INTL = {
     'en': dict(dir='/en/shopping/', eye='Shopping', h='Shop in Spain for less', lead='Electronics, clothes, gifts and everything for the home. Online shops that work well in Spain',

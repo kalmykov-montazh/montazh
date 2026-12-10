@@ -18,7 +18,7 @@ Below is a calm list of what is worth keeping at home in advance, so next time y
 On a day like that your phone is how you get news and reach family as soon as the network comes back. So the first thing to have is a charged power bank.
 
 - **A 20,000 mAh power bank.** It charges a typical phone about 3 times, enough for a couple of days. Keep it charged and check it every couple of months. Options: [20,000 mAh power banks on Amazon](https://www.amazon.es/s?k=powerbank+20000mah&tag=kalmykovgroup-21)
-- **A portable power station.** A big battery with sockets that runs a router, a lamp or a laptop and charges the whole family's phones many times over. Capacity is given in watt-hours (Wh); for a flat people usually choose 300 Wh or more, and it can be topped up from a solar panel. Options: [portable power stations on Amazon](https://www.amazon.es/s?k=estacion+de+energia+portatil&tag=kalmykovgroup-21)
+- **A portable power station.** A big battery with sockets that runs a router, a lamp or a laptop and charges the whole family's phones many times over. Capacity is given in watt-hours (Wh); for a flat people usually choose 300 Wh or more, and it can be topped up from a solar panel. Options: [portable power stations on Amazon](https://www.amazon.es/s?k=estacion+de+energia+portatil&tag=kalmykovgroup-21) or [ALLPOWERS power stations](https://kalmykovgroup.com/go/zaryad?src=st), whose site has a tool that picks a station for your devices and hours of use
 - **A solar charger** helps if the outage drags on. A folding panel for a window or balcony: [solar chargers on Amazon](https://www.amazon.es/s?k=cargador+solar+portatil&tag=kalmykovgroup-21)
 - **Cables and a car charger.** If you have a car, you can charge your phone there too
 
