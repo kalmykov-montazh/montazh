@@ -297,7 +297,10 @@ def guides(lang):
         more += (f'<a class="ngc" href="{u4}" target="_blank" rel="noopener">{book(c4, sm4, cv4)}'
                  f'<div><span class="ngt">{tg4}</span><h3>{t4}</h3><p>{d4}</p>'
                  f'<div class="ngr"><span class="ngp">{pr4}</span><span class="ngk">{b4}</span></div></div></a>')
-    if more: more = f'<details class="ngmore"><summary>{g["more"]}</summary><div class="ngw">{more}</div></details>'
+    if more:
+        n = more.count('class="ngc"')
+        lbl = {'More guides': 'See more guides and planners', 'Más guías': 'Ver más guías y tablas'}.get(g["more"], g["more"])
+        more = f'<details class="ngmore"><summary><span class="ngcnt">+{n}</span>{lbl}</summary><div class="ngw">{more}</div></details>'
     return (f'<div class="kg-block kg-own"><section class="ng" aria-labelledby="h-ng"><div class="kg-sh"><div><p class="kg-eye">{g["eye"]}</p>'
             f'<h2 id="h-ng">{g["h"]}</h2><p class="ngs">{g["s"]} · <a href="{g["alt_url"]}" target="_blank" rel="noopener">{g["alt"]}</a> · <a class="kg-etsy" href="https://kalmykovgroup.etsy.com" target="_blank" rel="noopener">{g["etsy_s"]}</a></p></div></div>'
             f'<div class="ngw">{main}{soon}</div>{more}</section></div>')
