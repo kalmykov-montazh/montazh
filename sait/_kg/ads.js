@@ -78,6 +78,10 @@ const A = {
   // 09.12.2026: Addrevenue — Gshopper (техника) и Newchic (одежда)
   tehnika: '📱 Телефоны и гаджеты Xiaomi, OPPO, Vivo, включая модели, которых нет в Испании — Gshopper',
   odezhda: '👗 Недорогая женская одежда с доставкой по Испании — Newchic',
+  // 10.12.2026: Tradedoubler — паромы Direct Ferries, свет Minspira, текстиль Resuinsa
+  paromy: '⛴ Паромы на Майорку, Ибицу, в Марокко и Италию — сравнить цены и рейсы',
+  lampy: '💡 Лампы и свет для дома с доставкой по Испании — Minspira',
+  tekstil: '🛏 Постельное бельё и полотенца для дома — Resuinsa Home',
   // 08.12.2026: AliExpress (CJ), кука 3 дня — засчитывается любая покупка за 3 дня после перехода
   alinovym: '🛍 AliExpress: скидки на первый заказ, доставка в Испанию',
   alisklad: '📦 AliExpress со склада в Испании — привезут за несколько дней',
@@ -106,12 +110,18 @@ const ROTA_KEYS = [
   'tehnika', 'bilety', 'odezhda', 'yuristy', 'tehnika', 'priehal', 'odezhda',
   // 10.12.2026: Amazon отдельно, скидки дня, распродажа AliExpress, английский онлайн
   'amazones', 'oteli', 'amazonofertas', 'espanole', 'alirasprodazha', 'englisharmy', 'amazones',
+  // 10.12.2026: паромы 2 раза за круг, свет и текстиль по разу
+  'paromy', 'arendagaid', 'lampy', 'oteli', 'paromy', 'espanole', 'tekstil',
 ];
 export const ROTA = ROTA_KEYS.map(k => [k, A[k]]);
 
 // По теме: первое совпадение, которое не повторяет прошлую рекламу
 const TOPIC_NEWS = [
   [/фальяс|фалья|fallas|falles|масклет|mascl/, 'fallasgaid'],
+  // 10.12.2026: паромы и дом
+  [/паром|балеар|майорк|ибиц|менорк|форментер|марокк|танжер|сеут|мелиль/, 'paromy'],
+  [/(^|[^а-яё])ламп|освещени|люстр/, 'lampy'],
+  [/постельн\S* бель|полотенц|текстил\S* для дом/, 'tekstil'],
   // 07.12.2026: подарки к праздникам (Addrevenue)
   [/подар|рождеств|новогодн|нов\S* год|корол\S* маг|три корол|reyes|сочельник/, 'vpechatleniya'],
   [/(^|[^а-яё])вин[оау]([^а-яё]|$)|винн|винодел|cava/, 'vino'],

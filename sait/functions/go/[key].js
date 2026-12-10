@@ -52,6 +52,11 @@ const SERVICES = {
   odezhda: 'https://addrevenue.io/t?a=984764&c=3472925',
   // 08.12.2026: AliExpress через CJ (CID 7711902). Диплинков на любой товар CJ не даёт — только готовые ссылки AliExpress (id после 101952002-).
   // Кука 3 дня: что человек купит за 3 дня после перехода, засчитывается нам. 8 % — аксессуары к телефонам, дом и сад, одежда, детское; 6 % прочее; 2 % техника
+  // 10.12.2026: Tradedoubler (site 3512101) одобрил. Direct Ferries ES 0,5–4 % (паромы: Балеары, Марокко, Италия, Канары);
+  // Minspira 8 % (лампы и свет для дома); Resuinsa Home 10 % (постельное, полотенца, текстиль для дома)
+  paromy: 'https://clk.tradedoubler.com/click?p=327261&a=3512101&g=25884648',
+  lampy: 'https://clk.tradedoubler.com/click?p=392618&a=3512101&g=26093538',
+  tekstil: 'https://clk.tradedoubler.com/click?p=402671&a=3512101&g=26197174',
   ali: 'https://www.anrdoezrs.net/click-101952002-17242061',            // главная
   alinovym: 'https://www.anrdoezrs.net/click-101952002-17242065',       // скидки новичкам до 70 % (без срока)
   alisklad: 'https://www.anrdoezrs.net/click-101952002-17242118',       // со склада в Испании (Local Shipping), быстрая доставка

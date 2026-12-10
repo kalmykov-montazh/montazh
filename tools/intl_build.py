@@ -129,6 +129,14 @@ def partners(lang):
                  'Móviles Xiaomi, OPPO y Vivo, tablets y robots aspiradores, incluso modelos que no se venden en España. Elige Global Version y compara precios'),
         'clothes': ('Newchic', 'https://kalmykovgroup.com/go/odezhda?src=art_' + lang,
                     "Affordable women's clothing, about $14–42 per item, delivered to Spain" if en else 'Ropa de mujer a buen precio, unos 14–42 dólares por prenda, con envío a España'),
+        # 10.12.2026: Tradedoubler — паромы Direct Ferries; cta: ferry, lamps, linen
+        'ferry': ('Direct Ferries', 'https://kalmykovgroup.com/go/paromy?src=art_' + lang,
+                  'Compare ferry routes and prices to Mallorca, Ibiza, Morocco and Italy, with or without a car' if en else
+                  'Compara rutas y precios de ferris a Mallorca, Ibiza, Marruecos e Italia, con o sin coche'),
+        'lamps': ('Minspira', 'https://kalmykovgroup.com/go/lampy?src=art_' + lang,
+                  'Ceiling, table and floor lamps delivered in Spain' if en else 'Lámparas de techo, mesa y pie con envío en España'),
+        'linen': ('Resuinsa Home', 'https://kalmykovgroup.com/go/tekstil?src=art_' + lang,
+                  'Bed linen, towels and throws from a Spanish maker' if en else 'Ropa de cama, toallas y mantas de un fabricante español'),
         'ali': ('AliExpress', 'https://kalmykovgroup.com/go/alinovym?src=art_' + lang,
                 'Chargers, cables, accessories and small items, discount on your first order' if en else 'Cargadores, cables, complementos y cosas pequeñas, descuento en el primer pedido'),
         # 06.12.2026: Addrevenue (канал 3472925, все языки) — для гайдов EN/ES
