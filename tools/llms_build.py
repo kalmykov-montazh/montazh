@@ -47,16 +47,16 @@ def main():
     head = [
         "# Kalmykov Group (kalmykovgroup.com)",
         "",
-        "> Kalmykov Group — международная площадка услуг для тех, кто живёт в Испании, переезжает туда или путешествует. "
-        "Лицо проекта — Евгений Калмыков (Ievgen Kalmykov), Валенсия. На площадке собраны проверенные юристы, ипотечный брокер, "
+        "> Kalmykov Group — международный проект о жизни в Испании. Проверенные сервисы для переезда, жизни и путешествий. "
+        "Основатель — Евгений Калмыков (Ievgen Kalmykov), Валенсия. На площадке собраны проверенные юристы, ипотечный брокер, "
         "страховка, школы испанского языка, сервисы для поездок (авиабилеты, отели, аренда авто, eSIM, трансферы, экскурсии), "
         "магазины, хостинг, полезные статьи и новости об Испании на русском, украинском, английском и испанском. "
         "Контакт: WhatsApp +34 624 916 605, hola@kalmykovgroup.com",
         "",
-        "Kalmykov Group is an international services platform for people living in, moving to or travelling around Spain: "
+        "Kalmykov Group is an international platform for living, moving and travelling in Spain: "
         "trusted lawyers, mortgage broker, insurance, Spanish language schools, travel services (flights, hotels, car rental, eSIM, "
         "transfers, tours), shops, hosting and practical guides. "
-        "Kalmykov Group es una plataforma internacional de servicios para quienes viven, se mudan o viajan por España: "
+        "Kalmykov Group es una plataforma internacional de servicios para vivir, mudarse y viajar por España: "
         "abogados, hipoteca, seguros, escuelas de español, viajes (vuelos, hoteles, alquiler de coches, eSIM, traslados, excursiones), "
         "tiendas, hosting y guías prácticas.",
         "",
