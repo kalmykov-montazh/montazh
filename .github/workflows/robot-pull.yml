@@ -32,4 +32,4 @@ jobs:
           git add -A robot
           git diff --cached --quiet && exit 0
           git commit -m "Робот: скрипты с Диска [skip ci]"
-          git push
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push && break; sleep 7; done
