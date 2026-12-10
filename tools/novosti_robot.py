@@ -162,7 +162,15 @@ def claude(system, messages, search=True, max_tokens=8000, model=None, poiskov=6
         if otvet.get("stop_reason") == "pause_turn":
             continue
         tekst = "".join(c.get("text", "") for c in otvet["content"] if c.get("type") == "text")
-        return tekst.strip(), msgs
+        # 10.12.2026: блоки thinking привязаны к разговору и списку tools — при следующем вызове
+        # (например, проверка без поиска) API отвечает 400 «Invalid signature». Убираем их из истории.
+        chist = []
+        for m in msgs:
+            if m["role"] == "assistant" and isinstance(m["content"], list):
+                m = {"role": "assistant", "content": [c for c in m["content"]
+                                                       if c.get("type") not in ("thinking", "redacted_thinking")]}
+            chist.append(m)
+        return tekst.strip(), chist
     raise RuntimeError("модель не закончила ответ")
 
 
