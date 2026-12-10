@@ -1,0 +1,42 @@
+name: Робот «4 языка» — одна статья в ночь (Claude API)
+
+# 10.12.2026, эконом-режим: заменяет задачу Claude «Сайт: догоняем 4 языка (03:17)».
+# Доводит одну статью /polezno до RU+UA+EN+ES, собирает сайт, пушит (NetX забирает с GitHub сам).
+# Индексация Google — задача Claude раз в неделю по robot/indeksaciya_ochered.md. Журнал — robot/chetyre_yazyka_zhurnal.md.
+
+on:
+  schedule:
+    - cron: "17 2 * * *"   # 03:17 по Мадриду (зимой)
+  workflow_dispatch:
+    inputs:
+      dry: {description: "проба без записи: да или нет", default: "нет"}
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: {group: chetyre-yazyka, cancel-in-progress: false}
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Перевести одну статью
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          dry=""; [ "${{ github.event.inputs.dry }}" = "да" ] && dry="--dry"
+          python3 tools/chetyre_yazyka_robot.py $dry
+      - name: Сохранить
+        if: always()
+        run: |
+          git add sait robot/chetyre_yazyka_zhurnal.md robot/indeksaciya_ochered.md 2>/dev/null || true
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "kalmykov-robot"; git config user.email "robot@kalmykovgroup.com"
+          git commit -qm "4 языка: статья за ночь (робот)"
+          for i in 1 2 3 4; do git pull -q --rebase --autostash && git push -q && break; sleep 7; done
+          git diff HEAD~1 --name-only | grep -q '^sait/' && gh workflow run indexnow.yml --ref main 2>/dev/null || true
