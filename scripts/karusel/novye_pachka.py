@@ -94,4 +94,4 @@ for k in cfg:
         print(f'ИТОГ {name}: слайдов {len(nums)}, рилс {dur:.1f} с, {vol}')
     except Exception as ex:
         print(f'ОШИБКА {name}: {ex}')
-print(sh('rclone', 'lsf', '-R', DST))
+print("готово")
