@@ -359,5 +359,5 @@ def page(lang, items, ib):
     body = ('<body class="v-c">\n<div class="wrap">\n' + top + hero
             + guides(lang) + schools(lang) + specialists(lang, ib) + tb + shop(lang)
             + reads(lang, items, ib) + mp + footer(lang, ib) + '\n</div>\n'
-            + '<script src="/kg-event.js?v=2" defer></script>' + js + flf + fest + '\n</body></html>\n')
+            + '<script src="/kg-event.js?v=4" defer></script>' + js + flf + fest + '\n</body></html>\n')
     return head + body, miss + miss2
