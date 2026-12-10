@@ -12,7 +12,7 @@ from PIL import Image, ImageOps, ImageFilter, ImageEnhance, ImageDraw
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 W, H = 1080, 1350
-DST = 'montazh:Брокер/На проверке/Рилсы из каруселей'
+DST = os.environ.get('DST') or 'montazh:Брокер/На проверке/Рилсы из каруселей'
 PICS = pathlib.Path('pics'); PICS.mkdir(exist_ok=True)
 
 
@@ -52,6 +52,7 @@ for k in cfg:
         need = sorted({s['photo'] for s in k['slides']})
         (D / '_need.txt').write_text('\n'.join(need), encoding='utf-8')
         sh('rclone', 'copy', 'montazh:Брокер/Посты/Фото', str(D / 'src'), '--files-from', str(D / '_need.txt'))
+        sh('rclone', 'copy', 'montazh:Брокер/Посты/Фото/использованные', str(D / 'src'), '--files-from', str(D / '_need.txt'))  # 10.12.2026
         slides, rslides = [], []
         for i, s in enumerate(k['slides'], 1):
             s = dict(s); src = D / 'src' / s['photo']
@@ -65,6 +66,7 @@ for k in cfg:
                 s['photo'] = r['photo'] = 'src/' + s['photo']
             slides.append(s); rslides.append(r)
         spec = {'plashka': k.get('plashka', ''), 'slides': slides}
+        if k.get('verh'): spec['verh'] = True
         (D / 'spec.json').write_text(json.dumps(spec, ensure_ascii=False, indent=1), encoding='utf-8')
         (D / 'spec_reel.json').write_text(json.dumps(dict(spec, slides=rslides), ensure_ascii=False, indent=1), encoding='utf-8')
         print(name, sh('python3', str(ROOT / 'scripts/karusel/slajdy.py'), str(D / 'spec.json'), str(D))[-200:])
@@ -72,6 +74,9 @@ for k in cfg:
         print(name, sh('python3', str(ROOT / 'scripts/karusel/slajdshou.py'), str(D), str(D / 'reel.mp4'),
                        '--trek', str(int(k.get('trek', 1)) - 1))[-300:])
         (D / '_текст.txt').write_text(k['text'], encoding='utf-8')
+        if k.get('karusel'):  # 10.12.2026: karusel.json и пустой _отправлено.json для постановки
+            (D / 'karusel.json').write_text(json.dumps(k['karusel'], ensure_ascii=False, indent=1), encoding='utf-8')
+            (D / '_отправлено.json').write_text('{}', encoding='utf-8')
         nums = sorted(D.glob('[0-9][0-9].jpg'))
         sheet(nums, PICS / f'{name}_слайды.jpg')
         v = D / 'reel.mp4'
@@ -82,7 +87,7 @@ for k in cfg:
            '-frames:v', '1', '-update', '1', str(PICS / f'{name}_рилс.jpg'))
         vol = sh('ffmpeg', '-hide_banner', '-i', str(v), '-af', 'volumedetect', '-f', 'null', '-')
         vol = ' '.join(l.split('] ')[-1] for l in vol.splitlines() if 'mean_volume' in l)
-        for f in nums + [v, D / 'spec.json', D / 'spec_reel.json', D / '_текст.txt', D / '_музыка.txt']:
+        for f in nums + [v, D / 'spec.json', D / 'spec_reel.json', D / '_текст.txt', D / '_музыка.txt', D / 'karusel.json', D / '_отправлено.json']:
             if f.exists(): sh('rclone', 'copyto', str(f), f'{DST}/{name}/{f.name}')
         sh('rclone', 'copy', str(D / 'reel'), f'{DST}/{name}/reel')
         sh('rclone', 'copy', str(D / 'src'), f'{DST}/{name}/src')
