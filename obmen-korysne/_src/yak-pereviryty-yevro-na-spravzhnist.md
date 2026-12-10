@@ -93,7 +93,7 @@ date: 2026-11-26
 
 Готівка за кордоном потрібна на дрібниці: транспорт, каву, ринок. Що краще брати, євро чи долари, і скільки — в статті [«Яку валюту брати за кордон»](/korysne/yaku-valyutu-braty-za-kordon).
 
-Квитки зручно порівняти по всіх авіакомпаніях одразу: [Aviasales](https://aviasales.tpk.ro/kqcuiFhL?erid=2VtzqvviSsy). Інтернет за кордоном без дорогого роумінгу — eSIM [Yesim](https://yesim.tpk.ro/zUjs2mVk?erid=2VtzqvYUdeo), вмикається одразу після приземлення.
+Квитки зручно порівняти по всіх авіакомпаніях одразу: [Aviasales](https://obmen-gagarina.site/t.php?s=aviasales&c=kqcuiFhL&erid=2VtzqvviSsy). Інтернет за кордоном без дорогого роумінгу — eSIM [Yesim](https://obmen-gagarina.site/t.php?s=yesim&c=zUjs2mVk&erid=2VtzqvYUdeo), вмикається одразу після приземлення.
 
 Реклама. Посилання партнерські: для вас ціна така ж, як на сайті сервісу
 
@@ -206,7 +206,7 @@ date: 2026-11-26
 
 Наличные за границей нужны на мелочи: транспорт, кофе, рынок. Что лучше брать, евро или доллары, и сколько — в статье [«Какую валюту брать за границу»](/ru/korysne/yaku-valyutu-braty-za-kordon).
 
-Билеты удобно сравнить по всем авиакомпаниям сразу: [Aviasales](https://aviasales.tpk.ro/kqcuiFhL?erid=2VtzqvviSsy). Интернет за границей без дорогого роуминга — eSIM [Yesim](https://yesim.tpk.ro/zUjs2mVk?erid=2VtzqvYUdeo), включается сразу после приземления.
+Билеты удобно сравнить по всем авиакомпаниям сразу: [Aviasales](https://obmen-gagarina.site/t.php?s=aviasales&c=kqcuiFhL&erid=2VtzqvviSsy). Интернет за границей без дорогого роуминга — eSIM [Yesim](https://obmen-gagarina.site/t.php?s=yesim&c=zUjs2mVk&erid=2VtzqvYUdeo), включается сразу после приземления.
 
 Реклама. Ссылки партнёрские: для вас цена такая же, как на сайте сервиса
 

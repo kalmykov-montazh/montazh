@@ -86,7 +86,7 @@ updated: 2026-11-29
 
 Актуальний курс — на [сторінці курсу долара в Харкові](/kurs-dolara-kharkiv) і на [головній сторінці сайту](https://obmen-gagarina.site/). Подзвоніть — зафіксуємо курс на 1 годину.
 
-Яку валюту краще брати, долари чи євро, і скільки готівки потрібно — в статті [«Яку валюту брати за кордон»](/korysne/yaku-valyutu-braty-za-kordon). Квитки зручно порівняти по всіх авіакомпаніях одразу на [Aviasales](https://aviasales.tpk.ro/kqcuiFhL?erid=2VtzqvviSsy), а інтернет без дорогого роумінгу дає eSIM [Airalo](https://airalo.tpk.ro/hpwIoKAX?erid=2VtzqveQanB), її можна встановити ще вдома.
+Яку валюту краще брати, долари чи євро, і скільки готівки потрібно — в статті [«Яку валюту брати за кордон»](/korysne/yaku-valyutu-braty-za-kordon). Квитки зручно порівняти по всіх авіакомпаніях одразу на [Aviasales](https://obmen-gagarina.site/t.php?s=aviasales&c=kqcuiFhL&erid=2VtzqvviSsy), а інтернет без дорогого роумінгу дає eSIM [Airalo](https://obmen-gagarina.site/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB), її можна встановити ще вдома.
 
 Реклама. Посилання партнерські: для вас ціна така ж, як на сайті сервісу
 
@@ -191,7 +191,7 @@ updated: 2026-11-29
 
 Актуальный курс — на [странице курса доллара в Харькове](/ru/kurs-dolara-kharkiv) и на [главной странице сайта](https://obmen-gagarina.site/). Позвоните — зафиксируем курс на 1 час.
 
-Какую валюту лучше брать, доллары или евро, и сколько наличных нужно — в статье [«Какую валюту брать за границу»](/ru/korysne/yaku-valyutu-braty-za-kordon). Билеты удобно сравнить по всем авиакомпаниям сразу на [Aviasales](https://aviasales.tpk.ro/kqcuiFhL?erid=2VtzqvviSsy), а интернет без дорогого роуминга даёт eSIM [Airalo](https://airalo.tpk.ro/hpwIoKAX?erid=2VtzqveQanB), её можно установить ещё дома.
+Какую валюту лучше брать, доллары или евро, и сколько наличных нужно — в статье [«Какую валюту брать за границу»](/ru/korysne/yaku-valyutu-braty-za-kordon). Билеты удобно сравнить по всем авиакомпаниям сразу на [Aviasales](https://obmen-gagarina.site/t.php?s=aviasales&c=kqcuiFhL&erid=2VtzqvviSsy), а интернет без дорогого роуминга даёт eSIM [Airalo](https://obmen-gagarina.site/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB), её можно установить ещё дома.
 
 Реклама. Ссылки партнёрские: для вас цена такая же, как на сайте сервиса
 

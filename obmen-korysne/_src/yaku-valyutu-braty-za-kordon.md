@@ -20,13 +20,13 @@ date: 2026-11-22
 
 ## Що оформити ще вдома
 
-**Квитки.** Чим раніше, тим дешевше. Подивитися ціни всіх авіакомпаній одразу: [Aviasales](https://aviasales.tpk.ro/kqcuiFhL?erid=2VtzqvviSsy)
+**Квитки.** Чим раніше, тим дешевше. Подивитися ціни всіх авіакомпаній одразу: [Aviasales](https://obmen-gagarina.site/t.php?s=aviasales&c=kqcuiFhL&erid=2VtzqvviSsy)
 
-**Інтернет.** Роумінг за кордоном дорогий. eSIM купується онлайн і вмикається одразу після приїзду: [Yesim](https://yesim.tpk.ro/zUjs2mVk?erid=2VtzqvYUdeo), [Airalo](https://airalo.tpk.ro/hpwIoKAX?erid=2VtzqveQanB)
+**Інтернет.** Роумінг за кордоном дорогий. eSIM купується онлайн і вмикається одразу після приїзду: [Yesim](https://obmen-gagarina.site/t.php?s=yesim&c=zUjs2mVk&erid=2VtzqvYUdeo), [Airalo](https://obmen-gagarina.site/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB)
 
-**Авто.** Прокат на місці майже завжди дорожчий. Порівняти ціни всіх прокатів: [Economybookings](https://economybookings.tpk.ro/73XZkSEj). Перевірте в умовах, яку картку беруть під заставу — часто потрібна саме кредитна
+**Авто.** Прокат на місці майже завжди дорожчий. Порівняти ціни всіх прокатів: [Economybookings](https://obmen-gagarina.site/t.php?s=economybookings&c=73XZkSEj). Перевірте в умовах, яку картку беруть під заставу — часто потрібна саме кредитна
 
-**Трансфер з аеропорту.** Фіксована ціна і водій з табличкою: [Kiwitaxi](https://kiwitaxi.tpk.ro/R6gWTNIb?erid=2VtzqvZxcw9)
+**Трансфер з аеропорту.** Фіксована ціна і водій з табличкою: [Kiwitaxi](https://obmen-gagarina.site/t.php?s=kiwitaxi&c=R6gWTNIb&erid=2VtzqvZxcw9)
 
 Реклама. Посилання партнерські: для вас ціна така ж, як на сайті сервісу
 === RU ===
@@ -46,12 +46,12 @@ date: 2026-11-22
 
 ## Что оформить ещё дома
 
-**Билеты.** Чем раньше, тем дешевле. Посмотреть цены всех авиакомпаний сразу: [Aviasales](https://aviasales.tpk.ro/kqcuiFhL?erid=2VtzqvviSsy)
+**Билеты.** Чем раньше, тем дешевле. Посмотреть цены всех авиакомпаний сразу: [Aviasales](https://obmen-gagarina.site/t.php?s=aviasales&c=kqcuiFhL&erid=2VtzqvviSsy)
 
-**Интернет.** Роуминг за границей дорогой. eSIM покупается онлайн и включается сразу после приезда: [Yesim](https://yesim.tpk.ro/zUjs2mVk?erid=2VtzqvYUdeo), [Airalo](https://airalo.tpk.ro/hpwIoKAX?erid=2VtzqveQanB)
+**Интернет.** Роуминг за границей дорогой. eSIM покупается онлайн и включается сразу после приезда: [Yesim](https://obmen-gagarina.site/t.php?s=yesim&c=zUjs2mVk&erid=2VtzqvYUdeo), [Airalo](https://obmen-gagarina.site/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB)
 
-**Авто.** Прокат на месте почти всегда дороже. Сравнить цены всех прокатов: [Economybookings](https://economybookings.tpk.ro/73XZkSEj). Проверьте в условиях, какую карту берут под залог — часто нужна именно кредитная
+**Авто.** Прокат на месте почти всегда дороже. Сравнить цены всех прокатов: [Economybookings](https://obmen-gagarina.site/t.php?s=economybookings&c=73XZkSEj). Проверьте в условиях, какую карту берут под залог — часто нужна именно кредитная
 
-**Трансфер из аэропорта.** Фиксированная цена и водитель с табличкой: [Kiwitaxi](https://kiwitaxi.tpk.ro/R6gWTNIb?erid=2VtzqvZxcw9)
+**Трансфер из аэропорта.** Фиксированная цена и водитель с табличкой: [Kiwitaxi](https://obmen-gagarina.site/t.php?s=kiwitaxi&c=R6gWTNIb&erid=2VtzqvZxcw9)
 
 Реклама. Ссылки партнёрские: для вас цена такая же, как на сайте сервиса
