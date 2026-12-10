@@ -13,16 +13,16 @@ const GUIDES = {
 const WA = t => 'https://wa.me/34624916605?text=' + encodeURIComponent(t);
 const SERVICES = {
   avto: 'https://www.discovercars.com/?a_aid=kalmykovgroup',
-  bilety: 'https://aviasales.tpk.ro/Y9TqwkLa?erid=2VtzqvviSsy',
-  oteli: 'https://trip.tpk.ro/uSJdIAwK?erid=2Vtzqwjgr3R',
-  esim: 'https://yesim.tpk.ro/PINKVK34?erid=2VtzqvYUdeo',
-  kompensaciya: 'https://compensair.tpk.ro/lAi8i3Do?erid=2VtzqvygRSf',
-  // 02.12.2026 (Евгений): автобусы НЕ ставим нигде (Unitiki открывает Москву), пока не договоримся с нормальным европейским перевозчиком (KLR Bus, FlixBus) — тогда вернуть. Старые посты со ссылкой /go/avtobus пока ведут на авиабилеты; был Unitiki: https://unitiki.tpk.ro/AsxlAvk3?erid=2VtzqvWzeNT
-  avtobus: 'https://aviasales.tpk.ro/Y9TqwkLa?erid=2VtzqvviSsy',
-  transfer: 'https://kiwitaxi.tpk.ro/MxN3zjHJ?erid=2VtzqvZxcw9',
-  ekskursii: 'https://tripster.tpk.ro/tejFlUxc?erid=2Vtzqw2eQ1M',
-  bagazh: 'https://radicalstorage.tpk.ro/fQvALFGI?erid=2VtzqvuETbd',
-  muzei: 'https://getyourguide.tpk.ro/uFPhTm0U?erid=2VtzqwNw26b',
+  bilety: 'https://kalmykovgroup.com/go/tp/aviasales/Y9TqwkLa?erid=2VtzqvviSsy',
+  oteli: 'https://kalmykovgroup.com/go/tp/trip/uSJdIAwK?erid=2Vtzqwjgr3R',
+  esim: 'https://kalmykovgroup.com/go/tp/yesim/PINKVK34?erid=2VtzqvYUdeo',
+  kompensaciya: 'https://kalmykovgroup.com/go/tp/compensair/lAi8i3Do?erid=2VtzqvygRSf',
+  // 02.12.2026 (Евгений): автобусы НЕ ставим нигде (Unitiki открывает Москву), пока не договоримся с нормальным европейским перевозчиком (KLR Bus, FlixBus) — тогда вернуть. Старые посты со ссылкой /go/avtobus пока ведут на авиабилеты; был Unitiki: https://kalmykovgroup.com/go/tp/unitiki/AsxlAvk3?erid=2VtzqvWzeNT
+  avtobus: 'https://kalmykovgroup.com/go/tp/aviasales/Y9TqwkLa?erid=2VtzqvviSsy',
+  transfer: 'https://kalmykovgroup.com/go/tp/kiwitaxi/MxN3zjHJ?erid=2VtzqvZxcw9',
+  ekskursii: 'https://kalmykovgroup.com/go/tp/tripster/tejFlUxc?erid=2Vtzqw2eQ1M',
+  bagazh: 'https://kalmykovgroup.com/go/tp/radicalstorage/fQvALFGI?erid=2VtzqvuETbd',
+  muzei: 'https://kalmykovgroup.com/go/tp/getyourguide/uFPhTm0U?erid=2VtzqwNw26b',
   strahovka: 'https://kalmykovgroup.com/strahovka/',
   amazon: 'https://www.amazon.es/shop/kalmykov.rieltor.valencia',   // 06.12.2026: витрина Amazon Influencer
   v16: 'https://www.amazon.es/s?k=baliza+v16+homologada+dgt&tag=kalmykovgroup-21', // 08.12.2026: балисы V16 под роликами про маячок (Евгений)
@@ -69,18 +69,18 @@ const SERVICES = {
   simbye: 'https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3169689&clickref=go&ued=https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV',
   'strahovka-poezdka': 'https://kalmykovgroup.com/strahovka/', // 01.12.2026: HelloSafe (Awin) закрывается — временно на Анну
   // 02.12.2026 (решение Евгения): весь большой круг рекламы под постами каналов (sait/_kg/ads.js). Поездки — партнёрские ссылки Travelpayouts.
-  muzei: 'https://getyourguide.tpk.ro/uFPhTm0U?erid=2VtzqwNw26b',
-  tiqets: 'https://tiqets.tpk.ro/jCDU7hSV?erid=2VtzqvcvbVq',
-  audiogid: 'https://wegotrip.tpk.ro/c3P0dkTd?erid=2VtzqvrGV2w',
-  sputnik: 'https://sputnik8.tpk.ro/Ynxcbe82?erid=2Vtzqw76MrP',
-  vio: 'https://vio.tpk.ro/3Z4xFINZ?erid=2VtzqwWLxWK',
-  airalo: 'https://airalo.tpk.ro/VEBEeOcy?erid=2VtzqveQanB',
-  economybookings: 'https://economybookings.tpk.ro/P0O35S8l',
-  qeeq: 'https://qeeq.tpk.ro/0lb2IDVw?erid=2VtzqvpnVkb',
-  autoeurope: 'https://autoeurope.tpk.ro/JZXJeunA?erid=2VtzqvskUKH',
-  getrentacar: 'https://getrentacar.tpk.ro/Dqsx6PVW?erid=2VtzqvirYdD',
-  welcome: 'https://tpk.ro/JMVdf3FU?erid=2VtzqvbScDV',
-  aviaapp: 'https://aviasales.tpk.ro/A5JgFzoU?erid=2VtzqvviSsy',
+  muzei: 'https://kalmykovgroup.com/go/tp/getyourguide/uFPhTm0U?erid=2VtzqwNw26b',
+  tiqets: 'https://kalmykovgroup.com/go/tp/tiqets/jCDU7hSV?erid=2VtzqvcvbVq',
+  audiogid: 'https://kalmykovgroup.com/go/tp/wegotrip/c3P0dkTd?erid=2VtzqvrGV2w',
+  sputnik: 'https://kalmykovgroup.com/go/tp/sputnik8/Ynxcbe82?erid=2Vtzqw76MrP',
+  vio: 'https://kalmykovgroup.com/go/tp/vio/3Z4xFINZ?erid=2VtzqwWLxWK',
+  airalo: 'https://kalmykovgroup.com/go/tp/airalo/VEBEeOcy?erid=2VtzqveQanB',
+  economybookings: 'https://kalmykovgroup.com/go/tp/economybookings/P0O35S8l',
+  qeeq: 'https://kalmykovgroup.com/go/tp/qeeq/0lb2IDVw?erid=2VtzqvpnVkb',
+  autoeurope: 'https://kalmykovgroup.com/go/tp/autoeurope/JZXJeunA?erid=2VtzqvskUKH',
+  getrentacar: 'https://kalmykovgroup.com/go/tp/getrentacar/Dqsx6PVW?erid=2VtzqvirYdD',
+  welcome: 'https://kalmykovgroup.com/go/tp/_/JMVdf3FU?erid=2VtzqvbScDV',
+  aviaapp: 'https://kalmykovgroup.com/go/tp/aviasales/A5JgFzoU?erid=2VtzqvviSsy',
   // Партнёры, у которых ещё нет своей кнопки, — пока WhatsApp Евгения с готовым текстом (он передаёт вручную).
   // Появится контакт партнёра — заменить адрес здесь, все старые посты сами поведут к нему
   ipoteka: 'https://kalmykovgroup.com/ipoteka/',   // 02.12.2026: форма Максима (Harbor One), заявки в его таблицу и бот

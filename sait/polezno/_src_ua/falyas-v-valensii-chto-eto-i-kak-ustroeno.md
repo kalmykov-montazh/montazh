@@ -108,7 +108,7 @@ description: Фальяс у Валенсії простими словами: �
 - Масклета з трибуни чи балкона на площі Ayuntamiento: місця продають заздалегідь, ціни в кожного організатора свої
 - Трибуни вздовж офренди: частину місць продає мерія
 - Виставка нінотів: кілька євро за вхід
-- Екскурсії фальями з гідом: зручно, якщо хочеться зрозуміти сатиру й історію кожної фігури, їх бронюють через [Tripster](https://tripster.tpk.ro/tejFlUxc?erid=2Vtzqw2eQ1M) або [GetYourGuide](https://getyourguide.tpk.ro/uFPhTm0U?erid=2VtzqwNw26b)
+- Екскурсії фальями з гідом: зручно, якщо хочеться зрозуміти сатиру й історію кожної фігури, їх бронюють через [Tripster](https://kalmykovgroup.com/go/tp/tripster/tejFlUxc?erid=2Vtzqw2eQ1M) або [GetYourGuide](https://kalmykovgroup.com/go/tp/getyourguide/uFPhTm0U?erid=2VtzqwNw26b)
 
 Найвідоміші фальї Спеціальної секції стоять у старому центрі та в районах Ruzafa, Ensanche і Campanar. Маршрут на 3–4 години пішки охоплює більшість сильних монументів.
 
@@ -117,11 +117,11 @@ description: Фальяс у Валенсії простими словами: �
 Фальяс це найзавантаженіший момент року у Валенсії. Місто приймає величезний потік туристів, готелі дорожчають і розбираються заздалегідь.
 
 1. Вирішіть, які дні потрібні. Якщо хочеться побачити все, приїжджайте до вечора 15 березня й їдьте 20-го. Лише кремá: 18–20 березня.
-2. Бронюйте житло якомога раніше, краще з безкоштовним скасуванням. Порівняти готелі й апартаменти зручно на [Trip.com](https://trip.tpk.ro/uSJdIAwK?erid=2Vtzqwjgr3R). Який район обрати і скільки коштує ніч, розібрали в гайді [де жити на Фальяс 2027](/polezno/ua/gde-zhit-na-falyas-v-valensii).
-3. Купіть квитки на літак заздалегідь, у березні Валенсія популярна. Ціни за датами видно на [Aviasales](https://aviasales.tpk.ro/Y9TqwkLa?erid=2VtzqvviSsy).
-4. Продумайте дорогу з аеропорту. Метро працює, але в дні свята там натовпи. З валізами спокійніше трансфер із фіксованою ціною через [Kiwitaxi](https://kiwitaxi.tpk.ro/MxN3zjHJ?erid=2VtzqvZxcw9), детально в гайді [як дістатися з аеропорту Валенсії в центр](/polezno/kak-dobratsya-iz-aeroporta-valensii-v-tsentr).
+2. Бронюйте житло якомога раніше, краще з безкоштовним скасуванням. Порівняти готелі й апартаменти зручно на [Trip.com](https://kalmykovgroup.com/go/tp/trip/uSJdIAwK?erid=2Vtzqwjgr3R). Який район обрати і скільки коштує ніч, розібрали в гайді [де жити на Фальяс 2027](/polezno/ua/gde-zhit-na-falyas-v-valensii).
+3. Купіть квитки на літак заздалегідь, у березні Валенсія популярна. Ціни за датами видно на [Aviasales](https://kalmykovgroup.com/go/tp/aviasales/Y9TqwkLa?erid=2VtzqvviSsy).
+4. Продумайте дорогу з аеропорту. Метро працює, але в дні свята там натовпи. З валізами спокійніше трансфер із фіксованою ціною через [Kiwitaxi](https://kalmykovgroup.com/go/tp/kiwitaxi/MxN3zjHJ?erid=2VtzqvZxcw9), детально в гайді [як дістатися з аеропорту Валенсії в центр](/polezno/kak-dobratsya-iz-aeroporta-valensii-v-tsentr).
 5. Інтернет потрібен з першої хвилини: карти, програма, звʼязок зі своїми в натовпі. eSIM ставиться до вильоту, у [Simbye](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3169689&clickref=ua-fallas-gayd&ued=https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV) за промокодом KALMYKOV знижка 15%. Порівняння тарифів у статті [яку eSIM взяти в Іспанію](/polezno/kakuyu-esim-vzyat-v-ispaniyu).
-6. Якщо заселення пізніше, а виїзд увечері після кремá, валізи зручно залишити в камері схову [Radical Storage](https://radicalstorage.tpk.ro/fQvALFGI?erid=2VtzqvuETbd). Де вони є біля вокзалів і в центрі, ми розібрали в гайді [камери схову у Валенсії](/polezno/ua/kamery-hraneniya-v-valensii).
+6. Якщо заселення пізніше, а виїзд увечері після кремá, валізи зручно залишити в камері схову [Radical Storage](https://kalmykovgroup.com/go/tp/radicalstorage/fQvALFGI?erid=2VtzqvuETbd). Де вони є біля вокзалів і в центрі, ми розібрали в гайді [камери схову у Валенсії](/polezno/ua/kamery-hraneniya-v-valensii).
 
 ## Машина на Фальяс: брати чи ні
 

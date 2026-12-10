@@ -271,6 +271,14 @@ def article(s, rel, lang='ru'):
     return s.replace('<body class="kgs">', '<body class="kgs kga">', 1)
 
 
+TPK = re.compile(r'https?://(?:([a-z0-9-]+)\.)?tpk\.ro/([A-Za-z0-9]+)(?:\?erid=([A-Za-z0-9]+))?')
+
+
+def retp(s):
+    """10.12.2026: короткие ссылки Travelpayouts *.tpk.ro → наш адрес /go/tp/… (Avast блокирует домен tpk.ro)."""
+    return TPK.sub(lambda m: 'https://kalmykovgroup.com/go/tp/%s/%s%s' % (m.group(1) or '_', m.group(2), ('?erid=' + m.group(3)) if m.group(3) else ''), s)
+
+
 def strip(s):
     """Убирает добавки v2 (шапку, стили, класс) — для сборщиков, которые берут русскую страницу как образец перевода."""
     if MARK not in s: return s
@@ -327,7 +335,24 @@ def all_pages():
             yield rel
 
 
+def retp_all():
+    n = 0
+    for dp, dn, fn in os.walk(SAIT):
+        r = os.path.relpath(dp, SAIT)
+        if r.split(os.sep)[0] in ('functions',): continue
+        for f in fn:
+            if not f.endswith(('.html', '.md', '.json', '.js', '.txt')): continue
+            p = os.path.join(dp, f)
+            try: s = open(p, encoding='utf-8').read()
+            except Exception: continue
+            if 'tpk.ro' not in s: continue
+            t = retp(s)
+            if t != s: open(p, 'w', encoding='utf-8').write(t); n += 1
+    return n
+
+
 def run_all():
+    print('kg_v2: ссылки tpk.ro заменены в файлах', retp_all())
     n = 0
     for rel in all_pages():
         try:

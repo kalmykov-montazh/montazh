@@ -29,8 +29,8 @@ tema: Транспорт
 
 Если прилетаете ночью, с детьми или с кучей чемоданов, проще заказать трансфер заранее. Водитель встречает с табличкой, цена известна до поездки и не зависит от пробок:
 
-- [Kiwitaxi](https://kiwitaxi.tpk.ro/MxN3zjHJ?erid=2VtzqvZxcw9) — трансферы по всему миру, есть сайт на русском
-- [Welcome Pickups](https://tpk.ro/JMVdf3FU?erid=2VtzqvbScDV) — встреча в аэропорту с англоговорящим водителем
+- [Kiwitaxi](https://kalmykovgroup.com/go/tp/kiwitaxi/MxN3zjHJ?erid=2VtzqvZxcw9) — трансферы по всему миру, есть сайт на русском
+- [Welcome Pickups](https://kalmykovgroup.com/go/tp/_/JMVdf3FU?erid=2VtzqvbScDV) — встреча в аэропорту с англоговорящим водителем
 
 ## Что выбрать
 

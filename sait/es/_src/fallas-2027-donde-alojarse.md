@@ -48,7 +48,7 @@ Lo antes posible, y por tres razones.
 2. Skyscanner avisa de que los hoteles mejor situados se llenan antes de Navidad.
 3. Una semana antes de las Fallas de 2026 la ocupación hotelera de la ciudad iba por el 67%, y la de 2025 cerró en el **75%** (Europa Press, marzo de 2026). La noche más llena es la del 18 al 19, con una previsión de casi el 77% en 2026.
 
-La forma segura de hacerlo: reserva ya una habitación con cancelación gratuita y, si en enero encuentras algo mejor, cancelas. En [Booking.com](https://booking.tpk.ro/UiQARjKq) y [Trip.com](https://trip.tpk.ro/vyUr1Cnr) ves el total de todas las noches y las condiciones de cancelación antes de pagar.
+La forma segura de hacerlo: reserva ya una habitación con cancelación gratuita y, si en enero encuentras algo mejor, cancelas. En [Booking.com](https://kalmykovgroup.com/go/tp/booking/UiQARjKq) y [Trip.com](https://kalmykovgroup.com/go/tp/trip/vyUr1Cnr) ves el total de todas las noches y las condiciones de cancelación antes de pagar.
 
 ## Ciutat Vella: todo a mano, pero caro y ruidoso
 
@@ -171,7 +171,7 @@ Lo que pasó en 2026:
 
 La regla es sencilla: alójate a una distancia que puedas hacer andando hasta el centro, o a menos de diez minutos a pie de una estación de metro.
 
-Si llegas al aeropuerto de Valencia, las líneas 3 y 5 de metro te dejan en el centro en unos 20–25 minutos. En Fallas el metro va lleno y con maletas es incómodo, por eso mucha gente reserva un traslado a precio cerrado con [Kiwitaxi](https://kiwitaxi.tpk.ro/4SiOYekY). Todas las opciones están en la guía [del aeropuerto de Valencia al centro](/es/guias/aeropuerto-de-valencia-al-centro).
+Si llegas al aeropuerto de Valencia, las líneas 3 y 5 de metro te dejan en el centro en unos 20–25 minutos. En Fallas el metro va lleno y con maletas es incómodo, por eso mucha gente reserva un traslado a precio cerrado con [Kiwitaxi](https://kalmykovgroup.com/go/tp/kiwitaxi/4SiOYekY). Todas las opciones están en la guía [del aeropuerto de Valencia al centro](/es/guias/aeropuerto-de-valencia-al-centro).
 
 ## Si vienes en coche
 
@@ -183,9 +183,9 @@ Si quieres coche para recorrer la costa después de la fiesta, compara todas las
 
 Un clásico de Fallas: aterrizas por la mañana y el check-in es a las 15:00. O dejas la habitación a las 11:00 y la Cremà empieza a las 20:00. Nadie quiere arrastrar la maleta entre la multitud.
 
-Los hoteles suelen guardarte el equipaje. Con los pisos es más difícil, y ahí ayudan las consignas en tiendas y cafeterías junto a las estaciones y en el centro, que se reservan en [Radical Storage](https://radicalstorage.tpk.ro/HnXUo3lB). Dónde están y cuánto cuestan lo tienes en [consigna de equipaje en Valencia](/es/guias/consigna-equipaje-valencia).
+Los hoteles suelen guardarte el equipaje. Con los pisos es más difícil, y ahí ayudan las consignas en tiendas y cafeterías junto a las estaciones y en el centro, que se reservan en [Radical Storage](https://kalmykovgroup.com/go/tp/radicalstorage/HnXUo3lB). Dónde están y cuánto cuestan lo tienes en [consigna de equipaje en Valencia](/es/guias/consigna-equipaje-valencia).
 
-Y otra cosa que ahorra muchos nervios si vienes de fuera de la UE: datos desde el primer minuto para el mapa, la dirección del alojamiento y no perder al grupo. La eSIM se instala antes de volar; [Yesim](https://yesim.tpk.ro/laKWgO1o) tiene un 20% de descuento hasta el 28 de febrero de 2027. La comparativa completa está en [qué eSIM comprar para España](/es/guias/que-esim-comprar-para-espana).
+Y otra cosa que ahorra muchos nervios si vienes de fuera de la UE: datos desde el primer minuto para el mapa, la dirección del alojamiento y no perder al grupo. La eSIM se instala antes de volar; [Yesim](https://kalmykovgroup.com/go/tp/yesim/laKWgO1o) tiene un 20% de descuento hasta el 28 de febrero de 2027. La comparativa completa está en [qué eSIM comprar para España](/es/guias/que-esim-comprar-para-espana).
 
 ## Errores típicos al buscar alojamiento en Fallas
 

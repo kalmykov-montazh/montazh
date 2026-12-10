@@ -31,12 +31,12 @@ def gocity(lang):
     en = lang == 'en'
     if TODAY <= GOCITY_SALE_END:
         return ('Go City — Black Friday −10%' if en else 'Go City — Black Friday −10 %',
-                'https://gocity.tpk.ro/umxcBnLk' if en else 'https://gocity.tpk.ro/jFa1dnHQ',
+                'https://kalmykovgroup.com/go/tp/gocity/umxcBnLk' if en else 'https://kalmykovgroup.com/go/tp/gocity/jFa1dnHQ',
                 ('City pass for Barcelona or Madrid: museums and tours on one ticket. 10% off selected passes '
                  '27 Nov – 1 Dec, the code is shown after you click') if en else
                 ('Pase turístico de Barcelona o Madrid: museos y tours con una sola entrada. 10 % de descuento en pases '
                  'seleccionados del 27 nov al 1 dic, el código aparece al hacer clic'))
-    return ('Go City', 'https://gocity.tpk.ro/sjeqWc8B' if en else 'https://gocity.tpk.ro/kYFHa8Ld',
+    return ('Go City', 'https://kalmykovgroup.com/go/tp/gocity/sjeqWc8B' if en else 'https://kalmykovgroup.com/go/tp/gocity/kYFHa8Ld',
             'City pass for Barcelona or Madrid: museums and tours on one ticket' if en else
             'Pase turístico de Barcelona o Madrid: museos y tours con una sola entrada')
 
@@ -47,12 +47,12 @@ def yesim(lang):
     en = lang == 'en'
     if TODAY <= YESIM_SALE_END:
         return ('Yesim — 20% off' if en else 'Yesim — 20 % de descuento',
-                'https://yesim.tpk.ro/ryGZk5gU' if en else 'https://yesim.tpk.ro/laKWgO1o',
+                'https://kalmykovgroup.com/go/tp/yesim/ryGZk5gU' if en else 'https://kalmykovgroup.com/go/tp/yesim/laKWgO1o',
                 ('eSIM data for Spain and 200+ countries. 20% off until 28 Feb 2027, '
                  'the code is shown after you click') if en else
                 ('eSIM con datos para España y más de 200 países. 20 % de descuento hasta el 28 de febrero de 2027, '
                  'el código aparece al hacer clic'))
-    return ('Yesim', 'https://yesim.tpk.ro/PINKVK34?erid=2VtzqvYUdeo',
+    return ('Yesim', 'https://kalmykovgroup.com/go/tp/yesim/PINKVK34?erid=2VtzqvYUdeo',
             'eSIM data for Spain and 200+ countries' if en else 'eSIM con datos para España y más de 200 países')
 
 BOOKING_SALE_END = '2027-01-06'    # Booking.com Late Escape Deals от −15%, бронь до 07.01.2027 09:59 CET
@@ -60,7 +60,7 @@ def booking(lang):
     en = lang == 'en'
     if TODAY <= BOOKING_SALE_END:
         return ('Booking.com — Late Escape Deals' if en else 'Booking.com — Ofertas Late Escape',
-                'https://booking.tpk.ro/vxhWYW6W' if en else 'https://booking.tpk.ro/GqE9VXhx',
+                'https://kalmykovgroup.com/go/tp/booking/vxhWYW6W' if en else 'https://kalmykovgroup.com/go/tp/booking/GqE9VXhx',
                 ('From 15% off at hotels with the Late Escape Deal label, stays until 7 Jan 2027. '
                  'The discount is applied automatically') if en else
                 ('Desde un 15 % de descuento en alojamientos con la etiqueta Late Escape Deal, estancias hasta el 7 de enero de 2027. '
@@ -73,29 +73,29 @@ def partners(lang):
     return {
         'flights': ('Aviasales', f'https://www.aviasales.com/?marker=809770.{lang}&locale={lang}&currency=eur',
                     'Compare hundreds of airlines and agencies' if en else 'Compara cientos de aerolíneas y agencias'),
-        'hotels': ('Trip.com', 'https://trip.tpk.ro/uSJdIAwK?erid=2Vtzqwjgr3R',
+        'hotels': ('Trip.com', 'https://kalmykovgroup.com/go/tp/trip/uSJdIAwK?erid=2Vtzqwjgr3R',
                    'Hotels and apartments worldwide, many with free cancellation' if en else 'Hoteles y apartamentos en todo el mundo, muchos con cancelación gratuita'),
         'car': ('DiscoverCars', dc(lang),
                 'All rental companies in one search, free cancellation up to 48 h' if en else 'Todas las empresas de alquiler en una búsqueda, cancelación gratuita hasta 48 h'),
         'car_vlc': ('DiscoverCars', dc(lang, 'spain/valencia/vlc'),
                     'Cars at Valencia Airport, free cancellation' if en else 'Coches en el aeropuerto de Valencia, cancelación gratuita'),
-        'transfer': ('Kiwitaxi', 'https://kiwitaxi.tpk.ro/MxN3zjHJ?erid=2VtzqvZxcw9',
+        'transfer': ('Kiwitaxi', 'https://kalmykovgroup.com/go/tp/kiwitaxi/MxN3zjHJ?erid=2VtzqvZxcw9',
                      'Fixed price, driver meets you with a name sign' if en else 'Precio fijo, el conductor te espera con un cartel'),
-        'pickup': ('Welcome Pickups', 'https://tpk.ro/JMVdf3FU?erid=2VtzqvbScDV',
+        'pickup': ('Welcome Pickups', 'https://kalmykovgroup.com/go/tp/_/JMVdf3FU?erid=2VtzqvbScDV',
                    'English-speaking driver waiting at arrivals' if en else 'Conductor esperando en la zona de llegadas'),
         # 28.11.2026: Simbye (Awin, 20 %) с промокодом KALMYKOV −15 % — первым в блоке eSIM
         'simbye': ('Simbye — 15% off, code KALMYKOV' if en else 'Simbye — 15 % de descuento, código KALMYKOV',
                    'https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3169689&clickref=' + lang + '-esim-book&ued=' + ('https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV' if en else 'https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV%3Fredirect%3D%2Fes'),
                    'eSIM for Spain and 190+ countries. The discount is applied through this link' if en else 'eSIM para España y más de 190 países. El descuento se aplica con este enlace'),
         'esim': yesim(lang),   # 28.11.2026: до 28.02.2027 — акция −20%
-        'esim2': ('Airalo', 'https://airalo.tpk.ro/VEBEeOcy?erid=2VtzqveQanB',
+        'esim2': ('Airalo', 'https://kalmykovgroup.com/go/tp/airalo/VEBEeOcy?erid=2VtzqveQanB',
                   'The best-known eSIM store: Spain or all of Europe' if en else 'La tienda de eSIM más conocida: España o toda Europa'),
         'booking': booking(lang),   # 28.11.2026: до 06.01.2027 — Late Escape Deals
         'tours2': ('Viator', 'https://viator.tpk.ro/' + ('UFudzZpf' if en else 'VGcVd3bS'),
                    'Tours and day trips from Tripadvisor\'s booking site' if en else 'Tours y excursiones de la plataforma de Tripadvisor'),
-        'tours': ('GetYourGuide', 'https://getyourguide.tpk.ro/YzOdxjGC?erid=2VtzqwNw26b',
+        'tours': ('GetYourGuide', 'https://kalmykovgroup.com/go/tp/getyourguide/YzOdxjGC?erid=2VtzqwNw26b',
                   'Tours, tickets and day trips with free cancellation' if en else 'Tours, entradas y excursiones con cancelación gratuita'),
-        'claim': ('Compensair', 'https://compensair.tpk.ro/lAi8i3Do?erid=2VtzqvygRSf',
+        'claim': ('Compensair', 'https://kalmykovgroup.com/go/tp/compensair/lAi8i3Do?erid=2VtzqvygRSf',
                   'Check in 2 minutes if you are owed up to €600' if en else 'Comprueba en 2 minutos si te corresponden hasta 600 €'),
         # 04.12.2026: AirHelp TravelPass (20,8 %, решение Евгения) — годовая защита поездок. Промокод −9 % до 31.12.2026
         # работает ТОЛЬКО через спецссылку из Tools → Promo codes (код TPO9 публично не показывать — правило Travelpayouts).
@@ -143,7 +143,7 @@ def partners(lang):
                  'Dog and cat insurance in Spain' if en else 'Seguro para perros y gatos en España'),
         'pets2': ('Petgood', 'https://addrevenue.io/t?a=985509&c=3472925',
                   'Pet food and supplies delivered in Spain' if en else 'Comida y accesorios para mascotas con envío en España'),
-        'car2': ('Economybookings', 'https://economybookings.tpk.ro/P0O35S8l',
+        'car2': ('Economybookings', 'https://kalmykovgroup.com/go/tp/economybookings/P0O35S8l',
                  'Another car rental comparison, airports and cities' if en else 'Otro comparador de alquiler de coches, aeropuertos y ciudades'),
     }
 # ── 25.11.2026: на /en/ и /es/ — только ссылки проектов Travelpayouts EN (605856) и ES (605857) ──────
@@ -182,14 +182,18 @@ def relink_all():
             for a, b in m.items():
                 # erid относится к старой ссылке — убираем его вместе с ней
                 s = _re.sub(r'https://' + _re.escape(a) + r'(\?erid=[A-Za-z0-9]+)?', 'https://' + b, s)
+                # 10.12.2026: та же ссылка в виде нашего адреса /go/tp/<поддомен>/<код> (tools/kg_v2.py, Avast блокирует tpk.ro)
+                ga = 'kalmykovgroup.com/go/tp/' + a.replace('.tpk.ro/', '/')
+                gb = 'kalmykovgroup.com/go/tp/' + b.replace('.tpk.ro/', '/')
+                s = _re.sub(r'https://' + _re.escape(ga) + r'(\?erid=[A-Za-z0-9]+)?', 'https://' + gb, s)
             if s != o:
                 f.write_text(s, encoding='utf-8'); n += 1
     return n
 
 # 04.12.2026: карточка AirHelp TravelPass в полосе акций главной EN/ES — сразу после Compensair, сама скрывается после 31.12
 TP_PROMO = {
-  'en': ('https://airhelp.tpk.ro/ONt7x4Vb', 'Trip protection −9%', 'AirHelp TravelPass, until 31 December'),
-  'es': ('https://airhelp.tpk.ro/281jUPyU', 'Protección de viajes −9 %', 'AirHelp TravelPass, hasta el 31 de diciembre'),
+  'en': ('https://kalmykovgroup.com/go/tp/airhelp/ONt7x4Vb', 'Trip protection −9%', 'AirHelp TravelPass, until 31 December'),
+  'es': ('https://kalmykovgroup.com/go/tp/airhelp/281jUPyU', 'Protección de viajes −9 %', 'AirHelp TravelPass, hasta el 31 de diciembre'),
 }
 def travelpass_promo():
     import re as _re
@@ -285,7 +289,7 @@ def trip_block(lang, trip):
     en = lang == 'en'
     b = re.sub(r'\s*<a href="/strahovka/">.*?</a>', '', b, flags=re.S)                 # страховка — наш личный партнёр
     # 22.11.2026: приложение Aviasales оставляем и на EN/ES (Евгений: «вечный клиент»), тексты переведены в _i18n
-    b = b.replace('https://tripster.tpk.ro/tejFlUxc?erid=2Vtzqw2eQ1M', 'https://getyourguide.tpk.ro/YzOdxjGC?erid=2VtzqwNw26b')
+    b = b.replace('https://kalmykovgroup.com/go/tp/tripster/tejFlUxc?erid=2Vtzqw2eQ1M', 'https://kalmykovgroup.com/go/tp/getyourguide/YzOdxjGC?erid=2VtzqwNw26b')
     b = re.sub(r'<a class="trip-all".*?</a>', '', b, flags=re.S)   # 26.11.2026: своей страницы сервисов на EN/ES пока нет
     b = re.sub(r'<a class="tg-all".*?</a>', '', b, flags=re.S)
     b = re.sub(r'<a data-r2="1".*?</a>', '', b, flags=re.S)

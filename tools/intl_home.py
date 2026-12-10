@@ -172,7 +172,7 @@ def mapdown(lang, ru):
     b, miss = translate(m.group(0), d)
     b = b.replace('locale=ru', f'locale={lang}').replace('shmarker=809770.map', f'shmarker=809770.{lang}map')
     # приложение Aviasales оставляем (решение 22.11.2026), но ссылка русского проекта — на международную
-    b = b.replace('https://aviasales.tpk.ro/A5JgFzoU?erid=2VtzqvviSsy', f'https://www.aviasales.com/?marker=809770.{lang}app&amp;locale={lang}')
+    b = b.replace('https://kalmykovgroup.com/go/tp/aviasales/A5JgFzoU?erid=2VtzqvviSsy', f'https://www.aviasales.com/?marker=809770.{lang}app&amp;locale={lang}')
     return b, miss
 
 

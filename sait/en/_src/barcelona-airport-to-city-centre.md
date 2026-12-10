@@ -107,7 +107,7 @@ It is worth it when:
 - you have children, a pushchair, a lot of luggage or reduced mobility
 - you are going outside Barcelona — Sitges, Salou, Girona or the Costa Brava
 
-Prices in Barcelona usually start at roughly €40–50 per car to the centre. You can compare fixed-price transfers on [Kiwitaxi](https://kiwitaxi.tpk.ro/11m18X2U): the price includes waiting time and flight tracking, so if your flight is late the driver still meets you.
+Prices in Barcelona usually start at roughly €40–50 per car to the centre. You can compare fixed-price transfers on [Kiwitaxi](https://kalmykovgroup.com/go/tp/kiwitaxi/11m18X2U): the price includes waiting time and flight tracking, so if your flight is late the driver still meets you.
 
 ## Renting a car at Barcelona Airport
 
@@ -117,13 +117,13 @@ All the big rental companies are at the airport. You can compare them in one sea
 
 ## Before you land: internet, tickets, luggage
 
-- **Mobile data.** To book a taxi, check the Aerobús stop or show your ticket you need internet from the moment you land. An eSIM installed at home starts working at the gate — for example [Airalo](https://airalo.tpk.ro/9SV4RThp) or [Yesim](https://yesim.tpk.ro/P3EoaA79). Which one to choose — in our guide [Best eSIM for Spain](/en/guides/best-esim-for-spain)
-- **Sagrada Família, Park Güell and museums.** The popular sights sell out days ahead, especially in high season. Timed tickets are available on [Tiqets](https://tiqets.tpk.ro/wzopqNYX) and tours and day trips on [Klook](https://klook.tpk.ro/lyyMwM9o)
-- **Luggage.** If you arrive before check-in time or leave after check-out, you can store bags near your hotel with [Radical Storage](https://radicalstorage.tpk.ro/pXSE2KQv) instead of carrying them around
+- **Mobile data.** To book a taxi, check the Aerobús stop or show your ticket you need internet from the moment you land. An eSIM installed at home starts working at the gate — for example [Airalo](https://kalmykovgroup.com/go/tp/airalo/9SV4RThp) or [Yesim](https://kalmykovgroup.com/go/tp/yesim/P3EoaA79). Which one to choose — in our guide [Best eSIM for Spain](/en/guides/best-esim-for-spain)
+- **Sagrada Família, Park Güell and museums.** The popular sights sell out days ahead, especially in high season. Timed tickets are available on [Tiqets](https://kalmykovgroup.com/go/tp/tiqets/wzopqNYX) and tours and day trips on [Klook](https://kalmykovgroup.com/go/tp/klook/lyyMwM9o)
+- **Luggage.** If you arrive before check-in time or leave after check-out, you can store bags near your hotel with [Radical Storage](https://kalmykovgroup.com/go/tp/radicalstorage/pXSE2KQv) instead of carrying them around
 
 ## Flight delayed or cancelled?
 
-If your flight to or from Barcelona arrived more than 3 hours late or was cancelled at short notice, EU rules (Regulation 261/2004) may entitle you to compensation of €250–600 per passenger, depending on the distance — unless the airline can prove extraordinary circumstances. How it works is explained in [Flight delay compensation in Spain](/en/guides/flight-delay-compensation-spain). You can check your flight in a couple of minutes on [Compensair](https://compensair.tpk.ro/yNP2m9JU).
+If your flight to or from Barcelona arrived more than 3 hours late or was cancelled at short notice, EU rules (Regulation 261/2004) may entitle you to compensation of €250–600 per passenger, depending on the distance — unless the airline can prove extraordinary circumstances. How it works is explained in [Flight delay compensation in Spain](/en/guides/flight-delay-compensation-spain). You can check your flight in a couple of minutes on [Compensair](https://kalmykovgroup.com/go/tp/compensair/yNP2m9JU).
 
 ## Common mistakes
 
