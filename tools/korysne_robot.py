@@ -91,6 +91,24 @@ date: {day}
 ===КОНЕЦ==="""
 
 
+
+def s_proverkoi(system, user, proverka, tries=3, model=None, poiskov=6, max_tokens=20000):
+    """Как в novosti_robot, но с большим лимитом вывода (статья UA+RU не влезает в 8000 токенов)."""
+    otvet, _ = nr.claude(system, [{"role": "user", "content": user}], model=model, poiskov=poiskov,
+                         search=poiskov > 0, max_tokens=max_tokens)
+    for i in range(tries):
+        ok, otchet = proverka(otvet)
+        if ok:
+            return otvet, True
+        nr.log(f"  проверка {i + 1}: СТОП\n{otchet}")
+        if i == tries - 1:
+            break
+        pravka = ("Вот твой готовый ответ:\n\n" + otvet + "\n\nПроверка нашла ошибки. Исправь их, сохрани смысл, факты, "
+                  "ссылки и формат целиком (строки-ключи и блоки ===…=== как раньше). Пришли ответ целиком, от начала до ===КОНЕЦ===.\n\n"
+                  + otchet)
+        otvet, _ = nr.claude(system, [{"role": "user", "content": pravka}], search=False, model=model, max_tokens=max_tokens)
+    return otvet, False
+
 def spisok_statej():
     out = []
     for f in sorted(SRC.glob("*.md")):
@@ -195,7 +213,7 @@ def main():
             "опт, злотий, як обміняти великі суми, долар старого зразка). В статье про поездку ОБЯЗАТЕЛЬНО перелёты (Aviasales) "
             "+ аренда авто (GetRentacar или Economybookings) + 1–3 сервиса по теме. Сначала найди свежие цифры поиском.\n\n"
             + FORMAT.format(day=day))
-    otvet, ok = nr.s_proverkoi(SYSTEM, user, proverka, tries=3, model=nr.MODEL, poiskov=8)
+    otvet, ok = s_proverkoi(SYSTEM, user, proverka, tries=3, model=nr.MODEL, poiskov=8)
     slug, fajl = razobrat(otvet)
     if not ok or not fajl:
         zapisat_zhurnal(f"НЕ ВЫШЛА: проверка не пройдена за 3 попытки ({(slug or '?')})")
