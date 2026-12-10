@@ -1,0 +1,36 @@
+// /go/tp/<поддомен>/<код>?erid=… — партнёрские ссылки Travelpayouts без домена tpk.ro (10.12.2026).
+// Зачем: антивирус Avast (и AVG) внёс короткий домен Travelpayouts *.tpk.ro в чёрный список — у посетителей
+// с этим антивирусом кнопки «Отели», «Трансфер», eSIM и др. открывали страницу блокировки, и мы теряли переходы.
+// Здесь сервер сам открывает короткую ссылку, берёт адрес, куда она ведёт (полная ссылка tp.media/r?… с нашим
+// marker 809770 и проектом), и отправляет человека туда. Клик и бронь засчитываются Travelpayouts как обычно.
+// Ответ tp.media запоминаем на 7 дней. Если что-то пошло не так — ведём на исходную короткую ссылку.
+export async function onRequestGet({ params, request }) {
+  const p = Array.isArray(params.path) ? params.path : String(params.path || '').split('/');
+  const sub = (p[0] || '').toLowerCase(), code = p[1] || '';
+  if (!/^[a-z0-9-]{1,40}$/.test(sub) || !/^[A-Za-z0-9]{3,24}$/.test(code)) return new Response('Not found', { status: 404 });
+  const erid = new URL(request.url).searchParams.get('erid') || '';
+  const short = `https://${sub === '_' ? '' : sub + '.'}tpk.ro/${code}` + (/^[A-Za-z0-9]{4,30}$/.test(erid) ? `?erid=${erid}` : '');
+  const cache = caches.default;
+  const key = new Request(`https://kalmykovgroup.com/__tpcache/${sub}/${code}/${erid}`);
+  const hit = await cache.match(key);
+  if (hit) { const loc = await hit.text(); if (loc) return go(loc); }
+  let loc = '', url = short;
+  try {
+    for (let i = 0; i < 3; i++) {
+      const r = await fetch(url, { redirect: 'manual', headers: { 'User-Agent': request.headers.get('User-Agent') || 'Mozilla/5.0' } });
+      const l = r.headers.get('Location');
+      if (!l) break;
+      url = new URL(l, url).toString();
+      if (!/(^|\.)tpk\.ro$/i.test(new URL(url).hostname)) { loc = url; break; }
+    }
+  } catch (e) { /* ниже — запасной вариант */ }
+  if (!loc) return go(short);
+  if (/^https:\/\/tp\.media\//.test(loc)) {
+    await cache.put(key, new Response(loc, { headers: { 'Cache-Control': 'max-age=604800' } }));
+  }
+  return go(loc);
+}
+
+function go(loc) {
+  return new Response(null, { status: 302, headers: { Location: loc, 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' } });
+}

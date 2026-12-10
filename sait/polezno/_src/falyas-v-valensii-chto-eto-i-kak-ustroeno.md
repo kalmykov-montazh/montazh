@@ -113,7 +113,7 @@ alt_es: que-son-las-fallas-de-valencia
 - Масклета с трибуны или балкона на площади Ayuntamiento: места продают заранее, цены у каждого организатора свои
 - Трибуны вдоль офренды: часть мест продаёт мэрия
 - Выставка нинотов: несколько евро за вход
-- Экскурсии по фальям с гидом: удобно, если хочется понять сатиру и историю каждой фигуры, их бронируют через [Tripster](https://tripster.tpk.ro/tejFlUxc?erid=2Vtzqw2eQ1M) на русском или [GetYourGuide](https://getyourguide.tpk.ro/uFPhTm0U?erid=2VtzqwNw26b)
+- Экскурсии по фальям с гидом: удобно, если хочется понять сатиру и историю каждой фигуры, их бронируют через [Tripster](https://kalmykovgroup.com/go/tp/tripster/tejFlUxc?erid=2Vtzqw2eQ1M) на русском или [GetYourGuide](https://kalmykovgroup.com/go/tp/getyourguide/uFPhTm0U?erid=2VtzqwNw26b)
 
 Самые известные фальи Специальной секции стоят в старом центре и в районах Ruzafa, Ensanche и Campanar. Маршрут на 3–4 часа пешком покрывает большую часть сильных монументов.
 
@@ -122,11 +122,11 @@ alt_es: que-son-las-fallas-de-valencia
 Фальяс это самый загруженный момент года в Валенсии. Город принимает огромный поток туристов, отели дорожают и разбираются заранее.
 
 1. Решите, какие дни нужны. Если хочется увидеть всё, приезжайте к вечеру 15 марта и уезжайте 20-го. Только кремá: 18–20 марта.
-2. Бронируйте жильё как можно раньше, лучше с бесплатной отменой. Сравнить отели и апартаменты удобно на [Trip.com](https://trip.tpk.ro/uSJdIAwK?erid=2Vtzqwjgr3R). Какой район выбрать и сколько стоит ночь, разобрали в гайде [где жить на Фальяс 2027](/polezno/gde-zhit-na-falyas-v-valensii).
-3. Купите билеты на самолёт заранее, в марте Валенсия популярна. Цены по датам видно на [Aviasales](https://aviasales.tpk.ro/Y9TqwkLa?erid=2VtzqvviSsy).
-4. Продумайте дорогу из аэропорта. Метро работает, но в дни праздника там толпы. С чемоданами спокойнее трансфер с фиксированной ценой через [Kiwitaxi](https://kiwitaxi.tpk.ro/MxN3zjHJ?erid=2VtzqvZxcw9), подробно в гайде [как добраться из аэропорта Валенсии в центр](/polezno/kak-dobratsya-iz-aeroporta-valensii-v-tsentr).
+2. Бронируйте жильё как можно раньше, лучше с бесплатной отменой. Сравнить отели и апартаменты удобно на [Trip.com](https://kalmykovgroup.com/go/tp/trip/uSJdIAwK?erid=2Vtzqwjgr3R). Какой район выбрать и сколько стоит ночь, разобрали в гайде [где жить на Фальяс 2027](/polezno/gde-zhit-na-falyas-v-valensii).
+3. Купите билеты на самолёт заранее, в марте Валенсия популярна. Цены по датам видно на [Aviasales](https://kalmykovgroup.com/go/tp/aviasales/Y9TqwkLa?erid=2VtzqvviSsy).
+4. Продумайте дорогу из аэропорта. Метро работает, но в дни праздника там толпы. С чемоданами спокойнее трансфер с фиксированной ценой через [Kiwitaxi](https://kalmykovgroup.com/go/tp/kiwitaxi/MxN3zjHJ?erid=2VtzqvZxcw9), подробно в гайде [как добраться из аэропорта Валенсии в центр](/polezno/kak-dobratsya-iz-aeroporta-valensii-v-tsentr).
 5. Интернет нужен с первой минуты: карты, программа, связь со своими в толпе. eSIM ставится до вылета, у [Simbye](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3169689&clickref=ru-fallas-gayd&ued=https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV%3Fredirect%3D%2Fru) по промокоду KALMYKOV скидка 15%. Сравнение тарифов в статье [какую eSIM взять в Испанию](/polezno/kakuyu-esim-vzyat-v-ispaniyu).
-6. Если заселение позже, а выезд вечером после кремá, чемоданы удобно оставить в камере хранения [Radical Storage](https://radicalstorage.tpk.ro/fQvALFGI?erid=2VtzqvuETbd). Где они есть у вокзалов и в центре, мы разобрали в гайде [камеры хранения в Валенсии](/polezno/kamery-hraneniya-v-valensii).
+6. Если заселение позже, а выезд вечером после кремá, чемоданы удобно оставить в камере хранения [Radical Storage](https://kalmykovgroup.com/go/tp/radicalstorage/fQvALFGI?erid=2VtzqvuETbd). Где они есть у вокзалов и в центре, мы разобрали в гайде [камеры хранения в Валенсии](/polezno/kamery-hraneniya-v-valensii).
 
 ## Машина на Фальяс: брать или нет
 

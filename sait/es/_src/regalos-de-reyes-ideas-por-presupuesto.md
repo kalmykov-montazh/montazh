@@ -65,7 +65,7 @@ Una tarjeta regalo de una tienda es un regalo totalmente normal para un adulto.
 - **Un regalo a domicilio.** En Vez de Flores manda a casa packs en lugar de un ramo (dulces, vino, cosmética) a cualquier punto de España: [regalos con envío a domicilio](https://addrevenue.io/t?a=988661&c=3472925)
 - **Un curso.** Un mes de inglés online con Talkual ([inglés online](https://addrevenue.io/t?a=987553&c=3472925)). Para un peque o un adolescente, un regalo para el verano como un [campamento de español en Valencia](/es/guias/campamento-de-verano-espanol-valencia-ninos-adolescentes)
 - **Auriculares, un altavoz inteligente o un lector de libros**: [tecnología en Amazon](https://www.amazon.es/s?k=regalos+tecnologia&tag=kalmykovgroup-21)
-- **Un viaje.** Un fin de semana en otra ciudad o los billetes para ver a la familia. Compara [vuelos en Aviasales](https://www.aviasales.com/?marker=809770.es&locale=es&currency=eur) y hoteles en [Trip.com](https://trip.tpk.ro/uSJdIAwK?erid=2Vtzqwjgr3R)
+- **Un viaje.** Un fin de semana en otra ciudad o los billetes para ver a la familia. Compara [vuelos en Aviasales](https://www.aviasales.com/?marker=809770.es&locale=es&currency=eur) y hoteles en [Trip.com](https://kalmykovgroup.com/go/tp/trip/uSJdIAwK?erid=2Vtzqwjgr3R)
 
 > Las experiencias y las tarjetas regalo te salvan cuando la persona vive en otra ciudad. Se envían por correo y la fecha la elige ella
 

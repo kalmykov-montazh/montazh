@@ -114,7 +114,7 @@ Almost the whole festival is free. The fallas stand in the streets, the offering
 - A grandstand seat or balcony for the mascletà in Plaza del Ayuntamiento, sold in advance by various organisers
 - Grandstands along the flower offering route, partly sold by the city council
 - The ninot exhibition, a few euros
-- Guided Fallas walks, useful if you want the satire and history of each monument explained. You can book them on [GetYourGuide](https://getyourguide.tpk.ro/NcNMhyj4) or [Viator](https://viator.tpk.ro/UFudzZpf)
+- Guided Fallas walks, useful if you want the satire and history of each monument explained. You can book them on [GetYourGuide](https://kalmykovgroup.com/go/tp/getyourguide/NcNMhyj4) or [Viator](https://kalmykovgroup.com/go/tp/viator/UFudzZpf)
 
 The best-known Special Section fallas stand in the old town and the Ruzafa, Ensanche and Campanar neighbourhoods. A 3–4 hour walk covers most of the strongest monuments.
 
@@ -123,11 +123,11 @@ The best-known Special Section fallas stand in the old town and the Ruzafa, Ensa
 Fallas is the busiest time of the year in Valencia. Hotels get expensive and sell out early.
 
 1. Choose your days. To see everything, arrive by the evening of 15 March and leave on the 20th. For the Cremà only: 18–20 March.
-2. Book accommodation as early as possible, ideally with free cancellation. [Booking.com](https://booking.tpk.ro/vxhWYW6W) and [Trip.com](https://trip.tpk.ro/Tx49R9gG) are easy places to compare hotels and apartments. Which area to choose, with real prices, is in [where to stay for Las Fallas 2027](/en/guides/where-to-stay-las-fallas-valencia).
+2. Book accommodation as early as possible, ideally with free cancellation. [Booking.com](https://kalmykovgroup.com/go/tp/booking/vxhWYW6W) and [Trip.com](https://kalmykovgroup.com/go/tp/trip/Tx49R9gG) are easy places to compare hotels and apartments. Which area to choose, with real prices, is in [where to stay for Las Fallas 2027](/en/guides/where-to-stay-las-fallas-valencia).
 3. Buy flights early; Valencia is popular in March. Compare dates and airlines on [Aviasales](https://www.aviasales.com/?marker=809770.en&locale=en&currency=eur).
-4. Plan your airport transfer. The metro runs, but it is packed during the festival. With suitcases, a fixed-price transfer through [Kiwitaxi](https://kiwitaxi.tpk.ro/11m18X2U) is more relaxed; all options are in our guide [Valencia Airport to the city centre](/en/guides/valencia-airport-to-city-centre).
-5. Get mobile data before you land: maps, the programme and finding your friends in the crowd all need it. An eSIM installs before you fly; [Yesim](https://yesim.tpk.ro/ryGZk5gU) has 20% off until 28 Feb 2027, and [Simbye](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3169689&clickref=en-fallas-guide&ued=https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV) gives 15% off with the code KALMYKOV. See [the best eSIM for Spain](/en/guides/best-esim-for-spain) for a comparison.
-6. If check-in is late or you leave after the Cremà, store your bags with [Radical Storage](https://radicalstorage.tpk.ro/pXSE2KQv). Our guide to [luggage storage in Valencia](/en/guides/luggage-storage-valencia) shows where to find them near the stations and the old town.
+4. Plan your airport transfer. The metro runs, but it is packed during the festival. With suitcases, a fixed-price transfer through [Kiwitaxi](https://kalmykovgroup.com/go/tp/kiwitaxi/11m18X2U) is more relaxed; all options are in our guide [Valencia Airport to the city centre](/en/guides/valencia-airport-to-city-centre).
+5. Get mobile data before you land: maps, the programme and finding your friends in the crowd all need it. An eSIM installs before you fly; [Yesim](https://kalmykovgroup.com/go/tp/yesim/ryGZk5gU) has 20% off until 28 Feb 2027, and [Simbye](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3169689&clickref=en-fallas-guide&ued=https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV) gives 15% off with the code KALMYKOV. See [the best eSIM for Spain](/en/guides/best-esim-for-spain) for a comparison.
+6. If check-in is late or you leave after the Cremà, store your bags with [Radical Storage](https://kalmykovgroup.com/go/tp/radicalstorage/pXSE2KQv). Our guide to [luggage storage in Valencia](/en/guides/luggage-storage-valencia) shows where to find them near the stations and the old town.
 
 ## Should you rent a car for Fallas?
 

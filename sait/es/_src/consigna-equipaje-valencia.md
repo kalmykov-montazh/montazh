@@ -31,7 +31,7 @@ Valencia tiene dos estaciones principales, una al lado de la otra, y la gente la
 
 **València Joaquín Sorolla** es la estación de alta velocidad: de aquí salen los AVE, Iryo y Ouigo a Madrid, Barcelona y Andalucía. **No tiene consigna oficial dentro**. Lo dice la guía de viajes en tren Seat61 y lo confirma la propia Ouigo en su página sobre Valencia (junio de 2026). A 2–5 minutos a pie hay taquillas privadas y puntos de consigna, por ejemplo en la calle San Vicente Mártir y en la calle Maestro Sosa.
 
-**València Nord** es la estación antigua y preciosa del centro, junto a la plaza del Ayuntamiento. De aquí salen los trenes de Cercanías y regionales. Según Seat61, tampoco tiene taquillas. Pero alrededor hay decenas de puntos de consigna: solo [Radical Storage](https://radicalstorage.tpk.ro/HnXUo3lB) tiene varias direcciones cerca de Nord por unos **3,40 € por maleta al día**.
+**València Nord** es la estación antigua y preciosa del centro, junto a la plaza del Ayuntamiento. De aquí salen los trenes de Cercanías y regionales. Según Seat61, tampoco tiene taquillas. Pero alrededor hay decenas de puntos de consigna: solo [Radical Storage](https://kalmykovgroup.com/go/tp/radicalstorage/HnXUo3lB) tiene varias direcciones cerca de Nord por unos **3,40 € por maleta al día**.
 
 Entre las dos estaciones hay unos 10 minutos a pie. Mira primero tu billete y deja las maletas junto a la estación de la que realmente sales.
 
@@ -45,7 +45,7 @@ Qué hacer:
 
 1. Si tu vuelo sale por la noche, deja las maletas en la ciudad: cerca de una estación o de la línea de metro que vas a tomar al aeropuerto. Las líneas 3 y 5 del metro van directas del aeropuerto al centro
 2. Recoge las maletas con tiempo. En metro desde el centro son unos 25 minutos
-3. Si llevas mucho equipaje o vas con niños, un traslado reservado es más cómodo: el coche te recoge en el mismo punto de consigna. Los traslados a precio fijo se reservan fácil en [Kiwitaxi](https://kiwitaxi.tpk.ro/4SiOYekY)
+3. Si llevas mucho equipaje o vas con niños, un traslado reservado es más cómodo: el coche te recoge en el mismo punto de consigna. Los traslados a precio fijo se reservan fácil en [Kiwitaxi](https://kalmykovgroup.com/go/tp/kiwitaxi/4SiOYekY)
 
 Todas las opciones comparadas en nuestra guía [cómo ir del aeropuerto de Valencia al centro](/es/guias/aeropuerto-de-valencia-al-centro).
 
@@ -88,7 +88,7 @@ Con una maleta normal y una mochila, el punto de consigna sale más barato y es 
 
 ## Cómo funciona, paso a paso
 
-Con [Radical Storage](https://radicalstorage.tpk.ro/HnXUo3lB), la red más grande en Valencia (más de 100 puntos), como ejemplo:
+Con [Radical Storage](https://kalmykovgroup.com/go/tp/radicalstorage/HnXUo3lB), la red más grande en Valencia (más de 100 puntos), como ejemplo:
 
 1. Abres el mapa de Valencia en la web o la app y eliges un punto cerca de tu estación, tu alojamiento o donde vayas a terminar el día
 2. Miras el **horario**, las opiniones y las fotos de la entrada. Importan más que el precio
@@ -127,12 +127,12 @@ Qué hacer:
 3. **Olvidar la pausa de mediodía.** Muchos locales cierran una hora o así hacia las 14:00
 4. **Dejar lo importante en la maleta.** Pasaporte, tarjetas, medicinas, cargadores y lo de valor, contigo
 5. **No hacer fotos de la maleta.** Haz un par antes de entregarla: ayuda si algo sale mal
-6. **Quedarte sin datos.** La confirmación y la dirección están en el móvil. Si vienes de fuera de la UE, instala una eSIM antes de volar: [Yesim](https://yesim.tpk.ro/laKWgO1o) se activa en un par de minutos. Compara opciones en [qué eSIM comprar para España](/es/guias/que-esim-comprar-para-espana)
+6. **Quedarte sin datos.** La confirmación y la dirección están en el móvil. Si vienes de fuera de la UE, instala una eSIM antes de volar: [Yesim](https://kalmykovgroup.com/go/tp/yesim/laKWgO1o) se activa en un par de minutos. Compara opciones en [qué eSIM comprar para España](/es/guias/que-esim-comprar-para-espana)
 7. **No preguntar en el hotel.** Muchos hoteles guardan gratis las maletas de sus huéspedes antes de la entrada y después de la salida. En pisos turísticos depende: pregunta al anfitrión
 
 ## Cómo aprovechar un día sin maletas
 
-Con el equipaje guardado, una tarde libre en Valencia da para mucho: el centro a pie, el jardín del Turia, la playa o una excursión corta. Un paseo en barca con paella en la Albufera encaja perfecto en medio día — mira [paseo en barca y paella en la Albufera](/es/guias/albufera-paseo-en-barca-y-paella-desde-valencia) — o busca tours con cancelación gratuita en [GetYourGuide](https://getyourguide.tpk.ro/Aois9paS). ¿Sigues en tren? Compara rutas en [Valencia, Madrid y Barcelona en tren, bus o coche](/es/guias/valencia-madrid-barcelona-tren-autobus-coche).
+Con el equipaje guardado, una tarde libre en Valencia da para mucho: el centro a pie, el jardín del Turia, la playa o una excursión corta. Un paseo en barca con paella en la Albufera encaja perfecto en medio día — mira [paseo en barca y paella en la Albufera](/es/guias/albufera-paseo-en-barca-y-paella-desde-valencia) — o busca tours con cancelación gratuita en [GetYourGuide](https://kalmykovgroup.com/go/tp/getyourguide/Aois9paS). ¿Sigues en tren? Compara rutas en [Valencia, Madrid y Barcelona en tren, bus o coche](/es/guias/valencia-madrid-barcelona-tren-autobus-coche).
 
 ## Preguntas frecuentes
 

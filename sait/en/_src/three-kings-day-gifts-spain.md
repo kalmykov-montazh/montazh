@@ -65,7 +65,7 @@ A gift card for a shop is a perfectly normal present for an adult.
 - **Flowers or a gift delivered to the door.** En Vez de Flores sends gift sets instead of a bouquet (sweets, wine, cosmetics) anywhere in Spain: [gifts with home delivery](https://addrevenue.io/t?a=988661&c=3472925)
 - **A course.** A month of online English lessons with Talkual ([English online](https://addrevenue.io/t?a=987553&c=3472925)) or Spanish classes at a local school. For a child, a summer present such as a [Spanish summer camp in Valencia](/en/guides/spanish-summer-camp-valencia-kids-teens)
 - **Headphones, a smart speaker or an e-reader**: [tech gifts on Amazon](https://www.amazon.es/s?k=regalos+tecnologia&tag=kalmykovgroup-21)
-- **A trip.** A weekend in another city or flights home to see family. Compare [flights on Aviasales](https://www.aviasales.com/?marker=809770.en&locale=en&currency=eur) and hotels on [Trip.com](https://trip.tpk.ro/uSJdIAwK?erid=2Vtzqwjgr3R)
+- **A trip.** A weekend in another city or flights home to see family. Compare [flights on Aviasales](https://www.aviasales.com/?marker=809770.en&locale=en&currency=eur) and hotels on [Trip.com](https://kalmykovgroup.com/go/tp/trip/uSJdIAwK?erid=2Vtzqwjgr3R)
 
 > Experience gifts and gift cards are lifesavers when the person lives in another city. Send it by email and they choose the date
 

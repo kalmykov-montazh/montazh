@@ -30,7 +30,7 @@ Valencia has two main stations next to each other, and travellers mix them up al
 
 **València Joaquín Sorolla** is the high-speed station: AVE, Iryo and Ouigo trains to Madrid, Barcelona and Andalusia leave from here. There are **no official left-luggage lockers inside the station**. Seat61, the rail travel guide, says so, and train operator Ouigo confirms it on its own Valencia page (June 2026). Several private locker shops and storage points are a 2–5 minute walk away, for example on Carrer de Sant Vicent Màrtir and Carrer del Mestre Sosa.
 
-**València Nord** is the beautiful old station in the centre, next to Plaça de l'Ajuntament. Regional and commuter trains run from here. According to Seat61 there are no lockers on the station either. But the streets around it are full of storage points: [Radical Storage](https://radicalstorage.tpk.ro/pXSE2KQv) alone lists several addresses near Nord at about **€3.40 per bag per day**.
+**València Nord** is the beautiful old station in the centre, next to Plaça de l'Ajuntament. Regional and commuter trains run from here. According to Seat61 there are no lockers on the station either. But the streets around it are full of storage points: [Radical Storage](https://kalmykovgroup.com/go/tp/radicalstorage/pXSE2KQv) alone lists several addresses near Nord at about **€3.40 per bag per day**.
 
 The two stations are about a 10-minute walk apart. Check your ticket first and store your bags near the station you'll actually leave from.
 
@@ -44,7 +44,7 @@ What to do instead:
 
 1. If your flight is in the evening, leave your bags in the city — near a station or near the metro line you'll take to the airport. Metro lines 3 and 5 run straight from the airport to the centre
 2. Collect your bags with time to spare. The metro from the centre takes about 25 minutes
-3. With lots of luggage or kids, a pre-booked transfer is simpler: the car can pick you up right at the storage point. Fixed-price transfers are easy to book in advance on [Kiwitaxi](https://kiwitaxi.tpk.ro/11m18X2U)
+3. With lots of luggage or kids, a pre-booked transfer is simpler: the car can pick you up right at the storage point. Fixed-price transfers are easy to book in advance on [Kiwitaxi](https://kalmykovgroup.com/go/tp/kiwitaxi/11m18X2U)
 
 Every option for the ride is compared in our guide [Valencia Airport to the city centre](/en/guides/valencia-airport-to-city-centre).
 
@@ -87,7 +87,7 @@ With a normal suitcase and a backpack, a storage point is cheaper and easier. If
 
 ## How it works, step by step
 
-Using [Radical Storage](https://radicalstorage.tpk.ro/pXSE2KQv), the biggest network in Valencia (100+ locations), as the example:
+Using [Radical Storage](https://kalmykovgroup.com/go/tp/radicalstorage/pXSE2KQv), the biggest network in Valencia (100+ locations), as the example:
 
 1. Open the Valencia map on the website or app and pick a point near your station, accommodation or wherever you'll finish the day
 2. Check the **opening hours**, reviews and entrance photos. These matter more than the price
@@ -126,12 +126,12 @@ What to do:
 3. **Forgetting the lunch break.** Many points close for an hour or so around 2 pm
 4. **Leaving valuables in the suitcase.** Passport, cards, medication, chargers and anything precious stay with you
 5. **No photos of your bag.** Take a couple before drop-off — it helps if anything goes wrong
-6. **No mobile data.** Your confirmation and the address are on your phone. Set up an eSIM before you fly: [Yesim](https://yesim.tpk.ro/ryGZk5gU) takes a couple of minutes to install. Compare options in [best eSIM for Spain](/en/guides/best-esim-for-spain)
+6. **No mobile data.** Your confirmation and the address are on your phone. Set up an eSIM before you fly: [Yesim](https://kalmykovgroup.com/go/tp/yesim/ryGZk5gU) takes a couple of minutes to install. Compare options in [best eSIM for Spain](/en/guides/best-esim-for-spain)
 7. **Not asking your hotel.** Many hotels hold guests' bags for free before check-in and after check-out. Holiday apartments vary — ask the host
 
 ## Making the most of a day without bags
 
-Once your bags are stored, a free afternoon in Valencia is easy to fill: the Old Town on foot, the Turia gardens, the beach, or a short tour. A boat ride and paella in the Albufera fits perfectly into half a day — see [Albufera boat trip and paella from Valencia](/en/guides/albufera-boat-trip-and-paella-from-valencia), or browse tours with free cancellation on [GetYourGuide](https://getyourguide.tpk.ro/NcNMhyj4). Travelling on by train? Compare routes in [Valencia–Madrid–Barcelona by train, bus or car](/en/guides/valencia-madrid-barcelona-train-bus-car).
+Once your bags are stored, a free afternoon in Valencia is easy to fill: the Old Town on foot, the Turia gardens, the beach, or a short tour. A boat ride and paella in the Albufera fits perfectly into half a day — see [Albufera boat trip and paella from Valencia](/en/guides/albufera-boat-trip-and-paella-from-valencia), or browse tours with free cancellation on [GetYourGuide](https://kalmykovgroup.com/go/tp/getyourguide/NcNMhyj4). Travelling on by train? Compare routes in [Valencia–Madrid–Barcelona by train, bus or car](/en/guides/valencia-madrid-barcelona-train-bus-car).
 
 ## FAQ
 

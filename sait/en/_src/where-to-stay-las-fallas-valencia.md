@@ -47,7 +47,7 @@ As early as you can, and here is why.
 2. Skyscanner notes that the best-located hotels fill up before Christmas.
 3. A week before the 2026 festival the city's hotels were 67% booked, and final occupancy in 2025 reached **75%** (Europa Press, March 2026). The fullest night is 18 to 19 March, forecast at almost 77% in 2026.
 
-The safe way to do it: book a room with free cancellation now, and if you find something better in January, cancel. You can compare hotels and apartments with flexible rates on [Booking.com](https://booking.tpk.ro/NT81xF6A) and [Trip.com](https://trip.tpk.ro/Tx49R9gG), which show the total for all nights and the cancellation terms upfront.
+The safe way to do it: book a room with free cancellation now, and if you find something better in January, cancel. You can compare hotels and apartments with flexible rates on [Booking.com](https://kalmykovgroup.com/go/tp/booking/NT81xF6A) and [Trip.com](https://kalmykovgroup.com/go/tp/trip/Tx49R9gG), which show the total for all nights and the cancellation terms upfront.
 
 ## Old Town (Ciutat Vella): everything on your doorstep, but loud and pricey
 
@@ -170,7 +170,7 @@ What happened in 2026:
 
 So the simple rule is this: stay either within walking distance of the centre, or within ten minutes' walk of a metro station.
 
-Flying into Valencia Airport, metro lines 3 and 5 take you to the centre in about 20–25 minutes. During the festival the metro is packed and hard with suitcases, so many visitors book a fixed-price transfer with [Kiwitaxi](https://kiwitaxi.tpk.ro/11m18X2U). Every option is in our guide [Valencia Airport to the city centre](/en/guides/valencia-airport-to-city-centre).
+Flying into Valencia Airport, metro lines 3 and 5 take you to the centre in about 20–25 minutes. During the festival the metro is packed and hard with suitcases, so many visitors book a fixed-price transfer with [Kiwitaxi](https://kalmykovgroup.com/go/tp/kiwitaxi/11m18X2U). Every option is in our guide [Valencia Airport to the city centre](/en/guides/valencia-airport-to-city-centre).
 
 ## Coming by car
 
@@ -182,9 +182,9 @@ If you want a car to explore the coast after the festival, compare every rental 
 
 A classic Fallas problem: you land in the morning but check-in is at 3 pm. Or you check out at 11 am and the Cremà starts at 8 pm. Nobody wants to drag a suitcase through the crowds.
 
-Hotels usually keep your bags. With flats it is harder, which is where luggage storage in shops and cafés near the stations and in the centre helps, bookable through [Radical Storage](https://radicalstorage.tpk.ro/pXSE2KQv). Locations and prices are in our guide [luggage storage in Valencia](/en/guides/luggage-storage-valencia).
+Hotels usually keep your bags. With flats it is harder, which is where luggage storage in shops and cafés near the stations and in the centre helps, bookable through [Radical Storage](https://kalmykovgroup.com/go/tp/radicalstorage/pXSE2KQv). Locations and prices are in our guide [luggage storage in Valencia](/en/guides/luggage-storage-valencia).
 
-You will also want mobile data from the minute you land: maps, your address, staying in touch with your group in the crowd. An eSIM can be installed before you fly; [Yesim](https://yesim.tpk.ro/ryGZk5gU) has 20% off until 28 February 2027. A full comparison is in [best eSIM for Spain](/en/guides/best-esim-for-spain).
+You will also want mobile data from the minute you land: maps, your address, staying in touch with your group in the crowd. An eSIM can be installed before you fly; [Yesim](https://kalmykovgroup.com/go/tp/yesim/ryGZk5gU) has 20% off until 28 February 2027. A full comparison is in [best eSIM for Spain](/en/guides/best-esim-for-spain).
 
 ## Common mistakes when booking for Las Fallas
 

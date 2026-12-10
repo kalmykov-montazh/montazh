@@ -107,7 +107,7 @@ Vale la pena cuando:
 - vas con niños, cochecito, mucho equipaje o movilidad reducida
 - sales de Barcelona: Sitges, Salou, Girona o la Costa Brava
 
-En Barcelona los precios suelen empezar en unos 40–50 € por coche al centro. Puedes comparar traslados a precio fijo en [Kiwitaxi](https://kiwitaxi.tpk.ro/4SiOYekY): el precio incluye la espera y el seguimiento del vuelo, así que si tu avión se retrasa el conductor te espera igual.
+En Barcelona los precios suelen empezar en unos 40–50 € por coche al centro. Puedes comparar traslados a precio fijo en [Kiwitaxi](https://kalmykovgroup.com/go/tp/kiwitaxi/4SiOYekY): el precio incluye la espera y el seguimiento del vuelo, así que si tu avión se retrasa el conductor te espera igual.
 
 ## Alquilar coche en el aeropuerto de Barcelona
 
@@ -117,15 +117,15 @@ Todas las grandes empresas de alquiler están en el aeropuerto. Puedes compararl
 
 ## Antes de aterrizar: internet, entradas, maletas
 
-- **Datos móviles.** Para pedir un taxi, buscar la parada del Aerobús o mostrar tu billete necesitas internet desde que aterrizas. Una eSIM instalada en casa funciona desde la puerta del avión y te evita el roaming de tu operador, por ejemplo [Airalo](https://airalo.tpk.ro/TzviVL3v) o [Yesim](https://yesim.tpk.ro/yAGmI4AL). Cuál elegir: [Qué eSIM comprar para España](/es/guias/que-esim-comprar-para-espana)
-- **Sagrada Família, Park Güell y museos.** Las entradas se agotan con días de antelación, sobre todo en temporada alta. Entradas con hora en [Tiqets](https://tiqets.tpk.ro/tfxg5YNN) y tours y excursiones en [Klook](https://klook.tpk.ro/ft6zyxhP)
-- **Maletas.** Si llegas antes del check-in o sales después del check-out, puedes dejar las maletas cerca del hotel con [Radical Storage](https://radicalstorage.tpk.ro/HnXUo3lB) en vez de cargarlas todo el día
+- **Datos móviles.** Para pedir un taxi, buscar la parada del Aerobús o mostrar tu billete necesitas internet desde que aterrizas. Una eSIM instalada en casa funciona desde la puerta del avión y te evita el roaming de tu operador, por ejemplo [Airalo](https://kalmykovgroup.com/go/tp/airalo/TzviVL3v) o [Yesim](https://kalmykovgroup.com/go/tp/yesim/yAGmI4AL). Cuál elegir: [Qué eSIM comprar para España](/es/guias/que-esim-comprar-para-espana)
+- **Sagrada Família, Park Güell y museos.** Las entradas se agotan con días de antelación, sobre todo en temporada alta. Entradas con hora en [Tiqets](https://kalmykovgroup.com/go/tp/tiqets/tfxg5YNN) y tours y excursiones en [Klook](https://kalmykovgroup.com/go/tp/klook/ft6zyxhP)
+- **Maletas.** Si llegas antes del check-in o sales después del check-out, puedes dejar las maletas cerca del hotel con [Radical Storage](https://kalmykovgroup.com/go/tp/radicalstorage/HnXUo3lB) en vez de cargarlas todo el día
 
 Si todavía no tienes el vuelo, en [Vuelos baratos de Latinoamérica a España](/es/guias/vuelos-baratos-latinoamerica-espana) explicamos cómo buscar, y en [Primeros pasos al llegar a España](/es/guias/primeros-pasos-al-llegar-a-espana) qué hacer la primera semana.
 
 ## ¿Vuelo retrasado o cancelado?
 
-Si tu vuelo a o desde Barcelona llegó con más de 3 horas de retraso o se canceló con poco aviso, las normas europeas (Reglamento 261/2004) pueden darte derecho a una compensación de 250–600 € por pasajero según la distancia, salvo que la aerolínea demuestre circunstancias extraordinarias. Lo explicamos en [Vuelo retrasado: indemnización de hasta 600 €](/es/guias/vuelo-retrasado-indemnizacion-600-euros). Puedes revisar tu vuelo en un par de minutos en [Compensair](https://compensair.tpk.ro/2RyQeKBg).
+Si tu vuelo a o desde Barcelona llegó con más de 3 horas de retraso o se canceló con poco aviso, las normas europeas (Reglamento 261/2004) pueden darte derecho a una compensación de 250–600 € por pasajero según la distancia, salvo que la aerolínea demuestre circunstancias extraordinarias. Lo explicamos en [Vuelo retrasado: indemnización de hasta 600 €](/es/guias/vuelo-retrasado-indemnizacion-600-euros). Puedes revisar tu vuelo en un par de minutos en [Compensair](https://kalmykovgroup.com/go/tp/compensair/2RyQeKBg).
 
 ## Errores frecuentes
 

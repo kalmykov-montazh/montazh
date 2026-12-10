@@ -28,8 +28,8 @@ tema: Транспорт
 Удобнее всего сравнивать сразу все прокаты в одном месте и смотреть условия каждого:
 
 - [DiscoverCars](https://www.discovercars.com/?a_aid=kalmykovgroup) — сотни прокатов по всему миру, в условиях каждой брони видно, принимают ли дебетовую карту
-- [Economybookings](https://economybookings.tpk.ro/P0O35S8l) — сравнение прокатов в аэропортах и городах Испании и всего мира
-- [QEEQ](https://qeeq.tpk.ro/0lb2IDVw?erid=2VtzqvpnVkb) — ещё один сравнитель, часто дешевле на длинные сроки
+- [Economybookings](https://kalmykovgroup.com/go/tp/economybookings/P0O35S8l) — сравнение прокатов в аэропортах и городах Испании и всего мира
+- [QEEQ](https://kalmykovgroup.com/go/tp/qeeq/0lb2IDVw?erid=2VtzqvpnVkb) — ещё один сравнитель, часто дешевле на длинные сроки
 
 ## Что ещё учесть
 

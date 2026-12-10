@@ -114,7 +114,7 @@ Casi toda la fiesta es gratis. Las fallas están en la calle, la Ofrenda recorre
 - Grada o balcón para la mascletà en la Plaza del Ayuntamiento, a la venta con antelación por distintos organizadores
 - Gradas en el recorrido de la Ofrenda, una parte las vende el Ayuntamiento
 - La Exposición del Ninot, unos pocos euros
-- Rutas guiadas por las fallas, útiles si quieres que te expliquen la sátira y la historia de cada monumento. Las puedes reservar en [GetYourGuide](https://getyourguide.tpk.ro/Aois9paS) o [Viator](https://viator.tpk.ro/VGcVd3bS)
+- Rutas guiadas por las fallas, útiles si quieres que te expliquen la sátira y la historia de cada monumento. Las puedes reservar en [GetYourGuide](https://kalmykovgroup.com/go/tp/getyourguide/Aois9paS) o [Viator](https://kalmykovgroup.com/go/tp/viator/VGcVd3bS)
 
 Las fallas más conocidas de la Sección Especial están en el centro histórico y en los barrios de Ruzafa, Ensanche y Campanar. Un paseo de 3–4 horas cubre la mayoría de los mejores monumentos.
 
@@ -123,11 +123,11 @@ Las fallas más conocidas de la Sección Especial están en el centro histórico
 Las Fallas son la época de más gente del año en Valencia. Los hoteles suben de precio y se agotan pronto.
 
 1. Elige los días. Para verlo todo, llega antes de la noche del 15 de marzo y vete el 20. Solo para la Cremà: del 18 al 20.
-2. Reserva el alojamiento cuanto antes, mejor con cancelación gratuita. En [Booking.com](https://booking.tpk.ro/GqE9VXhx) y [Trip.com](https://trip.tpk.ro/vyUr1Cnr) puedes comparar hoteles y apartamentos. Qué barrio elegir lo explicamos en [Fallas 2027: dónde alojarse](/es/guias/fallas-2027-donde-alojarse).
+2. Reserva el alojamiento cuanto antes, mejor con cancelación gratuita. En [Booking.com](https://kalmykovgroup.com/go/tp/booking/GqE9VXhx) y [Trip.com](https://kalmykovgroup.com/go/tp/trip/vyUr1Cnr) puedes comparar hoteles y apartamentos. Qué barrio elegir lo explicamos en [Fallas 2027: dónde alojarse](/es/guias/fallas-2027-donde-alojarse).
 3. Compra los vuelos con tiempo, en marzo Valencia está muy demandada. Compara fechas y aerolíneas en [Aviasales](https://www.aviasales.com/?marker=809770.es&locale=es&currency=eur).
-4. Piensa cómo llegar desde el aeropuerto. El metro funciona, pero en Fallas va lleno. Con maletas es más cómodo un traslado a precio fijo con [Kiwitaxi](https://kiwitaxi.tpk.ro/4SiOYekY); todas las opciones están en nuestra guía [del aeropuerto de Valencia al centro](/es/guias/aeropuerto-de-valencia-al-centro).
-5. Ten datos desde que aterrizas: mapas, programa y encontrar a los tuyos entre la multitud. Una eSIM se instala antes de volar; [Yesim](https://yesim.tpk.ro/laKWgO1o) tiene un 20 % de descuento hasta el 28 de febrero de 2027 y [Simbye](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3169689&clickref=es-fallas-guia&ued=https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV%3Fredirect%3D%2Fes) da un 15 % con el código KALMYKOV. La comparativa está en [qué eSIM comprar para España](/es/guias/que-esim-comprar-para-espana).
-6. Si entras tarde al alojamiento o te vas después de la Cremà, deja las maletas en una consigna de [Radical Storage](https://radicalstorage.tpk.ro/HnXUo3lB). En nuestra guía de [consignas de equipaje en Valencia](/es/guias/consigna-equipaje-valencia) tienes dónde están cerca de las estaciones y el centro.
+4. Piensa cómo llegar desde el aeropuerto. El metro funciona, pero en Fallas va lleno. Con maletas es más cómodo un traslado a precio fijo con [Kiwitaxi](https://kalmykovgroup.com/go/tp/kiwitaxi/4SiOYekY); todas las opciones están en nuestra guía [del aeropuerto de Valencia al centro](/es/guias/aeropuerto-de-valencia-al-centro).
+5. Ten datos desde que aterrizas: mapas, programa y encontrar a los tuyos entre la multitud. Una eSIM se instala antes de volar; [Yesim](https://kalmykovgroup.com/go/tp/yesim/laKWgO1o) tiene un 20 % de descuento hasta el 28 de febrero de 2027 y [Simbye](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3169689&clickref=es-fallas-guia&ued=https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV%3Fredirect%3D%2Fes) da un 15 % con el código KALMYKOV. La comparativa está en [qué eSIM comprar para España](/es/guias/que-esim-comprar-para-espana).
+6. Si entras tarde al alojamiento o te vas después de la Cremà, deja las maletas en una consigna de [Radical Storage](https://kalmykovgroup.com/go/tp/radicalstorage/HnXUo3lB). En nuestra guía de [consignas de equipaje en Valencia](/es/guias/consigna-equipaje-valencia) tienes dónde están cerca de las estaciones y el centro.
 
 ## ¿Merece la pena alquilar coche para Fallas?
 

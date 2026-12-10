@@ -8,7 +8,7 @@ cta: esim
 alt_ru: kakuyu-esim-vzyat-v-ispaniyu
 alt_en: best-esim-for-spain
 ---
-La mejor eSIM para España es un plan de datos que compras por internet antes del vuelo, instalas en casa con un código QR y activas al aterrizar. Para una semana de vacaciones basta un plan pequeño de unos pocos gigas, que suele costar **unos pocos euros o dólares**; si te quedas más tiempo o recorres varios países, un plan para toda Europa te evita comprar otro en cada frontera. Dos opciones conocidas son [Yesim](https://yesim.tpk.ro/yAGmI4AL) y [Airalo](https://airalo.tpk.ro/TzviVL3v).
+La mejor eSIM para España es un plan de datos que compras por internet antes del vuelo, instalas en casa con un código QR y activas al aterrizar. Para una semana de vacaciones basta un plan pequeño de unos pocos gigas, que suele costar **unos pocos euros o dólares**; si te quedas más tiempo o recorres varios países, un plan para toda Europa te evita comprar otro en cada frontera. Dos opciones conocidas son [Yesim](https://kalmykovgroup.com/go/tp/yesim/yAGmI4AL) y [Airalo](https://kalmykovgroup.com/go/tp/airalo/TzviVL3v).
 
 Una eSIM es una tarjeta SIM sin plástico. Tienes datos nada más aterrizar, sin factura de roaming y sin buscar una tienda de telefonía en el aeropuerto. Abajo tienes cómo comprobar tu móvil, cómo instalarla, por qué el roaming desde fuera de la Unión Europea sale caro y cuándo te conviene más una SIM española.
 
@@ -51,8 +51,8 @@ Si también vas a Portugal, Francia o Italia, elige un plan de Europa. Con un pl
 ## Qué eSIM elegir
 
 - **Simbye** — planes para España, Europa y más de 190 países. Con nuestro código **KALMYKOV** tienes un 15 % de descuento en todas las eSIM, se aplica solo con este enlace. [Ver planes de Simbye](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3169689&clickref=es-esim-guia&ued=https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV%3Fredirect%3D%2Fes)
-- **Yesim** — planes para España y Europa, y también globales si España es una parada de un viaje más largo. [Ver planes de Yesim](https://yesim.tpk.ro/yAGmI4AL)
-- **Airalo** — la tienda de eSIM más conocida, con planes solo de España o de toda Europa y una app sencilla. [Ver planes de Airalo](https://airalo.tpk.ro/TzviVL3v)
+- **Yesim** — planes para España y Europa, y también globales si España es una parada de un viaje más largo. [Ver planes de Yesim](https://kalmykovgroup.com/go/tp/yesim/yAGmI4AL)
+- **Airalo** — la tienda de eSIM más conocida, con planes solo de España o de toda Europa y una app sencilla. [Ver planes de Airalo](https://kalmykovgroup.com/go/tp/airalo/TzviVL3v)
 
 Antes de pagar, revisa tres cosas: qué países cubre, cuántos días dura y si puedes recargar desde la app.
 

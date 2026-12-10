@@ -8,7 +8,7 @@ cta: esim
 alt_ru: kakuyu-esim-vzyat-v-ispaniyu
 alt_es: que-esim-comprar-para-espana
 ---
-The best eSIM for Spain is a data plan you buy online before you fly, install with a QR code at home and switch on when you land. For a one-week holiday a small plan of a few gigabytes is enough and usually costs **a few dollars or euros**; for a longer stay or a trip across several countries, a Europe-wide plan saves you buying a new one at every border. Two well-known options are [Yesim](https://yesim.tpk.ro/P3EoaA79) and [Airalo](https://airalo.tpk.ro/9SV4RThp).
+The best eSIM for Spain is a data plan you buy online before you fly, install with a QR code at home and switch on when you land. For a one-week holiday a small plan of a few gigabytes is enough and usually costs **a few dollars or euros**; for a longer stay or a trip across several countries, a Europe-wide plan saves you buying a new one at every border. Two well-known options are [Yesim](https://kalmykovgroup.com/go/tp/yesim/P3EoaA79) and [Airalo](https://kalmykovgroup.com/go/tp/airalo/9SV4RThp).
 
 An eSIM is a SIM card without the plastic. Your data works as soon as you land — no roaming bill and no hunting for a phone shop at the airport. Below: how to check your phone, how to install it, what roaming from the UK or the US actually costs, and when a Spanish SIM makes more sense.
 
@@ -70,8 +70,8 @@ If you are also visiting Portugal, France or Italy, take a Europe plan. Crossing
 ## Which eSIM to choose
 
 - **Simbye** — plans for Spain, Europe and 190+ countries. Our code **KALMYKOV** gives 15% off every eSIM, applied automatically through this link. [See Simbye plans](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3169689&clickref=en-esim-guide&ued=https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV)
-- **Yesim** — Spain and Europe plans, plus global ones if Spain is one stop on a longer trip. [See Yesim plans](https://yesim.tpk.ro/P3EoaA79)
-- **Airalo** — the best-known eSIM store, with Spain-only and Europe-wide plans and a simple app. [See Airalo plans](https://airalo.tpk.ro/9SV4RThp)
+- **Yesim** — Spain and Europe plans, plus global ones if Spain is one stop on a longer trip. [See Yesim plans](https://kalmykovgroup.com/go/tp/yesim/P3EoaA79)
+- **Airalo** — the best-known eSIM store, with Spain-only and Europe-wide plans and a simple app. [See Airalo plans](https://kalmykovgroup.com/go/tp/airalo/9SV4RThp)
 
 Check three things before you pay: the countries covered, how many days the plan lasts and whether you can top it up from the app.
 
