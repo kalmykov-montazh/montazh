@@ -478,16 +478,16 @@ SHOP_AMZ = 'https://www.amazon.es/shop/kalmykov.rieltor.valencia'
 PROMO_TX = {
   'es': dict(fal=('🔥 Guía PDF «Fallas 2027 en Valencia»', 'Calendario día a día, mascletà, ruta de fallas, Nit del Foc y cremà, dónde dormir y cómo moverte. Con fotos reales', '4,95 € hasta el 31/01 (luego 9 €) · Comprar', 'https://buy.stripe.com/fZu8wI4D6geNcbMg8W1wY04?utm_source=site&utm_medium=art_es&prefilled_promo_code=FALLAS2027'),
              ren=('📘 Guía PDF «Alquilar vivienda en España»', 'Qué comprobar antes de pagar: propietario, contrato, fianza, estafas, entrada y salida. Leyes de diciembre de 2026', '19 € · Comprar', 'https://buy.stripe.com/dRmfZa8TmbYx6Rs09Y1wY02?utm_source=site&utm_medium=art_es'),
-             etsy=dict(fal=('https://www.etsy.com/listing/4634074665?ref=kalmykovgroup_site', '¿Prefieres Etsy? Comprar en Etsy →'),
-                       ren=('https://www.etsy.com/listing/4634077443?ref=kalmykovgroup_site', '¿Prefieres Etsy? Comprar en Etsy →'),
-                       mov=('🧳 Checklist y Planificador de Mudanza a España 2027', 'De 3 meses antes al primer año: trámites, NIE, TIE, padrón, visita de pisos, presupuesto y calendario. PDF imprimible de 16 páginas', '7,90 € · En Etsy', 'https://www.etsy.com/listing/4635942282?ref=kalmykovgroup_site')),
+             etsy=dict(fal=('https://kalmykovgroup.etsy.com/listing/4634074665', '¿Prefieres Etsy? Comprar en Etsy →'),
+                       ren=('https://kalmykovgroup.etsy.com/listing/4634077443', '¿Prefieres Etsy? Comprar en Etsy →'),
+                       mov=('🧳 Checklist y Planificador de Mudanza a España 2027', 'De 3 meses antes al primer año: trámites, NIE, TIE, padrón, visita de pisos, presupuesto y calendario. PDF imprimible de 16 páginas', '7,90 € · En Etsy', 'https://kalmykovgroup.etsy.com/listing/4635942282')),
              amz=('🛒 Primer piso en España: lo que de verdad necesitas', 'Deshumidificador, calefactor, ventilador, burletes, regletas y adaptadores. Nuestra selección en Amazon.es con buenas opiniones', 'Ver en Amazon', 'Enlace de afiliado: el precio es el mismo para ti')),
   'en': dict(fal=('🔥 PDF guide “Las Fallas 2027 in Valencia”', 'Day-by-day calendar, mascletà, falla route, Nit del Foc and cremà, where to stay and getting around. With real photos', '€4.95 until 31 Jan (then €9) · Buy', 'https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05?utm_source=site&utm_medium=art_en&prefilled_promo_code=FALLAS2027'),
              ren=('📘 PDF guide “Renting a home in Spain”', 'What to check before you pay: landlord, contract, deposit, scams, moving in and out. Spanish law as of December 2026', '€19 · Buy', 'https://buy.stripe.com/4gMdR24D6bYx3Fg7Cq1wY03?utm_source=site&utm_medium=art_en'),
-             etsy=dict(fal=('https://www.etsy.com/listing/4634073821?ref=kalmykovgroup_site', 'Prefer Etsy? Buy on Etsy →'),
-                       ren=('https://www.etsy.com/listing/4634081214?ref=kalmykovgroup_site', 'Prefer Etsy? Buy on Etsy →'),
-                       mov=('🧳 Moving to Spain Checklist and Planner 2027', 'From 3 months before to year one: visa route, NIE, TIE, padrón, flat viewings, budget and renewal calendar. Printable 16-page PDF', '€7.90 · On Etsy', 'https://www.etsy.com/listing/4635940385?ref=kalmykovgroup_site'),
-                       uk=('🇬🇧🇺🇸 Moving to Spain from the UK or USA 2027', 'Visa routes, documents from home, tax, pensions, healthcare and driving, step by step. Printable 16-page PDF', '€9.90 · On Etsy', 'https://www.etsy.com/listing/4636346688?ref=kalmykovgroup_site')),
+             etsy=dict(fal=('https://kalmykovgroup.etsy.com/listing/4634073821', 'Prefer Etsy? Buy on Etsy →'),
+                       ren=('https://kalmykovgroup.etsy.com/listing/4634081214', 'Prefer Etsy? Buy on Etsy →'),
+                       mov=('🧳 Moving to Spain Checklist and Planner 2027', 'From 3 months before to year one: visa route, NIE, TIE, padrón, flat viewings, budget and renewal calendar. Printable 16-page PDF', '€7.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4635940385'),
+                       uk=('🇬🇧🇺🇸 Moving to Spain from the UK or USA 2027', 'Visa routes, documents from home, tax, pensions, healthcare and driving, step by step. Printable 16-page PDF', '€9.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4636346688')),
              amz=('🛒 First flat in Spain: what you actually need', 'Dehumidifier, heater, fan, draught excluders, power strips and UK/US plug adapters. Our well-reviewed picks on Amazon.es', 'See on Amazon', 'Affiliate link: same price for you')),
 }
 def promo_box(lang, a):
