@@ -5,6 +5,7 @@ tema: Transport
 kind: guide
 cta: car, car_vlc
 alt_ru: arenda-avto-bez-depozita-i-kreditnoy-karty-discovercars
+alt_es: alquiler-coche-sin-fianza-sin-tarjeta-de-credito-discovercars
 ---
 You can now rent a car with no security deposit and no credit card at all, in Spain and in many other countries. DiscoverCars has a booking type for this called No Deposit: you prepay the rental online in full, and at the desk you only show your driving licence and passport. Nothing is blocked on your card, because nobody asks for a card.
 

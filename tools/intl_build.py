@@ -465,6 +465,8 @@ def book_box(lang, cta, slug=''):
 def alts_for(lang, a):
     al = {}
     if a.get('alt_ru'): al['ru'] = '/polezno/' + a['alt_ru']
+    # 10.12.2026: украинская версия той же статьи — в hreflang и переключатель EN/ES (полная связка 4 языков)
+    if a.get('alt_ru') and (SITE / 'polezno/_src_ua' / (a['alt_ru'] + '.md')).exists(): al['ua'] = '/polezno/ua/' + a['alt_ru']
     for l in ('en', 'es'):
         if l == lang: al[l] = art_url(lang, a['slug'])
         elif a.get('alt_' + l): al[l] = art_url(l, a['alt_' + l])
