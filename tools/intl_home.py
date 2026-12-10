@@ -109,9 +109,13 @@ def trip(lang, ru, ib):
     t = ru[ru.index('<!--trip-->'):ru.index('<!--/trip-->') + len('<!--/trip-->')]
     d = json.loads((I18N / f'{lang}.json').read_text(encoding='utf-8')); d.update(TRIP_X[lang])
     b, miss = translate(t, d)
-    # своих страниц каталога сервисов на EN/ES нет — кнопки «Все N сервисов» убираем
-    b = re.sub(r'<a class="allsv".*?</a>', '', b, flags=re.S)
-    b = re.sub(r'<a class="trip-all".*?</a>', '', b, flags=re.S)
+    # 10.12.2026: свой каталог сервисов на EN/ES — /en/travel/, /es/viajes/ (tools/travel_intl.py), кнопки «Все N сервисов» ведут туда
+    import travel_intl
+    travel_intl.main()
+    n = travel_intl.count(lang); u = travel_intl.DIR[lang]
+    b = re.sub(r'<a class="allsv".*?</a>', f'<a class="allsv" href="{u}"><span>' + (f'All {n} services' if en else f'Los {n} servicios') + '</span><span class="arr">➜</span></a>', b, count=1, flags=re.S)
+    b = re.sub(r'<a class="trip-all".*?</a>', f'<a class="trip-all" href="{u}"><span></span><span><b>' + (f'All {n} travel services →' if en else f'Los {n} servicios de viaje →')
+               + '</b><small>' + ('Flights, hotels, trains, ferries, cars, eSIM, tours and insurance on one page' if en else 'Vuelos, hoteles, trenes, ferris, coches, eSIM, tours y seguro en una página') + '</small></span></a>', b, count=1, flags=re.S)
     # русские экскурсии (Tripster) → Viator; ссылки сервисов на языке страницы
     b = re.sub(r'<a href="https://tripster\.tpk\.ro/[^"]*".*?</a>\n',
                fire('https://viator.tpk.ro/' + ('UFudzZpf' if en else 'VGcVd3bS'), 'photo-1488646953014-85cb44e25828',
@@ -160,7 +164,7 @@ def trip(lang, ru, ib):
     b = re.sub(r'(<a href="https://www\.discovercars\.com[^"]*"[^>]*><span class="fire".*?</a>\n)', lambda mm: mm.group(1) + '\n'.join(head) + '\n', b, count=1, flags=re.S)
     i = b.index('</div><div class="hub"')
     b = b[:i] + tail + b[i:]
-    b = b.replace('data-max="10" data-max-m="6"', 'data-max="13" data-max-m="7"')
+    b = b.replace('data-max="10" data-max-m="6"', 'data-max="16" data-max-m="8"')
     miss = [x for x in miss if x in b]
     return b, miss
 
@@ -308,6 +312,11 @@ SHOP = {
         'Publicidad. Enlaces de afiliado, para ti el precio es el mismo'),
 }
 def shop(lang):
+    # 10.12.2026: весь список магазинов с фото, как на русской главной (tools/shop_build.py, SHOP_X)
+    import shop_build
+    return shop_build.intl_home_block(lang)
+
+def shop_old(lang):
     eye, h, lead, cards, note = SHOP[lang]
     rows = ''.join(f'<a href="/go/{k}?src=home_{lang}" target="_blank" rel="sponsored noopener"><span class="fire" style="display:flex;align-items:center;justify-content:center;font-size:24px;background:#F3F5F9">{e}</span><span><b>{t}</b><br>{d}</span></a>\n' for k, e, t, d in cards)
     return (f'<section class="trip" aria-labelledby="h-shop" style="margin-top:16px"><div class="trip-h"><div><p class="kg-eye">{eye}</p><h2 id="h-shop">{h}</h2><p class="lead">{lead}</p></div></div>'

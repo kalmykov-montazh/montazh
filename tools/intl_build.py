@@ -145,7 +145,7 @@ def partners(lang):
         'esim3': ('Amigo eSIM', 'https://addrevenue.io/t?a=987928&c=3472925',
                   'Mobile data abroad without roaming' if en else 'Datos móviles en el extranjero sin roaming'),
         'english': ('Talkual', 'https://addrevenue.io/t?a=987553&c=3472925',
-                    'Online English classes with a teacher' if en else 'Clases de inglés online con profesor'),
+                    'Fruit and vegetable boxes from the farm, delivered' if en else 'Cajas de fruta y verdura de la huerta a domicilio'),   # 10.12.2026: Talkual — это фрукты и овощи, не английский
         'waxmuseum': ('Barcelona Wax Museum' if en else 'Museo de Cera de Barcelona', 'https://addrevenue.io/t?a=987700&c=3472925',
                       'Tickets online, on the Ramblas' if en else 'Entradas online, en las Ramblas'),
         'pets': ('Petplan', 'https://addrevenue.io/t?a=986089&c=3472925&l=561',
@@ -434,12 +434,29 @@ ART_CSS = '''<style>
 .langsw a{text-decoration:none}.topbar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:14px 0 0}.topbar>a{font-weight:800;text-decoration:none;color:#16294a}.topbar .langsw{position:static;box-shadow:0 1px 4px rgba(0,0,0,.12)}
 </style>'''
 
-def book_box(lang, cta):
+# 10.12.2026 (Евгений: «магазины в статьи на всех языках, чтобы продавалось с любого языка»): в каждую статью EN/ES
+# добавляем партнёров по теме (паромы, дом, техника), а если темы нет — один магазин по кругу, в разных статьях разный
+SHOP_RULES = [
+    (r'ferr|ferry|mallorca|majorca|ibiza|menorca|formentera|balear|morocco|marruecos|tangier|tanger|ceuta|melilla|canar', ['ferry']),
+    (r'rent|alquil|piso|flat|home|hogar|vivienda|moving|mudan|first-steps|primeros', ['linen', 'lamps']),
+    (r'blackout|apagon|power|electric|luz|light|esim|phone|movil|mobile', ['tech']),
+    (r'christmas|navidad|reyes|gift|regalo|black-friday|sale|rebajas|shopping|compras', ['ali', 'clothes']),
+]
+SHOP_POOL = ['tech', 'clothes', 'ali', 'linen', 'lamps']
+
+def shop_keys(slug):
+    for rx, ks in SHOP_RULES:
+        if re.search(rx, slug): return ks
+    return [SHOP_POOL[sum(map(ord, slug)) % len(SHOP_POOL)]]
+
+def book_box(lang, cta, slug=''):
     P = partners(lang)
     keys = []
     for c in [x.strip() for x in cta.split(',') if x.strip()]:
         for k in CTA_ALIAS.get(c, [c]):
             if k in P and k not in keys: keys.append(k)
+    for k in shop_keys(slug.lower()):
+        if k in P and k not in keys: keys.append(k)
     if not keys: return ''
     go = 'Open' if lang == 'en' else 'Ver'
     rows = ''.join(f'<a href="{esc(P[k][1])}" target="_blank" rel="sponsored noopener"><span><b>{esc(P[k][0])}</b><br><span>{esc(P[k][2])}</span></span><em>{go} →</em></a>' for k in keys)
@@ -512,7 +529,7 @@ def article_page(lang, a, items):
     return (head + '<body class="v-c"><div class="wrap">'
             f'<div class="topbar"><a href="/{lang}/{u["art"]}/" >{u["back"]}</a>{langsw(lang, alts)}</div>'
             f'<article class="art"><p class="meta"><span class="kind">{kind}</span>{u["updated"]}: {a.get("updated", a["date"])}</p>'
-            f'<h1>{esc(a["title"])}</h1>{render(a["body"])}{promo_box(lang, a)}{book_box(lang, a.get("cta", ""))}<p class="adn">{u["ad"]}</p></article>'
+            f'<h1>{esc(a["title"])}</h1>{render(a["body"])}{promo_box(lang, a)}{book_box(lang, a.get("cta", ""), a.get("slug", ""))}<p class="adn">{u["ad"]}</p></article>'
             + (f'<section class="art"><h2 style="margin-top:0">{u["read_also"]}</h2><ul class="alist">{more_html}</ul></section>' if more else '')
             + foot(lang) + '</div></body></html>\n')
 
