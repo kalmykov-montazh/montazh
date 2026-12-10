@@ -151,6 +151,47 @@ def pin_row(key, it, v, pool, when):
             f"<enclosure url=\"{img}\" type=\"image/jpeg\" length=\"{out.stat().st_size}\"/>"
             f"<media:content url=\"{img}\" medium=\"image\" type=\"image/jpeg\" width=\"{W}\" height=\"{H}\"/></item>")
 
+# 10.12.2026 (Евгений «да»): дополнительная пачка пинов Фальяс EN/ES — свои фото Евгения 9–20 марта 2026,
+# разные заголовки под поиск Pinterest, ведут на наши статьи. Только в ленту rss-fallas.xml, выходят по 2 в день.
+FALLAS_EXTRA = [
+    # (адрес статьи, фото в tools/pin_src, заголовок на картинке, описание пина)
+    ('en/guides/las-fallas-valencia-2027', 'fallas_20260313_130010.jpg', 'Fallas 2027 dates: the main days are 15 to 19 March', 'When to go to Las Fallas in Valencia, the key days and how to plan your trip'),
+    ('en/guides/where-to-stay-las-fallas-valencia', 'fallas_20260309_231459.jpg', 'Where to stay for Fallas 2027 in Valencia: the best areas', 'Old Town, Ruzafa, the beach or a quiet area on the metro. Prices and when to book'),
+    ('en/guides/what-are-las-fallas-valencia-explained', 'fallas_20260310_181606.jpg', "What is Las Fallas? Valencia's fire festival explained", 'Fallas, ninots, the mascletà and why everything burns on 19 March'),
+    ('en/guides/what-are-las-fallas-valencia-explained', 'fallas_20260312_174901.jpg', 'Mascletà in Valencia: every day at 2 pm from 1 to 19 March', 'Where it happens, when to arrive and why you need earplugs'),
+    ('en/guides/what-are-las-fallas-valencia-explained', 'fallas_20260313_224200.jpg', 'Las Fallas for free: what you can see without paying', 'The fallas in the streets, the mascletà, the flower offering and the Cremà are free'),
+    ('en/guides/where-to-stay-las-fallas-valencia', 'fallas_20260313_230422.jpg', 'When to book a hotel for Las Fallas 2027', 'Prices go up fast in March. Which nights to book and which areas are cheaper'),
+    ('en/guides/las-fallas-valencia-2027', 'fallas_20260311_234119.jpg', 'Planning a trip to Las Fallas 2027 in Valencia', 'Dates, where to stay, getting around and practical tips'),
+    ('en/guides/what-are-las-fallas-valencia-explained', 'fallas_20260310_181622.jpg', 'Ninots: the giant figures of Las Fallas that end up in flames', 'What a ninot is, how much a falla costs and which one is saved from the fire'),
+    ('es/guias/que-son-las-fallas-de-valencia', 'fallas_20260313_230503.jpg', 'Fallas 2027: los días grandes son del 15 al 19 de marzo', 'Qué pasa cada día de las Fallas y cómo organizar el viaje a Valencia'),
+    ('es/guias/fallas-2027-donde-alojarse', 'fallas_20260310_181712.jpg', 'Dónde alojarse en Fallas 2027: los mejores barrios de Valencia', 'Ciutat Vella, Ruzafa, la playa o un barrio tranquilo con metro. Precios y cuándo reservar'),
+    ('es/guias/que-son-las-fallas-de-valencia', 'fallas_20260310_181655.jpg', 'Qué son las Fallas de Valencia, explicado fácil', 'Fallas, ninots, mascletà y por qué todo arde el 19 de marzo'),
+    ('es/guias/fallas-2027-donde-alojarse', 'fallas_20260309_231509.jpg', 'Cuándo reservar hotel para Fallas 2027', 'En marzo los precios suben rápido. Qué noches reservar y qué barrios salen más baratos'),
+    ('es/guias/que-son-las-fallas-de-valencia', 'fallas_20260313_225513.jpg', 'Mascletà en Valencia: cada día a las 14:00 del 1 al 19 de marzo', 'Dónde es, cuándo llegar y por qué hacen falta tapones'),
+    ('es/guias/que-son-las-fallas-de-valencia', 'fallas_20260313_222253.jpg', 'Fallas gratis: todo lo que puedes ver sin pagar', 'Las fallas en la calle, la mascletà, la Ofrenda y la Cremà son gratis'),
+]
+FALLAS_START = datetime.datetime(2026, 12, 10, 5, 0, tzinfo=datetime.timezone.utc)
+
+def fallas_extra_rows(now):
+    rows = []
+    for i, (path, src, title, desc) in enumerate(FALLAS_EXTRA):
+        when = FALLAS_START + datetime.timedelta(hours=12 * i)   # по 2 пина в день
+        if now < when: continue
+        out = IMG / 'fallas' / f'extra-{i + 1}.jpg'
+        if not out.exists():
+            try:
+                make_pin(title, ROOT / 'tools' / 'pin_src' / src, out)
+            except Exception as e:
+                print('картинка не вышла', out.name, str(e)[:80]); continue
+        img = f"{BASE}/pins/img/fallas/{out.name}"
+        link = f"{BASE}/{path}?src=pin&v=f{i + 1}"
+        rows.append(f"<item><title>{html.escape(title)}</title><link>{html.escape(link)}</link>"
+                    f"<guid isPermaLink=\"false\">fallas-extra-{i + 1}</guid><pubDate>{format_datetime(when)}</pubDate>"
+                    f"<description>{html.escape(desc)}</description>"
+                    f"<enclosure url=\"{img}\" type=\"image/jpeg\" length=\"{out.stat().st_size}\"/>"
+                    f"<media:content url=\"{img}\" medium=\"image\" type=\"image/jpeg\" width=\"{W}\" height=\"{H}\"/></item>")
+    return rows
+
 def build():
     OUT.mkdir(exist_ok=True)
     pool = photo_pool()
@@ -184,9 +225,10 @@ def build():
         if key != 'news':
             fallas.extend((key, it) for it in items if FALLAS.search(it['slug'] + ' ' + it['title']))
     rows = [r for key, it in fallas for r in [pin_row(key, it, 0, pool, to_dt(it['date']))] if r]
+    rows = [r.replace('</guid>', '-fallas</guid>') for r in rows] + fallas_extra_rows(datetime.datetime.now(datetime.timezone.utc))
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">'
            f'<channel><title>Fallas 2027 Valencia — Kalmykov Group</title><link>{BASE}/</link><description>Fallas 2027 Valencia</description>'
-           '<language>en</language>' + ''.join(r.replace('</guid>', '-fallas</guid>') for r in rows) + '</channel></rss>\n')
+           '<language>en</language>' + ''.join(rows) + '</channel></rss>\n')
     (OUT / 'rss-fallas.xml').write_text(xml, encoding='utf-8')
     print('fallas', len(rows))
 
