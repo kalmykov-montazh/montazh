@@ -66,16 +66,11 @@ def home_block():
 
 
 def catalog_page():
-    secs = []
-    for s in SHOP:
-        if s[1] not in secs: secs.append(s[1])
-    nav = ''.join('<a href="#s%d">%s</a>' % (i, html.escape(x)) for i, x in enumerate(secs))
-    body = ''
-    for i, x in enumerate(secs):
-        items = ''.join(
-            '<a class="it" href="/go/%s?src=katalog-pokupki" target="_blank" rel="sponsored noopener"><span class="ph" style="background-image:url(%s)"></span><b>%s</b><span>%s</span></a>'
-            % (k, html.escape(U % (ph, 480, 270)), html.escape(t), html.escape(sub)) for k, sec, t, sub, ph in SHOP if sec == x)
-        body += '<section class="shs" id="s%d"><h2>%s</h2><div class="shg">%s</div></section>' % (i, html.escape(x), items)
+    items = ''.join(
+        '<a class="it" href="/go/%s?src=katalog-pokupki" target="_blank" rel="sponsored noopener"><span class="ph" style="background-image:url(%s)"></span><i>%s</i><b>%s</b><span>%s</span></a>'
+        % (k, html.escape(U % (ph, 480, 270)), html.escape(sec), html.escape(t), html.escape(sub)) for k, sec, t, sub, ph in SHOP)
+    body = '<div class="shg">%s</div>' % items
+    nav = ''
     n = len(SHOP)
     return f'''<!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -91,13 +86,13 @@ def catalog_page():
 .shg .it{{display:flex;flex-direction:column;background:#fff;border:1px solid #E3E8EF;border-radius:14px;overflow:hidden;text-decoration:none;color:#5D6B80;box-shadow:0 1px 2px rgba(16,31,59,.04),0 8px 24px rgba(16,31,59,.05);transition:transform .2s,box-shadow .2s}}
 .shg .it:hover{{transform:translateY(-2px);box-shadow:0 2px 6px rgba(16,31,59,.06),0 16px 36px rgba(16,31,59,.10)}}
 .shg .ph{{display:block;aspect-ratio:16/9;background:#E8ECF2 center/cover no-repeat}}
-.shg b{{display:block;padding:12px 14px 2px;color:#101F3B;font-size:16px;line-height:1.35}}
+.shg i{{display:block;padding:12px 14px 0;font:700 11px/1 Manrope,sans-serif;letter-spacing:.08em;text-transform:uppercase;font-style:normal;color:#8A6A1E}}
+.shg b{{display:block;padding:6px 14px 2px;color:#101F3B;font-size:16px;line-height:1.35}}
 .shg .it>span:last-child{{display:block;padding:0 14px 14px;font-size:14px;line-height:1.45}}
 .note{{font-size:12.5px;color:#718096;margin-top:18px}}
 </style></head>
 <body><div class="w"><a class="back" href="/">← На главную</a>
 <div class="hero"><h1>Покупки в Испании дешевле</h1><p>{mag(n)} и сервисов, которыми удобно пользоваться в Испании. Все ссылки проверены, цена как на сайте самого магазина</p></div>
-<nav class="kgp-nav">{nav}</nav>
 {body}
 <p class="note">Реклама. Партнёрские ссылки — для вас цена как на сайте магазина, а мы получаем небольшой процент</p>
 </div></body></html>
