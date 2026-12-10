@@ -1,5 +1,5 @@
-title: Three Kings Day gifts in Spain 2026–2027: traditions, ideas under €20, €30 and €50, and how returns work
-description: How Spain gives presents on 6 January: when kids open them, what people spend, gift ideas by budget for kids, adults and pets, delivery deadlines and return rules
+title: Christmas and Three Kings Day gifts in Spain 2026–2027: traditions, ideas under €20, €30 and €50, and how returns work
+description: Christmas and Three Kings Day gifts in Spain: when kids open them, what people spend, ideas by budget, perfume, home appliances, trips, delivery deadlines and return rules
 date: 2026-12-07
 tema: Living
 kind: guide
@@ -21,11 +21,11 @@ At night children put their shoes by the tree or on the balcony, and some leave 
 
 Later on 6 January the family gets together for roscón de Reyes, a ring-shaped sweet bread with a hidden figurine and a dried bean inside. Find the figurine and you are lucky all year; find the bean and tradition says you pay for next year's roscón.
 
-Many families now do both: a small present from Papá Noel on 24–25 December and the main one from the Kings. If you have just moved to Spain, it is an easy way to mix your own tradition with the local one, and your kids will have something to talk about at school after the break.
+Many families now do both, with a small present from Papá Noel on 24–25 December and the main one from the Kings. If you have just moved to Spain, it is an easy way to mix your own tradition with the local one, and your kids will have something to talk about at school after the break.
 
 ## How much people in Spain spend on gifts
 
-The OCU survey published on 9 December 2025 (2,000 people aged 18–74) put average holiday spending at **€796 per person**. Gifts made up **€370**: **€192** for the Kings and **€178** for Christmas Eve. The rest went on dinners, trips, the Christmas lottery and decorations.
+The OCU survey published on 9 December 2025 (2,000 people aged 18–74) put average holiday spending at **€796 per person**. Gifts made up **€370**, with **€192** for the Kings and **€178** for Christmas Eve. The rest went on dinners, trips, the Christmas lottery and decorations.
 
 In the same survey 52% expected to overspend and 29% planned to leave part of their gift shopping for the January sales. Other surveys by banks and consultancies give different numbers because each measures things its own way, so treat them as a rough guide.
 
@@ -50,29 +50,33 @@ A gift card for a shop is a perfectly normal present for an adult.
 - **Warm socks, a travel mug or a blanket** for a Spanish flat without central heating: [travel mugs on Amazon](https://www.amazon.es/s?k=taza+termica&tag=kalmykovgroup-21)
 - **A power bank.** Everyone uses one, especially after the April 2025 blackout. Our [blackout emergency kit guide](/en/guides/power-outage-emergency-kit-spain) lists what else is worth keeping at home
 - **Sugar coal and turrón** as a joke to go with the main present, in any supermarket
+- **Audiobooks.** People listen to Audible in the car, on the train and on walks, and for someone learning Spanish it helps them get used to real speech ([Audible audiobooks](/go/audible?src=st-en))
 
 ## Gift ideas under €30
 
 - **A bottle of good wine or cava** for the holiday table. 8Wines [delivers wine across Spain](https://addrevenue.io/t?a=987247&c=3472925), searchable by country and price
 - **A building set or craft kit** for a child aged 5–10: [building toys on Amazon](https://www.amazon.es/s?k=juguetes+construccion+ni%C3%B1os&tag=kalmykovgroup-21)
 - **Sports gear.** A ball, a set of beach bats (palas), a skipping rope, a yoga mat. Decathlon has most of it in this range: [gift ideas at Decathlon](https://www.decathlon.es/es/search?Ntt=regalos)
-- **A present for the dog or cat.** A toy, a bed, treats. Petgood sells [pet supplies with delivery](https://addrevenue.io/t?a=985509&c=3472925). If you have a dog yourself, read our guide to [dog insurance in Spain](/en/guides/dog-insurance-spain)
+- **A present for the dog or cat.** A toy, a bed, treats. Petgood sells [pet supplies with delivery](https://addrevenue.io/t?a=985509&c=3472925), and the big Spanish pet shop [Tiendanimal](/go/tiendanimal?src=st-en) has an even wider range. If you have a dog yourself, read our guide to [dog insurance in Spain](/en/guides/dog-insurance-spain)
+- **For the kitchen.** A good frying pan, a knife set or nice tableware for the holiday dinner. The official [Tefal](/go/tefal?src=st-en) shop sells pans and small appliances, and [Oh'Gar](/go/ohgar?src=st-en) has cookware from well-known brands
 - **A guide for someone going to Las Fallas.** Our [Fallas 2027 guide](https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05?utm_source=site&utm_medium=article_en) has a day-by-day calendar and a route through the best monuments
 
 ## Gift ideas under €50 and up
 
 - **An experience.** Dinner at a restaurant, a spa, a boat trip, a workshop, a balloon flight. Repagalia sells these as gift boxes, and the person picks the date and place: [experience gifts at Repagalia](https://addrevenue.io/t?a=985583&c=3472925). Handy when you have no idea what someone needs
 - **Flowers or a gift delivered to the door.** En Vez de Flores sends gift sets instead of a bouquet (sweets, wine, cosmetics) anywhere in Spain: [gifts with home delivery](https://addrevenue.io/t?a=988661&c=3472925)
-- **Perfume or jewellery.** English Army sells perfume from big brands, earrings and necklaces with delivery across the EU: [perfume and jewellery at English Army](https://addrevenue.io/t?a=987903&c=3472925)
+- **Perfume or cosmetics.** The European shop NOTINO has a huge range, more than 80,000 products with delivery across Spain ([perfume and cosmetics at NOTINO](/go/notino?src=st-en)). English Army sells perfume from big brands, earrings and necklaces with delivery across the EU ([perfume and jewellery at English Army](https://addrevenue.io/t?a=987903&c=3472925))
+- **Home appliances.** An air fryer, a coffee machine or a new iron gets used every day of the year. The official [Philips](/go/philips?src=st-en) and [Rowenta](/go/rowenta?src=st-en) shops sell them with a warranty and delivery across Spain
+- **Ready for a power cut.** For anyone who decided to prepare after the April 2025 blackout, a power station from [ALLPOWERS](/go/zaryad?src=st-en) or [EcoFlow](/go/ecoflow?src=st-en) keeps the lights, router and phones going, and a battery [Sangean radio](/go/radio?src=st-en) works even when your phone is dead
 - **A course.** Spanish classes at a local school. For a child, a summer present such as a [Spanish summer camp in Valencia](/en/guides/spanish-summer-camp-valencia-kids-teens)
 - **Headphones, a smart speaker or an e-reader**: [tech gifts on Amazon](https://www.amazon.es/s?k=regalos+tecnologia&tag=kalmykovgroup-21)
-- **A trip.** A weekend in another city or flights home to see family. Compare [flights on Aviasales](https://www.aviasales.com/?marker=809770.en&locale=en&currency=eur) and hotels on [Trip.com](https://kalmykovgroup.com/go/tp/trip/uSJdIAwK?erid=2Vtzqwjgr3R)
+- **A trip.** A weekend in another city or flights home to see family. Compare [flights on Aviasales](https://www.aviasales.com/?marker=809770.en&locale=en&currency=eur) and hotels on [Trip.com](https://kalmykovgroup.com/go/tp/trip/uSJdIAwK?erid=2Vtzqwjgr3R), or trains around Spain on [Trainline](/go/trainline?src=st-en). For a trip to Barcelona or Madrid, add a [Go City](/go/gocity?src=st-en) pass, which covers many museums with one purchase
 
 > Experience gifts and gift cards are lifesavers when the person lives in another city. Send it by email and they choose the date
 
 ## Gifts for children by age
 
-OCU repeats the same advice every year: check the box for the CE mark and the age range. Small parts are dangerous for children under 3.
+Every year OCU repeats the same advice to check the box for the CE mark and the age range. Small parts are dangerous for children under 3.
 
 - **0–3 years.** Soft books, stacking blocks, shape sorters, push toys, bath toys. Spanish shops [Babyauto](https://addrevenue.io/t?a=988629&c=3472925) (car seats, prams) and [Mi pequeño Ángel](https://addrevenue.io/t?a=986377&c=3472925) deliver baby products
 - **3–6 years.** Dolls (Spain's well-known [Llorens dolls](https://addrevenue.io/t?a=988476&c=3472925) are made in Alicante), toy cars, play kitchens, first puzzles, a scooter, picture books
@@ -87,14 +91,14 @@ If your family lives in another country, it is easier to order straight from a s
 
 - **An e-gift card** for a shop or service, sent by email
 - **An experience** in the recipient's country, if the provider works there
-- **An online course**, an audiobook or streaming subscription
+- **An online course**, an [audiobook](/go/audible?src=st-en) or streaming subscription
 - **Tickets to visit you.** For many people this is the best present of all
 
 Parcels from Spain to countries outside the EU go through customs, and the recipient may be charged duty and a handling fee. Check the destination country's rules and the carrier's delivery times before you send.
 
 ## When to order so it arrives by 6 January
 
-Deliveries in Spain get as busy before the Kings as before Christmas. A few rules:
+Deliveries in Spain get as busy before the Kings as before Christmas, so it helps to plan your orders like this.
 
 1. Order the main presents **by mid-December** so there is room for delays
 2. Before paying, check the delivery date in the basket; the date on the homepage is only an estimate
