@@ -144,7 +144,8 @@ def partners(lang):
                        'Travel insurance online in a couple of minutes' if en else 'Seguro de viaje online en un par de minutos'),
         'esim3': ('Amigo eSIM', 'https://addrevenue.io/t?a=987928&c=3472925',
                   'Mobile data abroad without roaming' if en else 'Datos móviles en el extranjero sin roaming'),
-        'english': ('Talkual', 'https://addrevenue.io/t?a=987553&c=3472925',
+        'english': ('Talkual',   # ключ старый; это фрукты и овощи, не ставить под темы про английский
+                    'https://addrevenue.io/t?a=987553&c=3472925',
                     'Fruit and vegetable boxes from the farm, delivered' if en else 'Cajas de fruta y verdura de la huerta a domicilio'),   # 10.12.2026: Talkual — это фрукты и овощи, не английский
         'waxmuseum': ('Barcelona Wax Museum' if en else 'Museo de Cera de Barcelona', 'https://addrevenue.io/t?a=987700&c=3472925',
                       'Tickets online, on the Ramblas' if en else 'Entradas online, en las Ramblas'),
