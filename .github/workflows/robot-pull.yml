@@ -19,7 +19,8 @@ jobs:
           client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
       - name: Скопировать
         run: |
-          rm -rf robot && mkdir -p robot
+          # 10.12.2026: без rm -rf — иначе стираются файлы робота новостей (novosti_*, pravila/), которых нет на Диске
+          mkdir -p robot
           rclone copy 'montazh:Общее/Робот' robot --max-depth 1 --max-size 2M --include '*.py' --include '*.pyw' --include '*.json'
           echo "::notice::$(ls robot | tr '\n' ' ')"
           mkdir -p robot/shagi
