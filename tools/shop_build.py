@@ -38,7 +38,92 @@ SHOP = [
     ('talkual', 'Еда', 'Фрукты и овощи с фермы', 'Коробки с доставкой · Talkual', 'photo-1610832958506-aa56368176cf'),
     ('petplan', 'Питомцы', 'Страховка для собаки или кошки', 'Лечение и обязательная ответственность · Petplan', 'photo-1450778869180-41d0601e046e'),
     ('englisharmy', 'Учёба', 'Английский онлайн', 'Уроки с преподавателем · English Army', 'photo-1503676260728-1c00da094a0b'),
+    # 10.12.2026: Tradedoubler — Minspira 8 %, Resuinsa Home 10 %
+    ('tekstil', 'Для дома', 'Постельное бельё и полотенца', 'Испанский производитель · Resuinsa Home', 'photo-1522771739844-6a9f6d5f14af'),
+    ('lampy', 'Для дома', 'Лампы и свет для дома', 'С доставкой по Испании · Minspira', 'photo-1507473885765-e6ed057f782c'),
 ]
+
+# 10.12.2026 (Евгений: «чтобы продавалось с любого языка, особенно испанский»): EN и ES — тот же список, те же фото.
+# ключ: (раздел EN, заголовок EN, подпись EN, раздел ES, заголовок ES, подпись ES)
+SHOP_X = {
+    'tehnika': ('Tech', 'Xiaomi and OPPO phones and gadgets', 'Including models not sold in Spain · Gshopper', 'Tecnología', 'Móviles y gadgets Xiaomi y OPPO', 'Incluso modelos que no se venden en España · Gshopper'),
+    'amazones': ('Amazon', 'Amazon Spain', 'Everything delivered, often next day', 'Amazon', 'Amazon España', 'De todo con envío, a menudo al día siguiente'),
+    'odezhda': ('Clothes', "Affordable women's clothing", 'Delivered across Spain · Newchic', 'Ropa', 'Ropa de mujer a buen precio', 'Envío a toda España · Newchic'),
+    'alinovym': ('AliExpress', 'AliExpress: first-order discount', 'Up to −70% for new customers', 'AliExpress', 'AliExpress: descuento en el primer pedido', 'Hasta −70 % para nuevos clientes'),
+    'amazon': ('For home', 'What to buy for a rented flat', 'Our picks on Amazon Spain', 'Para casa', 'Qué comprar para un piso de alquiler', 'Nuestra selección en Amazon España'),
+    'kosmetika': ('Beauty', 'Natural cosmetics and gift sets', 'Delivered gifts · Vixxar', 'Belleza', 'Cosmética natural y sets de regalo', 'Regalos con envío · Vixxar'),
+    'petgood': ('Pets', 'Food and everything for your pet', 'Delivered across Spain · Petgood', 'Mascotas', 'Comida y todo para tu mascota', 'Envío a toda España · Petgood'),
+    'vpechatleniya': ('Gifts', 'Experience gifts', 'Dinners, spa, adventures · Repagalia', 'Regalos', 'Regala experiencias', 'Cenas, spa, aventuras · Repagalia'),
+    'vino': ('Gifts', 'Wine for the holidays', 'Delivered across Spain · 8Wines', 'Regalos', 'Vino para las fiestas', 'Envío a toda España · 8Wines'),
+    'nordpass': ('Services', 'All your passwords in one place', 'Bank, Cl@ve, tax office · NordPass', 'Servicios', 'Todas tus contraseñas en un sitio', 'Banco, Cl@ve, Hacienda · NordPass'),
+    'amazonofertas': ('Amazon', 'Amazon deals of the day', 'Discounts that change every day', 'Amazon', 'Ofertas del día en Amazon', 'Descuentos que cambian cada día'),
+    'alisklad': ('AliExpress', 'AliExpress from a Spanish warehouse', 'Fast delivery, no customs', 'AliExpress', 'AliExpress desde almacén en España', 'Envío rápido, sin aduana'),
+    'alidom': ('AliExpress', 'AliExpress: home and kitchen', 'Small things for the flat and garden', 'AliExpress', 'AliExpress: hogar y cocina', 'Pequeñas cosas para el piso y el jardín'),
+    'alitech': ('AliExpress', 'AliExpress: electronics', 'Phone accessories and gadgets', 'AliExpress', 'AliExpress: electrónica', 'Accesorios para el móvil y gadgets'),
+    'alirasprodazha': ('AliExpress', 'AliExpress: sale', 'Up to −90% on a selection', 'AliExpress', 'AliExpress: rebajas', 'Hasta −90 % en una selección'),
+    'aliavto': ('AliExpress', 'AliExpress: car accessories', 'Phone holders, dashcams, seat covers', 'AliExpress', 'AliExpress: todo para el coche', 'Soportes, cámaras para coche, fundas'),
+    'v16': ('For the car', 'V16 warning light', 'Mandatory in Spain since 2026 · Amazon', 'Para el coche', 'Baliza V16 para el coche', 'Obligatoria en España desde 2026 · Amazon'),
+    'podarok': ('Gifts', 'Gifts instead of flowers', 'Delivered gift boxes · En Vez de Flores', 'Regalos', 'Regalos en vez de flores', 'Cajas regalo con envío · En Vez de Flores'),
+    'chay': ('Food', 'Tea delivered in Spain', 'Tea shop in Barcelona · Moychay', 'Comida', 'Té con envío en España', 'Tienda de té en Barcelona · Moychay'),
+    'talkual': ('Food', 'Fruit and vegetables from the farm', 'Delivered boxes · Talkual', 'Comida', 'Fruta y verdura de la huerta', 'Cajas a domicilio · Talkual'),
+    'petplan': ('Pets', 'Dog or cat insurance', 'Vet care and mandatory liability · Petplan', 'Mascotas', 'Seguro para perro o gato', 'Veterinario y responsabilidad obligatoria · Petplan'),
+    'englisharmy': ('Learning', 'English online', 'Lessons with a teacher · English Army', 'Aprender', 'Inglés online', 'Clases con profesor · English Army'),
+    'tekstil': ('For home', 'Bed linen and towels', 'Spanish maker · Resuinsa Home', 'Para casa', 'Ropa de cama y toallas', 'Fabricante español · Resuinsa Home'),
+    'lampy': ('For home', 'Lamps and lighting for your home', 'Delivered across Spain · Minspira', 'Para casa', 'Lámparas e iluminación para casa', 'Envío a toda España · Minspira'),
+}
+INTL = {
+    'en': dict(dir='/en/shopping/', eye='Shopping', h='Shop in Spain for less', lead='Electronics, clothes, gifts and everything for the home. Online shops that work well in Spain',
+               all='All %d shops', all2='All %d shops and services →', small='Tech, clothes, AliExpress, gifts, pets, home and car',
+               note='Ad. Affiliate links, the price is the same for you as on the shop website', back='← Home', title='Shop in Spain for less — %d shops and services | Kalmykov Group',
+               desc='Online shops that work well in Spain: electronics, clothes, AliExpress from a Spanish warehouse, gifts, pets, home and car. Picked by Kalmykov Group',
+               hero='%d shops and services that work well in Spain. Every link is checked, the price is the same as on the shop website',
+               note2='Ad. Affiliate links: the price is the same for you, and we earn a small commission'),
+    'es': dict(dir='/es/compras/', eye='Compras', h='Compra más barato en España', lead='Tecnología, ropa, regalos y todo para casa. Tiendas online que funcionan bien en España',
+               all='Las %d tiendas', all2='Las %d tiendas y servicios →', small='Tecnología, ropa, AliExpress, regalos, mascotas, casa y coche',
+               note='Publicidad. Enlaces de afiliado, para ti el precio es el mismo que en la web de la tienda', back='← Inicio', title='Compra más barato en España — %d tiendas y servicios | Kalmykov Group',
+               desc='Tiendas online que funcionan bien en España: tecnología, ropa, AliExpress desde almacén en España, regalos, mascotas, casa y coche. Selección de Kalmykov Group',
+               hero='%d tiendas y servicios que funcionan bien en España. Todos los enlaces están comprobados y el precio es el mismo que en la web de la tienda',
+               note2='Publicidad. Enlaces de afiliado: para ti el precio es el mismo y nosotros recibimos una pequeña comisión'),
+}
+
+
+def intl_rows(lang):
+    i = 0 if lang == 'en' else 3
+    return [(k, SHOP_X[k][i], SHOP_X[k][i + 1], SHOP_X[k][i + 2], ph) for k, sec, t, sub, ph in SHOP if k in SHOP_X]
+
+
+def intl_home_block(lang):
+    x = INTL[lang]; rows = intl_rows(lang); n = len(rows)
+    cards = '\n'.join(card(k, sec, t, sub, ph, 'home_' + lang) for k, sec, t, sub, ph in rows)
+    return ('<section class="trip" aria-labelledby="h-shop" style="margin-top:16px"><div class="trip-h"><div><p class="kg-eye">%s</p>'
+            '<h2 id="h-shop">%s</h2><p class="lead">%s</p></div><a class="allsv" href="%s"><span>%s</span><span class="arr">➜</span></a></div>'
+            '<div class="promo" id="shop" data-max="10" data-max-m="6" data-rotate="week">\n%s\n</div>'
+            '<a class="trip-all" href="%s"><span></span><span><b>%s</b><small>%s</small></span></a>'
+            '<p class="trip-n">%s</p></section>' % (x['eye'], x['h'], x['lead'], x['dir'], x['all'] % n, cards, x['dir'], x['all2'] % n, x['small'], x['note']))
+
+
+def intl_catalog_page(lang):
+    x = INTL[lang]; rows = intl_rows(lang); n = len(rows)
+    items = ''.join(
+        '<a class="it" href="/go/%s?src=katalog-%s" target="_blank" rel="sponsored noopener"><span class="ph" style="background-image:url(%s)"></span><i>%s</i><b>%s</b><span>%s</span></a>'
+        % (k, lang, html.escape(U % (ph, 480, 270)), html.escape(sec), html.escape(t), html.escape(sub)) for k, sec, t, sub, ph in rows)
+    ru = catalog_page()
+    css = re.search(r'<style>.*?</style>', ru, re.S).group(0)
+    return f'''<!doctype html>
+<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{html.escape(x['title'] % n)}</title>
+<meta name="description" content="{html.escape(x['desc'])}">
+<link rel="canonical" href="https://kalmykovgroup.com{x['dir']}">
+<link rel="alternate" hreflang="ru" href="https://kalmykovgroup.com/pokupki/"><link rel="alternate" hreflang="en" href="https://kalmykovgroup.com/en/shopping/"><link rel="alternate" hreflang="es" href="https://kalmykovgroup.com/es/compras/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#101F3B">
+<link rel="stylesheet" href="/kg-pages.css?v=1">
+{css}</head>
+<body><div class="w"><a class="back" href="/{lang}/">{x['back']}</a>
+<div class="hero"><h1>{html.escape(x['h'])}</h1><p>{html.escape(x['hero'] % n)}</p></div>
+<div class="shg">{items}</div>
+<p class="note">{html.escape(x['note2'])}</p>
+</div></body></html>
+'''
 
 
 PIN = {'amazones', 'alinovym'}   # всегда на виду (Евгений 10.12.2026: Amazon и AliExpress все знают)
@@ -117,6 +202,13 @@ def main():
     d['Все ' + mag(n)] = 'Усі %d %s' % (n, um)
     d['Все %s и сервисов →' % mag(n)] = 'Усі %d %s та сервіси →' % (n, um)
     uj.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding='utf-8')
+    for lang in INTL:
+        dd = SITE / INTL[lang]['dir'].strip('/'); dd.mkdir(parents=True, exist_ok=True)
+        (dd / 'index.html').write_text(intl_catalog_page(lang), encoding='utf-8')
+        t = sm.read_text(encoding='utf-8'); loc = 'https://kalmykovgroup.com' + INTL[lang]['dir']
+        if loc not in t: sm.write_text(t.replace('</urlset>', '<url><loc>%s</loc></url>\n</urlset>' % loc), encoding='utf-8')
+    missing = [k for k, *_ in SHOP if k not in SHOP_X]
+    if missing: print('ВНИМАНИЕ: нет перевода EN/ES для', missing)
     print('покупки: %d магазинов, главная и /pokupki/ обновлены' % len(SHOP))
 
 
