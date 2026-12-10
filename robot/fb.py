@@ -26,6 +26,8 @@ def _publish(page, j, folder):
     # 18.11.2026: без служебного блока и таймкодов, коротко (FB советует 100–200, максимум 400, до 3 хэштегов).
     # Текст из задания (лонги) раньше шёл как есть — теперь тоже через эту чистку.
     text = fb_short(text)
+    # 26.11.2026 (Евгений): в группах из PHONE_GROUPS по правилам группы в объявлении обязателен телефон
+    text = _add_phone(text, j)
     bad = caption_problems(text)
     if bad:
         raise RuntimeError('в подписи служебные строки, не публикую: ' + ' | '.join(bad))
@@ -65,6 +67,10 @@ def _publish(page, j, folder):
     if style == 'обычно' and random.random() < 0.3:
         pause(20, 90)                              # перечитал текст
     _distract(page, stop_at, 'перед кнопкой')
+    # 25.11.2026 (Евгений): рилсы в группы НЕ публикуем, кроме объявлений аренды (папка «Аренда <код>»)
+    if j.get('groups') and not _groups_allowed(j, folder):
+        log(f"группы убраны: рилс не объявление аренды (решение 25.11.2026) — {getattr(folder, 'name', folder)}")
+        j['groups'] = []
     if j.get('groups') or j.get('dry'):
         _pick_groups(page, j, folder)
     if j.get('mode') == 'live':                    # с 08.11.2026 все рилсы — сразу
@@ -407,12 +413,29 @@ def _set_cover(page, cover):
     human_click(page, page.get_by_text('Редактировать', exact=True).first)
     pause(2, 4)
     # кнопка «Загрузить» (а не надпись «Загрузить свою миниатюру»)
-    btn = page.get_by_role('button', name='Загрузить', exact=True)
-    if not btn.count():
-        btn = page.get_by_text('Загрузить', exact=True)
-    with page.expect_file_chooser(timeout=15000) as fc:
-        human_click(page, btn.last)
-    fc.value.set_files(str(cover))
+    # 20.11.2026: окно выбора файла не открылось (Timeout filechooser) — сначала кладём файл прямо в поле
+    # миниатюры (input[type=file] с картинками в окне), окно выбора — только запасной путь, 2 попытки
+    done = False
+    for sel in ('[role="dialog"] input[type="file"][accept*="jpg"]', '[role="dialog"] input[type="file"][accept*="image"]',
+                'input[type="file"][accept*="jpg"]', 'input[type="file"][accept*="image"]'):
+        try:
+            inp = page.locator(sel)
+            if inp.count():
+                inp.last.set_input_files(str(cover)); done = True; break
+        except Exception:
+            pass
+    if not done:
+        btn = page.get_by_role('button', name='Загрузить', exact=True)
+        if not btn.count():
+            btn = page.get_by_text('Загрузить', exact=True)
+        for attempt in range(2):
+            try:
+                with page.expect_file_chooser(timeout=20000) as fc:
+                    human_click(page, btn.last)
+                fc.value.set_files(str(cover)); done = True; break
+            except Exception:
+                if attempt: raise
+                pause(3, 5)
     pause(6, 10)
     if not _close_cover_dialog(page):
         raise RuntimeError('окно миниатюры не закрылось после «Сохранить»')
@@ -583,6 +606,49 @@ def _verify(page, first_line, hhmm=None):
 class DryRun(Exception):
     pass
 
+# 26.11.2026 (решение Евгения): группы, где по правилам в каждом объявлении нужен номер телефона.
+# Админ «Валенсия. Комнаты…» (Надежда Ткачева) 26.11 попросила указать телефон. Список групп — в проекте
+# «FB — группы, где в объявлении обязателен телефон (с 26.11.2026)»
+PHONE_LINE = 'Телефон и WhatsApp: +34 624 916 605'
+PHONE_GROUPS = [
+    'Валенсия. Комнаты. Квартиры. Аренда. Продажа.',   # админ просит телефон (26.11.2026)
+    'Доска объявлений. Валенсийское сообщество.',       # правило 4: в объявлении контактная информация
+]
+# Группы, где номера телефонов в публикациях ЗАПРЕЩЕНЫ (только в личку): если телефон дописан — их убираем
+NO_PHONE_GROUPS = [
+    'ВАЛЕНСИЯ ПО-РУССКИ',
+]
+
+def _norm_g(s):
+    return re.sub(r'\s+', ' ', str(s)).strip().lower().rstrip('.')
+
+def _add_phone(text, j):
+    groups = [_norm_g(g) for g in (j.get('groups') or [])]
+    need = [g for g in PHONE_GROUPS if _norm_g(g) in groups]
+    has = '624 916 605' in text or '624916605' in text
+    if not need and not has:
+        return text
+    bad = [_norm_g(g) for g in NO_PHONE_GROUPS]
+    if j.get('groups') and any(_norm_g(g) in bad for g in j['groups']):
+        j['groups'] = [g for g in j['groups'] if _norm_g(g) not in bad]
+        log("группа «ВАЛЕНСИЯ ПО-РУССКИ» убрана: там номера телефонов в публикациях запрещены")
+    if has:
+        return text
+    log(f"телефон дописан в конец текста — группа требует номер: {need[0]}")
+    return text.rstrip() + '\n\n' + PHONE_LINE
+
+def _groups_allowed(j, folder):
+    """25.11.2026: группы у рилса — только у объявления аренды: kind «arenda» и папка «Аренда <код>».
+    Рилсы тематических каруселей тоже идут с kind «arenda», но папка у них другая — им групп нет."""
+    name = getattr(folder, 'name', str(folder)).strip().lower()
+    return j.get('kind') == 'arenda' and name.startswith('аренда')
+
+JS_PICKER_CHECKED = r"""() => {
+  const dlg = [...document.querySelectorAll('[role=dialog]')].find(d => d.innerText.includes('Публикация в группах'));
+  if (!dlg) return -1;
+  return dlg.querySelectorAll('[aria-checked="true"], input[type=checkbox]:checked').length;
+}"""
+
 def _pick_groups(page, j, folder):
     """10.11.2026: группы отмечаются прямо в окне Reels при публикации («Поделиться в группах»),
     как текстовые посты. Список групп — в задании ("groups"). Не вышло отметить — рилс всё равно
@@ -613,6 +679,8 @@ def _pick_groups(page, j, folder):
         return
     if j.get('dry'):
         log(f"окно групп рилса, все {len(available)}: {'; '.join(available)}")
+        try: log(f"окно групп рилса: отмечено до наших кликов — {page.evaluate(JS_PICKER_CHECKED)}")
+        except Exception: pass
     picked, miss = [], []
     for g in want:
         r = _find_row(page, g)
@@ -632,6 +700,8 @@ def _pick_groups(page, j, folder):
             log(f'не отметилась группа: {g}')
     _clear_search(page)
     if j.get('dry'):
+        try: log(f"ПРОВЕРКА: отмечено групп перед закрытием — {page.evaluate(JS_PICKER_CHECKED)}")
+        except Exception: pass
         log(f"ПРОВЕРКА рилс+группы без публикации: сразу в окне {len(available)} групп; из задания найдено "
             f"{len(picked)} из {len(want)}{'; нет: ' + '; '.join(miss) if miss else ''} — {name}")
         _debug(page, f"проверка групп рилса {name[:25]}")

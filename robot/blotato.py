@@ -17,6 +17,7 @@
 # 07.11.2026: упавшие сети перевыкладывает только облачный сторож (_blotato_повторы.json), компьютер подхватывает новый id.
 # 09.11.2026: Blotato часто оставляет X и Bluesky в «in-progress», хотя пост вышел. Bluesky теперь проверяется напрямую
 # через открытый API (без ключа), X без ошибки через 2 часа помечается «вышел?» без тревоги. Копия до правки — blotato.py.bak0911.
+# 23.11.2026: side_retry — разовая выкладка в X/Bluesky/LinkedIn по _соцсети_повтор.txt (копия до правки — blotato.py.bak2311side).
 # 11.11.2026: новые ролики в Blotato (IG, TikTok, YouTube, Threads) ставит облако — рубильник _blotato_облако_вкл.txt.
 # Компьютер забирает записи из _blotato_облако.json (_adopt_cloud) и дальше проверяет, X/Bluesky/LinkedIn, архив. Копия до правки — blotato.py.bak1111.
 # С 23.10.2026 опубликованные папки — по месяцам: «!!!ШОРТЫ ОПУБЛИКОВАННЫЕ\Октябрь 2026», список роликов — один, в корне.
@@ -39,6 +40,8 @@ X_START = '2026-10-23'
 # 26.10.2026: 1 в день до 4.11, неделя по 2, две недели по 3, с 26.11 — все 4
 X_PLAN = [('2026-11-04', 1), ('2026-11-11', 2), ('2026-11-25', 3), ('9999-12-31', 4)]
 X_MAX_SEC = 140                   # видео в X — не длиннее 2:20
+X_SAFE_SEC = 139                  # 21.11.2026: ровно 2:20 X может не принять — всё, что длиннее 2:19, режем до 2:19
+X_TRIM_MAX = 180                  # режем только ролики до 3:00 (длиннее — пропуск, иначе теряется слишком много)
 X_MAX_TEXT = 280
 
 # LinkedIn (личный профиль): с какой даты, в какие дни недели (0=пн … 5=сб), сколько роликов в такой день
@@ -61,7 +64,8 @@ BS_START = '2026-10-24'
 BS_PLAN = [('2026-11-06', 1), ('2026-11-13', 2), ('2026-11-27', 3), ('9999-12-31', 4)]
 BS_MAX_SEC = 180                  # видео в Bluesky — не длиннее 3:00
 BS_MAX_TEXT = 300
-SIDE_AHEAD = 2                    # 17.11.2026 (решение Евгения): X, Bluesky, LinkedIn — только сегодня + завтра (было 3 с 16.11)
+BS_MAX_MB = 95                     # 19.11.2026: Bluesky принимает видео до 100 МБ — тяжелее уходит облегчённой копией
+SIDE_AHEAD = 3                    # 23.11.2026 (решение Евгения): все сети, включая X, Bluesky, LinkedIn, — на 3 дня (сегодня + 2); было 2 с 17.11
 
 # Плейлисты YouTube (новая структура из 10 плейлистов, решение Евгения 25.10.2026;
 # файл проекта «YouTube — плейлисты и автораскладка шортсов»). Один плейлист на шортс, по id.
@@ -102,7 +106,158 @@ def _key():
             return k.read_text(encoding='utf-8-sig').strip()
     return None
 
+# 06.12.2026 (решение Евгения): в Threads ссылки в посте режут охват, а в ответах кликаются и там много просмотров.
+# Под каждым нашим постом Threads — ОДИН ответ-продолжение (additionalPosts) с рекламой: по теме ролика, иначе по кругу.
+_TH_LBL = {
+ "avto": "🚗 Аренда авто по Испании и Европе",
+ "bilety": "✈️ Дешёвые авиабилеты из Испании",
+ "oteli": "🏨 Отели по всему миру",
+ "simbye": "📲 eSIM −15% по промокоду KALMYKOV — интернет в поездке",
+ "transfer": "🚕 Трансфер из аэропорта — заранее и по фиксированной цене",
+ "ekskursii": "🗺 Экскурсии по Испании на русском от местных гидов",
+ "muzei": "🏛 Экскурсии и билеты на достопримечательности по всему миру",
+ "tiqets": "🎫 Билеты в музеи без очереди",
+ "audiogid": "🎧 Аудиогид на русском в телефоне — гуляете сами",
+ "sputnik": "🗺 Экскурсии по Валенсии, Барселоне и Мадриду на русском",
+ "bagazh": "🧳 Камера хранения — оставить чемодан на пару часов",
+ "vio": "🔎 Где тот же отель дешевле — сравнение цен",
+ "airalo": "📶 eSIM Airalo — интернет по всей Европе без роуминга",
+ "esim": "🌐 eSIM Yesim — интернет в 200+ странах",
+ "economybookings": "🚙 Прокат авто в аэропортах Испании — сравнение цен",
+ "qeeq": "🚘 Прокат авто на долгий срок дешевле",
+ "autoeurope": "🚗 Прокат авто с базовой страховкой в цене",
+ "getrentacar": "🔑 Машина от местных прокатов без большого депозита",
+ "welcome": "🚖 Встреча в аэропорту с водителем, цена известна заранее",
+ "aviaapp": "🔔 Приложение Aviasales — сообщит, когда билет подешевеет",
+ "kompensaciya": "✈️ Задержали или отменили рейс — проверьте, положена ли компенсация",
+ "yuristy": "⚖️ Бесплатная консультация юриста: ВНЖ, временная защита, налоги",
+ "strahovka": "🛡 Страховка квартиры, здоровья, жизни — напишите специалисту",
+ "ipoteka": "🏦 Ипотека в Испании — брокер подберёт банк, помогает и после отказов",
+ "rastamozhka": "🚙 Растаможка и перерегистрация авто, обмен прав, пригон и покупка на аукционах",
+ "investory": "🏚 Квартиры с жильцами и с торгов — для инвесторов",
+ "oae": "🌴 Недвижимость в ОАЭ — через проверенного партнёра",
+ "mebel": "🪑 Мебель на заказ — кухни и шкафы под ваш размер",
+ "remont": "🔨 Ремонт квартиры под ключ",
+ "kondicionery": "❄️ Кондиционеры: установка и чистка",
+ "legalizaciya": "💶 Как законно завести свои деньги на испанский счёт",
+ "upravlenie": "🏠 Сдавать квартиру без хлопот с жильцами и поломками",
+ "bbva": "💳 Счёт в BBVA и бонус до 450 € по коду приглашения",
+ "cheklist": "📋 Бесплатный чек-лист: 10 пунктов до подписи договора аренды",
+ "razbor": "📝 Разбор договора аренды или покупки — от 50 €",
+ "priehal": "📗 Гайд «Приехал в Испанию»: защита, TIE, прописка, банк — всё по шагам, с телефонами",
+ "arendagaid": "📘 Гайд «Аренда жилья в Испании»: что проверить, прежде чем отдать деньги",
+ "videogaid": "🎬 Видеогайд «Договор без ловушек»: проверьте свой договор аренды сами — 29 €",
+ "montazh": "🎬 Монтаж роликов через Telegram-бота — 200 бесплатных кредитов",
+ "espanole": "🇪🇸 Испанский в Валенсии — школа Españolé: курсы от 16 лет, жильё от школы, экзамен DELE",
+ "aip": "🎓 Учебная виза в Испанию — годовой курс испанского в AIP Language Institute",
+ "euroace": "🗣 Разговорный испанский вечером после работы — школа Euroace в Валенсии",
+ "vpn": "🔐 VPN NordVPN: свои сайты, банк и ТВ из Испании, защита в кафе и аэропорту",
+ "surfshark": "🛡 VPN Surfshark: одна подписка на все телефоны и ноутбуки семьи",
+ "hidemy": "🕶 VPN HideMy.name: сайт и поддержка на русском",
+ "petplan": "🐶 Страховка для собаки или кошки в Испании — лечение и ответственность",
+ "petgood": "🦴 Корм, лакомства и всё для питомца с доставкой по Испании",
+ "fit2trip": "🧳 Страховка в поездку онлайн — оформляется за пару минут",
+ "amigo": "📶 eSIM Amigo — интернет в поездке без роуминга",
+ "talkual": "🇬🇧 Английский онлайн с преподавателем — для взрослых в Испании",
+ "vosk": "🗿 Музей восковых фигур Барселоны — билеты онлайн",
+ "fallasgaid": "🔥 Гайд «Фальяс 2027 в Валенсии»: что смотреть, когда и где жить — 4,95 € до 31 января",
+ "amazon": "🛒 Что купить в съёмную квартиру в Испании — подборка на Amazon (партнёрская ссылка)",
+ "ekonomika": "💶 Цены, налоги и пенсии в Испании коротко каждый день в моём канале",
+ "novosti": "📰 Новости и законы Испании коротко в моём канале",
+ "sait": "🏠 Аренда, покупка и все мои контакты"
+}
+_TH_URL = {'ekonomika': 'https://t.me/ispaniya_ekonomika', 'novosti': 'https://t.me/ispaniya_zakony',
+           'sait': 'https://kalmykovgroup.com/?src=th'}
+# Круг и темы — копия sait/_kg/ads.js (круг Telegram-каналов) на 06.12.2026 + наши два канала через каждые 9 позиций + сайт
+_TH_TOPIC = [
+    ('европротокол|авари|\\bдтп\\b', 'strahovka'),
+    ('испанск\\w* (язык|слов)|школ\\w* испанск|языков\\w* школ|españolé|espanole|(учить|учат|урок\\w*|курс\\w*) испанск', 'espanole'),
+    ('фальяс|фалья|fallas|falles|масклет|mascl', 'fallasgaid'),
+    ('(отмен|задерж)\\S*.{0,15}(рейс|вылет)|забаст\\S*.{0,40}(аэропорт|авиа|пилот|ryanair|vueling|iberia)', 'kompensaciya'),
+    ('ипотек|euribor|еврибор', 'ipoteka'),
+    ('растамож|украинск\\S* номер|перерегистрац|покупк\\S* (авто|машин)|купить (авто|машин)', 'rastamozhka'),
+    ('окупас|okupa|торг(и|ах|ов)\\b|аукцион|инвестор|жильц\\S* (не|без)', 'investory'),
+    ('легализац|происхожден\\S* (денег|средств)|перевести деньги|перевод\\S* денег', 'legalizaciya'),
+    ('внж|временн\\S* защит|арраиго|arraigo|гражданств|extranjer|миграцион|\\bnie\\b|\\btie\\b|налог|декларац|наследств|адвокат|юрист', 'yuristy'),
+    ('временн\\S* защит|\\bnie\\b|\\btie\\b|прописк|empadron|переезд|приехал|украин\\S* беженц|creade', 'priehal'),
+    ('открыть сч[её]т|банковск\\S* сч[её]т|\\bbbva\\b|банк\\S* (комисс|карт)', 'bbva'),
+    ('договор\\S* (аренд|купл|покуп)', 'razbor'),
+    ('договор\\S* (аренд|купл|покуп)', 'videogaid'),
+    ('аренд\\S* (квартир|жиль)|залог|хозяин|арендатор|жилец|съ[её]м', 'cheklist'),
+    ('аренд\\S* (квартир|жиль)|залог|хозяин|арендатор|жилец|съ[её]м', 'arendagaid'),
+    ('сдава\\S* квартир|туристическ\\S* квартир|посуточн', 'upravlenie'),
+    ('кондиционер|жар[аы]\\b|зно[йя]', 'kondicionery'),
+    ('ремонт\\S* (квартир|дом|жиль)|строител', 'remont'),
+    ('мебел|кухн', 'mebel'),
+    ('сырост|плесен|отоплен|обогрев|осушител|холодно в квартир', 'amazon'),
+    ('эмират|оаэ|дуба[йе]', 'oae'),
+    ('учебн\\S* виз|студенческ\\S* виз|виз\\S* (на |для )?учеб|поступ\\S* в (вуз|университет)', 'aip'),
+    ('испанск\\S* (язык|курс)|курс\\S* испанск|учить испанск|языков\\S* школ|школ\\S* испанск|\\bdele\\b', 'espanole'),
+    ('испанск\\S* (язык|курс)|курс\\S* испанск|учить испанск|языков\\S* школ|\\bdele\\b', 'euroace'),
+    ('\\bvpn\\b|\\bвпн\\b|блокир\\S* (сайт|доступ|приложен)|wi-?fi|вайфай|кибератак|хакер|утечк\\S* данных', 'vpn'),
+    ('монтаж|блогер|tiktok|тикток|youtube|ютуб|instagram|инстаграм|соцсет', 'montazh'),
+    ('собак|кошк|питом|ветеринар|животн|\\bпс[ауо]\\b', 'petplan'),
+    ('собак|кошк|питом|корм', 'petgood'),
+    ('английск', 'talkual'),
+    ('страхов\\S* (в поездк|путешеств|для визы)|шенген', 'fit2trip'),
+    ('страхов', 'strahovka'),
+    ('рейс|самол[её]т|аэропорт|авиа|лоукост|ryanair|vueling|iberia|wizz', 'bilety'),
+    ('машин|авто|водител|дтп|\\bdgt\\b|прав[ао]? |бензин|трасс|itv|парков', 'avto'),
+    ('роуминг|мобильн|связь|интернет|сим-карт|\\besim\\b', 'simbye'),
+    ('музе|выставк|достопримечат', 'muzei'),
+    ('экскурс|гид', 'ekskursii'),
+    ('отпуск|турист|туризм|отел|путешеств|праздник|пасх|рождеств|мост', 'oteli'),
+    ('цен[аыу]|св[её]т\\b|зарплат|пенси|меркадон|деньг|\\bевро\\b', 'ekonomika'),
+    ('закон|новост|забастов', 'novosti'),
+]
+_TH_RING = ["avto", "ipoteka", "priehal", "petplan", "bilety", "cheklist", "oteli", "rastamozhka", "arendagaid", "ekonomika", "simbye", "yuristy", "espanole", "muzei", "investory", "transfer", "vpn", "bbva", "aip", "novosti", "videogaid", "ekskursii", "fit2trip", "mebel", "bagazh", "strahovka", "priehal", "audiogid", "razbor", "ekonomika", "euroace", "talkual", "vio", "oae", "economybookings", "surfshark", "arendagaid", "remont", "airalo", "novosti", "legalizaciya", "tiqets", "kondicionery", "petgood", "espanole", "welcome", "upravlenie", "sputnik", "hidemy", "ekonomika", "videogaid", "aviaapp", "montazh", "qeeq", "esim", "vosk", "autoeurope", "amigo", "getrentacar", "novosti", "fallasgaid", "amazon", "sait"]
+
+# 08.12.2026 (решение Евгения): текстовые посты в Threads залетают чаще роликов — под ними только денежная реклама
+_TH_MONEY = ["yuristy", "espanole", "arendagaid", "ipoteka", "videogaid", "cheklist", "euroace", "priehal", "strahovka", "yuristy", "espanole", "aip", "legalizaciya", "videogaid"]  # 08.12.2026: + видеогайд 29 € (дважды)
+
+def _th_is_text(c):
+    m = [str(u).lower() for u in (c.get('mediaUrls') or [])]
+    return not any(re.search(r'\.(mp4|mov|m4v|webm)(\?|$)|video', u) for u in m)
+
+def _th_ad(text, money=False):
+    key = None
+    low = (text or '').lower()[:400]
+    for pat, k in _TH_TOPIC:
+        if re.search(pat, low):
+            key = k; break
+    if money and key not in _TH_MONEY:
+        key = None
+    if not key:
+        p = QUEUE / ('_threads_krug_money.txt' if money else '_threads_krug.txt')
+        ring = _TH_MONEY if money else _TH_RING
+        try:
+            i = int(p.read_text(encoding='utf-8').strip() or 0)
+        except Exception:
+            i = 0
+        key = ring[i % len(ring)]
+        try:
+            p.write_text(str(i + 1), encoding='utf-8')
+        except Exception:
+            pass
+    url = _TH_URL.get(key) or f'https://kalmykovgroup.com/go/{key}?src=th'
+    return f"{_TH_LBL[key]}: {url}"
+
+# 08.12.2026: ответ-реклама через Blotato выключен — с ним Threads отвечал «Fatal» (07.12: 4 ошибки, все у постов с рекламой, без рекламы — ни одной),
+# робот перевыкладывал и мог задвоить. Рекламу под постами ставит задача «Threads: реклама под постами» через браузер. Включить — True
+TH_ADS_ON = False
+
+def _th_add(body):
+    try:
+        c = ((body or {}).get('post') or {}).get('content') or {}
+        if c.get('platform') == 'threads' and not c.get('additionalPosts'):
+            c['additionalPosts'] = [{'text': _th_ad(c.get('text', ''), _th_is_text(c)), 'mediaUrls': []}]
+    except Exception as ex:
+        log(f"Threads реклама-ответ: {str(ex)[:100]}")
+    return body
+
 def _req(method, path, body=None, key=None):
+    if TH_ADS_ON and method == 'POST' and path == '/posts':
+        body = _th_add(body)
     data = json.dumps(body).encode() if body is not None else None
     h = {'blotato-api-key': key}
     if data is not None:                       # 16.11.2026: DELETE с Content-Type и пустым телом Blotato отвечает 400
@@ -114,7 +269,33 @@ def _req(method, path, body=None, key=None):
     except urllib.error.HTTPError as e:
         raise RuntimeError(f"{method} {path}: {e.code} {e.read()[:300].decode('utf-8', 'replace')}")
 
+BIG = 350 * 1024 * 1024   # 05.12.2026: Blotato (наш тариф) не берёт файлы больше 400 МБ — «File exceeds the maximum upload size»
+
+def _shrink(path):
+    """05.12.2026 (решение Евгения, ролик «Декабрь, на улице плюс 16» 458 МБ упал во всех 4 сетях):
+    видео больше 350 МБ перед загрузкой пережимаем во временную копию (H.264 CRF 21, до 12 Мбит/с, AAC 192k).
+    Исходник на Диске не трогаем. Не вышло или стало не меньше — отдаём исходник как есть."""
+    try:
+        if path.suffix.lower() != '.mp4' or path.stat().st_size <= BIG:
+            return path
+        ff = _ffmpeg()
+        if not ff:
+            log(f'ОШИБКА видео {path.name} {path.stat().st_size // 1048576} МБ — больше 400 МБ Blotato не возьмёт, а ffmpeg не найден')
+            return path
+        import tempfile
+        out = type(path)(tempfile.gettempdir()) / f'blotato_small_{os.getpid()}_{abs(hash(str(path))) % 10**8}.mp4'
+        subprocess.run([ff, '-v', 'error', '-y', '-i', str(path), '-map', '0:v:0', '-map', '0:a?', '-c:v', 'libx264',
+                        '-preset', 'veryfast', '-crf', '21', '-maxrate', '12M', '-bufsize', '24M', '-pix_fmt', 'yuv420p',
+                        '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', str(out)], check=True, timeout=3600)
+        if out.exists() and 1024 * 1024 < out.stat().st_size < path.stat().st_size:
+            log(f'видео {path.name}: {path.stat().st_size // 1048576} МБ → {out.stat().st_size // 1048576} МБ (пережал перед Blotato)')
+            return out
+    except Exception as ex:
+        log(f'ОШИБКА пережать {path.name}: {str(ex)[:200]}')
+    return path
+
 def _upload(path, key):
+    path = _shrink(path)
     up = _req('POST', '/media/uploads', {'filename': 'video.mp4' if path.suffix.lower() == '.mp4' else 'cover.jpg'}, key)
     ctype = 'video/mp4' if path.suffix.lower() == '.mp4' else 'image/jpeg'
     r = urllib.request.Request(up['presignedUrl'], data=path.read_bytes(), method='PUT', headers={'Content-Type': ctype})
@@ -137,6 +318,20 @@ def _full(x):
         x = (x.get('error') or '') if x.get('status') in ('ошибка', 'очередь полна') else ''
     x = str(x or '')
     return '20010' in x or 'maximum number of scheduled' in x
+
+def _ig_tags(t, n=5):
+    """27.11.2026: Instagram берёт не больше 5 хештегов (Blotato 422, код 30004). Лишние с конца убираем."""
+    tags = re.findall(r'#\w+', t or '')
+    if len(tags) <= n:
+        return t
+    keep = n
+    def cut(m):
+        nonlocal keep
+        if keep > 0:
+            keep -= 1; return m.group(0)
+        return ''
+    t = re.sub(r'#\w+', cut, t)
+    return re.sub(r'[ \t]+\n', '\n', re.sub(r'[ \t]{2,}', ' ', t)).rstrip()
 
 def _has(e, plat):
     """Сеть уже поставлена (или окончательно упала). Пост, не вставший из-за полной очереди, — не считается."""
@@ -224,6 +419,11 @@ def _ffmpeg():
     f = shutil.which('ffmpeg')
     if f:
         return f
+    try:                                                         # 21.11.2026: облако (GitHub) — ffmpeg из imageio-ffmpeg
+        import imageio_ffmpeg
+        return imageio_ffmpeg.get_ffmpeg_exe()
+    except Exception:
+        pass
     la = os.environ.get('LOCALAPPDATA', '')
     for pat in (os.path.join(la, 'Microsoft', 'WinGet', 'Links', 'ffmpeg.exe'),
                 os.path.join(la, 'Microsoft', 'WinGet', 'Packages', '*FFmpeg*', '*', 'bin', 'ffmpeg.exe'),
@@ -276,6 +476,184 @@ def _tiktok_video(video, cover):
     except Exception as ex:
         log(f"BLOTATO TikTok: обложку вшить не вышло ({str(ex)[:150]}) — уходит обычное видео")
         return None
+
+def _bs_video(nm):
+    """19.11.2026: видео для Bluesky. Bluesky не берёт файлы тяжелее 100 МБ («Failed to upload video to Bluesky: Bad Request»,
+    так упал «90 АВТО Цвет парковки», 358 МБ). Тяжелее BS_MAX_MB — облегчённая копия ffmpeg под ~90 МБ, только для Bluesky.
+    Возвращает путь к копии или None (копия не нужна или не вышла)."""
+    src = None
+    for d in [PUB / nm] + sorted(DONE_DIR.glob('*/' + re.sub(r'^\d+\s+', '', nm)), reverse=True):
+        if d.exists():
+            src = next((f for f in d.glob('*.mp4') if f.name.startswith('!!!')), None)
+            if src:
+                break
+    if not src or src.stat().st_size <= BS_MAX_MB * 1024 * 1024:
+        return None
+    ff = _ffmpeg()
+    dur = _duration(src)
+    if not ff or not dur:
+        log(f"BLOTATO Bluesky — {nm}: видео {src.stat().st_size // 1048576} МБ, облегчить нечем (ffmpeg или длина) — уходит как есть")
+        return None
+    kbps = max(800, min(6000, int(88 * 8 * 1024 / dur) - 160))      # ~88 МБ на весь ролик, звук 128k
+    out = os.path.join(tempfile.gettempdir(), 'blotato_bluesky.mp4')
+    flags = 0x08000000 if os.name == 'nt' else 0
+    cmd = [ff, '-v', 'error', '-y', '-i', str(src), '-vf', "scale='min(1080,iw)':-2", '-c:v', 'libx264', '-preset', 'veryfast',
+           '-b:v', f'{kbps}k', '-maxrate', f'{int(kbps * 1.3)}k', '-bufsize', f'{kbps * 2}k', '-pix_fmt', 'yuv420p',
+           '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', out]
+    try:
+        r = subprocess.run(cmd, capture_output=True, timeout=1800, creationflags=flags)
+        if r.returncode != 0 or not os.path.exists(out) or os.path.getsize(out) < 100000:
+            log(f"BLOTATO Bluesky — {nm}: облегчить не вышло ({(r.stderr or b'').decode('utf-8', 'replace')[-200:]})")
+            return None
+        from pathlib import Path
+        log(f"BLOTATO Bluesky — {nm}: {src.stat().st_size // 1048576} МБ → {os.path.getsize(out) // 1048576} МБ (копия для Bluesky)")
+        return Path(out)
+    except Exception as ex:
+        log(f"BLOTATO Bluesky — {nm}: облегчить не вышло ({str(ex)[:150]})")
+        return None
+
+def _x_video(nm):
+    """21.11.2026 (слово Евгения): X берёт видео до 2:20, ровно 2:20 может не пройти. Ролик длиннее 2:19 (до 3:00) —
+    копия, обрезанная до 2:19 (без перекодирования), только для X. Возвращает путь к копии или None (не нужна или не вышла)."""
+    src = None
+    for d in [PUB / nm] + sorted(DONE_DIR.glob('*/' + re.sub(r'^\d+\s+', '', nm)), reverse=True):
+        if d.exists():
+            src = next((f for f in d.glob('*.mp4') if f.name.startswith('!!!')), None)
+            if src:
+                break
+    dur = _duration(src) if src else None
+    if not dur or dur <= X_SAFE_SEC:
+        return None
+    ff = _ffmpeg()
+    if not ff:
+        log(f"BLOTATO X — {nm}: видео {int(dur)} с, обрезать нечем (нет ffmpeg) — уходит как есть")
+        return None
+    out = os.path.join(tempfile.gettempdir(), 'blotato_x.mp4')
+    flags = 0x08000000 if os.name == 'nt' else 0
+    try:
+        r = subprocess.run([ff, '-v', 'error', '-y', '-i', str(src), '-t', str(X_SAFE_SEC), '-c', 'copy',
+                            '-movflags', '+faststart', out], capture_output=True, timeout=600, creationflags=flags)
+        if r.returncode != 0 or not os.path.exists(out) or os.path.getsize(out) < 100000:
+            log(f"BLOTATO X — {nm}: обрезать не вышло ({(r.stderr or b'').decode('utf-8', 'replace')[-200:]})")
+            return None
+        from pathlib import Path
+        log(f"BLOTATO X — {nm}: {int(dur)} с → {X_SAFE_SEC} с (копия для X)")
+        return Path(out)
+    except Exception as ex:
+        log(f"BLOTATO X — {nm}: обрезать не вышло ({str(ex)[:150]})")
+        return None
+
+BS_RETRY = QUEUE / '_bluesky_повтор.txt'        # 19.11.2026: папки (по одной в строке), которые заново поставить в Bluesky
+
+def bs_retry(key, s):
+    """Разовая перевыкладка в Bluesky упавших роликов из файла _bluesky_повтор.txt (только компьютер, облако это не вызывает).
+    Тяжёлое видео — облегчённой копией (_bs_video). Обработанные строки убираются, пустой файл удаляется."""
+    if not BS_RETRY.exists():
+        return
+    names = [l.strip() for l in BS_RETRY.read_text(encoding='utf-8-sig').splitlines() if l.strip()]
+    acc = s.get('_accounts') or _accounts(key, s)
+    left = []
+    for nm in names:
+        e = s.get(nm)
+        x = (e or {}).get('posts', {}).get('bluesky') or {}
+        if not e or not e.get('video') or 'bluesky' not in acc:
+            log(f"BLOTATO Bluesky повтор — {nm}: нет в учёте, пропускаю"); continue
+        if x.get('status') in ('запланирован', 'вышел'):
+            continue
+        d = PUB / nm
+        if not d.exists():
+            d = next(iter(sorted(DONE_DIR.glob('*/' + re.sub(r'^\d+\s+', '', nm)), reverse=True)), d)
+        try:
+            if not e.get('video_bs'):
+                bsv = _bs_video(nm)
+                if bsv:
+                    e['video_bs'] = _upload(bsv, key); _save(s)
+            at = datetime.datetime.now() + datetime.timedelta(minutes=random.randint(20, 30))
+            body = {'post': {'accountId': acc['bluesky'],
+                             'content': {'text': _x_text(read_pack(d), nm, BS_MAX_TEXT),
+                                         'mediaUrls': [e.get('video_bs') or e['video']], 'platform': 'bluesky'},
+                             'target': {'targetType': 'bluesky'}},
+                    'scheduledTime': at.astimezone().isoformat(timespec='seconds')}
+            r = _req('POST', '/posts', body, key)
+            e['posts']['bluesky'] = {'id': r.get('postSubmissionId'), 'status': 'запланирован', 'повтор': at.isoformat(timespec='minutes')}
+            _save(s)
+            log(f"BLOTATO Bluesky повтор {at:%Y-%m-%d %H:%M} — {nm}")
+        except Exception as ex:
+            if _full(ex):
+                left.append(nm)
+            log(f"ОШИБКА blotato Bluesky повтор — {nm}: {str(ex)[:200]}")
+    if left:
+        BS_RETRY.write_text('\n'.join(left), encoding='utf-8')
+    else:
+        BS_RETRY.unlink(missing_ok=True)
+
+SIDE_RETRY = QUEUE / '_соцсети_повтор.txt'     # 23.11.2026: разовая выкладка уже вышедшего ролика в X / Bluesky / LinkedIn
+# строка: «сеть | папка | ГГГГ-ММ-ДД ЧЧ:ММ» (сеть: x, bluesky, linkedin; время необязательно — иначе через 20–30 мин)
+
+def side_retry(key, s):
+    """Разовая выкладка в X, Bluesky, LinkedIn по файлу _соцсети_повтор.txt (только компьютер). X — копия до 2:19,
+    Bluesky — облегчённая копия до 100 МБ, LinkedIn — исходное видео, текст упаковки без ссылок. Выполненные строки убираются."""
+    if not SIDE_RETRY.exists():
+        return
+    lines = [l.strip() for l in SIDE_RETRY.read_text(encoding='utf-8-sig').splitlines() if l.strip()]
+    acc = s.get('_accounts') or _accounts(key, s)
+    left = []
+    for line in lines:
+        parts = [x.strip() for x in line.split('|')]
+        if len(parts) < 2:
+            log(f"BLOTATO повтор соцсетей — непонятная строка: {line[:80]}"); continue
+        plat = _plat(parts[0])
+        nm = parts[1]
+        e = s.get(nm)
+        if plat not in ('twitter', 'bluesky', 'linkedin') or plat not in acc or not e or not e.get('video'):
+            log(f"BLOTATO повтор соцсетей — {line[:80]}: нет сети или ролика в учёте, пропускаю"); continue
+        x = (e.get('posts') or {}).get(plat) or {}
+        if x.get('status') in ('запланирован', 'вышел'):
+            continue
+        d = PUB / nm
+        if not d.exists():
+            d = next(iter(sorted(DONE_DIR.glob('*/' + re.sub(r'^\d+\s+', '', nm)), reverse=True)), d)
+        try:
+            at = None
+            if len(parts) > 2 and parts[2]:
+                at = datetime.datetime.fromisoformat(parts[2])
+            if not at or at < datetime.datetime.now() + datetime.timedelta(minutes=10):
+                at = datetime.datetime.now() + datetime.timedelta(minutes=random.randint(20, 30))
+            pack = read_pack(d)
+            vurl = e['video']
+            if plat == 'twitter':
+                if not e.get('video_x'):
+                    xv = _x_video(nm)
+                    if xv:
+                        e['video_x'] = _upload(xv, key); _save(s)
+                vurl = e.get('video_x') or vurl
+                text = _x_text(pack, nm, X_MAX_TEXT)
+            elif plat == 'bluesky':
+                if not e.get('video_bs'):
+                    bsv = _bs_video(nm)
+                    if bsv:
+                        e['video_bs'] = _upload(bsv, key); _save(s)
+                vurl = e.get('video_bs') or vurl
+                text = _x_text(pack, nm, BS_MAX_TEXT)
+            else:
+                text = _no_links(pack) or re.sub(r'^\d+\s+', '', nm)
+                if len(text) > LI_MAX_TEXT:
+                    text = text[:LI_MAX_TEXT - 1].rsplit(' ', 1)[0] + '…'
+            body = {'post': {'accountId': acc[plat], 'content': {'text': text, 'mediaUrls': [vurl], 'platform': plat},
+                             'target': {'targetType': plat}},
+                    'scheduledTime': at.astimezone().isoformat(timespec='seconds')}
+            r = _req('POST', '/posts', body, key)
+            e.setdefault('posts', {})[plat] = {'id': r.get('postSubmissionId'), 'status': 'запланирован', 'повтор': at.isoformat(timespec='minutes')}
+            _save(s)
+            log(f"BLOTATO повтор {plat} {at:%Y-%m-%d %H:%M} — {nm}")
+        except Exception as ex:
+            left.append(line)
+            log(f"ОШИБКА blotato повтор {plat} — {nm}: {str(ex)[:200]}")
+        time.sleep(2)
+    if left:
+        SIDE_RETRY.write_text('\n'.join(left), encoding='utf-8')
+    else:
+        SIDE_RETRY.unlink(missing_ok=True)
 
 def _when(fb_date, fb_time, now, name=None):
     # 07.11.2026 (решение Евгения): не ровно через 10 мин после FB, а через 5–40 мин — у каждого ролика своё
@@ -376,6 +754,8 @@ def schedule(key, s):
             if (e['posts'].get(p) or {}).get('status') == 'ошибка':
                 continue
             ptext = read_pack(folder, raw=True) if p == 'youtube' else text   # YouTube — упаковка как есть, со строкой про полное видео (решение 25.10.2026)
+            if p == 'instagram':
+                ptext = _ig_tags(ptext)
             if p == 'threads':
                 ptext = _threads_clean(ptext)
             if p == 'threads' and len(ptext) > 500:            # у Threads лимит 500 знаков
@@ -508,14 +888,16 @@ def _ramp(key, s, plat, skey, label, start, plan, max_sec, max_text):
             video = next((f for f in (PUB / nm).glob('*.mp4') if f.name.startswith('!!!')), None) \
                 if (PUB / nm).exists() else None
             d = _duration(video) if video else None
-            if d is None or d > max_sec:
+            lim = X_TRIM_MAX if plat == 'twitter' else max_sec   # 21.11.2026: X — до 3:00, лишнее обрежет _x_video
+            if d is None or d > lim:
                 skipped.append(f"{nm} ({'?' if d is None else int(d)} с)")
                 continue
             picked.append(nm)
         xs[date] = picked
         _save(s)
         if skipped:
-            log(f"{label} {date}: пропущены (длиннее {max_sec // 60}:{max_sec % 60:02d} или не прочитал длину): {', '.join(skipped)}")
+            lim = X_TRIM_MAX if plat == 'twitter' else max_sec
+            log(f"{label} {date}: пропущены (длиннее {lim // 60}:{lim % 60:02d} или не прочитал длину): {', '.join(skipped)}")
         if not picked:
             log(f"{label} {date}: подходящих роликов нет, в {label} сегодня ничего")
             continue
@@ -530,8 +912,27 @@ def _side_post(key, s, plat, label, picked, acc, max_text):
         if at < datetime.datetime.now() + datetime.timedelta(minutes=10):
             at = datetime.datetime.now() + datetime.timedelta(minutes=random.randint(20, 30))
         text = _x_text(read_pack(PUB / nm), nm, max_text)
+        vurl = e['video']
+        if plat == 'bluesky':                          # 19.11.2026: Bluesky — не больше 100 МБ
+            if not e.get('video_bs'):
+                try:
+                    bsv = _bs_video(nm)
+                    if bsv:
+                        e['video_bs'] = _upload(bsv, key); _save(s)
+                except Exception as ex:
+                    log(f"BLOTATO Bluesky — {nm}: копию загрузить не вышло ({str(ex)[:150]})")
+            vurl = e.get('video_bs') or vurl
+        if plat == 'twitter':                          # 21.11.2026: X — длиннее 2:19 режем до 2:19
+            if not e.get('video_x'):
+                try:
+                    xv = _x_video(nm)
+                    if xv:
+                        e['video_x'] = _upload(xv, key); _save(s)
+                except Exception as ex:
+                    log(f"BLOTATO X — {nm}: копию загрузить не вышло ({str(ex)[:150]})")
+            vurl = e.get('video_x') or vurl
         body = {'post': {'accountId': acc[plat],
-                         'content': {'text': text, 'mediaUrls': [e['video']], 'platform': plat},
+                         'content': {'text': text, 'mediaUrls': [vurl], 'platform': plat},
                          'target': {'targetType': plat}},
                 'scheduledTime': at.astimezone().isoformat(timespec='seconds')}
         try:
@@ -676,7 +1077,7 @@ def _find(items, p, e, text):
     for it in items:
         if _plat(it.get('platform') or (it.get('account') or {}).get('platform')) != p:
             continue
-        if any(v and v in (it.get('mediaUrls') or []) for v in (e.get('video'), e.get('video_tt'))):
+        if any(v and v in (it.get('mediaUrls') or []) for v in (e.get('video'), e.get('video_tt'), e.get('video_bs'))):
             return it
     head = (text or '').strip()[:60]
     for it in items:
@@ -716,6 +1117,34 @@ def _bsky_find(since, head=None, video=None, back=30):
     if not h and cands:
         return min(cands)[1]
     return None
+
+TH_HANDLE = 'kalmykov.rieltor.valencia'
+
+def _threads_find(head):
+    """Threads напрямую (07.12.2026): открытая страница профиля, ищем начало текста поста.
+    Blotato часто оставляет Threads в «scheduled», хотя пост вышел. True — нашли, None — не смогли проверить."""
+    if not (head or '').strip():
+        return None
+    url = f'https://www.threads.com/@{TH_HANDLE}'
+    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+                                 '(KHTML, like Gecko) Chrome/131.0 Safari/537.36', 'Accept-Language': 'ru,en;q=0.8'})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        html = r.read().decode('utf-8', 'ignore')
+    try:
+        html = re.sub(r'\\u([0-9a-fA-F]{4})', lambda m: chr(int(m.group(1), 16)), html)
+    except Exception:
+        pass
+    norm = lambda t: re.sub(r'\W+', '', (t or '').lower())
+    h = norm(_threads_clean(head).strip().split('\n')[0])[:25]
+    return True if h and h in norm(html) else None
+
+def _th_fatal_ok(head):
+    """07.12.2026 вечер: Blotato пишет «Could not publish on Threads: Fatal», а пост вышел («Пляж ничей»).
+    Перед ОШИБКОЙ по Threads смотрим профиль: пост есть — вышел, без тревоги."""
+    try:
+        return bool(_threads_find(head))
+    except Exception:
+        return False
 
 REPOSTS = QUEUE / '_blotato_повторы.json'   # пишет облачный сторож (07.11.2026), компьютер только читает
 
@@ -765,6 +1194,10 @@ def check(key, s):
                 x['status'] = 'вышел'; x['url'] = r.get('publicUrl')
                 continue
             if st == 'failed':
+                if p == 'threads' and _th_fatal_ok(read_pack(PUB / name)):
+                    x['status'] = 'вышел'; x['url'] = f'https://www.threads.com/@{TH_HANDLE}'
+                    log(f"BLOTATO threads — {name}: Blotato пишет ошибку ({(r.get('errorMessage') or '')[:80]}), но пост в Threads есть")
+                    continue
                 x['status'] = 'ошибка'; x['error'] = (r.get('errorMessage') or '')[:300]
                 log(f"ОШИБКА blotato {p} не вышел — {name}: {x['error'][:200]}")
                 continue
@@ -783,6 +1216,10 @@ def check(key, s):
                     if it.get('id') and it['id'] != x['id']:
                         x['id_old'], x['id'] = x['id'], it['id']
                     continue
+                if t == 'failed' and p == 'threads' and _th_fatal_ok(read_pack(PUB / name)):
+                    x['status'] = 'вышел'; x['url'] = f'https://www.threads.com/@{TH_HANDLE}'
+                    log(f"BLOTATO threads — {name}: Blotato пишет ошибку, но пост в Threads есть")
+                    continue
                 if t == 'failed':
                     x['status'] = 'ошибка'; x['error'] = (state.get('errorMessage') or '')[:300]
                     log(f"ОШИБКА blotato {p} не вышел — {name}: {x['error'][:200]}")
@@ -799,6 +1236,19 @@ def check(key, s):
                 if u:
                     x['status'] = 'вышел'; x['url'] = u
                     log(f"BLOTATO bluesky — {name}: Blotato молчит, но пост в Bluesky есть: {u}")
+                    continue
+            if p == 'threads':
+                try:
+                    found = _threads_find(read_pack(PUB / name))
+                except Exception as ex:
+                    found = None; why += f"; threads напрямую: {str(ex)[:80]}"
+                if found:
+                    x['status'] = 'вышел'; x['url'] = f'https://www.threads.com/@{TH_HANDLE}'
+                    log(f"BLOTATO threads — {name}: Blotato молчит, но пост в Threads есть")
+                    continue
+                if mins_p >= CHECK_ALERT_AFTER and 'failed' not in why:
+                    x['status'] = 'вышел?'; x['note'] = 'Blotato держит scheduled, ошибки нет'
+                    log(f"BLOTATO threads — {name}: статус от Blotato так и не пришёл, ошибки нет — считаю вышедшим")
                     continue
             if p == 'twitter' and mins_p >= CHECK_ALERT_AFTER:
                 x['status'] = 'вышел?'; x['note'] = 'Blotato не дал статус, ошибки нет'
@@ -858,7 +1308,7 @@ def move(key, s):
                 return None
         for it in items:
             c = (it.get('draft') or {}).get('content') or {}
-            same = any(v and v in (c.get('mediaUrls') or []) for v in (e.get('video'), e.get('video_tt'))) or \
+            same = any(v and v in (c.get('mediaUrls') or []) for v in (e.get('video'), e.get('video_tt'), e.get('video_bs'))) or \
                    (text and (c.get('text') or '').strip() == text.strip())
             if not same:
                 w = _when_local(it)
@@ -982,6 +1432,61 @@ def _text_target(p):
                 'isYourBrand': False, 'isAiGenerated': False, 'isDraft': False}
     return {'targetType': p}
 
+def _img_size(img):
+    try:
+        from PIL import Image
+        with Image.open(img) as im:
+            return im.size
+    except Exception:
+        pass
+    ff = _ffmpeg()
+    if not ff:
+        return None
+    try:
+        r = subprocess.run([ff, '-hide_banner', '-i', str(img)], capture_output=True, text=True, errors='replace', timeout=60)
+        m = re.search(r', (\d{2,5})x(\d{2,5})', r.stderr)
+        return (int(m.group(1)), int(m.group(2))) if m else None
+    except Exception:
+        return None
+
+def _ig_image(img):
+    """27.11.2026: Instagram берёт фото в ленту только с пропорциями от 4:5 до 1.91:1. Вертикальное 9:16 (1080x1920)
+    падает «The media could not be fetched from this URI». Копия только для Instagram: 1080x1350, картинка целиком
+    по центру, по краям размытый фон (текст на фото не обрезается). Пропорции и так подходят или не вышло — None."""
+    wh = _img_size(img)
+    if not wh:
+        return None
+    w, h = wh
+    if 0.8 <= w / h <= 1.91:
+        return None
+    out = __import__('pathlib').Path(tempfile.gettempdir()) / f"ig45_{img.stem}.jpg"
+    try:
+        from PIL import Image, ImageFilter
+        with Image.open(img) as im:
+            im = im.convert('RGB')
+            W, H = (1080, 1350) if w / h < 0.8 else (1080, 566)
+            k = max(W / w, H / h)
+            bg = im.resize((int(w * k) + 1, int(h * k) + 1)).crop((0, 0, W, H)).filter(ImageFilter.GaussianBlur(40))
+            k = min(W / w, H / h)
+            fg = im.resize((int(w * k), int(h * k)))
+            bg.paste(fg, ((W - fg.width) // 2, (H - fg.height) // 2))
+            bg.save(out, 'JPEG', quality=92)
+        return out
+    except Exception:
+        pass
+    ff = _ffmpeg()
+    if not ff:
+        return None
+    W, H = (1080, 1350) if w / h < 0.8 else (1080, 566)
+    vf = (f"split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=30[bg];"
+          f"[b]scale={W}:{H}:force_original_aspect_ratio=decrease[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2")
+    try:
+        subprocess.run([ff, '-y', '-hide_banner', '-loglevel', 'error', '-i', str(img), '-vf', vf, '-q:v', '2', str(out)],
+                       capture_output=True, timeout=120)
+        return out if out.exists() and out.stat().st_size > 0 else None
+    except Exception:
+        return None
+
 def schedule_text(key, s):
     if not TEXT_DIR.exists():
         return
@@ -1017,14 +1522,25 @@ def schedule_text(key, s):
             media = []
             if img and img.exists() and p in ('instagram', 'threads', 'twitter', 'bluesky', 'linkedin', 'tiktok') \
                     and (p in ('instagram', 'tiktok') or j.get('image_all')):
-                if not img_url:
-                    try:
-                        img_url = e['image_url'] = _upload(img, key)
-                    except Exception as ex:
-                        x['tries'] += 1; x['status'] = 'ошибка'; x['error'] = f"картинка: {str(ex)[:250]}"
-                        log(f"ОШИБКА текст-пост {p} — {f.stem}: картинка не загрузилась {str(ex)[:150]}")
-                        continue
-                media = [img_url]
+                if p == 'instagram' and not e.get('image_url_ig'):   # 27.11.2026: своя копия 4:5 для Instagram
+                    ig = _ig_image(img)
+                    if ig:
+                        try:
+                            e['image_url_ig'] = _upload(ig, key)
+                            log(f"текст-пост instagram — {f.stem}: фото переделано под 4:5")
+                        except Exception as ex:
+                            log(f"текст-пост instagram — {f.stem}: копия 4:5 не загрузилась {str(ex)[:150]}")
+                if p == 'instagram' and e.get('image_url_ig'):
+                    media = [e['image_url_ig']]
+                else:
+                    if not img_url:
+                        try:
+                            img_url = e['image_url'] = _upload(img, key)
+                        except Exception as ex:
+                            x['tries'] += 1; x['status'] = 'ошибка'; x['error'] = f"картинка: {str(ex)[:250]}"
+                            log(f"ОШИБКА текст-пост {p} — {f.stem}: картинка не загрузилась {str(ex)[:150]}")
+                            continue
+                    media = [img_url]
             if p in ('instagram', 'tiktok') and not media:
                 x['tries'] = TEXT_TRIES; x['status'] = 'ошибка'; x['error'] = 'Instagram без картинки не принимает'
                 log(f"ОШИБКА текст-пост instagram — {f.stem}: нет картинки"); continue
@@ -1039,6 +1555,8 @@ def schedule_text(key, s):
             try:
                 r = _req('POST', '/posts', body, key)
                 x.update(id=r.get('postSubmissionId'), status='отправлен', at=f"{at:%Y-%m-%d %H:%M}")
+                if p == 'threads':
+                    x['head'] = text[:200]      # 07.12.2026: для проверки профиля при «Fatal»
                 x.pop('error', None)
                 log(f"BLOTATO текст {p} — {f.stem}: отправлен")
             except Exception as ex:
@@ -1065,6 +1583,16 @@ def _safe_bsky(at):
     except Exception:
         return None
 
+def _text_head(name):
+    """Текст Threads из задания (папка «отправлено»), если в учёте нет head."""
+    for f in (TEXT_DIR / 'отправлено' / f'{name}.json', TEXT_DIR / f'{name}.json'):
+        try:
+            t = (json.loads(f.read_text(encoding='utf-8-sig')).get('texts') or {})
+            return t.get('threads') or next(iter(t.values()), '')
+        except Exception:
+            continue
+    return ''
+
 def check_text(key, s):
     from common import tg
     now = datetime.datetime.now()
@@ -1084,14 +1612,17 @@ def check_text(key, s):
             st = r.get('status')
             if st == 'published':
                 x['status'] = 'вышел'; x['url'] = r.get('publicUrl')
+            elif st == 'failed' and p == 'threads' and _th_fatal_ok(x.get('head') or _text_head(name)):
+                x['status'] = 'вышел'; x['url'] = f'https://www.threads.com/@{TH_HANDLE}'
+                log(f"BLOTATO текст-пост threads — {name}: Blotato пишет ошибку ({(r.get('errorMessage') or '')[:80]}), но пост в Threads есть")
             elif st == 'failed':
                 x['status'] = 'ошибка'; x['error'] = (r.get('errorMessage') or '')[:300]
                 log(f"ОШИБКА текст-пост {p} не вышел — {name}: {x['error'][:200]}")
             elif p == 'bluesky' and (u := _safe_bsky(datetime.datetime.fromisoformat(x['at']))):
                 x['status'] = 'вышел'; x['url'] = u
-            elif p == 'twitter' and now - datetime.datetime.fromisoformat(x['at']) > datetime.timedelta(hours=2):
+            elif p in ('twitter', 'threads') and now - datetime.datetime.fromisoformat(x['at']) > datetime.timedelta(hours=2):
                 x['status'] = 'вышел?'
-                log(f"BLOTATO текст-пост twitter — {name}: статус от Blotato не пришёл, ошибки нет — считаю вышедшим")
+                log(f"BLOTATO текст-пост {p} — {name}: статус от Blotato не пришёл, ошибки нет — считаю вышедшим")
             elif now - datetime.datetime.fromisoformat(x['at']) > datetime.timedelta(hours=2):
                 x['status'] = 'не ясно'
                 log(f"ОШИБКА текст-пост {p} — {name}: через 2 часа статус не ясен ({st})")
@@ -1168,6 +1699,8 @@ def _retry_full(key, s):
             if p not in acc or not _full((e.get('posts') or {}).get(p)):
                 continue
             ptext = read_pack(folder, raw=True) if p == 'youtube' else text
+            if p == 'instagram':
+                ptext = _ig_tags(ptext)
             if p == 'threads':
                 ptext = _threads_clean(ptext)
                 if len(ptext) > 500:
@@ -1195,6 +1728,44 @@ def _retry_full(key, s):
             e['status'] = 'запланирован'
         _save(s)
 
+SIDE_SW = QUEUE / '_blotato_облако_бок_вкл.txt'      # 21.11.2026: рубильник — X, Bluesky, LinkedIn ставит облако
+SIDE_ACK = QUEUE / '_blotato_облако_бок_принял.txt'
+SIDE_CLOUD = QUEUE / '_blotato_облако_бок.json'
+
+def _side_cloud_on():
+    """Рубильник X/Bluesky/LinkedIn включён — подтверждаю облаку и сам эти сети не ставлю."""
+    try:
+        sw = SIDE_SW.read_text(encoding='utf-8-sig').strip()
+    except Exception:
+        return False
+    if not sw:
+        return False
+    try:
+        cur = SIDE_ACK.read_text(encoding='utf-8-sig').strip()
+    except Exception:
+        cur = ''
+    if cur != sw:
+        SIDE_ACK.write_text(sw, encoding='utf-8')
+        log("BLOTATO: X, Bluesky и LinkedIn теперь ставит облако, компьютер только проверяет")
+    return True
+
+def _adopt_side(s):
+    """Забираю у облака, что оно поставило в X/Bluesky/LinkedIn (scripts/blotato_oblako/oblako_bok.py). Файл облака не пишу."""
+    c = _load(SIDE_CLOUD, {})
+    for k in ('_x', '_bs', '_li'):
+        for d, picked in (c.get(k) or {}).items():
+            s.setdefault(k, {}).setdefault(d, picked)
+    for name, posts in (c.get('posts') or {}).items():
+        e = s.get(name)
+        if not isinstance(e, dict):
+            continue
+        for p, x in posts.items():
+            cur = e.setdefault('posts', {}).get(p)
+            if not cur or (_full(cur) and not _full(x)):
+                e['posts'][p] = x
+                if x.get('status') == 'запланирован':
+                    log(f"BLOTATO (облако) {p} — {name}")
+
 def run():
     key = _key()
     if not key:
@@ -1215,12 +1786,21 @@ def run():
             except Exception as ex: log(f"ОШИБКА blotato постановка: {str(ex)[:200]}")
         try: _retry_full(key, s)
         except Exception as ex: log(f"ОШИБКА blotato повтор после полной очереди: {str(ex)[:200]}")
-        try: schedule_x(key, s)
-        except Exception as ex: log(f"ОШИБКА blotato X: {str(ex)[:200]}")
-        try: schedule_bs(key, s)
-        except Exception as ex: log(f"ОШИБКА blotato Bluesky: {str(ex)[:200]}")
-        try: schedule_li(key, s)
-        except Exception as ex: log(f"ОШИБКА blotato LinkedIn: {str(ex)[:200]}")
+        try: _adopt_side(s)
+        except Exception as ex: log(f"blotato облако X/Bluesky/LinkedIn: {str(ex)[:150]}")
+        if not _side_cloud_on():                       # 21.11.2026: X/Bluesky/LinkedIn может ставить облако
+            try: schedule_x(key, s)
+            except Exception as ex: log(f"ОШИБКА blotato X: {str(ex)[:200]}")
+            try: schedule_bs(key, s)
+            except Exception as ex: log(f"ОШИБКА blotato Bluesky: {str(ex)[:200]}")
+            try: schedule_li(key, s)
+            except Exception as ex: log(f"ОШИБКА blotato LinkedIn: {str(ex)[:200]}")
+        else:
+            _save(s)
+        try: bs_retry(key, s)                          # разовые повторы Bluesky — всегда на компьютере
+        except Exception as ex: log(f"ОШИБКА blotato Bluesky повтор: {str(ex)[:200]}")
+        try: side_retry(key, s)                        # 23.11.2026: разовая выкладка в X / Bluesky / LinkedIn
+        except Exception as ex: log(f"ОШИБКА blotato повтор соцсетей: {str(ex)[:200]}")
         try: schedule_text(key, s)
         except Exception as ex: log(f"ОШИБКА blotato текст-посты: {str(ex)[:200]}")
         try: check_text(key, s)
