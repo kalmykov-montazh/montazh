@@ -135,6 +135,7 @@ ICONS['bagazh'] = f'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="{G}"
 # 04.12.2026: платные гайды — тоже в плашки (Евгений: «все три везде крутятся»), /go/<ключ> ведёт в бот
 ICONS['priehal'] = ICONS['arendagaid'] = ICONS['videogaid'] = f'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="{G}" d="M5 3h11a3 3 0 0 1 3 3v14a1 1 0 0 1-1 1H7a3 3 0 0 1-3-3V4a1 1 0 0 1 1-1zm1 2v13a1 1 0 0 0 1 1h10V6a1 1 0 0 0-1-1zm2 2h7v2H8zm0 4h7v2H8z"/></svg>'
 
+ICONS['pokupkagaid'] = ICONS['poiskgaid'] = ICONS['hozyaingaid'] = ICONS['ispanskiygaid'] = ICONS['valenciagaid'] = ICONS['priehal']
 ICONS['paromy'] = ICONS['transfer']
 ICONS['lampy'] = ICONS['tekstil'] = ICONS['priehal']
 
@@ -149,6 +150,11 @@ PROMOS = [
     ('kompensaciya', 'Задержали рейс — проверьте компенсацию'),
     ('priehal', 'Гайд «Приехал в Испанию»: всё по шагам'),
     ('arendagaid', 'Гайд «Аренда жилья в Испании»'),
+    ('pokupkagaid', 'Гайд «Покупка жилья в Испании 2027»'),
+    ('poiskgaid', 'Таблица поиска квартиры — 5 €'),
+    ('hozyaingaid', 'Таблица хозяина квартиры — 9 €'),
+    ('ispanskiygaid', 'Испанский для жизни: 100 фраз — 6 €'),
+    ('valenciagaid', 'Валенсия за 3 дня — 6 €'),
     ('videogaid', 'Видеогайд «Договор без ловушек»: 6 видео, калькулятор залога, фразы хозяину — 29 €'),
     # 06.12.2026: языковые школы в круге (Евгений)
     ('espanole', 'Испанский в Валенсии — школа Españolé'),
