@@ -98,6 +98,26 @@ async function remember(env, from, key, src) {
 }
 
 
+// 11.12.2026: человек открыл платный гайд — запоминаем (для /views и напоминания через сутки) и пишем Евгению, какой гайд и откуда
+const SRC_NAMES = { site: 'сайт', ig: 'Instagram', fb: 'Facebook', tt: 'TikTok', yt: 'YouTube', th: 'Threads', nz: 'канал новостей', tg: 'Telegram', dm: 'личка', bot: 'меню бота', menu: 'меню бота' };
+async function paidView(env, u, from, k, src) {
+  if (!env.BOT_KV || !u) return;
+  const p = PAID[k] || {};
+  const bought = (u.bought || []).map(b => PAID[b] ? PAID[b].title : b);
+  u.vw = { k, at: Date.now(), src: src || 'menu' }; delete u.vwdone;
+  await env.BOT_KV.put('u:' + u.id, JSON.stringify(u));
+  const admin = await env.BOT_KV.get('admin');
+  if (!admin || String(from.id) === admin) return;
+  const who = [from.first_name, from.last_name].filter(Boolean).join(' ') + (from.username ? ' @' + from.username : '');
+  const sn = s => SRC_NAMES[s] || s || 'без метки';
+  await tg(env, 'sendMessage', { chat_id: admin, text:
+    `👀 Смотрит платный гайд: ${who}\n` +
+    `Гайд: ${p.title || k}, ${p.price || ''}\n` +
+    `Открыл: ${sn(src || 'menu')}${u.src ? ', в боте с ' + (u.first || '').slice(0, 10) + ', пришёл из: ' + sn(u.src) : ''}\n` +
+    (bought.length ? `Уже покупал: ${bought.join(', ')}\n` : '') +
+    `Это ещё не покупка. Оплатит — придёт «💶 Продажа»` });
+}
+
 // Заявки партнёрам через бот (22.11.2026): /start p_<партнёр>_<откуда> — клиент; /start reg_<партнёр> — партнёр один раз подключается
 // 26.11.2026: язык клиента (ru/ua/en/es) — ответ бота на его языке, в карточке партнёру язык виден
 // 26.11.2026 22:36 (Евгений): клиенту коротко — без номера заявки и «от Kalmykov Group», только кнопка к специалисту
@@ -165,8 +185,7 @@ export async function onRequestPost({ request, env }) {
         const k = PAID[(bm[1] || 'arenda').toLowerCase()] ? (bm[1] || 'arenda').toLowerCase() : 'arenda';
         const u = await remember(env, m.from, '', bm[2] || '');
         await tg(env, 'sendMessage', Object.assign({ chat_id: chat }, offerMsg(k, m.from.id)));
-        const admin = env.BOT_KV && await env.BOT_KV.get('admin');
-        if (admin && String(chat) !== admin) await tg(env, 'sendMessage', { chat_id: admin, text: `👀 Смотрит платный гайд: ${[m.from.first_name, m.from.last_name].filter(Boolean).join(' ')}${m.from.username ? ' @' + m.from.username : ''}` });
+        await paidView(env, u, m.from, k, bm[2] || 'link');
         return new Response('ok');
       }
       if (pl === 'paid') {
@@ -202,6 +221,13 @@ export async function onRequestPost({ request, env }) {
           }
         }
         await tg(env, 'sendMessage', { chat_id: chat, text: text === '/waitlist' ? `Ждут видеогайд: ${who.length}\n${who.join('\n')}` : `Разослано: ${sent}, не дошло: ${fail}\n${who.join('\n')}` });
+      } else if (text === '/views' && m.from && (m.from.username === env.ADMIN_USERNAME || OWN.includes((m.from.username || '').toLowerCase()))) {
+        // 11.12.2026: кто за 7 дней смотрел платные гайды и не купил
+        const list = await env.BOT_KV.list({ prefix: 'u:' }); const rows = []; let bought = 0;
+        for (const k of list.keys) { const u = await env.BOT_KV.get(k.name, 'json'); if (!u || !u.vw || Date.now() - u.vw.at > 7 * 864e5) continue;
+          if ((u.bought || []).includes(u.vw.k)) { bought++; continue; }
+          rows.push(`${new Date(u.vw.at).toISOString().slice(5, 10)} ${u.name || u.id}${u.username ? ' @' + u.username : ''} — ${PAID[u.vw.k] ? PAID[u.vw.k].title : u.vw.k}${u.vwdone ? ' (напоминание ушло)' : ''}`); }
+        await tg(env, 'sendMessage', { chat_id: chat, text: `Смотрели платные гайды за 7 дней и не купили: ${rows.length}\nКупили из смотревших: ${bought}\n\n${rows.sort().reverse().join('\n') || '—'}` });
       } else if (text === '/sales' && m.from && (m.from.username === env.ADMIN_USERNAME || OWN.includes((m.from.username || '').toLowerCase()))) {
         const sl = await env.BOT_KV.list({ prefix: 'sale:' }); const rows = [];
         for (const k of sl.keys) { const x = await env.BOT_KV.get(k.name, 'json'); if (x) rows.push(`${x.at.slice(0, 10)} ${PAID[x.key] ? PAID[x.key].title : x.key} ${x.sum} ${x.name || ''} ${x.email || ''}${x.sent ? '' : ' (вручную)'}`); }
@@ -241,7 +267,7 @@ export async function onRequestPost({ request, env }) {
         if (u && (u.bought || []).includes(k) && await sendPaid(env, qc, k)) { /* уже покупал — файл ушёл повторно */ }
         else {
           await tg(env, 'sendMessage', Object.assign({ chat_id: qc }, offerMsg(k, q.from.id)));
-          if (admin && String(qc) !== admin) await tg(env, 'sendMessage', { chat_id: admin, text: `👀 Смотрит платный гайд: ${who}` });
+          await paidView(env, u, q.from, k, 'menu');
         }
       } else if (data.startsWith('wait:')) {
         // 04.12.2026: лист ожидания видеогайда

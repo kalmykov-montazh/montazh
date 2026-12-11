@@ -2,7 +2,11 @@
 // Шлёт одно сообщение через 7 дней после первой шпаргалки про аренду (поле u.d7 ставит webhook.js).
 // Решение Евгения 18.11.2026: через неделю — предложение разбора договора. Пишем только с 10:00 до 20:00 по Мадриду.
 import { GUIDES, NEXT } from './webhook.js';
+import { PAID, payUrl } from '../../_kg/paid.js'; // 11.12.2026: напоминание тем, кто смотрел платный гайд
 import { chainStep1, chainStep3, digestText, digestKeyboard, weekId } from '../../_kg/botplus.js'; // 03.12.2026: цепочка 1 и 3 день, новости недели
+// 11.12.2026: смотрел платный гайд и не купил — через сутки одно сообщение. Включить VIEW_ON = true после «да» Евгения на текст
+const VIEW_ON = false;
+const viewText = p => `Добрый день! Вчера вы смотрели ${p.title}. Если хотите понять, подойдёт ли он именно вам, напишите сюда пару слов о своей ситуации, я отвечу лично.\n\nОплатить можно по кнопке ниже, файл придёт в этот чат сразу после оплаты`;
 const DAY7_ON = true; // «да» Евгения 18.11.2026 01:29
 const TEXT7 = [
   'Добрый день! Неделю назад вы брали у меня чек-лист по аренде',
@@ -55,6 +59,13 @@ export async function onRequestGet({ env }) {
           const rr = await tg(env, 'sendMessage', Object.assign({ chat_id: u.id }, msg)); if (rr.ok) sent++;
         }
         u.dg = wk; await env.BOT_KV.put(k.name, JSON.stringify(u));
+      }
+      // 11.12.2026: напоминание через сутки тем, кто открыл платный гайд и не купил (один раз на человека и гайд)
+      if (VIEW_ON && sent < 25 && u.vw && !u.vwdone && !u.stop && PAID[u.vw.k] && !(u.bought || []).includes(u.vw.k) && now - u.vw.at > 864e5) {
+        if (now - u.vw.at > 4 * 864e5) u.vwdone = 'просрочено';
+        else { const p = PAID[u.vw.k]; const rr = await tg(env, 'sendMessage', { chat_id: u.id, text: viewText(p), reply_markup: { inline_keyboard: [[{ text: `💳 Оплатить ${p.price}`, url: payUrl(u.vw.k, u.id) }]] } });
+          u.vwdone = rr.ok ? new Date().toISOString() : 'ошибка: ' + (rr.description || ''); if (rr.ok) sent++; }
+        await env.BOT_KV.put(k.name, JSON.stringify(u));
       }
       if (u.d7 && !u.d7done && u.c3done && !String(u.c3done).startsWith('ошибка') && u.c3done !== 'просрочено') { u.d7done = 'заменён цепочкой 03.12'; await env.BOT_KV.put(k.name, JSON.stringify(u)); }
       if (!u.d7 || u.d7done || u.d7 > now) continue;
