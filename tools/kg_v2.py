@@ -257,6 +257,8 @@ def article(s, rel, lang='ru'):
     # под статьёй: «Читайте также» — 3 свежие новости той же темы с фото
     slug = os.path.basename(rel)[:-5]
     allnews = [n for n in news_index() if n['slug'] != slug and n['img']]
+    if lang == 'uk':  # 11.12.2026: в украинских статьях — только новости, у которых есть украинский заголовок
+        ua_fix(''); allnews = [n for n in allnews if n['title'] in _UA_D] or allnews
     same = [n for n in allnews if n['topic'] == tp[0]]
     pick = (same + [n for n in allnews if n not in same])[:3]
     if pick and 'kga-rel' not in s:
@@ -320,8 +322,28 @@ def process(rel):
     if rel.startswith(('novosti/', 'polezno/')) and '<div class="lay"><article class="card">' in s:
         s = s.replace('<body class="kgs">', '<body class="kgs">', 1)
         s = article(s, rel, lang)
+    if lang == 'uk':  # 11.12.2026: всё, что дописано после перевода (меню, гайды, «Читайте також»), — тоже по-украински
+        s = ua_fix(s)
     open(p, 'w', encoding='utf-8').write(s)
     return True
+
+
+_UA_D = None
+
+
+def ua_fix(s):
+    global _UA_D
+    import ua_build, json as _j
+    if _UA_D is None:
+        d = _j.load(open(os.path.join(SAIT, '_i18n', 'ua.json'), encoding='utf-8'))
+        t = os.path.join(SAIT, '_i18n', 'ua-titles.json')
+        tt = _j.load(open(t, encoding='utf-8')) if os.path.exists(t) else {}
+        dd = dict(tt)
+        for k, v in tt.items():  # заголовки новостей без даты впереди (так их показывает «Читайте також»)
+            k2 = re.sub(r'^\d{1,2} [а-яё]+:\s*', '', k).strip(); v2 = re.sub(r'^\d{1,2} [а-яіїєґʼ\']+:\s*', '', v).strip()
+            if k2 and v2: dd.setdefault(k2[:1].upper() + k2[1:], v2[:1].upper() + v2[1:])
+        dd.update(d); _UA_D = dd
+    return ua_build.translate(s, _UA_D)[0]
 
 
 def all_pages():

@@ -125,9 +125,9 @@ def intl_home_block(lang):
     cards = '\n'.join(card(k, sec, t, sub, ph, 'home_' + lang) for k, sec, t, sub, ph in rows)
     return ('<section class="trip" aria-labelledby="h-shop" style="margin-top:16px"><div class="trip-h"><div><p class="kg-eye">%s</p>'
             '<h2 id="h-shop">%s</h2><p class="lead">%s</p></div><a class="allsv" href="%s"><span>%s</span><span class="arr">➜</span></a></div>'
-            '<div class="promo" id="shop" data-max="10" data-max-m="6" data-rotate="week">\n%s\n</div>'
+            '%s<div class="promo" id="shop" data-max="10" data-max-m="6" data-rotate="week">\n%s\n</div>'
             '<a class="trip-all" href="%s"><span></span><span><b>%s</b><small>%s</small></span></a>'
-            '<p class="trip-n">%s</p></section>' % (x['eye'], x['h'], x['lead'], x['dir'], x['all'] % n, cards, x['dir'], x['all2'] % n, x['small'], x['note']))
+            '<p class="trip-n">%s</p></section>' % (x['eye'], x['h'], x['lead'], x['dir'], x['all'] % n, ticker(lang), cards, x['dir'], x['all2'] % n, x['small'], x['note']))
 
 
 def intl_catalog_page(lang):
@@ -169,13 +169,25 @@ TICKER = [
     ('amazonofertas', '⚡ Скидки дня на Amazon Испании — каждый день новые', ''),
     ('simbye', '📶 eSIM для поездок −15% по промокоду KALMYKOV', ''),
 ]
+# 11.12.2026: бегущая строка и красный значок скидки на EN/ES главных (раньше там не было стилей — карточка AliExpress разъезжалась)
+TICKER_X = {
+    'en': [('alinovym', '🔥 AliExpress: up to −70% on your first order as a new customer'),
+           ('amazonofertas', '⚡ Amazon Spain deals of the day, new every day'),
+           ('simbye', '📶 Travel eSIM −15% with promo code KALMYKOV')],
+    'es': [('alinovym', '🔥 AliExpress: hasta −70 % en tu primer pedido como cliente nuevo'),
+           ('amazonofertas', '⚡ Ofertas del día de Amazon España, nuevas cada día'),
+           ('simbye', '📶 eSIM para viajar con −15 % usando el código KALMYKOV')],
+}
+TICK_LABEL = {'ru': 'Скидки сейчас', 'en': 'Deals now', 'es': 'Ofertas ahora'}
 
 
-def ticker():
+def ticker(lang='ru'):
     import datetime
     today = datetime.date.today().isoformat()
-    items = ''.join('<a href="/go/%s?src=tick" target="_blank" rel="sponsored noopener"%s>%s</a>'
-                    % (k, (' data-until="%s"' % u) if u else '', html.escape(t)) for k, t, u in TICKER if not u or u >= today)
+    rows = TICKER if lang == 'ru' else [(k, t, u) for k, t in TICKER_X[lang] for kk, _, u in TICKER if kk == k]
+    src = 'tick' if lang == 'ru' else 'tick_' + lang
+    items = ''.join(('<a href="/go/%s?src=' + src + '" target="_blank" rel="sponsored noopener"%s>%s</a>')
+                    % (k, (' data-until="%s"' % u) if u else '', html.escape(t)) for k, t, u in rows if not u or u >= today)
     css = ('<style>.kg-tick{position:relative;overflow:hidden;margin:0 0 14px;border-radius:12px;background:linear-gradient(90deg,#d50000,#ff6d00);border:2px solid #111;box-shadow:0 4px 14px rgba(213,0,0,.25)}'
            '.kg-tick .tr{display:flex;width:max-content;animation:kgtick 38s linear infinite}.kg-tick:hover .tr{animation-play-state:paused}'
            '.kg-tick a{flex:0 0 auto;padding:10px 26px;color:#fff;font:800 15px/1.2 var(--body,sans-serif);text-decoration:none;white-space:nowrap;text-shadow:0 1px 0 rgba(0,0,0,.35)}'
@@ -185,7 +197,7 @@ def ticker():
            '@keyframes kgdeal{0%,100%{transform:rotate(6deg) scale(1)}50%{transform:rotate(6deg) scale(1.12)}}</style>')
     js = ('<script>(function(){var d=new Date().toISOString().slice(0,10);document.querySelectorAll(".kg-tick a[data-until]").forEach(function(a){if(a.dataset.until<d)a.remove()})})()</script>')
     # строка дублируется, чтобы бежала без разрыва
-    return '%s<div class="kg-tick" aria-label="Скидки сейчас"><div class="tr">%s%s</div></div>%s' % (css, items, items.replace('<a ', '<a aria-hidden="true" tabindex="-1" '), js)
+    return '%s<div class="kg-tick" aria-label="%s"><div class="tr">%s%s</div></div>%s' % (css, TICK_LABEL[lang], items, items.replace('<a ', '<a aria-hidden="true" tabindex="-1" '), js)
 
 
 def card(k, sec, t, sub, ph, src='home'):
