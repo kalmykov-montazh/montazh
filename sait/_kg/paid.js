@@ -201,6 +201,42 @@ export const PAID = {
       'Цена 6 €. Оплата картой, Apple Pay или Google Pay. Оба файла придут сюда сразу после оплаты',
     upd: 'Когда выйдет программа Фальяс 2027, пришлю обновлённую версию сюда же',
   },
+  // 11.12.2026: гайды ES для латиноамериканцев. Только на сайте (live: false). Файлы: /setfile <ключ>
+  nacionalidades: {
+    title: 'Guía «La nacionalidad española en 2 años» (ES)',
+    price: '19 €', live: false, web: true, lang: 'es',
+    plink: 'plink_1UlJ3w3Ip4no8kRhsxfDIlWH',
+    url: 'https://buy.stripe.com/aFa9AMfhK1jTejUbSG1wY0d',
+    file: 'Guia-Nacionalidad-espanola-en-2-anos-Kalmykov-Group.pdf',
+  },
+  ccsees: {
+    title: 'Guía «Chuleta CCSE 2027» (ES)',
+    price: '7 €', live: false, web: true, lang: 'es',
+    plink: 'plink_1UlJ5I3Ip4no8kRhqnOORvMS',
+    url: 'https://buy.stripe.com/7sY8wId9C0fPdfQf4S1wY0e',
+    file: 'Chuleta-CCSE-2027-Kalmykov-Group.pdf',
+  },
+  arraigoes: {
+    title: 'Guía «Arraigo 2027, los 5 caminos» (ES)',
+    price: '15 €', live: false, web: true, lang: 'es',
+    plink: 'plink_1UlJ6S3Ip4no8kRhjDSDmJSk',
+    url: 'https://buy.stripe.com/6oUcMYb1u7IhfnY2i61wY0f',
+    file: 'Guia-Arraigo-2027-Kalmykov-Group.pdf',
+  },
+  homologaciones: {
+    title: 'Guía «Homologar tu título en España 2027» (ES)',
+    price: '12 €', live: false, web: true, lang: 'es',
+    plink: 'plink_1UlJ7Y3Ip4no8kRhyCAx3Gc8',
+    url: 'https://buy.stripe.com/8x27sEfhK9Qp5No7Cq1wY0g',
+    file: 'Guia-Homologar-titulo-Espana-2027-Kalmykov-Group.pdf',
+  },
+  canjees: {
+    title: 'Guía «Canje del carnet de conducir 2027» (ES)',
+    price: '9 €', live: false, web: true, lang: 'es',
+    plink: 'plink_1UlJ8a3Ip4no8kRhuNOLxfnr',
+    url: 'https://buy.stripe.com/3cIcMY5Ha7Ihb7I3ma1wY0h',
+    file: 'Guia-Canje-carnet-de-conducir-2027-Kalmykov-Group.pdf',
+  },
 };
 
 // Все ключи файлов, которые можно загрузить через /setfile
