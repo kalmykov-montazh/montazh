@@ -164,6 +164,136 @@ jobs:
           python "$D/render.py" out/edl.json out/ov p_$NN.mp4 $T $((T+60)) | grep -E "окошко|DONE" | sed 's/^/::notice::/'
           rclone copyto p_$NN.mp4 "montazh:$WD/v$V/parts/p_$NN.mp4"
 
+  run: |
+          if [ "${{ github.event_name }}" = "push" ]; then Z="$D/zapusk.json"
+            M=$(jq -r .mode "$Z"); V=$(jq -r .v "$Z"); K=$(jq -r .keys "$Z"); PR=$(jq -r .probe "$Z")
+          else M="${{ inputs.mode }}"; V="${{ inputs.v }}"; K="${{ inputs.keys }}"; PR="${{ inputs.probe }}"; fi
+          echo "mode=$M" >> "$GITHUB_OUTPUT"; echo "v=$V" >> "$GITHUB_OUTPUT"; echo "probe=$PR" >> "$GITHUB_OUTPUT"
+          echo "keys=$(echo "$K" | jq -Rc 'split(" ")|map(select(length>0))')" >> "$GITHUB_OUTPUT"
+          echo "::notice::режим $M, ролик $V, ключи $K, проба $PR"
+
+  int:
+    needs: cfg
+    if: needs.cfg.outputs.mode == 'int'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        k: ${{ fromJson(needs.cfg.outputs.keys) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/prepare
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - name: Промежуточный ${{ matrix.k }}
+        run: |
+          K=${{ matrix.k }}
+          curl -fsSL -m 120 -o "$D/yunet.onnx" https://github.com/opencv/opencv_zoo/raw/main/models/face_detection_yunet/face_detection_yunet_2023mar.onnx
+          bash dolg/_get.sh "$(jq -r .$K "$D/src.json")" $K.src.mp4
+          Y=$(jq -r ".$K // empty" "$D/ys.json")
+          if [ -n "$Y" ]; then python "$D/int.py" $K h $Y; else python "$D/int.py" $K v; fi
+          rclone copyto $K.mov "montazh:$WD/int/$K.mov"
+          [ -f $K.faces.json ] && rclone copyto $K.faces.json "montazh:$WD/int/$K.faces.json" || true
+          echo "::notice::$K готов: $(ffprobe -v error -show_entries stream=width,height:format=duration -of csv=p=0 $K.mov | tr '\n' ' ')"
+
+  run:
+    needs: cfg
+    if: needs.cfg.outputs.mode == 'run'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/rclone
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - name: Команды из zapusk.json
+        run: |
+          pip install -q pillow numpy 2>&1 | tail -1
+          jq -r '.cmd[]' "$D/zapusk.json" > cmd.sh; cat cmd.sh
+          bash -e cmd.sh 2>&1 | tail -40 | sed 's/^/::notice::/'
+
+  skrin:
+    needs: cfg
+    if: needs.cfg.outputs.mode == 'skrin'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/rclone
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - name: Скрины сайта
+        run: |
+          pip install -q playwright 2>&1 | tail -2; python -m playwright install --with-deps chromium 2>&1 | tail -3 || { python -m playwright install chromium; sudo python -m playwright install-deps chromium; }
+          python "$D/skrin.py" "$D/zapusk.json" skr 2>&1 | tee skr.log | sed "s/^/::notice::/" || true
+          rclone copy skr "montazh:Брокер/работа/скрины сайта"
+          ls -la skr
+
+  prep:
+    needs: cfg
+    if: needs.cfg.outputs.mode == 'build'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    outputs:
+      parts: ${{ steps.p.outputs.parts }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/prepare
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - name: Исходники
+        run: |
+          V=${{ needs.cfg.outputs.v }}
+          for K in $(jq -r '.seg[][0]' "$D/plan$V.json" | sort -u); do
+            rclone copyto "montazh:$WD/int/$K.mov" $K.mov &
+            rclone copyto "montazh:$ASR/$K.words.json" $K.words.json &
+            [ "$V" = 2 ] && rclone copyto "montazh:$WD/int/$K.faces.json" $K.faces.json &
+          done; wait; ls -la
+      - name: Подготовка
+        run: python "$D/prep.py" ${{ needs.cfg.outputs.v }} ${{ needs.cfg.outputs.probe }} 2>&1 | tee prep.log | sed 's/^/::notice::/'
+      - name: На Диск
+        run: rclone copy out "montazh:$WD/v${{ needs.cfg.outputs.v }}/prep" && rclone copyto prep.log "montazh:$WD/v${{ needs.cfg.outputs.v }}/prep/prep.log"
+      - id: p
+        run: |
+          echo "parts=$(python3 -c "import json,math;t=json.load(open('out/edl.json'))['total'];print(json.dumps([i*60 for i in range(math.ceil(t/60))]))")" >> "$GITHUB_OUTPUT"
+          echo "::notice::Длительность $(jq .total out/edl.json) с"
+
+  part:
+    needs: [cfg, prep]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        t: ${{ fromJson(needs.prep.outputs.parts) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/prepare
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - name: Часть ${{ matrix.t }}
+        run: |
+          V=${{ needs.cfg.outputs.v }}; T=${{ matrix.t }}; NN=$(printf %04d $T)
+          rclone copy "montazh:$WD/v$V/prep" out --exclude mix.wav --exclude "*.log"
+          curl -fsSL -m 120 -o "$D/yunet.onnx" https://github.com/opencv/opencv_zoo/raw/main/models/face_detection_yunet/face_detection_yunet_2023mar.onnx
+          for K in $(python3 -c "import json;D=json.load(open('out/edl.json'));T=$T;o=D['off']+[D['body']];print(' '.join(sorted({e[0] for i,e in enumerate(D['edl']) if o[i]<T+69 and o[i+1]>T-9} | ({D['edl'][-1][0]} if T+61>D['body'] else set()))))"); do
+            rclone copyto "montazh:$WD/int/$K.mov" $K.mov; done
+          python "$D/render.py" out/edl.json out/ov p_$NN.mp4 $T $((T+60)) | grep -E "окошко|DONE" | sed 's/^/::notice::/'
+          rclone copyto p_$NN.mp4 "montazh:$WD/v$V/parts/p_$NN.mp4"
+
   final:
     needs: [cfg, prep, part]
     runs-on: ubuntu-24.04
