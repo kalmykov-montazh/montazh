@@ -63,12 +63,13 @@ def src_at(T):
     i = max(j for j in range(len(OFF)) if OFF[j] <= T + 1e-6); k, s, e = EDL[i]; return k, min(e - 0.05, s + (T - OFF[i]) * SP)
 YN = None
 def card_y(t, du, cw_, ch_, png):
+    """сверху по центру, сверху слева или сверху справа — где на всё время окошка нет головы; иначе снизу по центру"""
     global YN
     top = 380 if any(a < t + du and t < a + d for a, d, _, _ in D['ch']) else 260
     if YN is None:
         YN = cv2.FaceDetectorYN.create(f'{H_}/yunet.onnx', '', (540, 960), 0.55, 0.3, 50)
-    x0 = (W - cw_) // 2; hit = False; tt = t + 0.3
-    while tt < t + du and not hit:
+    cand = [((W - cw_) // 2, top), (30, top), (W - cw_ - 30, top)]; ok = [True] * 3; tt = t + 0.3
+    while tt < t + du and any(ok):
         k, ts = src_at(tt)
         b = subprocess.run(['ffmpeg', '-v', 'quiet', '-ss', f'{ts:.3f}', '-i', f'{k}.mov', '-frames:v', '1', '-vf', 'scale=540:960',
                             '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], capture_output=True).stdout
@@ -77,10 +78,13 @@ def card_y(t, du, cw_, ch_, png):
             for fc in (fs if fs is not None else []):
                 fx, fy, fw, fh = [v * 2 for v in fc[:4]]
                 fx -= 0.3 * fw; fw *= 1.6; fy -= 0.5 * fh; fh *= 1.9   # вся голова с волосами и подбородком
-                if fx < x0 + cw_ and x0 < fx + fw and fy < top + ch_ and top < fy + fh: hit = True
+                for n, (cx, cy) in enumerate(cand):
+                    if fx < cx + cw_ and cx < fx + fw and fy < cy + ch_ and cy < fy + fh: ok[n] = False
         tt += 0.8
-    print('окошко', png, t, 'снизу (голова сверху)' if hit else f'сверху y={top}', flush=True)
-    return 1180 if hit else top
+    for n, nm in enumerate(['сверху по центру', 'сверху слева', 'сверху справа']):
+        if ok[n]:
+            print('окошко', png, t, nm, flush=True); return cand[n]
+    print('окошко', png, t, 'снизу (голова сверху)', flush=True); return ((W - cw_) // 2, 1180)
 CY = {}
 for kf in range(k0, k1):
     T = kf / FPS
@@ -135,8 +139,11 @@ for kf in range(k0, k1):
                 y = int(-ch_ + (y0 + ch_) * back(dd / 0.45)) if dd < 0.45 else (int(y0 - (y0 + ch_) * eo((dd - du + 0.35) / 0.35)) if dd > du - 0.35 else y0)
             else:
                 if t not in CY: CY[t] = card_y(t, du, cw_, ch_, png)
-                y = CY[t]; x0 = (W - cw_) // 2
-                x = int(W + (x0 - W) * back(dd / 0.45)) if dd < 0.45 else (int(x0 + (W - x0) * eo((dd - du + 0.35) / 0.35)) if dd > du - 0.35 else x0)
+                x0, y = CY[t]
+                if x0 < 100:   # слева — въезжает слева
+                    x = int(-cw_ + (x0 + cw_) * back(dd / 0.45)) if dd < 0.45 else (int(x0 - (x0 + cw_) * eo((dd - du + 0.35) / 0.35)) if dd > du - 0.35 else x0)
+                else:
+                    x = int(W + (x0 - W) * back(dd / 0.45)) if dd < 0.45 else (int(x0 + (W - x0) * eo((dd - du + 0.35) / 0.35)) if dd > du - 0.35 else x0)
             over(o, img, x, y)
     prev = base; enc.stdin.write(np.ascontiguousarray(o).tobytes())
 enc.stdin.close(); enc.wait(); print('DONE', k1 - k0, flush=True)
