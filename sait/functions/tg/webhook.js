@@ -180,7 +180,7 @@ export async function onRequestPost({ request, env }) {
         return new Response('ok');
       }
       const pl = text.startsWith('/start') ? (text.split(' ')[1] || '') : '';
-      const bm = pl.match(/^buy(?:-([a-z]+))?(?:_([a-z0-9]*))?$/i);
+      const bm = pl.match(/^buy(?:-([a-z0-9]+))?(?:_([a-z0-9]*))?$/i);
       if (bm) {
         const k = PAID[(bm[1] || 'arenda').toLowerCase()] ? (bm[1] || 'arenda').toLowerCase() : 'arenda';
         const u = await remember(env, m.from, '', bm[2] || '');
