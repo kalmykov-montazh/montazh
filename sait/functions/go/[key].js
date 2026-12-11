@@ -76,6 +76,8 @@ const SERVICES = {
   ohgar: 'https://clk.tradedoubler.com/click?p=321024&a=3512101',        // Oh'Gar — посуда и всё для кухни
   tiendanimal: 'https://clk.tradedoubler.com/click?p=306110&a=3512101',  // Tiendanimal — всё для питомцев
   audible: 'https://clk.tradedoubler.com/click?p=364989&a=3512101',      // Audible — аудиокниги
+  preply: 'https://clk.tradedoubler.com/click?p=409063&a=3512101',       // 11.12.2026 Preply — онлайн-репетиторы, 7 $ за пробный урок, 35 $ за подписку
+  raisin: 'https://clk.tradedoubler.com/click?p=282479&a=3512101',       // 11.12.2026 Raisin — вклады в банках ЕС, 80 € за счёт от 5000 €
   // 10.12.2026 вечер: Addrevenue — Sangean (радиоприёмники, в том числе на батарейках и с ручной зарядкой)
   radio: 'https://addrevenue.io/t?a=988315&c=3472925',
   // 10.12.2026 вечер: CJ — NOTINO.es (духи и косметика), диплинк CJ (проверено в Chrome: notino.es с cjevent)
@@ -97,7 +99,7 @@ const SERVICES = {
   surfshark: 'https://www.dpbolvw.net/click-101952002-15438560',
   hidemy: 'https://www.tkqlhce.com/click-101952002-15618461',
   simbye: 'https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3169689&clickref=go&ued=https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV',
-  'strahovka-poezdka': 'https://kalmykovgroup.com/strahovka/', // 01.12.2026: HelloSafe (Awin) закрывается — временно на Анну
+  'strahovka-poezdka': 'https://clk.tradedoubler.com/click?p=403039&a=3512101', // 11.12.2026 Евгений: страховка в поездку — на IATI (было временно на Анну)
   // 02.12.2026 (решение Евгения): весь большой круг рекламы под постами каналов (sait/_kg/ads.js). Поездки — партнёрские ссылки Travelpayouts.
   muzei: 'https://kalmykovgroup.com/go/tp/getyourguide/uFPhTm0U?erid=2VtzqwNw26b',
   tiqets: 'https://kalmykovgroup.com/go/tp/tiqets/jCDU7hSV?erid=2VtzqvcvbVq',

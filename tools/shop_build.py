@@ -54,6 +54,8 @@ SHOP = [
     ('ohgar', 'Для дома', 'Посуда и всё для кухни', 'Известные марки и скидки · Oh\'Gar', 'photo-1610701596007-11502861dcfa'),
     ('tiendanimal', 'Питомцы', 'Корм, игрушки и лежанки', 'Большой магазин для питомцев · Tiendanimal', 'photo-1592194996308-7b43878e84a6'),
     ('audible', 'Сервисы', 'Аудиокниги и подкасты', 'Слушать в дороге и учить язык · Audible', 'photo-1484704849700-f032a568e944'),
+    ('preply', 'Сервисы', 'Уроки языка онлайн с репетитором', 'Испанский, английский и другие · Preply', 'photo-1543269865-cbf427effbad'),
+    ('raisin', 'Сервисы', 'Вклады в банках Европы', 'Сравнить проценты по вкладам онлайн · Raisin', 'photo-1474377207190-a7d8b3334068'),
 ]
 
 # 10.12.2026 (Евгений: «чтобы продавалось с любого языка, особенно испанский»): EN и ES — тот же список, те же фото.
@@ -94,6 +96,8 @@ SHOP_X = {
     'ohgar': ('For home', 'Cookware and kitchen essentials', "Big brands and deals · Oh'Gar", 'Para casa', 'Menaje y todo para la cocina', "Grandes marcas y ofertas · Oh'Gar"),
     'tiendanimal': ('Pets', 'Food, toys and beds for pets', 'Big pet shop · Tiendanimal', 'Mascotas', 'Comida, juguetes y camas para mascotas', 'Gran tienda de mascotas · Tiendanimal'),
     'audible': ('Services', 'Audiobooks and podcasts', 'Listen on the go and learn a language · Audible', 'Servicios', 'Audiolibros y pódcasts', 'Para escuchar en el camino y aprender idiomas · Audible'),
+    'preply': ('Services', 'Online language lessons with a tutor', 'Spanish, English and more · Preply', 'Servicios', 'Clases de idiomas online con profesor', 'Español, inglés y más · Preply'),
+    'raisin': ('Services', 'Savings deposits in European banks', 'Compare deposit rates online · Raisin', 'Servicios', 'Depósitos en bancos europeos', 'Compara intereses de depósitos online · Raisin'),
 }
 INTL = {
     'en': dict(dir='/en/shopping/', eye='Shopping', h='Shop in Spain for less', lead='Electronics, clothes, gifts and everything for the home. Online shops that work well in Spain',
