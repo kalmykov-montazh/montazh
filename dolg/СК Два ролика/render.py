@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""СК два ролика (11.12.2026): часть [T0, T1) выходного времени. python render.py out/edl.json out/ov p.mp4 T0 T1
+Вертикаль: кадр как есть, мягкий переход на склейках. Интервью: «две камеры» из 4K-полосы — общий план с лёгким наездом,
+крупно Евгений / Сергей с медленным наездом, резкая смена плана на склейках. Плашки глав, реклама управления, QR, заставка."""
+import json, os, subprocess, sys
+import numpy as np, cv2
+from PIL import Image
+D = json.load(open(sys.argv[1])); OV = sys.argv[2]; OUT = sys.argv[3]
+T0 = float(sys.argv[4]); T1 = min(float(sys.argv[5]), D['total'])
+H_ = os.path.dirname(os.path.abspath(__file__))
+OR, SP, W, H = D['orient'], D['speed'], D['W'], D['H']
+EDL, OFF, BODY, FPS = D['edl'], D['off'], D['body'], 30
+def rgba(p):
+    im = np.asarray(Image.open(p).convert('RGBA')).astype(np.float32); return im[..., :3][..., ::-1].copy(), im[..., 3:] / 255
+def over(fr, img, x, y, alpha=1.0):
+    c, a = img; h, w = a.shape[:2]
+    x0, y0 = max(0, x), max(0, y); x1, y1 = min(W, x + w), min(H, y + h)
+    if x1 <= x0 or y1 <= y0: return
+    cs = c[y0 - y:y1 - y, x0 - x:x1 - x]; as_ = a[y0 - y:y1 - y, x0 - x:x1 - x] * alpha
+    reg = fr[y0:y1, x0:x1].astype(np.float32); fr[y0:y1, x0:x1] = (cs * as_ + reg * (1 - as_)).astype(np.uint8)
+eo = lambda x: 1 - (1 - max(0.0, min(1.0, x))) ** 3
+CHI = [rgba(f'{OV}/ch{i}.png') for i in range(len(D['ch']))]
+ADI = rgba(f'{OV}/ad.png'); QRI = rgba(f'{H_}/qr.png'); END = cv2.imread(f'{OV}/end.png')
+class Reader:
+    def __init__(s, k, t, dur):
+        s.k = k; s.p = subprocess.Popen(['ffmpeg', '-v', 'quiet', '-ss', f'{t:.4f}', '-i', f'{k}.mov', '-t', f'{dur * SP + 0.6:.3f}',
+                                        '-vf', f'setpts=PTS/{SP},fps={FPS}', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], stdout=subprocess.PIPE, bufsize=10 ** 8)
+        pr = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'json', f'{k}.mov'],
+                                       capture_output=True, text=True).stdout)['streams'][0]
+        s.w, s.h = pr['width'], pr['height']; s.f = None
+    def next(s):
+        b = s.p.stdout.read(s.w * s.h * 3)
+        if len(b) == s.w * s.h * 3: s.f = np.frombuffer(b, np.uint8).reshape(s.h, s.w, 3)
+        return s.f
+def cam_at(T):
+    for a, b, v in D['cam']:
+        if a - 1e-6 <= T < b: return a, b, v
+    return 0, 1, 'W'
+def view(f, k, T):
+    """интервью: вырезать план из 4K-полосы и привести к 1920×1080"""
+    fh, fw = f.shape[:2]
+    a, b, v = cam_at(T); u = (T - a) / max(0.5, b - a)
+    if v == 'W' or D['anch'].get(k, {}).get(v) is None:
+        z = 1.0 + 0.035 * u; cw = fw / z; ch = cw * 9 / 16; x0 = (fw - cw) / 2; y0 = (fh - ch) * 0.45
+    else:
+        x, y, w, h = D['anch'][k][v]; z = 1.58 + 0.06 * u
+        cw = fw / z; ch = cw * 9 / 16
+        cx = x + w / 2 + (0.11 * cw if v == 'L' else -0.11 * cw)
+        x0 = cx - cw / 2; y0 = y - 0.35 * h - 0.10 * ch
+        x0 = min(max(0, x0), fw - cw); y0 = min(max(0, y0), fh - ch)
+    M = np.float32([[W / cw, 0, -x0 * W / cw], [0, H / ch, -y0 * H / ch]])
+    o = cv2.warpAffine(f, M, (W, H), flags=cv2.INTER_CUBIC if v != 'W' else cv2.INTER_AREA)
+    if v != 'W':
+        bl = cv2.GaussianBlur(o, (0, 0), 1.2); o = cv2.addWeighted(o, 1.35, bl, -0.35, 0)
+    return o
+enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+                        '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', OUT], stdin=subprocess.PIPE)
+k0 = int(round(T0 * FPS)); k1 = int(round(T1 * FPS)); seg = -1; rd = None; prev = None; held = None
+HK = D.get('hook', 0)
+for kf in range(k0, k1):
+    T = kf / FPS
+    if T >= BODY:
+        d = T - BODY; e = eo(d / 0.6)
+        o = END if (e >= 1 or prev is None) else (END.astype(np.float32) * e + prev.astype(np.float32) * (1 - e)).astype(np.uint8)
+        enc.stdin.write(np.ascontiguousarray(o).tobytes()); continue
+    i = max(j for j in range(len(OFF)) if OFF[j] <= T + 1e-6); k, s, e = EDL[i]
+    if i != seg:
+        held = prev; seg = i; ts = s + (T - OFF[i]) * SP; rd = Reader(k, ts, (e - ts) / SP)
+    f = rd.next()
+    if f is None: f = prev if prev is not None else np.zeros((H, W, 3), np.uint8)
+    if OR == 'v':
+        o = f.copy() if f.shape[:2] == (H, W) else cv2.resize(f, (W, H), interpolation=cv2.INTER_AREA)
+    else:
+        o = view(f, k, T) if f.shape[:2] != (H, W) else f.copy()
+    ds = T - OFF[i]
+    # вертикаль: мягкий переход со стоп-кадра на каждой склейке; интервью: вспышка после тизера
+    if OR == 'v' and i > 0 and held is not None and ds < 0.27:
+        a = eo(ds / 0.27); o = (o.astype(np.float32) * a + held.astype(np.float32) * (1 - a)).astype(np.uint8)
+    if OR == 'h' and HK and i == HK and ds < 0.2:
+        a = 1 - ds / 0.2; o = (o.astype(np.float32) * (1 - 0.8 * a) + 255 * 0.8 * a).astype(np.uint8)
+    base = o.copy()
+    # QR (только интервью): внизу по центру, на столике, 9 с
+    for q in D['qr']:
+        dt = T - q
+        if 0 <= dt < 9:
+            a = min(1, dt / 0.35, (9 - dt) / 0.35); a = a * a * (3 - 2 * a); qh, qw = QRI[1].shape[:2]
+            over(o, QRI, (W - qw) // 2, int(H + 10 - (qh + 40) * a))
+    # главы: слева сверху
+    for j, (t, du, cw_, chh) in enumerate(D['ch']):
+        dd = T - t
+        if 0 <= dd < du:
+            a = eo(dd / 0.3) if dd < 0.3 else (1 - eo((dd - du + 0.35) / 0.35) if dd > du - 0.35 else 1)
+            if OR == 'v': over(o, CHI[j], int(-cw_ + (cw_ + 70) * a), 230)
+            else: over(o, CHI[j], int(-cw_ + (cw_ + 106) * a), 40)
+    # реклама управления: 7 с, снизу слева
+    for t in D['ad']:
+        dd = T - t
+        if 0 <= dd < 7:
+            aw, ah = ADI[1].shape[1], ADI[1].shape[0]
+            a = eo(dd / 0.35) if dd < 0.35 else (1 - eo((dd - 7 + 0.4) / 0.4) if dd > 7 - 0.4 else 1)
+            if OR == 'v': over(o, ADI, int(-aw + (aw + 70) * a), 1330)
+            else: over(o, ADI, int(-aw + (aw + 70) * a), H - ah - 70)
+    prev = base; enc.stdin.write(np.ascontiguousarray(o).tobytes())
+enc.stdin.close(); enc.wait(); print('DONE', k1 - k0, flush=True)
