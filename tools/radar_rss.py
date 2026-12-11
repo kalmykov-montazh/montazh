@@ -10,8 +10,9 @@ from email.utils import parsedate_to_datetime
 import xml.etree.ElementTree as ET
 
 LENTY = {
-    "EFE": ["https://efe.com/feed/", "https://www.efe.com/feed/", "https://efe.com/espana/feed"],
-    "RTVE": ["https://api2.rtve.es/rss/temas_noticias.xml", "https://api2.rtve.es/rss/temas_espana.xml"],
+    # EFE свой RSS не отдаёт роботу (ошибка 11.12.2026) — берём через Google Новости
+    "EFE": ["https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es"],
+    "RTVE": ["https://api2.rtve.es/rss/temas_noticias.xml", "https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es"],
     "El País": ["https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
                 "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada"],
     "El Mundo": ["https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml", "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml"],
