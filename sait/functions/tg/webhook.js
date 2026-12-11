@@ -1,5 +1,5 @@
 import { PARTNERS, nextNumber, logLead } from '../../_kg/partners.js';
-import { PAID, FILE_KEYS, offerMsg, sendPaid, btnText, payUrl } from '../../_kg/paid.js'; // 04.12.2026: платные гайды через Stripe
+import { PAID, FILE_KEYS, offerMsg, sendPaid, btnText, payUrl, PREVIEW, previewUrl, curPrice } from '../../_kg/paid.js'; // 04.12.2026: платные гайды через Stripe
 import { segQuestion, segAnswer, guideRows, shareRow, humanRow, RAZBOR_TEXT, HUMAN_TEXT } from '../../_kg/botplus.js'; // 03.12.2026: доработка бота
 // Публичный бот: выдаёт PDF-шпаргалки с сайта и запоминает людей (лиды).
 // Переменные в Cloudflare Pages: TG_TOKEN (секрет, вносит Евгений), ADMIN_USERNAME (Kalmykov_broker). Секрет вебхука выводится из токена.
@@ -268,6 +268,14 @@ export async function onRequestPost({ request, env }) {
         else {
           await tg(env, 'sendMessage', Object.assign({ chat_id: qc }, offerMsg(k, q.from.id)));
           await paidView(env, u, q.from, k, 'menu');
+        }
+      } else if (data.startsWith('prev:')) {
+        // 11.12.2026: бесплатный отрывок гайда — 3 страницы PDF и кнопка оплаты
+        const pk = data.slice(5), p = PAID[pk];
+        if (p && PREVIEW[pk]) {
+          await tg(env, 'sendDocument', { chat_id: qc, document: previewUrl(pk), caption: `Три страницы из гайда, чтобы вы посмотрели, как он устроен и как написан. Полная версия придёт сюда сразу после оплаты`,
+            reply_markup: { inline_keyboard: [[{ text: `💳 Оплатить ${curPrice(p)}`, url: payUrl(pk, q.from.id) }]] } });
+          if (admin && String(qc) !== admin) await tg(env, 'sendMessage', { chat_id: admin, text: `📄 Взял отрывок: ${p.title} — ${who}` });
         }
       } else if (data.startsWith('rev:')) {
         // 11.12.2026: ответ на «Пригодился гайд?» — человеку пара слов, Евгению уведомление
