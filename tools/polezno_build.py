@@ -379,6 +379,8 @@ def build_ua(items, ua):
     if not ua: return
     import ua_build
     d = json.loads((SITE / '_i18n' / 'ua.json').read_text(encoding='utf-8'))
+    t = SITE / '_i18n' / 'ua-titles.json'   # 11.12.2026: заголовки новостей в «Читайте також» — тоже по-украински
+    if t.exists(): d = {**json.loads(t.read_text(encoding='utf-8')), **d}
     miss_all = []
     for slug, u in ua.items():
         ru = next((x for x in items if x['slug'] == slug), None)
