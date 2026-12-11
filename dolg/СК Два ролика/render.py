@@ -63,28 +63,32 @@ def src_at(T):
     i = max(j for j in range(len(OFF)) if OFF[j] <= T + 1e-6); k, s, e = EDL[i]; return k, min(e - 0.05, s + (T - OFF[i]) * SP)
 YN = None
 def card_y(t, du, cw_, ch_, png):
-    """сверху по центру, сверху слева или сверху справа — где на всё время окошка нет головы; иначе снизу по центру"""
+    """правило 11.12.2026: окошко как можно выше и туда, где пусто. Сверху (по центру, слева, справа), потом ниже, но не ниже
+    y=900: внизу у всех соцсетей свои надписи и кнопки. Голову не закрываем никогда; если везде голова — место с самым маленьким наложением"""
     global YN
     top = 380 if any(a < t + du and t < a + d for a, d, _, _ in D['ch']) else 260
     if YN is None:
         YN = cv2.FaceDetectorYN.create(f'{H_}/yunet.onnx', '', (540, 960), 0.55, 0.3, 50)
-    cand = [((W - cw_) // 2, top), (30, top), (W - cw_ - 30, top)]; ok = [True] * 3; tt = t + 0.3
-    while tt < t + du and any(ok):
+    xs = [((W - cw_) // 2, 'по центру'), (30, 'слева'), (W - cw_ - 30, 'справа')]
+    cand = [(x, y, f'y={y} {nm}') for y in (top, 560, 900) for x, nm in xs]
+    hit = [0.0] * len(cand); tt = t + 0.3; nfr = 0
+    while tt < t + du:
         k, ts = src_at(tt)
         b = subprocess.run(['ffmpeg', '-v', 'quiet', '-ss', f'{ts:.3f}', '-i', f'{k}.mov', '-frames:v', '1', '-vf', 'scale=540:960',
                             '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], capture_output=True).stdout
         if len(b) == 540 * 960 * 3:
+            nfr += 1
             _, fs = YN.detect(np.frombuffer(b, np.uint8).reshape(960, 540, 3))
             for fc in (fs if fs is not None else []):
                 fx, fy, fw, fh = [v * 2 for v in fc[:4]]
                 fx -= 0.3 * fw; fw *= 1.6; fy -= 0.5 * fh; fh *= 1.9   # вся голова с волосами и подбородком
-                for n, (cx, cy) in enumerate(cand):
-                    if fx < cx + cw_ and cx < fx + fw and fy < cy + ch_ and cy < fy + fh: ok[n] = False
+                for n, (cx, cy, _) in enumerate(cand):
+                    ox = min(fx + fw, cx + cw_) - max(fx, cx); oy = min(fy + fh, cy + ch_) - max(fy, cy)
+                    if ox > 0 and oy > 0: hit[n] += ox * oy / (fw * fh)
         tt += 0.8
-    for n, nm in enumerate(['сверху по центру', 'сверху слева', 'сверху справа']):
-        if ok[n]:
-            print('окошко', png, t, nm, flush=True); return cand[n]
-    print('окошко', png, t, 'снизу (голова сверху)', flush=True); return ((W - cw_) // 2, 1180)
+    n = min(range(len(cand)), key=lambda i: (hit[i] > 0, hit[i], i))
+    print('окошко', png, t, cand[n][2], '(голова задета, меньше всего)' if hit[n] > 0 else '', flush=True)
+    return cand[n][0], cand[n][1]
 CY = {}
 for kf in range(k0, k1):
     T = kf / FPS
