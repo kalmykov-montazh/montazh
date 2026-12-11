@@ -158,9 +158,10 @@ jobs:
         run: |
           V=${{ needs.cfg.outputs.v }}; T=${{ matrix.t }}; NN=$(printf %04d $T)
           rclone copy "montazh:$WD/v$V/prep" out --exclude mix.wav --exclude "*.log"
-          for K in $(python3 -c "import json;D=json.load(open('out/edl.json'));T=$T;o=D['off']+[D['body']];print(' '.join(sorted({e[0] for i,e in enumerate(D['edl']) if o[i]<T+61 and o[i+1]>T-1} | ({D['edl'][-1][0]} if T+61>D['body'] else set()))))"); do
+          curl -fsSL -m 120 -o "$D/yunet.onnx" https://github.com/opencv/opencv_zoo/raw/main/models/face_detection_yunet/face_detection_yunet_2023mar.onnx
+          for K in $(python3 -c "import json;D=json.load(open('out/edl.json'));T=$T;o=D['off']+[D['body']];print(' '.join(sorted({e[0] for i,e in enumerate(D['edl']) if o[i]<T+69 and o[i+1]>T-9} | ({D['edl'][-1][0]} if T+61>D['body'] else set()))))"); do
             rclone copyto "montazh:$WD/int/$K.mov" $K.mov; done
-          python "$D/render.py" out/edl.json out/ov p_$NN.mp4 $T $((T+60)) | tail -2
+          python "$D/render.py" out/edl.json out/ov p_$NN.mp4 $T $((T+60)) | grep -E "окошко|DONE" | sed 's/^/::notice::/'
           rclone copyto p_$NN.mp4 "montazh:$WD/v$V/parts/p_$NN.mp4"
 
   final:
