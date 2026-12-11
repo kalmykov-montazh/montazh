@@ -78,6 +78,8 @@ const SERVICES = {
   audible: 'https://clk.tradedoubler.com/click?p=364989&a=3512101',      // Audible — аудиокниги
   planb: 'https://www.awin1.com/cread.php?awinmid=131403&awinaffid=3169689&clickref=go', // 11.12.2026 Plan B Rentals (Awin): путешественник пишет поездку и бюджет, хозяева предлагают жильё; 200 $ за хозяина, 5 $ за путешественника, кука 180 дней
   preply: 'https://clk.tradedoubler.com/click?p=409063&a=3512101',       // 11.12.2026 Preply — онлайн-репетиторы, 7 $ за пробный урок, 35 $ за подписку
+  moulinex: 'https://clk.tradedoubler.com/click?p=331314&a=3512101',     // 11.12.2026 Moulinex ES (Tradedoubler) — кухонная техника, кофеварки, аэрогрили
+  sailo: 'https://www.awin1.com/cread.php?awinmid=92667&awinaffid=3169689&clickref=go', // 11.12.2026 SAILO (Awin, приглашение принято): аренда лодок и яхт в 50+ странах, до 5 %, кука 60 дней, средний чек ~1600 $
   raisin: 'https://clk.tradedoubler.com/click?p=282479&a=3512101',       // 11.12.2026 Raisin — вклады в банках ЕС, 80 € за счёт от 5000 €
   // 10.12.2026 вечер: Addrevenue — Sangean (радиоприёмники, в том числе на батарейках и с ручной зарядкой)
   radio: 'https://addrevenue.io/t?a=988315&c=3472925',
