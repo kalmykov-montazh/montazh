@@ -1,0 +1,49 @@
+name: Каталоги — контроль карточек (без Claude)
+
+# 11.12.2026, эконом-режим: заменяет задачу Claude «Каталоги — контроль карточек (вторник 11:17)».
+# Каждый вторник ~11:17 по Мадриду. Журнал — robot/katalogi.md.
+# Карточка пропала — строка 🔴 в «Сводку дня» и красный запуск (письмо от GitHub). Иначе — тишина.
+
+on:
+  schedule:
+    - cron: "17 10 * * 2"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [tools/katalogi_kontrol.py, .github/workflows/katalogi-kontrol.yml]
+
+permissions:
+  contents: write
+
+concurrency: {group: katalogi-kontrol, cancel-in-progress: false}
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Проверить карточки
+        id: k
+        continue-on-error: true
+        env:
+          RCLONE_TOKEN: ${{ secrets.RCLONE_TOKEN }}
+          RCLONE_CLIENT_ID: ${{ secrets.RCLONE_CLIENT_ID }}
+          RCLONE_CLIENT_SECRET: ${{ secrets.RCLONE_CLIENT_SECRET }}
+        run: python3 tools/katalogi_kontrol.py
+      - name: Сохранить журнал
+        if: always()
+        run: |
+          git config user.name "katalogi-kontrol"
+          git config user.email "robot@kalmykovgroup.com"
+          git add robot/katalogi.md
+          git commit -q -m "Каталоги $(date +%d.%m)" || exit 0
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && break
+            sleep 5
+          done
+      - name: Итог
+        if: steps.k.outcome == 'failure'
+        run: |
+          echo "::error::Пропала карточка в каталоге — смотри robot/katalogi.md"
+          exit 1
