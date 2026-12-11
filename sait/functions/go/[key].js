@@ -99,7 +99,7 @@ const SERVICES = {
   surfshark: 'https://www.dpbolvw.net/click-101952002-15438560',
   hidemy: 'https://www.tkqlhce.com/click-101952002-15618461',
   simbye: 'https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3169689&clickref=go&ued=https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV',
-  'strahovka-poezdka': 'https://clk.tradedoubler.com/click?p=403039&a=3512101', // 11.12.2026 Евгений: страховка в поездку — на IATI (было временно на Анну)
+  'strahovka-poezdka': 'https://clk.tradedoubler.com/click?p=343758&a=3512101', // 11.12.2026 02:00 Евгений: главная страховка в поездку — AXA (10 %, кука 30 дней; у IATI кука 7 дней), IATI вторая кнопка
   // 02.12.2026 (решение Евгения): весь большой круг рекламы под постами каналов (sait/_kg/ads.js). Поездки — партнёрские ссылки Travelpayouts.
   muzei: 'https://kalmykovgroup.com/go/tp/getyourguide/uFPhTm0U?erid=2VtzqwNw26b',
   tiqets: 'https://kalmykovgroup.com/go/tp/tiqets/jCDU7hSV?erid=2VtzqvcvbVq',
