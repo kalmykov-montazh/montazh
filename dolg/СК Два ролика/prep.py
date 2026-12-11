@@ -145,7 +145,7 @@ subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', 'out/m3.wav', '-af', 'loudn
 for f in ('out/m1.wav', 'out/m2.wav', 'out/m3.wav'): os.remove(f)
 print('LUFS', lufs('out/mix.wav'), flush=True)
 
-# ---------------- план камер (интервью): общий план W, крупно Евгений L, крупно Сергей R
+# ---------------- план камер (интервью): общий план W, крупно по сторонам L и R (Евгений справа, Сергей слева — проверено по рту 11.12)
 CAM = []; ANCH = {}
 if OR == 'h':
     FC = {k: json.load(open(f'{k}.faces.json')) for k in KEYS}
@@ -184,6 +184,7 @@ if OR == 'h':
     def snap(t, lo, hi):
         c = [g for g in gaps if lo <= g <= hi and abs(g - t) <= 1.0]
         return min(c, key=lambda g: abs(g - t)) if c else t
+    ASK = P.get('ask', 'L'); ANS = 'R' if ASK == 'L' else 'L'   # кто спрашивает (Евгений) и кто отвечает (Сергей) — по сторонам кадра
     shots = []   # [T0, T1, вид]
     rng2 = np.random.default_rng(7)
     for si_ in range(len(EDL)):
@@ -194,21 +195,20 @@ if OR == 'h':
         for j, (a, b, who, _) in enumerate(tr):
             a = max(a, cur); b = S1 if j == len(tr) - 1 else max(a, tr[j + 1][0])
             if b - a < 0.3: continue
-            if who == 'L':
+            if who == ASK:
                 if b - a < 7: loc.append([a, b, 'W'])
-                else: m = snap(a + 3.2, a + 2.4, b - 2.5); loc += [[a, m, 'W'], [m, b, 'L']]
+                else: m = snap(a + 3.2, a + 2.4, b - 2.5); loc += [[a, m, 'W'], [m, b, ASK]]
             else:
                 t = a; cyc = 0
-                first = 'R' if (loc and loc[-1][2] == 'W') or (not loc and si_ < HK) else 'W'
+                first = ANS if (loc and loc[-1][2] == 'W') or (not loc and si_ < HK) else 'W'
                 seq = [first]
                 while t < b - 0.01:
                     kind = seq[-1]
-                    du = {'W': rng2.uniform(4.5, 6.5), 'R': rng2.uniform(9, 13), 'L': rng2.uniform(2.4, 3.2)}[kind]
+                    du = rng2.uniform(4.5, 6.5) if kind == 'W' else rng2.uniform(9, 13) if kind == ANS else rng2.uniform(2.4, 3.2)
                     e_ = b if b - (t + du) < 3.0 else snap(t + du, t + 2.2, b - 2.2)
                     loc.append([t, e_, kind]); t = e_
-                    if kind == 'R': cyc += 1; seq.append('L' if cyc % 3 == 0 else 'W')
-                    elif kind == 'L': seq.append('R')
-                    else: seq.append('R')
+                    if kind == ANS: cyc += 1; seq.append(ASK if cyc % 3 == 0 else 'W')
+                    else: seq.append(ANS)
             cur = b
         if not loc: loc = [[S0, S1, 'W']]
         loc[0][0] = S0; loc[-1][1] = S1
@@ -219,7 +219,7 @@ if OR == 'h':
             else: m_.append(x)
         # на стыке кусков вид меняется обязательно (прячем склейку)
         if shots and shots[-1][2] == m_[0][2]:
-            alt = 'W' if m_[0][2] != 'W' else ('R' if any(t[2] == 'R' for t in tr) else 'L')
+            alt = 'W' if m_[0][2] != 'W' else (ANS if any(t[2] == ANS for t in tr) else ASK)
             if m_[0][1] - m_[0][0] > 5: m_.insert(0, [m_[0][0], snap(m_[0][0] + 3, m_[0][0] + 2.2, m_[0][0] + 4.5), alt]); m_[1][0] = m_[0][1]
             else: m_[0][2] = alt
         shots += m_
