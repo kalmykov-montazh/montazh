@@ -22,3 +22,5 @@
 
 ## Сделано
 - 11.12.2026: /, /ua, /en/, /es/, /ipoteka/, /ipoteka/ua (ипотека RU и UA Google ещё не знал совсем)
+2026-12-11 | https://obmen-gagarina.site/korysne/poyizdka-do-prahy-z-kharkova | 
+2026-12-11 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-prahy-z-kharkova | 
