@@ -1,0 +1,59 @@
+name: Сводка дня в Telegram (без Claude)
+
+# 11.12.2026, эконом-режим: заменяет задачу Claude «Сводка дня (каждый день ~21:00)».
+# Каждый вечер ~20:50 по Мадриду (19:50 UTC зимой). Берёт строки из таблицы
+# «Сводка дня — лента задач», шлёт одно сообщение Евгению в Telegram, отмечает строки.
+# Нужен секрет TG_BOT_TOKEN (и по желанию TG_CHAT_ID). Журнал — robot/svodka_dnya.md.
+# Запуск при правке скрипта — только проба, без отправки.
+
+on:
+  schedule:
+    - cron: "50 19 * * *"
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: "1 — проба без отправки"
+        required: false
+        default: "0"
+  push:
+    branches: [main]
+    paths: [tools/svodka_dnya.py, tools/google_lenta.py, .github/workflows/svodka-dnya.yml]
+
+permissions:
+  contents: write
+
+concurrency: {group: svodka-dnya, cancel-in-progress: false}
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Сводка
+        id: s
+        continue-on-error: true
+        env:
+          RCLONE_TOKEN: ${{ secrets.RCLONE_TOKEN }}
+          RCLONE_CLIENT_ID: ${{ secrets.RCLONE_CLIENT_ID }}
+          RCLONE_CLIENT_SECRET: ${{ secrets.RCLONE_CLIENT_SECRET }}
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+          DRY: ${{ github.event_name == 'push' && '1' || inputs.dry || '0' }}
+        run: python3 tools/svodka_dnya.py
+      - name: Сохранить журнал
+        if: always()
+        run: |
+          git config user.name "svodka-dnya"
+          git config user.email "robot@kalmykovgroup.com"
+          git add robot/svodka_dnya.md robot/svodka_chat.txt 2>/dev/null || true
+          git commit -q -m "Сводка дня $(date +%d.%m)" || exit 0
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && break
+            sleep 5
+          done
+      - name: Итог
+        if: steps.s.outcome == 'failure'
+        run: |
+          echo "::error::Сводка дня не ушла — смотри robot/svodka_dnya.md"
+          exit 1
