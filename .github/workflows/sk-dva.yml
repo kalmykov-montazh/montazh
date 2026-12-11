@@ -1,0 +1,173 @@
+name: 6С. Сергей и Кристина — два лонга (обзор вертикально, интервью «две камеры»)
+
+# 11.12.2026, решение Евгения: из съёмки в Сагунто два ролика. 1 — обход дома вертикально (A–F), 2 — интервью в креслах
+# горизонтально из 4K с эффектом двух камер (G–R). Запуск — правкой dolg/СК Два ролика/zapusk.json (mode int|build, v, keys, probe)
+# или вручную. int — промежуточные файлы и лица; build — подготовка, части по 60 с, склейка в «Брокер/На проверке».
+
+on:
+  push:
+    branches: [main]
+    paths: ["dolg/СК Два ролика/zapusk.json"]
+  workflow_dispatch:
+    inputs:
+      mode: {description: "int / build", default: "build"}
+      v: {description: "1 — обзор, 2 — интервью", default: "2"}
+      keys: {description: "для int: ключи через пробел", default: ""}
+      probe: {description: "проба: секунд с начала (0 — целиком)", default: "0"}
+
+permissions:
+  contents: read
+
+env:
+  D: "dolg/СК Два ролика"
+  WD: "Брокер/работа/СК два ролика"
+  ASR: "Брокер/работа/Подборка Сергей и Кристина — дом в Сагунто/asr"
+
+jobs:
+  cfg:
+    runs-on: ubuntu-24.04
+    outputs:
+      mode: ${{ steps.c.outputs.mode }}
+      v: ${{ steps.c.outputs.v }}
+      probe: ${{ steps.c.outputs.probe }}
+      keys: ${{ steps.c.outputs.keys }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: c
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then Z="$D/zapusk.json"
+            M=$(jq -r .mode "$Z"); V=$(jq -r .v "$Z"); K=$(jq -r .keys "$Z"); PR=$(jq -r .probe "$Z")
+          else M="${{ inputs.mode }}"; V="${{ inputs.v }}"; K="${{ inputs.keys }}"; PR="${{ inputs.probe }}"; fi
+          echo "mode=$M" >> "$GITHUB_OUTPUT"; echo "v=$V" >> "$GITHUB_OUTPUT"; echo "probe=$PR" >> "$GITHUB_OUTPUT"
+          echo "keys=$(echo "$K" | jq -Rc 'split(" ")|map(select(length>0))')" >> "$GITHUB_OUTPUT"
+          echo "::notice::режим $M, ролик $V, ключи $K, проба $PR"
+
+  int:
+    needs: cfg
+    if: needs.cfg.outputs.mode == 'int'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        k: ${{ fromJson(needs.cfg.outputs.keys) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/prepare
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - name: Промежуточный ${{ matrix.k }}
+        run: |
+          K=${{ matrix.k }}
+          curl -fsSL -m 120 -o "$D/yunet.onnx" https://github.com/opencv/opencv_zoo/raw/main/models/face_detection_yunet/face_detection_yunet_2023mar.onnx
+          bash dolg/_get.sh "$(jq -r .$K "$D/src.json")" $K.src.mp4
+          Y=$(jq -r ".$K // empty" "$D/ys.json")
+          if [ -n "$Y" ]; then python "$D/int.py" $K h $Y; else python "$D/int.py" $K v; fi
+          rclone copyto $K.mov "montazh:$WD/int/$K.mov"
+          [ -f $K.faces.json ] && rclone copyto $K.faces.json "montazh:$WD/int/$K.faces.json" || true
+          echo "::notice::$K готов: $(ffprobe -v error -show_entries stream=width,height:format=duration -of csv=p=0 $K.mov | tr '\n' ' ')"
+
+  prep:
+    needs: cfg
+    if: needs.cfg.outputs.mode == 'build'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    outputs:
+      parts: ${{ steps.p.outputs.parts }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/prepare
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - name: Исходники
+        run: |
+          V=${{ needs.cfg.outputs.v }}
+          for K in $(jq -r '.seg[][0]' "$D/plan$V.json" | sort -u); do
+            rclone copyto "montazh:$WD/int/$K.mov" $K.mov &
+            rclone copyto "montazh:$ASR/$K.words.json" $K.words.json &
+            [ "$V" = 2 ] && rclone copyto "montazh:$WD/int/$K.faces.json" $K.faces.json &
+          done; wait; ls -la
+      - name: Подготовка
+        run: python "$D/prep.py" ${{ needs.cfg.outputs.v }} ${{ needs.cfg.outputs.probe }} 2>&1 | tee prep.log | sed 's/^/::notice::/'
+      - name: На Диск
+        run: rclone copy out "montazh:$WD/v${{ needs.cfg.outputs.v }}/prep" && rclone copyto prep.log "montazh:$WD/v${{ needs.cfg.outputs.v }}/prep/prep.log"
+      - id: p
+        run: |
+          echo "parts=$(python3 -c "import json,math;t=json.load(open('out/edl.json'))['total'];print(json.dumps([i*60 for i in range(math.ceil(t/60))]))")" >> "$GITHUB_OUTPUT"
+          echo "::notice::Длительность $(jq .total out/edl.json) с"
+
+  part:
+    needs: [cfg, prep]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        t: ${{ fromJson(needs.prep.outputs.parts) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/prepare
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - name: Часть ${{ matrix.t }}
+        run: |
+          V=${{ needs.cfg.outputs.v }}; T=${{ matrix.t }}; NN=$(printf %04d $T)
+          rclone copy "montazh:$WD/v$V/prep" out --exclude mix.wav --exclude "*.log"
+          for K in $(python3 -c "import json;D=json.load(open('out/edl.json'));T=$T;o=D['off']+[D['body']];print(' '.join(sorted({e[0] for i,e in enumerate(D['edl']) if o[i]<T+61 and o[i+1]>T-1} | ({D['edl'][-1][0]} if T+61>D['body'] else set()))))"); do
+            rclone copyto "montazh:$WD/int/$K.mov" $K.mov; done
+          python "$D/render.py" out/edl.json out/ov p_$NN.mp4 $T $((T+60)) | tail -2
+          rclone copyto p_$NN.mp4 "montazh:$WD/v$V/parts/p_$NN.mp4"
+
+  final:
+    needs: [cfg, prep, part]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/rclone
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - name: Склеить и проверить
+        run: |
+          command -v ffmpeg || timeout 300 sudo apt-get install -y -qq ffmpeg > /dev/null || bash scripts/bez_apt.sh
+          V=${{ needs.cfg.outputs.v }}; PR=${{ needs.cfg.outputs.probe }}
+          NAME=$(jq -r .name "$D/plan$V.json")
+          rclone copy "montazh:$WD/v$V/parts" parts; rclone copy "montazh:$WD/v$V/prep" prep --exclude "ov/**"
+          TOT=$(jq .total prep/edl.json)
+          ls parts | sort | sed "s:^:file 'parts/:;s:$:':" > list.txt
+          ffmpeg -v error -y -f concat -safe 0 -i list.txt -i prep/mix.wav -map 0:v -map 1:a -t $TOT -c:v copy -c:a aac -b:a 192k -movflags +faststart out.mp4
+          VD=$(ffprobe -v error -show_entries format=duration -of csv=p=0 out.mp4)
+          echo "::notice::Готово: $VD с (план $TOT), $(du -h out.mp4 | cut -f1)"
+          # листы кадров для проверки: каждые 4 с и стыки ±0,4 с
+          mkdir -p chk
+          ffmpeg -v error -y -i out.mp4 -vf "fps=1/4,scale=-2:240,drawtext=text=%{pts\\:hms}:x=6:y=6:fontsize=20:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=8x6:padding=3" -q:v 4 chk/sheet_%02d.jpg
+          python3 - <<'PY'
+          import json, subprocess
+          D = json.load(open('prep/edl.json')); ts = []
+          for o in D['off'][1:] + [a for a, b, v in D['cam']][1:]:
+              if o < D['total'] - 1: ts += [round(o - 0.4, 2), round(o + 0.4, 2)]
+          for j, t in enumerate(sorted(set(ts))[:480]):
+              subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(max(0, t)), '-i', 'out.mp4', '-frames:v', '1', '-vf',
+                              f'scale=-2:240,drawtext=text={t}:x=6:y=6:fontsize=20:fontcolor=yellow:box=1:boxcolor=black@0.6', f'chk/j_{j:03d}.jpg'])
+          PY
+          ls chk/j_*.jpg >/dev/null 2>&1 && ffmpeg -v error -y -i chk/j_%03d.jpg -vf tile=8x6:padding=3 -q:v 4 chk/styki_%02d.jpg && rm chk/j_*.jpg || true
+          if [ "$PR" != "0" ]; then
+            rclone copyto out.mp4 "montazh:Брокер/На проверке/ПРОБА — $NAME.mp4"
+            rclone copy chk "montazh:$WD/v$V/chk_proba"
+          else
+            DEST="Брокер/На проверке/$NAME"
+            rclone copyto out.mp4 "montazh:$DEST/!!! $NAME.mp4"
+            rclone copyto prep/subs.srt "montazh:$DEST/субтитры.srt"
+            rclone copyto prep/toc.txt "montazh:$DEST/главы.txt"
+            rclone copy chk "montazh:$WD/v$V/chk"
+          fi
