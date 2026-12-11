@@ -43,19 +43,12 @@ def chat_id():
     cid = (os.environ.get("TG_CHAT_ID") or "").strip()
     if cid:
         return cid
-    if os.path.exists(CHAT_FILE):
-        cid = open(CHAT_FILE).read().strip()
-        if cid:
-            return cid
     upd = tg("getUpdates", {"limit": 100}).get("result", [])
     for u in reversed(upd):
         m = u.get("message") or {}
         ch = m.get("chat") or {}
         if ch.get("type") == "private":
-            cid = str(ch["id"])
-            with open(CHAT_FILE, "w") as f:
-                f.write(cid + "\n")
-            return cid
+            return str(ch["id"])
     return ""
 
 
@@ -95,7 +88,17 @@ def sobrat(rows):
     return tekst
 
 
+def proba():
+    sejchas = dt.datetime.now(ZoneInfo("Europe/Madrid"))
+    r = tg("sendMessage", {"chat_id": chat_id(), "text": "✅ Проверка: робот сводки дня подключён. "
+                           "Каждый вечер в 20:50 сюда будет приходить одно сообщение со сводкой"})
+    zhurnal(f"- {sejchas:%d.%m %H:%M} | ПРОБНАЯ ОТПРАВКА: {'ушло' if r.get('ok') else 'ошибка'}")
+    return 0 if r.get("ok") else 1
+
+
 def main():
+    if os.environ.get("PROBA") == "1":
+        return proba()
     sejchas = dt.datetime.now(ZoneInfo("Europe/Madrid"))
     data = sejchas.strftime("%Y-%m-%d")
     metka = sejchas.strftime("%d.%m %H:%M")
@@ -121,11 +124,9 @@ def main():
     if os.environ.get("DRY") == "1":
         zhurnal(f"- {metka} | ПРОБА (без отправки): строк без отметки {len(rows)}, "
                 f"TG_BOT_TOKEN {'есть' if os.environ.get('TG_BOT_TOKEN', '').strip() else 'нет'}")
-        print(tekst)
         return 0
     if not os.environ.get("TG_BOT_TOKEN", "").strip():
         zhurnal(f"- {metka} | строк {len(rows)} | НЕ ОТПРАВЛЕНО: нет секрета TG_BOT_TOKEN, строки не отмечены")
-        print(tekst)
         return 0
     cid = chat_id()
     if not cid:
