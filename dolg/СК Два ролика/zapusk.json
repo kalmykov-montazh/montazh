@@ -1,7 +1,12 @@
 {"mode": "run", "v": "2", "keys": "", "probe": "0",
+ "skrin": [
+  ["videogaid", "https://kalmykovgroup.com/", "a.ngc[href*=\"buy-video\"]", 430, 932]
+ ],
  "cmd": [
-  "mkdir -p karty",
-  "python \"$D/karta.py\" valensiya 39.435 -0.425 39.512 -0.318 13 karty/valensiya.png",
-  "rclone copy karty \"montazh:Брокер/работа/карты\"",
-  "ls -la karty"
+  "mkdir -p karty skr",
+  "curl -sL -o karty/lovushki.jpg https://i.ytimg.com/vi/n4-DJCyKB9k/maxresdefault.jpg && ls -la karty",
+  "python \"$D/karta.py\" valensiya_v 39.440 -0.415 39.505 -0.315 14 karty/valensiya14.png",
+  "pip install -q playwright 2>&1 | tail -1; python -m playwright install --with-deps chromium > /dev/null 2>&1",
+  "python \"$D/skrin.py\" \"$D/zapusk.json\" skr || true",
+  "rclone copy karty \"montazh:Брокер/работа/карты\"; rclone copy skr \"montazh:Брокер/работа/скрины сайта\"; ls -la skr"
  ]}
