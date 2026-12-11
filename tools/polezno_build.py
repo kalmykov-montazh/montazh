@@ -240,6 +240,19 @@ def gaid_box(a):
     return ('<div class="card" style="background:#F6EBD0;border:1px solid #E8D29A"><h2 style="margin-top:0">Хотите всё по шагам, без поиска по форумам?</h2>'
             '<p style="margin:0">В статье коротко. В гайде подробно, с телефонами, ссылками и чек-листом. PDF придёт в Telegram сразу после оплаты</p>' + cards + '</div>\n')
 
+def after_first_p(h, block):  # 11.12.2026: карточка гайда сразу после первого абзаца статьи
+    i = h.find('</p>')
+    return h if (i < 0 or not block) else h[:i + 4] + block + h[i + 4:]
+
+def gaid_top(a):
+    keys = [k.strip() for k in a.get('gaid', '').split(',') if k.strip() in GAID_BOX] or GAID_BY_TEMA.get(a.get('tema', ''), [])
+    if re.search(r'фальяс|fallas|falles', (a.get('slug', '') + a.get('title', '')), re.I) and 'fallasgaid' not in keys: keys = ['fallasgaid'] + keys
+    if not keys: return ''
+    i, t, d, b = GAID_BOX[keys[0]]
+    return (f'<a href="/go/{keys[0]}?src=st_top" target="_blank" rel="noopener" style="display:flex;gap:12px;align-items:center;background:#FFF8DB;border:1px solid #E8D29A;border-radius:14px;padding:10px 14px;margin:4px 0 18px;text-decoration:none;color:#17243A">'
+            f'<span style="font-size:26px">{i}</span><span style="flex:1"><b style="display:block;font-size:15px">{esc(t)}</b><span style="font-size:13.5px;color:#667085">{esc(b)}</span></span>'
+            f'<span style="background:#101F3B;color:#fff;border-radius:9px;padding:6px 10px;font-size:13px;font-weight:700;white-space:nowrap">→</span></a>')
+
 CSS = '''*{box-sizing:border-box}body{margin:0;background:#eef1f5;color:#16233a;font:17px/1.65 Manrope,Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 .w{max-width:820px;margin:0 auto;padding:20px 16px 90px}a{color:#2f6fd6}.back{display:inline-block;margin-bottom:14px;font-weight:700;text-decoration:none}
 .card{background:#fff;border-radius:20px;padding:26px;box-shadow:0 2px 10px rgba(22,41,74,.07);margin-bottom:16px}
@@ -307,7 +320,7 @@ def article(a, items, lang='ru', ua_ok=False):
     return (head(a['title'], a.get('description', ''), canon, ld, alt_links(a, ua_ok)) +
             f'<body><div class="w"><a class="back" href="/polezno/">← Полезное</a>\n'
             f'<article class="card"><a class="tag" href="/polezno/#{esc(a["tema"])}">{esc(a["tema"])}</a><h1>{esc(a["title"])}</h1>'
-            f'<p class="date">{date_ru(a.get("updated", a["date"]), lang)} · {"Євген Калмиков, Валенсія" if lang == "uk" else "Евгений Калмыков, Валенсия"}</p>\n{video}{render(body)}{gaid_box(a)}{amazon_box(a, lang)}{ali_box(a, lang)}{partner_box(a, lang)}\n</article>\n'
+            f'<p class="date">{date_ru(a.get("updated", a["date"]), lang)} · {"Євген Калмиков, Валенсія" if lang == "uk" else "Евгений Калмыков, Валенсия"}</p>\n{video}{after_first_p(render(body), gaid_top(a))}{gaid_box(a)}{amazon_box(a, lang)}{ali_box(a, lang)}{partner_box(a, lang)}\n</article>\n'
             f'<div class="cta2"><b>Остались вопросы по своей ситуации?</b>Напишите — дам контакт проверенного специалиста по вашему вопросу. '
             f'<div class="btns">{"".join(btns)}</div></div>\n'
             f'<div class="card more"><h2 style="margin-top:0">Ещё по теме</h2>{more}</div>\n'

@@ -14,7 +14,7 @@
 import re, html, json, datetime, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from polezno_build import render, inline, esc, faq_ld          # тот же разбор текста статей
+from polezno_build import render, inline, esc, faq_ld, after_first_p          # тот же разбор текста статей
 from ua_build import translate                         # тот же переводчик блока «Поездки»
 
 SITE = Path(__file__).resolve().parent.parent / 'sait'
@@ -523,6 +523,11 @@ def promo_box(lang, a):
         out += card(a2, SHOP_AMZ + '?src=art_' + lang, 'sponsored noopener') + f'<p style="font-size:12.5px;color:#667085;margin:-8px 0 14px">{a2[3]}</p>'
     return out
 
+def promo_top(lang, a):  # 11.12.2026: первая карточка гайда ещё и сразу после первого абзаца
+    m = re.search(r'<a href="[^"]*"[^>]*style="display:block;background:#fff.*?</a>', promo_box(lang, a), re.S)
+    if not m: return ''
+    return m.group(0).replace('margin:14px 0', 'margin:4px 0 18px').replace('background:#fff;border:1px solid #E3E8EF', 'background:#FFF8DB;border:1px solid #E8D29A', 1)
+
 def article_page(lang, a, items):
     u = UI[lang]
     canon = art_url(lang, a['slug'])
@@ -542,7 +547,7 @@ def article_page(lang, a, items):
     return (head + '<body class="v-c"><div class="wrap">'
             f'<div class="topbar"><a href="/{lang}/{u["art"]}/" >{u["back"]}</a>{langsw(lang, alts)}</div>'
             f'<article class="art"><p class="meta"><span class="kind">{kind}</span>{u["updated"]}: {a.get("updated", a["date"])}</p>'
-            f'<h1>{esc(a["title"])}</h1>{render(a["body"])}{promo_box(lang, a)}{book_box(lang, a.get("cta", ""), a.get("slug", ""))}<p class="adn">{u["ad"]}</p></article>'
+            f'<h1>{esc(a["title"])}</h1>{after_first_p(render(a["body"]), promo_top(lang, a))}{promo_box(lang, a)}{book_box(lang, a.get("cta", ""), a.get("slug", ""))}<p class="adn">{u["ad"]}</p></article>'
             + (f'<section class="art"><h2 style="margin-top:0">{u["read_also"]}</h2><ul class="alist">{more_html}</ul></section>' if more else '')
             + foot(lang) + '</div></body></html>\n')
 
