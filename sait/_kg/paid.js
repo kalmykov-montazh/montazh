@@ -83,6 +83,39 @@ export const PAID = {
       'Цена 9 €. Оплата картой, Apple Pay или Google Pay. Оба файла, русский и украинский, придут сюда сразу после оплаты',
     upd: 'Когда выйдет официальная программа 2027, пришлю обновлённую версию сюда же',
   },
+  // 11.12.2026: комплекты (решение Евгения 21:50). parts — какие гайды считаются купленными
+  komplekt1: {
+    title: 'Комплект «Аренда жилья + Таблица поиска квартиры»',
+    price: '21 €',
+    live: true,
+    plink: 'plink_1Ulaoa3Ip4no8kRh7BzG3iAA',
+    url: 'https://buy.stripe.com/5kQfZa9Xq9Qp6Rse0O1wY0i',
+    btn: '🎁 Комплект: Аренда + Таблица поиска — 21 € вместо 24 €',
+    files: ['arenda', 'poisk', 'poiskua'],
+    parts: ['arenda', 'poisk'],
+    offer: 'Комплект для тех, кто ищет квартиру: гайд «Аренда жилья в Испании» и Таблица поиска квартиры.\n\n' +
+      'Гайд проведёт по всему пути аренды, от денег на заезд и документов до договора, продления и возврата залога. ' +
+      'Таблица поможет сравнить до 30 квартир по баллам, посчитать деньги на въезд и не забыть вопросы на просмотре.\n\n' +
+      'Отдельно они стоят 24 €, в комплекте 21 €. Оплата картой, Apple Pay или Google Pay. Всё придёт сюда сразу после оплаты',
+    upd: 'Когда поменяются законы по аренде, пришлю обновлённую версию сюда же',
+    after: 'Таблица поиска квартиры. Откройте ссылку и нажмите «Создать копию», копия будет ваша.\n\n' +
+      'На русском:\nhttps://docs.google.com/spreadsheets/d/1r0cMMQg8sTrxWe7gMWVnpk3KVya8W8t1KevQUFY7l6I/copy\n\n' +
+      'На украинском:\nhttps://docs.google.com/spreadsheets/d/13Rh7u4bLmst8uOnmrrU2tbubJXTBO9qt3N4nEHZYaoA/copy',
+  },
+  komplekt2: {
+    title: 'Комплект «Приехал в Испанию + Испанский для жизни»',
+    price: '22 €',
+    live: true,
+    plink: 'plink_1Ulapy3Ip4no8kRhqZizDCNE',
+    url: 'https://buy.stripe.com/14A14g0mQbYx1x85ui1wY0j',
+    btn: '🎁 Комплект: Приехал + Испанский — 22 € вместо 25 €',
+    files: ['pervye', 'pervyeua', 'ispanskiy', 'ispanskiyua'],
+    parts: ['pervye', 'ispanskiy'],
+    offer: 'Комплект для тех, кто только переехал, гайд «Приехал в Испанию» и гайд «Испанский для жизни», на русском и украинском.\n\n' +
+      'Первый ведёт по шагам от защиты и NIE до прописки, банка, врача и школы. Второй даёт 100 фраз на те же ситуации, с произношением русскими буквами.\n\n' +
+      'Отдельно они стоят 25 €, в комплекте 22 €. Оплата картой, Apple Pay или Google Pay. Все файлы придут сюда сразу после оплаты',
+    upd: 'Когда поменяются правила, пришлю обновлённую версию сюда же',
+  },
   // 06.12.2026: гайд по аренде на испанском и английском — продаётся на сайте ES/EN без Telegram.
   // Оплата → Stripe возвращает на kalmykovgroup.pages.dev/dl?l=es|en&s=<сессия> → страница отдаёт PDF (functions/dl.js).
   // В меню бота не показываем (live: false). Файлы: /setfile arendaes и /setfile arendaen
@@ -262,9 +295,16 @@ export function btnText(p) {
 // 06.12.2026: после любой покупки — код на второй гайд со скидкой 50 % (купон «Второй гайд — скидка 50 %» в Stripe)
 export const SECOND_CODE = 'VTOROY50';
 
-export function payUrl(key, tgId) {
+export function payUrl(key, tgId, code) {
   const p = PAID[key];
-  return p.url + '?client_reference_id=tg' + tgId + (promoOn(p) ? '&prefilled_promo_code=' + p.promo : '');
+  const c = promoOn(p) ? p.promo : code;
+  return p.url + '?client_reference_id=tg' + tgId + (c ? '&prefilled_promo_code=' + c : '');
+}
+// 11.12.2026: скидка в напоминании тем, кто смотрел гайд и не купил (купон «Напоминание в боте — 20 % на 2 дня» в Stripe)
+export const REMIND_CODE = 'DVADNYA20';
+export function minus20(price) {
+  const n = parseFloat(String(price).replace(',', '.')); if (!n) return price;
+  return (Math.round(n * 80) / 100).toFixed(2).replace('.', ',').replace(',00', '') + ' €';
 }
 
 export function offerMsg(key, tgId) {
@@ -283,7 +323,7 @@ export async function sendPaid(env, chat, key) {
     if (!raw) { ok = false; continue; }
     // 08.12.2026: «v:<file_id>» — файл пришёл как видео, иначе — как документ
     const isV = raw.startsWith('v:'), fid = isV ? raw.slice(2) : raw;
-    const first = i === 0 ? `${p.title}\n\nОплата прошла, ${p.files && p.files.length > 2 ? 'видеогайд' : 'гайд'} ваш. ${p.protect ? '' : 'Сохраните его. '}${p.upd || ''}`.trim() +
+    const first = i === 0 ? `${p.title}\n\nОплата прошла, ${p.parts ? 'комплект' : p.protect ? 'видеогайд' : 'гайд'} ваш. ${p.protect ? '' : 'Сохраните его. '}${p.upd || ''}`.trim() +
       `\n\n🎁 Код на второй наш гайд со скидкой 50 %: ${SECOND_CODE}. Введите его при оплате любого другого гайда` : '';
     const cap = [first, p.names ? p.names[i] : ''].filter(Boolean).join('\n\n') || undefined;
     const body = { chat_id: chat, caption: cap };

@@ -48,7 +48,8 @@ export async function onRequestPost({ request, env }) {
   await env.BOT_KV.put('sale:' + s.id, JSON.stringify({ key, tg: tgId, sum, email: cd.email || '', name: cd.name || '', at: new Date().toISOString(), sent }));
   if (tgId) {
     const u = (await env.BOT_KV.get('u:' + tgId, 'json')) || { id: tgId, guides: [] };
-    u.bought = Array.from(new Set([...(u.bought || []), key]));
+    u.bought = Array.from(new Set([...(u.bought || []), key, ...(PAID[key].parts || [])]));
+    u.bt = Object.assign(u.bt || {}, { [key]: Date.now() }); // 11.12.2026: когда купил — через 3 дня бот спросит, пригодился ли гайд
     await env.BOT_KV.put('u:' + tgId, JSON.stringify(u));
   }
   const admin = await env.BOT_KV.get('admin');

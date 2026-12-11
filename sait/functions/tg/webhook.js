@@ -269,6 +269,13 @@ export async function onRequestPost({ request, env }) {
           await tg(env, 'sendMessage', Object.assign({ chat_id: qc }, offerMsg(k, q.from.id)));
           await paidView(env, u, q.from, k, 'menu');
         }
+      } else if (data.startsWith('rev:')) {
+        // 11.12.2026: ответ на «Пригодился гайд?» — человеку пара слов, Евгению уведомление
+        const [, rk, yn] = data.split(':');
+        await tg(env, 'sendMessage', { chat_id: qc, text: yn === 'y'
+          ? 'Рад, что пригодился. Если напишете сюда пару слов, что было полезнее всего, поставлю ваш отзыв в описание гайда, без фамилии'
+          : 'Напишите сюда, что было непонятно или чего не хватило. Я поправлю гайд и пришлю вам новую версию' });
+        if (admin && String(qc) !== admin) await tg(env, 'sendMessage', { chat_id: admin, text: `${yn === 'y' ? '⭐ Пригодился' : '🤔 Есть замечания'}: ${PAID[rk] ? PAID[rk].title : rk} — ${who}` });
       } else if (data.startsWith('wait:')) {
         // 04.12.2026: лист ожидания видеогайда
         const k = PAID[data.slice(5)] ? data.slice(5) : 'video';
