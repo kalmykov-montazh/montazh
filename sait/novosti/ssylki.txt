@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+11.12 PP и Vox договор до 23 декабря | https://kalmykovgroup.com/novosti/2026-12-11-pp-i-vox-hotyat-dogovoritsya-do-23-dekabrya-vmeste-u-nih-184 | полная
 10.12 Пост-услуга хозяин вернуть квартиру | https://kalmykovgroup.com/novosti/2026-12-10-esli-hozyain-govorit-chto-kvartira-nuzhna-ego-synu-a-po-dogo | коротко
 10.12 Цифровой евро ЕС договорился о запуске в 2029 году | https://kalmykovgroup.com/novosti/2026-12-10-tsifrovoy-evro-es-dogovorilsya-o-zapuske-v-2029-godu-limit-o | коротко
 10.12 Рекордная налоговая нагрузка ОЭСР | https://kalmykovgroup.com/novosti/2026-12-10-nalogi-i-vznosy-v-ispanii-doshli-do-rekorda-37-6-vvp-za-2025 | полная
@@ -38,4 +39,3 @@
 28.11 В Валенсии началось Рождество | https://kalmykovgroup.com/novosti/2026-11-28-v-kontse-noyabrya-valensiya-budto-pereklyuchaetsya-v-etu-pya | коротко
 27.11 Чёрная пятница 6 из 100 | https://kalmykovgroup.com/novosti/2026-11-27-chernaya-pyatnitsa-a-nastoyaschih-skidok-vsego-6-iz-100 | полная
 27.11 eSIM для поездок скидка 20 | https://kalmykovgroup.com/novosti/2026-11-27-na-prazdniki-za-granitsu-kak-ne-otdat-polpoezdki-za-mobilnyy | полная
-27.11 Пенсии с января плюс 3,5 | https://kalmykovgroup.com/novosti/2026-11-27-pensii-s-yanvarya-podnimut-na-3-5-minimalnye-na-8-8 | полная
