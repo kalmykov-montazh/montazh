@@ -1,1 +1,7 @@
-{"mode": "build", "v": "2", "keys": "", "probe": "0", "n": 2}
+{"mode": "skrin", "v": "0", "keys": "", "probe": "0",
+ "skrin": [
+  ["strahovka", "https://kalmykovgroup.com/strahovka/", "", 430, 760],
+  ["poezdki", "https://kalmykovgroup.com/poezdki/", "", 430, 760],
+  ["fit2trip", "https://kalmykovgroup.com/", "a[data-k=\"fit2trip\"]", 430, 932],
+  ["glavnaya", "https://kalmykovgroup.com/", "", 430, 760]
+ ]}
