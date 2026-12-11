@@ -56,7 +56,8 @@ def sections(lang):
             (('Tripadvisor', ta), 'Top-rated things to do, with reviews from travellers', 'Las actividades mejor valoradas, con opiniones de viajeros'),
             ('citypass', 'Barcelona city pass: top sights on one ticket', 'Pase de Barcelona: museos y visitas en una sola entrada'),
             ('waxmuseum', 'Barcelona Wax Museum, tickets online', 'Museo de Cera de Barcelona, entradas online'),
-            (('Go City', '/go/gocity?src=katalog-' + lang), 'One pass for museums and tours in Barcelona, Madrid and other cities, cheaper if you plan to see a lot', 'Un pase para museos y visitas en Barcelona, Madrid y otras ciudades, sale más barato si vas a ver mucho')]),
+            (('Go City', '/go/gocity?src=katalog-' + lang), 'One pass for museums and tours in Barcelona, Madrid and other cities, cheaper if you plan to see a lot', 'Un pase para museos y visitas en Barcelona, Madrid y otras ciudades, sale más barato si vas a ver mucho'),
+            (('SAILO', '/go/sailo?src=katalog-' + lang), 'Rent a boat or a yacht for a day or a week, with or without a skipper, in Valencia, the Balearics and 1000 places worldwide', 'Alquila un barco o un velero por un día o una semana, con o sin patrón, en Valencia, Baleares y 1000 destinos del mundo')]),
         ('Travel insurance', 'Seguro de viaje', 'photo-1527631746610-bca00a040d60', [
             ('insurance2', 'Travel medical insurance online in a couple of minutes', 'Seguro médico de viaje online en un par de minutos'),
             (('AXA', '/go/axa?src=katalog-' + lang), 'Travel insurance from a big insurer, policy by email right after payment', 'Seguro de viaje de una gran aseguradora, la póliza llega por email al pagar'),
