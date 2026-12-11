@@ -1,0 +1,112 @@
+{
+ "obnovleno": "2026-12-11T13:19Z",
+ "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
+ "lenty": [
+  "EFE: https://efe.com/feed/ — ошибка HTTPError",
+  "EFE: https://efe.com/espana/feed/ — ошибка HTTPError",
+  "EFE: 0 подходящих",
+  "RTVE: 0 подходящих",
+  "El País: 2 подходящих",
+  "El Mundo: 0 подходящих",
+  "20minutos: 2 подходящих",
+  "Europa Press: 2 подходящих",
+  "Expansión: 0 подходящих"
+ ],
+ "temy": [
+  {
+   "tema": "El Gobierno ofrece al PP aplazar el levantamiento de las sanciones a Delcy Rodríguez pero le avisa de las consecuencias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El País",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-11T12:23Z",
+   "poslednee": "2026-12-11T13:14Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-pp-solicita-gobierno-oponga-expresamente-levantamiento-sanciones-delcy-rodriguez-20261211132355.html",
+    "https://elpais.com/espana/2026-12-11/feijoo-pide-a-sanchez-que-el-gobierno-en-funciones-se-oponga-al-levantamiento-de-sanciones-a-delcy-rodriguez.html",
+    "https://www.europapress.es/nacional/noticia-gobierno-ofrece-pp-aplazar-levantamiento-sanciones-delcy-rodriguez-le-avisa-consecuencias-20261211141414.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El PP solicita al Gobierno que se oponga \"expresamente\" al levantamiento de sanciones a Delcy Rodríguez",
+     "ssylka": "https://www.europapress.es/nacional/noticia-pp-solicita-gobierno-oponga-expresamente-levantamiento-sanciones-delcy-rodriguez-20261211132355.html",
+     "vremya": "2026-12-11T12:23Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Gobierno y PP chocan por el voto de España para levantar las sanciones de la UE a Delcy Rodríguez",
+     "ssylka": "https://elpais.com/espana/2026-12-11/feijoo-pide-a-sanchez-que-el-gobierno-en-funciones-se-oponga-al-levantamiento-de-sanciones-a-delcy-rodriguez.html",
+     "vremya": "2026-12-11T13:07Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno ofrece al PP aplazar el levantamiento de las sanciones a Delcy Rodríguez pero le avisa de las consecuencias",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-ofrece-pp-aplazar-levantamiento-sanciones-delcy-rodriguez-le-avisa-consecuencias-20261211141414.html",
+     "vremya": "2026-12-11T13:14Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Junta Electoral Central rechaza por unanimidad el recurso del PP y Vox sobre las elecciones en Melilla",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-11T12:45Z",
+   "poslednee": "2026-12-11T12:45Z",
+   "ssylki": [
+    "https://elpais.com/espana/elecciones-generales/2026-12-11/la-junta-electoral-central-rechaza-el-recurso-del-pp-y-vox-sobre-las-elecciones-en-melilla.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "La Junta Electoral Central rechaza por unanimidad el recurso del PP y Vox sobre las elecciones en Melilla",
+     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-11/la-junta-electoral-central-rechaza-el-recurso-del-pp-y-vox-sobre-las-elecciones-en-melilla.html",
+     "vremya": "2026-12-11T12:45Z"
+    }
+   ]
+  },
+  {
+   "tema": "Nuevo acuerdo de Muface y la Seguridad Social sobre las bajas médicas: a quién afecta y cuáles son los plazos",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-11T12:44Z",
+   "poslednee": "2026-12-11T12:44Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/nuevo-acuerdo-muface-inss-sobre-las-bajas-medicas-plazos-reconocimientos-quien-afecta_7072294_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Nuevo acuerdo de Muface y la Seguridad Social sobre las bajas médicas: a quién afecta y cuáles son los plazos",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/nuevo-acuerdo-muface-inss-sobre-las-bajas-medicas-plazos-reconocimientos-quien-afecta_7072294_0.html",
+     "vremya": "2026-12-11T12:44Z"
+    }
+   ]
+  },
+  {
+   "tema": "Dos agujeros negros supermasivos podrían colisionar y acabar siendo un gigante cósmico",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-11T11:32Z",
+   "poslednee": "2026-12-11T11:32Z",
+   "ssylki": [
+    "https://www.20minutos.es/ciencia/dos-agujeros-negros-supermasivos-podrian-colisionar-acabar-fusionandose-un-gigante-cosmico_7072225_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Dos agujeros negros supermasivos podrían colisionar y acabar siendo un gigante cósmico",
+     "ssylka": "https://www.20minutos.es/ciencia/dos-agujeros-negros-supermasivos-podrian-colisionar-acabar-fusionandose-un-gigante-cosmico_7072225_0.html",
+     "vremya": "2026-12-11T11:32Z"
+    }
+   ]
+  }
+ ]
+}
