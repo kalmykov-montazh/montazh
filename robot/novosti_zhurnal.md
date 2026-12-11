@@ -10,3 +10,4 @@
 - 10.12 21:28 | экономика ek4: 1 пост(ов): Днём с 14 до 15 часов цена низкая, а с 18 до 22 часов по тарифу PVPC выше 0,35 € за кВт·ч. | FB5 нет | проверка: скрипт чисто
 - 11.12 08:55 | утро | 11 декабря: PP и Vox хотят договориться до 23 декабря, вместе у них 184 места | политика | календарь до января и расчёт 184 из 176 | 1, 3, 4 | Infobae, EFE, Milenio, Actualidad, Moncloa.com | знаков 2322 | проверка: скрипт чисто
 - 11.12 09:36 | экономика ek1: постов нет ()
+- 11.12 12:37 | EN/ES: EN «Spain weather this weekend: orange wind warnings, fog and frost (11-13 Dec)» / ES «Frío, heladas y niebla en España este fin de semana: avisos de la AEMET» | проверка: скрипт чисто
