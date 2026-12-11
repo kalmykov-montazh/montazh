@@ -1,1 +1,13 @@
-{"mode": "build", "v": "2", "keys": "", "probe": "0", "n": 10}
+{
+ "mode": "run",
+ "v": "1",
+ "keys": "",
+ "probe": "0",
+ "n": 11,
+ "cmd": [
+  "set -e",
+  "S=\"montazh:Брокер/На проверке\"; T=\"montazh:Брокер/Готовые/Шортсы/Шортс Валенсия для переезда\"",
+  "rclone lsf \"$S\" --dirs-only | grep \"^Шортс Валенсия для переезда\" | while read -r d; do d=\"${d%/}\"; n=\"${d#Шортс Валенсия для переезда }\"; rclone move \"$S/$d\" \"$T/$n\" --delete-empty-src-dirs; rclone rmdir \"$S/$d\" 2>/dev/null || true; echo \"перенёс $n\"; done",
+  "rclone lsf \"$T\" --dirs-only; echo \"осталось на проверке:\"; rclone lsf \"$S\" --dirs-only"
+ ]
+}
