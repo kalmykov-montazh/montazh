@@ -1,0 +1,36 @@
+name: Статьи из очереди — выход по датам
+
+# 11.12.2026, решение Евгения: статьи пишем заранее и ставим в очередь, а не публикуем сразу.
+# Готовые статьи — robot/statyi_ochered/<ГГГГ-ММ-ДД>/{ru,ua,en,es}/<адрес>.md. Каждое утро в 08:41 по Мадриду
+# робот выкладывает папки с наступившей датой (tools/statyi_ochered.py), собирает сайт и пушит. Журнал — robot/statyi_ochered_zhurnal.md.
+
+on:
+  schedule:
+    - cron: "41 7 * * *"   # 08:41 по Мадриду (зимой)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: {group: chetyre-yazyka, cancel-in-progress: false}
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Выложить статьи с наступившей датой
+        run: python3 tools/statyi_ochered.py
+      - name: Сохранить
+        run: |
+          git add -A robot sait
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "kalmykov-robot"; git config user.email "robot@kalmykovgroup.com"
+          git commit -qm "Статьи из очереди (робот)"
+          for i in 1 2 3 4; do git pull -q --rebase --autostash && git push -q && break; sleep 7; done
+          gh workflow run indexnow.yml --ref main 2>/dev/null || true
+          gh workflow run pins.yml --ref main 2>/dev/null || true
