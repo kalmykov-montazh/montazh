@@ -20,6 +20,7 @@ import google_lenta as gl  # noqa: E402
 
 ZHURNAL = "robot/svodka_dnya.md"
 CHAT_FILE = "robot/svodka_chat.txt"
+POSLED = "robot/svodka_posled.txt"  # номер последней строки ленты, ушедшей в сводку
 
 
 def zhurnal(stroka):
@@ -100,12 +101,20 @@ def main():
     metka = sejchas.strftime("%d.%m %H:%M")
     tok = gl.access_token()
     vse = gl.read_lenta(tok)
+    posled = 0
+    if os.path.exists(POSLED):
+        try:
+            posled = int(open(POSLED).read().strip() or 0)
+        except ValueError:
+            posled = 0
     rows = []
     for i, r in enumerate(vse):
+        if i + 1 <= posled:
+            continue
         if i == 0 and not str((r or [""])[0]).strip()[:2].isdigit():
             continue  # шапка
         if len(r) >= 6 and str(r[5]).strip():
-            continue  # уже в сводке
+            continue  # уже в сводке (старая отметка Claude)
         if any(str(x).strip() for x in r[:5]):
             rows.append((i + 1, r))
     tekst = sobrat(rows)
@@ -124,9 +133,15 @@ def main():
         return 1
     for i in range(0, len(tekst), 3900):
         tg("sendMessage", {"chat_id": cid, "text": tekst[i:i + 3900], "disable_web_page_preview": "true"})
-    if rows:
-        gl.mark_rows([n for n, _ in rows], data, tok)
-    zhurnal(f"- {metka} | строк {len(rows)} | отправлено в Telegram, отмечено {data}")
+    with open(POSLED, "w") as f:
+        f.write(str(len(vse)) + "\n")
+    try:
+        if rows:
+            gl.mark_rows([n for n, _ in rows], data, tok)
+        otm = f"отмечено {data}"
+    except Exception:  # API таблиц выключен — хватает счётчика строк
+        otm = "строки учтены счётчиком"
+    zhurnal(f"- {metka} | строк {len(rows)} | отправлено в Telegram, {otm}")
     return 0
 
 

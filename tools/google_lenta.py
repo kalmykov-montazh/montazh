@@ -47,8 +47,27 @@ def _api(method, path, body=None, tok=None):
 
 
 def read_lenta(tok=None):
-    rng = urllib.parse.quote("Лента!A:F")
-    return _api("GET", "/values/" + rng, tok=tok).get("values", [])
+    """Читает лист «Лента» как CSV через Диск (API таблиц в проекте пропуска выключен)."""
+    import csv
+    import io
+    tok = tok or access_token()
+    urls = [
+        "https://docs.google.com/spreadsheets/d/" + LENTA_ID + "/gviz/tq?tqx=out:csv&headers=0&sheet="
+        + urllib.parse.quote("Лента"),
+        "https://www.googleapis.com/drive/v3/files/" + LENTA_ID + "/export?mimeType=text/csv",
+    ]
+    last = None
+    for url in urls:
+        try:
+            req = urllib.request.Request(url, headers={"Authorization": "Bearer " + tok})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                txt = r.read().decode("utf-8", "replace")
+            if txt.lstrip().startswith("<"):
+                raise RuntimeError("вместо таблицы пришла страница")
+            return [row for row in csv.reader(io.StringIO(txt))]
+        except Exception as e:  # noqa: BLE001
+            last = e
+    raise last
 
 
 def append_lenta(row, tok=None):
