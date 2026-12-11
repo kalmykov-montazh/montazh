@@ -17,7 +17,7 @@ on:
         default: "0"
   push:
     branches: [main]
-    paths: [tools/svodka_dnya.py, tools/google_lenta.py, .github/workflows/svodka-dnya.yml]
+    paths: [tools/svodka_dnya.py, tools/google_lenta.py, .github/workflows/svodka-dnya.yml, robot/svodka_proba.txt]
 
 permissions:
   contents: write
@@ -38,8 +38,9 @@ jobs:
           RCLONE_CLIENT_ID: ${{ secrets.RCLONE_CLIENT_ID }}
           RCLONE_CLIENT_SECRET: ${{ secrets.RCLONE_CLIENT_SECRET }}
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
-          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID || '8341379322' }}
           DRY: ${{ github.event_name == 'push' && '1' || inputs.dry || '0' }}
+          PROBA: ${{ github.event_name == 'push' && contains(join(github.event.commits.*.message, ' '), 'ПРОБА СВОДКИ') && '1' || '0' }}
         run: python3 tools/svodka_dnya.py
       - name: Сохранить журнал
         if: always()
