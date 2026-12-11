@@ -1,15 +1,13 @@
 {
- "obnovleno": "2026-12-11T13:20Z",
+ "obnovleno": "2026-12-11T13:22Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: https://efe.com/feed/ — ошибка HTTPError",
-  "EFE: https://www.efe.com/feed/ — ошибка HTTPError",
-  "EFE: https://efe.com/espana/feed — ошибка HTTPError",
+  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
   "EFE: 0 подходящих из 0 свежих",
-  "RTVE: 0 подходящих из 0 свежих",
-  "El País: 2 подходящих из 12 свежих",
+  "RTVE: 3 подходящих из 90 свежих",
+  "El País: 2 подходящих из 11 свежих",
   "El Mundo: 0 подходящих из 14 свежих",
-  "20minutos: 1 подходящих из 38 свежих",
+  "20minutos: 1 подходящих из 37 свежих",
   "Europa Press: 2 подходящих из 8 свежих",
   "Expansión: 0 подходящих из 2 свежих"
  ],
@@ -86,6 +84,66 @@
      "zagolovok": "Nuevo acuerdo de Muface y la Seguridad Social sobre las bajas médicas: a quién afecta y cuáles son los plazos",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/nuevo-acuerdo-muface-inss-sobre-las-bajas-medicas-plazos-reconocimientos-quien-afecta_7072294_0.html",
      "vremya": "2026-12-11T12:44Z"
+    }
+   ]
+  },
+  {
+   "tema": "La ayuda humanitaria se desploma el 20 % en el mundo, aunque en España aumenta el 25 % - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-11T12:42Z",
+   "poslednee": "2026-12-11T12:42Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNajc1SlpzMVJzWmdabWpZUWdqQVhkaWE0ZEFHVW9TdEUtemM5a3VpZWMzUnpEYmw2cHdOVHJNLWgxckZvVEFtaGVEWFRJVXFLUXJtdmNGUndEM3A5UUQ0MGhmMksyclB4cVgtMEpRS281OXRVbE1xckozWUc2WDVTMTZFNFdKV3RNRG45djZqei1FaGUyZndhaUpEd05SeDR3dGVWd2RRSkRNdw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "La ayuda humanitaria se desploma el 20 % en el mundo, aunque en España aumenta el 25 % - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNajc1SlpzMVJzWmdabWpZUWdqQVhkaWE0ZEFHVW9TdEUtemM5a3VpZWMzUnpEYmw2cHdOVHJNLWgxckZvVEFtaGVEWFRJVXFLUXJtdmNGUndEM3A5UUQ0MGhmMksyclB4cVgtMEpRS281OXRVbE1xckozWUc2WDVTMTZFNFdKV3RNRG45djZqei1FaGUyZndhaUpEd05SeDR3dGVWd2RRSkRNdw?oc=5",
+     "vremya": "2026-12-11T12:42Z"
+    }
+   ]
+  },
+  {
+   "tema": "La UE sube los impuestos al tabaco: de 9 céntimos por cigarrillo a 20 para 2032 - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-11T11:50Z",
+   "poslednee": "2026-12-11T11:50Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN1JHNGtHTzV5cG1yWlpsdUFiVHNmS0xBNmNQakRYbEVSWjdhRVdoc0J3N1dFY3Z4bnR3MngzSlFKYUJsZGMyajZZLXQ0ZFV2RjdUUXRNbGo1cmtkaVI1SmRLS0o1MWxNOVFBT0JuaG5ISGUzMDJPdlZlOU90MHQzSXdScmtNVGZNVEhsS3NKNEhZYy1QZ2JQdjdFeW1hOE53R2c?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "La UE sube los impuestos al tabaco: de 9 céntimos por cigarrillo a 20 para 2032 - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN1JHNGtHTzV5cG1yWlpsdUFiVHNmS0xBNmNQakRYbEVSWjdhRVdoc0J3N1dFY3Z4bnR3MngzSlFKYUJsZGMyajZZLXQ0ZFV2RjdUUXRNbGo1cmtkaVI1SmRLS0o1MWxNOVFBT0JuaG5ISGUzMDJPdlZlOU90MHQzSXdScmtNVGZNVEhsS3NKNEhZYy1QZ2JQdjdFeW1hOE53R2c?oc=5",
+     "vremya": "2026-12-11T11:50Z"
+    }
+   ]
+  },
+  {
+   "tema": "'El escondite' buscará a Pepón Nieto, Kira Miró, Javi de Hoyos, Vicco, Miquel Montoro y Valeria Vegas - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-11T11:40Z",
+   "poslednee": "2026-12-11T11:40Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVG9EZEdVUTFNdGhEdkFXa0htSkVTNG9mVF9XbXRPZjJWa19DcGd4Z3VNeVBNQzU0VDZBWFpoZzV6NFJhZWV4WWR4c21DQVZGMll6VjRNS2RmcHloeVNad0hTNEdzV0FsUkhra1BsZ2RUQW1nYlVwZDFqRE9ERVBLZTlfWmhMWUt1WHMyLUY1QjZsc1lzT2FMSGRkQXdnejNDN2FKcDk0UWNJYmRBMURTU2Mza2d3QlZVYzJrU1FDaTdVNGI3bU5XQ1hzZzVHTV9IY2c?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "'El escondite' buscará a Pepón Nieto, Kira Miró, Javi de Hoyos, Vicco, Miquel Montoro y Valeria Vegas - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVG9EZEdVUTFNdGhEdkFXa0htSkVTNG9mVF9XbXRPZjJWa19DcGd4Z3VNeVBNQzU0VDZBWFpoZzV6NFJhZWV4WWR4c21DQVZGMll6VjRNS2RmcHloeVNad0hTNEdzV0FsUkhra1BsZ2RUQW1nYlVwZDFqRE9ERVBLZTlfWmhMWUt1WHMyLUY1QjZsc1lzT2FMSGRkQXdnejNDN2FKcDk0UWNJYmRBMURTU2Mza2d3QlZVYzJrU1FDaTdVNGI3bU5XQ1hzZzVHTV9IY2c?oc=5",
+     "vremya": "2026-12-11T11:40Z"
     }
    ]
   },
