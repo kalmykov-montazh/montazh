@@ -480,6 +480,9 @@ PROMO_TX = {
              ren=('📘 Guía PDF «Alquilar vivienda en España»', 'Qué comprobar antes de pagar: propietario, contrato, fianza, estafas, entrada y salida. Leyes de diciembre de 2026', '19 € · Comprar', 'https://buy.stripe.com/dRmfZa8TmbYx6Rs09Y1wY02?utm_source=site&utm_medium=art_es'),
              etsy=dict(fal=('https://kalmykovgroup.etsy.com/listing/4634074665', '¿Prefieres Etsy? Comprar en Etsy →'),
                        ren=('https://kalmykovgroup.etsy.com/listing/4634077443', '¿Prefieres Etsy? Comprar en Etsy →'),
+                       # 11.12.2026: guía de compra y tabla de búsqueda de piso (Etsy)
+                       buy=('🏠 Guía Comprar Vivienda en España 2027 + calculadora', 'Guía de 20 páginas y calculadora en Google Sheets: ITP de las 17 comunidades, gastos, hipoteca y dinero propio año por año', '24,90 € · En Etsy', 'https://kalmykovgroup.etsy.com/listing/4636577752'),
+                       hunt=('🔑 Tabla para buscar piso de alquiler 2027', 'Compara hasta 30 pisos por puntos, dinero para entrar, preguntas para la visita y documentos del inquilino. Google Sheets', '5,90 € · En Etsy', 'https://kalmykovgroup.etsy.com/listing/4636579210'),
                        ll=('📊 Tabla del Propietario 2027', 'Rentas por meses, gastos, amortización, modelo 210 por trimestres, reparaciones en 15 días y las normas de 2027. Google Sheets para hasta 5 viviendas', '9,90 € · En Etsy', 'https://kalmykovgroup.etsy.com/listing/4637306548'),
                        vl=('🌴 Guía Valencia en 3 días', 'Ruta hora a hora, qué comer, transporte, Fallas 2027, presupuesto y planificador. PDF para imprimir', '6,90 € · En Etsy', 'https://kalmykovgroup.etsy.com/listing/4637309379'),
                        sp=('🗣 Spanish Cheat Sheet for Living in Spain (en inglés)', '100 frases para el médico, el banco, el alquiler, el colegio y extranjería, con pronunciación fácil. PDF para imprimir', '6,90 € · En Etsy', 'https://kalmykovgroup.etsy.com/listing/4637307875'),
@@ -496,6 +499,9 @@ PROMO_TX = {
              ren=('📘 PDF guide “Renting a home in Spain”', 'What to check before you pay: landlord, contract, deposit, scams, moving in and out. Spanish law as of December 2026', '€19 · Buy', 'https://buy.stripe.com/4gMdR24D6bYx3Fg7Cq1wY03?utm_source=site&utm_medium=art_en'),
              etsy=dict(fal=('https://kalmykovgroup.etsy.com/listing/4634073821', 'Prefer Etsy? Buy on Etsy →'),
                        ren=('https://kalmykovgroup.etsy.com/listing/4634081214', 'Prefer Etsy? Buy on Etsy →'),
+                       # 11.12.2026: home buying guide and apartment hunting spreadsheet (Etsy)
+                       buy=('🏠 Home Buying Guide and Calculator Spain 2027', '20-page guide and a Google Sheets calculator: transfer tax in all 17 regions, costs, mortgage and the cash you need year by year', '€24.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4636577037'),
+                       hunt=('🔑 Apartment Hunting Spreadsheet Spain 2027', 'Compare up to 30 flats by score, move-in cash, viewing questions and tenant documents. Google Sheets', '€5.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4636578381'),
                        ll=('📊 Landlord Spreadsheet Spain 2027', 'Rent by month, costs, depreciation, Modelo 210 by quarter, 15-day repairs and the 2027 rules. Google Sheets for up to 5 flats', '€9.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4637305474'),
                        vl=('🌴 Valencia in 3 Days Travel Guide', 'Hour by hour route, what to eat, getting around, Fallas 2027, budget and a trip planner. Printable PDF', '€6.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4637308284'),
                        sp=('🗣 Spanish Cheat Sheet for Living in Spain', '100 phrases for the doctor, the bank, renting, school and the immigration office, with easy pronunciation. Printable PDF', '€6.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4637307875'),
@@ -528,6 +534,8 @@ def promo_box(lang, a):
         if gk in G and re.search(rx, key): out += card(G[gk], G[gk][3]) + elink((G[gk][4], ebtn))
     if re.search(r'fall', key): out += card(t['fal'], t['fal'][3]) + (elink(E['fal']) if 'fal' in E else '')
     # 11.12.2026: новые товары Etsy — хозяин, Валенсия за 3 дня, испанские фразы
+    if re.search(r'cost-of-buying|comprar-vivienda|buying a home|comprar una vivienda', key) and 'buy' in E: out += card(E['buy'], E['buy'][3])
+    if re.search(r'apartment-hunting|buscar-piso', key) and 'hunt' in E: out += card(E['hunt'], E['hunt'][3])
     if re.search(r'landlord|propietario|casero', key) and 'll' in E: out += card(E['ll'], E['ll'][3])
     if re.search(r'3-days|3-dias|in 3 days|en 3 d', key) and 'vl' in E: out += card(E['vl'], E['vl'][3])
     if re.search(r'phrases|frases', key) and 'sp' in E: out += card(E['sp'], E['sp'][3])
