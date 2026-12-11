@@ -70,6 +70,24 @@ jobs:
           [ -f $K.faces.json ] && rclone copyto $K.faces.json "montazh:$WD/int/$K.faces.json" || true
           echo "::notice::$K готов: $(ffprobe -v error -show_entries stream=width,height:format=duration -of csv=p=0 $K.mov | tr '\n' ' ')"
 
+  run:
+    needs: cfg
+    if: needs.cfg.outputs.mode == 'run'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/rclone
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - name: Команды из zapusk.json
+        run: |
+          pip install -q pillow numpy 2>&1 | tail -1
+          jq -r '.cmd[]' "$D/zapusk.json" > cmd.sh; cat cmd.sh
+          bash -e cmd.sh 2>&1 | tail -40 | sed 's/^/::notice::/'
+
   skrin:
     needs: cfg
     if: needs.cfg.outputs.mode == 'skrin'
