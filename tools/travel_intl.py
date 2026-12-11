@@ -58,8 +58,8 @@ def sections(lang):
             (('Go City', '/go/gocity?src=katalog-' + lang), 'One pass for museums and tours in Barcelona, Madrid and other cities, cheaper if you plan to see a lot', 'Un pase para museos y visitas en Barcelona, Madrid y otras ciudades, sale más barato si vas a ver mucho')]),
         ('Travel insurance', 'Seguro de viaje', 'photo-1527631746610-bca00a040d60', [
             ('insurance2', 'Travel medical insurance online in a couple of minutes', 'Seguro médico de viaje online en un par de minutos'),
-            (('IATI' if lang == 'es' else 'IATI Insurance', '/go/' + ('iati' if lang == 'es' else 'iatiglobal') + '?src=katalog-' + lang), 'Travel medical insurance, options for long trips and visas', 'Seguro médico de viaje, opciones para viajes largos y visados'),
-            (('AXA', '/go/axa?src=katalog-' + lang), 'Travel insurance from a big insurer, policy by email right after payment', 'Seguro de viaje de una gran aseguradora, la póliza llega por email al pagar')]),
+            (('AXA', '/go/axa?src=katalog-' + lang), 'Travel insurance from a big insurer, policy by email right after payment', 'Seguro de viaje de una gran aseguradora, la póliza llega por email al pagar'),
+            (('IATI' if lang == 'es' else 'IATI Insurance', '/go/' + ('iati' if lang == 'es' else 'iatiglobal') + '?src=katalog-' + lang), 'Travel medical insurance, options for long trips and visas', 'Seguro médico de viaje, opciones para viajes largos y visados')]),
         ('Flight delayed or cancelled', 'Vuelo retrasado o cancelado', 'photo-1530521954074-e64f6810b32d', [
             ('claim', 'Under EU rules a delay of 3+ hours may entitle you to compensation. They check and claim for you', 'Con las normas de la UE, un retraso de 3 horas o más puede dar derecho a compensación. Lo revisan y reclaman por ti'),
             ('travelpass', 'Automatic protection for delays on your trips', 'Protección automática ante retrasos en tus viajes')]),
