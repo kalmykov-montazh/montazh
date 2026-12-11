@@ -150,7 +150,7 @@ jobs:
           echo "::notice::Готово: $VD с (план $TOT), $(du -h out.mp4 | cut -f1)"
           # листы кадров для проверки: каждые 4 с и стыки ±0,4 с (сбой проверки не валит выгрузку)
           set +e; mkdir -p chk
-          ffmpeg -v error -y -i out.mp4 -vf "fps=1/4,scale=-2:240,drawtext=fontfile=fonts/montserrat-800.ttf:text=%{pts\\:hms}:x=6:y=6:fontsize=20:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=8x6:padding=3" -q:v 4 chk/sheet_%02d.jpg
+          ffmpeg -v error -y -i out.mp4 -vf "fps=1/4,scale=-2:240,drawtext=fontfile=fonts/montserrat-800.ttf:text=%{pts}:x=6:y=6:fontsize=20:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=8x6:padding=3" -q:v 4 chk/sheet_%02d.jpg
           python3 - <<'PY'
           import json, subprocess
           D = json.load(open('prep/edl.json')); ts = []
