@@ -484,6 +484,13 @@ PROMO_TX = {
                        vl=('🌴 Guía Valencia en 3 días', 'Ruta hora a hora, qué comer, transporte, Fallas 2027, presupuesto y planificador. PDF para imprimir', '6,90 € · En Etsy', 'https://kalmykovgroup.etsy.com/listing/4637309379'),
                        sp=('🗣 Spanish Cheat Sheet for Living in Spain (en inglés)', '100 frases para el médico, el banco, el alquiler, el colegio y extranjería, con pronunciación fácil. PDF para imprimir', '6,90 € · En Etsy', 'https://kalmykovgroup.etsy.com/listing/4637307875'),
                        mov=('🧳 Checklist y Planificador de Mudanza a España 2027', 'De 3 meses antes al primer año: trámites, NIE, TIE, padrón, visita de pisos, presupuesto y calendario. PDF imprimible de 16 páginas', '7,90 € · En Etsy', 'https://kalmykovgroup.etsy.com/listing/4635942282')),
+             # 11.12.2026: 5 гайдов ES для латиноамериканцев (оплата Stripe, вторая кнопка Etsy)
+             gl=dict(
+                       nac=('🇪🇸 Guía PDF «La nacionalidad española en 2 años»', 'Para latinoamericanos: requisitos, CCSE y DELE, documentos por país, tasa, solicitud online y plazos reales', '19 € · Comprar', 'https://buy.stripe.com/aFa9AMfhK1jTejUbSG1wY0d?utm_source=site&utm_medium=art_es', 'https://kalmykovgroup.etsy.com/listing/4637494397'),
+                       ccse=('📝 Chuleta PDF «Examen CCSE 2027»', 'Cómo es el examen, datos que más se repiten, plan de estudio de 14 días, fechas de 2027 e inscripción', '7 € · Comprar', 'https://buy.stripe.com/7sY8wId9C0fPdfQf4S1wY0e?utm_source=site&utm_medium=art_es', 'https://kalmykovgroup.etsy.com/listing/4637494276'),
+                       arr=('🏠 Guía PDF «Arraigo 2027, los 5 caminos»', 'Sociolaboral, social, socioformativo, familiar y segunda oportunidad: requisitos, cifras de 2026 y documentos', '15 € · Comprar', 'https://buy.stripe.com/6oUcMYb1u7IhfnY2i61wY0f?utm_source=site&utm_medium=art_es', 'https://kalmykovgroup.etsy.com/listing/4637495012'),
+                       hom=('🎓 Guía PDF «Homologar tu título en España 2027»', 'Homologación o equivalencia, documentos, apostilla, tasas, plazos y el nuevo real decreto de 2027', '12 € · Comprar', 'https://buy.stripe.com/8x27sEfhK9Qp5No7Cq1wY0g?utm_source=site&utm_medium=art_es', 'https://kalmykovgroup.etsy.com/listing/4637496845'),
+                       can=('🚗 Guía PDF «Canje del carnet de conducir 2027»', 'Países con convenio, plazo de 6 meses, cita en la DGT, documentos, exámenes y tasas', '9 € · Comprar', 'https://buy.stripe.com/3cIcMY5Ha7Ihb7I3ma1wY0h?utm_source=site&utm_medium=art_es', 'https://kalmykovgroup.etsy.com/listing/4637497455')),
              amz=('🛒 Primer piso en España: lo que de verdad necesitas', 'Deshumidificador, calefactor, ventilador, burletes, regletas y adaptadores. Nuestra selección en Amazon.es con buenas opiniones', 'Ver en Amazon', 'Enlace de afiliado: el precio es el mismo para ti')),
   'en': dict(fal=('🔥 PDF guide “Las Fallas 2027 in Valencia”', 'Day-by-day calendar, mascletà, falla route, Nit del Foc and cremà, where to stay and getting around. With real photos', '€4.95 until 31 Jan (then €9) · Buy', 'https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05?utm_source=site&utm_medium=art_en&prefilled_promo_code=FALLAS2027'),
              ren=('📘 PDF guide “Renting a home in Spain”', 'What to check before you pay: landlord, contract, deposit, scams, moving in and out. Spanish law as of December 2026', '€19 · Buy', 'https://buy.stripe.com/4gMdR24D6bYx3Fg7Cq1wY03?utm_source=site&utm_medium=art_en'),
@@ -494,6 +501,12 @@ PROMO_TX = {
                        sp=('🗣 Spanish Cheat Sheet for Living in Spain', '100 phrases for the doctor, the bank, renting, school and the immigration office, with easy pronunciation. Printable PDF', '€6.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4637307875'),
                        mov=('🧳 Moving to Spain Checklist and Planner 2027', 'From 3 months before to year one: visa route, NIE, TIE, padrón, flat viewings, budget and renewal calendar. Printable 16-page PDF', '€7.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4635940385'),
                        uk=('🇬🇧🇺🇸 Moving to Spain from the UK or USA 2027', 'Visa routes, documents from home, tax, pensions, healthcare and driving, step by step. Printable 16-page PDF', '€9.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4636346688')),
+             gl=dict(
+                       nac=('🇪🇸 PDF guide «Spanish citizenship in 2 years» (in Spanish)', 'For Latin Americans: who qualifies, CCSE and DELE, documents by country, fee, online application and real timelines', '€19 · Buy', 'https://buy.stripe.com/aFa9AMfhK1jTejUbSG1wY0d?utm_source=site&utm_medium=art_en', 'https://kalmykovgroup.etsy.com/listing/4637494397'),
+                       ccse=('📝 CCSE exam cheat sheet 2027 (in Spanish)', 'Exam format, the facts that come up most, a 14-day study plan, 2027 dates and registration', '€7 · Buy', 'https://buy.stripe.com/7sY8wId9C0fPdfQf4S1wY0e?utm_source=site&utm_medium=art_en', 'https://kalmykovgroup.etsy.com/listing/4637494276'),
+                       arr=('🏠 PDF guide «Arraigo 2027, the 5 routes» (in Spanish)', 'Work, social, training, family and second chance arraigo: requirements, 2026 figures and documents', '€15 · Buy', 'https://buy.stripe.com/6oUcMYb1u7IhfnY2i61wY0f?utm_source=site&utm_medium=art_en', 'https://kalmykovgroup.etsy.com/listing/4637495012'),
+                       hom=('🎓 PDF guide «Getting your degree recognised in Spain 2027» (in Spanish)', 'Homologación or equivalencia, documents, apostille, fees, timelines and the new 2027 decree', '€12 · Buy', 'https://buy.stripe.com/8x27sEfhK9Qp5No7Cq1wY0g?utm_source=site&utm_medium=art_en', 'https://kalmykovgroup.etsy.com/listing/4637496845'),
+                       can=('🚗 PDF guide «Exchanging your driving licence 2027» (in Spanish)', 'Countries with an agreement, the 6-month rule, DGT appointment, documents, exams and fees', '€9 · Buy', 'https://buy.stripe.com/3cIcMY5Ha7Ihb7I3ma1wY0h?utm_source=site&utm_medium=art_en', 'https://kalmykovgroup.etsy.com/listing/4637497455')),
              amz=('🛒 First flat in Spain: what you actually need', 'Dehumidifier, heater, fan, draught excluders, power strips and UK/US plug adapters. Our well-reviewed picks on Amazon.es', 'See on Amazon', 'Affiliate link: same price for you')),
 }
 def promo_box(lang, a):
@@ -508,6 +521,11 @@ def promo_box(lang, a):
     E = t.get('etsy', {})
     def elink(x):  # 09.12.2026: вторая кнопка «Купить на Etsy» под нашим гайдом
         return f'<a class="kg-etsy" href="{x[0]}" target="_blank" rel="noopener" style="display:inline-block;margin:-6px 0 14px;font-size:14px;font-weight:700;color:#F1641E;text-decoration:none">{x[1]}</a>'
+    G = t.get('gl', {})  # 11.12.2026: гайды ES для латиноамериканцев
+    ebtn = 'Prefer Etsy? Buy on Etsy →' if lang == 'en' else '¿Prefieres Etsy? Comprar en Etsy →'
+    for gk, rx in (('nac', r'nacionalidad|citizenship|ciudadan'), ('ccse', r'ccse|nacionalidad|citizenship'), ('arr', r'arraigo|regulariz'),
+                   ('hom', r'homolog|equivalencia|degree-recogn|recognis'), ('can', r'canje|carnet|driving-licen|driving licen|permiso de conducir')):
+        if gk in G and re.search(rx, key): out += card(G[gk], G[gk][3]) + elink((G[gk][4], ebtn))
     if re.search(r'fall', key): out += card(t['fal'], t['fal'][3]) + (elink(E['fal']) if 'fal' in E else '')
     # 11.12.2026: новые товары Etsy — хозяин, Валенсия за 3 дня, испанские фразы
     if re.search(r'landlord|propietario|casero', key) and 'll' in E: out += card(E['ll'], E['ll'][3])
