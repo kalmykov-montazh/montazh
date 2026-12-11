@@ -141,8 +141,7 @@ def alts():
 
 
 def build(lang, src):
-    s = re.sub(r'<link rel="alternate" hreflang[^>]*>', '', src)
-    s = s.replace('<link rel="canonical"', alts() + '<link rel="canonical"', 1)
+    s = re.sub(r'<link rel="alternate" hreflang[^>]*>', '', src)   # метки ставим в конце: замена адреса ниже портила ru-метку (11.12.2026)
     for st in STAGES:
         s = s.replace(f'<option>{st}</option>', f'<option value="{st}">@@{st}@@</option>')
     for h in HOW:
@@ -152,6 +151,7 @@ def build(lang, src):
     s = s.replace('<html lang="ru"', f'<html lang="{HTML_LANG[lang]}"')
     s = s.replace(f'href="{BASE}/ipoteka/"', f'href="{BASE}{URL[lang]}"')
     s = s.replace('content="https://kalmykovgroup.com/ipoteka/"', f'content="{BASE}{URL[lang]}"')
+    s = s.replace('<link rel="canonical"', alts() + '<link rel="canonical"', 1)
     s = s.replace('<a class="back" href="/">', f'<a class="back" href="{HOME[lang]}">')
     s = s.replace('href="/privacidad.html"', f'href="{PRIV[lang]}"')
     s = s.replace("src:src,ok:true", f"src:src,lang:'{lang}',ok:true")
