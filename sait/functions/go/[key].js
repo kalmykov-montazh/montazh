@@ -1,3 +1,4 @@
+import { bump } from '../../_kg/count.js'; // 11.12.2026: считаем только живых людей
 // /go/<ключ> — «скачать без Telegram»: считаем и отдаём PDF.
 const GUIDES = {
   chek:     { slug: 'chek-list-arenda' },
@@ -149,23 +150,17 @@ const SERVICES = {
 const SITE = 'https://kalmykovgroup.com';
 // 29.11.2026 (решение Евгения): откуда клик — ?src=<метка> (nov — канал новостей, ek — канал экономики и т. п.).
 // Общий счётчик go:<ключ> как был, плюс отдельный go:<ключ>:<метка>
-export async function onRequestGet({ params, env, request }) {
+export async function onRequestGet({ params, env, request, waitUntil }) {
   // 04.12.2026: платные гайды — в бот с меткой источника (?src=nov → start=buy-pervye_nov), счётчик go:<ключ> и go:<ключ>:<метка>
   const BUY = { priehal: 'pervye', 'arendagaid': 'arenda', videogaid: 'video', fallasgaid: 'fallas', pokupkagaid: 'pokupka', poiskgaid: 'poisk', hozyaingaid: 'hozyain', ispanskiygaid: 'ispanskiy', valenciagaid: 'valencia' }; // 10.12.2026: +5 гайдов
   if (BUY[params.key]) {
     const src = (new URL(request.url).searchParams.get('src') || 'go').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20) || 'go';
-    if (env.BOT_KV) {
-      const n = parseInt(await env.BOT_KV.get('go:' + params.key) || '0', 10) + 1; await env.BOT_KV.put('go:' + params.key, String(n));
-      const k = 'go:' + params.key + ':' + src; const m = parseInt(await env.BOT_KV.get(k) || '0', 10) + 1; await env.BOT_KV.put(k, String(m));
-    }
+    waitUntil(bump(env, request, ['go:' + params.key, 'go:' + params.key + ':' + src]));
     return Response.redirect(`https://t.me/kalmykov_spain_bot?start=buy-${BUY[params.key]}_${src}`, 302);
   }
   if (SERVICES[params.key]) {
-    if (env.BOT_KV) {
-      const n = parseInt(await env.BOT_KV.get('go:' + params.key) || '0', 10) + 1; await env.BOT_KV.put('go:' + params.key, String(n));
-      const src = (new URL(request.url).searchParams.get('src') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 20);
-      if (src) { const k = 'go:' + params.key + ':' + src; const m = parseInt(await env.BOT_KV.get(k) || '0', 10) + 1; await env.BOT_KV.put(k, String(m)); }
-    }
+    { const src = (new URL(request.url).searchParams.get('src') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 20);
+      waitUntil(bump(env, request, src ? ['go:' + params.key, 'go:' + params.key + ':' + src] : ['go:' + params.key])); }
     // 06.12.2026: школам передаём метку источника (nov → tgnews, ek → tgeko), чтобы в заявке было видно, откуда человек
     if (/^(espanole|aip|euroace|shkoly)$/.test(params.key)) {
       const raw = (new URL(request.url).searchParams.get('src') || 'go').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20) || 'go';
@@ -176,6 +171,6 @@ export async function onRequestGet({ params, env, request }) {
   }
   const g = GUIDES[params.key];
   if (!g) return Response.redirect('https://kalmykovgroup.com/gaidy/', 302);
-  if (env.BOT_KV) { const n = parseInt(await env.BOT_KV.get('dl:' + params.key) || '0', 10) + 1; await env.BOT_KV.put('dl:' + params.key, String(n)); }
+  waitUntil(bump(env, request, ['dl:' + params.key]));
   return Response.redirect(`https://kalmykovgroup.com/gaidy/${g.slug}.pdf`, 302);
 }
