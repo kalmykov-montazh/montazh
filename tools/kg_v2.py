@@ -382,6 +382,9 @@ def run_all():
         except Exception as e:  # одна кривая страница не должна ломать сборку
             print('kg_v2: пропуск', rel, e)
     print('kg_v2: обновлено страниц', n)
+    try:  # 11.12.2026: связь языковых версий (hreflang) — одинаковый полный набор на всех версиях страницы
+        import hreflang_fix; hreflang_fix.main()
+    except Exception as e: print('hreflang_fix:', e)
     return n
 
 
