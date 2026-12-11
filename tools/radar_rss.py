@@ -10,7 +10,7 @@ from email.utils import parsedate_to_datetime
 import xml.etree.ElementTree as ET
 
 LENTY = {
-    "EFE": ["https://efe.com/feed/", "https://efe.com/espana/feed/"],
+    "EFE": ["https://efe.com/feed/", "https://www.efe.com/feed/", "https://efe.com/espana/feed"],
     "RTVE": ["https://api2.rtve.es/rss/temas_noticias.xml", "https://api2.rtve.es/rss/temas_espana.xml"],
     "El País": ["https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
                 "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada"],
@@ -81,21 +81,22 @@ def main():
     granica = seychas - timedelta(hours=OKNO_CHASOV)
     zhurnal, novye = [], []
     for izd, urls in LENTY.items():
-        n = 0
+        n = vsego = 0
         for u in urls:
             try:
                 for t, link, dt in prochitat(u):
                     if not t or (dt and dt < granica):
                         continue
+                    vsego += 1
                     nt = norm(t)
-                    if not any(s in nt for s in SLOVA):
+                    if not any(re.search(r"\b" + re.escape(s), nt) for s in SLOVA):
                         continue
                     novye.append({"izd": izd, "zagolovok": t, "ssylka": link,
                                   "vremya": (dt or seychas).strftime("%Y-%m-%dT%H:%MZ")})
                     n += 1
             except Exception as e:
                 zhurnal.append(f"{izd}: {u} — ошибка {type(e).__name__}")
-        zhurnal.append(f"{izd}: {n} подходящих")
+        zhurnal.append(f"{izd}: {n} подходящих из {vsego} свежих")
 
     # старое из файла (не старше DERZHAT_CHASOV)
     staroe = []
@@ -143,7 +144,6 @@ def main():
         itog.append({"tema": zm[-1]["zagolovok"], "izdaniy": len(izd), "izdaniya": izd,
                      "pervoe": zm[0]["vremya"], "poslednee": zm[-1]["vremya"],
                      "ssylki": [z["ssylka"] for z in zm][:8], "zametki": zm})
-    itog.sort(key=lambda t: (-t["izdaniy"], t["poslednee"]), reverse=False)
     itog.sort(key=lambda t: (t["izdaniy"], t["poslednee"]), reverse=True)
 
     os.makedirs("radar", exist_ok=True)
