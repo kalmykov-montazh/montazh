@@ -148,9 +148,9 @@ jobs:
           ffmpeg -v error -y -f concat -safe 0 -i list.txt -i prep/mix.wav -map 0:v -map 1:a -t $TOT -c:v copy -c:a aac -b:a 192k -movflags +faststart out.mp4
           VD=$(ffprobe -v error -show_entries format=duration -of csv=p=0 out.mp4)
           echo "::notice::Готово: $VD с (план $TOT), $(du -h out.mp4 | cut -f1)"
-          # листы кадров для проверки: каждые 4 с и стыки ±0,4 с
-          mkdir -p chk
-          ffmpeg -v error -y -i out.mp4 -vf "fps=1/4,scale=-2:240,drawtext=text=%{pts\\:hms}:x=6:y=6:fontsize=20:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=8x6:padding=3" -q:v 4 chk/sheet_%02d.jpg
+          # листы кадров для проверки: каждые 4 с и стыки ±0,4 с (сбой проверки не валит выгрузку)
+          set +e; mkdir -p chk
+          ffmpeg -v error -y -i out.mp4 -vf "fps=1/4,scale=-2:240,drawtext=fontfile=fonts/montserrat-800.ttf:text=%{pts\\:hms}:x=6:y=6:fontsize=20:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=8x6:padding=3" -q:v 4 chk/sheet_%02d.jpg
           python3 - <<'PY'
           import json, subprocess
           D = json.load(open('prep/edl.json')); ts = []
@@ -158,7 +158,7 @@ jobs:
               if o < D['total'] - 1: ts += [round(o - 0.4, 2), round(o + 0.4, 2)]
           for j, t in enumerate(sorted(set(ts))[:480]):
               subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(max(0, t)), '-i', 'out.mp4', '-frames:v', '1', '-vf',
-                              f'scale=-2:240,drawtext=text={t}:x=6:y=6:fontsize=20:fontcolor=yellow:box=1:boxcolor=black@0.6', f'chk/j_{j:03d}.jpg'])
+                              f'scale=-2:240,drawtext=fontfile=fonts/montserrat-800.ttf:text={t}:x=6:y=6:fontsize=20:fontcolor=yellow:box=1:boxcolor=black@0.6', f'chk/j_{j:03d}.jpg'])
           PY
           ls chk/j_*.jpg >/dev/null 2>&1 && ffmpeg -v error -y -i chk/j_%03d.jpg -vf tile=8x6:padding=3 -q:v 4 chk/styki_%02d.jpg && rm chk/j_*.jpg || true
           if [ "$PR" != "0" ]; then
