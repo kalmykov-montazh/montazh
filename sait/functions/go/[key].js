@@ -76,6 +76,7 @@ const SERVICES = {
   ohgar: 'https://clk.tradedoubler.com/click?p=321024&a=3512101',        // Oh'Gar — посуда и всё для кухни
   tiendanimal: 'https://clk.tradedoubler.com/click?p=306110&a=3512101',  // Tiendanimal — всё для питомцев
   audible: 'https://clk.tradedoubler.com/click?p=364989&a=3512101',      // Audible — аудиокниги
+  planb: 'https://www.awin1.com/cread.php?awinmid=131403&awinaffid=3169689&clickref=go', // 11.12.2026 Plan B Rentals (Awin): путешественник пишет поездку и бюджет, хозяева предлагают жильё; 200 $ за хозяина, 5 $ за путешественника, кука 180 дней
   preply: 'https://clk.tradedoubler.com/click?p=409063&a=3512101',       // 11.12.2026 Preply — онлайн-репетиторы, 7 $ за пробный урок, 35 $ за подписку
   raisin: 'https://clk.tradedoubler.com/click?p=282479&a=3512101',       // 11.12.2026 Raisin — вклады в банках ЕС, 80 € за счёт от 5000 €
   // 10.12.2026 вечер: Addrevenue — Sangean (радиоприёмники, в том числе на батарейках и с ручной зарядкой)

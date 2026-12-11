@@ -27,7 +27,8 @@ def sections(lang):
             ('hotels', 'Hotels worldwide, often cheaper than elsewhere, app and website', 'Hoteles en todo el mundo, a menudo más baratos, web y app'),
             (('Agoda', ag), 'Another big hotel site, good prices in Asia and Europe', 'Otra gran web de hoteles, buenos precios en Asia y Europa'),
             (('Expedia', ex), 'Flight and hotel together, package deals save money', 'Vuelo y hotel juntos, los paquetes salen más baratos'),
-            (('Destinia', '/go/destinia?src=katalog-' + lang), 'Spanish booking site for hotels and flights, book both in one order', 'Web española de hoteles y vuelos, reserva los dos en un solo pedido')]),
+            (('Destinia', '/go/destinia?src=katalog-' + lang), 'Spanish booking site for hotels and flights, book both in one order', 'Web española de hoteles y vuelos, reserva los dos en un solo pedido'),
+            (('Plan B Rentals', '/go/planb?src=katalog-' + lang), 'Post your trip, dates and budget, and hosts send you their offers. Homeowners can rent out their place while they travel', 'Publica tu viaje, fechas y presupuesto, y los anfitriones te envían sus ofertas. Si tienes casa, puedes alquilarla mientras viajas')]),
         ('Trains and buses', 'Trenes y autobuses', 'photo-1544620347-c4fd4a3d5957', [
             ('trains', 'Trains and coaches across Spain and Europe in one search', 'Trenes y autobuses por España y Europa en una sola búsqueda'),
             (('Trainline', '/go/trainline?src=katalog-' + lang), 'Renfe, Iryo, Ouigo and European trains in one search, compare prices and journey times', 'Renfe, Iryo, Ouigo y trenes de Europa en una búsqueda, compara precios y duración')]),
