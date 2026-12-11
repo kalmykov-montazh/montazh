@@ -9,12 +9,17 @@ async def main():
         b = await p.chromium.launch()
         for name, url, sel, w, h in Z['skrin']:
             pg = await b.new_page(viewport={'width': w, 'height': h}, device_scale_factor=2.5, is_mobile=True, has_touch=True, locale='ru-RU')
-            await pg.goto(url, wait_until='networkidle', timeout=90000); await pg.wait_for_timeout(1500)
+            try:
+                await pg.goto(url, wait_until='load', timeout=90000)
+            except Exception as e: print('::warning::переход', name, e, flush=True)
+            await pg.wait_for_timeout(2500)
             for s in ('#cookie-ok', '.cookie button', 'button:has-text("Принять")', 'button:has-text("Понятно")'):
                 try: await pg.click(s, timeout=800)
                 except Exception: pass
-            if sel: await pg.locator(sel).first.screenshot(path=f'{OUT}/{name}.png')
-            else: await pg.screenshot(path=f'{OUT}/{name}.png')
+            try:
+                if sel: await pg.locator(sel).first.screenshot(path=f'{OUT}/{name}.png', timeout=20000)
+                else: await pg.screenshot(path=f'{OUT}/{name}.png')
+            except Exception as e: print('::warning::скрин', name, e, flush=True); await pg.screenshot(path=f'{OUT}/{name}.png')
             print('скрин', name, flush=True); await pg.close()
         await b.close()
 asyncio.run(main())

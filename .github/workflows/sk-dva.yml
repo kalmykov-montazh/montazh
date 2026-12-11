@@ -84,8 +84,8 @@ jobs:
           client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
       - name: Скрины сайта
         run: |
-          pip install -q playwright && python -m playwright install --with-deps chromium > /dev/null
-          python "$D/skrin.py" "$D/zapusk.json" skr
+          pip install -q playwright 2>&1 | tail -2; python -m playwright install --with-deps chromium 2>&1 | tail -3 || { python -m playwright install chromium; sudo python -m playwright install-deps chromium; }
+          python "$D/skrin.py" "$D/zapusk.json" skr 2>&1 | tee skr.log | sed "s/^/::notice::/" || true
           rclone copy skr "montazh:Брокер/работа/скрины сайта"
           ls -la skr
 
