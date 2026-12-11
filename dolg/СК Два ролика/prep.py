@@ -90,6 +90,8 @@ AD_ROWS = [('СДАЁТЕ КВАРТИРУ В ИСПАНИИ?', font(46 if OR ==
 adim = card(AD_ROWS, 900 if OR == 'v' else 760); adim.save('out/ov/ad.png')
 AD = [round(out_t(k, t), 2) for k, t in P['ad'] if out_t(k, t) is not None]
 QR = [round(out_t(k, t), 2) for k, t in P.get('qr', []) if out_t(k, t) is not None]
+# окошки сайта (правило 11.12.2026): [ключ, секунда, картинка из okna/, длительность]
+CARDS = [[round(out_t(k, t), 2), png, du] for k, t, png, du in P.get('cards', []) if out_t(k, t) is not None]
 # конечная заставка
 def endcard(frame):
     bg = Image.fromarray(frame).filter(ImageFilter.GaussianBlur(26)).point(lambda v: int(v * 0.33)); d = ImageDraw.Draw(bg)
@@ -137,6 +139,7 @@ def add(t, s_):
 for t, *_ in CH: add(t - 0.15, whoosh(0.2))
 for t in AD: add(t - 0.15, whoosh(0.16))
 for t in QR: add(t - 0.1, whoosh(0.13)); add(t + 9 - 0.35, whoosh(0.1))
+for t, _, _ in CARDS: add(t - 0.1, whoosh(0.18))
 HK = P.get('hook', 0)
 if HK: add(OFF[HK] - 0.25, whoosh(0.22))
 add(BODY - 0.1, whoosh(0.15))
@@ -227,6 +230,9 @@ if OR == 'h':
     for q in QR:
         for x in shots:
             if x[0] < q + 9.4 and x[1] > q - 0.4: x[2] = 'W'
+    for q, _, du in CARDS:   # окошко сайта — на общем плане, по центру над столиком между головами
+        for x in shots:
+            if x[0] < q + du + 0.4 and x[1] > q - 0.4: x[2] = 'W'
     m_ = []
     for x in shots:
         if m_ and m_[-1][2] == x[2] and not any(abs(x[0] - o_) < 0.05 for o_ in OFF): m_[-1][1] = x[1]
@@ -263,6 +269,6 @@ if toc and not toc[0].startswith('00:00'): toc.insert(0, '00:00 Начало')
 open('out/toc.txt', 'w').write('\n'.join(toc))
 if PROBE: TOTAL = min(TOTAL, PROBE)
 json.dump({'orient': OR, 'speed': SP, 'W': W, 'H': H, 'edl': EDL, 'off': OFF, 'off1': OFF1, 'body': BODY, 'total': TOTAL, 'hook': HK,
-           'ch': CH, 'ad': AD, 'qr': QR, 'cam': CAM, 'anch': ANCH}, open('out/edl.json', 'w'), ensure_ascii=False)
+           'ch': CH, 'ad': AD, 'qr': QR, 'cards': CARDS, 'cam': CAM, 'anch': ANCH}, open('out/edl.json', 'w'), ensure_ascii=False)
 print('куски:'); [print(f'  {i} {k} {s:.2f}→{e:.2f} выход {OFF[i]:.1f}') for i, (k, s, e) in enumerate(EDL)]
 print('ДЛИНА', round(BODY, 1), '+', END, '; главы', [c[0] for c in CH], '; реклама', AD, '; QR', QR, '\n' + '\n'.join(toc), flush=True)

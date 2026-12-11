@@ -20,7 +20,8 @@ def over(fr, img, x, y, alpha=1.0):
     reg = fr[y0:y1, x0:x1].astype(np.float32); fr[y0:y1, x0:x1] = (cs * as_ + reg * (1 - as_)).astype(np.uint8)
 eo = lambda x: 1 - (1 - max(0.0, min(1.0, x))) ** 3
 CHI = [rgba(f'{OV}/ch{i}.png') for i in range(len(D['ch']))]
-ADI = rgba(f'{OV}/ad.png'); QRI = rgba(f'{H_}/qr.png'); END = cv2.imread(f'{OV}/end.png')
+ADI = rgba(f'{OV}/ad.png'); CARDI = {png: rgba(f'{H_}/okna/{png}') for _, png, _ in D.get('cards', [])}
+back = lambda x: (lambda x: 1 + 2.4 * (x - 1) ** 3 + 1.4 * (x - 1) ** 2)(max(0.0, min(1.0, x))); QRI = rgba(f'{H_}/qr.png'); END = cv2.imread(f'{OV}/end.png')
 class Reader:
     def __init__(s, k, t, dur):
         s.k = k; s.p = subprocess.Popen(['ffmpeg', '-v', 'quiet', '-ss', f'{t:.4f}', '-i', f'{k}.mov', '-t', f'{dur * SP + 0.6:.3f}',
@@ -100,5 +101,17 @@ for kf in range(k0, k1):
             a = eo(dd / 0.35) if dd < 0.35 else (1 - eo((dd - 7 + 0.4) / 0.4) if dd > 7 - 0.4 else 1)
             if OR == 'v': over(o, ADI, int(-aw + (aw + 70) * a), 1330)
             else: over(o, ADI, int(-aw + (aw + 70) * a), H - ah - 70)
+    # окошки сайта: интервью — сверху по центру (между головами), вертикаль — снизу по центру
+    for t, png, du in D.get('cards', []):
+        dd = T - t
+        if 0 <= dd < du:
+            img = CARDI[png]; ch_, cw_ = img[1].shape[:2]
+            if OR == 'h':
+                x = (W - cw_) // 2; y0 = 20
+                y = int(-ch_ + (y0 + ch_) * back(dd / 0.45)) if dd < 0.45 else (int(y0 - (y0 + ch_) * eo((dd - du + 0.35) / 0.35)) if dd > du - 0.35 else y0)
+            else:
+                y = 1180; x0 = (W - cw_) // 2
+                x = int(W + (x0 - W) * back(dd / 0.45)) if dd < 0.45 else (int(x0 + (W - x0) * eo((dd - du + 0.35) / 0.35)) if dd > du - 0.35 else x0)
+            over(o, img, x, y)
     prev = base; enc.stdin.write(np.ascontiguousarray(o).tobytes())
 enc.stdin.close(); enc.wait(); print('DONE', k1 - k0, flush=True)
