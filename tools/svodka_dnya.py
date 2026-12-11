@@ -131,4 +131,14 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except Exception as e:
+        det = ""
+        if hasattr(e, "read"):
+            try:
+                det = e.read().decode("utf-8", "replace")[:300]
+            except Exception:
+                pass
+        zhurnal(f"- {dt.datetime.now(ZoneInfo('Europe/Madrid')):%d.%m %H:%M} | ОШИБКА: {e} {det}".replace("\n", " "))
+        sys.exit(1)
