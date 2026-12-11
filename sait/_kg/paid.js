@@ -307,11 +307,17 @@ export function minus20(price) {
   return (Math.round(n * 80) / 100).toFixed(2).replace('.', ',').replace(',00', '') + ' €';
 }
 
+// 11.12.2026: бесплатный отрывок (3 страницы) — файлы sait/gaidy/otryvok-<ключ>.pdf, открытые, это реклама
+export const PREVIEW = { arenda: 'arenda', pervye: 'pervye', pokupka: 'pokupka', ispanskiy: 'ispanskiy', valencia: 'valencia', fallas: 'fallas', komplekt1: 'arenda', komplekt2: 'pervye' };
+export const previewUrl = k => `https://kalmykovgroup.pages.dev/gaidy/otryvok-${PREVIEW[k]}.pdf`;
+
 export function offerMsg(key, tgId) {
   const p = PAID[key];
   if (p.soon) return { text: p.offer, reply_markup: { inline_keyboard: [[{ text: '🔔 Сообщить, когда выйдет', callback_data: 'wait:' + key }]] } };
   const text = promoOn(p) ? p.offer.replace(`Цена ${p.price}.`, `Ранняя цена ${p.promoPrice} вместо ${p.price}, ${p.promoNote}.`) : p.offer;
-  return { text, reply_markup: { inline_keyboard: [[{ text: `💳 Оплатить ${curPrice(p)}`, url: payUrl(key, tgId) }]] } };
+  const kb = [[{ text: `💳 Оплатить ${curPrice(p)}`, url: payUrl(key, tgId) }]];
+  if (PREVIEW[key]) kb.push([{ text: '📄 Посмотреть 3 страницы бесплатно', callback_data: 'prev:' + key }]);
+  return { text, reply_markup: { inline_keyboard: kb } };
 }
 
 // Отправить купленный гайд человеку (все его файлы). true — ушло всё
