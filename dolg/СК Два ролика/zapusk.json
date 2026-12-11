@@ -1,7 +1,7 @@
-{"mode": "skrin", "v": "1", "keys": "", "probe": "0",
- "skrin": [
-  ["strahovka", "https://kalmykovgroup.com/strahovka/", "", 430, 760],
-  ["poezdki", "https://kalmykovgroup.com/poezdki/", "", 430, 760],
-  ["fit2trip", "https://kalmykovgroup.com/", "a[data-k=\"fit2trip\"]", 430, 932],
-  ["glavnaya", "https://kalmykovgroup.com/", "", 430, 760]
+{"mode": "run", "v": "2", "keys": "", "probe": "0",
+ "cmd": [
+  "mkdir -p karty",
+  "python \"$D/karta.py\" valensiya 39.435 -0.425 39.512 -0.318 13 karty/valensiya.png",
+  "rclone copy karty \"montazh:Брокер/работа/карты\"",
+  "ls -la karty"
  ]}
