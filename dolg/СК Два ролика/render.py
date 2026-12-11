@@ -58,6 +58,30 @@ enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_f
                         '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', OUT], stdin=subprocess.PIPE)
 k0 = int(round(T0 * FPS)); k1 = int(round(T1 * FPS)); seg = -1; rd = None; prev = None; held = None
 HK = D.get('hook', 0)
+# вертикаль (правило 11.12.2026): окошко сайта сверху, внизу у TikTok и Instagram свои надписи. Сверху есть голова — оставляем снизу
+def src_at(T):
+    i = max(j for j in range(len(OFF)) if OFF[j] <= T + 1e-6); k, s, e = EDL[i]; return k, min(e - 0.05, s + (T - OFF[i]) * SP)
+YN = None
+def card_y(t, du, cw_, ch_, png):
+    global YN
+    top = 380 if any(a < t + du and t < a + d for a, d, _, _ in D['ch']) else 260
+    if YN is None:
+        YN = cv2.FaceDetectorYN.create(f'{H_}/yunet.onnx', '', (540, 960), 0.55, 0.3, 50)
+    x0 = (W - cw_) // 2; hit = False; tt = t + 0.3
+    while tt < t + du and not hit:
+        k, ts = src_at(tt)
+        b = subprocess.run(['ffmpeg', '-v', 'quiet', '-ss', f'{ts:.3f}', '-i', f'{k}.mov', '-frames:v', '1', '-vf', 'scale=540:960',
+                            '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], capture_output=True).stdout
+        if len(b) == 540 * 960 * 3:
+            _, fs = YN.detect(np.frombuffer(b, np.uint8).reshape(960, 540, 3))
+            for fc in (fs if fs is not None else []):
+                fx, fy, fw, fh = [v * 2 for v in fc[:4]]
+                fx -= 0.3 * fw; fw *= 1.6; fy -= 0.5 * fh; fh *= 1.9   # вся голова с волосами и подбородком
+                if fx < x0 + cw_ and x0 < fx + fw and fy < top + ch_ and top < fy + fh: hit = True
+        tt += 0.8
+    print('окошко', png, t, 'снизу (голова сверху)' if hit else f'сверху y={top}', flush=True)
+    return 1180 if hit else top
+CY = {}
 for kf in range(k0, k1):
     T = kf / FPS
     if T >= BODY:
@@ -101,7 +125,7 @@ for kf in range(k0, k1):
             a = eo(dd / 0.35) if dd < 0.35 else (1 - eo((dd - 7 + 0.4) / 0.4) if dd > 7 - 0.4 else 1)
             if OR == 'v': over(o, ADI, int(-aw + (aw + 70) * a), 1330)
             else: over(o, ADI, int(-aw + (aw + 70) * a), H - ah - 70)
-    # окошки сайта: интервью — сверху по центру (между головами), вертикаль — снизу по центру
+    # окошки сайта: интервью — сверху по центру (между головами), вертикаль — сверху, если там нет головы, иначе снизу
     for t, png, du in D.get('cards', []):
         dd = T - t
         if 0 <= dd < du:
@@ -110,7 +134,8 @@ for kf in range(k0, k1):
                 x = (W - cw_) // 2; y0 = 20
                 y = int(-ch_ + (y0 + ch_) * back(dd / 0.45)) if dd < 0.45 else (int(y0 - (y0 + ch_) * eo((dd - du + 0.35) / 0.35)) if dd > du - 0.35 else y0)
             else:
-                y = 1180; x0 = (W - cw_) // 2
+                if t not in CY: CY[t] = card_y(t, du, cw_, ch_, png)
+                y = CY[t]; x0 = (W - cw_) // 2
                 x = int(W + (x0 - W) * back(dd / 0.45)) if dd < 0.45 else (int(x0 + (W - x0) * eo((dd - du + 0.35) / 0.35)) if dd > du - 0.35 else x0)
             over(o, img, x, y)
     prev = base; enc.stdin.write(np.ascontiguousarray(o).tobytes())
