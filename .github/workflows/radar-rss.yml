@@ -1,0 +1,50 @@
+name: Радар срочных новостей — RSS (бесплатно)
+
+# 11.12.2026, решение Евгения 09.12.2026: поиск срочных новостей переносим с задачи Claude (ела недельный лимит)
+# на бесплатного робота. Каждые 30 минут с 8 до 22 по Мадриду читает RSS EFE, RTVE, El País, El Mundo,
+# 20minutos, Europa Press, Expansión, оставляет темы по нашим словам, склеивает одну новость из разных изданий
+# и пишет radar/kandidaty.json в ветку radar-data (main не засоряем). Ничего не публикует.
+# Читает задача Claude «Срочные новости: радар»:
+# https://raw.githubusercontent.com/kalmykov-montazh/montazh/radar-data/radar/kandidaty.json
+# Код — tools/radar_rss.py. Проба: Run workflow, поле vsegda = да (без проверки часа).
+
+on:
+  schedule:
+    - cron: "3,33 * * * *"
+  workflow_dispatch:
+    inputs:
+      vsegda: {description: "запустить в любой час: да или нет", default: "да"}
+
+permissions:
+  contents: write
+
+concurrency: {group: radar-rss, cancel-in-progress: false}
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Час по Мадриду
+        id: chas
+        run: |
+          h=$(TZ=Europe/Madrid date +%H)
+          if [ "${{ github.event.inputs.vsegda }}" = "да" ] || { [ "$h" -ge 8 ] && [ "$h" -le 22 ]; }; then echo "ok=1" >> "$GITHUB_OUTPUT"; else echo "ночь ($h), пропуск"; fi
+      - uses: actions/checkout@v4
+        if: steps.chas.outputs.ok == '1'
+        with: {fetch-depth: 1}
+      - name: Собрать кандидатов
+        if: steps.chas.outputs.ok == '1'
+        run: |
+          cp tools/radar_rss.py /tmp/radar_rss.py
+          git config user.name "radar-robot"; git config user.email "radar@kalmykovgroup.com"
+          if git fetch --depth=1 origin radar-data 2>/dev/null; then
+            git checkout -B radar-data FETCH_HEAD
+          else
+            git checkout --orphan radar-data; git rm -rqf . ; mkdir -p radar
+          fi
+          python3 -I /tmp/radar_rss.py | tee /tmp/itog.txt
+          echo "::notice::$(tail -1 /tmp/itog.txt 2>/dev/null)"
+          git add radar/kandidaty.json
+          git commit -qm "Радар: $(TZ=Europe/Madrid date '+%d.%m %H:%M')" || exit 0
+          for i in 1 2 3; do git push -q origin radar-data && break; sleep 5; git pull -q --rebase origin radar-data || true; done
