@@ -74,10 +74,10 @@ jobs:
     needs: cfg
     if: needs.cfg.outputs.mode == 'run'
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
-      - uses: ./.github/actions/rclone
+      - uses: ./.github/actions/prepare
         with:
           token: ${{ secrets.RCLONE_TOKEN }}
           client_id: ${{ secrets.RCLONE_CLIENT_ID }}
@@ -86,7 +86,7 @@ jobs:
         run: |
           pip install -q pillow numpy 2>&1 | tail -1
           jq -r '.cmd[]' "$D/zapusk.json" > cmd.sh; cat cmd.sh
-          bash -e cmd.sh 2>&1 | tail -40 | sed 's/^/::notice::/'
+          bash -e cmd.sh 2>&1 | grep -v "^\s*$" | tail -40 | sed 's/^/::notice::/'
 
   skrin:
     needs: cfg

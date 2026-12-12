@@ -1,1 +1,17 @@
-{"mode": "build", "v": "1", "keys": "", "probe": "0", "n": 14}
+{
+ "mode": "run",
+ "v": "2",
+ "keys": "",
+ "probe": "0",
+ "n": 15,
+ "cmd": [
+  "set -e",
+  "pip install -q --index-url https://download.pytorch.org/whl/cpu torch 2>&1 | tail -1",
+  "pip install -q faster-whisper resemblyzer scikit-learn 2>&1 | tail -2",
+  "K=\"G H I J K L M N O P Q R\"",
+  "for k in $K; do rclone copyto \"montazh:$WD/int/$k.mov\" $k.mov & done; wait",
+  "python \"$D/golosa.py\" $K",
+  "for k in $K; do rclone copyto $k.fw.json \"montazh:$WD/golosa/$k.fw.json\"; rclone copyto $k.diar.json \"montazh:$WD/golosa/$k.diar.json\"; done",
+  "echo ГОТОВО"
+ ]
+}
