@@ -14,3 +14,7 @@
 2026-12-12 | https://kalmykovgroup.com/polezno/ua/propiska-v-ispanii-empadronamiento-kak-sdelat | 
 2026-12-12 | https://kalmykovgroup.com/en/guides/empadronamiento-spain-how-to-register | 
 2026-12-12 | https://kalmykovgroup.com/es/guias/empadronamiento-como-hacerlo-documentos | 
+2026-12-13 | https://kalmykovgroup.com/polezno/skolko-stoit-kupit-kvartiru-v-ispanii-v-2027-godu | 
+2026-12-13 | https://kalmykovgroup.com/polezno/ua/skolko-stoit-kupit-kvartiru-v-ispanii-v-2027-godu | 
+2026-12-13 | https://kalmykovgroup.com/en/guides/cost-of-buying-a-home-in-spain-2027 | 
+2026-12-13 | https://kalmykovgroup.com/es/guias/cuanto-cuesta-comprar-vivienda-en-espana-2027 | 
