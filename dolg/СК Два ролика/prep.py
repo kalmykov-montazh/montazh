@@ -169,34 +169,29 @@ if OR == 'h':
         fs = FC[k]['f']; si = 1 if side == 'L' else 2; i0 = max(0, int((t - 0.6) * 10)); i1 = int((t + 0.6) * 10) + 1
         v = [f[si][4] for f in fs[i0:i1] if f[si] is not None and f[si][4] is not None]
         return float(np.std(v)) + 0.3 * float(np.mean(v)) if len(v) >= 4 else 0.0
-    # КТО ГОВОРИТ (правило 12.12.2026): по голосу (K.diar.json, 2 кластера на запись), какой кластер кто — по движению рта
-    DI = {k: json.load(open(f'{k}.diar.json')) for k in KEYS if os.path.exists(f'{k}.diar.json')}
-    CMAP = {}
-    for k, dd in DI.items():
-        sc = {0: [], 1: []}
-        for a_, b_, c_ in dd:
-            for t_ in np.arange(a_ + 0.2, b_, 0.5): sc[c_].append(act(k, 'R', t_) - act(k, 'L', t_))
-        m0, m1 = (float(np.mean(sc[c])) if sc[c] else 0.0 for c in (0, 1))
-        CMAP[k] = {0: 'R' if m0 > m1 else 'L', 1: 'L' if m0 > m1 else 'R'}
-        print(k, 'голоса: кластер0', CMAP[k][0], round(m0, 3), 'кластер1', CMAP[k][1], round(m1, 3),
-              'сек', [round(sum(b_ - a_ for a_, b_, c_ in dd if c_ == c)) for c in (0, 1)], flush=True)
-    sp = []
-    for w in WO:
-        k, t_ = w[3], w[4]; v = None
-        if k in DI:
-            hit = [c_ for a_, b_, c_ in DI[k] if a_ - 0.15 <= t_ <= b_ + 0.15]
-            if not hit:
-                near = min(DI[k], key=lambda r: min(abs(r[0] - t_), abs(r[1] - t_)), default=None)
-                if near and min(abs(near[0] - t_), abs(near[1] - t_)) < 0.8: hit = [near[2]]
-            if hit: v = CMAP[k][hit[0]]
-        else:
-            aL, aR = act(k, 'L', t_), act(k, 'R', t_); v = 'R' if aR > aL * 1.12 else 'L' if aL > aR * 1.12 else None
-        sp.append(v)
+    # КТО ГОВОРИТ (правило 12.12.2026): по фразам (точные слова faster-whisper, пауза от 0,35 с — новая фраза),
+    # по каждой фразе — медиана разницы движения рта справа и слева. У Сергея рот читается сильно (минус 0,02 и ниже),
+    # у Евгения слабо (около нуля) — поэтому пороги несимметричные; между ними — не уверен, общий план
+    ASK = P.get('ask', 'L'); ANS = 'R' if ASK == 'L' else 'L'
+    PH = {}
+    for k in KEYS:
+        fw = json.load(open(f'{k}.fw.json')) if os.path.exists(f'{k}.fw.json') else WD[k]
+        ph = []
+        for a_, b_, w_ in fw:
+            if ph and a_ - ph[-1][1] < 0.35: ph[-1][1] = b_
+            else: ph.append([a_, b_])
+        PH[k] = []
+        for a_, b_ in ph:
+            d = float(np.median([act(k, ASK, t_) - act(k, ANS, t_) for t_ in np.arange(a_, b_ + 0.01, 0.25)]))
+            PH[k].append([a_, b_, ASK if d > -0.01 else ANS if d < -0.018 else 'U'])
+        from collections import Counter as _C
+        cc = _C(); [cc.update({x[2]: x[1] - x[0]}) for x in PH[k]]
+        print(k, 'фразы по говорящему, сек:', {x: round(v) for x, v in cc.items()}, flush=True)
     lab = []
-    for i in range(len(WO)):
-        if sp[i]: lab.append(sp[i]); continue
-        win = [sp[j] for j in range(max(0, i - 3), min(len(WO), i + 4)) if sp[j] and WO[j][5] == WO[i][5]]
-        lab.append(max(set(win), key=win.count) if win else (lab[-1] if lab else 'R'))
+    for w in WO:
+        k, t_ = w[3], w[4]
+        hit = [x[2] for x in PH[k] if x[0] - 0.2 <= t_ <= x[1] + 0.2]
+        lab.append(hit[0] if hit else 'U')
     TURN = []
     for i, w in enumerate(WO):
         if TURN and TURN[-1][2] == lab[i] and TURN[-1][3] == w[5] and w[0] - TURN[-1][1] < 1.5: TURN[-1][1] = w[1]
@@ -215,7 +210,7 @@ if OR == 'h':
         for j, (a, b, who, _) in enumerate(tr):
             a = max(a, cur); b = S1 if j == len(tr) - 1 else max(a, tr[j + 1][0])
             if b - a < 0.3: continue
-            if b - a < LONG: loc.append([a, b, 'W'])
+            if b - a < LONG or who == 'U': loc.append([a, b, 'W'])
             else:
                 t = a; kind = who
                 while t < b - 0.01:
@@ -232,7 +227,7 @@ if OR == 'h':
         # стык записей на общем плане прячем: первую реплику нового куска — крупно говорящего, если она от 2,5 с
         if shots and shots[-1][2] == 'W' and m_[0][2] == 'W' and tr:
             a0, b0, w0 = max(tr[0][0], S0), tr[0][1], tr[0][2]
-            if b0 - S0 >= 2.5:
+            if b0 - S0 >= 2.5 and w0 != 'U':
                 e0 = snap(b0, b0 - 0.5, b0 + 0.5)
                 if m_[0][1] - e0 >= 2.0: m_[0][0] = e0; m_.insert(0, [S0, e0, w0])
         shots += m_
