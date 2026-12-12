@@ -62,6 +62,7 @@ srt = re.sub(r'(\d\d:\d\d:\d\d,\d\d\d) --> (\d\d:\d\d:\d\d,\d\d\d)', lambda m: f
 open(f'{PR}/subs.srt', 'w').write(srt)
 toc = open(f'{PR}/toc.txt').read().strip().split('\n'); new = [toc[0]]
 for ln in toc[1:]:
+    if not re.match(r'\d\d:\d\d ', ln): new.append(ln); continue
     mm, ss_ = ln[:5].split(':'); t = int(mm) * 60 + int(ss_) + L; t = max(t, 11)
     new.append(f'{int(t) // 60:02d}:{int(t) % 60:02d}{ln[5:]}')
 open(f'{PR}/toc.txt', 'w').write('\n'.join(new)); open('hook_len.txt', 'w').write(f'{L:.3f}')

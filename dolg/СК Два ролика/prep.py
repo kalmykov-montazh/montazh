@@ -272,6 +272,8 @@ def mmss(t): t = int(t); return f'{t // 3600}:{t % 3600 // 60:02d}:{t % 60:02d}'
 toc = []
 for k, t, txt in P['toc']:
     T = 0 if k == '0' else out_t(k, t)
+    if T is None and k != '0':   # время главы раньше начала куска (начало подрезали до первого слова) — глава с начала этого куска
+        T = next((OFF[i] for i, (kk, s, e) in enumerate(EDL) if kk == k and s - 6 <= t < e), None)
     toc.append(f'{mmss(T) if T is not None else "??"} {txt}')
 if toc and not toc[0].startswith('00:00'): toc.insert(0, '00:00 Начало')
 open('out/toc.txt', 'w').write('\n'.join(toc))
