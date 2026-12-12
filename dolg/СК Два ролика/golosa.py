@@ -10,15 +10,15 @@ from sklearn.cluster import KMeans
 m = WhisperModel('small', device='cpu', compute_type='int8'); enc = VoiceEncoder('cpu')
 for k in sys.argv[1:]:
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{k}.mov', '-vn', '-ac', '1', '-ar', '16000', f'{k}.16k.wav'], check=True)
+    x = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f'{k}.16k.wav', '-f', 's16le', '-'], capture_output=True).stdout, np.int16).astype(np.float32) / 32768
     try:
-        segs, _ = m.transcribe(f'{k}.16k.wav', language='ru', word_timestamps=True, vad_filter=True)
+        segs, _ = m.transcribe(x, language='ru', word_timestamps=True, vad_filter=True)
         W = [[round(w.start, 3), round(w.end, 3), w.word.strip()] for s in segs for w in s.words]
     except Exception as ex:
         print('VAD не пошёл:', repr(ex)[:300], flush=True)
-        segs, _ = m.transcribe(f'{k}.16k.wav', language='ru', word_timestamps=True)
+        segs, _ = m.transcribe(x, language='ru', word_timestamps=True)
         W = [[round(w.start, 3), round(w.end, 3), w.word.strip()] for s in segs for w in s.words]
     json.dump(W, open(f'{k}.fw.json', 'w'), ensure_ascii=False)
-    x = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f'{k}.16k.wav', '-f', 's16le', '-'], capture_output=True).stdout, np.int16).astype(np.float32) / 32768
     # фразы: слова подряд без паузы > 0.25 с, режем по 2 с
     ph = []
     for a, b, w in W:
