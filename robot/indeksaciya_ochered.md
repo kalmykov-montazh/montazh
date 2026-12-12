@@ -11,3 +11,6 @@
 ## Сделано
 - 12.12.2026: /en/mortgage/, /es/hipoteca/, /strahovka/, /en/insurance/, /es/seguros/, /shkoly/, /en/schools/, /es/escuelas/, /pokupki/, /en/shopping/, /es/compras/, /poezdki/ (квота кончилась на /en/travel/)
 - 11.12.2026: /, /ua, /en/, /es/, /ipoteka/, /ipoteka/ua (ипотеку RU и UA Google ещё не знал совсем)
+2026-12-12 | https://kalmykovgroup.com/polezno/ua/propiska-v-ispanii-empadronamiento-kak-sdelat | 
+2026-12-12 | https://kalmykovgroup.com/en/guides/empadronamiento-spain-how-to-register | 
+2026-12-12 | https://kalmykovgroup.com/es/guias/empadronamiento-como-hacerlo-documentos | 
