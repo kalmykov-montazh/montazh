@@ -1,169 +1,133 @@
 {
- "obnovleno": "2026-12-11T13:22Z",
+ "obnovleno": "2026-12-12T19:45Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "EFE: 0 подходящих из 0 свежих",
-  "RTVE: 3 подходящих из 90 свежих",
-  "El País: 2 подходящих из 11 свежих",
-  "El Mundo: 0 подходящих из 14 свежих",
-  "20minutos: 1 подходящих из 37 свежих",
-  "Europa Press: 2 подходящих из 8 свежих",
-  "Expansión: 0 подходящих из 2 свежих"
+  "EFE: 2 подходящих из 12 свежих",
+  "RTVE: 1 подходящих из 33 свежих",
+  "El País: 0 подходящих из 8 свежих",
+  "El Mundo: 1 подходящих из 8 свежих",
+  "20minutos: 1 подходящих из 16 свежих",
+  "Europa Press: 0 подходящих из 3 свежих",
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "El Gobierno ofrece al PP aplazar el levantamiento de las sanciones a Delcy Rodríguez pero le avisa de las consecuencias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El País",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-11T12:23Z",
-   "poslednee": "2026-12-11T13:14Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-pp-solicita-gobierno-oponga-expresamente-levantamiento-sanciones-delcy-rodriguez-20261211132355.html",
-    "https://elpais.com/espana/2026-12-11/feijoo-pide-a-sanchez-que-el-gobierno-en-funciones-se-oponga-al-levantamiento-de-sanciones-a-delcy-rodriguez.html",
-    "https://www.europapress.es/nacional/noticia-gobierno-ofrece-pp-aplazar-levantamiento-sanciones-delcy-rodriguez-le-avisa-consecuencias-20261211141414.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El PP solicita al Gobierno que se oponga \"expresamente\" al levantamiento de sanciones a Delcy Rodríguez",
-     "ssylka": "https://www.europapress.es/nacional/noticia-pp-solicita-gobierno-oponga-expresamente-levantamiento-sanciones-delcy-rodriguez-20261211132355.html",
-     "vremya": "2026-12-11T12:23Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Gobierno y PP chocan por el voto de España para levantar las sanciones de la UE a Delcy Rodríguez",
-     "ssylka": "https://elpais.com/espana/2026-12-11/feijoo-pide-a-sanchez-que-el-gobierno-en-funciones-se-oponga-al-levantamiento-de-sanciones-a-delcy-rodriguez.html",
-     "vremya": "2026-12-11T13:07Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno ofrece al PP aplazar el levantamiento de las sanciones a Delcy Rodríguez pero le avisa de las consecuencias",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-ofrece-pp-aplazar-levantamiento-sanciones-delcy-rodriguez-le-avisa-consecuencias-20261211141414.html",
-     "vremya": "2026-12-11T13:14Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Junta Electoral Central rechaza por unanimidad el recurso del PP y Vox sobre las elecciones en Melilla",
+   "tema": "Trump firma el proyecto de financiación para mantener abierto el Gobierno de EE.UU. hasta marzo - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
-    "El País"
+    "EFE"
    ],
-   "pervoe": "2026-12-11T12:45Z",
-   "poslednee": "2026-12-11T12:45Z",
+   "pervoe": "2026-12-12T19:09Z",
+   "poslednee": "2026-12-12T19:09Z",
    "ssylki": [
-    "https://elpais.com/espana/elecciones-generales/2026-12-11/la-junta-electoral-central-rechaza-el-recurso-del-pp-y-vox-sobre-las-elecciones-en-melilla.html"
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LaTVheno1bFZQMjdxWnh5ZVU2Z1g0UEp5UkluSmdfYVUtdk40LXJpSkh6cDlKU3pBMWRjM21xSFdyb3p5SU5tVFBQUjZKM0lrVXlwVG1Mc09kM0t4VEMydTVsMUNjYVR2NGstVjV4bUFHYUZJbkp3?oc=5"
    ],
    "zametki": [
     {
-     "izd": "El País",
-     "zagolovok": "La Junta Electoral Central rechaza por unanimidad el recurso del PP y Vox sobre las elecciones en Melilla",
-     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-11/la-junta-electoral-central-rechaza-el-recurso-del-pp-y-vox-sobre-las-elecciones-en-melilla.html",
-     "vremya": "2026-12-11T12:45Z"
+     "izd": "EFE",
+     "zagolovok": "Trump firma el proyecto de financiación para mantener abierto el Gobierno de EE.UU. hasta marzo - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LaTVheno1bFZQMjdxWnh5ZVU2Z1g0UEp5UkluSmdfYVUtdk40LXJpSkh6cDlKU3pBMWRjM21xSFdyb3p5SU5tVFBQUjZKM0lrVXlwVG1Mc09kM0t4VEMydTVsMUNjYVR2NGstVjV4bUFHYUZJbkp3?oc=5",
+     "vremya": "2026-12-12T19:09Z"
     }
    ]
   },
   {
-   "tema": "Nuevo acuerdo de Muface y la Seguridad Social sobre las bajas médicas: a quién afecta y cuáles son los plazos",
+   "tema": "La DGT alerta a conductores de patinetes eléctricos de los modelos que serán prohibidos el 22 de enero",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
    ],
-   "pervoe": "2026-12-11T12:44Z",
-   "poslednee": "2026-12-11T12:44Z",
+   "pervoe": "2026-12-12T19:00Z",
+   "poslednee": "2026-12-12T19:00Z",
    "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/nuevo-acuerdo-muface-inss-sobre-las-bajas-medicas-plazos-reconocimientos-quien-afecta_7072294_0.html"
+    "https://www.20minutos.es/motor/actualidad/dgt-alerta-conductores-patinetes-electricos-modelos-que-seran-prohibidos-desde-22-enero_7071704_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
-     "zagolovok": "Nuevo acuerdo de Muface y la Seguridad Social sobre las bajas médicas: a quién afecta y cuáles son los plazos",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/nuevo-acuerdo-muface-inss-sobre-las-bajas-medicas-plazos-reconocimientos-quien-afecta_7072294_0.html",
-     "vremya": "2026-12-11T12:44Z"
+     "zagolovok": "La DGT alerta a conductores de patinetes eléctricos de los modelos que serán prohibidos el 22 de enero",
+     "ssylka": "https://www.20minutos.es/motor/actualidad/dgt-alerta-conductores-patinetes-electricos-modelos-que-seran-prohibidos-desde-22-enero_7071704_0.html",
+     "vremya": "2026-12-12T19:00Z"
     }
    ]
   },
   {
-   "tema": "La ayuda humanitaria se desploma el 20 % en el mundo, aunque en España aumenta el 25 % - RTVE.es",
+   "tema": "EE.UU. ve \"avances concretos\" en las negociaciones para convocar a elecciones en Venezuela - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-12T18:29Z",
+   "poslednee": "2026-12-12T18:29Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMzg1WWRLTlJGSDktWEtEcUpuQnI3ZnJpQ2RuVlFTbzZVRWhFVDhXMzI2U241N2M3OWZSOXRRazhSbk9nVXVIR25XeThqUHVka1ZFS1JYZkRGb0l6c0NLVU5DTHlFS093ZWJ0SmxqbTlEOFJUU1IyMEtwdGFtQXExb3BiMXpJcFU?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "EE.UU. ve \"avances concretos\" en las negociaciones para convocar a elecciones en Venezuela - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMzg1WWRLTlJGSDktWEtEcUpuQnI3ZnJpQ2RuVlFTbzZVRWhFVDhXMzI2U241N2M3OWZSOXRRazhSbk9nVXVIR25XeThqUHVka1ZFS1JYZkRGb0l6c0NLVU5DTHlFS093ZWJ0SmxqbTlEOFJUU1IyMEtwdGFtQXExb3BiMXpJcFU?oc=5",
+     "vremya": "2026-12-12T18:29Z"
+    }
+   ]
+  },
+  {
+   "tema": "Las pequeñas capitales lideran ya el crecimiento del precio del alquiler",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Expansión"
+   ],
+   "pervoe": "2026-12-12T18:15Z",
+   "poslednee": "2026-12-12T18:15Z",
+   "ssylki": [
+    "https://www.expansion.com/economia/2026/12/12/pequenas-capitales-lideran-crecimiento-precio-alquiler.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Expansión",
+     "zagolovok": "Las pequeñas capitales lideran ya el crecimiento del precio del alquiler",
+     "ssylka": "https://www.expansion.com/economia/2026/12/12/pequenas-capitales-lideran-crecimiento-precio-alquiler.html",
+     "vremya": "2026-12-12T18:15Z"
+    }
+   ]
+  },
+  {
+   "tema": "Miles de personas protestan por la llegada de Alternativa para Alemania al gobierno regional de Sajonia-Anhalt - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-11T12:42Z",
-   "poslednee": "2026-12-11T12:42Z",
+   "pervoe": "2026-12-12T17:56Z",
+   "poslednee": "2026-12-12T17:56Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNajc1SlpzMVJzWmdabWpZUWdqQVhkaWE0ZEFHVW9TdEUtemM5a3VpZWMzUnpEYmw2cHdOVHJNLWgxckZvVEFtaGVEWFRJVXFLUXJtdmNGUndEM3A5UUQ0MGhmMksyclB4cVgtMEpRS281OXRVbE1xckozWUc2WDVTMTZFNFdKV3RNRG45djZqei1FaGUyZndhaUpEd05SeDR3dGVWd2RRSkRNdw?oc=5"
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdHVZNGtmVVlld0M2eUtjNU5MM2wwREs2RGJLLVpKclFZci1hVDc2aHBCSW9XRlhGUW00ZkwxN0d5RkNjUU5XX0tiSGhjNFVPUXlITmpINmVjZG1aQ0thU2hlb3FoRDhmbFlELTBRZ1E4RXVzaFpXcGxGYU1TdlpJY19oOEQyUmx2ZXhqVm54TXZNUDNOdERsOTVGTmJKeXlaSFpPN01mbS1OT3h0NlZOVXUwY2hFVHhuQWdrWktiSmgwb0JWU0JORFdlSTROVjNITXgxQnRWeWJmcWsyaV9iTnRn?oc=5"
    ],
    "zametki": [
     {
      "izd": "RTVE",
-     "zagolovok": "La ayuda humanitaria se desploma el 20 % en el mundo, aunque en España aumenta el 25 % - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNajc1SlpzMVJzWmdabWpZUWdqQVhkaWE0ZEFHVW9TdEUtemM5a3VpZWMzUnpEYmw2cHdOVHJNLWgxckZvVEFtaGVEWFRJVXFLUXJtdmNGUndEM3A5UUQ0MGhmMksyclB4cVgtMEpRS281OXRVbE1xckozWUc2WDVTMTZFNFdKV3RNRG45djZqei1FaGUyZndhaUpEd05SeDR3dGVWd2RRSkRNdw?oc=5",
-     "vremya": "2026-12-11T12:42Z"
+     "zagolovok": "Miles de personas protestan por la llegada de Alternativa para Alemania al gobierno regional de Sajonia-Anhalt - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdHVZNGtmVVlld0M2eUtjNU5MM2wwREs2RGJLLVpKclFZci1hVDc2aHBCSW9XRlhGUW00ZkwxN0d5RkNjUU5XX0tiSGhjNFVPUXlITmpINmVjZG1aQ0thU2hlb3FoRDhmbFlELTBRZ1E4RXVzaFpXcGxGYU1TdlpJY19oOEQyUmx2ZXhqVm54TXZNUDNOdERsOTVGTmJKeXlaSFpPN01mbS1OT3h0NlZOVXUwY2hFVHhuQWdrWktiSmgwb0JWU0JORFdlSTROVjNITXgxQnRWeWJmcWsyaV9iTnRn?oc=5",
+     "vremya": "2026-12-12T17:56Z"
     }
    ]
   },
   {
-   "tema": "La UE sube los impuestos al tabaco: de 9 céntimos por cigarrillo a 20 para 2032 - RTVE.es",
+   "tema": "Maíllo llama a los críticos a la \"máxima cohesión\" para encarar las elecciones de mayo y promete un proceso para \"refundar\" IU después",
    "izdaniy": 1,
    "izdaniya": [
-    "RTVE"
+    "El Mundo"
    ],
-   "pervoe": "2026-12-11T11:50Z",
-   "poslednee": "2026-12-11T11:50Z",
+   "pervoe": "2026-12-12T17:51Z",
+   "poslednee": "2026-12-12T17:51Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN1JHNGtHTzV5cG1yWlpsdUFiVHNmS0xBNmNQakRYbEVSWjdhRVdoc0J3N1dFY3Z4bnR3MngzSlFKYUJsZGMyajZZLXQ0ZFV2RjdUUXRNbGo1cmtkaVI1SmRLS0o1MWxNOVFBT0JuaG5ISGUzMDJPdlZlOU90MHQzSXdScmtNVGZNVEhsS3NKNEhZYy1QZ2JQdjdFeW1hOE53R2c?oc=5"
+    "https://www.elmundo.es/espana/2026/12/12/6b1d39a0e85ecefa1d8b4577.html"
    ],
    "zametki": [
     {
-     "izd": "RTVE",
-     "zagolovok": "La UE sube los impuestos al tabaco: de 9 céntimos por cigarrillo a 20 para 2032 - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN1JHNGtHTzV5cG1yWlpsdUFiVHNmS0xBNmNQakRYbEVSWjdhRVdoc0J3N1dFY3Z4bnR3MngzSlFKYUJsZGMyajZZLXQ0ZFV2RjdUUXRNbGo1cmtkaVI1SmRLS0o1MWxNOVFBT0JuaG5ISGUzMDJPdlZlOU90MHQzSXdScmtNVGZNVEhsS3NKNEhZYy1QZ2JQdjdFeW1hOE53R2c?oc=5",
-     "vremya": "2026-12-11T11:50Z"
-    }
-   ]
-  },
-  {
-   "tema": "'El escondite' buscará a Pepón Nieto, Kira Miró, Javi de Hoyos, Vicco, Miquel Montoro y Valeria Vegas - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-11T11:40Z",
-   "poslednee": "2026-12-11T11:40Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVG9EZEdVUTFNdGhEdkFXa0htSkVTNG9mVF9XbXRPZjJWa19DcGd4Z3VNeVBNQzU0VDZBWFpoZzV6NFJhZWV4WWR4c21DQVZGMll6VjRNS2RmcHloeVNad0hTNEdzV0FsUkhra1BsZ2RUQW1nYlVwZDFqRE9ERVBLZTlfWmhMWUt1WHMyLUY1QjZsc1lzT2FMSGRkQXdnejNDN2FKcDk0UWNJYmRBMURTU2Mza2d3QlZVYzJrU1FDaTdVNGI3bU5XQ1hzZzVHTV9IY2c?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "'El escondite' buscará a Pepón Nieto, Kira Miró, Javi de Hoyos, Vicco, Miquel Montoro y Valeria Vegas - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVG9EZEdVUTFNdGhEdkFXa0htSkVTNG9mVF9XbXRPZjJWa19DcGd4Z3VNeVBNQzU0VDZBWFpoZzV6NFJhZWV4WWR4c21DQVZGMll6VjRNS2RmcHloeVNad0hTNEdzV0FsUkhra1BsZ2RUQW1nYlVwZDFqRE9ERVBLZTlfWmhMWUt1WHMyLUY1QjZsc1lzT2FMSGRkQXdnejNDN2FKcDk0UWNJYmRBMURTU2Mza2d3QlZVYzJrU1FDaTdVNGI3bU5XQ1hzZzVHTV9IY2c?oc=5",
-     "vremya": "2026-12-11T11:40Z"
-    }
-   ]
-  },
-  {
-   "tema": "Dos agujeros negros supermasivos podrían colisionar y acabar siendo un gigante cósmico",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-11T11:32Z",
-   "poslednee": "2026-12-11T11:32Z",
-   "ssylki": [
-    "https://www.20minutos.es/ciencia/dos-agujeros-negros-supermasivos-podrian-colisionar-acabar-fusionandose-un-gigante-cosmico_7072225_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Dos agujeros negros supermasivos podrían colisionar y acabar siendo un gigante cósmico",
-     "ssylka": "https://www.20minutos.es/ciencia/dos-agujeros-negros-supermasivos-podrian-colisionar-acabar-fusionandose-un-gigante-cosmico_7072225_0.html",
-     "vremya": "2026-12-11T11:32Z"
+     "izd": "El Mundo",
+     "zagolovok": "Maíllo llama a los críticos a la \"máxima cohesión\" para encarar las elecciones de mayo y promete un proceso para \"refundar\" IU después",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/12/6b1d39a0e85ecefa1d8b4577.html",
+     "vremya": "2026-12-12T17:51Z"
     }
    ]
   }
