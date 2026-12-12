@@ -1,7 +1,7 @@
 name: Будильник — запуск задач каждые 20 минут
 
 # 14.11.2026: GitHub по расписанию (cron) запускал задачи этого репозитория раз в 4–7 часов вместо 20 минут
-# (новости на сайт, Blotato, время шортсов, сторож каруселей, распознавание). Этот будильник крутится ~5 ч 50 мин,
+# (новости на сайт, Blotato, время шортсов, сторож каруселей, распознавание; с 12.12.2026 и радар срочных новостей). Этот будильник крутится ~5 ч 50 мин,
 # каждые 20 минут запускает их вручную (workflow_dispatch встроенным GITHUB_TOKEN — ключ не нужен),
 # в конце перезапускает сам себя. Расписание ниже — только запасной пуск, если цепочка оборвалась.
 # Остановить: Actions → «Будильник…» → «…» → Disable workflow (Отключить).
@@ -32,6 +32,8 @@ jobs:
             for w in novosti-sait.yml blotato-oblako.yml vremya-shortsov.yml karusel-storozh.yml raspoznat.yml perevod-ua.yml novosti-robot.yml; do
               gh workflow run "$w" --ref main && echo "$(date -u +%H:%M) запущена $w" || echo "::warning::не запустилась $w"
             done
+            # 12.12.2026: радар срочных новостей (сам пропускает ночь: vsegda=нет — проверка часа 8–22 по Мадриду)
+            gh workflow run radar-rss.yml --ref main -f vsegda=нет && echo "$(date -u +%H:%M) запущена radar-rss.yml" || echo "::warning::не запустилась radar-rss.yml"
             ost=$(( konec - $(date +%s) ))
             [ $ost -le 1200 ] && break
             sleep 1200
