@@ -29,14 +29,19 @@ jobs:
           token: ${{ secrets.RCLONE_TOKEN }}
           client_id: ${{ secrets.RCLONE_CLIENT_ID }}
           client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      # 12.12.2026: ключ отдельным шагом до ffmpeg — в 2:13 сбой репозитория Microsoft уронил ffmpeg, ключ не скачался, X/Bluesky/LinkedIn упали
+      - name: Ключ Blotato
+        run: rclone copyto "montazh:Общее/Робот/blotato_ключ.txt" key.txt
       - name: ffmpeg
-        run: which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+        run: |
+          which ffmpeg && exit 0
+          sudo rm -f /etc/apt/sources.list.d/microsoft*.list /etc/apt/sources.list.d/microsoft*.sources
+          sudo apt-get update -qq || true
+          sudo apt-get install -y -qq ffmpeg
       - name: Постановка
         env:
           M: ${{ inputs.mode }}
-        run: |
-          rclone copyto "montazh:Общее/Робот/blotato_ключ.txt" key.txt
-          python3 scripts/blotato_oblako/oblako.py "$M"
+        run: python3 scripts/blotato_oblako/oblako.py "$M"
       - name: X, Bluesky, LinkedIn
         if: always()
         env:
