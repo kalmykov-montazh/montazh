@@ -6,18 +6,14 @@ name: Сводка дня в Telegram (без Claude)
 # Нужен секрет TG_BOT_TOKEN (и по желанию TG_CHAT_ID). Журнал — robot/svodka_dnya.md.
 # Запуск при правке скрипта — только проба, без отправки.
 
+# 12.12.2026 ВЫКЛЮЧЕН (Евгений): сводка снова в Claude, задача «Сводка дня». Расписание и запуск по push убраны.
 on:
-  schedule:
-    - cron: "50 19 * * *"
   workflow_dispatch:
     inputs:
       dry:
         description: "1 — проба без отправки"
         required: false
         default: "0"
-  push:
-    branches: [main]
-    paths: [tools/svodka_dnya.py, tools/google_lenta.py, .github/workflows/svodka-dnya.yml, robot/svodka_proba.txt]
 
 permissions:
   contents: write

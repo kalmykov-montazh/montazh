@@ -1634,7 +1634,9 @@ def check_text(key, s):
                             (f" ({x.get('error', '')[:120]})" if x.get('status') == 'ошибка' else '')
                             for p, x in e['posts'].items())
             log(f"BLOTATO текст проверка — {name}: {res}")
-            tg(f"Текстовый пост «{name}»: {res}")
+            # 12.12.2026 (Евгений): в Telegram только если что-то не вышло, «вышел» — молча в журнал
+            if any(x.get('status') in ('ошибка', 'не ясно') for x in e['posts'].values()):
+                tg(f"Текстовый пост «{name}»: {res}")
         _save(s)
 
 CLOUD = QUEUE / '_blotato_облако.json'           # пишет облако (GitHub blotato-oblako.yml), компьютер только читает
