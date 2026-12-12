@@ -34,8 +34,11 @@ EDL = [[k, pt(k, s), pt(k, e)] for k, s, e in P['seg']]
 # правило 12.12.2026: каждый кусок начинается с первого слова — без кашля, вдоха, «садимся»; точные слова — K.fw.json (golosa.py)
 for i, (k, s, e) in enumerate(EDL):
     if os.path.exists(f'{k}.fw.json'):
-        fw = [w for w in json.load(open(f'{k}.fw.json')) if s - 0.1 <= w[0] < e]
-        if fw and fw[0][0] - s > 0.25:
+        fa = json.load(open(f'{k}.fw.json'))
+        if any(w[0] < s - 0.05 and w[1] > s + 0.3 for w in fa): continue   # точка начала внутри слова — распознавание сбилось, не трогаем
+        fw = [w for w in fa if s - 0.1 <= w[0] < e]
+        while fw and re.sub(r'[^а-яё]', '', fw[0][2].lower()) in ('поехали', 'включаемся', 'начали', 'мотор', 'включаю'): fw = fw[1:]   # команды перед записью
+        if fw and 0.25 < fw[0][0] - s < 6:
             print('начало', k, round(s, 2), '→', round(fw[0][0] - 0.12, 2), 'первое слово:', fw[0][2], flush=True)
             EDL[i][1] = round(fw[0][0] - 0.12, 3)
 OFF1 = []; o = 0
