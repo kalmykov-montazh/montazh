@@ -158,7 +158,7 @@ _TH_LBL = {
  "petgood": "🦴 Корм, лакомства и всё для питомца с доставкой по Испании",
  "fit2trip": "🧳 Страховка в поездку онлайн — оформляется за пару минут",
  "amigo": "📶 eSIM Amigo — интернет в поездке без роуминга",
- "talkual": "🥕 Фрукты и овощи с фермы с доставкой по Испании — Talkual",
+ "talkual": "🇬🇧 Английский онлайн с преподавателем — для взрослых в Испании",
  "vosk": "🗿 Музей восковых фигур Барселоны — билеты онлайн",
  "fallasgaid": "🔥 Гайд «Фальяс 2027 в Валенсии»: что смотреть, когда и где жить — 4,95 € до 31 января",
  "amazon": "🛒 Что купить в съёмную квартиру в Испании — подборка на Amazon (партнёрская ссылка)",
@@ -176,6 +176,7 @@ _TH_TOPIC = [
     ('(отмен|задерж)\\S*.{0,15}(рейс|вылет)|забаст\\S*.{0,40}(аэропорт|авиа|пилот|ryanair|vueling|iberia)', 'kompensaciya'),
     ('ипотек|euribor|еврибор', 'ipoteka'),
     ('растамож|украинск\\S* номер|перерегистрац|покупк\\S* (авто|машин)|купить (авто|машин)', 'rastamozhka'),
+    ('окупас|okupa|торг(и|ах|ов)\\b|аукцион|инвестор|жильц\\S* (не|без)', 'investory'),
     ('легализац|происхожден\\S* (денег|средств)|перевести деньги|перевод\\S* денег', 'legalizaciya'),
     ('внж|временн\\S* защит|арраиго|arraigo|гражданств|extranjer|миграцион|\\bnie\\b|\\btie\\b|налог|декларац|наследств|адвокат|юрист', 'yuristy'),
     ('временн\\S* защит|\\bnie\\b|\\btie\\b|прописк|empadron|переезд|приехал|украин\\S* беженц|creade', 'priehal'),
@@ -189,6 +190,7 @@ _TH_TOPIC = [
     ('ремонт\\S* (квартир|дом|жиль)|строител', 'remont'),
     ('мебел|кухн', 'mebel'),
     ('сырост|плесен|отоплен|обогрев|осушител|холодно в квартир', 'amazon'),
+    ('эмират|оаэ|дуба[йе]', 'oae'),
     ('учебн\\S* виз|студенческ\\S* виз|виз\\S* (на |для )?учеб|поступ\\S* в (вуз|университет)', 'aip'),
     ('испанск\\S* (язык|курс)|курс\\S* испанск|учить испанск|языков\\S* школ|школ\\S* испанск|\\bdele\\b', 'espanole'),
     ('испанск\\S* (язык|курс)|курс\\S* испанск|учить испанск|языков\\S* школ|\\bdele\\b', 'euroace'),
@@ -196,6 +198,7 @@ _TH_TOPIC = [
     ('монтаж|блогер|tiktok|тикток|youtube|ютуб|instagram|инстаграм|соцсет', 'montazh'),
     ('собак|кошк|питом|ветеринар|животн|\\bпс[ауо]\\b', 'petplan'),
     ('собак|кошк|питом|корм', 'petgood'),
+    ('английск', 'talkual'),
     ('страхов\\S* (в поездк|путешеств|для визы)|шенген', 'fit2trip'),
     ('страхов', 'strahovka'),
     ('рейс|самол[её]т|аэропорт|авиа|лоукост|ryanair|vueling|iberia|wizz', 'bilety'),
@@ -207,7 +210,7 @@ _TH_TOPIC = [
     ('цен[аыу]|св[её]т\\b|зарплат|пенси|меркадон|деньг|\\bевро\\b', 'ekonomika'),
     ('закон|новост|забастов', 'novosti'),
 ]
-_TH_RING = ["avto", "ipoteka", "priehal", "petplan", "bilety", "cheklist", "oteli", "rastamozhka", "arendagaid", "ekonomika", "simbye", "yuristy", "espanole", "muzei", "transfer", "vpn", "bbva", "aip", "novosti", "videogaid", "ekskursii", "fit2trip", "mebel", "bagazh", "strahovka", "priehal", "audiogid", "razbor", "ekonomika", "euroace", "talkual", "vio", "economybookings", "surfshark", "arendagaid", "remont", "airalo", "novosti", "legalizaciya", "tiqets", "kondicionery", "petgood", "espanole", "welcome", "upravlenie", "sputnik", "hidemy", "ekonomika", "videogaid", "aviaapp", "montazh", "qeeq", "esim", "vosk", "autoeurope", "amigo", "getrentacar", "novosti", "fallasgaid", "amazon", "sait"]
+_TH_RING = ["avto", "ipoteka", "priehal", "petplan", "bilety", "cheklist", "oteli", "rastamozhka", "arendagaid", "ekonomika", "simbye", "yuristy", "espanole", "muzei", "investory", "transfer", "vpn", "bbva", "aip", "novosti", "videogaid", "ekskursii", "fit2trip", "mebel", "bagazh", "strahovka", "priehal", "audiogid", "razbor", "ekonomika", "euroace", "talkual", "vio", "oae", "economybookings", "surfshark", "arendagaid", "remont", "airalo", "novosti", "legalizaciya", "tiqets", "kondicionery", "petgood", "espanole", "welcome", "upravlenie", "sputnik", "hidemy", "ekonomika", "videogaid", "aviaapp", "montazh", "qeeq", "esim", "vosk", "autoeurope", "amigo", "getrentacar", "novosti", "fallasgaid", "amazon", "sait"]
 
 # 08.12.2026 (решение Евгения): текстовые посты в Threads залетают чаще роликов — под ними только денежная реклама
 _TH_MONEY = ["yuristy", "espanole", "arendagaid", "ipoteka", "videogaid", "cheklist", "euroace", "priehal", "strahovka", "yuristy", "espanole", "aip", "legalizaciya", "videogaid"]  # 08.12.2026: + видеогайд 29 € (дважды)

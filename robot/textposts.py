@@ -744,6 +744,15 @@ def choose_groups(available, topic, day, region=None, lang='ru', ua_skip=False):
             if typ == 'испания' and re.search(UA_NAME_RE, n) and not re.search(UA_NOT_RE, n, re.I):
                 reg[n]['язык'] = 'ua'            # 14.11.2026: украинская группа — для украинских версий новостей
                 reg[n]['перерыв'] = SPAIN_MIN_COOLDOWN
+            if not re.search(r'[А-Яа-яЁёІіЇїЄєҐґ]', n):   # 11.12.2026 (решение Евгения): испано- и англоязычные группы — НЕ для русских постов
+                es = bool(re.search(r'[ñáéíóúü¿¡]|\b(en|de|los|las|para|latinos?|españ)\b', n, re.I))
+                reg[n]['статус'] = 'не для постов'
+                reg[n]['язык'] = 'es' if es else 'en'
+                reg[n]['заметка'] = ('11.12.2026: группа без кириллицы в названии — ' + ('ИСПАНОЯЗЫЧНАЯ' if es else 'АНГЛОЯЗЫЧНАЯ') +
+                                     '. Ведёт только своя задача («FB: испаноязычные группы» / «FB: англоязычные группы»). '
+                                     'Русские и украинские посты НЕ слать, из группы НЕ выходить, статус НЕ менять')
+                log(f"новая группа {reg[n]['язык'].upper()} — не для постов: {n}")
+                continue
             log(f"новая группа в тест: {n} ({reg[n]['жанр']})")
     for n, g in reg.items():
         if 'жанр' not in g:
