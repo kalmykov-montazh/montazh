@@ -31,6 +31,13 @@ def quiet(k, a, b):
 def pt(k, v): return round(quiet(k, *v), 3) if isinstance(v, list) else float(v)
 
 EDL = [[k, pt(k, s), pt(k, e)] for k, s, e in P['seg']]
+# правило 12.12.2026: каждый кусок начинается с первого слова — без кашля, вдоха, «садимся»; точные слова — K.fw.json (golosa.py)
+for i, (k, s, e) in enumerate(EDL):
+    if os.path.exists(f'{k}.fw.json'):
+        fw = [w for w in json.load(open(f'{k}.fw.json')) if s - 0.1 <= w[0] < e]
+        if fw and fw[0][0] - s > 0.25:
+            print('начало', k, round(s, 2), '→', round(fw[0][0] - 0.12, 2), 'первое слово:', fw[0][2], flush=True)
+            EDL[i][1] = round(fw[0][0] - 0.12, 3)
 OFF1 = []; o = 0
 for k, s, e in EDL: OFF1.append(o); o += e - s
 BODY1 = o; BODY = BODY1 / SP; END = P['end']['dur']; TOTAL = BODY + END
@@ -162,69 +169,72 @@ if OR == 'h':
         fs = FC[k]['f']; si = 1 if side == 'L' else 2; i0 = max(0, int((t - 0.6) * 10)); i1 = int((t + 0.6) * 10) + 1
         v = [f[si][4] for f in fs[i0:i1] if f[si] is not None and f[si][4] is not None]
         return float(np.std(v)) + 0.3 * float(np.mean(v)) if len(v) >= 4 else 0.0
+    # КТО ГОВОРИТ (правило 12.12.2026): по голосу (K.diar.json, 2 кластера на запись), какой кластер кто — по движению рта
+    DI = {k: json.load(open(f'{k}.diar.json')) for k in KEYS if os.path.exists(f'{k}.diar.json')}
+    CMAP = {}
+    for k, dd in DI.items():
+        sc = {0: [], 1: []}
+        for a_, b_, c_ in dd:
+            for t_ in np.arange(a_ + 0.2, b_, 0.5): sc[c_].append(act(k, 'R', t_) - act(k, 'L', t_))
+        m0, m1 = (float(np.mean(sc[c])) if sc[c] else 0.0 for c in (0, 1))
+        CMAP[k] = {0: 'R' if m0 > m1 else 'L', 1: 'L' if m0 > m1 else 'R'}
+        print(k, 'голоса: кластер0', CMAP[k][0], round(m0, 3), 'кластер1', CMAP[k][1], round(m1, 3),
+              'сек', [round(sum(b_ - a_ for a_, b_, c_ in dd if c_ == c)) for c in (0, 1)], flush=True)
     sp = []
     for w in WO:
-        aL, aR = act(w[3], 'L', w[4]), act(w[3], 'R', w[4])
-        sp.append('R' if aR > aL * 1.12 else 'L' if aL > aR * 1.12 else None)
-    # сгладить: большинство в окне ±3 слова, пустые — по соседям
+        k, t_ = w[3], w[4]; v = None
+        if k in DI:
+            hit = [c_ for a_, b_, c_ in DI[k] if a_ - 0.15 <= t_ <= b_ + 0.15]
+            if not hit:
+                near = min(DI[k], key=lambda r: min(abs(r[0] - t_), abs(r[1] - t_)), default=None)
+                if near and min(abs(near[0] - t_), abs(near[1] - t_)) < 0.8: hit = [near[2]]
+            if hit: v = CMAP[k][hit[0]]
+        else:
+            aL, aR = act(k, 'L', t_), act(k, 'R', t_); v = 'R' if aR > aL * 1.12 else 'L' if aL > aR * 1.12 else None
+        sp.append(v)
     lab = []
     for i in range(len(WO)):
+        if sp[i]: lab.append(sp[i]); continue
         win = [sp[j] for j in range(max(0, i - 3), min(len(WO), i + 4)) if sp[j] and WO[j][5] == WO[i][5]]
         lab.append(max(set(win), key=win.count) if win else (lab[-1] if lab else 'R'))
-    # реплики
     TURN = []
     for i, w in enumerate(WO):
         if TURN and TURN[-1][2] == lab[i] and TURN[-1][3] == w[5] and w[0] - TURN[-1][1] < 1.5: TURN[-1][1] = w[1]
         else: TURN.append([w[0], w[1], lab[i], w[5]])
-    for _ in range(2):   # короткие реплики (< 1,2 с) — к соседней
-        T2 = []
-        for t in TURN:
-            if T2 and (t[1] - t[0] < 1.2) and T2[-1][3] == t[3]: T2[-1][1] = t[1]
-            elif T2 and T2[-1][3] == t[3] and T2[-1][2] == t[2]: T2[-1][1] = t[1]
-            else: T2.append(list(t))
-        TURN = T2
     gaps = [(WO[i][1] + WO[i + 1][0]) / 2 for i in range(len(WO) - 1) if WO[i + 1][0] - WO[i][1] > 0.12 and WO[i][5] == WO[i + 1][5]]
     def snap(t, lo, hi):
         c = [g for g in gaps if lo <= g <= hi and abs(g - t) <= 1.0]
         return min(c, key=lambda g: abs(g - t)) if c else t
-    ASK = P.get('ask', 'L'); ANS = 'R' if ASK == 'L' else 'L'   # кто спрашивает (Евгений) и кто отвечает (Сергей) — по сторонам кадра
-    shots = []   # [T0, T1, вид]
-    rng2 = np.random.default_rng(7)
+    # ПЛАН КАМЕР (правило 12.12.2026): крупно только тот, кто говорит; быстрый обмен репликами — общий план, без дёрганья;
+    # долгая речь (от 6 с) — крупно говорящего, очень долгая — изредка общий план для смены; реакций слушающего нет
+    LONG = 6.0; shots = []; rng2 = np.random.default_rng(7)
     for si_ in range(len(EDL)):
         S0 = OFF[si_]; S1 = OFF[si_ + 1] if si_ + 1 < len(EDL) else BODY
-        tr = [t for t in TURN if t[3] == si_]
-        loc = []   # внутри куска
-        cur = S0
+        tr = [list(t) for t in TURN if t[3] == si_]
+        loc = []; cur = S0
         for j, (a, b, who, _) in enumerate(tr):
             a = max(a, cur); b = S1 if j == len(tr) - 1 else max(a, tr[j + 1][0])
             if b - a < 0.3: continue
-            if who == ASK:
-                if b - a < 7: loc.append([a, b, 'W'])
-                else: m = snap(a + 3.2, a + 2.4, b - 2.5); loc += [[a, m, 'W'], [m, b, ASK]]
+            if b - a < LONG: loc.append([a, b, 'W'])
             else:
-                t = a; cyc = 0
-                first = ANS if (loc and loc[-1][2] == 'W') or (not loc and si_ < HK) else 'W'
-                seq = [first]
+                t = a; kind = who
                 while t < b - 0.01:
-                    kind = seq[-1]
-                    du = rng2.uniform(4.5, 6.5) if kind == 'W' else rng2.uniform(9, 13) if kind == ANS else rng2.uniform(2.4, 3.2)
-                    e_ = b if b - (t + du) < 3.0 else snap(t + du, t + 2.2, b - 2.2)
-                    loc.append([t, e_, kind]); t = e_
-                    if kind == ANS: cyc += 1; seq.append(ASK if cyc % 3 == 0 else 'W')
-                    else: seq.append(ANS)
+                    du = rng2.uniform(14, 20) if kind == who else rng2.uniform(4, 6)
+                    e_ = b if b - (t + du) < 4.0 else snap(t + du, t + du - 1.5, min(b - 3, t + du + 1.5))
+                    loc.append([t, e_, kind]); t = e_; kind = 'W' if kind == who else who
             cur = b
         if not loc: loc = [[S0, S1, 'W']]
         loc[0][0] = S0; loc[-1][1] = S1
-        # склеить одинаковые соседние и совсем короткие
         m_ = []
         for x in loc:
-            if m_ and (m_[-1][2] == x[2] or x[1] - x[0] < 1.6): m_[-1][1] = x[1]
+            if m_ and (m_[-1][2] == x[2] or x[1] - x[0] < 2.0): m_[-1][1] = x[1]
             else: m_.append(x)
-        # на стыке кусков вид меняется обязательно (прячем склейку)
-        if shots and shots[-1][2] == m_[0][2]:
-            alt = 'W' if m_[0][2] != 'W' else (ANS if any(t[2] == ANS for t in tr) else ASK)
-            if m_[0][1] - m_[0][0] > 5: m_.insert(0, [m_[0][0], snap(m_[0][0] + 3, m_[0][0] + 2.2, m_[0][0] + 4.5), alt]); m_[1][0] = m_[0][1]
-            else: m_[0][2] = alt
+        # стык записей на общем плане прячем: первую реплику нового куска — крупно говорящего, если она от 2,5 с
+        if shots and shots[-1][2] == 'W' and m_[0][2] == 'W' and tr:
+            a0, b0, w0 = max(tr[0][0], S0), tr[0][1], tr[0][2]
+            if b0 - S0 >= 2.5:
+                e0 = snap(b0, b0 - 0.5, b0 + 0.5)
+                if m_[0][1] - e0 >= 2.0: m_[0][0] = e0; m_.insert(0, [S0, e0, w0])
         shots += m_
     # QR — на общем плане (QR внизу по центру, на столике)
     for q in QR:

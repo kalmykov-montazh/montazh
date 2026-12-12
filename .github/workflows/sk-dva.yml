@@ -128,6 +128,7 @@ jobs:
             rclone copyto "montazh:$WD/int/$K.mov" $K.mov &
             rclone copyto "montazh:$ASR/$K.words.json" $K.words.json &
             [ "$V" = 2 ] && rclone copyto "montazh:$WD/int/$K.faces.json" $K.faces.json &
+            [ "$V" = 2 ] && { rclone copyto "montazh:$WD/golosa/$K.diar.json" $K.diar.json; rclone copyto "montazh:$WD/golosa/$K.fw.json" $K.fw.json; } &
           done; wait; ls -la
       - name: Подготовка
         run: python "$D/prep.py" ${{ needs.cfg.outputs.v }} ${{ needs.cfg.outputs.probe }} 2>&1 | tee prep.log | sed 's/^/::notice::/'
