@@ -99,6 +99,7 @@ const A = {
   tiendanimal: '🐾 Корм, игрушки и лежанки для питомцев — Tiendanimal',
   // 11.12.2026: Moulinex (Tradedoubler), SAILO и Plan B Rentals (Awin)
   moulinex: '☕ Кофеварки, блендеры и аэрогрили Moulinex из официального магазина',
+  soll: '⛷ Куртки, штаны и термобельё для лыж и сноуборда — Söll',
   sailo: '⛵ Аренда лодки или яхты на день: Валенсия, Балеары и всё Средиземное море',
   planb: '🏡 Жильё в поездку: пишете даты и бюджет, а хозяева сами присылают варианты',
   audible: '🎧 Аудиокниги и подкасты Audible: слушать в дороге и учить язык',
@@ -145,6 +146,8 @@ const ROTA_KEYS = [
   'notino', 'oteli', 'trainline', 'radio', 'axa', 'preply', 'notino', 'ferryhopper', 'gocity', 'saily', 'philips', 'tiendanimal', 'ecoflow', 'audible',
   // 11.12.2026: Moulinex, SAILO, Plan B по разу за круг
   'moulinex', 'oteli', 'sailo', 'espanole', 'planb',
+  // 12.12.2026: Söll (лыжи) по разу за круг
+  'soll',
   // 10.12.2026: новые гайды, покупка и поиск квартиры по 2 раза за круг
   'pokupkagaid', 'oteli', 'poiskgaid', 'hozyaingaid', 'avto', 'ispanskiygaid', 'valenciagaid', 'pokupkagaid', 'espanole', 'poiskgaid',
 ];
@@ -160,6 +163,7 @@ const TOPIC_NEWS = [
   [/фальяс|фалья|fallas|falles|масклет|mascl/, 'fallasgaid'],
   // 10.12.2026: паромы и дом
   [/лодк|яхт|катер|парусник|морск\S* прогулк/, 'sailo'],
+  [/лыж|горнолыж|сноуборд|сьерра.невад|пирене|андорр|бакейр|baqueira|формигаль|снегопад/, 'soll'],
   [/кофевар|кофемашин|блендер|мультиварк/, 'moulinex'],
   [/паром|балеар|майорк|ибиц|менорк|форментер|марокк|танжер|сеут|мелиль/, 'paromy'],
   [/отключени\S* (свет|электрич)|без света|блэкаут|блекаут|apag[oó]n|зарядн\S* станц|пауэрбанк|павербанк|солнечн\S* панел/, 'zaryad'],
