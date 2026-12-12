@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+12.12 Пучдемон возвращается в Каталонию | https://kalmykovgroup.com/novosti/2026-12-12-puchdemon-vozvraschaetsya-v-kataloniyu-posle-9-let-v-belgii | полная
 11.12 Забастовка транспорта подтверждена | https://kalmykovgroup.com/novosti/2026-12-11-zabastovka-avtobusov-i-gruzovikov-23-i-24-dekabrya-ostaetsya | полная
 11.12 Пенсии с января 15 декабря назовут точную прибавку | https://kalmykovgroup.com/novosti/2026-12-11-pensii-s-yanvarya-15-dekabrya-nazovut-tochnuyu-pribavku-zhdu | коротко
 11.12 PP и Vox договор до 23 декабря | https://kalmykovgroup.com/novosti/2026-12-11-pp-i-vox-hotyat-dogovoritsya-do-23-dekabrya-vmeste-u-nih-184 | полная
@@ -38,4 +39,3 @@
 28.11 Casa 47 лотерея 312 квартир | https://kalmykovgroup.com/novosti/2026-11-28-gosudarstvo-razygraet-312-kvartir-arenda-ot-350-evro-dogovor | полная
 28.11 Трансфер из аэропорта скидка 5 | https://kalmykovgroup.com/novosti/2026-11-28-transfer-iz-aeroporta-kak-ne-stoyat-v-ocheredi-na-taksi-posl | полная
 28.11 Завтра выборы что взять | https://kalmykovgroup.com/novosti/2026-11-28-zavtra-vybory-chto-vzyat-s-soboy-i-skolko-chasov-dadut-na-ra | полная
-28.11 В Валенсии началось Рождество | https://kalmykovgroup.com/novosti/2026-11-28-v-kontse-noyabrya-valensiya-budto-pereklyuchaetsya-v-etu-pya | коротко
