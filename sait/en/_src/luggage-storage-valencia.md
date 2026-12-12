@@ -4,10 +4,11 @@ date: 2026-11-30
 tema: Travel
 kind: guide
 cta: storage, transfer, esim, hotels, tours
+updated: 2026-12-12
 alt_ru: kamery-hraneniya-v-valensii
 alt_es: consigna-equipaje-valencia
 ---
-The easiest way to store luggage in Valencia is a **bag storage point booked online**: a shop, café or small office near the train stations, in the Old Town or by the port that keeps your bags for roughly **€3–5 per bag per day**. You book, show the confirmation on your phone, hand over the bag and walk off hands-free. According to rail and airport guides, neither of Valencia's main train stations (Joaquín Sorolla and Nord) has official left-luggage lockers inside, and **Valencia Airport has no left-luggage office at all**. So the practical move is to pick a storage point on your route before you arrive.
+The easiest way to store luggage in Valencia is a **bag storage point booked online**, such as a shop, café or small office near the train stations, in the Old Town or by the port that keeps your bags for roughly **€3–5 per bag per day**. You book, show the confirmation on your phone, hand over the bag and walk off hands-free. According to rail and airport guides, neither of Valencia's main train stations (Joaquín Sorolla and Nord) has official left-luggage lockers inside, and **Valencia Airport has no left-luggage office at all**. So the practical move is to pick a storage point on your route before you arrive.
 
 This guide covers the situations where you need it, where to store bags near each station, the airport and the cruise terminal, what it costs, storage points versus lockers, the step-by-step process and the mistakes that cost travellers time and money. FAQ at the end.
 
@@ -15,7 +16,7 @@ This guide covers the situations where you need it, where to store bags near eac
 
 ## When you'll need luggage storage in Valencia
 
-More often than you'd think. The usual cases:
+More often than you'd think. Here are the usual cases.
 
 - **You land in the morning but check-in is at 2–3 pm.** Your hotel room or apartment isn't ready, and spending half a day in a café with a suitcase is no fun
 - **Check-out is at 11 am but your train or flight is in the evening.** You have a free afternoon, but not with a suitcase on cobblestones
@@ -28,7 +29,7 @@ More often than you'd think. The usual cases:
 
 Valencia has two main stations next to each other, and travellers mix them up all the time.
 
-**València Joaquín Sorolla** is the high-speed station: AVE, Iryo and Ouigo trains to Madrid, Barcelona and Andalusia leave from here. There are **no official left-luggage lockers inside the station**. Seat61, the rail travel guide, says so, and train operator Ouigo confirms it on its own Valencia page (June 2026). Several private locker shops and storage points are a 2–5 minute walk away, for example on Carrer de Sant Vicent Màrtir and Carrer del Mestre Sosa.
+**València Joaquín Sorolla** is the high-speed station, where AVE, Iryo and Ouigo trains to Madrid, Barcelona and Andalusia leave from here. There are **no official left-luggage lockers inside the station**. Seat61, the rail travel guide, says so, and train operator Ouigo confirms it on its own Valencia page (June 2026). Several private locker shops and storage points are a 2–5 minute walk away, for example on Carrer de Sant Vicent Màrtir and Carrer del Mestre Sosa.
 
 **València Nord** is the beautiful old station in the centre, next to Plaça de l'Ajuntament. Regional and commuter trains run from here. According to Seat61 there are no lockers on the station either. But the streets around it are full of storage points: [Radical Storage](https://kalmykovgroup.com/go/tp/radicalstorage/pXSE2KQv) alone lists several addresses near Nord at about **€3.40 per bag per day**.
 
@@ -40,7 +41,7 @@ The two stations are about a 10-minute walk apart. Check your ticket first and s
 
 No. Valencia Airport (VLC) has **no left-luggage office and no lockers** in the terminal. An airport information site (updated 13 November 2026) and Stasher's airport page both confirm it; it's a security policy, common at Spanish airports.
 
-What to do instead:
+Here is what to do instead.
 
 1. If your flight is in the evening, leave your bags in the city — near a station or near the metro line you'll take to the airport. Metro lines 3 and 5 run straight from the airport to the centre
 2. Collect your bags with time to spare. The metro from the centre takes about 25 minutes
@@ -54,9 +55,9 @@ The main bus station is at Avinguda de Menéndez Pidal 11, on the north side of 
 
 ## Valencia cruise port: where to leave your bags
 
-The cruise terminal is a long way from the centre: about **6 km**, according to the Port of Valencia. A taxi takes 15–20 minutes; city buses 4 and 95 take around 45 minutes to Torres de Serranos, according to Visit Valencia (October 2026). Neither the port nor the tourism board mentions luggage storage in the terminal.
+The cruise terminal is a long way from the centre, about **6 km**, according to the Port of Valencia. A taxi takes 15–20 minutes; city buses 4 and 95 take around 45 minutes to Torres de Serranos, according to Visit Valencia (October 2026). Neither the port nor the tourism board mentions luggage storage in the terminal.
 
-If your cruise ends in Valencia and your train or flight is later:
+If your cruise ends in Valencia and your train or flight is later, you have two good options.
 
 - **To explore the centre** — take a taxi to Valencia Nord or the Old Town and store your bags there. Everything else is walkable
 - **To spend the day at the beach** — choose a storage point near the port or the seafront. Radical Storage has locations on Avenida del Puerto and near the City of Arts and Sciences, at around **€3.40 per day**
@@ -75,19 +76,31 @@ Starting prices on each service's own website, November 2026:
 
 For comparison, a taxi across town with bags costs €10–15, and hours in cafés with luggage aren't free either. For most people €3–4 per bag pays for itself.
 
+## Left luggage near Torres de Serranos, the Miguelete, Marina de Valencia and Mestalla
+
+These four places come up most often when people search for left luggage in Valencia, and none of them has its own storage room for visitors. The answer is the same everywhere, so book a storage point in the streets around it.
+
+**Torres de Serranos and the Miguelete.** Both are in the Old Town, about 10 minutes' walk from each other. The Miguelete is the bell tower of the Cathedral, and its narrow staircase is no place for a backpack, let alone a suitcase. Storage points in El Carmen and around the Cathedral square are within 5 minutes of both. City buses 4 and 95 from the cruise port stop at Torres de Serranos, so this is also a handy drop-off after a cruise.
+
+**Marina de Valencia.** The marina sits between the port and Malvarrosa beach. Storage points on Avenida del Puerto and near the beach cover it, and the most popular ones cost around **€3.40 per day** on [Radical Storage](https://kalmykovgroup.com/go/tp/radicalstorage/pXSE2KQv). That is the easiest plan for a last afternoon by the sea before an evening train or flight.
+
+**Mestalla stadium.** On match days large bags are not allowed in, and the area around the stadium gets crowded two hours before kick-off. Drop your bags at a point in Benimaclet or near the Aragón metro stop a few hours before the match, not at the last minute, and check the club's bag rules for that game.
+
+> Search the service's map by the landmark name, not just "Valencia". Then compare opening hours: points by the beach and the stadium often keep different hours from those in the centre
+
 ## Storage point or locker: what's the difference?
 
 There are two kinds of luggage storage in Valencia.
 
-**Storage points** are local businesses — shops, cafés, travel agencies, bike rental shops. You book online, a staff member tags or photographs your bag and puts it in a locked room. Pros: any size of bag (even bikes or surfboards), a real person on site. Con: each point keeps its own hours, and many close for lunch.
+**Storage points** are local businesses such as shops, cafés, travel agencies, bike rental shops. You book online, a staff member tags or photographs your bag and puts it in a locked room. Pros: any size of bag (even bikes or surfboards), a real person on site. Con: each point keeps its own hours, and many close for lunch.
 
-**Lockers** are self-service boxes with a code. Pros: often longer opening hours, fully self-service. Cons: limited compartment size, so a large suitcase may not fit, and they usually cost more.
+**Lockers** are self-service boxes with a code. They often have longer opening hours and are fully self-service. The downside is limited compartment size, so a large suitcase may not fit, and they usually cost more.
 
 With a normal suitcase and a backpack, a storage point is cheaper and easier. If you arrive very early or leave very late, look for a locker or a point open 24 hours.
 
 ## How it works, step by step
 
-Using [Radical Storage](https://kalmykovgroup.com/go/tp/radicalstorage/pXSE2KQv), the biggest network in Valencia (100+ locations), as the example:
+Using [Radical Storage](https://kalmykovgroup.com/go/tp/radicalstorage/pXSE2KQv), the biggest network in Valencia (100+ locations), as the example.
 
 1. Open the Valencia map on the website or app and pick a point near your station, accommodation or wherever you'll finish the day
 2. Check the **opening hours**, reviews and entrance photos. These matter more than the price
@@ -96,7 +109,7 @@ Using [Radical Storage](https://kalmykovgroup.com/go/tp/radicalstorage/pXSE2KQv)
 5. Show the confirmation at the location and hand over your bags
 6. Pick them up any time while the location is open, with the same confirmation
 
-Service terms as of November 2026: free cancellation before your drop-off time, no size or weight limits, each bag covered up to **€10,000** against damage, theft or loss, 24/7 customer support, and you can edit the booking until drop-off.
+Service terms as of November 2026 include free cancellation before your drop-off time, no size or weight limits, each bag covered up to **€10,000** against damage, theft or loss, 24/7 customer support, and you can edit the booking until drop-off.
 
 > Being 10–15 minutes late is usually fine. Turning up after closing is not: the location may charge extra or simply be closed until the morning. If your timing is uncertain, choose the flexible hours option when you book
 
@@ -113,7 +126,7 @@ Service terms as of November 2026: free cancellation before your drop-off time, 
 
 During festivals the city fills up. At **Las Fallas** (main days **15–19 March**) the centre is closed to traffic, streets are packed and public transport runs a special timetable — see our [Las Fallas 2027 guide](/en/guides/las-fallas-valencia-2027). Over **Christmas and New Year** storage points near the stations and in the Old Town fill up too — more in [Christmas in Valencia](/en/guides/christmas-in-valencia-2026).
 
-What to do:
+A few things help.
 
 - book storage a day or two ahead, not on the spot
 - pick a point **on the way to your station or airport**, not in the middle of the celebrations
@@ -131,11 +144,15 @@ What to do:
 
 ## Making the most of a day without bags
 
-Once your bags are stored, a free afternoon in Valencia is easy to fill: the Old Town on foot, the Turia gardens, the beach, or a short tour. A boat ride and paella in the Albufera fits perfectly into half a day — see [Albufera boat trip and paella from Valencia](/en/guides/albufera-boat-trip-and-paella-from-valencia), or browse tours with free cancellation on [GetYourGuide](https://kalmykovgroup.com/go/tp/getyourguide/NcNMhyj4). Travelling on by train? Compare routes in [Valencia–Madrid–Barcelona by train, bus or car](/en/guides/valencia-madrid-barcelona-train-bus-car).
+Once your bags are stored, a free afternoon in Valencia is easy to fill with the Old Town on foot, the Turia gardens, the beach, or a short tour. A boat ride and paella in the Albufera fits perfectly into half a day — see [Albufera boat trip and paella from Valencia](/en/guides/albufera-boat-trip-and-paella-from-valencia), or browse tours with free cancellation on [GetYourGuide](https://kalmykovgroup.com/go/tp/getyourguide/NcNMhyj4). Travelling on by train? Compare routes in [Valencia–Madrid–Barcelona by train, bus or car](/en/guides/valencia-madrid-barcelona-train-bus-car).
 
 ## FAQ
 
-### Is there left luggage at Valencia Joaquín Sorolla station?
+### Is there left luggage in Valencia?
+
+Yes, but mostly through private storage points and lockers booked online, from about €3–5 per bag per day. The train stations and the airport have no official left-luggage office for visitors.
+
+### Is there luggage storage at Valencia Joaquín Sorolla station?
 
 There are no official left-luggage lockers inside the station. Private lockers and storage points are a 2–5 minute walk away and can be booked online.
 
@@ -149,7 +166,7 @@ Usually €3–5 per bag per day. The cheapest points start around €1.50–1.6
 
 ### Is it safe to leave bags in a shop or café?
 
-Major networks check their partners, bags are kept in a locked room, and they come with cover — Radical Storage guarantees each bag up to €10,000. Keep passports and valuables with you anyway.
+Major networks check their partners, bags are kept in a locked room, and they come with cover, and Radical Storage guarantees each bag up to €10,000. Keep passports and valuables with you anyway.
 
 ### Can I store luggage for several days?
 
@@ -163,4 +180,4 @@ Small delays are normally fine. If you arrive after closing, you'll only get you
 
 The cruise terminal has no luggage storage. Take a taxi to Valencia Nord or the Old Town and store your bags there, or pick a point near the port if you're heading to the beach.
 
-Some links in this guide are affiliate links: if you book through them, we may earn a commission at no extra cost to you
+Some links in this guide are affiliate links. If you book through them, we may earn a commission at no extra cost to you
