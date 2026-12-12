@@ -3,11 +3,10 @@
  "v": "1",
  "keys": "",
  "probe": "0",
- "n": 20,
+ "n": 21,
  "cmd": [
-  "set -e",
-  "rclone move \"montazh:Брокер/На проверке/Лонг Жизнь в Валенсии 2027\" \"montazh:Брокер/Опубликованные/Лонги/Декабрь 2026/Лонг Жизнь в Валенсии 2027\" --delete-empty-src-dirs",
-  "rclone rmdir \"montazh:Брокер/На проверке/Лонг Жизнь в Валенсии 2027\" 2>/dev/null || true",
-  "rclone lsf \"montazh:Брокер/Опубликованные/Лонги/Декабрь 2026/Лонг Жизнь в Валенсии 2027\""
+  "S=\"montazh:Брокер/К публикации\"",
+  "echo \"ПАПКИ:\"; rclone lsf \"$S\" --dirs-only | grep -v \"^_\" | tr \"\\n\" \"|\"; echo",
+  "rclone copyto \"$S/_задания/_план.json\" plan.json; python3 -c \"import json,datetime;P=json.load(open('plan.json'));R=[(v.get('fb',v.get('дата','')) if isinstance(v,dict) else str(v), k) for k,v in (P.items() if isinstance(P,dict) else enumerate(P))];print('ПЛАН',len(R));[print(str(x)[:160]) for x in R[-24:]]\" | tr \"\\n\" \"|\""
  ]
 }
