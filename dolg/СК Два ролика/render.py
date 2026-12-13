@@ -41,17 +41,26 @@ def view(f, k, T):
     """интервью: вырезать план из 4K-полосы и привести к 1920×1080"""
     fh, fw = f.shape[:2]
     a, b, v = cam_at(T); u = (T - a) / max(0.5, b - a)
-    if v == 'W' or D['anch'].get(k, {}).get(v) is None:
+    an = D['anch'].get(k, {})
+    side = v[0] if v[0] in 'LR' else None
+    if v == 'WZ' and an.get('L') and an.get('R'):   # общий ближе (13.12.2026): оба в кадре, чуть крупнее
+        z = 1.16 + 0.03 * u; cw = fw / z; ch = cw * 9 / 16
+        mx = (an['L'][0] + an['L'][2] / 2 + an['R'][0] + an['R'][2] / 2) / 2
+        x0 = min(max(0, mx - cw / 2), fw - cw); y0 = (fh - ch) * 0.40
+    elif v in ('W', 'WZ') or side is None or an.get(side) is None:
         z = 1.0 + 0.035 * u; cw = fw / z; ch = cw * 9 / 16; x0 = (fw - cw) / 2; y0 = (fh - ch) * 0.45
+    elif v in ('LM', 'RM'):   # средний (13.12.2026): говорящий целиком и то, что он показывает рядом
+        z = 1.32 + 0.03 * u; cw = fw / z; ch = cw * 9 / 16
+        x0 = 0 if side == 'L' else fw - cw; y0 = (fh - ch) * 0.5
     else:
-        x, y, w, h = D['anch'][k][v]; z = 1.58 + 0.06 * u
+        x, y, w, h = an[side]; z = (1.58 if len(v) == 1 else 1.95) + 0.06 * u
         cw = fw / z; ch = cw * 9 / 16
-        cx = x + w / 2 + (0.11 * cw if v == 'L' else -0.11 * cw)
+        cx = x + w / 2 + (0.11 * cw if side == 'L' else -0.11 * cw)
         x0 = cx - cw / 2; y0 = y - 0.35 * h - 0.10 * ch
         x0 = min(max(0, x0), fw - cw); y0 = min(max(0, y0), fh - ch)
     M = np.float32([[W / cw, 0, -x0 * W / cw], [0, H / ch, -y0 * H / ch]])
-    o = cv2.warpAffine(f, M, (W, H), flags=cv2.INTER_CUBIC if v != 'W' else cv2.INTER_AREA)
-    if v != 'W':
+    o = cv2.warpAffine(f, M, (W, H), flags=cv2.INTER_CUBIC if v not in ('W', 'WZ') else cv2.INTER_AREA)
+    if v not in ('W', 'WZ'):
         bl = cv2.GaussianBlur(o, (0, 0), 1.2); o = cv2.addWeighted(o, 1.35, bl, -0.35, 0)
     return o
 enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
