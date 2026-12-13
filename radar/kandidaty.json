@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-13T17:48Z",
+ "obnovleno": "2026-12-13T18:08Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 10 свежих",
-  "RTVE: 2 подходящих из 71 свежих",
-  "El País: 0 подходящих из 4 свежих",
-  "El Mundo: 1 подходящих из 3 свежих",
-  "20minutos: 1 подходящих из 18 свежих",
+  "EFE: 1 подходящих из 11 свежих",
+  "RTVE: 0 подходящих из 48 свежих",
+  "El País: 0 подходящих из 3 свежих",
+  "El Mundo: 1 подходящих из 4 свежих",
+  "20minutos: 1 подходящих из 20 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -173,26 +173,6 @@
      "zagolovok": "Qué es 'Dunkelflaute', el fenómeno meteorológico que dispara el precio de la luz y pone en alerta a Europa",
      "ssylka": "https://www.20minutos.es/nacional/que-es-dunkelflaute-fenomeno-meteorologico-dispara-precio-luz-pone-alerta-europa_7072797_0.html",
      "vremya": "2026-12-13T15:30Z"
-    }
-   ]
-  },
-  {
-   "tema": "PP y Vox intensifican las negociaciones para cerrar los primeros acuerdos de Gobierno esta semana",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-13T11:57Z",
-   "poslednee": "2026-12-13T11:57Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/pp-vox-intensifican-las-negociaciones-para-cerrar-los-primeros-acuerdos-gobierno-esta-semana_7072791_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "PP y Vox intensifican las negociaciones para cerrar los primeros acuerdos de Gobierno esta semana",
-     "ssylka": "https://www.20minutos.es/nacional/pp-vox-intensifican-las-negociaciones-para-cerrar-los-primeros-acuerdos-gobierno-esta-semana_7072791_0.html",
-     "vremya": "2026-12-13T11:57Z"
     }
    ]
   }
