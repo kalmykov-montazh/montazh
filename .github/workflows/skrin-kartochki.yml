@@ -41,7 +41,7 @@ jobs:
                   m = b.new_page(viewport={"width": 430, "height": 932}, device_scale_factor=2)
                   m.goto(f"https://kalmykovgroup.com{forma}?skrin=1", wait_until="load", timeout=90000)
                   m.wait_for_timeout(2000)
-                  m.evaluate("()=>{['kgck','naverh'].forEach(i=>{var c=document.getElementById(i);if(c)c.remove()})}")
+                  m.evaluate("()=>{['kgck','naverh'].forEach(i=>{var c=document.getElementById(i);if(c)c.remove()});document.querySelectorAll('header,.kg-top,.kg-bot,nav').forEach(e=>e.remove());var st=document.createElement('style');st.textContent='*{position:static!important}';document.head.appendChild(st)}")
                   m.fill('#nm', 'Ольга'); m.fill('#tl', '612 345 678')
                   m.click('#how button[data-v="WhatsApp"]')
                   m.click('#svc button >> nth=1'); m.click('#svc button >> nth=2')
