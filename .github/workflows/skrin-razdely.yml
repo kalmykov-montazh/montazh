@@ -1,0 +1,53 @@
+name: "Скрины разделов главной: сервисы поездок и магазины (для окошек в роликах)"
+# 13.12.2026: hf/sait_skriny/razd_<ключ>.png — блок «Все сервисы для поездки» с открытым разделом,
+# razd_poezdki_vse.png — все разделы поездок без раскрытия, razd_magaziny.png — «Все магазины по разделам»
+on:
+  workflow_dispatch:
+    inputs:
+      shirina: {description: "ширина окна", required: false, default: "640"}
+permissions:
+  contents: write
+jobs:
+  skrin:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Playwright
+        run: |
+          pip install playwright==1.48.0
+          timeout 600 python -m playwright install --with-deps chromium
+      - name: Скрины
+        env: {SH: "${{ inputs.shirina }}"}
+        run: |
+          python - <<'PY'
+          import os
+          from playwright.sync_api import sync_playwright
+          w = int(os.environ.get("SH") or 640)
+          with sync_playwright() as p:
+              b = p.chromium.launch()
+              pg = b.new_page(viewport={"width": w, "height": 1400}, device_scale_factor=2)
+              pg.goto("https://kalmykovgroup.com/?skrin=1", wait_until="load", timeout=90000)
+              pg.wait_for_timeout(2500)
+              pg.evaluate("()=>{['kgck','naverh'].forEach(i=>{var c=document.getElementById(i);if(c)c.remove()})}")
+              for bid, imya in (("rzv-poezdki", "razd_poezdki_vse"), ("rzv-pokupki", "razd_magaziny")):
+                  el = pg.locator("#" + bid); el.scroll_into_view_if_needed(); pg.wait_for_timeout(800)
+                  el.screenshot(path=f"hf/sait_skriny/{imya}.png"); print("ok", imya)
+              el = pg.locator("#rzv-poezdki")
+              keys = pg.eval_on_selector_all("#rzv-poezdki .rzv-bar button[data-k]", "bs=>bs.map(b=>b.dataset.k).filter(k=>k!='all')")
+              for k in keys:
+                  pg.click(f'#rzv-poezdki .rzv-bar button[data-k="{k}"]'); pg.wait_for_timeout(1500)
+                  el.scroll_into_view_if_needed(); pg.wait_for_timeout(500)
+                  el.screenshot(path=f"hf/sait_skriny/razd_{k}.png"); print("ok", k)
+                  pg.click(f'#rzv-poezdki .rzv-bar button[data-k="{k}"]'); pg.wait_for_timeout(500)
+              b.close()
+          PY
+          ls -la hf/sait_skriny/ | grep razd_
+      - name: Коммит
+        run: |
+          git config user.name "bot"; git config user.email "bot@users.noreply.github.com"
+          git add hf/sait_skriny/
+          git commit -m "Скрины разделов главной для окошек [skip ci]" || echo "без изменений"
+          git pull --rebase -q && git push
