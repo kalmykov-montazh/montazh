@@ -187,10 +187,11 @@ PROMOS = [
         'ru': ('AliExpress', 'До −70% на первый заказ', 'Скидка для тех, кто ещё не покупал на AliExpress', 'Получить'),
         'en': ('AliExpress', 'Up to −70% on your first order', 'For customers who have never ordered on AliExpress', 'Get it'),
         'es': ('AliExpress', 'Hasta −70 % en tu primer pedido', 'Para quien aún no ha comprado en AliExpress', 'Obtener')}),
-    ('simbye', 'kp-esim', 'photo-1512941937669-90a1b58e7e9c', '', {
-        'ru': ('eSIM <i>для поездок</i>', '−15% по промокоду <span class="kp-code">KALMYKOV</span>', 'Интернет в 190+ странах без роуминга', 'Купить'),
-        'en': ('eSIM <i>for travel</i>', '−15% with code <span class="kp-code">KALMYKOV</span>', 'Data in 190+ countries without roaming', 'Buy'),
-        'es': ('eSIM <i>para viajar</i>', '−15 % con el código <span class="kp-code">KALMYKOV</span>', 'Internet en más de 190 países sin roaming', 'Comprar')}),
+    # 13.12.2026 (Евгений): eSIM на главной хватает в «Поездках», здесь — маячок V-16 (обязателен в машине с 2026)
+    ('v16', 'kp-esim', 'photo-1494976388531-d1058494cdd8', '', {
+        'ru': ('Для машины <i>· Amazon</i>', 'Маячок V-16 вместо треугольников', 'С 2026 года в машине нужен подключённый маячок V-16', 'Выбрать'),
+        'en': ('For the car <i>· Amazon</i>', 'V16 warning light instead of triangles', 'A connected V16 light is required in Spain since 2026', 'Choose'),
+        'es': ('Para el coche <i>· Amazon</i>', 'Baliza V16 en lugar de triángulos', 'Desde 2026 la baliza V16 conectada es obligatoria', 'Elegir')}),
 ]
 TICK_LABEL = {'ru': 'Скидки сейчас', 'en': 'Deals now', 'es': 'Ofertas ahora'}
 
