@@ -9,6 +9,9 @@ export const GUIDES = {
   chekua:   { slug: 'chek-list-arenda-ua', title: 'Чек-лист: 10 пунктів перевірити до підпису договору оренди', rent: true, nopage: true, ua: true, hidden: true },
   shtrafy:  { slug: 'shtrafy-v-ispanii', title: 'Штрафы в Испании: 15 самых частых для приезжих', rent: false },
   vnzh:     { slug: 'vnzh-posle-vremennoy-zashchity', title: 'Временная защита → ВНЖ на 4 года', rent: false },
+  // 13.12.2026 (Евгений): главный упор — модификация защиты в ВНЖ, шпаргалка греет к юристам
+  oshibki:  { slug: 'oshibki-perehod-s-zashchity-na-vnzh', title: 'Переход с защиты на ВНЖ: 5 ошибок, на которых теряют месяцы', rent: false, btn: '⚠️ Защита → ВНЖ: 5 ошибок при переходе' },
+  oshibkiua: { slug: 'oshibki-perehod-s-zashchity-na-vnzh-ua', title: 'Перехід із захисту на ВНЖ: 5 помилок, на яких втрачають місяці', rent: false, nopage: true, ua: true, hidden: true },
   lovushki: { slug: 'lovushki-arendy-v-ispanii', title: 'Аренда в Испании: 17 ловушек и мошенничеств', rent: true },
   otkazy:   { slug: 'pochemu-slozhno-snyat-kvartiru-v-ispanii', title: 'Как снять квартиру в Испании: 7 причин отказов', rent: true },
   klimat:   { slug: 'gde-zhit-v-ispanii-klimat-i-arenda', title: 'Где жить в Испании: климат и аренда по регионам', rent: true },
@@ -16,7 +19,7 @@ export const GUIDES = {
 };
 const SITE = 'https://kalmykovgroup.com';
 // Прогрев (решение Евгения 18.11.2026): сразу после PDF — следующая шпаргалка по теме первой кнопкой
-export const NEXT = { chek: 'lovushki', lovushki: 'chek', otkazy: 'chek', klimat: 'otkazy', shtrafy: 'vnzh', vnzh: 'shtrafy' };
+export const NEXT = { chek: 'lovushki', lovushki: 'chek', otkazy: 'chek', klimat: 'otkazy', shtrafy: 'vnzh', vnzh: 'oshibki', oshibki: 'vnzh' };
 
 // 10.12.2026 (решение Евгения): меню короткое — 3 бесплатные шпаргалки и 2 платных гайда, чередуются по дням и людям; остальное за кнопками «Все…»
 const FREE_ROWS = Object.entries(GUIDES).filter(([k, g]) => !g.hidden).map(([k, g]) => [{ text: g.btn || g.title, callback_data: 'g:' + k }]);

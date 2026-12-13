@@ -142,6 +142,7 @@ ICONS['priehal'] = ICONS['arendagaid'] = ICONS['videogaid'] = f'<svg viewBox="0 
 ICONS['pokupkagaid'] = ICONS['poiskgaid'] = ICONS['hozyaingaid'] = ICONS['ispanskiygaid'] = ICONS['valenciagaid'] = ICONS['priehal']
 ICONS['paromy'] = ICONS['transfer']
 ICONS['lampy'] = ICONS['tekstil'] = ICONS['priehal']
+ICONS['oshibki'] = ICONS['priehal']
 
 # какие плашки крутим (ключ /go/<ключ>, надпись)
 PROMOS = [
@@ -152,6 +153,8 @@ PROMOS = [
     ('esim', 'Интернет в поездке без роуминга'),
     ('bagazh', 'Оставить багаж в городе на пару часов'),
     ('kompensaciya', 'Задержали рейс — проверьте компенсацию'),
+    # 13.12.2026 (Евгений): модификация защиты в ВНЖ — главный упор
+    ('oshibki', 'Защита → ВНЖ: 5 ошибок при переходе (бесплатно)'),
     ('priehal', 'Гайд «Приехал в Испанию»: всё по шагам'),
     ('arendagaid', 'Гайд «Аренда жилья в Испании»'),
     ('pokupkagaid', 'Гайд «Покупка жилья в Испании 2027»'),
