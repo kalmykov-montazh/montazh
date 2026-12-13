@@ -92,7 +92,7 @@ UA_LINKS = {'/polezno/arenda-kvartiry-v-ispanii-polnyy-gayd': ('/polezno/ua/aren
             '/yuristy/?src=statya': ('/yuristy/ua?src=statya', 'Перевірені юристи', 'ВНЖ, документи, податки, житло'),
             '/ipoteka/?src=statya': ('/ipoteka/ua?src=statya', 'Іпотека в Іспанії', 'Іпотечний брокер підбере банк'),
             '/gaidy/gde-zhit-v-ispanii-klimat-i-arenda': (None, 'Де жити в Іспанії', 'Клімат і ціни по містах'),
-            '/gaidy/vnzh-posle-vremennoy-zashchity': (None, 'ВНЖ після тимчасового захисту', 'Гайд: які є варіанти'),
+            '/gaidy/vnzh-posle-vremennoy-zashchity': ('/gaidy/vnzh-posle-vremennoy-zashchity-ua', 'ВНЖ після тимчасового захисту', 'Гайд: які є варіанти'),
             '/shkoly/?src=statya': (None, 'Мовні школи у Валенсії', 'Навчання, студентська віза, іспити'),
             '/poezdki/': (None, 'Сервіси для поїздок', 'Квитки, авто, готелі, трансфери'),
             '/polezno/arenda-avto-v-ispanii-bez-kreditnoy-karty': (None, 'Оренда авто без кредитної картки', 'Як взяти машину в Іспанії'),

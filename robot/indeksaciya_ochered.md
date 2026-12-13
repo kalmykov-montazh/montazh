@@ -21,3 +21,5 @@
 2026-12-13 | https://kalmykovgroup.com/en/guides/2026-12-01-barcelona-airport-security-strike-3-december-7-january | 
 2026-12-13 | https://kalmykovgroup.com/es/guias/2026-12-01-huelga-seguridad-aeropuerto-barcelona-el-prat-navidad | 
 2026-12-13 | https://kalmykovgroup.com/en/guides/three-kings-day-gifts-spain | 
+2026-12-13 | https://kalmykovgroup.com/gaidy/vnzh-posle-vremennoy-zashchity-ua | 
+2026-12-13 | https://kalmykovgroup.com/gaidy/vnzh-posle-vremennoy-zashchity | 
