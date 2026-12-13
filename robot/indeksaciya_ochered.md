@@ -6,7 +6,7 @@
 (пусто)
 
 ## Закрыто без запроса
-- 13.12.2026: /en/travel/, /es/viajes/, /polezno/, /yuristy/ — квоту на сегодня уже израсходовали другие задачи. Все четыре уже есть в индексе Google и стоят в карте сайта, Google перечитает их сам. Отдельно не повторяем
+- 13.12.2026: /en/travel/, /es/viajes/, /polezno/, /yuristy/ — квоту на сегодня уже израсходовали другие задачи. /en/travel/ проверен — уже в индексе Google; все четыре стоят в карте сайта, Google перечитает их сам. Отдельно не повторяем
 
 ## Сделано
 - 12.12.2026: /en/mortgage/, /es/hipoteca/, /strahovka/, /en/insurance/, /es/seguros/, /shkoly/, /en/schools/, /es/escuelas/, /pokupki/, /en/shopping/, /es/compras/, /poezdki/ (квота кончилась на /en/travel/)
