@@ -31,7 +31,9 @@ jobs:
               pg = b.new_page(viewport={"width": w, "height": 1400}, device_scale_factor=2)
               pg.goto("https://kalmykovgroup.com/?skrin=1", wait_until="load", timeout=90000)
               pg.wait_for_timeout(2500)
-              pg.evaluate("()=>{['kgck','naverh'].forEach(i=>{var c=document.getElementById(i);if(c)c.remove()})}")
+              pg.evaluate("""()=>{['kgck','naverh'].forEach(i=>{var c=document.getElementById(i);if(c)c.remove()});
+                document.querySelectorAll('body *').forEach(e=>{var p=getComputedStyle(e).position;if(p==='fixed'||p==='sticky')e.style.display='none'});
+                var st=document.createElement('style');st.id='skr';st.textContent='.rzv-bar{flex-wrap:wrap!important;overflow:visible!important}.rzv-n{display:none!important}';document.head.appendChild(st)}""")
               for bid, imya in (("rzv-poezdki", "razd_poezdki_vse"), ("rzv-pokupki", "razd_magaziny")):
                   el = pg.locator("#" + bid); el.scroll_into_view_if_needed(); pg.wait_for_timeout(800)
                   el.screenshot(path=f"hf/sait_skriny/{imya}.png"); print("ok", imya)
@@ -39,9 +41,12 @@ jobs:
               keys = pg.eval_on_selector_all("#rzv-poezdki .rzv-bar button[data-k]", "bs=>bs.map(b=>b.dataset.k).filter(k=>k!='all')")
               for k in keys:
                   pg.click(f'#rzv-poezdki .rzv-bar button[data-k="{k}"]'); pg.wait_for_timeout(1500)
+                  pg.evaluate("""()=>{var b=document.getElementById('rzv-poezdki');b.querySelectorAll('.rzv-bar button').forEach(x=>{x.style.display=x.classList.contains('on')?'':'none'});
+                    var n=0;b.querySelectorAll('.rzv-it').forEach(c=>{c.style.display='';if(!c.hidden){n++;if(n>3)c.style.display='none'}})}""")
                   el.scroll_into_view_if_needed(); pg.wait_for_timeout(500)
                   el.screenshot(path=f"hf/sait_skriny/razd_{k}.png"); print("ok", k)
                   pg.click(f'#rzv-poezdki .rzv-bar button[data-k="{k}"]'); pg.wait_for_timeout(500)
+                  pg.evaluate("()=>document.querySelectorAll('#rzv-poezdki .rzv-bar button').forEach(x=>x.style.display='')")
               b.close()
           PY
           ls -la hf/sait_skriny/ | grep razd_
