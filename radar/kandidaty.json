@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-13T18:08Z",
+ "obnovleno": "2026-12-13T18:28Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 11 свежих",
-  "RTVE: 0 подходящих из 48 свежих",
-  "El País: 0 подходящих из 3 свежих",
+  "EFE: 1 подходящих из 12 свежих",
+  "RTVE: 0 подходящих из 49 свежих",
+  "El País: 0 подходящих из 5 свежих",
   "El Mundo: 1 подходящих из 4 свежих",
-  "20minutos: 1 подходящих из 20 свежих",
-  "Europa Press: 0 подходящих из 1 свежих",
+  "20minutos: 2 подходящих из 21 свежих",
+  "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -55,37 +55,22 @@
    ]
   },
   {
-   "tema": "El nuevo Gobierno de Israel anuncia que volverá a tener embajador en Madrid",
-   "izdaniy": 2,
+   "tema": "Ruslan, el soldado ucraniano que perdió en la guerra los brazos y las piernas y ahora es piloto de drones",
+   "izdaniy": 1,
    "izdaniya": [
-    "El País",
-    "Europa Press"
+    "20minutos"
    ],
-   "pervoe": "2026-12-13T12:25Z",
-   "poslednee": "2026-12-13T13:04Z",
+   "pervoe": "2026-12-13T17:54Z",
+   "poslednee": "2026-12-13T17:54Z",
    "ssylki": [
-    "https://www.europapress.es/internacional/noticia-nuevo-gobierno-israeli-anuncia-regreso-representacion-diplomatica-espana-20261213132507.html",
-    "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
-    "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html"
+    "https://www.20minutos.es/internacional/ruslan-knysh-soldado-ucraniano-perdio-guerra-brazos-piernas-ahora-piloto-drones-usando-barbilla_7072875_0.html"
    ],
    "zametki": [
     {
-     "izd": "Europa Press",
-     "zagolovok": "El nuevo Gobierno israelí anuncia el regreso de la representación diplomática a España",
-     "ssylka": "https://www.europapress.es/internacional/noticia-nuevo-gobierno-israeli-anuncia-regreso-representacion-diplomatica-espana-20261213132507.html",
-     "vremya": "2026-12-13T12:25Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El nuevo Gobierno de Israel anuncia el regreso de su embajador a España",
-     "ssylka": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
-     "vremya": "2026-12-13T12:55Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El nuevo Gobierno de Israel anuncia que volverá a tener embajador en Madrid",
-     "ssylka": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
-     "vremya": "2026-12-13T13:04Z"
+     "izd": "20minutos",
+     "zagolovok": "Ruslan, el soldado ucraniano que perdió en la guerra los brazos y las piernas y ahora es piloto de drones",
+     "ssylka": "https://www.20minutos.es/internacional/ruslan-knysh-soldado-ucraniano-perdio-guerra-brazos-piernas-ahora-piloto-drones-usando-barbilla_7072875_0.html",
+     "vremya": "2026-12-13T17:54Z"
     }
    ]
   },
@@ -173,6 +158,33 @@
      "zagolovok": "Qué es 'Dunkelflaute', el fenómeno meteorológico que dispara el precio de la luz y pone en alerta a Europa",
      "ssylka": "https://www.20minutos.es/nacional/que-es-dunkelflaute-fenomeno-meteorologico-dispara-precio-luz-pone-alerta-europa_7072797_0.html",
      "vremya": "2026-12-13T15:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "El nuevo Gobierno de Israel anuncia que volverá a tener embajador en Madrid",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-13T12:55Z",
+   "poslednee": "2026-12-13T13:04Z",
+   "ssylki": [
+    "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
+    "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El nuevo Gobierno de Israel anuncia el regreso de su embajador a España",
+     "ssylka": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
+     "vremya": "2026-12-13T12:55Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El nuevo Gobierno de Israel anuncia que volverá a tener embajador en Madrid",
+     "ssylka": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
+     "vremya": "2026-12-13T13:04Z"
     }
    ]
   }
