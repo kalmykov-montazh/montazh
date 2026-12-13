@@ -960,3 +960,4 @@ a.kgst-c:hover{transform:translateY(-2px);box-shadow:var(--sh-2)}
 @media (max-width:1279px){.hub-g.g3{grid-template-columns:repeat(2,minmax(0,1fr))}.hub-g.g3>.hp:first-child{grid-column:1/-1}.kghf{grid-template-columns:repeat(2,minmax(0,1fr))}.kghf label.c,.kghf label:nth-of-type(4),.kghf button{grid-column:1/-1}}
 @media (max-width:999px){.hub-g.g3{grid-template-columns:1fr}.kgh{padding:16px}.kgh-top{margin-bottom:12px}.kgh-soon{display:none}.kgh-t{font-size:18px}}
 @media (max-width:560px){.kghf{grid-template-columns:1fr 1fr;gap:8px}.kghf input,.kghf select,.kghf button{height:46px}.kgst{padding:14px}.kgst-g{grid-template-columns:1fr}.kgst-ph{height:130px}}
+section.trip[aria-labelledby=h-trip]>.kgst{order:2}
