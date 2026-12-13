@@ -1,14 +1,55 @@
 {
- "obnovleno": "2026-12-13T07:01Z",
+ "obnovleno": "2026-12-13T07:22Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 7 свежих",
-  "RTVE: 0 подходящих из 24 свежих",
-  "El País: 0 подходящих из 5 свежих",
-  "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 0 подходящих из 2 свежих",
+  "EFE: 0 подходящих из 6 свежих",
+  "RTVE: 0 подходящих из 33 свежих",
+  "El País: 0 подходящих из 4 свежих",
+  "El Mundo: 0 подходящих из 3 свежих",
+  "20minutos: 4 подходящих из 19 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
- "temy": []
+ "temy": [
+  {
+   "tema": "La pugna entre la derecha europea irrumpe en las negociaciones del PP y Vox para formar Gobierno",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-13T06:59Z",
+   "poslednee": "2026-12-13T06:59Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/pugna-entre-derecha-europea-irrumpe-las-negociaciones-pp-vox-para-formar-gobierno_7071944_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La pugna entre la derecha europea irrumpe en las negociaciones del PP y Vox para formar Gobierno",
+     "ssylka": "https://www.20minutos.es/nacional/pugna-entre-derecha-europea-irrumpe-las-negociaciones-pp-vox-para-formar-gobierno_7071944_0.html",
+     "vremya": "2026-12-13T06:59Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Policía cree que la crisis de Ceuta pudo ser una jugada de parte del Gobierno marroquí en la \"pugna\" por la sucesión de Mohamed VI",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-13T06:56Z",
+   "poslednee": "2026-12-13T06:56Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/policia-cree-que-crisis-ceuta-pudo-ser-una-jugada-parte-gobierno-marroqui-pugna-por-sucesion-mohamed-vi_7071893_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La Policía cree que la crisis de Ceuta pudo ser una jugada de parte del Gobierno marroquí en la \"pugna\" por la sucesión de Mohamed VI",
+     "ssylka": "https://www.20minutos.es/nacional/policia-cree-que-crisis-ceuta-pudo-ser-una-jugada-parte-gobierno-marroqui-pugna-por-sucesion-mohamed-vi_7071893_0.html",
+     "vremya": "2026-12-13T06:56Z"
+    }
+   ]
+  }
+ ]
 }
