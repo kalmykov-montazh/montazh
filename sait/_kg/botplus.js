@@ -25,13 +25,14 @@ const P = {
   bbva:    { text: '💳 Счёт BBVA с бонусом до 450 €', url: SITE + '/go/bbva?src=bot' },
   avto:    { text: '🚗 Аренда авто без депозита', url: SITE + '/go/avto?src=bot' },
   esim:    { text: '📶 Интернет в поездке (eSIM)', url: SITE + '/go/simbye?src=bot' },
+  priehal: { text: '📗 Гайд «Приехал в Испанию»: защита, TIE, банк по шагам', url: SITE + '/go/priehal?src=bot' }, // 13.12.2026 под шпаргалкой ошибок вместо BBVA
   realty:  { text: '🏘 Квартиры: аренда и продажа', url: 'https://t.me/kalmykov_realty' },
 };
 
 // Какие партнёры под какой шпаргалкой
 const BY_GUIDE = {
   chek: ['razbor', 'realty'], chekua: ['razbor', 'realty'], lovushki: ['razbor', 'realty'], otkazy: ['razbor', 'realty'], klimat: ['realty', 'yuristy'],
-  zadatok: ['ipoteka', 'yuristy'], vnzh: ['yuristy', 'bbva'], oshibki: ['yuristy', 'bbva'], oshibkiua: ['yuristy'], shtrafy: ['avto', 'yuristy'],
+  zadatok: ['ipoteka', 'yuristy'], vnzh: ['yuristy', 'bbva'], oshibki: ['yuristy', 'priehal'], oshibkiua: ['yuristy', 'priehal'], shtrafy: ['avto', 'yuristy'],
 };
 const BY_SEG = { rent: ['razbor', 'realty'], buy: ['ipoteka', 'yuristy'], move: ['yuristy', 'bbva', 'rastamozhka'], live: ['bbva', 'yuristy', 'rastamozhka'], trip: ['avto', 'esim'] };
 

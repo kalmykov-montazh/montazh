@@ -157,12 +157,12 @@ const SITE = 'https://kalmykovgroup.com';
 export async function onRequestGet({ params, env, request, waitUntil }) {
   // 04.12.2026: платные гайды — в бот с меткой источника (?src=nov → start=buy-pervye_nov), счётчик go:<ключ> и go:<ключ>:<метка>
   const BUY = { priehal: 'pervye', 'arendagaid': 'arenda', videogaid: 'video', fallasgaid: 'fallas', pokupkagaid: 'pokupka', poiskgaid: 'poisk', hozyaingaid: 'hozyain', ispanskiygaid: 'ispanskiy', valenciagaid: 'valencia' }; // 10.12.2026: +5 гайдов
-  // 13.12.2026: бесплатная шпаргалка «5 ошибок при переходе с защиты» — в бот с меткой (?src=fb → start=oshibki_fb); /go/oshibki-pdf — PDF без Telegram
-  const FREE = { oshibki: 'oshibki', oshibkiua: 'oshibkiua' };
+  // 13.12.2026 (Евгений): шпаргалка «5 ошибок при переходе с защиты» — клик из рекламы ведёт НА САЙТ, на страницу шпаргалки (там бот, PDF и юристы)
+  const FREE = { oshibki: '/gaidy/oshibki-perehod-s-zashchity-na-vnzh', oshibkiua: '/gaidy/oshibki-perehod-s-zashchity-na-vnzh-ua' };
   if (FREE[params.key]) {
     const src = (new URL(request.url).searchParams.get('src') || 'go').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20) || 'go';
     waitUntil(bump(env, request, ['go:' + params.key, 'go:' + params.key + ':' + src]));
-    return Response.redirect(`https://t.me/kalmykov_spain_bot?start=${FREE[params.key]}_${src}`, 302);
+    return Response.redirect(SITE + FREE[params.key] + '?src=' + src, 302);
   }
   if (params.key === 'oshibki-pdf') { waitUntil(bump(env, request, ['dl:oshibki'])); return Response.redirect(SITE + '/gaidy/oshibki-perehod-s-zashchity-na-vnzh.pdf', 302); }
   if (BUY[params.key]) {
