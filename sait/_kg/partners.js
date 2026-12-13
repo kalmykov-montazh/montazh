@@ -101,6 +101,18 @@ export const PARTNERS = {
       es: '¡Hola, Vladimir! Me interesan muebles a medida. Solicitud {num}',
     },
   },
+  // 13.12.2026: управление квартирой — Сергей и Кристина (Telegram @Scherk, тел. +7 910 478 9169, сайт ihost.homes), Евгению 10 % их чистой прибыли.
+  // Заявки через форму kalmykovgroup.com/upravlenie/ (functions/p/upravlenie-zayavka.js) в таблицу «Заявки — Управление квартирой (Сергей)». Номер УПР-N с 1. Бот: start=reg_upravlenie
+  upravlenie: {
+    prefix: 'УПР', who: 'Сергей', topic: 'управление квартирой',
+    tg: 'https://t.me/Scherk',
+    wat: {
+      ru: 'Здравствуйте, Сергей! Интересует управление квартирой. Заявка {num}',
+      ua: 'Добрий день, Сергію! Цікавить управління квартирою. Заявка {num}',
+      en: 'Hello Sergey! I am interested in property management. Request {num}',
+      es: '¡Hola, Sergey! Me interesa la gestión de mi piso. Solicitud {num}',
+    },
+  },
   // 05.12.2026: языковые школы (решение Евгения 30.11, контакты 05.12 — «Языковые школы — контакты для заявок по трём школам»).
   // Заявки через форму kalmykovgroup.com/shkoly/ (functions/p/shkola-zayavka.js): письмо школе «Alumno de Kalmykov Group» со студентом
   // в копии + строка в таблицу школы (Apps Script «Школы — заявки»); Españolé — Любе в WhatsApp. Номер ШК-N общий на все школы.

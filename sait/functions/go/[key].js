@@ -129,7 +129,7 @@ const SERVICES = {
   kondicionery: WA('Здравствуйте! Интересует установка или чистка кондиционера'), // Антон Илларионов
   legalizaciya: 'https://kalmykovgroup.com/perevod-deneg/', // 13.12.2026: форма Даниила, заявки ДЕН-N в его таблицу и бот
   perevod: 'https://kalmykovgroup.com/perevod-deneg/',
-  upravlenie: WA('Здравствуйте! Интересует управление квартирой'),      // Серёга
+  upravlenie: 'https://kalmykovgroup.com/upravlenie/', // 13.12.2026: форма Сергея и Кристины, заявки УПР-N в их таблицу и бот
   razbor: WA('Здравствуйте! Нужен разбор договора'),
   bbva: 'https://kalmykovgroup.com/specialisty/', // 13.12.2026: BBVA снят с главной, код в каталоге
   montazh: 'https://kalmykovgroup.com/montazh/',   // приложение для монтажа (Accio), реферальный код на странице
