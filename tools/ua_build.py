@@ -39,6 +39,9 @@ def translate(s, d):
     return ''.join(out), miss
 
 def build(check=False):
+    try:  # 13.12.2026: раскрывающиеся сервисы и магазины на главной догоняют страницы /poezdki/ и /pokupki/
+        import razvorot_main; razvorot_main.run()
+    except Exception as e: print('razvorot:', e)
     d = json.loads((SITE / '_i18n' / 'ua.json').read_text(encoding='utf-8'))
     t = SITE / '_i18n' / 'ua-titles.json'   # 26.11.2026: заголовки новостей и статей (пишут novosti_build / polezno_build)
     if t.exists(): d = {**json.loads(t.read_text(encoding='utf-8')), **d}
