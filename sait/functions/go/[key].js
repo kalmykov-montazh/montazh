@@ -127,7 +127,8 @@ const SERVICES = {
   mebel: WA('Здравствуйте! Интересует мебель на заказ'),               // Владимир Гой
   remont: WA('Здравствуйте! Интересует ремонт под ключ'),
   kondicionery: WA('Здравствуйте! Интересует установка или чистка кондиционера'), // Антон Илларионов
-  legalizaciya: WA('Здравствуйте! Интересует, как законно завести деньги на испанский счёт'), // Данил
+  legalizaciya: 'https://kalmykovgroup.com/perevod-deneg/', // 13.12.2026: форма Даниила, заявки ДЕН-N в его таблицу и бот
+  perevod: 'https://kalmykovgroup.com/perevod-deneg/',
   upravlenie: WA('Здравствуйте! Интересует управление квартирой'),      // Серёга
   razbor: WA('Здравствуйте! Нужен разбор договора'),
   bbva: 'https://kalmykovgroup.com/#h-bonus',
