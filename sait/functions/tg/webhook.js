@@ -10,8 +10,8 @@ export const GUIDES = {
   shtrafy:  { slug: 'shtrafy-v-ispanii', title: 'Штрафы в Испании: 15 самых частых для приезжих', rent: false },
   vnzh:     { slug: 'vnzh-posle-vremennoy-zashchity', title: 'Временная защита → ВНЖ на 4 года', rent: false },
   // 13.12.2026 (Евгений): главный упор — модификация защиты в ВНЖ, шпаргалка греет к юристам
-  oshibki:  { slug: 'oshibki-perehod-s-zashchity-na-vnzh', title: 'Переход с защиты на ВНЖ: 5 ошибок, на которых теряют месяцы', rent: false, btn: '⚠️ Защита → ВНЖ: 5 ошибок при переходе' },
-  oshibkiua: { slug: 'oshibki-perehod-s-zashchity-na-vnzh-ua', title: 'Перехід із захисту на ВНЖ: 5 помилок, на яких втрачають місяці', rent: false, nopage: true, ua: true, hidden: true },
+  oshibki:  { slug: 'oshibki-perehod-s-zashchity-na-vnzh', title: 'Переход с защиты на ВНЖ: 5 ошибок, на которых теряют месяцы', rent: false, v: 2, btn: '⚠️ Защита → ВНЖ: 5 ошибок при переходе' },
+  oshibkiua: { slug: 'oshibki-perehod-s-zashchity-na-vnzh-ua', title: 'Перехід із захисту на ВНЖ: 5 помилок, на яких втрачають місяці', rent: false, nopage: true, ua: true, hidden: true, v: 2 },
   lovushki: { slug: 'lovushki-arendy-v-ispanii', title: 'Аренда в Испании: 17 ловушек и мошенничеств', rent: true },
   otkazy:   { slug: 'pochemu-slozhno-snyat-kvartiru-v-ispanii', title: 'Как снять квартиру в Испании: 7 причин отказов', rent: true },
   klimat:   { slug: 'gde-zhit-v-ispanii-klimat-i-arenda', title: 'Где жить в Испании: климат и аренда по регионам', rent: true },
@@ -52,7 +52,7 @@ async function sendGuide(env, chat, key, u) {
   if (g.text) { await tg(env, 'sendMessage', { chat_id: chat, text: g.text }); } else
   await tg(env, 'sendDocument', {
     chat_id: chat,
-    document: `${SITE}/gaidy/${g.slug}.pdf`,
+    document: `${SITE}/gaidy/${g.slug}.pdf${g.v ? '?v=' + g.v : ''}`, // 13.12.2026: ?v= — чтобы Telegram не отдавал старую версию PDF
     caption: g.ua ? `${g.title}\n\nЗбережіть, щоб був під рукою` : g.nopage ? `${g.title}\n\nСохраните, чтобы был под рукой` : `${g.title}\n\nСохраните, чтобы была под рукой. Подробнее на сайте: ${SITE}/gaidy/${g.slug}`,
   });
   // 05.12.2026 (решение Евгения): коротко — следующая шпаргалка, один канал, 4 кнопки, без большой карточки. Экономика — в цепочке через день
