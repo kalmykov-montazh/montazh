@@ -76,6 +76,19 @@ export const PARTNERS = {
       es: '¡Hola, Daniil! Me interesa transferir dinero a España. Solicitud {num}',
     },
   },
+  // 13.12.2026: недвижимость в ОАЭ — Яна Арно (Telegram @yana_arno, тел. +380 50 148 38 25, Real Estate Manager Dubai, 2088 Real Estate).
+  // Заявки через форму kalmykovgroup.com/oae/ (functions/p/oae-zayavka.js) в таблицу «Заявки — Недвижимость в ОАЭ (Яна)». Номер ОАЭ-N с 1.
+  // Подключение к боту: start=reg_oae. WhatsApp Яны не подтверждён — на странице только Telegram
+  oae: {
+    prefix: 'ОАЭ', who: 'Яна', topic: 'недвижимость в ОАЭ',
+    tg: 'https://t.me/yana_arno',
+    wat: {
+      ru: 'Здравствуйте, Яна! Интересует недвижимость в ОАЭ. Заявка {num}',
+      ua: 'Добрий день, Яно! Цікавить нерухомість в ОАЕ. Заявка {num}',
+      en: 'Hello Yana! I am interested in property in the UAE. Request {num}',
+      es: '¡Hola, Yana! Me interesa una vivienda en los EAU. Solicitud {num}',
+    },
+  },
   // 05.12.2026: языковые школы (решение Евгения 30.11, контакты 05.12 — «Языковые школы — контакты для заявок по трём школам»).
   // Заявки через форму kalmykovgroup.com/shkoly/ (functions/p/shkola-zayavka.js): письмо школе «Alumno de Kalmykov Group» со студентом
   // в копии + строка в таблицу школы (Apps Script «Школы — заявки»); Españolé — Любе в WhatsApp. Номер ШК-N общий на все школы.
