@@ -156,6 +156,7 @@ _TH_LBL = {
  "hidemy": "🕶 VPN HideMy.name: сайт и поддержка на русском",
  "petplan": "🐶 Страховка для собаки или кошки в Испании — лечение и ответственность",
  "petgood": "🦴 Корм, лакомства и всё для питомца с доставкой по Испании",
+ "dropply": "💪 Протеин, креатин и витамины для тренировок с доставкой по Испании",  # 13.12.2026 Dropply (Addrevenue)
  "fit2trip": "🧳 Страховка в поездку онлайн — оформляется за пару минут",
  "amigo": "📶 eSIM Amigo — интернет в поездке без роуминга",
  "talkual": "🇬🇧 Английский онлайн с преподавателем — для взрослых в Испании",
@@ -198,6 +199,7 @@ _TH_TOPIC = [
     ('монтаж|блогер|tiktok|тикток|youtube|ютуб|instagram|инстаграм|соцсет', 'montazh'),
     ('собак|кошк|питом|ветеринар|животн|\\bпс[ауо]\\b', 'petplan'),
     ('собак|кошк|питом|корм', 'petgood'),
+    ('спортзал|тренажерн|тренажёрн|тренировк|фитнес|протеин|креатин|спортпит|качалк|бодибилд|мышц', 'dropply'),  # 13.12.2026
     ('английск', 'talkual'),
     ('страхов\\S* (в поездк|путешеств|для визы)|шенген', 'fit2trip'),
     ('страхов', 'strahovka'),
@@ -210,7 +212,7 @@ _TH_TOPIC = [
     ('цен[аыу]|св[её]т\\b|зарплат|пенси|меркадон|деньг|\\bевро\\b', 'ekonomika'),
     ('закон|новост|забастов', 'novosti'),
 ]
-_TH_RING = ["avto", "ipoteka", "priehal", "petplan", "bilety", "cheklist", "oteli", "rastamozhka", "arendagaid", "ekonomika", "simbye", "yuristy", "espanole", "muzei", "transfer", "vpn", "bbva", "aip", "novosti", "videogaid", "ekskursii", "fit2trip", "mebel", "bagazh", "strahovka", "priehal", "audiogid", "razbor", "ekonomika", "euroace", "talkual", "vio", "oae", "economybookings", "surfshark", "arendagaid", "remont", "airalo", "novosti", "legalizaciya", "tiqets", "kondicionery", "petgood", "espanole", "welcome", "upravlenie", "sputnik", "hidemy", "ekonomika", "videogaid", "aviaapp", "montazh", "qeeq", "esim", "vosk", "autoeurope", "amigo", "getrentacar", "novosti", "fallasgaid", "amazon", "sait"]
+_TH_RING = ["avto", "ipoteka", "priehal", "petplan", "bilety", "cheklist", "oteli", "rastamozhka", "arendagaid", "ekonomika", "simbye", "yuristy", "espanole", "muzei", "transfer", "vpn", "bbva", "aip", "novosti", "videogaid", "ekskursii", "fit2trip", "mebel", "bagazh", "strahovka", "priehal", "audiogid", "razbor", "ekonomika", "euroace", "talkual", "vio", "oae", "economybookings", "surfshark", "arendagaid", "remont", "airalo", "novosti", "legalizaciya", "tiqets", "kondicionery", "petgood", "espanole", "welcome", "upravlenie", "sputnik", "hidemy", "ekonomika", "videogaid", "aviaapp", "montazh", "qeeq", "esim", "vosk", "autoeurope", "amigo", "getrentacar", "novosti", "fallasgaid", "amazon", "dropply", "sait"]  # 13.12.2026: Dropply
 
 # 08.12.2026 (решение Евгения): текстовые посты в Threads залетают чаще роликов — под ними только денежная реклама
 _TH_MONEY = ["yuristy", "espanole", "arendagaid", "ipoteka", "videogaid", "cheklist", "euroace", "priehal", "strahovka", "yuristy", "espanole", "aip", "legalizaciya", "videogaid", "oae", "mebel", "upravlenie", "rastamozhka", "legalizaciya"]  # 13.12.2026: новые партнёры (Яна, Владимир, Сергей) и растаможка — в денежный круг Threads  # 08.12.2026: + видеогайд 29 € (дважды)
