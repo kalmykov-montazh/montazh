@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-13T09:43Z",
+ "obnovleno": "2026-12-13T10:03Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 6 свежих",
-  "RTVE: 3 подходящих из 100 свежих",
+  "EFE: 1 подходящих из 5 свежих",
+  "RTVE: 2 подходящих из 100 свежих",
   "El País: 0 подходящих из 6 свежих",
   "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 4 подходящих из 13 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "20minutos: 4 подходящих из 21 свежих",
+  "Europa Press: 0 подходящих из 4 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "Ojo al etilómetro: la DGT intensifica los controles la semana de las cenas",
+   "tema": "Ojo al etilómetro: la DGT intensifica los controles la semana de las cenas de empresa",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -20,12 +20,19 @@
    "pervoe": "2026-12-13T09:38Z",
    "poslednee": "2026-12-13T09:38Z",
    "ssylki": [
+    "https://www.20minutos.es/motor/ojo-etilometro-dgt-intensifica-los-controles-semana-las-cenas-empresa_7072733_0.html",
     "https://www.20minutos.es/motor/ojo-etilometro-dgt-intensifica-los-controles-semana-las-cenas-empresa_7072733_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "Ojo al etilómetro: la DGT intensifica los controles la semana de las cenas",
+     "ssylka": "https://www.20minutos.es/motor/ojo-etilometro-dgt-intensifica-los-controles-semana-las-cenas-empresa_7072733_0.html",
+     "vremya": "2026-12-13T09:38Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Ojo al etilómetro: la DGT intensifica los controles la semana de las cenas de empresa",
      "ssylka": "https://www.20minutos.es/motor/ojo-etilometro-dgt-intensifica-los-controles-semana-las-cenas-empresa_7072733_0.html",
      "vremya": "2026-12-13T09:38Z"
     }
