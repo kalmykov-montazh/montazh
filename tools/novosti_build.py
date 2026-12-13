@@ -263,7 +263,7 @@ def article_html(it):
 <p style="margin:0 0 14px"><a class="go" href="https://t.me/+ulrttlJoXAM0ZWM8" target="_blank" rel="noopener" style="background:#2aa1da">📰 Новости Испании каждый день — в Telegram</a></p>
 {paras}</article>
 {svc}<div class="card"><h2>Видео по теме</h2><button type="button" class="yt" data-id="{vid}" aria-label="Смотреть: {esc(vname)}"><img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span><b>{esc(vname)}</b></button>{guide_html(vid)}</div>
-<div class="card"><h2>Нужна помощь в Испании?</h2><p>Аренда и покупка жилья, разбор договора удалённо, проверенные юристы по ВНЖ и документам. Напишите, что у вас за ситуация</p>
+<div class="card"><h2>Нужна помощь в Испании?</h2><p>Переход с временной защиты на ВНЖ, проверенные юристы, ипотека, страховка, билеты и отели. Напишите, что у вас за ситуация</p>
 <a href="{wa('Здравствуйте! Пишу с сайта, после новости «' + it['title'][:80] + '»')}" target="_blank" rel="noopener" style="{SVC_STYLE};margin-top:14px">Написать в WhatsApp</a></div>
 <p class="note"><a href="https://t.me/+ulrttlJoXAM0ZWM8" target="_blank" rel="noopener">Новости Испании каждый день — в Telegram-канале</a> · <a href="https://t.me/+-fJO1lCefBRiN2Fk" target="_blank" rel="noopener">Экономика и цены Испании — отдельный канал</a> · <a href="/">kalmykovgroup.com</a> · все соцсети и проверенные специалисты{SVC_NOTE if svc else ''}</p>
 {YT_JS}"""

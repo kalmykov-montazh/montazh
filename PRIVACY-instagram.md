@@ -2,7 +2,7 @@
 
 Last updated: 7 October 2026
 
-kalmykov-bot is a private tool used only by Ievgen Kalmykov (Kalmykov Realty, Valencia, Spain) to manage comments and messages on his own Instagram account @kalmykov.rieltor.valencia.
+kalmykov-bot is a private tool used only by Ievgen Kalmykov (Kalmykov Group, Valencia, Spain) to manage comments and messages on his own Instagram account @kalmykov.rieltor.valencia.
 
 **What data is processed.** Public comments left under posts of @kalmykov.rieltor.valencia, the commenter's Instagram username, and direct messages sent to this account.
 
