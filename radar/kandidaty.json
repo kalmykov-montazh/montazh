@@ -1,56 +1,53 @@
 {
- "obnovleno": "2026-12-13T21:09Z",
+ "obnovleno": "2026-12-13T21:29Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 0 подходящих из 2 свежих",
-  "RTVE: 0 подходящих из 94 свежих",
-  "El País: 0 подходящих из 8 свежих",
+  "RTVE: 1 подходящих из 100 свежих",
+  "El País: 0 подходящих из 6 свежих",
   "El Mundo: 1 подходящих из 2 свежих",
-  "20minutos: 0 подходящих из 18 свежих",
+  "20minutos: 1 подходящих из 15 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "La comunidad educativa exige negociar tras dos meses de huelga en Madrid - RTVE Stories",
-   "izdaniy": 3,
+   "tema": "Un acertante de la Bonoloto gana el bote de 2 millones",
+   "izdaniy": 1,
    "izdaniya": [
-    "El País",
-    "Europa Press",
-    "RTVE"
+    "20minutos"
    ],
-   "pervoe": "2026-12-13T15:12Z",
-   "poslednee": "2026-12-13T16:05Z",
+   "pervoe": "2026-12-13T21:09Z",
+   "poslednee": "2026-12-13T21:09Z",
    "ssylki": [
-    "https://elpais.com/espana/madrid/2026-12-13/30000-personas-salen-a-las-calles-de-madrid-en-defensa-de-la-educacion-publica-despues-de-dos-meses-de-huelga.html",
-    "https://www.europapress.es/madrid/noticia-mas-30000-personas-secundan-marcha-educacion-publica-vispera-cumplirse-dos-meses-huelga-20261213162552.html",
-    "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQRFRjeW5EZ0puX1lVT2I3dXR1ckJ3Y3RJOGwtLXczdGNnRzN6cGwzNTJzTlY0WWt3T1BFN244eU5CczM0SHI4RmhmaW1ERlFsMmYwNUkyZ1hXSVk2S2g3Z0xoMjZkTVRrQ18yNENrdDVETU1heF9kbjNWSXNoSGF1ZEZlVFF1dzdfVlNyOEhCdGZXanNFTmtfOTM2ZWtwclpOSHYxdVRVSHJjNThGQTAwYjBNblJMV0NWWi1wUGhjTGRNX1JZanJNc0xxOHR2Umg4eTUwdkI5a1dhcGsxMDJETnh0S1dacTBpSVJoY1p3QkZqU3VwSW45OFkzYWZETlc3SV83anlzQ2dvVEpIMFV3Q0xocHpILXF2NTJMSXBGY0tlZFRHTlJ2N3k4MjVJQ0xsbWY1OWF0QkdEdTAzZG44eHFqcFgwbi1ZNFFSLVA3N05WQ041RE9CeA?oc=5",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SY3pZX3NwZzhsNHlhYjhKeEFEOExLdS1vUEl5NF9nQmVWU3dyRVp6cWlVX0dWVHg1bkwyM3Nfbi00aHQ3RVdyaEE0MlZGTnV3bEFaLWlnZ3VVbnJuV1d4eE1Ld21oV0tGTnRaZUE0MnNNX3pRTG1VVnRR?oc=5"
+    "https://www.20minutos.es/nacional/acertante-bonoloto-gana-bote-millones-euros_7072914_0.html"
    ],
    "zametki": [
     {
-     "izd": "El País",
-     "zagolovok": "30.000 personas salen a las calles de Madrid en defensa de la educación pública después de dos meses de huelga",
-     "ssylka": "https://elpais.com/espana/madrid/2026-12-13/30000-personas-salen-a-las-calles-de-madrid-en-defensa-de-la-educacion-publica-despues-de-dos-meses-de-huelga.html",
-     "vremya": "2026-12-13T15:12Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Más de 30.000 personas secundan una marcha por la educación pública la víspera de cumplirse dos meses de huelga",
-     "ssylka": "https://www.europapress.es/madrid/noticia-mas-30000-personas-secundan-marcha-educacion-publica-vispera-cumplirse-dos-meses-huelga-20261213162552.html",
-     "vremya": "2026-12-13T15:25Z"
-    },
+     "izd": "20minutos",
+     "zagolovok": "Un acertante de la Bonoloto gana el bote de 2 millones",
+     "ssylka": "https://www.20minutos.es/nacional/acertante-bonoloto-gana-bote-millones-euros_7072914_0.html",
+     "vremya": "2026-12-13T21:09Z"
+    }
+   ]
+  },
+  {
+   "tema": "Sorteo de la Lotería Bonoloto del 13/12/2026 - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-13T20:37Z",
+   "poslednee": "2026-12-13T20:37Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbFBxMWlmNENnU3ZYeHJQTTJub3hsNGdvanV0VHREWENPOTN4dk1JQ0lhZjRwZGVib21kaV9oSFM4eTMyVzc2TzBEbW5TOFllRGpVbHlfMmx1MFZrTEtZbURwU3V0Ukt3Rlg1cVE1T0pBMWZjM0wwLW1NV05BSExXbUFFTkRoeFVKUGxhLUd3Zw?oc=5"
+   ],
+   "zametki": [
     {
      "izd": "RTVE",
-     "zagolovok": "🔸Encabezados por el lema \"Defendemos la pública, defendemos el futuro\", miles de personas —30.000, según la Delegación del Gobierno— han vuelto a llenar las calles de Madrid este domingo en defensa de la educación pública, cuando se cumplen dos - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQRFRjeW5EZ0puX1lVT2I3dXR1ckJ3Y3RJOGwtLXczdGNnRzN6cGwzNTJzTlY0WWt3T1BFN244eU5CczM0SHI4RmhmaW1ERlFsMmYwNUkyZ1hXSVk2S2g3Z0xoMjZkTVRrQ18yNENrdDVETU1heF9kbjNWSXNoSGF1ZEZlVFF1dzdfVlNyOEhCdGZXanNFTmtfOTM2ZWtwclpOSHYxdVRVSHJjNThGQTAwYjBNblJMV0NWWi1wUGhjTGRNX1JZanJNc0xxOHR2Umg4eTUwdkI5a1dhcGsxMDJETnh0S1dacTBpSVJoY1p3QkZqU3VwSW45OFkzYWZETlc3SV83anlzQ2dvVEpIMFV3Q0xocHpILXF2NTJMSXBGY0tlZFRHTlJ2N3k4MjVJQ0xsbWY1OWF0QkdEdTAzZG44eHFqcFgwbi1ZNFFSLVA3N05WQ041RE9CeA?oc=5",
-     "vremya": "2026-12-13T16:05Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "La comunidad educativa exige negociar tras dos meses de huelga en Madrid - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SY3pZX3NwZzhsNHlhYjhKeEFEOExLdS1vUEl5NF9nQmVWU3dyRVp6cWlVX0dWVHg1bkwyM3Nfbi00aHQ3RVdyaEE0MlZGTnV3bEFaLWlnZ3VVbnJuV1d4eE1Ld21oV0tGTnRaZUE0MnNNX3pRTG1VVnRR?oc=5",
-     "vremya": "2026-12-13T16:05Z"
+     "zagolovok": "Sorteo de la Lotería Bonoloto del 13/12/2026 - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbFBxMWlmNENnU3ZYeHJQTTJub3hsNGdvanV0VHREWENPOTN4dk1JQ0lhZjRwZGVib21kaV9oSFM4eTMyVzc2TzBEbW5TOFllRGpVbHlfMmx1MFZrTEtZbURwU3V0Ukt3Rlg1cVE1T0pBMWZjM0wwLW1NV05BSExXbUFFTkRoeFVKUGxhLUd3Zw?oc=5",
+     "vremya": "2026-12-13T20:37Z"
     }
    ]
   },
@@ -198,6 +195,33 @@
      "zagolovok": "Djokovic, \"profundamente conmovido\", pide ayudar a las víctimas de explosiones en la fábrica de Serbia",
      "ssylka": "https://www.20minutos.es/deportes/novak-djokovic-profundamente-conmovido-llama-ayudar-las-victimas-las-explosiones-fabrica-serbia_7072854_0.html",
      "vremya": "2026-12-13T16:48Z"
+    }
+   ]
+  },
+  {
+   "tema": "La comunidad educativa exige negociar tras dos meses de huelga en Madrid - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-13T16:05Z",
+   "poslednee": "2026-12-13T16:05Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQRFRjeW5EZ0puX1lVT2I3dXR1ckJ3Y3RJOGwtLXczdGNnRzN6cGwzNTJzTlY0WWt3T1BFN244eU5CczM0SHI4RmhmaW1ERlFsMmYwNUkyZ1hXSVk2S2g3Z0xoMjZkTVRrQ18yNENrdDVETU1heF9kbjNWSXNoSGF1ZEZlVFF1dzdfVlNyOEhCdGZXanNFTmtfOTM2ZWtwclpOSHYxdVRVSHJjNThGQTAwYjBNblJMV0NWWi1wUGhjTGRNX1JZanJNc0xxOHR2Umg4eTUwdkI5a1dhcGsxMDJETnh0S1dacTBpSVJoY1p3QkZqU3VwSW45OFkzYWZETlc3SV83anlzQ2dvVEpIMFV3Q0xocHpILXF2NTJMSXBGY0tlZFRHTlJ2N3k4MjVJQ0xsbWY1OWF0QkdEdTAzZG44eHFqcFgwbi1ZNFFSLVA3N05WQ041RE9CeA?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SY3pZX3NwZzhsNHlhYjhKeEFEOExLdS1vUEl5NF9nQmVWU3dyRVp6cWlVX0dWVHg1bkwyM3Nfbi00aHQ3RVdyaEE0MlZGTnV3bEFaLWlnZ3VVbnJuV1d4eE1Ld21oV0tGTnRaZUE0MnNNX3pRTG1VVnRR?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔸Encabezados por el lema \"Defendemos la pública, defendemos el futuro\", miles de personas —30.000, según la Delegación del Gobierno— han vuelto a llenar las calles de Madrid este domingo en defensa de la educación pública, cuando se cumplen dos - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQRFRjeW5EZ0puX1lVT2I3dXR1ckJ3Y3RJOGwtLXczdGNnRzN6cGwzNTJzTlY0WWt3T1BFN244eU5CczM0SHI4RmhmaW1ERlFsMmYwNUkyZ1hXSVk2S2g3Z0xoMjZkTVRrQ18yNENrdDVETU1heF9kbjNWSXNoSGF1ZEZlVFF1dzdfVlNyOEhCdGZXanNFTmtfOTM2ZWtwclpOSHYxdVRVSHJjNThGQTAwYjBNblJMV0NWWi1wUGhjTGRNX1JZanJNc0xxOHR2Umg4eTUwdkI5a1dhcGsxMDJETnh0S1dacTBpSVJoY1p3QkZqU3VwSW45OFkzYWZETlc3SV83anlzQ2dvVEpIMFV3Q0xocHpILXF2NTJMSXBGY0tlZFRHTlJ2N3k4MjVJQ0xsbWY1OWF0QkdEdTAzZG44eHFqcFgwbi1ZNFFSLVA3N05WQ041RE9CeA?oc=5",
+     "vremya": "2026-12-13T16:05Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "La comunidad educativa exige negociar tras dos meses de huelga en Madrid - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SY3pZX3NwZzhsNHlhYjhKeEFEOExLdS1vUEl5NF9nQmVWU3dyRVp6cWlVX0dWVHg1bkwyM3Nfbi00aHQ3RVdyaEE0MlZGTnV3bEFaLWlnZ3VVbnJuV1d4eE1Ld21oV0tGTnRaZUE0MnNNX3pRTG1VVnRR?oc=5",
+     "vremya": "2026-12-13T16:05Z"
     }
    ]
   },
