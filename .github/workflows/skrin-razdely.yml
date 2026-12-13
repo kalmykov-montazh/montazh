@@ -50,4 +50,4 @@ jobs:
           git config user.name "bot"; git config user.email "bot@users.noreply.github.com"
           git add hf/sait_skriny/
           git commit -m "Скрины разделов главной для окошек [skip ci]" || echo "без изменений"
-          git pull --rebase -q && git push
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 7; done
