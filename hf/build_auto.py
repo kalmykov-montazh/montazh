@@ -316,6 +316,12 @@ KART = []
 PICB = []
 SAIT = spec.get("sait"); SAIT_T = []
 if SAIT == "travel": SAIT = dict(TRAVEL)
+# 13.12.2026 (решение Евгения): "sait": "auto" — окошко по словам ролика (услуга или раздел поездок), иначе по кругу;
+# "sait": "travel_auto" — только разделы сервисов поездок по теме (eSIM, рейс, багаж…). Таблица — hf/okoshki.py
+if SAIT in ("auto", "travel_auto"):
+    sys.path.insert(0, B); import okoshki
+    SAIT, _why = okoshki.vybrat(" ".join(str(w["w"]) for w in W), os.path.basename(SPEC), SAIT == "travel_auto")
+    log(f"окошко сайта выбрано само ({_why}): {SAIT['img']}")
 # 17.11.2026 (Евгений: «мы же договаривались, что ты ставишь сайт наш»): без окошка сайта ролик НЕ собирается.
 # Тема про услугу — её карточка (налоги/ВНЖ/суды → usl_yuristy, ипотека → usl_ipoteka …), иначе путешествия ("travel").
 # Выключить можно только явно: "no_sait": true с причиной в "no_sait_why"
@@ -403,7 +409,13 @@ if SAIT:
     S2 = spec.get("sait2")
     if S2 == "travel": S2 = dict(TRAVEL)
     if not S2 and DUR > 90 and not spec.get("no_sait2") and not (SAIT.get("img") == TRAVEL["img"] and SAIT.get("text") == TRAVEL["text"]):
-        S2 = dict(TRAVEL)
+        # 13.12.2026: второе окошко — раздел сервисов поездок по словам ролика (eSIM, рейс, багаж…), а не общий скрин
+        try:
+            sys.path.insert(0, B); import okoshki
+            S2, _w2 = okoshki.vybrat(" ".join(str(w["w"]) for w in W), os.path.basename(SPEC) + "2", True)
+            if S2["img"] == SAIT.get("img"): S2 = dict(TRAVEL)
+        except Exception as e:
+            S2 = dict(TRAVEL); log("okoshki:", e)
     if not S2 and DUR > 90 and not spec.get("no_sait2"):
         # первое уже путешествия — второе общее «всё для жизни в Испании»
         S2 = {"img": "plitki.png", "text": "Всё для жизни в Испании — на моём сайте. Ссылка в шапке профиля"}
