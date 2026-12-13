@@ -1,135 +1,14 @@
 {
- "obnovleno": "2026-12-12T19:45Z",
+ "obnovleno": "2026-12-13T07:01Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 12 свежих",
-  "RTVE: 1 подходящих из 33 свежих",
-  "El País: 0 подходящих из 8 свежих",
-  "El Mundo: 1 подходящих из 8 свежих",
-  "20minutos: 1 подходящих из 16 свежих",
-  "Europa Press: 0 подходящих из 3 свежих",
-  "Expansión: 1 подходящих из 1 свежих"
+  "EFE: 0 подходящих из 7 свежих",
+  "RTVE: 0 подходящих из 24 свежих",
+  "El País: 0 подходящих из 5 свежих",
+  "El Mundo: 0 подходящих из 2 свежих",
+  "20minutos: 0 подходящих из 2 свежих",
+  "Europa Press: 0 подходящих из 0 свежих",
+  "Expansión: 0 подходящих из 0 свежих"
  ],
- "temy": [
-  {
-   "tema": "Trump firma el proyecto de financiación para mantener abierto el Gobierno de EE.UU. hasta marzo - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-12T19:09Z",
-   "poslednee": "2026-12-12T19:09Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LaTVheno1bFZQMjdxWnh5ZVU2Z1g0UEp5UkluSmdfYVUtdk40LXJpSkh6cDlKU3pBMWRjM21xSFdyb3p5SU5tVFBQUjZKM0lrVXlwVG1Mc09kM0t4VEMydTVsMUNjYVR2NGstVjV4bUFHYUZJbkp3?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Trump firma el proyecto de financiación para mantener abierto el Gobierno de EE.UU. hasta marzo - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LaTVheno1bFZQMjdxWnh5ZVU2Z1g0UEp5UkluSmdfYVUtdk40LXJpSkh6cDlKU3pBMWRjM21xSFdyb3p5SU5tVFBQUjZKM0lrVXlwVG1Mc09kM0t4VEMydTVsMUNjYVR2NGstVjV4bUFHYUZJbkp3?oc=5",
-     "vremya": "2026-12-12T19:09Z"
-    }
-   ]
-  },
-  {
-   "tema": "La DGT alerta a conductores de patinetes eléctricos de los modelos que serán prohibidos el 22 de enero",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-12T19:00Z",
-   "poslednee": "2026-12-12T19:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/motor/actualidad/dgt-alerta-conductores-patinetes-electricos-modelos-que-seran-prohibidos-desde-22-enero_7071704_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La DGT alerta a conductores de patinetes eléctricos de los modelos que serán prohibidos el 22 de enero",
-     "ssylka": "https://www.20minutos.es/motor/actualidad/dgt-alerta-conductores-patinetes-electricos-modelos-que-seran-prohibidos-desde-22-enero_7071704_0.html",
-     "vremya": "2026-12-12T19:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "EE.UU. ve \"avances concretos\" en las negociaciones para convocar a elecciones en Venezuela - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-12T18:29Z",
-   "poslednee": "2026-12-12T18:29Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMzg1WWRLTlJGSDktWEtEcUpuQnI3ZnJpQ2RuVlFTbzZVRWhFVDhXMzI2U241N2M3OWZSOXRRazhSbk9nVXVIR25XeThqUHVka1ZFS1JYZkRGb0l6c0NLVU5DTHlFS093ZWJ0SmxqbTlEOFJUU1IyMEtwdGFtQXExb3BiMXpJcFU?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "EE.UU. ve \"avances concretos\" en las negociaciones para convocar a elecciones en Venezuela - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMzg1WWRLTlJGSDktWEtEcUpuQnI3ZnJpQ2RuVlFTbzZVRWhFVDhXMzI2U241N2M3OWZSOXRRazhSbk9nVXVIR25XeThqUHVka1ZFS1JYZkRGb0l6c0NLVU5DTHlFS093ZWJ0SmxqbTlEOFJUU1IyMEtwdGFtQXExb3BiMXpJcFU?oc=5",
-     "vremya": "2026-12-12T18:29Z"
-    }
-   ]
-  },
-  {
-   "tema": "Las pequeñas capitales lideran ya el crecimiento del precio del alquiler",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-12T18:15Z",
-   "poslednee": "2026-12-12T18:15Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2026/12/12/pequenas-capitales-lideran-crecimiento-precio-alquiler.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "Las pequeñas capitales lideran ya el crecimiento del precio del alquiler",
-     "ssylka": "https://www.expansion.com/economia/2026/12/12/pequenas-capitales-lideran-crecimiento-precio-alquiler.html",
-     "vremya": "2026-12-12T18:15Z"
-    }
-   ]
-  },
-  {
-   "tema": "Miles de personas protestan por la llegada de Alternativa para Alemania al gobierno regional de Sajonia-Anhalt - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-12T17:56Z",
-   "poslednee": "2026-12-12T17:56Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdHVZNGtmVVlld0M2eUtjNU5MM2wwREs2RGJLLVpKclFZci1hVDc2aHBCSW9XRlhGUW00ZkwxN0d5RkNjUU5XX0tiSGhjNFVPUXlITmpINmVjZG1aQ0thU2hlb3FoRDhmbFlELTBRZ1E4RXVzaFpXcGxGYU1TdlpJY19oOEQyUmx2ZXhqVm54TXZNUDNOdERsOTVGTmJKeXlaSFpPN01mbS1OT3h0NlZOVXUwY2hFVHhuQWdrWktiSmgwb0JWU0JORFdlSTROVjNITXgxQnRWeWJmcWsyaV9iTnRn?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Miles de personas protestan por la llegada de Alternativa para Alemania al gobierno regional de Sajonia-Anhalt - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdHVZNGtmVVlld0M2eUtjNU5MM2wwREs2RGJLLVpKclFZci1hVDc2aHBCSW9XRlhGUW00ZkwxN0d5RkNjUU5XX0tiSGhjNFVPUXlITmpINmVjZG1aQ0thU2hlb3FoRDhmbFlELTBRZ1E4RXVzaFpXcGxGYU1TdlpJY19oOEQyUmx2ZXhqVm54TXZNUDNOdERsOTVGTmJKeXlaSFpPN01mbS1OT3h0NlZOVXUwY2hFVHhuQWdrWktiSmgwb0JWU0JORFdlSTROVjNITXgxQnRWeWJmcWsyaV9iTnRn?oc=5",
-     "vremya": "2026-12-12T17:56Z"
-    }
-   ]
-  },
-  {
-   "tema": "Maíllo llama a los críticos a la \"máxima cohesión\" para encarar las elecciones de mayo y promete un proceso para \"refundar\" IU después",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-12T17:51Z",
-   "poslednee": "2026-12-12T17:51Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/12/6b1d39a0e85ecefa1d8b4577.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Maíllo llama a los críticos a la \"máxima cohesión\" para encarar las elecciones de mayo y promete un proceso para \"refundar\" IU después",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/12/6b1d39a0e85ecefa1d8b4577.html",
-     "vremya": "2026-12-12T17:51Z"
-    }
-   ]
-  }
- ]
+ "temy": []
 }
