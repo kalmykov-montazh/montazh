@@ -7,6 +7,7 @@ on:
       href: {description: "часть ссылки карточки, напр. /oae/", required: true}
       fajl: {description: "имя файла без .png, напр. usl_oae", required: true}
       forma: {description: "страница формы, напр. /oae/ (пусто — без формы)", required: false, default: ""}
+      spisok: {description: "много сразу: href=файл;href=файл (тогда href и fajl можно любые)", required: false, default: ""}
 permissions:
   contents: write
 jobs:
@@ -22,7 +23,7 @@ jobs:
           pip install playwright==1.48.0
           timeout 600 python -m playwright install --with-deps chromium
       - name: Скрин
-        env: {HREF: "${{ inputs.href }}", FAJL: "${{ inputs.fajl }}", FORMA: "${{ inputs.forma }}"}
+        env: {HREF: "${{ inputs.href }}", FAJL: "${{ inputs.fajl }}", FORMA: "${{ inputs.forma }}", SPISOK: "${{ inputs.spisok }}"}
         run: |
           python - <<'PY'
           import os
@@ -34,9 +35,12 @@ jobs:
               pg.goto("https://kalmykovgroup.com/specialisty/?skrin=1", wait_until="load", timeout=90000)
               pg.wait_for_timeout(2500)
               pg.evaluate("()=>{var c=document.getElementById('kgck');if(c)c.remove();var n=document.getElementById('naverh');if(n)n.remove()}")
-              el = pg.locator(f'a.kc[href*="{href}"]').first
-              el.scroll_into_view_if_needed(); pg.wait_for_timeout(1500)
-              el.screenshot(path=f"hf/sait_skriny/{fajl}.png")
+              pary = [x.split("=") for x in os.environ.get("SPISOK", "").split(";") if "=" in x] or [[href, fajl]]
+              for h, fl in pary:
+                  el = pg.locator(f'.kc:has-text("{h}")').first if not h.startswith("/") else pg.locator(f'a.kc[href*="{h}"]').first
+                  el.scroll_into_view_if_needed(); pg.wait_for_timeout(1200)
+                  for f1 in fl.split(","):
+                      el.screenshot(path=f"hf/sait_skriny/{f1}.png"); print("ok", f1)
               if forma:
                   m = b.new_page(viewport={"width": 430, "height": 932}, device_scale_factor=2)
                   m.goto(f"https://kalmykovgroup.com{forma}?skrin=1", wait_until="load", timeout=90000)
