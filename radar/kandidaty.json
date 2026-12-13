@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-13T16:06Z",
+ "obnovleno": "2026-12-13T16:27Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 3 свежих",
-  "RTVE: 0 подходящих из 57 свежих",
+  "EFE: 0 подходящих из 2 свежих",
+  "RTVE: 0 подходящих из 85 свежих",
   "El País: 1 подходящих из 5 свежих",
   "El Mundo: 0 подходящих из 7 свежих",
   "20minutos: 2 подходящих из 21 свежих",
-  "Europa Press: 1 подходящих из 2 свежих",
+  "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -166,26 +166,6 @@
      "zagolovok": "Los convenios firmados este año contemplan una subida salarial media del 3,60%, por debajo del IPC",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-convenios-firmados-este-ano-contemplan-una-subida-salarial-media-3-60-por-debajo-ipc_7072779_0.html",
      "vremya": "2026-12-13T11:32Z"
-    }
-   ]
-  },
-  {
-   "tema": "Sánchez y Feijóo encaran su cita en Moncloa enfrentados sobre qué debe hacer el Gobierno en funciones - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-13T10:24Z",
-   "poslednee": "2026-12-13T10:24Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN1JmR0l4ME5LWTVVX2F2bG9KQk8wcHdicTg0bnd5YkRaYm1ibWZYY0hyejFrV3FYOTdnQTFHSU5PRlV4UGs1c1pGaEpRWHBJY0Vha0U0a2Jla2M1WTVUQTk5ODBrZXM2OWpuV19IX0RyZEswdkJ2bmMtajEzR3ptcEVXSElkS29l?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Sánchez y Feijóo encaran su cita en Moncloa enfrentados sobre qué debe hacer el Gobierno en funciones - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN1JmR0l4ME5LWTVVX2F2bG9KQk8wcHdicTg0bnd5YkRaYm1ibWZYY0hyejFrV3FYOTdnQTFHSU5PRlV4UGs1c1pGaEpRWHBJY0Vha0U0a2Jla2M1WTVUQTk5ODBrZXM2OWpuV19IX0RyZEswdkJ2bmMtajEzR3ptcEVXSElkS29l?oc=5",
-     "vremya": "2026-12-13T10:24Z"
     }
    ]
   }
