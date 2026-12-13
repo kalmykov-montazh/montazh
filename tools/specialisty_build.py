@@ -18,13 +18,15 @@ attr = lambda x: html.escape(x, quote=True)
 
 def card_main(c):
     """карточка на главной — та же разметка, что была вручную (классы .sp, скрипты кнопок работают)"""
-    head = f'<span class="spk">{esc(c["kicker"])}</span><b class="spf">{esc(c["flag"])}</b>'
+    ph = f'<span class="spph" style="background-image:url({attr(c["foto"])})" aria-hidden="true"></span>' if c.get('foto') else ''
+    head = ph + f'<span class="spk">{esc(c["kicker"])}</span><b class="spf">{esc(c["flag"])}</b>'
+    cl = ' hasph' if c.get('foto') else ''
     if c.get('code'):
-        return ('<div class="sp spbank">' + head + f'<b class="sph" id="h-bonus">{esc(c["title"])}</b>'
+        return (f'<div class="sp spbank{cl}">' + head + f'<b class="sph" id="h-bonus">{esc(c["title"])}</b>'
                 f'<span class="spp">{esc(c["text"])}</span><span class="spcode"><small>{esc(c["code_label"])}</small><b id="bbvacode">{esc(c["code"])}</b></span>'
                 f'<button type="button" class="spb" id="copybbva">{esc(c["button"])}</button><span class="spn">{esc(c["note"])}</span></div>')
     chips = ''.join(f'<i>{esc(x)}</i>' for x in c.get('chips', []))
-    return (f'<a class="sp" href="{attr(c["href"])}">' + head + f'<b class="sph">{esc(c["title"])}</b>'
+    return (f'<a class="sp{cl}" href="{attr(c["href"])}">' + head + f'<b class="sph">{esc(c["title"])}</b>'
             f'<span class="spp">{esc(c["text"])}</span><span class="spc">{chips}</span><span class="spb">{esc(c["button"])}</span></a>')
 
 
@@ -32,6 +34,8 @@ def card_cat(c, kat):
     chips = ''.join(f'<i>{esc(x)}</i>' for x in c.get('chips', [])[:4])
     search = ' '.join([c['title'], c['kicker'], c['text'], kat] + c.get('chips', [])).lower()
     logo = f'<img class="kc-logo" src="{attr(c["logo"])}" alt="" loading="lazy">' if c.get('logo') else ''
+    if c.get('foto') and not logo:
+        logo = f'<span class="kc-ph" style="background-image:url({attr(c["foto"])})" aria-hidden="true"></span>'
     if c.get('code'):
         act = (f'<span class="kc-code"><small>{esc(c["code_label"])}</small><b>{esc(c["code"])}</b></span>'
                f'<button type="button" class="kc-btn" data-copy="{attr(c["code"])}">{esc(c["button"])}</button><span class="kc-note">{esc(c["note"])}</span>')
@@ -55,6 +59,8 @@ CSS = '''
 .kc{display:flex;flex-direction:column;gap:7px;padding:18px;border-radius:16px;background:#fff;border:1px solid var(--border);box-shadow:var(--sh-1);color:var(--text);text-decoration:none;transition:transform .2s,box-shadow .2s,border-color .2s}
 a.kc:hover{transform:translateY(-2px);box-shadow:var(--sh-2);border-color:#D5DCE6}
 .kc-logo{width:56px;height:56px;border-radius:12px;object-fit:cover}
+.kc{position:relative}.kc-ph{position:absolute;top:14px;right:14px;width:64px;height:64px;border-radius:12px;background:#E9EEF5 center/cover;border:2px solid #fff;box-shadow:0 4px 12px rgba(16,31,59,.16)}
+.kc:has(.kc-ph) .kc-k,.kc:has(.kc-ph) .kc-t,.kc:has(.kc-ph) .kc-f{margin-right:74px}
 .kc-k{align-self:flex-start;padding:4px 9px;border-radius:7px;background:var(--gold-soft);color:var(--gold-ink);font:800 10.5px/1.1 var(--font);letter-spacing:.1em;text-transform:uppercase}
 .kc-t{font-size:18px;line-height:1.25;color:var(--navy)}
 .kc-f{font-size:14px;font-weight:700;color:var(--gold-ink);padding-left:10px;border-left:3px solid var(--gold);text-transform:lowercase}
@@ -79,6 +85,42 @@ document.querySelectorAll(".kat-sec").forEach(function(s){s.hidden=!s.querySelec
 q.addEventListener("input",run);bs.forEach(function(b){b.addEventListener("click",function(){bs.forEach(function(x){x.classList.remove("on")});b.classList.add("on");cur=b.dataset.k;run()})});
 document.querySelectorAll("[data-copy]").forEach(function(b){b.addEventListener("click",function(){try{navigator.clipboard.writeText(b.dataset.copy);var t=b.textContent;b.textContent="Скопировано";setTimeout(function(){b.textContent=t},1800)}catch(e){}})});
 var m=location.hash.match(/^#k-(\\w+)/);if(m){var b=document.querySelector('.kat-bar button[data-k="'+m[1]+'"]');if(b)b.click()}})();</script>'''
+
+
+MCSS = """
+.sp.hasph .spk,.sp.hasph .sph,.sp.hasph .spf{margin-right:90px}
+.sp .spph{position:absolute;top:16px;right:16px;width:78px;height:78px;border-radius:14px;background:#E9EEF5 center/cover;border:2px solid #fff;box-shadow:0 6px 16px rgba(16,31,59,.18)}
+.kgm{margin:18px 0 0;padding:18px 20px;border-radius:18px;background:linear-gradient(165deg,#FFFBF1,#F6EEDB);border:1.5px solid rgba(214,177,92,.55);box-shadow:0 8px 22px rgba(16,31,59,.08)}
+.kgm-h b{display:block;font-size:19px;font-weight:800;color:var(--navy,#101F3B)}.kgm-h span{display:block;margin-top:3px;font-size:13.5px;color:var(--text-2,#4B5567)}
+.kgm-bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.kgm-bar button{height:40px;padding:0 15px;border-radius:999px;border:1.5px solid var(--gold,#D6B15C);background:#fff;color:var(--navy,#101F3B);font:700 14px var(--font,inherit);cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.kgm-bar button:hover{transform:translateY(-1px);background:#FFF6DF}
+.kgm-bar button.on{background:var(--navy,#101F3B);border-color:var(--navy,#101F3B);color:#fff}
+.kgm-bar button i{font-style:normal;margin-left:6px;opacity:.6;font-weight:600}
+.kgm-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}.kgm-g[hidden]{display:none}
+@media (max-width:999px){.kgm-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:699px){.kgm{padding:14px}.kgm-g{grid-template-columns:1fr}.kgm-bar{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.kgm-bar button{flex:none}.sp .spph{width:64px;height:64px}.sp.hasph .spk,.sp.hasph .sph,.sp.hasph .spf{margin-right:74px}}
+"""
+
+MJS = """<script>(function(){var w=document.getElementById("kgm");if(!w)return;var g=w.querySelector(".kgm-g"),bs=w.querySelectorAll(".kgm-bar button"),cur="";
+bs.forEach(function(b){b.addEventListener("click",function(){var k=b.dataset.k;if(cur===k){cur="";g.hidden=true;bs.forEach(function(x){x.classList.remove("on")});return}
+cur=k;bs.forEach(function(x){x.classList.toggle("on",x===b)});g.hidden=false;g.querySelectorAll(".kc").forEach(function(c){c.hidden=!(k==="all"||c.dataset.k===k)});
+try{gtag("event","katalog_main",{k:k})}catch(e){}})});
+g.querySelectorAll("[data-copy]").forEach(function(b){b.addEventListener("click",function(){try{navigator.clipboard.writeText(b.dataset.copy);var t=b.textContent;b.textContent="Скопировано";setTimeout(function(){b.textContent=t},1800)}catch(e){}})})})();</script>"""
+
+
+def katm():
+    """13.12.2026 (Евгений): каталог специалистов прямо на главной под избранными карточками —
+    нажал направление, карточки раскрылись тут же; повторное нажатие сворачивает"""
+    kats = [k for k in DATA['kategorii'] if any(c['kategoriya'] == k['id'] for c in DATA['karty'])]
+    name = {k['id']: k['name'] for k in DATA['kategorii']}
+    cnt = lambda k: sum(1 for c in DATA['karty'] if c['kategoriya'] == k)
+    btns = f'<button type="button" data-k="all">Все<i>{len(DATA["karty"])}</i></button>' + ''.join(
+        f'<button type="button" data-k="{k["id"]}">{esc(k["name"])}<i>{cnt(k["id"])}</i></button>' for k in kats)
+    cards = ''.join(card_cat(c, name[c['kategoriya']]).replace('src=katalog', 'src=main-katalog') for c in DATA['karty'])
+    return (f'<style>{CSS}{MCSS}</style><div class="kgm" id="kgm"><div class="kgm-h"><b>Все специалисты по направлениям</b>'
+            f'<span>Выберите направление, и специалисты откроются прямо здесь</span></div><div class="kgm-bar">{btns}</div>'
+            f'<div class="kgm-g" hidden>{cards}</div></div>{MJS}')
 
 
 def page():
@@ -129,7 +171,7 @@ def main():
     # ряд избранных на главной
     p = SITE / 'index.html'; s = p.read_text(encoding='utf-8')
     fav = ''.join(card_main(c) for c in DATA['karty'] if c.get('glavnaya'))
-    block = f'<!--spec--><div class="spg">{fav}</div><!--/spec-->'
+    block = f'<!--spec--><div class="spg">{fav}</div>{katm()}<!--/spec-->'
     if '<!--spec-->' in s:
         s = re.sub(r'<!--spec-->.*?<!--/spec-->', lambda m: block, s, count=1, flags=re.S)
     else:
