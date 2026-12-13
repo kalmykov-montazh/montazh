@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-13T12:25Z",
+ "obnovleno": "2026-12-13T12:45Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 0 подходящих из 5 свежих",
-  "RTVE: 0 подходящих из 84 свежих",
-  "El País: 0 подходящих из 4 свежих",
+  "RTVE: 0 подходящих из 96 свежих",
+  "El País: 0 подходящих из 5 свежих",
   "El Mundo: 0 подходящих из 6 свежих",
   "20minutos: 4 подходящих из 23 свежих",
-  "Europa Press: 2 подходящих из 8 свежих",
+  "Europa Press: 1 подходящих из 8 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
@@ -64,6 +64,26 @@
      "zagolovok": "Sánchez y Feijóo encaran su cita en Moncloa enfrentados sobre qué debe hacer el Gobierno en funciones - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN1JmR0l4ME5LWTVVX2F2bG9KQk8wcHdicTg0bnd5YkRaYm1ibWZYY0hyejFrV3FYOTdnQTFHSU5PRlV4UGs1c1pGaEpRWHBJY0Vha0U0a2Jla2M1WTVUQTk5ODBrZXM2OWpuV19IX0RyZEswdkJ2bmMtajEzR3ptcEVXSElkS29l?oc=5",
      "vremya": "2026-12-13T10:24Z"
+    }
+   ]
+  },
+  {
+   "tema": "El nuevo Gobierno israelí anuncia el regreso de la representación diplomática a España",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-13T12:25Z",
+   "poslednee": "2026-12-13T12:25Z",
+   "ssylki": [
+    "https://www.europapress.es/internacional/noticia-nuevo-gobierno-israeli-anuncia-regreso-representacion-diplomatica-espana-20261213132507.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El nuevo Gobierno israelí anuncia el regreso de la representación diplomática a España",
+     "ssylka": "https://www.europapress.es/internacional/noticia-nuevo-gobierno-israeli-anuncia-regreso-representacion-diplomatica-espana-20261213132507.html",
+     "vremya": "2026-12-13T12:25Z"
     }
    ]
   },
