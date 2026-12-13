@@ -127,5 +127,5 @@ jobs:
           else:
               print(f"::notice::{sys.argv[1]}: чисто")
           PY
-            [ -f changed ] && rclone copyto t.json "$Z/$n" && rm changed
+            if [ -f changed ]; then rclone copyto t.json "$Z/$n" && rm changed; fi
           done
