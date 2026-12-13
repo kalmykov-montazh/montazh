@@ -1,11 +1,11 @@
 {
- "obnovleno": "2026-12-13T20:09Z",
+ "obnovleno": "2026-12-13T20:29Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 5 свежих",
-  "RTVE: 0 подходящих из 46 свежих",
-  "El País: 1 подходящих из 9 свежих",
-  "El Mundo: 0 подходящих из 1 свежих",
+  "EFE: 0 подходящих из 4 свежих",
+  "RTVE: 0 подходящих из 56 свежих",
+  "El País: 1 подходящих из 8 свежих",
+  "El Mundo: 1 подходящих из 3 свежих",
   "20minutos: 1 подходящих из 20 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
@@ -51,6 +51,26 @@
      "zagolovok": "La comunidad educativa exige negociar tras dos meses de huelga en Madrid - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SY3pZX3NwZzhsNHlhYjhKeEFEOExLdS1vUEl5NF9nQmVWU3dyRVp6cWlVX0dWVHg1bkwyM3Nfbi00aHQ3RVdyaEE0MlZGTnV3bEFaLWlnZ3VVbnJuV1d4eE1Ld21oV0tGTnRaZUE0MnNNX3pRTG1VVnRR?oc=5",
      "vremya": "2026-12-13T16:05Z"
+    }
+   ]
+  },
+  {
+   "tema": "Renfe acepta restablecer el tráfico en la línea del AVE Madrid-Sevilla pero avisa a Adif de que hay \"anomalías\" en la vía",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-13T20:03Z",
+   "poslednee": "2026-12-13T20:03Z",
+   "ssylki": [
+    "https://www.elmundo.es/economia/2026/12/13/6b1ec957fdddff35148b459d.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Renfe acepta restablecer el tráfico en la línea del AVE Madrid-Sevilla pero avisa a Adif de que hay \"anomalías\" en la vía",
+     "ssylka": "https://www.elmundo.es/economia/2026/12/13/6b1ec957fdddff35148b459d.html",
+     "vremya": "2026-12-13T20:03Z"
     }
    ]
   },
