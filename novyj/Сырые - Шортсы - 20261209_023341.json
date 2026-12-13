@@ -95,5 +95,6 @@
   "top": "РЕБЁНОК НА ЗАЩИТЕ",
   "bot": "ВНЖ|НА 5 ЛЕТ"
  },
- "sait": "auto"
+ "sait": "auto",
+ "pic_low": true
 }
