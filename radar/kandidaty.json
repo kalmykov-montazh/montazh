@@ -1,27 +1,28 @@
 {
- "obnovleno": "2026-12-13T13:05Z",
+ "obnovleno": "2026-12-13T13:25Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 7 свежих",
-  "RTVE: 0 подходящих из 81 свежих",
-  "El País: 1 подходящих из 4 свежих",
-  "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 5 подходящих из 24 свежих",
+  "EFE: 0 подходящих из 8 свежих",
+  "RTVE: 0 подходящих из 73 свежих",
+  "El País: 1 подходящих из 3 свежих",
+  "El Mundo: 0 подходящих из 6 свежих",
+  "20minutos: 2 подходящих из 23 свежих",
   "Europa Press: 1 подходящих из 8 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
   {
-   "tema": "El nuevo Gobierno de Israel anuncia el regreso de su embajador a España",
+   "tema": "El nuevo Gobierno de Israel anuncia que volverá a tener embajador en Madrid",
    "izdaniy": 2,
    "izdaniya": [
     "El País",
     "Europa Press"
    ],
    "pervoe": "2026-12-13T12:25Z",
-   "poslednee": "2026-12-13T12:55Z",
+   "poslednee": "2026-12-13T13:04Z",
    "ssylki": [
     "https://www.europapress.es/internacional/noticia-nuevo-gobierno-israeli-anuncia-regreso-representacion-diplomatica-espana-20261213132507.html",
+    "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
     "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html"
    ],
    "zametki": [
@@ -36,6 +37,12 @@
      "zagolovok": "El nuevo Gobierno de Israel anuncia el regreso de su embajador a España",
      "ssylka": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
      "vremya": "2026-12-13T12:55Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El nuevo Gobierno de Israel anuncia que volverá a tener embajador en Madrid",
+     "ssylka": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
+     "vremya": "2026-12-13T13:04Z"
     }
    ]
   },
