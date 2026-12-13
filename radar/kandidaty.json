@@ -1,16 +1,36 @@
 {
- "obnovleno": "2026-12-13T09:03Z",
+ "obnovleno": "2026-12-13T09:23Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 2 свежих",
-  "RTVE: 1 подходящих из 97 свежих",
+  "EFE: 0 подходящих из 4 свежих",
+  "RTVE: 1 подходящих из 100 свежих",
   "El País: 0 подходящих из 5 свежих",
   "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 0 подходящих из 20 свежих",
+  "20minutos: 1 подходящих из 10 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "Rescatan a 68 perros en una finca en Amposta y la Guardia Civil activa la ayuda al propietario en situación vulnerable",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-13T09:12Z",
+   "poslednee": "2026-12-13T09:12Z",
+   "ssylki": [
+    "https://www.20minutos.es/cataluna/tarragona/rescatan-68-perros-una-finca-amposta-guardia-civil-activa-ayuda-social-para-propietario-situacion-vulnerable_7072729_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Rescatan a 68 perros en una finca en Amposta y la Guardia Civil activa la ayuda al propietario en situación vulnerable",
+     "ssylka": "https://www.20minutos.es/cataluna/tarragona/rescatan-68-perros-una-finca-amposta-guardia-civil-activa-ayuda-social-para-propietario-situacion-vulnerable_7072729_0.html",
+     "vremya": "2026-12-13T09:12Z"
+    }
+   ]
+  },
   {
    "tema": "La Seguridad Social lo confirma: los años trabajados en otro país de la Unión Europea cuentan para la pensión de jubilación en España",
    "izdaniy": 1,
