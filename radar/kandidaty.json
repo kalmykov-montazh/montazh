@@ -1,16 +1,96 @@
 {
- "obnovleno": "2026-12-13T09:23Z",
+ "obnovleno": "2026-12-13T09:43Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 4 свежих",
-  "RTVE: 1 подходящих из 100 свежих",
-  "El País: 0 подходящих из 5 свежих",
-  "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 1 подходящих из 10 свежих",
-  "Europa Press: 0 подходящих из 0 свежих",
+  "EFE: 1 подходящих из 6 свежих",
+  "RTVE: 3 подходящих из 100 свежих",
+  "El País: 0 подходящих из 6 свежих",
+  "El Mundo: 0 подходящих из 2 свежих",
+  "20minutos: 4 подходящих из 13 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "Ojo al etilómetro: la DGT intensifica los controles la semana de las cenas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-13T09:38Z",
+   "poslednee": "2026-12-13T09:38Z",
+   "ssylki": [
+    "https://www.20minutos.es/motor/ojo-etilometro-dgt-intensifica-los-controles-semana-las-cenas-empresa_7072733_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Ojo al etilómetro: la DGT intensifica los controles la semana de las cenas",
+     "ssylka": "https://www.20minutos.es/motor/ojo-etilometro-dgt-intensifica-los-controles-semana-las-cenas-empresa_7072733_0.html",
+     "vremya": "2026-12-13T09:38Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los presupuestos, una prioridad del nuevo Gobierno condicionada por la lupa de Bruselas - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-13T09:28Z",
+   "poslednee": "2026-12-13T09:28Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCaXloM1Npbmw1am5nN2M1WHRCM2Y3eW90RFhDWTQtVzFvVEFxUnpLeHpUdWZ3amp0bG9fSWhIekI5bGpPUm1oZFBnVlRTQ0w4cEFRZWl4V1lVTEdlZXkxbi1fMWpjdGplMFBMazdmNHI?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Los presupuestos, una prioridad del nuevo Gobierno condicionada por la lupa de Bruselas - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCaXloM1Npbmw1am5nN2M1WHRCM2Y3eW90RFhDWTQtVzFvVEFxUnpLeHpUdWZ3amp0bG9fSWhIekI5bGpPUm1oZFBnVlRTQ0w4cEFRZWl4V1lVTEdlZXkxbi1fMWpjdGplMFBMazdmNHI?oc=5",
+     "vremya": "2026-12-13T09:28Z"
+    }
+   ]
+  },
+  {
+   "tema": "Así será la nueva Barcelona que crecerá alrededor de La Sagrera: miles de viviendas donde hubo vías",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-13T09:23Z",
+   "poslednee": "2026-12-13T09:23Z",
+   "ssylki": [
+    "https://www.20minutos.es/cataluna/barcelona/asi-sera-nueva-barcelona-que-crecera-alrededor-sagrera-miles-viviendas-donde-durante-decadas-hubo-vias_7068452_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Así será la nueva Barcelona que crecerá alrededor de La Sagrera: miles de viviendas donde hubo vías",
+     "ssylka": "https://www.20minutos.es/cataluna/barcelona/asi-sera-nueva-barcelona-que-crecera-alrededor-sagrera-miles-viviendas-donde-durante-decadas-hubo-vias_7068452_0.html",
+     "vremya": "2026-12-13T09:23Z"
+    }
+   ]
+  },
+  {
+   "tema": "Detenido un matrimonio en El Ejido que circulaba con su hijo de 12 años con 7.000 litros de gasolina",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-13T09:21Z",
+   "poslednee": "2026-12-13T09:21Z",
+   "ssylki": [
+    "https://www.20minutos.es/andalucia/almeria/detenido-un-matrimonio-ejido-que-circulaba-con-su-hijo-12-anos-con-7-000-litros-gasolina_7072735_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Detenido un matrimonio en El Ejido que circulaba con su hijo de 12 años con 7.000 litros de gasolina",
+     "ssylka": "https://www.20minutos.es/andalucia/almeria/detenido-un-matrimonio-ejido-que-circulaba-con-su-hijo-12-anos-con-7-000-litros-gasolina_7072735_0.html",
+     "vremya": "2026-12-13T09:21Z"
+    }
+   ]
+  },
   {
    "tema": "Rescatan a 68 perros en una finca en Amposta y la Guardia Civil activa la ayuda al propietario en situación vulnerable",
    "izdaniy": 1,
@@ -28,6 +108,46 @@
      "zagolovok": "Rescatan a 68 perros en una finca en Amposta y la Guardia Civil activa la ayuda al propietario en situación vulnerable",
      "ssylka": "https://www.20minutos.es/cataluna/tarragona/rescatan-68-perros-una-finca-amposta-guardia-civil-activa-ayuda-social-para-propietario-situacion-vulnerable_7072729_0.html",
      "vremya": "2026-12-13T09:12Z"
+    }
+   ]
+  },
+  {
+   "tema": "Viviendas colaborativas como modelo para envejecer en casa - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-13T09:10Z",
+   "poslednee": "2026-12-13T09:10Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVlNram00bnhUUzhkQ0x0ZzctaWI1TlhCQmd6ajZWMTh2NFlkT1NqNEpEZ09tZnM1SFZJeWJSTFZ3TUZTNjJaMlU2VTNCbVJQXzlocGNpQ3NtLXhHQV9XZkY5dUNRTHlpX0VqRzBBWTZOWUFqTnVYRVRUZEc5RERvclJLdEJlZU01SEdMLTBSZUt0RjcwdGo5azROY0VFa2cyNklPREVjWFJtRzB2amowU2NVQzQ3QzVUd0YxM2s5elNHX1hodm9ZbVdLZUhKLXlmMGc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Viviendas colaborativas como modelo para envejecer en casa - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVlNram00bnhUUzhkQ0x0ZzctaWI1TlhCQmd6ajZWMTh2NFlkT1NqNEpEZ09tZnM1SFZJeWJSTFZ3TUZTNjJaMlU2VTNCbVJQXzlocGNpQ3NtLXhHQV9XZkY5dUNRTHlpX0VqRzBBWTZOWUFqTnVYRVRUZEc5RERvclJLdEJlZU01SEdMLTBSZUt0RjcwdGo5azROY0VFa2cyNklPREVjWFJtRzB2amowU2NVQzQ3QzVUd0YxM2s5elNHX1hodm9ZbVdLZUhKLXlmMGc?oc=5",
+     "vremya": "2026-12-13T09:10Z"
+    }
+   ]
+  },
+  {
+   "tema": "Buenas Noticias TV - Acto de lanzamiento del 9º Congreso Evangélico - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-13T08:45Z",
+   "poslednee": "2026-12-13T08:45Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiREFVX3lxTE1VZnRZSFRReEpVNnB5d2pLMXRXRFlfS2Y3NHhVc2FmbVZCbmdmR2p4NDd3aTNqZUpyN2syX2VGMi1KUDBs?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Buenas Noticias TV - Acto de lanzamiento del 9º Congreso Evangélico - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1VZnRZSFRReEpVNnB5d2pLMXRXRFlfS2Y3NHhVc2FmbVZCbmdmR2p4NDd3aTNqZUpyN2syX2VGMi1KUDBs?oc=5",
+     "vremya": "2026-12-13T08:45Z"
     }
    ]
   },
