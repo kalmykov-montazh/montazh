@@ -1,16 +1,44 @@
 {
- "obnovleno": "2026-12-13T15:26Z",
+ "obnovleno": "2026-12-13T15:46Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 5 свежих",
-  "RTVE: 0 подходящих из 100 свежих",
-  "El País: 1 подходящих из 2 свежих",
-  "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 0 подходящих из 18 свежих",
-  "Europa Press: 0 подходящих из 1 свежих",
+  "EFE: 0 подходящих из 4 свежих",
+  "RTVE: 0 подходящих из 73 свежих",
+  "El País: 1 подходящих из 4 свежих",
+  "El Mundo: 0 подходящих из 6 свежих",
+  "20minutos: 1 подходящих из 19 свежих",
+  "Europa Press: 1 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Más de 30.000 personas secundan una marcha por la educación pública la víspera de cumplirse dos meses de huelga",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El País",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-13T15:12Z",
+   "poslednee": "2026-12-13T15:25Z",
+   "ssylki": [
+    "https://elpais.com/espana/madrid/2026-12-13/30000-personas-salen-a-las-calles-de-madrid-en-defensa-de-la-educacion-publica-despues-de-dos-meses-de-huelga.html",
+    "https://www.europapress.es/madrid/noticia-mas-30000-personas-secundan-marcha-educacion-publica-vispera-cumplirse-dos-meses-huelga-20261213162552.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "30.000 personas salen a las calles de Madrid en defensa de la educación pública después de dos meses de huelga",
+     "ssylka": "https://elpais.com/espana/madrid/2026-12-13/30000-personas-salen-a-las-calles-de-madrid-en-defensa-de-la-educacion-publica-despues-de-dos-meses-de-huelga.html",
+     "vremya": "2026-12-13T15:12Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Más de 30.000 personas secundan una marcha por la educación pública la víspera de cumplirse dos meses de huelga",
+     "ssylka": "https://www.europapress.es/madrid/noticia-mas-30000-personas-secundan-marcha-educacion-publica-vispera-cumplirse-dos-meses-huelga-20261213162552.html",
+     "vremya": "2026-12-13T15:25Z"
+    }
+   ]
+  },
   {
    "tema": "El nuevo Gobierno de Israel anuncia que volverá a tener embajador en Madrid",
    "izdaniy": 2,
@@ -75,22 +103,22 @@
    ]
   },
   {
-   "tema": "30.000 personas salen a las calles de Madrid en defensa de la educación pública después de dos meses de huelga",
+   "tema": "Qué es 'Dunkelflaute', el fenómeno meteorológico que dispara el precio de la luz y alerta a Europa",
    "izdaniy": 1,
    "izdaniya": [
-    "El País"
+    "20minutos"
    ],
-   "pervoe": "2026-12-13T15:12Z",
-   "poslednee": "2026-12-13T15:12Z",
+   "pervoe": "2026-12-13T15:30Z",
+   "poslednee": "2026-12-13T15:30Z",
    "ssylki": [
-    "https://elpais.com/espana/madrid/2026-12-13/30000-personas-salen-a-las-calles-de-madrid-en-defensa-de-la-educacion-publica-despues-de-dos-meses-de-huelga.html"
+    "https://www.20minutos.es/nacional/que-es-dunkelflaute-fenomeno-meteorologico-dispara-precio-luz-pone-alerta-europa_7072797_0.html"
    ],
    "zametki": [
     {
-     "izd": "El País",
-     "zagolovok": "30.000 personas salen a las calles de Madrid en defensa de la educación pública después de dos meses de huelga",
-     "ssylka": "https://elpais.com/espana/madrid/2026-12-13/30000-personas-salen-a-las-calles-de-madrid-en-defensa-de-la-educacion-publica-despues-de-dos-meses-de-huelga.html",
-     "vremya": "2026-12-13T15:12Z"
+     "izd": "20minutos",
+     "zagolovok": "Qué es 'Dunkelflaute', el fenómeno meteorológico que dispara el precio de la luz y alerta a Europa",
+     "ssylka": "https://www.20minutos.es/nacional/que-es-dunkelflaute-fenomeno-meteorologico-dispara-precio-luz-pone-alerta-europa_7072797_0.html",
+     "vremya": "2026-12-13T15:30Z"
     }
    ]
   },
@@ -140,51 +168,17 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-13T09:28Z",
+   "pervoe": "2026-12-13T10:24Z",
    "poslednee": "2026-12-13T10:24Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCaXloM1Npbmw1am5nN2M1WHRCM2Y3eW90RFhDWTQtVzFvVEFxUnpLeHpUdWZ3amp0bG9fSWhIekI5bGpPUm1oZFBnVlRTQ0w4cEFRZWl4V1lVTEdlZXkxbi1fMWpjdGplMFBMazdmNHI?oc=5",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN1JmR0l4ME5LWTVVX2F2bG9KQk8wcHdicTg0bnd5YkRaYm1ibWZYY0hyejFrV3FYOTdnQTFHSU5PRlV4UGs1c1pGaEpRWHBJY0Vha0U0a2Jla2M1WTVUQTk5ODBrZXM2OWpuV19IX0RyZEswdkJ2bmMtajEzR3ptcEVXSElkS29l?oc=5"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "Los presupuestos, una prioridad del nuevo Gobierno condicionada por la lupa de Bruselas - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCaXloM1Npbmw1am5nN2M1WHRCM2Y3eW90RFhDWTQtVzFvVEFxUnpLeHpUdWZ3amp0bG9fSWhIekI5bGpPUm1oZFBnVlRTQ0w4cEFRZWl4V1lVTEdlZXkxbi1fMWpjdGplMFBMazdmNHI?oc=5",
-     "vremya": "2026-12-13T09:28Z"
-    },
-    {
-     "izd": "EFE",
      "zagolovok": "Sánchez y Feijóo encaran su cita en Moncloa enfrentados sobre qué debe hacer el Gobierno en funciones - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN1JmR0l4ME5LWTVVX2F2bG9KQk8wcHdicTg0bnd5YkRaYm1ibWZYY0hyejFrV3FYOTdnQTFHSU5PRlV4UGs1c1pGaEpRWHBJY0Vha0U0a2Jla2M1WTVUQTk5ODBrZXM2OWpuV19IX0RyZEswdkJ2bmMtajEzR3ptcEVXSElkS29l?oc=5",
      "vremya": "2026-12-13T10:24Z"
-    }
-   ]
-  },
-  {
-   "tema": "Ojo al etilómetro: la DGT intensifica los controles la semana de las cenas de empresa",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-13T09:38Z",
-   "poslednee": "2026-12-13T09:38Z",
-   "ssylki": [
-    "https://www.20minutos.es/motor/ojo-etilometro-dgt-intensifica-los-controles-semana-las-cenas-empresa_7072733_0.html",
-    "https://www.20minutos.es/motor/ojo-etilometro-dgt-intensifica-los-controles-semana-las-cenas-empresa_7072733_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Ojo al etilómetro: la DGT intensifica los controles la semana de las cenas",
-     "ssylka": "https://www.20minutos.es/motor/ojo-etilometro-dgt-intensifica-los-controles-semana-las-cenas-empresa_7072733_0.html",
-     "vremya": "2026-12-13T09:38Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Ojo al etilómetro: la DGT intensifica los controles la semana de las cenas de empresa",
-     "ssylka": "https://www.20minutos.es/motor/ojo-etilometro-dgt-intensifica-los-controles-semana-las-cenas-empresa_7072733_0.html",
-     "vremya": "2026-12-13T09:38Z"
     }
    ]
   }
