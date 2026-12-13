@@ -53,7 +53,7 @@ def build(check=False):
         ('hreflang="uk" href="https://kalmykovgroup.com/ua.html"', 'hreflang="uk" href="https://kalmykovgroup.com/ua"'),
         ('content="ru_RU"', 'content="uk_UA"'),
         ('<meta property="og:url" content="https://kalmykovgroup.com/">', '<meta property="og:url" content="https://kalmykovgroup.com/ua">'),
-        ('/go/chek"', '/go/chekua"'), ('start=chek_site', 'start=chekua_site'),
+        ('/go/chek"', '/go/chekua"'), ('start=chek_site', 'start=chekua_site'), ('start=oshibki_main', 'start=oshibkiua_main'),  # 13.12.2026 кнопка шпаргалки в бот
         ('chek-list-arenda.pdf', 'chek-list-arenda-ua.pdf'),
         ('href="/gaidy/oshibki-perehod-s-zashchity-na-vnzh?src=glavnaya"', 'href="/gaidy/oshibki-perehod-s-zashchity-na-vnzh-ua?src=glavnaya"'),  # 13.12.2026 шпаргалка ошибок UA
         ('/gaidy/img/oshibki-thumb.jpg', '/gaidy/img/oshibki-thumb-ua.jpg'),

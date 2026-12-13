@@ -169,41 +169,48 @@ DEAL = {'alinovym': '−70%', 'amazonofertas': 'Скидки дня'}   # 10.12.
 # 10.12.2026: значки на EN/ES главной — на языке страницы (раньше там была кириллица)
 DEAL_X = {'en': {'amazonofertas': 'Deals of the day'},
           'es': {'amazonofertas': 'Ofertas del día'}}
-# (ключ /go, текст, до какой даты включительно ГГГГ-ММ-ДД или '')
+# (ключ /go, текст, до какой даты включительно ГГГГ-ММ-ДД или '') — тексты старой бегущей строки (оставлены для истории)
 TICKER = [
-    ('alinovym', '🔥 AliExpress: до −70% на первый заказ для новых покупателей', ''),
-    ('amazonofertas', '⚡ Скидки дня на Amazon Испании — каждый день новые', ''),
-    ('simbye', '📶 eSIM для поездок −15% по промокоду KALMYKOV', ''),
+    ('alinovym', 'AliExpress: до −70% на первый заказ для новых покупателей', ''),
+    ('amazonofertas', 'Скидки дня на Amazon Испании — каждый день новые', ''),
+    ('simbye', 'eSIM для поездок −15% по промокоду KALMYKOV', ''),
 ]
-# 11.12.2026: бегущая строка и красный значок скидки на EN/ES главных (раньше там не было стилей — карточка AliExpress разъезжалась)
-TICKER_X = {
-    'en': [('alinovym', '🔥 AliExpress: up to −70% on your first order as a new customer'),
-           ('amazonofertas', '⚡ Amazon Spain deals of the day, new every day'),
-           ('simbye', '📶 Travel eSIM −15% with promo code KALMYKOV')],
-    'es': [('alinovym', '🔥 AliExpress: hasta −70 % en tu primer pedido como cliente nuevo'),
-           ('amazonofertas', '⚡ Ofertas del día de Amazon España, nuevas cada día'),
-           ('simbye', '📶 eSIM para viajar con −15 % usando el código KALMYKOV')],
-}
+# 13.12.2026 (второй дизайнерский проход): красная бегущая строка заменена спокойными промокарточками.
+# Скидки и ссылки те же. Карточка с датой «до» прячется сама после этой даты.
+# (ключ /go, класс, фото, до какой даты, {язык: (надзаголовок, заголовок, подпись, кнопка)})
+PROMOS = [
+    ('amazonofertas', 'kp-amz', 'photo-1607082349566-187342175e2f', '', {
+        'ru': ('Amazon <i>España</i>', 'Скидки дня на Amazon Испании', 'Каждый день новые предложения, доставка по Испании', 'Смотреть'),
+        'en': ('Amazon <i>España</i>', 'Amazon Spain deals of the day', 'New offers every day, delivery across Spain', 'View deals'),
+        'es': ('Amazon <i>España</i>', 'Ofertas del día de Amazon España', 'Nuevas ofertas cada día, envío a toda España', 'Ver ofertas')}),
+    ('alinovym', 'kp-ali', 'photo-1607082348824-0a96f2a4b9da', '', {
+        'ru': ('AliExpress', 'До −70% на первый заказ', 'Скидка для тех, кто ещё не покупал на AliExpress', 'Получить'),
+        'en': ('AliExpress', 'Up to −70% on your first order', 'For customers who have never ordered on AliExpress', 'Get it'),
+        'es': ('AliExpress', 'Hasta −70 % en tu primer pedido', 'Para quien aún no ha comprado en AliExpress', 'Obtener')}),
+    ('simbye', 'kp-esim', 'photo-1512941937669-90a1b58e7e9c', '', {
+        'ru': ('eSIM <i>для поездок</i>', '−15% по промокоду <span class="kp-code">KALMYKOV</span>', 'Интернет в 190+ странах без роуминга', 'Купить'),
+        'en': ('eSIM <i>for travel</i>', '−15% with code <span class="kp-code">KALMYKOV</span>', 'Data in 190+ countries without roaming', 'Buy'),
+        'es': ('eSIM <i>para viajar</i>', '−15 % con el código <span class="kp-code">KALMYKOV</span>', 'Internet en más de 190 países sin roaming', 'Comprar')}),
+]
 TICK_LABEL = {'ru': 'Скидки сейчас', 'en': 'Deals now', 'es': 'Ofertas ahora'}
 
 
 def ticker(lang='ru'):
+    """Промокарточки над витриной магазинов (имя функции прежнее — его зовут сборщики EN/ES)."""
     import datetime
     today = datetime.date.today().isoformat()
-    rows = TICKER if lang == 'ru' else [(k, t, u) for k, t in TICKER_X[lang] for kk, _, u in TICKER if kk == k]
     src = 'tick' if lang == 'ru' else 'tick_' + lang
-    items = ''.join(('<a href="/go/%s?src=' + src + '" target="_blank" rel="sponsored noopener"%s>%s</a>')
-                    % (k, (' data-until="%s"' % u) if u else '', html.escape(t)) for k, t, u in rows if not u or u >= today)
-    css = ('<style>.kg-tick{position:relative;overflow:hidden;margin:0 0 14px;border-radius:12px;background:linear-gradient(90deg,#d50000,#ff6d00);border:2px solid #111;box-shadow:0 4px 14px rgba(213,0,0,.25)}'
-           '.kg-tick .tr{display:flex;width:max-content;animation:kgtick 38s linear infinite}.kg-tick:hover .tr{animation-play-state:paused}'
-           '.kg-tick a{flex:0 0 auto;padding:10px 26px;color:#fff;font:800 15px/1.2 var(--body,sans-serif);text-decoration:none;white-space:nowrap;text-shadow:0 1px 0 rgba(0,0,0,.35)}'
-           '.kg-tick a:hover{text-decoration:underline}@keyframes kgtick{from{transform:translateX(0)}to{transform:translateX(-50%)}}'
-           '@media(prefers-reduced-motion:reduce){.kg-tick .tr{animation:none;flex-wrap:wrap;width:auto}}'
-           '.promo a{position:relative}.promo .deal{position:absolute;top:-8px;right:-6px;background:#d50000;color:#fff;font:900 12px/1 var(--body,sans-serif);padding:5px 8px;border-radius:999px;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.3);transform:rotate(6deg);animation:kgdeal 1.8s ease-in-out infinite}'
-           '@keyframes kgdeal{0%,100%{transform:rotate(6deg) scale(1)}50%{transform:rotate(6deg) scale(1.12)}}</style>')
-    js = ('<script>(function(){var d=new Date().toISOString().slice(0,10);document.querySelectorAll(".kg-tick a[data-until]").forEach(function(a){if(a.dataset.until<d)a.remove()})})()</script>')
-    # строка дублируется, чтобы бежала без разрыва
-    return '%s<div class="kg-tick" aria-label="%s"><div class="tr">%s%s</div></div>%s' % (css, TICK_LABEL[lang], items, items.replace('<a ', '<a aria-hidden="true" tabindex="-1" '), js)
+    cards = ''
+    for k, cls, ph, until, tx in PROMOS:
+        if until and until < today: continue
+        eye, t, sub, go = tx.get(lang, tx['ru'])
+        cards += ('<a class="kp %s" href="/go/%s?src=%s" target="_blank" rel="sponsored noopener"%s>'
+                  '<span class="kp-ph" style="background-image:url(%s)" aria-hidden="true"></span>'
+                  '<span class="kp-tx"><span class="kp-k">%s</span><b class="kp-t">%s</b><span class="kp-s">%s</span></span>'
+                  '<span class="kp-go">%s →</span></a>') % (cls, k, src, (' data-until="%s"' % until) if until else '',
+                                                           html.escape(U % (ph, 160, 160)), eye, t, html.escape(sub), html.escape(go))
+    js = ('<script>(function(){var d=new Date().toISOString().slice(0,10);document.querySelectorAll(".kp[data-until]").forEach(function(a){if(a.dataset.until<d)a.remove()})})()</script>')
+    return '<div class="kp-row" aria-label="%s">%s</div>%s' % (TICK_LABEL[lang], cards, js)
 
 
 def card(k, sec, t, sub, ph, src='home'):

@@ -755,3 +755,169 @@ a.trip-all.spec-all{margin-top:14px}
 
 /* 10.12.2026: витрина гайдов — 3 на виду, остальные в «Ещё гайды» */
 .ngmore{margin-top:18px}.ngmore>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:12px;width:100%;box-sizing:border-box;min-height:60px;padding:12px 22px;border-radius:14px;border:0;background:var(--navy);color:#fff;font:800 18px/1.25 var(--font);text-align:center;box-shadow:0 8px 22px rgba(20,40,80,.22);transition:transform .15s,box-shadow .15s}.ngmore>summary:hover{transform:translateY(-1px);box-shadow:0 12px 26px rgba(20,40,80,.3)}.ngmore>summary::-webkit-details-marker{display:none}.ngmore>summary:after{content:"▾";font-size:22px;transition:transform .2s}.ngmore[open]>summary:after{transform:rotate(180deg)}.ngmore>summary .ngcnt{display:inline-flex;align-items:center;justify-content:center;min-width:30px;height:30px;padding:0 8px;border-radius:15px;background:#E8B14A;color:var(--navy);font-size:15px}.ngmore>.ngw{margin-top:16px}
+
+/* =====================================================================
+   v9 · 13.12.2026 — второй дизайнерский проход (задание дизайнера).
+   Бесплатные PDF (3D-брошюры), промокарточки Amazon/AliExpress/eSIM,
+   единая витрина магазинов и сервисов, специалисты, кнопка «ещё гайды».
+   ===================================================================== */
+
+/* ---------- v9.1 Бесплатные PDF — две карточки с 3D-брошюрами ---------- */
+.fmcol{display:flex;flex-direction:column;gap:14px;min-width:0}
+.fm{flex:1 1 0;display:grid;grid-template-columns:172px minmax(0,1fr);gap:18px;align-items:stretch;
+  padding:14px 18px 14px 14px;border-radius:var(--r-lg);background:#fff;border:1px solid var(--border);box-shadow:var(--sh-1);min-height:214px}
+.fm-st{position:relative;border-radius:12px;overflow:hidden;display:grid;place-items:center;perspective:900px;
+  background:radial-gradient(120% 90% at 30% 20%,#FFFFFF 0,#F3F5F8 62%,#E9EDF3 100%)}
+.fm-z .fm-st{background:radial-gradient(120% 90% at 70% 20%,#FFFFFF 0,#F7F2EC 60%,#EFE6DC 100%)}
+.fm-st::after{content:"";position:absolute;left:18%;right:14%;bottom:12%;height:16px;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(16,31,59,.30),rgba(16,31,59,0));filter:blur(2px);z-index:0}
+.bk{position:relative;z-index:1;width:112px;height:150px;transform-style:preserve-3d;transition:transform .5s var(--ease)}
+.bk-a{transform:rotateY(24deg) rotateX(5deg) rotateZ(-1.5deg)}
+.bk-z{transform:rotateY(-16deg) rotateX(4deg) rotateZ(1.5deg)}
+.fm:hover .bk-a{transform:rotateY(16deg) rotateX(3deg) rotateZ(-1deg)}
+.fm:hover .bk-z{transform:rotateY(-9deg) rotateX(3deg) rotateZ(1deg)}
+/* корешок (слева) и обрез страниц (справа) */
+.bk::before{content:"";position:absolute;left:0;top:0;width:14px;height:100%;transform-origin:left center;transform:rotateY(90deg)}
+.bk::after{content:"";position:absolute;right:0;top:2px;width:12px;height:calc(100% - 4px);transform-origin:right center;transform:rotateY(-90deg);
+  background:repeating-linear-gradient(90deg,#FFFFFF 0 1px,#E6E9EF 1px 2px)}
+.bk-c{position:absolute;inset:0;display:flex;flex-direction:column;padding:12px 11px 10px;border-radius:2px 6px 6px 2px;overflow:hidden;
+  box-shadow:inset 3px 0 0 rgba(0,0,0,.12),inset -1px 0 0 rgba(255,255,255,.08)}
+.bk-e{font:800 7.5px/1 var(--font);letter-spacing:.16em;text-transform:uppercase}
+.bk-t{display:block;font:800 12.5px/1.18 var(--font);letter-spacing:-.01em}
+.bk-f{margin-top:auto;font:800 6.5px/1 var(--font);letter-spacing:.18em;text-transform:uppercase}
+/* обложка 1 — тёмно-синяя с золотом */
+.bk-a::before{background:linear-gradient(90deg,#08111F,#162A4C);box-shadow:inset 0 10px 0 -8px #D6B15C,inset 0 -10px 0 -8px #D6B15C}
+.bk-a .bk-c{background:linear-gradient(160deg,#1B3153 0%,#101F3B 55%,#0B162B 100%);color:#fff}
+.bk-a .bk-c::after{content:"";position:absolute;inset:5px;border:1px solid rgba(214,177,92,.45);border-radius:2px 4px 4px 2px;pointer-events:none}
+.bk-a .bk-e{color:#D6B15C}
+.bk-a .bk-r{display:block;width:22px;height:2px;margin:8px 0 9px;background:#D6B15C}
+.bk-a .bk-t{color:#fff}
+.bk-ln{display:flex;flex-direction:column;gap:6px;margin-top:11px}
+.bk-ln i{position:relative;display:block;height:2px;margin-left:12px;border-radius:2px;background:rgba(255,255,255,.22)}
+.bk-ln i:nth-child(2){width:70%}.bk-ln i:nth-child(3){width:82%}
+.bk-ln i::before{content:"";position:absolute;left:-12px;top:-3px;width:7px;height:7px;border-radius:2px;border:1.2px solid #D6B15C;box-sizing:border-box}
+.bk-a .bk-f{color:rgba(214,177,92,.9)}
+/* обложка 2 — светлая с терракотой */
+.bk-z::before{background:linear-gradient(90deg,#9A4A2A,#C0683F)}
+.bk-z .bk-c{background:linear-gradient(165deg,#FFFDF9 0%,#FBF5EC 60%,#F4EADD 100%);color:var(--navy);box-shadow:inset 3px 0 0 rgba(154,74,42,.25)}
+.bk-z .bk-c::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:#C0683F}
+.bk-z .bk-e{margin-top:6px;color:#A9552F}
+.bk-z .bk-t{margin-top:10px;font-size:15px;color:#101F3B}
+.bk-s{display:block;margin-top:6px;font:600 8px/1.3 var(--font);color:#5B6578}
+.bk-n{position:absolute;right:9px;bottom:16px;font:800 44px/1 var(--font);color:rgba(192,104,63,.16)}
+.bk-z .bk-f{color:#101F3B;opacity:.7}
+/* текст карточки */
+.fm-tx{display:flex;flex-direction:column;align-items:flex-start;min-width:0;padding:4px 0 2px}
+.fm-k{display:inline-flex;align-items:center;gap:6px;padding:4px 9px;border-radius:7px;background:var(--bg);border:1px solid var(--border);
+  color:var(--navy);font:800 10.5px/1.1 var(--font);letter-spacing:.1em;text-transform:uppercase}
+.fm-k::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.fm-z .fm-k::before{background:#C0683F}
+.fm h2{margin:9px 0 6px;font-size:17px;line-height:1.28;font-weight:800;color:var(--navy);letter-spacing:-.01em}
+.fm h2 a{color:inherit;text-decoration:none}.fm h2 a:hover{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+.fm p{margin:0 0 14px;font-size:13.5px;line-height:1.5;color:var(--text-2)}
+.fm-b{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:42px;padding:0 18px;border-radius:11px;
+  border:1.5px solid var(--navy);background:#fff;color:var(--navy);font:800 14px/1.1 var(--font);text-decoration:none;white-space:nowrap;
+  transition:background .2s,color .2s,transform .2s}
+.fm-b svg{color:#229ED9;transition:color .2s}
+.fm-b:hover{background:var(--navy);color:#fff;transform:translateY(-1px)}.fm-b:hover svg{color:#fff}
+.fm .ckcnt{margin-top:8px}
+@media (max-width:1000px){.fmcol{flex-direction:row}.fm{flex:1 1 0}}
+@media (max-width:760px){.fmcol{flex-direction:column}}
+@media (max-width:560px){
+  .fm{grid-template-columns:1fr;gap:12px;padding:12px;min-height:0}
+  .fm-st{height:156px}
+  .fm-tx{padding:0 4px 4px}
+  .fm h2{font-size:16.5px}
+  .fm-b{width:100%;white-space:normal;text-align:center}
+}
+
+/* ---------- v9.2 «Ещё гайды» — спокойнее, без тяжёлой тёмной полосы ---------- */
+.ngmore>summary{background:#fff;color:var(--navy);border:1px solid var(--border);box-shadow:var(--sh-1);font-size:16px;min-height:54px}
+.ngmore>summary:hover{box-shadow:var(--sh-2);border-color:#D5DCE6}
+.ngmore>summary .ngcnt{background:var(--gold-soft);color:var(--gold-ink)}
+
+/* ---------- v9.3 Промокарточки Amazon · AliExpress · eSIM (вместо красной строки) ---------- */
+.kp-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 14px}
+.kp{position:relative;display:grid;grid-template-columns:64px minmax(0,1fr) auto;align-items:center;gap:14px;padding:14px 16px;border-radius:var(--r-md);
+  text-decoration:none;color:var(--text);border:1px solid var(--border);background:#fff;box-shadow:var(--sh-1);transition:transform .2s var(--ease),box-shadow .2s}
+.kp:hover{transform:translateY(-2px);box-shadow:var(--sh-2)}
+.kp::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:0 3px 3px 0;background:var(--navy)}
+.kp-ph{width:64px;height:64px;border-radius:12px;background:#E8ECF2 center/cover no-repeat;box-shadow:inset 0 0 0 1px rgba(16,31,59,.06)}
+.kp-tx{min-width:0;display:flex;flex-direction:column;gap:3px}
+.kp-k{font:800 10.5px/1.1 var(--font);letter-spacing:.12em;text-transform:uppercase;color:var(--text-2)}
+.kp-k i{font-style:normal;color:var(--gold-ink)}
+.kp-t{font-size:15.5px;font-weight:800;line-height:1.25;color:var(--navy)}
+.kp-s{font-size:12.5px;line-height:1.4;color:var(--text-2)}
+.kp-go{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:10px;border:1px solid var(--btn-border);background:#fff;
+  font:800 12.5px/1 var(--font);color:var(--navy);white-space:nowrap;transition:background .2s,color .2s}
+.kp:hover .kp-go{background:var(--navy);color:#fff;border-color:var(--navy)}
+.kp-code{display:inline-block;margin-left:2px;padding:2px 6px;border-radius:6px;border:1px dashed var(--gold);background:var(--gold-soft);
+  font:800 11px/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--navy);letter-spacing:.05em}
+/* Amazon — светлый холодный */
+.kp-amz{background:linear-gradient(180deg,#FFFFFF,#F7F9FC)}
+/* AliExpress — светлый тёплый */
+.kp-ali{background:linear-gradient(180deg,#FFFDF9,#FDF6EE);border-color:#F0E2D2}
+.kp-ali::before{background:#C0683F}
+.kp-ali .kp-k i{color:#A9552F}
+/* eSIM — белый с золотом */
+.kp-esim::before{background:var(--gold)}
+@media (max-width:1180px){.kp-row{grid-template-columns:1fr}.kp{grid-template-columns:56px minmax(0,1fr) auto}.kp-ph{width:56px;height:56px}}
+@media (max-width:560px){
+  .kp{grid-template-columns:48px minmax(0,1fr);gap:12px;padding:12px 12px 12px 14px}
+  .kp-ph{width:48px;height:48px;border-radius:10px}
+  .kp-go{display:none}
+  .kp-t{font-size:14.5px}
+}
+/* метки скидок на карточках — маленькие и спокойные */
+.promo a{position:relative}
+.promo .deal{position:absolute;top:8px;right:8px;padding:3px 7px;border-radius:6px;background:#FDF1E7;border:1px solid #F1D9C4;color:#9A4A2A;
+  font:800 10.5px/1.1 var(--font);letter-spacing:.02em;transform:none;animation:none;box-shadow:none}
+.promo a:has(.deal) b{padding-right:64px}
+
+/* ---------- v9.4 Единая витрина: магазины и сервисы ---------- */
+.promo a{min-height:78px;align-content:center}
+.promo .fire{width:48px;height:48px;flex-basis:48px;border-radius:12px;box-shadow:inset 0 0 0 1px rgba(16,31,59,.06)}
+.promo a{grid-template-columns:48px minmax(0,1fr)}
+.promo a>span:not(.fire):not(.deal):not(.code){display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.promo a b{display:inline;line-height:1.3}
+.rzv-it{min-width:0}
+.rzv-it b{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.rzv-it span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+/* главные инструменты поиска — с золотой линией сверху, выше по иерархии */
+.hp{background:#fff}
+.hp::before{content:"";position:absolute;left:18px;right:18px;top:-1px;height:3px;border-radius:0 0 3px 3px;background:var(--gold)}
+/* поиск билетов, машин, отелей и трансферов — сразу под заголовком, подборка сервисов ниже */
+section.trip[aria-labelledby=h-trip]{display:flex;flex-direction:column}
+section.trip[aria-labelledby=h-trip]>.trip-h{order:0}
+section.trip[aria-labelledby=h-trip]>#hub{order:1;margin-bottom:14px}
+section.trip[aria-labelledby=h-trip]>#promo{order:2}
+section.trip[aria-labelledby=h-trip]>.rzv{order:3}
+section.trip[aria-labelledby=h-trip]>.trip-n{order:4}
+
+/* ---------- v9.5 Специалисты — одна сетка, длинные тексты не ломают высоту ---------- */
+.sp .spp{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.spg .sp .spc{max-height:62px;overflow:hidden}
+.sp .sph{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.spg .sp .spph{width:66px;height:66px;border-radius:12px}
+.spg .sp.hasph .spk,.spg .sp.hasph .sph,.spg .sp.hasph .spf{margin-right:76px}
+.sp .spk{letter-spacing:.08em;white-space:normal}
+.sp .spf{font-size:13.5px}
+.sp .spb{min-height:44px}
+/* верхний ряд: разбор договора + бесплатные PDF (перенесено из старого блока главной) */
+@media (min-width:1001px){.toprow{grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);align-items:stretch}}
+.toprow>.rz{align-content:start;row-gap:12px;padding:18px 20px}.toprow>.rz h2{font-size:19px;margin:0}
+.toprow>.rz .rzl li{padding:8px 10px 8px 36px;font-size:13px}.toprow>.rz .rzl li::before{top:8px}
+.toprow>.rz .rzp div{padding:10px 12px}.toprow>.rz .rzgo{min-height:44px}.toprow>.rz .rztg{min-height:38px}
+.bk{width:120px;height:162px}
+.bk-a .bk-c{box-shadow:inset 3px 0 0 rgba(0,0,0,.25),14px 20px 28px -14px rgba(16,31,59,.55)}
+.bk-z .bk-c{box-shadow:inset 3px 0 0 rgba(154,74,42,.25),-10px 20px 28px -14px rgba(16,31,59,.40)}
+@media (max-width:760px){.fmcol>.fm{flex:none}}
+.promo a:has(.deal) b{padding-right:0}
+.promo a:has(.deal)>span:last-child{padding-right:54px}
+@media (max-width:1000px){.fmcol{flex-direction:column}.fmcol>.fm{flex:none}}
+/* две карточки одинаковой высоты при любой длине текста (RU/UA/EN/ES) */
+.fmcol{display:grid;grid-template-rows:1fr 1fr;grid-template-columns:minmax(0,1fr)}
+.fmcol>.fm{min-height:0}
+@media (min-width:1001px) and (max-width:1320px){.fm{grid-template-columns:132px minmax(0,1fr);gap:14px}.fm-st .bk{scale:.84}.fm h2{font-size:16px}}
+@media (max-width:1000px){.fmcol{grid-template-rows:auto;grid-template-columns:repeat(2,minmax(0,1fr))}.fm{grid-template-columns:1fr}.fm-st{height:170px}}
+@media (max-width:640px){.fmcol{grid-template-columns:1fr}.fm-st{height:156px}}
