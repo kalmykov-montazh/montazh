@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # 13.12.2026 (Евгений): «Полезные сервисы для поездок» и «Покупки» — как специалисты: под блоком на главной
 # полоса с направлениями, нажал — сервисы раскрываются прямо на главной, без перехода на отдельную страницу.
+# 13.12.2026 04:04 (Евгений): на кнопках разделов фото не нужно — чистые овалы, как у специалистов; фото только на карточках.
 # Источник — страницы /poezdki/ (разделы <section class="sec" id=…>) и /pokupki/ (карточки .it с меткой <i>).
 # Ставит блоки между <!--razv-poezdki-->…<!--/razv-poezdki--> и <!--razv-pokupki-->…<!--/razv-pokupki-->
 # (первый раз — вместо плашек «Все N сервисов/магазинов →»). Запускается сам из tools/ua_build.py,
@@ -47,8 +48,7 @@ def item(href, rel, ph, name, txt, k):
 def block(bid, title, sub, cats, items, note):
     total = len(items)
     btns = f'<button type="button" class="np" data-k="all">Все <i>{total}</i></button>' + ''.join(
-        f'<button type="button" data-k="{k}"' + ('' if ph else ' class="np"') + '>' + (f'<s style="background-image:url({ph})"></s>' if ph else '')
-        + f'{esc(n)} <i>{c}</i></button>' for k, n, ph, c in cats)
+        f'<button type="button" class="np" data-k="{k}">{esc(n)} <i>{c}</i></button>' for k, n, ph, c in cats)
     return (f'<div class="rzv" id="{bid}"><div class="rzv-h"><b>{title}</b><span>{sub}</span></div>'
             f'<div class="rzv-bar">{btns}</div><div class="rzv-g" hidden>{"".join(items)}</div></div>')
 
