@@ -131,7 +131,7 @@ const SERVICES = {
   perevod: 'https://kalmykovgroup.com/perevod-deneg/',
   upravlenie: WA('Здравствуйте! Интересует управление квартирой'),      // Серёга
   razbor: WA('Здравствуйте! Нужен разбор договора'),
-  bbva: 'https://kalmykovgroup.com/#h-bonus',
+  bbva: 'https://kalmykovgroup.com/specialisty/', // 13.12.2026: BBVA снят с главной, код в каталоге
   montazh: 'https://kalmykovgroup.com/montazh/',   // приложение для монтажа (Accio), реферальный код на странице
   // 06.12.2026: языковые школы — у каждой своя страница с формой; метка ?src= уходит в заявку школы (столбец «Откуда»)
   espanole: 'https://kalmykovgroup.com/shkoly/espanole/',
