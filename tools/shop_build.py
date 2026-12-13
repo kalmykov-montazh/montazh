@@ -58,6 +58,8 @@ SHOP = [
     ('moulinex', 'Техника', 'Кофеварки, блендеры и аэрогрили', 'Официальный магазин Moulinex', 'photo-1495474472287-4d71bcdd2085'),
     # 12.12.2026: Addrevenue — Söll
     ('soll', 'Одежда', 'Одежда для лыж и сноуборда', 'Куртки, штаны, термобельё · Söll', 'photo-1551698618-1dfe5d97d256'),
+    # 13.12.2026: Addrevenue — Dropply (спортивное питание)
+    ('dropply', 'Спорт', 'Протеин, креатин и витамины', 'Для зала и тренировок, доставка по Испании · Dropply', 'photo-1593095948071-474c5cc2989d'),
     ('preply', 'Сервисы', 'Уроки языка онлайн с репетитором', 'Испанский, английский и другие · Preply', 'photo-1543269865-cbf427effbad'),
 ]
 
@@ -101,6 +103,7 @@ SHOP_X = {
     'audible': ('Services', 'Audiobooks and podcasts', 'Listen on the go and learn a language · Audible', 'Servicios', 'Audiolibros y pódcasts', 'Para escuchar en el camino y aprender idiomas · Audible'),
     'moulinex': ('Tech', 'Coffee makers, blenders and air fryers', 'Official Moulinex shop', 'Tecnología', 'Cafeteras, batidoras y freidoras de aire', 'Tienda oficial de Moulinex'),
     'soll': ('Clothes', 'Ski and snowboard clothing', 'Jackets, trousers, thermal layers · Söll', 'Ropa', 'Ropa de esquí y snowboard', 'Chaquetas, pantalones y térmicas · Söll'),
+    'dropply': ('Sport', 'Protein, creatine and vitamins', 'For the gym, delivered across Spain · Dropply', 'Deporte', 'Proteína, creatina y vitaminas', 'Para el gimnasio, envío a toda España · Dropply'),
     'preply': ('Services', 'Online language lessons with a tutor', 'Spanish, English and more · Preply', 'Servicios', 'Clases de idiomas online con profesor', 'Español, inglés y más · Preply'),
     # 11.12.2026: Raisin убран с витрины по слову Евгения, ссылка /go/raisin осталась
     'raisin': ('Services', 'Savings deposits in European banks', 'Compare deposit rates online · Raisin', 'Servicios', 'Depósitos en bancos europeos', 'Compara intereses de depósitos online · Raisin'),
