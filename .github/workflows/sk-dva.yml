@@ -139,15 +139,36 @@ jobs:
           echo "parts=$(python3 -c "import json,math;t=json.load(open('out/edl.json'))['total'];print(json.dumps([i*60 for i in range(math.ceil(t/60))]))")" >> "$GITHUB_OUTPUT"
           echo "::notice::Длительность $(jq .total out/edl.json) с"
 
+  # 13.12.2026: только новый план камер — edl.json с новым cam уже положен в «v2/prep», подготовку не повторяем
+  kam:
+    needs: cfg
+    if: needs.cfg.outputs.mode == 'cam'
+    runs-on: ubuntu-24.04
+    outputs:
+      parts: ${{ steps.p.outputs.parts }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/rclone
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - id: p
+        run: |
+          rclone copyto "montazh:$WD/v${{ needs.cfg.outputs.v }}/prep/edl.json" edl.json
+          echo "::notice::планов камер $(jq '.cam|length' edl.json)"
+          echo "parts=$(python3 -c "import json,math;t=json.load(open('edl.json'))['total'];print(json.dumps([i*60 for i in range(math.ceil(t/60))]))")" >> "$GITHUB_OUTPUT"
+
   part:
-    needs: [cfg, prep]
+    needs: [cfg, prep, kam]
+    if: always() && (needs.prep.result == 'success' || needs.kam.result == 'success')
     runs-on: ubuntu-24.04
     timeout-minutes: 120
     strategy:
       fail-fast: false
       max-parallel: 20
       matrix:
-        t: ${{ fromJson(needs.prep.outputs.parts) }}
+        t: ${{ fromJson(needs.prep.outputs.parts || needs.kam.outputs.parts) }}
     steps:
       - uses: actions/checkout@v4
       - uses: ./.github/actions/prepare
@@ -166,7 +187,8 @@ jobs:
           rclone copyto p_$NN.mp4 "montazh:$WD/v$V/parts/p_$NN.mp4"
 
   final:
-    needs: [cfg, prep, part]
+    needs: [cfg, prep, kam, part]
+    if: always() && needs.part.result == 'success'
     runs-on: ubuntu-24.04
     timeout-minutes: 150
     steps:
