@@ -27,3 +27,6 @@
 2026-12-13 | https://kalmykovgroup.com/polezno/ua/kursy-ispanskogo-v-valensii-kak-vybrat-shkolu | 
 2026-12-13 | https://kalmykovgroup.com/en/guides/spanish-courses-valencia-how-to-choose-a-school | 
 2026-12-13 | https://kalmykovgroup.com/es/guias/cursos-de-espanol-en-valencia-como-elegir-escuela | 
+2026-12-13 | https://kalmykovgroup.com/polezno/ua/nie-i-tie-v-chem-raznitsa-i-kak-prodlit | 
+2026-12-13 | https://kalmykovgroup.com/en/guides/nie-vs-tie-spain-difference-renew-tie-card | 
+2026-12-13 | https://kalmykovgroup.com/es/guias/nie-y-tie-diferencia-renovar-tarjeta | 
