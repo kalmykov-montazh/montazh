@@ -1,11 +1,14 @@
 title: Huelga en los controles de seguridad de El Prat del 3 de diciembre al 7 de enero
 description: Los vigilantes de I-SEC en el aeropuerto de Barcelona irán a la huelga en Navidad. Aún no hay horarios ni servicios mínimos. Cómo organizar tu vuelo
 date: 2026-12-01
+updated: 2026-12-13
 tema: Viajes
 kind: news
 cta: flights, transfer, claim
 ---
 Si sales en avión desde **Barcelona-El Prat** estas fiestas, ya sea a casa por Navidad, a Latinoamérica o de puente, ten en cuenta esta convocatoria. Los vigilantes de los **filtros de seguridad** del aeropuerto han convocado huelga **del jueves 3 de diciembre de 2026 al jueves 7 de enero de 2027**, más de un mes que coincide con el puente de diciembre, Navidad, Nochevieja y Reyes.
+
+**Actualización, 13 de diciembre.** Los primeros paros fueron el 4, el 5 y el 8 de diciembre, con servicios mínimos del 90 %, y en las horas punta hubo colas largas en la T1. Si no hay acuerdo, el sindicato prevé volver a parar del 21 de diciembre al 7 de enero, en plena Navidad. Si llegas a Barcelona en lugar de salir, en nuestra guía [del aeropuerto de Barcelona al centro](/es/guias/aeropuerto-de-barcelona-al-centro) comparamos metro, Aerobús, tren y taxi.
 
 La convoca **CSIF** y la aprobó por unanimidad el comité del lote 4, el de los controles de pasajeros, que gestiona la empresa **I-SEC** por encargo de Aena. El sindicato denuncia falta de plantilla: habla de vigilantes con hasta 260 horas al mes frente a las 162 ordinarias, turnos y vacaciones poco claros y acuerdos anteriores sin cumplir.
 
