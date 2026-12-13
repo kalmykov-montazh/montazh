@@ -38,19 +38,6 @@
    "shift": 40,
    "items": [
     {
-     "type": "card",
-     "at": "семь лет вас не могут",
-     "text": "7 лет",
-     "label": "у компании или фонда",
-     "lab": 1,
-     "size": 52
-    }
-   ]
-  },
-  {
-   "shift": -40,
-   "items": [
-    {
      "type": "stamp",
      "at": "после марта 2019",
      "text": "Договор после марта 2019",
@@ -59,7 +46,7 @@
    ]
   },
   {
-   "shift": 40,
+   "shift": -40,
    "items": [
     {
      "type": "card",
@@ -72,7 +59,7 @@
    ]
   },
   {
-   "shift": -40,
+   "shift": 40,
    "items": [
     {
      "type": "stamp",
@@ -83,7 +70,7 @@
    ]
   },
   {
-   "shift": 40,
+   "shift": -40,
    "items": [
     {
      "type": "card",
@@ -96,7 +83,7 @@
    ]
   },
   {
-   "shift": -40,
+   "shift": 40,
    "items": [
     {
      "type": "card",

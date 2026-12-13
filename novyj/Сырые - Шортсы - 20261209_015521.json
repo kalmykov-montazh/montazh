@@ -35,17 +35,6 @@
    "shift": 40,
    "items": [
     {
-     "type": "stamp",
-     "at": "не обязан её забирать",
-     "text": "Магазин не обязан",
-     "dy": 20
-    }
-   ]
-  },
-  {
-   "shift": -40,
-   "items": [
-    {
      "type": "card",
      "at": "возврат 30 дней",
      "text": "30 дней",
@@ -56,7 +45,7 @@
    ]
   },
   {
-   "shift": 40,
+   "shift": -40,
    "items": [
     {
      "type": "card",
@@ -69,7 +58,7 @@
    ]
   },
   {
-   "shift": -40,
+   "shift": 40,
    "items": [
     {
      "type": "card",
@@ -82,7 +71,7 @@
    ]
   },
   {
-   "shift": 40,
+   "shift": -40,
    "items": [
     {
      "type": "stamp",

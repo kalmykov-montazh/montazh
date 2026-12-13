@@ -33,17 +33,6 @@
    "shift": 40,
    "items": [
     {
-     "type": "stamp",
-     "at": "С апреля 2025",
-     "text": "С 3 апреля 2025",
-     "dy": 20
-    }
-   ]
-  },
-  {
-   "shift": -40,
-   "items": [
-    {
      "type": "card",
      "at": "60% собственников",
      "text": "60%",
@@ -54,7 +43,7 @@
    ]
   },
   {
-   "shift": 40,
+   "shift": -40,
    "items": [
     {
      "type": "card",
@@ -67,7 +56,7 @@
    ]
   },
   {
-   "shift": -40,
+   "shift": 40,
    "items": [
     {
      "type": "card",
@@ -80,7 +69,7 @@
    ]
   },
   {
-   "shift": 40,
+   "shift": -40,
    "items": [
     {
      "type": "stamp",

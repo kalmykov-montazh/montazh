@@ -36,19 +36,6 @@
    "shift": 40,
    "items": [
     {
-     "type": "card",
-     "at": "до 2030 года",
-     "text": "до 2030",
-     "label": "пауза выселения",
-     "lab": 1,
-     "size": 52
-    }
-   ]
-  },
-  {
-   "shift": -40,
-   "items": [
-    {
      "type": "stamp",
      "at": "признали уязвимым",
      "text": "Жилец уязвимый",
@@ -57,7 +44,7 @@
    ]
   },
   {
-   "shift": 40,
+   "shift": -40,
    "items": [
     {
      "type": "card",
@@ -70,7 +57,7 @@
    ]
   },
   {
-   "shift": -40,
+   "shift": 40,
    "items": [
     {
      "type": "card",
@@ -83,7 +70,7 @@
    ]
   },
   {
-   "shift": 40,
+   "shift": -40,
    "items": [
     {
      "type": "stamp",
