@@ -107,6 +107,8 @@ def trip(lang, ru, ib):
     from ua_build import translate
     en = lang == 'en'
     t = ru[ru.index('<!--trip-->'):ru.index('<!--/trip-->') + len('<!--/trip-->')]
+    # 13.12.2026: раскрывающиеся разделы поездок (razvorot_main) — только RU/UA; на EN/ES вместо них кнопка на /en/travel/, иначе на главную лезла кириллица
+    t = re.sub(r'<!--razv-poezdki-->.*?<!--/razv-poezdki-->', '<a class="trip-all" href="/poezdki/"></a>', t, flags=re.S)
     d = json.loads((I18N / f'{lang}.json').read_text(encoding='utf-8')); d.update(TRIP_X[lang])
     b, miss = translate(t, d)
     # 10.12.2026: свой каталог сервисов на EN/ES — /en/travel/, /es/viajes/ (tools/travel_intl.py), кнопки «Все N сервисов» ведут туда
@@ -191,6 +193,15 @@ def schools(lang):
             + '</section>')
 
 
+BB_CSS = ('<style>.pzr2{display:flex;flex-direction:column;gap:14px;min-width:0}.pzr2>.sp{flex:1}'
+          '.bbstrip{margin-top:14px;display:grid!important;grid-template-columns:auto 1fr auto auto;align-items:center;gap:6px 20px;padding:16px 22px!important}'
+          '.bbstrip>*{order:0!important;margin:0!important}.bbstrip .spk{grid-column:1;grid-row:1}.bbstrip .spf{grid-column:1;grid-row:2}'
+          '.bbstrip .sph{grid-column:2;grid-row:1;font-size:18px!important}.bbstrip .spp{grid-column:2;grid-row:2;font-size:13px}'
+          '.bbstrip .spcode{grid-column:3;grid-row:1/3;min-width:250px}.bbstrip .spb{grid-column:4;grid-row:1/3;white-space:nowrap}'
+          '.bbstrip .spn{grid-column:1/-1;grid-row:3;text-align:left!important}'
+          '@media(max-width:900px){.bbstrip{grid-template-columns:1fr!important}.bbstrip>*{grid-column:1!important;grid-row:auto!important}.bbstrip .spcode{min-width:0}}</style>')
+
+
 def specialists(lang, ib):
     import yuristy_build
     x = TX[lang]
@@ -198,7 +209,7 @@ def specialists(lang, ib):
     mort = (f'<a class="sp" href="{url}?src=main"><span class="spk">{k}</span><b class="spf">{f}</b><b class="sph">{t}</b>'
             f'<span class="spp">{p}</span><span class="spc">' + ''.join(f'<i>{c}</i>' for c in chips) + f'</span><span class="spb">{btn}</span></a>')
     k, f, t, p, cl, cb, ok, n = x['bbva']
-    bank = (f'<div class="sp spbank"><span class="spk">{k}</span><b class="spf">{f}</b><b class="sph" id="h-bonus">{t}</b><span class="spp">{p}</span>'
+    bank = (BB_CSS + f'<div class="sp spbank bbstrip"><span class="spk">{k}</span><b class="spf">{f}</b><b class="sph" id="h-bonus">{t}</b><span class="spp">{p}</span>'
             f'<span class="spcode"><small>{cl}</small><b id="bbvacode">14C70020F574B9</b></span><button type="button" class="spb" id="copybbva">{cb}</button>'
             f'<span class="spn">{n}</span></div>')
     js = ("<script>(function(){var b=document.getElementById('copybbva');if(!b)return;b.addEventListener('click',function(){var c=document.getElementById('bbvacode').textContent;"
@@ -209,7 +220,7 @@ def specialists(lang, ib):
     ins = (f'<a class="sp" href="{INS[lang]}"><span class="spk">{k2}</span><b class="spf">{f2}</b><b class="sph">{t2}</b>'
            f'<span class="spp">{p2}</span><span class="spc">' + ''.join(f'<i>{c}</i>' for c in c2) + f'</span><span class="spb">{b2}</span></a>')
     return (f'<section class="pz pzup" aria-labelledby="h-pz"><div class="kg-sh"><div><p class="kg-eye">{x["pz_eye"]}</p><h2 class="pzh" id="h-pz">{x["pz_h"]}</h2></div></div>'
-            f'<div class="pzrow">{lw}<div style="display:flex;flex-direction:column;gap:14px">{mort}{ins}{bank}</div></div></section>' + js)
+            f'<div class="pzrow">{lw}<div class="pzr2">{mort}{ins}</div></div>{bank}</section>' + js)  # 13.12.2026 (Евгений): напротив юристов 2 карточки, BBVA полосой снизу
 
 
 def reads(lang, items, ib):

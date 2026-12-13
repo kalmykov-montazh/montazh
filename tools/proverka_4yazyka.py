@@ -6,7 +6,7 @@ import re, glob, os
 from pathlib import Path
 
 S = Path(__file__).resolve().parent.parent / 'sait'
-SKIP_GO = {'tp', 'rastamozhka', 'montazh'}          # русскоязычные услуги, на EN/ES не переносим (решение 10.12.2026)
+SKIP_GO = {'tp', 'rastamozhka', 'montazh', 'remont', 'kondicionery'}   # 13.12.2026: ремонт и кондиционеры — местные русскоязычные мастера, на EN/ES не ставим (правило 22.11)          # русскоязычные услуги, на EN/ES не переносим (решение 10.12.2026)
 NO_INTL = {'rastamozhka'}                            # статьи-исключения (слаг содержит)
 bad = 0
 
@@ -17,7 +17,8 @@ def go(f):
 
 ru = go('index.html')
 for name, f in (('UA', 'ua.html'), ('EN', 'en/index.html'), ('ES', 'es/index.html')):
-    miss = sorted(ru - go(f) - (SKIP_GO if name != 'UA' else {'tp'}))
+    extra = set() if name == 'UA' else go({'EN': 'en/travel/index.html', 'ES': 'es/viajes/index.html'}[name]) | go({'EN': 'en/shopping/index.html', 'ES': 'es/compras/index.html'}[name])  # 13.12.2026: на EN/ES разделы поездок и магазинов — на своих страницах
+    miss = sorted(ru - go(f) - extra - (SKIP_GO if name != 'UA' else {'tp'}))
     if miss: bad += 1; print(f'{name} главная: нет ссылок /go/', ', '.join(miss))
 
 for f in ('en/index.html', 'es/index.html', 'en/shopping/index.html', 'es/compras/index.html', 'en/travel/index.html', 'es/viajes/index.html'):
