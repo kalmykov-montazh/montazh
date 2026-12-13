@@ -1,0 +1,101 @@
+# 13.12.2026 (решение Евгения): подбор окошка сайта в ролике — сам, по словам ролика.
+# В spec: "sait": "auto" — по теме, а если тема не нашлась, то по кругу; "sait": "travel" — раздел сервисов поездок по теме
+# (eSIM, VPN, рейс задержали, багаж, авто, отели, трансфер, паромы, поезда, экскурсии, страховка в поездку).
+# В окошке крупно нужда человека, а не марка (Surfshark и AliExpress зрителю ничего не говорят).
+# Скрины: hf/sait_skriny/usl_*.png (skrin-kartochki.yml) и razd_*.png (skrin-razdely.yml).
+# Соседние ролики: выбор по hash имени ролика, поэтому соседи почти всегда разные.
+import re, zlib
+
+H = ". Ссылка в шапке профиля"
+
+def ok(img, text): return {"img": img, "text": text + H}
+
+R = {
+    "yuristy": ok("usl_yuristy.png", "Документы и ВНЖ — проверенные юристы"),
+    "shpargalka": ok("shpargalka_oshibki.png", "Бесплатная шпаргалка: 5 ошибок при переходе с защиты на ВНЖ"),
+    "ipoteka": ok("usl_ipoteka.png", "Ипотека в Испании? Подключим проверенного брокера"),
+    "rastam": ok("usl_rastam.png", "Машина на испанских номерах — всё под ключ"),
+    "oae": ok("usl_oae.png", "Квартира в Дубае или Эмиратах? Подберём под ваш бюджет"),
+    "perevod": ok("usl_perevod.png", "Перевод денег из Украины в Испанию с документами для банка"),
+    "upravl": ok("usl_upravl.png", "Сдаёте квартиру в Валенсии? Возьмём в управление"),
+    "mebel": ok("usl_mebel.png", "Кухни и шкафы на заказ в Валенсии"),
+    "remont": ok("usl_remont.png", "Ремонт квартиры под ключ в Валенсии"),
+    "kondic": ok("usl_kondic.png", "Установка и чистка кондиционеров"),
+    "strahovka": ok("usl_strahovka.png", "Страховка для ВНЖ, жилья и поездок"),
+    "espanole": ok("usl_espanole.png", "Испанский в Валенсии — школы, с которыми работаем"),
+    "bbva": ok("bbva.png", "Счёт в BBVA — до 450 € по моему коду"),
+    "chek": ok("chek.png", "Бесплатный чек-лист перед договором аренды"),
+    "razbor": ok("razbor.png", "Проблема с квартирой? Разберу ваш договор"),
+    "novosti": ok("novosti.png", "Новости Испании каждый день"),
+    "magaziny": ok("razd_magaziny.png", "Магазины со скидками — по разделам на сайте"),
+    # сервисы для поездок, по разделам
+    "esim": ok("razd_esim.png", "Интернет за границей без роуминга"),
+    "vpn": ok("razd_vpn.png", "Свой банк и ТВ из любой страны через VPN"),
+    "reys": ok("razd_reys.png", "Рейс задержали или отменили? Можно вернуть деньги"),
+    "bagazh": ok("razd_bagazh.png", "Где оставить чемодан в любом городе"),
+    "avto": ok("razd_avto.png", "Аренда машины в Испании и Европе"),
+    "oteli": ok("razd_oteli.png", "Отели и жильё для поездки"),
+    "transfer": ok("razd_transfer.png", "Трансфер из аэропорта до двери"),
+    "paromy": ok("razd_paromy.png", "Билеты на паромы и на острова"),
+    "poezda": ok("razd_poezda.png", "Билеты на поезда по Испании и Европе"),
+    "ekskursii": ok("razd_ekskursii.png", "Экскурсии на русском и билеты в музеи"),
+    "str_poezdka": ok("razd_strahovka.png", "Страховка в поездку за пару минут"),
+    "bilety": ok("razd_bilety.png", "Дешёвые авиабилеты по Испании и Европе"),
+    "poezdki": ok("razd_poezdki_vse.png", "Всё для поездки — по разделам на сайте"),
+}
+
+# порядок важен: сначала узкие темы поездок, потом услуги
+TEMY = [
+    (r"задерж\w* рейс|рейс\w* задерж|отмен\w* рейс|компенсац\w* за рейс", ["reys"]),
+    (r"багаж|чемодан|камер\w* хранени", ["bagazh"]),
+    (r"есим|esim|роуминг|сим.?карт", ["esim"]),
+    (r"\bvpn\b|впн", ["vpn"]),
+    (r"аренд\w* (машин|авто)|прокат\w* (машин|авто)|взять машину", ["avto"]),
+    (r"трансфер|из аэропорта|до аэропорта", ["transfer"]),
+    (r"паром|ибиц|майорк|менорк|балеарск", ["paromy"]),
+    (r"поезд|электричк|\bave\b|ренфе|renfe", ["poezda"]),
+    (r"экскурс|музе|достопримечат", ["ekskursii"]),
+    (r"страховк\w* (в|на) поездк|туристическ\w* страховк", ["str_poezdka"]),
+    (r"авиабилет|перел[её]т|лоукост|ryanair|райанэйр", ["bilety", "oteli"]),
+    (r"отел|гостиниц|букинг|booking", ["oteli"]),
+    (r"путешеств|отпуск|поездк|съездить", ["poezdki", "esim", "oteli", "ekskursii"]),
+    (r"кондиционер|жар[аы]\b|зно[йя]", ["kondic"]),
+    (r"ремонт\w* (квартир|дом|жиль|ванн|кухн)|строител", ["remont"]),
+    (r"дуба|эмират|оаэ", ["oae"]),
+    (r"ипотек", ["ipoteka"]),
+    (r"сдать квартир|сда[юёе]\w* квартир|посуточн|туристическ\w* лиценз|хозяев\w* квартир", ["upravl"]),
+    (r"растамож|номера|\bitv\b|обмен\w* прав|водительск", ["rastam"]),
+    (r"перевод\w* (денег|из украин)|банк спрос|происхожден\w* денег|сбережен|наличн", ["perevod"]),
+    (r"мебел|кухн\w* на заказ|шкаф", ["mebel"]),
+    (r"испанск\w* язык|языков\w* школ|\bdele\b|учебн\w* виз", ["espanole"]),
+    (r"страхов", ["strahovka"]),
+    (r"временн\w* защит|модификац|\bвнж\b|\btie\b|резиденц|гражданств|аутоном|автоном|налог|документ", ["yuristy", "shpargalka"]),
+    (r"залог|договор аренд|хозяин|выселен|съехать", ["razbor"]),
+    (r"снять квартир|аренд", ["chek"]),
+    (r"меркадон|цены в магазин|покупк|скидк|amazon|амазон|алиэкспресс", ["magaziny"]),
+    (r"сч[её]т в банке|открыть сч[её]т|банковск\w* сч[её]т", ["bbva"]),
+]
+
+# ролик не по теме: юристы и шпаргалка чаще (упор на модификацию), сервисы поездок — каждый третий
+KRUG = ["yuristy", "esim", "shpargalka", "perevod", "reys", "ipoteka", "yuristy", "bagazh", "oae", "upravl",
+        "avto", "shpargalka", "mebel", "remont", "transfer", "rastam", "yuristy", "vpn", "espanole", "kondic",
+        "strahovka", "ekskursii", "magaziny", "shpargalka", "oteli", "chek", "poezdki"]
+TRAVEL = ["esim", "reys", "bagazh", "avto", "transfer", "vpn", "oteli", "ekskursii", "paromy", "poezda", "str_poezdka", "bilety", "poezdki"]
+
+
+def vybrat(tekst, imya, tolko_poezdki=False):
+    t = (tekst or "").lower().replace("ё", "е")
+    seed = zlib.crc32((imya or t[:200]).encode("utf-8"))
+    for rx, keys in TEMY:
+        if tolko_poezdki and keys[0] not in TRAVEL: continue
+        if re.search(rx.replace("ё", "е"), t):
+            k = keys[seed % len(keys)]
+            return dict(R[k]), "по теме: " + k
+    spisok = TRAVEL if tolko_poezdki else KRUG
+    k = spisok[seed % len(spisok)]
+    return dict(R[k]), "по кругу: " + k
+
+
+if __name__ == "__main__":
+    import sys
+    print(vybrat(" ".join(sys.argv[2:]), sys.argv[1]))
