@@ -25,6 +25,7 @@ T = [
 ]
 DEF = ('shapka.png', 'Собираетесь переезжать в Испанию? Всё полезное — на моём сайте. Ссылка в шапке профиля')
 out = []
+ALT = [0]
 for line in open(sys.argv[1], encoding='utf-8'):
     if not line.startswith('нет'): continue
     f = line.rstrip('\n').split('\t', 1)[1]
@@ -32,5 +33,9 @@ for line in open(sys.argv[1], encoding='utf-8'):
     img, text = DEF
     for rx, i, t in T:
         if re.search(rx, name, re.I): img, text = i, t; break
+    # 13.12.2026 (Евгений): защита и ВНЖ — через ролик окошко бесплатной шпаргалки «5 ошибок» вместо юристов
+    if img == 'usl_yuristy.png' and re.search(r'ВНЖ|защит|документ', name, re.I):
+        ALT[0] += 1
+        if ALT[0] % 2 == 0: img, text = 'shpargalka_oshibki.png', 'Бесплатная шпаргалка: 5 ошибок при переходе с защиты на ВНЖ. Ссылка в шапке профиля'
     out.append({'f': f, 'g': '', 'img': img, 'text': text, 'name': name})
 print(json.dumps(out, ensure_ascii=False, indent=1))

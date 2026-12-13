@@ -26,18 +26,39 @@ const P = {
   avto:    { text: '🚗 Аренда авто без депозита', url: SITE + '/go/avto?src=bot' },
   esim:    { text: '📶 Интернет в поездке (eSIM)', url: SITE + '/go/simbye?src=bot' },
   priehal: { text: '📗 Гайд «Приехал в Испанию»: защита, TIE, банк по шагам', url: SITE + '/go/priehal?src=bot' }, // 13.12.2026 под шпаргалкой ошибок вместо BBVA
+  // 13.12.2026 (Евгений: под каждой шпаргалкой и гайдом — только реклама по теме): свои платные гайды и партнёры по теме
+  videogaid:   { text: '🎬 Видеогайд «Договор без ловушек» — 29 €', url: SITE + '/go/videogaid?src=bot' },
+  poiskgaid:   { text: '📊 Таблица поиска квартиры — 5 €', url: SITE + '/go/poiskgaid?src=bot' },
+  arendagaid:  { text: '📘 Гайд «Аренда жилья в Испании» — 19 €', url: SITE + '/go/arendagaid?src=bot' },
+  pokupkagaid: { text: '🏠 Гайд «Покупка жилья 2027» + калькулятор — 19 €', url: SITE + '/go/pokupkagaid?src=bot' },
+  strahovka:   { text: '🛡 Страховка жилья и здоровья: заявка специалисту', url: SITE + '/strahovka/?src=bot' },
+  upravlenie:  { text: '🏠 Сдаёте квартиру? Возьмём в управление', url: SITE + '/upravlenie/?src=bot' },
+  espanole:    { text: '🇪🇸 Испанский в Валенсии — школа Españolé', url: SITE + '/shkoly/espanole/?src=bot' },
+  aip:         { text: '🎓 Учебная виза: годовой курс испанского', url: SITE + '/shkoly/aip/?src=bot' },
+  oteli:       { text: '🏨 Отели дешевле — сравнить цены', url: SITE + '/go/oteli?src=bot' },
+  transfer:    { text: '🚕 Трансфер из аэропорта по фиксированной цене', url: SITE + '/go/transfer?src=bot' },
   realty:  { text: '🏘 Квартиры: аренда и продажа', url: 'https://t.me/kalmykov_realty' },
 };
 
 // Какие партнёры под какой шпаргалкой
+// 13.12.2026 (Евгений): только по теме шпаргалки. Было: BBVA под ВНЖ, юристы под штрафами, канал квартир под арендой
 const BY_GUIDE = {
-  chek: ['razbor', 'realty'], chekua: ['razbor', 'realty'], lovushki: ['razbor', 'realty'], otkazy: ['razbor', 'realty'], klimat: ['realty', 'yuristy'],
-  zadatok: ['ipoteka', 'yuristy'], vnzh: ['yuristy', 'bbva'], oshibki: ['yuristy', 'priehal'], oshibkiua: ['yuristy', 'priehal'], shtrafy: ['avto', 'yuristy'],
+  chek: ['razbor', 'videogaid'], chekua: ['razbor', 'videogaid'], lovushki: ['videogaid', 'razbor'], otkazy: ['poiskgaid', 'razbor'],
+  klimat: ['poiskgaid', 'priehal'], zadatok: ['ipoteka', 'pokupkagaid', 'yuristy'], vnzh: ['yuristy', 'priehal'],
+  oshibki: ['yuristy', 'priehal'], oshibkiua: ['yuristy', 'priehal'], shtrafy: ['rastamozhka', 'avto'],
 };
-const BY_SEG = { rent: ['razbor', 'realty'], buy: ['ipoteka', 'yuristy'], move: ['yuristy', 'bbva', 'rastamozhka'], live: ['bbva', 'yuristy', 'rastamozhka'], trip: ['avto', 'esim'] };
+// 13.12.2026: после выдачи платного гайда — сообщение «Пригодится по теме» с партнёрами по теме гайда
+export const BY_PAID = {
+  arenda: ['razbor', 'strahovka'], poisk: ['razbor', 'strahovka'], video: ['razbor', 'strahovka'], pervye: ['yuristy', 'bbva', 'strahovka'],
+  pokupka: ['ipoteka', 'yuristy'], hozyain: ['upravlenie', 'yuristy'], ispanskiy: ['espanole', 'aip'], valencia: ['oteli', 'transfer'], fallas: ['oteli', 'transfer'],
+};
+// украинские подписи для кнопок под украинскими шпаргалками
+const UA_TXT = { yuristy: '⚖️ Юрист: безкоштовна консультація', priehal: '📗 Гайд «Приїхав в Іспанію»: захист, TIE, банк покроково', razbor: '📝 Розбір договору до підпису — 50 €', videogaid: '🎬 Відеогайд «Договір без пасток» — 29 €' };
+const BY_SEG = { rent: ['razbor', 'realty'], buy: ['ipoteka', 'yuristy'], move: ['yuristy', 'priehal', 'rastamozhka'], live: ['bbva', 'yuristy', 'rastamozhka'], trip: ['avto', 'esim'] };
 
 export function partnerRows(keys) { return (keys || []).filter(k => P[k]).map(k => [P[k]]); }
-export function guideRows(key) { return partnerRows(BY_GUIDE[key]); }
+export function guideRows(key, ua) { return partnerRows(BY_GUIDE[key]).map(r => ua && UA_TXT[(BY_GUIDE[key] || []).find(k => P[k] === r[0])] ? [Object.assign({}, r[0], { text: UA_TXT[(BY_GUIDE[key] || []).find(k => P[k] === r[0])] })] : r); }
+export function paidRows(key) { return partnerRows(BY_PAID[key]); }
 
 export function shareRow(uid, key) {
   const link = `https://t.me/${BOT}?start=${key || 'menu'}_ref${uid}`;
