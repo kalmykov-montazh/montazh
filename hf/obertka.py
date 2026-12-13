@@ -2,6 +2,7 @@
 # (уже смонтированная skleiki.yml, без карточки-призыва) → концовка его голосом на сайт на такой же карточке.
 # Карточки — те же, что у перезапусков (hf/perezapusk.py: надписи влетают, картинки со «вжиком», субтитры по словам).
 # Запуск (ves-bash, rclone remote montazh:): python3 hf/obertka.py hf/skleiki/obertka_0412.json [номера через запятую]
+import re
 import json, os, subprocess, sys
 
 _src = open(os.path.join(os.path.dirname(__file__), "perezapusk.py")).read().split('os.makedirs("pz"')[0]
@@ -24,6 +25,11 @@ for it in L:
     sh("rclone", "copyto", f"montazh:Брокер/Хуки/Концовки/{it['end']}", f"{e}/end.mp4")
     sh("rclone", "copy", f"montazh:{it['body']}", f"{w}/body", "--include", "*.mp4", "--include", "обложка.jpg", "--include", "упаковка.txt")
     body = next(f"{w}/body/{x}" for x in os.listdir(f"{w}/body") if x.startswith("!!!") and x.endswith(".mp4"))
+    # 13.12.2026: картинки из списка BAD (английские бланки, чужие документы) — сборку не пускаем
+    _bad = re.search(r"BAD = (\{.*?\})", open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts", "zamena_kartinok_perezapusk.py")).read(), re.S)
+    _bad = eval(_bad.group(1)) if _bad else set()
+    for _k in [it.get("img"), it.get("end_img")] + list(it.get("imgs") or []):
+        if _k and os.path.basename(_k) in _bad: raise SystemExit(f"КАРТИНКА ИЗ СПИСКА BAD: {_k} в {it.get('n')} — заменить")
     sh("rclone", "copyto", f"montazh:Брокер/Вставки/Предметы_ov/{it['img']}", f"{w}/img.jpg")
     sh("rclone", "copyto", f"montazh:Брокер/Вставки/Предметы_ov/{it['end_img']}", f"{e}/img.jpg")
     # хук
