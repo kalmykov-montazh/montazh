@@ -16,7 +16,7 @@ BAD = {'calendar_1.jpg', 'calendar_4.jpg', 'caraccident_1.jpg', 'documents_6.jpg
        'n11_mailbox_4.jpg', 'n11_police_station_1.jpg', 'n11_property_document_1.jpg', 'n11_steering_wheel_car_2.jpg',
        'n11_salary_envelope_2.jpg', 'passport_1.jpg', 'passport_2.jpg', 'road_3.jpg', 'greencoast_1.jpg',
        'n11_trash_container_4.jpg', 'n11_calendar_reminder_3.jpg',
-       'n11_for_rent_sign_1.jpg'}  # 13.12.2026: табличка FOR RENT с американским телефоном (хук 87)
+       'n11_for_rent_sign_1.jpg', 'nightstreet_2.jpg', 'nightstreet_4.jpg', 'n11_orange_tree_street_3.jpg', 'crowd_5.jpg'}  # 13.12.2026: табличка FOR RENT с американским телефоном (хук 87)
 SAFE = ['eurobills_4.jpg', 'n11_town_hall_spain_5.jpg', 'n11_apartment_building_spain_1.jpg', 'clock_4.jpg',
         'eurobills_1.jpg', 'n11_town_hall_spain_1.jpg', 'carkeys_2.jpg', 'n11_euro_bills_2.jpg', 'door2_3.jpg',
         'contractsign_1.jpg', 'n11_town_hall_spain_4.jpg', 'calculator2_4.jpg', 'n11_euro_coins_5.jpg']
