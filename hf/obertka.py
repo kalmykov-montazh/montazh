@@ -39,8 +39,11 @@ for it in L:
     golos(f"{e}/end.mp4", f"{e}/hook.wav"); DE = dur(f"{e}/hook.wav") + 0.5
     hook_card({"l1": it.get("e1", "KALMYKOVGROUP.COM"), "l2": it.get("e2", "ССЫЛКА В ШАПКЕ"), "l3": it.get("e3", ""),
                "img": it["end_img"], "imgs": [], "text": it["end_text"]}, e, DE)
-    # тело: без кадра-обложки в первые 0,12 с
-    sh("ffmpeg", "-v", "error", "-y", "-ss", "0.15", "-i", body, "-vf", VF, "-af", "aresample=48000,afade=t=in:d=0.03",
+    # тело: без кадра-обложки в первые 0,12 с. 13.12.2026: раньше резали 0,15 с вместе со звуком — первое слово тела
+    # съедалось («Как» → «Ох» в 92, «Хочешь» → «Чешь» в 87). Теперь звук целиком, а первые 0,15 с картинки —
+    # стоп-кадр с 0,15 с (синхрон губ не сдвигается)
+    sh("ffmpeg", "-v", "error", "-y", "-i", body, "-vf", "trim=start=0.15,setpts=PTS-STARTPTS,tpad=start_duration=0.15:start_mode=clone," + VF,
+       "-af", "aresample=48000,afade=t=in:d=0.01",
        "-ac", "2", "-c:v", "libx264", "-crf", "16", "-preset", "medium", "-c:a", "aac", "-b:a", "192k", f"{w}/b.mp4")
     name = f"{n} {it['name']}"
     out = f"{w}/!!! {name}.mp4"
