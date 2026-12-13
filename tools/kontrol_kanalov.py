@@ -39,8 +39,12 @@ def podpischiki(kanal):
 
 def main():
     sejchas = dt.datetime.now(ZoneInfo("Europe/Madrid"))
-    ddmm = sejchas.strftime("%d.%m")
-    segodnya = sejchas.date()
+    # 13.12.2026: GitHub запускает расписание с опозданием до 15 часов (запуск 15:37
+    # уходил на 06:43–08:17 следующего утра), и робот проверял новый день, в котором
+    # новость ещё не вышла. Запуск до 15:00 проверяет вчерашний день.
+    den = sejchas - dt.timedelta(days=1) if sejchas.hour < 15 else sejchas
+    ddmm = den.strftime("%d.%m")
+    segodnya = den.date()
 
     ssylki = get("https://kalmykovgroup.com/novosti/ssylki.txt")
     if ssylki is None:
@@ -65,7 +69,7 @@ def main():
     zakony = podpischiki("ispaniya_zakony")
     ekonomika = podpischiki("ispaniya_ekonomika")
 
-    stroka = (f"- {sejchas:%d.%m %H:%M} | новость дня: сайт {sait}, канал {kanal} | "
+    stroka = (f"- {sejchas:%d.%m %H:%M} | новость за {ddmm}: сайт {sait}, канал {kanal} | "
               f"подписчики: новости {zakony}, экономика {ekonomika}")
     print(stroka)
     with open(ZHURNAL, "a", encoding="utf-8") as f:
