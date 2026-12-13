@@ -62,7 +62,7 @@ async function sendGuide(env, chat, key, u) {
     : (nx ? `Следом пригодится шпаргалка «${nx}» 👇\n\n` : '') + 'Новости и законы Испании каждый день — в канале https://t.me/+DF-daga43CM5MzVk';
   await tg(env, 'sendMessage', {
     chat_id: chat, text, link_preview_options: { is_disabled: true },
-    reply_markup: { inline_keyboard: (NEXT[key] && !g.ua ? [[{ text: '👉 ' + nx, callback_data: 'g:' + NEXT[key] }]] : []).concat(g.ua ? [] : guideRows(key), [[{ text: '📚 Все шпаргалки и гайды', callback_data: 'menu' }]]) },
+    reply_markup: { inline_keyboard: (NEXT[key] && !g.ua ? [[{ text: '👉 ' + nx, callback_data: 'g:' + NEXT[key] }]] : []).concat(guideRows(key, g.ua), [[{ text: '📚 Все шпаргалки и гайды', callback_data: 'menu' }]]) },
   });
   // 03.12.2026: первый раз — вопрос «Вы сейчас…», дальше шпаргалки и партнёры под человека
   if (u && !u.seg && !u.segq && !g.ua) { await tg(env, 'sendMessage', Object.assign({ chat_id: chat }, segQuestion())); u.segq = 1; if (env.BOT_KV) await env.BOT_KV.put('u:' + u.id, JSON.stringify(u)); }

@@ -1,3 +1,4 @@
+import { paidRows } from './botplus.js'; // 13.12.2026
 // STRIPE_WHSEC вписан Евгением 04.12.2026 20:35
 // Платные гайды (04.12.2026). Ссылки — Stripe Payment Links, файл — в Telegram (file_id в KV pf:<ключ>).
 // Загрузить/заменить файл: Евгений с аккаунта Kalmykov_broker присылает боту PDF с подписью /setfile arenda
@@ -339,5 +340,7 @@ export async function sendPaid(env, chat, key) {
     if (!(r && r.ok)) ok = false;
   }
   if (p.after) { const r = await tg(env, 'sendMessage', { chat_id: chat, text: p.after, disable_web_page_preview: true }); if (!(r && r.ok)) ok = false; }
+  // 13.12.2026 (Евгений): под каждым гайдом — реклама по теме
+  const rows = paidRows(key); if (rows.length) await tg(env, 'sendMessage', { chat_id: chat, text: 'Пригодится по теме гайда 👇', reply_markup: { inline_keyboard: rows } });
   return ok;
 }
