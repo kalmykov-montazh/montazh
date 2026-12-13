@@ -1,16 +1,56 @@
 {
- "obnovleno": "2026-12-13T08:02Z",
+ "obnovleno": "2026-12-13T08:22Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 4 свежих",
-  "RTVE: 0 подходящих из 39 свежих",
-  "El País: 0 подходящих из 0 свежих",
-  "El Mundo: 0 подходящих из 5 свежих",
+  "EFE: 0 подходящих из 5 свежих",
+  "RTVE: 1 подходящих из 57 свежих",
+  "El País: 0 подходящих из 4 свежих",
+  "El Mundo: 0 подходящих из 4 свежих",
   "20minutos: 4 подходящих из 27 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "La Seguridad Social lo confirma: los años trabajados en otro país de la Unión Europea cuentan para la pensión de jubilación en España",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Expansión"
+   ],
+   "pervoe": "2026-12-13T08:04Z",
+   "poslednee": "2026-12-13T08:04Z",
+   "ssylki": [
+    "https://www.expansion.com/economia/2026/12/13/seguridad-social-confirma-anos-trabajados-pais-union-europea-cuentan-pension-jubilacion-espana.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Expansión",
+     "zagolovok": "La Seguridad Social lo confirma: los años trabajados en otro país de la Unión Europea cuentan para la pensión de jubilación en España",
+     "ssylka": "https://www.expansion.com/economia/2026/12/13/seguridad-social-confirma-anos-trabajados-pais-union-europea-cuentan-pension-jubilacion-espana.html",
+     "vremya": "2026-12-13T08:04Z"
+    }
+   ]
+  },
+  {
+   "tema": "De Sánchez a Feijóo: cómo se fija la política exterior en un traspaso de Gobierno - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-13T07:49Z",
+   "poslednee": "2026-12-13T07:49Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLU9sZDZVU2VJd2VGOXMzT2xPQmd3NUJVakxGSG9TZ2E1cHZaY2g3YmhQYnM4R1Y3Sk9USjNma24yQ1lVSnUxN3ktTmFYZF9pVzlmYXRSRTlod2pYNXpXcjBLSnc1OHhraTRicUNETzE3eFJaLTAyU0RDeGYxbUlRTVU2UmgyWUU0QU5MOTFORkx1anpsYkxOSDViSkNvTjVGZXlhdGdpZ2t0a1lKT25PTFBTdw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "De Sánchez a Feijóo: cómo se fija la política exterior en un traspaso de Gobierno - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLU9sZDZVU2VJd2VGOXMzT2xPQmd3NUJVakxGSG9TZ2E1cHZaY2g3YmhQYnM4R1Y3Sk9USjNma24yQ1lVSnUxN3ktTmFYZF9pVzlmYXRSRTlod2pYNXpXcjBLSnc1OHhraTRicUNETzE3eFJaLTAyU0RDeGYxbUlRTVU2UmgyWUU0QU5MOTFORkx1anpsYkxOSDViSkNvTjVGZXlhdGdpZ2t0a1lKT25PTFBTdw?oc=5",
+     "vremya": "2026-12-13T07:49Z"
+    }
+   ]
+  },
   {
    "tema": "La pugna entre la derecha europea irrumpe en las negociaciones del PP y Vox para formar Gobierno",
    "izdaniy": 1,
