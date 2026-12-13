@@ -640,14 +640,19 @@ dec = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', RAW, '-filter_complex',
     f"[0:v]fps={FPS},select='{sel}',setpts=N/FRAME_RATE/TB,setpts=PTS/{SPEED},fps={FPS},"
     f"{TM}scale={W}:{H}:force_original_aspect_ratio=increase:in_color_matrix=bt709,crop={W}:{H}[v]", '-map', '[v]',
     '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], stdout=subprocess.PIPE)
-# 28.10.2026: ветер и гул — срез ниже 70 Гц всегда; мягкое шумоподавление (6 дБ) только если фон громкий. Голос не трогаем
+# 28.10.2026: ветер и гул — срез ниже 70 Гц всегда. Шумодав — см. 13.12.2026 ниже
 _nf = None
 try:
     _st = subprocess.run(['ffmpeg', '-v', 'info', '-i', RAW, '-vn', '-af', 'astats=measure_overall=Noise_floor:measure_perchannel=none', '-f', 'null', '-'], capture_output=True, text=True).stderr
     _nf = float(re.findall(r'Noise floor dB: (-?[\d.]+)', _st)[-1])
 except Exception: pass
-DENOISE = 'afftdn=nr=6:nf=-45:tn=1,' if (_nf is not None and _nf > -55 and os.environ.get('DENOISE', '1') != '0') else ''
-print('noise', _nf, 'шумодав' if DENOISE else 'без шумодава')
+# 13.12.2026 (Евгений): сырые приходят НЕчищеные (шумодав Samsung ставит в файл метку «Video_AI_Generated»),
+# поэтому шумодав — В КАЖДОМ ролике. Проба на 20261209_012839: фон в паузе −58,5 → −68 дБ (как у Samsung −69,5),
+# речь и верхние частоты (сибилянты) не меняются. Шумнее фон (улица) — сильнее nr. Выключить только DENOISE=0
+_nfd = max(-70.0, min(-35.0, (_nf if _nf is not None else -50.0) - 5))
+_nr = 18 if (_nf is not None and _nf > -42) else 12
+DENOISE = f'anlmdn=s=4:p=0.002:r=0.002,afftdn=nr={_nr}:nf={_nfd:.0f}:tn=1,' if os.environ.get('DENOISE', '1') != '0' else ''
+print('шум: фон', _nf, '→ шумодав' if DENOISE else '→ без шумодава (DENOISE=0)', DENOISE.rstrip(','))
 aud = f"[1:a]aselect='{sel}',asetpts=N/SR/TB,atempo={SPEED},highpass=f=70,{DENOISE}loudnorm=I=-14:TP=-1.5:LRA=11[a]"
 CRF = os.environ.get('CRF', '16')   # сжатие по качеству (~15-20 Мбит/с, как Edits/CapCut), Евгений одобрил 03.10.2026; 5-8 Мбит/с размазывали кожу
 VBR = os.environ.get('VBR', '8000k')   # постоянное качество; большой файл режется на куски (send_parts.py), склейщик собирает на компьютере
