@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-13T16:47Z",
+ "obnovleno": "2026-12-13T17:07Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 3 свежих",
-  "RTVE: 0 подходящих из 88 свежих",
-  "El País: 1 подходящих из 5 свежих",
+  "EFE: 0 подходящих из 4 свежих",
+  "RTVE: 0 подходящих из 99 свежих",
+  "El País: 1 подходящих из 4 свежих",
   "El Mundo: 0 подходящих из 6 свежих",
-  "20minutos: 2 подходящих из 20 свежих",
+  "20minutos: 3 подходящих из 20 свежих",
   "Europa Press: 1 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -71,6 +71,26 @@
      "zagolovok": "El nuevo Gobierno de Israel anuncia que volverá a tener embajador en Madrid",
      "ssylka": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
      "vremya": "2026-12-13T13:04Z"
+    }
+   ]
+  },
+  {
+   "tema": "Djokovic, \"profundamente conmovido\", pide ayudar a las víctimas de explosiones en la fábrica de Serbia",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-13T16:48Z",
+   "poslednee": "2026-12-13T16:48Z",
+   "ssylki": [
+    "https://www.20minutos.es/deportes/novak-djokovic-profundamente-conmovido-llama-ayudar-las-victimas-las-explosiones-fabrica-serbia_7072854_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Djokovic, \"profundamente conmovido\", pide ayudar a las víctimas de explosiones en la fábrica de Serbia",
+     "ssylka": "https://www.20minutos.es/deportes/novak-djokovic-profundamente-conmovido-llama-ayudar-las-victimas-las-explosiones-fabrica-serbia_7072854_0.html",
+     "vremya": "2026-12-13T16:48Z"
     }
    ]
   },
