@@ -11,8 +11,8 @@ const BOT = 'kalmykov_spain_bot';
 export const SEGS = {
   rent: { btn: '🔑 Снимаю жильё', guides: ['lovushki', 'otkazy', 'chek'] },
   buy:  { btn: '🏠 Покупаю жильё', guides: ['zadatok'] },
-  move: { btn: '✈️ Только переезжаю', guides: ['vnzh', 'klimat'] },
-  live: { btn: '🇪🇸 Уже живу в Испании', guides: ['shtrafy', 'vnzh'] },
+  move: { btn: '✈️ Только переезжаю', guides: ['oshibki', 'vnzh', 'klimat'] },
+  live: { btn: '🇪🇸 Уже живу в Испании', guides: ['oshibki', 'shtrafy', 'vnzh'] },
   trip: { btn: '🧳 Путешествую по Испании', guides: ['shtrafy'] },
 };
 
@@ -31,7 +31,7 @@ const P = {
 // Какие партнёры под какой шпаргалкой
 const BY_GUIDE = {
   chek: ['razbor', 'realty'], chekua: ['razbor', 'realty'], lovushki: ['razbor', 'realty'], otkazy: ['razbor', 'realty'], klimat: ['realty', 'yuristy'],
-  zadatok: ['ipoteka', 'yuristy'], vnzh: ['yuristy', 'bbva'], shtrafy: ['avto', 'yuristy'],
+  zadatok: ['ipoteka', 'yuristy'], vnzh: ['yuristy', 'bbva'], oshibki: ['yuristy', 'bbva'], oshibkiua: ['yuristy'], shtrafy: ['avto', 'yuristy'],
 };
 const BY_SEG = { rent: ['razbor', 'realty'], buy: ['ipoteka', 'yuristy'], move: ['yuristy', 'bbva', 'rastamozhka'], live: ['bbva', 'yuristy', 'rastamozhka'], trip: ['avto', 'esim'] };
 
@@ -71,7 +71,7 @@ export const HUMAN_TEXT = 'Напишите сюда одним сообщени
 // ——— цепочка для /tg/drip ———
 export function chainStep1(u, GUIDES, NEXT) {
   // через 1 день: следующая шпаргалка по теме, которую человек ещё не брал
-  const pool = (SEGS[u.seg] ? SEGS[u.seg].guides : []).concat(NEXT[u.guides[0]] || [], ['lovushki', 'shtrafy', 'vnzh']);
+  const pool = (SEGS[u.seg] ? SEGS[u.seg].guides : []).concat(NEXT[u.guides[0]] || [], ['oshibki', 'lovushki', 'shtrafy', 'vnzh']);
   const g = pool.find(k => GUIDES[k] && !GUIDES[k].hidden && !u.guides.includes(k));
   if (!g) return null;
   return {
