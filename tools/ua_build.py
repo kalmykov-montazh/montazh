@@ -57,6 +57,7 @@ def build(check=False):
         ('chek-list-arenda.pdf', 'chek-list-arenda-ua.pdf'),
         ('href="/gaidy/oshibki-perehod-s-zashchity-na-vnzh?src=glavnaya"', 'href="/gaidy/oshibki-perehod-s-zashchity-na-vnzh-ua?src=glavnaya"'),  # 13.12.2026 шпаргалка ошибок UA
         ('/gaidy/img/oshibki-thumb.jpg', '/gaidy/img/oshibki-thumb-ua.jpg'),
+        ('/gaidy/img/oshibki-sheet.jpg', '/gaidy/img/oshibki-sheet-ua.jpg'), ('/gaidy/img/chek-thumb.jpg', '/gaidy/img/chek-thumb-ua.jpg'),
         ('href="/ipoteka/?src=main"', 'href="/ipoteka/ua?src=main"'), ('"/ipoteka/"]', '"/ipoteka/ua"]'),  # 03.12.2026: форма ипотеки на украинском
     ]
     for a, b in fix: s = s.replace(a, b)
