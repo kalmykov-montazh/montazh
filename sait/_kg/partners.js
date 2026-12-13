@@ -89,6 +89,18 @@ export const PARTNERS = {
       es: '¡Hola, Yana! Me interesa una vivienda en los EAU. Solicitud {num}',
     },
   },
+  // 13.12.2026: мебель на заказ — Владимир Гой (Telegram @Volodymyr_Goy, тел. +380 66 942 29 76, Instagram vgoy.furniture), 5 % с заказа.
+  // Заявки через форму kalmykovgroup.com/mebel/ (functions/p/mebel-zayavka.js) в таблицу «Заявки — Мебель на заказ (Владимир)». Номер МЕБ-N с 1. Бот: start=reg_mebel
+  mebel: {
+    prefix: 'МЕБ', who: 'Владимир', topic: 'мебель на заказ',
+    tg: 'https://t.me/Volodymyr_Goy',
+    wat: {
+      ru: 'Здравствуйте, Владимир! Интересует мебель на заказ. Заявка {num}',
+      ua: 'Добрий день, Володимире! Цікавлять меблі на замовлення. Заявка {num}',
+      en: 'Hello Vladimir! I am interested in custom furniture. Request {num}',
+      es: '¡Hola, Vladimir! Me interesan muebles a medida. Solicitud {num}',
+    },
+  },
   // 05.12.2026: языковые школы (решение Евгения 30.11, контакты 05.12 — «Языковые школы — контакты для заявок по трём школам»).
   // Заявки через форму kalmykovgroup.com/shkoly/ (functions/p/shkola-zayavka.js): письмо школе «Alumno de Kalmykov Group» со студентом
   // в копии + строка в таблицу школы (Apps Script «Школы — заявки»); Españolé — Любе в WhatsApp. Номер ШК-N общий на все школы.
