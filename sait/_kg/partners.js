@@ -62,6 +62,20 @@ export const PARTNERS = {
       es: '¡Hola, Dmitry! Me interesa la matriculación / servicios de coche. Solicitud {num}',
     },
   },
+  // 13.12.2026: перевод денег в Испанию — Даниил Лесняков (Telegram @lesnyakov, тел. +380 50 812 91 40, почта lesnyakov33@gmail.com).
+  // Заявки через форму kalmykovgroup.com/perevod-deneg/ (functions/p/perevod-zayavka.js) в таблицу «Заявки — Перевод денег в Испанию (Даниил)».
+  // ДЕН-1…ДЕН-6 — клиенты, переданные Евгением раньше вручную (внесены в таблицу), поэтому новые идут с ДЕН-7 (start: 6). Подключение к боту: start=reg_perevod
+  perevod: {
+    prefix: 'ДЕН', who: 'Даниил', topic: 'перевод денег в Испанию', start: 6,
+    wa: '380508129140',
+    tg: 'https://t.me/lesnyakov',
+    wat: {
+      ru: 'Здравствуйте, Даниил! Интересует перевод денег в Испанию. Заявка {num}',
+      ua: 'Добрий день, Данииле! Цікавить переказ грошей в Іспанію. Заявка {num}',
+      en: 'Hello Daniil! I am interested in transferring money to Spain. Request {num}',
+      es: '¡Hola, Daniil! Me interesa transferir dinero a España. Solicitud {num}',
+    },
+  },
   // 05.12.2026: языковые школы (решение Евгения 30.11, контакты 05.12 — «Языковые школы — контакты для заявок по трём школам»).
   // Заявки через форму kalmykovgroup.com/shkoly/ (functions/p/shkola-zayavka.js): письмо школе «Alumno de Kalmykov Group» со студентом
   // в копии + строка в таблицу школы (Apps Script «Школы — заявки»); Españolé — Любе в WhatsApp. Номер ШК-N общий на все школы.
