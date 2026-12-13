@@ -18,3 +18,6 @@
 2026-12-13 | https://kalmykovgroup.com/polezno/ua/skolko-stoit-kupit-kvartiru-v-ispanii-v-2027-godu | 
 2026-12-13 | https://kalmykovgroup.com/en/guides/cost-of-buying-a-home-in-spain-2027 | 
 2026-12-13 | https://kalmykovgroup.com/es/guias/cuanto-cuesta-comprar-vivienda-en-espana-2027 | 
+2026-12-13 | https://kalmykovgroup.com/en/guides/2026-12-01-barcelona-airport-security-strike-3-december-7-january | 
+2026-12-13 | https://kalmykovgroup.com/es/guias/2026-12-01-huelga-seguridad-aeropuerto-barcelona-el-prat-navidad | 
+2026-12-13 | https://kalmykovgroup.com/en/guides/three-kings-day-gifts-spain | 

@@ -1,4 +1,4 @@
-title: Christmas and Three Kings Day gifts in Spain 2026–2027: traditions, ideas under €20, €30 and €50, and how returns work
+title: Three Kings Day gifts in Spain 2027: traditions, ideas by budget and returns
 description: Christmas and Three Kings Day gifts in Spain: when kids open them, what people spend, ideas by budget, perfume, home appliances, trips, delivery deadlines and return rules
 date: 2026-12-07
 tema: Living

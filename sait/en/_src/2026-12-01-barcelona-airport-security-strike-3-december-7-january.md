@@ -1,11 +1,14 @@
 title: Barcelona airport security strike from 3 December to 7 January: what to expect
 description: Security screeners at Barcelona-El Prat have called a strike over Christmas and New Year. No hours or minimum services yet. How to plan your flight home
 date: 2026-12-01
+updated: 2026-12-13
 tema: Travel
 kind: news
 cta: flights, transfer, hotels
 ---
 If you're flying **out of Barcelona** between early December and Twelfth Night, add some time to your plans. Security staff at **Barcelona-El Prat** have called a strike running from **Thursday 3 December 2026 to Thursday 7 January 2027**, right across the Christmas and New Year rush.
+
+**Update, 13 December.** The first strike days fell on 4, 5 and 8 December, with minimum services set at 90%, and queues at Terminal 1 were long at peak times. If no agreement is reached, the union plans the next stoppages from 21 December to 7 January. The latest on the talks is in our [follow-up from 10 December](/en/guides/2026-12-10-barcelona-airport-security-strike-friday-talks-18-days-christmas). If you are landing in Barcelona rather than leaving, our guide to [getting from Barcelona airport to the city centre](/en/guides/barcelona-airport-to-city-centre) compares the metro, Aerobús, train and taxi.
 
 The walkout was called by the **CSIF** union and approved unanimously by the works committee at **I-SEC**, the private firm Aena pays to run the passenger security checks (the contract known as "lot 4"). The union's complaints are about staffing: it says some screeners are doing up to 260 hours a month against a standard 162, along with unclear rotas, unpaid parking and earlier agreements that were never honoured.
 
