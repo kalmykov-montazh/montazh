@@ -18,6 +18,7 @@ def go(f):
 ru = go('index.html')
 for name, f in (('UA', 'ua.html'), ('EN', 'en/index.html'), ('ES', 'es/index.html')):
     extra = set() if name == 'UA' else go({'EN': 'en/travel/index.html', 'ES': 'es/viajes/index.html'}[name]) | go({'EN': 'en/shopping/index.html', 'ES': 'es/compras/index.html'}[name])  # 13.12.2026: на EN/ES разделы поездок и магазинов — на своих страницах
+    if 'iatiglobal' in extra: extra.add('iati')   # 13.12.2026: на EN та же страховка IATI идёт английской ссылкой iatiglobal
     miss = sorted(ru - go(f) - extra - (SKIP_GO if name != 'UA' else {'tp'}))
     if miss: bad += 1; print(f'{name} главная: нет ссылок /go/', ', '.join(miss))
 
