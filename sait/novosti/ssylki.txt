@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+13.12 Санчес и Фейхоо передача власти | https://kalmykovgroup.com/novosti/2026-12-13-93-prosby-ot-pp-i-pervaya-vstrecha-sanchesa-s-feyhoo | полная
 12.12 Некому заменить пенсионеров | https://kalmykovgroup.com/novosti/2026-12-12-do-2040-goda-na-pensiyu-v-ispanii-uydut-4-7-milliona-rabotni | полная
 12.12 Пучдемон возвращается в Каталонию | https://kalmykovgroup.com/novosti/2026-12-12-puchdemon-vozvraschaetsya-v-kataloniyu-posle-9-let-v-belgii | полная
 11.12 Забастовка транспорта подтверждена | https://kalmykovgroup.com/novosti/2026-12-11-zabastovka-avtobusov-i-gruzovikov-23-i-24-dekabrya-ostaetsya | полная
@@ -38,4 +39,3 @@
 29.11 Испания за неделю | https://kalmykovgroup.com/novosti/2026-11-29-ispaniya-za-nedelyu-pensii-minimalka-arenda-i-bolnichnyy | коротко
 29.11 Больничный по позапрошлой зарплате | https://kalmykovgroup.com/novosti/2026-11-29-s-1-dekabrya-bolnichnyy-schitayut-po-zarplate-za-pozaproshly | полная
 28.11 Casa 47 лотерея 312 квартир | https://kalmykovgroup.com/novosti/2026-11-28-gosudarstvo-razygraet-312-kvartir-arenda-ot-350-evro-dogovor | полная
-28.11 Трансфер из аэропорта скидка 5 | https://kalmykovgroup.com/novosti/2026-11-28-transfer-iz-aeroporta-kak-ne-stoyat-v-ocheredi-na-taksi-posl | полная
