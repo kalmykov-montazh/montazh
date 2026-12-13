@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-13T14:25Z",
+ "obnovleno": "2026-12-13T14:46Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 0 подходящих из 9 свежих",
   "RTVE: 0 подходящих из 100 свежих",
-  "El País: 1 подходящих из 2 свежих",
-  "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 0 подходящих из 22 свежих",
-  "Europa Press: 0 подходящих из 3 свежих",
+  "El País: 1 подходящих из 1 свежих",
+  "El Mundo: 0 подходящих из 4 свежих",
+  "20minutos: 0 подходящих из 20 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
@@ -245,26 +245,6 @@
      "zagolovok": "Viviendas colaborativas como modelo para envejecer en casa - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVlNram00bnhUUzhkQ0x0ZzctaWI1TlhCQmd6ajZWMTh2NFlkT1NqNEpEZ09tZnM1SFZJeWJSTFZ3TUZTNjJaMlU2VTNCbVJQXzlocGNpQ3NtLXhHQV9XZkY5dUNRTHlpX0VqRzBBWTZOWUFqTnVYRVRUZEc5RERvclJLdEJlZU01SEdMLTBSZUt0RjcwdGo5azROY0VFa2cyNklPREVjWFJtRzB2amowU2NVQzQ3QzVUd0YxM2s5elNHX1hodm9ZbVdLZUhKLXlmMGc?oc=5",
      "vremya": "2026-12-13T09:10Z"
-    }
-   ]
-  },
-  {
-   "tema": "Buenas Noticias TV - Acto de lanzamiento del 9º Congreso Evangélico - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-13T08:45Z",
-   "poslednee": "2026-12-13T08:45Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiREFVX3lxTE1VZnRZSFRReEpVNnB5d2pLMXRXRFlfS2Y3NHhVc2FmbVZCbmdmR2p4NDd3aTNqZUpyN2syX2VGMi1KUDBs?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Buenas Noticias TV - Acto de lanzamiento del 9º Congreso Evangélico - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1VZnRZSFRReEpVNnB5d2pLMXRXRFlfS2Y3NHhVc2FmbVZCbmdmR2p4NDd3aTNqZUpyN2syX2VGMi1KUDBs?oc=5",
-     "vremya": "2026-12-13T08:45Z"
     }
    ]
   }
