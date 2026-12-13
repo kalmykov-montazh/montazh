@@ -38,19 +38,6 @@
    "items": [
     {
      "type": "card",
-     "at": "ВНЖ сразу на 5 лет",
-     "text": "5 лет",
-     "label": "ВНЖ ребёнку",
-     "lab": 1,
-     "size": 52
-    }
-   ]
-  },
-  {
-   "shift": -40,
-   "items": [
-    {
-     "type": "card",
      "at": "В этом случае до 18",
      "text": "до 18 лет",
      "label": "только несовершеннолетним",
@@ -60,7 +47,7 @@
    ]
   },
   {
-   "shift": 40,
+   "shift": -40,
    "items": [
     {
      "type": "stamp",
@@ -71,7 +58,7 @@
    ]
   },
   {
-   "shift": -40,
+   "shift": 40,
    "items": [
     {
      "type": "stamp",
@@ -82,7 +69,7 @@
    ]
   },
   {
-   "shift": 40,
+   "shift": -40,
    "items": [
     {
      "type": "stamp",
@@ -93,7 +80,7 @@
    ]
   },
   {
-   "shift": -40,
+   "shift": 40,
    "items": [
     {
      "type": "stamp",
