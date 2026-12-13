@@ -62,8 +62,8 @@ def redesign(s):
         side.append(f'<div class="card svc"><p class="k">Пригодится</p><a class="btn blk" href="/go/{key}" rel="sponsored noopener">{ICONS.get(key, "")}{label}</a></div>')
     w = re.search(r'href="(https://wa\.me/[^"]+)"', rest)
     if w:
-        side.append('<div class="card help"><h2>Нужна помощь в Испании?</h2><ul><li>Аренда и покупка жилья</li><li>Разбор договора удалённо</li>'
-                    f'<li>Проверенные юристы по ВНЖ и документам</li></ul><a class="btn blk" href="{w.group(1)}" target="_blank" rel="noopener">{WA}Написать в WhatsApp</a></div>')
+        side.append('<div class="card help"><h2>Нужна помощь в Испании?</h2><ul><li>Переход с временной защиты на ВНЖ</li><li>Проверенные юристы, ипотека, страховка</li>'
+                    f'<li>Билеты, отели и поездки по Испании</li></ul><a class="btn blk" href="{w.group(1)}" target="_blank" rel="noopener">{WA}Написать в WhatsApp</a></div>')
     if '<h2>Видео по теме</h2>' in rest:
         v1 = rest.index('<div class="card"><h2>Видео по теме</h2>')
         v2 = rest.index('<div class="card"><h2>Нужна помощь', v1) if '<h2>Нужна помощь' in rest[v1:] else len(rest)
@@ -250,8 +250,8 @@ def promo_card(key=None, label=None):
 def help_card(wa_text, title='Нужна помощь в Испании?', tg=True):
     wa = 'https://wa.me/34624916605?text=' + _up.quote(wa_text)
     t = (f'<a class="btn navy" href="https://t.me/+ulrttlJoXAM0ZWM8" target="_blank" rel="noopener" style="margin-top:12px">{TG}Новости Испании в Telegram</a><a class="btn navy" href="https://t.me/+-fJO1lCefBRiN2Fk" target="_blank" rel="noopener" style="margin-top:8px">{TG}Экономика и цены Испании — в Telegram</a>' if tg else '')
-    return (f'<div class="card help"><h2>{title}</h2><ul><li>Аренда и покупка жилья</li><li>Разбор договора удалённо</li>'
-            f'<li>Проверенные юристы по ВНЖ и документам</li></ul><a class="btn blk" href="{wa}" target="_blank" rel="noopener">{WA}Написать в WhatsApp</a>{t}</div>')
+    return (f'<div class="card help"><h2>{title}</h2><ul><li>Переход с временной защиты на ВНЖ</li><li>Проверенные юристы, ипотека, страховка</li>'
+            f'<li>Билеты, отели и поездки по Испании</li></ul><a class="btn blk" href="{wa}" target="_blank" rel="noopener">{WA}Написать в WhatsApp</a>{t}</div>')
 
 
 def video_card(vid=None, name=None):

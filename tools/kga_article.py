@@ -103,8 +103,8 @@ def apply(path, topic):
         + '<div class="kga-body">' + body + '</div>'
         + '<div class="kga-tags" aria-label="Темы">' + ''.join('<span>%s</span>' % t for t in T['tags']) + '</div>'
         + '<div class="kga-author"><img src="/photo.jpeg" alt="Евгений Калмыков" width="64" height="64" loading="lazy"><div><b>Евгений Калмыков</b>'
-          '<p>Живу в Валенсии, помогаю с арендой и покупкой жилья. Каждый день разбираю новости Испании простыми словами. '
-          '<a href="/">Kalmykov Group</a></p></div></div>'
+          '<p>Живу в Валенсии и каждый день простыми словами разбираю новости Испании. Основатель <a href="/">Kalmykov Group</a>, '
+          'где собраны проверенные сервисы для переезда, жизни и путешествий</p></div></div>'
     )
     s = s[:a0] + '<article class="card">' + new_art + s[a1:]
 
