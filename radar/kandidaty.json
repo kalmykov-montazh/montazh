@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-13T16:27Z",
+ "obnovleno": "2026-12-13T16:47Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 2 свежих",
-  "RTVE: 0 подходящих из 85 свежих",
+  "EFE: 0 подходящих из 3 свежих",
+  "RTVE: 0 подходящих из 88 свежих",
   "El País: 1 подходящих из 5 свежих",
-  "El Mundo: 0 подходящих из 7 свежих",
-  "20minutos: 2 подходящих из 21 свежих",
-  "Europa Press: 1 подходящих из 1 свежих",
+  "El Mundo: 0 подходящих из 6 свежих",
+  "20minutos: 2 подходящих из 20 свежих",
+  "Europa Press: 1 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -75,34 +75,6 @@
    ]
   },
   {
-   "tema": "El PP no pondrá trabas a que PNV y CC formen grupo en el Congreso por sus vínculos con el partido de Clavijo",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-13T10:29Z",
-   "poslednee": "2026-12-13T11:19Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-pp-no-pondra-obstaculos-pnv-cc-formen-grupo-congreso-lazos-partido-clavijo-20261213112950.html",
-    "https://www.20minutos.es/nacional/pp-no-pondra-trabas-que-pnv-cc-formen-grupo-congreso-por-sus-vinculos-con-partido-clavijo_7072778_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El PP no pondrá obstáculos a que PNV y CC formen grupo en el Congreso por sus lazos con el partido de Clavijo",
-     "ssylka": "https://www.europapress.es/nacional/noticia-pp-no-pondra-obstaculos-pnv-cc-formen-grupo-congreso-lazos-partido-clavijo-20261213112950.html",
-     "vremya": "2026-12-13T10:29Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El PP no pondrá trabas a que PNV y CC formen grupo en el Congreso por sus vínculos con el partido de Clavijo",
-     "ssylka": "https://www.20minutos.es/nacional/pp-no-pondra-trabas-que-pnv-cc-formen-grupo-congreso-por-sus-vinculos-con-partido-clavijo_7072778_0.html",
-     "vremya": "2026-12-13T11:19Z"
-    }
-   ]
-  },
-  {
    "tema": "Qué es 'Dunkelflaute', el fenómeno meteorológico que dispara el precio de la luz y pone en alerta a Europa",
    "izdaniy": 1,
    "izdaniya": [
@@ -166,6 +138,26 @@
      "zagolovok": "Los convenios firmados este año contemplan una subida salarial media del 3,60%, por debajo del IPC",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-convenios-firmados-este-ano-contemplan-una-subida-salarial-media-3-60-por-debajo-ipc_7072779_0.html",
      "vremya": "2026-12-13T11:32Z"
+    }
+   ]
+  },
+  {
+   "tema": "El PP no pondrá trabas a que PNV y CC formen grupo en el Congreso por sus vínculos con el partido de Clavijo",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-13T11:19Z",
+   "poslednee": "2026-12-13T11:19Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/pp-no-pondra-trabas-que-pnv-cc-formen-grupo-congreso-por-sus-vinculos-con-partido-clavijo_7072778_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El PP no pondrá trabas a que PNV y CC formen grupo en el Congreso por sus vínculos con el partido de Clavijo",
+     "ssylka": "https://www.20minutos.es/nacional/pp-no-pondra-trabas-que-pnv-cc-formen-grupo-congreso-por-sus-vinculos-con-partido-clavijo_7072778_0.html",
+     "vremya": "2026-12-13T11:19Z"
     }
    ]
   }
