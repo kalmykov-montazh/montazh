@@ -1,0 +1,59 @@
+name: "Скрин карточки партнёра из каталога (для окошка в роликах)"
+# 13.12.2026: кладёт hf/sait_skriny/<файл>.png — карточка из /specialisty/ по ссылке href (как usl_perevod.png),
+# и скрин заполненной формы партнёра (для сообщения партнёру), hf/sait_skriny/forma_<файл>.png
+on:
+  workflow_dispatch:
+    inputs:
+      href: {description: "часть ссылки карточки, напр. /oae/", required: true}
+      fajl: {description: "имя файла без .png, напр. usl_oae", required: true}
+      forma: {description: "страница формы, напр. /oae/ (пусто — без формы)", required: false, default: ""}
+permissions:
+  contents: write
+jobs:
+  skrin:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Playwright
+        run: |
+          pip install playwright==1.48.0
+          timeout 600 python -m playwright install --with-deps chromium
+      - name: Скрин
+        env: {HREF: "${{ inputs.href }}", FAJL: "${{ inputs.fajl }}", FORMA: "${{ inputs.forma }}"}
+        run: |
+          python - <<'PY'
+          import os
+          from playwright.sync_api import sync_playwright
+          href, fajl, forma = os.environ["HREF"], os.environ["FAJL"], os.environ["FORMA"]
+          with sync_playwright() as p:
+              b = p.chromium.launch()
+              pg = b.new_page(viewport={"width": 1200, "height": 1400}, device_scale_factor=2)
+              pg.goto("https://kalmykovgroup.com/specialisty/?skrin=1", wait_until="load", timeout=90000)
+              pg.wait_for_timeout(2500)
+              pg.evaluate("()=>{var c=document.getElementById('kgck');if(c)c.remove();var n=document.getElementById('naverh');if(n)n.remove()}")
+              el = pg.locator(f'a.kc[href*="{href}"]').first
+              el.scroll_into_view_if_needed(); pg.wait_for_timeout(1500)
+              el.screenshot(path=f"hf/sait_skriny/{fajl}.png")
+              if forma:
+                  m = b.new_page(viewport={"width": 430, "height": 932}, device_scale_factor=2)
+                  m.goto(f"https://kalmykovgroup.com{forma}?skrin=1", wait_until="load", timeout=90000)
+                  m.wait_for_timeout(2000)
+                  m.evaluate("()=>{['kgck','naverh'].forEach(i=>{var c=document.getElementById(i);if(c)c.remove()})}")
+                  m.fill('#nm', 'Ольга'); m.fill('#tl', '612 345 678')
+                  m.click('#how button[data-v="WhatsApp"]')
+                  m.click('#svc button >> nth=1'); m.click('#svc button >> nth=2')
+                  m.click('#sum button >> nth=1'); m.check('#ok')
+                  m.locator('#f').screenshot(path=f"hf/sait_skriny/forma_{fajl}.png")
+              b.close()
+          print("ok")
+          PY
+          ls -la hf/sait_skriny/
+      - name: Коммит
+        run: |
+          git config user.name "bot"; git config user.email "bot@users.noreply.github.com"
+          git add hf/sait_skriny/
+          git commit -m "Скрин карточки ${{ inputs.fajl }} для окошка сайта [skip ci]" || echo "без изменений"
+          git pull --rebase -q && git push
