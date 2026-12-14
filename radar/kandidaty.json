@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-14T12:19Z",
+ "obnovleno": "2026-12-14T12:39Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 23 свежих",
+  "EFE: 3 подходящих из 26 свежих",
   "RTVE: 4 подходящих из 100 свежих",
-  "El País: 4 подходящих из 15 свежих",
-  "El Mundo: 3 подходящих из 9 свежих",
-  "20minutos: 5 подходящих из 38 свежих",
-  "Europa Press: 0 подходящих из 4 свежих",
-  "Expansión: 1 подходящих из 1 свежих"
+  "El País: 6 подходящих из 21 свежих",
+  "El Mundo: 1 подходящих из 7 свежих",
+  "20minutos: 4 подходящих из 33 свежих",
+  "Europa Press: 0 подходящих из 3 свежих",
+  "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
   {
@@ -189,7 +189,35 @@
    ]
   },
   {
-   "tema": "Detenido un concejal socialista de Zaragoza y un ex alto cargo del Gobierno de Aragón por el ‘caso Forestalia’",
+   "tema": "Silvia Intxaurrondo reacciona al segundo expediente de la Junta Electoral Central: “Me preocupan tanto como una multa de aparcamiento”",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "El País"
+   ],
+   "pervoe": "2026-12-14T10:57Z",
+   "poslednee": "2026-12-14T12:15Z",
+   "ssylki": [
+    "https://www.20minutos.es/television/silvia-intxaurrondo-contra-junta-electoral-central-estos-expedientes-me-preocupan-tanto-como-una-multa-aparcamiento_7073065_0.html",
+    "https://elpais.com/television/2026-12-14/silvia-intxaurrondo-reacciona-al-segundo-expediente-de-la-junta-electoral-central-me-preocupan-tanto-como-una-multa-de-aparcamiento.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Silvia Intxaurrondo, contra la Junta Electoral Central: \"Estos expedientes me preocupan tanto como una multa de aparcamiento\"",
+     "ssylka": "https://www.20minutos.es/television/silvia-intxaurrondo-contra-junta-electoral-central-estos-expedientes-me-preocupan-tanto-como-una-multa-aparcamiento_7073065_0.html",
+     "vremya": "2026-12-14T10:57Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Silvia Intxaurrondo reacciona al segundo expediente de la Junta Electoral Central: “Me preocupan tanto como una multa de aparcamiento”",
+     "ssylka": "https://elpais.com/television/2026-12-14/silvia-intxaurrondo-reacciona-al-segundo-expediente-de-la-junta-electoral-central-me-preocupan-tanto-como-una-multa-de-aparcamiento.html",
+     "vremya": "2026-12-14T12:15Z"
+    }
+   ]
+  },
+  {
+   "tema": "Detenido un concejal socialista de Zaragoza y un ex alto cargo del Gobierno de Aragón por corrupción en el ‘caso Forestalia’",
    "izdaniy": 2,
    "izdaniya": [
     "El Mundo",
@@ -199,6 +227,7 @@
    "poslednee": "2026-12-14T12:00Z",
    "ssylki": [
     "https://www.elmundo.es/aragon/2026/12/14/6b1fc974fdddffdf568b4599.html",
+    "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html",
     "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html"
    ],
    "zametki": [
@@ -211,6 +240,12 @@
     {
      "izd": "El País",
      "zagolovok": "Detenido un concejal socialista de Zaragoza y un ex alto cargo del Gobierno de Aragón por el ‘caso Forestalia’",
+     "ssylka": "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html",
+     "vremya": "2026-12-14T12:00Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Detenido un concejal socialista de Zaragoza y un ex alto cargo del Gobierno de Aragón por corrupción en el ‘caso Forestalia’",
      "ssylka": "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html",
      "vremya": "2026-12-14T12:00Z"
     }
@@ -255,6 +290,26 @@
      "zagolovok": "🟠 En libertad con cargos los dos profesores detenidos por pedir a Ayuso que negocie con los docentes en huelga que reclaman mejoras en la educación pública. - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tcW1SalI4YkxhVzQ4SEZjZ1BkZnJmR1hxcGxGdFR4MmJQQThvdjJlb1hnaFhROXNpa2xhV0lDS0w0clJZQk5maWRlQ0d1QW0xb24xZl9MdUJtTDBfQVY5bEprak9CTERrZ2V0dWRaT1RLTERUWWtCWE15aDhiVVE?oc=5",
      "vremya": "2026-12-14T11:53Z"
+    }
+   ]
+  },
+  {
+   "tema": "Coyote Smart Driver: así es el dispositivo que avisa de radares y ayuda a evitar multas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-14T12:24Z",
+   "poslednee": "2026-12-14T12:24Z",
+   "ssylki": [
+    "https://elpais.com/escaparate/tecnologia/avisador-de-radar-coyote-smart-driver.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Coyote Smart Driver: así es el dispositivo que avisa de radares y ayuda a evitar multas",
+     "ssylka": "https://elpais.com/escaparate/tecnologia/avisador-de-radar-coyote-smart-driver.html",
+     "vremya": "2026-12-14T12:24Z"
     }
    ]
   },
@@ -415,26 +470,6 @@
      "zagolovok": "Rehabilitación del firme en la AP-7 en Cataluña: el Gobierno autoriza la licitación de las obras por 17,6 millones de euros",
      "ssylka": "https://www.20minutos.es/motor/actualidad/rehabilitacion-firme-ap-7-cataluna-gobierno-autoriza-licitacion-las-obras-por-17-6-millones-euros_7071787_0.html",
      "vremya": "2026-12-14T11:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Silvia Intxaurrondo, contra la Junta Electoral Central: \"Estos expedientes me preocupan tanto como una multa de aparcamiento\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-14T10:57Z",
-   "poslednee": "2026-12-14T10:57Z",
-   "ssylki": [
-    "https://www.20minutos.es/television/silvia-intxaurrondo-contra-junta-electoral-central-estos-expedientes-me-preocupan-tanto-como-una-multa-aparcamiento_7073065_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Silvia Intxaurrondo, contra la Junta Electoral Central: \"Estos expedientes me preocupan tanto como una multa de aparcamiento\"",
-     "ssylka": "https://www.20minutos.es/television/silvia-intxaurrondo-contra-junta-electoral-central-estos-expedientes-me-preocupan-tanto-como-una-multa-aparcamiento_7073065_0.html",
-     "vremya": "2026-12-14T10:57Z"
     }
    ]
   },
