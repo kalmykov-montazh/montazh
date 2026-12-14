@@ -3,3 +3,4 @@
 - 11.12 19:22 | arenda-kvartiry-v-ispanii-polnyy-gayd — добавлены EN, ES | EN renting-apartment-in-spain-guide | ES alquilar-piso-en-espana-guia-completa | осталось статей 15
 - 12.12 18:00 | propiska-v-ispanii-empadronamiento-kak-sdelat — добавлены UA, EN, ES | EN empadronamiento-spain-how-to-register | ES empadronamiento-como-hacerlo-documentos | осталось статей 13
 - 13.12 17:11 | nie-i-tie-v-chem-raznitsa-i-kak-prodlit — добавлены UA, EN, ES | EN nie-vs-tie-spain-difference-renew-tie-card | ES nie-y-tie-diferencia-renovar-tarjeta | осталось статей 12
+- 14.12 18:40 | vremennaya-zashchita-v-ispanii-gde-podat-2026 — добавлены EN, ES | EN temporary-protection-spain-ukrainians-where-to-apply | ES proteccion-temporal-ucranianos-espana-donde-solicitar | осталось статей 11

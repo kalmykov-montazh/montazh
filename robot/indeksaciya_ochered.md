@@ -32,3 +32,5 @@
 2026-12-13 | https://kalmykovgroup.com/es/guias/nie-y-tie-diferencia-renovar-tarjeta | 
 2026-12-14 | https://obmen-gagarina.site/korysne/poyizdka-do-budapeshta-z-kharkova | 
 2026-12-14 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-budapeshta-z-kharkova | 
+2026-12-14 | https://kalmykovgroup.com/en/guides/temporary-protection-spain-ukrainians-where-to-apply | 
+2026-12-14 | https://kalmykovgroup.com/es/guias/proteccion-temporal-ucranianos-espana-donde-solicitar | 
