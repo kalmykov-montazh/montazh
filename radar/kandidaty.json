@@ -1,28 +1,54 @@
 {
- "obnovleno": "2026-12-14T17:22Z",
+ "obnovleno": "2026-12-14T17:43Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 35 свежих",
-  "RTVE: 4 подходящих из 100 свежих",
-  "El País: 0 подходящих из 13 свежих",
-  "El Mundo: 1 подходящих из 7 свежих",
-  "20minutos: 0 подходящих из 14 свежих",
+  "EFE: 4 подходящих из 28 свежих",
+  "RTVE: 3 подходящих из 100 свежих",
+  "El País: 1 подходящих из 13 свежих",
+  "El Mundo: 1 подходящих из 10 свежих",
+  "20minutos: 2 подходящих из 21 свежих",
   "Europa Press: 0 подходящих из 4 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "Expansión: 0 подходящих из 3 свежих"
  ],
  "temy": [
   {
+   "tema": "‼️ Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo - RTVE Stories",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T13:07Z",
+   "poslednee": "2026-12-14T17:21Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa09XaUhYVWFRTHJXcklJaU1ZVFNvZWFuTWtNWWJrcHdXU3lwQ0xRQ0c0emJRMnhHeE12d0FnVGQza1djd1pVQ2Y2dDdKMTRtYVE2QVU0dllhaW5haGxaaFlpREFoSWhSUnlyaFp0a2dwNC0tTDVhT29Qd2d6WUxsNjBJLVc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html",
+     "vremya": "2026-12-14T13:07Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "‼️ Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa09XaUhYVWFRTHJXcklJaU1ZVFNvZWFuTWtNWWJrcHdXU3lwQ0xRQ0c0emJRMnhHeE12d0FnVGQza1djd1pVQ2Y2dDdKMTRtYVE2QVU0dllhaW5haGxaaFlpREFoSWhSUnlyaFp0a2dwNC0tTDVhT29Qd2d6WUxsNjBJLVc?oc=5",
+     "vremya": "2026-12-14T17:21Z"
+    }
+   ]
+  },
+  {
    "tema": "El Gobierno de Venezuela estima un crecimiento de 6,5 % al cierre de 2026 - EFE - Agencia de noticias",
-   "izdaniy": 3,
+   "izdaniy": 2,
    "izdaniya": [
     "EFE",
-    "El Mundo",
     "El País"
    ],
-   "pervoe": "2026-12-14T11:34Z",
+   "pervoe": "2026-12-14T12:00Z",
    "poslednee": "2026-12-14T16:26Z",
    "ssylki": [
-    "https://www.elmundo.es/aragon/2026/12/14/6b1fc974fdddffdf568b4599.html",
     "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html",
     "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdms1R2FlWmRmUHdGc3ZNbExIcmtPYnFmMkNBNzJuN3N1akN3WWo0aFl2YlNTR3dWVGQxa2pqSkRRUnVFVVdlRWJBX09MMGo3MG9JUGRFVGlOZy1TQ0dzS1VwU1Niek80ZXJ0dkRHT0l5SWZOcWdKek43bkVZQ2ZudWM0aTdIWFE?oc=5",
@@ -31,12 +57,6 @@
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS2k1WUJCRzJNLXRzMzZ1d3M0VGhHenNtYWg3RFVmV0pRYlN1ck1rTE5MNTVtWDZDaUp4OUpMWXFzVmpmaEZHRy1qNFplWnZsR2VrdHVWNjJCRkpsdnJ1MjE5WTg1NnJ1bk9DVGdEaHlrQWtXNFZpcUQ1OTlKLTdIZGlOZTQ3M0Vtamc?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La Guardia Civil detiene a un concejal del PSOE de Zaragoza y al ex director de Gestión Ambiental del Gobierno de Aragón por el 'caso Forestalia'",
-     "ssylka": "https://www.elmundo.es/aragon/2026/12/14/6b1fc974fdddffdf568b4599.html",
-     "vremya": "2026-12-14T11:34Z"
-    },
     {
      "izd": "El País",
      "zagolovok": "Detenido un concejal socialista de Zaragoza y un ex alto cargo del Gobierno de Aragón por el ‘caso Forestalia’",
@@ -76,58 +96,22 @@
    ]
   },
   {
-   "tema": "NetBox Labs recauda USD 85 millones en una ronda de financiación Serie C para ayudar a las empresas a gestionar redes sometidas a la presión de la IA, con inversiones de Lead Edge Capital y de un sólido grupo de inversores estratégicos - EFE Comunica",
-   "izdaniy": 2,
+   "tema": "El Supremo avala el endurecimiento de los requisitos exigidos por el Gobierno para otorgar la nacionalidad a descendientes de sefardíes",
+   "izdaniy": 1,
    "izdaniya": [
-    "EFE",
-    "RTVE"
+    "El País"
    ],
-   "pervoe": "2026-12-14T11:25Z",
-   "poslednee": "2026-12-14T13:03Z",
+   "pervoe": "2026-12-14T17:10Z",
+   "poslednee": "2026-12-14T17:10Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbnZTbVpyallwV2hCMURkUk5vQnZoVHdJTUdjMV9NWXdqbjVwYjR4SmhXeExBNmtFMG9yaHdVYVgwbl9wU3dyYVpMc1dpTnFTZG5sWHFTb3NyVngzYnJZTzVMUUdyNzZQc2FINmdMQ2YxaEEzVE5hdmZYZDlEVjkySHRXam5HT2pPc1ZUcXdreU9UYm4xNTFjRnh2SHNHMkpJdjM4ZTVoRGJYc0JoeG9LYkNkLUxGcWktWXJjbk5PbGFsdXB5dDNrVlhibEVCZTN1SV83OWxB?oc=5",
-    "https://news.google.com/rss/articles/CBMizAJBVV95cUxPVjBvQ2NGUUdxdXZKdmVITGNsUXhRT0N0aFY5NnVnVTBCNWhxNUwzNE90V2lucUx4SVRYcGE1SmpoaFhjcmhHWFRvejduOWlaZE5yQ3g0NnlUZG5EOGlIa1pJa2NQZjR3R21PTjB6RnRmTmxVc3phWElFbFpfOExQNFpKVHJQeTBMLWxGLUhEV3BiMVhpZ0VXcjQ0ekNQNnlGMHBWTkFIN2ltNi1kbWdYenlmTV96SmZNNDRYaUM5M1o4OVg5WjNLS2dRN05RZnVObWtxUndmRUUzZHE1bFdEWjJBSWQ1LUk3cHNfeExlYm9HcnNSMkNqdThGRGM3RWVjelNhdEtwbkFPMlZMdkVpSUNtdFFEcFUyb3EtTWFGZzdPNElkYV9IRjkwNkNqcnNsSURJbVRaMy1qejYyY1prNVBKQ2FSZ3otV2pwbw?oc=5"
+    "https://elpais.com/espana/2026-12-14/el-supremo-avala-el-endurecimiento-de-los-requisitos-exigidos-por-el-gobierno-para-otorgar-la-nacionalidad-a-descendientes-de-sefardies.html"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "La UE aprueba una partida de 82,7 millones de euros para ayudar a España a gestionar la crisis de Ceuta - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbnZTbVpyallwV2hCMURkUk5vQnZoVHdJTUdjMV9NWXdqbjVwYjR4SmhXeExBNmtFMG9yaHdVYVgwbl9wU3dyYVpMc1dpTnFTZG5sWHFTb3NyVngzYnJZTzVMUUdyNzZQc2FINmdMQ2YxaEEzVE5hdmZYZDlEVjkySHRXam5HT2pPc1ZUcXdreU9UYm4xNTFjRnh2SHNHMkpJdjM4ZTVoRGJYc0JoeG9LYkNkLUxGcWktWXJjbk5PbGFsdXB5dDNrVlhibEVCZTN1SV83OWxB?oc=5",
-     "vremya": "2026-12-14T11:25Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "NetBox Labs recauda USD 85 millones en una ronda de financiación Serie C para ayudar a las empresas a gestionar redes sometidas a la presión de la IA, con inversiones de Lead Edge Capital y de un sólido grupo de inversores estratégicos - EFE Comunica",
-     "ssylka": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPVjBvQ2NGUUdxdXZKdmVITGNsUXhRT0N0aFY5NnVnVTBCNWhxNUwzNE90V2lucUx4SVRYcGE1SmpoaFhjcmhHWFRvejduOWlaZE5yQ3g0NnlUZG5EOGlIa1pJa2NQZjR3R21PTjB6RnRmTmxVc3phWElFbFpfOExQNFpKVHJQeTBMLWxGLUhEV3BiMVhpZ0VXcjQ0ekNQNnlGMHBWTkFIN2ltNi1kbWdYenlmTV96SmZNNDRYaUM5M1o4OVg5WjNLS2dRN05RZnVObWtxUndmRUUzZHE1bFdEWjJBSWQ1LUk3cHNfeExlYm9HcnNSMkNqdThGRGM3RWVjelNhdEtwbkFPMlZMdkVpSUNtdFFEcFUyb3EtTWFGZzdPNElkYV9IRjkwNkNqcnNsSURJbVRaMy1qejYyY1prNVBKQ2FSZ3otV2pwbw?oc=5",
-     "vremya": "2026-12-14T13:03Z"
-    }
-   ]
-  },
-  {
-   "tema": "El nuevo Gobierno de Israel aprueba la comisión de investigación que impidió Netanyahu sobre el ataque de Hamás",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T11:23Z",
-   "poslednee": "2026-12-14T11:41Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOUEyY1pyRTlSUmlhMHMwTHhESHVIM2hyZGxocllsay1WMC1jREV0THdWZzlWUkZoaVdBSGdKM0U5SUR4VlFkakduZTM0R0tUQ2RVYm9vdVNWRklwUElLWGNkUVRMOUpGMk1wY0w2em9ud0Z6UDdwRkFrVkRxRW43dXduSG91Zl9femlvWW01eURVeTVMQ0tlWlExRk12akppd052X3Y5bmM0Z0hBa3dKd1BnT09UazJVQ3RoYXV2S2M1eXdvMVZ0Wm9n?oc=5",
-    "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno de Eisenkot aprueba la investigación estatal del 7-O que Netanyahu bloqueó durante tres años - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOUEyY1pyRTlSUmlhMHMwTHhESHVIM2hyZGxocllsay1WMC1jREV0THdWZzlWUkZoaVdBSGdKM0U5SUR4VlFkakduZTM0R0tUQ2RVYm9vdVNWRklwUElLWGNkUVRMOUpGMk1wY0w2em9ud0Z6UDdwRkFrVkRxRW43dXduSG91Zl9femlvWW01eURVeTVMQ0tlWlExRk12akppd052X3Y5bmM0Z0hBa3dKd1BnT09UazJVQ3RoYXV2S2M1eXdvMVZ0Wm9n?oc=5",
-     "vremya": "2026-12-14T11:23Z"
-    },
     {
      "izd": "El País",
-     "zagolovok": "El nuevo Gobierno de Israel aprueba la comisión de investigación que impidió Netanyahu sobre el ataque de Hamás",
-     "ssylka": "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
-     "vremya": "2026-12-14T11:41Z"
+     "zagolovok": "El Supremo avala el endurecimiento de los requisitos exigidos por el Gobierno para otorgar la nacionalidad a descendientes de sefardíes",
+     "ssylka": "https://elpais.com/espana/2026-12-14/el-supremo-avala-el-endurecimiento-de-los-requisitos-exigidos-por-el-gobierno-para-otorgar-la-nacionalidad-a-descendientes-de-sefardies.html",
+     "vremya": "2026-12-14T17:10Z"
     }
    ]
   },
@@ -152,6 +136,46 @@
    ]
   },
   {
+   "tema": "Hazte Oír denuncia a José Bono por tráfico de influencias y pide embargarle dos millones",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-14T16:46Z",
+   "poslednee": "2026-12-14T16:46Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/hazte-oir-denuncia-jose-bono-por-trafico-influencias-pide-embargarle-dos-millones_7073323_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Hazte Oír denuncia a José Bono por tráfico de influencias y pide embargarle dos millones",
+     "ssylka": "https://www.20minutos.es/nacional/hazte-oir-denuncia-jose-bono-por-trafico-influencias-pide-embargarle-dos-millones_7073323_0.html",
+     "vremya": "2026-12-14T16:46Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los camioneros exigen avances al Gobierno en funciones sobre la jubilación anticipada para desconvocar su huelga en Navidad",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-14T16:35Z",
+   "poslednee": "2026-12-14T16:35Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/los-camioneros-exigen-avances-gobierno-funciones-sobre-jubilacion-anticipada-para-desconvocar-su-huelga-navidad_7073245_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Los camioneros exigen avances al Gobierno en funciones sobre la jubilación anticipada para desconvocar su huelga en Navidad",
+     "ssylka": "https://www.20minutos.es/nacional/los-camioneros-exigen-avances-gobierno-funciones-sobre-jubilacion-anticipada-para-desconvocar-su-huelga-navidad_7073245_0.html",
+     "vremya": "2026-12-14T16:35Z"
+    }
+   ]
+  },
+  {
    "tema": "Alertan de que el método europeo para anonimizar búsquedas en Google «no funciona» - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -172,24 +196,37 @@
    ]
   },
   {
+   "tema": "De los días de sol y densas nieblas a las lluvias: el tiempo cambia el miércoles",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-14T16:33Z",
+   "poslednee": "2026-12-14T16:33Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/14/6b201990fc6c832f518b4586.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "De los días de sol y densas nieblas a las lluvias: el tiempo cambia el miércoles",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/14/6b201990fc6c832f518b4586.html",
+     "vremya": "2026-12-14T16:33Z"
+    }
+   ]
+  },
+  {
    "tema": "Los sindicatos convocan nuevas huelgas en Osakidetza los días 3, 4 y 5 de febrero - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-14T11:31Z",
+   "pervoe": "2026-12-14T16:10Z",
    "poslednee": "2026-12-14T16:10Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE40bk5IWlI2dWhIZnU4Ri1VYkxzdFlkWVFWYnJweUdDcGVENjROUXY2cU94SVFFYVRTb3daTjZaNTB5T0pzNWE3TER1VXJaM0tXMm9RQlJhQzM2eU92bkdNWlFHV2NYRVExcmlRaDRuOGtYM2ky?oc=5",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OSnNCX1piY2RNSk9nSVNpenNUQ1dUVWpicHpDaGhJTVVEMnZEcTlWYlpBMGtySFFZdVB2cC1Nb2hmT3U4VmxrUGpKLTdXM0FEQ19lVmpCX2hXeFJFV3RhMkNFN2FsZ0tOcGlV?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "De los días de sol y las densas nieblas a las lluvias: el tiempo cambia el miércoles - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40bk5IWlI2dWhIZnU4Ri1VYkxzdFlkWVFWYnJweUdDcGVENjROUXY2cU94SVFFYVRTb3daTjZaNTB5T0pzNWE3TER1VXJaM0tXMm9RQlJhQzM2eU92bkdNWlFHV2NYRVExcmlRaDRuOGtYM2ky?oc=5",
-     "vremya": "2026-12-14T11:31Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Los sindicatos convocan nuevas huelgas en Osakidetza los días 3, 4 y 5 de febrero - EFE - Agencia de noticias",
@@ -413,26 +450,6 @@
    ]
   },
   {
-   "tema": "Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-14T13:07Z",
-   "poslednee": "2026-12-14T13:07Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html",
-     "vremya": "2026-12-14T13:07Z"
-    }
-   ]
-  },
-  {
    "tema": "La Seguridad Social lo confirma: si tienes meses sin cotizar, los rellena con la base mínima al calcular tu pensión de jubilación",
    "izdaniy": 1,
    "izdaniya": [
@@ -469,6 +486,26 @@
      "zagolovok": "Los migrantes venezolanos ponen en pie emprendimientos en Colombia con ayuda española - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONlB2em53d2w3eWluN2t2X0NSZmVsS3Fyd1BweGxuWWJaenhNYVFJd0ppRXVKX3ZBQlRUUTZPLUR6T014d1ZPSEZSbUd5VEsyLXVJd2hDbndzUmFDT19oV1hyOS14TFBsQmtoNnFEeFdLVEN4RGVIbXhlcHRfQlJZZ0JzaXh4VDhUV2gySUtVZTFtdC1GbGJUOTRSOA?oc=5",
      "vremya": "2026-12-14T13:06Z"
+    }
+   ]
+  },
+  {
+   "tema": "NetBox Labs recauda USD 85 millones en una ronda de financiación Serie C para ayudar a las empresas a gestionar redes sometidas a la presión de la IA, con inversiones de Lead Edge Capital y de un sólido grupo de inversores estratégicos - EFE Comunica",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-14T13:03Z",
+   "poslednee": "2026-12-14T13:03Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMizAJBVV95cUxPVjBvQ2NGUUdxdXZKdmVITGNsUXhRT0N0aFY5NnVnVTBCNWhxNUwzNE90V2lucUx4SVRYcGE1SmpoaFhjcmhHWFRvejduOWlaZE5yQ3g0NnlUZG5EOGlIa1pJa2NQZjR3R21PTjB6RnRmTmxVc3phWElFbFpfOExQNFpKVHJQeTBMLWxGLUhEV3BiMVhpZ0VXcjQ0ekNQNnlGMHBWTkFIN2ltNi1kbWdYenlmTV96SmZNNDRYaUM5M1o4OVg5WjNLS2dRN05RZnVObWtxUndmRUUzZHE1bFdEWjJBSWQ1LUk3cHNfeExlYm9HcnNSMkNqdThGRGM3RWVjelNhdEtwbkFPMlZMdkVpSUNtdFFEcFUyb3EtTWFGZzdPNElkYV9IRjkwNkNqcnNsSURJbVRaMy1qejYyY1prNVBKQ2FSZ3otV2pwbw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "NetBox Labs recauda USD 85 millones en una ronda de financiación Serie C para ayudar a las empresas a gestionar redes sometidas a la presión de la IA, con inversiones de Lead Edge Capital y de un sólido grupo de inversores estratégicos - EFE Comunica",
+     "ssylka": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPVjBvQ2NGUUdxdXZKdmVITGNsUXhRT0N0aFY5NnVnVTBCNWhxNUwzNE90V2lucUx4SVRYcGE1SmpoaFhjcmhHWFRvejduOWlaZE5yQ3g0NnlUZG5EOGlIa1pJa2NQZjR3R21PTjB6RnRmTmxVc3phWElFbFpfOExQNFpKVHJQeTBMLWxGLUhEV3BiMVhpZ0VXcjQ0ekNQNnlGMHBWTkFIN2ltNi1kbWdYenlmTV96SmZNNDRYaUM5M1o4OVg5WjNLS2dRN05RZnVObWtxUndmRUUzZHE1bFdEWjJBSWQ1LUk3cHNfeExlYm9HcnNSMkNqdThGRGM3RWVjelNhdEtwbkFPMlZMdkVpSUNtdFFEcFUyb3EtTWFGZzdPNElkYV9IRjkwNkNqcnNsSURJbVRaMy1qejYyY1prNVBKQ2FSZ3otV2pwbw?oc=5",
+     "vremya": "2026-12-14T13:03Z"
     }
    ]
   },
@@ -696,26 +733,6 @@
      "zagolovok": "🟠 En libertad con cargos los dos profesores detenidos por pedir a Ayuso que negocie con los docentes en huelga que reclaman mejoras en la educación pública. - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tcW1SalI4YkxhVzQ4SEZjZ1BkZnJmR1hxcGxGdFR4MmJQQThvdjJlb1hnaFhROXNpa2xhV0lDS0w0clJZQk5maWRlQ0d1QW0xb24xZl9MdUJtTDBfQVY5bEprak9CTERrZ2V0dWRaT1RLTERUWWtCWE15aDhiVVE?oc=5",
      "vremya": "2026-12-14T11:53Z"
-    }
-   ]
-  },
-  {
-   "tema": "El horizonte tributario del nuevo Gobierno",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-14T11:28Z",
-   "poslednee": "2026-12-14T11:28Z",
-   "ssylki": [
-    "https://www.expansion.com/opinion/2026/12/14/horizonte-tributario-nuevo-gobierno.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "El horizonte tributario del nuevo Gobierno",
-     "ssylka": "https://www.expansion.com/opinion/2026/12/14/horizonte-tributario-nuevo-gobierno.html",
-     "vremya": "2026-12-14T11:28Z"
     }
    ]
   }
