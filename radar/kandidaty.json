@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-14T19:44Z",
+ "obnovleno": "2026-12-14T20:04Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 20 свежих",
-  "RTVE: 4 подходящих из 99 свежих",
+  "EFE: 3 подходящих из 17 свежих",
+  "RTVE: 8 подходящих из 100 свежих",
   "El País: 1 подходящих из 8 свежих",
   "El Mundo: 3 подходящих из 10 свежих",
-  "20minutos: 3 подходящих из 20 свежих",
+  "20minutos: 3 подходящих из 18 свежих",
   "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
@@ -142,6 +142,26 @@
      "zagolovok": "El Gobierno francés supera maratón de mociones de censura - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVklrbkd4eVpLN09yZV9yVzFaVnkzUm1yMWdDZFVWSHhuTFo0WkJ5VWFUQ3FXVU90WklWdFdIS3pBdHlodU5hd19INlZPTjRWQ3VBSG12Y0pLZHZ6M3hvVHhMcmpoVmlIajBSbzhab19DaTEyM2xWbHFpaUROcHpoUVZNejNhNHZSTVdJYVplYnVEQ0Z2ZzBmRDRfWE42UTBKX1VSZ0NVZ1BZdWtwUWJqYkMzamZvM1poel8xWFczMFNCQkx6YUhCVV9aamtRQQ?oc=5",
      "vremya": "2026-12-14T17:50Z"
+    }
+   ]
+  },
+  {
+   "tema": "La felicidad desciende en España por tercer año consecutivo por el precio de la vivienda y la cesta de la compra - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T19:41Z",
+   "poslednee": "2026-12-14T19:41Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQREhyWFUxUlNBQnlaTEhTVHVqVlRrVkpPQTMtN0xaSkhXTkZBQUppcTh3YThfWmdfWU9OMUI0NnotVmhaY081T3dYTVpZQ1UzNDZ1Tkd3STN4d21yTUlPOFRvX2UxZmZpNDlaLURDcHBBQUxRbk90OEcwVXpYUm9vUjFuck9YbEtvS3F3V1hCWTZxVXlfNE5TZGk2VjJOVWg1Ny1pMUFfM2VrX0xkYWpDamtDZFI5bElHLU1JUzlrbndEMWZzcEYzWGZicTVJSWtESFhpQlpSb0VmOU8tenBCam9hY1NWN3l4aTJJeWlnNjV2czJMbkE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "La felicidad desciende en España por tercer año consecutivo por el precio de la vivienda y la cesta de la compra - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQREhyWFUxUlNBQnlaTEhTVHVqVlRrVkpPQTMtN0xaSkhXTkZBQUppcTh3YThfWmdfWU9OMUI0NnotVmhaY081T3dYTVpZQ1UzNDZ1Tkd3STN4d21yTUlPOFRvX2UxZmZpNDlaLURDcHBBQUxRbk90OEcwVXpYUm9vUjFuck9YbEtvS3F3V1hCWTZxVXlfNE5TZGk2VjJOVWg1Ny1pMUFfM2VrX0xkYWpDamtDZFI5bElHLU1JUzlrbndEMWZzcEYzWGZicTVJSWtESFhpQlpSb0VmOU8tenBCam9hY1NWN3l4aTJJeWlnNjV2czJMbkE?oc=5",
+     "vremya": "2026-12-14T19:41Z"
     }
    ]
   },
@@ -286,22 +306,15 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-14T13:46Z",
+   "pervoe": "2026-12-14T15:32Z",
    "poslednee": "2026-12-14T18:01Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3BLa0RPSmFSbkoxMnd2NnVud1hSSVZnNUZSTDdhWjBBZEdaTzNOZlhfVF81WUhEbGQtdFdzM19taUhuWjItLWVqSlZIdkFmVzE0OTcwMVpZSVcwWU9fYUF1LWlVZk9LM2FxZG5vdEFXYWVVT3J0aGpxekxsM2UtZ0RrblZ0bTlVTUhraDNGM1FWVkdYbUZrcHlaNHp2cW1KeXpfRGl0dGhmSGZXcExTWWY3YWo0T09hUGZjVHpmMzUycFFXdFlkRg?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DTHRWYWJSMWNZTWQ2cHlBTEpLb21WVnd2QnJaR1hQU2hBVlJrbl93LW81VS1RWHM1dHpPYnpIWFF3bWljX1JxaTlwUU5XNFNGTktEX0FieEpkb1VYVnAxejhzcVNHS3BRWFE?oc=5",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS2k1WUJCRzJNLXRzMzZ1d3M0VGhHenNtYWg3RFVmV0pRYlN1ck1rTE5MNTVtWDZDaUp4OUpMWXFzVmpmaEZHRy1qNFplWnZsR2VrdHVWNjJCRkpsdnJ1MjE5WTg1NnJ1bk9DVGdEaHlrQWtXNFZpcUQ1OTlKLTdIZGlOZTQ3M0Vtamc?oc=5",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdms1R2FlWmRmUHdGc3ZNbExIcmtPYnFmMkNBNzJuN3N1akN3WWo0aFl2YlNTR3dWVGQxa2pqSkRRUnVFVVdlRWJBX09MMGo3MG9JUGRFVGlOZy1TQ0dzS1VwU1Niek80ZXJ0dkRHT0l5SWZOcWdKek43bkVZQ2ZudWM0aTdIWFE?oc=5",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE96bXhLcTQxVUtaR05BczRTbGhYWlhjT2JQR3VBVzRZQ1ZacHpWZDdONWdwMl9OcGt4a2hQWGd5MmVhdkl5MmdOclFGb25CR1JyVEktZEttZWxxTDN0bmdQYW42cW5JM1JlYTNrZ09acHdfUDB4YmIw?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno canario desactiva la emergencia sanitaria en El Hierro por la presión migratoria - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3BLa0RPSmFSbkoxMnd2NnVud1hSSVZnNUZSTDdhWjBBZEdaTzNOZlhfVF81WUhEbGQtdFdzM19taUhuWjItLWVqSlZIdkFmVzE0OTcwMVpZSVcwWU9fYUF1LWlVZk9LM2FxZG5vdEFXYWVVT3J0aGpxekxsM2UtZ0RrblZ0bTlVTUhraDNGM1FWVkdYbUZrcHlaNHp2cW1KeXpfRGl0dGhmSGZXcExTWWY3YWo0T09hUGZjVHpmMzUycFFXdFlkRg?oc=5",
-     "vremya": "2026-12-14T13:46Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Vox aclara que va al traspaso de poderes pero sin comprometer su presencia en el Gobierno - EFE - Agencia de noticias",
@@ -652,33 +665,6 @@
      "zagolovok": "Galliani, nuevo presidente de la Federación Italiana de Fútbol tras ganar las elecciones - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1o5bEZCOHFadTdHbzgtak1ianBfakFEeG5wWkRUV0VzNlZTa184amlvQVNqdC1XUzgxdTNuamFUVEFUbVI0R0duRllWRnR1WFFaT01XQl81cko3Sm5uUzJsekdjNW5rd3BUcE9wLWZ4Zm5qRUtsaXE0R2IwSFVrNFRIUkxZWWZ0Mzh5TV9nclBkZDQ?oc=5",
      "vremya": "2026-12-14T14:17Z"
-    }
-   ]
-  },
-  {
-   "tema": "Continúa a cuentagotas la entrega de credenciales a los diputados electos tras el parón por los recursos de Vox - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T14:00Z",
-   "poslednee": "2026-12-14T14:00Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMFlZZGZyRVlMd09xd0g3U0tyT0lzOURTTjVza2EzSFU1d2xjR094Z0E4UXdQYkZfWFhMaXBaTEtlUUVmekpRbHQwT050WGh1WmZaRTl1LWJ5bjI2TEE5S1NrbHFfdXZjWUJJRFRfNVFFS2RyaWR2dU5zOVpTUlQ1dUZ0a2RPYUpPa3FWbktjcHpkLXlmR3g1N1ROSTd0clhOYzJZMHBPeGNKblVJanNiazRmRmhmbGc3WHZ6Qg?oc=5",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMFlZZGZyRVlMd09xd0g3U0tyT0lzOURTTjVza2EzSFU1d2xjR094Z0E4UXdQYkZfWFhMaXBaTEtlUUVmekpRbHQwT050WGh1WmZaRTl1LWJ5bjI2TEE5S1NrbHFfdXZjWUJJRFRfNVFFS2RyaWR2dU5zOVpTUlQ1dUZ0a2RPYUpPa3FWbktjcHpkLXlmR3g1N1ROSTd0clhOYzJZMHBPeGNKblVJanNiazRmRmhmbGc3WHZ6Qg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Continúa a cuenta gotas la entrega de credenciales a los diputados electos tras el parón por los recursos de Vox - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMFlZZGZyRVlMd09xd0g3U0tyT0lzOURTTjVza2EzSFU1d2xjR094Z0E4UXdQYkZfWFhMaXBaTEtlUUVmekpRbHQwT050WGh1WmZaRTl1LWJ5bjI2TEE5S1NrbHFfdXZjWUJJRFRfNVFFS2RyaWR2dU5zOVpTUlQ1dUZ0a2RPYUpPa3FWbktjcHpkLXlmR3g1N1ROSTd0clhOYzJZMHBPeGNKblVJanNiazRmRmhmbGc3WHZ6Qg?oc=5",
-     "vremya": "2026-12-14T14:00Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Continúa a cuentagotas la entrega de credenciales a los diputados electos tras el parón por los recursos de Vox - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMFlZZGZyRVlMd09xd0g3U0tyT0lzOURTTjVza2EzSFU1d2xjR094Z0E4UXdQYkZfWFhMaXBaTEtlUUVmekpRbHQwT050WGh1WmZaRTl1LWJ5bjI2TEE5S1NrbHFfdXZjWUJJRFRfNVFFS2RyaWR2dU5zOVpTUlQ1dUZ0a2RPYUpPa3FWbktjcHpkLXlmR3g1N1ROSTd0clhOYzJZMHBPeGNKblVJanNiazRmRmhmbGc3WHZ6Qg?oc=5",
-     "vremya": "2026-12-14T14:00Z"
     }
    ]
   }
