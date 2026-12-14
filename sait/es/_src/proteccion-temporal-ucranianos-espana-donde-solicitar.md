@@ -1,0 +1,50 @@
+title: Protección temporal en España para ucranianos: dónde solicitarla y qué hacer los primeros días
+description: Teléfonos de cita en Madrid, Málaga y Barcelona, correo de la comisaría de Valencia, qué documentos llevar y qué hacer después de la resolución.
+date: 2026-12-14
+tema: Documentos
+kind: guide
+cta: esim
+alt_ru: vremennaya-zashchita-v-ispanii-gde-podat-2026
+alt_en: temporary-protection-spain-ukrainians-where-to-apply
+---
+La protección temporal en España se solicita en persona, en la Policía Nacional. Es gratuita y la resolución llega en 24 horas. Para los ucranianos, la protección en la Unión Europea está prorrogada hasta el 4 de marzo de 2028. Aquí tienes un resumen de adónde acudir según la ciudad y qué hacer justo después de presentar la solicitud.
+
+## Adónde llamar y adónde ir
+
+Si no sabes por dónde empezar, llama a la línea gratuita del ministerio sobre protección temporal: **+34 91 399 00 09**. Te explicarán el procedimiento de tu provincia.
+
+- Madrid: cita en el centro CREADE de Pozuelo de Alarcón, **+34 666 800 194**. Atienden en español y en ucraniano.
+- Málaga: CREADE, **+34 628 216 478**, de lunes a viernes de 8 a 18 h.
+- Barcelona: CREADE, **+34 93 238 21 99**. Tras la consulta te dan cita en la comisaría.
+- Valencia: se presenta en la comisaría asignada. Escribe a **valencia.proteccioninternacional1@policia.es**.
+- Alicante: comisaría de la calle Ebanistería, cita online, teléfono **965 019 300**.
+
+La lista completa de comisarías de todas las provincias está en la web del ministerio, Ucrania Urgente.
+
+> Nadie puede presentar la solicitud por ti, solo se hace en persona. Si alguien te ofrece tramitarla a cambio de dinero, desconfía
+
+## Qué llevar
+
+1. Pasaporte (internacional o interno) o carné de identidad de Ucrania
+2. Certificados de matrimonio y de nacimiento de los hijos, si solicitas en familia
+3. Dirección en España, teléfono y correo electrónico
+4. Copias de todos los documentos
+
+Desde el 5 de agosto de 2026, quienes solicitan por primera vez deben acreditar que han cumplido sus obligaciones militares en Ucrania. Normalmente basta con el sello de salida legal en el pasaporte. Si eres hombre, antes de presentar la solicitud consulta con un abogado cómo se comprueba esto ahora.
+
+## Qué pasa después de presentar la solicitud
+
+En el momento te toman las huellas y te dan un resguardo de la solicitud, que ya incluye tu número de NIE. A las 24–48 horas puedes descargar el documento de resolución en la web del Ministerio del Interior. Guárdalo en el móvil e imprímelo, porque lo vas a necesitar en el centro de salud, en el banco, en el colegio y en el trabajo.
+
+Después, por orden: [empadronamiento](/es/guias/empadronamiento-como-hacerlo-documentos), número de la Seguridad Social, tarjeta sanitaria, cita para la TIE y cuenta bancaria. Si es tu primera semana en el país, te servirá también la guía de [primeros pasos al llegar a España](/es/guias/primeros-pasos-al-llegar-a-espana). Sobre la tarjeta y su renovación, mira [NIE y TIE: diferencias](/es/guias/nie-y-tie-diferencia-renovar-tarjeta). Puedes trabajar desde que tienes la resolución, sin permiso aparte.
+
+## Preguntas frecuentes
+
+### ¿Cuánto cuesta solicitar la protección temporal?
+Nada. Tanto la solicitud como la resolución son gratuitas.
+
+### ¿Se puede trabajar desde el primer día?
+Sí. El derecho a trabajar lo da la propia resolución de protección, y se puede trabajar desde los 16 años.
+
+### ¿Qué hago si no tengo dinero ni alojamiento?
+Dilo al presentar la solicitud y pide plaza en el sistema público de acogida. En la Comunidad Valenciana atiende las 24 horas Cruz Roja, **900 221 122**
