@@ -82,6 +82,10 @@ const SERVICES = {
   planb: 'https://www.awin1.com/cread.php?awinmid=131403&awinaffid=3169689&clickref=go', // 11.12.2026 Plan B Rentals (Awin): путешественник пишет поездку и бюджет, хозяева предлагают жильё; 200 $ за хозяина, 5 $ за путешественника, кука 180 дней
   preply: 'https://clk.tradedoubler.com/click?p=409063&a=3512101',       // 11.12.2026 Preply — онлайн-репетиторы, 7 $ за пробный урок, 35 $ за подписку
   moulinex: 'https://clk.tradedoubler.com/click?p=331314&a=3512101',     // 11.12.2026 Moulinex ES (Tradedoubler) — кухонная техника, кофеварки, аэрогрили
+  // 14.12.2026 Webgains (сеть одобрила 14.12, площадка 1753132; домен ikhnaie.me — их обход блокировщиков, проверено в Chrome Евгения)
+  tui: 'https://assets.ikhnaie.me/click.html?wgcampaignid=1753132&wgprogramid=307403', // TUI Musement ES — экскурсии, билеты, активности по всему миру, 7,5–16 %, кука 30 дней
+  wattcycle: 'https://assets.ikhnaie.me/click.html?wgcampaignid=1753132&wgprogramid=310492', // WattCycle — аккумуляторы LiFePO4 для дома (свет при отключениях), автодома, лодки, солнечные панели; 6 %, кука 30 дней, средний чек ~580 €
+  aliwg: 'https://assets.ikhnaie.me/click.html?wgcampaignid=1753132&wgprogramid=9289', // AliExpress через Webgains: 5 %, кука 30 дней (в CJ кука 3 дня) — главная AliExpress
   maikai: 'https://addrevenue.io/t?a=988851&c=3472925', // 14.12.2026 Maikai Pets (Addrevenue, одобрен 14.12): лакомства, добавки, уход для собак и кошек, 10 %; реклама по бренду в Google/Bing НЕЛЬЗЯ
   dropply: 'https://addrevenue.io/t?a=988855&c=3472925', // 13.12.2026 Dropply (Addrevenue, одобрен сразу): протеин, креатин, витамины, 8 %, кука 45 дней, промокоды и скидки от их имени НЕЛЬЗЯ
   soll: 'https://addrevenue.io/t?a=988722&c=3472925', // 12.12.2026 Söll (Addrevenue, одобрен сразу): одежда для лыж и сноуборда, 7 %, кука 45 дней
@@ -91,7 +95,7 @@ const SERVICES = {
   radio: 'https://addrevenue.io/t?a=988315&c=3472925',
   // 10.12.2026 вечер: CJ — NOTINO.es (духи и косметика), диплинк CJ (проверено в Chrome: notino.es с cjevent)
   notino: 'https://www.anrdoezrs.net/links/101952002/type/dlg/https://www.notino.es/',
-  ali: 'https://www.anrdoezrs.net/click-101952002-17242061',            // главная
+  ali: 'https://assets.ikhnaie.me/click.html?wgcampaignid=1753132&wgprogramid=9289', // 14.12.2026: главная AliExpress теперь через Webgains (кука 30 дней вместо 3 в CJ); было CJ click-101952002-17242061
   alinovym: 'https://www.anrdoezrs.net/click-101952002-17242065',       // скидки новичкам до 70 % (без срока)
   alisklad: 'https://www.anrdoezrs.net/click-101952002-17242118',       // со склада в Испании (Local Shipping), быстрая доставка
   alidom: 'https://www.anrdoezrs.net/click-101952002-17242063',         // дом и мебель

@@ -62,6 +62,8 @@ SHOP = [
     ('maikai', 'Питомцы', 'Лакомства и добавки для собак и кошек', 'Натуральные, доставка за 1–2 дня · Maikai Pets', 'photo-1587300003388-59208cc962cb'),
     # 13.12.2026: Addrevenue — Dropply (спортивное питание)
     ('dropply', 'Спорт', 'Протеин, креатин и витамины', 'Для зала и тренировок, доставка по Испании · Dropply', 'photo-1593095948071-474c5cc2989d'),
+    # 14.12.2026: Webgains — WattCycle (аккумуляторы LiFePO4), 6 %, кука 30 дней
+    ('wattcycle', 'Для дома', 'Аккумуляторы для дома и автодома', 'Свет и холодильник при отключениях, солнечные панели · WattCycle', 'photo-1509391366360-2e959784a276'),
     ('preply', 'Сервисы', 'Уроки языка онлайн с репетитором', 'Испанский, английский и другие · Preply', 'photo-1543269865-cbf427effbad'),
 ]
 
@@ -107,6 +109,7 @@ SHOP_X = {
     'soll': ('Clothes', 'Ski and snowboard clothing', 'Jackets, trousers, thermal layers · Söll', 'Ropa', 'Ropa de esquí y snowboard', 'Chaquetas, pantalones y térmicas · Söll'),
     'maikai': ('Pets', 'Treats and supplements for dogs and cats', 'Natural, delivered in 1–2 days · Maikai Pets', 'Mascotas', 'Snacks y suplementos para perros y gatos', 'Naturales, entrega en 24/48 h · Maikai Pets'),
     'dropply': ('Sport', 'Protein, creatine and vitamins', 'For the gym, delivered across Spain · Dropply', 'Deporte', 'Proteína, creatina y vitaminas', 'Para el gimnasio, envío a toda España · Dropply'),
+    'wattcycle': ('For home', 'Home and campervan batteries', 'Lights and fridge during power cuts, solar setups · WattCycle', 'Para casa', 'Baterías para casa y autocaravana', 'Luz y nevera en un apagón, placas solares · WattCycle'),
     'preply': ('Services', 'Online language lessons with a tutor', 'Spanish, English and more · Preply', 'Servicios', 'Clases de idiomas online con profesor', 'Español, inglés y más · Preply'),
     # 11.12.2026: Raisin убран с витрины по слову Евгения, ссылка /go/raisin осталась
     'raisin': ('Services', 'Savings deposits in European banks', 'Compare deposit rates online · Raisin', 'Servicios', 'Depósitos en bancos europeos', 'Compara intereses de depósitos online · Raisin'),
