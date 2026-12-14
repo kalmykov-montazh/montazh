@@ -1,52 +1,36 @@
 {
- "obnovleno": "2026-12-14T15:21Z",
+ "obnovleno": "2026-12-14T15:41Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 27 свежих",
-  "RTVE: 1 подходящих из 99 свежих",
-  "El País: 0 подходящих из 8 свежих",
-  "El Mundo: 1 подходящих из 5 свежих",
-  "20minutos: 0 подходящих из 24 свежих",
+  "EFE: 4 подходящих из 27 свежих",
+  "RTVE: 1 подходящих из 100 свежих",
+  "El País: 0 подходящих из 11 свежих",
+  "El Mundo: 2 подходящих из 6 свежих",
+  "20minutos: 1 подходящих из 26 свежих",
   "Europa Press: 0 подходящих из 7 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "NetBox Labs recauda USD 85 millones en una ronda de financiación Serie C para ayudar a las empresas a gestionar redes sometidas a la presión de la IA, con inversiones de Lead Edge Capital y de un sólido grupo de inversores estratégicos - EFE Comunica",
-   "izdaniy": 6,
+   "tema": "El Gobierno canario desactiva la emergencia sanitaria en El Hierro por la presión migratoria - EFE - Agencia de noticias",
+   "izdaniy": 4,
    "izdaniya": [
     "20minutos",
     "EFE",
-    "El Mundo",
     "Europa Press",
-    "Expansión",
     "RTVE"
    ],
-   "pervoe": "2026-12-14T09:31Z",
-   "poslednee": "2026-12-14T13:03Z",
+   "pervoe": "2026-12-14T09:44Z",
+   "poslednee": "2026-12-14T13:46Z",
    "ssylki": [
-    "https://www.elmundo.es/economia/2026/12/14/6b1fb4bee85ece134e8b4589.html",
-    "https://www.expansion.com/economia/2026/12/14/gobierno-funciones-aprueba-manana-subida-pensiones-2027.html",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeTZDdE1Fa3hlQ01hY191TUpuaGppTnlVSFhPLUZQbWIzQmRUZG1RSlhjeXJhM21kZThyenhxRlZGOVRuYVlNRktVeGJsWVl1Njh2Z1BSQVE5dEFnclF4TE5DX2F2eVRTRmZoaHozNWt1QW5pLVVjaVBSVWhIc0lseENWNzFmWjhvVkRDU0ZCVFFkUWRtQ3c?oc=5",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcGZCQVF2VlFPUU9NR2NxVHpWZXFOclRTcjAxQlE3enZ4aFBNVkFBdFFaRi1sVWNtT0s5RlYwNVJTVEdPLXR4WmxiSzJDdGVfSlV6SmdTejZuSWp3WlhJel9wd0tjakxjRU13RkljeTd6TnZONHdfUUVGMGJUbDUzaThHWi1fWm16T1JpQklkbEtyWTJ6dUR4NA?oc=5",
     "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-aprobara-manana-subida-pensiones-2027-coincidiendo-dato-definitivo-ipc-20261214110254.html",
     "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-aprobara-manana-subida-las-pensiones-3-5-para-2027_7073049_0.html",
-    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbnZTbVpyallwV2hCMURkUk5vQnZoVHdJTUdjMV9NWXdqbjVwYjR4SmhXeExBNmtFMG9yaHdVYVgwbl9wU3dyYVpMc1dpTnFTZG5sWHFTb3NyVngzYnJZTzVMUUdyNzZQc2FINmdMQ2YxaEEzVE5hdmZYZDlEVjkySHRXam5HT2pPc1ZUcXdreU9UYm4xNTFjRnh2SHNHMkpJdjM4ZTVoRGJYc0JoeG9LYkNkLUxGcWktWXJjbk5PbGFsdXB5dDNrVlhibEVCZTN1SV83OWxB?oc=5",
-    "https://news.google.com/rss/articles/CBMizAJBVV95cUxPVjBvQ2NGUUdxdXZKdmVITGNsUXhRT0N0aFY5NnVnVTBCNWhxNUwzNE90V2lucUx4SVRYcGE1SmpoaFhjcmhHWFRvejduOWlaZE5yQ3g0NnlUZG5EOGlIa1pJa2NQZjR3R21PTjB6RnRmTmxVc3phWElFbFpfOExQNFpKVHJQeTBMLWxGLUhEV3BiMVhpZ0VXcjQ0ekNQNnlGMHBWTkFIN2ltNi1kbWdYenlmTV96SmZNNDRYaUM5M1o4OVg5WjNLS2dRN05RZnVObWtxUndmRUUzZHE1bFdEWjJBSWQ1LUk3cHNfeExlYm9HcnNSMkNqdThGRGM3RWVjelNhdEtwbkFPMlZMdkVpSUNtdFFEcFUyb3EtTWFGZzdPNElkYV9IRjkwNkNqcnNsSURJbVRaMy1qejYyY1prNVBKQ2FSZ3otV2pwbw?oc=5"
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdms1R2FlWmRmUHdGc3ZNbExIcmtPYnFmMkNBNzJuN3N1akN3WWo0aFl2YlNTR3dWVGQxa2pqSkRRUnVFVVdlRWJBX09MMGo3MG9JUGRFVGlOZy1TQ0dzS1VwU1Niek80ZXJ0dkRHT0l5SWZOcWdKek43bkVZQ2ZudWM0aTdIWFE?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3BLa0RPSmFSbkoxMnd2NnVud1hSSVZnNUZSTDdhWjBBZEdaTzNOZlhfVF81WUhEbGQtdFdzM19taUhuWjItLWVqSlZIdkFmVzE0OTcwMVpZSVcwWU9fYUF1LWlVZk9LM2FxZG5vdEFXYWVVT3J0aGpxekxsM2UtZ0RrblZ0bTlVTUhraDNGM1FWVkdYbUZrcHlaNHp2cW1KeXpfRGl0dGhmSGZXcExTWWY3YWo0T09hUGZjVHpmMzUycFFXdFlkRg?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027: 775 euros más al año para los jubilados",
-     "ssylka": "https://www.elmundo.es/economia/2026/12/14/6b1fb4bee85ece134e8b4589.html",
-     "vremya": "2026-12-14T09:31Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "El Gobierno en funciones aprueba mañana la subida de las pensiones para 2027",
-     "ssylka": "https://www.expansion.com/economia/2026/12/14/gobierno-funciones-aprueba-manana-subida-pensiones-2027.html",
-     "vremya": "2026-12-14T09:38Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "El Gobierno aprobará este martes la subida de las pensiones del 3,5 % para 2027 - EFE - Agencia de noticias",
@@ -72,48 +56,39 @@
      "vremya": "2026-12-14T10:07Z"
     },
     {
-     "izd": "RTVE",
-     "zagolovok": "La UE aprueba una partida de 82,7 millones de euros para ayudar a España a gestionar la crisis de Ceuta - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbnZTbVpyallwV2hCMURkUk5vQnZoVHdJTUdjMV9NWXdqbjVwYjR4SmhXeExBNmtFMG9yaHdVYVgwbl9wU3dyYVpMc1dpTnFTZG5sWHFTb3NyVngzYnJZTzVMUUdyNzZQc2FINmdMQ2YxaEEzVE5hdmZYZDlEVjkySHRXam5HT2pPc1ZUcXdreU9UYm4xNTFjRnh2SHNHMkpJdjM4ZTVoRGJYc0JoeG9LYkNkLUxGcWktWXJjbk5PbGFsdXB5dDNrVlhibEVCZTN1SV83OWxB?oc=5",
-     "vremya": "2026-12-14T11:25Z"
+     "izd": "EFE",
+     "zagolovok": "Detenidos dos excargos del gobierno socialista de Aragón por la trama de las renovables - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdms1R2FlWmRmUHdGc3ZNbExIcmtPYnFmMkNBNzJuN3N1akN3WWo0aFl2YlNTR3dWVGQxa2pqSkRRUnVFVVdlRWJBX09MMGo3MG9JUGRFVGlOZy1TQ0dzS1VwU1Niek80ZXJ0dkRHT0l5SWZOcWdKek43bkVZQ2ZudWM0aTdIWFE?oc=5",
+     "vremya": "2026-12-14T12:44Z"
     },
     {
      "izd": "EFE",
-     "zagolovok": "NetBox Labs recauda USD 85 millones en una ronda de financiación Serie C para ayudar a las empresas a gestionar redes sometidas a la presión de la IA, con inversiones de Lead Edge Capital y de un sólido grupo de inversores estratégicos - EFE Comunica",
-     "ssylka": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPVjBvQ2NGUUdxdXZKdmVITGNsUXhRT0N0aFY5NnVnVTBCNWhxNUwzNE90V2lucUx4SVRYcGE1SmpoaFhjcmhHWFRvejduOWlaZE5yQ3g0NnlUZG5EOGlIa1pJa2NQZjR3R21PTjB6RnRmTmxVc3phWElFbFpfOExQNFpKVHJQeTBMLWxGLUhEV3BiMVhpZ0VXcjQ0ekNQNnlGMHBWTkFIN2ltNi1kbWdYenlmTV96SmZNNDRYaUM5M1o4OVg5WjNLS2dRN05RZnVObWtxUndmRUUzZHE1bFdEWjJBSWQ1LUk3cHNfeExlYm9HcnNSMkNqdThGRGM3RWVjelNhdEtwbkFPMlZMdkVpSUNtdFFEcFUyb3EtTWFGZzdPNElkYV9IRjkwNkNqcnNsSURJbVRaMy1qejYyY1prNVBKQ2FSZ3otV2pwbw?oc=5",
-     "vremya": "2026-12-14T13:03Z"
+     "zagolovok": "El Gobierno canario desactiva la emergencia sanitaria en El Hierro por la presión migratoria - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3BLa0RPSmFSbkoxMnd2NnVud1hSSVZnNUZSTDdhWjBBZEdaTzNOZlhfVF81WUhEbGQtdFdzM19taUhuWjItLWVqSlZIdkFmVzE0OTcwMVpZSVcwWU9fYUF1LWlVZk9LM2FxZG5vdEFXYWVVT3J0aGpxekxsM2UtZ0RrblZ0bTlVTUhraDNGM1FWVkdYbUZrcHlaNHp2cW1KeXpfRGl0dGhmSGZXcExTWWY3YWo0T09hUGZjVHpmMzUycFFXdFlkRg?oc=5",
+     "vremya": "2026-12-14T13:46Z"
     }
    ]
   },
   {
-   "tema": "El Gobierno canario desactiva la emergencia sanitaria en El Hierro por la presión migratoria - EFE - Agencia de noticias",
-   "izdaniy": 5,
+   "tema": "El nuevo Gobierno de Israel aprueba la comisión de investigación que impidió Netanyahu sobre el ataque de Hamás",
+   "izdaniy": 4,
    "izdaniya": [
     "EFE",
     "El Mundo",
     "El País",
-    "Europa Press",
     "RTVE"
    ],
-   "pervoe": "2026-12-14T09:32Z",
-   "poslednee": "2026-12-14T13:46Z",
+   "pervoe": "2026-12-14T09:51Z",
+   "poslednee": "2026-12-14T11:41Z",
    "ssylki": [
-    "https://www.europapress.es/internacional/noticia-gobierno-eisenkot-aprueba-comision-investigacion-ataques-20261214103259.html",
     "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
     "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOalhRMEh0WGhsRVRJN3M3M0E5b0VOZzBScGJMLS0zRkV5bUYzV3lwNE1FYkdjbHZzOG5jVWxxVTRidWxGWEEzbDJZWHd6WGJBRUFnWTJFU1o0cEhwel9WcWgtaW94cEhlemRhR0FKc1FzS0ZqNkQwRVR6eGd2S0kta1lWNEk1M2pB?oc=5",
     "https://www.elmundo.es/internacional/2026/12/14/6b1fcba7fc6c8359078b4570.html",
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOUEyY1pyRTlSUmlhMHMwTHhESHVIM2hyZGxocllsay1WMC1jREV0THdWZzlWUkZoaVdBSGdKM0U5SUR4VlFkakduZTM0R0tUQ2RVYm9vdVNWRklwUElLWGNkUVRMOUpGMk1wY0w2em9ud0Z6UDdwRkFrVkRxRW43dXduSG91Zl9femlvWW01eURVeTVMQ0tlWlExRk12akppd052X3Y5bmM0Z0hBa3dKd1BnT09UazJVQ3RoYXV2S2M1eXdvMVZ0Wm9n?oc=5",
-    "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3BLa0RPSmFSbkoxMnd2NnVud1hSSVZnNUZSTDdhWjBBZEdaTzNOZlhfVF81WUhEbGQtdFdzM19taUhuWjItLWVqSlZIdkFmVzE0OTcwMVpZSVcwWU9fYUF1LWlVZk9LM2FxZG5vdEFXYWVVT3J0aGpxekxsM2UtZ0RrblZ0bTlVTUhraDNGM1FWVkdYbUZrcHlaNHp2cW1KeXpfRGl0dGhmSGZXcExTWWY3YWo0T09hUGZjVHpmMzUycFFXdFlkRg?oc=5"
+    "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html"
    ],
    "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno de Eisenkot aprueba la comisión de investigación de los ataques del 7-O",
-     "ssylka": "https://www.europapress.es/internacional/noticia-gobierno-eisenkot-aprueba-comision-investigacion-ataques-20261214103259.html",
-     "vremya": "2026-12-14T09:32Z"
-    },
     {
      "izd": "El País",
      "zagolovok": "El nuevo Gobierno de Israel aprueba la comisión de investigación del ataque de Hamás que impidió Netanyahu",
@@ -149,55 +124,6 @@
      "zagolovok": "El nuevo Gobierno de Israel aprueba la comisión de investigación que impidió Netanyahu sobre el ataque de Hamás",
      "ssylka": "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
      "vremya": "2026-12-14T11:41Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno canario desactiva la emergencia sanitaria en El Hierro por la presión migratoria - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3BLa0RPSmFSbkoxMnd2NnVud1hSSVZnNUZSTDdhWjBBZEdaTzNOZlhfVF81WUhEbGQtdFdzM19taUhuWjItLWVqSlZIdkFmVzE0OTcwMVpZSVcwWU9fYUF1LWlVZk9LM2FxZG5vdEFXYWVVT3J0aGpxekxsM2UtZ0RrblZ0bTlVTUhraDNGM1FWVkdYbUZrcHlaNHp2cW1KeXpfRGl0dGhmSGZXcExTWWY3YWo0T09hUGZjVHpmMzUycFFXdFlkRg?oc=5",
-     "vremya": "2026-12-14T13:46Z"
-    }
-   ]
-  },
-  {
-   "tema": "Detenidos dos excargos del gobierno socialista de Aragón por la trama de las renovables - EFE - Agencia de noticias",
-   "izdaniy": 3,
-   "izdaniya": [
-    "EFE",
-    "El Mundo",
-    "El País"
-   ],
-   "pervoe": "2026-12-14T11:34Z",
-   "poslednee": "2026-12-14T12:44Z",
-   "ssylki": [
-    "https://www.elmundo.es/aragon/2026/12/14/6b1fc974fdddffdf568b4599.html",
-    "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html",
-    "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdms1R2FlWmRmUHdGc3ZNbExIcmtPYnFmMkNBNzJuN3N1akN3WWo0aFl2YlNTR3dWVGQxa2pqSkRRUnVFVVdlRWJBX09MMGo3MG9JUGRFVGlOZy1TQ0dzS1VwU1Niek80ZXJ0dkRHT0l5SWZOcWdKek43bkVZQ2ZudWM0aTdIWFE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La Guardia Civil detiene a un concejal del PSOE de Zaragoza y al ex director de Gestión Ambiental del Gobierno de Aragón por el 'caso Forestalia'",
-     "ssylka": "https://www.elmundo.es/aragon/2026/12/14/6b1fc974fdddffdf568b4599.html",
-     "vremya": "2026-12-14T11:34Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Detenido un concejal socialista de Zaragoza y un ex alto cargo del Gobierno de Aragón por el ‘caso Forestalia’",
-     "ssylka": "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html",
-     "vremya": "2026-12-14T12:00Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Detenido un concejal socialista de Zaragoza y un ex alto cargo del Gobierno de Aragón por corrupción en el ‘caso Forestalia’",
-     "ssylka": "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html",
-     "vremya": "2026-12-14T12:00Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Detenidos dos excargos del gobierno socialista de Aragón por la trama de las renovables - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdms1R2FlWmRmUHdGc3ZNbExIcmtPYnFmMkNBNzJuN3N1akN3WWo0aFl2YlNTR3dWVGQxa2pqSkRRUnVFVVdlRWJBX09MMGo3MG9JUGRFVGlOZy1TQ0dzS1VwU1Niek80ZXJ0dkRHT0l5SWZOcWdKek43bkVZQ2ZudWM0aTdIWFE?oc=5",
-     "vremya": "2026-12-14T12:44Z"
     }
    ]
   },
@@ -238,6 +164,34 @@
    ]
   },
   {
+   "tema": "NetBox Labs recauda USD 85 millones en una ronda de financiación Serie C para ayudar a las empresas a gestionar redes sometidas a la presión de la IA, con inversiones de Lead Edge Capital y de un sólido grupo de inversores estratégicos - EFE Comunica",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T11:25Z",
+   "poslednee": "2026-12-14T13:03Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbnZTbVpyallwV2hCMURkUk5vQnZoVHdJTUdjMV9NWXdqbjVwYjR4SmhXeExBNmtFMG9yaHdVYVgwbl9wU3dyYVpMc1dpTnFTZG5sWHFTb3NyVngzYnJZTzVMUUdyNzZQc2FINmdMQ2YxaEEzVE5hdmZYZDlEVjkySHRXam5HT2pPc1ZUcXdreU9UYm4xNTFjRnh2SHNHMkpJdjM4ZTVoRGJYc0JoeG9LYkNkLUxGcWktWXJjbk5PbGFsdXB5dDNrVlhibEVCZTN1SV83OWxB?oc=5",
+    "https://news.google.com/rss/articles/CBMizAJBVV95cUxPVjBvQ2NGUUdxdXZKdmVITGNsUXhRT0N0aFY5NnVnVTBCNWhxNUwzNE90V2lucUx4SVRYcGE1SmpoaFhjcmhHWFRvejduOWlaZE5yQ3g0NnlUZG5EOGlIa1pJa2NQZjR3R21PTjB6RnRmTmxVc3phWElFbFpfOExQNFpKVHJQeTBMLWxGLUhEV3BiMVhpZ0VXcjQ0ekNQNnlGMHBWTkFIN2ltNi1kbWdYenlmTV96SmZNNDRYaUM5M1o4OVg5WjNLS2dRN05RZnVObWtxUndmRUUzZHE1bFdEWjJBSWQ1LUk3cHNfeExlYm9HcnNSMkNqdThGRGM3RWVjelNhdEtwbkFPMlZMdkVpSUNtdFFEcFUyb3EtTWFGZzdPNElkYV9IRjkwNkNqcnNsSURJbVRaMy1qejYyY1prNVBKQ2FSZ3otV2pwbw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "La UE aprueba una partida de 82,7 millones de euros para ayudar a España a gestionar la crisis de Ceuta - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbnZTbVpyallwV2hCMURkUk5vQnZoVHdJTUdjMV9NWXdqbjVwYjR4SmhXeExBNmtFMG9yaHdVYVgwbl9wU3dyYVpMc1dpTnFTZG5sWHFTb3NyVngzYnJZTzVMUUdyNzZQc2FINmdMQ2YxaEEzVE5hdmZYZDlEVjkySHRXam5HT2pPc1ZUcXdreU9UYm4xNTFjRnh2SHNHMkpJdjM4ZTVoRGJYc0JoeG9LYkNkLUxGcWktWXJjbk5PbGFsdXB5dDNrVlhibEVCZTN1SV83OWxB?oc=5",
+     "vremya": "2026-12-14T11:25Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "NetBox Labs recauda USD 85 millones en una ronda de financiación Serie C para ayudar a las empresas a gestionar redes sometidas a la presión de la IA, con inversiones de Lead Edge Capital y de un sólido grupo de inversores estratégicos - EFE Comunica",
+     "ssylka": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPVjBvQ2NGUUdxdXZKdmVITGNsUXhRT0N0aFY5NnVnVTBCNWhxNUwzNE90V2lucUx4SVRYcGE1SmpoaFhjcmhHWFRvejduOWlaZE5yQ3g0NnlUZG5EOGlIa1pJa2NQZjR3R21PTjB6RnRmTmxVc3phWElFbFpfOExQNFpKVHJQeTBMLWxGLUhEV3BiMVhpZ0VXcjQ0ekNQNnlGMHBWTkFIN2ltNi1kbWdYenlmTV96SmZNNDRYaUM5M1o4OVg5WjNLS2dRN05RZnVObWtxUndmRUUzZHE1bFdEWjJBSWQ1LUk3cHNfeExlYm9HcnNSMkNqdThGRGM3RWVjelNhdEtwbkFPMlZMdkVpSUNtdFFEcFUyb3EtTWFGZzdPNElkYV9IRjkwNkNqcnNsSURJbVRaMy1qejYyY1prNVBKQ2FSZ3otV2pwbw?oc=5",
+     "vremya": "2026-12-14T13:03Z"
+    }
+   ]
+  },
+  {
    "tema": "Silvia Intxaurrondo reacciona al segundo expediente de la Junta Electoral Central: “Me preocupan tanto como una multa de aparcamiento”",
    "izdaniy": 2,
    "izdaniya": [
@@ -262,6 +216,128 @@
      "zagolovok": "Silvia Intxaurrondo reacciona al segundo expediente de la Junta Electoral Central: “Me preocupan tanto como una multa de aparcamiento”",
      "ssylka": "https://elpais.com/television/2026-12-14/silvia-intxaurrondo-reacciona-al-segundo-expediente-de-la-junta-electoral-central-me-preocupan-tanto-como-una-multa-de-aparcamiento.html",
      "vremya": "2026-12-14T12:15Z"
+    }
+   ]
+  },
+  {
+   "tema": "Detenido un concejal socialista de Zaragoza y un ex alto cargo del Gobierno de Aragón por corrupción en el ‘caso Forestalia’",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "El País"
+   ],
+   "pervoe": "2026-12-14T11:34Z",
+   "poslednee": "2026-12-14T12:00Z",
+   "ssylki": [
+    "https://www.elmundo.es/aragon/2026/12/14/6b1fc974fdddffdf568b4599.html",
+    "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html",
+    "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La Guardia Civil detiene a un concejal del PSOE de Zaragoza y al ex director de Gestión Ambiental del Gobierno de Aragón por el 'caso Forestalia'",
+     "ssylka": "https://www.elmundo.es/aragon/2026/12/14/6b1fc974fdddffdf568b4599.html",
+     "vremya": "2026-12-14T11:34Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Detenido un concejal socialista de Zaragoza y un ex alto cargo del Gobierno de Aragón por el ‘caso Forestalia’",
+     "ssylka": "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html",
+     "vremya": "2026-12-14T12:00Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Detenido un concejal socialista de Zaragoza y un ex alto cargo del Gobierno de Aragón por corrupción en el ‘caso Forestalia’",
+     "ssylka": "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html",
+     "vremya": "2026-12-14T12:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno francés sobrevive a cuatro mociones de censura en un solo día gracias al grupo parlamentario de Le Pen",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-14T15:35Z",
+   "poslednee": "2026-12-14T15:35Z",
+   "ssylki": [
+    "https://www.elmundo.es/internacional/2026/12/14/6b200b47e9cf4aab368b459e.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Gobierno francés sobrevive a cuatro mociones de censura en un solo día gracias al grupo parlamentario de Le Pen",
+     "ssylka": "https://www.elmundo.es/internacional/2026/12/14/6b200b47e9cf4aab368b459e.html",
+     "vremya": "2026-12-14T15:35Z"
+    }
+   ]
+  },
+  {
+   "tema": "Las educadoras de 0-3 en huelga piden «condiciones laborales dignas» - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-14T11:05Z",
+   "poslednee": "2026-12-14T15:30Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Jc2ZxOVVPdGQ2QUFfa3g1d0NDTVk3SExob2c0aXQ5YW0wZ29xMFlvVHktd2ZSSmJGSkFtZDZucTFlR285cUNfSFRoZTF6a1QxUjFHNU1VY0c2cFpJQXNkV2lxSzRRcEFQQmh4X2tUUUdEbE9LZFNGZk1hUHpIb3M?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVHVxZ21GQThBU2FPQkE3YkRoZEtTMkl5b0RLSTc5c3phTlhiV2Y4T1ZlejFJNGxCckNFVlRVRlNJRmdhRE1ONkh0V0UyYllSd3hXdlJ5MnFocEhXbi1lTjhjMWFMazRmVTQ4cGxSakNJSDBxQ2FlVWVLamp6T0s3QmU0UnBGdmxFMmctcmNhcmd0Zkk2NzVMbGZlc2lXNG54ZVhqOQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Docentes en huelga toman en bicicleta las calles de Madrid tras dos meses sin negociación - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Jc2ZxOVVPdGQ2QUFfa3g1d0NDTVk3SExob2c0aXQ5YW0wZ29xMFlvVHktd2ZSSmJGSkFtZDZucTFlR285cUNfSFRoZTF6a1QxUjFHNU1VY0c2cFpJQXNkV2lxSzRRcEFQQmh4X2tUUUdEbE9LZFNGZk1hUHpIb3M?oc=5",
+     "vremya": "2026-12-14T11:05Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Las educadoras de 0-3 en huelga piden «condiciones laborales dignas» - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVHVxZ21GQThBU2FPQkE3YkRoZEtTMkl5b0RLSTc5c3phTlhiV2Y4T1ZlejFJNGxCckNFVlRVRlNJRmdhRE1ONkh0V0UyYllSd3hXdlJ5MnFocEhXbi1lTjhjMWFMazRmVTQ4cGxSakNJSDBxQ2FlVWVLamp6T0s3QmU0UnBGdmxFMmctcmNhcmd0Zkk2NzVMbGZlc2lXNG54ZVhqOQ?oc=5",
+     "vremya": "2026-12-14T15:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los desahucios bajan el 34 % en el tercer trimestre por la caída de impagos de alquiler - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-14T15:18Z",
+   "poslednee": "2026-12-14T15:18Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWDZJanlGcmNiNHpsWnhkVm9fbWpYR2xNZnJqZm5DeWxYOE1teTI5VVJnQTdOZ3BfR0tBT01fWjJmOWE1WFBBS0lZN3p3LWI5SkR5Q2Q0VVFCaXFDOXRyV0p2UGN2UnJJNDdpb0Ywa1ZjcDVDWHhsM0ZXUzBIWTBHRTNHNEY4R2J0MXRxT29Ia0JsQ25NZUstdWxrTWM?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Los desahucios bajan el 34 % en el tercer trimestre por la caída de impagos de alquiler - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWDZJanlGcmNiNHpsWnhkVm9fbWpYR2xNZnJqZm5DeWxYOE1teTI5VVJnQTdOZ3BfR0tBT01fWjJmOWE1WFBBS0lZN3p3LWI5SkR5Q2Q0VVFCaXFDOXRyV0p2UGN2UnJJNDdpb0Ywa1ZjcDVDWHhsM0ZXUzBIWTBHRTNHNEY4R2J0MXRxT29Ia0JsQ25NZUstdWxrTWM?oc=5",
+     "vremya": "2026-12-14T15:18Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los planes esta Navidad de Isabel Sartorius: dejará la residencia en la que vive para irse al campo",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-14T15:10Z",
+   "poslednee": "2026-12-14T15:10Z",
+   "ssylki": [
+    "https://www.20minutos.es/gente/los-planes-esta-navidad-isabel-sartorius-dejara-residencia-que-vive-para-irse-campo-con-caballos-ovejas-naturaleza_7073241_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Los planes esta Navidad de Isabel Sartorius: dejará la residencia en la que vive para irse al campo",
+     "ssylka": "https://www.20minutos.es/gente/los-planes-esta-navidad-isabel-sartorius-dejara-residencia-que-vive-para-irse-campo-con-caballos-ovejas-naturaleza_7073241_0.html",
+     "vremya": "2026-12-14T15:10Z"
     }
    ]
   },
@@ -681,26 +757,6 @@
    ]
   },
   {
-   "tema": "Docentes en huelga toman en bicicleta las calles de Madrid tras dos meses sin negociación - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-14T11:05Z",
-   "poslednee": "2026-12-14T11:05Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Jc2ZxOVVPdGQ2QUFfa3g1d0NDTVk3SExob2c0aXQ5YW0wZ29xMFlvVHktd2ZSSmJGSkFtZDZucTFlR285cUNfSFRoZTF6a1QxUjFHNU1VY0c2cFpJQXNkV2lxSzRRcEFQQmh4X2tUUUdEbE9LZFNGZk1hUHpIb3M?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Docentes en huelga toman en bicicleta las calles de Madrid tras dos meses sin negociación - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Jc2ZxOVVPdGQ2QUFfa3g1d0NDTVk3SExob2c0aXQ5YW0wZ29xMFlvVHktd2ZSSmJGSkFtZDZucTFlR285cUNfSFRoZTF6a1QxUjFHNU1VY0c2cFpJQXNkV2lxSzRRcEFQQmh4X2tUUUdEbE9LZFNGZk1hUHpIb3M?oc=5",
-     "vremya": "2026-12-14T11:05Z"
-    }
-   ]
-  },
-  {
    "tema": "La izquierda perdió votos obreros por no resolver vivienda y precariedad, no por el feminismo - RTVE Stories",
    "izdaniy": 1,
    "izdaniya": [
@@ -837,46 +893,6 @@
      "zagolovok": "La hija pequeña de José Bono anuncia su compromiso en una romántica pedida en Nueva York",
      "ssylka": "https://www.20minutos.es/gente/sofia-bono-hija-pequena-jose-bono-anuncia-su-compromiso-una-romantica-pedida-nueva-york_7073019_0.html",
      "vremya": "2026-12-14T09:44Z"
-    }
-   ]
-  },
-  {
-   "tema": "Muere Maragall: \"Con Pasqual y con toda la gente que trabajó en el gobierno se hicieron muchas innovaciones\" - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T09:36Z",
-   "poslednee": "2026-12-14T09:36Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbVE4eWZGZmtGNjJKMTRNeUlFbHlJa2MzSktMMjVST0FRV3lFTU5GZlVBZkhGTjlvZE13M0pFYnZLM1FlbEZGbUFJbHB0cjB6SnMxdWZmVkxOZnlOVll5S2tuaXZQUzFsazFhZ1U1dDN1NDJNM0c5YWRuMVhTLXk1dzBQU0RoNTVmdno3ZXB5bXRrRWtUaF93YldTRTRSYmhEbDBnWmNoeUVlS3FEVEE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Muere Maragall: \"Con Pasqual y con toda la gente que trabajó en el gobierno se hicieron muchas innovaciones\" - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbVE4eWZGZmtGNjJKMTRNeUlFbHlJa2MzSktMMjVST0FRV3lFTU5GZlVBZkhGTjlvZE13M0pFYnZLM1FlbEZGbUFJbHB0cjB6SnMxdWZmVkxOZnlOVll5S2tuaXZQUzFsazFhZ1U1dDN1NDJNM0c5YWRuMVhTLXk1dzBQU0RoNTVmdno3ZXB5bXRrRWtUaF93YldTRTRSYmhEbDBnWmNoeUVlS3FEVEE?oc=5",
-     "vremya": "2026-12-14T09:36Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los desahucios bajan el 34 % en el tercer trimestre por la caída de impagos de alquiler - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-14T09:31Z",
-   "poslednee": "2026-12-14T09:31Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWDZJanlGcmNiNHpsWnhkVm9fbWpYR2xNZnJqZm5DeWxYOE1teTI5VVJnQTdOZ3BfR0tBT01fWjJmOWE1WFBBS0lZN3p3LWI5SkR5Q2Q0VVFCaXFDOXRyV0p2UGN2UnJJNDdpb0Ywa1ZjcDVDWHhsM0ZXUzBIWTBHRTNHNEY4R2J0MXRxT29Ia0JsQ25NZUstdWxrTWM?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Los desahucios bajan el 34 % en el tercer trimestre por la caída de impagos de alquiler - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWDZJanlGcmNiNHpsWnhkVm9fbWpYR2xNZnJqZm5DeWxYOE1teTI5VVJnQTdOZ3BfR0tBT01fWjJmOWE1WFBBS0lZN3p3LWI5SkR5Q2Q0VVFCaXFDOXRyV0p2UGN2UnJJNDdpb0Ywa1ZjcDVDWHhsM0ZXUzBIWTBHRTNHNEY4R2J0MXRxT29Ia0JsQ25NZUstdWxrTWM?oc=5",
-     "vremya": "2026-12-14T09:31Z"
     }
    ]
   }
