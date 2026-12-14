@@ -1,30 +1,36 @@
 {
- "obnovleno": "2026-12-14T09:57Z",
+ "obnovleno": "2026-12-14T10:17Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 16 свежих",
-  "RTVE: 1 подходящих из 100 свежих",
+  "EFE: 5 подходящих из 20 свежих",
+  "RTVE: 3 подходящих из 100 свежих",
   "El País: 2 подходящих из 16 свежих",
-  "El Mundo: 0 подходящих из 8 свежих",
-  "20minutos: 2 подходящих из 33 свежих",
-  "Europa Press: 2 подходящих из 4 свежих",
+  "El Mundo: 1 подходящих из 11 свежих",
+  "20minutos: 2 подходящих из 28 свежих",
+  "Europa Press: 3 подходящих из 7 свежих",
   "Expansión: 2 подходящих из 2 свежих"
  ],
  "temy": [
   {
-   "tema": "El Gobierno aprobará este martes la subida de las pensiones del 3,5 % para 2027 - EFE - Agencia de noticias",
-   "izdaniy": 3,
+   "tema": "El Gobierno aprobará mañana la subida de las pensiones para 2027, coincidiendo con el dato definitivo del IPC",
+   "izdaniy": 6,
    "izdaniya": [
     "EFE",
+    "El Mundo",
     "El País",
-    "Expansión"
+    "Europa Press",
+    "Expansión",
+    "RTVE"
    ],
    "pervoe": "2026-12-14T08:52Z",
-   "poslednee": "2026-12-14T09:44Z",
+   "poslednee": "2026-12-14T10:02Z",
    "ssylki": [
     "https://elpais.com/economia/2026-12-14/el-gobierno-en-funciones-aprobara-este-martes-la-subida-de-las-pensiones-de-2027.html",
+    "https://www.elmundo.es/economia/2026/12/14/6b1fb4bee85ece134e8b4589.html",
     "https://www.expansion.com/economia/2026/12/14/gobierno-funciones-aprueba-manana-subida-pensiones-2027.html",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeTZDdE1Fa3hlQ01hY191TUpuaGppTnlVSFhPLUZQbWIzQmRUZG1RSlhjeXJhM21kZThyenhxRlZGOVRuYVlNRktVeGJsWVl1Njh2Z1BSQVE5dEFnclF4TE5DX2F2eVRTRmZoaHozNWt1QW5pLVVjaVBSVWhIc0lseENWNzFmWjhvVkRDU0ZCVFFkUWRtQ3c?oc=5"
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeTZDdE1Fa3hlQ01hY191TUpuaGppTnlVSFhPLUZQbWIzQmRUZG1RSlhjeXJhM21kZThyenhxRlZGOVRuYVlNRktVeGJsWVl1Njh2Z1BSQVE5dEFnclF4TE5DX2F2eVRTRmZoaHozNWt1QW5pLVVjaVBSVWhIc0lseENWNzFmWjhvVkRDU0ZCVFFkUWRtQ3c?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcGZCQVF2VlFPUU9NR2NxVHpWZXFOclRTcjAxQlE3enZ4aFBNVkFBdFFaRi1sVWNtT0s5RlYwNVJTVEdPLXR4WmxiSzJDdGVfSlV6SmdTejZuSWp3WlhJel9wd0tjakxjRU13RkljeTd6TnZONHdfUUVGMGJUbDUzaThHWi1fWm16T1JpQklkbEtyWTJ6dUR4NA?oc=5",
+    "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-aprobara-manana-subida-pensiones-2027-coincidiendo-dato-definitivo-ipc-20261214110254.html"
    ],
    "zametki": [
     {
@@ -32,6 +38,12 @@
      "zagolovok": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027",
      "ssylka": "https://elpais.com/economia/2026-12-14/el-gobierno-en-funciones-aprobara-este-martes-la-subida-de-las-pensiones-de-2027.html",
      "vremya": "2026-12-14T08:52Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027: 775 euros más al año para los jubilados",
+     "ssylka": "https://www.elmundo.es/economia/2026/12/14/6b1fb4bee85ece134e8b4589.html",
+     "vremya": "2026-12-14T09:31Z"
     },
     {
      "izd": "Expansión",
@@ -44,19 +56,34 @@
      "zagolovok": "El Gobierno aprobará este martes la subida de las pensiones del 3,5 % para 2027 - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeTZDdE1Fa3hlQ01hY191TUpuaGppTnlVSFhPLUZQbWIzQmRUZG1RSlhjeXJhM21kZThyenhxRlZGOVRuYVlNRktVeGJsWVl1Njh2Z1BSQVE5dEFnclF4TE5DX2F2eVRTRmZoaHozNWt1QW5pLVVjaVBSVWhIc0lseENWNzFmWjhvVkRDU0ZCVFFkUWRtQ3c?oc=5",
      "vremya": "2026-12-14T09:44Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno en funciones prevé aprobar este martes la subida de las pensiones del 3,5% para 2027 - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcGZCQVF2VlFPUU9NR2NxVHpWZXFOclRTcjAxQlE3enZ4aFBNVkFBdFFaRi1sVWNtT0s5RlYwNVJTVEdPLXR4WmxiSzJDdGVfSlV6SmdTejZuSWp3WlhJel9wd0tjakxjRU13RkljeTd6TnZONHdfUUVGMGJUbDUzaThHWi1fWm16T1JpQklkbEtyWTJ6dUR4NA?oc=5",
+     "vremya": "2026-12-14T10:01Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno aprobará mañana la subida de las pensiones para 2027, coincidiendo con el dato definitivo del IPC",
+     "ssylka": "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-aprobara-manana-subida-pensiones-2027-coincidiendo-dato-definitivo-ipc-20261214110254.html",
+     "vremya": "2026-12-14T10:02Z"
     }
    ]
   },
   {
-   "tema": "El nuevo Gobierno de Israel aprueba la comisión de investigación del ataque de Hamás que impidió Netanyahu",
-   "izdaniy": 1,
+   "tema": "El Gobierno israelí aprueba por unanimidad crear la comisión de investigación del 7 octubre - EFE - Agencia de noticias",
+   "izdaniy": 2,
    "izdaniya": [
+    "EFE",
     "El País"
    ],
    "pervoe": "2026-12-14T09:51Z",
-   "poslednee": "2026-12-14T09:51Z",
+   "poslednee": "2026-12-14T10:13Z",
    "ssylki": [
-    "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html"
+    "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
+    "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOalhRMEh0WGhsRVRJN3M3M0E5b0VOZzBScGJMLS0zRkV5bUYzV3lwNE1FYkdjbHZzOG5jVWxxVTRidWxGWEEzbDJZWHd6WGJBRUFnWTJFU1o0cEhwel9WcWgtaW94cEhlemRhR0FKc1FzS0ZqNkQwRVR6eGd2S0kta1lWNEk1M2pB?oc=5"
    ],
    "zametki": [
     {
@@ -64,6 +91,46 @@
      "zagolovok": "El nuevo Gobierno de Israel aprueba la comisión de investigación del ataque de Hamás que impidió Netanyahu",
      "ssylka": "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
      "vremya": "2026-12-14T09:51Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El nuevo Gobierno de Israel aprueba la comisión de investigación sobre el ataque de Hamás que impidió Netanyahu",
+     "ssylka": "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
+     "vremya": "2026-12-14T10:06Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno israelí aprueba por unanimidad crear la comisión de investigación del 7 octubre - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOalhRMEh0WGhsRVRJN3M3M0E5b0VOZzBScGJMLS0zRkV5bUYzV3lwNE1FYkdjbHZzOG5jVWxxVTRidWxGWEEzbDJZWHd6WGJBRUFnWTJFU1o0cEhwel9WcWgtaW94cEhlemRhR0FKc1FzS0ZqNkQwRVR6eGd2S0kta1lWNEk1M2pB?oc=5",
+     "vremya": "2026-12-14T10:13Z"
+    }
+   ]
+  },
+  {
+   "tema": "Sánchez y Feijóo inician en Moncloa el traspaso de poderes tras las elecciones - RTVE Stories",
+   "izdaniy": 2,
+   "izdaniya": [
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T09:04Z",
+   "poslednee": "2026-12-14T09:43Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-gobierno-garantiza-traspaso-poderes-ejemplar-acusa-feijoo-saltarse-ley-pedir-documentacion-20261214100430.html",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SVDY1Rm1FelNwYW03a1BKcWxPd2pvblBkRUNNNTdaSHNIdDRGS1lTaGpjNHluTmlaVURJNUhyLUFxUEtXT1ZPcEFPTzA1Zkg3WGRuMktNN0tBQ2NFYnl3NWVkZjNJMkVRaXQ2RGxtSzVqY25uTFFQTnlvd2dKQ2c?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno garantiza un traspaso de poderes \"ejemplar\" y acusa a Feijóo de \"saltarse la ley\" al pedir documentación",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-garantiza-traspaso-poderes-ejemplar-acusa-feijoo-saltarse-ley-pedir-documentacion-20261214100430.html",
+     "vremya": "2026-12-14T09:04Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Sánchez y Feijóo inician en Moncloa el traspaso de poderes tras las elecciones - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SVDY1Rm1FelNwYW03a1BKcWxPd2pvblBkRUNNNTdaSHNIdDRGS1lTaGpjNHluTmlaVURJNUhyLUFxUEtXT1ZPcEFPTzA1Zkg3WGRuMktNN0tBQ2NFYnl3NWVkZjNJMkVRaXQ2RGxtSzVqY25uTFFQTnlvd2dKQ2c?oc=5",
+     "vremya": "2026-12-14T09:43Z"
     }
    ]
   },
@@ -171,26 +238,6 @@
      "zagolovok": "Kallas cree que el nuevo Gobierno israelí es una oportunidad para un cambio en la región - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53U0VCUExnY2V6LXJZSEdLWE96S3lwM3Mxb3F4VXhBcXVLMDVBcjdqdXRZNXFsOW94MUJNeEd3M1UwUVNqeHBpV2stYkdIeFpJRmhCbGNzUWhOdmdSM1RQR19vRlk4RnRuQlVEWTVPSzBPY1Jv?oc=5",
      "vremya": "2026-12-14T09:08Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno garantiza un traspaso de poderes \"ejemplar\" y acusa a Feijóo de \"saltarse la ley\" al pedir documentación",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-14T09:04Z",
-   "poslednee": "2026-12-14T09:04Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-gobierno-garantiza-traspaso-poderes-ejemplar-acusa-feijoo-saltarse-ley-pedir-documentacion-20261214100430.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno garantiza un traspaso de poderes \"ejemplar\" y acusa a Feijóo de \"saltarse la ley\" al pedir documentación",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-garantiza-traspaso-poderes-ejemplar-acusa-feijoo-saltarse-ley-pedir-documentacion-20261214100430.html",
-     "vremya": "2026-12-14T09:04Z"
     }
    ]
   },
