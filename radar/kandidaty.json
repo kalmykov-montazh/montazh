@@ -1,16 +1,44 @@
 {
- "obnovleno": "2026-12-14T18:03Z",
+ "obnovleno": "2026-12-14T18:23Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 30 свежих",
-  "RTVE: 1 подходящих из 100 свежих",
-  "El País: 1 подходящих из 11 свежих",
-  "El Mundo: 1 подходящих из 10 свежих",
-  "20minutos: 3 подходящих из 22 свежих",
+  "EFE: 6 подходящих из 26 свежих",
+  "RTVE: 3 подходящих из 100 свежих",
+  "El País: 1 подходящих из 13 свежих",
+  "El Mundo: 2 подходящих из 10 свежих",
+  "20minutos: 3 подходящих из 20 свежих",
   "Europa Press: 0 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
+  {
+   "tema": "El Gobierno francés supera maratón de mociones de censura - RTVE.es",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T15:35Z",
+   "poslednee": "2026-12-14T17:50Z",
+   "ssylki": [
+    "https://www.elmundo.es/internacional/2026/12/14/6b200b47e9cf4aab368b459e.html",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVklrbkd4eVpLN09yZV9yVzFaVnkzUm1yMWdDZFVWSHhuTFo0WkJ5VWFUQ3FXVU90WklWdFdIS3pBdHlodU5hd19INlZPTjRWQ3VBSG12Y0pLZHZ6M3hvVHhMcmpoVmlIajBSbzhab19DaTEyM2xWbHFpaUROcHpoUVZNejNhNHZSTVdJYVplYnVEQ0Z2ZzBmRDRfWE42UTBKX1VSZ0NVZ1BZdWtwUWJqYkMzamZvM1poel8xWFczMFNCQkx6YUhCVV9aamtRQQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Gobierno francés sobrevive a cuatro mociones de censura en un solo día gracias al grupo parlamentario de Le Pen",
+     "ssylka": "https://www.elmundo.es/internacional/2026/12/14/6b200b47e9cf4aab368b459e.html",
+     "vremya": "2026-12-14T15:35Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno francés supera maratón de mociones de censura - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVklrbkd4eVpLN09yZV9yVzFaVnkzUm1yMWdDZFVWSHhuTFo0WkJ5VWFUQ3FXVU90WklWdFdIS3pBdHlodU5hd19INlZPTjRWQ3VBSG12Y0pLZHZ6M3hvVHhMcmpoVmlIajBSbzhab19DaTEyM2xWbHFpaUROcHpoUVZNejNhNHZSTVdJYVplYnVEQ0Z2ZzBmRDRfWE42UTBKX1VSZ0NVZ1BZdWtwUWJqYkMzamZvM1poel8xWFczMFNCQkx6YUhCVV9aamtRQQ?oc=5",
+     "vremya": "2026-12-14T17:50Z"
+    }
+   ]
+  },
   {
    "tema": "‼️ Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo - RTVE Stories",
    "izdaniy": 2,
@@ -36,6 +64,46 @@
      "zagolovok": "‼️ Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa09XaUhYVWFRTHJXcklJaU1ZVFNvZWFuTWtNWWJrcHdXU3lwQ0xRQ0c0emJRMnhHeE12d0FnVGQza1djd1pVQ2Y2dDdKMTRtYVE2QVU0dllhaW5haGxaaFlpREFoSWhSUnlyaFp0a2dwNC0tTDVhT29Qd2d6WUxsNjBJLVc?oc=5",
      "vremya": "2026-12-14T17:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "Muere en una avalancha de nieve en Bulgaria un estudiante del campus de Ourense de la Universidad de Vigo",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-14T18:20Z",
+   "poslednee": "2026-12-14T18:20Z",
+   "ssylki": [
+    "https://www.elmundo.es/galicia/2026/12/14/6b20318d21efa0260e8b459d.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Muere en una avalancha de nieve en Bulgaria un estudiante del campus de Ourense de la Universidad de Vigo",
+     "ssylka": "https://www.elmundo.es/galicia/2026/12/14/6b20318d21efa0260e8b459d.html",
+     "vremya": "2026-12-14T18:20Z"
+    }
+   ]
+  },
+  {
+   "tema": "Putin se niega a firmar la paz hasta que las autoridades de Ucrania confirmen su legitimidad - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-14T18:06Z",
+   "poslednee": "2026-12-14T18:06Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV1JOb3prZ2JaczctNkZBTENBNW9ZU2VpT29tVkcxcGFWYXZWaHNadXdTZFNCVTJtOTRJUDM0QnEyLWlQNUdnUi1VcE55c19ZdHNZZGVhdkhNS1N5QWdQZFBFMUVEUkpHR1dTTzRQLThMLVpCeF85Y2dxS0w2d1lOYk9CbU9KdnZtQVZKWXJrMDlnc194cnlMSC1PMzNpZm82?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Putin se niega a firmar la paz hasta que las autoridades de Ucrania confirmen su legitimidad - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV1JOb3prZ2JaczctNkZBTENBNW9ZU2VpT29tVkcxcGFWYXZWaHNadXdTZFNCVTJtOTRJUDM0QnEyLWlQNUdnUi1VcE55c19ZdHNZZGVhdkhNS1N5QWdQZFBFMUVEUkpHR1dTTzRQLThMLVpCeF85Y2dxS0w2d1lOYk9CbU9KdnZtQVZKWXJrMDlnc194cnlMSC1PMzNpZm82?oc=5",
+     "vremya": "2026-12-14T18:06Z"
     }
    ]
   },
@@ -111,6 +179,26 @@
      "zagolovok": "Serbia declara el estado de desastre natural por la explosión con 14 muertos y pide ayuda a la UE - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWYlJkclRYVkZDQl9XdmRTdFlFcTBYQ1FJRGt1R0o2RnZPRjNzWDd6aTRsMkVtbnBjdS0zLTg4NXhqNmJHM1ROU0x0d1N1dlpmN01FUGxFeUV4SkxMM0duZzV3Qk82NFNfT1h1OHgyS3pFMmNRcXdhMlRWRQ?oc=5",
      "vremya": "2026-12-14T17:51Z"
+    }
+   ]
+  },
+  {
+   "tema": "Meta lanza Muse, el asistente de IA que espía tu intimidad sin permiso - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T17:21Z",
+   "poslednee": "2026-12-14T17:21Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qWU1JcXl0NjdqRmxLNmtrZ0NlRHRGX0FaeVRCQzBEMUFKVjZvSnRUQVFyd2V4NnNmb0RWZEtldTM5U3R0N1FEUDlyN3duN0tMbVhFYW9EVm5uR2tvY3hvd2dsZ0Q0enVFQ3FnTG9zakhJMDdMU1Z5UDFB?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Meta lanza Muse, el asistente de IA que espía tu intimidad sin permiso - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qWU1JcXl0NjdqRmxLNmtrZ0NlRHRGX0FaeVRCQzBEMUFKVjZvSnRUQVFyd2V4NnNmb0RWZEtldTM5U3R0N1FEUDlyN3duN0tMbVhFYW9EVm5uR2tvY3hvd2dsZ0Q0enVFQ3FnTG9zakhJMDdMU1Z5UDFB?oc=5",
+     "vremya": "2026-12-14T17:21Z"
     }
    ]
   },
@@ -298,26 +386,6 @@
      "zagolovok": "Esta condena a una mujer de origen marroquí a devolver una ayuda social no es en España, es en Países Bajos - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR2JrOTBfSEUwYUhHbmgzdUd1ak5pZ3BDVGU4bV9JVmFvbjNWNUt1S0U2ZHFkWUExRkNBWU80TUJEcE9Ob0o0VUpWR1o2SU5YNWNOdmRVS09GU3ZEN2hKUXFacGNZSWdaRDhoNWlNWURBSjViN3Bad2pxcVE2QWwzaFFKR213cHB6Ri1pQi10bjJub1laeXhKQVBfWnM2SW5fTDNEZ0F3?oc=5",
      "vremya": "2026-12-14T15:57Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno francés sobrevive a cuatro mociones de censura en un solo día gracias al grupo parlamentario de Le Pen",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-14T15:35Z",
-   "poslednee": "2026-12-14T15:35Z",
-   "ssylki": [
-    "https://www.elmundo.es/internacional/2026/12/14/6b200b47e9cf4aab368b459e.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Gobierno francés sobrevive a cuatro mociones de censura en un solo día gracias al grupo parlamentario de Le Pen",
-     "ssylka": "https://www.elmundo.es/internacional/2026/12/14/6b200b47e9cf4aab368b459e.html",
-     "vremya": "2026-12-14T15:35Z"
     }
    ]
   },
@@ -632,46 +700,6 @@
      "zagolovok": "Coyote Smart Driver: así es el dispositivo que avisa de radares y ayuda a evitar multas",
      "ssylka": "https://elpais.com/escaparate/tecnologia/avisador-de-radar-coyote-smart-driver.html",
      "vremya": "2026-12-14T12:24Z"
-    }
-   ]
-  },
-  {
-   "tema": "Niño Becerra alerta sobre la economía de las familias: \"Gastaron lo que guardaban creyendo que la subida de los precios sería pasajera\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-14T12:21Z",
-   "poslednee": "2026-12-14T12:21Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/nino-becerra-economista-alerta-sobre-economia-familias-gastaron-guardaban-convencidos-subida-precios-seria-pasajera_7073148_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Niño Becerra alerta sobre la economía de las familias: \"Gastaron lo que guardaban creyendo que la subida de los precios sería pasajera\"",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/nino-becerra-economista-alerta-sobre-economia-familias-gastaron-guardaban-convencidos-subida-precios-seria-pasajera_7073148_0.html",
-     "vremya": "2026-12-14T12:21Z"
-    }
-   ]
-  },
-  {
-   "tema": "Silvia Intxaurrondo reacciona al segundo expediente de la Junta Electoral Central: “Me preocupan tanto como una multa de aparcamiento”",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-14T12:15Z",
-   "poslednee": "2026-12-14T12:15Z",
-   "ssylki": [
-    "https://elpais.com/television/2026-12-14/silvia-intxaurrondo-reacciona-al-segundo-expediente-de-la-junta-electoral-central-me-preocupan-tanto-como-una-multa-de-aparcamiento.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Silvia Intxaurrondo reacciona al segundo expediente de la Junta Electoral Central: “Me preocupan tanto como una multa de aparcamiento”",
-     "ssylka": "https://elpais.com/television/2026-12-14/silvia-intxaurrondo-reacciona-al-segundo-expediente-de-la-junta-electoral-central-me-preocupan-tanto-como-una-multa-de-aparcamiento.html",
-     "vremya": "2026-12-14T12:15Z"
     }
    ]
   }
