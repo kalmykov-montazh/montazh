@@ -1,16 +1,36 @@
 {
- "obnovleno": "2026-12-14T09:16Z",
+ "obnovleno": "2026-12-14T09:36Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 13 свежих",
+  "EFE: 3 подходящих из 13 свежих",
   "RTVE: 0 подходящих из 100 свежих",
-  "El País: 1 подходящих из 13 свежих",
-  "El Mundo: 0 подходящих из 12 свежих",
-  "20minutos: 0 подходящих из 23 свежих",
-  "Europa Press: 2 подходящих из 7 свежих",
+  "El País: 1 подходящих из 14 свежих",
+  "El Mundo: 0 подходящих из 11 свежих",
+  "20minutos: 1 подходящих из 29 свежих",
+  "Europa Press: 2 подходящих из 5 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "Los desahucios bajan el 34 % en el tercer trimestre por la caída de impagos de alquiler - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-14T09:31Z",
+   "poslednee": "2026-12-14T09:31Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWDZJanlGcmNiNHpsWnhkVm9fbWpYR2xNZnJqZm5DeWxYOE1teTI5VVJnQTdOZ3BfR0tBT01fWjJmOWE1WFBBS0lZN3p3LWI5SkR5Q2Q0VVFCaXFDOXRyV0p2UGN2UnJJNDdpb0Ywa1ZjcDVDWHhsM0ZXUzBIWTBHRTNHNEY4R2J0MXRxT29Ia0JsQ25NZUstdWxrTWM?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Los desahucios bajan el 34 % en el tercer trimestre por la caída de impagos de alquiler - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWDZJanlGcmNiNHpsWnhkVm9fbWpYR2xNZnJqZm5DeWxYOE1teTI5VVJnQTdOZ3BfR0tBT01fWjJmOWE1WFBBS0lZN3p3LWI5SkR5Q2Q0VVFCaXFDOXRyV0p2UGN2UnJJNDdpb0Ywa1ZjcDVDWHhsM0ZXUzBIWTBHRTNHNEY4R2J0MXRxT29Ia0JsQ25NZUstdWxrTWM?oc=5",
+     "vremya": "2026-12-14T09:31Z"
+    }
+   ]
+  },
   {
    "tema": "Kallas cree que el nuevo Gobierno israelí es una oportunidad para un cambio en la región - EFE - Agencia de noticias",
    "izdaniy": 1,
@@ -74,6 +94,26 @@
      "izd": "Expansión",
      "zagolovok": "La paga extra de Navidad de los pensionistas: cuánto cobran y por qué llega en noviembre",
      "ssylka": "https://www.expansion.com/economia/2026/12/14/paga-extra-navidad-pensionistas-cuanto-cobran-llega-noviembre.html",
+     "vremya": "2026-12-14T08:57Z"
+    }
+   ]
+  },
+  {
+   "tema": "Varios diputados británicos instan al Gobierno a revisar la seguridad de Harry y Meghan",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-14T08:57Z",
+   "poslednee": "2026-12-14T08:57Z",
+   "ssylki": [
+    "https://www.20minutos.es/gente/varios-diputados-instan-gobierno-revisar-seguridad-harry-meghan-markle_7072999_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Varios diputados británicos instan al Gobierno a revisar la seguridad de Harry y Meghan",
+     "ssylka": "https://www.20minutos.es/gente/varios-diputados-instan-gobierno-revisar-seguridad-harry-meghan-markle_7072999_0.html",
      "vremya": "2026-12-14T08:57Z"
     }
    ]
