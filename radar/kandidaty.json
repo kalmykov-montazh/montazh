@@ -1,16 +1,132 @@
 {
- "obnovleno": "2026-12-14T09:36Z",
+ "obnovleno": "2026-12-14T09:57Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 13 свежих",
-  "RTVE: 0 подходящих из 100 свежих",
-  "El País: 1 подходящих из 14 свежих",
-  "El Mundo: 0 подходящих из 11 свежих",
-  "20minutos: 1 подходящих из 29 свежих",
-  "Europa Press: 2 подходящих из 5 свежих",
-  "Expansión: 1 подходящих из 1 свежих"
+  "EFE: 4 подходящих из 16 свежих",
+  "RTVE: 1 подходящих из 100 свежих",
+  "El País: 2 подходящих из 16 свежих",
+  "El Mundo: 0 подходящих из 8 свежих",
+  "20minutos: 2 подходящих из 33 свежих",
+  "Europa Press: 2 подходящих из 4 свежих",
+  "Expansión: 2 подходящих из 2 свежих"
  ],
  "temy": [
+  {
+   "tema": "El Gobierno aprobará este martes la subida de las pensiones del 3,5 % para 2027 - EFE - Agencia de noticias",
+   "izdaniy": 3,
+   "izdaniya": [
+    "EFE",
+    "El País",
+    "Expansión"
+   ],
+   "pervoe": "2026-12-14T08:52Z",
+   "poslednee": "2026-12-14T09:44Z",
+   "ssylki": [
+    "https://elpais.com/economia/2026-12-14/el-gobierno-en-funciones-aprobara-este-martes-la-subida-de-las-pensiones-de-2027.html",
+    "https://www.expansion.com/economia/2026/12/14/gobierno-funciones-aprueba-manana-subida-pensiones-2027.html",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeTZDdE1Fa3hlQ01hY191TUpuaGppTnlVSFhPLUZQbWIzQmRUZG1RSlhjeXJhM21kZThyenhxRlZGOVRuYVlNRktVeGJsWVl1Njh2Z1BSQVE5dEFnclF4TE5DX2F2eVRTRmZoaHozNWt1QW5pLVVjaVBSVWhIc0lseENWNzFmWjhvVkRDU0ZCVFFkUWRtQ3c?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027",
+     "ssylka": "https://elpais.com/economia/2026-12-14/el-gobierno-en-funciones-aprobara-este-martes-la-subida-de-las-pensiones-de-2027.html",
+     "vremya": "2026-12-14T08:52Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "El Gobierno en funciones aprueba mañana la subida de las pensiones para 2027",
+     "ssylka": "https://www.expansion.com/economia/2026/12/14/gobierno-funciones-aprueba-manana-subida-pensiones-2027.html",
+     "vremya": "2026-12-14T09:38Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno aprobará este martes la subida de las pensiones del 3,5 % para 2027 - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeTZDdE1Fa3hlQ01hY191TUpuaGppTnlVSFhPLUZQbWIzQmRUZG1RSlhjeXJhM21kZThyenhxRlZGOVRuYVlNRktVeGJsWVl1Njh2Z1BSQVE5dEFnclF4TE5DX2F2eVRTRmZoaHozNWt1QW5pLVVjaVBSVWhIc0lseENWNzFmWjhvVkRDU0ZCVFFkUWRtQ3c?oc=5",
+     "vremya": "2026-12-14T09:44Z"
+    }
+   ]
+  },
+  {
+   "tema": "El nuevo Gobierno de Israel aprueba la comisión de investigación del ataque de Hamás que impidió Netanyahu",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-14T09:51Z",
+   "poslednee": "2026-12-14T09:51Z",
+   "ssylki": [
+    "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El nuevo Gobierno de Israel aprueba la comisión de investigación del ataque de Hamás que impidió Netanyahu",
+     "ssylka": "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
+     "vremya": "2026-12-14T09:51Z"
+    }
+   ]
+  },
+  {
+   "tema": "Rusia multará por publicidad en Telegram y YouTube a partir de enero - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-14T09:47Z",
+   "poslednee": "2026-12-14T09:47Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZnMzUWhhaE1rcmk4LVBnUlRCR2t4ZHYxUVgxVzIxY2kzTEFqS0NiZ3lXNFlTenVpSDY1REE0X1ZjUUlINUJxT0QyR0dPdE45eThTdjdMV29OX0NiRmZ6Vjg0dlh4Z002b3NpMk5wRU5OcHdUWUxGeUIwcmdaMTZyS1VVcDNHLXpsUG1VRVhKVm00STlxSGR4dg?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Rusia multará por publicidad en Telegram y YouTube a partir de enero - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZnMzUWhhaE1rcmk4LVBnUlRCR2t4ZHYxUVgxVzIxY2kzTEFqS0NiZ3lXNFlTenVpSDY1REE0X1ZjUUlINUJxT0QyR0dPdE45eThTdjdMV29OX0NiRmZ6Vjg0dlh4Z002b3NpMk5wRU5OcHdUWUxGeUIwcmdaMTZyS1VVcDNHLXpsUG1VRVhKVm00STlxSGR4dg?oc=5",
+     "vremya": "2026-12-14T09:47Z"
+    }
+   ]
+  },
+  {
+   "tema": "La hija pequeña de José Bono anuncia su compromiso en una romántica pedida en Nueva York",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-14T09:44Z",
+   "poslednee": "2026-12-14T09:44Z",
+   "ssylki": [
+    "https://www.20minutos.es/gente/sofia-bono-hija-pequena-jose-bono-anuncia-su-compromiso-una-romantica-pedida-nueva-york_7073019_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La hija pequeña de José Bono anuncia su compromiso en una romántica pedida en Nueva York",
+     "ssylka": "https://www.20minutos.es/gente/sofia-bono-hija-pequena-jose-bono-anuncia-su-compromiso-una-romantica-pedida-nueva-york_7073019_0.html",
+     "vremya": "2026-12-14T09:44Z"
+    }
+   ]
+  },
+  {
+   "tema": "Muere Maragall: \"Con Pasqual y con toda la gente que trabajó en el gobierno se hicieron muchas innovaciones\" - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T09:36Z",
+   "poslednee": "2026-12-14T09:36Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbVE4eWZGZmtGNjJKMTRNeUlFbHlJa2MzSktMMjVST0FRV3lFTU5GZlVBZkhGTjlvZE13M0pFYnZLM1FlbEZGbUFJbHB0cjB6SnMxdWZmVkxOZnlOVll5S2tuaXZQUzFsazFhZ1U1dDN1NDJNM0c5YWRuMVhTLXk1dzBQU0RoNTVmdno3ZXB5bXRrRWtUaF93YldTRTRSYmhEbDBnWmNoeUVlS3FEVEE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Muere Maragall: \"Con Pasqual y con toda la gente que trabajó en el gobierno se hicieron muchas innovaciones\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbVE4eWZGZmtGNjJKMTRNeUlFbHlJa2MzSktMMjVST0FRV3lFTU5GZlVBZkhGTjlvZE13M0pFYnZLM1FlbEZGbUFJbHB0cjB6SnMxdWZmVkxOZnlOVll5S2tuaXZQUzFsazFhZ1U1dDN1NDJNM0c5YWRuMVhTLXk1dzBQU0RoNTVmdno3ZXB5bXRrRWtUaF93YldTRTRSYmhEbDBnWmNoeUVlS3FEVEE?oc=5",
+     "vremya": "2026-12-14T09:36Z"
+    }
+   ]
+  },
   {
    "tema": "Los desahucios bajan el 34 % en el tercer trimestre por la caída de impagos de alquiler - EFE - Agencia de noticias",
    "izdaniy": 1,
@@ -115,26 +231,6 @@
      "zagolovok": "Varios diputados británicos instan al Gobierno a revisar la seguridad de Harry y Meghan",
      "ssylka": "https://www.20minutos.es/gente/varios-diputados-instan-gobierno-revisar-seguridad-harry-meghan-markle_7072999_0.html",
      "vremya": "2026-12-14T08:57Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-14T08:52Z",
-   "poslednee": "2026-12-14T08:52Z",
-   "ssylki": [
-    "https://elpais.com/economia/2026-12-14/el-gobierno-en-funciones-aprobara-este-martes-la-subida-de-las-pensiones-de-2027.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027",
-     "ssylka": "https://elpais.com/economia/2026-12-14/el-gobierno-en-funciones-aprobara-este-martes-la-subida-de-las-pensiones-de-2027.html",
-     "vremya": "2026-12-14T08:52Z"
     }
    ]
   },
