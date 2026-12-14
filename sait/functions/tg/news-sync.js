@@ -39,6 +39,21 @@ const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&
 // 02.12.2026 (решение Евгения): реклама под новостью — сначала по теме, иначе по большому кругу. Список и темы — sait/_kg/ads.js
 // (раньше здесь были SVC и ROTA: 22.11 по теме, 23.11 по кругу, 26.11 юристы, 02.12 убраны автобусы)
 const SITE_LINE = `🇪🇸 <a href="${SITE}">Всё для жизни в Испании — kalmykovgroup.com</a>`;
+// 14.12.2026: тот же вид поста, что при выкладке, — для правки старых постов на месте
+async function buildHtml(env, data, it) {
+  const url = `${SITE}/novosti/${it.slug}`;
+  const link = `<a href="${url}">Читать полностью на сайте</a>`;
+  const sad = /умер|умерл|скончал|ушёл из жизни|ушел из жизни|ушла из жизни|погиб|траур|соболезн|прощани|трагеди|жертв/i.test(it.title + ' ' + (it.desc || '') + ' ' + (it.paras || []).map(p => p.join(' ')).join(' '));
+  let svc = '';
+  if (!sad) { const ad = pickAd(it.title + ' ' + (it.desc || ''), await env.BOT_KV.get('adlast'), await env.BOT_KV.get('adrota'), false); svc = `<a href="${SITE}/go/${ad[0]}?src=nov">${ad[1]}</a>`; }
+  const paras = []; let len = 0;
+  for (const p of (it.paras || [])) { const t = p.join(' ').trim(); if (!t) continue; if ((len + t.length > 1000 || paras.length >= 4) && paras.length) break; paras.push(t); len += t.length; }
+  let pic = it.img ? SITE + it.img : '';
+  if (pic) { const wide = pic.replace('/novosti/img/', '/novosti/img-wide/'); if ((await fetch(wide, { method: 'HEAD' })).ok) pic = wide; else if (!(await fetch(pic, { method: 'HEAD' })).ok) pic = ''; }
+  if (!pic) pic = poolPic(data, it.slug) || SITE + '/og.jpg';
+  return `<img src="${pic}"/><h2>${rubric(it)} ${esc(it.title)}</h2><p>\u00a0</p>` +
+    `<p>${paras.map(esc).join('<br/><br/>')}<br/><br/><b>${link}</b><br/><br/>${svc ? svc + '<br/>' : ''}${SITE_LINE}<br/>💶 <a href="https://t.me/+_I_NsC6SU4U3NDVk">Экономика и цены Испании — отдельный канал</a><br/>🔹 <a href="https://t.me/ispaniya_zakony">Подписаться на канал</a></p>`;
+}
 export async function onRequestGet({ env }) {
   if (!env.TG_TOKEN || !env.NEWS_CHANNEL || !env.BOT_KV) return new Response('нет настроек', { status: 200 });
   const data = await (await fetch(`${SITE}/novosti/_data.json`, { cf: { cacheTtl: 0 } })).json();
@@ -82,13 +97,33 @@ export async function onRequestGet({ env }) {
       if (old) await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/deleteMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: env.NEWS_CHANNEL, message_id: Number(old) }) });
     }
   }
+  // 14.12.2026 (Евгений «да»): старые посты канала — поправить концовку на месте (editMessageText), без удаления и перевыкладки.
+  // «Подробно, что делать и источники — на сайте» → «Читать полностью на сайте», под новостями о смерти и трагедиях — без рекламы. По 8 за проход
+  const editLog = [];
+  if (!(await env.BOT_KV.get('edit:v1:fin'))) {
+    const bySlug = {}; for (const x of Object.values(data)) bySlug[x.slug] = x;
+    let n = 0, left = 0;
+    for (const k of (await env.BOT_KV.list({ prefix: 'msg:' })).keys) {
+      const sl = k.name.slice(4); if (await env.BOT_KV.get('edit:v1:' + sl)) continue;
+      const it = bySlug[sl]; if (!it) { await env.BOT_KV.put('edit:v1:' + sl, 'nodata', { expirationTtl: 90 * 86400 }); continue; }
+      if (n >= 8) { left++; continue; }
+      const mid = Number(await env.BOT_KV.get(k.name));
+      const html = await buildHtml(env, data, it);
+      const r = await (await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/editMessageText`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: env.NEWS_CHANNEL, message_id: mid, rich_message: { html } }) })).json();
+      await env.BOT_KV.put('edit:v1:' + sl, r.ok ? 'ok' : String(r.description || 'err'), { expirationTtl: 90 * 86400 });
+      editLog.push(sl + ': ' + (r.ok ? 'ok' : r.description)); n++;
+    }
+    if (!left && !n) await env.BOT_KV.put('edit:v1:fin', '1');
+  }
   const items = Object.values(data)
     .filter(it => redo.includes(it.slug) || (it.published && now - Date.parse(it.published) < 20 * 3600e3 && Date.parse(it.published) <= now))
     .sort((a, b) => Date.parse(a.published) - Date.parse(b.published));
   const posted = [];
   // 23.11.2026 (решение Евгения): не две новости сразу — одна, следующая не раньше чем через 75 минут (задача ходит раз в 20 минут → 75–95 мин)
-  const GAP = 75 * 60e3;
-  let lastAt = parseInt(await env.BOT_KV.get('nlast') || '0', 10);
+  // 14.12.2026 (Евгений: «в радиусе часа 3 сообщения, а потом 10 часов ничего»): 2 часа после ЛЮБОГО поста в канале —
+  // своей новости (nlast), тизера экономики (eteaser-at), анонса эфира или ручного поста (chan:last, пишет webhook.js)
+  const GAP = 120 * 60e3;
+  let lastAt = Math.max(...await Promise.all(['nlast', 'eteaser-at', 'chan:last'].map(async k => parseInt(await env.BOT_KV.get(k) || '0', 10))));
   for (const it of items) {
     const isRedo = redo.includes(it.slug);
     if (done >= PER_DAY && !isRedo) continue;
@@ -162,5 +197,5 @@ export async function onRequestGet({ env }) {
       if (r.ok) { await env.BOT_KV.put('week:' + day, '1', { expirationTtl: 8 * 86400 }); posted.push('итог недели'); }
     }
   }
-  return new Response(JSON.stringify({ day, done, posted }), { headers: { 'content-type': 'application/json; charset=utf-8' } });
+  return new Response(JSON.stringify({ day, done, posted, edits: editLog }), { headers: { 'content-type': 'application/json; charset=utf-8' } });
 }
