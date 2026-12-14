@@ -1,16 +1,59 @@
 {
- "obnovleno": "2026-12-14T21:05Z",
+ "obnovleno": "2026-12-14T21:25Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 22 свежих",
-  "RTVE: 1 подходящих из 100 свежих",
-  "El País: 1 подходящих из 10 свежих",
+  "EFE: 2 подходящих из 21 свежих",
+  "RTVE: 4 подходящих из 100 свежих",
+  "El País: 0 подходящих из 6 свежих",
   "El Mundo: 0 подходящих из 7 свежих",
-  "20minutos: 0 подходящих из 9 свежих",
+  "20minutos: 0 подходящих из 6 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "Muere un estudiante español en una avalancha de nieve en Bulgaria - RTVE.es",
+   "izdaniy": 3,
+   "izdaniya": [
+    "El Mundo",
+    "El País",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T18:20Z",
+   "poslednee": "2026-12-14T21:05Z",
+   "ssylki": [
+    "https://www.elmundo.es/galicia/2026/12/14/6b20318d21efa0260e8b459d.html",
+    "https://elpais.com/espana/2026-12-14/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-estaba-de-erasmus-en-bulgaria.html",
+    "https://elpais.com/espana/2026-12-14/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-estaba-de-erasmus-en-bulgaria.html",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcjJFVnlYUEM2MjR3M2tmYk9PRW9pS3dxeWEycVJsTFE5aTlDeGI4YUdtZTZkVzdya2dDSmdSdkhDYXIxdGlocHNfQTd2WU8xdnlkN3ZJclBqaXVtdHk4UXNjckxHTzB4bE8tNXBncU5vUFdHZXZLbmdCaFFNTThzU0c0LVVyak9iOVRfWnNjVGpiRWxWa0RZQ0FfcnJGbkJOQ3JMeg?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Muere en una avalancha de nieve en Bulgaria un estudiante del campus de Ourense de la Universidad de Vigo",
+     "ssylka": "https://www.elmundo.es/galicia/2026/12/14/6b20318d21efa0260e8b459d.html",
+     "vremya": "2026-12-14T18:20Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Fallece en una avalancha de nieve un estudiante de la Universidade de Vigo que estaba de Erasmus en Bulgaria",
+     "ssylka": "https://elpais.com/espana/2026-12-14/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-estaba-de-erasmus-en-bulgaria.html",
+     "vremya": "2026-12-14T19:19Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Fallece en una avalancha de nieve un estudiante de la Universidad de Vigo que estaba de Erasmus en Bulgaria",
+     "ssylka": "https://elpais.com/espana/2026-12-14/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-estaba-de-erasmus-en-bulgaria.html",
+     "vremya": "2026-12-14T19:19Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Muere un estudiante español en una avalancha de nieve en Bulgaria - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcjJFVnlYUEM2MjR3M2tmYk9PRW9pS3dxeWEycVJsTFE5aTlDeGI4YUdtZTZkVzdya2dDSmdSdkhDYXIxdGlocHNfQTd2WU8xdnlkN3ZJclBqaXVtdHk4UXNjckxHTzB4bE8tNXBncU5vUFdHZXZLbmdCaFFNTThzU0c0LVVyak9iOVRfWnNjVGpiRWxWa0RZQ0FfcnJGbkJOQ3JMeg?oc=5",
+     "vremya": "2026-12-14T21:05Z"
+    }
+   ]
+  },
   {
    "tema": "Vox advierte a Feijóo que si el PPE condiciona sus políticas, no estará en su Gobierno - EFE - Agencia de noticias",
    "izdaniy": 3,
@@ -90,41 +133,6 @@
    ]
   },
   {
-   "tema": "Fallece en una avalancha de nieve un estudiante de la Universidad de Vigo que estaba de Erasmus en Bulgaria",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El Mundo",
-    "El País"
-   ],
-   "pervoe": "2026-12-14T18:20Z",
-   "poslednee": "2026-12-14T19:19Z",
-   "ssylki": [
-    "https://www.elmundo.es/galicia/2026/12/14/6b20318d21efa0260e8b459d.html",
-    "https://elpais.com/espana/2026-12-14/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-estaba-de-erasmus-en-bulgaria.html",
-    "https://elpais.com/espana/2026-12-14/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-estaba-de-erasmus-en-bulgaria.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Muere en una avalancha de nieve en Bulgaria un estudiante del campus de Ourense de la Universidad de Vigo",
-     "ssylka": "https://www.elmundo.es/galicia/2026/12/14/6b20318d21efa0260e8b459d.html",
-     "vremya": "2026-12-14T18:20Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Fallece en una avalancha de nieve un estudiante de la Universidade de Vigo que estaba de Erasmus en Bulgaria",
-     "ssylka": "https://elpais.com/espana/2026-12-14/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-estaba-de-erasmus-en-bulgaria.html",
-     "vremya": "2026-12-14T19:19Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Fallece en una avalancha de nieve un estudiante de la Universidad de Vigo que estaba de Erasmus en Bulgaria",
-     "ssylka": "https://elpais.com/espana/2026-12-14/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-estaba-de-erasmus-en-bulgaria.html",
-     "vremya": "2026-12-14T19:19Z"
-    }
-   ]
-  },
-  {
    "tema": "El Gobierno francés supera maratón de mociones de censura - RTVE.es",
    "izdaniy": 2,
    "izdaniya": [
@@ -149,6 +157,46 @@
      "zagolovok": "El Gobierno francés supera maratón de mociones de censura - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVklrbkd4eVpLN09yZV9yVzFaVnkzUm1yMWdDZFVWSHhuTFo0WkJ5VWFUQ3FXVU90WklWdFdIS3pBdHlodU5hd19INlZPTjRWQ3VBSG12Y0pLZHZ6M3hvVHhMcmpoVmlIajBSbzhab19DaTEyM2xWbHFpaUROcHpoUVZNejNhNHZSTVdJYVplYnVEQ0Z2ZzBmRDRfWE42UTBKX1VSZ0NVZ1BZdWtwUWJqYkMzamZvM1poel8xWFczMFNCQkx6YUhCVV9aamtRQQ?oc=5",
      "vremya": "2026-12-14T17:50Z"
+    }
+   ]
+  },
+  {
+   "tema": "Putin, presionado en el G20 para una tregua permanente: \"No habrá paz hasta que las autoridades ucranianas sean legítimas\" - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T20:54Z",
+   "poslednee": "2026-12-14T20:54Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbzBralphcWJxTjFCVi1TLTRnYnA0QzhpTC1JQUJwSlgzRGZVSDNCVUEwSFJFd2FBX055TFk1d3JieUdPbk84YlRWNFJGNGtVZVNmMG1IOTZKRHVDR1FhMnYyU3VUUC1iM29vQzRxRDFmOXV4Y2lkamQxMms5M2w0TnRQZ1Q3cWhHWnZfa2RLaWhER0hk?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Putin, presionado en el G20 para una tregua permanente: \"No habrá paz hasta que las autoridades ucranianas sean legítimas\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbzBralphcWJxTjFCVi1TLTRnYnA0QzhpTC1JQUJwSlgzRGZVSDNCVUEwSFJFd2FBX055TFk1d3JieUdPbk84YlRWNFJGNGtVZVNmMG1IOTZKRHVDR1FhMnYyU3VUUC1iM29vQzRxRDFmOXV4Y2lkamQxMms5M2w0TnRQZ1Q3cWhHWnZfa2RLaWhER0hk?oc=5",
+     "vremya": "2026-12-14T20:54Z"
+    }
+   ]
+  },
+  {
+   "tema": "Sorteo de la Lotería Bonoloto del 14/12/2026 - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T20:37Z",
+   "poslednee": "2026-12-14T20:37Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYVZiN2xoR08zbzRFeUFsR3dVLWtnNnZrQnE3cnU5bktYUWFiSDh5YXN5SjdRVmE4NlhVR3NMU0ZhT0YzSGh0VU1hd2xBT05TSHJsakl0U3BlNHJaWFRTWHc5cjMwcVp5NzZzMTlZMEozZlJ1NERBMzlkNEtHZl9ZQWpwb0RqaUVrZGhpdXpLdw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Sorteo de la Lotería Bonoloto del 14/12/2026 - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYVZiN2xoR08zbzRFeUFsR3dVLWtnNnZrQnE3cnU5bktYUWFiSDh5YXN5SjdRVmE4NlhVR3NMU0ZhT0YzSGh0VU1hd2xBT05TSHJsakl0U3BlNHJaWFRTWHc5cjMwcVp5NzZzMTlZMEozZlJ1NERBMzlkNEtHZl9ZQWpwb0RqaUVrZGhpdXpLdw?oc=5",
+     "vremya": "2026-12-14T20:37Z"
     }
    ]
   },
@@ -612,46 +660,6 @@
      "zagolovok": "Las educadoras de 0-3 en huelga piden «condiciones laborales dignas» - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVHVxZ21GQThBU2FPQkE3YkRoZEtTMkl5b0RLSTc5c3phTlhiV2Y4T1ZlejFJNGxCckNFVlRVRlNJRmdhRE1ONkh0V0UyYllSd3hXdlJ5MnFocEhXbi1lTjhjMWFMazRmVTQ4cGxSakNJSDBxQ2FlVWVLamp6T0s3QmU0UnBGdmxFMmctcmNhcmd0Zkk2NzVMbGZlc2lXNG54ZVhqOQ?oc=5",
      "vremya": "2026-12-14T15:30Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los desahucios bajan el 34 % en el tercer trimestre por la caída de impagos de alquiler - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-14T15:18Z",
-   "poslednee": "2026-12-14T15:18Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWDZJanlGcmNiNHpsWnhkVm9fbWpYR2xNZnJqZm5DeWxYOE1teTI5VVJnQTdOZ3BfR0tBT01fWjJmOWE1WFBBS0lZN3p3LWI5SkR5Q2Q0VVFCaXFDOXRyV0p2UGN2UnJJNDdpb0Ywa1ZjcDVDWHhsM0ZXUzBIWTBHRTNHNEY4R2J0MXRxT29Ia0JsQ25NZUstdWxrTWM?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Los desahucios bajan el 34 % en el tercer trimestre por la caída de impagos de alquiler - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWDZJanlGcmNiNHpsWnhkVm9fbWpYR2xNZnJqZm5DeWxYOE1teTI5VVJnQTdOZ3BfR0tBT01fWjJmOWE1WFBBS0lZN3p3LWI5SkR5Q2Q0VVFCaXFDOXRyV0p2UGN2UnJJNDdpb0Ywa1ZjcDVDWHhsM0ZXUzBIWTBHRTNHNEY4R2J0MXRxT29Ia0JsQ25NZUstdWxrTWM?oc=5",
-     "vremya": "2026-12-14T15:18Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los planes esta Navidad de Isabel Sartorius: dejará la residencia en la que vive para irse al campo",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-14T15:10Z",
-   "poslednee": "2026-12-14T15:10Z",
-   "ssylki": [
-    "https://www.20minutos.es/gente/los-planes-esta-navidad-isabel-sartorius-dejara-residencia-que-vive-para-irse-campo-con-caballos-ovejas-naturaleza_7073241_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Los planes esta Navidad de Isabel Sartorius: dejará la residencia en la que vive para irse al campo",
-     "ssylka": "https://www.20minutos.es/gente/los-planes-esta-navidad-isabel-sartorius-dejara-residencia-que-vive-para-irse-campo-con-caballos-ovejas-naturaleza_7073241_0.html",
-     "vremya": "2026-12-14T15:10Z"
     }
    ]
   }
