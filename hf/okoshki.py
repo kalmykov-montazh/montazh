@@ -30,6 +30,8 @@ R = {
     "magaziny": ok("razd_magaziny.png", "Магазины со скидками — по разделам на сайте"),
     # 13.12.2026 (Евгений: «Dropply везде, скрин для видео»): спортивное питание, Addrevenue
     "dropply": ok("usl_dropply.png", "Протеин и креатин с доставкой по Испании"),
+    # 14.12.2026: Maikai Pets (Addrevenue) — лакомства и добавки для собак и кошек
+    "maikai": ok("usl_maikai.png", "Лакомства и добавки для собак и кошек"),
     # сервисы для поездок, по разделам
     "esim": ok("razd_esim.png", "Интернет за границей без роуминга"),
     "vpn": ok("razd_vpn.png", "Свой банк и ТВ из любой страны через VPN"),
@@ -75,6 +77,7 @@ TEMY = [
     (r"залог|договор аренд|хозяин|выселен|съехать", ["razbor"]),
     (r"снять квартир|аренд", ["chek"]),
     (r"спортзал|тренажерн|тренировк|фитнес|протеин|креатин|спортпит|спортивн\w* питани|качалк|мышц|похуде", ["dropply"]),
+    (r"собак|кошк|питом|ветеринар|корм для|лакомств", ["maikai"]),  # 14.12.2026
     (r"меркадон|цены в магазин|покупк|скидк|amazon|амазон|алиэкспресс", ["magaziny"]),
     (r"сч[её]т в банке|открыть сч[её]т|банковск\w* сч[её]т", ["bbva"]),
 ]
@@ -82,7 +85,7 @@ TEMY = [
 # ролик не по теме: юристы и шпаргалка чаще (упор на модификацию), сервисы поездок — каждый третий
 KRUG = ["yuristy", "esim", "shpargalka", "perevod", "reys", "ipoteka", "yuristy", "bagazh", "oae", "upravl",
         "avto", "shpargalka", "mebel", "remont", "transfer", "rastam", "yuristy", "vpn", "espanole", "kondic",
-        "strahovka", "ekskursii", "magaziny", "shpargalka", "oteli", "chek", "dropply", "poezdki"]
+        "strahovka", "ekskursii", "magaziny", "shpargalka", "oteli", "chek", "dropply", "maikai", "poezdki"]
 TRAVEL = ["esim", "reys", "bagazh", "avto", "transfer", "vpn", "oteli", "ekskursii", "paromy", "poezda", "str_poezdka", "bilety", "poezdki"]
 
 
