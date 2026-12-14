@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-14T19:03Z",
+ "obnovleno": "2026-12-14T19:24Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 21 свежих",
-  "RTVE: 7 подходящих из 99 свежих",
-  "El País: 1 подходящих из 8 свежих",
-  "El Mundo: 2 подходящих из 9 свежих",
-  "20minutos: 2 подходящих из 22 свежих",
-  "Europa Press: 1 подходящих из 3 свежих",
+  "EFE: 4 подходящих из 20 свежих",
+  "RTVE: 5 подходящих из 99 свежих",
+  "El País: 0 подходящих из 6 свежих",
+  "El Mundo: 2 подходящих из 7 свежих",
+  "20minutos: 2 подходящих из 17 свежих",
+  "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
@@ -68,41 +68,6 @@
    ]
   },
   {
-   "tema": "La pareja de Feijóo ingresó más de medio millón por alquileres en tres años - RTVE Stories",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El Mundo",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T13:07Z",
-   "poslednee": "2026-12-14T18:05Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa09XaUhYVWFRTHJXcklJaU1ZVFNvZWFuTWtNWWJrcHdXU3lwQ0xRQ0c0emJRMnhHeE12d0FnVGQza1djd1pVQ2Y2dDdKMTRtYVE2QVU0dllhaW5haGxaaFlpREFoSWhSUnlyaFp0a2dwNC0tTDVhT29Qd2d6WUxsNjBJLVc?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxObm9CR0l5akFrcExHUHpsZWhMZ2hXUFBVUzhvNTB3WS1GMWNwTFdfQzRwUGpBTjVOM0VseGdNNHZFZFdneXVoZWN0RzRJVFprcDdKTExhZVdMRzZYd24xOGFMMHJuWWljeDZYQThuei1SeS1uQk9sUW5YVjllV2M1aEJ1cEE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html",
-     "vremya": "2026-12-14T13:07Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "‼️ Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa09XaUhYVWFRTHJXcklJaU1ZVFNvZWFuTWtNWWJrcHdXU3lwQ0xRQ0c0emJRMnhHeE12d0FnVGQza1djd1pVQ2Y2dDdKMTRtYVE2QVU0dllhaW5haGxaaFlpREFoSWhSUnlyaFp0a2dwNC0tTDVhT29Qd2d6WUxsNjBJLVc?oc=5",
-     "vremya": "2026-12-14T17:21Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "La pareja de Feijóo ingresó más de medio millón por alquileres en tres años - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObm9CR0l5akFrcExHUHpsZWhMZ2hXUFBVUzhvNTB3WS1GMWNwTFdfQzRwUGpBTjVOM0VseGdNNHZFZFdneXVoZWN0RzRJVFprcDdKTExhZVdMRzZYd24xOGFMMHJuWWljeDZYQThuei1SeS1uQk9sUW5YVjllV2M1aEJ1cEE?oc=5",
-     "vremya": "2026-12-14T18:05Z"
-    }
-   ]
-  },
-  {
    "tema": "El Gobierno francés supera maratón de mociones de censura - RTVE.es",
    "izdaniy": 2,
    "izdaniya": [
@@ -142,6 +107,7 @@
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUE0wMVJIQVR3SkxyQVZFc2lEZ2N6d2VEWXhhMEVfUXNDRS1wbzgzMlh6bDgtS2d0OFFKWTJabXJySWVoSy10OVhrQWpTMUhIMjNnbTAtOHlGWDRCNUdEci1wcWI0Tk5DbEttWmNleHgzaGFVb0k4RWRmZ1pZQWlOTTA1VG0?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSlFSUmJIVHJDUnpranA4ZXlFS3ktRzdVMG5HZlI1S0J4RXp0UEFGV0xvWlM5V1YyNXVKYjNNeVpxc0ZESTdBZnBaSVkzMFE3V2l5amJkR1pGRUpHREpISG9uMHNvQlNKVXlMUkdlWm5SNWJIbHl1Z1lqOGlfb1BXUjN0Mlk?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbHl1eEpDNjNEb3gzXzFzc2NhUmRwRjVuTXJCd1ZyV1VkZ3VKOUtRaDlwbU04OEFQakNTcWl0NHhaSFZyZi1mQ01wS0Exc1ljUk1SSHd6WU9weEM2d093RzY5M1NyZzBvaE5lT09icENsc2ZNVWtGWW1FNkF6aXVJMVljTGQ?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNG9GX2FfakUzOFlBamxfWW9jRnkyOWd3N3NLTWE0YzRnNDdBRnRMc2NBenVyUi0zX2JpdTdORG13UDk3S2o1dFRLd25HWGRBbE9GMV9LYlFEamNCdE40ck9ReFBmMmhFN2tyNnlVZFpIb1NDNWFMTVRuVGh0NzRrcU1RdmE?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxNXzFKWEY2Y2hxdlg1SjYyUEpKMmR0Y0dYc3ljdGdTZEMwRWtEWTJ3YmtHMFJlQ0xhbHV3RGFWWDZuc0tTWkVXMmtrQXU5cGpvcTIyOVlIbHlHb3lrWnNUZHF6WGxXZ3BaUW1vM0tnZFZSSTRGUENnUGl1ZDExamZVVGdRT1I?oc=5"
    ],
    "zametki": [
@@ -162,6 +128,12 @@
      "zagolovok": "La normativa de Madrid aviva la huelga docente y socava el derecho a huelga - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbHl1eEpDNjNEb3gzXzFzc2NhUmRwRjVuTXJCd1ZyV1VkZ3VKOUtRaDlwbU04OEFQakNTcWl0NHhaSFZyZi1mQ01wS0Exc1ljUk1SSHd6WU9weEM2d093RzY5M1NyZzBvaE5lT09icENsc2ZNVWtGWW1FNkF6aXVJMVljTGQ?oc=5",
      "vremya": "2026-12-14T18:28Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔥 Dos meses de pulso a Ayuso: la huelga docente de Madrid, de los desplantes a la victoria sindical - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNG9GX2FfakUzOFlBamxfWW9jRnkyOWd3N3NLTWE0YzRnNDdBRnRMc2NBenVyUi0zX2JpdTdORG13UDk3S2o1dFRLd25HWGRBbE9GMV9LYlFEamNCdE40ck9ReFBmMmhFN2tyNnlVZFpIb1NDNWFMTVRuVGh0NzRrcU1RdmE?oc=5",
+     "vremya": "2026-12-14T18:34Z"
     },
     {
      "izd": "RTVE",
@@ -208,6 +180,33 @@
      "zagolovok": "El hijo mayor de Rob Reiner niega que su hermano discutiera con sus padres antes de matarlos",
      "ssylka": "https://www.20minutos.es/gente/hijo-mayor-rob-reiner-niega-que-su-hermano-discutiera-con-sus-padres-antes-matarlos_7073386_0.html",
      "vremya": "2026-12-14T18:13Z"
+    }
+   ]
+  },
+  {
+   "tema": "La pareja de Feijóo ingresó más de medio millón por alquileres en tres años - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T17:21Z",
+   "poslednee": "2026-12-14T18:05Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa09XaUhYVWFRTHJXcklJaU1ZVFNvZWFuTWtNWWJrcHdXU3lwQ0xRQ0c0emJRMnhHeE12d0FnVGQza1djd1pVQ2Y2dDdKMTRtYVE2QVU0dllhaW5haGxaaFlpREFoSWhSUnlyaFp0a2dwNC0tTDVhT29Qd2d6WUxsNjBJLVc?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxObm9CR0l5akFrcExHUHpsZWhMZ2hXUFBVUzhvNTB3WS1GMWNwTFdfQzRwUGpBTjVOM0VseGdNNHZFZFdneXVoZWN0RzRJVFprcDdKTExhZVdMRzZYd24xOGFMMHJuWWljeDZYQThuei1SeS1uQk9sUW5YVjllV2M1aEJ1cEE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "‼️ Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa09XaUhYVWFRTHJXcklJaU1ZVFNvZWFuTWtNWWJrcHdXU3lwQ0xRQ0c0emJRMnhHeE12d0FnVGQza1djd1pVQ2Y2dDdKMTRtYVE2QVU0dllhaW5haGxaaFlpREFoSWhSUnlyaFp0a2dwNC0tTDVhT29Qd2d6WUxsNjBJLVc?oc=5",
+     "vremya": "2026-12-14T17:21Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "La pareja de Feijóo ingresó más de medio millón por alquileres en tres años - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObm9CR0l5akFrcExHUHpsZWhMZ2hXUFBVUzhvNTB3WS1GMWNwTFdfQzRwUGpBTjVOM0VseGdNNHZFZFdneXVoZWN0RzRJVFprcDdKTExhZVdMRzZYd24xOGFMMHJuWWljeDZYQThuei1SeS1uQk9sUW5YVjllV2M1aEJ1cEE?oc=5",
+     "vremya": "2026-12-14T18:05Z"
     }
    ]
   },
@@ -265,19 +264,12 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-14T13:06Z",
+   "pervoe": "2026-12-14T17:51Z",
    "poslednee": "2026-12-14T17:51Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxONlB2em53d2w3eWluN2t2X0NSZmVsS3Fyd1BweGxuWWJaenhNYVFJd0ppRXVKX3ZBQlRUUTZPLUR6T014d1ZPSEZSbUd5VEsyLXVJd2hDbndzUmFDT19oV1hyOS14TFBsQmtoNnFEeFdLVEN4RGVIbXhlcHRfQlJZZ0JzaXh4VDhUV2gySUtVZTFtdC1GbGJUOTRSOA?oc=5",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWYlJkclRYVkZDQl9XdmRTdFlFcTBYQ1FJRGt1R0o2RnZPRjNzWDd6aTRsMkVtbnBjdS0zLTg4NXhqNmJHM1ROU0x0d1N1dlpmN01FUGxFeUV4SkxMM0duZzV3Qk82NFNfT1h1OHgyS3pFMmNRcXdhMlRWRQ?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Los migrantes venezolanos ponen en pie emprendimientos en Colombia con ayuda española - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONlB2em53d2w3eWluN2t2X0NSZmVsS3Fyd1BweGxuWWJaenhNYVFJd0ppRXVKX3ZBQlRUUTZPLUR6T014d1ZPSEZSbUd5VEsyLXVJd2hDbndzUmFDT19oV1hyOS14TFBsQmtoNnFEeFdLVEN4RGVIbXhlcHRfQlJZZ0JzaXh4VDhUV2gySUtVZTFtdC1GbGJUOTRSOA?oc=5",
-     "vremya": "2026-12-14T13:06Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Serbia declara el estado de desastre natural por la explosión con 14 muertos y pide ayuda a la UE - EFE - Agencia de noticias",
@@ -617,46 +609,6 @@
      "zagolovok": "Continúa a cuentagotas la entrega de credenciales a los diputados electos tras el parón por los recursos de Vox - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMFlZZGZyRVlMd09xd0g3U0tyT0lzOURTTjVza2EzSFU1d2xjR094Z0E4UXdQYkZfWFhMaXBaTEtlUUVmekpRbHQwT050WGh1WmZaRTl1LWJ5bjI2TEE5S1NrbHFfdXZjWUJJRFRfNVFFS2RyaWR2dU5zOVpTUlQ1dUZ0a2RPYUpPa3FWbktjcHpkLXlmR3g1N1ROSTd0clhOYzJZMHBPeGNKblVJanNiazRmRmhmbGc3WHZ6Qg?oc=5",
      "vremya": "2026-12-14T14:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Feijóo pide al Gobierno en funciones abstenerse de compromisos de gasto e indultos - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T13:08Z",
-   "poslednee": "2026-12-14T13:08Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ST0R1U0d1bzdRb3J0RkNjVUVwamxXQVAwYmwxR3l1bFd5bFQtRFFHdm1oV0NMRUFZejZWRTQxWjBEVFc0ckJQR1ZDMmRKOG1lUE1SN29XU0l5TGl5ckh5WlRkZWVMQ0h3Z3Q3Y25mWkoxTDFxQ3FMVkJ5TndLNVk?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Feijóo pide al Gobierno en funciones abstenerse de compromisos de gasto e indultos - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ST0R1U0d1bzdRb3J0RkNjVUVwamxXQVAwYmwxR3l1bFd5bFQtRFFHdm1oV0NMRUFZejZWRTQxWjBEVFc0ckJQR1ZDMmRKOG1lUE1SN29XU0l5TGl5ckh5WlRkZWVMQ0h3Z3Q3Y25mWkoxTDFxQ3FMVkJ5TndLNVk?oc=5",
-     "vremya": "2026-12-14T13:08Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Seguridad Social lo confirma: si tienes meses sin cotizar, los rellena con la base mínima al calcular tu pensión de jubilación",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-14T13:07Z",
-   "poslednee": "2026-12-14T13:07Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2026/12/14/seguridad-social-confirma-tienes-meses-cotizar-rellena-base-minima-calcular-pension-jubilacion.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "La Seguridad Social lo confirma: si tienes meses sin cotizar, los rellena con la base mínima al calcular tu pensión de jubilación",
-     "ssylka": "https://www.expansion.com/economia/2026/12/14/seguridad-social-confirma-tienes-meses-cotizar-rellena-base-minima-calcular-pension-jubilacion.html",
-     "vremya": "2026-12-14T13:07Z"
     }
    ]
   }
