@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-14T10:37Z",
+ "obnovleno": "2026-12-14T10:58Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 25 свежих",
-  "RTVE: 4 подходящих из 100 свежих",
-  "El País: 3 подходящих из 15 свежих",
-  "El Mundo: 1 подходящих из 10 свежих",
-  "20minutos: 3 подходящих из 29 свежих",
+  "EFE: 6 подходящих из 31 свежих",
+  "RTVE: 3 подходящих из 100 свежих",
+  "El País: 3 подходящих из 11 свежих",
+  "El Mundo: 2 подходящих из 8 свежих",
+  "20minutos: 3 подходящих из 27 свежих",
   "Europa Press: 4 подходящих из 9 свежих",
-  "Expansión: 2 подходящих из 2 свежих"
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
@@ -76,6 +76,42 @@
      "zagolovok": "El Gobierno en funciones aprobará mañana la subida de las pensiones del 3,5% para el año próximo",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-aprobara-manana-subida-las-pensiones-3-5-para-2027_7073049_0.html",
      "vremya": "2026-12-14T10:07Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Policía investiga un robo con violencia en la vivienda del portero del Celta Ionut Radu",
+   "izdaniy": 3,
+   "izdaniya": [
+    "EFE",
+    "El Mundo",
+    "El País"
+   ],
+   "pervoe": "2026-12-14T10:05Z",
+   "poslednee": "2026-12-14T10:49Z",
+   "ssylki": [
+    "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/14/6b1fbf55e9cf4a3d788b458f.html",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcDBrbm5aV29WY3QwVG5LVms4S2tNcV9OdUd3ejl3aWJpLXVrcGY5OFlIazhyaGZRTVE0cmlubjF3YzYzYks0STlaVllsREtvYWdHcWFxREVqZkhUUDFWS1piM1NuVVpiTkZNUndhRWZHZGl0MWFrdnQ3VGl1aU94eXhURFI?oc=5",
+    "https://elpais.com/espana/2026-12-14/la-policia-investiga-el-asalto-a-la-vivienda-del-portero-del-celta-ionut-radu.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Asaltan la vivienda del portero del Celta Ionut Radu y se llevan joyas y dinero",
+     "ssylka": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/14/6b1fbf55e9cf4a3d788b458f.html",
+     "vremya": "2026-12-14T10:05Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Asaltan la vivienda del portero del Celta Ionut Radu y se llevan joyas y dinero - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcDBrbm5aV29WY3QwVG5LVms4S2tNcV9OdUd3ejl3aWJpLXVrcGY5OFlIazhyaGZRTVE0cmlubjF3YzYzYks0STlaVllsREtvYWdHcWFxREVqZkhUUDFWS1piM1NuVVpiTkZNUndhRWZHZGl0MWFrdnQ3VGl1aU94eXhURFI?oc=5",
+     "vremya": "2026-12-14T10:40Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "La Policía investiga un robo con violencia en la vivienda del portero del Celta Ionut Radu",
+     "ssylka": "https://elpais.com/espana/2026-12-14/la-policia-investiga-el-asalto-a-la-vivienda-del-portero-del-celta-ionut-radu.html",
+     "vremya": "2026-12-14T10:49Z"
     }
    ]
   },
@@ -154,6 +190,26 @@
      "zagolovok": "⭕ Armengol: \"Va a ser un gobierno de retrocesos\". - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rSXVEcWNRejItWk5wN0x6NjBLVzRzVDRiWFhYVmp6c1FEUER2WWR2Uk5lTzJnOEpIeUR6SldYWGxZRHNLeVd5REEwUXdjTlV2aG5EQ1l3N1h3WDI4Rkxud2dQSGxkODFUM1gzYl95QzVzcXNaUWpmVzNIeHBuNGM?oc=5",
      "vremya": "2026-12-14T10:05Z"
+    }
+   ]
+  },
+  {
+   "tema": "El campeón olímpico Kevin Aymoz se niega a quitarse el pin LGTBI tras pedírselo la organización: \"Dios no se equivoca, nací así\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-14T10:31Z",
+   "poslednee": "2026-12-14T10:31Z",
+   "ssylki": [
+    "https://www.20minutos.es/deportes/campeon-olimpico-kevin-aymoz-se-niega-quitarse-pin-lgtbi-tras-pedirselo-organizacion-dios-no-se-equivoca-naci-asi_7073015_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El campeón olímpico Kevin Aymoz se niega a quitarse el pin LGTBI tras pedírselo la organización: \"Dios no se equivoca, nací así\"",
+     "ssylka": "https://www.20minutos.es/deportes/campeon-olimpico-kevin-aymoz-se-niega-quitarse-pin-lgtbi-tras-pedirselo-organizacion-dios-no-se-equivoca-naci-asi_7073015_0.html",
+     "vremya": "2026-12-14T10:31Z"
     }
    ]
   },
