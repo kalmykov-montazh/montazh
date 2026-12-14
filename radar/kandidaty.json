@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-14T20:24Z",
+ "obnovleno": "2026-12-14T20:44Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 20 свежих",
-  "RTVE: 5 подходящих из 100 свежих",
+  "EFE: 2 подходящих из 19 свежих",
+  "RTVE: 2 подходящих из 100 свежих",
   "El País: 1 подходящих из 7 свежих",
-  "El Mundo: 3 подходящих из 13 свежих",
-  "20minutos: 2 подходящих из 22 свежих",
-  "Europa Press: 1 подходящих из 2 свежих",
+  "El Mundo: 2 подходящих из 9 свежих",
+  "20minutos: 2 подходящих из 19 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
@@ -90,7 +90,7 @@
    ]
   },
   {
-   "tema": "Fallece en una avalancha de nieve un estudiante de la Universidade de Vigo que estaba de Erasmus en Bulgaria",
+   "tema": "Fallece en una avalancha de nieve un estudiante de la Universidad de Vigo que estaba de Erasmus en Bulgaria",
    "izdaniy": 2,
    "izdaniya": [
     "El Mundo",
@@ -100,6 +100,7 @@
    "poslednee": "2026-12-14T19:19Z",
    "ssylki": [
     "https://www.elmundo.es/galicia/2026/12/14/6b20318d21efa0260e8b459d.html",
+    "https://elpais.com/espana/2026-12-14/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-estaba-de-erasmus-en-bulgaria.html",
     "https://elpais.com/espana/2026-12-14/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-estaba-de-erasmus-en-bulgaria.html"
    ],
    "zametki": [
@@ -112,6 +113,12 @@
     {
      "izd": "El País",
      "zagolovok": "Fallece en una avalancha de nieve un estudiante de la Universidade de Vigo que estaba de Erasmus en Bulgaria",
+     "ssylka": "https://elpais.com/espana/2026-12-14/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-estaba-de-erasmus-en-bulgaria.html",
+     "vremya": "2026-12-14T19:19Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Fallece en una avalancha de nieve un estudiante de la Universidad de Vigo que estaba de Erasmus en Bulgaria",
      "ssylka": "https://elpais.com/espana/2026-12-14/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-estaba-de-erasmus-en-bulgaria.html",
      "vremya": "2026-12-14T19:19Z"
     }
