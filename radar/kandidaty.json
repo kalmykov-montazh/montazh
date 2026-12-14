@@ -1,28 +1,30 @@
 {
- "obnovleno": "2026-12-14T19:24Z",
+ "obnovleno": "2026-12-14T19:44Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 20 свежих",
-  "RTVE: 5 подходящих из 99 свежих",
-  "El País: 0 подходящих из 6 свежих",
-  "El Mundo: 2 подходящих из 7 свежих",
-  "20minutos: 2 подходящих из 17 свежих",
+  "EFE: 5 подходящих из 20 свежих",
+  "RTVE: 4 подходящих из 99 свежих",
+  "El País: 1 подходящих из 8 свежих",
+  "El Mundo: 3 подходящих из 10 свежих",
+  "20minutos: 3 подходящих из 20 свежих",
   "Europa Press: 1 подходящих из 1 свежих",
-  "Expansión: 0 подходящих из 2 свежих"
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "Vox avisa al PP tras cuestionar su postura en Bruselas: \"Si el Partido Popular Europeo decide sus políticas, no estaremos en ese gobierno\"",
-   "izdaniy": 2,
+   "tema": "Vox advierte a Feijóo que si el PPE condiciona sus políticas, no estará en su Gobierno - EFE - Agencia de noticias",
+   "izdaniy": 3,
    "izdaniya": [
+    "EFE",
     "El Mundo",
     "Europa Press"
    ],
    "pervoe": "2026-12-14T18:41Z",
-   "poslednee": "2026-12-14T18:47Z",
+   "poslednee": "2026-12-14T19:30Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-vox-advierte-no-entrara-gobierno-feijoo-si-ppe-quien-decide-politicas-20261214194158.html",
-    "https://www.elmundo.es/espana/2026/12/14/6b203448fdddffd2478b4573.html"
+    "https://www.elmundo.es/espana/2026/12/14/6b203448fdddffd2478b4573.html",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OTWcyVVpKUWVTRVRTcE44cHdhQjZRWjM4eVpkZm1SSXF2LTRZYVc0Q19Ea1lobE5BM1R6M0hVN2FESXMzTjRMZVlCQ2l0OGFNd1J0ejdKUkZFU3E2NTRqX0tCVk5sNkRNZVZzQkp1OGUwQ1pGUjVj?oc=5"
    ],
    "zametki": [
     {
@@ -36,21 +38,29 @@
      "zagolovok": "Vox avisa al PP tras cuestionar su postura en Bruselas: \"Si el Partido Popular Europeo decide sus políticas, no estaremos en ese gobierno\"",
      "ssylka": "https://www.elmundo.es/espana/2026/12/14/6b203448fdddffd2478b4573.html",
      "vremya": "2026-12-14T18:47Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Vox advierte a Feijóo que si el PPE condiciona sus políticas, no estará en su Gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OTWcyVVpKUWVTRVRTcE44cHdhQjZRWjM4eVpkZm1SSXF2LTRZYVc0Q19Ea1lobE5BM1R6M0hVN2FESXMzTjRMZVlCQ2l0OGFNd1J0ejdKUkZFU3E2NTRqX0tCVk5sNkRNZVZzQkp1OGUwQ1pGUjVj?oc=5",
+     "vremya": "2026-12-14T19:30Z"
     }
    ]
   },
   {
-   "tema": "Putin niega la invasión de Ucrania ante el G20 y condiciona la firma de un acuerdo de paz a que Kiev acredite su legitimidad",
+   "tema": "Cuerpo alerta en el G20 del lastre que suponen Ucrania y Oriente Medio para el crecimiento - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
     "20minutos",
     "EFE"
    ],
    "pervoe": "2026-12-14T18:06Z",
-   "poslednee": "2026-12-14T18:45Z",
+   "poslednee": "2026-12-14T19:36Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV1JOb3prZ2JaczctNkZBTENBNW9ZU2VpT29tVkcxcGFWYXZWaHNadXdTZFNCVTJtOTRJUDM0QnEyLWlQNUdnUi1VcE55c19ZdHNZZGVhdkhNS1N5QWdQZFBFMUVEUkpHR1dTTzRQLThMLVpCeF85Y2dxS0w2d1lOYk9CbU9KdnZtQVZKWXJrMDlnc194cnlMSC1PMzNpZm82?oc=5",
-    "https://www.20minutos.es/internacional/putin-niega-invasion-ucrania-ante-g20-condiciona-firma-paz-que-kiev-acredite-su-legitimidad_7073395_0.html"
+    "https://www.20minutos.es/internacional/putin-niega-invasion-ucrania-ante-g20-condiciona-firma-paz-que-kiev-acredite-su-legitimidad_7073395_0.html",
+    "https://www.20minutos.es/internacional/putin-niega-invasion-ucrania-ante-g20-condiciona-firma-paz-que-kiev-acredite-su-legitimidad_7073395_0.html",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2xkOWFRS0hSTDlQQmp1UDJDXzlucWN1cFY3NUkwMXFtbDFBeGIwOVN2VmpwdDNaM00xdGZPMTU3aDdnbDZfd0tySTNRckctYVBVMTlJYUI5dzJyeWdTdXkyME9lUlFoUk9xRzV1eVhRNVZnTFNFSmVxcFZIQ0ttRHpnZUFrekkzTjIzeDdQc2hZRWM1cFJFYWZObw?oc=5"
    ],
    "zametki": [
     {
@@ -64,6 +74,46 @@
      "zagolovok": "Putin niega la invasión de Ucrania ante el G20 y condiciona la firma de un acuerdo de paz a que Kiev acredite su legitimidad",
      "ssylka": "https://www.20minutos.es/internacional/putin-niega-invasion-ucrania-ante-g20-condiciona-firma-paz-que-kiev-acredite-su-legitimidad_7073395_0.html",
      "vremya": "2026-12-14T18:45Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Putin niega la invasión de Ucrania ante el G20 y Von der Leyen le insta a poner fin a la guerra: \"¿Por qué no hoy?\"",
+     "ssylka": "https://www.20minutos.es/internacional/putin-niega-invasion-ucrania-ante-g20-condiciona-firma-paz-que-kiev-acredite-su-legitimidad_7073395_0.html",
+     "vremya": "2026-12-14T18:45Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Cuerpo alerta en el G20 del lastre que suponen Ucrania y Oriente Medio para el crecimiento - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2xkOWFRS0hSTDlQQmp1UDJDXzlucWN1cFY3NUkwMXFtbDFBeGIwOVN2VmpwdDNaM00xdGZPMTU3aDdnbDZfd0tySTNRckctYVBVMTlJYUI5dzJyeWdTdXkyME9lUlFoUk9xRzV1eVhRNVZnTFNFSmVxcFZIQ0ttRHpnZUFrekkzTjIzeDdQc2hZRWM1cFJFYWZObw?oc=5",
+     "vremya": "2026-12-14T19:36Z"
+    }
+   ]
+  },
+  {
+   "tema": "Fallece en una avalancha de nieve un estudiante de la Universidade de Vigo que estaba de Erasmus en Bulgaria",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "El País"
+   ],
+   "pervoe": "2026-12-14T18:20Z",
+   "poslednee": "2026-12-14T19:19Z",
+   "ssylki": [
+    "https://www.elmundo.es/galicia/2026/12/14/6b20318d21efa0260e8b459d.html",
+    "https://elpais.com/espana/2026-12-14/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-estaba-de-erasmus-en-bulgaria.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Muere en una avalancha de nieve en Bulgaria un estudiante del campus de Ourense de la Universidad de Vigo",
+     "ssylka": "https://www.elmundo.es/galicia/2026/12/14/6b20318d21efa0260e8b459d.html",
+     "vremya": "2026-12-14T18:20Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Fallece en una avalancha de nieve un estudiante de la Universidade de Vigo que estaba de Erasmus en Bulgaria",
+     "ssylka": "https://elpais.com/espana/2026-12-14/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-estaba-de-erasmus-en-bulgaria.html",
+     "vremya": "2026-12-14T19:19Z"
     }
    ]
   },
@@ -92,6 +142,46 @@
      "zagolovok": "El Gobierno francés supera maratón de mociones de censura - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVklrbkd4eVpLN09yZV9yVzFaVnkzUm1yMWdDZFVWSHhuTFo0WkJ5VWFUQ3FXVU90WklWdFdIS3pBdHlodU5hd19INlZPTjRWQ3VBSG12Y0pLZHZ6M3hvVHhMcmpoVmlIajBSbzhab19DaTEyM2xWbHFpaUROcHpoUVZNejNhNHZSTVdJYVplYnVEQ0Z2ZzBmRDRfWE42UTBKX1VSZ0NVZ1BZdWtwUWJqYkMzamZvM1poel8xWFczMFNCQkx6YUhCVV9aamtRQQ?oc=5",
      "vremya": "2026-12-14T17:50Z"
+    }
+   ]
+  },
+  {
+   "tema": "Estudio alerta: cambiar leche por bebidas vegetales reduce proteínas y calcio - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T19:02Z",
+   "poslednee": "2026-12-14T19:02Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbXJ1Y1pYR1dJYlhzUEZvQkQ3TWxBYVdrTXp0dmJ6X2J3eGdwWHpRRUNlaHVUQ2pnSUpfdlQzemF1dUdMcVpZSXNoNWR2cE9pSV9UaVJtNFZobVR0UU5WbFl4THljekFxb1dGdWc1Q01tNnFYdF9hQlo5N2Y2M0RKVGZCYi0?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Estudio alerta: cambiar leche por bebidas vegetales reduce proteínas y calcio - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbXJ1Y1pYR1dJYlhzUEZvQkQ3TWxBYVdrTXp0dmJ6X2J3eGdwWHpRRUNlaHVUQ2pnSUpfdlQzemF1dUdMcVpZSXNoNWR2cE9pSV9UaVJtNFZobVR0UU5WbFl4THljekFxb1dGdWc1Q01tNnFYdF9hQlo5N2Y2M0RKVGZCYi0?oc=5",
+     "vremya": "2026-12-14T19:02Z"
+    }
+   ]
+  },
+  {
+   "tema": "Comprobar Bonoloto: resultados de hoy, lunes 14 de diciembre de 2026",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-14T19:00Z",
+   "poslednee": "2026-12-14T19:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-lunes-14-diciembre-2026_7073411_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Comprobar Bonoloto: resultados de hoy, lunes 14 de diciembre de 2026",
+     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-lunes-14-diciembre-2026_7073411_0.html",
+     "vremya": "2026-12-14T19:00Z"
     }
    ]
   },
@@ -140,26 +230,6 @@
      "zagolovok": "📚 Dos meses de huelga en la educación pública madrileña. - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNXzFKWEY2Y2hxdlg1SjYyUEpKMmR0Y0dYc3ljdGdTZEMwRWtEWTJ3YmtHMFJlQ0xhbHV3RGFWWDZuc0tTWkVXMmtrQXU5cGpvcTIyOVlIbHlHb3lrWnNUZHF6WGxXZ3BaUW1vM0tnZFZSSTRGUENnUGl1ZDExamZVVGdRT1I?oc=5",
      "vremya": "2026-12-14T18:40Z"
-    }
-   ]
-  },
-  {
-   "tema": "Muere en una avalancha de nieve en Bulgaria un estudiante del campus de Ourense de la Universidad de Vigo",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-14T18:20Z",
-   "poslednee": "2026-12-14T18:20Z",
-   "ssylki": [
-    "https://www.elmundo.es/galicia/2026/12/14/6b20318d21efa0260e8b459d.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Muere en una avalancha de nieve en Bulgaria un estudiante del campus de Ourense de la Universidad de Vigo",
-     "ssylka": "https://www.elmundo.es/galicia/2026/12/14/6b20318d21efa0260e8b459d.html",
-     "vremya": "2026-12-14T18:20Z"
     }
    ]
   },
