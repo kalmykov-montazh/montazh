@@ -1,20 +1,21 @@
 {
- "obnovleno": "2026-12-14T10:17Z",
+ "obnovleno": "2026-12-14T10:37Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 20 свежих",
-  "RTVE: 3 подходящих из 100 свежих",
-  "El País: 2 подходящих из 16 свежих",
-  "El Mundo: 1 подходящих из 11 свежих",
-  "20minutos: 2 подходящих из 28 свежих",
-  "Europa Press: 3 подходящих из 7 свежих",
+  "EFE: 5 подходящих из 25 свежих",
+  "RTVE: 4 подходящих из 100 свежих",
+  "El País: 3 подходящих из 15 свежих",
+  "El Mundo: 1 подходящих из 10 свежих",
+  "20minutos: 3 подходящих из 29 свежих",
+  "Europa Press: 4 подходящих из 9 свежих",
   "Expansión: 2 подходящих из 2 свежих"
  ],
  "temy": [
   {
-   "tema": "El Gobierno aprobará mañana la subida de las pensiones para 2027, coincidiendo con el dato definitivo del IPC",
-   "izdaniy": 6,
+   "tema": "El Gobierno en funciones aprobará mañana la subida de las pensiones del 3,5% para el año próximo",
+   "izdaniy": 7,
    "izdaniya": [
+    "20minutos",
     "EFE",
     "El Mundo",
     "El País",
@@ -23,14 +24,15 @@
     "RTVE"
    ],
    "pervoe": "2026-12-14T08:52Z",
-   "poslednee": "2026-12-14T10:02Z",
+   "poslednee": "2026-12-14T10:07Z",
    "ssylki": [
     "https://elpais.com/economia/2026-12-14/el-gobierno-en-funciones-aprobara-este-martes-la-subida-de-las-pensiones-de-2027.html",
     "https://www.elmundo.es/economia/2026/12/14/6b1fb4bee85ece134e8b4589.html",
     "https://www.expansion.com/economia/2026/12/14/gobierno-funciones-aprueba-manana-subida-pensiones-2027.html",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeTZDdE1Fa3hlQ01hY191TUpuaGppTnlVSFhPLUZQbWIzQmRUZG1RSlhjeXJhM21kZThyenhxRlZGOVRuYVlNRktVeGJsWVl1Njh2Z1BSQVE5dEFnclF4TE5DX2F2eVRTRmZoaHozNWt1QW5pLVVjaVBSVWhIc0lseENWNzFmWjhvVkRDU0ZCVFFkUWRtQ3c?oc=5",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcGZCQVF2VlFPUU9NR2NxVHpWZXFOclRTcjAxQlE3enZ4aFBNVkFBdFFaRi1sVWNtT0s5RlYwNVJTVEdPLXR4WmxiSzJDdGVfSlV6SmdTejZuSWp3WlhJel9wd0tjakxjRU13RkljeTd6TnZONHdfUUVGMGJUbDUzaThHWi1fWm16T1JpQklkbEtyWTJ6dUR4NA?oc=5",
-    "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-aprobara-manana-subida-pensiones-2027-coincidiendo-dato-definitivo-ipc-20261214110254.html"
+    "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-aprobara-manana-subida-pensiones-2027-coincidiendo-dato-definitivo-ipc-20261214110254.html",
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-aprobara-manana-subida-las-pensiones-3-5-para-2027_7073049_0.html"
    ],
    "zametki": [
     {
@@ -68,24 +70,38 @@
      "zagolovok": "El Gobierno aprobará mañana la subida de las pensiones para 2027, coincidiendo con el dato definitivo del IPC",
      "ssylka": "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-aprobara-manana-subida-pensiones-2027-coincidiendo-dato-definitivo-ipc-20261214110254.html",
      "vremya": "2026-12-14T10:02Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno en funciones aprobará mañana la subida de las pensiones del 3,5% para el año próximo",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-aprobara-manana-subida-las-pensiones-3-5-para-2027_7073049_0.html",
+     "vremya": "2026-12-14T10:07Z"
     }
    ]
   },
   {
    "tema": "El Gobierno israelí aprueba por unanimidad crear la comisión de investigación del 7 octubre - EFE - Agencia de noticias",
-   "izdaniy": 2,
+   "izdaniy": 3,
    "izdaniya": [
     "EFE",
-    "El País"
+    "El País",
+    "Europa Press"
    ],
-   "pervoe": "2026-12-14T09:51Z",
+   "pervoe": "2026-12-14T09:32Z",
    "poslednee": "2026-12-14T10:13Z",
    "ssylki": [
+    "https://www.europapress.es/internacional/noticia-gobierno-eisenkot-aprueba-comision-investigacion-ataques-20261214103259.html",
     "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
     "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOalhRMEh0WGhsRVRJN3M3M0E5b0VOZzBScGJMLS0zRkV5bUYzV3lwNE1FYkdjbHZzOG5jVWxxVTRidWxGWEEzbDJZWHd6WGJBRUFnWTJFU1o0cEhwel9WcWgtaW94cEhlemRhR0FKc1FzS0ZqNkQwRVR6eGd2S0kta1lWNEk1M2pB?oc=5"
    ],
    "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno de Eisenkot aprueba la comisión de investigación de los ataques del 7-O",
+     "ssylka": "https://www.europapress.es/internacional/noticia-gobierno-eisenkot-aprueba-comision-investigacion-ataques-20261214103259.html",
+     "vremya": "2026-12-14T09:32Z"
+    },
     {
      "izd": "El País",
      "zagolovok": "El nuevo Gobierno de Israel aprueba la comisión de investigación del ataque de Hamás que impidió Netanyahu",
@@ -107,17 +123,18 @@
    ]
   },
   {
-   "tema": "Sánchez y Feijóo inician en Moncloa el traspaso de poderes tras las elecciones - RTVE Stories",
+   "tema": "⭕ Armengol: \"Va a ser un gobierno de retrocesos\". - RTVE Stories",
    "izdaniy": 2,
    "izdaniya": [
     "Europa Press",
     "RTVE"
    ],
    "pervoe": "2026-12-14T09:04Z",
-   "poslednee": "2026-12-14T09:43Z",
+   "poslednee": "2026-12-14T10:05Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-gobierno-garantiza-traspaso-poderes-ejemplar-acusa-feijoo-saltarse-ley-pedir-documentacion-20261214100430.html",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SVDY1Rm1FelNwYW03a1BKcWxPd2pvblBkRUNNNTdaSHNIdDRGS1lTaGpjNHluTmlaVURJNUhyLUFxUEtXT1ZPcEFPTzA1Zkg3WGRuMktNN0tBQ2NFYnl3NWVkZjNJMkVRaXQ2RGxtSzVqY25uTFFQTnlvd2dKQ2c?oc=5"
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SVDY1Rm1FelNwYW03a1BKcWxPd2pvblBkRUNNNTdaSHNIdDRGS1lTaGpjNHluTmlaVURJNUhyLUFxUEtXT1ZPcEFPTzA1Zkg3WGRuMktNN0tBQ2NFYnl3NWVkZjNJMkVRaXQ2RGxtSzVqY25uTFFQTnlvd2dKQ2c?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rSXVEcWNRejItWk5wN0x6NjBLVzRzVDRiWFhYVmp6c1FEUER2WWR2Uk5lTzJnOEpIeUR6SldYWGxZRHNLeVd5REEwUXdjTlV2aG5EQ1l3N1h3WDI4Rkxud2dQSGxkODFUM1gzYl95QzVzcXNaUWpmVzNIeHBuNGM?oc=5"
    ],
    "zametki": [
     {
@@ -131,6 +148,32 @@
      "zagolovok": "Sánchez y Feijóo inician en Moncloa el traspaso de poderes tras las elecciones - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SVDY1Rm1FelNwYW03a1BKcWxPd2pvblBkRUNNNTdaSHNIdDRGS1lTaGpjNHluTmlaVURJNUhyLUFxUEtXT1ZPcEFPTzA1Zkg3WGRuMktNN0tBQ2NFYnl3NWVkZjNJMkVRaXQ2RGxtSzVqY25uTFFQTnlvd2dKQ2c?oc=5",
      "vremya": "2026-12-14T09:43Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "⭕ Armengol: \"Va a ser un gobierno de retrocesos\". - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rSXVEcWNRejItWk5wN0x6NjBLVzRzVDRiWFhYVmp6c1FEUER2WWR2Uk5lTzJnOEpIeUR6SldYWGxZRHNLeVd5REEwUXdjTlV2aG5EQ1l3N1h3WDI4Rkxud2dQSGxkODFUM1gzYl95QzVzcXNaUWpmVzNIeHBuNGM?oc=5",
+     "vremya": "2026-12-14T10:05Z"
+    }
+   ]
+  },
+  {
+   "tema": "El hijo mayor de Rob Reiner niega que hubiese una discusión entre su hermano Nick y sus padres horas antes de sus asesinatos",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-14T10:17Z",
+   "poslednee": "2026-12-14T10:17Z",
+   "ssylki": [
+    "https://elpais.com/gente/2026-12-14/el-hijo-mayor-de-rob-reiner-niega-que-hubiese-una-discusion-entre-su-hermano-nick-y-sus-padres-horas-antes-de-sus-asesinatos.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El hijo mayor de Rob Reiner niega que hubiese una discusión entre su hermano Nick y sus padres horas antes de sus asesinatos",
+     "ssylka": "https://elpais.com/gente/2026-12-14/el-hijo-mayor-de-rob-reiner-niega-que-hubiese-una-discusion-entre-su-hermano-nick-y-sus-padres-horas-antes-de-sus-asesinatos.html",
+     "vremya": "2026-12-14T10:17Z"
     }
    ]
   },
