@@ -54,7 +54,13 @@ async function buildHtml(env, data, it) {
   return `<img src="${pic}"/><h2>${rubric(it)} ${esc(it.title)}</h2><p>\u00a0</p>` +
     `<p>${paras.map(esc).join('<br/><br/>')}<br/><br/><b>${link}</b><br/><br/>${svc ? svc + '<br/>' : ''}${SITE_LINE}<br/>💶 <a href="https://t.me/+_I_NsC6SU4U3NDVk">Экономика и цены Испании — отдельный канал</a><br/>🔹 <a href="https://t.me/ispaniya_zakony">Подписаться на канал</a></p>`;
 }
-export async function onRequestGet({ env }) {
+export async function onRequestGet({ env, request }) {
+  // 14.12.2026: проверка правки старых постов — /tg/news-sync?check=edits (что не удалось поправить)
+  if (request && new URL(request.url).searchParams.get('check') === 'edits' && env.BOT_KV) {
+    const bad = []; let ok = 0;
+    for (const k of (await env.BOT_KV.list({ prefix: 'edit:v1:' })).keys) { const v = await env.BOT_KV.get(k.name); if (v === 'ok' || k.name === 'edit:v1:fin') ok++; else bad.push(k.name.slice(8) + ' → ' + v); }
+    return new Response(JSON.stringify({ ok, bad }), { headers: { 'content-type': 'application/json; charset=utf-8' } });
+  }
   if (!env.TG_TOKEN || !env.NEWS_CHANNEL || !env.BOT_KV) return new Response('нет настроек', { status: 200 });
   const data = await (await fetch(`${SITE}/novosti/_data.json`, { cf: { cacheTtl: 0 } })).json();
   const now = Date.now();
