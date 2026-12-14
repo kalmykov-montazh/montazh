@@ -1,16 +1,59 @@
 {
- "obnovleno": "2026-12-14T21:25Z",
+ "obnovleno": "2026-12-14T21:45Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 21 свежих",
+  "EFE: 3 подходящих из 23 свежих",
   "RTVE: 4 подходящих из 100 свежих",
-  "El País: 0 подходящих из 6 свежих",
-  "El Mundo: 0 подходящих из 7 свежих",
-  "20minutos: 0 подходящих из 6 свежих",
-  "Europa Press: 0 подходящих из 1 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "El País: 0 подходящих из 5 свежих",
+  "El Mundo: 0 подходящих из 6 свежих",
+  "20minutos: 0 подходящих из 9 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Un juez impide al Gobierno Trump condicionar los fondos para desastres a aplicación de políticas - EFE - Agencia de noticias",
+   "izdaniy": 3,
+   "izdaniya": [
+    "EFE",
+    "El Mundo",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-14T18:41Z",
+   "poslednee": "2026-12-14T21:36Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-vox-advierte-no-entrara-gobierno-feijoo-si-ppe-quien-decide-politicas-20261214194158.html",
+    "https://www.elmundo.es/espana/2026/12/14/6b203448fdddffd2478b4573.html",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OTWcyVVpKUWVTRVRTcE44cHdhQjZRWjM4eVpkZm1SSXF2LTRZYVc0Q19Ea1lobE5BM1R6M0hVN2FESXMzTjRMZVlCQ2l0OGFNd1J0ejdKUkZFU3E2NTRqX0tCVk5sNkRNZVZzQkp1OGUwQ1pGUjVj?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZVRabFR2akh3RXFmSmswMkNDRDZFNjBoYjVFUmUtZ29TRXZKbWpwVzlJUVQwcjBCMVlyR0xhVFQtX1dOZnRQbk9Ud01KYmoxVzBZU1huQklzTkZRT05ja1JZZ3ktdUdYbkJQVzFXMGZLT0RrajBLbXFTQUZETXNuM2tuVUtfQlhXMHlYb01nUXg?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Vox advierte de que no entrará a un Gobierno de Feijóo si es el PPE \"quien decide sus políticas\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-vox-advierte-no-entrara-gobierno-feijoo-si-ppe-quien-decide-politicas-20261214194158.html",
+     "vremya": "2026-12-14T18:41Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Vox avisa al PP tras cuestionar su postura en Bruselas: \"Si el Partido Popular Europeo decide sus políticas, no estaremos en ese gobierno\"",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/14/6b203448fdddffd2478b4573.html",
+     "vremya": "2026-12-14T18:47Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Vox advierte a Feijóo que si el PPE condiciona sus políticas, no estará en su Gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OTWcyVVpKUWVTRVRTcE44cHdhQjZRWjM4eVpkZm1SSXF2LTRZYVc0Q19Ea1lobE5BM1R6M0hVN2FESXMzTjRMZVlCQ2l0OGFNd1J0ejdKUkZFU3E2NTRqX0tCVk5sNkRNZVZzQkp1OGUwQ1pGUjVj?oc=5",
+     "vremya": "2026-12-14T19:30Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Un juez impide al Gobierno Trump condicionar los fondos para desastres a aplicación de políticas - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZVRabFR2akh3RXFmSmswMkNDRDZFNjBoYjVFUmUtZ29TRXZKbWpwVzlJUVQwcjBCMVlyR0xhVFQtX1dOZnRQbk9Ud01KYmoxVzBZU1huQklzTkZRT05ja1JZZ3ktdUdYbkJQVzFXMGZLT0RrajBLbXFTQUZETXNuM2tuVUtfQlhXMHlYb01nUXg?oc=5",
+     "vremya": "2026-12-14T21:36Z"
+    }
+   ]
+  },
   {
    "tema": "Muere un estudiante español en una avalancha de nieve en Bulgaria - RTVE.es",
    "izdaniy": 3,
@@ -51,42 +94,6 @@
      "zagolovok": "Muere un estudiante español en una avalancha de nieve en Bulgaria - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcjJFVnlYUEM2MjR3M2tmYk9PRW9pS3dxeWEycVJsTFE5aTlDeGI4YUdtZTZkVzdya2dDSmdSdkhDYXIxdGlocHNfQTd2WU8xdnlkN3ZJclBqaXVtdHk4UXNjckxHTzB4bE8tNXBncU5vUFdHZXZLbmdCaFFNTThzU0c0LVVyak9iOVRfWnNjVGpiRWxWa0RZQ0FfcnJGbkJOQ3JMeg?oc=5",
      "vremya": "2026-12-14T21:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "Vox advierte a Feijóo que si el PPE condiciona sus políticas, no estará en su Gobierno - EFE - Agencia de noticias",
-   "izdaniy": 3,
-   "izdaniya": [
-    "EFE",
-    "El Mundo",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-14T18:41Z",
-   "poslednee": "2026-12-14T19:30Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-vox-advierte-no-entrara-gobierno-feijoo-si-ppe-quien-decide-politicas-20261214194158.html",
-    "https://www.elmundo.es/espana/2026/12/14/6b203448fdddffd2478b4573.html",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OTWcyVVpKUWVTRVRTcE44cHdhQjZRWjM4eVpkZm1SSXF2LTRZYVc0Q19Ea1lobE5BM1R6M0hVN2FESXMzTjRMZVlCQ2l0OGFNd1J0ejdKUkZFU3E2NTRqX0tCVk5sNkRNZVZzQkp1OGUwQ1pGUjVj?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Vox advierte de que no entrará a un Gobierno de Feijóo si es el PPE \"quien decide sus políticas\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-vox-advierte-no-entrara-gobierno-feijoo-si-ppe-quien-decide-politicas-20261214194158.html",
-     "vremya": "2026-12-14T18:41Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Vox avisa al PP tras cuestionar su postura en Bruselas: \"Si el Partido Popular Europeo decide sus políticas, no estaremos en ese gobierno\"",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/14/6b203448fdddffd2478b4573.html",
-     "vremya": "2026-12-14T18:47Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Vox advierte a Feijóo que si el PPE condiciona sus políticas, no estará en su Gobierno - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OTWcyVVpKUWVTRVRTcE44cHdhQjZRWjM4eVpkZm1SSXF2LTRZYVc0Q19Ea1lobE5BM1R6M0hVN2FESXMzTjRMZVlCQ2l0OGFNd1J0ejdKUkZFU3E2NTRqX0tCVk5sNkRNZVZzQkp1OGUwQ1pGUjVj?oc=5",
-     "vremya": "2026-12-14T19:30Z"
     }
    ]
   },
@@ -133,30 +140,22 @@
    ]
   },
   {
-   "tema": "El Gobierno francés supera maratón de mociones de censura - RTVE.es",
-   "izdaniy": 2,
+   "tema": "La Eurocámara apoya dar preferencia al ‘Made in Europe’ en licitaciones y ayudas públicas - EFE - Agencia de noticias",
+   "izdaniy": 1,
    "izdaniya": [
-    "El Mundo",
-    "RTVE"
+    "EFE"
    ],
-   "pervoe": "2026-12-14T15:35Z",
-   "poslednee": "2026-12-14T17:50Z",
+   "pervoe": "2026-12-14T21:36Z",
+   "poslednee": "2026-12-14T21:36Z",
    "ssylki": [
-    "https://www.elmundo.es/internacional/2026/12/14/6b200b47e9cf4aab368b459e.html",
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVklrbkd4eVpLN09yZV9yVzFaVnkzUm1yMWdDZFVWSHhuTFo0WkJ5VWFUQ3FXVU90WklWdFdIS3pBdHlodU5hd19INlZPTjRWQ3VBSG12Y0pLZHZ6M3hvVHhMcmpoVmlIajBSbzhab19DaTEyM2xWbHFpaUROcHpoUVZNejNhNHZSTVdJYVplYnVEQ0Z2ZzBmRDRfWE42UTBKX1VSZ0NVZ1BZdWtwUWJqYkMzamZvM1poel8xWFczMFNCQkx6YUhCVV9aamtRQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWstWEVUZWk3QU94SE9CbEFFaGEwenZTTFBQTFRRYWJ6YllaejJ5OGNPeUZVdHRxSEtvUUxwLXZOYS1rRldOR0o2OW9mcnk2ZUNqSjNWSEtoWUUxOHlWT28yY1V2bmhLSzhQTy10VU1vTkFkQ2lfeU1jM1g1UUZ6MVlzQjRQbS10eFR3ZF9WZHFEd1FMX2IzUmhQMDdMNldwcUZubDJpdmEwczdjcjRkYUwwRmlGU282ejZONmdzXzZEQQ?oc=5"
    ],
    "zametki": [
     {
-     "izd": "El Mundo",
-     "zagolovok": "El Gobierno francés sobrevive a cuatro mociones de censura en un solo día gracias al grupo parlamentario de Le Pen",
-     "ssylka": "https://www.elmundo.es/internacional/2026/12/14/6b200b47e9cf4aab368b459e.html",
-     "vremya": "2026-12-14T15:35Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno francés supera maratón de mociones de censura - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVklrbkd4eVpLN09yZV9yVzFaVnkzUm1yMWdDZFVWSHhuTFo0WkJ5VWFUQ3FXVU90WklWdFdIS3pBdHlodU5hd19INlZPTjRWQ3VBSG12Y0pLZHZ6M3hvVHhMcmpoVmlIajBSbzhab19DaTEyM2xWbHFpaUROcHpoUVZNejNhNHZSTVdJYVplYnVEQ0Z2ZzBmRDRfWE42UTBKX1VSZ0NVZ1BZdWtwUWJqYkMzamZvM1poel8xWFczMFNCQkx6YUhCVV9aamtRQQ?oc=5",
-     "vremya": "2026-12-14T17:50Z"
+     "izd": "EFE",
+     "zagolovok": "La Eurocámara apoya dar preferencia al ‘Made in Europe’ en licitaciones y ayudas públicas - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWstWEVUZWk3QU94SE9CbEFFaGEwenZTTFBQTFRRYWJ6YllaejJ5OGNPeUZVdHRxSEtvUUxwLXZOYS1rRldOR0o2OW9mcnk2ZUNqSjNWSEtoWUUxOHlWT28yY1V2bmhLSzhQTy10VU1vTkFkQ2lfeU1jM1g1UUZ6MVlzQjRQbS10eFR3ZF9WZHFEd1FMX2IzUmhQMDdMNldwcUZubDJpdmEwczdjcjRkYUwwRmlGU282ejZONmdzXzZEQQ?oc=5",
+     "vremya": "2026-12-14T21:36Z"
     }
    ]
   },
@@ -197,6 +196,33 @@
      "zagolovok": "Sorteo de la Lotería Bonoloto del 14/12/2026 - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYVZiN2xoR08zbzRFeUFsR3dVLWtnNnZrQnE3cnU5bktYUWFiSDh5YXN5SjdRVmE4NlhVR3NMU0ZhT0YzSGh0VU1hd2xBT05TSHJsakl0U3BlNHJaWFRTWHc5cjMwcVp5NzZzMTlZMEozZlJ1NERBMzlkNEtHZl9ZQWpwb0RqaUVrZGhpdXpLdw?oc=5",
      "vremya": "2026-12-14T20:37Z"
+    }
+   ]
+  },
+  {
+   "tema": "Distrito Moratalaz en Moratalaz: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T16:00Z",
+   "poslednee": "2026-12-14T20:33Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPejhCNHVZelY1aGNXLXZqTG9CdEw4WWo3UEtFRnA2NGNFRTZJazljaUN0Qk9VZy04YWNUWkF0Z2tNcXhabENJdGttMEthczFPQXI1SDdUZGlpaXIxLU1JSi16REw3ZFA2d1otczFzbU1jTVY0cWdncUI3dkdPcG95eDFpMGpHdzhK?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMG9Pc1RfbkpHa1hyNGZ6T0xYTGh6NGN1UU14aWl1V0xwRi13cUh2UjZ1cmZhVUdVa2JoSlZtN3RENm5Md3JVaVpjYkFteTZ2V0MwMlZSU0dxSmhYZy05ay0zeFdmRWpfR243LVMtSnppWVFyRE9VdzNBQ3pLbW1Ub2dVcUI0MU5mUEg3T21jZHdBaEtKdGVYVS0xWk5vV1JrcWZIRzRSRW5wdWRxdnc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Tetuán en Latina: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPejhCNHVZelY1aGNXLXZqTG9CdEw4WWo3UEtFRnA2NGNFRTZJazljaUN0Qk9VZy04YWNUWkF0Z2tNcXhabENJdGttMEthczFPQXI1SDdUZGlpaXIxLU1JSi16REw3ZFA2d1otczFzbU1jTVY0cWdncUI3dkdPcG95eDFpMGpHdzhK?oc=5",
+     "vremya": "2026-12-14T16:00Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Moratalaz en Moratalaz: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMG9Pc1RfbkpHa1hyNGZ6T0xYTGh6NGN1UU14aWl1V0xwRi13cUh2UjZ1cmZhVUdVa2JoSlZtN3RENm5Md3JVaVpjYkFteTZ2V0MwMlZSU0dxSmhYZy05ay0zeFdmRWpfR243LVMtSnppWVFyRE9VdzNBQ3pLbW1Ub2dVcUI0MU5mUEg3T21jZHdBaEtKdGVYVS0xWk5vV1JrcWZIRzRSRW5wdWRxdnc?oc=5",
+     "vremya": "2026-12-14T20:33Z"
     }
    ]
   },
@@ -361,21 +387,14 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-14T15:32Z",
+   "pervoe": "2026-12-14T16:26Z",
    "poslednee": "2026-12-14T18:01Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DTHRWYWJSMWNZTWQ2cHlBTEpLb21WVnd2QnJaR1hQU2hBVlJrbl93LW81VS1RWHM1dHpPYnpIWFF3bWljX1JxaTlwUU5XNFNGTktEX0FieEpkb1VYVnAxejhzcVNHS3BRWFE?oc=5",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS2k1WUJCRzJNLXRzMzZ1d3M0VGhHenNtYWg3RFVmV0pRYlN1ck1rTE5MNTVtWDZDaUp4OUpMWXFzVmpmaEZHRy1qNFplWnZsR2VrdHVWNjJCRkpsdnJ1MjE5WTg1NnJ1bk9DVGdEaHlrQWtXNFZpcUQ1OTlKLTdIZGlOZTQ3M0Vtamc?oc=5",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdms1R2FlWmRmUHdGc3ZNbExIcmtPYnFmMkNBNzJuN3N1akN3WWo0aFl2YlNTR3dWVGQxa2pqSkRRUnVFVVdlRWJBX09MMGo3MG9JUGRFVGlOZy1TQ0dzS1VwU1Niek80ZXJ0dkRHT0l5SWZOcWdKek43bkVZQ2ZudWM0aTdIWFE?oc=5",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE96bXhLcTQxVUtaR05BczRTbGhYWlhjT2JQR3VBVzRZQ1ZacHpWZDdONWdwMl9OcGt4a2hQWGd5MmVhdkl5MmdOclFGb25CR1JyVEktZEttZWxxTDN0bmdQYW42cW5JM1JlYTNrZ09acHdfUDB4YmIw?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Vox aclara que va al traspaso de poderes pero sin comprometer su presencia en el Gobierno - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DTHRWYWJSMWNZTWQ2cHlBTEpLb21WVnd2QnJaR1hQU2hBVlJrbl93LW81VS1RWHM1dHpPYnpIWFF3bWljX1JxaTlwUU5XNFNGTktEX0FieEpkb1VYVnAxejhzcVNHS3BRWFE?oc=5",
-     "vremya": "2026-12-14T15:32Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "El Gobierno de Venezuela estima un crecimiento de 6,5 % al cierre de 2026 - EFE - Agencia de noticias",
@@ -413,6 +432,26 @@
      "zagolovok": "Serbia declara el estado de desastre natural por la explosión con 14 muertos y pide ayuda a la UE - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWYlJkclRYVkZDQl9XdmRTdFlFcTBYQ1FJRGt1R0o2RnZPRjNzWDd6aTRsMkVtbnBjdS0zLTg4NXhqNmJHM1ROU0x0d1N1dlpmN01FUGxFeUV4SkxMM0duZzV3Qk82NFNfT1h1OHgyS3pFMmNRcXdhMlRWRQ?oc=5",
      "vremya": "2026-12-14T17:51Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno francés supera maratón de mociones de censura - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T17:50Z",
+   "poslednee": "2026-12-14T17:50Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVklrbkd4eVpLN09yZV9yVzFaVnkzUm1yMWdDZFVWSHhuTFo0WkJ5VWFUQ3FXVU90WklWdFdIS3pBdHlodU5hd19INlZPTjRWQ3VBSG12Y0pLZHZ6M3hvVHhMcmpoVmlIajBSbzhab19DaTEyM2xWbHFpaUROcHpoUVZNejNhNHZSTVdJYVplYnVEQ0Z2ZzBmRDRfWE42UTBKX1VSZ0NVZ1BZdWtwUWJqYkMzamZvM1poel8xWFczMFNCQkx6YUhCVV9aamtRQQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno francés supera maratón de mociones de censura - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVklrbkd4eVpLN09yZV9yVzFaVnkzUm1yMWdDZFVWSHhuTFo0WkJ5VWFUQ3FXVU90WklWdFdIS3pBdHlodU5hd19INlZPTjRWQ3VBSG12Y0pLZHZ6M3hvVHhMcmpoVmlIajBSbzhab19DaTEyM2xWbHFpaUROcHpoUVZNejNhNHZSTVdJYVplYnVEQ0Z2ZzBmRDRfWE42UTBKX1VSZ0NVZ1BZdWtwUWJqYkMzamZvM1poel8xWFczMFNCQkx6YUhCVV9aamtRQQ?oc=5",
+     "vremya": "2026-12-14T17:50Z"
     }
    ]
   },
@@ -584,26 +623,6 @@
    ]
   },
   {
-   "tema": "Distrito Tetuán en Latina: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T16:00Z",
-   "poslednee": "2026-12-14T16:00Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPejhCNHVZelY1aGNXLXZqTG9CdEw4WWo3UEtFRnA2NGNFRTZJazljaUN0Qk9VZy04YWNUWkF0Z2tNcXhabENJdGttMEthczFPQXI1SDdUZGlpaXIxLU1JSi16REw3ZFA2d1otczFzbU1jTVY0cWdncUI3dkdPcG95eDFpMGpHdzhK?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Tetuán en Latina: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPejhCNHVZelY1aGNXLXZqTG9CdEw4WWo3UEtFRnA2NGNFRTZJazljaUN0Qk9VZy04YWNUWkF0Z2tNcXhabENJdGttMEthczFPQXI1SDdUZGlpaXIxLU1JSi16REw3ZFA2d1otczFzbU1jTVY0cWdncUI3dkdPcG95eDFpMGpHdzhK?oc=5",
-     "vremya": "2026-12-14T16:00Z"
-    }
-   ]
-  },
-  {
    "tema": "Esta condena a una mujer de origen marroquí a devolver una ayuda social no es en España, es en Países Bajos - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
@@ -620,46 +639,6 @@
      "zagolovok": "Esta condena a una mujer de origen marroquí a devolver una ayuda social no es en España, es en Países Bajos - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR2JrOTBfSEUwYUhHbmgzdUd1ak5pZ3BDVGU4bV9JVmFvbjNWNUt1S0U2ZHFkWUExRkNBWU80TUJEcE9Ob0o0VUpWR1o2SU5YNWNOdmRVS09GU3ZEN2hKUXFacGNZSWdaRDhoNWlNWURBSjViN3Bad2pxcVE2QWwzaFFKR213cHB6Ri1pQi10bjJub1laeXhKQVBfWnM2SW5fTDNEZ0F3?oc=5",
      "vremya": "2026-12-14T15:57Z"
-    }
-   ]
-  },
-  {
-   "tema": "Imserso alerta de una estafa: trabajadores falsos llaman a sus clientes para pedirles datos bancarios - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T15:35Z",
-   "poslednee": "2026-12-14T15:35Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ25YNWhxa1o3T3BQVXF0Z04wNXVoN2VEemtBa3pNZThGbjBSYlhhZV8tYWpKTVQyTjB3d0FSMFV3NmNTN0EydWtDUkQ1SXRQU21JbWx1MEUwLThrX0RfdFpaR2JIMjZFN0x1MDNOWHRrSm1STEZBQXM1NTFfRlg1VFlpSC1mcjBfbUlfam9aMmxMM042aks0Y3NoQzdybnZfS2NOZkFUNGk?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Imserso alerta de una estafa: trabajadores falsos llaman a sus clientes para pedirles datos bancarios - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ25YNWhxa1o3T3BQVXF0Z04wNXVoN2VEemtBa3pNZThGbjBSYlhhZV8tYWpKTVQyTjB3d0FSMFV3NmNTN0EydWtDUkQ1SXRQU21JbWx1MEUwLThrX0RfdFpaR2JIMjZFN0x1MDNOWHRrSm1STEZBQXM1NTFfRlg1VFlpSC1mcjBfbUlfam9aMmxMM042aks0Y3NoQzdybnZfS2NOZkFUNGk?oc=5",
-     "vremya": "2026-12-14T15:35Z"
-    }
-   ]
-  },
-  {
-   "tema": "Las educadoras de 0-3 en huelga piden «condiciones laborales dignas» - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-14T15:30Z",
-   "poslednee": "2026-12-14T15:30Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVHVxZ21GQThBU2FPQkE3YkRoZEtTMkl5b0RLSTc5c3phTlhiV2Y4T1ZlejFJNGxCckNFVlRVRlNJRmdhRE1ONkh0V0UyYllSd3hXdlJ5MnFocEhXbi1lTjhjMWFMazRmVTQ4cGxSakNJSDBxQ2FlVWVLamp6T0s3QmU0UnBGdmxFMmctcmNhcmd0Zkk2NzVMbGZlc2lXNG54ZVhqOQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Las educadoras de 0-3 en huelga piden «condiciones laborales dignas» - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVHVxZ21GQThBU2FPQkE3YkRoZEtTMkl5b0RLSTc5c3phTlhiV2Y4T1ZlejFJNGxCckNFVlRVRlNJRmdhRE1ONkh0V0UyYllSd3hXdlJ5MnFocEhXbi1lTjhjMWFMazRmVTQ4cGxSakNJSDBxQ2FlVWVLamp6T0s3QmU0UnBGdmxFMmctcmNhcmd0Zkk2NzVMbGZlc2lXNG54ZVhqOQ?oc=5",
-     "vremya": "2026-12-14T15:30Z"
     }
    ]
   }
