@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-14T11:58Z",
+ "obnovleno": "2026-12-14T12:19Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 28 свежих",
+  "EFE: 3 подходящих из 23 свежих",
   "RTVE: 4 подходящих из 100 свежих",
-  "El País: 4 подходящих из 18 свежих",
-  "El Mundo: 3 подходящих из 10 свежих",
-  "20minutos: 4 подходящих из 32 свежих",
-  "Europa Press: 1 подходящих из 5 свежих",
+  "El País: 4 подходящих из 15 свежих",
+  "El Mundo: 3 подходящих из 9 свежих",
+  "20minutos: 5 подходящих из 38 свежих",
+  "Europa Press: 0 подходящих из 4 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
@@ -189,18 +189,47 @@
    ]
   },
   {
-   "tema": "⭕ Armengol: \"Va a ser un gobierno de retrocesos\". - RTVE Stories",
+   "tema": "Detenido un concejal socialista de Zaragoza y un ex alto cargo del Gobierno de Aragón por el ‘caso Forestalia’",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "El País"
+   ],
+   "pervoe": "2026-12-14T11:34Z",
+   "poslednee": "2026-12-14T12:00Z",
+   "ssylki": [
+    "https://www.elmundo.es/aragon/2026/12/14/6b1fc974fdddffdf568b4599.html",
+    "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La Guardia Civil detiene a un concejal del PSOE de Zaragoza y al ex director de Gestión Ambiental del Gobierno de Aragón por el 'caso Forestalia'",
+     "ssylka": "https://www.elmundo.es/aragon/2026/12/14/6b1fc974fdddffdf568b4599.html",
+     "vremya": "2026-12-14T11:34Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Detenido un concejal socialista de Zaragoza y un ex alto cargo del Gobierno de Aragón por el ‘caso Forestalia’",
+     "ssylka": "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html",
+     "vremya": "2026-12-14T12:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "🟠 En libertad con cargos los dos profesores detenidos por pedir a Ayuso que negocie con los docentes en huelga que reclaman mejoras en la educación pública. - RTVE Stories",
    "izdaniy": 2,
    "izdaniya": [
     "Europa Press",
     "RTVE"
    ],
    "pervoe": "2026-12-14T09:04Z",
-   "poslednee": "2026-12-14T10:05Z",
+   "poslednee": "2026-12-14T11:53Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-gobierno-garantiza-traspaso-poderes-ejemplar-acusa-feijoo-saltarse-ley-pedir-documentacion-20261214100430.html",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SVDY1Rm1FelNwYW03a1BKcWxPd2pvblBkRUNNNTdaSHNIdDRGS1lTaGpjNHluTmlaVURJNUhyLUFxUEtXT1ZPcEFPTzA1Zkg3WGRuMktNN0tBQ2NFYnl3NWVkZjNJMkVRaXQ2RGxtSzVqY25uTFFQTnlvd2dKQ2c?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rSXVEcWNRejItWk5wN0x6NjBLVzRzVDRiWFhYVmp6c1FEUER2WWR2Uk5lTzJnOEpIeUR6SldYWGxZRHNLeVd5REEwUXdjTlV2aG5EQ1l3N1h3WDI4Rkxud2dQSGxkODFUM1gzYl95QzVzcXNaUWpmVzNIeHBuNGM?oc=5"
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rSXVEcWNRejItWk5wN0x6NjBLVzRzVDRiWFhYVmp6c1FEUER2WWR2Uk5lTzJnOEpIeUR6SldYWGxZRHNLeVd5REEwUXdjTlV2aG5EQ1l3N1h3WDI4Rkxud2dQSGxkODFUM1gzYl95QzVzcXNaUWpmVzNIeHBuNGM?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tcW1SalI4YkxhVzQ4SEZjZ1BkZnJmR1hxcGxGdFR4MmJQQThvdjJlb1hnaFhROXNpa2xhV0lDS0w0clJZQk5maWRlQ0d1QW0xb24xZl9MdUJtTDBfQVY5bEprak9CTERrZ2V0dWRaT1RLTERUWWtCWE15aDhiVVE?oc=5"
    ],
    "zametki": [
     {
@@ -220,26 +249,52 @@
      "zagolovok": "⭕ Armengol: \"Va a ser un gobierno de retrocesos\". - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rSXVEcWNRejItWk5wN0x6NjBLVzRzVDRiWFhYVmp6c1FEUER2WWR2Uk5lTzJnOEpIeUR6SldYWGxZRHNLeVd5REEwUXdjTlV2aG5EQ1l3N1h3WDI4Rkxud2dQSGxkODFUM1gzYl95QzVzcXNaUWpmVzNIeHBuNGM?oc=5",
      "vremya": "2026-12-14T10:05Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🟠 En libertad con cargos los dos profesores detenidos por pedir a Ayuso que negocie con los docentes en huelga que reclaman mejoras en la educación pública. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tcW1SalI4YkxhVzQ4SEZjZ1BkZnJmR1hxcGxGdFR4MmJQQThvdjJlb1hnaFhROXNpa2xhV0lDS0w0clJZQk5maWRlQ0d1QW0xb24xZl9MdUJtTDBfQVY5bEprak9CTERrZ2V0dWRaT1RLTERUWWtCWE15aDhiVVE?oc=5",
+     "vremya": "2026-12-14T11:53Z"
     }
    ]
   },
   {
-   "tema": "La Guardia Civil detiene a un concejal del PSOE de Zaragoza y al ex director de Gestión Ambiental del Gobierno de Aragón por el 'caso Forestalia'",
+   "tema": "La Guardia Civil alerta sobre un incremento de llamadas relacionadas con la 'estafa del buen empleado' en Euskadi",
    "izdaniy": 1,
    "izdaniya": [
-    "El Mundo"
+    "20minutos"
    ],
-   "pervoe": "2026-12-14T11:34Z",
-   "poslednee": "2026-12-14T11:34Z",
+   "pervoe": "2026-12-14T12:03Z",
+   "poslednee": "2026-12-14T12:03Z",
    "ssylki": [
-    "https://www.elmundo.es/aragon/2026/12/14/6b1fc974fdddffdf568b4599.html"
+    "https://www.20minutos.es/pais-vasco/alava/guardia-civil-alerta-sobre-un-incremento-llamadas-relacionadas-con-estafa-buen-empleado-euskadi_7073142_0.html"
    ],
    "zametki": [
     {
-     "izd": "El Mundo",
-     "zagolovok": "La Guardia Civil detiene a un concejal del PSOE de Zaragoza y al ex director de Gestión Ambiental del Gobierno de Aragón por el 'caso Forestalia'",
-     "ssylka": "https://www.elmundo.es/aragon/2026/12/14/6b1fc974fdddffdf568b4599.html",
-     "vremya": "2026-12-14T11:34Z"
+     "izd": "20minutos",
+     "zagolovok": "La Guardia Civil alerta sobre un incremento de llamadas relacionadas con la 'estafa del buen empleado' en Euskadi",
+     "ssylka": "https://www.20minutos.es/pais-vasco/alava/guardia-civil-alerta-sobre-un-incremento-llamadas-relacionadas-con-estafa-buen-empleado-euskadi_7073142_0.html",
+     "vremya": "2026-12-14T12:03Z"
+    }
+   ]
+  },
+  {
+   "tema": "Reale ve una oportunidad para las aseguradoras si el nuevo Gobierno construye el millón de viviendas comprometidas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-14T11:57Z",
+   "poslednee": "2026-12-14T11:57Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/empresas/reale-seguros-oportunidad-crecimiento-millon-viviendas-comprometidas_7073073_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Reale ve una oportunidad para las aseguradoras si el nuevo Gobierno construye el millón de viviendas comprometidas",
+     "ssylka": "https://www.20minutos.es/lainformacion/empresas/reale-seguros-oportunidad-crecimiento-millon-viviendas-comprometidas_7073073_0.html",
+     "vremya": "2026-12-14T11:57Z"
     }
    ]
   },
@@ -607,26 +662,6 @@
      "zagolovok": "La niebla no da tregua y 5 comunidades siguen en aviso con visibilidad de 100-200 metros - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxV0pFbFRvOThSS0g4NkJwN0VSV1RqS0FwNWwzNFJ1Sm9pcUYtakR4bkk1QWlwMVB1bHZrNE94T0Z4UmxTS0Y2ZWdRSXdCVXBtekpCTlRMWUxXVnRJOW5kZWk5NmRlRlcwdjJoLW91UzQ2TXc?oc=5",
      "vremya": "2026-12-14T07:48Z"
-    }
-   ]
-  },
-  {
-   "tema": "PP y Vox dan un impulso a sus negociaciones para formar gobierno con escollos en materia de inmigración - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T06:00Z",
-   "poslednee": "2026-12-14T06:00Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV1pLaGZRc2IwYU1aVkRxSGVmWGtiXzV2SU1BODNfbTcxZ0p0VU53T1BkZmNUSXNqVm9PS2xuZW9SWFA5N2FaWmxoWG5IREl0QnRqZDlXRG92ekpXS1M3cThlX3NURXZ6OFBpSldDRTBKX25lZFdEOUE5bWZ4SWFVYjMwdTgybHE0cEs0YzdZX2VTRmNZMHpiZnFfdzhvclJaRUEyNWpERmY5YkMwZHJKeg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "PP y Vox dan un impulso a sus negociaciones para formar gobierno con escollos en materia de inmigración - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV1pLaGZRc2IwYU1aVkRxSGVmWGtiXzV2SU1BODNfbTcxZ0p0VU53T1BkZmNUSXNqVm9PS2xuZW9SWFA5N2FaWmxoWG5IREl0QnRqZDlXRG92ekpXS1M3cThlX3NURXZ6OFBpSldDRTBKX25lZFdEOUE5bWZ4SWFVYjMwdTgybHE0cEs0YzdZX2VTRmNZMHpiZnFfdzhvclJaRUEyNWpERmY5YkMwZHJKeg?oc=5",
-     "vremya": "2026-12-14T06:00Z"
     }
    ]
   }
