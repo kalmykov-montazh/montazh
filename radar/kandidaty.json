@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-14T20:04Z",
+ "obnovleno": "2026-12-14T20:24Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 17 свежих",
-  "RTVE: 8 подходящих из 100 свежих",
-  "El País: 1 подходящих из 8 свежих",
-  "El Mundo: 3 подходящих из 10 свежих",
-  "20minutos: 3 подходящих из 18 свежих",
-  "Europa Press: 1 подходящих из 1 свежих",
+  "EFE: 2 подходящих из 20 свежих",
+  "RTVE: 5 подходящих из 100 свежих",
+  "El País: 1 подходящих из 7 свежих",
+  "El Mundo: 3 подходящих из 13 свежих",
+  "20minutos: 2 подходящих из 22 свежих",
+  "Europa Press: 1 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
@@ -645,26 +645,6 @@
      "zagolovok": "Los planes esta Navidad de Isabel Sartorius: dejará la residencia en la que vive para irse al campo",
      "ssylka": "https://www.20minutos.es/gente/los-planes-esta-navidad-isabel-sartorius-dejara-residencia-que-vive-para-irse-campo-con-caballos-ovejas-naturaleza_7073241_0.html",
      "vremya": "2026-12-14T15:10Z"
-    }
-   ]
-  },
-  {
-   "tema": "Galliani, nuevo presidente de la Federación Italiana de Fútbol tras ganar las elecciones - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-14T14:17Z",
-   "poslednee": "2026-12-14T14:17Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1o5bEZCOHFadTdHbzgtak1ianBfakFEeG5wWkRUV0VzNlZTa184amlvQVNqdC1XUzgxdTNuamFUVEFUbVI0R0duRllWRnR1WFFaT01XQl81cko3Sm5uUzJsekdjNW5rd3BUcE9wLWZ4Zm5qRUtsaXE0R2IwSFVrNFRIUkxZWWZ0Mzh5TV9nclBkZDQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Galliani, nuevo presidente de la Federación Italiana de Fútbol tras ganar las elecciones - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1o5bEZCOHFadTdHbzgtak1ianBfakFEeG5wWkRUV0VzNlZTa184amlvQVNqdC1XUzgxdTNuamFUVEFUbVI0R0duRllWRnR1WFFaT01XQl81cko3Sm5uUzJsekdjNW5rd3BUcE9wLWZ4Zm5qRUtsaXE0R2IwSFVrNFRIUkxZWWZ0Mzh5TV9nclBkZDQ?oc=5",
-     "vremya": "2026-12-14T14:17Z"
     }
    ]
   }
