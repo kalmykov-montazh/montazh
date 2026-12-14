@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-14T17:02Z",
+ "obnovleno": "2026-12-14T17:22Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 7 подходящих из 35 свежих",
-  "RTVE: 3 подходящих из 100 свежих",
-  "El País: 0 подходящих из 17 свежих",
+  "EFE: 6 подходящих из 35 свежих",
+  "RTVE: 4 подходящих из 100 свежих",
+  "El País: 0 подходящих из 13 свежих",
   "El Mundo: 1 подходящих из 7 свежих",
-  "20minutos: 0 подходящих из 16 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "20minutos: 0 подходящих из 14 свежих",
+  "Europa Press: 0 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
@@ -76,42 +76,6 @@
    ]
   },
   {
-   "tema": "El nuevo Gobierno de Israel aprueba la comisión de investigación que impidió Netanyahu sobre el ataque de Hamás",
-   "izdaniy": 3,
-   "izdaniya": [
-    "El Mundo",
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T11:10Z",
-   "poslednee": "2026-12-14T11:41Z",
-   "ssylki": [
-    "https://www.elmundo.es/internacional/2026/12/14/6b1fcba7fc6c8359078b4570.html",
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOUEyY1pyRTlSUmlhMHMwTHhESHVIM2hyZGxocllsay1WMC1jREV0THdWZzlWUkZoaVdBSGdKM0U5SUR4VlFkakduZTM0R0tUQ2RVYm9vdVNWRklwUElLWGNkUVRMOUpGMk1wY0w2em9ud0Z6UDdwRkFrVkRxRW43dXduSG91Zl9femlvWW01eURVeTVMQ0tlWlExRk12akppd052X3Y5bmM0Z0hBa3dKd1BnT09UazJVQ3RoYXV2S2M1eXdvMVZ0Wm9n?oc=5",
-    "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El gobierno israelí  aprueba por unanimidad la creación de la comisión estatal de investigación del ataque del 7-0",
-     "ssylka": "https://www.elmundo.es/internacional/2026/12/14/6b1fcba7fc6c8359078b4570.html",
-     "vremya": "2026-12-14T11:10Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno de Eisenkot aprueba la investigación estatal del 7-O que Netanyahu bloqueó durante tres años - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOUEyY1pyRTlSUmlhMHMwTHhESHVIM2hyZGxocllsay1WMC1jREV0THdWZzlWUkZoaVdBSGdKM0U5SUR4VlFkakduZTM0R0tUQ2RVYm9vdVNWRklwUElLWGNkUVRMOUpGMk1wY0w2em9ud0Z6UDdwRkFrVkRxRW43dXduSG91Zl9femlvWW01eURVeTVMQ0tlWlExRk12akppd052X3Y5bmM0Z0hBa3dKd1BnT09UazJVQ3RoYXV2S2M1eXdvMVZ0Wm9n?oc=5",
-     "vremya": "2026-12-14T11:23Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El nuevo Gobierno de Israel aprueba la comisión de investigación que impidió Netanyahu sobre el ataque de Hamás",
-     "ssylka": "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
-     "vremya": "2026-12-14T11:41Z"
-    }
-   ]
-  },
-  {
    "tema": "NetBox Labs recauda USD 85 millones en una ronda de financiación Serie C para ayudar a las empresas a gestionar redes sometidas a la presión de la IA, con inversiones de Lead Edge Capital y de un sólido grupo de inversores estratégicos - EFE Comunica",
    "izdaniy": 2,
    "izdaniya": [
@@ -136,6 +100,34 @@
      "zagolovok": "NetBox Labs recauda USD 85 millones en una ronda de financiación Serie C para ayudar a las empresas a gestionar redes sometidas a la presión de la IA, con inversiones de Lead Edge Capital y de un sólido grupo de inversores estratégicos - EFE Comunica",
      "ssylka": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPVjBvQ2NGUUdxdXZKdmVITGNsUXhRT0N0aFY5NnVnVTBCNWhxNUwzNE90V2lucUx4SVRYcGE1SmpoaFhjcmhHWFRvejduOWlaZE5yQ3g0NnlUZG5EOGlIa1pJa2NQZjR3R21PTjB6RnRmTmxVc3phWElFbFpfOExQNFpKVHJQeTBMLWxGLUhEV3BiMVhpZ0VXcjQ0ekNQNnlGMHBWTkFIN2ltNi1kbWdYenlmTV96SmZNNDRYaUM5M1o4OVg5WjNLS2dRN05RZnVObWtxUndmRUUzZHE1bFdEWjJBSWQ1LUk3cHNfeExlYm9HcnNSMkNqdThGRGM3RWVjelNhdEtwbkFPMlZMdkVpSUNtdFFEcFUyb3EtTWFGZzdPNElkYV9IRjkwNkNqcnNsSURJbVRaMy1qejYyY1prNVBKQ2FSZ3otV2pwbw?oc=5",
      "vremya": "2026-12-14T13:03Z"
+    }
+   ]
+  },
+  {
+   "tema": "El nuevo Gobierno de Israel aprueba la comisión de investigación que impidió Netanyahu sobre el ataque de Hamás",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El País",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T11:23Z",
+   "poslednee": "2026-12-14T11:41Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOUEyY1pyRTlSUmlhMHMwTHhESHVIM2hyZGxocllsay1WMC1jREV0THdWZzlWUkZoaVdBSGdKM0U5SUR4VlFkakduZTM0R0tUQ2RVYm9vdVNWRklwUElLWGNkUVRMOUpGMk1wY0w2em9ud0Z6UDdwRkFrVkRxRW43dXduSG91Zl9femlvWW01eURVeTVMQ0tlWlExRk12akppd052X3Y5bmM0Z0hBa3dKd1BnT09UazJVQ3RoYXV2S2M1eXdvMVZ0Wm9n?oc=5",
+    "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno de Eisenkot aprueba la investigación estatal del 7-O que Netanyahu bloqueó durante tres años - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOUEyY1pyRTlSUmlhMHMwTHhESHVIM2hyZGxocllsay1WMC1jREV0THdWZzlWUkZoaVdBSGdKM0U5SUR4VlFkakduZTM0R0tUQ2RVYm9vdVNWRklwUElLWGNkUVRMOUpGMk1wY0w2em9ud0Z6UDdwRkFrVkRxRW43dXduSG91Zl9femlvWW01eURVeTVMQ0tlWlExRk12akppd052X3Y5bmM0Z0hBa3dKd1BnT09UazJVQ3RoYXV2S2M1eXdvMVZ0Wm9n?oc=5",
+     "vremya": "2026-12-14T11:23Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El nuevo Gobierno de Israel aprueba la comisión de investigación que impidió Netanyahu sobre el ataque de Hamás",
+     "ssylka": "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
+     "vremya": "2026-12-14T11:41Z"
     }
    ]
   },
@@ -207,6 +199,26 @@
    ]
   },
   {
+   "tema": "Distrito Tetuán en Latina: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T16:00Z",
+   "poslednee": "2026-12-14T16:00Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPejhCNHVZelY1aGNXLXZqTG9CdEw4WWo3UEtFRnA2NGNFRTZJazljaUN0Qk9VZy04YWNUWkF0Z2tNcXhabENJdGttMEthczFPQXI1SDdUZGlpaXIxLU1JSi16REw3ZFA2d1otczFzbU1jTVY0cWdncUI3dkdPcG95eDFpMGpHdzhK?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Tetuán en Latina: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPejhCNHVZelY1aGNXLXZqTG9CdEw4WWo3UEtFRnA2NGNFRTZJazljaUN0Qk9VZy04YWNUWkF0Z2tNcXhabENJdGttMEthczFPQXI1SDdUZGlpaXIxLU1JSi16REw3ZFA2d1otczFzbU1jTVY0cWdncUI3dkdPcG95eDFpMGpHdzhK?oc=5",
+     "vremya": "2026-12-14T16:00Z"
+    }
+   ]
+  },
+  {
    "tema": "Esta condena a una mujer de origen marroquí a devolver una ayuda social no es en España, es en Países Bajos - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
@@ -272,19 +284,12 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-14T11:05Z",
+   "pervoe": "2026-12-14T15:30Z",
    "poslednee": "2026-12-14T15:30Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Jc2ZxOVVPdGQ2QUFfa3g1d0NDTVk3SExob2c0aXQ5YW0wZ29xMFlvVHktd2ZSSmJGSkFtZDZucTFlR285cUNfSFRoZTF6a1QxUjFHNU1VY0c2cFpJQXNkV2lxSzRRcEFQQmh4X2tUUUdEbE9LZFNGZk1hUHpIb3M?oc=5",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVHVxZ21GQThBU2FPQkE3YkRoZEtTMkl5b0RLSTc5c3phTlhiV2Y4T1ZlejFJNGxCckNFVlRVRlNJRmdhRE1ONkh0V0UyYllSd3hXdlJ5MnFocEhXbi1lTjhjMWFMazRmVTQ4cGxSakNJSDBxQ2FlVWVLamp6T0s3QmU0UnBGdmxFMmctcmNhcmd0Zkk2NzVMbGZlc2lXNG54ZVhqOQ?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Docentes en huelga toman en bicicleta las calles de Madrid tras dos meses sin negociación - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Jc2ZxOVVPdGQ2QUFfa3g1d0NDTVk3SExob2c0aXQ5YW0wZ29xMFlvVHktd2ZSSmJGSkFtZDZucTFlR285cUNfSFRoZTF6a1QxUjFHNU1VY0c2cFpJQXNkV2lxSzRRcEFQQmh4X2tUUUdEbE9LZFNGZk1hUHpIb3M?oc=5",
-     "vremya": "2026-12-14T11:05Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Las educadoras de 0-3 en huelga piden «condiciones laborales dignas» - EFE - Agencia de noticias",
@@ -711,46 +716,6 @@
      "zagolovok": "El horizonte tributario del nuevo Gobierno",
      "ssylka": "https://www.expansion.com/opinion/2026/12/14/horizonte-tributario-nuevo-gobierno.html",
      "vremya": "2026-12-14T11:28Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los desahucios por alquiler caen un 41%, pero siguen representando dos de cada tres lanzamientos",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-14T11:14Z",
-   "poslednee": "2026-12-14T11:14Z",
-   "ssylki": [
-    "https://elpais.com/economia/2026-12-14/los-desahucios-por-alquiler-caen-un-41-pero-siguen-representando-dos-de-cada-tres-lanzamientos.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Los desahucios por alquiler caen un 41%, pero siguen representando dos de cada tres lanzamientos",
-     "ssylka": "https://elpais.com/economia/2026-12-14/los-desahucios-por-alquiler-caen-un-41-pero-siguen-representando-dos-de-cada-tres-lanzamientos.html",
-     "vremya": "2026-12-14T11:14Z"
-    }
-   ]
-  },
-  {
-   "tema": "La izquierda perdió votos obreros por no resolver vivienda y precariedad, no por el feminismo - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T11:05Z",
-   "poslednee": "2026-12-14T11:05Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SWWZMVUJDOVlxNnV1RjliN0FHWlNiVVowdVg0dExhVGdNcHJ0bEg2bnp5QXVudTBLWkNjOGttWGdsb3E1N3hicDNGajJHeGNEU2ItX3BMT0otNHdsczZwSzJ4NFdGcnJDVlJwVlBKZG1Wa0FJUmc?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "La izquierda perdió votos obreros por no resolver vivienda y precariedad, no por el feminismo - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SWWZMVUJDOVlxNnV1RjliN0FHWlNiVVowdVg0dExhVGdNcHJ0bEg2bnp5QXVudTBLWkNjOGttWGdsb3E1N3hicDNGajJHeGNEU2ItX3BMT0otNHdsczZwSzJ4NFdGcnJDVlJwVlBKZG1Wa0FJUmc?oc=5",
-     "vremya": "2026-12-14T11:05Z"
     }
    ]
   }
