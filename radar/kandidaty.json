@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-14T14:00Z",
+ "obnovleno": "2026-12-14T14:20Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 29 свежих",
-  "RTVE: 3 подходящих из 100 свежих",
-  "El País: 4 подходящих из 22 свежих",
+  "EFE: 5 подходящих из 38 свежих",
+  "RTVE: 4 подходящих из 99 свежих",
+  "El País: 2 подходящих из 14 свежих",
   "El Mundo: 2 подходящих из 7 свежих",
-  "20minutos: 5 подходящих из 37 свежих",
+  "20minutos: 5 подходящих из 33 свежих",
   "Europa Press: 0 подходящих из 5 свежих",
   "Expansión: 1 подходящих из 2 свежих"
  ],
@@ -358,6 +358,46 @@
      "zagolovok": "Detenido un concejal socialista de Zaragoza y un ex alto cargo del Gobierno de Aragón por corrupción en el ‘caso Forestalia’",
      "ssylka": "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html",
      "vremya": "2026-12-14T12:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "Galliani, nuevo presidente de la Federación Italiana de Fútbol tras ganar las elecciones - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-14T14:17Z",
+   "poslednee": "2026-12-14T14:17Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1o5bEZCOHFadTdHbzgtak1ianBfakFEeG5wWkRUV0VzNlZTa184amlvQVNqdC1XUzgxdTNuamFUVEFUbVI0R0duRllWRnR1WFFaT01XQl81cko3Sm5uUzJsekdjNW5rd3BUcE9wLWZ4Zm5qRUtsaXE0R2IwSFVrNFRIUkxZWWZ0Mzh5TV9nclBkZDQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Galliani, nuevo presidente de la Federación Italiana de Fútbol tras ganar las elecciones - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1o5bEZCOHFadTdHbzgtak1ianBfakFEeG5wWkRUV0VzNlZTa184amlvQVNqdC1XUzgxdTNuamFUVEFUbVI0R0duRllWRnR1WFFaT01XQl81cko3Sm5uUzJsekdjNW5rd3BUcE9wLWZ4Zm5qRUtsaXE0R2IwSFVrNFRIUkxZWWZ0Mzh5TV9nclBkZDQ?oc=5",
+     "vremya": "2026-12-14T14:17Z"
+    }
+   ]
+  },
+  {
+   "tema": "Continúa a cuenta gotas la entrega de credenciales a los diputados electos tras el parón por los recursos de Vox - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T14:00Z",
+   "poslednee": "2026-12-14T14:00Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMFlZZGZyRVlMd09xd0g3U0tyT0lzOURTTjVza2EzSFU1d2xjR094Z0E4UXdQYkZfWFhMaXBaTEtlUUVmekpRbHQwT050WGh1WmZaRTl1LWJ5bjI2TEE5S1NrbHFfdXZjWUJJRFRfNVFFS2RyaWR2dU5zOVpTUlQ1dUZ0a2RPYUpPa3FWbktjcHpkLXlmR3g1N1ROSTd0clhOYzJZMHBPeGNKblVJanNiazRmRmhmbGc3WHZ6Qg?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Continúa a cuenta gotas la entrega de credenciales a los diputados electos tras el parón por los recursos de Vox - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMFlZZGZyRVlMd09xd0g3U0tyT0lzOURTTjVza2EzSFU1d2xjR094Z0E4UXdQYkZfWFhMaXBaTEtlUUVmekpRbHQwT050WGh1WmZaRTl1LWJ5bjI2TEE5S1NrbHFfdXZjWUJJRFRfNVFFS2RyaWR2dU5zOVpTUlQ1dUZ0a2RPYUpPa3FWbktjcHpkLXlmR3g1N1ROSTd0clhOYzJZMHBPeGNKblVJanNiazRmRmhmbGc3WHZ6Qg?oc=5",
+     "vremya": "2026-12-14T14:00Z"
     }
    ]
   },
