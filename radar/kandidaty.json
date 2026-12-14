@@ -1,16 +1,51 @@
 {
- "obnovleno": "2026-12-14T18:23Z",
+ "obnovleno": "2026-12-14T18:43Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 26 свежих",
-  "RTVE: 3 подходящих из 100 свежих",
-  "El País: 1 подходящих из 13 свежих",
-  "El Mundo: 2 подходящих из 10 свежих",
-  "20minutos: 3 подходящих из 20 свежих",
+  "EFE: 4 подходящих из 24 свежих",
+  "RTVE: 6 подходящих из 99 свежих",
+  "El País: 1 подходящих из 11 свежих",
+  "El Mundo: 1 подходящих из 7 свежих",
+  "20minutos: 1 подходящих из 23 свежих",
   "Europa Press: 0 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
+  {
+   "tema": "La pareja de Feijóo ingresó más de medio millón por alquileres en tres años - RTVE Stories",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T13:07Z",
+   "poslednee": "2026-12-14T18:05Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa09XaUhYVWFRTHJXcklJaU1ZVFNvZWFuTWtNWWJrcHdXU3lwQ0xRQ0c0emJRMnhHeE12d0FnVGQza1djd1pVQ2Y2dDdKMTRtYVE2QVU0dllhaW5haGxaaFlpREFoSWhSUnlyaFp0a2dwNC0tTDVhT29Qd2d6WUxsNjBJLVc?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxObm9CR0l5akFrcExHUHpsZWhMZ2hXUFBVUzhvNTB3WS1GMWNwTFdfQzRwUGpBTjVOM0VseGdNNHZFZFdneXVoZWN0RzRJVFprcDdKTExhZVdMRzZYd24xOGFMMHJuWWljeDZYQThuei1SeS1uQk9sUW5YVjllV2M1aEJ1cEE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html",
+     "vremya": "2026-12-14T13:07Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "‼️ Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa09XaUhYVWFRTHJXcklJaU1ZVFNvZWFuTWtNWWJrcHdXU3lwQ0xRQ0c0emJRMnhHeE12d0FnVGQza1djd1pVQ2Y2dDdKMTRtYVE2QVU0dllhaW5haGxaaFlpREFoSWhSUnlyaFp0a2dwNC0tTDVhT29Qd2d6WUxsNjBJLVc?oc=5",
+     "vremya": "2026-12-14T17:21Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "La pareja de Feijóo ingresó más de medio millón por alquileres en tres años - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObm9CR0l5akFrcExHUHpsZWhMZ2hXUFBVUzhvNTB3WS1GMWNwTFdfQzRwUGpBTjVOM0VseGdNNHZFZFdneXVoZWN0RzRJVFprcDdKTExhZVdMRzZYd24xOGFMMHJuWWljeDZYQThuei1SeS1uQk9sUW5YVjllV2M1aEJ1cEE?oc=5",
+     "vremya": "2026-12-14T18:05Z"
+    }
+   ]
+  },
   {
    "tema": "El Gobierno francés supera maratón de mociones de censura - RTVE.es",
    "izdaniy": 2,
@@ -40,34 +75,6 @@
    ]
   },
   {
-   "tema": "‼️ Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo - RTVE Stories",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El Mundo",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T13:07Z",
-   "poslednee": "2026-12-14T17:21Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa09XaUhYVWFRTHJXcklJaU1ZVFNvZWFuTWtNWWJrcHdXU3lwQ0xRQ0c0emJRMnhHeE12d0FnVGQza1djd1pVQ2Y2dDdKMTRtYVE2QVU0dllhaW5haGxaaFlpREFoSWhSUnlyaFp0a2dwNC0tTDVhT29Qd2d6WUxsNjBJLVc?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html",
-     "vremya": "2026-12-14T13:07Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "‼️ Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa09XaUhYVWFRTHJXcklJaU1ZVFNvZWFuTWtNWWJrcHdXU3lwQ0xRQ0c0emJRMnhHeE12d0FnVGQza1djd1pVQ2Y2dDdKMTRtYVE2QVU0dllhaW5haGxaaFlpREFoSWhSUnlyaFp0a2dwNC0tTDVhT29Qd2d6WUxsNjBJLVc?oc=5",
-     "vremya": "2026-12-14T17:21Z"
-    }
-   ]
-  },
-  {
    "tema": "Muere en una avalancha de nieve en Bulgaria un estudiante del campus de Ourense de la Universidad de Vigo",
    "izdaniy": 1,
    "izdaniya": [
@@ -84,6 +91,33 @@
      "zagolovok": "Muere en una avalancha de nieve en Bulgaria un estudiante del campus de Ourense de la Universidad de Vigo",
      "ssylka": "https://www.elmundo.es/galicia/2026/12/14/6b20318d21efa0260e8b459d.html",
      "vremya": "2026-12-14T18:20Z"
+    }
+   ]
+  },
+  {
+   "tema": "🟢 Dos meses de huelga docente en Madrid y la marea verde no se detiene: el conflicto sigue sin fecha de finalización - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T18:12Z",
+   "poslednee": "2026-12-14T18:13Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUE0wMVJIQVR3SkxyQVZFc2lEZ2N6d2VEWXhhMEVfUXNDRS1wbzgzMlh6bDgtS2d0OFFKWTJabXJySWVoSy10OVhrQWpTMUhIMjNnbTAtOHlGWDRCNUdEci1wcWI0Tk5DbEttWmNleHgzaGFVb0k4RWRmZ1pZQWlOTTA1VG0?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSlFSUmJIVHJDUnpranA4ZXlFS3ktRzdVMG5HZlI1S0J4RXp0UEFGV0xvWlM5V1YyNXVKYjNNeVpxc0ZESTdBZnBaSVkzMFE3V2l5amJkR1pGRUpHREpISG9uMHNvQlNKVXlMUkdlWm5SNWJIbHl1Z1lqOGlfb1BXUjN0Mlk?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔎 El nombramiento de Eloína Núñez en Salamanca sigue rodeado de preguntas: se firmó en octubre, pero no se conoció hasta diciembre, después de las elecciones. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUE0wMVJIQVR3SkxyQVZFc2lEZ2N6d2VEWXhhMEVfUXNDRS1wbzgzMlh6bDgtS2d0OFFKWTJabXJySWVoSy10OVhrQWpTMUhIMjNnbTAtOHlGWDRCNUdEci1wcWI0Tk5DbEttWmNleHgzaGFVb0k4RWRmZ1pZQWlOTTA1VG0?oc=5",
+     "vremya": "2026-12-14T18:12Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🟢 Dos meses de huelga docente en Madrid y la marea verde no se detiene: el conflicto sigue sin fecha de finalización - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSlFSUmJIVHJDUnpranA4ZXlFS3ktRzdVMG5HZlI1S0J4RXp0UEFGV0xvWlM5V1YyNXVKYjNNeVpxc0ZESTdBZnBaSVkzMFE3V2l5amJkR1pGRUpHREpISG9uMHNvQlNKVXlMUkdlWm5SNWJIbHl1Z1lqOGlfb1BXUjN0Mlk?oc=5",
+     "vremya": "2026-12-14T18:13Z"
     }
    ]
   },
@@ -522,19 +556,12 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-14T12:32Z",
+   "pervoe": "2026-12-14T13:08Z",
    "poslednee": "2026-12-14T13:08Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YTFhaRVZ6Q0JjMzJXTHBOZ0JPWEgzY0xsQjg0aVRWcF9ZR0d3azNLaERkTHRhVFBjMEMza2tyU20wWThZMmx2VDJzaTdRbEh2TzlHX0hWc3ozbVZZbElRczRCcHBESUVCU0MzMVR0a2xzUng2WHl6Y0dDMXNiTnc?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ST0R1U0d1bzdRb3J0RkNjVUVwamxXQVAwYmwxR3l1bFd5bFQtRFFHdm1oV0NMRUFZejZWRTQxWjBEVFc0ckJQR1ZDMmRKOG1lUE1SN29XU0l5TGl5ckh5WlRkZWVMQ0h3Z3Q3Y25mWkoxTDFxQ3FMVkJ5TndLNVk?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Sánchez muestra a Feijóo la sala del Consejo de Ministros en Moncloa - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YTFhaRVZ6Q0JjMzJXTHBOZ0JPWEgzY0xsQjg0aVRWcF9ZR0d3azNLaERkTHRhVFBjMEMza2tyU20wWThZMmx2VDJzaTdRbEh2TzlHX0hWc3ozbVZZbElRczRCcHBESUVCU0MzMVR0a2xzUng2WHl6Y0dDMXNiTnc?oc=5",
-     "vremya": "2026-12-14T12:32Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Feijóo pide al Gobierno en funciones abstenerse de compromisos de gasto e indultos - RTVE Stories",
@@ -640,66 +667,6 @@
      "zagolovok": "HM Hospitales alerta de una filtración de datos médicos y personales de sus pacientes: qué información se publicó",
      "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/hm-hospitales-alerta-filtracion-datos-medicos-personales-que-informacion-se-ha-publicado-internet_7073036_0.html",
      "vremya": "2026-12-14T12:48Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los médicos alertan de los síntomas de la Covid a tener en cuenta este diciembre",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-14T12:35Z",
-   "poslednee": "2026-12-14T12:35Z",
-   "ssylki": [
-    "https://www.20minutos.es/salud/sintomas-covid-diciembre-2026-alertan-enfermedad_7071772_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Los médicos alertan de los síntomas de la Covid a tener en cuenta este diciembre",
-     "ssylka": "https://www.20minutos.es/salud/sintomas-covid-diciembre-2026-alertan-enfermedad_7071772_0.html",
-     "vremya": "2026-12-14T12:35Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PP gana las elecciones en Cantabria y España con el grito 'Arriba España' - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T12:28Z",
-   "poslednee": "2026-12-14T12:28Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BaVdRZW5wYmFYTmYyVnNHVndId243SjBkdDI5cjVnaVQ5Yk5LREVXUVlHeUVZQ0QzekRybU5EdEllcHVEeE52ejZkaGZjSG5sODdaZndrQkxSOWdRbTd1TThoN3U2MW9WaC1XV25OaWlsZjM4OFFUMzhEV0U0OUE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El PP gana las elecciones en Cantabria y España con el grito 'Arriba España' - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BaVdRZW5wYmFYTmYyVnNHVndId243SjBkdDI5cjVnaVQ5Yk5LREVXUVlHeUVZQ0QzekRybU5EdEllcHVEeE52ejZkaGZjSG5sODdaZndrQkxSOWdRbTd1TThoN3U2MW9WaC1XV25OaWlsZjM4OFFUMzhEV0U0OUE?oc=5",
-     "vremya": "2026-12-14T12:28Z"
-    }
-   ]
-  },
-  {
-   "tema": "Coyote Smart Driver: así es el dispositivo que avisa de radares y ayuda a evitar multas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-14T12:24Z",
-   "poslednee": "2026-12-14T12:24Z",
-   "ssylki": [
-    "https://elpais.com/escaparate/tecnologia/avisador-de-radar-coyote-smart-driver.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Coyote Smart Driver: así es el dispositivo que avisa de radares y ayuda a evitar multas",
-     "ssylka": "https://elpais.com/escaparate/tecnologia/avisador-de-radar-coyote-smart-driver.html",
-     "vremya": "2026-12-14T12:24Z"
     }
    ]
   }
