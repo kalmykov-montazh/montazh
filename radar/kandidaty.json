@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-14T15:00Z",
+ "obnovleno": "2026-12-14T15:21Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 32 свежих",
-  "RTVE: 2 подходящих из 99 свежих",
-  "El País: 1 подходящих из 8 свежих",
-  "El Mundo: 2 подходящих из 6 свежих",
-  "20minutos: 1 подходящих из 24 свежих",
+  "EFE: 2 подходящих из 27 свежих",
+  "RTVE: 1 подходящих из 99 свежих",
+  "El País: 0 подходящих из 8 свежих",
+  "El Mundo: 1 подходящих из 5 свежих",
+  "20minutos: 0 подходящих из 24 свежих",
   "Europa Press: 0 подходящих из 7 свежих",
-  "Expansión: 1 подходящих из 2 свежих"
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
@@ -86,92 +86,26 @@
    ]
   },
   {
-   "tema": "Feijóo pide al Gobierno en funciones abstenerse de compromisos de gasto e indultos - RTVE Stories",
-   "izdaniy": 3,
+   "tema": "El Gobierno canario desactiva la emergencia sanitaria en El Hierro por la presión migratoria - EFE - Agencia de noticias",
+   "izdaniy": 5,
    "izdaniya": [
+    "EFE",
     "El Mundo",
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T09:04Z",
-   "poslednee": "2026-12-14T13:08Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-gobierno-garantiza-traspaso-poderes-ejemplar-acusa-feijoo-saltarse-ley-pedir-documentacion-20261214100430.html",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SVDY1Rm1FelNwYW03a1BKcWxPd2pvblBkRUNNNTdaSHNIdDRGS1lTaGpjNHluTmlaVURJNUhyLUFxUEtXT1ZPcEFPTzA1Zkg3WGRuMktNN0tBQ2NFYnl3NWVkZjNJMkVRaXQ2RGxtSzVqY25uTFFQTnlvd2dKQ2c?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rSXVEcWNRejItWk5wN0x6NjBLVzRzVDRiWFhYVmp6c1FEUER2WWR2Uk5lTzJnOEpIeUR6SldYWGxZRHNLeVd5REEwUXdjTlV2aG5EQ1l3N1h3WDI4Rkxud2dQSGxkODFUM1gzYl95QzVzcXNaUWpmVzNIeHBuNGM?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tcW1SalI4YkxhVzQ4SEZjZ1BkZnJmR1hxcGxGdFR4MmJQQThvdjJlb1hnaFhROXNpa2xhV0lDS0w0clJZQk5maWRlQ0d1QW0xb24xZl9MdUJtTDBfQVY5bEprak9CTERrZ2V0dWRaT1RLTERUWWtCWE15aDhiVVE?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BaVdRZW5wYmFYTmYyVnNHVndId243SjBkdDI5cjVnaVQ5Yk5LREVXUVlHeUVZQ0QzekRybU5EdEllcHVEeE52ejZkaGZjSG5sODdaZndrQkxSOWdRbTd1TThoN3U2MW9WaC1XV25OaWlsZjM4OFFUMzhEV0U0OUE?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YTFhaRVZ6Q0JjMzJXTHBOZ0JPWEgzY0xsQjg0aVRWcF9ZR0d3azNLaERkTHRhVFBjMEMza2tyU20wWThZMmx2VDJzaTdRbEh2TzlHX0hWc3ozbVZZbElRczRCcHBESUVCU0MzMVR0a2xzUng2WHl6Y0dDMXNiTnc?oc=5",
-    "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ST0R1U0d1bzdRb3J0RkNjVUVwamxXQVAwYmwxR3l1bFd5bFQtRFFHdm1oV0NMRUFZejZWRTQxWjBEVFc0ckJQR1ZDMmRKOG1lUE1SN29XU0l5TGl5ckh5WlRkZWVMQ0h3Z3Q3Y25mWkoxTDFxQ3FMVkJ5TndLNVk?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno garantiza un traspaso de poderes \"ejemplar\" y acusa a Feijóo de \"saltarse la ley\" al pedir documentación",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-garantiza-traspaso-poderes-ejemplar-acusa-feijoo-saltarse-ley-pedir-documentacion-20261214100430.html",
-     "vremya": "2026-12-14T09:04Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Sánchez y Feijóo inician en Moncloa el traspaso de poderes tras las elecciones - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SVDY1Rm1FelNwYW03a1BKcWxPd2pvblBkRUNNNTdaSHNIdDRGS1lTaGpjNHluTmlaVURJNUhyLUFxUEtXT1ZPcEFPTzA1Zkg3WGRuMktNN0tBQ2NFYnl3NWVkZjNJMkVRaXQ2RGxtSzVqY25uTFFQTnlvd2dKQ2c?oc=5",
-     "vremya": "2026-12-14T09:43Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "⭕ Armengol: \"Va a ser un gobierno de retrocesos\". - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rSXVEcWNRejItWk5wN0x6NjBLVzRzVDRiWFhYVmp6c1FEUER2WWR2Uk5lTzJnOEpIeUR6SldYWGxZRHNLeVd5REEwUXdjTlV2aG5EQ1l3N1h3WDI4Rkxud2dQSGxkODFUM1gzYl95QzVzcXNaUWpmVzNIeHBuNGM?oc=5",
-     "vremya": "2026-12-14T10:05Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "🟠 En libertad con cargos los dos profesores detenidos por pedir a Ayuso que negocie con los docentes en huelga que reclaman mejoras en la educación pública. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tcW1SalI4YkxhVzQ4SEZjZ1BkZnJmR1hxcGxGdFR4MmJQQThvdjJlb1hnaFhROXNpa2xhV0lDS0w0clJZQk5maWRlQ0d1QW0xb24xZl9MdUJtTDBfQVY5bEprak9CTERrZ2V0dWRaT1RLTERUWWtCWE15aDhiVVE?oc=5",
-     "vremya": "2026-12-14T11:53Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El PP gana las elecciones en Cantabria y España con el grito 'Arriba España' - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BaVdRZW5wYmFYTmYyVnNHVndId243SjBkdDI5cjVnaVQ5Yk5LREVXUVlHeUVZQ0QzekRybU5EdEllcHVEeE52ejZkaGZjSG5sODdaZndrQkxSOWdRbTd1TThoN3U2MW9WaC1XV25OaWlsZjM4OFFUMzhEV0U0OUE?oc=5",
-     "vremya": "2026-12-14T12:28Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Sánchez muestra a Feijóo la sala del Consejo de Ministros en Moncloa - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YTFhaRVZ6Q0JjMzJXTHBOZ0JPWEgzY0xsQjg0aVRWcF9ZR0d3azNLaERkTHRhVFBjMEMza2tyU20wWThZMmx2VDJzaTdRbEh2TzlHX0hWc3ozbVZZbElRczRCcHBESUVCU0MzMVR0a2xzUng2WHl6Y0dDMXNiTnc?oc=5",
-     "vremya": "2026-12-14T12:32Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html",
-     "vremya": "2026-12-14T13:07Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Feijóo pide al Gobierno en funciones abstenerse de compromisos de gasto e indultos - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ST0R1U0d1bzdRb3J0RkNjVUVwamxXQVAwYmwxR3l1bFd5bFQtRFFHdm1oV0NMRUFZejZWRTQxWjBEVFc0ckJQR1ZDMmRKOG1lUE1SN29XU0l5TGl5ckh5WlRkZWVMQ0h3Z3Q3Y25mWkoxTDFxQ3FMVkJ5TndLNVk?oc=5",
-     "vremya": "2026-12-14T13:08Z"
-    }
-   ]
-  },
-  {
-   "tema": "El nuevo Gobierno de Israel aprueba la comisión de investigación que impidió Netanyahu sobre el ataque de Hamás",
-   "izdaniy": 3,
-   "izdaniya": [
     "El País",
     "Europa Press",
     "RTVE"
    ],
    "pervoe": "2026-12-14T09:32Z",
-   "poslednee": "2026-12-14T11:41Z",
+   "poslednee": "2026-12-14T13:46Z",
    "ssylki": [
     "https://www.europapress.es/internacional/noticia-gobierno-eisenkot-aprueba-comision-investigacion-ataques-20261214103259.html",
     "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
     "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOalhRMEh0WGhsRVRJN3M3M0E5b0VOZzBScGJMLS0zRkV5bUYzV3lwNE1FYkdjbHZzOG5jVWxxVTRidWxGWEEzbDJZWHd6WGJBRUFnWTJFU1o0cEhwel9WcWgtaW94cEhlemRhR0FKc1FzS0ZqNkQwRVR6eGd2S0kta1lWNEk1M2pB?oc=5",
+    "https://www.elmundo.es/internacional/2026/12/14/6b1fcba7fc6c8359078b4570.html",
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOUEyY1pyRTlSUmlhMHMwTHhESHVIM2hyZGxocllsay1WMC1jREV0THdWZzlWUkZoaVdBSGdKM0U5SUR4VlFkakduZTM0R0tUQ2RVYm9vdVNWRklwUElLWGNkUVRMOUpGMk1wY0w2em9ud0Z6UDdwRkFrVkRxRW43dXduSG91Zl9femlvWW01eURVeTVMQ0tlWlExRk12akppd052X3Y5bmM0Z0hBa3dKd1BnT09UazJVQ3RoYXV2S2M1eXdvMVZ0Wm9n?oc=5",
-    "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html"
+    "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3BLa0RPSmFSbkoxMnd2NnVud1hSSVZnNUZSTDdhWjBBZEdaTzNOZlhfVF81WUhEbGQtdFdzM19taUhuWjItLWVqSlZIdkFmVzE0OTcwMVpZSVcwWU9fYUF1LWlVZk9LM2FxZG5vdEFXYWVVT3J0aGpxekxsM2UtZ0RrblZ0bTlVTUhraDNGM1FWVkdYbUZrcHlaNHp2cW1KeXpfRGl0dGhmSGZXcExTWWY3YWo0T09hUGZjVHpmMzUycFFXdFlkRg?oc=5"
    ],
    "zametki": [
     {
@@ -193,6 +127,18 @@
      "vremya": "2026-12-14T10:06Z"
     },
     {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno israelí aprueba por unanimidad crear la comisión de investigación del 7 octubre - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOalhRMEh0WGhsRVRJN3M3M0E5b0VOZzBScGJMLS0zRkV5bUYzV3lwNE1FYkdjbHZzOG5jVWxxVTRidWxGWEEzbDJZWHd6WGJBRUFnWTJFU1o0cEhwel9WcWgtaW94cEhlemRhR0FKc1FzS0ZqNkQwRVR6eGd2S0kta1lWNEk1M2pB?oc=5",
+     "vremya": "2026-12-14T10:13Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El gobierno israelí  aprueba por unanimidad la creación de la comisión estatal de investigación del ataque del 7-0",
+     "ssylka": "https://www.elmundo.es/internacional/2026/12/14/6b1fcba7fc6c8359078b4570.html",
+     "vremya": "2026-12-14T11:10Z"
+    },
+    {
      "izd": "RTVE",
      "zagolovok": "El Gobierno de Eisenkot aprueba la investigación estatal del 7-O que Netanyahu bloqueó durante tres años - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOUEyY1pyRTlSUmlhMHMwTHhESHVIM2hyZGxocllsay1WMC1jREV0THdWZzlWUkZoaVdBSGdKM0U5SUR4VlFkakduZTM0R0tUQ2RVYm9vdVNWRklwUElLWGNkUVRMOUpGMk1wY0w2em9ud0Z6UDdwRkFrVkRxRW43dXduSG91Zl9femlvWW01eURVeTVMQ0tlWlExRk12akppd052X3Y5bmM0Z0hBa3dKd1BnT09UazJVQ3RoYXV2S2M1eXdvMVZ0Wm9n?oc=5",
@@ -203,6 +149,55 @@
      "zagolovok": "El nuevo Gobierno de Israel aprueba la comisión de investigación que impidió Netanyahu sobre el ataque de Hamás",
      "ssylka": "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
      "vremya": "2026-12-14T11:41Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno canario desactiva la emergencia sanitaria en El Hierro por la presión migratoria - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3BLa0RPSmFSbkoxMnd2NnVud1hSSVZnNUZSTDdhWjBBZEdaTzNOZlhfVF81WUhEbGQtdFdzM19taUhuWjItLWVqSlZIdkFmVzE0OTcwMVpZSVcwWU9fYUF1LWlVZk9LM2FxZG5vdEFXYWVVT3J0aGpxekxsM2UtZ0RrblZ0bTlVTUhraDNGM1FWVkdYbUZrcHlaNHp2cW1KeXpfRGl0dGhmSGZXcExTWWY3YWo0T09hUGZjVHpmMzUycFFXdFlkRg?oc=5",
+     "vremya": "2026-12-14T13:46Z"
+    }
+   ]
+  },
+  {
+   "tema": "Detenidos dos excargos del gobierno socialista de Aragón por la trama de las renovables - EFE - Agencia de noticias",
+   "izdaniy": 3,
+   "izdaniya": [
+    "EFE",
+    "El Mundo",
+    "El País"
+   ],
+   "pervoe": "2026-12-14T11:34Z",
+   "poslednee": "2026-12-14T12:44Z",
+   "ssylki": [
+    "https://www.elmundo.es/aragon/2026/12/14/6b1fc974fdddffdf568b4599.html",
+    "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html",
+    "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdms1R2FlWmRmUHdGc3ZNbExIcmtPYnFmMkNBNzJuN3N1akN3WWo0aFl2YlNTR3dWVGQxa2pqSkRRUnVFVVdlRWJBX09MMGo3MG9JUGRFVGlOZy1TQ0dzS1VwU1Niek80ZXJ0dkRHT0l5SWZOcWdKek43bkVZQ2ZudWM0aTdIWFE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La Guardia Civil detiene a un concejal del PSOE de Zaragoza y al ex director de Gestión Ambiental del Gobierno de Aragón por el 'caso Forestalia'",
+     "ssylka": "https://www.elmundo.es/aragon/2026/12/14/6b1fc974fdddffdf568b4599.html",
+     "vremya": "2026-12-14T11:34Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Detenido un concejal socialista de Zaragoza y un ex alto cargo del Gobierno de Aragón por el ‘caso Forestalia’",
+     "ssylka": "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html",
+     "vremya": "2026-12-14T12:00Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Detenido un concejal socialista de Zaragoza y un ex alto cargo del Gobierno de Aragón por corrupción en el ‘caso Forestalia’",
+     "ssylka": "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html",
+     "vremya": "2026-12-14T12:00Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Detenidos dos excargos del gobierno socialista de Aragón por la trama de las renovables - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdms1R2FlWmRmUHdGc3ZNbExIcmtPYnFmMkNBNzJuN3N1akN3WWo0aFl2YlNTR3dWVGQxa2pqSkRRUnVFVVdlRWJBX09MMGo3MG9JUGRFVGlOZy1TQ0dzS1VwU1Niek80ZXJ0dkRHT0l5SWZOcWdKek43bkVZQ2ZudWM0aTdIWFE?oc=5",
+     "vremya": "2026-12-14T12:44Z"
     }
    ]
   },
@@ -243,55 +238,6 @@
    ]
   },
   {
-   "tema": "El Gobierno canario desactiva la emergencia sanitaria en El Hierro por la presión migratoria - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-14T09:08Z",
-   "poslednee": "2026-12-14T13:46Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE53U0VCUExnY2V6LXJZSEdLWE96S3lwM3Mxb3F4VXhBcXVLMDVBcjdqdXRZNXFsOW94MUJNeEd3M1UwUVNqeHBpV2stYkdIeFpJRmhCbGNzUWhOdmdSM1RQR19vRlk4RnRuQlVEWTVPSzBPY1Jv?oc=5",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOalhRMEh0WGhsRVRJN3M3M0E5b0VOZzBScGJMLS0zRkV5bUYzV3lwNE1FYkdjbHZzOG5jVWxxVTRidWxGWEEzbDJZWHd6WGJBRUFnWTJFU1o0cEhwel9WcWgtaW94cEhlemRhR0FKc1FzS0ZqNkQwRVR6eGd2S0kta1lWNEk1M2pB?oc=5",
-    "https://www.elmundo.es/internacional/2026/12/14/6b1fcba7fc6c8359078b4570.html",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdms1R2FlWmRmUHdGc3ZNbExIcmtPYnFmMkNBNzJuN3N1akN3WWo0aFl2YlNTR3dWVGQxa2pqSkRRUnVFVVdlRWJBX09MMGo3MG9JUGRFVGlOZy1TQ0dzS1VwU1Niek80ZXJ0dkRHT0l5SWZOcWdKek43bkVZQ2ZudWM0aTdIWFE?oc=5",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3BLa0RPSmFSbkoxMnd2NnVud1hSSVZnNUZSTDdhWjBBZEdaTzNOZlhfVF81WUhEbGQtdFdzM19taUhuWjItLWVqSlZIdkFmVzE0OTcwMVpZSVcwWU9fYUF1LWlVZk9LM2FxZG5vdEFXYWVVT3J0aGpxekxsM2UtZ0RrblZ0bTlVTUhraDNGM1FWVkdYbUZrcHlaNHp2cW1KeXpfRGl0dGhmSGZXcExTWWY3YWo0T09hUGZjVHpmMzUycFFXdFlkRg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Kallas cree que el nuevo Gobierno israelí es una oportunidad para un cambio en la región - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53U0VCUExnY2V6LXJZSEdLWE96S3lwM3Mxb3F4VXhBcXVLMDVBcjdqdXRZNXFsOW94MUJNeEd3M1UwUVNqeHBpV2stYkdIeFpJRmhCbGNzUWhOdmdSM1RQR19vRlk4RnRuQlVEWTVPSzBPY1Jv?oc=5",
-     "vremya": "2026-12-14T09:08Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno israelí aprueba por unanimidad crear la comisión de investigación del 7 octubre - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOalhRMEh0WGhsRVRJN3M3M0E5b0VOZzBScGJMLS0zRkV5bUYzV3lwNE1FYkdjbHZzOG5jVWxxVTRidWxGWEEzbDJZWHd6WGJBRUFnWTJFU1o0cEhwel9WcWgtaW94cEhlemRhR0FKc1FzS0ZqNkQwRVR6eGd2S0kta1lWNEk1M2pB?oc=5",
-     "vremya": "2026-12-14T10:13Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El gobierno israelí  aprueba por unanimidad la creación de la comisión estatal de investigación del ataque del 7-0",
-     "ssylka": "https://www.elmundo.es/internacional/2026/12/14/6b1fcba7fc6c8359078b4570.html",
-     "vremya": "2026-12-14T11:10Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Detenidos dos excargos del gobierno socialista de Aragón por la trama de las renovables - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdms1R2FlWmRmUHdGc3ZNbExIcmtPYnFmMkNBNzJuN3N1akN3WWo0aFl2YlNTR3dWVGQxa2pqSkRRUnVFVVdlRWJBX09MMGo3MG9JUGRFVGlOZy1TQ0dzS1VwU1Niek80ZXJ0dkRHT0l5SWZOcWdKek43bkVZQ2ZudWM0aTdIWFE?oc=5",
-     "vremya": "2026-12-14T12:44Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno canario desactiva la emergencia sanitaria en El Hierro por la presión migratoria - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3BLa0RPSmFSbkoxMnd2NnVud1hSSVZnNUZSTDdhWjBBZEdaTzNOZlhfVF81WUhEbGQtdFdzM19taUhuWjItLWVqSlZIdkFmVzE0OTcwMVpZSVcwWU9fYUF1LWlVZk9LM2FxZG5vdEFXYWVVT3J0aGpxekxsM2UtZ0RrblZ0bTlVTUhraDNGM1FWVkdYbUZrcHlaNHp2cW1KeXpfRGl0dGhmSGZXcExTWWY3YWo0T09hUGZjVHpmMzUycFFXdFlkRg?oc=5",
-     "vremya": "2026-12-14T13:46Z"
-    }
-   ]
-  },
-  {
    "tema": "Silvia Intxaurrondo reacciona al segundo expediente de la Junta Electoral Central: “Me preocupan tanto como una multa de aparcamiento”",
    "izdaniy": 2,
    "izdaniya": [
@@ -316,41 +262,6 @@
      "zagolovok": "Silvia Intxaurrondo reacciona al segundo expediente de la Junta Electoral Central: “Me preocupan tanto como una multa de aparcamiento”",
      "ssylka": "https://elpais.com/television/2026-12-14/silvia-intxaurrondo-reacciona-al-segundo-expediente-de-la-junta-electoral-central-me-preocupan-tanto-como-una-multa-de-aparcamiento.html",
      "vremya": "2026-12-14T12:15Z"
-    }
-   ]
-  },
-  {
-   "tema": "Detenido un concejal socialista de Zaragoza y un ex alto cargo del Gobierno de Aragón por corrupción en el ‘caso Forestalia’",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El Mundo",
-    "El País"
-   ],
-   "pervoe": "2026-12-14T11:34Z",
-   "poslednee": "2026-12-14T12:00Z",
-   "ssylki": [
-    "https://www.elmundo.es/aragon/2026/12/14/6b1fc974fdddffdf568b4599.html",
-    "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html",
-    "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La Guardia Civil detiene a un concejal del PSOE de Zaragoza y al ex director de Gestión Ambiental del Gobierno de Aragón por el 'caso Forestalia'",
-     "ssylka": "https://www.elmundo.es/aragon/2026/12/14/6b1fc974fdddffdf568b4599.html",
-     "vremya": "2026-12-14T11:34Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Detenido un concejal socialista de Zaragoza y un ex alto cargo del Gobierno de Aragón por el ‘caso Forestalia’",
-     "ssylka": "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html",
-     "vremya": "2026-12-14T12:00Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Detenido un concejal socialista de Zaragoza y un ex alto cargo del Gobierno de Aragón por corrupción en el ‘caso Forestalia’",
-     "ssylka": "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html",
-     "vremya": "2026-12-14T12:00Z"
     }
    ]
   },
@@ -398,6 +309,53 @@
      "zagolovok": "Continúa a cuentagotas la entrega de credenciales a los diputados electos tras el parón por los recursos de Vox - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMFlZZGZyRVlMd09xd0g3U0tyT0lzOURTTjVza2EzSFU1d2xjR094Z0E4UXdQYkZfWFhMaXBaTEtlUUVmekpRbHQwT050WGh1WmZaRTl1LWJ5bjI2TEE5S1NrbHFfdXZjWUJJRFRfNVFFS2RyaWR2dU5zOVpTUlQ1dUZ0a2RPYUpPa3FWbktjcHpkLXlmR3g1N1ROSTd0clhOYzJZMHBPeGNKblVJanNiazRmRmhmbGc3WHZ6Qg?oc=5",
      "vremya": "2026-12-14T14:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "Feijóo pide al Gobierno en funciones abstenerse de compromisos de gasto e indultos - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T10:05Z",
+   "poslednee": "2026-12-14T13:08Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rSXVEcWNRejItWk5wN0x6NjBLVzRzVDRiWFhYVmp6c1FEUER2WWR2Uk5lTzJnOEpIeUR6SldYWGxZRHNLeVd5REEwUXdjTlV2aG5EQ1l3N1h3WDI4Rkxud2dQSGxkODFUM1gzYl95QzVzcXNaUWpmVzNIeHBuNGM?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ST0R1U0d1bzdRb3J0RkNjVUVwamxXQVAwYmwxR3l1bFd5bFQtRFFHdm1oV0NMRUFZejZWRTQxWjBEVFc0ckJQR1ZDMmRKOG1lUE1SN29XU0l5TGl5ckh5WlRkZWVMQ0h3Z3Q3Y25mWkoxTDFxQ3FMVkJ5TndLNVk?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "⭕ Armengol: \"Va a ser un gobierno de retrocesos\". - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rSXVEcWNRejItWk5wN0x6NjBLVzRzVDRiWFhYVmp6c1FEUER2WWR2Uk5lTzJnOEpIeUR6SldYWGxZRHNLeVd5REEwUXdjTlV2aG5EQ1l3N1h3WDI4Rkxud2dQSGxkODFUM1gzYl95QzVzcXNaUWpmVzNIeHBuNGM?oc=5",
+     "vremya": "2026-12-14T10:05Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Feijóo pide al Gobierno en funciones abstenerse de compromisos de gasto e indultos - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ST0R1U0d1bzdRb3J0RkNjVUVwamxXQVAwYmwxR3l1bFd5bFQtRFFHdm1oV0NMRUFZejZWRTQxWjBEVFc0ckJQR1ZDMmRKOG1lUE1SN29XU0l5TGl5ckh5WlRkZWVMQ0h3Z3Q3Y25mWkoxTDFxQ3FMVkJ5TndLNVk?oc=5",
+     "vremya": "2026-12-14T13:08Z"
+    }
+   ]
+  },
+  {
+   "tema": "Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-14T13:07Z",
+   "poslednee": "2026-12-14T13:07Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html",
+     "vremya": "2026-12-14T13:07Z"
     }
    ]
   },
@@ -522,6 +480,40 @@
    ]
   },
   {
+   "tema": "Sánchez muestra a Feijóo la sala del Consejo de Ministros en Moncloa - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T09:43Z",
+   "poslednee": "2026-12-14T12:32Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SVDY1Rm1FelNwYW03a1BKcWxPd2pvblBkRUNNNTdaSHNIdDRGS1lTaGpjNHluTmlaVURJNUhyLUFxUEtXT1ZPcEFPTzA1Zkg3WGRuMktNN0tBQ2NFYnl3NWVkZjNJMkVRaXQ2RGxtSzVqY25uTFFQTnlvd2dKQ2c?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BaVdRZW5wYmFYTmYyVnNHVndId243SjBkdDI5cjVnaVQ5Yk5LREVXUVlHeUVZQ0QzekRybU5EdEllcHVEeE52ejZkaGZjSG5sODdaZndrQkxSOWdRbTd1TThoN3U2MW9WaC1XV25OaWlsZjM4OFFUMzhEV0U0OUE?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YTFhaRVZ6Q0JjMzJXTHBOZ0JPWEgzY0xsQjg0aVRWcF9ZR0d3azNLaERkTHRhVFBjMEMza2tyU20wWThZMmx2VDJzaTdRbEh2TzlHX0hWc3ozbVZZbElRczRCcHBESUVCU0MzMVR0a2xzUng2WHl6Y0dDMXNiTnc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Sánchez y Feijóo inician en Moncloa el traspaso de poderes tras las elecciones - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SVDY1Rm1FelNwYW03a1BKcWxPd2pvblBkRUNNNTdaSHNIdDRGS1lTaGpjNHluTmlaVURJNUhyLUFxUEtXT1ZPcEFPTzA1Zkg3WGRuMktNN0tBQ2NFYnl3NWVkZjNJMkVRaXQ2RGxtSzVqY25uTFFQTnlvd2dKQ2c?oc=5",
+     "vremya": "2026-12-14T09:43Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El PP gana las elecciones en Cantabria y España con el grito 'Arriba España' - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BaVdRZW5wYmFYTmYyVnNHVndId243SjBkdDI5cjVnaVQ5Yk5LREVXUVlHeUVZQ0QzekRybU5EdEllcHVEeE52ejZkaGZjSG5sODdaZndrQkxSOWdRbTd1TThoN3U2MW9WaC1XV25OaWlsZjM4OFFUMzhEV0U0OUE?oc=5",
+     "vremya": "2026-12-14T12:28Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Sánchez muestra a Feijóo la sala del Consejo de Ministros en Moncloa - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YTFhaRVZ6Q0JjMzJXTHBOZ0JPWEgzY0xsQjg0aVRWcF9ZR0d3azNLaERkTHRhVFBjMEMza2tyU20wWThZMmx2VDJzaTdRbEh2TzlHX0hWc3ozbVZZbElRczRCcHBESUVCU0MzMVR0a2xzUng2WHl6Y0dDMXNiTnc?oc=5",
+     "vremya": "2026-12-14T12:32Z"
+    }
+   ]
+  },
+  {
    "tema": "Coyote Smart Driver: así es el dispositivo que avisa de radares y ayuda a evitar multas",
    "izdaniy": 1,
    "izdaniya": [
@@ -605,6 +597,26 @@
      "zagolovok": "Reale ve una oportunidad para las aseguradoras si el Gobierno construye el millón de casas comprometidas",
      "ssylka": "https://www.20minutos.es/lainformacion/empresas/reale-seguros-oportunidad-crecimiento-millon-viviendas-comprometidas_7073073_0.html",
      "vremya": "2026-12-14T11:57Z"
+    }
+   ]
+  },
+  {
+   "tema": "🟠 En libertad con cargos los dos profesores detenidos por pedir a Ayuso que negocie con los docentes en huelga que reclaman mejoras en la educación pública. - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T11:53Z",
+   "poslednee": "2026-12-14T11:53Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tcW1SalI4YkxhVzQ4SEZjZ1BkZnJmR1hxcGxGdFR4MmJQQThvdjJlb1hnaFhROXNpa2xhV0lDS0w0clJZQk5maWRlQ0d1QW0xb24xZl9MdUJtTDBfQVY5bEprak9CTERrZ2V0dWRaT1RLTERUWWtCWE15aDhiVVE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "🟠 En libertad con cargos los dos profesores detenidos por pedir a Ayuso que negocie con los docentes en huelga que reclaman mejoras en la educación pública. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tcW1SalI4YkxhVzQ4SEZjZ1BkZnJmR1hxcGxGdFR4MmJQQThvdjJlb1hnaFhROXNpa2xhV0lDS0w0clJZQk5maWRlQ0d1QW0xb24xZl9MdUJtTDBfQVY5bEprak9CTERrZ2V0dWRaT1RLTERUWWtCWE15aDhiVVE?oc=5",
+     "vremya": "2026-12-14T11:53Z"
     }
    ]
   },
