@@ -30,3 +30,5 @@
 2026-12-13 | https://kalmykovgroup.com/polezno/ua/nie-i-tie-v-chem-raznitsa-i-kak-prodlit | 
 2026-12-13 | https://kalmykovgroup.com/en/guides/nie-vs-tie-spain-difference-renew-tie-card | 
 2026-12-13 | https://kalmykovgroup.com/es/guias/nie-y-tie-diferencia-renovar-tarjeta | 
+2026-12-14 | https://obmen-gagarina.site/korysne/poyizdka-do-budapeshta-z-kharkova | 
+2026-12-14 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-budapeshta-z-kharkova | 
