@@ -8,7 +8,7 @@ export async function onRequestGet({ env }) {
   if (!env.TG_TOKEN) return new Response('Нет TG_TOKEN в настройках Cloudflare', { status: 500 });
   const r = await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/setWebhook`, {
     method: 'POST', headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ url: 'https://kalmykovgroup.com/tg/webhook', secret_token: await hookSecret(env), allowed_updates: ['message', 'callback_query'] }),
+    body: JSON.stringify({ url: 'https://kalmykovgroup.com/tg/webhook', secret_token: await hookSecret(env), allowed_updates: ['message', 'callback_query', 'channel_post'] }),
   });
   const me = await (await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/getMe`)).json();
   const j = await r.json();

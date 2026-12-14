@@ -172,6 +172,11 @@ export async function onRequestPost({ request, env }) {
   if (!env.TG_TOKEN || request.headers.get('x-telegram-bot-api-secret-token') !== await hookSecret(env)) return new Response('no', { status: 403 });
   const up = await request.json();
   try {
+    // 14.12.2026 (Евгений): любой пост в канале новостей (анонс эфира, ручной пост) — запоминаем время, роботы ждут 2 часа
+    if (up.channel_post && env.BOT_KV && env.NEWS_CHANNEL && ('@' + (up.channel_post.chat.username || '')).toLowerCase() === String(env.NEWS_CHANNEL).toLowerCase()) {
+      await env.BOT_KV.put('chan:last', String(Date.now()), { expirationTtl: 3 * 86400 });
+      return new Response('ok');
+    }
     if (up.message) {
       const m = up.message, chat = m.chat.id, text = (m.text || '').trim();
       if (m.from && env.ADMIN_USERNAME && m.from.username === env.ADMIN_USERNAME && env.BOT_KV) await env.BOT_KV.put('admin', String(chat));

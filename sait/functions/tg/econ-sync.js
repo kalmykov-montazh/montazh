@@ -83,7 +83,8 @@ export async function onRequestGet({ env }) {
     if (!tlast) { tlast = now; await env.BOT_KV.put('eteaser-at', String(now), { expirationTtl: 30 * 86400 }); } // первый запуск: ждём новость после правки
     if (!t) await env.BOT_KV.delete('eteaser-wait');
     else if (nlast <= tlast) log.push('тизер ждёт: после прошлого тизера ещё не было новости');
-    else if (now - nlast < 40 * 60e3) log.push('тизер ждёт: рядом новость');
+    // 14.12.2026 (Евгений): 2 часа после любого поста в канале новостей (новость, анонс эфира, ручной пост)
+    else if (now - Math.max(nlast, parseInt(await env.BOT_KV.get('chan:last') || '0', 10)) < 120 * 60e3) log.push('тизер ждёт: рядом другой пост');
     else {
       const link = EK_FROM_NEWS; // 29.11.2026: пригласительная ссылка «Канал новостей» — видно, сколько подписалось из тизеров
       const teaser = t.teaser || (t.paras || [])[0] || '';
