@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-14T10:58Z",
+ "obnovleno": "2026-12-14T11:18Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 6 подходящих из 31 свежих",
-  "RTVE: 3 подходящих из 100 свежих",
-  "El País: 3 подходящих из 11 свежих",
-  "El Mundo: 2 подходящих из 8 свежих",
-  "20minutos: 3 подходящих из 27 свежих",
-  "Europa Press: 4 подходящих из 9 свежих",
+  "RTVE: 4 подходящих из 100 свежих",
+  "El País: 3 подходящих из 14 свежих",
+  "El Mundo: 2 подходящих из 7 свежих",
+  "20minutos: 4 подходящих из 29 свежих",
+  "Europa Press: 2 подходящих из 6 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
@@ -190,6 +190,66 @@
      "zagolovok": "⭕ Armengol: \"Va a ser un gobierno de retrocesos\". - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rSXVEcWNRejItWk5wN0x6NjBLVzRzVDRiWFhYVmp6c1FEUER2WWR2Uk5lTzJnOEpIeUR6SldYWGxZRHNLeVd5REEwUXdjTlV2aG5EQ1l3N1h3WDI4Rkxud2dQSGxkODFUM1gzYl95QzVzcXNaUWpmVzNIeHBuNGM?oc=5",
      "vremya": "2026-12-14T10:05Z"
+    }
+   ]
+  },
+  {
+   "tema": "Docentes en huelga toman en bicicleta las calles de Madrid tras dos meses sin negociación - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-14T11:05Z",
+   "poslednee": "2026-12-14T11:05Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Jc2ZxOVVPdGQ2QUFfa3g1d0NDTVk3SExob2c0aXQ5YW0wZ29xMFlvVHktd2ZSSmJGSkFtZDZucTFlR285cUNfSFRoZTF6a1QxUjFHNU1VY0c2cFpJQXNkV2lxSzRRcEFQQmh4X2tUUUdEbE9LZFNGZk1hUHpIb3M?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Docentes en huelga toman en bicicleta las calles de Madrid tras dos meses sin negociación - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Jc2ZxOVVPdGQ2QUFfa3g1d0NDTVk3SExob2c0aXQ5YW0wZ29xMFlvVHktd2ZSSmJGSkFtZDZucTFlR285cUNfSFRoZTF6a1QxUjFHNU1VY0c2cFpJQXNkV2lxSzRRcEFQQmh4X2tUUUdEbE9LZFNGZk1hUHpIb3M?oc=5",
+     "vremya": "2026-12-14T11:05Z"
+    }
+   ]
+  },
+  {
+   "tema": "La izquierda perdió votos obreros por no resolver vivienda y precariedad, no por el feminismo - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T11:05Z",
+   "poslednee": "2026-12-14T11:05Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SWWZMVUJDOVlxNnV1RjliN0FHWlNiVVowdVg0dExhVGdNcHJ0bEg2bnp5QXVudTBLWkNjOGttWGdsb3E1N3hicDNGajJHeGNEU2ItX3BMT0otNHdsczZwSzJ4NFdGcnJDVlJwVlBKZG1Wa0FJUmc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "La izquierda perdió votos obreros por no resolver vivienda y precariedad, no por el feminismo - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SWWZMVUJDOVlxNnV1RjliN0FHWlNiVVowdVg0dExhVGdNcHJ0bEg2bnp5QXVudTBLWkNjOGttWGdsb3E1N3hicDNGajJHeGNEU2ItX3BMT0otNHdsczZwSzJ4NFdGcnJDVlJwVlBKZG1Wa0FJUmc?oc=5",
+     "vremya": "2026-12-14T11:05Z"
+    }
+   ]
+  },
+  {
+   "tema": "Silvia Intxaurrondo, contra la Junta Electoral Central: \"Estos expedientes me preocupan tanto como una multa de aparcamiento\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-14T10:57Z",
+   "poslednee": "2026-12-14T10:57Z",
+   "ssylki": [
+    "https://www.20minutos.es/television/silvia-intxaurrondo-contra-junta-electoral-central-estos-expedientes-me-preocupan-tanto-como-una-multa-aparcamiento_7073065_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Silvia Intxaurrondo, contra la Junta Electoral Central: \"Estos expedientes me preocupan tanto como una multa de aparcamiento\"",
+     "ssylka": "https://www.20minutos.es/television/silvia-intxaurrondo-contra-junta-electoral-central-estos-expedientes-me-preocupan-tanto-como-una-multa-aparcamiento_7073065_0.html",
+     "vremya": "2026-12-14T10:57Z"
     }
    ]
   },
