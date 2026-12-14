@@ -1,47 +1,40 @@
 {
- "obnovleno": "2026-12-14T14:40Z",
+ "obnovleno": "2026-12-14T15:00Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 33 свежих",
+  "EFE: 4 подходящих из 32 свежих",
   "RTVE: 2 подходящих из 99 свежих",
-  "El País: 1 подходящих из 11 свежих",
-  "El Mundo: 2 подходящих из 7 свежих",
-  "20minutos: 3 подходящих из 26 свежих",
-  "Europa Press: 0 подходящих из 9 свежих",
+  "El País: 1 подходящих из 8 свежих",
+  "El Mundo: 2 подходящих из 6 свежих",
+  "20minutos: 1 подходящих из 24 свежих",
+  "Europa Press: 0 подходящих из 7 свежих",
   "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
   {
    "tema": "NetBox Labs recauda USD 85 millones en una ronda de financiación Serie C para ayudar a las empresas a gestionar redes sometidas a la presión de la IA, con inversiones de Lead Edge Capital y de un sólido grupo de inversores estratégicos - EFE Comunica",
-   "izdaniy": 7,
+   "izdaniy": 6,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El Mundo",
-    "El País",
     "Europa Press",
     "Expansión",
     "RTVE"
    ],
-   "pervoe": "2026-12-14T08:52Z",
+   "pervoe": "2026-12-14T09:31Z",
    "poslednee": "2026-12-14T13:03Z",
    "ssylki": [
-    "https://elpais.com/economia/2026-12-14/el-gobierno-en-funciones-aprobara-este-martes-la-subida-de-las-pensiones-de-2027.html",
     "https://www.elmundo.es/economia/2026/12/14/6b1fb4bee85ece134e8b4589.html",
     "https://www.expansion.com/economia/2026/12/14/gobierno-funciones-aprueba-manana-subida-pensiones-2027.html",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeTZDdE1Fa3hlQ01hY191TUpuaGppTnlVSFhPLUZQbWIzQmRUZG1RSlhjeXJhM21kZThyenhxRlZGOVRuYVlNRktVeGJsWVl1Njh2Z1BSQVE5dEFnclF4TE5DX2F2eVRTRmZoaHozNWt1QW5pLVVjaVBSVWhIc0lseENWNzFmWjhvVkRDU0ZCVFFkUWRtQ3c?oc=5",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcGZCQVF2VlFPUU9NR2NxVHpWZXFOclRTcjAxQlE3enZ4aFBNVkFBdFFaRi1sVWNtT0s5RlYwNVJTVEdPLXR4WmxiSzJDdGVfSlV6SmdTejZuSWp3WlhJel9wd0tjakxjRU13RkljeTd6TnZONHdfUUVGMGJUbDUzaThHWi1fWm16T1JpQklkbEtyWTJ6dUR4NA?oc=5",
     "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-aprobara-manana-subida-pensiones-2027-coincidiendo-dato-definitivo-ipc-20261214110254.html",
     "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-aprobara-manana-subida-las-pensiones-3-5-para-2027_7073049_0.html",
-    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbnZTbVpyallwV2hCMURkUk5vQnZoVHdJTUdjMV9NWXdqbjVwYjR4SmhXeExBNmtFMG9yaHdVYVgwbl9wU3dyYVpMc1dpTnFTZG5sWHFTb3NyVngzYnJZTzVMUUdyNzZQc2FINmdMQ2YxaEEzVE5hdmZYZDlEVjkySHRXam5HT2pPc1ZUcXdreU9UYm4xNTFjRnh2SHNHMkpJdjM4ZTVoRGJYc0JoeG9LYkNkLUxGcWktWXJjbk5PbGFsdXB5dDNrVlhibEVCZTN1SV83OWxB?oc=5"
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbnZTbVpyallwV2hCMURkUk5vQnZoVHdJTUdjMV9NWXdqbjVwYjR4SmhXeExBNmtFMG9yaHdVYVgwbl9wU3dyYVpMc1dpTnFTZG5sWHFTb3NyVngzYnJZTzVMUUdyNzZQc2FINmdMQ2YxaEEzVE5hdmZYZDlEVjkySHRXam5HT2pPc1ZUcXdreU9UYm4xNTFjRnh2SHNHMkpJdjM4ZTVoRGJYc0JoeG9LYkNkLUxGcWktWXJjbk5PbGFsdXB5dDNrVlhibEVCZTN1SV83OWxB?oc=5",
+    "https://news.google.com/rss/articles/CBMizAJBVV95cUxPVjBvQ2NGUUdxdXZKdmVITGNsUXhRT0N0aFY5NnVnVTBCNWhxNUwzNE90V2lucUx4SVRYcGE1SmpoaFhjcmhHWFRvejduOWlaZE5yQ3g0NnlUZG5EOGlIa1pJa2NQZjR3R21PTjB6RnRmTmxVc3phWElFbFpfOExQNFpKVHJQeTBMLWxGLUhEV3BiMVhpZ0VXcjQ0ekNQNnlGMHBWTkFIN2ltNi1kbWdYenlmTV96SmZNNDRYaUM5M1o4OVg5WjNLS2dRN05RZnVObWtxUndmRUUzZHE1bFdEWjJBSWQ1LUk3cHNfeExlYm9HcnNSMkNqdThGRGM3RWVjelNhdEtwbkFPMlZMdkVpSUNtdFFEcFUyb3EtTWFGZzdPNElkYV9IRjkwNkNqcnNsSURJbVRaMy1qejYyY1prNVBKQ2FSZ3otV2pwbw?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027",
-     "ssylka": "https://elpais.com/economia/2026-12-14/el-gobierno-en-funciones-aprobara-este-martes-la-subida-de-las-pensiones-de-2027.html",
-     "vremya": "2026-12-14T08:52Z"
-    },
     {
      "izd": "El Mundo",
      "zagolovok": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027: 775 euros más al año para los jubilados",
@@ -382,7 +375,7 @@
    ]
   },
   {
-   "tema": "Continúa a cuenta gotas la entrega de credenciales a los diputados electos tras el parón por los recursos de Vox - RTVE.es",
+   "tema": "Continúa a cuentagotas la entrega de credenciales a los diputados electos tras el parón por los recursos de Vox - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
@@ -390,12 +383,19 @@
    "pervoe": "2026-12-14T14:00Z",
    "poslednee": "2026-12-14T14:00Z",
    "ssylki": [
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMFlZZGZyRVlMd09xd0g3U0tyT0lzOURTTjVza2EzSFU1d2xjR094Z0E4UXdQYkZfWFhMaXBaTEtlUUVmekpRbHQwT050WGh1WmZaRTl1LWJ5bjI2TEE5S1NrbHFfdXZjWUJJRFRfNVFFS2RyaWR2dU5zOVpTUlQ1dUZ0a2RPYUpPa3FWbktjcHpkLXlmR3g1N1ROSTd0clhOYzJZMHBPeGNKblVJanNiazRmRmhmbGc3WHZ6Qg?oc=5",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMFlZZGZyRVlMd09xd0g3U0tyT0lzOURTTjVza2EzSFU1d2xjR094Z0E4UXdQYkZfWFhMaXBaTEtlUUVmekpRbHQwT050WGh1WmZaRTl1LWJ5bjI2TEE5S1NrbHFfdXZjWUJJRFRfNVFFS2RyaWR2dU5zOVpTUlQ1dUZ0a2RPYUpPa3FWbktjcHpkLXlmR3g1N1ROSTd0clhOYzJZMHBPeGNKblVJanNiazRmRmhmbGc3WHZ6Qg?oc=5"
    ],
    "zametki": [
     {
      "izd": "RTVE",
      "zagolovok": "Continúa a cuenta gotas la entrega de credenciales a los diputados electos tras el parón por los recursos de Vox - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMFlZZGZyRVlMd09xd0g3U0tyT0lzOURTTjVza2EzSFU1d2xjR094Z0E4UXdQYkZfWFhMaXBaTEtlUUVmekpRbHQwT050WGh1WmZaRTl1LWJ5bjI2TEE5S1NrbHFfdXZjWUJJRFRfNVFFS2RyaWR2dU5zOVpTUlQ1dUZ0a2RPYUpPa3FWbktjcHpkLXlmR3g1N1ROSTd0clhOYzJZMHBPeGNKblVJanNiazRmRmhmbGc3WHZ6Qg?oc=5",
+     "vremya": "2026-12-14T14:00Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Continúa a cuentagotas la entrega de credenciales a los diputados electos tras el parón por los recursos de Vox - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMFlZZGZyRVlMd09xd0g3U0tyT0lzOURTTjVza2EzSFU1d2xjR094Z0E4UXdQYkZfWFhMaXBaTEtlUUVmekpRbHQwT050WGh1WmZaRTl1LWJ5bjI2TEE5S1NrbHFfdXZjWUJJRFRfNVFFS2RyaWR2dU5zOVpTUlQ1dUZ0a2RPYUpPa3FWbktjcHpkLXlmR3g1N1ROSTd0clhOYzJZMHBPeGNKblVJanNiazRmRmhmbGc3WHZ6Qg?oc=5",
      "vremya": "2026-12-14T14:00Z"
     }
@@ -865,46 +865,6 @@
      "zagolovok": "Los desahucios bajan el 34 % en el tercer trimestre por la caída de impagos de alquiler - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWDZJanlGcmNiNHpsWnhkVm9fbWpYR2xNZnJqZm5DeWxYOE1teTI5VVJnQTdOZ3BfR0tBT01fWjJmOWE1WFBBS0lZN3p3LWI5SkR5Q2Q0VVFCaXFDOXRyV0p2UGN2UnJJNDdpb0Ywa1ZjcDVDWHhsM0ZXUzBIWTBHRTNHNEY4R2J0MXRxT29Ia0JsQ25NZUstdWxrTWM?oc=5",
      "vremya": "2026-12-14T09:31Z"
-    }
-   ]
-  },
-  {
-   "tema": "La paga extra de Navidad de los pensionistas: cuánto cobran y por qué llega en noviembre",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-14T08:57Z",
-   "poslednee": "2026-12-14T08:57Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2026/12/14/paga-extra-navidad-pensionistas-cuanto-cobran-llega-noviembre.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "La paga extra de Navidad de los pensionistas: cuánto cobran y por qué llega en noviembre",
-     "ssylka": "https://www.expansion.com/economia/2026/12/14/paga-extra-navidad-pensionistas-cuanto-cobran-llega-noviembre.html",
-     "vremya": "2026-12-14T08:57Z"
-    }
-   ]
-  },
-  {
-   "tema": "Varios diputados británicos instan al Gobierno a revisar la seguridad de Harry y Meghan",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-14T08:57Z",
-   "poslednee": "2026-12-14T08:57Z",
-   "ssylki": [
-    "https://www.20minutos.es/gente/varios-diputados-instan-gobierno-revisar-seguridad-harry-meghan-markle_7072999_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Varios diputados británicos instan al Gobierno a revisar la seguridad de Harry y Meghan",
-     "ssylka": "https://www.20minutos.es/gente/varios-diputados-instan-gobierno-revisar-seguridad-harry-meghan-markle_7072999_0.html",
-     "vremya": "2026-12-14T08:57Z"
     }
    ]
   }
