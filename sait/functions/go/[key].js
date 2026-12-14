@@ -29,6 +29,7 @@ const SERVICES = {
   strahovka: 'https://kalmykovgroup.com/strahovka/',
   amazon: 'https://www.amazon.es/shop/kalmykov.rieltor.valencia',
   amazones: 'https://www.amazon.es/?tag=kalmykovgroup-21',          // 10.12.2026: просто Amazon Испании (плашка на главной, Евгений)
+  amazon: 'https://www.amazon.es/?tag=kalmykovgroup-21',            // 14.12.2026: короткая для родных и знакомых (Евгений), то же что amazones
   amazonofertas: 'https://www.amazon.es/deals?tag=kalmykovgroup-21', // 10.12.2026: скидки дня на Amazon   // 06.12.2026: витрина Amazon Influencer
   v16: 'https://www.amazon.es/s?k=baliza+v16+homologada+dgt&tag=kalmykovgroup-21', // 08.12.2026: балисы V16 под роликами про маячок (Евгений)
   yuristy: 'https://kalmykovgroup.com/yuristy/',   // 26.11.2026: юристы-партнёры (Алина, ProSpain)
