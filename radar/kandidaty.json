@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-14T13:19Z",
+ "obnovleno": "2026-12-14T13:39Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 29 свежих",
-  "RTVE: 5 подходящих из 100 свежих",
-  "El País: 4 подходящих из 21 свежих",
-  "El Mundo: 2 подходящих из 10 свежих",
-  "20minutos: 3 подходящих из 34 свежих",
+  "EFE: 3 подходящих из 32 свежих",
+  "RTVE: 4 подходящих из 100 свежих",
+  "El País: 4 подходящих из 22 свежих",
+  "El Mundo: 2 подходящих из 8 свежих",
+  "20minutos: 4 подходящих из 37 свежих",
   "Europa Press: 0 подходящих из 4 свежих",
-  "Expansión: 2 подходящих из 3 свежих"
+  "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
   {
@@ -93,7 +93,7 @@
    ]
   },
   {
-   "tema": "Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo",
+   "tema": "Feijóo pide al Gobierno en funciones abstenerse de compromisos de gasto e indultos - RTVE Stories",
    "izdaniy": 3,
    "izdaniya": [
     "El Mundo",
@@ -101,7 +101,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-14T09:04Z",
-   "poslednee": "2026-12-14T13:07Z",
+   "poslednee": "2026-12-14T13:08Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-gobierno-garantiza-traspaso-poderes-ejemplar-acusa-feijoo-saltarse-ley-pedir-documentacion-20261214100430.html",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SVDY1Rm1FelNwYW03a1BKcWxPd2pvblBkRUNNNTdaSHNIdDRGS1lTaGpjNHluTmlaVURJNUhyLUFxUEtXT1ZPcEFPTzA1Zkg3WGRuMktNN0tBQ2NFYnl3NWVkZjNJMkVRaXQ2RGxtSzVqY25uTFFQTnlvd2dKQ2c?oc=5",
@@ -109,7 +109,8 @@
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tcW1SalI4YkxhVzQ4SEZjZ1BkZnJmR1hxcGxGdFR4MmJQQThvdjJlb1hnaFhROXNpa2xhV0lDS0w0clJZQk5maWRlQ0d1QW0xb24xZl9MdUJtTDBfQVY5bEprak9CTERrZ2V0dWRaT1RLTERUWWtCWE15aDhiVVE?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BaVdRZW5wYmFYTmYyVnNHVndId243SjBkdDI5cjVnaVQ5Yk5LREVXUVlHeUVZQ0QzekRybU5EdEllcHVEeE52ejZkaGZjSG5sODdaZndrQkxSOWdRbTd1TThoN3U2MW9WaC1XV25OaWlsZjM4OFFUMzhEV0U0OUE?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YTFhaRVZ6Q0JjMzJXTHBOZ0JPWEgzY0xsQjg0aVRWcF9ZR0d3azNLaERkTHRhVFBjMEMza2tyU20wWThZMmx2VDJzaTdRbEh2TzlHX0hWc3ozbVZZbElRczRCcHBESUVCU0MzMVR0a2xzUng2WHl6Y0dDMXNiTnc?oc=5",
-    "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html"
+    "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ST0R1U0d1bzdRb3J0RkNjVUVwamxXQVAwYmwxR3l1bFd5bFQtRFFHdm1oV0NMRUFZejZWRTQxWjBEVFc0ckJQR1ZDMmRKOG1lUE1SN29XU0l5TGl5ckh5WlRkZWVMQ0h3Z3Q3Y25mWkoxTDFxQ3FMVkJ5TndLNVk?oc=5"
    ],
    "zametki": [
     {
@@ -153,6 +154,12 @@
      "zagolovok": "Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo",
      "ssylka": "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html",
      "vremya": "2026-12-14T13:07Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Feijóo pide al Gobierno en funciones abstenerse de compromisos de gasto e indultos - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ST0R1U0d1bzdRb3J0RkNjVUVwamxXQVAwYmwxR3l1bFd5bFQtRFFHdm1oV0NMRUFZejZWRTQxWjBEVFc0ckJQR1ZDMmRKOG1lUE1SN29XU0l5TGl5ckh5WlRkZWVMQ0h3Z3Q3Y25mWkoxTDFxQ3FMVkJ5TndLNVk?oc=5",
+     "vremya": "2026-12-14T13:08Z"
     }
    ]
   },
@@ -384,6 +391,26 @@
      "zagolovok": "Los migrantes venezolanos ponen en pie emprendimientos en Colombia con ayuda española - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONlB2em53d2w3eWluN2t2X0NSZmVsS3Fyd1BweGxuWWJaenhNYVFJd0ppRXVKX3ZBQlRUUTZPLUR6T014d1ZPSEZSbUd5VEsyLXVJd2hDbndzUmFDT19oV1hyOS14TFBsQmtoNnFEeFdLVEN4RGVIbXhlcHRfQlJZZ0JzaXh4VDhUV2gySUtVZTFtdC1GbGJUOTRSOA?oc=5",
      "vremya": "2026-12-14T13:06Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los médicos alertan de los síntomas de la Covid a tener en cuenta este diciembre",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-14T12:35Z",
+   "poslednee": "2026-12-14T12:35Z",
+   "ssylki": [
+    "https://www.20minutos.es/salud/sintomas-covid-diciembre-2026-alertan-enfermedad_7071772_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Los médicos alertan de los síntomas de la Covid a tener en cuenta este diciembre",
+     "ssylka": "https://www.20minutos.es/salud/sintomas-covid-diciembre-2026-alertan-enfermedad_7071772_0.html",
+     "vremya": "2026-12-14T12:35Z"
     }
    ]
   },
