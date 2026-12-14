@@ -58,7 +58,7 @@ export async function onRequestGet({ env, request }) {
   // 14.12.2026: проверка правки старых постов — /tg/news-sync?check=edits (что не удалось поправить)
   if (request && new URL(request.url).searchParams.get('check') === 'edits' && env.BOT_KV) {
     const bad = []; let ok = 0;
-    for (const k of (await env.BOT_KV.list({ prefix: 'edit:v1:' })).keys) { const v = await env.BOT_KV.get(k.name); if (v === 'ok' || k.name === 'edit:v1:fin') ok++; else bad.push(k.name.slice(8) + ' → ' + v); }
+    for (const k of (await env.BOT_KV.list({ prefix: 'edit:v1:' })).keys) { const v = await env.BOT_KV.get(k.name); if (v === 'ok' || /edit:v1:fin/.test(k.name)) ok++; else bad.push(k.name.slice(8) + ' → ' + v); }
     return new Response(JSON.stringify({ ok, bad }), { headers: { 'content-type': 'application/json; charset=utf-8' } });
   }
   if (!env.TG_TOKEN || !env.NEWS_CHANNEL || !env.BOT_KV) return new Response('нет настроек', { status: 200 });
@@ -106,20 +106,23 @@ export async function onRequestGet({ env, request }) {
   // 14.12.2026 (Евгений «да»): старые посты канала — поправить концовку на месте (editMessageText), без удаления и перевыкладки.
   // «Подробно, что делать и источники — на сайте» → «Читать полностью на сайте», под новостями о смерти и трагедиях — без рекламы. По 8 за проход
   const editLog = [];
-  if (!(await env.BOT_KV.get('edit:v1:fin'))) {
+  // 14.12.2026 (2): Telegram ограничивает частоту правок — «Too Many Requests». Повторяем такие, по 3 за проход с паузой, флаг fin ставим только когда все ok
+  if (!(await env.BOT_KV.get('edit:v1:fin2'))) {
     const bySlug = {}; for (const x of Object.values(data)) bySlug[x.slug] = x;
     let n = 0, left = 0;
     for (const k of (await env.BOT_KV.list({ prefix: 'msg:' })).keys) {
-      const sl = k.name.slice(4); if (await env.BOT_KV.get('edit:v1:' + sl)) continue;
+      const sl = k.name.slice(4); const prev = await env.BOT_KV.get('edit:v1:' + sl); if (prev && !/Too Many/.test(prev)) continue;
       const it = bySlug[sl]; if (!it) { await env.BOT_KV.put('edit:v1:' + sl, 'nodata', { expirationTtl: 90 * 86400 }); continue; }
-      if (n >= 8) { left++; continue; }
+      if (n >= 3) { left++; continue; }
+      if (n) await new Promise(r => setTimeout(r, 4000));
       const mid = Number(await env.BOT_KV.get(k.name));
       const html = await buildHtml(env, data, it);
       const r = await (await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/editMessageText`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: env.NEWS_CHANNEL, message_id: mid, rich_message: { html } }) })).json();
       await env.BOT_KV.put('edit:v1:' + sl, r.ok ? 'ok' : String(r.description || 'err'), { expirationTtl: 90 * 86400 });
       editLog.push(sl + ': ' + (r.ok ? 'ok' : r.description)); n++;
+      if (!r.ok && /Too Many/.test(r.description || '')) break;
     }
-    if (!left && !n) await env.BOT_KV.put('edit:v1:fin', '1');
+    if (!left && !n) await env.BOT_KV.put('edit:v1:fin2', '1');
   }
   const items = Object.values(data)
     .filter(it => redo.includes(it.slug) || (it.published && now - Date.parse(it.published) < 20 * 3600e3 && Date.parse(it.published) <= now))
