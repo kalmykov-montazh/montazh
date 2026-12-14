@@ -69,6 +69,11 @@ export async function onRequestGet({ env }) {
     await env.BOT_KV.put('rich:v5', '1');
     for (const k of (await env.BOT_KV.list({ prefix: 'msg:' })).keys) redo.push(k.name.slice(4));
   }
+  // 14.12.2026 (Евгений «да»): перевыложить новость о Марагале без «что делать» и без рекламы — один раз
+  if (!(await env.BOT_KV.get('fix:maragal'))) {
+    await env.BOT_KV.put('fix:maragal', '1');
+    redo.push('2026-12-14-umer-paskual-maragal-mer-barselony-vremen-olimpiady-1992-god');
+  }
   if (redo.length) {
     await env.BOT_KV.delete('redo');
     for (const sl of redo) {
