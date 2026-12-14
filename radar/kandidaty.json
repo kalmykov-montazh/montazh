@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-14T12:39Z",
+ "obnovleno": "2026-12-14T12:59Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 26 свежих",
-  "RTVE: 4 подходящих из 100 свежих",
-  "El País: 6 подходящих из 21 свежих",
-  "El Mundo: 1 подходящих из 7 свежих",
-  "20minutos: 4 подходящих из 33 свежих",
-  "Europa Press: 0 подходящих из 3 свежих",
+  "EFE: 3 подходящих из 23 свежих",
+  "RTVE: 5 подходящих из 100 свежих",
+  "El País: 5 подходящих из 20 свежих",
+  "El Mundo: 1 подходящих из 8 свежих",
+  "20minutos: 3 подходящих из 35 свежих",
+  "Europa Press: 0 подходящих из 4 свежих",
   "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
@@ -189,6 +189,55 @@
    ]
   },
   {
+   "tema": "Sánchez muestra a Feijóo la sala del Consejo de Ministros en Moncloa - RTVE Stories",
+   "izdaniy": 2,
+   "izdaniya": [
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T09:04Z",
+   "poslednee": "2026-12-14T12:32Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-gobierno-garantiza-traspaso-poderes-ejemplar-acusa-feijoo-saltarse-ley-pedir-documentacion-20261214100430.html",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SVDY1Rm1FelNwYW03a1BKcWxPd2pvblBkRUNNNTdaSHNIdDRGS1lTaGpjNHluTmlaVURJNUhyLUFxUEtXT1ZPcEFPTzA1Zkg3WGRuMktNN0tBQ2NFYnl3NWVkZjNJMkVRaXQ2RGxtSzVqY25uTFFQTnlvd2dKQ2c?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rSXVEcWNRejItWk5wN0x6NjBLVzRzVDRiWFhYVmp6c1FEUER2WWR2Uk5lTzJnOEpIeUR6SldYWGxZRHNLeVd5REEwUXdjTlV2aG5EQ1l3N1h3WDI4Rkxud2dQSGxkODFUM1gzYl95QzVzcXNaUWpmVzNIeHBuNGM?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tcW1SalI4YkxhVzQ4SEZjZ1BkZnJmR1hxcGxGdFR4MmJQQThvdjJlb1hnaFhROXNpa2xhV0lDS0w0clJZQk5maWRlQ0d1QW0xb24xZl9MdUJtTDBfQVY5bEprak9CTERrZ2V0dWRaT1RLTERUWWtCWE15aDhiVVE?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YTFhaRVZ6Q0JjMzJXTHBOZ0JPWEgzY0xsQjg0aVRWcF9ZR0d3azNLaERkTHRhVFBjMEMza2tyU20wWThZMmx2VDJzaTdRbEh2TzlHX0hWc3ozbVZZbElRczRCcHBESUVCU0MzMVR0a2xzUng2WHl6Y0dDMXNiTnc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno garantiza un traspaso de poderes \"ejemplar\" y acusa a Feijóo de \"saltarse la ley\" al pedir documentación",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-garantiza-traspaso-poderes-ejemplar-acusa-feijoo-saltarse-ley-pedir-documentacion-20261214100430.html",
+     "vremya": "2026-12-14T09:04Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Sánchez y Feijóo inician en Moncloa el traspaso de poderes tras las elecciones - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SVDY1Rm1FelNwYW03a1BKcWxPd2pvblBkRUNNNTdaSHNIdDRGS1lTaGpjNHluTmlaVURJNUhyLUFxUEtXT1ZPcEFPTzA1Zkg3WGRuMktNN0tBQ2NFYnl3NWVkZjNJMkVRaXQ2RGxtSzVqY25uTFFQTnlvd2dKQ2c?oc=5",
+     "vremya": "2026-12-14T09:43Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "⭕ Armengol: \"Va a ser un gobierno de retrocesos\". - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rSXVEcWNRejItWk5wN0x6NjBLVzRzVDRiWFhYVmp6c1FEUER2WWR2Uk5lTzJnOEpIeUR6SldYWGxZRHNLeVd5REEwUXdjTlV2aG5EQ1l3N1h3WDI4Rkxud2dQSGxkODFUM1gzYl95QzVzcXNaUWpmVzNIeHBuNGM?oc=5",
+     "vremya": "2026-12-14T10:05Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🟠 En libertad con cargos los dos profesores detenidos por pedir a Ayuso que negocie con los docentes en huelga que reclaman mejoras en la educación pública. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tcW1SalI4YkxhVzQ4SEZjZ1BkZnJmR1hxcGxGdFR4MmJQQThvdjJlb1hnaFhROXNpa2xhV0lDS0w0clJZQk5maWRlQ0d1QW0xb24xZl9MdUJtTDBfQVY5bEprak9CTERrZ2V0dWRaT1RLTERUWWtCWE15aDhiVVE?oc=5",
+     "vremya": "2026-12-14T11:53Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Sánchez muestra a Feijóo la sala del Consejo de Ministros en Moncloa - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YTFhaRVZ6Q0JjMzJXTHBOZ0JPWEgzY0xsQjg0aVRWcF9ZR0d3azNLaERkTHRhVFBjMEMza2tyU20wWThZMmx2VDJzaTdRbEh2TzlHX0hWc3ozbVZZbElRczRCcHBESUVCU0MzMVR0a2xzUng2WHl6Y0dDMXNiTnc?oc=5",
+     "vremya": "2026-12-14T12:32Z"
+    }
+   ]
+  },
+  {
    "tema": "Silvia Intxaurrondo reacciona al segundo expediente de la Junta Electoral Central: “Me preocupan tanto como una multa de aparcamiento”",
    "izdaniy": 2,
    "izdaniya": [
@@ -252,44 +301,36 @@
    ]
   },
   {
-   "tema": "🟠 En libertad con cargos los dos profesores detenidos por pedir a Ayuso que negocie con los docentes en huelga que reclaman mejoras en la educación pública. - RTVE Stories",
-   "izdaniy": 2,
+   "tema": "Detenidos dos excargos del gobierno socialista de Aragón por la trama de las renovables - EFE - Agencia de noticias",
+   "izdaniy": 1,
    "izdaniya": [
-    "Europa Press",
-    "RTVE"
+    "EFE"
    ],
-   "pervoe": "2026-12-14T09:04Z",
-   "poslednee": "2026-12-14T11:53Z",
+   "pervoe": "2026-12-14T07:03Z",
+   "poslednee": "2026-12-14T12:44Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-gobierno-garantiza-traspaso-poderes-ejemplar-acusa-feijoo-saltarse-ley-pedir-documentacion-20261214100430.html",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SVDY1Rm1FelNwYW03a1BKcWxPd2pvblBkRUNNNTdaSHNIdDRGS1lTaGpjNHluTmlaVURJNUhyLUFxUEtXT1ZPcEFPTzA1Zkg3WGRuMktNN0tBQ2NFYnl3NWVkZjNJMkVRaXQ2RGxtSzVqY25uTFFQTnlvd2dKQ2c?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rSXVEcWNRejItWk5wN0x6NjBLVzRzVDRiWFhYVmp6c1FEUER2WWR2Uk5lTzJnOEpIeUR6SldYWGxZRHNLeVd5REEwUXdjTlV2aG5EQ1l3N1h3WDI4Rkxud2dQSGxkODFUM1gzYl95QzVzcXNaUWpmVzNIeHBuNGM?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tcW1SalI4YkxhVzQ4SEZjZ1BkZnJmR1hxcGxGdFR4MmJQQThvdjJlb1hnaFhROXNpa2xhV0lDS0w0clJZQk5maWRlQ0d1QW0xb24xZl9MdUJtTDBfQVY5bEprak9CTERrZ2V0dWRaT1RLTERUWWtCWE15aDhiVVE?oc=5"
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE12NWhVOUxSWGo1bW9Nc3ZHQkt4ek5kQUdsTk5mWWR0Uk1VVTdoX01rQzE2SmFsXzdDcTNGMnRNSHRqNE9tdTlkM1MzVm5nMWMwLWx2Ym9YaV80UkNGVnN2LVdlX0JRR3c3ZnduNS12Tlo3MUdpTlZObmppMU9ScU0?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE53U0VCUExnY2V6LXJZSEdLWE96S3lwM3Mxb3F4VXhBcXVLMDVBcjdqdXRZNXFsOW94MUJNeEd3M1UwUVNqeHBpV2stYkdIeFpJRmhCbGNzUWhOdmdSM1RQR19vRlk4RnRuQlVEWTVPSzBPY1Jv?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdms1R2FlWmRmUHdGc3ZNbExIcmtPYnFmMkNBNzJuN3N1akN3WWo0aFl2YlNTR3dWVGQxa2pqSkRRUnVFVVdlRWJBX09MMGo3MG9JUGRFVGlOZy1TQ0dzS1VwU1Niek80ZXJ0dkRHT0l5SWZOcWdKek43bkVZQ2ZudWM0aTdIWFE?oc=5"
    ],
    "zametki": [
     {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno garantiza un traspaso de poderes \"ejemplar\" y acusa a Feijóo de \"saltarse la ley\" al pedir documentación",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-garantiza-traspaso-poderes-ejemplar-acusa-feijoo-saltarse-ley-pedir-documentacion-20261214100430.html",
-     "vremya": "2026-12-14T09:04Z"
+     "izd": "EFE",
+     "zagolovok": "Sánchez y Feijóo encaran su cita enfrentados por qué debe hacer el Gobierno en funciones - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12NWhVOUxSWGo1bW9Nc3ZHQkt4ek5kQUdsTk5mWWR0Uk1VVTdoX01rQzE2SmFsXzdDcTNGMnRNSHRqNE9tdTlkM1MzVm5nMWMwLWx2Ym9YaV80UkNGVnN2LVdlX0JRR3c3ZnduNS12Tlo3MUdpTlZObmppMU9ScU0?oc=5",
+     "vremya": "2026-12-14T07:03Z"
     },
     {
-     "izd": "RTVE",
-     "zagolovok": "Sánchez y Feijóo inician en Moncloa el traspaso de poderes tras las elecciones - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SVDY1Rm1FelNwYW03a1BKcWxPd2pvblBkRUNNNTdaSHNIdDRGS1lTaGpjNHluTmlaVURJNUhyLUFxUEtXT1ZPcEFPTzA1Zkg3WGRuMktNN0tBQ2NFYnl3NWVkZjNJMkVRaXQ2RGxtSzVqY25uTFFQTnlvd2dKQ2c?oc=5",
-     "vremya": "2026-12-14T09:43Z"
+     "izd": "EFE",
+     "zagolovok": "Kallas cree que el nuevo Gobierno israelí es una oportunidad para un cambio en la región - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53U0VCUExnY2V6LXJZSEdLWE96S3lwM3Mxb3F4VXhBcXVLMDVBcjdqdXRZNXFsOW94MUJNeEd3M1UwUVNqeHBpV2stYkdIeFpJRmhCbGNzUWhOdmdSM1RQR19vRlk4RnRuQlVEWTVPSzBPY1Jv?oc=5",
+     "vremya": "2026-12-14T09:08Z"
     },
     {
-     "izd": "RTVE",
-     "zagolovok": "⭕ Armengol: \"Va a ser un gobierno de retrocesos\". - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rSXVEcWNRejItWk5wN0x6NjBLVzRzVDRiWFhYVmp6c1FEUER2WWR2Uk5lTzJnOEpIeUR6SldYWGxZRHNLeVd5REEwUXdjTlV2aG5EQ1l3N1h3WDI4Rkxud2dQSGxkODFUM1gzYl95QzVzcXNaUWpmVzNIeHBuNGM?oc=5",
-     "vremya": "2026-12-14T10:05Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "🟠 En libertad con cargos los dos profesores detenidos por pedir a Ayuso que negocie con los docentes en huelga que reclaman mejoras en la educación pública. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tcW1SalI4YkxhVzQ4SEZjZ1BkZnJmR1hxcGxGdFR4MmJQQThvdjJlb1hnaFhROXNpa2xhV0lDS0w0clJZQk5maWRlQ0d1QW0xb24xZl9MdUJtTDBfQVY5bEprak9CTERrZ2V0dWRaT1RLTERUWWtCWE15aDhiVVE?oc=5",
-     "vremya": "2026-12-14T11:53Z"
+     "izd": "EFE",
+     "zagolovok": "Detenidos dos excargos del gobierno socialista de Aragón por la trama de las renovables - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdms1R2FlWmRmUHdGc3ZNbExIcmtPYnFmMkNBNzJuN3N1akN3WWo0aFl2YlNTR3dWVGQxa2pqSkRRUnVFVVdlRWJBX09MMGo3MG9JUGRFVGlOZy1TQ0dzS1VwU1Niek80ZXJ0dkRHT0l5SWZOcWdKek43bkVZQ2ZudWM0aTdIWFE?oc=5",
+     "vremya": "2026-12-14T12:44Z"
     }
    ]
   },
@@ -610,33 +651,6 @@
      "zagolovok": "Los desahucios bajan el 34 % en el tercer trimestre por la caída de impagos de alquiler - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWDZJanlGcmNiNHpsWnhkVm9fbWpYR2xNZnJqZm5DeWxYOE1teTI5VVJnQTdOZ3BfR0tBT01fWjJmOWE1WFBBS0lZN3p3LWI5SkR5Q2Q0VVFCaXFDOXRyV0p2UGN2UnJJNDdpb0Ywa1ZjcDVDWHhsM0ZXUzBIWTBHRTNHNEY4R2J0MXRxT29Ia0JsQ25NZUstdWxrTWM?oc=5",
      "vremya": "2026-12-14T09:31Z"
-    }
-   ]
-  },
-  {
-   "tema": "Kallas cree que el nuevo Gobierno israelí es una oportunidad para un cambio en la región - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-14T07:03Z",
-   "poslednee": "2026-12-14T09:08Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE12NWhVOUxSWGo1bW9Nc3ZHQkt4ek5kQUdsTk5mWWR0Uk1VVTdoX01rQzE2SmFsXzdDcTNGMnRNSHRqNE9tdTlkM1MzVm5nMWMwLWx2Ym9YaV80UkNGVnN2LVdlX0JRR3c3ZnduNS12Tlo3MUdpTlZObmppMU9ScU0?oc=5",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE53U0VCUExnY2V6LXJZSEdLWE96S3lwM3Mxb3F4VXhBcXVLMDVBcjdqdXRZNXFsOW94MUJNeEd3M1UwUVNqeHBpV2stYkdIeFpJRmhCbGNzUWhOdmdSM1RQR19vRlk4RnRuQlVEWTVPSzBPY1Jv?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Sánchez y Feijóo encaran su cita enfrentados por qué debe hacer el Gobierno en funciones - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12NWhVOUxSWGo1bW9Nc3ZHQkt4ek5kQUdsTk5mWWR0Uk1VVTdoX01rQzE2SmFsXzdDcTNGMnRNSHRqNE9tdTlkM1MzVm5nMWMwLWx2Ym9YaV80UkNGVnN2LVdlX0JRR3c3ZnduNS12Tlo3MUdpTlZObmppMU9ScU0?oc=5",
-     "vremya": "2026-12-14T07:03Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Kallas cree que el nuevo Gobierno israelí es una oportunidad para un cambio en la región - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53U0VCUExnY2V6LXJZSEdLWE96S3lwM3Mxb3F4VXhBcXVLMDVBcjdqdXRZNXFsOW94MUJNeEd3M1UwUVNqeHBpV2stYkdIeFpJRmhCbGNzUWhOdmdSM1RQR19vRlk4RnRuQlVEWTVPSzBPY1Jv?oc=5",
-     "vremya": "2026-12-14T09:08Z"
     }
    ]
   },
