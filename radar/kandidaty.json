@@ -1,76 +1,18 @@
 {
- "obnovleno": "2026-12-14T16:02Z",
+ "obnovleno": "2026-12-14T16:22Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 25 свежих",
+  "EFE: 4 подходящих из 28 свежих",
   "RTVE: 1 подходящих из 100 свежих",
-  "El País: 0 подходящих из 12 свежих",
-  "El Mundo: 2 подходящих из 6 свежих",
-  "20minutos: 0 подходящих из 25 свежих",
+  "El País: 0 подходящих из 13 свежих",
+  "El Mundo: 2 подходящих из 7 свежих",
+  "20minutos: 0 подходящих из 23 свежих",
   "Europa Press: 0 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "El Gobierno canario desactiva la emergencia sanitaria en El Hierro por la presión migratoria - EFE - Agencia de noticias",
-   "izdaniy": 4,
-   "izdaniya": [
-    "EFE",
-    "El Mundo",
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T10:06Z",
-   "poslednee": "2026-12-14T13:46Z",
-   "ssylki": [
-    "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOalhRMEh0WGhsRVRJN3M3M0E5b0VOZzBScGJMLS0zRkV5bUYzV3lwNE1FYkdjbHZzOG5jVWxxVTRidWxGWEEzbDJZWHd6WGJBRUFnWTJFU1o0cEhwel9WcWgtaW94cEhlemRhR0FKc1FzS0ZqNkQwRVR6eGd2S0kta1lWNEk1M2pB?oc=5",
-    "https://www.elmundo.es/internacional/2026/12/14/6b1fcba7fc6c8359078b4570.html",
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOUEyY1pyRTlSUmlhMHMwTHhESHVIM2hyZGxocllsay1WMC1jREV0THdWZzlWUkZoaVdBSGdKM0U5SUR4VlFkakduZTM0R0tUQ2RVYm9vdVNWRklwUElLWGNkUVRMOUpGMk1wY0w2em9ud0Z6UDdwRkFrVkRxRW43dXduSG91Zl9femlvWW01eURVeTVMQ0tlWlExRk12akppd052X3Y5bmM0Z0hBa3dKd1BnT09UazJVQ3RoYXV2S2M1eXdvMVZ0Wm9n?oc=5",
-    "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3BLa0RPSmFSbkoxMnd2NnVud1hSSVZnNUZSTDdhWjBBZEdaTzNOZlhfVF81WUhEbGQtdFdzM19taUhuWjItLWVqSlZIdkFmVzE0OTcwMVpZSVcwWU9fYUF1LWlVZk9LM2FxZG5vdEFXYWVVT3J0aGpxekxsM2UtZ0RrblZ0bTlVTUhraDNGM1FWVkdYbUZrcHlaNHp2cW1KeXpfRGl0dGhmSGZXcExTWWY3YWo0T09hUGZjVHpmMzUycFFXdFlkRg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El nuevo Gobierno de Israel aprueba la comisión de investigación sobre el ataque de Hamás que impidió Netanyahu",
-     "ssylka": "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
-     "vremya": "2026-12-14T10:06Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno israelí aprueba por unanimidad crear la comisión de investigación del 7 octubre - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOalhRMEh0WGhsRVRJN3M3M0E5b0VOZzBScGJMLS0zRkV5bUYzV3lwNE1FYkdjbHZzOG5jVWxxVTRidWxGWEEzbDJZWHd6WGJBRUFnWTJFU1o0cEhwel9WcWgtaW94cEhlemRhR0FKc1FzS0ZqNkQwRVR6eGd2S0kta1lWNEk1M2pB?oc=5",
-     "vremya": "2026-12-14T10:13Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El gobierno israelí  aprueba por unanimidad la creación de la comisión estatal de investigación del ataque del 7-0",
-     "ssylka": "https://www.elmundo.es/internacional/2026/12/14/6b1fcba7fc6c8359078b4570.html",
-     "vremya": "2026-12-14T11:10Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno de Eisenkot aprueba la investigación estatal del 7-O que Netanyahu bloqueó durante tres años - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOUEyY1pyRTlSUmlhMHMwTHhESHVIM2hyZGxocllsay1WMC1jREV0THdWZzlWUkZoaVdBSGdKM0U5SUR4VlFkakduZTM0R0tUQ2RVYm9vdVNWRklwUElLWGNkUVRMOUpGMk1wY0w2em9ud0Z6UDdwRkFrVkRxRW43dXduSG91Zl9femlvWW01eURVeTVMQ0tlWlExRk12akppd052X3Y5bmM0Z0hBa3dKd1BnT09UazJVQ3RoYXV2S2M1eXdvMVZ0Wm9n?oc=5",
-     "vremya": "2026-12-14T11:23Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El nuevo Gobierno de Israel aprueba la comisión de investigación que impidió Netanyahu sobre el ataque de Hamás",
-     "ssylka": "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
-     "vremya": "2026-12-14T11:41Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno canario desactiva la emergencia sanitaria en El Hierro por la presión migratoria - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3BLa0RPSmFSbkoxMnd2NnVud1hSSVZnNUZSTDdhWjBBZEdaTzNOZlhfVF81WUhEbGQtdFdzM19taUhuWjItLWVqSlZIdkFmVzE0OTcwMVpZSVcwWU9fYUF1LWlVZk9LM2FxZG5vdEFXYWVVT3J0aGpxekxsM2UtZ0RrblZ0bTlVTUhraDNGM1FWVkdYbUZrcHlaNHp2cW1KeXpfRGl0dGhmSGZXcExTWWY3YWo0T09hUGZjVHpmMzUycFFXdFlkRg?oc=5",
-     "vremya": "2026-12-14T13:46Z"
-    }
-   ]
-  },
-  {
-   "tema": "Detenidos dos excargos del gobierno socialista de Aragón por la trama de las renovables - EFE - Agencia de noticias",
+   "tema": "Vox aclara que va al traspaso de poderes pero sin comprometer su presencia en el Gobierno - EFE - Agencia de noticias",
    "izdaniy": 3,
    "izdaniya": [
     "EFE",
@@ -78,12 +20,14 @@
     "El País"
    ],
    "pervoe": "2026-12-14T11:34Z",
-   "poslednee": "2026-12-14T12:44Z",
+   "poslednee": "2026-12-14T15:32Z",
    "ssylki": [
     "https://www.elmundo.es/aragon/2026/12/14/6b1fc974fdddffdf568b4599.html",
     "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html",
     "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdms1R2FlWmRmUHdGc3ZNbExIcmtPYnFmMkNBNzJuN3N1akN3WWo0aFl2YlNTR3dWVGQxa2pqSkRRUnVFVVdlRWJBX09MMGo3MG9JUGRFVGlOZy1TQ0dzS1VwU1Niek80ZXJ0dkRHT0l5SWZOcWdKek43bkVZQ2ZudWM0aTdIWFE?oc=5"
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdms1R2FlWmRmUHdGc3ZNbExIcmtPYnFmMkNBNzJuN3N1akN3WWo0aFl2YlNTR3dWVGQxa2pqSkRRUnVFVVdlRWJBX09MMGo3MG9JUGRFVGlOZy1TQ0dzS1VwU1Niek80ZXJ0dkRHT0l5SWZOcWdKek43bkVZQ2ZudWM0aTdIWFE?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3BLa0RPSmFSbkoxMnd2NnVud1hSSVZnNUZSTDdhWjBBZEdaTzNOZlhfVF81WUhEbGQtdFdzM19taUhuWjItLWVqSlZIdkFmVzE0OTcwMVpZSVcwWU9fYUF1LWlVZk9LM2FxZG5vdEFXYWVVT3J0aGpxekxsM2UtZ0RrblZ0bTlVTUhraDNGM1FWVkdYbUZrcHlaNHp2cW1KeXpfRGl0dGhmSGZXcExTWWY3YWo0T09hUGZjVHpmMzUycFFXdFlkRg?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DTHRWYWJSMWNZTWQ2cHlBTEpLb21WVnd2QnJaR1hQU2hBVlJrbl93LW81VS1RWHM1dHpPYnpIWFF3bWljX1JxaTlwUU5XNFNGTktEX0FieEpkb1VYVnAxejhzcVNHS3BRWFE?oc=5"
    ],
    "zametki": [
     {
@@ -109,42 +53,54 @@
      "zagolovok": "Detenidos dos excargos del gobierno socialista de Aragón por la trama de las renovables - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdms1R2FlWmRmUHdGc3ZNbExIcmtPYnFmMkNBNzJuN3N1akN3WWo0aFl2YlNTR3dWVGQxa2pqSkRRUnVFVVdlRWJBX09MMGo3MG9JUGRFVGlOZy1TQ0dzS1VwU1Niek80ZXJ0dkRHT0l5SWZOcWdKek43bkVZQ2ZudWM0aTdIWFE?oc=5",
      "vremya": "2026-12-14T12:44Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno canario desactiva la emergencia sanitaria en El Hierro por la presión migratoria - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3BLa0RPSmFSbkoxMnd2NnVud1hSSVZnNUZSTDdhWjBBZEdaTzNOZlhfVF81WUhEbGQtdFdzM19taUhuWjItLWVqSlZIdkFmVzE0OTcwMVpZSVcwWU9fYUF1LWlVZk9LM2FxZG5vdEFXYWVVT3J0aGpxekxsM2UtZ0RrblZ0bTlVTUhraDNGM1FWVkdYbUZrcHlaNHp2cW1KeXpfRGl0dGhmSGZXcExTWWY3YWo0T09hUGZjVHpmMzUycFFXdFlkRg?oc=5",
+     "vremya": "2026-12-14T13:46Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Vox aclara que va al traspaso de poderes pero sin comprometer su presencia en el Gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DTHRWYWJSMWNZTWQ2cHlBTEpLb21WVnd2QnJaR1hQU2hBVlJrbl93LW81VS1RWHM1dHpPYnpIWFF3bWljX1JxaTlwUU5XNFNGTktEX0FieEpkb1VYVnAxejhzcVNHS3BRWFE?oc=5",
+     "vremya": "2026-12-14T15:32Z"
     }
    ]
   },
   {
-   "tema": "La Policía investiga un robo con violencia en la vivienda del portero del Celta Ionut Radu",
+   "tema": "El nuevo Gobierno de Israel aprueba la comisión de investigación que impidió Netanyahu sobre el ataque de Hamás",
    "izdaniy": 3,
    "izdaniya": [
-    "EFE",
     "El Mundo",
-    "El País"
+    "El País",
+    "RTVE"
    ],
-   "pervoe": "2026-12-14T10:05Z",
-   "poslednee": "2026-12-14T10:49Z",
+   "pervoe": "2026-12-14T11:10Z",
+   "poslednee": "2026-12-14T11:41Z",
    "ssylki": [
-    "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/14/6b1fbf55e9cf4a3d788b458f.html",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcDBrbm5aV29WY3QwVG5LVms4S2tNcV9OdUd3ejl3aWJpLXVrcGY5OFlIazhyaGZRTVE0cmlubjF3YzYzYks0STlaVllsREtvYWdHcWFxREVqZkhUUDFWS1piM1NuVVpiTkZNUndhRWZHZGl0MWFrdnQ3VGl1aU94eXhURFI?oc=5",
-    "https://elpais.com/espana/2026-12-14/la-policia-investiga-el-asalto-a-la-vivienda-del-portero-del-celta-ionut-radu.html"
+    "https://www.elmundo.es/internacional/2026/12/14/6b1fcba7fc6c8359078b4570.html",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOUEyY1pyRTlSUmlhMHMwTHhESHVIM2hyZGxocllsay1WMC1jREV0THdWZzlWUkZoaVdBSGdKM0U5SUR4VlFkakduZTM0R0tUQ2RVYm9vdVNWRklwUElLWGNkUVRMOUpGMk1wY0w2em9ud0Z6UDdwRkFrVkRxRW43dXduSG91Zl9femlvWW01eURVeTVMQ0tlWlExRk12akppd052X3Y5bmM0Z0hBa3dKd1BnT09UazJVQ3RoYXV2S2M1eXdvMVZ0Wm9n?oc=5",
+    "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html"
    ],
    "zametki": [
     {
      "izd": "El Mundo",
-     "zagolovok": "Asaltan la vivienda del portero del Celta Ionut Radu y se llevan joyas y dinero",
-     "ssylka": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/14/6b1fbf55e9cf4a3d788b458f.html",
-     "vremya": "2026-12-14T10:05Z"
+     "zagolovok": "El gobierno israelí  aprueba por unanimidad la creación de la comisión estatal de investigación del ataque del 7-0",
+     "ssylka": "https://www.elmundo.es/internacional/2026/12/14/6b1fcba7fc6c8359078b4570.html",
+     "vremya": "2026-12-14T11:10Z"
     },
     {
-     "izd": "EFE",
-     "zagolovok": "Asaltan la vivienda del portero del Celta Ionut Radu y se llevan joyas y dinero - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcDBrbm5aV29WY3QwVG5LVms4S2tNcV9OdUd3ejl3aWJpLXVrcGY5OFlIazhyaGZRTVE0cmlubjF3YzYzYks0STlaVllsREtvYWdHcWFxREVqZkhUUDFWS1piM1NuVVpiTkZNUndhRWZHZGl0MWFrdnQ3VGl1aU94eXhURFI?oc=5",
-     "vremya": "2026-12-14T10:40Z"
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno de Eisenkot aprueba la investigación estatal del 7-O que Netanyahu bloqueó durante tres años - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOUEyY1pyRTlSUmlhMHMwTHhESHVIM2hyZGxocllsay1WMC1jREV0THdWZzlWUkZoaVdBSGdKM0U5SUR4VlFkakduZTM0R0tUQ2RVYm9vdVNWRklwUElLWGNkUVRMOUpGMk1wY0w2em9ud0Z6UDdwRkFrVkRxRW43dXduSG91Zl9femlvWW01eURVeTVMQ0tlWlExRk12akppd052X3Y5bmM0Z0hBa3dKd1BnT09UazJVQ3RoYXV2S2M1eXdvMVZ0Wm9n?oc=5",
+     "vremya": "2026-12-14T11:23Z"
     },
     {
      "izd": "El País",
-     "zagolovok": "La Policía investiga un robo con violencia en la vivienda del portero del Celta Ionut Radu",
-     "ssylka": "https://elpais.com/espana/2026-12-14/la-policia-investiga-el-asalto-a-la-vivienda-del-portero-del-celta-ionut-radu.html",
-     "vremya": "2026-12-14T10:49Z"
+     "zagolovok": "El nuevo Gobierno de Israel aprueba la comisión de investigación que impidió Netanyahu sobre el ataque de Hamás",
+     "ssylka": "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
+     "vremya": "2026-12-14T11:41Z"
     }
    ]
   },
@@ -201,6 +157,61 @@
      "zagolovok": "Silvia Intxaurrondo reacciona al segundo expediente de la Junta Electoral Central: “Me preocupan tanto como una multa de aparcamiento”",
      "ssylka": "https://elpais.com/television/2026-12-14/silvia-intxaurrondo-reacciona-al-segundo-expediente-de-la-junta-electoral-central-me-preocupan-tanto-como-una-multa-de-aparcamiento.html",
      "vremya": "2026-12-14T12:15Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Policía investiga un robo con violencia en la vivienda del portero del Celta Ionut Radu",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "El País"
+   ],
+   "pervoe": "2026-12-14T10:40Z",
+   "poslednee": "2026-12-14T10:49Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcDBrbm5aV29WY3QwVG5LVms4S2tNcV9OdUd3ejl3aWJpLXVrcGY5OFlIazhyaGZRTVE0cmlubjF3YzYzYks0STlaVllsREtvYWdHcWFxREVqZkhUUDFWS1piM1NuVVpiTkZNUndhRWZHZGl0MWFrdnQ3VGl1aU94eXhURFI?oc=5",
+    "https://elpais.com/espana/2026-12-14/la-policia-investiga-el-asalto-a-la-vivienda-del-portero-del-celta-ionut-radu.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Asaltan la vivienda del portero del Celta Ionut Radu y se llevan joyas y dinero - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcDBrbm5aV29WY3QwVG5LVms4S2tNcV9OdUd3ejl3aWJpLXVrcGY5OFlIazhyaGZRTVE0cmlubjF3YzYzYks0STlaVllsREtvYWdHcWFxREVqZkhUUDFWS1piM1NuVVpiTkZNUndhRWZHZGl0MWFrdnQ3VGl1aU94eXhURFI?oc=5",
+     "vremya": "2026-12-14T10:40Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "La Policía investiga un robo con violencia en la vivienda del portero del Celta Ionut Radu",
+     "ssylka": "https://elpais.com/espana/2026-12-14/la-policia-investiga-el-asalto-a-la-vivienda-del-portero-del-celta-ionut-radu.html",
+     "vremya": "2026-12-14T10:49Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los sindicatos convocan nuevas huelgas en Osakidetza los días 3, 4 y 5 de febrero - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-14T11:31Z",
+   "poslednee": "2026-12-14T16:10Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE40bk5IWlI2dWhIZnU4Ri1VYkxzdFlkWVFWYnJweUdDcGVENjROUXY2cU94SVFFYVRTb3daTjZaNTB5T0pzNWE3TER1VXJaM0tXMm9RQlJhQzM2eU92bkdNWlFHV2NYRVExcmlRaDRuOGtYM2ky?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OSnNCX1piY2RNSk9nSVNpenNUQ1dUVWpicHpDaGhJTVVEMnZEcTlWYlpBMGtySFFZdVB2cC1Nb2hmT3U4VmxrUGpKLTdXM0FEQ19lVmpCX2hXeFJFV3RhMkNFN2FsZ0tOcGlV?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "De los días de sol y las densas nieblas a las lluvias: el tiempo cambia el miércoles - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40bk5IWlI2dWhIZnU4Ri1VYkxzdFlkWVFWYnJweUdDcGVENjROUXY2cU94SVFFYVRTb3daTjZaNTB5T0pzNWE3TER1VXJaM0tXMm9RQlJhQzM2eU92bkdNWlFHV2NYRVExcmlRaDRuOGtYM2ky?oc=5",
+     "vremya": "2026-12-14T11:31Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Los sindicatos convocan nuevas huelgas en Osakidetza los días 3, 4 y 5 de febrero - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OSnNCX1piY2RNSk9nSVNpenNUQ1dUVWpicHpDaGhJTVVEMnZEcTlWYlpBMGtySFFZdVB2cC1Nb2hmT3U4VmxrUGpKLTdXM0FEQ19lVmpCX2hXeFJFV3RhMkNFN2FsZ0tOcGlV?oc=5",
+     "vremya": "2026-12-14T16:10Z"
     }
    ]
   },
@@ -364,18 +375,18 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-14T10:05Z",
+   "pervoe": "2026-12-14T12:32Z",
    "poslednee": "2026-12-14T13:08Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rSXVEcWNRejItWk5wN0x6NjBLVzRzVDRiWFhYVmp6c1FEUER2WWR2Uk5lTzJnOEpIeUR6SldYWGxZRHNLeVd5REEwUXdjTlV2aG5EQ1l3N1h3WDI4Rkxud2dQSGxkODFUM1gzYl95QzVzcXNaUWpmVzNIeHBuNGM?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YTFhaRVZ6Q0JjMzJXTHBOZ0JPWEgzY0xsQjg0aVRWcF9ZR0d3azNLaERkTHRhVFBjMEMza2tyU20wWThZMmx2VDJzaTdRbEh2TzlHX0hWc3ozbVZZbElRczRCcHBESUVCU0MzMVR0a2xzUng2WHl6Y0dDMXNiTnc?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ST0R1U0d1bzdRb3J0RkNjVUVwamxXQVAwYmwxR3l1bFd5bFQtRFFHdm1oV0NMRUFZejZWRTQxWjBEVFc0ckJQR1ZDMmRKOG1lUE1SN29XU0l5TGl5ckh5WlRkZWVMQ0h3Z3Q3Y25mWkoxTDFxQ3FMVkJ5TndLNVk?oc=5"
    ],
    "zametki": [
     {
      "izd": "RTVE",
-     "zagolovok": "⭕ Armengol: \"Va a ser un gobierno de retrocesos\". - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rSXVEcWNRejItWk5wN0x6NjBLVzRzVDRiWFhYVmp6c1FEUER2WWR2Uk5lTzJnOEpIeUR6SldYWGxZRHNLeVd5REEwUXdjTlV2aG5EQ1l3N1h3WDI4Rkxud2dQSGxkODFUM1gzYl95QzVzcXNaUWpmVzNIeHBuNGM?oc=5",
-     "vremya": "2026-12-14T10:05Z"
+     "zagolovok": "Sánchez muestra a Feijóo la sala del Consejo de Ministros en Moncloa - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YTFhaRVZ6Q0JjMzJXTHBOZ0JPWEgzY0xsQjg0aVRWcF9ZR0d3azNLaERkTHRhVFBjMEMza2tyU20wWThZMmx2VDJzaTdRbEh2TzlHX0hWc3ozbVZZbElRczRCcHBESUVCU0MzMVR0a2xzUng2WHl6Y0dDMXNiTnc?oc=5",
+     "vremya": "2026-12-14T12:32Z"
     },
     {
      "izd": "RTVE",
@@ -526,26 +537,6 @@
    ]
   },
   {
-   "tema": "Sánchez muestra a Feijóo la sala del Consejo de Ministros en Moncloa - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T12:32Z",
-   "poslednee": "2026-12-14T12:32Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YTFhaRVZ6Q0JjMzJXTHBOZ0JPWEgzY0xsQjg0aVRWcF9ZR0d3azNLaERkTHRhVFBjMEMza2tyU20wWThZMmx2VDJzaTdRbEh2TzlHX0hWc3ozbVZZbElRczRCcHBESUVCU0MzMVR0a2xzUng2WHl6Y0dDMXNiTnc?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Sánchez muestra a Feijóo la sala del Consejo de Ministros en Moncloa - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YTFhaRVZ6Q0JjMzJXTHBOZ0JPWEgzY0xsQjg0aVRWcF9ZR0d3azNLaERkTHRhVFBjMEMza2tyU20wWThZMmx2VDJzaTdRbEh2TzlHX0hWc3ozbVZZbElRczRCcHBESUVCU0MzMVR0a2xzUng2WHl6Y0dDMXNiTnc?oc=5",
-     "vremya": "2026-12-14T12:32Z"
-    }
-   ]
-  },
-  {
    "tema": "El PP gana las elecciones en Cantabria y España con el grito 'Arriba España' - RTVE Stories",
    "izdaniy": 1,
    "izdaniya": [
@@ -673,26 +664,6 @@
    ]
   },
   {
-   "tema": "De los días de sol y las densas nieblas a las lluvias: el tiempo cambia el miércoles - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-14T11:31Z",
-   "poslednee": "2026-12-14T11:31Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE40bk5IWlI2dWhIZnU4Ri1VYkxzdFlkWVFWYnJweUdDcGVENjROUXY2cU94SVFFYVRTb3daTjZaNTB5T0pzNWE3TER1VXJaM0tXMm9RQlJhQzM2eU92bkdNWlFHV2NYRVExcmlRaDRuOGtYM2ky?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "De los días de sol y las densas nieblas a las lluvias: el tiempo cambia el miércoles - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40bk5IWlI2dWhIZnU4Ri1VYkxzdFlkWVFWYnJweUdDcGVENjROUXY2cU94SVFFYVRTb3daTjZaNTB5T0pzNWE3TER1VXJaM0tXMm9RQlJhQzM2eU92bkdNWlFHV2NYRVExcmlRaDRuOGtYM2ky?oc=5",
-     "vremya": "2026-12-14T11:31Z"
-    }
-   ]
-  },
-  {
    "tema": "El horizonte tributario del nuevo Gobierno",
    "izdaniy": 1,
    "izdaniya": [
@@ -809,46 +780,6 @@
      "zagolovok": "El campeón olímpico Kevin Aymoz se niega a quitarse el pin LGTBI tras pedírselo la organización: \"Dios no se equivoca, nací así\"",
      "ssylka": "https://www.20minutos.es/deportes/campeon-olimpico-kevin-aymoz-se-niega-quitarse-pin-lgtbi-tras-pedirselo-organizacion-dios-no-se-equivoca-naci-asi_7073015_0.html",
      "vremya": "2026-12-14T10:31Z"
-    }
-   ]
-  },
-  {
-   "tema": "El hijo mayor de Rob Reiner niega que hubiese una discusión entre su hermano Nick y sus padres horas antes de sus asesinatos",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-14T10:17Z",
-   "poslednee": "2026-12-14T10:17Z",
-   "ssylki": [
-    "https://elpais.com/gente/2026-12-14/el-hijo-mayor-de-rob-reiner-niega-que-hubiese-una-discusion-entre-su-hermano-nick-y-sus-padres-horas-antes-de-sus-asesinatos.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El hijo mayor de Rob Reiner niega que hubiese una discusión entre su hermano Nick y sus padres horas antes de sus asesinatos",
-     "ssylka": "https://elpais.com/gente/2026-12-14/el-hijo-mayor-de-rob-reiner-niega-que-hubiese-una-discusion-entre-su-hermano-nick-y-sus-padres-horas-antes-de-sus-asesinatos.html",
-     "vremya": "2026-12-14T10:17Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno en funciones aprobará mañana la subida de las pensiones del 3,5% para el año próximo",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-14T10:07Z",
-   "poslednee": "2026-12-14T10:07Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-aprobara-manana-subida-las-pensiones-3-5-para-2027_7073049_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno en funciones aprobará mañana la subida de las pensiones del 3,5% para el año próximo",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-aprobara-manana-subida-las-pensiones-3-5-para-2027_7073049_0.html",
-     "vremya": "2026-12-14T10:07Z"
     }
    ]
   }
