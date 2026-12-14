@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-14T13:39Z",
+ "obnovleno": "2026-12-14T14:00Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 32 свежих",
-  "RTVE: 4 подходящих из 100 свежих",
+  "EFE: 4 подходящих из 29 свежих",
+  "RTVE: 3 подходящих из 100 свежих",
   "El País: 4 подходящих из 22 свежих",
-  "El Mundo: 2 подходящих из 8 свежих",
-  "20minutos: 4 подходящих из 37 свежих",
-  "Europa Press: 0 подходящих из 4 свежих",
+  "El Mundo: 2 подходящих из 7 свежих",
+  "20minutos: 5 подходящих из 37 свежих",
+  "Europa Press: 0 подходящих из 5 свежих",
   "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
@@ -250,19 +250,20 @@
    ]
   },
   {
-   "tema": "Detenidos dos excargos del gobierno socialista de Aragón por la trama de las renovables - EFE - Agencia de noticias",
+   "tema": "El Gobierno canario desactiva la emergencia sanitaria en El Hierro por la presión migratoria - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
     "EFE",
     "El Mundo"
    ],
    "pervoe": "2026-12-14T09:08Z",
-   "poslednee": "2026-12-14T12:44Z",
+   "poslednee": "2026-12-14T13:46Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE53U0VCUExnY2V6LXJZSEdLWE96S3lwM3Mxb3F4VXhBcXVLMDVBcjdqdXRZNXFsOW94MUJNeEd3M1UwUVNqeHBpV2stYkdIeFpJRmhCbGNzUWhOdmdSM1RQR19vRlk4RnRuQlVEWTVPSzBPY1Jv?oc=5",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOalhRMEh0WGhsRVRJN3M3M0E5b0VOZzBScGJMLS0zRkV5bUYzV3lwNE1FYkdjbHZzOG5jVWxxVTRidWxGWEEzbDJZWHd6WGJBRUFnWTJFU1o0cEhwel9WcWgtaW94cEhlemRhR0FKc1FzS0ZqNkQwRVR6eGd2S0kta1lWNEk1M2pB?oc=5",
     "https://www.elmundo.es/internacional/2026/12/14/6b1fcba7fc6c8359078b4570.html",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdms1R2FlWmRmUHdGc3ZNbExIcmtPYnFmMkNBNzJuN3N1akN3WWo0aFl2YlNTR3dWVGQxa2pqSkRRUnVFVVdlRWJBX09MMGo3MG9JUGRFVGlOZy1TQ0dzS1VwU1Niek80ZXJ0dkRHT0l5SWZOcWdKek43bkVZQ2ZudWM0aTdIWFE?oc=5"
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdms1R2FlWmRmUHdGc3ZNbExIcmtPYnFmMkNBNzJuN3N1akN3WWo0aFl2YlNTR3dWVGQxa2pqSkRRUnVFVVdlRWJBX09MMGo3MG9JUGRFVGlOZy1TQ0dzS1VwU1Niek80ZXJ0dkRHT0l5SWZOcWdKek43bkVZQ2ZudWM0aTdIWFE?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3BLa0RPSmFSbkoxMnd2NnVud1hSSVZnNUZSTDdhWjBBZEdaTzNOZlhfVF81WUhEbGQtdFdzM19taUhuWjItLWVqSlZIdkFmVzE0OTcwMVpZSVcwWU9fYUF1LWlVZk9LM2FxZG5vdEFXYWVVT3J0aGpxekxsM2UtZ0RrblZ0bTlVTUhraDNGM1FWVkdYbUZrcHlaNHp2cW1KeXpfRGl0dGhmSGZXcExTWWY3YWo0T09hUGZjVHpmMzUycFFXdFlkRg?oc=5"
    ],
    "zametki": [
     {
@@ -288,6 +289,12 @@
      "zagolovok": "Detenidos dos excargos del gobierno socialista de Aragón por la trama de las renovables - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdms1R2FlWmRmUHdGc3ZNbExIcmtPYnFmMkNBNzJuN3N1akN3WWo0aFl2YlNTR3dWVGQxa2pqSkRRUnVFVVdlRWJBX09MMGo3MG9JUGRFVGlOZy1TQ0dzS1VwU1Niek80ZXJ0dkRHT0l5SWZOcWdKek43bkVZQ2ZudWM0aTdIWFE?oc=5",
      "vremya": "2026-12-14T12:44Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno canario desactiva la emergencia sanitaria en El Hierro por la presión migratoria - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3BLa0RPSmFSbkoxMnd2NnVud1hSSVZnNUZSTDdhWjBBZEdaTzNOZlhfVF81WUhEbGQtdFdzM19taUhuWjItLWVqSlZIdkFmVzE0OTcwMVpZSVcwWU9fYUF1LWlVZk9LM2FxZG5vdEFXYWVVT3J0aGpxekxsM2UtZ0RrblZ0bTlVTUhraDNGM1FWVkdYbUZrcHlaNHp2cW1KeXpfRGl0dGhmSGZXcExTWWY3YWo0T09hUGZjVHpmMzUycFFXdFlkRg?oc=5",
+     "vremya": "2026-12-14T13:46Z"
     }
    ]
   },
@@ -391,6 +398,66 @@
      "zagolovok": "Los migrantes venezolanos ponen en pie emprendimientos en Colombia con ayuda española - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONlB2em53d2w3eWluN2t2X0NSZmVsS3Fyd1BweGxuWWJaenhNYVFJd0ppRXVKX3ZBQlRUUTZPLUR6T014d1ZPSEZSbUd5VEsyLXVJd2hDbndzUmFDT19oV1hyOS14TFBsQmtoNnFEeFdLVEN4RGVIbXhlcHRfQlJZZ0JzaXh4VDhUV2gySUtVZTFtdC1GbGJUOTRSOA?oc=5",
      "vremya": "2026-12-14T13:06Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los aeropuertos que estarán en huelga durante Navidad y qué derechos tienes si tu vuelo es uno de los afectados",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-14T13:02Z",
+   "poslednee": "2026-12-14T13:02Z",
+   "ssylki": [
+    "https://www.20minutos.es/viajes/actualidad/los-aeropuertos-que-entraran-huelga-esta-navidad-que-derechos-tienes-si-tu-vuelo-se-ve-afectado_7073170_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Los aeropuertos que estarán en huelga durante Navidad y qué derechos tienes si tu vuelo es uno de los afectados",
+     "ssylka": "https://www.20minutos.es/viajes/actualidad/los-aeropuertos-que-entraran-huelga-esta-navidad-que-derechos-tienes-si-tu-vuelo-se-ve-afectado_7073170_0.html",
+     "vremya": "2026-12-14T13:02Z"
+    }
+   ]
+  },
+  {
+   "tema": "Australia pide a OpenAI, Google y Anthropic ayuda contra una oleada de ciberataques en el país",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-14T12:49Z",
+   "poslednee": "2026-12-14T12:49Z",
+   "ssylki": [
+    "https://www.20minutos.es/tecnologia/ciberseguridad/australia-pide-openai-google-anthropic-ayuda-oleada-ciberataques_7073117_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Australia pide a OpenAI, Google y Anthropic ayuda contra una oleada de ciberataques en el país",
+     "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/australia-pide-openai-google-anthropic-ayuda-oleada-ciberataques_7073117_0.html",
+     "vremya": "2026-12-14T12:49Z"
+    }
+   ]
+  },
+  {
+   "tema": "HM Hospitales alerta de una filtración de datos médicos y personales de sus pacientes: qué información se publicó",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-14T12:48Z",
+   "poslednee": "2026-12-14T12:48Z",
+   "ssylki": [
+    "https://www.20minutos.es/tecnologia/ciberseguridad/hm-hospitales-alerta-filtracion-datos-medicos-personales-que-informacion-se-ha-publicado-internet_7073036_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "HM Hospitales alerta de una filtración de datos médicos y personales de sus pacientes: qué información se publicó",
+     "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/hm-hospitales-alerta-filtracion-datos-medicos-personales-que-informacion-se-ha-publicado-internet_7073036_0.html",
+     "vremya": "2026-12-14T12:48Z"
     }
    ]
   },
@@ -798,26 +865,6 @@
      "zagolovok": "Varios diputados británicos instan al Gobierno a revisar la seguridad de Harry y Meghan",
      "ssylka": "https://www.20minutos.es/gente/varios-diputados-instan-gobierno-revisar-seguridad-harry-meghan-markle_7072999_0.html",
      "vremya": "2026-12-14T08:57Z"
-    }
-   ]
-  },
-  {
-   "tema": "La niebla no da tregua y 5 comunidades siguen en aviso con visibilidad de 100-200 metros - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-14T07:48Z",
-   "poslednee": "2026-12-14T07:48Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxV0pFbFRvOThSS0g4NkJwN0VSV1RqS0FwNWwzNFJ1Sm9pcUYtakR4bkk1QWlwMVB1bHZrNE94T0Z4UmxTS0Y2ZWdRSXdCVXBtekpCTlRMWUxXVnRJOW5kZWk5NmRlRlcwdjJoLW91UzQ2TXc?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La niebla no da tregua y 5 comunidades siguen en aviso con visibilidad de 100-200 metros - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxV0pFbFRvOThSS0g4NkJwN0VSV1RqS0FwNWwzNFJ1Sm9pcUYtakR4bkk1QWlwMVB1bHZrNE94T0Z4UmxTS0Y2ZWdRSXdCVXBtekpCTlRMWUxXVnRJOW5kZWk5NmRlRlcwdjJoLW91UzQ2TXc?oc=5",
-     "vremya": "2026-12-14T07:48Z"
     }
    ]
   }
