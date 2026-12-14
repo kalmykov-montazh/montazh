@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-14T16:42Z",
+ "obnovleno": "2026-12-14T17:02Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 31 свежих",
-  "RTVE: 2 подходящих из 100 свежих",
-  "El País: 0 подходящих из 14 свежих",
-  "El Mundo: 2 подходящих из 7 свежих",
-  "20minutos: 0 подходящих из 22 свежих",
-  "Europa Press: 0 подходящих из 3 свежих",
+  "EFE: 7 подходящих из 35 свежих",
+  "RTVE: 3 подходящих из 100 свежих",
+  "El País: 0 подходящих из 17 свежих",
+  "El Mundo: 1 подходящих из 7 свежих",
+  "20minutos: 0 подходящих из 16 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
@@ -140,30 +140,22 @@
    ]
   },
   {
-   "tema": "Silvia Intxaurrondo reacciona al segundo expediente de la Junta Electoral Central: “Me preocupan tanto como una multa de aparcamiento”",
-   "izdaniy": 2,
+   "tema": "La inflación en Canadá cae siete décimas en noviembre, hasta el 2,4 %, por la gasolina - EFE - Agencia de noticias",
+   "izdaniy": 1,
    "izdaniya": [
-    "20minutos",
-    "El País"
+    "EFE"
    ],
-   "pervoe": "2026-12-14T10:57Z",
-   "poslednee": "2026-12-14T12:15Z",
+   "pervoe": "2026-12-14T16:58Z",
+   "poslednee": "2026-12-14T16:58Z",
    "ssylki": [
-    "https://www.20minutos.es/television/silvia-intxaurrondo-contra-junta-electoral-central-estos-expedientes-me-preocupan-tanto-como-una-multa-aparcamiento_7073065_0.html",
-    "https://elpais.com/television/2026-12-14/silvia-intxaurrondo-reacciona-al-segundo-expediente-de-la-junta-electoral-central-me-preocupan-tanto-como-una-multa-de-aparcamiento.html"
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiWnZ0R194bXdKOTROZWlSMEJvQ216QUtjeUtIdDFleGRTNXI0QnNjZzAyNVlCZzRDYm1BV3VvVE9jcmF4QzRaZVY5UFRmdnpuaDdKZzYtaVpoN09NSGxNWmhud18wUHdacHU3Yl9LUlc?oc=5"
    ],
    "zametki": [
     {
-     "izd": "20minutos",
-     "zagolovok": "Silvia Intxaurrondo, contra la Junta Electoral Central: \"Estos expedientes me preocupan tanto como una multa de aparcamiento\"",
-     "ssylka": "https://www.20minutos.es/television/silvia-intxaurrondo-contra-junta-electoral-central-estos-expedientes-me-preocupan-tanto-como-una-multa-aparcamiento_7073065_0.html",
-     "vremya": "2026-12-14T10:57Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Silvia Intxaurrondo reacciona al segundo expediente de la Junta Electoral Central: “Me preocupan tanto como una multa de aparcamiento”",
-     "ssylka": "https://elpais.com/television/2026-12-14/silvia-intxaurrondo-reacciona-al-segundo-expediente-de-la-junta-electoral-central-me-preocupan-tanto-como-una-multa-de-aparcamiento.html",
-     "vremya": "2026-12-14T12:15Z"
+     "izd": "EFE",
+     "zagolovok": "La inflación en Canadá cae siete décimas en noviembre, hasta el 2,4 %, por la gasolina - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiWnZ0R194bXdKOTROZWlSMEJvQ216QUtjeUtIdDFleGRTNXI0QnNjZzAyNVlCZzRDYm1BV3VvVE9jcmF4QzRaZVY5UFRmdnpuaDdKZzYtaVpoN09NSGxNWmhud18wUHdacHU3Yl9LUlc?oc=5",
+     "vremya": "2026-12-14T16:58Z"
     }
    ]
   },
@@ -211,6 +203,26 @@
      "zagolovok": "Los sindicatos convocan nuevas huelgas en Osakidetza los días 3, 4 y 5 de febrero - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OSnNCX1piY2RNSk9nSVNpenNUQ1dUVWpicHpDaGhJTVVEMnZEcTlWYlpBMGtySFFZdVB2cC1Nb2hmT3U4VmxrUGpKLTdXM0FEQ19lVmpCX2hXeFJFV3RhMkNFN2FsZ0tOcGlV?oc=5",
      "vremya": "2026-12-14T16:10Z"
+    }
+   ]
+  },
+  {
+   "tema": "Esta condena a una mujer de origen marroquí a devolver una ayuda social no es en España, es en Países Bajos - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T15:57Z",
+   "poslednee": "2026-12-14T15:57Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR2JrOTBfSEUwYUhHbmgzdUd1ak5pZ3BDVGU4bV9JVmFvbjNWNUt1S0U2ZHFkWUExRkNBWU80TUJEcE9Ob0o0VUpWR1o2SU5YNWNOdmRVS09GU3ZEN2hKUXFacGNZSWdaRDhoNWlNWURBSjViN3Bad2pxcVE2QWwzaFFKR213cHB6Ri1pQi10bjJub1laeXhKQVBfWnM2SW5fTDNEZ0F3?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Esta condena a una mujer de origen marroquí a devolver una ayuda social no es en España, es en Países Bajos - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR2JrOTBfSEUwYUhHbmgzdUd1ak5pZ3BDVGU4bV9JVmFvbjNWNUt1S0U2ZHFkWUExRkNBWU80TUJEcE9Ob0o0VUpWR1o2SU5YNWNOdmRVS09GU3ZEN2hKUXFacGNZSWdaRDhoNWlNWURBSjViN3Bad2pxcVE2QWwzaFFKR213cHB6Ri1pQi10bjJub1laeXhKQVBfWnM2SW5fTDNEZ0F3?oc=5",
+     "vremya": "2026-12-14T15:57Z"
     }
    ]
   },
@@ -596,6 +608,26 @@
    ]
   },
   {
+   "tema": "Silvia Intxaurrondo reacciona al segundo expediente de la Junta Electoral Central: “Me preocupan tanto como una multa de aparcamiento”",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-14T12:15Z",
+   "poslednee": "2026-12-14T12:15Z",
+   "ssylki": [
+    "https://elpais.com/television/2026-12-14/silvia-intxaurrondo-reacciona-al-segundo-expediente-de-la-junta-electoral-central-me-preocupan-tanto-como-una-multa-de-aparcamiento.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Silvia Intxaurrondo reacciona al segundo expediente de la Junta Electoral Central: “Me preocupan tanto como una multa de aparcamiento”",
+     "ssylka": "https://elpais.com/television/2026-12-14/silvia-intxaurrondo-reacciona-al-segundo-expediente-de-la-junta-electoral-central-me-preocupan-tanto-como-una-multa-de-aparcamiento.html",
+     "vremya": "2026-12-14T12:15Z"
+    }
+   ]
+  },
+  {
    "tema": "La Guardia Civil alerta sobre un incremento de llamadas relacionadas con la 'estafa del buen empleado' en Euskadi",
    "izdaniy": 1,
    "izdaniya": [
@@ -719,46 +751,6 @@
      "zagolovok": "La izquierda perdió votos obreros por no resolver vivienda y precariedad, no por el feminismo - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SWWZMVUJDOVlxNnV1RjliN0FHWlNiVVowdVg0dExhVGdNcHJ0bEg2bnp5QXVudTBLWkNjOGttWGdsb3E1N3hicDNGajJHeGNEU2ItX3BMT0otNHdsczZwSzJ4NFdGcnJDVlJwVlBKZG1Wa0FJUmc?oc=5",
      "vremya": "2026-12-14T11:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "Rehabilitación del firme en la AP-7 en Cataluña: el Gobierno autoriza la licitación de las obras por 17,6 millones de euros",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-14T11:00Z",
-   "poslednee": "2026-12-14T11:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/motor/actualidad/rehabilitacion-firme-ap-7-cataluna-gobierno-autoriza-licitacion-las-obras-por-17-6-millones-euros_7071787_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Rehabilitación del firme en la AP-7 en Cataluña: el Gobierno autoriza la licitación de las obras por 17,6 millones de euros",
-     "ssylka": "https://www.20minutos.es/motor/actualidad/rehabilitacion-firme-ap-7-cataluna-gobierno-autoriza-licitacion-las-obras-por-17-6-millones-euros_7071787_0.html",
-     "vremya": "2026-12-14T11:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Policía investiga un robo con violencia en la vivienda del portero del Celta Ionut Radu",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-14T10:49Z",
-   "poslednee": "2026-12-14T10:49Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-14/la-policia-investiga-el-asalto-a-la-vivienda-del-portero-del-celta-ionut-radu.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "La Policía investiga un robo con violencia en la vivienda del portero del Celta Ionut Radu",
-     "ssylka": "https://elpais.com/espana/2026-12-14/la-policia-investiga-el-asalto-a-la-vivienda-del-portero-del-celta-ionut-radu.html",
-     "vremya": "2026-12-14T10:49Z"
     }
    ]
   }
