@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+14.12 Умер Паскуаль Марагаль | https://kalmykovgroup.com/novosti/2026-12-14-umer-paskual-maragal-mer-barselony-vremen-olimpiady-1992-god | полная
 13.12 Санчес и Фейхоо передача власти | https://kalmykovgroup.com/novosti/2026-12-13-93-prosby-ot-pp-i-pervaya-vstrecha-sanchesa-s-feyhoo | полная
 12.12 Некому заменить пенсионеров | https://kalmykovgroup.com/novosti/2026-12-12-do-2040-goda-na-pensiyu-v-ispanii-uydut-4-7-milliona-rabotni | полная
 12.12 Пучдемон возвращается в Каталонию | https://kalmykovgroup.com/novosti/2026-12-12-puchdemon-vozvraschaetsya-v-kataloniyu-posle-9-let-v-belgii | полная
@@ -38,4 +39,3 @@
 29.11 Выборы предварительные результаты | https://kalmykovgroup.com/novosti/2026-11-29-vybory-v-ispanii-predvaritelnye-rezultaty-u-pp-i-vox-vmeste | полная
 29.11 Испания за неделю | https://kalmykovgroup.com/novosti/2026-11-29-ispaniya-za-nedelyu-pensii-minimalka-arenda-i-bolnichnyy | коротко
 29.11 Больничный по позапрошлой зарплате | https://kalmykovgroup.com/novosti/2026-11-29-s-1-dekabrya-bolnichnyy-schitayut-po-zarplate-za-pozaproshly | полная
-28.11 Casa 47 лотерея 312 квартир | https://kalmykovgroup.com/novosti/2026-11-28-gosudarstvo-razygraet-312-kvartir-arenda-ot-350-evro-dogovor | полная
