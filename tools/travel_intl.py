@@ -54,6 +54,7 @@ def sections(lang):
             ('tours', 'Tours, day trips and skip-the-line tickets with easy cancellation', 'Tours, excursiones y entradas sin colas, cancelación fácil'),
             ('tours2', 'Guided tours in Valencia, Barcelona, Madrid and worldwide', 'Tours guiados en Valencia, Barcelona, Madrid y todo el mundo'),
             (('Tripadvisor', ta), 'Top-rated things to do, with reviews from travellers', 'Las actividades mejor valoradas, con opiniones de viajeros'),
+            (('TUI Musement', '/go/tui?src=katalog-' + lang), 'Tours, museum tickets, theme parks and water parks in Spain and worldwide', 'Excursiones, entradas a museos, parques temáticos y acuáticos en España y todo el mundo'),
             ('citypass', 'Barcelona city pass: top sights on one ticket', 'Pase de Barcelona: museos y visitas en una sola entrada'),
             ('waxmuseum', 'Barcelona Wax Museum, tickets online', 'Museo de Cera de Barcelona, entradas online'),
             (('Go City', '/go/gocity?src=katalog-' + lang), 'One pass for museums and tours in Barcelona, Madrid and other cities, cheaper if you plan to see a lot', 'Un pase para museos y visitas en Barcelona, Madrid y otras ciudades, sale más barato si vas a ver mucho'),
@@ -68,7 +69,8 @@ def sections(lang):
         ('Luggage storage', 'Consigna de equipaje', 'photo-1553913861-c0fddf2619ee', [
             ('storage', 'Leave your suitcase in the city for a few hours', 'Deja la maleta en la ciudad unas horas')]),
         ('Camping and glamping', 'Camping y glamping', 'photo-1504280390367-361c6d9f38f4', [
-            (('Campcation', '/go/kemping?src=katalog-' + lang), 'Campsites and glamping in Spain and Europe', 'Campings y glamping en España y Europa')]),
+            (('Campcation', '/go/kemping?src=katalog-' + lang), 'Campsites and glamping in Spain and Europe', 'Campings y glamping en España y Europa'),
+            (('WattCycle', '/go/wattcycle?src=katalog-' + lang), 'Lithium batteries for campervans, boats and off-grid solar, power without hook-up', 'Baterías de litio para autocaravana, barco y placas solares, energía sin enchufe')]),
     ]
 
 
