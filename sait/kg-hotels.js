@@ -61,6 +61,12 @@
       window.open(url(c, d1.value, d2.value, +g[0], +g[1]), '_blank', 'noopener');
     });
   });
+  // Кнопка «Авиабилеты Kalmykov Group» (LiteAPI Flights, 14.12.2026): вылет из Валенсии, туда и обратно, язык страницы
+  document.querySelectorAll('a[data-kgf]').forEach(function (a) {
+    var p = new URLSearchParams({ language: LANG, currency: 'EUR', adults: '1', tripType: 'round-trip', outOrigin: 'VLC', outOriginName: 'Valencia' });
+    a.href = BASE + '/flights?' + p.toString();
+    a.addEventListener('click', function () { track('flights'); });
+  });
   // Карточки «Жильё на первые недели»: город + 14 ночей от даты заезда в форме
   document.querySelectorAll('[data-kgh-city]').forEach(function (a) {
     var c = CITIES[a.getAttribute('data-kgh-city')]; if (!c) return;
