@@ -1,16 +1,103 @@
 {
- "obnovleno": "2026-12-14T08:56Z",
+ "obnovleno": "2026-12-14T09:16Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 14 свежих",
+  "EFE: 2 подходящих из 13 свежих",
   "RTVE: 0 подходящих из 100 свежих",
-  "El País: 0 подходящих из 9 свежих",
-  "El Mundo: 0 подходящих из 10 свежих",
-  "20minutos: 0 подходящих из 20 свежих",
-  "Europa Press: 0 подходящих из 4 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "El País: 1 подходящих из 13 свежих",
+  "El Mundo: 0 подходящих из 12 свежих",
+  "20minutos: 0 подходящих из 23 свежих",
+  "Europa Press: 2 подходящих из 7 свежих",
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "Kallas cree que el nuevo Gobierno israelí es una oportunidad para un cambio en la región - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-14T07:03Z",
+   "poslednee": "2026-12-14T09:08Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE12NWhVOUxSWGo1bW9Nc3ZHQkt4ek5kQUdsTk5mWWR0Uk1VVTdoX01rQzE2SmFsXzdDcTNGMnRNSHRqNE9tdTlkM1MzVm5nMWMwLWx2Ym9YaV80UkNGVnN2LVdlX0JRR3c3ZnduNS12Tlo3MUdpTlZObmppMU9ScU0?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE53U0VCUExnY2V6LXJZSEdLWE96S3lwM3Mxb3F4VXhBcXVLMDVBcjdqdXRZNXFsOW94MUJNeEd3M1UwUVNqeHBpV2stYkdIeFpJRmhCbGNzUWhOdmdSM1RQR19vRlk4RnRuQlVEWTVPSzBPY1Jv?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Sánchez y Feijóo encaran su cita enfrentados por qué debe hacer el Gobierno en funciones - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12NWhVOUxSWGo1bW9Nc3ZHQkt4ek5kQUdsTk5mWWR0Uk1VVTdoX01rQzE2SmFsXzdDcTNGMnRNSHRqNE9tdTlkM1MzVm5nMWMwLWx2Ym9YaV80UkNGVnN2LVdlX0JRR3c3ZnduNS12Tlo3MUdpTlZObmppMU9ScU0?oc=5",
+     "vremya": "2026-12-14T07:03Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Kallas cree que el nuevo Gobierno israelí es una oportunidad para un cambio en la región - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53U0VCUExnY2V6LXJZSEdLWE96S3lwM3Mxb3F4VXhBcXVLMDVBcjdqdXRZNXFsOW94MUJNeEd3M1UwUVNqeHBpV2stYkdIeFpJRmhCbGNzUWhOdmdSM1RQR19vRlk4RnRuQlVEWTVPSzBPY1Jv?oc=5",
+     "vremya": "2026-12-14T09:08Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno garantiza un traspaso de poderes \"ejemplar\" y acusa a Feijóo de \"saltarse la ley\" al pedir documentación",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-14T09:04Z",
+   "poslednee": "2026-12-14T09:04Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-gobierno-garantiza-traspaso-poderes-ejemplar-acusa-feijoo-saltarse-ley-pedir-documentacion-20261214100430.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno garantiza un traspaso de poderes \"ejemplar\" y acusa a Feijóo de \"saltarse la ley\" al pedir documentación",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-garantiza-traspaso-poderes-ejemplar-acusa-feijoo-saltarse-ley-pedir-documentacion-20261214100430.html",
+     "vremya": "2026-12-14T09:04Z"
+    }
+   ]
+  },
+  {
+   "tema": "La paga extra de Navidad de los pensionistas: cuánto cobran y por qué llega en noviembre",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Expansión"
+   ],
+   "pervoe": "2026-12-14T08:57Z",
+   "poslednee": "2026-12-14T08:57Z",
+   "ssylki": [
+    "https://www.expansion.com/economia/2026/12/14/paga-extra-navidad-pensionistas-cuanto-cobran-llega-noviembre.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Expansión",
+     "zagolovok": "La paga extra de Navidad de los pensionistas: cuánto cobran y por qué llega en noviembre",
+     "ssylka": "https://www.expansion.com/economia/2026/12/14/paga-extra-navidad-pensionistas-cuanto-cobran-llega-noviembre.html",
+     "vremya": "2026-12-14T08:57Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-14T08:52Z",
+   "poslednee": "2026-12-14T08:52Z",
+   "ssylki": [
+    "https://elpais.com/economia/2026-12-14/el-gobierno-en-funciones-aprobara-este-martes-la-subida-de-las-pensiones-de-2027.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027",
+     "ssylka": "https://elpais.com/economia/2026-12-14/el-gobierno-en-funciones-aprobara-este-martes-la-subida-de-las-pensiones-de-2027.html",
+     "vremya": "2026-12-14T08:52Z"
+    }
+   ]
+  },
   {
    "tema": "La niebla no da tregua y 5 comunidades siguen en aviso con visibilidad de 100-200 metros - EFE - Agencia de noticias",
    "izdaniy": 1,
@@ -28,26 +115,6 @@
      "zagolovok": "La niebla no da tregua y 5 comunidades siguen en aviso con visibilidad de 100-200 metros - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxV0pFbFRvOThSS0g4NkJwN0VSV1RqS0FwNWwzNFJ1Sm9pcUYtakR4bkk1QWlwMVB1bHZrNE94T0Z4UmxTS0Y2ZWdRSXdCVXBtekpCTlRMWUxXVnRJOW5kZWk5NmRlRlcwdjJoLW91UzQ2TXc?oc=5",
      "vremya": "2026-12-14T07:48Z"
-    }
-   ]
-  },
-  {
-   "tema": "Sánchez y Feijóo encaran su cita enfrentados por qué debe hacer el Gobierno en funciones - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-14T07:03Z",
-   "poslednee": "2026-12-14T07:03Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE12NWhVOUxSWGo1bW9Nc3ZHQkt4ek5kQUdsTk5mWWR0Uk1VVTdoX01rQzE2SmFsXzdDcTNGMnRNSHRqNE9tdTlkM1MzVm5nMWMwLWx2Ym9YaV80UkNGVnN2LVdlX0JRR3c3ZnduNS12Tlo3MUdpTlZObmppMU9ScU0?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Sánchez y Feijóo encaran su cita enfrentados por qué debe hacer el Gobierno en funciones - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12NWhVOUxSWGo1bW9Nc3ZHQkt4ek5kQUdsTk5mWWR0Uk1VVTdoX01rQzE2SmFsXzdDcTNGMnRNSHRqNE9tdTlkM1MzVm5nMWMwLWx2Ym9YaV80UkNGVnN2LVdlX0JRR3c3ZnduNS12Tlo3MUdpTlZObmppMU9ScU0?oc=5",
-     "vremya": "2026-12-14T07:03Z"
     }
    ]
   },
