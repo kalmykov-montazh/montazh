@@ -1,10 +1,9 @@
 {
- "obnovleno": "2026-12-14T16:01Z",
+ "obnovleno": "2026-12-14T16:02Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 3 подходящих из 25 свежих",
-  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "RTVE: 0 подходящих из 0 свежих",
+  "RTVE: 1 подходящих из 100 свежих",
   "El País: 0 подходящих из 12 свежих",
   "El Mundo: 2 подходящих из 6 свежих",
   "20minutos: 0 подходящих из 25 свежих",
@@ -206,34 +205,6 @@
    ]
   },
   {
-   "tema": "El Gobierno en funciones aprobará mañana la subida de las pensiones del 3,5% para el año próximo",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-14T10:02Z",
-   "poslednee": "2026-12-14T10:07Z",
-   "ssylki": [
-    "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-aprobara-manana-subida-pensiones-2027-coincidiendo-dato-definitivo-ipc-20261214110254.html",
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-aprobara-manana-subida-las-pensiones-3-5-para-2027_7073049_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno aprobará mañana la subida de las pensiones para 2027, coincidiendo con el dato definitivo del IPC",
-     "ssylka": "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-aprobara-manana-subida-pensiones-2027-coincidiendo-dato-definitivo-ipc-20261214110254.html",
-     "vremya": "2026-12-14T10:02Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno en funciones aprobará mañana la subida de las pensiones del 3,5% para el año próximo",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-aprobara-manana-subida-las-pensiones-3-5-para-2027_7073049_0.html",
-     "vremya": "2026-12-14T10:07Z"
-    }
-   ]
-  },
-  {
    "tema": "El Gobierno francés sobrevive a cuatro mociones de censura en un solo día gracias al grupo parlamentario de Le Pen",
    "izdaniy": 1,
    "izdaniya": [
@@ -249,6 +220,26 @@
      "izd": "El Mundo",
      "zagolovok": "El Gobierno francés sobrevive a cuatro mociones de censura en un solo día gracias al grupo parlamentario de Le Pen",
      "ssylka": "https://www.elmundo.es/internacional/2026/12/14/6b200b47e9cf4aab368b459e.html",
+     "vremya": "2026-12-14T15:35Z"
+    }
+   ]
+  },
+  {
+   "tema": "Imserso alerta de una estafa: trabajadores falsos llaman a sus clientes para pedirles datos bancarios - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-14T15:35Z",
+   "poslednee": "2026-12-14T15:35Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ25YNWhxa1o3T3BQVXF0Z04wNXVoN2VEemtBa3pNZThGbjBSYlhhZV8tYWpKTVQyTjB3d0FSMFV3NmNTN0EydWtDUkQ1SXRQU21JbWx1MEUwLThrX0RfdFpaR2JIMjZFN0x1MDNOWHRrSm1STEZBQXM1NTFfRlg1VFlpSC1mcjBfbUlfam9aMmxMM042aks0Y3NoQzdybnZfS2NOZkFUNGk?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Imserso alerta de una estafa: trabajadores falsos llaman a sus clientes para pedirles datos bancarios - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ25YNWhxa1o3T3BQVXF0Z04wNXVoN2VEemtBa3pNZThGbjBSYlhhZV8tYWpKTVQyTjB3d0FSMFV3NmNTN0EydWtDUkQ1SXRQU21JbWx1MEUwLThrX0RfdFpaR2JIMjZFN0x1MDNOWHRrSm1STEZBQXM1NTFfRlg1VFlpSC1mcjBfbUlfam9aMmxMM042aks0Y3NoQzdybnZfS2NOZkFUNGk?oc=5",
      "vremya": "2026-12-14T15:35Z"
     }
    ]
@@ -838,6 +829,26 @@
      "zagolovok": "El hijo mayor de Rob Reiner niega que hubiese una discusión entre su hermano Nick y sus padres horas antes de sus asesinatos",
      "ssylka": "https://elpais.com/gente/2026-12-14/el-hijo-mayor-de-rob-reiner-niega-que-hubiese-una-discusion-entre-su-hermano-nick-y-sus-padres-horas-antes-de-sus-asesinatos.html",
      "vremya": "2026-12-14T10:17Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno en funciones aprobará mañana la subida de las pensiones del 3,5% para el año próximo",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-14T10:07Z",
+   "poslednee": "2026-12-14T10:07Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-aprobara-manana-subida-las-pensiones-3-5-para-2027_7073049_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno en funciones aprobará mañana la subida de las pensiones del 3,5% para el año próximo",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-aprobara-manana-subida-las-pensiones-3-5-para-2027_7073049_0.html",
+     "vremya": "2026-12-14T10:07Z"
     }
    ]
   }
