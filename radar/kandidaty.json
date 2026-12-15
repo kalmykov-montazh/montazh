@@ -1,13 +1,15 @@
 {
- "obnovleno": "2026-12-15T17:29Z",
+ "obnovleno": "2026-12-15T17:49Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 20 свежих",
+  "EFE: 3 подходящих из 21 свежих",
   "RTVE: 1 подходящих из 99 свежих",
-  "El País: 0 подходящих из 19 свежих",
-  "El Mundo: 4 подходящих из 11 свежих",
-  "20minutos: 6 подходящих из 23 свежих",
-  "Europa Press: 0 подходящих из 4 свежих",
+  "El País: 0 подходящих из 16 свежих",
+  "El Mundo: 2 подходящих из 9 свежих",
+  "20minutos: 7 подходящих из 20 свежих",
+  "Europa Press: https://www.europapress.es/rss/rss.aspx — ошибка URLError",
+  "Europa Press: https://www.europapress.es/rss/rss.aspx?ch=00066 — ошибка URLError",
+  "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 3 свежих"
  ],
  "temy": [
@@ -333,6 +335,26 @@
      "zagolovok": "Moncloa sigue defendiendo la inocencia del ex fiscal general y mantiene la puerta abierta a su indulto: \"Queda un próximo Consejo de Ministros\"",
      "ssylka": "https://www.elmundo.es/espana/2026/12/15/6b21309ce9cf4a1a7a8b459b.html",
      "vremya": "2026-12-15T12:24Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Fiscalía pide al Supremo investigar el patrimonio de Ábalos, que ofrece su pensión para pagar las multas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-15T17:02Z",
+   "poslednee": "2026-12-15T17:02Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/fiscalia-pide-supremo-investigar-patrimonio-abalos-que-ofrece-su-pension-para-pagar-las-multas_7073888_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La Fiscalía pide al Supremo investigar el patrimonio de Ábalos, que ofrece su pensión para pagar las multas",
+     "ssylka": "https://www.20minutos.es/nacional/fiscalia-pide-supremo-investigar-patrimonio-abalos-que-ofrece-su-pension-para-pagar-las-multas_7073888_0.html",
+     "vremya": "2026-12-15T17:02Z"
     }
    ]
   },
