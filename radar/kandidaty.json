@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-15T18:49Z",
+ "obnovleno": "2026-12-15T19:10Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 27 свежих",
-  "RTVE: 4 подходящих из 96 свежих",
-  "El País: 0 подходящих из 13 свежих",
-  "El Mundo: 0 подходящих из 6 свежих",
-  "20minutos: 4 подходящих из 28 свежих",
-  "Europa Press: 1 подходящих из 5 свежих",
-  "Expansión: 0 подходящих из 2 свежих"
+  "EFE: 1 подходящих из 22 свежих",
+  "RTVE: 3 подходящих из 99 свежих",
+  "El País: 0 подходящих из 15 свежих",
+  "El Mundo: 0 подходящих из 9 свежих",
+  "20minutos: 1 подходящих из 23 свежих",
+  "Europa Press: 1 подходящих из 7 свежих",
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
@@ -19,22 +19,15 @@
     "El Mundo",
     "RTVE"
    ],
-   "pervoe": "2026-12-15T13:04Z",
+   "pervoe": "2026-12-15T13:57Z",
    "poslednee": "2026-12-15T16:29Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnVmeXdkVjNyM0NnVGVKRE1MVVdpYlpya1dieGpZV2s3cm9aQzZNOFlUZ2Fid0xVaVpjMDZ6TnMxemZDWmFTbWR6NGFHRjJ2dWx1dGV3b2VHMlo2SDNweXBpZzB4MzJ2TVgxbVpzUFhiTWZxMEhpZEc0cS1pSFNfS2lMU2xWVUN4OExlVDhFeWxlZzJSYkE?oc=5",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYTBEM0FDWWRFMHhKR1ctSzU1dkZwQ29rTUdmQms5ZzQxTURLWHBIU1BLWDNqblMtN3pnZ2toYkg3blYtNElKeEhLUHlnTS1LbV9uSWJ1NzVfam4yaUE0V2k2aGIyX2EySlBmQVROMllPcFZGQ25rakFyX3dCaXRpTkFpNnp2Z2dyNWcyY25RcGl5UnVZZkhBY2NkaTEyZlJIVEEzWmpYdWEzUQ?oc=5",
     "https://www.20minutos.es/melilla/vox-recurre-supremo-las-elecciones-melilla-exige-su-nulidad-repeticion-electoral-ciudad-autonoma_7073781_0.html",
     "https://www.elmundo.es/espana/2026/12/15/6b21543be9cf4acb1f8b4576.html",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMzBRWnFLMS1Mb3VUSDJDemV6cm1iOE5NSmhyOVNXWTlHbTc0NmhENm9vNWYtNE5mZkNTUkV0dHZxbWl5X0ZNTWNKRUxWRjFfTGx2bWIzenFjNU9VTmhzODBkek5Fb3FTalpZODFVMm9FZU5SeDZIWF95NmhrckFCMG4tZmdINl9ibWJJdmIwekdEQQ?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Victoria en Ronda I.-Campan: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnVmeXdkVjNyM0NnVGVKRE1MVVdpYlpya1dieGpZV2s3cm9aQzZNOFlUZ2Fid0xVaVpjMDZ6TnMxemZDWmFTbWR6NGFHRjJ2dWx1dGV3b2VHMlo2SDNweXBpZzB4MzJ2TVgxbVpzUFhiTWZxMEhpZEc0cS1pSFNfS2lMU2xWVUN4OExlVDhFeWxlZzJSYkE?oc=5",
-     "vremya": "2026-12-15T13:04Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Vox pide a la Junta Electoral de Melilla que eleve al Supremo los resultados de las elecciones - RTVE.es",
@@ -74,7 +67,9 @@
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTUZCVVFDNGNVWnZNbGpWSlp1TVBlUkRGdGdid0VMUHVUWnhMbEJVRE85OVZHczBtYzFPQmIybDNzRE5meXFuanpVS0E0OXZ1YUFBdTR6Nm1yZjhoUVR1NFoxR05DdXBtdldZVnlyLWoxXzgta01QNmZyYlc4TmhlQmFOdkpJTm5yRDU3bkwwbmJuenc?oc=5",
     "https://www.expansion.com/economia/2026/12/15/gobierno-congela-cuotas-autonomos-2027-pospone-subida-segundo-ano.html",
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdGpCdVJvbmRCaEgzSk90TENzYlc1dGZJVnBPeHpIajdfcnF3cDBLN0tZUDFHWkZnTjZ6TWtFbXJLR0o0QjU4OUZEcWU5Skd1SVBpNGkwcDVvVGM1dHlUQVFiTGhpOEN6QjNWNXhmdkUxZG5XdjIzQzZxNTFETGpYWElLTENWMzhFdGw0VmthSk8yQ2RzbF80M3E3WEs4cXdpV1dKdC1jRXNDNXY1d253U2xhbnhvbDhVR1ZrdmQ3Q3Vvb0F2?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnA0em9nZF8xZWRyUGdKNHAzVzY5OHI5ckRiTTVEcVJNSWJ5Z0VwS1p4UFFSZldXOTVrRlNXdng1T2Q3VEZHU1VKRDRfNnAwc1daYnRTZFpJYzRkX3A3RTJrTU5EMXR2Y0M0ZWRqN084elNUWGJCY3c3Qmg3MTJhaWJxS1JDOFVnVnFoWTRfeTR1TTAwbWdaaw?oc=5",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWNMbEJVYUxwaVdNY1Z4MEFDU0liM0hULXVvUjZxdkpiamMyVGItSXZnbEtHdWpGVnpxUEhBRXpCRkxjc2FjZGVheVVTZVo1cUVkSnBVTGtfMzNyUm45Y25yNTd5dW95V25tX1FTQ1pWVktCQXVmWnc3NURKbWhHTzhXdEpVSTRQN3kzeGxGZUpIUW00NDFuemcyS3lMZw?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPclA1YXBVX05lNm0tQUxlWTZ0YTFNbGc3c2ZEdmpObENMWW5UZzByamdPVVBfdWp3X0MtQnBxNDNrTkJfc3oyeGpwU3RCWlQzalVYRUNZc3Bmam9aNkx0U1h2MzR6Y1VhUEFrRy1RYUtJbTVESUZtaFR6TzNKbWJOcFplQWotUQ?oc=5",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MaHFvOUlCbC1pNUdaV1lWYXVRTmIyLU1IcGxueGNPLVlUbUY4Mlh4amZYQ28zVktLSlB2NjRKQkNtOFdDTHRoZS1iZFVpcVNYbDh3TUJnQ0JiZXhfUGpJeTZONTlPSllaMDB0UkJYbnFFN19oSHc?oc=5"
    ],
    "zametki": [
@@ -98,9 +93,21 @@
     },
     {
      "izd": "EFE",
+     "zagolovok": "El IPC modera su subida al 3,9 % en Asturias en noviembre - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnA0em9nZF8xZWRyUGdKNHAzVzY5OHI5ckRiTTVEcVJNSWJ5Z0VwS1p4UFFSZldXOTVrRlNXdng1T2Q3VEZHU1VKRDRfNnAwc1daYnRTZFpJYzRkX3A3RTJrTU5EMXR2Y0M0ZWRqN084elNUWGJCY3c3Qmg3MTJhaWJxS1JDOFVnVnFoWTRfeTR1TTAwbWdaaw?oc=5",
+     "vremya": "2026-12-15T13:30Z"
+    },
+    {
+     "izd": "EFE",
      "zagolovok": "Las pensiones subirán un 3,5 % en 2027 y las mínimas hasta un 14,2 % - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWNMbEJVYUxwaVdNY1Z4MEFDU0liM0hULXVvUjZxdkpiamMyVGItSXZnbEtHdWpGVnpxUEhBRXpCRkxjc2FjZGVheVVTZVo1cUVkSnBVTGtfMzNyUm45Y25yNTd5dW95V25tX1FTQ1pWVktCQXVmWnc3NURKbWhHTzhXdEpVSTRQN3kzeGxGZUpIUW00NDFuemcyS3lMZw?oc=5",
      "vremya": "2026-12-15T14:19Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La inflación en noviembre se modera en Extremadura hasta el 4,1% - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPclA1YXBVX05lNm0tQUxlWTZ0YTFNbGc3c2ZEdmpObENMWW5UZzByamdPVVBfdWp3X0MtQnBxNDNrTkJfc3oyeGpwU3RCWlQzalVYRUNZc3Bmam9aNkx0U1h2MzR6Y1VhUEFrRy1RYUtJbTVESUZtaFR6TzNKbWJOcFplQWotUQ?oc=5",
+     "vremya": "2026-12-15T16:06Z"
     },
     {
      "izd": "EFE",
@@ -412,54 +419,6 @@
    ]
   },
   {
-   "tema": "La inflación en noviembre se modera en Extremadura hasta el 4,1% - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T12:58Z",
-   "poslednee": "2026-12-15T16:06Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOXzZsTDVidjhpVmJXUWZHWHJBVjlaOXZzN1psc2pUd29ST0JWSFVZdV9MYnNBSFdDNUFLdE9hWVZnVldKQnNYRHpnMUVHbk1NNnl6bGFjeEdnQnFDMFhqR1drV3VwVHg4b2N4eDZmY3BWeU5tbDJWQW9qWHVZTmkyaWdwQnB5ekVWTm4wd19yVzVfZW5sN1gyWThwZzg3eXpHa0VlamVxN0poTTVNdTNFbFFBR25WOXU2b2lQNXM3ZmFXZmM?oc=5",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnA0em9nZF8xZWRyUGdKNHAzVzY5OHI5ckRiTTVEcVJNSWJ5Z0VwS1p4UFFSZldXOTVrRlNXdng1T2Q3VEZHU1VKRDRfNnAwc1daYnRTZFpJYzRkX3A3RTJrTU5EMXR2Y0M0ZWRqN084elNUWGJCY3c3Qmg3MTJhaWJxS1JDOFVnVnFoWTRfeTR1TTAwbWdaaw?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPclA1YXBVX05lNm0tQUxlWTZ0YTFNbGc3c2ZEdmpObENMWW5UZzByamdPVVBfdWp3X0MtQnBxNDNrTkJfc3oyeGpwU3RCWlQzalVYRUNZc3Bmam9aNkx0U1h2MzR6Y1VhUEFrRy1RYUtJbTVESUZtaFR6TzNKbWJOcFplQWotUQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La tasa anual de los precios riojanos sube al 4,1% en noviembre por el alza de la vivienda - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOXzZsTDVidjhpVmJXUWZHWHJBVjlaOXZzN1psc2pUd29ST0JWSFVZdV9MYnNBSFdDNUFLdE9hWVZnVldKQnNYRHpnMUVHbk1NNnl6bGFjeEdnQnFDMFhqR1drV3VwVHg4b2N4eDZmY3BWeU5tbDJWQW9qWHVZTmkyaWdwQnB5ekVWTm4wd19yVzVfZW5sN1gyWThwZzg3eXpHa0VlamVxN0poTTVNdTNFbFFBR25WOXU2b2lQNXM3ZmFXZmM?oc=5",
-     "vremya": "2026-12-15T12:58Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El IPC modera su subida al 3,9 % en Asturias en noviembre - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnA0em9nZF8xZWRyUGdKNHAzVzY5OHI5ckRiTTVEcVJNSWJ5Z0VwS1p4UFFSZldXOTVrRlNXdng1T2Q3VEZHU1VKRDRfNnAwc1daYnRTZFpJYzRkX3A3RTJrTU5EMXR2Y0M0ZWRqN084elNUWGJCY3c3Qmg3MTJhaWJxS1JDOFVnVnFoWTRfeTR1TTAwbWdaaw?oc=5",
-     "vremya": "2026-12-15T13:30Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El aval joven de vivienda llegará hasta los 40 años y familias numerosas y monoparentales - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5",
-     "vremya": "2026-12-15T14:59Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El aval joven de vivienda llegará hasta los 40 años y familias monoparentales - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5",
-     "vremya": "2026-12-15T15:00Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La inflación en noviembre se modera en Extremadura hasta el 4,1% - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPclA1YXBVX05lNm0tQUxlWTZ0YTFNbGc3c2ZEdmpObENMWW5UZzByamdPVVBfdWp3X0MtQnBxNDNrTkJfc3oyeGpwU3RCWlQzalVYRUNZc3Bmam9aNkx0U1h2MzR6Y1VhUEFrRy1RYUtJbTVESUZtaFR6TzNKbWJOcFplQWotUQ?oc=5",
-     "vremya": "2026-12-15T16:06Z"
-    }
-   ]
-  },
-  {
    "tema": "Coursera presenta AI Series: 12 planes de aprendizaje curados por expertos para ayudar a los profesionales a aplicar la IA en su campo - EFE Comunica",
    "izdaniy": 1,
    "izdaniya": [
@@ -496,6 +455,33 @@
      "zagolovok": "El Gobierno exige explicaciones a Feijóo por una sentencia del 'caso Kitchen' \"de extraordinaria gravedad\"",
      "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-exige-explicaciones-feijoo-sentencia-caso-kitchen-extraordinaria-gravedad-20261215160257.html",
      "vremya": "2026-12-15T15:02Z"
+    }
+   ]
+  },
+  {
+   "tema": "El aval joven de vivienda llegará hasta los 40 años y familias monoparentales - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-15T14:59Z",
+   "poslednee": "2026-12-15T15:00Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El aval joven de vivienda llegará hasta los 40 años y familias numerosas y monoparentales - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5",
+     "vremya": "2026-12-15T14:59Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El aval joven de vivienda llegará hasta los 40 años y familias monoparentales - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5",
+     "vremya": "2026-12-15T15:00Z"
     }
    ]
   },
@@ -663,46 +649,6 @@
      "zagolovok": "Descubren en Granada una fortificación de 4.500 años de antigüedad y una vivienda de la Edad del Bronce",
      "ssylka": "https://www.20minutos.es/andalucia/granada/descubren-orce-granada-una-fortificacion-4-500-anos-antigueedad-una-vivienda-edad-bronce_7073746_0.html",
      "vremya": "2026-12-15T13:12Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno exige \"transparencia\" a PP y Vox en sus negociaciones porque afectan a \"derechos de millones ciudadanos\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-15T13:09Z",
-   "poslednee": "2026-12-15T13:09Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-gobierno-exige-transparencia-pp-vox-negociaciones-porque-afectan-derechos-millones-ciudadanos-20261215140955.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno exige \"transparencia\" a PP y Vox en sus negociaciones porque afectan a \"derechos de millones ciudadanos\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-exige-transparencia-pp-vox-negociaciones-porque-afectan-derechos-millones-ciudadanos-20261215140955.html",
-     "vremya": "2026-12-15T13:09Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Fiscalía pide 56 años y medio de prisión y una multa de más de 15 millones para José Luis Moreno por delitos de estafa y falsedad documental",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-15T12:52Z",
-   "poslednee": "2026-12-15T12:52Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/15/6b212ef7e4d4d8152b8b45ab.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La Fiscalía pide 56 años y medio de prisión y una multa de más de 15 millones para José Luis Moreno por delitos de estafa y falsedad documental",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/15/6b212ef7e4d4d8152b8b45ab.html",
-     "vremya": "2026-12-15T12:52Z"
     }
    ]
   }
