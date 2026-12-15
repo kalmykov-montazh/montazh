@@ -1,18 +1,66 @@
 {
- "obnovleno": "2026-12-15T15:48Z",
+ "obnovleno": "2026-12-15T16:08Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 32 свежих",
-  "RTVE: 2 подходящих из 99 свежих",
-  "El País: 1 подходящих из 10 свежих",
-  "El Mundo: 0 подходящих из 10 свежих",
-  "20minutos: 4 подходящих из 23 свежих",
-  "Europa Press: https://www.europapress.es/rss/rss.aspx — ошибка URLError",
-  "Europa Press: https://www.europapress.es/rss/rss.aspx?ch=00066 — ошибка URLError",
-  "Europa Press: 0 подходящих из 0 свежих",
+  "EFE: 6 подходящих из 33 свежих",
+  "RTVE: 1 подходящих из 99 свежих",
+  "El País: 0 подходящих из 14 свежих",
+  "El Mundo: 3 подходящих из 11 свежих",
+  "20minutos: 1 подходящих из 19 свежих",
+  "Europa Press: 2 подходящих из 5 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "Vox recurre ante el Supremo los resultados de las elecciones en Melilla y pide repetirlas en tres meses",
+   "izdaniy": 3,
+   "izdaniya": [
+    "20minutos",
+    "El Mundo",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-15T12:37Z",
+   "poslednee": "2026-12-15T16:04Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUE10czBuOFhpLXVKb2RKS0E2QnR4c05tVFZOZXpqSVBEbDJqOF9uQ2E0T0ItVG81dXZWNGlwTjkwVl83VVE1UXFWdDNISVVFMUxzcnpGWjlsTDRMZGlfZG9aZ0pON0x1UDB5eWFmWXQ3MjE0N1BqVHZvbHMwaXhvV0RUWjR1RkVIdElR?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnVmeXdkVjNyM0NnVGVKRE1MVVdpYlpya1dieGpZV2s3cm9aQzZNOFlUZ2Fid0xVaVpjMDZ6TnMxemZDWmFTbWR6NGFHRjJ2dWx1dGV3b2VHMlo2SDNweXBpZzB4MzJ2TVgxbVpzUFhiTWZxMEhpZEc0cS1pSFNfS2lMU2xWVUN4OExlVDhFeWxlZzJSYkE?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYTBEM0FDWWRFMHhKR1ctSzU1dkZwQ29rTUdmQms5ZzQxTURLWHBIU1BLWDNqblMtN3pnZ2toYkg3blYtNElKeEhLUHlnTS1LbV9uSWJ1NzVfam4yaUE0V2k2aGIyX2EySlBmQVROMllPcFZGQ25rakFyX3dCaXRpTkFpNnp2Z2dyNWcyY25RcGl5UnVZZkhBY2NkaTEyZlJIVEEzWmpYdWEzUQ?oc=5",
+    "https://www.20minutos.es/melilla/vox-recurre-supremo-las-elecciones-melilla-exige-su-nulidad-repeticion-electoral-ciudad-autonoma_7073781_0.html",
+    "https://www.elmundo.es/espana/2026/12/15/6b21543be9cf4acb1f8b4576.html"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2026 al Congreso | 29N - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUE10czBuOFhpLXVKb2RKS0E2QnR4c05tVFZOZXpqSVBEbDJqOF9uQ2E0T0ItVG81dXZWNGlwTjkwVl83VVE1UXFWdDNISVVFMUxzcnpGWjlsTDRMZGlfZG9aZ0pON0x1UDB5eWFmWXQ3MjE0N1BqVHZvbHMwaXhvV0RUWjR1RkVIdElR?oc=5",
+     "vremya": "2026-12-15T12:37Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Victoria en Ronda I.-Campan: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnVmeXdkVjNyM0NnVGVKRE1MVVdpYlpya1dieGpZV2s3cm9aQzZNOFlUZ2Fid0xVaVpjMDZ6TnMxemZDWmFTbWR6NGFHRjJ2dWx1dGV3b2VHMlo2SDNweXBpZzB4MzJ2TVgxbVpzUFhiTWZxMEhpZEc0cS1pSFNfS2lMU2xWVUN4OExlVDhFeWxlZzJSYkE?oc=5",
+     "vremya": "2026-12-15T13:04Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Vox pide a la Junta Electoral de Melilla que eleve al Supremo los resultados de las elecciones - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYTBEM0FDWWRFMHhKR1ctSzU1dkZwQ29rTUdmQms5ZzQxTURLWHBIU1BLWDNqblMtN3pnZ2toYkg3blYtNElKeEhLUHlnTS1LbV9uSWJ1NzVfam4yaUE0V2k2aGIyX2EySlBmQVROMllPcFZGQ25rakFyX3dCaXRpTkFpNnp2Z2dyNWcyY25RcGl5UnVZZkhBY2NkaTEyZlJIVEEzWmpYdWEzUQ?oc=5",
+     "vremya": "2026-12-15T13:57Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Vox pide a la Junta Electoral que eleve hasta el Supremo los resultados del 29N en Melilla: exige su nulidad y la repetición de las elecciones",
+     "ssylka": "https://www.20minutos.es/melilla/vox-recurre-supremo-las-elecciones-melilla-exige-su-nulidad-repeticion-electoral-ciudad-autonoma_7073781_0.html",
+     "vremya": "2026-12-15T14:29Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Vox recurre ante el Supremo los resultados de las elecciones en Melilla y pide repetirlas en tres meses",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/15/6b21543be9cf4acb1f8b4576.html",
+     "vremya": "2026-12-15T16:04Z"
+    }
+   ]
+  },
   {
    "tema": "El Constitucional suspende la ley del ‘concebido no nacido’ de Ayuso por el recurso del Gobierno",
    "izdaniy": 3,
@@ -53,48 +101,6 @@
      "zagolovok": "El Constitucional suspende la ley del ‘concebido no nacido’ de Ayuso por el recurso del Gobierno",
      "ssylka": "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-ley-del-concebido-no-nacido-de-ayuso-por-el-recurso-del-gobierno.html",
      "vremya": "2026-12-15T13:45Z"
-    }
-   ]
-  },
-  {
-   "tema": "Vox pide a la Junta Electoral que eleve hasta el Supremo los resultados del 29N en Melilla: exige su nulidad y la repetición de las elecciones",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-15T12:37Z",
-   "poslednee": "2026-12-15T14:29Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUE10czBuOFhpLXVKb2RKS0E2QnR4c05tVFZOZXpqSVBEbDJqOF9uQ2E0T0ItVG81dXZWNGlwTjkwVl83VVE1UXFWdDNISVVFMUxzcnpGWjlsTDRMZGlfZG9aZ0pON0x1UDB5eWFmWXQ3MjE0N1BqVHZvbHMwaXhvV0RUWjR1RkVIdElR?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnVmeXdkVjNyM0NnVGVKRE1MVVdpYlpya1dieGpZV2s3cm9aQzZNOFlUZ2Fid0xVaVpjMDZ6TnMxemZDWmFTbWR6NGFHRjJ2dWx1dGV3b2VHMlo2SDNweXBpZzB4MzJ2TVgxbVpzUFhiTWZxMEhpZEc0cS1pSFNfS2lMU2xWVUN4OExlVDhFeWxlZzJSYkE?oc=5",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYTBEM0FDWWRFMHhKR1ctSzU1dkZwQ29rTUdmQms5ZzQxTURLWHBIU1BLWDNqblMtN3pnZ2toYkg3blYtNElKeEhLUHlnTS1LbV9uSWJ1NzVfam4yaUE0V2k2aGIyX2EySlBmQVROMllPcFZGQ25rakFyX3dCaXRpTkFpNnp2Z2dyNWcyY25RcGl5UnVZZkhBY2NkaTEyZlJIVEEzWmpYdWEzUQ?oc=5",
-    "https://www.20minutos.es/melilla/vox-recurre-supremo-las-elecciones-melilla-exige-su-nulidad-repeticion-electoral-ciudad-autonoma_7073781_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2026 al Congreso | 29N - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUE10czBuOFhpLXVKb2RKS0E2QnR4c05tVFZOZXpqSVBEbDJqOF9uQ2E0T0ItVG81dXZWNGlwTjkwVl83VVE1UXFWdDNISVVFMUxzcnpGWjlsTDRMZGlfZG9aZ0pON0x1UDB5eWFmWXQ3MjE0N1BqVHZvbHMwaXhvV0RUWjR1RkVIdElR?oc=5",
-     "vremya": "2026-12-15T12:37Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Victoria en Ronda I.-Campan: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnVmeXdkVjNyM0NnVGVKRE1MVVdpYlpya1dieGpZV2s3cm9aQzZNOFlUZ2Fid0xVaVpjMDZ6TnMxemZDWmFTbWR6NGFHRjJ2dWx1dGV3b2VHMlo2SDNweXBpZzB4MzJ2TVgxbVpzUFhiTWZxMEhpZEc0cS1pSFNfS2lMU2xWVUN4OExlVDhFeWxlZzJSYkE?oc=5",
-     "vremya": "2026-12-15T13:04Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Vox pide a la Junta Electoral de Melilla que eleve al Supremo los resultados de las elecciones - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYTBEM0FDWWRFMHhKR1ctSzU1dkZwQ29rTUdmQms5ZzQxTURLWHBIU1BLWDNqblMtN3pnZ2toYkg3blYtNElKeEhLUHlnTS1LbV9uSWJ1NzVfam4yaUE0V2k2aGIyX2EySlBmQVROMllPcFZGQ25rakFyX3dCaXRpTkFpNnp2Z2dyNWcyY25RcGl5UnVZZkhBY2NkaTEyZlJIVEEzWmpYdWEzUQ?oc=5",
-     "vremya": "2026-12-15T13:57Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Vox pide a la Junta Electoral que eleve hasta el Supremo los resultados del 29N en Melilla: exige su nulidad y la repetición de las elecciones",
-     "ssylka": "https://www.20minutos.es/melilla/vox-recurre-supremo-las-elecciones-melilla-exige-su-nulidad-repeticion-electoral-ciudad-autonoma_7073781_0.html",
-     "vremya": "2026-12-15T14:29Z"
     }
    ]
   },
@@ -274,6 +280,81 @@
    ]
   },
   {
+   "tema": "La inflación en noviembre se modera en Extremadura hasta el 4,1% - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-15T12:45Z",
+   "poslednee": "2026-12-15T16:06Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVFppbUZYREs4M1JJTFhKNm1YRWNNenYtaVQ5aFBQWTVZYmcwMnVVZ0tXSWlWdlk2czlEYVhqbEdfdGZLaVFaVVVXMzN1Y1dDQkF4aE56cnQyYVNWbFZTWmZMc25LT2hEWFRhZWJjZVdna0JBY2VHV29kQ1R0ejVhaTEzblVvT0g3NERpOUxiSWdwdUpTWXVUbkRab0w1cUZiUUlFU0t5TQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOXzZsTDVidjhpVmJXUWZHWHJBVjlaOXZzN1psc2pUd29ST0JWSFVZdV9MYnNBSFdDNUFLdE9hWVZnVldKQnNYRHpnMUVHbk1NNnl6bGFjeEdnQnFDMFhqR1drV3VwVHg4b2N4eDZmY3BWeU5tbDJWQW9qWHVZTmkyaWdwQnB5ekVWTm4wd19yVzVfZW5sN1gyWThwZzg3eXpHa0VlamVxN0poTTVNdTNFbFFBR25WOXU2b2lQNXM3ZmFXZmM?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnA0em9nZF8xZWRyUGdKNHAzVzY5OHI5ckRiTTVEcVJNSWJ5Z0VwS1p4UFFSZldXOTVrRlNXdng1T2Q3VEZHU1VKRDRfNnAwc1daYnRTZFpJYzRkX3A3RTJrTU5EMXR2Y0M0ZWRqN084elNUWGJCY3c3Qmg3MTJhaWJxS1JDOFVnVnFoWTRfeTR1TTAwbWdaaw?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPclA1YXBVX05lNm0tQUxlWTZ0YTFNbGc3c2ZEdmpObENMWW5UZzByamdPVVBfdWp3X0MtQnBxNDNrTkJfc3oyeGpwU3RCWlQzalVYRUNZc3Bmam9aNkx0U1h2MzR6Y1VhUEFrRy1RYUtJbTVESUZtaFR6TzNKbWJOcFplQWotUQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La bajada de los carburantes modera nueve décimas la inflación en noviembre, hasta el 4 % - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVFppbUZYREs4M1JJTFhKNm1YRWNNenYtaVQ5aFBQWTVZYmcwMnVVZ0tXSWlWdlk2czlEYVhqbEdfdGZLaVFaVVVXMzN1Y1dDQkF4aE56cnQyYVNWbFZTWmZMc25LT2hEWFRhZWJjZVdna0JBY2VHV29kQ1R0ejVhaTEzblVvT0g3NERpOUxiSWdwdUpTWXVUbkRab0w1cUZiUUlFU0t5TQ?oc=5",
+     "vremya": "2026-12-15T12:45Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La tasa anual de los precios riojanos sube al 4,1% en noviembre por el alza de la vivienda - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOXzZsTDVidjhpVmJXUWZHWHJBVjlaOXZzN1psc2pUd29ST0JWSFVZdV9MYnNBSFdDNUFLdE9hWVZnVldKQnNYRHpnMUVHbk1NNnl6bGFjeEdnQnFDMFhqR1drV3VwVHg4b2N4eDZmY3BWeU5tbDJWQW9qWHVZTmkyaWdwQnB5ekVWTm4wd19yVzVfZW5sN1gyWThwZzg3eXpHa0VlamVxN0poTTVNdTNFbFFBR25WOXU2b2lQNXM3ZmFXZmM?oc=5",
+     "vremya": "2026-12-15T12:58Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El IPC modera su subida al 3,9 % en Asturias en noviembre - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnA0em9nZF8xZWRyUGdKNHAzVzY5OHI5ckRiTTVEcVJNSWJ5Z0VwS1p4UFFSZldXOTVrRlNXdng1T2Q3VEZHU1VKRDRfNnAwc1daYnRTZFpJYzRkX3A3RTJrTU5EMXR2Y0M0ZWRqN084elNUWGJCY3c3Qmg3MTJhaWJxS1JDOFVnVnFoWTRfeTR1TTAwbWdaaw?oc=5",
+     "vremya": "2026-12-15T13:30Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El aval joven de vivienda llegará hasta los 40 años y familias numerosas y monoparentales - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5",
+     "vremya": "2026-12-15T14:59Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El aval joven de vivienda llegará hasta los 40 años y familias monoparentales - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5",
+     "vremya": "2026-12-15T15:00Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La inflación en noviembre se modera en Extremadura hasta el 4,1% - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPclA1YXBVX05lNm0tQUxlWTZ0YTFNbGc3c2ZEdmpObENMWW5UZzByamdPVVBfdWp3X0MtQnBxNDNrTkJfc3oyeGpwU3RCWlQzalVYRUNZc3Bmam9aNkx0U1h2MzR6Y1VhUEFrRy1RYUtJbTVESUZtaFR6TzNKbWJOcFplQWotUQ?oc=5",
+     "vremya": "2026-12-15T16:06Z"
+    }
+   ]
+  },
+  {
+   "tema": "Coursera presenta AI Series: 12 planes de aprendizaje curados por expertos para ayudar a los profesionales a aplicar la IA en su campo - EFE Comunica",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-15T15:49Z",
+   "poslednee": "2026-12-15T15:49Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOY1U4VG91TjRGR2w1aDk1NzBsVlpVeHY4ZndZQXcwM0NRdk1jWC1oQ1RrZ1lmZlJrZWxoSnYtN3pmUWlXR1ROZ0k0VlJTVGs1Uk1hZEZuMlU4TnN5ak1RVC1xM1BKRWgyVVYwcWFLWUMza2VuUW9ZVFpST2FDcGZvWURwNm5iODZadUQwRzdBV2FBam9icmswQ0NnSXc3VWFvNW81VG51Wm1VdFNfUGlyQTNrekNOWW1UY1lGRHNyR0xpTUQyT0pQbm9PdnBCVlh0cjk4Z2VVdWNzc2NyOWVJeEpoRkxqdElhanhyTWRNR0U4RWhC?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Coursera presenta AI Series: 12 planes de aprendizaje curados por expertos para ayudar a los profesionales a aplicar la IA en su campo - EFE Comunica",
+     "ssylka": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOY1U4VG91TjRGR2w1aDk1NzBsVlpVeHY4ZndZQXcwM0NRdk1jWC1oQ1RrZ1lmZlJrZWxoSnYtN3pmUWlXR1ROZ0k0VlJTVGs1Uk1hZEZuMlU4TnN5ak1RVC1xM1BKRWgyVVYwcWFLWUMza2VuUW9ZVFpST2FDcGZvWURwNm5iODZadUQwRzdBV2FBam9icmswQ0NnSXc3VWFvNW81VG51Wm1VdFNfUGlyQTNrekNOWW1UY1lGRHNyR0xpTUQyT0pQbm9PdnBCVlh0cjk4Z2VVdWNzc2NyOWVJeEpoRkxqdElhanhyTWRNR0U4RWhC?oc=5",
+     "vremya": "2026-12-15T15:49Z"
+    }
+   ]
+  },
+  {
    "tema": "Renfe reanuda este jueves sus servicios Avant entre Madrid, Ciudad Real y Puertollano - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -310,54 +391,6 @@
      "zagolovok": "El Gobierno exige explicaciones a Feijóo por una sentencia del 'caso Kitchen' \"de extraordinaria gravedad\"",
      "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-exige-explicaciones-feijoo-sentencia-caso-kitchen-extraordinaria-gravedad-20261215160257.html",
      "vremya": "2026-12-15T15:02Z"
-    }
-   ]
-  },
-  {
-   "tema": "El aval joven de vivienda llegará hasta los 40 años y familias monoparentales - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T12:45Z",
-   "poslednee": "2026-12-15T15:00Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVFppbUZYREs4M1JJTFhKNm1YRWNNenYtaVQ5aFBQWTVZYmcwMnVVZ0tXSWlWdlk2czlEYVhqbEdfdGZLaVFaVVVXMzN1Y1dDQkF4aE56cnQyYVNWbFZTWmZMc25LT2hEWFRhZWJjZVdna0JBY2VHV29kQ1R0ejVhaTEzblVvT0g3NERpOUxiSWdwdUpTWXVUbkRab0w1cUZiUUlFU0t5TQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOXzZsTDVidjhpVmJXUWZHWHJBVjlaOXZzN1psc2pUd29ST0JWSFVZdV9MYnNBSFdDNUFLdE9hWVZnVldKQnNYRHpnMUVHbk1NNnl6bGFjeEdnQnFDMFhqR1drV3VwVHg4b2N4eDZmY3BWeU5tbDJWQW9qWHVZTmkyaWdwQnB5ekVWTm4wd19yVzVfZW5sN1gyWThwZzg3eXpHa0VlamVxN0poTTVNdTNFbFFBR25WOXU2b2lQNXM3ZmFXZmM?oc=5",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnA0em9nZF8xZWRyUGdKNHAzVzY5OHI5ckRiTTVEcVJNSWJ5Z0VwS1p4UFFSZldXOTVrRlNXdng1T2Q3VEZHU1VKRDRfNnAwc1daYnRTZFpJYzRkX3A3RTJrTU5EMXR2Y0M0ZWRqN084elNUWGJCY3c3Qmg3MTJhaWJxS1JDOFVnVnFoWTRfeTR1TTAwbWdaaw?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La bajada de los carburantes modera nueve décimas la inflación en noviembre, hasta el 4 % - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVFppbUZYREs4M1JJTFhKNm1YRWNNenYtaVQ5aFBQWTVZYmcwMnVVZ0tXSWlWdlk2czlEYVhqbEdfdGZLaVFaVVVXMzN1Y1dDQkF4aE56cnQyYVNWbFZTWmZMc25LT2hEWFRhZWJjZVdna0JBY2VHV29kQ1R0ejVhaTEzblVvT0g3NERpOUxiSWdwdUpTWXVUbkRab0w1cUZiUUlFU0t5TQ?oc=5",
-     "vremya": "2026-12-15T12:45Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La tasa anual de los precios riojanos sube al 4,1% en noviembre por el alza de la vivienda - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOXzZsTDVidjhpVmJXUWZHWHJBVjlaOXZzN1psc2pUd29ST0JWSFVZdV9MYnNBSFdDNUFLdE9hWVZnVldKQnNYRHpnMUVHbk1NNnl6bGFjeEdnQnFDMFhqR1drV3VwVHg4b2N4eDZmY3BWeU5tbDJWQW9qWHVZTmkyaWdwQnB5ekVWTm4wd19yVzVfZW5sN1gyWThwZzg3eXpHa0VlamVxN0poTTVNdTNFbFFBR25WOXU2b2lQNXM3ZmFXZmM?oc=5",
-     "vremya": "2026-12-15T12:58Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El IPC modera su subida al 3,9 % en Asturias en noviembre - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnA0em9nZF8xZWRyUGdKNHAzVzY5OHI5ckRiTTVEcVJNSWJ5Z0VwS1p4UFFSZldXOTVrRlNXdng1T2Q3VEZHU1VKRDRfNnAwc1daYnRTZFpJYzRkX3A3RTJrTU5EMXR2Y0M0ZWRqN084elNUWGJCY3c3Qmg3MTJhaWJxS1JDOFVnVnFoWTRfeTR1TTAwbWdaaw?oc=5",
-     "vremya": "2026-12-15T13:30Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El aval joven de vivienda llegará hasta los 40 años y familias numerosas y monoparentales - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5",
-     "vremya": "2026-12-15T14:59Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El aval joven de vivienda llegará hasta los 40 años y familias monoparentales - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5",
-     "vremya": "2026-12-15T15:00Z"
     }
    ]
   },
@@ -665,46 +698,6 @@
      "zagolovok": "El estudiante español muerto en una avalancha en Bulgaria quedó sepultado por dos metros de nieve: \"Cometieron un error\"",
      "ssylka": "https://www.20minutos.es/internacional/estudiante-espanol-muerto-una-avalancha-bulgaria-quedo-sepultado-por-dos-metros-nieve-cometieron-un-error_7073598_0.html",
      "vremya": "2026-12-15T10:19Z"
-    }
-   ]
-  },
-  {
-   "tema": "Multan al protagonista de 'Lupin' por insultar a un agente ferroviario en una discusión por su perro",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-15T10:04Z",
-   "poslednee": "2026-12-15T10:04Z",
-   "ssylki": [
-    "https://www.20minutos.es/gente/multan-omar-sy-protagonista-lupin-por-insultar-un-agente-ferroviario-una-discusion-por-su-perro_7073593_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Multan al protagonista de 'Lupin' por insultar a un agente ferroviario en una discusión por su perro",
-     "ssylka": "https://www.20minutos.es/gente/multan-omar-sy-protagonista-lupin-por-insultar-un-agente-ferroviario-una-discusion-por-su-perro_7073593_0.html",
-     "vremya": "2026-12-15T10:04Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno de Ayuso endurece los requisitos para acceder a las ayudas por nacimiento o adopción múltiple",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-15T09:59Z",
-   "poslednee": "2026-12-15T09:59Z",
-   "ssylki": [
-    "https://elpais.com/espana/madrid/2026-12-15/el-gobierno-de-ayuso-endurece-requisitos-para-acceder-a-ayudas-por-nacimiento-o-adopcion-multiple.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Gobierno de Ayuso endurece los requisitos para acceder a las ayudas por nacimiento o adopción múltiple",
-     "ssylka": "https://elpais.com/espana/madrid/2026-12-15/el-gobierno-de-ayuso-endurece-requisitos-para-acceder-a-ayudas-por-nacimiento-o-adopcion-multiple.html",
-     "vremya": "2026-12-15T09:59Z"
     }
    ]
   }
