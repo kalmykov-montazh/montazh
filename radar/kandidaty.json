@@ -1,52 +1,99 @@
 {
- "obnovleno": "2026-12-15T10:57Z",
+ "obnovleno": "2026-12-15T14:07Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 21 свежих",
-  "RTVE: 8 подходящих из 99 свежих",
-  "El País: 3 подходящих из 15 свежих",
-  "El Mundo: 0 подходящих из 13 свежих",
-  "20minutos: 5 подходящих из 34 свежих",
-  "Europa Press: 0 подходящих из 8 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "EFE: 9 подходящих из 49 свежих",
+  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "RTVE: 0 подходящих из 0 свежих",
+  "El País: 4 подходящих из 26 свежих",
+  "El Mundo: 5 подходящих из 13 свежих",
+  "20minutos: 4 подходящих из 32 свежих",
+  "Europa Press: 5 подходящих из 9 свежих",
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "El Gobierno aprueba hoy la subida de las pensiones para 2027 - RTVE Stories",
+   "tema": "El Constitucional suspende la ley del ‘concebido no nacido’ de Ayuso por el recurso del Gobierno",
    "izdaniy": 4,
    "izdaniya": [
+    "20minutos",
     "EFE",
-    "Europa Press",
-    "Expansión",
-    "RTVE"
+    "El País",
+    "Europa Press"
    ],
-   "pervoe": "2026-12-15T06:20Z",
-   "poslednee": "2026-12-15T10:16Z",
+   "pervoe": "2026-12-15T08:42Z",
+   "poslednee": "2026-12-15T13:45Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEkzSWF2SWdNNFBxVzYzSmROSGpYUkxuM3ZSR3EzR3pjemgwWVVVMFJNU2htd2s2VDJCT0d4a0dzRmo5RUZ4MjkzSHVYNmpTVDRCRFR4R0ZoUXc5RlE4TmxZR0c5RGFuMVliLXdHVTNPU0J1QlFtbVJjNE96LW94VlRBcnpydTlCMjIyZEF5SmN3eXJqWWc?oc=5",
-    "https://www.europapress.es/nacional/noticia-ultima-hora-politica-directo-gobierno-aprobara-hoy-subida-pensiones-siguen-negociaciones-pp-vox-20261215083011.html",
-    "https://www.expansion.com/economia/2026/12/15/confirmada-subida-pensiones-3-5-2027-jubilados-cobraran-850-euros.html",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWNMbEJVYUxwaVdNY1Z4MEFDU0liM0hULXVvUjZxdkpiamMyVGItSXZnbEtHdWpGVnpxUEhBRXpCRkxjc2FjZGVheVVTZVo1cUVkSnBVTGtfMzNyUm45Y25yNTd5dW95V25tX1FTQ1pWVktCQXVmWnc3NURKbWhHTzhXdEpVSTRQN3kzeGxGZUpIUW00NDFuemcyS3lMZw?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hZm5QNkNvanFxZVVMUTNaeEwwb0hGZERzWEVqMlIyai1rUlFjRG1tdUJlRjV2VmpIMEIyOFNDZWZERjVnY2huMjBvX0FRQkZDR0Q1SXVwZHRaeXJ5REJwN0JvbFVfaHRnUXdTekY2akpENldaRE5fMW5rMnB6Z0E?oc=5"
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd0l2dXdxSE5GMTVoSGJGb3RfN25WX0xRVUJGSjdjV0U1STIwZDJRdkZaWTFqSGZaVWxlS3hMcVI3d2F3X2NNT0ZPNWRuWjZvcFItakxVY2xDNDdpYndURmxPQWRCdEwybldsOXRfZlZDekxxMEZXeTFsdUFoM1dDaVN0VGF0RFNTNlFEMUxtQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPakl5dlRoMWZTRk5TMS05eGxQVmxQMnZTdm03bjU0UFZSano1eTNDdHhhaHFxeUV0OHBURlYyRU5OZTkxZDNYalhPZTFvRHJtYzI0Ml9yRjFmb3hlbmY4R18zNlg4UmFDWFI3MTF2bzJBdzVnYWNKZmV3cFI3NnlwY25fYXVhZWE4VVgxVGhYNW42blgxdG9HRUp2UnZJT0lqZ1BydzcycnB0MTlJZUk3eW9nR1pRZw?oc=5",
+    "https://www.europapress.es/sociedad/noticia-tc-admite-tramite-recurso-gobierno-suspende-ley-concebido-no-nacido-comunidad-madrid-20261215132106.html",
+    "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
+    "https://www.europapress.es/castilla-y-leon/noticia-tc-admite-recurso-gobierno-suspende-trabas-ideologicas-ayudas-cine-cyl-20261215143638.html",
+    "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-ley-del-concebido-no-nacido-de-ayuso-por-el-recurso-del-gobierno.html"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "El Gobierno aprobará este martes la subida de las pensiones del 3,5 % para 2027 - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEkzSWF2SWdNNFBxVzYzSmROSGpYUkxuM3ZSR3EzR3pjemgwWVVVMFJNU2htd2s2VDJCT0d4a0dzRmo5RUZ4MjkzSHVYNmpTVDRCRFR4R0ZoUXc5RlE4TmxZR0c5RGFuMVliLXdHVTNPU0J1QlFtbVJjNE96LW94VlRBcnpydTlCMjIyZEF5SmN3eXJqWWc?oc=5",
-     "vremya": "2026-12-15T06:20Z"
+     "zagolovok": "Castilla y León concede las ayudas al cine \"sin adoctrinamiento\" pese al recurso en el Tribunal Constitucional - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd0l2dXdxSE5GMTVoSGJGb3RfN25WX0xRVUJGSjdjV0U1STIwZDJRdkZaWTFqSGZaVWxlS3hMcVI3d2F3X2NNT0ZPNWRuWjZvcFItakxVY2xDNDdpYndURmxPQWRCdEwybldsOXRfZlZDekxxMEZXeTFsdUFoM1dDaVN0VGF0RFNTNlFEMUxtQQ?oc=5",
+     "vremya": "2026-12-15T08:42Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Constitucional suspende las ayudas al cine en Castilla y León impugnadas por el Gobierno central - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPakl5dlRoMWZTRk5TMS05eGxQVmxQMnZTdm03bjU0UFZSano1eTNDdHhhaHFxeUV0OHBURlYyRU5OZTkxZDNYalhPZTFvRHJtYzI0Ml9yRjFmb3hlbmY4R18zNlg4UmFDWFI3MTF2bzJBdzVnYWNKZmV3cFI3NnlwY25fYXVhZWE4VVgxVGhYNW42blgxdG9HRUp2UnZJT0lqZ1BydzcycnB0MTlJZUk3eW9nR1pRZw?oc=5",
+     "vremya": "2026-12-15T12:18Z"
     },
     {
      "izd": "Europa Press",
-     "zagolovok": "Última hora política, en directo: el Gobierno aprobará hoy la subida de las pensiones y siguen las negociaciones PP-Vox",
-     "ssylka": "https://www.europapress.es/nacional/noticia-ultima-hora-politica-directo-gobierno-aprobara-hoy-subida-pensiones-siguen-negociaciones-pp-vox-20261215083011.html",
-     "vremya": "2026-12-15T07:30Z"
+     "zagolovok": "El TC admite a trámite el recurso del Gobierno y suspende la ley del 'concebido no nacido' de la Comunidad de Madrid",
+     "ssylka": "https://www.europapress.es/sociedad/noticia-tc-admite-tramite-recurso-gobierno-suspende-ley-concebido-no-nacido-comunidad-madrid-20261215132106.html",
+     "vremya": "2026-12-15T12:21Z"
     },
     {
-     "izd": "Expansión",
-     "zagolovok": "Confirmada la subida de pensiones del 3,5% en 2027: los jubilados cobrarán 850 euros más",
-     "ssylka": "https://www.expansion.com/economia/2026/12/15/confirmada-subida-pensiones-3-5-2027-jubilados-cobraran-850-euros.html",
-     "vremya": "2026-12-15T08:01Z"
+     "izd": "20minutos",
+     "zagolovok": "El Constitucional suspende las ayudas al cine en Castilla y León impugnadas por el Gobierno central por considerarlas \"censura\"",
+     "ssylka": "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
+     "vremya": "2026-12-15T12:41Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El TC admite el recurso del Gobierno y suspende las trabas ideológicas a las ayudas al cine en CyL",
+     "ssylka": "https://www.europapress.es/castilla-y-leon/noticia-tc-admite-recurso-gobierno-suspende-trabas-ideologicas-ayudas-cine-cyl-20261215143638.html",
+     "vremya": "2026-12-15T13:36Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El Constitucional suspende la ley del ‘concebido no nacido’ de Ayuso por el recurso del Gobierno",
+     "ssylka": "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-ley-del-concebido-no-nacido-de-ayuso-por-el-recurso-del-gobierno.html",
+     "vremya": "2026-12-15T13:45Z"
+    }
+   ]
+  },
+  {
+   "tema": "ACNUR confía en que el nuevo Gobierno español respete el marco legal sobre los refugiados - EFE - Agencia de noticias",
+   "izdaniy": 3,
+   "izdaniya": [
+    "EFE",
+    "Expansión",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-15T08:30Z",
+   "poslednee": "2026-12-15T13:17Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTEVXYThaaGpQZ3VHY2h4cWxYR0xFX3JKdGZqVU8tUEYtVWhIdXdqcHJIVDdhSXoyZUZKZTUtY29NRzcyeWNJZWJvT3pYOHhHMWQ2THpFbDgzMVg5YkFvZVN4YTc3RW1uMWRDNlROeVFnX2FOVWhrTEIxYldhQXU2ZGlCXy01ZDFmMEhjdzMydmk5Znl4YnJ0VVY5eTh2OHl0aTVINHVTbkdydw?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWNMbEJVYUxwaVdNY1Z4MEFDU0liM0hULXVvUjZxdkpiamMyVGItSXZnbEtHdWpGVnpxUEhBRXpCRkxjc2FjZGVheVVTZVo1cUVkSnBVTGtfMzNyUm45Y25yNTd5dW95V25tX1FTQ1pWVktCQXVmWnc3NURKbWhHTzhXdEpVSTRQN3kzeGxGZUpIUW00NDFuemcyS3lMZw?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hZm5QNkNvanFxZVVMUTNaeEwwb0hGZERzWEVqMlIyai1rUlFjRG1tdUJlRjV2VmpIMEIyOFNDZWZERjVnY2huMjBvX0FRQkZDR0Q1SXVwZHRaeXJ5REJwN0JvbFVfaHRnUXdTekY2akpENldaRE5fMW5rMnB6Z0E?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTUZCVVFDNGNVWnZNbGpWSlp1TVBlUkRGdGdid0VMUHVUWnhMbEJVRE85OVZHczBtYzFPQmIybDNzRE5meXFuanpVS0E0OXZ1YUFBdTR6Nm1yZjhoUVR1NFoxR05DdXBtdldZVnlyLWoxXzgta01QNmZyYlc4TmhlQmFOdkpJTm5yRDU3bkwwbmJuenc?oc=5",
+    "https://www.expansion.com/economia/2026/12/15/gobierno-congela-cuotas-autonomos-2027-pospone-subida-segundo-ano.html",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdGpCdVJvbmRCaEgzSk90TENzYlc1dGZJVnBPeHpIajdfcnF3cDBLN0tZUDFHWkZnTjZ6TWtFbXJLR0o0QjU4OUZEcWU5Skd1SVBpNGkwcDVvVGM1dHlUQVFiTGhpOEN6QjNWNXhmdkUxZG5XdjIzQzZxNTFETGpYWElLTENWMzhFdGw0VmthSk8yQ2RzbF80M3E3WEs4cXdpV1dKdC1jRXNDNXY1d253U2xhbnhvbDhVR1ZrdmQ3Q3Vvb0F2?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El índice para actualizar alquileres se modera al 2,32 %, la menor subida desde febrero - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTEVXYThaaGpQZ3VHY2h4cWxYR0xFX3JKdGZqVU8tUEYtVWhIdXdqcHJIVDdhSXoyZUZKZTUtY29NRzcyeWNJZWJvT3pYOHhHMWQ2THpFbDgzMVg5YkFvZVN4YTc3RW1uMWRDNlROeVFnX2FOVWhrTEIxYldhQXU2ZGlCXy01ZDFmMEhjdzMydmk5Znl4YnJ0VVY5eTh2OHl0aTVINHVTbkdydw?oc=5",
+     "vremya": "2026-12-15T08:30Z"
     },
     {
      "izd": "EFE",
@@ -59,78 +106,87 @@
      "zagolovok": "El Gobierno aprueba hoy la subida de las pensiones para 2027 - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hZm5QNkNvanFxZVVMUTNaeEwwb0hGZERzWEVqMlIyai1rUlFjRG1tdUJlRjV2VmpIMEIyOFNDZWZERjVnY2huMjBvX0FRQkZDR0Q1SXVwZHRaeXJ5REJwN0JvbFVfaHRnUXdTekY2akpENldaRE5fMW5rMnB6Z0E?oc=5",
      "vremya": "2026-12-15T10:16Z"
-    }
-   ]
-  },
-  {
-   "tema": "La inflación moderó su subida en noviembre hasta el 4% gracias a la tregua que dieron los combustibles - RTVE.es",
-   "izdaniy": 4,
-   "izdaniya": [
-    "20minutos",
-    "El País",
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-15T08:00Z",
-   "poslednee": "2026-12-15T08:01Z",
-   "ssylki": [
-    "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
-    "https://www.europapress.es/economia/laboral-00346/noticia-confirmado-pensiones-contributivas-subiran-35-2027-minimas-88-142-20261215090027.html",
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/ine-confirma-que-inflacion-se-modero-4-noviembre-que-las-pensiones-subiran-un-3-5_7073500_0.html",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUTRYcnJKRndaUWFDdm1UNmtVZ3pRekZCX3gwb2hQYXVXSFY0V0pHMGJJczA0aFRUWk5ZckVEdWUydVQwYkdJbXNocXllSjhCVUpKTGVtZnZ6ejkwNTNiZGxQNFlUWGpGRUgtQzl6RHNyZzBNS2RJSWMxUnlaTFVvRGNNal9JQkJGcGJwa0JrSEZ4SGh4dkE1WmlJa3RLa1JmaUgyTWZQSktnaGs4MGVQUmJnSm9iS0JLOE5oTF82Qy1mWndOWXc?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
-     "ssylka": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
-     "vremya": "2026-12-15T08:00Z"
     },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Confirmado: las pensiones contributivas subirán un 3,5% en 2027 y las mínimas entre un 8,8% y un 14,2%",
-     "ssylka": "https://www.europapress.es/economia/laboral-00346/noticia-confirmado-pensiones-contributivas-subiran-35-2027-minimas-88-142-20261215090027.html",
-     "vremya": "2026-12-15T08:00Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El INE confirma que la inflación se moderó al 4% en noviembre y que las pensiones subirán un 3,5%",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ine-confirma-que-inflacion-se-modero-4-noviembre-que-las-pensiones-subiran-un-3-5_7073500_0.html",
-     "vremya": "2026-12-15T08:00Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "La inflación moderó su subida en noviembre hasta el 4% gracias a la tregua que dieron los combustibles - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUTRYcnJKRndaUWFDdm1UNmtVZ3pRekZCX3gwb2hQYXVXSFY0V0pHMGJJczA0aFRUWk5ZckVEdWUydVQwYkdJbXNocXllSjhCVUpKTGVtZnZ6ejkwNTNiZGxQNFlUWGpGRUgtQzl6RHNyZzBNS2RJSWMxUnlaTFVvRGNNal9JQkJGcGJwa0JrSEZ4SGh4dkE1WmlJa3RLa1JmaUgyTWZQSktnaGs4MGVQUmJnSm9iS0JLOE5oTF82Qy1mWndOWXc?oc=5",
-     "vremya": "2026-12-15T08:01Z"
-    }
-   ]
-  },
-  {
-   "tema": "El estudiante español muerto en una avalancha en Bulgaria quedó sepultado por dos metros de nieve: \"Cometieron un error\"",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T07:40Z",
-   "poslednee": "2026-12-15T10:19Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXVDSWRPSmVuLVFPa2xzcU1SUE1UUS0yT1lHdHpMVEFzcHFiTmhGdTlLbGZpY2VFdnFLSHlpekRwM1I0ZGc1OG16OG5YOTgtTGtPMklrNFNhNXhQSlFjRERuMWNnYnB2ME83UkROdGZXYjdsSkFyNjhVZ3NZM0xkZ3BxTWUzQ1dkODlJdw?oc=5",
-    "https://www.20minutos.es/internacional/estudiante-espanol-muerto-una-avalancha-bulgaria-quedo-sepultado-por-dos-metros-nieve-cometieron-un-error_7073598_0.html"
-   ],
-   "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "Muere un estudiante español en una avalancha de nieve en Bulgaria - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXVDSWRPSmVuLVFPa2xzcU1SUE1UUS0yT1lHdHpMVEFzcHFiTmhGdTlLbGZpY2VFdnFLSHlpekRwM1I0ZGc1OG16OG5YOTgtTGtPMklrNFNhNXhQSlFjRERuMWNnYnB2ME83UkROdGZXYjdsSkFyNjhVZ3NZM0xkZ3BxTWUzQ1dkODlJdw?oc=5",
-     "vremya": "2026-12-15T07:40Z"
+     "zagolovok": "El Gobierno prorroga las cuotas de los trabajadores autónomos para 2027 - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTUZCVVFDNGNVWnZNbGpWSlp1TVBlUkRGdGdid0VMUHVUWnhMbEJVRE85OVZHczBtYzFPQmIybDNzRE5meXFuanpVS0E0OXZ1YUFBdTR6Nm1yZjhoUVR1NFoxR05DdXBtdldZVnlyLWoxXzgta01QNmZyYlc4TmhlQmFOdkpJTm5yRDU3bkwwbmJuenc?oc=5",
+     "vremya": "2026-12-15T13:12Z"
     },
     {
-     "izd": "20minutos",
-     "zagolovok": "El estudiante español muerto en una avalancha en Bulgaria quedó sepultado por dos metros de nieve: \"Cometieron un error\"",
-     "ssylka": "https://www.20minutos.es/internacional/estudiante-espanol-muerto-una-avalancha-bulgaria-quedo-sepultado-por-dos-metros-nieve-cometieron-un-error_7073598_0.html",
-     "vremya": "2026-12-15T10:19Z"
+     "izd": "Expansión",
+     "zagolovok": "El Gobierno congela las cuotas de autónomos para 2027: pospone la subida por segundo año",
+     "ssylka": "https://www.expansion.com/economia/2026/12/15/gobierno-congela-cuotas-autonomos-2027-pospone-subida-segundo-ano.html",
+     "vremya": "2026-12-15T13:15Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "ACNUR confía en que el nuevo Gobierno español respete el marco legal sobre los refugiados - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdGpCdVJvbmRCaEgzSk90TENzYlc1dGZJVnBPeHpIajdfcnF3cDBLN0tZUDFHWkZnTjZ6TWtFbXJLR0o0QjU4OUZEcWU5Skd1SVBpNGkwcDVvVGM1dHlUQVFiTGhpOEN6QjNWNXhmdkUxZG5XdjIzQzZxNTFETGpYWElLTENWMzhFdGw0VmthSk8yQ2RzbF80M3E3WEs4cXdpV1dKdC1jRXNDNXY1d253U2xhbnhvbDhVR1ZrdmQ3Q3Vvb0F2?oc=5",
+     "vremya": "2026-12-15T13:17Z"
+    }
+   ]
+  },
+  {
+   "tema": "El IPC modera su subida al 3,9 % en Asturias en noviembre - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-15T08:12Z",
+   "poslednee": "2026-12-15T13:30Z",
+   "ssylki": [
+    "https://www.elmundo.es/economia/2026/12/15/6b20f5bbfc6c830a2c8b457f.html",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVFppbUZYREs4M1JJTFhKNm1YRWNNenYtaVQ5aFBQWTVZYmcwMnVVZ0tXSWlWdlk2czlEYVhqbEdfdGZLaVFaVVVXMzN1Y1dDQkF4aE56cnQyYVNWbFZTWmZMc25LT2hEWFRhZWJjZVdna0JBY2VHV29kQ1R0ejVhaTEzblVvT0g3NERpOUxiSWdwdUpTWXVUbkRab0w1cUZiUUlFU0t5TQ?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnA0em9nZF8xZWRyUGdKNHAzVzY5OHI5ckRiTTVEcVJNSWJ5Z0VwS1p4UFFSZldXOTVrRlNXdng1T2Q3VEZHU1VKRDRfNnAwc1daYnRTZFpJYzRkX3A3RTJrTU5EMXR2Y0M0ZWRqN084elNUWGJCY3c3Qmg3MTJhaWJxS1JDOFVnVnFoWTRfeTR1TTAwbWdaaw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La inflación cae casi un punto en noviembre, hasta el 4%, por el abaratamiento de los carburantes",
+     "ssylka": "https://www.elmundo.es/economia/2026/12/15/6b20f5bbfc6c830a2c8b457f.html",
+     "vremya": "2026-12-15T08:12Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La bajada de los carburantes modera nueve décimas la inflación en noviembre, hasta el 4 % - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVFppbUZYREs4M1JJTFhKNm1YRWNNenYtaVQ5aFBQWTVZYmcwMnVVZ0tXSWlWdlk2czlEYVhqbEdfdGZLaVFaVVVXMzN1Y1dDQkF4aE56cnQyYVNWbFZTWmZMc25LT2hEWFRhZWJjZVdna0JBY2VHV29kQ1R0ejVhaTEzblVvT0g3NERpOUxiSWdwdUpTWXVUbkRab0w1cUZiUUlFU0t5TQ?oc=5",
+     "vremya": "2026-12-15T12:45Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El IPC modera su subida al 3,9 % en Asturias en noviembre - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnA0em9nZF8xZWRyUGdKNHAzVzY5OHI5ckRiTTVEcVJNSWJ5Z0VwS1p4UFFSZldXOTVrRlNXdng1T2Q3VEZHU1VKRDRfNnAwc1daYnRTZFpJYzRkX3A3RTJrTU5EMXR2Y0M0ZWRqN084elNUWGJCY3c3Qmg3MTJhaWJxS1JDOFVnVnFoWTRfeTR1TTAwbWdaaw?oc=5",
+     "vremya": "2026-12-15T13:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "Moncloa sigue defendiendo la inocencia del ex fiscal general y mantiene la puerta abierta a su indulto: \"Queda un próximo Consejo de Ministros\"",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-15T12:23Z",
+   "poslednee": "2026-12-15T12:24Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-gobierno-deja-puerta-abierta-indulto-garcia-ortiz-despues-feijoo-pidiese-sanchez-no-aprobase-20261215132357.html",
+    "https://www.elmundo.es/espana/2026/12/15/6b21309ce9cf4a1a7a8b459b.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno deja la puerta abierta al indulto a García Ortiz después de que Feijóo pidiese a Sánchez que no lo aprobase",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-deja-puerta-abierta-indulto-garcia-ortiz-despues-feijoo-pidiese-sanchez-no-aprobase-20261215132357.html",
+     "vremya": "2026-12-15T12:23Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Moncloa sigue defendiendo la inocencia del ex fiscal general y mantiene la puerta abierta a su indulto: \"Queda un próximo Consejo de Ministros\"",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/15/6b21309ce9cf4a1a7a8b459b.html",
+     "vremya": "2026-12-15T12:24Z"
     }
    ]
   },
@@ -163,37 +219,269 @@
    ]
   },
   {
-   "tema": "El índice para actualizar alquileres se modera al 2,32 %, la menor subida desde febrero - EFE - Agencia de noticias",
-   "izdaniy": 2,
+   "tema": "El PP descarta deportaciones masivas y el Gobierno carga contra Feijóo con palabras de Merz: “La remigración es limpieza étnica”",
+   "izdaniy": 1,
    "izdaniya": [
-    "EFE",
-    "El Mundo"
+    "El País"
    ],
-   "pervoe": "2026-12-15T08:05Z",
-   "poslednee": "2026-12-15T08:30Z",
+   "pervoe": "2026-12-15T13:31Z",
+   "poslednee": "2026-12-15T13:31Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnhocTRyTkMtNC0wNml0ZEJxUGtOYmN2cC15S09tMmRya2NwU3M0bE55OC1GOGVHVGpsbC01YWNZRVdhZTgzYlNxRk5yWUdMVnRrSVAyQ2oxUmdfMXlMSnh5RGE2VE5iYTNEVmpKekViWHFQb2NNRE41NXZvM3dXY1FIbTBsaW1BamtRblZuZHJUMDk5cF80OFhyei00VVFRNVJEUHRB?oc=5",
-    "https://www.elmundo.es/economia/2026/12/15/6b20f5bbfc6c830a2c8b457f.html",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTEVXYThaaGpQZ3VHY2h4cWxYR0xFX3JKdGZqVU8tUEYtVWhIdXdqcHJIVDdhSXoyZUZKZTUtY29NRzcyeWNJZWJvT3pYOHhHMWQ2THpFbDgzMVg5YkFvZVN4YTc3RW1uMWRDNlROeVFnX2FOVWhrTEIxYldhQXU2ZGlCXy01ZDFmMEhjdzMydmk5Znl4YnJ0VVY5eTh2OHl0aTVINHVTbkdydw?oc=5"
+    "https://elpais.com/espana/elecciones-generales/2026-12-15/el-pp-afirma-que-la-remigracion-que-exige-vox-no-son-deportaciones-masivas.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El PP descarta deportaciones masivas y el Gobierno carga contra Feijóo con palabras de Merz: “La remigración es limpieza étnica”",
+     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-15/el-pp-afirma-que-la-remigracion-que-exige-vox-no-son-deportaciones-masivas.html",
+     "vremya": "2026-12-15T13:31Z"
+    }
+   ]
+  },
+  {
+   "tema": "El organismo francés de competencia multa a Meta con 275 millones por abuso de posición en el mercado de la publicidad digital",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-15T13:26Z",
+   "poslednee": "2026-12-15T13:26Z",
+   "ssylki": [
+    "https://cincodias.elpais.com/companias/2026-12-15/el-organismo-frances-de-competencia-multa-a-meta-con-275-millones-por-abuso-de-posicion-en-el-mercado-de-la-publicidad-digital.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El organismo francés de competencia multa a Meta con 275 millones por abuso de posición en el mercado de la publicidad digital",
+     "ssylka": "https://cincodias.elpais.com/companias/2026-12-15/el-organismo-frances-de-competencia-multa-a-meta-con-275-millones-por-abuso-de-posicion-en-el-mercado-de-la-publicidad-digital.html",
+     "vremya": "2026-12-15T13:26Z"
+    }
+   ]
+  },
+  {
+   "tema": "Cáritas pide en su campaña navideña que propietarios dediquen pisos a alquiler social - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-15T13:22Z",
+   "poslednee": "2026-12-15T13:22Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaFFpNWdDM3hlLXY2Q0d4Y1dOdG85YTZXOGpaTEc3TkRXcUNveEtIQXlqZ2N3X09XM0tNUzZjNWREeWlWdzd5UUxBYk9ISHBGRWtRVmJEQTZKOVZmNE0tTG9abWlzc1RmaDdSZmRwbXpnem1jQWY1MS1hSGF3WXlzY3hyRUxDdjk2QW9ZNUZDWkZYc3hlbkMtUTNFWFdiemN1YjdWbDhqUUUyVTQ5Z2hJWS1KSWtNWmdIVU9XekJndw?oc=5"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "La bajada de los carburantes modera nueve décimas la inflación en noviembre, hasta el 4 % - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnhocTRyTkMtNC0wNml0ZEJxUGtOYmN2cC15S09tMmRya2NwU3M0bE55OC1GOGVHVGpsbC01YWNZRVdhZTgzYlNxRk5yWUdMVnRrSVAyQ2oxUmdfMXlMSnh5RGE2VE5iYTNEVmpKekViWHFQb2NNRE41NXZvM3dXY1FIbTBsaW1BamtRblZuZHJUMDk5cF80OFhyei00VVFRNVJEUHRB?oc=5",
-     "vremya": "2026-12-15T08:05Z"
-    },
+     "zagolovok": "Cáritas pide en su campaña navideña que propietarios dediquen pisos a alquiler social - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaFFpNWdDM3hlLXY2Q0d4Y1dOdG85YTZXOGpaTEc3TkRXcUNveEtIQXlqZ2N3X09XM0tNUzZjNWREeWlWdzd5UUxBYk9ISHBGRWtRVmJEQTZKOVZmNE0tTG9abWlzc1RmaDdSZmRwbXpnem1jQWY1MS1hSGF3WXlzY3hyRUxDdjk2QW9ZNUZDWkZYc3hlbkMtUTNFWFdiemN1YjdWbDhqUUUyVTQ5Z2hJWS1KSWtNWmdIVU9XekJndw?oc=5",
+     "vremya": "2026-12-15T13:22Z"
+    }
+   ]
+  },
+  {
+   "tema": "Fernando de Yarza, en los Premios 'Henneo Economía y Empresa': \"Los empresarios sois la gasolina necesaria para el progreso económico y social de España\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-15T13:19Z",
+   "poslednee": "2026-12-15T13:19Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/fernando-yarza-los-premios-henneo-economia-empresa-los-empresarios-sois-gasolina-necesaria-para-progreso-economico-social-espana_7073638_0.html"
+   ],
+   "zametki": [
     {
-     "izd": "El Mundo",
-     "zagolovok": "La inflación cae casi un punto en noviembre, hasta el 4%, por el abaratamiento de los carburantes",
-     "ssylka": "https://www.elmundo.es/economia/2026/12/15/6b20f5bbfc6c830a2c8b457f.html",
-     "vremya": "2026-12-15T08:12Z"
+     "izd": "20minutos",
+     "zagolovok": "Fernando de Yarza, en los Premios 'Henneo Economía y Empresa': \"Los empresarios sois la gasolina necesaria para el progreso económico y social de España\"",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/fernando-yarza-los-premios-henneo-economia-empresa-los-empresarios-sois-gasolina-necesaria-para-progreso-economico-social-espana_7073638_0.html",
+     "vremya": "2026-12-15T13:19Z"
+    }
+   ]
+  },
+  {
+   "tema": "Descubren en Granada una fortificación de 4.500 años de antigüedad y una vivienda de la Edad del Bronce",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-15T13:12Z",
+   "poslednee": "2026-12-15T13:12Z",
+   "ssylki": [
+    "https://www.20minutos.es/andalucia/granada/descubren-orce-granada-una-fortificacion-4-500-anos-antigueedad-una-vivienda-edad-bronce_7073746_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Descubren en Granada una fortificación de 4.500 años de antigüedad y una vivienda de la Edad del Bronce",
+     "ssylka": "https://www.20minutos.es/andalucia/granada/descubren-orce-granada-una-fortificacion-4-500-anos-antigueedad-una-vivienda-edad-bronce_7073746_0.html",
+     "vremya": "2026-12-15T13:12Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno exige \"transparencia\" a PP y Vox en sus negociaciones porque afectan a \"derechos de millones ciudadanos\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-15T13:09Z",
+   "poslednee": "2026-12-15T13:09Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-gobierno-exige-transparencia-pp-vox-negociaciones-porque-afectan-derechos-millones-ciudadanos-20261215140955.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno exige \"transparencia\" a PP y Vox en sus negociaciones porque afectan a \"derechos de millones ciudadanos\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-exige-transparencia-pp-vox-negociaciones-porque-afectan-derechos-millones-ciudadanos-20261215140955.html",
+     "vremya": "2026-12-15T13:09Z"
+    }
+   ]
+  },
+  {
+   "tema": "La tasa anual de los precios riojanos sube al 4,1% en noviembre por el alza de la vivienda - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-15T09:15Z",
+   "poslednee": "2026-12-15T12:58Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeV9VM1kwT182NnRBdWgweU9jbERmZDJlV0pwX1I5NDY5YW5MNFV5dGM5bFJEZjkxTmt6dzhQNk9BV1owVF9ib0ZOUDVteEpnU1pMR0l4QW1BRUg2eGo0N09pbnlKbGstN19PRTRhRWQyWHlxaHVVbUJ1dVA3X3U2eWlFcGdiV29C?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOXzZsTDVidjhpVmJXUWZHWHJBVjlaOXZzN1psc2pUd29ST0JWSFVZdV9MYnNBSFdDNUFLdE9hWVZnVldKQnNYRHpnMUVHbk1NNnl6bGFjeEdnQnFDMFhqR1drV3VwVHg4b2N4eDZmY3BWeU5tbDJWQW9qWHVZTmkyaWdwQnB5ekVWTm4wd19yVzVfZW5sN1gyWThwZzg3eXpHa0VlamVxN0poTTVNdTNFbFFBR25WOXU2b2lQNXM3ZmFXZmM?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Herida una conductora kamikaze que circulaba sin permiso y triplicando la tasa de alcohol - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeV9VM1kwT182NnRBdWgweU9jbERmZDJlV0pwX1I5NDY5YW5MNFV5dGM5bFJEZjkxTmt6dzhQNk9BV1owVF9ib0ZOUDVteEpnU1pMR0l4QW1BRUg2eGo0N09pbnlKbGstN19PRTRhRWQyWHlxaHVVbUJ1dVA3X3U2eWlFcGdiV29C?oc=5",
+     "vremya": "2026-12-15T09:15Z"
     },
     {
      "izd": "EFE",
-     "zagolovok": "El índice para actualizar alquileres se modera al 2,32 %, la menor subida desde febrero - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTEVXYThaaGpQZ3VHY2h4cWxYR0xFX3JKdGZqVU8tUEYtVWhIdXdqcHJIVDdhSXoyZUZKZTUtY29NRzcyeWNJZWJvT3pYOHhHMWQ2THpFbDgzMVg5YkFvZVN4YTc3RW1uMWRDNlROeVFnX2FOVWhrTEIxYldhQXU2ZGlCXy01ZDFmMEhjdzMydmk5Znl4YnJ0VVY5eTh2OHl0aTVINHVTbkdydw?oc=5",
-     "vremya": "2026-12-15T08:30Z"
+     "zagolovok": "La tasa anual de los precios riojanos sube al 4,1% en noviembre por el alza de la vivienda - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOXzZsTDVidjhpVmJXUWZHWHJBVjlaOXZzN1psc2pUd29ST0JWSFVZdV9MYnNBSFdDNUFLdE9hWVZnVldKQnNYRHpnMUVHbk1NNnl6bGFjeEdnQnFDMFhqR1drV3VwVHg4b2N4eDZmY3BWeU5tbDJWQW9qWHVZTmkyaWdwQnB5ekVWTm4wd19yVzVfZW5sN1gyWThwZzg3eXpHa0VlamVxN0poTTVNdTNFbFFBR25WOXU2b2lQNXM3ZmFXZmM?oc=5",
+     "vremya": "2026-12-15T12:58Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Fiscalía pide 56 años y medio de prisión y una multa de más de 15 millones para José Luis Moreno por delitos de estafa y falsedad documental",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-15T12:52Z",
+   "poslednee": "2026-12-15T12:52Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/15/6b212ef7e4d4d8152b8b45ab.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La Fiscalía pide 56 años y medio de prisión y una multa de más de 15 millones para José Luis Moreno por delitos de estafa y falsedad documental",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/15/6b212ef7e4d4d8152b8b45ab.html",
+     "vremya": "2026-12-15T12:52Z"
+    }
+   ]
+  },
+  {
+   "tema": "Tesla logra el permiso de la UE para implantar su sistema de conducción autónoma",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-15T12:39Z",
+   "poslednee": "2026-12-15T12:39Z",
+   "ssylki": [
+    "https://www.elmundo.es/motor/2026/12/15/6b21312ce9cf4a23138b4589.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Tesla logra el permiso de la UE para implantar su sistema de conducción autónoma",
+     "ssylka": "https://www.elmundo.es/motor/2026/12/15/6b21312ce9cf4a23138b4589.html",
+     "vremya": "2026-12-15T12:39Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Aemet prevé un invierno cálido en Cantabria después de un otoño muy caluroso y seco - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-15T12:24Z",
+   "poslednee": "2026-12-15T12:24Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVUhHcnB0a3ZrMHd2YktRX3FSUEJKV1JfX1Npc1NITzVLTzVoR3pjcndiSTcyY2JRcWFTZGUwcmk2UklxLTgzaWxGQXFlSy1sU1BxaUxTcXpOcGRVT3pPRWZfVTdZSGxYaUNDOVZGVnJYUTNJMnF6QnNXZlNyLVFESlFVTG9LeU9LWVNUajllaWpfak03UXY1aHczeENKT2dpcDBkNWFDdldrVWtrSkJGY0pUSHFkQmtEcHV1aGpoZw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La Aemet prevé un invierno cálido en Cantabria después de un otoño muy caluroso y seco - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVUhHcnB0a3ZrMHd2YktRX3FSUEJKV1JfX1Npc1NITzVLTzVoR3pjcndiSTcyY2JRcWFTZGUwcmk2UklxLTgzaWxGQXFlSy1sU1BxaUxTcXpOcGRVT3pPRWZfVTdZSGxYaUNDOVZGVnJYUTNJMnF6QnNXZlNyLVFESlFVTG9LeU9LWVNUajllaWpfak03UXY1aHczeENKT2dpcDBkNWFDdldrVWtrSkJGY0pUSHFkQmtEcHV1aGpoZw?oc=5",
+     "vremya": "2026-12-15T12:24Z"
+    }
+   ]
+  },
+  {
+   "tema": "El 78% de los propietarios mayores de 65 años tienen solo la casa en la que viven y han pasado de comprar a vender vivienda",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-15T12:19Z",
+   "poslednee": "2026-12-15T12:19Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/78-los-propietarios-mayores-65-anos-tienen-solo-casa-que-viven-han-pasado-comprar-vender-vivienda_7073602_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El 78% de los propietarios mayores de 65 años tienen solo la casa en la que viven y han pasado de comprar a vender vivienda",
+     "ssylka": "https://www.20minutos.es/nacional/78-los-propietarios-mayores-65-anos-tienen-solo-casa-que-viven-han-pasado-comprar-vender-vivienda_7073602_0.html",
+     "vremya": "2026-12-15T12:19Z"
+    }
+   ]
+  },
+  {
+   "tema": "Javi Polinario convierte una crisis de salud en un método para ayudar a empresarios saturados - EFE Comunica",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-15T12:12Z",
+   "poslednee": "2026-12-15T12:12Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaldUcGhrZG16UzdmNkRmWUt3aTBqTGlkQjh0UEF0d1g0UXBhaVRvNnV6S29haHFGV05PRmt6WVVLSjF3dUhrMUFTUmVTWkU4TkZORGplQVJHV3IzeWFPeTZfNjFCRzMyRUMyR09SblpmUjlfUjNTTWRmSVpoQ0xVTTBJVFdRNnZqUWZyaTRFa1RvY0RUXzhYMFExN2dhVk1ocnowYnBuM0M1eV9rVW5ac1ljeE5sY2ExR1lfbE8wNA?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Javi Polinario convierte una crisis de salud en un método para ayudar a empresarios saturados - EFE Comunica",
+     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaldUcGhrZG16UzdmNkRmWUt3aTBqTGlkQjh0UEF0d1g0UXBhaVRvNnV6S29haHFGV05PRmt6WVVLSjF3dUhrMUFTUmVTWkU4TkZORGplQVJHV3IzeWFPeTZfNjFCRzMyRUMyR09SblpmUjlfUjNTTWRmSVpoQ0xVTTBJVFdRNnZqUWZyaTRFa1RvY0RUXzhYMFExN2dhVk1ocnowYnBuM0M1eV9rVW5ac1ljeE5sY2ExR1lfbE8wNA?oc=5",
+     "vremya": "2026-12-15T12:12Z"
+    }
+   ]
+  },
+  {
+   "tema": "El estudiante español muerto en una avalancha en Bulgaria quedó sepultado por dos metros de nieve: \"Cometieron un error\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-15T10:19Z",
+   "poslednee": "2026-12-15T10:19Z",
+   "ssylki": [
+    "https://www.20minutos.es/internacional/estudiante-espanol-muerto-una-avalancha-bulgaria-quedo-sepultado-por-dos-metros-nieve-cometieron-un-error_7073598_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El estudiante español muerto en una avalancha en Bulgaria quedó sepultado por dos metros de nieve: \"Cometieron un error\"",
+     "ssylka": "https://www.20minutos.es/internacional/estudiante-espanol-muerto-una-avalancha-bulgaria-quedo-sepultado-por-dos-metros-nieve-cometieron-un-error_7073598_0.html",
+     "vremya": "2026-12-15T10:19Z"
     }
    ]
   },
@@ -250,37 +538,17 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-15T05:12Z",
+   "pervoe": "2026-12-15T09:02Z",
    "poslednee": "2026-12-15T09:33Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRzRxUi1HR2FLcmk0TXh5a0pGUzZ6Q0Ria3JKS3pVRVFST1d1WEZJS01jTFFRd1BIcFdwcl9jOGtCT3NBNkFNb3FqWVE3Z01zR2hld1Nwb29iYTFHSy1GbVVpbGFIcVVJZWhqdmNlSmdaR1RKcWJicFl0bExHNjhKNS1DQmxsWTJwYTBQalRFNXc5QzcyWWFMMmhEeEprbUZmVkx2aA?oc=5",
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEpRVVdFUEozSllBSG9mQ2NuUjVKT3NSaVY1b0h4SXA5MDluYkROTWpMeFpxN2U5OFp5OGdDbm5pZjh2ZEF5OUFlcmpwZUg4b3YwZE03OUViMHFxcmlPeHBjc3djbjNQZm00UzdSNFo3SjFGTERlcE9wWU9taERscHZUaHg0UlN2REhJMlR4bjd5R29OcE5ESGNIT29pOVdCQ2R6Y3pfUHNxRzczZGVXNzE2c2RqdTQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMlVmMkpjVUMyRlpoRWY1Z1VnRXhJWnJYNkhBZjVCYkpwOEVweXFCTlZiRjRNV2lZRzZiWUVLOE1mSDd4Q2tHLVhOV1RKbVMzTDdYVTVvOE55dTd1dm9CRllJSlhDb0s1M0FWczVmbUpYOWhvVHNwakxzb3EwS3BIRW1BNGNUTmdIWFQzY0d2bDVlTF9KRnVMOVFqX2RLdkxFLWZ2TFUwNzU1dG8?oc=5",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMm5TRWVhSE1vdG40d2RiVnRyVXQxRjN4UUVYSUtmOV9vRFUxVG1xVUh4MXQxb19aRjRRa01nQk9yUmtESjhmZUpOQklhb1N1amhJakdBeUhzVUdEWU1ka2RUeU4tc0Y1WWk4cTFXWHRfR0xMdGNfTkpiSXMyckJ6dExmT05hTnJ6c3dtVFVWWEwtZms?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVGhQeGtZVVlsSDJTd1VyVXU3RnBpNEp5MFBqXzZNcXlnZDU4ckNHWFpqLU1OS1ZnWWhlZkZZUW1BcUlOQTFRdjZybF84NTZLWDR2V01nVU9lLXh1eEEwaFNxbk1VS0E2VFVpaHEyRmZLYXUtaGt4M3J2WmVLWHExRlQ1ZDdWU01ObV9FanBlaE9nVVJmcTZYNF85ODFkdWtq?oc=5",
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSWFhQlVSTU52czhJbktValJlc3V5bE9xckNzUjdiT0NBSFhDUzhkWjVQOUhlX2NWbUNfTlF4bzJUTHZaamZ0UGE4QWVucVM5TmVtejRld0hwWTV0bVg0VG9lenNhQXRES3NIQVppcWd1WHhHbno0WXlSSE1jQmhOLWhvU280WmdnV0tYYmF6NS1uWHJKQWk1RW5OVEdleFE3emZjalRYLUU0Mm16Ny0zbWY1cVVsNVhlXzdweEIyeHlETjdB?oc=5",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS2tHWWpRZ0g4cG1ZU2N2Q01wNWVxLWtOdTZQNTBmWFBWTHE4dlVZS3VsMmNneEF5S3VwNTNBNnVBNkdFejg5SHkzM1FHUUdybDVkMEdmZVBPN0ZXSUxVNjZLbFJWbGtZeHY3cC1mQmZkTXN2UjJPMFA5YUN3LVQ3Z05XWnBlVzV1S3V5b0VETUxVWkJaNjlxU05lWU4zWUhYeUVrZGVFRl9lYkNUS01VMnZ4cEFoZw?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYzBjcE5CZG9yc0MzWlhMUHZzd0pXNjEyNkNzN3BRYWowY3ZrSnVReUJCLW5ILUdiVktnQmZ3eGhibXo3ZnJ0X3F0WlJYRGJHd0RuM0JaTGwyY2drdGV1MTM5N0FBTnYzb21Sc2V1YWo4TFpMQldZU3drVHhKbW9MLWJYRHVTVE1XY09PY3JMVDJ2NUUxeVJwWkhfZ3N2VHFMMGZ3VEJ6NjJkNnkwM0NJXw?oc=5"
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYzBjcE5CZG9yc0MzWlhMUHZzd0pXNjEyNkNzN3BRYWowY3ZrSnVReUJCLW5ILUdiVktnQmZ3eGhibXo3ZnJ0X3F0WlJYRGJHd0RuM0JaTGwyY2drdGV1MTM5N0FBTnYzb21Sc2V1YWo4TFpMQldZU3drVHhKbW9MLWJYRHVTVE1XY09PY3JMVDJ2NUUxeVJwWkhfZ3N2VHFMMGZ3VEJ6NjJkNnkwM0NJXw?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcWhYNmNxa29UNU5fWUxwamVFanFiaDFLWHR1OWJCUXl5Nk4tQ0hvNlVMOS11Q0hSNDdMSGVHRWlwX0hwTHFLNVAyR19rWUVHRmQtRERKMm40UG44YWpLX0dBME83V0daWk5KUDdmczl4UUxXcm9CYWJXT0JXNVI1WFVOc3ZFUzNNWkluN01veUdQQQ?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Casco Viejo en Las Fuentes: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRzRxUi1HR2FLcmk0TXh5a0pGUzZ6Q0Ria3JKS3pVRVFST1d1WEZJS01jTFFRd1BIcFdwcl9jOGtCT3NBNkFNb3FqWVE3Z01zR2hld1Nwb29iYTFHSy1GbVVpbGFIcVVJZWhqdmNlSmdaR1RKcWJicFl0bExHNjhKNS1DQmxsWTJwYTBQalRFNXc5QzcyWWFMMmhEeEprbUZmVkx2aA?oc=5",
-     "vremya": "2026-12-15T05:12Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito San Pablo-Santa Justa en Casco Antiguo: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEpRVVdFUEozSllBSG9mQ2NuUjVKT3NSaVY1b0h4SXA5MDluYkROTWpMeFpxN2U5OFp5OGdDbm5pZjh2ZEF5OUFlcmpwZUg4b3YwZE03OUViMHFxcmlPeHBjc3djbjNQZm00UzdSNFo3SjFGTERlcE9wWU9taERscHZUaHg0UlN2REhJMlR4bjd5R29OcE5ESGNIT29pOVdCQ2R6Y3pfUHNxRzczZGVXNzE2c2RqdTQ?oc=5",
-     "vremya": "2026-12-15T06:58Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Málaga-Este en Carretera Cádiz: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMlVmMkpjVUMyRlpoRWY1Z1VnRXhJWnJYNkhBZjVCYkpwOEVweXFCTlZiRjRNV2lZRzZiWUVLOE1mSDd4Q2tHLVhOV1RKbVMzTDdYVTVvOE55dTd1dm9CRllJSlhDb0s1M0FWczVmbUpYOWhvVHNwakxzb3EwS3BIRW1BNGNUTmdIWFQzY0d2bDVlTF9KRnVMOVFqX2RLdkxFLWZ2TFUwNzU1dG8?oc=5",
-     "vremya": "2026-12-15T07:26Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Distrito Carabanchel en Moratalaz: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
@@ -336,26 +604,6 @@
      "zagolovok": "El testamento de Harald de Noruega redefine la distribución de residencias reales y cuál será el nuevo hogar de la reina Sonia",
      "ssylka": "https://elpais.com/gente/2026-12-15/el-testamento-de-harald-de-noruega-redefine-la-distribucion-de-residencias-reales-y-cual-sera-el-nuevo-hogar-de-la-reina-sonia.html",
      "vremya": "2026-12-15T09:21Z"
-    }
-   ]
-  },
-  {
-   "tema": "Herida una conductora kamikaze que circulaba sin permiso y triplicando la tasa de alcohol - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T09:15Z",
-   "poslednee": "2026-12-15T09:15Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeV9VM1kwT182NnRBdWgweU9jbERmZDJlV0pwX1I5NDY5YW5MNFV5dGM5bFJEZjkxTmt6dzhQNk9BV1owVF9ib0ZOUDVteEpnU1pMR0l4QW1BRUg2eGo0N09pbnlKbGstN19PRTRhRWQyWHlxaHVVbUJ1dVA3X3U2eWlFcGdiV29C?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Herida una conductora kamikaze que circulaba sin permiso y triplicando la tasa de alcohol - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeV9VM1kwT182NnRBdWgweU9jbERmZDJlV0pwX1I5NDY5YW5MNFV5dGM5bFJEZjkxTmt6dzhQNk9BV1owVF9ib0ZOUDVteEpnU1pMR0l4QW1BRUg2eGo0N09pbnlKbGstN19PRTRhRWQyWHlxaHVVbUJ1dVA3X3U2eWlFcGdiV29C?oc=5",
-     "vremya": "2026-12-15T09:15Z"
     }
    ]
   },
@@ -416,26 +664,6 @@
      "zagolovok": "Ledezma, exalcalde de Caracas: \"El cambio en Venezuela tiene que pasar por unas nuevas elecciones\" - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM0VVRHNhOWc3TUJEb0tYZHNPeW54VzYyVnBfZC1UZmZhbXFDenN2ZS04a0JrSTlCbk1jQlVIT3VJbmtobWpUWGRCZGpxTDZlS1NQSmV6VzR1TGVITExNZmItR2o3VmV1US1mLTFodjN5UlY0aks0aVpWenFKai1QTEV3X2NIN015LUZ5dHpIdlA0Q2dyY3ZRUUlGdURqVjY2aXdUWHdKNU5OX2U3Q3FmQ2FlTzVad2VsWVRjRGFXSm9raGNCTm9rMlZSUlN6aVFteWpSNg?oc=5",
      "vremya": "2026-12-15T09:04Z"
-    }
-   ]
-  },
-  {
-   "tema": "Castilla y León concede las ayudas al cine \"sin adoctrinamiento\" pese al recurso en el Tribunal Constitucional - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T08:42Z",
-   "poslednee": "2026-12-15T08:42Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd0l2dXdxSE5GMTVoSGJGb3RfN25WX0xRVUJGSjdjV0U1STIwZDJRdkZaWTFqSGZaVWxlS3hMcVI3d2F3X2NNT0ZPNWRuWjZvcFItakxVY2xDNDdpYndURmxPQWRCdEwybldsOXRfZlZDekxxMEZXeTFsdUFoM1dDaVN0VGF0RFNTNlFEMUxtQQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Castilla y León concede las ayudas al cine \"sin adoctrinamiento\" pese al recurso en el Tribunal Constitucional - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd0l2dXdxSE5GMTVoSGJGb3RfN25WX0xRVUJGSjdjV0U1STIwZDJRdkZaWTFqSGZaVWxlS3hMcVI3d2F3X2NNT0ZPNWRuWjZvcFItakxVY2xDNDdpYndURmxPQWRCdEwybldsOXRfZlZDekxxMEZXeTFsdUFoM1dDaVN0VGF0RFNTNlFEMUxtQQ?oc=5",
-     "vremya": "2026-12-15T08:42Z"
     }
    ]
   },
@@ -536,126 +764,6 @@
      "zagolovok": "Entra en vigor el régimen sancionador andaluz por agresiones a sanitarios, con multas de hasta 60.000 euros",
      "ssylka": "https://www.20minutos.es/andalucia/sevilla/entra-vigor-regimen-sancionador-andaluz-agresiones-sanitarios-multas-hasta-60-000-euros_7073514_0.html",
      "vremya": "2026-12-15T08:17Z"
-    }
-   ]
-  },
-  {
-   "tema": "El IPC se modera una décima más de lo esperado en noviembre, hasta el 4%, por las gasolinas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-15T08:07Z",
-   "poslednee": "2026-12-15T08:07Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2026/12/15/ipc-modera-decima-esperado-noviembre-4-gasolinas.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "El IPC se modera una décima más de lo esperado en noviembre, hasta el 4%, por las gasolinas",
-     "ssylka": "https://www.expansion.com/economia/2026/12/15/ipc-modera-decima-esperado-noviembre-4-gasolinas.html",
-     "vremya": "2026-12-15T08:07Z"
-    }
-   ]
-  },
-  {
-   "tema": "Bielorrusia anuncia el mayor canje de prisioneros rusos y ucranianos de la guerra - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T08:05Z",
-   "poslednee": "2026-12-15T08:05Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE5RQ2FBTHptUHlqc3N3TkRlTFZMMEVSOUVvR19ZTGIyV29zS2xSd0s4bkN1T0VSUXMyWEwtUE4xT3Z6ZzQ2TnR3bUtZeEJOdFlxTUtLR1FPaWYtLWh1ZFlfVDFGTHlWN0Jna0t0MHc2TTB2Zw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Bielorrusia anuncia el mayor canje de prisioneros rusos y ucranianos de la guerra - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RQ2FBTHptUHlqc3N3TkRlTFZMMEVSOUVvR19ZTGIyV29zS2xSd0s4bkN1T0VSUXMyWEwtUE4xT3Z6ZzQ2TnR3bUtZeEJOdFlxTUtLR1FPaWYtLWh1ZFlfVDFGTHlWN0Jna0t0MHc2TTB2Zw?oc=5",
-     "vremya": "2026-12-15T08:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Congreso de Derecho de la Discapacidad reivindica la Convención de la ONU 20 años después: \"Es lo mejor que nos ha pasado\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-15T07:17Z",
-   "poslednee": "2026-12-15T07:17Z",
-   "ssylki": [
-    "https://www.20minutos.es/capaces/congreso-derecho-discapacidad-reivindica-convencion-onu-20-anos-despues-es-mejor-que-nos-ha-pasado_7073482_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Congreso de Derecho de la Discapacidad reivindica la Convención de la ONU 20 años después: \"Es lo mejor que nos ha pasado\"",
-     "ssylka": "https://www.20minutos.es/capaces/congreso-derecho-discapacidad-reivindica-convencion-onu-20-anos-despues-es-mejor-que-nos-ha-pasado_7073482_0.html",
-     "vremya": "2026-12-15T07:17Z"
-    }
-   ]
-  },
-  {
-   "tema": "Seis comunidades en aviso por nieblas o por frío, con mínimas de hasta 6 grados bajo cero - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T07:10Z",
-   "poslednee": "2026-12-15T07:10Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Id3J3YVNkaWVycWNhR3BQcVlISHVCU09vemJWRnd3Yi02emQwVVZGZS1QU1o4QUFfYkhTVVg4TUxQVHQzOXBleXpZcTE2eWd4VGhJY2VadklYS2g0NHE1TmxRbkFnOVdoc3NqRW5PeTY0NDhQUHJocVN5ZDdYQQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Seis comunidades en aviso por nieblas o por frío, con mínimas de hasta 6 grados bajo cero - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Id3J3YVNkaWVycWNhR3BQcVlISHVCU09vemJWRnd3Yi02emQwVVZGZS1QU1o4QUFfYkhTVVg4TUxQVHQzOXBleXpZcTE2eWd4VGhJY2VadklYS2g0NHE1TmxRbkFnOVdoc3NqRW5PeTY0NDhQUHJocVN5ZDdYQQ?oc=5",
-     "vremya": "2026-12-15T07:10Z"
-    }
-   ]
-  },
-  {
-   "tema": "Corea del Sur inaugura la era de la IA universal: un asistente personal gratuito que llama al médico, compra billetes y solicita ayudas públicas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-15T06:19Z",
-   "poslednee": "2026-12-15T06:19Z",
-   "ssylki": [
-    "https://www.elmundo.es/economia/empresas/2026/12/15/6b20c9f5e85ece09218b45b1.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Corea del Sur inaugura la era de la IA universal: un asistente personal gratuito que llama al médico, compra billetes y solicita ayudas públicas",
-     "ssylka": "https://www.elmundo.es/economia/empresas/2026/12/15/6b20c9f5e85ece09218b45b1.html",
-     "vremya": "2026-12-15T06:19Z"
-    }
-   ]
-  },
-  {
-   "tema": "De las relaciones con EE.UU. e Israel a la tensión con Marruecos: así puede cambiar la política exterior del próximo Gobierno - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-15T06:05Z",
-   "poslednee": "2026-12-15T06:05Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSk0xczd2MFdONGdRUHJWQ1RYZVp0dkpFTFpvU0xvcWNVVHAzcHRXVnU2RUk2QWFfdVBtQVZFZUJSX251dUh0X2xlZXNxRGZwZDFqZGhaVDRPTlQyejlWRWNvd01kNUxtQnU3VlA3WlRieEZtWi1QUmRmQzhQMExOWlc0R1VneTVGUkZqejN3SENpbGFUUldscXU0TjFyeDhZUVZTTW9JdGVTUGlwVW1GTmo2aXJVZ3VjSmpzdQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "De las relaciones con EE.UU. e Israel a la tensión con Marruecos: así puede cambiar la política exterior del próximo Gobierno - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSk0xczd2MFdONGdRUHJWQ1RYZVp0dkpFTFpvU0xvcWNVVHAzcHRXVnU2RUk2QWFfdVBtQVZFZUJSX251dUh0X2xlZXNxRGZwZDFqZGhaVDRPTlQyejlWRWNvd01kNUxtQnU3VlA3WlRieEZtWi1QUmRmQzhQMExOWlc0R1VneTVGUkZqejN3SENpbGFUUldscXU0TjFyeDhZUVZTTW9JdGVTUGlwVW1GTmo2aXJVZ3VjSmpzdQ?oc=5",
-     "vremya": "2026-12-15T06:05Z"
     }
    ]
   }
