@@ -1,87 +1,16 @@
 {
- "obnovleno": "2026-12-15T18:09Z",
+ "obnovleno": "2026-12-15T18:30Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 27 свежих",
-  "RTVE: 2 подходящих из 79 свежих",
-  "El País: 0 подходящих из 18 свежих",
-  "El Mundo: 0 подходящих из 9 свежих",
-  "20minutos: 8 подходящих из 25 свежих",
-  "Europa Press: 1 подходящих из 4 свежих",
+  "EFE: 2 подходящих из 24 свежих",
+  "RTVE: 3 подходящих из 81 свежих",
+  "El País: 0 подходящих из 15 свежих",
+  "El Mundo: 0 подходящих из 7 свежих",
+  "20minutos: 4 подходящих из 27 свежих",
+  "Europa Press: 1 подходящих из 5 свежих",
   "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
-  {
-   "tema": "Trabajadores de la aerolínea irlandesa Aer Lingus harán huelga de 12 horas el 23 de diciembre - EFE - Agencia de noticias",
-   "izdaniy": 3,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "Expansión"
-   ],
-   "pervoe": "2026-12-15T12:18Z",
-   "poslednee": "2026-12-15T17:59Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPakl5dlRoMWZTRk5TMS05eGxQVmxQMnZTdm03bjU0UFZSano1eTNDdHhhaHFxeUV0OHBURlYyRU5OZTkxZDNYalhPZTFvRHJtYzI0Ml9yRjFmb3hlbmY4R18zNlg4UmFDWFI3MTF2bzJBdzVnYWNKZmV3cFI3NnlwY25fYXVhZWE4VVgxVGhYNW42blgxdG9HRUp2UnZJT0lqZ1BydzcycnB0MTlJZUk3eW9nR1pRZw?oc=5",
-    "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
-    "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTUZCVVFDNGNVWnZNbGpWSlp1TVBlUkRGdGdid0VMUHVUWnhMbEJVRE85OVZHczBtYzFPQmIybDNzRE5meXFuanpVS0E0OXZ1YUFBdTR6Nm1yZjhoUVR1NFoxR05DdXBtdldZVnlyLWoxXzgta01QNmZyYlc4TmhlQmFOdkpJTm5yRDU3bkwwbmJuenc?oc=5",
-    "https://www.expansion.com/economia/2026/12/15/gobierno-congela-cuotas-autonomos-2027-pospone-subida-segundo-ano.html",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdGpCdVJvbmRCaEgzSk90TENzYlc1dGZJVnBPeHpIajdfcnF3cDBLN0tZUDFHWkZnTjZ6TWtFbXJLR0o0QjU4OUZEcWU5Skd1SVBpNGkwcDVvVGM1dHlUQVFiTGhpOEN6QjNWNXhmdkUxZG5XdjIzQzZxNTFETGpYWElLTENWMzhFdGw0VmthSk8yQ2RzbF80M3E3WEs4cXdpV1dKdC1jRXNDNXY1d253U2xhbnhvbDhVR1ZrdmQ3Q3Vvb0F2?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWNMbEJVYUxwaVdNY1Z4MEFDU0liM0hULXVvUjZxdkpiamMyVGItSXZnbEtHdWpGVnpxUEhBRXpCRkxjc2FjZGVheVVTZVo1cUVkSnBVTGtfMzNyUm45Y25yNTd5dW95V25tX1FTQ1pWVktCQXVmWnc3NURKbWhHTzhXdEpVSTRQN3kzeGxGZUpIUW00NDFuemcyS3lMZw?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MaHFvOUlCbC1pNUdaV1lWYXVRTmIyLU1IcGxueGNPLVlUbUY4Mlh4amZYQ28zVktLSlB2NjRKQkNtOFdDTHRoZS1iZFVpcVNYbDh3TUJnQ0JiZXhfUGpJeTZONTlPSllaMDB0UkJYbnFFN19oSHc?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El Constitucional suspende las ayudas al cine en Castilla y León impugnadas por el Gobierno central - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPakl5dlRoMWZTRk5TMS05eGxQVmxQMnZTdm03bjU0UFZSano1eTNDdHhhaHFxeUV0OHBURlYyRU5OZTkxZDNYalhPZTFvRHJtYzI0Ml9yRjFmb3hlbmY4R18zNlg4UmFDWFI3MTF2bzJBdzVnYWNKZmV3cFI3NnlwY25fYXVhZWE4VVgxVGhYNW42blgxdG9HRUp2UnZJT0lqZ1BydzcycnB0MTlJZUk3eW9nR1pRZw?oc=5",
-     "vremya": "2026-12-15T12:18Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Constitucional suspende las ayudas al cine en Castilla y León impugnadas por el Gobierno central por considerarlas \"censura\"",
-     "ssylka": "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
-     "vremya": "2026-12-15T12:41Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Constitucional suspende las ayudas al cine en Castilla y León para proyectos \"sin adoctrinamiento\" que ha impugnado el Gobierno",
-     "ssylka": "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
-     "vremya": "2026-12-15T12:41Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno prorroga las cuotas de los trabajadores autónomos para 2027 - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTUZCVVFDNGNVWnZNbGpWSlp1TVBlUkRGdGdid0VMUHVUWnhMbEJVRE85OVZHczBtYzFPQmIybDNzRE5meXFuanpVS0E0OXZ1YUFBdTR6Nm1yZjhoUVR1NFoxR05DdXBtdldZVnlyLWoxXzgta01QNmZyYlc4TmhlQmFOdkpJTm5yRDU3bkwwbmJuenc?oc=5",
-     "vremya": "2026-12-15T13:12Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "El Gobierno congela las cuotas de autónomos para 2027: pospone la subida por segundo año",
-     "ssylka": "https://www.expansion.com/economia/2026/12/15/gobierno-congela-cuotas-autonomos-2027-pospone-subida-segundo-ano.html",
-     "vremya": "2026-12-15T13:15Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "ACNUR confía en que el nuevo Gobierno español respete el marco legal sobre los refugiados - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdGpCdVJvbmRCaEgzSk90TENzYlc1dGZJVnBPeHpIajdfcnF3cDBLN0tZUDFHWkZnTjZ6TWtFbXJLR0o0QjU4OUZEcWU5Skd1SVBpNGkwcDVvVGM1dHlUQVFiTGhpOEN6QjNWNXhmdkUxZG5XdjIzQzZxNTFETGpYWElLTENWMzhFdGw0VmthSk8yQ2RzbF80M3E3WEs4cXdpV1dKdC1jRXNDNXY1d253U2xhbnhvbDhVR1ZrdmQ3Q3Vvb0F2?oc=5",
-     "vremya": "2026-12-15T13:17Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Las pensiones subirán un 3,5 % en 2027 y las mínimas hasta un 14,2 % - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWNMbEJVYUxwaVdNY1Z4MEFDU0liM0hULXVvUjZxdkpiamMyVGItSXZnbEtHdWpGVnpxUEhBRXpCRkxjc2FjZGVheVVTZVo1cUVkSnBVTGtfMzNyUm45Y25yNTd5dW95V25tX1FTQ1pWVktCQXVmWnc3NURKbWhHTzhXdEpVSTRQN3kzeGxGZUpIUW00NDFuemcyS3lMZw?oc=5",
-     "vremya": "2026-12-15T14:19Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Trabajadores de la aerolínea irlandesa Aer Lingus harán huelga de 12 horas el 23 de diciembre - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MaHFvOUlCbC1pNUdaV1lWYXVRTmIyLU1IcGxueGNPLVlUbUY4Mlh4amZYQ28zVktLSlB2NjRKQkNtOFdDTHRoZS1iZFVpcVNYbDh3TUJnQ0JiZXhfUGpJeTZONTlPSllaMDB0UkJYbnFFN19oSHc?oc=5",
-     "vremya": "2026-12-15T17:59Z"
-    }
-   ]
-  },
   {
    "tema": "Abando en Bizkaia: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
    "izdaniy": 3,
@@ -143,30 +72,30 @@
    "tema": "El Constitucional suspende la ley del ‘concebido no nacido’ de Ayuso por el recurso del Gobierno",
    "izdaniy": 3,
    "izdaniya": [
+    "20minutos",
     "El País",
-    "Europa Press",
-    "RTVE"
+    "Europa Press"
    ],
-   "pervoe": "2026-12-15T12:21Z",
+   "pervoe": "2026-12-15T12:41Z",
    "poslednee": "2026-12-15T13:45Z",
    "ssylki": [
-    "https://www.europapress.es/sociedad/noticia-tc-admite-tramite-recurso-gobierno-suspende-ley-concebido-no-nacido-comunidad-madrid-20261215132106.html",
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTmlEUmhwWUVjdjRiMVNmdEJCQmhtTjZmOWRiSVY1NFA0MTdZazdDRlBUYnlEXzQtZy1GdjRVeXZhZjFDLXc1cGpFdEZSbWNtaERQTVlrMG9FaW00QWxKV1RPU25RZUtSM3FhQ0hsTDNmNjlkQVlLVGVGYnF4aHV3WFEwT041a0w1c1J5N01sZ0xwY0ZUZzdQcnhrNmJSYUJuQ2xCMnZoOTFLSDB3MXEyNkNpMDItVU45UU9XVXdUWnVqbHZKNWgzcjRsc1gtcGx3Mmc?oc=5",
+    "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
+    "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
     "https://www.europapress.es/castilla-y-leon/noticia-tc-admite-recurso-gobierno-suspende-trabas-ideologicas-ayudas-cine-cyl-20261215143638.html",
     "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-ley-del-concebido-no-nacido-de-ayuso-por-el-recurso-del-gobierno.html"
    ],
    "zametki": [
     {
-     "izd": "Europa Press",
-     "zagolovok": "El TC admite a trámite el recurso del Gobierno y suspende la ley del 'concebido no nacido' de la Comunidad de Madrid",
-     "ssylka": "https://www.europapress.es/sociedad/noticia-tc-admite-tramite-recurso-gobierno-suspende-ley-concebido-no-nacido-comunidad-madrid-20261215132106.html",
-     "vremya": "2026-12-15T12:21Z"
+     "izd": "20minutos",
+     "zagolovok": "El Constitucional suspende las ayudas al cine en Castilla y León impugnadas por el Gobierno central por considerarlas \"censura\"",
+     "ssylka": "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
+     "vremya": "2026-12-15T12:41Z"
     },
     {
-     "izd": "RTVE",
-     "zagolovok": "El Constitucional suspende la ley del 'concebido no nacido' de Ayuso tras un recurso del Gobierno - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTmlEUmhwWUVjdjRiMVNmdEJCQmhtTjZmOWRiSVY1NFA0MTdZazdDRlBUYnlEXzQtZy1GdjRVeXZhZjFDLXc1cGpFdEZSbWNtaERQTVlrMG9FaW00QWxKV1RPU25RZUtSM3FhQ0hsTDNmNjlkQVlLVGVGYnF4aHV3WFEwT041a0w1c1J5N01sZ0xwY0ZUZzdQcnhrNmJSYUJuQ2xCMnZoOTFLSDB3MXEyNkNpMDItVU45UU9XVXdUWnVqbHZKNWgzcjRsc1gtcGx3Mmc?oc=5",
-     "vremya": "2026-12-15T12:28Z"
+     "izd": "20minutos",
+     "zagolovok": "El Constitucional suspende las ayudas al cine en Castilla y León para proyectos \"sin adoctrinamiento\" que ha impugnado el Gobierno",
+     "ssylka": "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
+     "vremya": "2026-12-15T12:41Z"
     },
     {
      "izd": "Europa Press",
@@ -179,6 +108,55 @@
      "zagolovok": "El Constitucional suspende la ley del ‘concebido no nacido’ de Ayuso por el recurso del Gobierno",
      "ssylka": "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-ley-del-concebido-no-nacido-de-ayuso-por-el-recurso-del-gobierno.html",
      "vremya": "2026-12-15T13:45Z"
+    }
+   ]
+  },
+  {
+   "tema": "Trabajadores de la aerolínea irlandesa Aer Lingus harán huelga de 12 horas el 23 de diciembre - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "Expansión"
+   ],
+   "pervoe": "2026-12-15T13:12Z",
+   "poslednee": "2026-12-15T17:59Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTUZCVVFDNGNVWnZNbGpWSlp1TVBlUkRGdGdid0VMUHVUWnhMbEJVRE85OVZHczBtYzFPQmIybDNzRE5meXFuanpVS0E0OXZ1YUFBdTR6Nm1yZjhoUVR1NFoxR05DdXBtdldZVnlyLWoxXzgta01QNmZyYlc4TmhlQmFOdkpJTm5yRDU3bkwwbmJuenc?oc=5",
+    "https://www.expansion.com/economia/2026/12/15/gobierno-congela-cuotas-autonomos-2027-pospone-subida-segundo-ano.html",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdGpCdVJvbmRCaEgzSk90TENzYlc1dGZJVnBPeHpIajdfcnF3cDBLN0tZUDFHWkZnTjZ6TWtFbXJLR0o0QjU4OUZEcWU5Skd1SVBpNGkwcDVvVGM1dHlUQVFiTGhpOEN6QjNWNXhmdkUxZG5XdjIzQzZxNTFETGpYWElLTENWMzhFdGw0VmthSk8yQ2RzbF80M3E3WEs4cXdpV1dKdC1jRXNDNXY1d253U2xhbnhvbDhVR1ZrdmQ3Q3Vvb0F2?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWNMbEJVYUxwaVdNY1Z4MEFDU0liM0hULXVvUjZxdkpiamMyVGItSXZnbEtHdWpGVnpxUEhBRXpCRkxjc2FjZGVheVVTZVo1cUVkSnBVTGtfMzNyUm45Y25yNTd5dW95V25tX1FTQ1pWVktCQXVmWnc3NURKbWhHTzhXdEpVSTRQN3kzeGxGZUpIUW00NDFuemcyS3lMZw?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MaHFvOUlCbC1pNUdaV1lWYXVRTmIyLU1IcGxueGNPLVlUbUY4Mlh4amZYQ28zVktLSlB2NjRKQkNtOFdDTHRoZS1iZFVpcVNYbDh3TUJnQ0JiZXhfUGpJeTZONTlPSllaMDB0UkJYbnFFN19oSHc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno prorroga las cuotas de los trabajadores autónomos para 2027 - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTUZCVVFDNGNVWnZNbGpWSlp1TVBlUkRGdGdid0VMUHVUWnhMbEJVRE85OVZHczBtYzFPQmIybDNzRE5meXFuanpVS0E0OXZ1YUFBdTR6Nm1yZjhoUVR1NFoxR05DdXBtdldZVnlyLWoxXzgta01QNmZyYlc4TmhlQmFOdkpJTm5yRDU3bkwwbmJuenc?oc=5",
+     "vremya": "2026-12-15T13:12Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "El Gobierno congela las cuotas de autónomos para 2027: pospone la subida por segundo año",
+     "ssylka": "https://www.expansion.com/economia/2026/12/15/gobierno-congela-cuotas-autonomos-2027-pospone-subida-segundo-ano.html",
+     "vremya": "2026-12-15T13:15Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "ACNUR confía en que el nuevo Gobierno español respete el marco legal sobre los refugiados - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdGpCdVJvbmRCaEgzSk90TENzYlc1dGZJVnBPeHpIajdfcnF3cDBLN0tZUDFHWkZnTjZ6TWtFbXJLR0o0QjU4OUZEcWU5Skd1SVBpNGkwcDVvVGM1dHlUQVFiTGhpOEN6QjNWNXhmdkUxZG5XdjIzQzZxNTFETGpYWElLTENWMzhFdGw0VmthSk8yQ2RzbF80M3E3WEs4cXdpV1dKdC1jRXNDNXY1d253U2xhbnhvbDhVR1ZrdmQ3Q3Vvb0F2?oc=5",
+     "vremya": "2026-12-15T13:17Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Las pensiones subirán un 3,5 % en 2027 y las mínimas hasta un 14,2 % - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWNMbEJVYUxwaVdNY1Z4MEFDU0liM0hULXVvUjZxdkpiamMyVGItSXZnbEtHdWpGVnpxUEhBRXpCRkxjc2FjZGVheVVTZVo1cUVkSnBVTGtfMzNyUm45Y25yNTd5dW95V25tX1FTQ1pWVktCQXVmWnc3NURKbWhHTzhXdEpVSTRQN3kzeGxGZUpIUW00NDFuemcyS3lMZw?oc=5",
+     "vremya": "2026-12-15T14:19Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Trabajadores de la aerolínea irlandesa Aer Lingus harán huelga de 12 horas el 23 de diciembre - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MaHFvOUlCbC1pNUdaV1lWYXVRTmIyLU1IcGxueGNPLVlUbUY4Mlh4amZYQ28zVktLSlB2NjRKQkNtOFdDTHRoZS1iZFVpcVNYbDh3TUJnQ0JiZXhfUGpJeTZONTlPSllaMDB0UkJYbnFFN19oSHc?oc=5",
+     "vremya": "2026-12-15T17:59Z"
     }
    ]
   },
@@ -323,30 +301,29 @@
    ]
   },
   {
-   "tema": "Moncloa sigue defendiendo la inocencia del ex fiscal general y mantiene la puerta abierta a su indulto: \"Queda un próximo Consejo de Ministros\"",
-   "izdaniy": 2,
+   "tema": "Feijóo afirma que las elecciones fueron un referéndum contra el indulto al fiscal general - RTVE Stories",
+   "izdaniy": 1,
    "izdaniya": [
-    "El Mundo",
-    "Europa Press"
+    "RTVE"
    ],
-   "pervoe": "2026-12-15T12:23Z",
-   "poslednee": "2026-12-15T12:24Z",
+   "pervoe": "2026-12-15T17:50Z",
+   "poslednee": "2026-12-15T17:57Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-gobierno-deja-puerta-abierta-indulto-garcia-ortiz-despues-feijoo-pidiese-sanchez-no-aprobase-20261215132357.html",
-    "https://www.elmundo.es/espana/2026/12/15/6b21309ce9cf4a1a7a8b459b.html"
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeXJvRTNNbkZ6MUZReGpkbzZfZ2F1cjFYeTdqTTNEMklyWm9zd1BDYS1KU1p1YUFhOF90V1ZIby1fcHRKSFF5QndnbVJSMGJZeHZtNkhFN2FlZHd1b0Z5eDFjVWpKQi00ck5YUG04dFd5VXZsVzhmSEZGakRWUkNTbV9IX2g?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakR5cklPMjFwNzRqbGJMc0pKRzA1c1V5Yy1lZHZ6VUlNUDFqNGRBbF9ucG5Jdlo0UTVnZGdDcGdPTi1QM2Q4enBvbDZMcDRZTjRYWHpWQW1XcE5GODVBbzdaaG1OV0xwMVNiOXB1M0FnNnA1OFdNQkI5MnY5c05pYkVmNVk?oc=5"
    ],
    "zametki": [
     {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno deja la puerta abierta al indulto a García Ortiz después de que Feijóo pidiese a Sánchez que no lo aprobase",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-deja-puerta-abierta-indulto-garcia-ortiz-despues-feijoo-pidiese-sanchez-no-aprobase-20261215132357.html",
-     "vremya": "2026-12-15T12:23Z"
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno prepara el indulto a Álvaro García Ortiz antes de Navidad - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeXJvRTNNbkZ6MUZReGpkbzZfZ2F1cjFYeTdqTTNEMklyWm9zd1BDYS1KU1p1YUFhOF90V1ZIby1fcHRKSFF5QndnbVJSMGJZeHZtNkhFN2FlZHd1b0Z5eDFjVWpKQi00ck5YUG04dFd5VXZsVzhmSEZGakRWUkNTbV9IX2g?oc=5",
+     "vremya": "2026-12-15T17:50Z"
     },
     {
-     "izd": "El Mundo",
-     "zagolovok": "Moncloa sigue defendiendo la inocencia del ex fiscal general y mantiene la puerta abierta a su indulto: \"Queda un próximo Consejo de Ministros\"",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/15/6b21309ce9cf4a1a7a8b459b.html",
-     "vremya": "2026-12-15T12:24Z"
+     "izd": "RTVE",
+     "zagolovok": "Feijóo afirma que las elecciones fueron un referéndum contra el indulto al fiscal general - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakR5cklPMjFwNzRqbGJMc0pKRzA1c1V5Yy1lZHZ6VUlNUDFqNGRBbF9ucG5Jdlo0UTVnZGdDcGdPTi1QM2Q4enBvbDZMcDRZTjRYWHpWQW1XcE5GODVBbzdaaG1OV0xwMVNiOXB1M0FnNnA1OFdNQkI5MnY5c05pYkVmNVk?oc=5",
+     "vremya": "2026-12-15T17:57Z"
     }
    ]
   },
@@ -783,66 +760,6 @@
      "zagolovok": "Tesla logra el permiso de la UE para implantar su sistema de conducción autónoma",
      "ssylka": "https://www.elmundo.es/motor/2026/12/15/6b21312ce9cf4a23138b4589.html",
      "vremya": "2026-12-15T12:39Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Aemet prevé un invierno cálido en Cantabria después de un otoño muy caluroso y seco - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T12:24Z",
-   "poslednee": "2026-12-15T12:24Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVUhHcnB0a3ZrMHd2YktRX3FSUEJKV1JfX1Npc1NITzVLTzVoR3pjcndiSTcyY2JRcWFTZGUwcmk2UklxLTgzaWxGQXFlSy1sU1BxaUxTcXpOcGRVT3pPRWZfVTdZSGxYaUNDOVZGVnJYUTNJMnF6QnNXZlNyLVFESlFVTG9LeU9LWVNUajllaWpfak03UXY1aHczeENKT2dpcDBkNWFDdldrVWtrSkJGY0pUSHFkQmtEcHV1aGpoZw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La Aemet prevé un invierno cálido en Cantabria después de un otoño muy caluroso y seco - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVUhHcnB0a3ZrMHd2YktRX3FSUEJKV1JfX1Npc1NITzVLTzVoR3pjcndiSTcyY2JRcWFTZGUwcmk2UklxLTgzaWxGQXFlSy1sU1BxaUxTcXpOcGRVT3pPRWZfVTdZSGxYaUNDOVZGVnJYUTNJMnF6QnNXZlNyLVFESlFVTG9LeU9LWVNUajllaWpfak03UXY1aHczeENKT2dpcDBkNWFDdldrVWtrSkJGY0pUSHFkQmtEcHV1aGpoZw?oc=5",
-     "vremya": "2026-12-15T12:24Z"
-    }
-   ]
-  },
-  {
-   "tema": "El 78% de los propietarios mayores de 65 años tienen solo la casa en la que viven y han pasado de comprar a vender vivienda",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-15T12:19Z",
-   "poslednee": "2026-12-15T12:19Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/78-los-propietarios-mayores-65-anos-tienen-solo-casa-que-viven-han-pasado-comprar-vender-vivienda_7073602_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El 78% de los propietarios mayores de 65 años tienen solo la casa en la que viven y han pasado de comprar a vender vivienda",
-     "ssylka": "https://www.20minutos.es/nacional/78-los-propietarios-mayores-65-anos-tienen-solo-casa-que-viven-han-pasado-comprar-vender-vivienda_7073602_0.html",
-     "vremya": "2026-12-15T12:19Z"
-    }
-   ]
-  },
-  {
-   "tema": "Javi Polinario convierte una crisis de salud en un método para ayudar a empresarios saturados - EFE Comunica",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T12:12Z",
-   "poslednee": "2026-12-15T12:12Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaldUcGhrZG16UzdmNkRmWUt3aTBqTGlkQjh0UEF0d1g0UXBhaVRvNnV6S29haHFGV05PRmt6WVVLSjF3dUhrMUFTUmVTWkU4TkZORGplQVJHV3IzeWFPeTZfNjFCRzMyRUMyR09SblpmUjlfUjNTTWRmSVpoQ0xVTTBJVFdRNnZqUWZyaTRFa1RvY0RUXzhYMFExN2dhVk1ocnowYnBuM0M1eV9rVW5ac1ljeE5sY2ExR1lfbE8wNA?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Javi Polinario convierte una crisis de salud en un método para ayudar a empresarios saturados - EFE Comunica",
-     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaldUcGhrZG16UzdmNkRmWUt3aTBqTGlkQjh0UEF0d1g0UXBhaVRvNnV6S29haHFGV05PRmt6WVVLSjF3dUhrMUFTUmVTWkU4TkZORGplQVJHV3IzeWFPeTZfNjFCRzMyRUMyR09SblpmUjlfUjNTTWRmSVpoQ0xVTTBJVFdRNnZqUWZyaTRFa1RvY0RUXzhYMFExN2dhVk1ocnowYnBuM0M1eV9rVW5ac1ljeE5sY2ExR1lfbE8wNA?oc=5",
-     "vremya": "2026-12-15T12:12Z"
     }
    ]
   }
