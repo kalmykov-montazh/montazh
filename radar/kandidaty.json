@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-15T17:08Z",
+ "obnovleno": "2026-12-15T17:29Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 24 свежих",
+  "EFE: 5 подходящих из 20 свежих",
   "RTVE: 1 подходящих из 99 свежих",
-  "El País: 0 подходящих из 21 свежих",
-  "El Mundo: 4 подходящих из 7 свежих",
-  "20minutos: 4 подходящих из 18 свежих",
-  "Europa Press: 0 подходящих из 3 свежих",
-  "Expansión: 0 подходящих из 2 свежих"
+  "El País: 0 подходящих из 19 свежих",
+  "El Mundo: 4 подходящих из 11 свежих",
+  "20minutos: 6 подходящих из 23 свежих",
+  "Europa Press: 0 подходящих из 4 свежих",
+  "Expansión: 0 подходящих из 3 свежих"
  ],
  "temy": [
   {
@@ -225,6 +225,34 @@
    ]
   },
   {
+   "tema": "Cataluña convoca un concurso para construir 1.341 pisos de alquiler social en 28 solares",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "EFE"
+   ],
+   "pervoe": "2026-12-15T13:22Z",
+   "poslednee": "2026-12-15T16:07Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaFFpNWdDM3hlLXY2Q0d4Y1dOdG85YTZXOGpaTEc3TkRXcUNveEtIQXlqZ2N3X09XM0tNUzZjNWREeWlWdzd5UUxBYk9ISHBGRWtRVmJEQTZKOVZmNE0tTG9abWlzc1RmaDdSZmRwbXpnem1jQWY1MS1hSGF3WXlzY3hyRUxDdjk2QW9ZNUZDWkZYc3hlbkMtUTNFWFdiemN1YjdWbDhqUUUyVTQ5Z2hJWS1KSWtNWmdIVU9XekJndw?oc=5",
+    "https://www.20minutos.es/cataluna/govern-convoca-un-concurso-para-construir-1-341-pisos-alquiler-social-28-solares_7073860_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Cáritas pide en su campaña navideña que propietarios dediquen pisos a alquiler social - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaFFpNWdDM3hlLXY2Q0d4Y1dOdG85YTZXOGpaTEc3TkRXcUNveEtIQXlqZ2N3X09XM0tNUzZjNWREeWlWdzd5UUxBYk9ISHBGRWtRVmJEQTZKOVZmNE0tTG9abWlzc1RmaDdSZmRwbXpnem1jQWY1MS1hSGF3WXlzY3hyRUxDdjk2QW9ZNUZDWkZYc3hlbkMtUTNFWFdiemN1YjdWbDhqUUUyVTQ5Z2hJWS1KSWtNWmdIVU9XekJndw?oc=5",
+     "vremya": "2026-12-15T13:22Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Cataluña convoca un concurso para construir 1.341 pisos de alquiler social en 28 solares",
+     "ssylka": "https://www.20minutos.es/cataluna/govern-convoca-un-concurso-para-construir-1-341-pisos-alquiler-social-28-solares_7073860_0.html",
+     "vremya": "2026-12-15T16:07Z"
+    }
+   ]
+  },
+  {
    "tema": "El primer Gobierno de AfD exhibe su hoja de ruta: aulas divididas, una oficina de remigración y deportaciones",
    "izdaniy": 2,
    "izdaniya": [
@@ -305,6 +333,26 @@
      "zagolovok": "Moncloa sigue defendiendo la inocencia del ex fiscal general y mantiene la puerta abierta a su indulto: \"Queda un próximo Consejo de Ministros\"",
      "ssylka": "https://www.elmundo.es/espana/2026/12/15/6b21309ce9cf4a1a7a8b459b.html",
      "vremya": "2026-12-15T12:24Z"
+    }
+   ]
+  },
+  {
+   "tema": "Sueldo, vacaciones y horarios: desinformación sobre la huelga por la educación pública en Madrid - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-15T17:01Z",
+   "poslednee": "2026-12-15T17:01Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZHdWc3k2S3VrR3hVWHBtTjl5RnVSRlBvLW1GNUI0WHNOOVFkZlZ0OXFCMTdJS3djN0VHQjNDZFRBbVNZSW5BZG1wLXpjd0hxY3RucUE0YW5UY3kyMVAxTC1vbVVNSG1YQUpXVHRaX0pPWDJnWFNucTFpVWhUdG1SZVV0dXhCME15Tm16R0hydjRESWQxbkI2dWpZNm14djlMLUlSWVlKM3RxRTFzd3htQ0Y0Mmc3aUZvZzlZdGpKdmlaeWR4c0c0ZzY2aWRKRnBwcmc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Sueldo, vacaciones y horarios: desinformación sobre la huelga por la educación pública en Madrid - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZHdWc3k2S3VrR3hVWHBtTjl5RnVSRlBvLW1GNUI0WHNOOVFkZlZ0OXFCMTdJS3djN0VHQjNDZFRBbVNZSW5BZG1wLXpjd0hxY3RucUE0YW5UY3kyMVAxTC1vbVVNSG1YQUpXVHRaX0pPWDJnWFNucTFpVWhUdG1SZVV0dXhCME15Tm16R0hydjRESWQxbkI2dWpZNm14djlMLUlSWVlKM3RxRTFzd3htQ0Y0Mmc3aUZvZzlZdGpKdmlaeWR4c0c0ZzY2aWRKRnBwcmc?oc=5",
+     "vremya": "2026-12-15T17:01Z"
     }
    ]
   },
@@ -574,26 +622,6 @@
      "zagolovok": "El organismo francés de competencia multa a Meta con 275 millones por abuso de posición en el mercado de la publicidad digital",
      "ssylka": "https://cincodias.elpais.com/companias/2026-12-15/el-organismo-frances-de-competencia-multa-a-meta-con-275-millones-por-abuso-de-posicion-en-el-mercado-de-la-publicidad-digital.html",
      "vremya": "2026-12-15T13:26Z"
-    }
-   ]
-  },
-  {
-   "tema": "Cáritas pide en su campaña navideña que propietarios dediquen pisos a alquiler social - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T13:22Z",
-   "poslednee": "2026-12-15T13:22Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaFFpNWdDM3hlLXY2Q0d4Y1dOdG85YTZXOGpaTEc3TkRXcUNveEtIQXlqZ2N3X09XM0tNUzZjNWREeWlWdzd5UUxBYk9ISHBGRWtRVmJEQTZKOVZmNE0tTG9abWlzc1RmaDdSZmRwbXpnem1jQWY1MS1hSGF3WXlzY3hyRUxDdjk2QW9ZNUZDWkZYc3hlbkMtUTNFWFdiemN1YjdWbDhqUUUyVTQ5Z2hJWS1KSWtNWmdIVU9XekJndw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Cáritas pide en su campaña navideña que propietarios dediquen pisos a alquiler social - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaFFpNWdDM3hlLXY2Q0d4Y1dOdG85YTZXOGpaTEc3TkRXcUNveEtIQXlqZ2N3X09XM0tNUzZjNWREeWlWdzd5UUxBYk9ISHBGRWtRVmJEQTZKOVZmNE0tTG9abWlzc1RmaDdSZmRwbXpnem1jQWY1MS1hSGF3WXlzY3hyRUxDdjk2QW9ZNUZDWkZYc3hlbkMtUTNFWFdiemN1YjdWbDhqUUUyVTQ5Z2hJWS1KSWtNWmdIVU9XekJndw?oc=5",
-     "vremya": "2026-12-15T13:22Z"
     }
    ]
   },
