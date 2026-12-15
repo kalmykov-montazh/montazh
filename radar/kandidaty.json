@@ -1,15 +1,14 @@
 {
- "obnovleno": "2026-12-15T20:31Z",
+ "obnovleno": "2026-12-15T20:51Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "EFE: 0 подходящих из 0 свежих",
-  "RTVE: 4 подходящих из 96 свежих",
-  "El País: 0 подходящих из 14 свежих",
+  "EFE: 3 подходящих из 15 свежих",
+  "RTVE: 3 подходящих из 88 свежих",
+  "El País: 0 подходящих из 15 свежих",
   "El Mundo: 0 подходящих из 6 свежих",
-  "20minutos: 4 подходящих из 22 свежих",
+  "20minutos: 3 подходящих из 18 свежих",
   "Europa Press: 0 подходящих из 7 свежих",
-  "Expansión: 1 подходящих из 1 свежих"
+  "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
   {
@@ -102,12 +101,26 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-15T20:03Z",
+   "pervoe": "2026-12-15T19:26Z",
    "poslednee": "2026-12-15T20:03Z",
    "ssylki": [
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS1NvemhYU2NwQkZvWHZJZ25SMWhoQTB2cXdSNXJMR0VmQWxYTjRGQjdYVjBlZ2dzWkc1NG14aGVLRlJ6YkpWcERJelBhSkRRQmgwZVRJZEJ6RWFkX3RfRFNUVFlHbGRRamRIRXgycDlsSzNMMVZBMEtCaURSVEk0ODlxSjdVSWlEb2hoeERfMjgzRWI3YVVBX1Z1WkRIcVk?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE80RmhSVlV2QWhQbW5wV0F6SVNjcUljMUZ6SklxSFRnMW0zUHZfTE5QVHo1eVJIMFNTWWxjNHlEeFF6ZmxfMGgzcE9Gbmxtb2plZEtHeHNTbE5WOUtkVnBpUkJvQmRlTUhVRWdYNnRQVENwRk0?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hMjlmeHNkT3Z0NFM5ZmljUGtrRmY2bklUdVNQZ0VVeEJsbnJRYng4NGhFaU1JZzlLLWNuVFNEQlRJWlktUzdPd2xmRVZfQXU2TWtDZnI0a255VUlnVDBvVmtURDZFUWpBMnNFaktaTEdaM1FzcTV6bF9Fa1NlSnM?oc=5"
    ],
    "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno de Cuba califica de \"absurda\" la decisión de Colombia de romper las relaciones con la isla - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS1NvemhYU2NwQkZvWHZJZ25SMWhoQTB2cXdSNXJMR0VmQWxYTjRGQjdYVjBlZ2dzWkc1NG14aGVLRlJ6YkpWcERJelBhSkRRQmgwZVRJZEJ6RWFkX3RfRFNUVFlHbGRRamRIRXgycDlsSzNMMVZBMEtCaURSVEk0ODlxSjdVSWlEb2hoeERfMjgzRWI3YVVBX1Z1WkRIcVk?oc=5",
+     "vremya": "2026-12-15T19:26Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El salario mínimo subirá en Colombia en 2027 un 10,1 % tras alcanzarse un consenso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80RmhSVlV2QWhQbW5wV0F6SVNjcUljMUZ6SklxSFRnMW0zUHZfTE5QVHo1eVJIMFNTWWxjNHlEeFF6ZmxfMGgzcE9Gbmxtb2plZEtHeHNTbE5WOUtkVnBpUkJvQmRlTUhVRWdYNnRQVENwRk0?oc=5",
+     "vremya": "2026-12-15T19:27Z"
+    },
     {
      "izd": "EFE",
      "zagolovok": "'Mi-Ley', una protesta artística contra medidas del Gobierno Milei en Argentina - EFE - Agencia de noticias",
@@ -117,22 +130,22 @@
    ]
   },
   {
-   "tema": "El salario mínimo subirá en Colombia en 2027 un 10,1 % tras alcanzarse un consenso - EFE - Agencia de noticias",
+   "tema": "Rusos y ucranianos efectúan el mayor canje de prisioneros de toda la guerra - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-15T19:27Z",
-   "poslednee": "2026-12-15T19:27Z",
+   "pervoe": "2026-12-15T19:55Z",
+   "poslednee": "2026-12-15T19:55Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE80RmhSVlV2QWhQbW5wV0F6SVNjcUljMUZ6SklxSFRnMW0zUHZfTE5QVHo1eVJIMFNTWWxjNHlEeFF6ZmxfMGgzcE9Gbmxtb2plZEtHeHNTbE5WOUtkVnBpUkJvQmRlTUhVRWdYNnRQVENwRk0?oc=5"
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iVHlmXzJHX0thLWRVcV8wdkJGSHk1NkF5eWdLTVMxQ19aSER3Z1NWVzhybTBOUW0xREVFSzUwVjNoUmd3Qk9FQ0VxaURjYWtzUlN1RHdfRTlHc09sYWg5a2JJNzhzMVhlcWRkX1JGM1E5Z0ZjeExF?oc=5"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "El salario mínimo subirá en Colombia en 2027 un 10,1 % tras alcanzarse un consenso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80RmhSVlV2QWhQbW5wV0F6SVNjcUljMUZ6SklxSFRnMW0zUHZfTE5QVHo1eVJIMFNTWWxjNHlEeFF6ZmxfMGgzcE9Gbmxtb2plZEtHeHNTbE5WOUtkVnBpUkJvQmRlTUhVRWdYNnRQVENwRk0?oc=5",
-     "vremya": "2026-12-15T19:27Z"
+     "zagolovok": "Rusos y ucranianos efectúan el mayor canje de prisioneros de toda la guerra - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iVHlmXzJHX0thLWRVcV8wdkJGSHk1NkF5eWdLTVMxQ19aSER3Z1NWVzhybTBOUW0xREVFSzUwVjNoUmd3Qk9FQ0VxaURjYWtzUlN1RHdfRTlHc09sYWg5a2JJNzhzMVhlcWRkX1JGM1E5Z0ZjeExF?oc=5",
+     "vremya": "2026-12-15T19:55Z"
     }
    ]
   },
