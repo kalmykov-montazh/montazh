@@ -1,1 +1,2 @@
 - 13.12.2026 | вышли из очереди: skolko-stoit-kupit-kvartiru-v-ispanii-v-2027-godu | адресов 4
+- 15.12.2026 | вышли из очереди: kak-iskat-kvartiru-v-arendu-v-ispanii | адресов 4
