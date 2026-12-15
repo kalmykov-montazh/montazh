@@ -1,644 +1,93 @@
 {
- "obnovleno": "2026-12-14T21:45Z",
+ "obnovleno": "2026-12-15T07:11Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 23 свежих",
-  "RTVE: 3 подходящих из 100 свежих",
-  "El País: 0 подходящих из 5 свежих",
-  "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 0 подходящих из 9 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "EFE: 1 подходящих из 7 свежих",
+  "RTVE: 2 подходящих из 45 свежих",
+  "El País: 0 подходящих из 4 свежих",
+  "El Mundo: 1 подходящих из 2 свежих",
+  "20minutos: 0 подходящих из 15 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Un juez impide al Gobierno Trump condicionar los fondos para desastres a aplicación de políticas - EFE - Agencia de noticias",
-   "izdaniy": 3,
-   "izdaniya": [
-    "EFE",
-    "El Mundo",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-14T18:41Z",
-   "poslednee": "2026-12-14T21:36Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-vox-advierte-no-entrara-gobierno-feijoo-si-ppe-quien-decide-politicas-20261214194158.html",
-    "https://www.elmundo.es/espana/2026/12/14/6b203448fdddffd2478b4573.html",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OTWcyVVpKUWVTRVRTcE44cHdhQjZRWjM4eVpkZm1SSXF2LTRZYVc0Q19Ea1lobE5BM1R6M0hVN2FESXMzTjRMZVlCQ2l0OGFNd1J0ejdKUkZFU3E2NTRqX0tCVk5sNkRNZVZzQkp1OGUwQ1pGUjVj?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZVRabFR2akh3RXFmSmswMkNDRDZFNjBoYjVFUmUtZ29TRXZKbWpwVzlJUVQwcjBCMVlyR0xhVFQtX1dOZnRQbk9Ud01KYmoxVzBZU1huQklzTkZRT05ja1JZZ3ktdUdYbkJQVzFXMGZLT0RrajBLbXFTQUZETXNuM2tuVUtfQlhXMHlYb01nUXg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Vox advierte de que no entrará a un Gobierno de Feijóo si es el PPE \"quien decide sus políticas\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-vox-advierte-no-entrara-gobierno-feijoo-si-ppe-quien-decide-politicas-20261214194158.html",
-     "vremya": "2026-12-14T18:41Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Vox avisa al PP tras cuestionar su postura en Bruselas: \"Si el Partido Popular Europeo decide sus políticas, no estaremos en ese gobierno\"",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/14/6b203448fdddffd2478b4573.html",
-     "vremya": "2026-12-14T18:47Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Vox advierte a Feijóo que si el PPE condiciona sus políticas, no estará en su Gobierno - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OTWcyVVpKUWVTRVRTcE44cHdhQjZRWjM4eVpkZm1SSXF2LTRZYVc0Q19Ea1lobE5BM1R6M0hVN2FESXMzTjRMZVlCQ2l0OGFNd1J0ejdKUkZFU3E2NTRqX0tCVk5sNkRNZVZzQkp1OGUwQ1pGUjVj?oc=5",
-     "vremya": "2026-12-14T19:30Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Un juez impide al Gobierno Trump condicionar los fondos para desastres a aplicación de políticas - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZVRabFR2akh3RXFmSmswMkNDRDZFNjBoYjVFUmUtZ29TRXZKbWpwVzlJUVQwcjBCMVlyR0xhVFQtX1dOZnRQbk9Ud01KYmoxVzBZU1huQklzTkZRT05ja1JZZ3ktdUdYbkJQVzFXMGZLT0RrajBLbXFTQUZETXNuM2tuVUtfQlhXMHlYb01nUXg?oc=5",
-     "vremya": "2026-12-14T21:36Z"
-    }
-   ]
-  },
-  {
-   "tema": "Muere un estudiante español en una avalancha de nieve en Bulgaria - RTVE.es",
-   "izdaniy": 3,
-   "izdaniya": [
-    "El Mundo",
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T18:20Z",
-   "poslednee": "2026-12-14T21:05Z",
-   "ssylki": [
-    "https://www.elmundo.es/galicia/2026/12/14/6b20318d21efa0260e8b459d.html",
-    "https://elpais.com/espana/2026-12-14/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-estaba-de-erasmus-en-bulgaria.html",
-    "https://elpais.com/espana/2026-12-14/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-estaba-de-erasmus-en-bulgaria.html",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcjJFVnlYUEM2MjR3M2tmYk9PRW9pS3dxeWEycVJsTFE5aTlDeGI4YUdtZTZkVzdya2dDSmdSdkhDYXIxdGlocHNfQTd2WU8xdnlkN3ZJclBqaXVtdHk4UXNjckxHTzB4bE8tNXBncU5vUFdHZXZLbmdCaFFNTThzU0c0LVVyak9iOVRfWnNjVGpiRWxWa0RZQ0FfcnJGbkJOQ3JMeg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Muere en una avalancha de nieve en Bulgaria un estudiante del campus de Ourense de la Universidad de Vigo",
-     "ssylka": "https://www.elmundo.es/galicia/2026/12/14/6b20318d21efa0260e8b459d.html",
-     "vremya": "2026-12-14T18:20Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Fallece en una avalancha de nieve un estudiante de la Universidade de Vigo que estaba de Erasmus en Bulgaria",
-     "ssylka": "https://elpais.com/espana/2026-12-14/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-estaba-de-erasmus-en-bulgaria.html",
-     "vremya": "2026-12-14T19:19Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Fallece en una avalancha de nieve un estudiante de la Universidad de Vigo que estaba de Erasmus en Bulgaria",
-     "ssylka": "https://elpais.com/espana/2026-12-14/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-estaba-de-erasmus-en-bulgaria.html",
-     "vremya": "2026-12-14T19:19Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Muere un estudiante español en una avalancha de nieve en Bulgaria - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcjJFVnlYUEM2MjR3M2tmYk9PRW9pS3dxeWEycVJsTFE5aTlDeGI4YUdtZTZkVzdya2dDSmdSdkhDYXIxdGlocHNfQTd2WU8xdnlkN3ZJclBqaXVtdHk4UXNjckxHTzB4bE8tNXBncU5vUFdHZXZLbmdCaFFNTThzU0c0LVVyak9iOVRfWnNjVGpiRWxWa0RZQ0FfcnJGbkJOQ3JMeg?oc=5",
-     "vremya": "2026-12-14T21:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "Cuerpo alerta en el G20 del lastre que suponen Ucrania y Oriente Medio para el crecimiento - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "EFE"
-   ],
-   "pervoe": "2026-12-14T18:06Z",
-   "poslednee": "2026-12-14T19:36Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV1JOb3prZ2JaczctNkZBTENBNW9ZU2VpT29tVkcxcGFWYXZWaHNadXdTZFNCVTJtOTRJUDM0QnEyLWlQNUdnUi1VcE55c19ZdHNZZGVhdkhNS1N5QWdQZFBFMUVEUkpHR1dTTzRQLThMLVpCeF85Y2dxS0w2d1lOYk9CbU9KdnZtQVZKWXJrMDlnc194cnlMSC1PMzNpZm82?oc=5",
-    "https://www.20minutos.es/internacional/putin-niega-invasion-ucrania-ante-g20-condiciona-firma-paz-que-kiev-acredite-su-legitimidad_7073395_0.html",
-    "https://www.20minutos.es/internacional/putin-niega-invasion-ucrania-ante-g20-condiciona-firma-paz-que-kiev-acredite-su-legitimidad_7073395_0.html",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2xkOWFRS0hSTDlQQmp1UDJDXzlucWN1cFY3NUkwMXFtbDFBeGIwOVN2VmpwdDNaM00xdGZPMTU3aDdnbDZfd0tySTNRckctYVBVMTlJYUI5dzJyeWdTdXkyME9lUlFoUk9xRzV1eVhRNVZnTFNFSmVxcFZIQ0ttRHpnZUFrekkzTjIzeDdQc2hZRWM1cFJFYWZObw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Putin se niega a firmar la paz hasta que las autoridades de Ucrania confirmen su legitimidad - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV1JOb3prZ2JaczctNkZBTENBNW9ZU2VpT29tVkcxcGFWYXZWaHNadXdTZFNCVTJtOTRJUDM0QnEyLWlQNUdnUi1VcE55c19ZdHNZZGVhdkhNS1N5QWdQZFBFMUVEUkpHR1dTTzRQLThMLVpCeF85Y2dxS0w2d1lOYk9CbU9KdnZtQVZKWXJrMDlnc194cnlMSC1PMzNpZm82?oc=5",
-     "vremya": "2026-12-14T18:06Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Putin niega la invasión de Ucrania ante el G20 y condiciona la firma de un acuerdo de paz a que Kiev acredite su legitimidad",
-     "ssylka": "https://www.20minutos.es/internacional/putin-niega-invasion-ucrania-ante-g20-condiciona-firma-paz-que-kiev-acredite-su-legitimidad_7073395_0.html",
-     "vremya": "2026-12-14T18:45Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Putin niega la invasión de Ucrania ante el G20 y Von der Leyen le insta a poner fin a la guerra: \"¿Por qué no hoy?\"",
-     "ssylka": "https://www.20minutos.es/internacional/putin-niega-invasion-ucrania-ante-g20-condiciona-firma-paz-que-kiev-acredite-su-legitimidad_7073395_0.html",
-     "vremya": "2026-12-14T18:45Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Cuerpo alerta en el G20 del lastre que suponen Ucrania y Oriente Medio para el crecimiento - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2xkOWFRS0hSTDlQQmp1UDJDXzlucWN1cFY3NUkwMXFtbDFBeGIwOVN2VmpwdDNaM00xdGZPMTU3aDdnbDZfd0tySTNRckctYVBVMTlJYUI5dzJyeWdTdXkyME9lUlFoUk9xRzV1eVhRNVZnTFNFSmVxcFZIQ0ttRHpnZUFrekkzTjIzeDdQc2hZRWM1cFJFYWZObw?oc=5",
-     "vremya": "2026-12-14T19:36Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Eurocámara apoya dar preferencia al ‘Made in Europe’ en licitaciones y ayudas públicas - EFE - Agencia de noticias",
+   "tema": "El Gobierno aprobará este martes la subida de las pensiones del 3,5 % para 2027 - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-14T21:36Z",
-   "poslednee": "2026-12-14T21:36Z",
+   "pervoe": "2026-12-15T06:20Z",
+   "poslednee": "2026-12-15T06:20Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWstWEVUZWk3QU94SE9CbEFFaGEwenZTTFBQTFRRYWJ6YllaejJ5OGNPeUZVdHRxSEtvUUxwLXZOYS1rRldOR0o2OW9mcnk2ZUNqSjNWSEtoWUUxOHlWT28yY1V2bmhLSzhQTy10VU1vTkFkQ2lfeU1jM1g1UUZ6MVlzQjRQbS10eFR3ZF9WZHFEd1FMX2IzUmhQMDdMNldwcUZubDJpdmEwczdjcjRkYUwwRmlGU282ejZONmdzXzZEQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEkzSWF2SWdNNFBxVzYzSmROSGpYUkxuM3ZSR3EzR3pjemgwWVVVMFJNU2htd2s2VDJCT0d4a0dzRmo5RUZ4MjkzSHVYNmpTVDRCRFR4R0ZoUXc5RlE4TmxZR0c5RGFuMVliLXdHVTNPU0J1QlFtbVJjNE96LW94VlRBcnpydTlCMjIyZEF5SmN3eXJqWWc?oc=5"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "La Eurocámara apoya dar preferencia al ‘Made in Europe’ en licitaciones y ayudas públicas - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWstWEVUZWk3QU94SE9CbEFFaGEwenZTTFBQTFRRYWJ6YllaejJ5OGNPeUZVdHRxSEtvUUxwLXZOYS1rRldOR0o2OW9mcnk2ZUNqSjNWSEtoWUUxOHlWT28yY1V2bmhLSzhQTy10VU1vTkFkQ2lfeU1jM1g1UUZ6MVlzQjRQbS10eFR3ZF9WZHFEd1FMX2IzUmhQMDdMNldwcUZubDJpdmEwczdjcjRkYUwwRmlGU282ejZONmdzXzZEQQ?oc=5",
-     "vremya": "2026-12-14T21:36Z"
+     "zagolovok": "El Gobierno aprobará este martes la subida de las pensiones del 3,5 % para 2027 - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEkzSWF2SWdNNFBxVzYzSmROSGpYUkxuM3ZSR3EzR3pjemgwWVVVMFJNU2htd2s2VDJCT0d4a0dzRmo5RUZ4MjkzSHVYNmpTVDRCRFR4R0ZoUXc5RlE4TmxZR0c5RGFuMVliLXdHVTNPU0J1QlFtbVJjNE96LW94VlRBcnpydTlCMjIyZEF5SmN3eXJqWWc?oc=5",
+     "vremya": "2026-12-15T06:20Z"
     }
    ]
   },
   {
-   "tema": "Putin, presionado en el G20 para una tregua permanente: \"No habrá paz hasta que las autoridades ucranianas sean legítimas\" - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T20:54Z",
-   "poslednee": "2026-12-14T20:54Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbzBralphcWJxTjFCVi1TLTRnYnA0QzhpTC1JQUJwSlgzRGZVSDNCVUEwSFJFd2FBX055TFk1d3JieUdPbk84YlRWNFJGNGtVZVNmMG1IOTZKRHVDR1FhMnYyU3VUUC1iM29vQzRxRDFmOXV4Y2lkamQxMms5M2w0TnRQZ1Q3cWhHWnZfa2RLaWhER0hk?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Putin, presionado en el G20 para una tregua permanente: \"No habrá paz hasta que las autoridades ucranianas sean legítimas\" - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbzBralphcWJxTjFCVi1TLTRnYnA0QzhpTC1JQUJwSlgzRGZVSDNCVUEwSFJFd2FBX055TFk1d3JieUdPbk84YlRWNFJGNGtVZVNmMG1IOTZKRHVDR1FhMnYyU3VUUC1iM29vQzRxRDFmOXV4Y2lkamQxMms5M2w0TnRQZ1Q3cWhHWnZfa2RLaWhER0hk?oc=5",
-     "vremya": "2026-12-14T20:54Z"
-    }
-   ]
-  },
-  {
-   "tema": "Sorteo de la Lotería Bonoloto del 14/12/2026 - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T20:37Z",
-   "poslednee": "2026-12-14T20:37Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYVZiN2xoR08zbzRFeUFsR3dVLWtnNnZrQnE3cnU5bktYUWFiSDh5YXN5SjdRVmE4NlhVR3NMU0ZhT0YzSGh0VU1hd2xBT05TSHJsakl0U3BlNHJaWFRTWHc5cjMwcVp5NzZzMTlZMEozZlJ1NERBMzlkNEtHZl9ZQWpwb0RqaUVrZGhpdXpLdw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Sorteo de la Lotería Bonoloto del 14/12/2026 - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYVZiN2xoR08zbzRFeUFsR3dVLWtnNnZrQnE3cnU5bktYUWFiSDh5YXN5SjdRVmE4NlhVR3NMU0ZhT0YzSGh0VU1hd2xBT05TSHJsakl0U3BlNHJaWFRTWHc5cjMwcVp5NzZzMTlZMEozZlJ1NERBMzlkNEtHZl9ZQWpwb0RqaUVrZGhpdXpLdw?oc=5",
-     "vremya": "2026-12-14T20:37Z"
-    }
-   ]
-  },
-  {
-   "tema": "Distrito Moratalaz en Moratalaz: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T16:00Z",
-   "poslednee": "2026-12-14T20:33Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPejhCNHVZelY1aGNXLXZqTG9CdEw4WWo3UEtFRnA2NGNFRTZJazljaUN0Qk9VZy04YWNUWkF0Z2tNcXhabENJdGttMEthczFPQXI1SDdUZGlpaXIxLU1JSi16REw3ZFA2d1otczFzbU1jTVY0cWdncUI3dkdPcG95eDFpMGpHdzhK?oc=5",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMG9Pc1RfbkpHa1hyNGZ6T0xYTGh6NGN1UU14aWl1V0xwRi13cUh2UjZ1cmZhVUdVa2JoSlZtN3RENm5Md3JVaVpjYkFteTZ2V0MwMlZSU0dxSmhYZy05ay0zeFdmRWpfR243LVMtSnppWVFyRE9VdzNBQ3pLbW1Ub2dVcUI0MU5mUEg3T21jZHdBaEtKdGVYVS0xWk5vV1JrcWZIRzRSRW5wdWRxdnc?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Tetuán en Latina: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPejhCNHVZelY1aGNXLXZqTG9CdEw4WWo3UEtFRnA2NGNFRTZJazljaUN0Qk9VZy04YWNUWkF0Z2tNcXhabENJdGttMEthczFPQXI1SDdUZGlpaXIxLU1JSi16REw3ZFA2d1otczFzbU1jTVY0cWdncUI3dkdPcG95eDFpMGpHdzhK?oc=5",
-     "vremya": "2026-12-14T16:00Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Moratalaz en Moratalaz: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMG9Pc1RfbkpHa1hyNGZ6T0xYTGh6NGN1UU14aWl1V0xwRi13cUh2UjZ1cmZhVUdVa2JoSlZtN3RENm5Md3JVaVpjYkFteTZ2V0MwMlZSU0dxSmhYZy05ay0zeFdmRWpfR243LVMtSnppWVFyRE9VdzNBQ3pLbW1Ub2dVcUI0MU5mUEg3T21jZHdBaEtKdGVYVS0xWk5vV1JrcWZIRzRSRW5wdWRxdnc?oc=5",
-     "vremya": "2026-12-14T20:33Z"
-    }
-   ]
-  },
-  {
-   "tema": "La felicidad desciende en España por tercer año consecutivo por el precio de la vivienda y la cesta de la compra - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T19:41Z",
-   "poslednee": "2026-12-14T19:41Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQREhyWFUxUlNBQnlaTEhTVHVqVlRrVkpPQTMtN0xaSkhXTkZBQUppcTh3YThfWmdfWU9OMUI0NnotVmhaY081T3dYTVpZQ1UzNDZ1Tkd3STN4d21yTUlPOFRvX2UxZmZpNDlaLURDcHBBQUxRbk90OEcwVXpYUm9vUjFuck9YbEtvS3F3V1hCWTZxVXlfNE5TZGk2VjJOVWg1Ny1pMUFfM2VrX0xkYWpDamtDZFI5bElHLU1JUzlrbndEMWZzcEYzWGZicTVJSWtESFhpQlpSb0VmOU8tenBCam9hY1NWN3l4aTJJeWlnNjV2czJMbkE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "La felicidad desciende en España por tercer año consecutivo por el precio de la vivienda y la cesta de la compra - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQREhyWFUxUlNBQnlaTEhTVHVqVlRrVkpPQTMtN0xaSkhXTkZBQUppcTh3YThfWmdfWU9OMUI0NnotVmhaY081T3dYTVpZQ1UzNDZ1Tkd3STN4d21yTUlPOFRvX2UxZmZpNDlaLURDcHBBQUxRbk90OEcwVXpYUm9vUjFuck9YbEtvS3F3V1hCWTZxVXlfNE5TZGk2VjJOVWg1Ny1pMUFfM2VrX0xkYWpDamtDZFI5bElHLU1JUzlrbndEMWZzcEYzWGZicTVJSWtESFhpQlpSb0VmOU8tenBCam9hY1NWN3l4aTJJeWlnNjV2czJMbkE?oc=5",
-     "vremya": "2026-12-14T19:41Z"
-    }
-   ]
-  },
-  {
-   "tema": "Estudio alerta: cambiar leche por bebidas vegetales reduce proteínas y calcio - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T19:02Z",
-   "poslednee": "2026-12-14T19:02Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbXJ1Y1pYR1dJYlhzUEZvQkQ3TWxBYVdrTXp0dmJ6X2J3eGdwWHpRRUNlaHVUQ2pnSUpfdlQzemF1dUdMcVpZSXNoNWR2cE9pSV9UaVJtNFZobVR0UU5WbFl4THljekFxb1dGdWc1Q01tNnFYdF9hQlo5N2Y2M0RKVGZCYi0?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Estudio alerta: cambiar leche por bebidas vegetales reduce proteínas y calcio - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbXJ1Y1pYR1dJYlhzUEZvQkQ3TWxBYVdrTXp0dmJ6X2J3eGdwWHpRRUNlaHVUQ2pnSUpfdlQzemF1dUdMcVpZSXNoNWR2cE9pSV9UaVJtNFZobVR0UU5WbFl4THljekFxb1dGdWc1Q01tNnFYdF9hQlo5N2Y2M0RKVGZCYi0?oc=5",
-     "vremya": "2026-12-14T19:02Z"
-    }
-   ]
-  },
-  {
-   "tema": "Comprobar Bonoloto: resultados de hoy, lunes 14 de diciembre de 2026",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-14T19:00Z",
-   "poslednee": "2026-12-14T19:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-lunes-14-diciembre-2026_7073411_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Comprobar Bonoloto: resultados de hoy, lunes 14 de diciembre de 2026",
-     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-lunes-14-diciembre-2026_7073411_0.html",
-     "vremya": "2026-12-14T19:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "📚 Dos meses de huelga en la educación pública madrileña. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T18:12Z",
-   "poslednee": "2026-12-14T18:40Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUE0wMVJIQVR3SkxyQVZFc2lEZ2N6d2VEWXhhMEVfUXNDRS1wbzgzMlh6bDgtS2d0OFFKWTJabXJySWVoSy10OVhrQWpTMUhIMjNnbTAtOHlGWDRCNUdEci1wcWI0Tk5DbEttWmNleHgzaGFVb0k4RWRmZ1pZQWlOTTA1VG0?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSlFSUmJIVHJDUnpranA4ZXlFS3ktRzdVMG5HZlI1S0J4RXp0UEFGV0xvWlM5V1YyNXVKYjNNeVpxc0ZESTdBZnBaSVkzMFE3V2l5amJkR1pGRUpHREpISG9uMHNvQlNKVXlMUkdlWm5SNWJIbHl1Z1lqOGlfb1BXUjN0Mlk?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbHl1eEpDNjNEb3gzXzFzc2NhUmRwRjVuTXJCd1ZyV1VkZ3VKOUtRaDlwbU04OEFQakNTcWl0NHhaSFZyZi1mQ01wS0Exc1ljUk1SSHd6WU9weEM2d093RzY5M1NyZzBvaE5lT09icENsc2ZNVWtGWW1FNkF6aXVJMVljTGQ?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNG9GX2FfakUzOFlBamxfWW9jRnkyOWd3N3NLTWE0YzRnNDdBRnRMc2NBenVyUi0zX2JpdTdORG13UDk3S2o1dFRLd25HWGRBbE9GMV9LYlFEamNCdE40ck9ReFBmMmhFN2tyNnlVZFpIb1NDNWFMTVRuVGh0NzRrcU1RdmE?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNXzFKWEY2Y2hxdlg1SjYyUEpKMmR0Y0dYc3ljdGdTZEMwRWtEWTJ3YmtHMFJlQ0xhbHV3RGFWWDZuc0tTWkVXMmtrQXU5cGpvcTIyOVlIbHlHb3lrWnNUZHF6WGxXZ3BaUW1vM0tnZFZSSTRGUENnUGl1ZDExamZVVGdRT1I?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔎 El nombramiento de Eloína Núñez en Salamanca sigue rodeado de preguntas: se firmó en octubre, pero no se conoció hasta diciembre, después de las elecciones. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUE0wMVJIQVR3SkxyQVZFc2lEZ2N6d2VEWXhhMEVfUXNDRS1wbzgzMlh6bDgtS2d0OFFKWTJabXJySWVoSy10OVhrQWpTMUhIMjNnbTAtOHlGWDRCNUdEci1wcWI0Tk5DbEttWmNleHgzaGFVb0k4RWRmZ1pZQWlOTTA1VG0?oc=5",
-     "vremya": "2026-12-14T18:12Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "🟢 Dos meses de huelga docente en Madrid y la marea verde no se detiene: el conflicto sigue sin fecha de finalización - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSlFSUmJIVHJDUnpranA4ZXlFS3ktRzdVMG5HZlI1S0J4RXp0UEFGV0xvWlM5V1YyNXVKYjNNeVpxc0ZESTdBZnBaSVkzMFE3V2l5amJkR1pGRUpHREpISG9uMHNvQlNKVXlMUkdlWm5SNWJIbHl1Z1lqOGlfb1BXUjN0Mlk?oc=5",
-     "vremya": "2026-12-14T18:13Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "La normativa de Madrid aviva la huelga docente y socava el derecho a huelga - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbHl1eEpDNjNEb3gzXzFzc2NhUmRwRjVuTXJCd1ZyV1VkZ3VKOUtRaDlwbU04OEFQakNTcWl0NHhaSFZyZi1mQ01wS0Exc1ljUk1SSHd6WU9weEM2d093RzY5M1NyZzBvaE5lT09icENsc2ZNVWtGWW1FNkF6aXVJMVljTGQ?oc=5",
-     "vremya": "2026-12-14T18:28Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔥 Dos meses de pulso a Ayuso: la huelga docente de Madrid, de los desplantes a la victoria sindical - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNG9GX2FfakUzOFlBamxfWW9jRnkyOWd3N3NLTWE0YzRnNDdBRnRMc2NBenVyUi0zX2JpdTdORG13UDk3S2o1dFRLd25HWGRBbE9GMV9LYlFEamNCdE40ck9ReFBmMmhFN2tyNnlVZFpIb1NDNWFMTVRuVGh0NzRrcU1RdmE?oc=5",
-     "vremya": "2026-12-14T18:34Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "📚 Dos meses de huelga en la educación pública madrileña. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNXzFKWEY2Y2hxdlg1SjYyUEpKMmR0Y0dYc3ljdGdTZEMwRWtEWTJ3YmtHMFJlQ0xhbHV3RGFWWDZuc0tTWkVXMmtrQXU5cGpvcTIyOVlIbHlHb3lrWnNUZHF6WGxXZ3BaUW1vM0tnZFZSSTRGUENnUGl1ZDExamZVVGdRT1I?oc=5",
-     "vremya": "2026-12-14T18:40Z"
-    }
-   ]
-  },
-  {
-   "tema": "El hijo mayor de Rob Reiner niega que su hermano discutiera con sus padres antes de matarlos",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-14T18:13Z",
-   "poslednee": "2026-12-14T18:13Z",
-   "ssylki": [
-    "https://www.20minutos.es/gente/hijo-mayor-rob-reiner-niega-que-su-hermano-discutiera-con-sus-padres-antes-matarlos_7073386_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El hijo mayor de Rob Reiner niega que su hermano discutiera con sus padres antes de matarlos",
-     "ssylka": "https://www.20minutos.es/gente/hijo-mayor-rob-reiner-niega-que-su-hermano-discutiera-con-sus-padres-antes-matarlos_7073386_0.html",
-     "vremya": "2026-12-14T18:13Z"
-    }
-   ]
-  },
-  {
-   "tema": "La pareja de Feijóo ingresó más de medio millón por alquileres en tres años - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T17:21Z",
-   "poslednee": "2026-12-14T18:05Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa09XaUhYVWFRTHJXcklJaU1ZVFNvZWFuTWtNWWJrcHdXU3lwQ0xRQ0c0emJRMnhHeE12d0FnVGQza1djd1pVQ2Y2dDdKMTRtYVE2QVU0dllhaW5haGxaaFlpREFoSWhSUnlyaFp0a2dwNC0tTDVhT29Qd2d6WUxsNjBJLVc?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxObm9CR0l5akFrcExHUHpsZWhMZ2hXUFBVUzhvNTB3WS1GMWNwTFdfQzRwUGpBTjVOM0VseGdNNHZFZFdneXVoZWN0RzRJVFprcDdKTExhZVdMRzZYd24xOGFMMHJuWWljeDZYQThuei1SeS1uQk9sUW5YVjllV2M1aEJ1cEE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "‼️ Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa09XaUhYVWFRTHJXcklJaU1ZVFNvZWFuTWtNWWJrcHdXU3lwQ0xRQ0c0emJRMnhHeE12d0FnVGQza1djd1pVQ2Y2dDdKMTRtYVE2QVU0dllhaW5haGxaaFlpREFoSWhSUnlyaFp0a2dwNC0tTDVhT29Qd2d6WUxsNjBJLVc?oc=5",
-     "vremya": "2026-12-14T17:21Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "La pareja de Feijóo ingresó más de medio millón por alquileres en tres años - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObm9CR0l5akFrcExHUHpsZWhMZ2hXUFBVUzhvNTB3WS1GMWNwTFdfQzRwUGpBTjVOM0VseGdNNHZFZFdneXVoZWN0RzRJVFprcDdKTExhZVdMRzZYd24xOGFMMHJuWWljeDZYQThuei1SeS1uQk9sUW5YVjllV2M1aEJ1cEE?oc=5",
-     "vremya": "2026-12-14T18:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "El papa León XIV acepta la invitación a México, aunque aún sin fecha, afirma el Gobierno - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-14T16:26Z",
-   "poslednee": "2026-12-14T18:01Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS2k1WUJCRzJNLXRzMzZ1d3M0VGhHenNtYWg3RFVmV0pRYlN1ck1rTE5MNTVtWDZDaUp4OUpMWXFzVmpmaEZHRy1qNFplWnZsR2VrdHVWNjJCRkpsdnJ1MjE5WTg1NnJ1bk9DVGdEaHlrQWtXNFZpcUQ1OTlKLTdIZGlOZTQ3M0Vtamc?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdms1R2FlWmRmUHdGc3ZNbExIcmtPYnFmMkNBNzJuN3N1akN3WWo0aFl2YlNTR3dWVGQxa2pqSkRRUnVFVVdlRWJBX09MMGo3MG9JUGRFVGlOZy1TQ0dzS1VwU1Niek80ZXJ0dkRHT0l5SWZOcWdKek43bkVZQ2ZudWM0aTdIWFE?oc=5",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE96bXhLcTQxVUtaR05BczRTbGhYWlhjT2JQR3VBVzRZQ1ZacHpWZDdONWdwMl9OcGt4a2hQWGd5MmVhdkl5MmdOclFGb25CR1JyVEktZEttZWxxTDN0bmdQYW42cW5JM1JlYTNrZ09acHdfUDB4YmIw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno de Venezuela estima un crecimiento de 6,5 % al cierre de 2026 - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS2k1WUJCRzJNLXRzMzZ1d3M0VGhHenNtYWg3RFVmV0pRYlN1ck1rTE5MNTVtWDZDaUp4OUpMWXFzVmpmaEZHRy1qNFplWnZsR2VrdHVWNjJCRkpsdnJ1MjE5WTg1NnJ1bk9DVGdEaHlrQWtXNFZpcUQ1OTlKLTdIZGlOZTQ3M0Vtamc?oc=5",
-     "vremya": "2026-12-14T16:26Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Detenidos dos excargos del gobierno socialista de Aragón por la trama de las renovables - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdms1R2FlWmRmUHdGc3ZNbExIcmtPYnFmMkNBNzJuN3N1akN3WWo0aFl2YlNTR3dWVGQxa2pqSkRRUnVFVVdlRWJBX09MMGo3MG9JUGRFVGlOZy1TQ0dzS1VwU1Niek80ZXJ0dkRHT0l5SWZOcWdKek43bkVZQ2ZudWM0aTdIWFE?oc=5",
-     "vremya": "2026-12-14T17:31Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El papa León XIV acepta la invitación a México, aunque aún sin fecha, afirma el Gobierno - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96bXhLcTQxVUtaR05BczRTbGhYWlhjT2JQR3VBVzRZQ1ZacHpWZDdONWdwMl9OcGt4a2hQWGd5MmVhdkl5MmdOclFGb25CR1JyVEktZEttZWxxTDN0bmdQYW42cW5JM1JlYTNrZ09acHdfUDB4YmIw?oc=5",
-     "vremya": "2026-12-14T18:01Z"
-    }
-   ]
-  },
-  {
-   "tema": "Serbia declara el estado de desastre natural por la explosión con 14 muertos y pide ayuda a la UE - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-14T17:51Z",
-   "poslednee": "2026-12-14T17:51Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWYlJkclRYVkZDQl9XdmRTdFlFcTBYQ1FJRGt1R0o2RnZPRjNzWDd6aTRsMkVtbnBjdS0zLTg4NXhqNmJHM1ROU0x0d1N1dlpmN01FUGxFeUV4SkxMM0duZzV3Qk82NFNfT1h1OHgyS3pFMmNRcXdhMlRWRQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Serbia declara el estado de desastre natural por la explosión con 14 muertos y pide ayuda a la UE - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWYlJkclRYVkZDQl9XdmRTdFlFcTBYQ1FJRGt1R0o2RnZPRjNzWDd6aTRsMkVtbnBjdS0zLTg4NXhqNmJHM1ROU0x0d1N1dlpmN01FUGxFeUV4SkxMM0duZzV3Qk82NFNfT1h1OHgyS3pFMmNRcXdhMlRWRQ?oc=5",
-     "vremya": "2026-12-14T17:51Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno francés supera maratón de mociones de censura - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T17:50Z",
-   "poslednee": "2026-12-14T17:50Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVklrbkd4eVpLN09yZV9yVzFaVnkzUm1yMWdDZFVWSHhuTFo0WkJ5VWFUQ3FXVU90WklWdFdIS3pBdHlodU5hd19INlZPTjRWQ3VBSG12Y0pLZHZ6M3hvVHhMcmpoVmlIajBSbzhab19DaTEyM2xWbHFpaUROcHpoUVZNejNhNHZSTVdJYVplYnVEQ0Z2ZzBmRDRfWE42UTBKX1VSZ0NVZ1BZdWtwUWJqYkMzamZvM1poel8xWFczMFNCQkx6YUhCVV9aamtRQQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno francés supera maratón de mociones de censura - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVklrbkd4eVpLN09yZV9yVzFaVnkzUm1yMWdDZFVWSHhuTFo0WkJ5VWFUQ3FXVU90WklWdFdIS3pBdHlodU5hd19INlZPTjRWQ3VBSG12Y0pLZHZ6M3hvVHhMcmpoVmlIajBSbzhab19DaTEyM2xWbHFpaUROcHpoUVZNejNhNHZSTVdJYVplYnVEQ0Z2ZzBmRDRfWE42UTBKX1VSZ0NVZ1BZdWtwUWJqYkMzamZvM1poel8xWFczMFNCQkx6YUhCVV9aamtRQQ?oc=5",
-     "vremya": "2026-12-14T17:50Z"
-    }
-   ]
-  },
-  {
-   "tema": "Meta lanza Muse, el asistente de IA que espía tu intimidad sin permiso - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-14T17:21Z",
-   "poslednee": "2026-12-14T17:21Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qWU1JcXl0NjdqRmxLNmtrZ0NlRHRGX0FaeVRCQzBEMUFKVjZvSnRUQVFyd2V4NnNmb0RWZEtldTM5U3R0N1FEUDlyN3duN0tMbVhFYW9EVm5uR2tvY3hvd2dsZ0Q0enVFQ3FnTG9zakhJMDdMU1Z5UDFB?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Meta lanza Muse, el asistente de IA que espía tu intimidad sin permiso - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qWU1JcXl0NjdqRmxLNmtrZ0NlRHRGX0FaeVRCQzBEMUFKVjZvSnRUQVFyd2V4NnNmb0RWZEtldTM5U3R0N1FEUDlyN3duN0tMbVhFYW9EVm5uR2tvY3hvd2dsZ0Q0enVFQ3FnTG9zakhJMDdMU1Z5UDFB?oc=5",
-     "vremya": "2026-12-14T17:21Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Supremo avala el endurecimiento de los requisitos exigidos por el Gobierno para otorgar la nacionalidad a descendientes de sefardíes",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-14T17:10Z",
-   "poslednee": "2026-12-14T17:10Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-14/el-supremo-avala-el-endurecimiento-de-los-requisitos-exigidos-por-el-gobierno-para-otorgar-la-nacionalidad-a-descendientes-de-sefardies.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Supremo avala el endurecimiento de los requisitos exigidos por el Gobierno para otorgar la nacionalidad a descendientes de sefardíes",
-     "ssylka": "https://elpais.com/espana/2026-12-14/el-supremo-avala-el-endurecimiento-de-los-requisitos-exigidos-por-el-gobierno-para-otorgar-la-nacionalidad-a-descendientes-de-sefardies.html",
-     "vremya": "2026-12-14T17:10Z"
-    }
-   ]
-  },
-  {
-   "tema": "La inflación en Canadá cae siete décimas en noviembre, hasta el 2,4 %, por la gasolina - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-14T16:58Z",
-   "poslednee": "2026-12-14T16:58Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiWnZ0R194bXdKOTROZWlSMEJvQ216QUtjeUtIdDFleGRTNXI0QnNjZzAyNVlCZzRDYm1BV3VvVE9jcmF4QzRaZVY5UFRmdnpuaDdKZzYtaVpoN09NSGxNWmhud18wUHdacHU3Yl9LUlc?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La inflación en Canadá cae siete décimas en noviembre, hasta el 2,4 %, por la gasolina - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiWnZ0R194bXdKOTROZWlSMEJvQ216QUtjeUtIdDFleGRTNXI0QnNjZzAyNVlCZzRDYm1BV3VvVE9jcmF4QzRaZVY5UFRmdnpuaDdKZzYtaVpoN09NSGxNWmhud18wUHdacHU3Yl9LUlc?oc=5",
-     "vremya": "2026-12-14T16:58Z"
-    }
-   ]
-  },
-  {
-   "tema": "Hazte Oír denuncia a José Bono por tráfico de influencias y pide embargarle dos millones",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-14T16:46Z",
-   "poslednee": "2026-12-14T16:46Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/hazte-oir-denuncia-jose-bono-por-trafico-influencias-pide-embargarle-dos-millones_7073323_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Hazte Oír denuncia a José Bono por tráfico de influencias y pide embargarle dos millones",
-     "ssylka": "https://www.20minutos.es/nacional/hazte-oir-denuncia-jose-bono-por-trafico-influencias-pide-embargarle-dos-millones_7073323_0.html",
-     "vremya": "2026-12-14T16:46Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los camioneros exigen avances sobre la jubilación anticipada para desconvocar su huelga en Navidad",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-14T16:35Z",
-   "poslednee": "2026-12-14T16:35Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/los-camioneros-exigen-avances-gobierno-funciones-sobre-jubilacion-anticipada-para-desconvocar-su-huelga-navidad_7073245_0.html",
-    "https://www.20minutos.es/nacional/los-camioneros-exigen-avances-gobierno-funciones-sobre-jubilacion-anticipada-para-desconvocar-su-huelga-navidad_7073245_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Los camioneros exigen avances al Gobierno en funciones sobre la jubilación anticipada para desconvocar su huelga en Navidad",
-     "ssylka": "https://www.20minutos.es/nacional/los-camioneros-exigen-avances-gobierno-funciones-sobre-jubilacion-anticipada-para-desconvocar-su-huelga-navidad_7073245_0.html",
-     "vremya": "2026-12-14T16:35Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Los camioneros exigen avances sobre la jubilación anticipada para desconvocar su huelga en Navidad",
-     "ssylka": "https://www.20minutos.es/nacional/los-camioneros-exigen-avances-gobierno-funciones-sobre-jubilacion-anticipada-para-desconvocar-su-huelga-navidad_7073245_0.html",
-     "vremya": "2026-12-14T16:35Z"
-    }
-   ]
-  },
-  {
-   "tema": "Alertan de que el método europeo para anonimizar búsquedas en Google «no funciona» - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-14T16:34Z",
-   "poslednee": "2026-12-14T16:34Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOWQ5dVI4YnhEdmNBZHlZOEUyN0JqMXhfbmg5U0RTenpSSEk0S215Zjk3UWFZUHRtT2tQeExnODlhMndXV2ZFOGxrTF8wVGJmd0docTVyc05zdDl6QnYzOW8wVDNQdDZrT3NHbno2dHVSdHd1Mll5WE1sZ0x3SWVIcjlxVHJhdTVQT0NJV3ZHVlVSbHVXSWtENDNoX05uSllFRVB0WFJUdThGU1FzNC1EUzZ6bW8?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Alertan de que el método europeo para anonimizar búsquedas en Google «no funciona» - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOWQ5dVI4YnhEdmNBZHlZOEUyN0JqMXhfbmg5U0RTenpSSEk0S215Zjk3UWFZUHRtT2tQeExnODlhMndXV2ZFOGxrTF8wVGJmd0docTVyc05zdDl6QnYzOW8wVDNQdDZrT3NHbno2dHVSdHd1Mll5WE1sZ0x3SWVIcjlxVHJhdTVQT0NJV3ZHVlVSbHVXSWtENDNoX05uSllFRVB0WFJUdThGU1FzNC1EUzZ6bW8?oc=5",
-     "vremya": "2026-12-14T16:34Z"
-    }
-   ]
-  },
-  {
-   "tema": "De los días de sol y densas nieblas a las lluvias: el tiempo cambia el miércoles",
+   "tema": "Corea del Sur inaugura la era de la IA universal: un asistente personal gratuito que llama al médico, compra billetes y solicita ayudas públicas",
    "izdaniy": 1,
    "izdaniya": [
     "El Mundo"
    ],
-   "pervoe": "2026-12-14T16:33Z",
-   "poslednee": "2026-12-14T16:33Z",
+   "pervoe": "2026-12-15T06:19Z",
+   "poslednee": "2026-12-15T06:19Z",
    "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/14/6b201990fc6c832f518b4586.html"
+    "https://www.elmundo.es/economia/empresas/2026/12/15/6b20c9f5e85ece09218b45b1.html"
    ],
    "zametki": [
     {
      "izd": "El Mundo",
-     "zagolovok": "De los días de sol y densas nieblas a las lluvias: el tiempo cambia el miércoles",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/14/6b201990fc6c832f518b4586.html",
-     "vremya": "2026-12-14T16:33Z"
+     "zagolovok": "Corea del Sur inaugura la era de la IA universal: un asistente personal gratuito que llama al médico, compra billetes y solicita ayudas públicas",
+     "ssylka": "https://www.elmundo.es/economia/empresas/2026/12/15/6b20c9f5e85ece09218b45b1.html",
+     "vremya": "2026-12-15T06:19Z"
     }
    ]
   },
   {
-   "tema": "Los sindicatos convocan nuevas huelgas en Osakidetza los días 3, 4 y 5 de febrero - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-14T16:10Z",
-   "poslednee": "2026-12-14T16:10Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OSnNCX1piY2RNSk9nSVNpenNUQ1dUVWpicHpDaGhJTVVEMnZEcTlWYlpBMGtySFFZdVB2cC1Nb2hmT3U4VmxrUGpKLTdXM0FEQ19lVmpCX2hXeFJFV3RhMkNFN2FsZ0tOcGlV?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Los sindicatos convocan nuevas huelgas en Osakidetza los días 3, 4 y 5 de febrero - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OSnNCX1piY2RNSk9nSVNpenNUQ1dUVWpicHpDaGhJTVVEMnZEcTlWYlpBMGtySFFZdVB2cC1Nb2hmT3U4VmxrUGpKLTdXM0FEQ19lVmpCX2hXeFJFV3RhMkNFN2FsZ0tOcGlV?oc=5",
-     "vremya": "2026-12-14T16:10Z"
-    }
-   ]
-  },
-  {
-   "tema": "Esta condena a una mujer de origen marroquí a devolver una ayuda social no es en España, es en Países Bajos - RTVE.es",
+   "tema": "De las relaciones con EE.UU. e Israel a la tensión con Marruecos: así puede cambiar la política exterior del próximo Gobierno - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-14T15:57Z",
-   "poslednee": "2026-12-14T15:57Z",
+   "pervoe": "2026-12-15T06:05Z",
+   "poslednee": "2026-12-15T06:05Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR2JrOTBfSEUwYUhHbmgzdUd1ak5pZ3BDVGU4bV9JVmFvbjNWNUt1S0U2ZHFkWUExRkNBWU80TUJEcE9Ob0o0VUpWR1o2SU5YNWNOdmRVS09GU3ZEN2hKUXFacGNZSWdaRDhoNWlNWURBSjViN3Bad2pxcVE2QWwzaFFKR213cHB6Ri1pQi10bjJub1laeXhKQVBfWnM2SW5fTDNEZ0F3?oc=5"
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSk0xczd2MFdONGdRUHJWQ1RYZVp0dkpFTFpvU0xvcWNVVHAzcHRXVnU2RUk2QWFfdVBtQVZFZUJSX251dUh0X2xlZXNxRGZwZDFqZGhaVDRPTlQyejlWRWNvd01kNUxtQnU3VlA3WlRieEZtWi1QUmRmQzhQMExOWlc0R1VneTVGUkZqejN3SENpbGFUUldscXU0TjFyeDhZUVZTTW9JdGVTUGlwVW1GTmo2aXJVZ3VjSmpzdQ?oc=5"
    ],
    "zametki": [
     {
      "izd": "RTVE",
-     "zagolovok": "Esta condena a una mujer de origen marroquí a devolver una ayuda social no es en España, es en Países Bajos - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR2JrOTBfSEUwYUhHbmgzdUd1ak5pZ3BDVGU4bV9JVmFvbjNWNUt1S0U2ZHFkWUExRkNBWU80TUJEcE9Ob0o0VUpWR1o2SU5YNWNOdmRVS09GU3ZEN2hKUXFacGNZSWdaRDhoNWlNWURBSjViN3Bad2pxcVE2QWwzaFFKR213cHB6Ri1pQi10bjJub1laeXhKQVBfWnM2SW5fTDNEZ0F3?oc=5",
-     "vremya": "2026-12-14T15:57Z"
+     "zagolovok": "De las relaciones con EE.UU. e Israel a la tensión con Marruecos: así puede cambiar la política exterior del próximo Gobierno - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSk0xczd2MFdONGdRUHJWQ1RYZVp0dkpFTFpvU0xvcWNVVHAzcHRXVnU2RUk2QWFfdVBtQVZFZUJSX251dUh0X2xlZXNxRGZwZDFqZGhaVDRPTlQyejlWRWNvd01kNUxtQnU3VlA3WlRieEZtWi1QUmRmQzhQMExOWlc0R1VneTVGUkZqejN3SENpbGFUUldscXU0TjFyeDhZUVZTTW9JdGVTUGlwVW1GTmo2aXJVZ3VjSmpzdQ?oc=5",
+     "vremya": "2026-12-15T06:05Z"
+    }
+   ]
+  },
+  {
+   "tema": "Distrito Casco Viejo en Las Fuentes: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-15T05:12Z",
+   "poslednee": "2026-12-15T05:12Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRzRxUi1HR2FLcmk0TXh5a0pGUzZ6Q0Ria3JKS3pVRVFST1d1WEZJS01jTFFRd1BIcFdwcl9jOGtCT3NBNkFNb3FqWVE3Z01zR2hld1Nwb29iYTFHSy1GbVVpbGFIcVVJZWhqdmNlSmdaR1RKcWJicFl0bExHNjhKNS1DQmxsWTJwYTBQalRFNXc5QzcyWWFMMmhEeEprbUZmVkx2aA?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Casco Viejo en Las Fuentes: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRzRxUi1HR2FLcmk0TXh5a0pGUzZ6Q0Ria3JKS3pVRVFST1d1WEZJS01jTFFRd1BIcFdwcl9jOGtCT3NBNkFNb3FqWVE3Z01zR2hld1Nwb29iYTFHSy1GbVVpbGFIcVVJZWhqdmNlSmdaR1RKcWJicFl0bExHNjhKNS1DQmxsWTJwYTBQalRFNXc5QzcyWWFMMmhEeEprbUZmVkx2aA?oc=5",
+     "vremya": "2026-12-15T05:12Z"
     }
    ]
   }
