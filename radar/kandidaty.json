@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-15T14:47Z",
+ "obnovleno": "2026-12-15T15:07Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 8 подходящих из 47 свежих",
-  "RTVE: 3 подходящих из 99 свежих",
-  "El País: 5 подходящих из 24 свежих",
-  "El Mundo: 2 подходящих из 13 свежих",
-  "20minutos: 6 подходящих из 41 свежих",
-  "Europa Press: 2 подходящих из 8 свежих",
+  "EFE: 7 подходящих из 38 свежих",
+  "RTVE: 2 подходящих из 98 свежих",
+  "El País: 5 подходящих из 19 свежих",
+  "El Mundo: 0 подходящих из 11 свежих",
+  "20minutos: 5 подходящих из 37 свежих",
+  "Europa Press: 1 подходящих из 8 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
@@ -133,6 +133,69 @@
    ]
   },
   {
+   "tema": "Vox pide a la Junta Electoral que eleve hasta el Supremo los resultados del 29N en Melilla: exige su nulidad y la repetición de las elecciones",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-15T09:08Z",
+   "poslednee": "2026-12-15T14:29Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS2tHWWpRZ0g4cG1ZU2N2Q01wNWVxLWtOdTZQNTBmWFBWTHE4dlVZS3VsMmNneEF5S3VwNTNBNnVBNkdFejg5SHkzM1FHUUdybDVkMEdmZVBPN0ZXSUxVNjZLbFJWbGtZeHY3cC1mQmZkTXN2UjJPMFA5YUN3LVQ3Z05XWnBlVzV1S3V5b0VETUxVWkJaNjlxU05lWU4zWUhYeUVrZGVFRl9lYkNUS01VMnZ4cEFoZw?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYzBjcE5CZG9yc0MzWlhMUHZzd0pXNjEyNkNzN3BRYWowY3ZrSnVReUJCLW5ILUdiVktnQmZ3eGhibXo3ZnJ0X3F0WlJYRGJHd0RuM0JaTGwyY2drdGV1MTM5N0FBTnYzb21Sc2V1YWo4TFpMQldZU3drVHhKbW9MLWJYRHVTVE1XY09PY3JMVDJ2NUUxeVJwWkhfZ3N2VHFMMGZ3VEJ6NjJkNnkwM0NJXw?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcWhYNmNxa29UNU5fWUxwamVFanFiaDFLWHR1OWJCUXl5Nk4tQ0hvNlVMOS11Q0hSNDdMSGVHRWlwX0hwTHFLNVAyR19rWUVHRmQtRERKMm40UG44YWpLX0dBME83V0daWk5KUDdmczl4UUxXcm9CYWJXT0JXNVI1WFVOc3ZFUzNNWkluN01veUdQQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUE10czBuOFhpLXVKb2RKS0E2QnR4c05tVFZOZXpqSVBEbDJqOF9uQ2E0T0ItVG81dXZWNGlwTjkwVl83VVE1UXFWdDNISVVFMUxzcnpGWjlsTDRMZGlfZG9aZ0pON0x1UDB5eWFmWXQ3MjE0N1BqVHZvbHMwaXhvV0RUWjR1RkVIdElR?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnVmeXdkVjNyM0NnVGVKRE1MVVdpYlpya1dieGpZV2s3cm9aQzZNOFlUZ2Fid0xVaVpjMDZ6TnMxemZDWmFTbWR6NGFHRjJ2dWx1dGV3b2VHMlo2SDNweXBpZzB4MzJ2TVgxbVpzUFhiTWZxMEhpZEc0cS1pSFNfS2lMU2xWVUN4OExlVDhFeWxlZzJSYkE?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYTBEM0FDWWRFMHhKR1ctSzU1dkZwQ29rTUdmQms5ZzQxTURLWHBIU1BLWDNqblMtN3pnZ2toYkg3blYtNElKeEhLUHlnTS1LbV9uSWJ1NzVfam4yaUE0V2k2aGIyX2EySlBmQVROMllPcFZGQ25rakFyX3dCaXRpTkFpNnp2Z2dyNWcyY25RcGl5UnVZZkhBY2NkaTEyZlJIVEEzWmpYdWEzUQ?oc=5",
+    "https://www.20minutos.es/melilla/vox-recurre-supremo-las-elecciones-melilla-exige-su-nulidad-repeticion-electoral-ciudad-autonoma_7073781_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Zaidia en Zaidia: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS2tHWWpRZ0g4cG1ZU2N2Q01wNWVxLWtOdTZQNTBmWFBWTHE4dlVZS3VsMmNneEF5S3VwNTNBNnVBNkdFejg5SHkzM1FHUUdybDVkMEdmZVBPN0ZXSUxVNjZLbFJWbGtZeHY3cC1mQmZkTXN2UjJPMFA5YUN3LVQ3Z05XWnBlVzV1S3V5b0VETUxVWkJaNjlxU05lWU4zWUhYeUVrZGVFRl9lYkNUS01VMnZ4cEFoZw?oc=5",
+     "vremya": "2026-12-15T09:08Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Carret y Alamos en Carret y Alamos: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYzBjcE5CZG9yc0MzWlhMUHZzd0pXNjEyNkNzN3BRYWowY3ZrSnVReUJCLW5ILUdiVktnQmZ3eGhibXo3ZnJ0X3F0WlJYRGJHd0RuM0JaTGwyY2drdGV1MTM5N0FBTnYzb21Sc2V1YWo4TFpMQldZU3drVHhKbW9MLWJYRHVTVE1XY09PY3JMVDJ2NUUxeVJwWkhfZ3N2VHFMMGZ3VEJ6NjJkNnkwM0NJXw?oc=5",
+     "vremya": "2026-12-15T09:19Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Málaga-Este en Victoria: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcWhYNmNxa29UNU5fWUxwamVFanFiaDFLWHR1OWJCUXl5Nk4tQ0hvNlVMOS11Q0hSNDdMSGVHRWlwX0hwTHFLNVAyR19rWUVHRmQtRERKMm40UG44YWpLX0dBME83V0daWk5KUDdmczl4UUxXcm9CYWJXT0JXNVI1WFVOc3ZFUzNNWkluN01veUdQQQ?oc=5",
+     "vremya": "2026-12-15T09:33Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2026 al Congreso | 29N - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUE10czBuOFhpLXVKb2RKS0E2QnR4c05tVFZOZXpqSVBEbDJqOF9uQ2E0T0ItVG81dXZWNGlwTjkwVl83VVE1UXFWdDNISVVFMUxzcnpGWjlsTDRMZGlfZG9aZ0pON0x1UDB5eWFmWXQ3MjE0N1BqVHZvbHMwaXhvV0RUWjR1RkVIdElR?oc=5",
+     "vremya": "2026-12-15T12:37Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Victoria en Ronda I.-Campan: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnVmeXdkVjNyM0NnVGVKRE1MVVdpYlpya1dieGpZV2s3cm9aQzZNOFlUZ2Fid0xVaVpjMDZ6TnMxemZDWmFTbWR6NGFHRjJ2dWx1dGV3b2VHMlo2SDNweXBpZzB4MzJ2TVgxbVpzUFhiTWZxMEhpZEc0cS1pSFNfS2lMU2xWVUN4OExlVDhFeWxlZzJSYkE?oc=5",
+     "vremya": "2026-12-15T13:04Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Vox pide a la Junta Electoral de Melilla que eleve al Supremo los resultados de las elecciones - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYTBEM0FDWWRFMHhKR1ctSzU1dkZwQ29rTUdmQms5ZzQxTURLWHBIU1BLWDNqblMtN3pnZ2toYkg3blYtNElKeEhLUHlnTS1LbV9uSWJ1NzVfam4yaUE0V2k2aGIyX2EySlBmQVROMllPcFZGQ25rakFyX3dCaXRpTkFpNnp2Z2dyNWcyY25RcGl5UnVZZkhBY2NkaTEyZlJIVEEzWmpYdWEzUQ?oc=5",
+     "vremya": "2026-12-15T13:57Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Vox pide a la Junta Electoral que eleve hasta el Supremo los resultados del 29N en Melilla: exige su nulidad y la repetición de las elecciones",
+     "ssylka": "https://www.20minutos.es/melilla/vox-recurre-supremo-las-elecciones-melilla-exige-su-nulidad-repeticion-electoral-ciudad-autonoma_7073781_0.html",
+     "vremya": "2026-12-15T14:29Z"
+    }
+   ]
+  },
+  {
    "tema": "El primer Gobierno de AfD exhibe su hoja de ruta: aulas divididas, una oficina de remigración y deportaciones",
    "izdaniy": 2,
    "izdaniya": [
@@ -245,22 +308,43 @@
    ]
   },
   {
-   "tema": "Vox pide a la Junta Electoral que eleve hasta el Supremo los resultados del 29N en Melilla: exige su nulidad y la repetición de las elecciones",
+   "tema": "El aval joven de vivienda llegará hasta los 40 años y familias numerosas y monoparentales - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
-    "20minutos"
+    "EFE"
    ],
-   "pervoe": "2026-12-15T14:29Z",
-   "poslednee": "2026-12-15T14:29Z",
+   "pervoe": "2026-12-15T12:45Z",
+   "poslednee": "2026-12-15T14:59Z",
    "ssylki": [
-    "https://www.20minutos.es/melilla/vox-recurre-supremo-las-elecciones-melilla-exige-su-nulidad-repeticion-electoral-ciudad-autonoma_7073781_0.html"
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVFppbUZYREs4M1JJTFhKNm1YRWNNenYtaVQ5aFBQWTVZYmcwMnVVZ0tXSWlWdlk2czlEYVhqbEdfdGZLaVFaVVVXMzN1Y1dDQkF4aE56cnQyYVNWbFZTWmZMc25LT2hEWFRhZWJjZVdna0JBY2VHV29kQ1R0ejVhaTEzblVvT0g3NERpOUxiSWdwdUpTWXVUbkRab0w1cUZiUUlFU0t5TQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOXzZsTDVidjhpVmJXUWZHWHJBVjlaOXZzN1psc2pUd29ST0JWSFVZdV9MYnNBSFdDNUFLdE9hWVZnVldKQnNYRHpnMUVHbk1NNnl6bGFjeEdnQnFDMFhqR1drV3VwVHg4b2N4eDZmY3BWeU5tbDJWQW9qWHVZTmkyaWdwQnB5ekVWTm4wd19yVzVfZW5sN1gyWThwZzg3eXpHa0VlamVxN0poTTVNdTNFbFFBR25WOXU2b2lQNXM3ZmFXZmM?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnA0em9nZF8xZWRyUGdKNHAzVzY5OHI5ckRiTTVEcVJNSWJ5Z0VwS1p4UFFSZldXOTVrRlNXdng1T2Q3VEZHU1VKRDRfNnAwc1daYnRTZFpJYzRkX3A3RTJrTU5EMXR2Y0M0ZWRqN084elNUWGJCY3c3Qmg3MTJhaWJxS1JDOFVnVnFoWTRfeTR1TTAwbWdaaw?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5"
    ],
    "zametki": [
     {
-     "izd": "20minutos",
-     "zagolovok": "Vox pide a la Junta Electoral que eleve hasta el Supremo los resultados del 29N en Melilla: exige su nulidad y la repetición de las elecciones",
-     "ssylka": "https://www.20minutos.es/melilla/vox-recurre-supremo-las-elecciones-melilla-exige-su-nulidad-repeticion-electoral-ciudad-autonoma_7073781_0.html",
-     "vremya": "2026-12-15T14:29Z"
+     "izd": "EFE",
+     "zagolovok": "La bajada de los carburantes modera nueve décimas la inflación en noviembre, hasta el 4 % - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVFppbUZYREs4M1JJTFhKNm1YRWNNenYtaVQ5aFBQWTVZYmcwMnVVZ0tXSWlWdlk2czlEYVhqbEdfdGZLaVFaVVVXMzN1Y1dDQkF4aE56cnQyYVNWbFZTWmZMc25LT2hEWFRhZWJjZVdna0JBY2VHV29kQ1R0ejVhaTEzblVvT0g3NERpOUxiSWdwdUpTWXVUbkRab0w1cUZiUUlFU0t5TQ?oc=5",
+     "vremya": "2026-12-15T12:45Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La tasa anual de los precios riojanos sube al 4,1% en noviembre por el alza de la vivienda - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOXzZsTDVidjhpVmJXUWZHWHJBVjlaOXZzN1psc2pUd29ST0JWSFVZdV9MYnNBSFdDNUFLdE9hWVZnVldKQnNYRHpnMUVHbk1NNnl6bGFjeEdnQnFDMFhqR1drV3VwVHg4b2N4eDZmY3BWeU5tbDJWQW9qWHVZTmkyaWdwQnB5ekVWTm4wd19yVzVfZW5sN1gyWThwZzg3eXpHa0VlamVxN0poTTVNdTNFbFFBR25WOXU2b2lQNXM3ZmFXZmM?oc=5",
+     "vremya": "2026-12-15T12:58Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El IPC modera su subida al 3,9 % en Asturias en noviembre - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnA0em9nZF8xZWRyUGdKNHAzVzY5OHI5ckRiTTVEcVJNSWJ5Z0VwS1p4UFFSZldXOTVrRlNXdng1T2Q3VEZHU1VKRDRfNnAwc1daYnRTZFpJYzRkX3A3RTJrTU5EMXR2Y0M0ZWRqN084elNUWGJCY3c3Qmg3MTJhaWJxS1JDOFVnVnFoWTRfeTR1TTAwbWdaaw?oc=5",
+     "vremya": "2026-12-15T13:30Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El aval joven de vivienda llegará hasta los 40 años y familias numerosas y monoparentales - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5",
+     "vremya": "2026-12-15T14:59Z"
     }
    ]
   },
@@ -352,40 +436,6 @@
    ]
   },
   {
-   "tema": "El IPC modera su subida al 3,9 % en Asturias en noviembre - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T12:45Z",
-   "poslednee": "2026-12-15T13:30Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVFppbUZYREs4M1JJTFhKNm1YRWNNenYtaVQ5aFBQWTVZYmcwMnVVZ0tXSWlWdlk2czlEYVhqbEdfdGZLaVFaVVVXMzN1Y1dDQkF4aE56cnQyYVNWbFZTWmZMc25LT2hEWFRhZWJjZVdna0JBY2VHV29kQ1R0ejVhaTEzblVvT0g3NERpOUxiSWdwdUpTWXVUbkRab0w1cUZiUUlFU0t5TQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOXzZsTDVidjhpVmJXUWZHWHJBVjlaOXZzN1psc2pUd29ST0JWSFVZdV9MYnNBSFdDNUFLdE9hWVZnVldKQnNYRHpnMUVHbk1NNnl6bGFjeEdnQnFDMFhqR1drV3VwVHg4b2N4eDZmY3BWeU5tbDJWQW9qWHVZTmkyaWdwQnB5ekVWTm4wd19yVzVfZW5sN1gyWThwZzg3eXpHa0VlamVxN0poTTVNdTNFbFFBR25WOXU2b2lQNXM3ZmFXZmM?oc=5",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnA0em9nZF8xZWRyUGdKNHAzVzY5OHI5ckRiTTVEcVJNSWJ5Z0VwS1p4UFFSZldXOTVrRlNXdng1T2Q3VEZHU1VKRDRfNnAwc1daYnRTZFpJYzRkX3A3RTJrTU5EMXR2Y0M0ZWRqN084elNUWGJCY3c3Qmg3MTJhaWJxS1JDOFVnVnFoWTRfeTR1TTAwbWdaaw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La bajada de los carburantes modera nueve décimas la inflación en noviembre, hasta el 4 % - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVFppbUZYREs4M1JJTFhKNm1YRWNNenYtaVQ5aFBQWTVZYmcwMnVVZ0tXSWlWdlk2czlEYVhqbEdfdGZLaVFaVVVXMzN1Y1dDQkF4aE56cnQyYVNWbFZTWmZMc25LT2hEWFRhZWJjZVdna0JBY2VHV29kQ1R0ejVhaTEzblVvT0g3NERpOUxiSWdwdUpTWXVUbkRab0w1cUZiUUlFU0t5TQ?oc=5",
-     "vremya": "2026-12-15T12:45Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La tasa anual de los precios riojanos sube al 4,1% en noviembre por el alza de la vivienda - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOXzZsTDVidjhpVmJXUWZHWHJBVjlaOXZzN1psc2pUd29ST0JWSFVZdV9MYnNBSFdDNUFLdE9hWVZnVldKQnNYRHpnMUVHbk1NNnl6bGFjeEdnQnFDMFhqR1drV3VwVHg4b2N4eDZmY3BWeU5tbDJWQW9qWHVZTmkyaWdwQnB5ekVWTm4wd19yVzVfZW5sN1gyWThwZzg3eXpHa0VlamVxN0poTTVNdTNFbFFBR25WOXU2b2lQNXM3ZmFXZmM?oc=5",
-     "vremya": "2026-12-15T12:58Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El IPC modera su subida al 3,9 % en Asturias en noviembre - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnA0em9nZF8xZWRyUGdKNHAzVzY5OHI5ckRiTTVEcVJNSWJ5Z0VwS1p4UFFSZldXOTVrRlNXdng1T2Q3VEZHU1VKRDRfNnAwc1daYnRTZFpJYzRkX3A3RTJrTU5EMXR2Y0M0ZWRqN084elNUWGJCY3c3Qmg3MTJhaWJxS1JDOFVnVnFoWTRfeTR1TTAwbWdaaw?oc=5",
-     "vremya": "2026-12-15T13:30Z"
-    }
-   ]
-  },
-  {
    "tema": "El organismo francés de competencia multa a Meta con 275 millones por abuso de posición en el mercado de la publicidad digital",
    "izdaniy": 1,
    "izdaniya": [
@@ -462,75 +512,6 @@
      "zagolovok": "Descubren en Granada una fortificación de 4.500 años de antigüedad y una vivienda de la Edad del Bronce",
      "ssylka": "https://www.20minutos.es/andalucia/granada/descubren-orce-granada-una-fortificacion-4-500-anos-antigueedad-una-vivienda-edad-bronce_7073746_0.html",
      "vremya": "2026-12-15T13:12Z"
-    }
-   ]
-  },
-  {
-   "tema": "Distrito Victoria en Ronda I.-Campan: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-15T09:02Z",
-   "poslednee": "2026-12-15T13:04Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMm5TRWVhSE1vdG40d2RiVnRyVXQxRjN4UUVYSUtmOV9vRFUxVG1xVUh4MXQxb19aRjRRa01nQk9yUmtESjhmZUpOQklhb1N1amhJakdBeUhzVUdEWU1ka2RUeU4tc0Y1WWk4cTFXWHRfR0xMdGNfTkpiSXMyckJ6dExmT05hTnJ6c3dtVFVWWEwtZms?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVGhQeGtZVVlsSDJTd1VyVXU3RnBpNEp5MFBqXzZNcXlnZDU4ckNHWFpqLU1OS1ZnWWhlZkZZUW1BcUlOQTFRdjZybF84NTZLWDR2V01nVU9lLXh1eEEwaFNxbk1VS0E2VFVpaHEyRmZLYXUtaGt4M3J2WmVLWHExRlQ1ZDdWU01ObV9FanBlaE9nVVJmcTZYNF85ODFkdWtq?oc=5",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSWFhQlVSTU52czhJbktValJlc3V5bE9xckNzUjdiT0NBSFhDUzhkWjVQOUhlX2NWbUNfTlF4bzJUTHZaamZ0UGE4QWVucVM5TmVtejRld0hwWTV0bVg0VG9lenNhQXRES3NIQVppcWd1WHhHbno0WXlSSE1jQmhOLWhvU280WmdnV0tYYmF6NS1uWHJKQWk1RW5OVEdleFE3emZjalRYLUU0Mm16Ny0zbWY1cVVsNVhlXzdweEIyeHlETjdB?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS2tHWWpRZ0g4cG1ZU2N2Q01wNWVxLWtOdTZQNTBmWFBWTHE4dlVZS3VsMmNneEF5S3VwNTNBNnVBNkdFejg5SHkzM1FHUUdybDVkMEdmZVBPN0ZXSUxVNjZLbFJWbGtZeHY3cC1mQmZkTXN2UjJPMFA5YUN3LVQ3Z05XWnBlVzV1S3V5b0VETUxVWkJaNjlxU05lWU4zWUhYeUVrZGVFRl9lYkNUS01VMnZ4cEFoZw?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYzBjcE5CZG9yc0MzWlhMUHZzd0pXNjEyNkNzN3BRYWowY3ZrSnVReUJCLW5ILUdiVktnQmZ3eGhibXo3ZnJ0X3F0WlJYRGJHd0RuM0JaTGwyY2drdGV1MTM5N0FBTnYzb21Sc2V1YWo4TFpMQldZU3drVHhKbW9MLWJYRHVTVE1XY09PY3JMVDJ2NUUxeVJwWkhfZ3N2VHFMMGZ3VEJ6NjJkNnkwM0NJXw?oc=5",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcWhYNmNxa29UNU5fWUxwamVFanFiaDFLWHR1OWJCUXl5Nk4tQ0hvNlVMOS11Q0hSNDdMSGVHRWlwX0hwTHFLNVAyR19rWUVHRmQtRERKMm40UG44YWpLX0dBME83V0daWk5KUDdmczl4UUxXcm9CYWJXT0JXNVI1WFVOc3ZFUzNNWkluN01veUdQQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUE10czBuOFhpLXVKb2RKS0E2QnR4c05tVFZOZXpqSVBEbDJqOF9uQ2E0T0ItVG81dXZWNGlwTjkwVl83VVE1UXFWdDNISVVFMUxzcnpGWjlsTDRMZGlfZG9aZ0pON0x1UDB5eWFmWXQ3MjE0N1BqVHZvbHMwaXhvV0RUWjR1RkVIdElR?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnVmeXdkVjNyM0NnVGVKRE1MVVdpYlpya1dieGpZV2s3cm9aQzZNOFlUZ2Fid0xVaVpjMDZ6TnMxemZDWmFTbWR6NGFHRjJ2dWx1dGV3b2VHMlo2SDNweXBpZzB4MzJ2TVgxbVpzUFhiTWZxMEhpZEc0cS1pSFNfS2lMU2xWVUN4OExlVDhFeWxlZzJSYkE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Carabanchel en Moratalaz: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMm5TRWVhSE1vdG40d2RiVnRyVXQxRjN4UUVYSUtmOV9vRFUxVG1xVUh4MXQxb19aRjRRa01nQk9yUmtESjhmZUpOQklhb1N1amhJakdBeUhzVUdEWU1ka2RUeU4tc0Y1WWk4cTFXWHRfR0xMdGNfTkpiSXMyckJ6dExmT05hTnJ6c3dtVFVWWEwtZms?oc=5",
-     "vremya": "2026-12-15T09:02Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito L'Eixampla en Extramurs: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVGhQeGtZVVlsSDJTd1VyVXU3RnBpNEp5MFBqXzZNcXlnZDU4ckNHWFpqLU1OS1ZnWWhlZkZZUW1BcUlOQTFRdjZybF84NTZLWDR2V01nVU9lLXh1eEEwaFNxbk1VS0E2VFVpaHEyRmZLYXUtaGt4M3J2WmVLWHExRlQ1ZDdWU01ObV9FanBlaE9nVVJmcTZYNF85ODFkdWtq?oc=5",
-     "vremya": "2026-12-15T09:03Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Poblats del Sud en Campanar: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSWFhQlVSTU52czhJbktValJlc3V5bE9xckNzUjdiT0NBSFhDUzhkWjVQOUhlX2NWbUNfTlF4bzJUTHZaamZ0UGE4QWVucVM5TmVtejRld0hwWTV0bVg0VG9lenNhQXRES3NIQVppcWd1WHhHbno0WXlSSE1jQmhOLWhvU280WmdnV0tYYmF6NS1uWHJKQWk1RW5OVEdleFE3emZjalRYLUU0Mm16Ny0zbWY1cVVsNVhlXzdweEIyeHlETjdB?oc=5",
-     "vremya": "2026-12-15T09:07Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Zaidia en Zaidia: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS2tHWWpRZ0g4cG1ZU2N2Q01wNWVxLWtOdTZQNTBmWFBWTHE4dlVZS3VsMmNneEF5S3VwNTNBNnVBNkdFejg5SHkzM1FHUUdybDVkMEdmZVBPN0ZXSUxVNjZLbFJWbGtZeHY3cC1mQmZkTXN2UjJPMFA5YUN3LVQ3Z05XWnBlVzV1S3V5b0VETUxVWkJaNjlxU05lWU4zWUhYeUVrZGVFRl9lYkNUS01VMnZ4cEFoZw?oc=5",
-     "vremya": "2026-12-15T09:08Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Carret y Alamos en Carret y Alamos: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYzBjcE5CZG9yc0MzWlhMUHZzd0pXNjEyNkNzN3BRYWowY3ZrSnVReUJCLW5ILUdiVktnQmZ3eGhibXo3ZnJ0X3F0WlJYRGJHd0RuM0JaTGwyY2drdGV1MTM5N0FBTnYzb21Sc2V1YWo4TFpMQldZU3drVHhKbW9MLWJYRHVTVE1XY09PY3JMVDJ2NUUxeVJwWkhfZ3N2VHFMMGZ3VEJ6NjJkNnkwM0NJXw?oc=5",
-     "vremya": "2026-12-15T09:19Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Málaga-Este en Victoria: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcWhYNmNxa29UNU5fWUxwamVFanFiaDFLWHR1OWJCUXl5Nk4tQ0hvNlVMOS11Q0hSNDdMSGVHRWlwX0hwTHFLNVAyR19rWUVHRmQtRERKMm40UG44YWpLX0dBME83V0daWk5KUDdmczl4UUxXcm9CYWJXT0JXNVI1WFVOc3ZFUzNNWkluN01veUdQQQ?oc=5",
-     "vremya": "2026-12-15T09:33Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2026 al Congreso | 29N - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUE10czBuOFhpLXVKb2RKS0E2QnR4c05tVFZOZXpqSVBEbDJqOF9uQ2E0T0ItVG81dXZWNGlwTjkwVl83VVE1UXFWdDNISVVFMUxzcnpGWjlsTDRMZGlfZG9aZ0pON0x1UDB5eWFmWXQ3MjE0N1BqVHZvbHMwaXhvV0RUWjR1RkVIdElR?oc=5",
-     "vremya": "2026-12-15T12:37Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Victoria en Ronda I.-Campan: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnVmeXdkVjNyM0NnVGVKRE1MVVdpYlpya1dieGpZV2s3cm9aQzZNOFlUZ2Fid0xVaVpjMDZ6TnMxemZDWmFTbWR6NGFHRjJ2dWx1dGV3b2VHMlo2SDNweXBpZzB4MzJ2TVgxbVpzUFhiTWZxMEhpZEc0cS1pSFNfS2lMU2xWVUN4OExlVDhFeWxlZzJSYkE?oc=5",
-     "vremya": "2026-12-15T13:04Z"
     }
    ]
   },
@@ -771,26 +752,6 @@
      "zagolovok": "La Iglesia recaudó vía IRPF un 9,6 % más en 2025 que un año antes - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90WHdoN2h0NWQ0c3RIU0pxb0xGd1kyU1AtaXNwUzlmVzhucDRBdlhwYkdLS1VPdmZGTnNJLW15QjNnYWJHaDJXQVY1c2hKbVBYUWE5YkJzREt6TVhmbkdmVFQ3djV2WlVWSTdVQi04S19yMzdpSlBJQ3ZR?oc=5",
      "vremya": "2026-12-15T09:08Z"
-    }
-   ]
-  },
-  {
-   "tema": "Ledezma, exalcalde de Caracas: \"El cambio en Venezuela tiene que pasar por unas nuevas elecciones\" - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-15T09:04Z",
-   "poslednee": "2026-12-15T09:04Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM0VVRHNhOWc3TUJEb0tYZHNPeW54VzYyVnBfZC1UZmZhbXFDenN2ZS04a0JrSTlCbk1jQlVIT3VJbmtobWpUWGRCZGpxTDZlS1NQSmV6VzR1TGVITExNZmItR2o3VmV1US1mLTFodjN5UlY0aks0aVpWenFKai1QTEV3X2NIN015LUZ5dHpIdlA0Q2dyY3ZRUUlGdURqVjY2aXdUWHdKNU5OX2U3Q3FmQ2FlTzVad2VsWVRjRGFXSm9raGNCTm9rMlZSUlN6aVFteWpSNg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Ledezma, exalcalde de Caracas: \"El cambio en Venezuela tiene que pasar por unas nuevas elecciones\" - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM0VVRHNhOWc3TUJEb0tYZHNPeW54VzYyVnBfZC1UZmZhbXFDenN2ZS04a0JrSTlCbk1jQlVIT3VJbmtobWpUWGRCZGpxTDZlS1NQSmV6VzR1TGVITExNZmItR2o3VmV1US1mLTFodjN5UlY0aks0aVpWenFKai1QTEV3X2NIN015LUZ5dHpIdlA0Q2dyY3ZRUUlGdURqVjY2aXdUWHdKNU5OX2U3Q3FmQ2FlTzVad2VsWVRjRGFXSm9raGNCTm9rMlZSUlN6aVFteWpSNg?oc=5",
-     "vremya": "2026-12-15T09:04Z"
     }
    ]
   }
