@@ -34,3 +34,7 @@
 2026-12-14 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-budapeshta-z-kharkova | 
 2026-12-14 | https://kalmykovgroup.com/en/guides/temporary-protection-spain-ukrainians-where-to-apply | 
 2026-12-14 | https://kalmykovgroup.com/es/guias/proteccion-temporal-ucranianos-espana-donde-solicitar | 
+2026-12-15 | https://kalmykovgroup.com/polezno/kak-iskat-kvartiru-v-arendu-v-ispanii | 
+2026-12-15 | https://kalmykovgroup.com/polezno/ua/kak-iskat-kvartiru-v-arendu-v-ispanii | 
+2026-12-15 | https://kalmykovgroup.com/en/guides/apartment-hunting-in-spain-how-to-compare-flats | 
+2026-12-15 | https://kalmykovgroup.com/es/guias/buscar-piso-de-alquiler-en-espana-como-comparar | 
