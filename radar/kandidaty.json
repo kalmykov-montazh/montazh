@@ -1,28 +1,30 @@
 {
- "obnovleno": "2026-12-15T07:51Z",
+ "obnovleno": "2026-12-15T08:11Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 13 свежих",
-  "RTVE: 1 подходящих из 74 свежих",
-  "El País: 0 подходящих из 4 свежих",
+  "EFE: 5 подходящих из 13 свежих",
+  "RTVE: 0 подходящих из 43 свежих",
+  "El País: 1 подходящих из 6 свежих",
   "El Mundo: 1 подходящих из 2 свежих",
-  "20minutos: 1 подходящих из 13 свежих",
-  "Europa Press: 2 подходящих из 5 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "20minutos: 1 подходящих из 12 свежих",
+  "Europa Press: 3 подходящих из 7 свежих",
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "Última hora política, en directo: el Gobierno aprobará hoy la subida de las pensiones y siguen las negociaciones PP-Vox",
-   "izdaniy": 2,
+   "tema": "Confirmada la subida de pensiones del 3,5% en 2027: los jubilados cobrarán 850 euros más",
+   "izdaniy": 3,
    "izdaniya": [
     "EFE",
-    "Europa Press"
+    "Europa Press",
+    "Expansión"
    ],
    "pervoe": "2026-12-15T06:20Z",
-   "poslednee": "2026-12-15T07:30Z",
+   "poslednee": "2026-12-15T08:01Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEkzSWF2SWdNNFBxVzYzSmROSGpYUkxuM3ZSR3EzR3pjemgwWVVVMFJNU2htd2s2VDJCT0d4a0dzRmo5RUZ4MjkzSHVYNmpTVDRCRFR4R0ZoUXc5RlE4TmxZR0c5RGFuMVliLXdHVTNPU0J1QlFtbVJjNE96LW94VlRBcnpydTlCMjIyZEF5SmN3eXJqWWc?oc=5",
-    "https://www.europapress.es/nacional/noticia-ultima-hora-politica-directo-gobierno-aprobara-hoy-subida-pensiones-siguen-negociaciones-pp-vox-20261215083011.html"
+    "https://www.europapress.es/nacional/noticia-ultima-hora-politica-directo-gobierno-aprobara-hoy-subida-pensiones-siguen-negociaciones-pp-vox-20261215083011.html",
+    "https://www.expansion.com/economia/2026/12/15/confirmada-subida-pensiones-3-5-2027-jubilados-cobraran-850-euros.html"
    ],
    "zametki": [
     {
@@ -36,6 +38,80 @@
      "zagolovok": "Última hora política, en directo: el Gobierno aprobará hoy la subida de las pensiones y siguen las negociaciones PP-Vox",
      "ssylka": "https://www.europapress.es/nacional/noticia-ultima-hora-politica-directo-gobierno-aprobara-hoy-subida-pensiones-siguen-negociaciones-pp-vox-20261215083011.html",
      "vremya": "2026-12-15T07:30Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "Confirmada la subida de pensiones del 3,5% en 2027: los jubilados cobrarán 850 euros más",
+     "ssylka": "https://www.expansion.com/economia/2026/12/15/confirmada-subida-pensiones-3-5-2027-jubilados-cobraran-850-euros.html",
+     "vremya": "2026-12-15T08:01Z"
+    }
+   ]
+  },
+  {
+   "tema": "Confirmado: las pensiones contributivas subirán un 3,5% en 2027 y las mínimas entre un 8,8% y un 14,2%",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El País",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-15T08:00Z",
+   "poslednee": "2026-12-15T08:00Z",
+   "ssylki": [
+    "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
+    "https://www.europapress.es/economia/laboral-00346/noticia-confirmado-pensiones-contributivas-subiran-35-2027-minimas-88-142-20261215090027.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
+     "ssylka": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
+     "vremya": "2026-12-15T08:00Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Confirmado: las pensiones contributivas subirán un 3,5% en 2027 y las mínimas entre un 8,8% y un 14,2%",
+     "ssylka": "https://www.europapress.es/economia/laboral-00346/noticia-confirmado-pensiones-contributivas-subiran-35-2027-minimas-88-142-20261215090027.html",
+     "vremya": "2026-12-15T08:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "La bajada de los carburantes modera nueve décimas la inflación en noviembre, hasta el 4 % - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-15T08:05Z",
+   "poslednee": "2026-12-15T08:05Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnhocTRyTkMtNC0wNml0ZEJxUGtOYmN2cC15S09tMmRya2NwU3M0bE55OC1GOGVHVGpsbC01YWNZRVdhZTgzYlNxRk5yWUdMVnRrSVAyQ2oxUmdfMXlMSnh5RGE2VE5iYTNEVmpKekViWHFQb2NNRE41NXZvM3dXY1FIbTBsaW1BamtRblZuZHJUMDk5cF80OFhyei00VVFRNVJEUHRB?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La bajada de los carburantes modera nueve décimas la inflación en noviembre, hasta el 4 % - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnhocTRyTkMtNC0wNml0ZEJxUGtOYmN2cC15S09tMmRya2NwU3M0bE55OC1GOGVHVGpsbC01YWNZRVdhZTgzYlNxRk5yWUdMVnRrSVAyQ2oxUmdfMXlMSnh5RGE2VE5iYTNEVmpKekViWHFQb2NNRE41NXZvM3dXY1FIbTBsaW1BamtRblZuZHJUMDk5cF80OFhyei00VVFRNVJEUHRB?oc=5",
+     "vremya": "2026-12-15T08:05Z"
+    }
+   ]
+  },
+  {
+   "tema": "Bielorrusia anuncia el mayor canje de prisioneros rusos y ucranianos de la guerra - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-15T08:05Z",
+   "poslednee": "2026-12-15T08:05Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5RQ2FBTHptUHlqc3N3TkRlTFZMMEVSOUVvR19ZTGIyV29zS2xSd0s4bkN1T0VSUXMyWEwtUE4xT3Z6ZzQ2TnR3bUtZeEJOdFlxTUtLR1FPaWYtLWh1ZFlfVDFGTHlWN0Jna0t0MHc2TTB2Zw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Bielorrusia anuncia el mayor canje de prisioneros rusos y ucranianos de la guerra - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RQ2FBTHptUHlqc3N3TkRlTFZMMEVSOUVvR19ZTGIyV29zS2xSd0s4bkN1T0VSUXMyWEwtUE4xT3Z6ZzQ2TnR3bUtZeEJOdFlxTUtLR1FPaWYtLWh1ZFlfVDFGTHlWN0Jna0t0MHc2TTB2Zw?oc=5",
+     "vremya": "2026-12-15T08:05Z"
     }
    ]
   },
