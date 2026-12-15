@@ -1,16 +1,60 @@
 {
- "obnovleno": "2026-12-15T08:11Z",
+ "obnovleno": "2026-12-15T08:32Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 13 свежих",
-  "RTVE: 0 подходящих из 43 свежих",
-  "El País: 1 подходящих из 6 свежих",
-  "El Mundo: 1 подходящих из 2 свежих",
-  "20minutos: 1 подходящих из 12 свежих",
-  "Europa Press: 3 подходящих из 7 свежих",
-  "Expansión: 1 подходящих из 1 свежих"
+  "EFE: 4 подходящих из 12 свежих",
+  "RTVE: 3 подходящих из 93 свежих",
+  "El País: 1 подходящих из 7 свежих",
+  "El Mundo: 1 подходящих из 1 свежих",
+  "20minutos: 2 подходящих из 10 свежих",
+  "Europa Press: 3 подходящих из 8 свежих",
+  "Expansión: 2 подходящих из 2 свежих"
  ],
  "temy": [
+  {
+   "tema": "La inflación moderó su subida en noviembre hasta el 4% gracias a la tregua que dieron los combustibles - RTVE.es",
+   "izdaniy": 4,
+   "izdaniya": [
+    "20minutos",
+    "El País",
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-15T08:00Z",
+   "poslednee": "2026-12-15T08:01Z",
+   "ssylki": [
+    "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
+    "https://www.europapress.es/economia/laboral-00346/noticia-confirmado-pensiones-contributivas-subiran-35-2027-minimas-88-142-20261215090027.html",
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/ine-confirma-que-inflacion-se-modero-4-noviembre-que-las-pensiones-subiran-un-3-5_7073500_0.html",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUTRYcnJKRndaUWFDdm1UNmtVZ3pRekZCX3gwb2hQYXVXSFY0V0pHMGJJczA0aFRUWk5ZckVEdWUydVQwYkdJbXNocXllSjhCVUpKTGVtZnZ6ejkwNTNiZGxQNFlUWGpGRUgtQzl6RHNyZzBNS2RJSWMxUnlaTFVvRGNNal9JQkJGcGJwa0JrSEZ4SGh4dkE1WmlJa3RLa1JmaUgyTWZQSktnaGs4MGVQUmJnSm9iS0JLOE5oTF82Qy1mWndOWXc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
+     "ssylka": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
+     "vremya": "2026-12-15T08:00Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Confirmado: las pensiones contributivas subirán un 3,5% en 2027 y las mínimas entre un 8,8% y un 14,2%",
+     "ssylka": "https://www.europapress.es/economia/laboral-00346/noticia-confirmado-pensiones-contributivas-subiran-35-2027-minimas-88-142-20261215090027.html",
+     "vremya": "2026-12-15T08:00Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El INE confirma que la inflación se moderó al 4% en noviembre y que las pensiones subirán un 3,5%",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ine-confirma-que-inflacion-se-modero-4-noviembre-que-las-pensiones-subiran-un-3-5_7073500_0.html",
+     "vremya": "2026-12-15T08:00Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "La inflación moderó su subida en noviembre hasta el 4% gracias a la tregua que dieron los combustibles - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUTRYcnJKRndaUWFDdm1UNmtVZ3pRekZCX3gwb2hQYXVXSFY0V0pHMGJJczA0aFRUWk5ZckVEdWUydVQwYkdJbXNocXllSjhCVUpKTGVtZnZ6ejkwNTNiZGxQNFlUWGpGRUgtQzl6RHNyZzBNS2RJSWMxUnlaTFVvRGNNal9JQkJGcGJwa0JrSEZ4SGh4dkE1WmlJa3RLa1JmaUgyTWZQSktnaGs4MGVQUmJnSm9iS0JLOE5oTF82Qy1mWndOWXc?oc=5",
+     "vremya": "2026-12-15T08:01Z"
+    }
+   ]
+  },
   {
    "tema": "Confirmada la subida de pensiones del 3,5% en 2027: los jubilados cobrarán 850 euros más",
    "izdaniy": 3,
@@ -48,43 +92,17 @@
    ]
   },
   {
-   "tema": "Confirmado: las pensiones contributivas subirán un 3,5% en 2027 y las mínimas entre un 8,8% y un 14,2%",
+   "tema": "La inflación cae casi un punto en noviembre, hasta el 4%, por el abaratamiento de los carburantes",
    "izdaniy": 2,
    "izdaniya": [
-    "El País",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-15T08:00Z",
-   "poslednee": "2026-12-15T08:00Z",
-   "ssylki": [
-    "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
-    "https://www.europapress.es/economia/laboral-00346/noticia-confirmado-pensiones-contributivas-subiran-35-2027-minimas-88-142-20261215090027.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
-     "ssylka": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
-     "vremya": "2026-12-15T08:00Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Confirmado: las pensiones contributivas subirán un 3,5% en 2027 y las mínimas entre un 8,8% y un 14,2%",
-     "ssylka": "https://www.europapress.es/economia/laboral-00346/noticia-confirmado-pensiones-contributivas-subiran-35-2027-minimas-88-142-20261215090027.html",
-     "vremya": "2026-12-15T08:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "La bajada de los carburantes modera nueve décimas la inflación en noviembre, hasta el 4 % - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
+    "EFE",
+    "El Mundo"
    ],
    "pervoe": "2026-12-15T08:05Z",
-   "poslednee": "2026-12-15T08:05Z",
+   "poslednee": "2026-12-15T08:12Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnhocTRyTkMtNC0wNml0ZEJxUGtOYmN2cC15S09tMmRya2NwU3M0bE55OC1GOGVHVGpsbC01YWNZRVdhZTgzYlNxRk5yWUdMVnRrSVAyQ2oxUmdfMXlMSnh5RGE2VE5iYTNEVmpKekViWHFQb2NNRE41NXZvM3dXY1FIbTBsaW1BamtRblZuZHJUMDk5cF80OFhyei00VVFRNVJEUHRB?oc=5"
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnhocTRyTkMtNC0wNml0ZEJxUGtOYmN2cC15S09tMmRya2NwU3M0bE55OC1GOGVHVGpsbC01YWNZRVdhZTgzYlNxRk5yWUdMVnRrSVAyQ2oxUmdfMXlMSnh5RGE2VE5iYTNEVmpKekViWHFQb2NNRE41NXZvM3dXY1FIbTBsaW1BamtRblZuZHJUMDk5cF80OFhyei00VVFRNVJEUHRB?oc=5",
+    "https://www.elmundo.es/economia/2026/12/15/6b20f5bbfc6c830a2c8b457f.html"
    ],
    "zametki": [
     {
@@ -92,6 +110,32 @@
      "zagolovok": "La bajada de los carburantes modera nueve décimas la inflación en noviembre, hasta el 4 % - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnhocTRyTkMtNC0wNml0ZEJxUGtOYmN2cC15S09tMmRya2NwU3M0bE55OC1GOGVHVGpsbC01YWNZRVdhZTgzYlNxRk5yWUdMVnRrSVAyQ2oxUmdfMXlMSnh5RGE2VE5iYTNEVmpKekViWHFQb2NNRE41NXZvM3dXY1FIbTBsaW1BamtRblZuZHJUMDk5cF80OFhyei00VVFRNVJEUHRB?oc=5",
      "vremya": "2026-12-15T08:05Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La inflación cae casi un punto en noviembre, hasta el 4%, por el abaratamiento de los carburantes",
+     "ssylka": "https://www.elmundo.es/economia/2026/12/15/6b20f5bbfc6c830a2c8b457f.html",
+     "vremya": "2026-12-15T08:12Z"
+    }
+   ]
+  },
+  {
+   "tema": "El IPC se modera una décima más de lo esperado en noviembre, hasta el 4%, por las gasolinas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Expansión"
+   ],
+   "pervoe": "2026-12-15T08:07Z",
+   "poslednee": "2026-12-15T08:07Z",
+   "ssylki": [
+    "https://www.expansion.com/economia/2026/12/15/ipc-modera-decima-esperado-noviembre-4-gasolinas.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Expansión",
+     "zagolovok": "El IPC se modera una décima más de lo esperado en noviembre, hasta el 4%, por las gasolinas",
+     "ssylka": "https://www.expansion.com/economia/2026/12/15/ipc-modera-decima-esperado-noviembre-4-gasolinas.html",
+     "vremya": "2026-12-15T08:07Z"
     }
    ]
   },
@@ -132,6 +176,40 @@
      "zagolovok": "Muere un estudiante español en una avalancha de nieve en Bulgaria - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXVDSWRPSmVuLVFPa2xzcU1SUE1UUS0yT1lHdHpMVEFzcHFiTmhGdTlLbGZpY2VFdnFLSHlpekRwM1I0ZGc1OG16OG5YOTgtTGtPMklrNFNhNXhQSlFjRERuMWNnYnB2ME83UkROdGZXYjdsSkFyNjhVZ3NZM0xkZ3BxTWUzQ1dkODlJdw?oc=5",
      "vremya": "2026-12-15T07:40Z"
+    }
+   ]
+  },
+  {
+   "tema": "Distrito Málaga-Este en Carretera Cádiz: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-15T05:12Z",
+   "poslednee": "2026-12-15T07:26Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRzRxUi1HR2FLcmk0TXh5a0pGUzZ6Q0Ria3JKS3pVRVFST1d1WEZJS01jTFFRd1BIcFdwcl9jOGtCT3NBNkFNb3FqWVE3Z01zR2hld1Nwb29iYTFHSy1GbVVpbGFIcVVJZWhqdmNlSmdaR1RKcWJicFl0bExHNjhKNS1DQmxsWTJwYTBQalRFNXc5QzcyWWFMMmhEeEprbUZmVkx2aA?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEpRVVdFUEozSllBSG9mQ2NuUjVKT3NSaVY1b0h4SXA5MDluYkROTWpMeFpxN2U5OFp5OGdDbm5pZjh2ZEF5OUFlcmpwZUg4b3YwZE03OUViMHFxcmlPeHBjc3djbjNQZm00UzdSNFo3SjFGTERlcE9wWU9taERscHZUaHg0UlN2REhJMlR4bjd5R29OcE5ESGNIT29pOVdCQ2R6Y3pfUHNxRzczZGVXNzE2c2RqdTQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMlVmMkpjVUMyRlpoRWY1Z1VnRXhJWnJYNkhBZjVCYkpwOEVweXFCTlZiRjRNV2lZRzZiWUVLOE1mSDd4Q2tHLVhOV1RKbVMzTDdYVTVvOE55dTd1dm9CRllJSlhDb0s1M0FWczVmbUpYOWhvVHNwakxzb3EwS3BIRW1BNGNUTmdIWFQzY0d2bDVlTF9KRnVMOVFqX2RLdkxFLWZ2TFUwNzU1dG8?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Casco Viejo en Las Fuentes: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRzRxUi1HR2FLcmk0TXh5a0pGUzZ6Q0Ria3JKS3pVRVFST1d1WEZJS01jTFFRd1BIcFdwcl9jOGtCT3NBNkFNb3FqWVE3Z01zR2hld1Nwb29iYTFHSy1GbVVpbGFIcVVJZWhqdmNlSmdaR1RKcWJicFl0bExHNjhKNS1DQmxsWTJwYTBQalRFNXc5QzcyWWFMMmhEeEprbUZmVkx2aA?oc=5",
+     "vremya": "2026-12-15T05:12Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito San Pablo-Santa Justa en Casco Antiguo: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEpRVVdFUEozSllBSG9mQ2NuUjVKT3NSaVY1b0h4SXA5MDluYkROTWpMeFpxN2U5OFp5OGdDbm5pZjh2ZEF5OUFlcmpwZUg4b3YwZE03OUViMHFxcmlPeHBjc3djbjNQZm00UzdSNFo3SjFGTERlcE9wWU9taERscHZUaHg0UlN2REhJMlR4bjd5R29OcE5ESGNIT29pOVdCQ2R6Y3pfUHNxRzczZGVXNzE2c2RqdTQ?oc=5",
+     "vremya": "2026-12-15T06:58Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Málaga-Este en Carretera Cádiz: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMlVmMkpjVUMyRlpoRWY1Z1VnRXhJWnJYNkhBZjVCYkpwOEVweXFCTlZiRjRNV2lZRzZiWUVLOE1mSDd4Q2tHLVhOV1RKbVMzTDdYVTVvOE55dTd1dm9CRllJSlhDb0s1M0FWczVmbUpYOWhvVHNwakxzb3EwS3BIRW1BNGNUTmdIWFQzY0d2bDVlTF9KRnVMOVFqX2RLdkxFLWZ2TFUwNzU1dG8?oc=5",
+     "vremya": "2026-12-15T07:26Z"
     }
    ]
   },
@@ -212,26 +290,6 @@
      "zagolovok": "De las relaciones con EE.UU. e Israel a la tensión con Marruecos: así puede cambiar la política exterior del próximo Gobierno - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSk0xczd2MFdONGdRUHJWQ1RYZVp0dkpFTFpvU0xvcWNVVHAzcHRXVnU2RUk2QWFfdVBtQVZFZUJSX251dUh0X2xlZXNxRGZwZDFqZGhaVDRPTlQyejlWRWNvd01kNUxtQnU3VlA3WlRieEZtWi1QUmRmQzhQMExOWlc0R1VneTVGUkZqejN3SENpbGFUUldscXU0TjFyeDhZUVZTTW9JdGVTUGlwVW1GTmo2aXJVZ3VjSmpzdQ?oc=5",
      "vremya": "2026-12-15T06:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "Distrito Casco Viejo en Las Fuentes: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-15T05:12Z",
-   "poslednee": "2026-12-15T05:12Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRzRxUi1HR2FLcmk0TXh5a0pGUzZ6Q0Ria3JKS3pVRVFST1d1WEZJS01jTFFRd1BIcFdwcl9jOGtCT3NBNkFNb3FqWVE3Z01zR2hld1Nwb29iYTFHSy1GbVVpbGFIcVVJZWhqdmNlSmdaR1RKcWJicFl0bExHNjhKNS1DQmxsWTJwYTBQalRFNXc5QzcyWWFMMmhEeEprbUZmVkx2aA?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Casco Viejo en Las Fuentes: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRzRxUi1HR2FLcmk0TXh5a0pGUzZ6Q0Ria3JKS3pVRVFST1d1WEZJS01jTFFRd1BIcFdwcl9jOGtCT3NBNkFNb3FqWVE3Z01zR2hld1Nwb29iYTFHSy1GbVVpbGFIcVVJZWhqdmNlSmdaR1RKcWJicFl0bExHNjhKNS1DQmxsWTJwYTBQalRFNXc5QzcyWWFMMmhEeEprbUZmVkx2aA?oc=5",
-     "vremya": "2026-12-15T05:12Z"
     }
    ]
   }
