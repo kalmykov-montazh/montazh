@@ -1,16 +1,58 @@
 {
- "obnovleno": "2026-12-15T21:11Z",
+ "obnovleno": "2026-12-15T21:31Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 21 свежих",
-  "RTVE: 2 подходящих из 93 свежих",
-  "El País: 0 подходящих из 15 свежих",
-  "El Mundo: 1 подходящих из 10 свежих",
-  "20minutos: 2 подходящих из 11 свежих",
-  "Europa Press: 0 подходящих из 4 свежих",
-  "Expansión: 1 подходящих из 2 свежих"
+  "EFE: 2 подходящих из 23 свежих",
+  "RTVE: 0 подходящих из 63 свежих",
+  "El País: 0 подходящих из 12 свежих",
+  "El Mundo: 1 подходящих из 8 свежих",
+  "20minutos: 2 подходящих из 8 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "Feijóo afirma que no parará hasta conseguir unas elecciones libres en Venezuela - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-15T17:50Z",
+   "poslednee": "2026-12-15T21:10Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeXJvRTNNbkZ6MUZReGpkbzZfZ2F1cjFYeTdqTTNEMklyWm9zd1BDYS1KU1p1YUFhOF90V1ZIby1fcHRKSFF5QndnbVJSMGJZeHZtNkhFN2FlZHd1b0Z5eDFjVWpKQi00ck5YUG04dFd5VXZsVzhmSEZGakRWUkNTbV9IX2g?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakR5cklPMjFwNzRqbGJMc0pKRzA1c1V5Yy1lZHZ6VUlNUDFqNGRBbF9ucG5Jdlo0UTVnZGdDcGdPTi1QM2Q4enBvbDZMcDRZTjRYWHpWQW1XcE5GODVBbzdaaG1OV0xwMVNiOXB1M0FnNnA1OFdNQkI5MnY5c05pYkVmNVk?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakpWUUVSSkJsZVlpVUE5aVVPZ0JMUjVMeFY4SG5aUTI3SkphWGZxb0xEZXZiYUF5RGtLX2tWS1VNRkxhZ3V5eHdTR2tTcVF3Vk13a2xLQjRtR1VleE8zd1RLc2xObGRyc2ltTVh6M0hzMndDN05mQ1JJeEhzellkeTdQaFo?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2ZUpyZWdUNERTcGNTakc4Zkt0Y0hhUmVUWG1pbWs4ckM5YVpwZUtab2ZxWndvNUdNUGdUNGNoeENlZ3Nxd1YwMEl1N3FvQVhFVUViWEF5UHE4UHpGaVVsNy1zYUdqeWh1cS1odmRFRnZzeUVTVk1jRg?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno prepara el indulto a Álvaro García Ortiz antes de Navidad - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeXJvRTNNbkZ6MUZReGpkbzZfZ2F1cjFYeTdqTTNEMklyWm9zd1BDYS1KU1p1YUFhOF90V1ZIby1fcHRKSFF5QndnbVJSMGJZeHZtNkhFN2FlZHd1b0Z5eDFjVWpKQi00ck5YUG04dFd5VXZsVzhmSEZGakRWUkNTbV9IX2g?oc=5",
+     "vremya": "2026-12-15T17:50Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Feijóo afirma que las elecciones fueron un referéndum contra el indulto al fiscal general - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakR5cklPMjFwNzRqbGJMc0pKRzA1c1V5Yy1lZHZ6VUlNUDFqNGRBbF9ucG5Jdlo0UTVnZGdDcGdPTi1QM2Q4enBvbDZMcDRZTjRYWHpWQW1XcE5GODVBbzdaaG1OV0xwMVNiOXB1M0FnNnA1OFdNQkI5MnY5c05pYkVmNVk?oc=5",
+     "vremya": "2026-12-15T17:57Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Luengo denuncia ataques a su vivienda y teme que se repitan antes de las elecciones - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakpWUUVSSkJsZVlpVUE5aVVPZ0JMUjVMeFY4SG5aUTI3SkphWGZxb0xEZXZiYUF5RGtLX2tWS1VNRkxhZ3V5eHdTR2tTcVF3Vk13a2xLQjRtR1VleE8zd1RLc2xObGRyc2ltTVh6M0hzMndDN05mQ1JJeEhzellkeTdQaFo?oc=5",
+     "vremya": "2026-12-15T18:38Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Feijóo afirma que no parará hasta conseguir unas elecciones libres en Venezuela - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2ZUpyZWdUNERTcGNTakc4Zkt0Y0hhUmVUWG1pbWs4ckM5YVpwZUtab2ZxWndvNUdNUGdUNGNoeENlZ3Nxd1YwMEl1N3FvQVhFVUViWEF5UHE4UHpGaVVsNy1zYUdqeWh1cS1odmRFRnZzeUVTVk1jRg?oc=5",
+     "vremya": "2026-12-15T21:10Z"
+    }
+   ]
+  },
   {
    "tema": "Vox advierte al PP: no entraremos en gobierno si el PPE decide las políticas - RTVE Stories",
    "izdaniy": 2,
@@ -112,6 +154,26 @@
      "zagolovok": "El brindis de la victoria entre Feijóo y Ayuso: \"Vas a ser el mejor presidente. Ayudarte será ayudar a España\"",
      "ssylka": "https://www.elmundo.es/madrid/2026/12/15/6b21a2e0fdddff30428b459f.html",
      "vremya": "2026-12-15T20:58Z"
+    }
+   ]
+  },
+  {
+   "tema": "Feijóo insiste en el papel del PP en los indultos en Venezuela tras la amenaza de Delcy Rodríguez: \"Hemos ayudado mucho\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-15T20:52Z",
+   "poslednee": "2026-12-15T20:52Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/feijoo-reivindica-papel-pp-las-sanciones-venezuela-reclama-elecciones-libres-no-vamos-parar-hasta-conseguirlo_7073960_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Feijóo insiste en el papel del PP en los indultos en Venezuela tras la amenaza de Delcy Rodríguez: \"Hemos ayudado mucho\"",
+     "ssylka": "https://www.20minutos.es/nacional/feijoo-reivindica-papel-pp-las-sanciones-venezuela-reclama-elecciones-libres-no-vamos-parar-hasta-conseguirlo_7073960_0.html",
+     "vremya": "2026-12-15T20:52Z"
     }
    ]
   },
@@ -340,40 +402,6 @@
      "zagolovok": "Las víctimas de Adamuz rechazan la reapertura del AVE Madrid-Sevilla y alertan de la falta de seguridad",
      "ssylka": "https://www.20minutos.es/nacional/las-victimas-adamuz-rechazan-reapertura-ave-madrid-sevilla-alertan-falta-seguridad_7073940_0.html",
      "vremya": "2026-12-15T18:43Z"
-    }
-   ]
-  },
-  {
-   "tema": "Luengo denuncia ataques a su vivienda y teme que se repitan antes de las elecciones - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-15T17:50Z",
-   "poslednee": "2026-12-15T18:38Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeXJvRTNNbkZ6MUZReGpkbzZfZ2F1cjFYeTdqTTNEMklyWm9zd1BDYS1KU1p1YUFhOF90V1ZIby1fcHRKSFF5QndnbVJSMGJZeHZtNkhFN2FlZHd1b0Z5eDFjVWpKQi00ck5YUG04dFd5VXZsVzhmSEZGakRWUkNTbV9IX2g?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakR5cklPMjFwNzRqbGJMc0pKRzA1c1V5Yy1lZHZ6VUlNUDFqNGRBbF9ucG5Jdlo0UTVnZGdDcGdPTi1QM2Q4enBvbDZMcDRZTjRYWHpWQW1XcE5GODVBbzdaaG1OV0xwMVNiOXB1M0FnNnA1OFdNQkI5MnY5c05pYkVmNVk?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakpWUUVSSkJsZVlpVUE5aVVPZ0JMUjVMeFY4SG5aUTI3SkphWGZxb0xEZXZiYUF5RGtLX2tWS1VNRkxhZ3V5eHdTR2tTcVF3Vk13a2xLQjRtR1VleE8zd1RLc2xObGRyc2ltTVh6M0hzMndDN05mQ1JJeEhzellkeTdQaFo?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno prepara el indulto a Álvaro García Ortiz antes de Navidad - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeXJvRTNNbkZ6MUZReGpkbzZfZ2F1cjFYeTdqTTNEMklyWm9zd1BDYS1KU1p1YUFhOF90V1ZIby1fcHRKSFF5QndnbVJSMGJZeHZtNkhFN2FlZHd1b0Z5eDFjVWpKQi00ck5YUG04dFd5VXZsVzhmSEZGakRWUkNTbV9IX2g?oc=5",
-     "vremya": "2026-12-15T17:50Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Feijóo afirma que las elecciones fueron un referéndum contra el indulto al fiscal general - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakR5cklPMjFwNzRqbGJMc0pKRzA1c1V5Yy1lZHZ6VUlNUDFqNGRBbF9ucG5Jdlo0UTVnZGdDcGdPTi1QM2Q4enBvbDZMcDRZTjRYWHpWQW1XcE5GODVBbzdaaG1OV0xwMVNiOXB1M0FnNnA1OFdNQkI5MnY5c05pYkVmNVk?oc=5",
-     "vremya": "2026-12-15T17:57Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Luengo denuncia ataques a su vivienda y teme que se repitan antes de las elecciones - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakpWUUVSSkJsZVlpVUE5aVVPZ0JMUjVMeFY4SG5aUTI3SkphWGZxb0xEZXZiYUF5RGtLX2tWS1VNRkxhZ3V5eHdTR2tTcVF3Vk13a2xLQjRtR1VleE8zd1RLc2xObGRyc2ltTVh6M0hzMndDN05mQ1JJeEhzellkeTdQaFo?oc=5",
-     "vremya": "2026-12-15T18:38Z"
     }
    ]
   },
