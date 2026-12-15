@@ -1,13 +1,14 @@
 {
- "obnovleno": "2026-12-15T20:10Z",
+ "obnovleno": "2026-12-15T20:31Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 14 свежих",
-  "RTVE: 5 подходящих из 93 свежих",
-  "El País: 0 подходящих из 15 свежих",
+  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "EFE: 0 подходящих из 0 свежих",
+  "RTVE: 4 подходящих из 96 свежих",
+  "El País: 0 подходящих из 14 свежих",
   "El Mundo: 0 подходящих из 6 свежих",
   "20minutos: 4 подходящих из 22 свежих",
-  "Europa Press: 0 подходящих из 6 свежих",
+  "Europa Press: 0 подходящих из 7 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
@@ -96,34 +97,6 @@
    ]
   },
   {
-   "tema": "Vox recurre ante el Supremo los resultados de las elecciones en Melilla y pide repetirlas en tres meses",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-15T14:29Z",
-   "poslednee": "2026-12-15T16:04Z",
-   "ssylki": [
-    "https://www.20minutos.es/melilla/vox-recurre-supremo-las-elecciones-melilla-exige-su-nulidad-repeticion-electoral-ciudad-autonoma_7073781_0.html",
-    "https://www.elmundo.es/espana/2026/12/15/6b21543be9cf4acb1f8b4576.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Vox pide a la Junta Electoral que eleve hasta el Supremo los resultados del 29N en Melilla: exige su nulidad y la repetición de las elecciones",
-     "ssylka": "https://www.20minutos.es/melilla/vox-recurre-supremo-las-elecciones-melilla-exige-su-nulidad-repeticion-electoral-ciudad-autonoma_7073781_0.html",
-     "vremya": "2026-12-15T14:29Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Vox recurre ante el Supremo los resultados de las elecciones en Melilla y pide repetirlas en tres meses",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/15/6b21543be9cf4acb1f8b4576.html",
-     "vremya": "2026-12-15T16:04Z"
-    }
-   ]
-  },
-  {
    "tema": "'Mi-Ley', una protesta artística contra medidas del Gobierno Milei en Argentina - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -149,19 +122,12 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-15T14:19Z",
+   "pervoe": "2026-12-15T19:27Z",
    "poslednee": "2026-12-15T19:27Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWNMbEJVYUxwaVdNY1Z4MEFDU0liM0hULXVvUjZxdkpiamMyVGItSXZnbEtHdWpGVnpxUEhBRXpCRkxjc2FjZGVheVVTZVo1cUVkSnBVTGtfMzNyUm45Y25yNTd5dW95V25tX1FTQ1pWVktCQXVmWnc3NURKbWhHTzhXdEpVSTRQN3kzeGxGZUpIUW00NDFuemcyS3lMZw?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE80RmhSVlV2QWhQbW5wV0F6SVNjcUljMUZ6SklxSFRnMW0zUHZfTE5QVHo1eVJIMFNTWWxjNHlEeFF6ZmxfMGgzcE9Gbmxtb2plZEtHeHNTbE5WOUtkVnBpUkJvQmRlTUhVRWdYNnRQVENwRk0?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Las pensiones subirán un 3,5 % en 2027 y las mínimas hasta un 14,2 % - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWNMbEJVYUxwaVdNY1Z4MEFDU0liM0hULXVvUjZxdkpiamMyVGItSXZnbEtHdWpGVnpxUEhBRXpCRkxjc2FjZGVheVVTZVo1cUVkSnBVTGtfMzNyUm45Y25yNTd5dW95V25tX1FTQ1pWVktCQXVmWnc3NURKbWhHTzhXdEpVSTRQN3kzeGxGZUpIUW00NDFuemcyS3lMZw?oc=5",
-     "vremya": "2026-12-15T14:19Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "El salario mínimo subirá en Colombia en 2027 un 10,1 % tras alcanzarse un consenso - EFE - Agencia de noticias",
@@ -566,6 +532,26 @@
    ]
   },
   {
+   "tema": "Vox recurre ante el Supremo los resultados de las elecciones en Melilla y pide repetirlas en tres meses",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-15T16:04Z",
+   "poslednee": "2026-12-15T16:04Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/15/6b21543be9cf4acb1f8b4576.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Vox recurre ante el Supremo los resultados de las elecciones en Melilla y pide repetirlas en tres meses",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/15/6b21543be9cf4acb1f8b4576.html",
+     "vremya": "2026-12-15T16:04Z"
+    }
+   ]
+  },
+  {
    "tema": "Coursera presenta AI Series: 12 planes de aprendizaje curados por expertos para ayudar a los profesionales a aplicar la IA en su campo - EFE Comunica",
    "izdaniy": 1,
    "izdaniya": [
@@ -629,26 +615,6 @@
      "zagolovok": "El aval joven de vivienda llegará hasta los 40 años y familias monoparentales - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5",
      "vremya": "2026-12-15T15:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Rusos y ucranianos efectúan el mayor canje de prisioneros de toda la guerra - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T14:17Z",
-   "poslednee": "2026-12-15T14:17Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iVHlmXzJHX0thLWRVcV8wdkJGSHk1NkF5eWdLTVMxQ19aSER3Z1NWVzhybTBOUW0xREVFSzUwVjNoUmd3Qk9FQ0VxaURjYWtzUlN1RHdfRTlHc09sYWg5a2JJNzhzMVhlcWRkX1JGM1E5Z0ZjeExF?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Rusos y ucranianos efectúan el mayor canje de prisioneros de toda la guerra - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iVHlmXzJHX0thLWRVcV8wdkJGSHk1NkF5eWdLTVMxQ19aSER3Z1NWVzhybTBOUW0xREVFSzUwVjNoUmd3Qk9FQ0VxaURjYWtzUlN1RHdfRTlHc09sYWg5a2JJNzhzMVhlcWRkX1JGM1E5Z0ZjeExF?oc=5",
-     "vremya": "2026-12-15T14:17Z"
     }
    ]
   }
