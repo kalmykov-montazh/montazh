@@ -1,16 +1,64 @@
 {
- "obnovleno": "2026-12-15T07:31Z",
+ "obnovleno": "2026-12-15T07:51Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 11 свежих",
-  "RTVE: 1 подходящих из 54 свежих",
-  "El País: 0 подходящих из 5 свежих",
+  "EFE: 3 подходящих из 13 свежих",
+  "RTVE: 1 подходящих из 74 свежих",
+  "El País: 0 подходящих из 4 свежих",
   "El Mundo: 1 подходящих из 2 свежих",
-  "20minutos: 1 подходящих из 18 свежих",
-  "Europa Press: 0 подходящих из 3 свежих",
+  "20minutos: 1 подходящих из 13 свежих",
+  "Europa Press: 2 подходящих из 5 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Última hora política, en directo: el Gobierno aprobará hoy la subida de las pensiones y siguen las negociaciones PP-Vox",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-15T06:20Z",
+   "poslednee": "2026-12-15T07:30Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEkzSWF2SWdNNFBxVzYzSmROSGpYUkxuM3ZSR3EzR3pjemgwWVVVMFJNU2htd2s2VDJCT0d4a0dzRmo5RUZ4MjkzSHVYNmpTVDRCRFR4R0ZoUXc5RlE4TmxZR0c5RGFuMVliLXdHVTNPU0J1QlFtbVJjNE96LW94VlRBcnpydTlCMjIyZEF5SmN3eXJqWWc?oc=5",
+    "https://www.europapress.es/nacional/noticia-ultima-hora-politica-directo-gobierno-aprobara-hoy-subida-pensiones-siguen-negociaciones-pp-vox-20261215083011.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno aprobará este martes la subida de las pensiones del 3,5 % para 2027 - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEkzSWF2SWdNNFBxVzYzSmROSGpYUkxuM3ZSR3EzR3pjemgwWVVVMFJNU2htd2s2VDJCT0d4a0dzRmo5RUZ4MjkzSHVYNmpTVDRCRFR4R0ZoUXc5RlE4TmxZR0c5RGFuMVliLXdHVTNPU0J1QlFtbVJjNE96LW94VlRBcnpydTlCMjIyZEF5SmN3eXJqWWc?oc=5",
+     "vremya": "2026-12-15T06:20Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Última hora política, en directo: el Gobierno aprobará hoy la subida de las pensiones y siguen las negociaciones PP-Vox",
+     "ssylka": "https://www.europapress.es/nacional/noticia-ultima-hora-politica-directo-gobierno-aprobara-hoy-subida-pensiones-siguen-negociaciones-pp-vox-20261215083011.html",
+     "vremya": "2026-12-15T07:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "Muere un estudiante español en una avalancha de nieve en Bulgaria - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-15T07:40Z",
+   "poslednee": "2026-12-15T07:40Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXVDSWRPSmVuLVFPa2xzcU1SUE1UUS0yT1lHdHpMVEFzcHFiTmhGdTlLbGZpY2VFdnFLSHlpekRwM1I0ZGc1OG16OG5YOTgtTGtPMklrNFNhNXhQSlFjRERuMWNnYnB2ME83UkROdGZXYjdsSkFyNjhVZ3NZM0xkZ3BxTWUzQ1dkODlJdw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Muere un estudiante español en una avalancha de nieve en Bulgaria - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXVDSWRPSmVuLVFPa2xzcU1SUE1UUS0yT1lHdHpMVEFzcHFiTmhGdTlLbGZpY2VFdnFLSHlpekRwM1I0ZGc1OG16OG5YOTgtTGtPMklrNFNhNXhQSlFjRERuMWNnYnB2ME83UkROdGZXYjdsSkFyNjhVZ3NZM0xkZ3BxTWUzQ1dkODlJdw?oc=5",
+     "vremya": "2026-12-15T07:40Z"
+    }
+   ]
+  },
   {
    "tema": "El Congreso de Derecho de la Discapacidad reivindica la Convención de la ONU 20 años después: \"Es lo mejor que nos ha pasado\"",
    "izdaniy": 1,
@@ -48,26 +96,6 @@
      "zagolovok": "Seis comunidades en aviso por nieblas o por frío, con mínimas de hasta 6 grados bajo cero - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Id3J3YVNkaWVycWNhR3BQcVlISHVCU09vemJWRnd3Yi02emQwVVZGZS1QU1o4QUFfYkhTVVg4TUxQVHQzOXBleXpZcTE2eWd4VGhJY2VadklYS2g0NHE1TmxRbkFnOVdoc3NqRW5PeTY0NDhQUHJocVN5ZDdYQQ?oc=5",
      "vremya": "2026-12-15T07:10Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno aprobará este martes la subida de las pensiones del 3,5 % para 2027 - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T06:20Z",
-   "poslednee": "2026-12-15T06:20Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEkzSWF2SWdNNFBxVzYzSmROSGpYUkxuM3ZSR3EzR3pjemgwWVVVMFJNU2htd2s2VDJCT0d4a0dzRmo5RUZ4MjkzSHVYNmpTVDRCRFR4R0ZoUXc5RlE4TmxZR0c5RGFuMVliLXdHVTNPU0J1QlFtbVJjNE96LW94VlRBcnpydTlCMjIyZEF5SmN3eXJqWWc?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno aprobará este martes la subida de las pensiones del 3,5 % para 2027 - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEkzSWF2SWdNNFBxVzYzSmROSGpYUkxuM3ZSR3EzR3pjemgwWVVVMFJNU2htd2s2VDJCT0d4a0dzRmo5RUZ4MjkzSHVYNmpTVDRCRFR4R0ZoUXc5RlE4TmxZR0c5RGFuMVliLXdHVTNPU0J1QlFtbVJjNE96LW94VlRBcnpydTlCMjIyZEF5SmN3eXJqWWc?oc=5",
-     "vremya": "2026-12-15T06:20Z"
     }
    ]
   },
