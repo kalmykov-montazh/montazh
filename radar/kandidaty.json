@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-15T08:52Z",
+ "obnovleno": "2026-12-15T09:12Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 18 свежих",
-  "RTVE: 5 подходящих из 53 свежих",
-  "El País: 2 подходящих из 11 свежих",
-  "El Mundo: 1 подходящих из 1 свежих",
-  "20minutos: 3 подходящих из 15 свежих",
-  "Europa Press: 3 подходящих из 7 свежих",
+  "EFE: 6 подходящих из 20 свежих",
+  "RTVE: 4 подходящих из 57 свежих",
+  "El País: 2 подходящих из 10 свежих",
+  "El Mundo: 1 подходящих из 3 свежих",
+  "20minutos: 5 подходящих из 18 свежих",
+  "Europa Press: 3 подходящих из 10 свежих",
   "Expansión: 2 подходящих из 2 свежих"
  ],
  "temy": [
@@ -127,6 +127,26 @@
    ]
   },
   {
+   "tema": "La Iglesia recaudó vía IRPF un 9,6 % más en 2025 que un año antes - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-15T09:08Z",
+   "poslednee": "2026-12-15T09:08Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE90WHdoN2h0NWQ0c3RIU0pxb0xGd1kyU1AtaXNwUzlmVzhucDRBdlhwYkdLS1VPdmZGTnNJLW15QjNnYWJHaDJXQVY1c2hKbVBYUWE5YkJzREt6TVhmbkdmVFQ3djV2WlVWSTdVQi04S19yMzdpSlBJQ3ZR?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La Iglesia recaudó vía IRPF un 9,6 % más en 2025 que un año antes - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90WHdoN2h0NWQ0c3RIU0pxb0xGd1kyU1AtaXNwUzlmVzhucDRBdlhwYkdLS1VPdmZGTnNJLW15QjNnYWJHaDJXQVY1c2hKbVBYUWE5YkJzREt6TVhmbkdmVFQ3djV2WlVWSTdVQi04S19yMzdpSlBJQ3ZR?oc=5",
+     "vremya": "2026-12-15T09:08Z"
+    }
+   ]
+  },
+  {
    "tema": "Castilla y León concede las ayudas al cine \"sin adoctrinamiento\" pese al recurso en el Tribunal Constitucional - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -143,6 +163,46 @@
      "zagolovok": "Castilla y León concede las ayudas al cine \"sin adoctrinamiento\" pese al recurso en el Tribunal Constitucional - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd0l2dXdxSE5GMTVoSGJGb3RfN25WX0xRVUJGSjdjV0U1STIwZDJRdkZaWTFqSGZaVWxlS3hMcVI3d2F3X2NNT0ZPNWRuWjZvcFItakxVY2xDNDdpYndURmxPQWRCdEwybldsOXRfZlZDekxxMEZXeTFsdUFoM1dDaVN0VGF0RFNTNlFEMUxtQQ?oc=5",
      "vremya": "2026-12-15T08:42Z"
+    }
+   ]
+  },
+  {
+   "tema": "Aumenta un 40% el número de personas extranjeras con autorización de residencia por estudios en España",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-15T08:39Z",
+   "poslednee": "2026-12-15T08:39Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/aumenta-un-40-numero-personas-extranjeras-con-autorizacion-residencia-por-estudios-espana-ultimo-ano_7073534_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Aumenta un 40% el número de personas extranjeras con autorización de residencia por estudios en España",
+     "ssylka": "https://www.20minutos.es/nacional/aumenta-un-40-numero-personas-extranjeras-con-autorizacion-residencia-por-estudios-espana-ultimo-ano_7073534_0.html",
+     "vremya": "2026-12-15T08:39Z"
+    }
+   ]
+  },
+  {
+   "tema": "Cuatro intoxicados y 22 vecinos rescatados en un incendio de una vivienda en la calle Alcalá de Madrid",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-15T08:38Z",
+   "poslednee": "2026-12-15T08:38Z",
+   "ssylki": [
+    "https://www.20minutos.es/madrid/cuatro-intoxicados-por-humo-22-vecinos-rescatados-un-incendio-una-vivienda-calle-alcala-madrid_7073531_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Cuatro intoxicados y 22 vecinos rescatados en un incendio de una vivienda en la calle Alcalá de Madrid",
+     "ssylka": "https://www.20minutos.es/madrid/cuatro-intoxicados-por-humo-22-vecinos-rescatados-un-incendio-una-vivienda-calle-alcala-madrid_7073531_0.html",
+     "vremya": "2026-12-15T08:38Z"
     }
    ]
   },
