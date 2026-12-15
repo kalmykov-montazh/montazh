@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-15T16:08Z",
+ "obnovleno": "2026-12-15T16:28Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 33 свежих",
-  "RTVE: 1 подходящих из 99 свежих",
-  "El País: 0 подходящих из 14 свежих",
-  "El Mundo: 3 подходящих из 11 свежих",
-  "20minutos: 1 подходящих из 19 свежих",
-  "Europa Press: 2 подходящих из 5 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "EFE: 5 подходящих из 32 свежих",
+  "RTVE: 2 подходящих из 99 свежих",
+  "El País: 0 подходящих из 15 свежих",
+  "El Mundo: 4 подходящих из 12 свежих",
+  "20minutos: 1 подходящих из 12 свежих",
+  "Europa Press: 2 подходящих из 4 свежих",
+  "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
   {
@@ -62,6 +62,70 @@
    ]
   },
   {
+   "tema": "Las pensiones subirán un 3,5 % en 2027 y las mínimas hasta un 14,2 % - EFE - Agencia de noticias",
+   "izdaniy": 3,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "Expansión"
+   ],
+   "pervoe": "2026-12-15T12:18Z",
+   "poslednee": "2026-12-15T14:19Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPakl5dlRoMWZTRk5TMS05eGxQVmxQMnZTdm03bjU0UFZSano1eTNDdHhhaHFxeUV0OHBURlYyRU5OZTkxZDNYalhPZTFvRHJtYzI0Ml9yRjFmb3hlbmY4R18zNlg4UmFDWFI3MTF2bzJBdzVnYWNKZmV3cFI3NnlwY25fYXVhZWE4VVgxVGhYNW42blgxdG9HRUp2UnZJT0lqZ1BydzcycnB0MTlJZUk3eW9nR1pRZw?oc=5",
+    "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
+    "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTUZCVVFDNGNVWnZNbGpWSlp1TVBlUkRGdGdid0VMUHVUWnhMbEJVRE85OVZHczBtYzFPQmIybDNzRE5meXFuanpVS0E0OXZ1YUFBdTR6Nm1yZjhoUVR1NFoxR05DdXBtdldZVnlyLWoxXzgta01QNmZyYlc4TmhlQmFOdkpJTm5yRDU3bkwwbmJuenc?oc=5",
+    "https://www.expansion.com/economia/2026/12/15/gobierno-congela-cuotas-autonomos-2027-pospone-subida-segundo-ano.html",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdGpCdVJvbmRCaEgzSk90TENzYlc1dGZJVnBPeHpIajdfcnF3cDBLN0tZUDFHWkZnTjZ6TWtFbXJLR0o0QjU4OUZEcWU5Skd1SVBpNGkwcDVvVGM1dHlUQVFiTGhpOEN6QjNWNXhmdkUxZG5XdjIzQzZxNTFETGpYWElLTENWMzhFdGw0VmthSk8yQ2RzbF80M3E3WEs4cXdpV1dKdC1jRXNDNXY1d253U2xhbnhvbDhVR1ZrdmQ3Q3Vvb0F2?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWNMbEJVYUxwaVdNY1Z4MEFDU0liM0hULXVvUjZxdkpiamMyVGItSXZnbEtHdWpGVnpxUEhBRXpCRkxjc2FjZGVheVVTZVo1cUVkSnBVTGtfMzNyUm45Y25yNTd5dW95V25tX1FTQ1pWVktCQXVmWnc3NURKbWhHTzhXdEpVSTRQN3kzeGxGZUpIUW00NDFuemcyS3lMZw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El Constitucional suspende las ayudas al cine en Castilla y León impugnadas por el Gobierno central - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPakl5dlRoMWZTRk5TMS05eGxQVmxQMnZTdm03bjU0UFZSano1eTNDdHhhaHFxeUV0OHBURlYyRU5OZTkxZDNYalhPZTFvRHJtYzI0Ml9yRjFmb3hlbmY4R18zNlg4UmFDWFI3MTF2bzJBdzVnYWNKZmV3cFI3NnlwY25fYXVhZWE4VVgxVGhYNW42blgxdG9HRUp2UnZJT0lqZ1BydzcycnB0MTlJZUk3eW9nR1pRZw?oc=5",
+     "vremya": "2026-12-15T12:18Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Constitucional suspende las ayudas al cine en Castilla y León impugnadas por el Gobierno central por considerarlas \"censura\"",
+     "ssylka": "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
+     "vremya": "2026-12-15T12:41Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Constitucional suspende las ayudas al cine en Castilla y León para proyectos \"sin adoctrinamiento\" que ha impugnado el Gobierno",
+     "ssylka": "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
+     "vremya": "2026-12-15T12:41Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno prorroga las cuotas de los trabajadores autónomos para 2027 - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTUZCVVFDNGNVWnZNbGpWSlp1TVBlUkRGdGdid0VMUHVUWnhMbEJVRE85OVZHczBtYzFPQmIybDNzRE5meXFuanpVS0E0OXZ1YUFBdTR6Nm1yZjhoUVR1NFoxR05DdXBtdldZVnlyLWoxXzgta01QNmZyYlc4TmhlQmFOdkpJTm5yRDU3bkwwbmJuenc?oc=5",
+     "vremya": "2026-12-15T13:12Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "El Gobierno congela las cuotas de autónomos para 2027: pospone la subida por segundo año",
+     "ssylka": "https://www.expansion.com/economia/2026/12/15/gobierno-congela-cuotas-autonomos-2027-pospone-subida-segundo-ano.html",
+     "vremya": "2026-12-15T13:15Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "ACNUR confía en que el nuevo Gobierno español respete el marco legal sobre los refugiados - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdGpCdVJvbmRCaEgzSk90TENzYlc1dGZJVnBPeHpIajdfcnF3cDBLN0tZUDFHWkZnTjZ6TWtFbXJLR0o0QjU4OUZEcWU5Skd1SVBpNGkwcDVvVGM1dHlUQVFiTGhpOEN6QjNWNXhmdkUxZG5XdjIzQzZxNTFETGpYWElLTENWMzhFdGw0VmthSk8yQ2RzbF80M3E3WEs4cXdpV1dKdC1jRXNDNXY1d253U2xhbnhvbDhVR1ZrdmQ3Q3Vvb0F2?oc=5",
+     "vremya": "2026-12-15T13:17Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Las pensiones subirán un 3,5 % en 2027 y las mínimas hasta un 14,2 % - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWNMbEJVYUxwaVdNY1Z4MEFDU0liM0hULXVvUjZxdkpiamMyVGItSXZnbEtHdWpGVnpxUEhBRXpCRkxjc2FjZGVheVVTZVo1cUVkSnBVTGtfMzNyUm45Y25yNTd5dW95V25tX1FTQ1pWVktCQXVmWnc3NURKbWhHTzhXdEpVSTRQN3kzeGxGZUpIUW00NDFuemcyS3lMZw?oc=5",
+     "vremya": "2026-12-15T14:19Z"
+    }
+   ]
+  },
+  {
    "tema": "El Constitucional suspende la ley del ‘concebido no nacido’ de Ayuso por el recurso del Gobierno",
    "izdaniy": 3,
    "izdaniya": [
@@ -105,62 +169,6 @@
    ]
   },
   {
-   "tema": "Las pensiones subirán un 3,5 % en 2027 y las mínimas hasta un 14,2 % - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T12:18Z",
-   "poslednee": "2026-12-15T14:19Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPakl5dlRoMWZTRk5TMS05eGxQVmxQMnZTdm03bjU0UFZSano1eTNDdHhhaHFxeUV0OHBURlYyRU5OZTkxZDNYalhPZTFvRHJtYzI0Ml9yRjFmb3hlbmY4R18zNlg4UmFDWFI3MTF2bzJBdzVnYWNKZmV3cFI3NnlwY25fYXVhZWE4VVgxVGhYNW42blgxdG9HRUp2UnZJT0lqZ1BydzcycnB0MTlJZUk3eW9nR1pRZw?oc=5",
-    "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
-    "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTUZCVVFDNGNVWnZNbGpWSlp1TVBlUkRGdGdid0VMUHVUWnhMbEJVRE85OVZHczBtYzFPQmIybDNzRE5meXFuanpVS0E0OXZ1YUFBdTR6Nm1yZjhoUVR1NFoxR05DdXBtdldZVnlyLWoxXzgta01QNmZyYlc4TmhlQmFOdkpJTm5yRDU3bkwwbmJuenc?oc=5",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdGpCdVJvbmRCaEgzSk90TENzYlc1dGZJVnBPeHpIajdfcnF3cDBLN0tZUDFHWkZnTjZ6TWtFbXJLR0o0QjU4OUZEcWU5Skd1SVBpNGkwcDVvVGM1dHlUQVFiTGhpOEN6QjNWNXhmdkUxZG5XdjIzQzZxNTFETGpYWElLTENWMzhFdGw0VmthSk8yQ2RzbF80M3E3WEs4cXdpV1dKdC1jRXNDNXY1d253U2xhbnhvbDhVR1ZrdmQ3Q3Vvb0F2?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWNMbEJVYUxwaVdNY1Z4MEFDU0liM0hULXVvUjZxdkpiamMyVGItSXZnbEtHdWpGVnpxUEhBRXpCRkxjc2FjZGVheVVTZVo1cUVkSnBVTGtfMzNyUm45Y25yNTd5dW95V25tX1FTQ1pWVktCQXVmWnc3NURKbWhHTzhXdEpVSTRQN3kzeGxGZUpIUW00NDFuemcyS3lMZw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El Constitucional suspende las ayudas al cine en Castilla y León impugnadas por el Gobierno central - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPakl5dlRoMWZTRk5TMS05eGxQVmxQMnZTdm03bjU0UFZSano1eTNDdHhhaHFxeUV0OHBURlYyRU5OZTkxZDNYalhPZTFvRHJtYzI0Ml9yRjFmb3hlbmY4R18zNlg4UmFDWFI3MTF2bzJBdzVnYWNKZmV3cFI3NnlwY25fYXVhZWE4VVgxVGhYNW42blgxdG9HRUp2UnZJT0lqZ1BydzcycnB0MTlJZUk3eW9nR1pRZw?oc=5",
-     "vremya": "2026-12-15T12:18Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Constitucional suspende las ayudas al cine en Castilla y León impugnadas por el Gobierno central por considerarlas \"censura\"",
-     "ssylka": "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
-     "vremya": "2026-12-15T12:41Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Constitucional suspende las ayudas al cine en Castilla y León para proyectos \"sin adoctrinamiento\" que ha impugnado el Gobierno",
-     "ssylka": "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
-     "vremya": "2026-12-15T12:41Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno prorroga las cuotas de los trabajadores autónomos para 2027 - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTUZCVVFDNGNVWnZNbGpWSlp1TVBlUkRGdGdid0VMUHVUWnhMbEJVRE85OVZHczBtYzFPQmIybDNzRE5meXFuanpVS0E0OXZ1YUFBdTR6Nm1yZjhoUVR1NFoxR05DdXBtdldZVnlyLWoxXzgta01QNmZyYlc4TmhlQmFOdkpJTm5yRDU3bkwwbmJuenc?oc=5",
-     "vremya": "2026-12-15T13:12Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "ACNUR confía en que el nuevo Gobierno español respete el marco legal sobre los refugiados - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdGpCdVJvbmRCaEgzSk90TENzYlc1dGZJVnBPeHpIajdfcnF3cDBLN0tZUDFHWkZnTjZ6TWtFbXJLR0o0QjU4OUZEcWU5Skd1SVBpNGkwcDVvVGM1dHlUQVFiTGhpOEN6QjNWNXhmdkUxZG5XdjIzQzZxNTFETGpYWElLTENWMzhFdGw0VmthSk8yQ2RzbF80M3E3WEs4cXdpV1dKdC1jRXNDNXY1d253U2xhbnhvbDhVR1ZrdmQ3Q3Vvb0F2?oc=5",
-     "vremya": "2026-12-15T13:17Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Las pensiones subirán un 3,5 % en 2027 y las mínimas hasta un 14,2 % - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWNMbEJVYUxwaVdNY1Z4MEFDU0liM0hULXVvUjZxdkpiamMyVGItSXZnbEtHdWpGVnpxUEhBRXpCRkxjc2FjZGVheVVTZVo1cUVkSnBVTGtfMzNyUm45Y25yNTd5dW95V25tX1FTQ1pWVktCQXVmWnc3NURKbWhHTzhXdEpVSTRQN3kzeGxGZUpIUW00NDFuemcyS3lMZw?oc=5",
-     "vremya": "2026-12-15T14:19Z"
-    }
-   ]
-  },
-  {
    "tema": "El primer Gobierno de AfD exhibe su hoja de ruta: aulas divididas, una oficina de remigración y deportaciones",
    "izdaniy": 2,
    "izdaniya": [
@@ -185,41 +193,6 @@
      "zagolovok": "El primer Gobierno de AfD exhibe su hoja de ruta: aulas divididas, una oficina de remigración y deportaciones",
      "ssylka": "https://www.20minutos.es/internacional/primer-gobierno-afd-alemania-exhibe-su-hoja-ruta-oficina-remigracion-deportaciones-aulas-divididas_7073774_0.html",
      "vremya": "2026-12-15T13:59Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno congela las cuotas de autónomos para 2027: pospone la subida por segundo año",
-   "izdaniy": 2,
-   "izdaniya": [
-    "Expansión",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-15T10:16Z",
-   "poslednee": "2026-12-15T13:15Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hZm5QNkNvanFxZVVMUTNaeEwwb0hGZERzWEVqMlIyai1rUlFjRG1tdUJlRjV2VmpIMEIyOFNDZWZERjVnY2huMjBvX0FRQkZDR0Q1SXVwZHRaeXJ5REJwN0JvbFVfaHRnUXdTekY2akpENldaRE5fMW5rMnB6Z0E?oc=5",
-    "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPa2tZT1ZIdXVzTHR3RldvSl91elB3U09VaExQVU94aS1ja3pPX2lVZmJuM0tTa3NCdFppTzg1d24xRzBKbGdxeEVFVGFqRU5Bdi0tZTZEenJlUkQ5LTdkS3lpS1VWU0RNcU9EZ0k2ZWU1NUtSWmlzT3U0c29wU0d4Zktobk1hdTBmcDd3Q3QtQ0NwbEFzQWhleGJDQU1BX29PTUFGSDFPWE4xSXAtdnFsRWNiMnVkalEtNjJJUHZnNFhlM2dOZlZrT2R1WHNMVmVIdncwakhMVkVZR0xwWGgwNUZxNlNONW1fSlZUdUdnVTNXdnhRUm1MLWdETjhRbHZxeVpLWG1Yam9oRWNLemFObG1iTFdWMlpjOTA0RER2REpNX2NTVFEweXpqdjN2T2pGdjQtMzFXTmg?oc=5",
-    "https://www.expansion.com/economia/2026/12/15/gobierno-congela-cuotas-autonomos-2027-pospone-subida-segundo-ano.html"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno aprueba hoy la subida de las pensiones para 2027 - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hZm5QNkNvanFxZVVMUTNaeEwwb0hGZERzWEVqMlIyai1rUlFjRG1tdUJlRjV2VmpIMEIyOFNDZWZERjVnY2huMjBvX0FRQkZDR0Q1SXVwZHRaeXJ5REJwN0JvbFVfaHRnUXdTekY2akpENldaRE5fMW5rMnB6Z0E?oc=5",
-     "vremya": "2026-12-15T10:16Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Consejo de Ministros aprueba la subida del 3,5% en las pensiones - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPa2tZT1ZIdXVzTHR3RldvSl91elB3U09VaExQVU94aS1ja3pPX2lVZmJuM0tTa3NCdFppTzg1d24xRzBKbGdxeEVFVGFqRU5Bdi0tZTZEenJlUkQ5LTdkS3lpS1VWU0RNcU9EZ0k2ZWU1NUtSWmlzT3U0c29wU0d4Zktobk1hdTBmcDd3Q3QtQ0NwbEFzQWhleGJDQU1BX29PTUFGSDFPWE4xSXAtdnFsRWNiMnVkalEtNjJJUHZnNFhlM2dOZlZrT2R1WHNMVmVIdncwakhMVkVZR0xwWGgwNUZxNlNONW1fSlZUdUdnVTNXdnhRUm1MLWdETjhRbHZxeVpLWG1Yam9oRWNLemFObG1iTFdWMlpjOTA0RER2REpNX2NTVFEweXpqdjN2T2pGdjQtMzFXTmg?oc=5",
-     "vremya": "2026-12-15T12:32Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "El Gobierno congela las cuotas de autónomos para 2027: pospone la subida por segundo año",
-     "ssylka": "https://www.expansion.com/economia/2026/12/15/gobierno-congela-cuotas-autonomos-2027-pospone-subida-segundo-ano.html",
-     "vremya": "2026-12-15T13:15Z"
     }
    ]
   },
@@ -276,6 +249,26 @@
      "zagolovok": "Moncloa sigue defendiendo la inocencia del ex fiscal general y mantiene la puerta abierta a su indulto: \"Queda un próximo Consejo de Ministros\"",
      "ssylka": "https://www.elmundo.es/espana/2026/12/15/6b21309ce9cf4a1a7a8b459b.html",
      "vremya": "2026-12-15T12:24Z"
+    }
+   ]
+  },
+  {
+   "tema": "Antiviolencia propone una multa con 150.000€ al Betis - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-15T16:18Z",
+   "poslednee": "2026-12-15T16:18Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxON29ONGZvT0VkYm5XSVNhdXZOSXJZVlQwRUs0cW9rcmMweGhzRXF4djFRZXF2SE42c3B2azBsYjlsLW1fZlduS0VzSTZtWlB2emxUWmRCYVA3MmxkOWFNbUdseXBxc2xNNnpqNlduMW1yU05wSG8wU3lUMUNnNC1LeU9nODI2VTlUSU10UHNR?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Antiviolencia propone una multa con 150.000€ al Betis - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON29ONGZvT0VkYm5XSVNhdXZOSXJZVlQwRUs0cW9rcmMweGhzRXF4djFRZXF2SE42c3B2azBsYjlsLW1fZlduS0VzSTZtWlB2emxUWmRCYVA3MmxkOWFNbUdseXBxc2xNNnpqNlduMW1yU05wSG8wU3lUMUNnNC1LeU9nODI2VTlUSU10UHNR?oc=5",
+     "vremya": "2026-12-15T16:18Z"
     }
    ]
   },
@@ -351,6 +344,33 @@
      "zagolovok": "Coursera presenta AI Series: 12 planes de aprendizaje curados por expertos para ayudar a los profesionales a aplicar la IA en su campo - EFE Comunica",
      "ssylka": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOY1U4VG91TjRGR2w1aDk1NzBsVlpVeHY4ZndZQXcwM0NRdk1jWC1oQ1RrZ1lmZlJrZWxoSnYtN3pmUWlXR1ROZ0k0VlJTVGs1Uk1hZEZuMlU4TnN5ak1RVC1xM1BKRWgyVVYwcWFLWUMza2VuUW9ZVFpST2FDcGZvWURwNm5iODZadUQwRzdBV2FBam9icmswQ0NnSXc3VWFvNW81VG51Wm1VdFNfUGlyQTNrekNOWW1UY1lGRHNyR0xpTUQyT0pQbm9PdnBCVlh0cjk4Z2VVdWNzc2NyOWVJeEpoRkxqdElhanhyTWRNR0U4RWhC?oc=5",
      "vremya": "2026-12-15T15:49Z"
+    }
+   ]
+  },
+  {
+   "tema": "Pensionistas calculan su subida: 77 euros más al mes con el 3,5% - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-15T12:32Z",
+   "poslednee": "2026-12-15T15:44Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPa2tZT1ZIdXVzTHR3RldvSl91elB3U09VaExQVU94aS1ja3pPX2lVZmJuM0tTa3NCdFppTzg1d24xRzBKbGdxeEVFVGFqRU5Bdi0tZTZEenJlUkQ5LTdkS3lpS1VWU0RNcU9EZ0k2ZWU1NUtSWmlzT3U0c29wU0d4Zktobk1hdTBmcDd3Q3QtQ0NwbEFzQWhleGJDQU1BX29PTUFGSDFPWE4xSXAtdnFsRWNiMnVkalEtNjJJUHZnNFhlM2dOZlZrT2R1WHNMVmVIdncwakhMVkVZR0xwWGgwNUZxNlNONW1fSlZUdUdnVTNXdnhRUm1MLWdETjhRbHZxeVpLWG1Yam9oRWNLemFObG1iTFdWMlpjOTA0RER2REpNX2NTVFEweXpqdjN2T2pGdjQtMzFXTmg?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnNoNFduenJOdk8wTkNQVkQ0WVEwcFhVRzVfTjY2VjZ2MzBEMi00YndNOEFwcTIwVE1ZbWtxbWFjejdfZVRvcVYxMmFPUFBISFBRUjliV2FRRnEzMDE2N08yRmIta3pkei03d1VVNFBaZ0ZqXzdMSXktTHN6WlNneW1hZ1doekVt?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Consejo de Ministros aprueba la subida del 3,5% en las pensiones - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPa2tZT1ZIdXVzTHR3RldvSl91elB3U09VaExQVU94aS1ja3pPX2lVZmJuM0tTa3NCdFppTzg1d24xRzBKbGdxeEVFVGFqRU5Bdi0tZTZEenJlUkQ5LTdkS3lpS1VWU0RNcU9EZ0k2ZWU1NUtSWmlzT3U0c29wU0d4Zktobk1hdTBmcDd3Q3QtQ0NwbEFzQWhleGJDQU1BX29PTUFGSDFPWE4xSXAtdnFsRWNiMnVkalEtNjJJUHZnNFhlM2dOZlZrT2R1WHNMVmVIdncwakhMVkVZR0xwWGgwNUZxNlNONW1fSlZUdUdnVTNXdnhRUm1MLWdETjhRbHZxeVpLWG1Yam9oRWNLemFObG1iTFdWMlpjOTA0RER2REpNX2NTVFEweXpqdjN2T2pGdjQtMzFXTmg?oc=5",
+     "vremya": "2026-12-15T12:32Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Pensionistas calculan su subida: 77 euros más al mes con el 3,5% - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnNoNFduenJOdk8wTkNQVkQ0WVEwcFhVRzVfTjY2VjZ2MzBEMi00YndNOEFwcTIwVE1ZbWtxbWFjejdfZVRvcVYxMmFPUFBISFBRUjliV2FRRnEzMDE2N08yRmIta3pkei03d1VVNFBaZ0ZqXzdMSXktTHN6WlNneW1hZ1doekVt?oc=5",
+     "vremya": "2026-12-15T15:44Z"
     }
    ]
   },
@@ -678,26 +698,6 @@
      "zagolovok": "Javi Polinario convierte una crisis de salud en un método para ayudar a empresarios saturados - EFE Comunica",
      "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaldUcGhrZG16UzdmNkRmWUt3aTBqTGlkQjh0UEF0d1g0UXBhaVRvNnV6S29haHFGV05PRmt6WVVLSjF3dUhrMUFTUmVTWkU4TkZORGplQVJHV3IzeWFPeTZfNjFCRzMyRUMyR09SblpmUjlfUjNTTWRmSVpoQ0xVTTBJVFdRNnZqUWZyaTRFa1RvY0RUXzhYMFExN2dhVk1ocnowYnBuM0M1eV9rVW5ac1ljeE5sY2ExR1lfbE8wNA?oc=5",
      "vremya": "2026-12-15T12:12Z"
-    }
-   ]
-  },
-  {
-   "tema": "El estudiante español muerto en una avalancha en Bulgaria quedó sepultado por dos metros de nieve: \"Cometieron un error\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-15T10:19Z",
-   "poslednee": "2026-12-15T10:19Z",
-   "ssylki": [
-    "https://www.20minutos.es/internacional/estudiante-espanol-muerto-una-avalancha-bulgaria-quedo-sepultado-por-dos-metros-nieve-cometieron-un-error_7073598_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El estudiante español muerto en una avalancha en Bulgaria quedó sepultado por dos metros de nieve: \"Cometieron un error\"",
-     "ssylka": "https://www.20minutos.es/internacional/estudiante-espanol-muerto-una-avalancha-bulgaria-quedo-sepultado-por-dos-metros-nieve-cometieron-un-error_7073598_0.html",
-     "vremya": "2026-12-15T10:19Z"
     }
    ]
   }
