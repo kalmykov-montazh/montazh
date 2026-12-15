@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-15T20:51Z",
+ "obnovleno": "2026-12-15T21:11Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 15 свежих",
-  "RTVE: 3 подходящих из 88 свежих",
+  "EFE: 3 подходящих из 21 свежих",
+  "RTVE: 2 подходящих из 93 свежих",
   "El País: 0 подходящих из 15 свежих",
-  "El Mundo: 0 подходящих из 6 свежих",
-  "20minutos: 3 подходящих из 18 свежих",
-  "Europa Press: 0 подходящих из 7 свежих",
+  "El Mundo: 1 подходящих из 10 свежих",
+  "20minutos: 2 подходящих из 11 свежих",
+  "Europa Press: 0 подходящих из 4 свежих",
   "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
@@ -92,6 +92,26 @@
      "zagolovok": "Renfe recupera los 22 servicios de trenes Avant diarios entre Madrid, Ciudad Real y Puertollano desde este jueves",
      "ssylka": "https://www.20minutos.es/nacional/renfe-recupera-los-22-servicios-trenes-avant-diarios-entre-madrid-ciudad-real-puertollano-desde-este-jueves_7073862_0.html",
      "vremya": "2026-12-15T16:18Z"
+    }
+   ]
+  },
+  {
+   "tema": "El brindis de la victoria entre Feijóo y Ayuso: \"Vas a ser el mejor presidente. Ayudarte será ayudar a España\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-15T20:58Z",
+   "poslednee": "2026-12-15T20:58Z",
+   "ssylki": [
+    "https://www.elmundo.es/madrid/2026/12/15/6b21a2e0fdddff30428b459f.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El brindis de la victoria entre Feijóo y Ayuso: \"Vas a ser el mejor presidente. Ayudarte será ayudar a España\"",
+     "ssylka": "https://www.elmundo.es/madrid/2026/12/15/6b21a2e0fdddff30428b459f.html",
+     "vremya": "2026-12-15T20:58Z"
     }
    ]
   },
@@ -581,53 +601,6 @@
      "zagolovok": "Coursera presenta AI Series: 12 planes de aprendizaje curados por expertos para ayudar a los profesionales a aplicar la IA en su campo - EFE Comunica",
      "ssylka": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOY1U4VG91TjRGR2w1aDk1NzBsVlpVeHY4ZndZQXcwM0NRdk1jWC1oQ1RrZ1lmZlJrZWxoSnYtN3pmUWlXR1ROZ0k0VlJTVGs1Uk1hZEZuMlU4TnN5ak1RVC1xM1BKRWgyVVYwcWFLWUMza2VuUW9ZVFpST2FDcGZvWURwNm5iODZadUQwRzdBV2FBam9icmswQ0NnSXc3VWFvNW81VG51Wm1VdFNfUGlyQTNrekNOWW1UY1lGRHNyR0xpTUQyT0pQbm9PdnBCVlh0cjk4Z2VVdWNzc2NyOWVJeEpoRkxqdElhanhyTWRNR0U4RWhC?oc=5",
      "vremya": "2026-12-15T15:49Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno exige explicaciones a Feijóo por una sentencia del 'caso Kitchen' \"de extraordinaria gravedad\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-15T15:02Z",
-   "poslednee": "2026-12-15T15:02Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-gobierno-exige-explicaciones-feijoo-sentencia-caso-kitchen-extraordinaria-gravedad-20261215160257.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno exige explicaciones a Feijóo por una sentencia del 'caso Kitchen' \"de extraordinaria gravedad\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-exige-explicaciones-feijoo-sentencia-caso-kitchen-extraordinaria-gravedad-20261215160257.html",
-     "vremya": "2026-12-15T15:02Z"
-    }
-   ]
-  },
-  {
-   "tema": "El aval joven de vivienda llegará hasta los 40 años y familias monoparentales - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T14:59Z",
-   "poslednee": "2026-12-15T15:00Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El aval joven de vivienda llegará hasta los 40 años y familias numerosas y monoparentales - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5",
-     "vremya": "2026-12-15T14:59Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El aval joven de vivienda llegará hasta los 40 años y familias monoparentales - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5",
-     "vremya": "2026-12-15T15:00Z"
     }
    ]
   }
