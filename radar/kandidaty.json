@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-15T16:48Z",
+ "obnovleno": "2026-12-15T17:08Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 29 свежих",
-  "RTVE: 2 подходящих из 99 свежих",
-  "El País: 0 подходящих из 17 свежих",
-  "El Mundo: 4 подходящих из 9 свежих",
-  "20minutos: 3 подходящих из 20 свежих",
-  "Europa Press: 2 подходящих из 4 свежих",
+  "EFE: 5 подходящих из 24 свежих",
+  "RTVE: 1 подходящих из 99 свежих",
+  "El País: 0 подходящих из 21 свежих",
+  "El Mundo: 4 подходящих из 7 свежих",
+  "20minutos: 4 подходящих из 18 свежих",
+  "Europa Press: 0 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
@@ -169,6 +169,34 @@
    ]
   },
   {
+   "tema": "Antiviolencia propone el cierre de La Cartuja un mes y una dura multa económica al Betis de 150.000 euros",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "EFE"
+   ],
+   "pervoe": "2026-12-15T16:18Z",
+   "poslednee": "2026-12-15T16:53Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxON29ONGZvT0VkYm5XSVNhdXZOSXJZVlQwRUs0cW9rcmMweGhzRXF4djFRZXF2SE42c3B2azBsYjlsLW1fZlduS0VzSTZtWlB2emxUWmRCYVA3MmxkOWFNbUdseXBxc2xNNnpqNlduMW1yU05wSG8wU3lUMUNnNC1LeU9nODI2VTlUSU10UHNR?oc=5",
+    "https://www.20minutos.es/deportes/futbol/antiviolencia-propone-cierre-cartuja-por-un-mes-una-dura-multa-economica-betis-150-000-euros_7073890_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Antiviolencia propone una multa con 150.000€ al Betis - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON29ONGZvT0VkYm5XSVNhdXZOSXJZVlQwRUs0cW9rcmMweGhzRXF4djFRZXF2SE42c3B2azBsYjlsLW1fZlduS0VzSTZtWlB2emxUWmRCYVA3MmxkOWFNbUdseXBxc2xNNnpqNlduMW1yU05wSG8wU3lUMUNnNC1LeU9nODI2VTlUSU10UHNR?oc=5",
+     "vremya": "2026-12-15T16:18Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Antiviolencia propone el cierre de La Cartuja un mes y una dura multa económica al Betis de 150.000 euros",
+     "ssylka": "https://www.20minutos.es/deportes/futbol/antiviolencia-propone-cierre-cartuja-por-un-mes-una-dura-multa-economica-betis-150-000-euros_7073890_0.html",
+     "vremya": "2026-12-15T16:53Z"
+    }
+   ]
+  },
+  {
    "tema": "Renfe recupera los 22 servicios de trenes Avant diarios entre Madrid, Ciudad Real y Puertollano desde este jueves",
    "izdaniy": 2,
    "izdaniya": [
@@ -297,26 +325,6 @@
      "zagolovok": "Eiffage, constructora de 'Madring', mira hacia el mantenimiento ferroviario a la espera de tener los permisos para licitar con Adif",
      "ssylka": "https://www.20minutos.es/nacional/eiffage-constructora-madring-mira-hacia-mantenimiento-ferroviario-espera-tener-los-permisos-para-licitar-con-adif_7073801_0.html",
      "vremya": "2026-12-15T16:20Z"
-    }
-   ]
-  },
-  {
-   "tema": "Antiviolencia propone una multa con 150.000€ al Betis - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T16:18Z",
-   "poslednee": "2026-12-15T16:18Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxON29ONGZvT0VkYm5XSVNhdXZOSXJZVlQwRUs0cW9rcmMweGhzRXF4djFRZXF2SE42c3B2azBsYjlsLW1fZlduS0VzSTZtWlB2emxUWmRCYVA3MmxkOWFNbUdseXBxc2xNNnpqNlduMW1yU05wSG8wU3lUMUNnNC1LeU9nODI2VTlUSU10UHNR?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Antiviolencia propone una multa con 150.000€ al Betis - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON29ONGZvT0VkYm5XSVNhdXZOSXJZVlQwRUs0cW9rcmMweGhzRXF4djFRZXF2SE42c3B2azBsYjlsLW1fZlduS0VzSTZtWlB2emxUWmRCYVA3MmxkOWFNbUdseXBxc2xNNnpqNlduMW1yU05wSG8wU3lUMUNnNC1LeU9nODI2VTlUSU10UHNR?oc=5",
-     "vremya": "2026-12-15T16:18Z"
     }
    ]
   },
