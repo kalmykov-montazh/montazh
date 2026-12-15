@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-15T16:28Z",
+ "obnovleno": "2026-12-15T16:48Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 32 свежих",
+  "EFE: 5 подходящих из 29 свежих",
   "RTVE: 2 подходящих из 99 свежих",
-  "El País: 0 подходящих из 15 свежих",
-  "El Mundo: 4 подходящих из 12 свежих",
-  "20minutos: 1 подходящих из 12 свежих",
+  "El País: 0 подходящих из 17 свежих",
+  "El Mundo: 4 подходящих из 9 свежих",
+  "20minutos: 3 подходящих из 20 свежих",
   "Europa Press: 2 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 2 свежих"
  ],
@@ -169,6 +169,34 @@
    ]
   },
   {
+   "tema": "Renfe recupera los 22 servicios de trenes Avant diarios entre Madrid, Ciudad Real y Puertollano desde este jueves",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "EFE"
+   ],
+   "pervoe": "2026-12-15T15:39Z",
+   "poslednee": "2026-12-15T16:18Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMWE0Z2RHWUQ5SnkxSUFiMmdvNEhLemxpMWh4Rl9mV0g2ZzA2bFp6dVZya1gxazFZdnExSnNobVMxeXdma3BONGozWTB4NjFUYXU4TFFMUFdqTVYxOXZoQ0k1bWtxLUFiLUx4RFBpckFIbzlveXBFWHU5YUtEOVZtbHo2bEk?oc=5",
+    "https://www.20minutos.es/nacional/renfe-recupera-los-22-servicios-trenes-avant-diarios-entre-madrid-ciudad-real-puertollano-desde-este-jueves_7073862_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Renfe reanuda este jueves sus servicios Avant entre Madrid, Ciudad Real y Puertollano - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMWE0Z2RHWUQ5SnkxSUFiMmdvNEhLemxpMWh4Rl9mV0g2ZzA2bFp6dVZya1gxazFZdnExSnNobVMxeXdma3BONGozWTB4NjFUYXU4TFFMUFdqTVYxOXZoQ0k1bWtxLUFiLUx4RFBpckFIbzlveXBFWHU5YUtEOVZtbHo2bEk?oc=5",
+     "vremya": "2026-12-15T15:39Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Renfe recupera los 22 servicios de trenes Avant diarios entre Madrid, Ciudad Real y Puertollano desde este jueves",
+     "ssylka": "https://www.20minutos.es/nacional/renfe-recupera-los-22-servicios-trenes-avant-diarios-entre-madrid-ciudad-real-puertollano-desde-este-jueves_7073862_0.html",
+     "vremya": "2026-12-15T16:18Z"
+    }
+   ]
+  },
+  {
    "tema": "El primer Gobierno de AfD exhibe su hoja de ruta: aulas divididas, una oficina de remigración y deportaciones",
    "izdaniy": 2,
    "izdaniya": [
@@ -249,6 +277,26 @@
      "zagolovok": "Moncloa sigue defendiendo la inocencia del ex fiscal general y mantiene la puerta abierta a su indulto: \"Queda un próximo Consejo de Ministros\"",
      "ssylka": "https://www.elmundo.es/espana/2026/12/15/6b21309ce9cf4a1a7a8b459b.html",
      "vremya": "2026-12-15T12:24Z"
+    }
+   ]
+  },
+  {
+   "tema": "Eiffage, constructora de 'Madring', mira hacia el mantenimiento ferroviario a la espera de tener los permisos para licitar con Adif",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-15T16:20Z",
+   "poslednee": "2026-12-15T16:20Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/eiffage-constructora-madring-mira-hacia-mantenimiento-ferroviario-espera-tener-los-permisos-para-licitar-con-adif_7073801_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Eiffage, constructora de 'Madring', mira hacia el mantenimiento ferroviario a la espera de tener los permisos para licitar con Adif",
+     "ssylka": "https://www.20minutos.es/nacional/eiffage-constructora-madring-mira-hacia-mantenimiento-ferroviario-espera-tener-los-permisos-para-licitar-con-adif_7073801_0.html",
+     "vremya": "2026-12-15T16:20Z"
     }
    ]
   },
@@ -371,26 +419,6 @@
      "zagolovok": "Pensionistas calculan su subida: 77 euros más al mes con el 3,5% - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnNoNFduenJOdk8wTkNQVkQ0WVEwcFhVRzVfTjY2VjZ2MzBEMi00YndNOEFwcTIwVE1ZbWtxbWFjejdfZVRvcVYxMmFPUFBISFBRUjliV2FRRnEzMDE2N08yRmIta3pkei03d1VVNFBaZ0ZqXzdMSXktTHN6WlNneW1hZ1doekVt?oc=5",
      "vremya": "2026-12-15T15:44Z"
-    }
-   ]
-  },
-  {
-   "tema": "Renfe reanuda este jueves sus servicios Avant entre Madrid, Ciudad Real y Puertollano - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T15:39Z",
-   "poslednee": "2026-12-15T15:39Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMWE0Z2RHWUQ5SnkxSUFiMmdvNEhLemxpMWh4Rl9mV0g2ZzA2bFp6dVZya1gxazFZdnExSnNobVMxeXdma3BONGozWTB4NjFUYXU4TFFMUFdqTVYxOXZoQ0k1bWtxLUFiLUx4RFBpckFIbzlveXBFWHU5YUtEOVZtbHo2bEk?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Renfe reanuda este jueves sus servicios Avant entre Madrid, Ciudad Real y Puertollano - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMWE0Z2RHWUQ5SnkxSUFiMmdvNEhLemxpMWh4Rl9mV0g2ZzA2bFp6dVZya1gxazFZdnExSnNobVMxeXdma3BONGozWTB4NjFUYXU4TFFMUFdqTVYxOXZoQ0k1bWtxLUFiLUx4RFBpckFIbzlveXBFWHU5YUtEOVZtbHo2bEk?oc=5",
-     "vremya": "2026-12-15T15:39Z"
     }
    ]
   },
