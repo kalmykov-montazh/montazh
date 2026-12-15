@@ -1,16 +1,67 @@
 {
- "obnovleno": "2026-12-15T09:13Z",
+ "obnovleno": "2026-12-15T10:57Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 20 свежих",
-  "RTVE: 3 подходящих из 48 свежих",
-  "El País: 2 подходящих из 10 свежих",
-  "El Mundo: 1 подходящих из 3 свежих",
-  "20minutos: 5 подходящих из 18 свежих",
-  "Europa Press: 3 подходящих из 10 свежих",
-  "Expansión: 2 подходящих из 2 свежих"
+  "EFE: 3 подходящих из 21 свежих",
+  "RTVE: 8 подходящих из 99 свежих",
+  "El País: 3 подходящих из 15 свежих",
+  "El Mundo: 0 подходящих из 13 свежих",
+  "20minutos: 5 подходящих из 34 свежих",
+  "Europa Press: 0 подходящих из 8 свежих",
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "El Gobierno aprueba hoy la subida de las pensiones para 2027 - RTVE Stories",
+   "izdaniy": 4,
+   "izdaniya": [
+    "EFE",
+    "Europa Press",
+    "Expansión",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-15T06:20Z",
+   "poslednee": "2026-12-15T10:16Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEkzSWF2SWdNNFBxVzYzSmROSGpYUkxuM3ZSR3EzR3pjemgwWVVVMFJNU2htd2s2VDJCT0d4a0dzRmo5RUZ4MjkzSHVYNmpTVDRCRFR4R0ZoUXc5RlE4TmxZR0c5RGFuMVliLXdHVTNPU0J1QlFtbVJjNE96LW94VlRBcnpydTlCMjIyZEF5SmN3eXJqWWc?oc=5",
+    "https://www.europapress.es/nacional/noticia-ultima-hora-politica-directo-gobierno-aprobara-hoy-subida-pensiones-siguen-negociaciones-pp-vox-20261215083011.html",
+    "https://www.expansion.com/economia/2026/12/15/confirmada-subida-pensiones-3-5-2027-jubilados-cobraran-850-euros.html",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWNMbEJVYUxwaVdNY1Z4MEFDU0liM0hULXVvUjZxdkpiamMyVGItSXZnbEtHdWpGVnpxUEhBRXpCRkxjc2FjZGVheVVTZVo1cUVkSnBVTGtfMzNyUm45Y25yNTd5dW95V25tX1FTQ1pWVktCQXVmWnc3NURKbWhHTzhXdEpVSTRQN3kzeGxGZUpIUW00NDFuemcyS3lMZw?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hZm5QNkNvanFxZVVMUTNaeEwwb0hGZERzWEVqMlIyai1rUlFjRG1tdUJlRjV2VmpIMEIyOFNDZWZERjVnY2huMjBvX0FRQkZDR0Q1SXVwZHRaeXJ5REJwN0JvbFVfaHRnUXdTekY2akpENldaRE5fMW5rMnB6Z0E?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno aprobará este martes la subida de las pensiones del 3,5 % para 2027 - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEkzSWF2SWdNNFBxVzYzSmROSGpYUkxuM3ZSR3EzR3pjemgwWVVVMFJNU2htd2s2VDJCT0d4a0dzRmo5RUZ4MjkzSHVYNmpTVDRCRFR4R0ZoUXc5RlE4TmxZR0c5RGFuMVliLXdHVTNPU0J1QlFtbVJjNE96LW94VlRBcnpydTlCMjIyZEF5SmN3eXJqWWc?oc=5",
+     "vremya": "2026-12-15T06:20Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Última hora política, en directo: el Gobierno aprobará hoy la subida de las pensiones y siguen las negociaciones PP-Vox",
+     "ssylka": "https://www.europapress.es/nacional/noticia-ultima-hora-politica-directo-gobierno-aprobara-hoy-subida-pensiones-siguen-negociaciones-pp-vox-20261215083011.html",
+     "vremya": "2026-12-15T07:30Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "Confirmada la subida de pensiones del 3,5% en 2027: los jubilados cobrarán 850 euros más",
+     "ssylka": "https://www.expansion.com/economia/2026/12/15/confirmada-subida-pensiones-3-5-2027-jubilados-cobraran-850-euros.html",
+     "vremya": "2026-12-15T08:01Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno aprueba la subida del 3,5 % de las pensiones con el dato definitivo del IPC - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWNMbEJVYUxwaVdNY1Z4MEFDU0liM0hULXVvUjZxdkpiamMyVGItSXZnbEtHdWpGVnpxUEhBRXpCRkxjc2FjZGVheVVTZVo1cUVkSnBVTGtfMzNyUm45Y25yNTd5dW95V25tX1FTQ1pWVktCQXVmWnc3NURKbWhHTzhXdEpVSTRQN3kzeGxGZUpIUW00NDFuemcyS3lMZw?oc=5",
+     "vremya": "2026-12-15T09:40Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno aprueba hoy la subida de las pensiones para 2027 - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hZm5QNkNvanFxZVVMUTNaeEwwb0hGZERzWEVqMlIyai1rUlFjRG1tdUJlRjV2VmpIMEIyOFNDZWZERjVnY2huMjBvX0FRQkZDR0Q1SXVwZHRaeXJ5REJwN0JvbFVfaHRnUXdTekY2akpENldaRE5fMW5rMnB6Z0E?oc=5",
+     "vremya": "2026-12-15T10:16Z"
+    }
+   ]
+  },
   {
    "tema": "La inflación moderó su subida en noviembre hasta el 4% gracias a la tregua que dieron los combustibles - RTVE.es",
    "izdaniy": 4,
@@ -56,38 +107,58 @@
    ]
   },
   {
-   "tema": "Confirmada la subida de pensiones del 3,5% en 2027: los jubilados cobrarán 850 euros más",
-   "izdaniy": 3,
+   "tema": "El estudiante español muerto en una avalancha en Bulgaria quedó sepultado por dos metros de nieve: \"Cometieron un error\"",
+   "izdaniy": 2,
    "izdaniya": [
-    "EFE",
-    "Europa Press",
-    "Expansión"
+    "20minutos",
+    "EFE"
    ],
-   "pervoe": "2026-12-15T06:20Z",
-   "poslednee": "2026-12-15T08:01Z",
+   "pervoe": "2026-12-15T07:40Z",
+   "poslednee": "2026-12-15T10:19Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEkzSWF2SWdNNFBxVzYzSmROSGpYUkxuM3ZSR3EzR3pjemgwWVVVMFJNU2htd2s2VDJCT0d4a0dzRmo5RUZ4MjkzSHVYNmpTVDRCRFR4R0ZoUXc5RlE4TmxZR0c5RGFuMVliLXdHVTNPU0J1QlFtbVJjNE96LW94VlRBcnpydTlCMjIyZEF5SmN3eXJqWWc?oc=5",
-    "https://www.europapress.es/nacional/noticia-ultima-hora-politica-directo-gobierno-aprobara-hoy-subida-pensiones-siguen-negociaciones-pp-vox-20261215083011.html",
-    "https://www.expansion.com/economia/2026/12/15/confirmada-subida-pensiones-3-5-2027-jubilados-cobraran-850-euros.html"
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXVDSWRPSmVuLVFPa2xzcU1SUE1UUS0yT1lHdHpMVEFzcHFiTmhGdTlLbGZpY2VFdnFLSHlpekRwM1I0ZGc1OG16OG5YOTgtTGtPMklrNFNhNXhQSlFjRERuMWNnYnB2ME83UkROdGZXYjdsSkFyNjhVZ3NZM0xkZ3BxTWUzQ1dkODlJdw?oc=5",
+    "https://www.20minutos.es/internacional/estudiante-espanol-muerto-una-avalancha-bulgaria-quedo-sepultado-por-dos-metros-nieve-cometieron-un-error_7073598_0.html"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "El Gobierno aprobará este martes la subida de las pensiones del 3,5 % para 2027 - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEkzSWF2SWdNNFBxVzYzSmROSGpYUkxuM3ZSR3EzR3pjemgwWVVVMFJNU2htd2s2VDJCT0d4a0dzRmo5RUZ4MjkzSHVYNmpTVDRCRFR4R0ZoUXc5RlE4TmxZR0c5RGFuMVliLXdHVTNPU0J1QlFtbVJjNE96LW94VlRBcnpydTlCMjIyZEF5SmN3eXJqWWc?oc=5",
-     "vremya": "2026-12-15T06:20Z"
+     "zagolovok": "Muere un estudiante español en una avalancha de nieve en Bulgaria - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXVDSWRPSmVuLVFPa2xzcU1SUE1UUS0yT1lHdHpMVEFzcHFiTmhGdTlLbGZpY2VFdnFLSHlpekRwM1I0ZGc1OG16OG5YOTgtTGtPMklrNFNhNXhQSlFjRERuMWNnYnB2ME83UkROdGZXYjdsSkFyNjhVZ3NZM0xkZ3BxTWUzQ1dkODlJdw?oc=5",
+     "vremya": "2026-12-15T07:40Z"
     },
     {
-     "izd": "Europa Press",
-     "zagolovok": "Última hora política, en directo: el Gobierno aprobará hoy la subida de las pensiones y siguen las negociaciones PP-Vox",
-     "ssylka": "https://www.europapress.es/nacional/noticia-ultima-hora-politica-directo-gobierno-aprobara-hoy-subida-pensiones-siguen-negociaciones-pp-vox-20261215083011.html",
-     "vremya": "2026-12-15T07:30Z"
+     "izd": "20minutos",
+     "zagolovok": "El estudiante español muerto en una avalancha en Bulgaria quedó sepultado por dos metros de nieve: \"Cometieron un error\"",
+     "ssylka": "https://www.20minutos.es/internacional/estudiante-espanol-muerto-una-avalancha-bulgaria-quedo-sepultado-por-dos-metros-nieve-cometieron-un-error_7073598_0.html",
+     "vremya": "2026-12-15T10:19Z"
+    }
+   ]
+  },
+  {
+   "tema": "Multan al protagonista de 'Lupin' por insultar a un agente ferroviario en una discusión por su perro",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "El País"
+   ],
+   "pervoe": "2026-12-15T09:08Z",
+   "poslednee": "2026-12-15T10:04Z",
+   "ssylki": [
+    "https://elpais.com/gente/2026-12-15/multan-con-1000-euros-al-actor-omar-sy-por-insultar-a-un-agente-ferroviario-tras-una-discusion-por-el-bozal-de-su-perro.html",
+    "https://www.20minutos.es/gente/multan-omar-sy-protagonista-lupin-por-insultar-un-agente-ferroviario-una-discusion-por-su-perro_7073593_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Multan con 1.000 euros al actor Omar Sy por insultar a un agente ferroviario tras una discusión por el bozal de su perro",
+     "ssylka": "https://elpais.com/gente/2026-12-15/multan-con-1000-euros-al-actor-omar-sy-por-insultar-a-un-agente-ferroviario-tras-una-discusion-por-el-bozal-de-su-perro.html",
+     "vremya": "2026-12-15T09:08Z"
     },
     {
-     "izd": "Expansión",
-     "zagolovok": "Confirmada la subida de pensiones del 3,5% en 2027: los jubilados cobrarán 850 euros más",
-     "ssylka": "https://www.expansion.com/economia/2026/12/15/confirmada-subida-pensiones-3-5-2027-jubilados-cobraran-850-euros.html",
-     "vremya": "2026-12-15T08:01Z"
+     "izd": "20minutos",
+     "zagolovok": "Multan al protagonista de 'Lupin' por insultar a un agente ferroviario en una discusión por su perro",
+     "ssylka": "https://www.20minutos.es/gente/multan-omar-sy-protagonista-lupin-por-insultar-un-agente-ferroviario-una-discusion-por-su-perro_7073593_0.html",
+     "vremya": "2026-12-15T10:04Z"
     }
    ]
   },
@@ -127,6 +198,188 @@
    ]
   },
   {
+   "tema": "El Gobierno de Ayuso endurece los requisitos para acceder a las ayudas por nacimiento o adopción múltiple",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-15T08:37Z",
+   "poslednee": "2026-12-15T09:59Z",
+   "ssylki": [
+    "https://elpais.com/espana/madrid/2026-12-15/el-gobierno-de-ayuso-endurece-requisitos-para-acceder-a-ayudas-por-nacimiento-o-adopcion-multiple.html",
+    "https://elpais.com/espana/madrid/2026-12-15/el-gobierno-de-ayuso-endurece-requisitos-para-acceder-a-ayudas-por-nacimiento-o-adopcion-multiple.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Gobierno de Ayuso endurece requisitos para acceder a ayudas por nacimiento o adopción múltiple",
+     "ssylka": "https://elpais.com/espana/madrid/2026-12-15/el-gobierno-de-ayuso-endurece-requisitos-para-acceder-a-ayudas-por-nacimiento-o-adopcion-multiple.html",
+     "vremya": "2026-12-15T08:37Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El Gobierno de Ayuso endurece los requisitos para acceder a las ayudas por nacimiento o adopción múltiple",
+     "ssylka": "https://elpais.com/espana/madrid/2026-12-15/el-gobierno-de-ayuso-endurece-requisitos-para-acceder-a-ayudas-por-nacimiento-o-adopcion-multiple.html",
+     "vremya": "2026-12-15T09:59Z"
+    }
+   ]
+  },
+  {
+   "tema": "El PP europeo pide a Feijóo que forme un gobierno proeuropeo, pro Ucrania y pro Estado de derecho",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-15T09:47Z",
+   "poslednee": "2026-12-15T09:47Z",
+   "ssylki": [
+    "https://www.20minutos.es/internacional/pp-europeo-pide-feijoo-que-forme-un-gobierno-proeuropeo-pro-ucrania-pro-estado-derecho_7073585_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El PP europeo pide a Feijóo que forme un gobierno proeuropeo, pro Ucrania y pro Estado de derecho",
+     "ssylka": "https://www.20minutos.es/internacional/pp-europeo-pide-feijoo-que-forme-un-gobierno-proeuropeo-pro-ucrania-pro-estado-derecho_7073585_0.html",
+     "vremya": "2026-12-15T09:47Z"
+    }
+   ]
+  },
+  {
+   "tema": "Distrito Málaga-Este en Victoria: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-15T05:12Z",
+   "poslednee": "2026-12-15T09:33Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRzRxUi1HR2FLcmk0TXh5a0pGUzZ6Q0Ria3JKS3pVRVFST1d1WEZJS01jTFFRd1BIcFdwcl9jOGtCT3NBNkFNb3FqWVE3Z01zR2hld1Nwb29iYTFHSy1GbVVpbGFIcVVJZWhqdmNlSmdaR1RKcWJicFl0bExHNjhKNS1DQmxsWTJwYTBQalRFNXc5QzcyWWFMMmhEeEprbUZmVkx2aA?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEpRVVdFUEozSllBSG9mQ2NuUjVKT3NSaVY1b0h4SXA5MDluYkROTWpMeFpxN2U5OFp5OGdDbm5pZjh2ZEF5OUFlcmpwZUg4b3YwZE03OUViMHFxcmlPeHBjc3djbjNQZm00UzdSNFo3SjFGTERlcE9wWU9taERscHZUaHg0UlN2REhJMlR4bjd5R29OcE5ESGNIT29pOVdCQ2R6Y3pfUHNxRzczZGVXNzE2c2RqdTQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMlVmMkpjVUMyRlpoRWY1Z1VnRXhJWnJYNkhBZjVCYkpwOEVweXFCTlZiRjRNV2lZRzZiWUVLOE1mSDd4Q2tHLVhOV1RKbVMzTDdYVTVvOE55dTd1dm9CRllJSlhDb0s1M0FWczVmbUpYOWhvVHNwakxzb3EwS3BIRW1BNGNUTmdIWFQzY0d2bDVlTF9KRnVMOVFqX2RLdkxFLWZ2TFUwNzU1dG8?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMm5TRWVhSE1vdG40d2RiVnRyVXQxRjN4UUVYSUtmOV9vRFUxVG1xVUh4MXQxb19aRjRRa01nQk9yUmtESjhmZUpOQklhb1N1amhJakdBeUhzVUdEWU1ka2RUeU4tc0Y1WWk4cTFXWHRfR0xMdGNfTkpiSXMyckJ6dExmT05hTnJ6c3dtVFVWWEwtZms?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVGhQeGtZVVlsSDJTd1VyVXU3RnBpNEp5MFBqXzZNcXlnZDU4ckNHWFpqLU1OS1ZnWWhlZkZZUW1BcUlOQTFRdjZybF84NTZLWDR2V01nVU9lLXh1eEEwaFNxbk1VS0E2VFVpaHEyRmZLYXUtaGt4M3J2WmVLWHExRlQ1ZDdWU01ObV9FanBlaE9nVVJmcTZYNF85ODFkdWtq?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSWFhQlVSTU52czhJbktValJlc3V5bE9xckNzUjdiT0NBSFhDUzhkWjVQOUhlX2NWbUNfTlF4bzJUTHZaamZ0UGE4QWVucVM5TmVtejRld0hwWTV0bVg0VG9lenNhQXRES3NIQVppcWd1WHhHbno0WXlSSE1jQmhOLWhvU280WmdnV0tYYmF6NS1uWHJKQWk1RW5OVEdleFE3emZjalRYLUU0Mm16Ny0zbWY1cVVsNVhlXzdweEIyeHlETjdB?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS2tHWWpRZ0g4cG1ZU2N2Q01wNWVxLWtOdTZQNTBmWFBWTHE4dlVZS3VsMmNneEF5S3VwNTNBNnVBNkdFejg5SHkzM1FHUUdybDVkMEdmZVBPN0ZXSUxVNjZLbFJWbGtZeHY3cC1mQmZkTXN2UjJPMFA5YUN3LVQ3Z05XWnBlVzV1S3V5b0VETUxVWkJaNjlxU05lWU4zWUhYeUVrZGVFRl9lYkNUS01VMnZ4cEFoZw?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYzBjcE5CZG9yc0MzWlhMUHZzd0pXNjEyNkNzN3BRYWowY3ZrSnVReUJCLW5ILUdiVktnQmZ3eGhibXo3ZnJ0X3F0WlJYRGJHd0RuM0JaTGwyY2drdGV1MTM5N0FBTnYzb21Sc2V1YWo4TFpMQldZU3drVHhKbW9MLWJYRHVTVE1XY09PY3JMVDJ2NUUxeVJwWkhfZ3N2VHFMMGZ3VEJ6NjJkNnkwM0NJXw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Casco Viejo en Las Fuentes: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRzRxUi1HR2FLcmk0TXh5a0pGUzZ6Q0Ria3JKS3pVRVFST1d1WEZJS01jTFFRd1BIcFdwcl9jOGtCT3NBNkFNb3FqWVE3Z01zR2hld1Nwb29iYTFHSy1GbVVpbGFIcVVJZWhqdmNlSmdaR1RKcWJicFl0bExHNjhKNS1DQmxsWTJwYTBQalRFNXc5QzcyWWFMMmhEeEprbUZmVkx2aA?oc=5",
+     "vremya": "2026-12-15T05:12Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito San Pablo-Santa Justa en Casco Antiguo: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEpRVVdFUEozSllBSG9mQ2NuUjVKT3NSaVY1b0h4SXA5MDluYkROTWpMeFpxN2U5OFp5OGdDbm5pZjh2ZEF5OUFlcmpwZUg4b3YwZE03OUViMHFxcmlPeHBjc3djbjNQZm00UzdSNFo3SjFGTERlcE9wWU9taERscHZUaHg0UlN2REhJMlR4bjd5R29OcE5ESGNIT29pOVdCQ2R6Y3pfUHNxRzczZGVXNzE2c2RqdTQ?oc=5",
+     "vremya": "2026-12-15T06:58Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Málaga-Este en Carretera Cádiz: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMlVmMkpjVUMyRlpoRWY1Z1VnRXhJWnJYNkhBZjVCYkpwOEVweXFCTlZiRjRNV2lZRzZiWUVLOE1mSDd4Q2tHLVhOV1RKbVMzTDdYVTVvOE55dTd1dm9CRllJSlhDb0s1M0FWczVmbUpYOWhvVHNwakxzb3EwS3BIRW1BNGNUTmdIWFQzY0d2bDVlTF9KRnVMOVFqX2RLdkxFLWZ2TFUwNzU1dG8?oc=5",
+     "vremya": "2026-12-15T07:26Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Carabanchel en Moratalaz: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMm5TRWVhSE1vdG40d2RiVnRyVXQxRjN4UUVYSUtmOV9vRFUxVG1xVUh4MXQxb19aRjRRa01nQk9yUmtESjhmZUpOQklhb1N1amhJakdBeUhzVUdEWU1ka2RUeU4tc0Y1WWk4cTFXWHRfR0xMdGNfTkpiSXMyckJ6dExmT05hTnJ6c3dtVFVWWEwtZms?oc=5",
+     "vremya": "2026-12-15T09:02Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito L'Eixampla en Extramurs: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVGhQeGtZVVlsSDJTd1VyVXU3RnBpNEp5MFBqXzZNcXlnZDU4ckNHWFpqLU1OS1ZnWWhlZkZZUW1BcUlOQTFRdjZybF84NTZLWDR2V01nVU9lLXh1eEEwaFNxbk1VS0E2VFVpaHEyRmZLYXUtaGt4M3J2WmVLWHExRlQ1ZDdWU01ObV9FanBlaE9nVVJmcTZYNF85ODFkdWtq?oc=5",
+     "vremya": "2026-12-15T09:03Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Poblats del Sud en Campanar: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSWFhQlVSTU52czhJbktValJlc3V5bE9xckNzUjdiT0NBSFhDUzhkWjVQOUhlX2NWbUNfTlF4bzJUTHZaamZ0UGE4QWVucVM5TmVtejRld0hwWTV0bVg0VG9lenNhQXRES3NIQVppcWd1WHhHbno0WXlSSE1jQmhOLWhvU280WmdnV0tYYmF6NS1uWHJKQWk1RW5OVEdleFE3emZjalRYLUU0Mm16Ny0zbWY1cVVsNVhlXzdweEIyeHlETjdB?oc=5",
+     "vremya": "2026-12-15T09:07Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Zaidia en Zaidia: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS2tHWWpRZ0g4cG1ZU2N2Q01wNWVxLWtOdTZQNTBmWFBWTHE4dlVZS3VsMmNneEF5S3VwNTNBNnVBNkdFejg5SHkzM1FHUUdybDVkMEdmZVBPN0ZXSUxVNjZLbFJWbGtZeHY3cC1mQmZkTXN2UjJPMFA5YUN3LVQ3Z05XWnBlVzV1S3V5b0VETUxVWkJaNjlxU05lWU4zWUhYeUVrZGVFRl9lYkNUS01VMnZ4cEFoZw?oc=5",
+     "vremya": "2026-12-15T09:08Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Carret y Alamos en Carret y Alamos: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYzBjcE5CZG9yc0MzWlhMUHZzd0pXNjEyNkNzN3BRYWowY3ZrSnVReUJCLW5ILUdiVktnQmZ3eGhibXo3ZnJ0X3F0WlJYRGJHd0RuM0JaTGwyY2drdGV1MTM5N0FBTnYzb21Sc2V1YWo4TFpMQldZU3drVHhKbW9MLWJYRHVTVE1XY09PY3JMVDJ2NUUxeVJwWkhfZ3N2VHFMMGZ3VEJ6NjJkNnkwM0NJXw?oc=5",
+     "vremya": "2026-12-15T09:19Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Málaga-Este en Victoria: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcWhYNmNxa29UNU5fWUxwamVFanFiaDFLWHR1OWJCUXl5Nk4tQ0hvNlVMOS11Q0hSNDdMSGVHRWlwX0hwTHFLNVAyR19rWUVHRmQtRERKMm40UG44YWpLX0dBME83V0daWk5KUDdmczl4UUxXcm9CYWJXT0JXNVI1WFVOc3ZFUzNNWkluN01veUdQQQ?oc=5",
+     "vremya": "2026-12-15T09:33Z"
+    }
+   ]
+  },
+  {
+   "tema": "El testamento de Harald de Noruega redefine la distribución de residencias reales y cuál será el nuevo hogar de la reina Sonia",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-15T09:21Z",
+   "poslednee": "2026-12-15T09:21Z",
+   "ssylki": [
+    "https://elpais.com/gente/2026-12-15/el-testamento-de-harald-de-noruega-redefine-la-distribucion-de-residencias-reales-y-cual-sera-el-nuevo-hogar-de-la-reina-sonia.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El testamento de Harald de Noruega redefine la distribución de residencias reales y cuál será el nuevo hogar de la reina Sonia",
+     "ssylka": "https://elpais.com/gente/2026-12-15/el-testamento-de-harald-de-noruega-redefine-la-distribucion-de-residencias-reales-y-cual-sera-el-nuevo-hogar-de-la-reina-sonia.html",
+     "vremya": "2026-12-15T09:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "Herida una conductora kamikaze que circulaba sin permiso y triplicando la tasa de alcohol - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-15T09:15Z",
+   "poslednee": "2026-12-15T09:15Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeV9VM1kwT182NnRBdWgweU9jbERmZDJlV0pwX1I5NDY5YW5MNFV5dGM5bFJEZjkxTmt6dzhQNk9BV1owVF9ib0ZOUDVteEpnU1pMR0l4QW1BRUg2eGo0N09pbnlKbGstN19PRTRhRWQyWHlxaHVVbUJ1dVA3X3U2eWlFcGdiV29C?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Herida una conductora kamikaze que circulaba sin permiso y triplicando la tasa de alcohol - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeV9VM1kwT182NnRBdWgweU9jbERmZDJlV0pwX1I5NDY5YW5MNFV5dGM5bFJEZjkxTmt6dzhQNk9BV1owVF9ib0ZOUDVteEpnU1pMR0l4QW1BRUg2eGo0N09pbnlKbGstN19PRTRhRWQyWHlxaHVVbUJ1dVA3X3U2eWlFcGdiV29C?oc=5",
+     "vremya": "2026-12-15T09:15Z"
+    }
+   ]
+  },
+  {
+   "tema": "Una madre y su hija mueren en el incendio de una vivienda en Cáceres",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-15T09:13Z",
+   "poslednee": "2026-12-15T09:13Z",
+   "ssylki": [
+    "https://www.20minutos.es/extremadura/caceres/dos-mujeres-mueren-incendio-una-vivienda-pesga-caceres_7073559_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Una madre y su hija mueren en el incendio de una vivienda en Cáceres",
+     "ssylka": "https://www.20minutos.es/extremadura/caceres/dos-mujeres-mueren-incendio-una-vivienda-pesga-caceres_7073559_0.html",
+     "vremya": "2026-12-15T09:13Z"
+    }
+   ]
+  },
+  {
    "tema": "La Iglesia recaudó vía IRPF un 9,6 % más en 2025 que un año antes - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -143,6 +396,26 @@
      "zagolovok": "La Iglesia recaudó vía IRPF un 9,6 % más en 2025 que un año antes - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90WHdoN2h0NWQ0c3RIU0pxb0xGd1kyU1AtaXNwUzlmVzhucDRBdlhwYkdLS1VPdmZGTnNJLW15QjNnYWJHaDJXQVY1c2hKbVBYUWE5YkJzREt6TVhmbkdmVFQ3djV2WlVWSTdVQi04S19yMzdpSlBJQ3ZR?oc=5",
      "vremya": "2026-12-15T09:08Z"
+    }
+   ]
+  },
+  {
+   "tema": "Ledezma, exalcalde de Caracas: \"El cambio en Venezuela tiene que pasar por unas nuevas elecciones\" - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-15T09:04Z",
+   "poslednee": "2026-12-15T09:04Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM0VVRHNhOWc3TUJEb0tYZHNPeW54VzYyVnBfZC1UZmZhbXFDenN2ZS04a0JrSTlCbk1jQlVIT3VJbmtobWpUWGRCZGpxTDZlS1NQSmV6VzR1TGVITExNZmItR2o3VmV1US1mLTFodjN5UlY0aks0aVpWenFKai1QTEV3X2NIN015LUZ5dHpIdlA0Q2dyY3ZRUUlGdURqVjY2aXdUWHdKNU5OX2U3Q3FmQ2FlTzVad2VsWVRjRGFXSm9raGNCTm9rMlZSUlN6aVFteWpSNg?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Ledezma, exalcalde de Caracas: \"El cambio en Venezuela tiene que pasar por unas nuevas elecciones\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM0VVRHNhOWc3TUJEb0tYZHNPeW54VzYyVnBfZC1UZmZhbXFDenN2ZS04a0JrSTlCbk1jQlVIT3VJbmtobWpUWGRCZGpxTDZlS1NQSmV6VzR1TGVITExNZmItR2o3VmV1US1mLTFodjN5UlY0aks0aVpWenFKai1QTEV3X2NIN015LUZ5dHpIdlA0Q2dyY3ZRUUlGdURqVjY2aXdUWHdKNU5OX2U3Q3FmQ2FlTzVad2VsWVRjRGFXSm9raGNCTm9rMlZSUlN6aVFteWpSNg?oc=5",
+     "vremya": "2026-12-15T09:04Z"
     }
    ]
   },
@@ -203,26 +476,6 @@
      "zagolovok": "Cuatro intoxicados y 22 vecinos rescatados en un incendio de una vivienda en la calle Alcalá de Madrid",
      "ssylka": "https://www.20minutos.es/madrid/cuatro-intoxicados-por-humo-22-vecinos-rescatados-un-incendio-una-vivienda-calle-alcala-madrid_7073531_0.html",
      "vremya": "2026-12-15T08:38Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno de Ayuso endurece requisitos para acceder a ayudas por nacimiento o adopción múltiple",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-15T08:37Z",
-   "poslednee": "2026-12-15T08:37Z",
-   "ssylki": [
-    "https://elpais.com/espana/madrid/2026-12-15/el-gobierno-de-ayuso-endurece-requisitos-para-acceder-a-ayudas-por-nacimiento-o-adopcion-multiple.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Gobierno de Ayuso endurece requisitos para acceder a ayudas por nacimiento o adopción múltiple",
-     "ssylka": "https://elpais.com/espana/madrid/2026-12-15/el-gobierno-de-ayuso-endurece-requisitos-para-acceder-a-ayudas-por-nacimiento-o-adopcion-multiple.html",
-     "vremya": "2026-12-15T08:37Z"
     }
    ]
   },
@@ -323,60 +576,6 @@
      "zagolovok": "Bielorrusia anuncia el mayor canje de prisioneros rusos y ucranianos de la guerra - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RQ2FBTHptUHlqc3N3TkRlTFZMMEVSOUVvR19ZTGIyV29zS2xSd0s4bkN1T0VSUXMyWEwtUE4xT3Z6ZzQ2TnR3bUtZeEJOdFlxTUtLR1FPaWYtLWh1ZFlfVDFGTHlWN0Jna0t0MHc2TTB2Zw?oc=5",
      "vremya": "2026-12-15T08:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "Muere un estudiante español en una avalancha de nieve en Bulgaria - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T07:40Z",
-   "poslednee": "2026-12-15T07:40Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXVDSWRPSmVuLVFPa2xzcU1SUE1UUS0yT1lHdHpMVEFzcHFiTmhGdTlLbGZpY2VFdnFLSHlpekRwM1I0ZGc1OG16OG5YOTgtTGtPMklrNFNhNXhQSlFjRERuMWNnYnB2ME83UkROdGZXYjdsSkFyNjhVZ3NZM0xkZ3BxTWUzQ1dkODlJdw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Muere un estudiante español en una avalancha de nieve en Bulgaria - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXVDSWRPSmVuLVFPa2xzcU1SUE1UUS0yT1lHdHpMVEFzcHFiTmhGdTlLbGZpY2VFdnFLSHlpekRwM1I0ZGc1OG16OG5YOTgtTGtPMklrNFNhNXhQSlFjRERuMWNnYnB2ME83UkROdGZXYjdsSkFyNjhVZ3NZM0xkZ3BxTWUzQ1dkODlJdw?oc=5",
-     "vremya": "2026-12-15T07:40Z"
-    }
-   ]
-  },
-  {
-   "tema": "Distrito Málaga-Este en Carretera Cádiz: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-15T05:12Z",
-   "poslednee": "2026-12-15T07:26Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRzRxUi1HR2FLcmk0TXh5a0pGUzZ6Q0Ria3JKS3pVRVFST1d1WEZJS01jTFFRd1BIcFdwcl9jOGtCT3NBNkFNb3FqWVE3Z01zR2hld1Nwb29iYTFHSy1GbVVpbGFIcVVJZWhqdmNlSmdaR1RKcWJicFl0bExHNjhKNS1DQmxsWTJwYTBQalRFNXc5QzcyWWFMMmhEeEprbUZmVkx2aA?oc=5",
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEpRVVdFUEozSllBSG9mQ2NuUjVKT3NSaVY1b0h4SXA5MDluYkROTWpMeFpxN2U5OFp5OGdDbm5pZjh2ZEF5OUFlcmpwZUg4b3YwZE03OUViMHFxcmlPeHBjc3djbjNQZm00UzdSNFo3SjFGTERlcE9wWU9taERscHZUaHg0UlN2REhJMlR4bjd5R29OcE5ESGNIT29pOVdCQ2R6Y3pfUHNxRzczZGVXNzE2c2RqdTQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMlVmMkpjVUMyRlpoRWY1Z1VnRXhJWnJYNkhBZjVCYkpwOEVweXFCTlZiRjRNV2lZRzZiWUVLOE1mSDd4Q2tHLVhOV1RKbVMzTDdYVTVvOE55dTd1dm9CRllJSlhDb0s1M0FWczVmbUpYOWhvVHNwakxzb3EwS3BIRW1BNGNUTmdIWFQzY0d2bDVlTF9KRnVMOVFqX2RLdkxFLWZ2TFUwNzU1dG8?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Casco Viejo en Las Fuentes: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRzRxUi1HR2FLcmk0TXh5a0pGUzZ6Q0Ria3JKS3pVRVFST1d1WEZJS01jTFFRd1BIcFdwcl9jOGtCT3NBNkFNb3FqWVE3Z01zR2hld1Nwb29iYTFHSy1GbVVpbGFIcVVJZWhqdmNlSmdaR1RKcWJicFl0bExHNjhKNS1DQmxsWTJwYTBQalRFNXc5QzcyWWFMMmhEeEprbUZmVkx2aA?oc=5",
-     "vremya": "2026-12-15T05:12Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito San Pablo-Santa Justa en Casco Antiguo: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEpRVVdFUEozSllBSG9mQ2NuUjVKT3NSaVY1b0h4SXA5MDluYkROTWpMeFpxN2U5OFp5OGdDbm5pZjh2ZEF5OUFlcmpwZUg4b3YwZE03OUViMHFxcmlPeHBjc3djbjNQZm00UzdSNFo3SjFGTERlcE9wWU9taERscHZUaHg0UlN2REhJMlR4bjd5R29OcE5ESGNIT29pOVdCQ2R6Y3pfUHNxRzczZGVXNzE2c2RqdTQ?oc=5",
-     "vremya": "2026-12-15T06:58Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Málaga-Este en Carretera Cádiz: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMlVmMkpjVUMyRlpoRWY1Z1VnRXhJWnJYNkhBZjVCYkpwOEVweXFCTlZiRjRNV2lZRzZiWUVLOE1mSDd4Q2tHLVhOV1RKbVMzTDdYVTVvOE55dTd1dm9CRllJSlhDb0s1M0FWczVmbUpYOWhvVHNwakxzb3EwS3BIRW1BNGNUTmdIWFQzY0d2bDVlTF9KRnVMOVFqX2RLdkxFLWZ2TFUwNzU1dG8?oc=5",
-     "vremya": "2026-12-15T07:26Z"
     }
    ]
   },
