@@ -1,25 +1,25 @@
 {
- "obnovleno": "2026-12-15T14:07Z",
+ "obnovleno": "2026-12-15T14:27Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 9 подходящих из 49 свежих",
-  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "RTVE: 0 подходящих из 0 свежих",
-  "El País: 4 подходящих из 26 свежих",
-  "El Mundo: 5 подходящих из 13 свежих",
-  "20minutos: 4 подходящих из 32 свежих",
-  "Europa Press: 5 подходящих из 9 свежих",
+  "EFE: 8 подходящих из 48 свежих",
+  "RTVE: 6 подходящих из 99 свежих",
+  "El País: 5 подходящих из 25 свежих",
+  "El Mundo: 3 подходящих из 11 свежих",
+  "20minutos: 4 подходящих из 37 свежих",
+  "Europa Press: 2 подходящих из 7 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
    "tema": "El Constitucional suspende la ley del ‘concebido no nacido’ de Ayuso por el recurso del Gobierno",
-   "izdaniy": 4,
+   "izdaniy": 5,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El País",
-    "Europa Press"
+    "Europa Press",
+    "RTVE"
    ],
    "pervoe": "2026-12-15T08:42Z",
    "poslednee": "2026-12-15T13:45Z",
@@ -27,9 +27,11 @@
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd0l2dXdxSE5GMTVoSGJGb3RfN25WX0xRVUJGSjdjV0U1STIwZDJRdkZaWTFqSGZaVWxlS3hMcVI3d2F3X2NNT0ZPNWRuWjZvcFItakxVY2xDNDdpYndURmxPQWRCdEwybldsOXRfZlZDekxxMEZXeTFsdUFoM1dDaVN0VGF0RFNTNlFEMUxtQQ?oc=5",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPakl5dlRoMWZTRk5TMS05eGxQVmxQMnZTdm03bjU0UFZSano1eTNDdHhhaHFxeUV0OHBURlYyRU5OZTkxZDNYalhPZTFvRHJtYzI0Ml9yRjFmb3hlbmY4R18zNlg4UmFDWFI3MTF2bzJBdzVnYWNKZmV3cFI3NnlwY25fYXVhZWE4VVgxVGhYNW42blgxdG9HRUp2UnZJT0lqZ1BydzcycnB0MTlJZUk3eW9nR1pRZw?oc=5",
     "https://www.europapress.es/sociedad/noticia-tc-admite-tramite-recurso-gobierno-suspende-ley-concebido-no-nacido-comunidad-madrid-20261215132106.html",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTmlEUmhwWUVjdjRiMVNmdEJCQmhtTjZmOWRiSVY1NFA0MTdZazdDRlBUYnlEXzQtZy1GdjRVeXZhZjFDLXc1cGpFdEZSbWNtaERQTVlrMG9FaW00QWxKV1RPU25RZUtSM3FhQ0hsTDNmNjlkQVlLVGVGYnF4aHV3WFEwT041a0w1c1J5N01sZ0xwY0ZUZzdQcnhrNmJSYUJuQ2xCMnZoOTFLSDB3MXEyNkNpMDItVU45UU9XVXdUWnVqbHZKNWgzcjRsc1gtcGx3Mmc?oc=5",
     "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
-    "https://www.europapress.es/castilla-y-leon/noticia-tc-admite-recurso-gobierno-suspende-trabas-ideologicas-ayudas-cine-cyl-20261215143638.html",
-    "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-ley-del-concebido-no-nacido-de-ayuso-por-el-recurso-del-gobierno.html"
+    "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdGpCdVJvbmRCaEgzSk90TENzYlc1dGZJVnBPeHpIajdfcnF3cDBLN0tZUDFHWkZnTjZ6TWtFbXJLR0o0QjU4OUZEcWU5Skd1SVBpNGkwcDVvVGM1dHlUQVFiTGhpOEN6QjNWNXhmdkUxZG5XdjIzQzZxNTFETGpYWElLTENWMzhFdGw0VmthSk8yQ2RzbF80M3E3WEs4cXdpV1dKdC1jRXNDNXY1d253U2xhbnhvbDhVR1ZrdmQ3Q3Vvb0F2?oc=5",
+    "https://www.europapress.es/castilla-y-leon/noticia-tc-admite-recurso-gobierno-suspende-trabas-ideologicas-ayudas-cine-cyl-20261215143638.html"
    ],
    "zametki": [
     {
@@ -51,10 +53,28 @@
      "vremya": "2026-12-15T12:21Z"
     },
     {
+     "izd": "RTVE",
+     "zagolovok": "El Constitucional suspende la ley del 'concebido no nacido' de Ayuso tras un recurso del Gobierno - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTmlEUmhwWUVjdjRiMVNmdEJCQmhtTjZmOWRiSVY1NFA0MTdZazdDRlBUYnlEXzQtZy1GdjRVeXZhZjFDLXc1cGpFdEZSbWNtaERQTVlrMG9FaW00QWxKV1RPU25RZUtSM3FhQ0hsTDNmNjlkQVlLVGVGYnF4aHV3WFEwT041a0w1c1J5N01sZ0xwY0ZUZzdQcnhrNmJSYUJuQ2xCMnZoOTFLSDB3MXEyNkNpMDItVU45UU9XVXdUWnVqbHZKNWgzcjRsc1gtcGx3Mmc?oc=5",
+     "vremya": "2026-12-15T12:28Z"
+    },
+    {
      "izd": "20minutos",
      "zagolovok": "El Constitucional suspende las ayudas al cine en Castilla y León impugnadas por el Gobierno central por considerarlas \"censura\"",
      "ssylka": "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
      "vremya": "2026-12-15T12:41Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Constitucional suspende las ayudas al cine en Castilla y León para proyectos \"sin adoctrinamiento\" que ha impugnado el Gobierno",
+     "ssylka": "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
+     "vremya": "2026-12-15T12:41Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "ACNUR confía en que el nuevo Gobierno español respete el marco legal sobre los refugiados - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdGpCdVJvbmRCaEgzSk90TENzYlc1dGZJVnBPeHpIajdfcnF3cDBLN0tZUDFHWkZnTjZ6TWtFbXJLR0o0QjU4OUZEcWU5Skd1SVBpNGkwcDVvVGM1dHlUQVFiTGhpOEN6QjNWNXhmdkUxZG5XdjIzQzZxNTFETGpYWElLTENWMzhFdGw0VmthSk8yQ2RzbF80M3E3WEs4cXdpV1dKdC1jRXNDNXY1d253U2xhbnhvbDhVR1ZrdmQ3Q3Vvb0F2?oc=5",
+     "vremya": "2026-12-15T13:17Z"
     },
     {
      "izd": "Europa Press",
@@ -71,7 +91,7 @@
    ]
   },
   {
-   "tema": "ACNUR confía en que el nuevo Gobierno español respete el marco legal sobre los refugiados - EFE - Agencia de noticias",
+   "tema": "El IPC modera su subida al 3,9 % en Asturias en noviembre - EFE - Agencia de noticias",
    "izdaniy": 3,
    "izdaniya": [
     "EFE",
@@ -79,14 +99,15 @@
     "RTVE"
    ],
    "pervoe": "2026-12-15T08:30Z",
-   "poslednee": "2026-12-15T13:17Z",
+   "poslednee": "2026-12-15T13:30Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTEVXYThaaGpQZ3VHY2h4cWxYR0xFX3JKdGZqVU8tUEYtVWhIdXdqcHJIVDdhSXoyZUZKZTUtY29NRzcyeWNJZWJvT3pYOHhHMWQ2THpFbDgzMVg5YkFvZVN4YTc3RW1uMWRDNlROeVFnX2FOVWhrTEIxYldhQXU2ZGlCXy01ZDFmMEhjdzMydmk5Znl4YnJ0VVY5eTh2OHl0aTVINHVTbkdydw?oc=5",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWNMbEJVYUxwaVdNY1Z4MEFDU0liM0hULXVvUjZxdkpiamMyVGItSXZnbEtHdWpGVnpxUEhBRXpCRkxjc2FjZGVheVVTZVo1cUVkSnBVTGtfMzNyUm45Y25yNTd5dW95V25tX1FTQ1pWVktCQXVmWnc3NURKbWhHTzhXdEpVSTRQN3kzeGxGZUpIUW00NDFuemcyS3lMZw?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hZm5QNkNvanFxZVVMUTNaeEwwb0hGZERzWEVqMlIyai1rUlFjRG1tdUJlRjV2VmpIMEIyOFNDZWZERjVnY2huMjBvX0FRQkZDR0Q1SXVwZHRaeXJ5REJwN0JvbFVfaHRnUXdTekY2akpENldaRE5fMW5rMnB6Z0E?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVFppbUZYREs4M1JJTFhKNm1YRWNNenYtaVQ5aFBQWTVZYmcwMnVVZ0tXSWlWdlk2czlEYVhqbEdfdGZLaVFaVVVXMzN1Y1dDQkF4aE56cnQyYVNWbFZTWmZMc25LT2hEWFRhZWJjZVdna0JBY2VHV29kQ1R0ejVhaTEzblVvT0g3NERpOUxiSWdwdUpTWXVUbkRab0w1cUZiUUlFU0t5TQ?oc=5",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTUZCVVFDNGNVWnZNbGpWSlp1TVBlUkRGdGdid0VMUHVUWnhMbEJVRE85OVZHczBtYzFPQmIybDNzRE5meXFuanpVS0E0OXZ1YUFBdTR6Nm1yZjhoUVR1NFoxR05DdXBtdldZVnlyLWoxXzgta01QNmZyYlc4TmhlQmFOdkpJTm5yRDU3bkwwbmJuenc?oc=5",
     "https://www.expansion.com/economia/2026/12/15/gobierno-congela-cuotas-autonomos-2027-pospone-subida-segundo-ano.html",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdGpCdVJvbmRCaEgzSk90TENzYlc1dGZJVnBPeHpIajdfcnF3cDBLN0tZUDFHWkZnTjZ6TWtFbXJLR0o0QjU4OUZEcWU5Skd1SVBpNGkwcDVvVGM1dHlUQVFiTGhpOEN6QjNWNXhmdkUxZG5XdjIzQzZxNTFETGpYWElLTENWMzhFdGw0VmthSk8yQ2RzbF80M3E3WEs4cXdpV1dKdC1jRXNDNXY1d253U2xhbnhvbDhVR1ZrdmQ3Q3Vvb0F2?oc=5"
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnA0em9nZF8xZWRyUGdKNHAzVzY5OHI5ckRiTTVEcVJNSWJ5Z0VwS1p4UFFSZldXOTVrRlNXdng1T2Q3VEZHU1VKRDRfNnAwc1daYnRTZFpJYzRkX3A3RTJrTU5EMXR2Y0M0ZWRqN084elNUWGJCY3c3Qmg3MTJhaWJxS1JDOFVnVnFoWTRfeTR1TTAwbWdaaw?oc=5"
    ],
    "zametki": [
     {
@@ -109,6 +130,12 @@
     },
     {
      "izd": "EFE",
+     "zagolovok": "La bajada de los carburantes modera nueve décimas la inflación en noviembre, hasta el 4 % - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVFppbUZYREs4M1JJTFhKNm1YRWNNenYtaVQ5aFBQWTVZYmcwMnVVZ0tXSWlWdlk2czlEYVhqbEdfdGZLaVFaVVVXMzN1Y1dDQkF4aE56cnQyYVNWbFZTWmZMc25LT2hEWFRhZWJjZVdna0JBY2VHV29kQ1R0ejVhaTEzblVvT0g3NERpOUxiSWdwdUpTWXVUbkRab0w1cUZiUUlFU0t5TQ?oc=5",
+     "vremya": "2026-12-15T12:45Z"
+    },
+    {
+     "izd": "EFE",
      "zagolovok": "El Gobierno prorroga las cuotas de los trabajadores autónomos para 2027 - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTUZCVVFDNGNVWnZNbGpWSlp1TVBlUkRGdGdid0VMUHVUWnhMbEJVRE85OVZHczBtYzFPQmIybDNzRE5meXFuanpVS0E0OXZ1YUFBdTR6Nm1yZjhoUVR1NFoxR05DdXBtdldZVnlyLWoxXzgta01QNmZyYlc4TmhlQmFOdkpJTm5yRDU3bkwwbmJuenc?oc=5",
      "vremya": "2026-12-15T13:12Z"
@@ -121,44 +148,37 @@
     },
     {
      "izd": "EFE",
-     "zagolovok": "ACNUR confía en que el nuevo Gobierno español respete el marco legal sobre los refugiados - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdGpCdVJvbmRCaEgzSk90TENzYlc1dGZJVnBPeHpIajdfcnF3cDBLN0tZUDFHWkZnTjZ6TWtFbXJLR0o0QjU4OUZEcWU5Skd1SVBpNGkwcDVvVGM1dHlUQVFiTGhpOEN6QjNWNXhmdkUxZG5XdjIzQzZxNTFETGpYWElLTENWMzhFdGw0VmthSk8yQ2RzbF80M3E3WEs4cXdpV1dKdC1jRXNDNXY1d253U2xhbnhvbDhVR1ZrdmQ3Q3Vvb0F2?oc=5",
-     "vremya": "2026-12-15T13:17Z"
+     "zagolovok": "El IPC modera su subida al 3,9 % en Asturias en noviembre - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnA0em9nZF8xZWRyUGdKNHAzVzY5OHI5ckRiTTVEcVJNSWJ5Z0VwS1p4UFFSZldXOTVrRlNXdng1T2Q3VEZHU1VKRDRfNnAwc1daYnRTZFpJYzRkX3A3RTJrTU5EMXR2Y0M0ZWRqN084elNUWGJCY3c3Qmg3MTJhaWJxS1JDOFVnVnFoWTRfeTR1TTAwbWdaaw?oc=5",
+     "vremya": "2026-12-15T13:30Z"
     }
    ]
   },
   {
-   "tema": "El IPC modera su subida al 3,9 % en Asturias en noviembre - EFE - Agencia de noticias",
+   "tema": "El Gobierno exige \"transparencia\" a PP y Vox en sus negociaciones porque afectan a \"derechos de millones ciudadanos\"",
    "izdaniy": 2,
    "izdaniya": [
-    "EFE",
-    "El Mundo"
+    "Europa Press",
+    "RTVE"
    ],
-   "pervoe": "2026-12-15T08:12Z",
-   "poslednee": "2026-12-15T13:30Z",
+   "pervoe": "2026-12-15T12:48Z",
+   "poslednee": "2026-12-15T13:09Z",
    "ssylki": [
-    "https://www.elmundo.es/economia/2026/12/15/6b20f5bbfc6c830a2c8b457f.html",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVFppbUZYREs4M1JJTFhKNm1YRWNNenYtaVQ5aFBQWTVZYmcwMnVVZ0tXSWlWdlk2czlEYVhqbEdfdGZLaVFaVVVXMzN1Y1dDQkF4aE56cnQyYVNWbFZTWmZMc25LT2hEWFRhZWJjZVdna0JBY2VHV29kQ1R0ejVhaTEzblVvT0g3NERpOUxiSWdwdUpTWXVUbkRab0w1cUZiUUlFU0t5TQ?oc=5",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnA0em9nZF8xZWRyUGdKNHAzVzY5OHI5ckRiTTVEcVJNSWJ5Z0VwS1p4UFFSZldXOTVrRlNXdng1T2Q3VEZHU1VKRDRfNnAwc1daYnRTZFpJYzRkX3A3RTJrTU5EMXR2Y0M0ZWRqN084elNUWGJCY3c3Qmg3MTJhaWJxS1JDOFVnVnFoWTRfeTR1TTAwbWdaaw?oc=5"
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU2g1TEVPMnl2ZFJhSEdfbmdMV3p1N2ZkVGxRS3kwa01GakpHXzVPMER3OWlacGlWb3N6ckl0S3VzT3AtaWkyZzM2RGcyVGlyOUphb1FuV2RYdjk3cmRERlZJcnhXa3dsa2VsbERDN0UwSU14MjV2aUdKY2R3ek5TMkxVUWJIRnZzZXZxN0pzTkQ3aVVpSlQzYmpKTVZpOGE0WUk0MGRzTkZtX1JmcDZxMzlYMVItd1RyVjk0bTBsMFdBN2c?oc=5",
+    "https://www.europapress.es/nacional/noticia-gobierno-exige-transparencia-pp-vox-negociaciones-porque-afectan-derechos-millones-ciudadanos-20261215140955.html"
    ],
    "zametki": [
     {
-     "izd": "El Mundo",
-     "zagolovok": "La inflación cae casi un punto en noviembre, hasta el 4%, por el abaratamiento de los carburantes",
-     "ssylka": "https://www.elmundo.es/economia/2026/12/15/6b20f5bbfc6c830a2c8b457f.html",
-     "vremya": "2026-12-15T08:12Z"
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno tacha de \"abominable\" la \"remigración\" y exige \"transparencia\" en la negociación del PP con Vox - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU2g1TEVPMnl2ZFJhSEdfbmdMV3p1N2ZkVGxRS3kwa01GakpHXzVPMER3OWlacGlWb3N6ckl0S3VzT3AtaWkyZzM2RGcyVGlyOUphb1FuV2RYdjk3cmRERlZJcnhXa3dsa2VsbERDN0UwSU14MjV2aUdKY2R3ek5TMkxVUWJIRnZzZXZxN0pzTkQ3aVVpSlQzYmpKTVZpOGE0WUk0MGRzTkZtX1JmcDZxMzlYMVItd1RyVjk0bTBsMFdBN2c?oc=5",
+     "vremya": "2026-12-15T12:48Z"
     },
     {
-     "izd": "EFE",
-     "zagolovok": "La bajada de los carburantes modera nueve décimas la inflación en noviembre, hasta el 4 % - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVFppbUZYREs4M1JJTFhKNm1YRWNNenYtaVQ5aFBQWTVZYmcwMnVVZ0tXSWlWdlk2czlEYVhqbEdfdGZLaVFaVVVXMzN1Y1dDQkF4aE56cnQyYVNWbFZTWmZMc25LT2hEWFRhZWJjZVdna0JBY2VHV29kQ1R0ejVhaTEzblVvT0g3NERpOUxiSWdwdUpTWXVUbkRab0w1cUZiUUlFU0t5TQ?oc=5",
-     "vremya": "2026-12-15T12:45Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El IPC modera su subida al 3,9 % en Asturias en noviembre - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnA0em9nZF8xZWRyUGdKNHAzVzY5OHI5ckRiTTVEcVJNSWJ5Z0VwS1p4UFFSZldXOTVrRlNXdng1T2Q3VEZHU1VKRDRfNnAwc1daYnRTZFpJYzRkX3A3RTJrTU5EMXR2Y0M0ZWRqN084elNUWGJCY3c3Qmg3MTJhaWJxS1JDOFVnVnFoWTRfeTR1TTAwbWdaaw?oc=5",
-     "vremya": "2026-12-15T13:30Z"
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno exige \"transparencia\" a PP y Vox en sus negociaciones porque afectan a \"derechos de millones ciudadanos\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-exige-transparencia-pp-vox-negociaciones-porque-afectan-derechos-millones-ciudadanos-20261215140955.html",
+     "vremya": "2026-12-15T13:09Z"
     }
    ]
   },
@@ -215,6 +235,66 @@
      "zagolovok": "Multan al protagonista de 'Lupin' por insultar a un agente ferroviario en una discusión por su perro",
      "ssylka": "https://www.20minutos.es/gente/multan-omar-sy-protagonista-lupin-por-insultar-un-agente-ferroviario-una-discusion-por-su-perro_7073593_0.html",
      "vremya": "2026-12-15T10:04Z"
+    }
+   ]
+  },
+  {
+   "tema": "Rusos y ucranianos efectúan el mayor canje de prisioneros de toda la guerra - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-15T14:17Z",
+   "poslednee": "2026-12-15T14:17Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iVHlmXzJHX0thLWRVcV8wdkJGSHk1NkF5eWdLTVMxQ19aSER3Z1NWVzhybTBOUW0xREVFSzUwVjNoUmd3Qk9FQ0VxaURjYWtzUlN1RHdfRTlHc09sYWg5a2JJNzhzMVhlcWRkX1JGM1E5Z0ZjeExF?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Rusos y ucranianos efectúan el mayor canje de prisioneros de toda la guerra - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iVHlmXzJHX0thLWRVcV8wdkJGSHk1NkF5eWdLTVMxQ19aSER3Z1NWVzhybTBOUW0xREVFSzUwVjNoUmd3Qk9FQ0VxaURjYWtzUlN1RHdfRTlHc09sYWg5a2JJNzhzMVhlcWRkX1JGM1E5Z0ZjeExF?oc=5",
+     "vremya": "2026-12-15T14:17Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los docentes de Madrid siguen firmes tras más de 60 días de huelga educativa: “La Comunidad no nos escucha”",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-15T14:02Z",
+   "poslednee": "2026-12-15T14:02Z",
+   "ssylki": [
+    "https://elpais.com/educacion/2026-12-15/los-docentes-de-madrid-siguen-firmes-tras-mas-de-60-dias-de-huelga-educativa-la-comunidad-no-nos-escucha.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Los docentes de Madrid siguen firmes tras más de 60 días de huelga educativa: “La Comunidad no nos escucha”",
+     "ssylka": "https://elpais.com/educacion/2026-12-15/los-docentes-de-madrid-siguen-firmes-tras-mas-de-60-dias-de-huelga-educativa-la-comunidad-no-nos-escucha.html",
+     "vremya": "2026-12-15T14:02Z"
+    }
+   ]
+  },
+  {
+   "tema": "El IPC baja al 4,4% en noviembre de 2026 en Castilla la Mancha - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-15T14:01Z",
+   "poslednee": "2026-12-15T14:01Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOXFFeU9mV2dKdmpRZ2dReGcwWlRkTGhZX2JzQmFaVDZ4NjQwX3hMaXNGZ29MQks1XzY2bnNveUh1bVNielM2dTNEOUtFMk93d1loaFBtbGtaUG5mMkhHdWF1eGlzc1pLNGdIYm1rQ2cxRHNGMWFWeEw1dHFuTXJ6VmM1WG1GOUxfTm8zZkZ0em1SeVJOOEtOUS1WeGhYNVZUcnI3T3BR?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El IPC baja al 4,4% en noviembre de 2026 en Castilla la Mancha - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOXFFeU9mV2dKdmpRZ2dReGcwWlRkTGhZX2JzQmFaVDZ4NjQwX3hMaXNGZ29MQks1XzY2bnNveUh1bVNielM2dTNEOUtFMk93d1loaFBtbGtaUG5mMkhHdWF1eGlzc1pLNGdIYm1rQ2cxRHNGMWFWeEw1dHFuTXJ6VmM1WG1GOUxfTm8zZkZ0em1SeVJOOEtOUS1WeGhYNVZUcnI3T3BR?oc=5",
+     "vremya": "2026-12-15T14:01Z"
     }
    ]
   },
@@ -319,22 +399,71 @@
    ]
   },
   {
-   "tema": "El Gobierno exige \"transparencia\" a PP y Vox en sus negociaciones porque afectan a \"derechos de millones ciudadanos\"",
+   "tema": "Distrito Victoria en Ronda I.-Campan: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
-    "Europa Press"
+    "RTVE"
    ],
-   "pervoe": "2026-12-15T13:09Z",
-   "poslednee": "2026-12-15T13:09Z",
+   "pervoe": "2026-12-15T09:02Z",
+   "poslednee": "2026-12-15T13:04Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-gobierno-exige-transparencia-pp-vox-negociaciones-porque-afectan-derechos-millones-ciudadanos-20261215140955.html"
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMm5TRWVhSE1vdG40d2RiVnRyVXQxRjN4UUVYSUtmOV9vRFUxVG1xVUh4MXQxb19aRjRRa01nQk9yUmtESjhmZUpOQklhb1N1amhJakdBeUhzVUdEWU1ka2RUeU4tc0Y1WWk4cTFXWHRfR0xMdGNfTkpiSXMyckJ6dExmT05hTnJ6c3dtVFVWWEwtZms?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVGhQeGtZVVlsSDJTd1VyVXU3RnBpNEp5MFBqXzZNcXlnZDU4ckNHWFpqLU1OS1ZnWWhlZkZZUW1BcUlOQTFRdjZybF84NTZLWDR2V01nVU9lLXh1eEEwaFNxbk1VS0E2VFVpaHEyRmZLYXUtaGt4M3J2WmVLWHExRlQ1ZDdWU01ObV9FanBlaE9nVVJmcTZYNF85ODFkdWtq?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSWFhQlVSTU52czhJbktValJlc3V5bE9xckNzUjdiT0NBSFhDUzhkWjVQOUhlX2NWbUNfTlF4bzJUTHZaamZ0UGE4QWVucVM5TmVtejRld0hwWTV0bVg0VG9lenNhQXRES3NIQVppcWd1WHhHbno0WXlSSE1jQmhOLWhvU280WmdnV0tYYmF6NS1uWHJKQWk1RW5OVEdleFE3emZjalRYLUU0Mm16Ny0zbWY1cVVsNVhlXzdweEIyeHlETjdB?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS2tHWWpRZ0g4cG1ZU2N2Q01wNWVxLWtOdTZQNTBmWFBWTHE4dlVZS3VsMmNneEF5S3VwNTNBNnVBNkdFejg5SHkzM1FHUUdybDVkMEdmZVBPN0ZXSUxVNjZLbFJWbGtZeHY3cC1mQmZkTXN2UjJPMFA5YUN3LVQ3Z05XWnBlVzV1S3V5b0VETUxVWkJaNjlxU05lWU4zWUhYeUVrZGVFRl9lYkNUS01VMnZ4cEFoZw?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYzBjcE5CZG9yc0MzWlhMUHZzd0pXNjEyNkNzN3BRYWowY3ZrSnVReUJCLW5ILUdiVktnQmZ3eGhibXo3ZnJ0X3F0WlJYRGJHd0RuM0JaTGwyY2drdGV1MTM5N0FBTnYzb21Sc2V1YWo4TFpMQldZU3drVHhKbW9MLWJYRHVTVE1XY09PY3JMVDJ2NUUxeVJwWkhfZ3N2VHFMMGZ3VEJ6NjJkNnkwM0NJXw?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcWhYNmNxa29UNU5fWUxwamVFanFiaDFLWHR1OWJCUXl5Nk4tQ0hvNlVMOS11Q0hSNDdMSGVHRWlwX0hwTHFLNVAyR19rWUVHRmQtRERKMm40UG44YWpLX0dBME83V0daWk5KUDdmczl4UUxXcm9CYWJXT0JXNVI1WFVOc3ZFUzNNWkluN01veUdQQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUE10czBuOFhpLXVKb2RKS0E2QnR4c05tVFZOZXpqSVBEbDJqOF9uQ2E0T0ItVG81dXZWNGlwTjkwVl83VVE1UXFWdDNISVVFMUxzcnpGWjlsTDRMZGlfZG9aZ0pON0x1UDB5eWFmWXQ3MjE0N1BqVHZvbHMwaXhvV0RUWjR1RkVIdElR?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnVmeXdkVjNyM0NnVGVKRE1MVVdpYlpya1dieGpZV2s3cm9aQzZNOFlUZ2Fid0xVaVpjMDZ6TnMxemZDWmFTbWR6NGFHRjJ2dWx1dGV3b2VHMlo2SDNweXBpZzB4MzJ2TVgxbVpzUFhiTWZxMEhpZEc0cS1pSFNfS2lMU2xWVUN4OExlVDhFeWxlZzJSYkE?oc=5"
    ],
    "zametki": [
     {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno exige \"transparencia\" a PP y Vox en sus negociaciones porque afectan a \"derechos de millones ciudadanos\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-exige-transparencia-pp-vox-negociaciones-porque-afectan-derechos-millones-ciudadanos-20261215140955.html",
-     "vremya": "2026-12-15T13:09Z"
+     "izd": "RTVE",
+     "zagolovok": "Distrito Carabanchel en Moratalaz: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMm5TRWVhSE1vdG40d2RiVnRyVXQxRjN4UUVYSUtmOV9vRFUxVG1xVUh4MXQxb19aRjRRa01nQk9yUmtESjhmZUpOQklhb1N1amhJakdBeUhzVUdEWU1ka2RUeU4tc0Y1WWk4cTFXWHRfR0xMdGNfTkpiSXMyckJ6dExmT05hTnJ6c3dtVFVWWEwtZms?oc=5",
+     "vremya": "2026-12-15T09:02Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito L'Eixampla en Extramurs: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVGhQeGtZVVlsSDJTd1VyVXU3RnBpNEp5MFBqXzZNcXlnZDU4ckNHWFpqLU1OS1ZnWWhlZkZZUW1BcUlOQTFRdjZybF84NTZLWDR2V01nVU9lLXh1eEEwaFNxbk1VS0E2VFVpaHEyRmZLYXUtaGt4M3J2WmVLWHExRlQ1ZDdWU01ObV9FanBlaE9nVVJmcTZYNF85ODFkdWtq?oc=5",
+     "vremya": "2026-12-15T09:03Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Poblats del Sud en Campanar: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSWFhQlVSTU52czhJbktValJlc3V5bE9xckNzUjdiT0NBSFhDUzhkWjVQOUhlX2NWbUNfTlF4bzJUTHZaamZ0UGE4QWVucVM5TmVtejRld0hwWTV0bVg0VG9lenNhQXRES3NIQVppcWd1WHhHbno0WXlSSE1jQmhOLWhvU280WmdnV0tYYmF6NS1uWHJKQWk1RW5OVEdleFE3emZjalRYLUU0Mm16Ny0zbWY1cVVsNVhlXzdweEIyeHlETjdB?oc=5",
+     "vremya": "2026-12-15T09:07Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Zaidia en Zaidia: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS2tHWWpRZ0g4cG1ZU2N2Q01wNWVxLWtOdTZQNTBmWFBWTHE4dlVZS3VsMmNneEF5S3VwNTNBNnVBNkdFejg5SHkzM1FHUUdybDVkMEdmZVBPN0ZXSUxVNjZLbFJWbGtZeHY3cC1mQmZkTXN2UjJPMFA5YUN3LVQ3Z05XWnBlVzV1S3V5b0VETUxVWkJaNjlxU05lWU4zWUhYeUVrZGVFRl9lYkNUS01VMnZ4cEFoZw?oc=5",
+     "vremya": "2026-12-15T09:08Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Carret y Alamos en Carret y Alamos: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYzBjcE5CZG9yc0MzWlhMUHZzd0pXNjEyNkNzN3BRYWowY3ZrSnVReUJCLW5ILUdiVktnQmZ3eGhibXo3ZnJ0X3F0WlJYRGJHd0RuM0JaTGwyY2drdGV1MTM5N0FBTnYzb21Sc2V1YWo4TFpMQldZU3drVHhKbW9MLWJYRHVTVE1XY09PY3JMVDJ2NUUxeVJwWkhfZ3N2VHFMMGZ3VEJ6NjJkNnkwM0NJXw?oc=5",
+     "vremya": "2026-12-15T09:19Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Málaga-Este en Victoria: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcWhYNmNxa29UNU5fWUxwamVFanFiaDFLWHR1OWJCUXl5Nk4tQ0hvNlVMOS11Q0hSNDdMSGVHRWlwX0hwTHFLNVAyR19rWUVHRmQtRERKMm40UG44YWpLX0dBME83V0daWk5KUDdmczl4UUxXcm9CYWJXT0JXNVI1WFVOc3ZFUzNNWkluN01veUdQQQ?oc=5",
+     "vremya": "2026-12-15T09:33Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2026 al Congreso | 29N - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUE10czBuOFhpLXVKb2RKS0E2QnR4c05tVFZOZXpqSVBEbDJqOF9uQ2E0T0ItVG81dXZWNGlwTjkwVl83VVE1UXFWdDNISVVFMUxzcnpGWjlsTDRMZGlfZG9aZ0pON0x1UDB5eWFmWXQ3MjE0N1BqVHZvbHMwaXhvV0RUWjR1RkVIdElR?oc=5",
+     "vremya": "2026-12-15T12:37Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Victoria en Ronda I.-Campan: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnVmeXdkVjNyM0NnVGVKRE1MVVdpYlpya1dieGpZV2s3cm9aQzZNOFlUZ2Fid0xVaVpjMDZ6TnMxemZDWmFTbWR6NGFHRjJ2dWx1dGV3b2VHMlo2SDNweXBpZzB4MzJ2TVgxbVpzUFhiTWZxMEhpZEc0cS1pSFNfS2lMU2xWVUN4OExlVDhFeWxlZzJSYkE?oc=5",
+     "vremya": "2026-12-15T13:04Z"
     }
    ]
   },
@@ -402,6 +531,33 @@
      "zagolovok": "Tesla logra el permiso de la UE para implantar su sistema de conducción autónoma",
      "ssylka": "https://www.elmundo.es/motor/2026/12/15/6b21312ce9cf4a23138b4589.html",
      "vremya": "2026-12-15T12:39Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Consejo de Ministros aprueba la subida del 3,5% en las pensiones - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-15T08:36Z",
+   "poslednee": "2026-12-15T12:32Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1kbWMtRVdaMTM4VGhHTGc3Q1V6dEE2Zl9XRTFfUTZUYXBEM0tWMXFhSkQ1Mk5UcExraTRMTENNanBNZERZV2pIQ0RvVXVUTmZBaEROOFRjOWl0c01WdlZiX1J4VWR3OUtfS21iNkExU2FVdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPa2tZT1ZIdXVzTHR3RldvSl91elB3U09VaExQVU94aS1ja3pPX2lVZmJuM0tTa3NCdFppTzg1d24xRzBKbGdxeEVFVGFqRU5Bdi0tZTZEenJlUkQ5LTdkS3lpS1VWU0RNcU9EZ0k2ZWU1NUtSWmlzT3U0c29wU0d4Zktobk1hdTBmcDd3Q3QtQ0NwbEFzQWhleGJDQU1BX29PTUFGSDFPWE4xSXAtdnFsRWNiMnVkalEtNjJJUHZnNFhlM2dOZlZrT2R1WHNMVmVIdncwakhMVkVZR0xwWGgwNUZxNlNONW1fSlZUdUdnVTNXdnhRUm1MLWdETjhRbHZxeVpLWG1Yam9oRWNLemFObG1iTFdWMlpjOTA0RER2REpNX2NTVFEweXpqdjN2T2pGdjQtMzFXTmg?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "CONSEJO DE MINISTROS - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kbWMtRVdaMTM4VGhHTGc3Q1V6dEE2Zl9XRTFfUTZUYXBEM0tWMXFhSkQ1Mk5UcExraTRMTENNanBNZERZV2pIQ0RvVXVUTmZBaEROOFRjOWl0c01WdlZiX1J4VWR3OUtfS21iNkExU2FVdw?oc=5",
+     "vremya": "2026-12-15T08:36Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Consejo de Ministros aprueba la subida del 3,5% en las pensiones - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPa2tZT1ZIdXVzTHR3RldvSl91elB3U09VaExQVU94aS1ja3pPX2lVZmJuM0tTa3NCdFppTzg1d24xRzBKbGdxeEVFVGFqRU5Bdi0tZTZEenJlUkQ5LTdkS3lpS1VWU0RNcU9EZ0k2ZWU1NUtSWmlzT3U0c29wU0d4Zktobk1hdTBmcDd3Q3QtQ0NwbEFzQWhleGJDQU1BX29PTUFGSDFPWE4xSXAtdnFsRWNiMnVkalEtNjJJUHZnNFhlM2dOZlZrT2R1WHNMVmVIdncwakhMVkVZR0xwWGgwNUZxNlNONW1fSlZUdUdnVTNXdnhRUm1MLWdETjhRbHZxeVpLWG1Yam9oRWNLemFObG1iTFdWMlpjOTA0RER2REpNX2NTVFEweXpqdjN2T2pGdjQtMzFXTmg?oc=5",
+     "vremya": "2026-12-15T12:32Z"
     }
    ]
   },
@@ -533,61 +689,6 @@
    ]
   },
   {
-   "tema": "Distrito Málaga-Este en Victoria: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-15T09:02Z",
-   "poslednee": "2026-12-15T09:33Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMm5TRWVhSE1vdG40d2RiVnRyVXQxRjN4UUVYSUtmOV9vRFUxVG1xVUh4MXQxb19aRjRRa01nQk9yUmtESjhmZUpOQklhb1N1amhJakdBeUhzVUdEWU1ka2RUeU4tc0Y1WWk4cTFXWHRfR0xMdGNfTkpiSXMyckJ6dExmT05hTnJ6c3dtVFVWWEwtZms?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVGhQeGtZVVlsSDJTd1VyVXU3RnBpNEp5MFBqXzZNcXlnZDU4ckNHWFpqLU1OS1ZnWWhlZkZZUW1BcUlOQTFRdjZybF84NTZLWDR2V01nVU9lLXh1eEEwaFNxbk1VS0E2VFVpaHEyRmZLYXUtaGt4M3J2WmVLWHExRlQ1ZDdWU01ObV9FanBlaE9nVVJmcTZYNF85ODFkdWtq?oc=5",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSWFhQlVSTU52czhJbktValJlc3V5bE9xckNzUjdiT0NBSFhDUzhkWjVQOUhlX2NWbUNfTlF4bzJUTHZaamZ0UGE4QWVucVM5TmVtejRld0hwWTV0bVg0VG9lenNhQXRES3NIQVppcWd1WHhHbno0WXlSSE1jQmhOLWhvU280WmdnV0tYYmF6NS1uWHJKQWk1RW5OVEdleFE3emZjalRYLUU0Mm16Ny0zbWY1cVVsNVhlXzdweEIyeHlETjdB?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS2tHWWpRZ0g4cG1ZU2N2Q01wNWVxLWtOdTZQNTBmWFBWTHE4dlVZS3VsMmNneEF5S3VwNTNBNnVBNkdFejg5SHkzM1FHUUdybDVkMEdmZVBPN0ZXSUxVNjZLbFJWbGtZeHY3cC1mQmZkTXN2UjJPMFA5YUN3LVQ3Z05XWnBlVzV1S3V5b0VETUxVWkJaNjlxU05lWU4zWUhYeUVrZGVFRl9lYkNUS01VMnZ4cEFoZw?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYzBjcE5CZG9yc0MzWlhMUHZzd0pXNjEyNkNzN3BRYWowY3ZrSnVReUJCLW5ILUdiVktnQmZ3eGhibXo3ZnJ0X3F0WlJYRGJHd0RuM0JaTGwyY2drdGV1MTM5N0FBTnYzb21Sc2V1YWo4TFpMQldZU3drVHhKbW9MLWJYRHVTVE1XY09PY3JMVDJ2NUUxeVJwWkhfZ3N2VHFMMGZ3VEJ6NjJkNnkwM0NJXw?oc=5",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcWhYNmNxa29UNU5fWUxwamVFanFiaDFLWHR1OWJCUXl5Nk4tQ0hvNlVMOS11Q0hSNDdMSGVHRWlwX0hwTHFLNVAyR19rWUVHRmQtRERKMm40UG44YWpLX0dBME83V0daWk5KUDdmczl4UUxXcm9CYWJXT0JXNVI1WFVOc3ZFUzNNWkluN01veUdQQQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Carabanchel en Moratalaz: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMm5TRWVhSE1vdG40d2RiVnRyVXQxRjN4UUVYSUtmOV9vRFUxVG1xVUh4MXQxb19aRjRRa01nQk9yUmtESjhmZUpOQklhb1N1amhJakdBeUhzVUdEWU1ka2RUeU4tc0Y1WWk4cTFXWHRfR0xMdGNfTkpiSXMyckJ6dExmT05hTnJ6c3dtVFVWWEwtZms?oc=5",
-     "vremya": "2026-12-15T09:02Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito L'Eixampla en Extramurs: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVGhQeGtZVVlsSDJTd1VyVXU3RnBpNEp5MFBqXzZNcXlnZDU4ckNHWFpqLU1OS1ZnWWhlZkZZUW1BcUlOQTFRdjZybF84NTZLWDR2V01nVU9lLXh1eEEwaFNxbk1VS0E2VFVpaHEyRmZLYXUtaGt4M3J2WmVLWHExRlQ1ZDdWU01ObV9FanBlaE9nVVJmcTZYNF85ODFkdWtq?oc=5",
-     "vremya": "2026-12-15T09:03Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Poblats del Sud en Campanar: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSWFhQlVSTU52czhJbktValJlc3V5bE9xckNzUjdiT0NBSFhDUzhkWjVQOUhlX2NWbUNfTlF4bzJUTHZaamZ0UGE4QWVucVM5TmVtejRld0hwWTV0bVg0VG9lenNhQXRES3NIQVppcWd1WHhHbno0WXlSSE1jQmhOLWhvU280WmdnV0tYYmF6NS1uWHJKQWk1RW5OVEdleFE3emZjalRYLUU0Mm16Ny0zbWY1cVVsNVhlXzdweEIyeHlETjdB?oc=5",
-     "vremya": "2026-12-15T09:07Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Zaidia en Zaidia: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS2tHWWpRZ0g4cG1ZU2N2Q01wNWVxLWtOdTZQNTBmWFBWTHE4dlVZS3VsMmNneEF5S3VwNTNBNnVBNkdFejg5SHkzM1FHUUdybDVkMEdmZVBPN0ZXSUxVNjZLbFJWbGtZeHY3cC1mQmZkTXN2UjJPMFA5YUN3LVQ3Z05XWnBlVzV1S3V5b0VETUxVWkJaNjlxU05lWU4zWUhYeUVrZGVFRl9lYkNUS01VMnZ4cEFoZw?oc=5",
-     "vremya": "2026-12-15T09:08Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Carret y Alamos en Carret y Alamos: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYzBjcE5CZG9yc0MzWlhMUHZzd0pXNjEyNkNzN3BRYWowY3ZrSnVReUJCLW5ILUdiVktnQmZ3eGhibXo3ZnJ0X3F0WlJYRGJHd0RuM0JaTGwyY2drdGV1MTM5N0FBTnYzb21Sc2V1YWo4TFpMQldZU3drVHhKbW9MLWJYRHVTVE1XY09PY3JMVDJ2NUUxeVJwWkhfZ3N2VHFMMGZ3VEJ6NjJkNnkwM0NJXw?oc=5",
-     "vremya": "2026-12-15T09:19Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Málaga-Este en Victoria: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcWhYNmNxa29UNU5fWUxwamVFanFiaDFLWHR1OWJCUXl5Nk4tQ0hvNlVMOS11Q0hSNDdMSGVHRWlwX0hwTHFLNVAyR19rWUVHRmQtRERKMm40UG44YWpLX0dBME83V0daWk5KUDdmczl4UUxXcm9CYWJXT0JXNVI1WFVOc3ZFUzNNWkluN01veUdQQQ?oc=5",
-     "vremya": "2026-12-15T09:33Z"
-    }
-   ]
-  },
-  {
    "tema": "El testamento de Harald de Noruega redefine la distribución de residencias reales y cuál será el nuevo hogar de la reina Sonia",
    "izdaniy": 1,
    "izdaniya": [
@@ -708,26 +809,6 @@
    ]
   },
   {
-   "tema": "CONSEJO DE MINISTROS - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-15T08:36Z",
-   "poslednee": "2026-12-15T08:36Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE1kbWMtRVdaMTM4VGhHTGc3Q1V6dEE2Zl9XRTFfUTZUYXBEM0tWMXFhSkQ1Mk5UcExraTRMTENNanBNZERZV2pIQ0RvVXVUTmZBaEROOFRjOWl0c01WdlZiX1J4VWR3OUtfS21iNkExU2FVdw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "CONSEJO DE MINISTROS - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kbWMtRVdaMTM4VGhHTGc3Q1V6dEE2Zl9XRTFfUTZUYXBEM0tWMXFhSkQ1Mk5UcExraTRMTENNanBNZERZV2pIQ0RvVXVUTmZBaEROOFRjOWl0c01WdlZiX1J4VWR3OUtfS21iNkExU2FVdw?oc=5",
-     "vremya": "2026-12-15T08:36Z"
-    }
-   ]
-  },
-  {
    "tema": "El Gobierno de Eisenkot deroga la ley de Netanyahu que limitaba el poder de la Fiscalía General - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
@@ -744,26 +825,6 @@
      "zagolovok": "El Gobierno de Eisenkot deroga la ley de Netanyahu que limitaba el poder de la Fiscalía General - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd1UyUldKdGpxTzIwVXBDeXNlcGlKVXhDQVQtY2MtZHczbmdFNlByaDlpazdSdzFXQUVYWDZsWGV0Wm9OYzJGaWc0UmNTVGhPNVpCWllHV3JGcUhmZHYwWHpZeXRyU0x1bmZiMlpnRHZGN0xUcklHdFU1T0pCQjVGWnQycWFCMkhuc0MyRndEQm1RakRyRHlsamtpY0JOLWNhR3BockVLUko1a1dYUHRlUTg4SUloVlZoZWFaRHBkaGM?oc=5",
      "vremya": "2026-12-15T08:28Z"
-    }
-   ]
-  },
-  {
-   "tema": "Entra en vigor el régimen sancionador andaluz por agresiones a sanitarios, con multas de hasta 60.000 euros",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-15T08:17Z",
-   "poslednee": "2026-12-15T08:17Z",
-   "ssylki": [
-    "https://www.20minutos.es/andalucia/sevilla/entra-vigor-regimen-sancionador-andaluz-agresiones-sanitarios-multas-hasta-60-000-euros_7073514_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Entra en vigor el régimen sancionador andaluz por agresiones a sanitarios, con multas de hasta 60.000 euros",
-     "ssylka": "https://www.20minutos.es/andalucia/sevilla/entra-vigor-regimen-sancionador-andaluz-agresiones-sanitarios-multas-hasta-60-000-euros_7073514_0.html",
-     "vremya": "2026-12-15T08:17Z"
     }
    ]
   }
