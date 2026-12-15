@@ -1,16 +1,56 @@
 {
- "obnovleno": "2026-12-15T07:11Z",
+ "obnovleno": "2026-12-15T07:31Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 7 свежих",
-  "RTVE: 2 подходящих из 45 свежих",
-  "El País: 0 подходящих из 4 свежих",
+  "EFE: 2 подходящих из 11 свежих",
+  "RTVE: 1 подходящих из 54 свежих",
+  "El País: 0 подходящих из 5 свежих",
   "El Mundo: 1 подходящих из 2 свежих",
-  "20minutos: 0 подходящих из 15 свежих",
-  "Europa Press: 0 подходящих из 1 свежих",
+  "20minutos: 1 подходящих из 18 свежих",
+  "Europa Press: 0 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "El Congreso de Derecho de la Discapacidad reivindica la Convención de la ONU 20 años después: \"Es lo mejor que nos ha pasado\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-15T07:17Z",
+   "poslednee": "2026-12-15T07:17Z",
+   "ssylki": [
+    "https://www.20minutos.es/capaces/congreso-derecho-discapacidad-reivindica-convencion-onu-20-anos-despues-es-mejor-que-nos-ha-pasado_7073482_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Congreso de Derecho de la Discapacidad reivindica la Convención de la ONU 20 años después: \"Es lo mejor que nos ha pasado\"",
+     "ssylka": "https://www.20minutos.es/capaces/congreso-derecho-discapacidad-reivindica-convencion-onu-20-anos-despues-es-mejor-que-nos-ha-pasado_7073482_0.html",
+     "vremya": "2026-12-15T07:17Z"
+    }
+   ]
+  },
+  {
+   "tema": "Seis comunidades en aviso por nieblas o por frío, con mínimas de hasta 6 grados bajo cero - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-15T07:10Z",
+   "poslednee": "2026-12-15T07:10Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Id3J3YVNkaWVycWNhR3BQcVlISHVCU09vemJWRnd3Yi02emQwVVZGZS1QU1o4QUFfYkhTVVg4TUxQVHQzOXBleXpZcTE2eWd4VGhJY2VadklYS2g0NHE1TmxRbkFnOVdoc3NqRW5PeTY0NDhQUHJocVN5ZDdYQQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Seis comunidades en aviso por nieblas o por frío, con mínimas de hasta 6 grados bajo cero - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Id3J3YVNkaWVycWNhR3BQcVlISHVCU09vemJWRnd3Yi02emQwVVZGZS1QU1o4QUFfYkhTVVg4TUxQVHQzOXBleXpZcTE2eWd4VGhJY2VadklYS2g0NHE1TmxRbkFnOVdoc3NqRW5PeTY0NDhQUHJocVN5ZDdYQQ?oc=5",
+     "vremya": "2026-12-15T07:10Z"
+    }
+   ]
+  },
   {
    "tema": "El Gobierno aprobará este martes la subida de las pensiones del 3,5 % para 2027 - EFE - Agencia de noticias",
    "izdaniy": 1,
