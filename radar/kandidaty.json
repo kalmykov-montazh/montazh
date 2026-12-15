@@ -1,59 +1,16 @@
 {
- "obnovleno": "2026-12-15T19:50Z",
+ "obnovleno": "2026-12-15T20:10Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 18 свежих",
-  "RTVE: 7 подходящих из 97 свежих",
-  "El País: 0 подходящих из 14 свежих",
+  "EFE: 2 подходящих из 14 свежих",
+  "RTVE: 5 подходящих из 93 свежих",
+  "El País: 0 подходящих из 15 свежих",
   "El Mundo: 0 подходящих из 6 свежих",
-  "20minutos: 5 подходящих из 24 свежих",
-  "Europa Press: 0 подходящих из 5 свежих",
+  "20minutos: 4 подходящих из 22 свежих",
+  "Europa Press: 0 подходящих из 6 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
-  {
-   "tema": "Abando en Bizkaia: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-   "izdaniy": 3,
-   "izdaniya": [
-    "20minutos",
-    "El Mundo",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-15T13:57Z",
-   "poslednee": "2026-12-15T16:29Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYTBEM0FDWWRFMHhKR1ctSzU1dkZwQ29rTUdmQms5ZzQxTURLWHBIU1BLWDNqblMtN3pnZ2toYkg3blYtNElKeEhLUHlnTS1LbV9uSWJ1NzVfam4yaUE0V2k2aGIyX2EySlBmQVROMllPcFZGQ25rakFyX3dCaXRpTkFpNnp2Z2dyNWcyY25RcGl5UnVZZkhBY2NkaTEyZlJIVEEzWmpYdWEzUQ?oc=5",
-    "https://www.20minutos.es/melilla/vox-recurre-supremo-las-elecciones-melilla-exige-su-nulidad-repeticion-electoral-ciudad-autonoma_7073781_0.html",
-    "https://www.elmundo.es/espana/2026/12/15/6b21543be9cf4acb1f8b4576.html",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMzBRWnFLMS1Mb3VUSDJDemV6cm1iOE5NSmhyOVNXWTlHbTc0NmhENm9vNWYtNE5mZkNTUkV0dHZxbWl5X0ZNTWNKRUxWRjFfTGx2bWIzenFjNU9VTmhzODBkek5Fb3FTalpZODFVMm9FZU5SeDZIWF95NmhrckFCMG4tZmdINl9ibWJJdmIwekdEQQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Vox pide a la Junta Electoral de Melilla que eleve al Supremo los resultados de las elecciones - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYTBEM0FDWWRFMHhKR1ctSzU1dkZwQ29rTUdmQms5ZzQxTURLWHBIU1BLWDNqblMtN3pnZ2toYkg3blYtNElKeEhLUHlnTS1LbV9uSWJ1NzVfam4yaUE0V2k2aGIyX2EySlBmQVROMllPcFZGQ25rakFyX3dCaXRpTkFpNnp2Z2dyNWcyY25RcGl5UnVZZkhBY2NkaTEyZlJIVEEzWmpYdWEzUQ?oc=5",
-     "vremya": "2026-12-15T13:57Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Vox pide a la Junta Electoral que eleve hasta el Supremo los resultados del 29N en Melilla: exige su nulidad y la repetición de las elecciones",
-     "ssylka": "https://www.20minutos.es/melilla/vox-recurre-supremo-las-elecciones-melilla-exige-su-nulidad-repeticion-electoral-ciudad-autonoma_7073781_0.html",
-     "vremya": "2026-12-15T14:29Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Vox recurre ante el Supremo los resultados de las elecciones en Melilla y pide repetirlas en tres meses",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/15/6b21543be9cf4acb1f8b4576.html",
-     "vremya": "2026-12-15T16:04Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Abando en Bizkaia: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMzBRWnFLMS1Mb3VUSDJDemV6cm1iOE5NSmhyOVNXWTlHbTc0NmhENm9vNWYtNE5mZkNTUkV0dHZxbWl5X0ZNTWNKRUxWRjFfTGx2bWIzenFjNU9VTmhzODBkek5Fb3FTalpZODFVMm9FZU5SeDZIWF95NmhrckFCMG4tZmdINl9ibWJJdmIwekdEQQ?oc=5",
-     "vremya": "2026-12-15T16:29Z"
-    }
-   ]
-  },
   {
    "tema": "Vox advierte al PP: no entraremos en gobierno si el PPE decide las políticas - RTVE Stories",
    "izdaniy": 2,
@@ -135,6 +92,54 @@
      "zagolovok": "Renfe recupera los 22 servicios de trenes Avant diarios entre Madrid, Ciudad Real y Puertollano desde este jueves",
      "ssylka": "https://www.20minutos.es/nacional/renfe-recupera-los-22-servicios-trenes-avant-diarios-entre-madrid-ciudad-real-puertollano-desde-este-jueves_7073862_0.html",
      "vremya": "2026-12-15T16:18Z"
+    }
+   ]
+  },
+  {
+   "tema": "Vox recurre ante el Supremo los resultados de las elecciones en Melilla y pide repetirlas en tres meses",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-15T14:29Z",
+   "poslednee": "2026-12-15T16:04Z",
+   "ssylki": [
+    "https://www.20minutos.es/melilla/vox-recurre-supremo-las-elecciones-melilla-exige-su-nulidad-repeticion-electoral-ciudad-autonoma_7073781_0.html",
+    "https://www.elmundo.es/espana/2026/12/15/6b21543be9cf4acb1f8b4576.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Vox pide a la Junta Electoral que eleve hasta el Supremo los resultados del 29N en Melilla: exige su nulidad y la repetición de las elecciones",
+     "ssylka": "https://www.20minutos.es/melilla/vox-recurre-supremo-las-elecciones-melilla-exige-su-nulidad-repeticion-electoral-ciudad-autonoma_7073781_0.html",
+     "vremya": "2026-12-15T14:29Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Vox recurre ante el Supremo los resultados de las elecciones en Melilla y pide repetirlas en tres meses",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/15/6b21543be9cf4acb1f8b4576.html",
+     "vremya": "2026-12-15T16:04Z"
+    }
+   ]
+  },
+  {
+   "tema": "'Mi-Ley', una protesta artística contra medidas del Gobierno Milei en Argentina - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-15T20:03Z",
+   "poslednee": "2026-12-15T20:03Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hMjlmeHNkT3Z0NFM5ZmljUGtrRmY2bklUdVNQZ0VVeEJsbnJRYng4NGhFaU1JZzlLLWNuVFNEQlRJWlktUzdPd2xmRVZfQXU2TWtDZnI0a255VUlnVDBvVmtURDZFUWpBMnNFaktaTEdaM1FzcTV6bF9Fa1NlSnM?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "'Mi-Ley', una protesta artística contra medidas del Gobierno Milei en Argentina - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hMjlmeHNkT3Z0NFM5ZmljUGtrRmY2bklUdVNQZ0VVeEJsbnJRYng4NGhFaU1JZzlLLWNuVFNEQlRJWlktUzdPd2xmRVZfQXU2TWtDZnI0a255VUlnVDBvVmtURDZFUWpBMnNFaktaTEdaM1FzcTV6bF9Fa1NlSnM?oc=5",
+     "vremya": "2026-12-15T20:03Z"
     }
    ]
   },
@@ -481,6 +486,26 @@
    ]
   },
   {
+   "tema": "Abando en Bizkaia: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-15T16:29Z",
+   "poslednee": "2026-12-15T16:29Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMzBRWnFLMS1Mb3VUSDJDemV6cm1iOE5NSmhyOVNXWTlHbTc0NmhENm9vNWYtNE5mZkNTUkV0dHZxbWl5X0ZNTWNKRUxWRjFfTGx2bWIzenFjNU9VTmhzODBkek5Fb3FTalpZODFVMm9FZU5SeDZIWF95NmhrckFCMG4tZmdINl9ibWJJdmIwekdEQQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Abando en Bizkaia: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMzBRWnFLMS1Mb3VUSDJDemV6cm1iOE5NSmhyOVNXWTlHbTc0NmhENm9vNWYtNE5mZkNTUkV0dHZxbWl5X0ZNTWNKRUxWRjFfTGx2bWIzenFjNU9VTmhzODBkek5Fb3FTalpZODFVMm9FZU5SeDZIWF95NmhrckFCMG4tZmdINl9ibWJJdmIwekdEQQ?oc=5",
+     "vremya": "2026-12-15T16:29Z"
+    }
+   ]
+  },
+  {
    "tema": "Eiffage, constructora de 'Madring', mira hacia el mantenimiento ferroviario a la espera de tener los permisos para licitar con Adif",
    "izdaniy": 1,
    "izdaniya": [
@@ -624,113 +649,6 @@
      "zagolovok": "Rusos y ucranianos efectúan el mayor canje de prisioneros de toda la guerra - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iVHlmXzJHX0thLWRVcV8wdkJGSHk1NkF5eWdLTVMxQ19aSER3Z1NWVzhybTBOUW0xREVFSzUwVjNoUmd3Qk9FQ0VxaURjYWtzUlN1RHdfRTlHc09sYWg5a2JJNzhzMVhlcWRkX1JGM1E5Z0ZjeExF?oc=5",
      "vremya": "2026-12-15T14:17Z"
-    }
-   ]
-  },
-  {
-   "tema": "La fiscal de Sala de Menores pide retrasar la edad del primer móvil y exige contundencia al nuevo Gobierno ante el abuso sexual online",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-15T14:08Z",
-   "poslednee": "2026-12-15T14:08Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/fiscal-sala-menores-pide-retrasar-edad-primer-movil-exige-contundencia-nuevo-gobierno-ante-abuso-sexual-online_7073720_0.html",
-    "https://www.20minutos.es/nacional/fiscal-sala-menores-pide-retrasar-edad-primer-movil-exige-contundencia-nuevo-gobierno-ante-abuso-sexual-online_7073720_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Piden retrasar la edad del primer móvil y exigen al Gobierno contundencia ante el abuso sexual online",
-     "ssylka": "https://www.20minutos.es/nacional/fiscal-sala-menores-pide-retrasar-edad-primer-movil-exige-contundencia-nuevo-gobierno-ante-abuso-sexual-online_7073720_0.html",
-     "vremya": "2026-12-15T14:08Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La fiscal de Sala de Menores pide retrasar la edad del primer móvil y exige contundencia al nuevo Gobierno ante el abuso sexual online",
-     "ssylka": "https://www.20minutos.es/nacional/fiscal-sala-menores-pide-retrasar-edad-primer-movil-exige-contundencia-nuevo-gobierno-ante-abuso-sexual-online_7073720_0.html",
-     "vremya": "2026-12-15T14:08Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los docentes de Madrid siguen firmes tras más de 60 días de huelga educativa: “La Comunidad no nos escucha”",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-15T14:02Z",
-   "poslednee": "2026-12-15T14:02Z",
-   "ssylki": [
-    "https://elpais.com/educacion/2026-12-15/los-docentes-de-madrid-siguen-firmes-tras-mas-de-60-dias-de-huelga-educativa-la-comunidad-no-nos-escucha.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Los docentes de Madrid siguen firmes tras más de 60 días de huelga educativa: “La Comunidad no nos escucha”",
-     "ssylka": "https://elpais.com/educacion/2026-12-15/los-docentes-de-madrid-siguen-firmes-tras-mas-de-60-dias-de-huelga-educativa-la-comunidad-no-nos-escucha.html",
-     "vremya": "2026-12-15T14:02Z"
-    }
-   ]
-  },
-  {
-   "tema": "El IPC baja al 4,4% en noviembre de 2026 en Castilla la Mancha - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-15T14:01Z",
-   "poslednee": "2026-12-15T14:01Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOXFFeU9mV2dKdmpRZ2dReGcwWlRkTGhZX2JzQmFaVDZ4NjQwX3hMaXNGZ29MQks1XzY2bnNveUh1bVNielM2dTNEOUtFMk93d1loaFBtbGtaUG5mMkhHdWF1eGlzc1pLNGdIYm1rQ2cxRHNGMWFWeEw1dHFuTXJ6VmM1WG1GOUxfTm8zZkZ0em1SeVJOOEtOUS1WeGhYNVZUcnI3T3BR?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El IPC baja al 4,4% en noviembre de 2026 en Castilla la Mancha - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOXFFeU9mV2dKdmpRZ2dReGcwWlRkTGhZX2JzQmFaVDZ4NjQwX3hMaXNGZ29MQks1XzY2bnNveUh1bVNielM2dTNEOUtFMk93d1loaFBtbGtaUG5mMkhHdWF1eGlzc1pLNGdIYm1rQ2cxRHNGMWFWeEw1dHFuTXJ6VmM1WG1GOUxfTm8zZkZ0em1SeVJOOEtOUS1WeGhYNVZUcnI3T3BR?oc=5",
-     "vremya": "2026-12-15T14:01Z"
-    }
-   ]
-  },
-  {
-   "tema": "El primer Gobierno de AfD exhibe su hoja de ruta: aulas divididas, una oficina de remigración y deportaciones",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-15T13:59Z",
-   "poslednee": "2026-12-15T13:59Z",
-   "ssylki": [
-    "https://www.20minutos.es/internacional/primer-gobierno-afd-alemania-exhibe-su-hoja-ruta-oficina-remigracion-deportaciones-aulas-divididas_7073774_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El primer Gobierno de AfD exhibe su hoja de ruta: aulas divididas, una oficina de remigración y deportaciones",
-     "ssylka": "https://www.20minutos.es/internacional/primer-gobierno-afd-alemania-exhibe-su-hoja-ruta-oficina-remigracion-deportaciones-aulas-divididas_7073774_0.html",
-     "vremya": "2026-12-15T13:59Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Iglesia recaudó vía IRPF un 9,6 % más en 2025 que un año antes - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T13:59Z",
-   "poslednee": "2026-12-15T13:59Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE90WHdoN2h0NWQ0c3RIU0pxb0xGd1kyU1AtaXNwUzlmVzhucDRBdlhwYkdLS1VPdmZGTnNJLW15QjNnYWJHaDJXQVY1c2hKbVBYUWE5YkJzREt6TVhmbkdmVFQ3djV2WlVWSTdVQi04S19yMzdpSlBJQ3ZR?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La Iglesia recaudó vía IRPF un 9,6 % más en 2025 que un año antes - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90WHdoN2h0NWQ0c3RIU0pxb0xGd1kyU1AtaXNwUzlmVzhucDRBdlhwYkdLS1VPdmZGTnNJLW15QjNnYWJHaDJXQVY1c2hKbVBYUWE5YkJzREt6TVhmbkdmVFQ3djV2WlVWSTdVQi04S19yMzdpSlBJQ3ZR?oc=5",
-     "vremya": "2026-12-15T13:59Z"
     }
    ]
   }
