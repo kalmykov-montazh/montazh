@@ -1,12 +1,13 @@
 {
- "obnovleno": "2026-12-15T21:31Z",
+ "obnovleno": "2026-12-15T21:51Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 23 свежих",
-  "RTVE: 0 подходящих из 63 свежих",
-  "El País: 0 подходящих из 12 свежих",
+  "EFE: 2 подходящих из 21 свежих",
+  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "RTVE: 0 подходящих из 0 свежих",
+  "El País: 0 подходящих из 11 свежих",
   "El Mundo: 1 подходящих из 8 свежих",
-  "20minutos: 2 подходящих из 8 свежих",
+  "20minutos: 2 подходящих из 10 свежих",
   "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
@@ -23,7 +24,9 @@
    "ssylki": [
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeXJvRTNNbkZ6MUZReGpkbzZfZ2F1cjFYeTdqTTNEMklyWm9zd1BDYS1KU1p1YUFhOF90V1ZIby1fcHRKSFF5QndnbVJSMGJZeHZtNkhFN2FlZHd1b0Z5eDFjVWpKQi00ck5YUG04dFd5VXZsVzhmSEZGakRWUkNTbV9IX2g?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakR5cklPMjFwNzRqbGJMc0pKRzA1c1V5Yy1lZHZ6VUlNUDFqNGRBbF9ucG5Jdlo0UTVnZGdDcGdPTi1QM2Q4enBvbDZMcDRZTjRYWHpWQW1XcE5GODVBbzdaaG1OV0xwMVNiOXB1M0FnNnA1OFdNQkI5MnY5c05pYkVmNVk?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUEdSdzNDVy13SGc5VkhwLXhOSVc1ODVQS3lmVXd6UnRsQlBKMGc2MkZOeGdJYVJlN0J6REZDaW14TGJEU0pmZFpsMWR2emVadGt0NExpN3BCNmdvNmF0cVBXcmlnSFh2QjJiampWZERyVWN5UXNrR1I2cl9wOGo0bU83YU0?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakpWUUVSSkJsZVlpVUE5aVVPZ0JMUjVMeFY4SG5aUTI3SkphWGZxb0xEZXZiYUF5RGtLX2tWS1VNRkxhZ3V5eHdTR2tTcVF3Vk13a2xLQjRtR1VleE8zd1RLc2xObGRyc2ltTVh6M0hzMndDN05mQ1JJeEhzellkeTdQaFo?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxONDIwQzhPY1EyYmt6ZkhSZTl5bnV6LUlHMGE5aEtXWDItLVJ3Q1J4ZkQ2dDRJdy1LLVNUYXVmdzNzNTZDT1BhQU5fWl84Uzd6SjJDVFlEWVIzRnBCNWYwWWxsQ0h5d1MxX0ppcG1vZkpZWjBzMmZoN3lXSGlZNVctMnR0T3Q?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2ZUpyZWdUNERTcGNTakc4Zkt0Y0hhUmVUWG1pbWs4ckM5YVpwZUtab2ZxWndvNUdNUGdUNGNoeENlZ3Nxd1YwMEl1N3FvQVhFVUViWEF5UHE4UHpGaVVsNy1zYUdqeWh1cS1odmRFRnZzeUVTVk1jRg?oc=5"
    ],
    "zametki": [
@@ -41,9 +44,21 @@
     },
     {
      "izd": "RTVE",
+     "zagolovok": "🏠 El Monopoly gallego de la mujer de Feijóo: 13 viviendas valoradas en 10 millones de euros - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUEdSdzNDVy13SGc5VkhwLXhOSVc1ODVQS3lmVXd6UnRsQlBKMGc2MkZOeGdJYVJlN0J6REZDaW14TGJEU0pmZFpsMWR2emVadGt0NExpN3BCNmdvNmF0cVBXcmlnSFh2QjJiampWZERyVWN5UXNrR1I2cl9wOGo0bU83YU0?oc=5",
+     "vremya": "2026-12-15T18:16Z"
+    },
+    {
+     "izd": "RTVE",
      "zagolovok": "Luengo denuncia ataques a su vivienda y teme que se repitan antes de las elecciones - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakpWUUVSSkJsZVlpVUE5aVVPZ0JMUjVMeFY4SG5aUTI3SkphWGZxb0xEZXZiYUF5RGtLX2tWS1VNRkxhZ3V5eHdTR2tTcVF3Vk13a2xLQjRtR1VleE8zd1RLc2xObGRyc2ltTVh6M0hzMndDN05mQ1JJeEhzellkeTdQaFo?oc=5",
      "vremya": "2026-12-15T18:38Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "¿Cómo llegan los jubilados a Navidad con pensiones de 800 euros? - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONDIwQzhPY1EyYmt6ZkhSZTl5bnV6LUlHMGE5aEtXWDItLVJ3Q1J4ZkQ2dDRJdy1LLVNUYXVmdzNzNTZDT1BhQU5fWl84Uzd6SjJDVFlEWVIzRnBCNWYwWWxsQ0h5d1MxX0ppcG1vZkpZWjBzMmZoN3lXSGlZNVctMnR0T3Q?oc=5",
+     "vremya": "2026-12-15T19:02Z"
     },
     {
      "izd": "EFE",
@@ -106,34 +121,6 @@
      "zagolovok": "Antiviolencia propone el cierre de La Cartuja un mes y una dura multa económica al Betis de 150.000 euros",
      "ssylka": "https://www.20minutos.es/deportes/futbol/antiviolencia-propone-cierre-cartuja-por-un-mes-una-dura-multa-economica-betis-150-000-euros_7073890_0.html",
      "vremya": "2026-12-15T16:53Z"
-    }
-   ]
-  },
-  {
-   "tema": "Renfe recupera los 22 servicios de trenes Avant diarios entre Madrid, Ciudad Real y Puertollano desde este jueves",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T15:39Z",
-   "poslednee": "2026-12-15T16:18Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMWE0Z2RHWUQ5SnkxSUFiMmdvNEhLemxpMWh4Rl9mV0g2ZzA2bFp6dVZya1gxazFZdnExSnNobVMxeXdma3BONGozWTB4NjFUYXU4TFFMUFdqTVYxOXZoQ0k1bWtxLUFiLUx4RFBpckFIbzlveXBFWHU5YUtEOVZtbHo2bEk?oc=5",
-    "https://www.20minutos.es/nacional/renfe-recupera-los-22-servicios-trenes-avant-diarios-entre-madrid-ciudad-real-puertollano-desde-este-jueves_7073862_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Renfe reanuda este jueves sus servicios Avant entre Madrid, Ciudad Real y Puertollano - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMWE0Z2RHWUQ5SnkxSUFiMmdvNEhLemxpMWh4Rl9mV0g2ZzA2bFp6dVZya1gxazFZdnExSnNobVMxeXdma3BONGozWTB4NjFUYXU4TFFMUFdqTVYxOXZoQ0k1bWtxLUFiLUx4RFBpckFIbzlveXBFWHU5YUtEOVZtbHo2bEk?oc=5",
-     "vremya": "2026-12-15T15:39Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Renfe recupera los 22 servicios de trenes Avant diarios entre Madrid, Ciudad Real y Puertollano desde este jueves",
-     "ssylka": "https://www.20minutos.es/nacional/renfe-recupera-los-22-servicios-trenes-avant-diarios-entre-madrid-ciudad-real-puertollano-desde-este-jueves_7073862_0.html",
-     "vremya": "2026-12-15T16:18Z"
     }
    ]
   },
@@ -332,40 +319,6 @@
    ]
   },
   {
-   "tema": "¿Cómo llegan los jubilados a Navidad con pensiones de 800 euros? - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-15T15:44Z",
-   "poslednee": "2026-12-15T19:02Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnNoNFduenJOdk8wTkNQVkQ0WVEwcFhVRzVfTjY2VjZ2MzBEMi00YndNOEFwcTIwVE1ZbWtxbWFjejdfZVRvcVYxMmFPUFBISFBRUjliV2FRRnEzMDE2N08yRmIta3pkei03d1VVNFBaZ0ZqXzdMSXktTHN6WlNneW1hZ1doekVt?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUEdSdzNDVy13SGc5VkhwLXhOSVc1ODVQS3lmVXd6UnRsQlBKMGc2MkZOeGdJYVJlN0J6REZDaW14TGJEU0pmZFpsMWR2emVadGt0NExpN3BCNmdvNmF0cVBXcmlnSFh2QjJiampWZERyVWN5UXNrR1I2cl9wOGo0bU83YU0?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxONDIwQzhPY1EyYmt6ZkhSZTl5bnV6LUlHMGE5aEtXWDItLVJ3Q1J4ZkQ2dDRJdy1LLVNUYXVmdzNzNTZDT1BhQU5fWl84Uzd6SjJDVFlEWVIzRnBCNWYwWWxsQ0h5d1MxX0ppcG1vZkpZWjBzMmZoN3lXSGlZNVctMnR0T3Q?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Pensionistas calculan su subida: 77 euros más al mes con el 3,5% - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnNoNFduenJOdk8wTkNQVkQ0WVEwcFhVRzVfTjY2VjZ2MzBEMi00YndNOEFwcTIwVE1ZbWtxbWFjejdfZVRvcVYxMmFPUFBISFBRUjliV2FRRnEzMDE2N08yRmIta3pkei03d1VVNFBaZ0ZqXzdMSXktTHN6WlNneW1hZ1doekVt?oc=5",
-     "vremya": "2026-12-15T15:44Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "🏠 El Monopoly gallego de la mujer de Feijóo: 13 viviendas valoradas en 10 millones de euros - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUEdSdzNDVy13SGc5VkhwLXhOSVc1ODVQS3lmVXd6UnRsQlBKMGc2MkZOeGdJYVJlN0J6REZDaW14TGJEU0pmZFpsMWR2emVadGt0NExpN3BCNmdvNmF0cVBXcmlnSFh2QjJiampWZERyVWN5UXNrR1I2cl9wOGo0bU83YU0?oc=5",
-     "vremya": "2026-12-15T18:16Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "¿Cómo llegan los jubilados a Navidad con pensiones de 800 euros? - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONDIwQzhPY1EyYmt6ZkhSZTl5bnV6LUlHMGE5aEtXWDItLVJ3Q1J4ZkQ2dDRJdy1LLVNUYXVmdzNzNTZDT1BhQU5fWl84Uzd6SjJDVFlEWVIzRnBCNWYwWWxsQ0h5d1MxX0ppcG1vZkpZWjBzMmZoN3lXSGlZNVctMnR0T3Q?oc=5",
-     "vremya": "2026-12-15T19:02Z"
-    }
-   ]
-  },
-  {
    "tema": "Comprobar Bonoloto: resultados de hoy, martes 15 de diciembre de 2026",
    "izdaniy": 1,
    "izdaniya": [
@@ -553,6 +506,26 @@
    ]
   },
   {
+   "tema": "Renfe recupera los 22 servicios de trenes Avant diarios entre Madrid, Ciudad Real y Puertollano desde este jueves",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-15T16:18Z",
+   "poslednee": "2026-12-15T16:18Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/renfe-recupera-los-22-servicios-trenes-avant-diarios-entre-madrid-ciudad-real-puertollano-desde-este-jueves_7073862_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Renfe recupera los 22 servicios de trenes Avant diarios entre Madrid, Ciudad Real y Puertollano desde este jueves",
+     "ssylka": "https://www.20minutos.es/nacional/renfe-recupera-los-22-servicios-trenes-avant-diarios-entre-madrid-ciudad-real-puertollano-desde-este-jueves_7073862_0.html",
+     "vremya": "2026-12-15T16:18Z"
+    }
+   ]
+  },
+  {
    "tema": "Cataluña convoca un concurso para construir 1.341 pisos de alquiler social en 28 solares",
    "izdaniy": 1,
    "izdaniya": [
@@ -609,26 +582,6 @@
      "zagolovok": "Vox recurre ante el Supremo los resultados de las elecciones en Melilla y pide repetirlas en tres meses",
      "ssylka": "https://www.elmundo.es/espana/2026/12/15/6b21543be9cf4acb1f8b4576.html",
      "vremya": "2026-12-15T16:04Z"
-    }
-   ]
-  },
-  {
-   "tema": "Coursera presenta AI Series: 12 planes de aprendizaje curados por expertos para ayudar a los profesionales a aplicar la IA en su campo - EFE Comunica",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T15:49Z",
-   "poslednee": "2026-12-15T15:49Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOY1U4VG91TjRGR2w1aDk1NzBsVlpVeHY4ZndZQXcwM0NRdk1jWC1oQ1RrZ1lmZlJrZWxoSnYtN3pmUWlXR1ROZ0k0VlJTVGs1Uk1hZEZuMlU4TnN5ak1RVC1xM1BKRWgyVVYwcWFLWUMza2VuUW9ZVFpST2FDcGZvWURwNm5iODZadUQwRzdBV2FBam9icmswQ0NnSXc3VWFvNW81VG51Wm1VdFNfUGlyQTNrekNOWW1UY1lGRHNyR0xpTUQyT0pQbm9PdnBCVlh0cjk4Z2VVdWNzc2NyOWVJeEpoRkxqdElhanhyTWRNR0U4RWhC?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Coursera presenta AI Series: 12 planes de aprendizaje curados por expertos para ayudar a los profesionales a aplicar la IA en su campo - EFE Comunica",
-     "ssylka": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOY1U4VG91TjRGR2w1aDk1NzBsVlpVeHY4ZndZQXcwM0NRdk1jWC1oQ1RrZ1lmZlJrZWxoSnYtN3pmUWlXR1ROZ0k0VlJTVGs1Uk1hZEZuMlU4TnN5ak1RVC1xM1BKRWgyVVYwcWFLWUMza2VuUW9ZVFpST2FDcGZvWURwNm5iODZadUQwRzdBV2FBam9icmswQ0NnSXc3VWFvNW81VG51Wm1VdFNfUGlyQTNrekNOWW1UY1lGRHNyR0xpTUQyT0pQbm9PdnBCVlh0cjk4Z2VVdWNzc2NyOWVJeEpoRkxqdElhanhyTWRNR0U4RWhC?oc=5",
-     "vremya": "2026-12-15T15:49Z"
     }
    ]
   }
