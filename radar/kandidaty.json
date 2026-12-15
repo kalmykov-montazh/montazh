@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-15T19:30Z",
+ "obnovleno": "2026-12-15T19:50Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 20 свежих",
-  "RTVE: 4 подходящих из 97 свежих",
-  "El País: 0 подходящих из 12 свежих",
-  "El Mundo: 0 подходящих из 9 свежих",
-  "20minutos: 4 подходящих из 24 свежих",
-  "Europa Press: 1 подходящих из 6 свежих",
+  "EFE: 2 подходящих из 18 свежих",
+  "RTVE: 8 подходящих из 99 свежих",
+  "El País: 0 подходящих из 14 свежих",
+  "El Mundo: 0 подходящих из 6 свежих",
+  "20minutos: 5 подходящих из 25 свежих",
+  "Europa Press: 0 подходящих из 5 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
@@ -51,6 +51,34 @@
      "zagolovok": "Abando en Bizkaia: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMzBRWnFLMS1Mb3VUSDJDemV6cm1iOE5NSmhyOVNXWTlHbTc0NmhENm9vNWYtNE5mZkNTUkV0dHZxbWl5X0ZNTWNKRUxWRjFfTGx2bWIzenFjNU9VTmhzODBkek5Fb3FTalpZODFVMm9FZU5SeDZIWF95NmhrckFCMG4tZmdINl9ibWJJdmIwekdEQQ?oc=5",
      "vremya": "2026-12-15T16:29Z"
+    }
+   ]
+  },
+  {
+   "tema": "Vox advierte al PP: no entraremos en gobierno si el PPE decide las políticas - RTVE Stories",
+   "izdaniy": 2,
+   "izdaniya": [
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-15T17:37Z",
+   "poslednee": "2026-12-15T18:05Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-pp-resta-importancia-amenaza-vox-no-formar-parte-gobierno-si-ppe-decide-politicas-20261215183753.html",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZEJEWHFLaDM2QjZZS0VILVZuaXZwUm9qRXRzajQ4aDlWSEg4UUphb2c2RkdlRE5rVllRekRsc1p4TmpIckcwRVBaSkZId2xGdEVqNzNFSGY1R3FzMUR2dW5CVzBjeFlPTmJfZ0NRdG1XV000eU5SM3ZkbE9scUpvSWZvaVI?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El PP resta importancia a la amenaza de Vox de no formar parte del Gobierno si el PPE decide sus políticas",
+     "ssylka": "https://www.europapress.es/nacional/noticia-pp-resta-importancia-amenaza-vox-no-formar-parte-gobierno-si-ppe-decide-politicas-20261215183753.html",
+     "vremya": "2026-12-15T17:37Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Vox advierte al PP: no entraremos en gobierno si el PPE decide las políticas - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZEJEWHFLaDM2QjZZS0VILVZuaXZwUm9qRXRzajQ4aDlWSEg4UUphb2c2RkdlRE5rVllRekRsc1p4TmpIckcwRVBaSkZId2xGdEVqNzNFSGY1R3FzMUR2dW5CVzBjeFlPTmJfZ0NRdG1XV000eU5SM3ZkbE9scUpvSWZvaVI?oc=5",
+     "vremya": "2026-12-15T18:05Z"
     }
    ]
   },
@@ -111,62 +139,6 @@
    ]
   },
   {
-   "tema": "El primer Gobierno de AfD exhibe su hoja de ruta: aulas divididas, una oficina de remigración y deportaciones",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "El País"
-   ],
-   "pervoe": "2026-12-15T13:31Z",
-   "poslednee": "2026-12-15T13:59Z",
-   "ssylki": [
-    "https://elpais.com/espana/elecciones-generales/2026-12-15/el-pp-afirma-que-la-remigracion-que-exige-vox-no-son-deportaciones-masivas.html",
-    "https://www.20minutos.es/internacional/primer-gobierno-afd-alemania-exhibe-su-hoja-ruta-oficina-remigracion-deportaciones-aulas-divididas_7073774_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El PP descarta deportaciones masivas y el Gobierno carga contra Feijóo con palabras de Merz: “La remigración es limpieza étnica”",
-     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-15/el-pp-afirma-que-la-remigracion-que-exige-vox-no-son-deportaciones-masivas.html",
-     "vremya": "2026-12-15T13:31Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El primer Gobierno de AfD exhibe su hoja de ruta: aulas divididas, una oficina de remigración y deportaciones",
-     "ssylka": "https://www.20minutos.es/internacional/primer-gobierno-afd-alemania-exhibe-su-hoja-ruta-oficina-remigracion-deportaciones-aulas-divididas_7073774_0.html",
-     "vremya": "2026-12-15T13:59Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Constitucional suspende la ley del ‘concebido no nacido’ de Ayuso por el recurso del Gobierno",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El País",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-15T13:36Z",
-   "poslednee": "2026-12-15T13:45Z",
-   "ssylki": [
-    "https://www.europapress.es/castilla-y-leon/noticia-tc-admite-recurso-gobierno-suspende-trabas-ideologicas-ayudas-cine-cyl-20261215143638.html",
-    "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-ley-del-concebido-no-nacido-de-ayuso-por-el-recurso-del-gobierno.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El TC admite el recurso del Gobierno y suspende las trabas ideológicas a las ayudas al cine en CyL",
-     "ssylka": "https://www.europapress.es/castilla-y-leon/noticia-tc-admite-recurso-gobierno-suspende-trabas-ideologicas-ayudas-cine-cyl-20261215143638.html",
-     "vremya": "2026-12-15T13:36Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El Constitucional suspende la ley del ‘concebido no nacido’ de Ayuso por el recurso del Gobierno",
-     "ssylka": "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-ley-del-concebido-no-nacido-de-ayuso-por-el-recurso-del-gobierno.html",
-     "vremya": "2026-12-15T13:45Z"
-    }
-   ]
-  },
-  {
    "tema": "El salario mínimo subirá en Colombia en 2027 un 10,1 % tras alcanzarse un consenso - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -194,6 +166,26 @@
    ]
   },
   {
+   "tema": "Ayudante, el toro de 280 kilos que vive como mascota en Cáceres - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-15T19:27Z",
+   "poslednee": "2026-12-15T19:27Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRjh4c3BfeGkxQnJhZ3YydDBOanVvaFVtVW1FUDNYMjd6WjJfY2hFNVBUeVFUYkJxZmJVU3hzYzBIMnpQVmlsUjRROFB2b1hyeW1kbVY0dHphMW5kLXExOWpkd2oySURITkw4aWwwTlhaSjhKYXA2cUxNWkctSUVMa2c4eTE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Ayudante, el toro de 280 kilos que vive como mascota en Cáceres - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRjh4c3BfeGkxQnJhZ3YydDBOanVvaFVtVW1FUDNYMjd6WjJfY2hFNVBUeVFUYkJxZmJVU3hzYzBIMnpQVmlsUjRROFB2b1hyeW1kbVY0dHphMW5kLXExOWpkd2oySURITkw4aWwwTlhaSjhKYXA2cUxNWkctSUVMa2c4eTE?oc=5",
+     "vremya": "2026-12-15T19:27Z"
+    }
+   ]
+  },
+  {
    "tema": "BBVA Research prevé que el déficit de vivienda escale a 934.000 unidades en 2028",
    "izdaniy": 1,
    "izdaniya": [
@@ -214,6 +206,26 @@
    ]
   },
   {
+   "tema": "El Madrid, investigado por la CE por presuntas ayudas públicas ilegales concedidas por la Administración",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-15T19:17Z",
+   "poslednee": "2026-12-15T19:17Z",
+   "ssylki": [
+    "https://www.20minutos.es/deportes/futbol/real-madrid-investigado-por-comision-europea-por-presuntas-ayudas-publicas-ilegales-concedidas-por-administracion_7073953_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Madrid, investigado por la CE por presuntas ayudas públicas ilegales concedidas por la Administración",
+     "ssylka": "https://www.20minutos.es/deportes/futbol/real-madrid-investigado-por-comision-europea-por-presuntas-ayudas-publicas-ilegales-concedidas-por-administracion_7073953_0.html",
+     "vremya": "2026-12-15T19:17Z"
+    }
+   ]
+  },
+  {
    "tema": "¿Pudo ser Maragall presidente del Gobierno?",
    "izdaniy": 1,
    "izdaniya": [
@@ -230,6 +242,60 @@
      "zagolovok": "¿Pudo ser Maragall presidente del Gobierno?",
      "ssylka": "https://www.20minutos.es/nacional/blogs/se-nos-vio-el-plumero/pudo-ser-maragall-presidente-gobierno_7073925_0.html",
      "vremya": "2026-12-15T19:13Z"
+    }
+   ]
+  },
+  {
+   "tema": "Jorge Morales de Labra: el precio de la luz bajará en enero pese al frío - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-15T19:12Z",
+   "poslednee": "2026-12-15T19:12Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMUVkVXFFTEczTUhwRjlXa1hLWWxCb3pjdzJpMURKYnVlRS1FY014SVdkajdGLS1ibkE3REEyZ3FKZXZrRTByQlJfUFpKOEptZEhWZTA4bzFZTXZVQVVaZjgyQ3daRm43OFUyLTh2azJIeWdqVkRVZkFHRGc1Uno0NTJBR3k?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Jorge Morales de Labra: el precio de la luz bajará en enero pese al frío - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMUVkVXFFTEczTUhwRjlXa1hLWWxCb3pjdzJpMURKYnVlRS1FY014SVdkajdGLS1ibkE3REEyZ3FKZXZrRTByQlJfUFpKOEptZEhWZTA4bzFZTXZVQVVaZjgyQ3daRm43OFUyLTh2azJIeWdqVkRVZkFHRGc1Uno0NTJBR3k?oc=5",
+     "vremya": "2026-12-15T19:12Z"
+    }
+   ]
+  },
+  {
+   "tema": "¿Cómo llegan los jubilados a Navidad con pensiones de 800 euros? - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-15T15:44Z",
+   "poslednee": "2026-12-15T19:02Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnNoNFduenJOdk8wTkNQVkQ0WVEwcFhVRzVfTjY2VjZ2MzBEMi00YndNOEFwcTIwVE1ZbWtxbWFjejdfZVRvcVYxMmFPUFBISFBRUjliV2FRRnEzMDE2N08yRmIta3pkei03d1VVNFBaZ0ZqXzdMSXktTHN6WlNneW1hZ1doekVt?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUEdSdzNDVy13SGc5VkhwLXhOSVc1ODVQS3lmVXd6UnRsQlBKMGc2MkZOeGdJYVJlN0J6REZDaW14TGJEU0pmZFpsMWR2emVadGt0NExpN3BCNmdvNmF0cVBXcmlnSFh2QjJiampWZERyVWN5UXNrR1I2cl9wOGo0bU83YU0?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxONDIwQzhPY1EyYmt6ZkhSZTl5bnV6LUlHMGE5aEtXWDItLVJ3Q1J4ZkQ2dDRJdy1LLVNUYXVmdzNzNTZDT1BhQU5fWl84Uzd6SjJDVFlEWVIzRnBCNWYwWWxsQ0h5d1MxX0ppcG1vZkpZWjBzMmZoN3lXSGlZNVctMnR0T3Q?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Pensionistas calculan su subida: 77 euros más al mes con el 3,5% - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnNoNFduenJOdk8wTkNQVkQ0WVEwcFhVRzVfTjY2VjZ2MzBEMi00YndNOEFwcTIwVE1ZbWtxbWFjejdfZVRvcVYxMmFPUFBISFBRUjliV2FRRnEzMDE2N08yRmIta3pkei03d1VVNFBaZ0ZqXzdMSXktTHN6WlNneW1hZ1doekVt?oc=5",
+     "vremya": "2026-12-15T15:44Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🏠 El Monopoly gallego de la mujer de Feijóo: 13 viviendas valoradas en 10 millones de euros - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUEdSdzNDVy13SGc5VkhwLXhOSVc1ODVQS3lmVXd6UnRsQlBKMGc2MkZOeGdJYVJlN0J6REZDaW14TGJEU0pmZFpsMWR2emVadGt0NExpN3BCNmdvNmF0cVBXcmlnSFh2QjJiampWZERyVWN5UXNrR1I2cl9wOGo0bU83YU0?oc=5",
+     "vremya": "2026-12-15T18:16Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "¿Cómo llegan los jubilados a Navidad con pensiones de 800 euros? - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONDIwQzhPY1EyYmt6ZkhSZTl5bnV6LUlHMGE5aEtXWDItLVJ3Q1J4ZkQ2dDRJdy1LLVNUYXVmdzNzNTZDT1BhQU5fWl84Uzd6SjJDVFlEWVIzRnBCNWYwWWxsQ0h5d1MxX0ppcG1vZkpZWjBzMmZoN3lXSGlZNVctMnR0T3Q?oc=5",
+     "vremya": "2026-12-15T19:02Z"
     }
    ]
   },
@@ -274,29 +340,36 @@
    ]
   },
   {
-   "tema": "🏠 El Monopoly gallego de la mujer de Feijóo: 13 viviendas valoradas en 10 millones de euros - RTVE Stories",
+   "tema": "Luengo denuncia ataques a su vivienda y teme que se repitan antes de las elecciones - RTVE Stories",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-15T15:44Z",
-   "poslednee": "2026-12-15T18:16Z",
+   "pervoe": "2026-12-15T17:50Z",
+   "poslednee": "2026-12-15T18:38Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnNoNFduenJOdk8wTkNQVkQ0WVEwcFhVRzVfTjY2VjZ2MzBEMi00YndNOEFwcTIwVE1ZbWtxbWFjejdfZVRvcVYxMmFPUFBISFBRUjliV2FRRnEzMDE2N08yRmIta3pkei03d1VVNFBaZ0ZqXzdMSXktTHN6WlNneW1hZ1doekVt?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUEdSdzNDVy13SGc5VkhwLXhOSVc1ODVQS3lmVXd6UnRsQlBKMGc2MkZOeGdJYVJlN0J6REZDaW14TGJEU0pmZFpsMWR2emVadGt0NExpN3BCNmdvNmF0cVBXcmlnSFh2QjJiampWZERyVWN5UXNrR1I2cl9wOGo0bU83YU0?oc=5"
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeXJvRTNNbkZ6MUZReGpkbzZfZ2F1cjFYeTdqTTNEMklyWm9zd1BDYS1KU1p1YUFhOF90V1ZIby1fcHRKSFF5QndnbVJSMGJZeHZtNkhFN2FlZHd1b0Z5eDFjVWpKQi00ck5YUG04dFd5VXZsVzhmSEZGakRWUkNTbV9IX2g?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakR5cklPMjFwNzRqbGJMc0pKRzA1c1V5Yy1lZHZ6VUlNUDFqNGRBbF9ucG5Jdlo0UTVnZGdDcGdPTi1QM2Q4enBvbDZMcDRZTjRYWHpWQW1XcE5GODVBbzdaaG1OV0xwMVNiOXB1M0FnNnA1OFdNQkI5MnY5c05pYkVmNVk?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakpWUUVSSkJsZVlpVUE5aVVPZ0JMUjVMeFY4SG5aUTI3SkphWGZxb0xEZXZiYUF5RGtLX2tWS1VNRkxhZ3V5eHdTR2tTcVF3Vk13a2xLQjRtR1VleE8zd1RLc2xObGRyc2ltTVh6M0hzMndDN05mQ1JJeEhzellkeTdQaFo?oc=5"
    ],
    "zametki": [
     {
      "izd": "RTVE",
-     "zagolovok": "Pensionistas calculan su subida: 77 euros más al mes con el 3,5% - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnNoNFduenJOdk8wTkNQVkQ0WVEwcFhVRzVfTjY2VjZ2MzBEMi00YndNOEFwcTIwVE1ZbWtxbWFjejdfZVRvcVYxMmFPUFBISFBRUjliV2FRRnEzMDE2N08yRmIta3pkei03d1VVNFBaZ0ZqXzdMSXktTHN6WlNneW1hZ1doekVt?oc=5",
-     "vremya": "2026-12-15T15:44Z"
+     "zagolovok": "El Gobierno prepara el indulto a Álvaro García Ortiz antes de Navidad - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeXJvRTNNbkZ6MUZReGpkbzZfZ2F1cjFYeTdqTTNEMklyWm9zd1BDYS1KU1p1YUFhOF90V1ZIby1fcHRKSFF5QndnbVJSMGJZeHZtNkhFN2FlZHd1b0Z5eDFjVWpKQi00ck5YUG04dFd5VXZsVzhmSEZGakRWUkNTbV9IX2g?oc=5",
+     "vremya": "2026-12-15T17:50Z"
     },
     {
      "izd": "RTVE",
-     "zagolovok": "🏠 El Monopoly gallego de la mujer de Feijóo: 13 viviendas valoradas en 10 millones de euros - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUEdSdzNDVy13SGc5VkhwLXhOSVc1ODVQS3lmVXd6UnRsQlBKMGc2MkZOeGdJYVJlN0J6REZDaW14TGJEU0pmZFpsMWR2emVadGt0NExpN3BCNmdvNmF0cVBXcmlnSFh2QjJiampWZERyVWN5UXNrR1I2cl9wOGo0bU83YU0?oc=5",
-     "vremya": "2026-12-15T18:16Z"
+     "zagolovok": "Feijóo afirma que las elecciones fueron un referéndum contra el indulto al fiscal general - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakR5cklPMjFwNzRqbGJMc0pKRzA1c1V5Yy1lZHZ6VUlNUDFqNGRBbF9ucG5Jdlo0UTVnZGdDcGdPTi1QM2Q4enBvbDZMcDRZTjRYWHpWQW1XcE5GODVBbzdaaG1OV0xwMVNiOXB1M0FnNnA1OFdNQkI5MnY5c05pYkVmNVk?oc=5",
+     "vremya": "2026-12-15T17:57Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Luengo denuncia ataques a su vivienda y teme que se repitan antes de las elecciones - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakpWUUVSSkJsZVlpVUE5aVVPZ0JMUjVMeFY4SG5aUTI3SkphWGZxb0xEZXZiYUF5RGtLX2tWS1VNRkxhZ3V5eHdTR2tTcVF3Vk13a2xLQjRtR1VleE8zd1RLc2xObGRyc2ltTVh6M0hzMndDN05mQ1JJeEhzellkeTdQaFo?oc=5",
+     "vremya": "2026-12-15T18:38Z"
     }
    ]
   },
@@ -317,33 +390,6 @@
      "zagolovok": "Trabajadores de la aerolínea irlandesa Aer Lingus harán huelga de 12 horas el 23 de diciembre - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MaHFvOUlCbC1pNUdaV1lWYXVRTmIyLU1IcGxueGNPLVlUbUY4Mlh4amZYQ28zVktLSlB2NjRKQkNtOFdDTHRoZS1iZFVpcVNYbDh3TUJnQ0JiZXhfUGpJeTZONTlPSllaMDB0UkJYbnFFN19oSHc?oc=5",
      "vremya": "2026-12-15T17:59Z"
-    }
-   ]
-  },
-  {
-   "tema": "Feijóo afirma que las elecciones fueron un referéndum contra el indulto al fiscal general - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-15T17:50Z",
-   "poslednee": "2026-12-15T17:57Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeXJvRTNNbkZ6MUZReGpkbzZfZ2F1cjFYeTdqTTNEMklyWm9zd1BDYS1KU1p1YUFhOF90V1ZIby1fcHRKSFF5QndnbVJSMGJZeHZtNkhFN2FlZHd1b0Z5eDFjVWpKQi00ck5YUG04dFd5VXZsVzhmSEZGakRWUkNTbV9IX2g?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakR5cklPMjFwNzRqbGJMc0pKRzA1c1V5Yy1lZHZ6VUlNUDFqNGRBbF9ucG5Jdlo0UTVnZGdDcGdPTi1QM2Q4enBvbDZMcDRZTjRYWHpWQW1XcE5GODVBbzdaaG1OV0xwMVNiOXB1M0FnNnA1OFdNQkI5MnY5c05pYkVmNVk?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno prepara el indulto a Álvaro García Ortiz antes de Navidad - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeXJvRTNNbkZ6MUZReGpkbzZfZ2F1cjFYeTdqTTNEMklyWm9zd1BDYS1KU1p1YUFhOF90V1ZIby1fcHRKSFF5QndnbVJSMGJZeHZtNkhFN2FlZHd1b0Z5eDFjVWpKQi00ck5YUG04dFd5VXZsVzhmSEZGakRWUkNTbV9IX2g?oc=5",
-     "vremya": "2026-12-15T17:50Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Feijóo afirma que las elecciones fueron un referéndum contra el indulto al fiscal general - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakR5cklPMjFwNzRqbGJMc0pKRzA1c1V5Yy1lZHZ6VUlNUDFqNGRBbF9ucG5Jdlo0UTVnZGdDcGdPTi1QM2Q4enBvbDZMcDRZTjRYWHpWQW1XcE5GODVBbzdaaG1OV0xwMVNiOXB1M0FnNnA1OFdNQkI5MnY5c05pYkVmNVk?oc=5",
-     "vremya": "2026-12-15T17:57Z"
     }
    ]
   },
@@ -384,26 +430,6 @@
      "zagolovok": "IPC, pensiones y compras online - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb1U5cGhNWjY4STEyX1BvZ3J2Y2RYZC1OR0tRZ01jeVdrc3BwWEpid1FxVFJ3WjRMUUF0QlBxQzVqam53LWFveVZKX2gxNUxhOWhpU1Ytam0zVzR0MFBxWkJxaEl4ME1COGZQQmhmd1JvS3NwTWx6eWxERERld2steHY4X2lXS1NhX1pyajkyZV9SNm8?oc=5",
      "vremya": "2026-12-15T17:41Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PP resta importancia a la amenaza de Vox de no formar parte del Gobierno si el PPE decide sus políticas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-15T17:37Z",
-   "poslednee": "2026-12-15T17:37Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-pp-resta-importancia-amenaza-vox-no-formar-parte-gobierno-si-ppe-decide-politicas-20261215183753.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El PP resta importancia a la amenaza de Vox de no formar parte del Gobierno si el PPE decide sus políticas",
-     "ssylka": "https://www.europapress.es/nacional/noticia-pp-resta-importancia-amenaza-vox-no-formar-parte-gobierno-si-ppe-decide-politicas-20261215183753.html",
-     "vremya": "2026-12-15T17:37Z"
     }
    ]
   },
@@ -665,6 +691,26 @@
      "zagolovok": "El IPC baja al 4,4% en noviembre de 2026 en Castilla la Mancha - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOXFFeU9mV2dKdmpRZ2dReGcwWlRkTGhZX2JzQmFaVDZ4NjQwX3hMaXNGZ29MQks1XzY2bnNveUh1bVNielM2dTNEOUtFMk93d1loaFBtbGtaUG5mMkhHdWF1eGlzc1pLNGdIYm1rQ2cxRHNGMWFWeEw1dHFuTXJ6VmM1WG1GOUxfTm8zZkZ0em1SeVJOOEtOUS1WeGhYNVZUcnI3T3BR?oc=5",
      "vremya": "2026-12-15T14:01Z"
+    }
+   ]
+  },
+  {
+   "tema": "El primer Gobierno de AfD exhibe su hoja de ruta: aulas divididas, una oficina de remigración y deportaciones",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-15T13:59Z",
+   "poslednee": "2026-12-15T13:59Z",
+   "ssylki": [
+    "https://www.20minutos.es/internacional/primer-gobierno-afd-alemania-exhibe-su-hoja-ruta-oficina-remigracion-deportaciones-aulas-divididas_7073774_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El primer Gobierno de AfD exhibe su hoja de ruta: aulas divididas, una oficina de remigración y deportaciones",
+     "ssylka": "https://www.20minutos.es/internacional/primer-gobierno-afd-alemania-exhibe-su-hoja-ruta-oficina-remigracion-deportaciones-aulas-divididas_7073774_0.html",
+     "vremya": "2026-12-15T13:59Z"
     }
    ]
   },
