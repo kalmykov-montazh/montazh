@@ -1,70 +1,18 @@
 {
- "obnovleno": "2026-12-15T17:49Z",
+ "obnovleno": "2026-12-15T18:09Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 21 свежих",
-  "RTVE: 1 подходящих из 99 свежих",
-  "El País: 0 подходящих из 16 свежих",
-  "El Mundo: 2 подходящих из 9 свежих",
-  "20minutos: 7 подходящих из 20 свежих",
-  "Europa Press: https://www.europapress.es/rss/rss.aspx — ошибка URLError",
-  "Europa Press: https://www.europapress.es/rss/rss.aspx?ch=00066 — ошибка URLError",
-  "Europa Press: 0 подходящих из 0 свежих",
-  "Expansión: 0 подходящих из 3 свежих"
+  "EFE: 3 подходящих из 27 свежих",
+  "RTVE: 2 подходящих из 79 свежих",
+  "El País: 0 подходящих из 18 свежих",
+  "El Mundo: 0 подходящих из 9 свежих",
+  "20minutos: 8 подходящих из 25 свежих",
+  "Europa Press: 1 подходящих из 4 свежих",
+  "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
   {
-   "tema": "Vox recurre ante el Supremo los resultados de las elecciones en Melilla y pide repetirlas en tres meses",
-   "izdaniy": 3,
-   "izdaniya": [
-    "20minutos",
-    "El Mundo",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-15T12:37Z",
-   "poslednee": "2026-12-15T16:04Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUE10czBuOFhpLXVKb2RKS0E2QnR4c05tVFZOZXpqSVBEbDJqOF9uQ2E0T0ItVG81dXZWNGlwTjkwVl83VVE1UXFWdDNISVVFMUxzcnpGWjlsTDRMZGlfZG9aZ0pON0x1UDB5eWFmWXQ3MjE0N1BqVHZvbHMwaXhvV0RUWjR1RkVIdElR?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnVmeXdkVjNyM0NnVGVKRE1MVVdpYlpya1dieGpZV2s3cm9aQzZNOFlUZ2Fid0xVaVpjMDZ6TnMxemZDWmFTbWR6NGFHRjJ2dWx1dGV3b2VHMlo2SDNweXBpZzB4MzJ2TVgxbVpzUFhiTWZxMEhpZEc0cS1pSFNfS2lMU2xWVUN4OExlVDhFeWxlZzJSYkE?oc=5",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYTBEM0FDWWRFMHhKR1ctSzU1dkZwQ29rTUdmQms5ZzQxTURLWHBIU1BLWDNqblMtN3pnZ2toYkg3blYtNElKeEhLUHlnTS1LbV9uSWJ1NzVfam4yaUE0V2k2aGIyX2EySlBmQVROMllPcFZGQ25rakFyX3dCaXRpTkFpNnp2Z2dyNWcyY25RcGl5UnVZZkhBY2NkaTEyZlJIVEEzWmpYdWEzUQ?oc=5",
-    "https://www.20minutos.es/melilla/vox-recurre-supremo-las-elecciones-melilla-exige-su-nulidad-repeticion-electoral-ciudad-autonoma_7073781_0.html",
-    "https://www.elmundo.es/espana/2026/12/15/6b21543be9cf4acb1f8b4576.html"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2026 al Congreso | 29N - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUE10czBuOFhpLXVKb2RKS0E2QnR4c05tVFZOZXpqSVBEbDJqOF9uQ2E0T0ItVG81dXZWNGlwTjkwVl83VVE1UXFWdDNISVVFMUxzcnpGWjlsTDRMZGlfZG9aZ0pON0x1UDB5eWFmWXQ3MjE0N1BqVHZvbHMwaXhvV0RUWjR1RkVIdElR?oc=5",
-     "vremya": "2026-12-15T12:37Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Victoria en Ronda I.-Campan: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnVmeXdkVjNyM0NnVGVKRE1MVVdpYlpya1dieGpZV2s3cm9aQzZNOFlUZ2Fid0xVaVpjMDZ6TnMxemZDWmFTbWR6NGFHRjJ2dWx1dGV3b2VHMlo2SDNweXBpZzB4MzJ2TVgxbVpzUFhiTWZxMEhpZEc0cS1pSFNfS2lMU2xWVUN4OExlVDhFeWxlZzJSYkE?oc=5",
-     "vremya": "2026-12-15T13:04Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Vox pide a la Junta Electoral de Melilla que eleve al Supremo los resultados de las elecciones - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYTBEM0FDWWRFMHhKR1ctSzU1dkZwQ29rTUdmQms5ZzQxTURLWHBIU1BLWDNqblMtN3pnZ2toYkg3blYtNElKeEhLUHlnTS1LbV9uSWJ1NzVfam4yaUE0V2k2aGIyX2EySlBmQVROMllPcFZGQ25rakFyX3dCaXRpTkFpNnp2Z2dyNWcyY25RcGl5UnVZZkhBY2NkaTEyZlJIVEEzWmpYdWEzUQ?oc=5",
-     "vremya": "2026-12-15T13:57Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Vox pide a la Junta Electoral que eleve hasta el Supremo los resultados del 29N en Melilla: exige su nulidad y la repetición de las elecciones",
-     "ssylka": "https://www.20minutos.es/melilla/vox-recurre-supremo-las-elecciones-melilla-exige-su-nulidad-repeticion-electoral-ciudad-autonoma_7073781_0.html",
-     "vremya": "2026-12-15T14:29Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Vox recurre ante el Supremo los resultados de las elecciones en Melilla y pide repetirlas en tres meses",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/15/6b21543be9cf4acb1f8b4576.html",
-     "vremya": "2026-12-15T16:04Z"
-    }
-   ]
-  },
-  {
-   "tema": "Las pensiones subirán un 3,5 % en 2027 y las mínimas hasta un 14,2 % - EFE - Agencia de noticias",
+   "tema": "Trabajadores de la aerolínea irlandesa Aer Lingus harán huelga de 12 horas el 23 de diciembre - EFE - Agencia de noticias",
    "izdaniy": 3,
    "izdaniya": [
     "20minutos",
@@ -72,7 +20,7 @@
     "Expansión"
    ],
    "pervoe": "2026-12-15T12:18Z",
-   "poslednee": "2026-12-15T14:19Z",
+   "poslednee": "2026-12-15T17:59Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPakl5dlRoMWZTRk5TMS05eGxQVmxQMnZTdm03bjU0UFZSano1eTNDdHhhaHFxeUV0OHBURlYyRU5OZTkxZDNYalhPZTFvRHJtYzI0Ml9yRjFmb3hlbmY4R18zNlg4UmFDWFI3MTF2bzJBdzVnYWNKZmV3cFI3NnlwY25fYXVhZWE4VVgxVGhYNW42blgxdG9HRUp2UnZJT0lqZ1BydzcycnB0MTlJZUk3eW9nR1pRZw?oc=5",
     "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
@@ -80,7 +28,8 @@
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTUZCVVFDNGNVWnZNbGpWSlp1TVBlUkRGdGdid0VMUHVUWnhMbEJVRE85OVZHczBtYzFPQmIybDNzRE5meXFuanpVS0E0OXZ1YUFBdTR6Nm1yZjhoUVR1NFoxR05DdXBtdldZVnlyLWoxXzgta01QNmZyYlc4TmhlQmFOdkpJTm5yRDU3bkwwbmJuenc?oc=5",
     "https://www.expansion.com/economia/2026/12/15/gobierno-congela-cuotas-autonomos-2027-pospone-subida-segundo-ano.html",
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdGpCdVJvbmRCaEgzSk90TENzYlc1dGZJVnBPeHpIajdfcnF3cDBLN0tZUDFHWkZnTjZ6TWtFbXJLR0o0QjU4OUZEcWU5Skd1SVBpNGkwcDVvVGM1dHlUQVFiTGhpOEN6QjNWNXhmdkUxZG5XdjIzQzZxNTFETGpYWElLTENWMzhFdGw0VmthSk8yQ2RzbF80M3E3WEs4cXdpV1dKdC1jRXNDNXY1d253U2xhbnhvbDhVR1ZrdmQ3Q3Vvb0F2?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWNMbEJVYUxwaVdNY1Z4MEFDU0liM0hULXVvUjZxdkpiamMyVGItSXZnbEtHdWpGVnpxUEhBRXpCRkxjc2FjZGVheVVTZVo1cUVkSnBVTGtfMzNyUm45Y25yNTd5dW95V25tX1FTQ1pWVktCQXVmWnc3NURKbWhHTzhXdEpVSTRQN3kzeGxGZUpIUW00NDFuemcyS3lMZw?oc=5"
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWNMbEJVYUxwaVdNY1Z4MEFDU0liM0hULXVvUjZxdkpiamMyVGItSXZnbEtHdWpGVnpxUEhBRXpCRkxjc2FjZGVheVVTZVo1cUVkSnBVTGtfMzNyUm45Y25yNTd5dW95V25tX1FTQ1pWVktCQXVmWnc3NURKbWhHTzhXdEpVSTRQN3kzeGxGZUpIUW00NDFuemcyS3lMZw?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MaHFvOUlCbC1pNUdaV1lWYXVRTmIyLU1IcGxueGNPLVlUbUY4Mlh4amZYQ28zVktLSlB2NjRKQkNtOFdDTHRoZS1iZFVpcVNYbDh3TUJnQ0JiZXhfUGpJeTZONTlPSllaMDB0UkJYbnFFN19oSHc?oc=5"
    ],
    "zametki": [
     {
@@ -124,6 +73,69 @@
      "zagolovok": "Las pensiones subirán un 3,5 % en 2027 y las mínimas hasta un 14,2 % - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWNMbEJVYUxwaVdNY1Z4MEFDU0liM0hULXVvUjZxdkpiamMyVGItSXZnbEtHdWpGVnpxUEhBRXpCRkxjc2FjZGVheVVTZVo1cUVkSnBVTGtfMzNyUm45Y25yNTd5dW95V25tX1FTQ1pWVktCQXVmWnc3NURKbWhHTzhXdEpVSTRQN3kzeGxGZUpIUW00NDFuemcyS3lMZw?oc=5",
      "vremya": "2026-12-15T14:19Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Trabajadores de la aerolínea irlandesa Aer Lingus harán huelga de 12 horas el 23 de diciembre - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MaHFvOUlCbC1pNUdaV1lWYXVRTmIyLU1IcGxueGNPLVlUbUY4Mlh4amZYQ28zVktLSlB2NjRKQkNtOFdDTHRoZS1iZFVpcVNYbDh3TUJnQ0JiZXhfUGpJeTZONTlPSllaMDB0UkJYbnFFN19oSHc?oc=5",
+     "vremya": "2026-12-15T17:59Z"
+    }
+   ]
+  },
+  {
+   "tema": "Abando en Bizkaia: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+   "izdaniy": 3,
+   "izdaniya": [
+    "20minutos",
+    "El Mundo",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-15T12:37Z",
+   "poslednee": "2026-12-15T16:29Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUE10czBuOFhpLXVKb2RKS0E2QnR4c05tVFZOZXpqSVBEbDJqOF9uQ2E0T0ItVG81dXZWNGlwTjkwVl83VVE1UXFWdDNISVVFMUxzcnpGWjlsTDRMZGlfZG9aZ0pON0x1UDB5eWFmWXQ3MjE0N1BqVHZvbHMwaXhvV0RUWjR1RkVIdElR?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnVmeXdkVjNyM0NnVGVKRE1MVVdpYlpya1dieGpZV2s3cm9aQzZNOFlUZ2Fid0xVaVpjMDZ6TnMxemZDWmFTbWR6NGFHRjJ2dWx1dGV3b2VHMlo2SDNweXBpZzB4MzJ2TVgxbVpzUFhiTWZxMEhpZEc0cS1pSFNfS2lMU2xWVUN4OExlVDhFeWxlZzJSYkE?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYTBEM0FDWWRFMHhKR1ctSzU1dkZwQ29rTUdmQms5ZzQxTURLWHBIU1BLWDNqblMtN3pnZ2toYkg3blYtNElKeEhLUHlnTS1LbV9uSWJ1NzVfam4yaUE0V2k2aGIyX2EySlBmQVROMllPcFZGQ25rakFyX3dCaXRpTkFpNnp2Z2dyNWcyY25RcGl5UnVZZkhBY2NkaTEyZlJIVEEzWmpYdWEzUQ?oc=5",
+    "https://www.20minutos.es/melilla/vox-recurre-supremo-las-elecciones-melilla-exige-su-nulidad-repeticion-electoral-ciudad-autonoma_7073781_0.html",
+    "https://www.elmundo.es/espana/2026/12/15/6b21543be9cf4acb1f8b4576.html",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMzBRWnFLMS1Mb3VUSDJDemV6cm1iOE5NSmhyOVNXWTlHbTc0NmhENm9vNWYtNE5mZkNTUkV0dHZxbWl5X0ZNTWNKRUxWRjFfTGx2bWIzenFjNU9VTmhzODBkek5Fb3FTalpZODFVMm9FZU5SeDZIWF95NmhrckFCMG4tZmdINl9ibWJJdmIwekdEQQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2026 al Congreso | 29N - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUE10czBuOFhpLXVKb2RKS0E2QnR4c05tVFZOZXpqSVBEbDJqOF9uQ2E0T0ItVG81dXZWNGlwTjkwVl83VVE1UXFWdDNISVVFMUxzcnpGWjlsTDRMZGlfZG9aZ0pON0x1UDB5eWFmWXQ3MjE0N1BqVHZvbHMwaXhvV0RUWjR1RkVIdElR?oc=5",
+     "vremya": "2026-12-15T12:37Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Victoria en Ronda I.-Campan: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnVmeXdkVjNyM0NnVGVKRE1MVVdpYlpya1dieGpZV2s3cm9aQzZNOFlUZ2Fid0xVaVpjMDZ6TnMxemZDWmFTbWR6NGFHRjJ2dWx1dGV3b2VHMlo2SDNweXBpZzB4MzJ2TVgxbVpzUFhiTWZxMEhpZEc0cS1pSFNfS2lMU2xWVUN4OExlVDhFeWxlZzJSYkE?oc=5",
+     "vremya": "2026-12-15T13:04Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Vox pide a la Junta Electoral de Melilla que eleve al Supremo los resultados de las elecciones - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYTBEM0FDWWRFMHhKR1ctSzU1dkZwQ29rTUdmQms5ZzQxTURLWHBIU1BLWDNqblMtN3pnZ2toYkg3blYtNElKeEhLUHlnTS1LbV9uSWJ1NzVfam4yaUE0V2k2aGIyX2EySlBmQVROMllPcFZGQ25rakFyX3dCaXRpTkFpNnp2Z2dyNWcyY25RcGl5UnVZZkhBY2NkaTEyZlJIVEEzWmpYdWEzUQ?oc=5",
+     "vremya": "2026-12-15T13:57Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Vox pide a la Junta Electoral que eleve hasta el Supremo los resultados del 29N en Melilla: exige su nulidad y la repetición de las elecciones",
+     "ssylka": "https://www.20minutos.es/melilla/vox-recurre-supremo-las-elecciones-melilla-exige-su-nulidad-repeticion-electoral-ciudad-autonoma_7073781_0.html",
+     "vremya": "2026-12-15T14:29Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Vox recurre ante el Supremo los resultados de las elecciones en Melilla y pide repetirlas en tres meses",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/15/6b21543be9cf4acb1f8b4576.html",
+     "vremya": "2026-12-15T16:04Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Abando en Bizkaia: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMzBRWnFLMS1Mb3VUSDJDemV6cm1iOE5NSmhyOVNXWTlHbTc0NmhENm9vNWYtNE5mZkNTUkV0dHZxbWl5X0ZNTWNKRUxWRjFfTGx2bWIzenFjNU9VTmhzODBkek5Fb3FTalpZODFVMm9FZU5SeDZIWF95NmhrckFCMG4tZmdINl9ibWJJdmIwekdEQQ?oc=5",
+     "vremya": "2026-12-15T16:29Z"
     }
    ]
   },
@@ -339,7 +351,47 @@
    ]
   },
   {
-   "tema": "La Fiscalía pide al Supremo investigar el patrimonio de Ábalos, que ofrece su pensión para pagar las multas",
+   "tema": "El Gobierno se escuda en el traspaso de poderes para evitar las últimas represalias de Trump",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-15T17:55Z",
+   "poslednee": "2026-12-15T17:55Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-se-escuda-traspaso-poderes-evitar-ultimas-represalias-comerciales-trump_7073904_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno se escuda en el traspaso de poderes para evitar las últimas represalias de Trump",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-se-escuda-traspaso-poderes-evitar-ultimas-represalias-comerciales-trump_7073904_0.html",
+     "vremya": "2026-12-15T17:55Z"
+    }
+   ]
+  },
+  {
+   "tema": "El PP resta importancia a la amenaza de Vox de no formar parte del Gobierno si el PPE decide sus políticas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-15T17:37Z",
+   "poslednee": "2026-12-15T17:37Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-pp-resta-importancia-amenaza-vox-no-formar-parte-gobierno-si-ppe-decide-politicas-20261215183753.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El PP resta importancia a la amenaza de Vox de no formar parte del Gobierno si el PPE decide sus políticas",
+     "ssylka": "https://www.europapress.es/nacional/noticia-pp-resta-importancia-amenaza-vox-no-formar-parte-gobierno-si-ppe-decide-politicas-20261215183753.html",
+     "vremya": "2026-12-15T17:37Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Fiscalía pide al Tribunal Supremo investigar el patrimonio de Ábalos, que ofrece su pensión para pagar las multas",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -347,12 +399,19 @@
    "pervoe": "2026-12-15T17:02Z",
    "poslednee": "2026-12-15T17:02Z",
    "ssylki": [
+    "https://www.20minutos.es/nacional/fiscalia-pide-supremo-investigar-patrimonio-abalos-que-ofrece-su-pension-para-pagar-las-multas_7073888_0.html",
     "https://www.20minutos.es/nacional/fiscalia-pide-supremo-investigar-patrimonio-abalos-que-ofrece-su-pension-para-pagar-las-multas_7073888_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "La Fiscalía pide al Supremo investigar el patrimonio de Ábalos, que ofrece su pensión para pagar las multas",
+     "ssylka": "https://www.20minutos.es/nacional/fiscalia-pide-supremo-investigar-patrimonio-abalos-que-ofrece-su-pension-para-pagar-las-multas_7073888_0.html",
+     "vremya": "2026-12-15T17:02Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "La Fiscalía pide al Tribunal Supremo investigar el patrimonio de Ábalos, que ofrece su pensión para pagar las multas",
      "ssylka": "https://www.20minutos.es/nacional/fiscalia-pide-supremo-investigar-patrimonio-abalos-que-ofrece-su-pension-para-pagar-las-multas_7073888_0.html",
      "vremya": "2026-12-15T17:02Z"
     }
