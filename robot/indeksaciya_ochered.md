@@ -38,3 +38,6 @@
 2026-12-15 | https://kalmykovgroup.com/polezno/ua/kak-iskat-kvartiru-v-arendu-v-ispanii | 
 2026-12-15 | https://kalmykovgroup.com/en/guides/apartment-hunting-in-spain-how-to-compare-flats | 
 2026-12-15 | https://kalmykovgroup.com/es/guias/buscar-piso-de-alquiler-en-espana-como-comparar | 
+2026-12-15 | https://kalmykovgroup.com/polezno/ua/arenda-avto-v-aeroportu-valensii | 
+2026-12-15 | https://kalmykovgroup.com/en/guides/car-rental-valencia-airport | 
+2026-12-15 | https://kalmykovgroup.com/es/guias/alquiler-coche-aeropuerto-valencia | 

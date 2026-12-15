@@ -4,3 +4,4 @@
 - 12.12 18:00 | propiska-v-ispanii-empadronamiento-kak-sdelat — добавлены UA, EN, ES | EN empadronamiento-spain-how-to-register | ES empadronamiento-como-hacerlo-documentos | осталось статей 13
 - 13.12 17:11 | nie-i-tie-v-chem-raznitsa-i-kak-prodlit — добавлены UA, EN, ES | EN nie-vs-tie-spain-difference-renew-tie-card | ES nie-y-tie-diferencia-renovar-tarjeta | осталось статей 12
 - 14.12 18:40 | vremennaya-zashchita-v-ispanii-gde-podat-2026 — добавлены EN, ES | EN temporary-protection-spain-ukrainians-where-to-apply | ES proteccion-temporal-ucranianos-espana-donde-solicitar | осталось статей 11
+- 15.12 22:50 | arenda-avto-v-aeroportu-valensii — добавлены UA, EN, ES | EN car-rental-valencia-airport | ES alquiler-coche-aeropuerto-valencia | осталось статей 11
