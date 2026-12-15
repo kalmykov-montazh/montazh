@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-15T18:30Z",
+ "obnovleno": "2026-12-15T18:49Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 24 свежих",
-  "RTVE: 3 подходящих из 81 свежих",
-  "El País: 0 подходящих из 15 свежих",
-  "El Mundo: 0 подходящих из 7 свежих",
-  "20minutos: 4 подходящих из 27 свежих",
+  "EFE: 2 подходящих из 27 свежих",
+  "RTVE: 4 подходящих из 96 свежих",
+  "El País: 0 подходящих из 13 свежих",
+  "El Mundo: 0 подходящих из 6 свежих",
+  "20minutos: 4 подходящих из 28 свежих",
   "Europa Press: 1 подходящих из 5 свежих",
   "Expansión: 0 подходящих из 2 свежих"
  ],
@@ -19,10 +19,9 @@
     "El Mundo",
     "RTVE"
    ],
-   "pervoe": "2026-12-15T12:37Z",
+   "pervoe": "2026-12-15T13:04Z",
    "poslednee": "2026-12-15T16:29Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUE10czBuOFhpLXVKb2RKS0E2QnR4c05tVFZOZXpqSVBEbDJqOF9uQ2E0T0ItVG81dXZWNGlwTjkwVl83VVE1UXFWdDNISVVFMUxzcnpGWjlsTDRMZGlfZG9aZ0pON0x1UDB5eWFmWXQ3MjE0N1BqVHZvbHMwaXhvV0RUWjR1RkVIdElR?oc=5",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnVmeXdkVjNyM0NnVGVKRE1MVVdpYlpya1dieGpZV2s3cm9aQzZNOFlUZ2Fid0xVaVpjMDZ6TnMxemZDWmFTbWR6NGFHRjJ2dWx1dGV3b2VHMlo2SDNweXBpZzB4MzJ2TVgxbVpzUFhiTWZxMEhpZEc0cS1pSFNfS2lMU2xWVUN4OExlVDhFeWxlZzJSYkE?oc=5",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYTBEM0FDWWRFMHhKR1ctSzU1dkZwQ29rTUdmQms5ZzQxTURLWHBIU1BLWDNqblMtN3pnZ2toYkg3blYtNElKeEhLUHlnTS1LbV9uSWJ1NzVfam4yaUE0V2k2aGIyX2EySlBmQVROMllPcFZGQ25rakFyX3dCaXRpTkFpNnp2Z2dyNWcyY25RcGl5UnVZZkhBY2NkaTEyZlJIVEEzWmpYdWEzUQ?oc=5",
     "https://www.20minutos.es/melilla/vox-recurre-supremo-las-elecciones-melilla-exige-su-nulidad-repeticion-electoral-ciudad-autonoma_7073781_0.html",
@@ -30,12 +29,6 @@
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMzBRWnFLMS1Mb3VUSDJDemV6cm1iOE5NSmhyOVNXWTlHbTc0NmhENm9vNWYtNE5mZkNTUkV0dHZxbWl5X0ZNTWNKRUxWRjFfTGx2bWIzenFjNU9VTmhzODBkek5Fb3FTalpZODFVMm9FZU5SeDZIWF95NmhrckFCMG4tZmdINl9ibWJJdmIwekdEQQ?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2026 al Congreso | 29N - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUE10czBuOFhpLXVKb2RKS0E2QnR4c05tVFZOZXpqSVBEbDJqOF9uQ2E0T0ItVG81dXZWNGlwTjkwVl83VVE1UXFWdDNISVVFMUxzcnpGWjlsTDRMZGlfZG9aZ0pON0x1UDB5eWFmWXQ3MjE0N1BqVHZvbHMwaXhvV0RUWjR1RkVIdElR?oc=5",
-     "vremya": "2026-12-15T12:37Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Distrito Victoria en Ronda I.-Campan: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
@@ -65,49 +58,6 @@
      "zagolovok": "Abando en Bizkaia: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMzBRWnFLMS1Mb3VUSDJDemV6cm1iOE5NSmhyOVNXWTlHbTc0NmhENm9vNWYtNE5mZkNTUkV0dHZxbWl5X0ZNTWNKRUxWRjFfTGx2bWIzenFjNU9VTmhzODBkek5Fb3FTalpZODFVMm9FZU5SeDZIWF95NmhrckFCMG4tZmdINl9ibWJJdmIwekdEQQ?oc=5",
      "vremya": "2026-12-15T16:29Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Constitucional suspende la ley del ‘concebido no nacido’ de Ayuso por el recurso del Gobierno",
-   "izdaniy": 3,
-   "izdaniya": [
-    "20minutos",
-    "El País",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-15T12:41Z",
-   "poslednee": "2026-12-15T13:45Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
-    "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
-    "https://www.europapress.es/castilla-y-leon/noticia-tc-admite-recurso-gobierno-suspende-trabas-ideologicas-ayudas-cine-cyl-20261215143638.html",
-    "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-ley-del-concebido-no-nacido-de-ayuso-por-el-recurso-del-gobierno.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Constitucional suspende las ayudas al cine en Castilla y León impugnadas por el Gobierno central por considerarlas \"censura\"",
-     "ssylka": "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
-     "vremya": "2026-12-15T12:41Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Constitucional suspende las ayudas al cine en Castilla y León para proyectos \"sin adoctrinamiento\" que ha impugnado el Gobierno",
-     "ssylka": "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
-     "vremya": "2026-12-15T12:41Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El TC admite el recurso del Gobierno y suspende las trabas ideológicas a las ayudas al cine en CyL",
-     "ssylka": "https://www.europapress.es/castilla-y-leon/noticia-tc-admite-recurso-gobierno-suspende-trabas-ideologicas-ayudas-cine-cyl-20261215143638.html",
-     "vremya": "2026-12-15T13:36Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El Constitucional suspende la ley del ‘concebido no nacido’ de Ayuso por el recurso del Gobierno",
-     "ssylka": "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-ley-del-concebido-no-nacido-de-ayuso-por-el-recurso-del-gobierno.html",
-     "vremya": "2026-12-15T13:45Z"
     }
    ]
   },
@@ -273,30 +223,57 @@
    ]
   },
   {
-   "tema": "El Gobierno exige \"transparencia\" a PP y Vox en sus negociaciones porque afectan a \"derechos de millones ciudadanos\"",
+   "tema": "El Constitucional suspende la ley del ‘concebido no nacido’ de Ayuso por el recurso del Gobierno",
    "izdaniy": 2,
    "izdaniya": [
-    "Europa Press",
+    "El País",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-15T13:36Z",
+   "poslednee": "2026-12-15T13:45Z",
+   "ssylki": [
+    "https://www.europapress.es/castilla-y-leon/noticia-tc-admite-recurso-gobierno-suspende-trabas-ideologicas-ayudas-cine-cyl-20261215143638.html",
+    "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-ley-del-concebido-no-nacido-de-ayuso-por-el-recurso-del-gobierno.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El TC admite el recurso del Gobierno y suspende las trabas ideológicas a las ayudas al cine en CyL",
+     "ssylka": "https://www.europapress.es/castilla-y-leon/noticia-tc-admite-recurso-gobierno-suspende-trabas-ideologicas-ayudas-cine-cyl-20261215143638.html",
+     "vremya": "2026-12-15T13:36Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El Constitucional suspende la ley del ‘concebido no nacido’ de Ayuso por el recurso del Gobierno",
+     "ssylka": "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-ley-del-concebido-no-nacido-de-ayuso-por-el-recurso-del-gobierno.html",
+     "vremya": "2026-12-15T13:45Z"
+    }
+   ]
+  },
+  {
+   "tema": "🏠 El Monopoly gallego de la mujer de Feijóo: 13 viviendas valoradas en 10 millones de euros - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-15T12:48Z",
-   "poslednee": "2026-12-15T13:09Z",
+   "pervoe": "2026-12-15T15:44Z",
+   "poslednee": "2026-12-15T18:16Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU2g1TEVPMnl2ZFJhSEdfbmdMV3p1N2ZkVGxRS3kwa01GakpHXzVPMER3OWlacGlWb3N6ckl0S3VzT3AtaWkyZzM2RGcyVGlyOUphb1FuV2RYdjk3cmRERlZJcnhXa3dsa2VsbERDN0UwSU14MjV2aUdKY2R3ek5TMkxVUWJIRnZzZXZxN0pzTkQ3aVVpSlQzYmpKTVZpOGE0WUk0MGRzTkZtX1JmcDZxMzlYMVItd1RyVjk0bTBsMFdBN2c?oc=5",
-    "https://www.europapress.es/nacional/noticia-gobierno-exige-transparencia-pp-vox-negociaciones-porque-afectan-derechos-millones-ciudadanos-20261215140955.html"
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnNoNFduenJOdk8wTkNQVkQ0WVEwcFhVRzVfTjY2VjZ2MzBEMi00YndNOEFwcTIwVE1ZbWtxbWFjejdfZVRvcVYxMmFPUFBISFBRUjliV2FRRnEzMDE2N08yRmIta3pkei03d1VVNFBaZ0ZqXzdMSXktTHN6WlNneW1hZ1doekVt?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUEdSdzNDVy13SGc5VkhwLXhOSVc1ODVQS3lmVXd6UnRsQlBKMGc2MkZOeGdJYVJlN0J6REZDaW14TGJEU0pmZFpsMWR2emVadGt0NExpN3BCNmdvNmF0cVBXcmlnSFh2QjJiampWZERyVWN5UXNrR1I2cl9wOGo0bU83YU0?oc=5"
    ],
    "zametki": [
     {
      "izd": "RTVE",
-     "zagolovok": "El Gobierno tacha de \"abominable\" la \"remigración\" y exige \"transparencia\" en la negociación del PP con Vox - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU2g1TEVPMnl2ZFJhSEdfbmdMV3p1N2ZkVGxRS3kwa01GakpHXzVPMER3OWlacGlWb3N6ckl0S3VzT3AtaWkyZzM2RGcyVGlyOUphb1FuV2RYdjk3cmRERlZJcnhXa3dsa2VsbERDN0UwSU14MjV2aUdKY2R3ek5TMkxVUWJIRnZzZXZxN0pzTkQ3aVVpSlQzYmpKTVZpOGE0WUk0MGRzTkZtX1JmcDZxMzlYMVItd1RyVjk0bTBsMFdBN2c?oc=5",
-     "vremya": "2026-12-15T12:48Z"
+     "zagolovok": "Pensionistas calculan su subida: 77 euros más al mes con el 3,5% - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnNoNFduenJOdk8wTkNQVkQ0WVEwcFhVRzVfTjY2VjZ2MzBEMi00YndNOEFwcTIwVE1ZbWtxbWFjejdfZVRvcVYxMmFPUFBISFBRUjliV2FRRnEzMDE2N08yRmIta3pkei03d1VVNFBaZ0ZqXzdMSXktTHN6WlNneW1hZ1doekVt?oc=5",
+     "vremya": "2026-12-15T15:44Z"
     },
     {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno exige \"transparencia\" a PP y Vox en sus negociaciones porque afectan a \"derechos de millones ciudadanos\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-exige-transparencia-pp-vox-negociaciones-porque-afectan-derechos-millones-ciudadanos-20261215140955.html",
-     "vremya": "2026-12-15T13:09Z"
+     "izd": "RTVE",
+     "zagolovok": "🏠 El Monopoly gallego de la mujer de Feijóo: 13 viviendas valoradas en 10 millones de euros - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUEdSdzNDVy13SGc5VkhwLXhOSVc1ODVQS3lmVXd6UnRsQlBKMGc2MkZOeGdJYVJlN0J6REZDaW14TGJEU0pmZFpsMWR2emVadGt0NExpN3BCNmdvNmF0cVBXcmlnSFh2QjJiampWZERyVWN5UXNrR1I2cl9wOGo0bU83YU0?oc=5",
+     "vremya": "2026-12-15T18:16Z"
     }
    ]
   },
@@ -440,10 +417,9 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-15T12:45Z",
+   "pervoe": "2026-12-15T12:58Z",
    "poslednee": "2026-12-15T16:06Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVFppbUZYREs4M1JJTFhKNm1YRWNNenYtaVQ5aFBQWTVZYmcwMnVVZ0tXSWlWdlk2czlEYVhqbEdfdGZLaVFaVVVXMzN1Y1dDQkF4aE56cnQyYVNWbFZTWmZMc25LT2hEWFRhZWJjZVdna0JBY2VHV29kQ1R0ejVhaTEzblVvT0g3NERpOUxiSWdwdUpTWXVUbkRab0w1cUZiUUlFU0t5TQ?oc=5",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOXzZsTDVidjhpVmJXUWZHWHJBVjlaOXZzN1psc2pUd29ST0JWSFVZdV9MYnNBSFdDNUFLdE9hWVZnVldKQnNYRHpnMUVHbk1NNnl6bGFjeEdnQnFDMFhqR1drV3VwVHg4b2N4eDZmY3BWeU5tbDJWQW9qWHVZTmkyaWdwQnB5ekVWTm4wd19yVzVfZW5sN1gyWThwZzg3eXpHa0VlamVxN0poTTVNdTNFbFFBR25WOXU2b2lQNXM3ZmFXZmM?oc=5",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnA0em9nZF8xZWRyUGdKNHAzVzY5OHI5ckRiTTVEcVJNSWJ5Z0VwS1p4UFFSZldXOTVrRlNXdng1T2Q3VEZHU1VKRDRfNnAwc1daYnRTZFpJYzRkX3A3RTJrTU5EMXR2Y0M0ZWRqN084elNUWGJCY3c3Qmg3MTJhaWJxS1JDOFVnVnFoWTRfeTR1TTAwbWdaaw?oc=5",
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5",
@@ -451,12 +427,6 @@
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxPclA1YXBVX05lNm0tQUxlWTZ0YTFNbGc3c2ZEdmpObENMWW5UZzByamdPVVBfdWp3X0MtQnBxNDNrTkJfc3oyeGpwU3RCWlQzalVYRUNZc3Bmam9aNkx0U1h2MzR6Y1VhUEFrRy1RYUtJbTVESUZtaFR6TzNKbWJOcFplQWotUQ?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La bajada de los carburantes modera nueve décimas la inflación en noviembre, hasta el 4 % - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVFppbUZYREs4M1JJTFhKNm1YRWNNenYtaVQ5aFBQWTVZYmcwMnVVZ0tXSWlWdlk2czlEYVhqbEdfdGZLaVFaVVVXMzN1Y1dDQkF4aE56cnQyYVNWbFZTWmZMc25LT2hEWFRhZWJjZVdna0JBY2VHV29kQ1R0ejVhaTEzblVvT0g3NERpOUxiSWdwdUpTWXVUbkRab0w1cUZiUUlFU0t5TQ?oc=5",
-     "vremya": "2026-12-15T12:45Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "La tasa anual de los precios riojanos sube al 4,1% en noviembre por el alza de la vivienda - EFE - Agencia de noticias",
@@ -506,33 +476,6 @@
      "zagolovok": "Coursera presenta AI Series: 12 planes de aprendizaje curados por expertos para ayudar a los profesionales a aplicar la IA en su campo - EFE Comunica",
      "ssylka": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOY1U4VG91TjRGR2w1aDk1NzBsVlpVeHY4ZndZQXcwM0NRdk1jWC1oQ1RrZ1lmZlJrZWxoSnYtN3pmUWlXR1ROZ0k0VlJTVGs1Uk1hZEZuMlU4TnN5ak1RVC1xM1BKRWgyVVYwcWFLWUMza2VuUW9ZVFpST2FDcGZvWURwNm5iODZadUQwRzdBV2FBam9icmswQ0NnSXc3VWFvNW81VG51Wm1VdFNfUGlyQTNrekNOWW1UY1lGRHNyR0xpTUQyT0pQbm9PdnBCVlh0cjk4Z2VVdWNzc2NyOWVJeEpoRkxqdElhanhyTWRNR0U4RWhC?oc=5",
      "vremya": "2026-12-15T15:49Z"
-    }
-   ]
-  },
-  {
-   "tema": "Pensionistas calculan su subida: 77 euros más al mes con el 3,5% - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-15T12:32Z",
-   "poslednee": "2026-12-15T15:44Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPa2tZT1ZIdXVzTHR3RldvSl91elB3U09VaExQVU94aS1ja3pPX2lVZmJuM0tTa3NCdFppTzg1d24xRzBKbGdxeEVFVGFqRU5Bdi0tZTZEenJlUkQ5LTdkS3lpS1VWU0RNcU9EZ0k2ZWU1NUtSWmlzT3U0c29wU0d4Zktobk1hdTBmcDd3Q3QtQ0NwbEFzQWhleGJDQU1BX29PTUFGSDFPWE4xSXAtdnFsRWNiMnVkalEtNjJJUHZnNFhlM2dOZlZrT2R1WHNMVmVIdncwakhMVkVZR0xwWGgwNUZxNlNONW1fSlZUdUdnVTNXdnhRUm1MLWdETjhRbHZxeVpLWG1Yam9oRWNLemFObG1iTFdWMlpjOTA0RER2REpNX2NTVFEweXpqdjN2T2pGdjQtMzFXTmg?oc=5",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnNoNFduenJOdk8wTkNQVkQ0WVEwcFhVRzVfTjY2VjZ2MzBEMi00YndNOEFwcTIwVE1ZbWtxbWFjejdfZVRvcVYxMmFPUFBISFBRUjliV2FRRnEzMDE2N08yRmIta3pkei03d1VVNFBaZ0ZqXzdMSXktTHN6WlNneW1hZ1doekVt?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Consejo de Ministros aprueba la subida del 3,5% en las pensiones - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPa2tZT1ZIdXVzTHR3RldvSl91elB3U09VaExQVU94aS1ja3pPX2lVZmJuM0tTa3NCdFppTzg1d24xRzBKbGdxeEVFVGFqRU5Bdi0tZTZEenJlUkQ5LTdkS3lpS1VWU0RNcU9EZ0k2ZWU1NUtSWmlzT3U0c29wU0d4Zktobk1hdTBmcDd3Q3QtQ0NwbEFzQWhleGJDQU1BX29PTUFGSDFPWE4xSXAtdnFsRWNiMnVkalEtNjJJUHZnNFhlM2dOZlZrT2R1WHNMVmVIdncwakhMVkVZR0xwWGgwNUZxNlNONW1fSlZUdUdnVTNXdnhRUm1MLWdETjhRbHZxeVpLWG1Yam9oRWNLemFObG1iTFdWMlpjOTA0RER2REpNX2NTVFEweXpqdjN2T2pGdjQtMzFXTmg?oc=5",
-     "vremya": "2026-12-15T12:32Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Pensionistas calculan su subida: 77 euros más al mes con el 3,5% - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnNoNFduenJOdk8wTkNQVkQ0WVEwcFhVRzVfTjY2VjZ2MzBEMi00YndNOEFwcTIwVE1ZbWtxbWFjejdfZVRvcVYxMmFPUFBISFBRUjliV2FRRnEzMDE2N08yRmIta3pkei03d1VVNFBaZ0ZqXzdMSXktTHN6WlNneW1hZ1doekVt?oc=5",
-     "vremya": "2026-12-15T15:44Z"
     }
    ]
   },
@@ -724,6 +667,26 @@
    ]
   },
   {
+   "tema": "El Gobierno exige \"transparencia\" a PP y Vox en sus negociaciones porque afectan a \"derechos de millones ciudadanos\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-15T13:09Z",
+   "poslednee": "2026-12-15T13:09Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-gobierno-exige-transparencia-pp-vox-negociaciones-porque-afectan-derechos-millones-ciudadanos-20261215140955.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno exige \"transparencia\" a PP y Vox en sus negociaciones porque afectan a \"derechos de millones ciudadanos\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-exige-transparencia-pp-vox-negociaciones-porque-afectan-derechos-millones-ciudadanos-20261215140955.html",
+     "vremya": "2026-12-15T13:09Z"
+    }
+   ]
+  },
+  {
    "tema": "La Fiscalía pide 56 años y medio de prisión y una multa de más de 15 millones para José Luis Moreno por delitos de estafa y falsedad documental",
    "izdaniy": 1,
    "izdaniya": [
@@ -740,26 +703,6 @@
      "zagolovok": "La Fiscalía pide 56 años y medio de prisión y una multa de más de 15 millones para José Luis Moreno por delitos de estafa y falsedad documental",
      "ssylka": "https://www.elmundo.es/espana/2026/12/15/6b212ef7e4d4d8152b8b45ab.html",
      "vremya": "2026-12-15T12:52Z"
-    }
-   ]
-  },
-  {
-   "tema": "Tesla logra el permiso de la UE para implantar su sistema de conducción autónoma",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-15T12:39Z",
-   "poslednee": "2026-12-15T12:39Z",
-   "ssylki": [
-    "https://www.elmundo.es/motor/2026/12/15/6b21312ce9cf4a23138b4589.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Tesla logra el permiso de la UE para implantar su sistema de conducción autónoma",
-     "ssylka": "https://www.elmundo.es/motor/2026/12/15/6b21312ce9cf4a23138b4589.html",
-     "vremya": "2026-12-15T12:39Z"
     }
    ]
   }
