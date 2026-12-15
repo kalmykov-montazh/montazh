@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-15T08:32Z",
+ "obnovleno": "2026-12-15T08:52Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 12 свежих",
-  "RTVE: 3 подходящих из 93 свежих",
-  "El País: 1 подходящих из 7 свежих",
+  "EFE: 6 подходящих из 18 свежих",
+  "RTVE: 5 подходящих из 53 свежих",
+  "El País: 2 подходящих из 11 свежих",
   "El Mundo: 1 подходящих из 1 свежих",
-  "20minutos: 2 подходящих из 10 свежих",
-  "Europa Press: 3 подходящих из 8 свежих",
+  "20minutos: 3 подходящих из 15 свежих",
+  "Europa Press: 3 подходящих из 7 свежих",
   "Expansión: 2 подходящих из 2 свежих"
  ],
  "temy": [
@@ -92,17 +92,18 @@
    ]
   },
   {
-   "tema": "La inflación cae casi un punto en noviembre, hasta el 4%, por el abaratamiento de los carburantes",
+   "tema": "El índice para actualizar alquileres se modera al 2,32 %, la menor subida desde febrero - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
     "EFE",
     "El Mundo"
    ],
    "pervoe": "2026-12-15T08:05Z",
-   "poslednee": "2026-12-15T08:12Z",
+   "poslednee": "2026-12-15T08:30Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnhocTRyTkMtNC0wNml0ZEJxUGtOYmN2cC15S09tMmRya2NwU3M0bE55OC1GOGVHVGpsbC01YWNZRVdhZTgzYlNxRk5yWUdMVnRrSVAyQ2oxUmdfMXlMSnh5RGE2VE5iYTNEVmpKekViWHFQb2NNRE41NXZvM3dXY1FIbTBsaW1BamtRblZuZHJUMDk5cF80OFhyei00VVFRNVJEUHRB?oc=5",
-    "https://www.elmundo.es/economia/2026/12/15/6b20f5bbfc6c830a2c8b457f.html"
+    "https://www.elmundo.es/economia/2026/12/15/6b20f5bbfc6c830a2c8b457f.html",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTEVXYThaaGpQZ3VHY2h4cWxYR0xFX3JKdGZqVU8tUEYtVWhIdXdqcHJIVDdhSXoyZUZKZTUtY29NRzcyeWNJZWJvT3pYOHhHMWQ2THpFbDgzMVg5YkFvZVN4YTc3RW1uMWRDNlROeVFnX2FOVWhrTEIxYldhQXU2ZGlCXy01ZDFmMEhjdzMydmk5Znl4YnJ0VVY5eTh2OHl0aTVINHVTbkdydw?oc=5"
    ],
    "zametki": [
     {
@@ -116,6 +117,112 @@
      "zagolovok": "La inflación cae casi un punto en noviembre, hasta el 4%, por el abaratamiento de los carburantes",
      "ssylka": "https://www.elmundo.es/economia/2026/12/15/6b20f5bbfc6c830a2c8b457f.html",
      "vremya": "2026-12-15T08:12Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El índice para actualizar alquileres se modera al 2,32 %, la menor subida desde febrero - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTEVXYThaaGpQZ3VHY2h4cWxYR0xFX3JKdGZqVU8tUEYtVWhIdXdqcHJIVDdhSXoyZUZKZTUtY29NRzcyeWNJZWJvT3pYOHhHMWQ2THpFbDgzMVg5YkFvZVN4YTc3RW1uMWRDNlROeVFnX2FOVWhrTEIxYldhQXU2ZGlCXy01ZDFmMEhjdzMydmk5Znl4YnJ0VVY5eTh2OHl0aTVINHVTbkdydw?oc=5",
+     "vremya": "2026-12-15T08:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "Castilla y León concede las ayudas al cine \"sin adoctrinamiento\" pese al recurso en el Tribunal Constitucional - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-15T08:42Z",
+   "poslednee": "2026-12-15T08:42Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd0l2dXdxSE5GMTVoSGJGb3RfN25WX0xRVUJGSjdjV0U1STIwZDJRdkZaWTFqSGZaVWxlS3hMcVI3d2F3X2NNT0ZPNWRuWjZvcFItakxVY2xDNDdpYndURmxPQWRCdEwybldsOXRfZlZDekxxMEZXeTFsdUFoM1dDaVN0VGF0RFNTNlFEMUxtQQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Castilla y León concede las ayudas al cine \"sin adoctrinamiento\" pese al recurso en el Tribunal Constitucional - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd0l2dXdxSE5GMTVoSGJGb3RfN25WX0xRVUJGSjdjV0U1STIwZDJRdkZaWTFqSGZaVWxlS3hMcVI3d2F3X2NNT0ZPNWRuWjZvcFItakxVY2xDNDdpYndURmxPQWRCdEwybldsOXRfZlZDekxxMEZXeTFsdUFoM1dDaVN0VGF0RFNTNlFEMUxtQQ?oc=5",
+     "vremya": "2026-12-15T08:42Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno de Ayuso endurece requisitos para acceder a ayudas por nacimiento o adopción múltiple",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-15T08:37Z",
+   "poslednee": "2026-12-15T08:37Z",
+   "ssylki": [
+    "https://elpais.com/espana/madrid/2026-12-15/el-gobierno-de-ayuso-endurece-requisitos-para-acceder-a-ayudas-por-nacimiento-o-adopcion-multiple.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Gobierno de Ayuso endurece requisitos para acceder a ayudas por nacimiento o adopción múltiple",
+     "ssylka": "https://elpais.com/espana/madrid/2026-12-15/el-gobierno-de-ayuso-endurece-requisitos-para-acceder-a-ayudas-por-nacimiento-o-adopcion-multiple.html",
+     "vremya": "2026-12-15T08:37Z"
+    }
+   ]
+  },
+  {
+   "tema": "CONSEJO DE MINISTROS - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-15T08:36Z",
+   "poslednee": "2026-12-15T08:36Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1kbWMtRVdaMTM4VGhHTGc3Q1V6dEE2Zl9XRTFfUTZUYXBEM0tWMXFhSkQ1Mk5UcExraTRMTENNanBNZERZV2pIQ0RvVXVUTmZBaEROOFRjOWl0c01WdlZiX1J4VWR3OUtfS21iNkExU2FVdw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "CONSEJO DE MINISTROS - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kbWMtRVdaMTM4VGhHTGc3Q1V6dEE2Zl9XRTFfUTZUYXBEM0tWMXFhSkQ1Mk5UcExraTRMTENNanBNZERZV2pIQ0RvVXVUTmZBaEROOFRjOWl0c01WdlZiX1J4VWR3OUtfS21iNkExU2FVdw?oc=5",
+     "vremya": "2026-12-15T08:36Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno de Eisenkot deroga la ley de Netanyahu que limitaba el poder de la Fiscalía General - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-15T08:28Z",
+   "poslednee": "2026-12-15T08:28Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd1UyUldKdGpxTzIwVXBDeXNlcGlKVXhDQVQtY2MtZHczbmdFNlByaDlpazdSdzFXQUVYWDZsWGV0Wm9OYzJGaWc0UmNTVGhPNVpCWllHV3JGcUhmZHYwWHpZeXRyU0x1bmZiMlpnRHZGN0xUcklHdFU1T0pCQjVGWnQycWFCMkhuc0MyRndEQm1RakRyRHlsamtpY0JOLWNhR3BockVLUko1a1dYUHRlUTg4SUloVlZoZWFaRHBkaGM?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno de Eisenkot deroga la ley de Netanyahu que limitaba el poder de la Fiscalía General - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd1UyUldKdGpxTzIwVXBDeXNlcGlKVXhDQVQtY2MtZHczbmdFNlByaDlpazdSdzFXQUVYWDZsWGV0Wm9OYzJGaWc0UmNTVGhPNVpCWllHV3JGcUhmZHYwWHpZeXRyU0x1bmZiMlpnRHZGN0xUcklHdFU1T0pCQjVGWnQycWFCMkhuc0MyRndEQm1RakRyRHlsamtpY0JOLWNhR3BockVLUko1a1dYUHRlUTg4SUloVlZoZWFaRHBkaGM?oc=5",
+     "vremya": "2026-12-15T08:28Z"
+    }
+   ]
+  },
+  {
+   "tema": "Entra en vigor el régimen sancionador andaluz por agresiones a sanitarios, con multas de hasta 60.000 euros",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-15T08:17Z",
+   "poslednee": "2026-12-15T08:17Z",
+   "ssylki": [
+    "https://www.20minutos.es/andalucia/sevilla/entra-vigor-regimen-sancionador-andaluz-agresiones-sanitarios-multas-hasta-60-000-euros_7073514_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Entra en vigor el régimen sancionador andaluz por agresiones a sanitarios, con multas de hasta 60.000 euros",
+     "ssylka": "https://www.20minutos.es/andalucia/sevilla/entra-vigor-regimen-sancionador-andaluz-agresiones-sanitarios-multas-hasta-60-000-euros_7073514_0.html",
+     "vremya": "2026-12-15T08:17Z"
     }
    ]
   },
