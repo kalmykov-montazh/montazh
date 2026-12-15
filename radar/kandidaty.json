@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-15T15:07Z",
+ "obnovleno": "2026-12-15T15:27Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 7 подходящих из 38 свежих",
-  "RTVE: 2 подходящих из 98 свежих",
-  "El País: 5 подходящих из 19 свежих",
+  "EFE: 4 подходящих из 35 свежих",
+  "RTVE: 2 подходящих из 99 свежих",
+  "El País: 4 подходящих из 15 свежих",
   "El Mundo: 0 подходящих из 11 свежих",
-  "20minutos: 5 подходящих из 37 свежих",
-  "Europa Press: 1 подходящих из 8 свежих",
-  "Expansión: 1 подходящих из 1 свежих"
+  "20minutos: 4 подходящих из 29 свежих",
+  "Europa Press: 2 подходящих из 7 свежих",
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
@@ -139,11 +139,9 @@
     "20minutos",
     "RTVE"
    ],
-   "pervoe": "2026-12-15T09:08Z",
+   "pervoe": "2026-12-15T09:33Z",
    "poslednee": "2026-12-15T14:29Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS2tHWWpRZ0g4cG1ZU2N2Q01wNWVxLWtOdTZQNTBmWFBWTHE4dlVZS3VsMmNneEF5S3VwNTNBNnVBNkdFejg5SHkzM1FHUUdybDVkMEdmZVBPN0ZXSUxVNjZLbFJWbGtZeHY3cC1mQmZkTXN2UjJPMFA5YUN3LVQ3Z05XWnBlVzV1S3V5b0VETUxVWkJaNjlxU05lWU4zWUhYeUVrZGVFRl9lYkNUS01VMnZ4cEFoZw?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYzBjcE5CZG9yc0MzWlhMUHZzd0pXNjEyNkNzN3BRYWowY3ZrSnVReUJCLW5ILUdiVktnQmZ3eGhibXo3ZnJ0X3F0WlJYRGJHd0RuM0JaTGwyY2drdGV1MTM5N0FBTnYzb21Sc2V1YWo4TFpMQldZU3drVHhKbW9MLWJYRHVTVE1XY09PY3JMVDJ2NUUxeVJwWkhfZ3N2VHFMMGZ3VEJ6NjJkNnkwM0NJXw?oc=5",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcWhYNmNxa29UNU5fWUxwamVFanFiaDFLWHR1OWJCUXl5Nk4tQ0hvNlVMOS11Q0hSNDdMSGVHRWlwX0hwTHFLNVAyR19rWUVHRmQtRERKMm40UG44YWpLX0dBME83V0daWk5KUDdmczl4UUxXcm9CYWJXT0JXNVI1WFVOc3ZFUzNNWkluN01veUdQQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUE10czBuOFhpLXVKb2RKS0E2QnR4c05tVFZOZXpqSVBEbDJqOF9uQ2E0T0ItVG81dXZWNGlwTjkwVl83VVE1UXFWdDNISVVFMUxzcnpGWjlsTDRMZGlfZG9aZ0pON0x1UDB5eWFmWXQ3MjE0N1BqVHZvbHMwaXhvV0RUWjR1RkVIdElR?oc=5",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnVmeXdkVjNyM0NnVGVKRE1MVVdpYlpya1dieGpZV2s3cm9aQzZNOFlUZ2Fid0xVaVpjMDZ6TnMxemZDWmFTbWR6NGFHRjJ2dWx1dGV3b2VHMlo2SDNweXBpZzB4MzJ2TVgxbVpzUFhiTWZxMEhpZEc0cS1pSFNfS2lMU2xWVUN4OExlVDhFeWxlZzJSYkE?oc=5",
@@ -151,18 +149,6 @@
     "https://www.20minutos.es/melilla/vox-recurre-supremo-las-elecciones-melilla-exige-su-nulidad-repeticion-electoral-ciudad-autonoma_7073781_0.html"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Zaidia en Zaidia: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS2tHWWpRZ0g4cG1ZU2N2Q01wNWVxLWtOdTZQNTBmWFBWTHE4dlVZS3VsMmNneEF5S3VwNTNBNnVBNkdFejg5SHkzM1FHUUdybDVkMEdmZVBPN0ZXSUxVNjZLbFJWbGtZeHY3cC1mQmZkTXN2UjJPMFA5YUN3LVQ3Z05XWnBlVzV1S3V5b0VETUxVWkJaNjlxU05lWU4zWUhYeUVrZGVFRl9lYkNUS01VMnZ4cEFoZw?oc=5",
-     "vremya": "2026-12-15T09:08Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Carret y Alamos en Carret y Alamos: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYzBjcE5CZG9yc0MzWlhMUHZzd0pXNjEyNkNzN3BRYWowY3ZrSnVReUJCLW5ILUdiVktnQmZ3eGhibXo3ZnJ0X3F0WlJYRGJHd0RuM0JaTGwyY2drdGV1MTM5N0FBTnYzb21Sc2V1YWo4TFpMQldZU3drVHhKbW9MLWJYRHVTVE1XY09PY3JMVDJ2NUUxeVJwWkhfZ3N2VHFMMGZ3VEJ6NjJkNnkwM0NJXw?oc=5",
-     "vremya": "2026-12-15T09:19Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Distrito Málaga-Este en Victoria: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
@@ -280,45 +266,38 @@
    ]
   },
   {
-   "tema": "Multan al protagonista de 'Lupin' por insultar a un agente ferroviario en una discusión por su perro",
-   "izdaniy": 2,
+   "tema": "El Gobierno exige explicaciones a Feijóo por una sentencia del 'caso Kitchen' \"de extraordinaria gravedad\"",
+   "izdaniy": 1,
    "izdaniya": [
-    "20minutos",
-    "El País"
+    "Europa Press"
    ],
-   "pervoe": "2026-12-15T09:08Z",
-   "poslednee": "2026-12-15T10:04Z",
+   "pervoe": "2026-12-15T15:02Z",
+   "poslednee": "2026-12-15T15:02Z",
    "ssylki": [
-    "https://elpais.com/gente/2026-12-15/multan-con-1000-euros-al-actor-omar-sy-por-insultar-a-un-agente-ferroviario-tras-una-discusion-por-el-bozal-de-su-perro.html",
-    "https://www.20minutos.es/gente/multan-omar-sy-protagonista-lupin-por-insultar-un-agente-ferroviario-una-discusion-por-su-perro_7073593_0.html"
+    "https://www.europapress.es/nacional/noticia-gobierno-exige-explicaciones-feijoo-sentencia-caso-kitchen-extraordinaria-gravedad-20261215160257.html"
    ],
    "zametki": [
     {
-     "izd": "El País",
-     "zagolovok": "Multan con 1.000 euros al actor Omar Sy por insultar a un agente ferroviario tras una discusión por el bozal de su perro",
-     "ssylka": "https://elpais.com/gente/2026-12-15/multan-con-1000-euros-al-actor-omar-sy-por-insultar-a-un-agente-ferroviario-tras-una-discusion-por-el-bozal-de-su-perro.html",
-     "vremya": "2026-12-15T09:08Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Multan al protagonista de 'Lupin' por insultar a un agente ferroviario en una discusión por su perro",
-     "ssylka": "https://www.20minutos.es/gente/multan-omar-sy-protagonista-lupin-por-insultar-un-agente-ferroviario-una-discusion-por-su-perro_7073593_0.html",
-     "vremya": "2026-12-15T10:04Z"
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno exige explicaciones a Feijóo por una sentencia del 'caso Kitchen' \"de extraordinaria gravedad\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-exige-explicaciones-feijoo-sentencia-caso-kitchen-extraordinaria-gravedad-20261215160257.html",
+     "vremya": "2026-12-15T15:02Z"
     }
    ]
   },
   {
-   "tema": "El aval joven de vivienda llegará hasta los 40 años y familias numerosas y monoparentales - EFE - Agencia de noticias",
+   "tema": "El aval joven de vivienda llegará hasta los 40 años y familias monoparentales - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
    "pervoe": "2026-12-15T12:45Z",
-   "poslednee": "2026-12-15T14:59Z",
+   "poslednee": "2026-12-15T15:00Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVFppbUZYREs4M1JJTFhKNm1YRWNNenYtaVQ5aFBQWTVZYmcwMnVVZ0tXSWlWdlk2czlEYVhqbEdfdGZLaVFaVVVXMzN1Y1dDQkF4aE56cnQyYVNWbFZTWmZMc25LT2hEWFRhZWJjZVdna0JBY2VHV29kQ1R0ejVhaTEzblVvT0g3NERpOUxiSWdwdUpTWXVUbkRab0w1cUZiUUlFU0t5TQ?oc=5",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOXzZsTDVidjhpVmJXUWZHWHJBVjlaOXZzN1psc2pUd29ST0JWSFVZdV9MYnNBSFdDNUFLdE9hWVZnVldKQnNYRHpnMUVHbk1NNnl6bGFjeEdnQnFDMFhqR1drV3VwVHg4b2N4eDZmY3BWeU5tbDJWQW9qWHVZTmkyaWdwQnB5ekVWTm4wd19yVzVfZW5sN1gyWThwZzg3eXpHa0VlamVxN0poTTVNdTNFbFFBR25WOXU2b2lQNXM3ZmFXZmM?oc=5",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnA0em9nZF8xZWRyUGdKNHAzVzY5OHI5ckRiTTVEcVJNSWJ5Z0VwS1p4UFFSZldXOTVrRlNXdng1T2Q3VEZHU1VKRDRfNnAwc1daYnRTZFpJYzRkX3A3RTJrTU5EMXR2Y0M0ZWRqN084elNUWGJCY3c3Qmg3MTJhaWJxS1JDOFVnVnFoWTRfeTR1TTAwbWdaaw?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5",
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5"
    ],
    "zametki": [
@@ -345,6 +324,12 @@
      "zagolovok": "El aval joven de vivienda llegará hasta los 40 años y familias numerosas y monoparentales - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5",
      "vremya": "2026-12-15T14:59Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El aval joven de vivienda llegará hasta los 40 años y familias monoparentales - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0cwbk1lRVp3cHpDZnFzdWc3NlkwYUVqYVY5b1RGV2NrMHMwRk9tT0NveDdWOGJiZTM4enNSdnZLSFB0aEtoalVIdk1NS1hDWExMMkptYm50YlVZdzVpYXZibl9mZ0JHS3lBbW5QX3U1ODNSbF9zNlhDbzJ0U25KN0llQTM4SHE2RU0zNHJ6OFM?oc=5",
+     "vremya": "2026-12-15T15:00Z"
     }
    ]
   },
@@ -432,6 +417,26 @@
      "zagolovok": "El IPC baja al 4,4% en noviembre de 2026 en Castilla la Mancha - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOXFFeU9mV2dKdmpRZ2dReGcwWlRkTGhZX2JzQmFaVDZ4NjQwX3hMaXNGZ29MQks1XzY2bnNveUh1bVNielM2dTNEOUtFMk93d1loaFBtbGtaUG5mMkhHdWF1eGlzc1pLNGdIYm1rQ2cxRHNGMWFWeEw1dHFuTXJ6VmM1WG1GOUxfTm8zZkZ0em1SeVJOOEtOUS1WeGhYNVZUcnI3T3BR?oc=5",
      "vremya": "2026-12-15T14:01Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Iglesia recaudó vía IRPF un 9,6 % más en 2025 que un año antes - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-15T13:59Z",
+   "poslednee": "2026-12-15T13:59Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE90WHdoN2h0NWQ0c3RIU0pxb0xGd1kyU1AtaXNwUzlmVzhucDRBdlhwYkdLS1VPdmZGTnNJLW15QjNnYWJHaDJXQVY1c2hKbVBYUWE5YkJzREt6TVhmbkdmVFQ3djV2WlVWSTdVQi04S19yMzdpSlBJQ3ZR?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La Iglesia recaudó vía IRPF un 9,6 % más en 2025 que un año antes - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90WHdoN2h0NWQ0c3RIU0pxb0xGd1kyU1AtaXNwUzlmVzhucDRBdlhwYkdLS1VPdmZGTnNJLW15QjNnYWJHaDJXQVY1c2hKbVBYUWE5YkJzREt6TVhmbkdmVFQ3djV2WlVWSTdVQi04S19yMzdpSlBJQ3ZR?oc=5",
+     "vremya": "2026-12-15T13:59Z"
     }
    ]
   },
@@ -636,6 +641,26 @@
    ]
   },
   {
+   "tema": "Multan al protagonista de 'Lupin' por insultar a un agente ferroviario en una discusión por su perro",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-15T10:04Z",
+   "poslednee": "2026-12-15T10:04Z",
+   "ssylki": [
+    "https://www.20minutos.es/gente/multan-omar-sy-protagonista-lupin-por-insultar-un-agente-ferroviario-una-discusion-por-su-perro_7073593_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Multan al protagonista de 'Lupin' por insultar a un agente ferroviario en una discusión por su perro",
+     "ssylka": "https://www.20minutos.es/gente/multan-omar-sy-protagonista-lupin-por-insultar-un-agente-ferroviario-una-discusion-por-su-perro_7073593_0.html",
+     "vremya": "2026-12-15T10:04Z"
+    }
+   ]
+  },
+  {
    "tema": "El Gobierno de Ayuso endurece los requisitos para acceder a las ayudas por nacimiento o adopción múltiple",
    "izdaniy": 1,
    "izdaniya": [
@@ -672,86 +697,6 @@
      "zagolovok": "El PP europeo pide a Feijóo que forme un gobierno proeuropeo, pro Ucrania y pro Estado de derecho",
      "ssylka": "https://www.20minutos.es/internacional/pp-europeo-pide-feijoo-que-forme-un-gobierno-proeuropeo-pro-ucrania-pro-estado-derecho_7073585_0.html",
      "vremya": "2026-12-15T09:47Z"
-    }
-   ]
-  },
-  {
-   "tema": "El testamento de Harald de Noruega redefine la distribución de residencias reales y cuál será el nuevo hogar de la reina Sonia",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-15T09:21Z",
-   "poslednee": "2026-12-15T09:21Z",
-   "ssylki": [
-    "https://elpais.com/gente/2026-12-15/el-testamento-de-harald-de-noruega-redefine-la-distribucion-de-residencias-reales-y-cual-sera-el-nuevo-hogar-de-la-reina-sonia.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El testamento de Harald de Noruega redefine la distribución de residencias reales y cuál será el nuevo hogar de la reina Sonia",
-     "ssylka": "https://elpais.com/gente/2026-12-15/el-testamento-de-harald-de-noruega-redefine-la-distribucion-de-residencias-reales-y-cual-sera-el-nuevo-hogar-de-la-reina-sonia.html",
-     "vremya": "2026-12-15T09:21Z"
-    }
-   ]
-  },
-  {
-   "tema": "Herida una conductora kamikaze que circulaba sin permiso y triplicando la tasa de alcohol - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T09:15Z",
-   "poslednee": "2026-12-15T09:15Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeV9VM1kwT182NnRBdWgweU9jbERmZDJlV0pwX1I5NDY5YW5MNFV5dGM5bFJEZjkxTmt6dzhQNk9BV1owVF9ib0ZOUDVteEpnU1pMR0l4QW1BRUg2eGo0N09pbnlKbGstN19PRTRhRWQyWHlxaHVVbUJ1dVA3X3U2eWlFcGdiV29C?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Herida una conductora kamikaze que circulaba sin permiso y triplicando la tasa de alcohol - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeV9VM1kwT182NnRBdWgweU9jbERmZDJlV0pwX1I5NDY5YW5MNFV5dGM5bFJEZjkxTmt6dzhQNk9BV1owVF9ib0ZOUDVteEpnU1pMR0l4QW1BRUg2eGo0N09pbnlKbGstN19PRTRhRWQyWHlxaHVVbUJ1dVA3X3U2eWlFcGdiV29C?oc=5",
-     "vremya": "2026-12-15T09:15Z"
-    }
-   ]
-  },
-  {
-   "tema": "Una madre y su hija mueren en el incendio de una vivienda en Cáceres",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-15T09:13Z",
-   "poslednee": "2026-12-15T09:13Z",
-   "ssylki": [
-    "https://www.20minutos.es/extremadura/caceres/dos-mujeres-mueren-incendio-una-vivienda-pesga-caceres_7073559_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Una madre y su hija mueren en el incendio de una vivienda en Cáceres",
-     "ssylka": "https://www.20minutos.es/extremadura/caceres/dos-mujeres-mueren-incendio-una-vivienda-pesga-caceres_7073559_0.html",
-     "vremya": "2026-12-15T09:13Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Iglesia recaudó vía IRPF un 9,6 % más en 2025 que un año antes - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T09:08Z",
-   "poslednee": "2026-12-15T09:08Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE90WHdoN2h0NWQ0c3RIU0pxb0xGd1kyU1AtaXNwUzlmVzhucDRBdlhwYkdLS1VPdmZGTnNJLW15QjNnYWJHaDJXQVY1c2hKbVBYUWE5YkJzREt6TVhmbkdmVFQ3djV2WlVWSTdVQi04S19yMzdpSlBJQ3ZR?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La Iglesia recaudó vía IRPF un 9,6 % más en 2025 que un año antes - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90WHdoN2h0NWQ0c3RIU0pxb0xGd1kyU1AtaXNwUzlmVzhucDRBdlhwYkdLS1VPdmZGTnNJLW15QjNnYWJHaDJXQVY1c2hKbVBYUWE5YkJzREt6TVhmbkdmVFQ3djV2WlVWSTdVQi04S19yMzdpSlBJQ3ZR?oc=5",
-     "vremya": "2026-12-15T09:08Z"
     }
    ]
   }
