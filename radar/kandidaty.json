@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-15T19:10Z",
+ "obnovleno": "2026-12-15T19:30Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 22 свежих",
-  "RTVE: 3 подходящих из 99 свежих",
-  "El País: 0 подходящих из 15 свежих",
+  "EFE: 2 подходящих из 20 свежих",
+  "RTVE: 4 подходящих из 97 свежих",
+  "El País: 0 подходящих из 12 свежих",
   "El Mundo: 0 подходящих из 9 свежих",
-  "20minutos: 1 подходящих из 23 свежих",
-  "Europa Press: 1 подходящих из 7 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "20minutos: 4 подходящих из 24 свежих",
+  "Europa Press: 1 подходящих из 6 свежих",
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
@@ -51,69 +51,6 @@
      "zagolovok": "Abando en Bizkaia: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMzBRWnFLMS1Mb3VUSDJDemV6cm1iOE5NSmhyOVNXWTlHbTc0NmhENm9vNWYtNE5mZkNTUkV0dHZxbWl5X0ZNTWNKRUxWRjFfTGx2bWIzenFjNU9VTmhzODBkek5Fb3FTalpZODFVMm9FZU5SeDZIWF95NmhrckFCMG4tZmdINl9ibWJJdmIwekdEQQ?oc=5",
      "vremya": "2026-12-15T16:29Z"
-    }
-   ]
-  },
-  {
-   "tema": "Trabajadores de la aerolínea irlandesa Aer Lingus harán huelga de 12 horas el 23 de diciembre - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "Expansión"
-   ],
-   "pervoe": "2026-12-15T13:12Z",
-   "poslednee": "2026-12-15T17:59Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTUZCVVFDNGNVWnZNbGpWSlp1TVBlUkRGdGdid0VMUHVUWnhMbEJVRE85OVZHczBtYzFPQmIybDNzRE5meXFuanpVS0E0OXZ1YUFBdTR6Nm1yZjhoUVR1NFoxR05DdXBtdldZVnlyLWoxXzgta01QNmZyYlc4TmhlQmFOdkpJTm5yRDU3bkwwbmJuenc?oc=5",
-    "https://www.expansion.com/economia/2026/12/15/gobierno-congela-cuotas-autonomos-2027-pospone-subida-segundo-ano.html",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdGpCdVJvbmRCaEgzSk90TENzYlc1dGZJVnBPeHpIajdfcnF3cDBLN0tZUDFHWkZnTjZ6TWtFbXJLR0o0QjU4OUZEcWU5Skd1SVBpNGkwcDVvVGM1dHlUQVFiTGhpOEN6QjNWNXhmdkUxZG5XdjIzQzZxNTFETGpYWElLTENWMzhFdGw0VmthSk8yQ2RzbF80M3E3WEs4cXdpV1dKdC1jRXNDNXY1d253U2xhbnhvbDhVR1ZrdmQ3Q3Vvb0F2?oc=5",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnA0em9nZF8xZWRyUGdKNHAzVzY5OHI5ckRiTTVEcVJNSWJ5Z0VwS1p4UFFSZldXOTVrRlNXdng1T2Q3VEZHU1VKRDRfNnAwc1daYnRTZFpJYzRkX3A3RTJrTU5EMXR2Y0M0ZWRqN084elNUWGJCY3c3Qmg3MTJhaWJxS1JDOFVnVnFoWTRfeTR1TTAwbWdaaw?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWNMbEJVYUxwaVdNY1Z4MEFDU0liM0hULXVvUjZxdkpiamMyVGItSXZnbEtHdWpGVnpxUEhBRXpCRkxjc2FjZGVheVVTZVo1cUVkSnBVTGtfMzNyUm45Y25yNTd5dW95V25tX1FTQ1pWVktCQXVmWnc3NURKbWhHTzhXdEpVSTRQN3kzeGxGZUpIUW00NDFuemcyS3lMZw?oc=5",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPclA1YXBVX05lNm0tQUxlWTZ0YTFNbGc3c2ZEdmpObENMWW5UZzByamdPVVBfdWp3X0MtQnBxNDNrTkJfc3oyeGpwU3RCWlQzalVYRUNZc3Bmam9aNkx0U1h2MzR6Y1VhUEFrRy1RYUtJbTVESUZtaFR6TzNKbWJOcFplQWotUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MaHFvOUlCbC1pNUdaV1lWYXVRTmIyLU1IcGxueGNPLVlUbUY4Mlh4amZYQ28zVktLSlB2NjRKQkNtOFdDTHRoZS1iZFVpcVNYbDh3TUJnQ0JiZXhfUGpJeTZONTlPSllaMDB0UkJYbnFFN19oSHc?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno prorroga las cuotas de los trabajadores autónomos para 2027 - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTUZCVVFDNGNVWnZNbGpWSlp1TVBlUkRGdGdid0VMUHVUWnhMbEJVRE85OVZHczBtYzFPQmIybDNzRE5meXFuanpVS0E0OXZ1YUFBdTR6Nm1yZjhoUVR1NFoxR05DdXBtdldZVnlyLWoxXzgta01QNmZyYlc4TmhlQmFOdkpJTm5yRDU3bkwwbmJuenc?oc=5",
-     "vremya": "2026-12-15T13:12Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "El Gobierno congela las cuotas de autónomos para 2027: pospone la subida por segundo año",
-     "ssylka": "https://www.expansion.com/economia/2026/12/15/gobierno-congela-cuotas-autonomos-2027-pospone-subida-segundo-ano.html",
-     "vremya": "2026-12-15T13:15Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "ACNUR confía en que el nuevo Gobierno español respete el marco legal sobre los refugiados - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdGpCdVJvbmRCaEgzSk90TENzYlc1dGZJVnBPeHpIajdfcnF3cDBLN0tZUDFHWkZnTjZ6TWtFbXJLR0o0QjU4OUZEcWU5Skd1SVBpNGkwcDVvVGM1dHlUQVFiTGhpOEN6QjNWNXhmdkUxZG5XdjIzQzZxNTFETGpYWElLTENWMzhFdGw0VmthSk8yQ2RzbF80M3E3WEs4cXdpV1dKdC1jRXNDNXY1d253U2xhbnhvbDhVR1ZrdmQ3Q3Vvb0F2?oc=5",
-     "vremya": "2026-12-15T13:17Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El IPC modera su subida al 3,9 % en Asturias en noviembre - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnA0em9nZF8xZWRyUGdKNHAzVzY5OHI5ckRiTTVEcVJNSWJ5Z0VwS1p4UFFSZldXOTVrRlNXdng1T2Q3VEZHU1VKRDRfNnAwc1daYnRTZFpJYzRkX3A3RTJrTU5EMXR2Y0M0ZWRqN084elNUWGJCY3c3Qmg3MTJhaWJxS1JDOFVnVnFoWTRfeTR1TTAwbWdaaw?oc=5",
-     "vremya": "2026-12-15T13:30Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Las pensiones subirán un 3,5 % en 2027 y las mínimas hasta un 14,2 % - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWNMbEJVYUxwaVdNY1Z4MEFDU0liM0hULXVvUjZxdkpiamMyVGItSXZnbEtHdWpGVnpxUEhBRXpCRkxjc2FjZGVheVVTZVo1cUVkSnBVTGtfMzNyUm45Y25yNTd5dW95V25tX1FTQ1pWVktCQXVmWnc3NURKbWhHTzhXdEpVSTRQN3kzeGxGZUpIUW00NDFuemcyS3lMZw?oc=5",
-     "vremya": "2026-12-15T14:19Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La inflación en noviembre se modera en Extremadura hasta el 4,1% - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPclA1YXBVX05lNm0tQUxlWTZ0YTFNbGc3c2ZEdmpObENMWW5UZzByamdPVVBfdWp3X0MtQnBxNDNrTkJfc3oyeGpwU3RCWlQzalVYRUNZc3Bmam9aNkx0U1h2MzR6Y1VhUEFrRy1RYUtJbTVESUZtaFR6TzNKbWJOcFplQWotUQ?oc=5",
-     "vremya": "2026-12-15T16:06Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Trabajadores de la aerolínea irlandesa Aer Lingus harán huelga de 12 horas el 23 de diciembre - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MaHFvOUlCbC1pNUdaV1lWYXVRTmIyLU1IcGxueGNPLVlUbUY4Mlh4amZYQ28zVktLSlB2NjRKQkNtOFdDTHRoZS1iZFVpcVNYbDh3TUJnQ0JiZXhfUGpJeTZONTlPSllaMDB0UkJYbnFFN19oSHc?oc=5",
-     "vremya": "2026-12-15T17:59Z"
     }
    ]
   },
@@ -174,34 +111,6 @@
    ]
   },
   {
-   "tema": "Cataluña convoca un concurso para construir 1.341 pisos de alquiler social en 28 solares",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T13:22Z",
-   "poslednee": "2026-12-15T16:07Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaFFpNWdDM3hlLXY2Q0d4Y1dOdG85YTZXOGpaTEc3TkRXcUNveEtIQXlqZ2N3X09XM0tNUzZjNWREeWlWdzd5UUxBYk9ISHBGRWtRVmJEQTZKOVZmNE0tTG9abWlzc1RmaDdSZmRwbXpnem1jQWY1MS1hSGF3WXlzY3hyRUxDdjk2QW9ZNUZDWkZYc3hlbkMtUTNFWFdiemN1YjdWbDhqUUUyVTQ5Z2hJWS1KSWtNWmdIVU9XekJndw?oc=5",
-    "https://www.20minutos.es/cataluna/govern-convoca-un-concurso-para-construir-1-341-pisos-alquiler-social-28-solares_7073860_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Cáritas pide en su campaña navideña que propietarios dediquen pisos a alquiler social - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaFFpNWdDM3hlLXY2Q0d4Y1dOdG85YTZXOGpaTEc3TkRXcUNveEtIQXlqZ2N3X09XM0tNUzZjNWREeWlWdzd5UUxBYk9ISHBGRWtRVmJEQTZKOVZmNE0tTG9abWlzc1RmaDdSZmRwbXpnem1jQWY1MS1hSGF3WXlzY3hyRUxDdjk2QW9ZNUZDWkZYc3hlbkMtUTNFWFdiemN1YjdWbDhqUUUyVTQ5Z2hJWS1KSWtNWmdIVU9XekJndw?oc=5",
-     "vremya": "2026-12-15T13:22Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Cataluña convoca un concurso para construir 1.341 pisos de alquiler social en 28 solares",
-     "ssylka": "https://www.20minutos.es/cataluna/govern-convoca-un-concurso-para-construir-1-341-pisos-alquiler-social-28-solares_7073860_0.html",
-     "vremya": "2026-12-15T16:07Z"
-    }
-   ]
-  },
-  {
    "tema": "El primer Gobierno de AfD exhibe su hoja de ruta: aulas divididas, una oficina de remigración y deportaciones",
    "izdaniy": 2,
    "izdaniya": [
@@ -258,6 +167,113 @@
    ]
   },
   {
+   "tema": "El salario mínimo subirá en Colombia en 2027 un 10,1 % tras alcanzarse un consenso - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-15T14:19Z",
+   "poslednee": "2026-12-15T19:27Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWNMbEJVYUxwaVdNY1Z4MEFDU0liM0hULXVvUjZxdkpiamMyVGItSXZnbEtHdWpGVnpxUEhBRXpCRkxjc2FjZGVheVVTZVo1cUVkSnBVTGtfMzNyUm45Y25yNTd5dW95V25tX1FTQ1pWVktCQXVmWnc3NURKbWhHTzhXdEpVSTRQN3kzeGxGZUpIUW00NDFuemcyS3lMZw?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE80RmhSVlV2QWhQbW5wV0F6SVNjcUljMUZ6SklxSFRnMW0zUHZfTE5QVHo1eVJIMFNTWWxjNHlEeFF6ZmxfMGgzcE9Gbmxtb2plZEtHeHNTbE5WOUtkVnBpUkJvQmRlTUhVRWdYNnRQVENwRk0?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Las pensiones subirán un 3,5 % en 2027 y las mínimas hasta un 14,2 % - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWNMbEJVYUxwaVdNY1Z4MEFDU0liM0hULXVvUjZxdkpiamMyVGItSXZnbEtHdWpGVnpxUEhBRXpCRkxjc2FjZGVheVVTZVo1cUVkSnBVTGtfMzNyUm45Y25yNTd5dW95V25tX1FTQ1pWVktCQXVmWnc3NURKbWhHTzhXdEpVSTRQN3kzeGxGZUpIUW00NDFuemcyS3lMZw?oc=5",
+     "vremya": "2026-12-15T14:19Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El salario mínimo subirá en Colombia en 2027 un 10,1 % tras alcanzarse un consenso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80RmhSVlV2QWhQbW5wV0F6SVNjcUljMUZ6SklxSFRnMW0zUHZfTE5QVHo1eVJIMFNTWWxjNHlEeFF6ZmxfMGgzcE9Gbmxtb2plZEtHeHNTbE5WOUtkVnBpUkJvQmRlTUhVRWdYNnRQVENwRk0?oc=5",
+     "vremya": "2026-12-15T19:27Z"
+    }
+   ]
+  },
+  {
+   "tema": "BBVA Research prevé que el déficit de vivienda escale a 934.000 unidades en 2028",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Expansión"
+   ],
+   "pervoe": "2026-12-15T19:24Z",
+   "poslednee": "2026-12-15T19:24Z",
+   "ssylki": [
+    "https://www.expansion.com/economia/2026/12/15/bbva-research-preve-deficit-vivienda-escale-934-000-unidades-2028.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Expansión",
+     "zagolovok": "BBVA Research prevé que el déficit de vivienda escale a 934.000 unidades en 2028",
+     "ssylka": "https://www.expansion.com/economia/2026/12/15/bbva-research-preve-deficit-vivienda-escale-934-000-unidades-2028.html",
+     "vremya": "2026-12-15T19:24Z"
+    }
+   ]
+  },
+  {
+   "tema": "¿Pudo ser Maragall presidente del Gobierno?",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-15T19:13Z",
+   "poslednee": "2026-12-15T19:13Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/blogs/se-nos-vio-el-plumero/pudo-ser-maragall-presidente-gobierno_7073925_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "¿Pudo ser Maragall presidente del Gobierno?",
+     "ssylka": "https://www.20minutos.es/nacional/blogs/se-nos-vio-el-plumero/pudo-ser-maragall-presidente-gobierno_7073925_0.html",
+     "vremya": "2026-12-15T19:13Z"
+    }
+   ]
+  },
+  {
+   "tema": "Comprobar Bonoloto: resultados de hoy, martes 15 de diciembre de 2026",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-15T19:00Z",
+   "poslednee": "2026-12-15T19:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-martes-15-diciembre-2026_7073951_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Comprobar Bonoloto: resultados de hoy, martes 15 de diciembre de 2026",
+     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-martes-15-diciembre-2026_7073951_0.html",
+     "vremya": "2026-12-15T19:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "Las víctimas de Adamuz rechazan la reapertura del AVE Madrid-Sevilla y alertan de la falta de seguridad",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-15T18:43Z",
+   "poslednee": "2026-12-15T18:43Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/las-victimas-adamuz-rechazan-reapertura-ave-madrid-sevilla-alertan-falta-seguridad_7073940_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Las víctimas de Adamuz rechazan la reapertura del AVE Madrid-Sevilla y alertan de la falta de seguridad",
+     "ssylka": "https://www.20minutos.es/nacional/las-victimas-adamuz-rechazan-reapertura-ave-madrid-sevilla-alertan-falta-seguridad_7073940_0.html",
+     "vremya": "2026-12-15T18:43Z"
+    }
+   ]
+  },
+  {
    "tema": "🏠 El Monopoly gallego de la mujer de Feijóo: 13 viviendas valoradas en 10 millones de euros - RTVE Stories",
    "izdaniy": 1,
    "izdaniya": [
@@ -281,6 +297,26 @@
      "zagolovok": "🏠 El Monopoly gallego de la mujer de Feijóo: 13 viviendas valoradas en 10 millones de euros - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUEdSdzNDVy13SGc5VkhwLXhOSVc1ODVQS3lmVXd6UnRsQlBKMGc2MkZOeGdJYVJlN0J6REZDaW14TGJEU0pmZFpsMWR2emVadGt0NExpN3BCNmdvNmF0cVBXcmlnSFh2QjJiampWZERyVWN5UXNrR1I2cl9wOGo0bU83YU0?oc=5",
      "vremya": "2026-12-15T18:16Z"
+    }
+   ]
+  },
+  {
+   "tema": "Trabajadores de la aerolínea irlandesa Aer Lingus harán huelga de 12 horas el 23 de diciembre - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-15T17:59Z",
+   "poslednee": "2026-12-15T17:59Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MaHFvOUlCbC1pNUdaV1lWYXVRTmIyLU1IcGxueGNPLVlUbUY4Mlh4amZYQ28zVktLSlB2NjRKQkNtOFdDTHRoZS1iZFVpcVNYbDh3TUJnQ0JiZXhfUGpJeTZONTlPSllaMDB0UkJYbnFFN19oSHc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Trabajadores de la aerolínea irlandesa Aer Lingus harán huelga de 12 horas el 23 de diciembre - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MaHFvOUlCbC1pNUdaV1lWYXVRTmIyLU1IcGxueGNPLVlUbUY4Mlh4amZYQ28zVktLSlB2NjRKQkNtOFdDTHRoZS1iZFVpcVNYbDh3TUJnQ0JiZXhfUGpJeTZONTlPSllaMDB0UkJYbnFFN19oSHc?oc=5",
+     "vremya": "2026-12-15T17:59Z"
     }
    ]
   },
@@ -328,6 +364,26 @@
      "zagolovok": "El Gobierno se escuda en el traspaso de poderes para evitar las últimas represalias de Trump",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-se-escuda-traspaso-poderes-evitar-ultimas-represalias-comerciales-trump_7073904_0.html",
      "vremya": "2026-12-15T17:55Z"
+    }
+   ]
+  },
+  {
+   "tema": "IPC, pensiones y compras online - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-15T17:41Z",
+   "poslednee": "2026-12-15T17:41Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb1U5cGhNWjY4STEyX1BvZ3J2Y2RYZC1OR0tRZ01jeVdrc3BwWEpid1FxVFJ3WjRMUUF0QlBxQzVqam53LWFveVZKX2gxNUxhOWhpU1Ytam0zVzR0MFBxWkJxaEl4ME1COGZQQmhmd1JvS3NwTWx6eWxERERld2steHY4X2lXS1NhX1pyajkyZV9SNm8?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "IPC, pensiones y compras online - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb1U5cGhNWjY4STEyX1BvZ3J2Y2RYZC1OR0tRZ01jeVdrc3BwWEpid1FxVFJ3WjRMUUF0QlBxQzVqam53LWFveVZKX2gxNUxhOWhpU1Ytam0zVzR0MFBxWkJxaEl4ME1COGZQQmhmd1JvS3NwTWx6eWxERERld2steHY4X2lXS1NhX1pyajkyZV9SNm8?oc=5",
+     "vremya": "2026-12-15T17:41Z"
     }
    ]
   },
@@ -415,6 +471,46 @@
      "zagolovok": "Eiffage, constructora de 'Madring', mira hacia el mantenimiento ferroviario a la espera de tener los permisos para licitar con Adif",
      "ssylka": "https://www.20minutos.es/nacional/eiffage-constructora-madring-mira-hacia-mantenimiento-ferroviario-espera-tener-los-permisos-para-licitar-con-adif_7073801_0.html",
      "vremya": "2026-12-15T16:20Z"
+    }
+   ]
+  },
+  {
+   "tema": "Cataluña convoca un concurso para construir 1.341 pisos de alquiler social en 28 solares",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-15T16:07Z",
+   "poslednee": "2026-12-15T16:07Z",
+   "ssylki": [
+    "https://www.20minutos.es/cataluna/govern-convoca-un-concurso-para-construir-1-341-pisos-alquiler-social-28-solares_7073860_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Cataluña convoca un concurso para construir 1.341 pisos de alquiler social en 28 solares",
+     "ssylka": "https://www.20minutos.es/cataluna/govern-convoca-un-concurso-para-construir-1-341-pisos-alquiler-social-28-solares_7073860_0.html",
+     "vremya": "2026-12-15T16:07Z"
+    }
+   ]
+  },
+  {
+   "tema": "La inflación en noviembre se modera en Extremadura hasta el 4,1% - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-15T16:06Z",
+   "poslednee": "2026-12-15T16:06Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPclA1YXBVX05lNm0tQUxlWTZ0YTFNbGc3c2ZEdmpObENMWW5UZzByamdPVVBfdWp3X0MtQnBxNDNrTkJfc3oyeGpwU3RCWlQzalVYRUNZc3Bmam9aNkx0U1h2MzR6Y1VhUEFrRy1RYUtJbTVESUZtaFR6TzNKbWJOcFplQWotUQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La inflación en noviembre se modera en Extremadura hasta el 4,1% - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPclA1YXBVX05lNm0tQUxlWTZ0YTFNbGc3c2ZEdmpObENMWW5UZzByamdPVVBfdWp3X0MtQnBxNDNrTkJfc3oyeGpwU3RCWlQzalVYRUNZc3Bmam9aNkx0U1h2MzR6Y1VhUEFrRy1RYUtJbTVESUZtaFR6TzNKbWJOcFplQWotUQ?oc=5",
+     "vremya": "2026-12-15T16:06Z"
     }
    ]
   },
@@ -589,66 +685,6 @@
      "zagolovok": "La Iglesia recaudó vía IRPF un 9,6 % más en 2025 que un año antes - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90WHdoN2h0NWQ0c3RIU0pxb0xGd1kyU1AtaXNwUzlmVzhucDRBdlhwYkdLS1VPdmZGTnNJLW15QjNnYWJHaDJXQVY1c2hKbVBYUWE5YkJzREt6TVhmbkdmVFQ3djV2WlVWSTdVQi04S19yMzdpSlBJQ3ZR?oc=5",
      "vremya": "2026-12-15T13:59Z"
-    }
-   ]
-  },
-  {
-   "tema": "El organismo francés de competencia multa a Meta con 275 millones por abuso de posición en el mercado de la publicidad digital",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-15T13:26Z",
-   "poslednee": "2026-12-15T13:26Z",
-   "ssylki": [
-    "https://cincodias.elpais.com/companias/2026-12-15/el-organismo-frances-de-competencia-multa-a-meta-con-275-millones-por-abuso-de-posicion-en-el-mercado-de-la-publicidad-digital.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El organismo francés de competencia multa a Meta con 275 millones por abuso de posición en el mercado de la publicidad digital",
-     "ssylka": "https://cincodias.elpais.com/companias/2026-12-15/el-organismo-frances-de-competencia-multa-a-meta-con-275-millones-por-abuso-de-posicion-en-el-mercado-de-la-publicidad-digital.html",
-     "vremya": "2026-12-15T13:26Z"
-    }
-   ]
-  },
-  {
-   "tema": "Fernando de Yarza, en los Premios 'Henneo Economía y Empresa': \"Los empresarios sois la gasolina necesaria para el progreso económico y social de España\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-15T13:19Z",
-   "poslednee": "2026-12-15T13:19Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/fernando-yarza-los-premios-henneo-economia-empresa-los-empresarios-sois-gasolina-necesaria-para-progreso-economico-social-espana_7073638_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Fernando de Yarza, en los Premios 'Henneo Economía y Empresa': \"Los empresarios sois la gasolina necesaria para el progreso económico y social de España\"",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/fernando-yarza-los-premios-henneo-economia-empresa-los-empresarios-sois-gasolina-necesaria-para-progreso-economico-social-espana_7073638_0.html",
-     "vremya": "2026-12-15T13:19Z"
-    }
-   ]
-  },
-  {
-   "tema": "Descubren en Granada una fortificación de 4.500 años de antigüedad y una vivienda de la Edad del Bronce",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-15T13:12Z",
-   "poslednee": "2026-12-15T13:12Z",
-   "ssylki": [
-    "https://www.20minutos.es/andalucia/granada/descubren-orce-granada-una-fortificacion-4-500-anos-antigueedad-una-vivienda-edad-bronce_7073746_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Descubren en Granada una fortificación de 4.500 años de antigüedad y una vivienda de la Edad del Bronce",
-     "ssylka": "https://www.20minutos.es/andalucia/granada/descubren-orce-granada-una-fortificacion-4-500-anos-antigueedad-una-vivienda-edad-bronce_7073746_0.html",
-     "vremya": "2026-12-15T13:12Z"
     }
    ]
   }
