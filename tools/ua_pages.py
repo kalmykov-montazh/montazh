@@ -59,6 +59,12 @@ def build(check=False):
         if f'hreflang="uk" href="{url_ua}"' not in r:
             r = r.replace('</head>', f'<link rel="alternate" hreflang="uk" href="{url_ua}">' + ('' if 'hreflang="ru"' in r else f'<link rel="alternate" hreflang="ru" href="{url_ru}">') + '</head>', 1)
             src.write_text(r, encoding='utf-8')
+    # карта сайта: украинские версии
+    sm = SITE / 'sitemap.xml'; t = sm.read_text(encoding='utf-8')
+    for p in PAGES:
+        u = f'https://kalmykovgroup.com/{p}/ua'
+        if f'<loc>{u}</loc>' not in t: t = t.replace('</urlset>', f'<url><loc>{u}</loc></url>\n</urlset>')
+    sm.write_text(t, encoding='utf-8')
     n = sum(len(v) for v in miss_all.values())
     if check:
         for k, v in miss_all.items():
