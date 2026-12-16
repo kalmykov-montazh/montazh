@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-16T08:58Z",
+ "obnovleno": "2026-12-16T09:18Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 19 свежих",
-  "RTVE: 1 подходящих из 100 свежих",
+  "EFE: 2 подходящих из 19 свежих",
+  "RTVE: 3 подходящих из 100 свежих",
   "El País: 2 подходящих из 7 свежих",
-  "El Mundo: 1 подходящих из 6 свежих",
-  "20minutos: 3 подходящих из 13 свежих",
-  "Europa Press: 1 подходящих из 8 свежих",
+  "El Mundo: 0 подходящих из 8 свежих",
+  "20minutos: 3 подходящих из 25 свежих",
+  "Europa Press: 1 подходящих из 10 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -23,6 +23,7 @@
    "poslednee": "2026-12-16T08:22Z",
    "ssylki": [
     "https://www.20minutos.es/nacional/compraventa-viviendas-se-hunde-un-22-4-octubre-anota-su-mayor-caida-tres-anos_7074041_0.html",
+    "https://www.20minutos.es/nacional/compraventa-viviendas-se-hunde-un-22-4-octubre-anota-su-mayor-caida-tres-anos_7074041_0.html",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5",
     "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html"
    ],
@@ -30,6 +31,12 @@
     {
      "izd": "20minutos",
      "zagolovok": "La compraventa de viviendas se hunde un 22,4% en octubre y registra su mayor caída en tres años",
+     "ssylka": "https://www.20minutos.es/nacional/compraventa-viviendas-se-hunde-un-22-4-octubre-anota-su-mayor-caida-tres-anos_7074041_0.html",
+     "vremya": "2026-12-16T08:05Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "La compraventa de viviendas se hunde un 22,4% y registra su mayor caída en tres años por unos precios que no aflojan e hipotecas cada vez más caras",
      "ssylka": "https://www.20minutos.es/nacional/compraventa-viviendas-se-hunde-un-22-4-octubre-anota-su-mayor-caida-tres-anos_7074041_0.html",
      "vremya": "2026-12-16T08:05Z"
     },
@@ -79,6 +86,47 @@
      "zagolovok": "La Aemet avisa de la llegada de lluvias, frío, niebla, oleaje y fuertes vientos a España con nueve comunidades en alerta",
      "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b223a44fdddff30428b45b4.html",
      "vremya": "2026-12-16T07:16Z"
+    }
+   ]
+  },
+  {
+   "tema": "Distrito Sant Andreu en Ciutat Vella: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T05:48Z",
+   "poslednee": "2026-12-16T08:07Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxObjdFWHZpenZ2elNGTGtwX25ZeHA1SWdxdlp6RmpEdjhyUi0wVlRsMl96eUNYRW05LWFVbllDS2ZVdUh3Y0JRc1Q3UTVZd0szNVZCQ3dBb0R0TE9TbXBLVi04VmpCUWxxMXpqSXdtYjdvNHUyejJfZXY3T2VSQ0pWZ01HRzV5Z3RiYjdVNTQ3RXA3UWtGLXlqeG5XWlJLODhWZFVSRzFhcG0wbjQwbVEzSGN6ZEZRZGlqUHZRZ1hZSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2U3R2NKVXZ4RFBFczhtMUthMDU4OXZyZnNCcGE5bE0tLXJXX003U3BrblhVeDNrM05FU1Fmb29iVEJOS1VoY0N5amFKdFBOZ3E2dC1tWkVVS2xFSHVEU2hwbm9vRy1XaVBkcHVfdVFoYjNYMHJqcXJfTkJWT3I2cFVhY2NmSlVOLVZKSlU2cllmcklPQ3dVNDBIbnZIVnhmQUZmWg?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWU1EZEE3NGNqUlFZWHRRZHBaeGYxcG9iXzY3X3lwUWltdHU5R21VU3NPSndtbWRqLVNSSm83X3FhMFI3ZFpBRmoxMjg2a0IxT1ZaQmJfdEFaNDBFMmNiSHNFYWNIOVoxSnNfek0xUHlzS0VDRkdpRG9Gb011dWlDaVlydzZ3bVU?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb05pYzF3eTFlZnhEY2lEWDZDS1hJTHZtdG5RTnlpR2ZLQ0JCTE4wNWZ4UWgxejVsX1k4SUE4dFdlUkZyX0ZYNU11R0VGN3FWZHdFcUM4TFNfcldjclo4MEQxYllUb0VCNGRCcGRFS0VhNlJFSDVBWEdnSkhhMU5fZWdCNmExdFQ5UGFxdW5ORG1JQU00c2pPb0tKMA?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Benimaclet en Benicalap: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObjdFWHZpenZ2elNGTGtwX25ZeHA1SWdxdlp6RmpEdjhyUi0wVlRsMl96eUNYRW05LWFVbllDS2ZVdUh3Y0JRc1Q3UTVZd0szNVZCQ3dBb0R0TE9TbXBLVi04VmpCUWxxMXpqSXdtYjdvNHUyejJfZXY3T2VSQ0pWZ01HRzV5Z3RiYjdVNTQ3RXA3UWtGLXlqeG5XWlJLODhWZFVSRzFhcG0wbjQwbVEzSGN6ZEZRZGlqUHZRZ1hZSQ?oc=5",
+     "vremya": "2026-12-16T05:48Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito L'Eixampla en Poblats Oest: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2U3R2NKVXZ4RFBFczhtMUthMDU4OXZyZnNCcGE5bE0tLXJXX003U3BrblhVeDNrM05FU1Fmb29iVEJOS1VoY0N5amFKdFBOZ3E2dC1tWkVVS2xFSHVEU2hwbm9vRy1XaVBkcHVfdVFoYjNYMHJqcXJfTkJWT3I2cFVhY2NmSlVOLVZKSlU2cllmcklPQ3dVNDBIbnZIVnhmQUZmWg?oc=5",
+     "vremya": "2026-12-16T06:31Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Usera en Tetuán: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWU1EZEE3NGNqUlFZWHRRZHBaeGYxcG9iXzY3X3lwUWltdHU5R21VU3NPSndtbWRqLVNSSm83X3FhMFI3ZFpBRmoxMjg2a0IxT1ZaQmJfdEFaNDBFMmNiSHNFYWNIOVoxSnNfek0xUHlzS0VDRkdpRG9Gb011dWlDaVlydzZ3bVU?oc=5",
+     "vremya": "2026-12-16T08:04Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Sant Andreu en Ciutat Vella: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb05pYzF3eTFlZnhEY2lEWDZDS1hJTHZtdG5RTnlpR2ZLQ0JCTE4wNWZ4UWgxejVsX1k4SUE4dFdlUkZyX0ZYNU11R0VGN3FWZHdFcUM4TFNfcldjclo4MEQxYllUb0VCNGRCcGRFS0VhNlJFSDVBWEdnSkhhMU5fZWdCNmExdFQ5UGFxdW5ORG1JQU00c2pPb0tKMA?oc=5",
+     "vremya": "2026-12-16T08:07Z"
     }
    ]
   },
@@ -199,33 +247,6 @@
      "zagolovok": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
      "ssylka": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
      "vremya": "2026-12-16T06:50Z"
-    }
-   ]
-  },
-  {
-   "tema": "Distrito L'Eixampla en Poblats Oest: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T05:48Z",
-   "poslednee": "2026-12-16T06:31Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxObjdFWHZpenZ2elNGTGtwX25ZeHA1SWdxdlp6RmpEdjhyUi0wVlRsMl96eUNYRW05LWFVbllDS2ZVdUh3Y0JRc1Q3UTVZd0szNVZCQ3dBb0R0TE9TbXBLVi04VmpCUWxxMXpqSXdtYjdvNHUyejJfZXY3T2VSQ0pWZ01HRzV5Z3RiYjdVNTQ3RXA3UWtGLXlqeG5XWlJLODhWZFVSRzFhcG0wbjQwbVEzSGN6ZEZRZGlqUHZRZ1hZSQ?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2U3R2NKVXZ4RFBFczhtMUthMDU4OXZyZnNCcGE5bE0tLXJXX003U3BrblhVeDNrM05FU1Fmb29iVEJOS1VoY0N5amFKdFBOZ3E2dC1tWkVVS2xFSHVEU2hwbm9vRy1XaVBkcHVfdVFoYjNYMHJqcXJfTkJWT3I2cFVhY2NmSlVOLVZKSlU2cllmcklPQ3dVNDBIbnZIVnhmQUZmWg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Benimaclet en Benicalap: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObjdFWHZpenZ2elNGTGtwX25ZeHA1SWdxdlp6RmpEdjhyUi0wVlRsMl96eUNYRW05LWFVbllDS2ZVdUh3Y0JRc1Q3UTVZd0szNVZCQ3dBb0R0TE9TbXBLVi04VmpCUWxxMXpqSXdtYjdvNHUyejJfZXY3T2VSQ0pWZ01HRzV5Z3RiYjdVNTQ3RXA3UWtGLXlqeG5XWlJLODhWZFVSRzFhcG0wbjQwbVEzSGN6ZEZRZGlqUHZRZ1hZSQ?oc=5",
-     "vremya": "2026-12-16T05:48Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito L'Eixampla en Poblats Oest: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2U3R2NKVXZ4RFBFczhtMUthMDU4OXZyZnNCcGE5bE0tLXJXX003U3BrblhVeDNrM05FU1Fmb29iVEJOS1VoY0N5amFKdFBOZ3E2dC1tWkVVS2xFSHVEU2hwbm9vRy1XaVBkcHVfdVFoYjNYMHJqcXJfTkJWT3I2cFVhY2NmSlVOLVZKSlU2cllmcklPQ3dVNDBIbnZIVnhmQUZmWg?oc=5",
-     "vremya": "2026-12-16T06:31Z"
     }
    ]
   },
