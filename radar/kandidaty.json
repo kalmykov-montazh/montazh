@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-16T07:37Z",
+ "obnovleno": "2026-12-16T07:57Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 12 свежих",
-  "RTVE: 2 подходящих из 38 свежих",
-  "El País: 1 подходящих из 4 свежих",
+  "EFE: 2 подходящих из 15 свежих",
+  "RTVE: 2 подходящих из 69 свежих",
+  "El País: 1 подходящих из 3 свежих",
   "El Mundo: 1 подходящих из 4 свежих",
-  "20minutos: 1 подходящих из 9 свежих",
-  "Europa Press: 0 подходящих из 3 свежих",
+  "20minutos: 1 подходящих из 12 свежих",
+  "Europa Press: 1 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -36,6 +36,66 @@
      "zagolovok": "Nueve comunidades en aviso amarillo por lluvias, frío, niebla, oleaje o fuertes vientos",
      "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b223a44fdddff30428b45b4.html",
      "vremya": "2026-12-16T07:16Z"
+    }
+   ]
+  },
+  {
+   "tema": "Una de cada tres personas con esclerosis múltiple no recibe neurorrehabilitación a pesar de que ayuda a preservar la autonomía",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-16T07:40Z",
+   "poslednee": "2026-12-16T07:40Z",
+   "ssylki": [
+    "https://www.20minutos.es/capaces/una-cada-tres-personas-con-esclerosis-multiple-no-recibe-neurorrehabilitacion-pesar-que-ayuda-preservar-autonomia_7074030_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Una de cada tres personas con esclerosis múltiple no recibe neurorrehabilitación a pesar de que ayuda a preservar la autonomía",
+     "ssylka": "https://www.20minutos.es/capaces/una-cada-tres-personas-con-esclerosis-multiple-no-recibe-neurorrehabilitacion-pesar-que-ayuda-preservar-autonomia_7074030_0.html",
+     "vremya": "2026-12-16T07:40Z"
+    }
+   ]
+  },
+  {
+   "tema": "Llega a Bielorrusia el segundo grupo de prisioneros ucranianos para el mayor canje de la guerra - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-16T07:39Z",
+   "poslednee": "2026-12-16T07:39Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVd4WDdJSUdOVWdsVGlLaVZIY2d5WjhkaFRNbzBrVTM1Z1lzdWV4ZlFCUzluRG9MUUVYU0RjY0F1YWtoRDZXTFRzYXluT25mM0hrc19TVWQzak5TTWZVRF9yN29lMTMyak1YNEpfdlRhdmRFWVZJcF9WRTJnTEdhUVdramZOY1R3MGJhUS1R?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Llega a Bielorrusia el segundo grupo de prisioneros ucranianos para el mayor canje de la guerra - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVd4WDdJSUdOVWdsVGlLaVZIY2d5WjhkaFRNbzBrVTM1Z1lzdWV4ZlFCUzluRG9MUUVYU0RjY0F1YWtoRDZXTFRzYXluT25mM0hrc19TVWQzak5TTWZVRF9yN29lMTMyak1YNEpfdlRhdmRFWVZJcF9WRTJnTEdhUVdramZOY1R3MGJhUS1R?oc=5",
+     "vremya": "2026-12-16T07:39Z"
+    }
+   ]
+  },
+  {
+   "tema": "El BOE publica el decreto de subida de las pensiones, que deberá ser convalidado por la Diputación Permanente",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-16T07:38Z",
+   "poslednee": "2026-12-16T07:38Z",
+   "ssylki": [
+    "https://www.europapress.es/economia/laboral-00346/noticia-boe-publica-decreto-subida-pensiones-debera-ser-convalidado-diputacion-permanente-20261216083850.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El BOE publica el decreto de subida de las pensiones, que deberá ser convalidado por la Diputación Permanente",
+     "ssylka": "https://www.europapress.es/economia/laboral-00346/noticia-boe-publica-decreto-subida-pensiones-debera-ser-convalidado-diputacion-permanente-20261216083850.html",
+     "vremya": "2026-12-16T07:38Z"
     }
    ]
   },
