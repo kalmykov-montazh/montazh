@@ -142,7 +142,7 @@ const SERVICES = {
   oae: 'https://kalmykovgroup.com/oae/', // 13.12.2026: форма Яны, заявки ОАЭ-N в её таблицу и бот
   mebel: 'https://kalmykovgroup.com/mebel/', // 13.12.2026: форма Владимира Гоя, заявки МЕБ-N в его таблицу и бот
   remont: WA('Здравствуйте! Интересует ремонт под ключ'),
-  kondicionery: 'https://wa.me/34662614810?text=' + encodeURIComponent('Здравствуйте! Я с сайта Kalmykov Group. Интересует установка или чистка кондиционера'), // Антон Илларионов, 13.12.2026
+  kondicionery: 'https://kalmykovgroup.com/kondicionery/', // 16.12.2026: форма Антона (AIR-SERVICE), заявки КОН-N в его таблицу и бот; раньше — прямой wa.me с «Kalmykov Group» в тексте
   legalizaciya: 'https://kalmykovgroup.com/perevod-deneg/', // 13.12.2026: форма Даниила, заявки ДЕН-N в его таблицу и бот
   perevod: 'https://kalmykovgroup.com/perevod-deneg/',
   upravlenie: 'https://kalmykovgroup.com/upravlenie/', // 13.12.2026: форма Сергея и Кристины, заявки УПР-N в их таблицу и бот

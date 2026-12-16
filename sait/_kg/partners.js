@@ -101,6 +101,19 @@ export const PARTNERS = {
       es: '¡Hola, Vladimir! Me interesan muebles a medida. Solicitud {num}',
     },
   },
+  // 16.12.2026: кондиционеры — Антон Илларионов (AIR-SERVICE, air-service.es, WhatsApp +34 662 614 810, info@air-service.es). 15 % с монтажа,
+  // чистки, обслуживания и ремонта без IVA, оборудования и материалов (договорились 14.12.2026), продажа техники отдельно.
+  // Заявки через форму kalmykovgroup.com/kondicionery/ (functions/p/kondicionery-zayavka.js) в таблицу «Заявки — Кондиционеры (Антон)». Номер КОН-N с 1. Бот: start=reg_kondicionery
+  kondicionery: {
+    prefix: 'КОН', who: 'Антон', topic: 'кондиционеры',
+    wa: '34662614810',
+    wat: {
+      ru: 'Здравствуйте, Антон! Интересует кондиционер. Заявка {num}',
+      ua: 'Добрий день, Антоне! Цікавить кондиціонер. Заявка {num}',
+      en: 'Hello Anton! I am interested in air conditioning. Request {num}',
+      es: '¡Hola, Anton! Me interesa un aire acondicionado. Solicitud {num}',
+    },
+  },
   // 13.12.2026: управление квартирой — Сергей и Кристина (Telegram @Scherk, тел. +7 910 478 9169, сайт ihost.homes), Евгению 10 % их чистой прибыли.
   // Заявки через форму kalmykovgroup.com/upravlenie/ (functions/p/upravlenie-zayavka.js) в таблицу «Заявки — Управление квартирой (Сергей)». Номер УПР-N с 1. Бот: start=reg_upravlenie
   upravlenie: {
