@@ -1,35 +1,37 @@
 {
- "obnovleno": "2026-12-16T15:42Z",
+ "obnovleno": "2026-12-16T15:51Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 0 подходящих из 23 свежих",
-  "RTVE: 5 подходящих из 97 свежих",
+  "RTVE: 6 подходящих из 83 свежих",
   "El País: 3 подходящих из 16 свежих",
-  "El Mundo: 0 подходящих из 9 свежих",
+  "El Mundo: 0 подходящих из 11 свежих",
   "20minutos: 1 подходящих из 14 свежих",
   "Europa Press: 2 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 3 свежих"
  ],
  "temy": [
   {
-   "tema": "El transporte de carretera convoca una huelga indefinida a partir del 15 de enero por la jubilación anticipada - EFE - Agencia de noticias",
-   "izdaniy": 5,
+   "tema": "Los transportistas cancelan la huelga en Navidad y convocan otra indefinida desde el 15 de enero - RTVE.es",
+   "izdaniy": 6,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El Mundo",
     "El País",
-    "Europa Press"
+    "Europa Press",
+    "RTVE"
    ],
    "pervoe": "2026-12-16T12:03Z",
-   "poslednee": "2026-12-16T13:15Z",
+   "poslednee": "2026-12-16T15:27Z",
    "ssylki": [
     "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
     "https://www.20minutos.es/nacional/desconvocada-huelga-camioneros-navidad-pero-15-enero-empezara-un-paro-indefinido-por-jubilacion-anticipada_7074215_0.html",
     "https://www.20minutos.es/nacional/desconvocada-huelga-camioneros-navidad-pero-15-enero-empezara-un-paro-indefinido-por-jubilacion-anticipada_7074215_0.html",
     "https://www.elmundo.es/economia/2026/12/16/6b2282a0e85ece78578b45c4.html",
     "https://www.europapress.es/economia/transportes-00343/noticia-transportistas-cancelan-huelga-23-24-diciembre-convocan-otra-indefinida-15-enero-20261216140931.html",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbENNZUVZTnc2Zmg5c2szTGlDaFdoUHlnNVJzSXoybjBucEpMeXlwX3hBMHZhOGctSG5RU01hbmJ0dEFfYzRPb0xUUzJpcGNDODN6N2tXSi04V3lsVm5yeUxhdDd5ZUhFMXJ5NmdsamlxbnN3YU1HVjMyb3FGcWpJTlVtZ29TY252dkpnM3F6YnVGc3A1UTdaaWczUUpwclRoV3FFaHFRbTRqRG5LazhlR2FHeGo5bTN0b0ZXbm5B?oc=5"
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbENNZUVZTnc2Zmg5c2szTGlDaFdoUHlnNVJzSXoybjBucEpMeXlwX3hBMHZhOGctSG5RU01hbmJ0dEFfYzRPb0xUUzJpcGNDODN6N2tXSi04V3lsVm5yeUxhdDd5ZUhFMXJ5NmdsamlxbnN3YU1HVjMyb3FGcWpJTlVtZ29TY252dkpnM3F6YnVGc3A1UTdaaWczUUpwclRoV3FFaHFRbTRqRG5LazhlR2FHeGo5bTN0b0ZXbm5B?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEQzSEJnWV9iSXQ5TThZdU9HSnBCRDM0T3oxU0JCN1R3R3J5OUg5SjY5R2cxck5Yd2dWVGNmTEZ2UU1JRmc1bWFkdHE3WFZVNHhHM29UcjliNjV2RUdXOGdUakVtbDZWZERQa3B6UEh2cnlaWVhrb3VtQzZlZ1hZRWR6cW1QY01sUFRvZHlOY3RURUVrckkyOGNCRjYwSGZfdXJXaGZUeHdzM1pvRU54ZjdybE9tSDFWMWpz?oc=5"
    ],
    "zametki": [
     {
@@ -67,6 +69,12 @@
      "zagolovok": "El transporte de carretera convoca una huelga indefinida a partir del 15 de enero por la jubilación anticipada - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbENNZUVZTnc2Zmg5c2szTGlDaFdoUHlnNVJzSXoybjBucEpMeXlwX3hBMHZhOGctSG5RU01hbmJ0dEFfYzRPb0xUUzJpcGNDODN6N2tXSi04V3lsVm5yeUxhdDd5ZUhFMXJ5NmdsamlxbnN3YU1HVjMyb3FGcWpJTlVtZ29TY252dkpnM3F6YnVGc3A1UTdaaWczUUpwclRoV3FFaHFRbTRqRG5LazhlR2FHeGo5bTN0b0ZXbm5B?oc=5",
      "vremya": "2026-12-16T13:15Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Los transportistas cancelan la huelga en Navidad y convocan otra indefinida desde el 15 de enero - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEQzSEJnWV9iSXQ5TThZdU9HSnBCRDM0T3oxU0JCN1R3R3J5OUg5SjY5R2cxck5Yd2dWVGNmTEZ2UU1JRmc1bWFkdHE3WFZVNHhHM29UcjliNjV2RUdXOGdUakVtbDZWZERQa3B6UEh2cnlaWVhrb3VtQzZlZ1hZRWR6cW1QY01sUFRvZHlOY3RURUVrckkyOGNCRjYwSGZfdXJXaGZUeHdzM1pvRU54ZjdybE9tSDFWMWpz?oc=5",
+     "vremya": "2026-12-16T15:27Z"
     }
    ]
   },
