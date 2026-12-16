@@ -1,587 +1,113 @@
 {
- "obnovleno": "2026-12-15T21:51Z",
+ "obnovleno": "2026-12-16T07:17Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 21 свежих",
-  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "RTVE: 0 подходящих из 0 свежих",
-  "El País: 0 подходящих из 11 свежих",
-  "El Mundo: 1 подходящих из 8 свежих",
-  "20minutos: 2 подходящих из 10 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "EFE: 1 подходящих из 13 свежих",
+  "RTVE: 2 подходящих из 43 свежих",
+  "El País: 1 подходящих из 5 свежих",
+  "El Mundo: 0 подходящих из 3 свежих",
+  "20minutos: 1 подходящих из 13 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Feijóo afirma que no parará hasta conseguir unas elecciones libres en Venezuela - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-15T17:50Z",
-   "poslednee": "2026-12-15T21:10Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeXJvRTNNbkZ6MUZReGpkbzZfZ2F1cjFYeTdqTTNEMklyWm9zd1BDYS1KU1p1YUFhOF90V1ZIby1fcHRKSFF5QndnbVJSMGJZeHZtNkhFN2FlZHd1b0Z5eDFjVWpKQi00ck5YUG04dFd5VXZsVzhmSEZGakRWUkNTbV9IX2g?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakR5cklPMjFwNzRqbGJMc0pKRzA1c1V5Yy1lZHZ6VUlNUDFqNGRBbF9ucG5Jdlo0UTVnZGdDcGdPTi1QM2Q4enBvbDZMcDRZTjRYWHpWQW1XcE5GODVBbzdaaG1OV0xwMVNiOXB1M0FnNnA1OFdNQkI5MnY5c05pYkVmNVk?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUEdSdzNDVy13SGc5VkhwLXhOSVc1ODVQS3lmVXd6UnRsQlBKMGc2MkZOeGdJYVJlN0J6REZDaW14TGJEU0pmZFpsMWR2emVadGt0NExpN3BCNmdvNmF0cVBXcmlnSFh2QjJiampWZERyVWN5UXNrR1I2cl9wOGo0bU83YU0?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakpWUUVSSkJsZVlpVUE5aVVPZ0JMUjVMeFY4SG5aUTI3SkphWGZxb0xEZXZiYUF5RGtLX2tWS1VNRkxhZ3V5eHdTR2tTcVF3Vk13a2xLQjRtR1VleE8zd1RLc2xObGRyc2ltTVh6M0hzMndDN05mQ1JJeEhzellkeTdQaFo?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxONDIwQzhPY1EyYmt6ZkhSZTl5bnV6LUlHMGE5aEtXWDItLVJ3Q1J4ZkQ2dDRJdy1LLVNUYXVmdzNzNTZDT1BhQU5fWl84Uzd6SjJDVFlEWVIzRnBCNWYwWWxsQ0h5d1MxX0ppcG1vZkpZWjBzMmZoN3lXSGlZNVctMnR0T3Q?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2ZUpyZWdUNERTcGNTakc4Zkt0Y0hhUmVUWG1pbWs4ckM5YVpwZUtab2ZxWndvNUdNUGdUNGNoeENlZ3Nxd1YwMEl1N3FvQVhFVUViWEF5UHE4UHpGaVVsNy1zYUdqeWh1cS1odmRFRnZzeUVTVk1jRg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno prepara el indulto a Álvaro García Ortiz antes de Navidad - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeXJvRTNNbkZ6MUZReGpkbzZfZ2F1cjFYeTdqTTNEMklyWm9zd1BDYS1KU1p1YUFhOF90V1ZIby1fcHRKSFF5QndnbVJSMGJZeHZtNkhFN2FlZHd1b0Z5eDFjVWpKQi00ck5YUG04dFd5VXZsVzhmSEZGakRWUkNTbV9IX2g?oc=5",
-     "vremya": "2026-12-15T17:50Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Feijóo afirma que las elecciones fueron un referéndum contra el indulto al fiscal general - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakR5cklPMjFwNzRqbGJMc0pKRzA1c1V5Yy1lZHZ6VUlNUDFqNGRBbF9ucG5Jdlo0UTVnZGdDcGdPTi1QM2Q4enBvbDZMcDRZTjRYWHpWQW1XcE5GODVBbzdaaG1OV0xwMVNiOXB1M0FnNnA1OFdNQkI5MnY5c05pYkVmNVk?oc=5",
-     "vremya": "2026-12-15T17:57Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "🏠 El Monopoly gallego de la mujer de Feijóo: 13 viviendas valoradas en 10 millones de euros - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUEdSdzNDVy13SGc5VkhwLXhOSVc1ODVQS3lmVXd6UnRsQlBKMGc2MkZOeGdJYVJlN0J6REZDaW14TGJEU0pmZFpsMWR2emVadGt0NExpN3BCNmdvNmF0cVBXcmlnSFh2QjJiampWZERyVWN5UXNrR1I2cl9wOGo0bU83YU0?oc=5",
-     "vremya": "2026-12-15T18:16Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Luengo denuncia ataques a su vivienda y teme que se repitan antes de las elecciones - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakpWUUVSSkJsZVlpVUE5aVVPZ0JMUjVMeFY4SG5aUTI3SkphWGZxb0xEZXZiYUF5RGtLX2tWS1VNRkxhZ3V5eHdTR2tTcVF3Vk13a2xLQjRtR1VleE8zd1RLc2xObGRyc2ltTVh6M0hzMndDN05mQ1JJeEhzellkeTdQaFo?oc=5",
-     "vremya": "2026-12-15T18:38Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "¿Cómo llegan los jubilados a Navidad con pensiones de 800 euros? - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONDIwQzhPY1EyYmt6ZkhSZTl5bnV6LUlHMGE5aEtXWDItLVJ3Q1J4ZkQ2dDRJdy1LLVNUYXVmdzNzNTZDT1BhQU5fWl84Uzd6SjJDVFlEWVIzRnBCNWYwWWxsQ0h5d1MxX0ppcG1vZkpZWjBzMmZoN3lXSGlZNVctMnR0T3Q?oc=5",
-     "vremya": "2026-12-15T19:02Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Feijóo afirma que no parará hasta conseguir unas elecciones libres en Venezuela - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2ZUpyZWdUNERTcGNTakc4Zkt0Y0hhUmVUWG1pbWs4ckM5YVpwZUtab2ZxWndvNUdNUGdUNGNoeENlZ3Nxd1YwMEl1N3FvQVhFVUViWEF5UHE4UHpGaVVsNy1zYUdqeWh1cS1odmRFRnZzeUVTVk1jRg?oc=5",
-     "vremya": "2026-12-15T21:10Z"
-    }
-   ]
-  },
-  {
-   "tema": "Vox advierte al PP: no entraremos en gobierno si el PPE decide las políticas - RTVE Stories",
-   "izdaniy": 2,
-   "izdaniya": [
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-15T17:37Z",
-   "poslednee": "2026-12-15T18:05Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-pp-resta-importancia-amenaza-vox-no-formar-parte-gobierno-si-ppe-decide-politicas-20261215183753.html",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZEJEWHFLaDM2QjZZS0VILVZuaXZwUm9qRXRzajQ4aDlWSEg4UUphb2c2RkdlRE5rVllRekRsc1p4TmpIckcwRVBaSkZId2xGdEVqNzNFSGY1R3FzMUR2dW5CVzBjeFlPTmJfZ0NRdG1XV000eU5SM3ZkbE9scUpvSWZvaVI?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El PP resta importancia a la amenaza de Vox de no formar parte del Gobierno si el PPE decide sus políticas",
-     "ssylka": "https://www.europapress.es/nacional/noticia-pp-resta-importancia-amenaza-vox-no-formar-parte-gobierno-si-ppe-decide-politicas-20261215183753.html",
-     "vremya": "2026-12-15T17:37Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Vox advierte al PP: no entraremos en gobierno si el PPE decide las políticas - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZEJEWHFLaDM2QjZZS0VILVZuaXZwUm9qRXRzajQ4aDlWSEg4UUphb2c2RkdlRE5rVllRekRsc1p4TmpIckcwRVBaSkZId2xGdEVqNzNFSGY1R3FzMUR2dW5CVzBjeFlPTmJfZ0NRdG1XV000eU5SM3ZkbE9scUpvSWZvaVI?oc=5",
-     "vremya": "2026-12-15T18:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "Antiviolencia propone el cierre de La Cartuja un mes y una dura multa económica al Betis de 150.000 euros",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T16:18Z",
-   "poslednee": "2026-12-15T16:53Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxON29ONGZvT0VkYm5XSVNhdXZOSXJZVlQwRUs0cW9rcmMweGhzRXF4djFRZXF2SE42c3B2azBsYjlsLW1fZlduS0VzSTZtWlB2emxUWmRCYVA3MmxkOWFNbUdseXBxc2xNNnpqNlduMW1yU05wSG8wU3lUMUNnNC1LeU9nODI2VTlUSU10UHNR?oc=5",
-    "https://www.20minutos.es/deportes/futbol/antiviolencia-propone-cierre-cartuja-por-un-mes-una-dura-multa-economica-betis-150-000-euros_7073890_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Antiviolencia propone una multa con 150.000€ al Betis - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON29ONGZvT0VkYm5XSVNhdXZOSXJZVlQwRUs0cW9rcmMweGhzRXF4djFRZXF2SE42c3B2azBsYjlsLW1fZlduS0VzSTZtWlB2emxUWmRCYVA3MmxkOWFNbUdseXBxc2xNNnpqNlduMW1yU05wSG8wU3lUMUNnNC1LeU9nODI2VTlUSU10UHNR?oc=5",
-     "vremya": "2026-12-15T16:18Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Antiviolencia propone el cierre de La Cartuja un mes y una dura multa económica al Betis de 150.000 euros",
-     "ssylka": "https://www.20minutos.es/deportes/futbol/antiviolencia-propone-cierre-cartuja-por-un-mes-una-dura-multa-economica-betis-150-000-euros_7073890_0.html",
-     "vremya": "2026-12-15T16:53Z"
-    }
-   ]
-  },
-  {
-   "tema": "El brindis de la victoria entre Feijóo y Ayuso: \"Vas a ser el mejor presidente. Ayudarte será ayudar a España\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-15T20:58Z",
-   "poslednee": "2026-12-15T20:58Z",
-   "ssylki": [
-    "https://www.elmundo.es/madrid/2026/12/15/6b21a2e0fdddff30428b459f.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El brindis de la victoria entre Feijóo y Ayuso: \"Vas a ser el mejor presidente. Ayudarte será ayudar a España\"",
-     "ssylka": "https://www.elmundo.es/madrid/2026/12/15/6b21a2e0fdddff30428b459f.html",
-     "vremya": "2026-12-15T20:58Z"
-    }
-   ]
-  },
-  {
-   "tema": "Feijóo insiste en el papel del PP en los indultos en Venezuela tras la amenaza de Delcy Rodríguez: \"Hemos ayudado mucho\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-15T20:52Z",
-   "poslednee": "2026-12-15T20:52Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/feijoo-reivindica-papel-pp-las-sanciones-venezuela-reclama-elecciones-libres-no-vamos-parar-hasta-conseguirlo_7073960_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Feijóo insiste en el papel del PP en los indultos en Venezuela tras la amenaza de Delcy Rodríguez: \"Hemos ayudado mucho\"",
-     "ssylka": "https://www.20minutos.es/nacional/feijoo-reivindica-papel-pp-las-sanciones-venezuela-reclama-elecciones-libres-no-vamos-parar-hasta-conseguirlo_7073960_0.html",
-     "vremya": "2026-12-15T20:52Z"
-    }
-   ]
-  },
-  {
-   "tema": "'Mi-Ley', una protesta artística contra medidas del Gobierno Milei en Argentina - EFE - Agencia de noticias",
+   "tema": "Nueve comunidades en aviso amarillo por lluvias, frío, niebla, oleaje o fuertes vientos - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-15T19:26Z",
-   "poslednee": "2026-12-15T20:03Z",
+   "pervoe": "2026-12-16T07:14Z",
+   "poslednee": "2026-12-16T07:14Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS1NvemhYU2NwQkZvWHZJZ25SMWhoQTB2cXdSNXJMR0VmQWxYTjRGQjdYVjBlZ2dzWkc1NG14aGVLRlJ6YkpWcERJelBhSkRRQmgwZVRJZEJ6RWFkX3RfRFNUVFlHbGRRamRIRXgycDlsSzNMMVZBMEtCaURSVEk0ODlxSjdVSWlEb2hoeERfMjgzRWI3YVVBX1Z1WkRIcVk?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE80RmhSVlV2QWhQbW5wV0F6SVNjcUljMUZ6SklxSFRnMW0zUHZfTE5QVHo1eVJIMFNTWWxjNHlEeFF6ZmxfMGgzcE9Gbmxtb2plZEtHeHNTbE5WOUtkVnBpUkJvQmRlTUhVRWdYNnRQVENwRk0?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hMjlmeHNkT3Z0NFM5ZmljUGtrRmY2bklUdVNQZ0VVeEJsbnJRYng4NGhFaU1JZzlLLWNuVFNEQlRJWlktUzdPd2xmRVZfQXU2TWtDZnI0a255VUlnVDBvVmtURDZFUWpBMnNFaktaTEdaM1FzcTV6bF9Fa1NlSnM?oc=5"
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZYWQ2OGNEa3VZcm9uSlhhRXZzQ1V5b3lpWENwWThiQkV6UWtWYWpFa0xqVnFCQUtzaG4zb2lPTXBkWVEyQU1YZElsd1lKRk1qMEIzTUtlS0xVZE9HTGU2dDBWMW9qbGNXTDV1bFJqNHBNRVVDNnc?oc=5"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "El Gobierno de Cuba califica de \"absurda\" la decisión de Colombia de romper las relaciones con la isla - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS1NvemhYU2NwQkZvWHZJZ25SMWhoQTB2cXdSNXJMR0VmQWxYTjRGQjdYVjBlZ2dzWkc1NG14aGVLRlJ6YkpWcERJelBhSkRRQmgwZVRJZEJ6RWFkX3RfRFNUVFlHbGRRamRIRXgycDlsSzNMMVZBMEtCaURSVEk0ODlxSjdVSWlEb2hoeERfMjgzRWI3YVVBX1Z1WkRIcVk?oc=5",
-     "vremya": "2026-12-15T19:26Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El salario mínimo subirá en Colombia en 2027 un 10,1 % tras alcanzarse un consenso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80RmhSVlV2QWhQbW5wV0F6SVNjcUljMUZ6SklxSFRnMW0zUHZfTE5QVHo1eVJIMFNTWWxjNHlEeFF6ZmxfMGgzcE9Gbmxtb2plZEtHeHNTbE5WOUtkVnBpUkJvQmRlTUhVRWdYNnRQVENwRk0?oc=5",
-     "vremya": "2026-12-15T19:27Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "'Mi-Ley', una protesta artística contra medidas del Gobierno Milei en Argentina - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hMjlmeHNkT3Z0NFM5ZmljUGtrRmY2bklUdVNQZ0VVeEJsbnJRYng4NGhFaU1JZzlLLWNuVFNEQlRJWlktUzdPd2xmRVZfQXU2TWtDZnI0a255VUlnVDBvVmtURDZFUWpBMnNFaktaTEdaM1FzcTV6bF9Fa1NlSnM?oc=5",
-     "vremya": "2026-12-15T20:03Z"
+     "zagolovok": "Nueve comunidades en aviso amarillo por lluvias, frío, niebla, oleaje o fuertes vientos - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZYWQ2OGNEa3VZcm9uSlhhRXZzQ1V5b3lpWENwWThiQkV6UWtWYWpFa0xqVnFCQUtzaG4zb2lPTXBkWVEyQU1YZElsd1lKRk1qMEIzTUtlS0xVZE9HTGU2dDBWMW9qbGNXTDV1bFJqNHBNRVVDNnc?oc=5",
+     "vremya": "2026-12-16T07:14Z"
     }
    ]
   },
   {
-   "tema": "Rusos y ucranianos efectúan el mayor canje de prisioneros de toda la guerra - EFE - Agencia de noticias",
+   "tema": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
    "izdaniy": 1,
    "izdaniya": [
-    "EFE"
+    "El País"
    ],
-   "pervoe": "2026-12-15T19:55Z",
-   "poslednee": "2026-12-15T19:55Z",
+   "pervoe": "2026-12-16T06:50Z",
+   "poslednee": "2026-12-16T06:50Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iVHlmXzJHX0thLWRVcV8wdkJGSHk1NkF5eWdLTVMxQ19aSER3Z1NWVzhybTBOUW0xREVFSzUwVjNoUmd3Qk9FQ0VxaURjYWtzUlN1RHdfRTlHc09sYWg5a2JJNzhzMVhlcWRkX1JGM1E5Z0ZjeExF?oc=5"
+    "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html"
    ],
    "zametki": [
     {
-     "izd": "EFE",
-     "zagolovok": "Rusos y ucranianos efectúan el mayor canje de prisioneros de toda la guerra - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iVHlmXzJHX0thLWRVcV8wdkJGSHk1NkF5eWdLTVMxQ19aSER3Z1NWVzhybTBOUW0xREVFSzUwVjNoUmd3Qk9FQ0VxaURjYWtzUlN1RHdfRTlHc09sYWg5a2JJNzhzMVhlcWRkX1JGM1E5Z0ZjeExF?oc=5",
-     "vremya": "2026-12-15T19:55Z"
+     "izd": "El País",
+     "zagolovok": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
+     "ssylka": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
+     "vremya": "2026-12-16T06:50Z"
     }
    ]
   },
   {
-   "tema": "Ayudante, el toro de 280 kilos que vive como mascota en Cáceres - RTVE Stories",
+   "tema": "Distrito L'Eixampla en Poblats Oest: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-15T19:27Z",
-   "poslednee": "2026-12-15T19:27Z",
+   "pervoe": "2026-12-16T06:31Z",
+   "poslednee": "2026-12-16T06:31Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRjh4c3BfeGkxQnJhZ3YydDBOanVvaFVtVW1FUDNYMjd6WjJfY2hFNVBUeVFUYkJxZmJVU3hzYzBIMnpQVmlsUjRROFB2b1hyeW1kbVY0dHphMW5kLXExOWpkd2oySURITkw4aWwwTlhaSjhKYXA2cUxNWkctSUVMa2c4eTE?oc=5"
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2U3R2NKVXZ4RFBFczhtMUthMDU4OXZyZnNCcGE5bE0tLXJXX003U3BrblhVeDNrM05FU1Fmb29iVEJOS1VoY0N5amFKdFBOZ3E2dC1tWkVVS2xFSHVEU2hwbm9vRy1XaVBkcHVfdVFoYjNYMHJqcXJfTkJWT3I2cFVhY2NmSlVOLVZKSlU2cllmcklPQ3dVNDBIbnZIVnhmQUZmWg?oc=5"
    ],
    "zametki": [
     {
      "izd": "RTVE",
-     "zagolovok": "Ayudante, el toro de 280 kilos que vive como mascota en Cáceres - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRjh4c3BfeGkxQnJhZ3YydDBOanVvaFVtVW1FUDNYMjd6WjJfY2hFNVBUeVFUYkJxZmJVU3hzYzBIMnpQVmlsUjRROFB2b1hyeW1kbVY0dHphMW5kLXExOWpkd2oySURITkw4aWwwTlhaSjhKYXA2cUxNWkctSUVMa2c4eTE?oc=5",
-     "vremya": "2026-12-15T19:27Z"
+     "zagolovok": "Distrito L'Eixampla en Poblats Oest: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2U3R2NKVXZ4RFBFczhtMUthMDU4OXZyZnNCcGE5bE0tLXJXX003U3BrblhVeDNrM05FU1Fmb29iVEJOS1VoY0N5amFKdFBOZ3E2dC1tWkVVS2xFSHVEU2hwbm9vRy1XaVBkcHVfdVFoYjNYMHJqcXJfTkJWT3I2cFVhY2NmSlVOLVZKSlU2cllmcklPQ3dVNDBIbnZIVnhmQUZmWg?oc=5",
+     "vremya": "2026-12-16T06:31Z"
     }
    ]
   },
   {
-   "tema": "BBVA Research prevé que el déficit de vivienda escale a 934.000 unidades en 2028",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-15T19:24Z",
-   "poslednee": "2026-12-15T19:24Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2026/12/15/bbva-research-preve-deficit-vivienda-escale-934-000-unidades-2028.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "BBVA Research prevé que el déficit de vivienda escale a 934.000 unidades en 2028",
-     "ssylka": "https://www.expansion.com/economia/2026/12/15/bbva-research-preve-deficit-vivienda-escale-934-000-unidades-2028.html",
-     "vremya": "2026-12-15T19:24Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Madrid, investigado por la CE por presuntas ayudas públicas ilegales concedidas por la Administración",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-15T19:17Z",
-   "poslednee": "2026-12-15T19:17Z",
-   "ssylki": [
-    "https://www.20minutos.es/deportes/futbol/real-madrid-investigado-por-comision-europea-por-presuntas-ayudas-publicas-ilegales-concedidas-por-administracion_7073953_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Madrid, investigado por la CE por presuntas ayudas públicas ilegales concedidas por la Administración",
-     "ssylka": "https://www.20minutos.es/deportes/futbol/real-madrid-investigado-por-comision-europea-por-presuntas-ayudas-publicas-ilegales-concedidas-por-administracion_7073953_0.html",
-     "vremya": "2026-12-15T19:17Z"
-    }
-   ]
-  },
-  {
-   "tema": "¿Pudo ser Maragall presidente del Gobierno?",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-15T19:13Z",
-   "poslednee": "2026-12-15T19:13Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/blogs/se-nos-vio-el-plumero/pudo-ser-maragall-presidente-gobierno_7073925_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "¿Pudo ser Maragall presidente del Gobierno?",
-     "ssylka": "https://www.20minutos.es/nacional/blogs/se-nos-vio-el-plumero/pudo-ser-maragall-presidente-gobierno_7073925_0.html",
-     "vremya": "2026-12-15T19:13Z"
-    }
-   ]
-  },
-  {
-   "tema": "Jorge Morales de Labra: el precio de la luz bajará en enero pese al frío - RTVE Stories",
+   "tema": "Hay que hacer cuentas: subir el alquiler a partir de diciembre será más rentable para Hacienda que para el propietario - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-15T19:12Z",
-   "poslednee": "2026-12-15T19:12Z",
+   "pervoe": "2026-12-16T06:15Z",
+   "poslednee": "2026-12-16T06:15Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMUVkVXFFTEczTUhwRjlXa1hLWWxCb3pjdzJpMURKYnVlRS1FY014SVdkajdGLS1ibkE3REEyZ3FKZXZrRTByQlJfUFpKOEptZEhWZTA4bzFZTXZVQVVaZjgyQ3daRm43OFUyLTh2azJIeWdqVkRVZkFHRGc1Uno0NTJBR3k?oc=5"
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYllwQmcyT2JpZGxsSnJMR19kRGpGSU9nU3lHdnFCWFpGSnpGUHlpSEx2MHo5dFE1OXJEZ0JFQml3LVJBUXB2YkRKNlhJbThaQlRocXdJN2ROOUx6VWh1YmtwS01GaUJEdW9JdTdINlRlakZXc2VuTFFjRW9zWmJHVG5Uc2ZwRy1aemE0UklNMkh5RUwzR0RDVmRnc0NIMFdsY3pNWndsMjVHaW4zOW9qYWJBUHo?oc=5"
    ],
    "zametki": [
     {
      "izd": "RTVE",
-     "zagolovok": "Jorge Morales de Labra: el precio de la luz bajará en enero pese al frío - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMUVkVXFFTEczTUhwRjlXa1hLWWxCb3pjdzJpMURKYnVlRS1FY014SVdkajdGLS1ibkE3REEyZ3FKZXZrRTByQlJfUFpKOEptZEhWZTA4bzFZTXZVQVVaZjgyQ3daRm43OFUyLTh2azJIeWdqVkRVZkFHRGc1Uno0NTJBR3k?oc=5",
-     "vremya": "2026-12-15T19:12Z"
+     "zagolovok": "Hay que hacer cuentas: subir el alquiler a partir de diciembre será más rentable para Hacienda que para el propietario - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYllwQmcyT2JpZGxsSnJMR19kRGpGSU9nU3lHdnFCWFpGSnpGUHlpSEx2MHo5dFE1OXJEZ0JFQml3LVJBUXB2YkRKNlhJbThaQlRocXdJN2ROOUx6VWh1YmtwS01GaUJEdW9JdTdINlRlakZXc2VuTFFjRW9zWmJHVG5Uc2ZwRy1aemE0UklNMkh5RUwzR0RDVmRnc0NIMFdsY3pNWndsMjVHaW4zOW9qYWJBUHo?oc=5",
+     "vremya": "2026-12-16T06:15Z"
     }
    ]
   },
   {
-   "tema": "Comprobar Bonoloto: resultados de hoy, martes 15 de diciembre de 2026",
+   "tema": "Emma Larreta, conferenciante con discapacidad: \"Me gusta pensar que estoy ayudando\"",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
    ],
-   "pervoe": "2026-12-15T19:00Z",
-   "poslednee": "2026-12-15T19:00Z",
+   "pervoe": "2026-12-16T05:54Z",
+   "poslednee": "2026-12-16T05:54Z",
    "ssylki": [
-    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-martes-15-diciembre-2026_7073951_0.html"
+    "https://www.20minutos.es/capaces/emma-larreta-conferenciante-con-discapacidad-me-gusta-pensar-que-estoy-ayudando-construir-un-futuro-mejor_7071995_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
-     "zagolovok": "Comprobar Bonoloto: resultados de hoy, martes 15 de diciembre de 2026",
-     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-martes-15-diciembre-2026_7073951_0.html",
-     "vremya": "2026-12-15T19:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Las víctimas de Adamuz rechazan la reapertura del AVE Madrid-Sevilla y alertan de la falta de seguridad",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-15T18:43Z",
-   "poslednee": "2026-12-15T18:43Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/las-victimas-adamuz-rechazan-reapertura-ave-madrid-sevilla-alertan-falta-seguridad_7073940_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Las víctimas de Adamuz rechazan la reapertura del AVE Madrid-Sevilla y alertan de la falta de seguridad",
-     "ssylka": "https://www.20minutos.es/nacional/las-victimas-adamuz-rechazan-reapertura-ave-madrid-sevilla-alertan-falta-seguridad_7073940_0.html",
-     "vremya": "2026-12-15T18:43Z"
-    }
-   ]
-  },
-  {
-   "tema": "Trabajadores de la aerolínea irlandesa Aer Lingus harán huelga de 12 horas el 23 de diciembre - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T17:59Z",
-   "poslednee": "2026-12-15T17:59Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MaHFvOUlCbC1pNUdaV1lWYXVRTmIyLU1IcGxueGNPLVlUbUY4Mlh4amZYQ28zVktLSlB2NjRKQkNtOFdDTHRoZS1iZFVpcVNYbDh3TUJnQ0JiZXhfUGpJeTZONTlPSllaMDB0UkJYbnFFN19oSHc?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Trabajadores de la aerolínea irlandesa Aer Lingus harán huelga de 12 horas el 23 de diciembre - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MaHFvOUlCbC1pNUdaV1lWYXVRTmIyLU1IcGxueGNPLVlUbUY4Mlh4amZYQ28zVktLSlB2NjRKQkNtOFdDTHRoZS1iZFVpcVNYbDh3TUJnQ0JiZXhfUGpJeTZONTlPSllaMDB0UkJYbnFFN19oSHc?oc=5",
-     "vremya": "2026-12-15T17:59Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno se escuda en el traspaso de poderes para evitar las últimas represalias de Trump",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-15T17:55Z",
-   "poslednee": "2026-12-15T17:55Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-se-escuda-traspaso-poderes-evitar-ultimas-represalias-comerciales-trump_7073904_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno se escuda en el traspaso de poderes para evitar las últimas represalias de Trump",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-se-escuda-traspaso-poderes-evitar-ultimas-represalias-comerciales-trump_7073904_0.html",
-     "vremya": "2026-12-15T17:55Z"
-    }
-   ]
-  },
-  {
-   "tema": "IPC, pensiones y compras online - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-15T17:41Z",
-   "poslednee": "2026-12-15T17:41Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb1U5cGhNWjY4STEyX1BvZ3J2Y2RYZC1OR0tRZ01jeVdrc3BwWEpid1FxVFJ3WjRMUUF0QlBxQzVqam53LWFveVZKX2gxNUxhOWhpU1Ytam0zVzR0MFBxWkJxaEl4ME1COGZQQmhmd1JvS3NwTWx6eWxERERld2steHY4X2lXS1NhX1pyajkyZV9SNm8?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "IPC, pensiones y compras online - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb1U5cGhNWjY4STEyX1BvZ3J2Y2RYZC1OR0tRZ01jeVdrc3BwWEpid1FxVFJ3WjRMUUF0QlBxQzVqam53LWFveVZKX2gxNUxhOWhpU1Ytam0zVzR0MFBxWkJxaEl4ME1COGZQQmhmd1JvS3NwTWx6eWxERERld2steHY4X2lXS1NhX1pyajkyZV9SNm8?oc=5",
-     "vremya": "2026-12-15T17:41Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Fiscalía pide al Tribunal Supremo investigar el patrimonio de Ábalos, que ofrece su pensión para pagar las multas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-15T17:02Z",
-   "poslednee": "2026-12-15T17:02Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/fiscalia-pide-supremo-investigar-patrimonio-abalos-que-ofrece-su-pension-para-pagar-las-multas_7073888_0.html",
-    "https://www.20minutos.es/nacional/fiscalia-pide-supremo-investigar-patrimonio-abalos-que-ofrece-su-pension-para-pagar-las-multas_7073888_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La Fiscalía pide al Supremo investigar el patrimonio de Ábalos, que ofrece su pensión para pagar las multas",
-     "ssylka": "https://www.20minutos.es/nacional/fiscalia-pide-supremo-investigar-patrimonio-abalos-que-ofrece-su-pension-para-pagar-las-multas_7073888_0.html",
-     "vremya": "2026-12-15T17:02Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La Fiscalía pide al Tribunal Supremo investigar el patrimonio de Ábalos, que ofrece su pensión para pagar las multas",
-     "ssylka": "https://www.20minutos.es/nacional/fiscalia-pide-supremo-investigar-patrimonio-abalos-que-ofrece-su-pension-para-pagar-las-multas_7073888_0.html",
-     "vremya": "2026-12-15T17:02Z"
-    }
-   ]
-  },
-  {
-   "tema": "Sueldo, vacaciones y horarios: desinformación sobre la huelga por la educación pública en Madrid - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-15T17:01Z",
-   "poslednee": "2026-12-15T17:01Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZHdWc3k2S3VrR3hVWHBtTjl5RnVSRlBvLW1GNUI0WHNOOVFkZlZ0OXFCMTdJS3djN0VHQjNDZFRBbVNZSW5BZG1wLXpjd0hxY3RucUE0YW5UY3kyMVAxTC1vbVVNSG1YQUpXVHRaX0pPWDJnWFNucTFpVWhUdG1SZVV0dXhCME15Tm16R0hydjRESWQxbkI2dWpZNm14djlMLUlSWVlKM3RxRTFzd3htQ0Y0Mmc3aUZvZzlZdGpKdmlaeWR4c0c0ZzY2aWRKRnBwcmc?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Sueldo, vacaciones y horarios: desinformación sobre la huelga por la educación pública en Madrid - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZHdWc3k2S3VrR3hVWHBtTjl5RnVSRlBvLW1GNUI0WHNOOVFkZlZ0OXFCMTdJS3djN0VHQjNDZFRBbVNZSW5BZG1wLXpjd0hxY3RucUE0YW5UY3kyMVAxTC1vbVVNSG1YQUpXVHRaX0pPWDJnWFNucTFpVWhUdG1SZVV0dXhCME15Tm16R0hydjRESWQxbkI2dWpZNm14djlMLUlSWVlKM3RxRTFzd3htQ0Y0Mmc3aUZvZzlZdGpKdmlaeWR4c0c0ZzY2aWRKRnBwcmc?oc=5",
-     "vremya": "2026-12-15T17:01Z"
-    }
-   ]
-  },
-  {
-   "tema": "Abando en Bizkaia: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-15T16:29Z",
-   "poslednee": "2026-12-15T16:29Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMzBRWnFLMS1Mb3VUSDJDemV6cm1iOE5NSmhyOVNXWTlHbTc0NmhENm9vNWYtNE5mZkNTUkV0dHZxbWl5X0ZNTWNKRUxWRjFfTGx2bWIzenFjNU9VTmhzODBkek5Fb3FTalpZODFVMm9FZU5SeDZIWF95NmhrckFCMG4tZmdINl9ibWJJdmIwekdEQQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Abando en Bizkaia: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMzBRWnFLMS1Mb3VUSDJDemV6cm1iOE5NSmhyOVNXWTlHbTc0NmhENm9vNWYtNE5mZkNTUkV0dHZxbWl5X0ZNTWNKRUxWRjFfTGx2bWIzenFjNU9VTmhzODBkek5Fb3FTalpZODFVMm9FZU5SeDZIWF95NmhrckFCMG4tZmdINl9ibWJJdmIwekdEQQ?oc=5",
-     "vremya": "2026-12-15T16:29Z"
-    }
-   ]
-  },
-  {
-   "tema": "Eiffage, constructora de 'Madring', mira hacia el mantenimiento ferroviario a la espera de tener los permisos para licitar con Adif",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-15T16:20Z",
-   "poslednee": "2026-12-15T16:20Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/eiffage-constructora-madring-mira-hacia-mantenimiento-ferroviario-espera-tener-los-permisos-para-licitar-con-adif_7073801_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Eiffage, constructora de 'Madring', mira hacia el mantenimiento ferroviario a la espera de tener los permisos para licitar con Adif",
-     "ssylka": "https://www.20minutos.es/nacional/eiffage-constructora-madring-mira-hacia-mantenimiento-ferroviario-espera-tener-los-permisos-para-licitar-con-adif_7073801_0.html",
-     "vremya": "2026-12-15T16:20Z"
-    }
-   ]
-  },
-  {
-   "tema": "Renfe recupera los 22 servicios de trenes Avant diarios entre Madrid, Ciudad Real y Puertollano desde este jueves",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-15T16:18Z",
-   "poslednee": "2026-12-15T16:18Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/renfe-recupera-los-22-servicios-trenes-avant-diarios-entre-madrid-ciudad-real-puertollano-desde-este-jueves_7073862_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Renfe recupera los 22 servicios de trenes Avant diarios entre Madrid, Ciudad Real y Puertollano desde este jueves",
-     "ssylka": "https://www.20minutos.es/nacional/renfe-recupera-los-22-servicios-trenes-avant-diarios-entre-madrid-ciudad-real-puertollano-desde-este-jueves_7073862_0.html",
-     "vremya": "2026-12-15T16:18Z"
-    }
-   ]
-  },
-  {
-   "tema": "Cataluña convoca un concurso para construir 1.341 pisos de alquiler social en 28 solares",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-15T16:07Z",
-   "poslednee": "2026-12-15T16:07Z",
-   "ssylki": [
-    "https://www.20minutos.es/cataluna/govern-convoca-un-concurso-para-construir-1-341-pisos-alquiler-social-28-solares_7073860_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Cataluña convoca un concurso para construir 1.341 pisos de alquiler social en 28 solares",
-     "ssylka": "https://www.20minutos.es/cataluna/govern-convoca-un-concurso-para-construir-1-341-pisos-alquiler-social-28-solares_7073860_0.html",
-     "vremya": "2026-12-15T16:07Z"
-    }
-   ]
-  },
-  {
-   "tema": "La inflación en noviembre se modera en Extremadura hasta el 4,1% - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-15T16:06Z",
-   "poslednee": "2026-12-15T16:06Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPclA1YXBVX05lNm0tQUxlWTZ0YTFNbGc3c2ZEdmpObENMWW5UZzByamdPVVBfdWp3X0MtQnBxNDNrTkJfc3oyeGpwU3RCWlQzalVYRUNZc3Bmam9aNkx0U1h2MzR6Y1VhUEFrRy1RYUtJbTVESUZtaFR6TzNKbWJOcFplQWotUQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La inflación en noviembre se modera en Extremadura hasta el 4,1% - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPclA1YXBVX05lNm0tQUxlWTZ0YTFNbGc3c2ZEdmpObENMWW5UZzByamdPVVBfdWp3X0MtQnBxNDNrTkJfc3oyeGpwU3RCWlQzalVYRUNZc3Bmam9aNkx0U1h2MzR6Y1VhUEFrRy1RYUtJbTVESUZtaFR6TzNKbWJOcFplQWotUQ?oc=5",
-     "vremya": "2026-12-15T16:06Z"
-    }
-   ]
-  },
-  {
-   "tema": "Vox recurre ante el Supremo los resultados de las elecciones en Melilla y pide repetirlas en tres meses",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-15T16:04Z",
-   "poslednee": "2026-12-15T16:04Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/15/6b21543be9cf4acb1f8b4576.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Vox recurre ante el Supremo los resultados de las elecciones en Melilla y pide repetirlas en tres meses",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/15/6b21543be9cf4acb1f8b4576.html",
-     "vremya": "2026-12-15T16:04Z"
+     "zagolovok": "Emma Larreta, conferenciante con discapacidad: \"Me gusta pensar que estoy ayudando\"",
+     "ssylka": "https://www.20minutos.es/capaces/emma-larreta-conferenciante-con-discapacidad-me-gusta-pensar-que-estoy-ayudando-construir-un-futuro-mejor_7071995_0.html",
+     "vremya": "2026-12-16T05:54Z"
     }
    ]
   }
