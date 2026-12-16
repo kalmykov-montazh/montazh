@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-16T18:04Z",
+ "obnovleno": "2026-12-16T18:24Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 7 подходящих из 33 свежих",
-  "RTVE: 3 подходящих из 85 свежих",
-  "El País: 2 подходящих из 13 свежих",
-  "El Mundo: 1 подходящих из 10 свежих",
-  "20minutos: 2 подходящих из 23 свежих",
+  "EFE: 6 подходящих из 35 свежих",
+  "RTVE: 3 подходящих из 65 свежих",
+  "El País: 2 подходящих из 14 свежих",
+  "El Mundo: 1 подходящих из 8 свежих",
+  "20minutos: 1 подходящих из 16 свежих",
   "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
@@ -80,37 +80,22 @@
   },
   {
    "tema": "Los transportistas cancelan la huelga en Navidad y convocan otra indefinida desde el 15 de enero - RTVE.es",
-   "izdaniy": 5,
+   "izdaniy": 4,
    "izdaniya": [
-    "20minutos",
     "EFE",
     "El Mundo",
     "Europa Press",
     "RTVE"
    ],
-   "pervoe": "2026-12-16T12:22Z",
+   "pervoe": "2026-12-16T12:32Z",
    "poslednee": "2026-12-16T15:27Z",
    "ssylki": [
-    "https://www.20minutos.es/nacional/desconvocada-huelga-camioneros-navidad-pero-15-enero-empezara-un-paro-indefinido-por-jubilacion-anticipada_7074215_0.html",
-    "https://www.20minutos.es/nacional/desconvocada-huelga-camioneros-navidad-pero-15-enero-empezara-un-paro-indefinido-por-jubilacion-anticipada_7074215_0.html",
     "https://www.elmundo.es/economia/2026/12/16/6b2282a0e85ece78578b45c4.html",
     "https://www.europapress.es/economia/transportes-00343/noticia-transportistas-cancelan-huelga-23-24-diciembre-convocan-otra-indefinida-15-enero-20261216140931.html",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbENNZUVZTnc2Zmg5c2szTGlDaFdoUHlnNVJzSXoybjBucEpMeXlwX3hBMHZhOGctSG5RU01hbmJ0dEFfYzRPb0xUUzJpcGNDODN6N2tXSi04V3lsVm5yeUxhdDd5ZUhFMXJ5NmdsamlxbnN3YU1HVjMyb3FGcWpJTlVtZ29TY252dkpnM3F6YnVGc3A1UTdaaWczUUpwclRoV3FFaHFRbTRqRG5LazhlR2FHeGo5bTN0b0ZXbm5B?oc=5",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEQzSEJnWV9iSXQ5TThZdU9HSnBCRDM0T3oxU0JCN1R3R3J5OUg5SjY5R2cxck5Yd2dWVGNmTEZ2UU1JRmc1bWFkdHE3WFZVNHhHM29UcjliNjV2RUdXOGdUakVtbDZWZERQa3B6UEh2cnlaWVhrb3VtQzZlZ1hZRWR6cW1QY01sUFRvZHlOY3RURUVrckkyOGNCRjYwSGZfdXJXaGZUeHdzM1pvRU54ZjdybE9tSDFWMWpz?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Desconvocada la huelga de camioneros antes de Navidad pero el 15 de enero empezará un paro indefinido por la jubilación anticipada",
-     "ssylka": "https://www.20minutos.es/nacional/desconvocada-huelga-camioneros-navidad-pero-15-enero-empezara-un-paro-indefinido-por-jubilacion-anticipada_7074215_0.html",
-     "vremya": "2026-12-16T12:22Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Desconvocada la huelga de camioneros antes de la Navidad, pero el 15 de enero empezará un paro indefinido",
-     "ssylka": "https://www.20minutos.es/nacional/desconvocada-huelga-camioneros-navidad-pero-15-enero-empezara-un-paro-indefinido-por-jubilacion-anticipada_7074215_0.html",
-     "vremya": "2026-12-16T12:22Z"
-    },
     {
      "izd": "El Mundo",
      "zagolovok": "Los transportistas levantan la huelga de Navidad pero pactan un paro indefinido desde el 15 de enero y abren un conflicto al próximo Gobierno",
@@ -180,6 +165,33 @@
    ]
   },
   {
+   "tema": "Fernández Díaz acusa al gobierno de Sánchez de acciones mafiosas en el caso Leire - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T17:33Z",
+   "poslednee": "2026-12-16T17:50Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN3ZvSFl2UU00VldkSk1NWUx6YjZvbE9CNERNRXlHTXpNcTNLdFdHQW5OZXVrN19ZdTNZN3dta1J5YnNJQmZkUWpia1JfOHhyRFZnemtWS3dhTEJmVWU3S2ctbGNGRFR4cWpwcXNrdW1vcFUyUk9BMTZmNFpnTkxvMF9LLXc?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWktOUXNWRWloSkZUS2l5YnNvYlFQUHp2aHZENTdTVTVzZ0QzUlYxM004MjRqdGpRQTR1ak53LU45UFBkQVpUcmVBLTRCLURaOWNzald4NHloOFFmR2duOWx5dkk2d3p3ZDJfSjZSNnMyd3dFSndMdE9ERzYyVkIzbm84VEU?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "⚖️ Fernández Díaz niega conocer Kitchen y Rajoy defiende la legalidad de la operación, pese a que la sentencia recoge que buscaba ocultar pruebas que podían comprometer al PP. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN3ZvSFl2UU00VldkSk1NWUx6YjZvbE9CNERNRXlHTXpNcTNLdFdHQW5OZXVrN19ZdTNZN3dta1J5YnNJQmZkUWpia1JfOHhyRFZnemtWS3dhTEJmVWU3S2ctbGNGRFR4cWpwcXNrdW1vcFUyUk9BMTZmNFpnTkxvMF9LLXc?oc=5",
+     "vremya": "2026-12-16T17:33Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Fernández Díaz acusa al gobierno de Sánchez de acciones mafiosas en el caso Leire - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWktOUXNWRWloSkZUS2l5YnNvYlFQUHp2aHZENTdTVTVzZ0QzUlYxM004MjRqdGpRQTR1ak53LU45UFBkQVpUcmVBLTRCLURaOWNzald4NHloOFFmR2duOWx5dkk2d3p3ZDJfSjZSNnMyd3dFSndMdE9ERzYyVkIzbm84VEU?oc=5",
+     "vremya": "2026-12-16T17:50Z"
+    }
+   ]
+  },
+  {
    "tema": "La compra de vivienda desciende en Asturias un 25,6 % interanual en octubre - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -223,26 +235,6 @@
      "zagolovok": "Los alcaldes del PSOE en la FEMP piden que el congreso para escoger al sucesor de Sánchez sea después de las elecciones de mayo",
      "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-16/los-alcaldes-del-psoe-en-la-femp-piden-que-el-congreso-para-escoger-al-sucesor-de-sanchez-sea-despues-de-las-elecciones-de-mayo.html",
      "vremya": "2026-12-16T17:37Z"
-    }
-   ]
-  },
-  {
-   "tema": "⚖️ Fernández Díaz niega conocer Kitchen y Rajoy defiende la legalidad de la operación, pese a que la sentencia recoge que buscaba ocultar pruebas que podían comprometer al PP. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T17:33Z",
-   "poslednee": "2026-12-16T17:33Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN3ZvSFl2UU00VldkSk1NWUx6YjZvbE9CNERNRXlHTXpNcTNLdFdHQW5OZXVrN19ZdTNZN3dta1J5YnNJQmZkUWpia1JfOHhyRFZnemtWS3dhTEJmVWU3S2ctbGNGRFR4cWpwcXNrdW1vcFUyUk9BMTZmNFpnTkxvMF9LLXc?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "⚖️ Fernández Díaz niega conocer Kitchen y Rajoy defiende la legalidad de la operación, pese a que la sentencia recoge que buscaba ocultar pruebas que podían comprometer al PP. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN3ZvSFl2UU00VldkSk1NWUx6YjZvbE9CNERNRXlHTXpNcTNLdFdHQW5OZXVrN19ZdTNZN3dta1J5YnNJQmZkUWpia1JfOHhyRFZnemtWS3dhTEJmVWU3S2ctbGNGRFR4cWpwcXNrdW1vcFUyUk9BMTZmNFpnTkxvMF9LLXc?oc=5",
-     "vremya": "2026-12-16T17:33Z"
     }
    ]
   },
@@ -785,46 +777,6 @@
      "zagolovok": "Elisa Mouliaá, de nuevo en el ojo mediático: “Nadie me ha detenido, he denunciado yo a un señor que me estafó el alquiler”",
      "ssylka": "https://elpais.com/espana/madrid/2026-12-16/elisa-moulia-de-nuevo-en-el-ojo-mediatico-nadie-me-ha-detenido-he-denunciado-yo-a-un-senor-que-me-estafo-el-alquiler.html",
      "vremya": "2026-12-16T12:30Z"
-    }
-   ]
-  },
-  {
-   "tema": "La UE prorroga hasta el 31 de enero las sanciones a Delcy Rodríguez a la espera del nuevo Gobierno en España",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-16T12:22Z",
-   "poslednee": "2026-12-16T12:22Z",
-   "ssylki": [
-    "https://www.20minutos.es/internacional/ue-acuerda-prorrogar-hasta-31-enero-las-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana_7074237_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La UE prorroga hasta el 31 de enero las sanciones a Delcy Rodríguez a la espera del nuevo Gobierno en España",
-     "ssylka": "https://www.20minutos.es/internacional/ue-acuerda-prorrogar-hasta-31-enero-las-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana_7074237_0.html",
-     "vremya": "2026-12-16T12:22Z"
-    }
-   ]
-  },
-  {
-   "tema": "Rusos y ucranianos canjean otros 502 prisioneros de guerra por bando - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-16T12:21Z",
-   "poslednee": "2026-12-16T12:21Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVd4WDdJSUdOVWdsVGlLaVZIY2d5WjhkaFRNbzBrVTM1Z1lzdWV4ZlFCUzluRG9MUUVYU0RjY0F1YWtoRDZXTFRzYXluT25mM0hrc19TVWQzak5TTWZVRF9yN29lMTMyak1YNEpfdlRhdmRFWVZJcF9WRTJnTEdhUVdramZOY1R3MGJhUS1R?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Rusos y ucranianos canjean otros 502 prisioneros de guerra por bando - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVd4WDdJSUdOVWdsVGlLaVZIY2d5WjhkaFRNbzBrVTM1Z1lzdWV4ZlFCUzluRG9MUUVYU0RjY0F1YWtoRDZXTFRzYXluT25mM0hrc19TVWQzak5TTWZVRF9yN29lMTMyak1YNEpfdlRhdmRFWVZJcF9WRTJnTEdhUVdramZOY1R3MGJhUS1R?oc=5",
-     "vremya": "2026-12-16T12:21Z"
     }
    ]
   }
