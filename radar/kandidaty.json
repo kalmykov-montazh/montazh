@@ -1,14 +1,13 @@
 {
- "obnovleno": "2026-12-16T14:42Z",
+ "obnovleno": "2026-12-16T15:02Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "EFE: 0 подходящих из 0 свежих",
-  "RTVE: 3 подходящих из 93 свежих",
-  "El País: 1 подходящих из 17 свежих",
-  "El Mundo: 2 подходящих из 8 свежих",
-  "20minutos: 3 подходящих из 30 свежих",
-  "Europa Press: 1 подходящих из 8 свежих",
+  "EFE: 3 подходящих из 32 свежих",
+  "RTVE: 3 подходящих из 90 свежих",
+  "El País: 1 подходящих из 15 свежих",
+  "El Mundo: 2 подходящих из 10 свежих",
+  "20minutos: 3 подходящих из 25 свежих",
+  "Europa Press: 1 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
@@ -251,6 +250,46 @@
      "zagolovok": "La magistrada del audio de la DANA rechaza imputar a la exconsellera Pradas porque la instrucción ha finalizado",
      "ssylka": "https://www.20minutos.es/comunidad-valenciana/valencia/magistrada-audio-dana-rechaza-imputar-exconsellera-pradas-porque-instruccion-ha-finalizado_7074176_0.html",
      "vremya": "2026-12-16T11:08Z"
+    }
+   ]
+  },
+  {
+   "tema": "Trump exige a Zelenski convocar elecciones y sale en defensa de Putin",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-16T14:51Z",
+   "poslednee": "2026-12-16T14:51Z",
+   "ssylki": [
+    "https://www.20minutos.es/internacional/trump-exige-zelenski-convocar-elecciones-ucrania-defiende-su-relacion-con-putin-hacen-falta-dos-para-bailar-un-tango_7074333_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Trump exige a Zelenski convocar elecciones y sale en defensa de Putin",
+     "ssylka": "https://www.20minutos.es/internacional/trump-exige-zelenski-convocar-elecciones-ucrania-defiende-su-relacion-con-putin-hacen-falta-dos-para-bailar-un-tango_7074333_0.html",
+     "vremya": "2026-12-16T14:51Z"
+    }
+   ]
+  },
+  {
+   "tema": "Save the Children alerta sobre la exposición de los menores a discursos misóginos por internet - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T14:27Z",
+   "poslednee": "2026-12-16T14:27Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOenBzeUFsT2dPNy1zaVZBM1RDeDlUazd6QkdqcHVsb2RnbEF2czNiWXpsM2l1YnlJeGo4OFVGQlNvU1lVc2QzaVJtRmhoeVNqZnFuRG1GTkJERlk4YVNVbktiVm5nSllfVW0tblpGZ19uR3hRRThjTkNYdm9WWl9kVUJPM3oxWVhyTE85djJNNU05MXpTRWt6eHowLWYtSThTa1BxRXZHRGF6b3U2SC0tYkRSc3lCNW5CMy1lLUdzTXpCZGs?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Save the Children alerta sobre la exposición de los menores a discursos misóginos por internet - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOenBzeUFsT2dPNy1zaVZBM1RDeDlUazd6QkdqcHVsb2RnbEF2czNiWXpsM2l1YnlJeGo4OFVGQlNvU1lVc2QzaVJtRmhoeVNqZnFuRG1GTkJERlk4YVNVbktiVm5nSllfVW0tblpGZ19uR3hRRThjTkNYdm9WWl9kVUJPM3oxWVhyTE85djJNNU05MXpTRWt6eHowLWYtSThTa1BxRXZHRGF6b3U2SC0tYkRSc3lCNW5CMy1lLUdzTXpCZGs?oc=5",
+     "vremya": "2026-12-16T14:27Z"
     }
    ]
   },
@@ -740,26 +779,6 @@
      "zagolovok": "Los estudios lo confirman: un poco más de ejercicio y una buena alimentación pueden ayudar a vivir más años - EFE Comunica",
      "ssylka": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMms4QWVNZjlzZUtVNzR3Yk1iMUZfajc2YzdkN1ViU1RiZkpOR3RDcU9TOVNGOG9mVkhJcHVXRHd6U3ZTYjEzRW1WZVpqT2x6bU1wc2NFY3Mtbll5aTlrWC1zelVkak9oWTVZSGZyVXpMRVQxZkZMa1N5Mzl0UlJBVllYZ3cycXlvanN5WUdtR1dpN29JNHBZb1luNzBLazZfYTd1dzZYa29TSmswbkpUcUsyTFgyWXVobGhuaHJSaEE4dGpqYXZZRVNtTHhYeUlv?oc=5",
      "vremya": "2026-12-16T09:42Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado y Vox responde: \"El último coletazo de persecución del Gobierno de Sánchez\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-16T09:00Z",
-   "poslednee": "2026-12-16T09:00Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado y Vox responde: \"El último coletazo de persecución del Gobierno de Sánchez\"",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html",
-     "vremya": "2026-12-16T09:00Z"
     }
    ]
   }
