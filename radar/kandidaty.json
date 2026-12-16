@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-16T15:02Z",
+ "obnovleno": "2026-12-16T15:22Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 32 свежих",
-  "RTVE: 3 подходящих из 90 свежих",
-  "El País: 1 подходящих из 15 свежих",
-  "El Mundo: 2 подходящих из 10 свежих",
-  "20minutos: 3 подходящих из 25 свежих",
-  "Europa Press: 1 подходящих из 4 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "EFE: 1 подходящих из 29 свежих",
+  "RTVE: 3 подходящих из 84 свежих",
+  "El País: 3 подходящих из 16 свежих",
+  "El Mundo: 0 подходящих из 9 свежих",
+  "20minutos: 1 подходящих из 16 свежих",
+  "Europa Press: 0 подходящих из 3 свежих",
+  "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
   {
@@ -250,6 +250,46 @@
      "zagolovok": "La magistrada del audio de la DANA rechaza imputar a la exconsellera Pradas porque la instrucción ha finalizado",
      "ssylka": "https://www.20minutos.es/comunidad-valenciana/valencia/magistrada-audio-dana-rechaza-imputar-exconsellera-pradas-porque-instruccion-ha-finalizado_7074176_0.html",
      "vremya": "2026-12-16T11:08Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Supremo obliga a la Generalitat a entregar a Compromís información sobre el Es-Alert de la dana",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-16T15:11Z",
+   "poslednee": "2026-12-16T15:11Z",
+   "ssylki": [
+    "https://elpais.com/espana/comunidad-valenciana/2026-12-16/el-supremo-obliga-a-la-generalitat-a-entregar-a-compromis-informacion-sobre-el-es-alert-de-la-dana.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Supremo obliga a la Generalitat a entregar a Compromís información sobre el Es-Alert de la dana",
+     "ssylka": "https://elpais.com/espana/comunidad-valenciana/2026-12-16/el-supremo-obliga-a-la-generalitat-a-entregar-a-compromis-informacion-sobre-el-es-alert-de-la-dana.html",
+     "vremya": "2026-12-16T15:11Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno de Laura Fernández desafía a la Justicia en Costa Rica al imponer su presupuesto de 2027",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-16T15:00Z",
+   "poslednee": "2026-12-16T15:00Z",
+   "ssylki": [
+    "https://elpais.com/america/2026-12-16/el-gobierno-de-laura-fernandez-desafia-a-la-justicia-en-costa-rica-al-imponer-su-presupuesto-de-2027.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Gobierno de Laura Fernández desafía a la Justicia en Costa Rica al imponer su presupuesto de 2027",
+     "ssylka": "https://elpais.com/america/2026-12-16/el-gobierno-de-laura-fernandez-desafia-a-la-justicia-en-costa-rica-al-imponer-su-presupuesto-de-2027.html",
+     "vremya": "2026-12-16T15:00Z"
     }
    ]
   },
