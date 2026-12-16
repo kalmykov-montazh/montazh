@@ -1,14 +1,15 @@
 {
- "obnovleno": "2026-12-16T14:22Z",
+ "obnovleno": "2026-12-16T14:42Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 36 свежих",
-  "RTVE: 3 подходящих из 100 свежих",
-  "El País: 2 подходящих из 21 свежих",
-  "El Mundo: 3 подходящих из 9 свежих",
-  "20minutos: 5 подходящих из 36 свежих",
-  "Europa Press: 1 подходящих из 9 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "EFE: 0 подходящих из 0 свежих",
+  "RTVE: 3 подходящих из 93 свежих",
+  "El País: 1 подходящих из 17 свежих",
+  "El Mundo: 2 подходящих из 8 свежих",
+  "20minutos: 3 подходящих из 30 свежих",
+  "Europa Press: 1 подходящих из 8 свежих",
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
@@ -254,6 +255,26 @@
    ]
   },
   {
+   "tema": "Macron arropa a Zelenski frente a Trump con nuevas ayudas militares y un escudo antimisiles para Ucrania",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-16T14:16Z",
+   "poslednee": "2026-12-16T14:16Z",
+   "ssylki": [
+    "https://www.20minutos.es/internacional/macron-arropa-zelenski-frente-trump-con-nuevas-ayudas-militares-un-escudo-antimisiles-para-ucrania_7074316_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Macron arropa a Zelenski frente a Trump con nuevas ayudas militares y un escudo antimisiles para Ucrania",
+     "ssylka": "https://www.20minutos.es/internacional/macron-arropa-zelenski-frente-trump-con-nuevas-ayudas-militares-un-escudo-antimisiles-para-ucrania_7074316_0.html",
+     "vremya": "2026-12-16T14:16Z"
+    }
+   ]
+  },
+  {
    "tema": "Un estudio de la OCU analiza la situación de la vivienda en Castilla-La Mancha - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
@@ -290,6 +311,26 @@
      "zagolovok": "Flames (BME) pide al nuevo Gobierno que ponga en marcha la cuenta de ahorro e inversión",
      "ssylka": "https://cincodias.elpais.com/mercados-financieros/2026-12-16/flames-bme-pide-al-nuevo-gobierno-que-ponga-en-marcha-la-cuenta-de-ahorro-e-inversion.html",
      "vremya": "2026-12-16T14:05Z"
+    }
+   ]
+  },
+  {
+   "tema": "Entrega de diplomas de 'Impulsa Visión RTVE ayudas a la investigación' - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T13:53Z",
+   "poslednee": "2026-12-16T13:53Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUDByamxab19DamxZWEZtODJzRVFIaENKaE9oVTh4RDlwS1NaVFNpYzlCb3RfSkFHbTkxUWlpTUVCX0h2aTRDSkpSZnU1MFA0UmlwYkxlNDVOc251RDFCVVkyU1JET0JFMEp1UG12QW1xeFh2N3JQY3BBU3hKa3JodzFjeVJQOEZCdmlRT0dHUDBzcHFpYzN4TmtqUnlqT0UyeTRCRjYzTnZudHhoQ3lETWZUSWNWb20teXZEQmxZWlZlQzcxMkNveUphOC1wZXlseVFJYw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Entrega de diplomas de 'Impulsa Visión RTVE ayudas a la investigación' - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUDByamxab19DamxZWEZtODJzRVFIaENKaE9oVTh4RDlwS1NaVFNpYzlCb3RfSkFHbTkxUWlpTUVCX0h2aTRDSkpSZnU1MFA0UmlwYkxlNDVOc251RDFCVVkyU1JET0JFMEp1UG12QW1xeFh2N3JQY3BBU3hKa3JodzFjeVJQOEZCdmlRT0dHUDBzcHFpYzN4TmtqUnlqT0UyeTRCRjYzTnZudHhoQ3lETWZUSWNWb20teXZEQmxZWlZlQzcxMkNveUphOC1wZXlseVFJYw?oc=5",
+     "vremya": "2026-12-16T13:53Z"
     }
    ]
   },
