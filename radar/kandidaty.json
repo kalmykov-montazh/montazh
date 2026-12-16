@@ -1,16 +1,44 @@
 {
- "obnovleno": "2026-12-16T08:18Z",
+ "obnovleno": "2026-12-16T08:38Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 19 свежих",
-  "RTVE: 1 подходящих из 84 свежих",
-  "El País: 2 подходящих из 5 свежих",
-  "El Mundo: 1 подходящих из 4 свежих",
+  "EFE: 3 подходящих из 19 свежих",
+  "RTVE: 1 подходящих из 100 свежих",
+  "El País: 2 подходящих из 7 свежих",
+  "El Mundo: 1 подходящих из 3 свежих",
   "20minutos: 3 подходящих из 13 свежих",
-  "Europa Press: 1 подходящих из 6 свежих",
+  "Europa Press: 1 подходящих из 5 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "La compra de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "EFE"
+   ],
+   "pervoe": "2026-12-16T08:05Z",
+   "poslednee": "2026-12-16T08:17Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/compraventa-viviendas-se-hunde-un-22-4-octubre-anota-su-mayor-caida-tres-anos_7074041_0.html",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La compraventa de viviendas se hunde un 22,4% en octubre y registra su mayor caída en tres años",
+     "ssylka": "https://www.20minutos.es/nacional/compraventa-viviendas-se-hunde-un-22-4-octubre-anota-su-mayor-caida-tres-anos_7074041_0.html",
+     "vremya": "2026-12-16T08:05Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La compra de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5",
+     "vremya": "2026-12-16T08:17Z"
+    }
+   ]
+  },
   {
    "tema": "La Aemet avisa de la llegada de lluvias, frío, niebla, oleaje y fuertes vientos a España con nueve comunidades en alerta",
    "izdaniy": 2,
@@ -63,26 +91,6 @@
      "zagolovok": "Cambio de tiempo: un carrusel de frentes dejará lluvias en amplias zonas y nieve a las montañas",
      "ssylka": "https://elpais.com/el-tiempo/2026-12-16/cambio-de-tiempo-un-carrusel-de-frentes-dejara-lluvias-en-amplias-zonas-y-nieve-a-las-montanas.html",
      "vremya": "2026-12-16T08:07Z"
-    }
-   ]
-  },
-  {
-   "tema": "La compraventa de viviendas se hunde un 22,4% en octubre y registra su mayor caída en tres años",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-16T08:05Z",
-   "poslednee": "2026-12-16T08:05Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/compraventa-viviendas-se-hunde-un-22-4-octubre-anota-su-mayor-caida-tres-anos_7074041_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La compraventa de viviendas se hunde un 22,4% en octubre y registra su mayor caída en tres años",
-     "ssylka": "https://www.20minutos.es/nacional/compraventa-viviendas-se-hunde-un-22-4-octubre-anota-su-mayor-caida-tres-anos_7074041_0.html",
-     "vremya": "2026-12-16T08:05Z"
     }
    ]
   },
