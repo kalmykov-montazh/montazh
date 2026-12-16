@@ -41,3 +41,5 @@
 2026-12-15 | https://kalmykovgroup.com/polezno/ua/arenda-avto-v-aeroportu-valensii | 
 2026-12-15 | https://kalmykovgroup.com/en/guides/car-rental-valencia-airport | 
 2026-12-15 | https://kalmykovgroup.com/es/guias/alquiler-coche-aeropuerto-valencia | 
+2026-12-16 | https://obmen-gagarina.site/korysne/poyizdka-do-vidnya-z-kharkova | 
+2026-12-16 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-vidnya-z-kharkova | 
