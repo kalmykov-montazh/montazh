@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-16T20:46Z",
+ "obnovleno": "2026-12-16T21:06Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 16 свежих",
-  "RTVE: 5 подходящих из 99 свежих",
-  "El País: 1 подходящих из 12 свежих",
-  "El Mundo: 0 подходящих из 6 свежих",
-  "20minutos: 1 подходящих из 21 свежих",
+  "EFE: 0 подходящих из 19 свежих",
+  "RTVE: 3 подходящих из 99 свежих",
+  "El País: 1 подходящих из 7 свежих",
+  "El Mundo: 0 подходящих из 4 свежих",
+  "20minutos: 0 подходящих из 17 свежих",
   "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
@@ -194,25 +194,19 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-16T14:58Z",
+   "pervoe": "2026-12-16T18:20Z",
    "poslednee": "2026-12-16T19:19Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDFSVUpUZzdYMVh4Tk9fN1BZV3RvQkYzSEE0b3hDRjNsd193OUtTaF9Qb0x3aktzdVNFV1ZzUzZCXzA2ZjBTc3N4bVRVX081SXpza3NqZGJpUmhQNGxVdFpnSWNrTjRkWVd4UGU0bDZhWGdhSzBNejhJTXJYMzlhZ29CMVhuMDlZVGdhR0h6bnpDRkxzOHQwTVU1RTRYMFBiZG1HcUFmUFZIMVk?oc=5",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQnAzS1RSeDlRR3ZmaWRIbkxzUHRjeDRraWZSc2FRUGZkNWk5WGZQTGNRUF9PSENBVHF6TWNvT2VnOUJhSmNoazB1aXowbDduR3Y5N1BOaGNGcEZ3OTJNbzFtaTN4WV9ENEpsOUk2V0NwaEtRWVdkclR0V25SS0JERzJXZHhzYVRnS1YxSkxXRFdtdHhjaWdGOHlPQndoWHBQQnBkaw?oc=5",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQVNmT3pJOTJ1OVVnM3h3cU9hUXJraDZpYlNZMlBaTTNoWHUwamxTd2Z0SVhnckktYlItVDdfc2ljazlIRUlGRVN3UnpUdElFOExfR1ljT3c4OTlEdWhnbnlEZzg5Wi0ycUhzSTJFbTdrdTF5eHl6b0pKX1p6b1FwZlZteGQ2TFJXMjhpbl9WRlNtdGwxS0ZKNXJaS2ZEVlB3RkwzcUFjRFUtWWJkdGNyUlRmdnRhdERub3FsQVVR?oc=5",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQczFheWNtbTd2STNaSW5vLWtqSF83dUR4S3RCRkRRT0JXbDBReXllN2dqdnRRR005YTF0ck96VFFDaXFhSHNQc2FqTmtzeWZVWEdDUXpaMTJ1ZWNUN0M1U3p3aHZPWnBmQW5FZDRZV1ZGY2pRbGp2ZDN5cWlWQVVlb1I2X2JYY3lTa0lZcUVJQ1dxd0VvVS1jQ3dHSEZQci1OdklOSw?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOGVDeGN1Sm1scXpBTHpnYm1Ib003ZWZRSFU4OG1nZjc0TFhOc1NoMjBlbXNlZW5tendtSi1QdklDYWl4U21BMlBoMTQ0bWZqdk9JSkkwOWNGdmhBR1h2NE0zT1RuYnJ5Q3RjUVJXNzA1SER3ekpkQzVkU2lNR3J3RG9FaGtFak5QOFBrc2JBaWlLS0YwSTBTM1RPWQ?oc=5",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ0dUZUt5SERGRnJDRG02cVJ4MUdHd0cwNDRtOGhDWDV0VGE2Vkx2c0lvRlRIOW1XeW9wdDNTN2cyYkNfcGpyQlFFMFEyRDdLQ3dpWXVoOXY5bDlDTFpQTjVJdTVsNVZMeE9wRm9LZkNIQkZOeVl1ZDh4WEZucy1pdlMwMG1Zd1ZlNUw5SEd5dDVCS0hMbXlpM3JtT0t0a2YycmNTNWk4UWxVMTNqaTJRbktPUVNBa21uMkxScEZB?oc=5",
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxNODZxQ3FVeTl5aGNVUU81cVI1Mm51dnlEM0FsaWtSR1F6YW92VFA3LXN1aWl1MHhaXzRCVmw0clRNUGljcnBlOGk5WEhVbDRac3ZiVmhMNmNtc2FaeVI3ZFQ2WDZ0MHV4ZUlQdE52V21oTHRUb0pSenZqN2NubUU3V25rU1VKV29uTjhtQzVicEE?oc=5",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRUMzRGdURDY4TFEwcXlScnZnSkZuSmNXWXNGLTBROUs4RFZSRW1xeXJWeDdOeEF6VkxDcTl5NTFha0IzMm14TmJvbzA4LVRVbncxZTlEYkVCdTJoaFdaU1YzNkxiSDlyTDdvcTFtVXQ5eGxxX2h1Z0plaWFoVVlVN3RYWGZNMURRQWR0dW9mSVEyRVIxVElFZ1JEZHdvYkJSUE1rZDNjaEtOckhv?oc=5"
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRUMzRGdURDY4TFEwcXlScnZnSkZuSmNXWXNGLTBROUs4RFZSRW1xeXJWeDdOeEF6VkxDcTl5NTFha0IzMm14TmJvbzA4LVRVbncxZTlEYkVCdTJoaFdaU1YzNkxiSDlyTDdvcTFtVXQ5eGxxX2h1Z0plaWFoVVlVN3RYWGZNMURRQWR0dW9mSVEyRVIxVElFZ1JEZHdvYkJSUE1rZDNjaEtOckhv?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeWh0dU5lYzFNeC1yOTRIZWpKM05aYWNoVXhwWnY1cElLTWE1TF9MNF9sdm5DeFlidXRVT0EwZzItVlJaVUd1YTg5MElLTUtZV1RDNnM3UWxPSHFkblA0dmJBLWlkZEMwb2FDRjJfc3RPbjNRM3h6T2lBWVZMWXl4WDdmWndVVlZhVm14aXZjZDhaZXZtTGNSRWhsRVg4THptOFlNMlRnWm4?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Villaverde en Retiro: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDFSVUpUZzdYMVh4Tk9fN1BZV3RvQkYzSEE0b3hDRjNsd193OUtTaF9Qb0x3aktzdVNFV1ZzUzZCXzA2ZjBTc3N4bVRVX081SXpza3NqZGJpUmhQNGxVdFpnSWNrTjRkWVd4UGU0bDZhWGdhSzBNejhJTXJYMzlhZ29CMVhuMDlZVGdhR0h6bnpDRkxzOHQwTVU1RTRYMFBiZG1HcUFmUFZIMVk?oc=5",
-     "vremya": "2026-12-16T14:58Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Distrito Usera en Latina: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
@@ -654,66 +648,6 @@
      "zagolovok": "El Supremo obliga a la Generalitat a entregar a Compromís información sobre el Es-Alert de la dana",
      "ssylka": "https://elpais.com/espana/comunidad-valenciana/2026-12-16/el-supremo-obliga-a-la-generalitat-a-entregar-a-compromis-informacion-sobre-el-es-alert-de-la-dana.html",
      "vremya": "2026-12-16T15:11Z"
-    }
-   ]
-  },
-  {
-   "tema": "Gasolina low cost vs tradicional: ¿afecta realmente al motor del coche? - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T15:05Z",
-   "poslednee": "2026-12-16T15:05Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNEdQNVhnZzFGcDFFbWtUSDBIYUVTOWlCRDBCbXNnaHl3RjZZNFVOdzA5c0ZYV1VfMUgwYVpKdmJlak9aZjRpaHF5WlJYblhaTDhLcXNOWW53NEM5dmlHeENqOWJvSzVvbmFxdzZsYlRUOWJHeWxERm5kcGszSFU2YjJBQXdRMVNL?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Gasolina low cost vs tradicional: ¿afecta realmente al motor del coche? - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNEdQNVhnZzFGcDFFbWtUSDBIYUVTOWlCRDBCbXNnaHl3RjZZNFVOdzA5c0ZYV1VfMUgwYVpKdmJlak9aZjRpaHF5WlJYblhaTDhLcXNOWW53NEM5dmlHeENqOWJvSzVvbmFxdzZsYlRUOWJHeWxERm5kcGszSFU2YjJBQXdRMVNL?oc=5",
-     "vremya": "2026-12-16T15:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno de Laura Fernández desafía a la Justicia en Costa Rica al imponer su presupuesto de 2027",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-16T15:00Z",
-   "poslednee": "2026-12-16T15:00Z",
-   "ssylki": [
-    "https://elpais.com/america/2026-12-16/el-gobierno-de-laura-fernandez-desafia-a-la-justicia-en-costa-rica-al-imponer-su-presupuesto-de-2027.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Gobierno de Laura Fernández desafía a la Justicia en Costa Rica al imponer su presupuesto de 2027",
-     "ssylka": "https://elpais.com/america/2026-12-16/el-gobierno-de-laura-fernandez-desafia-a-la-justicia-en-costa-rica-al-imponer-su-presupuesto-de-2027.html",
-     "vremya": "2026-12-16T15:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Trump exige a Zelenski convocar elecciones y sale en defensa de Putin",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-16T14:51Z",
-   "poslednee": "2026-12-16T14:51Z",
-   "ssylki": [
-    "https://www.20minutos.es/internacional/trump-exige-zelenski-convocar-elecciones-ucrania-defiende-su-relacion-con-putin-hacen-falta-dos-para-bailar-un-tango_7074333_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Trump exige a Zelenski convocar elecciones y sale en defensa de Putin",
-     "ssylka": "https://www.20minutos.es/internacional/trump-exige-zelenski-convocar-elecciones-ucrania-defiende-su-relacion-con-putin-hacen-falta-dos-para-bailar-un-tango_7074333_0.html",
-     "vremya": "2026-12-16T14:51Z"
     }
    ]
   }
