@@ -1,11 +1,11 @@
 /* Поиск отелей Kalmykov Group (Nuitee / LiteAPI), решение 13.12.2026.
    Адрес сайта бронирования меняется ТОЛЬКО здесь, в BASE.
-   Когда hotels.kalmykovgroup.com заработает (сертификат), поставить: 'https://hotels.kalmykovgroup.com'
+   hotels.kalmykovgroup.com работает с 16.12.2026 (домен подтверждён в Nuitee, TXT _wlbl-verify.hotels в Cloudflare — не удалять)
    Параметры ссылки взяты с самого сайта бронирования: placeId (Google Place ID города), name, checkin, checkout,
    rooms, adults, occupancies (base64 от [{"adults":N,"children":[]}] на каждый номер), language, currency.
    Без placeId сайт бронирования открывает свою главную (даты и гости сохраняются, город человек вводит там). */
 (function () {
-  var BASE = 'https://ievgen-kalmykov-246c2.nuitee.link';
+  var BASE = 'https://hotels.kalmykovgroup.com';
   var CITIES = {
     valencia:   { id: 'ChIJb7Dv8ExPYA0ROR1_HwFRo7Q', name: 'Valencia',   k: ['valencia', 'valència', 'валенсия', 'валенсія'] },
     alicante:   { id: 'ChIJS6udO9o1Yg0R44ELrHKofR0', name: 'Alicante',   k: ['alicante', 'alacant', 'аликанте', 'аліканте'] },

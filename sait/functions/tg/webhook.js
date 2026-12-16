@@ -26,7 +26,7 @@ const FREE_ROWS = Object.entries(GUIDES).filter(([k, g]) => !g.hidden).map(([k, 
 const PAID_ROWS = () => Object.entries(PAID).filter(([k, p]) => p.live).map(([k, p]) => [{ text: btnText(p), callback_data: 'buy:' + k }]);
 const NEWS_ROW = [{ text: '📰 Новости и законы Испании — каждый день', url: 'https://t.me/+DF-daga43CM5MzVk' }];
 // 16.12.2026 (Евгений): форма «Пришлите даты — проверю цену» на отель. Адрес поиска — как BASE в sait/kg-hotels.js
-const HOTELS_BASE = 'https://ievgen-kalmykov-246c2.nuitee.link';
+const HOTELS_BASE = 'https://hotels.kalmykovgroup.com';
 const HOTEL_ROW = [{ text: '🏨 Пришлите даты — проверю цену на отель', callback_data: 'hotel' }];
 const HOTEL_ASK = 'Напишите сюда одним сообщением, куда едете, даты заезда и выезда и сколько вас человек. Например: Валенсия, 15–17 января, 2 взрослых и ребёнок 6 лет.\n\nЯ проверю цены на отели и пришлю сюда варианты. Если захотите посмотреть сами, поиск по кнопке ниже';
 async function hotelAsk(env, chat, from, src) {
