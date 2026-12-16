@@ -238,7 +238,7 @@ async function runSearch(ctx, city, d1, d2, px, bud, c, d, p) {
     const r = h.ph ? await tg(env, 'sendPhoto', { chat_id: chat, photo: h.ph, caption: cap, reply_markup: kb }) : null;
     if (!r || !r.ok) await tg(env, 'sendMessage', { chat_id: chat, text: cap, reply_markup: kb, link_preview_options: { is_disabled: true } });
   }
-  await tg(env, 'sendMessage', { chat_id: chat, text: `${note ? note + '\n\n' : ''}Цены на момент поиска, итоговую сумму и условия отмены видно на странице перед оплатой. Бронирует и отвечает за бронь наш партнёр Nuitee, поддержка у них круглосуточно.\n\nВсего вариантов на эти даты: ${res.list.length}. Остальные, с фильтрами и картой, по кнопке ниже`, reply_markup: { inline_keyboard: [allBtn, again] } });
+  await tg(env, 'sendMessage', { chat_id: chat, text: `${note ? note + '\n\n' : ''}Цены на момент поиска, итоговую сумму и условия отмены видно на странице перед оплатой. Бронирует и отвечает за бронь наш партнёр Nuitee, поддержка у них круглосуточно.\n\n${res.list.length >= 120 ? 'Вариантов на эти даты больше сотни' : 'Всего вариантов на эти даты: ' + res.list.length}. Остальные, с фильтрами и картой, по кнопке ниже`, reply_markup: { inline_keyboard: [allBtn, again] } });
   if (env.BOT_KV) await env.BOT_KV.delete('hs:' + from.id);
   if (admin && !isAdmin) await tg(env, 'sendMessage', { chat_id: admin, text: `🏨 Подборка отелей: ${who} — ${city.ru}, ${fmt(d1)}–${fmt(d2)}, ${px.t}, ${bud.t}. Показал: ${pick.map(h => h.n + ' ' + h.p + ' €').join('; ')}. Сегодня подборок всего: ${lim.g}` });
 }
