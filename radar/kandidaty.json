@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-16T12:40Z",
+ "obnovleno": "2026-12-16T13:00Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 29 свежих",
-  "RTVE: 1 подходящих из 100 свежих",
-  "El País: 2 подходящих из 18 свежих",
-  "El Mundo: 3 подходящих из 13 свежих",
-  "20minutos: 7 подходящих из 36 свежих",
-  "Europa Press: 3 подходящих из 8 свежих",
+  "EFE: 4 подходящих из 28 свежих",
+  "RTVE: 2 подходящих из 81 свежих",
+  "El País: 2 подходящих из 21 свежих",
+  "El Mundo: 4 подходящих из 14 свежих",
+  "20minutos: 5 подходящих из 25 свежих",
+  "Europa Press: 3 подходящих из 10 свежих",
   "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
@@ -113,30 +113,58 @@
    ]
   },
   {
-   "tema": "Subida de las pensiones en 2027: tablas con las nuevas cuantías mínimas según el tipo de pensión y la situación familiar",
+   "tema": "Claves de la subida de las pensiones para 2027 - RTVE.es",
    "izdaniy": 2,
    "izdaniya": [
-    "El País",
-    "Europa Press"
+    "Europa Press",
+    "RTVE"
    ],
-   "pervoe": "2026-12-16T06:50Z",
-   "poslednee": "2026-12-16T11:35Z",
+   "pervoe": "2026-12-16T11:35Z",
+   "poslednee": "2026-12-16T12:40Z",
    "ssylki": [
-    "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
-    "https://www.europapress.es/economia/laboral-00346/noticia-subida-pensiones-2027-tablas-nuevas-cuantias-minimas-tipo-pension-situacion-familiar-20261216123532.html"
+    "https://www.europapress.es/economia/laboral-00346/noticia-subida-pensiones-2027-tablas-nuevas-cuantias-minimas-tipo-pension-situacion-familiar-20261216123532.html",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWHpaNHdMU0IzR0k0RFVKaEJ1NWU4akZYUEl1a1dVNV9GQW03dllpMmRsTkRpbGhLMHpLZFktaV9GOFVkV2xVWG5aelRsQUlkaGhuaFlBd29MR3J5SXh5TkF6NzZpdGU3YlZXMVBlcVJtZ0NPN2RsSGVnNGpVOWswSUV1c2Q4N3lN?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
-     "ssylka": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
-     "vremya": "2026-12-16T06:50Z"
-    },
     {
      "izd": "Europa Press",
      "zagolovok": "Subida de las pensiones en 2027: tablas con las nuevas cuantías mínimas según el tipo de pensión y la situación familiar",
      "ssylka": "https://www.europapress.es/economia/laboral-00346/noticia-subida-pensiones-2027-tablas-nuevas-cuantias-minimas-tipo-pension-situacion-familiar-20261216123532.html",
      "vremya": "2026-12-16T11:35Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Claves de la subida de las pensiones para 2027 - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWHpaNHdMU0IzR0k0RFVKaEJ1NWU4akZYUEl1a1dVNV9GQW03dllpMmRsTkRpbGhLMHpLZFktaV9GOFVkV2xVWG5aelRsQUlkaGhuaFlBd29MR3J5SXh5TkF6NzZpdGU3YlZXMVBlcVJtZ0NPN2RsSGVnNGpVOWswSUV1c2Q4N3lN?oc=5",
+     "vremya": "2026-12-16T12:40Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los transportistas levantan la huelga de Navidad pero pactan un paro indefinido desde el 15 de enero y abren un conflicto al próximo Gobierno",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "El País"
+   ],
+   "pervoe": "2026-12-16T12:03Z",
+   "poslednee": "2026-12-16T12:32Z",
+   "ssylki": [
+    "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
+    "https://www.elmundo.es/economia/2026/12/16/6b2282a0e85ece78578b45c4.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Los transportistas aplazan la huelga prevista para Navidad y llaman a un paro indefinido desde el 15 de enero",
+     "ssylka": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
+     "vremya": "2026-12-16T12:03Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Los transportistas levantan la huelga de Navidad pero pactan un paro indefinido desde el 15 de enero y abren un conflicto al próximo Gobierno",
+     "ssylka": "https://www.elmundo.es/economia/2026/12/16/6b2282a0e85ece78578b45c4.html",
+     "vremya": "2026-12-16T12:32Z"
     }
    ]
   },
@@ -239,6 +267,26 @@
    ]
   },
   {
+   "tema": "Elisa Mouliá, de nuevo en el ojo mediático: “Nadie me ha detenido, he denunciado yo a un señor que me estafó el alquiler”",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-16T12:30Z",
+   "poslednee": "2026-12-16T12:30Z",
+   "ssylki": [
+    "https://elpais.com/espana/madrid/2026-12-16/elisa-moulia-de-nuevo-en-el-ojo-mediatico-nadie-me-ha-detenido-he-denunciado-yo-a-un-senor-que-me-estafo-el-alquiler.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Elisa Mouliá, de nuevo en el ojo mediático: “Nadie me ha detenido, he denunciado yo a un señor que me estafó el alquiler”",
+     "ssylka": "https://elpais.com/espana/madrid/2026-12-16/elisa-moulia-de-nuevo-en-el-ojo-mediatico-nadie-me-ha-detenido-he-denunciado-yo-a-un-senor-que-me-estafo-el-alquiler.html",
+     "vremya": "2026-12-16T12:30Z"
+    }
+   ]
+  },
+  {
    "tema": "Adelante Andalucía llega al Congreso para primar la \"agenda andaluza\" y contener al PP y a Vox - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -296,26 +344,6 @@
      "zagolovok": "Bruselas flexibiliza las ayudas públicas a vivienda, descarbonización y regiones vulnerables - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oZzR4RHBzUm5kck5kaFI5M2NWRnpBc05Dd24tRUd0OVREVUNzRGNiMDhkTUtKN0x3dGstc3YtbEtONThFbElTMUFwNklDZzI4R2RGbnVnTU1tc3RsdHpFQVRYY0tOUDFzUjBwQWZvS2VJeHI2MHc?oc=5",
      "vremya": "2026-12-16T12:27Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los transportistas aplazan la huelga prevista para Navidad y llaman a un paro indefinido desde el 15 de enero",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-16T12:03Z",
-   "poslednee": "2026-12-16T12:03Z",
-   "ssylki": [
-    "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Los transportistas aplazan la huelga prevista para Navidad y llaman a un paro indefinido desde el 15 de enero",
-     "ssylka": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
-     "vremya": "2026-12-16T12:03Z"
     }
    ]
   },
