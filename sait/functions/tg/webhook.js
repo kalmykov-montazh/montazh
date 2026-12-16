@@ -1,5 +1,6 @@
 import { PARTNERS, nextNumber, logLead } from '../../_kg/partners.js';
 import { PAID, FILE_KEYS, offerMsg, sendPaid, btnText, payUrl, PREVIEW, previewUrl, curPrice } from '../../_kg/paid.js'; // 04.12.2026: платные гайды через Stripe
+import { hotelStep, hotelText, hotelDebug, askCity } from '../../_kg/hotels.js'; // 16.12.2026: автоподборка отелей
 import { segQuestion, segAnswer, guideRows, shareRow, humanRow, RAZBOR_TEXT, HUMAN_TEXT, vnzhStatusQ, vnzhStatusA } from '../../_kg/botplus.js'; // 03.12.2026: доработка бота
 // Публичный бот: выдаёт PDF-шпаргалки с сайта и запоминает людей (лиды).
 // Переменные в Cloudflare Pages: TG_TOKEN (секрет, вносит Евгений), ADMIN_USERNAME (Kalmykov_broker). Секрет вебхука выводится из токена.
@@ -25,16 +26,13 @@ export const NEXT = { chek: 'lovushki', lovushki: 'chek', otkazy: 'chek', klimat
 const FREE_ROWS = Object.entries(GUIDES).filter(([k, g]) => !g.hidden).map(([k, g]) => [{ text: g.btn || g.title, callback_data: 'g:' + k }]);
 const PAID_ROWS = () => Object.entries(PAID).filter(([k, p]) => p.live).map(([k, p]) => [{ text: btnText(p), callback_data: 'buy:' + k }]);
 const NEWS_ROW = [{ text: '📰 Новости и законы Испании — каждый день', url: 'https://t.me/+DF-daga43CM5MzVk' }];
-// 16.12.2026 (Евгений): форма «Пришлите даты — проверю цену» на отель. Адрес поиска — как BASE в sait/kg-hotels.js
-const HOTELS_BASE = 'https://hotels.kalmykovgroup.com';
-const HOTEL_ROW = [{ text: '🏨 Пришлите даты — проверю цену на отель', callback_data: 'hotel' }];
-const HOTEL_ASK = 'Напишите сюда одним сообщением, куда едете, даты заезда и выезда и сколько вас человек. Например: Валенсия, 15–17 января, 2 взрослых и ребёнок 6 лет.\n\nЯ проверю цены на отели и пришлю сюда варианты. Если захотите посмотреть сами, поиск по кнопке ниже';
+// 16.12.2026 (Евгений): автоподборка отелей — кнопками город, даты, люди, бюджет; бот сам ищет в LiteAPI (sait/_kg/hotels.js)
+const HOTEL_ROW = [{ text: '🏨 Подобрать отель на ваши даты', callback_data: 'hh' }];
 async function hotelAsk(env, chat, from, src) {
-  const u = await remember(env, from, '', src || '');
-  if (u && env.BOT_KV) { u.hq = Date.now(); await env.BOT_KV.put('u:' + u.id, JSON.stringify(u)); }
-  await tg(env, 'sendMessage', { chat_id: chat, text: HOTEL_ASK, reply_markup: { inline_keyboard: [[{ text: '🔎 Посмотреть отели самому', url: HOTELS_BASE + '/?language=ru&currency=EUR' }]] } });
+  await remember(env, from, '', src || '');
+  await tg(env, 'sendMessage', Object.assign({ chat_id: chat }, askCity()));
   const admin = env.BOT_KV && await env.BOT_KV.get('admin');
-  if (admin && String(chat) !== admin) await tg(env, 'sendMessage', { chat_id: admin, text: `🏨 Открыл форму цены на отель: ${[from.first_name, from.last_name].filter(Boolean).join(' ')}${from.username ? ' @' + from.username : ''}${src ? ', откуда: ' + src : ''}. Ждём его даты` });
+  if (admin && String(chat) !== admin) await tg(env, 'sendMessage', { chat_id: admin, text: `🏨 Открыл подборку отелей: ${[from.first_name, from.last_name].filter(Boolean).join(' ')}${from.username ? ' @' + from.username : ''}${src ? ', откуда: ' + src : ''}` });
 }
 function pick(rows, n, seed) { if (rows.length <= n) return rows; const out = []; for (let i = 0; i < n; i++) out.push(rows[(seed + i) % rows.length]); return out; }
 function shortMenu(chat) {
@@ -224,6 +222,8 @@ export async function onRequestPost({ request, env }) {
         const [key = '', src = ''] = (text.split(' ')[1] || '').split('_');
         const u = await remember(env, m.from, key, src);
         if (GUIDES[key]) await sendGuide(env, chat, key, u); else { await sendMenu(env, chat); if (u && !u.seg && !u.segq) { await tg(env, 'sendMessage', Object.assign({ chat_id: chat }, segQuestion())); u.segq = 1; await env.BOT_KV.put('u:' + u.id, JSON.stringify(u)); } }
+      } else if (text === '/hoteltest' && m.from && m.from.username === env.ADMIN_USERNAME) {
+        await tg(env, 'sendMessage', { chat_id: chat, text: await hotelDebug(env) });
       } else if (text === '/partners' && m.from && m.from.username === env.ADMIN_USERNAME) {
         const lines = [];
         for (const k of Object.keys(PARTNERS)) { const c = await env.BOT_KV.get('pchat3:' + k); lines.push(`${PARTNERS[k].topic} (${PARTNERS[k].who}): ${c ? 'подключён, чат ' + c : 'не подключён'}`); }
@@ -268,15 +268,8 @@ export async function onRequestPost({ request, env }) {
       } else {
         // Любое сообщение человека — Евгению, чтобы ответил сам
         const admin = env.BOT_KV && await env.BOT_KV.get('admin');
-        // 16.12.2026: человек нажал «Пришлите даты — проверю цену» и в течение 2 суток прислал даты — помечаем как запрос цены на отель
-        const hu = env.BOT_KV && m.from && await env.BOT_KV.get('u:' + m.from.id, 'json');
-        if (hu && hu.hq && Date.now() - hu.hq < 2 * 864e5 && String(chat) !== admin) {
-          delete hu.hq; hu.hreq = (hu.hreq || 0) + 1; await env.BOT_KV.put('u:' + hu.id, JSON.stringify(hu));
-          const who = [m.from.first_name, m.from.last_name].filter(Boolean).join(' ') + (m.from.username ? ' @' + m.from.username : '');
-          if (admin) { await tg(env, 'sendMessage', Object.assign({ chat_id: admin, text: `🏨 ЗАПРОС ЦЕНЫ НА ОТЕЛЬ от ${who}${hu.src ? ' (пришёл из: ' + hu.src + ')' : ''}:\n\n${text || '(не текст, см. ниже)'}` }, m.from.username ? { reply_markup: { inline_keyboard: [[{ text: 'Написать', url: 'https://t.me/' + m.from.username }]] } } : {})); await tg(env, 'forwardMessage', { chat_id: admin, from_chat_id: chat, message_id: m.message_id }); }
-          await tg(env, 'sendMessage', { chat_id: chat, text: 'Принял. Проверю цены и пришлю сюда варианты, обычно в течение дня' });
-          return new Response('ok');
-        }
+        // 16.12.2026: подборка отелей ждёт свой город или свои даты
+        if (m.from && text && await hotelText({ tg, env, chat, from: m.from }, text)) return new Response('ok');
         if (admin && String(chat) !== admin) await tg(env, 'forwardMessage', { chat_id: admin, from_chat_id: chat, message_id: m.message_id });
         await remember(env, m.from, '');
         if (String(chat) !== admin) await tg(env, 'sendMessage', { chat_id: chat, text: 'Получил, отвечу лично. А пока шпаргалки — по кнопкам', reply_markup: { inline_keyboard: shortMenu(chat) } });
@@ -328,8 +321,9 @@ export async function onRequestPost({ request, env }) {
         if (env.BOT_KV) await env.BOT_KV.put(`wait:${k}:${q.from.id}`, new Date().toISOString());
         await tg(env, 'sendMessage', { chat_id: qc, text: 'Записал. Как только видеогайд выйдет, пришлю сюда первым' });
         if (admin && String(qc) !== admin) await tg(env, 'sendMessage', { chat_id: admin, text: `🔔 Ждёт видеогайд: ${who}` });
-      } else if (data === 'hotel') {
-        await hotelAsk(env, qc, q.from, 'menu');
+      } else if (data === 'hotel' || data === 'hh' || data.startsWith('hh:')) {
+        if (data === 'hotel' || data === 'hh') await hotelAsk(env, qc, q.from, 'menu');
+        else await hotelStep({ tg, env, chat: qc, from: q.from, admin, who }, data);
       } else if (data === 'menu') {
         await sendMenu(env, qc);
       } else if (data === 'allfree') {
