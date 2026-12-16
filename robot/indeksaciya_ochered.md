@@ -43,3 +43,6 @@
 2026-12-15 | https://kalmykovgroup.com/es/guias/alquiler-coche-aeropuerto-valencia | 
 2026-12-16 | https://obmen-gagarina.site/korysne/poyizdka-do-vidnya-z-kharkova | 
 2026-12-16 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-vidnya-z-kharkova | 
+2026-12-16 | https://kalmykovgroup.com/polezno/ua/strahovka-pri-arende-avto-v-ispanii | 
+2026-12-16 | https://kalmykovgroup.com/en/guides/car-rental-insurance-spain-excess-deposit-full-coverage | 
+2026-12-16 | https://kalmykovgroup.com/es/guias/seguro-alquiler-coche-espana-franquicia-fianza | 

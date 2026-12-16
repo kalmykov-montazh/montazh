@@ -6,3 +6,4 @@
 - 14.12 18:40 | vremennaya-zashchita-v-ispanii-gde-podat-2026 — добавлены EN, ES | EN temporary-protection-spain-ukrainians-where-to-apply | ES proteccion-temporal-ucranianos-espana-donde-solicitar | осталось статей 11
 - 15.12 22:50 | arenda-avto-v-aeroportu-valensii — добавлены UA, EN, ES | EN car-rental-valencia-airport | ES alquiler-coche-aeropuerto-valencia | осталось статей 11
 - 16.12 14:34 | НЕ ВЫШЛО: strahovka-pri-arende-avto-v-ispanii — UA не прошёл проверку за 3 попытки
+- 16.12 15:29 | strahovka-pri-arende-avto-v-ispanii — добавлены UA, EN, ES | EN car-rental-insurance-spain-excess-deposit-full-coverage | ES seguro-alquiler-coche-espana-franquicia-fianza | осталось статей 10
