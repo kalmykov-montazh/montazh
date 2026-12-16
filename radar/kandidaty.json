@@ -1,15 +1,13 @@
 {
- "obnovleno": "2026-12-16T12:20Z",
+ "obnovleno": "2026-12-16T12:40Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "EFE: 0 подходящих из 0 свежих",
-  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "RTVE: 0 подходящих из 0 свежих",
-  "El País: 2 подходящих из 20 свежих",
-  "El Mundo: 3 подходящих из 12 свежих",
-  "20minutos: 7 подходящих из 37 свежих",
-  "Europa Press: 2 подходящих из 7 свежих",
+  "EFE: 6 подходящих из 29 свежих",
+  "RTVE: 1 подходящих из 100 свежих",
+  "El País: 2 подходящих из 18 свежих",
+  "El Mundo: 3 подходящих из 13 свежих",
+  "20minutos: 7 подходящих из 36 свежих",
+  "Europa Press: 3 подходящих из 8 свежих",
   "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
@@ -79,17 +77,19 @@
    ]
   },
   {
-   "tema": "La UE acuerda prorrogar hasta el 31 de enero las sanciones a Delcy Rodríguez a la espera del nuevo Gobierno en España",
-   "izdaniy": 2,
+   "tema": "La UE prorroga hasta el 31 de enero las sanciones a Delcy Rodríguez a la espera del nuevo Gobierno en España",
+   "izdaniy": 3,
    "izdaniya": [
+    "20minutos",
     "El Mundo",
     "Europa Press"
    ],
    "pervoe": "2026-12-16T11:49Z",
-   "poslednee": "2026-12-16T12:03Z",
+   "poslednee": "2026-12-16T12:22Z",
    "ssylki": [
     "https://www.elmundo.es/espana/2026/12/16/6b22779321efa0942e8b4583.html",
-    "https://www.europapress.es/nacional/noticia-ue-acuerda-prorrogar-31-enero-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana-20261216130344.html"
+    "https://www.europapress.es/nacional/noticia-ue-acuerda-prorrogar-31-enero-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana-20261216130344.html",
+    "https://www.20minutos.es/internacional/ue-acuerda-prorrogar-hasta-31-enero-las-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana_7074237_0.html"
    ],
    "zametki": [
     {
@@ -103,6 +103,40 @@
      "zagolovok": "La UE acuerda prorrogar hasta el 31 de enero las sanciones a Delcy Rodríguez a la espera del nuevo Gobierno en España",
      "ssylka": "https://www.europapress.es/nacional/noticia-ue-acuerda-prorrogar-31-enero-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana-20261216130344.html",
      "vremya": "2026-12-16T12:03Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "La UE prorroga hasta el 31 de enero las sanciones a Delcy Rodríguez a la espera del nuevo Gobierno en España",
+     "ssylka": "https://www.20minutos.es/internacional/ue-acuerda-prorrogar-hasta-31-enero-las-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana_7074237_0.html",
+     "vremya": "2026-12-16T12:22Z"
+    }
+   ]
+  },
+  {
+   "tema": "Subida de las pensiones en 2027: tablas con las nuevas cuantías mínimas según el tipo de pensión y la situación familiar",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El País",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-16T06:50Z",
+   "poslednee": "2026-12-16T11:35Z",
+   "ssylki": [
+    "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
+    "https://www.europapress.es/economia/laboral-00346/noticia-subida-pensiones-2027-tablas-nuevas-cuantias-minimas-tipo-pension-situacion-familiar-20261216123532.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
+     "ssylka": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
+     "vremya": "2026-12-16T06:50Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Subida de las pensiones en 2027: tablas con las nuevas cuantías mínimas según el tipo de pensión y la situación familiar",
+     "ssylka": "https://www.europapress.es/economia/laboral-00346/noticia-subida-pensiones-2027-tablas-nuevas-cuantias-minimas-tipo-pension-situacion-familiar-20261216123532.html",
+     "vremya": "2026-12-16T11:35Z"
     }
    ]
   },
@@ -205,6 +239,67 @@
    ]
   },
   {
+   "tema": "Adelante Andalucía llega al Congreso para primar la \"agenda andaluza\" y contener al PP y a Vox - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-16T07:39Z",
+   "poslednee": "2026-12-16T12:29Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVd4WDdJSUdOVWdsVGlLaVZIY2d5WjhkaFRNbzBrVTM1Z1lzdWV4ZlFCUzluRG9MUUVYU0RjY0F1YWtoRDZXTFRzYXluT25mM0hrc19TVWQzak5TTWZVRF9yN29lMTMyak1YNEpfdlRhdmRFWVZJcF9WRTJnTEdhUVdramZOY1R3MGJhUS1R?oc=5",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwVm8yeHRXZzlSWXpSTkNOUUJoUmZpN2g2SXY0MVhTZ2Q5MUh3Z0xxeWdndWdMTUpnZFVHbnVPdXBWZFN1ZnVPZVdfVTJEMVVWdnk2dncwOVdBd29xbzJjSS1XV05RVjA4cC1HNHB0THozeDNZenRQWU1Tc04?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Llega a Bielorrusia el segundo grupo de prisioneros ucranianos para el mayor canje de la guerra - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVd4WDdJSUdOVWdsVGlLaVZIY2d5WjhkaFRNbzBrVTM1Z1lzdWV4ZlFCUzluRG9MUUVYU0RjY0F1YWtoRDZXTFRzYXluT25mM0hrc19TVWQzak5TTWZVRF9yN29lMTMyak1YNEpfdlRhdmRFWVZJcF9WRTJnTEdhUVdramZOY1R3MGJhUS1R?oc=5",
+     "vremya": "2026-12-16T07:39Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Adelante Andalucía llega al Congreso para primar la \"agenda andaluza\" y contener al PP y a Vox - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwVm8yeHRXZzlSWXpSTkNOUUJoUmZpN2g2SXY0MVhTZ2Q5MUh3Z0xxeWdndWdMTUpnZFVHbnVPdXBWZFN1ZnVPZVdfVTJEMVVWdnk2dncwOVdBd29xbzJjSS1XV05RVjA4cC1HNHB0THozeDNZenRQWU1Tc04?oc=5",
+     "vremya": "2026-12-16T12:29Z"
+    }
+   ]
+  },
+  {
+   "tema": "Bruselas flexibiliza las ayudas públicas a vivienda, descarbonización y regiones vulnerables - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-16T10:57Z",
+   "poslednee": "2026-12-16T12:27Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYldlY2tnMmtmS3M4N3VWcXppcGNDTDI5eFFmQXNwekRmVU9NY0ZaZlowbzdRWnR3SHpiLUVldE1RamN6MXNqN0RXdk5VSW1pRk1zZXU1cGRvaXhzV3dXRTNxUEQ1UGxPUFNSbGp4dHNiMnNsZC1VNFNvQWlXUG9OcEZzRUo?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ3ZPMzI4N1h4U2tnYXhlN08xMUQ1S014dHBuUUwxOFJ0V3lqYWFveEx3WmU5eFhiWnpwOVdLTXFoTXZxZTR3dmtNNlg2b09Bel84eFl2eWlfWDlPUm1WYktMOENQb2c3SzFoeVVYazlKNTZOMXpMVTFOTzMwWW5TNzFweTlnZFFOclAwRFpUS2VhOW16ckE?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oZzR4RHBzUm5kck5kaFI5M2NWRnpBc05Dd24tRUd0OVREVUNzRGNiMDhkTUtKN0x3dGstc3YtbEtONThFbElTMUFwNklDZzI4R2RGbnVnTU1tc3RsdHpFQVRYY0tOUDFzUjBwQWZvS2VJeHI2MHc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Vox incluye en la remigración a los extranjeros que \"viven sistemáticamente\" de ayudas públicas - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYldlY2tnMmtmS3M4N3VWcXppcGNDTDI5eFFmQXNwekRmVU9NY0ZaZlowbzdRWnR3SHpiLUVldE1RamN6MXNqN0RXdk5VSW1pRk1zZXU1cGRvaXhzV3dXRTNxUEQ1UGxPUFNSbGp4dHNiMnNsZC1VNFNvQWlXUG9OcEZzRUo?oc=5",
+     "vremya": "2026-12-16T10:57Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Los conciertos y las grandes residencias en España elevaron al 15 % la cifra de extranjeros el último año - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ3ZPMzI4N1h4U2tnYXhlN08xMUQ1S014dHBuUUwxOFJ0V3lqYWFveEx3WmU5eFhiWnpwOVdLTXFoTXZxZTR3dmtNNlg2b09Bel84eFl2eWlfWDlPUm1WYktMOENQb2c3SzFoeVVYazlKNTZOMXpMVTFOTzMwWW5TNzFweTlnZFFOclAwRFpUS2VhOW16ckE?oc=5",
+     "vremya": "2026-12-16T11:42Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Bruselas flexibiliza las ayudas públicas a vivienda, descarbonización y regiones vulnerables - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oZzR4RHBzUm5kck5kaFI5M2NWRnpBc05Dd24tRUd0OVREVUNzRGNiMDhkTUtKN0x3dGstc3YtbEtONThFbElTMUFwNklDZzI4R2RGbnVnTU1tc3RsdHpFQVRYY0tOUDFzUjBwQWZvS2VJeHI2MHc?oc=5",
+     "vremya": "2026-12-16T12:27Z"
+    }
+   ]
+  },
+  {
    "tema": "Los transportistas aplazan la huelga prevista para Navidad y llaman a un paro indefinido desde el 15 de enero",
    "izdaniy": 1,
    "izdaniya": [
@@ -221,33 +316,6 @@
      "zagolovok": "Los transportistas aplazan la huelga prevista para Navidad y llaman a un paro indefinido desde el 15 de enero",
      "ssylka": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
      "vremya": "2026-12-16T12:03Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los conciertos y las grandes residencias en España elevaron al 15 % la cifra de extranjeros el último año - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-16T10:57Z",
-   "poslednee": "2026-12-16T11:42Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYldlY2tnMmtmS3M4N3VWcXppcGNDTDI5eFFmQXNwekRmVU9NY0ZaZlowbzdRWnR3SHpiLUVldE1RamN6MXNqN0RXdk5VSW1pRk1zZXU1cGRvaXhzV3dXRTNxUEQ1UGxPUFNSbGp4dHNiMnNsZC1VNFNvQWlXUG9OcEZzRUo?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ3ZPMzI4N1h4U2tnYXhlN08xMUQ1S014dHBuUUwxOFJ0V3lqYWFveEx3WmU5eFhiWnpwOVdLTXFoTXZxZTR3dmtNNlg2b09Bel84eFl2eWlfWDlPUm1WYktMOENQb2c3SzFoeVVYazlKNTZOMXpMVTFOTzMwWW5TNzFweTlnZFFOclAwRFpUS2VhOW16ckE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Vox incluye en la remigración a los extranjeros que \"viven sistemáticamente\" de ayudas públicas - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYldlY2tnMmtmS3M4N3VWcXppcGNDTDI5eFFmQXNwekRmVU9NY0ZaZlowbzdRWnR3SHpiLUVldE1RamN6MXNqN0RXdk5VSW1pRk1zZXU1cGRvaXhzV3dXRTNxUEQ1UGxPUFNSbGp4dHNiMnNsZC1VNFNvQWlXUG9OcEZzRUo?oc=5",
-     "vremya": "2026-12-16T10:57Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Los conciertos y las grandes residencias en España elevaron al 15 % la cifra de extranjeros el último año - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ3ZPMzI4N1h4U2tnYXhlN08xMUQ1S014dHBuUUwxOFJ0V3lqYWFveEx3WmU5eFhiWnpwOVdLTXFoTXZxZTR3dmtNNlg2b09Bel84eFl2eWlfWDlPUm1WYktMOENQb2c3SzFoeVVYazlKNTZOMXpMVTFOTzMwWW5TNzFweTlnZFFOclAwRFpUS2VhOW16ckE?oc=5",
-     "vremya": "2026-12-16T11:42Z"
     }
    ]
   },
@@ -292,7 +360,7 @@
    ]
   },
   {
-   "tema": "Planas mantiene su candidatura a la dirección general de la FAO a pesar del cambio de Gobierno",
+   "tema": "Planas mantiene su candidatura a la dirección de la FAO a pesar de que llegará un nuevo Gobierno",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -300,12 +368,19 @@
    "pervoe": "2026-12-16T11:09Z",
    "poslednee": "2026-12-16T11:09Z",
    "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/planas-mantiene-candidatura-direccion-general-fao-cambio-gobierno_7074162_0.html",
     "https://www.20minutos.es/lainformacion/economia-y-finanzas/planas-mantiene-candidatura-direccion-general-fao-cambio-gobierno_7074162_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "Planas mantiene su candidatura a la dirección general de la FAO a pesar del cambio de Gobierno",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/planas-mantiene-candidatura-direccion-general-fao-cambio-gobierno_7074162_0.html",
+     "vremya": "2026-12-16T11:09Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Planas mantiene su candidatura a la dirección de la FAO a pesar de que llegará un nuevo Gobierno",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/planas-mantiene-candidatura-direccion-general-fao-cambio-gobierno_7074162_0.html",
      "vremya": "2026-12-16T11:09Z"
     }
@@ -335,6 +410,26 @@
      "zagolovok": "Gestha calcula que 186 millones de la Lotería de Navidad irán para Hacienda",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gestha-calcula-que-186-millones-loteria-navidad-iran-parar-hacienda_7074175_0.html",
      "vremya": "2026-12-16T11:08Z"
+    }
+   ]
+  },
+  {
+   "tema": "Última hora política en España, en directo hoy: sigue la entrega de credenciales en el Congreso - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T11:05Z",
+   "poslednee": "2026-12-16T11:05Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdVdxUnNXM0JqcnpWUkJBX0xhWnFkQlVISm9FNjYzU3N4dVl6ZHJJZnJud1piVGxUbkxhNTY0LU83ZGw3ZkE3ZXM5cFpIencycXhTcDlWV2N3dWJvd19GakZ3cTA1aEl2LUVjTFJGXzRhM3VqSzRfZGo0cWlSOW1nV2NCeEVmZUUwNjRSWG5CeXV3ZUFyNC01OUhyaUV5eG94dkJ2Vg?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Última hora política en España, en directo hoy: sigue la entrega de credenciales en el Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdVdxUnNXM0JqcnpWUkJBX0xhWnFkQlVISm9FNjYzU3N4dVl6ZHJJZnJud1piVGxUbkxhNTY0LU83ZGw3ZkE3ZXM5cFpIencycXhTcDlWV2N3dWJvd19GakZ3cTA1aEl2LUVjTFJGXzRhM3VqSzRfZGo0cWlSOW1nV2NCeEVmZUUwNjRSWG5CeXV3ZUFyNC01OUhyaUV5eG94dkJ2Vg?oc=5",
+     "vremya": "2026-12-16T11:05Z"
     }
    ]
   },
@@ -451,20 +546,13 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-16T06:31Z",
+   "pervoe": "2026-12-16T08:04Z",
    "poslednee": "2026-12-16T08:07Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2U3R2NKVXZ4RFBFczhtMUthMDU4OXZyZnNCcGE5bE0tLXJXX003U3BrblhVeDNrM05FU1Fmb29iVEJOS1VoY0N5amFKdFBOZ3E2dC1tWkVVS2xFSHVEU2hwbm9vRy1XaVBkcHVfdVFoYjNYMHJqcXJfTkJWT3I2cFVhY2NmSlVOLVZKSlU2cllmcklPQ3dVNDBIbnZIVnhmQUZmWg?oc=5",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWU1EZEE3NGNqUlFZWHRRZHBaeGYxcG9iXzY3X3lwUWltdHU5R21VU3NPSndtbWRqLVNSSm83X3FhMFI3ZFpBRmoxMjg2a0IxT1ZaQmJfdEFaNDBFMmNiSHNFYWNIOVoxSnNfek0xUHlzS0VDRkdpRG9Gb011dWlDaVlydzZ3bVU?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb05pYzF3eTFlZnhEY2lEWDZDS1hJTHZtdG5RTnlpR2ZLQ0JCTE4wNWZ4UWgxejVsX1k4SUE4dFdlUkZyX0ZYNU11R0VGN3FWZHdFcUM4TFNfcldjclo4MEQxYllUb0VCNGRCcGRFS0VhNlJFSDVBWEdnSkhhMU5fZWdCNmExdFQ5UGFxdW5ORG1JQU00c2pPb0tKMA?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito L'Eixampla en Poblats Oest: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2U3R2NKVXZ4RFBFczhtMUthMDU4OXZyZnNCcGE5bE0tLXJXX003U3BrblhVeDNrM05FU1Fmb29iVEJOS1VoY0N5amFKdFBOZ3E2dC1tWkVVS2xFSHVEU2hwbm9vRy1XaVBkcHVfdVFoYjNYMHJqcXJfTkJWT3I2cFVhY2NmSlVOLVZKSlU2cllmcklPQ3dVNDBIbnZIVnhmQUZmWg?oc=5",
-     "vremya": "2026-12-16T06:31Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Distrito Usera en Tetuán: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
@@ -540,26 +628,6 @@
    ]
   },
   {
-   "tema": "Llega a Bielorrusia el segundo grupo de prisioneros ucranianos para el mayor canje de la guerra - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-16T07:39Z",
-   "poslednee": "2026-12-16T07:39Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVd4WDdJSUdOVWdsVGlLaVZIY2d5WjhkaFRNbzBrVTM1Z1lzdWV4ZlFCUzluRG9MUUVYU0RjY0F1YWtoRDZXTFRzYXluT25mM0hrc19TVWQzak5TTWZVRF9yN29lMTMyak1YNEpfdlRhdmRFWVZJcF9WRTJnTEdhUVdramZOY1R3MGJhUS1R?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Llega a Bielorrusia el segundo grupo de prisioneros ucranianos para el mayor canje de la guerra - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVd4WDdJSUdOVWdsVGlLaVZIY2d5WjhkaFRNbzBrVTM1Z1lzdWV4ZlFCUzluRG9MUUVYU0RjY0F1YWtoRDZXTFRzYXluT25mM0hrc19TVWQzak5TTWZVRF9yN29lMTMyak1YNEpfdlRhdmRFWVZJcF9WRTJnTEdhUVdramZOY1R3MGJhUS1R?oc=5",
-     "vremya": "2026-12-16T07:39Z"
-    }
-   ]
-  },
-  {
    "tema": "El BOE publica el decreto de subida de las pensiones, que deberá ser convalidado por la Diputación Permanente",
    "izdaniy": 1,
    "izdaniya": [
@@ -576,26 +644,6 @@
      "zagolovok": "El BOE publica el decreto de subida de las pensiones, que deberá ser convalidado por la Diputación Permanente",
      "ssylka": "https://www.europapress.es/economia/laboral-00346/noticia-boe-publica-decreto-subida-pensiones-debera-ser-convalidado-diputacion-permanente-20261216083850.html",
      "vremya": "2026-12-16T07:38Z"
-    }
-   ]
-  },
-  {
-   "tema": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-16T06:50Z",
-   "poslednee": "2026-12-16T06:50Z",
-   "ssylki": [
-    "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
-     "ssylka": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
-     "vremya": "2026-12-16T06:50Z"
     }
    ]
   }
