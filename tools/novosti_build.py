@@ -473,3 +473,6 @@ if __name__ == '__main__':
     try:  # 10.12.2026: единый вид v2 (tools/kg_v2.py)
         import kg_v2; kg_v2.run_all()
     except Exception as e: print('kg_v2:', e)
+    try:  # 16.12.2026: кнопка «заявка юристу» в карточке «Нужна помощь» (tools/help_yurist.py)
+        import help_yurist; help_yurist.run()
+    except Exception as e: print('help_yurist:', e)

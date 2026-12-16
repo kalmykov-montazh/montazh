@@ -522,3 +522,8 @@ html body.kgs aside.lw .lwfree{color:#1E2A3A!important}
 /* кнопки «Перейти» в каталогах и «Купить» в карточках гайдов — золото */
 html body.kgs .it i{background:#D6B15C!important;color:#1E2A3A!important;border-color:#D6B15C!important}
 html body.kgs span[style*="background:#101F3B"]{background:#D6B15C!important;color:#1E2A3A!important}
+/* кнопка «заявка юристу» в карточке «Нужна помощь» (tools/help_yurist.py) */
+html body.kgs .help a.lwgo{display:flex!important;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:48px;margin:6px 0 10px!important;padding:10px 14px!important;border-radius:12px!important;background:#D6B15C!important;color:#1E2A3A!important;font-weight:800!important;text-decoration:none!important;border:0!important;text-align:center}
+html body.kgs .help a.lwgo:hover{background:#C79E45!important}
+html body.kgs .help a.btn.navy{background:#fff!important;color:#1E2A3A!important;border:1px solid #E0D3BB!important;box-shadow:none!important}
+html body.kgs .help a.btn.navy:hover{border-color:#D6B15C!important;background:#FBF3DF!important}

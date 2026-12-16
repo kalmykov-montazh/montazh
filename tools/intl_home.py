@@ -224,6 +224,7 @@ def trip(lang, ru, ib):
     import travel_intl
     travel_intl.main()
     n = travel_intl.count(lang); u = travel_intl.DIR[lang]
+    b = re.sub(r'<a class="v4all" href="[^"]*"', f'<a class="v4all" href="{u}?src=main"', b, count=1)   # 16.12.2026: «Все сервисы» на каталог своего языка
     b = re.sub(r'<a class="allsv".*?</a>', f'<a class="allsv" href="{u}"><span>' + (f'All {n} services' if en else f'Los {n} servicios') + '</span><span class="arr">➜</span></a>', b, count=1, flags=re.S)
     b = re.sub(r'<a class="trip-all".*?</a>', f'<a class="trip-all" href="{u}"><span></span><span><b>' + (f'All {n} travel services →' if en else f'Los {n} servicios de viaje →')
                + '</b><small>' + ('Flights, hotels, trains, ferries, cars, eSIM, tours and insurance on one page' if en else 'Vuelos, hoteles, trenes, ferris, coches, eSIM, tours y seguro en una página') + '</small></span></a>', b, count=1, flags=re.S)

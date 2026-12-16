@@ -739,7 +739,8 @@ def main():
         import yuristy_build; yuristy_build.main()
         import ipoteka_build; ipoteka_build.main()   # 03.12.2026: форма ипотеки на UA/EN/ES
         import naverh; print('наверх:', naverh.add_all())
-        import kg_pages; print('kg-pages.css:', kg_pages.add_all())   # 06.12.2026: внутренние страницы RU/UA на дизайн-системе
+        import kg_pages; print('kg-pages.css:', kg_pages.add_all())
+        import help_yurist; print('кнопка юристов в «Нужна помощь»:', help_yurist.run())   # 16.12.2026   # 06.12.2026: внутренние страницы RU/UA на дизайн-системе
         import ga; print('аналитика:', ga.add_all())   # 26.11.2026: Google Analytics + согласие на cookie (tools/ga.py)
         import partnery; print('партнёрские коды:', partnery.add_all())   # 06.12.2026: Awin + Skimlinks после согласия (tools/partnery.py)
     except Exception as e: print('naverh:', e)

@@ -57,6 +57,10 @@ def build(check=False):
         ('<meta property="og:url" content="https://kalmykovgroup.com/">', '<meta property="og:url" content="https://kalmykovgroup.com/ua">'),
         ('/go/chek"', '/go/chekua"'), ('start=chek_site', 'start=chekua_site'), ('start=oshibki_main', 'start=oshibkiua_main'),  # 13.12.2026 кнопка шпаргалки в бот
         ('chek-list-arenda.pdf', 'chek-list-arenda-ua.pdf'),
+        ('href="/yuristy/"', 'href="/yuristy/ua"'),
+        ("src:'mainforma',lang:'ru'", "src:'mainforma',lang:'ua'"),   # 16.12.2026: юристы видят «Язык клиента: UA»   # 16.12.2026: украинская страница юристов есть — ведём на неё
+        ('href="/yuristy/zayavka/?src=main-katalog"', 'href="/yuristy/zayavka/?src=main-katalog&amp;lang=ua"'),
+        ('href="/yuristy/zayavka/?src=razbor"', 'href="/yuristy/zayavka/?src=razbor&amp;lang=ua"'),
         ('href="/gaidy/oshibki-perehod-s-zashchity-na-vnzh?src=glavnaya"', 'href="/gaidy/oshibki-perehod-s-zashchity-na-vnzh-ua?src=glavnaya"'),  # 13.12.2026 шпаргалка ошибок UA
         ('/gaidy/img/oshibki-thumb.jpg', '/gaidy/img/oshibki-thumb-ua.jpg'),
         ('/gaidy/img/oshibki-sheet.jpg', '/gaidy/img/oshibki-sheet-ua.jpg'), ('/gaidy/img/chek-thumb.jpg', '/gaidy/img/chek-thumb-ua.jpg'),
