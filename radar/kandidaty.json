@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-16T19:05Z",
+ "obnovleno": "2026-12-16T19:25Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 7 подходящих из 35 свежих",
-  "RTVE: 4 подходящих из 55 свежих",
-  "El País: 2 подходящих из 12 свежих",
-  "El Mundo: 1 подходящих из 10 свежих",
-  "20minutos: 2 подходящих из 22 свежих",
+  "EFE: 5 подходящих из 32 свежих",
+  "RTVE: 4 подходящих из 59 свежих",
+  "El País: 1 подходящих из 11 свежих",
+  "El Mundo: 1 подходящих из 9 свежих",
+  "20minutos: 3 подходящих из 23 свежих",
   "Europa Press: 2 подходящих из 2 свежих",
-  "Expansión: 1 подходящих из 1 свежих"
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
@@ -121,42 +121,6 @@
    ]
   },
   {
-   "tema": "Los transportistas cancelan la huelga en Navidad y convocan otra indefinida desde el 15 de enero - RTVE.es",
-   "izdaniy": 3,
-   "izdaniya": [
-    "EFE",
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T13:09Z",
-   "poslednee": "2026-12-16T15:27Z",
-   "ssylki": [
-    "https://www.europapress.es/economia/transportes-00343/noticia-transportistas-cancelan-huelga-23-24-diciembre-convocan-otra-indefinida-15-enero-20261216140931.html",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbENNZUVZTnc2Zmg5c2szTGlDaFdoUHlnNVJzSXoybjBucEpMeXlwX3hBMHZhOGctSG5RU01hbmJ0dEFfYzRPb0xUUzJpcGNDODN6N2tXSi04V3lsVm5yeUxhdDd5ZUhFMXJ5NmdsamlxbnN3YU1HVjMyb3FGcWpJTlVtZ29TY252dkpnM3F6YnVGc3A1UTdaaWczUUpwclRoV3FFaHFRbTRqRG5LazhlR2FHeGo5bTN0b0ZXbm5B?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEQzSEJnWV9iSXQ5TThZdU9HSnBCRDM0T3oxU0JCN1R3R3J5OUg5SjY5R2cxck5Yd2dWVGNmTEZ2UU1JRmc1bWFkdHE3WFZVNHhHM29UcjliNjV2RUdXOGdUakVtbDZWZERQa3B6UEh2cnlaWVhrb3VtQzZlZ1hZRWR6cW1QY01sUFRvZHlOY3RURUVrckkyOGNCRjYwSGZfdXJXaGZUeHdzM1pvRU54ZjdybE9tSDFWMWpz?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Transportistas cancelan la huelga del 23 y 24 de diciembre y convocan otra indefinida desde el 15 de enero",
-     "ssylka": "https://www.europapress.es/economia/transportes-00343/noticia-transportistas-cancelan-huelga-23-24-diciembre-convocan-otra-indefinida-15-enero-20261216140931.html",
-     "vremya": "2026-12-16T13:09Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El transporte de carretera convoca una huelga indefinida a partir del 15 de enero por la jubilación anticipada - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbENNZUVZTnc2Zmg5c2szTGlDaFdoUHlnNVJzSXoybjBucEpMeXlwX3hBMHZhOGctSG5RU01hbmJ0dEFfYzRPb0xUUzJpcGNDODN6N2tXSi04V3lsVm5yeUxhdDd5ZUhFMXJ5NmdsamlxbnN3YU1HVjMyb3FGcWpJTlVtZ29TY252dkpnM3F6YnVGc3A1UTdaaWczUUpwclRoV3FFaHFRbTRqRG5LazhlR2FHeGo5bTN0b0ZXbm5B?oc=5",
-     "vremya": "2026-12-16T13:15Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Los transportistas cancelan la huelga en Navidad y convocan otra indefinida desde el 15 de enero - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEQzSEJnWV9iSXQ5TThZdU9HSnBCRDM0T3oxU0JCN1R3R3J5OUg5SjY5R2cxck5Yd2dWVGNmTEZ2UU1JRmc1bWFkdHE3WFZVNHhHM29UcjliNjV2RUdXOGdUakVtbDZWZERQa3B6UEh2cnlaWVhrb3VtQzZlZ1hZRWR6cW1QY01sUFRvZHlOY3RURUVrckkyOGNCRjYwSGZfdXJXaGZUeHdzM1pvRU54ZjdybE9tSDFWMWpz?oc=5",
-     "vremya": "2026-12-16T15:27Z"
-    }
-   ]
-  },
-  {
    "tema": "Frente Amplio se constituirá como grupo plurinacional en el Congreso con Ada Colau como portavoz",
    "izdaniy": 2,
    "izdaniya": [
@@ -216,6 +180,26 @@
      "zagolovok": "Rovi nombra consejera a la exvicepresidenta del Gobierno Soraya Sáenz de Santamaría",
      "ssylka": "https://www.europapress.es/economia/noticia-rovi-nombra-consejera-exvicepresidenta-gobierno-soraya-saenz-santamaria-20261216185609.html",
      "vremya": "2026-12-16T17:56Z"
+    }
+   ]
+  },
+  {
+   "tema": "Comprobar Bonoloto: resultados de hoy, miércoles 16 de diciembre de 2026",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-16T19:00Z",
+   "poslednee": "2026-12-16T19:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-miercoles-16-diciembre-2026_7074495_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Comprobar Bonoloto: resultados de hoy, miércoles 16 de diciembre de 2026",
+     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-miercoles-16-diciembre-2026_7074495_0.html",
+     "vremya": "2026-12-16T19:00Z"
     }
    ]
   },
@@ -515,6 +499,26 @@
    ]
   },
   {
+   "tema": "Los transportistas cancelan la huelga en Navidad y convocan otra indefinida desde el 15 de enero - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T15:27Z",
+   "poslednee": "2026-12-16T15:27Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEQzSEJnWV9iSXQ5TThZdU9HSnBCRDM0T3oxU0JCN1R3R3J5OUg5SjY5R2cxck5Yd2dWVGNmTEZ2UU1JRmc1bWFkdHE3WFZVNHhHM29UcjliNjV2RUdXOGdUakVtbDZWZERQa3B6UEh2cnlaWVhrb3VtQzZlZ1hZRWR6cW1QY01sUFRvZHlOY3RURUVrckkyOGNCRjYwSGZfdXJXaGZUeHdzM1pvRU54ZjdybE9tSDFWMWpz?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Los transportistas cancelan la huelga en Navidad y convocan otra indefinida desde el 15 de enero - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEQzSEJnWV9iSXQ5TThZdU9HSnBCRDM0T3oxU0JCN1R3R3J5OUg5SjY5R2cxck5Yd2dWVGNmTEZ2UU1JRmc1bWFkdHE3WFZVNHhHM29UcjliNjV2RUdXOGdUakVtbDZWZERQa3B6UEh2cnlaWVhrb3VtQzZlZ1hZRWR6cW1QY01sUFRvZHlOY3RURUVrckkyOGNCRjYwSGZfdXJXaGZUeHdzM1pvRU54ZjdybE9tSDFWMWpz?oc=5",
+     "vremya": "2026-12-16T15:27Z"
+    }
+   ]
+  },
+  {
    "tema": "📈Las pensiones se van a revalorizar en 2027, pero hay muchos mayores haciendo malabares estas navidades para llegar a fin de mes. - RTVE Stories",
    "izdaniy": 1,
    "izdaniya": [
@@ -738,26 +742,6 @@
      "zagolovok": "El primer ensayo del sistema antibalístico euro-ucraniano se realizará a inicios de 2027 - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNDIzMjNXU1FhcW10ZlBiTXZPVGhIMHRrXzJ2NHZ0THFQOHNfUFE1S1lnWU9JdzlFcGdEeWNsVDZTN0FQYjVpcXdfYnhlczNjbnJOM09RMlVBT1BxLVRlT1FWMGJ5WHRteDg3dm5tN2VvTDVEVmlGSmNGcXBySGpxM2taazhBS1l6TDlpSEFDem9hWWhjSzM0ZUk5VFNvdzZ1aHEtQkt3?oc=5",
      "vremya": "2026-12-16T13:27Z"
-    }
-   ]
-  },
-  {
-   "tema": "La compra de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-16T13:10Z",
-   "poslednee": "2026-12-16T13:10Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La compra de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5",
-     "vremya": "2026-12-16T13:10Z"
     }
    ]
   }
