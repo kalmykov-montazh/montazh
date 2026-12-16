@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<title>Биткоин онлайн — Всё о крипте</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;background:#0b0f17;overflow:hidden;font-family:Montserrat,Arial,sans-serif;color:#fff}
+#top{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;background:#111826;border-bottom:2px solid #ffc400}
+#top .t{font-size:30px;font-weight:800}#top .t b{color:#ffc400}
+#top .r{font-size:24px;font-weight:700;display:flex;gap:28px;align-items:center}
+#price{color:#2ee59d}#dot{width:14px;height:14px;border-radius:50%;background:#ff3b3b;display:inline-block;margin-right:8px;animation:b 1.2s infinite}
+@keyframes b{50%{opacity:.2}}
+#grid{position:absolute;top:64px;left:0;width:1640px;height:936px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:6px;padding:6px}
+.cell{position:relative;background:#131a26;border:1px solid #233046}
+.lab{position:absolute;z-index:5;top:8px;right:70px;background:#ffc400;color:#111;font-weight:800;font-size:22px;padding:4px 12px;border-radius:6px}
+.cell .tv{position:absolute;inset:0}
+#side{position:absolute;top:64px;right:0;width:280px;height:936px;background:#111826;border-left:2px solid #233046;padding:18px;display:flex;flex-direction:column;gap:18px}
+#side h3{font-size:22px;color:#ffc400;line-height:1.2}
+#side p{font-size:19px;line-height:1.35;color:#dfe6f0}
+#side img{width:240px;height:240px;background:#fff;padding:8px;border-radius:10px}
+#bot{position:absolute;bottom:0;left:0;width:1920px;height:80px;background:#ffc400;color:#111;overflow:hidden;display:flex;align-items:center}
+#run{white-space:nowrap;font-size:30px;font-weight:800;animation:r 60s linear infinite;padding-left:1920px}
+@keyframes r{to{transform:translateX(-100%)}}
+</style></head><body>
+<div id="top"><div class="t">₿ <b>Биткоин онлайн</b> · BTC/USDT · график в реальном времени</div>
+<div class="r"><span><span id="dot"></span>LIVE</span><span id="price">—</span><span id="clk">—</span></div></div>
+<div id="grid">
+ <div class="cell"><div class="lab">1 минута</div><div class="tv" id="c1"></div></div>
+ <div class="cell"><div class="lab">15 минут</div><div class="tv" id="c2"></div></div>
+ <div class="cell"><div class="lab">1 час</div><div class="tv" id="c3"></div></div>
+ <div class="cell"><div class="lab">1 день · средняя 50</div><div class="tv" id="c4"></div></div>
+</div>
+<div id="side">
+ <h3>Учим трейдинг с нуля</h3>
+ <p>Свечи, уровни, стоп-лосс, таймфреймы. Уроки на канале «Всё о крипте», плейлист «Технический анализ с нуля»</p>
+ <h3>Как читать этот экран</h3>
+ <p>День — куда идёт рынок. 1 час — уровни. 15 и 1 минута — где цена прямо сейчас</p>
+ <h3>Telegram «Всё о крипте»</h3>
+ <img src="qr.png" alt="QR">
+ <p style="font-size:16px;color:#9fb0c6">Не финансовый совет. Только данные и обучение</p>
+</div>
+<div id="bot"><div id="run">📚 Учимся читать график биткоина с нуля — уроки на канале «Всё о крипте» &nbsp;•&nbsp; Верхний правый график — дневной: он задаёт направление &nbsp;•&nbsp; Ссылки на биржи и Telegram — в описании эфира &nbsp;•&nbsp; Это не инвестиционная рекомендация, решения на своих деньгах вы принимаете сами &nbsp;•&nbsp;</div></div>
+<script src="https://s3.tradingview.com/tv.js"></script>
+<script>
+const cfg=[['c1','1'],['c2','15'],['c3','60'],['c4','D']];
+for(const [id,iv] of cfg){
+ const o={autosize:true,symbol:'BYBIT:BTCUSDT',interval:iv,timezone:'Europe/Madrid',theme:'dark',style:'1',locale:'ru',
+  hide_top_toolbar:true,hide_side_toolbar:true,hide_legend:false,allow_symbol_change:false,save_image:false,container_id:id,
+  backgroundColor:'#131a26',gridColor:'rgba(255,255,255,0.04)'};
+ if(iv==='D'){o.studies=['MASimple@tv-basicstudies'];o.studies_overrides={'moving average.length':50,'moving average.plot.color':'#ffc400','moving average.plot.linewidth':3};}
+ new TradingView.widget(o);
+}
+function clk(){document.getElementById('clk').textContent=new Date().toLocaleTimeString('ru-RU',{timeZone:'Europe/Madrid',hour:'2-digit',minute:'2-digit'})+' Мадрид'}
+clk();setInterval(clk,10000);
+async function px(){try{const r=await fetch('https://api.bybit.com/v5/market/tickers?category=spot&symbol=BTCUSDT');const j=await r.json();const p=+j.result.list[0].lastPrice;document.getElementById('price').textContent='$'+p.toLocaleString('ru-RU',{maximumFractionDigits:0})}catch(e){}}
+px();setInterval(px,5000);
+// раз в 6 часов перезагрузить страницу, чтобы графики не залипали
+setTimeout(()=>location.reload(),6*3600*1000);
+</script>
+</body></html>
