@@ -21,9 +21,9 @@
 2026-12-13 | https://kalmykovgroup.com/en/guides/2026-12-01-barcelona-airport-security-strike-3-december-7-january | 
 2026-12-13 | https://kalmykovgroup.com/es/guias/2026-12-01-huelga-seguridad-aeropuerto-barcelona-el-prat-navidad | 
 2026-12-13 | https://kalmykovgroup.com/en/guides/three-kings-day-gifts-spain | 
-2026-12-13 | https://kalmykovgroup.com/gaidy/vnzh-posle-vremennoy-zashchity-ua | 
-2026-12-13 | https://kalmykovgroup.com/gaidy/vnzh-posle-vremennoy-zashchity | 
-2026-12-13 | https://kalmykovgroup.com/polezno/kursy-ispanskogo-v-valensii-kak-vybrat-shkolu | 
+2026-12-13 | https://kalmykovgroup.com/gaidy/vnzh-posle-vremennoy-zashchity-ua | 16.12
+2026-12-13 | https://kalmykovgroup.com/gaidy/vnzh-posle-vremennoy-zashchity | 16.12
+2026-12-13 | https://kalmykovgroup.com/polezno/kursy-ispanskogo-v-valensii-kak-vybrat-shkolu | 16.12 уже в индексе
 2026-12-13 | https://kalmykovgroup.com/polezno/ua/kursy-ispanskogo-v-valensii-kak-vybrat-shkolu | 
 2026-12-13 | https://kalmykovgroup.com/en/guides/spanish-courses-valencia-how-to-choose-a-school | 
 2026-12-13 | https://kalmykovgroup.com/es/guias/cursos-de-espanol-en-valencia-como-elegir-escuela | 
@@ -33,16 +33,16 @@
 2026-12-14 | https://obmen-gagarina.site/korysne/poyizdka-do-budapeshta-z-kharkova | 
 2026-12-14 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-budapeshta-z-kharkova | 
 2026-12-14 | https://kalmykovgroup.com/en/guides/temporary-protection-spain-ukrainians-where-to-apply | 
-2026-12-14 | https://kalmykovgroup.com/es/guias/proteccion-temporal-ucranianos-espana-donde-solicitar | 
-2026-12-15 | https://kalmykovgroup.com/polezno/kak-iskat-kvartiru-v-arendu-v-ispanii | 
-2026-12-15 | https://kalmykovgroup.com/polezno/ua/kak-iskat-kvartiru-v-arendu-v-ispanii | 
+2026-12-14 | https://kalmykovgroup.com/es/guias/proteccion-temporal-ucranianos-espana-donde-solicitar | 16.12 уже в индексе
+2026-12-15 | https://kalmykovgroup.com/polezno/kak-iskat-kvartiru-v-arendu-v-ispanii | 16.12
+2026-12-15 | https://kalmykovgroup.com/polezno/ua/kak-iskat-kvartiru-v-arendu-v-ispanii | 16.12 уже в индексе
 2026-12-15 | https://kalmykovgroup.com/en/guides/apartment-hunting-in-spain-how-to-compare-flats | 
-2026-12-15 | https://kalmykovgroup.com/es/guias/buscar-piso-de-alquiler-en-espana-como-comparar | 
+2026-12-15 | https://kalmykovgroup.com/es/guias/buscar-piso-de-alquiler-en-espana-como-comparar | 16.12 уже в индексе
 2026-12-15 | https://kalmykovgroup.com/polezno/ua/arenda-avto-v-aeroportu-valensii | 
-2026-12-15 | https://kalmykovgroup.com/en/guides/car-rental-valencia-airport | 
+2026-12-15 | https://kalmykovgroup.com/en/guides/car-rental-valencia-airport | 16.12 уже в индексе
 2026-12-15 | https://kalmykovgroup.com/es/guias/alquiler-coche-aeropuerto-valencia | 
 2026-12-16 | https://obmen-gagarina.site/korysne/poyizdka-do-vidnya-z-kharkova | 
 2026-12-16 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-vidnya-z-kharkova | 
 2026-12-16 | https://kalmykovgroup.com/polezno/ua/strahovka-pri-arende-avto-v-ispanii | 
-2026-12-16 | https://kalmykovgroup.com/en/guides/car-rental-insurance-spain-excess-deposit-full-coverage | 
-2026-12-16 | https://kalmykovgroup.com/es/guias/seguro-alquiler-coche-espana-franquicia-fianza | 
+2026-12-16 | https://kalmykovgroup.com/en/guides/car-rental-insurance-spain-excess-deposit-full-coverage | 16.12 уже в индексе
+2026-12-16 | https://kalmykovgroup.com/es/guias/seguro-alquiler-coche-espana-franquicia-fianza | 16.12
