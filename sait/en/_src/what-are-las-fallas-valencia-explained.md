@@ -1,6 +1,7 @@
-title: What is Las Fallas? Valencia's fire festival explained (2027 guide): fallas, ninots, mascletà and the Cremà
-description: Las Fallas in plain English: what a falla and a ninot are, what they cost, why they are burned on 19 March, the mascletà, the flower offering and the 2027 dates
+title: Las Fallas 2027 dates: 28 Feb–19 March, Cremà on Friday 19 March. What Fallas is, explained
+description: Las Fallas 2027 in Valencia: all the key dates (Crida 28 Feb, mascletà 1–19 March, plantà 15–16, Cremà 19 March), what a falla and ninot are and why they burn
 date: 2026-12-03
+updated: 2026-12-16
 tema: Travel
 kind: guide
 cta: hotels, flights, transfer, esim, storage, tours
@@ -12,6 +13,20 @@ Las Fallas is Valencia's biggest festival: three weeks of gunpowder, brass bands
 This guide explains how it all works: what a falla and a ninot are, who builds them and what they cost, why everything burns, what happens on each of the big days, what you can see for free and how to plan a trip. There is a FAQ at the end.
 
 > In short: the mascletà happens every day from 1 to 19 March at 2 pm in Plaza del Ayuntamiento. The fallas go up on the night of 15–16 March, the flower offering is on 17 and 18 March, and the Cremà runs from 8 pm to late night on 19 March. Almost everything is free; only grandstands, balconies and the ninot exhibition cost money
+
+## Las Fallas 2027 dates at a glance
+
+The Junta Central Fallera approved the 2027 programme on 9 December 2026. These are the dates to plan around:
+
+| Event | Date in 2027 |
+|---|---|
+| Crida, opening night | Sunday 28 February |
+| Mascletà, 2 pm in Plaza del Ayuntamiento | every day, 1–19 March |
+| Plantà, the fallas go up | 15–16 March |
+| Flower offering (Ofrenda) | 17 and 18 March |
+| Cremà, the fallas burn | Friday 19 March |
+
+19 March is a public holiday in the Valencian Community, so expect the city to be at its busiest from 15 to 19 March
 
 ## What is a falla?
 
@@ -153,6 +168,10 @@ During the Cremà, don't go closer than firefighters and police allow. The barri
 ### When is Las Fallas in 2027?
 
 The festival runs through March up to the 19th. The mascletà is every day from 1 to 19 March, the opening Crida is on 28 February, the main days are 15–19 March and the Cremà is on Friday 19 March 2027.
+
+### What day do they burn the fallas in 2027?
+
+The burning, the Cremà, is on Friday 19 March 2027. The children's fallas go first in the evening, and the big ones burn later that night, with the falla in Plaza del Ayuntamiento last
 
 ### Do you have to pay to see Las Fallas?
 

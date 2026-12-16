@@ -1,6 +1,7 @@
-title: Qué son las Fallas de Valencia: guía 2027 para entender la fiesta — fallas, ninots, mascletà y Cremà
-description: Las Fallas explicadas: qué es una falla y un ninot, cuánto cuestan, por qué se queman el 19 de marzo, la mascletà, la Ofrenda, la Nit del Foc y las fechas de 2027
+title: Fallas 2027: fechas, del 28 de febrero a la Cremà del 19 de marzo. Qué son y cómo vivirlas
+description: Fechas de las Fallas 2027 en Valencia (Crida 28 de febrero, mascletà del 1 al 19 de marzo, plantà 15 y 16, Cremà el 19), qué es una falla y por qué se quema
 date: 2026-12-03
+updated: 2026-12-16
 tema: Viajes
 kind: guide
 cta: hotels, flights, transfer, esim, storage, tours
@@ -12,6 +13,20 @@ Las Fallas son la gran fiesta de Valencia: tres semanas de pólvora, bandas de m
 En esta guía tienes cómo funciona todo: qué es una falla y un ninot, quién los hace y cuánto cuestan, por qué se queman, qué pasa cada día grande, qué puedes ver gratis y cómo organizar el viaje. Al final, preguntas frecuentes.
 
 > En resumen: mascletà todos los días del 1 al 19 de marzo a las 14:00 en la Plaza del Ayuntamiento. Las fallas se plantan la noche del 15 al 16 de marzo, la Ofrenda es el 17 y el 18, y la Cremà va desde las 20:00 hasta bien entrada la noche del 19. Casi todo es gratis; solo se pagan gradas, balcones y la Exposición del Ninot
+
+## Fechas de las Fallas 2027 de un vistazo
+
+La Junta Central Fallera aprobó el programa de 2027 el 9 de diciembre de 2026. Estas son las fechas para organizarte:
+
+| Acto | Fecha en 2027 |
+|---|---|
+| Crida, el arranque | domingo 28 de febrero |
+| Mascletà, a las 14:00 en la Plaza del Ayuntamiento | todos los días, del 1 al 19 de marzo |
+| Plantà, se levantan las fallas | 15 y 16 de marzo |
+| Ofrenda de flores | 17 y 18 de marzo |
+| Cremà, se queman las fallas | viernes 19 de marzo |
+
+El 19 de marzo es festivo en la Comunitat Valenciana, así que del 15 al 19 la ciudad está a tope
 
 ## Qué es una falla
 
@@ -153,6 +168,10 @@ Durante la Cremà no te acerques más de lo que permitan bomberos y policía. La
 ### ¿Cuándo son las Fallas 2027?
 
 La fiesta dura todo marzo hasta el día 19. Mascletà todos los días del 1 al 19 de marzo, la Crida el 28 de febrero, los días grandes del 15 al 19 de marzo y la Cremà el viernes 19 de marzo de 2027.
+
+### ¿Qué día se queman las fallas en 2027?
+
+La Cremà es el viernes 19 de marzo de 2027. Primero arden las fallas infantiles por la tarde, después las grandes durante la noche, y la última es la de la Plaza del Ayuntamiento
 
 ### ¿Hay que pagar para ver las Fallas?
 

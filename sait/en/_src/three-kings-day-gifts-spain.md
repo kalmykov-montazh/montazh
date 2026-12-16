@@ -1,6 +1,7 @@
-title: Three Kings Day gifts in Spain 2027: traditions, ideas by budget and returns
-description: Christmas and Three Kings Day gifts in Spain: when kids open them, what people spend, ideas by budget, perfume, home appliances, trips, delivery deadlines and return rules
+title: Three Kings Day in Spain, 6 January 2027: what kids get and gift ideas from €20
+description: How Spanish families do Día de Reyes on 6 January, what people spend on the Kings, gift ideas under €20, €30 and €50, last order dates and returns
 date: 2026-12-07
+updated: 2026-12-16
 tema: Living
 kind: guide
 cta: flights, hotels, esim

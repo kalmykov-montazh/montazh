@@ -554,6 +554,37 @@ def promo_top(lang, a):  # 11.12.2026: первая карточка гайда 
     if not m: return ''
     return m.group(0).replace('margin:14px 0', 'margin:4px 0 18px').replace('background:#fff;border:1px solid #E3E8EF', 'background:#FFF8DB;border:1px solid #E8D29A', 1)
 
+# 16.12.2026 (решение Евгения, Google): новости EN/ES стоят в топе Google — с каждой новости ссылки на вечные гайды,
+# чтобы их сила переходила на eSIM, компенсации, аэропорты и Фальяс
+PIN = {
+ 'en': ('Before you travel', [
+   ('best-esim-for-spain', 'Best eSIM for Spain: mobile data from the minute you land'),
+   ('flight-delay-compensation-spain', 'Flight delayed or cancelled: how to claim up to €600'),
+   ('what-are-las-fallas-valencia-explained', 'Las Fallas 2027 in Valencia: dates and what happens each day')],
+   {'barcelona': ('barcelona-airport-to-city-centre', 'Barcelona airport to the city centre'),
+    'valencia': ('valencia-airport-to-city-centre', 'Valencia airport to the city centre'),
+    'alicante|benidorm': ('alicante-airport-to-benidorm', 'Alicante airport to Benidorm')}),
+ 'es': ('Antes de viajar', [
+   ('que-esim-comprar-para-espana', 'Qué eSIM comprar para España: datos desde que aterrizas'),
+   ('vuelo-retrasado-indemnizacion-600-euros', 'Vuelo retrasado o cancelado: cómo reclamar hasta 600 €'),
+   ('que-son-las-fallas-de-valencia', 'Las Fallas 2027 en Valencia: fechas y qué pasa cada día')],
+   {'barcelona': ('aeropuerto-de-barcelona-al-centro', 'Del aeropuerto de Barcelona al centro'),
+    'madrid|barajas': ('aeropuerto-de-madrid-al-centro', 'Del aeropuerto de Madrid al centro'),
+    'valencia': ('aeropuerto-de-valencia-al-centro', 'Del aeropuerto de Valencia al centro')}),
+}
+def pin_box(lang, a):
+    if a.get('kind') != 'news' or lang not in PIN: return ''
+    h, base, air = PIN[lang]
+    links = []
+    key = a['slug'] + ' ' + a.get('title', '').lower()
+    for pat, (slug, txt) in air.items():
+        if re.search(pat, key) and (SITE / lang / '_src' / (slug + '.md')).exists():
+            links.append((slug, txt)); break
+    links += [x for x in base if (SITE / lang / '_src' / (x[0] + '.md')).exists()]
+    if not links: return ''
+    li = ''.join(f'<li><a href="{art_url(lang, s)}"><b>{esc(t)}</b></a></li>' for s, t in links)
+    return f'<section class="art"><h2 style="margin-top:0">{h}</h2><ul class="alist">{li}</ul></section>'
+
 def article_page(lang, a, items):
     u = UI[lang]
     canon = art_url(lang, a['slug'])
@@ -574,6 +605,7 @@ def article_page(lang, a, items):
             f'<div class="topbar"><a href="/{lang}/{u["art"]}/" >{u["back"]}</a>{langsw(lang, alts)}</div>'
             f'<article class="art"><p class="meta"><span class="kind">{kind}</span>{u["updated"]}: {a.get("updated", a["date"])}</p>'
             f'<h1>{esc(a["title"])}</h1>{after_first_p(render(a["body"]), promo_top(lang, a))}{promo_box(lang, a)}{book_box(lang, a.get("cta", ""), a.get("slug", ""))}<p class="adn">{u["ad"]}</p></article>'
+            + pin_box(lang, a)
             + (f'<section class="art"><h2 style="margin-top:0">{u["read_also"]}</h2><ul class="alist">{more_html}</ul></section>' if more else '')
             + foot(lang) + '</div></body></html>\n')
 
