@@ -14,7 +14,58 @@ export function isHuman(request) {
   if (ua.length < 20 || BOT_UA.test(ua)) return false;
   const purpose = (request.headers.get('purpose') || request.headers.get('sec-purpose') || '').toLowerCase();
   if (purpose.includes('prefetch') || purpose.includes('prerender')) return false; // браузер подгружает заранее, человек не нажимал
+  // 16.12.2026: скрипты с поддельной подписью браузера не шлют Sec-Fetch-Mode, настоящие браузеры шлют всегда
+  if (!request.headers.get('sec-fetch-mode')) return false;
   return true;
+}
+
+// 16.12.2026 (вариант 1): робот, который идёт подряд по всем ссылкам сайта.
+// Если один адрес за 10 минут открыл больше 5 разных ссылок — это не человек: дальше не считаем,
+// адрес запоминаем как робота на 1 час. Память — в обработчике и в кэше Cloudflare, KV не трогаем.
+const BURST_WIN = 10 * 60e3;
+const BURST_MAX = 5;
+const BURST_BAN = 60 * 60e3;
+const burstTags = new Map();   // ip|окно -> Set(tag)
+const burstBots = new Map();   // ip -> до какого времени робот
+export async function tooFast(request, tag) {
+  const ip = clientIp(request);
+  if (!ip) return false;
+  const now = Date.now();
+  if (burstTags.size > 5000) burstTags.clear();
+  if (burstBots.size > 5000) burstBots.clear();
+  if ((burstBots.get(ip) || 0) > now) return true;
+
+  let cache = null;
+  try { cache = caches.default; } catch (e) { cache = null; }
+  const botKey = 'https://kalmykovgroup.com/__burst/' + encodeURIComponent(ip);
+  if (cache) {
+    try { if (await cache.match(new Request(botKey))) { burstBots.set(ip, now + BURST_BAN); return true; } } catch (e) { /* молча дальше */ }
+  }
+
+  const win = Math.floor(now / BURST_WIN);
+  const id = ip + '|' + win;
+  const tags = burstTags.get(id) || new Set();
+  const nKey = 'https://kalmykovgroup.com/__burstn/' + encodeURIComponent(id);
+  if (cache) {
+    try {
+      const r = await cache.match(new Request(nKey));
+      if (r) for (const t of JSON.parse(await r.text())) tags.add(t);
+    } catch (e) { /* молча дальше */ }
+  }
+  tags.add(tag);
+  burstTags.set(id, tags);
+
+  if (tags.size > BURST_MAX) {
+    burstBots.set(ip, now + BURST_BAN);
+    if (cache) {
+      try { await cache.put(new Request(botKey), new Response('1', { headers: { 'Cache-Control': 'max-age=3600' } })); } catch (e) { /* молча дальше */ }
+    }
+    return true;
+  }
+  if (cache) {
+    try { await cache.put(new Request(nKey), new Response(JSON.stringify([...tags]), { headers: { 'Cache-Control': 'max-age=1200' } })); } catch (e) { /* молча дальше */ }
+  }
+  return false;
 }
 
 function clientIp(request) {
@@ -45,6 +96,7 @@ async function firstTime(request, tag) {
 // Прибавить 1 к счётчикам keys (например ['go:oteli', 'go:oteli:nov']), только для живого человека и один раз за 30 минут
 export async function bump(env, request, keys, ttl) {
   if (!env.BOT_KV || !keys.length || !isHuman(request)) return;
+  if (await tooFast(request, keys[0])) return;
   if (!(await firstTime(request, keys[0]))) return;
   for (const k of keys) {
     try {
