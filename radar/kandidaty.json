@@ -1,78 +1,18 @@
 {
- "obnovleno": "2026-12-16T17:23Z",
+ "obnovleno": "2026-12-16T17:44Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 21 свежих",
-  "RTVE: 4 подходящих из 94 свежих",
+  "EFE: 6 подходящих из 30 свежих",
+  "RTVE: 4 подходящих из 99 свежих",
   "El País: 1 подходящих из 16 свежих",
-  "El Mundo: 0 подходящих из 12 свежих",
-  "20minutos: 1 подходящих из 22 свежих",
-  "Europa Press: 3 подходящих из 3 свежих",
-  "Expansión: 1 подходящих из 2 свежих"
+  "El Mundo: 0 подходящих из 11 свежих",
+  "20minutos: 2 подходящих из 27 свежих",
+  "Europa Press: 1 подходящих из 1 свежих",
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "Mañana arranca la negociación de PP y Vox con el Gobierno para el traspaso de poderes",
-   "izdaniy": 6,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "El Mundo",
-    "Europa Press",
-    "Expansión",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T12:58Z",
-   "poslednee": "2026-12-16T17:09Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
-    "https://www.elmundo.es/espana/2026/12/16/6b228694e85ece57738b45b7.html",
-    "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX01ybWsxWDd5R3VqZ1pDbkdNTC10UWRoME9iaVA0VzhNSW92dXpOTEpoczNyTVlIenJCTm4wckVwdnZjOW1QdHJnWnMzNG1BYjFiUUNBRXdDSXBWOGdHRFlVVGVJZklGSk1aVkU0V29yejhKdmlIQWFIOXZ4R1Y3dEZfWW1iSTlPOTRvdw?oc=5",
-    "https://www.20minutos.es/nacional/quien-es-montserrat-lluis-vox-traspaso-poderes-gobierno_7050502_0.html",
-    "https://www.expansion.com/economia/2026/12/16/manana-arranca-negociacion-pp-vox-gobierno-traspaso-poderes.html"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno en funciones y el PP se reúnen este jueves en Moncloa para \"avanzar\" en el traspaso de poderes - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
-     "vremya": "2026-12-16T12:58Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El PP suma a Bravo, Nadal y Castro al equipo negociador del traspaso de poderes y pide al Gobierno ir más rápido",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b228694e85ece57738b45b7.html",
-     "vremya": "2026-12-16T13:05Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Vox confirma su asistencia a la reunión de los equipos negociadores del PP y el Gobierno para avanzar en el traspaso",
-     "ssylka": "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
-     "vremya": "2026-12-16T15:38Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Montserrat Lluis representará a Vox en la reunión entre el Gobierno y el PP de este jueves - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX01ybWsxWDd5R3VqZ1pDbkdNTC10UWRoME9iaVA0VzhNSW92dXpOTEpoczNyTVlIenJCTm4wckVwdnZjOW1QdHJnWnMzNG1BYjFiUUNBRXdDSXBWOGdHRFlVVGVJZklGSk1aVkU0V29yejhKdmlIQWFIOXZ4R1Y3dEZfWW1iSTlPOTRvdw?oc=5",
-     "vremya": "2026-12-16T16:02Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Quién es Montserrat Lluis, la elegida por Vox para participar en el traspaso de poderes con el Gobierno",
-     "ssylka": "https://www.20minutos.es/nacional/quien-es-montserrat-lluis-vox-traspaso-poderes-gobierno_7050502_0.html",
-     "vremya": "2026-12-16T16:23Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "Mañana arranca la negociación de PP y Vox con el Gobierno para el traspaso de poderes",
-     "ssylka": "https://www.expansion.com/economia/2026/12/16/manana-arranca-negociacion-pp-vox-gobierno-traspaso-poderes.html",
-     "vremya": "2026-12-16T17:09Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los transportistas cancelan la huelga en Navidad y convocan otra indefinida desde el 15 de enero - RTVE.es",
+   "tema": "Colau afirma que Frente Amplio no dará ni un minuto de tregua al «Gobierno de la Kitchen» - EFE - Agencia de noticias",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -83,7 +23,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-16T12:03Z",
-   "poslednee": "2026-12-16T15:27Z",
+   "poslednee": "2026-12-16T17:40Z",
    "ssylki": [
     "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
     "https://www.20minutos.es/nacional/desconvocada-huelga-camioneros-navidad-pero-15-enero-empezara-un-paro-indefinido-por-jubilacion-anticipada_7074215_0.html",
@@ -91,7 +31,8 @@
     "https://www.elmundo.es/economia/2026/12/16/6b2282a0e85ece78578b45c4.html",
     "https://www.europapress.es/economia/transportes-00343/noticia-transportistas-cancelan-huelga-23-24-diciembre-convocan-otra-indefinida-15-enero-20261216140931.html",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbENNZUVZTnc2Zmg5c2szTGlDaFdoUHlnNVJzSXoybjBucEpMeXlwX3hBMHZhOGctSG5RU01hbmJ0dEFfYzRPb0xUUzJpcGNDODN6N2tXSi04V3lsVm5yeUxhdDd5ZUhFMXJ5NmdsamlxbnN3YU1HVjMyb3FGcWpJTlVtZ29TY252dkpnM3F6YnVGc3A1UTdaaWczUUpwclRoV3FFaHFRbTRqRG5LazhlR2FHeGo5bTN0b0ZXbm5B?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEQzSEJnWV9iSXQ5TThZdU9HSnBCRDM0T3oxU0JCN1R3R3J5OUg5SjY5R2cxck5Yd2dWVGNmTEZ2UU1JRmc1bWFkdHE3WFZVNHhHM29UcjliNjV2RUdXOGdUakVtbDZWZERQa3B6UEh2cnlaWVhrb3VtQzZlZ1hZRWR6cW1QY01sUFRvZHlOY3RURUVrckkyOGNCRjYwSGZfdXJXaGZUeHdzM1pvRU54ZjdybE9tSDFWMWpz?oc=5"
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEQzSEJnWV9iSXQ5TThZdU9HSnBCRDM0T3oxU0JCN1R3R3J5OUg5SjY5R2cxck5Yd2dWVGNmTEZ2UU1JRmc1bWFkdHE3WFZVNHhHM29UcjliNjV2RUdXOGdUakVtbDZWZERQa3B6UEh2cnlaWVhrb3VtQzZlZ1hZRWR6cW1QY01sUFRvZHlOY3RURUVrckkyOGNCRjYwSGZfdXJXaGZUeHdzM1pvRU54ZjdybE9tSDFWMWpz?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmNjaGVMZnY5VWVoVnJUX3o0NGxiUHBUZnNPZ0p5OUN6OHVleHVZTnUzZkZrblZpUzR0Um0wOWlqVHZBdkVVQWNiQzNGMmZQenR5V0ttMWpBMGtGbkxXX1RESE1EZUJaUTVvb0tTLV91NmFkYTVJYzdtanFDNmE1VVJJMG8?oc=5"
    ],
    "zametki": [
     {
@@ -135,6 +76,79 @@
      "zagolovok": "Los transportistas cancelan la huelga en Navidad y convocan otra indefinida desde el 15 de enero - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEQzSEJnWV9iSXQ5TThZdU9HSnBCRDM0T3oxU0JCN1R3R3J5OUg5SjY5R2cxck5Yd2dWVGNmTEZ2UU1JRmc1bWFkdHE3WFZVNHhHM29UcjliNjV2RUdXOGdUakVtbDZWZERQa3B6UEh2cnlaWVhrb3VtQzZlZ1hZRWR6cW1QY01sUFRvZHlOY3RURUVrckkyOGNCRjYwSGZfdXJXaGZUeHdzM1pvRU54ZjdybE9tSDFWMWpz?oc=5",
      "vremya": "2026-12-16T15:27Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Colau afirma que Frente Amplio no dará ni un minuto de tregua al «Gobierno de la Kitchen» - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmNjaGVMZnY5VWVoVnJUX3o0NGxiUHBUZnNPZ0p5OUN6OHVleHVZTnUzZkZrblZpUzR0Um0wOWlqVHZBdkVVQWNiQzNGMmZQenR5V0ttMWpBMGtGbkxXX1RESE1EZUJaUTVvb0tTLV91NmFkYTVJYzdtanFDNmE1VVJJMG8?oc=5",
+     "vremya": "2026-12-16T17:40Z"
+    }
+   ]
+  },
+  {
+   "tema": "Mañana arranca la negociación de PP y Vox con el Gobierno para el traspaso de poderes",
+   "izdaniy": 6,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El Mundo",
+    "Europa Press",
+    "Expansión",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T12:58Z",
+   "poslednee": "2026-12-16T17:09Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
+    "https://www.elmundo.es/espana/2026/12/16/6b228694e85ece57738b45b7.html",
+    "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX01ybWsxWDd5R3VqZ1pDbkdNTC10UWRoME9iaVA0VzhNSW92dXpOTEpoczNyTVlIenJCTm4wckVwdnZjOW1QdHJnWnMzNG1BYjFiUUNBRXdDSXBWOGdHRFlVVGVJZklGSk1aVkU0V29yejhKdmlIQWFIOXZ4R1Y3dEZfWW1iSTlPOTRvdw?oc=5",
+    "https://www.20minutos.es/nacional/quien-es-montserrat-lluis-vox-traspaso-poderes-gobierno_7050502_0.html",
+    "https://www.expansion.com/economia/2026/12/16/manana-arranca-negociacion-pp-vox-gobierno-traspaso-poderes.html"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno en funciones y el PP se reúnen este jueves en Moncloa para \"avanzar\" en el traspaso de poderes - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
+     "vremya": "2026-12-16T12:58Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El PP suma a Bravo, Nadal y Castro al equipo negociador del traspaso de poderes y pide al Gobierno ir más rápido",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b228694e85ece57738b45b7.html",
+     "vremya": "2026-12-16T13:05Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Vox confirma su asistencia a la reunión de los equipos negociadores del PP y el Gobierno para avanzar en el traspaso",
+     "ssylka": "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
+     "vremya": "2026-12-16T15:38Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno en funciones, PP y Vox se reúnen este jueves en Moncloa para \"avanzar\" en el traspaso de poderes - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
+     "vremya": "2026-12-16T15:46Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Montserrat Lluis representará a Vox en la reunión entre el Gobierno y el PP de este jueves - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX01ybWsxWDd5R3VqZ1pDbkdNTC10UWRoME9iaVA0VzhNSW92dXpOTEpoczNyTVlIenJCTm4wckVwdnZjOW1QdHJnWnMzNG1BYjFiUUNBRXdDSXBWOGdHRFlVVGVJZklGSk1aVkU0V29yejhKdmlIQWFIOXZ4R1Y3dEZfWW1iSTlPOTRvdw?oc=5",
+     "vremya": "2026-12-16T16:02Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Quién es Montserrat Lluis, la elegida por Vox para participar en el traspaso de poderes con el Gobierno",
+     "ssylka": "https://www.20minutos.es/nacional/quien-es-montserrat-lluis-vox-traspaso-poderes-gobierno_7050502_0.html",
+     "vremya": "2026-12-16T16:23Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "Mañana arranca la negociación de PP y Vox con el Gobierno para el traspaso de poderes",
+     "ssylka": "https://www.expansion.com/economia/2026/12/16/manana-arranca-negociacion-pp-vox-gobierno-traspaso-poderes.html",
+     "vremya": "2026-12-16T17:09Z"
     }
    ]
   },
@@ -175,88 +189,19 @@
    ]
   },
   {
-   "tema": "Jensen Huang admitió en el Congreso de EE.UU. haber mantenido relaciones sexuales con varias mujeres extranjeras - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "EFE"
-   ],
-   "pervoe": "2026-12-16T11:27Z",
-   "poslednee": "2026-12-16T16:11Z",
-   "ssylki": [
-    "https://www.20minutos.es/gente/jensen-huang-ceo-nvidia-admite-ante-congreso-mas-relaciones-con-mujeres-extranjeras_7074155_0.html",
-    "https://www.20minutos.es/gente/jensen-huang-ceo-nvidia-admite-ante-congreso-mas-relaciones-con-mujeres-extranjeras_7074155_0.html",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkVXenYxWXVVLTlMcVN4UllXYmFEeDg0Q3JDakZNVTlObzJOOWViSVp5ZExvWmVhV19xS0pjTE1rRVJKZ1YwM0ZrRVJSdzBxSDByeTlqdTdCRWg3T2FZaVpLRE1KUC04dUFyZXV6aGNtdlVaRDF4Qlk5SEZMTThHeVV0aENOOXp0amJZNWg4dU5QV3Vac3lZZW1tZVZPWlJtQjVZZEpsaXRDVlE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Jensen Huang, CEO de Nvidia, admite ante el Congreso más relaciones con mujeres extranjeras",
-     "ssylka": "https://www.20minutos.es/gente/jensen-huang-ceo-nvidia-admite-ante-congreso-mas-relaciones-con-mujeres-extranjeras_7074155_0.html",
-     "vremya": "2026-12-16T11:27Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Jensen Huang, CEO de Nvidia, admite ante el Congreso de EEUU más relaciones con mujeres",
-     "ssylka": "https://www.20minutos.es/gente/jensen-huang-ceo-nvidia-admite-ante-congreso-mas-relaciones-con-mujeres-extranjeras_7074155_0.html",
-     "vremya": "2026-12-16T11:27Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Jensen Huang admitió en el Congreso de EE.UU. haber mantenido relaciones sexuales con varias mujeres extranjeras - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkVXenYxWXVVLTlMcVN4UllXYmFEeDg0Q3JDakZNVTlObzJOOWViSVp5ZExvWmVhV19xS0pjTE1rRVJKZ1YwM0ZrRVJSdzBxSDByeTlqdTdCRWg3T2FZaVpLRE1KUC04dUFyZXV6aGNtdlVaRDF4Qlk5SEZMTThHeVV0aENOOXp0amJZNWg4dU5QV3Vac3lZZW1tZVZPWlJtQjVZZEpsaXRDVlE?oc=5",
-     "vremya": "2026-12-16T16:11Z"
-    }
-   ]
-  },
-  {
-   "tema": "📈Las pensiones se van a revalorizar en 2027, pero hay muchos mayores haciendo malabares estas navidades para llegar a fin de mes. - RTVE Stories",
-   "izdaniy": 2,
-   "izdaniya": [
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T11:35Z",
-   "poslednee": "2026-12-16T15:26Z",
-   "ssylki": [
-    "https://www.europapress.es/economia/laboral-00346/noticia-subida-pensiones-2027-tablas-nuevas-cuantias-minimas-tipo-pension-situacion-familiar-20261216123532.html",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWHpaNHdMU0IzR0k0RFVKaEJ1NWU4akZYUEl1a1dVNV9GQW03dllpMmRsTkRpbGhLMHpLZFktaV9GOFVkV2xVWG5aelRsQUlkaGhuaFlBd29MR3J5SXh5TkF6NzZpdGU3YlZXMVBlcVJtZ0NPN2RsSGVnNGpVOWswSUV1c2Q4N3lN?oc=5",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMkZvQWJnaktmbzZFR2N2OHJaWmlIV3BQQ09oLUNGZFFPQW54MlpfaUFiTUdlYXNldGNyU1R6WkwyWVpJUlRwU1FWRnhhTlRTZFpVYWgyODZlNVRZMjhiMzdONXhXdVBoQTZWQVlKWGJpRzk5Yk5HYWhJTzZ2dnhDUVNRUkNTWnVW?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Subida de las pensiones en 2027: tablas con las nuevas cuantías mínimas según el tipo de pensión y la situación familiar",
-     "ssylka": "https://www.europapress.es/economia/laboral-00346/noticia-subida-pensiones-2027-tablas-nuevas-cuantias-minimas-tipo-pension-situacion-familiar-20261216123532.html",
-     "vremya": "2026-12-16T11:35Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Claves de la subida de las pensiones para 2027 - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWHpaNHdMU0IzR0k0RFVKaEJ1NWU4akZYUEl1a1dVNV9GQW03dllpMmRsTkRpbGhLMHpLZFktaV9GOFVkV2xVWG5aelRsQUlkaGhuaFlBd29MR3J5SXh5TkF6NzZpdGU3YlZXMVBlcVJtZ0NPN2RsSGVnNGpVOWswSUV1c2Q4N3lN?oc=5",
-     "vremya": "2026-12-16T12:40Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "📈Las pensiones se van a revalorizar en 2027, pero hay muchos mayores haciendo malabares estas navidades para llegar a fin de mes. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMkZvQWJnaktmbzZFR2N2OHJaWmlIV3BQQ09oLUNGZFFPQW54MlpfaUFiTUdlYXNldGNyU1R6WkwyWVpJUlRwU1FWRnhhTlRTZFpVYWgyODZlNVRZMjhiMzdONXhXdVBoQTZWQVlKWGJpRzk5Yk5HYWhJTzZ2dnhDUVNRUkNTWnVW?oc=5",
-     "vremya": "2026-12-16T15:26Z"
-    }
-   ]
-  },
-  {
-   "tema": "Asturias aprueba su primera ley de vivienda - EFE - Agencia de noticias",
+   "tema": "La compra de vivienda desciende en Asturias un 25,6 % interanual en octubre - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
    "pervoe": "2026-12-16T11:52Z",
-   "poslednee": "2026-12-16T17:19Z",
+   "poslednee": "2026-12-16T17:40Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQktVenNLcmJOVXlhSS1JTE54SkRKQ0oxNEE2d2Z2UjhuWjhKaWFzdnVlV2dfR1JtbjlZV1lxY01QNnJaRWhLU2JXWUc5dnRidVZTRU1qUWs5d1RJVjNCZ2FDVnhXNE9yeVZFc2hPaktOT253cy13MjhTWDRrbUpMN0ZGb3FTd1FSUGxuaVVUSnJGb1NKQ2hDX25LRHpLbU9F?oc=5",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oZzR4RHBzUm5kck5kaFI5M2NWRnpBc05Dd24tRUd0OVREVUNzRGNiMDhkTUtKN0x3dGstc3YtbEtONThFbElTMUFwNklDZzI4R2RGbnVnTU1tc3RsdHpFQVRYY0tOUDFzUjBwQWZvS2VJeHI2MHc?oc=5",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSXNSWFUwRkY0Y2dUS1c3UHZnNFd4SkdMUXVYZ214U01zTTVFaFNwUnhOXzB1cjJYMEt3ekNkZi1RNjdiUFlOdVdjTkFtTkhyczhRV2RQdkJ5cDd3Wk5zd0NKWTJwcnZLOE1QRWRSMkVFVWdCNzByN0RJOGdHTVlOakJhanNuWk9taE1LY3Z6YmpSdw?oc=5"
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSXNSWFUwRkY0Y2dUS1c3UHZnNFd4SkdMUXVYZ214U01zTTVFaFNwUnhOXzB1cjJYMEt3ekNkZi1RNjdiUFlOdVdjTkFtTkhyczhRV2RQdkJ5cDd3Wk5zd0NKWTJwcnZLOE1QRWRSMkVFVWdCNzByN0RJOGdHTVlOakJhanNuWk9taE1LY3Z6YmpSdw?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTnFGcFczT2gwcTBkeEY2VWhBTGRfWFhNX0lta0x2T1ZEZjBFRnRzS3VGWmVXTzkybHd5X1Jjb3dJNXZIdVZqUUYzNGM4RnNKVW9rOFBZODNnckJGbFV5SVE2RkFEaEw2eFhMeUpKQmJreXVfTjU0aDBGSTkzLWhBb3BzN1BLVmI4bHV1bFBrLWk1UlpJVHk2SkJ3?oc=5"
    ],
    "zametki": [
     {
@@ -282,6 +227,12 @@
      "zagolovok": "Asturias aprueba su primera ley de vivienda - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSXNSWFUwRkY0Y2dUS1c3UHZnNFd4SkdMUXVYZ214U01zTTVFaFNwUnhOXzB1cjJYMEt3ekNkZi1RNjdiUFlOdVdjTkFtTkhyczhRV2RQdkJ5cDd3Wk5zd0NKWTJwcnZLOE1QRWRSMkVFVWdCNzByN0RJOGdHTVlOakJhanNuWk9taE1LY3Z6YmpSdw?oc=5",
      "vremya": "2026-12-16T17:19Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La compra de vivienda desciende en Asturias un 25,6 % interanual en octubre - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTnFGcFczT2gwcTBkeEY2VWhBTGRfWFhNX0lta0x2T1ZEZjBFRnRzS3VGWmVXTzkybHd5X1Jjb3dJNXZIdVZqUUYzNGM4RnNKVW9rOFBZODNnckJGbFV5SVE2RkFEaEw2eFhMeUpKQmJreXVfTjU0aDBGSTkzLWhBb3BzN1BLVmI4bHV1bFBrLWk1UlpJVHk2SkJ3?oc=5",
+     "vremya": "2026-12-16T17:40Z"
     }
    ]
   },
@@ -302,6 +253,26 @@
      "zagolovok": "El grupo vascocanario de PNV y CC acuerda mantenerse unido en el Congreso toda la legislatura y ya negocia portavocías",
      "ssylka": "https://www.europapress.es/nacional/noticia-grupo-vascocanario-pnv-cc-acuerda-mantenerse-unido-congreso-toda-legislatura-ya-negocia-portavocias-20261216180925.html",
      "vremya": "2026-12-16T17:09Z"
+    }
+   ]
+  },
+  {
+   "tema": "La eólica confía en que la entrada de Vox en el Gobierno no frenará parques: \"Donde tienen competencias no hemos visto cambios\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-16T16:58Z",
+   "poslednee": "2026-12-16T16:58Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/eolica-confia-que-entrada-vox-gobierno-no-frenara-parques-donde-tienen-competencias-no-hemos-visto-cambios_7074364_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La eólica confía en que la entrada de Vox en el Gobierno no frenará parques: \"Donde tienen competencias no hemos visto cambios\"",
+     "ssylka": "https://www.20minutos.es/nacional/eolica-confia-que-entrada-vox-gobierno-no-frenara-parques-donde-tienen-competencias-no-hemos-visto-cambios_7074364_0.html",
+     "vremya": "2026-12-16T16:58Z"
     }
    ]
   },
@@ -373,6 +344,33 @@
    ]
   },
   {
+   "tema": "Jensen Huang admitió en el Congreso de EE.UU. haber mantenido relaciones sexuales con varias mujeres extranjeras - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-16T12:29Z",
+   "poslednee": "2026-12-16T16:11Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwVm8yeHRXZzlSWXpSTkNOUUJoUmZpN2g2SXY0MVhTZ2Q5MUh3Z0xxeWdndWdMTUpnZFVHbnVPdXBWZFN1ZnVPZVdfVTJEMVVWdnk2dncwOVdBd29xbzJjSS1XV05RVjA4cC1HNHB0THozeDNZenRQWU1Tc04?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkVXenYxWXVVLTlMcVN4UllXYmFEeDg0Q3JDakZNVTlObzJOOWViSVp5ZExvWmVhV19xS0pjTE1rRVJKZ1YwM0ZrRVJSdzBxSDByeTlqdTdCRWg3T2FZaVpLRE1KUC04dUFyZXV6aGNtdlVaRDF4Qlk5SEZMTThHeVV0aENOOXp0amJZNWg4dU5QV3Vac3lZZW1tZVZPWlJtQjVZZEpsaXRDVlE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Adelante Andalucía llega al Congreso para primar la \"agenda andaluza\" y contener al PP y a Vox - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwVm8yeHRXZzlSWXpSTkNOUUJoUmZpN2g2SXY0MVhTZ2Q5MUh3Z0xxeWdndWdMTUpnZFVHbnVPdXBWZFN1ZnVPZVdfVTJEMVVWdnk2dncwOVdBd29xbzJjSS1XV05RVjA4cC1HNHB0THozeDNZenRQWU1Tc04?oc=5",
+     "vremya": "2026-12-16T12:29Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Jensen Huang admitió en el Congreso de EE.UU. haber mantenido relaciones sexuales con varias mujeres extranjeras - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkVXenYxWXVVLTlMcVN4UllXYmFEeDg0Q3JDakZNVTlObzJOOWViSVp5ZExvWmVhV19xS0pjTE1rRVJKZ1YwM0ZrRVJSdzBxSDByeTlqdTdCRWg3T2FZaVpLRE1KUC04dUFyZXV6aGNtdlVaRDF4Qlk5SEZMTThHeVV0aENOOXp0amJZNWg4dU5QV3Vac3lZZW1tZVZPWlJtQjVZZEpsaXRDVlE?oc=5",
+     "vremya": "2026-12-16T16:11Z"
+    }
+   ]
+  },
+  {
    "tema": "Un estudio alerta sobre seis extremismos violentos de nueva generación que se ciernen sobre los jóvenes en España",
    "izdaniy": 1,
    "izdaniya": [
@@ -409,6 +407,33 @@
      "zagolovok": "Postales navideñas para combatir la soledad en las residencias: \"Solo con el gesto los mayores se ponen contentos\" - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUGQtbDNyc0Rpc2tpMUdhWkJvNWxCYlI4UEZETWdCb2ZGQlhvYUpjaUpQcmxSQlNCY3pGRkUzNHNGNVpoczRGcS02S2wwUHJOa2NBYklkMUpMOXBXYTFwaExFaXRoWGMxNG42MU5KR1JUN3RKZEg0eC12OEFxbnBFcWNZYVZzemh0czN6X0xDV1dVd1ItWHlUT1JVSWlvdlU3LTlwMU80RDdpZ0c1VHczMGtRSDlTQVBXTm5RQXhpYlNPQQ?oc=5",
      "vremya": "2026-12-16T15:52Z"
+    }
+   ]
+  },
+  {
+   "tema": "📈Las pensiones se van a revalorizar en 2027, pero hay muchos mayores haciendo malabares estas navidades para llegar a fin de mes. - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T12:40Z",
+   "poslednee": "2026-12-16T15:26Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWHpaNHdMU0IzR0k0RFVKaEJ1NWU4akZYUEl1a1dVNV9GQW03dllpMmRsTkRpbGhLMHpLZFktaV9GOFVkV2xVWG5aelRsQUlkaGhuaFlBd29MR3J5SXh5TkF6NzZpdGU3YlZXMVBlcVJtZ0NPN2RsSGVnNGpVOWswSUV1c2Q4N3lN?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMkZvQWJnaktmbzZFR2N2OHJaWmlIV3BQQ09oLUNGZFFPQW54MlpfaUFiTUdlYXNldGNyU1R6WkwyWVpJUlRwU1FWRnhhTlRTZFpVYWgyODZlNVRZMjhiMzdONXhXdVBoQTZWQVlKWGJpRzk5Yk5HYWhJTzZ2dnhDUVNRUkNTWnVW?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Claves de la subida de las pensiones para 2027 - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWHpaNHdMU0IzR0k0RFVKaEJ1NWU4akZYUEl1a1dVNV9GQW03dllpMmRsTkRpbGhLMHpLZFktaV9GOFVkV2xVWG5aelRsQUlkaGhuaFlBd29MR3J5SXh5TkF6NzZpdGU3YlZXMVBlcVJtZ0NPN2RsSGVnNGpVOWswSUV1c2Q4N3lN?oc=5",
+     "vremya": "2026-12-16T12:40Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "📈Las pensiones se van a revalorizar en 2027, pero hay muchos mayores haciendo malabares estas navidades para llegar a fin de mes. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMkZvQWJnaktmbzZFR2N2OHJaWmlIV3BQQ09oLUNGZFFPQW54MlpfaUFiTUdlYXNldGNyU1R6WkwyWVpJUlRwU1FWRnhhTlRTZFpVYWgyODZlNVRZMjhiMzdONXhXdVBoQTZWQVlKWGJpRzk5Yk5HYWhJTzZ2dnhDUVNRUkNTWnVW?oc=5",
+     "vremya": "2026-12-16T15:26Z"
     }
    ]
   },
@@ -707,26 +732,6 @@
    ]
   },
   {
-   "tema": "Adelante Andalucía llega al Congreso para primar la \"agenda andaluza\" y contener al PP y a Vox - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-16T12:29Z",
-   "poslednee": "2026-12-16T12:29Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwVm8yeHRXZzlSWXpSTkNOUUJoUmZpN2g2SXY0MVhTZ2Q5MUh3Z0xxeWdndWdMTUpnZFVHbnVPdXBWZFN1ZnVPZVdfVTJEMVVWdnk2dncwOVdBd29xbzJjSS1XV05RVjA4cC1HNHB0THozeDNZenRQWU1Tc04?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Adelante Andalucía llega al Congreso para primar la \"agenda andaluza\" y contener al PP y a Vox - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwVm8yeHRXZzlSWXpSTkNOUUJoUmZpN2g2SXY0MVhTZ2Q5MUh3Z0xxeWdndWdMTUpnZFVHbnVPdXBWZFN1ZnVPZVdfVTJEMVVWdnk2dncwOVdBd29xbzJjSS1XV05RVjA4cC1HNHB0THozeDNZenRQWU1Tc04?oc=5",
-     "vremya": "2026-12-16T12:29Z"
-    }
-   ]
-  },
-  {
    "tema": "Rusos y ucranianos canjean otros 502 prisioneros de guerra por bando - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -743,46 +748,6 @@
      "zagolovok": "Rusos y ucranianos canjean otros 502 prisioneros de guerra por bando - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVd4WDdJSUdOVWdsVGlLaVZIY2d5WjhkaFRNbzBrVTM1Z1lzdWV4ZlFCUzluRG9MUUVYU0RjY0F1YWtoRDZXTFRzYXluT25mM0hrc19TVWQzak5TTWZVRF9yN29lMTMyak1YNEpfdlRhdmRFWVZJcF9WRTJnTEdhUVdramZOY1R3MGJhUS1R?oc=5",
      "vremya": "2026-12-16T12:21Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los conciertos y las grandes residencias en España elevaron al 15 % la cifra de extranjeros el último año - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-16T11:42Z",
-   "poslednee": "2026-12-16T11:42Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ3ZPMzI4N1h4U2tnYXhlN08xMUQ1S014dHBuUUwxOFJ0V3lqYWFveEx3WmU5eFhiWnpwOVdLTXFoTXZxZTR3dmtNNlg2b09Bel84eFl2eWlfWDlPUm1WYktMOENQb2c3SzFoeVVYazlKNTZOMXpMVTFOTzMwWW5TNzFweTlnZFFOclAwRFpUS2VhOW16ckE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Los conciertos y las grandes residencias en España elevaron al 15 % la cifra de extranjeros el último año - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ3ZPMzI4N1h4U2tnYXhlN08xMUQ1S014dHBuUUwxOFJ0V3lqYWFveEx3WmU5eFhiWnpwOVdLTXFoTXZxZTR3dmtNNlg2b09Bel84eFl2eWlfWDlPUm1WYktMOENQb2c3SzFoeVVYazlKNTZOMXpMVTFOTzMwWW5TNzFweTlnZFFOclAwRFpUS2VhOW16ckE?oc=5",
-     "vremya": "2026-12-16T11:42Z"
-    }
-   ]
-  },
-  {
-   "tema": "Balance poco realista sobre las pensiones",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-16T11:31Z",
-   "poslednee": "2026-12-16T11:31Z",
-   "ssylki": [
-    "https://www.expansion.com/opinion/2026/12/16/balance-poco-realista-sobre-pensiones.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "Balance poco realista sobre las pensiones",
-     "ssylka": "https://www.expansion.com/opinion/2026/12/16/balance-poco-realista-sobre-pensiones.html",
-     "vremya": "2026-12-16T11:31Z"
     }
    ]
   }
