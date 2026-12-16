@@ -1,16 +1,76 @@
 {
- "obnovleno": "2026-12-16T17:03Z",
+ "obnovleno": "2026-12-16T17:23Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 20 свежих",
-  "RTVE: 4 подходящих из 99 свежих",
-  "El País: 2 подходящих из 21 свежих",
-  "El Mundo: 0 подходящих из 13 свежих",
-  "20minutos: 1 подходящих из 13 свежих",
-  "Europa Press: 2 подходящих из 2 свежих",
-  "Expansión: 0 подходящих из 2 свежих"
+  "EFE: 4 подходящих из 21 свежих",
+  "RTVE: 4 подходящих из 94 свежих",
+  "El País: 1 подходящих из 16 свежих",
+  "El Mundo: 0 подходящих из 12 свежих",
+  "20minutos: 1 подходящих из 22 свежих",
+  "Europa Press: 3 подходящих из 3 свежих",
+  "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
+  {
+   "tema": "Mañana arranca la negociación de PP y Vox con el Gobierno para el traspaso de poderes",
+   "izdaniy": 6,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El Mundo",
+    "Europa Press",
+    "Expansión",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T12:58Z",
+   "poslednee": "2026-12-16T17:09Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
+    "https://www.elmundo.es/espana/2026/12/16/6b228694e85ece57738b45b7.html",
+    "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX01ybWsxWDd5R3VqZ1pDbkdNTC10UWRoME9iaVA0VzhNSW92dXpOTEpoczNyTVlIenJCTm4wckVwdnZjOW1QdHJnWnMzNG1BYjFiUUNBRXdDSXBWOGdHRFlVVGVJZklGSk1aVkU0V29yejhKdmlIQWFIOXZ4R1Y3dEZfWW1iSTlPOTRvdw?oc=5",
+    "https://www.20minutos.es/nacional/quien-es-montserrat-lluis-vox-traspaso-poderes-gobierno_7050502_0.html",
+    "https://www.expansion.com/economia/2026/12/16/manana-arranca-negociacion-pp-vox-gobierno-traspaso-poderes.html"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno en funciones y el PP se reúnen este jueves en Moncloa para \"avanzar\" en el traspaso de poderes - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
+     "vremya": "2026-12-16T12:58Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El PP suma a Bravo, Nadal y Castro al equipo negociador del traspaso de poderes y pide al Gobierno ir más rápido",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b228694e85ece57738b45b7.html",
+     "vremya": "2026-12-16T13:05Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Vox confirma su asistencia a la reunión de los equipos negociadores del PP y el Gobierno para avanzar en el traspaso",
+     "ssylka": "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
+     "vremya": "2026-12-16T15:38Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Montserrat Lluis representará a Vox en la reunión entre el Gobierno y el PP de este jueves - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX01ybWsxWDd5R3VqZ1pDbkdNTC10UWRoME9iaVA0VzhNSW92dXpOTEpoczNyTVlIenJCTm4wckVwdnZjOW1QdHJnWnMzNG1BYjFiUUNBRXdDSXBWOGdHRFlVVGVJZklGSk1aVkU0V29yejhKdmlIQWFIOXZ4R1Y3dEZfWW1iSTlPOTRvdw?oc=5",
+     "vremya": "2026-12-16T16:02Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Quién es Montserrat Lluis, la elegida por Vox para participar en el traspaso de poderes con el Gobierno",
+     "ssylka": "https://www.20minutos.es/nacional/quien-es-montserrat-lluis-vox-traspaso-poderes-gobierno_7050502_0.html",
+     "vremya": "2026-12-16T16:23Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "Mañana arranca la negociación de PP y Vox con el Gobierno para el traspaso de poderes",
+     "ssylka": "https://www.expansion.com/economia/2026/12/16/manana-arranca-negociacion-pp-vox-gobierno-traspaso-poderes.html",
+     "vremya": "2026-12-16T17:09Z"
+    }
+   ]
+  },
   {
    "tema": "Los transportistas cancelan la huelga en Navidad y convocan otra indefinida desde el 15 de enero - RTVE.es",
    "izdaniy": 6,
@@ -75,58 +135,6 @@
      "zagolovok": "Los transportistas cancelan la huelga en Navidad y convocan otra indefinida desde el 15 de enero - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEQzSEJnWV9iSXQ5TThZdU9HSnBCRDM0T3oxU0JCN1R3R3J5OUg5SjY5R2cxck5Yd2dWVGNmTEZ2UU1JRmc1bWFkdHE3WFZVNHhHM29UcjliNjV2RUdXOGdUakVtbDZWZERQa3B6UEh2cnlaWVhrb3VtQzZlZ1hZRWR6cW1QY01sUFRvZHlOY3RURUVrckkyOGNCRjYwSGZfdXJXaGZUeHdzM1pvRU54ZjdybE9tSDFWMWpz?oc=5",
      "vremya": "2026-12-16T15:27Z"
-    }
-   ]
-  },
-  {
-   "tema": "Quién es Montserrat Lluis, la elegida por Vox para participar en el traspaso de poderes con el Gobierno",
-   "izdaniy": 5,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "El Mundo",
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T12:58Z",
-   "poslednee": "2026-12-16T16:23Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
-    "https://www.elmundo.es/espana/2026/12/16/6b228694e85ece57738b45b7.html",
-    "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX01ybWsxWDd5R3VqZ1pDbkdNTC10UWRoME9iaVA0VzhNSW92dXpOTEpoczNyTVlIenJCTm4wckVwdnZjOW1QdHJnWnMzNG1BYjFiUUNBRXdDSXBWOGdHRFlVVGVJZklGSk1aVkU0V29yejhKdmlIQWFIOXZ4R1Y3dEZfWW1iSTlPOTRvdw?oc=5",
-    "https://www.20minutos.es/nacional/quien-es-montserrat-lluis-vox-traspaso-poderes-gobierno_7050502_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno en funciones y el PP se reúnen este jueves en Moncloa para \"avanzar\" en el traspaso de poderes - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
-     "vremya": "2026-12-16T12:58Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El PP suma a Bravo, Nadal y Castro al equipo negociador del traspaso de poderes y pide al Gobierno ir más rápido",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b228694e85ece57738b45b7.html",
-     "vremya": "2026-12-16T13:05Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Vox confirma su asistencia a la reunión de los equipos negociadores del PP y el Gobierno para avanzar en el traspaso",
-     "ssylka": "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
-     "vremya": "2026-12-16T15:38Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Montserrat Lluis representará a Vox en la reunión entre el Gobierno y el PP de este jueves - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX01ybWsxWDd5R3VqZ1pDbkdNTC10UWRoME9iaVA0VzhNSW92dXpOTEpoczNyTVlIenJCTm4wckVwdnZjOW1QdHJnWnMzNG1BYjFiUUNBRXdDSXBWOGdHRFlVVGVJZklGSk1aVkU0V29yejhKdmlIQWFIOXZ4R1Y3dEZfWW1iSTlPOTRvdw?oc=5",
-     "vremya": "2026-12-16T16:02Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Quién es Montserrat Lluis, la elegida por Vox para participar en el traspaso de poderes con el Gobierno",
-     "ssylka": "https://www.20minutos.es/nacional/quien-es-montserrat-lluis-vox-traspaso-poderes-gobierno_7050502_0.html",
-     "vremya": "2026-12-16T16:23Z"
     }
    ]
   },
@@ -237,6 +245,67 @@
    ]
   },
   {
+   "tema": "Asturias aprueba su primera ley de vivienda - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-16T11:52Z",
+   "poslednee": "2026-12-16T17:19Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQktVenNLcmJOVXlhSS1JTE54SkRKQ0oxNEE2d2Z2UjhuWjhKaWFzdnVlV2dfR1JtbjlZV1lxY01QNnJaRWhLU2JXWUc5dnRidVZTRU1qUWs5d1RJVjNCZ2FDVnhXNE9yeVZFc2hPaktOT253cy13MjhTWDRrbUpMN0ZGb3FTd1FSUGxuaVVUSnJGb1NKQ2hDX25LRHpLbU9F?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oZzR4RHBzUm5kck5kaFI5M2NWRnpBc05Dd24tRUd0OVREVUNzRGNiMDhkTUtKN0x3dGstc3YtbEtONThFbElTMUFwNklDZzI4R2RGbnVnTU1tc3RsdHpFQVRYY0tOUDFzUjBwQWZvS2VJeHI2MHc?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSXNSWFUwRkY0Y2dUS1c3UHZnNFd4SkdMUXVYZ214U01zTTVFaFNwUnhOXzB1cjJYMEt3ekNkZi1RNjdiUFlOdVdjTkFtTkhyczhRV2RQdkJ5cDd3Wk5zd0NKWTJwcnZLOE1QRWRSMkVFVWdCNzByN0RJOGdHTVlOakJhanNuWk9taE1LY3Z6YmpSdw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La compraventa de vivienda se desplomó un 19,2 por ciento en octubre en Castilla y León - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQktVenNLcmJOVXlhSS1JTE54SkRKQ0oxNEE2d2Z2UjhuWjhKaWFzdnVlV2dfR1JtbjlZV1lxY01QNnJaRWhLU2JXWUc5dnRidVZTRU1qUWs5d1RJVjNCZ2FDVnhXNE9yeVZFc2hPaktOT253cy13MjhTWDRrbUpMN0ZGb3FTd1FSUGxuaVVUSnJGb1NKQ2hDX25LRHpLbU9F?oc=5",
+     "vremya": "2026-12-16T11:52Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Bruselas flexibiliza las ayudas públicas a vivienda, descarbonización y regiones vulnerables - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oZzR4RHBzUm5kck5kaFI5M2NWRnpBc05Dd24tRUd0OVREVUNzRGNiMDhkTUtKN0x3dGstc3YtbEtONThFbElTMUFwNklDZzI4R2RGbnVnTU1tc3RsdHpFQVRYY0tOUDFzUjBwQWZvS2VJeHI2MHc?oc=5",
+     "vremya": "2026-12-16T12:27Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La compra de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5",
+     "vremya": "2026-12-16T13:10Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Asturias aprueba su primera ley de vivienda - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSXNSWFUwRkY0Y2dUS1c3UHZnNFd4SkdMUXVYZ214U01zTTVFaFNwUnhOXzB1cjJYMEt3ekNkZi1RNjdiUFlOdVdjTkFtTkhyczhRV2RQdkJ5cDd3Wk5zd0NKWTJwcnZLOE1QRWRSMkVFVWdCNzByN0RJOGdHTVlOakJhanNuWk9taE1LY3Z6YmpSdw?oc=5",
+     "vremya": "2026-12-16T17:19Z"
+    }
+   ]
+  },
+  {
+   "tema": "El grupo vascocanario de PNV y CC acuerda mantenerse unido en el Congreso toda la legislatura y ya negocia portavocías",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-16T17:09Z",
+   "poslednee": "2026-12-16T17:09Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-grupo-vascocanario-pnv-cc-acuerda-mantenerse-unido-congreso-toda-legislatura-ya-negocia-portavocias-20261216180925.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El grupo vascocanario de PNV y CC acuerda mantenerse unido en el Congreso toda la legislatura y ya negocia portavocías",
+     "ssylka": "https://www.europapress.es/nacional/noticia-grupo-vascocanario-pnv-cc-acuerda-mantenerse-unido-congreso-toda-legislatura-ya-negocia-portavocias-20261216180925.html",
+     "vremya": "2026-12-16T17:09Z"
+    }
+   ]
+  },
+  {
    "tema": "🔴Expulsan de la residencia en la que está a un anciano de 91 años, con Alzheimer avanzado, cáncer y un grado III de dependencia. - RTVE Stories",
    "izdaniy": 1,
    "izdaniya": [
@@ -277,7 +346,7 @@
    ]
   },
   {
-   "tema": "La OMS alerta de más ataques contra sanitarios en zonas del Congo con ébola en la rueda de prensa de fin de año - RTVE.es",
+   "tema": "La OMS alerta de más ataques contra sanitarios en zonas afectadas por ébola en la República Democrática del Congo - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
@@ -285,13 +354,20 @@
    "pervoe": "2026-12-16T16:16Z",
    "poslednee": "2026-12-16T16:16Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2YwWnk3VUdmRkNYUHlZT09jclhJYk5MZzltZ0dnSUN1ZkJ1QUltT2MyU2VtZWpNbEk5d2EyWFFieUc2ejdwejdRX2N2VC1EMVhXQTBSU3hyWUlMS1RqWnlRYkxtUXlLblJmSk9uSlo0N09SbTlLdzlVUDhGTWZXUHBTeEJBOFRzMlE0YmhISlBYOEM0WmlZRHNlTlhpU1dGRXVqQTBNQUJzSDd2bHBuZFdTUm1zS1haZHBCRGVB?oc=5"
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2YwWnk3VUdmRkNYUHlZT09jclhJYk5MZzltZ0dnSUN1ZkJ1QUltT2MyU2VtZWpNbEk5d2EyWFFieUc2ejdwejdRX2N2VC1EMVhXQTBSU3hyWUlMS1RqWnlRYkxtUXlLblJmSk9uSlo0N09SbTlLdzlVUDhGTWZXUHBTeEJBOFRzMlE0YmhISlBYOEM0WmlZRHNlTlhpU1dGRXVqQTBNQUJzSDd2bHBuZFdTUm1zS1haZHBCRGVB?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY0J3bllnNHZ6T2g4NnJpT18waWFMWjVHM0E5T1dSaFdqWlRTcDkzZ1pmN2h6NWF5Z18tbmE0OXhyUUo4VnNXc2M4a18zNzFUMDY4dkZ2ZnBSeTVySkpmenhZblM2am5kWmt0TXFGVjctRXlZUTRyUjVLSk1aeTM1Tm5CQzkxdjdyYXV2ZG93QmZFaVk0Vjc4WERndWFSUVFkVzFzb01heUxWdm1zN1htVUJPazhONWZf?oc=5"
    ],
    "zametki": [
     {
      "izd": "RTVE",
      "zagolovok": "La OMS alerta de más ataques contra sanitarios en zonas del Congo con ébola en la rueda de prensa de fin de año - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2YwWnk3VUdmRkNYUHlZT09jclhJYk5MZzltZ0dnSUN1ZkJ1QUltT2MyU2VtZWpNbEk5d2EyWFFieUc2ejdwejdRX2N2VC1EMVhXQTBSU3hyWUlMS1RqWnlRYkxtUXlLblJmSk9uSlo0N09SbTlLdzlVUDhGTWZXUHBTeEJBOFRzMlE0YmhISlBYOEM0WmlZRHNlTlhpU1dGRXVqQTBNQUJzSDd2bHBuZFdTUm1zS1haZHBCRGVB?oc=5",
+     "vremya": "2026-12-16T16:16Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "La OMS alerta de más ataques contra sanitarios en zonas afectadas por ébola en la República Democrática del Congo - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY0J3bllnNHZ6T2g4NnJpT18waWFMWjVHM0E5T1dSaFdqWlRTcDkzZ1pmN2h6NWF5Z18tbmE0OXhyUUo4VnNXc2M4a18zNzFUMDY4dkZ2ZnBSeTVySkpmenhZblM2am5kWmt0TXFGVjctRXlZUTRyUjVLSk1aeTM1Tm5CQzkxdjdyYXV2ZG93QmZFaVk0Vjc4WERndWFSUVFkVzFzb01heUxWdm1zN1htVUJPazhONWZf?oc=5",
      "vremya": "2026-12-16T16:16Z"
     }
    ]
@@ -564,40 +640,6 @@
    ]
   },
   {
-   "tema": "La compra de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-16T11:52Z",
-   "poslednee": "2026-12-16T13:10Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQktVenNLcmJOVXlhSS1JTE54SkRKQ0oxNEE2d2Z2UjhuWjhKaWFzdnVlV2dfR1JtbjlZV1lxY01QNnJaRWhLU2JXWUc5dnRidVZTRU1qUWs5d1RJVjNCZ2FDVnhXNE9yeVZFc2hPaktOT253cy13MjhTWDRrbUpMN0ZGb3FTd1FSUGxuaVVUSnJGb1NKQ2hDX25LRHpLbU9F?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oZzR4RHBzUm5kck5kaFI5M2NWRnpBc05Dd24tRUd0OVREVUNzRGNiMDhkTUtKN0x3dGstc3YtbEtONThFbElTMUFwNklDZzI4R2RGbnVnTU1tc3RsdHpFQVRYY0tOUDFzUjBwQWZvS2VJeHI2MHc?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La compraventa de vivienda se desplomó un 19,2 por ciento en octubre en Castilla y León - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQktVenNLcmJOVXlhSS1JTE54SkRKQ0oxNEE2d2Z2UjhuWjhKaWFzdnVlV2dfR1JtbjlZV1lxY01QNnJaRWhLU2JXWUc5dnRidVZTRU1qUWs5d1RJVjNCZ2FDVnhXNE9yeVZFc2hPaktOT253cy13MjhTWDRrbUpMN0ZGb3FTd1FSUGxuaVVUSnJGb1NKQ2hDX25LRHpLbU9F?oc=5",
-     "vremya": "2026-12-16T11:52Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Bruselas flexibiliza las ayudas públicas a vivienda, descarbonización y regiones vulnerables - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oZzR4RHBzUm5kck5kaFI5M2NWRnpBc05Dd24tRUd0OVREVUNzRGNiMDhkTUtKN0x3dGstc3YtbEtONThFbElTMUFwNklDZzI4R2RGbnVnTU1tc3RsdHpFQVRYY0tOUDFzUjBwQWZvS2VJeHI2MHc?oc=5",
-     "vremya": "2026-12-16T12:27Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La compra de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5",
-     "vremya": "2026-12-16T13:10Z"
-    }
-   ]
-  },
-  {
    "tema": "Los médicos alertan de que ocho de cada diez españoles desconoce que la gripe \"multiplica el riesgo\" de desencadenar un infarto o un ictus",
    "izdaniy": 1,
    "izdaniya": [
@@ -741,120 +783,6 @@
      "zagolovok": "Balance poco realista sobre las pensiones",
      "ssylka": "https://www.expansion.com/opinion/2026/12/16/balance-poco-realista-sobre-pensiones.html",
      "vremya": "2026-12-16T11:31Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PSOE pide la entrada en prisión de Fernández Díaz y todos los aliados del Gobierno ven \"gravísima\" la sentencia de Kitchen",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-16T11:11Z",
-   "poslednee": "2026-12-16T11:11Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/16/6b226fe9fdddff89398b45b8.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El PSOE pide la entrada en prisión de Fernández Díaz y todos los aliados del Gobierno ven \"gravísima\" la sentencia de Kitchen",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b226fe9fdddff89398b45b8.html",
-     "vremya": "2026-12-16T11:11Z"
-    }
-   ]
-  },
-  {
-   "tema": "Planas mantiene su candidatura a la dirección de la FAO a pesar de que llegará un nuevo Gobierno",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-16T11:09Z",
-   "poslednee": "2026-12-16T11:09Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/planas-mantiene-candidatura-direccion-general-fao-cambio-gobierno_7074162_0.html",
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/planas-mantiene-candidatura-direccion-general-fao-cambio-gobierno_7074162_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Planas mantiene su candidatura a la dirección general de la FAO a pesar del cambio de Gobierno",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/planas-mantiene-candidatura-direccion-general-fao-cambio-gobierno_7074162_0.html",
-     "vremya": "2026-12-16T11:09Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Planas mantiene su candidatura a la dirección de la FAO a pesar de que llegará un nuevo Gobierno",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/planas-mantiene-candidatura-direccion-general-fao-cambio-gobierno_7074162_0.html",
-     "vremya": "2026-12-16T11:09Z"
-    }
-   ]
-  },
-  {
-   "tema": "La magistrada del audio de la DANA rechaza imputar a la exconsellera Pradas porque la instrucción ha finalizado",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-16T11:08Z",
-   "poslednee": "2026-12-16T11:08Z",
-   "ssylki": [
-    "https://www.20minutos.es/comunidad-valenciana/valencia/magistrada-audio-dana-rechaza-imputar-exconsellera-pradas-porque-instruccion-ha-finalizado_7074176_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La magistrada del audio de la DANA rechaza imputar a la exconsellera Pradas porque la instrucción ha finalizado",
-     "ssylka": "https://www.20minutos.es/comunidad-valenciana/valencia/magistrada-audio-dana-rechaza-imputar-exconsellera-pradas-porque-instruccion-ha-finalizado_7074176_0.html",
-     "vremya": "2026-12-16T11:08Z"
-    }
-   ]
-  },
-  {
-   "tema": "Gestha calcula que 186 millones de la Lotería de Navidad irán para Hacienda",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-16T11:08Z",
-   "poslednee": "2026-12-16T11:08Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/gestha-calcula-que-186-millones-loteria-navidad-iran-parar-hacienda_7074175_0.html",
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/gestha-calcula-que-186-millones-loteria-navidad-iran-parar-hacienda_7074175_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "¿Cuánto se va a llevar Hacienda de los premios de la Lotería de Navidad?",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gestha-calcula-que-186-millones-loteria-navidad-iran-parar-hacienda_7074175_0.html",
-     "vremya": "2026-12-16T11:08Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Gestha calcula que 186 millones de la Lotería de Navidad irán para Hacienda",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gestha-calcula-que-186-millones-loteria-navidad-iran-parar-hacienda_7074175_0.html",
-     "vremya": "2026-12-16T11:08Z"
-    }
-   ]
-  },
-  {
-   "tema": "Última hora política en España, en directo hoy: sigue la entrega de credenciales en el Congreso - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T11:05Z",
-   "poslednee": "2026-12-16T11:05Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdVdxUnNXM0JqcnpWUkJBX0xhWnFkQlVISm9FNjYzU3N4dVl6ZHJJZnJud1piVGxUbkxhNTY0LU83ZGw3ZkE3ZXM5cFpIencycXhTcDlWV2N3dWJvd19GakZ3cTA1aEl2LUVjTFJGXzRhM3VqSzRfZGo0cWlSOW1nV2NCeEVmZUUwNjRSWG5CeXV3ZUFyNC01OUhyaUV5eG94dkJ2Vg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Última hora política en España, en directo hoy: sigue la entrega de credenciales en el Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdVdxUnNXM0JqcnpWUkJBX0xhWnFkQlVISm9FNjYzU3N4dVl6ZHJJZnJud1piVGxUbkxhNTY0LU83ZGw3ZkE3ZXM5cFpIencycXhTcDlWV2N3dWJvd19GakZ3cTA1aEl2LUVjTFJGXzRhM3VqSzRfZGo0cWlSOW1nV2NCeEVmZUUwNjRSWG5CeXV3ZUFyNC01OUhyaUV5eG94dkJ2Vg?oc=5",
-     "vremya": "2026-12-16T11:05Z"
     }
    ]
   }
