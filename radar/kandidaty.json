@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-16T19:45Z",
+ "obnovleno": "2026-12-16T20:05Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 20 свежих",
-  "RTVE: 5 подходящих из 82 свежих",
-  "El País: 1 подходящих из 11 свежих",
+  "EFE: 2 подходящих из 19 свежих",
+  "RTVE: 8 подходящих из 99 свежих",
+  "El País: 1 подходящих из 10 свежих",
   "El Mundo: 1 подходящих из 9 свежих",
-  "20minutos: 4 подходящих из 26 свежих",
-  "Europa Press: 2 подходящих из 2 свежих",
+  "20minutos: 4 подходящих из 24 свежих",
+  "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -199,6 +199,102 @@
    ]
   },
   {
+   "tema": "Voluntarios llevan música y alegría a los mayores de una residencia en Sevilla - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T15:26Z",
+   "poslednee": "2026-12-16T19:28Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMkZvQWJnaktmbzZFR2N2OHJaWmlIV3BQQ09oLUNGZFFPQW54MlpfaUFiTUdlYXNldGNyU1R6WkwyWVpJUlRwU1FWRnhhTlRTZFpVYWgyODZlNVRZMjhiMzdONXhXdVBoQTZWQVlKWGJpRzk5Yk5HYWhJTzZ2dnhDUVNRUkNTWnVW?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcHVOeXdiT0dYWlNzVXJiVGR5MG1nY3N3YlVPRFVPd1JEX2Uzc3NRSmN0am8yYkxqenZ2QmVkUVZBeDlFQVFaV2VfUEhGTC1KRkRBTW9uSkZZOG9CczFhOVZrcGFjUGdiMnU5aEFwczBIU3RZXzkyLVhzREN6WExNOF9ZcXM?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "📈Las pensiones se van a revalorizar en 2027, pero hay muchos mayores haciendo malabares estas navidades para llegar a fin de mes. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMkZvQWJnaktmbzZFR2N2OHJaWmlIV3BQQ09oLUNGZFFPQW54MlpfaUFiTUdlYXNldGNyU1R6WkwyWVpJUlRwU1FWRnhhTlRTZFpVYWgyODZlNVRZMjhiMzdONXhXdVBoQTZWQVlKWGJpRzk5Yk5HYWhJTzZ2dnhDUVNRUkNTWnVW?oc=5",
+     "vremya": "2026-12-16T15:26Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Voluntarios llevan música y alegría a los mayores de una residencia en Sevilla - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcHVOeXdiT0dYWlNzVXJiVGR5MG1nY3N3YlVPRFVPd1JEX2Uzc3NRSmN0am8yYkxqenZ2QmVkUVZBeDlFQVFaV2VfUEhGTC1KRkRBTW9uSkZZOG9CczFhOVZrcGFjUGdiMnU5aEFwczBIU3RZXzkyLVhzREN6WExNOF9ZcXM?oc=5",
+     "vremya": "2026-12-16T19:28Z"
+    }
+   ]
+  },
+  {
+   "tema": "Resultados Elecciones Generales 2016 al Congreso en Torrero - RTVE.es - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T14:36Z",
+   "poslednee": "2026-12-16T19:00Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTW02SjBGT2JoWVI0Z2ZZdXlLS0VOX3RaNFN6VE5aTFh5SW16STZORFJnNEgyQ0NUS0pCTU9qQWwwM2xMUkd6SGtBZlZkeWo3bTlCUjE5cnh2Rnh1NkdPRVlia3lhQlEwbE5OQjc4YjZpOTlWRFBfS25wZmlzczIwZUJya2dwWjNkTmtVWXE0SlFudl9EdnJWZENYdVRucXkwNnVMWkVOcGVPZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDFSVUpUZzdYMVh4Tk9fN1BZV3RvQkYzSEE0b3hDRjNsd193OUtTaF9Qb0x3aktzdVNFV1ZzUzZCXzA2ZjBTc3N4bVRVX081SXpza3NqZGJpUmhQNGxVdFpnSWNrTjRkWVd4UGU0bDZhWGdhSzBNejhJTXJYMzlhZ29CMVhuMDlZVGdhR0h6bnpDRkxzOHQwTVU1RTRYMFBiZG1HcUFmUFZIMVk?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQnAzS1RSeDlRR3ZmaWRIbkxzUHRjeDRraWZSc2FRUGZkNWk5WGZQTGNRUF9PSENBVHF6TWNvT2VnOUJhSmNoazB1aXowbDduR3Y5N1BOaGNGcEZ3OTJNbzFtaTN4WV9ENEpsOUk2V0NwaEtRWVdkclR0V25SS0JERzJXZHhzYVRnS1YxSkxXRFdtdHhjaWdGOHlPQndoWHBQQnBkaw?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQVNmT3pJOTJ1OVVnM3h3cU9hUXJraDZpYlNZMlBaTTNoWHUwamxTd2Z0SVhnckktYlItVDdfc2ljazlIRUlGRVN3UnpUdElFOExfR1ljT3c4OTlEdWhnbnlEZzg5Wi0ycUhzSTJFbTdrdTF5eHl6b0pKX1p6b1FwZlZteGQ2TFJXMjhpbl9WRlNtdGwxS0ZKNXJaS2ZEVlB3RkwzcUFjRFUtWWJkdGNyUlRmdnRhdERub3FsQVVR?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQczFheWNtbTd2STNaSW5vLWtqSF83dUR4S3RCRkRRT0JXbDBReXllN2dqdnRRR005YTF0ck96VFFDaXFhSHNQc2FqTmtzeWZVWEdDUXpaMTJ1ZWNUN0M1U3p3aHZPWnBmQW5FZDRZV1ZGY2pRbGp2ZDN5cWlWQVVlb1I2X2JYY3lTa0lZcUVJQ1dxd0VvVS1jQ3dHSEZQci1OdklOSw?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ0dUZUt5SERGRnJDRG02cVJ4MUdHd0cwNDRtOGhDWDV0VGE2Vkx2c0lvRlRIOW1XeW9wdDNTN2cyYkNfcGpyQlFFMFEyRDdLQ3dpWXVoOXY5bDlDTFpQTjVJdTVsNVZMeE9wRm9LZkNIQkZOeVl1ZDh4WEZucy1pdlMwMG1Zd1ZlNUw5SEd5dDVCS0hMbXlpM3JtT0t0a2YycmNTNWk4UWxVMTNqaTJRbktPUVNBa21uMkxScEZB?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeWh0dU5lYzFNeC1yOTRIZWpKM05aYWNoVXhwWnY1cElLTWE1TF9MNF9sdm5DeFlidXRVT0EwZzItVlJaVUd1YTg5MElLTUtZV1RDNnM3UWxPSHFkblA0dmJBLWlkZEMwb2FDRjJfc3RPbjNRM3h6T2lBWVZMWXl4WDdmWndVVlZhVm14aXZjZDhaZXZtTGNSRWhsRVg4THptOFlNMlRnWm4?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUl84RDd3RktfaXpURWYyRTNfMU9CR3pldEs5SDREbldTQ3cySkxrUTlqNzEyZFFFOE4zMEI2Tk5XNVgxa2M0d1RvUkY4bTdRUHdzcWxjUTZTLXBHbGl5MDVYQnBYY2ZNODFaa2gyN29tMjA5UWpsNDhNRDR4M2hsMzJBSlNWbW5jbUE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Universidad en Barr. Zona Oeste: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTW02SjBGT2JoWVI0Z2ZZdXlLS0VOX3RaNFN6VE5aTFh5SW16STZORFJnNEgyQ0NUS0pCTU9qQWwwM2xMUkd6SGtBZlZkeWo3bTlCUjE5cnh2Rnh1NkdPRVlia3lhQlEwbE5OQjc4YjZpOTlWRFBfS25wZmlzczIwZUJya2dwWjNkTmtVWXE0SlFudl9EdnJWZENYdVRucXkwNnVMWkVOcGVPZw?oc=5",
+     "vremya": "2026-12-16T14:36Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Villaverde en Retiro: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDFSVUpUZzdYMVh4Tk9fN1BZV3RvQkYzSEE0b3hDRjNsd193OUtTaF9Qb0x3aktzdVNFV1ZzUzZCXzA2ZjBTc3N4bVRVX081SXpza3NqZGJpUmhQNGxVdFpnSWNrTjRkWVd4UGU0bDZhWGdhSzBNejhJTXJYMzlhZ29CMVhuMDlZVGdhR0h6bnpDRkxzOHQwTVU1RTRYMFBiZG1HcUFmUFZIMVk?oc=5",
+     "vremya": "2026-12-16T14:58Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Usera en Latina: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQnAzS1RSeDlRR3ZmaWRIbkxzUHRjeDRraWZSc2FRUGZkNWk5WGZQTGNRUF9PSENBVHF6TWNvT2VnOUJhSmNoazB1aXowbDduR3Y5N1BOaGNGcEZ3OTJNbzFtaTN4WV9ENEpsOUk2V0NwaEtRWVdkclR0V25SS0JERzJXZHhzYVRnS1YxSkxXRFdtdHhjaWdGOHlPQndoWHBQQnBkaw?oc=5",
+     "vremya": "2026-12-16T18:20Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Poblats Oest en Zaidia: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQVNmT3pJOTJ1OVVnM3h3cU9hUXJraDZpYlNZMlBaTTNoWHUwamxTd2Z0SVhnckktYlItVDdfc2ljazlIRUlGRVN3UnpUdElFOExfR1ljT3c4OTlEdWhnbnlEZzg5Wi0ycUhzSTJFbTdrdTF5eHl6b0pKX1p6b1FwZlZteGQ2TFJXMjhpbl9WRlNtdGwxS0ZKNXJaS2ZEVlB3RkwzcUFjRFUtWWJkdGNyUlRmdnRhdERub3FsQVVR?oc=5",
+     "vremya": "2026-12-16T18:22Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Ciutat Vella en Gràcia: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQczFheWNtbTd2STNaSW5vLWtqSF83dUR4S3RCRkRRT0JXbDBReXllN2dqdnRRR005YTF0ck96VFFDaXFhSHNQc2FqTmtzeWZVWEdDUXpaMTJ1ZWNUN0M1U3p3aHZPWnBmQW5FZDRZV1ZGY2pRbGp2ZDN5cWlWQVVlb1I2X2JYY3lTa0lZcUVJQ1dxd0VvVS1jQ3dHSEZQci1OdklOSw?oc=5",
+     "vremya": "2026-12-16T18:25Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Benimaclet en Campanar: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ0dUZUt5SERGRnJDRG02cVJ4MUdHd0cwNDRtOGhDWDV0VGE2Vkx2c0lvRlRIOW1XeW9wdDNTN2cyYkNfcGpyQlFFMFEyRDdLQ3dpWXVoOXY5bDlDTFpQTjVJdTVsNVZMeE9wRm9LZkNIQkZOeVl1ZDh4WEZucy1pdlMwMG1Zd1ZlNUw5SEd5dDVCS0hMbXlpM3JtT0t0a2YycmNTNWk4UWxVMTNqaTJRbktPUVNBa21uMkxScEZB?oc=5",
+     "vremya": "2026-12-16T18:37Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Sant Martí en Sant Andreu: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeWh0dU5lYzFNeC1yOTRIZWpKM05aYWNoVXhwWnY1cElLTWE1TF9MNF9sdm5DeFlidXRVT0EwZzItVlJaVUd1YTg5MElLTUtZV1RDNnM3UWxPSHFkblA0dmJBLWlkZEMwb2FDRjJfc3RPbjNRM3h6T2lBWVZMWXl4WDdmWndVVlZhVm14aXZjZDhaZXZtTGNSRWhsRVg4THptOFlNMlRnWm4?oc=5",
+     "vremya": "2026-12-16T18:46Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Torrero - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUl84RDd3RktfaXpURWYyRTNfMU9CR3pldEs5SDREbldTQ3cySkxrUTlqNzEyZFFFOE4zMEI2Tk5XNVgxa2M0d1RvUkY4bTdRUHdzcWxjUTZTLXBHbGl5MDVYQnBYY2ZNODFaa2gyN29tMjA5UWpsNDhNRDR4M2hsMzJBSlNWbW5jbUE?oc=5",
+     "vremya": "2026-12-16T19:00Z"
+    }
+   ]
+  },
+  {
    "tema": "Comprobar Bonoloto: resultados de hoy, miércoles 16 de diciembre de 2026",
    "izdaniy": 1,
    "izdaniya": [
@@ -303,47 +399,6 @@
      "zagolovok": "Alerta sanitaria por la presencia de semillas tóxicas en patés: hay hasta cuatro marcas afectadas",
      "ssylka": "https://www.20minutos.es/salud/alerta-sanitaria-por-presencia-semillas-toxicas-pates-hay-cuatro-marcas-afectadas_7074478_0.html",
      "vremya": "2026-12-16T18:29Z"
-    }
-   ]
-  },
-  {
-   "tema": "Distrito Poblats Oest en Zaidia: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T14:36Z",
-   "poslednee": "2026-12-16T18:22Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTW02SjBGT2JoWVI0Z2ZZdXlLS0VOX3RaNFN6VE5aTFh5SW16STZORFJnNEgyQ0NUS0pCTU9qQWwwM2xMUkd6SGtBZlZkeWo3bTlCUjE5cnh2Rnh1NkdPRVlia3lhQlEwbE5OQjc4YjZpOTlWRFBfS25wZmlzczIwZUJya2dwWjNkTmtVWXE0SlFudl9EdnJWZENYdVRucXkwNnVMWkVOcGVPZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDFSVUpUZzdYMVh4Tk9fN1BZV3RvQkYzSEE0b3hDRjNsd193OUtTaF9Qb0x3aktzdVNFV1ZzUzZCXzA2ZjBTc3N4bVRVX081SXpza3NqZGJpUmhQNGxVdFpnSWNrTjRkWVd4UGU0bDZhWGdhSzBNejhJTXJYMzlhZ29CMVhuMDlZVGdhR0h6bnpDRkxzOHQwTVU1RTRYMFBiZG1HcUFmUFZIMVk?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQnAzS1RSeDlRR3ZmaWRIbkxzUHRjeDRraWZSc2FRUGZkNWk5WGZQTGNRUF9PSENBVHF6TWNvT2VnOUJhSmNoazB1aXowbDduR3Y5N1BOaGNGcEZ3OTJNbzFtaTN4WV9ENEpsOUk2V0NwaEtRWVdkclR0V25SS0JERzJXZHhzYVRnS1YxSkxXRFdtdHhjaWdGOHlPQndoWHBQQnBkaw?oc=5",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQVNmT3pJOTJ1OVVnM3h3cU9hUXJraDZpYlNZMlBaTTNoWHUwamxTd2Z0SVhnckktYlItVDdfc2ljazlIRUlGRVN3UnpUdElFOExfR1ljT3c4OTlEdWhnbnlEZzg5Wi0ycUhzSTJFbTdrdTF5eHl6b0pKX1p6b1FwZlZteGQ2TFJXMjhpbl9WRlNtdGwxS0ZKNXJaS2ZEVlB3RkwzcUFjRFUtWWJkdGNyUlRmdnRhdERub3FsQVVR?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Universidad en Barr. Zona Oeste: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTW02SjBGT2JoWVI0Z2ZZdXlLS0VOX3RaNFN6VE5aTFh5SW16STZORFJnNEgyQ0NUS0pCTU9qQWwwM2xMUkd6SGtBZlZkeWo3bTlCUjE5cnh2Rnh1NkdPRVlia3lhQlEwbE5OQjc4YjZpOTlWRFBfS25wZmlzczIwZUJya2dwWjNkTmtVWXE0SlFudl9EdnJWZENYdVRucXkwNnVMWkVOcGVPZw?oc=5",
-     "vremya": "2026-12-16T14:36Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Villaverde en Retiro: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDFSVUpUZzdYMVh4Tk9fN1BZV3RvQkYzSEE0b3hDRjNsd193OUtTaF9Qb0x3aktzdVNFV1ZzUzZCXzA2ZjBTc3N4bVRVX081SXpza3NqZGJpUmhQNGxVdFpnSWNrTjRkWVd4UGU0bDZhWGdhSzBNejhJTXJYMzlhZ29CMVhuMDlZVGdhR0h6bnpDRkxzOHQwTVU1RTRYMFBiZG1HcUFmUFZIMVk?oc=5",
-     "vremya": "2026-12-16T14:58Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Usera en Latina: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQnAzS1RSeDlRR3ZmaWRIbkxzUHRjeDRraWZSc2FRUGZkNWk5WGZQTGNRUF9PSENBVHF6TWNvT2VnOUJhSmNoazB1aXowbDduR3Y5N1BOaGNGcEZ3OTJNbzFtaTN4WV9ENEpsOUk2V0NwaEtRWVdkclR0V25SS0JERzJXZHhzYVRnS1YxSkxXRFdtdHhjaWdGOHlPQndoWHBQQnBkaw?oc=5",
-     "vremya": "2026-12-16T18:20Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Poblats Oest en Zaidia: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQVNmT3pJOTJ1OVVnM3h3cU9hUXJraDZpYlNZMlBaTTNoWHUwamxTd2Z0SVhnckktYlItVDdfc2ljazlIRUlGRVN3UnpUdElFOExfR1ljT3c4OTlEdWhnbnlEZzg5Wi0ycUhzSTJFbTdrdTF5eHl6b0pKX1p6b1FwZlZteGQ2TFJXMjhpbl9WRlNtdGwxS0ZKNXJaS2ZEVlB3RkwzcUFjRFUtWWJkdGNyUlRmdnRhdERub3FsQVVR?oc=5",
-     "vremya": "2026-12-16T18:22Z"
     }
    ]
   },
@@ -575,26 +630,6 @@
    ]
   },
   {
-   "tema": "📈Las pensiones se van a revalorizar en 2027, pero hay muchos mayores haciendo malabares estas navidades para llegar a fin de mes. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T15:26Z",
-   "poslednee": "2026-12-16T15:26Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMkZvQWJnaktmbzZFR2N2OHJaWmlIV3BQQ09oLUNGZFFPQW54MlpfaUFiTUdlYXNldGNyU1R6WkwyWVpJUlRwU1FWRnhhTlRTZFpVYWgyODZlNVRZMjhiMzdONXhXdVBoQTZWQVlKWGJpRzk5Yk5HYWhJTzZ2dnhDUVNRUkNTWnVW?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "📈Las pensiones se van a revalorizar en 2027, pero hay muchos mayores haciendo malabares estas navidades para llegar a fin de mes. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMkZvQWJnaktmbzZFR2N2OHJaWmlIV3BQQ09oLUNGZFFPQW54MlpfaUFiTUdlYXNldGNyU1R6WkwyWVpJUlRwU1FWRnhhTlRTZFpVYWgyODZlNVRZMjhiMzdONXhXdVBoQTZWQVlKWGJpRzk5Yk5HYWhJTzZ2dnhDUVNRUkNTWnVW?oc=5",
-     "vremya": "2026-12-16T15:26Z"
-    }
-   ]
-  },
-  {
    "tema": "El Supremo obliga a la Generalitat a entregar a Compromís información sobre el Es-Alert de la dana",
    "izdaniy": 1,
    "izdaniya": [
@@ -711,46 +746,6 @@
      "zagolovok": "Un estudio de la OCU analiza la situación de la vivienda en Castilla-La Mancha - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX1ZEcXFhYUM5V2FDOWgwYUM5TnA0VEl4U1VYVVJIT2IzOU1jbG5jVkRXZS0wMlVUMG1Zd21kU0RNdEZ2YzF2SHBQTFM5d0Q2Y0g5aUtMU0lQdmFuemJ2aDh4N2xpbGNUejVELUJtWm1NTEIwT2s2SlNXaVlKdlVZYm9QT3FtZW9jSTlUTC1qS1pmekUtTXk3TktsNFZWelNmQlYyZEtxSnVNNWhfY0Y2WHUxX2xZc01jcEhSQnpmZTBYLWl2VkRZ?oc=5",
      "vremya": "2026-12-16T14:12Z"
-    }
-   ]
-  },
-  {
-   "tema": "Flames (BME) pide al nuevo Gobierno que ponga en marcha la cuenta de ahorro e inversión",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-16T14:05Z",
-   "poslednee": "2026-12-16T14:05Z",
-   "ssylki": [
-    "https://cincodias.elpais.com/mercados-financieros/2026-12-16/flames-bme-pide-al-nuevo-gobierno-que-ponga-en-marcha-la-cuenta-de-ahorro-e-inversion.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Flames (BME) pide al nuevo Gobierno que ponga en marcha la cuenta de ahorro e inversión",
-     "ssylka": "https://cincodias.elpais.com/mercados-financieros/2026-12-16/flames-bme-pide-al-nuevo-gobierno-que-ponga-en-marcha-la-cuenta-de-ahorro-e-inversion.html",
-     "vremya": "2026-12-16T14:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "Entrega de diplomas de 'Impulsa Visión RTVE ayudas a la investigación' - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T13:53Z",
-   "poslednee": "2026-12-16T13:53Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUDByamxab19DamxZWEZtODJzRVFIaENKaE9oVTh4RDlwS1NaVFNpYzlCb3RfSkFHbTkxUWlpTUVCX0h2aTRDSkpSZnU1MFA0UmlwYkxlNDVOc251RDFCVVkyU1JET0JFMEp1UG12QW1xeFh2N3JQY3BBU3hKa3JodzFjeVJQOEZCdmlRT0dHUDBzcHFpYzN4TmtqUnlqT0UyeTRCRjYzTnZudHhoQ3lETWZUSWNWb20teXZEQmxZWlZlQzcxMkNveUphOC1wZXlseVFJYw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Entrega de diplomas de 'Impulsa Visión RTVE ayudas a la investigación' - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUDByamxab19DamxZWEZtODJzRVFIaENKaE9oVTh4RDlwS1NaVFNpYzlCb3RfSkFHbTkxUWlpTUVCX0h2aTRDSkpSZnU1MFA0UmlwYkxlNDVOc251RDFCVVkyU1JET0JFMEp1UG12QW1xeFh2N3JQY3BBU3hKa3JodzFjeVJQOEZCdmlRT0dHUDBzcHFpYzN4TmtqUnlqT0UyeTRCRjYzTnZudHhoQ3lETWZUSWNWb20teXZEQmxZWlZlQzcxMkNveUphOC1wZXlseVFJYw?oc=5",
-     "vremya": "2026-12-16T13:53Z"
     }
    ]
   }
