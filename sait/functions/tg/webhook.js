@@ -1,6 +1,6 @@
 import { PARTNERS, nextNumber, logLead } from '../../_kg/partners.js';
 import { PAID, FILE_KEYS, offerMsg, sendPaid, btnText, payUrl, PREVIEW, previewUrl, curPrice } from '../../_kg/paid.js'; // 04.12.2026: платные гайды через Stripe
-import { segQuestion, segAnswer, guideRows, shareRow, humanRow, RAZBOR_TEXT, HUMAN_TEXT } from '../../_kg/botplus.js'; // 03.12.2026: доработка бота
+import { segQuestion, segAnswer, guideRows, shareRow, humanRow, RAZBOR_TEXT, HUMAN_TEXT, vnzhStatusQ, vnzhStatusA } from '../../_kg/botplus.js'; // 03.12.2026: доработка бота
 // Публичный бот: выдаёт PDF-шпаргалки с сайта и запоминает людей (лиды).
 // Переменные в Cloudflare Pages: TG_TOKEN (секрет, вносит Евгений), ADMIN_USERNAME (Kalmykov_broker). Секрет вебхука выводится из токена.
 // Хранилище KV с привязкой BOT_KV.
@@ -64,6 +64,8 @@ async function sendGuide(env, chat, key, u) {
     chat_id: chat, text, link_preview_options: { is_disabled: true },
     reply_markup: { inline_keyboard: (NEXT[key] && !g.ua ? [[{ text: '👉 ' + nx, callback_data: 'g:' + NEXT[key] }]] : []).concat(guideRows(key, g.ua), [[{ text: '📚 Все шпаргалки и гайды', callback_data: 'menu' }]]) },
   });
+  // 16.12.2026: после шпаргалки «Защита → ВНЖ» — вопрос о статусе и переход к юристам (вместо общего вопроса)
+  if (key === 'oshibki' || key === 'oshibkiua') { await tg(env, 'sendMessage', Object.assign({ chat_id: chat }, vnzhStatusQ(!!g.ua))); return; }
   // 03.12.2026: первый раз — вопрос «Вы сейчас…», дальше шпаргалки и партнёры под человека
   if (u && !u.seg && !u.segq && !g.ua) { await tg(env, 'sendMessage', Object.assign({ chat_id: chat }, segQuestion())); u.segq = 1; if (env.BOT_KV) await env.BOT_KV.put('u:' + u.id, JSON.stringify(u)); }
 }
@@ -263,7 +265,13 @@ export async function onRequestPost({ request, env }) {
       await tg(env, 'answerCallbackQuery', { callback_query_id: q.id });
       const admin = env.BOT_KV && await env.BOT_KV.get('admin');
       const who = [q.from.first_name, q.from.last_name].filter(Boolean).join(' ') + (q.from.username ? ' @' + q.from.username : '');
-      if (data.startsWith('seg:')) {
+      if (data.startsWith('vs:')) {
+        // 16.12.2026: ответ на вопрос о статусе после шпаргалки «Защита → ВНЖ»
+        const [, vk, vl] = data.split(':'), a = vnzhStatusA(vk, vl === 'ua');
+        await remember(env, q.from, '');
+        if (a) await tg(env, 'sendMessage', Object.assign({ chat_id: qc }, a));
+        if (admin && String(qc) !== admin) await tg(env, 'sendMessage', { chat_id: admin, text: `🛂 Статус после шпаргалки ВНЖ: ${({ z: 'временная защита', v: 'другой ВНЖ', n: 'ещё не в Испании' })[vk] || vk} — ${who}` });
+      } else if (data.startsWith('seg:')) {
         // 03.12.2026: ответ на «Вы сейчас…»
         const seg = data.slice(4), u = await remember(env, q.from, '');
         if (u && env.BOT_KV) { u.seg = seg; await env.BOT_KV.put('u:' + u.id, JSON.stringify(u)); }
