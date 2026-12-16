@@ -17,6 +17,8 @@ def ua_url(path):
     p = path.strip('/')
     if p == '': return '/ua'
     if p in PAGES or p in ('yuristy', 'ipoteka'): return f'/{p}/ua'
+    if p == 'novosti': return '/novosti/ua/'
+    if p.startswith('novosti/') and (SITE / 'novosti' / 'ua' / (p.split('/', 1)[1] + '.html')).exists(): return '/novosti/ua/' + p.split('/', 1)[1]
     if p.startswith('polezno/') and (SITE / 'polezno' / 'ua' / (p.split('/', 1)[1] + '.html')).exists(): return '/polezno/ua/' + p.split('/', 1)[1]
     return None
 

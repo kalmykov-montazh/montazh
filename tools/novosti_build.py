@@ -450,6 +450,11 @@ def main(src_dir, removed_list, extra_dir=None):
         (NEWS / f"{it['slug']}.html").write_text(_h, encoding='utf-8')
     (NEWS / 'index.html').write_text(redesign_index(index_html(items)), encoding='utf-8')
     update_home(items); update_sitemap(items)
+    try:  # 16.12.2026: украинские новости на сайте /novosti/ua/ — отдельные статьи под украинский поиск (tools/novosti_ua.py)
+        import novosti_ua
+        if novosti_ua.write_ua(data): changed = True
+        novosti_ua.build(data)
+    except Exception as e: print('novosti_ua:', e)
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding='utf-8')
     links = ['обновлено ' + now.strftime('%Y-%m-%d %H:%M'), 'формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте']
     links[1] = 'формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко'
