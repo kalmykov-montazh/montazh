@@ -57,7 +57,7 @@ SSYLKI_INTL = """ССЫЛКИ В EN/ES-ВЕРСИИ (правило сайта):
 
 
 
-def s_proverkoi(system, user, proverka, tries=3, model=None, poiskov=6, max_tokens=20000):
+def s_proverkoi(system, user, proverka, tries=5, model=None, poiskov=6, max_tokens=20000):
     """Как в novosti_robot, но с большим лимитом вывода (статья UA+RU не влезает в 8000 токенов)."""
     otvet, _ = nr.claude(system, [{"role": "user", "content": user}], model=model, poiskov=poiskov,
                          search=poiskov > 0, max_tokens=max_tokens)
@@ -70,9 +70,16 @@ def s_proverkoi(system, user, proverka, tries=3, model=None, poiskov=6, max_toke
             break
         pravka = ("Вот твой готовый ответ:\n\n" + otvet + "\n\nПроверка нашла ошибки. Исправь их, сохрани смысл, факты, "
                   "ссылки и формат целиком (строки-ключи и блоки ===…=== как раньше). Пришли ответ целиком, от начала до ===КОНЕЦ===.\n\n"
-                  + otchet)
+                  + otchet + "\n\n" + PRAVILA_PRAVKI)
         otvet, _ = nr.claude(system, [{"role": "user", "content": pravka}], search=False, model=model, max_tokens=max_tokens)
     return otvet, False
+
+PRAVILA_PRAVKI = """ВАЖНО при правке: исправляя одно, не добавляй другое. Во ВСЁМ тексте до «Часті питання» одновременно:
+тире (— и –) максимум одно на весь текст, вместо тире пиши запятую, точку или «це»; двоеточие максимум одно, вместо
+двоеточия перед списком или пояснением закончи фразу точкой; кавычки только для прямой речи, названия пиши без кавычек;
+никаких «не X, а Y» и «…, а не …», говори прямо, что есть. Короткие обрывки вроде «Працює так.» допиши в целое предложение.
+Перед ответом сам пересчитай тире и двоеточия."""
+
 
 def log(s):
     nr.log(s)
@@ -105,7 +112,10 @@ def chego_net(slug):
 def vybrat():
     vse = sorted(p.stem for p in (S / "polezno/_src").glob("*.md"))
     po_poryadku = [s for s in PORYADOK if s in vse] + [s for s in vse if s not in PORYADOK]
+    neudachi = ZHURNAL.read_text(encoding="utf-8") if ZHURNAL.exists() else ""
     for s in po_poryadku:
+        if neudachi.count(f"НЕ ВЫШЛО: {s} ") >= 2:  # дважды не вышло — не застреваем, идём дальше
+            continue
         n = chego_net(s)
         if n:
             return s, n
@@ -243,12 +253,17 @@ def main():
     _, _, ru_body = shapka(ru_text)
     log(f"статья {slug}, нет: {', '.join(net)}")
     gotovo, adresa, alt = {}, [], {}
+    ne_vyshlo = []
     for lang in net:
         fajl = napisat(lang, slug, ru_text, ru_body)
         if not fajl:
-            zhurnal(f"НЕ ВЫШЛО: {slug} — {lang} не прошёл проверку за 3 попытки")
-            return 1
+            ne_vyshlo.append(lang)
+            continue
         gotovo[lang] = fajl
+    if ne_vyshlo:
+        zhurnal(f"НЕ ВЫШЛО: {slug} — {', '.join(ne_vyshlo)} не прошёл проверку за 5 попыток")
+    if not gotovo:
+        return 1
     # адреса EN/ES
     slugs = {}
     for lang in ("EN", "ES"):
