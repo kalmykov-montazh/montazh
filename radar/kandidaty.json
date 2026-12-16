@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-16T20:05Z",
+ "obnovleno": "2026-12-16T20:26Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 19 свежих",
-  "RTVE: 8 подходящих из 99 свежих",
-  "El País: 1 подходящих из 10 свежих",
-  "El Mundo: 1 подходящих из 9 свежих",
-  "20minutos: 4 подходящих из 24 свежих",
-  "Europa Press: 1 подходящих из 1 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "EFE: 2 подходящих из 16 свежих",
+  "RTVE: 8 подходящих из 90 свежих",
+  "El País: 1 подходящих из 12 свежих",
+  "El Mundo: 1 подходящих из 8 свежих",
+  "20minutos: 2 подходящих из 21 свежих",
+  "Europa Press: 1 подходящих из 3 свежих",
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "Mañana arranca la negociación de PP y Vox con el Gobierno para el traspaso de poderes",
+   "tema": "El Frente Amplio elige como portavoz en el Congreso a Colau - RTVE.es",
    "izdaniy": 5,
    "izdaniya": [
     "20minutos",
@@ -22,13 +22,16 @@
     "RTVE"
    ],
    "pervoe": "2026-12-16T15:38Z",
-   "poslednee": "2026-12-16T17:09Z",
+   "poslednee": "2026-12-16T18:25Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
     "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX01ybWsxWDd5R3VqZ1pDbkdNTC10UWRoME9iaVA0VzhNSW92dXpOTEpoczNyTVlIenJCTm4wckVwdnZjOW1QdHJnWnMzNG1BYjFiUUNBRXdDSXBWOGdHRFlVVGVJZklGSk1aVkU0V29yejhKdmlIQWFIOXZ4R1Y3dEZfWW1iSTlPOTRvdw?oc=5",
     "https://www.20minutos.es/nacional/quien-es-montserrat-lluis-vox-traspaso-poderes-gobierno_7050502_0.html",
-    "https://www.expansion.com/economia/2026/12/16/manana-arranca-negociacion-pp-vox-gobierno-traspaso-poderes.html"
+    "https://www.expansion.com/economia/2026/12/16/manana-arranca-negociacion-pp-vox-gobierno-traspaso-poderes.html",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmNjaGVMZnY5VWVoVnJUX3o0NGxiUHBUZnNPZ0p5OUN6OHVleHVZTnUzZkZrblZpUzR0Um0wOWlqVHZBdkVVQWNiQzNGMmZQenR5V0ttMWpBMGtGbkxXX1RESE1EZUJaUTVvb0tTLV91NmFkYTVJYzdtanFDNmE1VVJJMG8?oc=5",
+    "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html",
+    "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html"
    ],
    "zametki": [
     {
@@ -60,6 +63,30 @@
      "zagolovok": "Mañana arranca la negociación de PP y Vox con el Gobierno para el traspaso de poderes",
      "ssylka": "https://www.expansion.com/economia/2026/12/16/manana-arranca-negociacion-pp-vox-gobierno-traspaso-poderes.html",
      "vremya": "2026-12-16T17:09Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Colau afirma que Frente Amplio no dará ni un minuto de tregua al «Gobierno de la Kitchen» - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmNjaGVMZnY5VWVoVnJUX3o0NGxiUHBUZnNPZ0p5OUN6OHVleHVZTnUzZkZrblZpUzR0Um0wOWlqVHZBdkVVQWNiQzNGMmZQenR5V0ttMWpBMGtGbkxXX1RESE1EZUJaUTVvb0tTLV91NmFkYTVJYzdtanFDNmE1VVJJMG8?oc=5",
+     "vremya": "2026-12-16T17:40Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Colau será la portavoz en el Congreso de un Frente Amplio que buscará atraer a votantes de PP y Vox \"perjudicados\" por sus políticas",
+     "ssylka": "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html",
+     "vremya": "2026-12-16T18:16Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Colau será la portavoz en el Congreso de un Frente Amplio que buscará atraer a votantes de PP y Vox",
+     "ssylka": "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html",
+     "vremya": "2026-12-16T18:16Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Frente Amplio elige como portavoz en el Congreso a Colau - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNTB2aG5QNVQ0T09SVDB1N19KbjAzdUdpa2lLSU1OQzdIZlp1SldIVjFjVHdFUVlFcTQ0eFBZWlFqby16U2lHazhLZ0I1UnJoRVE3bEF1SktUQ2Y5b0sxRXZHNEVjUUVPcmU3SERkY29VNnFCZHA0WTN2LUxvbVV0SW9tUnFFR1dBenI4MWJGRjh3azRnNlRhYWxVR0ZfZ00?oc=5",
+     "vremya": "2026-12-16T18:25Z"
     }
    ]
   },
@@ -103,70 +130,6 @@
      "zagolovok": "El Frente Amplio nombra a Colau portavoz en el Congreso y aplaza los roles de Emilio Delgado y los demás partidos en el grupo",
      "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b22db9d21efa0fd518b4590.html",
      "vremya": "2026-12-16T18:45Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Frente Amplio elige como portavoz en el Congreso a Colau - RTVE.es",
-   "izdaniy": 3,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T14:16Z",
-   "poslednee": "2026-12-16T18:25Z",
-   "ssylki": [
-    "https://www.20minutos.es/internacional/macron-arropa-zelenski-frente-trump-con-nuevas-ayudas-militares-un-escudo-antimisiles-para-ucrania_7074316_0.html",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDhqbm9hQXNacWRWUk11WkxWUnN0bkwtME55RXVMQ2FTZ2VaelZZQ0RjMmlIb0dvOHh5RGNpWE8xT1ZRalFHWEFhWHlXc2taYmR5bXRIQjQ4V1R6UXJjVjZCQm1BM2p2Wm1lZEpBZlZVdkhwMkxmQkVRUFdGRV8yQVBfbnY4Mng5Q19rUHlwdDMySm9PVTBwd0VSdw?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmNjaGVMZnY5VWVoVnJUX3o0NGxiUHBUZnNPZ0p5OUN6OHVleHVZTnUzZkZrblZpUzR0Um0wOWlqVHZBdkVVQWNiQzNGMmZQenR5V0ttMWpBMGtGbkxXX1RESE1EZUJaUTVvb0tTLV91NmFkYTVJYzdtanFDNmE1VVJJMG8?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYU1EdHczaF9ndDN4VlM2R0F4X1VxZmtUYndFRlJoMmlvb0tiS2ktSXhOTm5JOTFZZWZ0WlM5TGFBU0JkWHN0dmZMaGZ0RG5PMTZ2cWh6ekVRRVh4SjN4anVhYW9BLUFrTXdTZ1pOVDNaRFFhM2pSUHNjZWZwNGVXVERkTEVZOF9WRUV0S1pkSmdaMDFnYUh0bDE0bGdKb21OU0ZSUV9FT0ZRcGM?oc=5",
-    "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html",
-    "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNTB2aG5QNVQ0T09SVDB1N19KbjAzdUdpa2lLSU1OQzdIZlp1SldIVjFjVHdFUVlFcTQ0eFBZWlFqby16U2lHazhLZ0I1UnJoRVE3bEF1SktUQ2Y5b0sxRXZHNEVjUUVPcmU3SERkY29VNnFCZHA0WTN2LUxvbVV0SW9tUnFFR1dBenI4MWJGRjh3azRnNlRhYWxVR0ZfZ00?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Macron arropa a Zelenski frente a Trump con nuevas ayudas militares y un escudo antimisiles para Ucrania",
-     "ssylka": "https://www.20minutos.es/internacional/macron-arropa-zelenski-frente-trump-con-nuevas-ayudas-militares-un-escudo-antimisiles-para-ucrania_7074316_0.html",
-     "vremya": "2026-12-16T14:16Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Macron anuncia nuevas ayudas militares a Ucrania y asegura que Rusia se ha estancado - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDhqbm9hQXNacWRWUk11WkxWUnN0bkwtME55RXVMQ2FTZ2VaelZZQ0RjMmlIb0dvOHh5RGNpWE8xT1ZRalFHWEFhWHlXc2taYmR5bXRIQjQ4V1R6UXJjVjZCQm1BM2p2Wm1lZEpBZlZVdkhwMkxmQkVRUFdGRV8yQVBfbnY4Mng5Q19rUHlwdDMySm9PVTBwd0VSdw?oc=5",
-     "vremya": "2026-12-16T16:55Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Colau afirma que Frente Amplio no dará ni un minuto de tregua al «Gobierno de la Kitchen» - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmNjaGVMZnY5VWVoVnJUX3o0NGxiUHBUZnNPZ0p5OUN6OHVleHVZTnUzZkZrblZpUzR0Um0wOWlqVHZBdkVVQWNiQzNGMmZQenR5V0ttMWpBMGtGbkxXX1RESE1EZUJaUTVvb0tTLV91NmFkYTVJYzdtanFDNmE1VVJJMG8?oc=5",
-     "vremya": "2026-12-16T17:40Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Scott Bessent reitera a Macron la oposición de EE.UU. al impuesto europeo a las tecnológicas - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYU1EdHczaF9ndDN4VlM2R0F4X1VxZmtUYndFRlJoMmlvb0tiS2ktSXhOTm5JOTFZZWZ0WlM5TGFBU0JkWHN0dmZMaGZ0RG5PMTZ2cWh6ekVRRVh4SjN4anVhYW9BLUFrTXdTZ1pOVDNaRFFhM2pSUHNjZWZwNGVXVERkTEVZOF9WRUV0S1pkSmdaMDFnYUh0bDE0bGdKb21OU0ZSUV9FT0ZRcGM?oc=5",
-     "vremya": "2026-12-16T17:56Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Colau será la portavoz en el Congreso de un Frente Amplio que buscará atraer a votantes de PP y Vox \"perjudicados\" por sus políticas",
-     "ssylka": "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html",
-     "vremya": "2026-12-16T18:16Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Colau será la portavoz en el Congreso de un Frente Amplio que buscará atraer a votantes de PP y Vox",
-     "ssylka": "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html",
-     "vremya": "2026-12-16T18:16Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Frente Amplio elige como portavoz en el Congreso a Colau - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNTB2aG5QNVQ0T09SVDB1N19KbjAzdUdpa2lLSU1OQzdIZlp1SldIVjFjVHdFUVlFcTQ0eFBZWlFqby16U2lHazhLZ0I1UnJoRVE3bEF1SktUQ2Y5b0sxRXZHNEVjUUVPcmU3SERkY29VNnFCZHA0WTN2LUxvbVV0SW9tUnFFR1dBenI4MWJGRjh3azRnNlRhYWxVR0ZfZ00?oc=5",
-     "vremya": "2026-12-16T18:25Z"
     }
    ]
   },
@@ -239,9 +202,9 @@
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQnAzS1RSeDlRR3ZmaWRIbkxzUHRjeDRraWZSc2FRUGZkNWk5WGZQTGNRUF9PSENBVHF6TWNvT2VnOUJhSmNoazB1aXowbDduR3Y5N1BOaGNGcEZ3OTJNbzFtaTN4WV9ENEpsOUk2V0NwaEtRWVdkclR0V25SS0JERzJXZHhzYVRnS1YxSkxXRFdtdHhjaWdGOHlPQndoWHBQQnBkaw?oc=5",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQVNmT3pJOTJ1OVVnM3h3cU9hUXJraDZpYlNZMlBaTTNoWHUwamxTd2Z0SVhnckktYlItVDdfc2ljazlIRUlGRVN3UnpUdElFOExfR1ljT3c4OTlEdWhnbnlEZzg5Wi0ycUhzSTJFbTdrdTF5eHl6b0pKX1p6b1FwZlZteGQ2TFJXMjhpbl9WRlNtdGwxS0ZKNXJaS2ZEVlB3RkwzcUFjRFUtWWJkdGNyUlRmdnRhdERub3FsQVVR?oc=5",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQczFheWNtbTd2STNaSW5vLWtqSF83dUR4S3RCRkRRT0JXbDBReXllN2dqdnRRR005YTF0ck96VFFDaXFhSHNQc2FqTmtzeWZVWEdDUXpaMTJ1ZWNUN0M1U3p3aHZPWnBmQW5FZDRZV1ZGY2pRbGp2ZDN5cWlWQVVlb1I2X2JYY3lTa0lZcUVJQ1dxd0VvVS1jQ3dHSEZQci1OdklOSw?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOGVDeGN1Sm1scXpBTHpnYm1Ib003ZWZRSFU4OG1nZjc0TFhOc1NoMjBlbXNlZW5tendtSi1QdklDYWl4U21BMlBoMTQ0bWZqdk9JSkkwOWNGdmhBR1h2NE0zT1RuYnJ5Q3RjUVJXNzA1SER3ekpkQzVkU2lNR3J3RG9FaGtFak5QOFBrc2JBaWlLS0YwSTBTM1RPWQ?oc=5",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ0dUZUt5SERGRnJDRG02cVJ4MUdHd0cwNDRtOGhDWDV0VGE2Vkx2c0lvRlRIOW1XeW9wdDNTN2cyYkNfcGpyQlFFMFEyRDdLQ3dpWXVoOXY5bDlDTFpQTjVJdTVsNVZMeE9wRm9LZkNIQkZOeVl1ZDh4WEZucy1pdlMwMG1Zd1ZlNUw5SEd5dDVCS0hMbXlpM3JtT0t0a2YycmNTNWk4UWxVMTNqaTJRbktPUVNBa21uMkxScEZB?oc=5",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeWh0dU5lYzFNeC1yOTRIZWpKM05aYWNoVXhwWnY1cElLTWE1TF9MNF9sdm5DeFlidXRVT0EwZzItVlJaVUd1YTg5MElLTUtZV1RDNnM3UWxPSHFkblA0dmJBLWlkZEMwb2FDRjJfc3RPbjNRM3h6T2lBWVZMWXl4WDdmWndVVlZhVm14aXZjZDhaZXZtTGNSRWhsRVg4THptOFlNMlRnWm4?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUl84RDd3RktfaXpURWYyRTNfMU9CR3pldEs5SDREbldTQ3cySkxrUTlqNzEyZFFFOE4zMEI2Tk5XNVgxa2M0d1RvUkY4bTdRUHdzcWxjUTZTLXBHbGl5MDVYQnBYY2ZNODFaa2gyN29tMjA5UWpsNDhNRDR4M2hsMzJBSlNWbW5jbUE?oc=5"
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNODZxQ3FVeTl5aGNVUU81cVI1Mm51dnlEM0FsaWtSR1F6YW92VFA3LXN1aWl1MHhaXzRCVmw0clRNUGljcnBlOGk5WEhVbDRac3ZiVmhMNmNtc2FaeVI3ZFQ2WDZ0MHV4ZUlQdE52V21oTHRUb0pSenZqN2NubUU3V25rU1VKV29uTjhtQzVicEE?oc=5"
    ],
    "zametki": [
     {
@@ -276,9 +239,27 @@
     },
     {
      "izd": "RTVE",
+     "zagolovok": "Distrito Ciudad-Jardín en Ciudad-Jardín: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOGVDeGN1Sm1scXpBTHpnYm1Ib003ZWZRSFU4OG1nZjc0TFhOc1NoMjBlbXNlZW5tendtSi1QdklDYWl4U21BMlBoMTQ0bWZqdk9JSkkwOWNGdmhBR1h2NE0zT1RuYnJ5Q3RjUVJXNzA1SER3ekpkQzVkU2lNR3J3RG9FaGtFak5QOFBrc2JBaWlLS0YwSTBTM1RPWQ?oc=5",
+     "vremya": "2026-12-16T18:34Z"
+    },
+    {
+     "izd": "RTVE",
      "zagolovok": "Distrito Benimaclet en Campanar: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ0dUZUt5SERGRnJDRG02cVJ4MUdHd0cwNDRtOGhDWDV0VGE2Vkx2c0lvRlRIOW1XeW9wdDNTN2cyYkNfcGpyQlFFMFEyRDdLQ3dpWXVoOXY5bDlDTFpQTjVJdTVsNVZMeE9wRm9LZkNIQkZOeVl1ZDh4WEZucy1pdlMwMG1Zd1ZlNUw5SEd5dDVCS0hMbXlpM3JtT0t0a2YycmNTNWk4UWxVMTNqaTJRbktPUVNBa21uMkxScEZB?oc=5",
      "vremya": "2026-12-16T18:37Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Listado de municipios de Bizkaia en Elecciones Generales 2016 al Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNODZxQ3FVeTl5aGNVUU81cVI1Mm51dnlEM0FsaWtSR1F6YW92VFA3LXN1aWl1MHhaXzRCVmw0clRNUGljcnBlOGk5WEhVbDRac3ZiVmhMNmNtc2FaeVI3ZFQ2WDZ0MHV4ZUlQdE52V21oTHRUb0pSenZqN2NubUU3V25rU1VKV29uTjhtQzVicEE?oc=5",
+     "vremya": "2026-12-16T18:37Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Carabanchel en Centro: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRUMzRGdURDY4TFEwcXlScnZnSkZuSmNXWXNGLTBROUs4RFZSRW1xeXJWeDdOeEF6VkxDcTl5NTFha0IzMm14TmJvbzA4LVRVbncxZTlEYkVCdTJoaFdaU1YzNkxiSDlyTDdvcTFtVXQ5eGxxX2h1Z0plaWFoVVlVN3RYWGZNMURRQWR0dW9mSVEyRVIxVElFZ1JEZHdvYkJSUE1rZDNjaEtOckhv?oc=5",
+     "vremya": "2026-12-16T18:38Z"
     },
     {
      "izd": "RTVE",
@@ -399,6 +380,33 @@
      "zagolovok": "Alerta sanitaria por la presencia de semillas tóxicas en patés: hay hasta cuatro marcas afectadas",
      "ssylka": "https://www.20minutos.es/salud/alerta-sanitaria-por-presencia-semillas-toxicas-pates-hay-cuatro-marcas-afectadas_7074478_0.html",
      "vremya": "2026-12-16T18:29Z"
+    }
+   ]
+  },
+  {
+   "tema": "Scott Bessent reitera a Macron la oposición de EE.UU. al impuesto europeo a las tecnológicas - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-16T16:55Z",
+   "poslednee": "2026-12-16T17:56Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDhqbm9hQXNacWRWUk11WkxWUnN0bkwtME55RXVMQ2FTZ2VaelZZQ0RjMmlIb0dvOHh5RGNpWE8xT1ZRalFHWEFhWHlXc2taYmR5bXRIQjQ4V1R6UXJjVjZCQm1BM2p2Wm1lZEpBZlZVdkhwMkxmQkVRUFdGRV8yQVBfbnY4Mng5Q19rUHlwdDMySm9PVTBwd0VSdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYU1EdHczaF9ndDN4VlM2R0F4X1VxZmtUYndFRlJoMmlvb0tiS2ktSXhOTm5JOTFZZWZ0WlM5TGFBU0JkWHN0dmZMaGZ0RG5PMTZ2cWh6ekVRRVh4SjN4anVhYW9BLUFrTXdTZ1pOVDNaRFFhM2pSUHNjZWZwNGVXVERkTEVZOF9WRUV0S1pkSmdaMDFnYUh0bDE0bGdKb21OU0ZSUV9FT0ZRcGM?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Macron anuncia nuevas ayudas militares a Ucrania y asegura que Rusia se ha estancado - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDhqbm9hQXNacWRWUk11WkxWUnN0bkwtME55RXVMQ2FTZ2VaelZZQ0RjMmlIb0dvOHh5RGNpWE8xT1ZRalFHWEFhWHlXc2taYmR5bXRIQjQ4V1R6UXJjVjZCQm1BM2p2Wm1lZEpBZlZVdkhwMkxmQkVRUFdGRV8yQVBfbnY4Mng5Q19rUHlwdDMySm9PVTBwd0VSdw?oc=5",
+     "vremya": "2026-12-16T16:55Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Scott Bessent reitera a Macron la oposición de EE.UU. al impuesto europeo a las tecnológicas - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYU1EdHczaF9ndDN4VlM2R0F4X1VxZmtUYndFRlJoMmlvb0tiS2ktSXhOTm5JOTFZZWZ0WlM5TGFBU0JkWHN0dmZMaGZ0RG5PMTZ2cWh6ekVRRVh4SjN4anVhYW9BLUFrTXdTZ1pOVDNaRFFhM2pSUHNjZWZwNGVXVERkTEVZOF9WRUV0S1pkSmdaMDFnYUh0bDE0bGdKb21OU0ZSUV9FT0ZRcGM?oc=5",
+     "vremya": "2026-12-16T17:56Z"
     }
    ]
   },
@@ -726,26 +734,6 @@
      "zagolovok": "Save the Children alerta sobre la exposición de los menores a discursos misóginos por internet - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOenBzeUFsT2dPNy1zaVZBM1RDeDlUazd6QkdqcHVsb2RnbEF2czNiWXpsM2l1YnlJeGo4OFVGQlNvU1lVc2QzaVJtRmhoeVNqZnFuRG1GTkJERlk4YVNVbktiVm5nSllfVW0tblpGZ19uR3hRRThjTkNYdm9WWl9kVUJPM3oxWVhyTE85djJNNU05MXpTRWt6eHowLWYtSThTa1BxRXZHRGF6b3U2SC0tYkRSc3lCNW5CMy1lLUdzTXpCZGs?oc=5",
      "vremya": "2026-12-16T14:27Z"
-    }
-   ]
-  },
-  {
-   "tema": "Un estudio de la OCU analiza la situación de la vivienda en Castilla-La Mancha - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T14:12Z",
-   "poslednee": "2026-12-16T14:12Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX1ZEcXFhYUM5V2FDOWgwYUM5TnA0VEl4U1VYVVJIT2IzOU1jbG5jVkRXZS0wMlVUMG1Zd21kU0RNdEZ2YzF2SHBQTFM5d0Q2Y0g5aUtMU0lQdmFuemJ2aDh4N2xpbGNUejVELUJtWm1NTEIwT2s2SlNXaVlKdlVZYm9QT3FtZW9jSTlUTC1qS1pmekUtTXk3TktsNFZWelNmQlYyZEtxSnVNNWhfY0Y2WHUxX2xZc01jcEhSQnpmZTBYLWl2VkRZ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Un estudio de la OCU analiza la situación de la vivienda en Castilla-La Mancha - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX1ZEcXFhYUM5V2FDOWgwYUM5TnA0VEl4U1VYVVJIT2IzOU1jbG5jVkRXZS0wMlVUMG1Zd21kU0RNdEZ2YzF2SHBQTFM5d0Q2Y0g5aUtMU0lQdmFuemJ2aDh4N2xpbGNUejVELUJtWm1NTEIwT2s2SlNXaVlKdlVZYm9QT3FtZW9jSTlUTC1qS1pmekUtTXk3TktsNFZWelNmQlYyZEtxSnVNNWhfY0Y2WHUxX2xZc01jcEhSQnpmZTBYLWl2VkRZ?oc=5",
-     "vremya": "2026-12-16T14:12Z"
     }
    ]
   }
