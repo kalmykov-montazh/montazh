@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-16T10:59Z",
+ "obnovleno": "2026-12-16T11:19Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 3 подходящих из 27 свежих",
-  "RTVE: 1 подходящих из 65 свежих",
-  "El País: 0 подходящих из 13 свежих",
-  "El Mundo: 4 подходящих из 10 свежих",
-  "20minutos: 0 подходящих из 34 свежих",
-  "Europa Press: 3 подходящих из 5 свежих",
-  "Expansión: 0 подходящих из 2 свежих"
+  "RTVE: 1 подходящих из 85 свежих",
+  "El País: 1 подходящих из 14 свежих",
+  "El Mundo: 4 подходящих из 9 свежих",
+  "20minutos: 1 подходящих из 33 свежих",
+  "Europa Press: 2 подходящих из 6 свежих",
+  "Expansión: 0 подходящих из 3 свежих"
  ],
  "temy": [
   {
@@ -70,6 +70,41 @@
    ]
   },
   {
+   "tema": "El PSOE pide la entrada en prisión de Fernández Díaz y todos los aliados del Gobierno ven \"gravísima\" la sentencia de Kitchen",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-16T09:32Z",
+   "poslednee": "2026-12-16T11:11Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-gobierno-critica-reaccion-feijoo-kitchen-denuncia-intento-censura-mandar-callar-psoe-20261216103236.html",
+    "https://www.europapress.es/madrid/noticia-fiscalia-abre-diligencias-denuncia-psoe-obras-vivienda-donde-reside-feijoo-20261216112753.html",
+    "https://www.elmundo.es/espana/2026/12/16/6b226fe9fdddff89398b45b8.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno critica la reacción de Feijóo por 'Kitchen' y denuncia su intento de \"censura\" por \"mandar a callar\" al PSOE",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-critica-reaccion-feijoo-kitchen-denuncia-intento-censura-mandar-callar-psoe-20261216103236.html",
+     "vremya": "2026-12-16T09:32Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Fiscalía abre diligencias tras la denuncia del PSOE por las obras en la vivienda donde reside Feijóo",
+     "ssylka": "https://www.europapress.es/madrid/noticia-fiscalia-abre-diligencias-denuncia-psoe-obras-vivienda-donde-reside-feijoo-20261216112753.html",
+     "vremya": "2026-12-16T10:27Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El PSOE pide la entrada en prisión de Fernández Díaz y todos los aliados del Gobierno ven \"gravísima\" la sentencia de Kitchen",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b226fe9fdddff89398b45b8.html",
+     "vremya": "2026-12-16T11:11Z"
+    }
+   ]
+  },
+  {
    "tema": "La Aemet avisa de la llegada de lluvias, frío, niebla, oleaje y fuertes vientos a España con nueve comunidades en alerta",
    "izdaniy": 2,
    "izdaniya": [
@@ -125,6 +160,26 @@
    ]
   },
   {
+   "tema": "La jueza que investiga la filtración del audio manipulado de la dana rechaza imputar a la exconsejera Pradas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-16T10:55Z",
+   "poslednee": "2026-12-16T10:55Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-16/la-jueza-que-investiga-la-filtracion-del-audio-de-la-dana-rechaza-imputar-a-la-exconsejera-pradas.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "La jueza que investiga la filtración del audio manipulado de la dana rechaza imputar a la exconsejera Pradas",
+     "ssylka": "https://elpais.com/espana/2026-12-16/la-jueza-que-investiga-la-filtracion-del-audio-de-la-dana-rechaza-imputar-a-la-exconsejera-pradas.html",
+     "vremya": "2026-12-16T10:55Z"
+    }
+   ]
+  },
+  {
    "tema": "Aemet ya tiene previsión para la Nochebuena y anticipa un \"vuelco meteorológico\"",
    "izdaniy": 1,
    "izdaniya": [
@@ -145,29 +200,22 @@
    ]
   },
   {
-   "tema": "Fiscalía abre diligencias tras la denuncia del PSOE por las obras en la vivienda donde reside Feijóo",
+   "tema": "¿Qué tiempo va a hacer en Nochebuena y Navidad? Los meteorólogos de la Aemet ya tienen el primer avance",
    "izdaniy": 1,
    "izdaniya": [
-    "Europa Press"
+    "20minutos"
    ],
-   "pervoe": "2026-12-16T09:32Z",
-   "poslednee": "2026-12-16T10:27Z",
+   "pervoe": "2026-12-16T10:43Z",
+   "poslednee": "2026-12-16T10:43Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-gobierno-critica-reaccion-feijoo-kitchen-denuncia-intento-censura-mandar-callar-psoe-20261216103236.html",
-    "https://www.europapress.es/madrid/noticia-fiscalia-abre-diligencias-denuncia-psoe-obras-vivienda-donde-reside-feijoo-20261216112753.html"
+    "https://www.20minutos.es/medio-ambiente/prevision-aemet-para-navidad-lluvias-nevadas-ante-nochebuena-que-registrara-hasta-20oc-mediterraneo_7074148_0.html"
    ],
    "zametki": [
     {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno critica la reacción de Feijóo por 'Kitchen' y denuncia su intento de \"censura\" por \"mandar a callar\" al PSOE",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-critica-reaccion-feijoo-kitchen-denuncia-intento-censura-mandar-callar-psoe-20261216103236.html",
-     "vremya": "2026-12-16T09:32Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Fiscalía abre diligencias tras la denuncia del PSOE por las obras en la vivienda donde reside Feijóo",
-     "ssylka": "https://www.europapress.es/madrid/noticia-fiscalia-abre-diligencias-denuncia-psoe-obras-vivienda-donde-reside-feijoo-20261216112753.html",
-     "vremya": "2026-12-16T10:27Z"
+     "izd": "20minutos",
+     "zagolovok": "¿Qué tiempo va a hacer en Nochebuena y Navidad? Los meteorólogos de la Aemet ya tienen el primer avance",
+     "ssylka": "https://www.20minutos.es/medio-ambiente/prevision-aemet-para-navidad-lluvias-nevadas-ante-nochebuena-que-registrara-hasta-20oc-mediterraneo_7074148_0.html",
+     "vremya": "2026-12-16T10:43Z"
     }
    ]
   },
