@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-16T21:06Z",
+ "obnovleno": "2026-12-16T21:26Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 19 свежих",
-  "RTVE: 3 подходящих из 99 свежих",
-  "El País: 1 подходящих из 7 свежих",
+  "EFE: 0 подходящих из 17 свежих",
+  "RTVE: 4 подходящих из 98 свежих",
+  "El País: 1 подходящих из 8 свежих",
   "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 0 подходящих из 17 свежих",
+  "20minutos: 0 подходящих из 16 свежих",
   "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
@@ -162,40 +162,13 @@
    ]
   },
   {
-   "tema": "Voluntarios llevan música y alegría a los mayores de una residencia en Sevilla - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T15:26Z",
-   "poslednee": "2026-12-16T19:28Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMkZvQWJnaktmbzZFR2N2OHJaWmlIV3BQQ09oLUNGZFFPQW54MlpfaUFiTUdlYXNldGNyU1R6WkwyWVpJUlRwU1FWRnhhTlRTZFpVYWgyODZlNVRZMjhiMzdONXhXdVBoQTZWQVlKWGJpRzk5Yk5HYWhJTzZ2dnhDUVNRUkNTWnVW?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcHVOeXdiT0dYWlNzVXJiVGR5MG1nY3N3YlVPRFVPd1JEX2Uzc3NRSmN0am8yYkxqenZ2QmVkUVZBeDlFQVFaV2VfUEhGTC1KRkRBTW9uSkZZOG9CczFhOVZrcGFjUGdiMnU5aEFwczBIU3RZXzkyLVhzREN6WExNOF9ZcXM?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "📈Las pensiones se van a revalorizar en 2027, pero hay muchos mayores haciendo malabares estas navidades para llegar a fin de mes. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMkZvQWJnaktmbzZFR2N2OHJaWmlIV3BQQ09oLUNGZFFPQW54MlpfaUFiTUdlYXNldGNyU1R6WkwyWVpJUlRwU1FWRnhhTlRTZFpVYWgyODZlNVRZMjhiMzdONXhXdVBoQTZWQVlKWGJpRzk5Yk5HYWhJTzZ2dnhDUVNRUkNTWnVW?oc=5",
-     "vremya": "2026-12-16T15:26Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Voluntarios llevan música y alegría a los mayores de una residencia en Sevilla - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcHVOeXdiT0dYWlNzVXJiVGR5MG1nY3N3YlVPRFVPd1JEX2Uzc3NRSmN0am8yYkxqenZ2QmVkUVZBeDlFQVFaV2VfUEhGTC1KRkRBTW9uSkZZOG9CczFhOVZrcGFjUGdiMnU5aEFwczBIU3RZXzkyLVhzREN6WExNOF9ZcXM?oc=5",
-     "vremya": "2026-12-16T19:28Z"
-    }
-   ]
-  },
-  {
-   "tema": "Distrito Chamartín en Chamberí: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+   "tema": "Nervión en Sevilla: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
    ],
    "pervoe": "2026-12-16T18:20Z",
-   "poslednee": "2026-12-16T19:19Z",
+   "poslednee": "2026-12-16T19:33Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQnAzS1RSeDlRR3ZmaWRIbkxzUHRjeDRraWZSc2FRUGZkNWk5WGZQTGNRUF9PSENBVHF6TWNvT2VnOUJhSmNoazB1aXowbDduR3Y5N1BOaGNGcEZ3OTJNbzFtaTN4WV9ENEpsOUk2V0NwaEtRWVdkclR0V25SS0JERzJXZHhzYVRnS1YxSkxXRFdtdHhjaWdGOHlPQndoWHBQQnBkaw?oc=5",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQVNmT3pJOTJ1OVVnM3h3cU9hUXJraDZpYlNZMlBaTTNoWHUwamxTd2Z0SVhnckktYlItVDdfc2ljazlIRUlGRVN3UnpUdElFOExfR1ljT3c4OTlEdWhnbnlEZzg5Wi0ycUhzSTJFbTdrdTF5eHl6b0pKX1p6b1FwZlZteGQ2TFJXMjhpbl9WRlNtdGwxS0ZKNXJaS2ZEVlB3RkwzcUFjRFUtWWJkdGNyUlRmdnRhdERub3FsQVVR?oc=5",
@@ -266,6 +239,39 @@
      "zagolovok": "Distrito Chamartín en Chamberí: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUXFuV1FsYUtBZE1WWnVNb0I0VUVyVHJmcXgxa0dBaU0ydE5iSHd3c3hlNFZ3MVUzcWotWTJ0b0ZwTXFoTU1qbzhHdWhDeER6QWg0NmhSX3YtOVo0NU90MlJSTGJJUlRtRnNxdDdFY05ZeGJKMWZFaFZFdUJUVDRJMTZBREh6UmdMQmVEUnJlem1Bdkh3RkpwY213YmFQWFZTSFU2aWZRRkFjR21l?oc=5",
      "vremya": "2026-12-16T19:19Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Nervión en Sevilla: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd0tDQWdCbDMtYkd4cnhQV0VuWEZXc1hHbkx5WWx4dVV3dnFNaDA5RXdkSkRKXzNXSVR2WXp4c1VXVmoyZ0w4VHpqMks3eGhGVF9zZHZxYmFwOTRWZWZkQXdNSEFfM3diY2ZTcWIzdGs1OHhMZHgzMjZyUjRCNURfaFhR?oc=5",
+     "vremya": "2026-12-16T19:33Z"
+    }
+   ]
+  },
+  {
+   "tema": "Voluntarios llevan música y alegría a los mayores de una residencia en Sevilla - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T16:28Z",
+   "poslednee": "2026-12-16T19:28Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSDFjaWVxbEpuTThtYWtxSWhXblZieE0wVFVwZnc5ZnBMQ2RnZWs0T1J6d3NtUVJGNnI5RXhucmgtZjdlWTdVLThqQVhLR0pDeUZMLXFrT3VvZ0psV0hFVjJIRTZQckI1LUJzUEFfblNHRUxXZnVBb3N4RGhfTHF0RzNMbXd6OFE4?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcHVOeXdiT0dYWlNzVXJiVGR5MG1nY3N3YlVPRFVPd1JEX2Uzc3NRSmN0am8yYkxqenZ2QmVkUVZBeDlFQVFaV2VfUEhGTC1KRkRBTW9uSkZZOG9CczFhOVZrcGFjUGdiMnU5aEFwczBIU3RZXzkyLVhzREN6WExNOF9ZcXM?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔴Expulsan de la residencia en la que está a un anciano de 91 años, con Alzheimer avanzado, cáncer y un grado III de dependencia. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSDFjaWVxbEpuTThtYWtxSWhXblZieE0wVFVwZnc5ZnBMQ2RnZWs0T1J6d3NtUVJGNnI5RXhucmgtZjdlWTdVLThqQVhLR0pDeUZMLXFrT3VvZ0psV0hFVjJIRTZQckI1LUJzUEFfblNHRUxXZnVBb3N4RGhfTHF0RzNMbXd6OFE4?oc=5",
+     "vremya": "2026-12-16T16:28Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Voluntarios llevan música y alegría a los mayores de una residencia en Sevilla - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcHVOeXdiT0dYWlNzVXJiVGR5MG1nY3N3YlVPRFVPd1JEX2Uzc3NRSmN0am8yYkxqenZ2QmVkUVZBeDlFQVFaV2VfUEhGTC1KRkRBTW9uSkZZOG9CczFhOVZrcGFjUGdiMnU5aEFwczBIU3RZXzkyLVhzREN6WExNOF9ZcXM?oc=5",
+     "vremya": "2026-12-16T19:28Z"
     }
    ]
   },
@@ -505,26 +511,6 @@
    ]
   },
   {
-   "tema": "🔴Expulsan de la residencia en la que está a un anciano de 91 años, con Alzheimer avanzado, cáncer y un grado III de dependencia. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T16:28Z",
-   "poslednee": "2026-12-16T16:28Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSDFjaWVxbEpuTThtYWtxSWhXblZieE0wVFVwZnc5ZnBMQ2RnZWs0T1J6d3NtUVJGNnI5RXhucmgtZjdlWTdVLThqQVhLR0pDeUZMLXFrT3VvZ0psV0hFVjJIRTZQckI1LUJzUEFfblNHRUxXZnVBb3N4RGhfTHF0RzNMbXd6OFE4?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔴Expulsan de la residencia en la que está a un anciano de 91 años, con Alzheimer avanzado, cáncer y un grado III de dependencia. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSDFjaWVxbEpuTThtYWtxSWhXblZieE0wVFVwZnc5ZnBMQ2RnZWs0T1J6d3NtUVJGNnI5RXhucmgtZjdlWTdVLThqQVhLR0pDeUZMLXFrT3VvZ0psV0hFVjJIRTZQckI1LUJzUEFfblNHRUxXZnVBb3N4RGhfTHF0RzNMbXd6OFE4?oc=5",
-     "vremya": "2026-12-16T16:28Z"
-    }
-   ]
-  },
-  {
    "tema": "Prepara tu navidad con ayuda de Galaxy AI - EFE Comunica",
    "izdaniy": 1,
    "izdaniya": [
@@ -628,26 +614,6 @@
      "zagolovok": "Los transportistas cancelan la huelga en Navidad y convocan otra indefinida desde el 15 de enero - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEQzSEJnWV9iSXQ5TThZdU9HSnBCRDM0T3oxU0JCN1R3R3J5OUg5SjY5R2cxck5Yd2dWVGNmTEZ2UU1JRmc1bWFkdHE3WFZVNHhHM29UcjliNjV2RUdXOGdUakVtbDZWZERQa3B6UEh2cnlaWVhrb3VtQzZlZ1hZRWR6cW1QY01sUFRvZHlOY3RURUVrckkyOGNCRjYwSGZfdXJXaGZUeHdzM1pvRU54ZjdybE9tSDFWMWpz?oc=5",
      "vremya": "2026-12-16T15:27Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Supremo obliga a la Generalitat a entregar a Compromís información sobre el Es-Alert de la dana",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-16T15:11Z",
-   "poslednee": "2026-12-16T15:11Z",
-   "ssylki": [
-    "https://elpais.com/espana/comunidad-valenciana/2026-12-16/el-supremo-obliga-a-la-generalitat-a-entregar-a-compromis-informacion-sobre-el-es-alert-de-la-dana.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Supremo obliga a la Generalitat a entregar a Compromís información sobre el Es-Alert de la dana",
-     "ssylka": "https://elpais.com/espana/comunidad-valenciana/2026-12-16/el-supremo-obliga-a-la-generalitat-a-entregar-a-compromis-informacion-sobre-el-es-alert-de-la-dana.html",
-     "vremya": "2026-12-16T15:11Z"
     }
    ]
   }
