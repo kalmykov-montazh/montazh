@@ -1,14 +1,13 @@
 {
- "obnovleno": "2026-12-16T14:01Z",
+ "obnovleno": "2026-12-16T14:22Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 36 свежих",
-  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "RTVE: 0 подходящих из 0 свежих",
-  "El País: 2 подходящих из 19 свежих",
-  "El Mundo: 3 подходящих из 8 свежих",
-  "20minutos: 5 подходящих из 42 свежих",
-  "Europa Press: 3 подходящих из 10 свежих",
+  "EFE: 5 подходящих из 36 свежих",
+  "RTVE: 3 подходящих из 100 свежих",
+  "El País: 2 подходящих из 21 свежих",
+  "El Mundo: 3 подходящих из 9 свежих",
+  "20minutos: 5 подходящих из 36 свежих",
+  "Europa Press: 1 подходящих из 9 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -72,71 +71,6 @@
    ]
   },
   {
-   "tema": "La compraventa de vivienda se desplomó un 19,2 por ciento en octubre en Castilla y León - EFE - Agencia de noticias",
-   "izdaniy": 4,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T08:05Z",
-   "poslednee": "2026-12-16T11:52Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/compraventa-viviendas-se-hunde-un-22-4-octubre-anota-su-mayor-caida-tres-anos_7074041_0.html",
-    "https://www.20minutos.es/nacional/compraventa-viviendas-se-hunde-un-22-4-octubre-anota-su-mayor-caida-tres-anos_7074041_0.html",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5",
-    "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGo0cHl3QW0yaFktYVU3aEZlNW9FSUx5TmxkTmxBT2xaLWR2OS1Cb2hyQ21hd3VncXV5ZzZ3Tjd5bGFFNi1fekNVTVZmeU9yYUdsWHhEY2plX0VmaFgwanVpQTdRbXNQTkZGU2kybEVYOXlwMXpBSHAyeEVRYkRXMGJlc2JKTF9XUG1xYllVN0tubnpIUm44?oc=5",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWGpFd205MjBNZzhEMlhVWi0yLVZPUFZfTmg5Q0wxYUlJek9iVUZLdWhZaXdxcl84OUpERktBb2pjZjlzU2Y5SWlkWGVrMWtTS0lqYXlYcTFpcUQ5bFU5NlBBemJRN0I4dDdwY2RHaFBDUjV2alhUX19xSWRDMkEyRmpaWDlVR3pjdFZVWUdESWl2dE5Vakg5cg?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQktVenNLcmJOVXlhSS1JTE54SkRKQ0oxNEE2d2Z2UjhuWjhKaWFzdnVlV2dfR1JtbjlZV1lxY01QNnJaRWhLU2JXWUc5dnRidVZTRU1qUWs5d1RJVjNCZ2FDVnhXNE9yeVZFc2hPaktOT253cy13MjhTWDRrbUpMN0ZGb3FTd1FSUGxuaVVUSnJGb1NKQ2hDX25LRHpLbU9F?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La compraventa de viviendas se hunde un 22,4% en octubre y registra su mayor caída en tres años",
-     "ssylka": "https://www.20minutos.es/nacional/compraventa-viviendas-se-hunde-un-22-4-octubre-anota-su-mayor-caida-tres-anos_7074041_0.html",
-     "vremya": "2026-12-16T08:05Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La compraventa de viviendas se hunde un 22,4% y registra su mayor caída en tres años por unos precios que no aflojan e hipotecas cada vez más caras",
-     "ssylka": "https://www.20minutos.es/nacional/compraventa-viviendas-se-hunde-un-22-4-octubre-anota-su-mayor-caida-tres-anos_7074041_0.html",
-     "vremya": "2026-12-16T08:05Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La compra de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5",
-     "vremya": "2026-12-16T08:17Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "La compraventa de viviendas se desploma un 22,4% en octubre",
-     "ssylka": "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html",
-     "vremya": "2026-12-16T08:22Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "La compraventa de viviendas se desploma un 22,4% en octubre, la mayor caída en tres años - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGo0cHl3QW0yaFktYVU3aEZlNW9FSUx5TmxkTmxBT2xaLWR2OS1Cb2hyQ21hd3VncXV5ZzZ3Tjd5bGFFNi1fekNVTVZmeU9yYUdsWHhEY2plX0VmaFgwanVpQTdRbXNQTkZGU2kybEVYOXlwMXpBSHAyeEVRYkRXMGJlc2JKTF9XUG1xYllVN0tubnpIUm44?oc=5",
-     "vremya": "2026-12-16T10:31Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El director de Turismo de Canarias dimitió en desacuerdo con que se permita que miles de viviendas vacacionales sigan sin control - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWGpFd205MjBNZzhEMlhVWi0yLVZPUFZfTmg5Q0wxYUlJek9iVUZLdWhZaXdxcl84OUpERktBb2pjZjlzU2Y5SWlkWGVrMWtTS0lqYXlYcTFpcUQ5bFU5NlBBemJRN0I4dDdwY2RHaFBDUjV2alhUX19xSWRDMkEyRmpaWDlVR3pjdFZVWUdESWl2dE5Vakg5cg?oc=5",
-     "vremya": "2026-12-16T10:50Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La compraventa de vivienda se desplomó un 19,2 por ciento en octubre en Castilla y León - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQktVenNLcmJOVXlhSS1JTE54SkRKQ0oxNEE2d2Z2UjhuWjhKaWFzdnVlV2dfR1JtbjlZV1lxY01QNnJaRWhLU2JXWUc5dnRidVZTRU1qUWs5d1RJVjNCZ2FDVnhXNE9yeVZFc2hPaktOT253cy13MjhTWDRrbUpMN0ZGb3FTd1FSUGxuaVVUSnJGb1NKQ2hDX25LRHpLbU9F?oc=5",
-     "vremya": "2026-12-16T11:52Z"
-    }
-   ]
-  },
-  {
    "tema": "La UE prorroga hasta el 31 de enero las sanciones a Delcy Rodríguez a la espera del nuevo Gobierno en España",
    "izdaniy": 3,
    "izdaniya": [
@@ -169,6 +103,34 @@
      "zagolovok": "La UE prorroga hasta el 31 de enero las sanciones a Delcy Rodríguez a la espera del nuevo Gobierno en España",
      "ssylka": "https://www.20minutos.es/internacional/ue-acuerda-prorrogar-hasta-31-enero-las-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana_7074237_0.html",
      "vremya": "2026-12-16T12:22Z"
+    }
+   ]
+  },
+  {
+   "tema": "La compra de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T10:31Z",
+   "poslednee": "2026-12-16T13:10Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGo0cHl3QW0yaFktYVU3aEZlNW9FSUx5TmxkTmxBT2xaLWR2OS1Cb2hyQ21hd3VncXV5ZzZ3Tjd5bGFFNi1fekNVTVZmeU9yYUdsWHhEY2plX0VmaFgwanVpQTdRbXNQTkZGU2kybEVYOXlwMXpBSHAyeEVRYkRXMGJlc2JKTF9XUG1xYllVN0tubnpIUm44?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "La compraventa de viviendas se desploma un 22,4% en octubre, la mayor caída en tres años - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGo0cHl3QW0yaFktYVU3aEZlNW9FSUx5TmxkTmxBT2xaLWR2OS1Cb2hyQ21hd3VncXV5ZzZ3Tjd5bGFFNi1fekNVTVZmeU9yYUdsWHhEY2plX0VmaFgwanVpQTdRbXNQTkZGU2kybEVYOXlwMXpBSHAyeEVRYkRXMGJlc2JKTF9XUG1xYllVN0tubnpIUm44?oc=5",
+     "vremya": "2026-12-16T10:31Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La compra de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5",
+     "vremya": "2026-12-16T13:10Z"
     }
    ]
   },
@@ -288,6 +250,46 @@
      "zagolovok": "La magistrada del audio de la DANA rechaza imputar a la exconsellera Pradas porque la instrucción ha finalizado",
      "ssylka": "https://www.20minutos.es/comunidad-valenciana/valencia/magistrada-audio-dana-rechaza-imputar-exconsellera-pradas-porque-instruccion-ha-finalizado_7074176_0.html",
      "vremya": "2026-12-16T11:08Z"
+    }
+   ]
+  },
+  {
+   "tema": "Un estudio de la OCU analiza la situación de la vivienda en Castilla-La Mancha - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T14:12Z",
+   "poslednee": "2026-12-16T14:12Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX1ZEcXFhYUM5V2FDOWgwYUM5TnA0VEl4U1VYVVJIT2IzOU1jbG5jVkRXZS0wMlVUMG1Zd21kU0RNdEZ2YzF2SHBQTFM5d0Q2Y0g5aUtMU0lQdmFuemJ2aDh4N2xpbGNUejVELUJtWm1NTEIwT2s2SlNXaVlKdlVZYm9QT3FtZW9jSTlUTC1qS1pmekUtTXk3TktsNFZWelNmQlYyZEtxSnVNNWhfY0Y2WHUxX2xZc01jcEhSQnpmZTBYLWl2VkRZ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Un estudio de la OCU analiza la situación de la vivienda en Castilla-La Mancha - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX1ZEcXFhYUM5V2FDOWgwYUM5TnA0VEl4U1VYVVJIT2IzOU1jbG5jVkRXZS0wMlVUMG1Zd21kU0RNdEZ2YzF2SHBQTFM5d0Q2Y0g5aUtMU0lQdmFuemJ2aDh4N2xpbGNUejVELUJtWm1NTEIwT2s2SlNXaVlKdlVZYm9QT3FtZW9jSTlUTC1qS1pmekUtTXk3TktsNFZWelNmQlYyZEtxSnVNNWhfY0Y2WHUxX2xZc01jcEhSQnpmZTBYLWl2VkRZ?oc=5",
+     "vremya": "2026-12-16T14:12Z"
+    }
+   ]
+  },
+  {
+   "tema": "Flames (BME) pide al nuevo Gobierno que ponga en marcha la cuenta de ahorro e inversión",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-16T14:05Z",
+   "poslednee": "2026-12-16T14:05Z",
+   "ssylki": [
+    "https://cincodias.elpais.com/mercados-financieros/2026-12-16/flames-bme-pide-al-nuevo-gobierno-que-ponga-en-marcha-la-cuenta-de-ahorro-e-inversion.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Flames (BME) pide al nuevo Gobierno que ponga en marcha la cuenta de ahorro e inversión",
+     "ssylka": "https://cincodias.elpais.com/mercados-financieros/2026-12-16/flames-bme-pide-al-nuevo-gobierno-que-ponga-en-marcha-la-cuenta-de-ahorro-e-inversion.html",
+     "vremya": "2026-12-16T14:05Z"
     }
    ]
   },
@@ -453,6 +455,26 @@
    ]
   },
   {
+   "tema": "La compraventa de vivienda se desplomó un 19,2 por ciento en octubre en Castilla y León - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-16T11:52Z",
+   "poslednee": "2026-12-16T11:52Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQktVenNLcmJOVXlhSS1JTE54SkRKQ0oxNEE2d2Z2UjhuWjhKaWFzdnVlV2dfR1JtbjlZV1lxY01QNnJaRWhLU2JXWUc5dnRidVZTRU1qUWs5d1RJVjNCZ2FDVnhXNE9yeVZFc2hPaktOT253cy13MjhTWDRrbUpMN0ZGb3FTd1FSUGxuaVVUSnJGb1NKQ2hDX25LRHpLbU9F?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La compraventa de vivienda se desplomó un 19,2 por ciento en octubre en Castilla y León - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQktVenNLcmJOVXlhSS1JTE54SkRKQ0oxNEE2d2Z2UjhuWjhKaWFzdnVlV2dfR1JtbjlZV1lxY01QNnJaRWhLU2JXWUc5dnRidVZTRU1qUWs5d1RJVjNCZ2FDVnhXNE9yeVZFc2hPaktOT253cy13MjhTWDRrbUpMN0ZGb3FTd1FSUGxuaVVUSnJGb1NKQ2hDX25LRHpLbU9F?oc=5",
+     "vremya": "2026-12-16T11:52Z"
+    }
+   ]
+  },
+  {
    "tema": "Balance poco realista sobre las pensiones",
    "izdaniy": 1,
    "izdaniya": [
@@ -614,6 +636,26 @@
    ]
   },
   {
+   "tema": "El director de Turismo de Canarias dimitió en desacuerdo con que se permita que miles de viviendas vacacionales sigan sin control - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-16T10:50Z",
+   "poslednee": "2026-12-16T10:50Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWGpFd205MjBNZzhEMlhVWi0yLVZPUFZfTmg5Q0wxYUlJek9iVUZLdWhZaXdxcl84OUpERktBb2pjZjlzU2Y5SWlkWGVrMWtTS0lqYXlYcTFpcUQ5bFU5NlBBemJRN0I4dDdwY2RHaFBDUjV2alhUX19xSWRDMkEyRmpaWDlVR3pjdFZVWUdESWl2dE5Vakg5cg?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El director de Turismo de Canarias dimitió en desacuerdo con que se permita que miles de viviendas vacacionales sigan sin control - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWGpFd205MjBNZzhEMlhVWi0yLVZPUFZfTmg5Q0wxYUlJek9iVUZLdWhZaXdxcl84OUpERktBb2pjZjlzU2Y5SWlkWGVrMWtTS0lqYXlYcTFpcUQ5bFU5NlBBemJRN0I4dDdwY2RHaFBDUjV2alhUX19xSWRDMkEyRmpaWDlVR3pjdFZVWUdESWl2dE5Vakg5cg?oc=5",
+     "vremya": "2026-12-16T10:50Z"
+    }
+   ]
+  },
+  {
    "tema": "¿Qué tiempo va a hacer en Navidad? Los meteorólogos de la Aemet ya tienen el primer avance",
    "izdaniy": 1,
    "izdaniya": [
@@ -677,53 +719,6 @@
      "zagolovok": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado y Vox responde: \"El último coletazo de persecución del Gobierno de Sánchez\"",
      "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html",
      "vremya": "2026-12-16T09:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Distrito Sant Andreu en Ciutat Vella: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T08:04Z",
-   "poslednee": "2026-12-16T08:07Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWU1EZEE3NGNqUlFZWHRRZHBaeGYxcG9iXzY3X3lwUWltdHU5R21VU3NPSndtbWRqLVNSSm83X3FhMFI3ZFpBRmoxMjg2a0IxT1ZaQmJfdEFaNDBFMmNiSHNFYWNIOVoxSnNfek0xUHlzS0VDRkdpRG9Gb011dWlDaVlydzZ3bVU?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb05pYzF3eTFlZnhEY2lEWDZDS1hJTHZtdG5RTnlpR2ZLQ0JCTE4wNWZ4UWgxejVsX1k4SUE4dFdlUkZyX0ZYNU11R0VGN3FWZHdFcUM4TFNfcldjclo4MEQxYllUb0VCNGRCcGRFS0VhNlJFSDVBWEdnSkhhMU5fZWdCNmExdFQ5UGFxdW5ORG1JQU00c2pPb0tKMA?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Usera en Tetuán: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWU1EZEE3NGNqUlFZWHRRZHBaeGYxcG9iXzY3X3lwUWltdHU5R21VU3NPSndtbWRqLVNSSm83X3FhMFI3ZFpBRmoxMjg2a0IxT1ZaQmJfdEFaNDBFMmNiSHNFYWNIOVoxSnNfek0xUHlzS0VDRkdpRG9Gb011dWlDaVlydzZ3bVU?oc=5",
-     "vremya": "2026-12-16T08:04Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Sant Andreu en Ciutat Vella: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb05pYzF3eTFlZnhEY2lEWDZDS1hJTHZtdG5RTnlpR2ZLQ0JCTE4wNWZ4UWgxejVsX1k4SUE4dFdlUkZyX0ZYNU11R0VGN3FWZHdFcUM4TFNfcldjclo4MEQxYllUb0VCNGRCcGRFS0VhNlJFSDVBWEdnSkhhMU5fZWdCNmExdFQ5UGFxdW5ORG1JQU00c2pPb0tKMA?oc=5",
-     "vremya": "2026-12-16T08:07Z"
-    }
-   ]
-  },
-  {
-   "tema": "Cambio de tiempo: un carrusel de frentes dejará lluvias en amplias zonas y nieve a las montañas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-16T08:07Z",
-   "poslednee": "2026-12-16T08:07Z",
-   "ssylki": [
-    "https://elpais.com/el-tiempo/2026-12-16/cambio-de-tiempo-un-carrusel-de-frentes-dejara-lluvias-en-amplias-zonas-y-nieve-a-las-montanas.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Cambio de tiempo: un carrusel de frentes dejará lluvias en amplias zonas y nieve a las montañas",
-     "ssylka": "https://elpais.com/el-tiempo/2026-12-16/cambio-de-tiempo-un-carrusel-de-frentes-dejara-lluvias-en-amplias-zonas-y-nieve-a-las-montanas.html",
-     "vremya": "2026-12-16T08:07Z"
     }
    ]
   }
