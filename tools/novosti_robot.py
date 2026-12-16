@@ -49,7 +49,9 @@ SLOTS = [  # имя, начало, конец
     ("vecher", "16:40", "19:00"),
     ("ek3", "17:20", "20:00"),
     ("ek4", "21:20", "23:30"),
+    ("enes2", "19:10", "21:10"),  # 16.12.2026: сезон праздничных забастовок — вторая пара EN/ES (только в SEZON_ENES2)
 ]
+SEZON_ENES2 = ("12-15", "01-10")  # мм-дд: с 15 декабря по 10 января включительно
 
 DRY = "--dry" in sys.argv
 NOW = datetime.datetime.now(TZ)
@@ -144,7 +146,10 @@ def vybrat_slot(st):
     if not (VKL.exists() and VKL.read_text(encoding="utf-8").strip().lower().startswith("да")):
         return None
     hm = NOW.strftime("%H:%M")
+    md = NOW.strftime("%m-%d")
     for name, a, b in SLOTS:
+        if name == "enes2" and not (md >= SEZON_ENES2[0] or md <= SEZON_ENES2[1]):
+            continue
         if a <= hm <= b and st.get(f"{DAY} {name}") in (None, "oshibka"):
             return name
     return None
@@ -583,6 +588,12 @@ EN и ES — не перевод друг друга, каждая под сво
 Пиши так же по-человечески и легко, как Евгений по-русски: целые фразы, без пустых связок (let's be honest, here's the thing, seamos sinceros, ojo,
 te lo cuento), без кавычек, кроме прямой речи, тире максимум одно на 1500 знаков, без «not X, but Y» / «no X, sino Y». Без «я», без Claude и ИИ.
 Последняя строка без точки.
+С 15 декабря по 10 января (решение Евгения 16.12.2026) сначала ищи то, что ломает поездки на праздники: забастовки в аэропортах,
+на поездах и автобусах, отмены рейсов, погода, закрытые дороги. Эти новости Google ставит в топ за 1–2 дня. Если про ту же забастовку
+у нас уже есть новость (смотри список ниже), пиши только при новом факте (новые даты, договорились, отменили) и в заголовке сразу
+этот новый факт, иначе бери другую тему. В тексте к месту 1 ссылка на наш постоянный гайд: /en/guides/best-esim-for-spain,
+/en/guides/flight-delay-compensation-spain, /en/guides/<город>-airport-to-city-centre (ES: /es/guias/que-esim-comprar-para-espana,
+/es/guias/vuelo-retrasado-indemnizacion-600-euros, /es/guias/aeropuerto-de-<ciudad>-al-centro), если такой гайд есть в списке.
 
 ФОРМАТ ОТВЕТА (строго):
 ===EN===
@@ -671,7 +682,7 @@ def main():
             itog = slot_novost(slot, st)
         elif slot.startswith("ek"):
             itog = slot_ek(slot, st)
-        elif slot == "enes":
+        elif slot in ("enes", "enes2"):
             itog = slot_enes(slot, st)
         else:
             raise SystemExit(f"неизвестный слот {slot}")
