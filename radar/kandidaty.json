@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-16T07:57Z",
+ "obnovleno": "2026-12-16T08:18Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 15 свежих",
-  "RTVE: 2 подходящих из 69 свежих",
-  "El País: 1 подходящих из 3 свежих",
+  "EFE: 2 подходящих из 19 свежих",
+  "RTVE: 1 подходящих из 84 свежих",
+  "El País: 2 подходящих из 5 свежих",
   "El Mundo: 1 подходящих из 4 свежих",
-  "20minutos: 1 подходящих из 12 свежих",
-  "Europa Press: 1 подходящих из 4 свежих",
+  "20minutos: 3 подходящих из 13 свежих",
+  "Europa Press: 1 подходящих из 6 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Nueve comunidades en aviso amarillo por lluvias, frío, niebla, oleaje o fuertes vientos",
+   "tema": "La Aemet avisa de la llegada de lluvias, frío, niebla, oleaje y fuertes vientos a España con nueve comunidades en alerta",
    "izdaniy": 2,
    "izdaniya": [
     "EFE",
@@ -22,6 +22,7 @@
    "poslednee": "2026-12-16T07:16Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZYWQ2OGNEa3VZcm9uSlhhRXZzQ1V5b3lpWENwWThiQkV6UWtWYWpFa0xqVnFCQUtzaG4zb2lPTXBkWVEyQU1YZElsd1lKRk1qMEIzTUtlS0xVZE9HTGU2dDBWMW9qbGNXTDV1bFJqNHBNRVVDNnc?oc=5",
+    "https://www.elmundo.es/espana/2026/12/16/6b223a44fdddff30428b45b4.html",
     "https://www.elmundo.es/espana/2026/12/16/6b223a44fdddff30428b45b4.html"
    ],
    "zametki": [
@@ -36,6 +37,72 @@
      "zagolovok": "Nueve comunidades en aviso amarillo por lluvias, frío, niebla, oleaje o fuertes vientos",
      "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b223a44fdddff30428b45b4.html",
      "vremya": "2026-12-16T07:16Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La Aemet avisa de la llegada de lluvias, frío, niebla, oleaje y fuertes vientos a España con nueve comunidades en alerta",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b223a44fdddff30428b45b4.html",
+     "vremya": "2026-12-16T07:16Z"
+    }
+   ]
+  },
+  {
+   "tema": "Cambio de tiempo: un carrusel de frentes dejará lluvias en amplias zonas y nieve a las montañas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-16T08:07Z",
+   "poslednee": "2026-12-16T08:07Z",
+   "ssylki": [
+    "https://elpais.com/el-tiempo/2026-12-16/cambio-de-tiempo-un-carrusel-de-frentes-dejara-lluvias-en-amplias-zonas-y-nieve-a-las-montanas.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Cambio de tiempo: un carrusel de frentes dejará lluvias en amplias zonas y nieve a las montañas",
+     "ssylka": "https://elpais.com/el-tiempo/2026-12-16/cambio-de-tiempo-un-carrusel-de-frentes-dejara-lluvias-en-amplias-zonas-y-nieve-a-las-montanas.html",
+     "vremya": "2026-12-16T08:07Z"
+    }
+   ]
+  },
+  {
+   "tema": "La compraventa de viviendas se hunde un 22,4% en octubre y registra su mayor caída en tres años",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-16T08:05Z",
+   "poslednee": "2026-12-16T08:05Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/compraventa-viviendas-se-hunde-un-22-4-octubre-anota-su-mayor-caida-tres-anos_7074041_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La compraventa de viviendas se hunde un 22,4% en octubre y registra su mayor caída en tres años",
+     "ssylka": "https://www.20minutos.es/nacional/compraventa-viviendas-se-hunde-un-22-4-octubre-anota-su-mayor-caida-tres-anos_7074041_0.html",
+     "vremya": "2026-12-16T08:05Z"
+    }
+   ]
+  },
+  {
+   "tema": "Curro niega el asesinato y defiende el honor de Timmy ante el capitán - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T08:00Z",
+   "poslednee": "2026-12-16T08:00Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPSkR1WUdyRFRPMGc4Yk1kTWQtTEJhUTRFMUdRRjlNZmRkLXc0YnpDUDRoNkpsVVlsOURDei15WTluamJCUldCYlhZQ3F4cDd6dWxESDVkM0lZVXRQN2JPeVVLWGRtMWdPTzNuaFZjbEo?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Curro niega el asesinato y defiende el honor de Timmy ante el capitán - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPSkR1WUdyRFRPMGc4Yk1kTWQtTEJhUTRFMUdRRjlNZmRkLXc0YnpDUDRoNkpsVVlsOURDei15WTluamJCUldCYlhZQ3F4cDd6dWxESDVkM0lZVXRQN2JPeVVLWGRtMWdPTzNuaFZjbEo?oc=5",
+     "vremya": "2026-12-16T08:00Z"
     }
    ]
   },
