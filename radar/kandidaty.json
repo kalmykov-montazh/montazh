@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-16T16:02Z",
+ "obnovleno": "2026-12-16T16:23Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 21 свежих",
-  "RTVE: 4 подходящих из 99 свежих",
+  "EFE: 2 подходящих из 24 свежих",
+  "RTVE: 5 подходящих из 99 свежих",
   "El País: 3 подходящих из 17 свежих",
   "El Mundo: 0 подходящих из 12 свежих",
-  "20minutos: 1 подходящих из 13 свежих",
-  "Europa Press: 2 подходящих из 2 свежих",
+  "20minutos: 1 подходящих из 15 свежих",
+  "Europa Press: 2 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 3 свежих"
  ],
  "temy": [
@@ -79,19 +79,21 @@
    ]
   },
   {
-   "tema": "Vox confirma su asistencia a la reunión de los equipos negociadores del PP y el Gobierno para avanzar en el traspaso",
-   "izdaniy": 3,
+   "tema": "Montserrat Lluis representará a Vox en la reunión entre el Gobierno y el PP de este jueves - EFE - Agencia de noticias",
+   "izdaniy": 4,
    "izdaniya": [
+    "EFE",
     "El Mundo",
     "Europa Press",
     "RTVE"
    ],
    "pervoe": "2026-12-16T12:58Z",
-   "poslednee": "2026-12-16T15:38Z",
+   "poslednee": "2026-12-16T16:02Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
     "https://www.elmundo.es/espana/2026/12/16/6b228694e85ece57738b45b7.html",
-    "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html"
+    "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX01ybWsxWDd5R3VqZ1pDbkdNTC10UWRoME9iaVA0VzhNSW92dXpOTEpoczNyTVlIenJCTm4wckVwdnZjOW1QdHJnWnMzNG1BYjFiUUNBRXdDSXBWOGdHRFlVVGVJZklGSk1aVkU0V29yejhKdmlIQWFIOXZ4R1Y3dEZfWW1iSTlPOTRvdw?oc=5"
    ],
    "zametki": [
     {
@@ -111,6 +113,12 @@
      "zagolovok": "Vox confirma su asistencia a la reunión de los equipos negociadores del PP y el Gobierno para avanzar en el traspaso",
      "ssylka": "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
      "vremya": "2026-12-16T15:38Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Montserrat Lluis representará a Vox en la reunión entre el Gobierno y el PP de este jueves - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX01ybWsxWDd5R3VqZ1pDbkdNTC10UWRoME9iaVA0VzhNSW92dXpOTEpoczNyTVlIenJCTm4wckVwdnZjOW1QdHJnWnMzNG1BYjFiUUNBRXdDSXBWOGdHRFlVVGVJZklGSk1aVkU0V29yejhKdmlIQWFIOXZ4R1Y3dEZfWW1iSTlPOTRvdw?oc=5",
+     "vremya": "2026-12-16T16:02Z"
     }
    ]
   },
@@ -147,6 +155,41 @@
      "zagolovok": "La UE prorroga hasta el 31 de enero las sanciones a Delcy Rodríguez a la espera del nuevo Gobierno en España",
      "ssylka": "https://www.20minutos.es/internacional/ue-acuerda-prorrogar-hasta-31-enero-las-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana_7074237_0.html",
      "vremya": "2026-12-16T12:22Z"
+    }
+   ]
+  },
+  {
+   "tema": "Jensen Huang admitió en el Congreso de EE.UU. haber mantenido relaciones sexuales con varias mujeres extranjeras - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "EFE"
+   ],
+   "pervoe": "2026-12-16T11:27Z",
+   "poslednee": "2026-12-16T16:11Z",
+   "ssylki": [
+    "https://www.20minutos.es/gente/jensen-huang-ceo-nvidia-admite-ante-congreso-mas-relaciones-con-mujeres-extranjeras_7074155_0.html",
+    "https://www.20minutos.es/gente/jensen-huang-ceo-nvidia-admite-ante-congreso-mas-relaciones-con-mujeres-extranjeras_7074155_0.html",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkVXenYxWXVVLTlMcVN4UllXYmFEeDg0Q3JDakZNVTlObzJOOWViSVp5ZExvWmVhV19xS0pjTE1rRVJKZ1YwM0ZrRVJSdzBxSDByeTlqdTdCRWg3T2FZaVpLRE1KUC04dUFyZXV6aGNtdlVaRDF4Qlk5SEZMTThHeVV0aENOOXp0amJZNWg4dU5QV3Vac3lZZW1tZVZPWlJtQjVZZEpsaXRDVlE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Jensen Huang, CEO de Nvidia, admite ante el Congreso más relaciones con mujeres extranjeras",
+     "ssylka": "https://www.20minutos.es/gente/jensen-huang-ceo-nvidia-admite-ante-congreso-mas-relaciones-con-mujeres-extranjeras_7074155_0.html",
+     "vremya": "2026-12-16T11:27Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Jensen Huang, CEO de Nvidia, admite ante el Congreso de EEUU más relaciones con mujeres",
+     "ssylka": "https://www.20minutos.es/gente/jensen-huang-ceo-nvidia-admite-ante-congreso-mas-relaciones-con-mujeres-extranjeras_7074155_0.html",
+     "vremya": "2026-12-16T11:27Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Jensen Huang admitió en el Congreso de EE.UU. haber mantenido relaciones sexuales con varias mujeres extranjeras - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkVXenYxWXVVLTlMcVN4UllXYmFEeDg0Q3JDakZNVTlObzJOOWViSVp5ZExvWmVhV19xS0pjTE1rRVJKZ1YwM0ZrRVJSdzBxSDByeTlqdTdCRWg3T2FZaVpLRE1KUC04dUFyZXV6aGNtdlVaRDF4Qlk5SEZMTThHeVV0aENOOXp0amJZNWg4dU5QV3Vac3lZZW1tZVZPWlJtQjVZZEpsaXRDVlE?oc=5",
+     "vremya": "2026-12-16T16:11Z"
     }
    ]
   },
@@ -242,6 +285,26 @@
    ]
   },
   {
+   "tema": "Un estudio alerta sobre seis extremismos violentos de nueva generación que se ciernen sobre los jóvenes en España",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-16T16:00Z",
+   "poslednee": "2026-12-16T16:00Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-16/un-estudio-alerta-sobre-seis-extremismos-violentos-de-nueva-generacion-que-se-ciernen-sobre-los-jovenes-en-espana.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Un estudio alerta sobre seis extremismos violentos de nueva generación que se ciernen sobre los jóvenes en España",
+     "ssylka": "https://elpais.com/espana/2026-12-16/un-estudio-alerta-sobre-seis-extremismos-violentos-de-nueva-generacion-que-se-ciernen-sobre-los-jovenes-en-espana.html",
+     "vremya": "2026-12-16T16:00Z"
+    }
+   ]
+  },
+  {
    "tema": "El Supremo obliga a la Generalitat a entregar a Compromís información sobre el Es-Alert de la dana",
    "izdaniy": 1,
    "izdaniya": [
@@ -298,6 +361,33 @@
      "zagolovok": "El Gobierno de Laura Fernández desafía a la Justicia en Costa Rica al imponer su presupuesto de 2027",
      "ssylka": "https://elpais.com/america/2026-12-16/el-gobierno-de-laura-fernandez-desafia-a-la-justicia-en-costa-rica-al-imponer-su-presupuesto-de-2027.html",
      "vremya": "2026-12-16T15:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "Distrito Villaverde en Retiro: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T14:36Z",
+   "poslednee": "2026-12-16T14:58Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTW02SjBGT2JoWVI0Z2ZZdXlLS0VOX3RaNFN6VE5aTFh5SW16STZORFJnNEgyQ0NUS0pCTU9qQWwwM2xMUkd6SGtBZlZkeWo3bTlCUjE5cnh2Rnh1NkdPRVlia3lhQlEwbE5OQjc4YjZpOTlWRFBfS25wZmlzczIwZUJya2dwWjNkTmtVWXE0SlFudl9EdnJWZENYdVRucXkwNnVMWkVOcGVPZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDFSVUpUZzdYMVh4Tk9fN1BZV3RvQkYzSEE0b3hDRjNsd193OUtTaF9Qb0x3aktzdVNFV1ZzUzZCXzA2ZjBTc3N4bVRVX081SXpza3NqZGJpUmhQNGxVdFpnSWNrTjRkWVd4UGU0bDZhWGdhSzBNejhJTXJYMzlhZ29CMVhuMDlZVGdhR0h6bnpDRkxzOHQwTVU1RTRYMFBiZG1HcUFmUFZIMVk?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Universidad en Barr. Zona Oeste: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTW02SjBGT2JoWVI0Z2ZZdXlLS0VOX3RaNFN6VE5aTFh5SW16STZORFJnNEgyQ0NUS0pCTU9qQWwwM2xMUkd6SGtBZlZkeWo3bTlCUjE5cnh2Rnh1NkdPRVlia3lhQlEwbE5OQjc4YjZpOTlWRFBfS25wZmlzczIwZUJya2dwWjNkTmtVWXE0SlFudl9EdnJWZENYdVRucXkwNnVMWkVOcGVPZw?oc=5",
+     "vremya": "2026-12-16T14:36Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Villaverde en Retiro: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDFSVUpUZzdYMVh4Tk9fN1BZV3RvQkYzSEE0b3hDRjNsd193OUtTaF9Qb0x3aktzdVNFV1ZzUzZCXzA2ZjBTc3N4bVRVX081SXpza3NqZGJpUmhQNGxVdFpnSWNrTjRkWVd4UGU0bDZhWGdhSzBNejhJTXJYMzlhZ29CMVhuMDlZVGdhR0h6bnpDRkxzOHQwTVU1RTRYMFBiZG1HcUFmUFZIMVk?oc=5",
+     "vremya": "2026-12-16T14:58Z"
     }
    ]
   },
@@ -619,33 +709,6 @@
      "zagolovok": "Balance poco realista sobre las pensiones",
      "ssylka": "https://www.expansion.com/opinion/2026/12/16/balance-poco-realista-sobre-pensiones.html",
      "vremya": "2026-12-16T11:31Z"
-    }
-   ]
-  },
-  {
-   "tema": "Jensen Huang, CEO de Nvidia, admite ante el Congreso de EEUU más relaciones con mujeres",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-16T11:27Z",
-   "poslednee": "2026-12-16T11:27Z",
-   "ssylki": [
-    "https://www.20minutos.es/gente/jensen-huang-ceo-nvidia-admite-ante-congreso-mas-relaciones-con-mujeres-extranjeras_7074155_0.html",
-    "https://www.20minutos.es/gente/jensen-huang-ceo-nvidia-admite-ante-congreso-mas-relaciones-con-mujeres-extranjeras_7074155_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Jensen Huang, CEO de Nvidia, admite ante el Congreso más relaciones con mujeres extranjeras",
-     "ssylka": "https://www.20minutos.es/gente/jensen-huang-ceo-nvidia-admite-ante-congreso-mas-relaciones-con-mujeres-extranjeras_7074155_0.html",
-     "vremya": "2026-12-16T11:27Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Jensen Huang, CEO de Nvidia, admite ante el Congreso de EEUU más relaciones con mujeres",
-     "ssylka": "https://www.20minutos.es/gente/jensen-huang-ceo-nvidia-admite-ante-congreso-mas-relaciones-con-mujeres-extranjeras_7074155_0.html",
-     "vremya": "2026-12-16T11:27Z"
     }
    ]
   },
