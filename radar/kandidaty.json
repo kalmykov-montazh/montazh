@@ -1,31 +1,34 @@
 {
- "obnovleno": "2026-12-16T10:39Z",
+ "obnovleno": "2026-12-16T10:59Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 24 свежих",
-  "RTVE: 0 подходящих из 89 свежих",
-  "El País: 0 подходящих из 10 свежих",
-  "El Mundo: 2 подходящих из 11 свежих",
-  "20minutos: 0 подходящих из 37 свежих",
-  "Europa Press: 2 подходящих из 9 свежих",
+  "EFE: 3 подходящих из 27 свежих",
+  "RTVE: 1 подходящих из 65 свежих",
+  "El País: 0 подходящих из 13 свежих",
+  "El Mundo: 4 подходящих из 10 свежих",
+  "20minutos: 0 подходящих из 34 свежих",
+  "Europa Press: 3 подходящих из 5 свежих",
   "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
   {
-   "tema": "La compraventa de viviendas se desploma un 22,4% en octubre",
-   "izdaniy": 3,
+   "tema": "El director de Turismo de Canarias dimitió en desacuerdo con que se permita que miles de viviendas vacacionales sigan sin control - EFE - Agencia de noticias",
+   "izdaniy": 4,
    "izdaniya": [
     "20minutos",
     "EFE",
-    "El País"
+    "El País",
+    "RTVE"
    ],
    "pervoe": "2026-12-16T08:05Z",
-   "poslednee": "2026-12-16T08:22Z",
+   "poslednee": "2026-12-16T10:50Z",
    "ssylki": [
     "https://www.20minutos.es/nacional/compraventa-viviendas-se-hunde-un-22-4-octubre-anota-su-mayor-caida-tres-anos_7074041_0.html",
     "https://www.20minutos.es/nacional/compraventa-viviendas-se-hunde-un-22-4-octubre-anota-su-mayor-caida-tres-anos_7074041_0.html",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5",
-    "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html"
+    "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGo0cHl3QW0yaFktYVU3aEZlNW9FSUx5TmxkTmxBT2xaLWR2OS1Cb2hyQ21hd3VncXV5ZzZ3Tjd5bGFFNi1fekNVTVZmeU9yYUdsWHhEY2plX0VmaFgwanVpQTdRbXNQTkZGU2kybEVYOXlwMXpBSHAyeEVRYkRXMGJlc2JKTF9XUG1xYllVN0tubnpIUm44?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWGpFd205MjBNZzhEMlhVWi0yLVZPUFZfTmg5Q0wxYUlJek9iVUZLdWhZaXdxcl84OUpERktBb2pjZjlzU2Y5SWlkWGVrMWtTS0lqYXlYcTFpcUQ5bFU5NlBBemJRN0I4dDdwY2RHaFBDUjV2alhUX19xSWRDMkEyRmpaWDlVR3pjdFZVWUdESWl2dE5Vakg5cg?oc=5"
    ],
    "zametki": [
     {
@@ -51,6 +54,18 @@
      "zagolovok": "La compraventa de viviendas se desploma un 22,4% en octubre",
      "ssylka": "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html",
      "vremya": "2026-12-16T08:22Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "La compraventa de viviendas se desploma un 22,4% en octubre, la mayor caída en tres años - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGo0cHl3QW0yaFktYVU3aEZlNW9FSUx5TmxkTmxBT2xaLWR2OS1Cb2hyQ21hd3VncXV5ZzZ3Tjd5bGFFNi1fekNVTVZmeU9yYUdsWHhEY2plX0VmaFgwanVpQTdRbXNQTkZGU2kybEVYOXlwMXpBSHAyeEVRYkRXMGJlc2JKTF9XUG1xYllVN0tubnpIUm44?oc=5",
+     "vremya": "2026-12-16T10:31Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El director de Turismo de Canarias dimitió en desacuerdo con que se permita que miles de viviendas vacacionales sigan sin control - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWGpFd205MjBNZzhEMlhVWi0yLVZPUFZfTmg5Q0wxYUlJek9iVUZLdWhZaXdxcl84OUpERktBb2pjZjlzU2Y5SWlkWGVrMWtTS0lqYXlYcTFpcUQ5bFU5NlBBemJRN0I4dDdwY2RHaFBDUjV2alhUX19xSWRDMkEyRmpaWDlVR3pjdFZVWUdESWl2dE5Vakg5cg?oc=5",
+     "vremya": "2026-12-16T10:50Z"
     }
    ]
   },
@@ -86,6 +101,46 @@
      "zagolovok": "La Aemet avisa de la llegada de lluvias, frío, niebla, oleaje y fuertes vientos a España con nueve comunidades en alerta",
      "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b223a44fdddff30428b45b4.html",
      "vremya": "2026-12-16T07:16Z"
+    }
+   ]
+  },
+  {
+   "tema": "Vox incluye en la remigración a los extranjeros que \"viven sistemáticamente\" de ayudas públicas - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-16T10:57Z",
+   "poslednee": "2026-12-16T10:57Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYldlY2tnMmtmS3M4N3VWcXppcGNDTDI5eFFmQXNwekRmVU9NY0ZaZlowbzdRWnR3SHpiLUVldE1RamN6MXNqN0RXdk5VSW1pRk1zZXU1cGRvaXhzV3dXRTNxUEQ1UGxPUFNSbGp4dHNiMnNsZC1VNFNvQWlXUG9OcEZzRUo?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Vox incluye en la remigración a los extranjeros que \"viven sistemáticamente\" de ayudas públicas - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYldlY2tnMmtmS3M4N3VWcXppcGNDTDI5eFFmQXNwekRmVU9NY0ZaZlowbzdRWnR3SHpiLUVldE1RamN6MXNqN0RXdk5VSW1pRk1zZXU1cGRvaXhzV3dXRTNxUEQ1UGxPUFNSbGp4dHNiMnNsZC1VNFNvQWlXUG9OcEZzRUo?oc=5",
+     "vremya": "2026-12-16T10:57Z"
+    }
+   ]
+  },
+  {
+   "tema": "Aemet ya tiene previsión para la Nochebuena y anticipa un \"vuelco meteorológico\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-16T10:54Z",
+   "poslednee": "2026-12-16T10:54Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/16/6b226467e85ece33338b4594.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Aemet ya tiene previsión para la Nochebuena y anticipa un \"vuelco meteorológico\"",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b226467e85ece33338b4594.html",
+     "vremya": "2026-12-16T10:54Z"
     }
    ]
   },
