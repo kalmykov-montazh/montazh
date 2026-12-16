@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-16T11:19Z",
+ "obnovleno": "2026-12-16T11:39Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 3 подходящих из 27 свежих",
-  "RTVE: 1 подходящих из 85 свежих",
-  "El País: 1 подходящих из 14 свежих",
-  "El Mundo: 4 подходящих из 9 свежих",
-  "20minutos: 1 подходящих из 33 свежих",
-  "Europa Press: 2 подходящих из 6 свежих",
-  "Expansión: 0 подходящих из 3 свежих"
+  "RTVE: 1 подходящих из 88 свежих",
+  "El País: 1 подходящих из 17 свежих",
+  "El Mundo: 4 подходящих из 8 свежих",
+  "20minutos: 2 подходящих из 24 свежих",
+  "Europa Press: 1 подходящих из 6 свежих",
+  "Expansión: 1 подходящих из 3 свежих"
  ],
  "temy": [
   {
@@ -136,6 +136,46 @@
      "zagolovok": "La Aemet avisa de la llegada de lluvias, frío, niebla, oleaje y fuertes vientos a España con nueve comunidades en alerta",
      "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b223a44fdddff30428b45b4.html",
      "vremya": "2026-12-16T07:16Z"
+    }
+   ]
+  },
+  {
+   "tema": "Balance poco realista sobre las pensiones",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Expansión"
+   ],
+   "pervoe": "2026-12-16T11:31Z",
+   "poslednee": "2026-12-16T11:31Z",
+   "ssylki": [
+    "https://www.expansion.com/opinion/2026/12/16/balance-poco-realista-sobre-pensiones.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Expansión",
+     "zagolovok": "Balance poco realista sobre las pensiones",
+     "ssylka": "https://www.expansion.com/opinion/2026/12/16/balance-poco-realista-sobre-pensiones.html",
+     "vremya": "2026-12-16T11:31Z"
+    }
+   ]
+  },
+  {
+   "tema": "¿Cuánto se va a llevar Hacienda de los premios de la Lotería de Navidad?",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-16T11:08Z",
+   "poslednee": "2026-12-16T11:08Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/gestha-calcula-que-186-millones-loteria-navidad-iran-parar-hacienda_7074175_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "¿Cuánto se va a llevar Hacienda de los premios de la Lotería de Navidad?",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gestha-calcula-que-186-millones-loteria-navidad-iran-parar-hacienda_7074175_0.html",
+     "vremya": "2026-12-16T11:08Z"
     }
    ]
   },
