@@ -1,16 +1,68 @@
 {
- "obnovleno": "2026-12-16T13:01Z",
+ "obnovleno": "2026-12-16T13:21Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 28 свежих",
-  "RTVE: 2 подходящих из 93 свежих",
+  "EFE: 5 подходящих из 33 свежих",
+  "RTVE: 2 подходящих из 79 свежих",
   "El País: 2 подходящих из 20 свежих",
-  "El Mundo: 4 подходящих из 14 свежих",
-  "20minutos: 5 подходящих из 25 свежих",
-  "Europa Press: 3 подходящих из 10 свежих",
-  "Expansión: 1 подходящих из 2 свежих"
+  "El Mundo: 6 подходящих из 18 свежих",
+  "20minutos: 3 подходящих из 28 свежих",
+  "Europa Press: 4 подходящих из 9 свежих",
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "El transporte de carretera convoca una huelga indefinida a partir del 15 de enero por la jubilación anticipada - EFE - Agencia de noticias",
+   "izdaniy": 5,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El Mundo",
+    "El País",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-16T12:03Z",
+   "poslednee": "2026-12-16T13:15Z",
+   "ssylki": [
+    "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
+    "https://www.20minutos.es/nacional/desconvocada-huelga-camioneros-navidad-pero-15-enero-empezara-un-paro-indefinido-por-jubilacion-anticipada_7074215_0.html",
+    "https://www.elmundo.es/economia/2026/12/16/6b2282a0e85ece78578b45c4.html",
+    "https://www.europapress.es/economia/transportes-00343/noticia-transportistas-cancelan-huelga-23-24-diciembre-convocan-otra-indefinida-15-enero-20261216140931.html",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbENNZUVZTnc2Zmg5c2szTGlDaFdoUHlnNVJzSXoybjBucEpMeXlwX3hBMHZhOGctSG5RU01hbmJ0dEFfYzRPb0xUUzJpcGNDODN6N2tXSi04V3lsVm5yeUxhdDd5ZUhFMXJ5NmdsamlxbnN3YU1HVjMyb3FGcWpJTlVtZ29TY252dkpnM3F6YnVGc3A1UTdaaWczUUpwclRoV3FFaHFRbTRqRG5LazhlR2FHeGo5bTN0b0ZXbm5B?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Los transportistas aplazan la huelga prevista para Navidad y llaman a un paro indefinido desde el 15 de enero",
+     "ssylka": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
+     "vremya": "2026-12-16T12:03Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Desconvocada la huelga de camioneros antes de Navidad pero el 15 de enero empezará un paro indefinido por la jubilación anticipada",
+     "ssylka": "https://www.20minutos.es/nacional/desconvocada-huelga-camioneros-navidad-pero-15-enero-empezara-un-paro-indefinido-por-jubilacion-anticipada_7074215_0.html",
+     "vremya": "2026-12-16T12:22Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Los transportistas levantan la huelga de Navidad pero pactan un paro indefinido desde el 15 de enero y abren un conflicto al próximo Gobierno",
+     "ssylka": "https://www.elmundo.es/economia/2026/12/16/6b2282a0e85ece78578b45c4.html",
+     "vremya": "2026-12-16T12:32Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Transportistas cancelan la huelga del 23 y 24 de diciembre y convocan otra indefinida desde el 15 de enero",
+     "ssylka": "https://www.europapress.es/economia/transportes-00343/noticia-transportistas-cancelan-huelga-23-24-diciembre-convocan-otra-indefinida-15-enero-20261216140931.html",
+     "vremya": "2026-12-16T13:09Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El transporte de carretera convoca una huelga indefinida a partir del 15 de enero por la jubilación anticipada - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbENNZUVZTnc2Zmg5c2szTGlDaFdoUHlnNVJzSXoybjBucEpMeXlwX3hBMHZhOGctSG5RU01hbmJ0dEFfYzRPb0xUUzJpcGNDODN6N2tXSi04V3lsVm5yeUxhdDd5ZUhFMXJ5NmdsamlxbnN3YU1HVjMyb3FGcWpJTlVtZ29TY252dkpnM3F6YnVGc3A1UTdaaWczUUpwclRoV3FFaHFRbTRqRG5LazhlR2FHeGo5bTN0b0ZXbm5B?oc=5",
+     "vremya": "2026-12-16T13:15Z"
+    }
+   ]
+  },
   {
    "tema": "La compraventa de vivienda se desplomó un 19,2 por ciento en octubre en Castilla y León - EFE - Agencia de noticias",
    "izdaniy": 4,
@@ -113,6 +165,34 @@
    ]
   },
   {
+   "tema": "El PP suma a Bravo, Nadal y Castro al equipo negociador del traspaso de poderes y pide al Gobierno ir más rápido",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T12:58Z",
+   "poslednee": "2026-12-16T13:05Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
+    "https://www.elmundo.es/espana/2026/12/16/6b228694e85ece57738b45b7.html"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno en funciones y el PP se reúnen este jueves en Moncloa para \"avanzar\" en el traspaso de poderes - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
+     "vremya": "2026-12-16T12:58Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El PP suma a Bravo, Nadal y Castro al equipo negociador del traspaso de poderes y pide al Gobierno ir más rápido",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b228694e85ece57738b45b7.html",
+     "vremya": "2026-12-16T13:05Z"
+    }
+   ]
+  },
+  {
    "tema": "Claves de la subida de las pensiones para 2027 - RTVE.es",
    "izdaniy": 2,
    "izdaniya": [
@@ -137,34 +217,6 @@
      "zagolovok": "Claves de la subida de las pensiones para 2027 - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWHpaNHdMU0IzR0k0RFVKaEJ1NWU4akZYUEl1a1dVNV9GQW03dllpMmRsTkRpbGhLMHpLZFktaV9GOFVkV2xVWG5aelRsQUlkaGhuaFlBd29MR3J5SXh5TkF6NzZpdGU3YlZXMVBlcVJtZ0NPN2RsSGVnNGpVOWswSUV1c2Q4N3lN?oc=5",
      "vremya": "2026-12-16T12:40Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los transportistas levantan la huelga de Navidad pero pactan un paro indefinido desde el 15 de enero y abren un conflicto al próximo Gobierno",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El Mundo",
-    "El País"
-   ],
-   "pervoe": "2026-12-16T12:03Z",
-   "poslednee": "2026-12-16T12:32Z",
-   "ssylki": [
-    "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
-    "https://www.elmundo.es/economia/2026/12/16/6b2282a0e85ece78578b45c4.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Los transportistas aplazan la huelga prevista para Navidad y llaman a un paro indefinido desde el 15 de enero",
-     "ssylka": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
-     "vremya": "2026-12-16T12:03Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Los transportistas levantan la huelga de Navidad pero pactan un paro indefinido desde el 15 de enero y abren un conflicto al próximo Gobierno",
-     "ssylka": "https://www.elmundo.es/economia/2026/12/16/6b2282a0e85ece78578b45c4.html",
-     "vremya": "2026-12-16T12:32Z"
     }
    ]
   },
@@ -228,41 +280,6 @@
      "zagolovok": "La magistrada del audio de la DANA rechaza imputar a la exconsellera Pradas porque la instrucción ha finalizado",
      "ssylka": "https://www.20minutos.es/comunidad-valenciana/valencia/magistrada-audio-dana-rechaza-imputar-exconsellera-pradas-porque-instruccion-ha-finalizado_7074176_0.html",
      "vremya": "2026-12-16T11:08Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Aemet avisa de la llegada de lluvias, frío, niebla, oleaje y fuertes vientos a España con nueve comunidades en alerta",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-16T07:14Z",
-   "poslednee": "2026-12-16T07:16Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZYWQ2OGNEa3VZcm9uSlhhRXZzQ1V5b3lpWENwWThiQkV6UWtWYWpFa0xqVnFCQUtzaG4zb2lPTXBkWVEyQU1YZElsd1lKRk1qMEIzTUtlS0xVZE9HTGU2dDBWMW9qbGNXTDV1bFJqNHBNRVVDNnc?oc=5",
-    "https://www.elmundo.es/espana/2026/12/16/6b223a44fdddff30428b45b4.html",
-    "https://www.elmundo.es/espana/2026/12/16/6b223a44fdddff30428b45b4.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Nueve comunidades en aviso amarillo por lluvias, frío, niebla, oleaje o fuertes vientos - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZYWQ2OGNEa3VZcm9uSlhhRXZzQ1V5b3lpWENwWThiQkV6UWtWYWpFa0xqVnFCQUtzaG4zb2lPTXBkWVEyQU1YZElsd1lKRk1qMEIzTUtlS0xVZE9HTGU2dDBWMW9qbGNXTDV1bFJqNHBNRVVDNnc?oc=5",
-     "vremya": "2026-12-16T07:14Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Nueve comunidades en aviso amarillo por lluvias, frío, niebla, oleaje o fuertes vientos",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b223a44fdddff30428b45b4.html",
-     "vremya": "2026-12-16T07:16Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La Aemet avisa de la llegada de lluvias, frío, niebla, oleaje y fuertes vientos a España con nueve comunidades en alerta",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b223a44fdddff30428b45b4.html",
-     "vremya": "2026-12-16T07:16Z"
     }
    ]
   },
@@ -368,7 +385,7 @@
    ]
   },
   {
-   "tema": "Jensen Huang, CEO de Nvidia, admite ante el Congreso más relaciones con mujeres extranjeras",
+   "tema": "Jensen Huang, CEO de Nvidia, admite ante el Congreso de EEUU más relaciones con mujeres",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -376,12 +393,19 @@
    "pervoe": "2026-12-16T11:27Z",
    "poslednee": "2026-12-16T11:27Z",
    "ssylki": [
+    "https://www.20minutos.es/gente/jensen-huang-ceo-nvidia-admite-ante-congreso-mas-relaciones-con-mujeres-extranjeras_7074155_0.html",
     "https://www.20minutos.es/gente/jensen-huang-ceo-nvidia-admite-ante-congreso-mas-relaciones-con-mujeres-extranjeras_7074155_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "Jensen Huang, CEO de Nvidia, admite ante el Congreso más relaciones con mujeres extranjeras",
+     "ssylka": "https://www.20minutos.es/gente/jensen-huang-ceo-nvidia-admite-ante-congreso-mas-relaciones-con-mujeres-extranjeras_7074155_0.html",
+     "vremya": "2026-12-16T11:27Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Jensen Huang, CEO de Nvidia, admite ante el Congreso de EEUU más relaciones con mujeres",
      "ssylka": "https://www.20minutos.es/gente/jensen-huang-ceo-nvidia-admite-ante-congreso-mas-relaciones-con-mujeres-extranjeras_7074155_0.html",
      "vremya": "2026-12-16T11:27Z"
     }
