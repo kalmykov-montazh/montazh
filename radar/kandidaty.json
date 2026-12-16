@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-16T09:18Z",
+ "obnovleno": "2026-12-16T09:38Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 19 свежих",
-  "RTVE: 3 подходящих из 100 свежих",
-  "El País: 2 подходящих из 7 свежих",
-  "El Mundo: 0 подходящих из 8 свежих",
-  "20minutos: 3 подходящих из 25 свежих",
-  "Europa Press: 1 подходящих из 10 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "EFE: 2 подходящих из 21 свежих",
+  "RTVE: 2 подходящих из 100 свежих",
+  "El País: 1 подходящих из 6 свежих",
+  "El Mundo: 0 подходящих из 9 свежих",
+  "20minutos: 3 подходящих из 31 свежих",
+  "Europa Press: 2 подходящих из 10 свежих",
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
@@ -86,6 +86,26 @@
      "zagolovok": "La Aemet avisa de la llegada de lluvias, frío, niebla, oleaje y fuertes vientos a España con nueve comunidades en alerta",
      "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b223a44fdddff30428b45b4.html",
      "vremya": "2026-12-16T07:16Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno critica la reacción de Feijóo por 'Kitchen' y denuncia su intento de \"censura\" por \"mandar a callar\" al PSOE",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-16T09:32Z",
+   "poslednee": "2026-12-16T09:32Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-gobierno-critica-reaccion-feijoo-kitchen-denuncia-intento-censura-mandar-callar-psoe-20261216103236.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno critica la reacción de Feijóo por 'Kitchen' y denuncia su intento de \"censura\" por \"mandar a callar\" al PSOE",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-critica-reaccion-feijoo-kitchen-denuncia-intento-censura-mandar-callar-psoe-20261216103236.html",
+     "vremya": "2026-12-16T09:32Z"
     }
    ]
   },
