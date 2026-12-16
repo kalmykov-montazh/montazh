@@ -1,51 +1,40 @@
 {
- "obnovleno": "2026-12-16T21:26Z",
+ "obnovleno": "2026-12-16T21:46Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 17 свежих",
-  "RTVE: 4 подходящих из 98 свежих",
-  "El País: 1 подходящих из 8 свежих",
+  "EFE: 0 подходящих из 16 свежих",
+  "RTVE: 1 подходящих из 84 свежих",
+  "El País: 0 подходящих из 7 свежих",
   "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 0 подходящих из 16 свежих",
+  "20minutos: 0 подходящих из 11 свежих",
   "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "El Frente Amplio elige como portavoz en el Congreso a Colau - RTVE.es",
-   "izdaniy": 5,
+   "tema": "El Gobierno en funciones, PP y Vox se reúnen este jueves en Moncloa para \"avanzar\" en el traspaso de poderes - RTVE.es",
+   "izdaniy": 6,
    "izdaniya": [
     "20minutos",
     "EFE",
+    "El Mundo",
     "Europa Press",
     "Expansión",
     "RTVE"
    ],
-   "pervoe": "2026-12-16T15:38Z",
-   "poslednee": "2026-12-16T18:25Z",
+   "pervoe": "2026-12-16T16:02Z",
+   "poslednee": "2026-12-16T20:20Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
-    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX01ybWsxWDd5R3VqZ1pDbkdNTC10UWRoME9iaVA0VzhNSW92dXpOTEpoczNyTVlIenJCTm4wckVwdnZjOW1QdHJnWnMzNG1BYjFiUUNBRXdDSXBWOGdHRFlVVGVJZklGSk1aVkU0V29yejhKdmlIQWFIOXZ4R1Y3dEZfWW1iSTlPOTRvdw?oc=5",
     "https://www.20minutos.es/nacional/quien-es-montserrat-lluis-vox-traspaso-poderes-gobierno_7050502_0.html",
     "https://www.expansion.com/economia/2026/12/16/manana-arranca-negociacion-pp-vox-gobierno-traspaso-poderes.html",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmNjaGVMZnY5VWVoVnJUX3o0NGxiUHBUZnNPZ0p5OUN6OHVleHVZTnUzZkZrblZpUzR0Um0wOWlqVHZBdkVVQWNiQzNGMmZQenR5V0ttMWpBMGtGbkxXX1RESE1EZUJaUTVvb0tTLV91NmFkYTVJYzdtanFDNmE1VVJJMG8?oc=5",
     "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html",
-    "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html"
+    "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNTB2aG5QNVQ0T09SVDB1N19KbjAzdUdpa2lLSU1OQzdIZlp1SldIVjFjVHdFUVlFcTQ0eFBZWlFqby16U2lHazhLZ0I1UnJoRVE3bEF1SktUQ2Y5b0sxRXZHNEVjUUVPcmU3SERkY29VNnFCZHA0WTN2LUxvbVV0SW9tUnFFR1dBenI4MWJGRjh3azRnNlRhYWxVR0ZfZ00?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzN2MwblJrVnk1eUZZY1B5OUpldU5LQTRXeFpTeUpWRUk2eC1rSnJtZ2ZZSkxzZUFWMGlNRnZ1Snh1ZFU1aG4zTVF2NGt6MUlvODRGWVV5bmphZDRPenVDeGx0Z0pJaDBrMGVIaFBR?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Vox confirma su asistencia a la reunión de los equipos negociadores del PP y el Gobierno para avanzar en el traspaso",
-     "ssylka": "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
-     "vremya": "2026-12-16T15:38Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno en funciones, PP y Vox se reúnen este jueves en Moncloa para \"avanzar\" en el traspaso de poderes - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
-     "vremya": "2026-12-16T15:46Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Montserrat Lluis representará a Vox en la reunión entre el Gobierno y el PP de este jueves - EFE - Agencia de noticias",
@@ -87,31 +76,6 @@
      "zagolovok": "El Frente Amplio elige como portavoz en el Congreso a Colau - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNTB2aG5QNVQ0T09SVDB1N19KbjAzdUdpa2lLSU1OQzdIZlp1SldIVjFjVHdFUVlFcTQ0eFBZWlFqby16U2lHazhLZ0I1UnJoRVE3bEF1SktUQ2Y5b0sxRXZHNEVjUUVPcmU3SERkY29VNnFCZHA0WTN2LUxvbVV0SW9tUnFFR1dBenI4MWJGRjh3azRnNlRhYWxVR0ZfZ00?oc=5",
      "vremya": "2026-12-16T18:25Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Frente Amplio nombra a Colau portavoz en el Congreso y aplaza los roles de Emilio Delgado y los demás partidos en el grupo",
-   "izdaniy": 3,
-   "izdaniya": [
-    "EFE",
-    "El Mundo",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-16T16:11Z",
-   "poslednee": "2026-12-16T18:45Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkVXenYxWXVVLTlMcVN4UllXYmFEeDg0Q3JDakZNVTlObzJOOWViSVp5ZExvWmVhV19xS0pjTE1rRVJKZ1YwM0ZrRVJSdzBxSDByeTlqdTdCRWg3T2FZaVpLRE1KUC04dUFyZXV6aGNtdlVaRDF4Qlk5SEZMTThHeVV0aENOOXp0amJZNWg4dU5QV3Vac3lZZW1tZVZPWlJtQjVZZEpsaXRDVlE?oc=5",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzN2MwblJrVnk1eUZZY1B5OUpldU5LQTRXeFpTeUpWRUk2eC1rSnJtZ2ZZSkxzZUFWMGlNRnZ1Snh1ZFU1aG4zTVF2NGt6MUlvODRGWVV5bmphZDRPenVDeGx0Z0pJaDBrMGVIaFBR?oc=5",
-    "https://www.europapress.es/nacional/noticia-frente-amplio-constituira-grupo-plurinacional-congreso-ada-colau-portavoz-20261216193543.html",
-    "https://www.elmundo.es/espana/2026/12/16/6b22db9d21efa0fd518b4590.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Jensen Huang admitió en el Congreso de EE.UU. haber mantenido relaciones sexuales con varias mujeres extranjeras - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkVXenYxWXVVLTlMcVN4UllXYmFEeDg0Q3JDakZNVTlObzJOOWViSVp5ZExvWmVhV19xS0pjTE1rRVJKZ1YwM0ZrRVJSdzBxSDByeTlqdTdCRWg3T2FZaVpLRE1KUC04dUFyZXV6aGNtdlVaRDF4Qlk5SEZMTThHeVV0aENOOXp0amJZNWg4dU5QV3Vac3lZZW1tZVZPWlJtQjVZZEpsaXRDVlE?oc=5",
-     "vremya": "2026-12-16T16:11Z"
     },
     {
      "izd": "EFE",
@@ -130,6 +94,12 @@
      "zagolovok": "El Frente Amplio nombra a Colau portavoz en el Congreso y aplaza los roles de Emilio Delgado y los demás partidos en el grupo",
      "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b22db9d21efa0fd518b4590.html",
      "vremya": "2026-12-16T18:45Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno en funciones, PP y Vox se reúnen este jueves en Moncloa para \"avanzar\" en el traspaso de poderes - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
+     "vremya": "2026-12-16T20:20Z"
     }
    ]
   },
@@ -558,6 +528,26 @@
    ]
   },
   {
+   "tema": "Jensen Huang admitió en el Congreso de EE.UU. haber mantenido relaciones sexuales con varias mujeres extranjeras - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-16T16:11Z",
+   "poslednee": "2026-12-16T16:11Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkVXenYxWXVVLTlMcVN4UllXYmFEeDg0Q3JDakZNVTlObzJOOWViSVp5ZExvWmVhV19xS0pjTE1rRVJKZ1YwM0ZrRVJSdzBxSDByeTlqdTdCRWg3T2FZaVpLRE1KUC04dUFyZXV6aGNtdlVaRDF4Qlk5SEZMTThHeVV0aENOOXp0amJZNWg4dU5QV3Vac3lZZW1tZVZPWlJtQjVZZEpsaXRDVlE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Jensen Huang admitió en el Congreso de EE.UU. haber mantenido relaciones sexuales con varias mujeres extranjeras - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkVXenYxWXVVLTlMcVN4UllXYmFEeDg0Q3JDakZNVTlObzJOOWViSVp5ZExvWmVhV19xS0pjTE1rRVJKZ1YwM0ZrRVJSdzBxSDByeTlqdTdCRWg3T2FZaVpLRE1KUC04dUFyZXV6aGNtdlVaRDF4Qlk5SEZMTThHeVV0aENOOXp0amJZNWg4dU5QV3Vac3lZZW1tZVZPWlJtQjVZZEpsaXRDVlE?oc=5",
+     "vremya": "2026-12-16T16:11Z"
+    }
+   ]
+  },
+  {
    "tema": "Un estudio alerta sobre seis extremismos violentos de nueva generación que se ciernen sobre los jóvenes en España",
    "izdaniy": 1,
    "izdaniya": [
@@ -594,26 +584,6 @@
      "zagolovok": "Postales navideñas para combatir la soledad en las residencias: \"Solo con el gesto los mayores se ponen contentos\" - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUGQtbDNyc0Rpc2tpMUdhWkJvNWxCYlI4UEZETWdCb2ZGQlhvYUpjaUpQcmxSQlNCY3pGRkUzNHNGNVpoczRGcS02S2wwUHJOa2NBYklkMUpMOXBXYTFwaExFaXRoWGMxNG42MU5KR1JUN3RKZEg0eC12OEFxbnBFcWNZYVZzemh0czN6X0xDV1dVd1ItWHlUT1JVSWlvdlU3LTlwMU80RDdpZ0c1VHczMGtRSDlTQVBXTm5RQXhpYlNPQQ?oc=5",
      "vremya": "2026-12-16T15:52Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los transportistas cancelan la huelga en Navidad y convocan otra indefinida desde el 15 de enero - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T15:27Z",
-   "poslednee": "2026-12-16T15:27Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEQzSEJnWV9iSXQ5TThZdU9HSnBCRDM0T3oxU0JCN1R3R3J5OUg5SjY5R2cxck5Yd2dWVGNmTEZ2UU1JRmc1bWFkdHE3WFZVNHhHM29UcjliNjV2RUdXOGdUakVtbDZWZERQa3B6UEh2cnlaWVhrb3VtQzZlZ1hZRWR6cW1QY01sUFRvZHlOY3RURUVrckkyOGNCRjYwSGZfdXJXaGZUeHdzM1pvRU54ZjdybE9tSDFWMWpz?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Los transportistas cancelan la huelga en Navidad y convocan otra indefinida desde el 15 de enero - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEQzSEJnWV9iSXQ5TThZdU9HSnBCRDM0T3oxU0JCN1R3R3J5OUg5SjY5R2cxck5Yd2dWVGNmTEZ2UU1JRmc1bWFkdHE3WFZVNHhHM29UcjliNjV2RUdXOGdUakVtbDZWZERQa3B6UEh2cnlaWVhrb3VtQzZlZ1hZRWR6cW1QY01sUFRvZHlOY3RURUVrckkyOGNCRjYwSGZfdXJXaGZUeHdzM1pvRU54ZjdybE9tSDFWMWpz?oc=5",
-     "vremya": "2026-12-16T15:27Z"
     }
    ]
   }
