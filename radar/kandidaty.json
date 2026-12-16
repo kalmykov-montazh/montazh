@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-16T16:43Z",
+ "obnovleno": "2026-12-16T17:03Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 21 свежих",
-  "RTVE: 3 подходящих из 99 свежих",
-  "El País: 3 подходящих из 17 свежих",
-  "El Mundo: 0 подходящих из 11 свежих",
-  "20minutos: 2 подходящих из 15 свежих",
-  "Europa Press: 2 подходящих из 3 свежих",
+  "EFE: 3 подходящих из 20 свежих",
+  "RTVE: 4 подходящих из 99 свежих",
+  "El País: 2 подходящих из 21 свежих",
+  "El Mundo: 0 подходящих из 13 свежих",
+  "20minutos: 1 подходящих из 13 свежих",
+  "Europa Press: 2 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
@@ -237,30 +237,22 @@
    ]
   },
   {
-   "tema": "La magistrada del audio de la DANA rechaza imputar a la exconsellera Pradas porque la instrucción ha finalizado",
-   "izdaniy": 2,
+   "tema": "🔴Expulsan de la residencia en la que está a un anciano de 91 años, con Alzheimer avanzado, cáncer y un grado III de dependencia. - RTVE Stories",
+   "izdaniy": 1,
    "izdaniya": [
-    "20minutos",
-    "El País"
+    "RTVE"
    ],
-   "pervoe": "2026-12-16T10:55Z",
-   "poslednee": "2026-12-16T11:08Z",
+   "pervoe": "2026-12-16T16:28Z",
+   "poslednee": "2026-12-16T16:28Z",
    "ssylki": [
-    "https://elpais.com/espana/2026-12-16/la-jueza-que-investiga-la-filtracion-del-audio-de-la-dana-rechaza-imputar-a-la-exconsejera-pradas.html",
-    "https://www.20minutos.es/comunidad-valenciana/valencia/magistrada-audio-dana-rechaza-imputar-exconsellera-pradas-porque-instruccion-ha-finalizado_7074176_0.html"
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSDFjaWVxbEpuTThtYWtxSWhXblZieE0wVFVwZnc5ZnBMQ2RnZWs0T1J6d3NtUVJGNnI5RXhucmgtZjdlWTdVLThqQVhLR0pDeUZMLXFrT3VvZ0psV0hFVjJIRTZQckI1LUJzUEFfblNHRUxXZnVBb3N4RGhfTHF0RzNMbXd6OFE4?oc=5"
    ],
    "zametki": [
     {
-     "izd": "El País",
-     "zagolovok": "La jueza que investiga la filtración del audio manipulado de la dana rechaza imputar a la exconsejera Pradas",
-     "ssylka": "https://elpais.com/espana/2026-12-16/la-jueza-que-investiga-la-filtracion-del-audio-de-la-dana-rechaza-imputar-a-la-exconsejera-pradas.html",
-     "vremya": "2026-12-16T10:55Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La magistrada del audio de la DANA rechaza imputar a la exconsellera Pradas porque la instrucción ha finalizado",
-     "ssylka": "https://www.20minutos.es/comunidad-valenciana/valencia/magistrada-audio-dana-rechaza-imputar-exconsellera-pradas-porque-instruccion-ha-finalizado_7074176_0.html",
-     "vremya": "2026-12-16T11:08Z"
+     "izd": "RTVE",
+     "zagolovok": "🔴Expulsan de la residencia en la que está a un anciano de 91 años, con Alzheimer avanzado, cáncer y un grado III de dependencia. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSDFjaWVxbEpuTThtYWtxSWhXblZieE0wVFVwZnc5ZnBMQ2RnZWs0T1J6d3NtUVJGNnI5RXhucmgtZjdlWTdVLThqQVhLR0pDeUZMLXFrT3VvZ0psV0hFVjJIRTZQckI1LUJzUEFfblNHRUxXZnVBb3N4RGhfTHF0RzNMbXd6OFE4?oc=5",
+     "vremya": "2026-12-16T16:28Z"
     }
    ]
   },
@@ -581,6 +573,7 @@
    "poslednee": "2026-12-16T13:10Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQktVenNLcmJOVXlhSS1JTE54SkRKQ0oxNEE2d2Z2UjhuWjhKaWFzdnVlV2dfR1JtbjlZV1lxY01QNnJaRWhLU2JXWUc5dnRidVZTRU1qUWs5d1RJVjNCZ2FDVnhXNE9yeVZFc2hPaktOT253cy13MjhTWDRrbUpMN0ZGb3FTd1FSUGxuaVVUSnJGb1NKQ2hDX25LRHpLbU9F?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oZzR4RHBzUm5kck5kaFI5M2NWRnpBc05Dd24tRUd0OVREVUNzRGNiMDhkTUtKN0x3dGstc3YtbEtONThFbElTMUFwNklDZzI4R2RGbnVnTU1tc3RsdHpFQVRYY0tOUDFzUjBwQWZvS2VJeHI2MHc?oc=5",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5"
    ],
    "zametki": [
@@ -589,6 +582,12 @@
      "zagolovok": "La compraventa de vivienda se desplomó un 19,2 por ciento en octubre en Castilla y León - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQktVenNLcmJOVXlhSS1JTE54SkRKQ0oxNEE2d2Z2UjhuWjhKaWFzdnVlV2dfR1JtbjlZV1lxY01QNnJaRWhLU2JXWUc5dnRidVZTRU1qUWs5d1RJVjNCZ2FDVnhXNE9yeVZFc2hPaktOT253cy13MjhTWDRrbUpMN0ZGb3FTd1FSUGxuaVVUSnJGb1NKQ2hDX25LRHpLbU9F?oc=5",
      "vremya": "2026-12-16T11:52Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Bruselas flexibiliza las ayudas públicas a vivienda, descarbonización y regiones vulnerables - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oZzR4RHBzUm5kck5kaFI5M2NWRnpBc05Dd24tRUd0OVREVUNzRGNiMDhkTUtKN0x3dGstc3YtbEtONThFbElTMUFwNklDZzI4R2RGbnVnTU1tc3RsdHpFQVRYY0tOUDFzUjBwQWZvS2VJeHI2MHc?oc=5",
+     "vremya": "2026-12-16T12:27Z"
     },
     {
      "izd": "EFE",
@@ -686,40 +685,6 @@
    ]
   },
   {
-   "tema": "Bruselas flexibiliza las ayudas públicas a vivienda, descarbonización y regiones vulnerables - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-16T10:57Z",
-   "poslednee": "2026-12-16T12:27Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYldlY2tnMmtmS3M4N3VWcXppcGNDTDI5eFFmQXNwekRmVU9NY0ZaZlowbzdRWnR3SHpiLUVldE1RamN6MXNqN0RXdk5VSW1pRk1zZXU1cGRvaXhzV3dXRTNxUEQ1UGxPUFNSbGp4dHNiMnNsZC1VNFNvQWlXUG9OcEZzRUo?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ3ZPMzI4N1h4U2tnYXhlN08xMUQ1S014dHBuUUwxOFJ0V3lqYWFveEx3WmU5eFhiWnpwOVdLTXFoTXZxZTR3dmtNNlg2b09Bel84eFl2eWlfWDlPUm1WYktMOENQb2c3SzFoeVVYazlKNTZOMXpMVTFOTzMwWW5TNzFweTlnZFFOclAwRFpUS2VhOW16ckE?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oZzR4RHBzUm5kck5kaFI5M2NWRnpBc05Dd24tRUd0OVREVUNzRGNiMDhkTUtKN0x3dGstc3YtbEtONThFbElTMUFwNklDZzI4R2RGbnVnTU1tc3RsdHpFQVRYY0tOUDFzUjBwQWZvS2VJeHI2MHc?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Vox incluye en la remigración a los extranjeros que \"viven sistemáticamente\" de ayudas públicas - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYldlY2tnMmtmS3M4N3VWcXppcGNDTDI5eFFmQXNwekRmVU9NY0ZaZlowbzdRWnR3SHpiLUVldE1RamN6MXNqN0RXdk5VSW1pRk1zZXU1cGRvaXhzV3dXRTNxUEQ1UGxPUFNSbGp4dHNiMnNsZC1VNFNvQWlXUG9OcEZzRUo?oc=5",
-     "vremya": "2026-12-16T10:57Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Los conciertos y las grandes residencias en España elevaron al 15 % la cifra de extranjeros el último año - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ3ZPMzI4N1h4U2tnYXhlN08xMUQ1S014dHBuUUwxOFJ0V3lqYWFveEx3WmU5eFhiWnpwOVdLTXFoTXZxZTR3dmtNNlg2b09Bel84eFl2eWlfWDlPUm1WYktMOENQb2c3SzFoeVVYazlKNTZOMXpMVTFOTzMwWW5TNzFweTlnZFFOclAwRFpUS2VhOW16ckE?oc=5",
-     "vremya": "2026-12-16T11:42Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Bruselas flexibiliza las ayudas públicas a vivienda, descarbonización y regiones vulnerables - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oZzR4RHBzUm5kck5kaFI5M2NWRnpBc05Dd24tRUd0OVREVUNzRGNiMDhkTUtKN0x3dGstc3YtbEtONThFbElTMUFwNklDZzI4R2RGbnVnTU1tc3RsdHpFQVRYY0tOUDFzUjBwQWZvS2VJeHI2MHc?oc=5",
-     "vremya": "2026-12-16T12:27Z"
-    }
-   ]
-  },
-  {
    "tema": "Rusos y ucranianos canjean otros 502 prisioneros de guerra por bando - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -736,6 +701,26 @@
      "zagolovok": "Rusos y ucranianos canjean otros 502 prisioneros de guerra por bando - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVd4WDdJSUdOVWdsVGlLaVZIY2d5WjhkaFRNbzBrVTM1Z1lzdWV4ZlFCUzluRG9MUUVYU0RjY0F1YWtoRDZXTFRzYXluT25mM0hrc19TVWQzak5TTWZVRF9yN29lMTMyak1YNEpfdlRhdmRFWVZJcF9WRTJnTEdhUVdramZOY1R3MGJhUS1R?oc=5",
      "vremya": "2026-12-16T12:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los conciertos y las grandes residencias en España elevaron al 15 % la cifra de extranjeros el último año - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-16T11:42Z",
+   "poslednee": "2026-12-16T11:42Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ3ZPMzI4N1h4U2tnYXhlN08xMUQ1S014dHBuUUwxOFJ0V3lqYWFveEx3WmU5eFhiWnpwOVdLTXFoTXZxZTR3dmtNNlg2b09Bel84eFl2eWlfWDlPUm1WYktMOENQb2c3SzFoeVVYazlKNTZOMXpMVTFOTzMwWW5TNzFweTlnZFFOclAwRFpUS2VhOW16ckE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Los conciertos y las grandes residencias en España elevaron al 15 % la cifra de extranjeros el último año - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ3ZPMzI4N1h4U2tnYXhlN08xMUQ1S014dHBuUUwxOFJ0V3lqYWFveEx3WmU5eFhiWnpwOVdLTXFoTXZxZTR3dmtNNlg2b09Bel84eFl2eWlfWDlPUm1WYktMOENQb2c3SzFoeVVYazlKNTZOMXpMVTFOTzMwWW5TNzFweTlnZFFOclAwRFpUS2VhOW16ckE?oc=5",
+     "vremya": "2026-12-16T11:42Z"
     }
    ]
   },
@@ -807,6 +792,26 @@
    ]
   },
   {
+   "tema": "La magistrada del audio de la DANA rechaza imputar a la exconsellera Pradas porque la instrucción ha finalizado",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-16T11:08Z",
+   "poslednee": "2026-12-16T11:08Z",
+   "ssylki": [
+    "https://www.20minutos.es/comunidad-valenciana/valencia/magistrada-audio-dana-rechaza-imputar-exconsellera-pradas-porque-instruccion-ha-finalizado_7074176_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La magistrada del audio de la DANA rechaza imputar a la exconsellera Pradas porque la instrucción ha finalizado",
+     "ssylka": "https://www.20minutos.es/comunidad-valenciana/valencia/magistrada-audio-dana-rechaza-imputar-exconsellera-pradas-porque-instruccion-ha-finalizado_7074176_0.html",
+     "vremya": "2026-12-16T11:08Z"
+    }
+   ]
+  },
+  {
    "tema": "Gestha calcula que 186 millones de la Lotería de Navidad irán para Hacienda",
    "izdaniy": 1,
    "izdaniya": [
@@ -850,66 +855,6 @@
      "zagolovok": "Última hora política en España, en directo hoy: sigue la entrega de credenciales en el Congreso - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdVdxUnNXM0JqcnpWUkJBX0xhWnFkQlVISm9FNjYzU3N4dVl6ZHJJZnJud1piVGxUbkxhNTY0LU83ZGw3ZkE3ZXM5cFpIencycXhTcDlWV2N3dWJvd19GakZ3cTA1aEl2LUVjTFJGXzRhM3VqSzRfZGo0cWlSOW1nV2NCeEVmZUUwNjRSWG5CeXV3ZUFyNC01OUhyaUV5eG94dkJ2Vg?oc=5",
      "vremya": "2026-12-16T11:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Dirección General de Tráfico (DGT) coloca un nuevo radar de tramo en la autovía A-4",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-16T11:00Z",
-   "poslednee": "2026-12-16T11:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/motor/actualidad/direccion-general-trafico-dgt-coloca-nuevo-radar-tramo-autovia-a4_7073004_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La Dirección General de Tráfico (DGT) coloca un nuevo radar de tramo en la autovía A-4",
-     "ssylka": "https://www.20minutos.es/motor/actualidad/direccion-general-trafico-dgt-coloca-nuevo-radar-tramo-autovia-a4_7073004_0.html",
-     "vremya": "2026-12-16T11:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Aemet ya tiene previsión para la Nochebuena y anticipa un \"vuelco meteorológico\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-16T10:54Z",
-   "poslednee": "2026-12-16T10:54Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/16/6b226467e85ece33338b4594.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Aemet ya tiene previsión para la Nochebuena y anticipa un \"vuelco meteorológico\"",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b226467e85ece33338b4594.html",
-     "vremya": "2026-12-16T10:54Z"
-    }
-   ]
-  },
-  {
-   "tema": "El director de Turismo de Canarias dimitió en desacuerdo con que se permita que miles de viviendas vacacionales sigan sin control - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-16T10:50Z",
-   "poslednee": "2026-12-16T10:50Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWGpFd205MjBNZzhEMlhVWi0yLVZPUFZfTmg5Q0wxYUlJek9iVUZLdWhZaXdxcl84OUpERktBb2pjZjlzU2Y5SWlkWGVrMWtTS0lqYXlYcTFpcUQ5bFU5NlBBemJRN0I4dDdwY2RHaFBDUjV2alhUX19xSWRDMkEyRmpaWDlVR3pjdFZVWUdESWl2dE5Vakg5cg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El director de Turismo de Canarias dimitió en desacuerdo con que se permita que miles de viviendas vacacionales sigan sin control - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWGpFd205MjBNZzhEMlhVWi0yLVZPUFZfTmg5Q0wxYUlJek9iVUZLdWhZaXdxcl84OUpERktBb2pjZjlzU2Y5SWlkWGVrMWtTS0lqYXlYcTFpcUQ5bFU5NlBBemJRN0I4dDdwY2RHaFBDUjV2alhUX19xSWRDMkEyRmpaWDlVR3pjdFZVWUdESWl2dE5Vakg5cg?oc=5",
-     "vremya": "2026-12-16T10:50Z"
     }
    ]
   }
