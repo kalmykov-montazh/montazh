@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-16T15:22Z",
+ "obnovleno": "2026-12-16T15:42Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 29 свежих",
-  "RTVE: 3 подходящих из 84 свежих",
+  "EFE: 0 подходящих из 23 свежих",
+  "RTVE: 5 подходящих из 97 свежих",
   "El País: 3 подходящих из 16 свежих",
   "El Mundo: 0 подходящих из 9 свежих",
-  "20minutos: 1 подходящих из 16 свежих",
-  "Europa Press: 0 подходящих из 3 свежих",
-  "Expansión: 0 подходящих из 2 свежих"
+  "20minutos: 1 подходящих из 14 свежих",
+  "Europa Press: 2 подходящих из 4 свежих",
+  "Expansión: 0 подходящих из 3 свежих"
  ],
  "temy": [
   {
@@ -71,6 +71,42 @@
    ]
   },
   {
+   "tema": "Vox confirma su asistencia a la reunión de los equipos negociadores del PP y el Gobierno para avanzar en el traspaso",
+   "izdaniy": 3,
+   "izdaniya": [
+    "El Mundo",
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T12:58Z",
+   "poslednee": "2026-12-16T15:38Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
+    "https://www.elmundo.es/espana/2026/12/16/6b228694e85ece57738b45b7.html",
+    "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno en funciones y el PP se reúnen este jueves en Moncloa para \"avanzar\" en el traspaso de poderes - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
+     "vremya": "2026-12-16T12:58Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El PP suma a Bravo, Nadal y Castro al equipo negociador del traspaso de poderes y pide al Gobierno ir más rápido",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b228694e85ece57738b45b7.html",
+     "vremya": "2026-12-16T13:05Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Vox confirma su asistencia a la reunión de los equipos negociadores del PP y el Gobierno para avanzar en el traspaso",
+     "ssylka": "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
+     "vremya": "2026-12-16T15:38Z"
+    }
+   ]
+  },
+  {
    "tema": "La UE prorroga hasta el 31 de enero las sanciones a Delcy Rodríguez a la espera del nuevo Gobierno en España",
    "izdaniy": 3,
    "izdaniya": [
@@ -107,6 +143,41 @@
    ]
   },
   {
+   "tema": "📈Las pensiones se van a revalorizar en 2027, pero hay muchos mayores haciendo malabares estas navidades para llegar a fin de mes. - RTVE Stories",
+   "izdaniy": 2,
+   "izdaniya": [
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T11:35Z",
+   "poslednee": "2026-12-16T15:26Z",
+   "ssylki": [
+    "https://www.europapress.es/economia/laboral-00346/noticia-subida-pensiones-2027-tablas-nuevas-cuantias-minimas-tipo-pension-situacion-familiar-20261216123532.html",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWHpaNHdMU0IzR0k0RFVKaEJ1NWU4akZYUEl1a1dVNV9GQW03dllpMmRsTkRpbGhLMHpLZFktaV9GOFVkV2xVWG5aelRsQUlkaGhuaFlBd29MR3J5SXh5TkF6NzZpdGU3YlZXMVBlcVJtZ0NPN2RsSGVnNGpVOWswSUV1c2Q4N3lN?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMkZvQWJnaktmbzZFR2N2OHJaWmlIV3BQQ09oLUNGZFFPQW54MlpfaUFiTUdlYXNldGNyU1R6WkwyWVpJUlRwU1FWRnhhTlRTZFpVYWgyODZlNVRZMjhiMzdONXhXdVBoQTZWQVlKWGJpRzk5Yk5HYWhJTzZ2dnhDUVNRUkNTWnVW?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Subida de las pensiones en 2027: tablas con las nuevas cuantías mínimas según el tipo de pensión y la situación familiar",
+     "ssylka": "https://www.europapress.es/economia/laboral-00346/noticia-subida-pensiones-2027-tablas-nuevas-cuantias-minimas-tipo-pension-situacion-familiar-20261216123532.html",
+     "vremya": "2026-12-16T11:35Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Claves de la subida de las pensiones para 2027 - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWHpaNHdMU0IzR0k0RFVKaEJ1NWU4akZYUEl1a1dVNV9GQW03dllpMmRsTkRpbGhLMHpLZFktaV9GOFVkV2xVWG5aelRsQUlkaGhuaFlBd29MR3J5SXh5TkF6NzZpdGU3YlZXMVBlcVJtZ0NPN2RsSGVnNGpVOWswSUV1c2Q4N3lN?oc=5",
+     "vremya": "2026-12-16T12:40Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "📈Las pensiones se van a revalorizar en 2027, pero hay muchos mayores haciendo malabares estas navidades para llegar a fin de mes. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMkZvQWJnaktmbzZFR2N2OHJaWmlIV3BQQ09oLUNGZFFPQW54MlpfaUFiTUdlYXNldGNyU1R6WkwyWVpJUlRwU1FWRnhhTlRTZFpVYWgyODZlNVRZMjhiMzdONXhXdVBoQTZWQVlKWGJpRzk5Yk5HYWhJTzZ2dnhDUVNRUkNTWnVW?oc=5",
+     "vremya": "2026-12-16T15:26Z"
+    }
+   ]
+  },
+  {
    "tema": "La compra de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
@@ -131,97 +202,6 @@
      "zagolovok": "La compra de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5",
      "vremya": "2026-12-16T13:10Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PP suma a Bravo, Nadal y Castro al equipo negociador del traspaso de poderes y pide al Gobierno ir más rápido",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El Mundo",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T12:58Z",
-   "poslednee": "2026-12-16T13:05Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
-    "https://www.elmundo.es/espana/2026/12/16/6b228694e85ece57738b45b7.html"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno en funciones y el PP se reúnen este jueves en Moncloa para \"avanzar\" en el traspaso de poderes - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
-     "vremya": "2026-12-16T12:58Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El PP suma a Bravo, Nadal y Castro al equipo negociador del traspaso de poderes y pide al Gobierno ir más rápido",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b228694e85ece57738b45b7.html",
-     "vremya": "2026-12-16T13:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "Claves de la subida de las pensiones para 2027 - RTVE.es",
-   "izdaniy": 2,
-   "izdaniya": [
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T11:35Z",
-   "poslednee": "2026-12-16T12:40Z",
-   "ssylki": [
-    "https://www.europapress.es/economia/laboral-00346/noticia-subida-pensiones-2027-tablas-nuevas-cuantias-minimas-tipo-pension-situacion-familiar-20261216123532.html",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWHpaNHdMU0IzR0k0RFVKaEJ1NWU4akZYUEl1a1dVNV9GQW03dllpMmRsTkRpbGhLMHpLZFktaV9GOFVkV2xVWG5aelRsQUlkaGhuaFlBd29MR3J5SXh5TkF6NzZpdGU3YlZXMVBlcVJtZ0NPN2RsSGVnNGpVOWswSUV1c2Q4N3lN?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Subida de las pensiones en 2027: tablas con las nuevas cuantías mínimas según el tipo de pensión y la situación familiar",
-     "ssylka": "https://www.europapress.es/economia/laboral-00346/noticia-subida-pensiones-2027-tablas-nuevas-cuantias-minimas-tipo-pension-situacion-familiar-20261216123532.html",
-     "vremya": "2026-12-16T11:35Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Claves de la subida de las pensiones para 2027 - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWHpaNHdMU0IzR0k0RFVKaEJ1NWU4akZYUEl1a1dVNV9GQW03dllpMmRsTkRpbGhLMHpLZFktaV9GOFVkV2xVWG5aelRsQUlkaGhuaFlBd29MR3J5SXh5TkF6NzZpdGU3YlZXMVBlcVJtZ0NPN2RsSGVnNGpVOWswSUV1c2Q4N3lN?oc=5",
-     "vremya": "2026-12-16T12:40Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PSOE pide la entrada en prisión de Fernández Díaz y todos los aliados del Gobierno ven \"gravísima\" la sentencia de Kitchen",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El Mundo",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-16T09:32Z",
-   "poslednee": "2026-12-16T11:11Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-gobierno-critica-reaccion-feijoo-kitchen-denuncia-intento-censura-mandar-callar-psoe-20261216103236.html",
-    "https://www.europapress.es/madrid/noticia-fiscalia-abre-diligencias-denuncia-psoe-obras-vivienda-donde-reside-feijoo-20261216112753.html",
-    "https://www.elmundo.es/espana/2026/12/16/6b226fe9fdddff89398b45b8.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno critica la reacción de Feijóo por 'Kitchen' y denuncia su intento de \"censura\" por \"mandar a callar\" al PSOE",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-critica-reaccion-feijoo-kitchen-denuncia-intento-censura-mandar-callar-psoe-20261216103236.html",
-     "vremya": "2026-12-16T09:32Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Fiscalía abre diligencias tras la denuncia del PSOE por las obras en la vivienda donde reside Feijóo",
-     "ssylka": "https://www.europapress.es/madrid/noticia-fiscalia-abre-diligencias-denuncia-psoe-obras-vivienda-donde-reside-feijoo-20261216112753.html",
-     "vremya": "2026-12-16T10:27Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El PSOE pide la entrada en prisión de Fernández Díaz y todos los aliados del Gobierno ven \"gravísima\" la sentencia de Kitchen",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b226fe9fdddff89398b45b8.html",
-     "vremya": "2026-12-16T11:11Z"
     }
    ]
   },
@@ -270,6 +250,26 @@
      "zagolovok": "El Supremo obliga a la Generalitat a entregar a Compromís información sobre el Es-Alert de la dana",
      "ssylka": "https://elpais.com/espana/comunidad-valenciana/2026-12-16/el-supremo-obliga-a-la-generalitat-a-entregar-a-compromis-informacion-sobre-el-es-alert-de-la-dana.html",
      "vremya": "2026-12-16T15:11Z"
+    }
+   ]
+  },
+  {
+   "tema": "Gasolina low cost vs tradicional: ¿afecta realmente al motor del coche? - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T15:05Z",
+   "poslednee": "2026-12-16T15:05Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNEdQNVhnZzFGcDFFbWtUSDBIYUVTOWlCRDBCbXNnaHl3RjZZNFVOdzA5c0ZYV1VfMUgwYVpKdmJlak9aZjRpaHF5WlJYblhaTDhLcXNOWW53NEM5dmlHeENqOWJvSzVvbmFxdzZsYlRUOWJHeWxERm5kcGszSFU2YjJBQXdRMVNL?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Gasolina low cost vs tradicional: ¿afecta realmente al motor del coche? - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNEdQNVhnZzFGcDFFbWtUSDBIYUVTOWlCRDBCbXNnaHl3RjZZNFVOdzA5c0ZYV1VfMUgwYVpKdmJlak9aZjRpaHF5WlJYblhaTDhLcXNOWW53NEM5dmlHeENqOWJvSzVvbmFxdzZsYlRUOWJHeWxERm5kcGszSFU2YjJBQXdRMVNL?oc=5",
+     "vremya": "2026-12-16T15:05Z"
     }
    ]
   },
@@ -642,6 +642,26 @@
    ]
   },
   {
+   "tema": "El PSOE pide la entrada en prisión de Fernández Díaz y todos los aliados del Gobierno ven \"gravísima\" la sentencia de Kitchen",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-16T11:11Z",
+   "poslednee": "2026-12-16T11:11Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/16/6b226fe9fdddff89398b45b8.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El PSOE pide la entrada en prisión de Fernández Díaz y todos los aliados del Gobierno ven \"gravísima\" la sentencia de Kitchen",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b226fe9fdddff89398b45b8.html",
+     "vremya": "2026-12-16T11:11Z"
+    }
+   ]
+  },
+  {
    "tema": "Planas mantiene su candidatura a la dirección de la FAO a pesar de que llegará un nuevo Gobierno",
    "izdaniy": 1,
    "izdaniya": [
@@ -803,22 +823,22 @@
    ]
   },
   {
-   "tema": "Los estudios lo confirman: un poco más de ejercicio y una buena alimentación pueden ayudar a vivir más años - EFE Comunica",
+   "tema": "Fiscalía abre diligencias tras la denuncia del PSOE por las obras en la vivienda donde reside Feijóo",
    "izdaniy": 1,
    "izdaniya": [
-    "EFE"
+    "Europa Press"
    ],
-   "pervoe": "2026-12-16T09:42Z",
-   "poslednee": "2026-12-16T09:42Z",
+   "pervoe": "2026-12-16T10:27Z",
+   "poslednee": "2026-12-16T10:27Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMms4QWVNZjlzZUtVNzR3Yk1iMUZfajc2YzdkN1ViU1RiZkpOR3RDcU9TOVNGOG9mVkhJcHVXRHd6U3ZTYjEzRW1WZVpqT2x6bU1wc2NFY3Mtbll5aTlrWC1zelVkak9oWTVZSGZyVXpMRVQxZkZMa1N5Mzl0UlJBVllYZ3cycXlvanN5WUdtR1dpN29JNHBZb1luNzBLazZfYTd1dzZYa29TSmswbkpUcUsyTFgyWXVobGhuaHJSaEE4dGpqYXZZRVNtTHhYeUlv?oc=5"
+    "https://www.europapress.es/madrid/noticia-fiscalia-abre-diligencias-denuncia-psoe-obras-vivienda-donde-reside-feijoo-20261216112753.html"
    ],
    "zametki": [
     {
-     "izd": "EFE",
-     "zagolovok": "Los estudios lo confirman: un poco más de ejercicio y una buena alimentación pueden ayudar a vivir más años - EFE Comunica",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMms4QWVNZjlzZUtVNzR3Yk1iMUZfajc2YzdkN1ViU1RiZkpOR3RDcU9TOVNGOG9mVkhJcHVXRHd6U3ZTYjEzRW1WZVpqT2x6bU1wc2NFY3Mtbll5aTlrWC1zelVkak9oWTVZSGZyVXpMRVQxZkZMa1N5Mzl0UlJBVllYZ3cycXlvanN5WUdtR1dpN29JNHBZb1luNzBLazZfYTd1dzZYa29TSmswbkpUcUsyTFgyWXVobGhuaHJSaEE4dGpqYXZZRVNtTHhYeUlv?oc=5",
-     "vremya": "2026-12-16T09:42Z"
+     "izd": "Europa Press",
+     "zagolovok": "Fiscalía abre diligencias tras la denuncia del PSOE por las obras en la vivienda donde reside Feijóo",
+     "ssylka": "https://www.europapress.es/madrid/noticia-fiscalia-abre-diligencias-denuncia-psoe-obras-vivienda-donde-reside-feijoo-20261216112753.html",
+     "vremya": "2026-12-16T10:27Z"
     }
    ]
   }
