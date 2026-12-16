@@ -1,32 +1,29 @@
 {
- "obnovleno": "2026-12-16T18:45Z",
+ "obnovleno": "2026-12-16T19:05Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 35 свежих",
-  "RTVE: 2 подходящих из 60 свежих",
-  "El País: 2 подходящих из 11 свежих",
-  "El Mundo: 1 подходящих из 7 свежих",
-  "20minutos: 2 подходящих из 30 свежих",
+  "EFE: 7 подходящих из 35 свежих",
+  "RTVE: 4 подходящих из 55 свежих",
+  "El País: 2 подходящих из 12 свежих",
+  "El Mundo: 1 подходящих из 10 свежих",
+  "20minutos: 2 подходящих из 22 свежих",
   "Europa Press: 2 подходящих из 2 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
    "tema": "Mañana arranca la negociación de PP y Vox con el Gobierno para el traspaso de poderes",
-   "izdaniy": 6,
+   "izdaniy": 5,
    "izdaniya": [
     "20minutos",
     "EFE",
-    "El Mundo",
     "Europa Press",
     "Expansión",
     "RTVE"
    ],
-   "pervoe": "2026-12-16T12:58Z",
+   "pervoe": "2026-12-16T15:38Z",
    "poslednee": "2026-12-16T17:09Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
-    "https://www.elmundo.es/espana/2026/12/16/6b228694e85ece57738b45b7.html",
     "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
     "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX01ybWsxWDd5R3VqZ1pDbkdNTC10UWRoME9iaVA0VzhNSW92dXpOTEpoczNyTVlIenJCTm4wckVwdnZjOW1QdHJnWnMzNG1BYjFiUUNBRXdDSXBWOGdHRFlVVGVJZklGSk1aVkU0V29yejhKdmlIQWFIOXZ4R1Y3dEZfWW1iSTlPOTRvdw?oc=5",
@@ -34,18 +31,6 @@
     "https://www.expansion.com/economia/2026/12/16/manana-arranca-negociacion-pp-vox-gobierno-traspaso-poderes.html"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno en funciones y el PP se reúnen este jueves en Moncloa para \"avanzar\" en el traspaso de poderes - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
-     "vremya": "2026-12-16T12:58Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El PP suma a Bravo, Nadal y Castro al equipo negociador del traspaso de poderes y pide al Gobierno ir más rápido",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b228694e85ece57738b45b7.html",
-     "vremya": "2026-12-16T13:05Z"
-    },
     {
      "izd": "Europa Press",
      "zagolovok": "Vox confirma su asistencia a la reunión de los equipos negociadores del PP y el Gobierno para avanzar en el traspaso",
@@ -79,23 +64,22 @@
    ]
   },
   {
-   "tema": "Frente Amplio se constituirá como grupo plurinacional en el Congreso con Ada Colau como portavoz",
+   "tema": "El Frente Amplio elige como portavoz en el Congreso a Colau - RTVE.es",
    "izdaniy": 3,
    "izdaniya": [
     "20minutos",
     "EFE",
-    "Europa Press"
+    "RTVE"
    ],
    "pervoe": "2026-12-16T14:16Z",
-   "poslednee": "2026-12-16T18:35Z",
+   "poslednee": "2026-12-16T18:25Z",
    "ssylki": [
     "https://www.20minutos.es/internacional/macron-arropa-zelenski-frente-trump-con-nuevas-ayudas-militares-un-escudo-antimisiles-para-ucrania_7074316_0.html",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDhqbm9hQXNacWRWUk11WkxWUnN0bkwtME55RXVMQ2FTZ2VaelZZQ0RjMmlIb0dvOHh5RGNpWE8xT1ZRalFHWEFhWHlXc2taYmR5bXRIQjQ4V1R6UXJjVjZCQm1BM2p2Wm1lZEpBZlZVdkhwMkxmQkVRUFdGRV8yQVBfbnY4Mng5Q19rUHlwdDMySm9PVTBwd0VSdw?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmNjaGVMZnY5VWVoVnJUX3o0NGxiUHBUZnNPZ0p5OUN6OHVleHVZTnUzZkZrblZpUzR0Um0wOWlqVHZBdkVVQWNiQzNGMmZQenR5V0ttMWpBMGtGbkxXX1RESE1EZUJaUTVvb0tTLV91NmFkYTVJYzdtanFDNmE1VVJJMG8?oc=5",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYU1EdHczaF9ndDN4VlM2R0F4X1VxZmtUYndFRlJoMmlvb0tiS2ktSXhOTm5JOTFZZWZ0WlM5TGFBU0JkWHN0dmZMaGZ0RG5PMTZ2cWh6ekVRRVh4SjN4anVhYW9BLUFrTXdTZ1pOVDNaRFFhM2pSUHNjZWZwNGVXVERkTEVZOF9WRUV0S1pkSmdaMDFnYUh0bDE0bGdKb21OU0ZSUV9FT0ZRcGM?oc=5",
     "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzN2MwblJrVnk1eUZZY1B5OUpldU5LQTRXeFpTeUpWRUk2eC1rSnJtZ2ZZSkxzZUFWMGlNRnZ1Snh1ZFU1aG4zTVF2NGt6MUlvODRGWVV5bmphZDRPenVDeGx0Z0pJaDBrMGVIaFBR?oc=5",
-    "https://www.europapress.es/nacional/noticia-frente-amplio-constituira-grupo-plurinacional-congreso-ada-colau-portavoz-20261216193543.html"
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNTB2aG5QNVQ0T09SVDB1N19KbjAzdUdpa2lLSU1OQzdIZlp1SldIVjFjVHdFUVlFcTQ0eFBZWlFqby16U2lHazhLZ0I1UnJoRVE3bEF1SktUQ2Y5b0sxRXZHNEVjUUVPcmU3SERkY29VNnFCZHA0WTN2LUxvbVV0SW9tUnFFR1dBenI4MWJGRjh3azRnNlRhYWxVR0ZfZ00?oc=5"
    ],
    "zametki": [
     {
@@ -129,16 +113,10 @@
      "vremya": "2026-12-16T18:16Z"
     },
     {
-     "izd": "EFE",
-     "zagolovok": "Colau será la portavoz de Frente Amplio en el Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzN2MwblJrVnk1eUZZY1B5OUpldU5LQTRXeFpTeUpWRUk2eC1rSnJtZ2ZZSkxzZUFWMGlNRnZ1Snh1ZFU1aG4zTVF2NGt6MUlvODRGWVV5bmphZDRPenVDeGx0Z0pJaDBrMGVIaFBR?oc=5",
-     "vremya": "2026-12-16T18:34Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Frente Amplio se constituirá como grupo plurinacional en el Congreso con Ada Colau como portavoz",
-     "ssylka": "https://www.europapress.es/nacional/noticia-frente-amplio-constituira-grupo-plurinacional-congreso-ada-colau-portavoz-20261216193543.html",
-     "vremya": "2026-12-16T18:35Z"
+     "izd": "RTVE",
+     "zagolovok": "El Frente Amplio elige como portavoz en el Congreso a Colau - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNTB2aG5QNVQ0T09SVDB1N19KbjAzdUdpa2lLSU1OQzdIZlp1SldIVjFjVHdFUVlFcTQ0eFBZWlFqby16U2lHazhLZ0I1UnJoRVE3bEF1SktUQ2Y5b0sxRXZHNEVjUUVPcmU3SERkY29VNnFCZHA0WTN2LUxvbVV0SW9tUnFFR1dBenI4MWJGRjh3azRnNlRhYWxVR0ZfZ00?oc=5",
+     "vremya": "2026-12-16T18:25Z"
     }
    ]
   },
@@ -179,6 +157,41 @@
    ]
   },
   {
+   "tema": "Frente Amplio se constituirá como grupo plurinacional en el Congreso con Ada Colau como portavoz",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-16T16:11Z",
+   "poslednee": "2026-12-16T18:35Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkVXenYxWXVVLTlMcVN4UllXYmFEeDg0Q3JDakZNVTlObzJOOWViSVp5ZExvWmVhV19xS0pjTE1rRVJKZ1YwM0ZrRVJSdzBxSDByeTlqdTdCRWg3T2FZaVpLRE1KUC04dUFyZXV6aGNtdlVaRDF4Qlk5SEZMTThHeVV0aENOOXp0amJZNWg4dU5QV3Vac3lZZW1tZVZPWlJtQjVZZEpsaXRDVlE?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzN2MwblJrVnk1eUZZY1B5OUpldU5LQTRXeFpTeUpWRUk2eC1rSnJtZ2ZZSkxzZUFWMGlNRnZ1Snh1ZFU1aG4zTVF2NGt6MUlvODRGWVV5bmphZDRPenVDeGx0Z0pJaDBrMGVIaFBR?oc=5",
+    "https://www.europapress.es/nacional/noticia-frente-amplio-constituira-grupo-plurinacional-congreso-ada-colau-portavoz-20261216193543.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Jensen Huang admitió en el Congreso de EE.UU. haber mantenido relaciones sexuales con varias mujeres extranjeras - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkVXenYxWXVVLTlMcVN4UllXYmFEeDg0Q3JDakZNVTlObzJOOWViSVp5ZExvWmVhV19xS0pjTE1rRVJKZ1YwM0ZrRVJSdzBxSDByeTlqdTdCRWg3T2FZaVpLRE1KUC04dUFyZXV6aGNtdlVaRDF4Qlk5SEZMTThHeVV0aENOOXp0amJZNWg4dU5QV3Vac3lZZW1tZVZPWlJtQjVZZEpsaXRDVlE?oc=5",
+     "vremya": "2026-12-16T16:11Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Colau será la portavoz de Frente Amplio en el Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzN2MwblJrVnk1eUZZY1B5OUpldU5LQTRXeFpTeUpWRUk2eC1rSnJtZ2ZZSkxzZUFWMGlNRnZ1Snh1ZFU1aG4zTVF2NGt6MUlvODRGWVV5bmphZDRPenVDeGx0Z0pJaDBrMGVIaFBR?oc=5",
+     "vremya": "2026-12-16T18:34Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Frente Amplio se constituirá como grupo plurinacional en el Congreso con Ada Colau como portavoz",
+     "ssylka": "https://www.europapress.es/nacional/noticia-frente-amplio-constituira-grupo-plurinacional-congreso-ada-colau-portavoz-20261216193543.html",
+     "vremya": "2026-12-16T18:35Z"
+    }
+   ]
+  },
+  {
    "tema": "Rovi nombra consejera a la exvicepresidenta del Gobierno Soraya Sáenz de Santamaría",
    "izdaniy": 2,
    "izdaniya": [
@@ -207,43 +220,17 @@
    ]
   },
   {
-   "tema": "Fernández Díaz acusa al gobierno de Sánchez de acciones mafiosas en el caso Leire - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T17:33Z",
-   "poslednee": "2026-12-16T17:50Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN3ZvSFl2UU00VldkSk1NWUx6YjZvbE9CNERNRXlHTXpNcTNLdFdHQW5OZXVrN19ZdTNZN3dta1J5YnNJQmZkUWpia1JfOHhyRFZnemtWS3dhTEJmVWU3S2ctbGNGRFR4cWpwcXNrdW1vcFUyUk9BMTZmNFpnTkxvMF9LLXc?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWktOUXNWRWloSkZUS2l5YnNvYlFQUHp2aHZENTdTVTVzZ0QzUlYxM004MjRqdGpRQTR1ak53LU45UFBkQVpUcmVBLTRCLURaOWNzald4NHloOFFmR2duOWx5dkk2d3p3ZDJfSjZSNnMyd3dFSndMdE9ERzYyVkIzbm84VEU?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "⚖️ Fernández Díaz niega conocer Kitchen y Rajoy defiende la legalidad de la operación, pese a que la sentencia recoge que buscaba ocultar pruebas que podían comprometer al PP. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN3ZvSFl2UU00VldkSk1NWUx6YjZvbE9CNERNRXlHTXpNcTNLdFdHQW5OZXVrN19ZdTNZN3dta1J5YnNJQmZkUWpia1JfOHhyRFZnemtWS3dhTEJmVWU3S2ctbGNGRFR4cWpwcXNrdW1vcFUyUk9BMTZmNFpnTkxvMF9LLXc?oc=5",
-     "vremya": "2026-12-16T17:33Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Fernández Díaz acusa al gobierno de Sánchez de acciones mafiosas en el caso Leire - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWktOUXNWRWloSkZUS2l5YnNvYlFQUHp2aHZENTdTVTVzZ0QzUlYxM004MjRqdGpRQTR1ak53LU45UFBkQVpUcmVBLTRCLURaOWNzald4NHloOFFmR2duOWx5dkk2d3p3ZDJfSjZSNnMyd3dFSndMdE9ERzYyVkIzbm84VEU?oc=5",
-     "vremya": "2026-12-16T17:50Z"
-    }
-   ]
-  },
-  {
-   "tema": "La compra de vivienda desciende en Asturias un 25,6 % interanual en octubre - EFE - Agencia de noticias",
+   "tema": "Ciudad de México aprueba una reforma para limitar el alza de los alquileres - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
    "pervoe": "2026-12-16T17:19Z",
-   "poslednee": "2026-12-16T17:40Z",
+   "poslednee": "2026-12-16T18:45Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSXNSWFUwRkY0Y2dUS1c3UHZnNFd4SkdMUXVYZ214U01zTTVFaFNwUnhOXzB1cjJYMEt3ekNkZi1RNjdiUFlOdVdjTkFtTkhyczhRV2RQdkJ5cDd3Wk5zd0NKWTJwcnZLOE1QRWRSMkVFVWdCNzByN0RJOGdHTVlOakJhanNuWk9taE1LY3Z6YmpSdw?oc=5",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTnFGcFczT2gwcTBkeEY2VWhBTGRfWFhNX0lta0x2T1ZEZjBFRnRzS3VGWmVXTzkybHd5X1Jjb3dJNXZIdVZqUUYzNGM4RnNKVW9rOFBZODNnckJGbFV5SVE2RkFEaEw2eFhMeUpKQmJreXVfTjU0aDBGSTkzLWhBb3BzN1BLVmI4bHV1bFBrLWk1UlpJVHk2SkJ3?oc=5"
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTnFGcFczT2gwcTBkeEY2VWhBTGRfWFhNX0lta0x2T1ZEZjBFRnRzS3VGWmVXTzkybHd5X1Jjb3dJNXZIdVZqUUYzNGM4RnNKVW9rOFBZODNnckJGbFV5SVE2RkFEaEw2eFhMeUpKQmJreXVfTjU0aDBGSTkzLWhBb3BzN1BLVmI4bHV1bFBrLWk1UlpJVHk2SkJ3?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcURqTEZVRF9leC1aZVJFNWtRRUJqQnR3aE5yNDloMDdvb0dHdlNRNUl4dmtNTy1LRUhCVHA1MXA4Z3Izem9uVVlQUHNCMmVrNlp5VXUtZ1N0Y2FpME45Nm9SaC1HYlpuUWRPUG5DVWxoTXY2Z2RvQlVhSG1rSVFGY2RTNnROZ3pPQUljelUtS2piak9PSTNUeTlucDA?oc=5"
    ],
    "zametki": [
     {
@@ -257,6 +244,66 @@
      "zagolovok": "La compra de vivienda desciende en Asturias un 25,6 % interanual en octubre - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTnFGcFczT2gwcTBkeEY2VWhBTGRfWFhNX0lta0x2T1ZEZjBFRnRzS3VGWmVXTzkybHd5X1Jjb3dJNXZIdVZqUUYzNGM4RnNKVW9rOFBZODNnckJGbFV5SVE2RkFEaEw2eFhMeUpKQmJreXVfTjU0aDBGSTkzLWhBb3BzN1BLVmI4bHV1bFBrLWk1UlpJVHk2SkJ3?oc=5",
      "vremya": "2026-12-16T17:40Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Ciudad de México aprueba una reforma para limitar el alza de los alquileres - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcURqTEZVRF9leC1aZVJFNWtRRUJqQnR3aE5yNDloMDdvb0dHdlNRNUl4dmtNTy1LRUhCVHA1MXA4Z3Izem9uVVlQUHNCMmVrNlp5VXUtZ1N0Y2FpME45Nm9SaC1HYlpuUWRPUG5DVWxoTXY2Z2RvQlVhSG1rSVFGY2RTNnROZ3pPQUljelUtS2piak9PSTNUeTlucDA?oc=5",
+     "vremya": "2026-12-16T18:45Z"
+    }
+   ]
+  },
+  {
+   "tema": "Bulos en 20 idiomas elogian falsas políticas anti-inmigración de un gobierno PP-Vox inexistente - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T17:33Z",
+   "poslednee": "2026-12-16T18:37Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN3ZvSFl2UU00VldkSk1NWUx6YjZvbE9CNERNRXlHTXpNcTNLdFdHQW5OZXVrN19ZdTNZN3dta1J5YnNJQmZkUWpia1JfOHhyRFZnemtWS3dhTEJmVWU3S2ctbGNGRFR4cWpwcXNrdW1vcFUyUk9BMTZmNFpnTkxvMF9LLXc?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWktOUXNWRWloSkZUS2l5YnNvYlFQUHp2aHZENTdTVTVzZ0QzUlYxM004MjRqdGpRQTR1ak53LU45UFBkQVpUcmVBLTRCLURaOWNzald4NHloOFFmR2duOWx5dkk2d3p3ZDJfSjZSNnMyd3dFSndMdE9ERzYyVkIzbm84VEU?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcWItYWRwaXVIWHBEdTg5Y1pjdjV1MWNiLUhxTjdMc1g4NGxoX3Rfa1dfdnR1V3NTTkt5SmYxYVlXNXd5T2g4QmYyRjM2cTNNSnRWNTRTZlJkYktucXNZMW03b3NZaFAxWXBLVWxvVmgxaWlsVmFheG15Mzg4RTF3bnJ5eF8?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "⚖️ Fernández Díaz niega conocer Kitchen y Rajoy defiende la legalidad de la operación, pese a que la sentencia recoge que buscaba ocultar pruebas que podían comprometer al PP. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN3ZvSFl2UU00VldkSk1NWUx6YjZvbE9CNERNRXlHTXpNcTNLdFdHQW5OZXVrN19ZdTNZN3dta1J5YnNJQmZkUWpia1JfOHhyRFZnemtWS3dhTEJmVWU3S2ctbGNGRFR4cWpwcXNrdW1vcFUyUk9BMTZmNFpnTkxvMF9LLXc?oc=5",
+     "vremya": "2026-12-16T17:33Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Fernández Díaz acusa al gobierno de Sánchez de acciones mafiosas en el caso Leire - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWktOUXNWRWloSkZUS2l5YnNvYlFQUHp2aHZENTdTVTVzZ0QzUlYxM004MjRqdGpRQTR1ak53LU45UFBkQVpUcmVBLTRCLURaOWNzald4NHloOFFmR2duOWx5dkk2d3p3ZDJfSjZSNnMyd3dFSndMdE9ERzYyVkIzbm84VEU?oc=5",
+     "vremya": "2026-12-16T17:50Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Bulos en 20 idiomas elogian falsas políticas anti-inmigración de un gobierno PP-Vox inexistente - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcWItYWRwaXVIWHBEdTg5Y1pjdjV1MWNiLUhxTjdMc1g4NGxoX3Rfa1dfdnR1V3NTTkt5SmYxYVlXNXd5T2g4QmYyRjM2cTNNSnRWNTRTZlJkYktucXNZMW03b3NZaFAxWXBLVWxvVmgxaWlsVmFheG15Mzg4RTF3bnJ5eF8?oc=5",
+     "vremya": "2026-12-16T18:37Z"
+    }
+   ]
+  },
+  {
+   "tema": "Alerta sanitaria por la presencia de semillas tóxicas en patés: hay hasta cuatro marcas afectadas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-16T18:29Z",
+   "poslednee": "2026-12-16T18:29Z",
+   "ssylki": [
+    "https://www.20minutos.es/salud/alerta-sanitaria-por-presencia-semillas-toxicas-pates-hay-cuatro-marcas-afectadas_7074478_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Alerta sanitaria por la presencia de semillas tóxicas en patés: hay hasta cuatro marcas afectadas",
+     "ssylka": "https://www.20minutos.es/salud/alerta-sanitaria-por-presencia-semillas-toxicas-pates-hay-cuatro-marcas-afectadas_7074478_0.html",
+     "vremya": "2026-12-16T18:29Z"
     }
    ]
   },
@@ -424,26 +471,6 @@
      "zagolovok": "La OMS alerta de más ataques contra sanitarios en zonas afectadas por ébola en la República Democrática del Congo - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY0J3bllnNHZ6T2g4NnJpT18waWFMWjVHM0E5T1dSaFdqWlRTcDkzZ1pmN2h6NWF5Z18tbmE0OXhyUUo4VnNXc2M4a18zNzFUMDY4dkZ2ZnBSeTVySkpmenhZblM2am5kWmt0TXFGVjctRXlZUTRyUjVLSk1aeTM1Tm5CQzkxdjdyYXV2ZG93QmZFaVk0Vjc4WERndWFSUVFkVzFzb01heUxWdm1zN1htVUJPazhONWZf?oc=5",
      "vremya": "2026-12-16T16:16Z"
-    }
-   ]
-  },
-  {
-   "tema": "Jensen Huang admitió en el Congreso de EE.UU. haber mantenido relaciones sexuales con varias mujeres extranjeras - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-16T16:11Z",
-   "poslednee": "2026-12-16T16:11Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkVXenYxWXVVLTlMcVN4UllXYmFEeDg0Q3JDakZNVTlObzJOOWViSVp5ZExvWmVhV19xS0pjTE1rRVJKZ1YwM0ZrRVJSdzBxSDByeTlqdTdCRWg3T2FZaVpLRE1KUC04dUFyZXV6aGNtdlVaRDF4Qlk5SEZMTThHeVV0aENOOXp0amJZNWg4dU5QV3Vac3lZZW1tZVZPWlJtQjVZZEpsaXRDVlE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Jensen Huang admitió en el Congreso de EE.UU. haber mantenido relaciones sexuales con varias mujeres extranjeras - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkVXenYxWXVVLTlMcVN4UllXYmFEeDg0Q3JDakZNVTlObzJOOWViSVp5ZExvWmVhV19xS0pjTE1rRVJKZ1YwM0ZrRVJSdzBxSDByeTlqdTdCRWg3T2FZaVpLRE1KUC04dUFyZXV6aGNtdlVaRDF4Qlk5SEZMTThHeVV0aENOOXp0amJZNWg4dU5QV3Vac3lZZW1tZVZPWlJtQjVZZEpsaXRDVlE?oc=5",
-     "vremya": "2026-12-16T16:11Z"
     }
    ]
   },
@@ -731,46 +758,6 @@
      "zagolovok": "La compra de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5",
      "vremya": "2026-12-16T13:10Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los médicos alertan de que ocho de cada diez españoles desconoce que la gripe \"multiplica el riesgo\" de desencadenar un infarto o un ictus",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-16T13:05Z",
-   "poslednee": "2026-12-16T13:05Z",
-   "ssylki": [
-    "https://www.20minutos.es/salud/los-medicos-alertan-que-ocho-cada-diez-espanoles-desconoce-que-gripe-multiplica-riesgo-desencadenar-un-infarto-un-ictus_7074022_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Los médicos alertan de que ocho de cada diez españoles desconoce que la gripe \"multiplica el riesgo\" de desencadenar un infarto o un ictus",
-     "ssylka": "https://www.20minutos.es/salud/los-medicos-alertan-que-ocho-cada-diez-espanoles-desconoce-que-gripe-multiplica-riesgo-desencadenar-un-infarto-un-ictus_7074022_0.html",
-     "vremya": "2026-12-16T13:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "El nuevo barrio de Alcalá de Henares, Roca City, da un nuevo paso para su construcción: luz verde a más de 3.000 viviendas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-16T12:51Z",
-   "poslednee": "2026-12-16T12:51Z",
-   "ssylki": [
-    "https://www.20minutos.es/madrid/nuevo-barrio-alcala-henares-roca-city-nuevo-paso-construccion-aprueba-proyecto-viviendas_7074270_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El nuevo barrio de Alcalá de Henares, Roca City, da un nuevo paso para su construcción: luz verde a más de 3.000 viviendas",
-     "ssylka": "https://www.20minutos.es/madrid/nuevo-barrio-alcala-henares-roca-city-nuevo-paso-construccion-aprueba-proyecto-viviendas_7074270_0.html",
-     "vremya": "2026-12-16T12:51Z"
     }
    ]
   }
