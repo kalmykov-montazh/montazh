@@ -1,12 +1,13 @@
 {
- "obnovleno": "2026-12-16T13:41Z",
+ "obnovleno": "2026-12-16T14:01Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 8 подходящих из 38 свежих",
-  "RTVE: 2 подходящих из 96 свежих",
-  "El País: 2 подходящих из 17 свежих",
-  "El Mundo: 5 подходящих из 15 свежих",
-  "20minutos: 4 подходящих из 37 свежих",
+  "EFE: 6 подходящих из 36 свежих",
+  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "RTVE: 0 подходящих из 0 свежих",
+  "El País: 2 подходящих из 19 свежих",
+  "El Mundo: 3 подходящих из 8 свежих",
+  "20minutos: 5 подходящих из 42 свежих",
   "Europa Press: 3 подходящих из 10 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -307,6 +308,26 @@
      "zagolovok": "El primer ensayo del sistema antibalístico euro-ucraniano se realizará a inicios de 2027 - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNDIzMjNXU1FhcW10ZlBiTXZPVGhIMHRrXzJ2NHZ0THFQOHNfUFE1S1lnWU9JdzlFcGdEeWNsVDZTN0FQYjVpcXdfYnhlczNjbnJOM09RMlVBT1BxLVRlT1FWMGJ5WHRteDg3dm5tN2VvTDVEVmlGSmNGcXBySGpxM2taazhBS1l6TDlpSEFDem9hWWhjSzM0ZUk5VFNvdzZ1aHEtQkt3?oc=5",
      "vremya": "2026-12-16T13:27Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los médicos alertan de que ocho de cada diez españoles desconoce que la gripe \"multiplica el riesgo\" de desencadenar un infarto o un ictus",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-16T13:05Z",
+   "poslednee": "2026-12-16T13:05Z",
+   "ssylki": [
+    "https://www.20minutos.es/salud/los-medicos-alertan-que-ocho-cada-diez-espanoles-desconoce-que-gripe-multiplica-riesgo-desencadenar-un-infarto-un-ictus_7074022_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Los médicos alertan de que ocho de cada diez españoles desconoce que la gripe \"multiplica el riesgo\" de desencadenar un infarto o un ictus",
+     "ssylka": "https://www.20minutos.es/salud/los-medicos-alertan-que-ocho-cada-diez-espanoles-desconoce-que-gripe-multiplica-riesgo-desencadenar-un-infarto-un-ictus_7074022_0.html",
+     "vremya": "2026-12-16T13:05Z"
     }
    ]
   },
@@ -703,26 +724,6 @@
      "zagolovok": "Cambio de tiempo: un carrusel de frentes dejará lluvias en amplias zonas y nieve a las montañas",
      "ssylka": "https://elpais.com/el-tiempo/2026-12-16/cambio-de-tiempo-un-carrusel-de-frentes-dejara-lluvias-en-amplias-zonas-y-nieve-a-las-montanas.html",
      "vremya": "2026-12-16T08:07Z"
-    }
-   ]
-  },
-  {
-   "tema": "Curro niega el asesinato y defiende el honor de Timmy ante el capitán - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T08:00Z",
-   "poslednee": "2026-12-16T08:00Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPSkR1WUdyRFRPMGc4Yk1kTWQtTEJhUTRFMUdRRjlNZmRkLXc0YnpDUDRoNkpsVVlsOURDei15WTluamJCUldCYlhZQ3F4cDd6dWxESDVkM0lZVXRQN2JPeVVLWGRtMWdPTzNuaFZjbEo?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Curro niega el asesinato y defiende el honor de Timmy ante el capitán - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPSkR1WUdyRFRPMGc4Yk1kTWQtTEJhUTRFMUdRRjlNZmRkLXc0YnpDUDRoNkpsVVlsOURDei15WTluamJCUldCYlhZQ3F4cDd6dWxESDVkM0lZVXRQN2JPeVVLWGRtMWdPTzNuaFZjbEo?oc=5",
-     "vremya": "2026-12-16T08:00Z"
     }
    ]
   }
