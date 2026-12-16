@@ -40,11 +40,12 @@ PRAVILA = """Ты пишешь украинскую версию новости 
 - Текст — жива українська мова, тем же спокойным голосом, целыми понятными фразами: кого касается, что происходит, при каком условии. Без суржика и русизмов («є», «наступний», «протягом», «брати участь», «вирішити», «відсоток»)
 - Факты, цифры, даты, суммы, проценты, названия, аббревиатуры (NIE, TIE, ВНЖ, BOE, DGT, Renfe) — ровно как в оригинале. Ничего не выдумывать, не добавлять новых фактов и советов от себя. Можно перестроить фразу и порядок слов, чтобы звучало естественно по-украински, и пояснить испанский термин парой слов, если в оригинале он без пояснения
 - Если в оригинале есть «Подробнее» (more) и «Что делать» (todo) — сделай их тоже, тем же смыслом. Нет — пустые списки
+- src — подписи источников: переведи каждую на украинский в том же порядке (названия изданий латиницей не трогать)
 - Анти-палево: без пустых связок («дивіться», «а тепер чесно», «і ось головне», «тримайте»), без «не X, а Y», своих кавычек и длинных тире не добавлять, без выводов-открыток, без вопроса к читателю в конце, без точки в конце последнего абзаца
 - Кодовые слова для комментариев («Напишите ВНЖ…» и т. п.) и призывы писать в соцсетях из оригинала НЕ переносить: это сайт
 
 Ответ — ТОЛЬКО JSON без markdown:
-{"title": "...", "desc": "...", "paras": ["абзац", "абзац"], "more": ["абзац"], "todo": ["пункт"]}"""
+{"title": "...", "desc": "...", "paras": ["абзац", "абзац"], "more": ["абзац"], "todo": ["пункт"], "src": ["подпись"]}"""
 
 
 def hesh(it):
@@ -56,7 +57,8 @@ def hesh(it):
 def ask(it, key):
     ex = it.get('extra') or {}
     src = {'title': it['title'], 'paras': [' '.join(p) for p in it['paras']],
-           'more': [' '.join(p) for p in ex.get('more') or []], 'todo': ex.get('todo') or []}
+           'more': [' '.join(p) for p in ex.get('more') or []], 'todo': ex.get('todo') or [],
+           'src': [n for _, n in ex.get('src') or []]}
     hint = f"\n\nУкраинский заголовок этой новости в Facebook (можно взять за основу, но под поиск сделать лучше): {it['ua']}" if it.get('ua') else ''
     body = json.dumps({'model': os.environ.get('PEREVOD_MODEL', 'claude-opus-5-5'), 'max_tokens': 6000, 'system': PRAVILA,
                        'messages': [{'role': 'user', 'content': json.dumps(src, ensure_ascii=False) + hint}]}).encode()
@@ -75,7 +77,7 @@ def ask(it, key):
     paras[-1] = fix(paras[-1])
     return {'title': d['title'].strip(), 'desc': d.get('desc', '').strip()[:200],
             'paras': [[p] for p in paras], 'more': [[p] for p in d.get('more', []) if p.strip()],
-            'todo': [t.strip() for t in d.get('todo', []) if t.strip()], 'h': hesh(it)}
+            'todo': [t.strip() for t in d.get('todo', []) if t.strip()], 'src': [x.strip() for x in d.get('src', [])], 'h': hesh(it)}
 
 
 def write_ua(data):
@@ -102,6 +104,19 @@ def write_ua(data):
     return n > 0
 
 
+def ua_src(it, u):
+    """Источники: подписи с украинского ответа API; если их нет — имя сайта (русские подписи на украинской странице не ставим)."""
+    from urllib.parse import urlparse
+    src = (it.get('extra') or {}).get('src') or []
+    lab = u.get('src') or []
+    out = []
+    for i, (url, name) in enumerate(src):
+        l = lab[i] if i < len(lab) and lab[i] else ''
+        if not l or re.search('[ыэъё]', l): l = urlparse(url).netloc.replace('www.', '') or name
+        out.append((url, l))
+    return out
+
+
 def human(iso):
     d = datetime.datetime.fromisoformat(iso)
     return f'{d.day} {MONTHS_UA[d.month - 1]} {d.year}'
@@ -122,16 +137,18 @@ def build(data):
     for it in items:
         u = it['ua_site']
         x = {**it, 'title': u['title'], 'desc': u['desc'] or u['paras'][0][0][:152], 'paras': u['paras'],
-             'extra': {'more': u.get('more') or [], 'todo': u.get('todo') or [], 'src': (it.get('extra') or {}).get('src') or []}}
+             'extra': {'more': u.get('more') or [], 'todo': u.get('todo') or [], 'src': ua_src(it, u)}}
         h = redesign(nb.article_html(x))
         h = h.replace(nb.human_date(it['published']) + ' · Евгений Калмыков, Валенсия', human(it['published']) + ' · Євген Калмиков, Валенсія')
         h = h.replace(nb.human_date(it['published']), human(it['published'])).replace('aria-label="Смотреть: ', 'aria-label="Дивитися: ')
         h, miss = ua_build.translate(h, d)
-        miss_all += miss
+        h = re.sub(r'aria-label="Дивитися: ([^"]*)"', lambda m: 'aria-label="Дивитися: ' + d.get(m.group(1), m.group(1)) + '"', h)
+        miss_all += [x for x in miss if not x.startswith('Дивитися: ')]
         url_ru, url_ua = f"{BASE}/novosti/{it['slug']}", f"{BASE}/novosti/ua/{it['slug']}"
         h = h.replace('<html lang="ru"', '<html lang="uk"', 1).replace('"inLanguage": "ru"', '"inLanguage": "uk"')
         h = h.replace(f'<link rel="canonical" href="{url_ru}">', f'<link rel="canonical" href="{url_ua}">')
         h = h.replace(f'content="{url_ru}"', f'content="{url_ua}"').replace(f'"mainEntityOfPage": "{url_ru}"', f'"mainEntityOfPage": "{url_ua}"')
+        h = h.replace('href="/gaidy/vnzh-posle-vremennoy-zashchity"', 'href="/gaidy/vnzh-posle-vremennoy-zashchity-ua"')
         h = h.replace('href="/novosti/"', 'href="/novosti/ua/"').replace('content="ru_RU"', 'content="uk_UA"')
         alt = f'<link rel="alternate" hreflang="ru" href="{url_ru}"><link rel="alternate" hreflang="uk" href="{url_ua}">'
         h = h.replace('</head>', alt + '</head>', 1)
