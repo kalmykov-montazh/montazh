@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-16T18:24Z",
+ "obnovleno": "2026-12-16T18:44Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 35 свежих",
-  "RTVE: 3 подходящих из 65 свежих",
-  "El País: 2 подходящих из 14 свежих",
-  "El Mundo: 1 подходящих из 8 свежих",
-  "20minutos: 1 подходящих из 16 свежих",
-  "Europa Press: 1 подходящих из 1 свежих",
+  "EFE: 6 подходящих из 34 свежих",
+  "RTVE: 3 подходящих из 69 свежих",
+  "El País: 2 подходящих из 11 свежих",
+  "El Mundo: 1 подходящих из 7 свежих",
+  "20minutos: 2 подходящих из 30 свежих",
+  "Europa Press: 2 подходящих из 2 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
@@ -79,63 +79,23 @@
    ]
   },
   {
-   "tema": "Los transportistas cancelan la huelga en Navidad y convocan otra indefinida desde el 15 de enero - RTVE.es",
-   "izdaniy": 4,
-   "izdaniya": [
-    "EFE",
-    "El Mundo",
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T12:32Z",
-   "poslednee": "2026-12-16T15:27Z",
-   "ssylki": [
-    "https://www.elmundo.es/economia/2026/12/16/6b2282a0e85ece78578b45c4.html",
-    "https://www.europapress.es/economia/transportes-00343/noticia-transportistas-cancelan-huelga-23-24-diciembre-convocan-otra-indefinida-15-enero-20261216140931.html",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbENNZUVZTnc2Zmg5c2szTGlDaFdoUHlnNVJzSXoybjBucEpMeXlwX3hBMHZhOGctSG5RU01hbmJ0dEFfYzRPb0xUUzJpcGNDODN6N2tXSi04V3lsVm5yeUxhdDd5ZUhFMXJ5NmdsamlxbnN3YU1HVjMyb3FGcWpJTlVtZ29TY252dkpnM3F6YnVGc3A1UTdaaWczUUpwclRoV3FFaHFRbTRqRG5LazhlR2FHeGo5bTN0b0ZXbm5B?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEQzSEJnWV9iSXQ5TThZdU9HSnBCRDM0T3oxU0JCN1R3R3J5OUg5SjY5R2cxck5Yd2dWVGNmTEZ2UU1JRmc1bWFkdHE3WFZVNHhHM29UcjliNjV2RUdXOGdUakVtbDZWZERQa3B6UEh2cnlaWVhrb3VtQzZlZ1hZRWR6cW1QY01sUFRvZHlOY3RURUVrckkyOGNCRjYwSGZfdXJXaGZUeHdzM1pvRU54ZjdybE9tSDFWMWpz?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Los transportistas levantan la huelga de Navidad pero pactan un paro indefinido desde el 15 de enero y abren un conflicto al próximo Gobierno",
-     "ssylka": "https://www.elmundo.es/economia/2026/12/16/6b2282a0e85ece78578b45c4.html",
-     "vremya": "2026-12-16T12:32Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Transportistas cancelan la huelga del 23 y 24 de diciembre y convocan otra indefinida desde el 15 de enero",
-     "ssylka": "https://www.europapress.es/economia/transportes-00343/noticia-transportistas-cancelan-huelga-23-24-diciembre-convocan-otra-indefinida-15-enero-20261216140931.html",
-     "vremya": "2026-12-16T13:09Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El transporte de carretera convoca una huelga indefinida a partir del 15 de enero por la jubilación anticipada - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbENNZUVZTnc2Zmg5c2szTGlDaFdoUHlnNVJzSXoybjBucEpMeXlwX3hBMHZhOGctSG5RU01hbmJ0dEFfYzRPb0xUUzJpcGNDODN6N2tXSi04V3lsVm5yeUxhdDd5ZUhFMXJ5NmdsamlxbnN3YU1HVjMyb3FGcWpJTlVtZ29TY252dkpnM3F6YnVGc3A1UTdaaWczUUpwclRoV3FFaHFRbTRqRG5LazhlR2FHeGo5bTN0b0ZXbm5B?oc=5",
-     "vremya": "2026-12-16T13:15Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Los transportistas cancelan la huelga en Navidad y convocan otra indefinida desde el 15 de enero - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEQzSEJnWV9iSXQ5TThZdU9HSnBCRDM0T3oxU0JCN1R3R3J5OUg5SjY5R2cxck5Yd2dWVGNmTEZ2UU1JRmc1bWFkdHE3WFZVNHhHM29UcjliNjV2RUdXOGdUakVtbDZWZERQa3B6UEh2cnlaWVhrb3VtQzZlZ1hZRWR6cW1QY01sUFRvZHlOY3RURUVrckkyOGNCRjYwSGZfdXJXaGZUeHdzM1pvRU54ZjdybE9tSDFWMWpz?oc=5",
-     "vremya": "2026-12-16T15:27Z"
-    }
-   ]
-  },
-  {
-   "tema": "Scott Bessent reitera a Macron la oposición de EE.UU. al impuesto europeo a las tecnológicas - EFE - Agencia de noticias",
-   "izdaniy": 2,
+   "tema": "Frente Amplio se constituirá como grupo plurinacional en el Congreso con Ada Colau como portavoz",
+   "izdaniy": 3,
    "izdaniya": [
     "20minutos",
-    "EFE"
+    "EFE",
+    "Europa Press"
    ],
    "pervoe": "2026-12-16T14:16Z",
-   "poslednee": "2026-12-16T17:56Z",
+   "poslednee": "2026-12-16T18:35Z",
    "ssylki": [
     "https://www.20minutos.es/internacional/macron-arropa-zelenski-frente-trump-con-nuevas-ayudas-militares-un-escudo-antimisiles-para-ucrania_7074316_0.html",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDhqbm9hQXNacWRWUk11WkxWUnN0bkwtME55RXVMQ2FTZ2VaelZZQ0RjMmlIb0dvOHh5RGNpWE8xT1ZRalFHWEFhWHlXc2taYmR5bXRIQjQ4V1R6UXJjVjZCQm1BM2p2Wm1lZEpBZlZVdkhwMkxmQkVRUFdGRV8yQVBfbnY4Mng5Q19rUHlwdDMySm9PVTBwd0VSdw?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmNjaGVMZnY5VWVoVnJUX3o0NGxiUHBUZnNPZ0p5OUN6OHVleHVZTnUzZkZrblZpUzR0Um0wOWlqVHZBdkVVQWNiQzNGMmZQenR5V0ttMWpBMGtGbkxXX1RESE1EZUJaUTVvb0tTLV91NmFkYTVJYzdtanFDNmE1VVJJMG8?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYU1EdHczaF9ndDN4VlM2R0F4X1VxZmtUYndFRlJoMmlvb0tiS2ktSXhOTm5JOTFZZWZ0WlM5TGFBU0JkWHN0dmZMaGZ0RG5PMTZ2cWh6ekVRRVh4SjN4anVhYW9BLUFrTXdTZ1pOVDNaRFFhM2pSUHNjZWZwNGVXVERkTEVZOF9WRUV0S1pkSmdaMDFnYUh0bDE0bGdKb21OU0ZSUV9FT0ZRcGM?oc=5"
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYU1EdHczaF9ndDN4VlM2R0F4X1VxZmtUYndFRlJoMmlvb0tiS2ktSXhOTm5JOTFZZWZ0WlM5TGFBU0JkWHN0dmZMaGZ0RG5PMTZ2cWh6ekVRRVh4SjN4anVhYW9BLUFrTXdTZ1pOVDNaRFFhM2pSUHNjZWZwNGVXVERkTEVZOF9WRUV0S1pkSmdaMDFnYUh0bDE0bGdKb21OU0ZSUV9FT0ZRcGM?oc=5",
+    "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzN2MwblJrVnk1eUZZY1B5OUpldU5LQTRXeFpTeUpWRUk2eC1rSnJtZ2ZZSkxzZUFWMGlNRnZ1Snh1ZFU1aG4zTVF2NGt6MUlvODRGWVV5bmphZDRPenVDeGx0Z0pJaDBrMGVIaFBR?oc=5",
+    "https://www.europapress.es/nacional/noticia-frente-amplio-constituira-grupo-plurinacional-congreso-ada-colau-portavoz-20261216193543.html"
    ],
    "zametki": [
     {
@@ -160,6 +120,88 @@
      "izd": "EFE",
      "zagolovok": "Scott Bessent reitera a Macron la oposición de EE.UU. al impuesto europeo a las tecnológicas - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYU1EdHczaF9ndDN4VlM2R0F4X1VxZmtUYndFRlJoMmlvb0tiS2ktSXhOTm5JOTFZZWZ0WlM5TGFBU0JkWHN0dmZMaGZ0RG5PMTZ2cWh6ekVRRVh4SjN4anVhYW9BLUFrTXdTZ1pOVDNaRFFhM2pSUHNjZWZwNGVXVERkTEVZOF9WRUV0S1pkSmdaMDFnYUh0bDE0bGdKb21OU0ZSUV9FT0ZRcGM?oc=5",
+     "vremya": "2026-12-16T17:56Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Colau será la portavoz en el Congreso de un Frente Amplio que buscará atraer a votantes de PP y Vox \"perjudicados\" por sus políticas",
+     "ssylka": "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html",
+     "vremya": "2026-12-16T18:16Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Colau será la portavoz de Frente Amplio en el Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzN2MwblJrVnk1eUZZY1B5OUpldU5LQTRXeFpTeUpWRUk2eC1rSnJtZ2ZZSkxzZUFWMGlNRnZ1Snh1ZFU1aG4zTVF2NGt6MUlvODRGWVV5bmphZDRPenVDeGx0Z0pJaDBrMGVIaFBR?oc=5",
+     "vremya": "2026-12-16T18:34Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Frente Amplio se constituirá como grupo plurinacional en el Congreso con Ada Colau como portavoz",
+     "ssylka": "https://www.europapress.es/nacional/noticia-frente-amplio-constituira-grupo-plurinacional-congreso-ada-colau-portavoz-20261216193543.html",
+     "vremya": "2026-12-16T18:35Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los transportistas cancelan la huelga en Navidad y convocan otra indefinida desde el 15 de enero - RTVE.es",
+   "izdaniy": 3,
+   "izdaniya": [
+    "EFE",
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T13:09Z",
+   "poslednee": "2026-12-16T15:27Z",
+   "ssylki": [
+    "https://www.europapress.es/economia/transportes-00343/noticia-transportistas-cancelan-huelga-23-24-diciembre-convocan-otra-indefinida-15-enero-20261216140931.html",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbENNZUVZTnc2Zmg5c2szTGlDaFdoUHlnNVJzSXoybjBucEpMeXlwX3hBMHZhOGctSG5RU01hbmJ0dEFfYzRPb0xUUzJpcGNDODN6N2tXSi04V3lsVm5yeUxhdDd5ZUhFMXJ5NmdsamlxbnN3YU1HVjMyb3FGcWpJTlVtZ29TY252dkpnM3F6YnVGc3A1UTdaaWczUUpwclRoV3FFaHFRbTRqRG5LazhlR2FHeGo5bTN0b0ZXbm5B?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEQzSEJnWV9iSXQ5TThZdU9HSnBCRDM0T3oxU0JCN1R3R3J5OUg5SjY5R2cxck5Yd2dWVGNmTEZ2UU1JRmc1bWFkdHE3WFZVNHhHM29UcjliNjV2RUdXOGdUakVtbDZWZERQa3B6UEh2cnlaWVhrb3VtQzZlZ1hZRWR6cW1QY01sUFRvZHlOY3RURUVrckkyOGNCRjYwSGZfdXJXaGZUeHdzM1pvRU54ZjdybE9tSDFWMWpz?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Transportistas cancelan la huelga del 23 y 24 de diciembre y convocan otra indefinida desde el 15 de enero",
+     "ssylka": "https://www.europapress.es/economia/transportes-00343/noticia-transportistas-cancelan-huelga-23-24-diciembre-convocan-otra-indefinida-15-enero-20261216140931.html",
+     "vremya": "2026-12-16T13:09Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El transporte de carretera convoca una huelga indefinida a partir del 15 de enero por la jubilación anticipada - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbENNZUVZTnc2Zmg5c2szTGlDaFdoUHlnNVJzSXoybjBucEpMeXlwX3hBMHZhOGctSG5RU01hbmJ0dEFfYzRPb0xUUzJpcGNDODN6N2tXSi04V3lsVm5yeUxhdDd5ZUhFMXJ5NmdsamlxbnN3YU1HVjMyb3FGcWpJTlVtZ29TY252dkpnM3F6YnVGc3A1UTdaaWczUUpwclRoV3FFaHFRbTRqRG5LazhlR2FHeGo5bTN0b0ZXbm5B?oc=5",
+     "vremya": "2026-12-16T13:15Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Los transportistas cancelan la huelga en Navidad y convocan otra indefinida desde el 15 de enero - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEQzSEJnWV9iSXQ5TThZdU9HSnBCRDM0T3oxU0JCN1R3R3J5OUg5SjY5R2cxck5Yd2dWVGNmTEZ2UU1JRmc1bWFkdHE3WFZVNHhHM29UcjliNjV2RUdXOGdUakVtbDZWZERQa3B6UEh2cnlaWVhrb3VtQzZlZ1hZRWR6cW1QY01sUFRvZHlOY3RURUVrckkyOGNCRjYwSGZfdXJXaGZUeHdzM1pvRU54ZjdybE9tSDFWMWpz?oc=5",
+     "vremya": "2026-12-16T15:27Z"
+    }
+   ]
+  },
+  {
+   "tema": "Rovi nombra consejera a la exvicepresidenta del Gobierno Soraya Sáenz de Santamaría",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El País",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-16T17:15Z",
+   "poslednee": "2026-12-16T17:56Z",
+   "ssylki": [
+    "https://cincodias.elpais.com/companias/2026-12-16/rovi-nombra-consejera-a-la-ex-vicepresidenta-del-gobierno-soraya-saenz-de-santamaria.html",
+    "https://www.europapress.es/economia/noticia-rovi-nombra-consejera-exvicepresidenta-gobierno-soraya-saenz-santamaria-20261216185609.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Rovi nombra consejera a la ex vicepresidenta del Gobierno Soraya Sáenz de Santamaría",
+     "ssylka": "https://cincodias.elpais.com/companias/2026-12-16/rovi-nombra-consejera-a-la-ex-vicepresidenta-del-gobierno-soraya-saenz-de-santamaria.html",
+     "vremya": "2026-12-16T17:15Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Rovi nombra consejera a la exvicepresidenta del Gobierno Soraya Sáenz de Santamaría",
+     "ssylka": "https://www.europapress.es/economia/noticia-rovi-nombra-consejera-exvicepresidenta-gobierno-soraya-saenz-santamaria-20261216185609.html",
      "vremya": "2026-12-16T17:56Z"
     }
    ]
@@ -197,18 +239,18 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-16T13:10Z",
+   "pervoe": "2026-12-16T17:19Z",
    "poslednee": "2026-12-16T17:40Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSXNSWFUwRkY0Y2dUS1c3UHZnNFd4SkdMUXVYZ214U01zTTVFaFNwUnhOXzB1cjJYMEt3ekNkZi1RNjdiUFlOdVdjTkFtTkhyczhRV2RQdkJ5cDd3Wk5zd0NKWTJwcnZLOE1QRWRSMkVFVWdCNzByN0RJOGdHTVlOakJhanNuWk9taE1LY3Z6YmpSdw?oc=5",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTnFGcFczT2gwcTBkeEY2VWhBTGRfWFhNX0lta0x2T1ZEZjBFRnRzS3VGWmVXTzkybHd5X1Jjb3dJNXZIdVZqUUYzNGM4RnNKVW9rOFBZODNnckJGbFV5SVE2RkFEaEw2eFhMeUpKQmJreXVfTjU0aDBGSTkzLWhBb3BzN1BLVmI4bHV1bFBrLWk1UlpJVHk2SkJ3?oc=5"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "La compra de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5",
-     "vremya": "2026-12-16T13:10Z"
+     "zagolovok": "Asturias aprueba su primera ley de vivienda - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSXNSWFUwRkY0Y2dUS1c3UHZnNFd4SkdMUXVYZ214U01zTTVFaFNwUnhOXzB1cjJYMEt3ekNkZi1RNjdiUFlOdVdjTkFtTkhyczhRV2RQdkJ5cDd3Wk5zd0NKWTJwcnZLOE1QRWRSMkVFVWdCNzByN0RJOGdHTVlOakJhanNuWk9taE1LY3Z6YmpSdw?oc=5",
+     "vremya": "2026-12-16T17:19Z"
     },
     {
      "izd": "EFE",
@@ -259,53 +301,6 @@
    ]
   },
   {
-   "tema": "Asturias aprueba su primera ley de vivienda - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-16T12:27Z",
-   "poslednee": "2026-12-16T17:19Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oZzR4RHBzUm5kck5kaFI5M2NWRnpBc05Dd24tRUd0OVREVUNzRGNiMDhkTUtKN0x3dGstc3YtbEtONThFbElTMUFwNklDZzI4R2RGbnVnTU1tc3RsdHpFQVRYY0tOUDFzUjBwQWZvS2VJeHI2MHc?oc=5",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSXNSWFUwRkY0Y2dUS1c3UHZnNFd4SkdMUXVYZ214U01zTTVFaFNwUnhOXzB1cjJYMEt3ekNkZi1RNjdiUFlOdVdjTkFtTkhyczhRV2RQdkJ5cDd3Wk5zd0NKWTJwcnZLOE1QRWRSMkVFVWdCNzByN0RJOGdHTVlOakJhanNuWk9taE1LY3Z6YmpSdw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Bruselas flexibiliza las ayudas públicas a vivienda, descarbonización y regiones vulnerables - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oZzR4RHBzUm5kck5kaFI5M2NWRnpBc05Dd24tRUd0OVREVUNzRGNiMDhkTUtKN0x3dGstc3YtbEtONThFbElTMUFwNklDZzI4R2RGbnVnTU1tc3RsdHpFQVRYY0tOUDFzUjBwQWZvS2VJeHI2MHc?oc=5",
-     "vremya": "2026-12-16T12:27Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Asturias aprueba su primera ley de vivienda - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSXNSWFUwRkY0Y2dUS1c3UHZnNFd4SkdMUXVYZ214U01zTTVFaFNwUnhOXzB1cjJYMEt3ekNkZi1RNjdiUFlOdVdjTkFtTkhyczhRV2RQdkJ5cDd3Wk5zd0NKWTJwcnZLOE1QRWRSMkVFVWdCNzByN0RJOGdHTVlOakJhanNuWk9taE1LY3Z6YmpSdw?oc=5",
-     "vremya": "2026-12-16T17:19Z"
-    }
-   ]
-  },
-  {
-   "tema": "Rovi nombra consejera a la ex vicepresidenta del Gobierno Soraya Sáenz de Santamaría",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-16T17:15Z",
-   "poslednee": "2026-12-16T17:15Z",
-   "ssylki": [
-    "https://cincodias.elpais.com/companias/2026-12-16/rovi-nombra-consejera-a-la-ex-vicepresidenta-del-gobierno-soraya-saenz-de-santamaria.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Rovi nombra consejera a la ex vicepresidenta del Gobierno Soraya Sáenz de Santamaría",
-     "ssylka": "https://cincodias.elpais.com/companias/2026-12-16/rovi-nombra-consejera-a-la-ex-vicepresidenta-del-gobierno-soraya-saenz-de-santamaria.html",
-     "vremya": "2026-12-16T17:15Z"
-    }
-   ]
-  },
-  {
    "tema": "El grupo vascocanario de PNV y CC acuerda mantenerse unido en el Congreso toda la legislatura y ya negocia portavocías",
    "izdaniy": 1,
    "izdaniya": [
@@ -322,6 +317,26 @@
      "zagolovok": "El grupo vascocanario de PNV y CC acuerda mantenerse unido en el Congreso toda la legislatura y ya negocia portavocías",
      "ssylka": "https://www.europapress.es/nacional/noticia-grupo-vascocanario-pnv-cc-acuerda-mantenerse-unido-congreso-toda-legislatura-ya-negocia-portavocias-20261216180925.html",
      "vremya": "2026-12-16T17:09Z"
+    }
+   ]
+  },
+  {
+   "tema": "La invasión rusa deja pueblos ucranianos sin niños en los pueblos cercanos al frente - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T17:06Z",
+   "poslednee": "2026-12-16T17:06Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41c1EzMEVNYjVLajFURFZwbDRQR1R3OWpiN2dPaVZ4aGxHR3p6a0ZUTkVCSzZQTWpTRExxQk9aYTgyTW51VWFfak1XcDczT082UnVwV01WNjFORjNCTFVTZDlhbzE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "La invasión rusa deja pueblos ucranianos sin niños en los pueblos cercanos al frente - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41c1EzMEVNYjVLajFURFZwbDRQR1R3OWpiN2dPaVZ4aGxHR3p6a0ZUTkVCSzZQTWpTRExxQk9aYTgyTW51VWFfak1XcDczT082UnVwV01WNjFORjNCTFVTZDlhbzE?oc=5",
+     "vremya": "2026-12-16T17:06Z"
     }
    ]
   },
@@ -418,19 +433,12 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-16T12:29Z",
+   "pervoe": "2026-12-16T16:11Z",
    "poslednee": "2026-12-16T16:11Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwVm8yeHRXZzlSWXpSTkNOUUJoUmZpN2g2SXY0MVhTZ2Q5MUh3Z0xxeWdndWdMTUpnZFVHbnVPdXBWZFN1ZnVPZVdfVTJEMVVWdnk2dncwOVdBd29xbzJjSS1XV05RVjA4cC1HNHB0THozeDNZenRQWU1Tc04?oc=5",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkVXenYxWXVVLTlMcVN4UllXYmFEeDg0Q3JDakZNVTlObzJOOWViSVp5ZExvWmVhV19xS0pjTE1rRVJKZ1YwM0ZrRVJSdzBxSDByeTlqdTdCRWg3T2FZaVpLRE1KUC04dUFyZXV6aGNtdlVaRDF4Qlk5SEZMTThHeVV0aENOOXp0amJZNWg4dU5QV3Vac3lZZW1tZVZPWlJtQjVZZEpsaXRDVlE?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Adelante Andalucía llega al Congreso para primar la \"agenda andaluza\" y contener al PP y a Vox - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwVm8yeHRXZzlSWXpSTkNOUUJoUmZpN2g2SXY0MVhTZ2Q5MUh3Z0xxeWdndWdMTUpnZFVHbnVPdXBWZFN1ZnVPZVdfVTJEMVVWdnk2dncwOVdBd29xbzJjSS1XV05RVjA4cC1HNHB0THozeDNZenRQWU1Tc04?oc=5",
-     "vremya": "2026-12-16T12:29Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Jensen Huang admitió en el Congreso de EE.UU. haber mantenido relaciones sexuales con varias mujeres extranjeras - EFE - Agencia de noticias",
@@ -485,19 +493,12 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-16T12:40Z",
+   "pervoe": "2026-12-16T15:26Z",
    "poslednee": "2026-12-16T15:26Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWHpaNHdMU0IzR0k0RFVKaEJ1NWU4akZYUEl1a1dVNV9GQW03dllpMmRsTkRpbGhLMHpLZFktaV9GOFVkV2xVWG5aelRsQUlkaGhuaFlBd29MR3J5SXh5TkF6NzZpdGU3YlZXMVBlcVJtZ0NPN2RsSGVnNGpVOWswSUV1c2Q4N3lN?oc=5",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMkZvQWJnaktmbzZFR2N2OHJaWmlIV3BQQ09oLUNGZFFPQW54MlpfaUFiTUdlYXNldGNyU1R6WkwyWVpJUlRwU1FWRnhhTlRTZFpVYWgyODZlNVRZMjhiMzdONXhXdVBoQTZWQVlKWGJpRzk5Yk5HYWhJTzZ2dnhDUVNRUkNTWnVW?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Claves de la subida de las pensiones para 2027 - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWHpaNHdMU0IzR0k0RFVKaEJ1NWU4akZYUEl1a1dVNV9GQW03dllpMmRsTkRpbGhLMHpLZFktaV9GOFVkV2xVWG5aelRsQUlkaGhuaFlBd29MR3J5SXh5TkF6NzZpdGU3YlZXMVBlcVJtZ0NPN2RsSGVnNGpVOWswSUV1c2Q4N3lN?oc=5",
-     "vremya": "2026-12-16T12:40Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "📈Las pensiones se van a revalorizar en 2027, pero hay muchos mayores haciendo malabares estas navidades para llegar a fin de mes. - RTVE Stories",
@@ -714,6 +715,26 @@
    ]
   },
   {
+   "tema": "La compra de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-16T13:10Z",
+   "poslednee": "2026-12-16T13:10Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La compra de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5",
+     "vremya": "2026-12-16T13:10Z"
+    }
+   ]
+  },
+  {
    "tema": "Los médicos alertan de que ocho de cada diez españoles desconoce que la gripe \"multiplica el riesgo\" de desencadenar un infarto o un ictus",
    "izdaniy": 1,
    "izdaniya": [
@@ -750,33 +771,6 @@
      "zagolovok": "El nuevo barrio de Alcalá de Henares, Roca City, da un nuevo paso para su construcción: luz verde a más de 3.000 viviendas",
      "ssylka": "https://www.20minutos.es/madrid/nuevo-barrio-alcala-henares-roca-city-nuevo-paso-construccion-aprueba-proyecto-viviendas_7074270_0.html",
      "vremya": "2026-12-16T12:51Z"
-    }
-   ]
-  },
-  {
-   "tema": "Elisa Mouliaá, de nuevo en el ojo mediático: “Nadie me ha detenido, he denunciado yo a un señor que me estafó el alquiler”",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-16T12:30Z",
-   "poslednee": "2026-12-16T12:30Z",
-   "ssylki": [
-    "https://elpais.com/espana/madrid/2026-12-16/elisa-moulia-de-nuevo-en-el-ojo-mediatico-nadie-me-ha-detenido-he-denunciado-yo-a-un-senor-que-me-estafo-el-alquiler.html",
-    "https://elpais.com/espana/madrid/2026-12-16/elisa-moulia-de-nuevo-en-el-ojo-mediatico-nadie-me-ha-detenido-he-denunciado-yo-a-un-senor-que-me-estafo-el-alquiler.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Elisa Mouliá, de nuevo en el ojo mediático: “Nadie me ha detenido, he denunciado yo a un señor que me estafó el alquiler”",
-     "ssylka": "https://elpais.com/espana/madrid/2026-12-16/elisa-moulia-de-nuevo-en-el-ojo-mediatico-nadie-me-ha-detenido-he-denunciado-yo-a-un-senor-que-me-estafo-el-alquiler.html",
-     "vremya": "2026-12-16T12:30Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Elisa Mouliaá, de nuevo en el ojo mediático: “Nadie me ha detenido, he denunciado yo a un señor que me estafó el alquiler”",
-     "ssylka": "https://elpais.com/espana/madrid/2026-12-16/elisa-moulia-de-nuevo-en-el-ojo-mediatico-nadie-me-ha-detenido-he-denunciado-yo-a-un-senor-que-me-estafo-el-alquiler.html",
-     "vremya": "2026-12-16T12:30Z"
     }
    ]
   }
