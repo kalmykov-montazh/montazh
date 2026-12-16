@@ -86,6 +86,14 @@ const SERVICES = {
   tui: 'https://assets.ikhnaie.me/click.html?wgcampaignid=1753132&wgprogramid=307403', // TUI Musement ES — экскурсии, билеты, активности по всему миру, 7,5–16 %, кука 30 дней
   wattcycle: 'https://assets.ikhnaie.me/click.html?wgcampaignid=1753132&wgprogramid=310492', // WattCycle — аккумуляторы LiFePO4 для дома (свет при отключениях), автодома, лодки, солнечные панели; 6 %, кука 30 дней, средний чек ~580 €
   aliwg: 'https://assets.ikhnaie.me/click.html?wgcampaignid=1753132&wgprogramid=9289', // AliExpress через Webgains: 5 %, кука 30 дней (в CJ кука 3 дня) — главная AliExpress
+  // 16.12.2026: Amazon — коды для аудитории до 20.12.2026 23:59 (ANKER10 −10 % Anker, ESMEDICUBE15 −15 % Medicube), код подставляется по ?src=
+  anker: 'https://www.amazon.es/b?node=225232787031&tag=kalmykovgroup-21',
+  medicube: 'https://www.amazon.es/b?node=225007700031&tag=kalmykovgroup-21',
+  amazonpodarki: 'https://www.amazon.es/events/lmg/2?tag=kalmykovgroup-21',
+  // 16.12.2026: Iberdrola (Tradedoubler 405543, одобрен 15.12) — свет и газ, 70 € за договор, кука 45 дней, отмен 3 %, платный поиск запрещён
+  iberdrola: 'https://clk.tradedoubler.com/click?p=405543&a=3512101',
+  // 16.12.2026: Fortuna Digital (Addrevenue 988265, одобрены все 6 площадок 16.12) — ключи к играм Steam/Epic/GOG, 5 %, кука 45 дней
+  igry: 'https://addrevenue.io/t?a=988265&c=3472925',
   maikai: 'https://addrevenue.io/t?a=988851&c=3472925', // 14.12.2026 Maikai Pets (Addrevenue, одобрен 14.12): лакомства, добавки, уход для собак и кошек, 10 %; реклама по бренду в Google/Bing НЕЛЬЗЯ
   dropply: 'https://addrevenue.io/t?a=988855&c=3472925', // 13.12.2026 Dropply (Addrevenue, одобрен сразу): протеин, креатин, витамины, 8 %, кука 45 дней, промокоды и скидки от их имени НЕЛЬЗЯ
   soll: 'https://addrevenue.io/t?a=988722&c=3472925', // 12.12.2026 Söll (Addrevenue, одобрен сразу): одежда для лыж и сноуборда, 7 %, кука 45 дней

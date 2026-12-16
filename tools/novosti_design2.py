@@ -200,6 +200,9 @@ PROMOS = [
     ('soll', 'Одежда для лыж и сноуборда Söll'),
     # 14.12.2026: Maikai Pets (Addrevenue)
     ('maikai', 'Натуральные лакомства и добавки для собак и кошек'),
+    # 16.12.2026: Iberdrola (Tradedoubler), Fortuna Digital (Addrevenue)
+    ('iberdrola', 'Договор на свет и газ с Iberdrola онлайн'),
+    ('igry', 'Ключи к компьютерным играм со скидками'),
     # 14.12.2026: Webgains — TUI Musement, WattCycle
     ('tui', 'Экскурсии и билеты в музеи и парки развлечений'),
     ('wattcycle', 'Аккумуляторы для дома и автодома на случай отключения света'),

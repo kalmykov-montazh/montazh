@@ -64,6 +64,9 @@ SHOP = [
     ('dropply', 'Спорт', 'Протеин, креатин и витамины', 'Для зала и тренировок, доставка по Испании · Dropply', 'photo-1593095948071-474c5cc2989d'),
     # 14.12.2026: Webgains — WattCycle (аккумуляторы LiFePO4), 6 %, кука 30 дней
     ('wattcycle', 'Для дома', 'Аккумуляторы для дома и автодома', 'Свет и холодильник при отключениях, солнечные панели · WattCycle', 'photo-1509391366360-2e959784a276'),
+    # 16.12.2026: Iberdrola (Tradedoubler, 70 € за договор), Fortuna Digital (Addrevenue, 5 %)
+    ('iberdrola', 'Для дома', 'Свет и газ от Iberdrola', 'Договор онлайн за несколько минут · Iberdrola', 'photo-1473341304170-971dccb5ac1e'),
+    ('igry', 'Техника', 'Ключи к компьютерным играм', 'Steam, Epic, GOG со скидками · Fortuna Digital', 'photo-1542751371-adc38448a05e'),
     ('preply', 'Сервисы', 'Уроки языка онлайн с репетитором', 'Испанский, английский и другие · Preply', 'photo-1543269865-cbf427effbad'),
 ]
 
@@ -110,6 +113,8 @@ SHOP_X = {
     'maikai': ('Pets', 'Treats and supplements for dogs and cats', 'Natural, delivered in 1–2 days · Maikai Pets', 'Mascotas', 'Snacks y suplementos para perros y gatos', 'Naturales, entrega en 24/48 h · Maikai Pets'),
     'dropply': ('Sport', 'Protein, creatine and vitamins', 'For the gym, delivered across Spain · Dropply', 'Deporte', 'Proteína, creatina y vitaminas', 'Para el gimnasio, envío a toda España · Dropply'),
     'wattcycle': ('For home', 'Home and campervan batteries', 'Lights and fridge during power cuts, solar setups · WattCycle', 'Para casa', 'Baterías para casa y autocaravana', 'Luz y nevera en un apagón, placas solares · WattCycle'),
+    'iberdrola': ('For home', 'Electricity and gas from Iberdrola', 'Sign the contract online in minutes · Iberdrola', 'Para casa', 'Luz y gas de Iberdrola', 'Contrata online en pocos minutos · Iberdrola'),
+    'igry': ('Tech', 'PC game keys', 'Steam, Epic, GOG on sale · Fortuna Digital', 'Tecnología', 'Claves de juegos para PC', 'Steam, Epic y GOG en oferta · Fortuna Digital'),
     'preply': ('Services', 'Online language lessons with a tutor', 'Spanish, English and more · Preply', 'Servicios', 'Clases de idiomas online con profesor', 'Español, inglés y más · Preply'),
     # 11.12.2026: Raisin убран с витрины по слову Евгения, ссылка /go/raisin осталась
     'raisin': ('Services', 'Savings deposits in European banks', 'Compare deposit rates online · Raisin', 'Servicios', 'Depósitos en bancos europeos', 'Compara intereses de depósitos online · Raisin'),
@@ -196,6 +201,15 @@ PROMOS = [
         'ru': ('AliExpress', 'До −70% на первый заказ', 'Скидка для тех, кто ещё не покупал на AliExpress', 'Получить'),
         'en': ('AliExpress', 'Up to −70% on your first order', 'For customers who have never ordered on AliExpress', 'Get it'),
         'es': ('AliExpress', 'Hasta −70 % en tu primer pedido', 'Para quien aún no ha comprado en AliExpress', 'Obtener')}),
+    # 16.12.2026: коды Amazon для аудитории до 20.12 (карточки прячутся сами после даты)
+    ('anker', 'kp-amz', 'photo-1609091839311-d5365f9ff1c5', '2026-12-20', {
+        'ru': ('Amazon <i>· до 20 декабря</i>', 'Anker −10% по коду ANKER10', 'Пауэрбанки, наушники и зарядки, код вводится при оплате', 'Смотреть'),
+        'en': ('Amazon <i>· until 20 Dec</i>', 'Anker −10% with code ANKER10', 'Power banks, earbuds and chargers, enter the code at checkout', 'View'),
+        'es': ('Amazon <i>· hasta el 20 dic</i>', 'Anker −10 % con el código ANKER10', 'Powerbanks, auriculares y cargadores, código al pagar', 'Ver')}),
+    ('medicube', 'kp-amz', 'photo-1596462502278-27bfdc403348', '2026-12-20', {
+        'ru': ('Amazon <i>· до 20 декабря</i>', 'Medicube −15% по коду ESMEDICUBE15', 'Корейская косметика, код вводится при оплате', 'Смотреть'),
+        'en': ('Amazon <i>· until 20 Dec</i>', 'Medicube −15% with code ESMEDICUBE15', 'Korean skincare, enter the code at checkout', 'View'),
+        'es': ('Amazon <i>· hasta el 20 dic</i>', 'Medicube −15 % con el código ESMEDICUBE15', 'Cosmética coreana, código al pagar', 'Ver')}),
     # 13.12.2026 (Евгений): eSIM на главной хватает в «Поездках», здесь — маячок V-16 (обязателен в машине с 2026)
     ('v16', 'kp-esim', 'photo-1494976388531-d1058494cdd8', '', {
         'ru': ('Для машины <i>· Amazon</i>', 'Маячок V-16 вместо треугольников', 'С 2026 года в машине нужен подключённый маячок V-16', 'Выбрать'),
