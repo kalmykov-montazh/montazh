@@ -18,7 +18,7 @@ import os, re, sys, html as H
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SAIT = os.path.join(ROOT, 'sait')
-CSS_V = '2'
+CSS_V = '3'   # 16.12.2026 песочный стиль: новая версия, чтобы браузеры взяли свежий CSS
 MARK = '<!--kg-v2-->'
 
 SKIP = {'index.html', 'ua.html', 'en/index.html', 'es/index.html', 'googleff1495450774c840.html',

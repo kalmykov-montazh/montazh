@@ -21,7 +21,62 @@ TRIP_X = {
         'Сравнить цену отеля': 'Compare hotel prices', 'Где тот же отель дешевле': 'Find the same hotel for less',
         'Аудиогид по городу': 'City audio guide', 'Гуляете сами, рассказ в наушниках': 'Explore on your own with a story in your headphones',
         'Куда дёшево из Валенсии': 'Cheap flights from Valencia',
-        'Свои сайты, банк и ТВ из Испании': 'Your home banking, sites and TV from abroad'},
+        'Свои сайты, банк и ТВ из Испании': 'Your home banking, sites and TV from abroad',
+        # 16.12.2026 новый раздел поездок: наш поиск отелей и сравнение цен
+        "Поездки и бронирование": "Travel and bookings",
+        "Наш поиск отелей и проверенные сервисы для поездки": "Our hotel search and trusted travel services",
+        "Поиск Kalmykov Group": "Kalmykov Group search",
+        "Отели и апартаменты": "Hotels and apartments",
+        "Найдите жильё для поездки в Испанию и другие направления": "Find a place to stay in Spain and other destinations",
+        "Авиабилеты Kalmykov Group": "Kalmykov Group flights",
+        "Экскурсии —": "Tours —",
+        "скоро": "coming soon",
+        "Город или название отеля": "City or hotel name",
+        "Заезд": "Check-in",
+        "Выезд": "Check-out",
+        "Гости и номера": "Guests and rooms",
+        "1 гость · 1 номер": "1 guest · 1 room",
+        "2 гостя · 1 номер": "2 guests · 1 room",
+        "3 гостя · 1 номер": "3 guests · 1 room",
+        "4 гостя · 1 номер": "4 guests · 1 room",
+        "4 гостя · 2 номера": "4 guests · 2 rooms",
+        "5 гостей · 2 номера": "5 guests · 2 rooms",
+        "6 гостей · 2 номера": "6 guests · 2 rooms",
+        "6 гостей · 3 номера": "6 guests · 3 rooms",
+        "Найти жильё": "Find a stay",
+        "Поиск от Kalmykov Group.": "Search by Kalmykov Group.",
+        "Отели продаёт и бронирует Nuitée Travel Limited (Ирландия): оплата, подтверждение, отмены и поддержка 24/7 у них, vip.support@nuitee.com. Kalmykov Group получает за это вознаграждение. Условия и итоговая стоимость показываются перед оплатой.": "Hotels are sold and booked by Nuitée Travel Limited (Ireland), which handles payment, confirmation, cancellations and 24/7 support at vip.support@nuitee.com. Kalmykov Group receives a commission. Terms and the final price are shown before you pay.",
+        "🤖 Подберу 3 отеля на ваши даты в Telegram за минуту →": "🤖 Get 3 hotel picks for your dates in Telegram in a minute →",
+        "Не нашли подходящий вариант? Посмотрите ещё на Trip.com →": "Didn’t find the right place? Also check Booking.com →",
+        "Сравнили цены на отели в Валенсии": "We compared hotel prices in Valencia",
+        "Проверено 16.12.2026": "Checked on 16 Dec 2026",
+        "30 января – 1 февраля 2027, 2 ночи, 2 взрослых, самый дешёвый двухместный номер с налогами. Цены за ночь": "30 January – 1 February 2027, 2 nights, 2 adults, the cheapest double room including taxes. Prices per night",
+        "121 € против 151 €": "€121 vs €151",
+        "125 € против 152 €": "€125 vs €152",
+        "129 € против 148,50 €": "€129 vs €148.50",
+        "Наш поиск": "Our search",
+        "Дешевле на 30 € за ночь": "€30 cheaper per night",
+        "Дешевле на 27 € за ночь": "€27 cheaper per night",
+        "Дешевле на 19,50 € за ночь": "€19.50 cheaper per night",
+        "Casual Socarrat: завтрак включён и у нас, и на Booking. На Booking 302 € за 2 ночи.": "Casual Socarrat: breakfast included on both sites. €302 for 2 nights on Booking.",
+        "Petit Palace Ruzafa: двухместный номер, без завтрака. На Booking 304 € за 2 ночи.": "Petit Palace Ruzafa: double room, no breakfast. €304 for 2 nights on Booking.",
+        "SH Valencia Palace: пять звёзд, двухместный номер. На Booking 297 € за 2 ночи.": "SH Valencia Palace: five stars, double room. €297 for 2 nights on Booking.",
+        "Цена в нашем поиске отелей, Casual Socarrat": "Price in our hotel search, Casual Socarrat",
+        "Цена в нашем поиске отелей, Petit Palace Ruzafa": "Price in our hotel search, Petit Palace Ruzafa",
+        "Цена в нашем поиске отелей, SH Valencia Palace": "Price in our hotel search, SH Valencia Palace",
+        "Цена на Booking, Casual Socarrat, те же даты": "Price on Booking, Casual Socarrat, same dates",
+        "Цена на Booking, Petit Palace Ruzafa, те же даты": "Price on Booking, Petit Palace Ruzafa, same dates",
+        "Цена на Booking, SH Valencia Palace, те же даты": "Price on Booking, SH Valencia Palace, same dates",
+        "Наш поиск Kalmykov Group": "Kalmykov Group search",
+        "Booking, те же даты": "Booking, same dates",
+        "Цены Booking показаны без входа в аккаунт. Участникам Booking он даёт скидку, но и с ней в этих трёх отелях наша цена ниже. Цены меняются каждый день, поэтому проверьте на свои даты. Нажмите на скриншот, чтобы увеличить": "Booking prices are shown without logging in. Booking gives its members a discount, but even with it our price is lower at these three hotels. Prices change every day, so check your own dates. Tap a screenshot to enlarge it",
+        "Проверить цены на свои даты": "Check prices for your dates",
+        "Наш поиск перелётов": "Our flight search",
+        "Все авиакомпании сразу": "All airlines at once",
+        "Водитель встретит с табличкой": "A driver meets you with a name sign",
+        "Все сервисы для поездок →": "All travel services →",
+        "Музеи без очереди": "Skip-the-line museums",
+        },
  'es': {'Путешествия': 'Viajes', 'Полезные сервисы для поездок': 'Servicios útiles para viajar',
         'Билеты, отели, машины, трансферы, eSIM и экскурсии. Цена как на сайте самого сервиса': 'Vuelos, hoteles, coches, traslados, eSIM y excursiones. El mismo precio que en la web del servicio',
         'Музеи без очереди': 'Museos sin colas', 'Билеты на достопримечательности': 'Entradas a los principales monumentos',
@@ -29,7 +84,61 @@ TRIP_X = {
         'Сравнить цену отеля': 'Comparar precios de hotel', 'Где тот же отель дешевле': 'Dónde sale más barato el mismo hotel',
         'Аудиогид по городу': 'Audioguía de la ciudad', 'Гуляете сами, рассказ в наушниках': 'Pasea a tu aire con la historia en los auriculares',
         'Куда дёшево из Валенсии': 'Vuelos baratos desde Valencia',
-        'Свои сайты, банк и ТВ из Испании': 'Tu banca, tus webs y tu TV desde fuera'},
+        'Свои сайты, банк и ТВ из Испании': 'Tu banca, tus webs y tu TV desde fuera',
+        # 16.12.2026 новый раздел поездок: наш поиск отелей и сравнение цен
+        "Поездки и бронирование": "Viajes y reservas",
+        "Наш поиск отелей и проверенные сервисы для поездки": "Nuestro buscador de hoteles y servicios de viaje de confianza",
+        "Поиск Kalmykov Group": "Buscador Kalmykov Group",
+        "Отели и апартаменты": "Hoteles y apartamentos",
+        "Найдите жильё для поездки в Испанию и другие направления": "Encuentra alojamiento en España y otros destinos",
+        "Авиабилеты Kalmykov Group": "Vuelos Kalmykov Group",
+        "Экскурсии —": "Excursiones —",
+        "скоро": "próximamente",
+        "Город или название отеля": "Ciudad o nombre del hotel",
+        "Заезд": "Entrada",
+        "Выезд": "Salida",
+        "Гости и номера": "Huéspedes y habitaciones",
+        "1 гость · 1 номер": "1 huésped · 1 habitación",
+        "2 гостя · 1 номер": "2 huéspedes · 1 habitación",
+        "3 гостя · 1 номер": "3 huéspedes · 1 habitación",
+        "4 гостя · 1 номер": "4 huéspedes · 1 habitación",
+        "4 гостя · 2 номера": "4 huéspedes · 2 habitaciones",
+        "5 гостей · 2 номера": "5 huéspedes · 2 habitaciones",
+        "6 гостей · 2 номера": "6 huéspedes · 2 habitaciones",
+        "6 гостей · 3 номера": "6 huéspedes · 3 habitaciones",
+        "Найти жильё": "Buscar alojamiento",
+        "Поиск от Kalmykov Group.": "Buscador de Kalmykov Group.",
+        "Отели продаёт и бронирует Nuitée Travel Limited (Ирландия): оплата, подтверждение, отмены и поддержка 24/7 у них, vip.support@nuitee.com. Kalmykov Group получает за это вознаграждение. Условия и итоговая стоимость показываются перед оплатой.": "Los hoteles los vende y reserva Nuitée Travel Limited (Irlanda), que se encarga del pago, la confirmación, las cancelaciones y la atención 24/7 en vip.support@nuitee.com. Kalmykov Group recibe una comisión. Las condiciones y el precio final se muestran antes de pagar.",
+        "🤖 Подберу 3 отеля на ваши даты в Telegram за минуту →": "🤖 Te propongo 3 hoteles para tus fechas en Telegram en un minuto →",
+        "Не нашли подходящий вариант? Посмотрите ещё на Trip.com →": "¿No encuentras lo que buscas? Mira también en Booking.com →",
+        "Сравнили цены на отели в Валенсии": "Comparamos precios de hoteles en Valencia",
+        "Проверено 16.12.2026": "Comprobado el 16/12/2026",
+        "30 января – 1 февраля 2027, 2 ночи, 2 взрослых, самый дешёвый двухместный номер с налогами. Цены за ночь": "Del 30 de enero al 1 de febrero de 2027, 2 noches, 2 adultos, la habitación doble más barata con impuestos. Precios por noche",
+        "121 € против 151 €": "121 € frente a 151 €",
+        "125 € против 152 €": "125 € frente a 152 €",
+        "129 € против 148,50 €": "129 € frente a 148,50 €",
+        "Наш поиск": "Nuestro buscador",
+        "Дешевле на 30 € за ночь": "30 € menos por noche",
+        "Дешевле на 27 € за ночь": "27 € menos por noche",
+        "Дешевле на 19,50 € за ночь": "19,50 € menos por noche",
+        "Casual Socarrat: завтрак включён и у нас, и на Booking. На Booking 302 € за 2 ночи.": "Casual Socarrat: desayuno incluido en los dos sitios. En Booking, 302 € por 2 noches.",
+        "Petit Palace Ruzafa: двухместный номер, без завтрака. На Booking 304 € за 2 ночи.": "Petit Palace Ruzafa: habitación doble sin desayuno. En Booking, 304 € por 2 noches.",
+        "SH Valencia Palace: пять звёзд, двухместный номер. На Booking 297 € за 2 ночи.": "SH Valencia Palace: cinco estrellas, habitación doble. En Booking, 297 € por 2 noches.",
+        "Цена в нашем поиске отелей, Casual Socarrat": "Precio en nuestro buscador, Casual Socarrat",
+        "Цена в нашем поиске отелей, Petit Palace Ruzafa": "Precio en nuestro buscador, Petit Palace Ruzafa",
+        "Цена в нашем поиске отелей, SH Valencia Palace": "Precio en nuestro buscador, SH Valencia Palace",
+        "Цена на Booking, Casual Socarrat, те же даты": "Precio en Booking, Casual Socarrat, mismas fechas",
+        "Цена на Booking, Petit Palace Ruzafa, те же даты": "Precio en Booking, Petit Palace Ruzafa, mismas fechas",
+        "Цена на Booking, SH Valencia Palace, те же даты": "Precio en Booking, SH Valencia Palace, mismas fechas",
+        "Наш поиск Kalmykov Group": "Buscador Kalmykov Group",
+        "Booking, те же даты": "Booking, mismas fechas",
+        "Цены Booking показаны без входа в аккаунт. Участникам Booking он даёт скидку, но и с ней в этих трёх отелях наша цена ниже. Цены меняются каждый день, поэтому проверьте на свои даты. Нажмите на скриншот, чтобы увеличить": "Los precios de Booking se muestran sin iniciar sesión. Booking da un descuento a sus miembros, pero incluso con él nuestro precio es más bajo en estos tres hoteles. Los precios cambian cada día, así que compruébalos para tus fechas. Pulsa en una captura para ampliarla",
+        "Проверить цены на свои даты": "Ver precios para mis fechas",
+        "Наш поиск перелётов": "Nuestro buscador de vuelos",
+        "Все авиакомпании сразу": "Todas las aerolíneas a la vez",
+        "Водитель встретит с табличкой": "Un conductor te espera con un cartel",
+        "Все сервисы для поездок →": "Todos los servicios de viaje →",
+        },
 }
 
 TX = {
@@ -122,6 +231,7 @@ def trip(lang, ru, ib):
     b = re.sub(r'<a href="https://tripster\.tpk\.ro/[^"]*".*?</a>\n',
                fire('https://viator.tpk.ro/' + ('UFudzZpf' if en else 'VGcVd3bS'), 'photo-1488646953014-85cb44e25828',
                     'Guided tours' if en else 'Tours guiados', 'Viator — Valencia, Barcelona, Madrid'), b, flags=re.S)
+    b = b.replace('language=ru&amp;', f'language={lang}&amp;')   # 16.12.2026 наш поиск отелей на языке страницы
     b = b.replace('www.discovercars.com/ru/', 'www.discovercars.com/' + ('' if en else 'es/')).replace('locale=ru', f'locale={lang}')
     b = b.replace('aviasales.tpk.ro/Y9TqwkLa?erid=2VtzqvviSsy', f'www.aviasales.com/?marker=809770.{lang}&amp;locale={lang}&amp;currency=eur')
     b = b.replace('kalmykovgroup.com/go/tp/aviasales/Y9TqwkLa?erid=2VtzqvviSsy', f'www.aviasales.com/?marker=809770.{lang}&amp;locale={lang}&amp;currency=eur')   # 10.12.2026: та же ссылка в виде /go/tp/
@@ -136,6 +246,7 @@ def trip(lang, ru, ib):
                   else '<b>Tours hasta −40 %</b><br>GetYourGuide, Black Friday, hasta el 6 de diciembre</span>'), b, count=1, flags=re.S)
     # Отели: Booking вместо Trip.com, Trip.com — строкой «сравнить»
     bk = ib.booking(lang)
+    b = re.sub(r'(<a class="kgh-alt" href=")[^"]+', lambda mm: mm.group(1) + bk[1], b, count=1)   # 16.12.2026 запасная кнопка EN/ES — Booking
     m = re.search(r'<section class="hp" data-p="ho">.*?</section>', b, re.S)
     if m:
         sec = m.group(0)
@@ -162,6 +273,14 @@ def trip(lang, ru, ib):
              'Flight + hotel' if en else 'Vuelo + hotel', 'Expedia — package deals' if en else 'Expedia — paquetes de viaje'),
     ])
     # Booking и поезда — сразу после машины, остальное — в конец подборки
+    if '<div class="v4go">' in b:
+        # 16.12.2026: в новом разделе поездок нет полосы «fire» — международные сервисы идут плитками в ряд быстрых ссылок
+        go = ''.join(f'<a href="{h}" target="_blank" rel="sponsored noopener"><b>{t}</b><span>{d}</span></a>'
+                     for h, t, d in re.findall(r'<a href="([^"]+)"[^>]*><span class="fire"[^>]*></span><span><b>(.*?)</b><br>(.*?)</span></a>', extra))
+        i = b.index('<div class="v4go">'); j = b.index('</div>', i)
+        b = b[:j] + go + b[j:]
+        miss = [x for x in miss if x in b]
+        return b, miss
     head, tail = extra.split('\n', 2)[:2], extra.split('\n', 2)[2]
     b = re.sub(r'(<a href="https://www\.discovercars\.com[^"]*"[^>]*><span class="fire".*?</a>\n)', lambda mm: mm.group(1) + '\n'.join(head) + '\n', b, count=1, flags=re.S)
     i = b.index('</div><div class="hub"')
@@ -366,9 +485,43 @@ def shop_old(lang):
     return (f'<section class="trip" aria-labelledby="h-shop" style="margin-top:16px"><div class="trip-h"><div><p class="kg-eye">{eye}</p><h2 id="h-shop">{h}</h2><p class="lead">{lead}</p></div></div>'
             f'<div class="promo">\n{rows}</div><p class="trip-n">{note}</p></section>')
 
+def mark_trip(ru):
+    """16.12.2026: после песочного редизайна на русской главной нет меток <!--trip-->.
+    Находим раздел поездок <section class="v4trip"> по парным тегам и ставим метки сами."""
+    if '<!--trip-->' in ru: return ru
+    i = ru.find('<section class="v4trip"')
+    if i < 0: return ru
+    depth, pos = 0, i
+    for m in re.finditer(r'<section\b|</section>', ru[i:]):
+        depth += 1 if m.group(0) != '</section>' else -1
+        if depth == 0:
+            pos = i + m.end(); break
+    return ru[:i] + '<!--trip-->' + ru[i:pos] + '<!--/trip-->' + ru[pos:]
+
+
+INTL_SAND = ('<style id="intl-sand">/* 16.12.2026: блоки, которых нет на русской главной, — в тот же песочный стиль */'
+  '.shk{background:#FBF8F2!important;border:1px solid #E4D9C6!important;color:#1E2A3A!important;box-shadow:none!important}'
+  '.shk h2,.shk .shks,.shk .kg-sh p{color:#1E2A3A!important}.shk .shks{color:#4F5560!important}'
+  'aside.lw{background:#fff!important;color:#1E2A3A!important;border:1px solid #E4D9C6!important;border-top:3px solid #D6B15C!important;box-shadow:0 1px 2px rgba(60,45,20,.04),0 10px 28px rgba(60,45,20,.08)!important}'
+  'aside.lw *{text-shadow:none!important}aside.lw,aside.lw h2,aside.lw h3,aside.lw .lwfree{color:#1E2A3A!important}aside.lw p,aside.lw .lwfs,aside.lw .lwlg{color:#4F5560!important}'
+  'aside.lw .lwk{background:#F3E7C8!important;color:#7A5C1E!important;border:0!important;box-shadow:none!important}'
+  'aside.lw .lwhl{background:#FBF3DF!important;border:1px solid #E4D3A8!important}aside.lw .lwhl b{color:#8A6A1E!important}aside.lw .lwhl span{color:#4F5560!important;opacity:1!important}'
+  'aside.lw .lwch span{background:#F6F2E9!important;border:1px solid #E4D9C6!important;color:#1E2A3A!important}aside.lw .lwtr{color:#1E2A3A!important}aside.lw a:not(.lwform):not([href*="wa.me"]){color:#1E2A3A!important;border-color:#E0D3BB!important}'
+  'a.allsv{background:#EFE6D6!important;color:#1E2A3A!important;border:1px solid #E0D0B0!important}a.allsv *{color:#1E2A3A!important}a.allsv .arr{background:#D6B15C!important}'
+  'a.trip-all{background:#EFE6D6!important;color:#1E2A3A!important;border:1px solid #E0D0B0!important;box-shadow:none!important}a.trip-all *{color:#1E2A3A!important}a.trip-all small{color:#5A5F68!important}'
+  '.kg-legal,.kg-legal span,.kg-legal a{color:#5A5F68!important}'
+  '.kg-reads p>a[href$="/guides/"],.kg-reads p>a[href$="/guias/"]{background:#D6B15C!important;color:#1E2A3A!important;border-color:#D6B15C!important}'
+  '</style>')
+
+
+def new_style(ru):
+    """16.12.2026: песочно-золотой стиль RU (блоки <style id="v6|v8|v9">) — тот же на EN/ES."""
+    return ''.join(m.group(0) for m in re.finditer(r'<style id="v\d+"[^>]*>.*?</style>|<style>/\*(?:v4 |13\.12\.2026 фото школ).*?</style>', ru, re.S)) + INTL_SAND
+
+
 def page(lang, items, ib):
     x = TX[lang]; u = ib.UI[lang]
-    ru = (SITE / 'index.html').read_text(encoding='utf-8')
+    ru = mark_trip((SITE / 'index.html').read_text(encoding='utf-8'))
     alts = {'ru': '/', 'ua': '/ua', 'en': '/en/', 'es': '/es/'}
     ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "Kalmykov Group", "url": ib.BASE + f'/{lang}/', "inLanguage": lang}
     links = re.findall(r'<link rel="(?:preconnect|stylesheet)"[^>]*>', ru[:ru.index('</head>')])
@@ -383,13 +536,21 @@ def page(lang, items, ib):
             f'<meta property="og:url" content="{ib.BASE}/{lang}/"><meta property="og:image" content="{ib.BASE}/og.jpg">'
             '<meta name="twitter:card" content="summary_large_image">\n'
             '<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png">\n'
-            + ''.join(links) + f'\n<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n</head>\n')
+            + ''.join(links) + new_style(ru) + f'\n<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n</head>\n')
     nav = ''.join(f'<a href="{h}">{t}</a>' for h, t in x['nav'])
     top = (f'<header class="kg-top"><a class="kg-logo" href="/{lang}/"><img src="/favicon.svg" alt="" width="30" height="30"><span>Kalmykov <i>Group</i></span></a>'
            f'<nav class="kg-nav" aria-label="Sections">{nav}</nav>{ib.langsw(lang, alts)}</header>')
-    hero = (f'<div><div class="cover"><img src="/cover.jpg" alt="Costa Blanca"><div class="kg-hero"><p class="kg-hero-k">Kalmykov Group</p>'
+    # 16.12.2026: первый экран как на русской — песочный, без фото (решение Евгения: весь сайт в песочно-золотом стиле)
+    hero = ('<style>.ihero{margin:18px 0 0;padding:38px 42px;border-radius:24px;background:linear-gradient(150deg,#FBF6EC 0%,#EFE6D6 100%);border:1px solid #E4D9C6;box-shadow:0 1px 2px rgba(60,45,20,.04),0 10px 28px rgba(60,45,20,.07)}'
+            '.ihero .kg-hero-k{margin:0 0 10px;font:800 12.5px/1.2 var(--font,Manrope,sans-serif);letter-spacing:.16em;text-transform:uppercase;color:#9A7A33}'
+            '.ihero .kg-hero-t{margin:0 0 12px;font-size:clamp(28px,3.6vw,44px);line-height:1.12;font-weight:800;color:#1E2A3A;letter-spacing:-.02em;max-width:22ch}'
+            '.ihero .kg-hero-d{margin:0 0 22px;font-size:18px;line-height:1.55;color:#4F5560;max-width:60ch}'
+            '.ihero .kg-hero-b{display:flex;gap:12px;flex-wrap:wrap}.ihero .kg-btn{position:static}'
+            '.ihero .kg-ghost{background:#fff!important;color:#1E2A3A!important;border:1px solid #D9C9A6!important}'
+            '@media(max-width:640px){.ihero{padding:24px 18px;border-radius:18px}.ihero .kg-hero-d{font-size:16px}}</style>'
+            f'<div><section class="ihero"><p class="kg-hero-k">Kalmykov Group</p>'
             f'<p class="kg-hero-t">{x["hero_t"]}</p><p class="kg-hero-d">{x["hero_d"]}</p><div class="kg-hero-b">'
-            f'<a class="kg-btn kg-gold" href="#h-shk">{x["b1"]}</a><a class="kg-btn kg-ghost" href="#h-pz">{x["b2"]}</a></div></div></div>'
+            f'<a class="kg-btn kg-gold" href="#h-shk">{x["b1"]}</a><a class="kg-btn kg-ghost kg-btn-2" href="#h-pz">{x["b2"]}</a></div></section>'
             f'<div class="profile" style="grid-template-columns:auto minmax(0,1fr)"><img class="avatar" src="/photo.jpeg" alt="{u["name"]}"><div class="who"><h1>{u["name"]}</h1>'
             f'<p class="path"><b class="brand">Kalmykov Group</b> · {x["tag"]}</p><p class="subs">{x["subs"]}</p></div></div></div>')
     tb, miss = trip(lang, ru, ib)

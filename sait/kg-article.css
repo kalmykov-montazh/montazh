@@ -471,3 +471,54 @@ html body.nwp .main>.card>a.btn.navy{display:inline-flex!important;width:auto!im
   background:#fff!important;color:var(--navy)!important;border:1px solid var(--border)!important;box-shadow:none!important;font-size:14px!important;border-radius:10px!important}
 html body.nwp .main>.card>a.btn.navy:hover{border-color:var(--navy)!important}
 @media (max-width:560px){html body.nwp .main>.card>a.btn.navy{display:flex!important;width:100%!important;margin:0 0 8px!important;justify-content:center}}
+
+/* =====================================================================
+   16.12.2026 — ПЕСОЧНО-ЗОЛОТОЙ СТИЛЬ на всех внутренних страницах (RU, UA, EN, ES),
+   как на главной: фон #F6F2E9, карточки белые с песочной рамкой, кнопки золотые,
+   тёмно-синих заливок нет; правая колонка статьи — светлые карточки (идея GPT).
+   ===================================================================== */
+html body.kgs{--bg:#F6F2E9;--border:#E4D9C6;--btn-border:#E0D3BB;--text:#1E2A3A;--text-2:#5A5F68;--muted:#7B7F86;
+  --navy:#1E2A3A;--navy-2:#2A3446;--navy-d:#1E2A3A;--gold:#D6B15C;--gold-ink:#9A7A33;
+  --sh-1:0 1px 2px rgba(60,45,20,.04),0 8px 24px rgba(60,45,20,.06);--sh-2:0 2px 6px rgba(60,45,20,.06),0 16px 36px rgba(60,45,20,.10)}
+html body.kgs,html body.kgs main,html body.kgs .w{background:#F6F2E9!important}
+html body.kgs h1,html body.kgs h2,html body.kgs h3{color:#1E2A3A}
+html body.kgs .kg-top{background:rgba(251,248,242,.94)!important;border-bottom-color:#E4D9C6!important}
+html body.kgs .card,html body.kgs .side>*:not(.help),html body.kgs .kg-card{border-color:#E4D9C6!important}
+/* кнопки: тёмно-синие -> золото */
+html body.kgs .go,html body.kgs .send,html body.kgs form button[type=submit],html body.kgs a.btn.navy,html body.kgs .btn.navy{background:#D6B15C!important;color:#1E2A3A!important;border-color:#D6B15C!important}
+html body.kgs .go:hover,html body.kgs .send:hover:not(:disabled),html body.kgs form button[type=submit]:hover{background:#C79E45!important}
+html body.kgs .go.tg,html body.kga .kga-tg .btn{background:#fff!important;color:#1E2A3A!important;border:1px solid #E0D3BB!important}
+html body.kgs .go.tg:hover,html body.kga .kga-tg .btn:hover{background:#FBF3DF!important;border-color:#D6B15C!important}
+html body.kgs .chips button.on,.nw-flt button.on{background:#1E2A3A!important;border-color:#1E2A3A!important;color:#fff!important}
+/* «Нужна помощь в Испании?» и похожие тёмные панели -> светлые песочные */
+html body.kgs .help,html body.kga .side .help,html body.kgs .cta2,html body.kgs .ycta{background:#EFE6D6!important;border:1px solid #E0D0B0!important;color:#1E2A3A!important;box-shadow:var(--sh-1)!important}
+html body.kgs .help *:not(a):not(svg):not(path),html body.kgs .cta2 *:not(a):not(svg):not(path),html body.kgs .ycta *:not(a):not(svg):not(path){color:#1E2A3A!important}
+html body.kgs .help h2,html body.kgs .help h3,html body.kgs .help b{color:#1E2A3A!important}
+html body.kgs .ycta a:not([href*="wa.me"]):not([href*="whatsapp"]),html body.kgs .cta2 a:not([href*="wa.me"]):not([href*="whatsapp"]){color:#1E2A3A!important}
+/* таблицы и нумерация в статьях */
+html body.kga .kga-body th{background:#EFE6D6!important;color:#1E2A3A!important}
+html body.kga .kga-body ol>li::before{background:#D6B15C!important;color:#1E2A3A!important}
+html body.kga a.kga-prod-top>span:last-child{background:#D6B15C!important;color:#1E2A3A!important}
+.nw-noimg{background:linear-gradient(140deg,#EFE6D6,#E4D3B3)!important}
+.pl-dokumenty::before{background:#D6B15C}
+/* подвал внутренних страниц — песочный, как на главной */
+html body.kgs footer,html body.kgs .kg-foot{background:#E8DFD0!important;color:#1E2A3A!important;border-top:1px solid #DCCFB6!important}
+html body.kgs footer a,html body.kgs .kg-foot a{color:#1E2A3A!important}
+html body.kgs .side .help h2,html body.kga .side .help h2,html body.kgs .help h2{color:#1E2A3A!important}
+html body.kgs .help li::before{color:#B08A2E!important;border-color:#B08A2E!important}
+/* блок юристов (страница юристов и статьи) — светлая карточка вместо тёмной */
+html body.kgs aside.lw{background:#fff!important;color:#1E2A3A!important;border:1px solid #E4D9C6!important;border-top:3px solid #D6B15C!important;box-shadow:0 1px 2px rgba(60,45,20,.04),0 10px 28px rgba(60,45,20,.08)!important}
+html body.kgs aside.lw *{text-shadow:none!important}
+html body.kgs aside.lw h2,html body.kgs aside.lw h3,html body.kgs aside.lw .lwfs,html body.kgs aside.lw .lwlg,html body.kgs aside.lw p{color:#4F5560!important}
+html body.kgs aside.lw h2,html body.kgs aside.lw h3{color:#1E2A3A!important}
+html body.kgs aside.lw .lwk{background:#F3E7C8!important;color:#7A5C1E!important;border:0!important;box-shadow:none!important}
+html body.kgs aside.lw .lwhl{background:#FBF3DF!important;border:1px solid #E4D3A8!important}
+html body.kgs aside.lw .lwhl b{color:#8A6A1E!important}
+html body.kgs aside.lw .lwhl span{color:#4F5560!important;opacity:1!important}
+html body.kgs aside.lw .lwch span{background:#F6F2E9!important;border:1px solid #E4D9C6!important;color:#1E2A3A!important}
+html body.kgs aside.lw .lwtr{color:#1E2A3A!important}
+html body.kgs aside.lw .lwtr+*,html body.kgs aside.lw .lwlg{color:#7B7F86!important}
+html body.kgs aside.lw .lwfree{color:#1E2A3A!important}
+/* кнопки «Перейти» в каталогах и «Купить» в карточках гайдов — золото */
+html body.kgs .it i{background:#D6B15C!important;color:#1E2A3A!important;border-color:#D6B15C!important}
+html body.kgs span[style*="background:#101F3B"]{background:#D6B15C!important;color:#1E2A3A!important}

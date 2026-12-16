@@ -32,7 +32,9 @@ def translate(s, d):
             tag = re.sub(r"(')((?:[^'\\\n]|\\.)*)(')", q, tag)
             tag = re.sub(r'(`)([^`]*)(`)', q, tag)
         elif tag.startswith('<') and not tag.startswith(('<!--', '<style')):
-            tag = re.sub(r'(\s(?:placeholder|title|aria-label|alt|content|data-tip|value)=")([^"]*)(")',
+            # 16.12.2026: value у <option> не переводим — форма юристов принимает русские значения
+            attrs = 'placeholder|title|aria-label|alt|content|data-tip' + ('' if tag.startswith('<option') else '|value')
+            tag = re.sub(r'(\s(?:' + attrs + r')=")([^"]*)(")',
                          lambda mm: mm.group(1) + tr(mm.group(2)) + mm.group(3), tag)
         out.append(tag); pos = m.end()
     out.append(s[pos:])
