@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-16T10:19Z",
+ "obnovleno": "2026-12-16T10:39Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 20 свежих",
-  "RTVE: 0 подходящих из 100 свежих",
-  "El País: 0 подходящих из 8 свежих",
-  "El Mundo: 0 подходящих из 10 свежих",
-  "20minutos: 0 подходящих из 34 свежих",
-  "Europa Press: 1 подходящих из 9 свежих",
+  "EFE: 1 подходящих из 24 свежих",
+  "RTVE: 0 подходящих из 89 свежих",
+  "El País: 0 подходящих из 10 свежих",
+  "El Mundo: 2 подходящих из 11 свежих",
+  "20minutos: 0 подходящих из 37 свежих",
+  "Europa Press: 2 подходящих из 9 свежих",
   "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
@@ -90,6 +90,33 @@
    ]
   },
   {
+   "tema": "Fiscalía abre diligencias tras la denuncia del PSOE por las obras en la vivienda donde reside Feijóo",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-16T09:32Z",
+   "poslednee": "2026-12-16T10:27Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-gobierno-critica-reaccion-feijoo-kitchen-denuncia-intento-censura-mandar-callar-psoe-20261216103236.html",
+    "https://www.europapress.es/madrid/noticia-fiscalia-abre-diligencias-denuncia-psoe-obras-vivienda-donde-reside-feijoo-20261216112753.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno critica la reacción de Feijóo por 'Kitchen' y denuncia su intento de \"censura\" por \"mandar a callar\" al PSOE",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-critica-reaccion-feijoo-kitchen-denuncia-intento-censura-mandar-callar-psoe-20261216103236.html",
+     "vremya": "2026-12-16T09:32Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Fiscalía abre diligencias tras la denuncia del PSOE por las obras en la vivienda donde reside Feijóo",
+     "ssylka": "https://www.europapress.es/madrid/noticia-fiscalia-abre-diligencias-denuncia-psoe-obras-vivienda-donde-reside-feijoo-20261216112753.html",
+     "vremya": "2026-12-16T10:27Z"
+    }
+   ]
+  },
+  {
    "tema": "Los estudios lo confirman: un poco más de ejercicio y una buena alimentación pueden ayudar a vivir más años - EFE Comunica",
    "izdaniy": 1,
    "izdaniya": [
@@ -110,22 +137,22 @@
    ]
   },
   {
-   "tema": "El Gobierno critica la reacción de Feijóo por 'Kitchen' y denuncia su intento de \"censura\" por \"mandar a callar\" al PSOE",
+   "tema": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado y Vox responde: \"El último coletazo de persecución del Gobierno de Sánchez\"",
    "izdaniy": 1,
    "izdaniya": [
-    "Europa Press"
+    "El Mundo"
    ],
-   "pervoe": "2026-12-16T09:32Z",
-   "poslednee": "2026-12-16T09:32Z",
+   "pervoe": "2026-12-16T09:00Z",
+   "poslednee": "2026-12-16T09:00Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-gobierno-critica-reaccion-feijoo-kitchen-denuncia-intento-censura-mandar-callar-psoe-20261216103236.html"
+    "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html"
    ],
    "zametki": [
     {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno critica la reacción de Feijóo por 'Kitchen' y denuncia su intento de \"censura\" por \"mandar a callar\" al PSOE",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-critica-reaccion-feijoo-kitchen-denuncia-intento-censura-mandar-callar-psoe-20261216103236.html",
-     "vremya": "2026-12-16T09:32Z"
+     "izd": "El Mundo",
+     "zagolovok": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado y Vox responde: \"El último coletazo de persecución del Gobierno de Sánchez\"",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html",
+     "vremya": "2026-12-16T09:00Z"
     }
    ]
   },
