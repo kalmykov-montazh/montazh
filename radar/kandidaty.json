@@ -1,26 +1,28 @@
 {
- "obnovleno": "2026-12-16T07:17Z",
+ "obnovleno": "2026-12-16T07:37Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 13 свежих",
-  "RTVE: 1 подходящих из 38 свежих",
-  "El País: 1 подходящих из 5 свежих",
-  "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 1 подходящих из 13 свежих",
-  "Europa Press: 0 подходящих из 1 свежих",
+  "EFE: 1 подходящих из 12 свежих",
+  "RTVE: 2 подходящих из 38 свежих",
+  "El País: 1 подходящих из 4 свежих",
+  "El Mundo: 1 подходящих из 4 свежих",
+  "20minutos: 1 подходящих из 9 свежих",
+  "Europa Press: 0 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Nueve comunidades en aviso amarillo por lluvias, frío, niebla, oleaje o fuertes vientos - EFE - Agencia de noticias",
-   "izdaniy": 1,
+   "tema": "Nueve comunidades en aviso amarillo por lluvias, frío, niebla, oleaje o fuertes vientos",
+   "izdaniy": 2,
    "izdaniya": [
-    "EFE"
+    "EFE",
+    "El Mundo"
    ],
    "pervoe": "2026-12-16T07:14Z",
-   "poslednee": "2026-12-16T07:14Z",
+   "poslednee": "2026-12-16T07:16Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZYWQ2OGNEa3VZcm9uSlhhRXZzQ1V5b3lpWENwWThiQkV6UWtWYWpFa0xqVnFCQUtzaG4zb2lPTXBkWVEyQU1YZElsd1lKRk1qMEIzTUtlS0xVZE9HTGU2dDBWMW9qbGNXTDV1bFJqNHBNRVVDNnc?oc=5"
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZYWQ2OGNEa3VZcm9uSlhhRXZzQ1V5b3lpWENwWThiQkV6UWtWYWpFa0xqVnFCQUtzaG4zb2lPTXBkWVEyQU1YZElsd1lKRk1qMEIzTUtlS0xVZE9HTGU2dDBWMW9qbGNXTDV1bFJqNHBNRVVDNnc?oc=5",
+    "https://www.elmundo.es/espana/2026/12/16/6b223a44fdddff30428b45b4.html"
    ],
    "zametki": [
     {
@@ -28,6 +30,12 @@
      "zagolovok": "Nueve comunidades en aviso amarillo por lluvias, frío, niebla, oleaje o fuertes vientos - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZYWQ2OGNEa3VZcm9uSlhhRXZzQ1V5b3lpWENwWThiQkV6UWtWYWpFa0xqVnFCQUtzaG4zb2lPTXBkWVEyQU1YZElsd1lKRk1qMEIzTUtlS0xVZE9HTGU2dDBWMW9qbGNXTDV1bFJqNHBNRVVDNnc?oc=5",
      "vremya": "2026-12-16T07:14Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Nueve comunidades en aviso amarillo por lluvias, frío, niebla, oleaje o fuertes vientos",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b223a44fdddff30428b45b4.html",
+     "vremya": "2026-12-16T07:16Z"
     }
    ]
   },
@@ -57,12 +65,19 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-16T06:31Z",
+   "pervoe": "2026-12-16T05:48Z",
    "poslednee": "2026-12-16T06:31Z",
    "ssylki": [
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxObjdFWHZpenZ2elNGTGtwX25ZeHA1SWdxdlp6RmpEdjhyUi0wVlRsMl96eUNYRW05LWFVbllDS2ZVdUh3Y0JRc1Q3UTVZd0szNVZCQ3dBb0R0TE9TbXBLVi04VmpCUWxxMXpqSXdtYjdvNHUyejJfZXY3T2VSQ0pWZ01HRzV5Z3RiYjdVNTQ3RXA3UWtGLXlqeG5XWlJLODhWZFVSRzFhcG0wbjQwbVEzSGN6ZEZRZGlqUHZRZ1hZSQ?oc=5",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2U3R2NKVXZ4RFBFczhtMUthMDU4OXZyZnNCcGE5bE0tLXJXX003U3BrblhVeDNrM05FU1Fmb29iVEJOS1VoY0N5amFKdFBOZ3E2dC1tWkVVS2xFSHVEU2hwbm9vRy1XaVBkcHVfdVFoYjNYMHJqcXJfTkJWT3I2cFVhY2NmSlVOLVZKSlU2cllmcklPQ3dVNDBIbnZIVnhmQUZmWg?oc=5"
    ],
    "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Benimaclet en Benicalap: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObjdFWHZpenZ2elNGTGtwX25ZeHA1SWdxdlp6RmpEdjhyUi0wVlRsMl96eUNYRW05LWFVbllDS2ZVdUh3Y0JRc1Q3UTVZd0szNVZCQ3dBb0R0TE9TbXBLVi04VmpCUWxxMXpqSXdtYjdvNHUyejJfZXY3T2VSQ0pWZ01HRzV5Z3RiYjdVNTQ3RXA3UWtGLXlqeG5XWlJLODhWZFVSRzFhcG0wbjQwbVEzSGN6ZEZRZGlqUHZRZ1hZSQ?oc=5",
+     "vremya": "2026-12-16T05:48Z"
+    },
     {
      "izd": "RTVE",
      "zagolovok": "Distrito L'Eixampla en Poblats Oest: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
