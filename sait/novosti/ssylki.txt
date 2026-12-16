@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+16.12 Суд ЕС временные бюджетники | https://kalmykovgroup.com/novosti/2026-12-16-evrosoyuz-suditsya-s-ispaniey-iz-za-1-mln-vremennyh-byudzhet | полная
 16.12 Приговор по делу Kitchen | https://kalmykovgroup.com/novosti/2026-12-16-byvshemu-ministru-vnutrennih-del-ispanii-dali-12-let | полная
 15.12 ЕЦБ в четверг ждут с повышением ставки до 275 годо | https://kalmykovgroup.com/novosti/2026-12-15-etsb-v-chetverg-zhdut-s-povysheniem-stavki-do-2-75-godovyh-e | коротко
 15.12 Утечка карт Redsys | https://kalmykovgroup.com/novosti/2026-12-15-ataka-na-redsys-zadela-okolo-500-000-bankovskih-kart | полная
@@ -38,4 +39,3 @@
 02.12 Скидка на свет социальный тариф | https://kalmykovgroup.com/novosti/2026-12-02-skidka-na-svet-dlya-uyazvimyh-semey-s-yanvarya-mozhet-upast | коротко
 02.12 Бары и рестораны минус 126 тысяч | https://kalmykovgroup.com/novosti/2026-12-02-bary-i-restorany-za-noyabr-otpustili-126-tysyach-rabotnikov | полная
 01.12 Пенсии правительство в отставке | https://kalmykovgroup.com/novosti/2026-12-01-pravitelstvo-v-otstavke-a-pensii-s-yanvarya-vse-ravno-podnim | полная
-01.12 IVA 10 процентов посуточная аренда | https://kalmykovgroup.com/novosti/2026-12-01-kvartira-posutochno-i-do-30-nochey-s-segodnya-dorozhe-na-10 | полная
