@@ -1,28 +1,30 @@
 {
- "obnovleno": "2026-12-16T08:38Z",
+ "obnovleno": "2026-12-16T08:58Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 3 подходящих из 19 свежих",
   "RTVE: 1 подходящих из 100 свежих",
   "El País: 2 подходящих из 7 свежих",
-  "El Mundo: 1 подходящих из 3 свежих",
+  "El Mundo: 1 подходящих из 6 свежих",
   "20minutos: 3 подходящих из 13 свежих",
-  "Europa Press: 1 подходящих из 5 свежих",
+  "Europa Press: 1 подходящих из 8 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "La compra de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años - EFE - Agencia de noticias",
-   "izdaniy": 2,
+   "tema": "La compraventa de viviendas se desploma un 22,4% en octubre",
+   "izdaniy": 3,
    "izdaniya": [
     "20minutos",
-    "EFE"
+    "EFE",
+    "El País"
    ],
    "pervoe": "2026-12-16T08:05Z",
-   "poslednee": "2026-12-16T08:17Z",
+   "poslednee": "2026-12-16T08:22Z",
    "ssylki": [
     "https://www.20minutos.es/nacional/compraventa-viviendas-se-hunde-un-22-4-octubre-anota-su-mayor-caida-tres-anos_7074041_0.html",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5"
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5",
+    "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html"
    ],
    "zametki": [
     {
@@ -36,6 +38,12 @@
      "zagolovok": "La compra de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5",
      "vremya": "2026-12-16T08:17Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "La compraventa de viviendas se desploma un 22,4% en octubre",
+     "ssylka": "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html",
+     "vremya": "2026-12-16T08:22Z"
     }
    ]
   },
