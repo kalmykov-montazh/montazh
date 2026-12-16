@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-16T20:26Z",
+ "obnovleno": "2026-12-16T20:46Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 16 свежих",
-  "RTVE: 8 подходящих из 90 свежих",
+  "EFE: 0 подходящих из 16 свежих",
+  "RTVE: 5 подходящих из 99 свежих",
   "El País: 1 подходящих из 12 свежих",
-  "El Mundo: 1 подходящих из 8 свежих",
-  "20minutos: 2 подходящих из 21 свежих",
-  "Europa Press: 1 подходящих из 3 свежих",
+  "El Mundo: 0 подходящих из 6 свежих",
+  "20minutos: 1 подходящих из 21 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
@@ -189,30 +189,24 @@
    ]
   },
   {
-   "tema": "Resultados Elecciones Generales 2016 al Congreso en Torrero - RTVE.es - RTVE.es",
+   "tema": "Distrito Chamartín en Chamberí: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-16T14:36Z",
-   "poslednee": "2026-12-16T19:00Z",
+   "pervoe": "2026-12-16T14:58Z",
+   "poslednee": "2026-12-16T19:19Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTW02SjBGT2JoWVI0Z2ZZdXlLS0VOX3RaNFN6VE5aTFh5SW16STZORFJnNEgyQ0NUS0pCTU9qQWwwM2xMUkd6SGtBZlZkeWo3bTlCUjE5cnh2Rnh1NkdPRVlia3lhQlEwbE5OQjc4YjZpOTlWRFBfS25wZmlzczIwZUJya2dwWjNkTmtVWXE0SlFudl9EdnJWZENYdVRucXkwNnVMWkVOcGVPZw?oc=5",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDFSVUpUZzdYMVh4Tk9fN1BZV3RvQkYzSEE0b3hDRjNsd193OUtTaF9Qb0x3aktzdVNFV1ZzUzZCXzA2ZjBTc3N4bVRVX081SXpza3NqZGJpUmhQNGxVdFpnSWNrTjRkWVd4UGU0bDZhWGdhSzBNejhJTXJYMzlhZ29CMVhuMDlZVGdhR0h6bnpDRkxzOHQwTVU1RTRYMFBiZG1HcUFmUFZIMVk?oc=5",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQnAzS1RSeDlRR3ZmaWRIbkxzUHRjeDRraWZSc2FRUGZkNWk5WGZQTGNRUF9PSENBVHF6TWNvT2VnOUJhSmNoazB1aXowbDduR3Y5N1BOaGNGcEZ3OTJNbzFtaTN4WV9ENEpsOUk2V0NwaEtRWVdkclR0V25SS0JERzJXZHhzYVRnS1YxSkxXRFdtdHhjaWdGOHlPQndoWHBQQnBkaw?oc=5",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQVNmT3pJOTJ1OVVnM3h3cU9hUXJraDZpYlNZMlBaTTNoWHUwamxTd2Z0SVhnckktYlItVDdfc2ljazlIRUlGRVN3UnpUdElFOExfR1ljT3c4OTlEdWhnbnlEZzg5Wi0ycUhzSTJFbTdrdTF5eHl6b0pKX1p6b1FwZlZteGQ2TFJXMjhpbl9WRlNtdGwxS0ZKNXJaS2ZEVlB3RkwzcUFjRFUtWWJkdGNyUlRmdnRhdERub3FsQVVR?oc=5",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQczFheWNtbTd2STNaSW5vLWtqSF83dUR4S3RCRkRRT0JXbDBReXllN2dqdnRRR005YTF0ck96VFFDaXFhSHNQc2FqTmtzeWZVWEdDUXpaMTJ1ZWNUN0M1U3p3aHZPWnBmQW5FZDRZV1ZGY2pRbGp2ZDN5cWlWQVVlb1I2X2JYY3lTa0lZcUVJQ1dxd0VvVS1jQ3dHSEZQci1OdklOSw?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOGVDeGN1Sm1scXpBTHpnYm1Ib003ZWZRSFU4OG1nZjc0TFhOc1NoMjBlbXNlZW5tendtSi1QdklDYWl4U21BMlBoMTQ0bWZqdk9JSkkwOWNGdmhBR1h2NE0zT1RuYnJ5Q3RjUVJXNzA1SER3ekpkQzVkU2lNR3J3RG9FaGtFak5QOFBrc2JBaWlLS0YwSTBTM1RPWQ?oc=5",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ0dUZUt5SERGRnJDRG02cVJ4MUdHd0cwNDRtOGhDWDV0VGE2Vkx2c0lvRlRIOW1XeW9wdDNTN2cyYkNfcGpyQlFFMFEyRDdLQ3dpWXVoOXY5bDlDTFpQTjVJdTVsNVZMeE9wRm9LZkNIQkZOeVl1ZDh4WEZucy1pdlMwMG1Zd1ZlNUw5SEd5dDVCS0hMbXlpM3JtT0t0a2YycmNTNWk4UWxVMTNqaTJRbktPUVNBa21uMkxScEZB?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNODZxQ3FVeTl5aGNVUU81cVI1Mm51dnlEM0FsaWtSR1F6YW92VFA3LXN1aWl1MHhaXzRCVmw0clRNUGljcnBlOGk5WEhVbDRac3ZiVmhMNmNtc2FaeVI3ZFQ2WDZ0MHV4ZUlQdE52V21oTHRUb0pSenZqN2NubUU3V25rU1VKV29uTjhtQzVicEE?oc=5"
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNODZxQ3FVeTl5aGNVUU81cVI1Mm51dnlEM0FsaWtSR1F6YW92VFA3LXN1aWl1MHhaXzRCVmw0clRNUGljcnBlOGk5WEhVbDRac3ZiVmhMNmNtc2FaeVI3ZFQ2WDZ0MHV4ZUlQdE52V21oTHRUb0pSenZqN2NubUU3V25rU1VKV29uTjhtQzVicEE?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRUMzRGdURDY4TFEwcXlScnZnSkZuSmNXWXNGLTBROUs4RFZSRW1xeXJWeDdOeEF6VkxDcTl5NTFha0IzMm14TmJvbzA4LVRVbncxZTlEYkVCdTJoaFdaU1YzNkxiSDlyTDdvcTFtVXQ5eGxxX2h1Z0plaWFoVVlVN3RYWGZNMURRQWR0dW9mSVEyRVIxVElFZ1JEZHdvYkJSUE1rZDNjaEtOckhv?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Universidad en Barr. Zona Oeste: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTW02SjBGT2JoWVI0Z2ZZdXlLS0VOX3RaNFN6VE5aTFh5SW16STZORFJnNEgyQ0NUS0pCTU9qQWwwM2xMUkd6SGtBZlZkeWo3bTlCUjE5cnh2Rnh1NkdPRVlia3lhQlEwbE5OQjc4YjZpOTlWRFBfS25wZmlzczIwZUJya2dwWjNkTmtVWXE0SlFudl9EdnJWZENYdVRucXkwNnVMWkVOcGVPZw?oc=5",
-     "vremya": "2026-12-16T14:36Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Distrito Villaverde en Retiro: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
@@ -272,6 +266,12 @@
      "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Torrero - RTVE.es - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUl84RDd3RktfaXpURWYyRTNfMU9CR3pldEs5SDREbldTQ3cySkxrUTlqNzEyZFFFOE4zMEI2Tk5XNVgxa2M0d1RvUkY4bTdRUHdzcWxjUTZTLXBHbGl5MDVYQnBYY2ZNODFaa2gyN29tMjA5UWpsNDhNRDR4M2hsMzJBSlNWbW5jbUE?oc=5",
      "vremya": "2026-12-16T19:00Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Chamartín en Chamberí: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUXFuV1FsYUtBZE1WWnVNb0I0VUVyVHJmcXgxa0dBaU0ydE5iSHd3c3hlNFZ3MVUzcWotWTJ0b0ZwTXFoTU1qbzhHdWhDeER6QWg0NmhSX3YtOVo0NU90MlJSTGJJUlRtRnNxdDdFY05ZeGJKMWZFaFZFdUJUVDRJMTZBREh6UmdMQmVEUnJlem1Bdkh3RkpwY213YmFQWFZTSFU2aWZRRkFjR21l?oc=5",
+     "vremya": "2026-12-16T19:19Z"
     }
    ]
   },
@@ -714,26 +714,6 @@
      "zagolovok": "Trump exige a Zelenski convocar elecciones y sale en defensa de Putin",
      "ssylka": "https://www.20minutos.es/internacional/trump-exige-zelenski-convocar-elecciones-ucrania-defiende-su-relacion-con-putin-hacen-falta-dos-para-bailar-un-tango_7074333_0.html",
      "vremya": "2026-12-16T14:51Z"
-    }
-   ]
-  },
-  {
-   "tema": "Save the Children alerta sobre la exposición de los menores a discursos misóginos por internet - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T14:27Z",
-   "poslednee": "2026-12-16T14:27Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOenBzeUFsT2dPNy1zaVZBM1RDeDlUazd6QkdqcHVsb2RnbEF2czNiWXpsM2l1YnlJeGo4OFVGQlNvU1lVc2QzaVJtRmhoeVNqZnFuRG1GTkJERlk4YVNVbktiVm5nSllfVW0tblpGZ19uR3hRRThjTkNYdm9WWl9kVUJPM3oxWVhyTE85djJNNU05MXpTRWt6eHowLWYtSThTa1BxRXZHRGF6b3U2SC0tYkRSc3lCNW5CMy1lLUdzTXpCZGs?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Save the Children alerta sobre la exposición de los menores a discursos misóginos por internet - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOenBzeUFsT2dPNy1zaVZBM1RDeDlUazd6QkdqcHVsb2RnbEF2czNiWXpsM2l1YnlJeGo4OFVGQlNvU1lVc2QzaVJtRmhoeVNqZnFuRG1GTkJERlk4YVNVbktiVm5nSllfVW0tblpGZ19uR3hRRThjTkNYdm9WWl9kVUJPM3oxWVhyTE85djJNNU05MXpTRWt6eHowLWYtSThTa1BxRXZHRGF6b3U2SC0tYkRSc3lCNW5CMy1lLUdzTXpCZGs?oc=5",
-     "vremya": "2026-12-16T14:27Z"
     }
    ]
   }
