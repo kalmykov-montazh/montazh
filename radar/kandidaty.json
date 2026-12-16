@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-16T16:23Z",
+ "obnovleno": "2026-12-16T16:43Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 24 свежих",
-  "RTVE: 5 подходящих из 99 свежих",
+  "EFE: 3 подходящих из 21 свежих",
+  "RTVE: 3 подходящих из 99 свежих",
   "El País: 3 подходящих из 17 свежих",
-  "El Mundo: 0 подходящих из 12 свежих",
-  "20minutos: 1 подходящих из 15 свежих",
+  "El Mundo: 0 подходящих из 11 свежих",
+  "20minutos: 2 подходящих из 15 свежих",
   "Europa Press: 2 подходящих из 3 свежих",
-  "Expansión: 0 подходящих из 3 свежих"
+  "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
   {
@@ -79,21 +79,23 @@
    ]
   },
   {
-   "tema": "Montserrat Lluis representará a Vox en la reunión entre el Gobierno y el PP de este jueves - EFE - Agencia de noticias",
-   "izdaniy": 4,
+   "tema": "Quién es Montserrat Lluis, la elegida por Vox para participar en el traspaso de poderes con el Gobierno",
+   "izdaniy": 5,
    "izdaniya": [
+    "20minutos",
     "EFE",
     "El Mundo",
     "Europa Press",
     "RTVE"
    ],
    "pervoe": "2026-12-16T12:58Z",
-   "poslednee": "2026-12-16T16:02Z",
+   "poslednee": "2026-12-16T16:23Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
     "https://www.elmundo.es/espana/2026/12/16/6b228694e85ece57738b45b7.html",
     "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX01ybWsxWDd5R3VqZ1pDbkdNTC10UWRoME9iaVA0VzhNSW92dXpOTEpoczNyTVlIenJCTm4wckVwdnZjOW1QdHJnWnMzNG1BYjFiUUNBRXdDSXBWOGdHRFlVVGVJZklGSk1aVkU0V29yejhKdmlIQWFIOXZ4R1Y3dEZfWW1iSTlPOTRvdw?oc=5"
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX01ybWsxWDd5R3VqZ1pDbkdNTC10UWRoME9iaVA0VzhNSW92dXpOTEpoczNyTVlIenJCTm4wckVwdnZjOW1QdHJnWnMzNG1BYjFiUUNBRXdDSXBWOGdHRFlVVGVJZklGSk1aVkU0V29yejhKdmlIQWFIOXZ4R1Y3dEZfWW1iSTlPOTRvdw?oc=5",
+    "https://www.20minutos.es/nacional/quien-es-montserrat-lluis-vox-traspaso-poderes-gobierno_7050502_0.html"
    ],
    "zametki": [
     {
@@ -119,6 +121,12 @@
      "zagolovok": "Montserrat Lluis representará a Vox en la reunión entre el Gobierno y el PP de este jueves - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX01ybWsxWDd5R3VqZ1pDbkdNTC10UWRoME9iaVA0VzhNSW92dXpOTEpoczNyTVlIenJCTm4wckVwdnZjOW1QdHJnWnMzNG1BYjFiUUNBRXdDSXBWOGdHRFlVVGVJZklGSk1aVkU0V29yejhKdmlIQWFIOXZ4R1Y3dEZfWW1iSTlPOTRvdw?oc=5",
      "vremya": "2026-12-16T16:02Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Quién es Montserrat Lluis, la elegida por Vox para participar en el traspaso de poderes con el Gobierno",
+     "ssylka": "https://www.20minutos.es/nacional/quien-es-montserrat-lluis-vox-traspaso-poderes-gobierno_7050502_0.html",
+     "vremya": "2026-12-16T16:23Z"
     }
    ]
   },
@@ -229,34 +237,6 @@
    ]
   },
   {
-   "tema": "La compra de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T10:31Z",
-   "poslednee": "2026-12-16T13:10Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGo0cHl3QW0yaFktYVU3aEZlNW9FSUx5TmxkTmxBT2xaLWR2OS1Cb2hyQ21hd3VncXV5ZzZ3Tjd5bGFFNi1fekNVTVZmeU9yYUdsWHhEY2plX0VmaFgwanVpQTdRbXNQTkZGU2kybEVYOXlwMXpBSHAyeEVRYkRXMGJlc2JKTF9XUG1xYllVN0tubnpIUm44?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "La compraventa de viviendas se desploma un 22,4% en octubre, la mayor caída en tres años - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGo0cHl3QW0yaFktYVU3aEZlNW9FSUx5TmxkTmxBT2xaLWR2OS1Cb2hyQ21hd3VncXV5ZzZ3Tjd5bGFFNi1fekNVTVZmeU9yYUdsWHhEY2plX0VmaFgwanVpQTdRbXNQTkZGU2kybEVYOXlwMXpBSHAyeEVRYkRXMGJlc2JKTF9XUG1xYllVN0tubnpIUm44?oc=5",
-     "vremya": "2026-12-16T10:31Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La compra de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5",
-     "vremya": "2026-12-16T13:10Z"
-    }
-   ]
-  },
-  {
    "tema": "La magistrada del audio de la DANA rechaza imputar a la exconsellera Pradas porque la instrucción ha finalizado",
    "izdaniy": 2,
    "izdaniya": [
@@ -285,6 +265,46 @@
    ]
   },
   {
+   "tema": "Prepara tu navidad con ayuda de Galaxy AI - EFE Comunica",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-16T16:25Z",
+   "poslednee": "2026-12-16T16:25Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qbDZvRUR3TlY0c0t6Wk5iYzc4eVJubmRnSnlTZ2NONDdHWkdWYkYtOVJPN3NfQTRSb1p1dEdseFB0am1JSTNMXzEwMDJpVGF5UVh6ekstal8xVFgzbzVaM2xqdHJnTFcxY1NRV3Uyb3NrcS1talJDakdB?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Prepara tu navidad con ayuda de Galaxy AI - EFE Comunica",
+     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qbDZvRUR3TlY0c0t6Wk5iYzc4eVJubmRnSnlTZ2NONDdHWkdWYkYtOVJPN3NfQTRSb1p1dEdseFB0am1JSTNMXzEwMDJpVGF5UVh6ekstal8xVFgzbzVaM2xqdHJnTFcxY1NRV3Uyb3NrcS1talJDakdB?oc=5",
+     "vremya": "2026-12-16T16:25Z"
+    }
+   ]
+  },
+  {
+   "tema": "La OMS alerta de más ataques contra sanitarios en zonas del Congo con ébola en la rueda de prensa de fin de año - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T16:16Z",
+   "poslednee": "2026-12-16T16:16Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2YwWnk3VUdmRkNYUHlZT09jclhJYk5MZzltZ0dnSUN1ZkJ1QUltT2MyU2VtZWpNbEk5d2EyWFFieUc2ejdwejdRX2N2VC1EMVhXQTBSU3hyWUlMS1RqWnlRYkxtUXlLblJmSk9uSlo0N09SbTlLdzlVUDhGTWZXUHBTeEJBOFRzMlE0YmhISlBYOEM0WmlZRHNlTlhpU1dGRXVqQTBNQUJzSDd2bHBuZFdTUm1zS1haZHBCRGVB?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "La OMS alerta de más ataques contra sanitarios en zonas del Congo con ébola en la rueda de prensa de fin de año - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2YwWnk3VUdmRkNYUHlZT09jclhJYk5MZzltZ0dnSUN1ZkJ1QUltT2MyU2VtZWpNbEk5d2EyWFFieUc2ejdwejdRX2N2VC1EMVhXQTBSU3hyWUlMS1RqWnlRYkxtUXlLblJmSk9uSlo0N09SbTlLdzlVUDhGTWZXUHBTeEJBOFRzMlE0YmhISlBYOEM0WmlZRHNlTlhpU1dGRXVqQTBNQUJzSDd2bHBuZFdTUm1zS1haZHBCRGVB?oc=5",
+     "vremya": "2026-12-16T16:16Z"
+    }
+   ]
+  },
+  {
    "tema": "Un estudio alerta sobre seis extremismos violentos de nueva generación que se ciernen sobre los jóvenes en España",
    "izdaniy": 1,
    "izdaniya": [
@@ -301,6 +321,26 @@
      "zagolovok": "Un estudio alerta sobre seis extremismos violentos de nueva generación que se ciernen sobre los jóvenes en España",
      "ssylka": "https://elpais.com/espana/2026-12-16/un-estudio-alerta-sobre-seis-extremismos-violentos-de-nueva-generacion-que-se-ciernen-sobre-los-jovenes-en-espana.html",
      "vremya": "2026-12-16T16:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "Postales navideñas para combatir la soledad en las residencias: \"Solo con el gesto los mayores se ponen contentos\" - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-16T15:52Z",
+   "poslednee": "2026-12-16T15:52Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUGQtbDNyc0Rpc2tpMUdhWkJvNWxCYlI4UEZETWdCb2ZGQlhvYUpjaUpQcmxSQlNCY3pGRkUzNHNGNVpoczRGcS02S2wwUHJOa2NBYklkMUpMOXBXYTFwaExFaXRoWGMxNG42MU5KR1JUN3RKZEg0eC12OEFxbnBFcWNZYVZzemh0czN6X0xDV1dVd1ItWHlUT1JVSWlvdlU3LTlwMU80RDdpZ0c1VHczMGtRSDlTQVBXTm5RQXhpYlNPQQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Postales navideñas para combatir la soledad en las residencias: \"Solo con el gesto los mayores se ponen contentos\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUGQtbDNyc0Rpc2tpMUdhWkJvNWxCYlI4UEZETWdCb2ZGQlhvYUpjaUpQcmxSQlNCY3pGRkUzNHNGNVpoczRGcS02S2wwUHJOa2NBYklkMUpMOXBXYTFwaExFaXRoWGMxNG42MU5KR1JUN3RKZEg0eC12OEFxbnBFcWNZYVZzemh0czN6X0xDV1dVd1ItWHlUT1JVSWlvdlU3LTlwMU80RDdpZ0c1VHczMGtRSDlTQVBXTm5RQXhpYlNPQQ?oc=5",
+     "vremya": "2026-12-16T15:52Z"
     }
    ]
   },
@@ -532,6 +572,33 @@
    ]
   },
   {
+   "tema": "La compra de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-16T11:52Z",
+   "poslednee": "2026-12-16T13:10Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQktVenNLcmJOVXlhSS1JTE54SkRKQ0oxNEE2d2Z2UjhuWjhKaWFzdnVlV2dfR1JtbjlZV1lxY01QNnJaRWhLU2JXWUc5dnRidVZTRU1qUWs5d1RJVjNCZ2FDVnhXNE9yeVZFc2hPaktOT253cy13MjhTWDRrbUpMN0ZGb3FTd1FSUGxuaVVUSnJGb1NKQ2hDX25LRHpLbU9F?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La compraventa de vivienda se desplomó un 19,2 por ciento en octubre en Castilla y León - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQktVenNLcmJOVXlhSS1JTE54SkRKQ0oxNEE2d2Z2UjhuWjhKaWFzdnVlV2dfR1JtbjlZV1lxY01QNnJaRWhLU2JXWUc5dnRidVZTRU1qUWs5d1RJVjNCZ2FDVnhXNE9yeVZFc2hPaktOT253cy13MjhTWDRrbUpMN0ZGb3FTd1FSUGxuaVVUSnJGb1NKQ2hDX25LRHpLbU9F?oc=5",
+     "vremya": "2026-12-16T11:52Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La compra de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmpDaTFSeGhRRGNHY3p5aFoyTnhHNkJSRFVKTGd1SDg0QXhZXzRnNUJqREUtXzdWcl9KYmRJOG9acmxEQmd3VjBBZ1RjcDFVaVhIbTlBdk5GeURRRjljUjE0Qi1aS0pqRENPOXZtMC15ZDhwLV9OdzF6a2g1amowc1NpelhfeG10TGR4QW0tckY5SU5MSEJoNDdDc3Y?oc=5",
+     "vremya": "2026-12-16T13:10Z"
+    }
+   ]
+  },
+  {
    "tema": "Los médicos alertan de que ocho de cada diez españoles desconoce que la gripe \"multiplica el riesgo\" de desencadenar un infarto o un ictus",
    "izdaniy": 1,
    "izdaniya": [
@@ -669,26 +736,6 @@
      "zagolovok": "Rusos y ucranianos canjean otros 502 prisioneros de guerra por bando - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVd4WDdJSUdOVWdsVGlLaVZIY2d5WjhkaFRNbzBrVTM1Z1lzdWV4ZlFCUzluRG9MUUVYU0RjY0F1YWtoRDZXTFRzYXluT25mM0hrc19TVWQzak5TTWZVRF9yN29lMTMyak1YNEpfdlRhdmRFWVZJcF9WRTJnTEdhUVdramZOY1R3MGJhUS1R?oc=5",
      "vremya": "2026-12-16T12:21Z"
-    }
-   ]
-  },
-  {
-   "tema": "La compraventa de vivienda se desplomó un 19,2 por ciento en octubre en Castilla y León - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-16T11:52Z",
-   "poslednee": "2026-12-16T11:52Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQktVenNLcmJOVXlhSS1JTE54SkRKQ0oxNEE2d2Z2UjhuWjhKaWFzdnVlV2dfR1JtbjlZV1lxY01QNnJaRWhLU2JXWUc5dnRidVZTRU1qUWs5d1RJVjNCZ2FDVnhXNE9yeVZFc2hPaktOT253cy13MjhTWDRrbUpMN0ZGb3FTd1FSUGxuaVVUSnJGb1NKQ2hDX25LRHpLbU9F?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La compraventa de vivienda se desplomó un 19,2 por ciento en octubre en Castilla y León - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQktVenNLcmJOVXlhSS1JTE54SkRKQ0oxNEE2d2Z2UjhuWjhKaWFzdnVlV2dfR1JtbjlZV1lxY01QNnJaRWhLU2JXWUc5dnRidVZTRU1qUWs5d1RJVjNCZ2FDVnhXNE9yeVZFc2hPaktOT253cy13MjhTWDRrbUpMN0ZGb3FTd1FSUGxuaVVUSnJGb1NKQ2hDX25LRHpLbU9F?oc=5",
-     "vremya": "2026-12-16T11:52Z"
     }
    ]
   },
@@ -863,53 +910,6 @@
      "zagolovok": "El director de Turismo de Canarias dimitió en desacuerdo con que se permita que miles de viviendas vacacionales sigan sin control - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWGpFd205MjBNZzhEMlhVWi0yLVZPUFZfTmg5Q0wxYUlJek9iVUZLdWhZaXdxcl84OUpERktBb2pjZjlzU2Y5SWlkWGVrMWtTS0lqYXlYcTFpcUQ5bFU5NlBBemJRN0I4dDdwY2RHaFBDUjV2alhUX19xSWRDMkEyRmpaWDlVR3pjdFZVWUdESWl2dE5Vakg5cg?oc=5",
      "vremya": "2026-12-16T10:50Z"
-    }
-   ]
-  },
-  {
-   "tema": "¿Qué tiempo va a hacer en Navidad? Los meteorólogos de la Aemet ya tienen el primer avance",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-16T10:43Z",
-   "poslednee": "2026-12-16T10:43Z",
-   "ssylki": [
-    "https://www.20minutos.es/medio-ambiente/prevision-aemet-para-navidad-lluvias-nevadas-ante-nochebuena-que-registrara-hasta-20oc-mediterraneo_7074148_0.html",
-    "https://www.20minutos.es/medio-ambiente/prevision-aemet-para-navidad-lluvias-nevadas-ante-nochebuena-que-registrara-hasta-20oc-mediterraneo_7074148_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "¿Qué tiempo va a hacer en Nochebuena y Navidad? Los meteorólogos de la Aemet ya tienen el primer avance",
-     "ssylka": "https://www.20minutos.es/medio-ambiente/prevision-aemet-para-navidad-lluvias-nevadas-ante-nochebuena-que-registrara-hasta-20oc-mediterraneo_7074148_0.html",
-     "vremya": "2026-12-16T10:43Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "¿Qué tiempo va a hacer en Navidad? Los meteorólogos de la Aemet ya tienen el primer avance",
-     "ssylka": "https://www.20minutos.es/medio-ambiente/prevision-aemet-para-navidad-lluvias-nevadas-ante-nochebuena-que-registrara-hasta-20oc-mediterraneo_7074148_0.html",
-     "vremya": "2026-12-16T10:43Z"
-    }
-   ]
-  },
-  {
-   "tema": "Fiscalía abre diligencias tras la denuncia del PSOE por las obras en la vivienda donde reside Feijóo",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-16T10:27Z",
-   "poslednee": "2026-12-16T10:27Z",
-   "ssylki": [
-    "https://www.europapress.es/madrid/noticia-fiscalia-abre-diligencias-denuncia-psoe-obras-vivienda-donde-reside-feijoo-20261216112753.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Fiscalía abre diligencias tras la denuncia del PSOE por las obras en la vivienda donde reside Feijóo",
-     "ssylka": "https://www.europapress.es/madrid/noticia-fiscalia-abre-diligencias-denuncia-psoe-obras-vivienda-donde-reside-feijoo-20261216112753.html",
-     "vremya": "2026-12-16T10:27Z"
     }
    ]
   }
