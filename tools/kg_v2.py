@@ -30,8 +30,8 @@ WA_SVG = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5A9.4 9.4 
 NAV = {
     'ru': [('/#h-ng', 'Гайды', '/gaidy/'), ('/shkoly/', 'Языковые школы', '/shkoly/'), ('/specialisty/', 'Специалисты', ('/specialisty/', '/yuristy/', '/ipoteka/', '/strahovka/', '/rastamozhka/')),
            ('/poezdki/', 'Поездки', '/poezdki/'), ('/novosti/', 'Новости', '/novosti/'), ('/polezno/', 'Полезное', '/polezno/')],
-    'uk': [('/ua#h-ng', 'Гайди', '/gaidy/'), ('/shkoly/', 'Мовні школи', '/shkoly/'), ('/specialisty/', 'Фахівці', ('/specialisty/', '/yuristy/', '/ipoteka/', '/strahovka/', '/rastamozhka/')),
-           ('/poezdki/', 'Поїздки', '/poezdki/'), ('/novosti/', 'Новини', '/novosti/'), ('/polezno/', 'Корисне', '/polezno/')],
+    'uk': [('/ua#h-ng', 'Гайди', '/gaidy/'), ('/shkoly/ua', 'Мовні школи', '/shkoly/'), ('/specialisty/ua', 'Фахівці', ('/specialisty/', '/yuristy/', '/ipoteka/', '/strahovka/', '/rastamozhka/')),
+           ('/poezdki/ua', 'Поїздки', '/poezdki/'), ('/novosti/', 'Новини', '/novosti/'), ('/polezno/', 'Корисне', '/polezno/')],
     'en': [('/en/schools/', 'Language schools', '/en/schools/'), ('/en/lawyers/', 'Lawyers', '/en/lawyers/'), ('/en/mortgage/', 'Mortgage', '/en/mortgage/'),
            ('/en/insurance/', 'Insurance', '/en/insurance/'), ('/en/guides/', 'Guides', '/en/guides/')],
     'es': [('/es/escuelas/', 'Escuelas de español', '/es/escuelas/'), ('/es/abogados/', 'Abogados', '/es/abogados/'), ('/es/hipoteca/', 'Hipoteca', '/es/hipoteca/'),
@@ -65,7 +65,9 @@ def header(rel, s, lang):
             ls = re.sub(r'<a ([^>]*)>(RU|UA|EN|ES)</a>', lambda m: '<a %s lang="%s">%s</a>' % (m.group(1), {'RU': 'ru', 'UA': 'uk', 'EN': 'en', 'ES': 'es'}[m.group(2)], m.group(2)), ls)
         ls = ls.replace('class=on', 'class="on"')
     else:
-        ls = ''.join('<a%s href="%s" lang="%s">%s</a>' % (' class="on"' if l == lang else '', h, l, t) for l, t, h in LANGS)
+        # 16.12.2026: если у страницы есть переводы (hreflang) — переключатель ведёт на ту же страницу на другом языке
+        alt = {a: re.sub(r'^https://kalmykovgroup\.com', '', b) for a, b in re.findall(r'<link rel="alternate" hreflang="([a-z]+)" href="([^"]+)"', s)}
+        ls = ''.join('<a%s href="%s" lang="%s">%s</a>' % (' class="on"' if l == lang else '', alt.get(l, h), l, t) for l, t, h in LANGS)
     wa = {'ru': 'WhatsApp', 'uk': 'WhatsApp', 'en': 'WhatsApp', 'es': 'WhatsApp'}[lang]
     return ('<header class="kg-top"><a class="kg-logo" href="%s"><img src="/favicon.svg" alt="" width="30" height="30"><span>Kalmykov <i>Group</i></span></a>'
             '<nav class="kg-nav" aria-label="Menu">%s</nav><nav class="langsw" aria-label="Language">%s</nav>'
@@ -388,6 +390,24 @@ def run_all():
     try:  # 11.12.2026: связь языковых версий (hreflang) — одинаковый полный набор на всех версиях страницы
         import hreflang_fix; hreflang_fix.main()
     except Exception as e: print('hreflang_fix:', e)
+    print('kg_v2: переключатель языков по переводам обновлён на страницах', langsw_all())
+    return n
+
+
+def langsw_all():
+    """16.12.2026: у страниц с переводами (hreflang) кнопки RU/UA/EN/ES шапки ведут на ту же страницу на другом языке."""
+    n = 0
+    for rel in all_pages():
+        p = os.path.join(SAIT, rel)
+        s = open(p, encoding='utf-8').read()
+        m = re.search(r'(<header class="kg-top">.*?<nav class="langsw"[^>]*>)(.*?)(</nav>)', s, re.S)
+        if not m or 'hreflang="' not in s[:s.find('</head>')]: continue
+        alt = {a: re.sub(r'^https://kalmykovgroup\.com', '', b) for a, b in re.findall(r'<link rel="alternate" hreflang="([a-z]+)" href="([^"]+)"', s[:s.find('</head>')])}
+        if len(alt) < 2: continue
+        new = re.sub(r'(<a(?: class="on")? href=")([^"]*)(" lang="(\w+)">)', lambda mm: mm.group(1) + alt.get(mm.group(4), mm.group(2)) + mm.group(3), m.group(2))
+        if new != m.group(2):
+            s = s[:m.start(2)] + new + s[m.end(2):]
+            open(p, 'w', encoding='utf-8').write(s); n += 1
     return n
 
 

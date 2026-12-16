@@ -527,3 +527,8 @@ html body.kgs .help a.lwgo{display:flex!important;align-items:center;justify-con
 html body.kgs .help a.lwgo:hover{background:#C79E45!important}
 html body.kgs .help a.btn.navy{background:#fff!important;color:#1E2A3A!important;border:1px solid #E0D3BB!important;box-shadow:none!important}
 html body.kgs .help a.btn.navy:hover{border-color:#D6B15C!important;background:#FBF3DF!important}
+/* каталог специалистов */
+html body.kgs .kc-btn{background:#D6B15C!important;color:#1E2A3A!important}
+html body.kgs a.kc:hover .kc-btn{background:#C79E45!important}
+html body.kgs .kat-cta{background:#EFE6D6!important;color:#1E2A3A!important;border:1px solid #E0D0B0}
+html body.kgs .kat-cta *:not(a){color:#1E2A3A!important}

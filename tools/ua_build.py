@@ -49,6 +49,9 @@ def build(check=False):
     if t.exists(): d = {**json.loads(t.read_text(encoding='utf-8')), **d}
     s = (SITE / 'index.html').read_text(encoding='utf-8')
     s, miss = translate(s, d)
+    try:  # 16.12.2026: ссылки на украинские версии страниц партнёров (tools/ua_pages.py)
+        import ua_pages; s = ua_pages.relink(s)
+    except Exception as e: print('ua_pages.relink:', e)
     fix = [
         ('<html lang="ru"', '<html lang="uk"'),
         ('<link rel="canonical" href="https://kalmykovgroup.com/">', '<link rel="canonical" href="https://kalmykovgroup.com/ua">'),

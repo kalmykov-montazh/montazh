@@ -738,6 +738,7 @@ def main():
     try:  # 26.11.2026: кнопка «Наверх» на всех страницах (tools/naverh.py)
         import yuristy_build; yuristy_build.main()
         import ipoteka_build; ipoteka_build.main()   # 03.12.2026: форма ипотеки на UA/EN/ES
+        import ua_pages; ua_pages.build()   # 16.12.2026: украинские версии страниц партнёров и каталогов
         import naverh; print('наверх:', naverh.add_all())
         import kg_pages; print('kg-pages.css:', kg_pages.add_all())
         import help_yurist; print('кнопка юристов в «Нужна помощь»:', help_yurist.run())   # 16.12.2026   # 06.12.2026: внутренние страницы RU/UA на дизайн-системе
