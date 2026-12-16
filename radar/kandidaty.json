@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-16T09:38Z",
+ "obnovleno": "2026-12-16T09:58Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 21 свежих",
-  "RTVE: 2 подходящих из 100 свежих",
-  "El País: 1 подходящих из 6 свежих",
-  "El Mundo: 0 подходящих из 9 свежих",
-  "20minutos: 3 подходящих из 31 свежих",
-  "Europa Press: 2 подходящих из 10 свежих",
+  "EFE: 2 подходящих из 20 свежих",
+  "RTVE: 3 подходящих из 100 свежих",
+  "El País: 1 подходящих из 8 свежих",
+  "El Mundo: 0 подходящих из 10 свежих",
+  "20minutos: 2 подходящих из 29 свежих",
+  "Europa Press: 1 подходящих из 8 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
@@ -86,6 +86,26 @@
      "zagolovok": "La Aemet avisa de la llegada de lluvias, frío, niebla, oleaje y fuertes vientos a España con nueve comunidades en alerta",
      "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b223a44fdddff30428b45b4.html",
      "vremya": "2026-12-16T07:16Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los estudios lo confirman: un poco más de ejercicio y una buena alimentación pueden ayudar a vivir más años - EFE Comunica",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-16T09:42Z",
+   "poslednee": "2026-12-16T09:42Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMms4QWVNZjlzZUtVNzR3Yk1iMUZfajc2YzdkN1ViU1RiZkpOR3RDcU9TOVNGOG9mVkhJcHVXRHd6U3ZTYjEzRW1WZVpqT2x6bU1wc2NFY3Mtbll5aTlrWC1zelVkak9oWTVZSGZyVXpMRVQxZkZMa1N5Mzl0UlJBVllYZ3cycXlvanN5WUdtR1dpN29JNHBZb1luNzBLazZfYTd1dzZYa29TSmswbkpUcUsyTFgyWXVobGhuaHJSaEE4dGpqYXZZRVNtTHhYeUlv?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Los estudios lo confirman: un poco más de ejercicio y una buena alimentación pueden ayudar a vivir más años - EFE Comunica",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMms4QWVNZjlzZUtVNzR3Yk1iMUZfajc2YzdkN1ViU1RiZkpOR3RDcU9TOVNGOG9mVkhJcHVXRHd6U3ZTYjEzRW1WZVpqT2x6bU1wc2NFY3Mtbll5aTlrWC1zelVkak9oWTVZSGZyVXpMRVQxZkZMa1N5Mzl0UlJBVllYZ3cycXlvanN5WUdtR1dpN29JNHBZb1luNzBLazZfYTd1dzZYa29TSmswbkpUcUsyTFgyWXVobGhuaHJSaEE4dGpqYXZZRVNtTHhYeUlv?oc=5",
+     "vremya": "2026-12-16T09:42Z"
     }
    ]
   },
