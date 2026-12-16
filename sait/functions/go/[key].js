@@ -185,10 +185,26 @@ export async function onRequestGet({ params, env, request, waitUntil }) {
       const src = ({ nov: 'tgnews', ek: 'tgeko' })[raw] || raw;
       return Response.redirect(SERVICES[params.key] + '?src=' + src, 302);
     }
+    // 16.12.2026: Amazon — отдельный код отслеживания на каждую соцсеть (созданы в кабинете 16.12), чтобы в отчёте Amazon было видно, откуда покупка.
+    // Без метки или с незнакомой — основной kalmykovgroup-21.
+    if (SERVICES[params.key].includes('tag=kalmykovgroup-21')) {
+      const s2 = (new URL(request.url).searchParams.get('src') || '').toLowerCase();
+      const t = amazonTag(s2);
+      return Response.redirect(SERVICES[params.key].replace('tag=kalmykovgroup-21', 'tag=' + t), 302);
+    }
     return Response.redirect(SERVICES[params.key], 302);
   }
   const g = GUIDES[params.key];
   if (!g) return Response.redirect('https://kalmykovgroup.com/gaidy/', 302);
   waitUntil(bump(env, request, ['dl:' + params.key]));
   return Response.redirect(`https://kalmykovgroup.com/gaidy/${g.slug}.pdf`, 302);
+}
+
+// 16.12.2026: метка источника → код отслеживания Amazon
+function amazonTag(src) {
+  const m = { fb: 'kalmykovfb', fbg: 'kalmykovfbg', yt: 'kalmykovyt', ig: 'kalmykovig', tt: 'kalmykovtt', th: 'kalmykovth',
+    nov: 'kalmykovtgn', tgnews: 'kalmykovtgn', ek: 'kalmykovtge', tgeko: 'kalmykovtge', bot: 'kalmykovbot', wa: 'kalmykovbot' };
+  if (m[src]) return m[src] + '-21';
+  if (/^(home|katalog|sait|site|web|statya|polezno|blog|pokupki|compras|shopping|novosti|news)/.test(src)) return 'kalmykovweb-21';
+  return 'kalmykovgroup-21';
 }
