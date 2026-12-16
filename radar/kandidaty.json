@@ -1,14 +1,16 @@
 {
- "obnovleno": "2026-12-16T12:00Z",
+ "obnovleno": "2026-12-16T12:20Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 28 свежих",
-  "RTVE: 1 подходящих из 79 свежих",
-  "El País: 1 подходящих из 19 свежих",
-  "El Mundo: 3 подходящих из 8 свежих",
-  "20minutos: 5 подходящих из 30 свежих",
-  "Europa Press: 0 подходящих из 5 свежих",
-  "Expansión: 1 подходящих из 3 свежих"
+  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "EFE: 0 подходящих из 0 свежих",
+  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "RTVE: 0 подходящих из 0 свежих",
+  "El País: 2 подходящих из 20 свежих",
+  "El Mundo: 3 подходящих из 12 свежих",
+  "20minutos: 7 подходящих из 37 свежих",
+  "Europa Press: 2 подходящих из 7 свежих",
+  "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
   {
@@ -73,6 +75,34 @@
      "zagolovok": "La compraventa de vivienda se desplomó un 19,2 por ciento en octubre en Castilla y León - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQktVenNLcmJOVXlhSS1JTE54SkRKQ0oxNEE2d2Z2UjhuWjhKaWFzdnVlV2dfR1JtbjlZV1lxY01QNnJaRWhLU2JXWUc5dnRidVZTRU1qUWs5d1RJVjNCZ2FDVnhXNE9yeVZFc2hPaktOT253cy13MjhTWDRrbUpMN0ZGb3FTd1FSUGxuaVVUSnJGb1NKQ2hDX25LRHpLbU9F?oc=5",
      "vremya": "2026-12-16T11:52Z"
+    }
+   ]
+  },
+  {
+   "tema": "La UE acuerda prorrogar hasta el 31 de enero las sanciones a Delcy Rodríguez a la espera del nuevo Gobierno en España",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-16T11:49Z",
+   "poslednee": "2026-12-16T12:03Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/16/6b22779321efa0942e8b4583.html",
+    "https://www.europapress.es/nacional/noticia-ue-acuerda-prorrogar-31-enero-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana-20261216130344.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Bruselas prorroga las sanciones a Delcy Rodríguez hasta el 31 de enero y el Gobierno de Feijóo tendrá margen para pronunciarse",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b22779321efa0942e8b4583.html",
+     "vremya": "2026-12-16T11:49Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "La UE acuerda prorrogar hasta el 31 de enero las sanciones a Delcy Rodríguez a la espera del nuevo Gobierno en España",
+     "ssylka": "https://www.europapress.es/nacional/noticia-ue-acuerda-prorrogar-31-enero-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana-20261216130344.html",
+     "vremya": "2026-12-16T12:03Z"
     }
    ]
   },
@@ -175,22 +205,22 @@
    ]
   },
   {
-   "tema": "Bruselas prorroga las sanciones a Delcy Rodríguez hasta el 31 de enero y el Gobierno de Feijóo tendrá margen para pronunciarse",
+   "tema": "Los transportistas aplazan la huelga prevista para Navidad y llaman a un paro indefinido desde el 15 de enero",
    "izdaniy": 1,
    "izdaniya": [
-    "El Mundo"
+    "El País"
    ],
-   "pervoe": "2026-12-16T11:49Z",
-   "poslednee": "2026-12-16T11:49Z",
+   "pervoe": "2026-12-16T12:03Z",
+   "poslednee": "2026-12-16T12:03Z",
    "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/16/6b22779321efa0942e8b4583.html"
+    "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html"
    ],
    "zametki": [
     {
-     "izd": "El Mundo",
-     "zagolovok": "Bruselas prorroga las sanciones a Delcy Rodríguez hasta el 31 de enero y el Gobierno de Feijóo tendrá margen para pronunciarse",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b22779321efa0942e8b4583.html",
-     "vremya": "2026-12-16T11:49Z"
+     "izd": "El País",
+     "zagolovok": "Los transportistas aplazan la huelga prevista para Navidad y llaman a un paro indefinido desde el 15 de enero",
+     "ssylka": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
+     "vremya": "2026-12-16T12:03Z"
     }
    ]
   },
@@ -262,7 +292,27 @@
    ]
   },
   {
-   "tema": "¿Cuánto se va a llevar Hacienda de los premios de la Lotería de Navidad?",
+   "tema": "Planas mantiene su candidatura a la dirección general de la FAO a pesar del cambio de Gobierno",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-16T11:09Z",
+   "poslednee": "2026-12-16T11:09Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/planas-mantiene-candidatura-direccion-general-fao-cambio-gobierno_7074162_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Planas mantiene su candidatura a la dirección general de la FAO a pesar del cambio de Gobierno",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/planas-mantiene-candidatura-direccion-general-fao-cambio-gobierno_7074162_0.html",
+     "vremya": "2026-12-16T11:09Z"
+    }
+   ]
+  },
+  {
+   "tema": "Gestha calcula que 186 millones de la Lotería de Navidad irán para Hacienda",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -270,12 +320,19 @@
    "pervoe": "2026-12-16T11:08Z",
    "poslednee": "2026-12-16T11:08Z",
    "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/gestha-calcula-que-186-millones-loteria-navidad-iran-parar-hacienda_7074175_0.html",
     "https://www.20minutos.es/lainformacion/economia-y-finanzas/gestha-calcula-que-186-millones-loteria-navidad-iran-parar-hacienda_7074175_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "¿Cuánto se va a llevar Hacienda de los premios de la Lotería de Navidad?",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gestha-calcula-que-186-millones-loteria-navidad-iran-parar-hacienda_7074175_0.html",
+     "vremya": "2026-12-16T11:08Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Gestha calcula que 186 millones de la Lotería de Navidad irán para Hacienda",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gestha-calcula-que-186-millones-loteria-navidad-iran-parar-hacienda_7074175_0.html",
      "vremya": "2026-12-16T11:08Z"
     }
@@ -539,26 +596,6 @@
      "zagolovok": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
      "ssylka": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
      "vremya": "2026-12-16T06:50Z"
-    }
-   ]
-  },
-  {
-   "tema": "Hay que hacer cuentas: subir el alquiler a partir de diciembre será más rentable para Hacienda que para el propietario - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T06:15Z",
-   "poslednee": "2026-12-16T06:15Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYllwQmcyT2JpZGxsSnJMR19kRGpGSU9nU3lHdnFCWFpGSnpGUHlpSEx2MHo5dFE1OXJEZ0JFQml3LVJBUXB2YkRKNlhJbThaQlRocXdJN2ROOUx6VWh1YmtwS01GaUJEdW9JdTdINlRlakZXc2VuTFFjRW9zWmJHVG5Uc2ZwRy1aemE0UklNMkh5RUwzR0RDVmRnc0NIMFdsY3pNWndsMjVHaW4zOW9qYWJBUHo?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Hay que hacer cuentas: subir el alquiler a partir de diciembre será más rentable para Hacienda que para el propietario - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYllwQmcyT2JpZGxsSnJMR19kRGpGSU9nU3lHdnFCWFpGSnpGUHlpSEx2MHo5dFE1OXJEZ0JFQml3LVJBUXB2YkRKNlhJbThaQlRocXdJN2ROOUx6VWh1YmtwS01GaUJEdW9JdTdINlRlakZXc2VuTFFjRW9zWmJHVG5Uc2ZwRy1aemE0UklNMkh5RUwzR0RDVmRnc0NIMFdsY3pNWndsMjVHaW4zOW9qYWJBUHo?oc=5",
-     "vremya": "2026-12-16T06:15Z"
     }
    ]
   }
