@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-16T13:21Z",
+ "obnovleno": "2026-12-16T13:41Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 33 свежих",
-  "RTVE: 2 подходящих из 79 свежих",
-  "El País: 2 подходящих из 20 свежих",
-  "El Mundo: 6 подходящих из 18 свежих",
-  "20minutos: 3 подходящих из 28 свежих",
-  "Europa Press: 4 подходящих из 9 свежих",
-  "Expansión: 1 подходящих из 1 свежих"
+  "EFE: 8 подходящих из 38 свежих",
+  "RTVE: 2 подходящих из 96 свежих",
+  "El País: 2 подходящих из 17 свежих",
+  "El Mundo: 5 подходящих из 15 свежих",
+  "20minutos: 4 подходящих из 37 свежих",
+  "Europa Press: 3 подходящих из 10 свежих",
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
@@ -26,6 +26,7 @@
    "ssylki": [
     "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
     "https://www.20minutos.es/nacional/desconvocada-huelga-camioneros-navidad-pero-15-enero-empezara-un-paro-indefinido-por-jubilacion-anticipada_7074215_0.html",
+    "https://www.20minutos.es/nacional/desconvocada-huelga-camioneros-navidad-pero-15-enero-empezara-un-paro-indefinido-por-jubilacion-anticipada_7074215_0.html",
     "https://www.elmundo.es/economia/2026/12/16/6b2282a0e85ece78578b45c4.html",
     "https://www.europapress.es/economia/transportes-00343/noticia-transportistas-cancelan-huelga-23-24-diciembre-convocan-otra-indefinida-15-enero-20261216140931.html",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbENNZUVZTnc2Zmg5c2szTGlDaFdoUHlnNVJzSXoybjBucEpMeXlwX3hBMHZhOGctSG5RU01hbmJ0dEFfYzRPb0xUUzJpcGNDODN6N2tXSi04V3lsVm5yeUxhdDd5ZUhFMXJ5NmdsamlxbnN3YU1HVjMyb3FGcWpJTlVtZ29TY252dkpnM3F6YnVGc3A1UTdaaWczUUpwclRoV3FFaHFRbTRqRG5LazhlR2FHeGo5bTN0b0ZXbm5B?oc=5"
@@ -40,6 +41,12 @@
     {
      "izd": "20minutos",
      "zagolovok": "Desconvocada la huelga de camioneros antes de Navidad pero el 15 de enero empezará un paro indefinido por la jubilación anticipada",
+     "ssylka": "https://www.20minutos.es/nacional/desconvocada-huelga-camioneros-navidad-pero-15-enero-empezara-un-paro-indefinido-por-jubilacion-anticipada_7074215_0.html",
+     "vremya": "2026-12-16T12:22Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Desconvocada la huelga de camioneros antes de la Navidad, pero el 15 de enero empezará un paro indefinido",
      "ssylka": "https://www.20minutos.es/nacional/desconvocada-huelga-camioneros-navidad-pero-15-enero-empezara-un-paro-indefinido-por-jubilacion-anticipada_7074215_0.html",
      "vremya": "2026-12-16T12:22Z"
     },
@@ -284,7 +291,47 @@
    ]
   },
   {
-   "tema": "Elisa Mouliá, de nuevo en el ojo mediático: “Nadie me ha detenido, he denunciado yo a un señor que me estafó el alquiler”",
+   "tema": "El primer ensayo del sistema antibalístico euro-ucraniano se realizará a inicios de 2027 - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-16T13:27Z",
+   "poslednee": "2026-12-16T13:27Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNDIzMjNXU1FhcW10ZlBiTXZPVGhIMHRrXzJ2NHZ0THFQOHNfUFE1S1lnWU9JdzlFcGdEeWNsVDZTN0FQYjVpcXdfYnhlczNjbnJOM09RMlVBT1BxLVRlT1FWMGJ5WHRteDg3dm5tN2VvTDVEVmlGSmNGcXBySGpxM2taazhBS1l6TDlpSEFDem9hWWhjSzM0ZUk5VFNvdzZ1aHEtQkt3?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El primer ensayo del sistema antibalístico euro-ucraniano se realizará a inicios de 2027 - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNDIzMjNXU1FhcW10ZlBiTXZPVGhIMHRrXzJ2NHZ0THFQOHNfUFE1S1lnWU9JdzlFcGdEeWNsVDZTN0FQYjVpcXdfYnhlczNjbnJOM09RMlVBT1BxLVRlT1FWMGJ5WHRteDg3dm5tN2VvTDVEVmlGSmNGcXBySGpxM2taazhBS1l6TDlpSEFDem9hWWhjSzM0ZUk5VFNvdzZ1aHEtQkt3?oc=5",
+     "vremya": "2026-12-16T13:27Z"
+    }
+   ]
+  },
+  {
+   "tema": "El nuevo barrio de Alcalá de Henares, Roca City, da un nuevo paso para su construcción: luz verde a más de 3.000 viviendas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-16T12:51Z",
+   "poslednee": "2026-12-16T12:51Z",
+   "ssylki": [
+    "https://www.20minutos.es/madrid/nuevo-barrio-alcala-henares-roca-city-nuevo-paso-construccion-aprueba-proyecto-viviendas_7074270_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El nuevo barrio de Alcalá de Henares, Roca City, da un nuevo paso para su construcción: luz verde a más de 3.000 viviendas",
+     "ssylka": "https://www.20minutos.es/madrid/nuevo-barrio-alcala-henares-roca-city-nuevo-paso-construccion-aprueba-proyecto-viviendas_7074270_0.html",
+     "vremya": "2026-12-16T12:51Z"
+    }
+   ]
+  },
+  {
+   "tema": "Elisa Mouliaá, de nuevo en el ojo mediático: “Nadie me ha detenido, he denunciado yo a un señor que me estafó el alquiler”",
    "izdaniy": 1,
    "izdaniya": [
     "El País"
@@ -292,12 +339,19 @@
    "pervoe": "2026-12-16T12:30Z",
    "poslednee": "2026-12-16T12:30Z",
    "ssylki": [
+    "https://elpais.com/espana/madrid/2026-12-16/elisa-moulia-de-nuevo-en-el-ojo-mediatico-nadie-me-ha-detenido-he-denunciado-yo-a-un-senor-que-me-estafo-el-alquiler.html",
     "https://elpais.com/espana/madrid/2026-12-16/elisa-moulia-de-nuevo-en-el-ojo-mediatico-nadie-me-ha-detenido-he-denunciado-yo-a-un-senor-que-me-estafo-el-alquiler.html"
    ],
    "zametki": [
     {
      "izd": "El País",
      "zagolovok": "Elisa Mouliá, de nuevo en el ojo mediático: “Nadie me ha detenido, he denunciado yo a un señor que me estafó el alquiler”",
+     "ssylka": "https://elpais.com/espana/madrid/2026-12-16/elisa-moulia-de-nuevo-en-el-ojo-mediatico-nadie-me-ha-detenido-he-denunciado-yo-a-un-senor-que-me-estafo-el-alquiler.html",
+     "vremya": "2026-12-16T12:30Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Elisa Mouliaá, de nuevo en el ojo mediático: “Nadie me ha detenido, he denunciado yo a un señor que me estafó el alquiler”",
      "ssylka": "https://elpais.com/espana/madrid/2026-12-16/elisa-moulia-de-nuevo-en-el-ojo-mediatico-nadie-me-ha-detenido-he-denunciado-yo-a-un-senor-que-me-estafo-el-alquiler.html",
      "vremya": "2026-12-16T12:30Z"
     }
@@ -309,19 +363,12 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-16T07:39Z",
+   "pervoe": "2026-12-16T12:29Z",
    "poslednee": "2026-12-16T12:29Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVd4WDdJSUdOVWdsVGlLaVZIY2d5WjhkaFRNbzBrVTM1Z1lzdWV4ZlFCUzluRG9MUUVYU0RjY0F1YWtoRDZXTFRzYXluT25mM0hrc19TVWQzak5TTWZVRF9yN29lMTMyak1YNEpfdlRhdmRFWVZJcF9WRTJnTEdhUVdramZOY1R3MGJhUS1R?oc=5",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwVm8yeHRXZzlSWXpSTkNOUUJoUmZpN2g2SXY0MVhTZ2Q5MUh3Z0xxeWdndWdMTUpnZFVHbnVPdXBWZFN1ZnVPZVdfVTJEMVVWdnk2dncwOVdBd29xbzJjSS1XV05RVjA4cC1HNHB0THozeDNZenRQWU1Tc04?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Llega a Bielorrusia el segundo grupo de prisioneros ucranianos para el mayor canje de la guerra - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVd4WDdJSUdOVWdsVGlLaVZIY2d5WjhkaFRNbzBrVTM1Z1lzdWV4ZlFCUzluRG9MUUVYU0RjY0F1YWtoRDZXTFRzYXluT25mM0hrc19TVWQzak5TTWZVRF9yN29lMTMyak1YNEpfdlRhdmRFWVZJcF9WRTJnTEdhUVdramZOY1R3MGJhUS1R?oc=5",
-     "vremya": "2026-12-16T07:39Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Adelante Andalucía llega al Congreso para primar la \"agenda andaluza\" y contener al PP y a Vox - EFE - Agencia de noticias",
@@ -361,6 +408,26 @@
      "zagolovok": "Bruselas flexibiliza las ayudas públicas a vivienda, descarbonización y regiones vulnerables - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oZzR4RHBzUm5kck5kaFI5M2NWRnpBc05Dd24tRUd0OVREVUNzRGNiMDhkTUtKN0x3dGstc3YtbEtONThFbElTMUFwNklDZzI4R2RGbnVnTU1tc3RsdHpFQVRYY0tOUDFzUjBwQWZvS2VJeHI2MHc?oc=5",
      "vremya": "2026-12-16T12:27Z"
+    }
+   ]
+  },
+  {
+   "tema": "Rusos y ucranianos canjean otros 502 prisioneros de guerra por bando - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-16T12:21Z",
+   "poslednee": "2026-12-16T12:21Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVd4WDdJSUdOVWdsVGlLaVZIY2d5WjhkaFRNbzBrVTM1Z1lzdWV4ZlFCUzluRG9MUUVYU0RjY0F1YWtoRDZXTFRzYXluT25mM0hrc19TVWQzak5TTWZVRF9yN29lMTMyak1YNEpfdlRhdmRFWVZJcF9WRTJnTEdhUVdramZOY1R3MGJhUS1R?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Rusos y ucranianos canjean otros 502 prisioneros de guerra por bando - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVd4WDdJSUdOVWdsVGlLaVZIY2d5WjhkaFRNbzBrVTM1Z1lzdWV4ZlFCUzluRG9MUUVYU0RjY0F1YWtoRDZXTFRzYXluT25mM0hrc19TVWQzak5TTWZVRF9yN29lMTMyak1YNEpfdlRhdmRFWVZJcF9WRTJnTEdhUVdramZOY1R3MGJhUS1R?oc=5",
+     "vremya": "2026-12-16T12:21Z"
     }
    ]
   },
@@ -656,46 +723,6 @@
      "zagolovok": "Curro niega el asesinato y defiende el honor de Timmy ante el capitán - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPSkR1WUdyRFRPMGc4Yk1kTWQtTEJhUTRFMUdRRjlNZmRkLXc0YnpDUDRoNkpsVVlsOURDei15WTluamJCUldCYlhZQ3F4cDd6dWxESDVkM0lZVXRQN2JPeVVLWGRtMWdPTzNuaFZjbEo?oc=5",
      "vremya": "2026-12-16T08:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Una de cada tres personas con esclerosis múltiple no recibe neurorrehabilitación a pesar de que ayuda a preservar la autonomía",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-16T07:40Z",
-   "poslednee": "2026-12-16T07:40Z",
-   "ssylki": [
-    "https://www.20minutos.es/capaces/una-cada-tres-personas-con-esclerosis-multiple-no-recibe-neurorrehabilitacion-pesar-que-ayuda-preservar-autonomia_7074030_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Una de cada tres personas con esclerosis múltiple no recibe neurorrehabilitación a pesar de que ayuda a preservar la autonomía",
-     "ssylka": "https://www.20minutos.es/capaces/una-cada-tres-personas-con-esclerosis-multiple-no-recibe-neurorrehabilitacion-pesar-que-ayuda-preservar-autonomia_7074030_0.html",
-     "vremya": "2026-12-16T07:40Z"
-    }
-   ]
-  },
-  {
-   "tema": "El BOE publica el decreto de subida de las pensiones, que deberá ser convalidado por la Diputación Permanente",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-16T07:38Z",
-   "poslednee": "2026-12-16T07:38Z",
-   "ssylki": [
-    "https://www.europapress.es/economia/laboral-00346/noticia-boe-publica-decreto-subida-pensiones-debera-ser-convalidado-diputacion-permanente-20261216083850.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El BOE publica el decreto de subida de las pensiones, que deberá ser convalidado por la Diputación Permanente",
-     "ssylka": "https://www.europapress.es/economia/laboral-00346/noticia-boe-publica-decreto-subida-pensiones-debera-ser-convalidado-diputacion-permanente-20261216083850.html",
-     "vremya": "2026-12-16T07:38Z"
     }
    ]
   }
