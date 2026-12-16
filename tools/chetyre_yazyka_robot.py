@@ -57,11 +57,46 @@ SSYLKI_INTL = """ССЫЛКИ В EN/ES-ВЕРСИИ (правило сайта):
 
 
 
-def s_proverkoi(system, user, proverka, tries=5, model=None, poiskov=6, max_tokens=20000):
+def pochinit_ua(otvet):
+    """16.12.2026: механически убираем то, на чём модель спотыкается раз за разом (тире, двоеточия, кавычки
+    вокруг названий). Часть «Часті питання» не трогаем. Смысл не меняется, поэтому правим без нового запроса."""
+    bl = re.search(r"(===\s*ФАЙЛ\s*===\s*\n)(.*?)(\n===\s*КОНЕЦ\s*===)", otvet, re.S)
+    if not bl:
+        return otvet
+    h, sep, b = bl.group(2).replace("\r\n", "\n").partition("\n---\n")
+    if not sep:
+        return otvet
+    tekst, faq_sep, faq = b.partition("## Часті питання")
+    # тире: «X — це Y» → «X це Y», остальные → запятая; одно (первое) оставляем
+    tekst = re.sub(r"\s+[—–]\s+(це|є|означає)\b", r" \1", tekst)
+    n = [0]
+    def tire(m):
+        n[0] += 1
+        return m.group(0) if n[0] == 1 else ", "
+    tekst = re.sub(r"(?<=\S) [—–] (?=\S)", tire, tekst)
+    tekst = re.sub(r",\s*,", ",", tekst)
+    # двоеточие в конце строки (перед списком) → точка, одно оставляем
+    n2 = [0]
+    def dvoet(m):
+        n2[0] += 1
+        return m.group(0) if n2[0] == 1 else "."
+    tekst = re.sub(r"(?<![0-9a-z]):(?=[ \t]*$)", dvoet, tekst, flags=re.M)
+    # кавычки: первую пару оставляем, остальные «…» снимаем
+    n3 = [0]
+    def kav(m):
+        n3[0] += 1
+        return m.group(0) if n3[0] == 1 else m.group(1)
+    tekst = re.sub(r"«([^«»\n]{1,80})»", kav, tekst)
+    return otvet[:bl.start(2)] + h + sep + tekst + faq_sep + faq + otvet[bl.end(2):]
+
+
+def s_proverkoi(system, user, proverka, tries=5, model=None, poiskov=6, max_tokens=20000, pochinka=None):
     """Как в novosti_robot, но с большим лимитом вывода (статья UA+RU не влезает в 8000 токенов)."""
     otvet, _ = nr.claude(system, [{"role": "user", "content": user}], model=model, poiskov=poiskov,
                          search=poiskov > 0, max_tokens=max_tokens)
     for i in range(tries):
+        if pochinka:
+            otvet = pochinka(otvet)
         ok, otchet = proverka(otvet)
         if ok:
             return otvet, True
@@ -206,8 +241,9 @@ def napisat(lang, slug, ru_text, ru_body):
                  "\n".join(p.stem for p in sorted(papka.glob("*.md"))) + "\n\n" + SSYLKI_INTL + "\n\n"
     user = (f"Сделай {lang}-версию этой русской статьи сайта (адрес RU: {slug}).\n\n{spisok}"
             f"РУССКАЯ СТАТЬЯ (шапка и текст):\n\n{ru_text}\n\n" + FORMAT[lang].format(day=day))
-    otvet, ok = s_proverkoi(SYSTEM, user, proverka_lang(lang, ru_body), tries=3,
-                               model=nr.MODEL_DESHEVLE, poiskov=0)
+    otvet, ok = s_proverkoi(SYSTEM, user, proverka_lang(lang, ru_body), tries=5,
+                               model=nr.MODEL_DESHEVLE, poiskov=0,
+                               pochinka=pochinit_ua if lang == "UA" else None)
     return (razobrat(otvet) if ok else None)
 
 
@@ -243,7 +279,23 @@ def v_ochered(adresa):
             f.write(f"{NOW:%Y-%m-%d} | {a} | \n")
 
 
+def segodnya_uzhe():
+    """Для запуска из «Будильника» (--avto): сегодня уже была удачная статья или 2 неудачных захода — выходим."""
+    if not ZHURNAL.exists():
+        return False
+    dni = [l for l in ZHURNAL.read_text(encoding="utf-8").splitlines() if l.startswith(f"- {NOW:%d.%m} ")]
+    udacha = [l for l in dni if "НЕ ВЫШЛО" not in l and "проба" not in l]
+    return bool(udacha) or len(dni) >= 2
+
+
 def main():
+    if "--avto" in sys.argv:
+        if NOW.hour < 3:
+            print(f"автозапуск: {NOW:%H:%M} по Мадриду, раньше 03:00, пропуск")
+            return 0
+        if segodnya_uzhe():
+            print("автозапуск: сегодня статья уже сделана, пропуск")
+            return 0
     slug, net = vybrat()
     if not slug:
         zhurnal("ВСЁ НА 4 ЯЗЫКАХ — делать нечего")

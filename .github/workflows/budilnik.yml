@@ -34,6 +34,8 @@ jobs:
             done
             # 12.12.2026: радар срочных новостей (сам пропускает ночь: vsegda=нет — проверка часа 8–22 по Мадриду)
             gh workflow run radar-rss.yml --ref main -f vsegda=нет && echo "$(date -u +%H:%M) запущена radar-rss.yml" || echo "::warning::не запустилась radar-rss.yml"
+            # 16.12.2026: робот «4 языка» — сам выходит за секунды, если раньше 03:00 по Мадриду или статья сегодня уже есть
+            gh workflow run chetyre-yazyka.yml --ref main -f avto=да && echo "$(date -u +%H:%M) запущена chetyre-yazyka.yml" || echo "::warning::не запустилась chetyre-yazyka.yml"
             ost=$(( konec - $(date +%s) ))
             [ $ost -le 1200 ] && break
             sleep 1200

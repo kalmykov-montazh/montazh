@@ -6,10 +6,13 @@ name: Робот «4 языка» — одна статья в ночь (Claude 
 
 on:
   schedule:
-    - cron: "17 2 * * *"   # 03:17 по Мадриду (зимой)
+    - cron: "17 2 * * *"   # запасной; GitHub запускал его на 11–15 ч позже (11–16.12.2026).
+                           # 16.12.2026: основной пуск — из «Будильника» каждые 20 минут с флагом avto:
+                           # робот работает с 03:00 по Мадриду и только если сегодня статьи ещё не было
   workflow_dispatch:
     inputs:
       dry: {description: "проба без записи: да или нет", default: "нет"}
+      avto: {description: "автозапуск из будильника (раз в сутки, с 03:00): да или нет", default: "нет"}
 
 permissions:
   contents: write
@@ -30,7 +33,8 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           dry=""; [ "${{ github.event.inputs.dry }}" = "да" ] && dry="--dry"
-          python3 tools/chetyre_yazyka_robot.py $dry
+          avto=""; { [ "${{ github.event.inputs.avto }}" = "да" ] || [ "${{ github.event_name }}" = "schedule" ]; } && avto="--avto"
+          python3 tools/chetyre_yazyka_robot.py $dry $avto
       - name: Сохранить
         if: always()
         run: |
