@@ -18,7 +18,7 @@ export const SEGS = {
 
 // Кнопки партнёров (ссылки через /go/ — со счётчиком переходов)
 const P = {
-  razbor:  { text: '📝 Разбор договора аренды — 80 €', callback_data: 'razbor' },
+  razbor:  { text: '📝 Разбор договора аренды до подписи — от 80 €', callback_data: 'razbor' },
   yuristy: { text: '⚖️ Юрист: бесплатная консультация', url: SITE + '/yuristy/zayavka/?src=bot' },
   ipoteka: { text: '🏦 Ипотека: бесплатная оценка', url: SITE + '/ipoteka/?src=bot' },
   rastamozhka: { text: '🚙 Растаможка и авто: оставить заявку', url: SITE + '/rastamozhka/?src=bot' }, // 03.12.2026 Дмитрий Поплавский
