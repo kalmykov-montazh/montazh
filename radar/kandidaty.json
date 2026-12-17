@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-17T13:17Z",
+ "obnovleno": "2026-12-17T13:37Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 32 свежих",
+  "EFE: 7 подходящих из 33 свежих",
   "RTVE: 6 подходящих из 100 свежих",
   "El País: 2 подходящих из 8 свежих",
-  "El Mundo: 4 подходящих из 12 свежих",
-  "20minutos: 2 подходящих из 26 свежих",
-  "Europa Press: 0 подходящих из 8 свежих",
+  "El Mundo: 4 подходящих из 10 свежих",
+  "20minutos: 6 подходящих из 30 свежих",
+  "Europa Press: 2 подходящих из 7 свежих",
   "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
   {
-   "tema": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables",
+   "tema": "Las escasez de citas previas para el NIE propicia reventas por hasta 400 euros - EFE - Agencia de noticias",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -23,7 +23,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-17T11:00Z",
-   "poslednee": "2026-12-17T11:23Z",
+   "poslednee": "2026-12-17T13:36Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNXpaazVDQnhfQ2JkVlZjejRvZEZxcTctY2w4bVE0N3FweWNILXpGUF8xM1F3WEY1aDBPTy1SMW81czFETjFPa1NnMkpzOThlWGJRa0tlQ243eV96enNoakhDdG9Ja01MaWxkVjBlUER0UHdXXzNLZW1LZGpJc01DbGgxUWZUVzBzUTEtb1R4N2YyVHpNSWJuUUtFWXdESHBBTnpabWtkRTJWbjJrU2JnbS1RbFJINDY2d0IzQlBSbzZrOEVWdGlQS0wzejlkdjdib2dN?oc=5",
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNXpaazVDQnhfQ2JkVlZjejRvZEZxcTctY2w4bVE0N3FweWNILXpGUF8xM1F3WEY1aDBPTy1SMW81czFETjFPa1NnMkpzOThlWGJRa0tlQ243eV96enNoakhDdG9Ja01MaWxkVjBlUER0UHdXXzNLZW1LZGpJc01DbGgxUWZUVzBzUTEtb1R4N2YyVHpNSWJuUUtFWXdESHBBTnpabWtkRTJWbjJrU2JnbS1RbFJINDY2d0IzQlBSbzZrOEVWdGlQS0wzejlkdjdib2dN?oc=5",
@@ -31,7 +31,8 @@
     "https://www.20minutos.es/internacional/multa-record-bruselas-tiktok-por-su-diseno-adictivo-aplicacion-funciona-como-una-tragaperras_7074588_0.html",
     "https://www.europapress.es/sociedad/noticia-bruselas-multa-1910-millones-tiktok-dano-diseno-adictivo-menores-adultos-vulnerables-20261217120257.html",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oY25zMHJmaUNwdTlSWHVQZ003c3VRUGtqcG5zM0Rvc01FaVR5a2FvY05ocW9FMlpMZ3RRU05jdGhKdHpnWWItVU10WmIwR0drNXA5eXJ0eVFiOEt6RUpVZDBuWEc5X3ZEYVFNanpXT0FsRVk?oc=5",
-    "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html"
+    "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS1pfTHNXTHpURjAwUFUyVWhkMEk5NWpudWNoWlVsX0Nvc3FtNHNmUS1ISF91bWlEZS1hcTZ5RHYtelRvWVEwLURWYkwyRTRhTTU5S2ExQmNYYTVidm1SeWNnS2JzeTdFNVc3R01tRGVEazRIZ1hlcFoxZFJyRUxJanJZamx5RjVpUUxFYkx3clllVjNOZVY3T2JVTjNlbVphZ085eV8zMWZ6WVlVbnZRamxQOA?oc=5"
    ],
    "zametki": [
     {
@@ -75,6 +76,12 @@
      "zagolovok": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables",
      "ssylka": "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html",
      "vremya": "2026-12-17T11:23Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Las escasez de citas previas para el NIE propicia reventas por hasta 400 euros - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS1pfTHNXTHpURjAwUFUyVWhkMEk5NWpudWNoWlVsX0Nvc3FtNHNmUS1ISF91bWlEZS1hcTZ5RHYtelRvWVEwLURWYkwyRTRhTTU5S2ExQmNYYTVidm1SeWNnS2JzeTdFNVc3R01tRGVEazRIZ1hlcFoxZFJyRUxJanJZamx5RjVpUUxFYkx3clllVjNOZVY3T2JVTjNlbVphZ085eV8zMWZ6WVlVbnZRamxQOA?oc=5",
+     "vremya": "2026-12-17T13:36Z"
     }
    ]
   },
@@ -188,6 +195,34 @@
    ]
   },
   {
+   "tema": "El BCE sube los tipos de interés en 25 puntos básicos, hasta el 2,75 %, por la inflación - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "EFE"
+   ],
+   "pervoe": "2026-12-17T13:21Z",
+   "poslednee": "2026-12-17T13:30Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/bce-sube-los-tipos-interes-por-tercera-vez-ano-los-situa-2-75-prever-una-inflacion-mas-alta_7074822_0.html",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNclBVdGc3OTZJRE5qdEFfUFMtX1BBYnJILVlGUUY4T1pUbERMVENyRTVxNmhobXNpUi0xYlpIU3FFd3N3SFM0bl9MbkJoSkhLTmdUYzJuOUcyZndJN2MzZkFscGdOc1Z3NFhUeGdSNGw3LU1qMGctUkc1NE1xem15NVdoa2d4MmFaSXBMbHI3NVlrQVllNXoyMlhVWmRfOTF2QkRj?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El BCE sube los tipos por tercera vez en el año y los sitúa en el 2,75% al prever una inflación más alta",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bce-sube-los-tipos-interes-por-tercera-vez-ano-los-situa-2-75-prever-una-inflacion-mas-alta_7074822_0.html",
+     "vremya": "2026-12-17T13:21Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El BCE sube los tipos de interés en 25 puntos básicos, hasta el 2,75 %, por la inflación - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNclBVdGc3OTZJRE5qdEFfUFMtX1BBYnJILVlGUUY4T1pUbERMVENyRTVxNmhobXNpUi0xYlpIU3FFd3N3SFM0bl9MbkJoSkhLTmdUYzJuOUcyZndJN2MzZkFscGdOc1Z3NFhUeGdSNGw3LU1qMGctUkc1NE1xem15NVdoa2d4MmFaSXBMbHI3NVlrQVllNXoyMlhVWmRfOTF2QkRj?oc=5",
+     "vremya": "2026-12-17T13:30Z"
+    }
+   ]
+  },
+  {
    "tema": "Consumo alerta de varios patés con semillas venenosas vendidos en España y otros cuatro países europeos",
    "izdaniy": 2,
    "izdaniya": [
@@ -223,30 +258,82 @@
    ]
   },
   {
-   "tema": "Seis comunidades en aviso por lluvia, nieve, viento o fuerte oleaje, con olas de 5 metros - EFE - Agencia de noticias",
-   "izdaniy": 2,
+   "tema": "Kast destituye a su ministro de Trabajo en medio de la crisis de desempleo - EFE - Agencia de noticias",
+   "izdaniy": 1,
    "izdaniya": [
-    "EFE",
+    "EFE"
+   ],
+   "pervoe": "2026-12-17T13:33Z",
+   "poslednee": "2026-12-17T13:33Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYTVuRHBlSFVfVXIwMlFQcFV3QXZHTUN1YzRYR1BmS0QyT0d3OHpXb2hPZ1VlTE84SlpaUm5fVEItRmo5UnZPRTJuRm1DRlNFeW5oWk55SDBydDZremRtRVdvbDcwbTFKT1RrcXI5Q3ZTVHNsNncyZ3hBR0IxdHc0bjQwejMzeXh4aU1qcXNZdE0zOF9zMkE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Kast destituye a su ministro de Trabajo en medio de la crisis de desempleo - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYTVuRHBlSFVfVXIwMlFQcFV3QXZHTUN1YzRYR1BmS0QyT0d3OHpXb2hPZ1VlTE84SlpaUm5fVEItRmo5UnZPRTJuRm1DRlNFeW5oWk55SDBydDZremRtRVdvbDcwbTFKT1RrcXI5Q3ZTVHNsNncyZ3hBR0IxdHc0bjQwejMzeXh4aU1qcXNZdE0zOF9zMkE?oc=5",
+     "vremya": "2026-12-17T13:33Z"
+    }
+   ]
+  },
+  {
+   "tema": "Una jueza frena el proceso para extinguir la Fundación Franco tras la suspensión cautelar de la resolución del Gobierno",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-17T13:28Z",
+   "poslednee": "2026-12-17T13:28Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-jueza-frena-proceso-extinguir-fundacion-franco-suspension-cautelar-resolucion-gobierno-20261217142839.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Una jueza frena el proceso para extinguir la Fundación Franco tras la suspensión cautelar de la resolución del Gobierno",
+     "ssylka": "https://www.europapress.es/nacional/noticia-jueza-frena-proceso-extinguir-fundacion-franco-suspension-cautelar-resolucion-gobierno-20261217142839.html",
+     "vremya": "2026-12-17T13:28Z"
+    }
+   ]
+  },
+  {
+   "tema": "El empresario imputado en el caso cloacas Pérez Dolset niega los encuentros con Pedro Sánchez: \"La reunión en Moncloa no existió\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-17T13:22Z",
+   "poslednee": "2026-12-17T13:22Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/empresario-imputado-caso-cloacas-perez-dolset-niega-los-encuentros-con-pedro-sanchez-reunion-moncloa-no-existio_7074809_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El empresario imputado en el caso cloacas Pérez Dolset niega los encuentros con Pedro Sánchez: \"La reunión en Moncloa no existió\"",
+     "ssylka": "https://www.20minutos.es/nacional/empresario-imputado-caso-cloacas-perez-dolset-niega-los-encuentros-con-pedro-sanchez-reunion-moncloa-no-existio_7074809_0.html",
+     "vremya": "2026-12-17T13:22Z"
+    }
+   ]
+  },
+  {
+   "tema": "El  BCE  sube el precio del dinero al 2,75%, maximo de los últimos dos años, para frenar el avance de la inflación",
+   "izdaniy": 1,
+   "izdaniya": [
     "El Mundo"
    ],
-   "pervoe": "2026-12-17T07:30Z",
-   "poslednee": "2026-12-17T07:42Z",
+   "pervoe": "2026-12-17T13:20Z",
+   "poslednee": "2026-12-17T13:20Z",
    "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/17/6b238f8ffdddff6d598b4594.html",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUEc0UlVac19uZ0o0dGxDSnV5WC1CZXUxVGxuWk1jcnJKQ0ZLOGRhbExFU3J0cjl5dXl0UjczX0ZPbTdDQWpsZUtSUTM5VUg4M2I1MlVnV0tVcUNFcmhfdzBMSWltUjlEdTlDV09Gc3NQZW9US3RfWDZvVmtoRFhCcUVzbDRFUVVsU1FFNUNmYXJLZw?oc=5"
+    "https://www.elmundo.es/economia/2026/12/17/6b23ddbf21efa0de548b457d.html"
    ],
    "zametki": [
     {
      "izd": "El Mundo",
-     "zagolovok": "Dos frentes atlánticos ponen a 13 provincias en aviso por lluvia, nieve, viento o mala mar",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/17/6b238f8ffdddff6d598b4594.html",
-     "vremya": "2026-12-17T07:30Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Seis comunidades en aviso por lluvia, nieve, viento o fuerte oleaje, con olas de 5 metros - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUEc0UlVac19uZ0o0dGxDSnV5WC1CZXUxVGxuWk1jcnJKQ0ZLOGRhbExFU3J0cjl5dXl0UjczX0ZPbTdDQWpsZUtSUTM5VUg4M2I1MlVnV0tVcUNFcmhfdzBMSWltUjlEdTlDV09Gc3NQZW9US3RfWDZvVmtoRFhCcUVzbDRFUVVsU1FFNUNmYXJLZw?oc=5",
-     "vremya": "2026-12-17T07:42Z"
+     "zagolovok": "El  BCE  sube el precio del dinero al 2,75%, maximo de los últimos dos años, para frenar el avance de la inflación",
+     "ssylka": "https://www.elmundo.es/economia/2026/12/17/6b23ddbf21efa0de548b457d.html",
+     "vremya": "2026-12-17T13:20Z"
     }
    ]
   },
@@ -274,6 +361,33 @@
      "zagolovok": "😅 Manu Sánchez: \"Por lo que sea, si hubiera bailado 15 días, esto lo habríamos sabido antes de ir a las elecciones\". - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZTmljbUVfdmhuR3dFU1hBa1hJekppcm9RSzVfVGpjcGRNN1Q4cTZvQ2xnNzI0dTF0SVoxN3RZc29udXRyUnp2RXBlUi1hRXZCRzZwQld4LUhialEtVHFIUG1kOWdzQ3AxY3pvcDgzdXZueW51OWpKdkV0bGNrMDQ?oc=5",
      "vremya": "2026-12-17T12:56Z"
+    }
+   ]
+  },
+  {
+   "tema": "La DGT prevé cerca de 24 millones de desplazamientos por carretera esta Navidad, cuyo operativo empieza este viernes",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-17T12:52Z",
+   "poslednee": "2026-12-17T12:52Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/dgt-preve-cerca-24-millones-desplazamientos-por-carretera-esta-navidad-cuyo-operativo-empieza-este-viernes_7074792_0.html",
+    "https://www.20minutos.es/nacional/dgt-preve-cerca-24-millones-desplazamientos-por-carretera-esta-navidad-cuyo-operativo-empieza-este-viernes_7074792_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La DGT prevé cerca de 24 millones de desplazamientos por carretera en Navidad: el operativo empieza mañana",
+     "ssylka": "https://www.20minutos.es/nacional/dgt-preve-cerca-24-millones-desplazamientos-por-carretera-esta-navidad-cuyo-operativo-empieza-este-viernes_7074792_0.html",
+     "vremya": "2026-12-17T12:52Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "La DGT prevé cerca de 24 millones de desplazamientos por carretera esta Navidad, cuyo operativo empieza este viernes",
+     "ssylka": "https://www.20minutos.es/nacional/dgt-preve-cerca-24-millones-desplazamientos-por-carretera-esta-navidad-cuyo-operativo-empieza-este-viernes_7074792_0.html",
+     "vremya": "2026-12-17T12:52Z"
     }
    ]
   },
@@ -812,22 +926,22 @@
    ]
   },
   {
-   "tema": "Última hora política en España, en directo hoy: los equipos del Gobierno y el PP con Vox se reúnen para avanzar en el traspaso de poderes - RTVE.es",
+   "tema": "Seis comunidades en aviso por lluvia, nieve, viento o fuerte oleaje, con olas de 5 metros - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
-    "RTVE"
+    "EFE"
    ],
-   "pervoe": "2026-12-17T07:27Z",
-   "poslednee": "2026-12-17T07:27Z",
+   "pervoe": "2026-12-17T07:42Z",
+   "poslednee": "2026-12-17T07:42Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWVjQ1p1bmx1UWNtZnFpZVY5bnItVXdfYi0zNW95OGEwdmhKTDU3WkJyaVozOV9LSnh6SVF4T0g1SU1MNHhudHljZVhZeHhROExoSTJNQkE3dVRNR0RJY0xSR2JDUUxseWFkck5zTEhXMGhDeHRQNFNMMUJxbWN4cFFmRE1nbUVPSGF5Tmp5bGtyMkRENHdVZ3NxR3BfNjFsdXo1bQ?oc=5"
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUEc0UlVac19uZ0o0dGxDSnV5WC1CZXUxVGxuWk1jcnJKQ0ZLOGRhbExFU3J0cjl5dXl0UjczX0ZPbTdDQWpsZUtSUTM5VUg4M2I1MlVnV0tVcUNFcmhfdzBMSWltUjlEdTlDV09Gc3NQZW9US3RfWDZvVmtoRFhCcUVzbDRFUVVsU1FFNUNmYXJLZw?oc=5"
    ],
    "zametki": [
     {
-     "izd": "RTVE",
-     "zagolovok": "Última hora política en España, en directo hoy: los equipos del Gobierno y el PP con Vox se reúnen para avanzar en el traspaso de poderes - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWVjQ1p1bmx1UWNtZnFpZVY5bnItVXdfYi0zNW95OGEwdmhKTDU3WkJyaVozOV9LSnh6SVF4T0g1SU1MNHhudHljZVhZeHhROExoSTJNQkE3dVRNR0RJY0xSR2JDUUxseWFkck5zTEhXMGhDeHRQNFNMMUJxbWN4cFFmRE1nbUVPSGF5Tmp5bGtyMkRENHdVZ3NxR3BfNjFsdXo1bQ?oc=5",
-     "vremya": "2026-12-17T07:27Z"
+     "izd": "EFE",
+     "zagolovok": "Seis comunidades en aviso por lluvia, nieve, viento o fuerte oleaje, con olas de 5 metros - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUEc0UlVac19uZ0o0dGxDSnV5WC1CZXUxVGxuWk1jcnJKQ0ZLOGRhbExFU3J0cjl5dXl0UjczX0ZPbTdDQWpsZUtSUTM5VUg4M2I1MlVnV0tVcUNFcmhfdzBMSWltUjlEdTlDV09Gc3NQZW9US3RfWDZvVmtoRFhCcUVzbDRFUVVsU1FFNUNmYXJLZw?oc=5",
+     "vremya": "2026-12-17T07:42Z"
     }
    ]
   }
