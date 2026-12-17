@@ -1,12 +1,13 @@
 {
- "obnovleno": "2026-12-17T17:41Z",
+ "obnovleno": "2026-12-17T18:01Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 34 свежих",
-  "RTVE: 5 подходящих из 100 свежих",
-  "El País: 3 подходящих из 18 свежих",
+  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "EFE: 0 подходящих из 0 свежих",
+  "RTVE: 2 подходящих из 100 свежих",
+  "El País: 3 подходящих из 17 свежих",
   "El Mundo: 1 подходящих из 9 свежих",
-  "20minutos: 0 подходящих из 15 свежих",
+  "20minutos: 0 подходящих из 12 свежих",
   "Europa Press: 2 подходящих из 3 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
@@ -230,34 +231,6 @@
      "zagolovok": "El BCE sube los tipos de interés en 25 puntos básicos, hasta el 2,75 %, por la inflación - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNclBVdGc3OTZJRE5qdEFfUFMtX1BBYnJILVlGUUY4T1pUbERMVENyRTVxNmhobXNpUi0xYlpIU3FFd3N3SFM0bl9MbkJoSkhLTmdUYzJuOUcyZndJN2MzZkFscGdOc1Z3NFhUeGdSNGw3LU1qMGctUkc1NE1xem15NVdoa2d4MmFaSXBMbHI3NVlrQVllNXoyMlhVWmRfOTF2QkRj?oc=5",
      "vremya": "2026-12-17T13:30Z"
-    }
-   ]
-  },
-  {
-   "tema": "Consumo alerta de varios patés con semillas venenosas vendidos en España y otros cuatro países europeos",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "El País"
-   ],
-   "pervoe": "2026-12-17T11:51Z",
-   "poslednee": "2026-12-17T12:12Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclZoWUhqMGdZYVNFYkhMS0QyVUtjVUp3NnR1cnNnbENhQ3ljT3c5UTUwX2lOR1hiaXRWMjJEVFdQdEJNeUh3czNsLXlFZ3pudWlyMGtlVXpQUHhnRkhyS2ptcmhKUGkxWHMyaXZSXzFHWFBrQ1VEazN6UUtQWGFwQjI0Mm45OWZWSWRnYllkRjY1ZjJja2xJRENtdkNrV19WU2ZMc1B0cGZfZXhKMDdGMGs2cEFsdw?oc=5",
-    "https://elpais.com/sociedad/2026-12-17/consumo-alerta-de-varios-pates-con-semillas-venenosas-vendidos-en-espana-y-otros-cuatro-paises-europeos.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Consumo alerta del potencial venenoso de patés vendidos en España y cuatro países europeos - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclZoWUhqMGdZYVNFYkhMS0QyVUtjVUp3NnR1cnNnbENhQ3ljT3c5UTUwX2lOR1hiaXRWMjJEVFdQdEJNeUh3czNsLXlFZ3pudWlyMGtlVXpQUHhnRkhyS2ptcmhKUGkxWHMyaXZSXzFHWFBrQ1VEazN6UUtQWGFwQjI0Mm45OWZWSWRnYllkRjY1ZjJja2xJRENtdkNrV19WU2ZMc1B0cGZfZXhKMDdGMGs2cEFsdw?oc=5",
-     "vremya": "2026-12-17T11:51Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Consumo alerta de varios patés con semillas venenosas vendidos en España y otros cuatro países europeos",
-     "ssylka": "https://elpais.com/sociedad/2026-12-17/consumo-alerta-de-varios-pates-con-semillas-venenosas-vendidos-en-espana-y-otros-cuatro-paises-europeos.html",
-     "vremya": "2026-12-17T12:12Z"
     }
    ]
   },
@@ -764,6 +737,26 @@
    ]
   },
   {
+   "tema": "Consumo alerta de varios patés con semillas venenosas vendidos en España y otros cuatro países europeos",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-17T12:12Z",
+   "poslednee": "2026-12-17T12:12Z",
+   "ssylki": [
+    "https://elpais.com/sociedad/2026-12-17/consumo-alerta-de-varios-pates-con-semillas-venenosas-vendidos-en-espana-y-otros-cuatro-paises-europeos.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Consumo alerta de varios patés con semillas venenosas vendidos en España y otros cuatro países europeos",
+     "ssylka": "https://elpais.com/sociedad/2026-12-17/consumo-alerta-de-varios-pates-con-semillas-venenosas-vendidos-en-espana-y-otros-cuatro-paises-europeos.html",
+     "vremya": "2026-12-17T12:12Z"
+    }
+   ]
+  },
+  {
    "tema": "La inflación de la eurozona se modera tres décimas en noviembre, hasta el 3,7%",
    "izdaniy": 1,
    "izdaniya": [
@@ -800,86 +793,6 @@
      "zagolovok": "Nuevas bajadas: la gasolina acumula un abaratamiento del 25% y el diésel anota su nivel más bajo desde julio",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/nuevas-bajadas-los-combustibles-gasolina-acumula-ya-un-abaratamiento-mas-25-diesel-registra-su-nivel-mas-bajo-desde-finales-julio_7074758_0.html",
      "vremya": "2026-12-17T12:09Z"
-    }
-   ]
-  },
-  {
-   "tema": "Qué hacer si encuentras un defecto en tu vivienda de obra nueva: plazos, garantías y cómo reclamar a la promotora - EFE Comunica",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-17T11:57Z",
-   "poslednee": "2026-12-17T11:57Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzFpOEJHMGs1ZHhPQ1B5WmdHUEg3bnBES2xYUkZHY3BjdUlfcTBQdDZzVFJ4djVfNXR5SmJKVHFxSVpsUkFfYXJwZFR0Sm5kSWh1Rl8xUVdRSEVWSE8wQzZKZ1llZ05NR0lBS1pNZ3NZQTdjWmpLOV9SdlgzU0RrQVFUQnZUa2tFVHRpN1RrWkFxeWdkbWZWdGlkSVRSeVFOZnlEZjVqeDdVTDFCRkZEZ0dqMXRwVUJzLXgxVThMOW55aTZIdmFjdjViVHRsSE1nSFNFeVZYOA?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Qué hacer si encuentras un defecto en tu vivienda de obra nueva: plazos, garantías y cómo reclamar a la promotora - EFE Comunica",
-     "ssylka": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzFpOEJHMGs1ZHhPQ1B5WmdHUEg3bnBES2xYUkZHY3BjdUlfcTBQdDZzVFJ4djVfNXR5SmJKVHFxSVpsUkFfYXJwZFR0Sm5kSWh1Rl8xUVdRSEVWSE8wQzZKZ1llZ05NR0lBS1pNZ3NZQTdjWmpLOV9SdlgzU0RrQVFUQnZUa2tFVHRpN1RrWkFxeWdkbWZWdGlkSVRSeVFOZnlEZjVqeDdVTDFCRkZEZ0dqMXRwVUJzLXgxVThMOW55aTZIdmFjdjViVHRsSE1nSFNFeVZYOA?oc=5",
-     "vremya": "2026-12-17T11:57Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno afea a Feijóo que cuestione la cuentas públicas y exige responsabilidad: \"No hace ningún favor a España\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-17T11:54Z",
-   "poslednee": "2026-12-17T11:54Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-gobierno-afea-feijoo-cuestione-cuentas-publicas-exige-responsabilidad-no-hace-ningun-favor-espana-20261217125423.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno afea a Feijóo que cuestione la cuentas públicas y exige responsabilidad: \"No hace ningún favor a España\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-afea-feijoo-cuestione-cuentas-publicas-exige-responsabilidad-no-hace-ningun-favor-espana-20261217125423.html",
-     "vremya": "2026-12-17T11:54Z"
-    }
-   ]
-  },
-  {
-   "tema": "🤔 ¿La pensión no contributiva es un chollo? - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T11:51Z",
-   "poslednee": "2026-12-17T11:51Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BZW9BSTZFYWstRDhHbnk2SUMyc0NIdGhOc1ZkOGxUUmZGRGFsNGZaVUcxQ3I5STVtOHY4Y0puMi14S3J2VUhjem1VanJGb2JJZlVNc1pxWEdiazlXQU03eGNlSUtiNjI4M3RIZl9yMFFJTmdDV1c2cDVpeWkxU1E?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🤔 ¿La pensión no contributiva es un chollo? - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BZW9BSTZFYWstRDhHbnk2SUMyc0NIdGhOc1ZkOGxUUmZGRGFsNGZaVUcxQ3I5STVtOHY4Y0puMi14S3J2VUhjem1VanJGb2JJZlVNc1pxWEdiazlXQU03eGNlSUtiNjI4M3RIZl9yMFFJTmdDV1c2cDVpeWkxU1E?oc=5",
-     "vremya": "2026-12-17T11:51Z"
-    }
-   ]
-  },
-  {
-   "tema": "CONGRESO en directo, en RTVE Play - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T11:48Z",
-   "poslednee": "2026-12-17T11:48Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRG1xMUVkcW9IT09icGJBTUlESzBnN2g3bG1tVnNNSGFNakp0R29JMU4xeE9JcENXRGM4Yl9XTmY0WVZjalV0cjBpM2VscUpiV2JaWmU4MTJJV2lVc19USTU2YURKT3pNX2llZkxhTlJVNnhqeFhGd1FURi1ibjZKeXNFSlJSa0FJNngyUndzMzFFcDRjQTJ2a04wd0tENGtEUURLQ3RzSQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "CONGRESO en directo, en RTVE Play - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRG1xMUVkcW9IT09icGJBTUlESzBnN2g3bG1tVnNNSGFNakp0R29JMU4xeE9JcENXRGM4Yl9XTmY0WVZjalV0cjBpM2VscUpiV2JaWmU4MTJJV2lVc19USTU2YURKT3pNX2llZkxhTlJVNnhqeFhGd1FURi1ibjZKeXNFSlJSa0FJNngyUndzMzFFcDRjQTJ2a04wd0tENGtEUURLQ3RzSQ?oc=5",
-     "vremya": "2026-12-17T11:48Z"
     }
    ]
   }
