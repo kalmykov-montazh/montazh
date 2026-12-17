@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-17T12:16Z",
+ "obnovleno": "2026-12-17T12:37Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 21 свежих",
-  "RTVE: 5 подходящих из 85 свежих",
-  "El País: 4 подходящих из 22 свежих",
-  "El Mundo: 4 подходящих из 12 свежих",
-  "20minutos: 2 подходящих из 32 свежих",
-  "Europa Press: 2 подходящих из 10 свежих",
+  "EFE: 3 подходящих из 22 свежих",
+  "RTVE: 4 подходящих из 100 свежих",
+  "El País: 2 подходящих из 17 свежих",
+  "El Mundo: 3 подходящих из 10 свежих",
+  "20minutos: 2 подходящих из 34 свежих",
+  "Europa Press: 2 подходящих из 8 свежих",
   "Expansión: 2 подходящих из 3 свежих"
  ],
  "temy": [
@@ -261,6 +261,26 @@
      "zagolovok": "Última hora política en España, en directo hoy: los equipos del Gobierno y el PP con Vox se reúnen para avanzar en el traspaso de poderes - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWVjQ1p1bmx1UWNtZnFpZVY5bnItVXdfYi0zNW95OGEwdmhKTDU3WkJyaVozOV9LSnh6SVF4T0g1SU1MNHhudHljZVhZeHhROExoSTJNQkE3dVRNR0RJY0xSR2JDUUxseWFkck5zTEhXMGhDeHRQNFNMMUJxbWN4cFFmRE1nbUVPSGF5Tmp5bGtyMkRENHdVZ3NxR3BfNjFsdXo1bQ?oc=5",
      "vremya": "2026-12-17T07:27Z"
+    }
+   ]
+  },
+  {
+   "tema": "Nuevas bajadas: la gasolina acumula un abaratamiento del 25% y el diésel anota su nivel más bajo desde julio",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-17T12:09Z",
+   "poslednee": "2026-12-17T12:09Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/nuevas-bajadas-los-combustibles-gasolina-acumula-ya-un-abaratamiento-mas-25-diesel-registra-su-nivel-mas-bajo-desde-finales-julio_7074758_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Nuevas bajadas: la gasolina acumula un abaratamiento del 25% y el diésel anota su nivel más bajo desde julio",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/nuevas-bajadas-los-combustibles-gasolina-acumula-ya-un-abaratamiento-mas-25-diesel-registra-su-nivel-mas-bajo-desde-finales-julio_7074758_0.html",
+     "vremya": "2026-12-17T12:09Z"
     }
    ]
   },
@@ -682,46 +702,6 @@
      "zagolovok": "El Gran Wyoming justifica en su despedida en ‘Cara al show’ ser un “gran tenedor” de pisos: “Mis alquileres son baratos”",
      "ssylka": "https://elpais.com/television/2026-12-17/el-gran-wyoming-justifica-en-su-despedida-en-cara-al-show-ser-un-gran-tenedor-de-pisos-mis-alquileres-son-baratos.html",
      "vremya": "2026-12-17T06:49Z"
-    }
-   ]
-  },
-  {
-   "tema": "Envejecer sin pedir permiso",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-17T06:30Z",
-   "poslednee": "2026-12-17T06:30Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/blogs/1-de-cada10/envejecer-sin-pedir-permiso_7073384_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Envejecer sin pedir permiso",
-     "ssylka": "https://www.20minutos.es/nacional/blogs/1-de-cada10/envejecer-sin-pedir-permiso_7073384_0.html",
-     "vremya": "2026-12-17T06:30Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Congreso de Derecho de la Discapacidad concluye con la Declaración de Madrid",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-17T06:29Z",
-   "poslednee": "2026-12-17T06:29Z",
-   "ssylki": [
-    "https://www.20minutos.es/capaces/iii-congreso-internacional-derecho-discapacidad-concluye-con-declaracion-madrid_7074564_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Congreso de Derecho de la Discapacidad concluye con la Declaración de Madrid",
-     "ssylka": "https://www.20minutos.es/capaces/iii-congreso-internacional-derecho-discapacidad-concluye-con-declaracion-madrid_7074564_0.html",
-     "vremya": "2026-12-17T06:29Z"
     }
    ]
   }
