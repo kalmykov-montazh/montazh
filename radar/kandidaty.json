@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-17T14:18Z",
+ "obnovleno": "2026-12-17T14:38Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 7 подходящих из 34 свежих",
-  "RTVE: 4 подходящих из 100 свежих",
-  "El País: 4 подходящих из 9 свежих",
-  "El Mundo: 3 подходящих из 9 свежих",
-  "20minutos: 6 подходящих из 28 свежих",
-  "Europa Press: 4 подходящих из 7 свежих",
+  "EFE: 8 подходящих из 34 свежих",
+  "RTVE: 3 подходящих из 99 свежих",
+  "El País: 4 подходящих из 12 свежих",
+  "El Mundo: 1 подходящих из 4 свежих",
+  "20minutos: 6 подходящих из 26 свежих",
+  "Europa Press: 4 подходящих из 9 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
@@ -32,7 +32,7 @@
     "https://www.europapress.es/sociedad/noticia-bruselas-multa-1910-millones-tiktok-dano-diseno-adictivo-menores-adultos-vulnerables-20261217120257.html",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oY25zMHJmaUNwdTlSWHVQZ003c3VRUGtqcG5zM0Rvc01FaVR5a2FvY05ocW9FMlpMZ3RRU05jdGhKdHpnWWItVU10WmIwR0drNXA5eXJ0eVFiOEt6RUpVZDBuWEc5X3ZEYVFNanpXT0FsRVk?oc=5",
     "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS1pfTHNXTHpURjAwUFUyVWhkMEk5NWpudWNoWlVsX0Nvc3FtNHNmUS1ISF91bWlEZS1hcTZ5RHYtelRvWVEwLURWYkwyRTRhTTU5S2ExQmNYYTVidm1SeWNnS2JzeTdFNVc3R01tRGVEazRIZ1hlcFoxZFJyRUxJanJZamx5RjVpUUxFYkx3clllVjNOZVY3T2JVTjNlbVphZ085eV8zMWZ6WVlVbnZRamxQOA?oc=5"
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOVdrbVhtaEg4WUprNmlEUXFqdmtreU9WTnAwV3pXMFozSTlaYWlhc3dsTEhIcHhJX1RoT3JzVzZSTVlvUkNSN2JrQlFJVWNGaDUtLVphRHZPOUFDNGc1TlhVQjlIdDVBZEZ3OW54Nmc4d0g5WFg4UkpyRDZwa0lza0tQU21sUnRJUFRtLUNMZ3g0RUpvRUl1QXlVcUVFMWFPVk1lN2RGOFgta2RkY1NrNUlDUmNWYXZIMlB6V1lkV2tmMUNsTUNlcmYxeFpObDNjQ182Q0g3R19mNlZ0Tzc4ODBRUFo?oc=5"
    ],
    "zametki": [
     {
@@ -78,6 +78,12 @@
      "vremya": "2026-12-17T11:23Z"
     },
     {
+     "izd": "RTVE",
+     "zagolovok": "🔸Bruselas impone a TikTok una multa récord de 1.900 millones de euros por su diseño adictivo. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOVdrbVhtaEg4WUprNmlEUXFqdmtreU9WTnAwV3pXMFozSTlaYWlhc3dsTEhIcHhJX1RoT3JzVzZSTVlvUkNSN2JrQlFJVWNGaDUtLVphRHZPOUFDNGc1TlhVQjlIdDVBZEZ3OW54Nmc4d0g5WFg4UkpyRDZwa0lza0tQU21sUnRJUFRtLUNMZ3g0RUpvRUl1QXlVcUVFMWFPVk1lN2RGOFgta2RkY1NrNUlDUmNWYXZIMlB6V1lkV2tmMUNsTUNlcmYxeFpObDNjQ182Q0g3R19mNlZ0Tzc4ODBRUFo?oc=5",
+     "vremya": "2026-12-17T12:49Z"
+    },
+    {
      "izd": "EFE",
      "zagolovok": "Las escasez de citas previas para el NIE propicia reventas por hasta 400 euros - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS1pfTHNXTHpURjAwUFUyVWhkMEk5NWpudWNoWlVsX0Nvc3FtNHNmUS1ISF91bWlEZS1hcTZ5RHYtelRvWVEwLURWYkwyRTRhTTU5S2ExQmNYYTVidm1SeWNnS2JzeTdFNVc3R01tRGVEazRIZ1hlcFoxZFJyRUxJanJZamx5RjVpUUxFYkx3clllVjNOZVY3T2JVTjNlbVphZ085eV8zMWZ6WVlVbnZRamxQOA?oc=5",
@@ -86,7 +92,7 @@
    ]
   },
   {
-   "tema": "El Gobierno de Cantabria retirará al exciclista Óscar Freire el título de hijo predilecto tras la presunta agresión a su exmujer",
+   "tema": "La vivienda vacacional vuelve a crecer en Canarias tras diez meses de descensos - EFE - Agencia de noticias",
    "izdaniy": 5,
    "izdaniya": [
     "20minutos",
@@ -96,7 +102,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-17T08:55Z",
-   "poslednee": "2026-12-17T13:15Z",
+   "poslednee": "2026-12-17T14:18Z",
    "ssylki": [
     "https://www.20minutos.es/deportes/exciclista-oscar-freire-detenido-por-agredir-su-exmujer-tras-una-discusion-vivienda-ella_7074621_0.html",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMEZZVmJOMTRHM2IzbHJDWHRQcWZ2SnBEdFhpWWJVa0NlZ2h4Rjl0YUJ5R3JEN1dYdXBJbG9jSlZiWHJVVlJiLVNrdEhMajFEU1VzU0VzS005Z0MyYWZaZWhqaENac3BWSEVwX0xmbWxHc1ZiQVNnZUt5WEJwV0JaRlA3dnJwTWJ1S3hCN1d0ZGU2Z291MXlvemw2eDNKOXF1SWc?oc=5",
@@ -161,6 +167,12 @@
      "zagolovok": "El Gobierno de Cantabria retirará al exciclista Óscar Freire el título de hijo predilecto tras la presunta agresión a su exmujer",
      "ssylka": "https://www.20minutos.es/deportes/futbol/gobierno-cantabria-retirara-exciclista-oscar-freire-titulo-hijo-predilecto-tras-presunta-agresion-su-exmujer_7074813_0.html",
      "vremya": "2026-12-17T13:15Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La vivienda vacacional vuelve a crecer en Canarias tras diez meses de descensos - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTFVaUHFpVTRaWUVhTExIV1ptUjNyZG0wRWNOMnYydmZjV1Jmd2tFQUlHbWpxRmJKcEs3b3JvbTJjcGdkUmlKOEFSMURxenl2SGpuYVBDVXNCVFhFdXVyLVVvdkhaTTFjdENxc3gzdlRfWDJ6bTBGY3loT0ZvZHRKMGxXQVk3NFJYN0lzWk1fSDdvSUlWbGhOYzJ6bG9WZ3VzdlRuZFFTcnBnNjlocGFiSXRDTTlBS2c?oc=5",
+     "vremya": "2026-12-17T14:18Z"
     }
    ]
   },
@@ -509,6 +521,26 @@
      "zagolovok": "El último pleno parlamentario de 2027, con despedidas y desencuentros tras las elecciones - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNi1GS1Z6V203Qm4wbmxEbW9QLWxKRXFrSW8yejNJSHpNa21kVWp0cWpkTXNMTzFvQzVUQUtZR002Y1FOQ01hcFpxdzBzU29aSmVNUDRDTmZzUmJKaTctQUxKMkxnSEJadVBzdUN1NzlXYW9neFdvMXFuYWNZME5vWlM1Sk9FOExtVXF1c0ZZUWdQbXk5cWtpemdVVmdyOG9SX202ODJ4UGdUcnoyUFBHa2JOZmFTZlB3OVdJcjNRTjhiZw?oc=5",
      "vremya": "2026-12-17T12:49Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno británico defiende la abolición de la Cámara de los Lores para crear otra elegida por sufragio",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-17T12:40Z",
+   "poslednee": "2026-12-17T12:40Z",
+   "ssylki": [
+    "https://elpais.com/internacional/2026-12-17/burnham-defiende-la-abolicion-de-la-camara-de-los-lores-para-crear-otra-elegida-por-sufragio.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Gobierno británico defiende la abolición de la Cámara de los Lores para crear otra elegida por sufragio",
+     "ssylka": "https://elpais.com/internacional/2026-12-17/burnham-defiende-la-abolicion-de-la-camara-de-los-lores-para-crear-otra-elegida-por-sufragio.html",
+     "vremya": "2026-12-17T12:40Z"
     }
    ]
   },
