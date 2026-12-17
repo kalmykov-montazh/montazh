@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-17T08:54Z",
+ "obnovleno": "2026-12-17T09:14Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 19 свежих",
-  "RTVE: 1 подходящих из 58 свежих",
-  "El País: 0 подходящих из 13 свежих",
-  "El Mundo: 3 подходящих из 10 свежих",
-  "20minutos: 1 подходящих из 18 свежих",
-  "Europa Press: 2 подходящих из 8 свежих",
+  "EFE: 1 подходящих из 19 свежих",
+  "RTVE: 1 подходящих из 73 свежих",
+  "El País: 0 подходящих из 17 свежих",
+  "El Mundo: 3 подходящих из 12 свежих",
+  "20minutos: 2 подходящих из 20 свежих",
+  "Europa Press: 0 подходящих из 5 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -64,6 +64,26 @@
      "zagolovok": "Última hora política en España, en directo hoy: los equipos del Gobierno y el PP con Vox se reúnen para avanzar en el traspaso de poderes - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWVjQ1p1bmx1UWNtZnFpZVY5bnItVXdfYi0zNW95OGEwdmhKTDU3WkJyaVozOV9LSnh6SVF4T0g1SU1MNHhudHljZVhZeHhROExoSTJNQkE3dVRNR0RJY0xSR2JDUUxseWFkck5zTEhXMGhDeHRQNFNMMUJxbWN4cFFmRE1nbUVPSGF5Tmp5bGtyMkRENHdVZ3NxR3BfNjFsdXo1bQ?oc=5",
      "vremya": "2026-12-17T07:27Z"
+    }
+   ]
+  },
+  {
+   "tema": "El exciclista Óscar Freire, detenido por agredir a su exmujer tras una discusión en la vivienda de ella",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-17T08:55Z",
+   "poslednee": "2026-12-17T08:55Z",
+   "ssylki": [
+    "https://www.20minutos.es/deportes/exciclista-oscar-freire-detenido-por-agredir-su-exmujer-tras-una-discusion-vivienda-ella_7074621_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El exciclista Óscar Freire, detenido por agredir a su exmujer tras una discusión en la vivienda de ella",
+     "ssylka": "https://www.20minutos.es/deportes/exciclista-oscar-freire-detenido-por-agredir-su-exmujer-tras-una-discusion-vivienda-ella_7074621_0.html",
+     "vremya": "2026-12-17T08:55Z"
     }
    ]
   },
