@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-17T11:56Z",
+ "obnovleno": "2026-12-17T12:16Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 20 свежих",
-  "RTVE: 5 подходящих из 94 свежих",
-  "El País: 6 подходящих из 25 свежих",
-  "El Mundo: 5 подходящих из 12 свежих",
-  "20minutos: 3 подходящих из 27 свежих",
+  "EFE: 3 подходящих из 21 свежих",
+  "RTVE: 5 подходящих из 85 свежих",
+  "El País: 4 подходящих из 22 свежих",
+  "El Mundo: 4 подходящих из 12 свежих",
+  "20minutos: 2 подходящих из 32 свежих",
   "Europa Press: 2 подходящих из 10 свежих",
-  "Expansión: 1 подходящих из 1 свежих"
+  "Expansión: 2 подходящих из 3 свежих"
  ],
  "temy": [
   {
@@ -145,6 +145,42 @@
    ]
   },
   {
+   "tema": "La inflación de la eurozona se modera tres décimas en noviembre, hasta el 3,7%",
+   "izdaniy": 3,
+   "izdaniya": [
+    "EFE",
+    "Expansión",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-17T10:31Z",
+   "poslednee": "2026-12-17T12:10Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanpDYnROZzVtM3NJd1RnVjJkcjlud0c1dHdDRlZMUjFuNzZEcFRXTFNiVzlRVDlsMVRMYW82T1hLMm5YUjF2aU1ubjNmSHFsLXU3ekdMT2h3QTZ6U3Vib0RQWFZrZTBObjlNRDd3Wm9ILUxZYkN2aWdKVWdCcG4yZ21hRWY4NzVYQnhNc3A1ZERmaVJVV3lj?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kcDZveEJkWW14ZVptUVpGMV9XRmNXaENGREVCNnlhVzVlVW04WEtIZE9td2tSMngxeUsydFo4Z2dkaFVhMnByWlhRbTFoYVgyMjNUaUFBQlpqMF9kNHM5YW81a3dXT1k0OTB3LTgySmRhMFJDUEE?oc=5",
+    "https://www.expansion.com/economia/2026/12/17/inflacion-eurozona-modera-tres-decimas-noviembre-3-7.html"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "La inflación de la eurozona se modera al 3,7% y se sitúa cuatro décimas por debajo de la española - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanpDYnROZzVtM3NJd1RnVjJkcjlud0c1dHdDRlZMUjFuNzZEcFRXTFNiVzlRVDlsMVRMYW82T1hLMm5YUjF2aU1ubjNmSHFsLXU3ekdMT2h3QTZ6U3Vib0RQWFZrZTBObjlNRDd3Wm9ILUxZYkN2aWdKVWdCcG4yZ21hRWY4NzVYQnhNc3A1ZERmaVJVV3lj?oc=5",
+     "vremya": "2026-12-17T10:31Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La inflación de la eurozona se moderó tres décimas en noviembre, hasta el 3,7 % - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kcDZveEJkWW14ZVptUVpGMV9XRmNXaENGREVCNnlhVzVlVW04WEtIZE9td2tSMngxeUsydFo4Z2dkaFVhMnByWlhRbTFoYVgyMjNUaUFBQlpqMF9kNHM5YW81a3dXT1k0OTB3LTgySmRhMFJDUEE?oc=5",
+     "vremya": "2026-12-17T10:45Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "La inflación de la eurozona se modera tres décimas en noviembre, hasta el 3,7%",
+     "ssylka": "https://www.expansion.com/economia/2026/12/17/inflacion-eurozona-modera-tres-decimas-noviembre-3-7.html",
+     "vremya": "2026-12-17T12:10Z"
+    }
+   ]
+  },
+  {
    "tema": "Reapertura del AVE entre Madrid y Andalucía: estos son los nuevos protocolos de seguridad, rutas y frecuencias de Renfe, Iryo y Ouigo",
    "izdaniy": 2,
    "izdaniya": [
@@ -169,34 +205,6 @@
      "zagolovok": "Reapertura del AVE entre Madrid y Andalucía: estos son los nuevos protocolos de seguridad, rutas y frecuencias de Renfe, Iryo y Ouigo",
      "ssylka": "https://www.20minutos.es/nacional/reapertura-ave-entre-madrid-andalucia-novedades-rutas-horarios-frecuencias-renfe-iryo-ouigo_7074703_0.html",
      "vremya": "2026-12-17T11:16Z"
-    }
-   ]
-  },
-  {
-   "tema": "La inflación de la eurozona se moderó tres décimas en noviembre, hasta el 3,7 % - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T10:31Z",
-   "poslednee": "2026-12-17T10:45Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanpDYnROZzVtM3NJd1RnVjJkcjlud0c1dHdDRlZMUjFuNzZEcFRXTFNiVzlRVDlsMVRMYW82T1hLMm5YUjF2aU1ubjNmSHFsLXU3ekdMT2h3QTZ6U3Vib0RQWFZrZTBObjlNRDd3Wm9ILUxZYkN2aWdKVWdCcG4yZ21hRWY4NzVYQnhNc3A1ZERmaVJVV3lj?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kcDZveEJkWW14ZVptUVpGMV9XRmNXaENGREVCNnlhVzVlVW04WEtIZE9td2tSMngxeUsydFo4Z2dkaFVhMnByWlhRbTFoYVgyMjNUaUFBQlpqMF9kNHM5YW81a3dXT1k0OTB3LTgySmRhMFJDUEE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "La inflación de la eurozona se modera al 3,7% y se sitúa cuatro décimas por debajo de la española - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanpDYnROZzVtM3NJd1RnVjJkcjlud0c1dHdDRlZMUjFuNzZEcFRXTFNiVzlRVDlsMVRMYW82T1hLMm5YUjF2aU1ubjNmSHFsLXU3ekdMT2h3QTZ6U3Vib0RQWFZrZTBObjlNRDd3Wm9ILUxZYkN2aWdKVWdCcG4yZ21hRWY4NzVYQnhNc3A1ZERmaVJVV3lj?oc=5",
-     "vremya": "2026-12-17T10:31Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La inflación de la eurozona se moderó tres décimas en noviembre, hasta el 3,7 % - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kcDZveEJkWW14ZVptUVpGMV9XRmNXaENGREVCNnlhVzVlVW04WEtIZE9td2tSMngxeUsydFo4Z2dkaFVhMnByWlhRbTFoYVgyMjNUaUFBQlpqMF9kNHM5YW81a3dXT1k0OTB3LTgySmRhMFJDUEE?oc=5",
-     "vremya": "2026-12-17T10:45Z"
     }
    ]
   },
@@ -257,6 +265,26 @@
    ]
   },
   {
+   "tema": "El Gobierno afea a Feijóo que cuestione la cuentas públicas y exige responsabilidad: \"No hace ningún favor a España\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-17T11:54Z",
+   "poslednee": "2026-12-17T11:54Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-gobierno-afea-feijoo-cuestione-cuentas-publicas-exige-responsabilidad-no-hace-ningun-favor-espana-20261217125423.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno afea a Feijóo que cuestione la cuentas públicas y exige responsabilidad: \"No hace ningún favor a España\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-afea-feijoo-cuestione-cuentas-publicas-exige-responsabilidad-no-hace-ningun-favor-espana-20261217125423.html",
+     "vremya": "2026-12-17T11:54Z"
+    }
+   ]
+  },
+  {
    "tema": "Consumo alerta del potencial venenoso de patés vendidos en España y cuatro países europeos - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -279,6 +307,26 @@
      "izd": "EFE",
      "zagolovok": "Consumo alerta del potencial venenoso de patés vendidos en España y cuatro países europeos - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclZoWUhqMGdZYVNFYkhMS0QyVUtjVUp3NnR1cnNnbENhQ3ljT3c5UTUwX2lOR1hiaXRWMjJEVFdQdEJNeUh3czNsLXlFZ3pudWlyMGtlVXpQUHhnRkhyS2ptcmhKUGkxWHMyaXZSXzFHWFBrQ1VEazN6UUtQWGFwQjI0Mm45OWZWSWRnYllkRjY1ZjJja2xJRENtdkNrV19WU2ZMc1B0cGZfZXhKMDdGMGs2cEFsdw?oc=5",
+     "vremya": "2026-12-17T11:51Z"
+    }
+   ]
+  },
+  {
+   "tema": "🤔 ¿La pensión no contributiva es un chollo? - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-17T11:51Z",
+   "poslednee": "2026-12-17T11:51Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BZW9BSTZFYWstRDhHbnk2SUMyc0NIdGhOc1ZkOGxUUmZGRGFsNGZaVUcxQ3I5STVtOHY4Y0puMi14S3J2VUhjem1VanJGb2JJZlVNc1pxWEdiazlXQU03eGNlSUtiNjI4M3RIZl9yMFFJTmdDV1c2cDVpeWkxU1E?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "🤔 ¿La pensión no contributiva es un chollo? - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BZW9BSTZFYWstRDhHbnk2SUMyc0NIdGhOc1ZkOGxUUmZGRGFsNGZaVUcxQ3I5STVtOHY4Y0puMi14S3J2VUhjem1VanJGb2JJZlVNc1pxWEdiazlXQU03eGNlSUtiNjI4M3RIZl9yMFFJTmdDV1c2cDVpeWkxU1E?oc=5",
      "vremya": "2026-12-17T11:51Z"
     }
    ]
@@ -674,66 +722,6 @@
      "zagolovok": "El Congreso de Derecho de la Discapacidad concluye con la Declaración de Madrid",
      "ssylka": "https://www.20minutos.es/capaces/iii-congreso-internacional-derecho-discapacidad-concluye-con-declaracion-madrid_7074564_0.html",
      "vremya": "2026-12-17T06:29Z"
-    }
-   ]
-  },
-  {
-   "tema": "La compra de viviendas cae 20% en 2026, pero los precios no bajan - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T06:15Z",
-   "poslednee": "2026-12-17T06:15Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUHA4X2ZHc3VlX0NFaERPcUhsY1pwc1dYWm41MnZOWFFxQmJ3U0lxVF90UDZGMVdDR0pYSlZtSHRhMVBpTDVLdVZyLV9ya2x6a3hSM1dDMU5PcU5Pc1BHNnotOEpBUnlNQ3ZoUGtEbEJnUTlfNVRWR19FZW1oNW4xY18tRmdRYnI1WkRkWVBWdXJ5Z1B0NlVIcWpfc01QZG9PU1pRdkw2VzhTa1JaVklidXQybEtIYmFyMzdTZXFpQ1dOdw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "La compra de viviendas cae 20% en 2026, pero los precios no bajan - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUHA4X2ZHc3VlX0NFaERPcUhsY1pwc1dYWm41MnZOWFFxQmJ3U0lxVF90UDZGMVdDR0pYSlZtSHRhMVBpTDVLdVZyLV9ya2x6a3hSM1dDMU5PcU5Pc1BHNnotOEpBUnlNQ3ZoUGtEbEJnUTlfNVRWR19FZW1oNW4xY18tRmdRYnI1WkRkWVBWdXJ5Z1B0NlVIcWpfc01QZG9PU1pRdkw2VzhTa1JaVklidXQybEtIYmFyMzdTZXFpQ1dOdw?oc=5",
-     "vremya": "2026-12-17T06:15Z"
-    }
-   ]
-  },
-  {
-   "tema": "El sueldo de Louzán pasa de 400.000 euros: más de 4 veces el del presidente del Gobierno... aunque menos que el de Rubiales",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-17T06:07Z",
-   "poslednee": "2026-12-17T06:07Z",
-   "ssylki": [
-    "https://www.20minutos.es/deportes/futbol/sueldo-louzan-pasa-400-000-euros-mas-cuatro-veces-presidente-gobierno-aunque-menos-que-rubiales_7074533_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El sueldo de Louzán pasa de 400.000 euros: más de 4 veces el del presidente del Gobierno... aunque menos que el de Rubiales",
-     "ssylka": "https://www.20minutos.es/deportes/futbol/sueldo-louzan-pasa-400-000-euros-mas-cuatro-veces-presidente-gobierno-aunque-menos-que-rubiales_7074533_0.html",
-     "vremya": "2026-12-17T06:07Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno vasco moviliza 1.000 millones de capital privado en el primer año de su plan de inversión empresarial",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-17T06:02Z",
-   "poslednee": "2026-12-17T06:02Z",
-   "ssylki": [
-    "https://www.expansion.com/empresas/2026/12/17/gobierno-vasco-moviliza-1-000-millones-capital-privado-primer-ano-plan-inversion-empresarial.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "El Gobierno vasco moviliza 1.000 millones de capital privado en el primer año de su plan de inversión empresarial",
-     "ssylka": "https://www.expansion.com/empresas/2026/12/17/gobierno-vasco-moviliza-1-000-millones-capital-privado-primer-ano-plan-inversion-empresarial.html",
-     "vremya": "2026-12-17T06:02Z"
     }
    ]
   }
