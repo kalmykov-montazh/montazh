@@ -279,7 +279,16 @@ def spec_box(a, lang='ru'):
     i, t, d, btn = SPEC[k][1 if lang == 'uk' else 0]
     return (f'<div class="card" style="background:#16294a;color:#fff;border:2px solid #d4a24c"><h2 style="margin-top:0;color:#f5c518">{i} {esc(t)}</h2>'
             f'<p style="margin:0 0 14px">{esc(d)}</p>'
-            f'<a class="go" href="/go/{k}?src=st_spec" target="_blank" rel="noopener">{esc(btn)} →</a></div>\n')
+            f'<a class="go" href="/go/{k}?src=st_spec" target="_blank" rel="noopener">{esc(btn)} →</a>{calc_link(k, lang)}</div>\n')
+
+# 17.12.2026: калькуляторы (tools/kalkulyatory_build.py) — второй кнопкой в блоке специалиста
+CALC = {'rastamozhka': ('/kalkulyator/rastamozhka/', 'Посчитать растаможку', 'Порахувати розмитнення'),
+        'iberdrola': ('/kalkulyator/svet/', 'Посчитать свой счёт за свет', 'Порахувати свій рахунок за світло')}
+def calc_link(k, lang):
+    if k not in CALC: return ''
+    u, ru, ua = CALC[k]
+    return (f' <a class="go" href="{u}{"ua" if lang == "uk" else ""}" style="background:#fff;color:#16294a;box-shadow:none;border:1px solid #d4a24c">'
+            f'{ua if lang == "uk" else ru} →</a>')
 
 # 17.12.2026: блок доверия для Google и нейросетей — когда проверено, кто автор, на что опирается.
 # Поле «sources:» в шапке .md: «Название | https://…; Название | https://…»
