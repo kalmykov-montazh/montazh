@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-17T16:39Z",
+ "obnovleno": "2026-12-17T17:00Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 3 подходящих из 32 свежих",
-  "RTVE: 4 подходящих из 100 свежих",
-  "El País: 3 подходящих из 17 свежих",
-  "El Mundo: 0 подходящих из 6 свежих",
-  "20minutos: 0 подходящих из 23 свежих",
+  "RTVE: 6 подходящих из 100 свежих",
+  "El País: 2 подходящих из 15 свежих",
+  "El Mundo: 0 подходящих из 5 свежих",
+  "20minutos: 0 подходящих из 21 свежих",
   "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -22,31 +22,18 @@
     "Europa Press",
     "RTVE"
    ],
-   "pervoe": "2026-12-17T11:00Z",
+   "pervoe": "2026-12-17T11:01Z",
    "poslednee": "2026-12-17T13:36Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNXpaazVDQnhfQ2JkVlZjejRvZEZxcTctY2w4bVE0N3FweWNILXpGUF8xM1F3WEY1aDBPTy1SMW81czFETjFPa1NnMkpzOThlWGJRa0tlQ243eV96enNoakhDdG9Ja01MaWxkVjBlUER0UHdXXzNLZW1LZGpJc01DbGgxUWZUVzBzUTEtb1R4N2YyVHpNSWJuUUtFWXdESHBBTnpabWtkRTJWbjJrU2JnbS1RbFJINDY2d0IzQlBSbzZrOEVWdGlQS0wzejlkdjdib2dN?oc=5",
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNXpaazVDQnhfQ2JkVlZjejRvZEZxcTctY2w4bVE0N3FweWNILXpGUF8xM1F3WEY1aDBPTy1SMW81czFETjFPa1NnMkpzOThlWGJRa0tlQ243eV96enNoakhDdG9Ja01MaWxkVjBlUER0UHdXXzNLZW1LZGpJc01DbGgxUWZUVzBzUTEtb1R4N2YyVHpNSWJuUUtFWXdESHBBTnpabWtkRTJWbjJrU2JnbS1RbFJINDY2d0IzQlBSbzZrOEVWdGlQS0wzejlkdjdib2dN?oc=5",
     "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html",
     "https://www.20minutos.es/internacional/multa-record-bruselas-tiktok-por-su-diseno-adictivo-aplicacion-funciona-como-una-tragaperras_7074588_0.html",
     "https://www.europapress.es/sociedad/noticia-bruselas-multa-1910-millones-tiktok-dano-diseno-adictivo-menores-adultos-vulnerables-20261217120257.html",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oY25zMHJmaUNwdTlSWHVQZ003c3VRUGtqcG5zM0Rvc01FaVR5a2FvY05ocW9FMlpMZ3RRU05jdGhKdHpnWWItVU10WmIwR0drNXA5eXJ0eVFiOEt6RUpVZDBuWEc5X3ZEYVFNanpXT0FsRVk?oc=5",
     "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html",
-    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOVdrbVhtaEg4WUprNmlEUXFqdmtreU9WTnAwV3pXMFozSTlaYWlhc3dsTEhIcHhJX1RoT3JzVzZSTVlvUkNSN2JrQlFJVWNGaDUtLVphRHZPOUFDNGc1TlhVQjlIdDVBZEZ3OW54Nmc4d0g5WFg4UkpyRDZwa0lza0tQU21sUnRJUFRtLUNMZ3g0RUpvRUl1QXlVcUVFMWFPVk1lN2RGOFgta2RkY1NrNUlDUmNWYXZIMlB6V1lkV2tmMUNsTUNlcmYxeFpObDNjQ182Q0g3R19mNlZ0Tzc4ODBRUFo?oc=5"
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOVdrbVhtaEg4WUprNmlEUXFqdmtreU9WTnAwV3pXMFozSTlaYWlhc3dsTEhIcHhJX1RoT3JzVzZSTVlvUkNSN2JrQlFJVWNGaDUtLVphRHZPOUFDNGc1TlhVQjlIdDVBZEZ3OW54Nmc4d0g5WFg4UkpyRDZwa0lza0tQU21sUnRJUFRtLUNMZ3g0RUpvRUl1QXlVcUVFMWFPVk1lN2RGOFgta2RkY1NrNUlDUmNWYXZIMlB6V1lkV2tmMUNsTUNlcmYxeFpObDNjQ182Q0g3R19mNlZ0Tzc4ODBRUFo?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS1pfTHNXTHpURjAwUFUyVWhkMEk5NWpudWNoWlVsX0Nvc3FtNHNmUS1ISF91bWlEZS1hcTZ5RHYtelRvWVEwLURWYkwyRTRhTTU5S2ExQmNYYTVidm1SeWNnS2JzeTdFNVc3R01tRGVEazRIZ1hlcFoxZFJyRUxJanJZamx5RjVpUUxFYkx3clllVjNOZVY3T2JVTjNlbVphZ085eV8zMWZ6WVlVbnZRamxQOA?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Bruselas impone a TikTok una multa récord de 1.900 millones de euros por el diseño adictivo de su plataforma - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNXpaazVDQnhfQ2JkVlZjejRvZEZxcTctY2w4bVE0N3FweWNILXpGUF8xM1F3WEY1aDBPTy1SMW81czFETjFPa1NnMkpzOThlWGJRa0tlQ243eV96enNoakhDdG9Ja01MaWxkVjBlUER0UHdXXzNLZW1LZGpJc01DbGgxUWZUVzBzUTEtb1R4N2YyVHpNSWJuUUtFWXdESHBBTnpabWtkRTJWbjJrU2JnbS1RbFJINDY2d0IzQlBSbzZrOEVWdGlQS0wzejlkdjdib2dN?oc=5",
-     "vremya": "2026-12-17T11:00Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Bruselas impone a TikTok una multa récord de 1.900 millones de euros por su diseño adictivo - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNXpaazVDQnhfQ2JkVlZjejRvZEZxcTctY2w4bVE0N3FweWNILXpGUF8xM1F3WEY1aDBPTy1SMW81czFETjFPa1NnMkpzOThlWGJRa0tlQ243eV96enNoakhDdG9Ja01MaWxkVjBlUER0UHdXXzNLZW1LZGpJc01DbGgxUWZUVzBzUTEtb1R4N2YyVHpNSWJuUUtFWXdESHBBTnpabWtkRTJWbjJrU2JnbS1RbFJINDY2d0IzQlBSbzZrOEVWdGlQS0wzejlkdjdib2dN?oc=5",
-     "vremya": "2026-12-17T11:00Z"
-    },
     {
      "izd": "El País",
      "zagolovok": "Bruselas multa a TikTok con 1.900 millones por ignorar el diseño adictivo de su ‘app’: “Funciona como una tragaperras”",
@@ -171,19 +158,20 @@
    ]
   },
   {
-   "tema": "'VIVIENDA' es la palabra del año 2026 para la FundéuRAE. - RTVE Stories",
+   "tema": "💸Paqui denuncia que el constructor que contrató para reformar una vivienda le ha estafado 21.000€, afirma que le ha arruinado su jubilación. - RTVE Stories",
    "izdaniy": 2,
    "izdaniya": [
     "EFE",
     "RTVE"
    ],
    "pervoe": "2026-12-17T12:36Z",
-   "poslednee": "2026-12-17T15:06Z",
+   "poslednee": "2026-12-17T16:21Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSUJ2Qm1vT1VYSmdTNTVTd2F1dXhZa252cndzaHhETHFiU1BIZDEyUEVhQTVKUktfc2J0bmZEdTl6WGRjRmhwLUFSVFlKbERZUThyVW9SaHZVWGxPekcwX3dEaVBSOFhRZHFCeTREOVBpdl9OUGhDUkM2YjE4bXN3aWw3dUJmOVpsWWt1MDZWaFVYVE0yc3F6TA?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzZOZmRWbENFWDZGcHlBU3ZTV1pndENUWU1rR25BanFIU1VpWS1tR0RUTE1LRlU2MjcyTFB0bmtPY1pORnA1ajRvTDE2R29neWVqR3BicWVpUHNRUlA1V1lOdmV4QjBxNUNDTFRVUmVXRTNtXzVTRENVTk81bUxwLURn?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTFVaUHFpVTRaWUVhTExIV1ptUjNyZG0wRWNOMnYydmZjV1Jmd2tFQUlHbWpxRmJKcEs3b3JvbTJjcGdkUmlKOEFSMURxenl2SGpuYVBDVXNCVFhFdXVyLVVvdkhaTTFjdENxc3gzdlRfWDJ6bTBGY3loT0ZvZHRKMGxXQVk3NFJYN0lzWk1fSDdvSUlWbGhOYzJ6bG9WZ3VzdlRuZFFTcnBnNjlocGFiSXRDTTlBS2c?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZE9ZTnBOVl8xei1JbFAwWHZwV0YwVVp0akZYbm1kRzN4b1FGa3ptV1R3YmZwalcyZ2J3cVRTZmwxMGtpZ2JQRnMxQm9iQm9hWm5aX095VG9ndl9vZW5ka1FpODhkUjJiTnMxV3FIX0RNcTZrd0VfRXgyU0NJbEVKNmNjR2s4elJDcmZyZjg0RUpqWUhnTmYwc0dZR0o?oc=5"
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZE9ZTnBOVl8xei1JbFAwWHZwV0YwVVp0akZYbm1kRzN4b1FGa3ptV1R3YmZwalcyZ2J3cVRTZmwxMGtpZ2JQRnMxQm9iQm9hWm5aX095VG9ndl9vZW5ka1FpODhkUjJiTnMxV3FIX0RNcTZrd0VfRXgyU0NJbEVKNmNjR2s4elJDcmZyZjg0RUpqWUhnTmYwc0dZR0o?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMnZwbHI0WEdZSDEzd2dabVhJbVNuY1NtUm1sM3M5RGRhMlhFNGVuY0l3bFMwdVFNQnJ0Z3RCeTFlMWFOZmlXU05FdHRmQUN6N3dULVlXRnlGREs3TFJYZFQ1OV9KZms4VXk4ZDJEZFVxejN0Wm9BeFJFR1FBc3hQcXZTX2I0NW5W?oc=5"
    ],
    "zametki": [
     {
@@ -209,6 +197,12 @@
      "zagolovok": "'VIVIENDA' es la palabra del año 2026 para la FundéuRAE. - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZE9ZTnBOVl8xei1JbFAwWHZwV0YwVVp0akZYbm1kRzN4b1FGa3ptV1R3YmZwalcyZ2J3cVRTZmwxMGtpZ2JQRnMxQm9iQm9hWm5aX095VG9ndl9vZW5ka1FpODhkUjJiTnMxV3FIX0RNcTZrd0VfRXgyU0NJbEVKNmNjR2s4elJDcmZyZjg0RUpqWUhnTmYwc0dZR0o?oc=5",
      "vremya": "2026-12-17T15:06Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "💸Paqui denuncia que el constructor que contrató para reformar una vivienda le ha estafado 21.000€, afirma que le ha arruinado su jubilación. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMnZwbHI0WEdZSDEzd2dabVhJbVNuY1NtUm1sM3M5RGRhMlhFNGVuY0l3bFMwdVFNQnJ0Z3RCeTFlMWFOZmlXU05FdHRmQUN6N3dULVlXRnlGREs3TFJYZFQ1OV9KZms4VXk4ZDJEZFVxejN0Wm9BeFJFR1FBc3hQcXZTX2I0NW5W?oc=5",
+     "vremya": "2026-12-17T16:21Z"
     }
    ]
   },
@@ -265,34 +259,6 @@
      "zagolovok": "Consumo alerta de varios patés con semillas venenosas vendidos en España y otros cuatro países europeos",
      "ssylka": "https://elpais.com/sociedad/2026-12-17/consumo-alerta-de-varios-pates-con-semillas-venenosas-vendidos-en-espana-y-otros-cuatro-paises-europeos.html",
      "vremya": "2026-12-17T12:12Z"
-    }
-   ]
-  },
-  {
-   "tema": "La inflación de la eurozona se modera tres décimas en noviembre, hasta el 3,7%",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "Expansión"
-   ],
-   "pervoe": "2026-12-17T10:45Z",
-   "poslednee": "2026-12-17T12:10Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kcDZveEJkWW14ZVptUVpGMV9XRmNXaENGREVCNnlhVzVlVW04WEtIZE9td2tSMngxeUsydFo4Z2dkaFVhMnByWlhRbTFoYVgyMjNUaUFBQlpqMF9kNHM5YW81a3dXT1k0OTB3LTgySmRhMFJDUEE?oc=5",
-    "https://www.expansion.com/economia/2026/12/17/inflacion-eurozona-modera-tres-decimas-noviembre-3-7.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La inflación de la eurozona se moderó tres décimas en noviembre, hasta el 3,7 % - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kcDZveEJkWW14ZVptUVpGMV9XRmNXaENGREVCNnlhVzVlVW04WEtIZE9td2tSMngxeUsydFo4Z2dkaFVhMnByWlhRbTFoYVgyMjNUaUFBQlpqMF9kNHM5YW81a3dXT1k0OTB3LTgySmRhMFJDUEE?oc=5",
-     "vremya": "2026-12-17T10:45Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "La inflación de la eurozona se modera tres décimas en noviembre, hasta el 3,7%",
-     "ssylka": "https://www.expansion.com/economia/2026/12/17/inflacion-eurozona-modera-tres-decimas-noviembre-3-7.html",
-     "vremya": "2026-12-17T12:10Z"
     }
    ]
   },
@@ -360,6 +326,40 @@
      "zagolovok": "Bellido augura nerviosismo y crispación ante las próximas elecciones de mayo - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNmQ1QUhXb04ydFR6R3kycnJjckhtVzRjWTlyeDBVUlJVTWpDeDhGYTRBRFJZUjBBcUZtRG52QWxaa0xRMFJMZjdqWURCVmNVNjQ1YTVERFIxR0pLMTZKV1l6Sl90QnJSV2F2VGRFWlUwS0MxZThUT3NaNDNORjRkZmtfcw?oc=5",
      "vremya": "2026-12-17T15:36Z"
+    }
+   ]
+  },
+  {
+   "tema": "❌Suciedad, crisis de asma, acumulación de polvo, así están los menores de algunos colegios de Bilbao tras los 86 días seguidos de huelga de las trabajadoras de la limpieza municipal. - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-17T12:25Z",
+   "poslednee": "2026-12-17T15:19Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaDRNWFU3WTE3ZzFsYURNZXVTRENfVEVBWlByYzRjQlg0Z0o1MFV6d2c3dVZyYVhNaEMzMmFkUS05TURZVUY1RkNTcU5aRm5XYmt6SkF6bmdCQVlaOFROd1RCbl91SENuN01XZExRcGppOTFDbVFMdkxGaWRMUVZtWFQ0Y0xqRXRQUTE4UWFCUzdHY3VYV29NSWtTbUxzelhXS0Y4ZUlqZERuTXJ0bnVCazRVRTR3bDJpRk1VUEszelBzY3NsQm9OemxzSFRDSldRdzFhLXdwU0g?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZTmljbUVfdmhuR3dFU1hBa1hJekppcm9RSzVfVGpjcGRNN1Q4cTZvQ2xnNzI0dTF0SVoxN3RZc29udXRyUnp2RXBlUi1hRXZCRzZwQld4LUhialEtVHFIUG1kOWdzQ3AxY3pvcDgzdXZueW51OWpKdkV0bGNrMDQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb20yaTdVdmZ6d0pXb1BOeWY0LTVDVngtTUJMaHRjRlVzVjdtLTlMVGhyVjZDUlFYcUE2ZDZLOGJxbkNTMHA3ZVJKZGpzUXY3NkRCTWt4MTRkZVV4TjQ4RmJMa0UtcFMza3N4VldjOXViYnFmdDU3VHFUaVg2dGxVajVBWktLdm9T?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Manu Sánchez convoca un Consejo de Ministros extraordinario en 'El perro andaluz' con Miguel Angel Revilla - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaDRNWFU3WTE3ZzFsYURNZXVTRENfVEVBWlByYzRjQlg0Z0o1MFV6d2c3dVZyYVhNaEMzMmFkUS05TURZVUY1RkNTcU5aRm5XYmt6SkF6bmdCQVlaOFROd1RCbl91SENuN01XZExRcGppOTFDbVFMdkxGaWRMUVZtWFQ0Y0xqRXRQUTE4UWFCUzdHY3VYV29NSWtTbUxzelhXS0Y4ZUlqZERuTXJ0bnVCazRVRTR3bDJpRk1VUEszelBzY3NsQm9OemxzSFRDSldRdzFhLXdwU0g?oc=5",
+     "vremya": "2026-12-17T12:25Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "😅 Manu Sánchez: \"Por lo que sea, si hubiera bailado 15 días, esto lo habríamos sabido antes de ir a las elecciones\". - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZTmljbUVfdmhuR3dFU1hBa1hJekppcm9RSzVfVGpjcGRNN1Q4cTZvQ2xnNzI0dTF0SVoxN3RZc29udXRyUnp2RXBlUi1hRXZCRzZwQld4LUhialEtVHFIUG1kOWdzQ3AxY3pvcDgzdXZueW51OWpKdkV0bGNrMDQ?oc=5",
+     "vremya": "2026-12-17T12:56Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "❌Suciedad, crisis de asma, acumulación de polvo, así están los menores de algunos colegios de Bilbao tras los 86 días seguidos de huelga de las trabajadoras de la limpieza municipal. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb20yaTdVdmZ6d0pXb1BOeWY0LTVDVngtTUJMaHRjRlVzVjdtLTlMVGhyVjZDUlFYcUE2ZDZLOGJxbkNTMHA3ZVJKZGpzUXY3NkRCTWt4MTRkZVV4TjQ4RmJMa0UtcFMza3N4VldjOXViYnFmdDU3VHFUaVg2dGxVajVBWktLdm9T?oc=5",
+     "vremya": "2026-12-17T15:19Z"
     }
    ]
   },
@@ -551,33 +551,6 @@
    ]
   },
   {
-   "tema": "😅 Manu Sánchez: \"Por lo que sea, si hubiera bailado 15 días, esto lo habríamos sabido antes de ir a las elecciones\". - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T12:25Z",
-   "poslednee": "2026-12-17T12:56Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaDRNWFU3WTE3ZzFsYURNZXVTRENfVEVBWlByYzRjQlg0Z0o1MFV6d2c3dVZyYVhNaEMzMmFkUS05TURZVUY1RkNTcU5aRm5XYmt6SkF6bmdCQVlaOFROd1RCbl91SENuN01XZExRcGppOTFDbVFMdkxGaWRMUVZtWFQ0Y0xqRXRQUTE4UWFCUzdHY3VYV29NSWtTbUxzelhXS0Y4ZUlqZERuTXJ0bnVCazRVRTR3bDJpRk1VUEszelBzY3NsQm9OemxzSFRDSldRdzFhLXdwU0g?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZTmljbUVfdmhuR3dFU1hBa1hJekppcm9RSzVfVGpjcGRNN1Q4cTZvQ2xnNzI0dTF0SVoxN3RZc29udXRyUnp2RXBlUi1hRXZCRzZwQld4LUhialEtVHFIUG1kOWdzQ3AxY3pvcDgzdXZueW51OWpKdkV0bGNrMDQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Manu Sánchez convoca un Consejo de Ministros extraordinario en 'El perro andaluz' con Miguel Angel Revilla - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaDRNWFU3WTE3ZzFsYURNZXVTRENfVEVBWlByYzRjQlg0Z0o1MFV6d2c3dVZyYVhNaEMzMmFkUS05TURZVUY1RkNTcU5aRm5XYmt6SkF6bmdCQVlaOFROd1RCbl91SENuN01XZExRcGppOTFDbVFMdkxGaWRMUVZtWFQ0Y0xqRXRQUTE4UWFCUzdHY3VYV29NSWtTbUxzelhXS0Y4ZUlqZERuTXJ0bnVCazRVRTR3bDJpRk1VUEszelBzY3NsQm9OemxzSFRDSldRdzFhLXdwU0g?oc=5",
-     "vremya": "2026-12-17T12:25Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "😅 Manu Sánchez: \"Por lo que sea, si hubiera bailado 15 días, esto lo habríamos sabido antes de ir a las elecciones\". - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZTmljbUVfdmhuR3dFU1hBa1hJekppcm9RSzVfVGpjcGRNN1Q4cTZvQ2xnNzI0dTF0SVoxN3RZc29udXRyUnp2RXBlUi1hRXZCRzZwQld4LUhialEtVHFIUG1kOWdzQ3AxY3pvcDgzdXZueW51OWpKdkV0bGNrMDQ?oc=5",
-     "vremya": "2026-12-17T12:56Z"
-    }
-   ]
-  },
-  {
    "tema": "La DGT prevé cerca de 24 millones de desplazamientos por carretera esta Navidad, cuyo operativo empieza este viernes",
    "izdaniy": 1,
    "izdaniya": [
@@ -701,6 +674,26 @@
      "zagolovok": "⚖️ Jesús Cintora: \"Ancianos, cuiden sus carteras: el corrupto Aldama va a hacer trabajos comunitarios en una residencia de mayores de la Orden de Santa Teresa de Calcuta\". - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iUlN6TVRPbXpwcHNzWHZJZTdsWEM0TFpmb2l6aXpxWG05X3oteVpXNVdQazQ0SXNrQzhydE92WWNod1E4T3I5ZkxjMThMUFdJSHRlR0c5VW5ydElyT0FMTkVEdGN5RWVaU3gxT1pQbG9YSEFFdF95NzI5WlNqSjA?oc=5",
      "vremya": "2026-12-17T12:14Z"
+    }
+   ]
+  },
+  {
+   "tema": "La inflación de la eurozona se modera tres décimas en noviembre, hasta el 3,7%",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Expansión"
+   ],
+   "pervoe": "2026-12-17T12:10Z",
+   "poslednee": "2026-12-17T12:10Z",
+   "ssylki": [
+    "https://www.expansion.com/economia/2026/12/17/inflacion-eurozona-modera-tres-decimas-noviembre-3-7.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Expansión",
+     "zagolovok": "La inflación de la eurozona se modera tres décimas en noviembre, hasta el 3,7%",
+     "ssylka": "https://www.expansion.com/economia/2026/12/17/inflacion-eurozona-modera-tres-decimas-noviembre-3-7.html",
+     "vremya": "2026-12-17T12:10Z"
     }
    ]
   },
@@ -901,26 +894,6 @@
      "zagolovok": "La Seguridad Social lo confirma: si un pensionista fallece, la pensión de ese mes se paga completa y la parte proporcional de la paga extra es para los herederos",
      "ssylka": "https://www.expansion.com/economia/2026/12/17/seguridad-social-confirma-pensionista-fallece-pension-ese-mes-paga-completa-parte-proporcional-paga-extra-herederos.html",
      "vremya": "2026-12-17T11:09Z"
-    }
-   ]
-  },
-  {
-   "tema": "Cáritas Navarra incrementa sus ayudas directas en 2026 un 95 % - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T10:41Z",
-   "poslednee": "2026-12-17T10:41Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWHIxUlVUaE9XYVVRQkZNRm5FcDAyZmJCSGZjMXhiQk1VTTF5QTJnemczbjhKZVU3QTBlam5ET2RkNndMZU4tWXVFTVFLTDFmdHU0Nl9HN0dVb3pfdy1NWUdINjM1Zi1scnQ1T1NwLWdyVWQ3dExvZW92d2FNVUROWVNGamlnUmVjakpRNFdHWUhfSnlsVUpPYVZqaW1XZDVmT3V6VUVEUlZoMWFxNWpzampHRQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Cáritas Navarra incrementa sus ayudas directas en 2026 un 95 % - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWHIxUlVUaE9XYVVRQkZNRm5FcDAyZmJCSGZjMXhiQk1VTTF5QTJnemczbjhKZVU3QTBlam5ET2RkNndMZU4tWXVFTVFLTDFmdHU0Nl9HN0dVb3pfdy1NWUdINjM1Zi1scnQ1T1NwLWdyVWQ3dExvZW92d2FNVUROWVNGamlnUmVjakpRNFdHWUhfSnlsVUpPYVZqaW1XZDVmT3V6VUVEUlZoMWFxNWpzampHRQ?oc=5",
-     "vremya": "2026-12-17T10:41Z"
     }
    ]
   }
