@@ -71,6 +71,7 @@ const SERVICES = {
   gocity: 'https://clk.tradedoubler.com/click?p=383652&a=3512101',       // Go City — городские карты музеев
   trainline: 'https://clk.tradedoubler.com/click?p=374691&a=3512101',    // Trainline — поезда по Европе
   saily: 'https://clk.tradedoubler.com/click?p=391440&a=3512101',        // Saily — eSIM от Nord
+  uphone: 'https://addrevenue.io/t?a=988815&c=3472925',                   // 17.12.2026 uPhone — eSIM для 200+ стран (Addrevenue, одобрен на всех 6 площадках), 10 % с покупки
   ecoflow: 'https://clk.tradedoubler.com/click?p=361163&a=3512101',      // EcoFlow — зарядные станции
   electrolux: 'https://clk.tradedoubler.com/click?p=396967&a=3512101',   // Electrolux — бытовая техника
   philips: 'https://clk.tradedoubler.com/click?p=402068&a=3512101',      // Philips — техника для дома, аэрогрили
