@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-17T10:55Z",
+ "obnovleno": "2026-12-17T11:15Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 22 свежих",
-  "RTVE: 4 подходящих из 99 свежих",
-  "El País: 3 подходящих из 15 свежих",
-  "El Mundo: 2 подходящих из 12 свежих",
-  "20minutos: 5 подходящих из 25 свежих",
-  "Europa Press: 0 подходящих из 10 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "EFE: 4 подходящих из 21 свежих",
+  "RTVE: 5 подходящих из 100 свежих",
+  "El País: 5 подходящих из 20 свежих",
+  "El Mundo: 2 подходящих из 11 свежих",
+  "20minutos: 5 подходящих из 28 свежих",
+  "Europa Press: 1 подходящих из 10 свежих",
+  "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
   {
@@ -74,6 +74,42 @@
      "zagolovok": "Vivienda, palabra del año 2026 para la FundéuRAE",
      "ssylka": "https://www.elmundo.es/cultura/2026/12/17/6b23b69f21efa0ea5e8b45d1.html",
      "vremya": "2026-12-17T10:17Z"
+    }
+   ]
+  },
+  {
+   "tema": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables",
+   "izdaniy": 3,
+   "izdaniya": [
+    "20minutos",
+    "El País",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-17T11:01Z",
+   "poslednee": "2026-12-17T11:02Z",
+   "ssylki": [
+    "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html",
+    "https://www.20minutos.es/internacional/multa-record-bruselas-tiktok-por-su-diseno-adictivo-aplicacion-funciona-como-una-tragaperras_7074588_0.html",
+    "https://www.europapress.es/sociedad/noticia-bruselas-multa-1910-millones-tiktok-dano-diseno-adictivo-menores-adultos-vulnerables-20261217120257.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Bruselas multa a TikTok con 1.900 millones por ignorar el diseño adictivo de su ‘app’: “Funciona como una tragaperras”",
+     "ssylka": "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html",
+     "vremya": "2026-12-17T11:01Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Multa récord de Bruselas a Tiktok por su diseño adictivo: \"La 'app' funciona como una tragaperras\"",
+     "ssylka": "https://www.20minutos.es/internacional/multa-record-bruselas-tiktok-por-su-diseno-adictivo-aplicacion-funciona-como-una-tragaperras_7074588_0.html",
+     "vremya": "2026-12-17T11:02Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables",
+     "ssylka": "https://www.europapress.es/sociedad/noticia-bruselas-multa-1910-millones-tiktok-dano-diseno-adictivo-menores-adultos-vulnerables-20261217120257.html",
+     "vremya": "2026-12-17T11:02Z"
     }
    ]
   },
@@ -162,6 +198,46 @@
    ]
   },
   {
+   "tema": "La Seguridad Social lo confirma: si un pensionista fallece, la pensión de ese mes se paga completa y la parte proporcional de la paga extra es para los herederos",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Expansión"
+   ],
+   "pervoe": "2026-12-17T11:09Z",
+   "poslednee": "2026-12-17T11:09Z",
+   "ssylki": [
+    "https://www.expansion.com/economia/2026/12/17/seguridad-social-confirma-pensionista-fallece-pension-ese-mes-paga-completa-parte-proporcional-paga-extra-herederos.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Expansión",
+     "zagolovok": "La Seguridad Social lo confirma: si un pensionista fallece, la pensión de ese mes se paga completa y la parte proporcional de la paga extra es para los herederos",
+     "ssylka": "https://www.expansion.com/economia/2026/12/17/seguridad-social-confirma-pensionista-fallece-pension-ese-mes-paga-completa-parte-proporcional-paga-extra-herederos.html",
+     "vremya": "2026-12-17T11:09Z"
+    }
+   ]
+  },
+  {
+   "tema": "Cáritas Navarra incrementa sus ayudas directas en 2026 un 95 % - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-17T10:41Z",
+   "poslednee": "2026-12-17T10:41Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWHIxUlVUaE9XYVVRQkZNRm5FcDAyZmJCSGZjMXhiQk1VTTF5QTJnemczbjhKZVU3QTBlam5ET2RkNndMZU4tWXVFTVFLTDFmdHU0Nl9HN0dVb3pfdy1NWUdINjM1Zi1scnQ1T1NwLWdyVWQ3dExvZW92d2FNVUROWVNGamlnUmVjakpRNFdHWUhfSnlsVUpPYVZqaW1XZDVmT3V6VUVEUlZoMWFxNWpzampHRQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Cáritas Navarra incrementa sus ayudas directas en 2026 un 95 % - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWHIxUlVUaE9XYVVRQkZNRm5FcDAyZmJCSGZjMXhiQk1VTTF5QTJnemczbjhKZVU3QTBlam5ET2RkNndMZU4tWXVFTVFLTDFmdHU0Nl9HN0dVb3pfdy1NWUdINjM1Zi1scnQ1T1NwLWdyVWQ3dExvZW92d2FNVUROWVNGamlnUmVjakpRNFdHWUhfSnlsVUpPYVZqaW1XZDVmT3V6VUVEUlZoMWFxNWpzampHRQ?oc=5",
+     "vremya": "2026-12-17T10:41Z"
+    }
+   ]
+  },
+  {
    "tema": "El rey Carlos III deniega a Enrique de Inglaterra y Meghan Markle la solicitud de pernoctar en una de las residencias reales en Londres",
    "izdaniy": 1,
    "izdaniya": [
@@ -178,6 +254,26 @@
      "zagolovok": "El rey Carlos III deniega a Enrique de Inglaterra y Meghan Markle la solicitud de pernoctar en una de las residencias reales en Londres",
      "ssylka": "https://elpais.com/gente/2026-12-17/el-rey-carlos-iii-deniega-a-enrique-de-inglaterra-y-meghan-markle-la-solicitud-de-pernoctar-en-una-de-las-residencias-reales-en-londres.html",
      "vremya": "2026-12-17T10:29Z"
+    }
+   ]
+  },
+  {
+   "tema": "¿Cómo ayuda la IA a resolver catástrofes o siniestros? (y otros debates de ciencia ficción que son ya presente)",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-17T10:23Z",
+   "poslednee": "2026-12-17T10:23Z",
+   "ssylki": [
+    "https://elpais.com/aniversario/branded/un-futuro-por-escribir/2026-12-17/como-ayuda-la-ia-a-resolver-catastrofes-o-siniestros-y-otros-debates-de-ciencia-ficcion-que-son-ya-presente.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "¿Cómo ayuda la IA a resolver catástrofes o siniestros? (y otros debates de ciencia ficción que son ya presente)",
+     "ssylka": "https://elpais.com/aniversario/branded/un-futuro-por-escribir/2026-12-17/como-ayuda-la-ia-a-resolver-catastrofes-o-siniestros-y-otros-debates-de-ciencia-ficcion-que-son-ya-presente.html",
+     "vremya": "2026-12-17T10:23Z"
     }
    ]
   },
