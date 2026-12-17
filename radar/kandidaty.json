@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-17T09:14Z",
+ "obnovleno": "2026-12-17T09:34Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 19 свежих",
-  "RTVE: 1 подходящих из 73 свежих",
-  "El País: 0 подходящих из 17 свежих",
-  "El Mundo: 3 подходящих из 12 свежих",
-  "20minutos: 2 подходящих из 20 свежих",
-  "Europa Press: 0 подходящих из 5 свежих",
+  "EFE: 2 подходящих из 21 свежих",
+  "RTVE: 0 подходящих из 92 свежих",
+  "El País: 0 подходящих из 14 свежих",
+  "El Mundo: 2 подходящих из 11 свежих",
+  "20minutos: 4 подходящих из 25 свежих",
+  "Europa Press: 0 подходящих из 10 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -64,6 +64,53 @@
      "zagolovok": "Última hora política en España, en directo hoy: los equipos del Gobierno y el PP con Vox se reúnen para avanzar en el traspaso de poderes - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWVjQ1p1bmx1UWNtZnFpZVY5bnItVXdfYi0zNW95OGEwdmhKTDU3WkJyaVozOV9LSnh6SVF4T0g1SU1MNHhudHljZVhZeHhROExoSTJNQkE3dVRNR0RJY0xSR2JDUUxseWFkck5zTEhXMGhDeHRQNFNMMUJxbWN4cFFmRE1nbUVPSGF5Tmp5bGtyMkRENHdVZ3NxR3BfNjFsdXo1bQ?oc=5",
      "vremya": "2026-12-17T07:27Z"
+    }
+   ]
+  },
+  {
+   "tema": "La aviación europea alerta de retrasos de hasta 3 horas por el nuevo sistema fronterizo de Schengen - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-17T09:24Z",
+   "poslednee": "2026-12-17T09:24Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oQ28wOE1XaHJCTDdWa00waGltV1A3c1RvQlhlLWFvTjJ4YVFUQjJlTUdPXzNLSmtoN0VfQWgyZUYtQ1o0ek9WR3NwM2dPcnZ3WDhERUlCNW9abllIZm9vYkhKZlY3eTEzazJDMEtUTUNQTWdZYl9iSU9mRQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La aviación europea alerta de retrasos de hasta 3 horas por el nuevo sistema fronterizo de Schengen - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oQ28wOE1XaHJCTDdWa00waGltV1A3c1RvQlhlLWFvTjJ4YVFUQjJlTUdPXzNLSmtoN0VfQWgyZUYtQ1o0ek9WR3NwM2dPcnZ3WDhERUlCNW9abllIZm9vYkhKZlY3eTEzazJDMEtUTUNQTWdZYl9iSU9mRQ?oc=5",
+     "vremya": "2026-12-17T09:24Z"
+    }
+   ]
+  },
+  {
+   "tema": "Vox limita el registro a la búsqueda de \"dos contratos y documentación de la Seguridad Social\" y dice ser \"víctima\" de Sánchez",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-17T09:20Z",
+   "poslednee": "2026-12-17T09:20Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/vox-dice-ser-victima-un-intento-persecucion-sanchez-pero-muestra-tranquilidad-ante-registro-udef_7074634_0.html",
+    "https://www.20minutos.es/nacional/vox-dice-ser-victima-un-intento-persecucion-sanchez-pero-muestra-tranquilidad-ante-registro-udef_7074634_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Vox limita el registro a \"dos contratos y documentación de la Seguridad Social\" y dice ser \"víctima\" de Sánchez",
+     "ssylka": "https://www.20minutos.es/nacional/vox-dice-ser-victima-un-intento-persecucion-sanchez-pero-muestra-tranquilidad-ante-registro-udef_7074634_0.html",
+     "vremya": "2026-12-17T09:20Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Vox limita el registro a la búsqueda de \"dos contratos y documentación de la Seguridad Social\" y dice ser \"víctima\" de Sánchez",
+     "ssylka": "https://www.20minutos.es/nacional/vox-dice-ser-victima-un-intento-persecucion-sanchez-pero-muestra-tranquilidad-ante-registro-udef_7074634_0.html",
+     "vremya": "2026-12-17T09:20Z"
     }
    ]
   },
