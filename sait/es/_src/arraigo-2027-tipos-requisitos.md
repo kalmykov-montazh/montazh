@@ -5,6 +5,7 @@ tema: Documentos
 kind: guide
 alt_ru: arraigo-v-ispanii-2027-vnzh-po-osedlosti
 alt_en: arraigo-spain-2027-residence-permit
+sources: Reglamento de Extranjería, Real Decreto 1155/2024 (BOE) | https://www.boe.es/eli/es/rd/2024/11/19/1155; Ministerio de Inclusión y Migraciones — régimen general de extranjería | https://www.inclusion.gob.es/web/migraciones/regimen-general-de-extranjeria
 ---
 El arraigo es la vía para conseguir papeles cuando ya vives en España sin autorización de residencia y tienes vínculos con el país. Esos vínculos pueden ser un trabajo, tu familia, tu integración social o una formación.
 

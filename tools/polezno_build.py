@@ -155,9 +155,11 @@ def ali_key(a):
     if re.search(r'avto|mayachok|mashin|lodk', t): return 'aliavto'
     if re.search(r'podark|korol|rozhdestv|novyy-god', t): return 'alinovym'
     if a.get('tema', '') in {'Аренда', 'Оренда', 'Быт', 'Покупка'} or re.search(r'kvartir|hozyain|zalog|pereezd|propisk', t): return 'alidom'
-    return 'alisklad'
+    return None   # 17.12.2026: AliExpress только по теме статьи
 def ali_box(a, lang='ru'):
-    k = ali_key(a); i, t, d = ALI[k][1 if lang == 'uk' else 0]
+    k = ali_key(a)
+    if not k: return ''
+    i, t, d = ALI[k][1 if lang == 'uk' else 0]
     btn = 'Дивитися на AliExpress' if lang == 'uk' else 'Смотреть на AliExpress'
     btn2 = 'Знижки новим покупцям' if lang == 'uk' else 'Скидки новым покупателям'
     note = ('Партнерське посилання: ціна для вас та сама, AliExpress платить нам невеликий відсоток' if lang == 'uk'
@@ -205,7 +207,7 @@ PBOX_RULES = [
     (r'podark|korol|rozhdestv|novyy-god', 'kosmetika'),
     (r'aeroport|dobratsya|arenda-avto|strahovka-pri-arende|kamery', 'fit2trip'),
     (r'esim|otklyucheniya|svet|mayachok|hozyain', 'tehnika'),
-    (r'arenda-kvartiry|zalog', 'odezhda'),
+    (r'arenda-kvartiry|zalog', 'tekstil'),   # 17.12.2026: было «одежда» — не по теме
     (r'studencheskaya|kurs', 'tekstil'),   # 10.12.2026: раньше тут был Talkual как «английский» — ошибка
     (r'nie-i-tie|propiska|vremennaya-zashchita|bazovyy-schet', 'nordpass'),
     (r'falyas', 'odezhda'),
@@ -218,15 +220,82 @@ def pbox_key(a):
     t = a.get('slug', '')
     for rx, k in PBOX_RULES:
         if re.search(rx, t): return k
-    return PBOX_POOL[sum(map(ord, t)) % len(PBOX_POOL)]
+    return None   # 17.12.2026 (совещание): нет темы — второй магазин не ставим, раньше брали случайный из PBOX_POOL
 def partner_box(a, lang='ru'):
-    k = pbox_key(a); i, t, d, btn, brand = PBOX[k][1 if lang == 'uk' else 0]
+    k = pbox_key(a)
+    if not k: return ''
+    i, t, d, btn, brand = PBOX[k][1 if lang == 'uk' else 0]
     note = (f'Партнерське посилання: ціна для вас та сама, {brand} платить нам невеликий відсоток' if lang == 'uk'
             else f'Партнёрская ссылка: цена для вас та же, {brand} платит нам небольшой процент')
     return (f'<div class="card" style="border:1px solid #E3E8EF"><h2 style="margin-top:0">{i} {esc(t)}</h2>'
             f'<p style="margin:0 0 12px">{esc(d)}</p>'
             f'<a class="go" href="/go/{k}?src=st" target="_blank" rel="sponsored noopener">{btn} →</a>'
             f'<p style="margin:10px 0 0;font-size:13px;color:#667085">{note}</p></div>\n')
+
+
+# 17.12.2026 (совещание Claude, GPT, Muse; решение Евгения): в каждой статье ОДИН главный блок — специалист или наш сервис по теме.
+# Первое совпадение по адресу статьи, потом по теме. Ссылки /go/<ключ>?src=st_spec — в счётчике видно, что клик из этого блока
+SPEC = {
+    'yuristy': (('⚖️', 'Юристы по ВНЖ, документам и налогам', 'Если ваш случай сложнее, чем в статье, юристы, с которыми я работаю, разберут его на первой бесплатной консультации и скажут, какой путь подходит именно вам', 'Записаться на консультацию'),
+                ('⚖️', 'Юристи з ВНЖ, документів і податків', 'Якщо ваш випадок складніший, ніж у статті, юристи, з якими я працюю, розберуть його на першій безкоштовній консультації й скажуть, який шлях підходить саме вам', 'Записатися на консультацію')),
+    'ipoteka': (('🏦', 'Ипотека в Испании через брокера', 'Брокер сравнивает предложения банков за вас, работает с нерезидентами и помогает, если банк уже отказал', 'Узнать условия'),
+                ('🏦', 'Іпотека в Іспанії через брокера', 'Брокер порівнює пропозиції банків за вас, працює з нерезидентами й допомагає, якщо банк уже відмовив', 'Дізнатися умови')),
+    'rastamozhka': (('🚙', 'Растаможка авто и обмен прав', 'Перерегистрация машины на испанские номера, растаможка, обмен прав и покупка авто на аукционах, под ключ', 'Узнать стоимость'),
+                    ('🚙', 'Розмитнення авто й обмін прав', 'Перереєстрація машини на іспанські номери, розмитнення, обмін прав і купівля авто на аукціонах, під ключ', 'Дізнатися вартість')),
+    'shkoly': (('🎓', 'Языковые школы Валенсии', 'Курсы испанского, подготовка к DELE и учебная виза. У каждой школы своя форма, заявка уходит сразу в школу', 'Выбрать школу'),
+               ('🎓', 'Мовні школи Валенсії', 'Курси іспанської, підготовка до DELE та навчальна віза. У кожної школи своя форма, заявка йде одразу до школи', 'Обрати школу')),
+    'razbor': (('📝', 'Разбор договора аренды до подписи', 'Прочитаю ваш договор и скажу, какие пункты опасны и что попросить изменить, пока вы ещё не отдали залог. От 80 €', 'Отправить договор'),
+               ('📝', 'Розбір договору оренди до підпису', 'Прочитаю ваш договір і скажу, які пункти небезпечні й що попросити змінити, поки ви ще не віддали заставу. Від 80 €', 'Надіслати договір')),
+    'iberdrola': (('💡', 'Свет и газ дешевле', 'Возьмите свой счёт за свет и сравните с тарифами Iberdrola. Если выходит дешевле, договор оформляется онлайн за несколько минут', 'Сравнить тарифы'),
+                  ('💡', 'Світло й газ дешевше', 'Візьміть свій рахунок за світло й порівняйте з тарифами Iberdrola. Якщо виходить дешевше, договір оформлюється онлайн за кілька хвилин', 'Порівняти тарифи')),
+    'oteli': (('🏨', 'Отели по оптовым ценам', 'Наш сайт бронирования: те же отели, что на больших сайтах, часто дешевле. Оплата и поддержка у партнёра Nuitee', 'Найти отель'),
+              ('🏨', 'Готелі за оптовими цінами', 'Наш сайт бронювання: ті самі готелі, що на великих сайтах, часто дешевше. Оплата й підтримка в партнера Nuitee', 'Знайти готель')),
+    'strahovka': (('🛡', 'Страховка в Испании', 'Страховка квартиры, здоровья, жизни и питомца. Специалист подберёт вариант и объяснит условия на русском', 'Подобрать страховку'),
+                  ('🛡', 'Страховка в Іспанії', 'Страховка квартири, здоров’я, життя й улюбленця. Фахівець підбере варіант і пояснить умови українською', 'Підібрати страховку')),
+    'bbva': (('💳', 'Счёт в BBVA с бонусом', 'Если открываете счёт в испанском банке, по коду приглашения BBVA даёт бонус', 'Получить код'),
+             ('💳', 'Рахунок у BBVA з бонусом', 'Якщо відкриваєте рахунок в іспанському банку, за кодом запрошення BBVA дає бонус', 'Отримати код')),
+}
+SPEC_RULES = [
+    (r'obmen-voditelskih-prav|rastamozh|perereg', 'rastamozhka'),
+    (r'kursy-ispanskogo|lager|ispanskie-frazy|studencheskaya', 'shkoly'),
+    (r'ipotek|kupit-kvartiru|pokupk', 'ipoteka'),
+    (r'otklyucheniya-sveta|elektrich|tarif', 'iberdrola'),
+    (r'falyas|valensiya-za|rozhdestvo|gde-zhit', 'oteli'),
+    (r'strahovka-dlya-sobaki', 'strahovka'),
+    (r'bazovyy-schet', 'bbva'),
+    (r'arenda-kvartir|hozyain|zalog|iskat-kvartir|voyti-v-kvartiru', 'razbor'),
+    (r'arraigo|vnzh|zashchit|nie-i-tie|propiska|ccse|grazhdan|diplom|nalog|autonom|deklarac', 'yuristy'),
+]
+SPEC_BY_TEMA = {'Документы': 'yuristy', 'Покупка': 'ipoteka', 'Аренда': 'razbor'}
+def spec_key(a):
+    k = a.get('spec', '').strip()
+    if k in SPEC: return k
+    for rx, k in SPEC_RULES:
+        if re.search(rx, a.get('slug', '')): return k
+    return SPEC_BY_TEMA.get(a.get('tema', ''))
+def spec_box(a, lang='ru'):
+    k = spec_key(a)
+    if not k: return ''
+    i, t, d, btn = SPEC[k][1 if lang == 'uk' else 0]
+    return (f'<div class="card" style="background:#16294a;color:#fff;border:2px solid #d4a24c"><h2 style="margin-top:0;color:#f5c518">{i} {esc(t)}</h2>'
+            f'<p style="margin:0 0 14px">{esc(d)}</p>'
+            f'<a class="go" href="/go/{k}?src=st_spec" target="_blank" rel="noopener">{esc(btn)} →</a></div>\n')
+
+# 17.12.2026: блок доверия для Google и нейросетей — когда проверено, кто автор, на что опирается.
+# Поле «sources:» в шапке .md: «Название | https://…; Название | https://…»
+def trust_box(a, lang='ru'):
+    d = date_ru(a.get('updated', a['date']), lang)
+    src = [x.split('|', 1) for x in a.get('sources', '').split(';') if '|' in x]
+    li = ''.join(f'<li><a href="{esc(u.strip())}" target="_blank" rel="noopener nofollow">{esc(n.strip())}</a></li>' for n, u in src)
+    if lang == 'uk':
+        who = 'Автор: Євген Калмиков. Живу у Валенсії й щодня простими словами розбираю новини Іспанії. Засновник Kalmykov Group, де зібрані перевірені сервіси для переїзду, життя й подорожей'
+        h, chk = 'Звідки інформація', f'Перевірено {d}'
+    else:
+        who = 'Автор: Евгений Калмыков. Живу в Валенсии и каждый день простыми словами разбираю новости Испании. Основатель Kalmykov Group, где собраны проверенные сервисы для переезда, жизни и путешествий'
+        h, chk = 'Откуда информация', f'Проверено {d}'
+    lst = f'<ul class="src">{li}</ul>' if li else ''
+    return f'<div class="card" style="font-size:15px"><h2 style="margin-top:0">{h}</h2><p style="margin:0 0 8px"><b>{chk}.</b> {who}</p>{lst}</div>\n'
+
 
 def gaid_box(a):
     keys = [k.strip() for k in a.get('gaid', '').split(',') if k.strip() in GAID_BOX] or GAID_BY_TEMA.get(a.get('tema', ''), [])
@@ -320,7 +389,7 @@ def article(a, items, lang='ru', ua_ok=False):
     return (head(a['title'], a.get('description', ''), canon, ld, alt_links(a, ua_ok)) +
             f'<body><div class="w"><a class="back" href="/polezno/">← Полезное</a>\n'
             f'<article class="card"><a class="tag" href="/polezno/#{esc(a["tema"])}">{esc(a["tema"])}</a><h1>{esc(a["title"])}</h1>'
-            f'<p class="date">{date_ru(a.get("updated", a["date"]), lang)} · {"Євген Калмиков, Валенсія" if lang == "uk" else "Евгений Калмыков, Валенсия"}</p>\n{video}{after_first_p(render(body), gaid_top(a))}{gaid_box(a)}{amazon_box(a, lang)}{ali_box(a, lang)}{partner_box(a, lang)}\n</article>\n'
+            f'<p class="date">{date_ru(a.get("updated", a["date"]), lang)} · {"Євген Калмиков, Валенсія" if lang == "uk" else "Евгений Калмыков, Валенсия"}</p>\n{video}{after_first_p(render(body), gaid_top(a))}{spec_box(a, lang)}{gaid_box(a)}{amazon_box(a, lang)}{ali_box(a, lang)}{partner_box(a, lang)}{trust_box(a, lang)}\n</article>\n'
             f'<div class="cta2"><b>Остались вопросы по своей ситуации?</b>Напишите — дам контакт проверенного специалиста по вашему вопросу. '
             f'<div class="btns">{"".join(btns)}</div></div>\n'
             f'<div class="card more"><h2 style="margin-top:0">Ещё по теме</h2>{more}</div>\n'

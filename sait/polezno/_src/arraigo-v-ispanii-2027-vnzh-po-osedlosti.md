@@ -6,6 +6,7 @@ tema: Документы
 partner: yuristy
 alt_en: arraigo-spain-2027-residence-permit
 alt_es: arraigo-2027-tipos-requisitos
+sources: Регламент об иностранцах, Real Decreto 1155/2024 (BOE) | https://www.boe.es/eli/es/rd/2024/11/19/1155; Министерство инклюзии и миграций — режим иностранцев | https://www.inclusion.gob.es/web/migraciones/regimen-general-de-extranjeria
 ---
 Арайго (arraigo) в Испании называют ВНЖ по оседлости. Его получает человек, который уже живёт в стране без документов и успел здесь укорениться через работу, семью, учёбу или жизнь в местном сообществе.
 

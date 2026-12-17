@@ -6,6 +6,7 @@ kind: guide
 cta: hotels,car,esim
 alt_ru: arenda-kvartiry-v-ispanii-polnyy-gayd
 alt_es: alquilar-piso-en-espana-guia-completa
+sources: Urban Leases Act, Ley 29/1994 (BOE) | https://www.boe.es/eli/es/l/1994/11/24/29
 ---
 You can rent a flat in Spain for the long term without a Spanish salary and without years of history in the country. You need an ID (passport or NIE), proof of income, money for the deposit and the first month, and a contract that clearly states the term, the price and who pays for what. Under the Spanish tenancy law (LAU), a contract for a permanent home lasts at least 5 years, the deposit is exactly one month's rent, extra guarantees are capped at two months, and the landlord pays the agency fees.
 

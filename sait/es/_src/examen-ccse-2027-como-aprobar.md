@@ -5,6 +5,7 @@ tema: Documentos
 kind: guide
 alt_ru: ekzamen-ccse-dlya-grazhdanstva-ispanii-2027
 alt_en: ccse-exam-spanish-citizenship-2027
+sources: Instituto Cervantes — prueba CCSE | https://examenes.cervantes.es/es/ccse/preparar-prueba
 ---
 Si vas a pedir la nacionalidad española por residencia, casi seguro tendrás que aprobar el CCSE. Es el examen de conocimientos constitucionales y socioculturales de España, y lo organiza el Instituto Cervantes. Tiene fama de difícil, pero con el material oficial y un poco de orden se aprueba a la primera sin problema.
 

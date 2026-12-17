@@ -6,6 +6,7 @@ kind: guide
 cta: hotels, car, esim
 alt_ru: arenda-kvartiry-v-ispanii-polnyy-gayd
 alt_en: renting-apartment-in-spain-guide
+sources: Ley 29/1994 de Arrendamientos Urbanos (BOE) | https://www.boe.es/eli/es/l/1994/11/24/29
 ---
 Alquilar un piso en España a largo plazo es posible aunque no tengas nómina española ni años de historia en el país. Necesitas un documento (pasaporte o NIE), justificar tus ingresos, dinero para la fianza y el primer mes, y un contrato donde estén claros el plazo, el precio y quién paga cada cosa. Según la Ley de Arrendamientos Urbanos (LAU), el contrato de vivienda habitual dura como mínimo 5 años, la fianza es de un mes exacto, las garantías adicionales no pueden pasar de dos meses y los gastos de la inmobiliaria los paga el propietario.
 

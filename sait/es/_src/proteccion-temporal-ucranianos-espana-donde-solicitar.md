@@ -6,6 +6,7 @@ kind: guide
 cta: esim
 alt_ru: vremennaya-zashchita-v-ispanii-gde-podat-2026
 alt_en: temporary-protection-spain-ukrainians-where-to-apply
+sources: Ministerio de Inclusión y Migraciones — régimen general de extranjería | https://www.inclusion.gob.es/web/migraciones/regimen-general-de-extranjeria
 ---
 La protección temporal en España se solicita en persona, en la Policía Nacional. Es gratuita y la resolución llega en 24 horas. Para los ucranianos, la protección en la Unión Europea está prorrogada hasta el 4 de marzo de 2028. Aquí tienes un resumen de adónde acudir según la ciudad y qué hacer justo después de presentar la solicitud.
 

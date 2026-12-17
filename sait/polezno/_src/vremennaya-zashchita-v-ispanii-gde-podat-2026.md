@@ -6,6 +6,7 @@ tema: Документы
 gaid: priehal
 alt_en: temporary-protection-spain-ukrainians-where-to-apply
 alt_es: proteccion-temporal-ucranianos-espana-donde-solicitar
+sources: Министерство инклюзии и миграций — режим иностранцев | https://www.inclusion.gob.es/web/migraciones/regimen-general-de-extranjeria
 ---
 Временную защиту в Испании оформляют лично в Национальной полиции, бесплатно, решение приходит в течение 24 часов. Для украинцев защита в Евросоюзе продлена до 4 марта 2028 года. Ниже коротко, куда обращаться в разных городах и что делать сразу после подачи.
 

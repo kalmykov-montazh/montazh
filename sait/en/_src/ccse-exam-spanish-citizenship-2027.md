@@ -5,6 +5,7 @@ tema: Documents
 kind: guide
 alt_ru: ekzamen-ccse-dlya-grazhdanstva-ispanii-2027
 alt_es: examen-ccse-2027-como-aprobar
+sources: Instituto Cervantes — CCSE exam | https://examenes.cervantes.es/es/ccse/preparar-prueba
 ---
 If you plan to apply for Spanish citizenship by residence, you will almost certainly need to pass the CCSE. It is a test of constitutional and sociocultural knowledge of Spain, and the Instituto Cervantes runs it. It has a reputation for being hard, but with the official material and a bit of order most people pass it the first time.
 

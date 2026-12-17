@@ -6,6 +6,7 @@ kind: guide
 cta: flights
 alt_ru: nie-i-tie-v-chem-raznitsa-i-kak-prodlit
 alt_en: nie-vs-tie-spain-difference-renew-tie-card
+sources: Reglamento de Extranjería, Real Decreto 1155/2024 (BOE) | https://www.boe.es/eli/es/rd/2024/11/19/1155; Ministerio de Inclusión y Migraciones — régimen general de extranjería | https://www.inclusion.gob.es/web/migraciones/regimen-general-de-extranjeria
 ---
 El NIE es tu número personal de extranjero en España. Se asigna una sola vez y no cambia nunca. La TIE es la tarjeta de plástico donde aparece ese número junto con tu foto y la fecha de validez. El número no caduca, pero la tarjeta y la autorización de residencia que hay detrás sí, y hay que renovarlas a tiempo.
 

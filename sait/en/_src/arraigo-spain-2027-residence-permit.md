@@ -5,6 +5,7 @@ tema: Documents
 kind: guide
 alt_ru: arraigo-v-ispanii-2027-vnzh-po-osedlosti
 alt_es: arraigo-2027-tipos-requisitos
+sources: Foreigners Regulation, Real Decreto 1155/2024 (BOE) | https://www.boe.es/eli/es/rd/2024/11/19/1155; Ministry of Inclusion and Migration — foreigners regime | https://www.inclusion.gob.es/web/migraciones/regimen-general-de-extranjeria
 ---
 Arraigo is the way to get a residence permit when you already live in Spain without one and have ties to the country. Those ties can be a job, your family, your integration in the community or a training course.
 

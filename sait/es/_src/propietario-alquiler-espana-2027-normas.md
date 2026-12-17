@@ -5,6 +5,7 @@ tema: Vida
 kind: guide
 alt_ru: hozyainu-kvartiry-v-ispanii-chto-menyaetsya-v-2027
 alt_en: landlord-in-spain-2027-rules
+sources: Ley 29/1994 de Arrendamientos Urbanos (BOE) | https://www.boe.es/eli/es/l/1994/11/24/29
 ---
 Desde el otoño de 2026 han cambiado las reglas para quien alquila su vivienda en España. Una parte de los cambios afecta al contrato con el inquilino y otra parte a los impuestos. Si alquilas un piso o piensas hacerlo, merece la pena reunirlo todo en un sitio y revisar tu contrato con calma.
 

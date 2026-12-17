@@ -5,6 +5,7 @@ tema: Living
 kind: guide
 alt_ru: hozyainu-kvartiry-v-ispanii-chto-menyaetsya-v-2027
 alt_es: propietario-alquiler-espana-2027-normas
+sources: Urban Leases Act, Ley 29/1994 (BOE) | https://www.boe.es/eli/es/l/1994/11/24/29
 ---
 Since autumn 2026 the rules for renting out a home in Spain have changed. Some changes affect the contract with your tenant and some affect tax. If you let a flat or plan to, it is worth putting everything in one place once and checking your own contract calmly.
 

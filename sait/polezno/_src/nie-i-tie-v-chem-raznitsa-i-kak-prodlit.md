@@ -6,6 +6,7 @@ tema: Документы
 partner: yuristy
 alt_en: nie-vs-tie-spain-difference-renew-tie-card
 alt_es: nie-y-tie-diferencia-renovar-tarjeta
+sources: Регламент об иностранцах, Real Decreto 1155/2024 (BOE) | https://www.boe.es/eli/es/rd/2024/11/19/1155; Министерство инклюзии и миграций — режим иностранцев | https://www.inclusion.gob.es/web/migraciones/regimen-general-de-extranjeria
 ---
 NIE — это ваш личный номер иностранца в Испании, он даётся один раз и не меняется всю жизнь. TIE — пластиковая карта, на которой этот номер напечатан вместе с фото и сроком действия. Номер не заканчивается никогда, а вот карта и разрешение на проживание за ней — заканчиваются, и продлевать их нужно вовремя.
 

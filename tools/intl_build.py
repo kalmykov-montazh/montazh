@@ -136,6 +136,21 @@ def partners(lang):
                   'Ceiling, table and floor lamps delivered in Spain' if en else 'Lámparas de techo, mesa y pie con envío en España'),
         'linen': ('Resuinsa Home', 'https://kalmykovgroup.com/go/tekstil?src=art_' + lang,
                   'Bed linen, towels and throws from a Spanish maker' if en else 'Ropa de cama, toallas y mantas de un fabricante español'),
+        # 17.12.2026 (совещание с GPT и Muse): блок «по теме» — свои страницы партнёров, они платят больше магазинов
+        'lawyers': ('Immigration lawyers — free first consultation' if en else 'Abogados de extranjería — primera consulta gratis',
+                    ('/en/lawyers/' if en else '/es/abogados/') + '?src=art_' + lang,
+                    'Residence permits, arraigo, nationality and taxes. Free first consultation with the lawyers I work with' if en else
+                    'Residencia, arraigo, nacionalidad e impuestos. Primera consulta gratis con los abogados con los que trabajo'),
+        'mortgage': ('Mortgage in Spain — a broker compares banks for you' if en else 'Hipoteca en España — un bróker compara bancos por ti',
+                     ('/en/mortgage/' if en else '/es/hipoteca/') + '?src=art_' + lang,
+                     'Also for non-residents and after a bank has said no' if en else 'También para no residentes y después de un no del banco'),
+        'schools': ('Spanish schools in Valencia' if en else 'Escuelas de español en Valencia',
+                    ('/en/schools/' if en else '/es/escuelas/') + '?src=art_' + lang,
+                    'Courses, DELE exam prep and the student visa, with a form straight to the school' if en else
+                    'Cursos, preparación del DELE y visado de estudiante, con formulario directo a la escuela'),
+        'light': ('Iberdrola — electricity and gas', 'https://kalmykovgroup.com/go/iberdrola?src=art_' + lang,
+                  'Compare your bill with Iberdrola tariffs and switch online in a few minutes' if en else
+                  'Compara tu factura con las tarifas de Iberdrola y cámbiate online en unos minutos'),
         'ali': ('AliExpress', 'https://kalmykovgroup.com/go/alinovym?src=art_' + lang,
                 'Chargers, cables, accessories and small items, discount on your first order' if en else 'Cargadores, cables, complementos y cosas pequeñas, descuento en el primer pedido'),
         # 06.12.2026: Addrevenue (канал 3472925, все языки) — для гайдов EN/ES
@@ -236,7 +251,7 @@ UI = {
    about_h='About', about='Kalmykov Group is a project by Ievgen Kalmykov, a blogger based in Valencia, Spain. We write practical, up-to-date guides for people travelling to Spain or moving here, and point you to booking services that work well: so you pay less and avoid surprises at the airport, the car rental desk or the hotel.',
    ad='Some links on this site are affiliate links: if you book through them, we may earn a commission at no extra cost to you. This is how the site stays free.',
    legal='Legal notice & privacy', socials='Our social media (in Russian)',
-   back='← All guides', home='← Home', updated='Updated', read_also='More guides', book_h='Book it here',
+   back='← All guides', home='← Home', updated='Updated', read_also='More guides', book_h='Your next step',
    list_title='Guides for travelling to Spain — Kalmykov Group', list_desc='Airport transfers, car rental, eSIM, trains, flight delays and entry rules — practical guides for Spain',
    news_lbl='News', guide_lbl='Guide', empty='First guides are on the way',
  ),
@@ -250,7 +265,7 @@ UI = {
    about_h='Quiénes somos', about='Kalmykov Group es el proyecto de Evgenio Kalmykov, bloguero que vive en Valencia (España). Escribimos guías prácticas y actualizadas para quienes viajan a España o se mudan aquí, y te indicamos servicios de reserva que funcionan bien: para que pagues menos y no tengas sorpresas en el aeropuerto, en el mostrador de alquiler o en el hotel.',
    ad='Algunos enlaces de esta web son de afiliados: si reservas a través de ellos, podemos recibir una comisión sin coste adicional para ti. Así la web sigue siendo gratuita.',
    legal='Aviso legal y privacidad', socials='Nuestras redes (en ruso)',
-   back='← Todas las guías', home='← Inicio', updated='Actualizado', read_also='Más guías', book_h='Resérvalo aquí',
+   back='← Todas las guías', home='← Inicio', updated='Actualizado', read_also='Más guías', book_h='Tu siguiente paso',
    list_title='Guías para viajar y vivir en España — Kalmykov Group', list_desc='Aeropuerto, alquiler de coche, eSIM, trenes, vuelos retrasados, nacionalidad: guías prácticas sobre España',
    news_lbl='Noticia', guide_lbl='Guía', empty='Las primeras guías llegan pronto',
    teaser_h='Próximamente: guía «Nacionalidad española en 2 años»', teaser='Para latinoamericanos que viven en España: requisitos, documentos, examen CCSE y plazos, paso a paso. Disponible en diciembre',
@@ -433,18 +448,34 @@ ART_CSS = '''<style>
 
 # 10.12.2026 (Евгений: «магазины в статьи на всех языках, чтобы продавалось с любого языка»): в каждую статью EN/ES
 # добавляем партнёров по теме (паромы, дом, техника), а если темы нет — один магазин по кругу, в разных статьях разный
-SHOP_RULES = [
-    (r'ferr|ferry|mallorca|majorca|ibiza|menorca|formentera|balear|morocco|marruecos|tangier|tanger|ceuta|melilla|canar', ['ferry']),
-    (r'rent|alquil|piso|flat|home|hogar|vivienda|moving|mudan|first-steps|primeros', ['linen', 'lamps']),
-    (r'blackout|apagon|power|electric|luz|light|esim|phone|movil|mobile', ['tech']),
-    (r'christmas|navidad|reyes|gift|regalo|black-friday|sale|rebajas|shopping|compras', ['ali', 'clothes']),
+SHOP_RULES = [   # 17.12.2026: границы слов, чтобы «car-rental» не ловил «rent», «flight» — «light», забастовки на Рождество — подарки
+    (r'(^|-)(ferry|ferries|mallorca|majorca|ibiza|menorca|formentera|baleares|balearic|morocco|marruecos|tangier|tanger|ceuta|melilla)(-|$)', ['ferry']),
+    (r'^(?!.*(car|coche|seguro-alquiler-coche)).*(^|-)(renting|alquilar-piso|alquiler-piso|piso|pisos|apartment|flat|flats|home|hogar|vivienda|moving|mudanza|first-steps|primeros-pasos|landlord|propietario)(-|$)', ['linen', 'lamps']),
+    (r'(^|-)(blackout|apagon|power|electric|esim|phone|movil|mobile)(-|$)', ['tech']),
+    (r'^(?!.*(strike|huelga|airport|aeropuerto|flight|vuelo|vuelos|controladores|ave|renfe)).*(^|-)(christmas|navidad|reyes|gift|gifts|regalo|regalos|black-friday|rebajas|shopping|compras)(-|$)', ['ali', 'clothes']),
 ]
 SHOP_POOL = ['tech', 'clothes', 'ali', 'linen', 'lamps']
+
+# 17.12.2026 (совещание): сначала партнёр по ТЕМЕ статьи (юристы, ипотека, школы, свет), потом магазин, только если тема подходит.
+# Случайный магазин «из пула» больше не ставим: в статье про arraigo висела женская одежда
+TOPIC_RULES = [
+    (r'arraigo|(^|-)(nie|tie)(-|$)|residen|nationalit|nacionalidad|citizenship|ciudadan|visa|visado|empadron|padron|homolog|ccse|dele|temporary-protection|proteccion-temporal|ukrain|tax(?!i)|impuesto|(^|-)renta(-|$)|autonomo|beckham|golden|digital-nomad|nomada|extranjer|regulariz|deport|lawyer|abogad', ['lawyers']),
+    (r'mortgage|hipoteca|buy(ing)?-?(a-)?(home|flat|property|house)|comprar-(piso|casa|vivienda)|property-tax|itp|notar', ['mortgage', 'lawyers']),
+    (r'student|estudiante|spanish-course|curso-de-espanol|learn-spanish|aprender-espanol|school|escuela|dele', ['schools']),
+    (r'electric|luz|light-bill|factura|power|apagon|blackout|gas-', ['light']),
+]
+def topic_keys(slug):
+    out = []
+    for rx, ks in TOPIC_RULES:
+        if re.search(rx, slug):
+            for k in ks:
+                if k not in out: out.append(k)
+    return out
 
 def shop_keys(slug):
     for rx, ks in SHOP_RULES:
         if re.search(rx, slug): return ks
-    return [SHOP_POOL[sum(map(ord, slug)) % len(SHOP_POOL)]]
+    return []
 
 def book_box(lang, cta, slug=''):
     P = partners(lang)
@@ -452,7 +483,7 @@ def book_box(lang, cta, slug=''):
     for c in [x.strip() for x in cta.split(',') if x.strip()]:
         for k in CTA_ALIAS.get(c, [c]):
             if k in P and k not in keys: keys.append(k)
-    for k in shop_keys(slug.lower()):
+    for k in topic_keys(slug.lower()) + shop_keys(slug.lower()):
         if k in P and k not in keys: keys.append(k)
     if not keys: return ''
     go = 'Open' if lang == 'en' else 'Ver'
@@ -581,6 +612,22 @@ def pin_box(lang, a):
     li = ''.join(f'<li><a href="{art_url(lang, s)}"><b>{esc(t)}</b></a></li>' for s, t in links)
     return f'<section class="art"><h2 style="margin-top:0">{h}</h2><ul class="alist">{li}</ul></section>'
 
+# 17.12.2026 (совещание): блок доверия для Google и нейросетей — дата проверки, автор, источники (поле «sources:» в шапке .md,
+# «Название | https://…; Название | https://…»)
+def trust_box(lang, a):
+    en = lang == 'en'
+    d = a.get('updated', a['date'])
+    src = [x.split('|', 1) for x in a.get('sources', '').split(';') if '|' in x]
+    li = ''.join(f'<li><a href="{esc(u.strip())}" target="_blank" rel="noopener nofollow">{esc(n.strip())}</a></li>' for n, u in src)
+    who = ('Written by Ievgen Kalmykov. I live in Valencia and explain Spanish news in plain words every day. Founder of Kalmykov Group, '
+           'a collection of trusted services for moving to, living in and travelling around Spain') if en else (
+           'Escrito por Evgenio Kalmykov. Vivo en Valencia y cada día explico las noticias de España con palabras sencillas. Fundador de Kalmykov Group, '
+           'donde reúno servicios de confianza para mudarse, vivir y viajar por España')
+    h = 'Where this information comes from' if en else 'De dónde sale esta información'
+    chk = ('Checked ' if en else 'Revisado el ') + d
+    lst = f'<ul>{li}</ul>' if li else ''
+    return f'<div class="trust" style="margin:18px 0 0;padding:14px 16px;border:1px solid #E3E8EF;border-radius:14px;font-size:14.5px"><b style="display:block;margin-bottom:6px">{h}</b><p style="margin:0"><b>{chk}.</b> {who}</p>{lst}</div>'
+
 def article_page(lang, a, items):
     u = UI[lang]
     canon = art_url(lang, a['slug'])
@@ -600,7 +647,7 @@ def article_page(lang, a, items):
     return (head + '<body class="v-c"><div class="wrap">'
             f'<div class="topbar"><a href="/{lang}/{u["art"]}/" >{u["back"]}</a>{langsw(lang, alts)}</div>'
             f'<article class="art"><p class="meta"><span class="kind">{kind}</span>{u["updated"]}: {a.get("updated", a["date"])}</p>'
-            f'<h1>{esc(a["title"])}</h1>{after_first_p(render(a["body"]), promo_top(lang, a))}{promo_box(lang, a)}{book_box(lang, a.get("cta", ""), a.get("slug", ""))}<p class="adn">{u["ad"]}</p></article>'
+            f'<h1>{esc(a["title"])}</h1>{after_first_p(render(a["body"]), promo_top(lang, a))}{promo_box(lang, a)}{book_box(lang, a.get("cta", ""), a.get("slug", ""))}{trust_box(lang, a)}<p class="adn">{u["ad"]}</p></article>'
             + pin_box(lang, a)
             + (f'<section class="art"><h2 style="margin-top:0">{u["read_also"]}</h2><ul class="alist">{more_html}</ul></section>' if more else '')
             + foot(lang) + '</div></body></html>\n')

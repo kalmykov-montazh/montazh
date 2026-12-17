@@ -6,6 +6,7 @@ kind: guide
 cta: flights
 alt_ru: nie-i-tie-v-chem-raznitsa-i-kak-prodlit
 alt_es: nie-y-tie-diferencia-renovar-tarjeta
+sources: Foreigners Regulation, Real Decreto 1155/2024 (BOE) | https://www.boe.es/eli/es/rd/2024/11/19/1155; Ministry of Inclusion and Migration — foreigners regime | https://www.inclusion.gob.es/web/migraciones/regimen-general-de-extranjeria
 ---
 Your NIE is your personal foreigner number in Spain. You get it once and it stays the same for life. The TIE is the plastic card with that number printed on it, along with your photo and an expiry date. The number never runs out. The card and the residence permit behind it do, so you need to renew them on time.
 

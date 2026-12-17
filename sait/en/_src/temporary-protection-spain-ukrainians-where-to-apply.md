@@ -6,6 +6,7 @@ kind: guide
 cta: esim
 alt_ru: vremennaya-zashchita-v-ispanii-gde-podat-2026
 alt_es: proteccion-temporal-ucranianos-espana-donde-solicitar
+sources: Ministry of Inclusion and Migration — foreigners regime | https://www.inclusion.gob.es/web/migraciones/regimen-general-de-extranjeria
 ---
 Temporary protection in Spain is processed in person at the National Police. It is free, and the decision comes within 24 hours. For Ukrainians, protection in the EU has been extended until 4 March 2028. Below is where to go in different cities and what to do right after you apply.
 
