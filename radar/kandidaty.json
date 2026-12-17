@@ -1,85 +1,18 @@
 {
- "obnovleno": "2026-12-17T17:00Z",
+ "obnovleno": "2026-12-17T17:20Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 32 свежих",
-  "RTVE: 6 подходящих из 100 свежих",
-  "El País: 2 подходящих из 15 свежих",
-  "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 0 подходящих из 21 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "EFE: 3 подходящих из 30 свежих",
+  "RTVE: 4 подходящих из 100 свежих",
+  "El País: 3 подходящих из 15 свежих",
+  "El Mundo: 1 подходящих из 9 свежих",
+  "20minutos: 0 подходящих из 15 свежих",
+  "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Las escasez de citas previas para el NIE propicia reventas por hasta 400 euros - EFE - Agencia de noticias",
-   "izdaniy": 6,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "El Mundo",
-    "El País",
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T11:01Z",
-   "poslednee": "2026-12-17T13:36Z",
-   "ssylki": [
-    "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html",
-    "https://www.20minutos.es/internacional/multa-record-bruselas-tiktok-por-su-diseno-adictivo-aplicacion-funciona-como-una-tragaperras_7074588_0.html",
-    "https://www.europapress.es/sociedad/noticia-bruselas-multa-1910-millones-tiktok-dano-diseno-adictivo-menores-adultos-vulnerables-20261217120257.html",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oY25zMHJmaUNwdTlSWHVQZ003c3VRUGtqcG5zM0Rvc01FaVR5a2FvY05ocW9FMlpMZ3RRU05jdGhKdHpnWWItVU10WmIwR0drNXA5eXJ0eVFiOEt6RUpVZDBuWEc5X3ZEYVFNanpXT0FsRVk?oc=5",
-    "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html",
-    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOVdrbVhtaEg4WUprNmlEUXFqdmtreU9WTnAwV3pXMFozSTlaYWlhc3dsTEhIcHhJX1RoT3JzVzZSTVlvUkNSN2JrQlFJVWNGaDUtLVphRHZPOUFDNGc1TlhVQjlIdDVBZEZ3OW54Nmc4d0g5WFg4UkpyRDZwa0lza0tQU21sUnRJUFRtLUNMZ3g0RUpvRUl1QXlVcUVFMWFPVk1lN2RGOFgta2RkY1NrNUlDUmNWYXZIMlB6V1lkV2tmMUNsTUNlcmYxeFpObDNjQ182Q0g3R19mNlZ0Tzc4ODBRUFo?oc=5",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS1pfTHNXTHpURjAwUFUyVWhkMEk5NWpudWNoWlVsX0Nvc3FtNHNmUS1ISF91bWlEZS1hcTZ5RHYtelRvWVEwLURWYkwyRTRhTTU5S2ExQmNYYTVidm1SeWNnS2JzeTdFNVc3R01tRGVEazRIZ1hlcFoxZFJyRUxJanJZamx5RjVpUUxFYkx3clllVjNOZVY3T2JVTjNlbVphZ085eV8zMWZ6WVlVbnZRamxQOA?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Bruselas multa a TikTok con 1.900 millones por ignorar el diseño adictivo de su ‘app’: “Funciona como una tragaperras”",
-     "ssylka": "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html",
-     "vremya": "2026-12-17T11:01Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Multa récord de Bruselas a Tiktok por su diseño adictivo: \"La 'app' funciona como una tragaperras\"",
-     "ssylka": "https://www.20minutos.es/internacional/multa-record-bruselas-tiktok-por-su-diseno-adictivo-aplicacion-funciona-como-una-tragaperras_7074588_0.html",
-     "vremya": "2026-12-17T11:02Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables",
-     "ssylka": "https://www.europapress.es/sociedad/noticia-bruselas-multa-1910-millones-tiktok-dano-diseno-adictivo-menores-adultos-vulnerables-20261217120257.html",
-     "vremya": "2026-12-17T11:02Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Bruselas impone a TikTok una multa récord de 1.910 millones de euros por su diseño adictivo - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oY25zMHJmaUNwdTlSWHVQZ003c3VRUGtqcG5zM0Rvc01FaVR5a2FvY05ocW9FMlpMZ3RRU05jdGhKdHpnWWItVU10WmIwR0drNXA5eXJ0eVFiOEt6RUpVZDBuWEc5X3ZEYVFNanpXT0FsRVk?oc=5",
-     "vremya": "2026-12-17T11:20Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables",
-     "ssylka": "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html",
-     "vremya": "2026-12-17T11:23Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔸Bruselas impone a TikTok una multa récord de 1.900 millones de euros por su diseño adictivo. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOVdrbVhtaEg4WUprNmlEUXFqdmtreU9WTnAwV3pXMFozSTlaYWlhc3dsTEhIcHhJX1RoT3JzVzZSTVlvUkNSN2JrQlFJVWNGaDUtLVphRHZPOUFDNGc1TlhVQjlIdDVBZEZ3OW54Nmc4d0g5WFg4UkpyRDZwa0lza0tQU21sUnRJUFRtLUNMZ3g0RUpvRUl1QXlVcUVFMWFPVk1lN2RGOFgta2RkY1NrNUlDUmNWYXZIMlB6V1lkV2tmMUNsTUNlcmYxeFpObDNjQ182Q0g3R19mNlZ0Tzc4ODBRUFo?oc=5",
-     "vremya": "2026-12-17T12:49Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Las escasez de citas previas para el NIE propicia reventas por hasta 400 euros - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS1pfTHNXTHpURjAwUFUyVWhkMEk5NWpudWNoWlVsX0Nvc3FtNHNmUS1ISF91bWlEZS1hcTZ5RHYtelRvWVEwLURWYkwyRTRhTTU5S2ExQmNYYTVidm1SeWNnS2JzeTdFNVc3R01tRGVEazRIZ1hlcFoxZFJyRUxJanJZamx5RjVpUUxFYkx3clllVjNOZVY3T2JVTjNlbVphZ085eV8zMWZ6WVlVbnZRamxQOA?oc=5",
-     "vremya": "2026-12-17T13:36Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los equipos del Gobierno, PP y Vox para el traspaso de poderes, reunidos en Moncloa - EFE - Agencia de noticias",
+   "tema": "Última hora de la actualidad política, en directo | Termina tras 80 minutos la reunión entre los equipos del Gobierno, PP y Vox para el traspaso de poderes",
    "izdaniy": 3,
    "izdaniya": [
     "EFE",
@@ -87,11 +20,12 @@
     "RTVE"
    ],
    "pervoe": "2026-12-17T14:34Z",
-   "poslednee": "2026-12-17T16:16Z",
+   "poslednee": "2026-12-17T17:14Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWTdYMTNJNEF6UGhuUWlQR3l3X2ZuOVRHRV9jVS1lVmpSdVYtSkR6aTdNSGVNajFhSHhZeVlleHlzbVJhNUNRNGFvcVIxbGEwYk9jTUNlMlFRWUpWb1laMnVDa1VoclRwUjZubHBmVEVFVS1zRlNicjRVbDNyTk4xankzLXRYZlppU0dHUVZuS1pibW9sV0pVUlJUa0hSZi1VQUhJT05STkxwaVNDN29kX0FxNVRVaEZQeGlMeVpYTjRoRk5IMmFuNmpWcnlpRzhkTmVFeVFJZXJTMXhWNzZEaFZiaU1QUXVzQ0dqQTdxeUo0TGcyTWc?oc=5",
     "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa2laRmRtMmdfek1OVm04bUVmRHZwQWpYZlBOUWxUSXVod0ltSmNKNzhtN0tWaUxNekQ3aWRoVnJDV2tRWlRTazNxMkR4cFJ5TGt2Ukh0c1Y3SWtPb0ZRendjZkhPVzZpU19hT1hnTHZqWWdTYXN5aVlIT0NJcWI5U002SkZNd2NnYkxN?oc=5"
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa2laRmRtMmdfek1OVm04bUVmRHZwQWpYZlBOUWxUSXVod0ltSmNKNzhtN0tWaUxNekQ3aWRoVnJDV2tRWlRTazNxMkR4cFJ5TGt2Ukh0c1Y3SWtPb0ZRendjZkhPVzZpU19hT1hnTHZqWWdTYXN5aVlIT0NJcWI5U002SkZNd2NnYkxN?oc=5",
+    "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html"
    ],
    "zametki": [
     {
@@ -111,6 +45,12 @@
      "zagolovok": "Los equipos del Gobierno, PP y Vox para el traspaso de poderes, reunidos en Moncloa - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa2laRmRtMmdfek1OVm04bUVmRHZwQWpYZlBOUWxUSXVod0ltSmNKNzhtN0tWaUxNekQ3aWRoVnJDV2tRWlRTazNxMkR4cFJ5TGt2Ukh0c1Y3SWtPb0ZRendjZkhPVzZpU19hT1hnTHZqWWdTYXN5aVlIT0NJcWI5U002SkZNd2NnYkxN?oc=5",
      "vremya": "2026-12-17T16:16Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Termina tras 80 minutos la reunión entre los equipos del Gobierno, PP y Vox para el traspaso de poderes",
+     "ssylka": "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-17T17:14Z"
     }
    ]
   },
@@ -154,6 +94,34 @@
      "zagolovok": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como apunta la UCO",
      "ssylka": "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
      "vremya": "2026-12-17T14:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "Frente Amplio propone a su diputada Carme Gomila como miembro de la Mesa del Congreso",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-17T17:07Z",
+   "poslednee": "2026-12-17T17:16Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-frente-amplio-plantea-psoe-alianza-izquierdas-votacion-nueva-mesa-congreso-20261217180730.html",
+    "https://www.elmundo.es/espana/2026/12/17/6b2418d1fdddffa3168b45a4.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Frente Amplio plantea al PSOE una alianza de izquierdas para la votación de la nueva Mesa del Congreso",
+     "ssylka": "https://www.europapress.es/nacional/noticia-frente-amplio-plantea-psoe-alianza-izquierdas-votacion-nueva-mesa-congreso-20261217180730.html",
+     "vremya": "2026-12-17T17:07Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Frente Amplio propone a su diputada Carme Gomila como miembro de la Mesa del Congreso",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/17/6b2418d1fdddffa3168b45a4.html",
+     "vremya": "2026-12-17T17:16Z"
     }
    ]
   },
@@ -203,6 +171,41 @@
      "zagolovok": "💸Paqui denuncia que el constructor que contrató para reformar una vivienda le ha estafado 21.000€, afirma que le ha arruinado su jubilación. - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMnZwbHI0WEdZSDEzd2dabVhJbVNuY1NtUm1sM3M5RGRhMlhFNGVuY0l3bFMwdVFNQnJ0Z3RCeTFlMWFOZmlXU05FdHRmQUN6N3dULVlXRnlGREs3TFJYZFQ1OV9KZms4VXk4ZDJEZFVxejN0Wm9BeFJFR1FBc3hQcXZTX2I0NW5W?oc=5",
      "vremya": "2026-12-17T16:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "❌Suciedad, crisis de asma, acumulación de polvo, así están los menores de algunos colegios de Bilbao tras los 86 días seguidos de huelga de las trabajadoras de la limpieza municipal. - RTVE Stories",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-17T11:23Z",
+   "poslednee": "2026-12-17T15:19Z",
+   "ssylki": [
+    "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html",
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOVdrbVhtaEg4WUprNmlEUXFqdmtreU9WTnAwV3pXMFozSTlaYWlhc3dsTEhIcHhJX1RoT3JzVzZSTVlvUkNSN2JrQlFJVWNGaDUtLVphRHZPOUFDNGc1TlhVQjlIdDVBZEZ3OW54Nmc4d0g5WFg4UkpyRDZwa0lza0tQU21sUnRJUFRtLUNMZ3g0RUpvRUl1QXlVcUVFMWFPVk1lN2RGOFgta2RkY1NrNUlDUmNWYXZIMlB6V1lkV2tmMUNsTUNlcmYxeFpObDNjQ182Q0g3R19mNlZ0Tzc4ODBRUFo?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb20yaTdVdmZ6d0pXb1BOeWY0LTVDVngtTUJMaHRjRlVzVjdtLTlMVGhyVjZDUlFYcUE2ZDZLOGJxbkNTMHA3ZVJKZGpzUXY3NkRCTWt4MTRkZVV4TjQ4RmJMa0UtcFMza3N4VldjOXViYnFmdDU3VHFUaVg2dGxVajVBWktLdm9T?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables",
+     "ssylka": "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html",
+     "vremya": "2026-12-17T11:23Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔸Bruselas impone a TikTok una multa récord de 1.900 millones de euros por su diseño adictivo. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOVdrbVhtaEg4WUprNmlEUXFqdmtreU9WTnAwV3pXMFozSTlaYWlhc3dsTEhIcHhJX1RoT3JzVzZSTVlvUkNSN2JrQlFJVWNGaDUtLVphRHZPOUFDNGc1TlhVQjlIdDVBZEZ3OW54Nmc4d0g5WFg4UkpyRDZwa0lza0tQU21sUnRJUFRtLUNMZ3g0RUpvRUl1QXlVcUVFMWFPVk1lN2RGOFgta2RkY1NrNUlDUmNWYXZIMlB6V1lkV2tmMUNsTUNlcmYxeFpObDNjQ182Q0g3R19mNlZ0Tzc4ODBRUFo?oc=5",
+     "vremya": "2026-12-17T12:49Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "❌Suciedad, crisis de asma, acumulación de polvo, así están los menores de algunos colegios de Bilbao tras los 86 días seguidos de huelga de las trabajadoras de la limpieza municipal. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb20yaTdVdmZ6d0pXb1BOeWY0LTVDVngtTUJMaHRjRlVzVjdtLTlMVGhyVjZDUlFYcUE2ZDZLOGJxbkNTMHA3ZVJKZGpzUXY3NkRCTWt4MTRkZVV4TjQ4RmJMa0UtcFMza3N4VldjOXViYnFmdDU3VHFUaVg2dGxVajVBWktLdm9T?oc=5",
+     "vremya": "2026-12-17T15:19Z"
     }
    ]
   },
@@ -330,40 +333,6 @@
    ]
   },
   {
-   "tema": "❌Suciedad, crisis de asma, acumulación de polvo, así están los menores de algunos colegios de Bilbao tras los 86 días seguidos de huelga de las trabajadoras de la limpieza municipal. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T12:25Z",
-   "poslednee": "2026-12-17T15:19Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaDRNWFU3WTE3ZzFsYURNZXVTRENfVEVBWlByYzRjQlg0Z0o1MFV6d2c3dVZyYVhNaEMzMmFkUS05TURZVUY1RkNTcU5aRm5XYmt6SkF6bmdCQVlaOFROd1RCbl91SENuN01XZExRcGppOTFDbVFMdkxGaWRMUVZtWFQ0Y0xqRXRQUTE4UWFCUzdHY3VYV29NSWtTbUxzelhXS0Y4ZUlqZERuTXJ0bnVCazRVRTR3bDJpRk1VUEszelBzY3NsQm9OemxzSFRDSldRdzFhLXdwU0g?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZTmljbUVfdmhuR3dFU1hBa1hJekppcm9RSzVfVGpjcGRNN1Q4cTZvQ2xnNzI0dTF0SVoxN3RZc29udXRyUnp2RXBlUi1hRXZCRzZwQld4LUhialEtVHFIUG1kOWdzQ3AxY3pvcDgzdXZueW51OWpKdkV0bGNrMDQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb20yaTdVdmZ6d0pXb1BOeWY0LTVDVngtTUJMaHRjRlVzVjdtLTlMVGhyVjZDUlFYcUE2ZDZLOGJxbkNTMHA3ZVJKZGpzUXY3NkRCTWt4MTRkZVV4TjQ4RmJMa0UtcFMza3N4VldjOXViYnFmdDU3VHFUaVg2dGxVajVBWktLdm9T?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Manu Sánchez convoca un Consejo de Ministros extraordinario en 'El perro andaluz' con Miguel Angel Revilla - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaDRNWFU3WTE3ZzFsYURNZXVTRENfVEVBWlByYzRjQlg0Z0o1MFV6d2c3dVZyYVhNaEMzMmFkUS05TURZVUY1RkNTcU5aRm5XYmt6SkF6bmdCQVlaOFROd1RCbl91SENuN01XZExRcGppOTFDbVFMdkxGaWRMUVZtWFQ0Y0xqRXRQUTE4UWFCUzdHY3VYV29NSWtTbUxzelhXS0Y4ZUlqZERuTXJ0bnVCazRVRTR3bDJpRk1VUEszelBzY3NsQm9OemxzSFRDSldRdzFhLXdwU0g?oc=5",
-     "vremya": "2026-12-17T12:25Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "😅 Manu Sánchez: \"Por lo que sea, si hubiera bailado 15 días, esto lo habríamos sabido antes de ir a las elecciones\". - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZTmljbUVfdmhuR3dFU1hBa1hJekppcm9RSzVfVGpjcGRNN1Q4cTZvQ2xnNzI0dTF0SVoxN3RZc29udXRyUnp2RXBlUi1hRXZCRzZwQld4LUhialEtVHFIUG1kOWdzQ3AxY3pvcDgzdXZueW51OWpKdkV0bGNrMDQ?oc=5",
-     "vremya": "2026-12-17T12:56Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "❌Suciedad, crisis de asma, acumulación de polvo, así están los menores de algunos colegios de Bilbao tras los 86 días seguidos de huelga de las trabajadoras de la limpieza municipal. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb20yaTdVdmZ6d0pXb1BOeWY0LTVDVngtTUJMaHRjRlVzVjdtLTlMVGhyVjZDUlFYcUE2ZDZLOGJxbkNTMHA3ZVJKZGpzUXY3NkRCTWt4MTRkZVV4TjQ4RmJMa0UtcFMza3N4VldjOXViYnFmdDU3VHFUaVg2dGxVajVBWktLdm9T?oc=5",
-     "vremya": "2026-12-17T15:19Z"
-    }
-   ]
-  },
-  {
    "tema": "La construcción de vivienda protegida se duplica en lo que va de año, con Cataluña a la cabeza",
    "izdaniy": 1,
    "izdaniya": [
@@ -427,6 +396,26 @@
      "zagolovok": "Los problemas económicos de Francia se agudizan antes de unas elecciones presidenciales inciertas",
      "ssylka": "https://www.expansion.com/economia/financial-times/2026/12/17/problemas-economicos-francia-agudizan-elecciones-presidenciales-inciertas.html",
      "vremya": "2026-12-17T13:38Z"
+    }
+   ]
+  },
+  {
+   "tema": "Las escasez de citas previas para el NIE propicia reventas por hasta 400 euros - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-17T13:36Z",
+   "poslednee": "2026-12-17T13:36Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS1pfTHNXTHpURjAwUFUyVWhkMEk5NWpudWNoWlVsX0Nvc3FtNHNmUS1ISF91bWlEZS1hcTZ5RHYtelRvWVEwLURWYkwyRTRhTTU5S2ExQmNYYTVidm1SeWNnS2JzeTdFNVc3R01tRGVEazRIZ1hlcFoxZFJyRUxJanJZamx5RjVpUUxFYkx3clllVjNOZVY3T2JVTjNlbVphZ085eV8zMWZ6WVlVbnZRamxQOA?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Las escasez de citas previas para el NIE propicia reventas por hasta 400 euros - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS1pfTHNXTHpURjAwUFUyVWhkMEk5NWpudWNoWlVsX0Nvc3FtNHNmUS1ISF91bWlEZS1hcTZ5RHYtelRvWVEwLURWYkwyRTRhTTU5S2ExQmNYYTVidm1SeWNnS2JzeTdFNVc3R01tRGVEazRIZ1hlcFoxZFJyRUxJanJZamx5RjVpUUxFYkx3clllVjNOZVY3T2JVTjNlbVphZ085eV8zMWZ6WVlVbnZRamxQOA?oc=5",
+     "vremya": "2026-12-17T13:36Z"
     }
    ]
   },
@@ -547,6 +536,33 @@
      "zagolovok": "El Gobierno de Cantabria retirará al exciclista Óscar Freire el título de hijo predilecto tras la presunta agresión a su exmujer",
      "ssylka": "https://www.20minutos.es/deportes/futbol/gobierno-cantabria-retirara-exciclista-oscar-freire-titulo-hijo-predilecto-tras-presunta-agresion-su-exmujer_7074813_0.html",
      "vremya": "2026-12-17T13:15Z"
+    }
+   ]
+  },
+  {
+   "tema": "😅 Manu Sánchez: \"Por lo que sea, si hubiera bailado 15 días, esto lo habríamos sabido antes de ir a las elecciones\". - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-17T12:25Z",
+   "poslednee": "2026-12-17T12:56Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaDRNWFU3WTE3ZzFsYURNZXVTRENfVEVBWlByYzRjQlg0Z0o1MFV6d2c3dVZyYVhNaEMzMmFkUS05TURZVUY1RkNTcU5aRm5XYmt6SkF6bmdCQVlaOFROd1RCbl91SENuN01XZExRcGppOTFDbVFMdkxGaWRMUVZtWFQ0Y0xqRXRQUTE4UWFCUzdHY3VYV29NSWtTbUxzelhXS0Y4ZUlqZERuTXJ0bnVCazRVRTR3bDJpRk1VUEszelBzY3NsQm9OemxzSFRDSldRdzFhLXdwU0g?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZTmljbUVfdmhuR3dFU1hBa1hJekppcm9RSzVfVGpjcGRNN1Q4cTZvQ2xnNzI0dTF0SVoxN3RZc29udXRyUnp2RXBlUi1hRXZCRzZwQld4LUhialEtVHFIUG1kOWdzQ3AxY3pvcDgzdXZueW51OWpKdkV0bGNrMDQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Manu Sánchez convoca un Consejo de Ministros extraordinario en 'El perro andaluz' con Miguel Angel Revilla - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaDRNWFU3WTE3ZzFsYURNZXVTRENfVEVBWlByYzRjQlg0Z0o1MFV6d2c3dVZyYVhNaEMzMmFkUS05TURZVUY1RkNTcU5aRm5XYmt6SkF6bmdCQVlaOFROd1RCbl91SENuN01XZExRcGppOTFDbVFMdkxGaWRMUVZtWFQ0Y0xqRXRQUTE4UWFCUzdHY3VYV29NSWtTbUxzelhXS0Y4ZUlqZERuTXJ0bnVCazRVRTR3bDJpRk1VUEszelBzY3NsQm9OemxzSFRDSldRdzFhLXdwU0g?oc=5",
+     "vremya": "2026-12-17T12:25Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "😅 Manu Sánchez: \"Por lo que sea, si hubiera bailado 15 días, esto lo habríamos sabido antes de ir a las elecciones\". - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZTmljbUVfdmhuR3dFU1hBa1hJekppcm9RSzVfVGpjcGRNN1Q4cTZvQ2xnNzI0dTF0SVoxN3RZc29udXRyUnp2RXBlUi1hRXZCRzZwQld4LUhialEtVHFIUG1kOWdzQ3AxY3pvcDgzdXZueW51OWpKdkV0bGNrMDQ?oc=5",
+     "vremya": "2026-12-17T12:56Z"
     }
    ]
   },
@@ -814,86 +830,6 @@
      "zagolovok": "China abre una investigación preliminar sobre subsidios a tres empresas de la Unión Europea",
      "ssylka": "https://elpais.com/economia/2026-12-17/china-abre-una-investigacion-preliminar-sobre-subsidios-a-tres-empresas-de-la-union-europea.html",
      "vremya": "2026-12-17T11:28Z"
-    }
-   ]
-  },
-  {
-   "tema": "José Zaragoza (PSC) apuesta por Armengol como la voz del PSOE en el debate de investidura de Feijóo",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-17T11:18Z",
-   "poslednee": "2026-12-17T11:18Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-jose-zaragoza-psc-apuesta-armengol-voz-psoe-debate-investidura-feijoo-20261217121834.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "José Zaragoza (PSC) apuesta por Armengol como la voz del PSOE en el debate de investidura de Feijóo",
-     "ssylka": "https://www.europapress.es/nacional/noticia-jose-zaragoza-psc-apuesta-armengol-voz-psoe-debate-investidura-feijoo-20261217121834.html",
-     "vremya": "2026-12-17T11:18Z"
-    }
-   ]
-  },
-  {
-   "tema": "Reapertura del AVE entre Madrid y Andalucía: estos son los nuevos protocolos de seguridad, rutas y frecuencias de Renfe, Iryo y Ouigo",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-17T11:16Z",
-   "poslednee": "2026-12-17T11:16Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/reapertura-ave-entre-madrid-andalucia-novedades-rutas-horarios-frecuencias-renfe-iryo-ouigo_7074703_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Reapertura del AVE entre Madrid y Andalucía: estos son los nuevos protocolos de seguridad, rutas y frecuencias de Renfe, Iryo y Ouigo",
-     "ssylka": "https://www.20minutos.es/nacional/reapertura-ave-entre-madrid-andalucia-novedades-rutas-horarios-frecuencias-renfe-iryo-ouigo_7074703_0.html",
-     "vremya": "2026-12-17T11:16Z"
-    }
-   ]
-  },
-  {
-   "tema": "Todos los interrogantes que abre la investigación a Buxadé: ¿es otro 'caso Le Pen'? ¿afectará al futuro gobierno?",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-17T11:13Z",
-   "poslednee": "2026-12-17T11:13Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/17/6b23a15cfdddffb3068b4585.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Todos los interrogantes que abre la investigación a Buxadé: ¿es otro 'caso Le Pen'? ¿afectará al futuro gobierno?",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/17/6b23a15cfdddffb3068b4585.html",
-     "vremya": "2026-12-17T11:13Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Seguridad Social lo confirma: si un pensionista fallece, la pensión de ese mes se paga completa y la parte proporcional de la paga extra es para los herederos",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-17T11:09Z",
-   "poslednee": "2026-12-17T11:09Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2026/12/17/seguridad-social-confirma-pensionista-fallece-pension-ese-mes-paga-completa-parte-proporcional-paga-extra-herederos.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "La Seguridad Social lo confirma: si un pensionista fallece, la pensión de ese mes se paga completa y la parte proporcional de la paga extra es para los herederos",
-     "ssylka": "https://www.expansion.com/economia/2026/12/17/seguridad-social-confirma-pensionista-fallece-pension-ese-mes-paga-completa-parte-proporcional-paga-extra-herederos.html",
-     "vremya": "2026-12-17T11:09Z"
     }
    ]
   }
