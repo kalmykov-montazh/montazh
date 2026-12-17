@@ -1,14 +1,13 @@
 {
- "obnovleno": "2026-12-17T08:34Z",
+ "obnovleno": "2026-12-17T08:54Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 16 свежих",
-  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "RTVE: 0 подходящих из 0 свежих",
-  "El País: 1 подходящих из 12 свежих",
-  "El Mundo: 1 подходящих из 8 свежих",
-  "20minutos: 1 подходящих из 17 свежих",
-  "Europa Press: 2 подходящих из 7 свежих",
+  "EFE: 2 подходящих из 19 свежих",
+  "RTVE: 1 подходящих из 58 свежих",
+  "El País: 0 подходящих из 13 свежих",
+  "El Mundo: 3 подходящих из 10 свежих",
+  "20minutos: 1 подходящих из 18 свежих",
+  "Europa Press: 2 подходящих из 8 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -41,6 +40,54 @@
    ]
   },
   {
+   "tema": "Última hora política en España, en directo hoy: los equipos del Gobierno y el PP con Vox se reúnen para avanzar en el traspaso de poderes - RTVE.es",
+   "izdaniy": 2,
+   "izdaniya": [
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-17T07:06Z",
+   "poslednee": "2026-12-17T07:27Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-gobierno-pp-vox-reunen-hoy-traspaso-poderes-20261217080613.html",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWVjQ1p1bmx1UWNtZnFpZVY5bnItVXdfYi0zNW95OGEwdmhKTDU3WkJyaVozOV9LSnh6SVF4T0g1SU1MNHhudHljZVhZeHhROExoSTJNQkE3dVRNR0RJY0xSR2JDUUxseWFkck5zTEhXMGhDeHRQNFNMMUJxbWN4cFFmRE1nbUVPSGF5Tmp5bGtyMkRENHdVZ3NxR3BfNjFsdXo1bQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Última hora de la actualidad política, en directo: Gobierno, PP y Vox se reúnen hoy para el traspaso de poderes",
+     "ssylka": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-gobierno-pp-vox-reunen-hoy-traspaso-poderes-20261217080613.html",
+     "vremya": "2026-12-17T07:06Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Última hora política en España, en directo hoy: los equipos del Gobierno y el PP con Vox se reúnen para avanzar en el traspaso de poderes - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWVjQ1p1bmx1UWNtZnFpZVY5bnItVXdfYi0zNW95OGEwdmhKTDU3WkJyaVozOV9LSnh6SVF4T0g1SU1MNHhudHljZVhZeHhROExoSTJNQkE3dVRNR0RJY0xSR2JDUUxseWFkck5zTEhXMGhDeHRQNFNMMUJxbWN4cFFmRE1nbUVPSGF5Tmp5bGtyMkRENHdVZ3NxR3BfNjFsdXo1bQ?oc=5",
+     "vremya": "2026-12-17T07:27Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Udef entra en la sede de Vox tras pedir la Fiscalía Europea investigar a Buxadé por presunto fraude de ayudas de la UE",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-17T08:51Z",
+   "poslednee": "2026-12-17T08:51Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/17/6b239d0be85ece6c3d8b4585.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La Udef entra en la sede de Vox tras pedir la Fiscalía Europea investigar a Buxadé por presunto fraude de ayudas de la UE",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/17/6b239d0be85ece6c3d8b4585.html",
+     "vremya": "2026-12-17T08:51Z"
+    }
+   ]
+  },
+  {
    "tema": "Aena alerta a los clientes de sus aparcamientos tras el ciberataque: desconfía de los mensajes aunque incluyan tu matrícula",
    "izdaniy": 1,
    "izdaniya": [
@@ -57,26 +104,6 @@
      "zagolovok": "Aena alerta a los clientes de sus aparcamientos tras el ciberataque: desconfía de los mensajes aunque incluyan tu matrícula",
      "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/aena-alerta-clientes-aparcamientos-ciberataque-desconfia-mensajes_7074585_0.html",
      "vremya": "2026-12-17T07:44Z"
-    }
-   ]
-  },
-  {
-   "tema": "Última hora de la actualidad política, en directo: Gobierno, PP y Vox se reúnen hoy para el traspaso de poderes",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-17T07:06Z",
-   "poslednee": "2026-12-17T07:06Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-gobierno-pp-vox-reunen-hoy-traspaso-poderes-20261217080613.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Última hora de la actualidad política, en directo: Gobierno, PP y Vox se reúnen hoy para el traspaso de poderes",
-     "ssylka": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-gobierno-pp-vox-reunen-hoy-traspaso-poderes-20261217080613.html",
-     "vremya": "2026-12-17T07:06Z"
     }
    ]
   },
