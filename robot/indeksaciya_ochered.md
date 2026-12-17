@@ -46,3 +46,6 @@
 2026-12-16 | https://kalmykovgroup.com/polezno/ua/strahovka-pri-arende-avto-v-ispanii | 
 2026-12-16 | https://kalmykovgroup.com/en/guides/car-rental-insurance-spain-excess-deposit-full-coverage | 16.12 уже в индексе
 2026-12-16 | https://kalmykovgroup.com/es/guias/seguro-alquiler-coche-espana-franquicia-fianza | 16.12
+2026-12-17 | https://kalmykovgroup.com/polezno/ua/arenda-avto-na-mesyats-v-ispanii | 
+2026-12-17 | https://kalmykovgroup.com/en/guides/monthly-car-rental-spain | 
+2026-12-17 | https://kalmykovgroup.com/es/guias/alquiler-coche-un-mes-espana-renting-suscripcion | 
