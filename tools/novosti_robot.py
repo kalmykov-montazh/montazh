@@ -8,7 +8,7 @@
   utro    08:40–11:00  новость дня → «Брокер/Посты/Новости утро/000 ДД.ММ тема.txt» + «Новости сайт/ДД.ММ тема.txt»
   vecher  16:40–19:00  то же → «Новости вечер»
   ek1..4  09:20, 13:20, 17:20, 21:20  посты канала экономики → ekonomika/vhod/*.txt (+ раз в день «пятая новость» в Facebook)
-  enes    12:35–18:00  1 новость EN + 1 ES → sait/en/_src, sait/es/_src
+  enes    12:35–18:00  1 новость EN + 1 ES → sait/en/_src, sait/es/_src (с 17.12.2026 через день, по чётным дням)
 Будильник (budilnik.yml) запускает робота каждые 20 минут, робот делает один ближайший несделанный слот.
 
 Каждый текст проходит scripts/proverka_teksta.py; есть СТОП — модель правит, до 3 раз. Не прошёл — не публикуем
@@ -149,6 +149,9 @@ def vybrat_slot(st):
     md = NOW.strftime("%m-%d")
     for name, a, b in SLOTS:
         if name == "enes2" and not (md >= SEZON_ENES2[0] or md <= SEZON_ENES2[1]):
+            continue
+        # 17.12.2026 (решение Евгения после совещания с GPT и Muse): новости EN и ES через день, в свободные дни — статьи под запросы
+        if name in ("enes", "enes2") and NOW.date().toordinal() % 2:
             continue
         if a <= hm <= b and st.get(f"{DAY} {name}") in (None, "oshibka"):
             return name
