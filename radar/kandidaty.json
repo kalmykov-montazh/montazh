@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-17T16:20Z",
+ "obnovleno": "2026-12-17T16:39Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 34 свежих",
+  "EFE: 3 подходящих из 32 свежих",
   "RTVE: 4 подходящих из 100 свежих",
-  "El País: 4 подходящих из 17 свежих",
+  "El País: 3 подходящих из 17 свежих",
   "El Mundo: 0 подходящих из 6 свежих",
-  "20minutos: 0 подходящих из 21 свежих",
-  "Europa Press: 0 подходящих из 4 свежих",
+  "20minutos: 0 подходящих из 23 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -88,57 +88,6 @@
      "zagolovok": "Las escasez de citas previas para el NIE propicia reventas por hasta 400 euros - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS1pfTHNXTHpURjAwUFUyVWhkMEk5NWpudWNoWlVsX0Nvc3FtNHNmUS1ISF91bWlEZS1hcTZ5RHYtelRvWVEwLURWYkwyRTRhTTU5S2ExQmNYYTVidm1SeWNnS2JzeTdFNVc3R01tRGVEazRIZ1hlcFoxZFJyRUxJanJZamx5RjVpUUxFYkx3clllVjNOZVY3T2JVTjNlbVphZ085eV8zMWZ6WVlVbnZRamxQOA?oc=5",
      "vremya": "2026-12-17T13:36Z"
-    }
-   ]
-  },
-  {
-   "tema": "Consumo alerta de varios patés con semillas venenosas vendidos en España y otros cuatro países europeos",
-   "izdaniy": 4,
-   "izdaniya": [
-    "EFE",
-    "El País",
-    "Expansión",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T10:31Z",
-   "poslednee": "2026-12-17T12:12Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanpDYnROZzVtM3NJd1RnVjJkcjlud0c1dHdDRlZMUjFuNzZEcFRXTFNiVzlRVDlsMVRMYW82T1hLMm5YUjF2aU1ubjNmSHFsLXU3ekdMT2h3QTZ6U3Vib0RQWFZrZTBObjlNRDd3Wm9ILUxZYkN2aWdKVWdCcG4yZ21hRWY4NzVYQnhNc3A1ZERmaVJVV3lj?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kcDZveEJkWW14ZVptUVpGMV9XRmNXaENGREVCNnlhVzVlVW04WEtIZE9td2tSMngxeUsydFo4Z2dkaFVhMnByWlhRbTFoYVgyMjNUaUFBQlpqMF9kNHM5YW81a3dXT1k0OTB3LTgySmRhMFJDUEE?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclZoWUhqMGdZYVNFYkhMS0QyVUtjVUp3NnR1cnNnbENhQ3ljT3c5UTUwX2lOR1hiaXRWMjJEVFdQdEJNeUh3czNsLXlFZ3pudWlyMGtlVXpQUHhnRkhyS2ptcmhKUGkxWHMyaXZSXzFHWFBrQ1VEazN6UUtQWGFwQjI0Mm45OWZWSWRnYllkRjY1ZjJja2xJRENtdkNrV19WU2ZMc1B0cGZfZXhKMDdGMGs2cEFsdw?oc=5",
-    "https://www.expansion.com/economia/2026/12/17/inflacion-eurozona-modera-tres-decimas-noviembre-3-7.html",
-    "https://elpais.com/sociedad/2026-12-17/consumo-alerta-de-varios-pates-con-semillas-venenosas-vendidos-en-espana-y-otros-cuatro-paises-europeos.html"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "La inflación de la eurozona se modera al 3,7% y se sitúa cuatro décimas por debajo de la española - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanpDYnROZzVtM3NJd1RnVjJkcjlud0c1dHdDRlZMUjFuNzZEcFRXTFNiVzlRVDlsMVRMYW82T1hLMm5YUjF2aU1ubjNmSHFsLXU3ekdMT2h3QTZ6U3Vib0RQWFZrZTBObjlNRDd3Wm9ILUxZYkN2aWdKVWdCcG4yZ21hRWY4NzVYQnhNc3A1ZERmaVJVV3lj?oc=5",
-     "vremya": "2026-12-17T10:31Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La inflación de la eurozona se moderó tres décimas en noviembre, hasta el 3,7 % - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kcDZveEJkWW14ZVptUVpGMV9XRmNXaENGREVCNnlhVzVlVW04WEtIZE9td2tSMngxeUsydFo4Z2dkaFVhMnByWlhRbTFoYVgyMjNUaUFBQlpqMF9kNHM5YW81a3dXT1k0OTB3LTgySmRhMFJDUEE?oc=5",
-     "vremya": "2026-12-17T10:45Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Consumo alerta del potencial venenoso de patés vendidos en España y cuatro países europeos - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclZoWUhqMGdZYVNFYkhMS0QyVUtjVUp3NnR1cnNnbENhQ3ljT3c5UTUwX2lOR1hiaXRWMjJEVFdQdEJNeUh3czNsLXlFZ3pudWlyMGtlVXpQUHhnRkhyS2ptcmhKUGkxWHMyaXZSXzFHWFBrQ1VEazN6UUtQWGFwQjI0Mm45OWZWSWRnYllkRjY1ZjJja2xJRENtdkNrV19WU2ZMc1B0cGZfZXhKMDdGMGs2cEFsdw?oc=5",
-     "vremya": "2026-12-17T11:51Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "La inflación de la eurozona se modera tres décimas en noviembre, hasta el 3,7%",
-     "ssylka": "https://www.expansion.com/economia/2026/12/17/inflacion-eurozona-modera-tres-decimas-noviembre-3-7.html",
-     "vremya": "2026-12-17T12:10Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Consumo alerta de varios patés con semillas venenosas vendidos en España y otros cuatro países europeos",
-     "ssylka": "https://elpais.com/sociedad/2026-12-17/consumo-alerta-de-varios-pates-con-semillas-venenosas-vendidos-en-espana-y-otros-cuatro-paises-europeos.html",
-     "vremya": "2026-12-17T12:12Z"
     }
    ]
   },
@@ -288,6 +237,102 @@
      "zagolovok": "El BCE sube los tipos de interés en 25 puntos básicos, hasta el 2,75 %, por la inflación - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNclBVdGc3OTZJRE5qdEFfUFMtX1BBYnJILVlGUUY4T1pUbERMVENyRTVxNmhobXNpUi0xYlpIU3FFd3N3SFM0bl9MbkJoSkhLTmdUYzJuOUcyZndJN2MzZkFscGdOc1Z3NFhUeGdSNGw3LU1qMGctUkc1NE1xem15NVdoa2d4MmFaSXBMbHI3NVlrQVllNXoyMlhVWmRfOTF2QkRj?oc=5",
      "vremya": "2026-12-17T13:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "Consumo alerta de varios patés con semillas venenosas vendidos en España y otros cuatro países europeos",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "El País"
+   ],
+   "pervoe": "2026-12-17T11:51Z",
+   "poslednee": "2026-12-17T12:12Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclZoWUhqMGdZYVNFYkhMS0QyVUtjVUp3NnR1cnNnbENhQ3ljT3c5UTUwX2lOR1hiaXRWMjJEVFdQdEJNeUh3czNsLXlFZ3pudWlyMGtlVXpQUHhnRkhyS2ptcmhKUGkxWHMyaXZSXzFHWFBrQ1VEazN6UUtQWGFwQjI0Mm45OWZWSWRnYllkRjY1ZjJja2xJRENtdkNrV19WU2ZMc1B0cGZfZXhKMDdGMGs2cEFsdw?oc=5",
+    "https://elpais.com/sociedad/2026-12-17/consumo-alerta-de-varios-pates-con-semillas-venenosas-vendidos-en-espana-y-otros-cuatro-paises-europeos.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Consumo alerta del potencial venenoso de patés vendidos en España y cuatro países europeos - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclZoWUhqMGdZYVNFYkhMS0QyVUtjVUp3NnR1cnNnbENhQ3ljT3c5UTUwX2lOR1hiaXRWMjJEVFdQdEJNeUh3czNsLXlFZ3pudWlyMGtlVXpQUHhnRkhyS2ptcmhKUGkxWHMyaXZSXzFHWFBrQ1VEazN6UUtQWGFwQjI0Mm45OWZWSWRnYllkRjY1ZjJja2xJRENtdkNrV19WU2ZMc1B0cGZfZXhKMDdGMGs2cEFsdw?oc=5",
+     "vremya": "2026-12-17T11:51Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Consumo alerta de varios patés con semillas venenosas vendidos en España y otros cuatro países europeos",
+     "ssylka": "https://elpais.com/sociedad/2026-12-17/consumo-alerta-de-varios-pates-con-semillas-venenosas-vendidos-en-espana-y-otros-cuatro-paises-europeos.html",
+     "vremya": "2026-12-17T12:12Z"
+    }
+   ]
+  },
+  {
+   "tema": "La inflación de la eurozona se modera tres décimas en noviembre, hasta el 3,7%",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "Expansión"
+   ],
+   "pervoe": "2026-12-17T10:45Z",
+   "poslednee": "2026-12-17T12:10Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kcDZveEJkWW14ZVptUVpGMV9XRmNXaENGREVCNnlhVzVlVW04WEtIZE9td2tSMngxeUsydFo4Z2dkaFVhMnByWlhRbTFoYVgyMjNUaUFBQlpqMF9kNHM5YW81a3dXT1k0OTB3LTgySmRhMFJDUEE?oc=5",
+    "https://www.expansion.com/economia/2026/12/17/inflacion-eurozona-modera-tres-decimas-noviembre-3-7.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La inflación de la eurozona se moderó tres décimas en noviembre, hasta el 3,7 % - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kcDZveEJkWW14ZVptUVpGMV9XRmNXaENGREVCNnlhVzVlVW04WEtIZE9td2tSMngxeUsydFo4Z2dkaFVhMnByWlhRbTFoYVgyMjNUaUFBQlpqMF9kNHM5YW81a3dXT1k0OTB3LTgySmRhMFJDUEE?oc=5",
+     "vremya": "2026-12-17T10:45Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "La inflación de la eurozona se modera tres décimas en noviembre, hasta el 3,7%",
+     "ssylka": "https://www.expansion.com/economia/2026/12/17/inflacion-eurozona-modera-tres-decimas-noviembre-3-7.html",
+     "vremya": "2026-12-17T12:10Z"
+    }
+   ]
+  },
+  {
+   "tema": "Nieva en todas las cotas de la estación de Sierra Nevada, con espesores de hasta 40 cm - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-17T16:30Z",
+   "poslednee": "2026-12-17T16:30Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdHlUX0V2UlRLVjlBRzh5MjltZnRPd2lWdWVpRjZIQ2JpaUFTMGlPMXJmUm1SRFUxZGY0Sk9lQUZfX05WWGdnU3FvaHBRUk9TMHVObE04V1RMUTB4SFZpcUYxUXZ5ZUVrTm5Mc2c4TDc1WUh1SDFEV0dKMVZ4X1Z0c3lOMldsS1FROVAweS1sNnJqNmp1VkM1Z1J4RV9zTG9TdGdxQnc3VE1tTzNYNzJTZ2kzNjBOZGk5NVhSaVd0NGU?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Nieva en todas las cotas de la estación de Sierra Nevada, con espesores de hasta 40 cm - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdHlUX0V2UlRLVjlBRzh5MjltZnRPd2lWdWVpRjZIQ2JpaUFTMGlPMXJmUm1SRFUxZGY0Sk9lQUZfX05WWGdnU3FvaHBRUk9TMHVObE04V1RMUTB4SFZpcUYxUXZ5ZUVrTm5Mc2c4TDc1WUh1SDFEV0dKMVZ4X1Z0c3lOMldsS1FROVAweS1sNnJqNmp1VkM1Z1J4RV9zTG9TdGdxQnc3VE1tTzNYNzJTZ2kzNjBOZGk5NVhSaVd0NGU?oc=5",
+     "vremya": "2026-12-17T16:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los representantes del PSOE en Melilla recogen sus credenciales tras el rechazo a repetir las elecciones - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-17T16:12Z",
+   "poslednee": "2026-12-17T16:12Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcFRma0V6by1hanBFWHI3NUc5Y2thNUMxc2MzT3pndzhDRmtEalFHNWtrbTZFT1VsR3NZYzlQbjJMT29GR2VZdVlJcTFGRC1yOG9hQ3oxZGEtWnBQYnBESnBSVWxBVThsT0FLSEZFWml0QktFY2lfMldKQWt1MVI0OVc3RUxxMzZ0cGxiWHVMNTlHR0x6b2hBN3BUdEtPZ2czWDNncEt4OEQtN1RUcTY5dzdTMWxiRFUyWnkydWkyamRCekFPWXBYU2ltaVRCQQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Los representantes del PSOE en Melilla recogen sus credenciales tras el rechazo a repetir las elecciones - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcFRma0V6by1hanBFWHI3NUc5Y2thNUMxc2MzT3pndzhDRmtEalFHNWtrbTZFT1VsR3NZYzlQbjJMT29GR2VZdVlJcTFGRC1yOG9hQ3oxZGEtWnBQYnBESnBSVWxBVThsT0FLSEZFWml0QktFY2lfMldKQWt1MVI0OVc3RUxxMzZ0cGxiWHVMNTlHR0x6b2hBN3BUdEtPZ2czWDNncEt4OEQtN1RUcTY5dzdTMWxiRFUyWnkydWkyamRCekFPWXBYU2ltaVRCQQ?oc=5",
+     "vremya": "2026-12-17T16:12Z"
     }
    ]
   },
@@ -876,46 +921,6 @@
      "zagolovok": "Cáritas Navarra incrementa sus ayudas directas en 2026 un 95 % - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWHIxUlVUaE9XYVVRQkZNRm5FcDAyZmJCSGZjMXhiQk1VTTF5QTJnemczbjhKZVU3QTBlam5ET2RkNndMZU4tWXVFTVFLTDFmdHU0Nl9HN0dVb3pfdy1NWUdINjM1Zi1scnQ1T1NwLWdyVWQ3dExvZW92d2FNVUROWVNGamlnUmVjakpRNFdHWUhfSnlsVUpPYVZqaW1XZDVmT3V6VUVEUlZoMWFxNWpzampHRQ?oc=5",
      "vremya": "2026-12-17T10:41Z"
-    }
-   ]
-  },
-  {
-   "tema": "El rey Carlos III deniega a Enrique de Inglaterra y Meghan Markle la solicitud de pernoctar en una de las residencias reales en Londres",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-17T10:29Z",
-   "poslednee": "2026-12-17T10:29Z",
-   "ssylki": [
-    "https://elpais.com/gente/2026-12-17/el-rey-carlos-iii-deniega-a-enrique-de-inglaterra-y-meghan-markle-la-solicitud-de-pernoctar-en-una-de-las-residencias-reales-en-londres.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El rey Carlos III deniega a Enrique de Inglaterra y Meghan Markle la solicitud de pernoctar en una de las residencias reales en Londres",
-     "ssylka": "https://elpais.com/gente/2026-12-17/el-rey-carlos-iii-deniega-a-enrique-de-inglaterra-y-meghan-markle-la-solicitud-de-pernoctar-en-una-de-las-residencias-reales-en-londres.html",
-     "vremya": "2026-12-17T10:29Z"
-    }
-   ]
-  },
-  {
-   "tema": "¿Cómo ayuda la IA a resolver catástrofes o siniestros? (y otros debates de ciencia ficción que son ya presente)",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-17T10:23Z",
-   "poslednee": "2026-12-17T10:23Z",
-   "ssylki": [
-    "https://elpais.com/aniversario/branded/un-futuro-por-escribir/2026-12-17/como-ayuda-la-ia-a-resolver-catastrofes-o-siniestros-y-otros-debates-de-ciencia-ficcion-que-son-ya-presente.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "¿Cómo ayuda la IA a resolver catástrofes o siniestros? (y otros debates de ciencia ficción que son ya presente)",
-     "ssylka": "https://elpais.com/aniversario/branded/un-futuro-por-escribir/2026-12-17/como-ayuda-la-ia-a-resolver-catastrofes-o-siniestros-y-otros-debates-de-ciencia-ficcion-que-son-ya-presente.html",
-     "vremya": "2026-12-17T10:23Z"
     }
    ]
   }
