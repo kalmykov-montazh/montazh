@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-17T13:57Z",
+ "obnovleno": "2026-12-17T14:18Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 33 свежих",
-  "RTVE: 4 подходящих из 91 свежих",
-  "El País: 3 подходящих из 9 свежих",
-  "El Mundo: 4 подходящих из 9 свежих",
-  "20minutos: 7 подходящих из 30 свежих",
-  "Europa Press: 3 подходящих из 7 свежих",
-  "Expansión: 2 подходящих из 3 свежих"
+  "EFE: 7 подходящих из 34 свежих",
+  "RTVE: 4 подходящих из 100 свежих",
+  "El País: 4 подходящих из 9 свежих",
+  "El Mundo: 3 подходящих из 9 свежих",
+  "20minutos: 6 подходящих из 28 свежих",
+  "Europa Press: 4 подходящих из 7 свежих",
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
@@ -86,7 +86,7 @@
    ]
   },
   {
-   "tema": "Los Mossos investigan el robo en la vivienda del jugador del Barça Koundé en Sitges - EFE - Agencia de noticias",
+   "tema": "El Gobierno de Cantabria retirará al exciclista Óscar Freire el título de hijo predilecto tras la presunta agresión a su exmujer",
    "izdaniy": 5,
    "izdaniya": [
     "20minutos",
@@ -96,7 +96,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-17T08:55Z",
-   "poslednee": "2026-12-17T12:36Z",
+   "poslednee": "2026-12-17T13:15Z",
    "ssylki": [
     "https://www.20minutos.es/deportes/exciclista-oscar-freire-detenido-por-agredir-su-exmujer-tras-una-discusion-vivienda-ella_7074621_0.html",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMEZZVmJOMTRHM2IzbHJDWHRQcWZ2SnBEdFhpWWJVa0NlZ2h4Rjl0YUJ5R3JEN1dYdXBJbG9jSlZiWHJVVlJiLVNrdEhMajFEU1VzU0VzS005Z0MyYWZaZWhqaENac3BWSEVwX0xmbWxHc1ZiQVNnZUt5WEJwV0JaRlA3dnJwTWJ1S3hCN1d0ZGU2Z291MXlvemw2eDNKOXF1SWc?oc=5",
@@ -155,6 +155,12 @@
      "zagolovok": "Los Mossos investigan el robo en la vivienda del jugador del Barça Koundé en Sitges - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSUJ2Qm1vT1VYSmdTNTVTd2F1dXhZa252cndzaHhETHFiU1BIZDEyUEVhQTVKUktfc2J0bmZEdTl6WGRjRmhwLUFSVFlKbERZUThyVW9SaHZVWGxPekcwX3dEaVBSOFhRZHFCeTREOVBpdl9OUGhDUkM2YjE4bXN3aWw3dUJmOVpsWWt1MDZWaFVYVE0yc3F6TA?oc=5",
      "vremya": "2026-12-17T12:36Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno de Cantabria retirará al exciclista Óscar Freire el título de hijo predilecto tras la presunta agresión a su exmujer",
+     "ssylka": "https://www.20minutos.es/deportes/futbol/gobierno-cantabria-retirara-exciclista-oscar-freire-titulo-hijo-predilecto-tras-presunta-agresion-su-exmujer_7074813_0.html",
+     "vremya": "2026-12-17T13:15Z"
     }
    ]
   },
@@ -329,6 +335,26 @@
      "zagolovok": "Los problemas económicos de Francia se agudizan antes de unas elecciones presidenciales inciertas",
      "ssylka": "https://www.expansion.com/economia/financial-times/2026/12/17/problemas-economicos-francia-agudizan-elecciones-presidenciales-inciertas.html",
      "vremya": "2026-12-17T13:38Z"
+    }
+   ]
+  },
+  {
+   "tema": "80 años de UNICEF: de la posguerra que salvó a Audrey Hepburn al retroceso por los recortes en la ayuda - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-17T13:34Z",
+   "poslednee": "2026-12-17T13:34Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTDJIMmJDNVJGN05ncGJNU2ltLUxpeUJ4WFBTWEJqbjRsYWxDdG5OY3I1U0Z4UHhkWkJ1T1lvbkhiNVFiM21jMDU0QlVKYXlEWXBBc0Z2X05ySURjTGh2dmJWWThFdzRmWjVMZTc3NDRmbXhuMzVyMEFkT3U1MW9aaVlIUS1GS0dMSURwNzhlc0tMbEo4Q3N2aGRjaUZHRDhDNzRQQ1RlMUpPbTRrVmhFTDVzTE5ocXlQTk1Bb09hbzlFSWM2N1BOcA?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "80 años de UNICEF: de la posguerra que salvó a Audrey Hepburn al retroceso por los recortes en la ayuda - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTDJIMmJDNVJGN05ncGJNU2ltLUxpeUJ4WFBTWEJqbjRsYWxDdG5OY3I1U0Z4UHhkWkJ1T1lvbkhiNVFiM21jMDU0QlVKYXlEWXBBc0Z2X05ySURjTGh2dmJWWThFdzRmWjVMZTc3NDRmbXhuMzVyMEFkT3U1MW9aaVlIUS1GS0dMSURwNzhlc0tMbEo4Q3N2aGRjaUZHRDhDNzRQQ1RlMUpPbTRrVmhFTDVzTE5ocXlQTk1Bb09hbzlFSWM2N1BOcA?oc=5",
+     "vremya": "2026-12-17T13:34Z"
     }
    ]
   },
