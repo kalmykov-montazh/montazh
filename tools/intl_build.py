@@ -73,8 +73,7 @@ def partners(lang):
     return {
         'flights': ('Aviasales', f'https://www.aviasales.com/?marker=809770.{lang}&locale={lang}&currency=eur',
                     'Compare hundreds of airlines and agencies' if en else 'Compara cientos de aerolíneas y agencias'),
-        'hotels': ('Trip.com', 'https://kalmykovgroup.com/go/tp/trip/uSJdIAwK?erid=2Vtzqwjgr3R',
-                   'Hotels and apartments worldwide, many with free cancellation' if en else 'Hoteles y apartamentos en todo el mundo, muchos con cancelación gratuita'),
+        'hotels': booking(lang),   # 17.12.2026 (Евгений): на EN/ES из отельных сервисов только Booking, Trip.com убран
         'car': ('DiscoverCars', dc(lang),
                 'All rental companies in one search, free cancellation up to 48 h' if en else 'Todas las empresas de alquiler en una búsqueda, cancelación gratuita hasta 48 h'),
         'car_vlc': ('DiscoverCars', dc(lang, 'spain/valencia/vlc'),
@@ -222,7 +221,7 @@ def travelpass_promo():
         f.write_text(s, encoding='utf-8'); n += 1
     return n
 
-CTA_ALIAS = {'hotels': ['booking', 'hotels'], 'tours': ['tours', 'tours2'], 'esim': ['simbye', 'esim', 'esim2'], 'transfer': ['transfer', 'pickup'], 'car': ['car', 'car2'],
+CTA_ALIAS = {'hotels': ['booking'], 'tours': ['tours', 'tours2'], 'esim': ['simbye', 'esim', 'esim2'], 'transfer': ['transfer', 'pickup'], 'car': ['car', 'car2'],
              'car_vlc': ['car_vlc', 'car2'], 'claim': ['claim', 'travelpass'], 'vpn': ['vpn', 'vpn2'], 'pets': ['pets', 'pets2'], 'insurance': ['insurance2']}
 
 # ── тексты интерфейса ─────────────────────────────────────────────────────────────────────────
@@ -352,10 +351,7 @@ def trip_block(lang, trip):
              'Things to do' if en else 'Qué hacer', 'Tripadvisor — top-rated activities' if en else 'Tripadvisor — actividades mejor valoradas'),
         tile(gc[1], 'photo-1583422409516-2895a77efded',
              'Barcelona city pass' if en else 'Pase de Barcelona', 'Go City — top sights on one pass' if en else 'Go City — museos y visitas en un pase'),
-        tile('https://agoda.tpk.ro/' + ('SgITqKpQ' if en else 'XqmweqHG'), 'photo-1551882547-ff40c63fe5fa',
-             'More hotel deals' if en else 'Más ofertas de hoteles', 'Agoda — hotels and apartments' if en else 'Agoda — hoteles y apartamentos'),
-        tile('https://expedia.tpk.ro/' + ('wzUPtJ6y' if en else 'xmAwGILg'), 'photo-1500835556837-99ac94a94552',
-             'Flight + hotel' if en else 'Vuelo + hotel', 'Expedia — package deals' if en else 'Expedia — paquetes de viaje'),
+        # 17.12.2026: Agoda и Expedia убраны, из отелей на EN/ES только Booking
     ])
     i = b.find('<div class="trip-g">')
     if i >= 0:

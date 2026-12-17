@@ -111,7 +111,7 @@ def _key():
 _TH_LBL = {
  "avto": "🚗 Аренда авто по Испании и Европе",
  "bilety": "✈️ Дешёвые авиабилеты из Испании",
- "oteli": "🏨 Отели по всему миру",
+ "oteli": "🏨 Подберу 3 отеля на ваши даты за минуту — реальные цены, бронь у нас",
  "simbye": "📲 eSIM −15% по промокоду KALMYKOV — интернет в поездке",
  "transfer": "🚕 Трансфер из аэропорта — заранее и по фиксированной цене",
  "ekskursii": "🗺 Экскурсии по Испании на русском от местных гидов",
@@ -222,7 +222,7 @@ _TH_TOPIC = [
     ('цен[аыу]|св[её]т\\b|зарплат|пенси|меркадон|деньг|\\bевро\\b', 'ekonomika'),
     ('закон|новост|забастов', 'novosti'),
 ]
-_TH_RING = ["avto", "ipoteka", "priehal", "petplan", "bilety", "cheklist", "oteli", "rastamozhka", "arendagaid", "ekonomika", "simbye", "yuristy", "espanole", "muzei", "transfer", "vpn", "bbva", "aip", "novosti", "videogaid", "ekskursii", "fit2trip", "mebel", "bagazh", "strahovka", "priehal", "audiogid", "razbor", "ekonomika", "euroace", "talkual", "vio", "oae", "economybookings", "surfshark", "arendagaid", "remont", "airalo", "novosti", "legalizaciya", "tiqets", "kondicionery", "petgood", "espanole", "welcome", "upravlenie", "sputnik", "hidemy", "ekonomika", "videogaid", "aviaapp", "montazh", "qeeq", "esim", "vosk", "autoeurope", "amigo", "getrentacar", "novosti", "fallasgaid", "amazon", "dropply", "maikai", "tui", "wattcycle", "iberdrola", "igry", "iberdrola", "sait"]  # 13.12.2026: Dropply
+_TH_RING = ["avto", "ipoteka", "priehal", "petplan", "bilety", "cheklist", "oteli", "rastamozhka", "arendagaid", "ekonomika", "simbye", "yuristy", "espanole", "muzei", "transfer", "vpn", "bbva", "aip", "novosti", "videogaid", "ekskursii", "fit2trip", "mebel", "bagazh", "strahovka", "priehal", "audiogid", "razbor", "ekonomika", "euroace", "talkual", "oteli", "oae", "economybookings", "surfshark", "arendagaid", "remont", "airalo", "novosti", "legalizaciya", "tiqets", "kondicionery", "petgood", "espanole", "welcome", "upravlenie", "sputnik", "hidemy", "ekonomika", "videogaid", "aviaapp", "montazh", "qeeq", "esim", "vosk", "autoeurope", "amigo", "getrentacar", "novosti", "fallasgaid", "amazon", "dropply", "maikai", "tui", "wattcycle", "iberdrola", "igry", "iberdrola", "sait"]  # 13.12.2026: Dropply
 
 # 08.12.2026 (решение Евгения): текстовые посты в Threads залетают чаще роликов — под ними только денежная реклама
 _TH_MONEY = ["yuristy", "espanole", "arendagaid", "ipoteka", "videogaid", "cheklist", "euroace", "priehal", "strahovka", "yuristy", "espanole", "aip", "legalizaciya", "videogaid", "oae", "mebel", "upravlenie", "rastamozhka", "legalizaciya", "iberdrola"]  # 16.12.2026: Iberdrola 70 € за договор  # 13.12.2026: новые партнёры (Яна, Владимир, Сергей) и растаможка — в денежный круг Threads  # 08.12.2026: + видеогайд 29 € (дважды)

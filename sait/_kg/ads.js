@@ -11,7 +11,7 @@ const A = {
   // поездки
   avto: '🚗 Аренда авто по Испании и Европе',
   bilety: '✈️ Дешёвые авиабилеты из Испании',
-  oteli: '🏨 Отели по всему миру',
+  oteli: '🏨 Подберу 3 отеля на ваши даты за минуту — реальные цены, бронь у нас',   // 17.12.2026: наш сайт и бот, было Trip.com
   simbye: '📲 eSIM −15% по промокоду KALMYKOV — интернет в поездке',
   transfer: '🚕 Трансфер из аэропорта — заранее и по фиксированной цене',
   ekskursii: '🗺 Экскурсии по Испании на русском от местных гидов',
@@ -143,7 +143,7 @@ const A = {
 // Круг: поездки вперемешку с партнёрами, чтобы подряд не шло 5 прокатов машин
 const ROTA_KEYS = [
   'avto', 'ipoteka', 'priehal', 'petplan', 'bilety', 'cheklist', 'oteli', 'rastamozhka', 'arendagaid', 'simbye', 'yuristy', 'espanole', 'muzei',
-  'transfer', 'vpn', 'bbva', 'aip', 'videogaid', 'ekskursii', 'fit2trip', 'mebel', 'bagazh', 'strahovka', 'priehal', 'audiogid', 'razbor', 'euroace', 'talkual', 'vio',
+  'transfer', 'vpn', 'bbva', 'aip', 'videogaid', 'ekskursii', 'fit2trip', 'mebel', 'bagazh', 'strahovka', 'priehal', 'audiogid', 'razbor', 'euroace', 'talkual', 'oteli',
   'economybookings', 'surfshark', 'arendagaid', 'remont', 'airalo', 'legalizaciya', 'tiqets', 'kondicionery', 'petgood', 'espanole', 'welcome', 'upravlenie',
   'sputnik', 'hidemy', 'videogaid', 'aviaapp', 'montazh', 'qeeq', 'esim', 'vosk', 'autoeurope', 'amigo', 'getrentacar',
   'fallasgaid', 'amazon', 'vpechatleniya', 'kemping', 'vino', 'nordpass', 'chay', 'podarok', 'kosmetika',

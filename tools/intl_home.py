@@ -247,7 +247,8 @@ def trip(lang, ru, ib):
                   else '<b>Tours hasta −40 %</b><br>GetYourGuide, Black Friday, hasta el 6 de diciembre</span>'), b, count=1, flags=re.S)
     # Отели: Booking вместо Trip.com, Trip.com — строкой «сравнить»
     bk = ib.booking(lang)
-    b = re.sub(r'(<a class="kgh-alt" href=")[^"]+', lambda mm: mm.group(1) + bk[1], b, count=1)   # 16.12.2026 запасная кнопка EN/ES — Booking
+    # 17.12.2026: менять только запасную (rel="sponsored"), а не первую kgh-alt — первой стоит кнопка бота, её ссылку раньше по ошибке заменяло на Booking
+    b = re.sub(r'(<a class="kgh-alt" href=")[^"]+(" target="_blank" rel="sponsored)', lambda mm: mm.group(1) + bk[1] + mm.group(2), b, count=1)   # 16.12.2026 запасная кнопка EN/ES — Booking
     m = re.search(r'<section class="hp" data-p="ho">.*?</section>', b, re.S)
     if m:
         sec = m.group(0)
@@ -268,10 +269,7 @@ def trip(lang, ru, ib):
              'Things to do' if en else 'Qué hacer', 'Tripadvisor — top-rated activities' if en else 'Tripadvisor — actividades mejor valoradas'),
         fire(gc[1], 'photo-1583422409516-2895a77efded', 'Barcelona city pass' if en else 'Pase de Barcelona',
              'Go City — top sights on one pass' if en else 'Go City — museos y visitas en un pase'),
-        fire('https://agoda.tpk.ro/' + ('SgITqKpQ' if en else 'XqmweqHG'), 'photo-1551882547-ff40c63fe5fa',
-             'More hotel deals' if en else 'Más ofertas de hoteles', 'Agoda — hotels and apartments' if en else 'Agoda — hoteles y apartamentos'),
-        fire('https://expedia.tpk.ro/' + ('wzUPtJ6y' if en else 'xmAwGILg'), 'photo-1500835556837-99ac94a94552',
-             'Flight + hotel' if en else 'Vuelo + hotel', 'Expedia — package deals' if en else 'Expedia — paquetes de viaje'),
+        # 17.12.2026: Agoda и Expedia убраны, из отелей на EN/ES только Booking
     ])
     # Booking и поезда — сразу после машины, остальное — в конец подборки
     if '<div class="v4go">' in b:

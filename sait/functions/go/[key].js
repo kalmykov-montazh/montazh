@@ -17,7 +17,7 @@ const WA = t => 'https://wa.me/34624916605?text=' + encodeURIComponent(t);
 const SERVICES = {
   avto: 'https://www.discovercars.com/?a_aid=kalmykovgroup',
   bilety: 'https://kalmykovgroup.com/go/tp/aviasales/Y9TqwkLa?erid=2VtzqvviSsy',
-  oteli: 'https://kalmykovgroup.com/go/tp/trip/uSJdIAwK?erid=2Vtzqwjgr3R',
+  oteli: 'https://hotels.kalmykovgroup.com/?language=ru&currency=EUR',   // 17.12.2026: наш сайт бронирования; было Trip.com. Обработка с меткой — выше в onRequestGet
   esim: 'https://kalmykovgroup.com/go/tp/yesim/PINKVK34?erid=2VtzqvYUdeo',
   kompensaciya: 'https://kalmykovgroup.com/go/tp/compensair/lAi8i3Do?erid=2VtzqvygRSf',
   // 02.12.2026 (Евгений): автобусы НЕ ставим нигде (Unitiki открывает Москву), пока не договоримся с нормальным европейским перевозчиком (KLR Bus, FlixBus) — тогда вернуть. Старые посты со ссылкой /go/avtobus пока ведут на авиабилеты; был Unitiki: https://kalmykovgroup.com/go/tp/unitiki/AsxlAvk3?erid=2VtzqvWzeNT
@@ -126,7 +126,7 @@ const SERVICES = {
   tiqets: 'https://kalmykovgroup.com/go/tp/tiqets/jCDU7hSV?erid=2VtzqvcvbVq',
   audiogid: 'https://kalmykovgroup.com/go/tp/wegotrip/c3P0dkTd?erid=2VtzqvrGV2w',
   sputnik: 'https://kalmykovgroup.com/go/tp/sputnik8/Ynxcbe82?erid=2Vtzqw76MrP',
-  vio: 'https://kalmykovgroup.com/go/tp/vio/3Z4xFINZ?erid=2VtzqwWLxWK',
+  vio: 'https://hotels.kalmykovgroup.com/?language=ru&currency=EUR',   // 17.12.2026: Vio убран, старые посты ведут на наш сайт бронирования
   airalo: 'https://kalmykovgroup.com/go/tp/airalo/VEBEeOcy?erid=2VtzqveQanB',
   economybookings: 'https://kalmykovgroup.com/go/tp/economybookings/P0O35S8l',
   qeeq: 'https://kalmykovgroup.com/go/tp/qeeq/0lb2IDVw?erid=2VtzqvpnVkb',
@@ -183,6 +183,16 @@ export async function onRequestGet({ params, env, request, waitUntil }) {
     const src = (new URL(request.url).searchParams.get('src') || 'go').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20) || 'go';
     waitUntil(bump(env, request, ['go:' + params.key, 'go:' + params.key + ':' + src]));
     return Response.redirect(`https://t.me/kalmykov_spain_bot?start=buy-${BUY[params.key]}_${src}`, 302);
+  }
+  // 17.12.2026 (Евгений): отели везде ведут к нам — наш сайт бронирования hotels.kalmykovgroup.com (наценка 5 %) или подборка в боте.
+  // Trip.com и Vio в каналах, постах и боте больше не ставим; старые посты с /go/oteli и /go/vio сами ведут сюда.
+  // Каналы и соцсети → подборка 3 отелей в боте (метка hotel_<сеть>), бот, сайт и без метки → сразу поиск на нашем сайте.
+  if (params.key === 'oteli' || params.key === 'vio') {
+    const src = (new URL(request.url).searchParams.get('src') || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20);
+    waitUntil(bump(env, request, src ? ['go:oteli', 'go:oteli:' + src] : ['go:oteli']));
+    const net = { nov: 'tg', ek: 'tg', tgnews: 'tg', tgeko: 'tg', tg: 'tg', fb: 'fb', fbg: 'fb', yt: 'yt', ig: 'ig', tt: 'tt', th: 'th' }[src];
+    if (net) return Response.redirect('https://t.me/kalmykov_spain_bot?start=hotel_' + net, 302);
+    return Response.redirect('https://hotels.kalmykovgroup.com/?language=ru&currency=EUR', 302);
   }
   if (SERVICES[params.key]) {
     { const src = (new URL(request.url).searchParams.get('src') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 20);

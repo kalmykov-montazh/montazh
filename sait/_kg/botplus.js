@@ -35,7 +35,7 @@ const P = {
   upravlenie:  { text: '🏠 Сдаёте квартиру? Возьмём в управление', url: SITE + '/upravlenie/?src=bot' },
   espanole:    { text: '🇪🇸 Испанский в Валенсии — школа Españolé', url: SITE + '/shkoly/espanole/?src=bot' },
   aip:         { text: '🎓 Учебная виза: годовой курс испанского', url: SITE + '/shkoly/aip/?src=bot' },
-  oteli:       { text: '🏨 Отели дешевле — сравнить цены', url: SITE + '/go/oteli?src=bot' },
+  oteli:       { text: '🏨 Отели по реальным ценам — бронь у нас', url: SITE + '/go/oteli?src=bot' },   // 17.12.2026: ведёт на hotels.kalmykovgroup.com
   transfer:    { text: '🚕 Трансфер из аэропорта по фиксированной цене', url: SITE + '/go/transfer?src=bot' },
   realty:  { text: '🏘 Квартиры: аренда и продажа', url: 'https://t.me/kalmykov_realty' },
 };

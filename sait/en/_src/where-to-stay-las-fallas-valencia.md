@@ -47,7 +47,7 @@ As early as you can, and here is why.
 2. Skyscanner notes that the best-located hotels fill up before Christmas.
 3. A week before the 2026 festival the city's hotels were 67% booked, and final occupancy in 2025 reached **75%** (Europa Press, March 2026). The fullest night is 18 to 19 March, forecast at almost 77% in 2026.
 
-The safe way to do it: book a room with free cancellation now, and if you find something better in January, cancel. You can compare hotels and apartments with flexible rates on [Booking.com](https://kalmykovgroup.com/go/tp/booking/NT81xF6A) and [Trip.com](https://kalmykovgroup.com/go/tp/trip/Tx49R9gG), which show the total for all nights and the cancellation terms upfront.
+The safe way to do it: book a room with free cancellation now, and if you find something better in January, cancel. You can compare hotels and apartments with flexible rates on [Booking.com](https://kalmykovgroup.com/go/tp/booking/NT81xF6A), which shows the total for all nights and the cancellation terms upfront.
 
 ## Old Town (Ciutat Vella): everything on your doorstep, but loud and pricey
 
