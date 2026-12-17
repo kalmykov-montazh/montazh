@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-17T19:22Z",
+ "obnovleno": "2026-12-17T19:42Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 19 свежих",
-  "RTVE: 4 подходящих из 100 свежих",
-  "El País: 2 подходящих из 7 свежих",
-  "El Mundo: 0 подходящих из 12 свежих",
-  "20minutos: 1 подходящих из 14 свежих",
-  "Europa Press: 2 подходящих из 3 свежих",
-  "Expansión: 1 подходящих из 2 свежих"
+  "EFE: 1 подходящих из 14 свежих",
+  "RTVE: 5 подходящих из 100 свежих",
+  "El País: 3 подходящих из 7 свежих",
+  "El Mundo: 0 подходящих из 11 свежих",
+  "20minutos: 2 подходящих из 17 свежих",
+  "Europa Press: 1 подходящих из 3 свежих",
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
@@ -85,19 +85,21 @@
    ]
   },
   {
-   "tema": "Frente Amplio plantea al PSOE un pacto para tener un puesto en la Mesa del Congreso - EFE - Agencia de noticias",
-   "izdaniy": 3,
+   "tema": "Frente Amplio ofrece una alianza al PSOE y al resto de la izquierda para tener un puesto en la Mesa del Congreso - RTVE.es",
+   "izdaniy": 4,
    "izdaniya": [
     "EFE",
     "El Mundo",
-    "Europa Press"
+    "Europa Press",
+    "RTVE"
    ],
    "pervoe": "2026-12-17T17:07Z",
-   "poslednee": "2026-12-17T17:30Z",
+   "poslednee": "2026-12-17T19:17Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-frente-amplio-plantea-psoe-alianza-izquierdas-votacion-nueva-mesa-congreso-20261217180730.html",
     "https://www.elmundo.es/espana/2026/12/17/6b2418d1fdddffa3168b45a4.html",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE0teTZwRDRUTS1RUnV6elFMcnBfZGxkdURndDhSNF8zd1l1MzFNcG41U2xhYkRtMzdvazdUSWw0WVNtRzZ0ZUJVYk9FZlRGRHJoWUo1MnBmZFVGQ29YSUo4YURIbkRvenRUZTVTbWRCMXJYZERKWUpHREtSbWEzQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE0teTZwRDRUTS1RUnV6elFMcnBfZGxkdURndDhSNF8zd1l1MzFNcG41U2xhYkRtMzdvazdUSWw0WVNtRzZ0ZUJVYk9FZlRGRHJoWUo1MnBmZFVGQ29YSUo4YURIbkRvenRUZTVTbWRCMXJYZERKWUpHREtSbWEzQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUgwTlJKTFVfenJEZnpSRzl4SGhxV19zQXJCR1N0SVVyQkNYMFhldlpSOERLMjBkVzl4MG5uN2JPdEw4Ti1vVnN4RzY2aXRITThaRERNWE1uRlA0TjM3eVV2UC1XWjZhaU9STG5sdk9kcXVtZ1Y5NG90aVRVREpPUGZLMlR3S1hTamZhcDRJV2ZrSkhfYXQyRQ?oc=5"
    ],
    "zametki": [
     {
@@ -117,6 +119,40 @@
      "zagolovok": "Frente Amplio plantea al PSOE un pacto para tener un puesto en la Mesa del Congreso - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0teTZwRDRUTS1RUnV6elFMcnBfZGxkdURndDhSNF8zd1l1MzFNcG41U2xhYkRtMzdvazdUSWw0WVNtRzZ0ZUJVYk9FZlRGRHJoWUo1MnBmZFVGQ29YSUo4YURIbkRvenRUZTVTbWRCMXJYZERKWUpHREtSbWEzQQ?oc=5",
      "vremya": "2026-12-17T17:30Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Frente Amplio ofrece una alianza al PSOE y al resto de la izquierda para tener un puesto en la Mesa del Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUgwTlJKTFVfenJEZnpSRzl4SGhxV19zQXJCR1N0SVVyQkNYMFhldlpSOERLMjBkVzl4MG5uN2JPdEw4Ti1vVnN4RzY2aXRITThaRERNWE1uRlA0TjM3eVV2UC1XWjZhaU9STG5sdk9kcXVtZ1Y5NG90aVRVREpPUGZLMlR3S1hTamZhcDRJV2ZrSkhfYXQyRQ?oc=5",
+     "vremya": "2026-12-17T19:17Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Congreso de EEUU anula el veto de Trump contra nuevas desclasificaciones del caso Epstein",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El País",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-17T18:53Z",
+   "poslednee": "2026-12-17T18:56Z",
+   "ssylki": [
+    "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
+    "https://www.europapress.es/internacional/noticia-congreso-eeuu-anula-veto-trump-contra-nuevas-desclasificaciones-caso-epstein-20261217195625.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
+     "ssylka": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
+     "vremya": "2026-12-17T18:53Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Congreso de EEUU anula el veto de Trump contra nuevas desclasificaciones del caso Epstein",
+     "ssylka": "https://www.europapress.es/internacional/noticia-congreso-eeuu-anula-veto-trump-contra-nuevas-desclasificaciones-caso-epstein-20261217195625.html",
+     "vremya": "2026-12-17T18:56Z"
     }
    ]
   },
@@ -198,22 +234,62 @@
    ]
   },
   {
-   "tema": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
+   "tema": "Von der Leyen anuncia una ayuda inmediata de 60 millones a Serbia tras las explosiones - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-17T19:30Z",
+   "poslednee": "2026-12-17T19:30Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWS11cmxPVk1kaXF6UjNhVGR0OFJ5ZXN0Qkh4eHNBN1pZQkQ4dHhGTGRvUnlCSWMwWjhTN3F6eXZKOENnY1A5YnY3a1V4cVBfMm9lWUdmZ1hXajNqQ2FnU2cwN3NPM0puenFMLTdSMTZlRndZdTNOcDJWalFSQVdFVHhjZWg?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Von der Leyen anuncia una ayuda inmediata de 60 millones a Serbia tras las explosiones - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWS11cmxPVk1kaXF6UjNhVGR0OFJ5ZXN0Qkh4eHNBN1pZQkQ4dHhGTGRvUnlCSWMwWjhTN3F6eXZKOENnY1A5YnY3a1V4cVBfMm9lWUdmZ1hXajNqQ2FnU2cwN3NPM0puenFMLTdSMTZlRndZdTNOcDJWalFSQVdFVHhjZWg?oc=5",
+     "vremya": "2026-12-17T19:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "Comprobar Bonoloto: resultados de hoy, jueves 17 de diciembre de 2026",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-17T19:00Z",
+   "poslednee": "2026-12-17T19:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-jueves-17-diciembre-2026_7075026_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Comprobar Bonoloto: resultados de hoy, jueves 17 de diciembre de 2026",
+     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-jueves-17-diciembre-2026_7075026_0.html",
+     "vremya": "2026-12-17T19:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "Una alcaldesa del PP informó de la devastación de su pueblo por la dana al jefe de gabinete de Mazón a las cinco de la tarde",
    "izdaniy": 1,
    "izdaniya": [
     "El País"
    ],
-   "pervoe": "2026-12-17T18:53Z",
-   "poslednee": "2026-12-17T18:53Z",
+   "pervoe": "2026-12-17T18:46Z",
+   "poslednee": "2026-12-17T18:46Z",
    "ssylki": [
-    "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html"
+    "https://elpais.com/espana/comunidad-valenciana/2026-12-17/una-alcaldesa-del-pp-informo-de-la-devastacion-de-su-pueblo-por-la-dana-al-jefe-de-gabinete-de-mazon-a-las-cinco-de-la-tarde.html"
    ],
    "zametki": [
     {
      "izd": "El País",
-     "zagolovok": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
-     "ssylka": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
-     "vremya": "2026-12-17T18:53Z"
+     "zagolovok": "Una alcaldesa del PP informó de la devastación de su pueblo por la dana al jefe de gabinete de Mazón a las cinco de la tarde",
+     "ssylka": "https://elpais.com/espana/comunidad-valenciana/2026-12-17/una-alcaldesa-del-pp-informo-de-la-devastacion-de-su-pueblo-por-la-dana-al-jefe-de-gabinete-de-mazon-a-las-cinco-de-la-tarde.html",
+     "vremya": "2026-12-17T18:46Z"
     }
    ]
   },
@@ -223,19 +299,12 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-17T13:34Z",
+   "pervoe": "2026-12-17T18:41Z",
    "poslednee": "2026-12-17T18:41Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTDJIMmJDNVJGN05ncGJNU2ltLUxpeUJ4WFBTWEJqbjRsYWxDdG5OY3I1U0Z4UHhkWkJ1T1lvbkhiNVFiM21jMDU0QlVKYXlEWXBBc0Z2X05ySURjTGh2dmJWWThFdzRmWjVMZTc3NDRmbXhuMzVyMEFkT3U1MW9aaVlIUS1GS0dMSURwNzhlc0tMbEo4Q3N2aGRjaUZHRDhDNzRQQ1RlMUpPbTRrVmhFTDVzTE5ocXlQTk1Bb09hbzlFSWM2N1BOcA?oc=5",
     "https://news.google.com/rss/articles/CBMinAJBVV95cUxNX2FEajZxMWRya0lwTUlCNEZzWlFvc2huMTkyYVo0aVFiV0hGc3poMndaQ3RoUFFqVW0zSEZKR0lsVjVTcGxQSXZ4TkJDMlFnVnNJNmpCdXBlWDE3dEVQeWZBbmszUkptMEE1a2JUV19YSzQ4YmRtYm9DeXVVNXlzLVlYLXp6UnN6Ul9tZndoTFlYMms3c0dlRWROcUMxYU1ETWdESHBueGpZMi1wNlA0dGR0UHBxLVlNYU5oQ0FUOXlvOFpBU3dZNVJKUGgxUE4yemRXRWdSWTg4Qkp3RGt5emxBbEFQWTJOWUtNd2tCZ0VMczRzenVCVjhfM0dBekV4M3hLRDJib3BiUDhjbzRZVm5TSVRzalo1WjlHeQ?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "80 años de UNICEF: de la posguerra que salvó a Audrey Hepburn al retroceso por los recortes en la ayuda - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTDJIMmJDNVJGN05ncGJNU2ltLUxpeUJ4WFBTWEJqbjRsYWxDdG5OY3I1U0Z4UHhkWkJ1T1lvbkhiNVFiM21jMDU0QlVKYXlEWXBBc0Z2X05ySURjTGh2dmJWWThFdzRmWjVMZTc3NDRmbXhuMzVyMEFkT3U1MW9aaVlIUS1GS0dMSURwNzhlc0tMbEo4Q3N2aGRjaUZHRDhDNzRQQ1RlMUpPbTRrVmhFTDVzTE5ocXlQTk1Bb09hbzlFSWM2N1BOcA?oc=5",
-     "vremya": "2026-12-17T13:34Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Cinco Continentes - 203 millones de niños necesitan ayuda humanitaria para hacer frente a las guerras o el impacto del cambio climático, según Unicef - RTVE.es",
@@ -495,166 +564,6 @@
      "zagolovok": "La construcción de vivienda protegida se duplica en lo que va de año, con Cataluña a la cabeza",
      "ssylka": "https://elpais.com/economia/vivienda/2026-12-17/la-construccion-de-vivienda-protegida-se-duplica-en-lo-que-va-de-ano-con-cataluna-a-la-cabeza.html",
      "vremya": "2026-12-17T14:44Z"
-    }
-   ]
-  },
-  {
-   "tema": "El  BCE  sube el precio del dinero al 2,75%, el máximo de los últimos dos años, para frenar el avance de la inflación",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-17T13:40Z",
-   "poslednee": "2026-12-17T13:40Z",
-   "ssylki": [
-    "https://www.elmundo.es/economia/2026/12/17/6b23ddbf21efa0de548b457d.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El  BCE  sube el precio del dinero al 2,75%, el máximo de los últimos dos años, para frenar el avance de la inflación",
-     "ssylka": "https://www.elmundo.es/economia/2026/12/17/6b23ddbf21efa0de548b457d.html",
-     "vremya": "2026-12-17T13:40Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los problemas económicos de Francia se agudizan antes de unas elecciones presidenciales inciertas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-17T13:38Z",
-   "poslednee": "2026-12-17T13:38Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/financial-times/2026/12/17/problemas-economicos-francia-agudizan-elecciones-presidenciales-inciertas.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "Los problemas económicos de Francia se agudizan antes de unas elecciones presidenciales inciertas",
-     "ssylka": "https://www.expansion.com/economia/financial-times/2026/12/17/problemas-economicos-francia-agudizan-elecciones-presidenciales-inciertas.html",
-     "vremya": "2026-12-17T13:38Z"
-    }
-   ]
-  },
-  {
-   "tema": "Las escasez de citas previas para el NIE propicia reventas por hasta 400 euros - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-17T13:36Z",
-   "poslednee": "2026-12-17T13:36Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS1pfTHNXTHpURjAwUFUyVWhkMEk5NWpudWNoWlVsX0Nvc3FtNHNmUS1ISF91bWlEZS1hcTZ5RHYtelRvWVEwLURWYkwyRTRhTTU5S2ExQmNYYTVidm1SeWNnS2JzeTdFNVc3R01tRGVEazRIZ1hlcFoxZFJyRUxJanJZamx5RjVpUUxFYkx3clllVjNOZVY3T2JVTjNlbVphZ085eV8zMWZ6WVlVbnZRamxQOA?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Las escasez de citas previas para el NIE propicia reventas por hasta 400 euros - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS1pfTHNXTHpURjAwUFUyVWhkMEk5NWpudWNoWlVsX0Nvc3FtNHNmUS1ISF91bWlEZS1hcTZ5RHYtelRvWVEwLURWYkwyRTRhTTU5S2ExQmNYYTVidm1SeWNnS2JzeTdFNVc3R01tRGVEazRIZ1hlcFoxZFJyRUxJanJZamx5RjVpUUxFYkx3clllVjNOZVY3T2JVTjNlbVphZ085eV8zMWZ6WVlVbnZRamxQOA?oc=5",
-     "vremya": "2026-12-17T13:36Z"
-    }
-   ]
-  },
-  {
-   "tema": "Kast destituye a su ministro de Trabajo en medio de la crisis de desempleo - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-17T13:33Z",
-   "poslednee": "2026-12-17T13:33Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYTVuRHBlSFVfVXIwMlFQcFV3QXZHTUN1YzRYR1BmS0QyT0d3OHpXb2hPZ1VlTE84SlpaUm5fVEItRmo5UnZPRTJuRm1DRlNFeW5oWk55SDBydDZremRtRVdvbDcwbTFKT1RrcXI5Q3ZTVHNsNncyZ3hBR0IxdHc0bjQwejMzeXh4aU1qcXNZdE0zOF9zMkE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Kast destituye a su ministro de Trabajo en medio de la crisis de desempleo - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYTVuRHBlSFVfVXIwMlFQcFV3QXZHTUN1YzRYR1BmS0QyT0d3OHpXb2hPZ1VlTE84SlpaUm5fVEItRmo5UnZPRTJuRm1DRlNFeW5oWk55SDBydDZremRtRVdvbDcwbTFKT1RrcXI5Q3ZTVHNsNncyZ3hBR0IxdHc0bjQwejMzeXh4aU1qcXNZdE0zOF9zMkE?oc=5",
-     "vremya": "2026-12-17T13:33Z"
-    }
-   ]
-  },
-  {
-   "tema": "Seis comunidades en aviso por lluvia, nieve, viento o fuerte oleaje, con olas de hasta 5 metros - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-17T13:33Z",
-   "poslednee": "2026-12-17T13:33Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUEc0UlVac19uZ0o0dGxDSnV5WC1CZXUxVGxuWk1jcnJKQ0ZLOGRhbExFU3J0cjl5dXl0UjczX0ZPbTdDQWpsZUtSUTM5VUg4M2I1MlVnV0tVcUNFcmhfdzBMSWltUjlEdTlDV09Gc3NQZW9US3RfWDZvVmtoRFhCcUVzbDRFUVVsU1FFNUNmYXJLZw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Seis comunidades en aviso por lluvia, nieve, viento o fuerte oleaje, con olas de hasta 5 metros - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUEc0UlVac19uZ0o0dGxDSnV5WC1CZXUxVGxuWk1jcnJKQ0ZLOGRhbExFU3J0cjl5dXl0UjczX0ZPbTdDQWpsZUtSUTM5VUg4M2I1MlVnV0tVcUNFcmhfdzBMSWltUjlEdTlDV09Gc3NQZW9US3RfWDZvVmtoRFhCcUVzbDRFUVVsU1FFNUNmYXJLZw?oc=5",
-     "vremya": "2026-12-17T13:33Z"
-    }
-   ]
-  },
-  {
-   "tema": "Estas son las calles más caras para comprar una vivienda en Madrid con precios de hasta 17.112 euros el metro cuadrado",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-17T13:32Z",
-   "poslednee": "2026-12-17T13:32Z",
-   "ssylki": [
-    "https://cincodias.elpais.com/fortunas/2026-12-17/estas-son-las-calles-mas-caras-para-comprar-una-vivienda-en-madrid-con-precios-de-hasta-17112-euros-el-metro-cuadrado.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Estas son las calles más caras para comprar una vivienda en Madrid con precios de hasta 17.112 euros el metro cuadrado",
-     "ssylka": "https://cincodias.elpais.com/fortunas/2026-12-17/estas-son-las-calles-mas-caras-para-comprar-una-vivienda-en-madrid-con-precios-de-hasta-17112-euros-el-metro-cuadrado.html",
-     "vremya": "2026-12-17T13:32Z"
-    }
-   ]
-  },
-  {
-   "tema": "El BCE sube los tipos de interés en 25 puntos básicos, hasta el 2,75 %, por la inflación - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-17T13:30Z",
-   "poslednee": "2026-12-17T13:30Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNclBVdGc3OTZJRE5qdEFfUFMtX1BBYnJILVlGUUY4T1pUbERMVENyRTVxNmhobXNpUi0xYlpIU3FFd3N3SFM0bl9MbkJoSkhLTmdUYzJuOUcyZndJN2MzZkFscGdOc1Z3NFhUeGdSNGw3LU1qMGctUkc1NE1xem15NVdoa2d4MmFaSXBMbHI3NVlrQVllNXoyMlhVWmRfOTF2QkRj?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El BCE sube los tipos de interés en 25 puntos básicos, hasta el 2,75 %, por la inflación - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNclBVdGc3OTZJRE5qdEFfUFMtX1BBYnJILVlGUUY4T1pUbERMVENyRTVxNmhobXNpUi0xYlpIU3FFd3N3SFM0bl9MbkJoSkhLTmdUYzJuOUcyZndJN2MzZkFscGdOc1Z3NFhUeGdSNGw3LU1qMGctUkc1NE1xem15NVdoa2d4MmFaSXBMbHI3NVlrQVllNXoyMlhVWmRfOTF2QkRj?oc=5",
-     "vremya": "2026-12-17T13:30Z"
-    }
-   ]
-  },
-  {
-   "tema": "Una jueza frena el proceso para extinguir la Fundación Franco tras la suspensión cautelar de la resolución del Gobierno",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-17T13:28Z",
-   "poslednee": "2026-12-17T13:28Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-jueza-frena-proceso-extinguir-fundacion-franco-suspension-cautelar-resolucion-gobierno-20261217142839.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Una jueza frena el proceso para extinguir la Fundación Franco tras la suspensión cautelar de la resolución del Gobierno",
-     "ssylka": "https://www.europapress.es/nacional/noticia-jueza-frena-proceso-extinguir-fundacion-franco-suspension-cautelar-resolucion-gobierno-20261217142839.html",
-     "vremya": "2026-12-17T13:28Z"
     }
    ]
   }
