@@ -14,6 +14,9 @@ export const SEGS = {
   move: { btn: '✈️ Только переезжаю', guides: ['oshibki', 'vnzh', 'klimat'] },
   live: { btn: '🇪🇸 Уже живу в Испании', guides: ['oshibki', 'shtrafy', 'vnzh'] },
   trip: { btn: '🧳 Путешествую по Испании', guides: ['shtrafy'] },
+  // 17.12.2026 (совещание): ещё два направления, которые приносят деньги — школы и машина
+  learn: { btn: '🎓 Хочу учить испанский', guides: [] },
+  car: { btn: '🚙 Везу или покупаю машину', guides: ['shtrafy'] },
 };
 
 // Кнопки партнёров (ссылки через /go/ — со счётчиком переходов)
@@ -38,6 +41,10 @@ const P = {
   oteli:       { text: '🏨 Отели по реальным ценам — бронь у нас', url: SITE + '/go/oteli?src=bot' },   // 17.12.2026: ведёт на hotels.kalmykovgroup.com
   transfer:    { text: '🚕 Трансфер из аэропорта по фиксированной цене', url: SITE + '/go/transfer?src=bot' },
   realty:  { text: '🏘 Квартиры: аренда и продажа', url: 'https://t.me/kalmykov_realty' },
+  // 17.12.2026: калькуляторы на сайте и свет
+  calcrast: { text: '🧮 Посчитать растаможку машины', url: SITE + '/kalkulyator/rastamozhka/?src=bot' },
+  iberdrola: { text: '💡 Свет дешевле: сравнить свой счёт', url: SITE + '/kalkulyator/svet/?src=bot' },
+  shkoly:  { text: '🎓 Все языковые школы Валенсии', url: SITE + '/shkoly/?src=bot' },
 };
 
 // Какие партнёры под какой шпаргалкой
@@ -53,8 +60,9 @@ export const BY_PAID = {
   pokupka: ['ipoteka', 'yuristy'], hozyain: ['upravlenie', 'yuristy'], ispanskiy: ['espanole', 'aip'], valencia: ['oteli', 'transfer'], fallas: ['oteli', 'transfer'],
 };
 // украинские подписи для кнопок под украинскими шпаргалками
-const UA_TXT = { yuristy: '⚖️ Юрист: безкоштовна консультація', priehal: '📗 Гайд «Приїхав в Іспанію»: захист, TIE, банк покроково', razbor: '📝 Розбір договору до підпису — 50 €', videogaid: '🎬 Відеогайд «Договір без пасток» — 29 €' };
-const BY_SEG = { rent: ['razbor', 'realty'], buy: ['ipoteka', 'yuristy'], move: ['yuristy', 'priehal', 'rastamozhka'], live: ['bbva', 'yuristy', 'rastamozhka'], trip: ['avto', 'esim'] };
+const UA_TXT = { yuristy: '⚖️ Юрист: безкоштовна консультація', priehal: '📗 Гайд «Приїхав в Іспанію»: захист, TIE, банк покроково', razbor: '📝 Розбір договору до підпису — від 80 €', videogaid: '🎬 Відеогайд «Договір без пасток» — 29 €' };
+const BY_SEG = { rent: ['razbor', 'realty'], buy: ['ipoteka', 'yuristy'], move: ['yuristy', 'priehal', 'rastamozhka'], live: ['yuristy', 'iberdrola', 'bbva'], trip: ['oteli', 'avto', 'esim'],
+  learn: ['espanole', 'aip', 'shkoly'], car: ['calcrast', 'rastamozhka'] };   // 17.12.2026
 
 export function partnerRows(keys) { return (keys || []).filter(k => P[k]).map(k => [P[k]]); }
 export function guideRows(key, ua) { return partnerRows(BY_GUIDE[key]).map(r => ua && UA_TXT[(BY_GUIDE[key] || []).find(k => P[k] === r[0])] ? [Object.assign({}, r[0], { text: UA_TXT[(BY_GUIDE[key] || []).find(k => P[k] === r[0])] })] : r); }
@@ -80,6 +88,8 @@ const SEG_TEXT = {
   move: 'Понял, вы переезжаете. Ниже шпаргалки по документам и выбору региона, а по ВНЖ юрист бесплатно разберёт вашу ситуацию',
   live: 'Понял, вы уже здесь. Ниже то, что пригодится в быту: штрафы, документы и банк с бонусом за открытие счёта',
   trip: 'Понял, вы путешествуете. Ниже шпаргалка по штрафам для водителей и сервисы для поездки',
+  learn: 'Понял, вы хотите учить испанский. Ниже школы Валенсии, с которыми я работаю. У каждой своя форма, заявка уходит сразу в школу',
+  car: 'Понял, у вас вопрос с машиной. Ниже калькулятор растаможки, а партнёр сделает таможню и испанские номера под ключ',
 };
 export function segAnswer(seg, GUIDES) {
   const s = SEGS[seg]; if (!s) return null;
@@ -123,11 +133,13 @@ export function chainStep1(u, GUIDES, NEXT) {
   };
 }
 const OFFER = {
-  rent: 'Вы уже нашли квартиру? Если договор на руках, пришлите его мне до подписи: разберу по пунктам, что в нём не по закону и что попросить поменять. Это 50 €',
+  rent: 'Вы уже нашли квартиру? Если договор на руках, пришлите его мне до подписи: разберу по пунктам, что в нём не по закону и что попросить поменять. Это 80 €',
   buy: 'Покупка — самый дорогой шаг. Два бесплатных шага до задатка: оценка по ипотеке у брокера, с которым работаю, и консультация юриста по сделке',
   move: 'С документами на переезд лучше сразу к юристу. Первая консультация бесплатная: разберут вашу ситуацию и скажут, что делать и сколько стоит',
   live: 'Пара вещей, которые экономят деньги: счёт в BBVA с бонусом до 450 € по моему коду и бесплатная консультация юриста по налогам и аутономо',
   trip: 'Если едете на машине, сервис ниже сравнивает все прокатные компании сразу и показывает, где берут дебетовую карту. А eSIM избавит от роуминга',
+  learn: 'Если ещё выбираете школу испанского, ниже школы Валенсии. Оставьте заявку прямо в школу, вам ответят по цене и расписанию',
+  car: 'Если машина ещё в Украине или уже здесь на чужих номерах, посчитайте растаможку в калькуляторе, а точную цену скажет партнёр',
 };
 export function chainStep3(u) {
   const seg = SEGS[u.seg] ? u.seg : ((u.guides || []).some(g => ['chek', 'lovushki', 'otkazy'].includes(g)) ? 'rent' : 'move');
