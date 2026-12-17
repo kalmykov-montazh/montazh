@@ -1,16 +1,51 @@
 {
- "obnovleno": "2026-12-17T09:37Z",
+ "obnovleno": "2026-12-17T09:55Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 21 свежих",
-  "RTVE: 0 подходящих из 70 свежих",
-  "El País: 0 подходящих из 14 свежих",
+  "EFE: 3 подходящих из 21 свежих",
+  "RTVE: 0 подходящих из 78 свежих",
+  "El País: 0 подходящих из 16 свежих",
   "El Mundo: 2 подходящих из 11 свежих",
-  "20minutos: 3 подходящих из 25 свежих",
-  "Europa Press: 0 подходящих из 9 свежих",
+  "20minutos: 2 подходящих из 23 свежих",
+  "Europa Press: 0 подходящих из 10 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Vivienda, palabra del año 2026 para la FundéuRAE - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "EFE"
+   ],
+   "pervoe": "2026-12-17T08:55Z",
+   "poslednee": "2026-12-17T09:45Z",
+   "ssylki": [
+    "https://www.20minutos.es/deportes/exciclista-oscar-freire-detenido-por-agredir-su-exmujer-tras-una-discusion-vivienda-ella_7074621_0.html",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMEZZVmJOMTRHM2IzbHJDWHRQcWZ2SnBEdFhpWWJVa0NlZ2h4Rjl0YUJ5R3JEN1dYdXBJbG9jSlZiWHJVVlJiLVNrdEhMajFEU1VzU0VzS005Z0MyYWZaZWhqaENac3BWSEVwX0xmbWxHc1ZiQVNnZUt5WEJwV0JaRlA3dnJwTWJ1S3hCN1d0ZGU2Z291MXlvemw2eDNKOXF1SWc?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzZOZmRWbENFWDZGcHlBU3ZTV1pndENUWU1rR25BanFIU1VpWS1tR0RUTE1LRlU2MjcyTFB0bmtPY1pORnA1ajRvTDE2R29neWVqR3BicWVpUHNRUlA1V1lOdmV4QjBxNUNDTFRVUmVXRTNtXzVTRENVTk81bUxwLURn?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El exciclista Óscar Freire, detenido por agredir a su exmujer tras una discusión en la vivienda de ella",
+     "ssylka": "https://www.20minutos.es/deportes/exciclista-oscar-freire-detenido-por-agredir-su-exmujer-tras-una-discusion-vivienda-ella_7074621_0.html",
+     "vremya": "2026-12-17T08:55Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Detenido el exciclista Óscar Freire por agredir a un hombre en la vivienda de su expareja - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMEZZVmJOMTRHM2IzbHJDWHRQcWZ2SnBEdFhpWWJVa0NlZ2h4Rjl0YUJ5R3JEN1dYdXBJbG9jSlZiWHJVVlJiLVNrdEhMajFEU1VzU0VzS005Z0MyYWZaZWhqaENac3BWSEVwX0xmbWxHc1ZiQVNnZUt5WEJwV0JaRlA3dnJwTWJ1S3hCN1d0ZGU2Z291MXlvemw2eDNKOXF1SWc?oc=5",
+     "vremya": "2026-12-17T09:39Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Vivienda, palabra del año 2026 para la FundéuRAE - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzZOZmRWbENFWDZGcHlBU3ZTV1pndENUWU1rR25BanFIU1VpWS1tR0RUTE1LRlU2MjcyTFB0bmtPY1pORnA1ajRvTDE2R29neWVqR3BicWVpUHNRUlA1V1lOdmV4QjBxNUNDTFRVUmVXRTNtXzVTRENVTk81bUxwLURn?oc=5",
+     "vremya": "2026-12-17T09:45Z"
+    }
+   ]
+  },
   {
    "tema": "Seis comunidades en aviso por lluvia, nieve, viento o fuerte oleaje, con olas de 5 metros - EFE - Agencia de noticias",
    "izdaniy": 2,
@@ -111,26 +146,6 @@
      "zagolovok": "Vox limita el registro a la búsqueda de \"dos contratos y documentación de la Seguridad Social\" y dice ser \"víctima\" de Sánchez",
      "ssylka": "https://www.20minutos.es/nacional/vox-dice-ser-victima-un-intento-persecucion-sanchez-pero-muestra-tranquilidad-ante-registro-udef_7074634_0.html",
      "vremya": "2026-12-17T09:20Z"
-    }
-   ]
-  },
-  {
-   "tema": "El exciclista Óscar Freire, detenido por agredir a su exmujer tras una discusión en la vivienda de ella",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-17T08:55Z",
-   "poslednee": "2026-12-17T08:55Z",
-   "ssylki": [
-    "https://www.20minutos.es/deportes/exciclista-oscar-freire-detenido-por-agredir-su-exmujer-tras-una-discusion-vivienda-ella_7074621_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El exciclista Óscar Freire, detenido por agredir a su exmujer tras una discusión en la vivienda de ella",
-     "ssylka": "https://www.20minutos.es/deportes/exciclista-oscar-freire-detenido-por-agredir-su-exmujer-tras-una-discusion-vivienda-ella_7074621_0.html",
-     "vremya": "2026-12-17T08:55Z"
     }
    ]
   },
