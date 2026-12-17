@@ -14,8 +14,8 @@ export function isHuman(request) {
   if (ua.length < 20 || BOT_UA.test(ua)) return false;
   const purpose = (request.headers.get('purpose') || request.headers.get('sec-purpose') || '').toLowerCase();
   if (purpose.includes('prefetch') || purpose.includes('prerender')) return false; // браузер подгружает заранее, человек не нажимал
-  // 16.12.2026: скрипты с поддельной подписью браузера не шлют Sec-Fetch-Mode, настоящие браузеры шлют всегда
-  if (!request.headers.get('sec-fetch-mode')) return false;
+  // 17.12.2026: проверку Sec-Fetch-Mode (с 16.12) убрали — за сутки записей стало втрое меньше ожидаемого,
+  // похоже, она резала живые клики из встроенных браузеров Telegram и Instagram. Роботов ловит tooFast()
   return true;
 }
 
