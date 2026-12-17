@@ -197,6 +197,8 @@ You will also want mobile data from the minute you land: maps, your address, sta
 
 If you would like a ready day-by-day plan with the best falla route, the mascletà, the Nit del Foc and getting around between areas, our [Las Fallas 2027 PDF guide](https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05?utm_source=site&utm_medium=article_en) has it all, with real photos.
 
+How to get around during the festival, which metro stations close for the mascletà and how to protect your ears and your wallet in the crowds is in our [Las Fallas 2027 practical tips](/en/guides/las-fallas-valencia-transport-safety-tips).
+
 ## FAQ
 
 ### When should I book accommodation for Las Fallas 2027?

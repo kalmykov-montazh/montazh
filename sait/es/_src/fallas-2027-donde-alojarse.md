@@ -198,6 +198,8 @@ Y otra cosa que ahorra muchos nervios si vienes de fuera de la UE: datos desde e
 
 Si quieres un plan día a día con la mejor ruta de fallas, la mascletà, la Nit del Foc y cómo moverte entre barrios, nuestra [guía PDF Fallas 2027 en Valencia](https://buy.stripe.com/fZu8wI4D6geNcbMg8W1wY04?utm_source=site&utm_medium=article_es) lo trae todo, con fotos reales.
 
+Cómo moverte por la ciudad esos días, qué estaciones de metro cierran durante la mascletà y cómo cuidar tus oídos y tu cartera entre la multitud lo tienes en nuestra [guía práctica de Fallas 2027](/es/guias/fallas-valencia-transporte-seguridad-consejos).
+
 ## Preguntas frecuentes
 
 ### ¿Cuándo reservar alojamiento para Fallas 2027?

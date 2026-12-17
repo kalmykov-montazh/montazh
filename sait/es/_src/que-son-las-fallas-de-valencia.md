@@ -163,6 +163,8 @@ El coche tiene sentido si te alojas fuera de la ciudad o quieres combinar la fie
 
 Durante la Cremà no te acerques más de lo que permitan bomberos y policía. Las vallas se colocan con margen por algo: el calor y los trozos que caen son peligrosos de verdad.
 
+Cómo moverte por la ciudad esos días, qué estaciones de metro cierran durante la mascletà y cómo cuidar tus oídos y tu cartera entre la multitud lo tienes en nuestra [guía práctica de Fallas 2027](/es/guias/fallas-valencia-transporte-seguridad-consejos).
+
 ## Preguntas frecuentes
 
 ### ¿Cuándo son las Fallas 2027?

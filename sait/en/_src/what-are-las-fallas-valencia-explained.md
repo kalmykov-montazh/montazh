@@ -163,6 +163,8 @@ A car makes sense if you stay outside the city or want to combine the festival w
 
 During the Cremà, don't go closer than firefighters and police allow. The barriers are placed with a safety margin for a reason: the heat and falling pieces are genuinely dangerous.
 
+How to get around during the festival, which metro stations close for the mascletà and how to protect your ears and your wallet in the crowds is in our [Las Fallas 2027 practical tips](/en/guides/las-fallas-valencia-transport-safety-tips).
+
 ## FAQ
 
 ### When is Las Fallas in 2027?
