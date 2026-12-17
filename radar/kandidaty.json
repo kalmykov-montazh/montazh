@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-17T12:57Z",
+ "obnovleno": "2026-12-17T13:17Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 26 свежих",
-  "RTVE: 5 подходящих из 93 свежих",
-  "El País: 3 подходящих из 14 свежих",
+  "EFE: 5 подходящих из 32 свежих",
+  "RTVE: 6 подходящих из 100 свежих",
+  "El País: 2 подходящих из 8 свежих",
   "El Mundo: 4 подходящих из 12 свежих",
-  "20minutos: 3 подходящих из 31 свежих",
-  "Europa Press: 2 подходящих из 8 свежих",
-  "Expansión: 2 подходящих из 3 свежих"
+  "20minutos: 2 подходящих из 26 свежих",
+  "Europa Press: 0 подходящих из 8 свежих",
+  "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
   {
@@ -223,34 +223,6 @@
    ]
   },
   {
-   "tema": "Reapertura del AVE entre Madrid y Andalucía: estos son los nuevos protocolos de seguridad, rutas y frecuencias de Renfe, Iryo y Ouigo",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "EFE"
-   ],
-   "pervoe": "2026-12-17T07:00Z",
-   "poslednee": "2026-12-17T11:16Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZFdpcXBZMFZ3ZFpZTTV3NmkzMGV3ZXFiUmJFUzBxdWpsQjkwdm1ybURwVXdCRHZLbWEzLTNZU3dSWDF6UEp0N0hIY1Q2bkxTSWFuOUU5LVJGckhuNWxHaTZFRU9kRElUdzFBX25FNHFwTDRKWVhRMjhBbVpyRkVkeTd6dmthS0xtcHdvellVOA?oc=5",
-    "https://www.20minutos.es/nacional/reapertura-ave-entre-madrid-andalucia-novedades-rutas-horarios-frecuencias-renfe-iryo-ouigo_7074703_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Renfe, Ouigo e iryo retoman el servicio Madrid-Andalucía con varios trenes completos - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZFdpcXBZMFZ3ZFpZTTV3NmkzMGV3ZXFiUmJFUzBxdWpsQjkwdm1ybURwVXdCRHZLbWEzLTNZU3dSWDF6UEp0N0hIY1Q2bkxTSWFuOUU5LVJGckhuNWxHaTZFRU9kRElUdzFBX25FNHFwTDRKWVhRMjhBbVpyRkVkeTd6dmthS0xtcHdvellVOA?oc=5",
-     "vremya": "2026-12-17T07:00Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Reapertura del AVE entre Madrid y Andalucía: estos son los nuevos protocolos de seguridad, rutas y frecuencias de Renfe, Iryo y Ouigo",
-     "ssylka": "https://www.20minutos.es/nacional/reapertura-ave-entre-madrid-andalucia-novedades-rutas-horarios-frecuencias-renfe-iryo-ouigo_7074703_0.html",
-     "vremya": "2026-12-17T11:16Z"
-    }
-   ]
-  },
-  {
    "tema": "Seis comunidades en aviso por lluvia, nieve, viento o fuerte oleaje, con olas de 5 metros - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
@@ -279,30 +251,29 @@
    ]
   },
   {
-   "tema": "Última hora política en España, en directo hoy: los equipos del Gobierno y el PP con Vox se reúnen para avanzar en el traspaso de poderes - RTVE.es",
-   "izdaniy": 2,
+   "tema": "😅 Manu Sánchez: \"Por lo que sea, si hubiera bailado 15 días, esto lo habríamos sabido antes de ir a las elecciones\". - RTVE Stories",
+   "izdaniy": 1,
    "izdaniya": [
-    "Europa Press",
     "RTVE"
    ],
-   "pervoe": "2026-12-17T07:06Z",
-   "poslednee": "2026-12-17T07:27Z",
+   "pervoe": "2026-12-17T12:25Z",
+   "poslednee": "2026-12-17T12:56Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-gobierno-pp-vox-reunen-hoy-traspaso-poderes-20261217080613.html",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWVjQ1p1bmx1UWNtZnFpZVY5bnItVXdfYi0zNW95OGEwdmhKTDU3WkJyaVozOV9LSnh6SVF4T0g1SU1MNHhudHljZVhZeHhROExoSTJNQkE3dVRNR0RJY0xSR2JDUUxseWFkck5zTEhXMGhDeHRQNFNMMUJxbWN4cFFmRE1nbUVPSGF5Tmp5bGtyMkRENHdVZ3NxR3BfNjFsdXo1bQ?oc=5"
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaDRNWFU3WTE3ZzFsYURNZXVTRENfVEVBWlByYzRjQlg0Z0o1MFV6d2c3dVZyYVhNaEMzMmFkUS05TURZVUY1RkNTcU5aRm5XYmt6SkF6bmdCQVlaOFROd1RCbl91SENuN01XZExRcGppOTFDbVFMdkxGaWRMUVZtWFQ0Y0xqRXRQUTE4UWFCUzdHY3VYV29NSWtTbUxzelhXS0Y4ZUlqZERuTXJ0bnVCazRVRTR3bDJpRk1VUEszelBzY3NsQm9OemxzSFRDSldRdzFhLXdwU0g?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZTmljbUVfdmhuR3dFU1hBa1hJekppcm9RSzVfVGpjcGRNN1Q4cTZvQ2xnNzI0dTF0SVoxN3RZc29udXRyUnp2RXBlUi1hRXZCRzZwQld4LUhialEtVHFIUG1kOWdzQ3AxY3pvcDgzdXZueW51OWpKdkV0bGNrMDQ?oc=5"
    ],
    "zametki": [
     {
-     "izd": "Europa Press",
-     "zagolovok": "Última hora de la actualidad política, en directo: Gobierno, PP y Vox se reúnen hoy para el traspaso de poderes",
-     "ssylka": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-gobierno-pp-vox-reunen-hoy-traspaso-poderes-20261217080613.html",
-     "vremya": "2026-12-17T07:06Z"
+     "izd": "RTVE",
+     "zagolovok": "Manu Sánchez convoca un Consejo de Ministros extraordinario en 'El perro andaluz' con Miguel Angel Revilla - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaDRNWFU3WTE3ZzFsYURNZXVTRENfVEVBWlByYzRjQlg0Z0o1MFV6d2c3dVZyYVhNaEMzMmFkUS05TURZVUY1RkNTcU5aRm5XYmt6SkF6bmdCQVlaOFROd1RCbl91SENuN01XZExRcGppOTFDbVFMdkxGaWRMUVZtWFQ0Y0xqRXRQUTE4UWFCUzdHY3VYV29NSWtTbUxzelhXS0Y4ZUlqZERuTXJ0bnVCazRVRTR3bDJpRk1VUEszelBzY3NsQm9OemxzSFRDSldRdzFhLXdwU0g?oc=5",
+     "vremya": "2026-12-17T12:25Z"
     },
     {
      "izd": "RTVE",
-     "zagolovok": "Última hora política en España, en directo hoy: los equipos del Gobierno y el PP con Vox se reúnen para avanzar en el traspaso de poderes - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWVjQ1p1bmx1UWNtZnFpZVY5bnItVXdfYi0zNW95OGEwdmhKTDU3WkJyaVozOV9LSnh6SVF4T0g1SU1MNHhudHljZVhZeHhROExoSTJNQkE3dVRNR0RJY0xSR2JDUUxseWFkck5zTEhXMGhDeHRQNFNMMUJxbWN4cFFmRE1nbUVPSGF5Tmp5bGtyMkRENHdVZ3NxR3BfNjFsdXo1bQ?oc=5",
-     "vremya": "2026-12-17T07:27Z"
+     "zagolovok": "😅 Manu Sánchez: \"Por lo que sea, si hubiera bailado 15 días, esto lo habríamos sabido antes de ir a las elecciones\". - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZTmljbUVfdmhuR3dFU1hBa1hJekppcm9RSzVfVGpjcGRNN1Q4cTZvQ2xnNzI0dTF0SVoxN3RZc29udXRyUnp2RXBlUi1hRXZCRzZwQld4LUhialEtVHFIUG1kOWdzQ3AxY3pvcDgzdXZueW51OWpKdkV0bGNrMDQ?oc=5",
+     "vremya": "2026-12-17T12:56Z"
     }
    ]
   },
@@ -543,6 +514,26 @@
      "zagolovok": "José Zaragoza (PSC) apuesta por Armengol como la voz del PSOE en el debate de investidura de Feijóo",
      "ssylka": "https://www.europapress.es/nacional/noticia-jose-zaragoza-psc-apuesta-armengol-voz-psoe-debate-investidura-feijoo-20261217121834.html",
      "vremya": "2026-12-17T11:18Z"
+    }
+   ]
+  },
+  {
+   "tema": "Reapertura del AVE entre Madrid y Andalucía: estos son los nuevos protocolos de seguridad, rutas y frecuencias de Renfe, Iryo y Ouigo",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-17T11:16Z",
+   "poslednee": "2026-12-17T11:16Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/reapertura-ave-entre-madrid-andalucia-novedades-rutas-horarios-frecuencias-renfe-iryo-ouigo_7074703_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Reapertura del AVE entre Madrid y Andalucía: estos son los nuevos protocolos de seguridad, rutas y frecuencias de Renfe, Iryo y Ouigo",
+     "ssylka": "https://www.20minutos.es/nacional/reapertura-ave-entre-madrid-andalucia-novedades-rutas-horarios-frecuencias-renfe-iryo-ouigo_7074703_0.html",
+     "vremya": "2026-12-17T11:16Z"
     }
    ]
   },
@@ -817,6 +808,26 @@
      "zagolovok": "Aena alerta a los clientes de sus aparcamientos tras el ciberataque: desconfía de los mensajes aunque incluyan tu matrícula",
      "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/aena-alerta-clientes-aparcamientos-ciberataque-desconfia-mensajes_7074585_0.html",
      "vremya": "2026-12-17T07:44Z"
+    }
+   ]
+  },
+  {
+   "tema": "Última hora política en España, en directo hoy: los equipos del Gobierno y el PP con Vox se reúnen para avanzar en el traspaso de poderes - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-17T07:27Z",
+   "poslednee": "2026-12-17T07:27Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWVjQ1p1bmx1UWNtZnFpZVY5bnItVXdfYi0zNW95OGEwdmhKTDU3WkJyaVozOV9LSnh6SVF4T0g1SU1MNHhudHljZVhZeHhROExoSTJNQkE3dVRNR0RJY0xSR2JDUUxseWFkck5zTEhXMGhDeHRQNFNMMUJxbWN4cFFmRE1nbUVPSGF5Tmp5bGtyMkRENHdVZ3NxR3BfNjFsdXo1bQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Última hora política en España, en directo hoy: los equipos del Gobierno y el PP con Vox se reúnen para avanzar en el traspaso de poderes - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWVjQ1p1bmx1UWNtZnFpZVY5bnItVXdfYi0zNW95OGEwdmhKTDU3WkJyaVozOV9LSnh6SVF4T0g1SU1MNHhudHljZVhZeHhROExoSTJNQkE3dVRNR0RJY0xSR2JDUUxseWFkck5zTEhXMGhDeHRQNFNMMUJxbWN4cFFmRE1nbUVPSGF5Tmp5bGtyMkRENHdVZ3NxR3BfNjFsdXo1bQ?oc=5",
+     "vremya": "2026-12-17T07:27Z"
     }
    ]
   }
