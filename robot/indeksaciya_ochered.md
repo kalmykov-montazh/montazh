@@ -55,3 +55,5 @@
 2026-12-17 | https://kalmykovgroup.com/es/guias/fallas-valencia-transporte-seguridad-consejos | 
 2026-12-17 | https://kalmykovgroup.com/polezno/vremennaya-zashchita-v-ispanii-chto-dalshe-varianty-vnzh | 
 2026-12-17 | https://kalmykovgroup.com/polezno/ua/vremennaya-zashchita-v-ispanii-chto-dalshe-varianty-vnzh | 
+2026-12-17 | https://obmen-gagarina.site/korysne/poyizdka-do-berlina-z-kharkova | 
+2026-12-17 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-berlina-z-kharkova | 
