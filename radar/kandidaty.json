@@ -1,29 +1,33 @@
 {
- "obnovleno": "2026-12-17T09:55Z",
+ "obnovleno": "2026-12-17T10:15Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 21 свежих",
-  "RTVE: 0 подходящих из 78 свежих",
-  "El País: 0 подходящих из 16 свежих",
-  "El Mundo: 2 подходящих из 11 свежих",
-  "20minutos: 2 подходящих из 23 свежих",
-  "Europa Press: 0 подходящих из 10 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "EFE: 0 подходящих из 0 свежих",
+  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "RTVE: 0 подходящих из 0 свежих",
+  "El País: 1 подходящих из 15 свежих",
+  "El Mundo: 3 подходящих из 12 свежих",
+  "20minutos: 3 подходящих из 24 свежих",
+  "Europa Press: 0 подходящих из 11 свежих",
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "Vivienda, palabra del año 2026 para la FundéuRAE - EFE - Agencia de noticias",
-   "izdaniy": 2,
+   "tema": "Vivienda, palabra del año para la FundéuRAE",
+   "izdaniy": 3,
    "izdaniya": [
     "20minutos",
-    "EFE"
+    "EFE",
+    "El País"
    ],
    "pervoe": "2026-12-17T08:55Z",
-   "poslednee": "2026-12-17T09:45Z",
+   "poslednee": "2026-12-17T10:04Z",
    "ssylki": [
     "https://www.20minutos.es/deportes/exciclista-oscar-freire-detenido-por-agredir-su-exmujer-tras-una-discusion-vivienda-ella_7074621_0.html",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMEZZVmJOMTRHM2IzbHJDWHRQcWZ2SnBEdFhpWWJVa0NlZ2h4Rjl0YUJ5R3JEN1dYdXBJbG9jSlZiWHJVVlJiLVNrdEhMajFEU1VzU0VzS005Z0MyYWZaZWhqaENac3BWSEVwX0xmbWxHc1ZiQVNnZUt5WEJwV0JaRlA3dnJwTWJ1S3hCN1d0ZGU2Z291MXlvemw2eDNKOXF1SWc?oc=5",
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzZOZmRWbENFWDZGcHlBU3ZTV1pndENUWU1rR25BanFIU1VpWS1tR0RUTE1LRlU2MjcyTFB0bmtPY1pORnA1ajRvTDE2R29neWVqR3BicWVpUHNRUlA1V1lOdmV4QjBxNUNDTFRVUmVXRTNtXzVTRENVTk81bUxwLURn?oc=5"
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzZOZmRWbENFWDZGcHlBU3ZTV1pndENUWU1rR25BanFIU1VpWS1tR0RUTE1LRlU2MjcyTFB0bmtPY1pORnA1ajRvTDE2R29neWVqR3BicWVpUHNRUlA1V1lOdmV4QjBxNUNDTFRVUmVXRTNtXzVTRENVTk81bUxwLURn?oc=5",
+    "https://elpais.com/cultura/2026-12-17/vivienda-palabra-del-ano-para-la-fundeurae.html"
    ],
    "zametki": [
     {
@@ -43,6 +47,12 @@
      "zagolovok": "Vivienda, palabra del año 2026 para la FundéuRAE - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzZOZmRWbENFWDZGcHlBU3ZTV1pndENUWU1rR25BanFIU1VpWS1tR0RUTE1LRlU2MjcyTFB0bmtPY1pORnA1ajRvTDE2R29neWVqR3BicWVpUHNRUlA1V1lOdmV4QjBxNUNDTFRVUmVXRTNtXzVTRENVTk81bUxwLURn?oc=5",
      "vremya": "2026-12-17T09:45Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Vivienda, palabra del año para la FundéuRAE",
+     "ssylka": "https://elpais.com/cultura/2026-12-17/vivienda-palabra-del-ano-para-la-fundeurae.html",
+     "vremya": "2026-12-17T10:04Z"
     }
    ]
   },
@@ -99,6 +109,26 @@
      "zagolovok": "Última hora política en España, en directo hoy: los equipos del Gobierno y el PP con Vox se reúnen para avanzar en el traspaso de poderes - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWVjQ1p1bmx1UWNtZnFpZVY5bnItVXdfYi0zNW95OGEwdmhKTDU3WkJyaVozOV9LSnh6SVF4T0g1SU1MNHhudHljZVhZeHhROExoSTJNQkE3dVRNR0RJY0xSR2JDUUxseWFkck5zTEhXMGhDeHRQNFNMMUJxbWN4cFFmRE1nbUVPSGF5Tmp5bGtyMkRENHdVZ3NxR3BfNjFsdXo1bQ?oc=5",
      "vremya": "2026-12-17T07:27Z"
+    }
+   ]
+  },
+  {
+   "tema": "Denuncian a una alcaldesa de Badajoz por decorar la fachada de su vivienda con luces de Navidad conectadas a la red municipal",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-17T10:00Z",
+   "poslednee": "2026-12-17T10:00Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/extremadura/2026/12/17/6b23af63fdddffb3068b4590.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Denuncian a una alcaldesa de Badajoz por decorar la fachada de su vivienda con luces de Navidad conectadas a la red municipal",
+     "ssylka": "https://www.elmundo.es/espana/extremadura/2026/12/17/6b23af63fdddffb3068b4590.html",
+     "vremya": "2026-12-17T10:00Z"
     }
    ]
   },
