@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-17T15:39Z",
+ "obnovleno": "2026-12-17T15:59Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 28 свежих",
-  "RTVE: 2 подходящих из 100 свежих",
-  "El País: 4 подходящих из 12 свежих",
-  "El Mundo: 1 подходящих из 7 свежих",
+  "EFE: 4 подходящих из 31 свежих",
+  "RTVE: 3 подходящих из 100 свежих",
+  "El País: 4 подходящих из 14 свежих",
+  "El Mundo: 0 подходящих из 8 свежих",
   "20minutos: 0 подходящих из 20 свежих",
-  "Europa Press: 2 подходящих из 5 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -100,30 +100,16 @@
     "El País",
     "RTVE"
    ],
-   "pervoe": "2026-12-17T09:45Z",
+   "pervoe": "2026-12-17T10:04Z",
    "poslednee": "2026-12-17T15:06Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzZOZmRWbENFWDZGcHlBU3ZTV1pndENUWU1rR25BanFIU1VpWS1tR0RUTE1LRlU2MjcyTFB0bmtPY1pORnA1ajRvTDE2R29neWVqR3BicWVpUHNRUlA1V1lOdmV4QjBxNUNDTFRVUmVXRTNtXzVTRENVTk81bUxwLURn?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxPSzMxenNjUHd0YVRjZVpxcG5Fbm1ZWlc5ZzVnN05odHlMazJjT3dvVkwwemVEYTZGcDlnQTlDamxUNTdrT3FQM0l4emhrNFQ4VUVzaHJJdndJR1FTc21wcHJFaFpSXy1xb2hGMGFUUnA1cm56dk15RHhyX29HYWNmYVlqSGtnSDJrRGhpTXdGVVVJLUdDTmQ1Y0FkV0ZMUQ?oc=5",
     "https://elpais.com/cultura/2026-12-17/vivienda-palabra-del-ano-para-la-fundeurae.html",
     "https://www.elmundo.es/cultura/2026/12/17/6b23b69f21efa0ea5e8b45d1.html",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSUJ2Qm1vT1VYSmdTNTVTd2F1dXhZa252cndzaHhETHFiU1BIZDEyUEVhQTVKUktfc2J0bmZEdTl6WGRjRmhwLUFSVFlKbERZUThyVW9SaHZVWGxPekcwX3dEaVBSOFhRZHFCeTREOVBpdl9OUGhDUkM2YjE4bXN3aWw3dUJmOVpsWWt1MDZWaFVYVE0yc3F6TA?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzZOZmRWbENFWDZGcHlBU3ZTV1pndENUWU1rR25BanFIU1VpWS1tR0RUTE1LRlU2MjcyTFB0bmtPY1pORnA1ajRvTDE2R29neWVqR3BicWVpUHNRUlA1V1lOdmV4QjBxNUNDTFRVUmVXRTNtXzVTRENVTk81bUxwLURn?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTFVaUHFpVTRaWUVhTExIV1ptUjNyZG0wRWNOMnYydmZjV1Jmd2tFQUlHbWpxRmJKcEs3b3JvbTJjcGdkUmlKOEFSMURxenl2SGpuYVBDVXNCVFhFdXVyLVVvdkhaTTFjdENxc3gzdlRfWDJ6bTBGY3loT0ZvZHRKMGxXQVk3NFJYN0lzWk1fSDdvSUlWbGhOYzJ6bG9WZ3VzdlRuZFFTcnBnNjlocGFiSXRDTTlBS2c?oc=5",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZE9ZTnBOVl8xei1JbFAwWHZwV0YwVVp0akZYbm1kRzN4b1FGa3ptV1R3YmZwalcyZ2J3cVRTZmwxMGtpZ2JQRnMxQm9iQm9hWm5aX095VG9ndl9vZW5ka1FpODhkUjJiTnMxV3FIX0RNcTZrd0VfRXgyU0NJbEVKNmNjR2s4elJDcmZyZjg0RUpqWUhnTmYwc0dZR0o?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Vivienda, palabra del año 2026 para la FundéuRAE - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzZOZmRWbENFWDZGcHlBU3ZTV1pndENUWU1rR25BanFIU1VpWS1tR0RUTE1LRlU2MjcyTFB0bmtPY1pORnA1ajRvTDE2R29neWVqR3BicWVpUHNRUlA1V1lOdmV4QjBxNUNDTFRVUmVXRTNtXzVTRENVTk81bUxwLURn?oc=5",
-     "vremya": "2026-12-17T09:45Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "'Vivienda' es la palabra del año 2026 para la FundéuRAE - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSzMxenNjUHd0YVRjZVpxcG5Fbm1ZWlc5ZzVnN05odHlMazJjT3dvVkwwemVEYTZGcDlnQTlDamxUNTdrT3FQM0l4emhrNFQ4VUVzaHJJdndJR1FTc21wcHJFaFpSXy1xb2hGMGFUUnA1cm56dk15RHhyX29HYWNmYVlqSGtnSDJrRGhpTXdGVVVJLUdDTmQ1Y0FkV0ZMUQ?oc=5",
-     "vremya": "2026-12-17T09:56Z"
-    },
     {
      "izd": "El País",
      "zagolovok": "Vivienda, palabra del año para la FundéuRAE",
@@ -138,9 +124,9 @@
     },
     {
      "izd": "EFE",
-     "zagolovok": "Los Mossos investigan el robo en la vivienda del jugador del Barça Koundé en Sitges - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSUJ2Qm1vT1VYSmdTNTVTd2F1dXhZa252cndzaHhETHFiU1BIZDEyUEVhQTVKUktfc2J0bmZEdTl6WGRjRmhwLUFSVFlKbERZUThyVW9SaHZVWGxPekcwX3dEaVBSOFhRZHFCeTREOVBpdl9OUGhDUkM2YjE4bXN3aWw3dUJmOVpsWWt1MDZWaFVYVE0yc3F6TA?oc=5",
-     "vremya": "2026-12-17T12:36Z"
+     "zagolovok": "Vivienda, palabra del año 2026 para la FundéuRAE - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzZOZmRWbENFWDZGcHlBU3ZTV1pndENUWU1rR25BanFIU1VpWS1tR0RUTE1LRlU2MjcyTFB0bmtPY1pORnA1ajRvTDE2R29neWVqR3BicWVpUHNRUlA1V1lOdmV4QjBxNUNDTFRVUmVXRTNtXzVTRENVTk81bUxwLURn?oc=5",
+     "vremya": "2026-12-17T14:11Z"
     },
     {
      "izd": "EFE",
@@ -587,6 +573,26 @@
    ]
   },
   {
+   "tema": "Los Mossos investigan el robo en la vivienda del jugador del Barça Koundé en Sitges - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-17T12:36Z",
+   "poslednee": "2026-12-17T12:36Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSUJ2Qm1vT1VYSmdTNTVTd2F1dXhZa252cndzaHhETHFiU1BIZDEyUEVhQTVKUktfc2J0bmZEdTl6WGRjRmhwLUFSVFlKbERZUThyVW9SaHZVWGxPekcwX3dEaVBSOFhRZHFCeTREOVBpdl9OUGhDUkM2YjE4bXN3aWw3dUJmOVpsWWt1MDZWaFVYVE0yc3F6TA?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Los Mossos investigan el robo en la vivienda del jugador del Barça Koundé en Sitges - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSUJ2Qm1vT1VYSmdTNTVTd2F1dXhZa252cndzaHhETHFiU1BIZDEyUEVhQTVKUktfc2J0bmZEdTl6WGRjRmhwLUFSVFlKbERZUThyVW9SaHZVWGxPekcwX3dEaVBSOFhRZHFCeTREOVBpdl9OUGhDUkM2YjE4bXN3aWw3dUJmOVpsWWt1MDZWaFVYVE0yc3F6TA?oc=5",
+     "vremya": "2026-12-17T12:36Z"
+    }
+   ]
+  },
+  {
    "tema": "El Senado de Filipinas destituye a Sara Duterte como vicepresidenta y no se podrá presentar a las elecciones de 2028",
    "izdaniy": 1,
    "izdaniya": [
@@ -1010,26 +1016,6 @@
      "zagolovok": "Denuncian a una alcaldesa de Badajoz por decorar la fachada de su vivienda con luces de Navidad conectadas a la red municipal",
      "ssylka": "https://www.elmundo.es/espana/extremadura/2026/12/17/6b23af63fdddffb3068b4590.html",
      "vremya": "2026-12-17T10:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "El presidente ucraniano, Volodimir Zelenski, se reúne en Bruselas con António Costa y Ursula von der Leyen - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T09:54Z",
-   "poslednee": "2026-12-17T09:54Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMzM0Q0dqUHdHMDltbGpkREF4bmF0eGJLaTg4NFA4RXg2ZXREZ3c5eHZtT09ycmdPVXI2aEVTZkE3cnpiY2RkNHNILUd3Z0c3SHlPRTB1cEd4Q3VQZ0RQNlNhd3I0bGtydGlsUFpqOEIyek9HbkM3TTc0UW1qYXU2TW1NYmVUODJlMFI4aDYxOWp6U1M1OTZORV9oMHp5MnNNR01OZXJBVDEyblF3dEtzQXVCV0tkVFl5Zk92U1l4cFNMMElqVWtGVlpJbGpNWms3ajRhMGRBblRVWkpxekpFbXBYUlV1VFdSVXRPemRPbnp5RGhIOU45UUFJSkt0ai1RM1UxSGYtaEliZw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El presidente ucraniano, Volodimir Zelenski, se reúne en Bruselas con António Costa y Ursula von der Leyen - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMzM0Q0dqUHdHMDltbGpkREF4bmF0eGJLaTg4NFA4RXg2ZXREZ3c5eHZtT09ycmdPVXI2aEVTZkE3cnpiY2RkNHNILUd3Z0c3SHlPRTB1cEd4Q3VQZ0RQNlNhd3I0bGtydGlsUFpqOEIyek9HbkM3TTc0UW1qYXU2TW1NYmVUODJlMFI4aDYxOWp6U1M1OTZORV9oMHp5MnNNR01OZXJBVDEyblF3dEtzQXVCV0tkVFl5Zk92U1l4cFNMMElqVWtGVlpJbGpNWms3ajRhMGRBblRVWkpxekpFbXBYUlV1VFdSVXRPemRPbnp5RGhIOU45UUFJSkt0ai1RM1UxSGYtaEliZw?oc=5",
-     "vremya": "2026-12-17T09:54Z"
     }
    ]
   }
