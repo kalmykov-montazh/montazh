@@ -1,89 +1,16 @@
 {
- "obnovleno": "2026-12-17T20:22Z",
+ "obnovleno": "2026-12-17T20:42Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 15 свежих",
-  "RTVE: 4 подходящих из 74 свежих",
-  "El País: 3 подходящих из 9 свежих",
-  "El Mundo: 0 подходящих из 9 свежих",
-  "20minutos: 2 подходящих из 14 свежих",
+  "EFE: 1 подходящих из 18 свежих",
+  "RTVE: 4 подходящих из 78 свежих",
+  "El País: 2 подходящих из 7 свежих",
+  "El Mundo: 0 подходящих из 8 свежих",
+  "20minutos: 1 подходящих из 16 свежих",
   "Europa Press: 1 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
-  {
-   "tema": "Gobierno, PP y Vox se emplazan a nuevas reuniones sobre economía y política exterior para el traspaso de poderes",
-   "izdaniy": 5,
-   "izdaniya": [
-    "EFE",
-    "El País",
-    "Europa Press",
-    "Expansión",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T14:34Z",
-   "poslednee": "2026-12-17T18:30Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWTdYMTNJNEF6UGhuUWlQR3l3X2ZuOVRHRV9jVS1lVmpSdVYtSkR6aTdNSGVNajFhSHhZeVlleHlzbVJhNUNRNGFvcVIxbGEwYk9jTUNlMlFRWUpWb1laMnVDa1VoclRwUjZubHBmVEVFVS1zRlNicjRVbDNyTk4xankzLXRYZlppU0dHUVZuS1pibW9sV0pVUlJUa0hSZi1VQUhJT05STkxwaVNDN29kX0FxNVRVaEZQeGlMeVpYTjRoRk5IMmFuNmpWcnlpRzhkTmVFeVFJZXJTMXhWNzZEaFZiaU1QUXVzQ0dqQTdxeUo0TGcyTWc?oc=5",
-    "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa2laRmRtMmdfek1OVm04bUVmRHZwQWpYZlBOUWxUSXVod0ltSmNKNzhtN0tWaUxNekQ3aWRoVnJDV2tRWlRTazNxMkR4cFJ5TGt2Ukh0c1Y3SWtPb0ZRendjZkhPVzZpU19hT1hnTHZqWWdTYXN5aVlIT0NJcWI5U002SkZNd2NnYkxN?oc=5",
-    "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://www.expansion.com/economia/2026/12/17/concluye-primera-reunion-traspaso-poderes-gobierno-entregue-documento-pp-vox.html",
-    "https://www.europapress.es/nacional/noticia-gobierno-pp-vox-pactan-celebrar-reunion-tecnica-economia-politica-exterior-proximo-martes-20261217183700.html",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMkRiUTF4WVh3QTBmV3FaRjctWXJteUJEQlBSR04wVExaTmhVNGdJTWJtcVhFal85eGlJLW45V055NmlFOTMyUzQ1aHNIN3JkOVk0bjYtdmo2N2pFaDNORUh5S1d5cnRqc2NySWhNd3JfWHlVRExDbDhVdUtfYTBzdllYU0l1NHJtV3huTEQzMFROaVM2TEVkc1l5cWE5cGhBbUJreEFjUlJuWmpFWEh5ZXZ1RHBkWGUtZTlwYjd4M1ZVQ0k?oc=5",
-    "https://elpais.com/espana/2026-12-17/gobierno-pp-y-vox-se-emplazan-a-nuevas-reuniones-sobre-economia-y-politica-exterior-para-el-traspaso-de-poderes.html"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Traspaso de poderes: el Gobierno en funciones y PP con Vox se reúnen en Moncloa - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWTdYMTNJNEF6UGhuUWlQR3l3X2ZuOVRHRV9jVS1lVmpSdVYtSkR6aTdNSGVNajFhSHhZeVlleHlzbVJhNUNRNGFvcVIxbGEwYk9jTUNlMlFRWUpWb1laMnVDa1VoclRwUjZubHBmVEVFVS1zRlNicjRVbDNyTk4xankzLXRYZlppU0dHUVZuS1pibW9sV0pVUlJUa0hSZi1VQUhJT05STkxwaVNDN29kX0FxNVRVaEZQeGlMeVpYTjRoRk5IMmFuNmpWcnlpRzhkTmVFeVFJZXJTMXhWNzZEaFZiaU1QUXVzQ0dqQTdxeUo0TGcyTWc?oc=5",
-     "vremya": "2026-12-17T14:34Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | PP y Vox se reúnen en la Moncloa con el equipo negociador del Gobierno",
-     "ssylka": "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-17T14:44Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Los equipos del Gobierno, PP y Vox para el traspaso de poderes, reunidos en Moncloa - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa2laRmRtMmdfek1OVm04bUVmRHZwQWpYZlBOUWxUSXVod0ltSmNKNzhtN0tWaUxNekQ3aWRoVnJDV2tRWlRTazNxMkR4cFJ5TGt2Ukh0c1Y3SWtPb0ZRendjZkhPVzZpU19hT1hnTHZqWWdTYXN5aVlIT0NJcWI5U002SkZNd2NnYkxN?oc=5",
-     "vremya": "2026-12-17T16:16Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Termina tras 80 minutos la reunión entre los equipos del Gobierno, PP y Vox para el traspaso de poderes",
-     "ssylka": "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-17T17:14Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "Concluye la primera reunión del traspaso de poderes sin que el Gobierno entregue ningún documento a PP y Vox",
-     "ssylka": "https://www.expansion.com/economia/2026/12/17/concluye-primera-reunion-traspaso-poderes-gobierno-entregue-documento-pp-vox.html",
-     "vremya": "2026-12-17T17:33Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Gobierno, PP y Vox pactan celebrar una reunión técnica sobre economía y política exterior el próximo martes",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-pp-vox-pactan-celebrar-reunion-tecnica-economia-politica-exterior-proximo-martes-20261217183700.html",
-     "vremya": "2026-12-17T17:37Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Los empresarios de Las Palmas exigen al nuevo Gobierno estabilidad, seguridad jurídica y respeto al REF - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMkRiUTF4WVh3QTBmV3FaRjctWXJteUJEQlBSR04wVExaTmhVNGdJTWJtcVhFal85eGlJLW45V055NmlFOTMyUzQ1aHNIN3JkOVk0bjYtdmo2N2pFaDNORUh5S1d5cnRqc2NySWhNd3JfWHlVRExDbDhVdUtfYTBzdllYU0l1NHJtV3huTEQzMFROaVM2TEVkc1l5cWE5cGhBbUJreEFjUlJuWmpFWEh5ZXZ1RHBkWGUtZTlwYjd4M1ZVQ0k?oc=5",
-     "vremya": "2026-12-17T17:38Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Gobierno, PP y Vox se emplazan a nuevas reuniones sobre economía y política exterior para el traspaso de poderes",
-     "ssylka": "https://elpais.com/espana/2026-12-17/gobierno-pp-y-vox-se-emplazan-a-nuevas-reuniones-sobre-economia-y-politica-exterior-para-el-traspaso-de-poderes.html",
-     "vremya": "2026-12-17T18:30Z"
-    }
-   ]
-  },
   {
    "tema": "Frente Amplio ofrece una alianza al PSOE y al resto de la izquierda para tener un puesto en la Mesa del Congreso - RTVE.es",
    "izdaniy": 4,
@@ -165,6 +92,83 @@
    ]
   },
   {
+   "tema": "Gobierno, PP y Vox se emplazan a nuevas reuniones sobre economía y política exterior para el traspaso de poderes",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El País",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-17T14:44Z",
+   "poslednee": "2026-12-17T18:30Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://www.europapress.es/nacional/noticia-gobierno-pp-vox-pactan-celebrar-reunion-tecnica-economia-politica-exterior-proximo-martes-20261217183700.html",
+    "https://elpais.com/espana/2026-12-17/gobierno-pp-y-vox-se-emplazan-a-nuevas-reuniones-sobre-economia-y-politica-exterior-para-el-traspaso-de-poderes.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | PP y Vox se reúnen en la Moncloa con el equipo negociador del Gobierno",
+     "ssylka": "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-17T14:44Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Termina tras 80 minutos la reunión entre los equipos del Gobierno, PP y Vox para el traspaso de poderes",
+     "ssylka": "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-17T17:14Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Gobierno, PP y Vox pactan celebrar una reunión técnica sobre economía y política exterior el próximo martes",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-pp-vox-pactan-celebrar-reunion-tecnica-economia-politica-exterior-proximo-martes-20261217183700.html",
+     "vremya": "2026-12-17T17:37Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Gobierno, PP y Vox se emplazan a nuevas reuniones sobre economía y política exterior para el traspaso de poderes",
+     "ssylka": "https://elpais.com/espana/2026-12-17/gobierno-pp-y-vox-se-emplazan-a-nuevas-reuniones-sobre-economia-y-politica-exterior-para-el-traspaso-de-poderes.html",
+     "vremya": "2026-12-17T18:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los empresarios de Las Palmas exigen al nuevo Gobierno estabilidad, seguridad jurídica y respeto al REF - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "Expansión"
+   ],
+   "pervoe": "2026-12-17T16:16Z",
+   "poslednee": "2026-12-17T17:38Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa2laRmRtMmdfek1OVm04bUVmRHZwQWpYZlBOUWxUSXVod0ltSmNKNzhtN0tWaUxNekQ3aWRoVnJDV2tRWlRTazNxMkR4cFJ5TGt2Ukh0c1Y3SWtPb0ZRendjZkhPVzZpU19hT1hnTHZqWWdTYXN5aVlIT0NJcWI5U002SkZNd2NnYkxN?oc=5",
+    "https://www.expansion.com/economia/2026/12/17/concluye-primera-reunion-traspaso-poderes-gobierno-entregue-documento-pp-vox.html",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMkRiUTF4WVh3QTBmV3FaRjctWXJteUJEQlBSR04wVExaTmhVNGdJTWJtcVhFal85eGlJLW45V055NmlFOTMyUzQ1aHNIN3JkOVk0bjYtdmo2N2pFaDNORUh5S1d5cnRqc2NySWhNd3JfWHlVRExDbDhVdUtfYTBzdllYU0l1NHJtV3huTEQzMFROaVM2TEVkc1l5cWE5cGhBbUJreEFjUlJuWmpFWEh5ZXZ1RHBkWGUtZTlwYjd4M1ZVQ0k?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Los equipos del Gobierno, PP y Vox para el traspaso de poderes, reunidos en Moncloa - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa2laRmRtMmdfek1OVm04bUVmRHZwQWpYZlBOUWxUSXVod0ltSmNKNzhtN0tWaUxNekQ3aWRoVnJDV2tRWlRTazNxMkR4cFJ5TGt2Ukh0c1Y3SWtPb0ZRendjZkhPVzZpU19hT1hnTHZqWWdTYXN5aVlIT0NJcWI5U002SkZNd2NnYkxN?oc=5",
+     "vremya": "2026-12-17T16:16Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "Concluye la primera reunión del traspaso de poderes sin que el Gobierno entregue ningún documento a PP y Vox",
+     "ssylka": "https://www.expansion.com/economia/2026/12/17/concluye-primera-reunion-traspaso-poderes-gobierno-entregue-documento-pp-vox.html",
+     "vremya": "2026-12-17T17:33Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Los empresarios de Las Palmas exigen al nuevo Gobierno estabilidad, seguridad jurídica y respeto al REF - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMkRiUTF4WVh3QTBmV3FaRjctWXJteUJEQlBSR04wVExaTmhVNGdJTWJtcVhFal85eGlJLW45V055NmlFOTMyUzQ1aHNIN3JkOVk0bjYtdmo2N2pFaDNORUh5S1d5cnRqc2NySWhNd3JfWHlVRExDbDhVdUtfYTBzdllYU0l1NHJtV3huTEQzMFROaVM2TEVkc1l5cWE5cGhBbUJreEFjUlJuWmpFWEh5ZXZ1RHBkWGUtZTlwYjd4M1ZVQ0k?oc=5",
+     "vremya": "2026-12-17T17:38Z"
+    }
+   ]
+  },
+  {
    "tema": "Von der Leyen anuncia una ayuda inmediata de 60 millones a Serbia tras las explosiones - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -181,6 +185,26 @@
      "zagolovok": "Von der Leyen anuncia una ayuda inmediata de 60 millones a Serbia tras las explosiones - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWS11cmxPVk1kaXF6UjNhVGR0OFJ5ZXN0Qkh4eHNBN1pZQkQ4dHhGTGRvUnlCSWMwWjhTN3F6eXZKOENnY1A5YnY3a1V4cVBfMm9lWUdmZ1hXajNqQ2FnU2cwN3NPM0puenFMLTdSMTZlRndZdTNOcDJWalFSQVdFVHhjZWg?oc=5",
      "vremya": "2026-12-17T19:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "Isabel Gemio da la palabra a Ernesto Martínez, tío de Elisabeth Gil, desaparecida en la DANA - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-17T19:15Z",
+   "poslednee": "2026-12-17T19:15Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc2RSRE1QallpbXRLR2ZvcjlncGs2TW14bTNlSW8wMHRfb3VMQnJuR3RBN29lREIzbzMzUU5CdDh3ME13NlVENHJheUhZQ1RVQVhmVFR1VkxwZW9kQVJDcjJwTDBIQ3JPb3picnZkT0dLS1ZVdFBaOU5UOWIySW9Qb3cwRm85eFFwRmlFb3B2UnotSGktMURmWmktUjZUQnkxM2dKMmtoUnJnVVYtOXFkNkhoeFVMVHJuQkhFMTBweE55VlBqT21UUVktN3d2UXNv?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Isabel Gemio da la palabra a Ernesto Martínez, tío de Elisabeth Gil, desaparecida en la DANA - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc2RSRE1QallpbXRLR2ZvcjlncGs2TW14bTNlSW8wMHRfb3VMQnJuR3RBN29lREIzbzMzUU5CdDh3ME13NlVENHJheUhZQ1RVQVhmVFR1VkxwZW9kQVJDcjJwTDBIQ3JPb3picnZkT0dLS1ZVdFBaOU5UOWIySW9Qb3cwRm85eFFwRmlFb3B2UnotSGktMURmWmktUjZUQnkxM2dKMmtoUnJnVVYtOXFkNkhoeFVMVHJuQkhFMTBweE55VlBqT21UUVktN3d2UXNv?oc=5",
+     "vremya": "2026-12-17T19:15Z"
     }
    ]
   },
@@ -542,33 +566,6 @@
      "zagolovok": "La construcción de vivienda protegida se duplica en lo que va de año, con Cataluña a la cabeza",
      "ssylka": "https://elpais.com/economia/vivienda/2026-12-17/la-construccion-de-vivienda-protegida-se-duplica-en-lo-que-va-de-ano-con-cataluna-a-la-cabeza.html",
      "vremya": "2026-12-17T14:44Z"
-    }
-   ]
-  },
-  {
-   "tema": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como apunta la UCO",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-17T14:30Z",
-   "poslednee": "2026-12-17T14:30Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
-    "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como asegura la UCO",
-     "ssylka": "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
-     "vremya": "2026-12-17T14:30Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como apunta la UCO",
-     "ssylka": "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
-     "vremya": "2026-12-17T14:30Z"
     }
    ]
   }
