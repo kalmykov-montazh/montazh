@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-17T14:59Z",
+ "obnovleno": "2026-12-17T15:18Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 7 подходящих из 33 свежих",
+  "EFE: 7 подходящих из 30 свежих",
   "RTVE: 2 подходящих из 100 свежих",
-  "El País: 5 подходящих из 12 свежих",
+  "El País: 5 подходящих из 14 свежих",
   "El Mundo: 1 подходящих из 6 свежих",
-  "20minutos: 4 подходящих из 22 свежих",
-  "Europa Press: 4 подходящих из 9 свежих",
+  "20minutos: 3 подходящих из 24 свежих",
+  "Europa Press: 4 подходящих из 7 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
@@ -171,7 +171,7 @@
    ]
   },
   {
-   "tema": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como asegura la UCO",
+   "tema": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como apunta la UCO",
    "izdaniy": 3,
    "izdaniya": [
     "20minutos",
@@ -183,6 +183,7 @@
    "ssylki": [
     "https://www.20minutos.es/nacional/empresario-imputado-caso-cloacas-perez-dolset-niega-los-encuentros-con-pedro-sanchez-reunion-moncloa-no-existio_7074809_0.html",
     "https://www.europapress.es/nacional/noticia-empresario-perez-dolset-niega-encuentro-sanchez-moncloa-apunta-uco-reunion-no-existio-20261217145249.html",
+    "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
     "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html"
    ],
    "zametki": [
@@ -201,6 +202,12 @@
     {
      "izd": "El País",
      "zagolovok": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como asegura la UCO",
+     "ssylka": "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
+     "vremya": "2026-12-17T14:30Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como apunta la UCO",
      "ssylka": "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
      "vremya": "2026-12-17T14:30Z"
     }
