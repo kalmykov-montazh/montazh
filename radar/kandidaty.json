@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-17T12:37Z",
+ "obnovleno": "2026-12-17T12:57Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 22 свежих",
-  "RTVE: 4 подходящих из 100 свежих",
-  "El País: 2 подходящих из 17 свежих",
-  "El Mundo: 3 подходящих из 10 свежих",
-  "20minutos: 2 подходящих из 34 свежих",
+  "EFE: 5 подходящих из 26 свежих",
+  "RTVE: 5 подходящих из 93 свежих",
+  "El País: 3 подходящих из 14 свежих",
+  "El Mundo: 4 подходящих из 12 свежих",
+  "20minutos: 3 подходящих из 31 свежих",
   "Europa Press: 2 подходящих из 8 свежих",
   "Expansión: 2 подходящих из 3 свежих"
  ],
@@ -79,7 +79,7 @@
    ]
   },
   {
-   "tema": "Vivienda, palabra del año 2026 para la FundéuRAE",
+   "tema": "Los Mossos investigan el robo en la vivienda del jugador del Barça Koundé en Sitges - EFE - Agencia de noticias",
    "izdaniy": 5,
    "izdaniya": [
     "20minutos",
@@ -89,7 +89,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-17T08:55Z",
-   "poslednee": "2026-12-17T10:17Z",
+   "poslednee": "2026-12-17T12:36Z",
    "ssylki": [
     "https://www.20minutos.es/deportes/exciclista-oscar-freire-detenido-por-agredir-su-exmujer-tras-una-discusion-vivienda-ella_7074621_0.html",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMEZZVmJOMTRHM2IzbHJDWHRQcWZ2SnBEdFhpWWJVa0NlZ2h4Rjl0YUJ5R3JEN1dYdXBJbG9jSlZiWHJVVlJiLVNrdEhMajFEU1VzU0VzS005Z0MyYWZaZWhqaENac3BWSEVwX0xmbWxHc1ZiQVNnZUt5WEJwV0JaRlA3dnJwTWJ1S3hCN1d0ZGU2Z291MXlvemw2eDNKOXF1SWc?oc=5",
@@ -97,7 +97,8 @@
     "https://news.google.com/rss/articles/CBMingFBVV95cUxPSzMxenNjUHd0YVRjZVpxcG5Fbm1ZWlc5ZzVnN05odHlMazJjT3dvVkwwemVEYTZGcDlnQTlDamxUNTdrT3FQM0l4emhrNFQ4VUVzaHJJdndJR1FTc21wcHJFaFpSXy1xb2hGMGFUUnA1cm56dk15RHhyX29HYWNmYVlqSGtnSDJrRGhpTXdGVVVJLUdDTmQ1Y0FkV0ZMUQ?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMFhqMGdyNS0tOWhSUE0tUHg2R1VZdFhhMDd1cXFYalgxd1huVDI1N0NqQUVoWWNNYkczaTZodW5XcDVkZDl6N2x3ZUdqWTdCTkhBUXRVTTZMb0piQmc4TjZKelRFU3lmWHZONU5yOExrQjJlOG1MQTNya2wyM1ZKZlVlcHZwSzR5UHZuN1QxR21sS1Z5a0t3bjlZRGxENGJJZ2xueU5Kc2JOc2lrT0NScFMtYWlkZWc?oc=5",
     "https://elpais.com/cultura/2026-12-17/vivienda-palabra-del-ano-para-la-fundeurae.html",
-    "https://www.elmundo.es/cultura/2026/12/17/6b23b69f21efa0ea5e8b45d1.html"
+    "https://www.elmundo.es/cultura/2026/12/17/6b23b69f21efa0ea5e8b45d1.html",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSUJ2Qm1vT1VYSmdTNTVTd2F1dXhZa252cndzaHhETHFiU1BIZDEyUEVhQTVKUktfc2J0bmZEdTl6WGRjRmhwLUFSVFlKbERZUThyVW9SaHZVWGxPekcwX3dEaVBSOFhRZHFCeTREOVBpdl9OUGhDUkM2YjE4bXN3aWw3dUJmOVpsWWt1MDZWaFVYVE0yc3F6TA?oc=5"
    ],
    "zametki": [
     {
@@ -141,6 +142,12 @@
      "zagolovok": "Vivienda, palabra del año 2026 para la FundéuRAE",
      "ssylka": "https://www.elmundo.es/cultura/2026/12/17/6b23b69f21efa0ea5e8b45d1.html",
      "vremya": "2026-12-17T10:17Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Los Mossos investigan el robo en la vivienda del jugador del Barça Koundé en Sitges - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSUJ2Qm1vT1VYSmdTNTVTd2F1dXhZa252cndzaHhETHFiU1BIZDEyUEVhQTVKUktfc2J0bmZEdTl6WGRjRmhwLUFSVFlKbERZUThyVW9SaHZVWGxPekcwX3dEaVBSOFhRZHFCeTREOVBpdl9OUGhDUkM2YjE4bXN3aWw3dUJmOVpsWWt1MDZWaFVYVE0yc3F6TA?oc=5",
+     "vremya": "2026-12-17T12:36Z"
     }
    ]
   },
@@ -177,6 +184,41 @@
      "zagolovok": "La inflación de la eurozona se modera tres décimas en noviembre, hasta el 3,7%",
      "ssylka": "https://www.expansion.com/economia/2026/12/17/inflacion-eurozona-modera-tres-decimas-noviembre-3-7.html",
      "vremya": "2026-12-17T12:10Z"
+    }
+   ]
+  },
+  {
+   "tema": "Consumo alerta de varios patés con semillas venenosas vendidos en España y otros cuatro países europeos",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "El País"
+   ],
+   "pervoe": "2026-12-17T09:24Z",
+   "poslednee": "2026-12-17T12:12Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oQ28wOE1XaHJCTDdWa00waGltV1A3c1RvQlhlLWFvTjJ4YVFUQjJlTUdPXzNLSmtoN0VfQWgyZUYtQ1o0ek9WR3NwM2dPcnZ3WDhERUlCNW9abllIZm9vYkhKZlY3eTEzazJDMEtUTUNQTWdZYl9iSU9mRQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclZoWUhqMGdZYVNFYkhMS0QyVUtjVUp3NnR1cnNnbENhQ3ljT3c5UTUwX2lOR1hiaXRWMjJEVFdQdEJNeUh3czNsLXlFZ3pudWlyMGtlVXpQUHhnRkhyS2ptcmhKUGkxWHMyaXZSXzFHWFBrQ1VEazN6UUtQWGFwQjI0Mm45OWZWSWRnYllkRjY1ZjJja2xJRENtdkNrV19WU2ZMc1B0cGZfZXhKMDdGMGs2cEFsdw?oc=5",
+    "https://elpais.com/sociedad/2026-12-17/consumo-alerta-de-varios-pates-con-semillas-venenosas-vendidos-en-espana-y-otros-cuatro-paises-europeos.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La aviación europea alerta de retrasos de hasta 3 horas por el nuevo sistema fronterizo de Schengen - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oQ28wOE1XaHJCTDdWa00waGltV1A3c1RvQlhlLWFvTjJ4YVFUQjJlTUdPXzNLSmtoN0VfQWgyZUYtQ1o0ek9WR3NwM2dPcnZ3WDhERUlCNW9abllIZm9vYkhKZlY3eTEzazJDMEtUTUNQTWdZYl9iSU9mRQ?oc=5",
+     "vremya": "2026-12-17T09:24Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Consumo alerta del potencial venenoso de patés vendidos en España y cuatro países europeos - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclZoWUhqMGdZYVNFYkhMS0QyVUtjVUp3NnR1cnNnbENhQ3ljT3c5UTUwX2lOR1hiaXRWMjJEVFdQdEJNeUh3czNsLXlFZ3pudWlyMGtlVXpQUHhnRkhyS2ptcmhKUGkxWHMyaXZSXzFHWFBrQ1VEazN6UUtQWGFwQjI0Mm45OWZWSWRnYllkRjY1ZjJja2xJRENtdkNrV19WU2ZMc1B0cGZfZXhKMDdGMGs2cEFsdw?oc=5",
+     "vremya": "2026-12-17T11:51Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Consumo alerta de varios patés con semillas venenosas vendidos en España y otros cuatro países europeos",
+     "ssylka": "https://elpais.com/sociedad/2026-12-17/consumo-alerta-de-varios-pates-con-semillas-venenosas-vendidos-en-espana-y-otros-cuatro-paises-europeos.html",
+     "vremya": "2026-12-17T12:12Z"
     }
    ]
   },
@@ -265,6 +307,106 @@
    ]
   },
   {
+   "tema": "El último pleno parlamentario de 2027, con despedidas y desencuentros tras las elecciones - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-17T12:49Z",
+   "poslednee": "2026-12-17T12:49Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNi1GS1Z6V203Qm4wbmxEbW9QLWxKRXFrSW8yejNJSHpNa21kVWp0cWpkTXNMTzFvQzVUQUtZR002Y1FOQ01hcFpxdzBzU29aSmVNUDRDTmZzUmJKaTctQUxKMkxnSEJadVBzdUN1NzlXYW9neFdvMXFuYWNZME5vWlM1Sk9FOExtVXF1c0ZZUWdQbXk5cWtpemdVVmdyOG9SX202ODJ4UGdUcnoyUFBHa2JOZmFTZlB3OVdJcjNRTjhiZw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El último pleno parlamentario de 2027, con despedidas y desencuentros tras las elecciones - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNi1GS1Z6V203Qm4wbmxEbW9QLWxKRXFrSW8yejNJSHpNa21kVWp0cWpkTXNMTzFvQzVUQUtZR002Y1FOQ01hcFpxdzBzU29aSmVNUDRDTmZzUmJKaTctQUxKMkxnSEJadVBzdUN1NzlXYW9neFdvMXFuYWNZME5vWlM1Sk9FOExtVXF1c0ZZUWdQbXk5cWtpemdVVmdyOG9SX202ODJ4UGdUcnoyUFBHa2JOZmFTZlB3OVdJcjNRTjhiZw?oc=5",
+     "vremya": "2026-12-17T12:49Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Senado de Filipinas destituye a Sara Duterte como vicepresidenta y no se podrá presentar a las elecciones de 2028",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-17T12:28Z",
+   "poslednee": "2026-12-17T12:28Z",
+   "ssylki": [
+    "https://elpais.com/internacional/2026-12-17/el-senado-de-filipinas-destituye-a-sara-duterte-como-vicepresidenta-y-no-se-podra-presentar-a-las-elecciones-de-2028.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Senado de Filipinas destituye a Sara Duterte como vicepresidenta y no se podrá presentar a las elecciones de 2028",
+     "ssylka": "https://elpais.com/internacional/2026-12-17/el-senado-de-filipinas-destituye-a-sara-duterte-como-vicepresidenta-y-no-se-podra-presentar-a-las-elecciones-de-2028.html",
+     "vremya": "2026-12-17T12:28Z"
+    }
+   ]
+  },
+  {
+   "tema": "Un anuncio de Instagram puede infectar tu iPhone sin que hagas clic en él: INCIBE alerta de una nueva amenaza",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-17T12:25Z",
+   "poslednee": "2026-12-17T12:25Z",
+   "ssylki": [
+    "https://www.20minutos.es/tecnologia/ciberseguridad/anuncio-instagram-puede-infectar-iphone-sin-hacer-clic-incibe-alerta-nueva-amenaza_7074630_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Un anuncio de Instagram puede infectar tu iPhone sin que hagas clic en él: INCIBE alerta de una nueva amenaza",
+     "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/anuncio-instagram-puede-infectar-iphone-sin-hacer-clic-incibe-alerta-nueva-amenaza_7074630_0.html",
+     "vremya": "2026-12-17T12:25Z"
+    }
+   ]
+  },
+  {
+   "tema": "🎤 Una diputada de Más Madrid versiona a Mecano para criticar los presupuestos del Gobierno de Ayuso. - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-17T12:22Z",
+   "poslednee": "2026-12-17T12:22Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YUThMWWdHVDVUSnpUQk94MG5LQklKUUNwUm9oclo0dzVQWmZlQ0VoVVlJcEtGVHNNZzJPUm91ZUpJRXh5V29tcE13eW9hbGxmbllBVjBXUzNKWE02Z09DYm1tSUYxdm95S3lETGlKUmFwSW83ZmJfWWJnNUdJbXc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "🎤 Una diputada de Más Madrid versiona a Mecano para criticar los presupuestos del Gobierno de Ayuso. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YUThMWWdHVDVUSnpUQk94MG5LQklKUUNwUm9oclo0dzVQWmZlQ0VoVVlJcEtGVHNNZzJPUm91ZUpJRXh5V29tcE13eW9hbGxmbllBVjBXUzNKWE02Z09DYm1tSUYxdm95S3lETGlKUmFwSW83ZmJfWWJnNUdJbXc?oc=5",
+     "vremya": "2026-12-17T12:22Z"
+    }
+   ]
+  },
+  {
+   "tema": "⚖️ Jesús Cintora: \"Ancianos, cuiden sus carteras: el corrupto Aldama va a hacer trabajos comunitarios en una residencia de mayores de la Orden de Santa Teresa de Calcuta\". - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-17T12:14Z",
+   "poslednee": "2026-12-17T12:14Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iUlN6TVRPbXpwcHNzWHZJZTdsWEM0TFpmb2l6aXpxWG05X3oteVpXNVdQazQ0SXNrQzhydE92WWNod1E4T3I5ZkxjMThMUFdJSHRlR0c5VW5ydElyT0FMTkVEdGN5RWVaU3gxT1pQbG9YSEFFdF95NzI5WlNqSjA?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "⚖️ Jesús Cintora: \"Ancianos, cuiden sus carteras: el corrupto Aldama va a hacer trabajos comunitarios en una residencia de mayores de la Orden de Santa Teresa de Calcuta\". - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iUlN6TVRPbXpwcHNzWHZJZTdsWEM0TFpmb2l6aXpxWG05X3oteVpXNVdQazQ0SXNrQzhydE92WWNod1E4T3I5ZkxjMThMUFdJSHRlR0c5VW5ydElyT0FMTkVEdGN5RWVaU3gxT1pQbG9YSEFFdF95NzI5WlNqSjA?oc=5",
+     "vremya": "2026-12-17T12:14Z"
+    }
+   ]
+  },
+  {
    "tema": "Nuevas bajadas: la gasolina acumula un abaratamiento del 25% y el diésel anota su nivel más bajo desde julio",
    "izdaniy": 1,
    "izdaniya": [
@@ -285,6 +427,26 @@
    ]
   },
   {
+   "tema": "Qué hacer si encuentras un defecto en tu vivienda de obra nueva: plazos, garantías y cómo reclamar a la promotora - EFE Comunica",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-17T11:57Z",
+   "poslednee": "2026-12-17T11:57Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzFpOEJHMGs1ZHhPQ1B5WmdHUEg3bnBES2xYUkZHY3BjdUlfcTBQdDZzVFJ4djVfNXR5SmJKVHFxSVpsUkFfYXJwZFR0Sm5kSWh1Rl8xUVdRSEVWSE8wQzZKZ1llZ05NR0lBS1pNZ3NZQTdjWmpLOV9SdlgzU0RrQVFUQnZUa2tFVHRpN1RrWkFxeWdkbWZWdGlkSVRSeVFOZnlEZjVqeDdVTDFCRkZEZ0dqMXRwVUJzLXgxVThMOW55aTZIdmFjdjViVHRsSE1nSFNFeVZYOA?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Qué hacer si encuentras un defecto en tu vivienda de obra nueva: plazos, garantías y cómo reclamar a la promotora - EFE Comunica",
+     "ssylka": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzFpOEJHMGs1ZHhPQ1B5WmdHUEg3bnBES2xYUkZHY3BjdUlfcTBQdDZzVFJ4djVfNXR5SmJKVHFxSVpsUkFfYXJwZFR0Sm5kSWh1Rl8xUVdRSEVWSE8wQzZKZ1llZ05NR0lBS1pNZ3NZQTdjWmpLOV9SdlgzU0RrQVFUQnZUa2tFVHRpN1RrWkFxeWdkbWZWdGlkSVRSeVFOZnlEZjVqeDdVTDFCRkZEZ0dqMXRwVUJzLXgxVThMOW55aTZIdmFjdjViVHRsSE1nSFNFeVZYOA?oc=5",
+     "vremya": "2026-12-17T11:57Z"
+    }
+   ]
+  },
+  {
    "tema": "El Gobierno afea a Feijóo que cuestione la cuentas públicas y exige responsabilidad: \"No hace ningún favor a España\"",
    "izdaniy": 1,
    "izdaniya": [
@@ -301,33 +463,6 @@
      "zagolovok": "El Gobierno afea a Feijóo que cuestione la cuentas públicas y exige responsabilidad: \"No hace ningún favor a España\"",
      "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-afea-feijoo-cuestione-cuentas-publicas-exige-responsabilidad-no-hace-ningun-favor-espana-20261217125423.html",
      "vremya": "2026-12-17T11:54Z"
-    }
-   ]
-  },
-  {
-   "tema": "Consumo alerta del potencial venenoso de patés vendidos en España y cuatro países europeos - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-17T09:24Z",
-   "poslednee": "2026-12-17T11:51Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oQ28wOE1XaHJCTDdWa00waGltV1A3c1RvQlhlLWFvTjJ4YVFUQjJlTUdPXzNLSmtoN0VfQWgyZUYtQ1o0ek9WR3NwM2dPcnZ3WDhERUlCNW9abllIZm9vYkhKZlY3eTEzazJDMEtUTUNQTWdZYl9iSU9mRQ?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclZoWUhqMGdZYVNFYkhMS0QyVUtjVUp3NnR1cnNnbENhQ3ljT3c5UTUwX2lOR1hiaXRWMjJEVFdQdEJNeUh3czNsLXlFZ3pudWlyMGtlVXpQUHhnRkhyS2ptcmhKUGkxWHMyaXZSXzFHWFBrQ1VEazN6UUtQWGFwQjI0Mm45OWZWSWRnYllkRjY1ZjJja2xJRENtdkNrV19WU2ZMc1B0cGZfZXhKMDdGMGs2cEFsdw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La aviación europea alerta de retrasos de hasta 3 horas por el nuevo sistema fronterizo de Schengen - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oQ28wOE1XaHJCTDdWa00waGltV1A3c1RvQlhlLWFvTjJ4YVFUQjJlTUdPXzNLSmtoN0VfQWgyZUYtQ1o0ek9WR3NwM2dPcnZ3WDhERUlCNW9abllIZm9vYkhKZlY3eTEzazJDMEtUTUNQTWdZYl9iSU9mRQ?oc=5",
-     "vremya": "2026-12-17T09:24Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Consumo alerta del potencial venenoso de patés vendidos en España y cuatro países europeos - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclZoWUhqMGdZYVNFYkhMS0QyVUtjVUp3NnR1cnNnbENhQ3ljT3c5UTUwX2lOR1hiaXRWMjJEVFdQdEJNeUh3czNsLXlFZ3pudWlyMGtlVXpQUHhnRkhyS2ptcmhKUGkxWHMyaXZSXzFHWFBrQ1VEazN6UUtQWGFwQjI0Mm45OWZWSWRnYllkRjY1ZjJja2xJRENtdkNrV19WU2ZMc1B0cGZfZXhKMDdGMGs2cEFsdw?oc=5",
-     "vremya": "2026-12-17T11:51Z"
     }
    ]
   },
@@ -682,26 +817,6 @@
      "zagolovok": "Aena alerta a los clientes de sus aparcamientos tras el ciberataque: desconfía de los mensajes aunque incluyan tu matrícula",
      "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/aena-alerta-clientes-aparcamientos-ciberataque-desconfia-mensajes_7074585_0.html",
      "vremya": "2026-12-17T07:44Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gran Wyoming justifica en su despedida en ‘Cara al show’ ser un “gran tenedor” de pisos: “Mis alquileres son baratos”",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-17T06:49Z",
-   "poslednee": "2026-12-17T06:49Z",
-   "ssylki": [
-    "https://elpais.com/television/2026-12-17/el-gran-wyoming-justifica-en-su-despedida-en-cara-al-show-ser-un-gran-tenedor-de-pisos-mis-alquileres-son-baratos.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Gran Wyoming justifica en su despedida en ‘Cara al show’ ser un “gran tenedor” de pisos: “Mis alquileres son baratos”",
-     "ssylka": "https://elpais.com/television/2026-12-17/el-gran-wyoming-justifica-en-su-despedida-en-cara-al-show-ser-un-gran-tenedor-de-pisos-mis-alquileres-son-baratos.html",
-     "vremya": "2026-12-17T06:49Z"
     }
    ]
   }
