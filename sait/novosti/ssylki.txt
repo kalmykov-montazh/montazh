@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+17.12 Регуляризация полмиллиона новых работников | https://kalmykovgroup.com/novosti/2026-12-17-posle-regulyarizatsii-ofitsialno-rabotayut-544-810-chelovek | полная
 17.12 Ставка ЕЦБ | https://kalmykovgroup.com/novosti/2026-12-17-etsb-podnyal-stavku-do-2-75-tretiy-raz-za-2026-god | полная
 17.12 Взносы автономов 2027 заморожены | https://kalmykovgroup.com/novosti/2026-12-17-vznos-avtonoma-v-2027-godu-pochti-ne-menyaetsya-206-53-v-mes | полная
 16.12 Суд ЕС временные бюджетники | https://kalmykovgroup.com/novosti/2026-12-16-evrosoyuz-suditsya-s-ispaniey-iz-za-1-mln-vremennyh-byudzhet | полная
@@ -38,4 +39,3 @@
 03.12 Бензин минус 6 центов | https://kalmykovgroup.com/novosti/2026-12-03-litr-benzina-za-nedelyu-podeshevel-na-6-tsentov-uzhe-1-497 | коротко
 03.12 Новая аренда плюс 6 процентов | https://kalmykovgroup.com/novosti/2026-12-03-snyat-novuyu-kvartiru-za-god-stalo-dorozhe-na-6 | полная
 02.12 Очередь на операцию 900 тысяч | https://kalmykovgroup.com/novosti/2026-12-02-ochered-na-operatsiyu-v-ispanii-vyrosla-pochti-do-900-tysyac | полная
-02.12 Скидка на свет социальный тариф | https://kalmykovgroup.com/novosti/2026-12-02-skidka-na-svet-dlya-uyazvimyh-semey-s-yanvarya-mozhet-upast | коротко
