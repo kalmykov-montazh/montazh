@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-17T20:02Z",
+ "obnovleno": "2026-12-17T20:22Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 14 свежих",
-  "RTVE: 6 подходящих из 100 свежих",
-  "El País: 3 подходящих из 8 свежих",
-  "El Mundo: 0 подходящих из 12 свежих",
+  "EFE: 1 подходящих из 15 свежих",
+  "RTVE: 4 подходящих из 74 свежих",
+  "El País: 3 подходящих из 9 свежих",
+  "El Mundo: 0 подходящих из 9 свежих",
   "20minutos: 2 подходящих из 14 свежих",
   "Europa Press: 1 подходящих из 3 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
@@ -161,48 +161,6 @@
      "zagolovok": "El Congreso de EE.UU. anula el veto de Trump a la publicación de todos los papeles de Epstein - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMURKYTFZeVZZTzZBU0g0dmhpT0E5eGllenZBRmYzVkhOMGQ0dGdSUHVYNk9iS2Y1ZlFuUVVWS3RYSjVGOHFZMENDdTRQWmlmSDg3VWxlaVY3cG9NT3FpSlJDT01tRXROd3lGbkVqQmEzRGJBQ0tOS1Zra1Mtc2Y3Y1R1bzNOZFd4LVFtREczal9IZE1wUlhxemx6UklPQnJQNWtqTGtSZzVoMVlBYm43WHJBbVFYekhVeE5LUGRUdDRDY2xBTzk1VUl1eVNoODI5cG9Z?oc=5",
      "vremya": "2026-12-17T19:39Z"
-    }
-   ]
-  },
-  {
-   "tema": "💸Paqui denuncia que el constructor que contrató para reformar una vivienda le ha estafado 21.000€, afirma que le ha arruinado su jubilación. - RTVE Stories",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T14:11Z",
-   "poslednee": "2026-12-17T16:21Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzZOZmRWbENFWDZGcHlBU3ZTV1pndENUWU1rR25BanFIU1VpWS1tR0RUTE1LRlU2MjcyTFB0bmtPY1pORnA1ajRvTDE2R29neWVqR3BicWVpUHNRUlA1V1lOdmV4QjBxNUNDTFRVUmVXRTNtXzVTRENVTk81bUxwLURn?oc=5",
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTFVaUHFpVTRaWUVhTExIV1ptUjNyZG0wRWNOMnYydmZjV1Jmd2tFQUlHbWpxRmJKcEs3b3JvbTJjcGdkUmlKOEFSMURxenl2SGpuYVBDVXNCVFhFdXVyLVVvdkhaTTFjdENxc3gzdlRfWDJ6bTBGY3loT0ZvZHRKMGxXQVk3NFJYN0lzWk1fSDdvSUlWbGhOYzJ6bG9WZ3VzdlRuZFFTcnBnNjlocGFiSXRDTTlBS2c?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZE9ZTnBOVl8xei1JbFAwWHZwV0YwVVp0akZYbm1kRzN4b1FGa3ptV1R3YmZwalcyZ2J3cVRTZmwxMGtpZ2JQRnMxQm9iQm9hWm5aX095VG9ndl9vZW5ka1FpODhkUjJiTnMxV3FIX0RNcTZrd0VfRXgyU0NJbEVKNmNjR2s4elJDcmZyZjg0RUpqWUhnTmYwc0dZR0o?oc=5",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMnZwbHI0WEdZSDEzd2dabVhJbVNuY1NtUm1sM3M5RGRhMlhFNGVuY0l3bFMwdVFNQnJ0Z3RCeTFlMWFOZmlXU05FdHRmQUN6N3dULVlXRnlGREs3TFJYZFQ1OV9KZms4VXk4ZDJEZFVxejN0Wm9BeFJFR1FBc3hQcXZTX2I0NW5W?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Vivienda, palabra del año 2026 para la FundéuRAE - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzZOZmRWbENFWDZGcHlBU3ZTV1pndENUWU1rR25BanFIU1VpWS1tR0RUTE1LRlU2MjcyTFB0bmtPY1pORnA1ajRvTDE2R29neWVqR3BicWVpUHNRUlA1V1lOdmV4QjBxNUNDTFRVUmVXRTNtXzVTRENVTk81bUxwLURn?oc=5",
-     "vremya": "2026-12-17T14:11Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La vivienda vacacional vuelve a crecer en Canarias tras diez meses de descensos - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTFVaUHFpVTRaWUVhTExIV1ptUjNyZG0wRWNOMnYydmZjV1Jmd2tFQUlHbWpxRmJKcEs3b3JvbTJjcGdkUmlKOEFSMURxenl2SGpuYVBDVXNCVFhFdXVyLVVvdkhaTTFjdENxc3gzdlRfWDJ6bTBGY3loT0ZvZHRKMGxXQVk3NFJYN0lzWk1fSDdvSUlWbGhOYzJ6bG9WZ3VzdlRuZFFTcnBnNjlocGFiSXRDTTlBS2c?oc=5",
-     "vremya": "2026-12-17T14:18Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "'VIVIENDA' es la palabra del año 2026 para la FundéuRAE. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZE9ZTnBOVl8xei1JbFAwWHZwV0YwVVp0akZYbm1kRzN4b1FGa3ptV1R3YmZwalcyZ2J3cVRTZmwxMGtpZ2JQRnMxQm9iQm9hWm5aX095VG9ndl9vZW5ka1FpODhkUjJiTnMxV3FIX0RNcTZrd0VfRXgyU0NJbEVKNmNjR2s4elJDcmZyZjg0RUpqWUhnTmYwc0dZR0o?oc=5",
-     "vremya": "2026-12-17T15:06Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "💸Paqui denuncia que el constructor que contrató para reformar una vivienda le ha estafado 21.000€, afirma que le ha arruinado su jubilación. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMnZwbHI0WEdZSDEzd2dabVhJbVNuY1NtUm1sM3M5RGRhMlhFNGVuY0l3bFMwdVFNQnJ0Z3RCeTFlMWFOZmlXU05FdHRmQUN6N3dULVlXRnlGREs3TFJYZFQ1OV9KZms4VXk4ZDJEZFVxejN0Wm9BeFJFR1FBc3hQcXZTX2I0NW5W?oc=5",
-     "vremya": "2026-12-17T16:21Z"
     }
    ]
   },
@@ -477,6 +435,33 @@
      "zagolovok": "Nieva en todas las cotas de la estación de Sierra Nevada, con espesores de hasta 40 cm - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdHlUX0V2UlRLVjlBRzh5MjltZnRPd2lWdWVpRjZIQ2JpaUFTMGlPMXJmUm1SRFUxZGY0Sk9lQUZfX05WWGdnU3FvaHBRUk9TMHVObE04V1RMUTB4SFZpcUYxUXZ5ZUVrTm5Mc2c4TDc1WUh1SDFEV0dKMVZ4X1Z0c3lOMldsS1FROVAweS1sNnJqNmp1VkM1Z1J4RV9zTG9TdGdxQnc3VE1tTzNYNzJTZ2kzNjBOZGk5NVhSaVd0NGU?oc=5",
      "vremya": "2026-12-17T16:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "💸Paqui denuncia que el constructor que contrató para reformar una vivienda le ha estafado 21.000€, afirma que le ha arruinado su jubilación. - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-17T15:06Z",
+   "poslednee": "2026-12-17T16:21Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZE9ZTnBOVl8xei1JbFAwWHZwV0YwVVp0akZYbm1kRzN4b1FGa3ptV1R3YmZwalcyZ2J3cVRTZmwxMGtpZ2JQRnMxQm9iQm9hWm5aX095VG9ndl9vZW5ka1FpODhkUjJiTnMxV3FIX0RNcTZrd0VfRXgyU0NJbEVKNmNjR2s4elJDcmZyZjg0RUpqWUhnTmYwc0dZR0o?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMnZwbHI0WEdZSDEzd2dabVhJbVNuY1NtUm1sM3M5RGRhMlhFNGVuY0l3bFMwdVFNQnJ0Z3RCeTFlMWFOZmlXU05FdHRmQUN6N3dULVlXRnlGREs3TFJYZFQ1OV9KZms4VXk4ZDJEZFVxejN0Wm9BeFJFR1FBc3hQcXZTX2I0NW5W?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "'VIVIENDA' es la palabra del año 2026 para la FundéuRAE. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZE9ZTnBOVl8xei1JbFAwWHZwV0YwVVp0akZYbm1kRzN4b1FGa3ptV1R3YmZwalcyZ2J3cVRTZmwxMGtpZ2JQRnMxQm9iQm9hWm5aX095VG9ndl9vZW5ka1FpODhkUjJiTnMxV3FIX0RNcTZrd0VfRXgyU0NJbEVKNmNjR2s4elJDcmZyZjg0RUpqWUhnTmYwc0dZR0o?oc=5",
+     "vremya": "2026-12-17T15:06Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "💸Paqui denuncia que el constructor que contrató para reformar una vivienda le ha estafado 21.000€, afirma que le ha arruinado su jubilación. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMnZwbHI0WEdZSDEzd2dabVhJbVNuY1NtUm1sM3M5RGRhMlhFNGVuY0l3bFMwdVFNQnJ0Z3RCeTFlMWFOZmlXU05FdHRmQUN6N3dULVlXRnlGREs3TFJYZFQ1OV9KZms4VXk4ZDJEZFVxejN0Wm9BeFJFR1FBc3hQcXZTX2I0NW5W?oc=5",
+     "vremya": "2026-12-17T16:21Z"
     }
    ]
   },
