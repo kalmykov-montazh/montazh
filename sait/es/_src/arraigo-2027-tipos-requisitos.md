@@ -36,7 +36,7 @@ Es la gran novedad. Sirve para quien tuvo una autorización de residencia en los
 
 ## Arraigo familiar
 
-Sirve, entre otros casos, para familiares directos de ciudadanos españoles y para padres de menores españoles. No exige tiempo mínimo en España y la autorización dura 5 años.
+Con el nuevo Reglamento quedó para dos casos ligados a ciudadanos de la UE, del Espacio Económico Europeo o de Suiza: el padre, la madre o el tutor de un menor de esos países que vive en España, y la persona que cuida a un familiar europeo con discapacidad. Si tu familia es española, te corresponde otro trámite, la residencia de familiar de persona con nacionalidad española. No exige tiempo mínimo en España y la autorización dura 5 años.
 
 ## Errores que más solicitudes tumban
 

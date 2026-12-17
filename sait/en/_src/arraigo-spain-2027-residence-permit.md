@@ -26,7 +26,7 @@ It is for someone who has been in Spain for 2 years without a contract. Either y
 
 ## Training, second chance and family arraigo
 
-The socioformativo arraigo is for someone with 2 years in Spain who enrols in a recognised course, such as vocational training. The second chance arraigo is for someone who held a residence permit in the last 2 years and could not renew it for reasons that are not serious. The family arraigo covers, among others, close relatives of Spanish citizens and parents of Spanish children. It needs no minimum time in Spain and lasts 5 years.
+The socioformativo arraigo is for someone with 2 years in Spain who enrols in a recognised course, such as vocational training. The second chance arraigo is for someone who held a residence permit in the last 2 years and could not renew it for reasons that are not serious. Under the new regulation the family arraigo covers two cases linked to EU, EEA or Swiss citizens: the parent or guardian of a child from those countries living in Spain, and the person needed to care for a European relative with a disability. If your family is Spanish, you apply for a different permit, the residence for relatives of Spanish citizens. It needs no minimum time in Spain and lasts 5 years.
 
 ## Common mistakes
 
