@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-17T19:02Z",
+ "obnovleno": "2026-12-17T19:22Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 20 свежих",
+  "EFE: 3 подходящих из 19 свежих",
   "RTVE: 4 подходящих из 100 свежих",
-  "El País: 4 подходящих из 13 свежих",
-  "El Mundo: 1 подходящих из 7 свежих",
-  "20minutos: 1 подходящих из 11 свежих",
-  "Europa Press: 3 подходящих из 4 свежих",
+  "El País: 2 подходящих из 7 свежих",
+  "El Mundo: 0 подходящих из 12 свежих",
+  "20minutos: 1 подходящих из 14 свежих",
+  "Europa Press: 2 подходящих из 3 свежих",
   "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
@@ -121,49 +121,6 @@
    ]
   },
   {
-   "tema": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como apunta la UCO",
-   "izdaniy": 3,
-   "izdaniya": [
-    "20minutos",
-    "El País",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-17T13:22Z",
-   "poslednee": "2026-12-17T14:30Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/empresario-imputado-caso-cloacas-perez-dolset-niega-los-encuentros-con-pedro-sanchez-reunion-moncloa-no-existio_7074809_0.html",
-    "https://www.europapress.es/nacional/noticia-empresario-perez-dolset-niega-encuentro-sanchez-moncloa-apunta-uco-reunion-no-existio-20261217145249.html",
-    "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
-    "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El empresario imputado en el caso cloacas Pérez Dolset niega los encuentros con Pedro Sánchez: \"La reunión en Moncloa no existió\"",
-     "ssylka": "https://www.20minutos.es/nacional/empresario-imputado-caso-cloacas-perez-dolset-niega-los-encuentros-con-pedro-sanchez-reunion-moncloa-no-existio_7074809_0.html",
-     "vremya": "2026-12-17T13:22Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El empresario Pérez Dolset niega un encuentro con Sánchez en Moncloa, como apunta la UCO: \"La reunión no existió\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-empresario-perez-dolset-niega-encuentro-sanchez-moncloa-apunta-uco-reunion-no-existio-20261217145249.html",
-     "vremya": "2026-12-17T13:52Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como asegura la UCO",
-     "ssylka": "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
-     "vremya": "2026-12-17T14:30Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como apunta la UCO",
-     "ssylka": "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
-     "vremya": "2026-12-17T14:30Z"
-    }
-   ]
-  },
-  {
    "tema": "💸Paqui denuncia que el constructor que contrató para reformar una vivienda le ha estafado 21.000€, afirma que le ha arruinado su jubilación. - RTVE Stories",
    "izdaniy": 2,
    "izdaniya": [
@@ -206,30 +163,37 @@
    ]
   },
   {
-   "tema": "El BCE sube los tipos de interés en 25 puntos básicos, hasta el 2,75 %, por la inflación - EFE - Agencia de noticias",
+   "tema": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como apunta la UCO",
    "izdaniy": 2,
    "izdaniya": [
-    "20minutos",
-    "EFE"
+    "El País",
+    "Europa Press"
    ],
-   "pervoe": "2026-12-17T13:21Z",
-   "poslednee": "2026-12-17T13:30Z",
+   "pervoe": "2026-12-17T13:52Z",
+   "poslednee": "2026-12-17T14:30Z",
    "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/bce-sube-los-tipos-interes-por-tercera-vez-ano-los-situa-2-75-prever-una-inflacion-mas-alta_7074822_0.html",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNclBVdGc3OTZJRE5qdEFfUFMtX1BBYnJILVlGUUY4T1pUbERMVENyRTVxNmhobXNpUi0xYlpIU3FFd3N3SFM0bl9MbkJoSkhLTmdUYzJuOUcyZndJN2MzZkFscGdOc1Z3NFhUeGdSNGw3LU1qMGctUkc1NE1xem15NVdoa2d4MmFaSXBMbHI3NVlrQVllNXoyMlhVWmRfOTF2QkRj?oc=5"
+    "https://www.europapress.es/nacional/noticia-empresario-perez-dolset-niega-encuentro-sanchez-moncloa-apunta-uco-reunion-no-existio-20261217145249.html",
+    "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
+    "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html"
    ],
    "zametki": [
     {
-     "izd": "20minutos",
-     "zagolovok": "El BCE sube los tipos por tercera vez en el año y los sitúa en el 2,75% al prever una inflación más alta",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bce-sube-los-tipos-interes-por-tercera-vez-ano-los-situa-2-75-prever-una-inflacion-mas-alta_7074822_0.html",
-     "vremya": "2026-12-17T13:21Z"
+     "izd": "Europa Press",
+     "zagolovok": "El empresario Pérez Dolset niega un encuentro con Sánchez en Moncloa, como apunta la UCO: \"La reunión no existió\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-empresario-perez-dolset-niega-encuentro-sanchez-moncloa-apunta-uco-reunion-no-existio-20261217145249.html",
+     "vremya": "2026-12-17T13:52Z"
     },
     {
-     "izd": "EFE",
-     "zagolovok": "El BCE sube los tipos de interés en 25 puntos básicos, hasta el 2,75 %, por la inflación - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNclBVdGc3OTZJRE5qdEFfUFMtX1BBYnJILVlGUUY4T1pUbERMVENyRTVxNmhobXNpUi0xYlpIU3FFd3N3SFM0bl9MbkJoSkhLTmdUYzJuOUcyZndJN2MzZkFscGdOc1Z3NFhUeGdSNGw3LU1qMGctUkc1NE1xem15NVdoa2d4MmFaSXBMbHI3NVlrQVllNXoyMlhVWmRfOTF2QkRj?oc=5",
-     "vremya": "2026-12-17T13:30Z"
+     "izd": "El País",
+     "zagolovok": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como asegura la UCO",
+     "ssylka": "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
+     "vremya": "2026-12-17T14:30Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como apunta la UCO",
+     "ssylka": "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
+     "vremya": "2026-12-17T14:30Z"
     }
    ]
   },
@@ -281,7 +245,7 @@
    ]
   },
   {
-   "tema": "Aena, SEUR, Milanuncios, Redsys, LaLiga y ahora Hacienda: qué datos han podido robarte tras los hackeos",
+   "tema": "Aena, SEUR, Milanuncios, Redsys, LaLiga, Booking y ahora Hacienda: qué datos han podido robarte tras los hackeos",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -289,12 +253,19 @@
    "pervoe": "2026-12-17T18:37Z",
    "poslednee": "2026-12-17T18:37Z",
    "ssylki": [
+    "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-espana-hacienda-aena-seur-milanuncios-redsys-laliga-datos-expuestos_7075009_0.html",
     "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-espana-hacienda-aena-seur-milanuncios-redsys-laliga-datos-expuestos_7075009_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "Aena, SEUR, Milanuncios, Redsys, LaLiga y ahora Hacienda: qué datos han podido robarte tras los hackeos",
+     "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-espana-hacienda-aena-seur-milanuncios-redsys-laliga-datos-expuestos_7075009_0.html",
+     "vremya": "2026-12-17T18:37Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Aena, SEUR, Milanuncios, Redsys, LaLiga, Booking y ahora Hacienda: qué datos han podido robarte tras los hackeos",
      "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-espana-hacienda-aena-seur-milanuncios-redsys-laliga-datos-expuestos_7075009_0.html",
      "vremya": "2026-12-17T18:37Z"
     }
@@ -533,19 +504,12 @@
    "izdaniya": [
     "El Mundo"
    ],
-   "pervoe": "2026-12-17T13:20Z",
+   "pervoe": "2026-12-17T13:40Z",
    "poslednee": "2026-12-17T13:40Z",
    "ssylki": [
-    "https://www.elmundo.es/economia/2026/12/17/6b23ddbf21efa0de548b457d.html",
     "https://www.elmundo.es/economia/2026/12/17/6b23ddbf21efa0de548b457d.html"
    ],
    "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El  BCE  sube el precio del dinero al 2,75%, maximo de los últimos dos años, para frenar el avance de la inflación",
-     "ssylka": "https://www.elmundo.es/economia/2026/12/17/6b23ddbf21efa0de548b457d.html",
-     "vremya": "2026-12-17T13:20Z"
-    },
     {
      "izd": "El Mundo",
      "zagolovok": "El  BCE  sube el precio del dinero al 2,75%, el máximo de los últimos dos años, para frenar el avance de la inflación",
@@ -655,6 +619,26 @@
    ]
   },
   {
+   "tema": "El BCE sube los tipos de interés en 25 puntos básicos, hasta el 2,75 %, por la inflación - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-17T13:30Z",
+   "poslednee": "2026-12-17T13:30Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNclBVdGc3OTZJRE5qdEFfUFMtX1BBYnJILVlGUUY4T1pUbERMVENyRTVxNmhobXNpUi0xYlpIU3FFd3N3SFM0bl9MbkJoSkhLTmdUYzJuOUcyZndJN2MzZkFscGdOc1Z3NFhUeGdSNGw3LU1qMGctUkc1NE1xem15NVdoa2d4MmFaSXBMbHI3NVlrQVllNXoyMlhVWmRfOTF2QkRj?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El BCE sube los tipos de interés en 25 puntos básicos, hasta el 2,75 %, por la inflación - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNclBVdGc3OTZJRE5qdEFfUFMtX1BBYnJILVlGUUY4T1pUbERMVENyRTVxNmhobXNpUi0xYlpIU3FFd3N3SFM0bl9MbkJoSkhLTmdUYzJuOUcyZndJN2MzZkFscGdOc1Z3NFhUeGdSNGw3LU1qMGctUkc1NE1xem15NVdoa2d4MmFaSXBMbHI3NVlrQVllNXoyMlhVWmRfOTF2QkRj?oc=5",
+     "vremya": "2026-12-17T13:30Z"
+    }
+   ]
+  },
+  {
    "tema": "Una jueza frena el proceso para extinguir la Fundación Franco tras la suspensión cautelar de la resolución del Gobierno",
    "izdaniy": 1,
    "izdaniya": [
@@ -671,26 +655,6 @@
      "zagolovok": "Una jueza frena el proceso para extinguir la Fundación Franco tras la suspensión cautelar de la resolución del Gobierno",
      "ssylka": "https://www.europapress.es/nacional/noticia-jueza-frena-proceso-extinguir-fundacion-franco-suspension-cautelar-resolucion-gobierno-20261217142839.html",
      "vremya": "2026-12-17T13:28Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno de Cantabria retirará al exciclista Óscar Freire el título de hijo predilecto tras la presunta agresión a su exmujer",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-17T13:15Z",
-   "poslednee": "2026-12-17T13:15Z",
-   "ssylki": [
-    "https://www.20minutos.es/deportes/futbol/gobierno-cantabria-retirara-exciclista-oscar-freire-titulo-hijo-predilecto-tras-presunta-agresion-su-exmujer_7074813_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno de Cantabria retirará al exciclista Óscar Freire el título de hijo predilecto tras la presunta agresión a su exmujer",
-     "ssylka": "https://www.20minutos.es/deportes/futbol/gobierno-cantabria-retirara-exciclista-oscar-freire-titulo-hijo-predilecto-tras-presunta-agresion-su-exmujer_7074813_0.html",
-     "vremya": "2026-12-17T13:15Z"
     }
    ]
   }
