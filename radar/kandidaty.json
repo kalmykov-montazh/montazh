@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-17T21:03Z",
+ "obnovleno": "2026-12-17T21:23Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 22 свежих",
-  "RTVE: 4 подходящих из 67 свежих",
+  "EFE: 2 подходящих из 21 свежих",
+  "RTVE: 1 подходящих из 94 свежих",
   "El País: 0 подходящих из 3 свежих",
-  "El Mundo: 0 подходящих из 11 свежих",
-  "20minutos: 2 подходящих из 11 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "El Mundo: 0 подходящих из 7 свежих",
+  "20minutos: 3 подходящих из 12 свежих",
+  "Europa Press: 0 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -161,6 +161,26 @@
      "zagolovok": "Gobierno, PP y Vox se emplazan a nuevas reuniones sobre economía y política exterior para el traspaso de poderes",
      "ssylka": "https://elpais.com/espana/2026-12-17/gobierno-pp-y-vox-se-emplazan-a-nuevas-reuniones-sobre-economia-y-politica-exterior-para-el-traspaso-de-poderes.html",
      "vremya": "2026-12-17T18:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "Jorge Buxadé niega que haya habido un registro: \"La Policía no ha abierto ningún cajón ni se ha llevado cajas\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-17T20:59Z",
+   "poslednee": "2026-12-17T20:59Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/jorge-buxade-niega-que-haya-habido-un-registro-sede-vox-policia-no-ha-abierto-ningun-cajon-no-se-ha-llevado-cajas_7075052_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Jorge Buxadé niega que haya habido un registro: \"La Policía no ha abierto ningún cajón ni se ha llevado cajas\"",
+     "ssylka": "https://www.20minutos.es/nacional/jorge-buxade-niega-que-haya-habido-un-registro-sede-vox-policia-no-ha-abierto-ningun-cajon-no-se-ha-llevado-cajas_7075052_0.html",
+     "vremya": "2026-12-17T20:59Z"
     }
    ]
   },
@@ -484,19 +504,12 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-17T15:06Z",
+   "pervoe": "2026-12-17T16:21Z",
    "poslednee": "2026-12-17T16:21Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZE9ZTnBOVl8xei1JbFAwWHZwV0YwVVp0akZYbm1kRzN4b1FGa3ptV1R3YmZwalcyZ2J3cVRTZmwxMGtpZ2JQRnMxQm9iQm9hWm5aX095VG9ndl9vZW5ka1FpODhkUjJiTnMxV3FIX0RNcTZrd0VfRXgyU0NJbEVKNmNjR2s4elJDcmZyZjg0RUpqWUhnTmYwc0dZR0o?oc=5",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMnZwbHI0WEdZSDEzd2dabVhJbVNuY1NtUm1sM3M5RGRhMlhFNGVuY0l3bFMwdVFNQnJ0Z3RCeTFlMWFOZmlXU05FdHRmQUN6N3dULVlXRnlGREs3TFJYZFQ1OV9KZms4VXk4ZDJEZFVxejN0Wm9BeFJFR1FBc3hQcXZTX2I0NW5W?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "'VIVIENDA' es la palabra del año 2026 para la FundéuRAE. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZE9ZTnBOVl8xei1JbFAwWHZwV0YwVVp0akZYbm1kRzN4b1FGa3ptV1R3YmZwalcyZ2J3cVRTZmwxMGtpZ2JQRnMxQm9iQm9hWm5aX095VG9ndl9vZW5ka1FpODhkUjJiTnMxV3FIX0RNcTZrd0VfRXgyU0NJbEVKNmNjR2s4elJDcmZyZjg0RUpqWUhnTmYwc0dZR0o?oc=5",
-     "vremya": "2026-12-17T15:06Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "💸Paqui denuncia que el constructor que contrató para reformar una vivienda le ha estafado 21.000€, afirma que le ha arruinado su jubilación. - RTVE Stories",
@@ -542,26 +555,6 @@
      "zagolovok": "Bellido augura nerviosismo y crispación ante las próximas elecciones de mayo - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNmQ1QUhXb04ydFR6R3kycnJjckhtVzRjWTlyeDBVUlJVTWpDeDhGYTRBRFJZUjBBcUZtRG52QWxaa0xRMFJMZjdqWURCVmNVNjQ1YTVERFIxR0pLMTZKV1l6Sl90QnJSV2F2VGRFWlUwS0MxZThUT3NaNDNORjRkZmtfcw?oc=5",
      "vremya": "2026-12-17T15:36Z"
-    }
-   ]
-  },
-  {
-   "tema": "❌Suciedad, crisis de asma, acumulación de polvo, así están los menores de algunos colegios de Bilbao tras los 86 días seguidos de huelga de las trabajadoras de la limpieza municipal. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T15:19Z",
-   "poslednee": "2026-12-17T15:19Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb20yaTdVdmZ6d0pXb1BOeWY0LTVDVngtTUJMaHRjRlVzVjdtLTlMVGhyVjZDUlFYcUE2ZDZLOGJxbkNTMHA3ZVJKZGpzUXY3NkRCTWt4MTRkZVV4TjQ4RmJMa0UtcFMza3N4VldjOXViYnFmdDU3VHFUaVg2dGxVajVBWktLdm9T?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "❌Suciedad, crisis de asma, acumulación de polvo, así están los menores de algunos colegios de Bilbao tras los 86 días seguidos de huelga de las trabajadoras de la limpieza municipal. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb20yaTdVdmZ6d0pXb1BOeWY0LTVDVngtTUJMaHRjRlVzVjdtLTlMVGhyVjZDUlFYcUE2ZDZLOGJxbkNTMHA3ZVJKZGpzUXY3NkRCTWt4MTRkZVV4TjQ4RmJMa0UtcFMza3N4VldjOXViYnFmdDU3VHFUaVg2dGxVajVBWktLdm9T?oc=5",
-     "vremya": "2026-12-17T15:19Z"
     }
    ]
   }
