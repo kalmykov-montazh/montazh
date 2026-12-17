@@ -10,6 +10,9 @@ Mucha gente llega a España con una carrera terminada y pasa años trabajando en
 
 El 28 de noviembre de 2026 el BOE publicó el Real Decreto 1074/2026. Sustituye al Real Decreto 889/2022 y entra en vigor el 17 de enero de 2027.
 
+
+> Desde el 22 de octubre de 2026 el ministerio no admite solicitudes nuevas de homologación ni de equivalencia, porque está pasando a un nuevo sistema electrónico. Los expedientes que ya estaban en marcha siguen su curso. Mientras se abre el nuevo sistema, prepara el título, el certificado de notas con horas, las apostillas y las traducciones para presentar en cuanto se pueda.
+
 ## Homologación o equivalencia
 
 Son dos trámites distintos, y elegir el correcto ahorra meses. La homologación da a tu título los mismos efectos que el título español. Es obligatoria cuando quieres trabajar en una profesión regulada, como medicina, enfermería, farmacia, arquitectura, las ingenierías reguladas o profesor de secundaria.

@@ -10,6 +10,9 @@ Many people move to Spain with a university degree and spend years working in an
 
 On 28 November 2026 the official gazette BOE published Royal Decree 1074/2026. It replaces Royal Decree 889/2022 and comes into force on 17 January 2027.
 
+
+> Since 22 October 2026 the ministry has not been accepting new homologación or equivalencia applications, because it is moving to a new online system. Applications already in progress carry on as normal. While you wait, get your degree, your transcript with hours, the apostilles and the translations ready, so you can apply as soon as it reopens.
+
 ## Homologación or equivalencia
 
 These are two different procedures, and choosing the right one saves months. Homologación gives your degree the same effect as a Spanish one. You need it for a regulated profession such as medicine, nursing, pharmacy, architecture, regulated engineering or secondary school teaching.
