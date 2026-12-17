@@ -1,15 +1,14 @@
 {
- "obnovleno": "2026-12-17T18:01Z",
+ "obnovleno": "2026-12-17T18:21Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "EFE: 0 подходящих из 0 свежих",
+  "EFE: 4 подходящих из 28 свежих",
   "RTVE: 2 подходящих из 100 свежих",
-  "El País: 3 подходящих из 17 свежих",
-  "El Mundo: 1 подходящих из 9 свежих",
-  "20minutos: 0 подходящих из 12 свежих",
-  "Europa Press: 2 подходящих из 3 свежих",
-  "Expansión: 1 подходящих из 1 свежих"
+  "El País: 3 подходящих из 15 свежих",
+  "El Mundo: 1 подходящих из 8 свежих",
+  "20minutos: 0 подходящих из 11 свежих",
+  "Europa Press: 3 подходящих из 4 свежих",
+  "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
   {
@@ -231,6 +230,26 @@
      "zagolovok": "El BCE sube los tipos de interés en 25 puntos básicos, hasta el 2,75 %, por la inflación - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNclBVdGc3OTZJRE5qdEFfUFMtX1BBYnJILVlGUUY4T1pUbERMVENyRTVxNmhobXNpUi0xYlpIU3FFd3N3SFM0bl9MbkJoSkhLTmdUYzJuOUcyZndJN2MzZkFscGdOc1Z3NFhUeGdSNGw3LU1qMGctUkc1NE1xem15NVdoa2d4MmFaSXBMbHI3NVlrQVllNXoyMlhVWmRfOTF2QkRj?oc=5",
      "vremya": "2026-12-17T13:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "No es Netanyahu en un centro comercial \"desesperado\" tras perder el Gobierno de Israel, es un vídeo antiguo - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-17T17:58Z",
+   "poslednee": "2026-12-17T17:58Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxONVVNdHVQODJSMmkyNGZBUkxoV2tFQlRRNUh4SU1QZXUwOFFqblNzQ3RTb0Q3VVNSb0hCYzVZQkh2WVBjeXFTOFJ5dGhGMmJZS2txa1RMRHpRM2tqLTBXc2k3WkdsclNJbFFrZmVqTFNjc1l3UHJVNFd6czg3SGVFNEFhY3NuWUlkWmh5cEpMZGZCQlpvTU5FbGRCUm95N1NDNnpCcjJBMlpsUHZxQThfU203Y1RETXJRU0NFQV9B?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "No es Netanyahu en un centro comercial \"desesperado\" tras perder el Gobierno de Israel, es un vídeo antiguo - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONVVNdHVQODJSMmkyNGZBUkxoV2tFQlRRNUh4SU1QZXUwOFFqblNzQ3RTb0Q3VVNSb0hCYzVZQkh2WVBjeXFTOFJ5dGhGMmJZS2txa1RMRHpRM2tqLTBXc2k3WkdsclNJbFFrZmVqTFNjc1l3UHJVNFd6czg3SGVFNEFhY3NuWUlkWmh5cEpMZGZCQlpvTU5FbGRCUm95N1NDNnpCcjJBMlpsUHZxQThfU203Y1RETXJRU0NFQV9B?oc=5",
+     "vremya": "2026-12-17T17:58Z"
     }
    ]
   },
@@ -713,86 +732,6 @@
      "zagolovok": "Un anuncio de Instagram puede infectar tu iPhone sin que hagas clic en él: INCIBE alerta de una nueva amenaza",
      "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/anuncio-instagram-puede-infectar-iphone-sin-hacer-clic-incibe-alerta-nueva-amenaza_7074630_0.html",
      "vremya": "2026-12-17T12:25Z"
-    }
-   ]
-  },
-  {
-   "tema": "⚖️ Jesús Cintora: \"Ancianos, cuiden sus carteras: el corrupto Aldama va a hacer trabajos comunitarios en una residencia de mayores de la Orden de Santa Teresa de Calcuta\". - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T12:14Z",
-   "poslednee": "2026-12-17T12:14Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iUlN6TVRPbXpwcHNzWHZJZTdsWEM0TFpmb2l6aXpxWG05X3oteVpXNVdQazQ0SXNrQzhydE92WWNod1E4T3I5ZkxjMThMUFdJSHRlR0c5VW5ydElyT0FMTkVEdGN5RWVaU3gxT1pQbG9YSEFFdF95NzI5WlNqSjA?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "⚖️ Jesús Cintora: \"Ancianos, cuiden sus carteras: el corrupto Aldama va a hacer trabajos comunitarios en una residencia de mayores de la Orden de Santa Teresa de Calcuta\". - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iUlN6TVRPbXpwcHNzWHZJZTdsWEM0TFpmb2l6aXpxWG05X3oteVpXNVdQazQ0SXNrQzhydE92WWNod1E4T3I5ZkxjMThMUFdJSHRlR0c5VW5ydElyT0FMTkVEdGN5RWVaU3gxT1pQbG9YSEFFdF95NzI5WlNqSjA?oc=5",
-     "vremya": "2026-12-17T12:14Z"
-    }
-   ]
-  },
-  {
-   "tema": "Consumo alerta de varios patés con semillas venenosas vendidos en España y otros cuatro países europeos",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-17T12:12Z",
-   "poslednee": "2026-12-17T12:12Z",
-   "ssylki": [
-    "https://elpais.com/sociedad/2026-12-17/consumo-alerta-de-varios-pates-con-semillas-venenosas-vendidos-en-espana-y-otros-cuatro-paises-europeos.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Consumo alerta de varios patés con semillas venenosas vendidos en España y otros cuatro países europeos",
-     "ssylka": "https://elpais.com/sociedad/2026-12-17/consumo-alerta-de-varios-pates-con-semillas-venenosas-vendidos-en-espana-y-otros-cuatro-paises-europeos.html",
-     "vremya": "2026-12-17T12:12Z"
-    }
-   ]
-  },
-  {
-   "tema": "La inflación de la eurozona se modera tres décimas en noviembre, hasta el 3,7%",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-17T12:10Z",
-   "poslednee": "2026-12-17T12:10Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2026/12/17/inflacion-eurozona-modera-tres-decimas-noviembre-3-7.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "La inflación de la eurozona se modera tres décimas en noviembre, hasta el 3,7%",
-     "ssylka": "https://www.expansion.com/economia/2026/12/17/inflacion-eurozona-modera-tres-decimas-noviembre-3-7.html",
-     "vremya": "2026-12-17T12:10Z"
-    }
-   ]
-  },
-  {
-   "tema": "Nuevas bajadas: la gasolina acumula un abaratamiento del 25% y el diésel anota su nivel más bajo desde julio",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-17T12:09Z",
-   "poslednee": "2026-12-17T12:09Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/nuevas-bajadas-los-combustibles-gasolina-acumula-ya-un-abaratamiento-mas-25-diesel-registra-su-nivel-mas-bajo-desde-finales-julio_7074758_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Nuevas bajadas: la gasolina acumula un abaratamiento del 25% y el diésel anota su nivel más bajo desde julio",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/nuevas-bajadas-los-combustibles-gasolina-acumula-ya-un-abaratamiento-mas-25-diesel-registra-su-nivel-mas-bajo-desde-finales-julio_7074758_0.html",
-     "vremya": "2026-12-17T12:09Z"
     }
    ]
   }
