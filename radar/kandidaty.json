@@ -1,16 +1,76 @@
 {
- "obnovleno": "2026-12-17T11:15Z",
+ "obnovleno": "2026-12-17T11:36Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 21 свежих",
+  "EFE: 4 подходящих из 19 свежих",
   "RTVE: 5 подходящих из 100 свежих",
-  "El País: 5 подходящих из 20 свежих",
-  "El Mundo: 2 подходящих из 11 свежих",
-  "20minutos: 5 подходящих из 28 свежих",
-  "Europa Press: 1 подходящих из 10 свежих",
+  "El País: 6 подходящих из 26 свежих",
+  "El Mundo: 5 подходящих из 14 свежих",
+  "20minutos: 4 подходящих из 35 свежих",
+  "Europa Press: 2 подходящих из 10 свежих",
   "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
+  {
+   "tema": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables",
+   "izdaniy": 6,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El Mundo",
+    "El País",
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-17T11:00Z",
+   "poslednee": "2026-12-17T11:23Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNXpaazVDQnhfQ2JkVlZjejRvZEZxcTctY2w4bVE0N3FweWNILXpGUF8xM1F3WEY1aDBPTy1SMW81czFETjFPa1NnMkpzOThlWGJRa0tlQ243eV96enNoakhDdG9Ja01MaWxkVjBlUER0UHdXXzNLZW1LZGpJc01DbGgxUWZUVzBzUTEtb1R4N2YyVHpNSWJuUUtFWXdESHBBTnpabWtkRTJWbjJrU2JnbS1RbFJINDY2d0IzQlBSbzZrOEVWdGlQS0wzejlkdjdib2dN?oc=5",
+    "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html",
+    "https://www.20minutos.es/internacional/multa-record-bruselas-tiktok-por-su-diseno-adictivo-aplicacion-funciona-como-una-tragaperras_7074588_0.html",
+    "https://www.europapress.es/sociedad/noticia-bruselas-multa-1910-millones-tiktok-dano-diseno-adictivo-menores-adultos-vulnerables-20261217120257.html",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oY25zMHJmaUNwdTlSWHVQZ003c3VRUGtqcG5zM0Rvc01FaVR5a2FvY05ocW9FMlpMZ3RRU05jdGhKdHpnWWItVU10WmIwR0drNXA5eXJ0eVFiOEt6RUpVZDBuWEc5X3ZEYVFNanpXT0FsRVk?oc=5",
+    "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Bruselas impone a TikTok una multa récord de 1.900 millones de euros por el diseño adictivo de su plataforma - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNXpaazVDQnhfQ2JkVlZjejRvZEZxcTctY2w4bVE0N3FweWNILXpGUF8xM1F3WEY1aDBPTy1SMW81czFETjFPa1NnMkpzOThlWGJRa0tlQ243eV96enNoakhDdG9Ja01MaWxkVjBlUER0UHdXXzNLZW1LZGpJc01DbGgxUWZUVzBzUTEtb1R4N2YyVHpNSWJuUUtFWXdESHBBTnpabWtkRTJWbjJrU2JnbS1RbFJINDY2d0IzQlBSbzZrOEVWdGlQS0wzejlkdjdib2dN?oc=5",
+     "vremya": "2026-12-17T11:00Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Bruselas multa a TikTok con 1.900 millones por ignorar el diseño adictivo de su ‘app’: “Funciona como una tragaperras”",
+     "ssylka": "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html",
+     "vremya": "2026-12-17T11:01Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Multa récord de Bruselas a Tiktok por su diseño adictivo: \"La 'app' funciona como una tragaperras\"",
+     "ssylka": "https://www.20minutos.es/internacional/multa-record-bruselas-tiktok-por-su-diseno-adictivo-aplicacion-funciona-como-una-tragaperras_7074588_0.html",
+     "vremya": "2026-12-17T11:02Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables",
+     "ssylka": "https://www.europapress.es/sociedad/noticia-bruselas-multa-1910-millones-tiktok-dano-diseno-adictivo-menores-adultos-vulnerables-20261217120257.html",
+     "vremya": "2026-12-17T11:02Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Bruselas impone a TikTok una multa récord de 1.910 millones de euros por su diseño adictivo - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oY25zMHJmaUNwdTlSWHVQZ003c3VRUGtqcG5zM0Rvc01FaVR5a2FvY05ocW9FMlpMZ3RRU05jdGhKdHpnWWItVU10WmIwR0drNXA5eXJ0eVFiOEt6RUpVZDBuWEc5X3ZEYVFNanpXT0FsRVk?oc=5",
+     "vremya": "2026-12-17T11:20Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables",
+     "ssylka": "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html",
+     "vremya": "2026-12-17T11:23Z"
+    }
+   ]
+  },
   {
    "tema": "Vivienda, palabra del año 2026 para la FundéuRAE",
    "izdaniy": 5,
@@ -78,38 +138,30 @@
    ]
   },
   {
-   "tema": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables",
-   "izdaniy": 3,
+   "tema": "Reapertura del AVE entre Madrid y Andalucía: estos son los nuevos protocolos de seguridad, rutas y frecuencias de Renfe, Iryo y Ouigo",
+   "izdaniy": 2,
    "izdaniya": [
     "20minutos",
-    "El País",
-    "Europa Press"
+    "EFE"
    ],
-   "pervoe": "2026-12-17T11:01Z",
-   "poslednee": "2026-12-17T11:02Z",
+   "pervoe": "2026-12-17T07:00Z",
+   "poslednee": "2026-12-17T11:16Z",
    "ssylki": [
-    "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html",
-    "https://www.20minutos.es/internacional/multa-record-bruselas-tiktok-por-su-diseno-adictivo-aplicacion-funciona-como-una-tragaperras_7074588_0.html",
-    "https://www.europapress.es/sociedad/noticia-bruselas-multa-1910-millones-tiktok-dano-diseno-adictivo-menores-adultos-vulnerables-20261217120257.html"
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZFdpcXBZMFZ3ZFpZTTV3NmkzMGV3ZXFiUmJFUzBxdWpsQjkwdm1ybURwVXdCRHZLbWEzLTNZU3dSWDF6UEp0N0hIY1Q2bkxTSWFuOUU5LVJGckhuNWxHaTZFRU9kRElUdzFBX25FNHFwTDRKWVhRMjhBbVpyRkVkeTd6dmthS0xtcHdvellVOA?oc=5",
+    "https://www.20minutos.es/nacional/reapertura-ave-entre-madrid-andalucia-novedades-rutas-horarios-frecuencias-renfe-iryo-ouigo_7074703_0.html"
    ],
    "zametki": [
     {
-     "izd": "El País",
-     "zagolovok": "Bruselas multa a TikTok con 1.900 millones por ignorar el diseño adictivo de su ‘app’: “Funciona como una tragaperras”",
-     "ssylka": "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html",
-     "vremya": "2026-12-17T11:01Z"
+     "izd": "EFE",
+     "zagolovok": "Renfe, Ouigo e iryo retoman el servicio Madrid-Andalucía con varios trenes completos - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZFdpcXBZMFZ3ZFpZTTV3NmkzMGV3ZXFiUmJFUzBxdWpsQjkwdm1ybURwVXdCRHZLbWEzLTNZU3dSWDF6UEp0N0hIY1Q2bkxTSWFuOUU5LVJGckhuNWxHaTZFRU9kRElUdzFBX25FNHFwTDRKWVhRMjhBbVpyRkVkeTd6dmthS0xtcHdvellVOA?oc=5",
+     "vremya": "2026-12-17T07:00Z"
     },
     {
      "izd": "20minutos",
-     "zagolovok": "Multa récord de Bruselas a Tiktok por su diseño adictivo: \"La 'app' funciona como una tragaperras\"",
-     "ssylka": "https://www.20minutos.es/internacional/multa-record-bruselas-tiktok-por-su-diseno-adictivo-aplicacion-funciona-como-una-tragaperras_7074588_0.html",
-     "vremya": "2026-12-17T11:02Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables",
-     "ssylka": "https://www.europapress.es/sociedad/noticia-bruselas-multa-1910-millones-tiktok-dano-diseno-adictivo-menores-adultos-vulnerables-20261217120257.html",
-     "vremya": "2026-12-17T11:02Z"
+     "zagolovok": "Reapertura del AVE entre Madrid y Andalucía: estos son los nuevos protocolos de seguridad, rutas y frecuencias de Renfe, Iryo y Ouigo",
+     "ssylka": "https://www.20minutos.es/nacional/reapertura-ave-entre-madrid-andalucia-novedades-rutas-horarios-frecuencias-renfe-iryo-ouigo_7074703_0.html",
+     "vremya": "2026-12-17T11:16Z"
     }
    ]
   },
@@ -194,6 +246,66 @@
      "zagolovok": "Última hora política en España, en directo hoy: los equipos del Gobierno y el PP con Vox se reúnen para avanzar en el traspaso de poderes - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWVjQ1p1bmx1UWNtZnFpZVY5bnItVXdfYi0zNW95OGEwdmhKTDU3WkJyaVozOV9LSnh6SVF4T0g1SU1MNHhudHljZVhZeHhROExoSTJNQkE3dVRNR0RJY0xSR2JDUUxseWFkck5zTEhXMGhDeHRQNFNMMUJxbWN4cFFmRE1nbUVPSGF5Tmp5bGtyMkRENHdVZ3NxR3BfNjFsdXo1bQ?oc=5",
      "vremya": "2026-12-17T07:27Z"
+    }
+   ]
+  },
+  {
+   "tema": "China abre una investigación preliminar sobre subsidios a tres empresas de la Unión Europea",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-17T11:28Z",
+   "poslednee": "2026-12-17T11:28Z",
+   "ssylki": [
+    "https://elpais.com/economia/2026-12-17/china-abre-una-investigacion-preliminar-sobre-subsidios-a-tres-empresas-de-la-union-europea.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "China abre una investigación preliminar sobre subsidios a tres empresas de la Unión Europea",
+     "ssylka": "https://elpais.com/economia/2026-12-17/china-abre-una-investigacion-preliminar-sobre-subsidios-a-tres-empresas-de-la-union-europea.html",
+     "vremya": "2026-12-17T11:28Z"
+    }
+   ]
+  },
+  {
+   "tema": "José Zaragoza (PSC) apuesta por Armengol como la voz del PSOE en el debate de investidura de Feijóo",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-17T11:18Z",
+   "poslednee": "2026-12-17T11:18Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-jose-zaragoza-psc-apuesta-armengol-voz-psoe-debate-investidura-feijoo-20261217121834.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "José Zaragoza (PSC) apuesta por Armengol como la voz del PSOE en el debate de investidura de Feijóo",
+     "ssylka": "https://www.europapress.es/nacional/noticia-jose-zaragoza-psc-apuesta-armengol-voz-psoe-debate-investidura-feijoo-20261217121834.html",
+     "vremya": "2026-12-17T11:18Z"
+    }
+   ]
+  },
+  {
+   "tema": "Todos los interrogantes que abre la investigación a Buxadé: ¿es otro 'caso Le Pen'? ¿afectará al futuro gobierno?",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-17T11:13Z",
+   "poslednee": "2026-12-17T11:13Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/17/6b23a15cfdddffb3068b4585.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Todos los interrogantes que abre la investigación a Buxadé: ¿es otro 'caso Le Pen'? ¿afectará al futuro gobierno?",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/17/6b23a15cfdddffb3068b4585.html",
+     "vremya": "2026-12-17T11:13Z"
     }
    ]
   },
@@ -468,26 +580,6 @@
      "zagolovok": "Aena alerta a los clientes de sus aparcamientos tras el ciberataque: desconfía de los mensajes aunque incluyan tu matrícula",
      "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/aena-alerta-clientes-aparcamientos-ciberataque-desconfia-mensajes_7074585_0.html",
      "vremya": "2026-12-17T07:44Z"
-    }
-   ]
-  },
-  {
-   "tema": "Renfe, Ouigo e iryo retoman el servicio Madrid-Andalucía con varios trenes completos - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-17T07:00Z",
-   "poslednee": "2026-12-17T07:00Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZFdpcXBZMFZ3ZFpZTTV3NmkzMGV3ZXFiUmJFUzBxdWpsQjkwdm1ybURwVXdCRHZLbWEzLTNZU3dSWDF6UEp0N0hIY1Q2bkxTSWFuOUU5LVJGckhuNWxHaTZFRU9kRElUdzFBX25FNHFwTDRKWVhRMjhBbVpyRkVkeTd6dmthS0xtcHdvellVOA?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Renfe, Ouigo e iryo retoman el servicio Madrid-Andalucía con varios trenes completos - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZFdpcXBZMFZ3ZFpZTTV3NmkzMGV3ZXFiUmJFUzBxdWpsQjkwdm1ybURwVXdCRHZLbWEzLTNZU3dSWDF6UEp0N0hIY1Q2bkxTSWFuOUU5LVJGckhuNWxHaTZFRU9kRElUdzFBX25FNHFwTDRKWVhRMjhBbVpyRkVkeTd6dmthS0xtcHdvellVOA?oc=5",
-     "vremya": "2026-12-17T07:00Z"
     }
    ]
   },
