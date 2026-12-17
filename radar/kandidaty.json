@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-17T19:42Z",
+ "obnovleno": "2026-12-17T20:02Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 1 подходящих из 14 свежих",
-  "RTVE: 5 подходящих из 100 свежих",
-  "El País: 3 подходящих из 7 свежих",
-  "El Mundo: 0 подходящих из 11 свежих",
-  "20minutos: 2 подходящих из 17 свежих",
+  "RTVE: 6 подходящих из 100 свежих",
+  "El País: 3 подходящих из 8 свежих",
+  "El Mundo: 0 подходящих из 12 свежих",
+  "20minutos: 2 подходящих из 14 свежих",
   "Europa Press: 1 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
@@ -129,17 +129,19 @@
    ]
   },
   {
-   "tema": "El Congreso de EEUU anula el veto de Trump contra nuevas desclasificaciones del caso Epstein",
-   "izdaniy": 2,
+   "tema": "El Congreso de EE.UU. anula el veto de Trump a la publicación de todos los papeles de Epstein - RTVE.es",
+   "izdaniy": 3,
    "izdaniya": [
     "El País",
-    "Europa Press"
+    "Europa Press",
+    "RTVE"
    ],
    "pervoe": "2026-12-17T18:53Z",
-   "poslednee": "2026-12-17T18:56Z",
+   "poslednee": "2026-12-17T19:39Z",
    "ssylki": [
     "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
-    "https://www.europapress.es/internacional/noticia-congreso-eeuu-anula-veto-trump-contra-nuevas-desclasificaciones-caso-epstein-20261217195625.html"
+    "https://www.europapress.es/internacional/noticia-congreso-eeuu-anula-veto-trump-contra-nuevas-desclasificaciones-caso-epstein-20261217195625.html",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMURKYTFZeVZZTzZBU0g0dmhpT0E5eGllenZBRmYzVkhOMGQ0dGdSUHVYNk9iS2Y1ZlFuUVVWS3RYSjVGOHFZMENDdTRQWmlmSDg3VWxlaVY3cG9NT3FpSlJDT01tRXROd3lGbkVqQmEzRGJBQ0tOS1Zra1Mtc2Y3Y1R1bzNOZFd4LVFtREczal9IZE1wUlhxemx6UklPQnJQNWtqTGtSZzVoMVlBYm43WHJBbVFYekhVeE5LUGRUdDRDY2xBTzk1VUl1eVNoODI5cG9Z?oc=5"
    ],
    "zametki": [
     {
@@ -153,6 +155,12 @@
      "zagolovok": "El Congreso de EEUU anula el veto de Trump contra nuevas desclasificaciones del caso Epstein",
      "ssylka": "https://www.europapress.es/internacional/noticia-congreso-eeuu-anula-veto-trump-contra-nuevas-desclasificaciones-caso-epstein-20261217195625.html",
      "vremya": "2026-12-17T18:56Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Congreso de EE.UU. anula el veto de Trump a la publicación de todos los papeles de Epstein - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMURKYTFZeVZZTzZBU0g0dmhpT0E5eGllenZBRmYzVkhOMGQ0dGdSUHVYNk9iS2Y1ZlFuUVVWS3RYSjVGOHFZMENDdTRQWmlmSDg3VWxlaVY3cG9NT3FpSlJDT01tRXROd3lGbkVqQmEzRGJBQ0tOS1Zra1Mtc2Y3Y1R1bzNOZFd4LVFtREczal9IZE1wUlhxemx6UklPQnJQNWtqTGtSZzVoMVlBYm43WHJBbVFYekhVeE5LUGRUdDRDY2xBTzk1VUl1eVNoODI5cG9Z?oc=5",
+     "vremya": "2026-12-17T19:39Z"
     }
    ]
   },
@@ -199,41 +207,6 @@
    ]
   },
   {
-   "tema": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como apunta la UCO",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El País",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-17T13:52Z",
-   "poslednee": "2026-12-17T14:30Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-empresario-perez-dolset-niega-encuentro-sanchez-moncloa-apunta-uco-reunion-no-existio-20261217145249.html",
-    "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
-    "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El empresario Pérez Dolset niega un encuentro con Sánchez en Moncloa, como apunta la UCO: \"La reunión no existió\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-empresario-perez-dolset-niega-encuentro-sanchez-moncloa-apunta-uco-reunion-no-existio-20261217145249.html",
-     "vremya": "2026-12-17T13:52Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como asegura la UCO",
-     "ssylka": "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
-     "vremya": "2026-12-17T14:30Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como apunta la UCO",
-     "ssylka": "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
-     "vremya": "2026-12-17T14:30Z"
-    }
-   ]
-  },
-  {
    "tema": "Von der Leyen anuncia una ayuda inmediata de 60 millones a Serbia tras las explosiones - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -250,6 +223,26 @@
      "zagolovok": "Von der Leyen anuncia una ayuda inmediata de 60 millones a Serbia tras las explosiones - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWS11cmxPVk1kaXF6UjNhVGR0OFJ5ZXN0Qkh4eHNBN1pZQkQ4dHhGTGRvUnlCSWMwWjhTN3F6eXZKOENnY1A5YnY3a1V4cVBfMm9lWUdmZ1hXajNqQ2FnU2cwN3NPM0puenFMLTdSMTZlRndZdTNOcDJWalFSQVdFVHhjZWg?oc=5",
      "vremya": "2026-12-17T19:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "💡 Cómo mantener bajo control el gasto en la factura de la luz ante la bajada de las temperaturas - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-17T19:09Z",
+   "poslednee": "2026-12-17T19:09Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOUlQZllKTTRMemxCdHdNMmNBMUhwWEF4MnFsUHA5alltVDhTQzByOEh0Q1l2TlZ3VmdBblcyLXlNc2o1Nk5HSVhJR2J6aEJEWXhjckFGMm9Nb1BUdDNPSGdCcEJrMHdGaDNyU01Obi1samZKRzhfT3NsbkNSbXlnVmpobVY?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "💡 Cómo mantener bajo control el gasto en la factura de la luz ante la bajada de las temperaturas - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOUlQZllKTTRMemxCdHdNMmNBMUhwWEF4MnFsUHA5alltVDhTQzByOEh0Q1l2TlZ3VmdBblcyLXlNc2o1Nk5HSVhJR2J6aEJEWXhjckFGMm9Nb1BUdDNPSGdCcEJrMHdGaDNyU01Obi1samZKRzhfT3NsbkNSbXlnVmpobVY?oc=5",
+     "vremya": "2026-12-17T19:09Z"
     }
    ]
   },
@@ -564,6 +557,33 @@
      "zagolovok": "La construcción de vivienda protegida se duplica en lo que va de año, con Cataluña a la cabeza",
      "ssylka": "https://elpais.com/economia/vivienda/2026-12-17/la-construccion-de-vivienda-protegida-se-duplica-en-lo-que-va-de-ano-con-cataluna-a-la-cabeza.html",
      "vremya": "2026-12-17T14:44Z"
+    }
+   ]
+  },
+  {
+   "tema": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como apunta la UCO",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-17T14:30Z",
+   "poslednee": "2026-12-17T14:30Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
+    "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como asegura la UCO",
+     "ssylka": "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
+     "vremya": "2026-12-17T14:30Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como apunta la UCO",
+     "ssylka": "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
+     "vremya": "2026-12-17T14:30Z"
     }
    ]
   }
