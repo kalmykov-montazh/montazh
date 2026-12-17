@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-17T15:18Z",
+ "obnovleno": "2026-12-17T15:39Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 7 подходящих из 30 свежих",
+  "EFE: 4 подходящих из 28 свежих",
   "RTVE: 2 подходящих из 100 свежих",
-  "El País: 5 подходящих из 14 свежих",
-  "El Mundo: 1 подходящих из 6 свежих",
-  "20minutos: 3 подходящих из 24 свежих",
-  "Europa Press: 4 подходящих из 7 свежих",
-  "Expansión: 1 подходящих из 1 свежих"
+  "El País: 4 подходящих из 12 свежих",
+  "El Mundo: 1 подходящих из 7 свежих",
+  "20minutos: 0 подходящих из 20 свежих",
+  "Europa Press: 2 подходящих из 5 свежих",
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
@@ -92,34 +92,26 @@
    ]
   },
   {
-   "tema": "La vivienda vacacional vuelve a crecer en Canarias tras diez meses de descensos - EFE - Agencia de noticias",
-   "izdaniy": 5,
+   "tema": "'VIVIENDA' es la palabra del año 2026 para la FundéuRAE. - RTVE Stories",
+   "izdaniy": 4,
    "izdaniya": [
-    "20minutos",
     "EFE",
     "El Mundo",
     "El País",
     "RTVE"
    ],
-   "pervoe": "2026-12-17T09:39Z",
-   "poslednee": "2026-12-17T14:18Z",
+   "pervoe": "2026-12-17T09:45Z",
+   "poslednee": "2026-12-17T15:06Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMEZZVmJOMTRHM2IzbHJDWHRQcWZ2SnBEdFhpWWJVa0NlZ2h4Rjl0YUJ5R3JEN1dYdXBJbG9jSlZiWHJVVlJiLVNrdEhMajFEU1VzU0VzS005Z0MyYWZaZWhqaENac3BWSEVwX0xmbWxHc1ZiQVNnZUt5WEJwV0JaRlA3dnJwTWJ1S3hCN1d0ZGU2Z291MXlvemw2eDNKOXF1SWc?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzZOZmRWbENFWDZGcHlBU3ZTV1pndENUWU1rR25BanFIU1VpWS1tR0RUTE1LRlU2MjcyTFB0bmtPY1pORnA1ajRvTDE2R29neWVqR3BicWVpUHNRUlA1V1lOdmV4QjBxNUNDTFRVUmVXRTNtXzVTRENVTk81bUxwLURn?oc=5",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxPSzMxenNjUHd0YVRjZVpxcG5Fbm1ZWlc5ZzVnN05odHlMazJjT3dvVkwwemVEYTZGcDlnQTlDamxUNTdrT3FQM0l4emhrNFQ4VUVzaHJJdndJR1FTc21wcHJFaFpSXy1xb2hGMGFUUnA1cm56dk15RHhyX29HYWNmYVlqSGtnSDJrRGhpTXdGVVVJLUdDTmQ1Y0FkV0ZMUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMFhqMGdyNS0tOWhSUE0tUHg2R1VZdFhhMDd1cXFYalgxd1huVDI1N0NqQUVoWWNNYkczaTZodW5XcDVkZDl6N2x3ZUdqWTdCTkhBUXRVTTZMb0piQmc4TjZKelRFU3lmWHZONU5yOExrQjJlOG1MQTNya2wyM1ZKZlVlcHZwSzR5UHZuN1QxR21sS1Z5a0t3bjlZRGxENGJJZ2xueU5Kc2JOc2lrT0NScFMtYWlkZWc?oc=5",
     "https://elpais.com/cultura/2026-12-17/vivienda-palabra-del-ano-para-la-fundeurae.html",
     "https://www.elmundo.es/cultura/2026/12/17/6b23b69f21efa0ea5e8b45d1.html",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSUJ2Qm1vT1VYSmdTNTVTd2F1dXhZa252cndzaHhETHFiU1BIZDEyUEVhQTVKUktfc2J0bmZEdTl6WGRjRmhwLUFSVFlKbERZUThyVW9SaHZVWGxPekcwX3dEaVBSOFhRZHFCeTREOVBpdl9OUGhDUkM2YjE4bXN3aWw3dUJmOVpsWWt1MDZWaFVYVE0yc3F6TA?oc=5",
-    "https://www.20minutos.es/deportes/futbol/gobierno-cantabria-retirara-exciclista-oscar-freire-titulo-hijo-predilecto-tras-presunta-agresion-su-exmujer_7074813_0.html"
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTFVaUHFpVTRaWUVhTExIV1ptUjNyZG0wRWNOMnYydmZjV1Jmd2tFQUlHbWpxRmJKcEs3b3JvbTJjcGdkUmlKOEFSMURxenl2SGpuYVBDVXNCVFhFdXVyLVVvdkhaTTFjdENxc3gzdlRfWDJ6bTBGY3loT0ZvZHRKMGxXQVk3NFJYN0lzWk1fSDdvSUlWbGhOYzJ6bG9WZ3VzdlRuZFFTcnBnNjlocGFiSXRDTTlBS2c?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZE9ZTnBOVl8xei1JbFAwWHZwV0YwVVp0akZYbm1kRzN4b1FGa3ptV1R3YmZwalcyZ2J3cVRTZmwxMGtpZ2JQRnMxQm9iQm9hWm5aX095VG9ndl9vZW5ka1FpODhkUjJiTnMxV3FIX0RNcTZrd0VfRXgyU0NJbEVKNmNjR2s4elJDcmZyZjg0RUpqWUhnTmYwc0dZR0o?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Detenido el exciclista Óscar Freire por agredir a un hombre en la vivienda de su expareja - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMEZZVmJOMTRHM2IzbHJDWHRQcWZ2SnBEdFhpWWJVa0NlZ2h4Rjl0YUJ5R3JEN1dYdXBJbG9jSlZiWHJVVlJiLVNrdEhMajFEU1VzU0VzS005Z0MyYWZaZWhqaENac3BWSEVwX0xmbWxHc1ZiQVNnZUt5WEJwV0JaRlA3dnJwTWJ1S3hCN1d0ZGU2Z291MXlvemw2eDNKOXF1SWc?oc=5",
-     "vremya": "2026-12-17T09:39Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Vivienda, palabra del año 2026 para la FundéuRAE - EFE - Agencia de noticias",
@@ -131,12 +123,6 @@
      "zagolovok": "'Vivienda' es la palabra del año 2026 para la FundéuRAE - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSzMxenNjUHd0YVRjZVpxcG5Fbm1ZWlc5ZzVnN05odHlMazJjT3dvVkwwemVEYTZGcDlnQTlDamxUNTdrT3FQM0l4emhrNFQ4VUVzaHJJdndJR1FTc21wcHJFaFpSXy1xb2hGMGFUUnA1cm56dk15RHhyX29HYWNmYVlqSGtnSDJrRGhpTXdGVVVJLUdDTmQ1Y0FkV0ZMUQ?oc=5",
      "vremya": "2026-12-17T09:56Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Óscar Freire, detenido por agredir a un hombre en la vivienda de su expareja - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMFhqMGdyNS0tOWhSUE0tUHg2R1VZdFhhMDd1cXFYalgxd1huVDI1N0NqQUVoWWNNYkczaTZodW5XcDVkZDl6N2x3ZUdqWTdCTkhBUXRVTTZMb0piQmc4TjZKelRFU3lmWHZONU5yOExrQjJlOG1MQTNya2wyM1ZKZlVlcHZwSzR5UHZuN1QxR21sS1Z5a0t3bjlZRGxENGJJZ2xueU5Kc2JOc2lrT0NScFMtYWlkZWc?oc=5",
-     "vremya": "2026-12-17T10:03Z"
     },
     {
      "izd": "El País",
@@ -157,16 +143,67 @@
      "vremya": "2026-12-17T12:36Z"
     },
     {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno de Cantabria retirará al exciclista Óscar Freire el título de hijo predilecto tras la presunta agresión a su exmujer",
-     "ssylka": "https://www.20minutos.es/deportes/futbol/gobierno-cantabria-retirara-exciclista-oscar-freire-titulo-hijo-predilecto-tras-presunta-agresion-su-exmujer_7074813_0.html",
-     "vremya": "2026-12-17T13:15Z"
-    },
-    {
      "izd": "EFE",
      "zagolovok": "La vivienda vacacional vuelve a crecer en Canarias tras diez meses de descensos - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTFVaUHFpVTRaWUVhTExIV1ptUjNyZG0wRWNOMnYydmZjV1Jmd2tFQUlHbWpxRmJKcEs3b3JvbTJjcGdkUmlKOEFSMURxenl2SGpuYVBDVXNCVFhFdXVyLVVvdkhaTTFjdENxc3gzdlRfWDJ6bTBGY3loT0ZvZHRKMGxXQVk3NFJYN0lzWk1fSDdvSUlWbGhOYzJ6bG9WZ3VzdlRuZFFTcnBnNjlocGFiSXRDTTlBS2c?oc=5",
      "vremya": "2026-12-17T14:18Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "'VIVIENDA' es la palabra del año 2026 para la FundéuRAE. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZE9ZTnBOVl8xei1JbFAwWHZwV0YwVVp0akZYbm1kRzN4b1FGa3ptV1R3YmZwalcyZ2J3cVRTZmwxMGtpZ2JQRnMxQm9iQm9hWm5aX095VG9ndl9vZW5ka1FpODhkUjJiTnMxV3FIX0RNcTZrd0VfRXgyU0NJbEVKNmNjR2s4elJDcmZyZjg0RUpqWUhnTmYwc0dZR0o?oc=5",
+     "vremya": "2026-12-17T15:06Z"
+    }
+   ]
+  },
+  {
+   "tema": "Consumo alerta de varios patés con semillas venenosas vendidos en España y otros cuatro países europeos",
+   "izdaniy": 4,
+   "izdaniya": [
+    "EFE",
+    "El País",
+    "Expansión",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-17T10:31Z",
+   "poslednee": "2026-12-17T12:12Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanpDYnROZzVtM3NJd1RnVjJkcjlud0c1dHdDRlZMUjFuNzZEcFRXTFNiVzlRVDlsMVRMYW82T1hLMm5YUjF2aU1ubjNmSHFsLXU3ekdMT2h3QTZ6U3Vib0RQWFZrZTBObjlNRDd3Wm9ILUxZYkN2aWdKVWdCcG4yZ21hRWY4NzVYQnhNc3A1ZERmaVJVV3lj?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kcDZveEJkWW14ZVptUVpGMV9XRmNXaENGREVCNnlhVzVlVW04WEtIZE9td2tSMngxeUsydFo4Z2dkaFVhMnByWlhRbTFoYVgyMjNUaUFBQlpqMF9kNHM5YW81a3dXT1k0OTB3LTgySmRhMFJDUEE?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclZoWUhqMGdZYVNFYkhMS0QyVUtjVUp3NnR1cnNnbENhQ3ljT3c5UTUwX2lOR1hiaXRWMjJEVFdQdEJNeUh3czNsLXlFZ3pudWlyMGtlVXpQUHhnRkhyS2ptcmhKUGkxWHMyaXZSXzFHWFBrQ1VEazN6UUtQWGFwQjI0Mm45OWZWSWRnYllkRjY1ZjJja2xJRENtdkNrV19WU2ZMc1B0cGZfZXhKMDdGMGs2cEFsdw?oc=5",
+    "https://www.expansion.com/economia/2026/12/17/inflacion-eurozona-modera-tres-decimas-noviembre-3-7.html",
+    "https://elpais.com/sociedad/2026-12-17/consumo-alerta-de-varios-pates-con-semillas-venenosas-vendidos-en-espana-y-otros-cuatro-paises-europeos.html"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "La inflación de la eurozona se modera al 3,7% y se sitúa cuatro décimas por debajo de la española - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanpDYnROZzVtM3NJd1RnVjJkcjlud0c1dHdDRlZMUjFuNzZEcFRXTFNiVzlRVDlsMVRMYW82T1hLMm5YUjF2aU1ubjNmSHFsLXU3ekdMT2h3QTZ6U3Vib0RQWFZrZTBObjlNRDd3Wm9ILUxZYkN2aWdKVWdCcG4yZ21hRWY4NzVYQnhNc3A1ZERmaVJVV3lj?oc=5",
+     "vremya": "2026-12-17T10:31Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La inflación de la eurozona se moderó tres décimas en noviembre, hasta el 3,7 % - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kcDZveEJkWW14ZVptUVpGMV9XRmNXaENGREVCNnlhVzVlVW04WEtIZE9td2tSMngxeUsydFo4Z2dkaFVhMnByWlhRbTFoYVgyMjNUaUFBQlpqMF9kNHM5YW81a3dXT1k0OTB3LTgySmRhMFJDUEE?oc=5",
+     "vremya": "2026-12-17T10:45Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Consumo alerta del potencial venenoso de patés vendidos en España y cuatro países europeos - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclZoWUhqMGdZYVNFYkhMS0QyVUtjVUp3NnR1cnNnbENhQ3ljT3c5UTUwX2lOR1hiaXRWMjJEVFdQdEJNeUh3czNsLXlFZ3pudWlyMGtlVXpQUHhnRkhyS2ptcmhKUGkxWHMyaXZSXzFHWFBrQ1VEazN6UUtQWGFwQjI0Mm45OWZWSWRnYllkRjY1ZjJja2xJRENtdkNrV19WU2ZMc1B0cGZfZXhKMDdGMGs2cEFsdw?oc=5",
+     "vremya": "2026-12-17T11:51Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "La inflación de la eurozona se modera tres décimas en noviembre, hasta el 3,7%",
+     "ssylka": "https://www.expansion.com/economia/2026/12/17/inflacion-eurozona-modera-tres-decimas-noviembre-3-7.html",
+     "vremya": "2026-12-17T12:10Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Consumo alerta de varios patés con semillas venenosas vendidos en España y otros cuatro países europeos",
+     "ssylka": "https://elpais.com/sociedad/2026-12-17/consumo-alerta-de-varios-pates-con-semillas-venenosas-vendidos-en-espana-y-otros-cuatro-paises-europeos.html",
+     "vremya": "2026-12-17T12:12Z"
     }
    ]
   },
@@ -214,42 +251,6 @@
    ]
   },
   {
-   "tema": "La inflación de la eurozona se modera tres décimas en noviembre, hasta el 3,7%",
-   "izdaniy": 3,
-   "izdaniya": [
-    "EFE",
-    "Expansión",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T10:31Z",
-   "poslednee": "2026-12-17T12:10Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanpDYnROZzVtM3NJd1RnVjJkcjlud0c1dHdDRlZMUjFuNzZEcFRXTFNiVzlRVDlsMVRMYW82T1hLMm5YUjF2aU1ubjNmSHFsLXU3ekdMT2h3QTZ6U3Vib0RQWFZrZTBObjlNRDd3Wm9ILUxZYkN2aWdKVWdCcG4yZ21hRWY4NzVYQnhNc3A1ZERmaVJVV3lj?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kcDZveEJkWW14ZVptUVpGMV9XRmNXaENGREVCNnlhVzVlVW04WEtIZE9td2tSMngxeUsydFo4Z2dkaFVhMnByWlhRbTFoYVgyMjNUaUFBQlpqMF9kNHM5YW81a3dXT1k0OTB3LTgySmRhMFJDUEE?oc=5",
-    "https://www.expansion.com/economia/2026/12/17/inflacion-eurozona-modera-tres-decimas-noviembre-3-7.html"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "La inflación de la eurozona se modera al 3,7% y se sitúa cuatro décimas por debajo de la española - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanpDYnROZzVtM3NJd1RnVjJkcjlud0c1dHdDRlZMUjFuNzZEcFRXTFNiVzlRVDlsMVRMYW82T1hLMm5YUjF2aU1ubjNmSHFsLXU3ekdMT2h3QTZ6U3Vib0RQWFZrZTBObjlNRDd3Wm9ILUxZYkN2aWdKVWdCcG4yZ21hRWY4NzVYQnhNc3A1ZERmaVJVV3lj?oc=5",
-     "vremya": "2026-12-17T10:31Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La inflación de la eurozona se moderó tres décimas en noviembre, hasta el 3,7 % - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kcDZveEJkWW14ZVptUVpGMV9XRmNXaENGREVCNnlhVzVlVW04WEtIZE9td2tSMngxeUsydFo4Z2dkaFVhMnByWlhRbTFoYVgyMjNUaUFBQlpqMF9kNHM5YW81a3dXT1k0OTB3LTgySmRhMFJDUEE?oc=5",
-     "vremya": "2026-12-17T10:45Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "La inflación de la eurozona se modera tres décimas en noviembre, hasta el 3,7%",
-     "ssylka": "https://www.expansion.com/economia/2026/12/17/inflacion-eurozona-modera-tres-decimas-noviembre-3-7.html",
-     "vremya": "2026-12-17T12:10Z"
-    }
-   ]
-  },
-  {
    "tema": "El BCE sube los tipos de interés en 25 puntos básicos, hasta el 2,75 %, por la inflación - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
@@ -278,37 +279,29 @@
    ]
   },
   {
-   "tema": "Consumo alerta de varios patés con semillas venenosas vendidos en España y otros cuatro países europeos",
-   "izdaniy": 2,
+   "tema": "Bellido augura nerviosismo y crispación ante las próximas elecciones de mayo - EFE - Agencia de noticias",
+   "izdaniy": 1,
    "izdaniya": [
-    "EFE",
-    "El País"
+    "EFE"
    ],
-   "pervoe": "2026-12-17T09:24Z",
-   "poslednee": "2026-12-17T12:12Z",
+   "pervoe": "2026-12-17T12:49Z",
+   "poslednee": "2026-12-17T15:36Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oQ28wOE1XaHJCTDdWa00waGltV1A3c1RvQlhlLWFvTjJ4YVFUQjJlTUdPXzNLSmtoN0VfQWgyZUYtQ1o0ek9WR3NwM2dPcnZ3WDhERUlCNW9abllIZm9vYkhKZlY3eTEzazJDMEtUTUNQTWdZYl9iSU9mRQ?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclZoWUhqMGdZYVNFYkhMS0QyVUtjVUp3NnR1cnNnbENhQ3ljT3c5UTUwX2lOR1hiaXRWMjJEVFdQdEJNeUh3czNsLXlFZ3pudWlyMGtlVXpQUHhnRkhyS2ptcmhKUGkxWHMyaXZSXzFHWFBrQ1VEazN6UUtQWGFwQjI0Mm45OWZWSWRnYllkRjY1ZjJja2xJRENtdkNrV19WU2ZMc1B0cGZfZXhKMDdGMGs2cEFsdw?oc=5",
-    "https://elpais.com/sociedad/2026-12-17/consumo-alerta-de-varios-pates-con-semillas-venenosas-vendidos-en-espana-y-otros-cuatro-paises-europeos.html"
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNi1GS1Z6V203Qm4wbmxEbW9QLWxKRXFrSW8yejNJSHpNa21kVWp0cWpkTXNMTzFvQzVUQUtZR002Y1FOQ01hcFpxdzBzU29aSmVNUDRDTmZzUmJKaTctQUxKMkxnSEJadVBzdUN1NzlXYW9neFdvMXFuYWNZME5vWlM1Sk9FOExtVXF1c0ZZUWdQbXk5cWtpemdVVmdyOG9SX202ODJ4UGdUcnoyUFBHa2JOZmFTZlB3OVdJcjNRTjhiZw?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNmQ1QUhXb04ydFR6R3kycnJjckhtVzRjWTlyeDBVUlJVTWpDeDhGYTRBRFJZUjBBcUZtRG52QWxaa0xRMFJMZjdqWURCVmNVNjQ1YTVERFIxR0pLMTZKV1l6Sl90QnJSV2F2VGRFWlUwS0MxZThUT3NaNDNORjRkZmtfcw?oc=5"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "La aviación europea alerta de retrasos de hasta 3 horas por el nuevo sistema fronterizo de Schengen - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oQ28wOE1XaHJCTDdWa00waGltV1A3c1RvQlhlLWFvTjJ4YVFUQjJlTUdPXzNLSmtoN0VfQWgyZUYtQ1o0ek9WR3NwM2dPcnZ3WDhERUlCNW9abllIZm9vYkhKZlY3eTEzazJDMEtUTUNQTWdZYl9iSU9mRQ?oc=5",
-     "vremya": "2026-12-17T09:24Z"
+     "zagolovok": "El último pleno parlamentario de 2027, con despedidas y desencuentros tras las elecciones - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNi1GS1Z6V203Qm4wbmxEbW9QLWxKRXFrSW8yejNJSHpNa21kVWp0cWpkTXNMTzFvQzVUQUtZR002Y1FOQ01hcFpxdzBzU29aSmVNUDRDTmZzUmJKaTctQUxKMkxnSEJadVBzdUN1NzlXYW9neFdvMXFuYWNZME5vWlM1Sk9FOExtVXF1c0ZZUWdQbXk5cWtpemdVVmdyOG9SX202ODJ4UGdUcnoyUFBHa2JOZmFTZlB3OVdJcjNRTjhiZw?oc=5",
+     "vremya": "2026-12-17T12:49Z"
     },
     {
      "izd": "EFE",
-     "zagolovok": "Consumo alerta del potencial venenoso de patés vendidos en España y cuatro países europeos - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclZoWUhqMGdZYVNFYkhMS0QyVUtjVUp3NnR1cnNnbENhQ3ljT3c5UTUwX2lOR1hiaXRWMjJEVFdQdEJNeUh3czNsLXlFZ3pudWlyMGtlVXpQUHhnRkhyS2ptcmhKUGkxWHMyaXZSXzFHWFBrQ1VEazN6UUtQWGFwQjI0Mm45OWZWSWRnYllkRjY1ZjJja2xJRENtdkNrV19WU2ZMc1B0cGZfZXhKMDdGMGs2cEFsdw?oc=5",
-     "vremya": "2026-12-17T11:51Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Consumo alerta de varios patés con semillas venenosas vendidos en España y otros cuatro países europeos",
-     "ssylka": "https://elpais.com/sociedad/2026-12-17/consumo-alerta-de-varios-pates-con-semillas-venenosas-vendidos-en-espana-y-otros-cuatro-paises-europeos.html",
-     "vremya": "2026-12-17T12:12Z"
+     "zagolovok": "Bellido augura nerviosismo y crispación ante las próximas elecciones de mayo - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNmQ1QUhXb04ydFR6R3kycnJjckhtVzRjWTlyeDBVUlJVTWpDeDhGYTRBRFJZUjBBcUZtRG52QWxaa0xRMFJMZjdqWURCVmNVNjQ1YTVERFIxR0pLMTZKV1l6Sl90QnJSV2F2VGRFWlUwS0MxZThUT3NaNDNORjRkZmtfcw?oc=5",
+     "vremya": "2026-12-17T15:36Z"
     }
    ]
   },
@@ -500,6 +493,26 @@
    ]
   },
   {
+   "tema": "El Gobierno de Cantabria retirará al exciclista Óscar Freire el título de hijo predilecto tras la presunta agresión a su exmujer",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-17T13:15Z",
+   "poslednee": "2026-12-17T13:15Z",
+   "ssylki": [
+    "https://www.20minutos.es/deportes/futbol/gobierno-cantabria-retirara-exciclista-oscar-freire-titulo-hijo-predilecto-tras-presunta-agresion-su-exmujer_7074813_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno de Cantabria retirará al exciclista Óscar Freire el título de hijo predilecto tras la presunta agresión a su exmujer",
+     "ssylka": "https://www.20minutos.es/deportes/futbol/gobierno-cantabria-retirara-exciclista-oscar-freire-titulo-hijo-predilecto-tras-presunta-agresion-su-exmujer_7074813_0.html",
+     "vremya": "2026-12-17T13:15Z"
+    }
+   ]
+  },
+  {
    "tema": "😅 Manu Sánchez: \"Por lo que sea, si hubiera bailado 15 días, esto lo habríamos sabido antes de ir a las elecciones\". - RTVE Stories",
    "izdaniy": 1,
    "izdaniya": [
@@ -550,26 +563,6 @@
      "zagolovok": "La DGT prevé cerca de 24 millones de desplazamientos por carretera esta Navidad, cuyo operativo empieza este viernes",
      "ssylka": "https://www.20minutos.es/nacional/dgt-preve-cerca-24-millones-desplazamientos-por-carretera-esta-navidad-cuyo-operativo-empieza-este-viernes_7074792_0.html",
      "vremya": "2026-12-17T12:52Z"
-    }
-   ]
-  },
-  {
-   "tema": "El último pleno parlamentario de 2027, con despedidas y desencuentros tras las elecciones - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-17T12:49Z",
-   "poslednee": "2026-12-17T12:49Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNi1GS1Z6V203Qm4wbmxEbW9QLWxKRXFrSW8yejNJSHpNa21kVWp0cWpkTXNMTzFvQzVUQUtZR002Y1FOQ01hcFpxdzBzU29aSmVNUDRDTmZzUmJKaTctQUxKMkxnSEJadVBzdUN1NzlXYW9neFdvMXFuYWNZME5vWlM1Sk9FOExtVXF1c0ZZUWdQbXk5cWtpemdVVmdyOG9SX202ODJ4UGdUcnoyUFBHa2JOZmFTZlB3OVdJcjNRTjhiZw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El último pleno parlamentario de 2027, con despedidas y desencuentros tras las elecciones - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNi1GS1Z6V203Qm4wbmxEbW9QLWxKRXFrSW8yejNJSHpNa21kVWp0cWpkTXNMTzFvQzVUQUtZR002Y1FOQ01hcFpxdzBzU29aSmVNUDRDTmZzUmJKaTctQUxKMkxnSEJadVBzdUN1NzlXYW9neFdvMXFuYWNZME5vWlM1Sk9FOExtVXF1c0ZZUWdQbXk5cWtpemdVVmdyOG9SX202ODJ4UGdUcnoyUFBHa2JOZmFTZlB3OVdJcjNRTjhiZw?oc=5",
-     "vremya": "2026-12-17T12:49Z"
     }
    ]
   },
@@ -981,6 +974,26 @@
    ]
   },
   {
+   "tema": "Óscar Freire, detenido por agredir a un hombre en la vivienda de su expareja - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-17T10:03Z",
+   "poslednee": "2026-12-17T10:03Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMFhqMGdyNS0tOWhSUE0tUHg2R1VZdFhhMDd1cXFYalgxd1huVDI1N0NqQUVoWWNNYkczaTZodW5XcDVkZDl6N2x3ZUdqWTdCTkhBUXRVTTZMb0piQmc4TjZKelRFU3lmWHZONU5yOExrQjJlOG1MQTNya2wyM1ZKZlVlcHZwSzR5UHZuN1QxR21sS1Z5a0t3bjlZRGxENGJJZ2xueU5Kc2JOc2lrT0NScFMtYWlkZWc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Óscar Freire, detenido por agredir a un hombre en la vivienda de su expareja - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMFhqMGdyNS0tOWhSUE0tUHg2R1VZdFhhMDd1cXFYalgxd1huVDI1N0NqQUVoWWNNYkczaTZodW5XcDVkZDl6N2x3ZUdqWTdCTkhBUXRVTTZMb0piQmc4TjZKelRFU3lmWHZONU5yOExrQjJlOG1MQTNya2wyM1ZKZlVlcHZwSzR5UHZuN1QxR21sS1Z5a0t3bjlZRGxENGJJZ2xueU5Kc2JOc2lrT0NScFMtYWlkZWc?oc=5",
+     "vremya": "2026-12-17T10:03Z"
+    }
+   ]
+  },
+  {
    "tema": "Denuncian a una alcaldesa de Badajoz por decorar la fachada de su vivienda con luces de Navidad conectadas a la red municipal",
    "izdaniy": 1,
    "izdaniya": [
@@ -1017,53 +1030,6 @@
      "zagolovok": "El presidente ucraniano, Volodimir Zelenski, se reúne en Bruselas con António Costa y Ursula von der Leyen - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMzM0Q0dqUHdHMDltbGpkREF4bmF0eGJLaTg4NFA4RXg2ZXREZ3c5eHZtT09ycmdPVXI2aEVTZkE3cnpiY2RkNHNILUd3Z0c3SHlPRTB1cEd4Q3VQZ0RQNlNhd3I0bGtydGlsUFpqOEIyek9HbkM3TTc0UW1qYXU2TW1NYmVUODJlMFI4aDYxOWp6U1M1OTZORV9oMHp5MnNNR01OZXJBVDEyblF3dEtzQXVCV0tkVFl5Zk92U1l4cFNMMElqVWtGVlpJbGpNWms3ajRhMGRBblRVWkpxekpFbXBYUlV1VFdSVXRPemRPbnp5RGhIOU45UUFJSkt0ai1RM1UxSGYtaEliZw?oc=5",
      "vremya": "2026-12-17T09:54Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Constitucional avala que sean los jueces quienes decidan si niegan o no la custodia a un padre acusado por violencia de género",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-17T09:39Z",
-   "poslednee": "2026-12-17T09:39Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/tribunal-constitucional-avala-que-los-jueces-decidan-caso-caso-si-dar-custodia-un-padre-acusado-por-violencia-genero_7074639_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Constitucional avala que sean los jueces quienes decidan si niegan o no la custodia a un padre acusado por violencia de género",
-     "ssylka": "https://www.20minutos.es/nacional/tribunal-constitucional-avala-que-los-jueces-decidan-caso-caso-si-dar-custodia-un-padre-acusado-por-violencia-genero_7074639_0.html",
-     "vremya": "2026-12-17T09:39Z"
-    }
-   ]
-  },
-  {
-   "tema": "Vox limita el registro a la búsqueda de \"dos contratos y documentación de la Seguridad Social\" y dice ser \"víctima\" de Sánchez",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-17T09:20Z",
-   "poslednee": "2026-12-17T09:20Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/vox-dice-ser-victima-un-intento-persecucion-sanchez-pero-muestra-tranquilidad-ante-registro-udef_7074634_0.html",
-    "https://www.20minutos.es/nacional/vox-dice-ser-victima-un-intento-persecucion-sanchez-pero-muestra-tranquilidad-ante-registro-udef_7074634_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Vox limita el registro a \"dos contratos y documentación de la Seguridad Social\" y dice ser \"víctima\" de Sánchez",
-     "ssylka": "https://www.20minutos.es/nacional/vox-dice-ser-victima-un-intento-persecucion-sanchez-pero-muestra-tranquilidad-ante-registro-udef_7074634_0.html",
-     "vremya": "2026-12-17T09:20Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Vox limita el registro a la búsqueda de \"dos contratos y documentación de la Seguridad Social\" y dice ser \"víctima\" de Sánchez",
-     "ssylka": "https://www.20minutos.es/nacional/vox-dice-ser-victima-un-intento-persecucion-sanchez-pero-muestra-tranquilidad-ante-registro-udef_7074634_0.html",
-     "vremya": "2026-12-17T09:20Z"
     }
    ]
   }
