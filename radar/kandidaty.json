@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-17T21:23Z",
+ "obnovleno": "2026-12-17T21:43Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 21 свежих",
-  "RTVE: 1 подходящих из 94 свежих",
-  "El País: 0 подходящих из 3 свежих",
-  "El Mundo: 0 подходящих из 7 свежих",
-  "20minutos: 3 подходящих из 12 свежих",
-  "Europa Press: 0 подходящих из 4 свежих",
+  "EFE: 1 подходящих из 21 свежих",
+  "RTVE: 0 подходящих из 77 свежих",
+  "El País: 1 подходящих из 4 свежих",
+  "El Mundo: 0 подходящих из 5 свежих",
+  "20minutos: 3 подходящих из 9 свежих",
+  "Europa Press: 0 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -165,7 +165,27 @@
    ]
   },
   {
-   "tema": "Jorge Buxadé niega que haya habido un registro: \"La Policía no ha abierto ningún cajón ni se ha llevado cajas\"",
+   "tema": "La sierra de Madrid espera la primera nevada del invierno con hasta cinco centímetros de nieve",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-17T21:34Z",
+   "poslednee": "2026-12-17T21:34Z",
+   "ssylki": [
+    "https://elpais.com/espana/madrid/2026-12-17/la-sierra-de-madrid-espera-la-primera-nevada-del-invierno-con-hasta-cinco-centimetros-de-nieve.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "La sierra de Madrid espera la primera nevada del invierno con hasta cinco centímetros de nieve",
+     "ssylka": "https://elpais.com/espana/madrid/2026-12-17/la-sierra-de-madrid-espera-la-primera-nevada-del-invierno-con-hasta-cinco-centimetros-de-nieve.html",
+     "vremya": "2026-12-17T21:34Z"
+    }
+   ]
+  },
+  {
+   "tema": "Jorge Buxadé niega que haya habido un registro en la sede de Vox: \"La Policía no ha abierto ningún cajón ni se ha llevado cajas\"",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -173,12 +193,19 @@
    "pervoe": "2026-12-17T20:59Z",
    "poslednee": "2026-12-17T20:59Z",
    "ssylki": [
+    "https://www.20minutos.es/nacional/jorge-buxade-niega-que-haya-habido-un-registro-sede-vox-policia-no-ha-abierto-ningun-cajon-no-se-ha-llevado-cajas_7075052_0.html",
     "https://www.20minutos.es/nacional/jorge-buxade-niega-que-haya-habido-un-registro-sede-vox-policia-no-ha-abierto-ningun-cajon-no-se-ha-llevado-cajas_7075052_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "Jorge Buxadé niega que haya habido un registro: \"La Policía no ha abierto ningún cajón ni se ha llevado cajas\"",
+     "ssylka": "https://www.20minutos.es/nacional/jorge-buxade-niega-que-haya-habido-un-registro-sede-vox-policia-no-ha-abierto-ningun-cajon-no-se-ha-llevado-cajas_7075052_0.html",
+     "vremya": "2026-12-17T20:59Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Jorge Buxadé niega que haya habido un registro en la sede de Vox: \"La Policía no ha abierto ningún cajón ni se ha llevado cajas\"",
      "ssylka": "https://www.20minutos.es/nacional/jorge-buxade-niega-que-haya-habido-un-registro-sede-vox-policia-no-ha-abierto-ningun-cajon-no-se-ha-llevado-cajas_7075052_0.html",
      "vremya": "2026-12-17T20:59Z"
     }
@@ -535,26 +562,6 @@
      "zagolovok": "Los representantes del PSOE en Melilla recogen sus credenciales tras el rechazo a repetir las elecciones - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcFRma0V6by1hanBFWHI3NUc5Y2thNUMxc2MzT3pndzhDRmtEalFHNWtrbTZFT1VsR3NZYzlQbjJMT29GR2VZdVlJcTFGRC1yOG9hQ3oxZGEtWnBQYnBESnBSVWxBVThsT0FLSEZFWml0QktFY2lfMldKQWt1MVI0OVc3RUxxMzZ0cGxiWHVMNTlHR0x6b2hBN3BUdEtPZ2czWDNncEt4OEQtN1RUcTY5dzdTMWxiRFUyWnkydWkyamRCekFPWXBYU2ltaVRCQQ?oc=5",
      "vremya": "2026-12-17T16:12Z"
-    }
-   ]
-  },
-  {
-   "tema": "Bellido augura nerviosismo y crispación ante las próximas elecciones de mayo - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-17T15:36Z",
-   "poslednee": "2026-12-17T15:36Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNmQ1QUhXb04ydFR6R3kycnJjckhtVzRjWTlyeDBVUlJVTWpDeDhGYTRBRFJZUjBBcUZtRG52QWxaa0xRMFJMZjdqWURCVmNVNjQ1YTVERFIxR0pLMTZKV1l6Sl90QnJSV2F2VGRFWlUwS0MxZThUT3NaNDNORjRkZmtfcw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Bellido augura nerviosismo y crispación ante las próximas elecciones de mayo - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNmQ1QUhXb04ydFR6R3kycnJjckhtVzRjWTlyeDBVUlJVTWpDeDhGYTRBRFJZUjBBcUZtRG52QWxaa0xRMFJMZjdqWURCVmNVNjQ1YTVERFIxR0pLMTZKV1l6Sl90QnJSV2F2VGRFWlUwS0MxZThUT3NaNDNORjRkZmtfcw?oc=5",
-     "vremya": "2026-12-17T15:36Z"
     }
    ]
   }
