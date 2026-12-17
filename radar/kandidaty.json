@@ -1,589 +1,133 @@
 {
- "obnovleno": "2026-12-16T21:46Z",
+ "obnovleno": "2026-12-17T07:13Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 16 свежих",
-  "RTVE: 1 подходящих из 84 свежих",
-  "El País: 0 подходящих из 7 свежих",
-  "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 0 подходящих из 11 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "EFE: 1 подходящих из 12 свежих",
+  "RTVE: 1 подходящих из 30 свежих",
+  "El País: 1 подходящих из 8 свежих",
+  "El Mundo: 0 подходящих из 2 свежих",
+  "20minutos: 1 подходящих из 17 свежих",
+  "Europa Press: 2 подходящих из 3 свежих",
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "El Gobierno en funciones, PP y Vox se reúnen este jueves en Moncloa para \"avanzar\" en el traspaso de poderes - RTVE.es",
-   "izdaniy": 6,
+   "tema": "Última hora de la actualidad política, en directo: Gobierno, PP y Vox se reúnen hoy para el traspaso de poderes",
+   "izdaniy": 1,
    "izdaniya": [
-    "20minutos",
-    "EFE",
-    "El Mundo",
-    "Europa Press",
-    "Expansión",
-    "RTVE"
+    "Europa Press"
    ],
-   "pervoe": "2026-12-16T16:02Z",
-   "poslednee": "2026-12-16T20:20Z",
+   "pervoe": "2026-12-17T07:06Z",
+   "poslednee": "2026-12-17T07:06Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX01ybWsxWDd5R3VqZ1pDbkdNTC10UWRoME9iaVA0VzhNSW92dXpOTEpoczNyTVlIenJCTm4wckVwdnZjOW1QdHJnWnMzNG1BYjFiUUNBRXdDSXBWOGdHRFlVVGVJZklGSk1aVkU0V29yejhKdmlIQWFIOXZ4R1Y3dEZfWW1iSTlPOTRvdw?oc=5",
-    "https://www.20minutos.es/nacional/quien-es-montserrat-lluis-vox-traspaso-poderes-gobierno_7050502_0.html",
-    "https://www.expansion.com/economia/2026/12/16/manana-arranca-negociacion-pp-vox-gobierno-traspaso-poderes.html",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmNjaGVMZnY5VWVoVnJUX3o0NGxiUHBUZnNPZ0p5OUN6OHVleHVZTnUzZkZrblZpUzR0Um0wOWlqVHZBdkVVQWNiQzNGMmZQenR5V0ttMWpBMGtGbkxXX1RESE1EZUJaUTVvb0tTLV91NmFkYTVJYzdtanFDNmE1VVJJMG8?oc=5",
-    "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html",
-    "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNTB2aG5QNVQ0T09SVDB1N19KbjAzdUdpa2lLSU1OQzdIZlp1SldIVjFjVHdFUVlFcTQ0eFBZWlFqby16U2lHazhLZ0I1UnJoRVE3bEF1SktUQ2Y5b0sxRXZHNEVjUUVPcmU3SERkY29VNnFCZHA0WTN2LUxvbVV0SW9tUnFFR1dBenI4MWJGRjh3azRnNlRhYWxVR0ZfZ00?oc=5",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzN2MwblJrVnk1eUZZY1B5OUpldU5LQTRXeFpTeUpWRUk2eC1rSnJtZ2ZZSkxzZUFWMGlNRnZ1Snh1ZFU1aG4zTVF2NGt6MUlvODRGWVV5bmphZDRPenVDeGx0Z0pJaDBrMGVIaFBR?oc=5"
+    "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-gobierno-pp-vox-reunen-hoy-traspaso-poderes-20261217080613.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Última hora de la actualidad política, en directo: Gobierno, PP y Vox se reúnen hoy para el traspaso de poderes",
+     "ssylka": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-gobierno-pp-vox-reunen-hoy-traspaso-poderes-20261217080613.html",
+     "vremya": "2026-12-17T07:06Z"
+    }
+   ]
+  },
+  {
+   "tema": "Renfe, Ouigo e iryo retoman el servicio Madrid-Andalucía con varios trenes completos - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-17T07:00Z",
+   "poslednee": "2026-12-17T07:00Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZFdpcXBZMFZ3ZFpZTTV3NmkzMGV3ZXFiUmJFUzBxdWpsQjkwdm1ybURwVXdCRHZLbWEzLTNZU3dSWDF6UEp0N0hIY1Q2bkxTSWFuOUU5LVJGckhuNWxHaTZFRU9kRElUdzFBX25FNHFwTDRKWVhRMjhBbVpyRkVkeTd6dmthS0xtcHdvellVOA?oc=5"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "Montserrat Lluis representará a Vox en la reunión entre el Gobierno y el PP de este jueves - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX01ybWsxWDd5R3VqZ1pDbkdNTC10UWRoME9iaVA0VzhNSW92dXpOTEpoczNyTVlIenJCTm4wckVwdnZjOW1QdHJnWnMzNG1BYjFiUUNBRXdDSXBWOGdHRFlVVGVJZklGSk1aVkU0V29yejhKdmlIQWFIOXZ4R1Y3dEZfWW1iSTlPOTRvdw?oc=5",
-     "vremya": "2026-12-16T16:02Z"
-    },
+     "zagolovok": "Renfe, Ouigo e iryo retoman el servicio Madrid-Andalucía con varios trenes completos - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZFdpcXBZMFZ3ZFpZTTV3NmkzMGV3ZXFiUmJFUzBxdWpsQjkwdm1ybURwVXdCRHZLbWEzLTNZU3dSWDF6UEp0N0hIY1Q2bkxTSWFuOUU5LVJGckhuNWxHaTZFRU9kRElUdzFBX25FNHFwTDRKWVhRMjhBbVpyRkVkeTd6dmthS0xtcHdvellVOA?oc=5",
+     "vremya": "2026-12-17T07:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gran Wyoming justifica en su despedida en ‘Cara al show’ ser un “gran tenedor” de pisos: “Mis alquileres son baratos”",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-17T06:49Z",
+   "poslednee": "2026-12-17T06:49Z",
+   "ssylki": [
+    "https://elpais.com/television/2026-12-17/el-gran-wyoming-justifica-en-su-despedida-en-cara-al-show-ser-un-gran-tenedor-de-pisos-mis-alquileres-son-baratos.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Gran Wyoming justifica en su despedida en ‘Cara al show’ ser un “gran tenedor” de pisos: “Mis alquileres son baratos”",
+     "ssylka": "https://elpais.com/television/2026-12-17/el-gran-wyoming-justifica-en-su-despedida-en-cara-al-show-ser-un-gran-tenedor-de-pisos-mis-alquileres-son-baratos.html",
+     "vremya": "2026-12-17T06:49Z"
+    }
+   ]
+  },
+  {
+   "tema": "La compra de viviendas cae 20% en 2026, pero los precios no bajan - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-17T06:15Z",
+   "poslednee": "2026-12-17T06:15Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUHA4X2ZHc3VlX0NFaERPcUhsY1pwc1dYWm41MnZOWFFxQmJ3U0lxVF90UDZGMVdDR0pYSlZtSHRhMVBpTDVLdVZyLV9ya2x6a3hSM1dDMU5PcU5Pc1BHNnotOEpBUnlNQ3ZoUGtEbEJnUTlfNVRWR19FZW1oNW4xY18tRmdRYnI1WkRkWVBWdXJ5Z1B0NlVIcWpfc01QZG9PU1pRdkw2VzhTa1JaVklidXQybEtIYmFyMzdTZXFpQ1dOdw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "La compra de viviendas cae 20% en 2026, pero los precios no bajan - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUHA4X2ZHc3VlX0NFaERPcUhsY1pwc1dYWm41MnZOWFFxQmJ3U0lxVF90UDZGMVdDR0pYSlZtSHRhMVBpTDVLdVZyLV9ya2x6a3hSM1dDMU5PcU5Pc1BHNnotOEpBUnlNQ3ZoUGtEbEJnUTlfNVRWR19FZW1oNW4xY18tRmdRYnI1WkRkWVBWdXJ5Z1B0NlVIcWpfc01QZG9PU1pRdkw2VzhTa1JaVklidXQybEtIYmFyMzdTZXFpQ1dOdw?oc=5",
+     "vremya": "2026-12-17T06:15Z"
+    }
+   ]
+  },
+  {
+   "tema": "El sueldo de Louzán pasa de 400.000 euros: más de 4 veces el del presidente del Gobierno... aunque menos que el de Rubiales",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-17T06:07Z",
+   "poslednee": "2026-12-17T06:07Z",
+   "ssylki": [
+    "https://www.20minutos.es/deportes/futbol/sueldo-louzan-pasa-400-000-euros-mas-cuatro-veces-presidente-gobierno-aunque-menos-que-rubiales_7074533_0.html"
+   ],
+   "zametki": [
     {
      "izd": "20minutos",
-     "zagolovok": "Quién es Montserrat Lluis, la elegida por Vox para participar en el traspaso de poderes con el Gobierno",
-     "ssylka": "https://www.20minutos.es/nacional/quien-es-montserrat-lluis-vox-traspaso-poderes-gobierno_7050502_0.html",
-     "vremya": "2026-12-16T16:23Z"
-    },
+     "zagolovok": "El sueldo de Louzán pasa de 400.000 euros: más de 4 veces el del presidente del Gobierno... aunque menos que el de Rubiales",
+     "ssylka": "https://www.20minutos.es/deportes/futbol/sueldo-louzan-pasa-400-000-euros-mas-cuatro-veces-presidente-gobierno-aunque-menos-que-rubiales_7074533_0.html",
+     "vremya": "2026-12-17T06:07Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno vasco moviliza 1.000 millones de capital privado en el primer año de su plan de inversión empresarial",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Expansión"
+   ],
+   "pervoe": "2026-12-17T06:02Z",
+   "poslednee": "2026-12-17T06:02Z",
+   "ssylki": [
+    "https://www.expansion.com/empresas/2026/12/17/gobierno-vasco-moviliza-1-000-millones-capital-privado-primer-ano-plan-inversion-empresarial.html"
+   ],
+   "zametki": [
     {
      "izd": "Expansión",
-     "zagolovok": "Mañana arranca la negociación de PP y Vox con el Gobierno para el traspaso de poderes",
-     "ssylka": "https://www.expansion.com/economia/2026/12/16/manana-arranca-negociacion-pp-vox-gobierno-traspaso-poderes.html",
-     "vremya": "2026-12-16T17:09Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Colau afirma que Frente Amplio no dará ni un minuto de tregua al «Gobierno de la Kitchen» - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmNjaGVMZnY5VWVoVnJUX3o0NGxiUHBUZnNPZ0p5OUN6OHVleHVZTnUzZkZrblZpUzR0Um0wOWlqVHZBdkVVQWNiQzNGMmZQenR5V0ttMWpBMGtGbkxXX1RESE1EZUJaUTVvb0tTLV91NmFkYTVJYzdtanFDNmE1VVJJMG8?oc=5",
-     "vremya": "2026-12-16T17:40Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Colau será la portavoz en el Congreso de un Frente Amplio que buscará atraer a votantes de PP y Vox \"perjudicados\" por sus políticas",
-     "ssylka": "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html",
-     "vremya": "2026-12-16T18:16Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Colau será la portavoz en el Congreso de un Frente Amplio que buscará atraer a votantes de PP y Vox",
-     "ssylka": "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html",
-     "vremya": "2026-12-16T18:16Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Frente Amplio elige como portavoz en el Congreso a Colau - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNTB2aG5QNVQ0T09SVDB1N19KbjAzdUdpa2lLSU1OQzdIZlp1SldIVjFjVHdFUVlFcTQ0eFBZWlFqby16U2lHazhLZ0I1UnJoRVE3bEF1SktUQ2Y5b0sxRXZHNEVjUUVPcmU3SERkY29VNnFCZHA0WTN2LUxvbVV0SW9tUnFFR1dBenI4MWJGRjh3azRnNlRhYWxVR0ZfZ00?oc=5",
-     "vremya": "2026-12-16T18:25Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Colau será la portavoz de Frente Amplio en el Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzN2MwblJrVnk1eUZZY1B5OUpldU5LQTRXeFpTeUpWRUk2eC1rSnJtZ2ZZSkxzZUFWMGlNRnZ1Snh1ZFU1aG4zTVF2NGt6MUlvODRGWVV5bmphZDRPenVDeGx0Z0pJaDBrMGVIaFBR?oc=5",
-     "vremya": "2026-12-16T18:34Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Frente Amplio se constituirá como grupo plurinacional en el Congreso con Ada Colau como portavoz",
-     "ssylka": "https://www.europapress.es/nacional/noticia-frente-amplio-constituira-grupo-plurinacional-congreso-ada-colau-portavoz-20261216193543.html",
-     "vremya": "2026-12-16T18:35Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Frente Amplio nombra a Colau portavoz en el Congreso y aplaza los roles de Emilio Delgado y los demás partidos en el grupo",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/16/6b22db9d21efa0fd518b4590.html",
-     "vremya": "2026-12-16T18:45Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno en funciones, PP y Vox se reúnen este jueves en Moncloa para \"avanzar\" en el traspaso de poderes - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1VVN05YV0ROb1ZZTmh5Y0dZWWtxdXBKXzI2RUNrSjU2Z0tiZUFDQlRScVk3b2haWlBmMFVxZ0IyazMyTGRXbGRLZXNiWHAzWHZfWEx2TXN2bXVobUVzTHdlZjZucW83c2NGWnhqYkRGbUwyUmtxX000WlpBYjFvcllSd2RDeldSMW9nb2FmZDBFUFh2Ym9xdDBEbDB0VmVIQ3I4dDNtY2hpaHpLSDNvaFZpWnh4ZG12bTE5Tk9HOTB3VTllVkgxdF9sRDJPYXc?oc=5",
-     "vremya": "2026-12-16T20:20Z"
-    }
-   ]
-  },
-  {
-   "tema": "Rovi nombra consejera a la exvicepresidenta del Gobierno Soraya Sáenz de Santamaría",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El País",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-16T17:15Z",
-   "poslednee": "2026-12-16T17:56Z",
-   "ssylki": [
-    "https://cincodias.elpais.com/companias/2026-12-16/rovi-nombra-consejera-a-la-ex-vicepresidenta-del-gobierno-soraya-saenz-de-santamaria.html",
-    "https://www.europapress.es/economia/noticia-rovi-nombra-consejera-exvicepresidenta-gobierno-soraya-saenz-santamaria-20261216185609.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Rovi nombra consejera a la ex vicepresidenta del Gobierno Soraya Sáenz de Santamaría",
-     "ssylka": "https://cincodias.elpais.com/companias/2026-12-16/rovi-nombra-consejera-a-la-ex-vicepresidenta-del-gobierno-soraya-saenz-de-santamaria.html",
-     "vremya": "2026-12-16T17:15Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Rovi nombra consejera a la exvicepresidenta del Gobierno Soraya Sáenz de Santamaría",
-     "ssylka": "https://www.europapress.es/economia/noticia-rovi-nombra-consejera-exvicepresidenta-gobierno-soraya-saenz-santamaria-20261216185609.html",
-     "vremya": "2026-12-16T17:56Z"
-    }
-   ]
-  },
-  {
-   "tema": "Nervión en Sevilla: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T18:20Z",
-   "poslednee": "2026-12-16T19:33Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQnAzS1RSeDlRR3ZmaWRIbkxzUHRjeDRraWZSc2FRUGZkNWk5WGZQTGNRUF9PSENBVHF6TWNvT2VnOUJhSmNoazB1aXowbDduR3Y5N1BOaGNGcEZ3OTJNbzFtaTN4WV9ENEpsOUk2V0NwaEtRWVdkclR0V25SS0JERzJXZHhzYVRnS1YxSkxXRFdtdHhjaWdGOHlPQndoWHBQQnBkaw?oc=5",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQVNmT3pJOTJ1OVVnM3h3cU9hUXJraDZpYlNZMlBaTTNoWHUwamxTd2Z0SVhnckktYlItVDdfc2ljazlIRUlGRVN3UnpUdElFOExfR1ljT3c4OTlEdWhnbnlEZzg5Wi0ycUhzSTJFbTdrdTF5eHl6b0pKX1p6b1FwZlZteGQ2TFJXMjhpbl9WRlNtdGwxS0ZKNXJaS2ZEVlB3RkwzcUFjRFUtWWJkdGNyUlRmdnRhdERub3FsQVVR?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQczFheWNtbTd2STNaSW5vLWtqSF83dUR4S3RCRkRRT0JXbDBReXllN2dqdnRRR005YTF0ck96VFFDaXFhSHNQc2FqTmtzeWZVWEdDUXpaMTJ1ZWNUN0M1U3p3aHZPWnBmQW5FZDRZV1ZGY2pRbGp2ZDN5cWlWQVVlb1I2X2JYY3lTa0lZcUVJQ1dxd0VvVS1jQ3dHSEZQci1OdklOSw?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOGVDeGN1Sm1scXpBTHpnYm1Ib003ZWZRSFU4OG1nZjc0TFhOc1NoMjBlbXNlZW5tendtSi1QdklDYWl4U21BMlBoMTQ0bWZqdk9JSkkwOWNGdmhBR1h2NE0zT1RuYnJ5Q3RjUVJXNzA1SER3ekpkQzVkU2lNR3J3RG9FaGtFak5QOFBrc2JBaWlLS0YwSTBTM1RPWQ?oc=5",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ0dUZUt5SERGRnJDRG02cVJ4MUdHd0cwNDRtOGhDWDV0VGE2Vkx2c0lvRlRIOW1XeW9wdDNTN2cyYkNfcGpyQlFFMFEyRDdLQ3dpWXVoOXY5bDlDTFpQTjVJdTVsNVZMeE9wRm9LZkNIQkZOeVl1ZDh4WEZucy1pdlMwMG1Zd1ZlNUw5SEd5dDVCS0hMbXlpM3JtT0t0a2YycmNTNWk4UWxVMTNqaTJRbktPUVNBa21uMkxScEZB?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNODZxQ3FVeTl5aGNVUU81cVI1Mm51dnlEM0FsaWtSR1F6YW92VFA3LXN1aWl1MHhaXzRCVmw0clRNUGljcnBlOGk5WEhVbDRac3ZiVmhMNmNtc2FaeVI3ZFQ2WDZ0MHV4ZUlQdE52V21oTHRUb0pSenZqN2NubUU3V25rU1VKV29uTjhtQzVicEE?oc=5",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRUMzRGdURDY4TFEwcXlScnZnSkZuSmNXWXNGLTBROUs4RFZSRW1xeXJWeDdOeEF6VkxDcTl5NTFha0IzMm14TmJvbzA4LVRVbncxZTlEYkVCdTJoaFdaU1YzNkxiSDlyTDdvcTFtVXQ5eGxxX2h1Z0plaWFoVVlVN3RYWGZNMURRQWR0dW9mSVEyRVIxVElFZ1JEZHdvYkJSUE1rZDNjaEtOckhv?oc=5",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeWh0dU5lYzFNeC1yOTRIZWpKM05aYWNoVXhwWnY1cElLTWE1TF9MNF9sdm5DeFlidXRVT0EwZzItVlJaVUd1YTg5MElLTUtZV1RDNnM3UWxPSHFkblA0dmJBLWlkZEMwb2FDRjJfc3RPbjNRM3h6T2lBWVZMWXl4WDdmWndVVlZhVm14aXZjZDhaZXZtTGNSRWhsRVg4THptOFlNMlRnWm4?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Usera en Latina: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQnAzS1RSeDlRR3ZmaWRIbkxzUHRjeDRraWZSc2FRUGZkNWk5WGZQTGNRUF9PSENBVHF6TWNvT2VnOUJhSmNoazB1aXowbDduR3Y5N1BOaGNGcEZ3OTJNbzFtaTN4WV9ENEpsOUk2V0NwaEtRWVdkclR0V25SS0JERzJXZHhzYVRnS1YxSkxXRFdtdHhjaWdGOHlPQndoWHBQQnBkaw?oc=5",
-     "vremya": "2026-12-16T18:20Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Poblats Oest en Zaidia: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQVNmT3pJOTJ1OVVnM3h3cU9hUXJraDZpYlNZMlBaTTNoWHUwamxTd2Z0SVhnckktYlItVDdfc2ljazlIRUlGRVN3UnpUdElFOExfR1ljT3c4OTlEdWhnbnlEZzg5Wi0ycUhzSTJFbTdrdTF5eHl6b0pKX1p6b1FwZlZteGQ2TFJXMjhpbl9WRlNtdGwxS0ZKNXJaS2ZEVlB3RkwzcUFjRFUtWWJkdGNyUlRmdnRhdERub3FsQVVR?oc=5",
-     "vremya": "2026-12-16T18:22Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Ciutat Vella en Gràcia: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQczFheWNtbTd2STNaSW5vLWtqSF83dUR4S3RCRkRRT0JXbDBReXllN2dqdnRRR005YTF0ck96VFFDaXFhSHNQc2FqTmtzeWZVWEdDUXpaMTJ1ZWNUN0M1U3p3aHZPWnBmQW5FZDRZV1ZGY2pRbGp2ZDN5cWlWQVVlb1I2X2JYY3lTa0lZcUVJQ1dxd0VvVS1jQ3dHSEZQci1OdklOSw?oc=5",
-     "vremya": "2026-12-16T18:25Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Ciudad-Jardín en Ciudad-Jardín: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOGVDeGN1Sm1scXpBTHpnYm1Ib003ZWZRSFU4OG1nZjc0TFhOc1NoMjBlbXNlZW5tendtSi1QdklDYWl4U21BMlBoMTQ0bWZqdk9JSkkwOWNGdmhBR1h2NE0zT1RuYnJ5Q3RjUVJXNzA1SER3ekpkQzVkU2lNR3J3RG9FaGtFak5QOFBrc2JBaWlLS0YwSTBTM1RPWQ?oc=5",
-     "vremya": "2026-12-16T18:34Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Benimaclet en Campanar: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ0dUZUt5SERGRnJDRG02cVJ4MUdHd0cwNDRtOGhDWDV0VGE2Vkx2c0lvRlRIOW1XeW9wdDNTN2cyYkNfcGpyQlFFMFEyRDdLQ3dpWXVoOXY5bDlDTFpQTjVJdTVsNVZMeE9wRm9LZkNIQkZOeVl1ZDh4WEZucy1pdlMwMG1Zd1ZlNUw5SEd5dDVCS0hMbXlpM3JtT0t0a2YycmNTNWk4UWxVMTNqaTJRbktPUVNBa21uMkxScEZB?oc=5",
-     "vremya": "2026-12-16T18:37Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Listado de municipios de Bizkaia en Elecciones Generales 2016 al Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNODZxQ3FVeTl5aGNVUU81cVI1Mm51dnlEM0FsaWtSR1F6YW92VFA3LXN1aWl1MHhaXzRCVmw0clRNUGljcnBlOGk5WEhVbDRac3ZiVmhMNmNtc2FaeVI3ZFQ2WDZ0MHV4ZUlQdE52V21oTHRUb0pSenZqN2NubUU3V25rU1VKV29uTjhtQzVicEE?oc=5",
-     "vremya": "2026-12-16T18:37Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Carabanchel en Centro: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRUMzRGdURDY4TFEwcXlScnZnSkZuSmNXWXNGLTBROUs4RFZSRW1xeXJWeDdOeEF6VkxDcTl5NTFha0IzMm14TmJvbzA4LVRVbncxZTlEYkVCdTJoaFdaU1YzNkxiSDlyTDdvcTFtVXQ5eGxxX2h1Z0plaWFoVVlVN3RYWGZNMURRQWR0dW9mSVEyRVIxVElFZ1JEZHdvYkJSUE1rZDNjaEtOckhv?oc=5",
-     "vremya": "2026-12-16T18:38Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Sant Martí en Sant Andreu: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeWh0dU5lYzFNeC1yOTRIZWpKM05aYWNoVXhwWnY1cElLTWE1TF9MNF9sdm5DeFlidXRVT0EwZzItVlJaVUd1YTg5MElLTUtZV1RDNnM3UWxPSHFkblA0dmJBLWlkZEMwb2FDRjJfc3RPbjNRM3h6T2lBWVZMWXl4WDdmWndVVlZhVm14aXZjZDhaZXZtTGNSRWhsRVg4THptOFlNMlRnWm4?oc=5",
-     "vremya": "2026-12-16T18:46Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Torrero - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUl84RDd3RktfaXpURWYyRTNfMU9CR3pldEs5SDREbldTQ3cySkxrUTlqNzEyZFFFOE4zMEI2Tk5XNVgxa2M0d1RvUkY4bTdRUHdzcWxjUTZTLXBHbGl5MDVYQnBYY2ZNODFaa2gyN29tMjA5UWpsNDhNRDR4M2hsMzJBSlNWbW5jbUE?oc=5",
-     "vremya": "2026-12-16T19:00Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Chamartín en Chamberí: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUXFuV1FsYUtBZE1WWnVNb0I0VUVyVHJmcXgxa0dBaU0ydE5iSHd3c3hlNFZ3MVUzcWotWTJ0b0ZwTXFoTU1qbzhHdWhDeER6QWg0NmhSX3YtOVo0NU90MlJSTGJJUlRtRnNxdDdFY05ZeGJKMWZFaFZFdUJUVDRJMTZBREh6UmdMQmVEUnJlem1Bdkh3RkpwY213YmFQWFZTSFU2aWZRRkFjR21l?oc=5",
-     "vremya": "2026-12-16T19:19Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Nervión en Sevilla: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd0tDQWdCbDMtYkd4cnhQV0VuWEZXc1hHbkx5WWx4dVV3dnFNaDA5RXdkSkRKXzNXSVR2WXp4c1VXVmoyZ0w4VHpqMks3eGhGVF9zZHZxYmFwOTRWZWZkQXdNSEFfM3diY2ZTcWIzdGs1OHhMZHgzMjZyUjRCNURfaFhR?oc=5",
-     "vremya": "2026-12-16T19:33Z"
-    }
-   ]
-  },
-  {
-   "tema": "Voluntarios llevan música y alegría a los mayores de una residencia en Sevilla - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T16:28Z",
-   "poslednee": "2026-12-16T19:28Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSDFjaWVxbEpuTThtYWtxSWhXblZieE0wVFVwZnc5ZnBMQ2RnZWs0T1J6d3NtUVJGNnI5RXhucmgtZjdlWTdVLThqQVhLR0pDeUZMLXFrT3VvZ0psV0hFVjJIRTZQckI1LUJzUEFfblNHRUxXZnVBb3N4RGhfTHF0RzNMbXd6OFE4?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcHVOeXdiT0dYWlNzVXJiVGR5MG1nY3N3YlVPRFVPd1JEX2Uzc3NRSmN0am8yYkxqenZ2QmVkUVZBeDlFQVFaV2VfUEhGTC1KRkRBTW9uSkZZOG9CczFhOVZrcGFjUGdiMnU5aEFwczBIU3RZXzkyLVhzREN6WExNOF9ZcXM?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔴Expulsan de la residencia en la que está a un anciano de 91 años, con Alzheimer avanzado, cáncer y un grado III de dependencia. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSDFjaWVxbEpuTThtYWtxSWhXblZieE0wVFVwZnc5ZnBMQ2RnZWs0T1J6d3NtUVJGNnI5RXhucmgtZjdlWTdVLThqQVhLR0pDeUZMLXFrT3VvZ0psV0hFVjJIRTZQckI1LUJzUEFfblNHRUxXZnVBb3N4RGhfTHF0RzNMbXd6OFE4?oc=5",
-     "vremya": "2026-12-16T16:28Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Voluntarios llevan música y alegría a los mayores de una residencia en Sevilla - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcHVOeXdiT0dYWlNzVXJiVGR5MG1nY3N3YlVPRFVPd1JEX2Uzc3NRSmN0am8yYkxqenZ2QmVkUVZBeDlFQVFaV2VfUEhGTC1KRkRBTW9uSkZZOG9CczFhOVZrcGFjUGdiMnU5aEFwczBIU3RZXzkyLVhzREN6WExNOF9ZcXM?oc=5",
-     "vremya": "2026-12-16T19:28Z"
-    }
-   ]
-  },
-  {
-   "tema": "Comprobar Bonoloto: resultados de hoy, miércoles 16 de diciembre de 2026",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-16T19:00Z",
-   "poslednee": "2026-12-16T19:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-miercoles-16-diciembre-2026_7074495_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Comprobar Bonoloto: resultados de hoy, miércoles 16 de diciembre de 2026",
-     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-miercoles-16-diciembre-2026_7074495_0.html",
-     "vremya": "2026-12-16T19:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Ciudad de México aprueba una reforma para limitar el alza de los alquileres - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-16T17:19Z",
-   "poslednee": "2026-12-16T18:45Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSXNSWFUwRkY0Y2dUS1c3UHZnNFd4SkdMUXVYZ214U01zTTVFaFNwUnhOXzB1cjJYMEt3ekNkZi1RNjdiUFlOdVdjTkFtTkhyczhRV2RQdkJ5cDd3Wk5zd0NKWTJwcnZLOE1QRWRSMkVFVWdCNzByN0RJOGdHTVlOakJhanNuWk9taE1LY3Z6YmpSdw?oc=5",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTnFGcFczT2gwcTBkeEY2VWhBTGRfWFhNX0lta0x2T1ZEZjBFRnRzS3VGWmVXTzkybHd5X1Jjb3dJNXZIdVZqUUYzNGM4RnNKVW9rOFBZODNnckJGbFV5SVE2RkFEaEw2eFhMeUpKQmJreXVfTjU0aDBGSTkzLWhBb3BzN1BLVmI4bHV1bFBrLWk1UlpJVHk2SkJ3?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcURqTEZVRF9leC1aZVJFNWtRRUJqQnR3aE5yNDloMDdvb0dHdlNRNUl4dmtNTy1LRUhCVHA1MXA4Z3Izem9uVVlQUHNCMmVrNlp5VXUtZ1N0Y2FpME45Nm9SaC1HYlpuUWRPUG5DVWxoTXY2Z2RvQlVhSG1rSVFGY2RTNnROZ3pPQUljelUtS2piak9PSTNUeTlucDA?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Asturias aprueba su primera ley de vivienda - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSXNSWFUwRkY0Y2dUS1c3UHZnNFd4SkdMUXVYZ214U01zTTVFaFNwUnhOXzB1cjJYMEt3ekNkZi1RNjdiUFlOdVdjTkFtTkhyczhRV2RQdkJ5cDd3Wk5zd0NKWTJwcnZLOE1QRWRSMkVFVWdCNzByN0RJOGdHTVlOakJhanNuWk9taE1LY3Z6YmpSdw?oc=5",
-     "vremya": "2026-12-16T17:19Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La compra de vivienda desciende en Asturias un 25,6 % interanual en octubre - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTnFGcFczT2gwcTBkeEY2VWhBTGRfWFhNX0lta0x2T1ZEZjBFRnRzS3VGWmVXTzkybHd5X1Jjb3dJNXZIdVZqUUYzNGM4RnNKVW9rOFBZODNnckJGbFV5SVE2RkFEaEw2eFhMeUpKQmJreXVfTjU0aDBGSTkzLWhBb3BzN1BLVmI4bHV1bFBrLWk1UlpJVHk2SkJ3?oc=5",
-     "vremya": "2026-12-16T17:40Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Ciudad de México aprueba una reforma para limitar el alza de los alquileres - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcURqTEZVRF9leC1aZVJFNWtRRUJqQnR3aE5yNDloMDdvb0dHdlNRNUl4dmtNTy1LRUhCVHA1MXA4Z3Izem9uVVlQUHNCMmVrNlp5VXUtZ1N0Y2FpME45Nm9SaC1HYlpuUWRPUG5DVWxoTXY2Z2RvQlVhSG1rSVFGY2RTNnROZ3pPQUljelUtS2piak9PSTNUeTlucDA?oc=5",
-     "vremya": "2026-12-16T18:45Z"
-    }
-   ]
-  },
-  {
-   "tema": "Bulos en 20 idiomas elogian falsas políticas anti-inmigración de un gobierno PP-Vox inexistente - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T17:33Z",
-   "poslednee": "2026-12-16T18:37Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN3ZvSFl2UU00VldkSk1NWUx6YjZvbE9CNERNRXlHTXpNcTNLdFdHQW5OZXVrN19ZdTNZN3dta1J5YnNJQmZkUWpia1JfOHhyRFZnemtWS3dhTEJmVWU3S2ctbGNGRFR4cWpwcXNrdW1vcFUyUk9BMTZmNFpnTkxvMF9LLXc?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWktOUXNWRWloSkZUS2l5YnNvYlFQUHp2aHZENTdTVTVzZ0QzUlYxM004MjRqdGpRQTR1ak53LU45UFBkQVpUcmVBLTRCLURaOWNzald4NHloOFFmR2duOWx5dkk2d3p3ZDJfSjZSNnMyd3dFSndMdE9ERzYyVkIzbm84VEU?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcWItYWRwaXVIWHBEdTg5Y1pjdjV1MWNiLUhxTjdMc1g4NGxoX3Rfa1dfdnR1V3NTTkt5SmYxYVlXNXd5T2g4QmYyRjM2cTNNSnRWNTRTZlJkYktucXNZMW03b3NZaFAxWXBLVWxvVmgxaWlsVmFheG15Mzg4RTF3bnJ5eF8?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "⚖️ Fernández Díaz niega conocer Kitchen y Rajoy defiende la legalidad de la operación, pese a que la sentencia recoge que buscaba ocultar pruebas que podían comprometer al PP. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN3ZvSFl2UU00VldkSk1NWUx6YjZvbE9CNERNRXlHTXpNcTNLdFdHQW5OZXVrN19ZdTNZN3dta1J5YnNJQmZkUWpia1JfOHhyRFZnemtWS3dhTEJmVWU3S2ctbGNGRFR4cWpwcXNrdW1vcFUyUk9BMTZmNFpnTkxvMF9LLXc?oc=5",
-     "vremya": "2026-12-16T17:33Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Fernández Díaz acusa al gobierno de Sánchez de acciones mafiosas en el caso Leire - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWktOUXNWRWloSkZUS2l5YnNvYlFQUHp2aHZENTdTVTVzZ0QzUlYxM004MjRqdGpRQTR1ak53LU45UFBkQVpUcmVBLTRCLURaOWNzald4NHloOFFmR2duOWx5dkk2d3p3ZDJfSjZSNnMyd3dFSndMdE9ERzYyVkIzbm84VEU?oc=5",
-     "vremya": "2026-12-16T17:50Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Bulos en 20 idiomas elogian falsas políticas anti-inmigración de un gobierno PP-Vox inexistente - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcWItYWRwaXVIWHBEdTg5Y1pjdjV1MWNiLUhxTjdMc1g4NGxoX3Rfa1dfdnR1V3NTTkt5SmYxYVlXNXd5T2g4QmYyRjM2cTNNSnRWNTRTZlJkYktucXNZMW03b3NZaFAxWXBLVWxvVmgxaWlsVmFheG15Mzg4RTF3bnJ5eF8?oc=5",
-     "vremya": "2026-12-16T18:37Z"
-    }
-   ]
-  },
-  {
-   "tema": "Alerta sanitaria por la presencia de semillas tóxicas en patés: hay hasta cuatro marcas afectadas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-16T18:29Z",
-   "poslednee": "2026-12-16T18:29Z",
-   "ssylki": [
-    "https://www.20minutos.es/salud/alerta-sanitaria-por-presencia-semillas-toxicas-pates-hay-cuatro-marcas-afectadas_7074478_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Alerta sanitaria por la presencia de semillas tóxicas en patés: hay hasta cuatro marcas afectadas",
-     "ssylka": "https://www.20minutos.es/salud/alerta-sanitaria-por-presencia-semillas-toxicas-pates-hay-cuatro-marcas-afectadas_7074478_0.html",
-     "vremya": "2026-12-16T18:29Z"
-    }
-   ]
-  },
-  {
-   "tema": "Scott Bessent reitera a Macron la oposición de EE.UU. al impuesto europeo a las tecnológicas - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-16T16:55Z",
-   "poslednee": "2026-12-16T17:56Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDhqbm9hQXNacWRWUk11WkxWUnN0bkwtME55RXVMQ2FTZ2VaelZZQ0RjMmlIb0dvOHh5RGNpWE8xT1ZRalFHWEFhWHlXc2taYmR5bXRIQjQ4V1R6UXJjVjZCQm1BM2p2Wm1lZEpBZlZVdkhwMkxmQkVRUFdGRV8yQVBfbnY4Mng5Q19rUHlwdDMySm9PVTBwd0VSdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYU1EdHczaF9ndDN4VlM2R0F4X1VxZmtUYndFRlJoMmlvb0tiS2ktSXhOTm5JOTFZZWZ0WlM5TGFBU0JkWHN0dmZMaGZ0RG5PMTZ2cWh6ekVRRVh4SjN4anVhYW9BLUFrTXdTZ1pOVDNaRFFhM2pSUHNjZWZwNGVXVERkTEVZOF9WRUV0S1pkSmdaMDFnYUh0bDE0bGdKb21OU0ZSUV9FT0ZRcGM?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Macron anuncia nuevas ayudas militares a Ucrania y asegura que Rusia se ha estancado - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDhqbm9hQXNacWRWUk11WkxWUnN0bkwtME55RXVMQ2FTZ2VaelZZQ0RjMmlIb0dvOHh5RGNpWE8xT1ZRalFHWEFhWHlXc2taYmR5bXRIQjQ4V1R6UXJjVjZCQm1BM2p2Wm1lZEpBZlZVdkhwMkxmQkVRUFdGRV8yQVBfbnY4Mng5Q19rUHlwdDMySm9PVTBwd0VSdw?oc=5",
-     "vremya": "2026-12-16T16:55Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Scott Bessent reitera a Macron la oposición de EE.UU. al impuesto europeo a las tecnológicas - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYU1EdHczaF9ndDN4VlM2R0F4X1VxZmtUYndFRlJoMmlvb0tiS2ktSXhOTm5JOTFZZWZ0WlM5TGFBU0JkWHN0dmZMaGZ0RG5PMTZ2cWh6ekVRRVh4SjN4anVhYW9BLUFrTXdTZ1pOVDNaRFFhM2pSUHNjZWZwNGVXVERkTEVZOF9WRUV0S1pkSmdaMDFnYUh0bDE0bGdKb21OU0ZSUV9FT0ZRcGM?oc=5",
-     "vremya": "2026-12-16T17:56Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los alcaldes del PSOE en la FEMP piden que el congreso para escoger al sucesor de Sánchez sea después de las elecciones de mayo",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-16T17:37Z",
-   "poslednee": "2026-12-16T17:37Z",
-   "ssylki": [
-    "https://elpais.com/espana/elecciones-generales/2026-12-16/los-alcaldes-del-psoe-en-la-femp-piden-que-el-congreso-para-escoger-al-sucesor-de-sanchez-sea-despues-de-las-elecciones-de-mayo.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Los alcaldes del PSOE en la FEMP piden que el congreso para escoger al sucesor de Sánchez sea después de las elecciones de mayo",
-     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-16/los-alcaldes-del-psoe-en-la-femp-piden-que-el-congreso-para-escoger-al-sucesor-de-sanchez-sea-despues-de-las-elecciones-de-mayo.html",
-     "vremya": "2026-12-16T17:37Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Instituto de Ciberseguridad (Incibe) alerta de anuncios en Instagram que toman el control de dispositivos iPhone sin actualizar",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-16T17:32Z",
-   "poslednee": "2026-12-16T17:32Z",
-   "ssylki": [
-    "https://www.elmundo.es/tecnologia/2026/12/16/6b22c921fdddffb5668b4570.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Instituto de Ciberseguridad (Incibe) alerta de anuncios en Instagram que toman el control de dispositivos iPhone sin actualizar",
-     "ssylka": "https://www.elmundo.es/tecnologia/2026/12/16/6b22c921fdddffb5668b4570.html",
-     "vremya": "2026-12-16T17:32Z"
-    }
-   ]
-  },
-  {
-   "tema": "El grupo vascocanario de PNV y CC acuerda mantenerse unido en el Congreso toda la legislatura y ya negocia portavocías",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-16T17:09Z",
-   "poslednee": "2026-12-16T17:09Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-grupo-vascocanario-pnv-cc-acuerda-mantenerse-unido-congreso-toda-legislatura-ya-negocia-portavocias-20261216180925.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El grupo vascocanario de PNV y CC acuerda mantenerse unido en el Congreso toda la legislatura y ya negocia portavocías",
-     "ssylka": "https://www.europapress.es/nacional/noticia-grupo-vascocanario-pnv-cc-acuerda-mantenerse-unido-congreso-toda-legislatura-ya-negocia-portavocias-20261216180925.html",
-     "vremya": "2026-12-16T17:09Z"
-    }
-   ]
-  },
-  {
-   "tema": "La invasión rusa deja pueblos ucranianos sin niños en los pueblos cercanos al frente - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T17:06Z",
-   "poslednee": "2026-12-16T17:06Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41c1EzMEVNYjVLajFURFZwbDRQR1R3OWpiN2dPaVZ4aGxHR3p6a0ZUTkVCSzZQTWpTRExxQk9aYTgyTW51VWFfak1XcDczT082UnVwV01WNjFORjNCTFVTZDlhbzE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "La invasión rusa deja pueblos ucranianos sin niños en los pueblos cercanos al frente - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41c1EzMEVNYjVLajFURFZwbDRQR1R3OWpiN2dPaVZ4aGxHR3p6a0ZUTkVCSzZQTWpTRExxQk9aYTgyTW51VWFfak1XcDczT082UnVwV01WNjFORjNCTFVTZDlhbzE?oc=5",
-     "vremya": "2026-12-16T17:06Z"
-    }
-   ]
-  },
-  {
-   "tema": "La eólica confía en que la entrada de Vox en el Gobierno no frenará parques: \"Donde tienen competencias no hemos visto cambios\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-16T16:58Z",
-   "poslednee": "2026-12-16T16:58Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/eolica-confia-que-entrada-vox-gobierno-no-frenara-parques-donde-tienen-competencias-no-hemos-visto-cambios_7074364_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La eólica confía en que la entrada de Vox en el Gobierno no frenará parques: \"Donde tienen competencias no hemos visto cambios\"",
-     "ssylka": "https://www.20minutos.es/nacional/eolica-confia-que-entrada-vox-gobierno-no-frenara-parques-donde-tienen-competencias-no-hemos-visto-cambios_7074364_0.html",
-     "vremya": "2026-12-16T16:58Z"
-    }
-   ]
-  },
-  {
-   "tema": "Prepara tu navidad con ayuda de Galaxy AI - EFE Comunica",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-16T16:25Z",
-   "poslednee": "2026-12-16T16:25Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qbDZvRUR3TlY0c0t6Wk5iYzc4eVJubmRnSnlTZ2NONDdHWkdWYkYtOVJPN3NfQTRSb1p1dEdseFB0am1JSTNMXzEwMDJpVGF5UVh6ekstal8xVFgzbzVaM2xqdHJnTFcxY1NRV3Uyb3NrcS1talJDakdB?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Prepara tu navidad con ayuda de Galaxy AI - EFE Comunica",
-     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qbDZvRUR3TlY0c0t6Wk5iYzc4eVJubmRnSnlTZ2NONDdHWkdWYkYtOVJPN3NfQTRSb1p1dEdseFB0am1JSTNMXzEwMDJpVGF5UVh6ekstal8xVFgzbzVaM2xqdHJnTFcxY1NRV3Uyb3NrcS1talJDakdB?oc=5",
-     "vremya": "2026-12-16T16:25Z"
-    }
-   ]
-  },
-  {
-   "tema": "La OMS alerta de más ataques contra sanitarios en zonas afectadas por ébola en la República Democrática del Congo - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T16:16Z",
-   "poslednee": "2026-12-16T16:16Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2YwWnk3VUdmRkNYUHlZT09jclhJYk5MZzltZ0dnSUN1ZkJ1QUltT2MyU2VtZWpNbEk5d2EyWFFieUc2ejdwejdRX2N2VC1EMVhXQTBSU3hyWUlMS1RqWnlRYkxtUXlLblJmSk9uSlo0N09SbTlLdzlVUDhGTWZXUHBTeEJBOFRzMlE0YmhISlBYOEM0WmlZRHNlTlhpU1dGRXVqQTBNQUJzSDd2bHBuZFdTUm1zS1haZHBCRGVB?oc=5",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY0J3bllnNHZ6T2g4NnJpT18waWFMWjVHM0E5T1dSaFdqWlRTcDkzZ1pmN2h6NWF5Z18tbmE0OXhyUUo4VnNXc2M4a18zNzFUMDY4dkZ2ZnBSeTVySkpmenhZblM2am5kWmt0TXFGVjctRXlZUTRyUjVLSk1aeTM1Tm5CQzkxdjdyYXV2ZG93QmZFaVk0Vjc4WERndWFSUVFkVzFzb01heUxWdm1zN1htVUJPazhONWZf?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "La OMS alerta de más ataques contra sanitarios en zonas del Congo con ébola en la rueda de prensa de fin de año - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2YwWnk3VUdmRkNYUHlZT09jclhJYk5MZzltZ0dnSUN1ZkJ1QUltT2MyU2VtZWpNbEk5d2EyWFFieUc2ejdwejdRX2N2VC1EMVhXQTBSU3hyWUlMS1RqWnlRYkxtUXlLblJmSk9uSlo0N09SbTlLdzlVUDhGTWZXUHBTeEJBOFRzMlE0YmhISlBYOEM0WmlZRHNlTlhpU1dGRXVqQTBNQUJzSDd2bHBuZFdTUm1zS1haZHBCRGVB?oc=5",
-     "vremya": "2026-12-16T16:16Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "La OMS alerta de más ataques contra sanitarios en zonas afectadas por ébola en la República Democrática del Congo - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY0J3bllnNHZ6T2g4NnJpT18waWFMWjVHM0E5T1dSaFdqWlRTcDkzZ1pmN2h6NWF5Z18tbmE0OXhyUUo4VnNXc2M4a18zNzFUMDY4dkZ2ZnBSeTVySkpmenhZblM2am5kWmt0TXFGVjctRXlZUTRyUjVLSk1aeTM1Tm5CQzkxdjdyYXV2ZG93QmZFaVk0Vjc4WERndWFSUVFkVzFzb01heUxWdm1zN1htVUJPazhONWZf?oc=5",
-     "vremya": "2026-12-16T16:16Z"
-    }
-   ]
-  },
-  {
-   "tema": "Jensen Huang admitió en el Congreso de EE.UU. haber mantenido relaciones sexuales con varias mujeres extranjeras - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-16T16:11Z",
-   "poslednee": "2026-12-16T16:11Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkVXenYxWXVVLTlMcVN4UllXYmFEeDg0Q3JDakZNVTlObzJOOWViSVp5ZExvWmVhV19xS0pjTE1rRVJKZ1YwM0ZrRVJSdzBxSDByeTlqdTdCRWg3T2FZaVpLRE1KUC04dUFyZXV6aGNtdlVaRDF4Qlk5SEZMTThHeVV0aENOOXp0amJZNWg4dU5QV3Vac3lZZW1tZVZPWlJtQjVZZEpsaXRDVlE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Jensen Huang admitió en el Congreso de EE.UU. haber mantenido relaciones sexuales con varias mujeres extranjeras - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkVXenYxWXVVLTlMcVN4UllXYmFEeDg0Q3JDakZNVTlObzJOOWViSVp5ZExvWmVhV19xS0pjTE1rRVJKZ1YwM0ZrRVJSdzBxSDByeTlqdTdCRWg3T2FZaVpLRE1KUC04dUFyZXV6aGNtdlVaRDF4Qlk5SEZMTThHeVV0aENOOXp0amJZNWg4dU5QV3Vac3lZZW1tZVZPWlJtQjVZZEpsaXRDVlE?oc=5",
-     "vremya": "2026-12-16T16:11Z"
-    }
-   ]
-  },
-  {
-   "tema": "Un estudio alerta sobre seis extremismos violentos de nueva generación que se ciernen sobre los jóvenes en España",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-16T16:00Z",
-   "poslednee": "2026-12-16T16:00Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-16/un-estudio-alerta-sobre-seis-extremismos-violentos-de-nueva-generacion-que-se-ciernen-sobre-los-jovenes-en-espana.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Un estudio alerta sobre seis extremismos violentos de nueva generación que se ciernen sobre los jóvenes en España",
-     "ssylka": "https://elpais.com/espana/2026-12-16/un-estudio-alerta-sobre-seis-extremismos-violentos-de-nueva-generacion-que-se-ciernen-sobre-los-jovenes-en-espana.html",
-     "vremya": "2026-12-16T16:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Postales navideñas para combatir la soledad en las residencias: \"Solo con el gesto los mayores se ponen contentos\" - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-16T15:52Z",
-   "poslednee": "2026-12-16T15:52Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUGQtbDNyc0Rpc2tpMUdhWkJvNWxCYlI4UEZETWdCb2ZGQlhvYUpjaUpQcmxSQlNCY3pGRkUzNHNGNVpoczRGcS02S2wwUHJOa2NBYklkMUpMOXBXYTFwaExFaXRoWGMxNG42MU5KR1JUN3RKZEg0eC12OEFxbnBFcWNZYVZzemh0czN6X0xDV1dVd1ItWHlUT1JVSWlvdlU3LTlwMU80RDdpZ0c1VHczMGtRSDlTQVBXTm5RQXhpYlNPQQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Postales navideñas para combatir la soledad en las residencias: \"Solo con el gesto los mayores se ponen contentos\" - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUGQtbDNyc0Rpc2tpMUdhWkJvNWxCYlI4UEZETWdCb2ZGQlhvYUpjaUpQcmxSQlNCY3pGRkUzNHNGNVpoczRGcS02S2wwUHJOa2NBYklkMUpMOXBXYTFwaExFaXRoWGMxNG42MU5KR1JUN3RKZEg0eC12OEFxbnBFcWNZYVZzemh0czN6X0xDV1dVd1ItWHlUT1JVSWlvdlU3LTlwMU80RDdpZ0c1VHczMGtRSDlTQVBXTm5RQXhpYlNPQQ?oc=5",
-     "vremya": "2026-12-16T15:52Z"
+     "zagolovok": "El Gobierno vasco moviliza 1.000 millones de capital privado en el primer año de su plan de inversión empresarial",
+     "ssylka": "https://www.expansion.com/empresas/2026/12/17/gobierno-vasco-moviliza-1-000-millones-capital-privado-primer-ano-plan-inversion-empresarial.html",
+     "vremya": "2026-12-17T06:02Z"
     }
    ]
   }
