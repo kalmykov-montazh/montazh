@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-17T16:19Z",
+ "obnovleno": "2026-12-17T16:20Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 33 свежих",
+  "EFE: 3 подходящих из 34 свежих",
   "RTVE: 4 подходящих из 100 свежих",
-  "El País: 3 подходящих из 15 свежих",
+  "El País: 4 подходящих из 17 свежих",
   "El Mundo: 0 подходящих из 6 свежих",
-  "20minutos: 0 подходящих из 20 свежих",
+  "20minutos: 0 подходящих из 21 свежих",
   "Europa Press: 0 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -143,6 +143,42 @@
    ]
   },
   {
+   "tema": "Los equipos del Gobierno, PP y Vox para el traspaso de poderes, reunidos en Moncloa - EFE - Agencia de noticias",
+   "izdaniy": 3,
+   "izdaniya": [
+    "EFE",
+    "El País",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-17T14:34Z",
+   "poslednee": "2026-12-17T16:16Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWTdYMTNJNEF6UGhuUWlQR3l3X2ZuOVRHRV9jVS1lVmpSdVYtSkR6aTdNSGVNajFhSHhZeVlleHlzbVJhNUNRNGFvcVIxbGEwYk9jTUNlMlFRWUpWb1laMnVDa1VoclRwUjZubHBmVEVFVS1zRlNicjRVbDNyTk4xankzLXRYZlppU0dHUVZuS1pibW9sV0pVUlJUa0hSZi1VQUhJT05STkxwaVNDN29kX0FxNVRVaEZQeGlMeVpYTjRoRk5IMmFuNmpWcnlpRzhkTmVFeVFJZXJTMXhWNzZEaFZiaU1QUXVzQ0dqQTdxeUo0TGcyTWc?oc=5",
+    "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa2laRmRtMmdfek1OVm04bUVmRHZwQWpYZlBOUWxUSXVod0ltSmNKNzhtN0tWaUxNekQ3aWRoVnJDV2tRWlRTazNxMkR4cFJ5TGt2Ukh0c1Y3SWtPb0ZRendjZkhPVzZpU19hT1hnTHZqWWdTYXN5aVlIT0NJcWI5U002SkZNd2NnYkxN?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Traspaso de poderes: el Gobierno en funciones y PP con Vox se reúnen en Moncloa - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWTdYMTNJNEF6UGhuUWlQR3l3X2ZuOVRHRV9jVS1lVmpSdVYtSkR6aTdNSGVNajFhSHhZeVlleHlzbVJhNUNRNGFvcVIxbGEwYk9jTUNlMlFRWUpWb1laMnVDa1VoclRwUjZubHBmVEVFVS1zRlNicjRVbDNyTk4xankzLXRYZlppU0dHUVZuS1pibW9sV0pVUlJUa0hSZi1VQUhJT05STkxwaVNDN29kX0FxNVRVaEZQeGlMeVpYTjRoRk5IMmFuNmpWcnlpRzhkTmVFeVFJZXJTMXhWNzZEaFZiaU1QUXVzQ0dqQTdxeUo0TGcyTWc?oc=5",
+     "vremya": "2026-12-17T14:34Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | PP y Vox se reúnen en la Moncloa con el equipo negociador del Gobierno",
+     "ssylka": "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-17T14:44Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Los equipos del Gobierno, PP y Vox para el traspaso de poderes, reunidos en Moncloa - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa2laRmRtMmdfek1OVm04bUVmRHZwQWpYZlBOUWxUSXVod0ltSmNKNzhtN0tWaUxNekQ3aWRoVnJDV2tRWlRTazNxMkR4cFJ5TGt2Ukh0c1Y3SWtPb0ZRendjZkhPVzZpU19hT1hnTHZqWWdTYXN5aVlIT0NJcWI5U002SkZNd2NnYkxN?oc=5",
+     "vremya": "2026-12-17T16:16Z"
+    }
+   ]
+  },
+  {
    "tema": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como apunta la UCO",
    "izdaniy": 3,
    "izdaniya": [
@@ -182,34 +218,6 @@
      "zagolovok": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como apunta la UCO",
      "ssylka": "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
      "vremya": "2026-12-17T14:30Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los equipos del Gobierno, PP y Vox para el traspaso de poderes, reunidos en Moncloa - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T14:34Z",
-   "poslednee": "2026-12-17T16:16Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWTdYMTNJNEF6UGhuUWlQR3l3X2ZuOVRHRV9jVS1lVmpSdVYtSkR6aTdNSGVNajFhSHhZeVlleHlzbVJhNUNRNGFvcVIxbGEwYk9jTUNlMlFRWUpWb1laMnVDa1VoclRwUjZubHBmVEVFVS1zRlNicjRVbDNyTk4xankzLXRYZlppU0dHUVZuS1pibW9sV0pVUlJUa0hSZi1VQUhJT05STkxwaVNDN29kX0FxNVRVaEZQeGlMeVpYTjRoRk5IMmFuNmpWcnlpRzhkTmVFeVFJZXJTMXhWNzZEaFZiaU1QUXVzQ0dqQTdxeUo0TGcyTWc?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa2laRmRtMmdfek1OVm04bUVmRHZwQWpYZlBOUWxUSXVod0ltSmNKNzhtN0tWaUxNekQ3aWRoVnJDV2tRWlRTazNxMkR4cFJ5TGt2Ukh0c1Y3SWtPb0ZRendjZkhPVzZpU19hT1hnTHZqWWdTYXN5aVlIT0NJcWI5U002SkZNd2NnYkxN?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Traspaso de poderes: el Gobierno en funciones y PP con Vox se reúnen en Moncloa - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWTdYMTNJNEF6UGhuUWlQR3l3X2ZuOVRHRV9jVS1lVmpSdVYtSkR6aTdNSGVNajFhSHhZeVlleHlzbVJhNUNRNGFvcVIxbGEwYk9jTUNlMlFRWUpWb1laMnVDa1VoclRwUjZubHBmVEVFVS1zRlNicjRVbDNyTk4xankzLXRYZlppU0dHUVZuS1pibW9sV0pVUlJUa0hSZi1VQUhJT05STkxwaVNDN29kX0FxNVRVaEZQeGlMeVpYTjRoRk5IMmFuNmpWcnlpRzhkTmVFeVFJZXJTMXhWNzZEaFZiaU1QUXVzQ0dqQTdxeUo0TGcyTWc?oc=5",
-     "vremya": "2026-12-17T14:34Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Los equipos del Gobierno, PP y Vox para el traspaso de poderes, reunidos en Moncloa - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa2laRmRtMmdfek1OVm04bUVmRHZwQWpYZlBOUWxUSXVod0ltSmNKNzhtN0tWaUxNekQ3aWRoVnJDV2tRWlRTazNxMkR4cFJ5TGt2Ukh0c1Y3SWtPb0ZRendjZkhPVzZpU19hT1hnTHZqWWdTYXN5aVlIT0NJcWI5U002SkZNd2NnYkxN?oc=5",
-     "vremya": "2026-12-17T16:16Z"
     }
    ]
   },
