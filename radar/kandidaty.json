@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-17T14:38Z",
+ "obnovleno": "2026-12-17T14:59Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 8 подходящих из 34 свежих",
-  "RTVE: 3 подходящих из 99 свежих",
-  "El País: 4 подходящих из 12 свежих",
-  "El Mundo: 1 подходящих из 4 свежих",
-  "20minutos: 6 подходящих из 26 свежих",
+  "EFE: 7 подходящих из 33 свежих",
+  "RTVE: 2 подходящих из 100 свежих",
+  "El País: 5 подходящих из 12 свежих",
+  "El Mundo: 1 подходящих из 6 свежих",
+  "20minutos: 4 подходящих из 22 свежих",
   "Europa Press: 4 подходящих из 9 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
@@ -101,25 +101,19 @@
     "El País",
     "RTVE"
    ],
-   "pervoe": "2026-12-17T08:55Z",
+   "pervoe": "2026-12-17T09:39Z",
    "poslednee": "2026-12-17T14:18Z",
    "ssylki": [
-    "https://www.20minutos.es/deportes/exciclista-oscar-freire-detenido-por-agredir-su-exmujer-tras-una-discusion-vivienda-ella_7074621_0.html",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMEZZVmJOMTRHM2IzbHJDWHRQcWZ2SnBEdFhpWWJVa0NlZ2h4Rjl0YUJ5R3JEN1dYdXBJbG9jSlZiWHJVVlJiLVNrdEhMajFEU1VzU0VzS005Z0MyYWZaZWhqaENac3BWSEVwX0xmbWxHc1ZiQVNnZUt5WEJwV0JaRlA3dnJwTWJ1S3hCN1d0ZGU2Z291MXlvemw2eDNKOXF1SWc?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzZOZmRWbENFWDZGcHlBU3ZTV1pndENUWU1rR25BanFIU1VpWS1tR0RUTE1LRlU2MjcyTFB0bmtPY1pORnA1ajRvTDE2R29neWVqR3BicWVpUHNRUlA1V1lOdmV4QjBxNUNDTFRVUmVXRTNtXzVTRENVTk81bUxwLURn?oc=5",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxPSzMxenNjUHd0YVRjZVpxcG5Fbm1ZWlc5ZzVnN05odHlMazJjT3dvVkwwemVEYTZGcDlnQTlDamxUNTdrT3FQM0l4emhrNFQ4VUVzaHJJdndJR1FTc21wcHJFaFpSXy1xb2hGMGFUUnA1cm56dk15RHhyX29HYWNmYVlqSGtnSDJrRGhpTXdGVVVJLUdDTmQ1Y0FkV0ZMUQ?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMFhqMGdyNS0tOWhSUE0tUHg2R1VZdFhhMDd1cXFYalgxd1huVDI1N0NqQUVoWWNNYkczaTZodW5XcDVkZDl6N2x3ZUdqWTdCTkhBUXRVTTZMb0piQmc4TjZKelRFU3lmWHZONU5yOExrQjJlOG1MQTNya2wyM1ZKZlVlcHZwSzR5UHZuN1QxR21sS1Z5a0t3bjlZRGxENGJJZ2xueU5Kc2JOc2lrT0NScFMtYWlkZWc?oc=5",
     "https://elpais.com/cultura/2026-12-17/vivienda-palabra-del-ano-para-la-fundeurae.html",
     "https://www.elmundo.es/cultura/2026/12/17/6b23b69f21efa0ea5e8b45d1.html",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSUJ2Qm1vT1VYSmdTNTVTd2F1dXhZa252cndzaHhETHFiU1BIZDEyUEVhQTVKUktfc2J0bmZEdTl6WGRjRmhwLUFSVFlKbERZUThyVW9SaHZVWGxPekcwX3dEaVBSOFhRZHFCeTREOVBpdl9OUGhDUkM2YjE4bXN3aWw3dUJmOVpsWWt1MDZWaFVYVE0yc3F6TA?oc=5"
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSUJ2Qm1vT1VYSmdTNTVTd2F1dXhZa252cndzaHhETHFiU1BIZDEyUEVhQTVKUktfc2J0bmZEdTl6WGRjRmhwLUFSVFlKbERZUThyVW9SaHZVWGxPekcwX3dEaVBSOFhRZHFCeTREOVBpdl9OUGhDUkM2YjE4bXN3aWw3dUJmOVpsWWt1MDZWaFVYVE0yc3F6TA?oc=5",
+    "https://www.20minutos.es/deportes/futbol/gobierno-cantabria-retirara-exciclista-oscar-freire-titulo-hijo-predilecto-tras-presunta-agresion-su-exmujer_7074813_0.html"
    ],
    "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El exciclista Óscar Freire, detenido por agredir a su exmujer tras una discusión en la vivienda de ella",
-     "ssylka": "https://www.20minutos.es/deportes/exciclista-oscar-freire-detenido-por-agredir-su-exmujer-tras-una-discusion-vivienda-ella_7074621_0.html",
-     "vremya": "2026-12-17T08:55Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Detenido el exciclista Óscar Freire por agredir a un hombre en la vivienda de su expareja - EFE - Agencia de noticias",
@@ -177,6 +171,42 @@
    ]
   },
   {
+   "tema": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como asegura la UCO",
+   "izdaniy": 3,
+   "izdaniya": [
+    "20minutos",
+    "El País",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-17T13:22Z",
+   "poslednee": "2026-12-17T14:30Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/empresario-imputado-caso-cloacas-perez-dolset-niega-los-encuentros-con-pedro-sanchez-reunion-moncloa-no-existio_7074809_0.html",
+    "https://www.europapress.es/nacional/noticia-empresario-perez-dolset-niega-encuentro-sanchez-moncloa-apunta-uco-reunion-no-existio-20261217145249.html",
+    "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El empresario imputado en el caso cloacas Pérez Dolset niega los encuentros con Pedro Sánchez: \"La reunión en Moncloa no existió\"",
+     "ssylka": "https://www.20minutos.es/nacional/empresario-imputado-caso-cloacas-perez-dolset-niega-los-encuentros-con-pedro-sanchez-reunion-moncloa-no-existio_7074809_0.html",
+     "vremya": "2026-12-17T13:22Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El empresario Pérez Dolset niega un encuentro con Sánchez en Moncloa, como apunta la UCO: \"La reunión no existió\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-empresario-perez-dolset-niega-encuentro-sanchez-moncloa-apunta-uco-reunion-no-existio-20261217145249.html",
+     "vremya": "2026-12-17T13:52Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como asegura la UCO",
+     "ssylka": "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
+     "vremya": "2026-12-17T14:30Z"
+    }
+   ]
+  },
+  {
    "tema": "La inflación de la eurozona se modera tres décimas en noviembre, hasta el 3,7%",
    "izdaniy": 3,
    "izdaniya": [
@@ -209,34 +239,6 @@
      "zagolovok": "La inflación de la eurozona se modera tres décimas en noviembre, hasta el 3,7%",
      "ssylka": "https://www.expansion.com/economia/2026/12/17/inflacion-eurozona-modera-tres-decimas-noviembre-3-7.html",
      "vremya": "2026-12-17T12:10Z"
-    }
-   ]
-  },
-  {
-   "tema": "El empresario Pérez Dolset niega un encuentro con Sánchez en Moncloa, como apunta la UCO: \"La reunión no existió\"",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-17T13:22Z",
-   "poslednee": "2026-12-17T13:52Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/empresario-imputado-caso-cloacas-perez-dolset-niega-los-encuentros-con-pedro-sanchez-reunion-moncloa-no-existio_7074809_0.html",
-    "https://www.europapress.es/nacional/noticia-empresario-perez-dolset-niega-encuentro-sanchez-moncloa-apunta-uco-reunion-no-existio-20261217145249.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El empresario imputado en el caso cloacas Pérez Dolset niega los encuentros con Pedro Sánchez: \"La reunión en Moncloa no existió\"",
-     "ssylka": "https://www.20minutos.es/nacional/empresario-imputado-caso-cloacas-perez-dolset-niega-los-encuentros-con-pedro-sanchez-reunion-moncloa-no-existio_7074809_0.html",
-     "vremya": "2026-12-17T13:22Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El empresario Pérez Dolset niega un encuentro con Sánchez en Moncloa, como apunta la UCO: \"La reunión no existió\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-empresario-perez-dolset-niega-encuentro-sanchez-moncloa-apunta-uco-reunion-no-existio-20261217145249.html",
-     "vremya": "2026-12-17T13:52Z"
     }
    ]
   },
@@ -300,6 +302,46 @@
      "zagolovok": "Consumo alerta de varios patés con semillas venenosas vendidos en España y otros cuatro países europeos",
      "ssylka": "https://elpais.com/sociedad/2026-12-17/consumo-alerta-de-varios-pates-con-semillas-venenosas-vendidos-en-espana-y-otros-cuatro-paises-europeos.html",
      "vremya": "2026-12-17T12:12Z"
+    }
+   ]
+  },
+  {
+   "tema": "La construcción de vivienda protegida se duplica en lo que va de año, con Cataluña a la cabeza",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-17T14:44Z",
+   "poslednee": "2026-12-17T14:44Z",
+   "ssylki": [
+    "https://elpais.com/economia/vivienda/2026-12-17/la-construccion-de-vivienda-protegida-se-duplica-en-lo-que-va-de-ano-con-cataluna-a-la-cabeza.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "La construcción de vivienda protegida se duplica en lo que va de año, con Cataluña a la cabeza",
+     "ssylka": "https://elpais.com/economia/vivienda/2026-12-17/la-construccion-de-vivienda-protegida-se-duplica-en-lo-que-va-de-ano-con-cataluna-a-la-cabeza.html",
+     "vremya": "2026-12-17T14:44Z"
+    }
+   ]
+  },
+  {
+   "tema": "Traspaso de poderes: el Gobierno en funciones y PP con Vox se reúnen en Moncloa - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-17T14:34Z",
+   "poslednee": "2026-12-17T14:34Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWTdYMTNJNEF6UGhuUWlQR3l3X2ZuOVRHRV9jVS1lVmpSdVYtSkR6aTdNSGVNajFhSHhZeVlleHlzbVJhNUNRNGFvcVIxbGEwYk9jTUNlMlFRWUpWb1laMnVDa1VoclRwUjZubHBmVEVFVS1zRlNicjRVbDNyTk4xankzLXRYZlppU0dHUVZuS1pibW9sV0pVUlJUa0hSZi1VQUhJT05STkxwaVNDN29kX0FxNVRVaEZQeGlMeVpYTjRoRk5IMmFuNmpWcnlpRzhkTmVFeVFJZXJTMXhWNzZEaFZiaU1QUXVzQ0dqQTdxeUo0TGcyTWc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Traspaso de poderes: el Gobierno en funciones y PP con Vox se reúnen en Moncloa - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWTdYMTNJNEF6UGhuUWlQR3l3X2ZuOVRHRV9jVS1lVmpSdVYtSkR6aTdNSGVNajFhSHhZeVlleHlzbVJhNUNRNGFvcVIxbGEwYk9jTUNlMlFRWUpWb1laMnVDa1VoclRwUjZubHBmVEVFVS1zRlNicjRVbDNyTk4xankzLXRYZlppU0dHUVZuS1pibW9sV0pVUlJUa0hSZi1VQUhJT05STkxwaVNDN29kX0FxNVRVaEZQeGlMeVpYTjRoRk5IMmFuNmpWcnlpRzhkTmVFeVFJZXJTMXhWNzZEaFZiaU1QUXVzQ0dqQTdxeUo0TGcyTWc?oc=5",
+     "vremya": "2026-12-17T14:34Z"
     }
    ]
   },
@@ -1015,26 +1057,6 @@
      "zagolovok": "Vox limita el registro a la búsqueda de \"dos contratos y documentación de la Seguridad Social\" y dice ser \"víctima\" de Sánchez",
      "ssylka": "https://www.20minutos.es/nacional/vox-dice-ser-victima-un-intento-persecucion-sanchez-pero-muestra-tranquilidad-ante-registro-udef_7074634_0.html",
      "vremya": "2026-12-17T09:20Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Udef entra en la sede de Vox tras pedir la Fiscalía Europea investigar a Buxadé por presunto fraude de ayudas de la UE",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-17T08:51Z",
-   "poslednee": "2026-12-17T08:51Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/17/6b239d0be85ece6c3d8b4585.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La Udef entra en la sede de Vox tras pedir la Fiscalía Europea investigar a Buxadé por presunto fraude de ayudas de la UE",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/17/6b239d0be85ece6c3d8b4585.html",
-     "vremya": "2026-12-17T08:51Z"
     }
    ]
   }
