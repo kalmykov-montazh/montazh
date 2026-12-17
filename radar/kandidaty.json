@@ -1,26 +1,28 @@
 {
- "obnovleno": "2026-12-17T07:33Z",
+ "obnovleno": "2026-12-17T07:53Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 13 свежих",
-  "RTVE: 1 подходящих из 23 свежих",
+  "EFE: 2 подходящих из 15 свежих",
+  "RTVE: 1 подходящих из 31 свежих",
   "El País: 1 подходящих из 8 свежих",
-  "El Mundo: 1 подходящих из 3 свежих",
-  "20minutos: 3 подходящих из 23 свежих",
+  "El Mundo: 1 подходящих из 4 свежих",
+  "20minutos: 4 подходящих из 26 свежих",
   "Europa Press: 2 подходящих из 4 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "Dos frentes atlánticos ponen a 13 provincias en aviso por lluvia, nieve, viento o mala mar",
-   "izdaniy": 1,
+   "tema": "Seis comunidades en aviso por lluvia, nieve, viento o fuerte oleaje, con olas de 5 metros - EFE - Agencia de noticias",
+   "izdaniy": 2,
    "izdaniya": [
+    "EFE",
     "El Mundo"
    ],
    "pervoe": "2026-12-17T07:30Z",
-   "poslednee": "2026-12-17T07:30Z",
+   "poslednee": "2026-12-17T07:42Z",
    "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/17/6b238f8ffdddff6d598b4594.html"
+    "https://www.elmundo.es/espana/2026/12/17/6b238f8ffdddff6d598b4594.html",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUEc0UlVac19uZ0o0dGxDSnV5WC1CZXUxVGxuWk1jcnJKQ0ZLOGRhbExFU3J0cjl5dXl0UjczX0ZPbTdDQWpsZUtSUTM5VUg4M2I1MlVnV0tVcUNFcmhfdzBMSWltUjlEdTlDV09Gc3NQZW9US3RfWDZvVmtoRFhCcUVzbDRFUVVsU1FFNUNmYXJLZw?oc=5"
    ],
    "zametki": [
     {
@@ -28,6 +30,32 @@
      "zagolovok": "Dos frentes atlánticos ponen a 13 provincias en aviso por lluvia, nieve, viento o mala mar",
      "ssylka": "https://www.elmundo.es/espana/2026/12/17/6b238f8ffdddff6d598b4594.html",
      "vremya": "2026-12-17T07:30Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Seis comunidades en aviso por lluvia, nieve, viento o fuerte oleaje, con olas de 5 metros - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUEc0UlVac19uZ0o0dGxDSnV5WC1CZXUxVGxuWk1jcnJKQ0ZLOGRhbExFU3J0cjl5dXl0UjczX0ZPbTdDQWpsZUtSUTM5VUg4M2I1MlVnV0tVcUNFcmhfdzBMSWltUjlEdTlDV09Gc3NQZW9US3RfWDZvVmtoRFhCcUVzbDRFUVVsU1FFNUNmYXJLZw?oc=5",
+     "vremya": "2026-12-17T07:42Z"
+    }
+   ]
+  },
+  {
+   "tema": "Aena alerta a los clientes de sus aparcamientos tras el ciberataque: desconfía de los mensajes aunque incluyan tu matrícula",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-17T07:44Z",
+   "poslednee": "2026-12-17T07:44Z",
+   "ssylki": [
+    "https://www.20minutos.es/tecnologia/ciberseguridad/aena-alerta-clientes-aparcamientos-ciberataque-desconfia-mensajes_7074585_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Aena alerta a los clientes de sus aparcamientos tras el ciberataque: desconfía de los mensajes aunque incluyan tu matrícula",
+     "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/aena-alerta-clientes-aparcamientos-ciberataque-desconfia-mensajes_7074585_0.html",
+     "vremya": "2026-12-17T07:44Z"
     }
    ]
   },
