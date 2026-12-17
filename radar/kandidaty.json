@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-17T18:21Z",
+ "obnovleno": "2026-12-17T18:41Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 28 свежих",
-  "RTVE: 2 подходящих из 100 свежих",
-  "El País: 3 подходящих из 15 свежих",
+  "EFE: 3 подходящих из 26 свежих",
+  "RTVE: 2 подходящих из 91 свежих",
+  "El País: 3 подходящих из 12 свежих",
   "El Mundo: 1 подходящих из 8 свежих",
-  "20minutos: 0 подходящих из 11 свежих",
+  "20minutos: 0 подходящих из 16 свежих",
   "Europa Press: 3 подходящих из 4 свежих",
   "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
   {
-   "tema": "Los empresarios de Las Palmas exigen al nuevo Gobierno estabilidad, seguridad jurídica y respeto al REF - EFE - Agencia de noticias",
+   "tema": "Gobierno, PP y Vox se emplazan a nuevas reuniones sobre economía y política exterior para el traspaso de poderes",
    "izdaniy": 5,
    "izdaniya": [
     "EFE",
@@ -22,7 +22,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-17T14:34Z",
-   "poslednee": "2026-12-17T17:38Z",
+   "poslednee": "2026-12-17T18:30Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWTdYMTNJNEF6UGhuUWlQR3l3X2ZuOVRHRV9jVS1lVmpSdVYtSkR6aTdNSGVNajFhSHhZeVlleHlzbVJhNUNRNGFvcVIxbGEwYk9jTUNlMlFRWUpWb1laMnVDa1VoclRwUjZubHBmVEVFVS1zRlNicjRVbDNyTk4xankzLXRYZlppU0dHUVZuS1pibW9sV0pVUlJUa0hSZi1VQUhJT05STkxwaVNDN29kX0FxNVRVaEZQeGlMeVpYTjRoRk5IMmFuNmpWcnlpRzhkTmVFeVFJZXJTMXhWNzZEaFZiaU1QUXVzQ0dqQTdxeUo0TGcyTWc?oc=5",
     "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
@@ -30,7 +30,8 @@
     "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://www.expansion.com/economia/2026/12/17/concluye-primera-reunion-traspaso-poderes-gobierno-entregue-documento-pp-vox.html",
     "https://www.europapress.es/nacional/noticia-gobierno-pp-vox-pactan-celebrar-reunion-tecnica-economia-politica-exterior-proximo-martes-20261217183700.html",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMkRiUTF4WVh3QTBmV3FaRjctWXJteUJEQlBSR04wVExaTmhVNGdJTWJtcVhFal85eGlJLW45V055NmlFOTMyUzQ1aHNIN3JkOVk0bjYtdmo2N2pFaDNORUh5S1d5cnRqc2NySWhNd3JfWHlVRExDbDhVdUtfYTBzdllYU0l1NHJtV3huTEQzMFROaVM2TEVkc1l5cWE5cGhBbUJreEFjUlJuWmpFWEh5ZXZ1RHBkWGUtZTlwYjd4M1ZVQ0k?oc=5"
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMkRiUTF4WVh3QTBmV3FaRjctWXJteUJEQlBSR04wVExaTmhVNGdJTWJtcVhFal85eGlJLW45V055NmlFOTMyUzQ1aHNIN3JkOVk0bjYtdmo2N2pFaDNORUh5S1d5cnRqc2NySWhNd3JfWHlVRExDbDhVdUtfYTBzdllYU0l1NHJtV3huTEQzMFROaVM2TEVkc1l5cWE5cGhBbUJreEFjUlJuWmpFWEh5ZXZ1RHBkWGUtZTlwYjd4M1ZVQ0k?oc=5",
+    "https://elpais.com/espana/2026-12-17/gobierno-pp-y-vox-se-emplazan-a-nuevas-reuniones-sobre-economia-y-politica-exterior-para-el-traspaso-de-poderes.html"
    ],
    "zametki": [
     {
@@ -74,6 +75,12 @@
      "zagolovok": "Los empresarios de Las Palmas exigen al nuevo Gobierno estabilidad, seguridad jurídica y respeto al REF - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMkRiUTF4WVh3QTBmV3FaRjctWXJteUJEQlBSR04wVExaTmhVNGdJTWJtcVhFal85eGlJLW45V055NmlFOTMyUzQ1aHNIN3JkOVk0bjYtdmo2N2pFaDNORUh5S1d5cnRqc2NySWhNd3JfWHlVRExDbDhVdUtfYTBzdllYU0l1NHJtV3huTEQzMFROaVM2TEVkc1l5cWE5cGhBbUJreEFjUlJuWmpFWEh5ZXZ1RHBkWGUtZTlwYjd4M1ZVQ0k?oc=5",
      "vremya": "2026-12-17T17:38Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Gobierno, PP y Vox se emplazan a nuevas reuniones sobre economía y política exterior para el traspaso de poderes",
+     "ssylka": "https://elpais.com/espana/2026-12-17/gobierno-pp-y-vox-se-emplazan-a-nuevas-reuniones-sobre-economia-y-politica-exterior-para-el-traspaso-de-poderes.html",
+     "vremya": "2026-12-17T18:30Z"
     }
    ]
   },
@@ -163,22 +170,15 @@
     "EFE",
     "RTVE"
    ],
-   "pervoe": "2026-12-17T12:36Z",
+   "pervoe": "2026-12-17T14:11Z",
    "poslednee": "2026-12-17T16:21Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSUJ2Qm1vT1VYSmdTNTVTd2F1dXhZa252cndzaHhETHFiU1BIZDEyUEVhQTVKUktfc2J0bmZEdTl6WGRjRmhwLUFSVFlKbERZUThyVW9SaHZVWGxPekcwX3dEaVBSOFhRZHFCeTREOVBpdl9OUGhDUkM2YjE4bXN3aWw3dUJmOVpsWWt1MDZWaFVYVE0yc3F6TA?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzZOZmRWbENFWDZGcHlBU3ZTV1pndENUWU1rR25BanFIU1VpWS1tR0RUTE1LRlU2MjcyTFB0bmtPY1pORnA1ajRvTDE2R29neWVqR3BicWVpUHNRUlA1V1lOdmV4QjBxNUNDTFRVUmVXRTNtXzVTRENVTk81bUxwLURn?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTFVaUHFpVTRaWUVhTExIV1ptUjNyZG0wRWNOMnYydmZjV1Jmd2tFQUlHbWpxRmJKcEs3b3JvbTJjcGdkUmlKOEFSMURxenl2SGpuYVBDVXNCVFhFdXVyLVVvdkhaTTFjdENxc3gzdlRfWDJ6bTBGY3loT0ZvZHRKMGxXQVk3NFJYN0lzWk1fSDdvSUlWbGhOYzJ6bG9WZ3VzdlRuZFFTcnBnNjlocGFiSXRDTTlBS2c?oc=5",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZE9ZTnBOVl8xei1JbFAwWHZwV0YwVVp0akZYbm1kRzN4b1FGa3ptV1R3YmZwalcyZ2J3cVRTZmwxMGtpZ2JQRnMxQm9iQm9hWm5aX095VG9ndl9vZW5ka1FpODhkUjJiTnMxV3FIX0RNcTZrd0VfRXgyU0NJbEVKNmNjR2s4elJDcmZyZjg0RUpqWUhnTmYwc0dZR0o?oc=5",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMnZwbHI0WEdZSDEzd2dabVhJbVNuY1NtUm1sM3M5RGRhMlhFNGVuY0l3bFMwdVFNQnJ0Z3RCeTFlMWFOZmlXU05FdHRmQUN6N3dULVlXRnlGREs3TFJYZFQ1OV9KZms4VXk4ZDJEZFVxejN0Wm9BeFJFR1FBc3hQcXZTX2I0NW5W?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Los Mossos investigan el robo en la vivienda del jugador del Barça Koundé en Sitges - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSUJ2Qm1vT1VYSmdTNTVTd2F1dXhZa252cndzaHhETHFiU1BIZDEyUEVhQTVKUktfc2J0bmZEdTl6WGRjRmhwLUFSVFlKbERZUThyVW9SaHZVWGxPekcwX3dEaVBSOFhRZHFCeTREOVBpdl9OUGhDUkM2YjE4bXN3aWw3dUJmOVpsWWt1MDZWaFVYVE0yc3F6TA?oc=5",
-     "vremya": "2026-12-17T12:36Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Vivienda, palabra del año 2026 para la FundéuRAE - EFE - Agencia de noticias",
@@ -234,6 +234,47 @@
    ]
   },
   {
+   "tema": "⚖️ Óscar López valora el registro de la UDEF en Vox en plena negociación para formar Gobierno - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-17T12:56Z",
+   "poslednee": "2026-12-17T18:05Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZTmljbUVfdmhuR3dFU1hBa1hJekppcm9RSzVfVGpjcGRNN1Q4cTZvQ2xnNzI0dTF0SVoxN3RZc29udXRyUnp2RXBlUi1hRXZCRzZwQld4LUhialEtVHFIUG1kOWdzQ3AxY3pvcDgzdXZueW51OWpKdkV0bGNrMDQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb20yaTdVdmZ6d0pXb1BOeWY0LTVDVngtTUJMaHRjRlVzVjdtLTlMVGhyVjZDUlFYcUE2ZDZLOGJxbkNTMHA3ZVJKZGpzUXY3NkRCTWt4MTRkZVV4TjQ4RmJMa0UtcFMza3N4VldjOXViYnFmdDU3VHFUaVg2dGxVajVBWktLdm9T?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZEwtNzVQOC15cWJsdkVlNGhtMDZmWmZZRGlHcXNuUG5iT3k5SWJkRVNRUWhiMkM4dGxzVnp0VGRBSE1GdkozaVgyZ01jYmcxMXBzOXB2VmlvQjctc2JWMEdoX2lKYWxLOUtYdHdNZlE0dEFhSnU2Q3lySXR6eTFrcE9WbDA?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLVMwaGRVUVhKSjlNVUV1d0xFaXd3VXBUVHl2LWdVS25NaU1JNHJuTDBzbXdsdEh3azdLNnQxYVBLbU9CMld6blNrYmw5QTdvTEJHLTZVaklJYnFucE53Y2Q5QTZSZk1mRDRkUnlNQVlIWExjWkYxcEhDQk1zbk5NQ2tDQzg?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "😅 Manu Sánchez: \"Por lo que sea, si hubiera bailado 15 días, esto lo habríamos sabido antes de ir a las elecciones\". - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZTmljbUVfdmhuR3dFU1hBa1hJekppcm9RSzVfVGpjcGRNN1Q4cTZvQ2xnNzI0dTF0SVoxN3RZc29udXRyUnp2RXBlUi1hRXZCRzZwQld4LUhialEtVHFIUG1kOWdzQ3AxY3pvcDgzdXZueW51OWpKdkV0bGNrMDQ?oc=5",
+     "vremya": "2026-12-17T12:56Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "❌Suciedad, crisis de asma, acumulación de polvo, así están los menores de algunos colegios de Bilbao tras los 86 días seguidos de huelga de las trabajadoras de la limpieza municipal. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb20yaTdVdmZ6d0pXb1BOeWY0LTVDVngtTUJMaHRjRlVzVjdtLTlMVGhyVjZDUlFYcUE2ZDZLOGJxbkNTMHA3ZVJKZGpzUXY3NkRCTWt4MTRkZVV4TjQ4RmJMa0UtcFMza3N4VldjOXViYnFmdDU3VHFUaVg2dGxVajVBWktLdm9T?oc=5",
+     "vremya": "2026-12-17T15:19Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🚔 Vox presume de «corrupción cero» y acusa al Gobierno de Sánchez de ser un «Gobierno ladrón», pero ahora la investigación de la Fiscalía Europea apunta a sus propias filas. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZEwtNzVQOC15cWJsdkVlNGhtMDZmWmZZRGlHcXNuUG5iT3k5SWJkRVNRUWhiMkM4dGxzVnp0VGRBSE1GdkozaVgyZ01jYmcxMXBzOXB2VmlvQjctc2JWMEdoX2lKYWxLOUtYdHdNZlE0dEFhSnU2Q3lySXR6eTFrcE9WbDA?oc=5",
+     "vremya": "2026-12-17T17:19Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "⚖️ Óscar López valora el registro de la UDEF en Vox en plena negociación para formar Gobierno - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLVMwaGRVUVhKSjlNVUV1d0xFaXd3VXBUVHl2LWdVS25NaU1JNHJuTDBzbXdsdEh3azdLNnQxYVBLbU9CMld6blNrYmw5QTdvTEJHLTZVaklJYnFucE53Y2Q5QTZSZk1mRDRkUnlNQVlIWExjWkYxcEhDQk1zbk5NQ2tDQzg?oc=5",
+     "vremya": "2026-12-17T18:05Z"
+    }
+   ]
+  },
+  {
    "tema": "No es Netanyahu en un centro comercial \"desesperado\" tras perder el Gobierno de Israel, es un vídeo antiguo - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
@@ -274,33 +315,6 @@
    ]
   },
   {
-   "tema": "🚔 Vox presume de «corrupción cero» y acusa al Gobierno de Sánchez de ser un «Gobierno ladrón», pero ahora la investigación de la Fiscalía Europea apunta a sus propias filas. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T12:22Z",
-   "poslednee": "2026-12-17T17:19Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YUThMWWdHVDVUSnpUQk94MG5LQklKUUNwUm9oclo0dzVQWmZlQ0VoVVlJcEtGVHNNZzJPUm91ZUpJRXh5V29tcE13eW9hbGxmbllBVjBXUzNKWE02Z09DYm1tSUYxdm95S3lETGlKUmFwSW83ZmJfWWJnNUdJbXc?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZEwtNzVQOC15cWJsdkVlNGhtMDZmWmZZRGlHcXNuUG5iT3k5SWJkRVNRUWhiMkM4dGxzVnp0VGRBSE1GdkozaVgyZ01jYmcxMXBzOXB2VmlvQjctc2JWMEdoX2lKYWxLOUtYdHdNZlE0dEFhSnU2Q3lySXR6eTFrcE9WbDA?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🎤 Una diputada de Más Madrid versiona a Mecano para criticar los presupuestos del Gobierno de Ayuso. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YUThMWWdHVDVUSnpUQk94MG5LQklKUUNwUm9oclo0dzVQWmZlQ0VoVVlJcEtGVHNNZzJPUm91ZUpJRXh5V29tcE13eW9hbGxmbllBVjBXUzNKWE02Z09DYm1tSUYxdm95S3lETGlKUmFwSW83ZmJfWWJnNUdJbXc?oc=5",
-     "vremya": "2026-12-17T12:22Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "🚔 Vox presume de «corrupción cero» y acusa al Gobierno de Sánchez de ser un «Gobierno ladrón», pero ahora la investigación de la Fiscalía Europea apunta a sus propias filas. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZEwtNzVQOC15cWJsdkVlNGhtMDZmWmZZRGlHcXNuUG5iT3k5SWJkRVNRUWhiMkM4dGxzVnp0VGRBSE1GdkozaVgyZ01jYmcxMXBzOXB2VmlvQjctc2JWMEdoX2lKYWxLOUtYdHdNZlE0dEFhSnU2Q3lySXR6eTFrcE9WbDA?oc=5",
-     "vremya": "2026-12-17T17:19Z"
-    }
-   ]
-  },
-  {
    "tema": "La Agencia Tributaria alerta de consultas masivas no autorizadas de datos de contribuyentes en su web",
    "izdaniy": 1,
    "izdaniya": [
@@ -317,6 +331,26 @@
      "zagolovok": "La Agencia Tributaria alerta de consultas masivas no autorizadas de datos de contribuyentes en su web",
      "ssylka": "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html",
      "vremya": "2026-12-17T17:19Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno británico defiende la abolición de la Cámara de los Lores para crear otra elegida por sufragio",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-17T17:08Z",
+   "poslednee": "2026-12-17T17:08Z",
+   "ssylki": [
+    "https://elpais.com/internacional/2026-12-17/burnham-defiende-la-abolicion-de-la-camara-de-los-lores-para-crear-otra-elegida-por-sufragio.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Gobierno británico defiende la abolición de la Cámara de los Lores para crear otra elegida por sufragio",
+     "ssylka": "https://elpais.com/internacional/2026-12-17/burnham-defiende-la-abolicion-de-la-camara-de-los-lores-para-crear-otra-elegida-por-sufragio.html",
+     "vremya": "2026-12-17T17:08Z"
     }
    ]
   },
@@ -384,40 +418,6 @@
      "zagolovok": "Bellido augura nerviosismo y crispación ante las próximas elecciones de mayo - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNmQ1QUhXb04ydFR6R3kycnJjckhtVzRjWTlyeDBVUlJVTWpDeDhGYTRBRFJZUjBBcUZtRG52QWxaa0xRMFJMZjdqWURCVmNVNjQ1YTVERFIxR0pLMTZKV1l6Sl90QnJSV2F2VGRFWlUwS0MxZThUT3NaNDNORjRkZmtfcw?oc=5",
      "vremya": "2026-12-17T15:36Z"
-    }
-   ]
-  },
-  {
-   "tema": "❌Suciedad, crisis de asma, acumulación de polvo, así están los menores de algunos colegios de Bilbao tras los 86 días seguidos de huelga de las trabajadoras de la limpieza municipal. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T12:25Z",
-   "poslednee": "2026-12-17T15:19Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaDRNWFU3WTE3ZzFsYURNZXVTRENfVEVBWlByYzRjQlg0Z0o1MFV6d2c3dVZyYVhNaEMzMmFkUS05TURZVUY1RkNTcU5aRm5XYmt6SkF6bmdCQVlaOFROd1RCbl91SENuN01XZExRcGppOTFDbVFMdkxGaWRMUVZtWFQ0Y0xqRXRQUTE4UWFCUzdHY3VYV29NSWtTbUxzelhXS0Y4ZUlqZERuTXJ0bnVCazRVRTR3bDJpRk1VUEszelBzY3NsQm9OemxzSFRDSldRdzFhLXdwU0g?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZTmljbUVfdmhuR3dFU1hBa1hJekppcm9RSzVfVGpjcGRNN1Q4cTZvQ2xnNzI0dTF0SVoxN3RZc29udXRyUnp2RXBlUi1hRXZCRzZwQld4LUhialEtVHFIUG1kOWdzQ3AxY3pvcDgzdXZueW51OWpKdkV0bGNrMDQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb20yaTdVdmZ6d0pXb1BOeWY0LTVDVngtTUJMaHRjRlVzVjdtLTlMVGhyVjZDUlFYcUE2ZDZLOGJxbkNTMHA3ZVJKZGpzUXY3NkRCTWt4MTRkZVV4TjQ4RmJMa0UtcFMza3N4VldjOXViYnFmdDU3VHFUaVg2dGxVajVBWktLdm9T?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Manu Sánchez convoca un Consejo de Ministros extraordinario en 'El perro andaluz' con Miguel Angel Revilla - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaDRNWFU3WTE3ZzFsYURNZXVTRENfVEVBWlByYzRjQlg0Z0o1MFV6d2c3dVZyYVhNaEMzMmFkUS05TURZVUY1RkNTcU5aRm5XYmt6SkF6bmdCQVlaOFROd1RCbl91SENuN01XZExRcGppOTFDbVFMdkxGaWRMUVZtWFQ0Y0xqRXRQUTE4UWFCUzdHY3VYV29NSWtTbUxzelhXS0Y4ZUlqZERuTXJ0bnVCazRVRTR3bDJpRk1VUEszelBzY3NsQm9OemxzSFRDSldRdzFhLXdwU0g?oc=5",
-     "vremya": "2026-12-17T12:25Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "😅 Manu Sánchez: \"Por lo que sea, si hubiera bailado 15 días, esto lo habríamos sabido antes de ir a las elecciones\". - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZTmljbUVfdmhuR3dFU1hBa1hJekppcm9RSzVfVGpjcGRNN1Q4cTZvQ2xnNzI0dTF0SVoxN3RZc29udXRyUnp2RXBlUi1hRXZCRzZwQld4LUhialEtVHFIUG1kOWdzQ3AxY3pvcDgzdXZueW51OWpKdkV0bGNrMDQ?oc=5",
-     "vremya": "2026-12-17T12:56Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "❌Suciedad, crisis de asma, acumulación de polvo, así están los menores de algunos colegios de Bilbao tras los 86 días seguidos de huelga de las trabajadoras de la limpieza municipal. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb20yaTdVdmZ6d0pXb1BOeWY0LTVDVngtTUJMaHRjRlVzVjdtLTlMVGhyVjZDUlFYcUE2ZDZLOGJxbkNTMHA3ZVJKZGpzUXY3NkRCTWt4MTRkZVV4TjQ4RmJMa0UtcFMza3N4VldjOXViYnFmdDU3VHFUaVg2dGxVajVBWktLdm9T?oc=5",
-     "vremya": "2026-12-17T15:19Z"
     }
    ]
   },
@@ -672,66 +672,6 @@
      "zagolovok": "🔸Bruselas impone a TikTok una multa récord de 1.900 millones de euros por su diseño adictivo. - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOVdrbVhtaEg4WUprNmlEUXFqdmtreU9WTnAwV3pXMFozSTlaYWlhc3dsTEhIcHhJX1RoT3JzVzZSTVlvUkNSN2JrQlFJVWNGaDUtLVphRHZPOUFDNGc1TlhVQjlIdDVBZEZ3OW54Nmc4d0g5WFg4UkpyRDZwa0lza0tQU21sUnRJUFRtLUNMZ3g0RUpvRUl1QXlVcUVFMWFPVk1lN2RGOFgta2RkY1NrNUlDUmNWYXZIMlB6V1lkV2tmMUNsTUNlcmYxeFpObDNjQ182Q0g3R19mNlZ0Tzc4ODBRUFo?oc=5",
      "vremya": "2026-12-17T12:49Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno británico defiende la abolición de la Cámara de los Lores para crear otra elegida por sufragio",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-17T12:40Z",
-   "poslednee": "2026-12-17T12:40Z",
-   "ssylki": [
-    "https://elpais.com/internacional/2026-12-17/burnham-defiende-la-abolicion-de-la-camara-de-los-lores-para-crear-otra-elegida-por-sufragio.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Gobierno británico defiende la abolición de la Cámara de los Lores para crear otra elegida por sufragio",
-     "ssylka": "https://elpais.com/internacional/2026-12-17/burnham-defiende-la-abolicion-de-la-camara-de-los-lores-para-crear-otra-elegida-por-sufragio.html",
-     "vremya": "2026-12-17T12:40Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Senado de Filipinas destituye a Sara Duterte como vicepresidenta y no se podrá presentar a las elecciones de 2028",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-17T12:28Z",
-   "poslednee": "2026-12-17T12:28Z",
-   "ssylki": [
-    "https://elpais.com/internacional/2026-12-17/el-senado-de-filipinas-destituye-a-sara-duterte-como-vicepresidenta-y-no-se-podra-presentar-a-las-elecciones-de-2028.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Senado de Filipinas destituye a Sara Duterte como vicepresidenta y no se podrá presentar a las elecciones de 2028",
-     "ssylka": "https://elpais.com/internacional/2026-12-17/el-senado-de-filipinas-destituye-a-sara-duterte-como-vicepresidenta-y-no-se-podra-presentar-a-las-elecciones-de-2028.html",
-     "vremya": "2026-12-17T12:28Z"
-    }
-   ]
-  },
-  {
-   "tema": "Un anuncio de Instagram puede infectar tu iPhone sin que hagas clic en él: INCIBE alerta de una nueva amenaza",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-17T12:25Z",
-   "poslednee": "2026-12-17T12:25Z",
-   "ssylki": [
-    "https://www.20minutos.es/tecnologia/ciberseguridad/anuncio-instagram-puede-infectar-iphone-sin-hacer-clic-incibe-alerta-nueva-amenaza_7074630_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Un anuncio de Instagram puede infectar tu iPhone sin que hagas clic en él: INCIBE alerta de una nueva amenaza",
-     "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/anuncio-instagram-puede-infectar-iphone-sin-hacer-clic-incibe-alerta-nueva-amenaza_7074630_0.html",
-     "vremya": "2026-12-17T12:25Z"
     }
    ]
   }
