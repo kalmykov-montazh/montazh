@@ -11,6 +11,7 @@ F = '/usr/share/fonts/truetype/dejavu/'
 
 
 def _span_at(page, rect):
+    rect = pymupdf.Rect(rect.x0, rect.y0 + 2, rect.x1, rect.y1 - 2)  # не цеплять соседнюю строку
     best = None
     for b in page.get_text('dict')['blocks']:
         for l in b.get('lines', []):
