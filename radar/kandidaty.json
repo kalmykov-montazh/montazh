@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-17T11:36Z",
+ "obnovleno": "2026-12-17T11:56Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 19 свежих",
-  "RTVE: 5 подходящих из 100 свежих",
-  "El País: 6 подходящих из 26 свежих",
-  "El Mundo: 5 подходящих из 14 свежих",
-  "20minutos: 4 подходящих из 35 свежих",
+  "EFE: 3 подходящих из 20 свежих",
+  "RTVE: 5 подходящих из 94 свежих",
+  "El País: 6 подходящих из 25 свежих",
+  "El Mundo: 5 подходящих из 12 свежих",
+  "20minutos: 3 подходящих из 30 свежих",
   "Europa Press: 2 подходящих из 10 свежих",
   "Expansión: 1 подходящих из 2 свежих"
  ],
@@ -26,6 +26,7 @@
    "poslednee": "2026-12-17T11:23Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNXpaazVDQnhfQ2JkVlZjejRvZEZxcTctY2w4bVE0N3FweWNILXpGUF8xM1F3WEY1aDBPTy1SMW81czFETjFPa1NnMkpzOThlWGJRa0tlQ243eV96enNoakhDdG9Ja01MaWxkVjBlUER0UHdXXzNLZW1LZGpJc01DbGgxUWZUVzBzUTEtb1R4N2YyVHpNSWJuUUtFWXdESHBBTnpabWtkRTJWbjJrU2JnbS1RbFJINDY2d0IzQlBSbzZrOEVWdGlQS0wzejlkdjdib2dN?oc=5",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNXpaazVDQnhfQ2JkVlZjejRvZEZxcTctY2w4bVE0N3FweWNILXpGUF8xM1F3WEY1aDBPTy1SMW81czFETjFPa1NnMkpzOThlWGJRa0tlQ243eV96enNoakhDdG9Ja01MaWxkVjBlUER0UHdXXzNLZW1LZGpJc01DbGgxUWZUVzBzUTEtb1R4N2YyVHpNSWJuUUtFWXdESHBBTnpabWtkRTJWbjJrU2JnbS1RbFJINDY2d0IzQlBSbzZrOEVWdGlQS0wzejlkdjdib2dN?oc=5",
     "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html",
     "https://www.20minutos.es/internacional/multa-record-bruselas-tiktok-por-su-diseno-adictivo-aplicacion-funciona-como-una-tragaperras_7074588_0.html",
     "https://www.europapress.es/sociedad/noticia-bruselas-multa-1910-millones-tiktok-dano-diseno-adictivo-menores-adultos-vulnerables-20261217120257.html",
@@ -36,6 +37,12 @@
     {
      "izd": "RTVE",
      "zagolovok": "Bruselas impone a TikTok una multa récord de 1.900 millones de euros por el diseño adictivo de su plataforma - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNXpaazVDQnhfQ2JkVlZjejRvZEZxcTctY2w4bVE0N3FweWNILXpGUF8xM1F3WEY1aDBPTy1SMW81czFETjFPa1NnMkpzOThlWGJRa0tlQ243eV96enNoakhDdG9Ja01MaWxkVjBlUER0UHdXXzNLZW1LZGpJc01DbGgxUWZUVzBzUTEtb1R4N2YyVHpNSWJuUUtFWXdESHBBTnpabWtkRTJWbjJrU2JnbS1RbFJINDY2d0IzQlBSbzZrOEVWdGlQS0wzejlkdjdib2dN?oc=5",
+     "vremya": "2026-12-17T11:00Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Bruselas impone a TikTok una multa récord de 1.900 millones de euros por su diseño adictivo - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNXpaazVDQnhfQ2JkVlZjejRvZEZxcTctY2w4bVE0N3FweWNILXpGUF8xM1F3WEY1aDBPTy1SMW81czFETjFPa1NnMkpzOThlWGJRa0tlQ243eV96enNoakhDdG9Ja01MaWxkVjBlUER0UHdXXzNLZW1LZGpJc01DbGgxUWZUVzBzUTEtb1R4N2YyVHpNSWJuUUtFWXdESHBBTnpabWtkRTJWbjJrU2JnbS1RbFJINDY2d0IzQlBSbzZrOEVWdGlQS0wzejlkdjdib2dN?oc=5",
      "vremya": "2026-12-17T11:00Z"
     },
@@ -246,6 +253,53 @@
      "zagolovok": "Última hora política en España, en directo hoy: los equipos del Gobierno y el PP con Vox se reúnen para avanzar en el traspaso de poderes - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWVjQ1p1bmx1UWNtZnFpZVY5bnItVXdfYi0zNW95OGEwdmhKTDU3WkJyaVozOV9LSnh6SVF4T0g1SU1MNHhudHljZVhZeHhROExoSTJNQkE3dVRNR0RJY0xSR2JDUUxseWFkck5zTEhXMGhDeHRQNFNMMUJxbWN4cFFmRE1nbUVPSGF5Tmp5bGtyMkRENHdVZ3NxR3BfNjFsdXo1bQ?oc=5",
      "vremya": "2026-12-17T07:27Z"
+    }
+   ]
+  },
+  {
+   "tema": "Consumo alerta del potencial venenoso de patés vendidos en España y cuatro países europeos - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-17T09:24Z",
+   "poslednee": "2026-12-17T11:51Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oQ28wOE1XaHJCTDdWa00waGltV1A3c1RvQlhlLWFvTjJ4YVFUQjJlTUdPXzNLSmtoN0VfQWgyZUYtQ1o0ek9WR3NwM2dPcnZ3WDhERUlCNW9abllIZm9vYkhKZlY3eTEzazJDMEtUTUNQTWdZYl9iSU9mRQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclZoWUhqMGdZYVNFYkhMS0QyVUtjVUp3NnR1cnNnbENhQ3ljT3c5UTUwX2lOR1hiaXRWMjJEVFdQdEJNeUh3czNsLXlFZ3pudWlyMGtlVXpQUHhnRkhyS2ptcmhKUGkxWHMyaXZSXzFHWFBrQ1VEazN6UUtQWGFwQjI0Mm45OWZWSWRnYllkRjY1ZjJja2xJRENtdkNrV19WU2ZMc1B0cGZfZXhKMDdGMGs2cEFsdw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La aviación europea alerta de retrasos de hasta 3 horas por el nuevo sistema fronterizo de Schengen - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oQ28wOE1XaHJCTDdWa00waGltV1A3c1RvQlhlLWFvTjJ4YVFUQjJlTUdPXzNLSmtoN0VfQWgyZUYtQ1o0ek9WR3NwM2dPcnZ3WDhERUlCNW9abllIZm9vYkhKZlY3eTEzazJDMEtUTUNQTWdZYl9iSU9mRQ?oc=5",
+     "vremya": "2026-12-17T09:24Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Consumo alerta del potencial venenoso de patés vendidos en España y cuatro países europeos - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclZoWUhqMGdZYVNFYkhMS0QyVUtjVUp3NnR1cnNnbENhQ3ljT3c5UTUwX2lOR1hiaXRWMjJEVFdQdEJNeUh3czNsLXlFZ3pudWlyMGtlVXpQUHhnRkhyS2ptcmhKUGkxWHMyaXZSXzFHWFBrQ1VEazN6UUtQWGFwQjI0Mm45OWZWSWRnYllkRjY1ZjJja2xJRENtdkNrV19WU2ZMc1B0cGZfZXhKMDdGMGs2cEFsdw?oc=5",
+     "vremya": "2026-12-17T11:51Z"
+    }
+   ]
+  },
+  {
+   "tema": "CONGRESO en directo, en RTVE Play - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-17T11:48Z",
+   "poslednee": "2026-12-17T11:48Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRG1xMUVkcW9IT09icGJBTUlESzBnN2g3bG1tVnNNSGFNakp0R29JMU4xeE9JcENXRGM4Yl9XTmY0WVZjalV0cjBpM2VscUpiV2JaWmU4MTJJV2lVc19USTU2YURKT3pNX2llZkxhTlJVNnhqeFhGd1FURi1ibjZKeXNFSlJSa0FJNngyUndzMzFFcDRjQTJ2a04wd0tENGtEUURLQ3RzSQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "CONGRESO en directo, en RTVE Play - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRG1xMUVkcW9IT09icGJBTUlESzBnN2g3bG1tVnNNSGFNakp0R29JMU4xeE9JcENXRGM4Yl9XTmY0WVZjalV0cjBpM2VscUpiV2JaWmU4MTJJV2lVc19USTU2YURKT3pNX2llZkxhTlJVNnhqeFhGd1FURi1ibjZKeXNFSlJSa0FJNngyUndzMzFFcDRjQTJ2a04wd0tENGtEUURLQ3RzSQ?oc=5",
+     "vremya": "2026-12-17T11:48Z"
     }
    ]
   },
@@ -493,26 +547,6 @@
      "zagolovok": "El Constitucional avala que sean los jueces quienes decidan si niegan o no la custodia a un padre acusado por violencia de género",
      "ssylka": "https://www.20minutos.es/nacional/tribunal-constitucional-avala-que-los-jueces-decidan-caso-caso-si-dar-custodia-un-padre-acusado-por-violencia-genero_7074639_0.html",
      "vremya": "2026-12-17T09:39Z"
-    }
-   ]
-  },
-  {
-   "tema": "La aviación europea alerta de retrasos de hasta 3 horas por el nuevo sistema fronterizo de Schengen - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-17T09:24Z",
-   "poslednee": "2026-12-17T09:24Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oQ28wOE1XaHJCTDdWa00waGltV1A3c1RvQlhlLWFvTjJ4YVFUQjJlTUdPXzNLSmtoN0VfQWgyZUYtQ1o0ek9WR3NwM2dPcnZ3WDhERUlCNW9abllIZm9vYkhKZlY3eTEzazJDMEtUTUNQTWdZYl9iSU9mRQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La aviación europea alerta de retrasos de hasta 3 horas por el nuevo sistema fronterizo de Schengen - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oQ28wOE1XaHJCTDdWa00waGltV1A3c1RvQlhlLWFvTjJ4YVFUQjJlTUdPXzNLSmtoN0VfQWgyZUYtQ1o0ek9WR3NwM2dPcnZ3WDhERUlCNW9abllIZm9vYkhKZlY3eTEzazJDMEtUTUNQTWdZYl9iSU9mRQ?oc=5",
-     "vremya": "2026-12-17T09:24Z"
     }
    ]
   },
