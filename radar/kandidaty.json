@@ -1,16 +1,36 @@
 {
- "obnovleno": "2026-12-17T07:13Z",
+ "obnovleno": "2026-12-17T07:33Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 12 свежих",
-  "RTVE: 1 подходящих из 30 свежих",
+  "EFE: 1 подходящих из 13 свежих",
+  "RTVE: 1 подходящих из 23 свежих",
   "El País: 1 подходящих из 8 свежих",
-  "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 1 подходящих из 17 свежих",
-  "Europa Press: 2 подходящих из 3 свежих",
+  "El Mundo: 1 подходящих из 3 свежих",
+  "20minutos: 3 подходящих из 23 свежих",
+  "Europa Press: 2 подходящих из 4 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "Dos frentes atlánticos ponen a 13 provincias en aviso por lluvia, nieve, viento o mala mar",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-17T07:30Z",
+   "poslednee": "2026-12-17T07:30Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/17/6b238f8ffdddff6d598b4594.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Dos frentes atlánticos ponen a 13 provincias en aviso por lluvia, nieve, viento o mala mar",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/17/6b238f8ffdddff6d598b4594.html",
+     "vremya": "2026-12-17T07:30Z"
+    }
+   ]
+  },
   {
    "tema": "Última hora de la actualidad política, en directo: Gobierno, PP y Vox se reúnen hoy para el traspaso de poderes",
    "izdaniy": 1,
@@ -68,6 +88,46 @@
      "zagolovok": "El Gran Wyoming justifica en su despedida en ‘Cara al show’ ser un “gran tenedor” de pisos: “Mis alquileres son baratos”",
      "ssylka": "https://elpais.com/television/2026-12-17/el-gran-wyoming-justifica-en-su-despedida-en-cara-al-show-ser-un-gran-tenedor-de-pisos-mis-alquileres-son-baratos.html",
      "vremya": "2026-12-17T06:49Z"
+    }
+   ]
+  },
+  {
+   "tema": "Envejecer sin pedir permiso",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-17T06:30Z",
+   "poslednee": "2026-12-17T06:30Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/blogs/1-de-cada10/envejecer-sin-pedir-permiso_7073384_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Envejecer sin pedir permiso",
+     "ssylka": "https://www.20minutos.es/nacional/blogs/1-de-cada10/envejecer-sin-pedir-permiso_7073384_0.html",
+     "vremya": "2026-12-17T06:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Congreso de Derecho de la Discapacidad concluye con la Declaración de Madrid",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-17T06:29Z",
+   "poslednee": "2026-12-17T06:29Z",
+   "ssylki": [
+    "https://www.20minutos.es/capaces/iii-congreso-internacional-derecho-discapacidad-concluye-con-declaracion-madrid_7074564_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Congreso de Derecho de la Discapacidad concluye con la Declaración de Madrid",
+     "ssylka": "https://www.20minutos.es/capaces/iii-congreso-internacional-derecho-discapacidad-concluye-con-declaracion-madrid_7074564_0.html",
+     "vremya": "2026-12-17T06:29Z"
     }
    ]
   },
