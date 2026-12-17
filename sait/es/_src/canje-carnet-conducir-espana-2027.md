@@ -11,7 +11,7 @@ Si tienes carnet de conducir de tu país y ya vives en España, el reloj empieza
 
 Según la tabla oficial de la DGT, actualizada en junio de 2026, tienen convenio de canje Argentina, Bolivia, Brasil, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Guatemala, Honduras, Nicaragua, Panamá, Paraguay, Perú, República Dominicana y Uruguay. Con estos países el canje de un carnet de coche o moto se hace sin examen.
 
-México, Venezuela y Cuba no aparecen en la tabla. Quien tiene carnet de estos países no puede canjearlo y tiene que sacar el permiso español en una autoescuela, con examen teórico y práctico. Para muchos venezolanos es una mala noticia, por eso conviene saberlo pronto y no apurar los 6 meses.
+México y Cuba no tienen convenio, y el de Venezuela está suspendido desde 2021. Quien tiene carnet de estos países no puede canjearlo y tiene que sacar el permiso español en una autoescuela, con examen teórico y práctico. Para muchos venezolanos es una mala noticia, por eso conviene saberlo pronto y no apurar los 6 meses.
 
 ## Dos caminos según el país
 
