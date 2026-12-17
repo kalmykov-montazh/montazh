@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+17.12 Ставка ЕЦБ | https://kalmykovgroup.com/novosti/2026-12-17-etsb-podnyal-stavku-do-2-75-tretiy-raz-za-2026-god | полная
 17.12 Взносы автономов 2027 заморожены | https://kalmykovgroup.com/novosti/2026-12-17-vznos-avtonoma-v-2027-godu-pochti-ne-menyaetsya-206-53-v-mes | полная
 16.12 Суд ЕС временные бюджетники | https://kalmykovgroup.com/novosti/2026-12-16-evrosoyuz-suditsya-s-ispaniey-iz-za-1-mln-vremennyh-byudzhet | полная
 16.12 Приговор по делу Kitchen | https://kalmykovgroup.com/novosti/2026-12-16-byvshemu-ministru-vnutrennih-del-ispanii-dali-12-let | полная
@@ -38,4 +39,3 @@
 03.12 Новая аренда плюс 6 процентов | https://kalmykovgroup.com/novosti/2026-12-03-snyat-novuyu-kvartiru-za-god-stalo-dorozhe-na-6 | полная
 02.12 Очередь на операцию 900 тысяч | https://kalmykovgroup.com/novosti/2026-12-02-ochered-na-operatsiyu-v-ispanii-vyrosla-pochti-do-900-tysyac | полная
 02.12 Скидка на свет социальный тариф | https://kalmykovgroup.com/novosti/2026-12-02-skidka-na-svet-dlya-uyazvimyh-semey-s-yanvarya-mozhet-upast | коротко
-02.12 Бары и рестораны минус 126 тысяч | https://kalmykovgroup.com/novosti/2026-12-02-bary-i-restorany-za-noyabr-otpustili-126-tysyach-rabotnikov | полная
