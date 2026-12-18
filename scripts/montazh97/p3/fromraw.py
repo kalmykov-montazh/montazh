@@ -11,6 +11,13 @@ def amin(a,b):
     i0,i1=max(0,int(a*100)),min(len(db)-1,int(b*100)); return (i0+int(np.argmin(db[i0:i1+1])))/100
 # СНАЧАЛА ПАУЗЫ ПО ГРОМКОСТИ РЕЧИ (18.12.2026): фон мигает вокруг TH, и длинная пауза оставалась кусками. Пауза = на 26 дБ тише речи, ≥0.65 с → 0.40 (0.25 после слова, 0.15 до)
 _sm=np.convolve(db,np.ones(5)/5,'same'); TH2=float(np.percentile(_sm,95))-26; _R=[]; _cnt=0
+# НАЧАЛО РОЛИКА (18.12.2026): вдохи и шорохи перед первым словом держали до 1,7 с тишины. Ищем первый настоящий голос и отступаем назад до его тихого начала
+_p=float(np.percentile(_sm,95)); _v=np.where(np.convolve((db>_p-14).astype(int),np.ones(14),'same')>=10)[0]; _v=_v[_v>=int(R[0][0]*100)]
+if len(_v) and _v[0]/100-R[0][0]>.3:
+    _b=int(_v[0]); _lim=max(int(R[0][0]*100),_b-30)
+    while _b>_lim and _sm[_b]>_p-30: _b-=1
+    print('начало: подрезал',round(_b/100-.10-R[0][0],2)); R[0][0]=max(R[0][0],_b/100-.10); NACH=1
+else: NACH=0
 # КРАЯ КУСКОВ (18.12.2026): тишина по обе стороны склейки складывалась в паузу до 2 с. Между кусками оставляем 0.35 после речи и 0.15 до неё
 _sp=np.convolve((_sm>=TH2+6).astype(int),np.ones(7),'same')>=7
 for _k,rr in enumerate(R):
@@ -36,7 +43,7 @@ R=_R; print('паузы по речи: порог',round(TH2,1),'ужато',_cn
 keep=[]
 for rr in R:
     s0,e0=rr[0],rr[1]
-    a=s0 if rr[3] else amin(s0-0.2,s0+0.02); b=e0 if rr[2] else amin(e0-0.45,e0+0.03)
+    a=s0 if rr[3] or (NACH and rr is R[0]) else amin(s0-0.2,s0+0.02); b=e0 if rr[2] else amin(e0-0.45,e0+0.03)
     i0,i1=int(a*100),int(b*100); cur=a; i=i0
     while i<i1:
         if db[i]<TH:
@@ -52,7 +59,7 @@ for rr in R:
 sp=np.where(np.convolve(db>-40,np.ones(4),'same')>=3)[0]
 sp2=np.where(np.convolve(db>-40,np.ones(30),'same')>=18)[0]
 fs=[x-15 for x in sp2 if x/100>=keep[0][0]+0.15]; ls=[x for x in sp if x/100<=keep[-1][1]]
-if fs:
+if fs and not NACH:
     keep[0][0]=max(keep[0][0],fs[0]/100-0.15)
     while len(keep)>1 and keep[0][1]-keep[0][0]<0.1: keep.pop(0); keep[0][0]=max(keep[0][0],fs[0]/100-0.15)
 if ls:
