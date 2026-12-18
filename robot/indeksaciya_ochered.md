@@ -79,3 +79,4 @@
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/bazovyy-schet-v-banke-ispanii-3-evro | 18.12
 2026-12-18 | https://kalmykovgroup.com/polezno/studencheskaya-viza-v-ispaniyu-cherez-kursy-ispanskogo | 18.12
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/studencheskaya-viza-v-ispaniyu-cherez-kursy-ispanskogo | 18.12
+2026-12-18 | https://kalmykovgroup.com/polezno/ua/kakuyu-esim-vzyat-v-ispaniyu | 18.12
