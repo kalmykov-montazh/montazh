@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-18T21:00Z",
+ "obnovleno": "2026-12-18T21:20Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 15 свежих",
-  "RTVE: 3 подходящих из 89 свежих",
-  "El País: 1 подходящих из 8 свежих",
-  "El Mundo: 2 подходящих из 6 свежих",
-  "20minutos: 3 подходящих из 19 свежих",
-  "Europa Press: 0 подходящих из 1 свежих",
+  "EFE: 3 подходящих из 15 свежих",
+  "RTVE: 2 подходящих из 83 свежих",
+  "El País: 1 подходящих из 7 свежих",
+  "El Mundo: 0 подходящих из 3 свежих",
+  "20minutos: 3 подходящих из 17 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -285,12 +285,19 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-18T20:08Z",
+   "pervoe": "2026-12-18T20:01Z",
    "poslednee": "2026-12-18T20:08Z",
    "ssylki": [
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qN0hUUk55NTBOaTlxM2NLdVQ2LVdVamlEY0VPUF9rU1F6elFJaEEwOTc4amNPU0N4cEh6RWp3ZHI5M2pMWXpWaXVnRm9ESnctOC05VkJoUUJaelpNY1ZFcXRmc09NQ0xhTG1kOHFBcGljTFUyMmdVYmRB?oc=5",
     "https://news.google.com/rss/articles/CBMiowJBVV95cUxNWWZwVm9YYlN5bFNwb1BnN3JkZXAtWjBuU1Z1OVJxNkd3NWt4aTk5V3g3QmY1QzFieFA0U0xNYXZtSDBtWFlnQ3N4R1dMUTVIZW10cjZ1MUt4YjRMMmF1RmdLeGNFbmNpOGRoelVCNmQ4V193S25VQkxOR202ME1IaWJhcVFqV0Z2Zmx6RmxfUG1ybFUza0pFbjI1ZDBGbFYyOWFNYlJ1Q2V0ZkxONzMwT1BiYll0NXBUSElFdVVpZ0NDSFA2MEJXemgzVFRTcW1YQWE5LVIxY3hXengwMUJQamRyVk9id2JtRHVCdFBfd1pkOGttSkVmMWJaWkl0LWVtVE9vYnpsZDZlcVdqM01va2MtbklONTRKUF9sTEhnaFZBRVE?oc=5"
    ],
    "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "“Toda la ayuda que he recibido es lo que quiero ofrecer a más gente” - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qN0hUUk55NTBOaTlxM2NLdVQ2LVdVamlEY0VPUF9rU1F6elFJaEEwOTc4amNPU0N4cEh6RWp3ZHI5M2pMWXpWaXVnRm9ESnctOC05VkJoUUJaelpNY1ZFcXRmc09NQ0xhTG1kOHFBcGljTFUyMmdVYmRB?oc=5",
+     "vremya": "2026-12-18T20:01Z"
+    },
     {
      "izd": "RTVE",
      "zagolovok": "🐎🐄 isabelrubio_rtve ayuda de nuevo a nuestro veterinario, Rubén, con dos pacientes muy distinguidos: una yegua que no puede caminar bien y una vaca de ganadería. - RTVE Stories",
@@ -790,26 +797,6 @@
      "zagolovok": "Informes de ciberseguridad alertan de que los ciberataques pisarán el acelerador en 2027 impulsados por la IA - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcXZlWEI2X2JLcGtqOG1jelNMSEtEVjhYR21obWhHZ3hEcVNNS0lCd3Z6NHR1SWJlclZLSHVaMm9OU1c5TXF3ZXZ4VkZjaEZWMFNXN05QSXBRcDhGdko3ODRkbGFyRUxqYS11dWdYZzR0M3hjSnpscF9Ub0piNC02T05UQ1k5bDNNM1dEVnZnelJCbXN0R2hURmxId3kyelNBY1Y5VEI3T1B4d2EtM2Z5RVVSTQ?oc=5",
      "vremya": "2026-12-18T15:23Z"
-    }
-   ]
-  },
-  {
-   "tema": "Papá Noel visita a los menores ingresados en el Hospital Juan Ramón Jiménez con ayuda de los Bomberos de Huelva",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-18T15:09Z",
-   "poslednee": "2026-12-18T15:09Z",
-   "ssylki": [
-    "https://www.20minutos.es/andalucia/huelva/papa-noel-visita-los-menores-ingresados-hospital-juan-ramon-jimenez-con-ayuda-los-bomberos-huelva_7075436_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Papá Noel visita a los menores ingresados en el Hospital Juan Ramón Jiménez con ayuda de los Bomberos de Huelva",
-     "ssylka": "https://www.20minutos.es/andalucia/huelva/papa-noel-visita-los-menores-ingresados-hospital-juan-ramon-jimenez-con-ayuda-los-bomberos-huelva_7075436_0.html",
-     "vremya": "2026-12-18T15:09Z"
     }
    ]
   }
