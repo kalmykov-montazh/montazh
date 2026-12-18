@@ -13,10 +13,13 @@ def run(*a): subprocess.run([str(x) for x in a],check=True)
 def seg_audio():
     w=wave.open(C['snd']); ch=w.getnchannels(); sr=w.getframerate(); x=np.frombuffer(w.readframes(w.getnframes()),np.int16).reshape(-1,ch).mean(1)/32768
     # концы и начала слов: дотянуть рез до настоящей тишины (Евгений 18.12.2026: «концовочка на миллисекунды срезана»)
-    rf=C.get('raw') or (C['snd'].replace('_clean.wav','.wav') if os.path.exists(C['snd'].replace('_clean.wav','.wav')) else C['snd'])
-    rw=wave.open(rf); rs=rw.getframerate(); rx=np.frombuffer(rw.readframes(rw.getnframes()),np.int16).reshape(-1,rw.getnchannels()).mean(1)/32768; rn=rs//100; rd=20*np.log10(np.sqrt((rx[:len(rx)//rn*rn].reshape(-1,rn)**2).mean(1))+1e-6); rd=np.convolve(rd,np.ones(3)/3,'same'); thr=max(-64,np.percentile(rd,5)+10)
+    sn=C['snd'].replace('_clean.wav','.wav').replace('_mix.wav','.wav'); rf=C.get('raw') or (sn if os.path.exists(sn) else C['snd'])
+    rw=wave.open(rf); rs=rw.getframerate(); rx=np.frombuffer(rw.readframes(rw.getnframes()),np.int16).reshape(-1,rw.getnchannels()).mean(1)/32768; rn=rs//100; rd=20*np.log10(np.sqrt((rx[:len(rx)//rn*rn].reshape(-1,rn)**2).mean(1))+1e-6); rd=np.convolve(rd,np.ones(3)/3,'same'); thr=max(-64,np.percentile(rd,5)+10); thk=max(thr,np.percentile(rd,90)-32)   # thk: на 32 дБ тише голоса, уже не слышно
     def tyan(v,sg,lim):
         i=i0=int(round(v*100)); lo=rd[i]; il=i
+        if sg>0:   # настоящая тишина не короче 0,05 с: провал перед «ц», «т», «к» внутри слова за конец не считаем («двадЦАть» 18.12.2026)
+            for j in range(i0,i0+17):
+                if (rd[j:j+4]<thk).all(): return (j+4)/100
         while abs(i-i0)<lim and 0<i<len(rd)-1:
             if rd[i]<thr: return (i+(1 if sg>0 else 0))/100
             if rd[i]<lo: lo,il=rd[i],i
@@ -30,7 +33,7 @@ def seg_audio():
     t=0; P=[]; fs=[]
     for k,p in enumerate(C['parts']):
         a,b=p['a'],p['b']; f=f'{D}/p{k}.wav'; L=(b-a)/SP
-        run('ffmpeg','-v','error','-y','-ss',a,'-to',b,'-i',C['snd'],'-af',f'afade=t=in:d=0.012,afade=t=out:st={b-a-0.015:.3f}:d=0.015,atempo={SP},highpass=f=70,volume={p.get("v",0)}dB,apad=pad_dur={p.get("gap",0)}','-ac',1,'-ar',48000,f)
+        run('ffmpeg','-v','error','-y','-ss',a,'-to',b,'-i',C['snd'],'-af',f'afade=t=in:d=0.012,afade=t=out:st={b-a-0.03:.3f}:d=0.03,atempo={SP},highpass=f=70,volume={p.get("v",0)}dB,apad=pad_dur={p.get("gap",0)}','-ac',1,'-ar',48000,f)
         ww=wave.open(f); L=ww.getnframes()/48000; s=x[int(a*sr):int(b*sr)]; n=sr//100; e=np.sqrt((s[:len(s)//n*n].reshape(-1,n)**2).mean(1)); v=(20*np.log10(e+1e-6)>-42).astype(float)
         cv=np.cumsum(v)/max(1,v.sum()); ws=p['t'].split(); tot=sum(len(q)+1 for q in ws); c=0; out=[]
         for q in ws:
