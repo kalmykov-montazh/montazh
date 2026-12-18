@@ -1,14 +1,13 @@
 {
- "obnovleno": "2026-12-18T15:15Z",
+ "obnovleno": "2026-12-18T15:36Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "EFE: 0 подходящих из 0 свежих",
-  "RTVE: 4 подходящих из 100 свежих",
-  "El País: 1 подходящих из 16 свежих",
-  "El Mundo: 1 подходящих из 9 свежих",
-  "20minutos: 3 подходящих из 29 свежих",
-  "Europa Press: 1 подходящих из 3 свежих",
+  "EFE: 1 подходящих из 24 свежих",
+  "RTVE: 6 подходящих из 100 свежих",
+  "El País: 1 подходящих из 15 свежих",
+  "El Mundo: 1 подходящих из 11 свежих",
+  "20minutos: 4 подходящих из 29 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
@@ -87,80 +86,30 @@
    ]
   },
   {
-   "tema": "La Fiscalía Europea pedirá al Congreso autorización para investigar también a un diputado nacional de Vox por su contratación con fondos de la UE",
-   "izdaniy": 3,
-   "izdaniya": [
-    "El Mundo",
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T09:27Z",
-   "poslednee": "2026-12-18T11:51Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
-    "https://elpais.com/espana/2026-12-18/el-diputado-de-vox-jose-maria-sanchez-oculta-al-congreso-que-cobra-del-parlamento-europeo.html",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBZWdET1M1bVpwOS04SWFhZzhIWlREOWIzajVEQlFlOWNCbjZIaHQ2enBEZVVjSkJkeGNvcUdULXJxS3RHajlURHdwTFhYM25nVWwxQlZ5eklHdno5M0JZRnNnU2txZ2k0SGx4Q1pIZzhPOXdGQkZUZmttLWtROVU?oc=5",
-    "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La Fiscalía Europea pedirá al Congreso autorización para investigar también al diputado nacional de Vox José María Sánchez García por su contratación con fondos de la UE",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
-     "vremya": "2026-12-18T09:27Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El diputado de Vox José María Sánchez oculta al Congreso que cobra del Parlamento Europeo",
-     "ssylka": "https://elpais.com/espana/2026-12-18/el-diputado-de-vox-jose-maria-sanchez-oculta-al-congreso-que-cobra-del-parlamento-europeo.html",
-     "vremya": "2026-12-18T10:14Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔺 Vox pagaría con dinero europeo a un diputado del Congreso, según 'Cadena Ser'. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBZWdET1M1bVpwOS04SWFhZzhIWlREOWIzajVEQlFlOWNCbjZIaHQ2enBEZVVjSkJkeGNvcUdULXJxS3RHajlURHdwTFhYM25nVWwxQlZ5eklHdno5M0JZRnNnU2txZ2k0SGx4Q1pIZzhPOXdGQkZUZmttLWtROVU?oc=5",
-     "vremya": "2026-12-18T11:05Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La Fiscalía Europea pedirá al Congreso autorización para investigar también a un diputado nacional de Vox por su contratación con fondos de la UE",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
-     "vremya": "2026-12-18T11:51Z"
-    }
-   ]
-  },
-  {
-   "tema": "La firma de hipotecas cae casi un 20 % en octubre, hasta las 41.626 operaciones - EFE - Agencia de noticias",
+   "tema": "🔸El juez Santiago Pedraz, de la Audiencia Nacional, ha abierto diligencias de investigación penal por presuntas irregularidades en la tramitación de nacionalidades de la \"ley de nietos\" en el Consulado de España en Ciudad de México tras la denuncia de Iu - RTVE Stories",
    "izdaniy": 2,
    "izdaniya": [
     "EFE",
     "RTVE"
    ],
-   "pervoe": "2026-12-18T09:35Z",
-   "poslednee": "2026-12-18T13:35Z",
+   "pervoe": "2026-12-18T09:40Z",
+   "poslednee": "2026-12-18T13:36Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5",
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFVuYURFeDNOQzVvTE1XWkNNYUdHY0pPdlNVcmRpbjM5eG4yQnVfNk5McGtZVm5VUVBxS282S0VDbkZWT3Y4bmtlZEIxTzNENEM0cURlUm9IOXZja1gyRjF4Mm11S2JCZm9kVS05ZVRpTHlOSjhBd3dTMnRnWXhOdzdzdVlmT3BaZDN2RWNHd2loMkw3RC03cmstWnBIQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa3RrSnFkYURZQzZDZmNtaXNMRHhlLXkyUWFtNk9rcGFuZVhXTHRRbnowWUVYSVBtZzQwVEp1NHYwbG5pcVlaU0JZWVdPdFJkUWc2Q2lYVXlKTDBSSG8ySWRUZGljQjNMNjdTV3VMY1dVNk5Ub2tadjkwMnZBaTdSblY1YWNpdW5mLVRGRkQzWVhKV0VydjVieGFybmV4N2ExQzVQUXQ1dzdFMkZ6YmdB?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQZjZCQVpqNGxaeW1GNE03aDZWNXRaZGpTUEI1WW5mNG1fYTNCbk1hVmlSTHRVQ2p3NldMZzQ1Q3RSRy1XVElCbkM5NzFZOXMxWGJvSDdrZmdmV0tFTHplZjVWT2ZoWEQtZlZfdEZ6MFNKS3RaSFhBcldZSUZBa0QzM0hWbC1hVXJLb3o2N19sY0RaX2U0elV6Zzhaa1dsQVBfazlhQjBHRnBCQmhRMW9ETy1ZbFMtQ3VMbnVscDNFbFlRREF1N3pUdHdZRm9pbzhlR2dCN2QzQzlIanRISnJISjg0OUJ0VkFmMURLNFlNMXNMamRDUXp6UjRzY2lSNWRfb24yV0JiVk1KZjgxOEtEdHRoYVVVbnJDSUVvOUFvbUFKSmJoQmFoUVowSGtHeTFYdWpiMkJqNjBtZk1qdnFlSWZOcTdjZl9Cc05FcGFySC1fZw?oc=5"
    ],
    "zametki": [
     {
-     "izd": "RTVE",
-     "zagolovok": "La firma de hipotecas se hunde un 20% en octubre - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5",
-     "vremya": "2026-12-18T09:35Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "La firma de hipotecas cae cerca de un 20% en octubre por el encarecimiento del crédito, pero los precios siguen subiendo - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5",
-     "vremya": "2026-12-18T09:35Z"
-    },
-    {
      "izd": "EFE",
-     "zagolovok": "La firma de hipotecas cae casi un 20 % en octubre, hasta las 41.626 operaciones - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFVuYURFeDNOQzVvTE1XWkNNYUdHY0pPdlNVcmRpbjM5eG4yQnVfNk5McGtZVm5VUVBxS282S0VDbkZWT3Y4bmtlZEIxTzNENEM0cURlUm9IOXZja1gyRjF4Mm11S2JCZm9kVS05ZVRpTHlOSjhBd3dTMnRnWXhOdzdzdVlmT3BaZDN2RWNHd2loMkw3RC03cmstWnBIQQ?oc=5",
-     "vremya": "2026-12-18T13:35Z"
+     "zagolovok": "El juez Pedraz investiga presuntas irregularidades por la Ley de Nietos en el consulado de México - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa3RrSnFkYURZQzZDZmNtaXNMRHhlLXkyUWFtNk9rcGFuZVhXTHRRbnowWUVYSVBtZzQwVEp1NHYwbG5pcVlaU0JZWVdPdFJkUWc2Q2lYVXlKTDBSSG8ySWRUZGljQjNMNjdTV3VMY1dVNk5Ub2tadjkwMnZBaTdSblY1YWNpdW5mLVRGRkQzWVhKV0VydjVieGFybmV4N2ExQzVQUXQ1dzdFMkZ6YmdB?oc=5",
+     "vremya": "2026-12-18T09:40Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔸El juez Santiago Pedraz, de la Audiencia Nacional, ha abierto diligencias de investigación penal por presuntas irregularidades en la tramitación de nacionalidades de la \"ley de nietos\" en el Consulado de España en Ciudad de México tras la denuncia de Iu - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQZjZCQVpqNGxaeW1GNE03aDZWNXRaZGpTUEI1WW5mNG1fYTNCbk1hVmlSTHRVQ2p3NldMZzQ1Q3RSRy1XVElCbkM5NzFZOXMxWGJvSDdrZmdmV0tFTHplZjVWT2ZoWEQtZlZfdEZ6MFNKS3RaSFhBcldZSUZBa0QzM0hWbC1hVXJLb3o2N19sY0RaX2U0elV6Zzhaa1dsQVBfazlhQjBHRnBCQmhRMW9ETy1ZbFMtQ3VMbnVscDNFbFlRREF1N3pUdHdZRm9pbzhlR2dCN2QzQzlIanRISnJISjg0OUJ0VkFmMURLNFlNMXNMamRDUXp6UjRzY2lSNWRfb24yV0JiVk1KZjgxOEtEdHRoYVVVbnJDSUVvOUFvbUFKSmJoQmFoUVowSGtHeTFYdWpiMkJqNjBtZk1qdnFlSWZOcTdjZl9Cc05FcGFySC1fZw?oc=5",
+     "vremya": "2026-12-18T13:36Z"
     }
    ]
   },
@@ -263,37 +212,70 @@
    ]
   },
   {
-   "tema": "El juez Pedraz investiga presuntas irregularidades por la Ley de Nietos en el consulado de México - EFE - Agencia de noticias",
+   "tema": "🔺 Vox pagaría con dinero europeo a un diputado del Congreso, según 'Cadena Ser'. - RTVE Stories",
    "izdaniy": 2,
    "izdaniya": [
-    "20minutos",
-    "EFE"
+    "El País",
+    "RTVE"
    ],
-   "pervoe": "2026-12-18T09:29Z",
-   "poslednee": "2026-12-18T09:40Z",
+   "pervoe": "2026-12-18T10:14Z",
+   "poslednee": "2026-12-18T11:05Z",
    "ssylki": [
-    "https://www.20minutos.es/nacional/juez-pedraz-investiga-posible-prevaricacion-administrativa-falsedad-las-votaciones-mexico-por-ley-nietos_7075187_0.html",
-    "https://www.20minutos.es/nacional/juez-pedraz-investiga-posible-prevaricacion-administrativa-falsedad-las-votaciones-mexico-por-ley-nietos_7075187_0.html",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa3RrSnFkYURZQzZDZmNtaXNMRHhlLXkyUWFtNk9rcGFuZVhXTHRRbnowWUVYSVBtZzQwVEp1NHYwbG5pcVlaU0JZWVdPdFJkUWc2Q2lYVXlKTDBSSG8ySWRUZGljQjNMNjdTV3VMY1dVNk5Ub2tadjkwMnZBaTdSblY1YWNpdW5mLVRGRkQzWVhKV0VydjVieGFybmV4N2ExQzVQUXQ1dzdFMkZ6YmdB?oc=5"
+    "https://elpais.com/espana/2026-12-18/el-diputado-de-vox-jose-maria-sanchez-oculta-al-congreso-que-cobra-del-parlamento-europeo.html",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBZWdET1M1bVpwOS04SWFhZzhIWlREOWIzajVEQlFlOWNCbjZIaHQ2enBEZVVjSkJkeGNvcUdULXJxS3RHajlURHdwTFhYM25nVWwxQlZ5eklHdno5M0JZRnNnU2txZ2k0SGx4Q1pIZzhPOXdGQkZUZmttLWtROVU?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El diputado de Vox José María Sánchez oculta al Congreso que cobra del Parlamento Europeo",
+     "ssylka": "https://elpais.com/espana/2026-12-18/el-diputado-de-vox-jose-maria-sanchez-oculta-al-congreso-que-cobra-del-parlamento-europeo.html",
+     "vremya": "2026-12-18T10:14Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔺 Vox pagaría con dinero europeo a un diputado del Congreso, según 'Cadena Ser'. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBZWdET1M1bVpwOS04SWFhZzhIWlREOWIzajVEQlFlOWNCbjZIaHQ2enBEZVVjSkJkeGNvcUdULXJxS3RHajlURHdwTFhYM25nVWwxQlZ5eklHdno5M0JZRnNnU2txZ2k0SGx4Q1pIZzhPOXdGQkZUZmttLWtROVU?oc=5",
+     "vremya": "2026-12-18T11:05Z"
+    }
+   ]
+  },
+  {
+   "tema": "Alerta: informes de ciberseguridad prevén que los ciberataques pisarán el acelerador en 2027 impulsados por la IA - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-18T15:23Z",
+   "poslednee": "2026-12-18T15:23Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcXZlWEI2X2JLcGtqOG1jelNMSEtEVjhYR21obWhHZ3hEcVNNS0lCd3Z6NHR1SWJlclZLSHVaMm9OU1c5TXF3ZXZ4VkZjaEZWMFNXN05QSXBRcDhGdko3ODRkbGFyRUxqYS11dWdYZzR0M3hjSnpscF9Ub0piNC02T05UQ1k5bDNNM1dEVnZnelJCbXN0R2hURmxId3kyelNBY1Y5VEI3T1B4d2EtM2Z5RVVSTQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Alerta: informes de ciberseguridad prevén que los ciberataques pisarán el acelerador en 2027 impulsados por la IA - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcXZlWEI2X2JLcGtqOG1jelNMSEtEVjhYR21obWhHZ3hEcVNNS0lCd3Z6NHR1SWJlclZLSHVaMm9OU1c5TXF3ZXZ4VkZjaEZWMFNXN05QSXBRcDhGdko3ODRkbGFyRUxqYS11dWdYZzR0M3hjSnpscF9Ub0piNC02T05UQ1k5bDNNM1dEVnZnelJCbXN0R2hURmxId3kyelNBY1Y5VEI3T1B4d2EtM2Z5RVVSTQ?oc=5",
+     "vremya": "2026-12-18T15:23Z"
+    }
+   ]
+  },
+  {
+   "tema": "Papá Noel visita a los menores ingresados en el Hospital Juan Ramón Jiménez con ayuda de los Bomberos de Huelva",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-18T15:09Z",
+   "poslednee": "2026-12-18T15:09Z",
+   "ssylki": [
+    "https://www.20minutos.es/andalucia/huelva/papa-noel-visita-los-menores-ingresados-hospital-juan-ramon-jimenez-con-ayuda-los-bomberos-huelva_7075436_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
-     "zagolovok": "El juez Pedraz investiga si hubo prevaricación administrativa y falsedad en la concesión de nacionalidad española en México por la 'ley de nietos'",
-     "ssylka": "https://www.20minutos.es/nacional/juez-pedraz-investiga-posible-prevaricacion-administrativa-falsedad-las-votaciones-mexico-por-ley-nietos_7075187_0.html",
-     "vremya": "2026-12-18T09:29Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El juez Pedraz investiga posible prevaricación administrativa y falsedad en la concesión de nacionalidad en México por la 'ley de nietos'",
-     "ssylka": "https://www.20minutos.es/nacional/juez-pedraz-investiga-posible-prevaricacion-administrativa-falsedad-las-votaciones-mexico-por-ley-nietos_7075187_0.html",
-     "vremya": "2026-12-18T09:29Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El juez Pedraz investiga presuntas irregularidades por la Ley de Nietos en el consulado de México - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa3RrSnFkYURZQzZDZmNtaXNMRHhlLXkyUWFtNk9rcGFuZVhXTHRRbnowWUVYSVBtZzQwVEp1NHYwbG5pcVlaU0JZWVdPdFJkUWc2Q2lYVXlKTDBSSG8ySWRUZGljQjNMNjdTV3VMY1dVNk5Ub2tadjkwMnZBaTdSblY1YWNpdW5mLVRGRkQzWVhKV0VydjVieGFybmV4N2ExQzVQUXQ1dzdFMkZ6YmdB?oc=5",
-     "vremya": "2026-12-18T09:40Z"
+     "zagolovok": "Papá Noel visita a los menores ingresados en el Hospital Juan Ramón Jiménez con ayuda de los Bomberos de Huelva",
+     "ssylka": "https://www.20minutos.es/andalucia/huelva/papa-noel-visita-los-menores-ingresados-hospital-juan-ramon-jimenez-con-ayuda-los-bomberos-huelva_7075436_0.html",
+     "vremya": "2026-12-18T15:09Z"
     }
    ]
   },
@@ -492,6 +474,26 @@
    ]
   },
   {
+   "tema": "La firma de hipotecas cae casi un 20 % en octubre, hasta las 41.626 operaciones - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-18T13:35Z",
+   "poslednee": "2026-12-18T13:35Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFVuYURFeDNOQzVvTE1XWkNNYUdHY0pPdlNVcmRpbjM5eG4yQnVfNk5McGtZVm5VUVBxS282S0VDbkZWT3Y4bmtlZEIxTzNENEM0cURlUm9IOXZja1gyRjF4Mm11S2JCZm9kVS05ZVRpTHlOSjhBd3dTMnRnWXhOdzdzdVlmT3BaZDN2RWNHd2loMkw3RC03cmstWnBIQQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La firma de hipotecas cae casi un 20 % en octubre, hasta las 41.626 operaciones - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFVuYURFeDNOQzVvTE1XWkNNYUdHY0pPdlNVcmRpbjM5eG4yQnVfNk5McGtZVm5VUVBxS282S0VDbkZWT3Y4bmtlZEIxTzNENEM0cURlUm9IOXZja1gyRjF4Mm11S2JCZm9kVS05ZVRpTHlOSjhBd3dTMnRnWXhOdzdzdVlmT3BaZDN2RWNHd2loMkw3RC03cmstWnBIQQ?oc=5",
+     "vremya": "2026-12-18T13:35Z"
+    }
+   ]
+  },
+  {
    "tema": "El Supremo frena las indemnizaciones masivas por la reforma de Montoro en el impuesto de hidrocarburos",
    "izdaniy": 1,
    "izdaniya": [
@@ -662,6 +664,26 @@
      "zagolovok": "Compromís planteará al Congreso la creación de una comisión de investigación sobre el Puerto de Valencia",
      "ssylka": "https://www.europapress.es/nacional/noticia-compromis-planteara-congreso-creacion-comision-investigacion-puerto-valencia-20261218130316.html",
      "vremya": "2026-12-18T12:03Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Fiscalía Europea pedirá al Congreso autorización para investigar también a un diputado nacional de Vox por su contratación con fondos de la UE",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-18T11:51Z",
+   "poslednee": "2026-12-18T11:51Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La Fiscalía Europea pedirá al Congreso autorización para investigar también a un diputado nacional de Vox por su contratación con fondos de la UE",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
+     "vremya": "2026-12-18T11:51Z"
     }
    ]
   },
@@ -932,44 +954,17 @@
    "izdaniya": [
     "Expansión"
    ],
-   "pervoe": "2026-12-18T09:22Z",
+   "pervoe": "2026-12-18T09:43Z",
    "poslednee": "2026-12-18T09:43Z",
    "ssylki": [
-    "https://www.expansion.com/economia/2026/12/18/trabajador-56-anos-queda-paro-sigue-pagando-seguridad-social-bolsillo-convenio-especial-protege-pension-jubilacion.html",
     "https://www.expansion.com/economia/2026/12/18/seguridad-social-reconoce-pension-cotizo-1-800-dias-1967-llegue-15-anos-cotizados-asi-pension-sovi.html"
    ],
    "zametki": [
     {
      "izd": "Expansión",
-     "zagolovok": "Un trabajador de 56 años se queda sin paro y sigue pagando a la Seguridad Social de su bolsillo: el convenio especial que protege su pensión de jubilación",
-     "ssylka": "https://www.expansion.com/economia/2026/12/18/trabajador-56-anos-queda-paro-sigue-pagando-seguridad-social-bolsillo-convenio-especial-protege-pension-jubilacion.html",
-     "vremya": "2026-12-18T09:22Z"
-    },
-    {
-     "izd": "Expansión",
      "zagolovok": "La Seguridad Social reconoce una pensión a quien cotizó al menos 1.800 días antes de 1967, aunque no llegue a los 15 años cotizados: así es la pensión del SOVI",
      "ssylka": "https://www.expansion.com/economia/2026/12/18/seguridad-social-reconoce-pension-cotizo-1-800-dias-1967-llegue-15-anos-cotizados-asi-pension-sovi.html",
      "vremya": "2026-12-18T09:43Z"
-    }
-   ]
-  },
-  {
-   "tema": "Alerta de desabastecimiento de uno de los medicamentos más utilizados por pacientes con hipertensión",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-18T09:22Z",
-   "poslednee": "2026-12-18T09:22Z",
-   "ssylki": [
-    "https://www.20minutos.es/salud/sanidad-alerta-desabastecimiento-uno-los-medicamentos-mas-utilizados-contra-hipertension_7075179_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Alerta de desabastecimiento de uno de los medicamentos más utilizados por pacientes con hipertensión",
-     "ssylka": "https://www.20minutos.es/salud/sanidad-alerta-desabastecimiento-uno-los-medicamentos-mas-utilizados-contra-hipertension_7075179_0.html",
-     "vremya": "2026-12-18T09:22Z"
     }
    ]
   }
