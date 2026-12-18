@@ -11,8 +11,17 @@ def amin(a,b):
     i0,i1=max(0,int(a*100)),min(len(db)-1,int(b*100)); return (i0+int(np.argmin(db[i0:i1+1])))/100
 # СНАЧАЛА ПАУЗЫ ПО ГРОМКОСТИ РЕЧИ (18.12.2026): фон мигает вокруг TH, и длинная пауза оставалась кусками. Пауза = на 26 дБ тише речи, ≥0.65 с → 0.40 (0.25 после слова, 0.15 до)
 _sm=np.convolve(db,np.ones(5)/5,'same'); TH2=float(np.percentile(_sm,95))-26; _R=[]; _cnt=0
+# КРАЯ КУСКОВ (18.12.2026): тишина по обе стороны склейки складывалась в паузу до 2 с. Между кусками оставляем 0.35 после речи и 0.15 до неё
+_sp=np.convolve((_sm>=TH2+6).astype(int),np.ones(7),'same')>=7
+for _k,rr in enumerate(R):
+    _z=np.where(_sp[int(rr[0]*100):int(rr[1]*100)])[0]
+    if not len(_z): continue
+    if _k>0 and _z[0]>22: rr[0]=rr[0]+_z[0]/100-.18; rr.append(0) if len(rr)<3 else None; print('край: начало куска',_k,'+',round(_z[0]/100-.18,2)) ; rr.append('L') if len(rr)==3 else None
+    _t=int(rr[1]*100)-int(rr[0]*100)
+    _e=np.where(_sp[:int(rr[1]*100)])[0][-1]/100
+    if _k<len(R)-1 and not (len(rr)>2 and rr[2]) and rr[1]-_e>.38: print('край: конец куска',_k,'-',round(rr[1]-_e-.3,2)); rr[1]=_e+.3; rr[2:3]=[1]
 for rr in R:
-    i,j1=int(rr[0]*100),min(int(rr[1]*100),len(_sm)); c0=rr[0]; f0=0; i00=i
+    i,j1=int(rr[0]*100),min(int(rr[1]*100),len(_sm)); c0=rr[0]; f0=1 if len(rr)>3 else 0; i00=i
     while i<j1:
         if _sm[i]<TH2:
             j=i
@@ -22,7 +31,7 @@ for rr in R:
                 c0=j/100-.15; f0=1; _cnt+=1
             i=j
         else: i+=1
-    _R.append([c0,rr[1],1 if len(rr)>2 else 0,f0])
+    _R.append([c0,rr[1],1 if len(rr)>2 and rr[2] else 0,f0])
 R=_R; print('паузы по речи: порог',round(TH2,1),'ужато',_cnt)
 keep=[]
 for rr in R:
