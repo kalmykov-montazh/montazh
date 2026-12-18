@@ -170,10 +170,24 @@ def mask(f):
     i,o=seg.get_input_details()[0],seg.get_output_details()[0]; h,w=i['shape'][1:3]
     seg.set_tensor(i['index'],(cv2.cvtColor(cv2.resize(f,(w,h),interpolation=cv2.INTER_AREA),4).astype(np.float32)/255)[None]); seg.invoke(); m=seg.get_tensor(o['index'])[0,:,:,0]; return m
 pm=None
+OK_=None
+def okno(f,z):
+    global OK_
+    x,y,w,h=C['okno']; c=f[y:y+h,x:x+w]
+    if z>1: dw,dh=int(w*(1-1/z)/2),int(h*(1-1/z)); c=c[dh//2:h-dh+dh//2,dw:w-dw]
+    Y0=C.get('okno_y',640); WW=1010; HH=int(round(WW*h/w))
+    if OK_ is None:
+        m=Image.new('L',(WW,HH),0); ImageDraw.Draw(m).rounded_rectangle((0,0,WW-1,HH-1),34,fill=255); OK_=(np.array(m).astype(np.float32)/255)[:,:,None]
+        r=Image.new('L',(W,H),0); ImageDraw.Draw(r).rounded_rectangle(((W-WW)//2-7,Y0-7,(W+WW)//2+6,Y0+HH+6),40,fill=255); okno.ram=np.array(r)
+    b=cv2.resize(cv2.GaussianBlur(cv2.resize(c,(108,75)),(0,0),5)[:,20:88],(W,H),interpolation=cv2.INTER_CUBIC); b=cv2.convertScaleAbs(b,alpha=0.62,beta=14)
+    b[okno.ram>127]=(252,250,246); v=cv2.resize(c,(WW,HH),interpolation=cv2.INTER_LANCZOS4); v=warm(cv2.addWeighted(v,1.5,cv2.GaussianBlur(v,(0,0),2.4),-0.5,0))
+    X0=(W-WW)//2; q=b[Y0:Y0+HH,X0:X0+WW]; b[Y0:Y0+HH,X0:X0+WW]=(v*OK_+q*(1-OK_)).astype(np.uint8); return b
 def body(t,P):
     global pm
     k=max([i for i,p in enumerate(P) if p['t0']<=t+1e-6] or [0]); p=P[k]; st=min(p['b'],p['a']+(t-p['t0'])*SP)
-    f=camframe(st+C['sync']); x0=C['cx']-304; f=f[:,x0:x0+608]
+    f=camframe(st+C['sync'])
+    if C.get('okno'): return okno(f,p.get('z',1.0))
+    x0=C['cx']-304; f=f[:,x0:x0+608]
     if C.get('blur'):
         m=mask(f); pm=m if pm is None or body.k!=k else 0.5*pm+0.5*m; body.k=k
         g=cv2.cvtColor(f,6).astype(np.float32)/255; a=cv2.resize(pm,(608,1080),interpolation=cv2.INTER_LINEAR); r=(14,14); mg,ma=cv2.blur(g,r),cv2.blur(a,r); A=(cv2.blur(g*a,r)-mg*ma)/(cv2.blur(g*g,r)-mg*mg+2e-3); a=cv2.blur(A,r)*g+cv2.blur(ma-A*mg,r); a=np.clip((a-0.25)/0.5,0,1)[:,:,None]
@@ -185,8 +199,10 @@ def body(t,P):
     f=cv2.addWeighted(f,1.35,cv2.GaussianBlur(f,(0,0),2.2),-0.35,0); return warm(f)
 body.k=-1
 def main():
-    P,TB,TE,TT=seg_audio(); B=faces(); x,y,w,h=np.median(B,0); C['fx']=int(x+w/2); C.setdefault('cx',C['fx']); C['top_src']=int(np.min(B[:,1]-0.28*B[:,3])); C['top']=int(C['top_src']*1920/1080)+C.get('shift',0)
-    chin=int(np.max(B[:,1]+B[:,3])*1920/1080)+C.get('shift',0); C['room']=C['top']-40; print('лицо',x,y,w,h,'верх головы',C['top'],'подбородок',chin)
+    P,TB,TE,TT=seg_audio(); B=faces() if not C.get('okno') else np.array([[500,200,200,280]]*3,float); x,y,w,h=np.median(B,0); C['fx']=int(x+w/2); C.setdefault('cx',C['fx']); C['top_src']=int(np.min(B[:,1]-0.28*B[:,3])); C['top']=int(C['top_src']*1920/1080)+C.get('shift',0)
+    chin=int(np.max(B[:,1]+B[:,3])*1920/1080)+C.get('shift',0); C['room']=C['top']-40
+    if C.get('okno'): C['top']=C.get('okno_y',640)-10; C['room']=C['top']-30
+    print('лицо',x,y,w,h,'верх головы',C['top'],'подбородок',chin)
     SY=C.get('sub_y',chin+95); SUB=subs(P); SL=[rgba(sub_layer(s[2])) for s in SUB]
     EV=[]
     for e in C['cards']: EV.append((pt(P,e[0]),pt(P,e[1]) if isinstance(e[1],tuple) else pt(P,e[0])+e[1],e[2],e[3:] ))
