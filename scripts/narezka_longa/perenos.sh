@@ -1,0 +1,1 @@
+gh api -X POST repos/kalmykov-montazh/montazh/actions/workflows/pereimenovat.yml/dispatches -f ref=main -f "inputs[pairs]=$(python3 /home/claude/up/perenos.py "$@")"; sleep 10; ID=$(gh api "repos/kalmykov-montazh/montazh/actions/workflows/pereimenovat.yml/runs?per_page=1" --jq '.workflow_runs[0].id'); bash /home/claude/wait.sh $ID 4
