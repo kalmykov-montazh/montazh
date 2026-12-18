@@ -48,6 +48,8 @@ const SERVICES = {
   vpechatleniya: 'https://addrevenue.io/t?a=985583&c=3472925',
   kemping: 'https://addrevenue.io/t?a=986005&c=3472925',
   nordpass: 'https://addrevenue.io/t?a=984738&c=3472925',
+  // 18.12.2026: Blotato (автопостинг). Аккаунт партнёра на hola@ на проверке у Tolt; одобрят — заменить на нашу партнёрскую ссылку. Только статья на сайте, в круг рекламы НЕ ставить
+  blotato: 'https://www.blotato.com/',
   // 07.12.2026 вечер: Vixxar (Addrevenue, одобрен на всех 6 площадках) — веганская косметика и подарочные наборы, доставка по Европе
   kosmetika: 'https://addrevenue.io/t?a=988331&c=3472925',
   // 09.12.2026: Addrevenue одобрил сразу. Gshopper — техника Xiaomi, OPPO, гаджеты, 5 %; Newchic — одежда, обувь, дом, 20 %, кука 45 дней, рынок ES
