@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-18T07:50Z",
+ "obnovleno": "2026-12-18T08:10Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 16 свежих",
-  "RTVE: 1 подходящих из 78 свежих",
-  "El País: 0 подходящих из 2 свежих",
+  "EFE: 1 подходящих из 13 свежих",
+  "RTVE: 0 подходящих из 75 свежих",
+  "El País: 2 подходящих из 4 свежих",
   "El Mundo: 1 подходящих из 2 свежих",
-  "20minutos: 1 подходящих из 17 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "20minutos: 2 подходящих из 17 свежих",
+  "Europa Press: 0 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -36,6 +36,46 @@
      "zagolovok": "Al menos tres muertos y ocho heridos en Lugansk por un ataque ucraniano a un monovolumen - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVVUVXYW5JRnVZWk9BMzZDaGRNYUJCdzRvRmZNX3FrWm5ObmFPclhyTVJLTm9jWTVic2RLc19KbVR6TTlFT2dxNW4wZW5yQV9oYW9sUmtDb04tN1NWanZ2OWcwNA?oc=5",
      "vremya": "2026-12-18T06:46Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Audiencia Nacional abre diligencias por irregularidades en la aplicación de la ‘ley de nietos’ en el consulado de México",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-18T08:02Z",
+   "poslednee": "2026-12-18T08:02Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-18/la-audiencia-nacional-abre-diligencias-por-irregularidades-en-la-aplicacion-de-la-ley-de-nietos-en-el-consulado-de-mexico.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "La Audiencia Nacional abre diligencias por irregularidades en la aplicación de la ‘ley de nietos’ en el consulado de México",
+     "ssylka": "https://elpais.com/espana/2026-12-18/la-audiencia-nacional-abre-diligencias-por-irregularidades-en-la-aplicacion-de-la-ley-de-nietos-en-el-consulado-de-mexico.html",
+     "vremya": "2026-12-18T08:02Z"
+    }
+   ]
+  },
+  {
+   "tema": "Un pueblo de Cuenca ofrece una casa por 200 euros de alquiler a una familia que gestione su bar y su tienda",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-18T07:45Z",
+   "poslednee": "2026-12-18T07:45Z",
+   "ssylki": [
+    "https://www.20minutos.es/castilla-la-mancha/cuenca/un-pueblo-cuenca-ofrece-una-casa-por-200-euros-alquiler-una-familia-que-gestione-su-bar-su-tienda_7075113_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Un pueblo de Cuenca ofrece una casa por 200 euros de alquiler a una familia que gestione su bar y su tienda",
+     "ssylka": "https://www.20minutos.es/castilla-la-mancha/cuenca/un-pueblo-cuenca-ofrece-una-casa-por-200-euros-alquiler-una-familia-que-gestione-su-bar-su-tienda_7075113_0.html",
+     "vremya": "2026-12-18T07:45Z"
     }
    ]
   },
