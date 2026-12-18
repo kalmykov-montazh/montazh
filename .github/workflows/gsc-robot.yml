@@ -39,6 +39,7 @@ jobs:
         run: |
           git config user.name "gsc-robot"
           git config user.email "gsc-robot@users.noreply.github.com"
+          [ -f robot/gsc_status.csv ] || exit 0
           git add robot/gsc_status.csv robot/gsc_ne_vzyal.md
           git diff --cached --quiet && exit 0
           git commit -m "Google: что взял в индекс $(date -u +%F)"

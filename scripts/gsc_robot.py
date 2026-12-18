@@ -35,7 +35,10 @@ def karta():
 
 
 def main():
-    karty = karta()
+    try: karty = karta()
+    except urllib.error.HTTPError as e:
+        if e.code != 403: raise
+        print('::warning::Search Console ещё не пускает робота: добавить gsc-robot@montazh-510613.iam.gserviceaccount.com в «Настройки → Пользователи и разрешения», полный доступ'); return
     locs = re.findall(r'<loc>([^<]+)</loc>', open(os.path.join(ROOT, 'sait/sitemap.xml'), encoding='utf-8').read())
     old = {r['url']: r for r in csv.DictReader(open(CSV, encoding='utf-8'))} if os.path.exists(CSV) else {}
     # первыми те, что не проверяли, потом не взятые, потом самые давние проверки
