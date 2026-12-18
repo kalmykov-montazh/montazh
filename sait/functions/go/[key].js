@@ -48,7 +48,7 @@ const SERVICES = {
   vpechatleniya: 'https://addrevenue.io/t?a=985583&c=3472925',
   kemping: 'https://addrevenue.io/t?a=986005&c=3472925',
   nordpass: 'https://addrevenue.io/t?a=984738&c=3472925',
-  // 18.12.2026: Blotato (автопостинг). Одобрен 18.12 21:01, партнёрская ссылка из кабинета blotato.tolt.io (вход hola@). Только статья на сайте, в круг рекламы НЕ ставить
+  // 18.12.2026: Blotato (автопостинг). Одобрен 18.12 21:01, наша партнёрская ссылка из кабинета blotato.tolt.io (вход hola@). Только статья на сайте, в круг рекламы НЕ ставить
   blotato: 'https://blotato.com/?ref=ievgen',
   // 07.12.2026 вечер: Vixxar (Addrevenue, одобрен на всех 6 площадках) — веганская косметика и подарочные наборы, доставка по Европе
   kosmetika: 'https://addrevenue.io/t?a=988331&c=3472925',
