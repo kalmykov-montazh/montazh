@@ -1,567 +1,81 @@
 {
- "obnovleno": "2026-12-17T21:43Z",
+ "obnovleno": "2026-12-18T07:10Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 21 свежих",
-  "RTVE: 0 подходящих из 77 свежих",
-  "El País: 1 подходящих из 4 свежих",
-  "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 3 подходящих из 9 свежих",
-  "Europa Press: 0 подходящих из 3 свежих",
+  "EFE: 2 подходящих из 11 свежих",
+  "RTVE: 2 подходящих из 31 свежих",
+  "El País: 0 подходящих из 5 свежих",
+  "El Mundo: 0 подходящих из 0 свежих",
+  "20minutos: 0 подходящих из 18 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Bruselas propone cambios en las ayudas de la PAC para apoyar al sector ante los precios de la energía - EFE - Agencia de noticias",
-   "izdaniy": 4,
+   "tema": "Al menos tres muertos y ocho heridos en Lugansk por un ataque ucraniano a un monovolumen - EFE - Agencia de noticias",
+   "izdaniy": 2,
    "izdaniya": [
     "EFE",
-    "El Mundo",
-    "Europa Press",
     "RTVE"
    ],
-   "pervoe": "2026-12-17T17:07Z",
-   "poslednee": "2026-12-17T20:48Z",
+   "pervoe": "2026-12-18T06:33Z",
+   "poslednee": "2026-12-18T06:46Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-frente-amplio-plantea-psoe-alianza-izquierdas-votacion-nueva-mesa-congreso-20261217180730.html",
-    "https://www.elmundo.es/espana/2026/12/17/6b2418d1fdddffa3168b45a4.html",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE0teTZwRDRUTS1RUnV6elFMcnBfZGxkdURndDhSNF8zd1l1MzFNcG41U2xhYkRtMzdvazdUSWw0WVNtRzZ0ZUJVYk9FZlRGRHJoWUo1MnBmZFVGQ29YSUo4YURIbkRvenRUZTVTbWRCMXJYZERKWUpHREtSbWEzQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUgwTlJKTFVfenJEZnpSRzl4SGhxV19zQXJCR1N0SVVyQkNYMFhldlpSOERLMjBkVzl4MG5uN2JPdEw4Ti1vVnN4RzY2aXRITThaRERNWE1uRlA0TjM3eVV2UC1XWjZhaU9STG5sdk9kcXVtZ1Y5NG90aVRVREpPUGZLMlR3S1hTamZhcDRJV2ZrSkhfYXQyRQ?oc=5",
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMElCZ2VFbkdqS0FkTTFzM0Q3M3A1N2VpU1F0bWQwb000VVE5M05NaTEtcEdhOHh4UTZESXdUbDhfVHZva2paWlZ6ZUdGS0VtVFZMN0xYRGxOWU9uc0RFQWVJeTl5TzMwUGVzNVlJUThfUFVpZDBBQ0I4SnZyMFpiTjA0b2ZScDlnYklSOWtOT2RYdnNhS0ZiemdfOHV6RjVpeFlxNlpGTHBUNUFrNTdFWGdRenAxdE1USzFuclRLX2ZKTXlRckExRzI5akFHQXFpT2ZqZQ?oc=5"
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV1FfQWJvLVY3SnpVM1pwV2xjYnczLUl1MGpEbUoxelVQdld0VGN3QlI1VkFubHlQeE9GcW5tRGxndXFDMi1STWtHc2ttQm1VRE1SYVFCUmRDOUp4VGlmRHNHRnB4d0ctUUtsREc1T2dXZnRPcUNOZS1uM1IzTUs1YUFTWTVYM2d4eVEtWHdxRTQ4eXNnSF9z?oc=5",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVVUVXYW5JRnVZWk9BMzZDaGRNYUJCdzRvRmZNX3FrWm5ObmFPclhyTVJLTm9jWTVic2RLc19KbVR6TTlFT2dxNW4wZW5yQV9oYW9sUmtDb04tN1NWanZ2OWcwNA?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Frente Amplio plantea al PSOE una alianza de izquierdas para la votación de la nueva Mesa del Congreso",
-     "ssylka": "https://www.europapress.es/nacional/noticia-frente-amplio-plantea-psoe-alianza-izquierdas-votacion-nueva-mesa-congreso-20261217180730.html",
-     "vremya": "2026-12-17T17:07Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Frente Amplio propone a su diputada Carme Gomila como miembro de la Mesa del Congreso",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/17/6b2418d1fdddffa3168b45a4.html",
-     "vremya": "2026-12-17T17:16Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Frente Amplio plantea al PSOE un pacto para tener un puesto en la Mesa del Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0teTZwRDRUTS1RUnV6elFMcnBfZGxkdURndDhSNF8zd1l1MzFNcG41U2xhYkRtMzdvazdUSWw0WVNtRzZ0ZUJVYk9FZlRGRHJoWUo1MnBmZFVGQ29YSUo4YURIbkRvenRUZTVTbWRCMXJYZERKWUpHREtSbWEzQQ?oc=5",
-     "vremya": "2026-12-17T17:30Z"
-    },
     {
      "izd": "RTVE",
-     "zagolovok": "Frente Amplio ofrece una alianza al PSOE y al resto de la izquierda para tener un puesto en la Mesa del Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUgwTlJKTFVfenJEZnpSRzl4SGhxV19zQXJCR1N0SVVyQkNYMFhldlpSOERLMjBkVzl4MG5uN2JPdEw4Ti1vVnN4RzY2aXRITThaRERNWE1uRlA0TjM3eVV2UC1XWjZhaU9STG5sdk9kcXVtZ1Y5NG90aVRVREpPUGZLMlR3S1hTamZhcDRJV2ZrSkhfYXQyRQ?oc=5",
-     "vremya": "2026-12-17T19:17Z"
+     "zagolovok": "Mueren al menos tres personas en un bombardeo ucraniano sobre la ciudad de Lugansk, ocupada por Rusia - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV1FfQWJvLVY3SnpVM1pwV2xjYnczLUl1MGpEbUoxelVQdld0VGN3QlI1VkFubHlQeE9GcW5tRGxndXFDMi1STWtHc2ttQm1VRE1SYVFCUmRDOUp4VGlmRHNHRnB4d0ctUUtsREc1T2dXZnRPcUNOZS1uM1IzTUs1YUFTWTVYM2d4eVEtWHdxRTQ4eXNnSF9z?oc=5",
+     "vremya": "2026-12-18T06:33Z"
     },
     {
      "izd": "EFE",
-     "zagolovok": "Bruselas propone cambios en las ayudas de la PAC para apoyar al sector ante los precios de la energía - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMElCZ2VFbkdqS0FkTTFzM0Q3M3A1N2VpU1F0bWQwb000VVE5M05NaTEtcEdhOHh4UTZESXdUbDhfVHZva2paWlZ6ZUdGS0VtVFZMN0xYRGxOWU9uc0RFQWVJeTl5TzMwUGVzNVlJUThfUFVpZDBBQ0I4SnZyMFpiTjA0b2ZScDlnYklSOWtOT2RYdnNhS0ZiemdfOHV6RjVpeFlxNlpGTHBUNUFrNTdFWGdRenAxdE1USzFuclRLX2ZKTXlRckExRzI5akFHQXFpT2ZqZQ?oc=5",
-     "vremya": "2026-12-17T20:48Z"
+     "zagolovok": "Al menos tres muertos y ocho heridos en Lugansk por un ataque ucraniano a un monovolumen - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVVUVXYW5JRnVZWk9BMzZDaGRNYUJCdzRvRmZNX3FrWm5ObmFPclhyTVJLTm9jWTVic2RLc19KbVR6TTlFT2dxNW4wZW5yQV9oYW9sUmtDb04tN1NWanZ2OWcwNA?oc=5",
+     "vremya": "2026-12-18T06:46Z"
     }
    ]
   },
   {
-   "tema": "Trump asegura que no tiene \"nada que esconder\" tras el varapalo del Congreso al tumbar su veto a la ley Epstein",
-   "izdaniy": 4,
-   "izdaniya": [
-    "20minutos",
-    "El País",
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T18:53Z",
-   "poslednee": "2026-12-17T20:37Z",
-   "ssylki": [
-    "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
-    "https://www.europapress.es/internacional/noticia-congreso-eeuu-anula-veto-trump-contra-nuevas-desclasificaciones-caso-epstein-20261217195625.html",
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMURKYTFZeVZZTzZBU0g0dmhpT0E5eGllenZBRmYzVkhOMGQ0dGdSUHVYNk9iS2Y1ZlFuUVVWS3RYSjVGOHFZMENDdTRQWmlmSDg3VWxlaVY3cG9NT3FpSlJDT01tRXROd3lGbkVqQmEzRGJBQ0tOS1Zra1Mtc2Y3Y1R1bzNOZFd4LVFtREczal9IZE1wUlhxemx6UklPQnJQNWtqTGtSZzVoMVlBYm43WHJBbVFYekhVeE5LUGRUdDRDY2xBTzk1VUl1eVNoODI5cG9Z?oc=5",
-    "https://www.20minutos.es/internacional/trump-asegura-que-no-tiene-nada-que-esconder-tras-varapalo-congreso-tumbar-su-veto-ley-epstein_7075051_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
-     "ssylka": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
-     "vremya": "2026-12-17T18:53Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Congreso de EEUU anula el veto de Trump contra nuevas desclasificaciones del caso Epstein",
-     "ssylka": "https://www.europapress.es/internacional/noticia-congreso-eeuu-anula-veto-trump-contra-nuevas-desclasificaciones-caso-epstein-20261217195625.html",
-     "vremya": "2026-12-17T18:56Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Congreso de EE.UU. anula el veto de Trump a la publicación de todos los papeles de Epstein - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMURKYTFZeVZZTzZBU0g0dmhpT0E5eGllenZBRmYzVkhOMGQ0dGdSUHVYNk9iS2Y1ZlFuUVVWS3RYSjVGOHFZMENDdTRQWmlmSDg3VWxlaVY3cG9NT3FpSlJDT01tRXROd3lGbkVqQmEzRGJBQ0tOS1Zra1Mtc2Y3Y1R1bzNOZFd4LVFtREczal9IZE1wUlhxemx6UklPQnJQNWtqTGtSZzVoMVlBYm43WHJBbVFYekhVeE5LUGRUdDRDY2xBTzk1VUl1eVNoODI5cG9Z?oc=5",
-     "vremya": "2026-12-17T19:39Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Trump asegura que no tiene \"nada que esconder\" tras el varapalo del Congreso al tumbar su veto a la ley Epstein",
-     "ssylka": "https://www.20minutos.es/internacional/trump-asegura-que-no-tiene-nada-que-esconder-tras-varapalo-congreso-tumbar-su-veto-ley-epstein_7075051_0.html",
-     "vremya": "2026-12-17T20:37Z"
-    }
-   ]
-  },
-  {
-   "tema": "Gobierno, PP y Vox se emplazan a nuevas reuniones sobre economía y política exterior para el traspaso de poderes",
-   "izdaniy": 4,
-   "izdaniya": [
-    "EFE",
-    "El País",
-    "Europa Press",
-    "Expansión"
-   ],
-   "pervoe": "2026-12-17T16:16Z",
-   "poslednee": "2026-12-17T18:30Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa2laRmRtMmdfek1OVm04bUVmRHZwQWpYZlBOUWxUSXVod0ltSmNKNzhtN0tWaUxNekQ3aWRoVnJDV2tRWlRTazNxMkR4cFJ5TGt2Ukh0c1Y3SWtPb0ZRendjZkhPVzZpU19hT1hnTHZqWWdTYXN5aVlIT0NJcWI5U002SkZNd2NnYkxN?oc=5",
-    "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://www.expansion.com/economia/2026/12/17/concluye-primera-reunion-traspaso-poderes-gobierno-entregue-documento-pp-vox.html",
-    "https://www.europapress.es/nacional/noticia-gobierno-pp-vox-pactan-celebrar-reunion-tecnica-economia-politica-exterior-proximo-martes-20261217183700.html",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMkRiUTF4WVh3QTBmV3FaRjctWXJteUJEQlBSR04wVExaTmhVNGdJTWJtcVhFal85eGlJLW45V055NmlFOTMyUzQ1aHNIN3JkOVk0bjYtdmo2N2pFaDNORUh5S1d5cnRqc2NySWhNd3JfWHlVRExDbDhVdUtfYTBzdllYU0l1NHJtV3huTEQzMFROaVM2TEVkc1l5cWE5cGhBbUJreEFjUlJuWmpFWEh5ZXZ1RHBkWGUtZTlwYjd4M1ZVQ0k?oc=5",
-    "https://elpais.com/espana/2026-12-17/gobierno-pp-y-vox-se-emplazan-a-nuevas-reuniones-sobre-economia-y-politica-exterior-para-el-traspaso-de-poderes.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Los equipos del Gobierno, PP y Vox para el traspaso de poderes, reunidos en Moncloa - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa2laRmRtMmdfek1OVm04bUVmRHZwQWpYZlBOUWxUSXVod0ltSmNKNzhtN0tWaUxNekQ3aWRoVnJDV2tRWlRTazNxMkR4cFJ5TGt2Ukh0c1Y3SWtPb0ZRendjZkhPVzZpU19hT1hnTHZqWWdTYXN5aVlIT0NJcWI5U002SkZNd2NnYkxN?oc=5",
-     "vremya": "2026-12-17T16:16Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Termina tras 80 minutos la reunión entre los equipos del Gobierno, PP y Vox para el traspaso de poderes",
-     "ssylka": "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-17T17:14Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "Concluye la primera reunión del traspaso de poderes sin que el Gobierno entregue ningún documento a PP y Vox",
-     "ssylka": "https://www.expansion.com/economia/2026/12/17/concluye-primera-reunion-traspaso-poderes-gobierno-entregue-documento-pp-vox.html",
-     "vremya": "2026-12-17T17:33Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Gobierno, PP y Vox pactan celebrar una reunión técnica sobre economía y política exterior el próximo martes",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-pp-vox-pactan-celebrar-reunion-tecnica-economia-politica-exterior-proximo-martes-20261217183700.html",
-     "vremya": "2026-12-17T17:37Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Los empresarios de Las Palmas exigen al nuevo Gobierno estabilidad, seguridad jurídica y respeto al REF - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMkRiUTF4WVh3QTBmV3FaRjctWXJteUJEQlBSR04wVExaTmhVNGdJTWJtcVhFal85eGlJLW45V055NmlFOTMyUzQ1aHNIN3JkOVk0bjYtdmo2N2pFaDNORUh5S1d5cnRqc2NySWhNd3JfWHlVRExDbDhVdUtfYTBzdllYU0l1NHJtV3huTEQzMFROaVM2TEVkc1l5cWE5cGhBbUJreEFjUlJuWmpFWEh5ZXZ1RHBkWGUtZTlwYjd4M1ZVQ0k?oc=5",
-     "vremya": "2026-12-17T17:38Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Gobierno, PP y Vox se emplazan a nuevas reuniones sobre economía y política exterior para el traspaso de poderes",
-     "ssylka": "https://elpais.com/espana/2026-12-17/gobierno-pp-y-vox-se-emplazan-a-nuevas-reuniones-sobre-economia-y-politica-exterior-para-el-traspaso-de-poderes.html",
-     "vremya": "2026-12-17T18:30Z"
-    }
-   ]
-  },
-  {
-   "tema": "La sierra de Madrid espera la primera nevada del invierno con hasta cinco centímetros de nieve",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-17T21:34Z",
-   "poslednee": "2026-12-17T21:34Z",
-   "ssylki": [
-    "https://elpais.com/espana/madrid/2026-12-17/la-sierra-de-madrid-espera-la-primera-nevada-del-invierno-con-hasta-cinco-centimetros-de-nieve.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "La sierra de Madrid espera la primera nevada del invierno con hasta cinco centímetros de nieve",
-     "ssylka": "https://elpais.com/espana/madrid/2026-12-17/la-sierra-de-madrid-espera-la-primera-nevada-del-invierno-con-hasta-cinco-centimetros-de-nieve.html",
-     "vremya": "2026-12-17T21:34Z"
-    }
-   ]
-  },
-  {
-   "tema": "Jorge Buxadé niega que haya habido un registro en la sede de Vox: \"La Policía no ha abierto ningún cajón ni se ha llevado cajas\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-17T20:59Z",
-   "poslednee": "2026-12-17T20:59Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/jorge-buxade-niega-que-haya-habido-un-registro-sede-vox-policia-no-ha-abierto-ningun-cajon-no-se-ha-llevado-cajas_7075052_0.html",
-    "https://www.20minutos.es/nacional/jorge-buxade-niega-que-haya-habido-un-registro-sede-vox-policia-no-ha-abierto-ningun-cajon-no-se-ha-llevado-cajas_7075052_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Jorge Buxadé niega que haya habido un registro: \"La Policía no ha abierto ningún cajón ni se ha llevado cajas\"",
-     "ssylka": "https://www.20minutos.es/nacional/jorge-buxade-niega-que-haya-habido-un-registro-sede-vox-policia-no-ha-abierto-ningun-cajon-no-se-ha-llevado-cajas_7075052_0.html",
-     "vremya": "2026-12-17T20:59Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Jorge Buxadé niega que haya habido un registro en la sede de Vox: \"La Policía no ha abierto ningún cajón ni se ha llevado cajas\"",
-     "ssylka": "https://www.20minutos.es/nacional/jorge-buxade-niega-que-haya-habido-un-registro-sede-vox-policia-no-ha-abierto-ningun-cajon-no-se-ha-llevado-cajas_7075052_0.html",
-     "vremya": "2026-12-17T20:59Z"
-    }
-   ]
-  },
-  {
-   "tema": "Von der Leyen anuncia una ayuda inmediata de 60 millones a Serbia tras las explosiones - EFE - Agencia de noticias",
+   "tema": "Pablo Alborán: «Debería haber un plan (sobre la IA) y no veo preocupados a los gobiernos» - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-17T19:30Z",
-   "poslednee": "2026-12-17T19:30Z",
+   "pervoe": "2026-12-18T06:04Z",
+   "poslednee": "2026-12-18T06:04Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWS11cmxPVk1kaXF6UjNhVGR0OFJ5ZXN0Qkh4eHNBN1pZQkQ4dHhGTGRvUnlCSWMwWjhTN3F6eXZKOENnY1A5YnY3a1V4cVBfMm9lWUdmZ1hXajNqQ2FnU2cwN3NPM0puenFMLTdSMTZlRndZdTNOcDJWalFSQVdFVHhjZWg?oc=5"
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeEw0NzhtMXpxMHBUTHpBY25qTFI3cVVaQVo1eDE4LWd1TWdqRm4yY3h4Zldjc0JFWGVFOW9wclNZZ0otaWVQSlQ1aElSLVZnUWdGNGp5TjdsMHR4RnJhaGRuOVVlSGs4ZkdQWkhNcWV0eW5NR3JULU00MjkxeEVIenVCTS1TX2hLOFFEWUFyQnRvLWhYMDFVZm5nVmU5ZHJQNUp3ZmlPbWgwdw?oc=5"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "Von der Leyen anuncia una ayuda inmediata de 60 millones a Serbia tras las explosiones - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWS11cmxPVk1kaXF6UjNhVGR0OFJ5ZXN0Qkh4eHNBN1pZQkQ4dHhGTGRvUnlCSWMwWjhTN3F6eXZKOENnY1A5YnY3a1V4cVBfMm9lWUdmZ1hXajNqQ2FnU2cwN3NPM0puenFMLTdSMTZlRndZdTNOcDJWalFSQVdFVHhjZWg?oc=5",
-     "vremya": "2026-12-17T19:30Z"
+     "zagolovok": "Pablo Alborán: «Debería haber un plan (sobre la IA) y no veo preocupados a los gobiernos» - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeEw0NzhtMXpxMHBUTHpBY25qTFI3cVVaQVo1eDE4LWd1TWdqRm4yY3h4Zldjc0JFWGVFOW9wclNZZ0otaWVQSlQ1aElSLVZnUWdGNGp5TjdsMHR4RnJhaGRuOVVlSGs4ZkdQWkhNcWV0eW5NR3JULU00MjkxeEVIenVCTS1TX2hLOFFEWUFyQnRvLWhYMDFVZm5nVmU5ZHJQNUp3ZmlPbWgwdw?oc=5",
+     "vremya": "2026-12-18T06:04Z"
     }
    ]
   },
   {
-   "tema": "Andalucía denuncia que el Gobierno central retrasará un año más el nuevo sistema de seguridad de AVE",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-17T19:27Z",
-   "poslednee": "2026-12-17T19:27Z",
-   "ssylki": [
-    "https://www.20minutos.es/andalucia/junta-andalucia-denuncia-que-gobierno-retrasara-un-ano-mas-nuevo-sistema-seguridad-ave_7075036_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Andalucía denuncia que el Gobierno central retrasará un año más el nuevo sistema de seguridad de AVE",
-     "ssylka": "https://www.20minutos.es/andalucia/junta-andalucia-denuncia-que-gobierno-retrasara-un-ano-mas-nuevo-sistema-seguridad-ave_7075036_0.html",
-     "vremya": "2026-12-17T19:27Z"
-    }
-   ]
-  },
-  {
-   "tema": "Isabel Gemio da la palabra a Ernesto Martínez, tío de Elisabeth Gil, desaparecida en la DANA - RTVE.es",
+   "tema": "La DGT activa la operacion salida de Navidad con una previsión de casi 24 millones de desplazamientos - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-17T19:15Z",
-   "poslednee": "2026-12-17T19:15Z",
+   "pervoe": "2026-12-18T05:52Z",
+   "poslednee": "2026-12-18T05:52Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc2RSRE1QallpbXRLR2ZvcjlncGs2TW14bTNlSW8wMHRfb3VMQnJuR3RBN29lREIzbzMzUU5CdDh3ME13NlVENHJheUhZQ1RVQVhmVFR1VkxwZW9kQVJDcjJwTDBIQ3JPb3picnZkT0dLS1ZVdFBaOU5UOWIySW9Qb3cwRm85eFFwRmlFb3B2UnotSGktMURmWmktUjZUQnkxM2dKMmtoUnJnVVYtOXFkNkhoeFVMVHJuQkhFMTBweE55VlBqT21UUVktN3d2UXNv?oc=5"
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWnRyc1YtUGtaXzV5UmdJS2owcVVnLVNWWkNKQzNLbE5wU2FFQ0pCbGotem1MRFdSU3dWb3lQdGZvRkI0LUNyNHhobzdsdVRFTmhibzl3QTFpVmZvS0Rua0VzSTN1NHdyaUlCRENtQ1Y3cUxXb2J5Q3RTQ0RGOW9kb0doR1NkUGtnRzEwa3lpcG5QSUs1YUI1bGNGcE9faVJuZnhJWVI3Q1plRW5aS1BRV0R4NEIwVkk?oc=5"
    ],
    "zametki": [
     {
      "izd": "RTVE",
-     "zagolovok": "Isabel Gemio da la palabra a Ernesto Martínez, tío de Elisabeth Gil, desaparecida en la DANA - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc2RSRE1QallpbXRLR2ZvcjlncGs2TW14bTNlSW8wMHRfb3VMQnJuR3RBN29lREIzbzMzUU5CdDh3ME13NlVENHJheUhZQ1RVQVhmVFR1VkxwZW9kQVJDcjJwTDBIQ3JPb3picnZkT0dLS1ZVdFBaOU5UOWIySW9Qb3cwRm85eFFwRmlFb3B2UnotSGktMURmWmktUjZUQnkxM2dKMmtoUnJnVVYtOXFkNkhoeFVMVHJuQkhFMTBweE55VlBqT21UUVktN3d2UXNv?oc=5",
-     "vremya": "2026-12-17T19:15Z"
-    }
-   ]
-  },
-  {
-   "tema": "💡 Cómo mantener bajo control el gasto en la factura de la luz ante la bajada de las temperaturas - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T19:09Z",
-   "poslednee": "2026-12-17T19:09Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOUlQZllKTTRMemxCdHdNMmNBMUhwWEF4MnFsUHA5alltVDhTQzByOEh0Q1l2TlZ3VmdBblcyLXlNc2o1Nk5HSVhJR2J6aEJEWXhjckFGMm9Nb1BUdDNPSGdCcEJrMHdGaDNyU01Obi1samZKRzhfT3NsbkNSbXlnVmpobVY?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "💡 Cómo mantener bajo control el gasto en la factura de la luz ante la bajada de las temperaturas - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOUlQZllKTTRMemxCdHdNMmNBMUhwWEF4MnFsUHA5alltVDhTQzByOEh0Q1l2TlZ3VmdBblcyLXlNc2o1Nk5HSVhJR2J6aEJEWXhjckFGMm9Nb1BUdDNPSGdCcEJrMHdGaDNyU01Obi1samZKRzhfT3NsbkNSbXlnVmpobVY?oc=5",
-     "vremya": "2026-12-17T19:09Z"
-    }
-   ]
-  },
-  {
-   "tema": "Comprobar Bonoloto: resultados de hoy, jueves 17 de diciembre de 2026",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-17T19:00Z",
-   "poslednee": "2026-12-17T19:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-jueves-17-diciembre-2026_7075026_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Comprobar Bonoloto: resultados de hoy, jueves 17 de diciembre de 2026",
-     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-jueves-17-diciembre-2026_7075026_0.html",
-     "vremya": "2026-12-17T19:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Una alcaldesa del PP informó de la devastación de su pueblo por la dana al jefe de gabinete de Mazón a las cinco de la tarde",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-17T18:46Z",
-   "poslednee": "2026-12-17T18:46Z",
-   "ssylki": [
-    "https://elpais.com/espana/comunidad-valenciana/2026-12-17/una-alcaldesa-del-pp-informo-de-la-devastacion-de-su-pueblo-por-la-dana-al-jefe-de-gabinete-de-mazon-a-las-cinco-de-la-tarde.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Una alcaldesa del PP informó de la devastación de su pueblo por la dana al jefe de gabinete de Mazón a las cinco de la tarde",
-     "ssylka": "https://elpais.com/espana/comunidad-valenciana/2026-12-17/una-alcaldesa-del-pp-informo-de-la-devastacion-de-su-pueblo-por-la-dana-al-jefe-de-gabinete-de-mazon-a-las-cinco-de-la-tarde.html",
-     "vremya": "2026-12-17T18:46Z"
-    }
-   ]
-  },
-  {
-   "tema": "Cinco Continentes - 203 millones de niños necesitan ayuda humanitaria para hacer frente a las guerras o el impacto del cambio climático, según Unicef - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T18:41Z",
-   "poslednee": "2026-12-17T18:41Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMinAJBVV95cUxNX2FEajZxMWRya0lwTUlCNEZzWlFvc2huMTkyYVo0aVFiV0hGc3poMndaQ3RoUFFqVW0zSEZKR0lsVjVTcGxQSXZ4TkJDMlFnVnNJNmpCdXBlWDE3dEVQeWZBbmszUkptMEE1a2JUV19YSzQ4YmRtYm9DeXVVNXlzLVlYLXp6UnN6Ul9tZndoTFlYMms3c0dlRWROcUMxYU1ETWdESHBueGpZMi1wNlA0dGR0UHBxLVlNYU5oQ0FUOXlvOFpBU3dZNVJKUGgxUE4yemRXRWdSWTg4Qkp3RGt5emxBbEFQWTJOWUtNd2tCZ0VMczRzenVCVjhfM0dBekV4M3hLRDJib3BiUDhjbzRZVm5TSVRzalo1WjlHeQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Cinco Continentes - 203 millones de niños necesitan ayuda humanitaria para hacer frente a las guerras o el impacto del cambio climático, según Unicef - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNX2FEajZxMWRya0lwTUlCNEZzWlFvc2huMTkyYVo0aVFiV0hGc3poMndaQ3RoUFFqVW0zSEZKR0lsVjVTcGxQSXZ4TkJDMlFnVnNJNmpCdXBlWDE3dEVQeWZBbmszUkptMEE1a2JUV19YSzQ4YmRtYm9DeXVVNXlzLVlYLXp6UnN6Ul9tZndoTFlYMms3c0dlRWROcUMxYU1ETWdESHBueGpZMi1wNlA0dGR0UHBxLVlNYU5oQ0FUOXlvOFpBU3dZNVJKUGgxUE4yemRXRWdSWTg4Qkp3RGt5emxBbEFQWTJOWUtNd2tCZ0VMczRzenVCVjhfM0dBekV4M3hLRDJib3BiUDhjbzRZVm5TSVRzalo1WjlHeQ?oc=5",
-     "vremya": "2026-12-17T18:41Z"
-    }
-   ]
-  },
-  {
-   "tema": "Aena, SEUR, Milanuncios, Redsys, LaLiga, Booking y ahora Hacienda: qué datos han podido robarte tras los hackeos",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-17T18:37Z",
-   "poslednee": "2026-12-17T18:37Z",
-   "ssylki": [
-    "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-espana-hacienda-aena-seur-milanuncios-redsys-laliga-datos-expuestos_7075009_0.html",
-    "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-espana-hacienda-aena-seur-milanuncios-redsys-laliga-datos-expuestos_7075009_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Aena, SEUR, Milanuncios, Redsys, LaLiga y ahora Hacienda: qué datos han podido robarte tras los hackeos",
-     "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-espana-hacienda-aena-seur-milanuncios-redsys-laliga-datos-expuestos_7075009_0.html",
-     "vremya": "2026-12-17T18:37Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Aena, SEUR, Milanuncios, Redsys, LaLiga, Booking y ahora Hacienda: qué datos han podido robarte tras los hackeos",
-     "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-espana-hacienda-aena-seur-milanuncios-redsys-laliga-datos-expuestos_7075009_0.html",
-     "vremya": "2026-12-17T18:37Z"
-    }
-   ]
-  },
-  {
-   "tema": "Distrito Los Remedios en Casco Antiguo: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T18:06Z",
-   "poslednee": "2026-12-17T18:06Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM0s1MHBSM3VlWjRzQ3hSMWVaNXhWN21iZEVBSkp2VmRoZGhycjdjbzY3QUhfSEh2amxJdFlEVnJtUndBVDBzQUFNdW1Vc2lxM2RxTkVDQUZ4cE1rWEZiT2szc3hmV0dIZ0dFbXBlWFNldERPZW5aT0JvaGlXeGFaemRQWGxtdlNJMWE4N1JFd0ZzeHpGRmdvS1VlOA?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Los Remedios en Casco Antiguo: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM0s1MHBSM3VlWjRzQ3hSMWVaNXhWN21iZEVBSkp2VmRoZGhycjdjbzY3QUhfSEh2amxJdFlEVnJtUndBVDBzQUFNdW1Vc2lxM2RxTkVDQUZ4cE1rWEZiT2szc3hmV0dIZ0dFbXBlWFNldERPZW5aT0JvaGlXeGFaemRQWGxtdlNJMWE4N1JFd0ZzeHpGRmdvS1VlOA?oc=5",
-     "vremya": "2026-12-17T18:06Z"
-    }
-   ]
-  },
-  {
-   "tema": "⚖️ Óscar López valora el registro de la UDEF en Vox en plena negociación para formar Gobierno - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T17:19Z",
-   "poslednee": "2026-12-17T18:05Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZEwtNzVQOC15cWJsdkVlNGhtMDZmWmZZRGlHcXNuUG5iT3k5SWJkRVNRUWhiMkM4dGxzVnp0VGRBSE1GdkozaVgyZ01jYmcxMXBzOXB2VmlvQjctc2JWMEdoX2lKYWxLOUtYdHdNZlE0dEFhSnU2Q3lySXR6eTFrcE9WbDA?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLVMwaGRVUVhKSjlNVUV1d0xFaXd3VXBUVHl2LWdVS25NaU1JNHJuTDBzbXdsdEh3azdLNnQxYVBLbU9CMld6blNrYmw5QTdvTEJHLTZVaklJYnFucE53Y2Q5QTZSZk1mRDRkUnlNQVlIWExjWkYxcEhDQk1zbk5NQ2tDQzg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🚔 Vox presume de «corrupción cero» y acusa al Gobierno de Sánchez de ser un «Gobierno ladrón», pero ahora la investigación de la Fiscalía Europea apunta a sus propias filas. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZEwtNzVQOC15cWJsdkVlNGhtMDZmWmZZRGlHcXNuUG5iT3k5SWJkRVNRUWhiMkM4dGxzVnp0VGRBSE1GdkozaVgyZ01jYmcxMXBzOXB2VmlvQjctc2JWMEdoX2lKYWxLOUtYdHdNZlE0dEFhSnU2Q3lySXR6eTFrcE9WbDA?oc=5",
-     "vremya": "2026-12-17T17:19Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "⚖️ Óscar López valora el registro de la UDEF en Vox en plena negociación para formar Gobierno - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLVMwaGRVUVhKSjlNVUV1d0xFaXd3VXBUVHl2LWdVS25NaU1JNHJuTDBzbXdsdEh3azdLNnQxYVBLbU9CMld6blNrYmw5QTdvTEJHLTZVaklJYnFucE53Y2Q5QTZSZk1mRDRkUnlNQVlIWExjWkYxcEhDQk1zbk5NQ2tDQzg?oc=5",
-     "vremya": "2026-12-17T18:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "No es Netanyahu en un centro comercial \"desesperado\" tras perder el Gobierno de Israel, es un vídeo antiguo - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T17:58Z",
-   "poslednee": "2026-12-17T17:58Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxONVVNdHVQODJSMmkyNGZBUkxoV2tFQlRRNUh4SU1QZXUwOFFqblNzQ3RTb0Q3VVNSb0hCYzVZQkh2WVBjeXFTOFJ5dGhGMmJZS2txa1RMRHpRM2tqLTBXc2k3WkdsclNJbFFrZmVqTFNjc1l3UHJVNFd6czg3SGVFNEFhY3NuWUlkWmh5cEpMZGZCQlpvTU5FbGRCUm95N1NDNnpCcjJBMlpsUHZxQThfU203Y1RETXJRU0NFQV9B?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "No es Netanyahu en un centro comercial \"desesperado\" tras perder el Gobierno de Israel, es un vídeo antiguo - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONVVNdHVQODJSMmkyNGZBUkxoV2tFQlRRNUh4SU1QZXUwOFFqblNzQ3RTb0Q3VVNSb0hCYzVZQkh2WVBjeXFTOFJ5dGhGMmJZS2txa1RMRHpRM2tqLTBXc2k3WkdsclNJbFFrZmVqTFNjc1l3UHJVNFd6czg3SGVFNEFhY3NuWUlkWmh5cEpMZGZCQlpvTU5FbGRCUm95N1NDNnpCcjJBMlpsUHZxQThfU203Y1RETXJRU0NFQV9B?oc=5",
-     "vremya": "2026-12-17T17:58Z"
-    }
-   ]
-  },
-  {
-   "tema": "Reental lanza la campaña «Invierte en tu futuro sin hipotecar tu presente» - EFE Comunica",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-17T17:25Z",
-   "poslednee": "2026-12-17T17:25Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYnNieVNQd3h6NXg4VHV0MElKaHJmYWttZG9QUFVCcVVpOG1ybEZ0YmFsdTVHbXNweDBDa1V5WWhSTGQ4Sk5MNWFpWUtHUE53SmR2QnJRZ2gzTS1MQzJ4U0ZVWmx6SWE3ODFxTnZwT1BMLUNhRnpqZ296OHJwR0hJcHBMZkpVQmRRbTZBY0U2azRoeFpmU3hiLVBLVHpmdGxpUXdR?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Reental lanza la campaña «Invierte en tu futuro sin hipotecar tu presente» - EFE Comunica",
-     "ssylka": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYnNieVNQd3h6NXg4VHV0MElKaHJmYWttZG9QUFVCcVVpOG1ybEZ0YmFsdTVHbXNweDBDa1V5WWhSTGQ4Sk5MNWFpWUtHUE53SmR2QnJRZ2gzTS1MQzJ4U0ZVWmx6SWE3ODFxTnZwT1BMLUNhRnpqZ296OHJwR0hJcHBMZkpVQmRRbTZBY0U2azRoeFpmU3hiLVBLVHpmdGxpUXdR?oc=5",
-     "vremya": "2026-12-17T17:25Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Agencia Tributaria alerta de consultas masivas no autorizadas de datos de contribuyentes en su web",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-17T17:19Z",
-   "poslednee": "2026-12-17T17:19Z",
-   "ssylki": [
-    "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "La Agencia Tributaria alerta de consultas masivas no autorizadas de datos de contribuyentes en su web",
-     "ssylka": "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html",
-     "vremya": "2026-12-17T17:19Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno británico defiende la abolición de la Cámara de los Lores para crear otra elegida por sufragio",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-17T17:08Z",
-   "poslednee": "2026-12-17T17:08Z",
-   "ssylki": [
-    "https://elpais.com/internacional/2026-12-17/burnham-defiende-la-abolicion-de-la-camara-de-los-lores-para-crear-otra-elegida-por-sufragio.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Gobierno británico defiende la abolición de la Cámara de los Lores para crear otra elegida por sufragio",
-     "ssylka": "https://elpais.com/internacional/2026-12-17/burnham-defiende-la-abolicion-de-la-camara-de-los-lores-para-crear-otra-elegida-por-sufragio.html",
-     "vremya": "2026-12-17T17:08Z"
-    }
-   ]
-  },
-  {
-   "tema": "Nieva en todas las cotas de la estación de Sierra Nevada, con espesores de hasta 40 cm - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-17T16:30Z",
-   "poslednee": "2026-12-17T16:30Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdHlUX0V2UlRLVjlBRzh5MjltZnRPd2lWdWVpRjZIQ2JpaUFTMGlPMXJmUm1SRFUxZGY0Sk9lQUZfX05WWGdnU3FvaHBRUk9TMHVObE04V1RMUTB4SFZpcUYxUXZ5ZUVrTm5Mc2c4TDc1WUh1SDFEV0dKMVZ4X1Z0c3lOMldsS1FROVAweS1sNnJqNmp1VkM1Z1J4RV9zTG9TdGdxQnc3VE1tTzNYNzJTZ2kzNjBOZGk5NVhSaVd0NGU?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Nieva en todas las cotas de la estación de Sierra Nevada, con espesores de hasta 40 cm - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdHlUX0V2UlRLVjlBRzh5MjltZnRPd2lWdWVpRjZIQ2JpaUFTMGlPMXJmUm1SRFUxZGY0Sk9lQUZfX05WWGdnU3FvaHBRUk9TMHVObE04V1RMUTB4SFZpcUYxUXZ5ZUVrTm5Mc2c4TDc1WUh1SDFEV0dKMVZ4X1Z0c3lOMldsS1FROVAweS1sNnJqNmp1VkM1Z1J4RV9zTG9TdGdxQnc3VE1tTzNYNzJTZ2kzNjBOZGk5NVhSaVd0NGU?oc=5",
-     "vremya": "2026-12-17T16:30Z"
-    }
-   ]
-  },
-  {
-   "tema": "💸Paqui denuncia que el constructor que contrató para reformar una vivienda le ha estafado 21.000€, afirma que le ha arruinado su jubilación. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T16:21Z",
-   "poslednee": "2026-12-17T16:21Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMnZwbHI0WEdZSDEzd2dabVhJbVNuY1NtUm1sM3M5RGRhMlhFNGVuY0l3bFMwdVFNQnJ0Z3RCeTFlMWFOZmlXU05FdHRmQUN6N3dULVlXRnlGREs3TFJYZFQ1OV9KZms4VXk4ZDJEZFVxejN0Wm9BeFJFR1FBc3hQcXZTX2I0NW5W?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "💸Paqui denuncia que el constructor que contrató para reformar una vivienda le ha estafado 21.000€, afirma que le ha arruinado su jubilación. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMnZwbHI0WEdZSDEzd2dabVhJbVNuY1NtUm1sM3M5RGRhMlhFNGVuY0l3bFMwdVFNQnJ0Z3RCeTFlMWFOZmlXU05FdHRmQUN6N3dULVlXRnlGREs3TFJYZFQ1OV9KZms4VXk4ZDJEZFVxejN0Wm9BeFJFR1FBc3hQcXZTX2I0NW5W?oc=5",
-     "vremya": "2026-12-17T16:21Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los representantes del PSOE en Melilla recogen sus credenciales tras el rechazo a repetir las elecciones - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-17T16:12Z",
-   "poslednee": "2026-12-17T16:12Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcFRma0V6by1hanBFWHI3NUc5Y2thNUMxc2MzT3pndzhDRmtEalFHNWtrbTZFT1VsR3NZYzlQbjJMT29GR2VZdVlJcTFGRC1yOG9hQ3oxZGEtWnBQYnBESnBSVWxBVThsT0FLSEZFWml0QktFY2lfMldKQWt1MVI0OVc3RUxxMzZ0cGxiWHVMNTlHR0x6b2hBN3BUdEtPZ2czWDNncEt4OEQtN1RUcTY5dzdTMWxiRFUyWnkydWkyamRCekFPWXBYU2ltaVRCQQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Los representantes del PSOE en Melilla recogen sus credenciales tras el rechazo a repetir las elecciones - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcFRma0V6by1hanBFWHI3NUc5Y2thNUMxc2MzT3pndzhDRmtEalFHNWtrbTZFT1VsR3NZYzlQbjJMT29GR2VZdVlJcTFGRC1yOG9hQ3oxZGEtWnBQYnBESnBSVWxBVThsT0FLSEZFWml0QktFY2lfMldKQWt1MVI0OVc3RUxxMzZ0cGxiWHVMNTlHR0x6b2hBN3BUdEtPZ2czWDNncEt4OEQtN1RUcTY5dzdTMWxiRFUyWnkydWkyamRCekFPWXBYU2ltaVRCQQ?oc=5",
-     "vremya": "2026-12-17T16:12Z"
+     "zagolovok": "La DGT activa la operacion salida de Navidad con una previsión de casi 24 millones de desplazamientos - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWnRyc1YtUGtaXzV5UmdJS2owcVVnLVNWWkNKQzNLbE5wU2FFQ0pCbGotem1MRFdSU3dWb3lQdGZvRkI0LUNyNHhobzdsdVRFTmhibzl3QTFpVmZvS0Rua0VzSTN1NHdyaUlCRENtQ1Y3cUxXb2J5Q3RTQ0RGOW9kb0doR1NkUGtnRzEwa3lpcG5QSUs1YUI1bGNGcE9faVJuZnhJWVI3Q1plRW5aS1BRV0R4NEIwVkk?oc=5",
+     "vremya": "2026-12-18T05:52Z"
     }
    ]
   }
