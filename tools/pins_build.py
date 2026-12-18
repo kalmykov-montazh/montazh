@@ -11,6 +11,7 @@
 import html, json, re, hashlib, datetime
 from pathlib import Path
 from email.utils import format_datetime
+from zoneinfo import ZoneInfo
 from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageFilter
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -20,6 +21,7 @@ IMG = OUT / 'img'
 BASE = 'https://kalmykovgroup.com'
 FONT = str(ROOT / 'fonts' / 'montserrat-800.ttf')
 W, H = 1000, 1500
+MADRID = ZoneInfo('Europe/Madrid')
 LIMIT = 60
 # 06.12.2026: 3–5 картинок на статью (разные фото) — Pinterest любит свежие пины на ту же ссылку.
 # Вариант N появляется в ленте через STEP*N дней после статьи, чтобы пины шли постепенно, а не пачкой
@@ -188,31 +190,42 @@ FALLAS_EXTRA = [
 ]
 FALLAS_START = datetime.datetime(2026, 12, 10, 5, 0, tzinfo=datetime.timezone.utc)
 
-def fallas_extra_rows(now):
-    rows = []
-    for i, (path, src, title, desc) in enumerate(FALLAS_EXTRA):
-        when = FALLAS_START + datetime.timedelta(hours=12 * i)   # по 2 пина в день
-        if now < when: continue
-        out = IMG / 'fallas' / f'extra-{i + 1}.jpg'
-        if not out.exists():
-            try:
-                make_pin(title, ROOT / 'tools' / 'pin_src' / src, out)
-            except Exception as e:
-                print('картинка не вышла', out.name, str(e)[:80]); continue
-        img = f"{BASE}/pins/img/fallas/{out.name}"
-        link = f"{BASE}/{path}?src=pin&v=f{i + 1}"
-        rows.append(f"<item><title>{html.escape(title)}</title><link>{html.escape(link)}</link>"
-                    f"<guid isPermaLink=\"false\">fallas-extra-{i + 1}</guid><pubDate>{format_datetime(when)}</pubDate>"
-                    f"<description>{html.escape(desc)}</description>"
-                    f"<enclosure url=\"{img}\" type=\"image/jpeg\" length=\"{out.stat().st_size}\"/>"
-                    f"<media:content url=\"{img}\" medium=\"image\" type=\"image/jpeg\" width=\"{W}\" height=\"{H}\"/></item>")
-    return rows
+def fallas_extra_row(i):
+    path, src, title, desc = FALLAS_EXTRA[i]
+    when = FALLAS_START + datetime.timedelta(hours=12 * i)
+    out = IMG / 'fallas' / f'extra-{i + 1}.jpg'
+    if not out.exists():
+        try:
+            make_pin(title, ROOT / 'tools' / 'pin_src' / src, out)
+        except Exception as e:
+            print('картинка не вышла', out.name, str(e)[:80]); return None
+    img = f"{BASE}/pins/img/fallas/{out.name}"
+    link = f"{BASE}/{path}?src=pin&v=f{i + 1}"
+    return (f"<item><title>{html.escape(title)}</title><link>{html.escape(link)}</link>"
+            f"<guid isPermaLink=\"false\">fallas-extra-{i + 1}</guid><pubDate>{format_datetime(when)}</pubDate>"
+            f"<description>{html.escape(desc)}</description>"
+            f"<enclosure url=\"{img}\" type=\"image/jpeg\" length=\"{out.stat().st_size}\"/>"
+            f"<media:content url=\"{img}\" medium=\"image\" type=\"image/jpeg\" width=\"{W}\" height=\"{H}\"/></item>")
 
-def build():
-    OUT.mkdir(exist_ok=True)
+# 18.12.2026 (Евгений «да», срочно): потолок — не больше DAY_MAX новых пинов в день на ВЕСЬ аккаунт.
+# Раньше выходило около 75 в день, новому аккаунту это грозит блокировкой домена за спам.
+#   — что и когда вышло, хранит sait/pins/queue.json (ключ «лента/имя картинки»)
+#   — на одну и ту же страницу не чаще раза в URL_GAP дней
+#   — в ленте лежит только вышедшее за KEEP дней, чтобы Pinterest не делал старое повторно
+# Поменять темп — DAY_MAX и SLOTS.
+DAY_MAX = 5
+SLOTS = ['en', 'es', 'fallas', 'en', 'ru']           # кому достаются места дня
+SPARE = ['es', 'en', 'ru', 'news', 'fallas']         # кто берёт место, если своей ленте нечего дать
+URL_GAP = 7
+KEEP = 3
+NEWS_FRESH = 3                                       # новость старше 3 дней в очередь не идёт
+QUEUE = OUT / 'queue.json'
+
+def candidates(now):
+    """Всё, что уже могло бы выйти: {лента: [dict(id, url, when, v, row)]}; картинка рисуется только при вызове row()."""
     pool = photo_pool()
-    fallas = []
-    for key, (path, ftitle, lang) in FEEDS.items():
+    cand = {k: [] for k in [*FEEDS, 'fallas']}
+    for key, (path, _, _) in FEEDS.items():
         items = []
         for p in (SITE / path).glob('*.html'):
             if p.stem in SKIP: continue
@@ -222,31 +235,85 @@ def build():
             it['slug'] = p.stem
             items.append(it)
         items.sort(key=lambda x: x['date'], reverse=True)
-        items = PRODUCTS.get(key, []) + items[:LIMIT]
-        rows = []
-        now = datetime.datetime.now(datetime.timezone.utc)
-        for it in items:
+        for it in PRODUCTS.get(key, []) + items[:LIMIT]:
             dt = to_dt(it['date'])
-            nv = VARIANTS if key != 'news' else 1
-            for v in range(nv):
-                if v and now < dt + datetime.timedelta(days=STEP * v):
-                    continue
-                r = pin_row(key, it, v, pool, dt + datetime.timedelta(days=STEP * v))
-                if r: rows.append(r)
+            for v in range(VARIANTS if key != 'news' else 1):
+                when = dt + datetime.timedelta(days=STEP * v)
+                if v and now < when: continue
+                cand[key].append(dict(id=f"{key}/{it['slug']}#{v + 1}", url=it['url'], when=when, v=v,
+                                      row=lambda key=key, it=it, v=v, when=when: pin_row(key, it, v, pool, when)))
+            if key != 'news' and FALLAS.search(it['slug'] + ' ' + it['title']):
+                def frow(key=key, it=it, dt=dt):
+                    r = pin_row(key, it, 0, pool, dt)
+                    return r and r.replace('</guid>', '-fallas</guid>')
+                cand['fallas'].append(dict(id=f"fallas/{key}-{it['slug']}", url=it['url'], when=dt, v=0, row=frow))
+    for i, (path, *_) in enumerate(FALLAS_EXTRA):
+        when = FALLAS_START + datetime.timedelta(hours=12 * i)
+        if now < when: continue
+        cand['fallas'].append(dict(id=f'fallas/extra-{i + 1}', url=f'{BASE}/{path}', when=when, v=0,
+                                   row=lambda i=i: fallas_extra_row(i)))
+    return cand
+
+def release(cand, q, now):
+    """Выпускает сегодняшние места. q['out'] = {id: {'t': время, 'url': страница}}."""
+    out = q['out']
+    today = now.astimezone(MADRID).date()
+    day = lambda t: datetime.datetime.fromisoformat(t).astimezone(MADRID).date()
+    left = DAY_MAX - sum(1 for x in out.values() if day(x['t']) == today)
+    if q.get('full_day') == today.isoformat(): left = 0
+    last = {}
+    for x in out.values():
+        last[x['url']] = max(last.get(x['url'], ''), x['t'])
+
+    def pick(key):
+        best = None
+        for c in cand[key]:
+            if c['id'] in out: continue
+            if key == 'news' and now - c['when'] > datetime.timedelta(days=NEWS_FRESH): continue
+            t = last.get(c['url'])
+            if t and now - datetime.datetime.fromisoformat(t) < datetime.timedelta(days=URL_GAP): continue
+            rank = (c['v'] == 0, c['when'])          # сначала новые статьи, потом новые картинки старых
+            if best is None or rank > best[0]: best = (rank, c)
+        return best and best[1]
+
+    n = 0
+    for slot in SLOTS[DAY_MAX - left:] if left > 0 else []:
+        for key in [slot] + [k for k in SPARE if k != slot]:
+            c = pick(key)
+            if not c: continue
+            t = now.isoformat(timespec='seconds')
+            out[c['id']] = {'t': t, 'url': c['url']}
+            last[c['url']] = t
+            n += 1
+            print('вышел', c['id'])
+            break
+    return n
+
+def build(now=None):
+    OUT.mkdir(exist_ok=True)
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    cand = candidates(now)
+    if QUEUE.exists():
+        q = json.loads(QUEUE.read_text(encoding='utf-8'))
+    else:   # первый запуск: всё, что уже было в лентах, считаем вышедшим раньше; сегодняшний день полон
+        q = {'full_day': now.astimezone(MADRID).date().isoformat(), 'out': {}}
+        for lst in cand.values():
+            for c in lst:
+                t = min(c['when'], now).isoformat(timespec='seconds')
+                q['out'][c['id']] = {'t': t, 'url': c['url'], 'old': 1}
+    release(cand, q, now)
+    QUEUE.write_text(json.dumps(q, ensure_ascii=False, indent=0), encoding='utf-8')
+    heads = {**{k: (t, l) for k, (_, t, l) in FEEDS.items()}, 'fallas': ('Fallas 2027 Valencia — Kalmykov Group', 'en')}
+    for key, (ftitle, lang) in heads.items():
+        done = sorted((c for c in cand[key] if c['id'] in q['out']), key=lambda c: q['out'][c['id']]['t'], reverse=True)
+        fresh = [c for c in done if now - datetime.datetime.fromisoformat(q['out'][c['id']]['t']) < datetime.timedelta(days=KEEP)
+                 and not q['out'][c['id']].get('old')]
+        rows = [r for c in (fresh or done[:1]) for r in [c['row']()] if r]   # совсем пустую ленту Pinterest может отключить
         xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">'
                f'<channel><title>{html.escape(ftitle)}</title><link>{BASE}/</link><description>{html.escape(ftitle)}</description>'
                f'<language>{lang}</language>' + ''.join(rows) + '</channel></rss>\n')
         (OUT / f'rss-{key}.xml').write_text(xml, encoding='utf-8')
         print(key, len(rows))
-        if key != 'news':
-            fallas.extend((key, it) for it in items if FALLAS.search(it['slug'] + ' ' + it['title']))
-    rows = [r for key, it in fallas for r in [pin_row(key, it, 0, pool, to_dt(it['date']))] if r]
-    rows = [r.replace('</guid>', '-fallas</guid>') for r in rows] + fallas_extra_rows(datetime.datetime.now(datetime.timezone.utc))
-    xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">'
-           f'<channel><title>Fallas 2027 Valencia — Kalmykov Group</title><link>{BASE}/</link><description>Fallas 2027 Valencia</description>'
-           '<language>en</language>' + ''.join(rows) + '</channel></rss>\n')
-    (OUT / 'rss-fallas.xml').write_text(xml, encoding='utf-8')
-    print('fallas', len(rows))
 
 if __name__ == '__main__':
     build()
