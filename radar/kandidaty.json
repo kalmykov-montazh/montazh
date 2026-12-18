@@ -1,16 +1,76 @@
 {
- "obnovleno": "2026-12-18T11:33Z",
+ "obnovleno": "2026-12-18T11:53Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 23 свежих",
-  "RTVE: 7 подходящих из 100 свежих",
-  "El País: 5 подходящих из 13 свежих",
-  "El Mundo: 1 подходящих из 11 свежих",
-  "20minutos: 3 подходящих из 29 свежих",
+  "EFE: 3 подходящих из 21 свежих",
+  "RTVE: 4 подходящих из 100 свежих",
+  "El País: 5 подходящих из 14 свежих",
+  "El Mundo: 2 подходящих из 11 свежих",
+  "20minutos: 2 подходящих из 34 свежих",
   "Europa Press: 2 подходящих из 3 свежих",
-  "Expansión: 2 подходящих из 5 свежих"
+  "Expansión: 1 подходящих из 3 свежих"
  ],
  "temy": [
+  {
+   "tema": "El Banco de España mantiene el crecimiento para 2026 en el 2,6 % y baja la inflación hasta el 3,6 - EFE - Agencia de noticias",
+   "izdaniy": 6,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El País",
+    "Europa Press",
+    "Expansión",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-18T11:00Z",
+   "poslednee": "2026-12-18T11:40Z",
+   "ssylki": [
+    "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
+    "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion-20261218120052.html",
+    "https://www.expansion.com/economia/2026/12/18/banco-espana-preve-freno-suave-pib-2027-inflacion-moderada.html",
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-rebaja-sus-previsiones-inflacion-3-2-ano-que-viene-mantiene-crecimiento-2-2_7075022_0.html",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUnhab0ZPOVZwUmRqaUpxTy1Cal9Ea3BoX3gwUGFxNzkyc1ByaDVtRDRqNlo4OV9vcmxrOHVnVjg1ZEFrd0hTdmdQcV9lR3YzRzZ5d09Kd3hPNG5LUllmLXY0SnJaTkFCSUxtNk13MVRxejE3UFc1WFBCVGo1ZzZaT3hSOU1ydERuSnc5RERQRXlfTFlXeXI5WlVyLTlsSWN4?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVFpHQ2hZS19ET3dMTnJTN3lYQWtNYnFPaUw2ODlNN2RpMkNKdG5jV0dXUWd0NmpOSzR0UmhjMXRjNWgyUFJVdGdORzQzVS1leWxyX05BMWhxOGdoOE82WExEajZVVmNBbGd1cWl6VkNaVklrMVFSak9GU19fYmxHbHNtcTVFUHAtdmZvbzgyUlNkRnMxYWROa0FOV1ZSNDRnU2JDXw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
+     "ssylka": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
+     "vremya": "2026-12-18T11:00Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Banco de España mantiene en el 2,6% y el 2,2% el PIB para 2026 y 2027 y mejora su estimación de inflación",
+     "ssylka": "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion-20261218120052.html",
+     "vremya": "2026-12-18T11:00Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "El Banco de España prevé un freno suave del PIB en 2027, con inflación más moderada",
+     "ssylka": "https://www.expansion.com/economia/2026/12/18/banco-espana-preve-freno-suave-pib-2027-inflacion-moderada.html",
+     "vremya": "2026-12-18T11:00Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Banco de España rebaja sus previsiones de inflación al 3,2% el año que viene y mantiene el crecimiento",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-rebaja-sus-previsiones-inflacion-3-2-ano-que-viene-mantiene-crecimiento-2-2_7075022_0.html",
+     "vremya": "2026-12-18T11:00Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Banco de España mantiene el crecimiento para este año y el que viene y prevé que la inflación se modere - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUnhab0ZPOVZwUmRqaUpxTy1Cal9Ea3BoX3gwUGFxNzkyc1ByaDVtRDRqNlo4OV9vcmxrOHVnVjg1ZEFrd0hTdmdQcV9lR3YzRzZ5d09Kd3hPNG5LUllmLXY0SnJaTkFCSUxtNk13MVRxejE3UFc1WFBCVGo1ZzZaT3hSOU1ydERuSnc5RERQRXlfTFlXeXI5WlVyLTlsSWN4?oc=5",
+     "vremya": "2026-12-18T11:10Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Banco de España mantiene el crecimiento para 2026 en el 2,6 % y baja la inflación hasta el 3,6 - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVFpHQ2hZS19ET3dMTnJTN3lYQWtNYnFPaUw2ODlNN2RpMkNKdG5jV0dXUWd0NmpOSzR0UmhjMXRjNWgyUFJVdGdORzQzVS1leWxyX05BMWhxOGdoOE82WExEajZVVmNBbGd1cWl6VkNaVklrMVFSak9GU19fYmxHbHNtcTVFUHAtdmZvbzgyUlNkRnMxYWROa0FOV1ZSNDRnU2JDXw?oc=5",
+     "vremya": "2026-12-18T11:40Z"
+    }
+   ]
+  },
   {
    "tema": "El juez Pedraz investiga presuntas irregularidades por la Ley de Nietos en el consulado de México - EFE - Agencia de noticias",
    "izdaniy": 5,
@@ -71,51 +131,7 @@
    ]
   },
   {
-   "tema": "El Banco de España rebaja sus previsiones de inflación al 3,2% el año que viene y mantiene el crecimiento",
-   "izdaniy": 4,
-   "izdaniya": [
-    "20minutos",
-    "El País",
-    "Europa Press",
-    "Expansión"
-   ],
-   "pervoe": "2026-12-18T11:00Z",
-   "poslednee": "2026-12-18T11:00Z",
-   "ssylki": [
-    "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
-    "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion-20261218120052.html",
-    "https://www.expansion.com/economia/2026/12/18/banco-espana-preve-freno-suave-pib-2027-inflacion-moderada.html",
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-rebaja-sus-previsiones-inflacion-3-2-ano-que-viene-mantiene-crecimiento-2-2_7075022_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
-     "ssylka": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
-     "vremya": "2026-12-18T11:00Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Banco de España mantiene en el 2,6% y el 2,2% el PIB para 2026 y 2027 y mejora su estimación de inflación",
-     "ssylka": "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion-20261218120052.html",
-     "vremya": "2026-12-18T11:00Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "El Banco de España prevé un freno suave del PIB en 2027, con inflación más moderada",
-     "ssylka": "https://www.expansion.com/economia/2026/12/18/banco-espana-preve-freno-suave-pib-2027-inflacion-moderada.html",
-     "vremya": "2026-12-18T11:00Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Banco de España rebaja sus previsiones de inflación al 3,2% el año que viene y mantiene el crecimiento",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-rebaja-sus-previsiones-inflacion-3-2-ano-que-viene-mantiene-crecimiento-2-2_7075022_0.html",
-     "vremya": "2026-12-18T11:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "🔺 Vox pagaría con dinero europeo a un diputado del Congreso, según 'Cadena Ser'. - RTVE Stories",
+   "tema": "La Fiscalía Europea pedirá al Congreso autorización para investigar también a un diputado nacional de Vox por su contratación con fondos de la UE",
    "izdaniy": 3,
    "izdaniya": [
     "El Mundo",
@@ -123,11 +139,12 @@
     "RTVE"
    ],
    "pervoe": "2026-12-18T09:27Z",
-   "poslednee": "2026-12-18T11:05Z",
+   "poslednee": "2026-12-18T11:51Z",
    "ssylki": [
     "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
     "https://elpais.com/espana/2026-12-18/el-diputado-de-vox-jose-maria-sanchez-oculta-al-congreso-que-cobra-del-parlamento-europeo.html",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBZWdET1M1bVpwOS04SWFhZzhIWlREOWIzajVEQlFlOWNCbjZIaHQ2enBEZVVjSkJkeGNvcUdULXJxS3RHajlURHdwTFhYM25nVWwxQlZ5eklHdno5M0JZRnNnU2txZ2k0SGx4Q1pIZzhPOXdGQkZUZmttLWtROVU?oc=5"
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBZWdET1M1bVpwOS04SWFhZzhIWlREOWIzajVEQlFlOWNCbjZIaHQ2enBEZVVjSkJkeGNvcUdULXJxS3RHajlURHdwTFhYM25nVWwxQlZ5eklHdno5M0JZRnNnU2txZ2k0SGx4Q1pIZzhPOXdGQkZUZmttLWtROVU?oc=5",
+    "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html"
    ],
    "zametki": [
     {
@@ -147,6 +164,12 @@
      "zagolovok": "🔺 Vox pagaría con dinero europeo a un diputado del Congreso, según 'Cadena Ser'. - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBZWdET1M1bVpwOS04SWFhZzhIWlREOWIzajVEQlFlOWNCbjZIaHQ2enBEZVVjSkJkeGNvcUdULXJxS3RHajlURHdwTFhYM25nVWwxQlZ5eklHdno5M0JZRnNnU2txZ2k0SGx4Q1pIZzhPOXdGQkZUZmttLWtROVU?oc=5",
      "vremya": "2026-12-18T11:05Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La Fiscalía Europea pedirá al Congreso autorización para investigar también a un diputado nacional de Vox por su contratación con fondos de la UE",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
+     "vremya": "2026-12-18T11:51Z"
     }
    ]
   },
@@ -799,26 +822,6 @@
      "zagolovok": "Pablo Alborán: «Debería haber un plan (sobre la IA) y no veo preocupados a los gobiernos» - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeEw0NzhtMXpxMHBUTHpBY25qTFI3cVVaQVo1eDE4LWd1TWdqRm4yY3h4Zldjc0JFWGVFOW9wclNZZ0otaWVQSlQ1aElSLVZnUWdGNGp5TjdsMHR4RnJhaGRuOVVlSGs4ZkdQWkhNcWV0eW5NR3JULU00MjkxeEVIenVCTS1TX2hLOFFEWUFyQnRvLWhYMDFVZm5nVmU5ZHJQNUp3ZmlPbWgwdw?oc=5",
      "vremya": "2026-12-18T06:04Z"
-    }
-   ]
-  },
-  {
-   "tema": "La DGT activa la operacion salida de Navidad con una previsión de casi 24 millones de desplazamientos - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T05:52Z",
-   "poslednee": "2026-12-18T05:52Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWnRyc1YtUGtaXzV5UmdJS2owcVVnLVNWWkNKQzNLbE5wU2FFQ0pCbGotem1MRFdSU3dWb3lQdGZvRkI0LUNyNHhobzdsdVRFTmhibzl3QTFpVmZvS0Rua0VzSTN1NHdyaUlCRENtQ1Y3cUxXb2J5Q3RTQ0RGOW9kb0doR1NkUGtnRzEwa3lpcG5QSUs1YUI1bGNGcE9faVJuZnhJWVI3Q1plRW5aS1BRV0R4NEIwVkk?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "La DGT activa la operacion salida de Navidad con una previsión de casi 24 millones de desplazamientos - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWnRyc1YtUGtaXzV5UmdJS2owcVVnLVNWWkNKQzNLbE5wU2FFQ0pCbGotem1MRFdSU3dWb3lQdGZvRkI0LUNyNHhobzdsdVRFTmhibzl3QTFpVmZvS0Rua0VzSTN1NHdyaUlCRENtQ1Y3cUxXb2J5Q3RTQ0RGOW9kb0doR1NkUGtnRzEwa3lpcG5QSUs1YUI1bGNGcE9faVJuZnhJWVI3Q1plRW5aS1BRV0R4NEIwVkk?oc=5",
-     "vremya": "2026-12-18T05:52Z"
     }
    ]
   }
