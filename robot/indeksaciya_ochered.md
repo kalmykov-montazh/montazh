@@ -67,3 +67,7 @@
 2026-12-18 | https://kalmykovgroup.com/es/guias/cuanto-cuesta-viaje-fallas-2027 | 
 2026-12-18 | https://kalmykovgroup.com/en/guides/how-to-check-landlord-spain-before-paying-deposit | 
 2026-12-18 | https://kalmykovgroup.com/es/guias/como-comprobar-propietario-piso-alquiler-espana | 
+2026-12-18 | https://kalmykovgroup.com/polezno/chek-list-pereezda-v-ispaniyu-2027 | 
+2026-12-18 | https://kalmykovgroup.com/polezno/ua/chek-list-pereezda-v-ispaniyu-2027 | 
+2026-12-18 | https://kalmykovgroup.com/en/guides/moving-to-spain-checklist | 
+2026-12-18 | https://kalmykovgroup.com/es/guias/mudarse-a-espana-2027-lista-paso-a-paso | 
