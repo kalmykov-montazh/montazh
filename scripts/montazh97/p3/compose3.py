@@ -345,7 +345,7 @@ def main():
                     k2 = (id(ph[0]), cur)
                     if k2 not in lay_cache: lay_cache[k2] = rgba_from_pil(subs_mix.sub_mix(ph, i, cur, KEY))
                     L = lay_cache[k2]
-                    blit(fr, L, (W - L[1].shape[1]) // 2, (1640 if t < T_BODY0 else 1770 if SPLIT else (min(1700, max(MIXY[i % 4], FB[1] + FB[3] + 150)) if BIG else MIXY[i % 4])) if not (in_sait and SAIT_Y > 1200) else SAIT_Y - 110 - L[1].shape[0] // 2)
+                    blit(fr, L, (W - L[1].shape[1]) // 2, (min(1640, 1850 - L[1].shape[0]) if t < T_BODY0 else 1770 if SPLIT else min(1850 - L[1].shape[0], (min(1700, max(MIXY[i % 4], FB[1] + FB[3] + 150)) if BIG else MIXY[i % 4]))) if not (in_sait and SAIT_Y > 1200) else SAIT_Y - 110 - L[1].shape[0] // 2)
                     break
         # концовка
         if t >= T_END0:
