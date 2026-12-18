@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-18T19:19Z",
+ "obnovleno": "2026-12-18T19:39Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 14 свежих",
-  "RTVE: 3 подходящих из 88 свежих",
-  "El País: 1 подходящих из 10 свежих",
-  "El Mundo: 6 подходящих из 14 свежих",
-  "20minutos: 6 подходящих из 27 свежих",
+  "EFE: 4 подходящих из 14 свежих",
+  "RTVE: 3 подходящих из 74 свежих",
+  "El País: 2 подходящих из 11 свежих",
+  "El Mundo: 6 подходящих из 15 свежих",
+  "20minutos: 7 подходящих из 27 свежих",
   "Europa Press: 2 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -248,30 +248,22 @@
    ]
   },
   {
-   "tema": "El PSOE ultima un pacto a su izquierda para blindar cuatro asientos en la Mesa del Congreso",
-   "izdaniy": 2,
+   "tema": "El Gobierno mantiene la incertidumbre sobre la prórroga del 'escudo social' que vence a finales de año: \"Ya llegará el lunes\"",
+   "izdaniy": 1,
    "izdaniya": [
-    "El País",
-    "Europa Press"
+    "20minutos"
    ],
-   "pervoe": "2026-12-18T13:20Z",
-   "poslednee": "2026-12-18T15:40Z",
+   "pervoe": "2026-12-18T19:25Z",
+   "poslednee": "2026-12-18T19:25Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-psoe-busca-apoyos-izquierda-blindar-cuatro-plazas-mesa-congreso-no-descarta-ceder-asiento-20261218142029.html",
-    "https://elpais.com/espana/elecciones-generales/2026-12-18/el-psoe-ultima-un-pacto-a-su-izquierda-para-blindar-cuatro-asientos-en-la-mesa-del-congreso.html"
+    "https://www.20minutos.es/nacional/gobierno-mantiene-incertidumbre-sobre-prorroga-escudo-social-que-vence-finales-ano-ya-llegara-lunes_7075560_0.html"
    ],
    "zametki": [
     {
-     "izd": "Europa Press",
-     "zagolovok": "El PSOE busca apoyos a su izquierda para blindar cuatro plazas en la Mesa del Congreso y no descarta ceder un asiento",
-     "ssylka": "https://www.europapress.es/nacional/noticia-psoe-busca-apoyos-izquierda-blindar-cuatro-plazas-mesa-congreso-no-descarta-ceder-asiento-20261218142029.html",
-     "vremya": "2026-12-18T13:20Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El PSOE ultima un pacto a su izquierda para blindar cuatro asientos en la Mesa del Congreso",
-     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-18/el-psoe-ultima-un-pacto-a-su-izquierda-para-blindar-cuatro-asientos-en-la-mesa-del-congreso.html",
-     "vremya": "2026-12-18T15:40Z"
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno mantiene la incertidumbre sobre la prórroga del 'escudo social' que vence a finales de año: \"Ya llegará el lunes\"",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-mantiene-incertidumbre-sobre-prorroga-escudo-social-que-vence-finales-ano-ya-llegara-lunes_7075560_0.html",
+     "vremya": "2026-12-18T19:25Z"
     }
    ]
   },
@@ -488,19 +480,12 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-18T13:35Z",
+   "pervoe": "2026-12-18T16:33Z",
    "poslednee": "2026-12-18T16:33Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFVuYURFeDNOQzVvTE1XWkNNYUdHY0pPdlNVcmRpbjM5eG4yQnVfNk5McGtZVm5VUVBxS282S0VDbkZWT3Y4bmtlZEIxTzNENEM0cURlUm9IOXZja1gyRjF4Mm11S2JCZm9kVS05ZVRpTHlOSjhBd3dTMnRnWXhOdzdzdVlmT3BaZDN2RWNHd2loMkw3RC03cmstWnBIQQ?oc=5",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxeXdpMXdicVVJOEkyREg5SVl0Q2xnYlVmTkxDN3NTYjhVSGFpekswTHhjRzRjRENxUlhYSlR4eEtoS2xBT2VwbEFMNDRMWVI4aTVxcTJXczhGOUgyUWhldFBfdnVuRXVHLTcw?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La firma de hipotecas cae casi un 20 % en octubre, hasta las 41.626 operaciones - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFVuYURFeDNOQzVvTE1XWkNNYUdHY0pPdlNVcmRpbjM5eG4yQnVfNk5McGtZVm5VUVBxS282S0VDbkZWT3Y4bmtlZEIxTzNENEM0cURlUm9IOXZja1gyRjF4Mm11S2JCZm9kVS05ZVRpTHlOSjhBd3dTMnRnWXhOdzdzdVlmT3BaZDN2RWNHd2loMkw3RC03cmstWnBIQQ?oc=5",
-     "vremya": "2026-12-18T13:35Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "15.000 operaciones menos en Euskadi por las huelgas en Osakidetza - EFE - Agencia de noticias",
@@ -606,6 +591,26 @@
      "zagolovok": "Niño Becerra, economista, alerta sobre el futuro de las empresas que desarrollan la IA: \"El ganador se lo lleva\"",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/santiago-nino-becerra-economista-alerta-sobre-futuro-las-empresas-que-desarrollan-ia-ganador-se-lleva-todo_7074675_0.html",
      "vremya": "2026-12-18T15:42Z"
+    }
+   ]
+  },
+  {
+   "tema": "El PSOE ultima un pacto a su izquierda para blindar cuatro asientos en la Mesa del Congreso",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-18T15:40Z",
+   "poslednee": "2026-12-18T15:40Z",
+   "ssylki": [
+    "https://elpais.com/espana/elecciones-generales/2026-12-18/el-psoe-ultima-un-pacto-a-su-izquierda-para-blindar-cuatro-asientos-en-la-mesa-del-congreso.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El PSOE ultima un pacto a su izquierda para blindar cuatro asientos en la Mesa del Congreso",
+     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-18/el-psoe-ultima-un-pacto-a-su-izquierda-para-blindar-cuatro-asientos-en-la-mesa-del-congreso.html",
+     "vremya": "2026-12-18T15:40Z"
     }
    ]
   },
@@ -813,26 +818,6 @@
      "zagolovok": "Máxima alerta policial en Francia ante el temor a una \"insurrección\" popular mañana",
      "ssylka": "https://www.elmundo.es/internacional/2026/12/18/6b2538dffc6c83912b8b4573.html",
      "vremya": "2026-12-18T13:46Z"
-    }
-   ]
-  },
-  {
-   "tema": "🔸El juez Santiago Pedraz, de la Audiencia Nacional, ha abierto diligencias de investigación penal por presuntas irregularidades en la tramitación de nacionalidades de la \"ley de nietos\" en el Consulado de España en Ciudad de México tras la denuncia de Iu - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T13:36Z",
-   "poslednee": "2026-12-18T13:36Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQZjZCQVpqNGxaeW1GNE03aDZWNXRaZGpTUEI1WW5mNG1fYTNCbk1hVmlSTHRVQ2p3NldMZzQ1Q3RSRy1XVElCbkM5NzFZOXMxWGJvSDdrZmdmV0tFTHplZjVWT2ZoWEQtZlZfdEZ6MFNKS3RaSFhBcldZSUZBa0QzM0hWbC1hVXJLb3o2N19sY0RaX2U0elV6Zzhaa1dsQVBfazlhQjBHRnBCQmhRMW9ETy1ZbFMtQ3VMbnVscDNFbFlRREF1N3pUdHdZRm9pbzhlR2dCN2QzQzlIanRISnJISjg0OUJ0VkFmMURLNFlNMXNMamRDUXp6UjRzY2lSNWRfb24yV0JiVk1KZjgxOEtEdHRoYVVVbnJDSUVvOUFvbUFKSmJoQmFoUVowSGtHeTFYdWpiMkJqNjBtZk1qdnFlSWZOcTdjZl9Cc05FcGFySC1fZw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔸El juez Santiago Pedraz, de la Audiencia Nacional, ha abierto diligencias de investigación penal por presuntas irregularidades en la tramitación de nacionalidades de la \"ley de nietos\" en el Consulado de España en Ciudad de México tras la denuncia de Iu - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQZjZCQVpqNGxaeW1GNE03aDZWNXRaZGpTUEI1WW5mNG1fYTNCbk1hVmlSTHRVQ2p3NldMZzQ1Q3RSRy1XVElCbkM5NzFZOXMxWGJvSDdrZmdmV0tFTHplZjVWT2ZoWEQtZlZfdEZ6MFNKS3RaSFhBcldZSUZBa0QzM0hWbC1hVXJLb3o2N19sY0RaX2U0elV6Zzhaa1dsQVBfazlhQjBHRnBCQmhRMW9ETy1ZbFMtQ3VMbnVscDNFbFlRREF1N3pUdHdZRm9pbzhlR2dCN2QzQzlIanRISnJISjg0OUJ0VkFmMURLNFlNMXNMamRDUXp6UjRzY2lSNWRfb24yV0JiVk1KZjgxOEtEdHRoYVVVbnJDSUVvOUFvbUFKSmJoQmFoUVowSGtHeTFYdWpiMkJqNjBtZk1qdnFlSWZOcTdjZl9Cc05FcGFySC1fZw?oc=5",
-     "vremya": "2026-12-18T13:36Z"
     }
    ]
   }
