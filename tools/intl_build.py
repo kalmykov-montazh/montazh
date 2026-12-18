@@ -656,7 +656,8 @@ def foot(lang):
     u = UI[lang]
     soc = ' · '.join(f'<a href="{h}" target="_blank" rel="noopener">{n}</a>' for n, h in SOC)
     return (f'<footer class="ifoot"><p>{u["ad"]}</p><p>{u["socials"]}: {soc}</p>'
-            f'<p>Kalmykov Group · Valencia, España · <a href="/{lang}/legal">{u["legal"]}</a> · <a href="mailto:hola@kalmykovgroup.com">hola@kalmykovgroup.com</a></p></footer>')
+            f'<p>Kalmykov Group · Valencia, España · <a href="/{lang}/legal">{u["legal"]}</a> · <a href="mailto:hola@kalmykovgroup.com">hola@kalmykovgroup.com</a></p></footer>'
+            '<script src="/pin.js?v=1"></script>')   # 18.12.2026: метка пина Pinterest — в покупки и в /go/
 
 def alist(lang, items, n=None):
     u = UI[lang]

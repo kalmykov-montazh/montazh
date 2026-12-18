@@ -144,6 +144,10 @@ def make_pin(title, src, out):
     out.parent.mkdir(parents=True, exist_ok=True)
     im.save(out, 'JPEG', quality=74, optimize=True)
 
+# 18.12.2026: у каждого пина своя метка — видно, какой пин привёл человека и покупку (sait/pin.js подхватывает её).
+def utm(board, name):
+    return f"&utm_source=pinterest&utm_medium=social&utm_campaign={board}&utm_content={name}"
+
 def pin_row(key, it, v, pool, when):
     name = it['slug'] + (f'-v{v + 1}' if v else '')
     out = IMG / key / f"{name}.jpg"
@@ -162,7 +166,7 @@ def pin_row(key, it, v, pool, when):
         except Exception as e:
             print('картинка не вышла', name, str(e)[:80]); return None
     img = f"{BASE}/pins/img/{key}/{name}.jpg"
-    link = f"{it['url']}?src=pin" + (f"&v={v + 1}" if v else '')
+    link = f"{it['url']}?src=pin" + (f"&v={v + 1}" if v else '') + utm(key, f"{it['slug']}-v{v + 1}")
     return (f"<item><title>{html.escape(it['title'])}</title><link>{html.escape(link)}</link>"
             f"<guid isPermaLink=\"false\">{it['url']}#{v + 1}</guid><pubDate>{format_datetime(when)}</pubDate>"
             f"<description>{html.escape(it['desc'])}</description>"
@@ -187,12 +191,29 @@ FALLAS_EXTRA = [
     ('es/guias/fallas-2027-donde-alojarse', 'fallas_20260309_231509.jpg', 'Cuándo reservar hotel para Fallas 2027', 'En marzo los precios suben rápido. Qué noches reservar y qué barrios salen más baratos'),
     ('es/guias/que-son-las-fallas-de-valencia', 'fallas_20260313_225513.jpg', 'Mascletà en Valencia: cada día a las 14:00 del 1 al 19 de marzo', 'Dónde es, cuándo llegar y por qué hacen falta tapones'),
     ('es/guias/que-son-las-fallas-de-valencia', 'fallas_20260313_222253.jpg', 'Fallas gratis: todo lo que puedes ver sin pagar', 'Las fallas en la calle, la mascletà, la Ofrenda y la Cremà son gratis'),
+    # 18.12.2026 (план Pinterest, «да» 02:02): вторая пачка до марта, темы под запросы. Выходят через общую очередь
+    ('en/guides/las-fallas-valencia-transport-safety-tips', 'fallas_20260313_130011.jpg', 'What to pack for Las Fallas: March weather in Valencia', 'What to wear in March, earplugs, a power bank and the small things most visitors forget'),
+    ('en/guides/las-fallas-valencia-transport-safety-tips', 'fallas_20260313_222254.jpg', 'Las Fallas with kids: what to know before you go', 'Noise, crowds, firecrackers and how to enjoy Fallas in Valencia with children'),
+    ('en/guides/las-fallas-valencia-transport-safety-tips', 'fallas_20260313_224909.jpg', 'Getting around Valencia during Las Fallas: metro, taxi, car', 'Night metro, closed stations, streets closed to cars and how to get in from the airport'),
+    ('en/guides/what-are-las-fallas-valencia-explained', 'fallas_20260321_215431.jpg', 'The Ofrenda: flowers for the Virgin on 17 and 18 March', 'The flower offering of Las Fallas in Plaza de la Virgen, when it happens and what you will see'),
+    ('en/guides/what-are-las-fallas-valencia-explained', 'fallas_20260319_212348.jpg', 'The Cremà: the night Valencia burns its Fallas, 19 March', 'What happens on the last night of Las Fallas 2027 and what time the fires start'),
+    ('en/guides/where-to-stay-las-fallas-valencia', 'fallas_20260313_225457.jpg', 'Quiet areas to stay during Las Fallas 2027', 'Benimaclet, Campanar and the beach: calmer and often cheaper, a metro ride from the centre'),
+    ('en/guides/las-fallas-valencia-2027', 'fallas_20260321_215744.jpg', 'Las Fallas 2027 day by day: from the mascletà to the Cremà', 'Plantà on 15 and 16 March, flower offering on 17 and 18, Cremà on Friday 19 March'),
+    ('es/guias/fallas-valencia-transporte-seguridad-consejos', 'fallas_20260313_130011.jpg', 'Qué llevar a las Fallas: el tiempo en marzo en Valencia', 'Ropa para marzo, tapones, batería externa y lo que casi todos olvidan'),
+    ('es/guias/fallas-valencia-transporte-seguridad-consejos', 'fallas_20260313_222254.jpg', 'Fallas con niños: lo que hay que saber antes de ir', 'Ruido, multitudes, petardos y cómo disfrutar de las Fallas en familia'),
+    ('es/guias/fallas-valencia-transporte-seguridad-consejos', 'fallas_20260313_224909.jpg', 'Cómo moverse por Valencia en Fallas: metro, taxi y coche', 'Metro de noche, estaciones cerradas, calles cortadas y cómo llegar desde el aeropuerto'),
+    ('es/guias/que-son-las-fallas-de-valencia', 'fallas_20260321_215447.jpg', 'La Ofrenda de flores de las Fallas: 17 y 18 de marzo', 'El manto de flores de la Virgen en Valencia, cuándo es y qué vas a ver'),
+    ('es/guias/que-son-las-fallas-de-valencia', 'fallas_20260319_212348.jpg', 'La Cremà: la noche en que Valencia quema las Fallas', 'Qué pasa el 19 de marzo de 2027 y a qué hora empieza a arder todo'),
 ]
 FALLAS_START = datetime.datetime(2026, 12, 10, 5, 0, tzinfo=datetime.timezone.utc)
 
+FALLAS_2 = datetime.datetime(2026, 12, 18, 2, 0, tzinfo=datetime.timezone.utc)
+def fallas_when(i):
+    return FALLAS_START + datetime.timedelta(hours=12 * i) if i < 14 else FALLAS_2
+
 def fallas_extra_row(i):
     path, src, title, desc = FALLAS_EXTRA[i]
-    when = FALLAS_START + datetime.timedelta(hours=12 * i)
+    when = fallas_when(i)
     out = IMG / 'fallas' / f'extra-{i + 1}.jpg'
     if not out.exists():
         try:
@@ -200,7 +221,7 @@ def fallas_extra_row(i):
         except Exception as e:
             print('картинка не вышла', out.name, str(e)[:80]); return None
     img = f"{BASE}/pins/img/fallas/{out.name}"
-    link = f"{BASE}/{path}?src=pin&v=f{i + 1}"
+    link = f"{BASE}/{path}?src=pin&v=f{i + 1}" + utm('fallas', f'extra-{i + 1}')
     return (f"<item><title>{html.escape(title)}</title><link>{html.escape(link)}</link>"
             f"<guid isPermaLink=\"false\">fallas-extra-{i + 1}</guid><pubDate>{format_datetime(when)}</pubDate>"
             f"<description>{html.escape(desc)}</description>"
@@ -215,11 +236,32 @@ def fallas_extra_row(i):
 # Поменять темп — DAY_MAX и SLOTS.
 DAY_MAX = 5
 SLOTS = ['en', 'es', 'fallas', 'en', 'ru']           # кому достаются места дня
-SPARE = ['es', 'en', 'ru', 'news', 'fallas']         # кто берёт место, если своей ленте нечего дать
+SPARE = ['es', 'en', 'ru', 'fallas']                 # 18.12.2026: новости в пины больше не идут, они живут день-два; кто берёт место, если своей ленте нечего дать
 URL_GAP = 7
 KEEP = 3
 NEWS_FRESH = 3                                       # новость старше 3 дней в очередь не идёт
 QUEUE = OUT / 'queue.json'
+NEWS_SLUG = re.compile(r'\d{4}-\d\d-\d\d-')
+SEASON = re.compile(r'christmas|navidad|new-years|nochevieja|three-kings|reyes|rozhd|novyj-god|novogod', re.I)
+SEASON_END = datetime.datetime(2027, 1, 4, tzinfo=datetime.timezone.utc)
+
+# 18.12.2026: доски под запросы. Лента sait/pins/rss-<ключ>.xml готовится всегда, но пины идут в неё только после того,
+# как доска создана в Pinterest и лента к ней подключена — тогда вписать ключ в TOPICS_ON. До этого всё идёт в общие EN/ES.
+# Порядок важен: берётся первая подошедшая тема (ищем в адресе статьи)
+TOPICS = {
+    'spanish':  ('en', 'Learn Spanish in Spain', re.compile(r'spanish-(course|summer|school|lesson)|learn-spanish')),
+    'routes':   ('en', 'Spain Itineraries and Road Trips', re.compile(r'itinerary|road-trip|train|car-rental|ferry|packing')),
+    'moving':   ('en', 'Moving to Spain Checklist', re.compile(r'moving|visa|renting|rent-|mortgage|buy|tie|nie|padron|residen|health|insurance|bank')),
+    'valencia': ('en', 'Valencia Travel Guide', re.compile(r'valencia|albufera')),
+    'vervlc':   ('es', 'Qué ver en Valencia', re.compile(r'valencia|albufera')),
+}
+TOPICS_ON = set()
+
+def topic_of(key, slug, only_on=True):
+    for t, (lang, _, rx) in TOPICS.items():
+        if lang == key and rx.search(slug):
+            return t if (t in TOPICS_ON or not only_on) else None
+    return None
 
 def candidates(now):
     """Всё, что уже могло бы выйти: {лента: [dict(id, url, when, v, row)]}; картинка рисуется только при вызове row()."""
@@ -229,6 +271,8 @@ def candidates(now):
         items = []
         for p in (SITE / path).glob('*.html'):
             if p.stem in SKIP: continue
+            if key != 'news' and NEWS_SLUG.match(p.stem): continue      # новости на EN/ES лежат среди гайдов, в пины не берём
+            if SEASON.search(p.stem) and now > SEASON_END: continue      # рождественское после праздников не пиним
             it = parse(p)
             if not it: continue
             it['url'] = f'{BASE}/{path}/{p.stem}'
@@ -248,7 +292,7 @@ def candidates(now):
                     return r and r.replace('</guid>', '-fallas</guid>')
                 cand['fallas'].append(dict(id=f"fallas/{key}-{it['slug']}", url=it['url'], when=dt, v=0, row=frow))
     for i, (path, *_) in enumerate(FALLAS_EXTRA):
-        when = FALLAS_START + datetime.timedelta(hours=12 * i)
+        when = fallas_when(i)
         if now < when: continue
         cand['fallas'].append(dict(id=f'fallas/extra-{i + 1}', url=f'{BASE}/{path}', when=when, v=0,
                                    row=lambda i=i: fallas_extra_row(i)))
@@ -304,8 +348,12 @@ def build(now=None):
     release(cand, q, now)
     QUEUE.write_text(json.dumps(q, ensure_ascii=False, indent=0), encoding='utf-8')
     heads = {**{k: (t, l) for k, (_, t, l) in FEEDS.items()}, 'fallas': ('Fallas 2027 Valencia — Kalmykov Group', 'en')}
+    heads.update({t: (f'{name} — Kalmykov Group', lang) for t, (lang, name, _) in TOPICS.items()})
+    slug = lambda c: c['url'].rsplit('/', 1)[-1]
     for key, (ftitle, lang) in heads.items():
-        done = sorted((c for c in cand[key] if c['id'] in q['out']), key=lambda c: q['out'][c['id']]['t'], reverse=True)
+        src = ([c for c in cand[TOPICS[key][0]] if topic_of(TOPICS[key][0], slug(c), False) == key] if key in TOPICS
+               else [c for c in cand[key] if not topic_of(key, slug(c))])
+        done = sorted((c for c in src if c['id'] in q['out']), key=lambda c: q['out'][c['id']]['t'], reverse=True)
         fresh = [c for c in done if now - datetime.datetime.fromisoformat(q['out'][c['id']]['t']) < datetime.timedelta(days=KEEP)
                  and not q['out'][c['id']].get('old')]
         rows = [r for c in (fresh or done[:1]) for r in [c['row']()] if r]   # совсем пустую ленту Pinterest может отключить

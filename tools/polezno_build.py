@@ -413,7 +413,7 @@ def article(a, items, lang='ru', ua_ok=False):
             f'<div class="btns">{"".join(btns)}</div></div>\n'
             f'<div class="card more"><h2 style="margin-top:0">Ещё по теме</h2>{more}</div>\n'
             f'<p class="muted">Информация общая и не заменяет консультацию юриста. Законы меняются — дата проверки указана сверху. · <a href="/">kalmykovgroup.com</a>{ad_html}</p>\n'
-            '</div></body></html>\n')
+            '</div><script src="/pin.js?v=1"></script></body></html>\n')
 
 def index(items):
     canon = f'{BASE}/polezno/'
