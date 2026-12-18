@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-18T16:38Z",
+ "obnovleno": "2026-12-18T16:58Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 22 свежих",
-  "RTVE: 5 подходящих из 95 свежих",
-  "El País: 2 подходящих из 10 свежих",
-  "El Mundo: 0 подходящих из 8 свежих",
-  "20minutos: 6 подходящих из 31 свежих",
+  "EFE: 5 подходящих из 23 свежих",
+  "RTVE: 3 подходящих из 100 свежих",
+  "El País: 2 подходящих из 13 свежих",
+  "El Mundo: 1 подходящих из 9 свежих",
+  "20minutos: 4 подходящих из 30 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
@@ -229,6 +229,66 @@
      "zagolovok": "Sin coches y ahora sin trenes: un ataque ucraniano corta el tráfico en el puente de Crimea",
      "ssylka": "https://www.elmundo.es/internacional/2026/12/18/6b252981e4d4d80a0c8b4594.html",
      "vremya": "2026-12-18T12:39Z"
+    }
+   ]
+  },
+  {
+   "tema": "Colombia pide ayuda a Ucrania para «desarrollar un escudo antidrones» - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-18T16:56Z",
+   "poslednee": "2026-12-18T16:56Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYMEhlR1p2LVlqMFkyRjdoTUpRcFAxUUNUX01qUkIzRmF3UjdDNlVJNXVQdU5mamJzMDFuNkZCM3FNLUFHajQyMTJyekN2NnJlekZQanZKcW5yMkZKMVgxQ09oTXJKZE5RanVMZV9oZlJ5UDlzNHlPRUtB?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Colombia pide ayuda a Ucrania para «desarrollar un escudo antidrones» - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYMEhlR1p2LVlqMFkyRjdoTUpRcFAxUUNUX01qUkIzRmF3UjdDNlVJNXVQdU5mamJzMDFuNkZCM3FNLUFHajQyMTJyekN2NnJlekZQanZKcW5yMkZKMVgxQ09oTXJKZE5RanVMZV9oZlJ5UDlzNHlPRUtB?oc=5",
+     "vremya": "2026-12-18T16:56Z"
+    }
+   ]
+  },
+  {
+   "tema": "Alquiler seguro y reforma gratuita. Cómo eliminar el riesgo de impagos mediante el alquiler por habitaciones - EFE Comunica",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-18T16:46Z",
+   "poslednee": "2026-12-18T16:46Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQTRKUG03QjZDczJTSlBoSWRTM2R0RjZuT1QwNzJldlFMcnN2bDRMV1dBMHo3aTZnOG9wSU5YTWlfa3dsUDJoWWEzX0Z4QXRBeVVoUVhMdDZBMnFEbVZZcVRTUHViTnRoN2lEQkhfaTFpaUdxUUJSRnl0YTBWNHNnQ3dTZEU4MFY2OHlyY3JkSUlNVUZKTEZ4d0FLUkFzUjRqYUZNQWN5cUdtSGJfS015YkV2LWJCaVN2Tl85RzRqWTB4U3NLMVZHWlJRZG5IRFpFalE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Alquiler seguro y reforma gratuita. Cómo eliminar el riesgo de impagos mediante el alquiler por habitaciones - EFE Comunica",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQTRKUG03QjZDczJTSlBoSWRTM2R0RjZuT1QwNzJldlFMcnN2bDRMV1dBMHo3aTZnOG9wSU5YTWlfa3dsUDJoWWEzX0Z4QXRBeVVoUVhMdDZBMnFEbVZZcVRTUHViTnRoN2lEQkhfaTFpaUdxUUJSRnl0YTBWNHNnQ3dTZEU4MFY2OHlyY3JkSUlNVUZKTEZ4d0FLUkFzUjRqYUZNQWN5cUdtSGJfS015YkV2LWJCaVN2Tl85RzRqWTB4U3NLMVZHWlJRZG5IRFpFalE?oc=5",
+     "vremya": "2026-12-18T16:46Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno traslada a la Junta que la renovación total del sistema de seguridad del AVE Madrid-Sevilla podría demorarse hasta 2028",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-18T16:42Z",
+   "poslednee": "2026-12-18T16:42Z",
+   "ssylki": [
+    "https://www.elmundo.es/andalucia/2026/12/18/6b255641e85ecea4118b4584.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Gobierno traslada a la Junta que la renovación total del sistema de seguridad del AVE Madrid-Sevilla podría demorarse hasta 2028",
+     "ssylka": "https://www.elmundo.es/andalucia/2026/12/18/6b255641e85ecea4118b4584.html",
+     "vremya": "2026-12-18T16:42Z"
     }
    ]
   },
