@@ -9,6 +9,8 @@ on:
   schedule:
     - cron: "41 4 * * *"
   workflow_dispatch:
+    inputs:
+      vladelec: {description: 'Подтвердить права робота на сайт (разово)', type: boolean, default: false}
 
 permissions:
   contents: write
@@ -30,8 +32,19 @@ jobs:
           service_account: gsc-robot@montazh-510613.iam.gserviceaccount.com
           token_format: access_token
           access_token_lifetime: 3000s
-          access_token_scopes: https://www.googleapis.com/auth/webmasters
+          access_token_scopes: https://www.googleapis.com/auth/webmasters${{ inputs.vladelec && ',https://www.googleapis.com/auth/siteverification' || '' }}
           create_credentials_file: false
+      - name: Подтвердить права (разово)
+        if: inputs.vladelec
+        env:
+          GSC_TOKEN: ${{ steps.auth.outputs.access_token }}
+        run: |
+          python3 scripts/gsc_vladelec.py fail
+          git config user.name "gsc-robot"
+          git config user.email "gsc-robot@users.noreply.github.com"
+          git add sait/google*.html
+          git diff --cached --quiet || { git commit -qm "Файл подтверждения Google для робота (не удалять)"; for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 7; done; }
+          python3 scripts/gsc_vladelec.py podtverdit
       - run: python3 scripts/gsc_robot.py
         env:
           GSC_TOKEN: ${{ steps.auth.outputs.access_token }}
