@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-18T13:54Z",
+ "obnovleno": "2026-12-18T14:15Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 8 подходящих из 37 свежих",
-  "RTVE: 1 подходящих из 100 свежих",
-  "El País: 4 подходящих из 25 свежих",
-  "El Mundo: 2 подходящих из 18 свежих",
-  "20minutos: 0 подходящих из 39 свежих",
+  "EFE: 4 подходящих из 32 свежих",
+  "RTVE: 2 подходящих из 100 свежих",
+  "El País: 2 подходящих из 19 свежих",
+  "El Mundo: 2 подходящих из 15 свежих",
+  "20minutos: 0 подходящих из 36 свежих",
   "Europa Press: 2 подходящих из 9 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
@@ -87,18 +87,16 @@
   },
   {
    "tema": "El juez Pedraz investiga presuntas irregularidades por la Ley de Nietos en el consulado de México - EFE - Agencia de noticias",
-   "izdaniy": 5,
+   "izdaniy": 4,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El Mundo",
-    "El País",
     "Europa Press"
    ],
-   "pervoe": "2026-12-18T08:02Z",
+   "pervoe": "2026-12-18T09:01Z",
    "poslednee": "2026-12-18T09:40Z",
    "ssylki": [
-    "https://elpais.com/espana/2026-12-18/la-audiencia-nacional-abre-diligencias-por-irregularidades-en-la-aplicacion-de-la-ley-de-nietos-en-el-consulado-de-mexico.html",
     "https://www.europapress.es/nacional/noticia-audiencia-nacional-investiga-presuntas-irregularidades-mexico-ley-nietos-20261218100124.html",
     "https://www.elmundo.es/espana/2026/12/18/6b24f04621efa0d85e8b459f.html",
     "https://www.20minutos.es/nacional/juez-pedraz-investiga-posible-prevaricacion-administrativa-falsedad-las-votaciones-mexico-por-ley-nietos_7075187_0.html",
@@ -106,12 +104,6 @@
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa3RrSnFkYURZQzZDZmNtaXNMRHhlLXkyUWFtNk9rcGFuZVhXTHRRbnowWUVYSVBtZzQwVEp1NHYwbG5pcVlaU0JZWVdPdFJkUWc2Q2lYVXlKTDBSSG8ySWRUZGljQjNMNjdTV3VMY1dVNk5Ub2tadjkwMnZBaTdSblY1YWNpdW5mLVRGRkQzWVhKV0VydjVieGFybmV4N2ExQzVQUXQ1dzdFMkZ6YmdB?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "La Audiencia Nacional abre diligencias por irregularidades en la aplicación de la ‘ley de nietos’ en el consulado de México",
-     "ssylka": "https://elpais.com/espana/2026-12-18/la-audiencia-nacional-abre-diligencias-por-irregularidades-en-la-aplicacion-de-la-ley-de-nietos-en-el-consulado-de-mexico.html",
-     "vremya": "2026-12-18T08:02Z"
-    },
     {
      "izd": "Europa Press",
      "zagolovok": "La Audiencia Nacional investiga presuntas irregularidades en México con la 'ley de nietos'",
@@ -188,49 +180,6 @@
    ]
   },
   {
-   "tema": "La firma de hipotecas cae cerca de un 20% en octubre por el encarecimiento del crédito, pero los precios siguen subiendo - RTVE.es",
-   "izdaniy": 3,
-   "izdaniya": [
-    "EFE",
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T08:11Z",
-   "poslednee": "2026-12-18T09:35Z",
-   "ssylki": [
-    "https://elpais.com/economia/vivienda/2026-12-18/la-firma-de-hipotecas-cae-un-20-en-octubre-y-confirma-el-frenazo-del-mercado-inmobiliario.html",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFVuYURFeDNOQzVvTE1XWkNNYUdHY0pPdlNVcmRpbjM5eG4yQnVfNk5McGtZVm5VUVBxS282S0VDbkZWT3Y4bmtlZEIxTzNENEM0cURlUm9IOXZja1gyRjF4Mm11S2JCZm9kVS05ZVRpTHlOSjhBd3dTMnRnWXhOdzdzdVlmT3BaZDN2RWNHd2loMkw3RC03cmstWnBIQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5",
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "La firma de hipotecas cae un 20% en octubre y confirma el frenazo del mercado inmobiliario",
-     "ssylka": "https://elpais.com/economia/vivienda/2026-12-18/la-firma-de-hipotecas-cae-un-20-en-octubre-y-confirma-el-frenazo-del-mercado-inmobiliario.html",
-     "vremya": "2026-12-18T08:11Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La firma de hipotecas cae casi un 20 % en octubre, hasta las 41.626 operaciones - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFVuYURFeDNOQzVvTE1XWkNNYUdHY0pPdlNVcmRpbjM5eG4yQnVfNk5McGtZVm5VUVBxS282S0VDbkZWT3Y4bmtlZEIxTzNENEM0cURlUm9IOXZja1gyRjF4Mm11S2JCZm9kVS05ZVRpTHlOSjhBd3dTMnRnWXhOdzdzdVlmT3BaZDN2RWNHd2loMkw3RC03cmstWnBIQQ?oc=5",
-     "vremya": "2026-12-18T08:14Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "La firma de hipotecas se hunde un 20% en octubre - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5",
-     "vremya": "2026-12-18T09:35Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "La firma de hipotecas cae cerca de un 20% en octubre por el encarecimiento del crédito, pero los precios siguen subiendo - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5",
-     "vremya": "2026-12-18T09:35Z"
-    }
-   ]
-  },
-  {
    "tema": "El PSOE busca apoyos a su izquierda para blindar cuatro plazas en la Mesa del Congreso y no descarta ceder un asiento",
    "izdaniy": 2,
    "izdaniya": [
@@ -297,6 +246,74 @@
      "zagolovok": "La número 2 de Marlaska niega avisos del CNI y habla de una situación gestionable en Ceuta - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GTC1jQ1I0M3JaWU1nSC1ra2luUTY4UXJpdEI5Sy1TbFNoSlpwRjJoeFktOEpXaDM3LXBadnpIR2M0V2NXZk8weXdkZ3BmWGpQdmtSYWhDMmF2M2tYelZIdGpsNmlSbDFLS19nbnJlSGFRbFJiOU4zTQ?oc=5",
      "vremya": "2026-12-18T12:50Z"
+    }
+   ]
+  },
+  {
+   "tema": "Sin coches y ahora sin trenes: un ataque ucraniano corta el tráfico en el puente de Crimea",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-18T12:13Z",
+   "poslednee": "2026-12-18T12:39Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1Lc2Z5YVdSeUlMcU84djZHaEV0blpCYmM1LWNDdmlBU0dxcUVNT04zNkxmcnRZN0hHRE9fNVlJYkhNZC15aWgtMEFhM1NldVBCWnU3NUxmeHhDaVpzXzhLTTBuLU5uWDQwa0RWdHFnbW42dw?oc=5",
+    "https://www.elmundo.es/internacional/2026/12/18/6b252981e4d4d80a0c8b4594.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Se reanuda el tráfico ferroviario por el puente de Crimea tras el nuevo ataque ucraniano - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Lc2Z5YVdSeUlMcU84djZHaEV0blpCYmM1LWNDdmlBU0dxcUVNT04zNkxmcnRZN0hHRE9fNVlJYkhNZC15aWgtMEFhM1NldVBCWnU3NUxmeHhDaVpzXzhLTTBuLU5uWDQwa0RWdHFnbW42dw?oc=5",
+     "vremya": "2026-12-18T12:13Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Sin coches y ahora sin trenes: un ataque ucraniano corta el tráfico en el puente de Crimea",
+     "ssylka": "https://www.elmundo.es/internacional/2026/12/18/6b252981e4d4d80a0c8b4594.html",
+     "vremya": "2026-12-18T12:39Z"
+    }
+   ]
+  },
+  {
+   "tema": "La divertida anécdota de Luis Merlo: “Mi abuelo dijo: “Mi nieto es idiota” 😂 - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-18T14:00Z",
+   "poslednee": "2026-12-18T14:00Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEektqWm1VbURyR1NQUl84OTFWQzRwVW9yeHJnWDNwY1h3c3RubTRTNi1pY3Z2UWxyN1FfeWFlbTBBN3JUbDFMSHZpNHBOWldlY2ZRM0tDZ1hRTUNNV2FwTjlWd2paVVdDUEtkdTVueC0?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "La divertida anécdota de Luis Merlo: “Mi abuelo dijo: “Mi nieto es idiota” 😂 - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEektqWm1VbURyR1NQUl84OTFWQzRwVW9yeHJnWDNwY1h3c3RubTRTNi1pY3Z2UWxyN1FfeWFlbTBBN3JUbDFMSHZpNHBOWldlY2ZRM0tDZ1hRTUNNV2FwTjlWd2paVVdDUEtkdTVueC0?oc=5",
+     "vremya": "2026-12-18T14:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "Máxima alerta policial en Francia ante el temor a una \"insurrección\" popular mañana",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-18T13:46Z",
+   "poslednee": "2026-12-18T13:46Z",
+   "ssylki": [
+    "https://www.elmundo.es/internacional/2026/12/18/6b2538dffc6c83912b8b4573.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Máxima alerta policial en Francia ante el temor a una \"insurrección\" popular mañana",
+     "ssylka": "https://www.elmundo.es/internacional/2026/12/18/6b2538dffc6c83912b8b4573.html",
+     "vremya": "2026-12-18T13:46Z"
     }
    ]
   },
@@ -431,26 +448,6 @@
      "zagolovok": "Kast realiza su cuarto cambio de gabinete y refuerza la presencia de partidos en su Gobierno - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IVXpuWGJuZzFPODhXQktnVDlKVnpSa3lwQ1pEbkVQdU5wYVNQODVGQTRhd296ZllsWm40YjlDX0lKcHh2NEFZMExCZmcteDllWThadkpsM0YzMVN5dmNmbHNvSTRSNEk?oc=5",
      "vremya": "2026-12-18T12:21Z"
-    }
-   ]
-  },
-  {
-   "tema": "Se reanuda el tráfico ferroviario por el puente de Crimea tras el nuevo ataque ucraniano - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-18T12:13Z",
-   "poslednee": "2026-12-18T12:13Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE1Lc2Z5YVdSeUlMcU84djZHaEV0blpCYmM1LWNDdmlBU0dxcUVNT04zNkxmcnRZN0hHRE9fNVlJYkhNZC15aWgtMEFhM1NldVBCWnU3NUxmeHhDaVpzXzhLTTBuLU5uWDQwa0RWdHFnbW42dw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Se reanuda el tráfico ferroviario por el puente de Crimea tras el nuevo ataque ucraniano - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Lc2Z5YVdSeUlMcU84djZHaEV0blpCYmM1LWNDdmlBU0dxcUVNT04zNkxmcnRZN0hHRE9fNVlJYkhNZC15aWgtMEFhM1NldVBCWnU3NUxmeHhDaVpzXzhLTTBuLU5uWDQwa0RWdHFnbW42dw?oc=5",
-     "vremya": "2026-12-18T12:13Z"
     }
    ]
   },
@@ -830,6 +827,33 @@
    ]
   },
   {
+   "tema": "La firma de hipotecas cae cerca de un 20% en octubre por el encarecimiento del crédito, pero los precios siguen subiendo - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-18T09:35Z",
+   "poslednee": "2026-12-18T09:35Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "La firma de hipotecas se hunde un 20% en octubre - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5",
+     "vremya": "2026-12-18T09:35Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "La firma de hipotecas cae cerca de un 20% en octubre por el encarecimiento del crédito, pero los precios siguen subiendo - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5",
+     "vremya": "2026-12-18T09:35Z"
+    }
+   ]
+  },
+  {
    "tema": "Alerta de desabastecimiento de uno de los medicamentos más utilizados por pacientes con hipertensión",
    "izdaniy": 1,
    "izdaniya": [
@@ -966,26 +990,6 @@
      "zagolovok": "\"Necesitamos información para el Consejo Europeo, España se juega mucho\": el PP no plantará al Gobierno aunque indulte a García Ortiz",
      "ssylka": "https://www.elmundo.es/espana/2026/12/17/6b244fbbfdddff314f8b45a7.html",
      "vremya": "2026-12-18T08:29Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno ultima los detalles para que el 112 sea accesible para las personas con discapacidad",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-18T08:09Z",
-   "poslednee": "2026-12-18T08:09Z",
-   "ssylki": [
-    "https://www.20minutos.es/capaces/gobierno-ultima-los-detalles-para-que-112-sea-accesible-para-las-personas-con-discapacidad_7075118_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno ultima los detalles para que el 112 sea accesible para las personas con discapacidad",
-     "ssylka": "https://www.20minutos.es/capaces/gobierno-ultima-los-detalles-para-que-112-sea-accesible-para-las-personas-con-discapacidad_7075118_0.html",
-     "vremya": "2026-12-18T08:09Z"
     }
    ]
   }
