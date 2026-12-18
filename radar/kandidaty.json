@@ -1,16 +1,68 @@
 {
- "obnovleno": "2026-12-18T18:48Z",
+ "obnovleno": "2026-12-18T18:59Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 19 свежих",
-  "RTVE: 2 подходящих из 100 свежих",
-  "El País: 2 подходящих из 15 свежих",
-  "El Mundo: 4 подходящих из 11 свежих",
+  "EFE: 5 подходящих из 18 свежих",
+  "RTVE: 3 подходящих из 89 свежих",
+  "El País: 2 подходящих из 13 свежих",
+  "El Mundo: 5 подходящих из 13 свежих",
   "20minutos: 8 подходящих из 33 свежих",
   "Europa Press: 2 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Renfe detectó el lunes un ciberataque con un robo masivo de datos de usuarios que pudo comenzar el pasado viernes - RTVE.es",
+   "izdaniy": 5,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El Mundo",
+    "El País",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-18T17:11Z",
+   "poslednee": "2026-12-18T18:34Z",
+   "ssylki": [
+    "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html",
+    "https://www.elmundo.es/economia/empresas/2026/12/18/6b2572bdfc6c83ae6f8b4593.html",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnJ3cGFQTzR4UlNLQWctNTRCMnN1cldSWk0zbXUwX2ZreDVTRzBuNktnQkV6MWlzRjlQYWhkT0VZNUYxeTloMW92ZHlPZ2JNN3ZSMkZWVkI4Y2gtel9jUFRINmR0UFNyNUtfTzNkUWRiMkVWcnZyR3JiWHBWWkJ0eFpiYV9ZOG85ZGc?oc=5",
+    "https://www.20minutos.es/nacional/renfe-ciberataque-11-diciembre-robo-datos-usuarios_7075539_0.html",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxON3pnNkpfd1ZRR3B5SG1Gb2paUUs5eXRYanpNWloxdWoxZ1J2LVlhaDBNZFc0TC1XcGd2UXpEWGxaN2ZGeU0xUjZpdWk3LU1UZWJEcDFBWVVFVTZRb2JrWHVZZnJLazdwcDBTamt0SzJ1NV96Nmd4VENObXRjb1V2ZGpiVmhRSFJhcXNLZ2NpQlAzcFVx?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Renfe sufrió un ciberataque el pasado viernes y lo detectó el lunes con el robo de datos de sus clientes",
+     "ssylka": "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html",
+     "vremya": "2026-12-18T17:11Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Renfe reconoce que sufrió un nuevo ciberataque el pasado viernes y confirma el robo de datos y contraseñas de usuarios",
+     "ssylka": "https://www.elmundo.es/economia/empresas/2026/12/18/6b2572bdfc6c83ae6f8b4593.html",
+     "vremya": "2026-12-18T17:59Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Renfe sufrió un ciberataque el pasado viernes y confirma el robo de datos de usuarios - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnJ3cGFQTzR4UlNLQWctNTRCMnN1cldSWk0zbXUwX2ZreDVTRzBuNktnQkV6MWlzRjlQYWhkT0VZNUYxeTloMW92ZHlPZ2JNN3ZSMkZWVkI4Y2gtel9jUFRINmR0UFNyNUtfTzNkUWRiMkVWcnZyR3JiWHBWWkJ0eFpiYV9ZOG85ZGc?oc=5",
+     "vremya": "2026-12-18T18:00Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Renfe confirma haber sufrido un ciberataque el pasado 11 de diciembre con robo de datos de los usuarios",
+     "ssylka": "https://www.20minutos.es/nacional/renfe-ciberataque-11-diciembre-robo-datos-usuarios_7075539_0.html",
+     "vremya": "2026-12-18T18:11Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Renfe detectó el lunes un ciberataque con un robo masivo de datos de usuarios que pudo comenzar el pasado viernes - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON3pnNkpfd1ZRR3B5SG1Gb2paUUs5eXRYanpNWloxdWoxZ1J2LVlhaDBNZFc0TC1XcGd2UXpEWGxaN2ZGeU0xUjZpdWk3LU1UZWJEcDFBWVVFVTZRb2JrWHVZZnJLazdwcDBTamt0SzJ1NV96Nmd4VENObXRjb1V2ZGpiVmhRSFJhcXNLZ2NpQlAzcFVx?oc=5",
+     "vremya": "2026-12-18T18:34Z"
+    }
+   ]
+  },
   {
    "tema": "El Gobierno envía a PP y Vox 2.200 páginas de documentación de cara al traspaso de poderes - EFE - Agencia de noticias",
    "izdaniy": 4,
@@ -59,50 +111,6 @@
      "zagolovok": "El Gobierno envía a PP y Vox 2.200 páginas de documentación de cara al traspaso de poderes - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdDlGdURqNWFlVkwxR2lPWWpYaFAycWNqTGViTTRNYlFDVFNzZ3RFbkhzR3hkZmR2WnE1SWhrOG9HZ2dNYlRhNXR1dnE2X001QnR0Q09lZ2VoeGhnN3NQSnNxdkVGOXp6VWpCM3EydW84Q3pXY3IwR3dlalk0ZnBZT2dsVU13S2Ft?oc=5",
      "vremya": "2026-12-18T18:33Z"
-    }
-   ]
-  },
-  {
-   "tema": "Renfe confirma haber sufrido un ciberataque el pasado 11 de diciembre con robo de datos de los usuarios",
-   "izdaniy": 4,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "El Mundo",
-    "El País"
-   ],
-   "pervoe": "2026-12-18T17:11Z",
-   "poslednee": "2026-12-18T18:11Z",
-   "ssylki": [
-    "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html",
-    "https://www.elmundo.es/economia/empresas/2026/12/18/6b2572bdfc6c83ae6f8b4593.html",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnJ3cGFQTzR4UlNLQWctNTRCMnN1cldSWk0zbXUwX2ZreDVTRzBuNktnQkV6MWlzRjlQYWhkT0VZNUYxeTloMW92ZHlPZ2JNN3ZSMkZWVkI4Y2gtel9jUFRINmR0UFNyNUtfTzNkUWRiMkVWcnZyR3JiWHBWWkJ0eFpiYV9ZOG85ZGc?oc=5",
-    "https://www.20minutos.es/nacional/renfe-ciberataque-11-diciembre-robo-datos-usuarios_7075539_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Renfe sufrió un ciberataque el pasado viernes y lo detectó el lunes con el robo de datos de sus clientes",
-     "ssylka": "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html",
-     "vremya": "2026-12-18T17:11Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Renfe reconoce que sufrió un nuevo ciberataque el pasado viernes y confirma el robo de datos y contraseñas de usuarios",
-     "ssylka": "https://www.elmundo.es/economia/empresas/2026/12/18/6b2572bdfc6c83ae6f8b4593.html",
-     "vremya": "2026-12-18T17:59Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Renfe sufrió un ciberataque el pasado viernes y confirma el robo de datos de usuarios - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnJ3cGFQTzR4UlNLQWctNTRCMnN1cldSWk0zbXUwX2ZreDVTRzBuNktnQkV6MWlzRjlQYWhkT0VZNUYxeTloMW92ZHlPZ2JNN3ZSMkZWVkI4Y2gtel9jUFRINmR0UFNyNUtfTzNkUWRiMkVWcnZyR3JiWHBWWkJ0eFpiYV9ZOG85ZGc?oc=5",
-     "vremya": "2026-12-18T18:00Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Renfe confirma haber sufrido un ciberataque el pasado 11 de diciembre con robo de datos de los usuarios",
-     "ssylka": "https://www.20minutos.es/nacional/renfe-ciberataque-11-diciembre-robo-datos-usuarios_7075539_0.html",
-     "vremya": "2026-12-18T18:11Z"
     }
    ]
   },
@@ -265,20 +273,13 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-18T12:51Z",
+   "pervoe": "2026-12-18T15:46Z",
    "poslednee": "2026-12-18T18:33Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YN0lUMFZzeFdaWEFBSEYtb0gzaWgtMnh3MG1tQWYxZ2R1UF84SXlGNm1VdURVVkRJN25FVnZycXhLSGV4eWE1OEYwUjlhTUdEOU1yeVVtbFRqSFBxMTNQcmtFTXlEQlVpREpPNjVuY0p4TjNvTzlQWg?oc=5",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdlVKd0I5YXhkSTZGWFlxRGFpRmJzbGNKV2Flbl8wRnFodEJobXFFblNxZEZOUEJJNFh4TkVSR0gzUzFJMnA3UWktWHJHVU13UThHMlFGTk9uNm1TVzlWQ25qdklGbXJVdUkxSk5sNFAwOG5WYWxLZ1lLV0Y1dVc0Y2dYWVFQMC1LekE?oc=5",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcWdBRUpTQzBLXzZqcFk5RV9Hc0h5OFNaU2drdUw5TG1GMExjeEFzUzRWcnVwa0k3SzRTaWlwTzFlS24tYU12UkFqZjczcEk1QnpONGJGZDZiSnhjT0x0azdseTN0QjhhNFNPdC0wU08xMUtZbTlZNEFsZ3h5d28yT2J3ZzZReWE0Umw0TlFkQ3lpa08zS2RB?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El Consejo de Europa alerta sobre los riesgos de trata en Georgia por los vientres de alquiler - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YN0lUMFZzeFdaWEFBSEYtb0gzaWgtMnh3MG1tQWYxZ2R1UF84SXlGNm1VdURVVkRJN25FVnZycXhLSGV4eWE1OEYwUjlhTUdEOU1yeVVtbFRqSFBxMTNQcmtFTXlEQlVpREpPNjVuY0p4TjNvTzlQWg?oc=5",
-     "vremya": "2026-12-18T12:51Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "El Gobierno de Navarra destina 3,7 millones a rehabilitar edificios municipales para el alquiler - EFE - Agencia de noticias",
@@ -290,6 +291,26 @@
      "zagolovok": "Lula celebra una Navidad anticipada con recolectores de basura: «Gobierno para ustedes» - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcWdBRUpTQzBLXzZqcFk5RV9Hc0h5OFNaU2drdUw5TG1GMExjeEFzUzRWcnVwa0k3SzRTaWlwTzFlS24tYU12UkFqZjczcEk1QnpONGJGZDZiSnhjT0x0azdseTN0QjhhNFNPdC0wU08xMUtZbTlZNEFsZ3h5d28yT2J3ZzZReWE0Umw0TlFkQ3lpa08zS2RB?oc=5",
      "vremya": "2026-12-18T18:33Z"
+    }
+   ]
+  },
+  {
+   "tema": "Tres voluntarias denunciaron violaciones en Lesbos que una ONG vasca no comunicó para proteger su ayuda a los refugiados",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-18T17:45Z",
+   "poslednee": "2026-12-18T17:45Z",
+   "ssylki": [
+    "https://www.elmundo.es/pais-vasco/2026/12/18/6b255f45fdddff30618b456f.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Tres voluntarias denunciaron violaciones en Lesbos que una ONG vasca no comunicó para proteger su ayuda a los refugiados",
+     "ssylka": "https://www.elmundo.es/pais-vasco/2026/12/18/6b255f45fdddff30618b456f.html",
+     "vremya": "2026-12-18T17:45Z"
     }
    ]
   },
@@ -310,6 +331,26 @@
      "zagolovok": "Aena prevé más de 133.000 vuelos esta Navidad en plena huelga de controladores de Saerco",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/aena-preve-mas-133-000-vuelos-esta-navidad-plena-huelga-controladores-saerco_7075523_0.html",
      "vremya": "2026-12-18T17:44Z"
+    }
+   ]
+  },
+  {
+   "tema": "La número 2 de Marlaska niega avisos del CNI y habla de una situación gestionable en Ceuta - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-18T17:37Z",
+   "poslednee": "2026-12-18T17:37Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GTC1jQ1I0M3JaWU1nSC1ra2luUTY4UXJpdEI5Sy1TbFNoSlpwRjJoeFktOEpXaDM3LXBadnpIR2M0V2NXZk8weXdkZ3BmWGpQdmtSYWhDMmF2M2tYelZIdGpsNmlSbDFLS19nbnJlSGFRbFJiOU4zTQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La número 2 de Marlaska niega avisos del CNI y habla de una situación gestionable en Ceuta - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GTC1jQ1I0M3JaWU1nSC1ra2luUTY4UXJpdEI5Sy1TbFNoSlpwRjJoeFktOEpXaDM3LXBadnpIR2M0V2NXZk8weXdkZ3BmWGpQdmtSYWhDMmF2M2tYelZIdGpsNmlSbDFLS19nbnJlSGFRbFJiOU4zTQ?oc=5",
+     "vremya": "2026-12-18T17:37Z"
     }
    ]
   },
@@ -804,26 +845,6 @@
      "zagolovok": "El ‘número dos’ de Santos Cerdán en el PSOE renuncia al escaño en el Congreso y se despide de la política",
      "ssylka": "https://elpais.com/espana/2026-12-18/el-numero-dos-de-santos-cerdan-en-el-psoe-renuncia-al-escano-en-el-congreso-y-se-despide-de-la-politica.html",
      "vremya": "2026-12-18T13:09Z"
-    }
-   ]
-  },
-  {
-   "tema": "La número 2 de Marlaska niega avisos del CNI y habla de una situación gestionable en Ceuta - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-18T12:50Z",
-   "poslednee": "2026-12-18T12:50Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GTC1jQ1I0M3JaWU1nSC1ra2luUTY4UXJpdEI5Sy1TbFNoSlpwRjJoeFktOEpXaDM3LXBadnpIR2M0V2NXZk8weXdkZ3BmWGpQdmtSYWhDMmF2M2tYelZIdGpsNmlSbDFLS19nbnJlSGFRbFJiOU4zTQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La número 2 de Marlaska niega avisos del CNI y habla de una situación gestionable en Ceuta - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GTC1jQ1I0M3JaWU1nSC1ra2luUTY4UXJpdEI5Sy1TbFNoSlpwRjJoeFktOEpXaDM3LXBadnpIR2M0V2NXZk8weXdkZ3BmWGpQdmtSYWhDMmF2M2tYelZIdGpsNmlSbDFLS19nbnJlSGFRbFJiOU4zTQ?oc=5",
-     "vremya": "2026-12-18T12:50Z"
     }
    ]
   }
