@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-18T13:14Z",
+ "obnovleno": "2026-12-18T13:34Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 9 подходящих из 35 свежих",
-  "RTVE: 2 подходящих из 72 свежих",
-  "El País: 3 подходящих из 25 свежих",
-  "El Mundo: 3 подходящих из 16 свежих",
+  "EFE: 9 подходящих из 34 свежих",
+  "RTVE: 1 подходящих из 94 свежих",
+  "El País: 4 подходящих из 23 свежих",
+  "El Mundo: 3 подходящих из 18 свежих",
   "20minutos: 0 подходящих из 37 свежих",
-  "Europa Press: 1 подходящих из 4 свежих",
+  "Europa Press: 1 подходящих из 7 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
@@ -231,6 +231,34 @@
    ]
   },
   {
+   "tema": "La número 2 de Marlaska niega avisos del CNI y habla de una situación gestionable en Ceuta - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-18T12:40Z",
+   "poslednee": "2026-12-18T12:50Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-numero-dos-interior-niega-avisos-cni-antes-crisis-ceuta-dice-preveia-riesgo-gestionable-20261218134043.html",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GTC1jQ1I0M3JaWU1nSC1ra2luUTY4UXJpdEI5Sy1TbFNoSlpwRjJoeFktOEpXaDM3LXBadnpIR2M0V2NXZk8weXdkZ3BmWGpQdmtSYWhDMmF2M2tYelZIdGpsNmlSbDFLS19nbnJlSGFRbFJiOU4zTQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "La 'número dos' de Interior niega avisos del CNI antes de la crisis de Ceuta y dice que se preveía un riesgo gestionable",
+     "ssylka": "https://www.europapress.es/nacional/noticia-numero-dos-interior-niega-avisos-cni-antes-crisis-ceuta-dice-preveia-riesgo-gestionable-20261218134043.html",
+     "vremya": "2026-12-18T12:40Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La número 2 de Marlaska niega avisos del CNI y habla de una situación gestionable en Ceuta - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GTC1jQ1I0M3JaWU1nSC1ra2luUTY4UXJpdEI5Sy1TbFNoSlpwRjJoeFktOEpXaDM3LXBadnpIR2M0V2NXZk8weXdkZ3BmWGpQdmtSYWhDMmF2M2tYelZIdGpsNmlSbDFLS19nbnJlSGFRbFJiOU4zTQ?oc=5",
+     "vremya": "2026-12-18T12:50Z"
+    }
+   ]
+  },
+  {
    "tema": "Bildu pone a disposición de las izquierdas sus votos para la mesa del Congreso - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
@@ -259,6 +287,46 @@
    ]
   },
   {
+   "tema": "El Supremo frena las indemnizaciones masivas por la reforma de Montoro en el impuesto de hidrocarburos",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-18T13:13Z",
+   "poslednee": "2026-12-18T13:13Z",
+   "ssylki": [
+    "https://elpais.com/economia/2026-12-18/el-supremo-frena-las-indemnizaciones-masivas-por-la-reforma-de-montoro-en-el-impuesto-de-hidrocarburos.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Supremo frena las indemnizaciones masivas por la reforma de Montoro en el impuesto de hidrocarburos",
+     "ssylka": "https://elpais.com/economia/2026-12-18/el-supremo-frena-las-indemnizaciones-masivas-por-la-reforma-de-montoro-en-el-impuesto-de-hidrocarburos.html",
+     "vremya": "2026-12-18T13:13Z"
+    }
+   ]
+  },
+  {
+   "tema": "El ‘número dos’ de Santos Cerdán en el PSOE renuncia al escaño en el Congreso y se despide de la política",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-18T13:09Z",
+   "poslednee": "2026-12-18T13:09Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-18/el-numero-dos-de-santos-cerdan-en-el-psoe-renuncia-al-escano-en-el-congreso-y-se-despide-de-la-politica.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El ‘número dos’ de Santos Cerdán en el PSOE renuncia al escaño en el Congreso y se despide de la política",
+     "ssylka": "https://elpais.com/espana/2026-12-18/el-numero-dos-de-santos-cerdan-en-el-psoe-renuncia-al-escano-en-el-congreso-y-se-despide-de-la-politica.html",
+     "vremya": "2026-12-18T13:09Z"
+    }
+   ]
+  },
+  {
    "tema": "El Consejo de Europa alerta sobre los riesgos de trata en Georgia por los vientres de alquiler - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -282,26 +350,6 @@
      "zagolovok": "El Consejo de Europa alerta sobre los riesgos de trata en Georgia por los vientres de alquiler - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YN0lUMFZzeFdaWEFBSEYtb0gzaWgtMnh3MG1tQWYxZ2R1UF84SXlGNm1VdURVVkRJN25FVnZycXhLSGV4eWE1OEYwUjlhTUdEOU1yeVVtbFRqSFBxMTNQcmtFTXlEQlVpREpPNjVuY0p4TjNvTzlQWg?oc=5",
      "vremya": "2026-12-18T12:51Z"
-    }
-   ]
-  },
-  {
-   "tema": "La número 2 de Marlaska niega avisos del CNI y habla de una situación gestionable en Ceuta - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-18T12:50Z",
-   "poslednee": "2026-12-18T12:50Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GTC1jQ1I0M3JaWU1nSC1ra2luUTY4UXJpdEI5Sy1TbFNoSlpwRjJoeFktOEpXaDM3LXBadnpIR2M0V2NXZk8weXdkZ3BmWGpQdmtSYWhDMmF2M2tYelZIdGpsNmlSbDFLS19nbnJlSGFRbFJiOU4zTQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La número 2 de Marlaska niega avisos del CNI y habla de una situación gestionable en Ceuta - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GTC1jQ1I0M3JaWU1nSC1ra2luUTY4UXJpdEI5Sy1TbFNoSlpwRjJoeFktOEpXaDM3LXBadnpIR2M0V2NXZk8weXdkZ3BmWGpQdmtSYWhDMmF2M2tYelZIdGpsNmlSbDFLS19nbnJlSGFRbFJiOU4zTQ?oc=5",
-     "vremya": "2026-12-18T12:50Z"
     }
    ]
   },
@@ -944,26 +992,6 @@
      "zagolovok": "Un pueblo de Cuenca ofrece una casa por 200 euros de alquiler a una familia que gestione su bar y su tienda",
      "ssylka": "https://www.20minutos.es/castilla-la-mancha/cuenca/un-pueblo-cuenca-ofrece-una-casa-por-200-euros-alquiler-una-familia-que-gestione-su-bar-su-tienda_7075113_0.html",
      "vremya": "2026-12-18T07:45Z"
-    }
-   ]
-  },
-  {
-   "tema": "Un nuevo frente azota 18 provincias con nieve, lluvia, viento o mala mar",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-18T07:28Z",
-   "poslednee": "2026-12-18T07:28Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/18/6b24e08be9cf4a75188b4596.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Un nuevo frente azota 18 provincias con nieve, lluvia, viento o mala mar",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b24e08be9cf4a75188b4596.html",
-     "vremya": "2026-12-18T07:28Z"
     }
    ]
   }
