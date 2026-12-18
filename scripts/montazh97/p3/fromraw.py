@@ -9,10 +9,25 @@ import os as _o
 TH=float(_o.environ.get('TH') or min(-40,max(-56,float(np.percentile(np.convolve(db,np.ones(5)/5,'same'),10))+4))); print('порог',round(TH,1)); MAXP=0.45; KEEP=0.30
 def amin(a,b):
     i0,i1=max(0,int(a*100)),min(len(db)-1,int(b*100)); return (i0+int(np.argmin(db[i0:i1+1])))/100
+# СНАЧАЛА ПАУЗЫ ПО ГРОМКОСТИ РЕЧИ (18.12.2026): фон мигает вокруг TH, и длинная пауза оставалась кусками. Пауза = на 26 дБ тише речи, ≥0.65 с → 0.40 (0.25 после слова, 0.15 до)
+_sm=np.convolve(db,np.ones(5)/5,'same'); TH2=float(np.percentile(_sm,95))-26; _R=[]; _cnt=0
+for rr in R:
+    i,j1=int(rr[0]*100),min(int(rr[1]*100),len(_sm)); c0=rr[0]; f0=0; i00=i
+    while i<j1:
+        if _sm[i]<TH2:
+            j=i
+            while j<j1 and _sm[j]<TH2: j+=1
+            if j-i>=65 and j<j1:
+                if i>i00+5: _R.append([c0,i/100+.25,1,f0])
+                c0=j/100-.15; f0=1; _cnt+=1
+            i=j
+        else: i+=1
+    _R.append([c0,rr[1],1 if len(rr)>2 else 0,f0])
+R=_R; print('паузы по речи: порог',round(TH2,1),'ужато',_cnt)
 keep=[]
 for rr in R:
     s0,e0=rr[0],rr[1]
-    a=amin(s0-0.2,s0+0.02); b=e0 if len(rr)>2 else amin(e0-0.45,e0+0.03)
+    a=s0 if rr[3] else amin(s0-0.2,s0+0.02); b=e0 if rr[2] else amin(e0-0.45,e0+0.03)
     i0,i1=int(a*100),int(b*100); cur=a; i=i0
     while i<i1:
         if db[i]<TH:
@@ -33,21 +48,8 @@ if fs:
     while len(keep)>1 and keep[0][1]-keep[0][0]<0.1: keep.pop(0); keep[0][0]=max(keep[0][0],fs[0]/100-0.15)
 if ls:
     lim=ls[-1]/100+0.20
-    if len(R[-1])>2: lim=max(lim,R[-1][1])
+    if R[-1][2]: lim=max(lim,R[-1][1])
     keep=[k for k in keep if k[0]<lim-0.05]; keep[-1][1]=min(keep[-1][1],lim)
-# ВТОРОЙ ПРОХОД (18.12.2026): пауза слышна, но фон выше порога TH — ужимаем ≥0.65 с до 0.40 (0.25 после слова, 0.15 до)
-_sm=np.convolve(db,np.ones(5)/5,'same'); TH2=float(np.percentile(_sm,95))-26; _k2=[]; _cnt=0
-for x,y in keep:
-    i,j1=int(x*100),int(y*100); c0=x
-    while i<j1:
-        if _sm[i]<TH2:
-            j=i
-            while j<j1 and _sm[j]<TH2: j+=1
-            if j-i>=65 and i>int(x*100) and j<j1: _k2.append([c0,i/100+.25]); c0=j/100-.15; _cnt+=1
-            i=j
-        else: i+=1
-    _k2.append([c0,y])
-keep=_k2; print('второй проход: порог',round(TH2,1),'ужато пауз',_cnt)
 print('кусков',len(keep),'длина',round(sum(y-x for x,y in keep),2))
 tm='zscale=t=linear:npl=250,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=2,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,eq=contrast=1.06:saturation=1.15,'
 trc=subprocess.check_output(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=color_transfer','-of','csv=p=0',src]).decode().strip().strip(',').strip()
