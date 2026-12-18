@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+18.12 Шторм Диана | https://kalmykovgroup.com/novosti/2026-12-18-na-vyhodnyh-po-ispanii-proydet-shtorm-diana-na-severe-volny | полная
 18.12 Рождественский ужин дороже всех в Европе | https://kalmykovgroup.com/novosti/2026-12-18-rozhdestvenskiy-uzhin-v-ispanii-samyy-dorogoy-v-evrope-89-na | полная
 17.12 Регуляризация полмиллиона новых работников | https://kalmykovgroup.com/novosti/2026-12-17-posle-regulyarizatsii-ofitsialno-rabotayut-544-810-chelovek | полная
 17.12 Ставка ЕЦБ | https://kalmykovgroup.com/novosti/2026-12-17-etsb-podnyal-stavku-do-2-75-tretiy-raz-za-2026-god | полная
@@ -38,4 +39,3 @@
 04.12 Рождественский стол дороже | https://kalmykovgroup.com/novosti/2026-12-04-produkty-k-rozhdestvu-za-god-podorozhali-na-8-6-silnee-vsego | коротко
 03.12 Срок на операцию по закону | https://kalmykovgroup.com/novosti/2026-12-03-u-ocheredi-na-operatsiyu-est-predelnyy-srok-i-o-nem-malo-kto | полная
 03.12 Бензин минус 6 центов | https://kalmykovgroup.com/novosti/2026-12-03-litr-benzina-za-nedelyu-podeshevel-na-6-tsentov-uzhe-1-497 | коротко
-03.12 Новая аренда плюс 6 процентов | https://kalmykovgroup.com/novosti/2026-12-03-snyat-novuyu-kvartiru-za-god-stalo-dorozhe-na-6 | полная
