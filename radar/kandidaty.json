@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-18T10:52Z",
+ "obnovleno": "2026-12-18T11:13Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 26 свежих",
-  "RTVE: 4 подходящих из 87 свежих",
-  "El País: 3 подходящих из 12 свежих",
-  "El Mundo: 4 подходящих из 16 свежих",
-  "20minutos: 5 подходящих из 33 свежих",
-  "Europa Press: 3 подходящих из 5 свежих",
-  "Expansión: 2 подходящих из 5 свежих"
+  "EFE: 3 подходящих из 24 свежих",
+  "RTVE: 7 подходящих из 98 свежих",
+  "El País: 5 подходящих из 12 свежих",
+  "El Mundo: 3 подходящих из 14 свежих",
+  "20minutos: 5 подходящих из 31 свежих",
+  "Europa Press: 1 подходящих из 1 свежих",
+  "Expansión: 3 подходящих из 6 свежих"
  ],
  "temy": [
   {
@@ -67,6 +67,42 @@
      "zagolovok": "El juez Pedraz investiga presuntas irregularidades por la Ley de Nietos en el consulado de México - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa3RrSnFkYURZQzZDZmNtaXNMRHhlLXkyUWFtNk9rcGFuZVhXTHRRbnowWUVYSVBtZzQwVEp1NHYwbG5pcVlaU0JZWVdPdFJkUWc2Q2lYVXlKTDBSSG8ySWRUZGljQjNMNjdTV3VMY1dVNk5Ub2tadjkwMnZBaTdSblY1YWNpdW5mLVRGRkQzWVhKV0VydjVieGFybmV4N2ExQzVQUXQ1dzdFMkZ6YmdB?oc=5",
      "vremya": "2026-12-18T09:40Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Banco de España prevé un freno suave del PIB en 2027, con inflación más moderada",
+   "izdaniy": 3,
+   "izdaniya": [
+    "El País",
+    "Europa Press",
+    "Expansión"
+   ],
+   "pervoe": "2026-12-18T11:00Z",
+   "poslednee": "2026-12-18T11:00Z",
+   "ssylki": [
+    "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
+    "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion-20261218120052.html",
+    "https://www.expansion.com/economia/2026/12/18/banco-espana-preve-freno-suave-pib-2027-inflacion-moderada.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
+     "ssylka": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
+     "vremya": "2026-12-18T11:00Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Banco de España mantiene en el 2,6% y el 2,2% el PIB para 2026 y 2027 y mejora su estimación de inflación",
+     "ssylka": "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion-20261218120052.html",
+     "vremya": "2026-12-18T11:00Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "El Banco de España prevé un freno suave del PIB en 2027, con inflación más moderada",
+     "ssylka": "https://www.expansion.com/economia/2026/12/18/banco-espana-preve-freno-suave-pib-2027-inflacion-moderada.html",
+     "vremya": "2026-12-18T11:00Z"
     }
    ]
   },
@@ -163,6 +199,66 @@
    ]
   },
   {
+   "tema": "Ayuso aprueba sus últimos presupuestos antes de las elecciones tras ausentarse del debate para firmar ejemplares de su libro",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-18T11:08Z",
+   "poslednee": "2026-12-18T11:08Z",
+   "ssylki": [
+    "https://elpais.com/espana/madrid/2026-12-18/ayuso-aprueba-sus-ultimos-presupuestos-antes-de-las-elecciones-tras-ausentarse-del-debate-para-firmar-ejemplares-de-su-libro.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Ayuso aprueba sus últimos presupuestos antes de las elecciones tras ausentarse del debate para firmar ejemplares de su libro",
+     "ssylka": "https://elpais.com/espana/madrid/2026-12-18/ayuso-aprueba-sus-ultimos-presupuestos-antes-de-las-elecciones-tras-ausentarse-del-debate-para-firmar-ejemplares-de-su-libro.html",
+     "vremya": "2026-12-18T11:08Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Banco de España revisa al alza el déficit público de 2026 por las últimas medidas electorales del Gobierno",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-18T11:00Z",
+   "poslednee": "2026-12-18T11:00Z",
+   "ssylki": [
+    "https://www.elmundo.es/economia/2026/12/18/6b242370fc6c83b5578b45ab.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Banco de España revisa al alza el déficit público de 2026 por las últimas medidas electorales del Gobierno",
+     "ssylka": "https://www.elmundo.es/economia/2026/12/18/6b242370fc6c83b5578b45ab.html",
+     "vremya": "2026-12-18T11:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Banco de España rebaja sus previsiones de inflación al 3,2% el año que viene y mantiene el crecimiento",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-18T11:00Z",
+   "poslednee": "2026-12-18T11:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-rebaja-sus-previsiones-inflacion-3-2-ano-que-viene-mantiene-crecimiento-2-2_7075022_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Banco de España rebaja sus previsiones de inflación al 3,2% el año que viene y mantiene el crecimiento",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-rebaja-sus-previsiones-inflacion-3-2-ano-que-viene-mantiene-crecimiento-2-2_7075022_0.html",
+     "vremya": "2026-12-18T11:00Z"
+    }
+   ]
+  },
+  {
    "tema": "Asociación Punto Omega alerta sobre la presión estética y el algoritmo en su short de #ClickConSentido - EFE Comunica",
    "izdaniy": 1,
    "izdaniya": [
@@ -183,6 +279,53 @@
    ]
   },
   {
+   "tema": "🔸Los negociadores del Gobierno en funciones, PP y Vox cierran una primera reunión \"cordial y productiva\" y acuerdan volver a verse el martes. - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-18T09:49Z",
+   "poslednee": "2026-12-18T10:26Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUUh3dkpJdWZoUUR1aE43UHM5T1cycGQ1anpkZENtUVFGbERldTZ1c1lSWUd5TzZjV1M0UDgzU0xKZ2JyZUxpRUNHaTFrWDJ4MngxdFNveXhRWmJvQkNzbXN5WkdRbV9FUHdFNUtuLWpOM2EyemJoMmpIem1nTGNhZWk1MmkyT1BHYlIxOF9GSnJtTTNiSWFnTmlwSzcydzFGRW1nYzFmOTBvWkVsVlJzd1N0WV9zZTA3cHJBdW92Z0pvUjVuYTkwdlFRbDB6YlVMVmI4dmt0TQ?oc=5",
+    "https://news.google.com/rss/articles/CBMioAJBVV95cUxOMTZ4MXdSQlFGbmJYcjQ4NnBFSFV4UnI2MWcxSTdmcXR6VE5VVjM4MDhRM1p5UHF1Ti1yNl9mYXI5RExzaHVkWWVIbHVfMXltYVVVZC05bHktU1lDSWdxRjRWbnRfc0owR3BTclVkSVBBcF9NdGZEbXpYYmp1ajJybHBNdXlQV1dqMzhKY3NicDJIYkwwaGVaMVVkZHZBRzdIYk92dGtJM3BUajVOTjlyY2FQR0Y4dTJia0R2eER0ZC1OcTAxTUotdExFbFFvY2R3eGRCYV9lb0djbjVkQmNpeVdzcHdUMzNwcF9Ram50SHJHOE5yRWU4SUlJMTFoT2JEOHY3QV8zQXpObkR2aDI0blhRQ3BnRkc1bnNiRFdRTzA?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Elma Saiz, portavoz del Gobierno en funciones, insiste en la inocencia del exfiscal general del Estado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUUh3dkpJdWZoUUR1aE43UHM5T1cycGQ1anpkZENtUVFGbERldTZ1c1lSWUd5TzZjV1M0UDgzU0xKZ2JyZUxpRUNHaTFrWDJ4MngxdFNveXhRWmJvQkNzbXN5WkdRbV9FUHdFNUtuLWpOM2EyemJoMmpIem1nTGNhZWk1MmkyT1BHYlIxOF9GSnJtTTNiSWFnTmlwSzcydzFGRW1nYzFmOTBvWkVsVlJzd1N0WV9zZTA3cHJBdW92Z0pvUjVuYTkwdlFRbDB6YlVMVmI4dmt0TQ?oc=5",
+     "vremya": "2026-12-18T09:49Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔸Los negociadores del Gobierno en funciones, PP y Vox cierran una primera reunión \"cordial y productiva\" y acuerdan volver a verse el martes. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOMTZ4MXdSQlFGbmJYcjQ4NnBFSFV4UnI2MWcxSTdmcXR6VE5VVjM4MDhRM1p5UHF1Ti1yNl9mYXI5RExzaHVkWWVIbHVfMXltYVVVZC05bHktU1lDSWdxRjRWbnRfc0owR3BTclVkSVBBcF9NdGZEbXpYYmp1ajJybHBNdXlQV1dqMzhKY3NicDJIYkwwaGVaMVVkZHZBRzdIYk92dGtJM3BUajVOTjlyY2FQR0Y4dTJia0R2eER0ZC1OcTAxTUotdExFbFFvY2R3eGRCYV9lb0djbjVkQmNpeVdzcHdUMzNwcF9Ram50SHJHOE5yRWU4SUlJMTFoT2JEOHY3QV8zQXpObkR2aDI0blhRQ3BnRkc1bnNiRFdRTzA?oc=5",
+     "vremya": "2026-12-18T10:26Z"
+    }
+   ]
+  },
+  {
+   "tema": "🤔 ¿Por qué el cantante niega que le asaltaran violentamente? - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-18T10:23Z",
+   "poslednee": "2026-12-18T10:23Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uRThnVmhPMk5ndXd3ZFVNamRwbnJ1NzlpYURVZXBRRmJ6LVpRd200ZzhRc3RtX2xlNTdmYU5yeW16TE1zU2Qybm1sZnZzNV9jd1l3RzhMem00SllOWDVLdTBlRm5WX0NkYWFFTnVGaXY1cFdaVU9iT1hNT3ZaamM?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "🤔 ¿Por qué el cantante niega que le asaltaran violentamente? - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uRThnVmhPMk5ndXd3ZFVNamRwbnJ1NzlpYURVZXBRRmJ6LVpRd200ZzhRc3RtX2xlNTdmYU5yeW16TE1zU2Qybm1sZnZzNV9jd1l3RzhMem00SllOWDVLdTBlRm5WX0NkYWFFTnVGaXY1cFdaVU9iT1hNT3ZaamM?oc=5",
+     "vremya": "2026-12-18T10:23Z"
+    }
+   ]
+  },
+  {
    "tema": "La Aemet prevé un «temporal extraordinario» este fin de semana por la borrasca Diana - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -199,6 +342,26 @@
      "zagolovok": "La Aemet prevé un «temporal extraordinario» este fin de semana por la borrasca Diana - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORzBxSWtNVjJ6WkpXMFZnYmZJUmFsZmRhZ21XaVA1Zm9SRmlUZ0dRd0tLQzM0TEJ4cGpPU3NnbkVKZTVDRkZrcFlORzA2Y1FVUkdaRHpfZFl6bkFCdWVGUnFNaGRweS1JRTFqRnd1ZlNmMGdPU21BdkI3b2g2N003QWhIV192MmUxZ2pVSXZqc0w?oc=5",
      "vremya": "2026-12-18T10:18Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno de Japón revisa su estrategia de defensa y preparará al país para un conflicto prolongado - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-18T10:15Z",
+   "poslednee": "2026-12-18T10:15Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMzBsZUlXOVBrSTVycC1VMS1fRlVxeGdwZ3hKZllsSUpVRm9zM3hBU216TTVaTkROdjR0eE9oME1yYk1fVU9FVml4bEdEX2FJY1RHUi1HamdLRzJKNy1WYzFSVmxHbDlHVlhSXzEzMFkxUTBWRE1qWG9ObFZBRGVncVdnZk1zRF9iQ3dOQ1NDd0c2ZUtNZkx3UGlWd1JHLXVOZnozNm1GWUNJTy1YT2ZraWhhTmJCaEk5UmpBWkQ4WXV4ZWl0RnVRa3hZekhYakxRaFJv?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno de Japón revisa su estrategia de defensa y preparará al país para un conflicto prolongado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMzBsZUlXOVBrSTVycC1VMS1fRlVxeGdwZ3hKZllsSUpVRm9zM3hBU216TTVaTkROdjR0eE9oME1yYk1fVU9FVml4bEdEX2FJY1RHUi1HamdLRzJKNy1WYzFSVmxHbDlHVlhSXzEzMFkxUTBWRE1qWG9ObFZBRGVncVdnZk1zRF9iQ3dOQ1NDd0c2ZUtNZkx3UGlWd1JHLXVOZnozNm1GWUNJTy1YT2ZraWhhTmJCaEk5UmpBWkQ4WXV4ZWl0RnVRa3hZekhYakxRaFJv?oc=5",
+     "vremya": "2026-12-18T10:15Z"
     }
    ]
   },
@@ -259,26 +422,6 @@
      "zagolovok": "Mercadona destina 1.300 millones para subir un 6,5% el sueldo, actualizar el IPC y pagar primas a su plantilla",
      "ssylka": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html",
      "vremya": "2026-12-18T09:52Z"
-    }
-   ]
-  },
-  {
-   "tema": "Elma Saiz, portavoz del Gobierno en funciones, insiste en la inocencia del exfiscal general del Estado - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T09:49Z",
-   "poslednee": "2026-12-18T09:49Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUUh3dkpJdWZoUUR1aE43UHM5T1cycGQ1anpkZENtUVFGbERldTZ1c1lSWUd5TzZjV1M0UDgzU0xKZ2JyZUxpRUNHaTFrWDJ4MngxdFNveXhRWmJvQkNzbXN5WkdRbV9FUHdFNUtuLWpOM2EyemJoMmpIem1nTGNhZWk1MmkyT1BHYlIxOF9GSnJtTTNiSWFnTmlwSzcydzFGRW1nYzFmOTBvWkVsVlJzd1N0WV9zZTA3cHJBdW92Z0pvUjVuYTkwdlFRbDB6YlVMVmI4dmt0TQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Elma Saiz, portavoz del Gobierno en funciones, insiste en la inocencia del exfiscal general del Estado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUUh3dkpJdWZoUUR1aE43UHM5T1cycGQ1anpkZENtUVFGbERldTZ1c1lSWUd5TzZjV1M0UDgzU0xKZ2JyZUxpRUNHaTFrWDJ4MngxdFNveXhRWmJvQkNzbXN5WkdRbV9FUHdFNUtuLWpOM2EyemJoMmpIem1nTGNhZWk1MmkyT1BHYlIxOF9GSnJtTTNiSWFnTmlwSzcydzFGRW1nYzFmOTBvWkVsVlJzd1N0WV9zZTA3cHJBdW92Z0pvUjVuYTkwdlFRbDB6YlVMVmI4dmt0TQ?oc=5",
-     "vremya": "2026-12-18T09:49Z"
     }
    ]
   },
