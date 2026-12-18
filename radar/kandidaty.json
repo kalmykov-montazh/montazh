@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-18T07:10Z",
+ "obnovleno": "2026-12-18T07:30Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 11 свежих",
-  "RTVE: 2 подходящих из 31 свежих",
-  "El País: 0 подходящих из 5 свежих",
-  "El Mundo: 0 подходящих из 0 свежих",
+  "EFE: 2 подходящих из 14 свежих",
+  "RTVE: 1 подходящих из 43 свежих",
+  "El País: 0 подходящих из 3 свежих",
+  "El Mundo: 1 подходящих из 1 свежих",
   "20minutos: 0 подходящих из 18 свежих",
-  "Europa Press: 0 подходящих из 1 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -36,6 +36,26 @@
      "zagolovok": "Al menos tres muertos y ocho heridos en Lugansk por un ataque ucraniano a un monovolumen - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVVUVXYW5JRnVZWk9BMzZDaGRNYUJCdzRvRmZNX3FrWm5ObmFPclhyTVJLTm9jWTVic2RLc19KbVR6TTlFT2dxNW4wZW5yQV9oYW9sUmtDb04tN1NWanZ2OWcwNA?oc=5",
      "vremya": "2026-12-18T06:46Z"
+    }
+   ]
+  },
+  {
+   "tema": "Un nuevo frente azota 18 provincias con nieve, lluvia, viento o mala mar",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-18T07:28Z",
+   "poslednee": "2026-12-18T07:28Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/18/6b24e08be9cf4a75188b4596.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Un nuevo frente azota 18 provincias con nieve, lluvia, viento o mala mar",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b24e08be9cf4a75188b4596.html",
+     "vremya": "2026-12-18T07:28Z"
     }
    ]
   },
