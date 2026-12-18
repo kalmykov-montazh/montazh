@@ -331,6 +331,8 @@ def main():
                     ang = [3, -3, 2.5, -2.5][key_[2] % 4]
                     if kartochki.is_card(k):  # карточка-цифра, срок, столбики, список
                         q_ = kartochki.place(k, int(FB[1] - FB[3] * 0.42) if FB else 520)
+                        if FB and FB[2] < 300 and not 0.33 < (FB[0] + FB[2] / 2) / W < 0.64:  # лицо в маленьком окошке: карточка во всю величину под окошком (18.12.2026)
+                            im_ = kartochki.make(k); im_ = im_.resize((int(im_.width * min(1, 1000 / im_.width)), int(im_.height * min(1, 1000 / im_.width)))); q_ = (im_, (W - im_.width) // 2, int(FB[1] + FB[3] * 1.95))
                         if q_ is None: print('карточка: места нет, пропуск', k); q_ = (None, 0, 0)
                         pc, x_, y_ = q_
                     else: pc, x_, y_ = place_card(imgs_raw[k], ang, key_[2], FB)

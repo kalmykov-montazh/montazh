@@ -67,12 +67,21 @@ HD=(h1-h0)/1.2; T0=HD+0.12
 BL=sum(b-a for a,b in body)+G*(len(body)-1)
 TE=T0+BL+IN.get('end_gap',0.12); TT=TE+ED+0.6
 # --- тело кусками (экономно по памяти), паузы стоп-кадром, тёплый LUT 35%
+def mklut(k):  # тёплый цвет сразу нужной силы одной таблицей (быстрее, чем split+blend)
+    if not k: return ''
+    o=f'/tmp/warm_{k}.cube'
+    if not os.path.exists(o):
+        L=open('/home/claude/repo/hf/luts/warm.cube').read().split('\n'); R=[l for l in L if l and (l[0].isdigit() or l[0]=='-')]; n=round(len(R)**(1/3)); out=[l for l in L if l.startswith('LUT_3D')]
+        for i,l in enumerate(R):
+            v=list(map(float,l.split())); idn=(i%n/(n-1),i//n%n/(n-1),i//n//n/(n-1)); out.append(' '.join(f'{k*a+(1-k)*b:.6f}' for a,b in zip(v,idn)))
+        open(o,'w').write('\n'.join(out)+'\n')
+    return f',lut3d={o}'
 if not WO and not os.environ.get('NOBODY'):
     parts=[]
     for i,(a,b) in enumerate(body):
         pad=f",tpad=stop_mode=clone:stop_duration={G}" if i<len(body)-1 else ""
         o=f'{d}/_b{i}.mp4'; parts.append(os.path.abspath(o))
-        run('ffmpeg','-v','error','-y','-ss',str(a),'-to',str(b),'-i',f'{d}/osnova.mp4','-filter_complex',f"[0:v]setpts=PTS-STARTPTS{pad},split[x][y];[y]lut3d=/home/claude/repo/hf/luts/warm.cube[z];[x][z]blend=all_mode=normal:all_opacity={IN.get('lut',0.35)},deband,fps=30[vo]",'-map','[vo]','-c:v','libx264','-preset','veryfast','-crf','16','-pix_fmt','yuv420p','-threads','2',o)
+        run('ffmpeg','-v','error','-y','-ss',str(a),'-to',str(b),'-i',f'{d}/osnova.mp4','-filter_complex',f"[0:v]setpts=PTS-STARTPTS{pad}{mklut(IN.get('lut',0.35))},deband,fps=30[vo]",'-map','[vo]','-c:v','libx264','-preset','veryfast','-crf','16','-pix_fmt','yuv420p','-threads','2',o)
     open(f'{d}/_b.txt','w').write(''.join(f"file '{p}'\n" for p in parts))
     run('ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',f'{d}/_b.txt','-c','copy',f'{d}/body.mp4')
 # --- слова для субтитров: правильный текст (in.json texts) по времени слов whisper.cpp

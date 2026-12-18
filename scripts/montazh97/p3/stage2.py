@@ -13,10 +13,14 @@ bro=[]; j=0; last=T0+0.4
 for anc,img in IN['broll']:
     for q in range(j,len(B)):
         if B[q]['w'].lower().startswith(anc.lower().rstrip('.,?')) and B[q]['s']>=last:
-            a=B[q]['s']; b=a+(3.0 if kartochki.is_card(img) else 2.0)
-            if b>TE-0.6: break
-            if not (b<sa-0.3 or a>sa+DUR+0.3):
-                break
+            a=B[q]['s']; dd=3.0 if kartochki.is_card(img) else 2.0; w0=a
+            if a+dd>sa-0.3 and a<sa+DUR+0.3:  # пересекается с плашкой — чуть раньше или сразу после неё (18.12.2026)
+                if sa+DUR+0.35-a<=2.8: a=sa+DUR+0.35
+                elif sa-0.35-dd>=max(last,a-1.8): a=sa-0.35-dd
+                else: break
+            if a+dd>TE-0.5: a=TE-0.5-dd
+            if a<last or a<w0-2.6: break
+            b=a+dd
             bro.append([round(a,2),round(b,2),img]); last=b+1.2; j=q+1; break
 cfg={"words":f"{d}/words_final.json","body":f"{d}/body.mp4","audio":f"{d}/audio.wav","out":f"{d}/out.mp4","logo":"kg_big.png",
  "body_start":T0,"end_start":TE,"total":T['total'],"key":IN['key'],"hook_title":IN['hook_title'],"hook_sub":IN['hook_sub'],
