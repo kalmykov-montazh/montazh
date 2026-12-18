@@ -788,7 +788,7 @@ def choose_groups(available, topic, day, region=None, lang='ru', ua_skip=False):
         out = [n for n in available if n in reg and n not in used_today and n not in taken
                and reg[n]['тип'] == typ and _status(reg[n], today) == status
                and reg[n].get('жанр', 'интересное') in genres
-               and ((reg[n].get('язык') == 'ua') if lang == 'ua' else not (ua_skip and reg[n].get('язык') == 'ua'))
+               and ((reg[n].get('язык') == 'ua') if lang == 'ua' else reg[n].get('язык') != 'ua')   # 18.12.2026, Евгений: русский пост в украинские группы не идёт никогда, нет украинской версии — пост туда не попадает
                and _days_since(reg[n], today) >= _cooldown(reg[n], typ, relax)
                and _likes_ok(reg[n], day, today)]
         def key(n):
