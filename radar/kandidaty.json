@@ -1,31 +1,35 @@
 {
- "obnovleno": "2026-12-18T09:31Z",
+ "obnovleno": "2026-12-18T09:52Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "EFE: 0 подходящих из 0 свежих",
-  "RTVE: 1 подходящих из 67 свежих",
-  "El País: 2 подходящих из 10 свежих",
-  "El Mundo: 6 подходящих из 13 свежих",
-  "20minutos: 4 подходящих из 28 свежих",
+  "EFE: 4 подходящих из 23 свежих",
+  "RTVE: 3 подходящих из 71 свежих",
+  "El País: 2 подходящих из 12 свежих",
+  "El Mundo: 6 подходящих из 15 свежих",
+  "20minutos: 5 подходящих из 27 свежих",
   "Europa Press: 3 подходящих из 8 свежих",
-  "Expansión: 1 подходящих из 2 свежих"
+  "Expansión: 2 подходящих из 3 свежих"
  ],
  "temy": [
   {
-   "tema": "La Audiencia Nacional abre una causa penal por irregularidades en la aplicación de la 'ley de nietos' en México",
-   "izdaniy": 3,
+   "tema": "El juez Pedraz investiga presuntas irregularidades por la Ley de Nietos en el consulado de México - EFE - Agencia de noticias",
+   "izdaniy": 5,
    "izdaniya": [
+    "20minutos",
+    "EFE",
     "El Mundo",
     "El País",
     "Europa Press"
    ],
    "pervoe": "2026-12-18T08:02Z",
-   "poslednee": "2026-12-18T09:03Z",
+   "poslednee": "2026-12-18T09:40Z",
    "ssylki": [
     "https://elpais.com/espana/2026-12-18/la-audiencia-nacional-abre-diligencias-por-irregularidades-en-la-aplicacion-de-la-ley-de-nietos-en-el-consulado-de-mexico.html",
     "https://www.europapress.es/nacional/noticia-audiencia-nacional-investiga-presuntas-irregularidades-mexico-ley-nietos-20261218100124.html",
-    "https://www.elmundo.es/espana/2026/12/18/6b24f04621efa0d85e8b459f.html"
+    "https://www.elmundo.es/espana/2026/12/18/6b24f04621efa0d85e8b459f.html",
+    "https://www.20minutos.es/nacional/juez-pedraz-investiga-posible-prevaricacion-administrativa-falsedad-las-votaciones-mexico-por-ley-nietos_7075187_0.html",
+    "https://www.20minutos.es/nacional/juez-pedraz-investiga-posible-prevaricacion-administrativa-falsedad-las-votaciones-mexico-por-ley-nietos_7075187_0.html",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa3RrSnFkYURZQzZDZmNtaXNMRHhlLXkyUWFtNk9rcGFuZVhXTHRRbnowWUVYSVBtZzQwVEp1NHYwbG5pcVlaU0JZWVdPdFJkUWc2Q2lYVXlKTDBSSG8ySWRUZGljQjNMNjdTV3VMY1dVNk5Ub2tadjkwMnZBaTdSblY1YWNpdW5mLVRGRkQzWVhKV0VydjVieGFybmV4N2ExQzVQUXQ1dzdFMkZ6YmdB?oc=5"
    ],
    "zametki": [
     {
@@ -45,21 +49,41 @@
      "zagolovok": "La Audiencia Nacional abre una causa penal por irregularidades en la aplicación de la 'ley de nietos' en México",
      "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b24f04621efa0d85e8b459f.html",
      "vremya": "2026-12-18T09:03Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El juez Pedraz investiga si hubo prevaricación administrativa y falsedad en la concesión de nacionalidad española en México por la 'ley de nietos'",
+     "ssylka": "https://www.20minutos.es/nacional/juez-pedraz-investiga-posible-prevaricacion-administrativa-falsedad-las-votaciones-mexico-por-ley-nietos_7075187_0.html",
+     "vremya": "2026-12-18T09:29Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El juez Pedraz investiga posible prevaricación administrativa y falsedad en la concesión de nacionalidad en México por la 'ley de nietos'",
+     "ssylka": "https://www.20minutos.es/nacional/juez-pedraz-investiga-posible-prevaricacion-administrativa-falsedad-las-votaciones-mexico-por-ley-nietos_7075187_0.html",
+     "vremya": "2026-12-18T09:29Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El juez Pedraz investiga presuntas irregularidades por la Ley de Nietos en el consulado de México - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa3RrSnFkYURZQzZDZmNtaXNMRHhlLXkyUWFtNk9rcGFuZVhXTHRRbnowWUVYSVBtZzQwVEp1NHYwbG5pcVlaU0JZWVdPdFJkUWc2Q2lYVXlKTDBSSG8ySWRUZGljQjNMNjdTV3VMY1dVNk5Ub2tadjkwMnZBaTdSblY1YWNpdW5mLVRGRkQzWVhKV0VydjVieGFybmV4N2ExQzVQUXQ1dzdFMkZ6YmdB?oc=5",
+     "vremya": "2026-12-18T09:40Z"
     }
    ]
   },
   {
-   "tema": "La firma de hipotecas cae casi un 20 % en octubre, hasta las 41.626 operaciones - EFE - Agencia de noticias",
-   "izdaniy": 2,
+   "tema": "La firma de hipotecas se hunde un 20% en octubre - RTVE.es",
+   "izdaniy": 3,
    "izdaniya": [
     "EFE",
-    "El País"
+    "El País",
+    "RTVE"
    ],
    "pervoe": "2026-12-18T08:11Z",
-   "poslednee": "2026-12-18T08:14Z",
+   "poslednee": "2026-12-18T09:35Z",
    "ssylki": [
     "https://elpais.com/economia/vivienda/2026-12-18/la-firma-de-hipotecas-cae-un-20-en-octubre-y-confirma-el-frenazo-del-mercado-inmobiliario.html",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFVuYURFeDNOQzVvTE1XWkNNYUdHY0pPdlNVcmRpbjM5eG4yQnVfNk5McGtZVm5VUVBxS282S0VDbkZWT3Y4bmtlZEIxTzNENEM0cURlUm9IOXZja1gyRjF4Mm11S2JCZm9kVS05ZVRpTHlOSjhBd3dTMnRnWXhOdzdzdVlmT3BaZDN2RWNHd2loMkw3RC03cmstWnBIQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFVuYURFeDNOQzVvTE1XWkNNYUdHY0pPdlNVcmRpbjM5eG4yQnVfNk5McGtZVm5VUVBxS282S0VDbkZWT3Y4bmtlZEIxTzNENEM0cURlUm9IOXZja1gyRjF4Mm11S2JCZm9kVS05ZVRpTHlOSjhBd3dTMnRnWXhOdzdzdVlmT3BaZDN2RWNHd2loMkw3RC03cmstWnBIQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5"
    ],
    "zametki": [
     {
@@ -73,6 +97,12 @@
      "zagolovok": "La firma de hipotecas cae casi un 20 % en octubre, hasta las 41.626 operaciones - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFVuYURFeDNOQzVvTE1XWkNNYUdHY0pPdlNVcmRpbjM5eG4yQnVfNk5McGtZVm5VUVBxS282S0VDbkZWT3Y4bmtlZEIxTzNENEM0cURlUm9IOXZja1gyRjF4Mm11S2JCZm9kVS05ZVRpTHlOSjhBd3dTMnRnWXhOdzdzdVlmT3BaZDN2RWNHd2loMkw3RC03cmstWnBIQQ?oc=5",
      "vremya": "2026-12-18T08:14Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "La firma de hipotecas se hunde un 20% en octubre - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5",
+     "vremya": "2026-12-18T09:35Z"
     }
    ]
   },
@@ -105,6 +135,53 @@
    ]
   },
   {
+   "tema": "Elma Saiz, portavoz del Gobierno en funciones, insiste en la inocencia del exfiscal general del Estado - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-18T09:49Z",
+   "poslednee": "2026-12-18T09:49Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUUh3dkpJdWZoUUR1aE43UHM5T1cycGQ1anpkZENtUVFGbERldTZ1c1lSWUd5TzZjV1M0UDgzU0xKZ2JyZUxpRUNHaTFrWDJ4MngxdFNveXhRWmJvQkNzbXN5WkdRbV9FUHdFNUtuLWpOM2EyemJoMmpIem1nTGNhZWk1MmkyT1BHYlIxOF9GSnJtTTNiSWFnTmlwSzcydzFGRW1nYzFmOTBvWkVsVlJzd1N0WV9zZTA3cHJBdW92Z0pvUjVuYTkwdlFRbDB6YlVMVmI4dmt0TQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Elma Saiz, portavoz del Gobierno en funciones, insiste en la inocencia del exfiscal general del Estado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUUh3dkpJdWZoUUR1aE43UHM5T1cycGQ1anpkZENtUVFGbERldTZ1c1lSWUd5TzZjV1M0UDgzU0xKZ2JyZUxpRUNHaTFrWDJ4MngxdFNveXhRWmJvQkNzbXN5WkdRbV9FUHdFNUtuLWpOM2EyemJoMmpIem1nTGNhZWk1MmkyT1BHYlIxOF9GSnJtTTNiSWFnTmlwSzcydzFGRW1nYzFmOTBvWkVsVlJzd1N0WV9zZTA3cHJBdW92Z0pvUjVuYTkwdlFRbDB6YlVMVmI4dmt0TQ?oc=5",
+     "vremya": "2026-12-18T09:49Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Seguridad Social reconoce una pensión a quien cotizó al menos 1.800 días antes de 1967, aunque no llegue a los 15 años cotizados: así es la pensión del SOVI",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Expansión"
+   ],
+   "pervoe": "2026-12-18T09:22Z",
+   "poslednee": "2026-12-18T09:43Z",
+   "ssylki": [
+    "https://www.expansion.com/economia/2026/12/18/trabajador-56-anos-queda-paro-sigue-pagando-seguridad-social-bolsillo-convenio-especial-protege-pension-jubilacion.html",
+    "https://www.expansion.com/economia/2026/12/18/seguridad-social-reconoce-pension-cotizo-1-800-dias-1967-llegue-15-anos-cotizados-asi-pension-sovi.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Expansión",
+     "zagolovok": "Un trabajador de 56 años se queda sin paro y sigue pagando a la Seguridad Social de su bolsillo: el convenio especial que protege su pensión de jubilación",
+     "ssylka": "https://www.expansion.com/economia/2026/12/18/trabajador-56-anos-queda-paro-sigue-pagando-seguridad-social-bolsillo-convenio-especial-protege-pension-jubilacion.html",
+     "vremya": "2026-12-18T09:22Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "La Seguridad Social reconoce una pensión a quien cotizó al menos 1.800 días antes de 1967, aunque no llegue a los 15 años cotizados: así es la pensión del SOVI",
+     "ssylka": "https://www.expansion.com/economia/2026/12/18/seguridad-social-reconoce-pension-cotizo-1-800-dias-1967-llegue-15-anos-cotizados-asi-pension-sovi.html",
+     "vremya": "2026-12-18T09:43Z"
+    }
+   ]
+  },
+  {
    "tema": "La Fiscalía Europea pedirá al Congreso autorización para investigar también al diputado nacional de Vox José María Sánchez García por su contratación con fondos de la UE",
    "izdaniy": 1,
    "izdaniya": [
@@ -121,26 +198,6 @@
      "zagolovok": "La Fiscalía Europea pedirá al Congreso autorización para investigar también al diputado nacional de Vox José María Sánchez García por su contratación con fondos de la UE",
      "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
      "vremya": "2026-12-18T09:27Z"
-    }
-   ]
-  },
-  {
-   "tema": "Un trabajador de 56 años se queda sin paro y sigue pagando a la Seguridad Social de su bolsillo: el convenio especial que protege su pensión de jubilación",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-18T09:22Z",
-   "poslednee": "2026-12-18T09:22Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2026/12/18/trabajador-56-anos-queda-paro-sigue-pagando-seguridad-social-bolsillo-convenio-especial-protege-pension-jubilacion.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "Un trabajador de 56 años se queda sin paro y sigue pagando a la Seguridad Social de su bolsillo: el convenio especial que protege su pensión de jubilación",
-     "ssylka": "https://www.expansion.com/economia/2026/12/18/trabajador-56-anos-queda-paro-sigue-pagando-seguridad-social-bolsillo-convenio-especial-protege-pension-jubilacion.html",
-     "vremya": "2026-12-18T09:22Z"
     }
    ]
   },
