@@ -457,7 +457,7 @@ SHOP_RULES = [   # 17.12.2026: границы слов, чтобы «car-rental�
     (r'(^|-)(ferry|ferries|mallorca|majorca|ibiza|menorca|formentera|baleares|balearic|morocco|marruecos|tangier|tanger|ceuta|melilla)(-|$)', ['ferry']),
     (r'^(?!.*(car|coche|seguro-alquiler-coche)).*(^|-)(renting|alquilar-piso|alquiler-piso|piso|pisos|apartment|flat|flats|home|hogar|vivienda|moving|mudanza|first-steps|primeros-pasos|landlord|propietario)(-|$)', ['linen', 'lamps']),
     (r'(^|-)(blackout|apagon|power|electric|esim|phone|movil|mobile)(-|$)', ['tech']),
-    (r'^(?!.*(strike|huelga|airport|aeropuerto|flight|vuelo|vuelos|controladores|ave|renfe)).*(^|-)(christmas|navidad|reyes|gift|gifts|regalo|regalos|black-friday|rebajas|shopping|compras)(-|$)', ['ali', 'clothes']),
+    (r'^(?!.*(strike|huelga|airport|aeropuerto|flight|vuelo|vuelos|controladores|ave|renfe|snow|nieve|trips|escapadas)).*(^|-)(christmas|navidad|reyes|gift|gifts|regalo|regalos|black-friday|rebajas|shopping|compras)(-|$)', ['ali', 'clothes']),
 ]
 SHOP_POOL = ['tech', 'clothes', 'ali', 'linen', 'lamps']
 
