@@ -136,7 +136,7 @@ def build(data):
     miss_all = []
     for it in items:
         u = it['ua_site']
-        x = {**it, 'title': u['title'], 'desc': u['desc'] or u['paras'][0][0][:152], 'paras': u['paras'],
+        x = {**it, 'svc_t': it['title'] + ' ' + it.get('desc', ''), 'title': u['title'], 'desc': u['desc'] or u['paras'][0][0][:152], 'paras': u['paras'],
              'extra': {'more': u.get('more') or [], 'todo': u.get('todo') or [], 'src': ua_src(it, u)}}
         h = redesign(nb.article_html(x))
         h = h.replace(nb.human_date(it['published']) + ' · Евгений Калмыков, Валенсия', human(it['published']) + ' · Євген Калмиков, Валенсія')

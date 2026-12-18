@@ -2,7 +2,7 @@ title: Vuelo retrasado o cancelado en España: cómo reclamar hasta 600 € de i
 description: Cuándo el Reglamento europeo 261/2004 te da 250, 400 o 600 euros, qué casos no cuentan y cómo reclamar sin pagar nada por adelantado
 date: 2026-11-22
 tema: Viajes
-cta: claim
+cta: claim, flights
 alt_en: flight-delay-compensation-spain
 ---
 Si tu vuelo desde o hacia España llega con tres horas o más de retraso, se cancela con poca antelación o no te dejan embarcar por overbooking, puede corresponderte una indemnización fija en dinero. No depende del precio del billete.

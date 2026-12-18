@@ -3,7 +3,7 @@ description: Extranjería cambia tres reglas tras una sentencia del Supremo. Ni�
 date: 2026-12-04
 tema: Documentos
 kind: news
-cta: flights
+cta: lawyers
 ---
 La Dirección General de Gestión Migratoria firmó el **26 de noviembre de 2026** el **Criterio de Gestión 4/2026**. Es una instrucción para las oficinas de extranjería sobre cómo aplicar el Reglamento de Extranjería después de la **sentencia 868/2026 del Tribunal Supremo**, del 8 de julio, que anuló varios artículos. Si tienes un hijo nacido en España o eres familiar de un español, te interesa.
 

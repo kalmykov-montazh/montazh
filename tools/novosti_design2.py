@@ -283,8 +283,8 @@ def redesign(s):  # новость — переопределено: плашк�
     rest = s[a2:end]
     m = re.search(r'<a href="/go/([a-z]+)"[^>]*>(.*?) <span[^>]*>→</span></a>', rest)
     title = re.search(r'<h1>(.*?)</h1>', s).group(1)
-    side = [promo_card(m.group(1), m.group(2)) if m else promo_card(),
-            help_card('Здравствуйте! Пишу с сайта, после новости «' + __import__('html').unescape(title)[:80] + '»', tg=False)]
+    ad = [] if '<!--bez-reklamy-->' in s else [promo_card(m.group(1), m.group(2)) if m else promo_card()]   # 18.12.2026: под трагедиями без рекламы
+    side = ad + [help_card('Здравствуйте! Пишу с сайта, после новости «' + __import__('html').unescape(title)[:80] + '»', tg=False)]
     if '<h2>Видео по теме</h2>' in rest:
         v1 = rest.index('<div class="card"><h2>Видео по теме</h2>')
         v2 = rest.index('<div class="card"><h2>Нужна помощь', v1) if '<h2>Нужна помощь' in rest[v1:] else len(rest)

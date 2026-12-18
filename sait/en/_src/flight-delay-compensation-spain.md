@@ -2,7 +2,7 @@ title: Flight delayed or cancelled in Spain: how to claim up to €600 compensat
 description: When EU Regulation 261/2004 (and UK261) gives you €250, €400 or €600, what does not count, and how to claim without paying anything upfront
 date: 2026-11-22
 tema: Travel
-cta: claim
+cta: claim, flights
 alt_es: vuelo-retrasado-indemnizacion-600-euros
 ---
 If your flight from or to Spain arrives three hours late or more, is cancelled at short notice, or you are denied boarding because of overbooking, you may be owed a fixed cash payment. It does not depend on the ticket price.
