@@ -26,10 +26,10 @@ export const NEXT = { chek: 'lovushki', lovushki: 'chek', otkazy: 'chek', klimat
 // 10.12.2026 (решение Евгения): меню короткое — 3 бесплатные шпаргалки и 2 платных гайда, чередуются по дням и людям; остальное за кнопками «Все…»
 const FREE_ROWS = Object.entries(GUIDES).filter(([k, g]) => !g.hidden).map(([k, g]) => [{ text: g.btn || g.title, callback_data: 'g:' + k }]);
 const PAID_ROWS = () => Object.entries(PAID).filter(([k, p]) => p.live).map(([k, p]) => [{ text: btnText(p), callback_data: 'buy:' + k }]);
-const NEWS_ROW = [{ text: '📰 Новости и законы Испании — каждый день', url: 'https://t.me/+DF-daga43CM5MzVk' }];
+const NEWS_ROW = [{ text: '📰 Новости Испании каждый день', url: 'https://t.me/+DF-daga43CM5MzVk' }];
 // 16.12.2026 (Евгений): автоподборка отелей — кнопками город, даты, люди, бюджет; бот сам ищет в LiteAPI (sait/_kg/hotels.js)
 const HOTEL_ROW = [{ text: '🏨 Подобрать отель на ваши даты', callback_data: 'hh' }];
-const SROKI_ROW = [{ text: '📅 Мои сроки: 5 лет, TIE, ITV, аренда', callback_data: 'sr:' }];
+const SROKI_ROW = [{ text: '📅 Мои сроки: напомню заранее', callback_data: 'sr:' }];
 async function hotelAsk(env, chat, from, src, fallas) {
   await remember(env, from, '', src || '');
   await tg(env, 'sendMessage', Object.assign({ chat_id: chat }, (fallas && askFallas()) || askCity()));
@@ -40,8 +40,9 @@ function pick(rows, n, seed) { if (rows.length <= n) return rows; const out = []
 function shortMenu(chat) {
   const seed = Math.floor(Date.now() / 86400000) + (Number(String(chat).slice(-3)) || 0);
   const paid = PAID_ROWS();
-  return pick(FREE_ROWS, 3, seed).concat([[{ text: '📚 Все бесплатные шпаргалки (' + FREE_ROWS.length + ')', callback_data: 'allfree' }]],
-    pick(paid, 2, seed * 3), [[{ text: '🛒 Все платные гайды (' + paid.length + ')', callback_data: 'allpaid' }]], [HOTEL_ROW, SROKI_ROW, NEWS_ROW]);
+  // 18.12.2026 (Евгений: «опять огромный список»): не больше 5 строк — одна шпаргалка дня, две кнопки «все», отель, сроки, новости. Новое не добавлять строкой, а менять местами
+  return pick(FREE_ROWS, 1, seed).concat([[{ text: '📚 Шпаргалки (' + FREE_ROWS.length + ')', callback_data: 'allfree' }, { text: '🛒 Гайды (' + paid.length + ')', callback_data: 'allpaid' }]],
+    [HOTEL_ROW, SROKI_ROW, NEWS_ROW]);
 }
 const MENU = FREE_ROWS.concat(PAID_ROWS(), [NEWS_ROW]);
 
