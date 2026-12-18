@@ -3,6 +3,8 @@ ua_title: Як я викладаю 6 роликів на день в усі со
 description: Как автоматически публиковать видео в Instagram, TikTok, YouTube и Threads через сервис Blotato: сколько времени экономит, сколько стоит, где он не работает и кому не нужен
 date: 2026-12-18
 tema: Жизнь
+alt_en: how-to-post-to-all-social-media-at-once-blotato-review
+alt_es: publicar-en-varias-redes-sociales-a-la-vez-blotato
 sources: Blotato, тарифы | https://www.blotato.com/pricing
 ---
 Я снимаю короткие видео про жизнь в Испании, и каждый день у меня выходит 6 роликов. Каждый ролик идёт в Facebook, Instagram, TikTok, YouTube и Threads, а это уже 30 публикаций за день.
