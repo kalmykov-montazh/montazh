@@ -1,139 +1,16 @@
 {
- "obnovleno": "2026-12-18T16:58Z",
+ "obnovleno": "2026-12-18T17:18Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 23 свежих",
+  "EFE: 6 подходящих из 27 свежих",
   "RTVE: 3 подходящих из 100 свежих",
-  "El País: 2 подходящих из 13 свежих",
+  "El País: 2 подходящих из 11 свежих",
   "El Mundo: 1 подходящих из 9 свежих",
-  "20minutos: 4 подходящих из 30 свежих",
+  "20minutos: 5 подходящих из 36 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
-  {
-   "tema": "Elena Bastidas, el relevo de Camarero al frente de Vivienda, Empleo, Juventud e Igualdad - EFE - Agencia de noticias",
-   "izdaniy": 6,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "El País",
-    "Europa Press",
-    "Expansión",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T11:00Z",
-   "poslednee": "2026-12-18T15:42Z",
-   "ssylki": [
-    "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
-    "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion-20261218120052.html",
-    "https://www.expansion.com/economia/2026/12/18/banco-espana-preve-freno-suave-pib-2027-inflacion-moderada.html",
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-rebaja-sus-previsiones-inflacion-3-2-ano-que-viene-mantiene-crecimiento-2-2_7075022_0.html",
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-rebaja-sus-previsiones-inflacion-3-2-ano-que-viene-mantiene-crecimiento-2-2_7075022_0.html",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUnhab0ZPOVZwUmRqaUpxTy1Cal9Ea3BoX3gwUGFxNzkyc1ByaDVtRDRqNlo4OV9vcmxrOHVnVjg1ZEFrd0hTdmdQcV9lR3YzRzZ5d09Kd3hPNG5LUllmLXY0SnJaTkFCSUxtNk13MVRxejE3UFc1WFBCVGo1ZzZaT3hSOU1ydERuSnc5RERQRXlfTFlXeXI5WlVyLTlsSWN4?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVFpHQ2hZS19ET3dMTnJTN3lYQWtNYnFPaUw2ODlNN2RpMkNKdG5jV0dXUWd0NmpOSzR0UmhjMXRjNWgyUFJVdGdORzQzVS1leWxyX05BMWhxOGdoOE82WExEajZVVmNBbGd1cWl6VkNaVklrMVFSak9GU19fYmxHbHNtcTVFUHAtdmZvbzgyUlNkRnMxYWROa0FOV1ZSNDRnU2JDXw?oc=5",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQXFmRFVKU2lfMUwwRnp0T0JfQWFPWTFqSXZBbFNtejdrSE8wbjcwRTQ5Qzk4Z2tRZXJOcTI0cUExcFgxdlExOVFsT1FLY1NWcW96V1Ixb1lXblZwM1E5TkxxZEtRaVRIcV9xZHRMRG5TeVNoSGJidHlBSkJ5ZFNjSmRXRE5Xa1dNNnlWNjhKSjRvMEpYMHJmT0U4SF9jMm44cEVaX3RzMzVNaGViWHRTa19KX040dkF6ZXpoZndHb3lsdw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
-     "ssylka": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
-     "vremya": "2026-12-18T11:00Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Banco de España mantiene en el 2,6% y el 2,2% el PIB para 2026 y 2027 y mejora su estimación de inflación",
-     "ssylka": "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion-20261218120052.html",
-     "vremya": "2026-12-18T11:00Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "El Banco de España prevé un freno suave del PIB en 2027, con inflación más moderada",
-     "ssylka": "https://www.expansion.com/economia/2026/12/18/banco-espana-preve-freno-suave-pib-2027-inflacion-moderada.html",
-     "vremya": "2026-12-18T11:00Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Banco de España rebaja sus previsiones de inflación al 3,2% el año que viene y mantiene el crecimiento",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-rebaja-sus-previsiones-inflacion-3-2-ano-que-viene-mantiene-crecimiento-2-2_7075022_0.html",
-     "vremya": "2026-12-18T11:00Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El BdE rebaja sus previsiones de inflación al 3,2% el año que viene y mantiene el crecimiento",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-rebaja-sus-previsiones-inflacion-3-2-ano-que-viene-mantiene-crecimiento-2-2_7075022_0.html",
-     "vremya": "2026-12-18T11:00Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Banco de España mantiene el crecimiento para este año y el que viene y prevé que la inflación se modere - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUnhab0ZPOVZwUmRqaUpxTy1Cal9Ea3BoX3gwUGFxNzkyc1ByaDVtRDRqNlo4OV9vcmxrOHVnVjg1ZEFrd0hTdmdQcV9lR3YzRzZ5d09Kd3hPNG5LUllmLXY0SnJaTkFCSUxtNk13MVRxejE3UFc1WFBCVGo1ZzZaT3hSOU1ydERuSnc5RERQRXlfTFlXeXI5WlVyLTlsSWN4?oc=5",
-     "vremya": "2026-12-18T11:10Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Banco de España mantiene el crecimiento para 2026 en el 2,6 % y baja la inflación hasta el 3,6 - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVFpHQ2hZS19ET3dMTnJTN3lYQWtNYnFPaUw2ODlNN2RpMkNKdG5jV0dXUWd0NmpOSzR0UmhjMXRjNWgyUFJVdGdORzQzVS1leWxyX05BMWhxOGdoOE82WExEajZVVmNBbGd1cWl6VkNaVklrMVFSak9GU19fYmxHbHNtcTVFUHAtdmZvbzgyUlNkRnMxYWROa0FOV1ZSNDRnU2JDXw?oc=5",
-     "vremya": "2026-12-18T11:40Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El paro y la baja emancipación lastran el desarrollo de la juventud andaluza, según Fad - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQXFmRFVKU2lfMUwwRnp0T0JfQWFPWTFqSXZBbFNtejdrSE8wbjcwRTQ5Qzk4Z2tRZXJOcTI0cUExcFgxdlExOVFsT1FLY1NWcW96V1Ixb1lXblZwM1E5TkxxZEtRaVRIcV9xZHRMRG5TeVNoSGJidHlBSkJ5ZFNjSmRXRE5Xa1dNNnlWNjhKSjRvMEpYMHJmT0U4SF9jMm44cEVaX3RzMzVNaGViWHRTa19KX040dkF6ZXpoZndHb3lsdw?oc=5",
-     "vremya": "2026-12-18T11:58Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Elena Bastidas, el relevo de Camarero al frente de Vivienda, Empleo, Juventud e Igualdad - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbV9COW1WS1R5TThUU2VKd2F0WlZIbmhpVXlqYWdGTkJVNnl3aXBnRmNZRHMwY1lISlllYTN5cXJwUVlqMUJGS2VOQ3dzakE2YzhIOFJVWXBaakpCcUdVR0h3SzFGSlIwRnJ1YUxlTHdMRGVpOW9VeG40dWVxM2ZhenFBa1lqNFN3WC1CUk1mN2pOQ2F2dzZXWkozbnc3X3pEQ1kwNlFBOC1hOE9PSzJySnhJYlhQR1FQaEp3TTZkZzAxZWdyX29LcEpXOUdiSDQ?oc=5",
-     "vremya": "2026-12-18T15:42Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PSOE ultima un pacto a su izquierda para blindar cuatro asientos en la Mesa del Congreso",
-   "izdaniy": 3,
-   "izdaniya": [
-    "EFE",
-    "El País",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-18T11:11Z",
-   "poslednee": "2026-12-18T15:40Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-bildu-ofrece-votos-izquierda-tenga-mayor-representacion-posible-mesa-congreso-20261218121100.html",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRE5NOElvd3Y3bGJjY1F5T05GVlpyb2VET2NVWXNvUmVvUFllUEZ0WHdqUnpTZ2lUR1pESWVackZYc1ZpcWM2VG11MXRwNVRka3ExZV8wM0VucXBoeEJWWWNXTkl6LWRpMUNXWFB3eGhacHFONllGNGF2R05sT3BpV3FpbGZMNHpR?oc=5",
-    "https://www.europapress.es/nacional/noticia-psoe-busca-apoyos-izquierda-blindar-cuatro-plazas-mesa-congreso-no-descarta-ceder-asiento-20261218142029.html",
-    "https://elpais.com/espana/elecciones-generales/2026-12-18/el-psoe-ultima-un-pacto-a-su-izquierda-para-blindar-cuatro-asientos-en-la-mesa-del-congreso.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Bildu ofrece sus votos para que la izquierda tenga la mayor representación posible en la Mesa del Congreso",
-     "ssylka": "https://www.europapress.es/nacional/noticia-bildu-ofrece-votos-izquierda-tenga-mayor-representacion-posible-mesa-congreso-20261218121100.html",
-     "vremya": "2026-12-18T11:11Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Bildu pone a disposición de las izquierdas sus votos para la mesa del Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRE5NOElvd3Y3bGJjY1F5T05GVlpyb2VET2NVWXNvUmVvUFllUEZ0WHdqUnpTZ2lUR1pESWVackZYc1ZpcWM2VG11MXRwNVRka3ExZV8wM0VucXBoeEJWWWNXTkl6LWRpMUNXWFB3eGhacHFONllGNGF2R05sT3BpV3FpbGZMNHpR?oc=5",
-     "vremya": "2026-12-18T12:13Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El PSOE busca apoyos a su izquierda para blindar cuatro plazas en la Mesa del Congreso y no descarta ceder un asiento",
-     "ssylka": "https://www.europapress.es/nacional/noticia-psoe-busca-apoyos-izquierda-blindar-cuatro-plazas-mesa-congreso-no-descarta-ceder-asiento-20261218142029.html",
-     "vremya": "2026-12-18T13:20Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El PSOE ultima un pacto a su izquierda para blindar cuatro asientos en la Mesa del Congreso",
-     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-18/el-psoe-ultima-un-pacto-a-su-izquierda-para-blindar-cuatro-asientos-en-la-mesa-del-congreso.html",
-     "vremya": "2026-12-18T15:40Z"
-    }
-   ]
-  },
   {
    "tema": "Alertan de la presencia de semillas \"altamente tóxicas\" en lotes de pimienta y un plato de un supermercado",
    "izdaniy": 2,
@@ -166,6 +43,34 @@
      "zagolovok": "Alertan de la presencia de semillas \"altamente tóxicas\" en lotes de pimienta y un plato de un supermercado",
      "ssylka": "https://www.20minutos.es/salud/alertan-presencia-semillas-altamente-toxicas-lotes-pimienta-un-plato-que-vende-un-supermercado_7075472_0.html",
      "vremya": "2026-12-18T16:14Z"
+    }
+   ]
+  },
+  {
+   "tema": "El PSOE ultima un pacto a su izquierda para blindar cuatro asientos en la Mesa del Congreso",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El País",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-18T13:20Z",
+   "poslednee": "2026-12-18T15:40Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-psoe-busca-apoyos-izquierda-blindar-cuatro-plazas-mesa-congreso-no-descarta-ceder-asiento-20261218142029.html",
+    "https://elpais.com/espana/elecciones-generales/2026-12-18/el-psoe-ultima-un-pacto-a-su-izquierda-para-blindar-cuatro-asientos-en-la-mesa-del-congreso.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El PSOE busca apoyos a su izquierda para blindar cuatro plazas en la Mesa del Congreso y no descarta ceder un asiento",
+     "ssylka": "https://www.europapress.es/nacional/noticia-psoe-busca-apoyos-izquierda-blindar-cuatro-plazas-mesa-congreso-no-descarta-ceder-asiento-20261218142029.html",
+     "vremya": "2026-12-18T13:20Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El PSOE ultima un pacto a su izquierda para blindar cuatro asientos en la Mesa del Congreso",
+     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-18/el-psoe-ultima-un-pacto-a-su-izquierda-para-blindar-cuatro-asientos-en-la-mesa-del-congreso.html",
+     "vremya": "2026-12-18T15:40Z"
     }
    ]
   },
@@ -229,6 +134,26 @@
      "zagolovok": "Sin coches y ahora sin trenes: un ataque ucraniano corta el tráfico en el puente de Crimea",
      "ssylka": "https://www.elmundo.es/internacional/2026/12/18/6b252981e4d4d80a0c8b4594.html",
      "vremya": "2026-12-18T12:39Z"
+    }
+   ]
+  },
+  {
+   "tema": "Técnicos de Hacienda aconsejan \"extremar las precauciones\" ante los últimos ciberataques a la Agencia Tributaria",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-18T17:05Z",
+   "poslednee": "2026-12-18T17:05Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/tecnicos-hacienda-aconsejan-extremar-las-precauciones-ante-los-ultimos-ciberataques-agencia-tributaria_7075503_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Técnicos de Hacienda aconsejan \"extremar las precauciones\" ante los últimos ciberataques a la Agencia Tributaria",
+     "ssylka": "https://www.20minutos.es/nacional/tecnicos-hacienda-aconsejan-extremar-las-precauciones-ante-los-ultimos-ciberataques-agencia-tributaria_7075503_0.html",
+     "vremya": "2026-12-18T17:05Z"
     }
    ]
   },
@@ -403,6 +328,40 @@
      "zagolovok": "El Gobierno de Navarra destina 3,7 millones a rehabilitar edificios municipales para el alquiler - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdlVKd0I5YXhkSTZGWFlxRGFpRmJzbGNKV2Flbl8wRnFodEJobXFFblNxZEZOUEJJNFh4TkVSR0gzUzFJMnA3UWktWHJHVU13UThHMlFGTk9uNm1TVzlWQ25qdklGbXJVdUkxSk5sNFAwOG5WYWxLZ1lLV0Y1dVc0Y2dYWVFQMC1LekE?oc=5",
      "vremya": "2026-12-18T15:46Z"
+    }
+   ]
+  },
+  {
+   "tema": "Elena Bastidas, el relevo de Camarero al frente de Vivienda, Empleo, Juventud e Igualdad - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-18T11:40Z",
+   "poslednee": "2026-12-18T15:42Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVFpHQ2hZS19ET3dMTnJTN3lYQWtNYnFPaUw2ODlNN2RpMkNKdG5jV0dXUWd0NmpOSzR0UmhjMXRjNWgyUFJVdGdORzQzVS1leWxyX05BMWhxOGdoOE82WExEajZVVmNBbGd1cWl6VkNaVklrMVFSak9GU19fYmxHbHNtcTVFUHAtdmZvbzgyUlNkRnMxYWROa0FOV1ZSNDRnU2JDXw?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQXFmRFVKU2lfMUwwRnp0T0JfQWFPWTFqSXZBbFNtejdrSE8wbjcwRTQ5Qzk4Z2tRZXJOcTI0cUExcFgxdlExOVFsT1FLY1NWcW96V1Ixb1lXblZwM1E5TkxxZEtRaVRIcV9xZHRMRG5TeVNoSGJidHlBSkJ5ZFNjSmRXRE5Xa1dNNnlWNjhKSjRvMEpYMHJmT0U4SF9jMm44cEVaX3RzMzVNaGViWHRTa19KX040dkF6ZXpoZndHb3lsdw?oc=5",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbV9COW1WS1R5TThUU2VKd2F0WlZIbmhpVXlqYWdGTkJVNnl3aXBnRmNZRHMwY1lISlllYTN5cXJwUVlqMUJGS2VOQ3dzakE2YzhIOFJVWXBaakpCcUdVR0h3SzFGSlIwRnJ1YUxlTHdMRGVpOW9VeG40dWVxM2ZhenFBa1lqNFN3WC1CUk1mN2pOQ2F2dzZXWkozbnc3X3pEQ1kwNlFBOC1hOE9PSzJySnhJYlhQR1FQaEp3TTZkZzAxZWdyX29LcEpXOUdiSDQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El Banco de España mantiene el crecimiento para 2026 en el 2,6 % y baja la inflación hasta el 3,6 - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVFpHQ2hZS19ET3dMTnJTN3lYQWtNYnFPaUw2ODlNN2RpMkNKdG5jV0dXUWd0NmpOSzR0UmhjMXRjNWgyUFJVdGdORzQzVS1leWxyX05BMWhxOGdoOE82WExEajZVVmNBbGd1cWl6VkNaVklrMVFSak9GU19fYmxHbHNtcTVFUHAtdmZvbzgyUlNkRnMxYWROa0FOV1ZSNDRnU2JDXw?oc=5",
+     "vremya": "2026-12-18T11:40Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El paro y la baja emancipación lastran el desarrollo de la juventud andaluza, según Fad - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQXFmRFVKU2lfMUwwRnp0T0JfQWFPWTFqSXZBbFNtejdrSE8wbjcwRTQ5Qzk4Z2tRZXJOcTI0cUExcFgxdlExOVFsT1FLY1NWcW96V1Ixb1lXblZwM1E5TkxxZEtRaVRIcV9xZHRMRG5TeVNoSGJidHlBSkJ5ZFNjSmRXRE5Xa1dNNnlWNjhKSjRvMEpYMHJmT0U4SF9jMm44cEVaX3RzMzVNaGViWHRTa19KX040dkF6ZXpoZndHb3lsdw?oc=5",
+     "vremya": "2026-12-18T11:58Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Elena Bastidas, el relevo de Camarero al frente de Vivienda, Empleo, Juventud e Igualdad - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbV9COW1WS1R5TThUU2VKd2F0WlZIbmhpVXlqYWdGTkJVNnl3aXBnRmNZRHMwY1lISlllYTN5cXJwUVlqMUJGS2VOQ3dzakE2YzhIOFJVWXBaakpCcUdVR0h3SzFGSlIwRnJ1YUxlTHdMRGVpOW9VeG40dWVxM2ZhenFBa1lqNFN3WC1CUk1mN2pOQ2F2dzZXWkozbnc3X3pEQ1kwNlFBOC1hOE9PSzJySnhJYlhQR1FQaEp3TTZkZzAxZWdyX29LcEpXOUdiSDQ?oc=5",
+     "vremya": "2026-12-18T15:42Z"
     }
    ]
   },
@@ -781,6 +740,26 @@
    ]
   },
   {
+   "tema": "Bildu pone a disposición de las izquierdas sus votos para la mesa del Congreso - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-18T12:13Z",
+   "poslednee": "2026-12-18T12:13Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRE5NOElvd3Y3bGJjY1F5T05GVlpyb2VET2NVWXNvUmVvUFllUEZ0WHdqUnpTZ2lUR1pESWVackZYc1ZpcWM2VG11MXRwNVRka3ExZV8wM0VucXBoeEJWWWNXTkl6LWRpMUNXWFB3eGhacHFONllGNGF2R05sT3BpV3FpbGZMNHpR?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Bildu pone a disposición de las izquierdas sus votos para la mesa del Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRE5NOElvd3Y3bGJjY1F5T05GVlpyb2VET2NVWXNvUmVvUFllUEZ0WHdqUnpTZ2lUR1pESWVackZYc1ZpcWM2VG11MXRwNVRka3ExZV8wM0VucXBoeEJWWWNXTkl6LWRpMUNXWFB3eGhacHFONllGNGF2R05sT3BpV3FpbGZMNHpR?oc=5",
+     "vremya": "2026-12-18T12:13Z"
+    }
+   ]
+  },
+  {
    "tema": "Acciona se queda con los suelos del estadio de Mestalla por 150 millones para hacer más de 500 viviendas",
    "izdaniy": 1,
    "izdaniya": [
@@ -864,113 +843,6 @@
      "zagolovok": "Detenido por rociar gasolina a una mujer en una pensión de Gran Canaria y amenazar con prenderle fuego",
      "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b251df8e9cf4a833e8b45b3.html",
      "vremya": "2026-12-18T11:51Z"
-    }
-   ]
-  },
-  {
-   "tema": "Mercadona destina 1.300 millones para subir los sueldos el IPC más otro 6,5% y pagar primas a su plantilla",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-18T11:17Z",
-   "poslednee": "2026-12-18T11:17Z",
-   "ssylki": [
-    "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Mercadona destina 1.300 millones para subir los sueldos el IPC más otro 6,5% y pagar primas a su plantilla",
-     "ssylka": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html",
-     "vremya": "2026-12-18T11:17Z"
-    }
-   ]
-  },
-  {
-   "tema": "Ayuso aprueba sus últimos presupuestos antes de las elecciones tras ausentarse del debate para firmar ejemplares de su libro",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-18T11:08Z",
-   "poslednee": "2026-12-18T11:08Z",
-   "ssylki": [
-    "https://elpais.com/espana/madrid/2026-12-18/ayuso-aprueba-sus-ultimos-presupuestos-antes-de-las-elecciones-tras-ausentarse-del-debate-para-firmar-ejemplares-de-su-libro.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Ayuso aprueba sus últimos presupuestos antes de las elecciones tras ausentarse del debate para firmar ejemplares de su libro",
-     "ssylka": "https://elpais.com/espana/madrid/2026-12-18/ayuso-aprueba-sus-ultimos-presupuestos-antes-de-las-elecciones-tras-ausentarse-del-debate-para-firmar-ejemplares-de-su-libro.html",
-     "vremya": "2026-12-18T11:08Z"
-    }
-   ]
-  },
-  {
-   "tema": "🔺 Vox pagaría con dinero europeo a un diputado del Congreso, según 'Cadena Ser'. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T11:05Z",
-   "poslednee": "2026-12-18T11:05Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBZWdET1M1bVpwOS04SWFhZzhIWlREOWIzajVEQlFlOWNCbjZIaHQ2enBEZVVjSkJkeGNvcUdULXJxS3RHajlURHdwTFhYM25nVWwxQlZ5eklHdno5M0JZRnNnU2txZ2k0SGx4Q1pIZzhPOXdGQkZUZmttLWtROVU?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔺 Vox pagaría con dinero europeo a un diputado del Congreso, según 'Cadena Ser'. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBZWdET1M1bVpwOS04SWFhZzhIWlREOWIzajVEQlFlOWNCbjZIaHQ2enBEZVVjSkJkeGNvcUdULXJxS3RHajlURHdwTFhYM25nVWwxQlZ5eklHdno5M0JZRnNnU2txZ2k0SGx4Q1pIZzhPOXdGQkZUZmttLWtROVU?oc=5",
-     "vremya": "2026-12-18T11:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "Hostelworld y Booking alertan de dos 'hackeos' que ponen en riesgo los datos de los viajeros en plena campaña de Navidad",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-18T11:01Z",
-   "poslednee": "2026-12-18T11:01Z",
-   "ssylki": [
-    "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-booking-hostelworld-datos-viajeros-navidad_7075217_0.html",
-    "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-booking-hostelworld-datos-viajeros-navidad_7075217_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Booking y Hostelworld alertan de dos ciberataques que ponen en riesgo los datos de los viajeros en plena campaña de Navidad",
-     "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-booking-hostelworld-datos-viajeros-navidad_7075217_0.html",
-     "vremya": "2026-12-18T11:01Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Hostelworld y Booking alertan de dos 'hackeos' que ponen en riesgo los datos de los viajeros en plena campaña de Navidad",
-     "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-booking-hostelworld-datos-viajeros-navidad_7075217_0.html",
-     "vremya": "2026-12-18T11:01Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Banco de España revisa al alza el déficit público de 2026 por las últimas medidas electorales del Gobierno",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-18T11:00Z",
-   "poslednee": "2026-12-18T11:00Z",
-   "ssylki": [
-    "https://www.elmundo.es/economia/2026/12/18/6b242370fc6c83b5578b45ab.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Banco de España revisa al alza el déficit público de 2026 por las últimas medidas electorales del Gobierno",
-     "ssylka": "https://www.elmundo.es/economia/2026/12/18/6b242370fc6c83b5578b45ab.html",
-     "vremya": "2026-12-18T11:00Z"
     }
    ]
   }
