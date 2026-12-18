@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-18T18:59Z",
+ "obnovleno": "2026-12-18T19:19Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 18 свежих",
-  "RTVE: 3 подходящих из 89 свежих",
-  "El País: 2 подходящих из 13 свежих",
-  "El Mundo: 5 подходящих из 13 свежих",
-  "20minutos: 8 подходящих из 33 свежих",
+  "EFE: 5 подходящих из 14 свежих",
+  "RTVE: 3 подходящих из 88 свежих",
+  "El País: 1 подходящих из 10 свежих",
+  "El Mundo: 6 подходящих из 14 свежих",
+  "20minutos: 6 подходящих из 27 свежих",
   "Europa Press: 2 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -111,6 +111,34 @@
      "zagolovok": "El Gobierno envía a PP y Vox 2.200 páginas de documentación de cara al traspaso de poderes - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdDlGdURqNWFlVkwxR2lPWWpYaFAycWNqTGViTTRNYlFDVFNzZ3RFbkhzR3hkZmR2WnE1SWhrOG9HZ2dNYlRhNXR1dnE2X001QnR0Q09lZ2VoeGhnN3NQSnNxdkVGOXp6VWpCM3EydW84Q3pXY3IwR3dlalk0ZnBZT2dsVU13S2Ft?oc=5",
      "vremya": "2026-12-18T18:33Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Fiscalía Europea pedirá al Congreso autorización para investigar también a un diputado nacional de Vox por su contratación con fondos de la UE",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-18T17:17Z",
+   "poslednee": "2026-12-18T19:09Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc2FZc1hESGZiZU9Ram1Wd3dtN09KU0VYTU9lT0podmJMMGFEdjhGcVBpMS1maWVoSm5xTVVXNC10bVZpVVRMbHpKWlIzbHNZOXNleU5aLUc5SWVIMGV1V2xPdHpON1RveUNFbWIwWl8xbE82YVNqemZEUVpGa2RRbXdGeUU?oc=5",
+    "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "🚬 Del puro en el Congreso a los fondos europeos: el diputado de Vox José María Sánchez, bajo sospecha por cobros irregulares - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc2FZc1hESGZiZU9Ram1Wd3dtN09KU0VYTU9lT0podmJMMGFEdjhGcVBpMS1maWVoSm5xTVVXNC10bVZpVVRMbHpKWlIzbHNZOXNleU5aLUc5SWVIMGV1V2xPdHpON1RveUNFbWIwWl8xbE82YVNqemZEUVpGa2RRbXdGeUU?oc=5",
+     "vremya": "2026-12-18T17:17Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La Fiscalía Europea pedirá al Congreso autorización para investigar también a un diputado nacional de Vox por su contratación con fondos de la UE",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
+     "vremya": "2026-12-18T19:09Z"
     }
    ]
   },
@@ -248,6 +276,26 @@
    ]
   },
   {
+   "tema": "VerificaRTVE: esta condena por ayudas sociales no es en España - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-18T19:05Z",
+   "poslednee": "2026-12-18T19:05Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbXFia01oZGI3QnhzWC1sYzc2c0paWmtyY1g5UlJMN2lIb29DWW5kZ183ZWY4MWdlWE1qejhqRjRrZGN1WHhMOUVaX0I5aGhwWHpCZzdEa1JuQXZfcUxlQXpJVy1wRnNQYkNNWkdUYXhYU2VJbnd3ZW9ZaVoxbmlRMmcwenZ1SS04U3FtaUdoVmJweUFVWlF3OEstU2pyMDdKcFVIRjZPZ0p6bmpvdzJnSkF4RERnb0RpbG9PbXRaN2lwQlk?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "VerificaRTVE: esta condena por ayudas sociales no es en España - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbXFia01oZGI3QnhzWC1sYzc2c0paWmtyY1g5UlJMN2lIb29DWW5kZ183ZWY4MWdlWE1qejhqRjRrZGN1WHhMOUVaX0I5aGhwWHpCZzdEa1JuQXZfcUxlQXpJVy1wRnNQYkNNWkdUYXhYU2VJbnd3ZW9ZaVoxbmlRMmcwenZ1SS04U3FtaUdoVmJweUFVWlF3OEstU2pyMDdKcFVIRjZPZ0p6bmpvdzJnSkF4RERnb0RpbG9PbXRaN2lwQlk?oc=5",
+     "vremya": "2026-12-18T19:05Z"
+    }
+   ]
+  },
+  {
    "tema": "Casi 300 diputados se han acreditado ya en el Congreso a falta de dos días para completar el trámite",
    "izdaniy": 1,
    "izdaniya": [
@@ -351,26 +399,6 @@
      "zagolovok": "La número 2 de Marlaska niega avisos del CNI y habla de una situación gestionable en Ceuta - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GTC1jQ1I0M3JaWU1nSC1ra2luUTY4UXJpdEI5Sy1TbFNoSlpwRjJoeFktOEpXaDM3LXBadnpIR2M0V2NXZk8weXdkZ3BmWGpQdmtSYWhDMmF2M2tYelZIdGpsNmlSbDFLS19nbnJlSGFRbFJiOU4zTQ?oc=5",
      "vremya": "2026-12-18T17:37Z"
-    }
-   ]
-  },
-  {
-   "tema": "🚬 Del puro en el Congreso a los fondos europeos: el diputado de Vox José María Sánchez, bajo sospecha por cobros irregulares - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T17:17Z",
-   "poslednee": "2026-12-18T17:17Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc2FZc1hESGZiZU9Ram1Wd3dtN09KU0VYTU9lT0podmJMMGFEdjhGcVBpMS1maWVoSm5xTVVXNC10bVZpVVRMbHpKWlIzbHNZOXNleU5aLUc5SWVIMGV1V2xPdHpON1RveUNFbWIwWl8xbE82YVNqemZEUVpGa2RRbXdGeUU?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🚬 Del puro en el Congreso a los fondos europeos: el diputado de Vox José María Sánchez, bajo sospecha por cobros irregulares - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc2FZc1hESGZiZU9Ram1Wd3dtN09KU0VYTU9lT0podmJMMGFEdjhGcVBpMS1maWVoSm5xTVVXNC10bVZpVVRMbHpKWlIzbHNZOXNleU5aLUc5SWVIMGV1V2xPdHpON1RveUNFbWIwWl8xbE82YVNqemZEUVpGa2RRbXdGeUU?oc=5",
-     "vremya": "2026-12-18T17:17Z"
     }
    ]
   },
@@ -805,46 +833,6 @@
      "zagolovok": "🔸El juez Santiago Pedraz, de la Audiencia Nacional, ha abierto diligencias de investigación penal por presuntas irregularidades en la tramitación de nacionalidades de la \"ley de nietos\" en el Consulado de España en Ciudad de México tras la denuncia de Iu - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQZjZCQVpqNGxaeW1GNE03aDZWNXRaZGpTUEI1WW5mNG1fYTNCbk1hVmlSTHRVQ2p3NldMZzQ1Q3RSRy1XVElCbkM5NzFZOXMxWGJvSDdrZmdmV0tFTHplZjVWT2ZoWEQtZlZfdEZ6MFNKS3RaSFhBcldZSUZBa0QzM0hWbC1hVXJLb3o2N19sY0RaX2U0elV6Zzhaa1dsQVBfazlhQjBHRnBCQmhRMW9ETy1ZbFMtQ3VMbnVscDNFbFlRREF1N3pUdHdZRm9pbzhlR2dCN2QzQzlIanRISnJISjg0OUJ0VkFmMURLNFlNMXNMamRDUXp6UjRzY2lSNWRfb24yV0JiVk1KZjgxOEtEdHRoYVVVbnJDSUVvOUFvbUFKSmJoQmFoUVowSGtHeTFYdWpiMkJqNjBtZk1qdnFlSWZOcTdjZl9Cc05FcGFySC1fZw?oc=5",
      "vremya": "2026-12-18T13:36Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Supremo frena las indemnizaciones masivas por la reforma de Montoro en el impuesto de hidrocarburos",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-18T13:13Z",
-   "poslednee": "2026-12-18T13:13Z",
-   "ssylki": [
-    "https://elpais.com/economia/2026-12-18/el-supremo-frena-las-indemnizaciones-masivas-por-la-reforma-de-montoro-en-el-impuesto-de-hidrocarburos.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Supremo frena las indemnizaciones masivas por la reforma de Montoro en el impuesto de hidrocarburos",
-     "ssylka": "https://elpais.com/economia/2026-12-18/el-supremo-frena-las-indemnizaciones-masivas-por-la-reforma-de-montoro-en-el-impuesto-de-hidrocarburos.html",
-     "vremya": "2026-12-18T13:13Z"
-    }
-   ]
-  },
-  {
-   "tema": "El ‘número dos’ de Santos Cerdán en el PSOE renuncia al escaño en el Congreso y se despide de la política",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-18T13:09Z",
-   "poslednee": "2026-12-18T13:09Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-18/el-numero-dos-de-santos-cerdan-en-el-psoe-renuncia-al-escano-en-el-congreso-y-se-despide-de-la-politica.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El ‘número dos’ de Santos Cerdán en el PSOE renuncia al escaño en el Congreso y se despide de la política",
-     "ssylka": "https://elpais.com/espana/2026-12-18/el-numero-dos-de-santos-cerdan-en-el-psoe-renuncia-al-escano-en-el-congreso-y-se-despide-de-la-politica.html",
-     "vremya": "2026-12-18T13:09Z"
     }
    ]
   }
