@@ -1,6 +1,7 @@
 import { PARTNERS, nextNumber, logLead } from '../../_kg/partners.js';
 import { PAID, FILE_KEYS, offerMsg, sendPaid, btnText, payUrl, PREVIEW, previewUrl, curPrice } from '../../_kg/paid.js'; // 04.12.2026: платные гайды через Stripe
-import { hotelStep, hotelText, hotelDebug, askCity } from '../../_kg/hotels.js'; // 16.12.2026: автоподборка отелей
+import { srokiStart, srokiStep, srokiText } from '../../_kg/sroki.js'; // 18.12.2026: «Мои сроки в Испании» — даты и напоминания
+import { hotelStep, hotelText, hotelDebug, askCity, askFallas } from '../../_kg/hotels.js'; // 16.12.2026: автоподборка отелей
 import { segQuestion, segAnswer, guideRows, shareRow, humanRow, RAZBOR_TEXT, HUMAN_TEXT, vnzhStatusQ, vnzhStatusA } from '../../_kg/botplus.js'; // 03.12.2026: доработка бота
 // Публичный бот: выдаёт PDF-шпаргалки с сайта и запоминает людей (лиды).
 // Переменные в Cloudflare Pages: TG_TOKEN (секрет, вносит Евгений), ADMIN_USERNAME (Kalmykov_broker). Секрет вебхука выводится из токена.
@@ -28,18 +29,19 @@ const PAID_ROWS = () => Object.entries(PAID).filter(([k, p]) => p.live).map(([k,
 const NEWS_ROW = [{ text: '📰 Новости и законы Испании — каждый день', url: 'https://t.me/+DF-daga43CM5MzVk' }];
 // 16.12.2026 (Евгений): автоподборка отелей — кнопками город, даты, люди, бюджет; бот сам ищет в LiteAPI (sait/_kg/hotels.js)
 const HOTEL_ROW = [{ text: '🏨 Подобрать отель на ваши даты', callback_data: 'hh' }];
-async function hotelAsk(env, chat, from, src) {
+const SROKI_ROW = [{ text: '📅 Мои сроки: 5 лет, TIE, ITV, аренда', callback_data: 'sr:' }];
+async function hotelAsk(env, chat, from, src, fallas) {
   await remember(env, from, '', src || '');
-  await tg(env, 'sendMessage', Object.assign({ chat_id: chat }, askCity()));
+  await tg(env, 'sendMessage', Object.assign({ chat_id: chat }, (fallas && askFallas()) || askCity()));
   const admin = env.BOT_KV && await env.BOT_KV.get('admin');
-  if (admin && String(chat) !== admin) await tg(env, 'sendMessage', { chat_id: admin, text: `🏨 Открыл подборку отелей: ${[from.first_name, from.last_name].filter(Boolean).join(' ')}${from.username ? ' @' + from.username : ''}${src ? ', откуда: ' + src : ''}` });
+  if (admin && String(chat) !== admin) await tg(env, 'sendMessage', { chat_id: admin, text: `🏨 Открыл подборку отелей${fallas ? ' на Фальяс' : ''}: ${[from.first_name, from.last_name].filter(Boolean).join(' ')}${from.username ? ' @' + from.username : ''}${src ? ', откуда: ' + src : ''}` });
 }
 function pick(rows, n, seed) { if (rows.length <= n) return rows; const out = []; for (let i = 0; i < n; i++) out.push(rows[(seed + i) % rows.length]); return out; }
 function shortMenu(chat) {
   const seed = Math.floor(Date.now() / 86400000) + (Number(String(chat).slice(-3)) || 0);
   const paid = PAID_ROWS();
   return pick(FREE_ROWS, 3, seed).concat([[{ text: '📚 Все бесплатные шпаргалки (' + FREE_ROWS.length + ')', callback_data: 'allfree' }]],
-    pick(paid, 2, seed * 3), [[{ text: '🛒 Все платные гайды (' + paid.length + ')', callback_data: 'allpaid' }]], [HOTEL_ROW, NEWS_ROW]);
+    pick(paid, 2, seed * 3), [[{ text: '🛒 Все платные гайды (' + paid.length + ')', callback_data: 'allpaid' }]], [HOTEL_ROW, SROKI_ROW, NEWS_ROW]);
 }
 const MENU = FREE_ROWS.concat(PAID_ROWS(), [NEWS_ROW]);
 
@@ -216,6 +218,11 @@ export async function onRequestPost({ request, env }) {
       const pm = pl.match(/^p_([a-z]+)(?:_([a-z0-9]*))?(?:_(ru|ua|en|es))?$/i), rm = pl.match(/^reg_([a-z]+)$/i);
       if (pm && PARTNERS[pm[1]]) { await partnerLead(env, m, pm[1], pm[2] || 'site', (pm[3] || 'ru').toLowerCase()); }
       else if (rm && PARTNERS[rm[1]] && env.BOT_KV) { await partnerReg(env, m, rm[1]); }
+      else if (/^srokiu?a?(-[a-z]+)?(_|$)/i.test(pl) && env.BOT_KV) {
+        const [sk = '', ssrc = ''] = pl.toLowerCase().split('_'); await remember(env, m.from, '', ssrc);
+        await srokiStart({ tg, env, chat, from: m.from }, sk.split('-')[1] || '', sk.startsWith('srokiua'));
+      }
+      else if (/^hotel-fallas(_|$)/i.test(pl)) { await hotelAsk(env, chat, m.from, pl.split('_')[1] || '', true); }
       else if (/^hotel(_|$)/i.test(pl)) { await hotelAsk(env, chat, m.from, pl.split('_')[1] || ''); }
       else if (text.startsWith('/start')) {
         // ?start=<ключ>_<метка источника>, например chek_site, shtrafy_ig
@@ -255,6 +262,13 @@ export async function onRequestPost({ request, env }) {
         for (const k of sl.keys) { const x = await env.BOT_KV.get(k.name, 'json'); if (x) rows.push(`${x.at.slice(0, 10)} ${PAID[x.key] ? PAID[x.key].title : x.key} ${x.sum} ${x.name || ''} ${x.email || ''}${x.sent ? '' : ' (вручную)'}`); }
         const files = []; for (const k of FILE_KEYS) files.push(`${k}: ${(await env.BOT_KV.get('pf:' + k)) ? 'файл есть' : 'ФАЙЛА НЕТ'}`);
         await tg(env, 'sendMessage', { chat_id: chat, text: `Продаж: ${rows.length}\n${rows.sort().join('\n')}\n\nФайлы: ${files.join(', ')}` });
+      } else if (text === '/posty' && m.from && (m.from.username === env.ADMIN_USERNAME || OWN.includes((m.from.username || '').toLowerCase()))) {
+        // 18.12.2026: какие посты Facebook дали клики по рекламе — метки fbp<ММДД><буква>
+        const rows = []; let cur;
+        do { const l = await env.BOT_KV.list({ prefix: 'go:', cursor: cur }); for (const k of l.keys) { const x = k.name.match(/^go:([^:]+):(fbp\d{4}[a-z]\d*)$/); if (x) rows.push([x[2], x[1], k.name]); } cur = l.list_complete ? null : l.cursor; } while (cur);
+        rows.sort((a, b) => a[0] < b[0] ? 1 : -1); const out = [];
+        for (const [tag, key, name] of rows.slice(0, 40)) out.push(`${tag.slice(5, 7)}.${tag.slice(3, 5)} ${({ n: 'новость', s: 'вечерний пост', l: 'ночной пост' })[tag[7]] || ''} (${tag}) → ${key}: ${await env.BOT_KV.get(name) || 0}`);
+        await tg(env, 'sendMessage', { chat_id: chat, text: 'Клики по рекламе под постами Facebook\n\n' + (out.join('\n') || 'Пока пусто, метки работают с 18.12.2026') });
       } else if (text === '/stat' && m.from && m.from.username === env.ADMIN_USERNAME) {
         const list = await env.BOT_KV.list({ prefix: 'u:' });
         const cnt = {}, srcs = {}, segs = {}; let blocked = 0, stopped = 0;
@@ -269,6 +283,7 @@ export async function onRequestPost({ request, env }) {
         // Любое сообщение человека — Евгению, чтобы ответил сам
         const admin = env.BOT_KV && await env.BOT_KV.get('admin');
         // 16.12.2026: подборка отелей ждёт свой город или свои даты
+        if (m.from && text && await srokiText({ tg, env, chat, from: m.from, admin, who: [m.from.first_name, m.from.last_name].filter(Boolean).join(' ') + (m.from.username ? ' @' + m.from.username : '') }, text)) return new Response('ok');
         if (m.from && text && await hotelText({ tg, env, chat, from: m.from }, text)) return new Response('ok');
         if (admin && String(chat) !== admin) await tg(env, 'forwardMessage', { chat_id: admin, from_chat_id: chat, message_id: m.message_id });
         await remember(env, m.from, '');
@@ -321,8 +336,12 @@ export async function onRequestPost({ request, env }) {
         if (env.BOT_KV) await env.BOT_KV.put(`wait:${k}:${q.from.id}`, new Date().toISOString());
         await tg(env, 'sendMessage', { chat_id: qc, text: 'Записал. Как только видеогайд выйдет, пришлю сюда первым' });
         if (admin && String(qc) !== admin) await tg(env, 'sendMessage', { chat_id: admin, text: `🔔 Ждёт видеогайд: ${who}` });
+      } else if (data.startsWith('sr:') && env.BOT_KV) {
+        await remember(env, q.from, '');
+        await srokiStep({ tg, env, chat: qc, from: q.from }, data);
       } else if (data === 'hotel' || data === 'hh' || data.startsWith('hh:')) {
         if (data === 'hotel' || data === 'hh') await hotelAsk(env, qc, q.from, 'menu');
+        else if (data.endsWith(':x') && env.BOT_KV) { await env.BOT_KV.delete('ss:' + q.from.id); await hotelStep({ tg, env, chat: qc, from: q.from, admin, who }, data); }
         else await hotelStep({ tg, env, chat: qc, from: q.from, admin, who }, data);
       } else if (data === 'menu') {
         await sendMenu(env, qc);

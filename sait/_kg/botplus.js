@@ -117,7 +117,8 @@ export function vnzhStatusA(k, ua) {
     n: 'Если вы ещё не в Испании, юрист бесплатно подскажет, по какому основанию лучше переезжать. Оставьте заявку, и он сам свяжется с вами',
     b: '⚖️ Оставить заявку юристу' };
   if (!T[k]) return null;
-  return { text: T[k], reply_markup: { inline_keyboard: [[{ text: T.b, url: VS_FORM('vs' + k) + (ua ? '&lang=ua' : '') }]] } };
+  const s5 = k === 'z' ? [[{ text: ua ? '📅 Порахувати, коли у мене 5 років' : '📅 Посчитать, когда у меня 5 лет', callback_data: 'sr:z' + (ua ? ':ua' : '') }]] : []; // 18.12.2026: «Мои сроки»
+  return { text: T[k], reply_markup: { inline_keyboard: [[{ text: T.b, url: VS_FORM('vs' + k) + (ua ? '&lang=ua' : '') }]].concat(s5) } };
 }
 export const HUMAN_TEXT = 'Напишите сюда одним сообщением, что нужно. Я получу и отвечу лично';
 

@@ -2,6 +2,7 @@
 // Шлёт одно сообщение через 7 дней после первой шпаргалки про аренду (поле u.d7 ставит webhook.js).
 // Решение Евгения 18.11.2026: через неделю — предложение разбора договора. Пишем только с 10:00 до 20:00 по Мадриду.
 import { GUIDES, NEXT } from './webhook.js';
+import { srokiRun } from '../../_kg/sroki.js'; // 18.12.2026: напоминания «Мои сроки в Испании»
 import { PAID, payUrl, promoOn, REMIND_CODE, minus20, PREVIEW } from '../../_kg/paid.js'; // 11.12.2026: напоминание тем, кто смотрел платный гайд
 import { chainStep1, chainStep3, digestText, digestKeyboard, weekId } from '../../_kg/botplus.js'; // 03.12.2026: цепочка 1 и 3 день, новости недели
 // 11.12.2026: смотрел платный гайд и не купил — через сутки одно сообщение. Включить VIEW_ON = true после «да» Евгения на текст
@@ -48,6 +49,7 @@ export async function onRequestGet({ env }) {
   const h = Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Madrid', hour: 'numeric', hour12: false }).format(new Date()));
   if (!DAY7_ON) return new Response('day7 off');
   if (h < 10 || h >= 20) return new Response('quiet hours');
+  try { await srokiRun(env, tg); } catch (e) { /* остальной прогрев идёт дальше */ }
   const now = Date.now(); let sent = 0, cursor;
   const wd = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Madrid', weekday: 'short' }).format(new Date());
   const wk = weekId(), admin = await env.BOT_KV.get('admin'), digestAll = (await env.BOT_KV.get('digest_on')) === '1';

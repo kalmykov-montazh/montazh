@@ -1601,8 +1601,8 @@ TOPIC_SVC = [
      'Если у вас задержали или отменили рейс, проверьте, положена ли вам компенсация, это занимает пару минут: {u}'),
     (r'паром|балеар|майорк|ибиц|менорк|марокк|танжер', 'paromy',
      'Если собираетесь на паром, цены и рейсы всех компаний удобно сравнить в одном месте: {u}'),
-    (r'фальяс|фалья|fallas|falles', 'fallasgaid',
-     'Если собираетесь на Фальяс, у меня есть гайд, что смотреть, когда и где жить: {u}'),
+    (r'фальяс|фалья|fallas|falles', 'falyas',   # 18.12.2026, после 19.03.2027 вернуть fallasgaid
+     'Если собираетесь на Фальяс, отели в Валенсии на 15–20 марта с настоящими ценами можно посмотреть здесь: {u}'),
     (r'ипотек|euribor|еврибор', 'ipoteka',
      'Если думаете об ипотеке в Испании, брокер подберёт банк и поможет даже после отказа: {u}'),
     (r'растамож|украинск\S* номер|перерегистрац', 'rastamozhka',
@@ -1658,6 +1658,31 @@ def _own_ad(meta):
 TOPIC_SVC = [(re.compile(r, re.I), k, t) for r, k, t in TOPIC_SVC]
 CH_MARKS = CH_MARKS + ('kalmykovgroup.com/go/',)
 
+# 18.12.2026 («своя метка у каждого поста, согласен» — Евгений): вместо общей fbpost каждый пост получает свою метку
+# fbp<ММДД><буква>: n — новость, s — сильный пост вечером, l — длинный ночной; второй пост того же вида за день — с цифрой (fbp1218n2).
+# Клики видны в боте командой /posty, какой метке какой пост — в «Посты\\_служебное\\метки постов.txt»
+POST_TAGS = SYS / 'метки постов.txt'
+
+def _post_tag(kind, path, title, svc=''):
+    try:
+        letter = 'n' if path.name.startswith('000') else ('l' if kind == 'long' else 's')
+        base = time.strftime('fbp%m%d') + letter
+        old = POST_TAGS.read_text(encoding='utf-8').splitlines() if POST_TAGS.exists() else []
+        for ln in old:
+            c = [x.strip() for x in ln.split('|')]
+            if len(c) > 2 and c[2] == path.name and c[0].startswith(base):
+                return c[0]                      # повторный заход с тем же постом — та же метка
+        used = {ln.split('|')[0].strip() for ln in old}
+        tag, n = base, 2
+        while tag in used:
+            tag, n = f'{base}{n}', n + 1
+        with POST_TAGS.open('a', encoding='utf-8') as f:
+            f.write(f"{tag} | {time.strftime('%d.%m.%Y %H:%M')} | {path.name} | {svc} | {(title or '').strip()[:90]}\n")
+        return tag
+    except Exception as e:
+        log(f'метка поста: не вышло ({type(e).__name__}), ставлю общую fbpost')
+        return 'fbpost'
+
 def _topic_service(title, text=''):
     head = ((title or '') + ' ' + (text or '')[:300]).lower()
     for rx, k, t in TOPIC_SVC:
@@ -1679,6 +1704,7 @@ def _channel_comment(page, title, kind, path, text='', meta=None):
         if svc is None:
             svc = None if TRAGEDY_RE.search((title or '') + ' ' + (text or '')[:300]) else _topic_service(title, text)
         if svc:
+            svc = svc.replace('?src=fbpost', '?src=' + _post_tag(kind, path, title, svc.split('/go/')[1].split('?')[0]))
             lines = [svc]
         elif money:
             lines = [CH_ECON_NEWS if is_news else CH_ECON_STRONG]

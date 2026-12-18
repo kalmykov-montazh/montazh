@@ -188,11 +188,26 @@ export async function onRequestGet({ params, env, request, waitUntil }) {
   // 17.12.2026 (Евгений): отели везде ведут к нам — наш сайт бронирования hotels.kalmykovgroup.com (наценка 5 %) или подборка в боте.
   // Trip.com и Vio в каналах, постах и боте больше не ставим; старые посты с /go/oteli и /go/vio сами ведут сюда.
   // Каналы и соцсети → подборка 3 отелей в боте (метка hotel_<сеть>), бот, сайт и без метки → сразу поиск на нашем сайте.
+  // 18.12.2026: «Мои сроки» в боте (5 лет для ПМЖ, TIE, ITV, аренда и напоминания)
+  if (params.key === 'sroki' || params.key === 'sroki5') {
+    const src = (new URL(request.url).searchParams.get('src') || 'go').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20) || 'go';
+    waitUntil(bump(env, request, ['go:sroki', 'go:sroki:' + src]));
+    return Response.redirect('https://t.me/kalmykov_spain_bot?start=sroki' + (/ua$/.test(src) ? 'ua' : '') + (params.key === 'sroki5' ? '-z' : '') + '_' + src, 302);
+  }
+  // 18.12.2026 (Евгений: «Фальяс продаём уже сейчас»): /go/falyas — отели в Валенсии сразу на 15–20 марта 2027. Соцсети → подборка в боте, сайт → наш поиск с датами
+  if (params.key === 'falyas') {
+    const src = (new URL(request.url).searchParams.get('src') || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20);
+    waitUntil(bump(env, request, src ? ['go:falyas', 'go:falyas:' + src] : ['go:falyas']));
+    const net = netOf(src);
+    if (net) return Response.redirect('https://t.me/kalmykov_spain_bot?start=hotel-fallas_' + (src.startsWith('fbp') ? src : net), 302);
+    const lang = /ua$/.test(src) ? 'uk' : 'ru';
+    return Response.redirect('https://hotels.kalmykovgroup.com/hotels?placeId=ChIJb7Dv8ExPYA0ROR1_HwFRo7Q&name=Valencia&checkin=2027-03-15&checkout=2027-03-20&rooms=1&adults=2&occupancies=W3siYWR1bHRzIjoyLCJjaGlsZHJlbiI6W119XQ%3D%3D&language=' + lang + '&currency=EUR', 302);
+  }
   if (params.key === 'oteli' || params.key === 'vio') {
     const src = (new URL(request.url).searchParams.get('src') || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20);
     waitUntil(bump(env, request, src ? ['go:oteli', 'go:oteli:' + src] : ['go:oteli']));
-    const net = { nov: 'tg', ek: 'tg', tgnews: 'tg', tgeko: 'tg', tg: 'tg', fb: 'fb', fbg: 'fb', yt: 'yt', ig: 'ig', tt: 'tt', th: 'th' }[src];
-    if (net) return Response.redirect('https://t.me/kalmykov_spain_bot?start=hotel_' + net, 302);
+    const net = netOf(src);
+    if (net) return Response.redirect('https://t.me/kalmykov_spain_bot?start=hotel_' + (src.startsWith('fbp') ? src : net), 302);
     return Response.redirect('https://hotels.kalmykovgroup.com/?language=ru&currency=EUR', 302);
   }
   if (SERVICES[params.key]) {
@@ -211,7 +226,7 @@ export async function onRequestGet({ params, env, request, waitUntil }) {
       const t = amazonTag(s2);
       return Response.redirect(SERVICES[params.key].replace('tag=kalmykovgroup-21', 'tag=' + t), 302);
     }
-    return Response.redirect(SERVICES[params.key], 302);
+    return Response.redirect(withTag(SERVICES[params.key], (new URL(request.url).searchParams.get('src') || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20)), 302);
   }
   const g = GUIDES[params.key];
   if (!g) return Response.redirect('https://kalmykovgroup.com/gaidy/', 302);
@@ -219,8 +234,27 @@ export async function onRequestGet({ params, env, request, waitUntil }) {
   return Response.redirect(`https://kalmykovgroup.com/gaidy/${g.slug}.pdf`, 302);
 }
 
+// 18.12.2026: откуда клик. Посты Facebook несут свою метку fbp<ММДД><буква> (ставит робот textposts.py), старая общая — fbpost
+function netOf(src) {
+  if (/^fbp/.test(src)) return 'fb';
+  return { nov: 'tg', ek: 'tg', tgnews: 'tg', tgeko: 'tg', tg: 'tg', fb: 'fb', fbg: 'fb', yt: 'yt', ig: 'ig', tt: 'tt', th: 'th' }[src];
+}
+// 18.12.2026 («метка у каждого поста» — да Евгения): метка едет дальше, к партнёру и в заявку, чтобы видеть, какой пост дал продажу.
+// Наши формы — ?src=; Awin и Webgains — clickref; Tradedoubler — epi; CJ — sid. Где параметр сети не подтверждён (Addrevenue, DiscoverCars), ссылку не трогаем
+export function withTag(url, src) {
+  if (!src) return url;
+  let u; try { u = new URL(url); } catch (e) { return url; }
+  const h = u.hostname;
+  if (h === 'kalmykovgroup.com' && !u.pathname.startsWith('/go/')) { if (!u.searchParams.has('src')) u.searchParams.set('src', src); return u.toString(); }
+  if (h === 'www.awin1.com') return url.includes('clickref=go') ? url.replace('clickref=go', 'clickref=' + src) : url;
+  if (h === 'assets.ikhnaie.me') return url + '&clickref=' + src;
+  if (h === 'clk.tradedoubler.com') return url + '&epi=' + src;
+  if (/^www\.(anrdoezrs|tkqlhce|dpbolvw|jdoqocy|kqzyfj)\./.test(h) && !u.search && !u.pathname.includes('/dlg/')) return url + '?sid=' + src;
+  return url;
+}
 // 16.12.2026: метка источника → код отслеживания Amazon
 function amazonTag(src) {
+  if (/^fbp/.test(src)) return 'kalmykovfb-21';   // 18.12.2026: метки постов Facebook
   const m = { fb: 'kalmykovfb', fbg: 'kalmykovfbg', yt: 'kalmykovyt', ig: 'kalmykovig', tt: 'kalmykovtt', th: 'kalmykovth',
     nov: 'kalmykovtgn', tgnews: 'kalmykovtgn', ek: 'kalmykovtge', tgeko: 'kalmykovtge', bot: 'kalmykovbot', wa: 'kalmykovbot' };
   if (m[src]) return m[src] + '-21';

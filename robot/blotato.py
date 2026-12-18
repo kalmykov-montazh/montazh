@@ -166,6 +166,8 @@ _TH_LBL = {
  "amigo": "📶 eSIM Amigo — интернет в поездке без роуминга",
  "talkual": "🇬🇧 Английский онлайн с преподавателем — для взрослых в Испании",
  "vosk": "🗿 Музей восковых фигур Барселоны — билеты онлайн",
+ "falyas": "🔥 Отели на Фальяс в Валенсии, 15–20 марта: подберу 3 варианта по реальным ценам",  # 18.12.2026, убрать после 19.03.2027
+ "sroki": "📅 Когда у вас 5 лет для ПМЖ и когда менять TIE: посчитает и напомнит бот",  # 18.12.2026
  "fallasgaid": "🔥 Гайд «Фальяс 2027 в Валенсии»: что смотреть, когда и где жить — 4,95 € до 31 января",
  "amazon": "🛒 Что купить в съёмную квартиру в Испании — подборка на Amazon (партнёрская ссылка)",
  "ekonomika": "💶 Цены, налоги и пенсии в Испании коротко каждый день в моём канале",
@@ -178,7 +180,9 @@ _TH_URL = {'ekonomika': 'https://t.me/ispaniya_ekonomika', 'novosti': 'https://t
 _TH_TOPIC = [
     ('европротокол|авари|\\bдтп\\b', 'strahovka'),
     ('испанск\\w* (язык|слов)|школ\\w* испанск|языков\\w* школ|españolé|espanole|(учить|учат|урок\\w*|курс\\w*) испанск', 'espanole'),
+    ('фальяс|фалья|fallas|falles|масклет|mascl', 'falyas'),
     ('фальяс|фалья|fallas|falles|масклет|mascl', 'fallasgaid'),
+    ('пмж|larga duraci|\\btie\\b', 'sroki'),
     ('(отмен|задерж)\\S*.{0,15}(рейс|вылет)|забаст\\S*.{0,40}(аэропорт|авиа|пилот|ryanair|vueling|iberia)', 'kompensaciya'),
     ('ипотек|euribor|еврибор', 'ipoteka'),
     ('растамож|украинск\\S* номер|перерегистрац|покупк\\S* (авто|машин)|купить (авто|машин)', 'rastamozhka'),
@@ -223,7 +227,7 @@ _TH_TOPIC = [
     ('цен[аыу]|св[её]т\\b|зарплат|пенси|меркадон|деньг|\\bевро\\b', 'ekonomika'),
     ('закон|новост|забастов', 'novosti'),
 ]
-_TH_RING = ["avto", "ipoteka", "priehal", "petplan", "bilety", "cheklist", "oteli", "rastamozhka", "arendagaid", "ekonomika", "simbye", "yuristy", "espanole", "muzei", "transfer", "vpn", "bbva", "aip", "novosti", "videogaid", "ekskursii", "fit2trip", "mebel", "bagazh", "strahovka", "priehal", "audiogid", "razbor", "ekonomika", "euroace", "talkual", "oteli", "oae", "economybookings", "surfshark", "arendagaid", "remont", "airalo", "novosti", "legalizaciya", "tiqets", "kondicionery", "petgood", "espanole", "welcome", "upravlenie", "sputnik", "hidemy", "ekonomika", "videogaid", "aviaapp", "montazh", "qeeq", "esim", "vosk", "autoeurope", "amigo", "getrentacar", "novosti", "fallasgaid", "amazon", "dropply", "maikai", "tui", "wattcycle", "iberdrola", "igry", "iberdrola", "sait"]  # 13.12.2026: Dropply
+_TH_RING = ["avto", "ipoteka", "priehal", "petplan", "bilety", "cheklist", "oteli", "rastamozhka", "arendagaid", "ekonomika", "simbye", "yuristy", "espanole", "muzei", "transfer", "vpn", "bbva", "aip", "novosti", "videogaid", "ekskursii", "fit2trip", "mebel", "bagazh", "strahovka", "priehal", "audiogid", "razbor", "ekonomika", "euroace", "talkual", "falyas", "oae", "economybookings", "surfshark", "arendagaid", "remont", "airalo", "novosti", "legalizaciya", "tiqets", "kondicionery", "petgood", "espanole", "welcome", "upravlenie", "sputnik", "hidemy", "ekonomika", "videogaid", "aviaapp", "montazh", "qeeq", "esim", "vosk", "autoeurope", "amigo", "getrentacar", "novosti", "fallasgaid", "amazon", "dropply", "maikai", "tui", "wattcycle", "iberdrola", "igry", "iberdrola", "falyas", "sroki", "sait"]  # 13.12.2026: Dropply
 
 # 08.12.2026 (решение Евгения): текстовые посты в Threads залетают чаще роликов — под ними только денежная реклама
 _TH_MONEY = ["yuristy", "espanole", "arendagaid", "ipoteka", "videogaid", "cheklist", "euroace", "priehal", "strahovka", "yuristy", "espanole", "aip", "legalizaciya", "videogaid", "oae", "mebel", "upravlenie", "rastamozhka", "legalizaciya", "iberdrola"]  # 16.12.2026: Iberdrola 70 € за договор  # 13.12.2026: новые партнёры (Яна, Владимир, Сергей) и растаможка — в денежный круг Threads  # 08.12.2026: + видеогайд 29 € (дважды)

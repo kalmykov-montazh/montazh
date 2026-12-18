@@ -28,7 +28,20 @@ const addDays = (s, n) => { const d = new Date(s + 'T12:00:00Z'); d.setUTCDate(d
 const nights = (d1, d2) => Math.round((new Date(d2 + 'T12:00:00Z') - new Date(d1 + 'T12:00:00Z')) / 864e5);
 const fmt = s => { const [y, m, d] = s.split('-'); return `${+d}.${m}`; };
 
+// 18.12.2026 (Евгений: «Фальяс продаём уже сейчас, максимально рекламируем»): готовые даты праздника, после 19.03.2027 кнопки сами пропадут
+const FALLAS = { f5: ['2027-03-15', '2027-03-20'], f2: ['2027-03-18', '2027-03-20'] };
+const fallasOn = () => iso(new Date()) < '2027-03-18';
+export function askFallas() {
+  if (!fallasOn()) return null;
+  return { text: '🔥 Фальяс 2027 в Валенсии. Главные дни праздника с 15 по 19 марта. Подберу 3 отеля по реальным ценам.\n\nКакие ночи нужны?', reply_markup: { inline_keyboard: [
+    [{ text: 'Вся неделя, 15–20 марта', callback_data: 'hh:v:f5' }],
+    [{ text: 'Ночь огня и сожжение, 18–20 марта', callback_data: 'hh:v:f2' }],
+    [{ text: '✍️ Свои даты', callback_data: 'hh:v:x' }]] } };
+}
+
 function dateCode(c) {
+  if (FALLAS[c]) return FALLAS[c];
+  if (c === 'l7' || c === 'l14') { const d = addDays(iso(new Date()), 30); return [d, addDays(d, c === 'l7' ? 7 : 14)]; } // длинные брони
   const now = new Date(); const today = iso(now); const wd = now.getUTCDay(); // 5 = пятница
   let fri = addDays(today, (5 - wd + 7) % 7); if (wd === 6) fri = addDays(today, 6); if (wd === 0) fri = addDays(today, 5);
   if (c === 'w0') return [fri, addDays(fri, 2)];
@@ -71,7 +84,7 @@ function hotelUrl(id, city, d1, d2, p) {
 // ===== Шаги разговора =====
 const btn = (text, data) => ({ text, callback_data: data });
 export function askCity() {
-  const k = Object.keys(CITIES), rows = [];
+  const k = Object.keys(CITIES), rows = fallasOn() ? [[btn('🔥 Фальяс в Валенсии, 15–20 марта', 'hh:v:f5')]] : [];
   for (let i = 0; i < k.length; i += 2) rows.push(k.slice(i, i + 2).map(c => btn(CITIES[c].ru, 'hh:' + c)));
   rows.push([btn('✍️ Другой город', 'hh:x')]);
   return { text: '🏨 Подберу вам 3 отеля по реальным ценам на ваши даты.\n\nКуда едете?', reply_markup: { inline_keyboard: rows } };
@@ -82,6 +95,7 @@ function askDates(c, cityName) {
     [btn(`Эти выходные (${fmt(w0[0])}–${fmt(w0[1])})`, `hh:${c}:w0`)],
     [btn(`Следующие выходные (${fmt(w1[0])}–${fmt(w1[1])})`, `hh:${c}:w1`)],
     [btn('Через 2 недели, выходные', `hh:${c}:w2`), btn('Через месяц, 2 ночи', `hh:${c}:m1`)],
+    [btn('Через месяц, неделя', `hh:${c}:l7`), btn('Через месяц, 2 недели', `hh:${c}:l14`)],
     [btn('✍️ Свои даты', `hh:${c}:x`)]] } };
 }
 function askPax(c, d) {

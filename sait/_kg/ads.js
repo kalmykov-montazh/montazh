@@ -12,6 +12,8 @@ const A = {
   avto: '🚗 Аренда авто по Испании и Европе',
   bilety: '✈️ Дешёвые авиабилеты из Испании',
   oteli: '🏨 Подберу 3 отеля на ваши даты за минуту — реальные цены, бронь у нас',   // 17.12.2026: наш сайт и бот, было Trip.com
+  falyas: '🔥 Отели на Фальяс в Валенсии, 15–20 марта: подберу 3 варианта по реальным ценам',   // 18.12.2026, убрать после 19.03.2027
+  sroki: '📅 Когда у вас 5 лет для ПМЖ и когда менять TIE: посчитает и напомнит бот',   // 18.12.2026
   simbye: '📲 eSIM −15% по промокоду KALMYKOV — интернет в поездке',
   transfer: '🚕 Трансфер из аэропорта — заранее и по фиксированной цене',
   ekskursii: '🗺 Экскурсии по Испании на русском от местных гидов',
@@ -142,8 +144,8 @@ const A = {
 // 13.12.2026: 'oae' вернули — у Яны своя форма kalmykovgroup.com/oae/ (2 раза за круг + по темам Эмиратов и Дубая)
 // Круг: поездки вперемешку с партнёрами, чтобы подряд не шло 5 прокатов машин
 const ROTA_KEYS = [
-  'avto', 'ipoteka', 'priehal', 'petplan', 'bilety', 'cheklist', 'oteli', 'rastamozhka', 'arendagaid', 'simbye', 'yuristy', 'espanole', 'muzei',
-  'transfer', 'vpn', 'bbva', 'aip', 'videogaid', 'ekskursii', 'fit2trip', 'mebel', 'bagazh', 'strahovka', 'priehal', 'audiogid', 'razbor', 'euroace', 'talkual', 'oteli',
+  'avto', 'ipoteka', 'priehal', 'petplan', 'bilety', 'cheklist', 'oteli', 'rastamozhka', 'sroki', 'arendagaid', 'simbye', 'yuristy', 'espanole', 'muzei',
+  'transfer', 'vpn', 'bbva', 'aip', 'videogaid', 'ekskursii', 'fit2trip', 'mebel', 'bagazh', 'strahovka', 'priehal', 'audiogid', 'razbor', 'euroace', 'talkual', 'falyas',
   'economybookings', 'surfshark', 'arendagaid', 'remont', 'airalo', 'legalizaciya', 'tiqets', 'kondicionery', 'petgood', 'espanole', 'welcome', 'upravlenie',
   'sputnik', 'hidemy', 'videogaid', 'aviaapp', 'montazh', 'qeeq', 'esim', 'vosk', 'autoeurope', 'amigo', 'getrentacar',
   'fallasgaid', 'amazon', 'vpechatleniya', 'kemping', 'vino', 'nordpass', 'chay', 'podarok', 'kosmetika',
@@ -152,35 +154,36 @@ const ROTA_KEYS = [
   // 09.12.2026: Gshopper и Newchic — по 2 раза за круг
   'tehnika', 'bilety', 'odezhda', 'yuristy', 'tehnika', 'priehal', 'odezhda',
   // 10.12.2026: Amazon отдельно, скидки дня, распродажа AliExpress, английский онлайн
-  'amazones', 'oteli', 'amazonofertas', 'espanole', 'alirasprodazha', 'englisharmy', 'amazones',
+  'amazones', 'falyas', 'amazonofertas', 'espanole', 'alirasprodazha', 'englisharmy', 'amazones',
   // 10.12.2026: паромы 2 раза за круг, свет и текстиль по разу
   'paromy', 'arendagaid', 'lampy', 'oteli', 'paromy', 'espanole', 'tekstil',
   // 10.12.2026: зарядные станции ALLPOWERS 2 раза за круг
   'zaryad', 'priehal', 'avto', 'zaryad',
   // 10.12.2026 вечер: новые партнёры по разу, подарки (NOTINO) 2 раза до праздников
-  'notino', 'oteli', 'trainline', 'radio', 'axa', 'preply', 'notino', 'ferryhopper', 'gocity', 'saily', 'philips', 'tiendanimal', 'ecoflow', 'audible',
+  'notino', 'falyas', 'trainline', 'radio', 'axa', 'preply', 'notino', 'ferryhopper', 'gocity', 'saily', 'philips', 'tiendanimal', 'ecoflow', 'audible',
   // 11.12.2026: Moulinex, SAILO, Plan B по разу за круг
   'moulinex', 'oteli', 'sailo', 'espanole', 'planb',
   // 12.12.2026: Söll (лыжи) по разу за круг
   'soll',
   // 13.12.2026: Dropply (спортпит) 2 раза за круг — Евгений «везде»
-  'dropply', 'oteli', 'yuristy', 'dropply',
+  'dropply', 'falyas', 'yuristy', 'dropply',
   // 14.12.2026: Maikai Pets (питомцы) по разу за круг
   'maikai', 'avto',
   // 14.12.2026: Webgains — TUI Musement и WattCycle по разу за круг
   'tui', 'oteli', 'wattcycle', 'espanole',
   // 16.12.2026: Iberdrola 2 раза за круг (70 € за договор), Fortuna Digital по разу
-  'iberdrola', 'oteli', 'igry', 'yuristy', 'iberdrola', 'avto',
+  'iberdrola', 'falyas', 'igry', 'yuristy', 'iberdrola', 'avto',
   // 13.12.2026: недвижимость в ОАЭ (Яна) 2 раза за круг
   'oae', 'oteli', 'yuristy', 'oae',
   // 13.12.2026 (Евгений): мебель (Владимир Гой) и перевод денег (Даниил) — обязательно, ещё по разу за круг
   'mebel', 'priehal', 'legalizaciya', 'avto',
   // 13.12.2026: управление (Сергей и Кристина) ещё раз за круг
-  'upravlenie', 'oteli',
+  'upravlenie', 'falyas',
   // 13.12.2026 (Евгений): модификация защиты в ВНЖ — главный упор: шпаргалка и юристы ещё по 2 раза за круг
-  'oshibki', 'avto', 'yuristy', 'oteli', 'oshibki', 'espanole', 'yuristy', 'bilety',
+  'oshibki', 'sroki', 'avto', 'yuristy', 'oteli', 'oshibki', 'espanole', 'yuristy', 'bilety',
   // 10.12.2026: новые гайды, покупка и поиск квартиры по 2 раза за круг
-  'pokupkagaid', 'oteli', 'poiskgaid', 'hozyaingaid', 'avto', 'ispanskiygaid', 'valenciagaid', 'pokupkagaid', 'espanole', 'poiskgaid',
+  'pokupkagaid', 'falyas', 'poiskgaid', 'hozyaingaid', 'avto', 'ispanskiygaid', 'valenciagaid', 'pokupkagaid', 'espanole', 'poiskgaid',
+  'sroki', 'falyas',
 ];
 export const ROTA = ROTA_KEYS.map(k => [k, A[k]]);
 
@@ -192,7 +195,9 @@ const TOPIC_NEWS = [
   [/хозяев|хозяин\S* квартир|сдают|сдать квартир|доход от аренд|нерезидент/, 'hozyaingaid'],
   [/испанск\S* язык|выучить испанск/, 'ispanskiygaid'],
   [/валенси\S* (турист|поездк|выходн)|что посмотреть в валенси/, 'valenciagaid'],
+  [/фальяс|фалья|fallas|falles|масклет|mascl/, 'falyas'],
   [/фальяс|фалья|fallas|falles|масклет|mascl/, 'fallasgaid'],
+  [/пмж|larga duraci|5 лет (легальн|прожив)|карт\S* tie|\btie\b/, 'sroki'],
   // 10.12.2026: паромы и дом
   [/лодк|яхт|катер|парусник|морск\S* прогулк/, 'sailo'],
   [/спортзал|тренажёрн|тренажерн|тренировк|фитнес|протеин|креатин|спортпит|спортивн\S* питани|качалк|бодибилд|похуде|мышц|(^|[^а-яё])gym/, 'dropply'],
@@ -268,6 +273,7 @@ const TOPIC_ECON = [
   [/покупк\S* (квартир|жиль)|цены на жиль|ипотек|itp/, 'pokupkagaid'],
   [/подар|рождеств|новогодн|нов\S* год|корол\S* маг|три корол|reyes/, 'vpechatleniya'],
   [/(^|[^а-яё])вин[оау]([^а-яё]|$)|винн|винодел/, 'vino'],
+  [/фальяс|fallas/, 'falyas'],
   [/фальяс|fallas/, 'fallasgaid'],
   [/ипотек|euribor/, 'ipoteka'],
   [/легализац|происхожден\S* (денег|средств)|перевести деньги|перевод\S* денег|ввоз\S* денег|завести деньги|крипт|биткоин|стейбл|usdt|наличн\S* (денег|деньг|евро|доллар)|сбережени|отмыван|блокир\S* сч[её]т/, 'legalizaciya'],
