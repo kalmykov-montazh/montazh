@@ -75,3 +75,7 @@
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/vremennaya-zashchita-v-ispanii-gde-podat-2026 | 
 2026-12-18 | https://kalmykovgroup.com/polezno/kak-vykladyvat-roliki-vo-vse-sotsseti-blotato | 
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/kak-vykladyvat-roliki-vo-vse-sotsseti-blotato | 
+2026-12-18 | https://kalmykovgroup.com/polezno/bazovyy-schet-v-banke-ispanii-3-evro | 18.12
+2026-12-18 | https://kalmykovgroup.com/polezno/ua/bazovyy-schet-v-banke-ispanii-3-evro | 18.12
+2026-12-18 | https://kalmykovgroup.com/polezno/studencheskaya-viza-v-ispaniyu-cherez-kursy-ispanskogo | 18.12
+2026-12-18 | https://kalmykovgroup.com/polezno/ua/studencheskaya-viza-v-ispaniyu-cherez-kursy-ispanskogo | 18.12

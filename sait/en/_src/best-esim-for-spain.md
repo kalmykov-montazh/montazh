@@ -27,7 +27,7 @@ An eSIM is a SIM card without the plastic. Your data works as soon as you land, 
 
 Checked on 18 December 2026 for one phone line. Some plans already include roaming in Spain, so look at your own contract before you buy anything.
 
-## Spain eSIM price by gigabytes and days
+## Data eSIM for Spain: price by gigabytes and days
 
 These are Airalo's Spain-only plans in December 2026. Other stores price in a similar way, and the cost per gigabyte falls as the plan gets bigger.
 
