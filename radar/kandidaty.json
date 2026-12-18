@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-18T10:32Z",
+ "obnovleno": "2026-12-18T10:52Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 26 свежих",
-  "RTVE: 5 подходящих из 69 свежих",
+  "EFE: 5 подходящих из 27 свежих",
+  "RTVE: 4 подходящих из 84 свежих",
   "El País: 3 подходящих из 12 свежих",
   "El Mundo: 4 подходящих из 16 свежих",
-  "20minutos: 6 подходящих из 32 свежих",
+  "20minutos: 5 подходящих из 33 свежих",
   "Europa Press: 3 подходящих из 5 свежих",
-  "Expansión: 2 подходящих из 4 свежих"
+  "Expansión: 2 подходящих из 5 свежих"
  ],
  "temy": [
   {
@@ -159,6 +159,26 @@
      "zagolovok": "Al menos tres muertos y ocho heridos en Lugansk por un ataque ucraniano a un monovolumen - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVVUVXYW5JRnVZWk9BMzZDaGRNYUJCdzRvRmZNX3FrWm5ObmFPclhyTVJLTm9jWTVic2RLc19KbVR6TTlFT2dxNW4wZW5yQV9oYW9sUmtDb04tN1NWanZ2OWcwNA?oc=5",
      "vremya": "2026-12-18T06:46Z"
+    }
+   ]
+  },
+  {
+   "tema": "Asociación Punto Omega alerta sobre la presión estética y el algoritmo en su short de #ClickConSentido - EFE Comunica",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-18T10:30Z",
+   "poslednee": "2026-12-18T10:30Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX2xsSndIbzhBMlBPX2ZGbGtIc2VobjktVjMzM0lkUThWM1R0QzA0bWNibk1MeE5GUkNoZnVXLU5MZ2hIcUFSYW5RM1JWQlZCQXV4X2FvWFB5UG1LWE9OeW1TNkNQcDFEN1RRYWhUMThwVUc4S0JFV1dzcF9JZldhQU83ZHBfSXZvVDkxaUgwVTkxQjJqUVVYZmo4Y3Q2cjI0VEFKeHZJS1BWNEtmWFp1UDJiemFYSTJ1UUNLQ003ZG9vbUZnZ1pJSWJ3?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Asociación Punto Omega alerta sobre la presión estética y el algoritmo en su short de #ClickConSentido - EFE Comunica",
+     "ssylka": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX2xsSndIbzhBMlBPX2ZGbGtIc2VobjktVjMzM0lkUThWM1R0QzA0bWNibk1MeE5GUkNoZnVXLU5MZ2hIcUFSYW5RM1JWQlZCQXV4X2FvWFB5UG1LWE9OeW1TNkNQcDFEN1RRYWhUMThwVUc4S0JFV1dzcF9JZldhQU83ZHBfSXZvVDkxaUgwVTkxQjJqUVVYZmo4Y3Q2cjI0VEFKeHZJS1BWNEtmWFp1UDJiemFYSTJ1UUNLQ003ZG9vbUZnZ1pJSWJ3?oc=5",
+     "vremya": "2026-12-18T10:30Z"
     }
    ]
   },
