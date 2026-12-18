@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-18T20:20Z",
+ "obnovleno": "2026-12-18T20:40Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 15 свежих",
-  "RTVE: 3 подходящих из 100 свежих",
-  "El País: 0 подходящих из 7 свежих",
-  "El Mundo: 2 подходящих из 8 свежих",
-  "20minutos: 6 подходящих из 23 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "EFE: 4 подходящих из 13 свежих",
+  "RTVE: 2 подходящих из 86 свежих",
+  "El País: 1 подходящих из 7 свежих",
+  "El Mundo: 2 подходящих из 6 свежих",
+  "20minutos: 3 подходящих из 22 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -150,41 +150,6 @@
    ]
   },
   {
-   "tema": "El G7 alerta del auge del terrorismo ultra y de los grupos nihilistas radicalizados en internet - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-18T14:30Z",
-   "poslednee": "2026-12-18T18:40Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxORmJUai1tcUY0Q0Q5ZmluZXJMdUlTVlJqbVVPV3Bsc1ZzQ2lqR25fUzJnei1pemZYTEhyU2FiTWVOeXh2M1F3amhha1NKLXVLQ2JhT0RNYnVaY3gzM1lPbEMzMnEta2M4ZDQwSERidFlNb0N2SW41cXNmSzNKS3hiUXQtWXQ?oc=5",
-    "https://www.elmundo.es/espana/2026/12/18/6b24e08be9cf4a75188b4596.html",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcURHY3h3RzFkUG5CcDk0dmJMazlPWHU1WVY5c3ZtaHpKaWlrQUFuc1hMak16d0pybm1UbmxXN0V5R0dYbGl4bjdnSm5CQWMxeFZhdVRkUUVPM1dHZWpyOXJvdXFlaC02dDJZVzk4WlBuMzNzLUw1NElCLUZXT0VscDJpRG5ybnBha0YyYU85ZFBRZ1FBZ21yZExyY2pMRE14dXZ3OHJ2MXI4QQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Borrasca Diane trae nieve y gran temporal el fin de semana, previo a una Navidad estable - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORmJUai1tcUY0Q0Q5ZmluZXJMdUlTVlJqbVVPV3Bsc1ZzQ2lqR25fUzJnei1pemZYTEhyU2FiTWVOeXh2M1F3amhha1NKLXVLQ2JhT0RNYnVaY3gzM1lPbEMzMnEta2M4ZDQwSERidFlNb0N2SW41cXNmSzNKS3hiUXQtWXQ?oc=5",
-     "vremya": "2026-12-18T14:30Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Protección Civil alerta por el temporal Diane, que dejará fuertes vientos, lluvia, nieve y olas de hasta 10 metros desde el sábado",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b24e08be9cf4a75188b4596.html",
-     "vremya": "2026-12-18T17:19Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El G7 alerta del auge del terrorismo ultra y de los grupos nihilistas radicalizados en internet - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcURHY3h3RzFkUG5CcDk0dmJMazlPWHU1WVY5c3ZtaHpKaWlrQUFuc1hMak16d0pybm1UbmxXN0V5R0dYbGl4bjdnSm5CQWMxeFZhdVRkUUVPM1dHZWpyOXJvdXFlaC02dDJZVzk4WlBuMzNzLUw1NElCLUZXT0VscDJpRG5ybnBha0YyYU85ZFBRZ1FBZ21yZExyY2pMRE14dXZ3OHJ2MXI4QQ?oc=5",
-     "vremya": "2026-12-18T18:40Z"
-    }
-   ]
-  },
-  {
    "tema": "El Gobierno envía a PP y Vox documentación con 2.200 páginas de datos e informes que solicitaron",
    "izdaniy": 2,
    "izdaniya": [
@@ -255,15 +220,16 @@
    ]
   },
   {
-   "tema": "El desempleo en Argentina trepa al 8,3 % en el tercer trimestre, su mayor nivel en cinco años - EFE - Agencia de noticias",
+   "tema": "El Congreso de Estados Unidos aprueba una importante ley agrícola, la primera en ocho años - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
    "pervoe": "2026-12-18T20:10Z",
-   "poslednee": "2026-12-18T20:10Z",
+   "poslednee": "2026-12-18T20:34Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd3VDdVJoQlJ3OERfbmZDRVJVSk85a1VMNTl4elpQYTVYZkxKVmNQX3V2a1MxRkp5YWI5VjB0dGFlN2d6MlBySk9LVTRJSF9TQXBVX3gwMkNMNUFxb1prSWV4c2VHNlpaWWgyY1MtUk9GNXF1el9pWDM2ZzNEZFd3NmZBbGY2RE0?oc=5"
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd3VDdVJoQlJ3OERfbmZDRVJVSk85a1VMNTl4elpQYTVYZkxKVmNQX3V2a1MxRkp5YWI5VjB0dGFlN2d6MlBySk9LVTRJSF9TQXBVX3gwMkNMNUFxb1prSWV4c2VHNlpaWWgyY1MtUk9GNXF1el9pWDM2ZzNEZFd3NmZBbGY2RE0?oc=5",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfVFpzN1Z6ZWxQckxjb2laWUc5ZU03OURJZXBTbjg2UnZBWUMwV3RfUHcxMlZySDMwSG55dm82MFlvX09fZk5IVkVJSDMxSENPZFhWRENucWV3d2R0TEpkZjlDd3o3VUdYMkRKQlYzOFJLaHRmVzEw?oc=5"
    ],
    "zametki": [
     {
@@ -271,6 +237,32 @@
      "zagolovok": "El desempleo en Argentina trepa al 8,3 % en el tercer trimestre, su mayor nivel en cinco años - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd3VDdVJoQlJ3OERfbmZDRVJVSk85a1VMNTl4elpQYTVYZkxKVmNQX3V2a1MxRkp5YWI5VjB0dGFlN2d6MlBySk9LVTRJSF9TQXBVX3gwMkNMNUFxb1prSWV4c2VHNlpaWWgyY1MtUk9GNXF1el9pWDM2ZzNEZFd3NmZBbGY2RE0?oc=5",
      "vremya": "2026-12-18T20:10Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Congreso de Estados Unidos aprueba una importante ley agrícola, la primera en ocho años - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfVFpzN1Z6ZWxQckxjb2laWUc5ZU03OURJZXBTbjg2UnZBWUMwV3RfUHcxMlZySDMwSG55dm82MFlvX09fZk5IVkVJSDMxSENPZFhWRENucWV3d2R0TEpkZjlDd3o3VUdYMkRKQlYzOFJLaHRmVzEw?oc=5",
+     "vremya": "2026-12-18T20:34Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno francés aprueba los últimos presupuestos de la era Macron gracias al partido de Le Pen",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-18T20:26Z",
+   "poslednee": "2026-12-18T20:26Z",
+   "ssylki": [
+    "https://elpais.com/internacional/2026-12-18/el-gobierno-frances-aprueba-los-ultimos-presupuestos-de-la-era-macron-gracias-al-partido-de-le-pen.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Gobierno francés aprueba los últimos presupuestos de la era Macron gracias al partido de Le Pen",
+     "ssylka": "https://elpais.com/internacional/2026-12-18/el-gobierno-frances-aprueba-los-ultimos-presupuestos-de-la-era-macron-gracias-al-partido-de-le-pen.html",
+     "vremya": "2026-12-18T20:26Z"
     }
    ]
   },
@@ -351,6 +343,26 @@
      "zagolovok": "Comprobar Bonoloto: resultados de hoy, viernes 18 de diciembre de 2026",
      "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-viernes-18-diciembre-2026_7075551_0.html",
      "vremya": "2026-12-18T19:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "El G7 alerta del auge del terrorismo ultra y de los grupos nihilistas radicalizados en internet - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-18T18:40Z",
+   "poslednee": "2026-12-18T18:40Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcURHY3h3RzFkUG5CcDk0dmJMazlPWHU1WVY5c3ZtaHpKaWlrQUFuc1hMak16d0pybm1UbmxXN0V5R0dYbGl4bjdnSm5CQWMxeFZhdVRkUUVPM1dHZWpyOXJvdXFlaC02dDJZVzk4WlBuMzNzLUw1NElCLUZXT0VscDJpRG5ybnBha0YyYU85ZFBRZ1FBZ21yZExyY2pMRE14dXZ3OHJ2MXI4QQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El G7 alerta del auge del terrorismo ultra y de los grupos nihilistas radicalizados en internet - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcURHY3h3RzFkUG5CcDk0dmJMazlPWHU1WVY5c3ZtaHpKaWlrQUFuc1hMak16d0pybm1UbmxXN0V5R0dYbGl4bjdnSm5CQWMxeFZhdVRkUUVPM1dHZWpyOXJvdXFlaC02dDJZVzk4WlBuMzNzLUw1NElCLUZXT0VscDJpRG5ybnBha0YyYU85ZFBRZ1FBZ21yZExyY2pMRE14dXZ3OHJ2MXI4QQ?oc=5",
+     "vremya": "2026-12-18T18:40Z"
     }
    ]
   },
@@ -458,6 +470,26 @@
      "zagolovok": "La número 2 de Marlaska niega avisos del CNI y habla de una situación gestionable en Ceuta - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GTC1jQ1I0M3JaWU1nSC1ra2luUTY4UXJpdEI5Sy1TbFNoSlpwRjJoeFktOEpXaDM3LXBadnpIR2M0V2NXZk8weXdkZ3BmWGpQdmtSYWhDMmF2M2tYelZIdGpsNmlSbDFLS19nbnJlSGFRbFJiOU4zTQ?oc=5",
      "vremya": "2026-12-18T17:37Z"
+    }
+   ]
+  },
+  {
+   "tema": "Protección Civil alerta por el temporal Diane, que dejará fuertes vientos, lluvia, nieve y olas de hasta 10 metros desde el sábado",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-18T17:19Z",
+   "poslednee": "2026-12-18T17:19Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/18/6b24e08be9cf4a75188b4596.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Protección Civil alerta por el temporal Diane, que dejará fuertes vientos, lluvia, nieve y olas de hasta 10 metros desde el sábado",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b24e08be9cf4a75188b4596.html",
+     "vremya": "2026-12-18T17:19Z"
     }
    ]
   },
