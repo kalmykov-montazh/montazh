@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-18T09:52Z",
+ "obnovleno": "2026-12-18T10:12Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 23 свежих",
-  "RTVE: 3 подходящих из 71 свежих",
-  "El País: 2 подходящих из 12 свежих",
-  "El Mundo: 6 подходящих из 15 свежих",
-  "20minutos: 5 подходящих из 27 свежих",
-  "Europa Press: 3 подходящих из 8 свежих",
-  "Expansión: 2 подходящих из 3 свежих"
+  "EFE: 4 подходящих из 25 свежих",
+  "RTVE: 5 подходящих из 82 свежих",
+  "El País: 1 подходящих из 9 свежих",
+  "El Mundo: 6 подходящих из 17 свежих",
+  "20minutos: 6 подходящих из 33 свежих",
+  "Europa Press: 3 подходящих из 7 свежих",
+  "Expansión: 2 подходящих из 4 свежих"
  ],
  "temy": [
   {
@@ -135,6 +135,46 @@
    ]
   },
   {
+   "tema": "El Congreso de EEUU, de mayoría republicana, ha asestado el primer revés de este mandato al presidente Trump - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-18T09:52Z",
+   "poslednee": "2026-12-18T09:52Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQURibHpsZjhFVmFsamZsQTgtZEdOQm1sOW54TENIZHJWam96Tk9LS19zLTBtamUxVDlqZmVXdG1mRUFwRWJFc2drd0JMWkNhbmF4YUdHRVh3RkhNUkk3M1h4NTI0ajVWdC1KTVo2OXNqT002U09xeDk0SVJDaUVac25YSFV5WlItaFFYcmw5NHN6LWhYSTNReU9BUjJXNzlWbmVJWXVVMHltbHpHeFFsb293Y01oUC1reDFYN2F2OHBDOWt6ZlhuMHFyQ3JQSjJtZlNGekVhb1VfbGFwODN1UzF4eExGb2wzZDlob2dkejZ5ZlkzcVZGeFFVUzdwMkNY?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Congreso de EEUU, de mayoría republicana, ha asestado el primer revés de este mandato al presidente Trump - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQURibHpsZjhFVmFsamZsQTgtZEdOQm1sOW54TENIZHJWam96Tk9LS19zLTBtamUxVDlqZmVXdG1mRUFwRWJFc2drd0JMWkNhbmF4YUdHRVh3RkhNUkk3M1h4NTI0ajVWdC1KTVo2OXNqT002U09xeDk0SVJDaUVac25YSFV5WlItaFFYcmw5NHN6LWhYSTNReU9BUjJXNzlWbmVJWXVVMHltbHpHeFFsb293Y01oUC1reDFYN2F2OHBDOWt6ZlhuMHFyQ3JQSjJtZlNGekVhb1VfbGFwODN1UzF4eExGb2wzZDlob2dkejZ5ZlkzcVZGeFFVUzdwMkNY?oc=5",
+     "vremya": "2026-12-18T09:52Z"
+    }
+   ]
+  },
+  {
+   "tema": "Mercadona destina 1.300 millones para subir un 6,5% el sueldo, actualizar el IPC y pagar primas a su plantilla",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-18T09:52Z",
+   "poslednee": "2026-12-18T09:52Z",
+   "ssylki": [
+    "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Mercadona destina 1.300 millones para subir un 6,5% el sueldo, actualizar el IPC y pagar primas a su plantilla",
+     "ssylka": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html",
+     "vremya": "2026-12-18T09:52Z"
+    }
+   ]
+  },
+  {
    "tema": "Elma Saiz, portavoz del Gobierno en funciones, insiste en la inocencia del exfiscal general del Estado - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
@@ -151,6 +191,46 @@
      "zagolovok": "Elma Saiz, portavoz del Gobierno en funciones, insiste en la inocencia del exfiscal general del Estado - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUUh3dkpJdWZoUUR1aE43UHM5T1cycGQ1anpkZENtUVFGbERldTZ1c1lSWUd5TzZjV1M0UDgzU0xKZ2JyZUxpRUNHaTFrWDJ4MngxdFNveXhRWmJvQkNzbXN5WkdRbV9FUHdFNUtuLWpOM2EyemJoMmpIem1nTGNhZWk1MmkyT1BHYlIxOF9GSnJtTTNiSWFnTmlwSzcydzFGRW1nYzFmOTBvWkVsVlJzd1N0WV9zZTA3cHJBdW92Z0pvUjVuYTkwdlFRbDB6YlVMVmI4dmt0TQ?oc=5",
      "vremya": "2026-12-18T09:49Z"
+    }
+   ]
+  },
+  {
+   "tema": "Murcia - Luces de navidad para los mayores de residencias - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-18T09:47Z",
+   "poslednee": "2026-12-18T09:47Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ0lHaldjNmpKUE1LejRIcGplckFhYUI0RGNnbGdCZFNySHpOUEpsdV9DWjVrdThHaFpWZXlPcHNlcFc4c2ZFdlhWeDN4UE15YmtoZ1JoakkzeGhOd015YjlVNkJwSHBEUEhQMi1Hd2pHYWw4LXhsQ2RFYlNHcmxpel9qWTNIQ2VpYmNUbzdvUDQxay1IYXd3TVpmVWtaLW5NR1NVZkpBOUVXOU1IMFF2SmRnZlFnNExRZUJ4d09SUTlIa2MxTFpWYlgzd1JtRzRaeUE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Murcia - Luces de navidad para los mayores de residencias - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ0lHaldjNmpKUE1LejRIcGplckFhYUI0RGNnbGdCZFNySHpOUEpsdV9DWjVrdThHaFpWZXlPcHNlcFc4c2ZFdlhWeDN4UE15YmtoZ1JoakkzeGhOd015YjlVNkJwSHBEUEhQMi1Hd2pHYWw4LXhsQ2RFYlNHcmxpel9qWTNIQ2VpYmNUbzdvUDQxay1IYXd3TVpmVWtaLW5NR1NVZkpBOUVXOU1IMFF2SmRnZlFnNExRZUJ4d09SUTlIa2MxTFpWYlgzd1JtRzRaeUE?oc=5",
+     "vremya": "2026-12-18T09:47Z"
+    }
+   ]
+  },
+  {
+   "tema": "Llorca nombra a Elena Bastidas consellera de Vivienda y Empleo tras la salida de Susana Camarero hacia el Senado",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-18T09:45Z",
+   "poslednee": "2026-12-18T09:45Z",
+   "ssylki": [
+    "https://www.20minutos.es/comunidad-valenciana/llorca-nombra-elena-bastidas-consellera-vivienda-empleo-tras-salida-susana-camarero-hacia-senado_7075197_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Llorca nombra a Elena Bastidas consellera de Vivienda y Empleo tras la salida de Susana Camarero hacia el Senado",
+     "ssylka": "https://www.20minutos.es/comunidad-valenciana/llorca-nombra-elena-bastidas-consellera-vivienda-empleo-tras-salida-susana-camarero-hacia-senado_7075197_0.html",
+     "vremya": "2026-12-18T09:45Z"
     }
    ]
   },
@@ -198,6 +278,26 @@
      "zagolovok": "La Fiscalía Europea pedirá al Congreso autorización para investigar también al diputado nacional de Vox José María Sánchez García por su contratación con fondos de la UE",
      "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
      "vremya": "2026-12-18T09:27Z"
+    }
+   ]
+  },
+  {
+   "tema": "Alerta de desabastecimiento de uno de los medicamentos más utilizados por pacientes con hipertensión",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-18T09:22Z",
+   "poslednee": "2026-12-18T09:22Z",
+   "ssylki": [
+    "https://www.20minutos.es/salud/sanidad-alerta-desabastecimiento-uno-los-medicamentos-mas-utilizados-contra-hipertension_7075179_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Alerta de desabastecimiento de uno de los medicamentos más utilizados por pacientes con hipertensión",
+     "ssylka": "https://www.20minutos.es/salud/sanidad-alerta-desabastecimiento-uno-los-medicamentos-mas-utilizados-contra-hipertension_7075179_0.html",
+     "vremya": "2026-12-18T09:22Z"
     }
    ]
   },
