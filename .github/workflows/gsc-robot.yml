@@ -1,7 +1,9 @@
 name: Google — что взял в индекс (раз в день)
 
 # 18.12.2026, решение Евгения: робот сам каждый день смотрит, какие страницы Google не взял, и отправляет карту сайта, если её не читали 7+ дней.
-# Вход в Google без ключей (Workload Identity). Пока нет переменных GCP_WIF и GCP_SA, робот ничего не делает.
+# Вход в Google без ключей (Workload Identity): Google пускает только этот файл из ветки main. Переименуете файл — вход закроется,
+# тогда поправить условие провайдера montazh (Google Cloud, проект montazh → Workload Identity Federation → github).
+# Адреса ниже — не секреты.
 
 on:
   schedule:
@@ -16,7 +18,7 @@ concurrency: {group: gsc-robot, cancel-in-progress: false}
 
 jobs:
   proverka:
-    if: vars.GCP_WIF != '' && github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
@@ -24,8 +26,8 @@ jobs:
       - id: auth
         uses: google-github-actions/auth@v2
         with:
-          workload_identity_provider: ${{ vars.GCP_WIF }}
-          service_account: ${{ vars.GCP_SA }}
+          workload_identity_provider: projects/1005675734785/locations/global/workloadIdentityPools/github/providers/montazh
+          service_account: gsc-robot@montazh-510613.iam.gserviceaccount.com
           token_format: access_token
           access_token_lifetime: 3000s
           access_token_scopes: https://www.googleapis.com/auth/webmasters
