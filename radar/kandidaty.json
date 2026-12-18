@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-18T15:56Z",
+ "obnovleno": "2026-12-18T16:16Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 25 свежих",
-  "RTVE: 6 подходящих из 100 свежих",
+  "EFE: 3 подходящих из 24 свежих",
+  "RTVE: 4 подходящих из 100 свежих",
   "El País: 2 подходящих из 13 свежих",
-  "El Mundo: 0 подходящих из 7 свежих",
-  "20minutos: 5 подходящих из 29 свежих",
+  "El Mundo: 0 подходящих из 8 свежих",
+  "20minutos: 6 подходящих из 29 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
@@ -135,6 +135,34 @@
    ]
   },
   {
+   "tema": "Consumo amplía la alerta sanitaria por la presencia de semillas tóxicas en un pollo envasado, en pimienta rosa y en una mezcla de Brasil",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "El País"
+   ],
+   "pervoe": "2026-12-18T14:42Z",
+   "poslednee": "2026-12-18T16:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/salud/consumo-alerta-presencia-semillas-toxicas-pollo-las-cinco-pimientas-que-vende-un-supermercado_7075413_0.html",
+    "https://elpais.com/sociedad/2026-12-18/consumo-amplia-la-alerta-sanitaria-por-la-presencia-de-semillas-toxicas-en-un-pollo-envasado-en-pimienta-rosa-y-en-una-mezcla-de-brasil.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Alertan de la presencia de semillas tóxicas en el pollo a las cinco pimientas que vende un supermercado",
+     "ssylka": "https://www.20minutos.es/salud/consumo-alerta-presencia-semillas-toxicas-pollo-las-cinco-pimientas-que-vende-un-supermercado_7075413_0.html",
+     "vremya": "2026-12-18T14:42Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Consumo amplía la alerta sanitaria por la presencia de semillas tóxicas en un pollo envasado, en pimienta rosa y en una mezcla de Brasil",
+     "ssylka": "https://elpais.com/sociedad/2026-12-18/consumo-amplia-la-alerta-sanitaria-por-la-presencia-de-semillas-toxicas-en-un-pollo-envasado-en-pimienta-rosa-y-en-una-mezcla-de-brasil.html",
+     "vremya": "2026-12-18T16:00Z"
+    }
+   ]
+  },
+  {
    "tema": "La número 2 de Marlaska niega avisos del CNI y habla de una situación gestionable en Ceuta - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
@@ -198,30 +226,42 @@
    ]
   },
   {
-   "tema": "🔺 Vox pagaría con dinero europeo a un diputado del Congreso, según 'Cadena Ser'. - RTVE Stories",
-   "izdaniy": 2,
+   "tema": "Una tenista serbia, sancionada con 18 años de inhabilitación y una multa de 70.000 dólares por \"amañar sus partidos\"",
+   "izdaniy": 1,
    "izdaniya": [
-    "El País",
-    "RTVE"
+    "20minutos"
    ],
-   "pervoe": "2026-12-18T10:14Z",
-   "poslednee": "2026-12-18T11:05Z",
+   "pervoe": "2026-12-18T16:01Z",
+   "poslednee": "2026-12-18T16:01Z",
    "ssylki": [
-    "https://elpais.com/espana/2026-12-18/el-diputado-de-vox-jose-maria-sanchez-oculta-al-congreso-que-cobra-del-parlamento-europeo.html",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBZWdET1M1bVpwOS04SWFhZzhIWlREOWIzajVEQlFlOWNCbjZIaHQ2enBEZVVjSkJkeGNvcUdULXJxS3RHajlURHdwTFhYM25nVWwxQlZ5eklHdno5M0JZRnNnU2txZ2k0SGx4Q1pIZzhPOXdGQkZUZmttLWtROVU?oc=5"
+    "https://www.20minutos.es/deportes/tenis/una-tenista-serbia-sancionada-con-18-anos-inhabilitacion-una-multa-70-000-dolares-por-amanar-sus-partidos_7075466_0.html"
    ],
    "zametki": [
     {
-     "izd": "El País",
-     "zagolovok": "El diputado de Vox José María Sánchez oculta al Congreso que cobra del Parlamento Europeo",
-     "ssylka": "https://elpais.com/espana/2026-12-18/el-diputado-de-vox-jose-maria-sanchez-oculta-al-congreso-que-cobra-del-parlamento-europeo.html",
-     "vremya": "2026-12-18T10:14Z"
-    },
+     "izd": "20minutos",
+     "zagolovok": "Una tenista serbia, sancionada con 18 años de inhabilitación y una multa de 70.000 dólares por \"amañar sus partidos\"",
+     "ssylka": "https://www.20minutos.es/deportes/tenis/una-tenista-serbia-sancionada-con-18-anos-inhabilitacion-una-multa-70-000-dolares-por-amanar-sus-partidos_7075466_0.html",
+     "vremya": "2026-12-18T16:01Z"
+    }
+   ]
+  },
+  {
+   "tema": "La mujer de Óscar Freire teme por su vida: \"Entró en la vivienda, intentó estrangularla y fue contundente con un arma\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-18T15:55Z",
+   "poslednee": "2026-12-18T15:55Z",
+   "ssylki": [
+    "https://www.20minutos.es/deportes/mujer-oscar-freire-teme-por-su-vida-entro-vivienda-intento-estrangularla-fue-contundente-con-un-arma_7075453_0.html"
+   ],
+   "zametki": [
     {
-     "izd": "RTVE",
-     "zagolovok": "🔺 Vox pagaría con dinero europeo a un diputado del Congreso, según 'Cadena Ser'. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBZWdET1M1bVpwOS04SWFhZzhIWlREOWIzajVEQlFlOWNCbjZIaHQ2enBEZVVjSkJkeGNvcUdULXJxS3RHajlURHdwTFhYM25nVWwxQlZ5eklHdno5M0JZRnNnU2txZ2k0SGx4Q1pIZzhPOXdGQkZUZmttLWtROVU?oc=5",
-     "vremya": "2026-12-18T11:05Z"
+     "izd": "20minutos",
+     "zagolovok": "La mujer de Óscar Freire teme por su vida: \"Entró en la vivienda, intentó estrangularla y fue contundente con un arma\"",
+     "ssylka": "https://www.20minutos.es/deportes/mujer-oscar-freire-teme-por-su-vida-entro-vivienda-intento-estrangularla-fue-contundente-con-un-arma_7075453_0.html",
+     "vremya": "2026-12-18T15:55Z"
     }
    ]
   },
@@ -293,7 +333,7 @@
    ]
   },
   {
-   "tema": "Alerta: informes de ciberseguridad prevén que los ciberataques pisarán el acelerador en 2027 impulsados por la IA - RTVE.es",
+   "tema": "Informes de ciberseguridad alertan de que los ciberataques pisarán el acelerador en 2027 impulsados por la IA - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
@@ -301,12 +341,19 @@
    "pervoe": "2026-12-18T15:23Z",
    "poslednee": "2026-12-18T15:23Z",
    "ssylki": [
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcXZlWEI2X2JLcGtqOG1jelNMSEtEVjhYR21obWhHZ3hEcVNNS0lCd3Z6NHR1SWJlclZLSHVaMm9OU1c5TXF3ZXZ4VkZjaEZWMFNXN05QSXBRcDhGdko3ODRkbGFyRUxqYS11dWdYZzR0M3hjSnpscF9Ub0piNC02T05UQ1k5bDNNM1dEVnZnelJCbXN0R2hURmxId3kyelNBY1Y5VEI3T1B4d2EtM2Z5RVVSTQ?oc=5",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcXZlWEI2X2JLcGtqOG1jelNMSEtEVjhYR21obWhHZ3hEcVNNS0lCd3Z6NHR1SWJlclZLSHVaMm9OU1c5TXF3ZXZ4VkZjaEZWMFNXN05QSXBRcDhGdko3ODRkbGFyRUxqYS11dWdYZzR0M3hjSnpscF9Ub0piNC02T05UQ1k5bDNNM1dEVnZnelJCbXN0R2hURmxId3kyelNBY1Y5VEI3T1B4d2EtM2Z5RVVSTQ?oc=5"
    ],
    "zametki": [
     {
      "izd": "RTVE",
      "zagolovok": "Alerta: informes de ciberseguridad prevén que los ciberataques pisarán el acelerador en 2027 impulsados por la IA - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcXZlWEI2X2JLcGtqOG1jelNMSEtEVjhYR21obWhHZ3hEcVNNS0lCd3Z6NHR1SWJlclZLSHVaMm9OU1c5TXF3ZXZ4VkZjaEZWMFNXN05QSXBRcDhGdko3ODRkbGFyRUxqYS11dWdYZzR0M3hjSnpscF9Ub0piNC02T05UQ1k5bDNNM1dEVnZnelJCbXN0R2hURmxId3kyelNBY1Y5VEI3T1B4d2EtM2Z5RVVSTQ?oc=5",
+     "vremya": "2026-12-18T15:23Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Informes de ciberseguridad alertan de que los ciberataques pisarán el acelerador en 2027 impulsados por la IA - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcXZlWEI2X2JLcGtqOG1jelNMSEtEVjhYR21obWhHZ3hEcVNNS0lCd3Z6NHR1SWJlclZLSHVaMm9OU1c5TXF3ZXZ4VkZjaEZWMFNXN05QSXBRcDhGdko3ODRkbGFyRUxqYS11dWdYZzR0M3hjSnpscF9Ub0piNC02T05UQ1k5bDNNM1dEVnZnelJCbXN0R2hURmxId3kyelNBY1Y5VEI3T1B4d2EtM2Z5RVVSTQ?oc=5",
      "vremya": "2026-12-18T15:23Z"
     }
@@ -389,26 +436,6 @@
      "zagolovok": "José Manuel perdió 20 décimos de Lotería de Navidad... y pide ayuda para encontrarlos: \"Se esfumaron como por arte de magia\"",
      "ssylka": "https://www.20minutos.es/galicia/jose-manuel-perdio-20-decimos-loteria-ahora-pide-ayuda-para-recuperarlos-se-esfumaron-como-por-arte-magia_7075368_0.html",
      "vremya": "2026-12-18T14:45Z"
-    }
-   ]
-  },
-  {
-   "tema": "Alertan de la presencia de semillas tóxicas en el pollo a las cinco pimientas que vende un supermercado",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-18T14:42Z",
-   "poslednee": "2026-12-18T14:42Z",
-   "ssylki": [
-    "https://www.20minutos.es/salud/consumo-alerta-presencia-semillas-toxicas-pollo-las-cinco-pimientas-que-vende-un-supermercado_7075413_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Alertan de la presencia de semillas tóxicas en el pollo a las cinco pimientas que vende un supermercado",
-     "ssylka": "https://www.20minutos.es/salud/consumo-alerta-presencia-semillas-toxicas-pollo-las-cinco-pimientas-que-vende-un-supermercado_7075413_0.html",
-     "vremya": "2026-12-18T14:42Z"
     }
    ]
   },
@@ -794,6 +821,26 @@
    ]
   },
   {
+   "tema": "🔺 Vox pagaría con dinero europeo a un diputado del Congreso, según 'Cadena Ser'. - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-18T11:05Z",
+   "poslednee": "2026-12-18T11:05Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBZWdET1M1bVpwOS04SWFhZzhIWlREOWIzajVEQlFlOWNCbjZIaHQ2enBEZVVjSkJkeGNvcUdULXJxS3RHajlURHdwTFhYM25nVWwxQlZ5eklHdno5M0JZRnNnU2txZ2k0SGx4Q1pIZzhPOXdGQkZUZmttLWtROVU?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔺 Vox pagaría con dinero europeo a un diputado del Congreso, según 'Cadena Ser'. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBZWdET1M1bVpwOS04SWFhZzhIWlREOWIzajVEQlFlOWNCbjZIaHQ2enBEZVVjSkJkeGNvcUdULXJxS3RHajlURHdwTFhYM25nVWwxQlZ5eklHdno5M0JZRnNnU2txZ2k0SGx4Q1pIZzhPOXdGQkZUZmttLWtROVU?oc=5",
+     "vremya": "2026-12-18T11:05Z"
+    }
+   ]
+  },
+  {
    "tema": "Hostelworld y Booking alertan de dos 'hackeos' que ponen en riesgo los datos de los viajeros en plena campaña de Navidad",
    "izdaniy": 1,
    "izdaniya": [
@@ -897,46 +944,6 @@
      "zagolovok": "🤔 ¿Por qué el cantante niega que le asaltaran violentamente? - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uRThnVmhPMk5ndXd3ZFVNamRwbnJ1NzlpYURVZXBRRmJ6LVpRd200ZzhRc3RtX2xlNTdmYU5yeW16TE1zU2Qybm1sZnZzNV9jd1l3RzhMem00SllOWDVLdTBlRm5WX0NkYWFFTnVGaXY1cFdaVU9iT1hNT3ZaamM?oc=5",
      "vremya": "2026-12-18T10:23Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno de Japón revisa su estrategia de defensa y preparará al país para un conflicto prolongado - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T10:15Z",
-   "poslednee": "2026-12-18T10:15Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMzBsZUlXOVBrSTVycC1VMS1fRlVxeGdwZ3hKZllsSUpVRm9zM3hBU216TTVaTkROdjR0eE9oME1yYk1fVU9FVml4bEdEX2FJY1RHUi1HamdLRzJKNy1WYzFSVmxHbDlHVlhSXzEzMFkxUTBWRE1qWG9ObFZBRGVncVdnZk1zRF9iQ3dOQ1NDd0c2ZUtNZkx3UGlWd1JHLXVOZnozNm1GWUNJTy1YT2ZraWhhTmJCaEk5UmpBWkQ4WXV4ZWl0RnVRa3hZekhYakxRaFJv?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno de Japón revisa su estrategia de defensa y preparará al país para un conflicto prolongado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMzBsZUlXOVBrSTVycC1VMS1fRlVxeGdwZ3hKZllsSUpVRm9zM3hBU216TTVaTkROdjR0eE9oME1yYk1fVU9FVml4bEdEX2FJY1RHUi1HamdLRzJKNy1WYzFSVmxHbDlHVlhSXzEzMFkxUTBWRE1qWG9ObFZBRGVncVdnZk1zRF9iQ3dOQ1NDd0c2ZUtNZkx3UGlWd1JHLXVOZnozNm1GWUNJTy1YT2ZraWhhTmJCaEk5UmpBWkQ4WXV4ZWl0RnVRa3hZekhYakxRaFJv?oc=5",
-     "vremya": "2026-12-18T10:15Z"
-    }
-   ]
-  },
-  {
-   "tema": "Anticorrupción encarga a Hacienda revisar las compras de mascarillas del Gobierno de Ayuso tras la denuncia de Ábalos",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-18T10:06Z",
-   "poslednee": "2026-12-18T10:06Z",
-   "ssylki": [
-    "https://elpais.com/espana/madrid/2026-12-18/anticorrupcion-encarga-a-hacienda-revisar-las-compras-de-mascarillas-del-gobierno-de-ayuso-tras-la-denuncia-de-abalos.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Anticorrupción encarga a Hacienda revisar las compras de mascarillas del Gobierno de Ayuso tras la denuncia de Ábalos",
-     "ssylka": "https://elpais.com/espana/madrid/2026-12-18/anticorrupcion-encarga-a-hacienda-revisar-las-compras-de-mascarillas-del-gobierno-de-ayuso-tras-la-denuncia-de-abalos.html",
-     "vremya": "2026-12-18T10:06Z"
     }
    ]
   }
