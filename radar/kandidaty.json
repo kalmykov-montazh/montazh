@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-18T11:13Z",
+ "obnovleno": "2026-12-18T11:33Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 24 свежих",
-  "RTVE: 7 подходящих из 98 свежих",
-  "El País: 5 подходящих из 12 свежих",
-  "El Mundo: 3 подходящих из 14 свежих",
-  "20minutos: 5 подходящих из 31 свежих",
-  "Europa Press: 1 подходящих из 1 свежих",
-  "Expansión: 3 подходящих из 6 свежих"
+  "EFE: 3 подходящих из 23 свежих",
+  "RTVE: 7 подходящих из 100 свежих",
+  "El País: 5 подходящих из 13 свежих",
+  "El Mundo: 1 подходящих из 11 свежих",
+  "20minutos: 3 подходящих из 29 свежих",
+  "Europa Press: 2 подходящих из 3 свежих",
+  "Expansión: 2 подходящих из 5 свежих"
  ],
  "temy": [
   {
@@ -71,9 +71,10 @@
    ]
   },
   {
-   "tema": "El Banco de España prevé un freno suave del PIB en 2027, con inflación más moderada",
-   "izdaniy": 3,
+   "tema": "El Banco de España rebaja sus previsiones de inflación al 3,2% el año que viene y mantiene el crecimiento",
+   "izdaniy": 4,
    "izdaniya": [
+    "20minutos",
     "El País",
     "Europa Press",
     "Expansión"
@@ -83,7 +84,8 @@
    "ssylki": [
     "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
     "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion-20261218120052.html",
-    "https://www.expansion.com/economia/2026/12/18/banco-espana-preve-freno-suave-pib-2027-inflacion-moderada.html"
+    "https://www.expansion.com/economia/2026/12/18/banco-espana-preve-freno-suave-pib-2027-inflacion-moderada.html",
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-rebaja-sus-previsiones-inflacion-3-2-ano-que-viene-mantiene-crecimiento-2-2_7075022_0.html"
    ],
    "zametki": [
     {
@@ -103,11 +105,53 @@
      "zagolovok": "El Banco de España prevé un freno suave del PIB en 2027, con inflación más moderada",
      "ssylka": "https://www.expansion.com/economia/2026/12/18/banco-espana-preve-freno-suave-pib-2027-inflacion-moderada.html",
      "vremya": "2026-12-18T11:00Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Banco de España rebaja sus previsiones de inflación al 3,2% el año que viene y mantiene el crecimiento",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-rebaja-sus-previsiones-inflacion-3-2-ano-que-viene-mantiene-crecimiento-2-2_7075022_0.html",
+     "vremya": "2026-12-18T11:00Z"
     }
    ]
   },
   {
-   "tema": "La firma de hipotecas se hunde un 20% en octubre - RTVE.es",
+   "tema": "🔺 Vox pagaría con dinero europeo a un diputado del Congreso, según 'Cadena Ser'. - RTVE Stories",
+   "izdaniy": 3,
+   "izdaniya": [
+    "El Mundo",
+    "El País",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-18T09:27Z",
+   "poslednee": "2026-12-18T11:05Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
+    "https://elpais.com/espana/2026-12-18/el-diputado-de-vox-jose-maria-sanchez-oculta-al-congreso-que-cobra-del-parlamento-europeo.html",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBZWdET1M1bVpwOS04SWFhZzhIWlREOWIzajVEQlFlOWNCbjZIaHQ2enBEZVVjSkJkeGNvcUdULXJxS3RHajlURHdwTFhYM25nVWwxQlZ5eklHdno5M0JZRnNnU2txZ2k0SGx4Q1pIZzhPOXdGQkZUZmttLWtROVU?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La Fiscalía Europea pedirá al Congreso autorización para investigar también al diputado nacional de Vox José María Sánchez García por su contratación con fondos de la UE",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
+     "vremya": "2026-12-18T09:27Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El diputado de Vox José María Sánchez oculta al Congreso que cobra del Parlamento Europeo",
+     "ssylka": "https://elpais.com/espana/2026-12-18/el-diputado-de-vox-jose-maria-sanchez-oculta-al-congreso-que-cobra-del-parlamento-europeo.html",
+     "vremya": "2026-12-18T10:14Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔺 Vox pagaría con dinero europeo a un diputado del Congreso, según 'Cadena Ser'. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBZWdET1M1bVpwOS04SWFhZzhIWlREOWIzajVEQlFlOWNCbjZIaHQ2enBEZVVjSkJkeGNvcUdULXJxS3RHajlURHdwTFhYM25nVWwxQlZ5eklHdno5M0JZRnNnU2txZ2k0SGx4Q1pIZzhPOXdGQkZUZmttLWtROVU?oc=5",
+     "vremya": "2026-12-18T11:05Z"
+    }
+   ]
+  },
+  {
+   "tema": "La firma de hipotecas cae cerca de un 20% en octubre por el encarecimiento del crédito, pero los precios siguen subiendo - RTVE.es",
    "izdaniy": 3,
    "izdaniya": [
     "EFE",
@@ -119,6 +163,7 @@
    "ssylki": [
     "https://elpais.com/economia/vivienda/2026-12-18/la-firma-de-hipotecas-cae-un-20-en-octubre-y-confirma-el-frenazo-del-mercado-inmobiliario.html",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFVuYURFeDNOQzVvTE1XWkNNYUdHY0pPdlNVcmRpbjM5eG4yQnVfNk5McGtZVm5VUVBxS282S0VDbkZWT3Y4bmtlZEIxTzNENEM0cURlUm9IOXZja1gyRjF4Mm11S2JCZm9kVS05ZVRpTHlOSjhBd3dTMnRnWXhOdzdzdVlmT3BaZDN2RWNHd2loMkw3RC03cmstWnBIQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5",
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5"
    ],
    "zametki": [
@@ -139,34 +184,12 @@
      "zagolovok": "La firma de hipotecas se hunde un 20% en octubre - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5",
      "vremya": "2026-12-18T09:35Z"
-    }
-   ]
-  },
-  {
-   "tema": "El diputado de Vox José María Sánchez oculta al Congreso que cobra del Parlamento Europeo",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El Mundo",
-    "El País"
-   ],
-   "pervoe": "2026-12-18T09:27Z",
-   "poslednee": "2026-12-18T10:14Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
-    "https://elpais.com/espana/2026-12-18/el-diputado-de-vox-jose-maria-sanchez-oculta-al-congreso-que-cobra-del-parlamento-europeo.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La Fiscalía Europea pedirá al Congreso autorización para investigar también al diputado nacional de Vox José María Sánchez García por su contratación con fondos de la UE",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
-     "vremya": "2026-12-18T09:27Z"
     },
     {
-     "izd": "El País",
-     "zagolovok": "El diputado de Vox José María Sánchez oculta al Congreso que cobra del Parlamento Europeo",
-     "ssylka": "https://elpais.com/espana/2026-12-18/el-diputado-de-vox-jose-maria-sanchez-oculta-al-congreso-que-cobra-del-parlamento-europeo.html",
-     "vremya": "2026-12-18T10:14Z"
+     "izd": "RTVE",
+     "zagolovok": "La firma de hipotecas cae cerca de un 20% en octubre por el encarecimiento del crédito, pero los precios siguen subiendo - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5",
+     "vremya": "2026-12-18T09:35Z"
     }
    ]
   },
@@ -199,6 +222,53 @@
    ]
   },
   {
+   "tema": "Mercadona destina 1.300 millones para subir los sueldos el IPC más otro 6,5% y pagar primas a su plantilla",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-18T09:52Z",
+   "poslednee": "2026-12-18T11:17Z",
+   "ssylki": [
+    "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html",
+    "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Mercadona destina 1.300 millones para subir un 6,5% el sueldo, actualizar el IPC y pagar primas a su plantilla",
+     "ssylka": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html",
+     "vremya": "2026-12-18T09:52Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Mercadona destina 1.300 millones para subir los sueldos el IPC más otro 6,5% y pagar primas a su plantilla",
+     "ssylka": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html",
+     "vremya": "2026-12-18T11:17Z"
+    }
+   ]
+  },
+  {
+   "tema": "Bildu ofrece sus votos para que la izquierda tenga la mayor representación posible en la Mesa del Congreso",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-18T11:11Z",
+   "poslednee": "2026-12-18T11:11Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-bildu-ofrece-votos-izquierda-tenga-mayor-representacion-posible-mesa-congreso-20261218121100.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Bildu ofrece sus votos para que la izquierda tenga la mayor representación posible en la Mesa del Congreso",
+     "ssylka": "https://www.europapress.es/nacional/noticia-bildu-ofrece-votos-izquierda-tenga-mayor-representacion-posible-mesa-congreso-20261218121100.html",
+     "vremya": "2026-12-18T11:11Z"
+    }
+   ]
+  },
+  {
    "tema": "Ayuso aprueba sus últimos presupuestos antes de las elecciones tras ausentarse del debate para firmar ejemplares de su libro",
    "izdaniy": 1,
    "izdaniya": [
@@ -219,6 +289,26 @@
    ]
   },
   {
+   "tema": "Booking y Hostelworld alertan de dos ciberataques que ponen en riesgo los datos de los viajeros en plena campaña de Navidad",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-18T11:01Z",
+   "poslednee": "2026-12-18T11:01Z",
+   "ssylki": [
+    "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-booking-hostelworld-datos-viajeros-navidad_7075217_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Booking y Hostelworld alertan de dos ciberataques que ponen en riesgo los datos de los viajeros en plena campaña de Navidad",
+     "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-booking-hostelworld-datos-viajeros-navidad_7075217_0.html",
+     "vremya": "2026-12-18T11:01Z"
+    }
+   ]
+  },
+  {
    "tema": "El Banco de España revisa al alza el déficit público de 2026 por las últimas medidas electorales del Gobierno",
    "izdaniy": 1,
    "izdaniya": [
@@ -234,26 +324,6 @@
      "izd": "El Mundo",
      "zagolovok": "El Banco de España revisa al alza el déficit público de 2026 por las últimas medidas electorales del Gobierno",
      "ssylka": "https://www.elmundo.es/economia/2026/12/18/6b242370fc6c83b5578b45ab.html",
-     "vremya": "2026-12-18T11:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Banco de España rebaja sus previsiones de inflación al 3,2% el año que viene y mantiene el crecimiento",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-18T11:00Z",
-   "poslednee": "2026-12-18T11:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-rebaja-sus-previsiones-inflacion-3-2-ano-que-viene-mantiene-crecimiento-2-2_7075022_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Banco de España rebaja sus previsiones de inflación al 3,2% el año que viene y mantiene el crecimiento",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-rebaja-sus-previsiones-inflacion-3-2-ano-que-viene-mantiene-crecimiento-2-2_7075022_0.html",
      "vremya": "2026-12-18T11:00Z"
     }
    ]
@@ -401,26 +471,6 @@
      "izd": "RTVE",
      "zagolovok": "El Congreso de EEUU, de mayoría republicana, ha asestado el primer revés de este mandato al presidente Trump - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQURibHpsZjhFVmFsamZsQTgtZEdOQm1sOW54TENIZHJWam96Tk9LS19zLTBtamUxVDlqZmVXdG1mRUFwRWJFc2drd0JMWkNhbmF4YUdHRVh3RkhNUkk3M1h4NTI0ajVWdC1KTVo2OXNqT002U09xeDk0SVJDaUVac25YSFV5WlItaFFYcmw5NHN6LWhYSTNReU9BUjJXNzlWbmVJWXVVMHltbHpHeFFsb293Y01oUC1reDFYN2F2OHBDOWt6ZlhuMHFyQ3JQSjJtZlNGekVhb1VfbGFwODN1UzF4eExGb2wzZDlob2dkejZ5ZlkzcVZGeFFVUzdwMkNY?oc=5",
-     "vremya": "2026-12-18T09:52Z"
-    }
-   ]
-  },
-  {
-   "tema": "Mercadona destina 1.300 millones para subir un 6,5% el sueldo, actualizar el IPC y pagar primas a su plantilla",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-18T09:52Z",
-   "poslednee": "2026-12-18T09:52Z",
-   "ssylki": [
-    "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Mercadona destina 1.300 millones para subir un 6,5% el sueldo, actualizar el IPC y pagar primas a su plantilla",
-     "ssylka": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html",
      "vremya": "2026-12-18T09:52Z"
     }
    ]
