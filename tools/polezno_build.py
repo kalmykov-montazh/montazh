@@ -61,12 +61,22 @@ def render(body):
         if kind == 'p': out.append('<p>' + '<br>'.join(inline(x) for x in block) + '</p>')
         elif kind == 'ul': out.append('<ul>' + ''.join(f'<li>{inline(x)}</li>' for x in block) + '</ul>')
         elif kind == 'ol': out.append('<ol class="steps">' + ''.join(f'<li>{inline(x)}</li>' for x in block) + '</ol>')
+        elif kind == 'table':
+            rs = [[c.strip() for c in x.strip('|').split('|')] for x in block if not re.fullmatch(r'[|\s:-]+', x)]
+            td = 'style="text-align:left;padding:9px 10px;border-bottom:1px solid #E3E8EF;vertical-align:top"'
+            row = lambda r, t: '<tr>' + ''.join(f'<{t} {td}>{inline(c)}</{t}>' for c in r) + '</tr>'
+            out.append('<div style="overflow-x:auto;margin:14px 0"><table style="border-collapse:collapse;width:100%;font-size:15px">'
+                       + row(rs[0], 'th') + ''.join(row(r, 'td') for r in rs[1:]) + '</table></div>')
         elif kind == 'box': out.append('<div class="box">' + '<br>'.join(inline(x) for x in block) + '</div>')
         block, kind = [], None
     for raw in body.split('\n'):
         l = raw.strip()
         if not l: flush(); continue
         if l.startswith('### '): flush(); out.append(f'<h3>{inline(l[4:])}</h3>'); continue  # 26.11.2026: вопросы FAQ
+        if l.startswith('|') and l.endswith('|'):   # 18.12.2026: таблицы «| a | b |», первая строка — шапка
+            if kind != 'table': flush(); kind = 'table'
+            block.append(l); continue
+        if kind == 'table': flush()
         if l.startswith('## '): flush(); out.append(f'<h2>{inline(l[3:])}</h2>'); continue
         m = re.match(r'^(- |• |\d+[.)] |> )(.*)', l)
         k = {'- ': 'ul', '• ': 'ul', '> ': 'box'}.get(m.group(1), 'ol') if m else 'p'
