@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-18T15:36Z",
+ "obnovleno": "2026-12-18T15:56Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 24 свежих",
+  "EFE: 3 подходящих из 25 свежих",
   "RTVE: 6 подходящих из 100 свежих",
-  "El País: 1 подходящих из 15 свежих",
-  "El Mundo: 1 подходящих из 11 свежих",
-  "20minutos: 4 подходящих из 29 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "El País: 2 подходящих из 13 свежих",
+  "El Mundo: 0 подходящих из 7 свежих",
+  "20minutos: 5 подходящих из 29 свежих",
+  "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "El paro y la baja emancipación lastran el desarrollo de la juventud andaluza, según Fad - EFE - Agencia de noticias",
+   "tema": "Elena Bastidas, el relevo de Camarero al frente de Vivienda, Empleo, Juventud e Igualdad - EFE - Agencia de noticias",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -23,7 +23,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-18T11:00Z",
-   "poslednee": "2026-12-18T11:58Z",
+   "poslednee": "2026-12-18T15:42Z",
    "ssylki": [
     "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
     "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion-20261218120052.html",
@@ -82,50 +82,30 @@
      "zagolovok": "El paro y la baja emancipación lastran el desarrollo de la juventud andaluza, según Fad - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQXFmRFVKU2lfMUwwRnp0T0JfQWFPWTFqSXZBbFNtejdrSE8wbjcwRTQ5Qzk4Z2tRZXJOcTI0cUExcFgxdlExOVFsT1FLY1NWcW96V1Ixb1lXblZwM1E5TkxxZEtRaVRIcV9xZHRMRG5TeVNoSGJidHlBSkJ5ZFNjSmRXRE5Xa1dNNnlWNjhKSjRvMEpYMHJmT0U4SF9jMm44cEVaX3RzMzVNaGViWHRTa19KX040dkF6ZXpoZndHb3lsdw?oc=5",
      "vremya": "2026-12-18T11:58Z"
-    }
-   ]
-  },
-  {
-   "tema": "🔸El juez Santiago Pedraz, de la Audiencia Nacional, ha abierto diligencias de investigación penal por presuntas irregularidades en la tramitación de nacionalidades de la \"ley de nietos\" en el Consulado de España en Ciudad de México tras la denuncia de Iu - RTVE Stories",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T09:40Z",
-   "poslednee": "2026-12-18T13:36Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa3RrSnFkYURZQzZDZmNtaXNMRHhlLXkyUWFtNk9rcGFuZVhXTHRRbnowWUVYSVBtZzQwVEp1NHYwbG5pcVlaU0JZWVdPdFJkUWc2Q2lYVXlKTDBSSG8ySWRUZGljQjNMNjdTV3VMY1dVNk5Ub2tadjkwMnZBaTdSblY1YWNpdW5mLVRGRkQzWVhKV0VydjVieGFybmV4N2ExQzVQUXQ1dzdFMkZ6YmdB?oc=5",
-    "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQZjZCQVpqNGxaeW1GNE03aDZWNXRaZGpTUEI1WW5mNG1fYTNCbk1hVmlSTHRVQ2p3NldMZzQ1Q3RSRy1XVElCbkM5NzFZOXMxWGJvSDdrZmdmV0tFTHplZjVWT2ZoWEQtZlZfdEZ6MFNKS3RaSFhBcldZSUZBa0QzM0hWbC1hVXJLb3o2N19sY0RaX2U0elV6Zzhaa1dsQVBfazlhQjBHRnBCQmhRMW9ETy1ZbFMtQ3VMbnVscDNFbFlRREF1N3pUdHdZRm9pbzhlR2dCN2QzQzlIanRISnJISjg0OUJ0VkFmMURLNFlNMXNMamRDUXp6UjRzY2lSNWRfb24yV0JiVk1KZjgxOEtEdHRoYVVVbnJDSUVvOUFvbUFKSmJoQmFoUVowSGtHeTFYdWpiMkJqNjBtZk1qdnFlSWZOcTdjZl9Cc05FcGFySC1fZw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El juez Pedraz investiga presuntas irregularidades por la Ley de Nietos en el consulado de México - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa3RrSnFkYURZQzZDZmNtaXNMRHhlLXkyUWFtNk9rcGFuZVhXTHRRbnowWUVYSVBtZzQwVEp1NHYwbG5pcVlaU0JZWVdPdFJkUWc2Q2lYVXlKTDBSSG8ySWRUZGljQjNMNjdTV3VMY1dVNk5Ub2tadjkwMnZBaTdSblY1YWNpdW5mLVRGRkQzWVhKV0VydjVieGFybmV4N2ExQzVQUXQ1dzdFMkZ6YmdB?oc=5",
-     "vremya": "2026-12-18T09:40Z"
     },
     {
-     "izd": "RTVE",
-     "zagolovok": "🔸El juez Santiago Pedraz, de la Audiencia Nacional, ha abierto diligencias de investigación penal por presuntas irregularidades en la tramitación de nacionalidades de la \"ley de nietos\" en el Consulado de España en Ciudad de México tras la denuncia de Iu - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQZjZCQVpqNGxaeW1GNE03aDZWNXRaZGpTUEI1WW5mNG1fYTNCbk1hVmlSTHRVQ2p3NldMZzQ1Q3RSRy1XVElCbkM5NzFZOXMxWGJvSDdrZmdmV0tFTHplZjVWT2ZoWEQtZlZfdEZ6MFNKS3RaSFhBcldZSUZBa0QzM0hWbC1hVXJLb3o2N19sY0RaX2U0elV6Zzhaa1dsQVBfazlhQjBHRnBCQmhRMW9ETy1ZbFMtQ3VMbnVscDNFbFlRREF1N3pUdHdZRm9pbzhlR2dCN2QzQzlIanRISnJISjg0OUJ0VkFmMURLNFlNMXNMamRDUXp6UjRzY2lSNWRfb24yV0JiVk1KZjgxOEtEdHRoYVVVbnJDSUVvOUFvbUFKSmJoQmFoUVowSGtHeTFYdWpiMkJqNjBtZk1qdnFlSWZOcTdjZl9Cc05FcGFySC1fZw?oc=5",
-     "vremya": "2026-12-18T13:36Z"
+     "izd": "EFE",
+     "zagolovok": "Elena Bastidas, el relevo de Camarero al frente de Vivienda, Empleo, Juventud e Igualdad - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbV9COW1WS1R5TThUU2VKd2F0WlZIbmhpVXlqYWdGTkJVNnl3aXBnRmNZRHMwY1lISlllYTN5cXJwUVlqMUJGS2VOQ3dzakE2YzhIOFJVWXBaakpCcUdVR0h3SzFGSlIwRnJ1YUxlTHdMRGVpOW9VeG40dWVxM2ZhenFBa1lqNFN3WC1CUk1mN2pOQ2F2dzZXWkozbnc3X3pEQ1kwNlFBOC1hOE9PSzJySnhJYlhQR1FQaEp3TTZkZzAxZWdyX29LcEpXOUdiSDQ?oc=5",
+     "vremya": "2026-12-18T15:42Z"
     }
    ]
   },
   {
-   "tema": "El PSOE busca apoyos a su izquierda para blindar cuatro plazas en la Mesa del Congreso y no descarta ceder un asiento",
-   "izdaniy": 2,
+   "tema": "El PSOE ultima un pacto a su izquierda para blindar cuatro asientos en la Mesa del Congreso",
+   "izdaniy": 3,
    "izdaniya": [
     "EFE",
+    "El País",
     "Europa Press"
    ],
    "pervoe": "2026-12-18T11:11Z",
-   "poslednee": "2026-12-18T13:20Z",
+   "poslednee": "2026-12-18T15:40Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-bildu-ofrece-votos-izquierda-tenga-mayor-representacion-posible-mesa-congreso-20261218121100.html",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRE5NOElvd3Y3bGJjY1F5T05GVlpyb2VET2NVWXNvUmVvUFllUEZ0WHdqUnpTZ2lUR1pESWVackZYc1ZpcWM2VG11MXRwNVRka3ExZV8wM0VucXBoeEJWWWNXTkl6LWRpMUNXWFB3eGhacHFONllGNGF2R05sT3BpV3FpbGZMNHpR?oc=5",
-    "https://www.europapress.es/nacional/noticia-psoe-busca-apoyos-izquierda-blindar-cuatro-plazas-mesa-congreso-no-descarta-ceder-asiento-20261218142029.html"
+    "https://www.europapress.es/nacional/noticia-psoe-busca-apoyos-izquierda-blindar-cuatro-plazas-mesa-congreso-no-descarta-ceder-asiento-20261218142029.html",
+    "https://elpais.com/espana/elecciones-generales/2026-12-18/el-psoe-ultima-un-pacto-a-su-izquierda-para-blindar-cuatro-asientos-en-la-mesa-del-congreso.html"
    ],
    "zametki": [
     {
@@ -145,6 +125,12 @@
      "zagolovok": "El PSOE busca apoyos a su izquierda para blindar cuatro plazas en la Mesa del Congreso y no descarta ceder un asiento",
      "ssylka": "https://www.europapress.es/nacional/noticia-psoe-busca-apoyos-izquierda-blindar-cuatro-plazas-mesa-congreso-no-descarta-ceder-asiento-20261218142029.html",
      "vremya": "2026-12-18T13:20Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El PSOE ultima un pacto a su izquierda para blindar cuatro asientos en la Mesa del Congreso",
+     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-18/el-psoe-ultima-un-pacto-a-su-izquierda-para-blindar-cuatro-asientos-en-la-mesa-del-congreso.html",
+     "vremya": "2026-12-18T15:40Z"
     }
    ]
   },
@@ -240,6 +226,73 @@
    ]
   },
   {
+   "tema": "El Gobierno de Navarra destina 3,7 millones a rehabilitar edificios municipales para el alquiler - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-18T12:30Z",
+   "poslednee": "2026-12-18T15:46Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNUNzTDV0S3lOZFpIa1FOVmlnSlNxdTNfWlV6TmYwbDR1V1gzUU9jQVB5MVhHV2ZYSUZRU190SkhVSDNDdE1BSnNMOU1jVVRCXzM3bUx5dEhVeTBrM1QwXzFDM2hKZzI2ZEplYmpobG9vNnB4VlZSNmtDUHd3Y0FpZlc3UEp0Y3N4MWZfaFlFVWc1OFc3UDRDRlNmZkdDakdEbGJ6Z1l3?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdlVKd0I5YXhkSTZGWFlxRGFpRmJzbGNKV2Flbl8wRnFodEJobXFFblNxZEZOUEJJNFh4TkVSR0gzUzFJMnA3UWktWHJHVU13UThHMlFGTk9uNm1TVzlWQ25qdklGbXJVdUkxSk5sNFAwOG5WYWxLZ1lLV0Y1dVc0Y2dYWVFQMC1LekE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Renfe programa más de 6,7 millones de plazas entre todos sus trenes para estas navidades - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNUNzTDV0S3lOZFpIa1FOVmlnSlNxdTNfWlV6TmYwbDR1V1gzUU9jQVB5MVhHV2ZYSUZRU190SkhVSDNDdE1BSnNMOU1jVVRCXzM3bUx5dEhVeTBrM1QwXzFDM2hKZzI2ZEplYmpobG9vNnB4VlZSNmtDUHd3Y0FpZlc3UEp0Y3N4MWZfaFlFVWc1OFc3UDRDRlNmZkdDakdEbGJ6Z1l3?oc=5",
+     "vremya": "2026-12-18T12:30Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno de Navarra destina 3,7 millones a rehabilitar edificios municipales para el alquiler - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdlVKd0I5YXhkSTZGWFlxRGFpRmJzbGNKV2Flbl8wRnFodEJobXFFblNxZEZOUEJJNFh4TkVSR0gzUzFJMnA3UWktWHJHVU13UThHMlFGTk9uNm1TVzlWQ25qdklGbXJVdUkxSk5sNFAwOG5WYWxLZ1lLV0Y1dVc0Y2dYWVFQMC1LekE?oc=5",
+     "vremya": "2026-12-18T15:46Z"
+    }
+   ]
+  },
+  {
+   "tema": "Niño Becerra, economista, alerta sobre el futuro de las empresas que desarrollan la IA: \"El ganador se lo lleva\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-18T15:42Z",
+   "poslednee": "2026-12-18T15:42Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/santiago-nino-becerra-economista-alerta-sobre-futuro-las-empresas-que-desarrollan-ia-ganador-se-lleva-todo_7074675_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Niño Becerra, economista, alerta sobre el futuro de las empresas que desarrollan la IA: \"El ganador se lo lleva\"",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/santiago-nino-becerra-economista-alerta-sobre-futuro-las-empresas-que-desarrollan-ia-ganador-se-lleva-todo_7074675_0.html",
+     "vremya": "2026-12-18T15:42Z"
+    }
+   ]
+  },
+  {
+   "tema": "Casi dos tercios de los vascos ven con preocupación un gobierno PP-Vox, según el Deustobarómetro - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-18T15:25Z",
+   "poslednee": "2026-12-18T15:25Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQajF2UVpFYVlDMlFRd3B1LU9RdXlnbWJUMFZ1dHlkSG5NeTg5dHBWLUtZT1JVUHNPTjhrNml1TU53TG9NTjE3Njk0Yk5SNmV4ckc3YU9TZVk0dXVVcDlxanRRNFdLMHhkSnF1Wkt0Mm8wcVNnUEEzWGJ2aVVxdjdodi1KdGhza0s5bHRqQjVCSUMxRWQxbmdIeGJOMTk3cVRUa1lqdzdoenZwc2pmbnFYN3RmUS1VLXZoQkIxSG5B?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Casi dos tercios de los vascos ven con preocupación un gobierno PP-Vox, según el Deustobarómetro - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQajF2UVpFYVlDMlFRd3B1LU9RdXlnbWJUMFZ1dHlkSG5NeTg5dHBWLUtZT1JVUHNPTjhrNml1TU53TG9NTjE3Njk0Yk5SNmV4ckc3YU9TZVk0dXVVcDlxanRRNFdLMHhkSnF1Wkt0Mm8wcVNnUEEzWGJ2aVVxdjdodi1KdGhza0s5bHRqQjVCSUMxRWQxbmdIeGJOMTk3cVRUa1lqdzdoenZwc2pmbnFYN3RmUS1VLXZoQkIxSG5B?oc=5",
+     "vremya": "2026-12-18T15:25Z"
+    }
+   ]
+  },
+  {
    "tema": "Alerta: informes de ciberseguridad prevén que los ciberataques pisarán el acelerador en 2027 impulsados por la IA - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
@@ -305,19 +358,12 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-18T09:47Z",
+   "pervoe": "2026-12-18T14:50Z",
    "poslednee": "2026-12-18T14:50Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ0lHaldjNmpKUE1LejRIcGplckFhYUI0RGNnbGdCZFNySHpOUEpsdV9DWjVrdThHaFpWZXlPcHNlcFc4c2ZFdlhWeDN4UE15YmtoZ1JoakkzeGhOd015YjlVNkJwSHBEUEhQMi1Hd2pHYWw4LXhsQ2RFYlNHcmxpel9qWTNIQ2VpYmNUbzdvUDQxay1IYXd3TVpmVWtaLW5NR1NVZkpBOUVXOU1IMFF2SmRnZlFnNExRZUJ4d09SUTlIa2MxTFpWYlgzd1JtRzRaeUE?oc=5",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWjlxRzhyOTZieFYtdEUtSWRTemQ5S1VqMTllbU94QXlxcGd5OXdJdXpOMEZvVlFydzBGMFpETzZDa1FTcS1oR2E2Qlo3eGc1d0FTSnNERzVFaXdlNGZwY0J2cEF1ODRqaU5wY043cC1CbDdHR0hKVmpCVG4wbllIOXdrQ1JaOV9BdFdfU1JNS1VsVlNNaGROUUJjQ0ZUUXhKSjBIdDZZN25wQ1FMMi01ZHBaVkhqaEtTeXRtLQ?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Murcia - Luces de navidad para los mayores de residencias - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ0lHaldjNmpKUE1LejRIcGplckFhYUI0RGNnbGdCZFNySHpOUEpsdV9DWjVrdThHaFpWZXlPcHNlcFc4c2ZFdlhWeDN4UE15YmtoZ1JoakkzeGhOd015YjlVNkJwSHBEUEhQMi1Hd2pHYWw4LXhsQ2RFYlNHcmxpel9qWTNIQ2VpYmNUbzdvUDQxay1IYXd3TVpmVWtaLW5NR1NVZkpBOUVXOU1IMFF2SmRnZlFnNExRZUJ4d09SUTlIa2MxTFpWYlgzd1JtRzRaeUE?oc=5",
-     "vremya": "2026-12-18T09:47Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Lola, Julia y Fidela, las reinas magas de un 'abuelo invisible' que lleva ilusión y regalos a las residencias de mayores - RTVE.es",
@@ -474,6 +520,26 @@
    ]
   },
   {
+   "tema": "🔸El juez Santiago Pedraz, de la Audiencia Nacional, ha abierto diligencias de investigación penal por presuntas irregularidades en la tramitación de nacionalidades de la \"ley de nietos\" en el Consulado de España en Ciudad de México tras la denuncia de Iu - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-18T13:36Z",
+   "poslednee": "2026-12-18T13:36Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQZjZCQVpqNGxaeW1GNE03aDZWNXRaZGpTUEI1WW5mNG1fYTNCbk1hVmlSTHRVQ2p3NldMZzQ1Q3RSRy1XVElCbkM5NzFZOXMxWGJvSDdrZmdmV0tFTHplZjVWT2ZoWEQtZlZfdEZ6MFNKS3RaSFhBcldZSUZBa0QzM0hWbC1hVXJLb3o2N19sY0RaX2U0elV6Zzhaa1dsQVBfazlhQjBHRnBCQmhRMW9ETy1ZbFMtQ3VMbnVscDNFbFlRREF1N3pUdHdZRm9pbzhlR2dCN2QzQzlIanRISnJISjg0OUJ0VkFmMURLNFlNMXNMamRDUXp6UjRzY2lSNWRfb24yV0JiVk1KZjgxOEtEdHRoYVVVbnJDSUVvOUFvbUFKSmJoQmFoUVowSGtHeTFYdWpiMkJqNjBtZk1qdnFlSWZOcTdjZl9Cc05FcGFySC1fZw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔸El juez Santiago Pedraz, de la Audiencia Nacional, ha abierto diligencias de investigación penal por presuntas irregularidades en la tramitación de nacionalidades de la \"ley de nietos\" en el Consulado de España en Ciudad de México tras la denuncia de Iu - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQZjZCQVpqNGxaeW1GNE03aDZWNXRaZGpTUEI1WW5mNG1fYTNCbk1hVmlSTHRVQ2p3NldMZzQ1Q3RSRy1XVElCbkM5NzFZOXMxWGJvSDdrZmdmV0tFTHplZjVWT2ZoWEQtZlZfdEZ6MFNKS3RaSFhBcldZSUZBa0QzM0hWbC1hVXJLb3o2N19sY0RaX2U0elV6Zzhaa1dsQVBfazlhQjBHRnBCQmhRMW9ETy1ZbFMtQ3VMbnVscDNFbFlRREF1N3pUdHdZRm9pbzhlR2dCN2QzQzlIanRISnJISjg0OUJ0VkFmMURLNFlNMXNMamRDUXp6UjRzY2lSNWRfb24yV0JiVk1KZjgxOEtEdHRoYVVVbnJDSUVvOUFvbUFKSmJoQmFoUVowSGtHeTFYdWpiMkJqNjBtZk1qdnFlSWZOcTdjZl9Cc05FcGFySC1fZw?oc=5",
+     "vremya": "2026-12-18T13:36Z"
+    }
+   ]
+  },
+  {
    "tema": "La firma de hipotecas cae casi un 20 % en octubre, hasta las 41.626 operaciones - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -550,26 +616,6 @@
      "zagolovok": "El Consejo de Europa alerta sobre los riesgos de trata en Georgia por los vientres de alquiler - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YN0lUMFZzeFdaWEFBSEYtb0gzaWgtMnh3MG1tQWYxZ2R1UF84SXlGNm1VdURVVkRJN25FVnZycXhLSGV4eWE1OEYwUjlhTUdEOU1yeVVtbFRqSFBxMTNQcmtFTXlEQlVpREpPNjVuY0p4TjNvTzlQWg?oc=5",
      "vremya": "2026-12-18T12:51Z"
-    }
-   ]
-  },
-  {
-   "tema": "Renfe programa más de 6,7 millones de plazas entre todos sus trenes para estas navidades - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-18T12:30Z",
-   "poslednee": "2026-12-18T12:30Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNUNzTDV0S3lOZFpIa1FOVmlnSlNxdTNfWlV6TmYwbDR1V1gzUU9jQVB5MVhHV2ZYSUZRU190SkhVSDNDdE1BSnNMOU1jVVRCXzM3bUx5dEhVeTBrM1QwXzFDM2hKZzI2ZEplYmpobG9vNnB4VlZSNmtDUHd3Y0FpZlc3UEp0Y3N4MWZfaFlFVWc1OFc3UDRDRlNmZkdDakdEbGJ6Z1l3?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Renfe programa más de 6,7 millones de plazas entre todos sus trenes para estas navidades - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNUNzTDV0S3lOZFpIa1FOVmlnSlNxdTNfWlV6TmYwbDR1V1gzUU9jQVB5MVhHV2ZYSUZRU190SkhVSDNDdE1BSnNMOU1jVVRCXzM3bUx5dEhVeTBrM1QwXzFDM2hKZzI2ZEplYmpobG9vNnB4VlZSNmtDUHd3Y0FpZlc3UEp0Y3N4MWZfaFlFVWc1OFc3UDRDRlNmZkdDakdEbGJ6Z1l3?oc=5",
-     "vremya": "2026-12-18T12:30Z"
     }
    ]
   },
@@ -713,19 +759,12 @@
    "izdaniya": [
     "El País"
    ],
-   "pervoe": "2026-12-18T09:52Z",
+   "pervoe": "2026-12-18T11:17Z",
    "poslednee": "2026-12-18T11:17Z",
    "ssylki": [
-    "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html",
     "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html"
    ],
    "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Mercadona destina 1.300 millones para subir un 6,5% el sueldo, actualizar el IPC y pagar primas a su plantilla",
-     "ssylka": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html",
-     "vremya": "2026-12-18T09:52Z"
-    },
     {
      "izd": "El País",
      "zagolovok": "Mercadona destina 1.300 millones para subir los sueldos el IPC más otro 6,5% y pagar primas a su plantilla",
@@ -827,19 +866,12 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-18T09:49Z",
+   "pervoe": "2026-12-18T10:26Z",
    "poslednee": "2026-12-18T10:26Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUUh3dkpJdWZoUUR1aE43UHM5T1cycGQ1anpkZENtUVFGbERldTZ1c1lSWUd5TzZjV1M0UDgzU0xKZ2JyZUxpRUNHaTFrWDJ4MngxdFNveXhRWmJvQkNzbXN5WkdRbV9FUHdFNUtuLWpOM2EyemJoMmpIem1nTGNhZWk1MmkyT1BHYlIxOF9GSnJtTTNiSWFnTmlwSzcydzFGRW1nYzFmOTBvWkVsVlJzd1N0WV9zZTA3cHJBdW92Z0pvUjVuYTkwdlFRbDB6YlVMVmI4dmt0TQ?oc=5",
     "https://news.google.com/rss/articles/CBMioAJBVV95cUxOMTZ4MXdSQlFGbmJYcjQ4NnBFSFV4UnI2MWcxSTdmcXR6VE5VVjM4MDhRM1p5UHF1Ti1yNl9mYXI5RExzaHVkWWVIbHVfMXltYVVVZC05bHktU1lDSWdxRjRWbnRfc0owR3BTclVkSVBBcF9NdGZEbXpYYmp1ajJybHBNdXlQV1dqMzhKY3NicDJIYkwwaGVaMVVkZHZBRzdIYk92dGtJM3BUajVOTjlyY2FQR0Y4dTJia0R2eER0ZC1OcTAxTUotdExFbFFvY2R3eGRCYV9lb0djbjVkQmNpeVdzcHdUMzNwcF9Ram50SHJHOE5yRWU4SUlJMTFoT2JEOHY3QV8zQXpObkR2aDI0blhRQ3BnRkc1bnNiRFdRTzA?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Elma Saiz, portavoz del Gobierno en funciones, insiste en la inocencia del exfiscal general del Estado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUUh3dkpJdWZoUUR1aE43UHM5T1cycGQ1anpkZENtUVFGbERldTZ1c1lSWUd5TzZjV1M0UDgzU0xKZ2JyZUxpRUNHaTFrWDJ4MngxdFNveXhRWmJvQkNzbXN5WkdRbV9FUHdFNUtuLWpOM2EyemJoMmpIem1nTGNhZWk1MmkyT1BHYlIxOF9GSnJtTTNiSWFnTmlwSzcydzFGRW1nYzFmOTBvWkVsVlJzd1N0WV9zZTA3cHJBdW92Z0pvUjVuYTkwdlFRbDB6YlVMVmI4dmt0TQ?oc=5",
-     "vremya": "2026-12-18T09:49Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "🔸Los negociadores del Gobierno en funciones, PP y Vox cierran una primera reunión \"cordial y productiva\" y acuerdan volver a verse el martes. - RTVE Stories",
@@ -905,66 +937,6 @@
      "zagolovok": "Anticorrupción encarga a Hacienda revisar las compras de mascarillas del Gobierno de Ayuso tras la denuncia de Ábalos",
      "ssylka": "https://elpais.com/espana/madrid/2026-12-18/anticorrupcion-encarga-a-hacienda-revisar-las-compras-de-mascarillas-del-gobierno-de-ayuso-tras-la-denuncia-de-abalos.html",
      "vremya": "2026-12-18T10:06Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Congreso de EEUU, de mayoría republicana, ha asestado el primer revés de este mandato al presidente Trump - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T09:52Z",
-   "poslednee": "2026-12-18T09:52Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQURibHpsZjhFVmFsamZsQTgtZEdOQm1sOW54TENIZHJWam96Tk9LS19zLTBtamUxVDlqZmVXdG1mRUFwRWJFc2drd0JMWkNhbmF4YUdHRVh3RkhNUkk3M1h4NTI0ajVWdC1KTVo2OXNqT002U09xeDk0SVJDaUVac25YSFV5WlItaFFYcmw5NHN6LWhYSTNReU9BUjJXNzlWbmVJWXVVMHltbHpHeFFsb293Y01oUC1reDFYN2F2OHBDOWt6ZlhuMHFyQ3JQSjJtZlNGekVhb1VfbGFwODN1UzF4eExGb2wzZDlob2dkejZ5ZlkzcVZGeFFVUzdwMkNY?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Congreso de EEUU, de mayoría republicana, ha asestado el primer revés de este mandato al presidente Trump - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQURibHpsZjhFVmFsamZsQTgtZEdOQm1sOW54TENIZHJWam96Tk9LS19zLTBtamUxVDlqZmVXdG1mRUFwRWJFc2drd0JMWkNhbmF4YUdHRVh3RkhNUkk3M1h4NTI0ajVWdC1KTVo2OXNqT002U09xeDk0SVJDaUVac25YSFV5WlItaFFYcmw5NHN6LWhYSTNReU9BUjJXNzlWbmVJWXVVMHltbHpHeFFsb293Y01oUC1reDFYN2F2OHBDOWt6ZlhuMHFyQ3JQSjJtZlNGekVhb1VfbGFwODN1UzF4eExGb2wzZDlob2dkejZ5ZlkzcVZGeFFVUzdwMkNY?oc=5",
-     "vremya": "2026-12-18T09:52Z"
-    }
-   ]
-  },
-  {
-   "tema": "Llorca nombra a Elena Bastidas consellera de Vivienda y Empleo tras la salida de Susana Camarero hacia el Senado",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-18T09:45Z",
-   "poslednee": "2026-12-18T09:45Z",
-   "ssylki": [
-    "https://www.20minutos.es/comunidad-valenciana/llorca-nombra-elena-bastidas-consellera-vivienda-empleo-tras-salida-susana-camarero-hacia-senado_7075197_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Llorca nombra a Elena Bastidas consellera de Vivienda y Empleo tras la salida de Susana Camarero hacia el Senado",
-     "ssylka": "https://www.20minutos.es/comunidad-valenciana/llorca-nombra-elena-bastidas-consellera-vivienda-empleo-tras-salida-susana-camarero-hacia-senado_7075197_0.html",
-     "vremya": "2026-12-18T09:45Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Seguridad Social reconoce una pensión a quien cotizó al menos 1.800 días antes de 1967, aunque no llegue a los 15 años cotizados: así es la pensión del SOVI",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-18T09:43Z",
-   "poslednee": "2026-12-18T09:43Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2026/12/18/seguridad-social-reconoce-pension-cotizo-1-800-dias-1967-llegue-15-anos-cotizados-asi-pension-sovi.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "La Seguridad Social reconoce una pensión a quien cotizó al menos 1.800 días antes de 1967, aunque no llegue a los 15 años cotizados: así es la pensión del SOVI",
-     "ssylka": "https://www.expansion.com/economia/2026/12/18/seguridad-social-reconoce-pension-cotizo-1-800-dias-1967-llegue-15-anos-cotizados-asi-pension-sovi.html",
-     "vremya": "2026-12-18T09:43Z"
     }
    ]
   }
