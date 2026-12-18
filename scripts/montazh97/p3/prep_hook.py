@@ -2,7 +2,7 @@
 import sys,os,subprocess,json
 sys.path.insert(0,'/home/claude/p2'); import rezy, numpy as np
 n,a,b,E=sys.argv[1],float(sys.argv[2]),float(sys.argv[3]),sys.argv[4]
-v=f'/home/claude/p3/v{n}'; os.makedirs(v,exist_ok=True); S='/home/claude/h18/src.mp4'
+v=f'/home/claude/p3/v{n}'; os.makedirs(v,exist_ok=True); S=os.environ.get('SRC','/home/claude/h18/src.mp4')
 def run(*x): subprocess.run(list(x),check=True)
 run('ffmpeg','-v','error','-y','-ss',str(a),'-to',str(b),'-i',S,'-vn','-ac','2','-ar','48000','-c:a','aac','-b:a','192k',f'{v}/hook.mp4')
 run('ffmpeg','-v','error','-y','-i',f'{v}/hook.mp4','-ac','1','-ar','16000',f'{v}/hook.wav')
