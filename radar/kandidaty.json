@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-18T11:53Z",
+ "obnovleno": "2026-12-18T12:11Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 21 свежих",
-  "RTVE: 4 подходящих из 100 свежих",
-  "El País: 5 подходящих из 14 свежих",
-  "El Mundo: 2 подходящих из 11 свежих",
-  "20minutos: 2 подходящих из 34 свежих",
-  "Europa Press: 2 подходящих из 3 свежих",
-  "Expansión: 1 подходящих из 3 свежих"
+  "EFE: 4 подходящих из 21 свежих",
+  "RTVE: 3 подходящих из 70 свежих",
+  "El País: 5 подходящих из 16 свежих",
+  "El Mundo: 4 подходящих из 16 свежих",
+  "20minutos: 2 подходящих из 36 свежих",
+  "Europa Press: 2 подходящих из 2 свежих",
+  "Expansión: 1 подходящих из 4 свежих"
  ],
  "temy": [
   {
-   "tema": "El Banco de España mantiene el crecimiento para 2026 en el 2,6 % y baja la inflación hasta el 3,6 - EFE - Agencia de noticias",
+   "tema": "El paro y la baja emancipación lastran el desarrollo de la juventud andaluza, según Fad - EFE - Agencia de noticias",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -23,14 +23,16 @@
     "RTVE"
    ],
    "pervoe": "2026-12-18T11:00Z",
-   "poslednee": "2026-12-18T11:40Z",
+   "poslednee": "2026-12-18T11:58Z",
    "ssylki": [
     "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
     "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion-20261218120052.html",
     "https://www.expansion.com/economia/2026/12/18/banco-espana-preve-freno-suave-pib-2027-inflacion-moderada.html",
     "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-rebaja-sus-previsiones-inflacion-3-2-ano-que-viene-mantiene-crecimiento-2-2_7075022_0.html",
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-rebaja-sus-previsiones-inflacion-3-2-ano-que-viene-mantiene-crecimiento-2-2_7075022_0.html",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUnhab0ZPOVZwUmRqaUpxTy1Cal9Ea3BoX3gwUGFxNzkyc1ByaDVtRDRqNlo4OV9vcmxrOHVnVjg1ZEFrd0hTdmdQcV9lR3YzRzZ5d09Kd3hPNG5LUllmLXY0SnJaTkFCSUxtNk13MVRxejE3UFc1WFBCVGo1ZzZaT3hSOU1ydERuSnc5RERQRXlfTFlXeXI5WlVyLTlsSWN4?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVFpHQ2hZS19ET3dMTnJTN3lYQWtNYnFPaUw2ODlNN2RpMkNKdG5jV0dXUWd0NmpOSzR0UmhjMXRjNWgyUFJVdGdORzQzVS1leWxyX05BMWhxOGdoOE82WExEajZVVmNBbGd1cWl6VkNaVklrMVFSak9GU19fYmxHbHNtcTVFUHAtdmZvbzgyUlNkRnMxYWROa0FOV1ZSNDRnU2JDXw?oc=5"
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVFpHQ2hZS19ET3dMTnJTN3lYQWtNYnFPaUw2ODlNN2RpMkNKdG5jV0dXUWd0NmpOSzR0UmhjMXRjNWgyUFJVdGdORzQzVS1leWxyX05BMWhxOGdoOE82WExEajZVVmNBbGd1cWl6VkNaVklrMVFSak9GU19fYmxHbHNtcTVFUHAtdmZvbzgyUlNkRnMxYWROa0FOV1ZSNDRnU2JDXw?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQXFmRFVKU2lfMUwwRnp0T0JfQWFPWTFqSXZBbFNtejdrSE8wbjcwRTQ5Qzk4Z2tRZXJOcTI0cUExcFgxdlExOVFsT1FLY1NWcW96V1Ixb1lXblZwM1E5TkxxZEtRaVRIcV9xZHRMRG5TeVNoSGJidHlBSkJ5ZFNjSmRXRE5Xa1dNNnlWNjhKSjRvMEpYMHJmT0U4SF9jMm44cEVaX3RzMzVNaGViWHRTa19KX040dkF6ZXpoZndHb3lsdw?oc=5"
    ],
    "zametki": [
     {
@@ -58,6 +60,12 @@
      "vremya": "2026-12-18T11:00Z"
     },
     {
+     "izd": "20minutos",
+     "zagolovok": "El BdE rebaja sus previsiones de inflación al 3,2% el año que viene y mantiene el crecimiento",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-rebaja-sus-previsiones-inflacion-3-2-ano-que-viene-mantiene-crecimiento-2-2_7075022_0.html",
+     "vremya": "2026-12-18T11:00Z"
+    },
+    {
      "izd": "RTVE",
      "zagolovok": "El Banco de España mantiene el crecimiento para este año y el que viene y prevé que la inflación se modere - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUnhab0ZPOVZwUmRqaUpxTy1Cal9Ea3BoX3gwUGFxNzkyc1ByaDVtRDRqNlo4OV9vcmxrOHVnVjg1ZEFrd0hTdmdQcV9lR3YzRzZ5d09Kd3hPNG5LUllmLXY0SnJaTkFCSUxtNk13MVRxejE3UFc1WFBCVGo1ZzZaT3hSOU1ydERuSnc5RERQRXlfTFlXeXI5WlVyLTlsSWN4?oc=5",
@@ -68,6 +76,12 @@
      "zagolovok": "El Banco de España mantiene el crecimiento para 2026 en el 2,6 % y baja la inflación hasta el 3,6 - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVFpHQ2hZS19ET3dMTnJTN3lYQWtNYnFPaUw2ODlNN2RpMkNKdG5jV0dXUWd0NmpOSzR0UmhjMXRjNWgyUFJVdGdORzQzVS1leWxyX05BMWhxOGdoOE82WExEajZVVmNBbGd1cWl6VkNaVklrMVFSak9GU19fYmxHbHNtcTVFUHAtdmZvbzgyUlNkRnMxYWROa0FOV1ZSNDRnU2JDXw?oc=5",
      "vremya": "2026-12-18T11:40Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El paro y la baja emancipación lastran el desarrollo de la juventud andaluza, según Fad - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQXFmRFVKU2lfMUwwRnp0T0JfQWFPWTFqSXZBbFNtejdrSE8wbjcwRTQ5Qzk4Z2tRZXJOcTI0cUExcFgxdlExOVFsT1FLY1NWcW96V1Ixb1lXblZwM1E5TkxxZEtRaVRIcV9xZHRMRG5TeVNoSGJidHlBSkJ5ZFNjSmRXRE5Xa1dNNnlWNjhKSjRvMEpYMHJmT0U4SF9jMm44cEVaX3RzMzVNaGViWHRTa19KX040dkF6ZXpoZndHb3lsdw?oc=5",
+     "vremya": "2026-12-18T11:58Z"
     }
    ]
   },
@@ -245,6 +259,26 @@
    ]
   },
   {
+   "tema": "Detenido por rociar gasolina a una mujer en una pensión de Gran Canaria y amenazar con prenderle fuego",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-18T11:51Z",
+   "poslednee": "2026-12-18T11:51Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/18/6b251df8e9cf4a833e8b45b3.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Detenido por rociar gasolina a una mujer en una pensión de Gran Canaria y amenazar con prenderle fuego",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b251df8e9cf4a833e8b45b3.html",
+     "vremya": "2026-12-18T11:51Z"
+    }
+   ]
+  },
+  {
    "tema": "Mercadona destina 1.300 millones para subir los sueldos el IPC más otro 6,5% y pagar primas a su plantilla",
    "izdaniy": 1,
    "izdaniya": [
@@ -312,7 +346,7 @@
    ]
   },
   {
-   "tema": "Booking y Hostelworld alertan de dos ciberataques que ponen en riesgo los datos de los viajeros en plena campaña de Navidad",
+   "tema": "Hostelworld y Booking alertan de dos 'hackeos' que ponen en riesgo los datos de los viajeros en plena campaña de Navidad",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -320,12 +354,19 @@
    "pervoe": "2026-12-18T11:01Z",
    "poslednee": "2026-12-18T11:01Z",
    "ssylki": [
+    "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-booking-hostelworld-datos-viajeros-navidad_7075217_0.html",
     "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-booking-hostelworld-datos-viajeros-navidad_7075217_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "Booking y Hostelworld alertan de dos ciberataques que ponen en riesgo los datos de los viajeros en plena campaña de Navidad",
+     "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-booking-hostelworld-datos-viajeros-navidad_7075217_0.html",
+     "vremya": "2026-12-18T11:01Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Hostelworld y Booking alertan de dos 'hackeos' que ponen en riesgo los datos de los viajeros en plena campaña de Navidad",
      "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-booking-hostelworld-datos-viajeros-navidad_7075217_0.html",
      "vremya": "2026-12-18T11:01Z"
     }
@@ -802,26 +843,6 @@
      "zagolovok": "Plena inclusión alerta de la doble vulnerabilidad que viven los inmigrantes con discapacidad intelectual",
      "ssylka": "https://www.20minutos.es/capaces/doble-exclusion-con-que-se-enfrentan-las-personas-migrantes-con-discapacidad-intelectual_7075093_0.html",
      "vremya": "2026-12-18T06:59Z"
-    }
-   ]
-  },
-  {
-   "tema": "Pablo Alborán: «Debería haber un plan (sobre la IA) y no veo preocupados a los gobiernos» - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-18T06:04Z",
-   "poslednee": "2026-12-18T06:04Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeEw0NzhtMXpxMHBUTHpBY25qTFI3cVVaQVo1eDE4LWd1TWdqRm4yY3h4Zldjc0JFWGVFOW9wclNZZ0otaWVQSlQ1aElSLVZnUWdGNGp5TjdsMHR4RnJhaGRuOVVlSGs4ZkdQWkhNcWV0eW5NR3JULU00MjkxeEVIenVCTS1TX2hLOFFEWUFyQnRvLWhYMDFVZm5nVmU5ZHJQNUp3ZmlPbWgwdw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Pablo Alborán: «Debería haber un plan (sobre la IA) y no veo preocupados a los gobiernos» - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeEw0NzhtMXpxMHBUTHpBY25qTFI3cVVaQVo1eDE4LWd1TWdqRm4yY3h4Zldjc0JFWGVFOW9wclNZZ0otaWVQSlQ1aElSLVZnUWdGNGp5TjdsMHR4RnJhaGRuOVVlSGs4ZkdQWkhNcWV0eW5NR3JULU00MjkxeEVIenVCTS1TX2hLOFFEWUFyQnRvLWhYMDFVZm5nVmU5ZHJQNUp3ZmlPbWgwdw?oc=5",
-     "vremya": "2026-12-18T06:04Z"
     }
    ]
   }
