@@ -1,7 +1,7 @@
-title: Qué eSIM comprar para viajar a España 2026–2027: internet desde que aterrizas y cuánto cuesta el roaming
-description: Qué eSIM elegir para España y Europa, cómo saber si tu móvil la admite, cuándo instalarla, cuánto cuesta el roaming y cuándo conviene una SIM española
+title: eSIM para España: precio por gigas y días, y cuántos datos necesitas (2026–2027)
+description: Tabla de precios de eSIM para España por gigas y días, revisada en diciembre de 2026. Cuántos datos necesitas, cómo instalarla y cuándo conviene una SIM española
 date: 2026-11-22
-updated: 2026-11-28
+updated: 2026-12-18
 tema: Viajes
 kind: guide
 cta: esim
@@ -12,9 +12,25 @@ La mejor eSIM para España es un plan de datos que compras por internet antes de
 
 Una eSIM es una tarjeta SIM sin plástico. Tienes datos nada más aterrizar, sin factura de roaming y sin buscar una tienda de telefonía en el aeropuerto. Abajo tienes cómo comprobar tu móvil, cómo instalarla, por qué el roaming desde fuera de la Unión Europea sale caro y cuándo te conviene más una SIM española.
 
+## Cuánto cuesta una eSIM para España
+
+Estos son los planes solo para España de Airalo en diciembre de 2026, en dólares. Otras tiendas tienen precios parecidos, y cada giga sale más barato cuanto más grande es el plan.
+
+| Datos | Días | Precio |
+|---|---|---|
+| 1 GB | 3 | 4 $ |
+| 3 GB | 7 | 6–7 $ |
+| 5 GB | 7 | 8 $ |
+| 5 GB | 30 | 9–10 $ |
+| 10 GB | 30 | 14–15 $ |
+| 20 GB | 30 | 20 $ |
+| Ilimitado | 7 | unos 23 $ |
+
+El mismo plan funciona en Madrid, Barcelona, Sevilla y cualquier otra ciudad de España. Una pareja que pasa una semana aquí puede llevar 5 GB cada uno y gastar unos 16 $ en total.
+
 ## ¿Necesitas una eSIM?
 
-Depende de dónde sea tu línea:
+Depende de dónde sea tu línea.
 
 - **SIM de un país de la Unión Europea**: probablemente no. Con la regla «roaming como en casa» usas tu tarifa normal en España sin coste extra, con un límite de uso razonable
 - **SIM de Latinoamérica, Estados Unidos o Reino Unido**: el roaming suele cobrarse por día o por mega, y en un viaje de dos semanas la cuenta sube rápido. Una eSIM casi siempre sale más barata
@@ -23,7 +39,7 @@ Depende de dónde sea tu línea:
 
 ## ¿Tu móvil admite eSIM?
 
-La mayoría de los iPhone, Samsung Galaxy y Google Pixel de los últimos años sí. Para comprobarlo:
+La mayoría de los iPhone, Samsung Galaxy y Google Pixel de los últimos años sí. Se comprueba en los ajustes.
 
 - iPhone: Ajustes → Datos móviles → debe aparecer «Añadir eSIM»
 - Android: Ajustes → Conexiones → Administrador de SIM → «Añadir eSIM»
@@ -40,7 +56,7 @@ La mayoría de los iPhone, Samsung Galaxy y Google Pixel de los últimos años s
 
 ## Cuántos datos necesitas
 
-Compara los planes por gigas y por días de validez:
+Compara los planes por gigas y por días de validez.
 
 - **una semana** con mapas, WhatsApp y algunas fotos — 3–5 GB
 - **dos semanas** con redes sociales y videollamadas — 10 GB o más
@@ -54,7 +70,7 @@ Si también vas a Portugal, Francia o Italia, elige un plan de Europa. Con un pl
 - **Yesim** — planes para España y Europa, y también globales si España es una parada de un viaje más largo. [Ver planes de Yesim](https://kalmykovgroup.com/go/tp/yesim/yAGmI4AL)
 - **Airalo** — la tienda de eSIM más conocida, con planes solo de España o de toda Europa y una app sencilla. [Ver planes de Airalo](https://kalmykovgroup.com/go/tp/airalo/TzviVL3v)
 
-Antes de pagar, revisa tres cosas: qué países cubre, cuántos días dura y si puedes recargar desde la app.
+Antes de pagar, revisa qué países cubre, cuántos días dura y si puedes recargar desde la app.
 
 ## eSIM o tarjeta SIM española
 
@@ -70,13 +86,17 @@ La mayoría de las eSIM de viaje solo dan datos, sin número español. Para What
 - dejar el roaming de datos encendido en la SIM principal: el móvil puede gastar datos por la línea cara
 - comprar un plan solo de España para un viaje que incluye Portugal o Francia
 
-¿Aterrizas pronto? Nuestras guías para salir del aeropuerto: [del aeropuerto de Madrid al centro](/es/guias/aeropuerto-de-madrid-al-centro), [del aeropuerto de Barcelona al centro](/es/guias/aeropuerto-de-barcelona-al-centro) y [del aeropuerto de Valencia al centro](/es/guias/aeropuerto-de-valencia-al-centro). ¿Primeros días en España? Mira [qué hacer al llegar](/es/guias/primeros-pasos-al-llegar-a-espana).
+¿Aterrizas pronto? Nuestras guías para salir del aeropuerto explican cómo ir [del aeropuerto de Madrid al centro](/es/guias/aeropuerto-de-madrid-al-centro), [del aeropuerto de Barcelona al centro](/es/guias/aeropuerto-de-barcelona-al-centro) y [del aeropuerto de Valencia al centro](/es/guias/aeropuerto-de-valencia-al-centro). ¿Primeros días en España? Mira [qué hacer al llegar](/es/guias/primeros-pasos-al-llegar-a-espana).
 
 ## Preguntas frecuentes
 
+### ¿Cuánto cuesta una eSIM para una semana en España?
+
+En diciembre de 2026, un plan de 5 GB para 7 días cuesta unos 8 $ y los datos ilimitados para una semana, unos 23 $.
+
 ### ¿Necesito una eSIM para viajar a España?
 
-Si tu línea es de un país de la Unión Europea, normalmente no: el roaming está incluido. Con una línea de Latinoamérica, Estados Unidos u otro país de fuera, una eSIM suele salir mucho más barata.
+Si tu línea es de un país de la Unión Europea, normalmente no, porque el roaming está incluido. Con una línea de Latinoamérica, Estados Unidos u otro país de fuera, una eSIM suele salir mucho más barata.
 
 ### ¿Cuándo tengo que instalar la eSIM?
 

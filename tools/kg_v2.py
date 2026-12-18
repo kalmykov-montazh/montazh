@@ -95,6 +95,7 @@ UA_LINKS = {'/polezno/arenda-kvartiry-v-ispanii-polnyy-gayd': ('/polezno/ua/aren
             '/ipoteka/?src=statya': ('/ipoteka/ua?src=statya', 'Іпотека в Іспанії', 'Іпотечний брокер підбере банк'),
             '/gaidy/gde-zhit-v-ispanii-klimat-i-arenda': (None, 'Де жити в Іспанії', 'Клімат і ціни по містах'),
             '/gaidy/vnzh-posle-vremennoy-zashchity': ('/gaidy/vnzh-posle-vremennoy-zashchity-ua', 'ВНЖ після тимчасового захисту', 'Гайд: які є варіанти'),
+            '/polezno/vremennaya-zashchita-v-ispanii-chto-dalshe-varianty-vnzh': ('/polezno/ua/vremennaya-zashchita-v-ispanii-chto-dalshe-varianty-vnzh', 'Тимчасовий захист у 2027 році', 'Що далі і яку посвідку обрати'),
             '/shkoly/?src=statya': (None, 'Мовні школи у Валенсії', 'Навчання, студентська віза, іспити'),
             '/poezdki/': (None, 'Сервіси для поїздок', 'Квитки, авто, готелі, трансфери'),
             '/polezno/arenda-avto-v-ispanii-bez-kreditnoy-karty': (None, 'Оренда авто без кредитної картки', 'Як взяти машину в Іспанії'),
@@ -119,6 +120,7 @@ LINKS = {
                 ('/yuristy/?src=statya', 'Проверенные юристы', 'Покупка жилья, наследство, налоги')],
     'dokumenty': [('/yuristy/?src=statya', 'Проверенные юристы', 'ВНЖ, модификация, документы'),
                   ('/gaidy/vnzh-posle-vremennoy-zashchity', 'ВНЖ после временной защиты', 'Гайд: какие есть варианты'),
+                  ('/polezno/vremennaya-zashchita-v-ispanii-chto-dalshe-varianty-vnzh', 'Временная защита в 2027 году', 'Что дальше и какой ВНЖ выбрать'),  # 18.12.2026: серия ВНЖ
                   ('/shkoly/?src=statya', 'Языковые школы в Валенсии', 'Учёба, учебная виза, экзамены')],
     'transport': [('/poezdki/', 'Сервисы для поездок', 'Билеты, авто, отели, трансферы'),
                   ('/polezno/arenda-avto-v-ispanii-bez-kreditnoy-karty', 'Аренда авто без кредитной карты', 'Как взять машину в Испании'),
