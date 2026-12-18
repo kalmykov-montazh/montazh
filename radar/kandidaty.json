@@ -1,16 +1,44 @@
 {
- "obnovleno": "2026-12-18T17:18Z",
+ "obnovleno": "2026-12-18T17:38Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 27 свежих",
-  "RTVE: 3 подходящих из 100 свежих",
-  "El País: 2 подходящих из 11 свежих",
-  "El Mundo: 1 подходящих из 9 свежих",
-  "20minutos: 5 подходящих из 36 свежих",
+  "EFE: 5 подходящих из 27 свежих",
+  "RTVE: 1 подходящих из 100 свежих",
+  "El País: 3 подходящих из 13 свежих",
+  "El Mundo: 2 подходящих из 10 свежих",
+  "20minutos: 5 подходящих из 37 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Protección Civil alerta por el temporal Diane, que dejará fuertes vientos, lluvia, nieve y olas de hasta 10 metros desde el sábado",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-18T14:30Z",
+   "poslednee": "2026-12-18T17:19Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxORmJUai1tcUY0Q0Q5ZmluZXJMdUlTVlJqbVVPV3Bsc1ZzQ2lqR25fUzJnei1pemZYTEhyU2FiTWVOeXh2M1F3amhha1NKLXVLQ2JhT0RNYnVaY3gzM1lPbEMzMnEta2M4ZDQwSERidFlNb0N2SW41cXNmSzNKS3hiUXQtWXQ?oc=5",
+    "https://www.elmundo.es/espana/2026/12/18/6b24e08be9cf4a75188b4596.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Borrasca Diane trae nieve y gran temporal el fin de semana, previo a una Navidad estable - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORmJUai1tcUY0Q0Q5ZmluZXJMdUlTVlJqbVVPV3Bsc1ZzQ2lqR25fUzJnei1pemZYTEhyU2FiTWVOeXh2M1F3amhha1NKLXVLQ2JhT0RNYnVaY3gzM1lPbEMzMnEta2M4ZDQwSERidFlNb0N2SW41cXNmSzNKS3hiUXQtWXQ?oc=5",
+     "vremya": "2026-12-18T14:30Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Protección Civil alerta por el temporal Diane, que dejará fuertes vientos, lluvia, nieve y olas de hasta 10 metros desde el sábado",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b24e08be9cf4a75188b4596.html",
+     "vremya": "2026-12-18T17:19Z"
+    }
+   ]
+  },
   {
    "tema": "Alertan de la presencia de semillas \"altamente tóxicas\" en lotes de pimienta y un plato de un supermercado",
    "izdaniy": 2,
@@ -134,6 +162,26 @@
      "zagolovok": "Sin coches y ahora sin trenes: un ataque ucraniano corta el tráfico en el puente de Crimea",
      "ssylka": "https://www.elmundo.es/internacional/2026/12/18/6b252981e4d4d80a0c8b4594.html",
      "vremya": "2026-12-18T12:39Z"
+    }
+   ]
+  },
+  {
+   "tema": "Renfe sufrió un ciberataque el pasado viernes y lo detectó el lunes con el robo de datos de sus clientes",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-18T17:11Z",
+   "poslednee": "2026-12-18T17:11Z",
+   "ssylki": [
+    "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Renfe sufrió un ciberataque el pasado viernes y lo detectó el lunes con el robo de datos de sus clientes",
+     "ssylka": "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html",
+     "vremya": "2026-12-18T17:11Z"
     }
    ]
   },
@@ -509,26 +557,6 @@
      "zagolovok": "José Manuel perdió 20 décimos de Lotería de Navidad... y pide ayuda para encontrarlos: \"Se esfumaron como por arte de magia\"",
      "ssylka": "https://www.20minutos.es/galicia/jose-manuel-perdio-20-decimos-loteria-ahora-pide-ayuda-para-recuperarlos-se-esfumaron-como-por-arte-magia_7075368_0.html",
      "vremya": "2026-12-18T14:45Z"
-    }
-   ]
-  },
-  {
-   "tema": "Borrasca Diane trae nieve y gran temporal el fin de semana, previo a una Navidad estable - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-18T14:30Z",
-   "poslednee": "2026-12-18T14:30Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxORmJUai1tcUY0Q0Q5ZmluZXJMdUlTVlJqbVVPV3Bsc1ZzQ2lqR25fUzJnei1pemZYTEhyU2FiTWVOeXh2M1F3amhha1NKLXVLQ2JhT0RNYnVaY3gzM1lPbEMzMnEta2M4ZDQwSERidFlNb0N2SW41cXNmSzNKS3hiUXQtWXQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Borrasca Diane trae nieve y gran temporal el fin de semana, previo a una Navidad estable - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORmJUai1tcUY0Q0Q5ZmluZXJMdUlTVlJqbVVPV3Bsc1ZzQ2lqR25fUzJnei1pemZYTEhyU2FiTWVOeXh2M1F3amhha1NKLXVLQ2JhT0RNYnVaY3gzM1lPbEMzMnEta2M4ZDQwSERidFlNb0N2SW41cXNmSzNKS3hiUXQtWXQ?oc=5",
-     "vremya": "2026-12-18T14:30Z"
     }
    ]
   },
