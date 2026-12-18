@@ -327,12 +327,16 @@ def main():
             if br:
                 k, al, p = br
                 key_ = ('bc', k, CFG["broll"].index(next(x for x in CFG["broll"] if x[2] == k and x[0] - 0.3 <= t <= x[1] + 0.3)))
+                a_ev = CFG["broll"][key_[2]][0]; pop = (t - (a_ev - 0.25)) / 0.28; st_ = 99
+                if '@@' in k:
+                    t_ans = float(k.split('@@')[1]); st_ = 1 if t < t_ans else 99; key_ = key_ + (st_,)
+                    if st_ == 99: pop = 1 + (t - t_ans) / 0.24
                 if key_ not in sub_cache:
                     ang = [3, -3, 2.5, -2.5][key_[2] % 4]
                     if kartochki.is_card(k):  # карточка-цифра, срок, столбики, список
-                        q_ = kartochki.place(k, int(FB[1] - FB[3] * 0.42) if FB else 520)
+                        q_ = kartochki.place(k, int(FB[1] - FB[3] * 0.42) if FB else 520, step=st_)
                         if FB and FB[2] < 300 and not 0.33 < (FB[0] + FB[2] / 2) / W < 0.64:  # лицо в маленьком окошке: карточка во всю величину под окошком (18.12.2026)
-                            im_ = kartochki.make(k); im_ = im_.resize((int(im_.width * min(1, 1000 / im_.width)), int(im_.height * min(1, 1000 / im_.width)))); q_ = (im_, (W - im_.width) // 2, int(FB[1] + FB[3] * 1.95))
+                            im_ = kartochki.make(k, st_); im_ = im_.resize((int(im_.width * min(1, 1000 / im_.width)), int(im_.height * min(1, 1000 / im_.width)))); q_ = (im_, (W - im_.width) // 2, int(FB[1] + FB[3] * 1.95))
                         if q_ is None: print('карточка: места нет, пропуск', k); q_ = (None, 0, 0)
                         pc, x_, y_ = q_
                     else: pc, x_, y_ = place_card(imgs_raw[k], ang, key_[2], FB)
@@ -340,6 +344,11 @@ def main():
                     sub_cache[key_] = (rgba_from_pil(pc), x_, y_)
                 L_, x_, y_ = sub_cache[key_]
                 sc_in = min(1, al)
+                # лёгкое появление с увеличением; на ответе «???» — короткий толчок (18.12.2026)
+                z_ = 0.88 + 0.12 * (1 - (1 - max(0, pop)) ** 3) + 0.03 * np.sin(np.pi * max(0, pop)) if pop < 1 else 1 + 0.10 * np.sin(np.pi * (pop - 1)) if 1 <= pop < 2 and st_ == 99 and '@@' in k else 1.0
+                if abs(z_ - 1) > 0.004 and L_[1].shape[0] > 10:
+                    h_, w_ = L_[1].shape[:2]; nw, nh = int(round(w_ * z_)), int(round(h_ * z_))
+                    L_ = tuple(cv2.resize(q, (nw, nh), interpolation=cv2.INTER_LINEAR).reshape(nh, nw, -1) for q in L_); x_ += (w_ - nw) // 2; y_ += (h_ - nh) // 2
                 blit(fr, L_, x_, int(y_ + 30 * (1 - sc_in)), al)
         # окошко сайта
         sa, sb = S["t"], S["t"] + S["dur"]

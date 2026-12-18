@@ -4,6 +4,8 @@
 # make('vs:900 €,раньше,gray;1100 €,теперь,red')     два числа рядом
 # make('bars:Дней жары|2022=41;2025=36;2026=61')      столбики, последний красный
 # make('list:Что взять|Паспорт;Прописка;Договор')     список с галочками, 2–4 коротких строки
+# make('vopros:??? €|какой штраф?|gray=>до 500 €|если не сообщили|red=>500')   вопрос, который открывается суммой на слове «500» (последнее поле);
+#      только там, где штраф или сумма, и не больше раза за ролик. step=1 — вопрос, иначе ответ
 # step (1,2,3…) — сколько точек/строк уже показано; без него показано всё. Проба: python3 kartochki.py 'num:…' out.png
 import os,sys
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
@@ -12,7 +14,7 @@ for _R in ('/home/claude/repo/fonts/','/home/claude/montazh/fonts/',os.path.join
 M9,M8=_R+'montserrat-900.ttf',_R+'montserrat-800.ttf'
 NAVY,RED,GRN,GRY,TXT=(22,42,84),(206,44,46),(30,140,78),(140,140,150),(60,60,72)
 COL={'red':RED,'green':GRN,'gray':GRY,'navy':NAVY,'':NAVY}
-TYPES=('num','srok','vs','bars','list'); S=2
+TYPES=('num','srok','vs','bars','list','vopros'); S=2
 is_card=lambda k: ':' in k and k.split(':',1)[0] in TYPES
 def _F(s,p): return ImageFont.truetype(p,int(s))
 def _card(w,h):
@@ -24,16 +26,18 @@ def _t(d,x,y,t,s,c,p=M9,a='mm',mx=None):
 def _fin(im,pad=34):
     im=im.resize((im.width//S,im.height//S),Image.LANCZOS); o=Image.new('RGBA',(im.width+2*pad,im.height+2*pad),(0,0,0,0)); s=o.copy(); s.paste((0,0,0,255),(pad+4,pad+10),im.split()[3].point(lambda v:v*125//255)); s=s.filter(ImageFilter.GaussianBlur(13)); s.alpha_composite(im,(pad,pad)); return s
 def make(spec,step=99,p=1.0):
+    spec=spec.split('@@')[0]
+    if spec.startswith('vopros:'): q=spec[7:].split('=>'); spec='num:'+q[0 if step==1 else 1]
     k,r=spec.split(':',1); A=r.split('|')
     if k=='num':
-        a,b=A[0],A[1] if len(A)>1 else ''; c=COL[A[2] if len(A)>2 else '']; w=int(min(860,max(520,max(_w(a,118,M9),_w(b,46,M8))+70)))
-        im,d=_card(w,262 if b else 190); _t(d,w/2,105 if b else 95,a,118,c,mx=w-56)
-        if b: _t(d,w/2,208,b,46,TXT,M8,mx=w-56)
+        a,b=A[0],A[1] if len(A)>1 else ''; c=COL[A[2] if len(A)>2 else '']; w=int(min(860,max(520,max(_w(a,118,M9),_w(b,56,M8))+70)))
+        im,d=_card(w,276 if b else 190); _t(d,w/2,105 if b else 95,a,118,c,mx=w-56)
+        if b: _t(d,w/2,214,b,56,TXT,M8,mx=w-56)
     elif k=='vs':
-        im,d=_card(860,262); P=[(q.split(',')+[''])[:3] for q in A[0].split(';')]
-        d.line((430*S,45*S,430*S,217*S),fill=(205,203,198,255),width=4*S)
+        im,d=_card(880,276); P=[(q.split(',')+[''])[:3] for q in A[0].split(';')]
+        d.line((440*S,45*S,440*S,231*S),fill=(205,203,198,255),width=4*S)
         for i,(a,b,c) in enumerate(P[:2]):
-            if i<step: _t(d,220+i*420,108,a,84,COL[c.strip()],mx=370); _t(d,220+i*420,206,b,44,TXT,M8,mx=370)
+            if i<step: _t(d,222+i*436,108,a,88,COL[c.strip()],mx=384); _t(d,222+i*436,212,b,54,TXT,M8,mx=384)
     elif k=='srok':
         P=[(q.split(',')+['',''])[:3] for q in A[0].split(';')]; n=len(P); lab=A[1] if len(A)>1 else ''
         im,d=_card(920,312); y=96; xs=[160,460,760] if n==3 else [235,685]; mx=270 if n==3 else 400

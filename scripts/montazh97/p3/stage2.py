@@ -21,6 +21,8 @@ for anc,img in IN['broll']:
             if a+dd>TE-0.5: a=TE-0.5-dd
             if a<last or a<w0-2.6: break
             b=a+dd
+            if img.startswith('vopros:'):  # вопрос открывается ответом на своём слове
+                aw=img.split('=>')[2].lower(); tt=next((x['s'] for x in B[q:] if x['w'].lower().startswith(aw) and x['s']>=a+0.4),a+1.3); tt=min(tt,a+3.5); b=min(max(b,tt+1.7),TE-0.4); img=img+f'@@{tt-0.05:.2f}'
             bro.append([round(a,2),round(b,2),img]); last=b+1.2; j=q+1; break
 cfg={"words":f"{d}/words_final.json","body":f"{d}/body.mp4","audio":f"{d}/audio.wav","out":f"{d}/out.mp4","logo":"kg_big.png",
  "body_start":T0,"end_start":TE,"total":T['total'],"key":IN['key'],"hook_title":IN['hook_title'],"hook_sub":IN['hook_sub'],

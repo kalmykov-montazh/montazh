@@ -1,0 +1,3 @@
+gh api -X POST repos/kalmykov-montazh/montazh/actions/workflows/ves-bash.yml/dispatches -f ref=main -f "inputs[code]=$(base64 -w0 $1)"; sleep 12
+ID=$(gh api "repos/kalmykov-montazh/montazh/actions/workflows/ves-bash.yml/runs?per_page=1" --jq '.workflow_runs[0].id'); echo $ID; for i in $(seq 56); do s=$(gh api repos/kalmykov-montazh/montazh/actions/runs/$ID --jq .status); [ "$s" = completed ] && break; sleep 10; done
+J=$(gh api repos/kalmykov-montazh/montazh/actions/runs/$ID/jobs --jq '.jobs[0].id'); gh api repos/kalmykov-montazh/montazh/check-runs/$J/annotations --jq '.[].message' | grep -v Node.js

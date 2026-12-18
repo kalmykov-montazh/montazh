@@ -22,7 +22,7 @@ W=json.load(open(f'{v}/end_w.json')); ki=[i for i,x in enumerate(W) if x[0].lowe
 nx=W[ki+1][1]+.1 if ki+1<len(W) else k[2]+.4
 sm=np.convolve(d,np.ones(5)/5,'same'); i0=int((k[1]+.2)*100); i1=max(i0+5,min(len(d)-1,int(nx*100))); i=i0+int(np.argmin(sm[i0:i1]))
 es=[float(round(max(0,a-.06),2)),round(i/100,2)]
-J={'hook_text':s['hook'],'texts':[s['text']],'hook_title':s['title'],'hook_sub':s['sub'],'key':s['key'],'images':sorted(set(s['hi']+[x[1] for x in s['br'] if x[1].split(':')[0] not in('num','srok','vs','bars','list')])),'hook_imgs':s['hi'],'broll':s['br'],'sait':s['end'][1],'end':s['end']+['Ссылка в шапке профиля'],'hook_seg':hs,'end_seg':es,'sait_img':f"plashki/{s['pl']}.png",'end_gap':0.3}
+J={'hook_text':s['hook'],'texts':[s['text']],'hook_title':s['title'],'hook_sub':s['sub'],'key':s['key'],'images':sorted(set(s['hi']+[x[1] for x in s['br'] if x[1].split(':')[0] not in('num','srok','vs','bars','list','vopros')])),'hook_imgs':s['hi'],'broll':s['br'],'sait':s['end'][1],'end':s['end']+['Ссылка в шапке профиля'],'hook_seg':hs,'end_seg':es,'sait_img':f"plashki/{s['pl']}.png",'end_gap':0.3}
 for q in('sait_at','sait_dur','plt','lut'):
     if q in s: J[q]=s[q]
 if NH: J['nohook']=1; J['hook_seg']=[0.0,0.0]; J['hook_text']=''
