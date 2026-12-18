@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-18T10:12Z",
+ "obnovleno": "2026-12-18T10:32Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 25 свежих",
-  "RTVE: 5 подходящих из 82 свежих",
-  "El País: 1 подходящих из 9 свежих",
-  "El Mundo: 6 подходящих из 17 свежих",
-  "20minutos: 6 подходящих из 33 свежих",
-  "Europa Press: 3 подходящих из 7 свежих",
+  "EFE: 5 подходящих из 26 свежих",
+  "RTVE: 5 подходящих из 69 свежих",
+  "El País: 3 подходящих из 12 свежих",
+  "El Mundo: 4 подходящих из 16 свежих",
+  "20minutos: 6 подходящих из 32 свежих",
+  "Europa Press: 3 подходящих из 5 свежих",
   "Expansión: 2 подходящих из 4 свежих"
  ],
  "temy": [
@@ -107,6 +107,34 @@
    ]
   },
   {
+   "tema": "El diputado de Vox José María Sánchez oculta al Congreso que cobra del Parlamento Europeo",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "El País"
+   ],
+   "pervoe": "2026-12-18T09:27Z",
+   "poslednee": "2026-12-18T10:14Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
+    "https://elpais.com/espana/2026-12-18/el-diputado-de-vox-jose-maria-sanchez-oculta-al-congreso-que-cobra-del-parlamento-europeo.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La Fiscalía Europea pedirá al Congreso autorización para investigar también al diputado nacional de Vox José María Sánchez García por su contratación con fondos de la UE",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
+     "vremya": "2026-12-18T09:27Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El diputado de Vox José María Sánchez oculta al Congreso que cobra del Parlamento Europeo",
+     "ssylka": "https://elpais.com/espana/2026-12-18/el-diputado-de-vox-jose-maria-sanchez-oculta-al-congreso-que-cobra-del-parlamento-europeo.html",
+     "vremya": "2026-12-18T10:14Z"
+    }
+   ]
+  },
+  {
    "tema": "Al menos tres muertos y ocho heridos en Lugansk por un ataque ucraniano a un monovolumen - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
@@ -131,6 +159,46 @@
      "zagolovok": "Al menos tres muertos y ocho heridos en Lugansk por un ataque ucraniano a un monovolumen - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVVUVXYW5JRnVZWk9BMzZDaGRNYUJCdzRvRmZNX3FrWm5ObmFPclhyTVJLTm9jWTVic2RLc19KbVR6TTlFT2dxNW4wZW5yQV9oYW9sUmtDb04tN1NWanZ2OWcwNA?oc=5",
      "vremya": "2026-12-18T06:46Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Aemet prevé un «temporal extraordinario» este fin de semana por la borrasca Diana - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-18T10:18Z",
+   "poslednee": "2026-12-18T10:18Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxORzBxSWtNVjJ6WkpXMFZnYmZJUmFsZmRhZ21XaVA1Zm9SRmlUZ0dRd0tLQzM0TEJ4cGpPU3NnbkVKZTVDRkZrcFlORzA2Y1FVUkdaRHpfZFl6bkFCdWVGUnFNaGRweS1JRTFqRnd1ZlNmMGdPU21BdkI3b2g2N003QWhIV192MmUxZ2pVSXZqc0w?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La Aemet prevé un «temporal extraordinario» este fin de semana por la borrasca Diana - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORzBxSWtNVjJ6WkpXMFZnYmZJUmFsZmRhZ21XaVA1Zm9SRmlUZ0dRd0tLQzM0TEJ4cGpPU3NnbkVKZTVDRkZrcFlORzA2Y1FVUkdaRHpfZFl6bkFCdWVGUnFNaGRweS1JRTFqRnd1ZlNmMGdPU21BdkI3b2g2N003QWhIV192MmUxZ2pVSXZqc0w?oc=5",
+     "vremya": "2026-12-18T10:18Z"
+    }
+   ]
+  },
+  {
+   "tema": "Anticorrupción encarga a Hacienda revisar las compras de mascarillas del Gobierno de Ayuso tras la denuncia de Ábalos",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-18T10:06Z",
+   "poslednee": "2026-12-18T10:06Z",
+   "ssylki": [
+    "https://elpais.com/espana/madrid/2026-12-18/anticorrupcion-encarga-a-hacienda-revisar-las-compras-de-mascarillas-del-gobierno-de-ayuso-tras-la-denuncia-de-abalos.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Anticorrupción encarga a Hacienda revisar las compras de mascarillas del Gobierno de Ayuso tras la denuncia de Ábalos",
+     "ssylka": "https://elpais.com/espana/madrid/2026-12-18/anticorrupcion-encarga-a-hacienda-revisar-las-compras-de-mascarillas-del-gobierno-de-ayuso-tras-la-denuncia-de-abalos.html",
+     "vremya": "2026-12-18T10:06Z"
     }
    ]
   },
@@ -258,26 +326,6 @@
      "zagolovok": "La Seguridad Social reconoce una pensión a quien cotizó al menos 1.800 días antes de 1967, aunque no llegue a los 15 años cotizados: así es la pensión del SOVI",
      "ssylka": "https://www.expansion.com/economia/2026/12/18/seguridad-social-reconoce-pension-cotizo-1-800-dias-1967-llegue-15-anos-cotizados-asi-pension-sovi.html",
      "vremya": "2026-12-18T09:43Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Fiscalía Europea pedirá al Congreso autorización para investigar también al diputado nacional de Vox José María Sánchez García por su contratación con fondos de la UE",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-18T09:27Z",
-   "poslednee": "2026-12-18T09:27Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La Fiscalía Europea pedirá al Congreso autorización para investigar también al diputado nacional de Vox José María Sánchez García por su contratación con fondos de la UE",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
-     "vremya": "2026-12-18T09:27Z"
     }
    ]
   },
