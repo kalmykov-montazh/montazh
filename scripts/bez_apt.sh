@@ -4,8 +4,9 @@
 set -e
 cd /tmp
 if ! command -v ffmpeg >/dev/null; then
-  curl -fsSL --retry 3 -o ff.tar.xz https://github.com/BtbN/FFmpeg-Builds/releases/latest/download/ffmpeg-n8.1-latest-linux64-gpl-8.1.tar.xz
-  tar xf ff.tar.xz && sudo cp ffmpeg-n8.1*/bin/ffmpeg ffmpeg-n8.1*/bin/ffprobe /usr/local/bin/
+  # 18.12.2026: у сборки BtbN сменилось имя файла (404) — запасная ссылка на сборку master
+  curl -fsSL --retry 3 -o ff.tar.xz https://github.com/BtbN/FFmpeg-Builds/releases/latest/download/ffmpeg-n8.1-latest-linux64-gpl-8.1.tar.xz || curl -fsSL --retry 3 -o ff.tar.xz https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
+  tar xf ff.tar.xz && sudo cp ffmpeg-*/bin/ffmpeg ffmpeg-*/bin/ffprobe /usr/local/bin/
 fi
 if ! fc-list | grep -qi "Inter.*Black"; then
   curl -fsSL --retry 3 -o inter.zip https://github.com/rsms/inter/releases/download/v4.1/Inter-4.1.zip
