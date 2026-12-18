@@ -393,6 +393,9 @@ def run_all():
         import hreflang_fix; hreflang_fix.main()
     except Exception as e: print('hreflang_fix:', e)
     print('kg_v2: переключатель языков по переводам обновлён на страницах', langsw_all())
+    try:  # 18.12.2026: карта сайта по языкам и разделам (sait/sitemap-*.xml)
+        import sitemap_razdely; sitemap_razdely.main()
+    except Exception as e: print('sitemap_razdely:', e)
     return n
 
 

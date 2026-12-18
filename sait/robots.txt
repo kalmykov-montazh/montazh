@@ -24,3 +24,11 @@ Disallow: /p/
 Disallow: /go/
 
 Sitemap: https://kalmykovgroup.com/sitemap.xml
+Sitemap: https://kalmykovgroup.com/sitemap-uslugi-ru.xml
+Sitemap: https://kalmykovgroup.com/sitemap-uslugi-ua.xml
+Sitemap: https://kalmykovgroup.com/sitemap-statyi-ru.xml
+Sitemap: https://kalmykovgroup.com/sitemap-statyi-ua.xml
+Sitemap: https://kalmykovgroup.com/sitemap-novosti-ru.xml
+Sitemap: https://kalmykovgroup.com/sitemap-novosti-ua.xml
+Sitemap: https://kalmykovgroup.com/sitemap-en.xml
+Sitemap: https://kalmykovgroup.com/sitemap-es.xml
