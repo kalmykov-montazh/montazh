@@ -12,11 +12,16 @@ else: shutil.copy(one(f"{H}/ХУК {n} *.mp4"),f'{v}/hook.mp4')
 shutil.copy(one(f"{H}/Концовки/КОНЦОВКА {s['ending']} *.mp4"),f'{v}/end.mp4')
 for k in('hook','end'):
     os.chmod(f'{v}/{k}.mp4',0o644); sh('ffmpeg','-v','error','-y','-i',f'{v}/{k}.mp4','-vn','-ac','1','-ar','16000',f'{v}/{k}.wav')
+def ship(f,a):  # первый звук — тихий шипящий (С, Ш, Х): сдвигаем начало к нему, иначе «Снимаете» превращается в «нимаете» (18.12.2026)
+    q=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-af','highpass=f=3500','-ac','1','-ar','16000','-f','s16le','-'],capture_output=True).stdout,np.int16)/32768
+    h=np.array([20*np.log10(np.sqrt((q[i:i+160]**2).mean())+1e-9) for i in range(0,len(q)-160,160)]); i0=int(round(a*100)); z=[i for i in range(max(0,i0-25),i0) if h[i]>-60]
+    r=min(a,max(0,z[0]/100-.02)) if len(z)>=4 else a
+    return r
 def sp(f):
     _,d=rezy.load(f); g=np.where(np.convolve(d>-42,np.ones(5),'same')>=3)[0]; return d,g[0]/100,g[-1]/100
-d,a,b=sp(f'{v}/hook.wav'); hs=[float(round(max(0,a-.06),2)),float(round(min(len(d)/100,b+.1),2))]
+d,a,b=sp(f'{v}/hook.wav'); a=ship(f'{v}/hook.wav',a); hs=[float(round(max(0,a-.06),2)),float(round(min(len(d)/100,b+.1),2))]
 hs=s.get('hs',hs)  # точный рез хука из spec
-d,a,_=sp(f'{v}/end.wav')
+d,a,_=sp(f'{v}/end.wav'); a=ship(f'{v}/end.wav',a)
 sh('python3','/home/claude/words.py',f'{v}/end.wav')
 W=json.load(open(f'{v}/end_w.json')); ki=[i for i,x in enumerate(W) if x[0].lower().startswith('сайт')][-1]; k=W[ki]
 nx=W[ki+1][1]+.1 if ki+1<len(W) else k[2]+.4

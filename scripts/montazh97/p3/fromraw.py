@@ -35,10 +35,24 @@ if ls:
     lim=ls[-1]/100+0.20
     if len(R[-1])>2: lim=max(lim,R[-1][1])
     keep=[k for k in keep if k[0]<lim-0.05]; keep[-1][1]=min(keep[-1][1],lim)
+# ВТОРОЙ ПРОХОД (18.12.2026): пауза слышна, но фон выше порога TH — ужимаем ≥0.65 с до 0.40 (0.25 после слова, 0.15 до)
+_sm=np.convolve(db,np.ones(5)/5,'same'); TH2=float(np.percentile(_sm,95))-26; _k2=[]; _cnt=0
+for x,y in keep:
+    i,j1=int(x*100),int(y*100); c0=x
+    while i<j1:
+        if _sm[i]<TH2:
+            j=i
+            while j<j1 and _sm[j]<TH2: j+=1
+            if j-i>=65 and i>int(x*100) and j<j1: _k2.append([c0,i/100+.25]); c0=j/100-.15; _cnt+=1
+            i=j
+        else: i+=1
+    _k2.append([c0,y])
+keep=_k2; print('второй проход: порог',round(TH2,1),'ужато пауз',_cnt)
 print('кусков',len(keep),'длина',round(sum(y-x for x,y in keep),2))
 tm='zscale=t=linear:npl=250,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=2,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,eq=contrast=1.06:saturation=1.15,'
 trc=subprocess.check_output(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=color_transfer','-of','csv=p=0',src]).decode().strip().strip(',').strip()
-if trc not in('arib-std-b67','smpte2084'): tm='selectivecolor=reds=0.16 -0.06 -0.06 0:yellows=0.04 0 -0.06 0,colorbalance=rm=-0.03:bm=0.03,eq=saturation=0.92:gamma=1.06,' if _o.environ.get('CC') else ''
+_cc='selectivecolor=reds=0.16 -0.06 -0.06 0:yellows=0.04 0 -0.06 0,colorbalance=rm=-0.03:bm=0.03,eq=saturation=0.92:gamma=1.06,' if _o.environ.get('CC') else ''  # CC=1 — убрать красноту лица
+tm=tm+_cc if trc in('arib-std-b67','smpte2084') else _cc
 sys.path.insert(0,'/home/claude/p3'); from shumodav import chistka
 DF=chistka(src,f'/tmp/df{os.getpid()}.wav',float(os.environ.get('DF_LIMIT','12'))); open(out+'.df','w').write('1' if DF else '0'); print('шумодав','да' if DF else 'НЕТ')
 os.makedirs('/tmp/frseg'+str(os.getpid())+'',exist_ok=True); lst=[]

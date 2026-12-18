@@ -22,7 +22,8 @@ if c['sait']['dur']>0:
     x=np.frombuffer(a,np.int16).astype(float)/32768; fr=160
     db=np.array([20*np.log10(np.sqrt((x[i:i+fr]**2).mean())+1e-9) for i in range(0,len(x)-fr,fr)])
     t0=c['sait']['t']; best=None
-    for i in range(int((t0-1.0)*100),int((t0+0.4)*100)):
+    _lo=max([t0-1.0]+[b+0.15 for a_,b,_ in c['broll'] if a_<t0]); _hi=min([t0+0.4]+[a_-c['sait']['dur']-0.15 for a_,b,_ in c['broll'] if a_>=t0])  # не на хвост карточки (18.12.2026)
+    for i in range(int(_lo*100),max(int(_hi*100),int(_lo*100)+1)):
         if i<0 or i+15>len(db): continue
         m=db[i:i+15].max()
         if best is None or m<best[0]: best=(m,i)
