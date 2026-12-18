@@ -1,13 +1,14 @@
 {
- "obnovleno": "2026-12-18T08:10Z",
+ "obnovleno": "2026-12-18T08:31Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 13 свежих",
-  "RTVE: 0 подходящих из 75 свежих",
-  "El País: 2 подходящих из 4 свежих",
-  "El Mundo: 1 подходящих из 2 свежих",
-  "20minutos: 2 подходящих из 17 свежих",
-  "Europa Press: 0 подходящих из 3 свежих",
+  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "EFE: 0 подходящих из 0 свежих",
+  "RTVE: 0 подходящих из 100 свежих",
+  "El País: 2 подходящих из 8 свежих",
+  "El Mundo: 1 подходящих из 4 свежих",
+  "20minutos: 3 подходящих из 16 свежих",
+  "Europa Press: 0 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -36,6 +37,46 @@
      "zagolovok": "Al menos tres muertos y ocho heridos en Lugansk por un ataque ucraniano a un monovolumen - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVVUVXYW5JRnVZWk9BMzZDaGRNYUJCdzRvRmZNX3FrWm5ObmFPclhyTVJLTm9jWTVic2RLc19KbVR6TTlFT2dxNW4wZW5yQV9oYW9sUmtDb04tN1NWanZ2OWcwNA?oc=5",
      "vremya": "2026-12-18T06:46Z"
+    }
+   ]
+  },
+  {
+   "tema": "La firma de hipotecas cae un 20% en octubre y confirma el frenazo del mercado inmobiliario",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-18T08:11Z",
+   "poslednee": "2026-12-18T08:11Z",
+   "ssylki": [
+    "https://elpais.com/economia/vivienda/2026-12-18/la-firma-de-hipotecas-cae-un-20-en-octubre-y-confirma-el-frenazo-del-mercado-inmobiliario.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "La firma de hipotecas cae un 20% en octubre y confirma el frenazo del mercado inmobiliario",
+     "ssylka": "https://elpais.com/economia/vivienda/2026-12-18/la-firma-de-hipotecas-cae-un-20-en-octubre-y-confirma-el-frenazo-del-mercado-inmobiliario.html",
+     "vremya": "2026-12-18T08:11Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno ultima los detalles para que el 112 sea accesible para las personas con discapacidad",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-18T08:09Z",
+   "poslednee": "2026-12-18T08:09Z",
+   "ssylki": [
+    "https://www.20minutos.es/capaces/gobierno-ultima-los-detalles-para-que-112-sea-accesible-para-las-personas-con-discapacidad_7075118_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno ultima los detalles para que el 112 sea accesible para las personas con discapacidad",
+     "ssylka": "https://www.20minutos.es/capaces/gobierno-ultima-los-detalles-para-que-112-sea-accesible-para-las-personas-con-discapacidad_7075118_0.html",
+     "vremya": "2026-12-18T08:09Z"
     }
    ]
   },
