@@ -1,16 +1,88 @@
 {
- "obnovleno": "2026-12-18T17:58Z",
+ "obnovleno": "2026-12-18T18:18Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 18 свежих",
-  "RTVE: 1 подходящих из 100 свежих",
-  "El País: 3 подходящих из 14 свежих",
-  "El Mundo: 2 подходящих из 11 свежих",
-  "20minutos: 5 подходящих из 37 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "EFE: 4 подходящих из 18 свежих",
+  "RTVE: 1 подходящих из 77 свежих",
+  "El País: 2 подходящих из 16 свежих",
+  "El Mundo: 3 подходящих из 13 свежих",
+  "20minutos: 4 подходящих из 33 свежих",
+  "Europa Press: 2 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Renfe confirma haber sufrido un ciberataque el pasado 11 de diciembre con robo de datos de los usuarios",
+   "izdaniy": 4,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El Mundo",
+    "El País"
+   ],
+   "pervoe": "2026-12-18T17:11Z",
+   "poslednee": "2026-12-18T18:11Z",
+   "ssylki": [
+    "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html",
+    "https://www.elmundo.es/economia/empresas/2026/12/18/6b2572bdfc6c83ae6f8b4593.html",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnJ3cGFQTzR4UlNLQWctNTRCMnN1cldSWk0zbXUwX2ZreDVTRzBuNktnQkV6MWlzRjlQYWhkT0VZNUYxeTloMW92ZHlPZ2JNN3ZSMkZWVkI4Y2gtel9jUFRINmR0UFNyNUtfTzNkUWRiMkVWcnZyR3JiWHBWWkJ0eFpiYV9ZOG85ZGc?oc=5",
+    "https://www.20minutos.es/nacional/renfe-ciberataque-11-diciembre-robo-datos-usuarios_7075539_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Renfe sufrió un ciberataque el pasado viernes y lo detectó el lunes con el robo de datos de sus clientes",
+     "ssylka": "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html",
+     "vremya": "2026-12-18T17:11Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Renfe reconoce que sufrió un nuevo ciberataque el pasado viernes y confirma el robo de datos y contraseñas de usuarios",
+     "ssylka": "https://www.elmundo.es/economia/empresas/2026/12/18/6b2572bdfc6c83ae6f8b4593.html",
+     "vremya": "2026-12-18T17:59Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Renfe sufrió un ciberataque el pasado viernes y confirma el robo de datos de usuarios - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnJ3cGFQTzR4UlNLQWctNTRCMnN1cldSWk0zbXUwX2ZreDVTRzBuNktnQkV6MWlzRjlQYWhkT0VZNUYxeTloMW92ZHlPZ2JNN3ZSMkZWVkI4Y2gtel9jUFRINmR0UFNyNUtfTzNkUWRiMkVWcnZyR3JiWHBWWkJ0eFpiYV9ZOG85ZGc?oc=5",
+     "vremya": "2026-12-18T18:00Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Renfe confirma haber sufrido un ciberataque el pasado 11 de diciembre con robo de datos de los usuarios",
+     "ssylka": "https://www.20minutos.es/nacional/renfe-ciberataque-11-diciembre-robo-datos-usuarios_7075539_0.html",
+     "vremya": "2026-12-18T18:11Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno envía 2.200 páginas de información al PP pero no les desvela si indulta o no este lunes al ex fiscal general",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "El País"
+   ],
+   "pervoe": "2026-12-18T17:52Z",
+   "poslednee": "2026-12-18T18:06Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-18/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://www.elmundo.es/espana/2026/12/18/6b25726fe9cf4a52798b4587.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | El Gobierno envía a PP y Vox la documentación que solicitaron: 2.200 páginas de datos e informes",
+     "ssylka": "https://elpais.com/espana/2026-12-18/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-18T17:52Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Gobierno envía 2.200 páginas de información al PP pero no les desvela si indulta o no este lunes al ex fiscal general",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b25726fe9cf4a52798b4587.html",
+     "vremya": "2026-12-18T18:06Z"
+    }
+   ]
+  },
   {
    "tema": "Protección Civil alerta por el temporal Diane, que dejará fuertes vientos, lluvia, nieve y olas de hasta 10 metros desde el sábado",
    "izdaniy": 2,
@@ -138,50 +210,22 @@
    ]
   },
   {
-   "tema": "Sin coches y ahora sin trenes: un ataque ucraniano corta el tráfico en el puente de Crimea",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-18T12:13Z",
-   "poslednee": "2026-12-18T12:39Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE1Lc2Z5YVdSeUlMcU84djZHaEV0blpCYmM1LWNDdmlBU0dxcUVNT04zNkxmcnRZN0hHRE9fNVlJYkhNZC15aWgtMEFhM1NldVBCWnU3NUxmeHhDaVpzXzhLTTBuLU5uWDQwa0RWdHFnbW42dw?oc=5",
-    "https://www.elmundo.es/internacional/2026/12/18/6b252981e4d4d80a0c8b4594.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Se reanuda el tráfico ferroviario por el puente de Crimea tras el nuevo ataque ucraniano - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Lc2Z5YVdSeUlMcU84djZHaEV0blpCYmM1LWNDdmlBU0dxcUVNT04zNkxmcnRZN0hHRE9fNVlJYkhNZC15aWgtMEFhM1NldVBCWnU3NUxmeHhDaVpzXzhLTTBuLU5uWDQwa0RWdHFnbW42dw?oc=5",
-     "vremya": "2026-12-18T12:13Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Sin coches y ahora sin trenes: un ataque ucraniano corta el tráfico en el puente de Crimea",
-     "ssylka": "https://www.elmundo.es/internacional/2026/12/18/6b252981e4d4d80a0c8b4594.html",
-     "vremya": "2026-12-18T12:39Z"
-    }
-   ]
-  },
-  {
-   "tema": "Última hora de la actualidad política, en directo | El Gobierno envía a PP y Vox la documentación que solicitaron: 2.200 páginas de datos e informes",
+   "tema": "El Gobierno remite 2.200 páginas a PP y Vox con las que dice responder a las peticiones para el traspaso de poderes",
    "izdaniy": 1,
    "izdaniya": [
-    "El País"
+    "Europa Press"
    ],
-   "pervoe": "2026-12-18T17:52Z",
-   "poslednee": "2026-12-18T17:52Z",
+   "pervoe": "2026-12-18T18:10Z",
+   "poslednee": "2026-12-18T18:10Z",
    "ssylki": [
-    "https://elpais.com/espana/2026-12-18/ultima-hora-de-la-actualidad-politica-en-directo.html"
+    "https://www.europapress.es/nacional/noticia-gobierno-remite-2200-paginas-pp-vox-dice-responder-peticiones-traspaso-poderes-20261218191018.html"
    ],
    "zametki": [
     {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | El Gobierno envía a PP y Vox la documentación que solicitaron: 2.200 páginas de datos e informes",
-     "ssylka": "https://elpais.com/espana/2026-12-18/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-18T17:52Z"
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno remite 2.200 páginas a PP y Vox con las que dice responder a las peticiones para el traspaso de poderes",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-remite-2200-paginas-pp-vox-dice-responder-peticiones-traspaso-poderes-20261218191018.html",
+     "vremya": "2026-12-18T18:10Z"
     }
    ]
   },
@@ -222,26 +266,6 @@
      "zagolovok": "🚬 Del puro en el Congreso a los fondos europeos: el diputado de Vox José María Sánchez, bajo sospecha por cobros irregulares - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc2FZc1hESGZiZU9Ram1Wd3dtN09KU0VYTU9lT0podmJMMGFEdjhGcVBpMS1maWVoSm5xTVVXNC10bVZpVVRMbHpKWlIzbHNZOXNleU5aLUc5SWVIMGV1V2xPdHpON1RveUNFbWIwWl8xbE82YVNqemZEUVpGa2RRbXdGeUU?oc=5",
      "vremya": "2026-12-18T17:17Z"
-    }
-   ]
-  },
-  {
-   "tema": "Renfe sufrió un ciberataque el pasado viernes y lo detectó el lunes con el robo de datos de sus clientes",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-18T17:11Z",
-   "poslednee": "2026-12-18T17:11Z",
-   "ssylki": [
-    "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Renfe sufrió un ciberataque el pasado viernes y lo detectó el lunes con el robo de datos de sus clientes",
-     "ssylka": "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html",
-     "vremya": "2026-12-18T17:11Z"
     }
    ]
   },
@@ -767,6 +791,26 @@
    ]
   },
   {
+   "tema": "Sin coches y ahora sin trenes: un ataque ucraniano corta el tráfico en el puente de Crimea",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-18T12:39Z",
+   "poslednee": "2026-12-18T12:39Z",
+   "ssylki": [
+    "https://www.elmundo.es/internacional/2026/12/18/6b252981e4d4d80a0c8b4594.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Sin coches y ahora sin trenes: un ataque ucraniano corta el tráfico en el puente de Crimea",
+     "ssylka": "https://www.elmundo.es/internacional/2026/12/18/6b252981e4d4d80a0c8b4594.html",
+     "vremya": "2026-12-18T12:39Z"
+    }
+   ]
+  },
+  {
    "tema": "Acuerdo del Consejo de Ministros de la Unión Europea (UE) sobre las cuotas para 2027 en el Atlántico y el Mediterráneo - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
@@ -792,91 +836,17 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-18T12:14Z",
+   "pervoe": "2026-12-18T12:21Z",
    "poslednee": "2026-12-18T12:21Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT3VoRml3RGZlcUdxSEIxaEJ2TFI1anNnUzEwa0ROV1VwMTFwNHRQdm5Zck9tRlFSV2Z6Y3dUYnBxejlHRU9jcV9NY2REZlFOV3pCSjhIWHRxZTJFRjRubnpyVWNlTlJGMGF1czNla01TZkVKT2Q5VzBmdGMyMWxmNmpQMEdiYzN2dVlucDRXMnpaaTVCZExPNUtVS0tzQk9KaGFTc3JlTEtCczRCUjllcU00OXFFMTRoS2l1ZVBVT1dNMVFIbWRr?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IVXpuWGJuZzFPODhXQktnVDlKVnpSa3lwQ1pEbkVQdU5wYVNQODVGQTRhd296ZllsWm40YjlDX0lKcHh2NEFZMExCZmcteDllWThadkpsM0YzMVN5dmNmbHNvSTRSNEk?oc=5"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "Andalucía volverá a reclamar al Gobierno información sobre las actuaciones en la línea AVE - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT3VoRml3RGZlcUdxSEIxaEJ2TFI1anNnUzEwa0ROV1VwMTFwNHRQdm5Zck9tRlFSV2Z6Y3dUYnBxejlHRU9jcV9NY2REZlFOV3pCSjhIWHRxZTJFRjRubnpyVWNlTlJGMGF1czNla01TZkVKT2Q5VzBmdGMyMWxmNmpQMEdiYzN2dVlucDRXMnpaaTVCZExPNUtVS0tzQk9KaGFTc3JlTEtCczRCUjllcU00OXFFMTRoS2l1ZVBVT1dNMVFIbWRr?oc=5",
-     "vremya": "2026-12-18T12:14Z"
-    },
-    {
-     "izd": "EFE",
      "zagolovok": "Kast realiza su cuarto cambio de gabinete y refuerza la presencia de partidos en su Gobierno - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IVXpuWGJuZzFPODhXQktnVDlKVnpSa3lwQ1pEbkVQdU5wYVNQODVGQTRhd296ZllsWm40YjlDX0lKcHh2NEFZMExCZmcteDllWThadkpsM0YzMVN5dmNmbHNvSTRSNEk?oc=5",
      "vremya": "2026-12-18T12:21Z"
-    }
-   ]
-  },
-  {
-   "tema": "Bildu pone a disposición de las izquierdas sus votos para la mesa del Congreso - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-18T12:13Z",
-   "poslednee": "2026-12-18T12:13Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRE5NOElvd3Y3bGJjY1F5T05GVlpyb2VET2NVWXNvUmVvUFllUEZ0WHdqUnpTZ2lUR1pESWVackZYc1ZpcWM2VG11MXRwNVRka3ExZV8wM0VucXBoeEJWWWNXTkl6LWRpMUNXWFB3eGhacHFONllGNGF2R05sT3BpV3FpbGZMNHpR?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Bildu pone a disposición de las izquierdas sus votos para la mesa del Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRE5NOElvd3Y3bGJjY1F5T05GVlpyb2VET2NVWXNvUmVvUFllUEZ0WHdqUnpTZ2lUR1pESWVackZYc1ZpcWM2VG11MXRwNVRka3ExZV8wM0VucXBoeEJWWWNXTkl6LWRpMUNXWFB3eGhacHFONllGNGF2R05sT3BpV3FpbGZMNHpR?oc=5",
-     "vremya": "2026-12-18T12:13Z"
-    }
-   ]
-  },
-  {
-   "tema": "Acciona se queda con los suelos del estadio de Mestalla por 150 millones para hacer más de 500 viviendas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-18T12:03Z",
-   "poslednee": "2026-12-18T12:03Z",
-   "ssylki": [
-    "https://cincodias.elpais.com/companias/2026-12-18/acciona-se-queda-con-los-suelos-del-estadio-de-mestalla-por-150-millones-para-hacer-vivienda.html",
-    "https://cincodias.elpais.com/companias/2026-12-18/acciona-se-queda-con-los-suelos-del-estadio-de-mestalla-por-150-millones-para-hacer-vivienda.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Acciona se queda con los suelos del estadio de Mestalla por 150 millones para hacer vivienda",
-     "ssylka": "https://cincodias.elpais.com/companias/2026-12-18/acciona-se-queda-con-los-suelos-del-estadio-de-mestalla-por-150-millones-para-hacer-vivienda.html",
-     "vremya": "2026-12-18T12:03Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Acciona se queda con los suelos del estadio de Mestalla por 150 millones para hacer más de 500 viviendas",
-     "ssylka": "https://cincodias.elpais.com/companias/2026-12-18/acciona-se-queda-con-los-suelos-del-estadio-de-mestalla-por-150-millones-para-hacer-vivienda.html",
-     "vremya": "2026-12-18T12:03Z"
-    }
-   ]
-  },
-  {
-   "tema": "Compromís planteará al Congreso la creación de una comisión de investigación sobre el Puerto de Valencia",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-18T12:03Z",
-   "poslednee": "2026-12-18T12:03Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-compromis-planteara-congreso-creacion-comision-investigacion-puerto-valencia-20261218130316.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Compromís planteará al Congreso la creación de una comisión de investigación sobre el Puerto de Valencia",
-     "ssylka": "https://www.europapress.es/nacional/noticia-compromis-planteara-congreso-creacion-comision-investigacion-puerto-valencia-20261218130316.html",
-     "vremya": "2026-12-18T12:03Z"
     }
    ]
   }
