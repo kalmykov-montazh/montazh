@@ -487,7 +487,7 @@ def build_ua(items, ua):
     if miss_all: print('UA статьи — без перевода подписи:', miss_all[:15])
 
 def main():
-    items = sorted((parse(f) for f in SRC.glob('*.md')), key=lambda x: (x.get('updated', x['date']), x['date']), reverse=True)
+    items = sorted((parse(f) for f in SRC.glob('*.md')), key=lambda x: (x.get('mesto', x.get('updated', x['date'])), x['date']), reverse=True)  # 18.12.2026: ключ mesto — правка старой статьи не поднимает её наверх списков
     fix = lambda h: h
     keep = {x['slug'] for x in items}
     for f in DIR.glob('*.html'):

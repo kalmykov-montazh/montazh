@@ -31,7 +31,15 @@ The full list of police stations for every province is on the ministry's Ucrania
 3. A Spanish address, phone number and email
 4. Copies of all documents
 
-Since 5 August 2026, first-time applicants must confirm that they have met their military obligations in Ukraine. A stamp in your passport showing a legal exit is usually enough. Men should check with a lawyer how this is currently verified before applying.
+Since 5 August 2026, first-time applicants must confirm that they have met their military obligations in Ukraine. A stamp in your passport showing a legal exit is usually enough. Check with a lawyer how this is currently verified before applying, especially if you are a man.
+
+## The 90-day rule
+
+According to [European Commission guidance](https://data.consilium.europa.eu/doc/document/ST-17451-2026-INIT/en/pdf), the exit stamp from Ukraine should, as a rule, be no more than 90 days old on the day you apply. This covers both men and women applying for the first time, so book your appointment as soon as you arrive.
+
+After 90 days you can still apply, but you will need to explain the delay. Exceptions are possible in exceptional circumstances and the police decide. Keep dated screenshots and emails that show you were looking for an appointment.
+
+If your passport has no Ukrainian exit stamp, request a border crossing certificate from the State Border Guard Service of Ukraine and have it translated. It proves that you left, but the exit date stays the same.
 
 ## What happens after you apply
 

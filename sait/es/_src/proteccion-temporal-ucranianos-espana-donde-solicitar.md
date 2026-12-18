@@ -31,7 +31,15 @@ La lista completa de comisarías de todas las provincias está en la web del min
 3. Dirección en España, teléfono y correo electrónico
 4. Copias de todos los documentos
 
-Desde el 5 de agosto de 2026, quienes solicitan por primera vez deben acreditar que han cumplido sus obligaciones militares en Ucrania. Normalmente basta con el sello de salida legal en el pasaporte. Si eres hombre, antes de presentar la solicitud consulta con un abogado cómo se comprueba esto ahora.
+Desde el 5 de agosto de 2026, quienes solicitan por primera vez deben acreditar que han cumplido sus obligaciones militares en Ucrania. Normalmente basta con el sello de salida legal en el pasaporte. Antes de presentar la solicitud, consulta con un abogado cómo se comprueba esto ahora, sobre todo si eres hombre.
+
+## La regla de los 90 días
+
+Según la [aclaración de la Comisión Europea](https://data.consilium.europa.eu/doc/document/ST-17451-2026-INIT/en/pdf), el sello de salida de Ucrania debe tener, por regla general, un máximo de 90 días el día de la solicitud. Se aplica a hombres y mujeres que la piden por primera vez, así que busca la cita en cuanto llegues.
+
+Pasados los 90 días todavía puedes presentarla, pero tendrás que explicar el retraso. Se admiten excepciones en circunstancias excepcionales y decide la policía. Guarda con fecha las capturas y los correos que muestren que estabas buscando cita.
+
+Si tu pasaporte no tiene sello de salida ucraniano, pide un certificado de cruce de frontera al Servicio Estatal de Guardia Fronteriza de Ucrania y tradúcelo. Acredita la salida, pero la fecha sigue siendo la misma.
 
 ## Qué pasa después de presentar la solicitud
 
