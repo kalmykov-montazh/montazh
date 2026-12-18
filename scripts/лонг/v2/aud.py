@@ -1,6 +1,10 @@
 import json,numpy as np,wave,subprocess,re
 P=json.load(open('plan.json'));SR=48000
-w=wave.open('a48.wav');x=np.frombuffer(w.readframes(w.getnframes()),np.int16).reshape(-1,2).astype(np.float32)/32768
+# 18.12.2026 (Евгений): шум чистит DeepFilterNet, тайминги не меняются; DFN=0 — выключить
+import os,sys;sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))
+from shumodav import chistka
+A48=(chistka('a48.wav','a48_dfn.wav') if os.environ.get('DFN','1')!='0' else None) or 'a48.wav'
+w=wave.open(A48);x=np.frombuffer(w.readframes(w.getnframes()),np.int16).reshape(-1,2).astype(np.float32)/32768
 F=int(0.006*SR);ramp=np.linspace(0,1,F)[:,None]
 def piece(s,e):
     p=x[int(round(s*SR)):int(round(e*SR))].copy();p[:F]*=ramp;p[-F:]*=ramp[::-1];return p

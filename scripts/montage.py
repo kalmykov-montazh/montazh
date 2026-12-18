@@ -652,7 +652,21 @@ except Exception: pass
 _nfd = max(-70.0, min(-35.0, (_nf if _nf is not None else -50.0) - 5))
 _nr = 18 if (_nf is not None and _nf > -42) else 12
 DENOISE = f'anlmdn=s=4:p=0.002:r=0.002,afftdn=nr={_nr}:nf={_nfd:.0f}:tn=1,' if os.environ.get('DENOISE', '1') != '0' else ''
-print('шум: фон', _nf, '→ шумодав' if DENOISE else '→ без шумодава (DENOISE=0)', DENOISE.rstrip(','))
+# 18.12.2026 (Евгений): главный шумодав — DeepFilterNet (scripts/shumodav.py), старая цепочка — запасная, если он не сработал. DFN=0 — по-старому
+AUDSRC, _lim = RAW, 0
+if DENOISE and os.environ.get('DFN', '1') != '0':
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from shumodav import chistka
+    # Проба на ролике с Серхио (ресторан): при 12 дБ тихий голос второго человека проседает, при 6 слова целые.
+    # Дома 12, в шуме 6. Свой предел для ролика — поле "dfn_db" в novyj/<ключ>.json или переменная DFN_DB
+    _lim = 6 if (_nf is not None and _nf > -42) else 12
+    try:
+        if os.environ.get('DFN_DB'): _lim = float(os.environ['DFN_DB'])
+        elif os.path.exists(_nj): _lim = float(json.load(open(_nj, encoding='utf-8')).get('dfn_db', _lim))
+    except Exception: pass
+    _cw = chistka(RAW, os.path.normpath(OUT) + '.dfn.wav', _lim)
+    if _cw: AUDSRC, DENOISE = _cw, ''
+print('шум: фон', _nf, f'→ шумодав DeepFilterNet, предел {_lim} дБ' if AUDSRC != RAW else '→ шумодав' if DENOISE else '→ без шумодава (DENOISE=0)', DENOISE.rstrip(','))
 aud = f"[1:a]aselect='{sel}',asetpts=N/SR/TB,atempo={SPEED},highpass=f=70,{DENOISE}loudnorm=I=-14:TP=-1.5:LRA=11[a]"
 CRF = os.environ.get('CRF', '16')   # сжатие по качеству (~15-20 Мбит/с, как Edits/CapCut), Евгений одобрил 03.10.2026; 5-8 Мбит/с размазывали кожу
 VBR = os.environ.get('VBR', '8000k')   # постоянное качество; большой файл режется на куски (send_parts.py), склейщик собирает на компьютере
@@ -699,7 +713,7 @@ outs = []
 for name in os.environ.get('VARIANTS', 'B').split(','):
     out = f'{OUT}/ролик_{name}.mp4'
     outs.append(subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24',
-        '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', RAW] + pin + cin + ['-filter_complex',
+        '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', AUDSRC] + pin + cin + ['-filter_complex',
         vchain(name), '-map', '[v]', '-map', '[a]',
         *(['-c:v', 'libx265', '-preset', 'medium', '-crf', CRF, '-x265-params', 'aq-mode=3:vbv-maxrate=20000:vbv-bufsize=40000:log-level=error', '-tag:v', 'hvc1'] if os.environ.get('CODEC') == 'hevc' else ['-c:v', 'libx264', '-preset', os.environ.get('PRESET', 'slow'), '-crf', os.environ.get('CRF264', '15'), '-profile:v', 'high', '-maxrate', '25M', '-bufsize', '50M']),   # H.264 по умолчанию (03.10.2026): играет везде, в т.ч. в просмотре Google Диска
         '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv',
