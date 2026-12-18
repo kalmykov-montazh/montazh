@@ -5,6 +5,8 @@ tema: Travel
 kind: guide
 cta: esim, hotels, insurance2, storage, clothes
 sources: Spain.info, average temperatures | https://www.spain.info/en/weather/
+alt_ru: chto-vzyat-v-ispaniyu-spisok-veshchey
+alt_es: que-llevar-en-la-maleta-viaje-a-espana
 ---
 Spain is hot in July and surprisingly cold indoors in January, so the packing list depends on the month and on the city. Madrid has real winters, Seville has the hottest summers and the coast stays mild most of the year. Below is a base list for any trip and then what to add for each season.
 

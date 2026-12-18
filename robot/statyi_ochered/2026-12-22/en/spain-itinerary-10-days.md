@@ -5,6 +5,8 @@ tema: Travel
 kind: guide
 cta: trains, hotels, tours, flights, esim, transfer
 sources: Spain.info, high-speed train routes | https://www.spain.info/en/route/explore-spain-on-high-speed-trains; Alhambra, official tickets | https://tickets.alhambra-patronato.es/en
+alt_ru: ispaniya-za-10-dney-marshrut
+alt_es: espana-en-10-dias-ruta-en-tren
 ---
 With 10 days in Spain you can see three cities properly and still have slow evenings. Four or five cities in the same time means packing every second morning and seeing a lot of stations. I live in Valencia and I would choose one of two routes, and both work by train, so you do not need a car.
 

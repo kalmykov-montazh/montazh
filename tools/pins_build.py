@@ -119,8 +119,9 @@ def wrap(draw, text, font, width):
     return lines
 
 # 18.12.2026: новые шаблоны ChatGPT (tools/pin_tpl.py). Включить — NEW_DESIGN = True, только после «да» Евгения на образцы
-NEW_DESIGN = False
-VIEWS = ['vlc_20260221_173901.jpg', 'vlc_20260221_174113.jpg', 'vlc_20260221_173651.jpg']
+NEW_DESIGN = True
+VIEWS = ['vlc_20260221_173901.jpg', 'vlc_20260221_174113.jpg', 'vlc_20260221_173651.jpg', 'vlc_20260830_194703.jpg',
+         'vlc_20260221_173827.jpg', 'vlc_20260830_210007.jpg']   # свои фото Евгения, без лиц
 SPECIAL = {
     'valencia-in-3-days-itinerary': ('route', 'Valencia', 'in 3 Days', 'Walking route, food and prices',
         [('Day 1', 'Old town'), ('Day 2', 'City of Arts and beach'), ('Day 3', 'Albufera')]),
@@ -132,6 +133,27 @@ SPECIAL = {
         ['Choose your visa', 'Collect documents', 'Find a flat', 'Register your address', 'Get your TIE card'], 'Full list on the site'),
     'spain-packing-list': ('check', 'Spain Packing List by Season',
         ['Spring: clothes in layers', 'Summer: hat and sunscreen', 'Autumn: a light coat', 'Winter: a warm coat', 'All year: comfy flat shoes'], 'Full list on the site'),
+    # 18.12.2026: те же статьи на испанском и русском
+    'valencia-en-3-dias-ruta': ('route', 'Valencia', 'en 3 días', 'Ruta a pie, comida y precios',
+        [('Día 1', 'Casco antiguo'), ('Día 2', 'Ciudad de las Artes y playa'), ('Día 3', 'Albufera')]),
+    'espana-en-10-dias-ruta-en-tren': ('route', 'España', 'en 10 días', 'En tren rápido, con tiempos de viaje',
+        [('1', 'Madrid'), ('2', 'Valencia'), ('3', 'Barcelona')]),
+    'ruta-en-coche-desde-valencia-7-dias': ('route', 'Ruta en coche', '7 días', 'Desde Valencia, con tiempos y paradas',
+        [('1', 'Peñíscola y Morella'), ('2', 'Teruel'), ('3', 'Albarracín'), ('4', 'Cuenca')]),
+    'mudarse-a-espana-2027-lista-paso-a-paso': ('check', 'Mudarse a España: lista 2027',
+        ['Elige el visado', 'Reúne los documentos', 'Busca piso', 'Empadrónate', 'Pide la TIE'], 'Lista completa en la web'),
+    'que-llevar-en-la-maleta-viaje-a-espana': ('check', 'Qué llevar en la maleta a España',
+        ['Primavera: ropa por capas', 'Verano: gorra y crema solar', 'Otoño: chubasquero', 'Invierno: abrigo', 'Siempre: zapatos cómodos'], 'Lista completa en la web'),
+    'valensiya-za-3-dnya-marshrut': ('route', 'Валенсия', 'за 3 дня', 'Маршрут пешком, еда и цены',
+        [('День 1', 'Старый город'), ('День 2', 'Город искусств и пляж'), ('День 3', 'Альбуфера')]),
+    'ispaniya-za-10-dney-marshrut': ('route', 'Испания', 'за 10 дней', 'На скоростном поезде, время в пути',
+        [('1', 'Мадрид'), ('2', 'Валенсия'), ('3', 'Барселона')]),
+    'marshrut-na-mashine-iz-valensii-na-7-dney': ('route', 'На машине', 'за 7 дней', 'Из Валенсии и обратно, сколько ехать',
+        [('1', 'Пеньискола и Морелья'), ('2', 'Теруэль'), ('3', 'Альбаррасин'), ('4', 'Куэнка')]),
+    'chek-list-pereezda-v-ispaniyu-2027': ('check', 'Переезд в Испанию: чек-лист 2027',
+        ['Выбрать визу', 'Собрать документы', 'Найти жильё', 'Сделать прописку', 'Получить карту TIE'], 'Полный список на сайте'),
+    'chto-vzyat-v-ispaniyu-spisok-veshchey': ('check', 'Что взять с собой в Испанию',
+        ['Весна: одежда слоями', 'Лето: крем и головной убор', 'Осень: непромокаемая куртка', 'Зима: тёплая куртка', 'Всегда: удобная обувь'], 'Полный список на сайте'),
 }
 
 def short(desc, n=64):
@@ -144,7 +166,7 @@ def new_pin(slug, title, desc, src, out, n=0):
     import pin_tpl as T
     sp = SPECIAL.get(slug)
     if sp:
-        src = ROOT / 'tools' / 'pin_src' / VIEWS[n % len(VIEWS)]
+        src = ROOT / 'tools' / 'pin_src' / VIEWS[(int(hashlib.md5(slug.encode()).hexdigest(), 16) + n) % len(VIEWS)]
         im = T.route(src, *sp[1:]) if sp[0] == 'route' else T.checklist(src, *sp[1:], center=(.5, .5))
     else:
         h = int(hashlib.md5(f'{slug}{n}'.encode()).hexdigest(), 16)
@@ -194,7 +216,9 @@ def pin_row(key, it, v, pool, when):
             src = ROOT / 'tools' / 'pin_src' / it['srcs'][v % len(it['srcs'])]
         if src is None:
             h = int(hashlib.md5((it['slug'] + str(v)).encode()).hexdigest(), 16)
-            src = pool[h % len(pool)]
+            if NEW_DESIGN and key != 'news':      # к гайдам — свои фото Валенсии, чужие по теме картинки новостей не берём
+                src = ROOT / 'tools' / 'pin_src' / VIEWS[(int(hashlib.md5(it['slug'].encode()).hexdigest(), 16) + v) % len(VIEWS)]
+            else: src = pool[h % len(pool)]
         try:
             new_pin(it['slug'], it['title'], it['desc'], src, out, v) if NEW_DESIGN else make_pin(it['title'], src, out)
         except Exception as e:

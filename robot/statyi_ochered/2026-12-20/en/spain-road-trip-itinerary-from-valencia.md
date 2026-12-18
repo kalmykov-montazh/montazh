@@ -5,6 +5,8 @@ tema: Travel
 kind: guide
 cta: car, car_vlc, hotels, esim, insurance2
 sources: Spanish government, V16 beacon rule | https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/paginas/2025/251125-obligacion-baliza-v16-carretera.aspx
+alt_ru: marshrut-na-mashine-iz-valensii-na-7-dney
+alt_es: ruta-en-coche-desde-valencia-7-dias
 ---
 This road trip starts and ends in Valencia and takes you to a castle over the sea, two walled towns and a city with houses hanging over a gorge. The whole loop is about 700 km, and no driving day is longer than two and a half hours. You need a car for it, because buses between these towns are slow and rare.
 

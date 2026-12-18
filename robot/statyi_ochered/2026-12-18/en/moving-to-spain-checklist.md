@@ -5,6 +5,8 @@ tema: Documents
 kind: guide
 cta: flights, hotels, esim, insurance2, schools
 sources: Consulate of Spain in Washington, non-lucrative visa | https://www.exteriores.gob.es/Consulados/Washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx; Consulate of Spain in London, non-lucrative visa | https://www.exteriores.gob.es/Consulados/Londres/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx
+alt_ru: chek-list-pereezda-v-ispaniyu-2027
+alt_es: mudarse-a-espana-2027-lista-paso-a-paso
 ---
 Moving to Spain takes about six months of preparation if you need a visa, and the order matters more than the speed. Some documents expire after three or six months, so collecting them too early means paying for them twice. This checklist puts every step in the order I would do it, first at home and then in your first weeks in Spain.
 
