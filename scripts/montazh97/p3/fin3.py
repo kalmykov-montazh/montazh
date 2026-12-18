@@ -31,8 +31,8 @@ if c['sait']['dur']>0:
         m=db[i:i+15].max()
         if best is None or m<best[0]: best=(m,i)
     c['sait']['t']=round(best[1]/100+0.08,2); print('плашка в паузе',t0,'->',c['sait']['t'],round(best[0],1))
-c['out']=f'{v}/out.mp4'; json.dump(c,open(f'{v}/cfg3.json','w'),ensure_ascii=False)
-subprocess.run(['python3','compose3.py',f'{v}/cfg3.json'],check=True)
+c['out']=f'{v}/out.mp4'; c['oblozhka']=f'{v}/oblozhka.jpg'; json.dump(c,open(f'{v}/cfg3.json','w'),ensure_ascii=False)
+subprocess.run(['python3','compose4.py',f'{v}/cfg3.json'],check=True)
 import re as _re
 def _lufs(f,a,b):
     r=subprocess.run(['ffmpeg','-hide_banner','-nostats','-ss',str(a),'-to',str(b),'-i',f,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr
@@ -44,5 +44,5 @@ wh=f"[1:a]adelay={int(ts*1000)}:all=1,aresample=48000[w];" if c['sait']['dur']>0
 mix=f"[0:a]volume={10**(eg/20):.3f}:enable='gte(t,{c['end_start']})'[v0];"+wh+("[v0][w]amix=inputs=2:duration=first:normalize=0[a]" if wh else "[v0]anull[a]")
 subprocess.run(['ffmpeg','-v','error','-y','-i',f'{v}/out.mp4','-i','/home/claude/p4/vzhih.wav','-filter_complex',mix,'-map','0:v','-map','[a]','-c:v','copy','-c:a','aac','-b:a','192k',f'{v}/out_w.mp4'],check=True)
 os.replace(f'{v}/out_w.mp4',f'{v}/out.mp4')
-subprocess.run(['bash','final.sh',v],check=True)
+subprocess.run(['ffmpeg','-v','error','-y','-i',f'{v}/out.mp4','-c','copy','-movflags','+faststart',f'{v}/final.mp4'],check=True)
 print('готово',n)
