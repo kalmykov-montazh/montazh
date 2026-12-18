@@ -49,19 +49,19 @@
 2026-12-17 | https://kalmykovgroup.com/polezno/ua/arenda-avto-na-mesyats-v-ispanii | 
 2026-12-17 | https://kalmykovgroup.com/en/guides/monthly-car-rental-spain | 
 2026-12-17 | https://kalmykovgroup.com/es/guias/alquiler-coche-un-mes-espana-renting-suscripcion | 
-2026-12-17 | https://kalmykovgroup.com/polezno/falyas-v-valensii-transport-bezopasnost-chto-vzyat | 
+2026-12-17 | https://kalmykovgroup.com/polezno/falyas-v-valensii-transport-bezopasnost-chto-vzyat | 18.12 уже в индексе
 2026-12-17 | https://kalmykovgroup.com/polezno/ua/falyas-v-valensii-transport-bezopasnost-chto-vzyat | 
 2026-12-17 | https://kalmykovgroup.com/en/guides/las-fallas-valencia-transport-safety-tips | 
 2026-12-17 | https://kalmykovgroup.com/es/guias/fallas-valencia-transporte-seguridad-consejos | 
-2026-12-17 | https://kalmykovgroup.com/polezno/vremennaya-zashchita-v-ispanii-chto-dalshe-varianty-vnzh | 
-2026-12-17 | https://kalmykovgroup.com/polezno/ua/vremennaya-zashchita-v-ispanii-chto-dalshe-varianty-vnzh | 
+2026-12-17 | https://kalmykovgroup.com/polezno/vremennaya-zashchita-v-ispanii-chto-dalshe-varianty-vnzh | 18.12 уже в индексе
+2026-12-17 | https://kalmykovgroup.com/polezno/ua/vremennaya-zashchita-v-ispanii-chto-dalshe-varianty-vnzh | 18.12
 2026-12-17 | https://obmen-gagarina.site/korysne/poyizdka-do-berlina-z-kharkova | 
 2026-12-17 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-berlina-z-kharkova | 
-2026-12-18 | https://kalmykovgroup.com/polezno/skolko-stoit-uchitsya-9-mesyatsev-v-valensii | 
+2026-12-18 | https://kalmykovgroup.com/polezno/skolko-stoit-uchitsya-9-mesyatsev-v-valensii | 18.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/skolko-stoit-uchitsya-9-mesyatsev-v-valensii | 
 2026-12-18 | https://kalmykovgroup.com/en/guides/cost-of-studying-spanish-in-valencia-9-months | 
 2026-12-18 | https://kalmykovgroup.com/es/guias/cuanto-cuesta-estudiar-espanol-en-valencia-9-meses | 
-2026-12-18 | https://kalmykovgroup.com/polezno/skolko-stoit-poezdka-na-falyas-2027 | 
+2026-12-18 | https://kalmykovgroup.com/polezno/skolko-stoit-poezdka-na-falyas-2027 | 18.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/skolko-stoit-poezdka-na-falyas-2027 | 
 2026-12-18 | https://kalmykovgroup.com/en/guides/las-fallas-2027-trip-cost-budget | 
 2026-12-18 | https://kalmykovgroup.com/es/guias/cuanto-cuesta-viaje-fallas-2027 | 
