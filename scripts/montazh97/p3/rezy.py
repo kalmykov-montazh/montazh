@@ -3,8 +3,8 @@ import os
 # начало куска — самый ранний рез, с которого кусок распознаётся ровно с нужного слова;
 # конец — самый ранний рез после конца нужного слова, при котором слово распознаётся целиком.
 import json, subprocess, sys, re, wave, numpy as np
-W_CLI = '/home/claude/wcpp/build/bin/whisper-cli'
-MODEL = '/mnt/user-data/uploads/Downloads/ggml-small-q8_0.bin'
+W_CLI = os.environ.get('W_CLI','/home/claude/wcpp/build/bin/whisper-cli')
+MODEL = os.environ.get('W_MODEL','/mnt/user-data/uploads/Монтаж!/Общее/ggml-small-q8_0.bin')
 
 def load(wav):
     w = wave.open(wav); a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
@@ -13,7 +13,7 @@ def load(wav):
 
 def tr(wav, a, b):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{max(0,a):.3f}', '-t', f'{b-max(0,a):.3f}', '-i', wav, '-af', 'apad=pad_dur=0.6,adelay=300', f'/tmp/rz{os.getpid()}.wav'])
-    out = subprocess.run([W_CLI, '-m', MODEL, '-f', f'/tmp/rz{os.getpid()}.wav', '-l', 'ru', '-t', '2', '-nt', '-bs', '1', '-bo', '1'], capture_output=True, text=True).stdout
+    out = subprocess.run([W_CLI, '-m', MODEL, '-f', f'/tmp/rz{os.getpid()}.wav', '-l', 'ru', '-t', '2', '-nt', '-bs', '1', '-bo', '1', '-ac', '768'], capture_output=True, text=True).stdout
     return ' '.join(out.split())
 
 def norm(s): return re.sub(r'[^а-яёa-z0-9 ]', '', s.lower().replace('ё', 'е')).split()

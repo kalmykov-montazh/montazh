@@ -44,7 +44,7 @@ DF=chistka(src,f'/tmp/df{os.getpid()}.wav',float(os.environ.get('DF_LIMIT','12')
 os.makedirs('/tmp/frseg'+str(os.getpid())+'',exist_ok=True); lst=[]
 for k,(x,y) in enumerate(keep):
     f=f'/tmp/frseg{os.getpid()}/{k:03d}.mkv'; L=y-x
-    subprocess.run(['ffmpeg','-v','error','-y','-ss',f'{x:.3f}','-t',f'{L:.3f}','-i',src]+(['-ss',f'{x:.3f}','-t',f'{L:.3f}','-i',DF,'-map','0:v','-map','1:a'] if DF else [])+['-vf',f'setpts=(PTS-STARTPTS)/1.2,{tm}scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,format=yuv420p',
+    subprocess.run(['ffmpeg','-v','error','-y','-ss',f'{x:.3f}','-t',f'{L:.3f}','-i',src]+(['-ss',f'{x:.3f}','-t',f'{L:.3f}','-i',DF,'-map','0:v','-map','1:a'] if DF else [])+['-vf',f'setpts=(PTS-STARTPTS)/1.2,fps=30,scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,{tm}format=yuv420p',
         '-af',f'aresample=48000,afade=t=in:d=0.02,afade=t=out:st={max(0,L-0.035):.3f}:d=0.035,atempo=1.2','-c:v','libx264','-preset','veryfast','-crf','14','-c:a','pcm_s16le','-threads','2',f],check=True)
     lst.append(f)
 open('/tmp/frseg'+str(os.getpid())+'/l.txt','w').write(''.join(f"file '{x}'\n" for x in lst))

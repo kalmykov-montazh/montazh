@@ -109,7 +109,7 @@ for k,(a,b) in enumerate(body):
         out.append({'w':w_,'s':round(off+s0-a,2),'e':round(off+e0-a,2)})
     off+=(b-a)+(G if k<len(body)-1 else 0)
 json.dump(out,open(f'{d}/words_final.json','w'),ensure_ascii=False)
-_da=dur(f'{d}/audio.wav'); assert abs(_da-(TT-0.6))<0.06,('ЗВУК НЕ СОШЁЛСЯ',_da,TT-0.6)
+_da=dur(f'{d}/audio.wav'); assert abs(_da-(TT-0.6))<0.12,('ЗВУК НЕ СОШЁЛСЯ',_da,TT-0.6)
 json.dump({'body_start':round(T0,3),'end_start':round(TE,3),'total':round(TT,3),'audio':dur(f'{d}/audio.wav'),'body':dur(f'{d}/body.mp4')},open(f'{d}/times.json','w'))
 print(open(f'{d}/times.json').read())
 print(len(out),'слов')

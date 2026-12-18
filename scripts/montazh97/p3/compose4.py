@@ -145,10 +145,13 @@ def place_card(img, ang, idx, FB):
         if zw < 260 or zh < 260: continue
         cw = int(min(760, zw - 90, (zh - 78) * ar))
         if cw < 270: continue
-        pc = photo_card(img, cw, ang)
-        x = int(zx + (zw - pc.width) / 2); y = int(zy + max(0, (zh - pc.height) / 2)) if nm == 'над' else int(zy)
-        x = max(0, min(W - pc.width, x)); y = max(0, y)
-        if _ov((x + 40, y + 40, pc.width - 80, pc.height - 80), fz): continue
+        while cw >= 270:  # не влезла — уменьшаем, пока не встанет (18.12.2026)
+            pc = photo_card(img, cw, ang)
+            x = int(zx + (zw - pc.width) / 2); y = int(zy + max(0, (zh - pc.height) / 2)) if nm == 'над' else int(zy)
+            x = max(0, min(W - pc.width, x)); y = max(0, y)
+            if not _ov((x + 40, y + 40, pc.width - 80, pc.height - 80), fz): break
+            cw -= 30
+        else: continue
         if best is None or pc.width * pc.height > best[0]: best = (pc.width * pc.height, pc, x, y, nm)
     if best is None:
         print('карточка: места нет, пропуск'); return None, 0, 0
@@ -282,7 +285,7 @@ def main():
     BR = min(2900, int(22.5 * 8192 / T_TOTAL - 170))
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                             "-i", CFG["audio"], "-filter_complex", f"[1:a]apad=whole_dur={T_TOTAL}[a]", "-map", "0:v", "-map", "[a]",
-                            "-c:v", "libx264", "-preset", "medium", "-b:v", f"{BR}k", "-maxrate", f"{BR*12//10}k", "-bufsize", "6000k", "-pix_fmt", "yuv420p",
+                            "-c:v", "libx264", "-preset", "fast", "-b:v", f"{BR}k", "-maxrate", f"{BR*12//10}k", "-bufsize", "6000k", "-pix_fmt", "yuv420p",
                             "-c:a", "aac", "-b:a", "192k", "-t", str(T_TOTAL), "-movflags", "+faststart", CFG["out"]], stdin=subprocess.PIPE)
     last_body = None
     OBL = cv2.resize(cv2.imread(CFG["oblozhka"]), (W, H), interpolation=cv2.INTER_AREA)
