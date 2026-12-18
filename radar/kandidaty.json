@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-18T12:54Z",
+ "obnovleno": "2026-12-18T13:14Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 8 подходящих из 32 свежих",
-  "RTVE: 2 подходящих из 75 свежих",
-  "El País: 4 подходящих из 21 свежих",
-  "El Mundo: 4 подходящих из 15 свежих",
-  "20minutos: 2 подходящих из 40 свежих",
-  "Europa Press: 3 подходящих из 6 свежих",
-  "Expansión: 1 подходящих из 2 свежих"
+  "EFE: 9 подходящих из 35 свежих",
+  "RTVE: 2 подходящих из 72 свежих",
+  "El País: 3 подходящих из 25 свежих",
+  "El Mundo: 3 подходящих из 16 свежих",
+  "20minutos: 0 подходящих из 37 свежих",
+  "Europa Press: 1 подходящих из 4 свежих",
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
@@ -286,6 +286,26 @@
    ]
   },
   {
+   "tema": "La número 2 de Marlaska niega avisos del CNI y habla de una situación gestionable en Ceuta - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-18T12:50Z",
+   "poslednee": "2026-12-18T12:50Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GTC1jQ1I0M3JaWU1nSC1ra2luUTY4UXJpdEI5Sy1TbFNoSlpwRjJoeFktOEpXaDM3LXBadnpIR2M0V2NXZk8weXdkZ3BmWGpQdmtSYWhDMmF2M2tYelZIdGpsNmlSbDFLS19nbnJlSGFRbFJiOU4zTQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La número 2 de Marlaska niega avisos del CNI y habla de una situación gestionable en Ceuta - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GTC1jQ1I0M3JaWU1nSC1ra2luUTY4UXJpdEI5Sy1TbFNoSlpwRjJoeFktOEpXaDM3LXBadnpIR2M0V2NXZk8weXdkZ3BmWGpQdmtSYWhDMmF2M2tYelZIdGpsNmlSbDFLS19nbnJlSGFRbFJiOU4zTQ?oc=5",
+     "vremya": "2026-12-18T12:50Z"
+    }
+   ]
+  },
+  {
    "tema": "Renfe programa más de 6,7 millones de plazas entre todos sus trenes para estas navidades - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -302,6 +322,26 @@
      "zagolovok": "Renfe programa más de 6,7 millones de plazas entre todos sus trenes para estas navidades - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNUNzTDV0S3lOZFpIa1FOVmlnSlNxdTNfWlV6TmYwbDR1V1gzUU9jQVB5MVhHV2ZYSUZRU190SkhVSDNDdE1BSnNMOU1jVVRCXzM3bUx5dEhVeTBrM1QwXzFDM2hKZzI2ZEplYmpobG9vNnB4VlZSNmtDUHd3Y0FpZlc3UEp0Y3N4MWZfaFlFVWc1OFc3UDRDRlNmZkdDakdEbGJ6Z1l3?oc=5",
      "vremya": "2026-12-18T12:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "Acuerdo del Consejo de Ministros de la Unión Europea (UE) sobre las cuotas para 2027 en el Atlántico y el Mediterráneo - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-18T12:22Z",
+   "poslednee": "2026-12-18T12:22Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOR3NuY3Z3eWpvaFBhSm9GbEtmZ3RhdFJsamJUMFliazlNZXlJc0V0NGN5RFdEM2ZpQ0pnTFEzMXdwZUtHQ2VINlMtOE5UeW1oTV9CSmVUQnR4b0IyOE1nbWlJLUJ5bEdkTzRkNEtNc2pXMkJfMUs4LXJMZjhOVjhsRGhSaUtnMjZacG1MY0xYOXlrV2lTOUczMHJzaklHYzJqbXZQc1RsMW5TSDlIcFVKeUNlVkxhTWNEcnRaaG9DUi1aVXlNNDJyMzRsaHFmNWtQaUlua0lJRlVHd1dyX3dRZF8zMENPc0dIR1JoZHVqVDZpMkN0b0ZndHVuUQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Acuerdo del Consejo de Ministros de la Unión Europea (UE) sobre las cuotas para 2027 en el Atlántico y el Mediterráneo - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOR3NuY3Z3eWpvaFBhSm9GbEtmZ3RhdFJsamJUMFliazlNZXlJc0V0NGN5RFdEM2ZpQ0pnTFEzMXdwZUtHQ2VINlMtOE5UeW1oTV9CSmVUQnR4b0IyOE1nbWlJLUJ5bEdkTzRkNEtNc2pXMkJfMUs4LXJMZjhOVjhsRGhSaUtnMjZacG1MY0xYOXlrV2lTOUczMHJzaklHYzJqbXZQc1RsMW5TSDlIcFVKeUNlVkxhTWNEcnRaaG9DUi1aVXlNNDJyMzRsaHFmNWtQaUlua0lJRlVHd1dyX3dRZF8zMENPc0dIR1JoZHVqVDZpMkN0b0ZndHVuUQ?oc=5",
+     "vremya": "2026-12-18T12:22Z"
     }
    ]
   },
@@ -353,7 +393,7 @@
    ]
   },
   {
-   "tema": "Acciona se queda con los suelos del estadio de Mestalla por 150 millones para hacer vivienda",
+   "tema": "Acciona se queda con los suelos del estadio de Mestalla por 150 millones para hacer más de 500 viviendas",
    "izdaniy": 1,
    "izdaniya": [
     "El País"
@@ -361,12 +401,19 @@
    "pervoe": "2026-12-18T12:03Z",
    "poslednee": "2026-12-18T12:03Z",
    "ssylki": [
+    "https://cincodias.elpais.com/companias/2026-12-18/acciona-se-queda-con-los-suelos-del-estadio-de-mestalla-por-150-millones-para-hacer-vivienda.html",
     "https://cincodias.elpais.com/companias/2026-12-18/acciona-se-queda-con-los-suelos-del-estadio-de-mestalla-por-150-millones-para-hacer-vivienda.html"
    ],
    "zametki": [
     {
      "izd": "El País",
      "zagolovok": "Acciona se queda con los suelos del estadio de Mestalla por 150 millones para hacer vivienda",
+     "ssylka": "https://cincodias.elpais.com/companias/2026-12-18/acciona-se-queda-con-los-suelos-del-estadio-de-mestalla-por-150-millones-para-hacer-vivienda.html",
+     "vremya": "2026-12-18T12:03Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Acciona se queda con los suelos del estadio de Mestalla por 150 millones para hacer más de 500 viviendas",
      "ssylka": "https://cincodias.elpais.com/companias/2026-12-18/acciona-se-queda-con-los-suelos-del-estadio-de-mestalla-por-150-millones-para-hacer-vivienda.html",
      "vremya": "2026-12-18T12:03Z"
     }
@@ -917,26 +964,6 @@
      "zagolovok": "Un nuevo frente azota 18 provincias con nieve, lluvia, viento o mala mar",
      "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b24e08be9cf4a75188b4596.html",
      "vremya": "2026-12-18T07:28Z"
-    }
-   ]
-  },
-  {
-   "tema": "Plena inclusión alerta de la doble vulnerabilidad que viven los inmigrantes con discapacidad intelectual",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-18T06:59Z",
-   "poslednee": "2026-12-18T06:59Z",
-   "ssylki": [
-    "https://www.20minutos.es/capaces/doble-exclusion-con-que-se-enfrentan-las-personas-migrantes-con-discapacidad-intelectual_7075093_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Plena inclusión alerta de la doble vulnerabilidad que viven los inmigrantes con discapacidad intelectual",
-     "ssylka": "https://www.20minutos.es/capaces/doble-exclusion-con-que-se-enfrentan-las-personas-migrantes-con-discapacidad-intelectual_7075093_0.html",
-     "vremya": "2026-12-18T06:59Z"
     }
    ]
   }
