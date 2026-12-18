@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-18T14:15Z",
+ "obnovleno": "2026-12-18T14:35Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 32 свежих",
+  "EFE: 5 подходящих из 35 свежих",
   "RTVE: 2 подходящих из 100 свежих",
-  "El País: 2 подходящих из 19 свежих",
-  "El Mundo: 2 подходящих из 15 свежих",
-  "20minutos: 0 подходящих из 36 свежих",
+  "El País: 3 подходящих из 19 свежих",
+  "El Mundo: 2 подходящих из 13 свежих",
+  "20minutos: 1 подходящих из 33 свежих",
   "Europa Press: 2 подходящих из 9 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -180,6 +180,41 @@
    ]
   },
   {
+   "tema": "La firma de hipotecas cae casi un 20 % en octubre, hasta las 41.626 operaciones - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-18T09:35Z",
+   "poslednee": "2026-12-18T13:35Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFVuYURFeDNOQzVvTE1XWkNNYUdHY0pPdlNVcmRpbjM5eG4yQnVfNk5McGtZVm5VUVBxS282S0VDbkZWT3Y4bmtlZEIxTzNENEM0cURlUm9IOXZja1gyRjF4Mm11S2JCZm9kVS05ZVRpTHlOSjhBd3dTMnRnWXhOdzdzdVlmT3BaZDN2RWNHd2loMkw3RC03cmstWnBIQQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "La firma de hipotecas se hunde un 20% en octubre - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5",
+     "vremya": "2026-12-18T09:35Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "La firma de hipotecas cae cerca de un 20% en octubre por el encarecimiento del crédito, pero los precios siguen subiendo - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5",
+     "vremya": "2026-12-18T09:35Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La firma de hipotecas cae casi un 20 % en octubre, hasta las 41.626 operaciones - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFVuYURFeDNOQzVvTE1XWkNNYUdHY0pPdlNVcmRpbjM5eG4yQnVfNk5McGtZVm5VUVBxS282S0VDbkZWT3Y4bmtlZEIxTzNENEM0cURlUm9IOXZja1gyRjF4Mm11S2JCZm9kVS05ZVRpTHlOSjhBd3dTMnRnWXhOdzdzdVlmT3BaZDN2RWNHd2loMkw3RC03cmstWnBIQQ?oc=5",
+     "vremya": "2026-12-18T13:35Z"
+    }
+   ]
+  },
+  {
    "tema": "El PSOE busca apoyos a su izquierda para blindar cuatro plazas en la Mesa del Congreso y no descarta ceder un asiento",
    "izdaniy": 2,
    "izdaniya": [
@@ -278,6 +313,73 @@
    ]
   },
   {
+   "tema": "Borrasca Diane trae nieve y gran temporal el fin de semana, previo a una Navidad estable - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-18T10:18Z",
+   "poslednee": "2026-12-18T14:30Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxORzBxSWtNVjJ6WkpXMFZnYmZJUmFsZmRhZ21XaVA1Zm9SRmlUZ0dRd0tLQzM0TEJ4cGpPU3NnbkVKZTVDRkZrcFlORzA2Y1FVUkdaRHpfZFl6bkFCdWVGUnFNaGRweS1JRTFqRnd1ZlNmMGdPU21BdkI3b2g2N003QWhIV192MmUxZ2pVSXZqc0w?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxORmJUai1tcUY0Q0Q5ZmluZXJMdUlTVlJqbVVPV3Bsc1ZzQ2lqR25fUzJnei1pemZYTEhyU2FiTWVOeXh2M1F3amhha1NKLXVLQ2JhT0RNYnVaY3gzM1lPbEMzMnEta2M4ZDQwSERidFlNb0N2SW41cXNmSzNKS3hiUXQtWXQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La Aemet prevé un «temporal extraordinario» este fin de semana por la borrasca Diana - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORzBxSWtNVjJ6WkpXMFZnYmZJUmFsZmRhZ21XaVA1Zm9SRmlUZ0dRd0tLQzM0TEJ4cGpPU3NnbkVKZTVDRkZrcFlORzA2Y1FVUkdaRHpfZFl6bkFCdWVGUnFNaGRweS1JRTFqRnd1ZlNmMGdPU21BdkI3b2g2N003QWhIV192MmUxZ2pVSXZqc0w?oc=5",
+     "vremya": "2026-12-18T10:18Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Borrasca Diane trae nieve y gran temporal el fin de semana, previo a una Navidad estable - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORmJUai1tcUY0Q0Q5ZmluZXJMdUlTVlJqbVVPV3Bsc1ZzQ2lqR25fUzJnei1pemZYTEhyU2FiTWVOeXh2M1F3amhha1NKLXVLQ2JhT0RNYnVaY3gzM1lPbEMzMnEta2M4ZDQwSERidFlNb0N2SW41cXNmSzNKS3hiUXQtWXQ?oc=5",
+     "vremya": "2026-12-18T14:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "Tensión entre la Corona y el Gobierno británico por el plan de Burnham para abolir la Cámara de los Lores",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-18T14:15Z",
+   "poslednee": "2026-12-18T14:15Z",
+   "ssylki": [
+    "https://elpais.com/internacional/2026-12-18/tension-entre-la-corona-y-el-gobierno-britanico-por-el-plan-de-burnham-para-abolir-la-camara-de-los-lores.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Tensión entre la Corona y el Gobierno británico por el plan de Burnham para abolir la Cámara de los Lores",
+     "ssylka": "https://elpais.com/internacional/2026-12-18/tension-entre-la-corona-y-el-gobierno-britanico-por-el-plan-de-burnham-para-abolir-la-camara-de-los-lores.html",
+     "vremya": "2026-12-18T14:15Z"
+    }
+   ]
+  },
+  {
+   "tema": "Un terremoto de 7,2 grados sacude el norte de Japón pero sin alerta de tsunami",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-18T14:14Z",
+   "poslednee": "2026-12-18T14:14Z",
+   "ssylki": [
+    "https://www.20minutos.es/internacional/un-terremoto-magnitud-7-2-sacude-norte-japon_7075402_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Un terremoto de 7,2 grados sacude el norte de Japón pero sin alerta de tsunami",
+     "ssylka": "https://www.20minutos.es/internacional/un-terremoto-magnitud-7-2-sacude-norte-japon_7075402_0.html",
+     "vremya": "2026-12-18T14:14Z"
+    }
+   ]
+  },
+  {
    "tema": "La divertida anécdota de Luis Merlo: “Mi abuelo dijo: “Mi nieto es idiota” 😂 - RTVE Stories",
    "izdaniy": 1,
    "izdaniya": [
@@ -363,19 +465,12 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-18T08:34Z",
+   "pervoe": "2026-12-18T12:51Z",
    "poslednee": "2026-12-18T12:51Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdllhVnpnSFJmbzNRT1NNdUdFaVlNUmFkallLaVJiYzFZQUQ0dV9qdG1vbmxZc3hXX01GRkFYMEg0M2dyNkt2UUVjODlpYVoxd2s3dVVlR0RlOURzMjk5UEZ4R3pmbU9paVd4YldrcWZsN1MtaVVTN09mb0RZRVBJNEdLQzY1R09DNE84alZobHdXc2JESTZZWVJwd0lEWDN4ZzdrM1BkZkVvc0xLc3ZmNTdsek1iOURnOHdrUzRreFRrcG12TUs4Mk5HV3ZXX1pERUE?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YN0lUMFZzeFdaWEFBSEYtb0gzaWgtMnh3MG1tQWYxZ2R1UF84SXlGNm1VdURVVkRJN25FVnZycXhLSGV4eWE1OEYwUjlhTUdEOU1yeVVtbFRqSFBxMTNQcmtFTXlEQlVpREpPNjVuY0p4TjNvTzlQWg?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La patronal del alquiler vacacional acusa al exdirector de Turismo de dividir a la sociedad canaria - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdllhVnpnSFJmbzNRT1NNdUdFaVlNUmFkallLaVJiYzFZQUQ0dV9qdG1vbmxZc3hXX01GRkFYMEg0M2dyNkt2UUVjODlpYVoxd2s3dVVlR0RlOURzMjk5UEZ4R3pmbU9paVd4YldrcWZsN1MtaVVTN09mb0RZRVBJNEdLQzY1R09DNE84alZobHdXc2JESTZZWVJwd0lEWDN4ZzdrM1BkZkVvc0xLc3ZmNTdsek1iOURnOHdrUzRreFRrcG12TUs4Mk5HV3ZXX1pERUE?oc=5",
-     "vremya": "2026-12-18T08:34Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "El Consejo de Europa alerta sobre los riesgos de trata en Georgia por los vientres de alquiler - EFE - Agencia de noticias",
@@ -680,26 +775,6 @@
    ]
   },
   {
-   "tema": "La Aemet prevé un «temporal extraordinario» este fin de semana por la borrasca Diana - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-18T10:18Z",
-   "poslednee": "2026-12-18T10:18Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxORzBxSWtNVjJ6WkpXMFZnYmZJUmFsZmRhZ21XaVA1Zm9SRmlUZ0dRd0tLQzM0TEJ4cGpPU3NnbkVKZTVDRkZrcFlORzA2Y1FVUkdaRHpfZFl6bkFCdWVGUnFNaGRweS1JRTFqRnd1ZlNmMGdPU21BdkI3b2g2N003QWhIV192MmUxZ2pVSXZqc0w?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La Aemet prevé un «temporal extraordinario» este fin de semana por la borrasca Diana - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORzBxSWtNVjJ6WkpXMFZnYmZJUmFsZmRhZ21XaVA1Zm9SRmlUZ0dRd0tLQzM0TEJ4cGpPU3NnbkVKZTVDRkZrcFlORzA2Y1FVUkdaRHpfZFl6bkFCdWVGUnFNaGRweS1JRTFqRnd1ZlNmMGdPU21BdkI3b2g2N003QWhIV192MmUxZ2pVSXZqc0w?oc=5",
-     "vremya": "2026-12-18T10:18Z"
-    }
-   ]
-  },
-  {
    "tema": "El Gobierno de Japón revisa su estrategia de defensa y preparará al país para un conflicto prolongado - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
@@ -827,33 +902,6 @@
    ]
   },
   {
-   "tema": "La firma de hipotecas cae cerca de un 20% en octubre por el encarecimiento del crédito, pero los precios siguen subiendo - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T09:35Z",
-   "poslednee": "2026-12-18T09:35Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5",
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "La firma de hipotecas se hunde un 20% en octubre - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5",
-     "vremya": "2026-12-18T09:35Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "La firma de hipotecas cae cerca de un 20% en octubre por el encarecimiento del crédito, pero los precios siguen subiendo - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5",
-     "vremya": "2026-12-18T09:35Z"
-    }
-   ]
-  },
-  {
    "tema": "Alerta de desabastecimiento de uno de los medicamentos más utilizados por pacientes con hipertensión",
    "izdaniy": 1,
    "izdaniya": [
@@ -970,26 +1018,6 @@
      "zagolovok": "Las hipotecas sobre viviendas se desploman un 19,6% en octubre y rompen con dos meses de ascensos",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-hipotecas-sobre-viviendas-se-desploman-un-19-6-octubre-rompen-con-dos-meses-ascensos_7075147_0.html",
      "vremya": "2026-12-18T08:39Z"
-    }
-   ]
-  },
-  {
-   "tema": "\"Necesitamos información para el Consejo Europeo, España se juega mucho\": el PP no plantará al Gobierno aunque indulte a García Ortiz",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-18T08:29Z",
-   "poslednee": "2026-12-18T08:29Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/17/6b244fbbfdddff314f8b45a7.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "\"Necesitamos información para el Consejo Europeo, España se juega mucho\": el PP no plantará al Gobierno aunque indulte a García Ortiz",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/17/6b244fbbfdddff314f8b45a7.html",
-     "vremya": "2026-12-18T08:29Z"
     }
    ]
   }
