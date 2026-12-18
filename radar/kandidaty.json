@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-18T07:30Z",
+ "obnovleno": "2026-12-18T07:50Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 14 свежих",
-  "RTVE: 1 подходящих из 43 свежих",
-  "El País: 0 подходящих из 3 свежих",
-  "El Mundo: 1 подходящих из 1 свежих",
-  "20minutos: 0 подходящих из 18 свежих",
+  "EFE: 2 подходящих из 16 свежих",
+  "RTVE: 1 подходящих из 78 свежих",
+  "El País: 0 подходящих из 2 свежих",
+  "El Mundo: 1 подходящих из 2 свежих",
+  "20minutos: 1 подходящих из 17 свежих",
   "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -56,6 +56,26 @@
      "zagolovok": "Un nuevo frente azota 18 provincias con nieve, lluvia, viento o mala mar",
      "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b24e08be9cf4a75188b4596.html",
      "vremya": "2026-12-18T07:28Z"
+    }
+   ]
+  },
+  {
+   "tema": "Plena inclusión alerta de la doble vulnerabilidad que viven los inmigrantes con discapacidad intelectual",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-18T06:59Z",
+   "poslednee": "2026-12-18T06:59Z",
+   "ssylki": [
+    "https://www.20minutos.es/capaces/doble-exclusion-con-que-se-enfrentan-las-personas-migrantes-con-discapacidad-intelectual_7075093_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Plena inclusión alerta de la doble vulnerabilidad que viven los inmigrantes con discapacidad intelectual",
+     "ssylka": "https://www.20minutos.es/capaces/doble-exclusion-con-que-se-enfrentan-las-personas-migrantes-con-discapacidad-intelectual_7075093_0.html",
+     "vremya": "2026-12-18T06:59Z"
     }
    ]
   },
