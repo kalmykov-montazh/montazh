@@ -23,6 +23,7 @@ def sections(lang):
         ('Flights', 'Vuelos', 'photo-1436491865332-7a61a109cc05', [
             ('flights', 'Cheap flights across all airlines at once, with a price calendar for the month', 'Vuelos baratos de todas las aerolíneas a la vez, con calendario de precios del mes')]),
         ('Hotels and flats', 'Hoteles y apartamentos', 'photo-1566073771259-6a8506099945', [
+            ('ours', 'Our own hotel search: live prices with taxes, cancellation terms shown before you pay', 'Nuestro buscador de hoteles: precios reales con impuestos y condiciones de cancelación antes de pagar'),
             ('booking', 'Hotels and apartments, many with free cancellation', 'Hoteles y apartamentos, muchos con cancelación gratuita'),   # 17.12.2026: из отелей только Booking (+ Plan B, это не отельный поиск) 'Spanish booking site for hotels and flights, book both in one order', 'Web española de hoteles y vuelos, reserva los dos en un solo pedido'),
             (('Plan B Rentals', '/go/planb?src=katalog-' + lang), 'Post your trip, dates and budget, and hosts send you their offers. Homeowners can rent out their place while they travel', 'Publica tu viaje, fechas y presupuesto, y los anfitriones te envían sus ofertas. Si tienes casa, puedes alquilarla mientras viajas')]),
         ('Trains and buses', 'Trenes y autobuses', 'photo-1544620347-c4fd4a3d5957', [

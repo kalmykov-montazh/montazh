@@ -1,10 +1,10 @@
 title: Fallas 2027: fechas, del 28 de febrero a la Cremà del 19 de marzo. Qué son y cómo vivirlas
 description: Fechas de las Fallas 2027 en Valencia (Crida 28 de febrero, mascletà del 1 al 19 de marzo, plantà 15 y 16, Cremà el 19), qué es una falla y por qué se quema
 date: 2026-12-03
-updated: 2026-12-16
+updated: 2026-12-18
 tema: Viajes
 kind: guide
-cta: hotels, flights, transfer, esim, storage, tours
+cta: fallas, hotels, flights, transfer, esim, storage, tours
 alt_ru: falyas-v-valensii-chto-eto-i-kak-ustroeno
 alt_en: what-are-las-fallas-valencia-explained
 ---
@@ -138,7 +138,7 @@ Las fallas más conocidas de la Sección Especial están en el centro histórico
 Las Fallas son la época de más gente del año en Valencia. Los hoteles suben de precio y se agotan pronto.
 
 1. Elige los días. Para verlo todo, llega antes de la noche del 15 de marzo y vete el 20. Solo para la Cremà: del 18 al 20.
-2. Reserva el alojamiento cuanto antes, mejor con cancelación gratuita. En [Booking.com](https://kalmykovgroup.com/go/tp/booking/GqE9VXhx) puedes comparar hoteles y apartamentos. Qué barrio elegir lo explicamos en [Fallas 2027: dónde alojarse](/es/guias/fallas-2027-donde-alojarse).
+2. Reserva el alojamiento cuanto antes, mejor con cancelación gratuita. Nuestro [buscador con las fechas del 15 al 20 de marzo](/go/falyas?src=sitees) enseña precios reales. Qué barrio elegir lo explicamos en [Fallas 2027: dónde alojarse](/es/guias/fallas-2027-donde-alojarse).
 3. Compra los vuelos con tiempo, en marzo Valencia está muy demandada. Compara fechas y aerolíneas en [Aviasales](https://www.aviasales.com/?marker=809770.es&locale=es&currency=eur).
 4. Piensa cómo llegar desde el aeropuerto. El metro funciona, pero en Fallas va lleno. Con maletas es más cómodo un traslado a precio fijo con [Kiwitaxi](https://kalmykovgroup.com/go/tp/kiwitaxi/4SiOYekY); todas las opciones están en nuestra guía [del aeropuerto de Valencia al centro](/es/guias/aeropuerto-de-valencia-al-centro).
 5. Ten datos desde que aterrizas: mapas, programa y encontrar a los tuyos entre la multitud. Una eSIM se instala antes de volar; [Yesim](https://kalmykovgroup.com/go/tp/yesim/laKWgO1o) tiene un 20 % de descuento hasta el 28 de febrero de 2027 y [Simbye](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3169689&clickref=es-fallas-guia&ued=https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV%3Fredirect%3D%2Fes) da un 15 % con el código KALMYKOV. La comparativa está en [qué eSIM comprar para España](/es/guias/que-esim-comprar-para-espana).

@@ -169,6 +169,8 @@ const SERVICES = {
 const SITE = 'https://kalmykovgroup.com';
 // 29.11.2026 (решение Евгения): откуда клик — ?src=<метка> (nov — канал новостей, ek — канал экономики и т. п.).
 // Общий счётчик go:<ключ> как был, плюс отдельный go:<ключ>:<метка>
+// 18.12.2026 («да» Евгения): наш поиск отелей и на EN/ES — язык по концу метки: siteen → en, sitees → es, stua → uk
+const hotelLang = src => /ua$/.test(src) ? 'uk' : /en$/.test(src) ? 'en' : /es$/.test(src) ? 'es' : 'ru';
 export async function onRequestGet({ params, env, request, waitUntil }) {
   // 04.12.2026: платные гайды — в бот с меткой источника (?src=nov → start=buy-pervye_nov), счётчик go:<ключ> и go:<ключ>:<метка>
   const BUY = { priehal: 'pervye', 'arendagaid': 'arenda', videogaid: 'video', fallasgaid: 'fallas', pokupkagaid: 'pokupka', poiskgaid: 'poisk', hozyaingaid: 'hozyain', ispanskiygaid: 'ispanskiy', valenciagaid: 'valencia' }; // 10.12.2026: +5 гайдов
@@ -200,7 +202,7 @@ export async function onRequestGet({ params, env, request, waitUntil }) {
     waitUntil(bump(env, request, src ? ['go:falyas', 'go:falyas:' + src] : ['go:falyas']));
     const net = netOf(src);
     if (net) return Response.redirect('https://t.me/kalmykov_spain_bot?start=hotel-fallas_' + (src.startsWith('fbp') ? src : net), 302);
-    const lang = /ua$/.test(src) ? 'uk' : 'ru';
+    const lang = hotelLang(src);
     return Response.redirect('https://hotels.kalmykovgroup.com/hotels?placeId=ChIJb7Dv8ExPYA0ROR1_HwFRo7Q&name=Valencia&checkin=2027-03-15&checkout=2027-03-20&rooms=1&adults=2&occupancies=W3siYWR1bHRzIjoyLCJjaGlsZHJlbiI6W119XQ%3D%3D&language=' + lang + '&currency=EUR', 302);
   }
   if (params.key === 'oteli' || params.key === 'vio') {
@@ -208,7 +210,7 @@ export async function onRequestGet({ params, env, request, waitUntil }) {
     waitUntil(bump(env, request, src ? ['go:oteli', 'go:oteli:' + src] : ['go:oteli']));
     const net = netOf(src);
     if (net) return Response.redirect('https://t.me/kalmykov_spain_bot?start=hotel_' + (src.startsWith('fbp') ? src : net), 302);
-    return Response.redirect('https://hotels.kalmykovgroup.com/?language=ru&currency=EUR', 302);
+    return Response.redirect('https://hotels.kalmykovgroup.com/?language=' + hotelLang(src) + '&currency=EUR', 302);
   }
   if (SERVICES[params.key]) {
     { const src = (new URL(request.url).searchParams.get('src') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 20);

@@ -3,7 +3,7 @@ description: Las Fallas 2027 tips: getting around Valencia, the all-night metro,
 date: 2026-12-17
 tema: Travel
 kind: guide
-cta: transfer, storage, esim, hotels, car_vlc, tours
+cta: fallas, transfer, storage, esim, hotels, car_vlc, tours
 alt_ru: falyas-v-valensii-transport-bezopasnost-chto-vzyat
 alt_es: fallas-valencia-transporte-seguridad-consejos
 ---
@@ -156,7 +156,7 @@ For one clear plan with what to see each day, the strongest fallas and a route b
 
 The simplest rule is that your accommodation should be within a 15–20 minute walk of Plaza del Ayuntamiento, or within 10 minutes on foot of a metro station. Then you can get back at night after the Cremà even with no taxis at all.
 
-Neighbourhoods, hotel prices for these dates and when to book are covered in [where to stay for Las Fallas](/en/guides/where-to-stay-las-fallas-valencia). Hotels and apartments with free cancellation are easy to compare on [Booking.com](https://kalmykovgroup.com/go/tp/booking/NT81xF6A).
+Neighbourhoods, hotel prices for these dates and when to book are covered in [where to stay for Las Fallas](/en/guides/where-to-stay-las-fallas-valencia). See [hotels for 15–20 March with live prices](/go/falyas?src=siteen), or compare on [Booking.com](https://kalmykovgroup.com/go/tp/booking/NT81xF6A).
 
 ## Common mistakes at Fallas
 

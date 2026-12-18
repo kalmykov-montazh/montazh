@@ -68,7 +68,7 @@ For two people going for a weekend without a car, flying is often cheaper. For a
 
 If the ferry arrives early in the morning, you usually cannot check in straight away because hotel check-in is in the afternoon. Park, have breakfast and head to the beach, leaving your things in the car.
 
-Anyone arriving in Ibiza at night should choose a place with a 24-hour reception or agree a late check-in with the host. Hotels and apartments on the islands are easy to compare on **[Booking.com](/go/tp/booking/vxhWYW6W)**, often with free cancellation.
+Anyone arriving in Ibiza at night should choose a place with a 24-hour reception or agree a late check-in with the host. You can compare places on the islands in **[our hotel search](/go/oteli?src=siteen)** or on [Booking.com](/go/tp/booking/vxhWYW6W).
 
 ## FAQ
 

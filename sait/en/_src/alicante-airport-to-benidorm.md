@@ -1,7 +1,7 @@
 title: Alicante Airport to Benidorm 2026–2027: bus, shuttle, taxi or transfer (prices and times)
 description: How to get from Alicante-Elche Airport to Benidorm: the Alsa bus from €7.99, shared shuttles from about €10, taxis around €85 and private transfers. Times, stops and tips
 date: 2026-11-23
-updated: 2026-12-12
+updated: 2026-12-18
 tema: Transport
 kind: guide
 cta: transfer, car, hotels, esim
@@ -130,7 +130,7 @@ Need to keep your bags somewhere on your last day? Many Benidorm hotels hold lug
 - day trips planned: **rental car from the airport**
 - no rush and want to see Alicante: **C-6 bus plus tram**
 
-Looking for a place to stay? Compare Benidorm hotels on [Booking.com](https://kalmykovgroup.com/go/tp/booking/vxhWYW6W). Flying into Valencia instead? See [Valencia Airport to the city centre](/en/guides/valencia-airport-to-city-centre).
+Looking for a place to stay? Compare Benidorm hotels in [our hotel search](/go/oteli?src=siteen) or on [Booking.com](https://kalmykovgroup.com/go/tp/booking/vxhWYW6W). Flying into Valencia instead? See [Valencia Airport to the city centre](/en/guides/valencia-airport-to-city-centre).
 
 ## FAQ
 

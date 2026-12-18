@@ -47,6 +47,15 @@ Cada consulado publica su propia lista y te corresponde el de la zona donde vive
 - Deja abierta la cuenta del banco de tu país durante los primeros meses
 - Prepara los datos del móvil para el día de llegada con una [eSIM para España](/es/guias/que-esim-comprar-para-espana)
 
+## Qué reservar en una tarde
+
+Todo esto se puede hacer desde casa antes de volar.
+
+- [Hotel o apartamento para las primeras semanas](/go/oteli?src=sitees). Mejor con cancelación gratuita, porque la fecha de la mudanza suele moverse
+- [Vuelos](https://www.aviasales.com/?marker=809770.es&locale=es&currency=eur) con las maletas incluidas en la tarifa
+- [Seguro de salud o de hogar](/es/seguros/). No todos valen para el visado, y una especialista te dice cuál necesitas
+- [Curso de español](/es/escuelas/?src=sitees), si vienes con visado de estudiante. Calculamos [cuánto cuestan nueve meses en Valencia](/es/guias/cuanto-cuesta-estudiar-espanol-en-valencia-9-meses)
+
 ## Primer mes en España
 
 1. **Empadrónate.** Se hace en el ayuntamiento y en la mayoría de las ciudades es gratis. En la [guía del empadronamiento](/es/guias/empadronamiento-como-hacerlo-documentos) tienes los documentos y qué hacer si el propietario se niega

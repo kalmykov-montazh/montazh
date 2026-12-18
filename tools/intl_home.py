@@ -261,7 +261,9 @@ def trip(lang, ru, ib):
         b = b.replace(m.group(0), sec)
     # международные сервисы Travelpayouts EN/ES (01.12.2026) — в полосу подборки; лишние скрывает kg-event.js (data-max)
     gc = ib.gocity(lang)
+    ours = ib.partners(lang)['ours']
     extra = ''.join([
+        fire(ours[1], 'photo-1566073771259-6a8506099945', 'Kalmykov Group Hotels', 'Our search, live prices' if en else 'Nuestro buscador, precios reales'),
         fire(bk[1], 'photo-1566073771259-6a8506099945', esc(bk[0]), 'Hotels and apartments, free cancellation' if en else 'Hoteles y apartamentos, cancelación gratis'),
         fire('https://omio.tpk.ro/' + ('scakTqoP' if en else 'qltNwyWX'), 'photo-1544620347-c4fd4a3d5957',
              'Trains &amp; buses' if en else 'Trenes y autobuses', 'Omio — rail and coach across Spain' if en else 'Omio — tren y bus por España'),

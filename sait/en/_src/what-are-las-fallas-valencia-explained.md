@@ -1,10 +1,10 @@
 title: Las Fallas 2027 dates: 28 Feb–19 March, Cremà on Friday 19 March. What Fallas is, explained
 description: Las Fallas 2027 in Valencia: all the key dates (Crida 28 Feb, mascletà 1–19 March, plantà 15–16, Cremà 19 March), what a falla and ninot are and why they burn
 date: 2026-12-03
-updated: 2026-12-16
+updated: 2026-12-18
 tema: Travel
 kind: guide
-cta: hotels, flights, transfer, esim, storage, tours
+cta: fallas, hotels, flights, transfer, esim, storage, tours
 alt_ru: falyas-v-valensii-chto-eto-i-kak-ustroeno
 alt_es: que-son-las-fallas-de-valencia
 ---
@@ -138,7 +138,7 @@ The best-known Special Section fallas stand in the old town and the Ruzafa, Ensa
 Fallas is the busiest time of the year in Valencia. Hotels get expensive and sell out early.
 
 1. Choose your days. To see everything, arrive by the evening of 15 March and leave on the 20th. For the Cremà only: 18–20 March.
-2. Book accommodation as early as possible, ideally with free cancellation. [Booking.com](https://kalmykovgroup.com/go/tp/booking/vxhWYW6W) is an easy place to compare hotels and apartments. Which area to choose, with real prices, is in [where to stay for Las Fallas 2027](/en/guides/where-to-stay-las-fallas-valencia).
+2. Book accommodation as early as possible, ideally with free cancellation. Our [hotel search for 15–20 March](/go/falyas?src=siteen) shows live prices. Which area to choose, with real prices, is in [where to stay for Las Fallas 2027](/en/guides/where-to-stay-las-fallas-valencia).
 3. Buy flights early; Valencia is popular in March. Compare dates and airlines on [Aviasales](https://www.aviasales.com/?marker=809770.en&locale=en&currency=eur).
 4. Plan your airport transfer. The metro runs, but it is packed during the festival. With suitcases, a fixed-price transfer through [Kiwitaxi](https://kalmykovgroup.com/go/tp/kiwitaxi/11m18X2U) is more relaxed; all options are in our guide [Valencia Airport to the city centre](/en/guides/valencia-airport-to-city-centre).
 5. Get mobile data before you land: maps, the programme and finding your friends in the crowd all need it. An eSIM installs before you fly; [Yesim](https://kalmykovgroup.com/go/tp/yesim/ryGZk5gU) has 20% off until 28 Feb 2027, and [Simbye](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3169689&clickref=en-fallas-guide&ued=https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV) gives 15% off with the code KALMYKOV. See [the best eSIM for Spain](/en/guides/best-esim-for-spain) for a comparison.

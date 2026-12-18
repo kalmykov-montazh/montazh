@@ -11,7 +11,7 @@ const BOT = 'kalmykov_spain_bot';
 export const SEGS = {
   rent: { btn: '🔑 Снимаю жильё', guides: ['lovushki', 'otkazy', 'chek'] },
   buy:  { btn: '🏠 Покупаю жильё', guides: ['zadatok'] },
-  move: { btn: '✈️ Только переезжаю', guides: ['oshibki', 'vnzh', 'klimat'] },
+  move: { btn: '✈️ Только переезжаю', guides: ['ucheba', 'oshibki', 'vnzh', 'klimat'] },
   live: { btn: '🇪🇸 Уже живу в Испании', guides: ['oshibki', 'shtrafy', 'vnzh'] },
   trip: { btn: '🧳 Путешествую по Испании', guides: ['shtrafy'] },
   // 17.12.2026 (совещание): ещё два направления, которые приносят деньги — школы и машина
@@ -52,6 +52,7 @@ const P = {
 const BY_GUIDE = {
   chek: ['razbor', 'videogaid'], chekua: ['razbor', 'videogaid'], lovushki: ['videogaid', 'razbor'], otkazy: ['poiskgaid', 'razbor'],
   klimat: ['poiskgaid', 'priehal'], zadatok: ['ipoteka', 'pokupkagaid', 'yuristy'], vnzh: ['yuristy', 'priehal'],
+  ucheba: ['aip', 'espanole'],
   oshibki: ['yuristy', 'priehal'], oshibkiua: ['yuristy', 'priehal'], shtrafy: ['rastamozhka', 'avto'],
 };
 // 13.12.2026: после выдачи платного гайда — сообщение «Пригодится по теме» с партнёрами по теме гайда

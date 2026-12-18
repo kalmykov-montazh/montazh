@@ -3,7 +3,7 @@ description: The best neighbourhoods to stay in for Las Fallas 2027 (15–19 Mar
 date: 2026-12-07
 tema: Travel
 kind: guide
-cta: hotels, transfer, storage, esim, car_vlc, tours
+cta: fallas, hotels, transfer, storage, esim, car_vlc, tours
 alt_ru: gde-zhit-na-falyas-v-valensii
 alt_es: fallas-2027-donde-alojarse
 ---
@@ -47,7 +47,7 @@ As early as you can, and here is why.
 2. Skyscanner notes that the best-located hotels fill up before Christmas.
 3. A week before the 2026 festival the city's hotels were 67% booked, and final occupancy in 2025 reached **75%** (Europa Press, March 2026). The fullest night is 18 to 19 March, forecast at almost 77% in 2026.
 
-The safe way to do it: book a room with free cancellation now, and if you find something better in January, cancel. You can compare hotels and apartments with flexible rates on [Booking.com](https://kalmykovgroup.com/go/tp/booking/NT81xF6A), which shows the total for all nights and the cancellation terms upfront.
+The safe way to do it: book a room with free cancellation now, and if you find something better in January, cancel. Our [hotel search for 15–20 March](/go/falyas?src=siteen) shows live prices with taxes and the cancellation terms before you pay. You can also compare on [Booking.com](https://kalmykovgroup.com/go/tp/booking/NT81xF6A).
 
 ## Old Town (Ciutat Vella): everything on your doorstep, but loud and pricey
 

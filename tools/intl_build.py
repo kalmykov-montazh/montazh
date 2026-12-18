@@ -73,6 +73,11 @@ def partners(lang):
     return {
         'flights': ('Aviasales', f'https://www.aviasales.com/?marker=809770.{lang}&locale={lang}&currency=eur',
                     'Compare hundreds of airlines and agencies' if en else 'Compara cientos de aerolíneas y agencias'),
+        # 18.12.2026 («да» Евгения, главнее 17.12): на EN/ES первым наш поиск отелей, Booking вторым
+        'ours': ('Kalmykov Group Hotels', f'https://kalmykovgroup.com/go/oteli?src=site{lang}',
+                 'Our own hotel search: live prices with taxes and cancellation terms before you pay' if en else 'Nuestro buscador de hoteles: precios reales con impuestos y condiciones de cancelación antes de pagar'),
+        'fallas': ('Hotels for Las Fallas, 15–20 March' if en else 'Hoteles para las Fallas, 15–20 de marzo', f'https://kalmykovgroup.com/go/falyas?src=site{lang}',
+                   'Live prices in Valencia for the main days of the festival' if en else 'Precios reales en Valencia para los días grandes'),
         'hotels': booking(lang),   # 17.12.2026 (Евгений): на EN/ES из отельных сервисов только Booking, Trip.com убран
         'car': ('DiscoverCars', dc(lang),
                 'All rental companies in one search, free cancellation up to 48 h' if en else 'Todas las empresas de alquiler en una búsqueda, cancelación gratuita hasta 48 h'),
@@ -236,7 +241,7 @@ def travelpass_promo():
         f.write_text(s, encoding='utf-8'); n += 1
     return n
 
-CTA_ALIAS = {'hotels': ['booking'], 'tours': ['tours', 'tours2'], 'esim': ['simbye', 'esim', 'esim2'], 'transfer': ['transfer', 'pickup'], 'car': ['car', 'car2'],
+CTA_ALIAS = {'hotels': ['ours', 'booking'], 'tours': ['tours', 'tours2'], 'esim': ['simbye', 'esim', 'esim2'], 'transfer': ['transfer', 'pickup'], 'car': ['car', 'car2'],
              'car_vlc': ['car_vlc', 'car2'], 'claim': ['claim', 'travelpass'], 'vpn': ['vpn', 'vpn2'], 'pets': ['pets', 'pets2'], 'insurance': ['insurance2']}
 
 # ── тексты интерфейса ─────────────────────────────────────────────────────────────────────────

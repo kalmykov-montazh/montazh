@@ -45,6 +45,15 @@ Every consulate publishes its own list, and you apply to the one that covers the
 - Set up mobile data for the day you land with an [eSIM for Spain](/en/guides/best-esim-for-spain)
 - Learn the phrases you will need at the doctor and the bank from this [list with pronunciation](/en/guides/spanish-phrases-for-living-in-spain)
 
+## What to book in one evening
+
+You can do all of this from home before you fly.
+
+- [A hotel or apartment for the first weeks](/go/oteli?src=siteen). Choose free cancellation, because moving dates often slip
+- [Flights](https://www.aviasales.com/?marker=809770.en&locale=en&currency=eur) with checked bags included in the fare
+- [Health or home insurance](/en/insurance/). Not every policy works for a visa, and an adviser will tell you which one does
+- [A Spanish course](/en/schools/?src=siteen), if you are coming on a student visa or want to start with the language. We worked out the [cost of nine months of study in Valencia](/en/guides/cost-of-studying-spanish-in-valencia-9-months)
+
 ## First month in Spain
 
 1. **Register your address.** This is called empadronamiento, you do it at the town hall and in most towns it is free. The [padrón guide](/en/guides/empadronamiento-spain-how-to-register) lists the documents and explains what happens when the landlord says no

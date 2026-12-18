@@ -3,7 +3,7 @@ description: Consejos para Fallas 2027 en Valencia: metro 24 horas, estaciones c
 date: 2026-12-17
 tema: Viajes
 kind: guide
-cta: transfer, storage, esim, hotels, car_vlc, tours
+cta: fallas, transfer, storage, esim, hotels, car_vlc, tours
 alt_ru: falyas-v-valensii-transport-bezopasnost-chto-vzyat
 alt_en: las-fallas-valencia-transport-safety-tips
 ---
@@ -156,7 +156,7 @@ Para tener un plan claro de qué ver cada día, qué fallas merecen la pena y c�
 
 La regla más sencilla es esta. El alojamiento debería estar a 15–20 minutos a pie de la Plaza del Ayuntamiento o a 10 minutos andando de una estación de metro. Con eso, la noche de la Cremà vuelves sin problema aunque no haya ningún taxi.
 
-Barrios, precios de hotel en esas fechas y cuándo reservar lo tienes en [dónde alojarse en Fallas 2027](/es/guias/fallas-2027-donde-alojarse). Hoteles y apartamentos con cancelación gratuita se pueden comparar en [Booking.com](https://kalmykovgroup.com/go/tp/booking/UiQARjKq).
+Barrios, precios de hotel en esas fechas y cuándo reservar lo tienes en [dónde alojarse en Fallas 2027](/es/guias/fallas-2027-donde-alojarse). Aquí tienes los [hoteles del 15 al 20 de marzo con precios reales](/go/falyas?src=sitees), y también puedes comparar en [Booking.com](https://kalmykovgroup.com/go/tp/booking/UiQARjKq).
 
 ## Errores habituales en Fallas
 

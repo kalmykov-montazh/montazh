@@ -1,7 +1,7 @@
 title: Three Kings Day in Spain, 6 January 2027: what kids get and gift ideas from €20
 description: How Spanish families do Día de Reyes on 6 January, what people spend on the Kings, gift ideas under €20, €30 and €50, last order dates and returns
 date: 2026-12-07
-updated: 2026-12-16
+updated: 2026-12-18
 tema: Living
 kind: guide
 cta: flights, hotels, esim
@@ -71,7 +71,7 @@ A gift card for a shop is a perfectly normal present for an adult.
 - **Ready for a power cut.** For anyone who decided to prepare after the April 2025 blackout, a power station from [ALLPOWERS](/go/zaryad?src=st-en) or [EcoFlow](/go/ecoflow?src=st-en) keeps the lights, router and phones going, and a battery [Sangean radio](/go/radio?src=st-en) works even when your phone is dead
 - **A course.** Spanish classes at a local school. For a child, a summer present such as a [Spanish summer camp in Valencia](/en/guides/spanish-summer-camp-valencia-kids-teens)
 - **Headphones, a smart speaker or an e-reader**: [tech gifts on Amazon](https://www.amazon.es/s?k=regalos+tecnologia&tag=kalmykovgroup-21)
-- **A trip.** A weekend in another city or flights home to see family. Compare [flights on Aviasales](https://www.aviasales.com/?marker=809770.en&locale=en&currency=eur) and hotels on [Booking.com](https://kalmykovgroup.com/go/tp/booking/vxhWYW6W), or trains around Spain on [Trainline](/go/trainline?src=st-en). For a trip to Barcelona or Madrid, add a [Go City](/go/gocity?src=st-en) pass, which covers many museums with one purchase
+- **A trip.** A weekend in another city or flights home to see family. Compare [flights on Aviasales](https://www.aviasales.com/?marker=809770.en&locale=en&currency=eur) and hotels in [our hotel search](/go/oteli?src=siteen), or trains around Spain on [Trainline](/go/trainline?src=st-en). For a trip to Barcelona or Madrid, add a [Go City](/go/gocity?src=st-en) pass, which covers many museums with one purchase
 
 > Experience gifts and gift cards are lifesavers when the person lives in another city. Send it by email and they choose the date
 

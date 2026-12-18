@@ -68,7 +68,7 @@ Para dos personas que van un fin de semana sin coche, el avión suele salir más
 
 Si el ferry llega temprano, normalmente no podrás entrar en el hotel hasta la tarde. Aparca, desayuna y vete a la playa dejando las cosas en el coche.
 
-Quien llega a Ibiza de madrugada debería buscar un alojamiento con recepción 24 horas o acuerda una llegada tardía con el anfitrión. Los hoteles y apartamentos de las islas se comparan fácil en **[Booking.com](/go/tp/booking/GqE9VXhx)**, muchas veces con cancelación gratuita.
+Quien llega a Ibiza de madrugada debería buscar un alojamiento con recepción 24 horas o acuerda una llegada tardía con el anfitrión. Los hoteles y apartamentos de las islas se comparan en **[nuestro buscador de hoteles](/go/oteli?src=sitees)** o en [Booking.com](/go/tp/booking/GqE9VXhx).
 
 ## Preguntas frecuentes
 
