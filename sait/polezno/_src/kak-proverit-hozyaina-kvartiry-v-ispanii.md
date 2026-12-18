@@ -5,6 +5,8 @@ date: 2026-12-04
 tema: Аренда
 gaid: arendagaid,videogaid
 sources: Закон об аренде жилья, Ley 29/1994 (BOE) | https://www.boe.es/eli/es/l/1994/11/24/29
+alt_en: how-to-check-landlord-spain-before-paying-deposit
+alt_es: como-comprobar-propietario-piso-alquiler-espana
 ---
 Перед тем как переводить залог за квартиру в Испании, стоит проверить одно: сдаёт ли её хозяин или человек, которому хозяин это доверил. На проверку уходит около получаса и примерно 11 евро, а схема с «хозяином за границей» до сих пор одна из самых частых.
 

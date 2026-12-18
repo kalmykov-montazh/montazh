@@ -65,3 +65,5 @@
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/skolko-stoit-poezdka-na-falyas-2027 | 
 2026-12-18 | https://kalmykovgroup.com/en/guides/las-fallas-2027-trip-cost-budget | 
 2026-12-18 | https://kalmykovgroup.com/es/guias/cuanto-cuesta-viaje-fallas-2027 | 
+2026-12-18 | https://kalmykovgroup.com/en/guides/how-to-check-landlord-spain-before-paying-deposit | 
+2026-12-18 | https://kalmykovgroup.com/es/guias/como-comprobar-propietario-piso-alquiler-espana | 

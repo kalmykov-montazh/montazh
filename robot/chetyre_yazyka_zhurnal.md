@@ -8,3 +8,4 @@
 - 16.12 14:34 | НЕ ВЫШЛО: strahovka-pri-arende-avto-v-ispanii — UA не прошёл проверку за 3 попытки
 - 16.12 15:29 | strahovka-pri-arende-avto-v-ispanii — добавлены UA, EN, ES | EN car-rental-insurance-spain-excess-deposit-full-coverage | ES seguro-alquiler-coche-espana-franquicia-fianza | осталось статей 10
 - 17.12 03:09 | arenda-avto-na-mesyats-v-ispanii — добавлены UA, EN, ES | EN monthly-car-rental-spain | ES alquiler-coche-un-mes-espana-renting-suscripcion | осталось статей 9
+- 18.12 03:06 | kak-proverit-hozyaina-kvartiry-v-ispanii — добавлены EN, ES | EN how-to-check-landlord-spain-before-paying-deposit | ES como-comprobar-propietario-piso-alquiler-espana | осталось статей 17
