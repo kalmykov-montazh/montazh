@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-18T12:13Z",
+ "obnovleno": "2026-12-18T12:34Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 22 свежих",
-  "RTVE: 3 подходящих из 81 свежих",
-  "El País: 5 подходящих из 16 свежих",
+  "EFE: 6 подходящих из 28 свежих",
+  "RTVE: 2 подходящих из 62 свежих",
+  "El País: 4 подходящих из 18 свежих",
   "El Mundo: 4 подходящих из 16 свежих",
-  "20minutos: 2 подходящих из 33 свежих",
-  "Europa Press: 2 подходящих из 4 свежих",
+  "20minutos: 2 подходящих из 36 свежих",
+  "Europa Press: 3 подходящих из 6 свежих",
   "Expansión: 1 подходящих из 4 свежих"
  ],
  "temy": [
@@ -231,30 +231,117 @@
    ]
   },
   {
-   "tema": "Al menos tres muertos y ocho heridos en Lugansk por un ataque ucraniano a un monovolumen - EFE - Agencia de noticias",
+   "tema": "Bildu pone a disposición de las izquierdas sus votos para la mesa del Congreso - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
     "EFE",
-    "RTVE"
+    "Europa Press"
    ],
-   "pervoe": "2026-12-18T06:33Z",
-   "poslednee": "2026-12-18T06:46Z",
+   "pervoe": "2026-12-18T11:11Z",
+   "poslednee": "2026-12-18T12:13Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV1FfQWJvLVY3SnpVM1pwV2xjYnczLUl1MGpEbUoxelVQdld0VGN3QlI1VkFubHlQeE9GcW5tRGxndXFDMi1STWtHc2ttQm1VRE1SYVFCUmRDOUp4VGlmRHNHRnB4d0ctUUtsREc1T2dXZnRPcUNOZS1uM1IzTUs1YUFTWTVYM2d4eVEtWHdxRTQ4eXNnSF9z?oc=5",
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVVUVXYW5JRnVZWk9BMzZDaGRNYUJCdzRvRmZNX3FrWm5ObmFPclhyTVJLTm9jWTVic2RLc19KbVR6TTlFT2dxNW4wZW5yQV9oYW9sUmtDb04tN1NWanZ2OWcwNA?oc=5"
+    "https://www.europapress.es/nacional/noticia-bildu-ofrece-votos-izquierda-tenga-mayor-representacion-posible-mesa-congreso-20261218121100.html",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRE5NOElvd3Y3bGJjY1F5T05GVlpyb2VET2NVWXNvUmVvUFllUEZ0WHdqUnpTZ2lUR1pESWVackZYc1ZpcWM2VG11MXRwNVRka3ExZV8wM0VucXBoeEJWWWNXTkl6LWRpMUNXWFB3eGhacHFONllGNGF2R05sT3BpV3FpbGZMNHpR?oc=5"
    ],
    "zametki": [
     {
-     "izd": "RTVE",
-     "zagolovok": "Mueren al menos tres personas en un bombardeo ucraniano sobre la ciudad de Lugansk, ocupada por Rusia - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV1FfQWJvLVY3SnpVM1pwV2xjYnczLUl1MGpEbUoxelVQdld0VGN3QlI1VkFubHlQeE9GcW5tRGxndXFDMi1STWtHc2ttQm1VRE1SYVFCUmRDOUp4VGlmRHNHRnB4d0ctUUtsREc1T2dXZnRPcUNOZS1uM1IzTUs1YUFTWTVYM2d4eVEtWHdxRTQ4eXNnSF9z?oc=5",
-     "vremya": "2026-12-18T06:33Z"
+     "izd": "Europa Press",
+     "zagolovok": "Bildu ofrece sus votos para que la izquierda tenga la mayor representación posible en la Mesa del Congreso",
+     "ssylka": "https://www.europapress.es/nacional/noticia-bildu-ofrece-votos-izquierda-tenga-mayor-representacion-posible-mesa-congreso-20261218121100.html",
+     "vremya": "2026-12-18T11:11Z"
     },
     {
      "izd": "EFE",
-     "zagolovok": "Al menos tres muertos y ocho heridos en Lugansk por un ataque ucraniano a un monovolumen - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVVUVXYW5JRnVZWk9BMzZDaGRNYUJCdzRvRmZNX3FrWm5ObmFPclhyTVJLTm9jWTVic2RLc19KbVR6TTlFT2dxNW4wZW5yQV9oYW9sUmtDb04tN1NWanZ2OWcwNA?oc=5",
-     "vremya": "2026-12-18T06:46Z"
+     "zagolovok": "Bildu pone a disposición de las izquierdas sus votos para la mesa del Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRE5NOElvd3Y3bGJjY1F5T05GVlpyb2VET2NVWXNvUmVvUFllUEZ0WHdqUnpTZ2lUR1pESWVackZYc1ZpcWM2VG11MXRwNVRka3ExZV8wM0VucXBoeEJWWWNXTkl6LWRpMUNXWFB3eGhacHFONllGNGF2R05sT3BpV3FpbGZMNHpR?oc=5",
+     "vremya": "2026-12-18T12:13Z"
+    }
+   ]
+  },
+  {
+   "tema": "Renfe programa más de 6,7 millones de plazas entre todos sus trenes para estas navidades - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-18T12:30Z",
+   "poslednee": "2026-12-18T12:30Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNUNzTDV0S3lOZFpIa1FOVmlnSlNxdTNfWlV6TmYwbDR1V1gzUU9jQVB5MVhHV2ZYSUZRU190SkhVSDNDdE1BSnNMOU1jVVRCXzM3bUx5dEhVeTBrM1QwXzFDM2hKZzI2ZEplYmpobG9vNnB4VlZSNmtDUHd3Y0FpZlc3UEp0Y3N4MWZfaFlFVWc1OFc3UDRDRlNmZkdDakdEbGJ6Z1l3?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Renfe programa más de 6,7 millones de plazas entre todos sus trenes para estas navidades - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNUNzTDV0S3lOZFpIa1FOVmlnSlNxdTNfWlV6TmYwbDR1V1gzUU9jQVB5MVhHV2ZYSUZRU190SkhVSDNDdE1BSnNMOU1jVVRCXzM3bUx5dEhVeTBrM1QwXzFDM2hKZzI2ZEplYmpobG9vNnB4VlZSNmtDUHd3Y0FpZlc3UEp0Y3N4MWZfaFlFVWc1OFc3UDRDRlNmZkdDakdEbGJ6Z1l3?oc=5",
+     "vremya": "2026-12-18T12:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "Kast realiza su cuarto cambio de gabinete y refuerza la presencia de partidos en su Gobierno - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-18T12:14Z",
+   "poslednee": "2026-12-18T12:21Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT3VoRml3RGZlcUdxSEIxaEJ2TFI1anNnUzEwa0ROV1VwMTFwNHRQdm5Zck9tRlFSV2Z6Y3dUYnBxejlHRU9jcV9NY2REZlFOV3pCSjhIWHRxZTJFRjRubnpyVWNlTlJGMGF1czNla01TZkVKT2Q5VzBmdGMyMWxmNmpQMEdiYzN2dVlucDRXMnpaaTVCZExPNUtVS0tzQk9KaGFTc3JlTEtCczRCUjllcU00OXFFMTRoS2l1ZVBVT1dNMVFIbWRr?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IVXpuWGJuZzFPODhXQktnVDlKVnpSa3lwQ1pEbkVQdU5wYVNQODVGQTRhd296ZllsWm40YjlDX0lKcHh2NEFZMExCZmcteDllWThadkpsM0YzMVN5dmNmbHNvSTRSNEk?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Andalucía volverá a reclamar al Gobierno información sobre las actuaciones en la línea AVE - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT3VoRml3RGZlcUdxSEIxaEJ2TFI1anNnUzEwa0ROV1VwMTFwNHRQdm5Zck9tRlFSV2Z6Y3dUYnBxejlHRU9jcV9NY2REZlFOV3pCSjhIWHRxZTJFRjRubnpyVWNlTlJGMGF1czNla01TZkVKT2Q5VzBmdGMyMWxmNmpQMEdiYzN2dVlucDRXMnpaaTVCZExPNUtVS0tzQk9KaGFTc3JlTEtCczRCUjllcU00OXFFMTRoS2l1ZVBVT1dNMVFIbWRr?oc=5",
+     "vremya": "2026-12-18T12:14Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Kast realiza su cuarto cambio de gabinete y refuerza la presencia de partidos en su Gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IVXpuWGJuZzFPODhXQktnVDlKVnpSa3lwQ1pEbkVQdU5wYVNQODVGQTRhd296ZllsWm40YjlDX0lKcHh2NEFZMExCZmcteDllWThadkpsM0YzMVN5dmNmbHNvSTRSNEk?oc=5",
+     "vremya": "2026-12-18T12:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "Acciona se queda con los suelos del estadio de Mestalla por 150 millones para hacer vivienda",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-18T12:03Z",
+   "poslednee": "2026-12-18T12:03Z",
+   "ssylki": [
+    "https://cincodias.elpais.com/companias/2026-12-18/acciona-se-queda-con-los-suelos-del-estadio-de-mestalla-por-150-millones-para-hacer-vivienda.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Acciona se queda con los suelos del estadio de Mestalla por 150 millones para hacer vivienda",
+     "ssylka": "https://cincodias.elpais.com/companias/2026-12-18/acciona-se-queda-con-los-suelos-del-estadio-de-mestalla-por-150-millones-para-hacer-vivienda.html",
+     "vremya": "2026-12-18T12:03Z"
+    }
+   ]
+  },
+  {
+   "tema": "Compromís planteará al Congreso la creación de una comisión de investigación sobre el Puerto de Valencia",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-18T12:03Z",
+   "poslednee": "2026-12-18T12:03Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-compromis-planteara-congreso-creacion-comision-investigacion-puerto-valencia-20261218130316.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Compromís planteará al Congreso la creación de una comisión de investigación sobre el Puerto de Valencia",
+     "ssylka": "https://www.europapress.es/nacional/noticia-compromis-planteara-congreso-creacion-comision-investigacion-puerto-valencia-20261218130316.html",
+     "vremya": "2026-12-18T12:03Z"
     }
    ]
   },
@@ -302,26 +389,6 @@
      "zagolovok": "Mercadona destina 1.300 millones para subir los sueldos el IPC más otro 6,5% y pagar primas a su plantilla",
      "ssylka": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html",
      "vremya": "2026-12-18T11:17Z"
-    }
-   ]
-  },
-  {
-   "tema": "Bildu ofrece sus votos para que la izquierda tenga la mayor representación posible en la Mesa del Congreso",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-18T11:11Z",
-   "poslednee": "2026-12-18T11:11Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-bildu-ofrece-votos-izquierda-tenga-mayor-representacion-posible-mesa-congreso-20261218121100.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Bildu ofrece sus votos para que la izquierda tenga la mayor representación posible en la Mesa del Congreso",
-     "ssylka": "https://www.europapress.es/nacional/noticia-bildu-ofrece-votos-izquierda-tenga-mayor-representacion-posible-mesa-congreso-20261218121100.html",
-     "vremya": "2026-12-18T11:11Z"
     }
    ]
   },
@@ -843,6 +910,26 @@
      "zagolovok": "Plena inclusión alerta de la doble vulnerabilidad que viven los inmigrantes con discapacidad intelectual",
      "ssylka": "https://www.20minutos.es/capaces/doble-exclusion-con-que-se-enfrentan-las-personas-migrantes-con-discapacidad-intelectual_7075093_0.html",
      "vremya": "2026-12-18T06:59Z"
+    }
+   ]
+  },
+  {
+   "tema": "Al menos tres muertos y ocho heridos en Lugansk por un ataque ucraniano a un monovolumen - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-18T06:46Z",
+   "poslednee": "2026-12-18T06:46Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVVUVXYW5JRnVZWk9BMzZDaGRNYUJCdzRvRmZNX3FrWm5ObmFPclhyTVJLTm9jWTVic2RLc19KbVR6TTlFT2dxNW4wZW5yQV9oYW9sUmtDb04tN1NWanZ2OWcwNA?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Al menos tres muertos y ocho heridos en Lugansk por un ataque ucraniano a un monovolumen - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVVUVXYW5JRnVZWk9BMzZDaGRNYUJCdzRvRmZNX3FrWm5ObmFPclhyTVJLTm9jWTVic2RLc19KbVR6TTlFT2dxNW4wZW5yQV9oYW9sUmtDb04tN1NWanZ2OWcwNA?oc=5",
+     "vremya": "2026-12-18T06:46Z"
     }
    ]
   }
