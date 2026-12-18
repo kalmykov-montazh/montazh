@@ -1,16 +1,52 @@
 {
- "obnovleno": "2026-12-18T08:51Z",
+ "obnovleno": "2026-12-18T09:11Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 18 свежих",
-  "RTVE: 0 подходящих из 54 свежих",
-  "El País: 2 подходящих из 9 свежих",
-  "El Mundo: 3 подходящих из 7 свежих",
-  "20minutos: 4 подходящих из 13 свежих",
-  "Europa Press: 0 подходящих из 4 свежих",
+  "EFE: 3 подходящих из 19 свежих",
+  "RTVE: 0 подходящих из 65 свежих",
+  "El País: 2 подходящих из 11 свежих",
+  "El Mundo: 4 подходящих из 9 свежих",
+  "20minutos: 4 подходящих из 18 свежих",
+  "Europa Press: 2 подходящих из 5 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "La Audiencia Nacional abre una causa penal por irregularidades en la aplicación de la 'ley de nietos' en México",
+   "izdaniy": 3,
+   "izdaniya": [
+    "El Mundo",
+    "El País",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-18T08:02Z",
+   "poslednee": "2026-12-18T09:03Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-18/la-audiencia-nacional-abre-diligencias-por-irregularidades-en-la-aplicacion-de-la-ley-de-nietos-en-el-consulado-de-mexico.html",
+    "https://www.europapress.es/nacional/noticia-audiencia-nacional-investiga-presuntas-irregularidades-mexico-ley-nietos-20261218100124.html",
+    "https://www.elmundo.es/espana/2026/12/18/6b24f04621efa0d85e8b459f.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "La Audiencia Nacional abre diligencias por irregularidades en la aplicación de la ‘ley de nietos’ en el consulado de México",
+     "ssylka": "https://elpais.com/espana/2026-12-18/la-audiencia-nacional-abre-diligencias-por-irregularidades-en-la-aplicacion-de-la-ley-de-nietos-en-el-consulado-de-mexico.html",
+     "vremya": "2026-12-18T08:02Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "La Audiencia Nacional investiga presuntas irregularidades en México con la 'ley de nietos'",
+     "ssylka": "https://www.europapress.es/nacional/noticia-audiencia-nacional-investiga-presuntas-irregularidades-mexico-ley-nietos-20261218100124.html",
+     "vremya": "2026-12-18T09:01Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La Audiencia Nacional abre una causa penal por irregularidades en la aplicación de la 'ley de nietos' en México",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b24f04621efa0d85e8b459f.html",
+     "vremya": "2026-12-18T09:03Z"
+    }
+   ]
+  },
   {
    "tema": "La firma de hipotecas cae casi un 20 % en octubre, hasta las 41.626 operaciones - EFE - Agencia de noticias",
    "izdaniy": 2,
@@ -64,6 +100,46 @@
      "zagolovok": "Al menos tres muertos y ocho heridos en Lugansk por un ataque ucraniano a un monovolumen - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVVUVXYW5JRnVZWk9BMzZDaGRNYUJCdzRvRmZNX3FrWm5ObmFPclhyTVJLTm9jWTVic2RLc19KbVR6TTlFT2dxNW4wZW5yQV9oYW9sUmtDb04tN1NWanZ2OWcwNA?oc=5",
      "vremya": "2026-12-18T06:46Z"
+    }
+   ]
+  },
+  {
+   "tema": "Hacienda se quedará con 72.000 euros de cada décimo del 'gordo' de la Lotería de Navidad - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-18T09:01Z",
+   "poslednee": "2026-12-18T09:01Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSThVdXFyOFgtSmxQTlVRT055ajM3QWt1Y1gxV0FHNU01cXBNclBXSTl6Nk9zaktFdXNKR0JtemVtZVJYT3RGMGdQVDZYTHFUWmtzOVBLd19rVXRDdE5mZFU2bGRNemZKOUFYZDFXRkJLbXdMSmpuNlgyTk84QVRfQnhSZjg2VUdNYjlodDJsWi11enNJQVpyVkZNMDFieW9GR0xCZERn?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Hacienda se quedará con 72.000 euros de cada décimo del 'gordo' de la Lotería de Navidad - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSThVdXFyOFgtSmxQTlVRT055ajM3QWt1Y1gxV0FHNU01cXBNclBXSTl6Nk9zaktFdXNKR0JtemVtZVJYT3RGMGdQVDZYTHFUWmtzOVBLd19rVXRDdE5mZFU2bGRNemZKOUFYZDFXRkJLbXdMSmpuNlgyTk84QVRfQnhSZjg2VUdNYjlodDJsWi11enNJQVpyVkZNMDFieW9GR0xCZERn?oc=5",
+     "vremya": "2026-12-18T09:01Z"
+    }
+   ]
+  },
+  {
+   "tema": "Mercadona subirá el sueldo a sus trabajadores un 6,5% y le añadirá el aumento de la inflación de cierre de año",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-18T09:01Z",
+   "poslednee": "2026-12-18T09:01Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/empresas/mercadona-subira-sueldo-sus-trabajadores-un-6-5-le-anadira-aumento-inflacion-cierre-ano_7074836_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Mercadona subirá el sueldo a sus trabajadores un 6,5% y le añadirá el aumento de la inflación de cierre de año",
+     "ssylka": "https://www.20minutos.es/lainformacion/empresas/mercadona-subira-sueldo-sus-trabajadores-un-6-5-le-anadira-aumento-inflacion-cierre-ano_7074836_0.html",
+     "vremya": "2026-12-18T09:01Z"
     }
    ]
   },
@@ -144,26 +220,6 @@
      "zagolovok": "El Gobierno ultima los detalles para que el 112 sea accesible para las personas con discapacidad",
      "ssylka": "https://www.20minutos.es/capaces/gobierno-ultima-los-detalles-para-que-112-sea-accesible-para-las-personas-con-discapacidad_7075118_0.html",
      "vremya": "2026-12-18T08:09Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Audiencia Nacional abre diligencias por irregularidades en la aplicación de la ‘ley de nietos’ en el consulado de México",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-18T08:02Z",
-   "poslednee": "2026-12-18T08:02Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-18/la-audiencia-nacional-abre-diligencias-por-irregularidades-en-la-aplicacion-de-la-ley-de-nietos-en-el-consulado-de-mexico.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "La Audiencia Nacional abre diligencias por irregularidades en la aplicación de la ‘ley de nietos’ en el consulado de México",
-     "ssylka": "https://elpais.com/espana/2026-12-18/la-audiencia-nacional-abre-diligencias-por-irregularidades-en-la-aplicacion-de-la-ley-de-nietos-en-el-consulado-de-mexico.html",
-     "vremya": "2026-12-18T08:02Z"
     }
    ]
   },
