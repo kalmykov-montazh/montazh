@@ -1,0 +1,54 @@
+# Тело из сырой записи: кусок [a,b], длинные паузы ужимаем ТОЛЬКО в полной тишине, 1.2x, HLG→SDR. python3 fromraw.py raw.mp4 a b out.mp4
+import sys,subprocess,numpy as np,os
+sys.path.insert(0,'/home/claude/p2'); import rezy
+import json
+src,R,out=sys.argv[1],json.loads(sys.argv[2]),sys.argv[3]
+subprocess.run(['ffmpeg','-v','error','-y','-i',src,'-vn','-ac','1','-ar','16000','/tmp/fr.wav'],check=True)
+_,db=rezy.load('/tmp/fr.wav')
+TH=-56; MAXP=0.45; KEEP=0.30
+def amin(a,b):
+    i0,i1=max(0,int(a*100)),min(len(db)-1,int(b*100)); return (i0+int(np.argmin(db[i0:i1+1])))/100
+keep=[]
+for rr in R:
+    s0,e0=rr[0],rr[1]
+    a=amin(s0-0.2,s0+0.02); b=e0 if len(rr)>2 else amin(e0-0.45,e0+0.03)
+    i0,i1=int(a*100),int(b*100); cur=a; i=i0
+    while i<i1:
+        if db[i]<TH:
+            j=i
+            while j<i1 and db[j]<TH: j+=1
+            L=(j-i)/100
+            if L>MAXP and i>i0 and j<i1:
+                keep.append([cur,i/100+KEEP/2]); cur=j/100-KEEP/2
+            i=j
+        else: i+=1
+    keep.append([cur,b])
+# обрезать тишину в самом начале и в самом конце тела до 0.15/0.2 с
+sp=np.where(np.convolve(db>-40,np.ones(4),'same')>=3)[0]
+sp2=np.where(np.convolve(db>-40,np.ones(30),'same')>=18)[0]
+fs=[x-15 for x in sp2 if x/100>=keep[0][0]+0.15]; ls=[x for x in sp if x/100<=keep[-1][1]]
+if fs:
+    keep[0][0]=max(keep[0][0],fs[0]/100-0.15)
+    while len(keep)>1 and keep[0][1]-keep[0][0]<0.1: keep.pop(0); keep[0][0]=max(keep[0][0],fs[0]/100-0.15)
+if ls:
+    lim=ls[-1]/100+0.20
+    if len(R[-1])>2: lim=max(lim,R[-1][1])
+    keep=[k for k in keep if k[0]<lim-0.05]; keep[-1][1]=min(keep[-1][1],lim)
+print('кусков',len(keep),'длина',round(sum(y-x for x,y in keep),2))
+tm='zscale=t=linear:npl=250,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=2,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,eq=contrast=1.06:saturation=1.15,'
+trc=subprocess.check_output(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=color_transfer','-of','csv=p=0',src]).decode().strip().strip(',').strip()
+if trc not in('arib-std-b67','smpte2084'): tm=''
+os.makedirs('/tmp/frseg',exist_ok=True); lst=[]
+# шумодав DeepFilterNet по всей сырой записи до резов (правило 18.12.2026); не вышло — звук из видео как раньше
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from shumodav import chistka
+DF=chistka(src,'/tmp/frseg_df.wav',float(os.environ.get('DF_LIMIT','12')))
+open(out+'.df','w').write('1' if DF else '0'); print('шумодав', 'да' if DF else 'НЕТ')
+for k,(x,y) in enumerate(keep):
+    f=f'/tmp/frseg/{k:03d}.mkv'; L=y-x
+    subprocess.run(['ffmpeg','-v','error','-y','-ss',f'{x:.3f}','-t',f'{L:.3f}','-i',src]+(['-ss',f'{x:.3f}','-t',f'{L:.3f}','-i',DF,'-map','0:v','-map','1:a'] if DF else [])+['-vf',f'setpts=(PTS-STARTPTS)/1.2,{tm}scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,format=yuv420p',
+        '-af',f'aresample=48000,afade=t=in:d=0.012,afade=t=out:st={max(0,L-0.015):.3f}:d=0.015,atempo=1.2','-c:v','libx264','-preset','veryfast','-crf','14','-c:a','pcm_s16le','-threads','2',f],check=True)
+    lst.append(f)
+open('/tmp/frseg/l.txt','w').write(''.join(f"file '{x}'\n" for x in lst))
+subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i','/tmp/frseg/l.txt','-c:v','libx264','-preset','veryfast','-crf','15','-c:a','aac','-b:a','256k',out],check=True)
+for x in lst: os.remove(x)

@@ -1,0 +1,111 @@
+# Сборка звука, тела и слов для склейки (формат 98). python3 stage1.py v97
+import json, subprocess, sys, wave, numpy as np, re
+sys.path.insert(0,'/home/claude/p2'); import rezy
+d=sys.argv[1]; IN=json.load(open(f'{d}/in.json'))
+def run(*a): subprocess.run(list(a),check=True)
+def dur(f): return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f]).decode())
+def wc(f):
+    D=json.load(open(f)); return [{'w':s['text'].strip(),'s':s['offsets']['from']/1000,'e':s['offsets']['to']/1000} for s in D['transcription'] if s['text'].strip()]
+# --- хук
+if 'hook_seg' in IN: h0,h1=IN['hook_seg']
+else:
+    hw=wc(f'{d}/hook_wc.json'); a,db=rezy.load(f'{d}/hook.wav'); fl=float(np.percentile(db,8))
+    s,_=rezy.start_cut(f'{d}/hook.wav',db,fl,hw[0]['s'],[hw[0]['w'].strip('.,'),hw[1]['w'].strip('.,')])
+    e,te=rezy.end_cut(f'{d}/hook.wav',db,fl,hw[-1]['e']-0.15,[hw[-1]['w'].strip('.,')])
+    h0=max(0,(s if s is not None else hw[0]['s']-0.1)); h1=e if e is not None else hw[-1]['e']+0.1
+    print('хук',h0,h1,te)
+# --- концовка: от первого слова до «сайте»
+if 'end_seg' in IN: e0,e1=IN['end_seg']
+else:
+    ew=wc(f'{d}/end_wc.json'); a,db=rezy.load(f'{d}/end.wav'); fl=float(np.percentile(db,8))
+    k=max(i for i,x in enumerate(ew) if x['w'].lower().startswith('сайт'))
+    e0=max(0,ew[0]['s']-0.08)
+    nx=ew[k+1]['s'] if k+1<len(ew) else ew[k]['e']+0.3
+    i0,i1=int(ew[k]['e']*100),int(nx*100)
+    e1=(i0+int(np.argmin(db[i0:i1+1])))/100 if i1>i0 else ew[k]['e']+0.05
+    print('концовка',e0,e1)
+IN['hook_seg']=[h0,h1]; IN['end_seg']=[e0,e1]; json.dump(IN,open(f'{d}/in.json','w'),ensure_ascii=False,indent=1)
+body=json.load(open(f'{d}/segs_body.json'))
+if 'body_fix' in IN:
+    for i,v in IN['body_fix'].items(): body[int(i)]=v
+assert all(x is not None for s in body for x in s), body
+json.dump({'hook':[h0,h1],'body':body,'end':[e0,e1]},open(f'{d}/segs.json','w'))
+# --- комнатный фон: самое тихое место основы
+import os
+WO=os.environ.get('WO')
+if not WO: run('ffmpeg','-v','error','-y','-i',f'{d}/osnova.mp4','-vn','-ac','1','-ar','48000',f'{d}/o48.wav')
+w=wave.open(f'{d}/osn.wav'); x=np.frombuffer(w.readframes(w.getnframes()),np.int16).astype(np.float32)
+n=len(x)//1600; r=np.sqrt((x[:n*1600].reshape(-1,1600)**2).mean(1)); r[r<5]=1e9
+win=np.convolve(r,np.ones(6),'valid'); rt=float(np.argmin(win))/10
+
+def lufs(src,a=None,b=None,tempo=False):
+    cmd=['ffmpeg','-hide_banner','-nostats']+(['-ss',str(a),'-to',str(b)] if a is not None else [])+['-i',src,'-vn','-af',('atempo=1.2,' if tempo else '')+'highpass=f=70,ebur128','-f','null','-']
+    r=subprocess.run(cmd,capture_output=True,text=True).stderr
+    import re as _re
+    m=_re.findall(r'I:\s+(-?[\d.]+) LUFS',r); return float(m[-1]) if m else -20.0
+TGT=-16.0
+GH=TGT-lufs(f'{d}/hook.mp4',h0,h1,True); GB=TGT-lufs(f'{d}/o48.wav'); GE=TGT-lufs(f'{d}/end.mp4',e0,e1,True)
+print('громкость: хук',round(GH,1),'тело',round(GB,1),'концовка',round(GE,1))
+G=0.10; f=[]; labs=['[h]']
+f.append(f"[1:a]atrim={h0}:{h1},asetpts=PTS-STARTPTS,atempo=1.2,volume={GH:.2f}dB,aformat=sample_rates=48000:channel_layouts=mono,afade=t=in:d=0.01,afade=t=out:st={(h1-h0)/1.2-0.03:.3f}:d=0.03[h]")
+gi=[0]
+def gap(dd):
+    gi[0]+=1; f.append(f"[2:a]atrim={rt}:{rt+dd},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=mono[g{gi[0]}]"); labs.append(f'[g{gi[0]}]')
+gap(0.12)
+for i,(a,b) in enumerate(body):
+    f.append(f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,volume={GB:.2f}dB,aformat=sample_rates=48000:channel_layouts=mono,afade=t=in:d=0.02,afade=t=out:st={b-a-0.025:.3f}:d=0.025[b{i}]"); labs.append(f'[b{i}]')
+    if i<len(body)-1: gap(G)
+gap(IN.get('end_gap',0.12))
+ED=(e1-e0)/1.2
+f.append(f"[3:a]atrim={e0}:{e1},asetpts=PTS-STARTPTS,atempo=1.2,volume={GE:.2f}dB,aformat=sample_rates=48000:channel_layouts=mono,afade=t=in:d=0.02,afade=t=out:st={ED-0.05:.3f}:d=0.05[en]"); labs.append('[en]')
+f.append(''.join(labs)+f"concat=n={len(labs)}:v=0:a=1,highpass=f=70,afftdn=nr=10:nf=-55,loudnorm=I=-14:TP=-1.5:LRA=9[out]")
+if not WO: run('ffmpeg','-v','error','-y','-i',f'{d}/osnova.mp4','-i',f'{d}/hook.mp4','-i',f'{d}/o48.wav','-i',f'{d}/end.mp4','-filter_complex',';'.join(f),'-map','[out]','-ar','48000',f'{d}/audio.wav')
+HD=(h1-h0)/1.2; T0=HD+0.12
+BL=sum(b-a for a,b in body)+G*(len(body)-1)
+TE=T0+BL+IN.get('end_gap',0.12); TT=TE+ED+0.6
+# --- тело кусками (экономно по памяти), паузы стоп-кадром, тёплый LUT 35%
+if not WO and not os.environ.get('NOBODY'):
+    parts=[]
+    for i,(a,b) in enumerate(body):
+        pad=f",tpad=stop_mode=clone:stop_duration={G}" if i<len(body)-1 else ""
+        o=f'{d}/_b{i}.mp4'; parts.append(os.path.abspath(o))
+        run('ffmpeg','-v','error','-y','-ss',str(a),'-to',str(b),'-i',f'{d}/osnova.mp4','-filter_complex',f"[0:v]setpts=PTS-STARTPTS{pad},split[x][y];[y]lut3d=/home/claude/repo/hf/luts/warm.cube[z];[x][z]blend=all_mode=normal:all_opacity=0.35,deband,fps=30[vo]",'-map','[vo]','-c:v','libx264','-preset','veryfast','-crf','16','-pix_fmt','yuv420p','-threads','2',o)
+    open(f'{d}/_b.txt','w').write(''.join(f"file '{p}'\n" for p in parts))
+    run('ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',f'{d}/_b.txt','-c','copy',f'{d}/body.mp4')
+# --- слова для субтитров: правильный текст (in.json texts) по времени слов whisper.cpp
+import difflib
+def nrm(w): return re.sub(r'[^а-яёa-z0-9]','',w.lower().replace('ё','е'))
+import os
+OW=[x for x in wc(f'{d}/osn_wc2.json' if os.path.exists(f'{d}/osn_wc2.json') else f'{d}/osn_wc.json') if nrm(x['w'])]
+out=[]; hw=IN['hook_text'].split(); tot=sum(len(w)+1 for w in hw); t=0.05; span=HD-0.15
+for w_ in hw:
+    dd=span*(len(w_)+1)/tot; out.append({'w':w_,'s':round(t,2),'e':round(t+dd,2),'hook':1}); t+=dd
+off=T0
+for k,(a,b) in enumerate(body):
+    src=[x for x in OW if a-0.05<=x['s']+0.03<=b]
+    tw=IN['texts'][k].split()
+    sm=difflib.SequenceMatcher(None,[nrm(x['w'])[:5] for x in src],[nrm(w)[:5] for w in tw],autojunk=False)
+    tm=[None]*len(tw)
+    for blk in sm.get_matching_blocks():
+        for q in range(blk.size): tm[blk.b+q]=(src[blk.a+q]['s'],src[blk.a+q]['e'])
+    # концы куска
+    if tm[0] is None: tm[0]=(a,a+0.3)
+    if tm[-1] is None: tm[-1]=(max(a,b-0.4),b)
+    q=0
+    while q<len(tw):
+        if tm[q] is None:
+            r=q
+            while tm[r] is None: r+=1
+            t0_=tm[q-1][1]; t1_=tm[r][0]; L=sum(len(tw[z])+1 for z in range(q,r)); c=t0_
+            for z in range(q,r):
+                dz=(t1_-t0_)*(len(tw[z])+1)/max(L,1); tm[z]=(c,c+dz); c+=dz
+            q=r
+        q+=1
+    for z,w_ in enumerate(tw):
+        s0,e0=tm[z]; s0=min(max(s0,a),b); e0=min(max(e0,s0+0.05),b)
+        out.append({'w':w_,'s':round(off+s0-a,2),'e':round(off+e0-a,2)})
+    off+=(b-a)+(G if k<len(body)-1 else 0)
+json.dump(out,open(f'{d}/words_final.json','w'),ensure_ascii=False)
+json.dump({'body_start':round(T0,3),'end_start':round(TE,3),'total':round(TT,3),'audio':dur(f'{d}/audio.wav'),'body':dur(f'{d}/body.mp4')},open(f'{d}/times.json','w'))
+print(open(f'{d}/times.json').read())
+print(len(out),'слов')

@@ -1,0 +1,1 @@
+A="/mnt/user-data/uploads/Монтаж!/Брокер/Архив Google Фото"; cd /home/claude/p3; while ! grep -q ALL rebuild_done; do sleep 20; done; python3 fromraw.py "$A/2026/04/20260406_164928_1.mp4" "[[14.3,43.6],[51.8,78.6]]" o104.mp4 && ./assemble.sh 104 && echo "OK 104b" >> rebuild_done

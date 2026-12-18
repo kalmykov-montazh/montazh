@@ -1,0 +1,3 @@
+cd /home/claude/p3
+python3 fromraw.py "/mnt/user-data/uploads/Монтаж!/Брокер/Архив Google Фото/2026/06/20260604_200154_1.mp4" '[[10.3,21.9],[28.2,80.0],[89.2,98.6,1]]' o105.mp4 > as105.log 2>&1 && ./assemble.sh 105 >> as105.log 2>&1 && python3 fin3.py 105 > fin3_105.log 2>&1 && echo OK105 >> r56_done || echo FAIL105 >> r56_done
+python3 fromraw.py "/mnt/user-data/uploads/Монтаж!/Брокер/Архив Google Фото/2026/01/20260125_182436_1.mp4" '[[0.1,33.2],[39.6,71.4],[80.3,86.3,1]]' o106.mp4 > as106.log 2>&1 && ./assemble.sh 106 >> as106.log 2>&1 && python3 fin3.py 106 > fin3_106.log 2>&1 && echo OK106 >> r56_done || echo FAIL106 >> r56_done

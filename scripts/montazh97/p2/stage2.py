@@ -1,0 +1,25 @@
+# cfg для compose.py из in.json + times.json + words_final.json. python3 stage2.py v97
+import json, sys
+d=sys.argv[1]; IN=json.load(open(f'{d}/in.json')); T=json.load(open(f'{d}/times.json')); W=json.load(open(f'{d}/words_final.json'))
+B=[w for w in W if not w.get('hook')]
+T0,TE=T['body_start'],T['end_start']
+hd=T0; k=len(IN['hook_imgs']); step=hd/k
+hook_imgs=[[round(i*step,2),round((i+1)*step if i<k-1 else hd,2),IN['hook_imgs'][i]] for i in range(k)]
+# окошко сайта: около 40% тела
+sa=T0+(TE-T0)*IN.get('sait_at',0.40)
+bro=[]; j=0; last=T0+1.0
+for anc,img in IN['broll']:
+    for q in range(j,len(B)):
+        if B[q]['w'].lower().startswith(anc.lower().rstrip('.,?')) and B[q]['s']>=last:
+            a=B[q]['s']; b=a+2.0
+            if b>TE-0.6: break
+            if not (b<sa-0.3 or a>sa+6.3):
+                break
+            bro.append([round(a,2),round(b,2),img]); last=b+1.2; j=q+1; break
+cfg={"words":f"{d}/words_final.json","body":f"{d}/body.mp4","audio":f"{d}/audio.wav","out":f"{d}/out.mp4","logo":"kg_big.png",
+ "body_start":T0,"end_start":TE,"total":T['total'],"key":IN['key'],"hook_title":IN['hook_title'],"hook_sub":IN['hook_sub'],
+ "images":{n:f"{d}/img/{n}.png" for n in IN['images']},"hook_imgs":hook_imgs,"broll":bro,
+ "sait":{"t":round(sa,2),"dur":6.0,"lines":IN['sait'],"small":"kalmykovgroup.com · ссылка в шапке профиля"},"end":IN['end']}
+if IN.get('sait_img'): cfg['sait']['img']=IN['sait_img']
+json.dump(cfg,open(f'{d}/cfg.json','w'),ensure_ascii=False,indent=1)
+print('вставки',bro,'сайт',round(sa,2))
