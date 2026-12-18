@@ -1170,7 +1170,7 @@ def _strip_fc(t):
         log('ГРУППЫ: убрал фразу про первый комментарий из текста для групп (там комментария нет)')
     return t2
 
-def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip=False, _again=False):
+def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip=False, _again=False, _skip_first=()):
     """True — группы получили пост (сейчас или раньше), профиль публикуем без раскидки. False — старый способ.
     14.11.2026: lang='ua' — украинская версия в украинские группы (до UA_LIMIT), ua_skip — русская без украинских групп."""
     text = _strip_fc(text)    # 09.12.2026: в группах нашего первого комментария нет — фразу про него убираем
@@ -1201,7 +1201,11 @@ def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip
         links = _group_links(page, plan9)
         reg = _jload(GROUPS, {})
         order = {'проверенная': 0, 'средняя': 1, 'тест': 2}
-        cands = sorted([n for n in plan9 if n in links], key=lambda n: (order.get(reg.get(n, {}).get('статус'), 9), plan9.index(n)))
+        # 13.12.2026 (Евгений, сбой UA «Санчес и Фейхоо»): в группе «Українці в Іспанії (Робота / Оголошення)»
+        # после «Добавить группы» окно поста закрывается — 4 раза подряд, повтор брал ту же первую группу.
+        # Теперь при повторе первой ставим другую группу, та может попасть только в добавленные.
+        # Копия до правки — textposts.py.bak-1312first
+        cands = sorted([n for n in plan9 if n in links and n not in _skip_first], key=lambda n: (order.get(reg.get(n, {}).get('статус'), 9), plan9.index(n)))
         if not cands:
             raise RuntimeError('ни у одной из выбранных групп нет ссылки')
         step = 'окно поста в группе'
@@ -1348,7 +1352,10 @@ def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip
             try: _discard(page)
             except Exception: pass
             pause(5, 9)
-            return _headline_groups(page, j, kind, path, text, topic, photo, lang, ua_skip, _again=True)
+            if first:
+                log(f"{tag}: повтор начну с другой группы, не с «{first}»")
+            return _headline_groups(page, j, kind, path, text, topic, photo, lang, ua_skip, _again=True,
+                                    _skip_first=tuple(_skip_first) + ((first,) if first else ()))
         log(f"{tag}: не вышло — {step}: {msg}" + ('' if lang == 'ua' else ', ушло старым способом'))
         try: _discard(page)
         except Exception: pass
@@ -1611,8 +1618,6 @@ TOPIC_SVC = [
      'Если хотите учить испанский в Валенсии, вот школа, где есть курсы и жильё: {u}'),
     (r'роуминг|\besim\b|сим-карт|мобильн\S* интернет', 'simbye',
      'Если едете за границу, eSIM с интернетом на 15% дешевле по промокоду KALMYKOV: {u}'),
-    (r'сч[её]т\S* за (свет|газ|электр)|тариф\S* (на )?(свет|газ|электр)|цен\S* (на )?(свет|газ|электр)|электроэнерг|поставщик\S* (света|газа|электр)|iberdrola|ибердрол', 'iberdrola',
-     'Если хотите сменить поставщика света или газа, договор с Iberdrola можно оформить онлайн: {u}'),  # 16.12.2026
     (r'отключени\S* (свет|электр)|блэкаут|апагон|apag[oó]n', 'alitech',
      'Если хотите быть готовыми к отключению света, пауэрбанки и зарядки недорого здесь: {u}'),
     (r'рейс|авиабилет|самол[её]т|аэропорт|лоукост|ryanair|vueling|iberia|wizz', 'bilety',
