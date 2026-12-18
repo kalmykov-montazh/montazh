@@ -3,9 +3,10 @@ import sys,subprocess,numpy as np,os
 sys.path.insert(0,'/home/claude/p2'); import rezy
 import json
 src,R,out=sys.argv[1],json.loads(sys.argv[2]),sys.argv[3]
-subprocess.run(['ffmpeg','-v','error','-y','-i',src,'-vn','-ac','1','-ar','16000','/tmp/fr.wav'],check=True)
-_,db=rezy.load('/tmp/fr.wav')
-TH=-56; MAXP=0.45; KEEP=0.30
+subprocess.run(['ffmpeg','-v','error','-y','-i',src,'-vn','-ac','1','-ar','16000',f'/tmp/fr{os.getpid()}.wav'],check=True)
+_,db=rezy.load(f'/tmp/fr{os.getpid()}.wav')
+import os as _o
+TH=float(_o.environ.get('TH') or min(-40,max(-56,float(np.percentile(np.convolve(db,np.ones(5)/5,'same'),10))+4))); print('порог',round(TH,1)); MAXP=0.45; KEEP=0.30
 def amin(a,b):
     i0,i1=max(0,int(a*100)),min(len(db)-1,int(b*100)); return (i0+int(np.argmin(db[i0:i1+1])))/100
 keep=[]
@@ -37,18 +38,17 @@ if ls:
 print('кусков',len(keep),'длина',round(sum(y-x for x,y in keep),2))
 tm='zscale=t=linear:npl=250,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=2,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,eq=contrast=1.06:saturation=1.15,'
 trc=subprocess.check_output(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=color_transfer','-of','csv=p=0',src]).decode().strip().strip(',').strip()
-if trc not in('arib-std-b67','smpte2084'): tm=''
-os.makedirs('/tmp/frseg',exist_ok=True); lst=[]
-# шумодав DeepFilterNet по всей сырой записи до резов (правило 18.12.2026); не вышло — звук из видео как раньше
-sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-from shumodav import chistka
-DF=chistka(src,'/tmp/frseg_df.wav',float(os.environ.get('DF_LIMIT','12')))
-open(out+'.df','w').write('1' if DF else '0'); print('шумодав', 'да' if DF else 'НЕТ')
+if trc not in('arib-std-b67','smpte2084'): tm='selectivecolor=reds=0.16 -0.06 -0.06 0:yellows=0.04 0 -0.06 0,colorbalance=rm=-0.03:bm=0.03,eq=saturation=0.92:gamma=1.06,' if _o.environ.get('CC') else ''
+sys.path.insert(0,'/home/claude/p3'); from shumodav import chistka
+DF=chistka(src,f'/tmp/df{os.getpid()}.wav',float(os.environ.get('DF_LIMIT','12'))); open(out+'.df','w').write('1' if DF else '0'); print('шумодав','да' if DF else 'НЕТ')
+os.makedirs('/tmp/frseg'+str(os.getpid())+'',exist_ok=True); lst=[]
 for k,(x,y) in enumerate(keep):
-    f=f'/tmp/frseg/{k:03d}.mkv'; L=y-x
+    f=f'/tmp/frseg{os.getpid()}/{k:03d}.mkv'; L=y-x
     subprocess.run(['ffmpeg','-v','error','-y','-ss',f'{x:.3f}','-t',f'{L:.3f}','-i',src]+(['-ss',f'{x:.3f}','-t',f'{L:.3f}','-i',DF,'-map','0:v','-map','1:a'] if DF else [])+['-vf',f'setpts=(PTS-STARTPTS)/1.2,{tm}scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,format=yuv420p',
         '-af',f'aresample=48000,afade=t=in:d=0.02,afade=t=out:st={max(0,L-0.035):.3f}:d=0.035,atempo=1.2','-c:v','libx264','-preset','veryfast','-crf','14','-c:a','pcm_s16le','-threads','2',f],check=True)
     lst.append(f)
-open('/tmp/frseg/l.txt','w').write(''.join(f"file '{x}'\n" for x in lst))
-subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i','/tmp/frseg/l.txt','-c:v','libx264','-preset','veryfast','-crf','15','-c:a','aac','-b:a','256k',out],check=True)
+open('/tmp/frseg'+str(os.getpid())+'/l.txt','w').write(''.join(f"file '{x}'\n" for x in lst))
+subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i','/tmp/frseg'+str(os.getpid())+'/l.txt','-c:v','libx264','-preset','veryfast','-crf','15','-c:a','aac','-b:a','256k',out],check=True)
 for x in lst: os.remove(x)
+
+import shutil; shutil.rmtree(f'/tmp/frseg{os.getpid()}',ignore_errors=True); [os.remove(q) for q in(f'/tmp/df{os.getpid()}.wav',f'/tmp/fr{os.getpid()}.wav') if os.path.exists(q)]

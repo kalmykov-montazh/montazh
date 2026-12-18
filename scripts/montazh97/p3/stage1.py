@@ -7,7 +7,7 @@ def dur(f): return float(subprocess.check_output(['ffprobe','-v','error','-show_
 def wc(f):
     D=json.load(open(f)); return [{'w':s['text'].strip(),'s':s['offsets']['from']/1000,'e':s['offsets']['to']/1000} for s in D['transcription'] if s['text'].strip()]
 # --- хук
-if 'hook_seg' in IN: h0,h1=IN['hook_seg']
+if 'hook_seg' in IN: h0,h1=IN["hook_seg"]
 else:
     hw=wc(f'{d}/hook_wc.json'); a,db=rezy.load(f'{d}/hook.wav'); fl=float(np.percentile(db,8))
     s,_=rezy.start_cut(f'{d}/hook.wav',db,fl,hw[0]['s'],[hw[0]['w'].strip('.,'),hw[1]['w'].strip('.,')])
@@ -34,8 +34,11 @@ json.dump({'hook':[h0,h1],'body':body,'end':[e0,e1]},open(f'{d}/segs.json','w'))
 import os
 WO=os.environ.get('WO')
 if not WO: run('ffmpeg','-v','error','-y','-i',f'{d}/osnova.mp4','-vn','-ac','1','-ar','48000',f'{d}/o48.wav')
-w=wave.open(f'{d}/osn.wav'); x=np.frombuffer(w.readframes(w.getnframes()),np.int16).astype(np.float32)
-n=len(x)//1600; r=np.sqrt((x[:n*1600].reshape(-1,1600)**2).mean(1)); r[r<5]=1e9
+w=wave.open(f'{d}/osn.wav'); x=np.frombuffer(w.readframes(w.getnframes()),np.int16).astype(np.float32).copy()
+RL=0.14; hh=80; n=len(x)//hh; x[-3200:]=20000; r=np.sqrt((x[:n*hh].reshape(-1,hh)**2).mean(1)); r[r<1]=1e9; kk=int(RL*16000/hh); mx=np.lib.stride_tricks.sliding_window_view(r,kk).max(1); rt=float(np.argmin(mx))*hh/16000; print('фон паузы',round(rt,2),'с, уровень',round(20*np.log10(mx.min()/32768),1),'дБ')
+if not WO:
+    ww=wave.open(f'{d}/o48.wav'); y=np.frombuffer(ww.readframes(ww.getnframes()),np.int16); q=y[int(rt*48000):int((rt+RL)*48000)]; q=np.tile(np.concatenate([q,q[::-1]]),8)
+    gw=wave.open(f'{d}/fon.wav','wb'); gw.setnchannels(1); gw.setsampwidth(2); gw.setframerate(48000); gw.writeframes(q.tobytes()); gw.close()
 win=np.convolve(r,np.ones(6),'valid'); rt=float(np.argmin(win))/10
 
 def lufs(src,a=None,b=None,tempo=False):
@@ -50,16 +53,16 @@ G=0.10; f=[]; labs=['[h]']
 f.append(f"[1:a]atrim={h0}:{h1},asetpts=PTS-STARTPTS,atempo=1.2,volume={GH:.2f}dB,aformat=sample_rates=48000:channel_layouts=mono,afade=t=in:d=0.01,afade=t=out:st={(h1-h0)/1.2-0.03:.3f}:d=0.03[h]")
 gi=[0]
 def gap(dd):
-    gi[0]+=1; f.append(f"[2:a]atrim={rt}:{rt+dd},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=mono[g{gi[0]}]"); labs.append(f'[g{gi[0]}]')
+    gi[0]+=1; f.append(f"[4:a]atrim=0:{dd},asetpts=PTS-STARTPTS,volume={GB:.2f}dB,aformat=sample_rates=48000:channel_layouts=mono[g{gi[0]}]"); labs.append(f'[g{gi[0]}]')
 gap(0.12)
 for i,(a,b) in enumerate(body):
     f.append(f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,volume={GB:.2f}dB,aformat=sample_rates=48000:channel_layouts=mono,afade=t=in:d=0.02,afade=t=out:st={b-a-0.025:.3f}:d=0.025[b{i}]"); labs.append(f'[b{i}]')
     if i<len(body)-1: gap(G)
 gap(IN.get('end_gap',0.12))
 ED=(e1-e0)/1.2
-f.append(f"[3:a]atrim={e0}:{e1},asetpts=PTS-STARTPTS,atempo=1.2,volume={GE:.2f}dB,aformat=sample_rates=48000:channel_layouts=mono,afade=t=in:d=0.02,afade=t=out:st={ED-0.05:.3f}:d=0.05[en]"); labs.append('[en]')
+f.append(f"[3:a]atrim={e0}:{e1},asetpts=PTS-STARTPTS,atempo=1.2,volume={GE:.2f}dB,aformat=sample_rates=48000:channel_layouts=mono,afade=t=in:d=0.02,afade=t=out:st={ED-0.10:.3f}:d=0.10[en]"); labs.append('[en]')
 f.append(''.join(labs)+f"concat=n={len(labs)}:v=0:a=1,highpass=f=70{"" if IN.get("df") else ",afftdn=nr=10:nf=-55"},loudnorm=I=-14:TP=-1.5:LRA=9[out]")
-if not WO: run('ffmpeg','-v','error','-y','-i',f'{d}/osnova.mp4','-i',f'{d}/hook.mp4','-i',f'{d}/o48.wav','-i',f'{d}/end.mp4','-filter_complex',';'.join(f),'-map','[out]','-ar','48000',f'{d}/audio.wav')
+if not WO: run('ffmpeg','-v','error','-y','-i',f'{d}/osnova.mp4','-i',f'{d}/hook.mp4','-i',f'{d}/o48.wav','-i',f'{d}/end.mp4','-i',f'{d}/fon.wav','-filter_complex',';'.join(f),'-map','[out]','-ar','48000',f'{d}/audio.wav')
 HD=(h1-h0)/1.2; T0=HD+0.12
 BL=sum(b-a for a,b in body)+G*(len(body)-1)
 TE=T0+BL+IN.get('end_gap',0.12); TT=TE+ED+0.6
@@ -69,7 +72,7 @@ if not WO and not os.environ.get('NOBODY'):
     for i,(a,b) in enumerate(body):
         pad=f",tpad=stop_mode=clone:stop_duration={G}" if i<len(body)-1 else ""
         o=f'{d}/_b{i}.mp4'; parts.append(os.path.abspath(o))
-        run('ffmpeg','-v','error','-y','-ss',str(a),'-to',str(b),'-i',f'{d}/osnova.mp4','-filter_complex',f"[0:v]setpts=PTS-STARTPTS{pad},split[x][y];[y]lut3d=/home/claude/repo/hf/luts/warm.cube[z];[x][z]blend=all_mode=normal:all_opacity=0.35,deband,fps=30[vo]",'-map','[vo]','-c:v','libx264','-preset','veryfast','-crf','16','-pix_fmt','yuv420p','-threads','2',o)
+        run('ffmpeg','-v','error','-y','-ss',str(a),'-to',str(b),'-i',f'{d}/osnova.mp4','-filter_complex',f"[0:v]setpts=PTS-STARTPTS{pad},split[x][y];[y]lut3d=/home/claude/repo/hf/luts/warm.cube[z];[x][z]blend=all_mode=normal:all_opacity={IN.get('lut',0.35)},deband,fps=30[vo]",'-map','[vo]','-c:v','libx264','-preset','veryfast','-crf','16','-pix_fmt','yuv420p','-threads','2',o)
     open(f'{d}/_b.txt','w').write(''.join(f"file '{p}'\n" for p in parts))
     run('ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',f'{d}/_b.txt','-c','copy',f'{d}/body.mp4')
 # --- слова для субтитров: правильный текст (in.json texts) по времени слов whisper.cpp
@@ -106,6 +109,7 @@ for k,(a,b) in enumerate(body):
         out.append({'w':w_,'s':round(off+s0-a,2),'e':round(off+e0-a,2)})
     off+=(b-a)+(G if k<len(body)-1 else 0)
 json.dump(out,open(f'{d}/words_final.json','w'),ensure_ascii=False)
+_da=dur(f'{d}/audio.wav'); assert abs(_da-(TT-0.6))<0.06,('ЗВУК НЕ СОШЁЛСЯ',_da,TT-0.6)
 json.dump({'body_start':round(T0,3),'end_start':round(TE,3),'total':round(TT,3),'audio':dur(f'{d}/audio.wav'),'body':dur(f'{d}/body.mp4')},open(f'{d}/times.json','w'))
 print(open(f'{d}/times.json').read())
 print(len(out),'слов')

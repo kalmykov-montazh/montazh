@@ -1,0 +1,367 @@
+# Склейка нового формата (17.12.2026): хук из картинок GPT на весь экран, тело с лицом,
+# вставки по теме, один стиль субтитров, окошко сайта в песочном стиле, концовка с логотипом KG.
+import json, subprocess, sys, re
+import numpy as np, cv2
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+W, H, FPS = 1080, 1920, 30
+CFG = json.load(open(sys.argv[1]))
+FONT9 = "/home/claude/repo/fonts/montserrat-900.ttf"
+FONT8 = "/home/claude/repo/fonts/montserrat-800.ttf"
+GOLD = (214, 177, 92)
+NAVY = (20, 38, 63)
+SAND1, SAND2 = (251, 247, 239), (243, 234, 216)
+
+def font(p, s): return ImageFont.truetype(p, s)
+
+def cover(img, w=W, h=H):
+    ih, iw = img.shape[:2]; s = max(w / iw, h / ih) * 1.08
+    return cv2.resize(img, (int(iw * s) + 2, int(ih * s) + 2), interpolation=cv2.INTER_AREA)
+
+def kenburns(big, p, dx=0.0):
+    # p 0..1: масштаб 1.00 -> 1.07 от уже увеличенного кадра, лёгкий сдвиг
+    bh, bw = big.shape[:2]
+    z = 1.0 + 0.07 * p
+    cw = bw / z; ch = cw * H / W
+    if ch > bh: ch = bh; cw = ch * W / H
+    cx = bw / 2 + dx * (bw - cw) / 2 * (p - 0.5) * 2
+    cy = bh / 2
+    x0 = int(max(0, min(bw - cw, cx - cw / 2))); y0 = int(max(0, min(bh - ch, cy - ch / 2)))
+    crop = big[y0:y0 + int(ch), x0:x0 + int(cw)]
+    return cv2.resize(crop, (W, H), interpolation=cv2.INTER_LINEAR)
+
+def rgba_from_pil(im):
+    a = np.array(im)  # RGBA
+    bgr = a[:, :, [2, 1, 0]].astype(np.float32); al = a[:, :, 3:4].astype(np.float32) / 255.0
+    return bgr, al
+
+def blit(frame, layer, x, y, alpha_mul=1.0):
+    bgr, al = layer
+    h, w = al.shape[:2]
+    x0, y0 = max(0, x), max(0, y); x1, y1 = min(W, x + w), min(H, y + h)
+    if x1 <= x0 or y1 <= y0: return
+    sb = bgr[y0 - y:y1 - y, x0 - x:x1 - x]; sa = al[y0 - y:y1 - y, x0 - x:x1 - x] * alpha_mul
+    roi = frame[y0:y1, x0:x1].astype(np.float32)
+    frame[y0:y1, x0:x1] = (roi * (1 - sa) + sb * sa).astype(np.uint8)
+
+def text_layer(lines, pad=30):
+    # lines: [(text_parts=[(str,color)], font, stroke)] -> RGBA PIL, centered lines
+    tmp = Image.new("RGBA", (10, 10)); d = ImageDraw.Draw(tmp)
+    sizes = []
+    for parts, f, st, sh in lines:
+        wsum = sum(d.textlength(t, font=f) for t, c in parts); asc, desc = f.getmetrics()
+        sizes.append((wsum, asc + desc))
+    w = int(max(s[0] for s in sizes)) + pad * 2; h = int(sum(s[1] for s in sizes) * 1.05) + pad * 2
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    shadow = Image.new("RGBA", (w, h), (0, 0, 0, 0)); ds = ImageDraw.Draw(shadow); d = ImageDraw.Draw(im)
+    y = pad
+    for (parts, f, st, sh), (lw, lh) in zip(lines, sizes):
+        x = (w - lw) / 2
+        for t, c in parts:
+            if sh: ds.text((x + 4, y + 6), t, font=f, fill=(0, 0, 0, 170))
+            d.text((x, y), t, font=f, fill=c + (255,), stroke_width=st, stroke_fill=(10, 10, 12, 255))
+            x += d.textlength(t, font=f)
+        y += int(lh * 1.05)
+    if any(l[3] for l in lines):
+        shadow = shadow.filter(ImageFilter.GaussianBlur(8)); shadow.alpha_composite(im); im = shadow
+    return im
+
+
+import random
+def face_box(path):
+    det=cv2.FaceDetectorYN.create('/home/claude/tools/yunet.onnx','',(W//2,H//2),0.7)
+    D=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',path]).decode())
+    bs=[]
+    for k in range(9):
+        t=D*(0.05+0.9*k/8)
+        raw=subprocess.run(['ffmpeg','-v','error','-ss',f'{t:.2f}','-i',path,'-frames:v','1','-f','rawvideo','-pix_fmt','bgr24','-'],capture_output=True).stdout
+        if len(raw)!=W*H*3: continue
+        fr=cv2.resize(np.frombuffer(raw,np.uint8).reshape(H,W,3),(W//2,H//2))
+        _,f=det.detect(fr)
+        if f is not None and len(f): b=max(f,key=lambda r:r[2]*r[3])[:4]*2; bs.append(b)
+    if not bs: return None
+    x,y,w,h=np.median(np.array(bs),0); return [int(x),int(y),int(w),int(h)]
+
+def rough_bar(w,h,col,seed=0):
+    rnd=random.Random(seed); im=Image.new('RGBA',(w+60,h+40),(0,0,0,0)); d=ImageDraw.Draw(im)
+    pts=[]
+    for i in range(0,w+1,18): pts.append((30+i,20+rnd.randint(-6,6)))
+    pts.append((30+w+rnd.randint(8,22),20+h//2))
+    for i in range(w,-1,-18): pts.append((30+i,20+h+rnd.randint(-6,6)))
+    pts.append((30-rnd.randint(8,22),20+h//2))
+    d.polygon(pts,fill=col+(255,))
+    for k in range(5):
+        yy=20+rnd.randint(4,h-4); x0=30+rnd.randint(-10,w//3); d.line((x0,yy,x0+rnd.randint(w//4,w//2),yy+rnd.randint(-2,2)),fill=tuple(min(255,c+25) for c in col)+(160,),width=rnd.randint(2,5))
+    return im
+
+BARS=[((214,40,40),(255,255,255)),((250,204,21),(18,24,40)),((29,78,216),(255,255,255))]
+def stroke_block(lines,maxw=1000,size=78,seed=1):
+    outs=[]
+    for i,t in enumerate(lines):
+        bg,fg=BARS[i%3]; sz=size if i==0 else int(size*0.82)
+        f=font(FONT9,sz); tmp=ImageDraw.Draw(Image.new('RGBA',(10,10)))
+        while tmp.textlength(t,font=f)>maxw-80 and sz>34: sz-=3; f=font(FONT9,sz)
+        tw=int(tmp.textlength(t,font=f)); asc,desc=f.getmetrics(); th=asc+desc
+        bar=rough_bar(tw+50,th+14,bg,seed+i); d=ImageDraw.Draw(bar)
+        d.text((30+25,20+4),t,font=f,fill=fg+(255,))
+        bar=bar.rotate([-3,2,-2][i%3],resample=Image.BICUBIC,expand=True); outs.append(bar)
+    Wd=max(o.width for o in outs); Hd=sum(o.height for o in outs)-18*(len(outs)-1)
+    im=Image.new('RGBA',(Wd,Hd),(0,0,0,0)); y=0
+    for i,o in enumerate(outs): im.alpha_composite(o,((Wd-o.width)//2+[ -10,12,-4][i%3]+10 if Wd-o.width>40 else (Wd-o.width)//2,y)); y+=o.height-18
+    sh=Image.new('RGBA',im.size,(0,0,0,0)); sh.paste((0,0,0,120),(0,0),im.split()[3]); sh=sh.filter(ImageFilter.GaussianBlur(10))
+    out=Image.new('RGBA',(im.width+20,im.height+20),(0,0,0,0)); out.alpha_composite(sh,(14,16)); out.alpha_composite(im,(4,4)); return out
+
+def rounded(img,r=36):
+    h,w=img.shape[:2]; m=Image.new('L',(w,h),0); ImageDraw.Draw(m).rounded_rectangle((0,0,w-1,h-1),r,fill=255)
+    a=np.array(m)[:,:,None].astype(np.float32)/255; return img,a
+
+def photo_card(img_bgr, w, ang, border=14):
+    im = Image.fromarray(cv2.cvtColor(img_bgr, cv2.COLOR_BGR2RGB)); h = int(im.height * w / im.width); im = im.resize((w, h), Image.LANCZOS)
+    card = Image.new('RGBA', (w + 2 * border, h + 2 * border), (255, 255, 255, 255)); card.paste(im, (border, border))
+    m = Image.new('L', card.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, card.width - 1, card.height - 1), 16, fill=255); card.putalpha(m)
+    pad = 40; out = Image.new('RGBA', (card.width + 2 * pad, card.height + 2 * pad), (0, 0, 0, 0))
+    sh = Image.new('RGBA', out.size, (0, 0, 0, 0)); sh.paste((0, 0, 0, 140), (pad + 8, pad + 14), m); sh = sh.filter(ImageFilter.GaussianBlur(14))
+    out.alpha_composite(sh); out.alpha_composite(card, (pad, pad))
+    return out.rotate(ang, resample=Image.BICUBIC, expand=True)
+
+
+def _ov(a, b):
+    return not (a[0] + a[2] <= b[0] or b[0] + b[2] <= a[0] or a[1] + a[3] <= b[1] or b[1] + b[3] <= a[1])
+def place_card(img, ang, idx, FB):
+    ih, iw = img.shape[:2]
+    if iw / ih < 1.25:  # вертикальную картинку обрезаем до 4:3, иначе над головой она слишком мелкая
+        nh = int(iw / 1.333); y0 = max(0, (ih - nh) // 2); img = img[y0:y0 + nh]; ih = nh
+    ar = iw / ih
+    if FB is None:
+        cw = int(min(760, 620 * ar)); pc = photo_card(img, cw, ang); return pc, (W - pc.width) // 2, 110
+    fx, fy, fw, fh = FB; fz = (fx - fw * 0.12, fy - fh * 0.45, fw * 1.24, fh * 1.75)  # лицо + лоб/волосы и подбородок
+    zones = []
+    top = fy - fh * 0.45 - 40
+    if top > 300: zones.append(('над', 60, 0, W - 120, top + 10))
+    zones.append(('лево', 30, 140, fz[0] - 50, 900))
+    zones.append(('право', fz[0] + fz[2] + 20, 140, W - (fz[0] + fz[2] + 20) - 30, 900))
+    best = None
+    for nm, zx, zy, zw, zh in zones:
+        if zw < 260 or zh < 260: continue
+        cw = int(min(760, zw - 90, (zh - 78) * ar))
+        if cw < 270: continue
+        pc = photo_card(img, cw, ang)
+        x = int(zx + (zw - pc.width) / 2); y = int(zy + max(0, (zh - pc.height) / 2)) if nm == 'над' else int(zy)
+        x = max(0, min(W - pc.width, x)); y = max(0, y)
+        if _ov((x + 40, y + 40, pc.width - 80, pc.height - 80), fz): continue
+        if best is None or pc.width * pc.height > best[0]: best = (pc.width * pc.height, pc, x, y, nm)
+    if best is None:
+        print('карточка: места нет, пропуск'); return None, 0, 0
+    print('карточка', best[4], best[1].size, (best[2], best[3])); return best[1], best[2], best[3]
+
+def strict_title(lines):
+    def parts(t):
+        out=[]
+        for w in t.split(' '):
+            col=(255,214,0) if re.search(r'\d',w) or w in ('€',) else (255,255,255)
+            out.append((w+' ',col))
+        out[-1]=(out[-1][0].rstrip(),out[-1][1]); return out
+    sz=[90,76]
+    while True:
+        im=text_layer([(parts(t),font(FONT9,sz[0] if i==0 else sz[1]),6,True) for i,t in enumerate(lines)],pad=30)
+        if im.width<=W-40 or sz[1]<36: return im
+        sz=[sz[0]-4,sz[1]-3]
+
+KEY = set(CFG.get("key", []))
+def sub_chunks(words):
+    ch = []; cur = []
+    for x in words:
+        cur.append(x)
+        txt = " ".join(c["w"] for c in cur)
+        if len(cur) >= 3 or len(txt) > 15 or re.search(r"[.,?!]$", x["w"]):
+            ch.append(cur); cur = []
+    if cur: ch.append(cur)
+    out = []
+    for i, c in enumerate(ch):
+        s = c[0]["s"]; e = ch[i + 1][0]["s"] if i + 1 < len(ch) and ch[i + 1][0]["s"] - c[-1]["e"] < 0.6 else c[-1]["e"] + 0.15
+        out.append((s, e, c))
+    return out
+
+F_SUB = font(FONT9, 74)
+def sub_layer(c):
+    parts = []
+    global F_SUB
+    for i, x in enumerate(c):
+        w = x["w"].strip(".,?!«»").replace("ё", "ё")
+        col = GOLD if w.lower() in KEY or re.match(r"^\d", w) else (255, 255, 255)
+        parts.append((w.upper() + (" " if i < len(c) - 1 else ""), col))
+    sz = 74
+    while True:
+        f = font(FONT9, sz); im = text_layer([(parts, f, 7, True)], pad=24)
+        if im.width <= 1010 or sz <= 50: break
+        sz -= 4
+    return rgba_from_pil(im)
+
+def sand_bg():
+    y = np.linspace(0, 1, H)[:, None, None]
+    a = np.array(SAND1[::-1], np.float32); b = np.array(SAND2[::-1], np.float32)
+    bg = (a * (1 - y) + b * y) * np.ones((1, W, 1), np.float32)
+    # мягкое золотое свечение сверху
+    yy, xx = np.mgrid[0:H, 0:W]; g = np.exp(-(((xx - W / 2) / 700) ** 2 + ((yy - 520) / 520) ** 2))[:, :, None]
+    bg = bg * (1 - 0.18 * g) + np.array([150, 205, 235], np.float32) * 0.18 * g
+    return bg.clip(0, 255).astype(np.uint8)
+
+def load_img(p):
+    im = cv2.imread(p); return cover(im)
+
+def main():
+    words = json.load(open(CFG["words"]))
+    import subs_mix
+    PHT = subs_mix.timed(words, KEY)
+    MIXY = [1420, 1380, 1460, 1400]
+    lay_cache = {}
+    sub_cache = {}
+    imgs = {k: load_img(v) for k, v in CFG["images"].items()}
+    imgs_raw = {k: cv2.imread(v) for k, v in CFG["images"].items()}
+    logo = Image.open(CFG["logo"]).convert("RGBA")
+    logo_s = rgba_from_pil(logo.resize((96, 96), Image.LANCZOS))
+    FB = face_box(CFG['body']); print('лицо',FB)
+    BIG = FB is not None and FB[2] > 220
+    T_BODY0, T_END0, T_TOTAL = CFG["body_start"], CFG["end_start"], CFG["total"]
+    # хук: заголовок
+    hl = strict_title([''.join(CFG['hook_title']).strip()]+CFG['hook_sub'])
+    hook_title = rgba_from_pil(hl)
+    # градиенты затемнения
+    grad = np.zeros((H, W, 1), np.float32)
+    yy = np.linspace(0, 1, H)[:, None, None]
+    grad_top = np.clip(1 - yy / 0.36, 0, 1) * 0.55
+    grad_bot = np.clip((yy - 0.6) / 0.4, 0, 1) * 0.6
+    gmul = (1 - np.maximum(grad_top, grad_bot)).astype(np.float32)
+    # окошко сайта
+    S = CFG["sait"]
+    card = Image.new("RGBA", (940, 250), (0, 0, 0, 0)); dc = ImageDraw.Draw(card)
+    dc.rounded_rectangle((6, 10, 934, 244), 36, fill=(0, 0, 0, 70)); card = card.filter(ImageFilter.GaussianBlur(6)); dc = ImageDraw.Draw(card)
+    dc.rounded_rectangle((0, 0, 928, 232), 34, fill=SAND1 + (250,), outline=GOLD + (255,), width=4)
+    card.alpha_composite(logo.resize((150, 150), Image.LANCZOS), (34, 41))
+    f1 = font(FONT9, 46); f2 = font(FONT8, 27)
+    while max(dc.textlength(ln, font=f1) for ln in S["lines"]) > 690 and f1.size > 30: f1 = font(FONT9, f1.size - 2)
+    yy0 = 46
+    for ln in S["lines"]:
+        dc.text((210, yy0), ln, font=f1, fill=NAVY + (255,)); yy0 += 56
+    dc.text((210, yy0 + 8), S["small"], font=f2, fill=(150, 112, 40, 255))
+    if S.get("img2"):
+        pim = Image.open(S["img2"]).convert("RGBA"); al = np.array(pim)[:, :, 3]
+        pim = pim.crop(Image.fromarray((al > 30).astype(np.uint8) * 255).getbbox())
+        pw = 860; ph = int(pim.height * pw / pim.width); card = pim.resize((pw, ph), Image.LANCZOS)
+    sait_l = rgba_from_pil(card)
+    sh_ = sait_l[1].shape[0]
+    def free_y(hh, cands):
+        if FB is None: return cands[0]
+        fx, fy, fw, fh = FB; m = 0.15
+        f0, f1 = fy - fh * m - fh * 0.35, fy + fh * (1 + m)
+        for yc in cands:
+            if yc + hh < f0 or yc > f1:
+                if not (yc < 1520 and yc + hh > 1330): return yc
+        return cands[-1]
+    SAIT_Y = free_y(sh_, [70, 45, 25, 560, 1000, 1560])
+    print('плашка y', SAIT_Y)
+    # концовка
+    eb = cv2.imread(CFG["images"][CFG["hook_imgs"][0][2]]); eb = cover(eb)
+    eh, ew = eb.shape[:2]; eb = eb[(eh - H) // 2:(eh - H) // 2 + H, (ew - W) // 2:(ew - W) // 2 + W]
+    endbg = (cv2.GaussianBlur(eb, (0, 0), 6).astype(np.float32) * 0.55).astype(np.uint8)
+    E = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    big = logo.resize((240, 240), Image.LANCZOS); E.alpha_composite(big, ((W - 240) // 2, 330))
+    de = ImageDraw.Draw(E)
+    def ctext(y, t, f, col):
+        while de.textlength(t, font=f) > W - 80 and f.size > 30: f = font(f.path, f.size - 2)
+        w = de.textlength(t, font=f); de.text(((W - w) / 2, y), t, font=f, fill=col + (255,), stroke_width=4, stroke_fill=(10, 10, 12, 255))
+    ctext(640, CFG["end"][0], font(FONT8, 48), (255, 255, 255))
+    subprocess.run(['python3','/home/claude/p4/plashka12.py',CFG["end"][1][0],CFG["end"][1][1],'/tmp/endpl.png'],check=True)
+    sb_ = Image.open('/tmp/endpl.png').convert('RGBA'); sb_ = sb_.resize((980, int(sb_.height * 980 / sb_.width)), Image.LANCZOS)
+    E.alpha_composite(sb_, ((W - sb_.width) // 2, 760))
+
+    end_l = rgba_from_pil(E)
+
+    body = subprocess.Popen(["ffmpeg", "-v", "error", "-i", CFG["body"], "-f", "rawvideo", "-pix_fmt", "bgr24", "-"], stdout=subprocess.PIPE)
+    BR = min(2900, int(22.5 * 8192 / T_TOTAL - 170))
+    enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                            "-i", CFG["audio"], "-filter_complex", f"[1:a]apad=whole_dur={T_TOTAL}[a]", "-map", "0:v", "-map", "[a]",
+                            "-c:v", "libx264", "-preset", "medium", "-b:v", f"{BR}k", "-maxrate", f"{BR*12//10}k", "-bufsize", "6000k", "-pix_fmt", "yuv420p",
+                            "-c:a", "aac", "-b:a", "192k", "-t", str(T_TOTAL), "-movflags", "+faststart", CFG["out"]], stdin=subprocess.PIPE)
+    last_body = None
+    OBL = cv2.resize(cv2.imread(CFG["oblozhka"]), (W, H), interpolation=cv2.INTER_AREA)
+    endfull = (endbg.astype(np.float32) * (1 - end_l[1]) + end_l[0] * end_l[1]).astype(np.uint8)
+    nfr = int(round(T_TOTAL * FPS))
+    def broll_at(t, lst):
+        for (a, b, k) in lst:
+            if a - 0.25 <= t <= b + 0.25:
+                al = min(1, (t - (a - 0.25)) / 0.25, ((b + 0.25) - t) / 0.25)
+                return k, max(0, min(1, al)), (t - a + 0.25) / (b - a + 0.5)
+        return None
+    for fi in range(nfr):
+        t = fi / FPS
+        SPLIT = False
+        if T_BODY0 - 0.0001 <= t < T_END0 + 0.4:
+            if t < T_END0 + 0.4 and (last_body is None or t >= T_BODY0):
+                raw = body.stdout.read(W * H * 3)
+                if raw and len(raw) == W * H * 3: last_body = np.frombuffer(raw, np.uint8).reshape(H, W, 3).copy()
+        if t < T_BODY0:
+            # хук: картинки на весь экран
+            cur = [x for x in CFG["hook_imgs"] if x[0] <= t < x[1] + 0.001] or [CFG["hook_imgs"][-1]]
+            a_, b_, k = cur[0]
+            if ('hk', k) not in sub_cache:
+                bgi = cover(imgs_raw[k]); bh, bw = bgi.shape[:2]; bgi = bgi[(bh - H) // 2:(bh - H) // 2 + H, (bw - W) // 2:(bw - W) // 2 + W]
+                bgi = (cv2.GaussianBlur(bgi, (0, 0), 25).astype(np.float32) * 0.55).astype(np.uint8)
+                ih_, iw_ = imgs_raw[k].shape[:2]; cw_ = int(min(960, 820 * iw_ / ih_)); pc = photo_card(imgs_raw[k], cw_, 0, border=8); L_ = rgba_from_pil(pc)
+                f0 = bgi.copy(); blit(f0, L_, (W - pc.width) // 2, 560 + max(0, (900 - pc.height) // 2)); sub_cache[('hk', k)] = f0
+            fr = sub_cache[('hk', k)].copy()
+            if t - a_ < 0.25 and CFG["hook_imgs"].index(cur[0]) > 0:
+                pk = CFG["hook_imgs"][CFG["hook_imgs"].index(cur[0]) - 1][2]
+                if ('hk', pk) in sub_cache: fr = cv2.addWeighted(sub_cache[('hk', pk)], 1 - (t - a_) / 0.25, fr, (t - a_) / 0.25, 0)
+            a_in = min(1, t / 0.35)
+            blit(fr, hook_title, (W - hook_title[1].shape[1]) // 2, int(200 + 30 * (1 - a_in)), a_in)
+        else:
+            fr = last_body.copy() if last_body is not None else np.zeros((H, W, 3), np.uint8)
+            if t < T_BODY0 + 0.2 and fi > 0:
+                pass
+            br = broll_at(t, CFG["broll"])
+            if br:
+                k, al, p = br
+                key_ = ('bc', k, CFG["broll"].index(next(x for x in CFG["broll"] if x[2] == k and x[0] - 0.3 <= t <= x[1] + 0.3)))
+                if key_ not in sub_cache:
+                    ang = [3, -3, 2.5, -2.5][key_[2] % 4]
+                    pc, x_, y_ = place_card(imgs_raw[k], ang, key_[2], FB)
+                    if pc is None: pc = Image.new('RGBA', (2, 2), (0, 0, 0, 0))
+                    sub_cache[key_] = (rgba_from_pil(pc), x_, y_)
+                L_, x_, y_ = sub_cache[key_]
+                sc_in = min(1, al)
+                blit(fr, L_, x_, int(y_ + 30 * (1 - sc_in)), al)
+        # окошко сайта
+        sa, sb = S["t"], S["t"] + S["dur"]
+        in_sait = sa <= t <= sb
+        if in_sait:
+            al = min(1, (t - sa) / 0.3, (sb - t) / 0.3)
+            blit(fr, sait_l, (W - sait_l[1].shape[1]) // 2, int(SAIT_Y - 40 * (1 - al)), al)
+        # логотип
+        if t < T_END0 and not in_sait and not (FB is not None and FB[0] + FB[2] > W - 200 and FB[1] < 220):
+            blit(fr, logo_s, W - 96 - 44, 70)
+        # субтитры «микс», как в основном монтаже
+        if t < T_END0:
+            for i, (s0, e0, ph) in enumerate(PHT):
+                if s0 <= t < e0:
+                    cur = max([k for k, w in enumerate(ph) if w['s'] <= t] or [0])
+                    k2 = (id(ph[0]), cur)
+                    if k2 not in lay_cache: lay_cache[k2] = rgba_from_pil(subs_mix.sub_mix(ph, i, cur, KEY))
+                    L = lay_cache[k2]
+                    blit(fr, L, (W - L[1].shape[1]) // 2, (min(1640, 1850 - L[1].shape[0]) if t < T_BODY0 else 1770 if SPLIT else min(1850 - L[1].shape[0], (min(1700, max(MIXY[i % 4], FB[1] + FB[3] + 150)) if BIG else MIXY[i % 4]))) if not (in_sait and SAIT_Y > 1200) else SAIT_Y - 110 - L[1].shape[0] // 2)
+                    break
+        # концовка
+        if t >= T_END0:
+            al = min(1, (t - T_END0) / 0.3)
+            ef = endfull
+            if al < 1:
+                sc = 0.96 + 0.04 * al
+                M = cv2.getRotationMatrix2D((W / 2, H / 2), 0, sc); ef2 = cv2.warpAffine(ef, M, (W, H), borderValue=(0,0,0))
+                fr = cv2.addWeighted(fr, 1 - al, ef2, al, 0)
+            else:
+                fr = ef
+        enc.stdin.write((OBL if fi < 4 else fr).tobytes())
+    enc.stdin.close(); enc.wait(); body.kill()
+    print("ok", CFG["out"])
+
+main()
