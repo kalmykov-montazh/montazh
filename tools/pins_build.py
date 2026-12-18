@@ -122,6 +122,42 @@ def wrap(draw, text, font, width):
 NEW_DESIGN = True
 VIEWS = ['vlc_20260221_173901.jpg', 'vlc_20260221_174113.jpg', 'vlc_20260221_173651.jpg', 'vlc_20260830_194703.jpg',
          'vlc_20260221_173827.jpg', 'vlc_20260830_210007.jpg']   # свои фото Евгения, без лиц
+# 18.12.2026: фото Евгения из «Брокер\\Посты\\Фото» (опись «_темы фото.json», 1 800+ снимков) по теме гайда.
+# Новое фото — уменьшить до 1300 px, положить в tools/pin_src и дописать имя в нужную тему
+FOTO = {
+    'more': ['f_a9.jpg', 'f_a10.jpg', 'f_a12.jpg', 'f_a37.jpg', 'f_a40.jpg', 'f_a43.jpg', 'f_a44.jpg', 'f_a45.jpg'],
+    'parom': ['f_a42.jpg', 'f_a40.jpg', 'f_a43.jpg'],
+    'mashina': ['f_a19.jpg', 'f_a16.jpg', 'f_a10.jpg', 'f_a43.jpg'],
+    'transport': ['f_a28.jpg', 'f_a29.jpg', 'f_a7.jpg', 'f_a6.jpg'],
+    'eda': ['f_a46.jpg', 'f_a12.jpg', 'f_b23.jpg'],
+    'rynok': ['f_a24.jpg', 'f_a35.jpg'],
+    'zhilyo': ['f_b11.jpg', 'f_b22.jpg', 'f_b23.jpg', 'f_b10.jpg', 'f_a17.jpg', 'f_a21.jpg'],
+    'dokumenty': ['f_b0.jpg', 'f_b21.jpg', 'f_b12.jpg', 'f_b16.jpg', 'f_a25.jpg'],
+    'ucheba': ['f_b3.jpg', 'f_b5.jpg', 'f_b45.jpg', 'f_b26.jpg'],
+    'gorod': ['f_b12.jpg', 'f_b16.jpg', 'f_b21.jpg', 'f_b24.jpg', 'f_b25.jpg', 'f_b30.jpg', 'f_b32.jpg', 'f_b35.jpg', 'f_b33.jpg', 'f_b36.jpg', 'f_a21.jpg', 'f_a25.jpg'],
+    'rozhdestvo': ['f_b19.jpg', 'f_b40.jpg', 'f_b18.jpg', 'f_b20.jpg', 'f_b33.jpg'],
+}
+TEMY = [   # первая подошедшая по адресу статьи
+    ('rozhdestvo', r'christmas|navidad|new-years|nochevieja|three-kings|reyes|rozhd|koroley|rasprodazhi'),
+    ('gorod', r'10-d'),
+    ('parom', r'ferry|parom|lodk'),
+    ('mashina', r'car-rental|coche|arenda-avto|avto-|driving|licen[cs]e|prava|canje|road-trip|mashin|mayachok'),
+    ('eda', r'albufera|paella'),
+    ('transport', r'airport|aeropuerto|aeroport|train|tren|metro|flight|vuelo|luggage|consigna|kamery'),
+    ('ucheba', r'spanish|espanol|ispansk|student|estudiante|ccse|degree|homolog|diplom|phrases|frases|camp|lager|shkol'),
+    ('zhilyo', r'rent|alquil|-piso-|^piso|kvartir|apartment|landlord|propietario|hozya|home|vivienda|zalog|zhil|gaid-arenda'),
+    ('dokumenty', r'nie-|arraigo|nacional|citizen|protec|zashchit|padron|propiska|90-180|residen|pmzh|chto-delat|moving|mudarse|pereezd|priehal|primeros|nachat|schet'),
+    ('rynok', r'cheap|barat|deshev|kupit-teh|odezhd|shopping|emergency|apagon|otklyuch'),
+    ('more', r'packing|maleta|veshchey|esim'),
+]
+def foto(slug, n):
+    th = next((t for t, rx in TEMY if re.search(rx, slug)), None)
+    pool = FOTO[th] if th else FOTO['gorod'] + VIEWS
+    if re.search(r'valencia|valensiya|city-of-arts|ciudad-artes', slug) and th in (None, 'zhilyo') and not re.search('arts|artes', slug): pool = FOTO['gorod'] + VIEWS[:3]
+    if re.search(r'city-of-arts|ciudad-artes', slug): pool = VIEWS[:3] + VIEWS[4:5]
+    h = int(hashlib.md5(slug.encode()).hexdigest(), 16)
+    return ROOT / 'tools' / 'pin_src' / pool[(h + n) % len(pool)]
+
 SPECIAL = {
     'valencia-in-3-days-itinerary': ('route', 'Valencia', 'in 3 Days', 'Walking route, food and prices',
         [('Day 1', 'Old town'), ('Day 2', 'City of Arts and beach'), ('Day 3', 'Albufera')]),
@@ -166,7 +202,7 @@ def new_pin(slug, title, desc, src, out, n=0):
     import pin_tpl as T
     sp = SPECIAL.get(slug)
     if sp:
-        src = ROOT / 'tools' / 'pin_src' / VIEWS[(int(hashlib.md5(slug.encode()).hexdigest(), 16) + n) % len(VIEWS)]
+        src = foto(slug, n)
         im = T.route(src, *sp[1:]) if sp[0] == 'route' else T.checklist(src, *sp[1:], center=(.5, .5))
     else:
         h = int(hashlib.md5(f'{slug}{n}'.encode()).hexdigest(), 16)
@@ -217,7 +253,7 @@ def pin_row(key, it, v, pool, when):
         if src is None:
             h = int(hashlib.md5((it['slug'] + str(v)).encode()).hexdigest(), 16)
             if NEW_DESIGN and key != 'news':      # к гайдам — свои фото Валенсии, чужие по теме картинки новостей не берём
-                src = ROOT / 'tools' / 'pin_src' / VIEWS[(int(hashlib.md5(it['slug'].encode()).hexdigest(), 16) + v) % len(VIEWS)]
+                src = foto(it['slug'], v)
             else: src = pool[h % len(pool)]
         try:
             new_pin(it['slug'], it['title'], it['desc'], src, out, v) if NEW_DESIGN else make_pin(it['title'], src, out)
