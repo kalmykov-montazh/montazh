@@ -1,17 +1,44 @@
 {
- "obnovleno": "2026-12-18T08:31Z",
+ "obnovleno": "2026-12-18T08:51Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "EFE: 0 подходящих из 0 свежих",
-  "RTVE: 0 подходящих из 100 свежих",
-  "El País: 2 подходящих из 8 свежих",
-  "El Mundo: 1 подходящих из 4 свежих",
-  "20minutos: 3 подходящих из 16 свежих",
+  "EFE: 2 подходящих из 18 свежих",
+  "RTVE: 0 подходящих из 54 свежих",
+  "El País: 2 подходящих из 9 свежих",
+  "El Mundo: 3 подходящих из 7 свежих",
+  "20minutos: 4 подходящих из 13 свежих",
   "Europa Press: 0 подходящих из 4 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "La firma de hipotecas cae casi un 20 % en octubre, hasta las 41.626 operaciones - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "El País"
+   ],
+   "pervoe": "2026-12-18T08:11Z",
+   "poslednee": "2026-12-18T08:14Z",
+   "ssylki": [
+    "https://elpais.com/economia/vivienda/2026-12-18/la-firma-de-hipotecas-cae-un-20-en-octubre-y-confirma-el-frenazo-del-mercado-inmobiliario.html",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFVuYURFeDNOQzVvTE1XWkNNYUdHY0pPdlNVcmRpbjM5eG4yQnVfNk5McGtZVm5VUVBxS282S0VDbkZWT3Y4bmtlZEIxTzNENEM0cURlUm9IOXZja1gyRjF4Mm11S2JCZm9kVS05ZVRpTHlOSjhBd3dTMnRnWXhOdzdzdVlmT3BaZDN2RWNHd2loMkw3RC03cmstWnBIQQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "La firma de hipotecas cae un 20% en octubre y confirma el frenazo del mercado inmobiliario",
+     "ssylka": "https://elpais.com/economia/vivienda/2026-12-18/la-firma-de-hipotecas-cae-un-20-en-octubre-y-confirma-el-frenazo-del-mercado-inmobiliario.html",
+     "vremya": "2026-12-18T08:11Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La firma de hipotecas cae casi un 20 % en octubre, hasta las 41.626 operaciones - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFVuYURFeDNOQzVvTE1XWkNNYUdHY0pPdlNVcmRpbjM5eG4yQnVfNk5McGtZVm5VUVBxS282S0VDbkZWT3Y4bmtlZEIxTzNENEM0cURlUm9IOXZja1gyRjF4Mm11S2JCZm9kVS05ZVRpTHlOSjhBd3dTMnRnWXhOdzdzdVlmT3BaZDN2RWNHd2loMkw3RC03cmstWnBIQQ?oc=5",
+     "vremya": "2026-12-18T08:14Z"
+    }
+   ]
+  },
   {
    "tema": "Al menos tres muertos y ocho heridos en Lugansk por un ataque ucraniano a un monovolumen - EFE - Agencia de noticias",
    "izdaniy": 2,
@@ -41,22 +68,62 @@
    ]
   },
   {
-   "tema": "La firma de hipotecas cae un 20% en octubre y confirma el frenazo del mercado inmobiliario",
+   "tema": "Las hipotecas sobre viviendas se desploman un 19,6% en octubre y rompen con dos meses de ascensos",
    "izdaniy": 1,
    "izdaniya": [
-    "El País"
+    "20minutos"
    ],
-   "pervoe": "2026-12-18T08:11Z",
-   "poslednee": "2026-12-18T08:11Z",
+   "pervoe": "2026-12-18T08:39Z",
+   "poslednee": "2026-12-18T08:39Z",
    "ssylki": [
-    "https://elpais.com/economia/vivienda/2026-12-18/la-firma-de-hipotecas-cae-un-20-en-octubre-y-confirma-el-frenazo-del-mercado-inmobiliario.html"
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-hipotecas-sobre-viviendas-se-desploman-un-19-6-octubre-rompen-con-dos-meses-ascensos_7075147_0.html"
    ],
    "zametki": [
     {
-     "izd": "El País",
-     "zagolovok": "La firma de hipotecas cae un 20% en octubre y confirma el frenazo del mercado inmobiliario",
-     "ssylka": "https://elpais.com/economia/vivienda/2026-12-18/la-firma-de-hipotecas-cae-un-20-en-octubre-y-confirma-el-frenazo-del-mercado-inmobiliario.html",
-     "vremya": "2026-12-18T08:11Z"
+     "izd": "20minutos",
+     "zagolovok": "Las hipotecas sobre viviendas se desploman un 19,6% en octubre y rompen con dos meses de ascensos",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-hipotecas-sobre-viviendas-se-desploman-un-19-6-octubre-rompen-con-dos-meses-ascensos_7075147_0.html",
+     "vremya": "2026-12-18T08:39Z"
+    }
+   ]
+  },
+  {
+   "tema": "La patronal del alquiler vacacional acusa al exdirector de Turismo de dividir a la sociedad canaria - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-18T08:34Z",
+   "poslednee": "2026-12-18T08:34Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdllhVnpnSFJmbzNRT1NNdUdFaVlNUmFkallLaVJiYzFZQUQ0dV9qdG1vbmxZc3hXX01GRkFYMEg0M2dyNkt2UUVjODlpYVoxd2s3dVVlR0RlOURzMjk5UEZ4R3pmbU9paVd4YldrcWZsN1MtaVVTN09mb0RZRVBJNEdLQzY1R09DNE84alZobHdXc2JESTZZWVJwd0lEWDN4ZzdrM1BkZkVvc0xLc3ZmNTdsek1iOURnOHdrUzRreFRrcG12TUs4Mk5HV3ZXX1pERUE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La patronal del alquiler vacacional acusa al exdirector de Turismo de dividir a la sociedad canaria - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdllhVnpnSFJmbzNRT1NNdUdFaVlNUmFkallLaVJiYzFZQUQ0dV9qdG1vbmxZc3hXX01GRkFYMEg0M2dyNkt2UUVjODlpYVoxd2s3dVVlR0RlOURzMjk5UEZ4R3pmbU9paVd4YldrcWZsN1MtaVVTN09mb0RZRVBJNEdLQzY1R09DNE84alZobHdXc2JESTZZWVJwd0lEWDN4ZzdrM1BkZkVvc0xLc3ZmNTdsek1iOURnOHdrUzRreFRrcG12TUs4Mk5HV3ZXX1pERUE?oc=5",
+     "vremya": "2026-12-18T08:34Z"
+    }
+   ]
+  },
+  {
+   "tema": "\"Necesitamos información para el Consejo Europeo, España se juega mucho\": el PP no plantará al Gobierno aunque indulte a García Ortiz",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-18T08:29Z",
+   "poslednee": "2026-12-18T08:29Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/17/6b244fbbfdddff314f8b45a7.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "\"Necesitamos información para el Consejo Europeo, España se juega mucho\": el PP no plantará al Gobierno aunque indulte a García Ortiz",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/17/6b244fbbfdddff314f8b45a7.html",
+     "vremya": "2026-12-18T08:29Z"
     }
    ]
   },
