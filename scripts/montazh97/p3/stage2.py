@@ -1,7 +1,8 @@
 # cfg для compose.py из in.json + times.json + words_final.json. python3 stage2.py v97
 import json, sys
-import kartochki
+import kartochki, rovno
 d=sys.argv[1]; IN=json.load(open(f'{d}/in.json')); T=json.load(open(f'{d}/times.json')); W=json.load(open(f'{d}/words_final.json'))
+if rovno.fix(W): json.dump(W,open(f'{d}/words_final.json','w'),ensure_ascii=False); print('время слов выровнено')
 B=[w for w in W if not w.get('hook')]
 T0,TE=T['body_start'],T['end_start']
 hd=T0; k=len(IN['hook_imgs']); step=hd/k
