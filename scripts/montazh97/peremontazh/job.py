@@ -12,6 +12,7 @@ for k in('hook','end'):
 def sp(f):
     _,d=rezy.load(f); g=np.where(np.convolve(d>-42,np.ones(5),'same')>=3)[0]; return d,g[0]/100,g[-1]/100
 d,a,b=sp(f'{v}/hook.wav'); hs=[float(round(max(0,a-.06),2)),float(round(min(len(d)/100,b+.1),2))]
+hs=s.get('hs',hs)  # точный рез хука из spec
 d,a,_=sp(f'{v}/end.wav')
 sh('python3','/home/claude/words.py',f'{v}/end.wav')
 W=json.load(open(f'{v}/end_w.json')); ki=[i for i,x in enumerate(W) if x[0].lower().startswith('сайт')][-1]; k=W[ki]
