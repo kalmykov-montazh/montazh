@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-18T14:35Z",
+ "obnovleno": "2026-12-18T14:55Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 35 свежих",
-  "RTVE: 2 подходящих из 100 свежих",
-  "El País: 3 подходящих из 19 свежих",
-  "El Mundo: 2 подходящих из 13 свежих",
-  "20minutos: 1 подходящих из 33 свежих",
-  "Europa Press: 2 подходящих из 9 свежих",
+  "EFE: 2 подходящих из 33 свежих",
+  "RTVE: 2 подходящих из 98 свежих",
+  "El País: 3 подходящих из 17 свежих",
+  "El Mundo: 1 подходящих из 10 свежих",
+  "20minutos: 3 подходящих из 32 свежих",
+  "Europa Press: 1 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -309,6 +309,46 @@
      "zagolovok": "Sin coches y ahora sin trenes: un ataque ucraniano corta el tráfico en el puente de Crimea",
      "ssylka": "https://www.elmundo.es/internacional/2026/12/18/6b252981e4d4d80a0c8b4594.html",
      "vremya": "2026-12-18T12:39Z"
+    }
+   ]
+  },
+  {
+   "tema": "José Manuel perdió 20 décimos de Lotería de Navidad... y pide ayuda para encontrarlos: \"Se esfumaron como por arte de magia\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-18T14:45Z",
+   "poslednee": "2026-12-18T14:45Z",
+   "ssylki": [
+    "https://www.20minutos.es/galicia/jose-manuel-perdio-20-decimos-loteria-ahora-pide-ayuda-para-recuperarlos-se-esfumaron-como-por-arte-magia_7075368_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "José Manuel perdió 20 décimos de Lotería de Navidad... y pide ayuda para encontrarlos: \"Se esfumaron como por arte de magia\"",
+     "ssylka": "https://www.20minutos.es/galicia/jose-manuel-perdio-20-decimos-loteria-ahora-pide-ayuda-para-recuperarlos-se-esfumaron-como-por-arte-magia_7075368_0.html",
+     "vremya": "2026-12-18T14:45Z"
+    }
+   ]
+  },
+  {
+   "tema": "Alertan de la presencia de semillas tóxicas en el pollo a las cinco pimientas que vende un supermercado",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-18T14:42Z",
+   "poslednee": "2026-12-18T14:42Z",
+   "ssylki": [
+    "https://www.20minutos.es/salud/consumo-alerta-presencia-semillas-toxicas-pollo-las-cinco-pimientas-que-vende-un-supermercado_7075413_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Alertan de la presencia de semillas tóxicas en el pollo a las cinco pimientas que vende un supermercado",
+     "ssylka": "https://www.20minutos.es/salud/consumo-alerta-presencia-semillas-toxicas-pollo-las-cinco-pimientas-que-vende-un-supermercado_7075413_0.html",
+     "vremya": "2026-12-18T14:42Z"
     }
    ]
   },
@@ -978,46 +1018,6 @@
      "zagolovok": "Mercadona subirá el sueldo a sus trabajadores un 6,5% y le añadirá el aumento de la inflación de cierre de año",
      "ssylka": "https://www.20minutos.es/lainformacion/empresas/mercadona-subira-sueldo-sus-trabajadores-un-6-5-le-anadira-aumento-inflacion-cierre-ano_7074836_0.html",
      "vremya": "2026-12-18T09:01Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los representantes del PSOE en Melilla recogen sus credenciales tras el rechazo a repetir las elecciones - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T08:47Z",
-   "poslednee": "2026-12-18T08:47Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcFRma0V6by1hanBFWHI3NUc5Y2thNUMxc2MzT3pndzhDRmtEalFHNWtrbTZFT1VsR3NZYzlQbjJMT29GR2VZdVlJcTFGRC1yOG9hQ3oxZGEtWnBQYnBESnBSVWxBVThsT0FLSEZFWml0QktFY2lfMldKQWt1MVI0OVc3RUxxMzZ0cGxiWHVMNTlHR0x6b2hBN3BUdEtPZ2czWDNncEt4OEQtN1RUcTY5dzdTMWxiRFUyWnkydWkyamRCekFPWXBYU2ltaVRCQQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Los representantes del PSOE en Melilla recogen sus credenciales tras el rechazo a repetir las elecciones - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcFRma0V6by1hanBFWHI3NUc5Y2thNUMxc2MzT3pndzhDRmtEalFHNWtrbTZFT1VsR3NZYzlQbjJMT29GR2VZdVlJcTFGRC1yOG9hQ3oxZGEtWnBQYnBESnBSVWxBVThsT0FLSEZFWml0QktFY2lfMldKQWt1MVI0OVc3RUxxMzZ0cGxiWHVMNTlHR0x6b2hBN3BUdEtPZ2czWDNncEt4OEQtN1RUcTY5dzdTMWxiRFUyWnkydWkyamRCekFPWXBYU2ltaVRCQQ?oc=5",
-     "vremya": "2026-12-18T08:47Z"
-    }
-   ]
-  },
-  {
-   "tema": "Las hipotecas sobre viviendas se desploman un 19,6% en octubre y rompen con dos meses de ascensos",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-18T08:39Z",
-   "poslednee": "2026-12-18T08:39Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-hipotecas-sobre-viviendas-se-desploman-un-19-6-octubre-rompen-con-dos-meses-ascensos_7075147_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Las hipotecas sobre viviendas se desploman un 19,6% en octubre y rompen con dos meses de ascensos",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-hipotecas-sobre-viviendas-se-desploman-un-19-6-octubre-rompen-con-dos-meses-ascensos_7075147_0.html",
-     "vremya": "2026-12-18T08:39Z"
     }
    ]
   }
