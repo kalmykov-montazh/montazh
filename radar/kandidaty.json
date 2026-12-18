@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-18T16:16Z",
+ "obnovleno": "2026-12-18T16:37Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 24 свежих",
-  "RTVE: 4 подходящих из 100 свежих",
-  "El País: 2 подходящих из 13 свежих",
+  "EFE: 3 подходящих из 22 свежих",
+  "RTVE: 5 подходящих из 100 свежих",
+  "El País: 2 подходящих из 10 свежих",
   "El Mundo: 0 подходящих из 8 свежих",
-  "20minutos: 6 подходящих из 29 свежих",
+  "20minutos: 6 подходящих из 31 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
@@ -135,17 +135,18 @@
    ]
   },
   {
-   "tema": "Consumo amplía la alerta sanitaria por la presencia de semillas tóxicas en un pollo envasado, en pimienta rosa y en una mezcla de Brasil",
+   "tema": "Alertan de la presencia de semillas \"altamente tóxicas\" en lotes de pimienta y un plato de un supermercado",
    "izdaniy": 2,
    "izdaniya": [
     "20minutos",
     "El País"
    ],
    "pervoe": "2026-12-18T14:42Z",
-   "poslednee": "2026-12-18T16:00Z",
+   "poslednee": "2026-12-18T16:14Z",
    "ssylki": [
     "https://www.20minutos.es/salud/consumo-alerta-presencia-semillas-toxicas-pollo-las-cinco-pimientas-que-vende-un-supermercado_7075413_0.html",
-    "https://elpais.com/sociedad/2026-12-18/consumo-amplia-la-alerta-sanitaria-por-la-presencia-de-semillas-toxicas-en-un-pollo-envasado-en-pimienta-rosa-y-en-una-mezcla-de-brasil.html"
+    "https://elpais.com/sociedad/2026-12-18/consumo-amplia-la-alerta-sanitaria-por-la-presencia-de-semillas-toxicas-en-un-pollo-envasado-en-pimienta-rosa-y-en-una-mezcla-de-brasil.html",
+    "https://www.20minutos.es/salud/alertan-presencia-semillas-altamente-toxicas-lotes-pimienta-un-plato-que-vende-un-supermercado_7075472_0.html"
    ],
    "zametki": [
     {
@@ -159,6 +160,12 @@
      "zagolovok": "Consumo amplía la alerta sanitaria por la presencia de semillas tóxicas en un pollo envasado, en pimienta rosa y en una mezcla de Brasil",
      "ssylka": "https://elpais.com/sociedad/2026-12-18/consumo-amplia-la-alerta-sanitaria-por-la-presencia-de-semillas-toxicas-en-un-pollo-envasado-en-pimienta-rosa-y-en-una-mezcla-de-brasil.html",
      "vremya": "2026-12-18T16:00Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Alertan de la presencia de semillas \"altamente tóxicas\" en lotes de pimienta y un plato de un supermercado",
+     "ssylka": "https://www.20minutos.es/salud/alertan-presencia-semillas-altamente-toxicas-lotes-pimienta-un-plato-que-vende-un-supermercado_7075472_0.html",
+     "vremya": "2026-12-18T16:14Z"
     }
    ]
   },
@@ -226,6 +233,33 @@
    ]
   },
   {
+   "tema": "15.000 operaciones menos en Euskadi por las huelgas en Osakidetza - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-18T13:35Z",
+   "poslednee": "2026-12-18T16:33Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFVuYURFeDNOQzVvTE1XWkNNYUdHY0pPdlNVcmRpbjM5eG4yQnVfNk5McGtZVm5VUVBxS282S0VDbkZWT3Y4bmtlZEIxTzNENEM0cURlUm9IOXZja1gyRjF4Mm11S2JCZm9kVS05ZVRpTHlOSjhBd3dTMnRnWXhOdzdzdVlmT3BaZDN2RWNHd2loMkw3RC03cmstWnBIQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxeXdpMXdicVVJOEkyREg5SVl0Q2xnYlVmTkxDN3NTYjhVSGFpekswTHhjRzRjRENxUlhYSlR4eEtoS2xBT2VwbEFMNDRMWVI4aTVxcTJXczhGOUgyUWhldFBfdnVuRXVHLTcw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La firma de hipotecas cae casi un 20 % en octubre, hasta las 41.626 operaciones - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFVuYURFeDNOQzVvTE1XWkNNYUdHY0pPdlNVcmRpbjM5eG4yQnVfNk5McGtZVm5VUVBxS282S0VDbkZWT3Y4bmtlZEIxTzNENEM0cURlUm9IOXZja1gyRjF4Mm11S2JCZm9kVS05ZVRpTHlOSjhBd3dTMnRnWXhOdzdzdVlmT3BaZDN2RWNHd2loMkw3RC03cmstWnBIQQ?oc=5",
+     "vremya": "2026-12-18T13:35Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "15.000 operaciones menos en Euskadi por las huelgas en Osakidetza - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxeXdpMXdicVVJOEkyREg5SVl0Q2xnYlVmTkxDN3NTYjhVSGFpekswTHhjRzRjRENxUlhYSlR4eEtoS2xBT2VwbEFMNDRMWVI4aTVxcTJXczhGOUgyUWhldFBfdnVuRXVHLTcw?oc=5",
+     "vremya": "2026-12-18T16:33Z"
+    }
+   ]
+  },
+  {
    "tema": "Una tenista serbia, sancionada con 18 años de inhabilitación y una multa de 70.000 dólares por \"amañar sus partidos\"",
    "izdaniy": 1,
    "izdaniya": [
@@ -242,6 +276,26 @@
      "zagolovok": "Una tenista serbia, sancionada con 18 años de inhabilitación y una multa de 70.000 dólares por \"amañar sus partidos\"",
      "ssylka": "https://www.20minutos.es/deportes/tenis/una-tenista-serbia-sancionada-con-18-anos-inhabilitacion-una-multa-70-000-dolares-por-amanar-sus-partidos_7075466_0.html",
      "vremya": "2026-12-18T16:01Z"
+    }
+   ]
+  },
+  {
+   "tema": "💥 Elisa Mouliaà niega las acusaciones tras ser denunciada por allanamiento de un piso de lujo en Madrid. - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-18T15:58Z",
+   "poslednee": "2026-12-18T15:58Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOajhSUkthbzh3LTNWZmYzdXdsNFl5UjgxaEVadXlnNmZWcVhMc0xTbHFyS1VYZDdDTDFOc2h0eEtQWjRBZXdoQ0lZMVNNVEZPNUZNelhvT0g3OGFPYkEtbTRsVUxSR2d0dlBzZldpRG9TMlJrZkZJLXM1VnVORldfY01xcXY4Zl9I?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "💥 Elisa Mouliaà niega las acusaciones tras ser denunciada por allanamiento de un piso de lujo en Madrid. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOajhSUkthbzh3LTNWZmYzdXdsNFl5UjgxaEVadXlnNmZWcVhMc0xTbHFyS1VYZDdDTDFOc2h0eEtQWjRBZXdoQ0lZMVNNVEZPNUZNelhvT0g3OGFPYkEtbTRsVUxSR2d0dlBzZldpRG9TMlJrZkZJLXM1VnVORldfY01xcXY4Zl9I?oc=5",
+     "vremya": "2026-12-18T15:58Z"
     }
    ]
   },
@@ -445,19 +499,12 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-18T10:18Z",
+   "pervoe": "2026-12-18T14:30Z",
    "poslednee": "2026-12-18T14:30Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxORzBxSWtNVjJ6WkpXMFZnYmZJUmFsZmRhZ21XaVA1Zm9SRmlUZ0dRd0tLQzM0TEJ4cGpPU3NnbkVKZTVDRkZrcFlORzA2Y1FVUkdaRHpfZFl6bkFCdWVGUnFNaGRweS1JRTFqRnd1ZlNmMGdPU21BdkI3b2g2N003QWhIV192MmUxZ2pVSXZqc0w?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxORmJUai1tcUY0Q0Q5ZmluZXJMdUlTVlJqbVVPV3Bsc1ZzQ2lqR25fUzJnei1pemZYTEhyU2FiTWVOeXh2M1F3amhha1NKLXVLQ2JhT0RNYnVaY3gzM1lPbEMzMnEta2M4ZDQwSERidFlNb0N2SW41cXNmSzNKS3hiUXQtWXQ?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La Aemet prevé un «temporal extraordinario» este fin de semana por la borrasca Diana - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORzBxSWtNVjJ6WkpXMFZnYmZJUmFsZmRhZ21XaVA1Zm9SRmlUZ0dRd0tLQzM0TEJ4cGpPU3NnbkVKZTVDRkZrcFlORzA2Y1FVUkdaRHpfZFl6bkFCdWVGUnFNaGRweS1JRTFqRnd1ZlNmMGdPU21BdkI3b2g2N003QWhIV192MmUxZ2pVSXZqc0w?oc=5",
-     "vremya": "2026-12-18T10:18Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Borrasca Diane trae nieve y gran temporal el fin de semana, previo a una Navidad estable - EFE - Agencia de noticias",
@@ -563,26 +610,6 @@
      "zagolovok": "🔸El juez Santiago Pedraz, de la Audiencia Nacional, ha abierto diligencias de investigación penal por presuntas irregularidades en la tramitación de nacionalidades de la \"ley de nietos\" en el Consulado de España en Ciudad de México tras la denuncia de Iu - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQZjZCQVpqNGxaeW1GNE03aDZWNXRaZGpTUEI1WW5mNG1fYTNCbk1hVmlSTHRVQ2p3NldMZzQ1Q3RSRy1XVElCbkM5NzFZOXMxWGJvSDdrZmdmV0tFTHplZjVWT2ZoWEQtZlZfdEZ6MFNKS3RaSFhBcldZSUZBa0QzM0hWbC1hVXJLb3o2N19sY0RaX2U0elV6Zzhaa1dsQVBfazlhQjBHRnBCQmhRMW9ETy1ZbFMtQ3VMbnVscDNFbFlRREF1N3pUdHdZRm9pbzhlR2dCN2QzQzlIanRISnJISjg0OUJ0VkFmMURLNFlNMXNMamRDUXp6UjRzY2lSNWRfb24yV0JiVk1KZjgxOEtEdHRoYVVVbnJDSUVvOUFvbUFKSmJoQmFoUVowSGtHeTFYdWpiMkJqNjBtZk1qdnFlSWZOcTdjZl9Cc05FcGFySC1fZw?oc=5",
      "vremya": "2026-12-18T13:36Z"
-    }
-   ]
-  },
-  {
-   "tema": "La firma de hipotecas cae casi un 20 % en octubre, hasta las 41.626 operaciones - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-18T13:35Z",
-   "poslednee": "2026-12-18T13:35Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFVuYURFeDNOQzVvTE1XWkNNYUdHY0pPdlNVcmRpbjM5eG4yQnVfNk5McGtZVm5VUVBxS282S0VDbkZWT3Y4bmtlZEIxTzNENEM0cURlUm9IOXZja1gyRjF4Mm11S2JCZm9kVS05ZVRpTHlOSjhBd3dTMnRnWXhOdzdzdVlmT3BaZDN2RWNHd2loMkw3RC03cmstWnBIQQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La firma de hipotecas cae casi un 20 % en octubre, hasta las 41.626 operaciones - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFVuYURFeDNOQzVvTE1XWkNNYUdHY0pPdlNVcmRpbjM5eG4yQnVfNk5McGtZVm5VUVBxS282S0VDbkZWT3Y4bmtlZEIxTzNENEM0cURlUm9IOXZja1gyRjF4Mm11S2JCZm9kVS05ZVRpTHlOSjhBd3dTMnRnWXhOdzdzdVlmT3BaZDN2RWNHd2loMkw3RC03cmstWnBIQQ?oc=5",
-     "vremya": "2026-12-18T13:35Z"
     }
    ]
   },
@@ -884,66 +911,6 @@
      "zagolovok": "El Banco de España revisa al alza el déficit público de 2026 por las últimas medidas electorales del Gobierno",
      "ssylka": "https://www.elmundo.es/economia/2026/12/18/6b242370fc6c83b5578b45ab.html",
      "vremya": "2026-12-18T11:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Asociación Punto Omega alerta sobre la presión estética y el algoritmo en su short de #ClickConSentido - EFE Comunica",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-18T10:30Z",
-   "poslednee": "2026-12-18T10:30Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX2xsSndIbzhBMlBPX2ZGbGtIc2VobjktVjMzM0lkUThWM1R0QzA0bWNibk1MeE5GUkNoZnVXLU5MZ2hIcUFSYW5RM1JWQlZCQXV4X2FvWFB5UG1LWE9OeW1TNkNQcDFEN1RRYWhUMThwVUc4S0JFV1dzcF9JZldhQU83ZHBfSXZvVDkxaUgwVTkxQjJqUVVYZmo4Y3Q2cjI0VEFKeHZJS1BWNEtmWFp1UDJiemFYSTJ1UUNLQ003ZG9vbUZnZ1pJSWJ3?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Asociación Punto Omega alerta sobre la presión estética y el algoritmo en su short de #ClickConSentido - EFE Comunica",
-     "ssylka": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX2xsSndIbzhBMlBPX2ZGbGtIc2VobjktVjMzM0lkUThWM1R0QzA0bWNibk1MeE5GUkNoZnVXLU5MZ2hIcUFSYW5RM1JWQlZCQXV4X2FvWFB5UG1LWE9OeW1TNkNQcDFEN1RRYWhUMThwVUc4S0JFV1dzcF9JZldhQU83ZHBfSXZvVDkxaUgwVTkxQjJqUVVYZmo4Y3Q2cjI0VEFKeHZJS1BWNEtmWFp1UDJiemFYSTJ1UUNLQ003ZG9vbUZnZ1pJSWJ3?oc=5",
-     "vremya": "2026-12-18T10:30Z"
-    }
-   ]
-  },
-  {
-   "tema": "🔸Los negociadores del Gobierno en funciones, PP y Vox cierran una primera reunión \"cordial y productiva\" y acuerdan volver a verse el martes. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T10:26Z",
-   "poslednee": "2026-12-18T10:26Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMioAJBVV95cUxOMTZ4MXdSQlFGbmJYcjQ4NnBFSFV4UnI2MWcxSTdmcXR6VE5VVjM4MDhRM1p5UHF1Ti1yNl9mYXI5RExzaHVkWWVIbHVfMXltYVVVZC05bHktU1lDSWdxRjRWbnRfc0owR3BTclVkSVBBcF9NdGZEbXpYYmp1ajJybHBNdXlQV1dqMzhKY3NicDJIYkwwaGVaMVVkZHZBRzdIYk92dGtJM3BUajVOTjlyY2FQR0Y4dTJia0R2eER0ZC1OcTAxTUotdExFbFFvY2R3eGRCYV9lb0djbjVkQmNpeVdzcHdUMzNwcF9Ram50SHJHOE5yRWU4SUlJMTFoT2JEOHY3QV8zQXpObkR2aDI0blhRQ3BnRkc1bnNiRFdRTzA?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔸Los negociadores del Gobierno en funciones, PP y Vox cierran una primera reunión \"cordial y productiva\" y acuerdan volver a verse el martes. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOMTZ4MXdSQlFGbmJYcjQ4NnBFSFV4UnI2MWcxSTdmcXR6VE5VVjM4MDhRM1p5UHF1Ti1yNl9mYXI5RExzaHVkWWVIbHVfMXltYVVVZC05bHktU1lDSWdxRjRWbnRfc0owR3BTclVkSVBBcF9NdGZEbXpYYmp1ajJybHBNdXlQV1dqMzhKY3NicDJIYkwwaGVaMVVkZHZBRzdIYk92dGtJM3BUajVOTjlyY2FQR0Y4dTJia0R2eER0ZC1OcTAxTUotdExFbFFvY2R3eGRCYV9lb0djbjVkQmNpeVdzcHdUMzNwcF9Ram50SHJHOE5yRWU4SUlJMTFoT2JEOHY3QV8zQXpObkR2aDI0blhRQ3BnRkc1bnNiRFdRTzA?oc=5",
-     "vremya": "2026-12-18T10:26Z"
-    }
-   ]
-  },
-  {
-   "tema": "🤔 ¿Por qué el cantante niega que le asaltaran violentamente? - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T10:23Z",
-   "poslednee": "2026-12-18T10:23Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uRThnVmhPMk5ndXd3ZFVNamRwbnJ1NzlpYURVZXBRRmJ6LVpRd200ZzhRc3RtX2xlNTdmYU5yeW16TE1zU2Qybm1sZnZzNV9jd1l3RzhMem00SllOWDVLdTBlRm5WX0NkYWFFTnVGaXY1cFdaVU9iT1hNT3ZaamM?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🤔 ¿Por qué el cantante niega que le asaltaran violentamente? - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uRThnVmhPMk5ndXd3ZFVNamRwbnJ1NzlpYURVZXBRRmJ6LVpRd200ZzhRc3RtX2xlNTdmYU5yeW16TE1zU2Qybm1sZnZzNV9jd1l3RzhMem00SllOWDVLdTBlRm5WX0NkYWFFTnVGaXY1cFdaVU9iT1hNT3ZaamM?oc=5",
-     "vremya": "2026-12-18T10:23Z"
     }
    ]
   }
