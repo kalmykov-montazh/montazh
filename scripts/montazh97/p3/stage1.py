@@ -47,14 +47,14 @@ def lufs(src,a=None,b=None,tempo=False):
     import re as _re
     m=_re.findall(r'I:\s+(-?[\d.]+) LUFS',r); return float(m[-1]) if m else -20.0
 TGT=-16.0
-GH=TGT-lufs(f'{d}/hook.mp4',h0,h1,True); GB=TGT-lufs(f'{d}/o48.wav'); GE=TGT-lufs(f'{d}/end.mp4',e0,e1,True)
+NH=IN.get('nohook'); GH=0 if NH else TGT-lufs(f'{d}/hook.mp4',h0,h1,True); GB=TGT-lufs(f'{d}/o48.wav'); GE=TGT-lufs(f'{d}/end.mp4',e0,e1,True)
 print('громкость: хук',round(GH,1),'тело',round(GB,1),'концовка',round(GE,1))
-G=0.10; f=[]; labs=['[h]']
-f.append(f"[1:a]atrim={h0}:{h1},asetpts=PTS-STARTPTS,atempo=1.2,volume={GH:.2f}dB,aformat=sample_rates=48000:channel_layouts=mono,afade=t=in:d=0.01,afade=t=out:st={(h1-h0)/1.2-0.03:.3f}:d=0.03[h]")
+G=0.10; f=[]; labs=[] if NH else ['[h]']
+if not NH: f.append(f"[1:a]atrim={h0}:{h1},asetpts=PTS-STARTPTS,atempo=1.2,volume={GH:.2f}dB,aformat=sample_rates=48000:channel_layouts=mono,afade=t=in:d=0.01,afade=t=out:st={(h1-h0)/1.2-0.03:.3f}:d=0.03[h]")
 gi=[0]
 def gap(dd):
     gi[0]+=1; f.append(f"[4:a]atrim=0:{dd},asetpts=PTS-STARTPTS,volume={GB:.2f}dB,aformat=sample_rates=48000:channel_layouts=mono[g{gi[0]}]"); labs.append(f'[g{gi[0]}]')
-gap(0.12)
+if not NH: gap(0.12)
 for i,(a,b) in enumerate(body):
     f.append(f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,volume={GB:.2f}dB,aformat=sample_rates=48000:channel_layouts=mono,afade=t=in:d=0.02,afade=t=out:st={b-a-0.025:.3f}:d=0.025[b{i}]"); labs.append(f'[b{i}]')
     if i<len(body)-1: gap(G)
@@ -63,7 +63,7 @@ ED=(e1-e0)/1.2
 f.append(f"[3:a]atrim={e0}:{e1},asetpts=PTS-STARTPTS,atempo=1.2,volume={GE:.2f}dB,aformat=sample_rates=48000:channel_layouts=mono,afade=t=in:d=0.02,afade=t=out:st={ED-0.10:.3f}:d=0.10[en]"); labs.append('[en]')
 f.append(''.join(labs)+f"concat=n={len(labs)}:v=0:a=1,highpass=f=70{"" if IN.get("df") else ",afftdn=nr=10:nf=-55"},loudnorm=I=-14:TP=-1.5:LRA=9[out]")
 if not WO: run('ffmpeg','-v','error','-y','-i',f'{d}/osnova.mp4','-i',f'{d}/hook.mp4','-i',f'{d}/o48.wav','-i',f'{d}/end.mp4','-i',f'{d}/fon.wav','-filter_complex',';'.join(f),'-map','[out]','-ar','48000',f'{d}/audio.wav')
-HD=(h1-h0)/1.2; T0=HD+0.12
+HD=(h1-h0)/1.2; T0=0.0 if NH else HD+0.12
 BL=sum(b-a for a,b in body)+G*(len(body)-1)
 TE=T0+BL+IN.get('end_gap',0.12); TT=TE+ED+0.6
 # --- тело кусками (экономно по памяти), паузы стоп-кадром, тёплый LUT 35%
@@ -89,7 +89,7 @@ import difflib
 def nrm(w): return re.sub(r'[^а-яёa-z0-9]','',w.lower().replace('ё','е'))
 import os
 OW=[x for x in wc(f'{d}/osn_wc2.json' if os.path.exists(f'{d}/osn_wc2.json') else f'{d}/osn_wc.json') if nrm(x['w'])]
-out=[]; hw=IN['hook_text'].split(); tot=sum(len(w)+1 for w in hw); t=0.05; span=HD-0.15
+out=[]; hw=[] if NH else IN['hook_text'].split(); tot=sum(len(w)+1 for w in hw); t=0.05; span=HD-0.15
 for w_ in hw:
     dd=span*(len(w_)+1)/tot; out.append({'w':w_,'s':round(t,2),'e':round(t+dd,2),'hook':1}); t+=dd
 off=T0

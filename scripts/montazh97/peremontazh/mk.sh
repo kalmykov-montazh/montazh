@@ -7,7 +7,7 @@ ffmpeg -v error -y -i v$n/final.mp4 -ac 1 -ar 16000 v$n/fin.wav
 python3 - <<P
 import json,rezy,subprocess,re,numpy as np
 t=json.load(open('v$n/times.json')); f='v$n/fin.wav'; a,b,z=t['body_start'],t['end_start'],t['total']
-print('длина $D | стык хук-тело:',rezy.tr(f,a-2,a+2)); print('конец тела:',rezy.tr(f,b-3.2,b)); print('тело-концовка:',rezy.tr(f,b-1.5,b+2)); print('последнее:',rezy.tr(f,z-2,z))
+print('длина $D | стык хук-тело:',rezy.tr(f,max(0,a-2),a+3)); print('конец тела:',rezy.tr(f,b-3.2,b)); print('тело-концовка:',rezy.tr(f,b-1.5,b+2)); print('последнее:',rezy.tr(f,z-2,z))
 _,d=rezy.load(f); m=np.convolve(d,np.ones(5)/5,'same'); r=None; P=[]
 for i,x in enumerate(m):
     if x<-38:
@@ -19,5 +19,5 @@ print('паузы >0.45:',P)
 def L(x,y):
     s=subprocess.run(['ffmpeg','-hide_banner','-nostats','-ss',str(x),'-to',str(y),'-i','v$n/final.mp4','-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr
     return float(re.findall(r'I:\s+(-?[\d.]+) LUFS',s)[-1])
-print('громкость хук/тело/концовка',L(0,a),L(a,b),L(b,z-.4))
+print('громкость хук/тело/концовка',L(0,a) if a>1 else 'живой',L(a,b),L(b,z-.4))
 P

@@ -137,14 +137,14 @@ def place_card(img, ang, idx, FB):
     fx, fy, fw, fh = FB; fz = (fx - fw * 0.12, fy - fh * 0.45, fw * 1.24, fh * 1.75)  # лицо + лоб/волосы и подбородок
     zones = []
     top = fy - fh * 0.45 - 40
-    if top > 260: zones.append(('над', 60, 10, W - 120, top - 10))
+    if top > 300: zones.append(('над', 60, 0, W - 120, top + 10))
     zones.append(('лево', 30, 140, fz[0] - 50, 900))
     zones.append(('право', fz[0] + fz[2] + 20, 140, W - (fz[0] + fz[2] + 20) - 30, 900))
     best = None
     for nm, zx, zy, zw, zh in zones:
         if zw < 260 or zh < 260: continue
-        cw = int(min(760, zw - 90, (zh - 90) * ar))
-        if cw < 230: continue
+        cw = int(min(760, zw - 90, (zh - 78) * ar))
+        if cw < 270: continue
         pc = photo_card(img, cw, ang)
         x = int(zx + (zw - pc.width) / 2); y = int(zy + max(0, (zh - pc.height) / 2)) if nm == 'над' else int(zy)
         x = max(0, min(W - pc.width, x)); y = max(0, y)
@@ -253,12 +253,12 @@ def main():
     def free_y(hh, cands):
         if FB is None: return cands[0]
         fx, fy, fw, fh = FB; m = 0.15
-        f0, f1 = fy - fh * 0.25, fy + fh * (1 + m)
+        f0, f1 = fy - fh * m - fh * 0.35, fy + fh * (1 + m)
         for yc in cands:
             if yc + hh < f0 or yc > f1:
                 if not (yc < 1520 and yc + hh > 1330): return yc
         return cands[-1]
-    SAIT_Y = free_y(sh_, [70, 560, 1000, 1560])
+    SAIT_Y = free_y(sh_, [70, 45, 25, 560, 1000, 1560])
     print('плашка y', SAIT_Y)
     # концовка
     eb = cv2.imread(CFG["images"][CFG["hook_imgs"][0][2]]); eb = cover(eb)
@@ -345,7 +345,7 @@ def main():
                     k2 = (id(ph[0]), cur)
                     if k2 not in lay_cache: lay_cache[k2] = rgba_from_pil(subs_mix.sub_mix(ph, i, cur, KEY))
                     L = lay_cache[k2]
-                    blit(fr, L, (W - L[1].shape[1]) // 2, (min(1640, 1850 - L[1].shape[0]) if t < T_BODY0 else 1770 if SPLIT else min(1850 - L[1].shape[0], (min(1700, max(MIXY[i % 4], FB[1] + FB[3] + 150)) if BIG else MIXY[i % 4]))) if not (in_sait and SAIT_Y > 1200) else SAIT_Y - 110 - L[1].shape[0] // 2)
+                    blit(fr, L, (W - L[1].shape[1]) // 2, (min(1640, 1850 - L[1].shape[0]) if t < T_BODY0 else 1770 if SPLIT else (min(1700, max(MIXY[i % 4], FB[1] + FB[3] + 150)) if BIG else MIXY[i % 4])) if not (in_sait and SAIT_Y > 1200) else SAIT_Y - 110 - L[1].shape[0] // 2)
                     break
         # концовка
         if t >= T_END0:

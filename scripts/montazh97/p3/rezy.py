@@ -3,8 +3,8 @@ import os
 # начало куска — самый ранний рез, с которого кусок распознаётся ровно с нужного слова;
 # конец — самый ранний рез после конца нужного слова, при котором слово распознаётся целиком.
 import json, subprocess, sys, re, wave, numpy as np
-W_CLI = os.environ.get('W_CLI','/home/claude/wcpp/build/bin/whisper-cli')
-MODEL = os.environ.get('W_MODEL','/mnt/user-data/uploads/Монтаж!/Общее/ggml-small-q8_0.bin')
+W_CLI = '/home/claude/wcpp/build/bin/whisper-cli'
+MODEL = '/mnt/user-data/uploads/Монтаж!/Общее/ggml-small-q8_0.bin'
 
 def load(wav):
     w = wave.open(wav); a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768

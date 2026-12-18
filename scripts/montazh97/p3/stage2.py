@@ -12,10 +12,10 @@ DUR=IN.get('sait_dur',3.2 if TE-T0<14 else 4.5 if TE-T0<24 else 6.0)
 bro=[]; j=0; last=T0+0.4
 for anc,img in IN['broll']:
     for q in range(j,len(B)):
-        if B[q]['w'].lower().startswith(anc.lower().rstrip('.,?')) and B[q]['s']>=last:
-            a=B[q]['s']; dd=3.0 if kartochki.is_card(img) else 2.0; w0=a
+        if B[q]['w'].lower().startswith(anc.lower().rstrip('.,?')) and B[q]['s']>=last-2.6:  # слово сказано, пока стоит прошлая карточка, — ставим сразу после неё
+            a=max(B[q]['s'],last); dd=3.0 if kartochki.is_card(img) else 2.0; w0=B[q]['s']
             if a+dd>sa-0.3 and a<sa+DUR+0.3:  # пересекается с плашкой — чуть раньше или сразу после неё (18.12.2026)
-                if sa+DUR+0.35-a<=2.8: a=sa+DUR+0.35
+                if sa+DUR+0.35-a<=3.4: a=sa+DUR+0.35
                 elif sa-0.35-dd>=max(last,a-1.8): a=sa-0.35-dd
                 else: break
             if a+dd>TE-0.5: a=TE-0.5-dd
