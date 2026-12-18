@@ -1,12 +1,12 @@
 title: Christmas in Valencia 2026–2027: lights, Saturday fireworks, ice rink, markets, New Year's Eve and the Three Kings parade
 description: What's on in Valencia from 4 December to 6 January: lights and tree, free fireworks every Saturday, ice rink, nativity scenes, markets, Expojove, New Year's Eve and the 5 January parade
 date: 2026-11-24
-updated: 2026-12-10
 tema: Travel
 kind: guide
 cta: hotels, tours, transfer, esim, storage
 alt_es: navidad-en-valencia-2026
 alt_ru: rozhdestvo-i-novyy-god-v-valensii
+updated: 2026-12-18
 ---
 Christmas in Valencia runs for more than a month. The lights and the big tree in the City Hall square were switched on on Friday **4 December 2026**, and the season only ends on **6 January 2027**, Three Kings Day, which is when Spanish children open most of their presents. In between there is a free fireworks show every Saturday at 20:30, an ice rink in the main square, a huge nativity scene inside City Hall, craft markets around the old town, a New Year's Eve party in front of City Hall and a big evening parade on 5 January. Below you'll find the dates, times and prices we could confirm, plus where to stay and how to get around while the centre is busy.
 
@@ -29,6 +29,8 @@ On bank holidays most shops are shut and the metro and buses run reduced timetab
 ## The lights and the tree
 
 The main tree stands in Plaza del Ayuntamiento, the City Hall square. This year it is about **25 metres** tall, with 1,600 baubles and 50 stars. The switch-on was on 4 December at 19:30 with a concert by Dani Diges, a choir and the Polytechnic University orchestra.
+
+![Fountain in Plaza del Ayuntamiento, Valencia, at dusk](/foto/valencia-fontan-ploshchad-ayuntamento-20260120.jpg)
 
 According to local press, the lights this year reach **87 neighbourhoods and outlying villages** of Valencia, around 360 lit spots in total. Look out for 8-metre Three Kings figures in Plaza de Zaragoza, a 9-metre nativity near the City of Arts and Sciences and a giant kite by the Serranos Towers.
 
@@ -72,6 +74,8 @@ Others to add to your walk are listed here.
 ## Christmas markets in Valencia
 
 Valencia's markets are smaller than German ones, with more crafts, nativity figures, sweets and toys than mulled wine. These are the main ones for 2026–2027.
+
+![Christmas market by Estació del Nord in Valencia, December 2026](/foto/valencia-rozhdestvenskaya-yarmarka-20261207.jpg)
 
 | Market | Where | Dates | Hours |
 |---|---|---|---|

@@ -6,6 +6,7 @@ kind: guide
 cta: hotels, transfer, tours
 alt_ru: valensiya-za-3-dnya-marshrut
 alt_en: valencia-in-3-days-itinerary
+updated: 2026-12-18
 ---
 Valencia es llana, soleada y fácil de recorrer a pie, así que en 3 días puedes ver lo mejor sin coche y sin prisas. La mayoría de los sitios están a 15 o 25 minutos andando o a pocas paradas de metro. Los mejores meses para venir son de marzo a junio y de septiembre a noviembre, cuando hace calor pero no demasiado.
 
@@ -17,13 +18,21 @@ Empieza a las 9:30 en el Mercado Central, uno de los mercados más grandes de Eu
 
 Después ve a la Plaza de la Virgen y a la Catedral. Si subes al Miguelete, tendrás toda la ciudad a tus pies. Para comer, el barrio del Carmen, con calles estrechas, arte urbano y bares pequeños.
 
+![Fuente del Turia en la plaza de la Virgen de Valencia](/foto/valencia-ploshchad-devy-fontan-turia-20250901.jpg)
+
 Por la tarde sube a las Torres de Serranos, la puerta medieval con vistas al Jardín del Turia. Hacia las 17:30 toca horchata con fartons. Para cenar y tapear, la zona de la Plaza de la Reina.
+
+![Torres de Serranos, Valencia](/foto/valencia-bashni-serranos-20250812.jpg)
 
 ## Día 2. Ciudad de las Artes y las Ciencias, parque y playa
 
 Por la mañana pasea entre los edificios blancos de Calatrava, que es gratis, y la luz para las fotos es mejor temprano. Al lado está el Oceanogràfic, el acuario más grande de Europa. Calcula 3 o 4 horas, y la entrada general cuesta unos 40 €.
 
+![Ciudad de las Artes y las Ciencias, Valencia](/foto/valencia-gorod-iskusstv-i-nauk-20260221.jpg)
+
 Después de comer alquila una bici en el Jardín del Turia. El parque mide 9 km por el antiguo cauce del río y puedes ir pedaleando hacia el mar. Al atardecer baja a la playa de la Malvarrosa y cena en el paseo marítimo con pescado o paella.
+
+![Jardín del Turia en Valencia, el estanque junto al Palau de la Música](/foto/valencia-park-turiya-kolonnada-20251217.jpg)
 
 ## Día 3. Albufera y Ruzafa
 

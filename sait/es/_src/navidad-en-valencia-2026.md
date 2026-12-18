@@ -1,12 +1,12 @@
 title: Navidad en Valencia 2026–2027: luces, fuegos cada sábado, pista de hielo, mercadillos, Nochevieja y Cabalgata de Reyes
 description: Qué hacer en Valencia del 4 de diciembre al 6 de enero: luces y árbol, fuegos gratis cada sábado, pista de hielo, belenes, mercadillos, Expojove, Nochevieja y la Cabalgata del 5 de enero
 date: 2026-11-24
-updated: 2026-12-10
 tema: Viajes
 kind: guide
 cta: hotels, tours, transfer, esim, storage
 alt_en: christmas-in-valencia-2026
 alt_ru: rozhdestvo-i-novyy-god-v-valensii
+updated: 2026-12-18
 ---
 La Navidad en Valencia dura más de un mes. Las luces y el gran árbol de la plaza del Ayuntamiento se encendieron el viernes **4 de diciembre de 2026**, y la temporada termina el **6 de enero de 2027**, Día de Reyes, cuando los niños abren los regalos más importantes. Entre esas fechas hay fuegos gratis cada sábado a las 20:30, pista de hielo en la plaza, un belén enorme dentro del Ayuntamiento, mercadillos por el centro, la fiesta de Nochevieja frente al Ayuntamiento y la Cabalgata de Reyes la tarde del 5 de enero. Aquí tienes las fechas, horarios y precios que pudimos confirmar, además de dónde alojarte y cómo moverte cuando el centro está lleno.
 
@@ -29,6 +29,8 @@ Los festivos cierran casi todas las tiendas y el metro y los autobuses van con h
 ## Luces y árbol
 
 El árbol principal está en la plaza del Ayuntamiento. Este año mide unos **25 metros** y lleva 1.600 bolas y 50 estrellas. El encendido fue el 4 de diciembre a las 19:30, con un concierto de Dani Diges, un coro y la orquesta de la Universitat Politècnica.
+
+![Fuente de la plaza del Ayuntamiento de Valencia al atardecer](/foto/valencia-fontan-ploshchad-ayuntamento-20260120.jpg)
 
 Según la prensa local, la iluminación llega este año a **87 barrios y pedanías** de Valencia, unos 360 puntos de luz en total. Hay figuras grandes repartidas por la ciudad, como unos Reyes Magos de 8 metros en la plaza de Zaragoza, un belén de 9 metros junto a la Ciudad de las Artes y una cometa gigante en las Torres de Serranos.
 
@@ -70,6 +72,8 @@ Si vienes de México, Colombia o Perú, la tradición te va a resultar familiar.
 ## Mercadillos de Navidad
 
 Son más de artesanía, figuras para el belén, dulces y juguetes que de comida. Estos son los principales de 2026–2027.
+
+![Mercadillo de Navidad junto a la Estació del Nord de Valencia, diciembre de 2026](/foto/valencia-rozhdestvenskaya-yarmarka-20261207.jpg)
 
 | Mercadillo | Dónde | Fechas | Horario |
 |---|---|---|---|

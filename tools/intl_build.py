@@ -14,7 +14,7 @@
 import re, html, json, datetime, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from polezno_build import render, inline, esc, faq_ld, after_first_p          # тот же разбор текста статей
+from polezno_build import render, inline, esc, faq_ld, after_first_p, og_foto          # тот же разбор текста статей
 from ua_build import translate                         # тот же переводчик блока «Поездки»
 
 SITE = Path(__file__).resolve().parent.parent / 'sait'
@@ -633,6 +633,7 @@ def trust_box(lang, a):
     lst = f'<ul>{li}</ul>' if li else ''
     return f'<div class="trust" style="margin:18px 0 0;padding:14px 16px;border:1px solid #E3E8EF;border-radius:14px;font-size:14.5px"><b style="display:block;margin-bottom:6px">{h}</b><p style="margin:0"><b>{chk}.</b> {who}</p>{lst}</div>'
 
+@og_foto
 def article_page(lang, a, items):
     u = UI[lang]
     canon = art_url(lang, a['slug'])

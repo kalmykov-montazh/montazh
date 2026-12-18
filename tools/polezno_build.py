@@ -53,6 +53,27 @@ def parse(path):
     meta.setdefault('date', datetime.date.today().isoformat())
     return meta
 
+def foto(alt, src):
+    """Своё фото в статье: размеры в коде (страница не прыгает), ленивая загрузка, подпись под снимком."""
+    p = SITE / src.lstrip('/')
+    if not p.exists(): print('ФОТО НЕТ:', src); return ''
+    d = p.read_bytes(); i = 2; w = h = 0      # ширина и высота из заголовка JPEG, без Pillow (на GitHub его может не быть)
+    while i < len(d) - 9:
+        mk, ln = d[i + 1], int.from_bytes(d[i + 2:i + 4], 'big')
+        if mk in (0xC0, 0xC1, 0xC2): h, w = int.from_bytes(d[i + 5:i + 7], 'big'), int.from_bytes(d[i + 7:i + 9], 'big'); break
+        i += 2 + ln
+    return (f'<figure class="foto" style="margin:18px 0"><img src="{src}" alt="{esc(alt)}" width="{w}" height="{h}" loading="lazy" '
+            f'style="display:block;width:100%;height:auto;max-height:560px;object-fit:cover;border-radius:14px">'
+            f'<figcaption style="font-size:13px;opacity:.7;margin-top:6px">{esc(alt)}</figcaption></figure>')
+
+def og_foto(fn):
+    """Есть своё фото в статье — оно же картинка для соцсетей и мессенджеров вместо общей og.jpg."""
+    def w(*a, **k):
+        s = fn(*a, **k)
+        m = re.search(r'<figure class="foto"[^>]*><img src="([^"]+)"', s)
+        return s.replace(f'{BASE}/og.jpg', BASE + m.group(1), 1) if m else s
+    return w
+
 def render(body):
     out, block, kind = [], [], None
     def flush():
@@ -73,6 +94,8 @@ def render(body):
         l = raw.strip()
         if not l: flush(); continue
         if l.startswith('### '): flush(); out.append(f'<h3>{inline(l[4:])}</h3>'); continue  # 26.11.2026: вопросы FAQ
+        m = re.fullmatch(r'!\[([^\]]+)\]\((/foto/[\w.-]+)\)', l)   # 18.12.2026: наши фото «![подпись](/foto/файл.jpg)», подпись = alt для Google Картинок
+        if m: flush(); out.append(foto(m.group(1), m.group(2))); continue
         if l.startswith('|') and l.endswith('|'):   # 18.12.2026: таблицы «| a | b |», первая строка — шапка
             if kind != 'table': flush(); kind = 'table'
             block.append(l); continue
@@ -380,6 +403,7 @@ def alt_links(a, ua_ok):
     if len(al) < 2: return ''
     return ''.join(f'<link rel="alternate" hreflang="{k}" href="{v}">' for k, v in al.items())
 
+@og_foto
 def article(a, items, lang='ru', ua_ok=False):
     canon = f'{BASE}/polezno/{a["slug"]}' if lang == 'ru' else f'{BASE}/polezno/ua/{a["slug"]}'
     ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': a['title'][:110], 'description': a.get('description', ''),
