@@ -209,6 +209,7 @@ def sand_bg():
 def load_img(p):
     im = cv2.imread(p); return cover(im)
 
+import kartochki
 def main():
     words = json.load(open(CFG["words"]))
     import subs_mix
@@ -325,7 +326,11 @@ def main():
                 key_ = ('bc', k, CFG["broll"].index(next(x for x in CFG["broll"] if x[2] == k and x[0] - 0.3 <= t <= x[1] + 0.3)))
                 if key_ not in sub_cache:
                     ang = [3, -3, 2.5, -2.5][key_[2] % 4]
-                    pc, x_, y_ = place_card(imgs_raw[k], ang, key_[2], FB)
+                    if kartochki.is_card(k):  # карточка-цифра, срок, столбики, список
+                        q_ = kartochki.place(k, int(FB[1] - FB[3] * 0.42) if FB else 520)
+                        if q_ is None: print('карточка: места нет, пропуск', k); q_ = (None, 0, 0)
+                        pc, x_, y_ = q_
+                    else: pc, x_, y_ = place_card(imgs_raw[k], ang, key_[2], FB)
                     if pc is None: pc = Image.new('RGBA', (2, 2), (0, 0, 0, 0))
                     sub_cache[key_] = (rgba_from_pil(pc), x_, y_)
                 L_, x_, y_ = sub_cache[key_]

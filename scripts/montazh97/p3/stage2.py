@@ -1,5 +1,6 @@
 # cfg для compose.py из in.json + times.json + words_final.json. python3 stage2.py v97
 import json, sys
+import kartochki
 d=sys.argv[1]; IN=json.load(open(f'{d}/in.json')); T=json.load(open(f'{d}/times.json')); W=json.load(open(f'{d}/words_final.json'))
 B=[w for w in W if not w.get('hook')]
 T0,TE=T['body_start'],T['end_start']
@@ -12,7 +13,7 @@ bro=[]; j=0; last=T0+0.4
 for anc,img in IN['broll']:
     for q in range(j,len(B)):
         if B[q]['w'].lower().startswith(anc.lower().rstrip('.,?')) and B[q]['s']>=last:
-            a=B[q]['s']; b=a+2.0
+            a=B[q]['s']; b=a+(3.0 if kartochki.is_card(img) else 2.0)
             if b>TE-0.6: break
             if not (b<sa-0.3 or a>sa+DUR+0.3):
                 break
