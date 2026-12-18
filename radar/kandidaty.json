@@ -1,16 +1,67 @@
 {
- "obnovleno": "2026-12-18T18:18Z",
+ "obnovleno": "2026-12-18T18:48Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 18 свежих",
-  "RTVE: 1 подходящих из 77 свежих",
-  "El País: 2 подходящих из 16 свежих",
-  "El Mundo: 3 подходящих из 13 свежих",
-  "20minutos: 4 подходящих из 33 свежих",
+  "EFE: 5 подходящих из 19 свежих",
+  "RTVE: 2 подходящих из 100 свежих",
+  "El País: 2 подходящих из 15 свежих",
+  "El Mundo: 4 подходящих из 11 свежих",
+  "20minutos: 8 подходящих из 33 свежих",
   "Europa Press: 2 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "El Gobierno envía a PP y Vox 2.200 páginas de documentación de cara al traspaso de poderes - EFE - Agencia de noticias",
+   "izdaniy": 4,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-18T18:10Z",
+   "poslednee": "2026-12-18T18:33Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-gobierno-remite-2200-paginas-pp-vox-dice-responder-peticiones-traspaso-poderes-20261218191018.html",
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb2UtaGdiR1U5SDNReU9vWE40QjNWN1ZBLWtiQkhmZkY0LUhCOWNHTzZYc24yWjVnZDNsNGhxdkZ2UzJtRGwwUTNzZDV3a21oY3REaVM3cVhFWWZJUDJzNGx4NUtXSDRWYURmaWFvSm9HamhIMDFyeGlYTWVxRXQ0dmE0R05ZN0wyejA3OWpaMnplRTVmeVZnX0h6M084aDhkREJjbGpCcmI5MlJzdzc0MGNHTnM2WlQwQlJOREx5d2hZcFBqU3JiNXA0S0tGWG5sY3FaVmFUTQ?oc=5",
+    "https://www.20minutos.es/nacional/gobierno-funciones-remite-pp-vox-28-documentos-2-200-paginas-respuesta-las-peticiones-para-traspaso-poderes_7075540_0.html",
+    "https://www.20minutos.es/nacional/gobierno-funciones-remite-pp-vox-28-documentos-2-200-paginas-respuesta-las-peticiones-para-traspaso-poderes_7075540_0.html",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdDlGdURqNWFlVkwxR2lPWWpYaFAycWNqTGViTTRNYlFDVFNzZ3RFbkhzR3hkZmR2WnE1SWhrOG9HZ2dNYlRhNXR1dnE2X001QnR0Q09lZ2VoeGhnN3NQSnNxdkVGOXp6VWpCM3EydW84Q3pXY3IwR3dlalk0ZnBZT2dsVU13S2Ft?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno remite 2.200 páginas a PP y Vox con las que dice responder a las peticiones para el traspaso de poderes",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-remite-2200-paginas-pp-vox-dice-responder-peticiones-traspaso-poderes-20261218191018.html",
+     "vremya": "2026-12-18T18:10Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno en funciones remite a PP y Vox 28 documentos con 2.200 páginas para el traspaso de poderes - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb2UtaGdiR1U5SDNReU9vWE40QjNWN1ZBLWtiQkhmZkY0LUhCOWNHTzZYc24yWjVnZDNsNGhxdkZ2UzJtRGwwUTNzZDV3a21oY3REaVM3cVhFWWZJUDJzNGx4NUtXSDRWYURmaWFvSm9HamhIMDFyeGlYTWVxRXQ0dmE0R05ZN0wyejA3OWpaMnplRTVmeVZnX0h6M084aDhkREJjbGpCcmI5MlJzdzc0MGNHTnM2WlQwQlJOREx5d2hZcFBqU3JiNXA0S0tGWG5sY3FaVmFUTQ?oc=5",
+     "vremya": "2026-12-18T18:20Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno envía a PP y Vox 28 documentos de 2.200 páginas para el traspaso de poderes, pero deja fuera informes del CNI",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-funciones-remite-pp-vox-28-documentos-2-200-paginas-respuesta-las-peticiones-para-traspaso-poderes_7075540_0.html",
+     "vremya": "2026-12-18T18:23Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno en funciones envía a PP y Vox 28 documentos de 2.200 páginas para el traspaso de poderes, pero deja fuera informes del CNI",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-funciones-remite-pp-vox-28-documentos-2-200-paginas-respuesta-las-peticiones-para-traspaso-poderes_7075540_0.html",
+     "vremya": "2026-12-18T18:23Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno envía a PP y Vox 2.200 páginas de documentación de cara al traspaso de poderes - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdDlGdURqNWFlVkwxR2lPWWpYaFAycWNqTGViTTRNYlFDVFNzZ3RFbkhzR3hkZmR2WnE1SWhrOG9HZ2dNYlRhNXR1dnE2X001QnR0Q09lZ2VoeGhnN3NQSnNxdkVGOXp6VWpCM3EydW84Q3pXY3IwR3dlalk0ZnBZT2dsVU13S2Ft?oc=5",
+     "vremya": "2026-12-18T18:33Z"
+    }
+   ]
+  },
   {
    "tema": "Renfe confirma haber sufrido un ciberataque el pasado 11 de diciembre con robo de datos de los usuarios",
    "izdaniy": 4,
@@ -56,45 +107,18 @@
    ]
   },
   {
-   "tema": "El Gobierno envía 2.200 páginas de información al PP pero no les desvela si indulta o no este lunes al ex fiscal general",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El Mundo",
-    "El País"
-   ],
-   "pervoe": "2026-12-18T17:52Z",
-   "poslednee": "2026-12-18T18:06Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-18/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://www.elmundo.es/espana/2026/12/18/6b25726fe9cf4a52798b4587.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | El Gobierno envía a PP y Vox la documentación que solicitaron: 2.200 páginas de datos e informes",
-     "ssylka": "https://elpais.com/espana/2026-12-18/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-18T17:52Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Gobierno envía 2.200 páginas de información al PP pero no les desvela si indulta o no este lunes al ex fiscal general",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b25726fe9cf4a52798b4587.html",
-     "vremya": "2026-12-18T18:06Z"
-    }
-   ]
-  },
-  {
-   "tema": "Protección Civil alerta por el temporal Diane, que dejará fuertes vientos, lluvia, nieve y olas de hasta 10 metros desde el sábado",
+   "tema": "El G7 alerta del auge del terrorismo ultra y de los grupos nihilistas radicalizados en internet - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
     "EFE",
     "El Mundo"
    ],
    "pervoe": "2026-12-18T14:30Z",
-   "poslednee": "2026-12-18T17:19Z",
+   "poslednee": "2026-12-18T18:40Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxORmJUai1tcUY0Q0Q5ZmluZXJMdUlTVlJqbVVPV3Bsc1ZzQ2lqR25fUzJnei1pemZYTEhyU2FiTWVOeXh2M1F3amhha1NKLXVLQ2JhT0RNYnVaY3gzM1lPbEMzMnEta2M4ZDQwSERidFlNb0N2SW41cXNmSzNKS3hiUXQtWXQ?oc=5",
-    "https://www.elmundo.es/espana/2026/12/18/6b24e08be9cf4a75188b4596.html"
+    "https://www.elmundo.es/espana/2026/12/18/6b24e08be9cf4a75188b4596.html",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcURHY3h3RzFkUG5CcDk0dmJMazlPWHU1WVY5c3ZtaHpKaWlrQUFuc1hMak16d0pybm1UbmxXN0V5R0dYbGl4bjdnSm5CQWMxeFZhdVRkUUVPM1dHZWpyOXJvdXFlaC02dDJZVzk4WlBuMzNzLUw1NElCLUZXT0VscDJpRG5ybnBha0YyYU85ZFBRZ1FBZ21yZExyY2pMRE14dXZ3OHJ2MXI4QQ?oc=5"
    ],
    "zametki": [
     {
@@ -108,6 +132,47 @@
      "zagolovok": "Protección Civil alerta por el temporal Diane, que dejará fuertes vientos, lluvia, nieve y olas de hasta 10 metros desde el sábado",
      "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b24e08be9cf4a75188b4596.html",
      "vremya": "2026-12-18T17:19Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El G7 alerta del auge del terrorismo ultra y de los grupos nihilistas radicalizados en internet - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcURHY3h3RzFkUG5CcDk0dmJMazlPWHU1WVY5c3ZtaHpKaWlrQUFuc1hMak16d0pybm1UbmxXN0V5R0dYbGl4bjdnSm5CQWMxeFZhdVRkUUVPM1dHZWpyOXJvdXFlaC02dDJZVzk4WlBuMzNzLUw1NElCLUZXT0VscDJpRG5ybnBha0YyYU85ZFBRZ1FBZ21yZExyY2pMRE14dXZ3OHJ2MXI4QQ?oc=5",
+     "vremya": "2026-12-18T18:40Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno envía a PP y Vox documentación con 2.200 páginas de datos e informes que solicitaron",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "El País"
+   ],
+   "pervoe": "2026-12-18T17:52Z",
+   "poslednee": "2026-12-18T18:08Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-18/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://www.elmundo.es/espana/2026/12/18/6b25726fe9cf4a52798b4587.html",
+    "https://elpais.com/espana/2026-12-18/el-gobierno-envia-a-pp-y-vox-la-documentacion-2200-paginas-de-datos-e-informes-que-solicitaron.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | El Gobierno envía a PP y Vox la documentación que solicitaron: 2.200 páginas de datos e informes",
+     "ssylka": "https://elpais.com/espana/2026-12-18/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-18T17:52Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Gobierno envía 2.200 páginas de información al PP pero no les desvela si indulta o no este lunes al ex fiscal general",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b25726fe9cf4a52798b4587.html",
+     "vremya": "2026-12-18T18:06Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El Gobierno envía a PP y Vox documentación con 2.200 páginas de datos e informes que solicitaron",
+     "ssylka": "https://elpais.com/espana/2026-12-18/el-gobierno-envia-a-pp-y-vox-la-documentacion-2200-paginas-de-datos-e-informes-que-solicitaron.html",
+     "vremya": "2026-12-18T18:08Z"
     }
    ]
   },
@@ -175,57 +240,56 @@
    ]
   },
   {
-   "tema": "La número 2 de Marlaska niega avisos del CNI y habla de una situación gestionable en Ceuta - EFE - Agencia de noticias",
-   "izdaniy": 2,
+   "tema": "Casi 300 diputados se han acreditado ya en el Congreso a falta de dos días para completar el trámite",
+   "izdaniy": 1,
    "izdaniya": [
-    "EFE",
-    "Europa Press"
+    "20minutos"
    ],
-   "pervoe": "2026-12-18T12:40Z",
-   "poslednee": "2026-12-18T12:50Z",
+   "pervoe": "2026-12-18T18:34Z",
+   "poslednee": "2026-12-18T18:34Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-numero-dos-interior-niega-avisos-cni-antes-crisis-ceuta-dice-preveia-riesgo-gestionable-20261218134043.html",
-    "https://www.europapress.es/nacional/noticia-numero-dos-interior-niega-avisos-cni-antes-crisis-ceuta-dice-preveia-riesgo-gestionable-20261218134043.html",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GTC1jQ1I0M3JaWU1nSC1ra2luUTY4UXJpdEI5Sy1TbFNoSlpwRjJoeFktOEpXaDM3LXBadnpIR2M0V2NXZk8weXdkZ3BmWGpQdmtSYWhDMmF2M2tYelZIdGpsNmlSbDFLS19nbnJlSGFRbFJiOU4zTQ?oc=5"
+    "https://www.20minutos.es/nacional/casi-300-diputados-se-han-acreditado-ya-congreso-falta-dos-dias-para-completar-tramite_7075543_0.html"
    ],
    "zametki": [
     {
-     "izd": "Europa Press",
-     "zagolovok": "La 'número dos' de Interior niega avisos del CNI antes de la crisis de Ceuta y dice que se preveía un riesgo gestionable",
-     "ssylka": "https://www.europapress.es/nacional/noticia-numero-dos-interior-niega-avisos-cni-antes-crisis-ceuta-dice-preveia-riesgo-gestionable-20261218134043.html",
-     "vremya": "2026-12-18T12:40Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Número dos de Interior niega avisos del CNI antes de la crisis de Ceuta y dice que se preveía un riesgo gestionable",
-     "ssylka": "https://www.europapress.es/nacional/noticia-numero-dos-interior-niega-avisos-cni-antes-crisis-ceuta-dice-preveia-riesgo-gestionable-20261218134043.html",
-     "vremya": "2026-12-18T12:40Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La número 2 de Marlaska niega avisos del CNI y habla de una situación gestionable en Ceuta - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GTC1jQ1I0M3JaWU1nSC1ra2luUTY4UXJpdEI5Sy1TbFNoSlpwRjJoeFktOEpXaDM3LXBadnpIR2M0V2NXZk8weXdkZ3BmWGpQdmtSYWhDMmF2M2tYelZIdGpsNmlSbDFLS19nbnJlSGFRbFJiOU4zTQ?oc=5",
-     "vremya": "2026-12-18T12:50Z"
+     "izd": "20minutos",
+     "zagolovok": "Casi 300 diputados se han acreditado ya en el Congreso a falta de dos días para completar el trámite",
+     "ssylka": "https://www.20minutos.es/nacional/casi-300-diputados-se-han-acreditado-ya-congreso-falta-dos-dias-para-completar-tramite_7075543_0.html",
+     "vremya": "2026-12-18T18:34Z"
     }
    ]
   },
   {
-   "tema": "El Gobierno remite 2.200 páginas a PP y Vox con las que dice responder a las peticiones para el traspaso de poderes",
+   "tema": "Lula celebra una Navidad anticipada con recolectores de basura: «Gobierno para ustedes» - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
-    "Europa Press"
+    "EFE"
    ],
-   "pervoe": "2026-12-18T18:10Z",
-   "poslednee": "2026-12-18T18:10Z",
+   "pervoe": "2026-12-18T12:51Z",
+   "poslednee": "2026-12-18T18:33Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-gobierno-remite-2200-paginas-pp-vox-dice-responder-peticiones-traspaso-poderes-20261218191018.html"
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YN0lUMFZzeFdaWEFBSEYtb0gzaWgtMnh3MG1tQWYxZ2R1UF84SXlGNm1VdURVVkRJN25FVnZycXhLSGV4eWE1OEYwUjlhTUdEOU1yeVVtbFRqSFBxMTNQcmtFTXlEQlVpREpPNjVuY0p4TjNvTzlQWg?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdlVKd0I5YXhkSTZGWFlxRGFpRmJzbGNKV2Flbl8wRnFodEJobXFFblNxZEZOUEJJNFh4TkVSR0gzUzFJMnA3UWktWHJHVU13UThHMlFGTk9uNm1TVzlWQ25qdklGbXJVdUkxSk5sNFAwOG5WYWxLZ1lLV0Y1dVc0Y2dYWVFQMC1LekE?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcWdBRUpTQzBLXzZqcFk5RV9Hc0h5OFNaU2drdUw5TG1GMExjeEFzUzRWcnVwa0k3SzRTaWlwTzFlS24tYU12UkFqZjczcEk1QnpONGJGZDZiSnhjT0x0azdseTN0QjhhNFNPdC0wU08xMUtZbTlZNEFsZ3h5d28yT2J3ZzZReWE0Umw0TlFkQ3lpa08zS2RB?oc=5"
    ],
    "zametki": [
     {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno remite 2.200 páginas a PP y Vox con las que dice responder a las peticiones para el traspaso de poderes",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-remite-2200-paginas-pp-vox-dice-responder-peticiones-traspaso-poderes-20261218191018.html",
-     "vremya": "2026-12-18T18:10Z"
+     "izd": "EFE",
+     "zagolovok": "El Consejo de Europa alerta sobre los riesgos de trata en Georgia por los vientres de alquiler - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YN0lUMFZzeFdaWEFBSEYtb0gzaWgtMnh3MG1tQWYxZ2R1UF84SXlGNm1VdURVVkRJN25FVnZycXhLSGV4eWE1OEYwUjlhTUdEOU1yeVVtbFRqSFBxMTNQcmtFTXlEQlVpREpPNjVuY0p4TjNvTzlQWg?oc=5",
+     "vremya": "2026-12-18T12:51Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno de Navarra destina 3,7 millones a rehabilitar edificios municipales para el alquiler - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdlVKd0I5YXhkSTZGWFlxRGFpRmJzbGNKV2Flbl8wRnFodEJobXFFblNxZEZOUEJJNFh4TkVSR0gzUzFJMnA3UWktWHJHVU13UThHMlFGTk9uNm1TVzlWQ25qdklGbXJVdUkxSk5sNFAwOG5WYWxLZ1lLV0Y1dVc0Y2dYWVFQMC1LekE?oc=5",
+     "vremya": "2026-12-18T15:46Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Lula celebra una Navidad anticipada con recolectores de basura: «Gobierno para ustedes» - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcWdBRUpTQzBLXzZqcFk5RV9Hc0h5OFNaU2drdUw5TG1GMExjeEFzUzRWcnVwa0k3SzRTaWlwTzFlS24tYU12UkFqZjczcEk1QnpONGJGZDZiSnhjT0x0azdseTN0QjhhNFNPdC0wU08xMUtZbTlZNEFsZ3h5d28yT2J3ZzZReWE0Umw0TlFkQ3lpa08zS2RB?oc=5",
+     "vremya": "2026-12-18T18:33Z"
     }
    ]
   },
@@ -433,33 +497,6 @@
      "zagolovok": "La mujer de Óscar Freire teme por su vida: \"Entró en la vivienda, intentó estrangularla y fue contundente con un arma\"",
      "ssylka": "https://www.20minutos.es/deportes/mujer-oscar-freire-teme-por-su-vida-entro-vivienda-intento-estrangularla-fue-contundente-con-un-arma_7075453_0.html",
      "vremya": "2026-12-18T15:55Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno de Navarra destina 3,7 millones a rehabilitar edificios municipales para el alquiler - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-18T12:30Z",
-   "poslednee": "2026-12-18T15:46Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNUNzTDV0S3lOZFpIa1FOVmlnSlNxdTNfWlV6TmYwbDR1V1gzUU9jQVB5MVhHV2ZYSUZRU190SkhVSDNDdE1BSnNMOU1jVVRCXzM3bUx5dEhVeTBrM1QwXzFDM2hKZzI2ZEplYmpobG9vNnB4VlZSNmtDUHd3Y0FpZlc3UEp0Y3N4MWZfaFlFVWc1OFc3UDRDRlNmZkdDakdEbGJ6Z1l3?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdlVKd0I5YXhkSTZGWFlxRGFpRmJzbGNKV2Flbl8wRnFodEJobXFFblNxZEZOUEJJNFh4TkVSR0gzUzFJMnA3UWktWHJHVU13UThHMlFGTk9uNm1TVzlWQ25qdklGbXJVdUkxSk5sNFAwOG5WYWxLZ1lLV0Y1dVc0Y2dYWVFQMC1LekE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Renfe programa más de 6,7 millones de plazas entre todos sus trenes para estas navidades - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNUNzTDV0S3lOZFpIa1FOVmlnSlNxdTNfWlV6TmYwbDR1V1gzUU9jQVB5MVhHV2ZYSUZRU190SkhVSDNDdE1BSnNMOU1jVVRCXzM3bUx5dEhVeTBrM1QwXzFDM2hKZzI2ZEplYmpobG9vNnB4VlZSNmtDUHd3Y0FpZlc3UEp0Y3N4MWZfaFlFVWc1OFc3UDRDRlNmZkdDakdEbGJ6Z1l3?oc=5",
-     "vremya": "2026-12-18T12:30Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno de Navarra destina 3,7 millones a rehabilitar edificios municipales para el alquiler - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdlVKd0I5YXhkSTZGWFlxRGFpRmJzbGNKV2Flbl8wRnFodEJobXFFblNxZEZOUEJJNFh4TkVSR0gzUzFJMnA3UWktWHJHVU13UThHMlFGTk9uNm1TVzlWQ25qdklGbXJVdUkxSk5sNFAwOG5WYWxLZ1lLV0Y1dVc0Y2dYWVFQMC1LekE?oc=5",
-     "vremya": "2026-12-18T15:46Z"
     }
    ]
   },
@@ -771,82 +808,22 @@
    ]
   },
   {
-   "tema": "El Consejo de Europa alerta sobre los riesgos de trata en Georgia por los vientres de alquiler - EFE - Agencia de noticias",
+   "tema": "La número 2 de Marlaska niega avisos del CNI y habla de una situación gestionable en Ceuta - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-18T12:51Z",
-   "poslednee": "2026-12-18T12:51Z",
+   "pervoe": "2026-12-18T12:50Z",
+   "poslednee": "2026-12-18T12:50Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YN0lUMFZzeFdaWEFBSEYtb0gzaWgtMnh3MG1tQWYxZ2R1UF84SXlGNm1VdURVVkRJN25FVnZycXhLSGV4eWE1OEYwUjlhTUdEOU1yeVVtbFRqSFBxMTNQcmtFTXlEQlVpREpPNjVuY0p4TjNvTzlQWg?oc=5"
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GTC1jQ1I0M3JaWU1nSC1ra2luUTY4UXJpdEI5Sy1TbFNoSlpwRjJoeFktOEpXaDM3LXBadnpIR2M0V2NXZk8weXdkZ3BmWGpQdmtSYWhDMmF2M2tYelZIdGpsNmlSbDFLS19nbnJlSGFRbFJiOU4zTQ?oc=5"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "El Consejo de Europa alerta sobre los riesgos de trata en Georgia por los vientres de alquiler - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YN0lUMFZzeFdaWEFBSEYtb0gzaWgtMnh3MG1tQWYxZ2R1UF84SXlGNm1VdURVVkRJN25FVnZycXhLSGV4eWE1OEYwUjlhTUdEOU1yeVVtbFRqSFBxMTNQcmtFTXlEQlVpREpPNjVuY0p4TjNvTzlQWg?oc=5",
-     "vremya": "2026-12-18T12:51Z"
-    }
-   ]
-  },
-  {
-   "tema": "Sin coches y ahora sin trenes: un ataque ucraniano corta el tráfico en el puente de Crimea",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-18T12:39Z",
-   "poslednee": "2026-12-18T12:39Z",
-   "ssylki": [
-    "https://www.elmundo.es/internacional/2026/12/18/6b252981e4d4d80a0c8b4594.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Sin coches y ahora sin trenes: un ataque ucraniano corta el tráfico en el puente de Crimea",
-     "ssylka": "https://www.elmundo.es/internacional/2026/12/18/6b252981e4d4d80a0c8b4594.html",
-     "vremya": "2026-12-18T12:39Z"
-    }
-   ]
-  },
-  {
-   "tema": "Acuerdo del Consejo de Ministros de la Unión Europea (UE) sobre las cuotas para 2027 en el Atlántico y el Mediterráneo - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T12:22Z",
-   "poslednee": "2026-12-18T12:22Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOR3NuY3Z3eWpvaFBhSm9GbEtmZ3RhdFJsamJUMFliazlNZXlJc0V0NGN5RFdEM2ZpQ0pnTFEzMXdwZUtHQ2VINlMtOE5UeW1oTV9CSmVUQnR4b0IyOE1nbWlJLUJ5bEdkTzRkNEtNc2pXMkJfMUs4LXJMZjhOVjhsRGhSaUtnMjZacG1MY0xYOXlrV2lTOUczMHJzaklHYzJqbXZQc1RsMW5TSDlIcFVKeUNlVkxhTWNEcnRaaG9DUi1aVXlNNDJyMzRsaHFmNWtQaUlua0lJRlVHd1dyX3dRZF8zMENPc0dIR1JoZHVqVDZpMkN0b0ZndHVuUQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Acuerdo del Consejo de Ministros de la Unión Europea (UE) sobre las cuotas para 2027 en el Atlántico y el Mediterráneo - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOR3NuY3Z3eWpvaFBhSm9GbEtmZ3RhdFJsamJUMFliazlNZXlJc0V0NGN5RFdEM2ZpQ0pnTFEzMXdwZUtHQ2VINlMtOE5UeW1oTV9CSmVUQnR4b0IyOE1nbWlJLUJ5bEdkTzRkNEtNc2pXMkJfMUs4LXJMZjhOVjhsRGhSaUtnMjZacG1MY0xYOXlrV2lTOUczMHJzaklHYzJqbXZQc1RsMW5TSDlIcFVKeUNlVkxhTWNEcnRaaG9DUi1aVXlNNDJyMzRsaHFmNWtQaUlua0lJRlVHd1dyX3dRZF8zMENPc0dIR1JoZHVqVDZpMkN0b0ZndHVuUQ?oc=5",
-     "vremya": "2026-12-18T12:22Z"
-    }
-   ]
-  },
-  {
-   "tema": "Kast realiza su cuarto cambio de gabinete y refuerza la presencia de partidos en su Gobierno - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-18T12:21Z",
-   "poslednee": "2026-12-18T12:21Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IVXpuWGJuZzFPODhXQktnVDlKVnpSa3lwQ1pEbkVQdU5wYVNQODVGQTRhd296ZllsWm40YjlDX0lKcHh2NEFZMExCZmcteDllWThadkpsM0YzMVN5dmNmbHNvSTRSNEk?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Kast realiza su cuarto cambio de gabinete y refuerza la presencia de partidos en su Gobierno - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IVXpuWGJuZzFPODhXQktnVDlKVnpSa3lwQ1pEbkVQdU5wYVNQODVGQTRhd296ZllsWm40YjlDX0lKcHh2NEFZMExCZmcteDllWThadkpsM0YzMVN5dmNmbHNvSTRSNEk?oc=5",
-     "vremya": "2026-12-18T12:21Z"
+     "zagolovok": "La número 2 de Marlaska niega avisos del CNI y habla de una situación gestionable en Ceuta - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GTC1jQ1I0M3JaWU1nSC1ra2luUTY4UXJpdEI5Sy1TbFNoSlpwRjJoeFktOEpXaDM3LXBadnpIR2M0V2NXZk8weXdkZ3BmWGpQdmtSYWhDMmF2M2tYelZIdGpsNmlSbDFLS19nbnJlSGFRbFJiOU4zTQ?oc=5",
+     "vremya": "2026-12-18T12:50Z"
     }
    ]
   }
