@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-18T21:20Z",
+ "obnovleno": "2026-12-18T21:41Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 15 свежих",
-  "RTVE: 2 подходящих из 83 свежих",
+  "EFE: 2 подходящих из 14 свежих",
+  "RTVE: 2 подходящих из 54 свежих",
   "El País: 1 подходящих из 7 свежих",
-  "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 3 подходящих из 17 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "El Mundo: 0 подходящих из 2 свежих",
+  "20minutos: 1 подходящих из 13 свежих",
+  "Europa Press: 0 подходящих из 0 свежих",
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
@@ -730,73 +730,6 @@
      "zagolovok": "Niño Becerra, economista, alerta sobre el futuro de las empresas que desarrollan la IA: \"El ganador se lo lleva\"",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/santiago-nino-becerra-economista-alerta-sobre-futuro-las-empresas-que-desarrollan-ia-ganador-se-lleva-todo_7074675_0.html",
      "vremya": "2026-12-18T15:42Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PSOE ultima un pacto a su izquierda para blindar cuatro asientos en la Mesa del Congreso",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-18T15:40Z",
-   "poslednee": "2026-12-18T15:40Z",
-   "ssylki": [
-    "https://elpais.com/espana/elecciones-generales/2026-12-18/el-psoe-ultima-un-pacto-a-su-izquierda-para-blindar-cuatro-asientos-en-la-mesa-del-congreso.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El PSOE ultima un pacto a su izquierda para blindar cuatro asientos en la Mesa del Congreso",
-     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-18/el-psoe-ultima-un-pacto-a-su-izquierda-para-blindar-cuatro-asientos-en-la-mesa-del-congreso.html",
-     "vremya": "2026-12-18T15:40Z"
-    }
-   ]
-  },
-  {
-   "tema": "Casi dos tercios de los vascos ven con preocupación un gobierno PP-Vox, según el Deustobarómetro - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T15:25Z",
-   "poslednee": "2026-12-18T15:25Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQajF2UVpFYVlDMlFRd3B1LU9RdXlnbWJUMFZ1dHlkSG5NeTg5dHBWLUtZT1JVUHNPTjhrNml1TU53TG9NTjE3Njk0Yk5SNmV4ckc3YU9TZVk0dXVVcDlxanRRNFdLMHhkSnF1Wkt0Mm8wcVNnUEEzWGJ2aVVxdjdodi1KdGhza0s5bHRqQjVCSUMxRWQxbmdIeGJOMTk3cVRUa1lqdzdoenZwc2pmbnFYN3RmUS1VLXZoQkIxSG5B?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Casi dos tercios de los vascos ven con preocupación un gobierno PP-Vox, según el Deustobarómetro - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQajF2UVpFYVlDMlFRd3B1LU9RdXlnbWJUMFZ1dHlkSG5NeTg5dHBWLUtZT1JVUHNPTjhrNml1TU53TG9NTjE3Njk0Yk5SNmV4ckc3YU9TZVk0dXVVcDlxanRRNFdLMHhkSnF1Wkt0Mm8wcVNnUEEzWGJ2aVVxdjdodi1KdGhza0s5bHRqQjVCSUMxRWQxbmdIeGJOMTk3cVRUa1lqdzdoenZwc2pmbnFYN3RmUS1VLXZoQkIxSG5B?oc=5",
-     "vremya": "2026-12-18T15:25Z"
-    }
-   ]
-  },
-  {
-   "tema": "Informes de ciberseguridad alertan de que los ciberataques pisarán el acelerador en 2027 impulsados por la IA - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T15:23Z",
-   "poslednee": "2026-12-18T15:23Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcXZlWEI2X2JLcGtqOG1jelNMSEtEVjhYR21obWhHZ3hEcVNNS0lCd3Z6NHR1SWJlclZLSHVaMm9OU1c5TXF3ZXZ4VkZjaEZWMFNXN05QSXBRcDhGdko3ODRkbGFyRUxqYS11dWdYZzR0M3hjSnpscF9Ub0piNC02T05UQ1k5bDNNM1dEVnZnelJCbXN0R2hURmxId3kyelNBY1Y5VEI3T1B4d2EtM2Z5RVVSTQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcXZlWEI2X2JLcGtqOG1jelNMSEtEVjhYR21obWhHZ3hEcVNNS0lCd3Z6NHR1SWJlclZLSHVaMm9OU1c5TXF3ZXZ4VkZjaEZWMFNXN05QSXBRcDhGdko3ODRkbGFyRUxqYS11dWdYZzR0M3hjSnpscF9Ub0piNC02T05UQ1k5bDNNM1dEVnZnelJCbXN0R2hURmxId3kyelNBY1Y5VEI3T1B4d2EtM2Z5RVVSTQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Alerta: informes de ciberseguridad prevén que los ciberataques pisarán el acelerador en 2027 impulsados por la IA - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcXZlWEI2X2JLcGtqOG1jelNMSEtEVjhYR21obWhHZ3hEcVNNS0lCd3Z6NHR1SWJlclZLSHVaMm9OU1c5TXF3ZXZ4VkZjaEZWMFNXN05QSXBRcDhGdko3ODRkbGFyRUxqYS11dWdYZzR0M3hjSnpscF9Ub0piNC02T05UQ1k5bDNNM1dEVnZnelJCbXN0R2hURmxId3kyelNBY1Y5VEI3T1B4d2EtM2Z5RVVSTQ?oc=5",
-     "vremya": "2026-12-18T15:23Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Informes de ciberseguridad alertan de que los ciberataques pisarán el acelerador en 2027 impulsados por la IA - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcXZlWEI2X2JLcGtqOG1jelNMSEtEVjhYR21obWhHZ3hEcVNNS0lCd3Z6NHR1SWJlclZLSHVaMm9OU1c5TXF3ZXZ4VkZjaEZWMFNXN05QSXBRcDhGdko3ODRkbGFyRUxqYS11dWdYZzR0M3hjSnpscF9Ub0piNC02T05UQ1k5bDNNM1dEVnZnelJCbXN0R2hURmxId3kyelNBY1Y5VEI3T1B4d2EtM2Z5RVVSTQ?oc=5",
-     "vremya": "2026-12-18T15:23Z"
     }
    ]
   }
