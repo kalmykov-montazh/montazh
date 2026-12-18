@@ -118,6 +118,40 @@ def wrap(draw, text, font, width):
     if cur: lines.append(cur)
     return lines
 
+# 18.12.2026: новые шаблоны ChatGPT (tools/pin_tpl.py). Включить — NEW_DESIGN = True, только после «да» Евгения на образцы
+NEW_DESIGN = False
+VIEWS = ['vlc_20260221_173901.jpg', 'vlc_20260221_174113.jpg', 'vlc_20260221_173651.jpg']
+SPECIAL = {
+    'valencia-in-3-days-itinerary': ('route', 'Valencia', 'in 3 Days', 'Walking route, food and prices',
+        [('Day 1', 'Old town'), ('Day 2', 'City of Arts and beach'), ('Day 3', 'Albufera')]),
+    'spain-itinerary-10-days': ('route', 'Spain', 'in 10 Days', 'By fast train, with travel times',
+        [('Stop 1', 'Madrid'), ('Stop 2', 'Valencia'), ('Stop 3', 'Barcelona')]),
+    'spain-road-trip-itinerary-from-valencia': ('route', 'Spain Road Trip', '7 Days by Car', 'From Valencia and back, with driving times',
+        [('1', 'Peñíscola and Morella'), ('2', 'Teruel'), ('3', 'Albarracín'), ('4', 'Cuenca')]),
+    'moving-to-spain-checklist': ('check', 'Moving to Spain Checklist 2027',
+        ['Choose your visa', 'Collect documents', 'Find a flat', 'Register your address', 'Get your TIE card'], 'Full list on the site'),
+    'spain-packing-list': ('check', 'Spain Packing List by Season',
+        ['Spring: clothes in layers', 'Summer: hat and sunscreen', 'Autumn: a light coat', 'Winter: a warm coat', 'All year: comfy flat shoes'], 'Full list on the site'),
+}
+
+def short(desc, n=64):
+    t = re.split(r'(?<=[.!?])\s|:\s', desc.strip())[0].rstrip('.')
+    if len(t) <= n: return t
+    cut = t[:n + 1]
+    return (cut[:cut.rfind(',')] if cut.rfind(',') > 16 else cut[:cut.rfind(' ')]).rstrip(' ,')
+
+def new_pin(slug, title, desc, src, out, n=0):
+    import pin_tpl as T
+    sp = SPECIAL.get(slug)
+    if sp:
+        src = ROOT / 'tools' / 'pin_src' / VIEWS[n % len(VIEWS)]
+        im = T.route(src, *sp[1:]) if sp[0] == 'route' else T.checklist(src, *sp[1:], center=(.5, .5))
+    else:
+        h = int(hashlib.md5(f'{slug}{n}'.encode()).hexdigest(), 16)
+        im = T.answer(src, title, short(desc), '', [T.WARM, T.GOLD, T.LIGHT][h % 3], (.5, .25))
+    out.parent.mkdir(parents=True, exist_ok=True)
+    im.save(out, 'JPEG', quality=82, optimize=True)
+
 def make_pin(title, src, out):
     im = ImageOps.exif_transpose(Image.open(src)).convert('RGB')
     im = ImageOps.fit(im, (W, H), Image.LANCZOS)
@@ -162,7 +196,7 @@ def pin_row(key, it, v, pool, when):
             h = int(hashlib.md5((it['slug'] + str(v)).encode()).hexdigest(), 16)
             src = pool[h % len(pool)]
         try:
-            make_pin(it['title'], src, out)
+            new_pin(it['slug'], it['title'], it['desc'], src, out, v) if NEW_DESIGN else make_pin(it['title'], src, out)
         except Exception as e:
             print('картинка не вышла', name, str(e)[:80]); return None
     img = f"{BASE}/pins/img/{key}/{name}.jpg"
@@ -217,7 +251,8 @@ def fallas_extra_row(i):
     out = IMG / 'fallas' / f'extra-{i + 1}.jpg'
     if not out.exists():
         try:
-            make_pin(title, ROOT / 'tools' / 'pin_src' / src, out)
+            (new_pin('', title, desc, ROOT / 'tools' / 'pin_src' / src, out, i) if NEW_DESIGN
+             else make_pin(title, ROOT / 'tools' / 'pin_src' / src, out))
         except Exception as e:
             print('картинка не вышла', out.name, str(e)[:80]); return None
     img = f"{BASE}/pins/img/fallas/{out.name}"
