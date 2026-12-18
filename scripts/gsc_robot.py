@@ -5,7 +5,7 @@
 3) пишет robot/gsc_status.csv (по строке на страницу) и robot/gsc_ne_vzyal.md (что не взято, RU/UA и услуги первыми).
 Запросить индексацию обычной страницы API не даёт — это делает воскресная задача по списку из gsc_ne_vzyal.md.
 Вход без ключей: GitHub → Google (Workload Identity), токен приходит в GSC_TOKEN. Запуск — .github/workflows/gsc-robot.yml"""
-import csv, datetime, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+import concurrent.futures, csv, datetime, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'tools'))
 from sitemap_razdely import razdel, RAZDELY
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
@@ -43,17 +43,19 @@ def main():
     old = {r['url']: r for r in csv.DictReader(open(CSV, encoding='utf-8'))} if os.path.exists(CSV) else {}
     # первыми те, что не проверяли, потом не взятые, потом самые давние проверки
     ochered = sorted(locs, key=lambda u: (u in old, old.get(u, {}).get('vzyal') == 'да', old.get(u, {}).get('provereno', '')))
-    oshibki = 0
-    for u in ochered[:LIMIT]:
-        try: s = api('POST', 'https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', {'inspectionUrl': u, 'siteUrl': SITE, 'languageCode': 'ru'})['inspectionResult']['indexStatusResult']
-        except urllib.error.HTTPError as e:
-            oshibki += 1
-            if e.code == 429 or oshibki > 5: print('::warning::остановился:', e.code); break
-            continue
-        ok = 'да' if s.get('verdict') == 'PASS' else 'нет'; o = old.get(u, {})
-        old[u] = dict(url=u, razdel=razdel(u[len(SITE) - 1:]), vzyal=ok, status=s.get('coverageState', ''), zahodil=s.get('lastCrawlTime', '')[:10],
-                      s_daty=o.get('s_daty') if o.get('vzyal') == ok else today, provereno=today)
-        time.sleep(0.2)
+    def odna(u):
+        for n in range(3):
+            try: return u, api('POST', 'https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', {'inspectionUrl': u, 'siteUrl': SITE, 'languageCode': 'ru'})['inspectionResult']['indexStatusResult']
+            except Exception as e: oshibka = e; time.sleep(5 * (n + 1))
+        return u, oshibka
+    plohih = []
+    with concurrent.futures.ThreadPoolExecutor(8) as pool:   # одна проверка идёт 3–5 секунд, по одной 500 страниц не успеть
+        for u, s in pool.map(odna, ochered[:LIMIT]):
+            if isinstance(s, Exception): plohih.append(f'{u}: {s}'); continue
+            ok = 'да' if s.get('verdict') == 'PASS' else 'нет'; o = old.get(u, {})
+            old[u] = dict(url=u, razdel=razdel(u[len(SITE) - 1:]), vzyal=ok, status=s.get('coverageState', ''), zahodil=s.get('lastCrawlTime', '')[:10],
+                          s_daty=o.get('s_daty') if o.get('vzyal') == ok else today, provereno=today)
+    if plohih: print('::warning::не проверено', len(plohih), '— повтор завтра, например', plohih[0])
     rows = sorted((old[u] for u in locs if u in old), key=lambda r: (RAZDELY.index(r['razdel']), r['url']))
     with open(CSV, 'w', encoding='utf-8', newline='') as f:
         w = csv.DictWriter(f, ['url', 'razdel', 'vzyal', 'status', 'zahodil', 's_daty', 'provereno']); w.writeheader(); w.writerows(rows)
