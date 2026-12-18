@@ -210,7 +210,7 @@ _TH_TOPIC = [
     ('собак|кошк|питом|ветеринар|животн|\\bпс[ауо]\\b', 'petplan'),
     ('собак|кошк|питом|корм', 'petgood'),
     ('собак|кошк|питом|корм|лакомств|ветеринар', 'maikai'),  # 14.12.2026
-    ('сч[её]т\\S* за (свет|газ|электр)|тариф\\S* (на )?(свет|газ|электр)|цен\\S* (на )?(свет|газ|электр)|электроэнерг|электричеств|поставщик\\S* (света|газа|электр)|iberdrola|ибердрол', 'iberdrola'),  # 16.12.2026
+    # ПАУЗА 18.12.2026, Iberdrola в соцсетях ждём ответа Tradedoubler: ('сч[её]т\\S* за (свет|газ|электр)|тариф\\S* (на )?(свет|газ|электр)|цен\\S* (на )?(свет|газ|электр)|электроэнерг|электричеств|поставщик\\S* (света|газа|электр)|iberdrola|ибердрол', 'iberdrola'),  # 16.12.2026
     ('видеоигр|компьютерн\\S* игр|\\bsteam\\b|playstation|xbox|nintendo|геймер|игров\\S* (приставк|консол)', 'igry'),  # 16.12.2026
     ('парк развлечен|портавентур|аквапарк|билет\\S* в музе|достопримечат', 'tui'),  # 14.12.2026 Webgains
     ('автодом|кемпер|караван|отключени\\S* (свет|электрич)|без света|блэкаут|апагон|солнечн\\S* панел', 'wattcycle'),  # 14.12.2026 Webgains
@@ -227,10 +227,10 @@ _TH_TOPIC = [
     ('цен[аыу]|св[её]т\\b|зарплат|пенси|меркадон|деньг|\\bевро\\b', 'ekonomika'),
     ('закон|новост|забастов', 'novosti'),
 ]
-_TH_RING = ["avto", "ipoteka", "priehal", "petplan", "bilety", "cheklist", "oteli", "rastamozhka", "arendagaid", "ekonomika", "simbye", "yuristy", "espanole", "muzei", "transfer", "vpn", "bbva", "aip", "novosti", "videogaid", "ekskursii", "fit2trip", "mebel", "bagazh", "strahovka", "priehal", "audiogid", "razbor", "ekonomika", "euroace", "talkual", "falyas", "oae", "economybookings", "surfshark", "arendagaid", "remont", "airalo", "novosti", "legalizaciya", "tiqets", "kondicionery", "petgood", "espanole", "welcome", "upravlenie", "sputnik", "hidemy", "ekonomika", "videogaid", "aviaapp", "montazh", "qeeq", "esim", "vosk", "autoeurope", "amigo", "getrentacar", "novosti", "fallasgaid", "amazon", "dropply", "maikai", "tui", "wattcycle", "iberdrola", "igry", "iberdrola", "falyas", "sroki", "sait"]  # 13.12.2026: Dropply
+_TH_RING = ["avto", "ipoteka", "priehal", "petplan", "bilety", "cheklist", "oteli", "rastamozhka", "arendagaid", "ekonomika", "simbye", "yuristy", "espanole", "muzei", "transfer", "vpn", "bbva", "aip", "novosti", "videogaid", "ekskursii", "fit2trip", "mebel", "bagazh", "strahovka", "priehal", "audiogid", "razbor", "ekonomika", "euroace", "talkual", "falyas", "oae", "economybookings", "surfshark", "arendagaid", "remont", "airalo", "novosti", "legalizaciya", "tiqets", "kondicionery", "petgood", "espanole", "welcome", "upravlenie", "sputnik", "hidemy", "ekonomika", "videogaid", "aviaapp", "montazh", "qeeq", "esim", "vosk", "autoeurope", "amigo", "getrentacar", "novosti", "fallasgaid", "amazon", "dropply", "maikai", "tui", "wattcycle", "igry", "falyas", "sroki", "sait"]  # 13.12.2026: Dropply
 
 # 08.12.2026 (решение Евгения): текстовые посты в Threads залетают чаще роликов — под ними только денежная реклама
-_TH_MONEY = ["yuristy", "espanole", "arendagaid", "ipoteka", "videogaid", "cheklist", "euroace", "priehal", "strahovka", "yuristy", "espanole", "aip", "legalizaciya", "videogaid", "oae", "mebel", "upravlenie", "rastamozhka", "legalizaciya", "iberdrola"]  # 16.12.2026: Iberdrola 70 € за договор  # 13.12.2026: новые партнёры (Яна, Владимир, Сергей) и растаможка — в денежный круг Threads  # 08.12.2026: + видеогайд 29 € (дважды)
+_TH_MONEY = ["yuristy", "espanole", "arendagaid", "ipoteka", "videogaid", "cheklist", "euroace", "priehal", "strahovka", "yuristy", "espanole", "aip", "legalizaciya", "videogaid", "oae", "mebel", "upravlenie", "rastamozhka", "legalizaciya"]  # Iberdrola на паузе с 18.12.2026 (ждём Tradedoubler); 16.12.2026: Iberdrola 70 € за договор  # 13.12.2026: новые партнёры (Яна, Владимир, Сергей) и растаможка — в денежный круг Threads  # 08.12.2026: + видеогайд 29 € (дважды)
 
 def _th_is_text(c):
     m = [str(u).lower() for u in (c.get('mediaUrls') or [])]
