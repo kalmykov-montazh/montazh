@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-19T19:54Z",
+ "obnovleno": "2026-12-19T20:04Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 6 свежих",
-  "RTVE: 0 подходящих из 35 свежих",
+  "EFE: 0 подходящих из 5 свежих",
+  "RTVE: 0 подходящих из 41 свежих",
   "El País: 0 подходящих из 8 свежих",
-  "El Mundo: 0 подходящих из 1 свежих",
-  "20minutos: 3 подходящих из 19 свежих",
+  "El Mundo: 0 подходящих из 2 свежих",
+  "20minutos: 3 подходящих из 18 свежих",
   "Europa Press: 0 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -127,41 +127,6 @@
      "zagolovok": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con más de un centenar de incidencias - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
      "vremya": "2026-12-19T16:11Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno aprobará este lunes una prórroga del blindaje antiquiebra para empresas y estudiará ampliar el escudo social a familias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-19T13:58Z",
-   "poslednee": "2026-12-19T15:55Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOODlVSkVPZlJaUU5VaEhxUzhBQmEzd0dqNUFOY2NILWJJcFJyYjN2bUxCQkNRMDZuZFlEMHBJa0ZNV0dwc3RnR2ZoMmtJZXBPVW9hUFBXbXpGRWZneUpzLUJIUzBLTmxNOHlTSy1LWDV5ZXhCOXVGVXdLNEpTVm0xYzhFa2J3U2Q3dEpCclZLczlCUEFBcXJmdzZEUW9zd3B6VF9FNGVKdVA3RXd5MmZJQ2RhZXhjRUlkOG1DQlp1dUpIaGkwVGR2TmpfNGRiQmNmendwUzJ4R09pWTBRMjY4c1k1LVE?oc=5",
-    "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html",
-    "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno prorrogará el lunes la moratoria contable por la crisis del covid y estudiará ampliar el escudo social - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOODlVSkVPZlJaUU5VaEhxUzhBQmEzd0dqNUFOY2NILWJJcFJyYjN2bUxCQkNRMDZuZFlEMHBJa0ZNV0dwc3RnR2ZoMmtJZXBPVW9hUFBXbXpGRWZneUpzLUJIUzBLTmxNOHlTSy1LWDV5ZXhCOXVGVXdLNEpTVm0xYzhFa2J3U2Q3dEpCclZLczlCUEFBcXJmdzZEUW9zd3B6VF9FNGVKdVA3RXd5MmZJQ2RhZXhjRUlkOG1DQlp1dUpIaGkwVGR2TmpfNGRiQmNmendwUzJ4R09pWTBRMjY4c1k1LVE?oc=5",
-     "vremya": "2026-12-19T13:58Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno aprobará el lunes una prórroga del blindaje antiquiebra para empresas y estudiará ampliar el escudo social",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html",
-     "vremya": "2026-12-19T15:55Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno aprobará este lunes una prórroga del blindaje antiquiebra para empresas y estudiará ampliar el escudo social a familias",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html",
-     "vremya": "2026-12-19T15:55Z"
     }
    ]
   },
@@ -329,6 +294,33 @@
      "zagolovok": "La fórmula para donar una casa a los hijos sin pagar IRPF: el beneficio fiscal para mayores de 65 años",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/formula-para-donar-una-casa-los-hijos-sin-pagar-irpf-beneficio-fiscal-para-mayores-65-anos_7075710_0.html",
      "vremya": "2026-12-19T15:58Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno aprobará este lunes una prórroga del blindaje antiquiebra para empresas y estudiará ampliar el escudo social a familias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-19T15:55Z",
+   "poslednee": "2026-12-19T15:55Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html",
+    "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno aprobará el lunes una prórroga del blindaje antiquiebra para empresas y estudiará ampliar el escudo social",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html",
+     "vremya": "2026-12-19T15:55Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno aprobará este lunes una prórroga del blindaje antiquiebra para empresas y estudiará ampliar el escudo social a familias",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html",
+     "vremya": "2026-12-19T15:55Z"
     }
    ]
   },
