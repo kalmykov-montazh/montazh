@@ -1,13 +1,14 @@
 {
- "obnovleno": "2026-12-19T11:52Z",
+ "obnovleno": "2026-12-19T12:10Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 12 свежих",
-  "RTVE: 0 подходящих из 55 свежих",
-  "El País: 0 подходящих из 5 свежих",
+  "EFE: 1 подходящих из 15 свежих",
+  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "RTVE: 0 подходящих из 0 свежих",
+  "El País: 0 подходящих из 3 свежих",
   "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 7 подходящих из 28 свежих",
-  "Europa Press: 2 подходящих из 8 свежих",
+  "20minutos: 6 подходящих из 30 свежих",
+  "Europa Press: 1 подходящих из 5 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -120,6 +121,26 @@
      "zagolovok": "Asturias, en alerta roja por olas de hasta doce metros y Emergencias enviará un ES-Alert - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5",
      "vremya": "2026-12-19T08:48Z"
+    }
+   ]
+  },
+  {
+   "tema": "Feijóo, Rajoy y Almeida ayudan a Rueda a resolver el \"misterio del Botafumeiro\" en el vídeo del PP gallego",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-19T12:01Z",
+   "poslednee": "2026-12-19T12:01Z",
+   "ssylki": [
+    "https://www.20minutos.es/galicia/feijoo-rajoy-almeida-ayudan-rueda-resolver-misterio-botafumeiro-video-navideno-pp-gallego_7075663_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Feijóo, Rajoy y Almeida ayudan a Rueda a resolver el \"misterio del Botafumeiro\" en el vídeo del PP gallego",
+     "ssylka": "https://www.20minutos.es/galicia/feijoo-rajoy-almeida-ayudan-rueda-resolver-misterio-botafumeiro-video-navideno-pp-gallego_7075663_0.html",
+     "vremya": "2026-12-19T12:01Z"
     }
    ]
   },
@@ -401,26 +422,6 @@
      "zagolovok": "El consulado de México, investigado por la Ley de Nietos, recibió 117.226 solicitudes de nacionalidad antes de las elecciones del 29-N",
      "ssylka": "https://www.20minutos.es/nacional/consulado-mexico-investigando-ley-nietos-recibio-solicitudes-nacionalidad-antes-elecciones-29n_7075420_0.html",
      "vremya": "2026-12-19T06:43Z"
-    }
-   ]
-  },
-  {
-   "tema": "Un nuevo asistente de IA ayuda a la ciudadanía a detectar y no picar en ciberestafas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-19T06:00Z",
-   "poslednee": "2026-12-19T06:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/cataluna/barcelona/lanzan-un-asistente-ia-para-detectar-ciberestafas-aconsejar-ciudadania-para-no-caer-fraudes_7074935_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Un nuevo asistente de IA ayuda a la ciudadanía a detectar y no picar en ciberestafas",
-     "ssylka": "https://www.20minutos.es/cataluna/barcelona/lanzan-un-asistente-ia-para-detectar-ciberestafas-aconsejar-ciudadania-para-no-caer-fraudes_7074935_0.html",
-     "vremya": "2026-12-19T06:00Z"
     }
    ]
   }
