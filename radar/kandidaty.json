@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-19T18:13Z",
+ "obnovleno": "2026-12-19T18:34Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 12 свежих",
-  "RTVE: 2 подходящих из 69 свежих",
-  "El País: 1 подходящих из 4 свежих",
-  "El Mundo: 0 подходящих из 8 свежих",
-  "20minutos: 4 подходящих из 18 свежих",
-  "Europa Press: 0 подходящих из 4 свежих",
+  "EFE: 2 подходящих из 13 свежих",
+  "RTVE: 2 подходящих из 58 свежих",
+  "El País: 0 подходящих из 4 свежих",
+  "El Mundo: 0 подходящих из 7 свежих",
+  "20minutos: 4 подходящих из 21 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -392,46 +392,6 @@
      "zagolovok": "La ley Epstein abre un pulso judicial entre Trump y el Congreso por la transparencia - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSk5qeWU3SmNxWHl0cnNWajMxdGRMcTN0WlVfMXprdy1ONUx2YnpzRmp5VnFJYU96M2RnLS1JNUJnQ0xtS3VBbTZrM1VvYkhNOXFZVjI5QmRuV3hma1BQNVk0ZTdyTkNxZmRmNFgyQ0N2UFJ6bzZqUk9wbjZQVTdqdA?oc=5",
      "vremya": "2026-12-19T13:01Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Operación Navidad de la DGT arranca con nuevas normas y... sin helicópteros en el aire",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-19T12:30Z",
-   "poslednee": "2026-12-19T12:30Z",
-   "ssylki": [
-    "https://www.elmundo.es/motor/2026/12/19/6b26751ae85ece92388b4596.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La Operación Navidad de la DGT arranca con nuevas normas y... sin helicópteros en el aire",
-     "ssylka": "https://www.elmundo.es/motor/2026/12/19/6b26751ae85ece92388b4596.html",
-     "vremya": "2026-12-19T12:30Z"
-    }
-   ]
-  },
-  {
-   "tema": "Fedea advierte del creciente desequilibrio financiero del sistema de pensiones - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-19T12:25Z",
-   "poslednee": "2026-12-19T12:25Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYk1TVWhRNTBCSGtKc20ybC0zSXRmbDBrV183dlRVNXBodFdkcmx0NVZCd0J4dmFiVG5wMC1CdDZhazFjOThCMHp0bEZpX25tSVZsTHlaNmhINlF5c1dQM0lydlRJdDNCczluc1FGTkdlQVpoWEJhRkx6a3BybzZzTlBwYUVXanh1VFJJa0FoXzdDeHUzdkJpSjVYaHF5LXIxUFVNMlFEeVBMUEVwa21NLUhyTkdhNS1tT05oV0hjb09Xa1ZzSUtXTjgydk54X2ZTWXNlanRUdzZ0Y29QeGpPVTB2Y2EwNTExTHNXZw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Fedea advierte del creciente desequilibrio financiero del sistema de pensiones - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYk1TVWhRNTBCSGtKc20ybC0zSXRmbDBrV183dlRVNXBodFdkcmx0NVZCd0J4dmFiVG5wMC1CdDZhazFjOThCMHp0bEZpX25tSVZsTHlaNmhINlF5c1dQM0lydlRJdDNCczluc1FGTkdlQVpoWEJhRkx6a3BybzZzTlBwYUVXanh1VFJJa0FoXzdDeHUzdkJpSjVYaHF5LXIxUFVNMlFEeVBMUEVwa21NLUhyTkdhNS1tT05oV0hjb09Xa1ZzSUtXTjgydk54X2ZTWXNlanRUdzZ0Y29QeGpPVTB2Y2EwNTExTHNXZw?oc=5",
-     "vremya": "2026-12-19T12:25Z"
     }
    ]
   }
