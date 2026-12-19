@@ -30,5 +30,6 @@ cfg={"words":f"{d}/words_final.json","body":f"{d}/body.mp4","audio":f"{d}/audio.
  "images":{n:f"{d}/img/{n}.png" for n in IN['images']},"hook_imgs":hook_imgs,"broll":bro,
  "sait":{"t":round(sa,2),"dur":DUR,"lines":IN['sait'],"small":"kalmykovgroup.com · ссылка в шапке профиля"},"end":IN['end']}
 if IN.get('sait_img'): cfg['sait']['img']=IN['sait_img']
+if IN.get('end_pl'): cfg['end_pl']=IN['end_pl']
 json.dump(cfg,open(f'{d}/cfg.json','w'),ensure_ascii=False,indent=1)
 print('вставки',bro,'сайт',round(sa,2))

@@ -11,7 +11,7 @@ if miss: print('нет файлов',miss); sys.exit(2)
 os.makedirs(f'{v}/img3',exist_ok=True)
 for k in keys: shutil.copy(SRC[k],f'{v}/img3/{k}.png'); c['images'][k]=f'{v}/img3/{k}.png'
 pp=f'/home/claude/p4/plashki/plashka_new_{pl}.png'
-if json.load(open(f'{v}/in.json')).get('plt'):
+if False:  # белые плашки plashka12 отменены 19.12.2026
     pp=f'/tmp/pl_{n}.png'; subprocess.run(['python3','/home/claude/p4/plashka12.py',*json.load(open(f'{v}/in.json'))['plt'],pp],check=True)
 if os.path.exists(pp): shutil.copy(pp,f'{v}/img3/plashka.png'); c['sait']['img2']=f'{v}/img3/plashka.png'
 else: c['sait']['dur']=0.0; c['sait']['t']=-10
