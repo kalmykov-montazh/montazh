@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-19T16:53Z",
+ "obnovleno": "2026-12-19T17:13Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 10 свежих",
-  "RTVE: 1 подходящих из 65 свежих",
+  "EFE: 2 подходящих из 13 свежих",
+  "RTVE: 1 подходящих из 67 свежих",
   "El País: 1 подходящих из 4 свежих",
   "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 7 подходящих из 17 свежих",
+  "20minutos: 6 подходящих из 19 свежих",
   "Europa Press: 0 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -140,7 +140,7 @@
    ]
   },
   {
-   "tema": "La borrasca Diane provoca incidencias en Renfe e interrumpe la circulación entre Madrid y Andalucía",
+   "tema": "La borrasca ‘Diane’ provoca incidencias en Renfe e interrumpe la circulación entre Madrid y Andalucía",
    "izdaniy": 2,
    "izdaniya": [
     "20minutos",
@@ -150,6 +150,7 @@
    "poslednee": "2026-12-19T16:32Z",
    "ssylki": [
     "https://www.20minutos.es/nacional/renfe-advierte-posibles-alteraciones-servicio-ferroviario-este-sabado-domingo-por-borrasca-diane_7075712_0.html",
+    "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html",
     "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html"
    ],
    "zametki": [
@@ -162,6 +163,12 @@
     {
      "izd": "El País",
      "zagolovok": "La borrasca Diane provoca incidencias en Renfe e interrumpe la circulación entre Madrid y Andalucía",
+     "ssylka": "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html",
+     "vremya": "2026-12-19T16:32Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "La borrasca ‘Diane’ provoca incidencias en Renfe e interrumpe la circulación entre Madrid y Andalucía",
      "ssylka": "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html",
      "vremya": "2026-12-19T16:32Z"
     }
@@ -196,6 +203,33 @@
    ]
   },
   {
+   "tema": "ONG marroquí cifra en más de 1.000 los retornados de Ceuta tras las elecciones en España - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-19T14:48Z",
+   "poslednee": "2026-12-19T16:52Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE81a0Jubk5BQ0lLUjFTRTZoVmh3cGl0REtxRUhoRUlSSUhMdko5M005aEtWeDU3SnRYOC1pT1lUbWNuVEZWdERnTkF1QThtNVAxLXluaGRzdDM2UGV3a01Mbnp3UTBtXzVDMmtBOHFRc1NPRk5YSmpj?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTjdqRjkwUzRxc3IxQXFGdzlOQ0tSNFZXbHJVLXRYdGVmZkFaR0RVbDhCV2dSY0dJSlRjSWdKbTVYVDQ1emNudmV0YWdEdllFVlJpRmlxZmFkY0thejhLQWNsU3FDYjRnSGphYURmT2xuLWF3TVBzT2JDZGpTMVZwYmVQa0ZRY08tSFE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Un nuevo grupo rebelde desafía las elecciones de Sudán del Sur y llama a un levantamiento nacional - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81a0Jubk5BQ0lLUjFTRTZoVmh3cGl0REtxRUhoRUlSSUhMdko5M005aEtWeDU3SnRYOC1pT1lUbWNuVEZWdERnTkF1QThtNVAxLXluaGRzdDM2UGV3a01Mbnp3UTBtXzVDMmtBOHFRc1NPRk5YSmpj?oc=5",
+     "vremya": "2026-12-19T14:48Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "ONG marroquí cifra en más de 1.000 los retornados de Ceuta tras las elecciones en España - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTjdqRjkwUzRxc3IxQXFGdzlOQ0tSNFZXbHJVLXRYdGVmZkFaR0RVbDhCV2dSY0dJSlRjSWdKbTVYVDQ1emNudmV0YWdEdllFVlJpRmlxZmFkY0thejhLQWNsU3FDYjRnSGphYURmT2xuLWF3TVBzT2JDZGpTMVZwYmVQa0ZRY08tSFE?oc=5",
+     "vremya": "2026-12-19T16:52Z"
+    }
+   ]
+  },
+  {
    "tema": "La fórmula para donar una casa a los hijos sin pagar IRPF: el beneficio fiscal para mayores de 65 años",
    "izdaniy": 1,
    "izdaniya": [
@@ -212,26 +246,6 @@
      "zagolovok": "La fórmula para donar una casa a los hijos sin pagar IRPF: el beneficio fiscal para mayores de 65 años",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/formula-para-donar-una-casa-los-hijos-sin-pagar-irpf-beneficio-fiscal-para-mayores-65-anos_7075710_0.html",
      "vremya": "2026-12-19T15:58Z"
-    }
-   ]
-  },
-  {
-   "tema": "Un nuevo grupo rebelde desafía las elecciones de Sudán del Sur y llama a un levantamiento nacional - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-19T14:48Z",
-   "poslednee": "2026-12-19T14:48Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE81a0Jubk5BQ0lLUjFTRTZoVmh3cGl0REtxRUhoRUlSSUhMdko5M005aEtWeDU3SnRYOC1pT1lUbWNuVEZWdERnTkF1QThtNVAxLXluaGRzdDM2UGV3a01Mbnp3UTBtXzVDMmtBOHFRc1NPRk5YSmpj?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Un nuevo grupo rebelde desafía las elecciones de Sudán del Sur y llama a un levantamiento nacional - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81a0Jubk5BQ0lLUjFTRTZoVmh3cGl0REtxRUhoRUlSSUhMdko5M005aEtWeDU3SnRYOC1pT1lUbWNuVEZWdERnTkF1QThtNVAxLXluaGRzdDM2UGV3a01Mbnp3UTBtXzVDMmtBOHFRc1NPRk5YSmpj?oc=5",
-     "vremya": "2026-12-19T14:48Z"
     }
    ]
   },
@@ -473,26 +487,6 @@
      "zagolovok": "Un militar de Vox y dos jóvenes de PSOE y Vox dirigirán el primer Pleno del Congreso de la nueva legislatura",
      "ssylka": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-psoe-vox-dirigiran-primer-pleno-congreso-nueva-legislatura-20261219125955.html",
      "vremya": "2026-12-19T11:59Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno autoriza un contrato de más de 135 millones para carreteras de Aragón y Murcia",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-19T11:00Z",
-   "poslednee": "2026-12-19T11:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/motor/actualidad/gobierno-funciones-autoriza-contrato-mas-135-millones-euros-para-carreteras-aragon-murcia_7073874_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno autoriza un contrato de más de 135 millones para carreteras de Aragón y Murcia",
-     "ssylka": "https://www.20minutos.es/motor/actualidad/gobierno-funciones-autoriza-contrato-mas-135-millones-euros-para-carreteras-aragon-murcia_7073874_0.html",
-     "vremya": "2026-12-19T11:00Z"
     }
    ]
   }
