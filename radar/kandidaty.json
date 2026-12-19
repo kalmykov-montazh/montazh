@@ -1,30 +1,31 @@
 {
- "obnovleno": "2026-12-19T08:27Z",
+ "obnovleno": "2026-12-19T08:48Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 12 свежих",
-  "RTVE: 0 подходящих из 61 свежих",
+  "EFE: 5 подходящих из 10 свежих",
+  "RTVE: 1 подходящих из 72 свежих",
   "El País: 0 подходящих из 0 свежих",
-  "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 9 подходящих из 42 свежих",
-  "Europa Press: 0 подходящих из 0 свежих",
+  "El Mundo: 0 подходящих из 2 свежих",
+  "20minutos: 7 подходящих из 36 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Consumo amplía su alerta sobre semillas tóxicas a bolsas de pimienta de El Corte Inglés - EFE - Agencia de noticias",
+   "tema": "Asturias, en alerta roja por olas de hasta doce metros - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
     "20minutos",
     "EFE"
    ],
    "pervoe": "2026-12-19T06:49Z",
-   "poslednee": "2026-12-19T08:22Z",
+   "poslednee": "2026-12-19T08:42Z",
    "ssylki": [
     "https://www.20minutos.es/nacional/redsys-renfe-aena-hacienda-ola-ciberataques-espana-solo-una-semana-pone-alerta-empresas-organismos_7075499_0.html",
     "https://www.20minutos.es/nacional/redsys-renfe-aena-hacienda-ola-ciberataques-espana-solo-una-semana-pone-alerta-empresas-organismos_7075499_0.html",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdm5kaC15RzJCbWpjbGVHV0Z5NjNrZmxKX1RvbmZhemhlZDgybHlyY3ZXT0ZySnVYVHBlUUpIT015eVRPajBwTW84WjhKSFdJTFFfMkl1YUViSy16U2lJMHhsS2Jmak9WYlBETFJoRXpkQVBpUUR1TFlrTnBQbEt5OUlXMGZjUWJFWi1fdQ?oc=5",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX3RoVndUcnd5ZVdsUUhqakwyWkw2TmlVaFpidmNIRF9NS05qcFFKNEp3bDgxRlZFcmplcUtNS2llZGdVbF9nV09fa0JPT0M5YU5jNEtpMDFYdUtzWFM1Mk5VRDNEWW1XbEMyRzdFVmN4cHN3VHhudThRdHYzcUtET3lsYXE1cmNnUXR0MWF5OU8xX05vdDYxRmpKdGQ3cnN1aWpNRHZCM1pUdFZITExN?oc=5"
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX3RoVndUcnd5ZVdsUUhqakwyWkw2TmlVaFpidmNIRF9NS05qcFFKNEp3bDgxRlZFcmplcUtNS2llZGdVbF9nV09fa0JPT0M5YU5jNEtpMDFYdUtzWFM1Mk5VRDNEWW1XbEMyRzdFVmN4cHN3VHhudThRdHYzcUtET3lsYXE1cmNnUXR0MWF5OU8xX05vdDYxRmpKdGQ3cnN1aWpNRHZCM1pUdFZITExN?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5"
    ],
    "zametki": [
     {
@@ -50,6 +51,52 @@
      "zagolovok": "Consumo amplía su alerta sobre semillas tóxicas a bolsas de pimienta de El Corte Inglés - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX3RoVndUcnd5ZVdsUUhqakwyWkw2TmlVaFpidmNIRF9NS05qcFFKNEp3bDgxRlZFcmplcUtNS2llZGdVbF9nV09fa0JPT0M5YU5jNEtpMDFYdUtzWFM1Mk5VRDNEWW1XbEMyRzdFVmN4cHN3VHhudThRdHYzcUtET3lsYXE1cmNnUXR0MWF5OU8xX05vdDYxRmpKdGQ3cnN1aWpNRHZCM1pUdFZITExN?oc=5",
      "vremya": "2026-12-19T08:22Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Asturias, en alerta roja por olas de hasta doce metros - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5",
+     "vremya": "2026-12-19T08:42Z"
+    }
+   ]
+  },
+  {
+   "tema": "Israel mata a otros dos palestinos en Gaza, son al menos 40 desde el Gobierno de Eisenkot - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-19T08:41Z",
+   "poslednee": "2026-12-19T08:41Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5La2NyMEp5YUVWZGdhLWEtYW5nU041UjRaVGV6VTdrUTZlQlc2Tlhia2c3NVc5WGd3MVdPSmQzaHVZZnRqX3Bnd2dhSnYxR3oyNndBZWVYNEI1NjNZM0E2N1ZSbDRtZDNlLTZRbjRVcFE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Israel mata a otros dos palestinos en Gaza, son al menos 40 desde el Gobierno de Eisenkot - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5La2NyMEp5YUVWZGdhLWEtYW5nU041UjRaVGV6VTdrUTZlQlc2Tlhia2c3NVc5WGd3MVdPSmQzaHVZZnRqX3Bnd2dhSnYxR3oyNndBZWVYNEI1NjNZM0E2N1ZSbDRtZDNlLTZRbjRVcFE?oc=5",
+     "vremya": "2026-12-19T08:41Z"
+    }
+   ]
+  },
+  {
+   "tema": "Un informe alerta de que la cobertura informativa de la crisis en Ceuta allanó el camino a los \"discursos de odio\" - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-19T08:20Z",
+   "poslednee": "2026-12-19T08:20Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZWVLb1h6cHlNMkwtbE9HMU82aTZJTnRFd2VMOHZEVlZFSnRHRG1jam1iQXJud185QXFOMWpkRG42NEFhUEFjZ0F1RjJ3dDRqaGZ6YWVCc3dUeFRscTdiREdXZWdrS1VKeFUtVWVCWWphVWdiR05YVURiV3pLTktER1Y2QzltQ1F5RS1iSklUVW9kX2l2MnN0N3pHTlBsRGNuOWUwYlpwclpZQXBLeVJ5OWxTVXRXbGRGZ0publhWWUtUNGhvMFVMckMtSXZnQQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Un informe alerta de que la cobertura informativa de la crisis en Ceuta allanó el camino a los \"discursos de odio\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZWVLb1h6cHlNMkwtbE9HMU82aTZJTnRFd2VMOHZEVlZFSnRHRG1jam1iQXJud185QXFOMWpkRG42NEFhUEFjZ0F1RjJ3dDRqaGZ6YWVCc3dUeFRscTdiREdXZWdrS1VKeFUtVWVCWWphVWdiR05YVURiV3pLTktER1Y2QzltQ1F5RS1iSklUVW9kX2l2MnN0N3pHTlBsRGNuOWUwYlpwclpZQXBLeVJ5OWxTVXRXbGRGZ0publhWWUtUNGhvMFVMckMtSXZnQQ?oc=5",
+     "vremya": "2026-12-19T08:20Z"
     }
    ]
   },
