@@ -11,11 +11,13 @@ for n in ('gigaam-v3-rnnt','gigaam-v2-rnnt'):
 os.makedirs('res',exist_ok=True)
 for f in sys.argv[1:]:
     x=np.frombuffer(subprocess.run([FF,'-v','error','-i',f,'-ac','1','-ar','16000','-f','f32le','-'],capture_output=True).stdout,np.float32)
-    s,_=m.transcribe(x,language='ru',word_timestamps=True,condition_on_previous_text=False,beam_size=5,vad_filter=False)
+    for z in (0,0.7,1.6):   # сбой whisper на тишине в хвосте: добавить тишины и повторить (19.12.2026)
+        try: s=list(m.transcribe(np.concatenate([x,np.zeros(int(z*16000),np.float32)]),language='ru',word_timestamps=True,condition_on_previous_text=False,beam_size=5 if z==0 else 4,vad_filter=False)[0]); break
+        except IndexError as er: print('повтор',f,z,er); s=[]
     R={'w':[[w.word.strip(),round(w.start,2),round(w.end,2),round(w.probability,2)] for q in s for w in (q.words or [])],'g':[]}
     if g:
         h=800; e=np.sqrt((x[:len(x)//h*h].reshape(-1,h)**2).mean(1)); e=np.convolve(e,np.ones(4)/4,'same'); i=0
-        while i<len(e):
+        while i<len(e)-8:
             j=len(e) if len(e)-i<=360 else i+200+int(np.argmin(e[i+200:i+360])); q=g.recognize(x[i*h:j*h],sample_rate=16000); t0=i*h/16000
             cur='';st=0
             for tk,ts in zip(q.tokens,q.timestamps):
