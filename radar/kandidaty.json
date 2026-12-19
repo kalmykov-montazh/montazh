@@ -1,18 +1,131 @@
 {
- "obnovleno": "2026-12-19T07:27Z",
+ "obnovleno": "2026-12-19T07:47Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "EFE: 0 подходящих из 0 свежих",
-  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "RTVE: 0 подходящих из 0 свежих",
-  "El País: 0 подходящих из 3 свежих",
+  "EFE: 2 подходящих из 15 свежих",
+  "RTVE: 0 подходящих из 38 свежих",
+  "El País: 0 подходящих из 1 свежих",
   "El Mundo: 0 подходящих из 1 свежих",
-  "20minutos: 4 подходящих из 24 свежих",
+  "20minutos: 10 подходящих из 43 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Una oleada de ciberataques golpea a empresas españolas, entre ellas Renfe, Aena o La Liga - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "EFE"
+   ],
+   "pervoe": "2026-12-19T06:49Z",
+   "poslednee": "2026-12-19T07:05Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/redsys-renfe-aena-hacienda-ola-ciberataques-espana-solo-una-semana-pone-alerta-empresas-organismos_7075499_0.html",
+    "https://www.20minutos.es/nacional/redsys-renfe-aena-hacienda-ola-ciberataques-espana-solo-una-semana-pone-alerta-empresas-organismos_7075499_0.html",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdm5kaC15RzJCbWpjbGVHV0Z5NjNrZmxKX1RvbmZhemhlZDgybHlyY3ZXT0ZySnVYVHBlUUpIT015eVRPajBwTW84WjhKSFdJTFFfMkl1YUViSy16U2lJMHhsS2Jmak9WYlBETFJoRXpkQVBpUUR1TFlrTnBQbEt5OUlXMGZjUWJFWi1fdQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La ola de ciberataques en España en solo una semana pone en alerta a empresas y organismos",
+     "ssylka": "https://www.20minutos.es/nacional/redsys-renfe-aena-hacienda-ola-ciberataques-espana-solo-una-semana-pone-alerta-empresas-organismos_7075499_0.html",
+     "vremya": "2026-12-19T06:49Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "De Redsys a Renfe, Aena o Hacienda: la ola de ciberataques en España en solo una semana pone en alerta a empresas y organismos",
+     "ssylka": "https://www.20minutos.es/nacional/redsys-renfe-aena-hacienda-ola-ciberataques-espana-solo-una-semana-pone-alerta-empresas-organismos_7075499_0.html",
+     "vremya": "2026-12-19T06:49Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Una oleada de ciberataques golpea a empresas españolas, entre ellas Renfe, Aena o La Liga - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdm5kaC15RzJCbWpjbGVHV0Z5NjNrZmxKX1RvbmZhemhlZDgybHlyY3ZXT0ZySnVYVHBlUUpIT015eVRPajBwTW84WjhKSFdJTFFfMkl1YUViSy16U2lJMHhsS2Jmak9WYlBETFJoRXpkQVBpUUR1TFlrTnBQbEt5OUlXMGZjUWJFWi1fdQ?oc=5",
+     "vremya": "2026-12-19T07:05Z"
+    }
+   ]
+  },
+  {
+   "tema": "Cientos de evacuados tras un ataque ucraniano contra la región fronteriza rusa de Rostov - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-19T07:35Z",
+   "poslednee": "2026-12-19T07:35Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9ibGtQVmd0M19IY1RPYlRKSlZWdUNyOXBEeXVIdGZ2dWV5WWZQa0VvOGtHeDMwdkZCeTdyYzd0SGJfbElHakxiNWotZmx2cG11Y2IzLWJxVnVMX1F3a09RVmROUEpVTUREekRFT1ZLSFlNQQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Cientos de evacuados tras un ataque ucraniano contra la región fronteriza rusa de Rostov - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ibGtQVmd0M19IY1RPYlRKSlZWdUNyOXBEeXVIdGZ2dWV5WWZQa0VvOGtHeDMwdkZCeTdyYzd0SGJfbElHakxiNWotZmx2cG11Y2IzLWJxVnVMX1F3a09RVmROUEpVTUREekRFT1ZLSFlNQQ?oc=5",
+     "vremya": "2026-12-19T07:35Z"
+    }
+   ]
+  },
+  {
+   "tema": "¿Tu perro o gato bebe demasiado? Cuándo la sed puede convertirse en alerta",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-19T07:32Z",
+   "poslednee": "2026-12-19T07:32Z",
+   "ssylki": [
+    "https://www.20minutos.es/animaleros/perro-gato-bebe-demasiado-cuando-sed-puede-convertirse-una-senal-alerta_7028180_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "¿Tu perro o gato bebe demasiado? Cuándo la sed puede convertirse en alerta",
+     "ssylka": "https://www.20minutos.es/animaleros/perro-gato-bebe-demasiado-cuando-sed-puede-convertirse-una-senal-alerta_7028180_0.html",
+     "vremya": "2026-12-19T07:32Z"
+    }
+   ]
+  },
+  {
+   "tema": "China crea parques para los gatos callejeros donde las visitas ayudan a financiar su cuidado",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-19T07:28Z",
+   "poslednee": "2026-12-19T07:28Z",
+   "ssylki": [
+    "https://www.20minutos.es/animaleros/gatos/china-crea-parques-para-los-gatos-callejeros-donde-las-visitas-ayudan-financiar-su-cuidado_7046618_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "China crea parques para los gatos callejeros donde las visitas ayudan a financiar su cuidado",
+     "ssylka": "https://www.20minutos.es/animaleros/gatos/china-crea-parques-para-los-gatos-callejeros-donde-las-visitas-ayudan-financiar-su-cuidado_7046618_0.html",
+     "vremya": "2026-12-19T07:28Z"
+    }
+   ]
+  },
+  {
+   "tema": "Corretja: \"El regreso de Carlos Alcaraz fue histórico y eso le va a ayudar para que su 2027 sea mejor\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-19T07:20Z",
+   "poslednee": "2026-12-19T07:20Z",
+   "ssylki": [
+    "https://www.20minutos.es/deportes/tenis/alex-corretja-mito-tenis-espanol-regreso-carlos-alcaraz-fue-historico-eso-le-va-ayudar-para-que-su-2027-sea-mejor_7075399_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Corretja: \"El regreso de Carlos Alcaraz fue histórico y eso le va a ayudar para que su 2027 sea mejor\"",
+     "ssylka": "https://www.20minutos.es/deportes/tenis/alex-corretja-mito-tenis-espanol-regreso-carlos-alcaraz-fue-historico-eso-le-va-ayudar-para-que-su-2027-sea-mejor_7075399_0.html",
+     "vremya": "2026-12-19T07:20Z"
+    }
+   ]
+  },
   {
    "tema": "La Aemet adelanta el tiempo que hará en Nochebuena y Navidad: \"No será especialmente frío\"",
    "izdaniy": 1,
@@ -30,26 +143,6 @@
      "zagolovok": "La Aemet adelanta el tiempo que hará en Nochebuena y Navidad: \"No será especialmente frío\"",
      "ssylka": "https://www.20minutos.es/nacional/aemet-adelanta-tiempo-nochebuena-navidad_7075515_0.html",
      "vremya": "2026-12-19T06:50Z"
-    }
-   ]
-  },
-  {
-   "tema": "La ola de ciberataques en España en solo una semana pone en alerta a empresas y organismos",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-19T06:49Z",
-   "poslednee": "2026-12-19T06:49Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/redsys-renfe-aena-hacienda-ola-ciberataques-espana-solo-una-semana-pone-alerta-empresas-organismos_7075499_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La ola de ciberataques en España en solo una semana pone en alerta a empresas y organismos",
-     "ssylka": "https://www.20minutos.es/nacional/redsys-renfe-aena-hacienda-ola-ciberataques-espana-solo-una-semana-pone-alerta-empresas-organismos_7075499_0.html",
-     "vremya": "2026-12-19T06:49Z"
     }
    ]
   },
@@ -77,6 +170,26 @@
      "zagolovok": "El consulado de México, investigado por la Ley de Nietos, recibió 117.226 solicitudes de nacionalidad antes de las elecciones del 29-N",
      "ssylka": "https://www.20minutos.es/nacional/consulado-mexico-investigando-ley-nietos-recibio-solicitudes-nacionalidad-antes-elecciones-29n_7075420_0.html",
      "vremya": "2026-12-19T06:43Z"
+    }
+   ]
+  },
+  {
+   "tema": "Un nuevo asistente de IA ayuda a la ciudadanía a detectar y no picar en ciberestafas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-19T06:00Z",
+   "poslednee": "2026-12-19T06:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/cataluna/barcelona/lanzan-un-asistente-ia-para-detectar-ciberestafas-aconsejar-ciudadania-para-no-caer-fraudes_7074935_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Un nuevo asistente de IA ayuda a la ciudadanía a detectar y no picar en ciberestafas",
+     "ssylka": "https://www.20minutos.es/cataluna/barcelona/lanzan-un-asistente-ia-para-detectar-ciberestafas-aconsejar-ciudadania-para-no-caer-fraudes_7074935_0.html",
+     "vremya": "2026-12-19T06:00Z"
     }
    ]
   }
