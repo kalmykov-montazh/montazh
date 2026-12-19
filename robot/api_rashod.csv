@@ -131,3 +131,5 @@ vremya,metka,model,vhod,kesh_chtenie,kesh_zapis,vyhod,poiskov,usd
 2026-12-19 08:48,novosti-utro,claude-opus-5-5,6018,73704,46485,6301,4,0.4520
 2026-12-19 09:28,novosti-ek1,claude-sonnet-5-5,5991,6182,53575,1470,5,0.2119
 2026-12-19 13:31,novosti-ek2,claude-sonnet-5-5,5912,6182,52469,1623,5,0.2105
+2026-12-19 16:54,novosti-vecher,claude-opus-5-5,5964,35241,45898,7094,4,0.4493
+2026-12-19 16:54,novosti-vecher,claude-opus-5-5,2052,0,3960,2372,0,0.0754
