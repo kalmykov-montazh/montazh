@@ -1,39 +1,31 @@
 {
- "obnovleno": "2026-12-19T19:14Z",
+ "obnovleno": "2026-12-19T19:34Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 10 свежих",
-  "RTVE: 1 подходящих из 41 свежих",
-  "El País: 0 подходящих из 5 свежих",
-  "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 5 подходящих из 15 свежих",
+  "EFE: 0 подходящих из 7 свежих",
+  "RTVE: 0 подходящих из 51 свежих",
+  "El País: 0 подходящих из 7 свежих",
+  "El Mundo: 0 подходящих из 1 свежих",
+  "20minutos: 4 подходящих из 16 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
    "tema": "Illa se abre a \"colaborar\" con el próximo Gobierno de Feijóo si \"respeta\" a Cataluña - RTVE.es - RTVE.es",
-   "izdaniy": 3,
+   "izdaniy": 2,
    "izdaniya": [
     "20minutos",
-    "EFE",
     "RTVE"
    ],
-   "pervoe": "2026-12-19T13:26Z",
+   "pervoe": "2026-12-19T13:44Z",
    "poslednee": "2026-12-19T17:14Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV2JSLXpwUE8wNjhNaUNjblVqb2ZNekktOGpnMnpkTHdBR0xUSXNDOF9pQ21JVjlhYllFQWpqUmJ2WTVLVkpYOVRfQ2JxalpvVVZuSXd0ak9ibGtKS2FKNVV3V2Y4Yk1NQkN6R3FLeF9JenRDRzNEZDRoS29ZUWtxSw?oc=5",
     "https://www.20minutos.es/cataluna/illa-promete-nuevo-gobierno-colaborar-si-respeta-cataluna-firmeza-si-no-hace_7075692_0.html",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3ZJZkNiUWp1Mnhxdl94RFlvU29qVnAtT2t6V2J5ck1uem5yRnJGalliNV92LVhrb3d0bXZMLVR0RHRaSnRyclRpUFVDWWlkMGtoa1lTNEItVWpUUUZ0WE12RUh6VDNIaVNqOUhIWTZsX2UyeHFtOWNfZ1ZUbUQ5VXFhdWIyVGVtWnMwb1NieDNnOW04MnpQLUZyNmd5ZlNJSlhvSFdGamdEajUyM1EwRE94RQ?oc=5",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3ZJZkNiUWp1Mnhxdl94RFlvU29qVnAtT2t6V2J5ck1uem5yRnJGalliNV92LVhrb3d0bXZMLVR0RHRaSnRyclRpUFVDWWlkMGtoa1lTNEItVWpUUUZ0WE12RUh6VDNIaVNqOUhIWTZsX2UyeHFtOWNfZ1ZUbUQ5VXFhdWIyVGVtWnMwb1NieDNnOW04MnpQLUZyNmd5ZlNJSlhvSFdGamdEajUyM1EwRE94RQ?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "SaIvador Illa, \"dispuesto a colaborar\" con el próximo Gobierno de Feijóo si \"respeta\" a Cataluña - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV2JSLXpwUE8wNjhNaUNjblVqb2ZNekktOGpnMnpkTHdBR0xUSXNDOF9pQ21JVjlhYllFQWpqUmJ2WTVLVkpYOVRfQ2JxalpvVVZuSXd0ak9ibGtKS2FKNVV3V2Y4Yk1NQkN6R3FLeF9JenRDRzNEZDRoS29ZUWtxSw?oc=5",
-     "vremya": "2026-12-19T13:26Z"
-    },
     {
      "izd": "20minutos",
      "zagolovok": "Illa promete al nuevo Gobierno \"colaborar\" si respeta a Cataluña y \"firmeza\" si no lo hace",
