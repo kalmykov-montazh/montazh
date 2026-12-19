@@ -344,13 +344,13 @@ SEASON_END = datetime.datetime(2027, 1, 4, tzinfo=datetime.timezone.utc)
 # как доска создана в Pinterest и лента к ней подключена — тогда вписать ключ в TOPICS_ON. До этого всё идёт в общие EN/ES.
 # Порядок важен: берётся первая подошедшая тема (ищем в адресе статьи)
 TOPICS = {
-    'spanish':  ('en', 'Learn Spanish in Spain', re.compile(r'spanish-(course|summer|school|lesson)|learn-spanish')),
-    'routes':   ('en', 'Spain Itineraries and Road Trips', re.compile(r'itinerary|road-trip|train|car-rental|ferry|packing')),
-    'moving':   ('en', 'Moving to Spain Checklist', re.compile(r'moving|visa|renting|rent-|mortgage|buy|tie|nie|padron|residen|health|insurance|bank')),
+    'spanish':  ('en', 'Learn Spanish in Spain', re.compile(r'spanish-(course|summer|school|lesson|phrases)|learn-spanish|studying-spanish')),
+    'routes':   ('en', 'Spain Itineraries and Road Trips', re.compile(r'10-days|road-trip|-train|car-rental|ferry|packing')),
+    'moving':   ('en', 'Moving to Spain Checklist', re.compile(r'moving|-visa|renting|apartment|landlord|mortgage|buying-a-home|nie-|arraigo|empadron|degree-|ccse|citizenship|90-180|driving-in|health|-bank')),
     'valencia': ('en', 'Valencia Travel Guide', re.compile(r'valencia|albufera')),
     'vervlc':   ('es', 'Qué ver en Valencia', re.compile(r'valencia|albufera')),
 }
-TOPICS_ON = set()
+TOPICS_ON = {'moving'}      # 19.12.2026 — доска Moving to Spain Checklist создана и подключена
 
 def topic_of(key, slug, only_on=True):
     for t, (lang, _, rx) in TOPICS.items():
