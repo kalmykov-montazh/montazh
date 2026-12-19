@@ -1,51 +1,16 @@
 {
- "obnovleno": "2026-12-19T19:34Z",
+ "obnovleno": "2026-12-19T19:54Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 7 свежих",
-  "RTVE: 0 подходящих из 51 свежих",
-  "El País: 0 подходящих из 7 свежих",
+  "EFE: 0 подходящих из 6 свежих",
+  "RTVE: 0 подходящих из 35 свежих",
+  "El País: 0 подходящих из 8 свежих",
   "El Mundo: 0 подходящих из 1 свежих",
-  "20minutos: 4 подходящих из 16 свежих",
-  "Europa Press: 0 подходящих из 1 свежих",
+  "20minutos: 3 подходящих из 19 свежих",
+  "Europa Press: 0 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
-  {
-   "tema": "Illa se abre a \"colaborar\" con el próximo Gobierno de Feijóo si \"respeta\" a Cataluña - RTVE.es - RTVE.es",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-19T13:44Z",
-   "poslednee": "2026-12-19T17:14Z",
-   "ssylki": [
-    "https://www.20minutos.es/cataluna/illa-promete-nuevo-gobierno-colaborar-si-respeta-cataluna-firmeza-si-no-hace_7075692_0.html",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3ZJZkNiUWp1Mnhxdl94RFlvU29qVnAtT2t6V2J5ck1uem5yRnJGalliNV92LVhrb3d0bXZMLVR0RHRaSnRyclRpUFVDWWlkMGtoa1lTNEItVWpUUUZ0WE12RUh6VDNIaVNqOUhIWTZsX2UyeHFtOWNfZ1ZUbUQ5VXFhdWIyVGVtWnMwb1NieDNnOW04MnpQLUZyNmd5ZlNJSlhvSFdGamdEajUyM1EwRE94RQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3ZJZkNiUWp1Mnhxdl94RFlvU29qVnAtT2t6V2J5ck1uem5yRnJGalliNV92LVhrb3d0bXZMLVR0RHRaSnRyclRpUFVDWWlkMGtoa1lTNEItVWpUUUZ0WE12RUh6VDNIaVNqOUhIWTZsX2UyeHFtOWNfZ1ZUbUQ5VXFhdWIyVGVtWnMwb1NieDNnOW04MnpQLUZyNmd5ZlNJSlhvSFdGamdEajUyM1EwRE94RQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Illa promete al nuevo Gobierno \"colaborar\" si respeta a Cataluña y \"firmeza\" si no lo hace",
-     "ssylka": "https://www.20minutos.es/cataluna/illa-promete-nuevo-gobierno-colaborar-si-respeta-cataluna-firmeza-si-no-hace_7075692_0.html",
-     "vremya": "2026-12-19T13:44Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Illa se abre a \"colaborar\" con el próximo Gobierno de Feijóo si \"respeta\" a Cataluña - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3ZJZkNiUWp1Mnhxdl94RFlvU29qVnAtT2t6V2J5ck1uem5yRnJGalliNV92LVhrb3d0bXZMLVR0RHRaSnRyclRpUFVDWWlkMGtoa1lTNEItVWpUUUZ0WE12RUh6VDNIaVNqOUhIWTZsX2UyeHFtOWNfZ1ZUbUQ5VXFhdWIyVGVtWnMwb1NieDNnOW04MnpQLUZyNmd5ZlNJSlhvSFdGamdEajUyM1EwRE94RQ?oc=5",
-     "vremya": "2026-12-19T17:11Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Illa se abre a \"colaborar\" con el próximo Gobierno de Feijóo si \"respeta\" a Cataluña - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3ZJZkNiUWp1Mnhxdl94RFlvU29qVnAtT2t6V2J5ck1uem5yRnJGalliNV92LVhrb3d0bXZMLVR0RHRaSnRyclRpUFVDWWlkMGtoa1lTNEItVWpUUUZ0WE12RUh6VDNIaVNqOUhIWTZsX2UyeHFtOWNfZ1ZUbUQ5VXFhdWIyVGVtWnMwb1NieDNnOW04MnpQLUZyNmd5ZlNJSlhvSFdGamdEajUyM1EwRE94RQ?oc=5",
-     "vremya": "2026-12-19T17:14Z"
-    }
-   ]
-  },
   {
    "tema": "Una ONG marroquí cifra en más de 1.000 los migrantes retornados desde Ceuta tras las elecciones en España",
    "izdaniy": 2,
@@ -221,6 +186,26 @@
    ]
   },
   {
+   "tema": "Comprobar Bonoloto: resultados de hoy, sábado 19 de diciembre de 2026",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-19T19:00Z",
+   "poslednee": "2026-12-19T19:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-sabado-19-diciembre-2026_7075748_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Comprobar Bonoloto: resultados de hoy, sábado 19 de diciembre de 2026",
+     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-sabado-19-diciembre-2026_7075748_0.html",
+     "vremya": "2026-12-19T19:00Z"
+    }
+   ]
+  },
+  {
    "tema": "Los bancos de Estados Unidos activan su alerta 'DEFCON 1' ante la ola de ciberataques: \"Está en riesgo nuestra estabilidad\"",
    "izdaniy": 1,
    "izdaniya": [
@@ -297,6 +282,33 @@
      "zagolovok": "🌨️ La AEMET señala que va nevar cada vez menos y más alto 🏔️. - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYVF2R05YWlloWGFuUEZrLVBtUWstT3ZNVE9kV0tsclVKSDdua1pfSXZHWUZBQmpiWXRORS1iQkpPLUpFOUlJcThHT2Ntc3dDWmFuNkRvQzY3YkFrY015SjBVWUtFOUpKLTdJakk0VmY3U2w0Nk93dF9WT1MwNkNmQnQ3SU1vZw?oc=5",
      "vremya": "2026-12-19T17:15Z"
+    }
+   ]
+  },
+  {
+   "tema": "Illa se abre a \"colaborar\" con el próximo Gobierno de Feijóo si \"respeta\" a Cataluña - RTVE.es - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-19T17:11Z",
+   "poslednee": "2026-12-19T17:14Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3ZJZkNiUWp1Mnhxdl94RFlvU29qVnAtT2t6V2J5ck1uem5yRnJGalliNV92LVhrb3d0bXZMLVR0RHRaSnRyclRpUFVDWWlkMGtoa1lTNEItVWpUUUZ0WE12RUh6VDNIaVNqOUhIWTZsX2UyeHFtOWNfZ1ZUbUQ5VXFhdWIyVGVtWnMwb1NieDNnOW04MnpQLUZyNmd5ZlNJSlhvSFdGamdEajUyM1EwRE94RQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3ZJZkNiUWp1Mnhxdl94RFlvU29qVnAtT2t6V2J5ck1uem5yRnJGalliNV92LVhrb3d0bXZMLVR0RHRaSnRyclRpUFVDWWlkMGtoa1lTNEItVWpUUUZ0WE12RUh6VDNIaVNqOUhIWTZsX2UyeHFtOWNfZ1ZUbUQ5VXFhdWIyVGVtWnMwb1NieDNnOW04MnpQLUZyNmd5ZlNJSlhvSFdGamdEajUyM1EwRE94RQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Illa se abre a \"colaborar\" con el próximo Gobierno de Feijóo si \"respeta\" a Cataluña - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3ZJZkNiUWp1Mnhxdl94RFlvU29qVnAtT2t6V2J5ck1uem5yRnJGalliNV92LVhrb3d0bXZMLVR0RHRaSnRyclRpUFVDWWlkMGtoa1lTNEItVWpUUUZ0WE12RUh6VDNIaVNqOUhIWTZsX2UyeHFtOWNfZ1ZUbUQ5VXFhdWIyVGVtWnMwb1NieDNnOW04MnpQLUZyNmd5ZlNJSlhvSFdGamdEajUyM1EwRE94RQ?oc=5",
+     "vremya": "2026-12-19T17:11Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Illa se abre a \"colaborar\" con el próximo Gobierno de Feijóo si \"respeta\" a Cataluña - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3ZJZkNiUWp1Mnhxdl94RFlvU29qVnAtT2t6V2J5ck1uem5yRnJGalliNV92LVhrb3d0bXZMLVR0RHRaSnRyclRpUFVDWWlkMGtoa1lTNEItVWpUUUZ0WE12RUh6VDNIaVNqOUhIWTZsX2UyeHFtOWNfZ1ZUbUQ5VXFhdWIyVGVtWnMwb1NieDNnOW04MnpQLUZyNmd5ZlNJSlhvSFdGamdEajUyM1EwRE94RQ?oc=5",
+     "vremya": "2026-12-19T17:14Z"
     }
    ]
   },
