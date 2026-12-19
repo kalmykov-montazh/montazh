@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+19.12 Шторм Диана дошёл | https://kalmykovgroup.com/novosti/2026-12-19-shtorm-diana-doshel-do-ispanii-v-galisii-zakryli-naberezhnye | полная
 19.12 Скидки на бензин и свет до 31 декабря | https://kalmykovgroup.com/novosti/2026-12-19-skidki-na-benzin-i-svet-mogut-zakonchitsya-cherez-12-dney | полная
 18.12 Ядовитые семена курица перец паштет | https://kalmykovgroup.com/novosti/2026-12-18-v-gotovoy-kuritse-iz-carrefour-mogut-byt-yadovitye-semena-ee | полная
 18.12 Рождественский режим на дорогах | https://kalmykovgroup.com/novosti/2026-12-18-do-6-yanvarya-po-dorogam-ispanii-zhdut-23-9-milliona-poezdok | полная
@@ -38,4 +39,3 @@
 05.12 Парковка по размеру машины | https://kalmykovgroup.com/novosti/2026-12-05-platit-za-parkovku-po-razmeru-mashiny-poka-ne-nachal-ni-odin | полная
 04.12 Барселона аэропорт забастовка досмотра | https://kalmykovgroup.com/novosti/2026-12-04-v-aeroportu-barselony-bastuet-dosmotr-ocheredi-doshli-do-dve | полная
 04.12 Цены жилья INE | https://kalmykovgroup.com/novosti/2026-12-04-zhile-za-god-podorozhalo-na-11-9-slabee-vsego-pochti-za-dva | полная
-04.12 Мост 7,5 миллиона поездок | https://kalmykovgroup.com/novosti/2026-12-04-s-15-00-nachinaetsya-most-na-trassah-zhdut-7-5-milliona-poez | полная
