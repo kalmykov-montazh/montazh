@@ -1,735 +1,81 @@
 {
- "obnovleno": "2026-12-18T21:41Z",
+ "obnovleno": "2026-12-19T07:07Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 15 свежих",
-  "RTVE: 2 подходящих из 53 свежих",
-  "El País: 1 подходящих из 7 свежих",
-  "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 1 подходящих из 13 свежих",
+  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "EFE: 0 подходящих из 0 свежих",
+  "RTVE: 0 подходящих из 25 свежих",
+  "El País: 0 подходящих из 5 свежих",
+  "El Mundo: 0 подходящих из 1 свежих",
+  "20minutos: 4 подходящих из 14 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Una oleada de ciberataques golpea a empresas españolas, entre ellas Renfe, Aena o La Liga - EFE - Agencia de noticias",
-   "izdaniy": 5,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "El Mundo",
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T17:11Z",
-   "poslednee": "2026-12-18T19:40Z",
-   "ssylki": [
-    "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html",
-    "https://www.elmundo.es/economia/empresas/2026/12/18/6b2572bdfc6c83ae6f8b4593.html",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnJ3cGFQTzR4UlNLQWctNTRCMnN1cldSWk0zbXUwX2ZreDVTRzBuNktnQkV6MWlzRjlQYWhkT0VZNUYxeTloMW92ZHlPZ2JNN3ZSMkZWVkI4Y2gtel9jUFRINmR0UFNyNUtfTzNkUWRiMkVWcnZyR3JiWHBWWkJ0eFpiYV9ZOG85ZGc?oc=5",
-    "https://www.20minutos.es/nacional/renfe-ciberataque-11-diciembre-robo-datos-usuarios_7075539_0.html",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxON3pnNkpfd1ZRR3B5SG1Gb2paUUs5eXRYanpNWloxdWoxZ1J2LVlhaDBNZFc0TC1XcGd2UXpEWGxaN2ZGeU0xUjZpdWk3LU1UZWJEcDFBWVVFVTZRb2JrWHVZZnJLazdwcDBTamt0SzJ1NV96Nmd4VENObXRjb1V2ZGpiVmhRSFJhcXNLZ2NpQlAzcFVx?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM1B6NDhPUWdycE5qWTVEUWVIXzJraDZodWJLQmczcTZFZVV0ZndhVDlYUjBJUUNpMFk3TnBTUjVJT0M4d1FxRFh6REhpTkw2RHRQMUtxU1hNNWgtZVNtMlUyQ0FoeVJqX2FUOEpINWU0M0VHcGpXLTd4Mmw4UThqeHRnWUhnNzdnQ0E?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Renfe sufrió un ciberataque el pasado viernes y lo detectó el lunes con el robo de datos de sus clientes",
-     "ssylka": "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html",
-     "vremya": "2026-12-18T17:11Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Renfe reconoce que sufrió un nuevo ciberataque el pasado viernes y confirma el robo de datos y contraseñas de usuarios",
-     "ssylka": "https://www.elmundo.es/economia/empresas/2026/12/18/6b2572bdfc6c83ae6f8b4593.html",
-     "vremya": "2026-12-18T17:59Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Renfe sufrió un ciberataque el pasado viernes y confirma el robo de datos de usuarios - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnJ3cGFQTzR4UlNLQWctNTRCMnN1cldSWk0zbXUwX2ZreDVTRzBuNktnQkV6MWlzRjlQYWhkT0VZNUYxeTloMW92ZHlPZ2JNN3ZSMkZWVkI4Y2gtel9jUFRINmR0UFNyNUtfTzNkUWRiMkVWcnZyR3JiWHBWWkJ0eFpiYV9ZOG85ZGc?oc=5",
-     "vremya": "2026-12-18T18:00Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Renfe confirma haber sufrido un ciberataque el pasado 11 de diciembre con robo de datos de los usuarios",
-     "ssylka": "https://www.20minutos.es/nacional/renfe-ciberataque-11-diciembre-robo-datos-usuarios_7075539_0.html",
-     "vremya": "2026-12-18T18:11Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Renfe detectó el lunes un ciberataque con un robo masivo de datos de usuarios que pudo comenzar el pasado viernes - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON3pnNkpfd1ZRR3B5SG1Gb2paUUs5eXRYanpNWloxdWoxZ1J2LVlhaDBNZFc0TC1XcGd2UXpEWGxaN2ZGeU0xUjZpdWk3LU1UZWJEcDFBWVVFVTZRb2JrWHVZZnJLazdwcDBTamt0SzJ1NV96Nmd4VENObXRjb1V2ZGpiVmhRSFJhcXNLZ2NpQlAzcFVx?oc=5",
-     "vremya": "2026-12-18T18:34Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Una oleada de ciberataques golpea a empresas españolas, entre ellas Renfe, Aena o La Liga - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM1B6NDhPUWdycE5qWTVEUWVIXzJraDZodWJLQmczcTZFZVV0ZndhVDlYUjBJUUNpMFk3TnBTUjVJT0M4d1FxRFh6REhpTkw2RHRQMUtxU1hNNWgtZVNtMlUyQ0FoeVJqX2FUOEpINWU0M0VHcGpXLTd4Mmw4UThqeHRnWUhnNzdnQ0E?oc=5",
-     "vremya": "2026-12-18T19:40Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno envía a PP y Vox 2.200 páginas de documentación de cara al traspaso de poderes - EFE - Agencia de noticias",
-   "izdaniy": 4,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T18:10Z",
-   "poslednee": "2026-12-18T18:33Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-gobierno-remite-2200-paginas-pp-vox-dice-responder-peticiones-traspaso-poderes-20261218191018.html",
-    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb2UtaGdiR1U5SDNReU9vWE40QjNWN1ZBLWtiQkhmZkY0LUhCOWNHTzZYc24yWjVnZDNsNGhxdkZ2UzJtRGwwUTNzZDV3a21oY3REaVM3cVhFWWZJUDJzNGx4NUtXSDRWYURmaWFvSm9HamhIMDFyeGlYTWVxRXQ0dmE0R05ZN0wyejA3OWpaMnplRTVmeVZnX0h6M084aDhkREJjbGpCcmI5MlJzdzc0MGNHTnM2WlQwQlJOREx5d2hZcFBqU3JiNXA0S0tGWG5sY3FaVmFUTQ?oc=5",
-    "https://www.20minutos.es/nacional/gobierno-funciones-remite-pp-vox-28-documentos-2-200-paginas-respuesta-las-peticiones-para-traspaso-poderes_7075540_0.html",
-    "https://www.20minutos.es/nacional/gobierno-funciones-remite-pp-vox-28-documentos-2-200-paginas-respuesta-las-peticiones-para-traspaso-poderes_7075540_0.html",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdDlGdURqNWFlVkwxR2lPWWpYaFAycWNqTGViTTRNYlFDVFNzZ3RFbkhzR3hkZmR2WnE1SWhrOG9HZ2dNYlRhNXR1dnE2X001QnR0Q09lZ2VoeGhnN3NQSnNxdkVGOXp6VWpCM3EydW84Q3pXY3IwR3dlalk0ZnBZT2dsVU13S2Ft?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno remite 2.200 páginas a PP y Vox con las que dice responder a las peticiones para el traspaso de poderes",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-remite-2200-paginas-pp-vox-dice-responder-peticiones-traspaso-poderes-20261218191018.html",
-     "vremya": "2026-12-18T18:10Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno en funciones remite a PP y Vox 28 documentos con 2.200 páginas para el traspaso de poderes - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb2UtaGdiR1U5SDNReU9vWE40QjNWN1ZBLWtiQkhmZkY0LUhCOWNHTzZYc24yWjVnZDNsNGhxdkZ2UzJtRGwwUTNzZDV3a21oY3REaVM3cVhFWWZJUDJzNGx4NUtXSDRWYURmaWFvSm9HamhIMDFyeGlYTWVxRXQ0dmE0R05ZN0wyejA3OWpaMnplRTVmeVZnX0h6M084aDhkREJjbGpCcmI5MlJzdzc0MGNHTnM2WlQwQlJOREx5d2hZcFBqU3JiNXA0S0tGWG5sY3FaVmFUTQ?oc=5",
-     "vremya": "2026-12-18T18:20Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno envía a PP y Vox 28 documentos de 2.200 páginas para el traspaso de poderes, pero deja fuera informes del CNI",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-funciones-remite-pp-vox-28-documentos-2-200-paginas-respuesta-las-peticiones-para-traspaso-poderes_7075540_0.html",
-     "vremya": "2026-12-18T18:23Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno en funciones envía a PP y Vox 28 documentos de 2.200 páginas para el traspaso de poderes, pero deja fuera informes del CNI",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-funciones-remite-pp-vox-28-documentos-2-200-paginas-respuesta-las-peticiones-para-traspaso-poderes_7075540_0.html",
-     "vremya": "2026-12-18T18:23Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno envía a PP y Vox 2.200 páginas de documentación de cara al traspaso de poderes - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdDlGdURqNWFlVkwxR2lPWWpYaFAycWNqTGViTTRNYlFDVFNzZ3RFbkhzR3hkZmR2WnE1SWhrOG9HZ2dNYlRhNXR1dnE2X001QnR0Q09lZ2VoeGhnN3NQSnNxdkVGOXp6VWpCM3EydW84Q3pXY3IwR3dlalk0ZnBZT2dsVU13S2Ft?oc=5",
-     "vremya": "2026-12-18T18:33Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Fiscalía Europea pedirá al Congreso autorización para investigar también a un diputado nacional de Vox por su contratación con fondos de la UE",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El Mundo",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T17:17Z",
-   "poslednee": "2026-12-18T19:09Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc2FZc1hESGZiZU9Ram1Wd3dtN09KU0VYTU9lT0podmJMMGFEdjhGcVBpMS1maWVoSm5xTVVXNC10bVZpVVRMbHpKWlIzbHNZOXNleU5aLUc5SWVIMGV1V2xPdHpON1RveUNFbWIwWl8xbE82YVNqemZEUVpGa2RRbXdGeUU?oc=5",
-    "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🚬 Del puro en el Congreso a los fondos europeos: el diputado de Vox José María Sánchez, bajo sospecha por cobros irregulares - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc2FZc1hESGZiZU9Ram1Wd3dtN09KU0VYTU9lT0podmJMMGFEdjhGcVBpMS1maWVoSm5xTVVXNC10bVZpVVRMbHpKWlIzbHNZOXNleU5aLUc5SWVIMGV1V2xPdHpON1RveUNFbWIwWl8xbE82YVNqemZEUVpGa2RRbXdGeUU?oc=5",
-     "vremya": "2026-12-18T17:17Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La Fiscalía Europea pedirá al Congreso autorización para investigar también a un diputado nacional de Vox por su contratación con fondos de la UE",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
-     "vremya": "2026-12-18T19:09Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno envía a PP y Vox documentación con 2.200 páginas de datos e informes que solicitaron",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El Mundo",
-    "El País"
-   ],
-   "pervoe": "2026-12-18T17:52Z",
-   "poslednee": "2026-12-18T18:08Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-18/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://www.elmundo.es/espana/2026/12/18/6b25726fe9cf4a52798b4587.html",
-    "https://elpais.com/espana/2026-12-18/el-gobierno-envia-a-pp-y-vox-la-documentacion-2200-paginas-de-datos-e-informes-que-solicitaron.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | El Gobierno envía a PP y Vox la documentación que solicitaron: 2.200 páginas de datos e informes",
-     "ssylka": "https://elpais.com/espana/2026-12-18/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-18T17:52Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Gobierno envía 2.200 páginas de información al PP pero no les desvela si indulta o no este lunes al ex fiscal general",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b25726fe9cf4a52798b4587.html",
-     "vremya": "2026-12-18T18:06Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El Gobierno envía a PP y Vox documentación con 2.200 páginas de datos e informes que solicitaron",
-     "ssylka": "https://elpais.com/espana/2026-12-18/el-gobierno-envia-a-pp-y-vox-la-documentacion-2200-paginas-de-datos-e-informes-que-solicitaron.html",
-     "vremya": "2026-12-18T18:08Z"
-    }
-   ]
-  },
-  {
-   "tema": "Alertan de la presencia de semillas \"altamente tóxicas\" en lotes de pimienta y un plato de un supermercado",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "El País"
-   ],
-   "pervoe": "2026-12-18T16:00Z",
-   "poslednee": "2026-12-18T16:14Z",
-   "ssylki": [
-    "https://elpais.com/sociedad/2026-12-18/consumo-amplia-la-alerta-sanitaria-por-la-presencia-de-semillas-toxicas-en-un-pollo-envasado-en-pimienta-rosa-y-en-una-mezcla-de-brasil.html",
-    "https://www.20minutos.es/salud/alertan-presencia-semillas-altamente-toxicas-lotes-pimienta-un-plato-que-vende-un-supermercado_7075472_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Consumo amplía la alerta sanitaria por la presencia de semillas tóxicas en un pollo envasado, en pimienta rosa y en una mezcla de Brasil",
-     "ssylka": "https://elpais.com/sociedad/2026-12-18/consumo-amplia-la-alerta-sanitaria-por-la-presencia-de-semillas-toxicas-en-un-pollo-envasado-en-pimienta-rosa-y-en-una-mezcla-de-brasil.html",
-     "vremya": "2026-12-18T16:00Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Alertan de la presencia de semillas \"altamente tóxicas\" en lotes de pimienta y un plato de un supermercado",
-     "ssylka": "https://www.20minutos.es/salud/alertan-presencia-semillas-altamente-toxicas-lotes-pimienta-un-plato-que-vende-un-supermercado_7075472_0.html",
-     "vremya": "2026-12-18T16:14Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno de Venezuela publica la lista oficial de las 1.007 personas indultadas",
+   "tema": "La Aemet adelanta el tiempo que hará en Nochebuena y Navidad: \"No será especialmente frío\"",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
    ],
-   "pervoe": "2026-12-18T20:53Z",
-   "poslednee": "2026-12-18T20:53Z",
+   "pervoe": "2026-12-19T06:50Z",
+   "poslednee": "2026-12-19T06:50Z",
    "ssylki": [
-    "https://www.20minutos.es/internacional/gobierno-venezuela-publica-lista-oficial-las-1-007-personas-indultadas_7075580_0.html"
+    "https://www.20minutos.es/nacional/aemet-adelanta-tiempo-nochebuena-navidad_7075515_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
-     "zagolovok": "El Gobierno de Venezuela publica la lista oficial de las 1.007 personas indultadas",
-     "ssylka": "https://www.20minutos.es/internacional/gobierno-venezuela-publica-lista-oficial-las-1-007-personas-indultadas_7075580_0.html",
-     "vremya": "2026-12-18T20:53Z"
+     "zagolovok": "La Aemet adelanta el tiempo que hará en Nochebuena y Navidad: \"No será especialmente frío\"",
+     "ssylka": "https://www.20minutos.es/nacional/aemet-adelanta-tiempo-nochebuena-navidad_7075515_0.html",
+     "vremya": "2026-12-19T06:50Z"
     }
    ]
   },
   {
-   "tema": "El Congreso de Estados Unidos aprueba una importante ley agrícola, la primera en ocho años - EFE - Agencia de noticias",
+   "tema": "La ola de ciberataques en España en solo una semana pone en alerta a empresas y organismos",
    "izdaniy": 1,
    "izdaniya": [
-    "EFE"
+    "20minutos"
    ],
-   "pervoe": "2026-12-18T20:10Z",
-   "poslednee": "2026-12-18T20:34Z",
+   "pervoe": "2026-12-19T06:49Z",
+   "poslednee": "2026-12-19T06:49Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd3VDdVJoQlJ3OERfbmZDRVJVSk85a1VMNTl4elpQYTVYZkxKVmNQX3V2a1MxRkp5YWI5VjB0dGFlN2d6MlBySk9LVTRJSF9TQXBVX3gwMkNMNUFxb1prSWV4c2VHNlpaWWgyY1MtUk9GNXF1el9pWDM2ZzNEZFd3NmZBbGY2RE0?oc=5",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfVFpzN1Z6ZWxQckxjb2laWUc5ZU03OURJZXBTbjg2UnZBWUMwV3RfUHcxMlZySDMwSG55dm82MFlvX09fZk5IVkVJSDMxSENPZFhWRENucWV3d2R0TEpkZjlDd3o3VUdYMkRKQlYzOFJLaHRmVzEw?oc=5"
+    "https://www.20minutos.es/nacional/redsys-renfe-aena-hacienda-ola-ciberataques-espana-solo-una-semana-pone-alerta-empresas-organismos_7075499_0.html"
    ],
    "zametki": [
     {
-     "izd": "EFE",
-     "zagolovok": "El desempleo en Argentina trepa al 8,3 % en el tercer trimestre, su mayor nivel en cinco años - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd3VDdVJoQlJ3OERfbmZDRVJVSk85a1VMNTl4elpQYTVYZkxKVmNQX3V2a1MxRkp5YWI5VjB0dGFlN2d6MlBySk9LVTRJSF9TQXBVX3gwMkNMNUFxb1prSWV4c2VHNlpaWWgyY1MtUk9GNXF1el9pWDM2ZzNEZFd3NmZBbGY2RE0?oc=5",
-     "vremya": "2026-12-18T20:10Z"
+     "izd": "20minutos",
+     "zagolovok": "La ola de ciberataques en España en solo una semana pone en alerta a empresas y organismos",
+     "ssylka": "https://www.20minutos.es/nacional/redsys-renfe-aena-hacienda-ola-ciberataques-espana-solo-una-semana-pone-alerta-empresas-organismos_7075499_0.html",
+     "vremya": "2026-12-19T06:49Z"
+    }
+   ]
+  },
+  {
+   "tema": "El consulado de México, investigado por la Ley de Nietos, recibió 117.226 solicitudes de nacionalidad antes de las elecciones del 29-N",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-19T06:43Z",
+   "poslednee": "2026-12-19T06:43Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/consulado-mexico-investigando-ley-nietos-recibio-solicitudes-nacionalidad-antes-elecciones-29n_7075420_0.html",
+    "https://www.20minutos.es/nacional/consulado-mexico-investigando-ley-nietos-recibio-solicitudes-nacionalidad-antes-elecciones-29n_7075420_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El consulado de México, investigado por la Ley de Nietos, recibió 117.226 solicitudes de nacionalidad antes de las elecciones",
+     "ssylka": "https://www.20minutos.es/nacional/consulado-mexico-investigando-ley-nietos-recibio-solicitudes-nacionalidad-antes-elecciones-29n_7075420_0.html",
+     "vremya": "2026-12-19T06:43Z"
     },
     {
-     "izd": "EFE",
-     "zagolovok": "El Congreso de Estados Unidos aprueba una importante ley agrícola, la primera en ocho años - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfVFpzN1Z6ZWxQckxjb2laWUc5ZU03OURJZXBTbjg2UnZBWUMwV3RfUHcxMlZySDMwSG55dm82MFlvX09fZk5IVkVJSDMxSENPZFhWRENucWV3d2R0TEpkZjlDd3o3VUdYMkRKQlYzOFJLaHRmVzEw?oc=5",
-     "vremya": "2026-12-18T20:34Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno francés aprueba los últimos presupuestos de la era Macron gracias al partido de Le Pen",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-18T20:26Z",
-   "poslednee": "2026-12-18T20:26Z",
-   "ssylki": [
-    "https://elpais.com/internacional/2026-12-18/el-gobierno-frances-aprueba-los-ultimos-presupuestos-de-la-era-macron-gracias-al-partido-de-le-pen.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Gobierno francés aprueba los últimos presupuestos de la era Macron gracias al partido de Le Pen",
-     "ssylka": "https://elpais.com/internacional/2026-12-18/el-gobierno-frances-aprueba-los-ultimos-presupuestos-de-la-era-macron-gracias-al-partido-de-le-pen.html",
-     "vremya": "2026-12-18T20:26Z"
-    }
-   ]
-  },
-  {
-   "tema": "🐎🐄 isabelrubio_rtve ayuda de nuevo a nuestro veterinario, Rubén, con dos pacientes muy distinguidos: una yegua que no puede caminar bien y una vaca de ganadería. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T20:01Z",
-   "poslednee": "2026-12-18T20:08Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qN0hUUk55NTBOaTlxM2NLdVQ2LVdVamlEY0VPUF9rU1F6elFJaEEwOTc4amNPU0N4cEh6RWp3ZHI5M2pMWXpWaXVnRm9ESnctOC05VkJoUUJaelpNY1ZFcXRmc09NQ0xhTG1kOHFBcGljTFUyMmdVYmRB?oc=5",
-    "https://news.google.com/rss/articles/CBMiowJBVV95cUxNWWZwVm9YYlN5bFNwb1BnN3JkZXAtWjBuU1Z1OVJxNkd3NWt4aTk5V3g3QmY1QzFieFA0U0xNYXZtSDBtWFlnQ3N4R1dMUTVIZW10cjZ1MUt4YjRMMmF1RmdLeGNFbmNpOGRoelVCNmQ4V193S25VQkxOR202ME1IaWJhcVFqV0Z2Zmx6RmxfUG1ybFUza0pFbjI1ZDBGbFYyOWFNYlJ1Q2V0ZkxONzMwT1BiYll0NXBUSElFdVVpZ0NDSFA2MEJXemgzVFRTcW1YQWE5LVIxY3hXengwMUJQamRyVk9id2JtRHVCdFBfd1pkOGttSkVmMWJaWkl0LWVtVE9vYnpsZDZlcVdqM01va2MtbklONTRKUF9sTEhnaFZBRVE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "“Toda la ayuda que he recibido es lo que quiero ofrecer a más gente” - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qN0hUUk55NTBOaTlxM2NLdVQ2LVdVamlEY0VPUF9rU1F6elFJaEEwOTc4amNPU0N4cEh6RWp3ZHI5M2pMWXpWaXVnRm9ESnctOC05VkJoUUJaelpNY1ZFcXRmc09NQ0xhTG1kOHFBcGljTFUyMmdVYmRB?oc=5",
-     "vremya": "2026-12-18T20:01Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "🐎🐄 isabelrubio_rtve ayuda de nuevo a nuestro veterinario, Rubén, con dos pacientes muy distinguidos: una yegua que no puede caminar bien y una vaca de ganadería. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNWWZwVm9YYlN5bFNwb1BnN3JkZXAtWjBuU1Z1OVJxNkd3NWt4aTk5V3g3QmY1QzFieFA0U0xNYXZtSDBtWFlnQ3N4R1dMUTVIZW10cjZ1MUt4YjRMMmF1RmdLeGNFbmNpOGRoelVCNmQ4V193S25VQkxOR202ME1IaWJhcVFqV0Z2Zmx6RmxfUG1ybFUza0pFbjI1ZDBGbFYyOWFNYlJ1Q2V0ZkxONzMwT1BiYll0NXBUSElFdVVpZ0NDSFA2MEJXemgzVFRTcW1YQWE5LVIxY3hXengwMUJQamRyVk9id2JtRHVCdFBfd1pkOGttSkVmMWJaWkl0LWVtVE9vYnpsZDZlcVdqM01va2MtbklONTRKUF9sTEhnaFZBRVE?oc=5",
-     "vremya": "2026-12-18T20:08Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno mantiene la incertidumbre sobre la prórroga del 'escudo social' que vence a finales de año: \"Ya llegará el lunes\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-18T19:25Z",
-   "poslednee": "2026-12-18T19:25Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/gobierno-mantiene-incertidumbre-sobre-prorroga-escudo-social-que-vence-finales-ano-ya-llegara-lunes_7075560_0.html"
-   ],
-   "zametki": [
-    {
      "izd": "20minutos",
-     "zagolovok": "El Gobierno mantiene la incertidumbre sobre la prórroga del 'escudo social' que vence a finales de año: \"Ya llegará el lunes\"",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-mantiene-incertidumbre-sobre-prorroga-escudo-social-que-vence-finales-ano-ya-llegara-lunes_7075560_0.html",
-     "vremya": "2026-12-18T19:25Z"
-    }
-   ]
-  },
-  {
-   "tema": "🚨 Preocupación en Vigo: cuatro incendios en apenas 20 días mantienen en alerta a los vecinos - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T19:16Z",
-   "poslednee": "2026-12-18T19:16Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUEY0UXRSN2FpbVBpUS1sRmwyVERxUVRpWmllc3VnUEN6ajI1Q0Rjdk1yVzBYVGVDU0Z3ZHlhV2g2X3FuVTVmRHlsMUhmbXJTelV3eGlrNkxJSG10bzVmTjhMWVgwUDBpTS1iUHJYbk1YSVQ5UXkyZmlIWENKQ3lqTWJlajg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🚨 Preocupación en Vigo: cuatro incendios en apenas 20 días mantienen en alerta a los vecinos - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUEY0UXRSN2FpbVBpUS1sRmwyVERxUVRpWmllc3VnUEN6ajI1Q0Rjdk1yVzBYVGVDU0Z3ZHlhV2g2X3FuVTVmRHlsMUhmbXJTelV3eGlrNkxJSG10bzVmTjhMWVgwUDBpTS1iUHJYbk1YSVQ5UXkyZmlIWENKQ3lqTWJlajg?oc=5",
-     "vremya": "2026-12-18T19:16Z"
-    }
-   ]
-  },
-  {
-   "tema": "VerificaRTVE: esta condena por ayudas sociales no es en España - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T19:05Z",
-   "poslednee": "2026-12-18T19:05Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbXFia01oZGI3QnhzWC1sYzc2c0paWmtyY1g5UlJMN2lIb29DWW5kZ183ZWY4MWdlWE1qejhqRjRrZGN1WHhMOUVaX0I5aGhwWHpCZzdEa1JuQXZfcUxlQXpJVy1wRnNQYkNNWkdUYXhYU2VJbnd3ZW9ZaVoxbmlRMmcwenZ1SS04U3FtaUdoVmJweUFVWlF3OEstU2pyMDdKcFVIRjZPZ0p6bmpvdzJnSkF4RERnb0RpbG9PbXRaN2lwQlk?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "VerificaRTVE: esta condena por ayudas sociales no es en España - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbXFia01oZGI3QnhzWC1sYzc2c0paWmtyY1g5UlJMN2lIb29DWW5kZ183ZWY4MWdlWE1qejhqRjRrZGN1WHhMOUVaX0I5aGhwWHpCZzdEa1JuQXZfcUxlQXpJVy1wRnNQYkNNWkdUYXhYU2VJbnd3ZW9ZaVoxbmlRMmcwenZ1SS04U3FtaUdoVmJweUFVWlF3OEstU2pyMDdKcFVIRjZPZ0p6bmpvdzJnSkF4RERnb0RpbG9PbXRaN2lwQlk?oc=5",
-     "vremya": "2026-12-18T19:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "Comprobar Bonoloto: resultados de hoy, viernes 18 de diciembre de 2026",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-18T19:00Z",
-   "poslednee": "2026-12-18T19:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-viernes-18-diciembre-2026_7075551_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Comprobar Bonoloto: resultados de hoy, viernes 18 de diciembre de 2026",
-     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-viernes-18-diciembre-2026_7075551_0.html",
-     "vremya": "2026-12-18T19:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "El G7 alerta del auge del terrorismo ultra y de los grupos nihilistas radicalizados en internet - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-18T18:40Z",
-   "poslednee": "2026-12-18T18:40Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcURHY3h3RzFkUG5CcDk0dmJMazlPWHU1WVY5c3ZtaHpKaWlrQUFuc1hMak16d0pybm1UbmxXN0V5R0dYbGl4bjdnSm5CQWMxeFZhdVRkUUVPM1dHZWpyOXJvdXFlaC02dDJZVzk4WlBuMzNzLUw1NElCLUZXT0VscDJpRG5ybnBha0YyYU85ZFBRZ1FBZ21yZExyY2pMRE14dXZ3OHJ2MXI4QQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El G7 alerta del auge del terrorismo ultra y de los grupos nihilistas radicalizados en internet - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcURHY3h3RzFkUG5CcDk0dmJMazlPWHU1WVY5c3ZtaHpKaWlrQUFuc1hMak16d0pybm1UbmxXN0V5R0dYbGl4bjdnSm5CQWMxeFZhdVRkUUVPM1dHZWpyOXJvdXFlaC02dDJZVzk4WlBuMzNzLUw1NElCLUZXT0VscDJpRG5ybnBha0YyYU85ZFBRZ1FBZ21yZExyY2pMRE14dXZ3OHJ2MXI4QQ?oc=5",
-     "vremya": "2026-12-18T18:40Z"
-    }
-   ]
-  },
-  {
-   "tema": "Casi 300 diputados se han acreditado ya en el Congreso a falta de dos días para completar el trámite",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-18T18:34Z",
-   "poslednee": "2026-12-18T18:34Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/casi-300-diputados-se-han-acreditado-ya-congreso-falta-dos-dias-para-completar-tramite_7075543_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Casi 300 diputados se han acreditado ya en el Congreso a falta de dos días para completar el trámite",
-     "ssylka": "https://www.20minutos.es/nacional/casi-300-diputados-se-han-acreditado-ya-congreso-falta-dos-dias-para-completar-tramite_7075543_0.html",
-     "vremya": "2026-12-18T18:34Z"
-    }
-   ]
-  },
-  {
-   "tema": "Lula celebra una Navidad anticipada con recolectores de basura: «Gobierno para ustedes» - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-18T15:46Z",
-   "poslednee": "2026-12-18T18:33Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdlVKd0I5YXhkSTZGWFlxRGFpRmJzbGNKV2Flbl8wRnFodEJobXFFblNxZEZOUEJJNFh4TkVSR0gzUzFJMnA3UWktWHJHVU13UThHMlFGTk9uNm1TVzlWQ25qdklGbXJVdUkxSk5sNFAwOG5WYWxLZ1lLV0Y1dVc0Y2dYWVFQMC1LekE?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcWdBRUpTQzBLXzZqcFk5RV9Hc0h5OFNaU2drdUw5TG1GMExjeEFzUzRWcnVwa0k3SzRTaWlwTzFlS24tYU12UkFqZjczcEk1QnpONGJGZDZiSnhjT0x0azdseTN0QjhhNFNPdC0wU08xMUtZbTlZNEFsZ3h5d28yT2J3ZzZReWE0Umw0TlFkQ3lpa08zS2RB?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno de Navarra destina 3,7 millones a rehabilitar edificios municipales para el alquiler - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdlVKd0I5YXhkSTZGWFlxRGFpRmJzbGNKV2Flbl8wRnFodEJobXFFblNxZEZOUEJJNFh4TkVSR0gzUzFJMnA3UWktWHJHVU13UThHMlFGTk9uNm1TVzlWQ25qdklGbXJVdUkxSk5sNFAwOG5WYWxLZ1lLV0Y1dVc0Y2dYWVFQMC1LekE?oc=5",
-     "vremya": "2026-12-18T15:46Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Lula celebra una Navidad anticipada con recolectores de basura: «Gobierno para ustedes» - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcWdBRUpTQzBLXzZqcFk5RV9Hc0h5OFNaU2drdUw5TG1GMExjeEFzUzRWcnVwa0k3SzRTaWlwTzFlS24tYU12UkFqZjczcEk1QnpONGJGZDZiSnhjT0x0azdseTN0QjhhNFNPdC0wU08xMUtZbTlZNEFsZ3h5d28yT2J3ZzZReWE0Umw0TlFkQ3lpa08zS2RB?oc=5",
-     "vremya": "2026-12-18T18:33Z"
-    }
-   ]
-  },
-  {
-   "tema": "Tres voluntarias denunciaron violaciones en Lesbos que una ONG vasca no comunicó para proteger su ayuda a los refugiados",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-18T17:45Z",
-   "poslednee": "2026-12-18T17:45Z",
-   "ssylki": [
-    "https://www.elmundo.es/pais-vasco/2026/12/18/6b255f45fdddff30618b456f.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Tres voluntarias denunciaron violaciones en Lesbos que una ONG vasca no comunicó para proteger su ayuda a los refugiados",
-     "ssylka": "https://www.elmundo.es/pais-vasco/2026/12/18/6b255f45fdddff30618b456f.html",
-     "vremya": "2026-12-18T17:45Z"
-    }
-   ]
-  },
-  {
-   "tema": "Aena prevé más de 133.000 vuelos esta Navidad en plena huelga de controladores de Saerco",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-18T17:44Z",
-   "poslednee": "2026-12-18T17:44Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/aena-preve-mas-133-000-vuelos-esta-navidad-plena-huelga-controladores-saerco_7075523_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Aena prevé más de 133.000 vuelos esta Navidad en plena huelga de controladores de Saerco",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/aena-preve-mas-133-000-vuelos-esta-navidad-plena-huelga-controladores-saerco_7075523_0.html",
-     "vremya": "2026-12-18T17:44Z"
-    }
-   ]
-  },
-  {
-   "tema": "La número 2 de Marlaska niega avisos del CNI y habla de una situación gestionable en Ceuta - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-18T17:37Z",
-   "poslednee": "2026-12-18T17:37Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GTC1jQ1I0M3JaWU1nSC1ra2luUTY4UXJpdEI5Sy1TbFNoSlpwRjJoeFktOEpXaDM3LXBadnpIR2M0V2NXZk8weXdkZ3BmWGpQdmtSYWhDMmF2M2tYelZIdGpsNmlSbDFLS19nbnJlSGFRbFJiOU4zTQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La número 2 de Marlaska niega avisos del CNI y habla de una situación gestionable en Ceuta - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GTC1jQ1I0M3JaWU1nSC1ra2luUTY4UXJpdEI5Sy1TbFNoSlpwRjJoeFktOEpXaDM3LXBadnpIR2M0V2NXZk8weXdkZ3BmWGpQdmtSYWhDMmF2M2tYelZIdGpsNmlSbDFLS19nbnJlSGFRbFJiOU4zTQ?oc=5",
-     "vremya": "2026-12-18T17:37Z"
-    }
-   ]
-  },
-  {
-   "tema": "Protección Civil alerta por el temporal Diane, que dejará fuertes vientos, lluvia, nieve y olas de hasta 10 metros desde el sábado",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-18T17:19Z",
-   "poslednee": "2026-12-18T17:19Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/18/6b24e08be9cf4a75188b4596.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Protección Civil alerta por el temporal Diane, que dejará fuertes vientos, lluvia, nieve y olas de hasta 10 metros desde el sábado",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/18/6b24e08be9cf4a75188b4596.html",
-     "vremya": "2026-12-18T17:19Z"
-    }
-   ]
-  },
-  {
-   "tema": "Técnicos de Hacienda aconsejan \"extremar las precauciones\" ante los últimos ciberataques a la Agencia Tributaria",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-18T17:05Z",
-   "poslednee": "2026-12-18T17:05Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/tecnicos-hacienda-aconsejan-extremar-las-precauciones-ante-los-ultimos-ciberataques-agencia-tributaria_7075503_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Técnicos de Hacienda aconsejan \"extremar las precauciones\" ante los últimos ciberataques a la Agencia Tributaria",
-     "ssylka": "https://www.20minutos.es/nacional/tecnicos-hacienda-aconsejan-extremar-las-precauciones-ante-los-ultimos-ciberataques-agencia-tributaria_7075503_0.html",
-     "vremya": "2026-12-18T17:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "Colombia pide ayuda a Ucrania para «desarrollar un escudo antidrones» - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-18T16:56Z",
-   "poslednee": "2026-12-18T16:56Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYMEhlR1p2LVlqMFkyRjdoTUpRcFAxUUNUX01qUkIzRmF3UjdDNlVJNXVQdU5mamJzMDFuNkZCM3FNLUFHajQyMTJyekN2NnJlekZQanZKcW5yMkZKMVgxQ09oTXJKZE5RanVMZV9oZlJ5UDlzNHlPRUtB?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Colombia pide ayuda a Ucrania para «desarrollar un escudo antidrones» - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYMEhlR1p2LVlqMFkyRjdoTUpRcFAxUUNUX01qUkIzRmF3UjdDNlVJNXVQdU5mamJzMDFuNkZCM3FNLUFHajQyMTJyekN2NnJlekZQanZKcW5yMkZKMVgxQ09oTXJKZE5RanVMZV9oZlJ5UDlzNHlPRUtB?oc=5",
-     "vremya": "2026-12-18T16:56Z"
-    }
-   ]
-  },
-  {
-   "tema": "Alquiler seguro y reforma gratuita. Cómo eliminar el riesgo de impagos mediante el alquiler por habitaciones - EFE Comunica",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-18T16:46Z",
-   "poslednee": "2026-12-18T16:46Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQTRKUG03QjZDczJTSlBoSWRTM2R0RjZuT1QwNzJldlFMcnN2bDRMV1dBMHo3aTZnOG9wSU5YTWlfa3dsUDJoWWEzX0Z4QXRBeVVoUVhMdDZBMnFEbVZZcVRTUHViTnRoN2lEQkhfaTFpaUdxUUJSRnl0YTBWNHNnQ3dTZEU4MFY2OHlyY3JkSUlNVUZKTEZ4d0FLUkFzUjRqYUZNQWN5cUdtSGJfS015YkV2LWJCaVN2Tl85RzRqWTB4U3NLMVZHWlJRZG5IRFpFalE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Alquiler seguro y reforma gratuita. Cómo eliminar el riesgo de impagos mediante el alquiler por habitaciones - EFE Comunica",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQTRKUG03QjZDczJTSlBoSWRTM2R0RjZuT1QwNzJldlFMcnN2bDRMV1dBMHo3aTZnOG9wSU5YTWlfa3dsUDJoWWEzX0Z4QXRBeVVoUVhMdDZBMnFEbVZZcVRTUHViTnRoN2lEQkhfaTFpaUdxUUJSRnl0YTBWNHNnQ3dTZEU4MFY2OHlyY3JkSUlNVUZKTEZ4d0FLUkFzUjRqYUZNQWN5cUdtSGJfS015YkV2LWJCaVN2Tl85RzRqWTB4U3NLMVZHWlJRZG5IRFpFalE?oc=5",
-     "vremya": "2026-12-18T16:46Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno traslada a la Junta que la renovación total del sistema de seguridad del AVE Madrid-Sevilla podría demorarse hasta 2028",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-18T16:42Z",
-   "poslednee": "2026-12-18T16:42Z",
-   "ssylki": [
-    "https://www.elmundo.es/andalucia/2026/12/18/6b255641e85ecea4118b4584.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Gobierno traslada a la Junta que la renovación total del sistema de seguridad del AVE Madrid-Sevilla podría demorarse hasta 2028",
-     "ssylka": "https://www.elmundo.es/andalucia/2026/12/18/6b255641e85ecea4118b4584.html",
-     "vremya": "2026-12-18T16:42Z"
-    }
-   ]
-  },
-  {
-   "tema": "15.000 operaciones menos en Euskadi por las huelgas en Osakidetza - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-18T16:33Z",
-   "poslednee": "2026-12-18T16:33Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxeXdpMXdicVVJOEkyREg5SVl0Q2xnYlVmTkxDN3NTYjhVSGFpekswTHhjRzRjRENxUlhYSlR4eEtoS2xBT2VwbEFMNDRMWVI4aTVxcTJXczhGOUgyUWhldFBfdnVuRXVHLTcw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "15.000 operaciones menos en Euskadi por las huelgas en Osakidetza - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxeXdpMXdicVVJOEkyREg5SVl0Q2xnYlVmTkxDN3NTYjhVSGFpekswTHhjRzRjRENxUlhYSlR4eEtoS2xBT2VwbEFMNDRMWVI4aTVxcTJXczhGOUgyUWhldFBfdnVuRXVHLTcw?oc=5",
-     "vremya": "2026-12-18T16:33Z"
-    }
-   ]
-  },
-  {
-   "tema": "Una tenista serbia, sancionada con 18 años de inhabilitación y una multa de 70.000 dólares por \"amañar sus partidos\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-18T16:01Z",
-   "poslednee": "2026-12-18T16:01Z",
-   "ssylki": [
-    "https://www.20minutos.es/deportes/tenis/una-tenista-serbia-sancionada-con-18-anos-inhabilitacion-una-multa-70-000-dolares-por-amanar-sus-partidos_7075466_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Una tenista serbia, sancionada con 18 años de inhabilitación y una multa de 70.000 dólares por \"amañar sus partidos\"",
-     "ssylka": "https://www.20minutos.es/deportes/tenis/una-tenista-serbia-sancionada-con-18-anos-inhabilitacion-una-multa-70-000-dolares-por-amanar-sus-partidos_7075466_0.html",
-     "vremya": "2026-12-18T16:01Z"
-    }
-   ]
-  },
-  {
-   "tema": "💥 Elisa Mouliaà niega las acusaciones tras ser denunciada por allanamiento de un piso de lujo en Madrid. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-18T15:58Z",
-   "poslednee": "2026-12-18T15:58Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOajhSUkthbzh3LTNWZmYzdXdsNFl5UjgxaEVadXlnNmZWcVhMc0xTbHFyS1VYZDdDTDFOc2h0eEtQWjRBZXdoQ0lZMVNNVEZPNUZNelhvT0g3OGFPYkEtbTRsVUxSR2d0dlBzZldpRG9TMlJrZkZJLXM1VnVORldfY01xcXY4Zl9I?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "💥 Elisa Mouliaà niega las acusaciones tras ser denunciada por allanamiento de un piso de lujo en Madrid. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOajhSUkthbzh3LTNWZmYzdXdsNFl5UjgxaEVadXlnNmZWcVhMc0xTbHFyS1VYZDdDTDFOc2h0eEtQWjRBZXdoQ0lZMVNNVEZPNUZNelhvT0g3OGFPYkEtbTRsVUxSR2d0dlBzZldpRG9TMlJrZkZJLXM1VnVORldfY01xcXY4Zl9I?oc=5",
-     "vremya": "2026-12-18T15:58Z"
-    }
-   ]
-  },
-  {
-   "tema": "La mujer de Óscar Freire teme por su vida: \"Entró en la vivienda, intentó estrangularla y fue contundente con un arma\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-18T15:55Z",
-   "poslednee": "2026-12-18T15:55Z",
-   "ssylki": [
-    "https://www.20minutos.es/deportes/mujer-oscar-freire-teme-por-su-vida-entro-vivienda-intento-estrangularla-fue-contundente-con-un-arma_7075453_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La mujer de Óscar Freire teme por su vida: \"Entró en la vivienda, intentó estrangularla y fue contundente con un arma\"",
-     "ssylka": "https://www.20minutos.es/deportes/mujer-oscar-freire-teme-por-su-vida-entro-vivienda-intento-estrangularla-fue-contundente-con-un-arma_7075453_0.html",
-     "vremya": "2026-12-18T15:55Z"
-    }
-   ]
-  },
-  {
-   "tema": "Elena Bastidas, el relevo de Camarero al frente de Vivienda, Empleo, Juventud e Igualdad - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-18T15:42Z",
-   "poslednee": "2026-12-18T15:42Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbV9COW1WS1R5TThUU2VKd2F0WlZIbmhpVXlqYWdGTkJVNnl3aXBnRmNZRHMwY1lISlllYTN5cXJwUVlqMUJGS2VOQ3dzakE2YzhIOFJVWXBaakpCcUdVR0h3SzFGSlIwRnJ1YUxlTHdMRGVpOW9VeG40dWVxM2ZhenFBa1lqNFN3WC1CUk1mN2pOQ2F2dzZXWkozbnc3X3pEQ1kwNlFBOC1hOE9PSzJySnhJYlhQR1FQaEp3TTZkZzAxZWdyX29LcEpXOUdiSDQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Elena Bastidas, el relevo de Camarero al frente de Vivienda, Empleo, Juventud e Igualdad - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbV9COW1WS1R5TThUU2VKd2F0WlZIbmhpVXlqYWdGTkJVNnl3aXBnRmNZRHMwY1lISlllYTN5cXJwUVlqMUJGS2VOQ3dzakE2YzhIOFJVWXBaakpCcUdVR0h3SzFGSlIwRnJ1YUxlTHdMRGVpOW9VeG40dWVxM2ZhenFBa1lqNFN3WC1CUk1mN2pOQ2F2dzZXWkozbnc3X3pEQ1kwNlFBOC1hOE9PSzJySnhJYlhQR1FQaEp3TTZkZzAxZWdyX29LcEpXOUdiSDQ?oc=5",
-     "vremya": "2026-12-18T15:42Z"
-    }
-   ]
-  },
-  {
-   "tema": "Niño Becerra, economista, alerta sobre el futuro de las empresas que desarrollan la IA: \"El ganador se lo lleva\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-18T15:42Z",
-   "poslednee": "2026-12-18T15:42Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/santiago-nino-becerra-economista-alerta-sobre-futuro-las-empresas-que-desarrollan-ia-ganador-se-lleva-todo_7074675_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Niño Becerra, economista, alerta sobre el futuro de las empresas que desarrollan la IA: \"El ganador se lo lleva\"",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/santiago-nino-becerra-economista-alerta-sobre-futuro-las-empresas-que-desarrollan-ia-ganador-se-lleva-todo_7074675_0.html",
-     "vremya": "2026-12-18T15:42Z"
+     "zagolovok": "El consulado de México, investigado por la Ley de Nietos, recibió 117.226 solicitudes de nacionalidad antes de las elecciones del 29-N",
+     "ssylka": "https://www.20minutos.es/nacional/consulado-mexico-investigando-ley-nietos-recibio-solicitudes-nacionalidad-antes-elecciones-29n_7075420_0.html",
+     "vremya": "2026-12-19T06:43Z"
     }
    ]
   }
