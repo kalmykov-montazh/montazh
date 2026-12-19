@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-19T15:12Z",
+ "obnovleno": "2026-12-19T15:32Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 9 свежих",
-  "RTVE: 1 подходящих из 62 свежих",
+  "EFE: 1 подходящих из 9 свежих",
+  "RTVE: 1 подходящих из 88 свежих",
   "El País: 0 подходящих из 3 свежих",
-  "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 2 подходящих из 17 свежих",
-  "Europa Press: 0 подходящих из 1 свежих",
+  "El Mundo: 0 подходящих из 3 свежих",
+  "20minutos: 2 подходящих из 12 свежих",
+  "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -469,26 +469,6 @@
      "zagolovok": "El precio de la luz se desploma este sábado un 73,5% hasta los 46,11 euros por MWh",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/precio-luz-se-desploma-este-sabado-un-73-5-hasta-los-46-11-euros-por-mwh_7075621_0.html",
      "vremya": "2026-12-19T09:40Z"
-    }
-   ]
-  },
-  {
-   "tema": "Evacuan a cientos de personas en Rusia tras un ataque ucraniano contra la región fronteriza de Rostov",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-19T09:29Z",
-   "poslednee": "2026-12-19T09:29Z",
-   "ssylki": [
-    "https://www.20minutos.es/internacional/evacuan-cientos-personas-rusia-tras-un-ataque-ucraniano-contra-region-fronteriza-rostov_7075612_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Evacuan a cientos de personas en Rusia tras un ataque ucraniano contra la región fronteriza de Rostov",
-     "ssylka": "https://www.20minutos.es/internacional/evacuan-cientos-personas-rusia-tras-un-ataque-ucraniano-contra-region-fronteriza-rostov_7075612_0.html",
-     "vremya": "2026-12-19T09:29Z"
     }
    ]
   }
