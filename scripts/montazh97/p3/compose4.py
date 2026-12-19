@@ -82,6 +82,26 @@ def face_box(path):
     if not bs: return None
     x,y,w,h=np.median(np.array(bs),0); return [int(x),int(y),int(w),int(h)]
 
+def okna_po_vremeni(path):
+    """19.12.2026 (Евгений): запись двух камер с маленьким окошком оставляем как снята. По 2 кадра в секунду ищем лицо; маленькое лицо справа = окошко. Возвращает [(t, верх, низ окошка) или (t, None, None)]"""
+    det=cv2.FaceDetectorYN.create('/home/claude/tools/yunet.onnx','',(W//2,H//2),0.6)
+    p=subprocess.Popen(['ffmpeg','-v','error','-i',path,'-vf',f'fps=2,scale={W//2}:{H//2}','-f','rawvideo','-pix_fmt','bgr24','-'],stdout=subprocess.PIPE); R=[]; i=0
+    while True:
+        raw=p.stdout.read(W//2*(H//2)*3)
+        if len(raw)<W//2*(H//2)*3: break
+        _,f=det.detect(np.frombuffer(raw,np.uint8).reshape(H//2,W//2,3).copy())
+        if f is not None and len(f):
+            x,y,w,h=[float(q)*2 for q in max(f,key=lambda r:r[2]*r[3])[:4]]
+            if w<230 and x+w/2>W*0.68 and x+w<1040: R.append((i/2,63,627) if y+h/2<640 else (i/2,678,1242))
+            elif w>=230: R.append((i/2,None,None))
+        i+=1
+    return R
+def pod_oknom(pc, okn):
+    """куда поставить карточку, чтобы не задеть окошко: окошко вверху — сразу под ним, окошко ниже — над ним"""
+    up,dn=okn; room=(1345-dn-30) if up<300 else (up-45-20); k=min(1.0,room/pc.height,1010/pc.width)
+    if k<1: pc=pc.resize((int(pc.width*k),int(pc.height*k)),Image.LANCZOS)
+    return pc,(W-pc.width)//2,(dn+30 if up<300 else max(30,(up-pc.height)//2-10))
+
 def rough_bar(w,h,col,seed=0):
     rnd=random.Random(seed); im=Image.new('RGBA',(w+60,h+40),(0,0,0,0)); d=ImageDraw.Draw(im)
     pts=[]
@@ -127,6 +147,10 @@ def photo_card(img_bgr, w, ang, border=14):
 
 def _ov(a, b):
     return not (a[0] + a[2] <= b[0] or b[0] + b[2] <= a[0] or a[1] + a[3] <= b[1] or b[1] + b[3] <= a[1])
+def _do43(img):
+    ih, iw = img.shape[:2]
+    if iw / ih < 1.25: nh = int(iw / 1.333); y0 = max(0, (ih - nh) // 2); img = img[y0:y0 + nh]
+    return img
 def place_card(img, ang, idx, FB):
     ih, iw = img.shape[:2]
     if iw / ih < 1.25:  # вертикальную картинку обрезаем до 4:3, иначе над головой она слишком мелкая
@@ -225,6 +249,16 @@ def main():
     logo = Image.open(CFG["logo"]).convert("RGBA")
     logo_s = rgba_from_pil(logo.resize((96, 96), Image.LANCZOS))
     FB = face_box(CFG['body']); print('лицо',FB)
+    OKN = okna_po_vremeni(CFG['body']); OKN = OKN if sum(1 for q in OKN if q[1]) >= 4 else []
+    if OKN:
+        print('ОКОШКО на', sum(1 for q in OKN if q[1]) / 2, 'с из', len(OKN) / 2)
+        bsm = [q for q in OKN if q[1] is None]
+    def okno(t0, t1=None):  # окошко на экране в это время (время готового ролика)?
+        if not OKN: return None
+        t0 -= CFG['body_start']; t1 = t0 if t1 is None else t1 - CFG['body_start']
+        z = [q for q in OKN if t0 - 0.3 <= q[0] <= t1 + 0.3] or [min(OKN, key=lambda q: abs(q[0] - (t0 + t1) / 2))]
+        z = [q for q in z if q[1]]
+        return (z[0][1], z[0][2]) if z else None
     BIG = FB is not None and FB[2] > 220
     T_BODY0, T_END0, T_TOTAL = CFG["body_start"], CFG["end_start"], CFG["total"]
     # хук: заголовок
@@ -253,7 +287,7 @@ def main():
         pim = pim.crop(Image.fromarray((al > 30).astype(np.uint8) * 255).getbbox())
         pw = 860  # 19.12.2026: плашка Мус как можно шире (до 980), пока вся помещается над головой
         for w_ in (980, 940, 900, 860, 820, 780, 740):
-            if FB is None or 45 + pim.height * w_ / pim.width < FB[1] - FB[3] * 0.5: pw = w_; break
+            if FB is None or okno(S['t'], S['t'] + S['dur']) or 45 + pim.height * w_ / pim.width < FB[1] - FB[3] * 0.5: pw = w_; break
         ph = int(pim.height * pw / pim.width); card = pim.resize((pw, ph), Image.LANCZOS)
     sait_l = rgba_from_pil(card)
     sh_ = sait_l[1].shape[0]
@@ -266,6 +300,8 @@ def main():
                 if not (yc < 1520 and yc + hh > 1330): return yc
         return cands[-1]
     SAIT_Y = free_y(sh_, [70, 45, 25, 560, 1000, 1560])
+    ok_ = okno(S['t'], S['t'] + S['dur'])
+    if ok_: SAIT_Y = ok_[1] + 33 if ok_[0] < 300 else max(30, (ok_[0] - sh_) // 2 - 10)
     print('плашка y', SAIT_Y)
     # концовка
     eb = cv2.imread(CFG["images"][CFG["hook_imgs"][0][2]]); eb = cover(eb)
@@ -338,7 +374,10 @@ def main():
                     if st_ == 99: pop = 1 + (t - t_ans) / 0.24
                 if key_ not in sub_cache:
                     ang = [3, -3, 2.5, -2.5][key_[2] % 4]
-                    if kartochki.is_card(k):  # карточка-цифра, срок, столбики, список
+                    e_ = CFG["broll"][key_[2]]; okb = okno(e_[0], e_[1])
+                    if okb:  # окошко с лицом на своём месте: карточка его не задевает
+                        pc, x_, y_ = pod_oknom(kartochki.make(k, st_) if kartochki.is_card(k) else photo_card(_do43(imgs_raw[k]), 760, ang), okb); print('карточка у окошка', pc.size, (x_, y_))
+                    elif kartochki.is_card(k):  # карточка-цифра, срок, столбики, список
                         q_ = kartochki.place(k, int(FB[1] - FB[3] * 0.42) if FB else 520, step=st_)
                         if FB and FB[2] < 300 and not 0.33 < (FB[0] + FB[2] / 2) / W < 0.64:  # лицо в маленьком окошке: карточка во всю величину под окошком (18.12.2026)
                             im_ = kartochki.make(k, st_); im_ = im_.resize((int(im_.width * min(1, 1000 / im_.width)), int(im_.height * min(1, 1000 / im_.width)))); q_ = (im_, (W - im_.width) // 2, int(FB[1] + FB[3] * 1.95))
@@ -362,7 +401,8 @@ def main():
             al = min(1, (t - sa) / 0.3, (sb - t) / 0.3)
             blit(fr, sait_l, (W - sait_l[1].shape[1]) // 2, int(SAIT_Y - 40 * (1 - al)), al)
         # логотип
-        if t < T_END0 and not in_sait and not (FB is not None and FB[0] + FB[2] > W - 200 and FB[1] < 220):
+        ok_ = okno(t) if OKN and T_BODY0 <= t < T_END0 else None
+        if t < T_END0 and not in_sait and not (ok_ and ok_[0] < 300) and not (FB is not None and FB[0] + FB[2] > W - 200 and FB[1] < 220):
             blit(fr, logo_s, W - 96 - 44, 70)
         # субтитры «микс», как в основном монтаже
         if t < T_END0:
@@ -372,7 +412,7 @@ def main():
                     k2 = (id(ph[0]), cur)
                     if k2 not in lay_cache: lay_cache[k2] = rgba_from_pil(subs_mix.sub_mix(ph, i, cur, KEY))
                     L = lay_cache[k2]
-                    blit(fr, L, (W - L[1].shape[1]) // 2, (min(1640, 1850 - L[1].shape[0]) if t < T_BODY0 else 1770 if SPLIT else min(1850 - L[1].shape[0], (min(1700, max(MIXY[i % 4], FB[1] + FB[3] + 150)) if BIG else MIXY[i % 4]))) if not (in_sait and SAIT_Y > 1200) else SAIT_Y - 110 - L[1].shape[0] // 2)
+                    blit(fr, L, (W - L[1].shape[1]) // 2, (min(1640, 1850 - L[1].shape[0]) if t < T_BODY0 else 1770 if SPLIT else min(1850 - L[1].shape[0], (min(1700, max(MIXY[i % 4], FB[1] + FB[3] + 150)) if BIG and not ok_ else MIXY[i % 4]))) if not (in_sait and SAIT_Y > 1200) else SAIT_Y - 110 - L[1].shape[0] // 2)
                     break
         # концовка
         if t >= T_END0:
