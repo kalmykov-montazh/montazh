@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-19T18:54Z",
+ "obnovleno": "2026-12-19T19:14Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 12 свежих",
-  "RTVE: 2 подходящих из 47 свежих",
-  "El País: 0 подходящих из 3 свежих",
-  "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 4 подходящих из 19 свежих",
+  "EFE: 0 подходящих из 10 свежих",
+  "RTVE: 1 подходящих из 41 свежих",
+  "El País: 0 подходящих из 5 свежих",
+  "El Mundo: 0 подходящих из 4 свежих",
+  "20minutos: 5 подходящих из 15 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -19,25 +19,15 @@
     "EFE",
     "RTVE"
    ],
-   "pervoe": "2026-12-19T12:56Z",
+   "pervoe": "2026-12-19T13:26Z",
    "poslednee": "2026-12-19T17:14Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxPd3AxdW9lRVprQTJsRmtOUjllSDlBanlTeGFRVG1jV2lXZzc3SVpENmt1aEhmYXdaazA5SXRTa1NnQWNQUWdjNGVyZGhmeFlPMXFSckI2Z2hhV19kM3d4ZjhaNXBha0NDRDNrX1lmN2E4dXNnakFMdVhEZzQ5d09yWm5qZXdnTkxrY1lBcS1SSjZmNDVtVVJ5WjBkV0ltQQ?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV2JSLXpwUE8wNjhNaUNjblVqb2ZNekktOGpnMnpkTHdBR0xUSXNDOF9pQ21JVjlhYllFQWpqUmJ2WTVLVkpYOVRfQ2JxalpvVVZuSXd0ak9ibGtKS2FKNVV3V2Y4Yk1NQkN6R3FLeF9JenRDRzNEZDRoS29ZUWtxSw?oc=5",
     "https://www.20minutos.es/cataluna/illa-promete-nuevo-gobierno-colaborar-si-respeta-cataluna-firmeza-si-no-hace_7075692_0.html",
-    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOODlVSkVPZlJaUU5VaEhxUzhBQmEzd0dqNUFOY2NILWJJcFJyYjN2bUxCQkNRMDZuZFlEMHBJa0ZNV0dwc3RnR2ZoMmtJZXBPVW9hUFBXbXpGRWZneUpzLUJIUzBLTmxNOHlTSy1LWDV5ZXhCOXVGVXdLNEpTVm0xYzhFa2J3U2Q3dEpCclZLczlCUEFBcXJmdzZEUW9zd3B6VF9FNGVKdVA3RXd5MmZJQ2RhZXhjRUlkOG1DQlp1dUpIaGkwVGR2TmpfNGRiQmNmendwUzJ4R09pWTBRMjY4c1k1LVE?oc=5",
-    "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html",
-    "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3ZJZkNiUWp1Mnhxdl94RFlvU29qVnAtT2t6V2J5ck1uem5yRnJGalliNV92LVhrb3d0bXZMLVR0RHRaSnRyclRpUFVDWWlkMGtoa1lTNEItVWpUUUZ0WE12RUh6VDNIaVNqOUhIWTZsX2UyeHFtOWNfZ1ZUbUQ5VXFhdWIyVGVtWnMwb1NieDNnOW04MnpQLUZyNmd5ZlNJSlhvSFdGamdEajUyM1EwRE94RQ?oc=5",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3ZJZkNiUWp1Mnhxdl94RFlvU29qVnAtT2t6V2J5ck1uem5yRnJGalliNV92LVhrb3d0bXZMLVR0RHRaSnRyclRpUFVDWWlkMGtoa1lTNEItVWpUUUZ0WE12RUh6VDNIaVNqOUhIWTZsX2UyeHFtOWNfZ1ZUbUQ5VXFhdWIyVGVtWnMwb1NieDNnOW04MnpQLUZyNmd5ZlNJSlhvSFdGamdEajUyM1EwRE94RQ?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno prorrogará el lunes la moratoria contable y estudiará el escudo social - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd3AxdW9lRVprQTJsRmtOUjllSDlBanlTeGFRVG1jV2lXZzc3SVpENmt1aEhmYXdaazA5SXRTa1NnQWNQUWdjNGVyZGhmeFlPMXFSckI2Z2hhV19kM3d4ZjhaNXBha0NDRDNrX1lmN2E4dXNnakFMdVhEZzQ5d09yWm5qZXdnTkxrY1lBcS1SSjZmNDVtVVJ5WjBkV0ltQQ?oc=5",
-     "vremya": "2026-12-19T12:56Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "SaIvador Illa, \"dispuesto a colaborar\" con el próximo Gobierno de Feijóo si \"respeta\" a Cataluña - EFE - Agencia de noticias",
@@ -49,24 +39,6 @@
      "zagolovok": "Illa promete al nuevo Gobierno \"colaborar\" si respeta a Cataluña y \"firmeza\" si no lo hace",
      "ssylka": "https://www.20minutos.es/cataluna/illa-promete-nuevo-gobierno-colaborar-si-respeta-cataluna-firmeza-si-no-hace_7075692_0.html",
      "vremya": "2026-12-19T13:44Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno prorrogará el lunes la moratoria contable por la crisis del covid y estudiará ampliar el escudo social - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOODlVSkVPZlJaUU5VaEhxUzhBQmEzd0dqNUFOY2NILWJJcFJyYjN2bUxCQkNRMDZuZFlEMHBJa0ZNV0dwc3RnR2ZoMmtJZXBPVW9hUFBXbXpGRWZneUpzLUJIUzBLTmxNOHlTSy1LWDV5ZXhCOXVGVXdLNEpTVm0xYzhFa2J3U2Q3dEpCclZLczlCUEFBcXJmdzZEUW9zd3B6VF9FNGVKdVA3RXd5MmZJQ2RhZXhjRUlkOG1DQlp1dUpIaGkwVGR2TmpfNGRiQmNmendwUzJ4R09pWTBRMjY4c1k1LVE?oc=5",
-     "vremya": "2026-12-19T13:58Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno aprobará el lunes una prórroga del blindaje antiquiebra para empresas y estudiará ampliar el escudo social",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html",
-     "vremya": "2026-12-19T15:55Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno aprobará este lunes una prórroga del blindaje antiquiebra para empresas y estudiará ampliar el escudo social a familias",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html",
-     "vremya": "2026-12-19T15:55Z"
     },
     {
      "izd": "RTVE",
@@ -202,6 +174,81 @@
    ]
   },
   {
+   "tema": "El Gobierno aprobará este lunes una prórroga del blindaje antiquiebra para empresas y estudiará ampliar el escudo social a familias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-19T13:58Z",
+   "poslednee": "2026-12-19T15:55Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOODlVSkVPZlJaUU5VaEhxUzhBQmEzd0dqNUFOY2NILWJJcFJyYjN2bUxCQkNRMDZuZFlEMHBJa0ZNV0dwc3RnR2ZoMmtJZXBPVW9hUFBXbXpGRWZneUpzLUJIUzBLTmxNOHlTSy1LWDV5ZXhCOXVGVXdLNEpTVm0xYzhFa2J3U2Q3dEpCclZLczlCUEFBcXJmdzZEUW9zd3B6VF9FNGVKdVA3RXd5MmZJQ2RhZXhjRUlkOG1DQlp1dUpIaGkwVGR2TmpfNGRiQmNmendwUzJ4R09pWTBRMjY4c1k1LVE?oc=5",
+    "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html",
+    "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno prorrogará el lunes la moratoria contable por la crisis del covid y estudiará ampliar el escudo social - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOODlVSkVPZlJaUU5VaEhxUzhBQmEzd0dqNUFOY2NILWJJcFJyYjN2bUxCQkNRMDZuZFlEMHBJa0ZNV0dwc3RnR2ZoMmtJZXBPVW9hUFBXbXpGRWZneUpzLUJIUzBLTmxNOHlTSy1LWDV5ZXhCOXVGVXdLNEpTVm0xYzhFa2J3U2Q3dEpCclZLczlCUEFBcXJmdzZEUW9zd3B6VF9FNGVKdVA3RXd5MmZJQ2RhZXhjRUlkOG1DQlp1dUpIaGkwVGR2TmpfNGRiQmNmendwUzJ4R09pWTBRMjY4c1k1LVE?oc=5",
+     "vremya": "2026-12-19T13:58Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno aprobará el lunes una prórroga del blindaje antiquiebra para empresas y estudiará ampliar el escudo social",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html",
+     "vremya": "2026-12-19T15:55Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno aprobará este lunes una prórroga del blindaje antiquiebra para empresas y estudiará ampliar el escudo social a familias",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html",
+     "vremya": "2026-12-19T15:55Z"
+    }
+   ]
+  },
+  {
+   "tema": "Cuidado que lo compras para ellos y acabas jugando tú: el Batmóvil Tumbler teledirigido que pisa nieve, barro y rocas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-19T19:00Z",
+   "poslednee": "2026-12-19T19:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/ofertas-descuentos/comprar-batmobile-tumbler-rc-comprar-batmovil-tumbler-teledirigido_7075737_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Cuidado que lo compras para ellos y acabas jugando tú: el Batmóvil Tumbler teledirigido que pisa nieve, barro y rocas",
+     "ssylka": "https://www.20minutos.es/ofertas-descuentos/comprar-batmobile-tumbler-rc-comprar-batmovil-tumbler-teledirigido_7075737_0.html",
+     "vremya": "2026-12-19T19:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los bancos de Estados Unidos activan su alerta 'DEFCON 1' ante la ola de ciberataques: \"Está en riesgo nuestra estabilidad\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-19T18:55Z",
+   "poslednee": "2026-12-19T18:55Z",
+   "ssylki": [
+    "https://www.20minutos.es/internacional/bancos-estados-unidos-activan-alerta-defcon-ante-ola-ciberataques-esta-riesgo-nuestra-estabilidad_7075744_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Los bancos de Estados Unidos activan su alerta 'DEFCON 1' ante la ola de ciberataques: \"Está en riesgo nuestra estabilidad\"",
+     "ssylka": "https://www.20minutos.es/internacional/bancos-estados-unidos-activan-alerta-defcon-ante-ola-ciberataques-esta-riesgo-nuestra-estabilidad_7075744_0.html",
+     "vremya": "2026-12-19T18:55Z"
+    }
+   ]
+  },
+  {
    "tema": "Cuidado si compartes un décimo de Lotería de Navidad: \"Si lo cobra uno, tendría que pagar impuesto\"",
    "izdaniy": 1,
    "izdaniya": [
@@ -298,86 +345,6 @@
      "zagolovok": "Trump vuelve a señalar al Gobierno cubano y apunta a que \"algo sucederá en menos de dos años\"",
      "ssylka": "https://www.20minutos.es/internacional/trump-vuelve-senalar-gobierno-cubano-apunta-que-algo-sucedera-menos-dos-anos_7075697_0.html",
      "vremya": "2026-12-19T14:16Z"
-    }
-   ]
-  },
-  {
-   "tema": "Renfe advierte a sus clientes de los riesgos tras el reciente ciberataque e indica qué pasos seguir para protegerse",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-19T13:09Z",
-   "poslednee": "2026-12-19T13:09Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/renfe-advierte-sus-clientes-los-riesgos-tras-reciente-ciberataque-indica-que-pasos-seguir-para-protegerse_7075639_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Renfe advierte a sus clientes de los riesgos tras el reciente ciberataque e indica qué pasos seguir para protegerse",
-     "ssylka": "https://www.20minutos.es/nacional/renfe-advierte-sus-clientes-los-riesgos-tras-reciente-ciberataque-indica-que-pasos-seguir-para-protegerse_7075639_0.html",
-     "vremya": "2026-12-19T13:09Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los desafíos del futuro Gobierno en defensa más allá del 5%: ciberseguridad y una Directiva de Seguridad Nacional",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-19T13:07Z",
-   "poslednee": "2026-12-19T13:07Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/los-desafios-futuro-gobierno-defensa-mas-alla-5-ciberseguridad-una-directiva-seguridad-nacional_7075669_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Los desafíos del futuro Gobierno en defensa más allá del 5%: ciberseguridad y una Directiva de Seguridad Nacional",
-     "ssylka": "https://www.20minutos.es/nacional/los-desafios-futuro-gobierno-defensa-mas-alla-5-ciberseguridad-una-directiva-seguridad-nacional_7075669_0.html",
-     "vremya": "2026-12-19T13:07Z"
-    }
-   ]
-  },
-  {
-   "tema": "Un desahucio obliga a 18 ancianos a abandonar una residencia de Oporto",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-19T13:02Z",
-   "poslednee": "2026-12-19T13:02Z",
-   "ssylki": [
-    "https://www.20minutos.es/internacional/un-desahucio-obliga-18-ancianos-abandonar-una-residencia-oporto_7075683_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Un desahucio obliga a 18 ancianos a abandonar una residencia de Oporto",
-     "ssylka": "https://www.20minutos.es/internacional/un-desahucio-obliga-18-ancianos-abandonar-una-residencia-oporto_7075683_0.html",
-     "vremya": "2026-12-19T13:02Z"
-    }
-   ]
-  },
-  {
-   "tema": "La ley Epstein abre un pulso judicial entre Trump y el Congreso por la transparencia - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-19T13:01Z",
-   "poslednee": "2026-12-19T13:01Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSk5qeWU3SmNxWHl0cnNWajMxdGRMcTN0WlVfMXprdy1ONUx2YnpzRmp5VnFJYU96M2RnLS1JNUJnQ0xtS3VBbTZrM1VvYkhNOXFZVjI5QmRuV3hma1BQNVk0ZTdyTkNxZmRmNFgyQ0N2UFJ6bzZqUk9wbjZQVTdqdA?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La ley Epstein abre un pulso judicial entre Trump y el Congreso por la transparencia - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSk5qeWU3SmNxWHl0cnNWajMxdGRMcTN0WlVfMXprdy1ONUx2YnpzRmp5VnFJYU96M2RnLS1JNUJnQ0xtS3VBbTZrM1VvYkhNOXFZVjI5QmRuV3hma1BQNVk0ZTdyTkNxZmRmNFgyQ0N2UFJ6bzZqUk9wbjZQVTdqdA?oc=5",
-     "vremya": "2026-12-19T13:01Z"
     }
    ]
   }
