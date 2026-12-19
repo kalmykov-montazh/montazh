@@ -1,16 +1,44 @@
 {
- "obnovleno": "2026-12-19T10:09Z",
+ "obnovleno": "2026-12-19T10:29Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 14 свежих",
-  "RTVE: 1 подходящих из 56 свежих",
-  "El País: 0 подходящих из 1 свежих",
+  "EFE: 4 подходящих из 17 свежих",
+  "RTVE: 0 подходящих из 50 свежих",
+  "El País: 0 подходящих из 6 свежих",
   "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 2 подходящих из 16 свежих",
-  "Europa Press: 0 подходящих из 4 свежих",
+  "20minutos: 3 подходящих из 18 свежих",
+  "Europa Press: 1 подходящих из 7 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "Ciberataque a Renfe: estos son los datos de los clientes que han resultado afectados",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-19T08:49Z",
+   "poslednee": "2026-12-19T10:02Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOQ0tsS1JSYzJJcXAyWnRodTR5Q3FEWXdrdUpqbEJ0UE5RUG1JZk5xLTdkUElGb2hIbC1UN1lIZld3RHJOUHdzaUR5a0ZBYzBzUkZtRV8wanJvWHA5WU1wblNnM2s4cmE3dHZXeHNEbWd6X0JxMjI4MkVyUWlfeTg3eWpGWWxGaTFWMUtXZ0dLT19HMlFWbFJXaGZyb0NSajltRlAwUm5rNlZiSTcyWmszcDZLSlppQWZESjI3TVUxVjRtNHZtTVllN0xHdWEyeW9Ocm9EQmN5Y1NlcU5iZmwzVmd5d1R3Z25FR3gzeWVrRzlpTkwwY0w1cWw0RDVSR1dLWHFSYUpuaDQwVG5LakpEeGNXaUNZVk5pR1FaN0lEbVBfRFA4ajVvLVZKaE5OeWo5c2tkMjAwaWtNU3Q1UkhvRWREVHNyYWU5aWQ1Y3M3cl9QUjNBN293?oc=5",
+    "https://www.20minutos.es/nacional/ciberataque-renfe-estos-son-los-datos-los-clientes-que-han-resultado-afectados_7075624_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔸 Renfe detectó el pasado lunes 14 de diciembre un ciberataque que, según las primeras investigaciones, pudo comenzar el viernes 11 y que ha provocado el robo de datos personales de usuarios registrados en su página web. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOQ0tsS1JSYzJJcXAyWnRodTR5Q3FEWXdrdUpqbEJ0UE5RUG1JZk5xLTdkUElGb2hIbC1UN1lIZld3RHJOUHdzaUR5a0ZBYzBzUkZtRV8wanJvWHA5WU1wblNnM2s4cmE3dHZXeHNEbWd6X0JxMjI4MkVyUWlfeTg3eWpGWWxGaTFWMUtXZ0dLT19HMlFWbFJXaGZyb0NSajltRlAwUm5rNlZiSTcyWmszcDZLSlppQWZESjI3TVUxVjRtNHZtTVllN0xHdWEyeW9Ocm9EQmN5Y1NlcU5iZmwzVmd5d1R3Z25FR3gzeWVrRzlpTkwwY0w1cWw0RDVSR1dLWHFSYUpuaDQwVG5LakpEeGNXaUNZVk5pR1FaN0lEbVBfRFA4ajVvLVZKaE5OeWo5c2tkMjAwaWtNU3Q1UkhvRWREVHNyYWU5aWQ1Y3M3cl9QUjNBN293?oc=5",
+     "vremya": "2026-12-19T08:49Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Ciberataque a Renfe: estos son los datos de los clientes que han resultado afectados",
+     "ssylka": "https://www.20minutos.es/nacional/ciberataque-renfe-estos-son-los-datos-los-clientes-que-han-resultado-afectados_7075624_0.html",
+     "vremya": "2026-12-19T10:02Z"
+    }
+   ]
+  },
   {
    "tema": "Evacuan a cientos de personas en Rusia tras un ataque ucraniano contra la región fronteriza de Rostov",
    "izdaniy": 2,
@@ -96,6 +124,26 @@
    ]
   },
   {
+   "tema": "La respuesta social desplegada tras la dana de 2024 movilizó 5 millones de euros y llegó a 78 municipios",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-19T10:02Z",
+   "poslednee": "2026-12-19T10:02Z",
+   "ssylki": [
+    "https://www.europapress.es/epsocial/cooperacion-desarrollo/noticia-respuesta-social-desplegada-dana-2024-movilizo-millones-euros-llego-78-municipios-20261219110249.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "La respuesta social desplegada tras la dana de 2024 movilizó 5 millones de euros y llegó a 78 municipios",
+     "ssylka": "https://www.europapress.es/epsocial/cooperacion-desarrollo/noticia-respuesta-social-desplegada-dana-2024-movilizo-millones-euros-llego-78-municipios-20261219110249.html",
+     "vremya": "2026-12-19T10:02Z"
+    }
+   ]
+  },
+  {
    "tema": "El precio de la luz se desploma este sábado un 73,5% hasta los 46,11 euros por MWh",
    "izdaniy": 1,
    "izdaniya": [
@@ -112,26 +160,6 @@
      "zagolovok": "El precio de la luz se desploma este sábado un 73,5% hasta los 46,11 euros por MWh",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/precio-luz-se-desploma-este-sabado-un-73-5-hasta-los-46-11-euros-por-mwh_7075621_0.html",
      "vremya": "2026-12-19T09:40Z"
-    }
-   ]
-  },
-  {
-   "tema": "🔸 Renfe detectó el pasado lunes 14 de diciembre un ciberataque que, según las primeras investigaciones, pudo comenzar el viernes 11 y que ha provocado el robo de datos personales de usuarios registrados en su página web. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-19T08:49Z",
-   "poslednee": "2026-12-19T08:49Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOQ0tsS1JSYzJJcXAyWnRodTR5Q3FEWXdrdUpqbEJ0UE5RUG1JZk5xLTdkUElGb2hIbC1UN1lIZld3RHJOUHdzaUR5a0ZBYzBzUkZtRV8wanJvWHA5WU1wblNnM2s4cmE3dHZXeHNEbWd6X0JxMjI4MkVyUWlfeTg3eWpGWWxGaTFWMUtXZ0dLT19HMlFWbFJXaGZyb0NSajltRlAwUm5rNlZiSTcyWmszcDZLSlppQWZESjI3TVUxVjRtNHZtTVllN0xHdWEyeW9Ocm9EQmN5Y1NlcU5iZmwzVmd5d1R3Z25FR3gzeWVrRzlpTkwwY0w1cWw0RDVSR1dLWHFSYUpuaDQwVG5LakpEeGNXaUNZVk5pR1FaN0lEbVBfRFA4ajVvLVZKaE5OeWo5c2tkMjAwaWtNU3Q1UkhvRWREVHNyYWU5aWQ1Y3M3cl9QUjNBN293?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔸 Renfe detectó el pasado lunes 14 de diciembre un ciberataque que, según las primeras investigaciones, pudo comenzar el viernes 11 y que ha provocado el robo de datos personales de usuarios registrados en su página web. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOQ0tsS1JSYzJJcXAyWnRodTR5Q3FEWXdrdUpqbEJ0UE5RUG1JZk5xLTdkUElGb2hIbC1UN1lIZld3RHJOUHdzaUR5a0ZBYzBzUkZtRV8wanJvWHA5WU1wblNnM2s4cmE3dHZXeHNEbWd6X0JxMjI4MkVyUWlfeTg3eWpGWWxGaTFWMUtXZ0dLT19HMlFWbFJXaGZyb0NSajltRlAwUm5rNlZiSTcyWmszcDZLSlppQWZESjI3TVUxVjRtNHZtTVllN0xHdWEyeW9Ocm9EQmN5Y1NlcU5iZmwzVmd5d1R3Z25FR3gzeWVrRzlpTkwwY0w1cWw0RDVSR1dLWHFSYUpuaDQwVG5LakpEeGNXaUNZVk5pR1FaN0lEbVBfRFA4ajVvLVZKaE5OeWo5c2tkMjAwaWtNU3Q1UkhvRWREVHNyYWU5aWQ1Y3M3cl9QUjNBN293?oc=5",
-     "vremya": "2026-12-19T08:49Z"
     }
    ]
   },
