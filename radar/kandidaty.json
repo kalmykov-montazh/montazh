@@ -1,29 +1,30 @@
 {
- "obnovleno": "2026-12-19T08:07Z",
+ "obnovleno": "2026-12-19T08:27Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 12 свежих",
-  "RTVE: 0 подходящих из 39 свежих",
+  "EFE: 3 подходящих из 12 свежих",
+  "RTVE: 0 подходящих из 61 свежих",
   "El País: 0 подходящих из 0 свежих",
-  "El Mundo: 0 подходящих из 1 свежих",
-  "20minutos: 9 подходящих из 41 свежих",
+  "El Mundo: 0 подходящих из 3 свежих",
+  "20minutos: 9 подходящих из 42 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Una oleada de ciberataques golpea a empresas españolas, entre ellas Renfe, Aena o La Liga - EFE - Agencia de noticias",
+   "tema": "Consumo amplía su alerta sobre semillas tóxicas a bolsas de pimienta de El Corte Inglés - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
     "20minutos",
     "EFE"
    ],
    "pervoe": "2026-12-19T06:49Z",
-   "poslednee": "2026-12-19T07:05Z",
+   "poslednee": "2026-12-19T08:22Z",
    "ssylki": [
     "https://www.20minutos.es/nacional/redsys-renfe-aena-hacienda-ola-ciberataques-espana-solo-una-semana-pone-alerta-empresas-organismos_7075499_0.html",
     "https://www.20minutos.es/nacional/redsys-renfe-aena-hacienda-ola-ciberataques-espana-solo-una-semana-pone-alerta-empresas-organismos_7075499_0.html",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdm5kaC15RzJCbWpjbGVHV0Z5NjNrZmxKX1RvbmZhemhlZDgybHlyY3ZXT0ZySnVYVHBlUUpIT015eVRPajBwTW84WjhKSFdJTFFfMkl1YUViSy16U2lJMHhsS2Jmak9WYlBETFJoRXpkQVBpUUR1TFlrTnBQbEt5OUlXMGZjUWJFWi1fdQ?oc=5"
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdm5kaC15RzJCbWpjbGVHV0Z5NjNrZmxKX1RvbmZhemhlZDgybHlyY3ZXT0ZySnVYVHBlUUpIT015eVRPajBwTW84WjhKSFdJTFFfMkl1YUViSy16U2lJMHhsS2Jmak9WYlBETFJoRXpkQVBpUUR1TFlrTnBQbEt5OUlXMGZjUWJFWi1fdQ?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX3RoVndUcnd5ZVdsUUhqakwyWkw2TmlVaFpidmNIRF9NS05qcFFKNEp3bDgxRlZFcmplcUtNS2llZGdVbF9nV09fa0JPT0M5YU5jNEtpMDFYdUtzWFM1Mk5VRDNEWW1XbEMyRzdFVmN4cHN3VHhudThRdHYzcUtET3lsYXE1cmNnUXR0MWF5OU8xX05vdDYxRmpKdGQ3cnN1aWpNRHZCM1pUdFZITExN?oc=5"
    ],
    "zametki": [
     {
@@ -43,6 +44,12 @@
      "zagolovok": "Una oleada de ciberataques golpea a empresas españolas, entre ellas Renfe, Aena o La Liga - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdm5kaC15RzJCbWpjbGVHV0Z5NjNrZmxKX1RvbmZhemhlZDgybHlyY3ZXT0ZySnVYVHBlUUpIT015eVRPajBwTW84WjhKSFdJTFFfMkl1YUViSy16U2lJMHhsS2Jmak9WYlBETFJoRXpkQVBpUUR1TFlrTnBQbEt5OUlXMGZjUWJFWi1fdQ?oc=5",
      "vremya": "2026-12-19T07:05Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Consumo amplía su alerta sobre semillas tóxicas a bolsas de pimienta de El Corte Inglés - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX3RoVndUcnd5ZVdsUUhqakwyWkw2TmlVaFpidmNIRF9NS05qcFFKNEp3bDgxRlZFcmplcUtNS2llZGdVbF9nV09fa0JPT0M5YU5jNEtpMDFYdUtzWFM1Mk5VRDNEWW1XbEMyRzdFVmN4cHN3VHhudThRdHYzcUtET3lsYXE1cmNnUXR0MWF5OU8xX05vdDYxRmpKdGQ3cnN1aWpNRHZCM1pUdFZITExN?oc=5",
+     "vremya": "2026-12-19T08:22Z"
     }
    ]
   },
