@@ -30,8 +30,9 @@ def shadow_wrap(img, rad=10, off=(0, 6), alpha=120):
 def phrases(words, maxc=22):
     out, cur = [], []
     for w in words:
+        if w['w'] in '—–-' and (cur or out): (cur or out[-1]).append(w); continue
         ends = bool(re.search(r'[.?!:,]$', w['w']))
-        if cur and ((len(' '.join(x['w'] for x in cur + [w])) > maxc and not (ends and len(' '.join(x['w'] for x in cur + [w])) <= maxc + 9)) or w['s'] - cur[-1]['e'] > 0.35):
+        if cur and ((bool(cur[-1].get('hook')) != bool(w.get('hook'))) or (len(' '.join(x['w'] for x in cur + [w])) > maxc and not (ends and len(' '.join(x['w'] for x in cur + [w])) <= maxc + 9)) or w['s'] - cur[-1]['e'] > 0.35):
             out.append(cur); cur = []
         cur.append(w)
         if re.search(r'[.?!:]$', w['w']) or (w['w'].endswith(',') and len(' '.join(x['w'] for x in cur)) > 12):

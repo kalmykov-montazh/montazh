@@ -11,8 +11,8 @@ def ram(im):
     def med(v):
         v=[x for x in v if x is not None];return int(np.median(v)) if len(v)>8 else None
     f=lambda line:(lambda n:int(n[0]) if len(n) else None)(np.flatnonzero(line))
-    L=med([f(G[y,:int(w*.05)]) for y in ys]);R=med([f(G[y,::-1][:int(w*.05)]) for y in ys])
-    T=med([f(G[:int(h*.12),x]) for x in xs]);B=med([f(G[::-1,x][:int(h*.12)]) for x in xs])
+    L=med([f(G[y,:int(w*.09)]) for y in ys]);R=med([f(G[y,::-1][:int(w*.09)]) for y in ys])
+    T=med([f(G[:int(h*.14),x]) for x in xs]);B=med([f(G[::-1,x][:int(h*.14)]) for x in xs])
     return L,T,R,B
 def cut(im,rad=78):
     L,T,R,B=ram(im);w,h=im.size
