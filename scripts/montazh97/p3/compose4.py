@@ -251,7 +251,10 @@ def main():
     if S.get("img2"):
         pim = Image.open(S["img2"]).convert("RGBA"); al = np.array(pim)[:, :, 3]
         pim = pim.crop(Image.fromarray((al > 30).astype(np.uint8) * 255).getbbox())
-        pw = 860; ph = int(pim.height * pw / pim.width); card = pim.resize((pw, ph), Image.LANCZOS)
+        pw = 860  # 19.12.2026: плашка Мус как можно шире (до 980), пока вся помещается над головой
+        for w_ in (980, 940, 900, 860, 820, 780, 740):
+            if FB is None or 45 + pim.height * w_ / pim.width < FB[1] - FB[3] * 0.5: pw = w_; break
+        ph = int(pim.height * pw / pim.width); card = pim.resize((pw, ph), Image.LANCZOS)
     sait_l = rgba_from_pil(card)
     sh_ = sait_l[1].shape[0]
     def free_y(hh, cands):
@@ -275,8 +278,10 @@ def main():
         while de.textlength(t, font=f) > W - 80 and f.size > 30: f = font(f.path, f.size - 2)
         w = de.textlength(t, font=f); de.text(((W - w) / 2, y), t, font=f, fill=col + (255,), stroke_width=4, stroke_fill=(10, 10, 12, 255))
     ctext(640, CFG["end"][0], font(FONT8, 48), (255, 255, 255))
-    subprocess.run(['python3','/home/claude/p4/plashka12.py',CFG["end"][1][0],CFG["end"][1][1],'/tmp/endpl.png'],check=True)
-    sb_ = Image.open('/tmp/endpl.png').convert('RGBA'); sb_ = sb_.resize((980, int(sb_.height * 980 / sb_.width)), Image.LANCZOS)
+    sys.path.insert(0, '/home/claude/p4'); import plashki_vybor  # 19.12.2026: концовка той же чёрно-золотой плашкой Мус, тему берём из текста концовки
+    k_ = CFG.get('end_pl') or plashki_vybor.po_tekstu(CFG["end"][0] + ' ' + ' '.join(CFG["end"][1]))
+    ep_ = plashki_vybor.png(k_) if k_ else S["img2"]; print('концовка плашка', k_)
+    sb_ = Image.open(ep_).convert('RGBA'); sb_ = sb_.resize((980, int(sb_.height * 980 / sb_.width)), Image.LANCZOS)
     E.alpha_composite(sb_, ((W - sb_.width) // 2, 760))
 
     end_l = rgba_from_pil(E)

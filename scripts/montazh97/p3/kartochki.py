@@ -6,6 +6,8 @@
 # make('list:Что взять|Паспорт;Прописка;Договор')     список с галочками, 2–4 коротких строки
 # make('vopros:??? €|какой штраф?|gray=>до 500 €|если не сообщили|red=>500')   вопрос, который открывается суммой на слове «500» (последнее поле);
 #      только там, где штраф или сумма, и не больше раза за ролик. step=1 — вопрос, иначе ответ
+# make('png:k06_vs')   ГОТОВАЯ КАРТОЧКА МУС, чёрная с золотом (с 19.12.2026 главный вид), файл bank/<имя>.png; полный путь тоже можно
+# make('vopros:png=p01_v=>png=p01_o=>500')   вопрос и ответ двумя картинками Мус, открывается на слове «500»
 # step (1,2,3…) — сколько точек/строк уже показано; без него показано всё. Проба: python3 kartochki.py 'num:…' out.png
 import os,sys
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
@@ -14,7 +16,7 @@ for _R in ('/home/claude/repo/fonts/','/home/claude/montazh/fonts/',os.path.join
 M9,M8=_R+'montserrat-900.ttf',_R+'montserrat-800.ttf'
 NAVY,RED,GRN,GRY,TXT=(22,42,84),(206,44,46),(30,140,78),(140,140,150),(60,60,72)
 COL={'red':RED,'green':GRN,'gray':GRY,'navy':NAVY,'':NAVY}
-TYPES=('num','srok','vs','bars','list','vopros'); S=2
+TYPES=('num','srok','vs','bars','list','vopros','png'); S=2
 is_card=lambda k: ':' in k and k.split(':',1)[0] in TYPES
 def _F(s,p): return ImageFont.truetype(p,int(s))
 def _card(w,h):
@@ -25,9 +27,13 @@ def _t(d,x,y,t,s,c,p=M9,a='mm',mx=None):
     d.text((x*S,y*S),t,font=_F(s*S,p),fill=c+(255,),anchor=a)
 def _fin(im,pad=34):
     im=im.resize((im.width//S,im.height//S),Image.LANCZOS); o=Image.new('RGBA',(im.width+2*pad,im.height+2*pad),(0,0,0,0)); s=o.copy(); s.paste((0,0,0,255),(pad+4,pad+10),im.split()[3].point(lambda v:v*125//255)); s=s.filter(ImageFilter.GaussianBlur(13)); s.alpha_composite(im,(pad,pad)); return s
+BANK=['','/home/claude/bank/','/home/claude/nz/foto/','/home/claude/nz/karty/']
+def _png(n,w=880):
+    f=next(b+n+e for b in BANK for e in ('','.png') if os.path.isfile(b+n+e)); i=Image.open(f).convert('RGBA'); i=i.resize((w*S,round(i.height*w*S/i.width)),Image.LANCZOS); return _fin(i)
 def make(spec,step=99,p=1.0):
     spec=spec.split('@@')[0]
-    if spec.startswith('vopros:'): q=spec[7:].split('=>'); spec='num:'+q[0 if step==1 else 1]
+    if spec.startswith('vopros:'): q=spec[7:].split('=>')[0 if step==1 else 1]; spec='png:'+q[4:] if q.startswith('png=') else 'num:'+q
+    if spec.startswith('png:'): return _png(spec[4:])
     k,r=spec.split(':',1); A=r.split('|')
     if k=='num':
         a,b=A[0],A[1] if len(A)>1 else ''; c=COL[A[2] if len(A)>2 else '']; w=int(min(860,max(520,max(_w(a,118,M9),_w(b,56,M8))+70)))

@@ -1,7 +1,8 @@
 # Нарезка из лонга, новый формат (18.12.2026): Евгений на весь кадр из отдельной записи камеры, звук из записи экрана,
 # карточки (фото, цифра, схема) над головой. python3 narezka.py <папка>/cfg.py [still t1 t2 …]
 import sys,os,re,json,subprocess,wave,math
-import numpy as np, cv2, kartochki
+import numpy as np, cv2, kartochki, subs_mix, difflib
+sys.path.insert(0,'/home/claude/p4'); import plashki_vybor
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 W,H,FPS,SP=1080,1920,30,1.2
 R='/home/claude/repo/'; M9,M8=R+'fonts/montserrat-900.ttf',R+'fonts/montserrat-800.ttf'
@@ -38,7 +39,7 @@ def seg_audio():
         cv=np.cumsum(v)/max(1,v.sum()); ws=p['t'].split(); tot=sum(len(q)+1 for q in ws); c=0; out=[]
         for q in ws:
             i0=int(np.searchsorted(cv,c/tot+1e-4)); c+=len(q)+1; i1=int(np.searchsorted(cv,min(1,c/tot)-1e-4)); out.append([q,t+i0/100/SP,t+i1/100/SP])
-        P.append(dict(p,t0=t,t1=t+L,words=out)); t+=L; fs.append(f)
+        tochnye(out,a,b,t); P.append(dict(p,t0=t,t1=t+L,words=out)); t+=L; fs.append(f)
     open(f'{D}/l.txt','w').write(''.join(f"file '{q}'\n" for q in fs)); run('ffmpeg','-v','error','-y','-f','concat','-safe',0,'-i',f'{D}/l.txt',f'{D}/body.wav')
     e0,e1=C['end_seg']; run('ffmpeg','-v','error','-y','-ss',e0,'-to',e1,'-i',C['end_snd'],'-af',f'afade=t=in:d=0.02,afade=t=out:st={e1-e0-0.05}:d=0.05,atempo={SP},highpass=f=70','-ac',1,'-ar',48000,f'{D}/end.wav')
     def lufs(f): return float(re.findall(r'I:\s+(-?[\d.]+) LUFS',subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',f,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr)[-1])
@@ -47,6 +48,18 @@ def seg_audio():
     fc=f"[0:a]volume={gb:.2f}dB,apad=whole_dur={TE:.3f}[b];[1:a]volume={ge:.2f}dB,apad=whole_dur={TT-TE:.3f}[e];[b][e]concat=n=2:v=0:a=1[v];[2:a]aresample=48000,aformat=channel_layouts=mono,adelay={int(ts*1000)}:all=1[w];[v][w]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.82:level=0[a]"
     run('ffmpeg','-v','error','-y','-i',f'{D}/body.wav','-i',f'{D}/end.wav','-i','/home/claude/p4/vzhih.wav','-filter_complex',fc,'-map','[a]','-ar',48000,f'{D}/audio.wav')
     print('тело',round(t,2),'конец',round(TE,2),'всего',round(TT,2),'громкость',round(gb,1),round(ge,1)); return P,t,TE,TT
+def tochnye(out,a,b,t):  # время слов от большой распознавалки: slova.json рядом с cfg — [[слово,начало,конец],…] в секундах сырой записи (19.12.2026)
+    f=f'{D}/slova.json'
+    if not os.path.exists(f): return
+    n=lambda q: re.sub(r'[^а-яa-z0-9]','',q.lower().replace('ё','е')); R=[q for q in json.load(open(f)) if a-.25<(q[1]+q[2])/2<b+.25 and n(q[0])]
+    X=[n(q[0]) for q in out]; Y=[n(q[0]) for q in R]; T={}
+    for i,j,k in difflib.SequenceMatcher(None,X,Y,autojunk=False).get_matching_blocks():
+        for z in range(k): T[i+z]=(t+max(0,R[j+z][1]-a)/SP,t+(min(b,R[j+z][2])-a)/SP)
+    if len(T)<len(out)*.5: return
+    E=t+(b-a)/SP; K=sorted(T)
+    for i in range(len(out)):
+        if i in T: out[i][1],out[i][2]=T[i]; continue
+        p0=max([k for k in K if k<i],default=None); p1=min([k for k in K if k>i],default=None); u=T[p0][1] if p0 is not None else t; v=T[p1][0] if p1 is not None else E; i0=(p0 if p0 is not None else -1); i1=p1 if p1 is not None else len(out); st=(v-u)/(i1-i0-1); out[i][1]=u+st*(i-i0-1); out[i][2]=out[i][1]+st
 def pt(P,ref):  # ref=(кусок, слово с которого) -> время
     k,w=ref; 
     for q in P[k]['words']:
@@ -206,7 +219,7 @@ def main():
     chin=int(np.max(B[:,1]+B[:,3])*1920/1080)+C.get('shift',0); C['room']=C['top']-40
     if C.get('okno'): C['top']=C.get('okno_y',640)-10; C['room']=C['top']-30
     print('лицо',x,y,w,h,'верх головы',C['top'],'подбородок',chin)
-    SY=C.get('sub_y',chin+95); SUB=subs(P); SL=[rgba(sub_layer(s[2])) for s in SUB]
+    SY=C.get('sub_y',chin+95); SUB=subs_mix.timed([{'w':w[0],'s':w[1],'e':w[2]} for p in P for w in p['words']],None); KEY={subs_mix.norm(k) for k in C['key']}; SC={}
     EV=[]
     for e in C['cards']: EV.append((pt(P,e[0]),pt(P,e[1]) if isinstance(e[1],tuple) else pt(P,e[0])+e[1],e[2],e[3:] ))
     cache={}
@@ -218,17 +231,18 @@ def main():
         elif kind=='mes': n=max(1,min(5,1+int((t-a)/0.42))); k=(kind,n); mk=lambda:c_mes(n)
         elif kind=='kart':  # ('kart', spec, (кусок,слово) второго шага, третьего…)
             n=1+sum(t>=pt(P,r)-0.05 for r in args[1:]) if len(args)>1 else 99; k=(kind,args[0],n); mk=lambda:kartochki.make(args[0],n)
+        elif kind=='png': k=(kind,args[0]); mk=lambda:kartochki.make('png:'+args[0])   # карточка Мус
         elif kind=='vopros':  # ('vopros', spec вопроса, spec ответа, (кусок,слово) ответа): «??? €» открывается суммой
             o=t>=pt(P,args[2])-0.05; k=(kind,args[int(o)]); mk=lambda:kartochki.make(args[int(o)])
         if k not in cache: cache[k]=rgba(mk())
         return cache[k]
     logo=Image.open('/home/claude/p3/kg_big.png').convert('RGBA'); LS=rgba(logo.resize((84,84),Image.LANCZOS)); TL=rgba(title(*C['title'])); tt=pt(P,C['title_end'])
-    pl=Image.open(f"/home/claude/p4/plashki/plashka_new_{C['plate'][1]}.png").convert('RGBA'); pl=pl.crop(Image.fromarray((np.array(pl)[:,:,3]>30).astype(np.uint8)*255).getbbox()); pw=min(860,int(pl.width*(C['top']-75)/pl.height)); PL=rgba(pl.resize((pw,int(pl.height*pw/pl.width)),Image.LANCZOS)); t_pl=C['plate_t']; t_pe=min(TB-0.05,t_pl+C['plate'][2])
+    pl=Image.open(f"/home/claude/p4/plashki/plashka_new_{C['plate'][1]}.png").convert('RGBA'); pl=pl.crop(Image.fromarray((np.array(pl)[:,:,3]>30).astype(np.uint8)*255).getbbox()); pw=min(980,int(pl.width*(C['top']-62)/pl.height)); PL=rgba(pl.resize((pw,int(pl.height*pw/pl.width)),Image.LANCZOS)); t_pl=C['plate_t']; t_pe=min(TB-0.05,t_pl+C['plate'][2])
     gr=(np.clip(1-np.arange(H)/470,0,1)*0.72)[:,None,None].astype(np.float32)
     i=cv2.imread(C['end_bg']); s=max(W/i.shape[1],H/i.shape[0])*1.02; i=cv2.resize(i,None,fx=s,fy=s); i=i[(i.shape[0]-H)//2:][:H,(i.shape[1]-W)//2:][:,:W]; EB=(cv2.GaussianBlur(i,(0,0),8)*0.5).astype(np.uint8)
     E=Image.new('RGBA',(W,H),(0,0,0,0)); E.alpha_composite(logo.resize((240,240),Image.LANCZOS),(420,400)); d=ImageDraw.Draw(E); f=F(52,M8)
     while d.textlength(C['end_txt'][0],font=f)>980: f=F(f.size-2,M8)
-    d.text((540,730),C['end_txt'][0],font=f,fill=(255,255,255,255),anchor='mm',stroke_width=4,stroke_fill=(10,10,12,255)); run('python3','/home/claude/p4/plashka12.py',C['end_txt'][1],C['end_txt'][2],f'{D}/endpl.png'); q=Image.open(f'{D}/endpl.png').convert('RGBA'); q=q.resize((980,int(q.height*980/q.width)),Image.LANCZOS); E.alpha_composite(q,(50,830)); blit(EB,rgba(E),0,0)
+    d.text((540,730),C['end_txt'][0],font=f,fill=(255,255,255,255),anchor='mm',stroke_width=4,stroke_fill=(10,10,12,255)); EK=C.get('end_pl') or plashki_vybor.po_tekstu(' '.join(C['end_txt']),C['plate'][1]); print('концовка плашка',EK); q=Image.open(plashki_vybor.png(EK)).convert('RGBA'); q=q.resize((980,int(q.height*980/q.width)),Image.LANCZOS); E.alpha_composite(q,(50,830)); blit(EB,rgba(E),0,0)
     for e in EV: print('карточка',round(e[0],2),round(e[1],2),e[2])
     print('заголовок до',round(tt,2),'плашка',round(t_pl,2),round(t_pe,2)); json.dump({'P':[(p['t0'],p['t1'],p['t']) for p in P],'TE':TE,'TT':TT,'EV':[(a,b,c) for a,b,c,_ in EV],'pl':(t_pl,t_pe)},open(f'{D}/times.json','w'),ensure_ascii=False)
     ez=lambda v:max(0,min(1,v)); 
@@ -244,10 +258,13 @@ def main():
                     if 0<=v<1: sc=1+0.10*math.sin(math.pi*v)
                 if abs(sc-1)>0.004: L=tuple(cv2.resize(z_,None,fx=sc,fy=sc,interpolation=cv2.INTER_LINEAR).reshape(int(round(z_.shape[0]*sc)),int(round(z_.shape[1]*sc)),-1) for z_ in L)
                 lw,lh=L[1].shape[1],L[1].shape[0]; cy=40+(C['room']-40)//2; blit(fr,L,(W-lw)//2-(0 if lw<800 else 44 if lw<960 else 50),int(cy-lh/2+24*(1-al)),al)
-        if t_pl-0.05<=t<t_pe: al=ez(min((t-t_pl+0.05)/0.25,(t_pe-t)/0.2)); busy=True; blit(fr,PL,(W-PL[1].shape[1])//2,int(58-30*(1-al)),al)
+        if t_pl-0.05<=t<t_pe: al=ez(min((t-t_pl+0.05)/0.25,(t_pe-t)/0.2)); busy=True; blit(fr,PL,(W-PL[1].shape[1])//2,int(48-(PL[1].shape[0]+60)*(1-ez((t-t_pl+0.05)/0.32))**3),min(1,al*3))
         if not busy: blit(fr,LS,W-84-28,50)
-        for s,L in zip(SUB,SL):
-            if s[0]<=t<s[1] and not any(' '.join(w[0] for w in s[2]).strip('.,').lower()==z for z in C.get('nosub',())): blit(fr,L,0,int(SY-L[1].shape[0]/2 if L[1].shape[0]<120 else SY-51)); break
+        for i,(s0,e0,ph) in enumerate(SUB):   # «микс»: слова по одному, шрифты чередуются
+            if s0-0.03<=t<e0:
+                cur=max([k for k,w in enumerate(ph) if w['s']-0.03<=t] or [0]); k2=(i,cur)
+                if k2 not in SC: SC[k2]=rgba(subs_mix.sub_mix(ph,i,cur,KEY))
+                L=SC[k2]; hh=L[1].shape[0]; blit(fr,L,(W-L[1].shape[1])//2,int(max(min(SY-90,1860-hh),0))); break
         if t>=TE: fr=cv2.addWeighted(fr,1-(t-TE)/0.25,EB,(t-TE)/0.25,0)
         return fr
     if len(sys.argv)>2 and sys.argv[2]=='still':
