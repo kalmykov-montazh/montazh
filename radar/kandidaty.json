@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-19T20:15Z",
+ "obnovleno": "2026-12-19T20:35Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 0 подходящих из 4 свежих",
-  "RTVE: 0 подходящих из 36 свежих",
-  "El País: 0 подходящих из 9 свежих",
+  "RTVE: 0 подходящих из 58 свежих",
+  "El País: 0 подходящих из 7 свежих",
   "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 3 подходящих из 18 свежих",
-  "Europa Press: 0 подходящих из 3 свежих",
+  "20minutos: 3 подходящих из 16 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -321,26 +321,6 @@
      "zagolovok": "El Gobierno aprobará este lunes una prórroga del blindaje antiquiebra para empresas y estudiará ampliar el escudo social a familias",
      "ssylka": "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html",
      "vremya": "2026-12-19T15:55Z"
-    }
-   ]
-  },
-  {
-   "tema": "Trump vuelve a señalar al Gobierno cubano y apunta a que \"algo sucederá en menos de dos años\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-19T14:16Z",
-   "poslednee": "2026-12-19T14:16Z",
-   "ssylki": [
-    "https://www.20minutos.es/internacional/trump-vuelve-senalar-gobierno-cubano-apunta-que-algo-sucedera-menos-dos-anos_7075697_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Trump vuelve a señalar al Gobierno cubano y apunta a que \"algo sucederá en menos de dos años\"",
-     "ssylka": "https://www.20minutos.es/internacional/trump-vuelve-senalar-gobierno-cubano-apunta-que-algo-sucedera-menos-dos-anos_7075697_0.html",
-     "vremya": "2026-12-19T14:16Z"
     }
    ]
   }
