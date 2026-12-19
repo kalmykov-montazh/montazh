@@ -1,17 +1,80 @@
 {
- "obnovleno": "2026-12-19T13:11Z",
+ "obnovleno": "2026-12-19T13:31Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 20 свежих",
+  "EFE: 4 подходящих из 18 свежих",
   "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
   "RTVE: 0 подходящих из 0 свежих",
-  "El País: 0 подходящих из 4 свежих",
-  "El Mundo: 1 подходящих из 3 свежих",
-  "20minutos: 8 подходящих из 29 свежих",
-  "Europa Press: 4 подходящих из 5 свежих",
+  "El País: 0 подходящих из 5 свежих",
+  "El Mundo: 1 подходящих из 4 свежих",
+  "20minutos: 10 подходящих из 34 свежих",
+  "Europa Press: 2 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Renfe advierte a sus clientes de los riesgos tras el reciente ciberataque e indica qué pasos seguir para protegerse",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-19T08:49Z",
+   "poslednee": "2026-12-19T13:09Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOQ0tsS1JSYzJJcXAyWnRodTR5Q3FEWXdrdUpqbEJ0UE5RUG1JZk5xLTdkUElGb2hIbC1UN1lIZld3RHJOUHdzaUR5a0ZBYzBzUkZtRV8wanJvWHA5WU1wblNnM2s4cmE3dHZXeHNEbWd6X0JxMjI4MkVyUWlfeTg3eWpGWWxGaTFWMUtXZ0dLT19HMlFWbFJXaGZyb0NSajltRlAwUm5rNlZiSTcyWmszcDZLSlppQWZESjI3TVUxVjRtNHZtTVllN0xHdWEyeW9Ocm9EQmN5Y1NlcU5iZmwzVmd5d1R3Z25FR3gzeWVrRzlpTkwwY0w1cWw0RDVSR1dLWHFSYUpuaDQwVG5LakpEeGNXaUNZVk5pR1FaN0lEbVBfRFA4ajVvLVZKaE5OeWo5c2tkMjAwaWtNU3Q1UkhvRWREVHNyYWU5aWQ1Y3M3cl9QUjNBN293?oc=5",
+    "https://www.20minutos.es/nacional/ciberataque-renfe-estos-son-los-datos-los-clientes-que-han-resultado-afectados_7075624_0.html",
+    "https://www.20minutos.es/nacional/renfe-advierte-sus-clientes-los-riesgos-tras-reciente-ciberataque-indica-que-pasos-seguir-para-protegerse_7075639_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔸 Renfe detectó el pasado lunes 14 de diciembre un ciberataque que, según las primeras investigaciones, pudo comenzar el viernes 11 y que ha provocado el robo de datos personales de usuarios registrados en su página web. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOQ0tsS1JSYzJJcXAyWnRodTR5Q3FEWXdrdUpqbEJ0UE5RUG1JZk5xLTdkUElGb2hIbC1UN1lIZld3RHJOUHdzaUR5a0ZBYzBzUkZtRV8wanJvWHA5WU1wblNnM2s4cmE3dHZXeHNEbWd6X0JxMjI4MkVyUWlfeTg3eWpGWWxGaTFWMUtXZ0dLT19HMlFWbFJXaGZyb0NSajltRlAwUm5rNlZiSTcyWmszcDZLSlppQWZESjI3TVUxVjRtNHZtTVllN0xHdWEyeW9Ocm9EQmN5Y1NlcU5iZmwzVmd5d1R3Z25FR3gzeWVrRzlpTkwwY0w1cWw0RDVSR1dLWHFSYUpuaDQwVG5LakpEeGNXaUNZVk5pR1FaN0lEbVBfRFA4ajVvLVZKaE5OeWo5c2tkMjAwaWtNU3Q1UkhvRWREVHNyYWU5aWQ1Y3M3cl9QUjNBN293?oc=5",
+     "vremya": "2026-12-19T08:49Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Ciberataque a Renfe: estos son los datos de los clientes que han resultado afectados",
+     "ssylka": "https://www.20minutos.es/nacional/ciberataque-renfe-estos-son-los-datos-los-clientes-que-han-resultado-afectados_7075624_0.html",
+     "vremya": "2026-12-19T10:02Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Renfe advierte a sus clientes de los riesgos tras el reciente ciberataque e indica qué pasos seguir para protegerse",
+     "ssylka": "https://www.20minutos.es/nacional/renfe-advierte-sus-clientes-los-riesgos-tras-reciente-ciberataque-indica-que-pasos-seguir-para-protegerse_7075639_0.html",
+     "vremya": "2026-12-19T13:09Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los desafíos del futuro Gobierno en defensa más allá del 5%: ciberseguridad y una Directiva de Seguridad Nacional",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-19T11:29Z",
+   "poslednee": "2026-12-19T13:07Z",
+   "ssylki": [
+    "https://www.europapress.es/seguridad-y-defensa/noticia-desafios-futuro-gobierno-defensa-mas-alla-ciberseguridad-directiva-seguridad-nacional-20261219122956.html",
+    "https://www.20minutos.es/nacional/los-desafios-futuro-gobierno-defensa-mas-alla-5-ciberseguridad-una-directiva-seguridad-nacional_7075669_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Los desafíos del futuro Gobierno en defensa más allá del 5%: ciberseguridad y una Directiva de Seguridad Nacional",
+     "ssylka": "https://www.europapress.es/seguridad-y-defensa/noticia-desafios-futuro-gobierno-defensa-mas-alla-ciberseguridad-directiva-seguridad-nacional-20261219122956.html",
+     "vremya": "2026-12-19T11:29Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Los desafíos del futuro Gobierno en defensa más allá del 5%: ciberseguridad y una Directiva de Seguridad Nacional",
+     "ssylka": "https://www.20minutos.es/nacional/los-desafios-futuro-gobierno-defensa-mas-alla-5-ciberseguridad-una-directiva-seguridad-nacional_7075669_0.html",
+     "vremya": "2026-12-19T13:07Z"
+    }
+   ]
+  },
   {
    "tema": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con olas de hasta 12 metros - RTVE.es",
    "izdaniy": 2,
@@ -41,34 +104,6 @@
    ]
   },
   {
-   "tema": "Ciberataque a Renfe: estos son los datos de los clientes que han resultado afectados",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-19T08:49Z",
-   "poslednee": "2026-12-19T10:02Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOQ0tsS1JSYzJJcXAyWnRodTR5Q3FEWXdrdUpqbEJ0UE5RUG1JZk5xLTdkUElGb2hIbC1UN1lIZld3RHJOUHdzaUR5a0ZBYzBzUkZtRV8wanJvWHA5WU1wblNnM2s4cmE3dHZXeHNEbWd6X0JxMjI4MkVyUWlfeTg3eWpGWWxGaTFWMUtXZ0dLT19HMlFWbFJXaGZyb0NSajltRlAwUm5rNlZiSTcyWmszcDZLSlppQWZESjI3TVUxVjRtNHZtTVllN0xHdWEyeW9Ocm9EQmN5Y1NlcU5iZmwzVmd5d1R3Z25FR3gzeWVrRzlpTkwwY0w1cWw0RDVSR1dLWHFSYUpuaDQwVG5LakpEeGNXaUNZVk5pR1FaN0lEbVBfRFA4ajVvLVZKaE5OeWo5c2tkMjAwaWtNU3Q1UkhvRWREVHNyYWU5aWQ1Y3M3cl9QUjNBN293?oc=5",
-    "https://www.20minutos.es/nacional/ciberataque-renfe-estos-son-los-datos-los-clientes-que-han-resultado-afectados_7075624_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔸 Renfe detectó el pasado lunes 14 de diciembre un ciberataque que, según las primeras investigaciones, pudo comenzar el viernes 11 y que ha provocado el robo de datos personales de usuarios registrados en su página web. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOQ0tsS1JSYzJJcXAyWnRodTR5Q3FEWXdrdUpqbEJ0UE5RUG1JZk5xLTdkUElGb2hIbC1UN1lIZld3RHJOUHdzaUR5a0ZBYzBzUkZtRV8wanJvWHA5WU1wblNnM2s4cmE3dHZXeHNEbWd6X0JxMjI4MkVyUWlfeTg3eWpGWWxGaTFWMUtXZ0dLT19HMlFWbFJXaGZyb0NSajltRlAwUm5rNlZiSTcyWmszcDZLSlppQWZESjI3TVUxVjRtNHZtTVllN0xHdWEyeW9Ocm9EQmN5Y1NlcU5iZmwzVmd5d1R3Z25FR3gzeWVrRzlpTkwwY0w1cWw0RDVSR1dLWHFSYUpuaDQwVG5LakpEeGNXaUNZVk5pR1FaN0lEbVBfRFA4ajVvLVZKaE5OeWo5c2tkMjAwaWtNU3Q1UkhvRWREVHNyYWU5aWQ1Y3M3cl9QUjNBN293?oc=5",
-     "vremya": "2026-12-19T08:49Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Ciberataque a Renfe: estos son los datos de los clientes que han resultado afectados",
-     "ssylka": "https://www.20minutos.es/nacional/ciberataque-renfe-estos-son-los-datos-los-clientes-que-han-resultado-afectados_7075624_0.html",
-     "vremya": "2026-12-19T10:02Z"
-    }
-   ]
-  },
-  {
    "tema": "Evacuan a cientos de personas en Rusia tras un ataque ucraniano contra la región fronteriza de Rostov",
    "izdaniy": 2,
    "izdaniya": [
@@ -93,6 +128,54 @@
      "zagolovok": "Evacuan a cientos de personas en Rusia tras un ataque ucraniano contra la región fronteriza de Rostov",
      "ssylka": "https://www.20minutos.es/internacional/evacuan-cientos-personas-rusia-tras-un-ataque-ucraniano-contra-region-fronteriza-rostov_7075612_0.html",
      "vremya": "2026-12-19T09:29Z"
+    }
+   ]
+  },
+  {
+   "tema": "SaIvador Illa, \"dispuesto a colaborar\" con el próximo Gobierno de Feijóo si \"respeta\" a Cataluña - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-19T08:41Z",
+   "poslednee": "2026-12-19T13:26Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5La2NyMEp5YUVWZGdhLWEtYW5nU041UjRaVGV6VTdrUTZlQlc2Tlhia2c3NVc5WGd3MVdPSmQzaHVZZnRqX3Bnd2dhSnYxR3oyNndBZWVYNEI1NjNZM0E2N1ZSbDRtZDNlLTZRbjRVcFE?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zZHJPYkZ6cTJjd245bHpmc3lYMmlCQWpra25WWUp2Vkt4bEZsTVdjYl9VM25OV3FFWWNUcjhObHBTbG9tcFgzR0ltcTBlb2Z1ZGt6WUwtXzdwUFNYTFlrODBfOHJqMDk0SnlYSnNydlBnTjB1THlqUzFVR0ViSGM?oc=5",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zUHk1UEhKODNxTmotd3c4RVUxaC16Szl6TGlPalYwTkdGU1VLa2t5VlNXTVl0TWVybEpTR01JTzN3SjZ5dGpCWlVIUFdXYjREYXQzTDkyWnFyRHU4M3hOcjBPTWRGSHFLb0JxQlk4WmN2Y0dvYkNDX3VPVDg?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPd3AxdW9lRVprQTJsRmtOUjllSDlBanlTeGFRVG1jV2lXZzc3SVpENmt1aEhmYXdaazA5SXRTa1NnQWNQUWdjNGVyZGhmeFlPMXFSckI2Z2hhV19kM3d4ZjhaNXBha0NDRDNrX1lmN2E4dXNnakFMdVhEZzQ5d09yWm5qZXdnTkxrY1lBcS1SSjZmNDVtVVJ5WjBkV0ltQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV2JSLXpwUE8wNjhNaUNjblVqb2ZNekktOGpnMnpkTHdBR0xUSXNDOF9pQ21JVjlhYllFQWpqUmJ2WTVLVkpYOVRfQ2JxalpvVVZuSXd0ak9ibGtKS2FKNVV3V2Y4Yk1NQkN6R3FLeF9JenRDRzNEZDRoS29ZUWtxSw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Israel mata a otros dos palestinos en Gaza, son al menos 40 desde el Gobierno de Eisenkot - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5La2NyMEp5YUVWZGdhLWEtYW5nU041UjRaVGV6VTdrUTZlQlc2Tlhia2c3NVc5WGd3MVdPSmQzaHVZZnRqX3Bnd2dhSnYxR3oyNndBZWVYNEI1NjNZM0E2N1ZSbDRtZDNlLTZRbjRVcFE?oc=5",
+     "vremya": "2026-12-19T08:41Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Extremadura un año después del 21D: larga negociación PP-Vox y gobierno sin sobresaltos - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zZHJPYkZ6cTJjd245bHpmc3lYMmlCQWpra25WWUp2Vkt4bEZsTVdjYl9VM25OV3FFWWNUcjhObHBTbG9tcFgzR0ltcTBlb2Z1ZGt6WUwtXzdwUFNYTFlrODBfOHJqMDk0SnlYSnNydlBnTjB1THlqUzFVR0ViSGM?oc=5",
+     "vremya": "2026-12-19T10:34Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "ERC defiende que el Gobierno en funciones indulte al exfiscal: «Fue una condena política» - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zUHk1UEhKODNxTmotd3c4RVUxaC16Szl6TGlPalYwTkdGU1VLa2t5VlNXTVl0TWVybEpTR01JTzN3SjZ5dGpCWlVIUFdXYjREYXQzTDkyWnFyRHU4M3hOcjBPTWRGSHFLb0JxQlk4WmN2Y0dvYkNDX3VPVDg?oc=5",
+     "vremya": "2026-12-19T12:45Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno prorrogará el lunes la moratoria contable y estudiará el escudo social - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd3AxdW9lRVprQTJsRmtOUjllSDlBanlTeGFRVG1jV2lXZzc3SVpENmt1aEhmYXdaazA5SXRTa1NnQWNQUWdjNGVyZGhmeFlPMXFSckI2Z2hhV19kM3d4ZjhaNXBha0NDRDNrX1lmN2E4dXNnakFMdVhEZzQ5d09yWm5qZXdnTkxrY1lBcS1SSjZmNDVtVVJ5WjBkV0ltQQ?oc=5",
+     "vremya": "2026-12-19T12:56Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "SaIvador Illa, \"dispuesto a colaborar\" con el próximo Gobierno de Feijóo si \"respeta\" a Cataluña - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV2JSLXpwUE8wNjhNaUNjblVqb2ZNekktOGpnMnpkTHdBR0xUSXNDOF9pQ21JVjlhYllFQWpqUmJ2WTVLVkpYOVRfQ2JxalpvVVZuSXd0ak9ibGtKS2FKNVV3V2Y4Yk1NQkN6R3FLeF9JenRDRzNEZDRoS29ZUWtxSw?oc=5",
+     "vremya": "2026-12-19T13:26Z"
     }
    ]
   },
@@ -133,47 +216,6 @@
      "zagolovok": "La ley Epstein abre un pulso judicial entre Trump y el Congreso por la transparencia - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSk5qeWU3SmNxWHl0cnNWajMxdGRMcTN0WlVfMXprdy1ONUx2YnpzRmp5VnFJYU96M2RnLS1JNUJnQ0xtS3VBbTZrM1VvYkhNOXFZVjI5QmRuV3hma1BQNVk0ZTdyTkNxZmRmNFgyQ0N2UFJ6bzZqUk9wbjZQVTdqdA?oc=5",
      "vremya": "2026-12-19T13:01Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno prorrogará el lunes la moratoria contable y estudiará el escudo social - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-19T08:41Z",
-   "poslednee": "2026-12-19T12:56Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5La2NyMEp5YUVWZGdhLWEtYW5nU041UjRaVGV6VTdrUTZlQlc2Tlhia2c3NVc5WGd3MVdPSmQzaHVZZnRqX3Bnd2dhSnYxR3oyNndBZWVYNEI1NjNZM0E2N1ZSbDRtZDNlLTZRbjRVcFE?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zZHJPYkZ6cTJjd245bHpmc3lYMmlCQWpra25WWUp2Vkt4bEZsTVdjYl9VM25OV3FFWWNUcjhObHBTbG9tcFgzR0ltcTBlb2Z1ZGt6WUwtXzdwUFNYTFlrODBfOHJqMDk0SnlYSnNydlBnTjB1THlqUzFVR0ViSGM?oc=5",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zUHk1UEhKODNxTmotd3c4RVUxaC16Szl6TGlPalYwTkdGU1VLa2t5VlNXTVl0TWVybEpTR01JTzN3SjZ5dGpCWlVIUFdXYjREYXQzTDkyWnFyRHU4M3hOcjBPTWRGSHFLb0JxQlk4WmN2Y0dvYkNDX3VPVDg?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxPd3AxdW9lRVprQTJsRmtOUjllSDlBanlTeGFRVG1jV2lXZzc3SVpENmt1aEhmYXdaazA5SXRTa1NnQWNQUWdjNGVyZGhmeFlPMXFSckI2Z2hhV19kM3d4ZjhaNXBha0NDRDNrX1lmN2E4dXNnakFMdVhEZzQ5d09yWm5qZXdnTkxrY1lBcS1SSjZmNDVtVVJ5WjBkV0ltQQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Israel mata a otros dos palestinos en Gaza, son al menos 40 desde el Gobierno de Eisenkot - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5La2NyMEp5YUVWZGdhLWEtYW5nU041UjRaVGV6VTdrUTZlQlc2Tlhia2c3NVc5WGd3MVdPSmQzaHVZZnRqX3Bnd2dhSnYxR3oyNndBZWVYNEI1NjNZM0E2N1ZSbDRtZDNlLTZRbjRVcFE?oc=5",
-     "vremya": "2026-12-19T08:41Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Extremadura un año después del 21D: larga negociación PP-Vox y gobierno sin sobresaltos - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zZHJPYkZ6cTJjd245bHpmc3lYMmlCQWpra25WWUp2Vkt4bEZsTVdjYl9VM25OV3FFWWNUcjhObHBTbG9tcFgzR0ltcTBlb2Z1ZGt6WUwtXzdwUFNYTFlrODBfOHJqMDk0SnlYSnNydlBnTjB1THlqUzFVR0ViSGM?oc=5",
-     "vremya": "2026-12-19T10:34Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "ERC defiende que el Gobierno en funciones indulte al exfiscal: «Fue una condena política» - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zUHk1UEhKODNxTmotd3c4RVUxaC16Szl6TGlPalYwTkdGU1VLa2t5VlNXTVl0TWVybEpTR01JTzN3SjZ5dGpCWlVIUFdXYjREYXQzTDkyWnFyRHU4M3hOcjBPTWRGSHFLb0JxQlk4WmN2Y0dvYkNDX3VPVDg?oc=5",
-     "vremya": "2026-12-19T12:45Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno prorrogará el lunes la moratoria contable y estudiará el escudo social - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd3AxdW9lRVprQTJsRmtOUjllSDlBanlTeGFRVG1jV2lXZzc3SVpENmt1aEhmYXdaazA5SXRTa1NnQWNQUWdjNGVyZGhmeFlPMXFSckI2Z2hhV19kM3d4ZjhaNXBha0NDRDNrX1lmN2E4dXNnakFMdVhEZzQ5d09yWm5qZXdnTkxrY1lBcS1SSjZmNDVtVVJ5WjBkV0ltQQ?oc=5",
-     "vremya": "2026-12-19T12:56Z"
     }
    ]
   },
@@ -319,26 +361,6 @@
    ]
   },
   {
-   "tema": "Los desafíos del futuro Gobierno en defensa más allá del 5%: ciberseguridad y una Directiva de Seguridad Nacional",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-19T11:29Z",
-   "poslednee": "2026-12-19T11:29Z",
-   "ssylki": [
-    "https://www.europapress.es/seguridad-y-defensa/noticia-desafios-futuro-gobierno-defensa-mas-alla-ciberseguridad-directiva-seguridad-nacional-20261219122956.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Los desafíos del futuro Gobierno en defensa más allá del 5%: ciberseguridad y una Directiva de Seguridad Nacional",
-     "ssylka": "https://www.europapress.es/seguridad-y-defensa/noticia-desafios-futuro-gobierno-defensa-mas-alla-ciberseguridad-directiva-seguridad-nacional-20261219122956.html",
-     "vremya": "2026-12-19T11:29Z"
-    }
-   ]
-  },
-  {
    "tema": "Alerta roja en Asturias, Cantabria y Galicia por olas de hasta doce metros - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -476,46 +498,6 @@
      "zagolovok": "¿Tu perro o gato bebe demasiado? Cuándo la sed puede convertirse en alerta",
      "ssylka": "https://www.20minutos.es/animaleros/perro-gato-bebe-demasiado-cuando-sed-puede-convertirse-una-senal-alerta_7028180_0.html",
      "vremya": "2026-12-19T07:32Z"
-    }
-   ]
-  },
-  {
-   "tema": "China crea parques para los gatos callejeros donde las visitas ayudan a financiar su cuidado",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-19T07:28Z",
-   "poslednee": "2026-12-19T07:28Z",
-   "ssylki": [
-    "https://www.20minutos.es/animaleros/gatos/china-crea-parques-para-los-gatos-callejeros-donde-las-visitas-ayudan-financiar-su-cuidado_7046618_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "China crea parques para los gatos callejeros donde las visitas ayudan a financiar su cuidado",
-     "ssylka": "https://www.20minutos.es/animaleros/gatos/china-crea-parques-para-los-gatos-callejeros-donde-las-visitas-ayudan-financiar-su-cuidado_7046618_0.html",
-     "vremya": "2026-12-19T07:28Z"
-    }
-   ]
-  },
-  {
-   "tema": "Corretja: \"El regreso de Carlos Alcaraz fue histórico y eso le va a ayudar para que su 2027 sea mejor\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-19T07:20Z",
-   "poslednee": "2026-12-19T07:20Z",
-   "ssylki": [
-    "https://www.20minutos.es/deportes/tenis/alex-corretja-mito-tenis-espanol-regreso-carlos-alcaraz-fue-historico-eso-le-va-ayudar-para-que-su-2027-sea-mejor_7075399_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Corretja: \"El regreso de Carlos Alcaraz fue histórico y eso le va a ayudar para que su 2027 sea mejor\"",
-     "ssylka": "https://www.20minutos.es/deportes/tenis/alex-corretja-mito-tenis-espanol-regreso-carlos-alcaraz-fue-historico-eso-le-va-ayudar-para-que-su-2027-sea-mejor_7075399_0.html",
-     "vremya": "2026-12-19T07:20Z"
     }
    ]
   }
