@@ -1,17 +1,72 @@
 {
- "obnovleno": "2026-12-19T13:51Z",
+ "obnovleno": "2026-12-19T14:11Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 19 свежих",
-  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "RTVE: 0 подходящих из 0 свежих",
-  "El País: 0 подходящих из 4 свежих",
-  "El Mundo: 1 подходящих из 4 свежих",
-  "20minutos: 11 подходящих из 34 свежих",
-  "Europa Press: 2 подходящих из 3 свежих",
+  "EFE: 4 подходящих из 18 свежих",
+  "RTVE: 2 подходящих из 41 свежих",
+  "El País: 0 подходящих из 6 свежих",
+  "El Mundo: 1 подходящих из 5 свежих",
+  "20minutos: 9 подходящих из 30 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Illa promete al nuevo Gobierno \"colaborar\" si respeta a Cataluña y \"firmeza\" si no lo hace",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "EFE"
+   ],
+   "pervoe": "2026-12-19T08:41Z",
+   "poslednee": "2026-12-19T13:44Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5La2NyMEp5YUVWZGdhLWEtYW5nU041UjRaVGV6VTdrUTZlQlc2Tlhia2c3NVc5WGd3MVdPSmQzaHVZZnRqX3Bnd2dhSnYxR3oyNndBZWVYNEI1NjNZM0E2N1ZSbDRtZDNlLTZRbjRVcFE?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zZHJPYkZ6cTJjd245bHpmc3lYMmlCQWpra25WWUp2Vkt4bEZsTVdjYl9VM25OV3FFWWNUcjhObHBTbG9tcFgzR0ltcTBlb2Z1ZGt6WUwtXzdwUFNYTFlrODBfOHJqMDk0SnlYSnNydlBnTjB1THlqUzFVR0ViSGM?oc=5",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zUHk1UEhKODNxTmotd3c4RVUxaC16Szl6TGlPalYwTkdGU1VLa2t5VlNXTVl0TWVybEpTR01JTzN3SjZ5dGpCWlVIUFdXYjREYXQzTDkyWnFyRHU4M3hOcjBPTWRGSHFLb0JxQlk4WmN2Y0dvYkNDX3VPVDg?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPd3AxdW9lRVprQTJsRmtOUjllSDlBanlTeGFRVG1jV2lXZzc3SVpENmt1aEhmYXdaazA5SXRTa1NnQWNQUWdjNGVyZGhmeFlPMXFSckI2Z2hhV19kM3d4ZjhaNXBha0NDRDNrX1lmN2E4dXNnakFMdVhEZzQ5d09yWm5qZXdnTkxrY1lBcS1SSjZmNDVtVVJ5WjBkV0ltQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV2JSLXpwUE8wNjhNaUNjblVqb2ZNekktOGpnMnpkTHdBR0xUSXNDOF9pQ21JVjlhYllFQWpqUmJ2WTVLVkpYOVRfQ2JxalpvVVZuSXd0ak9ibGtKS2FKNVV3V2Y4Yk1NQkN6R3FLeF9JenRDRzNEZDRoS29ZUWtxSw?oc=5",
+    "https://www.20minutos.es/cataluna/illa-promete-nuevo-gobierno-colaborar-si-respeta-cataluna-firmeza-si-no-hace_7075692_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Israel mata a otros dos palestinos en Gaza, son al menos 40 desde el Gobierno de Eisenkot - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5La2NyMEp5YUVWZGdhLWEtYW5nU041UjRaVGV6VTdrUTZlQlc2Tlhia2c3NVc5WGd3MVdPSmQzaHVZZnRqX3Bnd2dhSnYxR3oyNndBZWVYNEI1NjNZM0E2N1ZSbDRtZDNlLTZRbjRVcFE?oc=5",
+     "vremya": "2026-12-19T08:41Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Extremadura un año después del 21D: larga negociación PP-Vox y gobierno sin sobresaltos - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zZHJPYkZ6cTJjd245bHpmc3lYMmlCQWpra25WWUp2Vkt4bEZsTVdjYl9VM25OV3FFWWNUcjhObHBTbG9tcFgzR0ltcTBlb2Z1ZGt6WUwtXzdwUFNYTFlrODBfOHJqMDk0SnlYSnNydlBnTjB1THlqUzFVR0ViSGM?oc=5",
+     "vremya": "2026-12-19T10:34Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "ERC defiende que el Gobierno en funciones indulte al exfiscal: «Fue una condena política» - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zUHk1UEhKODNxTmotd3c4RVUxaC16Szl6TGlPalYwTkdGU1VLa2t5VlNXTVl0TWVybEpTR01JTzN3SjZ5dGpCWlVIUFdXYjREYXQzTDkyWnFyRHU4M3hOcjBPTWRGSHFLb0JxQlk4WmN2Y0dvYkNDX3VPVDg?oc=5",
+     "vremya": "2026-12-19T12:45Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno prorrogará el lunes la moratoria contable y estudiará el escudo social - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd3AxdW9lRVprQTJsRmtOUjllSDlBanlTeGFRVG1jV2lXZzc3SVpENmt1aEhmYXdaazA5SXRTa1NnQWNQUWdjNGVyZGhmeFlPMXFSckI2Z2hhV19kM3d4ZjhaNXBha0NDRDNrX1lmN2E4dXNnakFMdVhEZzQ5d09yWm5qZXdnTkxrY1lBcS1SSjZmNDVtVVJ5WjBkV0ltQQ?oc=5",
+     "vremya": "2026-12-19T12:56Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "SaIvador Illa, \"dispuesto a colaborar\" con el próximo Gobierno de Feijóo si \"respeta\" a Cataluña - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV2JSLXpwUE8wNjhNaUNjblVqb2ZNekktOGpnMnpkTHdBR0xUSXNDOF9pQ21JVjlhYllFQWpqUmJ2WTVLVkpYOVRfQ2JxalpvVVZuSXd0ak9ibGtKS2FKNVV3V2Y4Yk1NQkN6R3FLeF9JenRDRzNEZDRoS29ZUWtxSw?oc=5",
+     "vremya": "2026-12-19T13:26Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Illa promete al nuevo Gobierno \"colaborar\" si respeta a Cataluña y \"firmeza\" si no lo hace",
+     "ssylka": "https://www.20minutos.es/cataluna/illa-promete-nuevo-gobierno-colaborar-si-respeta-cataluna-firmeza-si-no-hace_7075692_0.html",
+     "vremya": "2026-12-19T13:44Z"
+    }
+   ]
+  },
   {
    "tema": "Renfe advierte a sus clientes de los riesgos tras el reciente ciberataque e indica qué pasos seguir para protegerse",
    "izdaniy": 2,
@@ -100,54 +155,6 @@
      "zagolovok": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con olas de hasta 12 metros - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
      "vremya": "2026-12-19T12:37Z"
-    }
-   ]
-  },
-  {
-   "tema": "SaIvador Illa, \"dispuesto a colaborar\" con el próximo Gobierno de Feijóo si \"respeta\" a Cataluña - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-19T08:41Z",
-   "poslednee": "2026-12-19T13:26Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5La2NyMEp5YUVWZGdhLWEtYW5nU041UjRaVGV6VTdrUTZlQlc2Tlhia2c3NVc5WGd3MVdPSmQzaHVZZnRqX3Bnd2dhSnYxR3oyNndBZWVYNEI1NjNZM0E2N1ZSbDRtZDNlLTZRbjRVcFE?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zZHJPYkZ6cTJjd245bHpmc3lYMmlCQWpra25WWUp2Vkt4bEZsTVdjYl9VM25OV3FFWWNUcjhObHBTbG9tcFgzR0ltcTBlb2Z1ZGt6WUwtXzdwUFNYTFlrODBfOHJqMDk0SnlYSnNydlBnTjB1THlqUzFVR0ViSGM?oc=5",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zUHk1UEhKODNxTmotd3c4RVUxaC16Szl6TGlPalYwTkdGU1VLa2t5VlNXTVl0TWVybEpTR01JTzN3SjZ5dGpCWlVIUFdXYjREYXQzTDkyWnFyRHU4M3hOcjBPTWRGSHFLb0JxQlk4WmN2Y0dvYkNDX3VPVDg?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxPd3AxdW9lRVprQTJsRmtOUjllSDlBanlTeGFRVG1jV2lXZzc3SVpENmt1aEhmYXdaazA5SXRTa1NnQWNQUWdjNGVyZGhmeFlPMXFSckI2Z2hhV19kM3d4ZjhaNXBha0NDRDNrX1lmN2E4dXNnakFMdVhEZzQ5d09yWm5qZXdnTkxrY1lBcS1SSjZmNDVtVVJ5WjBkV0ltQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV2JSLXpwUE8wNjhNaUNjblVqb2ZNekktOGpnMnpkTHdBR0xUSXNDOF9pQ21JVjlhYllFQWpqUmJ2WTVLVkpYOVRfQ2JxalpvVVZuSXd0ak9ibGtKS2FKNVV3V2Y4Yk1NQkN6R3FLeF9JenRDRzNEZDRoS29ZUWtxSw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Israel mata a otros dos palestinos en Gaza, son al menos 40 desde el Gobierno de Eisenkot - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5La2NyMEp5YUVWZGdhLWEtYW5nU041UjRaVGV6VTdrUTZlQlc2Tlhia2c3NVc5WGd3MVdPSmQzaHVZZnRqX3Bnd2dhSnYxR3oyNndBZWVYNEI1NjNZM0E2N1ZSbDRtZDNlLTZRbjRVcFE?oc=5",
-     "vremya": "2026-12-19T08:41Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Extremadura un año después del 21D: larga negociación PP-Vox y gobierno sin sobresaltos - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zZHJPYkZ6cTJjd245bHpmc3lYMmlCQWpra25WWUp2Vkt4bEZsTVdjYl9VM25OV3FFWWNUcjhObHBTbG9tcFgzR0ltcTBlb2Z1ZGt6WUwtXzdwUFNYTFlrODBfOHJqMDk0SnlYSnNydlBnTjB1THlqUzFVR0ViSGM?oc=5",
-     "vremya": "2026-12-19T10:34Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "ERC defiende que el Gobierno en funciones indulte al exfiscal: «Fue una condena política» - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zUHk1UEhKODNxTmotd3c4RVUxaC16Szl6TGlPalYwTkdGU1VLa2t5VlNXTVl0TWVybEpTR01JTzN3SjZ5dGpCWlVIUFdXYjREYXQzTDkyWnFyRHU4M3hOcjBPTWRGSHFLb0JxQlk4WmN2Y0dvYkNDX3VPVDg?oc=5",
-     "vremya": "2026-12-19T12:45Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno prorrogará el lunes la moratoria contable y estudiará el escudo social - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd3AxdW9lRVprQTJsRmtOUjllSDlBanlTeGFRVG1jV2lXZzc3SVpENmt1aEhmYXdaazA5SXRTa1NnQWNQUWdjNGVyZGhmeFlPMXFSckI2Z2hhV19kM3d4ZjhaNXBha0NDRDNrX1lmN2E4dXNnakFMdVhEZzQ5d09yWm5qZXdnTkxrY1lBcS1SSjZmNDVtVVJ5WjBkV0ltQQ?oc=5",
-     "vremya": "2026-12-19T12:56Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "SaIvador Illa, \"dispuesto a colaborar\" con el próximo Gobierno de Feijóo si \"respeta\" a Cataluña - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV2JSLXpwUE8wNjhNaUNjblVqb2ZNekktOGpnMnpkTHdBR0xUSXNDOF9pQ21JVjlhYllFQWpqUmJ2WTVLVkpYOVRfQ2JxalpvVVZuSXd0ak9ibGtKS2FKNVV3V2Y4Yk1NQkN6R3FLeF9JenRDRzNEZDRoS29ZUWtxSw?oc=5",
-     "vremya": "2026-12-19T13:26Z"
     }
    ]
   },
@@ -242,6 +249,26 @@
      "zagolovok": "La Operación Navidad de la DGT arranca con nuevas normas y... sin helicópteros en el aire",
      "ssylka": "https://www.elmundo.es/motor/2026/12/19/6b26751ae85ece92388b4596.html",
      "vremya": "2026-12-19T12:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "Fedea advierte del creciente desequilibrio financiero del sistema de pensiones - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-19T12:25Z",
+   "poslednee": "2026-12-19T12:25Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYk1TVWhRNTBCSGtKc20ybC0zSXRmbDBrV183dlRVNXBodFdkcmx0NVZCd0J4dmFiVG5wMC1CdDZhazFjOThCMHp0bEZpX25tSVZsTHlaNmhINlF5c1dQM0lydlRJdDNCczluc1FGTkdlQVpoWEJhRkx6a3BybzZzTlBwYUVXanh1VFJJa0FoXzdDeHUzdkJpSjVYaHF5LXIxUFVNMlFEeVBMUEVwa21NLUhyTkdhNS1tT05oV0hjb09Xa1ZzSUtXTjgydk54X2ZTWXNlanRUdzZ0Y29QeGpPVTB2Y2EwNTExTHNXZw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Fedea advierte del creciente desequilibrio financiero del sistema de pensiones - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYk1TVWhRNTBCSGtKc20ybC0zSXRmbDBrV183dlRVNXBodFdkcmx0NVZCd0J4dmFiVG5wMC1CdDZhazFjOThCMHp0bEZpX25tSVZsTHlaNmhINlF5c1dQM0lydlRJdDNCczluc1FGTkdlQVpoWEJhRkx6a3BybzZzTlBwYUVXanh1VFJJa0FoXzdDeHUzdkJpSjVYaHF5LXIxUFVNMlFEeVBMUEVwa21NLUhyTkdhNS1tT05oV0hjb09Xa1ZzSUtXTjgydk54X2ZTWXNlanRUdzZ0Y29QeGpPVTB2Y2EwNTExTHNXZw?oc=5",
+     "vremya": "2026-12-19T12:25Z"
     }
    ]
   },
