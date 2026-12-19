@@ -1,82 +1,18 @@
 {
- "obnovleno": "2026-12-19T17:13Z",
+ "obnovleno": "2026-12-19T17:33Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 13 свежих",
-  "RTVE: 1 подходящих из 67 свежих",
+  "EFE: 2 подходящих из 14 свежих",
+  "RTVE: 2 подходящих из 49 свежих",
   "El País: 1 подходящих из 4 свежих",
-  "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 6 подходящих из 19 свежих",
+  "El Mundo: 0 подходящих из 7 свежих",
+  "20minutos: 5 подходящих из 19 свежих",
   "Europa Press: 0 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con más de un centenar de incidencias - RTVE.es",
-   "izdaniy": 3,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-19T11:18Z",
-   "poslednee": "2026-12-19T16:11Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
-    "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-    "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-    "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-    "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Alerta roja en Asturias, Cantabria y Galicia por olas de hasta doce metros - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5",
-     "vremya": "2026-12-19T11:18Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con olas de hasta 12 metros - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
-     "vremya": "2026-12-19T12:37Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La borrasca Diane golpea con fuertes vientos, lluvia y nieve y pone en máxima alerta el norte",
-     "ssylka": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-     "vremya": "2026-12-19T15:30Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Última hora de la borrasca Diane, en directo | El temporal golpea con fuertes vientos, lluvia y nieve con máxima alerta en el norte",
-     "ssylka": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-     "vremya": "2026-12-19T15:30Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El temporal golpea con viento, lluvia y nieve: interrumpidos los trenes de Alta Velocidad entre Madrid y Andalucía",
-     "ssylka": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-     "vremya": "2026-12-19T15:30Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Última hora de la borrasca Diane, en directo | El temporal golpea con fuertes vientos, lluvia y nieve y obliga a interrumpir los trenes de Alta Velocidad entre Madrid y Andalucía",
-     "ssylka": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-     "vremya": "2026-12-19T15:30Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con más de un centenar de incidencias - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
-     "vremya": "2026-12-19T16:11Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno aprobará este lunes una prórroga del blindaje antiquiebra para empresas y estudiará ampliar el escudo social a familias",
+   "tema": "Illa se abre a \"colaborar\" con el próximo Gobierno de Feijóo si \"respeta\" a Cataluña - RTVE.es",
    "izdaniy": 3,
    "izdaniya": [
     "20minutos",
@@ -84,7 +20,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-19T12:45Z",
-   "poslednee": "2026-12-19T15:55Z",
+   "poslednee": "2026-12-19T17:11Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zUHk1UEhKODNxTmotd3c4RVUxaC16Szl6TGlPalYwTkdGU1VLa2t5VlNXTVl0TWVybEpTR01JTzN3SjZ5dGpCWlVIUFdXYjREYXQzTDkyWnFyRHU4M3hOcjBPTWRGSHFLb0JxQlk4WmN2Y0dvYkNDX3VPVDg?oc=5",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxPd3AxdW9lRVprQTJsRmtOUjllSDlBanlTeGFRVG1jV2lXZzc3SVpENmt1aEhmYXdaazA5SXRTa1NnQWNQUWdjNGVyZGhmeFlPMXFSckI2Z2hhV19kM3d4ZjhaNXBha0NDRDNrX1lmN2E4dXNnakFMdVhEZzQ5d09yWm5qZXdnTkxrY1lBcS1SSjZmNDVtVVJ5WjBkV0ltQQ?oc=5",
@@ -92,7 +28,8 @@
     "https://www.20minutos.es/cataluna/illa-promete-nuevo-gobierno-colaborar-si-respeta-cataluna-firmeza-si-no-hace_7075692_0.html",
     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOODlVSkVPZlJaUU5VaEhxUzhBQmEzd0dqNUFOY2NILWJJcFJyYjN2bUxCQkNRMDZuZFlEMHBJa0ZNV0dwc3RnR2ZoMmtJZXBPVW9hUFBXbXpGRWZneUpzLUJIUzBLTmxNOHlTSy1LWDV5ZXhCOXVGVXdLNEpTVm0xYzhFa2J3U2Q3dEpCclZLczlCUEFBcXJmdzZEUW9zd3B6VF9FNGVKdVA3RXd5MmZJQ2RhZXhjRUlkOG1DQlp1dUpIaGkwVGR2TmpfNGRiQmNmendwUzJ4R09pWTBRMjY4c1k1LVE?oc=5",
     "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html",
-    "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html"
+    "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3ZJZkNiUWp1Mnhxdl94RFlvU29qVnAtT2t6V2J5ck1uem5yRnJGalliNV92LVhrb3d0bXZMLVR0RHRaSnRyclRpUFVDWWlkMGtoa1lTNEItVWpUUUZ0WE12RUh6VDNIaVNqOUhIWTZsX2UyeHFtOWNfZ1ZUbUQ5VXFhdWIyVGVtWnMwb1NieDNnOW04MnpQLUZyNmd5ZlNJSlhvSFdGamdEajUyM1EwRE94RQ?oc=5"
    ],
    "zametki": [
     {
@@ -136,6 +73,47 @@
      "zagolovok": "El Gobierno aprobará este lunes una prórroga del blindaje antiquiebra para empresas y estudiará ampliar el escudo social a familias",
      "ssylka": "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html",
      "vremya": "2026-12-19T15:55Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Illa se abre a \"colaborar\" con el próximo Gobierno de Feijóo si \"respeta\" a Cataluña - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3ZJZkNiUWp1Mnhxdl94RFlvU29qVnAtT2t6V2J5ck1uem5yRnJGalliNV92LVhrb3d0bXZMLVR0RHRaSnRyclRpUFVDWWlkMGtoa1lTNEItVWpUUUZ0WE12RUh6VDNIaVNqOUhIWTZsX2UyeHFtOWNfZ1ZUbUQ5VXFhdWIyVGVtWnMwb1NieDNnOW04MnpQLUZyNmd5ZlNJSlhvSFdGamdEajUyM1EwRE94RQ?oc=5",
+     "vremya": "2026-12-19T17:11Z"
+    }
+   ]
+  },
+  {
+   "tema": "Una ONG marroquí cifra en más de 1.000 los migrantes retornados desde Ceuta tras las elecciones en España",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "EFE"
+   ],
+   "pervoe": "2026-12-19T14:48Z",
+   "poslednee": "2026-12-19T17:12Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE81a0Jubk5BQ0lLUjFTRTZoVmh3cGl0REtxRUhoRUlSSUhMdko5M005aEtWeDU3SnRYOC1pT1lUbWNuVEZWdERnTkF1QThtNVAxLXluaGRzdDM2UGV3a01Mbnp3UTBtXzVDMmtBOHFRc1NPRk5YSmpj?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTjdqRjkwUzRxc3IxQXFGdzlOQ0tSNFZXbHJVLXRYdGVmZkFaR0RVbDhCV2dSY0dJSlRjSWdKbTVYVDQ1emNudmV0YWdEdllFVlJpRmlxZmFkY0thejhLQWNsU3FDYjRnSGphYURmT2xuLWF3TVBzT2JDZGpTMVZwYmVQa0ZRY08tSFE?oc=5",
+    "https://www.20minutos.es/internacional/una-ong-marroqui-cifra-mas-1-000-los-migrantes-retornados-desde-ceuta-tras-las-elecciones-espana_7075726_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Un nuevo grupo rebelde desafía las elecciones de Sudán del Sur y llama a un levantamiento nacional - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81a0Jubk5BQ0lLUjFTRTZoVmh3cGl0REtxRUhoRUlSSUhMdko5M005aEtWeDU3SnRYOC1pT1lUbWNuVEZWdERnTkF1QThtNVAxLXluaGRzdDM2UGV3a01Mbnp3UTBtXzVDMmtBOHFRc1NPRk5YSmpj?oc=5",
+     "vremya": "2026-12-19T14:48Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "ONG marroquí cifra en más de 1.000 los retornados de Ceuta tras las elecciones en España - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTjdqRjkwUzRxc3IxQXFGdzlOQ0tSNFZXbHJVLXRYdGVmZkFaR0RVbDhCV2dSY0dJSlRjSWdKbTVYVDQ1emNudmV0YWdEdllFVlJpRmlxZmFkY0thejhLQWNsU3FDYjRnSGphYURmT2xuLWF3TVBzT2JDZGpTMVZwYmVQa0ZRY08tSFE?oc=5",
+     "vremya": "2026-12-19T16:52Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Una ONG marroquí cifra en más de 1.000 los migrantes retornados desde Ceuta tras las elecciones en España",
+     "ssylka": "https://www.20minutos.es/internacional/una-ong-marroqui-cifra-mas-1-000-los-migrantes-retornados-desde-ceuta-tras-las-elecciones-espana_7075726_0.html",
+     "vremya": "2026-12-19T17:12Z"
     }
    ]
   },
@@ -175,57 +153,58 @@
    ]
   },
   {
-   "tema": "Los desafíos del futuro Gobierno en defensa más allá del 5%: ciberseguridad y una Directiva de Seguridad Nacional",
+   "tema": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con más de un centenar de incidencias - RTVE.es",
    "izdaniy": 2,
    "izdaniya": [
     "20minutos",
-    "Europa Press"
+    "RTVE"
    ],
-   "pervoe": "2026-12-19T11:29Z",
-   "poslednee": "2026-12-19T13:07Z",
+   "pervoe": "2026-12-19T12:37Z",
+   "poslednee": "2026-12-19T16:11Z",
    "ssylki": [
-    "https://www.europapress.es/seguridad-y-defensa/noticia-desafios-futuro-gobierno-defensa-mas-alla-ciberseguridad-directiva-seguridad-nacional-20261219122956.html",
-    "https://www.20minutos.es/nacional/los-desafios-futuro-gobierno-defensa-mas-alla-5-ciberseguridad-una-directiva-seguridad-nacional_7075669_0.html"
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
+    "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
+    "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
+    "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
+    "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5"
    ],
    "zametki": [
     {
-     "izd": "Europa Press",
-     "zagolovok": "Los desafíos del futuro Gobierno en defensa más allá del 5%: ciberseguridad y una Directiva de Seguridad Nacional",
-     "ssylka": "https://www.europapress.es/seguridad-y-defensa/noticia-desafios-futuro-gobierno-defensa-mas-alla-ciberseguridad-directiva-seguridad-nacional-20261219122956.html",
-     "vremya": "2026-12-19T11:29Z"
+     "izd": "RTVE",
+     "zagolovok": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con olas de hasta 12 metros - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
+     "vremya": "2026-12-19T12:37Z"
     },
     {
      "izd": "20minutos",
-     "zagolovok": "Los desafíos del futuro Gobierno en defensa más allá del 5%: ciberseguridad y una Directiva de Seguridad Nacional",
-     "ssylka": "https://www.20minutos.es/nacional/los-desafios-futuro-gobierno-defensa-mas-alla-5-ciberseguridad-una-directiva-seguridad-nacional_7075669_0.html",
-     "vremya": "2026-12-19T13:07Z"
-    }
-   ]
-  },
-  {
-   "tema": "ONG marroquí cifra en más de 1.000 los retornados de Ceuta tras las elecciones en España - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-19T14:48Z",
-   "poslednee": "2026-12-19T16:52Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE81a0Jubk5BQ0lLUjFTRTZoVmh3cGl0REtxRUhoRUlSSUhMdko5M005aEtWeDU3SnRYOC1pT1lUbWNuVEZWdERnTkF1QThtNVAxLXluaGRzdDM2UGV3a01Mbnp3UTBtXzVDMmtBOHFRc1NPRk5YSmpj?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTjdqRjkwUzRxc3IxQXFGdzlOQ0tSNFZXbHJVLXRYdGVmZkFaR0RVbDhCV2dSY0dJSlRjSWdKbTVYVDQ1emNudmV0YWdEdllFVlJpRmlxZmFkY0thejhLQWNsU3FDYjRnSGphYURmT2xuLWF3TVBzT2JDZGpTMVZwYmVQa0ZRY08tSFE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Un nuevo grupo rebelde desafía las elecciones de Sudán del Sur y llama a un levantamiento nacional - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81a0Jubk5BQ0lLUjFTRTZoVmh3cGl0REtxRUhoRUlSSUhMdko5M005aEtWeDU3SnRYOC1pT1lUbWNuVEZWdERnTkF1QThtNVAxLXluaGRzdDM2UGV3a01Mbnp3UTBtXzVDMmtBOHFRc1NPRk5YSmpj?oc=5",
-     "vremya": "2026-12-19T14:48Z"
+     "zagolovok": "La borrasca Diane golpea con fuertes vientos, lluvia y nieve y pone en máxima alerta el norte",
+     "ssylka": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
+     "vremya": "2026-12-19T15:30Z"
     },
     {
-     "izd": "EFE",
-     "zagolovok": "ONG marroquí cifra en más de 1.000 los retornados de Ceuta tras las elecciones en España - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTjdqRjkwUzRxc3IxQXFGdzlOQ0tSNFZXbHJVLXRYdGVmZkFaR0RVbDhCV2dSY0dJSlRjSWdKbTVYVDQ1emNudmV0YWdEdllFVlJpRmlxZmFkY0thejhLQWNsU3FDYjRnSGphYURmT2xuLWF3TVBzT2JDZGpTMVZwYmVQa0ZRY08tSFE?oc=5",
-     "vremya": "2026-12-19T16:52Z"
+     "izd": "20minutos",
+     "zagolovok": "Última hora de la borrasca Diane, en directo | El temporal golpea con fuertes vientos, lluvia y nieve con máxima alerta en el norte",
+     "ssylka": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
+     "vremya": "2026-12-19T15:30Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El temporal golpea con viento, lluvia y nieve: interrumpidos los trenes de Alta Velocidad entre Madrid y Andalucía",
+     "ssylka": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
+     "vremya": "2026-12-19T15:30Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Última hora de la borrasca Diane, en directo | El temporal golpea con fuertes vientos, lluvia y nieve y obliga a interrumpir los trenes de Alta Velocidad entre Madrid y Andalucía",
+     "ssylka": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
+     "vremya": "2026-12-19T15:30Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con más de un centenar de incidencias - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
+     "vremya": "2026-12-19T16:11Z"
     }
    ]
   },
@@ -286,6 +265,26 @@
      "zagolovok": "Renfe advierte a sus clientes de los riesgos tras el reciente ciberataque e indica qué pasos seguir para protegerse",
      "ssylka": "https://www.20minutos.es/nacional/renfe-advierte-sus-clientes-los-riesgos-tras-reciente-ciberataque-indica-que-pasos-seguir-para-protegerse_7075639_0.html",
      "vremya": "2026-12-19T13:09Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los desafíos del futuro Gobierno en defensa más allá del 5%: ciberseguridad y una Directiva de Seguridad Nacional",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-19T13:07Z",
+   "poslednee": "2026-12-19T13:07Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/los-desafios-futuro-gobierno-defensa-mas-alla-5-ciberseguridad-una-directiva-seguridad-nacional_7075669_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Los desafíos del futuro Gobierno en defensa más allá del 5%: ciberseguridad y una Directiva de Seguridad Nacional",
+     "ssylka": "https://www.20minutos.es/nacional/los-desafios-futuro-gobierno-defensa-mas-alla-5-ciberseguridad-una-directiva-seguridad-nacional_7075669_0.html",
+     "vremya": "2026-12-19T13:07Z"
     }
    ]
   },
