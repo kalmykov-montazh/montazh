@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-19T15:52Z",
+ "obnovleno": "2026-12-19T16:13Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 8 свежих",
-  "RTVE: 1 подходящих из 86 свежих",
+  "EFE: 1 подходящих из 9 свежих",
+  "RTVE: 1 подходящих из 46 свежих",
   "El País: 0 подходящих из 4 свежих",
   "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 5 подходящих из 14 свежих",
-  "Europa Press: 0 подходящих из 0 свежих",
+  "20minutos: 7 подходящих из 18 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "El Gobierno prorrogará el lunes la moratoria contable por la crisis del covid y estudiará ampliar el escudo social - RTVE.es",
+   "tema": "El Gobierno aprobará el lunes una prórroga del blindaje antiquiebra para empresas y estudiará ampliar el escudo social",
    "izdaniy": 3,
    "izdaniya": [
     "20minutos",
@@ -20,14 +20,15 @@
     "RTVE"
    ],
    "pervoe": "2026-12-19T10:34Z",
-   "poslednee": "2026-12-19T13:58Z",
+   "poslednee": "2026-12-19T15:55Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zZHJPYkZ6cTJjd245bHpmc3lYMmlCQWpra25WWUp2Vkt4bEZsTVdjYl9VM25OV3FFWWNUcjhObHBTbG9tcFgzR0ltcTBlb2Z1ZGt6WUwtXzdwUFNYTFlrODBfOHJqMDk0SnlYSnNydlBnTjB1THlqUzFVR0ViSGM?oc=5",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zUHk1UEhKODNxTmotd3c4RVUxaC16Szl6TGlPalYwTkdGU1VLa2t5VlNXTVl0TWVybEpTR01JTzN3SjZ5dGpCWlVIUFdXYjREYXQzTDkyWnFyRHU4M3hOcjBPTWRGSHFLb0JxQlk4WmN2Y0dvYkNDX3VPVDg?oc=5",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxPd3AxdW9lRVprQTJsRmtOUjllSDlBanlTeGFRVG1jV2lXZzc3SVpENmt1aEhmYXdaazA5SXRTa1NnQWNQUWdjNGVyZGhmeFlPMXFSckI2Z2hhV19kM3d4ZjhaNXBha0NDRDNrX1lmN2E4dXNnakFMdVhEZzQ5d09yWm5qZXdnTkxrY1lBcS1SSjZmNDVtVVJ5WjBkV0ltQQ?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV2JSLXpwUE8wNjhNaUNjblVqb2ZNekktOGpnMnpkTHdBR0xUSXNDOF9pQ21JVjlhYllFQWpqUmJ2WTVLVkpYOVRfQ2JxalpvVVZuSXd0ak9ibGtKS2FKNVV3V2Y4Yk1NQkN6R3FLeF9JenRDRzNEZDRoS29ZUWtxSw?oc=5",
     "https://www.20minutos.es/cataluna/illa-promete-nuevo-gobierno-colaborar-si-respeta-cataluna-firmeza-si-no-hace_7075692_0.html",
-    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOODlVSkVPZlJaUU5VaEhxUzhBQmEzd0dqNUFOY2NILWJJcFJyYjN2bUxCQkNRMDZuZFlEMHBJa0ZNV0dwc3RnR2ZoMmtJZXBPVW9hUFBXbXpGRWZneUpzLUJIUzBLTmxNOHlTSy1LWDV5ZXhCOXVGVXdLNEpTVm0xYzhFa2J3U2Q3dEpCclZLczlCUEFBcXJmdzZEUW9zd3B6VF9FNGVKdVA3RXd5MmZJQ2RhZXhjRUlkOG1DQlp1dUpIaGkwVGR2TmpfNGRiQmNmendwUzJ4R09pWTBRMjY4c1k1LVE?oc=5"
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOODlVSkVPZlJaUU5VaEhxUzhBQmEzd0dqNUFOY2NILWJJcFJyYjN2bUxCQkNRMDZuZFlEMHBJa0ZNV0dwc3RnR2ZoMmtJZXBPVW9hUFBXbXpGRWZneUpzLUJIUzBLTmxNOHlTSy1LWDV5ZXhCOXVGVXdLNEpTVm0xYzhFa2J3U2Q3dEpCclZLczlCUEFBcXJmdzZEUW9zd3B6VF9FNGVKdVA3RXd5MmZJQ2RhZXhjRUlkOG1DQlp1dUpIaGkwVGR2TmpfNGRiQmNmendwUzJ4R09pWTBRMjY4c1k1LVE?oc=5",
+    "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html"
    ],
    "zametki": [
     {
@@ -65,6 +66,12 @@
      "zagolovok": "El Gobierno prorrogará el lunes la moratoria contable por la crisis del covid y estudiará ampliar el escudo social - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOODlVSkVPZlJaUU5VaEhxUzhBQmEzd0dqNUFOY2NILWJJcFJyYjN2bUxCQkNRMDZuZFlEMHBJa0ZNV0dwc3RnR2ZoMmtJZXBPVW9hUFBXbXpGRWZneUpzLUJIUzBLTmxNOHlTSy1LWDV5ZXhCOXVGVXdLNEpTVm0xYzhFa2J3U2Q3dEpCclZLczlCUEFBcXJmdzZEUW9zd3B6VF9FNGVKdVA3RXd5MmZJQ2RhZXhjRUlkOG1DQlp1dUpIaGkwVGR2TmpfNGRiQmNmendwUzJ4R09pWTBRMjY4c1k1LVE?oc=5",
      "vremya": "2026-12-19T13:58Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno aprobará el lunes una prórroga del blindaje antiquiebra para empresas y estudiará ampliar el escudo social",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html",
+     "vremya": "2026-12-19T15:55Z"
     }
    ]
   },
@@ -139,6 +146,26 @@
    ]
   },
   {
+   "tema": "La fórmula para donar una casa a los hijos sin pagar IRPF: el beneficio fiscal para mayores de 65 años",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-19T15:58Z",
+   "poslednee": "2026-12-19T15:58Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/formula-para-donar-una-casa-los-hijos-sin-pagar-irpf-beneficio-fiscal-para-mayores-65-anos_7075710_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La fórmula para donar una casa a los hijos sin pagar IRPF: el beneficio fiscal para mayores de 65 años",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/formula-para-donar-una-casa-los-hijos-sin-pagar-irpf-beneficio-fiscal-para-mayores-65-anos_7075710_0.html",
+     "vremya": "2026-12-19T15:58Z"
+    }
+   ]
+  },
+  {
    "tema": "Renfe advierte de posibles alteraciones en el servicio ferroviario este sábado y domingo por la borrasca Diane",
    "izdaniy": 1,
    "izdaniya": [
@@ -204,19 +231,12 @@
    "izdaniya": [
     "20minutos"
    ],
-   "pervoe": "2026-12-19T10:02Z",
+   "pervoe": "2026-12-19T13:09Z",
    "poslednee": "2026-12-19T13:09Z",
    "ssylki": [
-    "https://www.20minutos.es/nacional/ciberataque-renfe-estos-son-los-datos-los-clientes-que-han-resultado-afectados_7075624_0.html",
     "https://www.20minutos.es/nacional/renfe-advierte-sus-clientes-los-riesgos-tras-reciente-ciberataque-indica-que-pasos-seguir-para-protegerse_7075639_0.html"
    ],
    "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Ciberataque a Renfe: estos son los datos de los clientes que han resultado afectados",
-     "ssylka": "https://www.20minutos.es/nacional/ciberataque-renfe-estos-son-los-datos-los-clientes-que-han-resultado-afectados_7075624_0.html",
-     "vremya": "2026-12-19T10:02Z"
-    },
     {
      "izd": "20minutos",
      "zagolovok": "Renfe advierte a sus clientes de los riesgos tras el reciente ciberataque e indica qué pasos seguir para protegerse",
@@ -463,26 +483,6 @@
      "zagolovok": "El Gobierno autoriza un contrato de más de 135 millones para carreteras de Aragón y Murcia",
      "ssylka": "https://www.20minutos.es/motor/actualidad/gobierno-funciones-autoriza-contrato-mas-135-millones-euros-para-carreteras-aragon-murcia_7073874_0.html",
      "vremya": "2026-12-19T11:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "La respuesta social desplegada tras la dana de 2024 movilizó 5 millones de euros y llegó a 78 municipios",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-19T10:02Z",
-   "poslednee": "2026-12-19T10:02Z",
-   "ssylki": [
-    "https://www.europapress.es/epsocial/cooperacion-desarrollo/noticia-respuesta-social-desplegada-dana-2024-movilizo-millones-euros-llego-78-municipios-20261219110249.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "La respuesta social desplegada tras la dana de 2024 movilizó 5 millones de euros y llegó a 78 municipios",
-     "ssylka": "https://www.europapress.es/epsocial/cooperacion-desarrollo/noticia-respuesta-social-desplegada-dana-2024-movilizo-millones-euros-llego-78-municipios-20261219110249.html",
-     "vremya": "2026-12-19T10:02Z"
     }
    ]
   }
