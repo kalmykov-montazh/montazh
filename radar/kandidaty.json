@@ -1,16 +1,73 @@
 {
- "obnovleno": "2026-12-19T16:33Z",
+ "obnovleno": "2026-12-19T16:41Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 9 свежих",
-  "RTVE: 1 подходящих из 52 свежих",
-  "El País: 0 подходящих из 4 свежих",
+  "EFE: 1 подходящих из 10 свежих",
+  "RTVE: 1 подходящих из 69 свежих",
+  "El País: 1 подходящих из 6 свежих",
   "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 6 подходящих из 17 свежих",
+  "20minutos: 6 подходящих из 16 свежих",
   "Europa Press: 0 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con más de un centenar de incidencias - RTVE.es",
+   "izdaniy": 3,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-19T11:18Z",
+   "poslednee": "2026-12-19T16:11Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
+    "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
+    "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
+    "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Alerta roja en Asturias, Cantabria y Galicia por olas de hasta doce metros - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5",
+     "vremya": "2026-12-19T11:18Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con olas de hasta 12 metros - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
+     "vremya": "2026-12-19T12:37Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "La borrasca Diane golpea con fuertes vientos, lluvia y nieve y pone en máxima alerta el norte",
+     "ssylka": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
+     "vremya": "2026-12-19T15:30Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Última hora de la borrasca Diane, en directo | El temporal golpea con fuertes vientos, lluvia y nieve con máxima alerta en el norte",
+     "ssylka": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
+     "vremya": "2026-12-19T15:30Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El temporal golpea con viento, lluvia y nieve: interrumpidos los trenes de Alta Velocidad entre Madrid y Andalucía",
+     "ssylka": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
+     "vremya": "2026-12-19T15:30Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con más de un centenar de incidencias - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
+     "vremya": "2026-12-19T16:11Z"
+    }
+   ]
+  },
   {
    "tema": "El Gobierno aprobará el lunes una prórroga del blindaje antiquiebra para empresas y estudiará ampliar el escudo social",
    "izdaniy": 3,
@@ -19,10 +76,9 @@
     "EFE",
     "RTVE"
    ],
-   "pervoe": "2026-12-19T10:34Z",
+   "pervoe": "2026-12-19T12:45Z",
    "poslednee": "2026-12-19T15:55Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zZHJPYkZ6cTJjd245bHpmc3lYMmlCQWpra25WWUp2Vkt4bEZsTVdjYl9VM25OV3FFWWNUcjhObHBTbG9tcFgzR0ltcTBlb2Z1ZGt6WUwtXzdwUFNYTFlrODBfOHJqMDk0SnlYSnNydlBnTjB1THlqUzFVR0ViSGM?oc=5",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zUHk1UEhKODNxTmotd3c4RVUxaC16Szl6TGlPalYwTkdGU1VLa2t5VlNXTVl0TWVybEpTR01JTzN3SjZ5dGpCWlVIUFdXYjREYXQzTDkyWnFyRHU4M3hOcjBPTWRGSHFLb0JxQlk4WmN2Y0dvYkNDX3VPVDg?oc=5",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxPd3AxdW9lRVprQTJsRmtOUjllSDlBanlTeGFRVG1jV2lXZzc3SVpENmt1aEhmYXdaazA5SXRTa1NnQWNQUWdjNGVyZGhmeFlPMXFSckI2Z2hhV19kM3d4ZjhaNXBha0NDRDNrX1lmN2E4dXNnakFMdVhEZzQ5d09yWm5qZXdnTkxrY1lBcS1SSjZmNDVtVVJ5WjBkV0ltQQ?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV2JSLXpwUE8wNjhNaUNjblVqb2ZNekktOGpnMnpkTHdBR0xUSXNDOF9pQ21JVjlhYllFQWpqUmJ2WTVLVkpYOVRfQ2JxalpvVVZuSXd0ak9ibGtKS2FKNVV3V2Y4Yk1NQkN6R3FLeF9JenRDRzNEZDRoS29ZUWtxSw?oc=5",
@@ -31,12 +87,6 @@
     "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Extremadura un año después del 21D: larga negociación PP-Vox y gobierno sin sobresaltos - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zZHJPYkZ6cTJjd245bHpmc3lYMmlCQWpra25WWUp2Vkt4bEZsTVdjYl9VM25OV3FFWWNUcjhObHBTbG9tcFgzR0ltcTBlb2Z1ZGt6WUwtXzdwUFNYTFlrODBfOHJqMDk0SnlYSnNydlBnTjB1THlqUzFVR0ViSGM?oc=5",
-     "vremya": "2026-12-19T10:34Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "ERC defiende que el Gobierno en funciones indulte al exfiscal: «Fue una condena política» - EFE - Agencia de noticias",
@@ -76,58 +126,30 @@
    ]
   },
   {
-   "tema": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con más de un centenar de incidencias - RTVE.es",
+   "tema": "La borrasca Diane provoca incidencias en Renfe e interrumpe la circulación entre Madrid y Andalucía",
    "izdaniy": 2,
    "izdaniya": [
     "20minutos",
-    "RTVE"
+    "El País"
    ],
-   "pervoe": "2026-12-19T10:38Z",
-   "poslednee": "2026-12-19T16:11Z",
+   "pervoe": "2026-12-19T15:35Z",
+   "poslednee": "2026-12-19T16:32Z",
    "ssylki": [
-    "https://www.20minutos.es/nacional/borrasca-diane-llega-con-lluvias-nieve-fuertes-vientos-olas-10-metros_7075637_0.html",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
-    "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-    "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-    "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5"
+    "https://www.20minutos.es/nacional/renfe-advierte-posibles-alteraciones-servicio-ferroviario-este-sabado-domingo-por-borrasca-diane_7075712_0.html",
+    "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
-     "zagolovok": "La borrasca Diane llega con lluvias, nieve, fuertes vientos y olas de 10 metros",
-     "ssylka": "https://www.20minutos.es/nacional/borrasca-diane-llega-con-lluvias-nieve-fuertes-vientos-olas-10-metros_7075637_0.html",
-     "vremya": "2026-12-19T10:38Z"
+     "zagolovok": "Renfe advierte de posibles alteraciones en el servicio ferroviario este sábado y domingo por la borrasca Diane",
+     "ssylka": "https://www.20minutos.es/nacional/renfe-advierte-posibles-alteraciones-servicio-ferroviario-este-sabado-domingo-por-borrasca-diane_7075712_0.html",
+     "vremya": "2026-12-19T15:35Z"
     },
     {
-     "izd": "RTVE",
-     "zagolovok": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con olas de hasta 12 metros - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
-     "vremya": "2026-12-19T12:37Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La borrasca Diane golpea con fuertes vientos, lluvia y nieve y pone en máxima alerta el norte",
-     "ssylka": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-     "vremya": "2026-12-19T15:30Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Última hora de la borrasca Diane, en directo | El temporal golpea con fuertes vientos, lluvia y nieve con máxima alerta en el norte",
-     "ssylka": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-     "vremya": "2026-12-19T15:30Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El temporal golpea con viento, lluvia y nieve: interrumpidos los trenes de Alta Velocidad entre Madrid y Andalucía",
-     "ssylka": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-     "vremya": "2026-12-19T15:30Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con más de un centenar de incidencias - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
-     "vremya": "2026-12-19T16:11Z"
+     "izd": "El País",
+     "zagolovok": "La borrasca Diane provoca incidencias en Renfe e interrumpe la circulación entre Madrid y Andalucía",
+     "ssylka": "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html",
+     "vremya": "2026-12-19T16:32Z"
     }
    ]
   },
@@ -176,26 +198,6 @@
      "zagolovok": "La fórmula para donar una casa a los hijos sin pagar IRPF: el beneficio fiscal para mayores de 65 años",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/formula-para-donar-una-casa-los-hijos-sin-pagar-irpf-beneficio-fiscal-para-mayores-65-anos_7075710_0.html",
      "vremya": "2026-12-19T15:58Z"
-    }
-   ]
-  },
-  {
-   "tema": "Renfe advierte de posibles alteraciones en el servicio ferroviario este sábado y domingo por la borrasca Diane",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-19T15:35Z",
-   "poslednee": "2026-12-19T15:35Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/renfe-advierte-posibles-alteraciones-servicio-ferroviario-este-sabado-domingo-por-borrasca-diane_7075712_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Renfe advierte de posibles alteraciones en el servicio ferroviario este sábado y domingo por la borrasca Diane",
-     "ssylka": "https://www.20minutos.es/nacional/renfe-advierte-posibles-alteraciones-servicio-ferroviario-este-sabado-domingo-por-borrasca-diane_7075712_0.html",
-     "vremya": "2026-12-19T15:35Z"
     }
    ]
   },
@@ -457,26 +459,6 @@
      "zagolovok": "Un militar de Vox y dos jóvenes de PSOE y Vox dirigirán el primer Pleno del Congreso de la nueva legislatura",
      "ssylka": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-psoe-vox-dirigiran-primer-pleno-congreso-nueva-legislatura-20261219125955.html",
      "vremya": "2026-12-19T11:59Z"
-    }
-   ]
-  },
-  {
-   "tema": "Alerta roja en Asturias, Cantabria y Galicia por olas de hasta doce metros - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-19T11:18Z",
-   "poslednee": "2026-12-19T11:18Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Alerta roja en Asturias, Cantabria y Galicia por olas de hasta doce metros - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5",
-     "vremya": "2026-12-19T11:18Z"
     }
    ]
   },
