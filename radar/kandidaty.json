@@ -1,17 +1,44 @@
 {
- "obnovleno": "2026-12-19T21:16Z",
+ "obnovleno": "2026-12-19T21:56Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 8 свежих",
-  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "RTVE: 0 подходящих из 0 свежих",
-  "El País: 0 подходящих из 7 свежих",
-  "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 0 подходящих из 14 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "EFE: 1 подходящих из 6 свежих",
+  "RTVE: 2 подходящих из 63 свежих",
+  "El País: 1 подходящих из 8 свежих",
+  "El Mundo: 0 подходящих из 2 свежих",
+  "20minutos: 1 подходящих из 10 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Melania Trump niega que los archivos de Epstein tengan información \"vergonzosa\" sobre ella",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "EFE"
+   ],
+   "pervoe": "2026-12-19T20:54Z",
+   "poslednee": "2026-12-19T21:16Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ044R3hpNHEzYWVnQ2N6eGxpT3VYenNGU2F1N2pKc3l5RTJIdm9DREk1MDBWRzBjc0VYeG9nN0FMVUVJcXhVT0Zmdy1laG9DblRqX1NFLTZSMGRiaVlkX2pqQjJqdGZ3MkVzVnRMQ1JXNmpjLXJ3NzdnZl93anREY3BPTWl0QVlyUjRHQUtCNDZWeld4ajY1cg?oc=5",
+    "https://www.20minutos.es/internacional/melania-trump-niega-archivos-epstein-tengan-informacion-vergonzosa-sobre-ella_7075772_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Melania Trump niega que los archivos de Epstein tengan información \"vergonzosa\" sobre ella - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ044R3hpNHEzYWVnQ2N6eGxpT3VYenNGU2F1N2pKc3l5RTJIdm9DREk1MDBWRzBjc0VYeG9nN0FMVUVJcXhVT0Zmdy1laG9DblRqX1NFLTZSMGRiaVlkX2pqQjJqdGZ3MkVzVnRMQ1JXNmpjLXJ3NzdnZl93anREY3BPTWl0QVlyUjRHQUtCNDZWeld4ajY1cg?oc=5",
+     "vremya": "2026-12-19T20:54Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Melania Trump niega que los archivos de Epstein tengan información \"vergonzosa\" sobre ella",
+     "ssylka": "https://www.20minutos.es/internacional/melania-trump-niega-archivos-epstein-tengan-informacion-vergonzosa-sobre-ella_7075772_0.html",
+     "vremya": "2026-12-19T21:16Z"
+    }
+   ]
+  },
   {
    "tema": "Una ONG marroquí cifra en más de 1.000 los migrantes retornados desde Ceuta tras las elecciones en España",
    "izdaniy": 2,
@@ -44,22 +71,22 @@
    "tema": "La borrasca ‘Diane’ provoca incidencias en Renfe e interrumpe la circulación entre Madrid y Andalucía",
    "izdaniy": 2,
    "izdaniya": [
-    "20minutos",
-    "El País"
+    "El País",
+    "RTVE"
    ],
-   "pervoe": "2026-12-19T15:35Z",
+   "pervoe": "2026-12-19T16:11Z",
    "poslednee": "2026-12-19T16:32Z",
    "ssylki": [
-    "https://www.20minutos.es/nacional/renfe-advierte-posibles-alteraciones-servicio-ferroviario-este-sabado-domingo-por-borrasca-diane_7075712_0.html",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
     "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html",
     "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html"
    ],
    "zametki": [
     {
-     "izd": "20minutos",
-     "zagolovok": "Renfe advierte de posibles alteraciones en el servicio ferroviario este sábado y domingo por la borrasca Diane",
-     "ssylka": "https://www.20minutos.es/nacional/renfe-advierte-posibles-alteraciones-servicio-ferroviario-este-sabado-domingo-por-borrasca-diane_7075712_0.html",
-     "vremya": "2026-12-19T15:35Z"
+     "izd": "RTVE",
+     "zagolovok": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con más de un centenar de incidencias - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
+     "vremya": "2026-12-19T16:11Z"
     },
     {
      "izd": "El País",
@@ -76,71 +103,62 @@
    ]
   },
   {
-   "tema": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con más de un centenar de incidencias - RTVE.es",
-   "izdaniy": 2,
+   "tema": "🔶 Para Figaredo los corruptos siempre son los demás: \"Este gobierno sabemos que es absolutamente mafioso, un gobierno criminal\". - RTVE Stories",
+   "izdaniy": 1,
    "izdaniya": [
-    "20minutos",
     "RTVE"
    ],
-   "pervoe": "2026-12-19T15:30Z",
-   "poslednee": "2026-12-19T16:11Z",
+   "pervoe": "2026-12-19T21:43Z",
+   "poslednee": "2026-12-19T21:43Z",
    "ssylki": [
-    "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-    "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-    "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-    "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5"
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUDRFcVl3SWRIMERSc1l4MWM1SG5LU21BeHpUM1FpLXdYZ0pVQVJpcVo1Q1JiU2VwaTBRcUFvVjBuZjYtWkZjNFh1MWszeTJuZFhnZWRQT0lmc0tZV2IwLXhrcER6TElOc0lXZHlNWXB4bUNOTWIySzlVVXVqTjAwY3NfLVg?oc=5"
    ],
    "zametki": [
     {
-     "izd": "20minutos",
-     "zagolovok": "La borrasca Diane golpea con fuertes vientos, lluvia y nieve y pone en máxima alerta el norte",
-     "ssylka": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-     "vremya": "2026-12-19T15:30Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Última hora de la borrasca Diane, en directo | El temporal golpea con fuertes vientos, lluvia y nieve con máxima alerta en el norte",
-     "ssylka": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-     "vremya": "2026-12-19T15:30Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El temporal golpea con viento, lluvia y nieve: interrumpidos los trenes de Alta Velocidad entre Madrid y Andalucía",
-     "ssylka": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-     "vremya": "2026-12-19T15:30Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Última hora de la borrasca Diane, en directo | El temporal golpea con fuertes vientos, lluvia y nieve y obliga a interrumpir los trenes de Alta Velocidad entre Madrid y Andalucía",
-     "ssylka": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-     "vremya": "2026-12-19T15:30Z"
-    },
-    {
      "izd": "RTVE",
-     "zagolovok": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con más de un centenar de incidencias - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
-     "vremya": "2026-12-19T16:11Z"
+     "zagolovok": "🔶 Para Figaredo los corruptos siempre son los demás: \"Este gobierno sabemos que es absolutamente mafioso, un gobierno criminal\". - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUDRFcVl3SWRIMERSc1l4MWM1SG5LU21BeHpUM1FpLXdYZ0pVQVJpcVo1Q1JiU2VwaTBRcUFvVjBuZjYtWkZjNFh1MWszeTJuZFhnZWRQT0lmc0tZV2IwLXhrcER6TElOc0lXZHlNWXB4bUNOTWIySzlVVXVqTjAwY3NfLVg?oc=5",
+     "vremya": "2026-12-19T21:43Z"
     }
    ]
   },
   {
-   "tema": "Melania Trump niega que los archivos de Epstein tengan información \"vergonzosa\" sobre ella - EFE - Agencia de noticias",
+   "tema": "Netanyahu promete manifestaciones hasta tumbar el Gobierno de Eisenkot: “Nuestra existencia está en peligro”",
    "izdaniy": 1,
    "izdaniya": [
-    "EFE"
+    "El País"
    ],
-   "pervoe": "2026-12-19T20:54Z",
-   "poslednee": "2026-12-19T20:54Z",
+   "pervoe": "2026-12-19T21:13Z",
+   "poslednee": "2026-12-19T21:13Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ044R3hpNHEzYWVnQ2N6eGxpT3VYenNGU2F1N2pKc3l5RTJIdm9DREk1MDBWRzBjc0VYeG9nN0FMVUVJcXhVT0Zmdy1laG9DblRqX1NFLTZSMGRiaVlkX2pqQjJqdGZ3MkVzVnRMQ1JXNmpjLXJ3NzdnZl93anREY3BPTWl0QVlyUjRHQUtCNDZWeld4ajY1cg?oc=5"
+    "https://elpais.com/internacional/2026-12-19/netanyahu-promete-manifestaciones-hasta-tumbar-el-gobierno-de-eisenkot-nuestra-existencia-esta-en-peligro.html"
    ],
    "zametki": [
     {
-     "izd": "EFE",
-     "zagolovok": "Melania Trump niega que los archivos de Epstein tengan información \"vergonzosa\" sobre ella - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ044R3hpNHEzYWVnQ2N6eGxpT3VYenNGU2F1N2pKc3l5RTJIdm9DREk1MDBWRzBjc0VYeG9nN0FMVUVJcXhVT0Zmdy1laG9DblRqX1NFLTZSMGRiaVlkX2pqQjJqdGZ3MkVzVnRMQ1JXNmpjLXJ3NzdnZl93anREY3BPTWl0QVlyUjRHQUtCNDZWeld4ajY1cg?oc=5",
-     "vremya": "2026-12-19T20:54Z"
+     "izd": "El País",
+     "zagolovok": "Netanyahu promete manifestaciones hasta tumbar el Gobierno de Eisenkot: “Nuestra existencia está en peligro”",
+     "ssylka": "https://elpais.com/internacional/2026-12-19/netanyahu-promete-manifestaciones-hasta-tumbar-el-gobierno-de-eisenkot-nuestra-existencia-esta-en-peligro.html",
+     "vremya": "2026-12-19T21:13Z"
+    }
+   ]
+  },
+  {
+   "tema": "Sorteo de la Lotería Bonoloto del 19/12/2026 - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-19T20:36Z",
+   "poslednee": "2026-12-19T20:36Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYnlrczFkNXVXWHVUVm5QanVKMWxIUkU4ZVcwYkFLU1dhM19wN0w3OFFUOWhiU2J2cXB2cHBsS2JoY3V2TnZ1VWhneGNEcFg4ZzI4NDU3S19OZExBQzM0SlUtZFJwVUpDTG05TVVpbnpkNEFVeFJ1RkF3eFBTQzZtYXpudE5RT3BDWGcwSTFwSQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Sorteo de la Lotería Bonoloto del 19/12/2026 - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYnlrczFkNXVXWHVUVm5QanVKMWxIUkU4ZVcwYkFLU1dhM19wN0w3OFFUOWhiU2J2cXB2cHBsS2JoY3V2TnZ1VWhneGNEcFg4ZzI4NDU3S19OZExBQzM0SlUtZFJwVUpDTG05TVVpbnpkNEFVeFJ1RkF3eFBTQzZtYXpudE5RT3BDWGcwSTFwSQ?oc=5",
+     "vremya": "2026-12-19T20:36Z"
     }
    ]
   },
@@ -315,33 +333,6 @@
      "zagolovok": "La fórmula para donar una casa a los hijos sin pagar IRPF: el beneficio fiscal para mayores de 65 años",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/formula-para-donar-una-casa-los-hijos-sin-pagar-irpf-beneficio-fiscal-para-mayores-65-anos_7075710_0.html",
      "vremya": "2026-12-19T15:58Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno aprobará este lunes una prórroga del blindaje antiquiebra para empresas y estudiará ampliar el escudo social a familias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-19T15:55Z",
-   "poslednee": "2026-12-19T15:55Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html",
-    "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno aprobará el lunes una prórroga del blindaje antiquiebra para empresas y estudiará ampliar el escudo social",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html",
-     "vremya": "2026-12-19T15:55Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno aprobará este lunes una prórroga del blindaje antiquiebra para empresas y estudiará ampliar el escudo social a familias",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html",
-     "vremya": "2026-12-19T15:55Z"
     }
    ]
   }
