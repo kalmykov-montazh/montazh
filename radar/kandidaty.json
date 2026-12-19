@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-19T20:55Z",
+ "obnovleno": "2026-12-19T21:15Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 6 свежих",
-  "RTVE: 0 подходящих из 61 свежих",
-  "El País: 0 подходящих из 8 свежих",
+  "EFE: 1 подходящих из 8 свежих",
+  "RTVE: 0 подходящих из 66 свежих",
+  "El País: 0 подходящих из 7 свежих",
   "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 3 подходящих из 20 свежих",
-  "Europa Press: 0 подходящих из 3 свежих",
+  "20minutos: 0 подходящих из 14 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -120,6 +120,26 @@
      "zagolovok": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con más de un centenar de incidencias - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
      "vremya": "2026-12-19T16:11Z"
+    }
+   ]
+  },
+  {
+   "tema": "Melania Trump niega que los archivos de Epstein tengan información \"vergonzosa\" sobre ella - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-19T20:54Z",
+   "poslednee": "2026-12-19T20:54Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ044R3hpNHEzYWVnQ2N6eGxpT3VYenNGU2F1N2pKc3l5RTJIdm9DREk1MDBWRzBjc0VYeG9nN0FMVUVJcXhVT0Zmdy1laG9DblRqX1NFLTZSMGRiaVlkX2pqQjJqdGZ3MkVzVnRMQ1JXNmpjLXJ3NzdnZl93anREY3BPTWl0QVlyUjRHQUtCNDZWeld4ajY1cg?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Melania Trump niega que los archivos de Epstein tengan información \"vergonzosa\" sobre ella - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ044R3hpNHEzYWVnQ2N6eGxpT3VYenNGU2F1N2pKc3l5RTJIdm9DREk1MDBWRzBjc0VYeG9nN0FMVUVJcXhVT0Zmdy1laG9DblRqX1NFLTZSMGRiaVlkX2pqQjJqdGZ3MkVzVnRMQ1JXNmpjLXJ3NzdnZl93anREY3BPTWl0QVlyUjRHQUtCNDZWeld4ajY1cg?oc=5",
+     "vremya": "2026-12-19T20:54Z"
     }
    ]
   },
