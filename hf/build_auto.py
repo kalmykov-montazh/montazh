@@ -6,7 +6,7 @@
 # Плашки только над головой: высота считается по face.json (как в montage.py) и всё лишнее ужимается.
 # Запуск: python hf/build_auto.py <папка проекта> <novyj.json> <osnova_words.json> <face.json> [vstavki.json]
 import sys, json, html, re, os, sys, shutil
-from PIL import ImageFont
+from PIL import Image, ImageFont
 
 B = os.path.dirname(os.path.abspath(__file__))
 P, SPEC, WORDS, FACE = sys.argv[1:5]
@@ -381,6 +381,17 @@ def place_sait(S, ident, after=0.0):
         set_top(t); hc = min(AVAIL + 6, 330); top = TOP - 20; BUSY.append((t, t1))
     else:
         hc = lowh; top = lowtop; PICB.append((t, t1))
+    # 19.12.2026 (Евгений утвердил): вместо скрина — готовая чёрно-золотая плашка Мус целиком (hf/plashki_muse, список scripts/plashki_muse/spisok.json)
+    sys.path.insert(0, B); import okoshki as _ok
+    mu = None if S.get("poisk") else (S.get("plashka") or _ok.muse(S.get("img"), S.get("text", "")))
+    if mu and os.path.exists(f"{B}/plashki_muse/{mu}.png"):
+        iw, ih = Image.open(f"{B}/plashki_muse/{mu}.png").size; pw = int(min(980, (max(hc, 250) if where != "ручное" else hc) * iw / ih)); ph = int(pw * ih / iw)
+        os.makedirs(f"{P}/sait", exist_ok=True); shutil.copy(f"{B}/plashki_muse/{mu}.png", f"{P}/sait/{mu}.png")
+        H.append(f'<div id="{ident}" style="position:absolute;z-index:14;left:{(1080 - pw) // 2}px;top:{top}px;width:{pw}px;height:{ph}px;filter:drop-shadow(0 14px 26px rgba(0,0,0,.55))"><img src="sait/{mu}.png" style="width:100%;height:100%;display:block"></div>')
+        dy = 420 if where == "низ" or (where == "ручное" and top > 900) else -420
+        tl(f'tl.from("#{ident}",{{y:{dy},opacity:0,duration:0.4,ease:"power3.out"}},{t-0.08:.3f}).to("#{ident}",{{y:{dy//2},opacity:0,duration:0.32,ease:"power2.in"}},{t1-0.32:.3f});')
+        snd("whooshl", t - 0.12, 0.32); snd("ding", t + 0.45, 0.24); SAIT_T.append((t, t1))
+        log(f"окошко сайта ({ident}): плашка Мус «{mu}» в {t:.1f} с ({where}), {SD:.0f} с"); return t
     fs = 46 if len(main) <= 34 else (40 if len(main) <= 50 else 34)
     if hc < 250: fs = min(fs, 34)   # компактное окошко
     if S.get("poisk"):

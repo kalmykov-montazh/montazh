@@ -16,7 +16,7 @@ R = {
     "ipoteka": ok("usl_ipoteka.png", "Ипотека в Испании? Подключим проверенного брокера"),
     "rastam": ok("usl_rastam.png", "Машина на испанских номерах — всё под ключ"),
     "oae": ok("usl_oae.png", "Квартира в Дубае или Эмиратах? Подберём под ваш бюджет"),
-    "perevod": ok("usl_perevod.png", "Перевод денег из Украины в Испанию с документами для банка"),
+    "perevod": ok("usl_perevod.png", "Перевод денег в Испанию из вашей страны, с документами"),
     "upravl": ok("usl_upravl.png", "Сдаёте квартиру в Валенсии? Возьмём в управление"),
     "mebel": ok("usl_mebel.png", "Кухни и шкафы на заказ в Валенсии"),
     "remont": ok("usl_remont.png", "Ремонт квартиры под ключ в Валенсии"),
@@ -87,10 +87,18 @@ TEMY = [
     (r"сч[её]т в банке|открыть сч[её]т|банковск\w* сч[её]т", ["bbva"]),
 ]
 
-# ролик не по теме: юристы и шпаргалка чаще (упор на модификацию), сервисы поездок — каждый третий
-KRUG = ["yuristy", "esim", "shpargalka", "perevod", "reys", "ipoteka", "yuristy", "bagazh", "oae", "upravl",
-        "avto", "shpargalka", "mebel", "remont", "transfer", "rastam", "yuristy", "vpn", "espanole", "kondic",
-        "strahovka", "ekskursii", "magaziny", "shpargalka", "oteli", "chek", "dropply", "maikai", "tui", "wattcycle", "poezdki"]
+# 19.12.2026 (решение Евгения): общий круг. Протеин, корм, кухни, ремонт, растаможка, Дубай, кондиционеры, школы — только в ролик ровно на эту тему
+KRUG = ["yuristy", "oteli", "shpargalka", "bilety", "vpn", "yuristy", "esim", "perevod", "avto", "shpargalka", "str_poezdka", "poezdki", "transfer"]
+# скрин -> плашка Мус (hf/plashki_muse/<имя>.png). Нет пары — остаётся старый скрин
+MUSE = {"usl_yuristy.png": "yurist", "shpargalka_oshibki.png": "zashita_vnzh", "usl_ipoteka.png": "ipoteka", "usl_rastam.png": "avto", "usl_oae.png": "dubai", "usl_perevod.png": "perevod",
+        "usl_upravl.png": "upravlenie", "usl_mebel.png": "kuhni", "usl_remont.png": "remont", "usl_kondic.png": "kond", "usl_strahovka.png": "strahovka", "usl_espanole.png": "shkoly",
+        "chek.png": "arenda", "chek-list.png": "arenda", "razbor.png": "dogovor", "konsultaciya.png": "dogovor", "usl_dropply.png": "protein", "usl_maikai.png": "lakomstva", "usl_tui.png": "ekskursii",
+        "razd_esim.png": "esim", "razd_vpn.png": "vpn", "razd_reys.png": "reys", "razd_bagazh.png": "bagazh", "razd_avto.png": "arenda_avto", "usl_avto.png": "arenda_avto", "razd_oteli.png": "oteli",
+        "razd_transfer.png": "transfer", "razd_paromy.png": "paromy", "razd_poezda.png": "paromy", "razd_ekskursii.png": "ekskursii", "razd_strahovka.png": "strahovka_poezdka",
+        "razd_bilety.png": "bilety", "razd_poezdki_vse.png": "polet", "puteshestviya.png": "polet", "plitki.png": "pereezd", "shapka.png": "pereezd"}
+def muse(img, text=""):
+    if img == "usl_perevod.png" and re.search("украин", (text or "").lower()): return "perevod_ua"
+    return MUSE.get(img)
 TRAVEL = ["esim", "reys", "bagazh", "avto", "transfer", "vpn", "oteli", "ekskursii", "paromy", "poezda", "str_poezdka", "bilety", "poezdki"]
 
 
