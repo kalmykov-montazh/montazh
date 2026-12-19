@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-19T14:31Z",
+ "obnovleno": "2026-12-19T14:51Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 18 свежих",
-  "RTVE: 2 подходящих из 44 свежих",
-  "El País: 0 подходящих из 6 свежих",
-  "El Mundo: 1 подходящих из 5 свежих",
-  "20minutos: 9 подходящих из 27 свежих",
+  "EFE: 4 подходящих из 16 свежих",
+  "RTVE: 1 подходящих из 61 свежих",
+  "El País: 0 подходящих из 5 свежих",
+  "El Mundo: 0 подходящих из 4 свежих",
+  "20minutos: 7 подходящих из 25 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -19,10 +19,9 @@
     "EFE",
     "RTVE"
    ],
-   "pervoe": "2026-12-19T08:41Z",
+   "pervoe": "2026-12-19T10:34Z",
    "poslednee": "2026-12-19T13:58Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5La2NyMEp5YUVWZGdhLWEtYW5nU041UjRaVGV6VTdrUTZlQlc2Tlhia2c3NVc5WGd3MVdPSmQzaHVZZnRqX3Bnd2dhSnYxR3oyNndBZWVYNEI1NjNZM0E2N1ZSbDRtZDNlLTZRbjRVcFE?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zZHJPYkZ6cTJjd245bHpmc3lYMmlCQWpra25WWUp2Vkt4bEZsTVdjYl9VM25OV3FFWWNUcjhObHBTbG9tcFgzR0ltcTBlb2Z1ZGt6WUwtXzdwUFNYTFlrODBfOHJqMDk0SnlYSnNydlBnTjB1THlqUzFVR0ViSGM?oc=5",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zUHk1UEhKODNxTmotd3c4RVUxaC16Szl6TGlPalYwTkdGU1VLa2t5VlNXTVl0TWVybEpTR01JTzN3SjZ5dGpCWlVIUFdXYjREYXQzTDkyWnFyRHU4M3hOcjBPTWRGSHFLb0JxQlk4WmN2Y0dvYkNDX3VPVDg?oc=5",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxPd3AxdW9lRVprQTJsRmtOUjllSDlBanlTeGFRVG1jV2lXZzc3SVpENmt1aEhmYXdaazA5SXRTa1NnQWNQUWdjNGVyZGhmeFlPMXFSckI2Z2hhV19kM3d4ZjhaNXBha0NDRDNrX1lmN2E4dXNnakFMdVhEZzQ5d09yWm5qZXdnTkxrY1lBcS1SSjZmNDVtVVJ5WjBkV0ltQQ?oc=5",
@@ -31,12 +30,6 @@
     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOODlVSkVPZlJaUU5VaEhxUzhBQmEzd0dqNUFOY2NILWJJcFJyYjN2bUxCQkNRMDZuZFlEMHBJa0ZNV0dwc3RnR2ZoMmtJZXBPVW9hUFBXbXpGRWZneUpzLUJIUzBLTmxNOHlTSy1LWDV5ZXhCOXVGVXdLNEpTVm0xYzhFa2J3U2Q3dEpCclZLczlCUEFBcXJmdzZEUW9zd3B6VF9FNGVKdVA3RXd5MmZJQ2RhZXhjRUlkOG1DQlp1dUpIaGkwVGR2TmpfNGRiQmNmendwUzJ4R09pWTBRMjY4c1k1LVE?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Israel mata a otros dos palestinos en Gaza, son al menos 40 desde el Gobierno de Eisenkot - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5La2NyMEp5YUVWZGdhLWEtYW5nU041UjRaVGV6VTdrUTZlQlc2Tlhia2c3NVc5WGd3MVdPSmQzaHVZZnRqX3Bnd2dhSnYxR3oyNndBZWVYNEI1NjNZM0E2N1ZSbDRtZDNlLTZRbjRVcFE?oc=5",
-     "vremya": "2026-12-19T08:41Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Extremadura un año después del 21D: larga negociación PP-Vox y gobierno sin sobresaltos - EFE - Agencia de noticias",
@@ -72,41 +65,6 @@
      "zagolovok": "El Gobierno prorrogará el lunes la moratoria contable por la crisis del covid y estudiará ampliar el escudo social - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOODlVSkVPZlJaUU5VaEhxUzhBQmEzd0dqNUFOY2NILWJJcFJyYjN2bUxCQkNRMDZuZFlEMHBJa0ZNV0dwc3RnR2ZoMmtJZXBPVW9hUFBXbXpGRWZneUpzLUJIUzBLTmxNOHlTSy1LWDV5ZXhCOXVGVXdLNEpTVm0xYzhFa2J3U2Q3dEpCclZLczlCUEFBcXJmdzZEUW9zd3B6VF9FNGVKdVA3RXd5MmZJQ2RhZXhjRUlkOG1DQlp1dUpIaGkwVGR2TmpfNGRiQmNmendwUzJ4R09pWTBRMjY4c1k1LVE?oc=5",
      "vremya": "2026-12-19T13:58Z"
-    }
-   ]
-  },
-  {
-   "tema": "Renfe advierte a sus clientes de los riesgos tras el reciente ciberataque e indica qué pasos seguir para protegerse",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-19T08:49Z",
-   "poslednee": "2026-12-19T13:09Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOQ0tsS1JSYzJJcXAyWnRodTR5Q3FEWXdrdUpqbEJ0UE5RUG1JZk5xLTdkUElGb2hIbC1UN1lIZld3RHJOUHdzaUR5a0ZBYzBzUkZtRV8wanJvWHA5WU1wblNnM2s4cmE3dHZXeHNEbWd6X0JxMjI4MkVyUWlfeTg3eWpGWWxGaTFWMUtXZ0dLT19HMlFWbFJXaGZyb0NSajltRlAwUm5rNlZiSTcyWmszcDZLSlppQWZESjI3TVUxVjRtNHZtTVllN0xHdWEyeW9Ocm9EQmN5Y1NlcU5iZmwzVmd5d1R3Z25FR3gzeWVrRzlpTkwwY0w1cWw0RDVSR1dLWHFSYUpuaDQwVG5LakpEeGNXaUNZVk5pR1FaN0lEbVBfRFA4ajVvLVZKaE5OeWo5c2tkMjAwaWtNU3Q1UkhvRWREVHNyYWU5aWQ1Y3M3cl9QUjNBN293?oc=5",
-    "https://www.20minutos.es/nacional/ciberataque-renfe-estos-son-los-datos-los-clientes-que-han-resultado-afectados_7075624_0.html",
-    "https://www.20minutos.es/nacional/renfe-advierte-sus-clientes-los-riesgos-tras-reciente-ciberataque-indica-que-pasos-seguir-para-protegerse_7075639_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔸 Renfe detectó el pasado lunes 14 de diciembre un ciberataque que, según las primeras investigaciones, pudo comenzar el viernes 11 y que ha provocado el robo de datos personales de usuarios registrados en su página web. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOQ0tsS1JSYzJJcXAyWnRodTR5Q3FEWXdrdUpqbEJ0UE5RUG1JZk5xLTdkUElGb2hIbC1UN1lIZld3RHJOUHdzaUR5a0ZBYzBzUkZtRV8wanJvWHA5WU1wblNnM2s4cmE3dHZXeHNEbWd6X0JxMjI4MkVyUWlfeTg3eWpGWWxGaTFWMUtXZ0dLT19HMlFWbFJXaGZyb0NSajltRlAwUm5rNlZiSTcyWmszcDZLSlppQWZESjI3TVUxVjRtNHZtTVllN0xHdWEyeW9Ocm9EQmN5Y1NlcU5iZmwzVmd5d1R3Z25FR3gzeWVrRzlpTkwwY0w1cWw0RDVSR1dLWHFSYUpuaDQwVG5LakpEeGNXaUNZVk5pR1FaN0lEbVBfRFA4ajVvLVZKaE5OeWo5c2tkMjAwaWtNU3Q1UkhvRWREVHNyYWU5aWQ1Y3M3cl9QUjNBN293?oc=5",
-     "vremya": "2026-12-19T08:49Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Ciberataque a Renfe: estos son los datos de los clientes que han resultado afectados",
-     "ssylka": "https://www.20minutos.es/nacional/ciberataque-renfe-estos-son-los-datos-los-clientes-que-han-resultado-afectados_7075624_0.html",
-     "vremya": "2026-12-19T10:02Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Renfe advierte a sus clientes de los riesgos tras el reciente ciberataque e indica qué pasos seguir para protegerse",
-     "ssylka": "https://www.20minutos.es/nacional/renfe-advierte-sus-clientes-los-riesgos-tras-reciente-ciberataque-indica-que-pasos-seguir-para-protegerse_7075639_0.html",
-     "vremya": "2026-12-19T13:09Z"
     }
    ]
   },
@@ -167,6 +125,26 @@
    ]
   },
   {
+   "tema": "Un nuevo grupo rebelde desafía las elecciones de Sudán del Sur y llama a un levantamiento nacional - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-19T14:48Z",
+   "poslednee": "2026-12-19T14:48Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE81a0Jubk5BQ0lLUjFTRTZoVmh3cGl0REtxRUhoRUlSSUhMdko5M005aEtWeDU3SnRYOC1pT1lUbWNuVEZWdERnTkF1QThtNVAxLXluaGRzdDM2UGV3a01Mbnp3UTBtXzVDMmtBOHFRc1NPRk5YSmpj?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Un nuevo grupo rebelde desafía las elecciones de Sudán del Sur y llama a un levantamiento nacional - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81a0Jubk5BQ0lLUjFTRTZoVmh3cGl0REtxRUhoRUlSSUhMdko5M005aEtWeDU3SnRYOC1pT1lUbWNuVEZWdERnTkF1QThtNVAxLXluaGRzdDM2UGV3a01Mbnp3UTBtXzVDMmtBOHFRc1NPRk5YSmpj?oc=5",
+     "vremya": "2026-12-19T14:48Z"
+    }
+   ]
+  },
+  {
    "tema": "Trump vuelve a señalar al Gobierno cubano y apunta a que \"algo sucederá en menos de dos años\"",
    "izdaniy": 1,
    "izdaniya": [
@@ -183,6 +161,33 @@
      "zagolovok": "Trump vuelve a señalar al Gobierno cubano y apunta a que \"algo sucederá en menos de dos años\"",
      "ssylka": "https://www.20minutos.es/internacional/trump-vuelve-senalar-gobierno-cubano-apunta-que-algo-sucedera-menos-dos-anos_7075697_0.html",
      "vremya": "2026-12-19T14:16Z"
+    }
+   ]
+  },
+  {
+   "tema": "Renfe advierte a sus clientes de los riesgos tras el reciente ciberataque e indica qué pasos seguir para protegerse",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-19T10:02Z",
+   "poslednee": "2026-12-19T13:09Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/ciberataque-renfe-estos-son-los-datos-los-clientes-que-han-resultado-afectados_7075624_0.html",
+    "https://www.20minutos.es/nacional/renfe-advierte-sus-clientes-los-riesgos-tras-reciente-ciberataque-indica-que-pasos-seguir-para-protegerse_7075639_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Ciberataque a Renfe: estos son los datos de los clientes que han resultado afectados",
+     "ssylka": "https://www.20minutos.es/nacional/ciberataque-renfe-estos-son-los-datos-los-clientes-que-han-resultado-afectados_7075624_0.html",
+     "vremya": "2026-12-19T10:02Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Renfe advierte a sus clientes de los riesgos tras el reciente ciberataque e indica qué pasos seguir para protegerse",
+     "ssylka": "https://www.20minutos.es/nacional/renfe-advierte-sus-clientes-los-riesgos-tras-reciente-ciberataque-indica-que-pasos-seguir-para-protegerse_7075639_0.html",
+     "vremya": "2026-12-19T13:09Z"
     }
    ]
   },
@@ -393,26 +398,12 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-19T08:42Z",
+   "pervoe": "2026-12-19T11:18Z",
    "poslednee": "2026-12-19T11:18Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Asturias, en alerta roja por olas de hasta doce metros - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5",
-     "vremya": "2026-12-19T08:42Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Asturias, en alerta roja por olas de hasta doce metros y Emergencias enviará un ES-Alert - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5",
-     "vremya": "2026-12-19T08:48Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Alerta roja en Asturias, Cantabria y Galicia por olas de hasta doce metros - EFE - Agencia de noticias",
