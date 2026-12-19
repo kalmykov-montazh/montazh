@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-19T17:33Z",
+ "obnovleno": "2026-12-19T17:53Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 2 подходящих из 14 свежих",
-  "RTVE: 2 подходящих из 49 свежих",
+  "RTVE: 3 подходящих из 62 свежих",
   "El País: 1 подходящих из 4 свежих",
-  "El Mundo: 0 подходящих из 7 свежих",
-  "20minutos: 5 подходящих из 19 свежих",
+  "El Mundo: 0 подходящих из 9 свежих",
+  "20minutos: 7 подходящих из 22 свежих",
   "Europa Press: 0 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -163,6 +163,7 @@
    "poslednee": "2026-12-19T16:11Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
+    "https://www.20minutos.es/nacional/aemet-alerta-temporal-maritimo-extraordinario-litorales-atlanticos-cantabricos-olas-metros_7075681_0.html",
     "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
     "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
     "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
@@ -175,6 +176,12 @@
      "zagolovok": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con olas de hasta 12 metros - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
      "vremya": "2026-12-19T12:37Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "La Aemet alerta de un temporal marítimo \"extraordinario\" en los litorales atlánticos y cantábricos con olas de hasta 12 metros",
+     "ssylka": "https://www.20minutos.es/nacional/aemet-alerta-temporal-maritimo-extraordinario-litorales-atlanticos-cantabricos-olas-metros_7075681_0.html",
+     "vremya": "2026-12-19T12:51Z"
     },
     {
      "izd": "20minutos",
@@ -205,6 +212,66 @@
      "zagolovok": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con más de un centenar de incidencias - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
      "vremya": "2026-12-19T16:11Z"
+    }
+   ]
+  },
+  {
+   "tema": "Cuidado si compartes un décimo de Lotería de Navidad: \"Si lo cobra uno, tendría que pagar impuesto\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-19T17:47Z",
+   "poslednee": "2026-12-19T17:47Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/advertencia-los-expertos-si-compartes-un-decimo-loteria-navidad-si-solo-cobra-uno-tendria-que-pagar-impuesto-donaciones_7075727_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Cuidado si compartes un décimo de Lotería de Navidad: \"Si lo cobra uno, tendría que pagar impuesto\"",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/advertencia-los-expertos-si-compartes-un-decimo-loteria-navidad-si-solo-cobra-uno-tendria-que-pagar-impuesto-donaciones_7075727_0.html",
+     "vremya": "2026-12-19T17:47Z"
+    }
+   ]
+  },
+  {
+   "tema": "La DGT avisa de los días con más tráfico esta Navidad: estas son las fechas y horarios que debes evitar",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-19T17:27Z",
+   "poslednee": "2026-12-19T17:27Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/dgt-avisa-los-dias-con-mas-trafico-esta-navidad-estas-son-las-fechas-horarios-que-debes-evitar_7075725_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La DGT avisa de los días con más tráfico esta Navidad: estas son las fechas y horarios que debes evitar",
+     "ssylka": "https://www.20minutos.es/nacional/dgt-avisa-los-dias-con-mas-trafico-esta-navidad-estas-son-las-fechas-horarios-que-debes-evitar_7075725_0.html",
+     "vremya": "2026-12-19T17:27Z"
+    }
+   ]
+  },
+  {
+   "tema": "🌨️ La AEMET señala que va nevar cada vez menos y más alto 🏔️. - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-19T17:15Z",
+   "poslednee": "2026-12-19T17:15Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYVF2R05YWlloWGFuUEZrLVBtUWstT3ZNVE9kV0tsclVKSDdua1pfSXZHWUZBQmpiWXRORS1iQkpPLUpFOUlJcThHT2Ntc3dDWmFuNkRvQzY3YkFrY015SjBVWUtFOUpKLTdJakk0VmY3U2w0Nk93dF9WT1MwNkNmQnQ3SU1vZw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "🌨️ La AEMET señala que va nevar cada vez menos y más alto 🏔️. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYVF2R05YWlloWGFuUEZrLVBtUWstT3ZNVE9kV0tsclVKSDdua1pfSXZHWUZBQmpiWXRORS1iQkpPLUpFOUlJcThHT2Ntc3dDWmFuNkRvQzY3YkFrY015SjBVWUtFOUpKLTdJakk0VmY3U2w0Nk93dF9WT1MwNkNmQnQ3SU1vZw?oc=5",
+     "vremya": "2026-12-19T17:15Z"
     }
    ]
   },
@@ -325,40 +392,6 @@
      "zagolovok": "La ley Epstein abre un pulso judicial entre Trump y el Congreso por la transparencia - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSk5qeWU3SmNxWHl0cnNWajMxdGRMcTN0WlVfMXprdy1ONUx2YnpzRmp5VnFJYU96M2RnLS1JNUJnQ0xtS3VBbTZrM1VvYkhNOXFZVjI5QmRuV3hma1BQNVk0ZTdyTkNxZmRmNFgyQ0N2UFJ6bzZqUk9wbjZQVTdqdA?oc=5",
      "vremya": "2026-12-19T13:01Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Aemet alerta de un temporal marítimo \"extraordinario\" en los litorales atlánticos y cantábricos con olas de hasta 12 metros",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-19T11:36Z",
-   "poslednee": "2026-12-19T12:51Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/alerta-roja-costa-cantabrica-por-temporal-maritimo-aemet-senala-olas-gigantes-vientos-huracanados_7075645_0.html",
-    "https://www.20minutos.es/nacional/alerta-roja-costa-cantabrica-por-temporal-maritimo-aemet-senala-olas-gigantes-vientos-huracanados_7075645_0.html",
-    "https://www.20minutos.es/nacional/aemet-alerta-temporal-maritimo-extraordinario-litorales-atlanticos-cantabricos-olas-metros_7075681_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Alerta roja en la costa cantábrica por el temporal marítimo",
-     "ssylka": "https://www.20minutos.es/nacional/alerta-roja-costa-cantabrica-por-temporal-maritimo-aemet-senala-olas-gigantes-vientos-huracanados_7075645_0.html",
-     "vremya": "2026-12-19T11:36Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Alerta roja en la costa cantábrica por el temporal marítimo: la Aemet señala olas gigantes y vientos huracanados",
-     "ssylka": "https://www.20minutos.es/nacional/alerta-roja-costa-cantabrica-por-temporal-maritimo-aemet-senala-olas-gigantes-vientos-huracanados_7075645_0.html",
-     "vremya": "2026-12-19T11:36Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La Aemet alerta de un temporal marítimo \"extraordinario\" en los litorales atlánticos y cantábricos con olas de hasta 12 metros",
-     "ssylka": "https://www.20minutos.es/nacional/aemet-alerta-temporal-maritimo-extraordinario-litorales-atlanticos-cantabricos-olas-metros_7075681_0.html",
-     "vremya": "2026-12-19T12:51Z"
     }
    ]
   },
