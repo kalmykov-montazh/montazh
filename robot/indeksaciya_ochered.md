@@ -128,3 +128,5 @@
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/skolko-deneg-nuzhno-chtoby-zaehat-v-kvartiru-valensiya | 
 2026-12-19 | https://kalmykovgroup.com/en/guides/landlord-keeping-deposit-until-deregistered-spain | 19.12 уже в индексе
 2026-12-19 | https://kalmykovgroup.com/es/guias/devolucion-fianza-alquiler-baja-padron | 19.12 уже в индексе
+2026-12-19 | https://kalmykovgroup.com/polezno/vnzh-posle-zashchity-bez-kontrakta | 
+2026-12-19 | https://kalmykovgroup.com/polezno/ua/vnzh-posle-zashchity-bez-kontrakta | 
