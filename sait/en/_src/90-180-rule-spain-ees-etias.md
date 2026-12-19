@@ -70,7 +70,7 @@ A visa-free visitor still has to meet the entry conditions. Have these ready on 
 - a hotel booking, or the address of the person you are staying with
 - travel insurance and proof that you can pay for your stay
 
-You may not be asked for any of it, but it is much easier to show a booking than to look for one in the queue.
+Officers rarely ask for everything, and showing a saved booking is easier than looking for one in the queue.
 
 ## What happens if you overstay
 

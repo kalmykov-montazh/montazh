@@ -12,67 +12,67 @@
 - 12.12.2026: /en/mortgage/, /es/hipoteca/, /strahovka/, /en/insurance/, /es/seguros/, /shkoly/, /en/schools/, /es/escuelas/, /pokupki/, /en/shopping/, /es/compras/, /poezdki/ (квота кончилась на /en/travel/)
 - 11.12.2026: /, /ua, /en/, /es/, /ipoteka/, /ipoteka/ua (ипотеку RU и UA Google ещё не знал совсем)
 2026-12-12 | https://kalmykovgroup.com/polezno/ua/propiska-v-ispanii-empadronamiento-kak-sdelat | 17.12 уже в индексе
-2026-12-12 | https://kalmykovgroup.com/en/guides/empadronamiento-spain-how-to-register | 
-2026-12-12 | https://kalmykovgroup.com/es/guias/empadronamiento-como-hacerlo-documentos | 
+2026-12-12 | https://kalmykovgroup.com/en/guides/empadronamiento-spain-how-to-register | 19.12 уже в индексе
+2026-12-12 | https://kalmykovgroup.com/es/guias/empadronamiento-como-hacerlo-documentos | 19.12 уже в индексе
 2026-12-13 | https://kalmykovgroup.com/polezno/skolko-stoit-kupit-kvartiru-v-ispanii-v-2027-godu | 17.12
 2026-12-13 | https://kalmykovgroup.com/polezno/ua/skolko-stoit-kupit-kvartiru-v-ispanii-v-2027-godu | 17.12 уже в индексе
-2026-12-13 | https://kalmykovgroup.com/en/guides/cost-of-buying-a-home-in-spain-2027 | 
-2026-12-13 | https://kalmykovgroup.com/es/guias/cuanto-cuesta-comprar-vivienda-en-espana-2027 | 
-2026-12-13 | https://kalmykovgroup.com/en/guides/2026-12-01-barcelona-airport-security-strike-3-december-7-january | 
-2026-12-13 | https://kalmykovgroup.com/es/guias/2026-12-01-huelga-seguridad-aeropuerto-barcelona-el-prat-navidad | 
-2026-12-13 | https://kalmykovgroup.com/en/guides/three-kings-day-gifts-spain | 
+2026-12-13 | https://kalmykovgroup.com/en/guides/cost-of-buying-a-home-in-spain-2027 | 19.12 уже в индексе
+2026-12-13 | https://kalmykovgroup.com/es/guias/cuanto-cuesta-comprar-vivienda-en-espana-2027 | 19.12 уже в индексе
+2026-12-13 | https://kalmykovgroup.com/en/guides/2026-12-01-barcelona-airport-security-strike-3-december-7-january | 19.12 уже в индексе
+2026-12-13 | https://kalmykovgroup.com/es/guias/2026-12-01-huelga-seguridad-aeropuerto-barcelona-el-prat-navidad | 19.12 уже в индексе
+2026-12-13 | https://kalmykovgroup.com/en/guides/three-kings-day-gifts-spain | 19.12 уже в индексе
 2026-12-13 | https://kalmykovgroup.com/gaidy/vnzh-posle-vremennoy-zashchity-ua | 16.12
 2026-12-13 | https://kalmykovgroup.com/gaidy/vnzh-posle-vremennoy-zashchity | 16.12
 2026-12-13 | https://kalmykovgroup.com/polezno/kursy-ispanskogo-v-valensii-kak-vybrat-shkolu | 16.12 уже в индексе
 2026-12-13 | https://kalmykovgroup.com/polezno/ua/kursy-ispanskogo-v-valensii-kak-vybrat-shkolu | 17.12 уже в индексе
-2026-12-13 | https://kalmykovgroup.com/en/guides/spanish-courses-valencia-how-to-choose-a-school | 
-2026-12-13 | https://kalmykovgroup.com/es/guias/cursos-de-espanol-en-valencia-como-elegir-escuela | 
+2026-12-13 | https://kalmykovgroup.com/en/guides/spanish-courses-valencia-how-to-choose-a-school | 19.12 уже в индексе
+2026-12-13 | https://kalmykovgroup.com/es/guias/cursos-de-espanol-en-valencia-como-elegir-escuela | 19.12 уже в индексе
 2026-12-13 | https://kalmykovgroup.com/polezno/ua/nie-i-tie-v-chem-raznitsa-i-kak-prodlit | 17.12
-2026-12-13 | https://kalmykovgroup.com/en/guides/nie-vs-tie-spain-difference-renew-tie-card | 
-2026-12-13 | https://kalmykovgroup.com/es/guias/nie-y-tie-diferencia-renovar-tarjeta | 
+2026-12-13 | https://kalmykovgroup.com/en/guides/nie-vs-tie-spain-difference-renew-tie-card | 19.12 уже в индексе
+2026-12-13 | https://kalmykovgroup.com/es/guias/nie-y-tie-diferencia-renovar-tarjeta | 19.12 уже в индексе
 2026-12-14 | https://obmen-gagarina.site/korysne/poyizdka-do-budapeshta-z-kharkova | 
 2026-12-14 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-budapeshta-z-kharkova | 
-2026-12-14 | https://kalmykovgroup.com/en/guides/temporary-protection-spain-ukrainians-where-to-apply | 
+2026-12-14 | https://kalmykovgroup.com/en/guides/temporary-protection-spain-ukrainians-where-to-apply | 19.12 уже в индексе
 2026-12-14 | https://kalmykovgroup.com/es/guias/proteccion-temporal-ucranianos-espana-donde-solicitar | 16.12 уже в индексе
 2026-12-15 | https://kalmykovgroup.com/polezno/kak-iskat-kvartiru-v-arendu-v-ispanii | 16.12
 2026-12-15 | https://kalmykovgroup.com/polezno/ua/kak-iskat-kvartiru-v-arendu-v-ispanii | 16.12 уже в индексе
-2026-12-15 | https://kalmykovgroup.com/en/guides/apartment-hunting-in-spain-how-to-compare-flats | 
+2026-12-15 | https://kalmykovgroup.com/en/guides/apartment-hunting-in-spain-how-to-compare-flats | 19.12 уже в индексе
 2026-12-15 | https://kalmykovgroup.com/es/guias/buscar-piso-de-alquiler-en-espana-como-comparar | 16.12 уже в индексе
 2026-12-15 | https://kalmykovgroup.com/polezno/ua/arenda-avto-v-aeroportu-valensii | 17.12 уже в индексе
 2026-12-15 | https://kalmykovgroup.com/en/guides/car-rental-valencia-airport | 16.12 уже в индексе
-2026-12-15 | https://kalmykovgroup.com/es/guias/alquiler-coche-aeropuerto-valencia | 
+2026-12-15 | https://kalmykovgroup.com/es/guias/alquiler-coche-aeropuerto-valencia | 19.12 уже в индексе
 2026-12-16 | https://obmen-gagarina.site/korysne/poyizdka-do-vidnya-z-kharkova | 
 2026-12-16 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-vidnya-z-kharkova | 
 2026-12-16 | https://kalmykovgroup.com/polezno/ua/strahovka-pri-arende-avto-v-ispanii | 17.12
 2026-12-16 | https://kalmykovgroup.com/en/guides/car-rental-insurance-spain-excess-deposit-full-coverage | 16.12 уже в индексе
 2026-12-16 | https://kalmykovgroup.com/es/guias/seguro-alquiler-coche-espana-franquicia-fianza | 16.12
 2026-12-17 | https://kalmykovgroup.com/polezno/ua/arenda-avto-na-mesyats-v-ispanii | 18.12 уже в индексе
-2026-12-17 | https://kalmykovgroup.com/en/guides/monthly-car-rental-spain | 
-2026-12-17 | https://kalmykovgroup.com/es/guias/alquiler-coche-un-mes-espana-renting-suscripcion | 
+2026-12-17 | https://kalmykovgroup.com/en/guides/monthly-car-rental-spain | 19.12 уже в индексе
+2026-12-17 | https://kalmykovgroup.com/es/guias/alquiler-coche-un-mes-espana-renting-suscripcion | 19.12 уже в индексе
 2026-12-17 | https://kalmykovgroup.com/polezno/falyas-v-valensii-transport-bezopasnost-chto-vzyat | 18.12 уже в индексе
 2026-12-17 | https://kalmykovgroup.com/polezno/ua/falyas-v-valensii-transport-bezopasnost-chto-vzyat | 18.12 уже в индексе
-2026-12-17 | https://kalmykovgroup.com/en/guides/las-fallas-valencia-transport-safety-tips | 
-2026-12-17 | https://kalmykovgroup.com/es/guias/fallas-valencia-transporte-seguridad-consejos | 
+2026-12-17 | https://kalmykovgroup.com/en/guides/las-fallas-valencia-transport-safety-tips | 19.12 уже в индексе
+2026-12-17 | https://kalmykovgroup.com/es/guias/fallas-valencia-transporte-seguridad-consejos | 19.12 уже в индексе
 2026-12-17 | https://kalmykovgroup.com/polezno/vremennaya-zashchita-v-ispanii-chto-dalshe-varianty-vnzh | 18.12 уже в индексе
 2026-12-17 | https://kalmykovgroup.com/polezno/ua/vremennaya-zashchita-v-ispanii-chto-dalshe-varianty-vnzh | 18.12
 2026-12-17 | https://obmen-gagarina.site/korysne/poyizdka-do-berlina-z-kharkova | 
 2026-12-17 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-berlina-z-kharkova | 
 2026-12-18 | https://kalmykovgroup.com/polezno/skolko-stoit-uchitsya-9-mesyatsev-v-valensii | 18.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/skolko-stoit-uchitsya-9-mesyatsev-v-valensii | 18.12 уже в индексе
-2026-12-18 | https://kalmykovgroup.com/en/guides/cost-of-studying-spanish-in-valencia-9-months | 
-2026-12-18 | https://kalmykovgroup.com/es/guias/cuanto-cuesta-estudiar-espanol-en-valencia-9-meses | 
+2026-12-18 | https://kalmykovgroup.com/en/guides/cost-of-studying-spanish-in-valencia-9-months | 19.12 уже в индексе
+2026-12-18 | https://kalmykovgroup.com/es/guias/cuanto-cuesta-estudiar-espanol-en-valencia-9-meses | 19.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/polezno/skolko-stoit-poezdka-na-falyas-2027 | 18.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/skolko-stoit-poezdka-na-falyas-2027 | 18.12 уже в индексе
-2026-12-18 | https://kalmykovgroup.com/en/guides/las-fallas-2027-trip-cost-budget | 
-2026-12-18 | https://kalmykovgroup.com/es/guias/cuanto-cuesta-viaje-fallas-2027 | 
-2026-12-18 | https://kalmykovgroup.com/en/guides/how-to-check-landlord-spain-before-paying-deposit | 
-2026-12-18 | https://kalmykovgroup.com/es/guias/como-comprobar-propietario-piso-alquiler-espana | 
-2026-12-18 | https://kalmykovgroup.com/polezno/chek-list-pereezda-v-ispaniyu-2027 | 
-2026-12-18 | https://kalmykovgroup.com/polezno/ua/chek-list-pereezda-v-ispaniyu-2027 | 
-2026-12-18 | https://kalmykovgroup.com/en/guides/moving-to-spain-checklist | 
-2026-12-18 | https://kalmykovgroup.com/es/guias/mudarse-a-espana-2027-lista-paso-a-paso | 
+2026-12-18 | https://kalmykovgroup.com/en/guides/las-fallas-2027-trip-cost-budget | 19.12 уже в индексе
+2026-12-18 | https://kalmykovgroup.com/es/guias/cuanto-cuesta-viaje-fallas-2027 | 19.12 уже в индексе
+2026-12-18 | https://kalmykovgroup.com/en/guides/how-to-check-landlord-spain-before-paying-deposit | 19.12 уже в индексе
+2026-12-18 | https://kalmykovgroup.com/es/guias/como-comprobar-propietario-piso-alquiler-espana | 19.12 уже в индексе
+2026-12-18 | https://kalmykovgroup.com/polezno/chek-list-pereezda-v-ispaniyu-2027 | 19.12 запрошен
+2026-12-18 | https://kalmykovgroup.com/polezno/ua/chek-list-pereezda-v-ispaniyu-2027 | 19.12 запрошен
+2026-12-18 | https://kalmykovgroup.com/en/guides/moving-to-spain-checklist | 19.12 уже в индексе
+2026-12-18 | https://kalmykovgroup.com/es/guias/mudarse-a-espana-2027-lista-paso-a-paso | 19.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/polezno/vremennaya-zashchita-v-ispanii-gde-podat-2026 | 18.12
-2026-12-18 | https://kalmykovgroup.com/polezno/ua/vremennaya-zashchita-v-ispanii-gde-podat-2026 | 
+2026-12-18 | https://kalmykovgroup.com/polezno/ua/vremennaya-zashchita-v-ispanii-gde-podat-2026 | 19.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/polezno/kak-vykladyvat-roliki-vo-vse-sotsseti-blotato | 
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/kak-vykladyvat-roliki-vo-vse-sotsseti-blotato | 
 2026-12-18 | https://kalmykovgroup.com/polezno/bazovyy-schet-v-banke-ispanii-3-evro | 18.12
@@ -80,20 +80,20 @@
 2026-12-18 | https://kalmykovgroup.com/polezno/studencheskaya-viza-v-ispaniyu-cherez-kursy-ispanskogo | 18.12
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/studencheskaya-viza-v-ispaniyu-cherez-kursy-ispanskogo | 18.12
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/kakuyu-esim-vzyat-v-ispaniyu | 18.12
-2026-12-18 | https://kalmykovgroup.com/polezno/kuda-poehat-na-prazdniki-iz-valensii-sneg | 
-2026-12-18 | https://kalmykovgroup.com/polezno/ua/kuda-poehat-na-prazdniki-iz-valensii-sneg | 
+2026-12-18 | https://kalmykovgroup.com/polezno/kuda-poehat-na-prazdniki-iz-valensii-sneg | 19.12 уже в индексе
+2026-12-18 | https://kalmykovgroup.com/polezno/ua/kuda-poehat-na-prazdniki-iz-valensii-sneg | 19.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/en/guides/winter-day-trips-from-valencia-snow-christmas | 
-2026-12-18 | https://kalmykovgroup.com/es/guias/escapadas-navidad-desde-valencia-nieve | 
+2026-12-18 | https://kalmykovgroup.com/es/guias/escapadas-navidad-desde-valencia-nieve | 19.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/gaidy/oshibki-perehod-s-zashchity-na-vnzh | 18.12
 2026-12-18 | https://kalmykovgroup.com/gaidy/oshibki-perehod-s-zashchity-na-vnzh-ua | 18.12
 2026-12-18 | https://kalmykovgroup.com/polezno/pmzh-posle-vremennoy-zashchity | 18.12
-2026-12-18 | https://kalmykovgroup.com/polezno/ua/pmzh-posle-vremennoy-zashchity | 
+2026-12-18 | https://kalmykovgroup.com/polezno/ua/pmzh-posle-vremennoy-zashchity | 19.12 запрошен
 2026-12-18 | https://kalmykovgroup.com/polezno/arenda-kvartiry-v-ispanii-polnyy-gayd | 
-2026-12-18 | https://kalmykovgroup.com/polezno/nie-i-tie-v-chem-raznitsa-i-kak-prodlit | 
-2026-12-18 | https://kalmykovgroup.com/polezno/obmen-voditelskih-prav-v-ispanii-2027 | 
-2026-12-18 | https://kalmykovgroup.com/polezno/podtverzhdenie-diploma-v-ispanii-2027 | 
-2026-12-18 | https://kalmykovgroup.com/polezno/propiska-v-ispanii-empadronamiento-kak-sdelat | 
-2026-12-18 | https://kalmykovgroup.com/polezno/ukrainskie-prava-v-ispanii-kogda-menyat | 
+2026-12-18 | https://kalmykovgroup.com/polezno/nie-i-tie-v-chem-raznitsa-i-kak-prodlit | 19.12 запрошен
+2026-12-18 | https://kalmykovgroup.com/polezno/obmen-voditelskih-prav-v-ispanii-2027 | 19.12 запрошен
+2026-12-18 | https://kalmykovgroup.com/polezno/podtverzhdenie-diploma-v-ispanii-2027 | 19.12 запрошен
+2026-12-18 | https://kalmykovgroup.com/polezno/propiska-v-ispanii-empadronamiento-kak-sdelat | 19.12 запрошен
+2026-12-18 | https://kalmykovgroup.com/polezno/ukrainskie-prava-v-ispanii-kogda-menyat | 19.12 запрошен
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/arenda-kvartiry-v-ispanii-polnyy-gayd | 
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/ukrainskie-prava-v-ispanii-kogda-menyat | 
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/zalog-i-propiska-pri-vyezde | 
@@ -126,5 +126,5 @@
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/sezd-so-semnoy-kvartiry-ranshe-sroka | 
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/shkola-ispanskogo-gde-govoryat-po-russki | 
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/skolko-deneg-nuzhno-chtoby-zaehat-v-kvartiru-valensiya | 
-2026-12-19 | https://kalmykovgroup.com/en/guides/landlord-keeping-deposit-until-deregistered-spain | 
-2026-12-19 | https://kalmykovgroup.com/es/guias/devolucion-fianza-alquiler-baja-padron | 
+2026-12-19 | https://kalmykovgroup.com/en/guides/landlord-keeping-deposit-until-deregistered-spain | 19.12 уже в индексе
+2026-12-19 | https://kalmykovgroup.com/es/guias/devolucion-fianza-alquiler-baja-padron | 19.12 уже в индексе
