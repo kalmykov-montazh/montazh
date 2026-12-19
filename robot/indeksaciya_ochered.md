@@ -126,3 +126,5 @@
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/sezd-so-semnoy-kvartiry-ranshe-sroka | 
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/shkola-ispanskogo-gde-govoryat-po-russki | 
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/skolko-deneg-nuzhno-chtoby-zaehat-v-kvartiru-valensiya | 
+2026-12-19 | https://kalmykovgroup.com/en/guides/landlord-keeping-deposit-until-deregistered-spain | 
+2026-12-19 | https://kalmykovgroup.com/es/guias/devolucion-fianza-alquiler-baja-padron | 
