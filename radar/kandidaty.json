@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-19T11:29Z",
+ "obnovleno": "2026-12-19T11:50Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 13 свежих",
-  "RTVE: 0 подходящих из 49 свежих",
+  "EFE: 1 подходящих из 12 свежих",
+  "RTVE: 0 подходящих из 50 свежих",
   "El País: 0 подходящих из 6 свежих",
   "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 6 подходящих из 23 свежих",
-  "Europa Press: 1 подходящих из 8 свежих",
+  "20minutos: 7 подходящих из 30 свежих",
+  "Europa Press: 2 подходящих из 8 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -120,6 +120,53 @@
      "zagolovok": "Asturias, en alerta roja por olas de hasta doce metros y Emergencias enviará un ES-Alert - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5",
      "vremya": "2026-12-19T08:48Z"
+    }
+   ]
+  },
+  {
+   "tema": "Alerta roja en la costa cantábrica por el temporal marítimo: la Aemet señala olas gigantes y vientos huracanados",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-19T11:36Z",
+   "poslednee": "2026-12-19T11:36Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/alerta-roja-costa-cantabrica-por-temporal-maritimo-aemet-senala-olas-gigantes-vientos-huracanados_7075645_0.html",
+    "https://www.20minutos.es/nacional/alerta-roja-costa-cantabrica-por-temporal-maritimo-aemet-senala-olas-gigantes-vientos-huracanados_7075645_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Alerta roja en la costa cantábrica por el temporal marítimo",
+     "ssylka": "https://www.20minutos.es/nacional/alerta-roja-costa-cantabrica-por-temporal-maritimo-aemet-senala-olas-gigantes-vientos-huracanados_7075645_0.html",
+     "vremya": "2026-12-19T11:36Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Alerta roja en la costa cantábrica por el temporal marítimo: la Aemet señala olas gigantes y vientos huracanados",
+     "ssylka": "https://www.20minutos.es/nacional/alerta-roja-costa-cantabrica-por-temporal-maritimo-aemet-senala-olas-gigantes-vientos-huracanados_7075645_0.html",
+     "vremya": "2026-12-19T11:36Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los desafíos del futuro Gobierno en defensa más allá del 5%: ciberseguridad y una Directiva de Seguridad Nacional",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-19T11:29Z",
+   "poslednee": "2026-12-19T11:29Z",
+   "ssylki": [
+    "https://www.europapress.es/seguridad-y-defensa/noticia-desafios-futuro-gobierno-defensa-mas-alla-ciberseguridad-directiva-seguridad-nacional-20261219122956.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Los desafíos del futuro Gobierno en defensa más allá del 5%: ciberseguridad y una Directiva de Seguridad Nacional",
+     "ssylka": "https://www.europapress.es/seguridad-y-defensa/noticia-desafios-futuro-gobierno-defensa-mas-alla-ciberseguridad-directiva-seguridad-nacional-20261219122956.html",
+     "vremya": "2026-12-19T11:29Z"
     }
    ]
   },
