@@ -1,6 +1,6 @@
 // karty_muse_chrome.js — пачкой заказать карточки у Мус из открытого чата muse.ai (Chrome, javascript_tool). Заказ — zakaz.json от karty_zakaz.py, грузить через input type=file id=zk (file_upload).
 // Лента Мус виртуальная: старые картинки исчезают, поэтому картинки берём только ПОСЛЕ последнего нашего «Ещё N карточ…». Картинки копятся в IndexedDB «karty», в конце один JSON (Chrome даёт странице одно скачивание).
-window.Z=JSON.parse(await document.getElementById('zk').files[0].text());window.OUT={};window.LOG=[];window.STOP2=false;
+window.Z=JSON.parse(await [...document.getElementById('zk').files].find(f=>/zakaz/.test(f.name)).text());window.OUT={};window.LOG=[];window.STOP2=false;
 window.s3=ms=>new Promise(r=>setTimeout(r,ms));const ta=()=>document.querySelector('textarea[aria-label="Сообщение"]');
 window.db=await new Promise(r=>{const q=indexedDB.open('karty',1);q.onupgradeneeded=()=>q.result.createObjectStore('k');q.onsuccess=()=>r(q.result)});
 window.sv=()=>{const t=db.transaction('k','readwrite').objectStore('k');for(const n in OUT)t.put(OUT[n],n)};
@@ -13,3 +13,6 @@ window.grab=async(i,name)=>{i.scrollIntoView({block:'center'});await s3(400);(i.
 window.batch2=async k=>{const q=Z[k],N=q.n.length;await say(q.t);let st=0,l=0;for(let t=0;t<90;t++){await s3(2500);scr();const n=posle().length;if(n==l)st++;else{st=0;l=n}if(n>=N&&st>=3&&!busy())break;if(n>0&&st>=20)break}const txt=document.body.innerText.slice(-900);let g=0;const M=Math.min(l,N);for(let j=0;j<M;j++){scr();await s3(900);const a=posle(),i=a[a.length-M+j];if(i&&await grab(i,l>=N?q.n[j]:('b'+k+'_'+j)))g++}LOG.push([k,q.n.join(','),l,g,l>=N&&g==N?'':txt.slice(-650)]);sv();return g>0};
 window.run2=async L=>{let bad=0;for(const k of L){if(STOP2)break;K=k;bad=await batch2(k)?0:bad+1;if(bad>=3){LOG.push('СТОП');break}}K='конец'};
 // run2([...Z.keys()])   ход: JSON.stringify([K,LOG])
+
+{const g0=window.grab;window.grab=async(i,n)=>{if(await g0(i,n))return true;await s3(1500);const r=posle().find(x=>x.src===i.src)||i;return await g0(r,n)}}
+{const b0=window.batch2;window.batch2=async k=>{const d=JSON.parse(localStorage.zk_done||'[]');if(d.includes(k))return true;d.push(k);localStorage.zk_done=JSON.stringify(d);return await b0(k)}}
