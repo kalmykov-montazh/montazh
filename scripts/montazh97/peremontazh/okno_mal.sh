@@ -1,0 +1,7 @@
+# okno_mal.sh вход выход [доп.] — ФОРМАТ 19.12.2026 (Евгений 12:59): запись двух камер. Маленькое окошко с лицом в РОДНОМ размере (316×562, без растягивания) стоит ПОСЕРЕДИНЕ, вокруг на весь экран вторая камера как снята. Старое место окошка справа вверху закрыто зеркальным куском фона.
+# BY — верх старого окошка в кадре 1080×1920 (обычно 63; у 20251105 — 678)
+BY=${BY:-63}; HDR=$(ffprobe -v error -select_streams v -show_entries stream=color_transfer -of csv=p=0 "$1" | grep -c "arib\|smpte2084")
+TM='format=yuv420p'; [ "$HDR" = 0 ] || TM='zscale=t=linear:npl=250,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=2,zscale=t=bt709:m=bt709:r=tv,format=yuv420p'
+K=$(ffprobe -v error -select_streams v -show_entries stream=width,height -of csv=p=0 "$1" | head -1 | tr -d '\r' | awk -F, '{m=($1<$2)?$1:$2; print int(m/1080+.5)}')
+PY=$((BY-63)); Z=w/zap2.png; [ $PY -le 0 ] && PY=0 || Z=w/zap3.png
+ffmpeg -v error -y $SS -i "$1" -loop 1 -i w/m29.png -loop 1 -i w/r29.png -loop 1 -i $Z -filter_complex "[0:v]$TM,fps=30,split[a0][b];[a0]scale=1080:1920:flags=lanczos,split[a][c];[c]crop=436:800:0:$PY,hflip,gblur=3,format=yuva420p[z0];[3:v]format=gray[zm];[z0][zm]alphamerge[z];[a][z]overlay=644:$PY:shortest=1[bg];[b]crop=$((316*K)):$((562*K)):$((700*K)):$(((BY+2)*K)),scale=316:562:flags=lanczos,format=yuva420p[w];[1:v]format=gray[m];[w][m]alphamerge[wm];[bg][wm]overlay=382:679:shortest=1[o];[o][2:v]overlay=0:0:shortest=1,setsar=1,format=yuv420p[v]" -map "[v]" -map 0:a? -c:v libx264 -preset fast -crf 15 -c:a aac -b:a 192k $3 "$2"
