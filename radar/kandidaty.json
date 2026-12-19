@@ -1,32 +1,34 @@
 {
- "obnovleno": "2026-12-19T14:11Z",
+ "obnovleno": "2026-12-19T14:31Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 4 подходящих из 18 свежих",
-  "RTVE: 2 подходящих из 41 свежих",
+  "RTVE: 2 подходящих из 44 свежих",
   "El País: 0 подходящих из 6 свежих",
   "El Mundo: 1 подходящих из 5 свежих",
-  "20minutos: 9 подходящих из 30 свежих",
+  "20minutos: 9 подходящих из 27 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Illa promete al nuevo Gobierno \"colaborar\" si respeta a Cataluña y \"firmeza\" si no lo hace",
-   "izdaniy": 2,
+   "tema": "El Gobierno prorrogará el lunes la moratoria contable por la crisis del covid y estudiará ampliar el escudo social - RTVE.es",
+   "izdaniy": 3,
    "izdaniya": [
     "20minutos",
-    "EFE"
+    "EFE",
+    "RTVE"
    ],
    "pervoe": "2026-12-19T08:41Z",
-   "poslednee": "2026-12-19T13:44Z",
+   "poslednee": "2026-12-19T13:58Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE5La2NyMEp5YUVWZGdhLWEtYW5nU041UjRaVGV6VTdrUTZlQlc2Tlhia2c3NVc5WGd3MVdPSmQzaHVZZnRqX3Bnd2dhSnYxR3oyNndBZWVYNEI1NjNZM0E2N1ZSbDRtZDNlLTZRbjRVcFE?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zZHJPYkZ6cTJjd245bHpmc3lYMmlCQWpra25WWUp2Vkt4bEZsTVdjYl9VM25OV3FFWWNUcjhObHBTbG9tcFgzR0ltcTBlb2Z1ZGt6WUwtXzdwUFNYTFlrODBfOHJqMDk0SnlYSnNydlBnTjB1THlqUzFVR0ViSGM?oc=5",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zUHk1UEhKODNxTmotd3c4RVUxaC16Szl6TGlPalYwTkdGU1VLa2t5VlNXTVl0TWVybEpTR01JTzN3SjZ5dGpCWlVIUFdXYjREYXQzTDkyWnFyRHU4M3hOcjBPTWRGSHFLb0JxQlk4WmN2Y0dvYkNDX3VPVDg?oc=5",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxPd3AxdW9lRVprQTJsRmtOUjllSDlBanlTeGFRVG1jV2lXZzc3SVpENmt1aEhmYXdaazA5SXRTa1NnQWNQUWdjNGVyZGhmeFlPMXFSckI2Z2hhV19kM3d4ZjhaNXBha0NDRDNrX1lmN2E4dXNnakFMdVhEZzQ5d09yWm5qZXdnTkxrY1lBcS1SSjZmNDVtVVJ5WjBkV0ltQQ?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV2JSLXpwUE8wNjhNaUNjblVqb2ZNekktOGpnMnpkTHdBR0xUSXNDOF9pQ21JVjlhYllFQWpqUmJ2WTVLVkpYOVRfQ2JxalpvVVZuSXd0ak9ibGtKS2FKNVV3V2Y4Yk1NQkN6R3FLeF9JenRDRzNEZDRoS29ZUWtxSw?oc=5",
-    "https://www.20minutos.es/cataluna/illa-promete-nuevo-gobierno-colaborar-si-respeta-cataluna-firmeza-si-no-hace_7075692_0.html"
+    "https://www.20minutos.es/cataluna/illa-promete-nuevo-gobierno-colaborar-si-respeta-cataluna-firmeza-si-no-hace_7075692_0.html",
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOODlVSkVPZlJaUU5VaEhxUzhBQmEzd0dqNUFOY2NILWJJcFJyYjN2bUxCQkNRMDZuZFlEMHBJa0ZNV0dwc3RnR2ZoMmtJZXBPVW9hUFBXbXpGRWZneUpzLUJIUzBLTmxNOHlTSy1LWDV5ZXhCOXVGVXdLNEpTVm0xYzhFa2J3U2Q3dEpCclZLczlCUEFBcXJmdzZEUW9zd3B6VF9FNGVKdVA3RXd5MmZJQ2RhZXhjRUlkOG1DQlp1dUpIaGkwVGR2TmpfNGRiQmNmendwUzJ4R09pWTBRMjY4c1k1LVE?oc=5"
    ],
    "zametki": [
     {
@@ -64,6 +66,12 @@
      "zagolovok": "Illa promete al nuevo Gobierno \"colaborar\" si respeta a Cataluña y \"firmeza\" si no lo hace",
      "ssylka": "https://www.20minutos.es/cataluna/illa-promete-nuevo-gobierno-colaborar-si-respeta-cataluna-firmeza-si-no-hace_7075692_0.html",
      "vremya": "2026-12-19T13:44Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno prorrogará el lunes la moratoria contable por la crisis del covid y estudiará ampliar el escudo social - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOODlVSkVPZlJaUU5VaEhxUzhBQmEzd0dqNUFOY2NILWJJcFJyYjN2bUxCQkNRMDZuZFlEMHBJa0ZNV0dwc3RnR2ZoMmtJZXBPVW9hUFBXbXpGRWZneUpzLUJIUzBLTmxNOHlTSy1LWDV5ZXhCOXVGVXdLNEpTVm0xYzhFa2J3U2Q3dEpCclZLczlCUEFBcXJmdzZEUW9zd3B6VF9FNGVKdVA3RXd5MmZJQ2RhZXhjRUlkOG1DQlp1dUpIaGkwVGR2TmpfNGRiQmNmendwUzJ4R09pWTBRMjY4c1k1LVE?oc=5",
+     "vremya": "2026-12-19T13:58Z"
     }
    ]
   },
@@ -155,6 +163,26 @@
      "zagolovok": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con olas de hasta 12 metros - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
      "vremya": "2026-12-19T12:37Z"
+    }
+   ]
+  },
+  {
+   "tema": "Trump vuelve a señalar al Gobierno cubano y apunta a que \"algo sucederá en menos de dos años\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-19T14:16Z",
+   "poslednee": "2026-12-19T14:16Z",
+   "ssylki": [
+    "https://www.20minutos.es/internacional/trump-vuelve-senalar-gobierno-cubano-apunta-que-algo-sucedera-menos-dos-anos_7075697_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Trump vuelve a señalar al Gobierno cubano y apunta a que \"algo sucederá en menos de dos años\"",
+     "ssylka": "https://www.20minutos.es/internacional/trump-vuelve-senalar-gobierno-cubano-apunta-que-algo-sucedera-menos-dos-anos_7075697_0.html",
+     "vremya": "2026-12-19T14:16Z"
     }
    ]
   },
@@ -365,21 +393,14 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-19T08:22Z",
+   "pervoe": "2026-12-19T08:42Z",
    "poslednee": "2026-12-19T11:18Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX3RoVndUcnd5ZVdsUUhqakwyWkw2TmlVaFpidmNIRF9NS05qcFFKNEp3bDgxRlZFcmplcUtNS2llZGdVbF9nV09fa0JPT0M5YU5jNEtpMDFYdUtzWFM1Mk5VRDNEWW1XbEMyRzdFVmN4cHN3VHhudThRdHYzcUtET3lsYXE1cmNnUXR0MWF5OU8xX05vdDYxRmpKdGQ3cnN1aWpNRHZCM1pUdFZITExN?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Consumo amplía su alerta sobre semillas tóxicas a bolsas de pimienta de El Corte Inglés - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX3RoVndUcnd5ZVdsUUhqakwyWkw2TmlVaFpidmNIRF9NS05qcFFKNEp3bDgxRlZFcmplcUtNS2llZGdVbF9nV09fa0JPT0M5YU5jNEtpMDFYdUtzWFM1Mk5VRDNEWW1XbEMyRzdFVmN4cHN3VHhudThRdHYzcUtET3lsYXE1cmNnUXR0MWF5OU8xX05vdDYxRmpKdGQ3cnN1aWpNRHZCM1pUdFZITExN?oc=5",
-     "vremya": "2026-12-19T08:22Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Asturias, en alerta roja por olas de hasta doce metros - EFE - Agencia de noticias",
@@ -477,26 +498,6 @@
      "zagolovok": "Evacuan a cientos de personas en Rusia tras un ataque ucraniano contra la región fronteriza de Rostov",
      "ssylka": "https://www.20minutos.es/internacional/evacuan-cientos-personas-rusia-tras-un-ataque-ucraniano-contra-region-fronteriza-rostov_7075612_0.html",
      "vremya": "2026-12-19T09:29Z"
-    }
-   ]
-  },
-  {
-   "tema": "Un informe alerta de que la cobertura informativa de la crisis en Ceuta allanó el camino a los \"discursos de odio\" - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-19T08:20Z",
-   "poslednee": "2026-12-19T08:20Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZWVLb1h6cHlNMkwtbE9HMU82aTZJTnRFd2VMOHZEVlZFSnRHRG1jam1iQXJud185QXFOMWpkRG42NEFhUEFjZ0F1RjJ3dDRqaGZ6YWVCc3dUeFRscTdiREdXZWdrS1VKeFUtVWVCWWphVWdiR05YVURiV3pLTktER1Y2QzltQ1F5RS1iSklUVW9kX2l2MnN0N3pHTlBsRGNuOWUwYlpwclpZQXBLeVJ5OWxTVXRXbGRGZ0publhWWUtUNGhvMFVMckMtSXZnQQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Un informe alerta de que la cobertura informativa de la crisis en Ceuta allanó el camino a los \"discursos de odio\" - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZWVLb1h6cHlNMkwtbE9HMU82aTZJTnRFd2VMOHZEVlZFSnRHRG1jam1iQXJud185QXFOMWpkRG42NEFhUEFjZ0F1RjJ3dDRqaGZ6YWVCc3dUeFRscTdiREdXZWdrS1VKeFUtVWVCWWphVWdiR05YVURiV3pLTktER1Y2QzltQ1F5RS1iSklUVW9kX2l2MnN0N3pHTlBsRGNuOWUwYlpwclpZQXBLeVJ5OWxTVXRXbGRGZ0publhWWUtUNGhvMFVMckMtSXZnQQ?oc=5",
-     "vremya": "2026-12-19T08:20Z"
     }
    ]
   }
