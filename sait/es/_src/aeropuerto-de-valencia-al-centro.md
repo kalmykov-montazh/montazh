@@ -1,7 +1,7 @@
 title: Cómo llegar del aeropuerto de Valencia al centro 2026–2027: metro, autobús, taxi o traslado (precios y horarios)
 description: Metro líneas 3 y 5, autobús 150, taxi y traslado con precio cerrado: cuánto tarda, cuánto cuesta y qué elegir al aterrizar en Valencia
 date: 2026-11-22
-updated: 2026-12-05
+updated: 2026-12-19
 kind: guide
 tema: Transporte
 cta: transfer, car_vlc, esim, hotels
@@ -18,13 +18,14 @@ Las líneas 3 y 5 de metro unen el aeropuerto con la ciudad. La estación está 
 - unos 20 minutos hasta el centro
 - paradas cómodas en el centro: Xàtiva (junto a la Estación del Norte) y Colón
 - el billete sencillo desde o hacia el aeropuerto (zonas A + B+) cuesta **4,80 €**, más la tarjeta recargable: 1,10 € la de cartón o unos 2 € la de plástico, así que el primer viaje sale por unos 6–7 €
+- el bono SUMA 10 de zona AB+ cuesta 12,60 € por 10 viajes y sirve en el aeropuerto, mientras que el SUMA 10 de una zona, de 5,40 €, no llega (diciembre de 2026)
 - la Valencia Tourist Card incluye el metro al aeropuerto, te conviene si vas a moverte en transporte público 2–3 días
 
 > El aeropuerto es una zona tarifaria aparte, por eso el billete es más caro que un viaje normal por la ciudad. Comprueba el precio en la máquina de la estación: las tarifas cambian
 
 ## Autobús 150
 
-La línea 150 de Metrobus va del aeropuerto al centro pasando por Mislata, Quart de Poblet y Manises. Es más lenta que el metro, unos 45 minutos, y el billete se compra al conductor.
+La línea 150 de Metrobus va del aeropuerto al centro pasando por Mislata, Quart de Poblet y Manises. Es más lenta que el metro, unos 45 minutos. El billete hasta la ciudad cuesta 4,80 € y se compra al conductor. Entre semana pasa cada 26 minutos aproximadamente. Las guías no coinciden sobre el domingo, y ValenciaMove indica que ese día no hay servicio, así que cuenta con el metro.
 
 ## Taxi
 

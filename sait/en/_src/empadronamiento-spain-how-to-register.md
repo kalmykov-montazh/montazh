@@ -1,6 +1,8 @@
 title: Empadronamiento in Spain: How to Register, Documents and What If the Landlord Refuses
 description: What empadronamiento is, which documents to bring to the town hall, how long the certificate is valid and what to do if your landlord won't let you register
 date: 2026-12-12
+updated: 2026-12-19
+mesto: 2026-12-12
 tema: Documents
 kind: guide
 cta: esim
@@ -50,6 +52,17 @@ This is the most common problem. You rent a room and only the landlord is on the
 
 If you're still looking for a place, see our [guide to renting an apartment in Spain](/en/guides/renting-apartment-in-spain-guide).
 
+## Registering at your parents' or a relative's home
+
+If you live with your parents or another relative, you don't need a rental contract in your own name. The town hall asks for permission from the person who owns or rents the home.
+
+1. Your valid ID and the signed registration form
+2. Written permission from the owner or the main tenant
+3. A copy of that person's ID
+4. Proof of their right to the home, such as the deed, the IBI tax receipt or the rental contract
+
+Details change from town to town. In Alicante every owner of the flat has to sign. In Alcorcón, if other people are already registered at the address, one of those adults has to agree as well. When you register a child, both parents sign the form, and if only one can come, ask the town hall beforehand which document it accepts.
+
 ## The certificate and how long it's valid
 
 After you register you get a certificate. There is a simple one (volante) and an official one (certificado). The simple one is enough for most purposes.
@@ -65,3 +78,20 @@ The law sets no validity period, but offices usually ask for a certificate no ol
 > If you have temporary protection or a regular residence permit, check with your town hall whether the 2-year renewal applies to you. The rules are worded differently in different towns
 
 The certificate is free, and most other paperwork in Spain depends on it
+
+## FAQ
+
+### What do I need for empadronamiento in Spain?
+A valid ID, the town hall's registration form and proof of your address, such as a rental contract or the deed.
+
+### How much does empadronamiento cost?
+In most towns it is free.
+
+### Can I register without a rental contract?
+Yes, with written permission from the owner or the main tenant, a copy of their ID and proof of their right to the home.
+
+### Can I register with only a passport?
+Yes. A non-EU foreigner without a Spanish card registers with a valid passport, and the padrón doesn't depend on your residence status.
+
+### How often do I have to renew it?
+Non-EU foreigners without permanent residence renew every 2 years. Town halls ask EU citizens to confirm their registration every 5 years

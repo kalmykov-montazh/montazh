@@ -1,6 +1,8 @@
-title: Ferry from Valencia to Mallorca, Ibiza and Menorca 2026–2027: companies, crossing times, taking your car
+title: Ferry from Valencia to Ibiza and Mallorca 2026–2027: times and prices
 description: Ferries from Valencia to the Balearic Islands: which companies sail to Mallorca, Ibiza and Menorca, how long the crossing takes, when it is cheaper, travelling with a car or a dog
 date: 2026-12-10
+updated: 2026-12-19
+mesto: 2026-12-10
 tema: Travel
 kind: guide
 cta: ferry, hotels, car
@@ -28,6 +30,28 @@ Prices and timetables differ between companies, and the same date can cost twice
 **Valencia to Mahón (Menorca).** Trasmed runs this route, usually only a couple of times a week. It is a long trip, around 15 hours on average according to booking sites. If you are heading to Menorca, sailing to Palma and continuing from there is sometimes more convenient.
 
 Ferry timetables change with the seasons. There are more sailings in summer and fewer in winter, so check the timetable for your exact date.
+
+## Valencia to Ibiza ferry: how many sailings and from which port
+
+Baleària sails from Valencia to Ibiza about once a day all year. GNV and Trasmed add five or six sailings a week each, so on many days you can choose between two or three ferries. Most of them leave at around 22:00 and reach Ibiza between 3:30 and 5:15 in the morning. According to Ferryhopper, the cheapest one-way fares on this route in December 2026 were about €15.
+
+## Is there a high-speed ferry from Valencia to Mallorca
+
+**No.** Both Baleària and Ferryhopper state that there is no fast ferry between Valencia and Mallorca at the moment, and the quickest conventional sailing takes about 7 hours. The high-speed option goes from Barcelona. Baleària runs a fast ferry from there to Alcúdia, in the north of Mallorca, in around 3 and a half hours, with fares from €74 in summer 2025.
+
+From the Valencia area, getting to Barcelona takes longer than the hours you save at sea. The overnight ferry from Valencia works out simpler, because you sleep on the way.
+
+## Where ferries leave from in Valencia
+
+The port is about 5 km south-east of the centre, and each company uses its own quay. Check the terminal printed on your ticket, because the walk between them is long.
+
+| Company | Quay in the port of Valencia |
+|---|---|
+| Baleària | Moll de la Túria |
+| Trasmed | Muelle de Poniente |
+| GNV | Muelle Perfecto Palacio |
+
+City buses 4, 30 and 95 stop near the port. The closest metro stop is Grau–Canyamelar on line 5, and from there you take a bus or walk. With suitcases at night, a taxi from the centre is easier. If you have a few hours before boarding, leave your bags at one of the points in our guide to [luggage storage in Valencia](/en/guides/luggage-storage-valencia).
 
 ## How much a ticket costs
 
@@ -72,16 +96,22 @@ Anyone arriving in Ibiza at night should choose a place with a 24-hour reception
 
 ## FAQ
 
-**Do I need a passport or ID to board?**
+### How long is the ferry from Valencia to Ibiza?
+About 5 hours on most sailings. Some take longer, so compare the arrival time before you book.
+
+### Which terminal does the ferry from Valencia leave from?
+Baleària uses Moll de la Túria, Trasmed uses Muelle de Poniente and GNV uses Muelle Perfecto Palacio.
+
+### Do I need a passport or ID to board?
 Yes, they check the document you entered when booking. It can be a passport, a national ID card or a Spanish residence card (TIE). The details on the ticket must match the document.
 
-**Can I buy a ticket at the port?**
+### Can I buy a ticket at the port?
 Sometimes, if there are seats left. But port prices are usually higher, and in summer there may be no space at all, especially for cars. Booking online in advance is safer.
 
-**Is there a discount for island residents?**
+### Is there a discount for island residents?
 Yes, but only for people registered as residents of the Balearic Islands. If you live in Valencia you are not eligible.
 
-**What happens if the ferry is cancelled because of the weather?**
-The company normally moves you to the next sailing or refunds you. In winter strong wind can cause this, so avoid planning the ferry right before something important.
+### What happens if the ferry is cancelled because of the weather?
+The company normally moves you to the next sailing or refunds you. In winter strong wind can cause this, so avoid planning the ferry right before something important
 
 > Compare all sailings for your date so you do not overpay. Prices for the same day can be very different between companies

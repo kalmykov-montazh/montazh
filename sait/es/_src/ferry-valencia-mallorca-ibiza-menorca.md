@@ -1,6 +1,8 @@
-title: Ferry de Valencia a Mallorca, Ibiza y Menorca 2026–2027: navieras, duración y cómo llevar el coche
+title: Ferry Valencia–Mallorca e Ibiza 2026–2027: duración, precios y coche
 description: Ferris de Valencia a las Islas Baleares: qué navieras van a Mallorca, Ibiza y Menorca, cuánto dura el trayecto, cuándo es más barato y cómo viajar con coche o con perro
 date: 2026-12-10
+updated: 2026-12-19
+mesto: 2026-12-10
 tema: Viajes
 kind: guide
 cta: ferry, hotels, car
@@ -28,6 +30,28 @@ Los precios y horarios cambian de una naviera a otra, y el mismo día puede cost
 **Valencia – Mahón (Menorca).** Esta ruta la hace Trasmed y normalmente solo un par de veces por semana. Es un viaje largo, de unas 15 horas de media según las webs de reservas. Si vas a Menorca, a veces es más cómodo ir en ferry a Palma y seguir desde allí.
 
 Los horarios de los ferris cambian según la temporada. En verano hay más salidas y en invierno menos, así que revisa el horario de tu fecha concreta.
+
+## Ferry de Valencia a Ibiza: cuántas salidas hay
+
+Baleària sale de Valencia a Ibiza aproximadamente una vez al día todo el año. GNV y Trasmed suman cinco o seis salidas por semana cada una, así que muchos días puedes elegir entre dos o tres ferris. La mayoría zarpa sobre las 22:00 y llega a Ibiza entre las 3:30 y las 5:15. Según Ferryhopper, los billetes de ida más baratos de esta ruta costaban unos 15 € en diciembre de 2026.
+
+## Hay ferry rápido de Valencia a Mallorca
+
+**No.** Tanto Baleària como Ferryhopper indican que ahora mismo no hay ferry de alta velocidad entre Valencia y Mallorca, y el barco convencional más rápido tarda unas 7 horas. El rápido sale de Barcelona. Baleària lo opera hasta Alcúdia, en el norte de Mallorca, en unas 3 horas y media, con billetes desde 74 € en verano de 2025.
+
+Si estás en Valencia, llegar a Barcelona lleva más tiempo del que ahorras en el mar. El ferry nocturno resulta más sencillo porque duermes durante el viaje.
+
+## De qué muelle salen los ferris en Valencia
+
+El puerto está a unos 5 km al sureste del centro y cada naviera usa su propio muelle. Mira la terminal que aparece en tu billete, porque entre una y otra hay un buen paseo.
+
+| Naviera | Muelle en el puerto de Valencia |
+|---|---|
+| Baleària | Moll de la Túria |
+| Trasmed | Muelle de Poniente |
+| GNV | Muelle Perfecto Palacio |
+
+Los autobuses urbanos 4, 30 y 95 paran cerca del puerto. La estación de metro más próxima es Grau–Canyamelar, en la línea 5, y desde allí sigues en autobús o a pie. Con maletas y de noche es más cómodo un taxi desde el centro. Si te sobran unas horas antes de embarcar, deja el equipaje en uno de los puntos de la guía de [consignas en Valencia](/es/guias/consigna-equipaje-valencia).
 
 ## Cuánto cuesta el billete
 
@@ -72,16 +96,22 @@ Quien llega a Ibiza de madrugada debería buscar un alojamiento con recepción 2
 
 ## Preguntas frecuentes
 
-**¿Necesito DNI o pasaporte para embarcar?**
+### ¿Cuánto tarda el ferry de Valencia a Mallorca?
+Entre 7 horas y cuarto y 8 horas y media en la mayoría de las salidas.
+
+### ¿De qué terminal sale el ferry en Valencia?
+Baleària usa el Moll de la Túria, Trasmed el Muelle de Poniente y GNV el Muelle Perfecto Palacio.
+
+### ¿Necesito DNI o pasaporte para embarcar?
 Sí, en el embarque revisan el documento que pusiste al comprar. Puede ser DNI, pasaporte o tarjeta de residencia (TIE). Los datos del billete tienen que coincidir con el documento.
 
-**¿Se puede comprar el billete en el puerto?**
+### ¿Se puede comprar el billete en el puerto?
 A veces sí, si quedan plazas. Pero en el puerto suele ser más caro y en verano puede no haber sitio, sobre todo para coches. Es más seguro comprar online con antelación.
 
-**¿Hay descuento para residentes?**
+### ¿Hay descuento para residentes?
 Sí, pero solo para quienes están empadronados en las Islas Baleares. Si vives en Valencia no te corresponde.
 
-**¿Qué pasa si cancelan el ferry por el tiempo?**
-La naviera normalmente te cambia a la siguiente salida o te devuelve el dinero. En invierno puede pasar con viento fuerte, así que no dejes el ferry justo antes de algo importante.
+### ¿Qué pasa si cancelan el ferry por el tiempo?
+La naviera normalmente te cambia a la siguiente salida o te devuelve el dinero. En invierno puede pasar con viento fuerte, así que no dejes el ferry justo antes de algo importante
 
 > Compara todas las salidas de tu fecha para no pagar de más. El mismo día puede costar muy distinto según la naviera

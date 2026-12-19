@@ -1,6 +1,8 @@
-title: Empadronamiento: cómo hacerlo, qué documentos llevar y qué pasa si el casero no quiere
+title: Qué necesito para empadronarme: documentos y pasos 2026–2027
 description: Para qué sirve el empadronamiento, qué documentos llevar al ayuntamiento, cuánto vale el certificado y qué hacer si el casero no te deja empadronarte
 date: 2026-12-12
+updated: 2026-12-19
+mesto: 2026-12-12
 tema: Documentos
 kind: guide
 cta: esim
@@ -26,7 +28,7 @@ El empadronamiento no depende de tu situación administrativa. Lo hacen los turi
 
 > El tiempo de padrón trabaja a tu favor. Para el arraigo se cuentan los años desde la fecha del primer empadronamiento, así que conviene empadronarse cuanto antes, aunque todavía no pienses pedir la residencia
 
-## Qué documentos llevar
+## Qué se necesita para empadronarse en un ayuntamiento
 
 La lista cambia un poco de un ayuntamiento a otro, pero la base es la misma en todos:
 
@@ -48,6 +50,19 @@ Es el problema más habitual. Alquilas una habitación y en el contrato solo fig
 
 > Pregunta si podrás empadronarte antes de pagar la fianza. Después es mucho más difícil negociarlo. Más consejos para alquilar en la [guía completa para alquilar piso en España](/es/guias/alquilar-piso-en-espana-guia-completa)
 
+## Qué necesito para empadronarme en casa de mis padres o de un familiar
+
+Si vives en casa de tus padres, no hace falta un contrato de alquiler a tu nombre. El ayuntamiento te pedirá una autorización de la persona que tiene derecho sobre la vivienda.
+
+1. Tu documento de identidad en vigor y la hoja de inscripción firmada
+2. La autorización escrita de tus padres, si son los propietarios o los titulares del alquiler
+3. Una copia del documento de identidad de quien autoriza
+4. La prueba de que la vivienda es suya o la tienen alquilada, como la escritura, el recibo del IBI o el contrato
+
+Los detalles cambian de una ciudad a otra. En Alicante tienen que autorizar todos los propietarios de la vivienda. En Alcorcón, si ya hay personas empadronadas en la casa, te piden además la autorización de un adulto que figure en esa inscripción. En Zaragoza el propietario firma un formulario propio, el M005.
+
+Cuando se empadrona a un menor, la hoja la firman los dos progenitores. Si solo puede ir uno, pregunta antes en tu ayuntamiento qué documento acepta, porque puede pedir el consentimiento del otro, una declaración responsable o la resolución de custodia.
+
 ## El certificado de empadronamiento y cuánto dura
 
 Cuando te empadronas, te dan un certificado. Puede ser un volante (el sencillo) o un certificado (el oficial). Para la mayoría de los trámites basta con el volante.
@@ -63,3 +78,23 @@ La ley no fija un plazo de validez, pero las administraciones suelen pedir que n
 > Si tienes protección temporal o una autorización de residencia normal, pregunta en tu ayuntamiento si te afecta la renovación cada 2 años. Los criterios cambian de una ciudad a otra
 
 El empadronamiento es un papel gratuito que abre la puerta a casi todos los demás. Cuanto antes lo tengas, menos sorpresas habrá luego con el colegio, el médico y el resto de papeleos
+
+## Preguntas frecuentes
+
+### ¿Qué necesito para empadronarme?
+Un documento de identidad en vigor, la hoja de inscripción del ayuntamiento y una prueba de que vives allí, como el contrato de alquiler o la escritura.
+
+### ¿Cuánto cuesta empadronarse?
+En la mayoría de los ayuntamientos el trámite es gratis.
+
+### ¿Puedo empadronarme sin contrato de alquiler?
+Sí, con la autorización escrita del propietario o del inquilino principal, una copia de su documento y la prueba de su derecho sobre la vivienda.
+
+### ¿Puedo empadronarme en casa de mis padres si ya no vivo allí?
+No corresponde, porque el padrón recoge la dirección donde vives de verdad. El ayuntamiento puede comprobarlo.
+
+### ¿Puede empadronarse un extranjero sin permiso de residencia?
+Sí. Basta con un pasaporte en vigor y la prueba del domicilio, porque el padrón no depende de la situación administrativa.
+
+### ¿Cada cuánto hay que renovar el empadronamiento?
+Los extranjeros no comunitarios sin residencia permanente lo renuevan cada 2 años. A los ciudadanos de la UE el ayuntamiento les pide una confirmación cada 5 años

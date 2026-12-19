@@ -1,7 +1,7 @@
 title: Valencia Airport to the city centre 2026–2027: metro, bus, taxi or private transfer (prices and times)
 description: Metro lines 3 and 5, bus 150, taxis and fixed-price transfers — how long each takes, what it costs and which one to choose when you land in Valencia
 date: 2026-11-22
-updated: 2026-12-05
+updated: 2026-12-19
 kind: guide
 tema: Transport
 cta: transfer, car_vlc, esim, hotels
@@ -18,13 +18,14 @@ Metro lines 3 and 5 run from the airport into the city. The station is on the lo
 - about 20 minutes to the centre
 - handy stops in the centre: Xàtiva (next to the Nord railway station) and Colón
 - a single ticket to or from the airport (zones A + B+) costs **€4.80**, plus the rechargeable card itself: €1.10 for the paper one or around €2 for the plastic one, so your first ride is about €6–7
+- a SUMA 10 pass for zone AB+ costs €12.60 for 10 rides and works at the airport, while the one-zone SUMA 10 for €5.40 does not (December 2026)
 - the Valencia Tourist Card includes the airport metro, worth a look if you plan to use public transport for 2–3 days
 
 > The airport is a separate fare zone, so the ticket costs more than a normal city ride. Check the price at the ticket machine — fares change
 
 ## Bus 150
 
-Metrobus line 150 goes from the airport to the centre via Mislata, Quart de Poblet and Manises. It is slower than the metro, about 45 minutes, and you can buy the ticket from the driver.
+Metrobus line 150 goes from the airport to the centre via Mislata, Quart de Poblet and Manises. It is slower than the metro, about 45 minutes. The ticket to the city costs €4.80 and you buy it from the driver. Buses run roughly every 26 minutes on weekdays. Guides disagree about Sundays, and the ValenciaMove guide says there is no Sunday service, so plan on the metro that day.
 
 ## Taxi
 
