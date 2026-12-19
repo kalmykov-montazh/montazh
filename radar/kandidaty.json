@@ -1,16 +1,44 @@
 {
- "obnovleno": "2026-12-19T12:30Z",
+ "obnovleno": "2026-12-19T12:50Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 13 свежих",
-  "RTVE: 0 подходящих из 54 свежих",
+  "EFE: 1 подходящих из 14 свежих",
+  "RTVE: 1 подходящих из 61 свежих",
   "El País: 0 подходящих из 3 свежих",
-  "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 8 подходящих из 30 свежих",
-  "Europa Press: 4 подходящих из 7 свежих",
+  "El Mundo: 1 подходящих из 4 свежих",
+  "20minutos: 7 подходящих из 33 свежих",
+  "Europa Press: 4 подходящих из 5 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con olas de hasta 12 metros - RTVE.es",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-19T10:38Z",
+   "poslednee": "2026-12-19T12:37Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/borrasca-diane-llega-con-lluvias-nieve-fuertes-vientos-olas-10-metros_7075637_0.html",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La borrasca Diane llega con lluvias, nieve, fuertes vientos y olas de 10 metros",
+     "ssylka": "https://www.20minutos.es/nacional/borrasca-diane-llega-con-lluvias-nieve-fuertes-vientos-olas-10-metros_7075637_0.html",
+     "vremya": "2026-12-19T10:38Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con olas de hasta 12 metros - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
+     "vremya": "2026-12-19T12:37Z"
+    }
+   ]
+  },
   {
    "tema": "Ciberataque a Renfe: estos son los datos de los clientes que han resultado afectados",
    "izdaniy": 2,
@@ -68,58 +96,56 @@
    ]
   },
   {
-   "tema": "Asturias, en alerta roja por olas de hasta doce metros y Emergencias enviará un ES-Alert - EFE - Agencia de noticias",
-   "izdaniy": 2,
+   "tema": "ERC defiende que el Gobierno en funciones indulte al exfiscal: «Fue una condena política» - EFE - Agencia de noticias",
+   "izdaniy": 1,
    "izdaniya": [
-    "20minutos",
     "EFE"
    ],
-   "pervoe": "2026-12-19T06:49Z",
-   "poslednee": "2026-12-19T08:48Z",
+   "pervoe": "2026-12-19T08:41Z",
+   "poslednee": "2026-12-19T12:45Z",
    "ssylki": [
-    "https://www.20minutos.es/nacional/redsys-renfe-aena-hacienda-ola-ciberataques-espana-solo-una-semana-pone-alerta-empresas-organismos_7075499_0.html",
-    "https://www.20minutos.es/nacional/redsys-renfe-aena-hacienda-ola-ciberataques-espana-solo-una-semana-pone-alerta-empresas-organismos_7075499_0.html",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdm5kaC15RzJCbWpjbGVHV0Z5NjNrZmxKX1RvbmZhemhlZDgybHlyY3ZXT0ZySnVYVHBlUUpIT015eVRPajBwTW84WjhKSFdJTFFfMkl1YUViSy16U2lJMHhsS2Jmak9WYlBETFJoRXpkQVBpUUR1TFlrTnBQbEt5OUlXMGZjUWJFWi1fdQ?oc=5",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX3RoVndUcnd5ZVdsUUhqakwyWkw2TmlVaFpidmNIRF9NS05qcFFKNEp3bDgxRlZFcmplcUtNS2llZGdVbF9nV09fa0JPT0M5YU5jNEtpMDFYdUtzWFM1Mk5VRDNEWW1XbEMyRzdFVmN4cHN3VHhudThRdHYzcUtET3lsYXE1cmNnUXR0MWF5OU8xX05vdDYxRmpKdGQ3cnN1aWpNRHZCM1pUdFZITExN?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5"
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5La2NyMEp5YUVWZGdhLWEtYW5nU041UjRaVGV6VTdrUTZlQlc2Tlhia2c3NVc5WGd3MVdPSmQzaHVZZnRqX3Bnd2dhSnYxR3oyNndBZWVYNEI1NjNZM0E2N1ZSbDRtZDNlLTZRbjRVcFE?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zZHJPYkZ6cTJjd245bHpmc3lYMmlCQWpra25WWUp2Vkt4bEZsTVdjYl9VM25OV3FFWWNUcjhObHBTbG9tcFgzR0ltcTBlb2Z1ZGt6WUwtXzdwUFNYTFlrODBfOHJqMDk0SnlYSnNydlBnTjB1THlqUzFVR0ViSGM?oc=5",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zUHk1UEhKODNxTmotd3c4RVUxaC16Szl6TGlPalYwTkdGU1VLa2t5VlNXTVl0TWVybEpTR01JTzN3SjZ5dGpCWlVIUFdXYjREYXQzTDkyWnFyRHU4M3hOcjBPTWRGSHFLb0JxQlk4WmN2Y0dvYkNDX3VPVDg?oc=5"
    ],
    "zametki": [
     {
-     "izd": "20minutos",
-     "zagolovok": "La ola de ciberataques en España en solo una semana pone en alerta a empresas y organismos",
-     "ssylka": "https://www.20minutos.es/nacional/redsys-renfe-aena-hacienda-ola-ciberataques-espana-solo-una-semana-pone-alerta-empresas-organismos_7075499_0.html",
-     "vremya": "2026-12-19T06:49Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "De Redsys a Renfe, Aena o Hacienda: la ola de ciberataques en España en solo una semana pone en alerta a empresas y organismos",
-     "ssylka": "https://www.20minutos.es/nacional/redsys-renfe-aena-hacienda-ola-ciberataques-espana-solo-una-semana-pone-alerta-empresas-organismos_7075499_0.html",
-     "vremya": "2026-12-19T06:49Z"
+     "izd": "EFE",
+     "zagolovok": "Israel mata a otros dos palestinos en Gaza, son al menos 40 desde el Gobierno de Eisenkot - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5La2NyMEp5YUVWZGdhLWEtYW5nU041UjRaVGV6VTdrUTZlQlc2Tlhia2c3NVc5WGd3MVdPSmQzaHVZZnRqX3Bnd2dhSnYxR3oyNndBZWVYNEI1NjNZM0E2N1ZSbDRtZDNlLTZRbjRVcFE?oc=5",
+     "vremya": "2026-12-19T08:41Z"
     },
     {
      "izd": "EFE",
-     "zagolovok": "Una oleada de ciberataques golpea a empresas españolas, entre ellas Renfe, Aena o La Liga - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdm5kaC15RzJCbWpjbGVHV0Z5NjNrZmxKX1RvbmZhemhlZDgybHlyY3ZXT0ZySnVYVHBlUUpIT015eVRPajBwTW84WjhKSFdJTFFfMkl1YUViSy16U2lJMHhsS2Jmak9WYlBETFJoRXpkQVBpUUR1TFlrTnBQbEt5OUlXMGZjUWJFWi1fdQ?oc=5",
-     "vremya": "2026-12-19T07:05Z"
+     "zagolovok": "Extremadura un año después del 21D: larga negociación PP-Vox y gobierno sin sobresaltos - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zZHJPYkZ6cTJjd245bHpmc3lYMmlCQWpra25WWUp2Vkt4bEZsTVdjYl9VM25OV3FFWWNUcjhObHBTbG9tcFgzR0ltcTBlb2Z1ZGt6WUwtXzdwUFNYTFlrODBfOHJqMDk0SnlYSnNydlBnTjB1THlqUzFVR0ViSGM?oc=5",
+     "vremya": "2026-12-19T10:34Z"
     },
     {
      "izd": "EFE",
-     "zagolovok": "Consumo amplía su alerta sobre semillas tóxicas a bolsas de pimienta de El Corte Inglés - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX3RoVndUcnd5ZVdsUUhqakwyWkw2TmlVaFpidmNIRF9NS05qcFFKNEp3bDgxRlZFcmplcUtNS2llZGdVbF9nV09fa0JPT0M5YU5jNEtpMDFYdUtzWFM1Mk5VRDNEWW1XbEMyRzdFVmN4cHN3VHhudThRdHYzcUtET3lsYXE1cmNnUXR0MWF5OU8xX05vdDYxRmpKdGQ3cnN1aWpNRHZCM1pUdFZITExN?oc=5",
-     "vremya": "2026-12-19T08:22Z"
-    },
+     "zagolovok": "ERC defiende que el Gobierno en funciones indulte al exfiscal: «Fue una condena política» - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zUHk1UEhKODNxTmotd3c4RVUxaC16Szl6TGlPalYwTkdGU1VLa2t5VlNXTVl0TWVybEpTR01JTzN3SjZ5dGpCWlVIUFdXYjREYXQzTDkyWnFyRHU4M3hOcjBPTWRGSHFLb0JxQlk4WmN2Y0dvYkNDX3VPVDg?oc=5",
+     "vremya": "2026-12-19T12:45Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Operación Navidad de la DGT arranca con nuevas normas y... sin helicópteros en el aire",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-19T12:30Z",
+   "poslednee": "2026-12-19T12:30Z",
+   "ssylki": [
+    "https://www.elmundo.es/motor/2026/12/19/6b26751ae85ece92388b4596.html"
+   ],
+   "zametki": [
     {
-     "izd": "EFE",
-     "zagolovok": "Asturias, en alerta roja por olas de hasta doce metros - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5",
-     "vremya": "2026-12-19T08:42Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Asturias, en alerta roja por olas de hasta doce metros y Emergencias enviará un ES-Alert - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5",
-     "vremya": "2026-12-19T08:48Z"
+     "izd": "El Mundo",
+     "zagolovok": "La Operación Navidad de la DGT arranca con nuevas normas y... sin helicópteros en el aire",
+     "ssylka": "https://www.elmundo.es/motor/2026/12/19/6b26751ae85ece92388b4596.html",
+     "vremya": "2026-12-19T12:30Z"
     }
    ]
   },
@@ -278,53 +304,6 @@
    ]
   },
   {
-   "tema": "La borrasca Diane llega con lluvias, nieve, fuertes vientos y olas de 10 metros",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-19T10:38Z",
-   "poslednee": "2026-12-19T10:38Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/borrasca-diane-llega-con-lluvias-nieve-fuertes-vientos-olas-10-metros_7075637_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La borrasca Diane llega con lluvias, nieve, fuertes vientos y olas de 10 metros",
-     "ssylka": "https://www.20minutos.es/nacional/borrasca-diane-llega-con-lluvias-nieve-fuertes-vientos-olas-10-metros_7075637_0.html",
-     "vremya": "2026-12-19T10:38Z"
-    }
-   ]
-  },
-  {
-   "tema": "Extremadura un año después del 21D: larga negociación PP-Vox y gobierno sin sobresaltos - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-19T08:41Z",
-   "poslednee": "2026-12-19T10:34Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5La2NyMEp5YUVWZGdhLWEtYW5nU041UjRaVGV6VTdrUTZlQlc2Tlhia2c3NVc5WGd3MVdPSmQzaHVZZnRqX3Bnd2dhSnYxR3oyNndBZWVYNEI1NjNZM0E2N1ZSbDRtZDNlLTZRbjRVcFE?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zZHJPYkZ6cTJjd245bHpmc3lYMmlCQWpra25WWUp2Vkt4bEZsTVdjYl9VM25OV3FFWWNUcjhObHBTbG9tcFgzR0ltcTBlb2Z1ZGt6WUwtXzdwUFNYTFlrODBfOHJqMDk0SnlYSnNydlBnTjB1THlqUzFVR0ViSGM?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Israel mata a otros dos palestinos en Gaza, son al menos 40 desde el Gobierno de Eisenkot - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5La2NyMEp5YUVWZGdhLWEtYW5nU041UjRaVGV6VTdrUTZlQlc2Tlhia2c3NVc5WGd3MVdPSmQzaHVZZnRqX3Bnd2dhSnYxR3oyNndBZWVYNEI1NjNZM0E2N1ZSbDRtZDNlLTZRbjRVcFE?oc=5",
-     "vremya": "2026-12-19T08:41Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Extremadura un año después del 21D: larga negociación PP-Vox y gobierno sin sobresaltos - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zZHJPYkZ6cTJjd245bHpmc3lYMmlCQWpra25WWUp2Vkt4bEZsTVdjYl9VM25OV3FFWWNUcjhObHBTbG9tcFgzR0ltcTBlb2Z1ZGt6WUwtXzdwUFNYTFlrODBfOHJqMDk0SnlYSnNydlBnTjB1THlqUzFVR0ViSGM?oc=5",
-     "vremya": "2026-12-19T10:34Z"
-    }
-   ]
-  },
-  {
    "tema": "La respuesta social desplegada tras la dana de 2024 movilizó 5 millones de euros y llegó a 78 municipios",
    "izdaniy": 1,
    "izdaniya": [
@@ -361,6 +340,40 @@
      "zagolovok": "El precio de la luz se desploma este sábado un 73,5% hasta los 46,11 euros por MWh",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/precio-luz-se-desploma-este-sabado-un-73-5-hasta-los-46-11-euros-por-mwh_7075621_0.html",
      "vremya": "2026-12-19T09:40Z"
+    }
+   ]
+  },
+  {
+   "tema": "Asturias, en alerta roja por olas de hasta doce metros y Emergencias enviará un ES-Alert - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-19T08:22Z",
+   "poslednee": "2026-12-19T08:48Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX3RoVndUcnd5ZVdsUUhqakwyWkw2TmlVaFpidmNIRF9NS05qcFFKNEp3bDgxRlZFcmplcUtNS2llZGdVbF9nV09fa0JPT0M5YU5jNEtpMDFYdUtzWFM1Mk5VRDNEWW1XbEMyRzdFVmN4cHN3VHhudThRdHYzcUtET3lsYXE1cmNnUXR0MWF5OU8xX05vdDYxRmpKdGQ3cnN1aWpNRHZCM1pUdFZITExN?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Consumo amplía su alerta sobre semillas tóxicas a bolsas de pimienta de El Corte Inglés - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX3RoVndUcnd5ZVdsUUhqakwyWkw2TmlVaFpidmNIRF9NS05qcFFKNEp3bDgxRlZFcmplcUtNS2llZGdVbF9nV09fa0JPT0M5YU5jNEtpMDFYdUtzWFM1Mk5VRDNEWW1XbEMyRzdFVmN4cHN3VHhudThRdHYzcUtET3lsYXE1cmNnUXR0MWF5OU8xX05vdDYxRmpKdGQ3cnN1aWpNRHZCM1pUdFZITExN?oc=5",
+     "vremya": "2026-12-19T08:22Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Asturias, en alerta roja por olas de hasta doce metros - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5",
+     "vremya": "2026-12-19T08:42Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Asturias, en alerta roja por olas de hasta doce metros y Emergencias enviará un ES-Alert - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0pnM3Nha2cxLWlTOGItU1FQOG1vV1ppbkFYbk5qaGhhMDAtN3ZKOTZMdTFjQWsycmF4dk1IT0NZZkpZVDdRWnpScFQ2ck5LbUZ0N002Z0dqdG1QTnphbVR4Q19reEF4eVRsMg?oc=5",
+     "vremya": "2026-12-19T08:48Z"
     }
    ]
   },
@@ -445,49 +458,22 @@
    ]
   },
   {
-   "tema": "La Aemet adelanta el tiempo que hará en Nochebuena y Navidad: \"No será especialmente frío\"",
+   "tema": "Una oleada de ciberataques golpea a empresas españolas, entre ellas Renfe, Aena o La Liga - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
-    "20minutos"
+    "EFE"
    ],
-   "pervoe": "2026-12-19T06:50Z",
-   "poslednee": "2026-12-19T06:50Z",
+   "pervoe": "2026-12-19T07:05Z",
+   "poslednee": "2026-12-19T07:05Z",
    "ssylki": [
-    "https://www.20minutos.es/nacional/aemet-adelanta-tiempo-nochebuena-navidad_7075515_0.html"
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdm5kaC15RzJCbWpjbGVHV0Z5NjNrZmxKX1RvbmZhemhlZDgybHlyY3ZXT0ZySnVYVHBlUUpIT015eVRPajBwTW84WjhKSFdJTFFfMkl1YUViSy16U2lJMHhsS2Jmak9WYlBETFJoRXpkQVBpUUR1TFlrTnBQbEt5OUlXMGZjUWJFWi1fdQ?oc=5"
    ],
    "zametki": [
     {
-     "izd": "20minutos",
-     "zagolovok": "La Aemet adelanta el tiempo que hará en Nochebuena y Navidad: \"No será especialmente frío\"",
-     "ssylka": "https://www.20minutos.es/nacional/aemet-adelanta-tiempo-nochebuena-navidad_7075515_0.html",
-     "vremya": "2026-12-19T06:50Z"
-    }
-   ]
-  },
-  {
-   "tema": "El consulado de México, investigado por la Ley de Nietos, recibió 117.226 solicitudes de nacionalidad antes de las elecciones del 29-N",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-19T06:43Z",
-   "poslednee": "2026-12-19T06:43Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/consulado-mexico-investigando-ley-nietos-recibio-solicitudes-nacionalidad-antes-elecciones-29n_7075420_0.html",
-    "https://www.20minutos.es/nacional/consulado-mexico-investigando-ley-nietos-recibio-solicitudes-nacionalidad-antes-elecciones-29n_7075420_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El consulado de México, investigado por la Ley de Nietos, recibió 117.226 solicitudes de nacionalidad antes de las elecciones",
-     "ssylka": "https://www.20minutos.es/nacional/consulado-mexico-investigando-ley-nietos-recibio-solicitudes-nacionalidad-antes-elecciones-29n_7075420_0.html",
-     "vremya": "2026-12-19T06:43Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El consulado de México, investigado por la Ley de Nietos, recibió 117.226 solicitudes de nacionalidad antes de las elecciones del 29-N",
-     "ssylka": "https://www.20minutos.es/nacional/consulado-mexico-investigando-ley-nietos-recibio-solicitudes-nacionalidad-antes-elecciones-29n_7075420_0.html",
-     "vremya": "2026-12-19T06:43Z"
+     "izd": "EFE",
+     "zagolovok": "Una oleada de ciberataques golpea a empresas españolas, entre ellas Renfe, Aena o La Liga - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdm5kaC15RzJCbWpjbGVHV0Z5NjNrZmxKX1RvbmZhemhlZDgybHlyY3ZXT0ZySnVYVHBlUUpIT015eVRPajBwTW84WjhKSFdJTFFfMkl1YUViSy16U2lJMHhsS2Jmak9WYlBETFJoRXpkQVBpUUR1TFlrTnBQbEt5OUlXMGZjUWJFWi1fdQ?oc=5",
+     "vremya": "2026-12-19T07:05Z"
     }
    ]
   }
