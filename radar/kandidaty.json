@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-19T17:53Z",
+ "obnovleno": "2026-12-19T18:13Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 14 свежих",
-  "RTVE: 3 подходящих из 62 свежих",
+  "EFE: 2 подходящих из 12 свежих",
+  "RTVE: 2 подходящих из 69 свежих",
   "El País: 1 подходящих из 4 свежих",
-  "El Mundo: 0 подходящих из 9 свежих",
-  "20minutos: 7 подходящих из 22 свежих",
-  "Europa Press: 0 подходящих из 3 свежих",
+  "El Mundo: 0 подходящих из 8 свежих",
+  "20minutos: 4 подходящих из 18 свежих",
+  "Europa Press: 0 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -432,93 +432,6 @@
      "zagolovok": "Fedea advierte del creciente desequilibrio financiero del sistema de pensiones - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYk1TVWhRNTBCSGtKc20ybC0zSXRmbDBrV183dlRVNXBodFdkcmx0NVZCd0J4dmFiVG5wMC1CdDZhazFjOThCMHp0bEZpX25tSVZsTHlaNmhINlF5c1dQM0lydlRJdDNCczluc1FGTkdlQVpoWEJhRkx6a3BybzZzTlBwYUVXanh1VFJJa0FoXzdDeHUzdkJpSjVYaHF5LXIxUFVNMlFEeVBMUEVwa21NLUhyTkdhNS1tT05oV0hjb09Xa1ZzSUtXTjgydk54X2ZTWXNlanRUdzZ0Y29QeGpPVTB2Y2EwNTExTHNXZw?oc=5",
      "vremya": "2026-12-19T12:25Z"
-    }
-   ]
-  },
-  {
-   "tema": "Más de 2.000 aspirantes se examinan para optar a 144 plazas en los centros de gestión de Renfe",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-19T12:11Z",
-   "poslednee": "2026-12-19T12:11Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/mas-2-000-aspirantes-se-examinan-para-optar-144-plazas-los-centros-gestion-renfe_7075672_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Más de 2.000 aspirantes se examinan para optar a 144 plazas en los centros de gestión de Renfe",
-     "ssylka": "https://www.20minutos.es/nacional/mas-2-000-aspirantes-se-examinan-para-optar-144-plazas-los-centros-gestion-renfe_7075672_0.html",
-     "vremya": "2026-12-19T12:11Z"
-    }
-   ]
-  },
-  {
-   "tema": "Las viviendas heredadas rozan un nuevo récord histórico",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-19T12:05Z",
-   "poslednee": "2026-12-19T12:05Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-viviendas-heredadas-rozan-un-nuevo-record-historico_7075668_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Las viviendas heredadas rozan un nuevo récord histórico",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-viviendas-heredadas-rozan-un-nuevo-record-historico_7075668_0.html",
-     "vremya": "2026-12-19T12:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "Feijóo, Rajoy y Almeida ayudan a Rueda a resolver el \"misterio del Botafumeiro\" en el vídeo navideño del PP gallego",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-19T12:01Z",
-   "poslednee": "2026-12-19T12:01Z",
-   "ssylki": [
-    "https://www.20minutos.es/galicia/feijoo-rajoy-almeida-ayudan-rueda-resolver-misterio-botafumeiro-video-navideno-pp-gallego_7075663_0.html",
-    "https://www.20minutos.es/galicia/feijoo-rajoy-almeida-ayudan-rueda-resolver-misterio-botafumeiro-video-navideno-pp-gallego_7075663_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Feijóo, Rajoy y Almeida ayudan a Rueda a resolver el \"misterio del Botafumeiro\" en el vídeo del PP gallego",
-     "ssylka": "https://www.20minutos.es/galicia/feijoo-rajoy-almeida-ayudan-rueda-resolver-misterio-botafumeiro-video-navideno-pp-gallego_7075663_0.html",
-     "vremya": "2026-12-19T12:01Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Feijóo, Rajoy y Almeida ayudan a Rueda a resolver el \"misterio del Botafumeiro\" en el vídeo navideño del PP gallego",
-     "ssylka": "https://www.20minutos.es/galicia/feijoo-rajoy-almeida-ayudan-rueda-resolver-misterio-botafumeiro-video-navideno-pp-gallego_7075663_0.html",
-     "vremya": "2026-12-19T12:01Z"
-    }
-   ]
-  },
-  {
-   "tema": "Un militar de Vox y dos jóvenes de PSOE y Vox dirigirán el primer Pleno del Congreso de la nueva legislatura",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-19T11:59Z",
-   "poslednee": "2026-12-19T11:59Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-psoe-vox-dirigiran-primer-pleno-congreso-nueva-legislatura-20261219125955.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Un militar de Vox y dos jóvenes de PSOE y Vox dirigirán el primer Pleno del Congreso de la nueva legislatura",
-     "ssylka": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-psoe-vox-dirigiran-primer-pleno-congreso-nueva-legislatura-20261219125955.html",
-     "vremya": "2026-12-19T11:59Z"
     }
    ]
   }
