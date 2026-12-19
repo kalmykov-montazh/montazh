@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-19T20:35Z",
+ "obnovleno": "2026-12-19T20:55Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 4 свежих",
-  "RTVE: 0 подходящих из 58 свежих",
-  "El País: 0 подходящих из 7 свежих",
-  "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 3 подходящих из 16 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "EFE: 0 подходящих из 6 свежих",
+  "RTVE: 0 подходящих из 61 свежих",
+  "El País: 0 подходящих из 8 свежих",
+  "El Mundo: 0 подходящих из 3 свежих",
+  "20minutos: 3 подходящих из 20 свежих",
+  "Europa Press: 0 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -18,20 +18,13 @@
     "20minutos",
     "EFE"
    ],
-   "pervoe": "2026-12-19T14:48Z",
+   "pervoe": "2026-12-19T16:52Z",
    "poslednee": "2026-12-19T17:12Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE81a0Jubk5BQ0lLUjFTRTZoVmh3cGl0REtxRUhoRUlSSUhMdko5M005aEtWeDU3SnRYOC1pT1lUbWNuVEZWdERnTkF1QThtNVAxLXluaGRzdDM2UGV3a01Mbnp3UTBtXzVDMmtBOHFRc1NPRk5YSmpj?oc=5",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTjdqRjkwUzRxc3IxQXFGdzlOQ0tSNFZXbHJVLXRYdGVmZkFaR0RVbDhCV2dSY0dJSlRjSWdKbTVYVDQ1emNudmV0YWdEdllFVlJpRmlxZmFkY0thejhLQWNsU3FDYjRnSGphYURmT2xuLWF3TVBzT2JDZGpTMVZwYmVQa0ZRY08tSFE?oc=5",
     "https://www.20minutos.es/internacional/una-ong-marroqui-cifra-mas-1-000-los-migrantes-retornados-desde-ceuta-tras-las-elecciones-espana_7075726_0.html"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Un nuevo grupo rebelde desafía las elecciones de Sudán del Sur y llama a un levantamiento nacional - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81a0Jubk5BQ0lLUjFTRTZoVmh3cGl0REtxRUhoRUlSSUhMdko5M005aEtWeDU3SnRYOC1pT1lUbWNuVEZWdERnTkF1QThtNVAxLXluaGRzdDM2UGV3a01Mbnp3UTBtXzVDMmtBOHFRc1NPRk5YSmpj?oc=5",
-     "vremya": "2026-12-19T14:48Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "ONG marroquí cifra en más de 1.000 los retornados de Ceuta tras las elecciones en España - EFE - Agencia de noticias",
@@ -151,7 +144,7 @@
    ]
   },
   {
-   "tema": "Comprobar Bonoloto: resultados de hoy, sábado 19 de diciembre de 2026",
+   "tema": "Comprobar Bonoloto: resultados del sábado 19 de diciembre de 2026",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -159,12 +152,19 @@
    "pervoe": "2026-12-19T19:00Z",
    "poslednee": "2026-12-19T19:00Z",
    "ssylki": [
+    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-sabado-19-diciembre-2026_7075748_0.html",
     "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-sabado-19-diciembre-2026_7075748_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "Comprobar Bonoloto: resultados de hoy, sábado 19 de diciembre de 2026",
+     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-sabado-19-diciembre-2026_7075748_0.html",
+     "vremya": "2026-12-19T19:00Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Comprobar Bonoloto: resultados del sábado 19 de diciembre de 2026",
      "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-sabado-19-diciembre-2026_7075748_0.html",
      "vremya": "2026-12-19T19:00Z"
     }
