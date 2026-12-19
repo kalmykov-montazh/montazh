@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-19T10:29Z",
+ "obnovleno": "2026-12-19T10:49Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 17 свежих",
-  "RTVE: 0 подходящих из 50 свежих",
-  "El País: 0 подходящих из 6 свежих",
-  "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 3 подходящих из 18 свежих",
-  "Europa Press: 1 подходящих из 7 свежих",
+  "EFE: 2 подходящих из 16 свежих",
+  "RTVE: 0 подходящих из 57 свежих",
+  "El País: 0 подходящих из 7 свежих",
+  "El Mundo: 0 подходящих из 4 свежих",
+  "20minutos: 6 подходящих из 25 свежих",
+  "Europa Press: 1 подходящих из 6 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
@@ -124,6 +124,53 @@
    ]
   },
   {
+   "tema": "La borrasca Diane llega con lluvias, nieve, fuertes vientos y olas de 10 metros",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-19T10:38Z",
+   "poslednee": "2026-12-19T10:38Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/borrasca-diane-llega-con-lluvias-nieve-fuertes-vientos-olas-10-metros_7075637_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La borrasca Diane llega con lluvias, nieve, fuertes vientos y olas de 10 metros",
+     "ssylka": "https://www.20minutos.es/nacional/borrasca-diane-llega-con-lluvias-nieve-fuertes-vientos-olas-10-metros_7075637_0.html",
+     "vremya": "2026-12-19T10:38Z"
+    }
+   ]
+  },
+  {
+   "tema": "Extremadura un año después del 21D: larga negociación PP-Vox y gobierno sin sobresaltos - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-19T08:41Z",
+   "poslednee": "2026-12-19T10:34Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5La2NyMEp5YUVWZGdhLWEtYW5nU041UjRaVGV6VTdrUTZlQlc2Tlhia2c3NVc5WGd3MVdPSmQzaHVZZnRqX3Bnd2dhSnYxR3oyNndBZWVYNEI1NjNZM0E2N1ZSbDRtZDNlLTZRbjRVcFE?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zZHJPYkZ6cTJjd245bHpmc3lYMmlCQWpra25WWUp2Vkt4bEZsTVdjYl9VM25OV3FFWWNUcjhObHBTbG9tcFgzR0ltcTBlb2Z1ZGt6WUwtXzdwUFNYTFlrODBfOHJqMDk0SnlYSnNydlBnTjB1THlqUzFVR0ViSGM?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Israel mata a otros dos palestinos en Gaza, son al menos 40 desde el Gobierno de Eisenkot - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5La2NyMEp5YUVWZGdhLWEtYW5nU041UjRaVGV6VTdrUTZlQlc2Tlhia2c3NVc5WGd3MVdPSmQzaHVZZnRqX3Bnd2dhSnYxR3oyNndBZWVYNEI1NjNZM0E2N1ZSbDRtZDNlLTZRbjRVcFE?oc=5",
+     "vremya": "2026-12-19T08:41Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Extremadura un año después del 21D: larga negociación PP-Vox y gobierno sin sobresaltos - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zZHJPYkZ6cTJjd245bHpmc3lYMmlCQWpra25WWUp2Vkt4bEZsTVdjYl9VM25OV3FFWWNUcjhObHBTbG9tcFgzR0ltcTBlb2Z1ZGt6WUwtXzdwUFNYTFlrODBfOHJqMDk0SnlYSnNydlBnTjB1THlqUzFVR0ViSGM?oc=5",
+     "vremya": "2026-12-19T10:34Z"
+    }
+   ]
+  },
+  {
    "tema": "La respuesta social desplegada tras la dana de 2024 movilizó 5 millones de euros y llegó a 78 municipios",
    "izdaniy": 1,
    "izdaniya": [
@@ -160,26 +207,6 @@
      "zagolovok": "El precio de la luz se desploma este sábado un 73,5% hasta los 46,11 euros por MWh",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/precio-luz-se-desploma-este-sabado-un-73-5-hasta-los-46-11-euros-por-mwh_7075621_0.html",
      "vremya": "2026-12-19T09:40Z"
-    }
-   ]
-  },
-  {
-   "tema": "Israel mata a otros dos palestinos en Gaza, son al menos 40 desde el Gobierno de Eisenkot - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-19T08:41Z",
-   "poslednee": "2026-12-19T08:41Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5La2NyMEp5YUVWZGdhLWEtYW5nU041UjRaVGV6VTdrUTZlQlc2Tlhia2c3NVc5WGd3MVdPSmQzaHVZZnRqX3Bnd2dhSnYxR3oyNndBZWVYNEI1NjNZM0E2N1ZSbDRtZDNlLTZRbjRVcFE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Israel mata a otros dos palestinos en Gaza, son al menos 40 desde el Gobierno de Eisenkot - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5La2NyMEp5YUVWZGdhLWEtYW5nU041UjRaVGV6VTdrUTZlQlc2Tlhia2c3NVc5WGd3MVdPSmQzaHVZZnRqX3Bnd2dhSnYxR3oyNndBZWVYNEI1NjNZM0E2N1ZSbDRtZDNlLTZRbjRVcFE?oc=5",
-     "vremya": "2026-12-19T08:41Z"
     }
    ]
   },
