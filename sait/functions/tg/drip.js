@@ -14,6 +14,7 @@ const viewText = (p, disc) => `Добрый день! Вчера вы смотр
 const REVIEW_ON = true;
 const reviewText = p => `Добрый день! Пару дней назад вы купили ${p.title}. Пригодился он вам?`;
 const DAY7_ON = true; // «да» Евгения 18.11.2026 01:29
+const TEXT7_ON = false; // 20.12.2026 (Евгений «да»): сообщение 7-го дня про разбор договора выключено. DAY7_ON не трогать, он останавливает весь прогрев
 const TEXT7 = [
   'Добрый день! Неделю назад вы брали у меня чек-лист по аренде',
   'Если у вас на руках договор аренды, могу его посмотреть, даже если он давно подписан. Разберу по пунктам, где он расходится с законом и что попросить поменять у хозяина',
@@ -56,7 +57,7 @@ export async function onRequestGet({ env }) {
   // 03.12.2026 (Евгений: «пару раз в месяц»): 1-е воскресенье месяца — 3 новости, 3-е воскресенье — полезное и предложение по теме человека
   const dom = Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Madrid', day: 'numeric' }).format(new Date()));
   const kind = (wd === 'Sun' && h >= 12) ? (dom <= 7 ? 'news' : (dom >= 15 && dom <= 21 ? 'offer' : '')) : '';
-  const dgKey = digestAll ? wk : wk + ':p2'; // у превью своя метка: после правки текста Евгению приходит новое превью (сменить p2 на p3)
+  const dgKey = digestAll ? wk : wk + ':p3'; // у превью своя метка: после правки текста Евгению приходит новое превью (сменить p3 на p4)
   const digest = kind === 'news' ? await digestText() : null;
   // 11.12.2026: понедельник после 10:00 — Евгению отчёт по воронке за неделю (один раз)
   if (wd === 'Mon' && admin && !(await env.BOT_KV.get('rep:' + wk))) {
@@ -75,6 +76,7 @@ export async function onRequestGet({ env }) {
         const msg = f === 'c1' ? chainStep1(u, GUIDES, NEXT) : chainStep3(u);
         if (!msg) { u[f + 'done'] = 'нечего'; await env.BOT_KV.put(k.name, JSON.stringify(u)); continue; }
         const rr = await tg(env, 'sendMessage', Object.assign({ chat_id: u.id }, msg));
+        if (rr.ok && f === 'c3' && JSON.stringify(msg.reply_markup).includes('"sr:"')) u.srs = 1;
         u[f + 'done'] = rr.ok ? new Date().toISOString() : 'ошибка: ' + (rr.description || '');
         await env.BOT_KV.put(k.name, JSON.stringify(u));
         if (rr.ok) sent++;
@@ -83,7 +85,12 @@ export async function onRequestGet({ env }) {
       if (kind && sent < 25 && !u.stop && u.dg !== dgKey && (digestAll || String(u.id) === admin)) {
         let msg = null;
         if (kind === 'news' && digest) msg = { text: digest, reply_markup: digestKeyboard(), disable_web_page_preview: true };
-        if (kind === 'offer') { msg = digestOffer(u); msg.reply_markup.inline_keyboard.push([{ text: '🔕 Не присылать подборки', callback_data: 'stop' }]); }
+        if (kind === 'offer') {
+          const o = digestOffer(new Date().toISOString().slice(0, 7));
+          // «Мои сроки» не шлём тем, кто даты уже записал или получил это же сообщение на 3-й день
+          const has = o && o.sroki && digestAll && (u.srs || await env.BOT_KV.get('sr:' + u.id));
+          if (o && !has) { msg = o.msg; msg.reply_markup.inline_keyboard.push([{ text: '🔕 Не присылать подборки', callback_data: 'stop' }]); }
+        }
         if (msg) {
           if (!digestAll) msg.text = 'ПРЕВЬЮ (сейчас уходит только вам; всем — команда /digest_on)\n\n' + msg.text;
           const rr = await tg(env, 'sendMessage', Object.assign({ chat_id: u.id }, msg)); if (rr.ok) sent++;
@@ -110,7 +117,7 @@ export async function onRequestGet({ env }) {
         await env.BOT_KV.put(k.name, JSON.stringify(u));
       }
       if (u.d7 && !u.d7done && u.c3done && !String(u.c3done).startsWith('ошибка') && u.c3done !== 'просрочено') { u.d7done = 'заменён цепочкой 03.12'; await env.BOT_KV.put(k.name, JSON.stringify(u)); }
-      if (!u.d7 || u.d7done || u.d7 > now) continue;
+      if (!TEXT7_ON || !u.d7 || u.d7done || u.d7 > now) continue;
       if (now - u.d7 > 14 * 864e5) { u.d7done = 'просрочено'; await env.BOT_KV.put(k.name, JSON.stringify(u)); continue; }
       const r = await tg(env, 'sendMessage', { chat_id: u.id, text: TEXT7 });
       u.d7done = r.ok ? new Date().toISOString() : 'ошибка: ' + (r.description || '');
