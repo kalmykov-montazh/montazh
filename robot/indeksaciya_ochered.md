@@ -137,3 +137,5 @@
 2026-12-20 | https://kalmykovgroup.com/polezno/ua/marshrut-na-mashine-iz-valensii-na-7-dney | 
 2026-12-20 | https://kalmykovgroup.com/en/guides/spain-road-trip-itinerary-from-valencia | 
 2026-12-20 | https://kalmykovgroup.com/es/guias/ruta-en-coche-desde-valencia-7-dias | 
+2026-12-20 | https://obmen-gagarina.site/korysne/poyizdka-do-rymu-z-kharkova | 
+2026-12-20 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-rymu-z-kharkova | 
