@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-20T20:41Z",
+ "obnovleno": "2026-12-20T20:50Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 6 свежих",
-  "RTVE: 0 подходящих из 60 свежих",
+  "EFE: 0 подходящих из 7 свежих",
+  "RTVE: 0 подходящих из 67 свежих",
   "El País: 0 подходящих из 4 свежих",
   "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 5 подходящих из 17 свежих",
+  "20minutos: 4 подходящих из 18 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -161,7 +161,7 @@
    ]
   },
   {
-   "tema": "Comprobar Bonoloto: resultados de hoy, domingo 20 de diciembre de 2026",
+   "tema": "Comprobar Bonoloto: resultados del domingo 20 de diciembre de 2026",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -169,12 +169,19 @@
    "pervoe": "2026-12-20T19:00Z",
    "poslednee": "2026-12-20T19:00Z",
    "ssylki": [
+    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-domingo-20-diciembre-2026_7075927_0.html",
     "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-domingo-20-diciembre-2026_7075927_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "Comprobar Bonoloto: resultados de hoy, domingo 20 de diciembre de 2026",
+     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-domingo-20-diciembre-2026_7075927_0.html",
+     "vremya": "2026-12-20T19:00Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Comprobar Bonoloto: resultados del domingo 20 de diciembre de 2026",
      "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-domingo-20-diciembre-2026_7075927_0.html",
      "vremya": "2026-12-20T19:00Z"
     }
