@@ -1,27 +1,28 @@
 {
- "obnovleno": "2026-12-20T21:11Z",
+ "obnovleno": "2026-12-20T21:31Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 0 подходящих из 6 свежих",
-  "RTVE: 0 подходящих из 63 свежих",
-  "El País: 0 подходящих из 4 свежих",
+  "RTVE: 1 подходящих из 65 свежих",
+  "El País: 0 подходящих из 5 свежих",
   "El Mundo: 2 подходящих из 3 свежих",
-  "20minutos: 1 подходящих из 10 свежих",
+  "20minutos: 2 подходящих из 11 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "El Gobierno indultará al ex fiscal general Álvaro García Ortiz en el Consejo de Ministros",
-   "izdaniy": 4,
+   "tema": "El Consejo de Ministros llevará este lunes el indulto al ex fiscal general para reducir su pena de inhabilitación a un mes - RTVE.es",
+   "izdaniy": 5,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El Mundo",
-    "El País"
+    "El País",
+    "RTVE"
    ],
    "pervoe": "2026-12-20T16:58Z",
-   "poslednee": "2026-12-20T20:57Z",
+   "poslednee": "2026-12-20T21:06Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxOemtkTXZwNUMzZy1xWERoNmlNTmJ4ejBvMlBNMVlKNmpHVTZyOFp5Mll0d28yMnJqUWpNRktqU0ItWGZXNjdycWdzTlVJa0F1VnlYTHRaX2didy03aTRSMmtmQmZNNnA4Q3Q3U1JlaHllVV9FMDhLT18tTmotb2s5cQ?oc=5",
     "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html",
@@ -29,7 +30,8 @@
     "https://www.20minutos.es/nacional/pp-gobierno-chocan-por-traspaso-poder-genova-afea-moncloa-no-comunicar-su-decision-sobre-indulto-garcia-ortiz_7075912_0.html",
     "https://www.20minutos.es/nacional/pp-gobierno-chocan-por-traspaso-poder-genova-afea-moncloa-no-comunicar-su-decision-sobre-indulto-garcia-ortiz_7075912_0.html",
     "https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html",
-    "https://www.20minutos.es/nacional/gobierno-indultara-ex-fiscal-general-alvaro-garcia-ortiz-consejo-ministros-este-lunes_7075943_0.html"
+    "https://www.20minutos.es/nacional/gobierno-indultara-ex-fiscal-general-alvaro-garcia-ortiz-consejo-ministros-este-lunes_7075943_0.html",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbFVYeFFyMnJWamtTNDlLQVBUcWpZdjNjc0FJWXJBOXF2cktKR1R6QzRaejlIai0wNmtuR1ZyVzM5MjF0NFhZN1ZJX1NTRWF1bTBldGRtcmF5OC1sTTNPYnBQcU9ianhWeUtEbVZGQ2tGNU1PVndRSXRhdmF3WDBxM04wbFBQSUxTUklVdmFGaDJlV01Da2JxUjlkckRuQy1EX1ltcjFEZ3lITkd2dlZVR2tuMUkzbko1aDI3Qnp1RQ?oc=5"
    ],
    "zametki": [
     {
@@ -73,6 +75,12 @@
      "zagolovok": "El Gobierno indultará al ex fiscal general Álvaro García Ortiz en el Consejo de Ministros",
      "ssylka": "https://www.20minutos.es/nacional/gobierno-indultara-ex-fiscal-general-alvaro-garcia-ortiz-consejo-ministros-este-lunes_7075943_0.html",
      "vremya": "2026-12-20T20:57Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Consejo de Ministros llevará este lunes el indulto al ex fiscal general para reducir su pena de inhabilitación a un mes - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbFVYeFFyMnJWamtTNDlLQVBUcWpZdjNjc0FJWXJBOXF2cktKR1R6QzRaejlIai0wNmtuR1ZyVzM5MjF0NFhZN1ZJX1NTRWF1bTBldGRtcmF5OC1sTTNPYnBQcU9ianhWeUtEbVZGQ2tGNU1PVndRSXRhdmF3WDBxM04wbFBQSUxTUklVdmFGaDJlV01Da2JxUjlkckRuQy1EX1ltcjFEZ3lITkd2dlZVR2tuMUkzbko1aDI3Qnp1RQ?oc=5",
+     "vremya": "2026-12-20T21:06Z"
     }
    ]
   },
@@ -141,37 +149,22 @@
    ]
   },
   {
-   "tema": "Diez comunidades estarán este lunes en alerta por la borrasca Diane, que comenzará a alejarse antes de Navidad",
-   "izdaniy": 2,
+   "tema": "Un acertante de la Bonoloto gana el bote de 2,1 millones de euros",
+   "izdaniy": 1,
    "izdaniya": [
-    "20minutos",
-    "El Mundo"
+    "20minutos"
    ],
-   "pervoe": "2026-12-20T15:16Z",
-   "poslednee": "2026-12-20T18:12Z",
+   "pervoe": "2026-12-20T21:00Z",
+   "poslednee": "2026-12-20T21:00Z",
    "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/20/6b27769f21efa09c318b456d.html",
-    "https://www.elmundo.es/espana/2026/12/20/6b27769f21efa09c318b456d.html",
-    "https://www.20minutos.es/nacional/diez-comunidades-estaran-este-lunes-alerta-por-borrasca-diane-que-comenzara-alejarse-antes-navidad_7075916_0.html"
+    "https://www.20minutos.es/nacional/acertante-bonoloto-gana-bote-millones-euros_7075944_0.html"
    ],
    "zametki": [
     {
-     "izd": "El Mundo",
-     "zagolovok": "La borrasca Diane deja árboles caídos, salidas de vía, cortes de carreteras o desprendimiento de fachadas en todo el país y mantiene en alerta el litoral este domingo",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/20/6b27769f21efa09c318b456d.html",
-     "vremya": "2026-12-20T15:16Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La borrasca Diane deja árboles caídos, salidas de vía, cortes de carreteras o desprendimiento de fachadas en el norte y el sur y mantiene en alerta el litoral este domingo",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/20/6b27769f21efa09c318b456d.html",
-     "vremya": "2026-12-20T15:29Z"
-    },
-    {
      "izd": "20minutos",
-     "zagolovok": "Diez comunidades estarán este lunes en alerta por la borrasca Diane, que comenzará a alejarse antes de Navidad",
-     "ssylka": "https://www.20minutos.es/nacional/diez-comunidades-estaran-este-lunes-alerta-por-borrasca-diane-que-comenzara-alejarse-antes-navidad_7075916_0.html",
-     "vremya": "2026-12-20T18:12Z"
+     "zagolovok": "Un acertante de la Bonoloto gana el bote de 2,1 millones de euros",
+     "ssylka": "https://www.20minutos.es/nacional/acertante-bonoloto-gana-bote-millones-euros_7075944_0.html",
+     "vremya": "2026-12-20T21:00Z"
     }
    ]
   },
@@ -239,6 +232,26 @@
      "zagolovok": "El escudo social y la moratoria contable marcan el posible último Consejo de Ministros de Sánchez - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVmVsVGZGS0g0aHFxcWdYVDd1d2VtZmpMX3kwVWVDSjRPUTcxdjB6akxWbWJGZm9nT3pzVlJVQ2k4RXNFUjRNaGhqWVlOa3RQNkFfVGhpMzhodFdQMUY1WTc1ZDNELWRleTNiMGt4aUIxQ3Z4elhOcVhMcDE0S3VTZHdPT3QxODlRX1lSX2FOUjc?oc=5",
      "vremya": "2026-12-20T18:33Z"
+    }
+   ]
+  },
+  {
+   "tema": "Diez comunidades estarán este lunes en alerta por la borrasca Diane, que comenzará a alejarse antes de Navidad",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-20T18:12Z",
+   "poslednee": "2026-12-20T18:12Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/diez-comunidades-estaran-este-lunes-alerta-por-borrasca-diane-que-comenzara-alejarse-antes-navidad_7075916_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Diez comunidades estarán este lunes en alerta por la borrasca Diane, que comenzará a alejarse antes de Navidad",
+     "ssylka": "https://www.20minutos.es/nacional/diez-comunidades-estaran-este-lunes-alerta-por-borrasca-diane-que-comenzara-alejarse-antes-navidad_7075916_0.html",
+     "vremya": "2026-12-20T18:12Z"
     }
    ]
   },
