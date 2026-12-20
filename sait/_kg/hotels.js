@@ -202,7 +202,7 @@ export async function hotelText(ctx, text) {
   const st = await env.BOT_KV.get('hs:' + from.id, 'json');
   if (!st || !st.wait) return false;
   if (st.wait === 'city') {
-    if (!env.LITEAPI_KEY) { await tg(env, 'sendMessage', { chat_id: chat, text: 'Посмотрите отели в любом городе по кнопке ниже', reply_markup: { inline_keyboard: [[{ text: '🔎 Поиск отелей', url: HOTELS_BASE + '/?language=ru&currency=EUR' }]] } }); await env.BOT_KV.delete('hs:' + from.id); return true; }
+    if (!env.LITEAPI_KEY) { await tg(env, 'sendMessage', { chat_id: chat, text: 'Посмотрите отели в любом городе по кнопке ниже', reply_markup: { inline_keyboard: [[{ text: '🔎 Поиск отелей', url: searchUrl(CITIES.v, ...dateCode('w2'), PAX[2]) }]] } }); await env.BOT_KV.delete('hs:' + from.id); return true; }
     let city = null; try { city = await findPlace(env, text); } catch (e) { city = null; }
     if (!city) { await tg(env, 'sendMessage', { chat_id: chat, text: 'Не нашёл такой город. Напишите иначе, например на испанском или английском: Sevilla, Granada, Rome' }); return true; }
     await env.BOT_KV.put('hs:' + from.id, JSON.stringify({ city }), { expirationTtl: 1800 });

@@ -1,3 +1,4 @@
+import { hotelSearchUrl } from '../../_kg/hotel-link.js'; // 20.12.2026
 import { bump } from '../../_kg/count.js'; // 11.12.2026: считаем только живых людей
 // /go/<ключ> — «скачать без Telegram»: считаем и отдаём PDF.
 const GUIDES = {
@@ -212,7 +213,9 @@ export async function onRequestGet({ params, env, request, waitUntil }) {
     waitUntil(bump(env, request, src ? ['go:oteli', 'go:oteli:' + src] : ['go:oteli']));
     const net = netOf(src);
     if (net) return Response.redirect('https://t.me/kalmykov_spain_bot?start=hotel_' + (src.startsWith('fbp') ? src : net), 302);
-    return Response.redirect('https://hotels.kalmykovgroup.com/?language=' + hotelLang(src) + '&currency=EUR', 302);
+    // 20.12.2026: сразу поиск с городом и датами по теме статьи, а не пустая главная
+    const q = new URL(request.url).searchParams;
+    return Response.redirect(hotelSearchUrl({ referer: request.headers.get('Referer') || '', lang: hotelLang(src), g: (q.get('g') || '').toLowerCase(), n: parseInt(q.get('n'), 10) || 0 }), 302);
   }
   if (SERVICES[params.key]) {
     { const src = (new URL(request.url).searchParams.get('src') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 20);
