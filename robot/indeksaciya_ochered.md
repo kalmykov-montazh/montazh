@@ -130,3 +130,6 @@
 2026-12-19 | https://kalmykovgroup.com/es/guias/devolucion-fianza-alquiler-baja-padron | 19.12 уже в индексе
 2026-12-19 | https://kalmykovgroup.com/polezno/vnzh-posle-zashchity-bez-kontrakta | 
 2026-12-19 | https://kalmykovgroup.com/polezno/ua/vnzh-posle-zashchity-bez-kontrakta | 
+2026-12-20 | https://kalmykovgroup.com/polezno/ua/mozhet-li-hozyain-voyti-v-kvartiru-bez-razresheniya | 
+2026-12-20 | https://kalmykovgroup.com/en/guides/can-landlord-enter-rented-apartment-without-permission-spain | 
+2026-12-20 | https://kalmykovgroup.com/es/guias/puede-el-propietario-entrar-en-el-piso-alquilado-sin-permiso | 

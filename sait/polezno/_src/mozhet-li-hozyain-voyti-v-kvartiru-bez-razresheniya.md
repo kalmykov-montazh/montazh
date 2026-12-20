@@ -6,6 +6,8 @@ updated: 2026-12-05
 tema: Аренда
 partner: yuristy
 sources: Закон об аренде жилья, Ley 29/1994 (BOE) | https://www.boe.es/eli/es/l/1994/11/24/29
+alt_en: can-landlord-enter-rented-apartment-without-permission-spain
+alt_es: puede-el-propietario-entrar-en-el-piso-alquilado-sin-permiso
 ---
 Нет. Пока квартира сдана, она по закону считается жильём арендатора, и хозяин заходит туда только с согласия жильца. Даже если у него остались ключи и даже если в договоре есть пункт про проверки. Ниже разобрано, что говорит закон, какие обязанности есть у обеих сторон и как договориться заранее.
 
