@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-20T20:10Z",
+ "obnovleno": "2026-12-20T20:30Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 8 свежих",
-  "RTVE: 0 подходящих из 38 свежих",
+  "EFE: 1 подходящих из 8 свежих",
+  "RTVE: 0 подходящих из 45 свежих",
   "El País: 0 подходящих из 4 свежих",
-  "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 7 подходящих из 19 свежих",
+  "El Mundo: 0 подходящих из 2 свежих",
+  "20minutos: 5 подходящих из 17 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -317,33 +317,6 @@
      "zagolovok": "Muere una mujer de 82 años en Pamplona a causa de un incendio en su vivienda - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdnQwT3hDbWVER09VczlKY3JwMUx2OXFiTVhHUGpZMUEwQ1llbjFRX25mRWtQajhfMExubEcxNWphZEdOVzJWcXdrRW5tbVNpa2lWUmIwb25ONnQ5enNsTDZEX1BNYnFqYXp2SWdhRHliUGdoc2JGQkhPMXRRT0Nuc182M2NHd29jZ01DZHpJd2JWU19nRVE?oc=5",
      "vremya": "2026-12-20T15:43Z"
-    }
-   ]
-  },
-  {
-   "tema": "Avalancha de ciberataques a las puertas de la Navidad donde todos son objetivo: de Redsys y la AEAT a Renfe a GLS",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-20T14:11Z",
-   "poslednee": "2026-12-20T14:11Z",
-   "ssylki": [
-    "https://www.20minutos.es/tecnologia/actualidad/avalancha-ciberataques-puertas-navidad-donde-todos-son-objetivos-redsys-agencia-tributaria-renfe-gls_7075845_0.html",
-    "https://www.20minutos.es/tecnologia/actualidad/avalancha-ciberataques-puertas-navidad-donde-todos-son-objetivos-redsys-agencia-tributaria-renfe-gls_7075845_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Avalancha de ciberataques a las puertas de la Navidad donde todos son objetivo: de Redsys y la AEAT a Renfe y GLS",
-     "ssylka": "https://www.20minutos.es/tecnologia/actualidad/avalancha-ciberataques-puertas-navidad-donde-todos-son-objetivos-redsys-agencia-tributaria-renfe-gls_7075845_0.html",
-     "vremya": "2026-12-20T14:11Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Avalancha de ciberataques a las puertas de la Navidad donde todos son objetivo: de Redsys y la AEAT a Renfe a GLS",
-     "ssylka": "https://www.20minutos.es/tecnologia/actualidad/avalancha-ciberataques-puertas-navidad-donde-todos-son-objetivos-redsys-agencia-tributaria-renfe-gls_7075845_0.html",
-     "vremya": "2026-12-20T14:11Z"
     }
    ]
   }
