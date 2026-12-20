@@ -8,6 +8,7 @@
   utro    08:40–11:00  новость дня → «Брокер/Посты/Новости утро/000 ДД.ММ тема.txt» + «Новости сайт/ДД.ММ тема.txt»
   vecher  16:40–19:00  то же → «Новости вечер»
   ek1..4  09:20, 13:20, 17:20, 21:20  посты канала экономики → ekonomika/vhod/*.txt (+ раз в день «пятая новость» в Facebook)
+  nedelya 08:00–11:30  воскресенье: «Что важно на неделе» → sait/nedelya/_data.json, в канал его ставит news-sync.js с 11:00
   enes    12:35–18:00  1 новость EN + 1 ES → sait/en/_src, sait/es/_src (с 17.12.2026 через день, по чётным дням)
 Будильник (budilnik.yml) запускает робота каждые 20 минут, робот делает один ближайший несделанный слот.
 
@@ -42,6 +43,7 @@ POSTY = "montazh:Брокер/Посты"
 ZADANIYA = "montazh:Брокер/К публикации/_задания"
 
 SLOTS = [  # имя, начало, конец
+    ("nedelya", "08:00", "11:30"),  # 20.12.2026: только воскресенье, «Что важно на неделе» в канал новостей
     ("utro", "08:40", "11:00"),
     ("ek1", "09:20", "12:00"),
     ("enes", "12:35", "18:00"),
@@ -148,6 +150,8 @@ def vybrat_slot(st):
     hm = NOW.strftime("%H:%M")
     md = NOW.strftime("%m-%d")
     for name, a, b in SLOTS:
+        if name == "nedelya" and NOW.weekday() != 6:
+            continue
         if name == "enes2" and not (md >= SEZON_ENES2[0] or md <= SEZON_ENES2[1]):
             continue
         # 17.12.2026 (решение Евгения после совещания с GPT и Muse): новости EN и ES через день, в свободные дни — статьи под запросы
@@ -680,6 +684,103 @@ def slot_enes(slot, st):
 
 
 # ---------- запуск ----------
+# ---------- воскресенье: «Что важно на неделе» (решение Евгения 20.12.2026) ----------
+NEDELYA = ROOT / "sait" / "nedelya" / "_data.json"
+NEDELYA_RULES = """
+## Задача: воскресный пост «Что важно на неделе» для Telegram-канала новостей Испании
+Человек сохраняет этот пост как план на неделю и пересылает своим. Поэтому сначала будущее, потом прошлое. Это не список всех новостей.
+
+ВПЕРЕДИ: 3–4 события с точной датой на ближайшие 7 дней (с понедельника по воскресенье, крайний случай до 10 дней), которые касаются многих:
+голосования и решения, забастовки, изменение цен и налогов, последние дни подачи документов, закрытые магазины и праздники, погода, дороги.
+Дату и факт сверить поиском по 2 источникам. Дата не подтверждена — не брать. По порядку дат.
+БЫЛО: ровно 3 главные новости прошедшей недели из списка «НАШИ НОВОСТИ НЕДЕЛИ» (slug брать оттуда буква в букву).
+Бери те, что касаются кошелька, документов, жилья или транспорта миллионов людей и о которых говорила вся страна. Событие, о котором уже есть
+строка в блоке «впереди», второй раз не брать. Смерть и трагедию не брать.
+Каждый пункт — 1 целая фраза, 70–170 знаков: что случилось или будет и кого касается. Простыми словами, как рассказываешь знакомому.
+ЗАГОЛОВОК: 2–3 темы недели и до какого числа, до 70 знаков, например: Пенсии, бензин и курьеры, что важно до 27 декабря. Без слов «главное за неделю».
+Без тире, двоеточий, кавычек, «не X, а Y», советов идти к специалисту и оценок политиков.
+
+ФОРМАТ ОТВЕТА (строго):
+ЗАГОЛОВОК: …
+===БУДЕТ===
+22 декабря | фраза
+(3–4 строки)
+===БЫЛО===
+slug | фраза
+(3 строки)
+===ИСТОЧНИКИ===
+22 декабря | адрес | адрес
+===КОНЕЦ===
+"""
+
+
+def novosti_nedeli():
+    d = json.loads((ROOT / "sait/novosti/_data.json").read_text(encoding="utf-8"))
+    ot = NOW - datetime.timedelta(days=7)
+    x = [v for v in d.values() if v.get("published") and ot <= datetime.datetime.fromisoformat(v["published"]) <= NOW]
+    return sorted(x, key=lambda v: v["published"])
+
+
+def razbor_nedeli(otvet):
+    bloki, keys = sekcii(otvet)
+    def stroki(k):
+        return [[c.strip() for c in l.split("|", 1)] for l in (bloki.get(k) or [""])[0].splitlines() if "|" in l]
+    return (keys.get("ЗАГОЛОВОК", "").rstrip("."), [dict(d=a, t=b.rstrip(".")) for a, b in stroki("БУДЕТ")],
+            [dict(slug=a, t=b.rstrip(".")) for a, b in stroki("БЫЛО")], (bloki.get("ИСТОЧНИКИ") or [""])[0])
+
+
+def slot_nedelya(slot, st):
+    nov = novosti_nedeli()
+    slugi = {v["slug"] for v in nov}
+
+    def proverka(otvet):
+        zag, budet, bylo, _ = razbor_nedeli(otvet)
+        o = []
+        if not 15 <= len(zag) <= 80:
+            o.append("ЗАГОЛОВОК: нужен, до 70 знаков")
+        if not 3 <= len(budet) <= 4:
+            o.append("БУДЕТ: нужно 3–4 строки «дата | фраза»")
+        for x in budet:
+            m = re.match(r"^(\d{1,2})(?:\s*(?:и|–|-)\s*\d{1,2})?\s+([а-я]+)", x["d"])
+            if not m or m.group(2) not in MES:
+                o.append(f"БУДЕТ: дата «{x['d']}» не в виде «22 декабря»")
+                continue
+            mes = MES.index(m.group(2)) + 1
+            god = NOW.year + (1 if mes < NOW.month - 6 else 0)
+            try:
+                dn = (datetime.date(god, mes, int(m.group(1))) - NOW.date()).days
+            except ValueError:
+                dn = -1
+            if not 0 <= dn <= 12:
+                o.append(f"БУДЕТ: «{x['d']}» не на ближайшие 10 дней")
+        if len(bylo) != 3 or any(x["slug"] not in slugi for x in bylo) or len({x["slug"] for x in bylo}) != 3:
+            o.append("БЫЛО: нужно ровно 3 разные строки «slug | фраза», slug буква в букву из списка")
+        for x in budet + bylo:
+            if not 40 <= len(x["t"]) <= 200:
+                o.append(f"длина фразы 70–170 знаков: {x['t'][:60]}")
+        g, ot = proverit("\n\n".join([zag] + [x["t"] for x in budet + bylo]))
+        if not g:
+            o.append(ot)
+        return not o, "\n".join(o)
+
+    spisok = "\n".join(f"{v['slug']} | {v['title']} | {v.get('desc', '')[:200]}" for v in nov)
+    user = (f"Сегодня воскресенье, {NOW.day} {MES[NOW.month - 1]} {NOW.year}. Собери пост (до 6 поисков, в основном даты впереди).\n\n"
+            f"НАШИ НОВОСТИ НЕДЕЛИ (slug | заголовок | суть):\n{spisok}\n\n{kontekst_novostei()}\n\nОтветь строго в формате.")
+    otvet, ok = s_proverkoi(GOLOS + "\n" + NEDELYA_RULES, user, proverka, poiskov=6)
+    zag, budet, bylo, ist = razbor_nedeli(otvet)
+    log(f"--- НЕДЕЛЯ ---\n{otvet}\n--- конец ---")
+    if not ok:
+        zhurnal("неделя: текст не прошёл проверку за 3 раза, поста не будет")
+        return "stop"
+    img = next((v["img"] for x in bylo for v in nov if v["slug"] == x["slug"] and v.get("img")), "")
+    w = {"day": DAY, "title": zag, "budet": budet, "bylo": bylo, "img": img, "ist": ist}
+    if not DRY:
+        NEDELYA.parent.mkdir(parents=True, exist_ok=True)
+        NEDELYA.write_text(json.dumps(w, ensure_ascii=False, indent=1), encoding="utf-8")
+    zhurnal(f"неделя: {zag} | выйдет в канал с 11:00 | проверка: скрипт чисто")
+    return "ok"
+
+
 def main():
     arg = next((a for a in sys.argv[1:] if not a.startswith("--")), "auto")
     st = load_state()
@@ -698,6 +799,8 @@ def main():
             itog = slot_novost(slot, st)
         elif slot.startswith("ek"):
             itog = slot_ek(slot, st)
+        elif slot == "nedelya":
+            itog = slot_nedelya(slot, st)
         elif slot in ("enes", "enes2"):
             itog = slot_enes(slot, st)
         else:
