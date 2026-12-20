@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-20T07:44Z",
+ "obnovleno": "2026-12-20T08:02Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 14 свежих",
-  "RTVE: 1 подходящих из 39 свежих",
-  "El País: 0 подходящих из 2 свежих",
-  "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 3 подходящих из 25 свежих",
+  "EFE: 1 подходящих из 11 свежих",
+  "RTVE: 1 подходящих из 29 свежих",
+  "El País: 0 подходящих из 0 свежих",
+  "El Mundo: 0 подходящих из 3 свежих",
+  "20minutos: 5 подходящих из 38 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 1 подходящих из 2 свежих"
  ],
@@ -80,7 +80,7 @@
    ]
   },
   {
-   "tema": "El sector nuclear confía en tener en verano la oferta del Gobierno y que el CSN analice para otoño la prórroga de 4 reactores",
+   "tema": "2027, año nuclear: el sector confía en tener en verano la oferta del Gobierno y que el CSN analice para otoño la prórroga de 4 reactores",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -88,12 +88,19 @@
    "pervoe": "2026-12-20T07:01Z",
    "poslednee": "2026-12-20T07:01Z",
    "ssylki": [
+    "https://www.20minutos.es/nacional/2027-ano-nuclear-sector-confia-tener-verano-oferta-gobierno-que-csn-analice-para-otono-prorroga-4-reactores_7074999_0.html",
     "https://www.20minutos.es/nacional/2027-ano-nuclear-sector-confia-tener-verano-oferta-gobierno-que-csn-analice-para-otono-prorroga-4-reactores_7074999_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "El sector nuclear confía en tener en verano la oferta del Gobierno y que el CSN analice para otoño la prórroga de 4 reactores",
+     "ssylka": "https://www.20minutos.es/nacional/2027-ano-nuclear-sector-confia-tener-verano-oferta-gobierno-que-csn-analice-para-otono-prorroga-4-reactores_7074999_0.html",
+     "vremya": "2026-12-20T07:01Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "2027, año nuclear: el sector confía en tener en verano la oferta del Gobierno y que el CSN analice para otoño la prórroga de 4 reactores",
      "ssylka": "https://www.20minutos.es/nacional/2027-ano-nuclear-sector-confia-tener-verano-oferta-gobierno-que-csn-analice-para-otono-prorroga-4-reactores_7074999_0.html",
      "vremya": "2026-12-20T07:01Z"
     }
