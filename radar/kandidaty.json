@@ -1,16 +1,44 @@
 {
- "obnovleno": "2026-12-20T15:07Z",
+ "obnovleno": "2026-12-20T15:27Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 13 свежих",
-  "RTVE: 1 подходящих из 42 свежих",
+  "EFE: 0 подходящих из 10 свежих",
+  "RTVE: 1 подходящих из 46 свежих",
   "El País: 0 подходящих из 2 свежих",
-  "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 3 подходящих из 13 свежих",
+  "El Mundo: 1 подходящих из 2 свежих",
+  "20minutos: 3 подходящих из 17 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "La borrasca Diane deja árboles caídos, salidas de vía, cortes de carreteras o desprendimiento de fachadas en todo el país y mantiene en alerta el litoral este domingo",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-20T09:33Z",
+   "poslednee": "2026-12-20T15:16Z",
+   "ssylki": [
+    "https://www.europapress.es/illes-balears/noticia-borrasca-diane-pone-domingo-aviso-baleares-rachas-pueden-llegar-120-kilometros-hora-20261220103347.html",
+    "https://www.elmundo.es/espana/2026/12/20/6b27769f21efa09c318b456d.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Borrasca Diane en Baleares: alerta por rachas de viento que pueden llegar a los 120 kilómetros por hora",
+     "ssylka": "https://www.europapress.es/illes-balears/noticia-borrasca-diane-pone-domingo-aviso-baleares-rachas-pueden-llegar-120-kilometros-hora-20261220103347.html",
+     "vremya": "2026-12-20T09:33Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La borrasca Diane deja árboles caídos, salidas de vía, cortes de carreteras o desprendimiento de fachadas en todo el país y mantiene en alerta el litoral este domingo",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/20/6b27769f21efa09c318b456d.html",
+     "vremya": "2026-12-20T15:16Z"
+    }
+   ]
+  },
   {
    "tema": "Avalancha de ciberataques a las puertas de la Navidad donde todos son objetivo: de Redsys y la AEAT a Renfe a GLS",
    "izdaniy": 1,
@@ -321,26 +349,6 @@
      "izd": "El País",
      "zagolovok": "Más de 300 coches eléctricos dañados por el temporal marítimo en el puerto de Gijón",
      "ssylka": "https://elpais.com/espana/2026-12-20/mas-de-300-coches-electricos-danados-por-el-temporal-maritimo-en-el-puerto-de-gijon.html",
-     "vremya": "2026-12-20T09:33Z"
-    }
-   ]
-  },
-  {
-   "tema": "Borrasca Diane en Baleares: alerta por rachas de viento que pueden llegar a los 120 kilómetros por hora",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-20T09:33Z",
-   "poslednee": "2026-12-20T09:33Z",
-   "ssylki": [
-    "https://www.europapress.es/illes-balears/noticia-borrasca-diane-pone-domingo-aviso-baleares-rachas-pueden-llegar-120-kilometros-hora-20261220103347.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Borrasca Diane en Baleares: alerta por rachas de viento que pueden llegar a los 120 kilómetros por hora",
-     "ssylka": "https://www.europapress.es/illes-balears/noticia-borrasca-diane-pone-domingo-aviso-baleares-rachas-pueden-llegar-120-kilometros-hora-20261220103347.html",
      "vremya": "2026-12-20T09:33Z"
     }
    ]
