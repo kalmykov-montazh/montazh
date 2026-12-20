@@ -1,11 +1,11 @@
 {
- "obnovleno": "2026-12-20T08:22Z",
+ "obnovleno": "2026-12-20T08:43Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 11 свежих",
-  "RTVE: 3 подходящих из 47 свежих",
+  "EFE: 2 подходящих из 9 свежих",
+  "RTVE: 3 подходящих из 82 свежих",
   "El País: 0 подходящих из 0 свежих",
-  "El Mundo: 0 подходящих из 2 свежих",
+  "El Mundo: 0 подходящих из 1 свежих",
   "20minutos: 5 подходящих из 41 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 1 подходящих из 2 свежих"
@@ -40,6 +40,26 @@
    ]
   },
   {
+   "tema": "El proceso de investidura se abre paso con la constitución este miércoles de las Cortes - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-20T08:32Z",
+   "poslednee": "2026-12-20T08:32Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fUHRqVk5rcVBmYkl4MEt3UE03cEQyNkhleXdqRFNwSk94NUx2b0d6Tm5qUEtpenNCMmpBTzBQOWNOaGF1VmFMbXZwWUxLMVVjeG4zdmtzMmJHZw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El proceso de investidura se abre paso con la constitución este miércoles de las Cortes - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fUHRqVk5rcVBmYkl4MEt3UE03cEQyNkhleXdqRFNwSk94NUx2b0d6Tm5qUEtpenNCMmpBTzBQOWNOaGF1VmFMbXZwWUxLMVVjeG4zdmtzMmJHZw?oc=5",
+     "vremya": "2026-12-20T08:32Z"
+    }
+   ]
+  },
+  {
    "tema": "Lotería de Navidad 2026: ¿cuánto dinero del premio se queda Hacienda? - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
@@ -60,14 +80,15 @@
    ]
   },
   {
-   "tema": "Suben las pensiones, reabre la vía Sevilla-Madrid, La 1 vuelve a ser la primera y otras buenas noticias - RTVE.es",
+   "tema": "Suben las pensiones, reabre la vía Sevilla-Madrid, La 1 vuelve a ser la primera y otras buenas noticias - RTVE.es - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
    ],
    "pervoe": "2026-12-20T07:58Z",
-   "poslednee": "2026-12-20T07:58Z",
+   "poslednee": "2026-12-20T08:00Z",
    "ssylki": [
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb3pBVlFXODZkYmdIbWtmTWZYTGEzdjJ2dnQwd3RyckRjOXFjSWhYWDdfYklqN2V2X1R1ZG5SdmgyeFhyRFdhRXhJSlRDdzZuTGRhaVRjdGx2c20xdmgtendscC1kSk1xcFB5WF9rdEExYnJMMHphNWFaSTB5bFB1X3lhTDJsLW1JNVk1cXV1TUcxUlEzUjcyOG5zeDFYbzJlTHlDVzJyTmtSdllYQUk1NmRXVQ?oc=5",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb3pBVlFXODZkYmdIbWtmTWZYTGEzdjJ2dnQwd3RyckRjOXFjSWhYWDdfYklqN2V2X1R1ZG5SdmgyeFhyRFdhRXhJSlRDdzZuTGRhaVRjdGx2c20xdmgtendscC1kSk1xcFB5WF9rdEExYnJMMHphNWFaSTB5bFB1X3lhTDJsLW1JNVk1cXV1TUcxUlEzUjcyOG5zeDFYbzJlTHlDVzJyTmtSdllYQUk1NmRXVQ?oc=5"
    ],
    "zametki": [
@@ -76,6 +97,12 @@
      "zagolovok": "Suben las pensiones, reabre la vía Sevilla-Madrid, La 1 vuelve a ser la primera y otras buenas noticias - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb3pBVlFXODZkYmdIbWtmTWZYTGEzdjJ2dnQwd3RyckRjOXFjSWhYWDdfYklqN2V2X1R1ZG5SdmgyeFhyRFdhRXhJSlRDdzZuTGRhaVRjdGx2c20xdmgtendscC1kSk1xcFB5WF9rdEExYnJMMHphNWFaSTB5bFB1X3lhTDJsLW1JNVk1cXV1TUcxUlEzUjcyOG5zeDFYbzJlTHlDVzJyTmtSdllYQUk1NmRXVQ?oc=5",
      "vremya": "2026-12-20T07:58Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Suben las pensiones, reabre la vía Sevilla-Madrid, La 1 vuelve a ser la primera y otras buenas noticias - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb3pBVlFXODZkYmdIbWtmTWZYTGEzdjJ2dnQwd3RyckRjOXFjSWhYWDdfYklqN2V2X1R1ZG5SdmgyeFhyRFdhRXhJSlRDdzZuTGRhaVRjdGx2c20xdmgtendscC1kSk1xcFB5WF9rdEExYnJMMHphNWFaSTB5bFB1X3lhTDJsLW1JNVk1cXV1TUcxUlEzUjcyOG5zeDFYbzJlTHlDVzJyTmtSdllYQUk1NmRXVQ?oc=5",
+     "vremya": "2026-12-20T08:00Z"
     }
    ]
   },
