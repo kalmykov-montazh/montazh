@@ -1,44 +1,16 @@
 {
- "obnovleno": "2026-12-20T14:47Z",
+ "obnovleno": "2026-12-20T15:07Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 11 свежих",
-  "RTVE: 1 подходящих из 71 свежих",
-  "El País: 0 подходящих из 3 свежих",
-  "El Mundo: 0 подходящих из 3 свежих",
+  "EFE: 1 подходящих из 13 свежих",
+  "RTVE: 1 подходящих из 42 свежих",
+  "El País: 0 подходящих из 2 свежих",
+  "El Mundo: 0 подходящих из 2 свежих",
   "20minutos: 3 подходящих из 13 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
-  {
-   "tema": "Más de 300 coches eléctricos dañados por el temporal marítimo en el puerto de Gijón",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El Mundo",
-    "El País"
-   ],
-   "pervoe": "2026-12-20T09:05Z",
-   "poslednee": "2026-12-20T09:33Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/20/6b27934ffc6c83ae6f8b45b2.html",
-    "https://elpais.com/espana/2026-12-20/mas-de-300-coches-electricos-danados-por-el-temporal-maritimo-en-el-puerto-de-gijon.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "320 vehículos eléctricos listos para su comercialización han sido dañados en un incendio en el Puerto de El Musel (Gijón) causado por la borrasca Diane",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/20/6b27934ffc6c83ae6f8b45b2.html",
-     "vremya": "2026-12-20T09:05Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Más de 300 coches eléctricos dañados por el temporal marítimo en el puerto de Gijón",
-     "ssylka": "https://elpais.com/espana/2026-12-20/mas-de-300-coches-electricos-danados-por-el-temporal-maritimo-en-el-puerto-de-gijon.html",
-     "vremya": "2026-12-20T09:33Z"
-    }
-   ]
-  },
   {
    "tema": "Avalancha de ciberataques a las puertas de la Navidad donde todos son objetivo: de Redsys y la AEAT a Renfe a GLS",
    "izdaniy": 1,
@@ -334,6 +306,26 @@
    ]
   },
   {
+   "tema": "Más de 300 coches eléctricos dañados por el temporal marítimo en el puerto de Gijón",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-20T09:33Z",
+   "poslednee": "2026-12-20T09:33Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-20/mas-de-300-coches-electricos-danados-por-el-temporal-maritimo-en-el-puerto-de-gijon.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Más de 300 coches eléctricos dañados por el temporal marítimo en el puerto de Gijón",
+     "ssylka": "https://elpais.com/espana/2026-12-20/mas-de-300-coches-electricos-danados-por-el-temporal-maritimo-en-el-puerto-de-gijon.html",
+     "vremya": "2026-12-20T09:33Z"
+    }
+   ]
+  },
+  {
    "tema": "Borrasca Diane en Baleares: alerta por rachas de viento que pueden llegar a los 120 kilómetros por hora",
    "izdaniy": 1,
    "izdaniya": [
@@ -370,26 +362,6 @@
      "zagolovok": "Fallece una mujer de 82 años en un incendio en una vivienda en Pamplona - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWUdpNm5SdFdLdDlDclBWOER0RUcweFA0ZmpUSWpZRVMzeWVIVDdpd3J0TTVpelM3WUVLVlJuM1F1d2JVX3dCWkhWM2JxaFJWY2JTZXIwOWw5NHpDenJwb2pEY2FINHFMc19CY3RrenV0Wldsdkk2OWlmaGxTMXlYTUlReHkyYzdXbThJ?oc=5",
      "vremya": "2026-12-20T09:32Z"
-    }
-   ]
-  },
-  {
-   "tema": "Felipe VI igualará a Juan Carlos I en consultas de investidura, pero en menos tiempo: once en poco más de doce años",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-20T08:59Z",
-   "poslednee": "2026-12-20T08:59Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-felipe-vi-igualara-juan-carlos-consultas-investidura-menos-tiempo-once-poco-mas-doce-anos-20261220095959.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Felipe VI igualará a Juan Carlos I en consultas de investidura, pero en menos tiempo: once en poco más de doce años",
-     "ssylka": "https://www.europapress.es/nacional/noticia-felipe-vi-igualara-juan-carlos-consultas-investidura-menos-tiempo-once-poco-mas-doce-anos-20261220095959.html",
-     "vremya": "2026-12-20T08:59Z"
     }
    ]
   }
