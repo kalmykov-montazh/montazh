@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-20T13:06Z",
+ "obnovleno": "2026-12-20T13:25Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 10 свежих",
-  "RTVE: 1 подходящих из 41 свежих",
-  "El País: 1 подходящих из 4 свежих",
-  "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 1 подходящих из 18 свежих",
+  "EFE: 2 подходящих из 12 свежих",
+  "RTVE: 1 подходящих из 67 свежих",
+  "El País: 1 подходящих из 3 свежих",
+  "El Mundo: 0 подходящих из 5 свежих",
+  "20minutos: 1 подходящих из 11 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -397,46 +397,6 @@
      "zagolovok": "Suben las pensiones, reabre la vía Sevilla-Madrid, La 1 vuelve a ser la primera y otras buenas noticias - RTVE.es - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb3pBVlFXODZkYmdIbWtmTWZYTGEzdjJ2dnQwd3RyckRjOXFjSWhYWDdfYklqN2V2X1R1ZG5SdmgyeFhyRFdhRXhJSlRDdzZuTGRhaVRjdGx2c20xdmgtendscC1kSk1xcFB5WF9rdEExYnJMMHphNWFaSTB5bFB1X3lhTDJsLW1JNVk1cXV1TUcxUlEzUjcyOG5zeDFYbzJlTHlDVzJyTmtSdllYQUk1NmRXVQ?oc=5",
      "vremya": "2026-12-20T08:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "La nueva fórmula para calcular la pensión de jubilación permitirá descartar los dos peores años de cotización",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-20T07:16Z",
-   "poslednee": "2026-12-20T07:16Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2026/12/20/nueva-formula-calcular-pension-jubilacion-permitira-descartar-dos-peores-anos-cotizacion.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "La nueva fórmula para calcular la pensión de jubilación permitirá descartar los dos peores años de cotización",
-     "ssylka": "https://www.expansion.com/economia/2026/12/20/nueva-formula-calcular-pension-jubilacion-permitira-descartar-dos-peores-anos-cotizacion.html",
-     "vremya": "2026-12-20T07:16Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Asamblea de Madrid finaliza 2026 diciendo adiós a cinco diputados que ponen rumbo al Congreso y al Senado",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-20T07:07Z",
-   "poslednee": "2026-12-20T07:07Z",
-   "ssylki": [
-    "https://www.20minutos.es/madrid/asamblea-madrid-finaliza-2026-diciendo-adios-cinco-diputados-que-ponen-rumbo-congreso-senado_7075507_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La Asamblea de Madrid finaliza 2026 diciendo adiós a cinco diputados que ponen rumbo al Congreso y al Senado",
-     "ssylka": "https://www.20minutos.es/madrid/asamblea-madrid-finaliza-2026-diciendo-adios-cinco-diputados-que-ponen-rumbo-congreso-senado_7075507_0.html",
-     "vremya": "2026-12-20T07:07Z"
     }
    ]
   }
