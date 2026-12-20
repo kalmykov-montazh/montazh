@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-20T10:24Z",
+ "obnovleno": "2026-12-20T10:44Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 3 подходящих из 12 свежих",
-  "RTVE: 1 подходящих из 95 свежих",
-  "El País: 1 подходящих из 5 свежих",
-  "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 2 подходящих из 20 свежих",
-  "Europa Press: 7 подходящих из 8 свежих",
+  "RTVE: 1 подходящих из 94 свежих",
+  "El País: 1 подходящих из 7 свежих",
+  "El Mundo: 0 подходящих из 3 свежих",
+  "20minutos: 2 подходящих из 24 свежих",
+  "Europa Press: 5 подходящих из 6 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Borrasca Diane en Baleares: alerta por rachas de viento que pueden llegar a los 120 kilómetros por hora",
+   "tema": "Alerta roja por olas de 12 metros en el noroeste peninsular, naranja por nieve en Pirineos y Valle de Arán - EFE - Agencia de noticias",
    "izdaniy": 3,
    "izdaniya": [
     "EFE",
@@ -20,11 +20,12 @@
     "RTVE"
    ],
    "pervoe": "2026-12-20T06:22Z",
-   "poslednee": "2026-12-20T09:33Z",
+   "poslednee": "2026-12-20T10:30Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHMFY3cGFsbVJEejR1c2FGMy0zTUlPUnFYT1hib0kzVTdIR3hPVGZYcTJOZ2c2T3NCWXpFX3VjU0ZlanAzMnhMTnhKS1V2bk1EN054eERKYmpnY2Y1M2M2Q2xVamw4M1lSNzZmVHBubw?oc=5",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWEp5WmhuQXlSSWg5ZmctTVBNX0VtOG5UcnhYR2tJeVFKU2x0bmZfVEFYSkxJSzl1ODdSNUQtemJUVl9lbFhDNGI2YzBMTzVtU3NxZ0ZmNWMtT3Voc014ajBXTUdkenY4d3QtaWRxSEhtRkMxTzhxWUF3bHBXZFRYM1lIRkI2YmlWOWhLd2pQTmgxNzIw?oc=5",
-    "https://www.europapress.es/illes-balears/noticia-borrasca-diane-pone-domingo-aviso-baleares-rachas-pueden-llegar-120-kilometros-hora-20261220103347.html"
+    "https://www.europapress.es/illes-balears/noticia-borrasca-diane-pone-domingo-aviso-baleares-rachas-pueden-llegar-120-kilometros-hora-20261220103347.html",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHMFY3cGFsbVJEejR1c2FGMy0zTUlPUnFYT1hib0kzVTdIR3hPVGZYcTJOZ2c2T3NCWXpFX3VjU0ZlanAzMnhMTnhKS1V2bk1EN054eERKYmpnY2Y1M2M2Q2xVamw4M1lSNzZmVHBubw?oc=5"
    ],
    "zametki": [
     {
@@ -44,6 +45,12 @@
      "zagolovok": "Borrasca Diane en Baleares: alerta por rachas de viento que pueden llegar a los 120 kilómetros por hora",
      "ssylka": "https://www.europapress.es/illes-balears/noticia-borrasca-diane-pone-domingo-aviso-baleares-rachas-pueden-llegar-120-kilometros-hora-20261220103347.html",
      "vremya": "2026-12-20T09:33Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Alerta roja por olas de 12 metros en el noroeste peninsular, naranja por nieve en Pirineos y Valle de Arán - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHMFY3cGFsbVJEejR1c2FGMy0zTUlPUnFYT1hib0kzVTdIR3hPVGZYcTJOZ2c2T3NCWXpFX3VjU0ZlanAzMnhMTnhKS1V2bk1EN054eERKYmpnY2Y1M2M2Q2xVamw4M1lSNzZmVHBubw?oc=5",
+     "vremya": "2026-12-20T10:30Z"
     }
    ]
   },
