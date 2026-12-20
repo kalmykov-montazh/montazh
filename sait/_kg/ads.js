@@ -303,3 +303,44 @@ export function pickAd(text, last, pos, econ, forced) {
   for (let i = 0; i < ROTA.length && recent.includes(ROTA[p][0]); i++) p = (p + 1) % ROTA.length;
   return out(ROTA[p][0], (p + 1) % ROTA.length);
 }
+
+// 20.12.2026 (Евгений): низ поста в каналах — 3 строки: «Читать полностью», реклама одной строкой, «Новости · Экономика · Сайт»
+// Реклама в каналах короткая: хвост после тире, двоеточия, запятой или скобки отрезаем, если строка длиннее 44 знаков.
+// Пометку «партнёрская ссылка» у Amazon и цену гайда не теряем. Не нравится, как обрезалось, — своя надпись в SHORT
+const SHORT = {
+  oteli: '🏨 Подберу 3 отеля на ваши даты', falyas: '🔥 Отели на Фальяс, 15–20 марта', sroki: '📅 Когда у вас 5 лет для ПМЖ: посчитает бот',
+  simbye: '📲 eSIM −15% по промокоду KALMYKOV', yuristy: '⚖️ Бесплатная консультация юриста', ipoteka: '🏦 Ипотека в Испании: брокер подберёт банк',
+  rastamozhka: '🚙 Растаможка и перерегистрация авто', legalizaciya: '💶 Перевод денег из Украины в Испанию', bbva: '💳 Счёт в BBVA и бонус до 450 €',
+  kompensaciya: '✈️ Задержали рейс? Проверьте компенсацию', upravlenie: '🏠 Возьмём вашу квартиру в управление', cheklist: '📋 Чек-лист к договору аренды, бесплатно',
+  oshibki: '⚠️ Шпаргалка: 5 ошибок при переходе на ВНЖ', aviaapp: '🔔 Приложение Aviasales следит за ценой', vpn: '🔐 VPN NordVPN: свои сайты и банк из Испании',
+  surfshark: '🛡 VPN Surfshark на всю семью', aip: '🎓 Учебная виза в Испанию через курс языка', euroace: '🗣 Испанский вечером, школа Euroace',
+  espanole: '🇪🇸 Испанский в Валенсии, школа Españolé', priehal: '📗 Гайд «Приехал в Испанию» по шагам', arendagaid: '📘 Гайд «Аренда жилья в Испании»',
+  videogaid: '🎬 Видеогайд «Договор без ловушек», 29 €', pokupkagaid: '🏠 Гайд «Покупка жилья 2027», 19 €', poiskgaid: '🔑 Таблица поиска квартиры, 5 €',
+  hozyaingaid: '📊 Таблица хозяина квартиры, 9 €', ispanskiygaid: '🗣 100 фраз на испанском для жизни, 6 €', valenciagaid: '🌴 Валенсия за 3 дня, маршрут, 6 €',
+  fallasgaid: '🔥 Гайд «Фальяс 2027 в Валенсии»', amazon: '🛒 Для съёмной квартиры на Amazon (партнёрская ссылка)', amazones: '📦 Amazon Испании (партнёрская ссылка)',
+  amazonofertas: '🏷 Скидки дня на Amazon (партнёрская ссылка)', anker: '🔋 Anker на Amazon −10%, код ANKER10 (партнёрская ссылка)', medicube: '💄 Medicube на Amazon −15%, код ESMEDICUBE15 (партнёрская ссылка)',
+  zaryad: '🔋 Зарядные станции ALLPOWERS', wattcycle: '🔋 Аккумуляторы WattCycle для дома и автодома', gocity: '🎟 Одна карта на музеи Барселоны и Мадрида',
+  petgood: '🦴 Всё для питомца с доставкой по Испании', petplan: '🐶 Страховка для собаки или кошки', montazh: '🎬 Монтаж роликов через Telegram-бота',
+  tehnika: '📱 Телефоны Xiaomi, OPPO, Vivo', englisharmy: '💄 Духи и одежда известных марок', podarok: '💐 Подарок с доставкой вместо букета',
+  vpechatleniya: '🎁 Подарок-впечатление: ужин, СПА', iati: '🩺 Страховка в поездку IATI', axa: '🩺 Страховка в поездку AXA', sputnik: '🗺 Экскурсии на русском по Испании',
+  muzei: '🏛 Билеты и экскурсии по всему миру', planb: '🏡 Жильё в поездку: хозяева пишут сами', saily: '📶 eSIM Saily для поездок', trainline: '🚆 Билеты на поезда Испании и Европы',
+  strahovka: '🛡 Страховка квартиры, здоровья и жизни', alitech: '🔋 Пауэрбанки и зарядки с AliExpress', alinovym: '🛍 AliExpress: скидки на первый заказ', mebel: '🪑 Кухни и шкафы на заказ в Валенсии',
+  kosmetika: '🎀 Натуральная косметика Vixxar', philips: '🍳 Аэрогрили и кофемашины Philips', moulinex: '☕ Кофеварки и блендеры Moulinex', soll: '⛷ Одежда для лыж и сноуборда Söll',
+  dropply: '💪 Протеин, креатин и витамины Dropply', maikai: '🐶 Лакомства для собак и кошек', tui: '🎟 Экскурсии и билеты TUI по всей Испании', nordpass: '🔑 NordPass: все пароли семьи в одном месте',
+  paromy: '⛴ Паромы на Майорку, Ибицу и в Марокко', airalo: '📶 eSIM Airalo по всей Европе', amigo: '📶 eSIM Amigo для поездок', preply: '🗣 Уроки языков онлайн на Preply', igry: '🎮 Ключи к играм для Steam и Epic',
+  tiendanimal: '🐾 Всё для питомцев Tiendanimal', talkual: '🥕 Фрукты и овощи с фермы, доставка', ekskursii: '🗺 Экскурсии по Испании на русском', getrentacar: '🔑 Аренда машины без большого депозита',
+  odezhda: '👗 Недорогая женская одежда Newchic', lampy: '💡 Лампы и свет для дома Minspira',
+};
+export function adShort(key, text) {
+  if (SHORT[key]) return SHORT[key];
+  const t = String(text || '');
+  if ([...t].length <= 44) return t;
+  const c = t.split(/ — |: |, | \(/)[0];
+  return [...c].length >= 12 ? c : t;
+}
+// Низ поста: links = [['Новости', адрес], …] — в одну строку через точку
+export function channelFoot(ad, src, links) {
+  const site = 'https://kalmykovgroup.com';
+  return (ad ? `<a href="${site}/go/${ad[0]}?src=${src}">${adShort(ad[0], ad[1])}</a><br/><br/>` : '') +
+    links.map(([n, u]) => `<a href="${u}">${n}</a>`).join(' · ');
+}

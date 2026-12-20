@@ -1,4 +1,4 @@
-import { pickAd } from '../../_kg/ads.js';
+import { pickAd, channelFoot } from '../../_kg/ads.js';
 // Канал «Испания: экономика и цены | Kalmykov Group» — t.me/ispaniya_ekonomika (решение Евгения 28.11.2026).
 // Очередь — sait/ekonomika/_data.json (собирает .github/workflows/ekonomika.yml из постов задачи Claude).
 // Вызов: GET https://kalmykovgroup.com/tg/econ-sync — из novosti-sait.yml каждые 20 минут и сразу после ekonomika.yml.
@@ -47,10 +47,8 @@ export async function onRequestGet({ env }) {
     const ad = pickAd(it.title + ' ' + (it.paras || []).join(' '), await env.BOT_KV.get('eadlast'), await env.BOT_KV.get('eadrota'), true, it.ad);
     const emo = it.srochno ? '🚨' : (it.emo || '💶');
     const pic = it.img ? RAW + it.img : await poolPic(data, it.slug);
-    const foot = `<a href="${SITE}/go/${ad[0]}?src=ek">${ad[1]}</a><br/>` +
-      `📰 <a href="${NEWS_FROM_EK}">Новости и законы Испании — каждый день</a><br/>` +
-      `🇪🇸 <a href="${SITE}">Всё для жизни в Испании — kalmykovgroup.com</a><br/>` +
-      `🔹 <a href="https://t.me/ispaniya_ekonomika">Подписаться на канал</a>`;
+    // 20.12.2026 (Евгений): низ в две строки — реклама и «Новости · Экономика · Сайт»
+    const foot = channelFoot(ad, 'ek', [['Новости', NEWS_FROM_EK], ['Экономика', 'https://t.me/ispaniya_ekonomika'], ['Сайт', SITE]]);
     const html = (pic ? `<img src="${pic}"/>` : '') + `<h2>${emo} ${esc(it.title.toUpperCase())}</h2><p> </p>` +
       `<p>${(it.paras || []).map(md).join('<br/><br/>')}<br/><br/>${foot}</p>`;
     let r = await tg(env, 'sendRichMessage', { chat_id: ECON, rich_message: { html } });

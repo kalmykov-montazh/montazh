@@ -1,4 +1,4 @@
-import { pickAd } from '../../_kg/ads.js';
+import { pickAd, channelFoot } from '../../_kg/ads.js';
 // Новости сайта → Telegram-канал новостей (17.11.2026, решение Евгения: в канал идут ВСЕ новости, что вышли в Facebook и на сайт — обычно 2–3, бывает 4; по воскресеньям вечером — итог недели).
 // Вызывает задача novosti-sait.yml после каждой сборки сайта: GET https://kalmykovgroup.com/tg/news-sync
 // Переменные Cloudflare: TG_TOKEN, NEWS_CHANNEL (@имя канала). Бот должен быть админом канала.
@@ -38,21 +38,22 @@ const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&
 
 // 02.12.2026 (решение Евгения): реклама под новостью — сначала по теме, иначе по большому кругу. Список и темы — sait/_kg/ads.js
 // (раньше здесь были SVC и ROTA: 22.11 по теме, 23.11 по кругу, 26.11 юристы, 02.12 убраны автобусы)
-const SITE_LINE = `🇪🇸 <a href="${SITE}">Всё для жизни в Испании — kalmykovgroup.com</a>`;
+// 20.12.2026 (Евгений): одна строка вместо трёх
+const LINKS = [['Новости', 'https://t.me/ispaniya_zakony'], ['Экономика', 'https://t.me/+_I_NsC6SU4U3NDVk'], ['Сайт', SITE]];
 // 14.12.2026: тот же вид поста, что при выкладке, — для правки старых постов на месте
 async function buildHtml(env, data, it) {
   const url = `${SITE}/novosti/${it.slug}`;
   const link = `<a href="${url}">Читать полностью на сайте</a>`;
   const sad = /умер|умерл|скончал|ушёл из жизни|ушел из жизни|ушла из жизни|погиб|траур|соболезн|прощани|трагеди|жертв/i.test(it.title + ' ' + (it.desc || '') + ' ' + (it.paras || []).map(p => p.join(' ')).join(' '));
-  let svc = '';
-  if (!sad) { const ad = pickAd(it.title + ' ' + (it.desc || ''), await env.BOT_KV.get('adlast'), await env.BOT_KV.get('adrota'), false); svc = `<a href="${SITE}/go/${ad[0]}?src=nov">${ad[1]}</a>`; }
+  let svcAd = null;
+  if (!sad) { const ad = pickAd(it.title + ' ' + (it.desc || ''), await env.BOT_KV.get('adlast'), await env.BOT_KV.get('adrota'), false); svcAd = ad; }
   const paras = []; let len = 0;
   for (const p of (it.paras || [])) { const t = p.join(' ').trim(); if (!t) continue; if ((len + t.length > 1000 || paras.length >= 4) && paras.length) break; paras.push(t); len += t.length; }
   let pic = it.img ? SITE + it.img : '';
   if (pic) { const wide = pic.replace('/novosti/img/', '/novosti/img-wide/'); if ((await fetch(wide, { method: 'HEAD' })).ok) pic = wide; else if (!(await fetch(pic, { method: 'HEAD' })).ok) pic = ''; }
   if (!pic) pic = poolPic(data, it.slug) || SITE + '/og.jpg';
   return `<img src="${pic}"/><h2>${rubric(it)} ${esc(it.title)}</h2><p>\u00a0</p>` +
-    `<p>${paras.map(esc).join('<br/><br/>')}<br/><br/><b>${link}</b><br/><br/>${svc ? svc + '<br/>' : ''}${SITE_LINE}<br/>💶 <a href="https://t.me/+_I_NsC6SU4U3NDVk">Экономика и цены Испании — отдельный канал</a><br/>🔹 <a href="https://t.me/ispaniya_zakony">Подписаться на канал</a></p>`;
+    `<p>${paras.map(esc).join('<br/><br/>')}<br/><br/><b>${link}</b><br/><br/>${channelFoot(svcAd, 'nov', LINKS)}</p>`;
 }
 export async function onRequestGet({ env, request }) {
   // 14.12.2026: проверка правки старых постов — /tg/news-sync?check=edits (что не удалось поправить)
@@ -146,8 +147,8 @@ export async function onRequestGet({ env, request }) {
     // 14.12.2026: под новостью о смерти, гибели, трагедии рекламу услуг не ставим
     const sad = /умер|умерл|скончал|ушёл из жизни|ушел из жизни|ушла из жизни|погиб|траур|соболезн|прощани|трагеди|жертв/i.test(it.title + ' ' + (it.desc || '') + ' ' + (it.paras || []).map(p => p.join(' ')).join(' '));
     const ad = pickAd(it.title + ' ' + (it.desc || ''), await env.BOT_KV.get('adlast'), await env.BOT_KV.get('adrota'), false);
-    const svc = sad ? '' : `<a href="${SITE}/go/${ad[0]}?src=nov">${ad[1]}</a>`;
-    const foot = '\n\n' + (svc ? svc + '\n' : '') + SITE_LINE;
+    const svcAd = sad ? null : ad;
+    const foot = '\n\n' + channelFoot(svcAd, 'nov', LINKS).replace(/<br\/>/g, '\n');
     let r;
     // 17.11.2026 (Евгений: «красивое название, как у Нестеренко»): rich-сообщение — крупный заголовок, фото, текст, ссылка
     const paras = [];
@@ -164,7 +165,7 @@ export async function onRequestGet({ env, request }) {
     }
     if (!pic) pic = poolPic(data, it.slug) || SITE + '/og.jpg';
     const html = (pic ? `<img src="${pic}"/>` : '') + `<h2>${rubric(it)} ${esc(it.title)}</h2><p>\u00a0</p>` +
-      `<p>${paras.map(esc).join('<br/><br/>')}<br/><br/><b>${link}</b><br/><br/>${svc ? svc + '<br/>' : ''}${SITE_LINE}<br/>💶 <a href="https://t.me/+_I_NsC6SU4U3NDVk">Экономика и цены Испании — отдельный канал</a><br/>🔹 <a href="https://t.me/ispaniya_zakony">Подписаться на канал</a></p>`;
+      `<p>${paras.map(esc).join('<br/><br/>')}<br/><br/><b>${link}</b><br/><br/>${channelFoot(svcAd, 'nov', LINKS)}</p>`;
     r = await (await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/sendRichMessage`, {
       method: 'POST', headers: { 'content-type': 'application/json' },
       body: JSON.stringify({ chat_id: env.NEWS_CHANNEL, rich_message: { html } }),
