@@ -1,28 +1,29 @@
 {
- "obnovleno": "2026-12-20T21:31Z",
+ "obnovleno": "2026-12-20T21:51Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 6 свежих",
-  "RTVE: 1 подходящих из 65 свежих",
-  "El País: 0 подходящих из 5 свежих",
+  "EFE: 1 подходящих из 5 свежих",
+  "RTVE: 1 подходящих из 49 свежих",
+  "El País: 1 подходящих из 5 свежих",
   "El Mundo: 2 подходящих из 3 свежих",
-  "20minutos: 2 подходящих из 11 свежих",
-  "Europa Press: 0 подходящих из 1 свежих",
+  "20minutos: 2 подходящих из 9 свежих",
+  "Europa Press: 1 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "El Consejo de Ministros llevará este lunes el indulto al ex fiscal general para reducir su pena de inhabilitación a un mes - RTVE.es",
-   "izdaniy": 5,
+   "tema": "El Gobierno indultará mañana al ex fiscal general del Estado Álvaro García Ortiz - EFE - Agencia de noticias",
+   "izdaniy": 6,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El Mundo",
     "El País",
+    "Europa Press",
     "RTVE"
    ],
    "pervoe": "2026-12-20T16:58Z",
-   "poslednee": "2026-12-20T21:06Z",
+   "poslednee": "2026-12-20T21:35Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxOemtkTXZwNUMzZy1xWERoNmlNTmJ4ejBvMlBNMVlKNmpHVTZyOFp5Mll0d28yMnJqUWpNRktqU0ItWGZXNjdycWdzTlVJa0F1VnlYTHRaX2didy03aTRSMmtmQmZNNnA4Q3Q3U1JlaHllVV9FMDhLT18tTmotb2s5cQ?oc=5",
     "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html",
@@ -31,7 +32,7 @@
     "https://www.20minutos.es/nacional/pp-gobierno-chocan-por-traspaso-poder-genova-afea-moncloa-no-comunicar-su-decision-sobre-indulto-garcia-ortiz_7075912_0.html",
     "https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html",
     "https://www.20minutos.es/nacional/gobierno-indultara-ex-fiscal-general-alvaro-garcia-ortiz-consejo-ministros-este-lunes_7075943_0.html",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbFVYeFFyMnJWamtTNDlLQVBUcWpZdjNjc0FJWXJBOXF2cktKR1R6QzRaejlIai0wNmtuR1ZyVzM5MjF0NFhZN1ZJX1NTRWF1bTBldGRtcmF5OC1sTTNPYnBQcU9ianhWeUtEbVZGQ2tGNU1PVndRSXRhdmF3WDBxM04wbFBQSUxTUklVdmFGaDJlV01Da2JxUjlkckRuQy1EX1ltcjFEZ3lITkd2dlZVR2tuMUkzbko1aDI3Qnp1RQ?oc=5"
+    "https://elpais.com/espana/2026-12-20/el-gobierno-indulta-este-lunes-al-ex-fiscal-general-del-estado.html"
    ],
    "zametki": [
     {
@@ -77,10 +78,28 @@
      "vremya": "2026-12-20T20:57Z"
     },
     {
+     "izd": "El País",
+     "zagolovok": "El Gobierno indulta este lunes al ex fiscal general del Estado",
+     "ssylka": "https://elpais.com/espana/2026-12-20/el-gobierno-indulta-este-lunes-al-ex-fiscal-general-del-estado.html",
+     "vremya": "2026-12-20T21:05Z"
+    },
+    {
      "izd": "RTVE",
      "zagolovok": "El Consejo de Ministros llevará este lunes el indulto al ex fiscal general para reducir su pena de inhabilitación a un mes - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbFVYeFFyMnJWamtTNDlLQVBUcWpZdjNjc0FJWXJBOXF2cktKR1R6QzRaejlIai0wNmtuR1ZyVzM5MjF0NFhZN1ZJX1NTRWF1bTBldGRtcmF5OC1sTTNPYnBQcU9ianhWeUtEbVZGQ2tGNU1PVndRSXRhdmF3WDBxM04wbFBQSUxTUklVdmFGaDJlV01Da2JxUjlkckRuQy1EX1ltcjFEZ3lITkd2dlZVR2tuMUkzbko1aDI3Qnp1RQ?oc=5",
      "vremya": "2026-12-20T21:06Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno indultará este lunes al ex fiscal general García Ortiz",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-indultara-lunes-ex-fiscal-general-garcia-ortiz-20261220223046.html",
+     "vremya": "2026-12-20T21:30Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno indultará mañana al ex fiscal general del Estado Álvaro García Ortiz - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUkxkZVF3b2ZkUndzb1VZbVE1bm4wMmgzUWx0ZnNTQl94Z01FcXN4T3c2bjk2by15ZVFTM0JILWd2bEtDUWVpRTk0dmJYS3ZqQWRhSW03b20yblhDdXZ6SVRmcjhSZzROdkdUTVl6WHZGOEprWVIyMFlQeXo3TjhKczczeWprQy1kYl9vMjgwUlIyangwZ2plZDVRYXJzUQ?oc=5",
+     "vremya": "2026-12-20T21:35Z"
     }
    ]
   },
@@ -312,46 +331,6 @@
      "zagolovok": "La Asociación Española Contra el Cáncer alerta de un error en sus participaciones de la Lotería de Navidad",
      "ssylka": "https://www.20minutos.es/castilla-y-leon/leon/asociacion-espanola-contra-cancer-leon-alerta-un-error-sus-participaciones-loteria-navidad_7075882_0.html",
      "vremya": "2026-12-20T16:03Z"
-    }
-   ]
-  },
-  {
-   "tema": "El ministro de Exteriores israelí pide a Francia trabajar juntos para que la ayuda llegue \"a los niños, no a Hamás\" - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-20T15:48Z",
-   "poslednee": "2026-12-20T15:48Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMzZiNDN5Mk9wRWJ3a09ZX1BHSjh4VC1GQVB3YURoakdFOVBQTUlKQzVQSUZHUU01OWJjWmVmQVVnUWRiNmtjTGpCMzF6bmRJNzVCeUZEX3djamU3elhlUy12aWZlcGhRWnJWWlUzM2Jqd05xZUxOd1F5QXNwRG5sQWMyRQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El ministro de Exteriores israelí pide a Francia trabajar juntos para que la ayuda llegue \"a los niños, no a Hamás\" - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMzZiNDN5Mk9wRWJ3a09ZX1BHSjh4VC1GQVB3YURoakdFOVBQTUlKQzVQSUZHUU01OWJjWmVmQVVnUWRiNmtjTGpCMzF6bmRJNzVCeUZEX3djamU3elhlUy12aWZlcGhRWnJWWlUzM2Jqd05xZUxOd1F5QXNwRG5sQWMyRQ?oc=5",
-     "vremya": "2026-12-20T15:48Z"
-    }
-   ]
-  },
-  {
-   "tema": "Muere una mujer de 82 años en Pamplona a causa de un incendio en su vivienda - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-20T15:43Z",
-   "poslednee": "2026-12-20T15:43Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdnQwT3hDbWVER09VczlKY3JwMUx2OXFiTVhHUGpZMUEwQ1llbjFRX25mRWtQajhfMExubEcxNWphZEdOVzJWcXdrRW5tbVNpa2lWUmIwb25ONnQ5enNsTDZEX1BNYnFqYXp2SWdhRHliUGdoc2JGQkhPMXRRT0Nuc182M2NHd29jZ01DZHpJd2JWU19nRVE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Muere una mujer de 82 años en Pamplona a causa de un incendio en su vivienda - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdnQwT3hDbWVER09VczlKY3JwMUx2OXFiTVhHUGpZMUEwQ1llbjFRX25mRWtQajhfMExubEcxNWphZEdOVzJWcXdrRW5tbVNpa2lWUmIwb25ONnQ5enNsTDZEX1BNYnFqYXp2SWdhRHliUGdoc2JGQkhPMXRRT0Nuc182M2NHd29jZ01DZHpJd2JWU19nRVE?oc=5",
-     "vremya": "2026-12-20T15:43Z"
     }
    ]
   }
