@@ -1,46 +1,28 @@
 {
- "obnovleno": "2026-12-20T17:08Z",
+ "obnovleno": "2026-12-20T17:28Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 15 свежих",
-  "RTVE: 1 подходящих из 69 свежих",
-  "El País: 0 подходящих из 2 свежих",
-  "El Mundo: 4 подходящих из 8 свежих",
-  "20minutos: 1 подходящих из 15 свежих",
+  "EFE: 3 подходящих из 15 свежих",
+  "RTVE: 1 подходящих из 50 свежих",
+  "El País: 1 подходящих из 3 свежих",
+  "El Mundo: 5 подходящих из 8 свежих",
+  "20minutos: 2 подходящих из 15 свежих",
   "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "El PP tacha de extrema gravedad que el Gobierno le oculte su decisión sobre el indulto al ex fiscal general García Ortiz - EFE - Agencia de noticias",
-   "izdaniy": 1,
+   "tema": "Vox dice que la documentación recibida del Gobierno para el traspaso de poderes \"es una tomadura de pelo\" - EFE - Agencia de noticias",
+   "izdaniy": 2,
    "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-20T16:58Z",
-   "poslednee": "2026-12-20T16:58Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOemtkTXZwNUMzZy1xWERoNmlNTmJ4ejBvMlBNMVlKNmpHVTZyOFp5Mll0d28yMnJqUWpNRktqU0ItWGZXNjdycWdzTlVJa0F1VnlYTHRaX2didy03aTRSMmtmQmZNNnA4Q3Q3U1JlaHllVV9FMDhLT18tTmotb2s5cQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El PP tacha de extrema gravedad que el Gobierno le oculte su decisión sobre el indulto al ex fiscal general García Ortiz - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOemtkTXZwNUMzZy1xWERoNmlNTmJ4ejBvMlBNMVlKNmpHVTZyOFp5Mll0d28yMnJqUWpNRktqU0ItWGZXNjdycWdzTlVJa0F1VnlYTHRaX2didy03aTRSMmtmQmZNNnA4Q3Q3U1JlaHllVV9FMDhLT18tTmotb2s5cQ?oc=5",
-     "vremya": "2026-12-20T16:58Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PP reduce a \"24 páginas y un Excel\" el \"conocimiento\" aportado por el Gobierno en el traspaso de poderes y Vox lo califica de \"tomadura de pelo\"",
-   "izdaniy": 1,
-   "izdaniya": [
+    "EFE",
     "El Mundo"
    ],
    "pervoe": "2026-12-20T16:37Z",
-   "poslednee": "2026-12-20T16:37Z",
+   "poslednee": "2026-12-20T17:18Z",
    "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/20/6b27ff38e85ece6a588b4595.html"
+    "https://www.elmundo.es/espana/2026/12/20/6b27ff38e85ece6a588b4595.html",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVy0tN2JKWVVrNkFTeEFFTTJEM2RyY2J4cGZ3ZWVFNHFRY1FxNHVpUHNiQmFmejY5eVZFZmRqc0JHVzd5dkFVMnBHakZCNXdVUXlFUk1XbGhPREdWOWlVTVFQb3lEejZKdzlYaDFrWU14NW1RR0JKdERPdHI0TDBJdFV5Y0pQTHdlSVJ3?oc=5"
    ],
    "zametki": [
     {
@@ -48,6 +30,80 @@
      "zagolovok": "El PP reduce a \"24 páginas y un Excel\" el \"conocimiento\" aportado por el Gobierno en el traspaso de poderes y Vox lo califica de \"tomadura de pelo\"",
      "ssylka": "https://www.elmundo.es/espana/2026/12/20/6b27ff38e85ece6a588b4595.html",
      "vremya": "2026-12-20T16:37Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Vox dice que la documentación recibida del Gobierno para el traspaso de poderes \"es una tomadura de pelo\" - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVy0tN2JKWVVrNkFTeEFFTTJEM2RyY2J4cGZ3ZWVFNHFRY1FxNHVpUHNiQmFmejY5eVZFZmRqc0JHVzd5dkFVMnBHakZCNXdVUXlFUk1XbGhPREdWOWlVTVFQb3lEejZKdzlYaDFrWU14NW1RR0JKdERPdHI0TDBJdFV5Y0pQTHdlSVJ3?oc=5",
+     "vremya": "2026-12-20T17:18Z"
+    }
+   ]
+  },
+  {
+   "tema": "El PP y Vox se revuelven contra el Gobierno tras recibir los documentos del traspaso de poderes y cargan contra el indulto al ex fiscal general",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "El País"
+   ],
+   "pervoe": "2026-12-20T16:58Z",
+   "poslednee": "2026-12-20T17:05Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOemtkTXZwNUMzZy1xWERoNmlNTmJ4ejBvMlBNMVlKNmpHVTZyOFp5Mll0d28yMnJqUWpNRktqU0ItWGZXNjdycWdzTlVJa0F1VnlYTHRaX2didy03aTRSMmtmQmZNNnA4Q3Q3U1JlaHllVV9FMDhLT18tTmotb2s5cQ?oc=5",
+    "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El PP tacha de extrema gravedad que el Gobierno le oculte su decisión sobre el indulto al ex fiscal general García Ortiz - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOemtkTXZwNUMzZy1xWERoNmlNTmJ4ejBvMlBNMVlKNmpHVTZyOFp5Mll0d28yMnJqUWpNRktqU0ItWGZXNjdycWdzTlVJa0F1VnlYTHRaX2didy03aTRSMmtmQmZNNnA4Q3Q3U1JlaHllVV9FMDhLT18tTmotb2s5cQ?oc=5",
+     "vremya": "2026-12-20T16:58Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El PP y Vox se revuelven contra el Gobierno tras recibir los documentos del traspaso de poderes y cargan contra el indulto al ex fiscal general",
+     "ssylka": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html",
+     "vremya": "2026-12-20T17:05Z"
+    }
+   ]
+  },
+  {
+   "tema": "Hacienda recuerda que los premios de la Lotería de Navidad de hasta 40.000 euros están exentos",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-20T17:09Z",
+   "poslednee": "2026-12-20T17:09Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/hacienda-recuerda-que-los-premios-loteria-navidad-hasta-40-000-euros-estan-exentos-impuestos_7075900_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Hacienda recuerda que los premios de la Lotería de Navidad de hasta 40.000 euros están exentos",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/hacienda-recuerda-que-los-premios-loteria-navidad-hasta-40-000-euros-estan-exentos-impuestos_7075900_0.html",
+     "vremya": "2026-12-20T17:09Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Atlético se va con una sonrisa al parón a costa de un Celta que ya mira al descenso",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-20T17:06Z",
+   "poslednee": "2026-12-20T17:06Z",
+   "ssylki": [
+    "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/20/6b27ed85fdddffd8368b456f.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Atlético se va con una sonrisa al parón a costa de un Celta que ya mira al descenso",
+     "ssylka": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/20/6b27ed85fdddffd8368b456f.html",
+     "vremya": "2026-12-20T17:06Z"
     }
    ]
   },
