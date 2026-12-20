@@ -4,7 +4,7 @@
 import { GUIDES, NEXT } from './webhook.js';
 import { srokiRun } from '../../_kg/sroki.js'; // 18.12.2026: напоминания «Мои сроки в Испании»
 import { PAID, payUrl, promoOn, REMIND_CODE, minus20, PREVIEW } from '../../_kg/paid.js'; // 11.12.2026: напоминание тем, кто смотрел платный гайд
-import { chainStep1, chainStep3, digestText, digestKeyboard, weekId } from '../../_kg/botplus.js'; // 03.12.2026: цепочка 1 и 3 день, новости недели
+import { chainStep1, chainStep3, digestOffer, digestText, digestKeyboard, weekId } from '../../_kg/botplus.js'; // 03.12.2026: цепочка 1 и 3 день, новости недели
 // 11.12.2026: смотрел платный гайд и не купил — через сутки одно сообщение. Включить VIEW_ON = true после «да» Евгения на текст
 const VIEW_ON = true; // «да» Евгения 11.12.2026 21:50, со скидкой 20 % на 2 дня
 const viewText = (p, disc) => `Добрый день! Вчера вы смотрели ${p.title}. Если хотите понять, подойдёт ли он именно вам, напишите сюда пару слов о своей ситуации, я отвечу лично.\n\n` +
@@ -56,6 +56,7 @@ export async function onRequestGet({ env }) {
   // 03.12.2026 (Евгений: «пару раз в месяц»): 1-е воскресенье месяца — 3 новости, 3-е воскресенье — полезное и предложение по теме человека
   const dom = Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Madrid', day: 'numeric' }).format(new Date()));
   const kind = (wd === 'Sun' && h >= 12) ? (dom <= 7 ? 'news' : (dom >= 15 && dom <= 21 ? 'offer' : '')) : '';
+  const dgKey = digestAll ? wk : wk + ':p2'; // у превью своя метка: после правки текста Евгению приходит новое превью (сменить p2 на p3)
   const digest = kind === 'news' ? await digestText() : null;
   // 11.12.2026: понедельник после 10:00 — Евгению отчёт по воронке за неделю (один раз)
   if (wd === 'Mon' && admin && !(await env.BOT_KV.get('rep:' + wk))) {
@@ -79,15 +80,15 @@ export async function onRequestGet({ env }) {
         if (rr.ok) sent++;
       }
       // касание 2 раза в месяц (воскресенье после 12:00 по Мадриду): пока нет /digest_on — только превью Евгению
-      if (kind && sent < 25 && !u.stop && u.dg !== wk && (digestAll || String(u.id) === admin)) {
+      if (kind && sent < 25 && !u.stop && u.dg !== dgKey && (digestAll || String(u.id) === admin)) {
         let msg = null;
         if (kind === 'news' && digest) msg = { text: digest, reply_markup: digestKeyboard(), disable_web_page_preview: true };
-        if (kind === 'offer') { msg = chainStep3(u); msg.text = msg.text.replace('Добрый день! ', 'Добрый день! Пара полезных вещей на этот месяц. '); msg.reply_markup.inline_keyboard.push([{ text: '🔕 Не присылать подборки', callback_data: 'stop' }]); }
+        if (kind === 'offer') { msg = digestOffer(u); msg.reply_markup.inline_keyboard.push([{ text: '🔕 Не присылать подборки', callback_data: 'stop' }]); }
         if (msg) {
           if (!digestAll) msg.text = 'ПРЕВЬЮ (сейчас уходит только вам; всем — команда /digest_on)\n\n' + msg.text;
           const rr = await tg(env, 'sendMessage', Object.assign({ chat_id: u.id }, msg)); if (rr.ok) sent++;
         }
-        u.dg = wk; await env.BOT_KV.put(k.name, JSON.stringify(u));
+        u.dg = dgKey; await env.BOT_KV.put(k.name, JSON.stringify(u));
       }
       // 11.12.2026: напоминание через сутки тем, кто открыл платный гайд и не купил (один раз на человека и гайд)
       // 11.12.2026: отзыв через 3 дня после покупки, один раз на покупку

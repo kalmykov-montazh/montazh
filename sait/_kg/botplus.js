@@ -148,6 +148,18 @@ export function chainStep3(u) {
   return { text: 'Добрый день! ' + OFFER[seg], reply_markup: { inline_keyboard: partnerRows(BY_SEG[seg]).concat([humanRow()]) } };
 }
 
+// 20.12.2026 (Евгений: «да»): текст рассылки 3-го воскресенья отдельно от цепочки 3-го дня. Без «до подписи» (решение 17.12.2026), цена «от 80 €»
+const DIGEST_INTRO = 'Добрый день! Раз в месяц присылаю то, что может вам пригодиться.';
+const DIGEST_OFFER = {
+  rent: 'Если у вас на руках договор аренды, пришлите его мне, даже если вы давно его подписали. Я прочитаю его по пунктам и напишу, что в нём расходится с законом и что можно попросить поменять. Письменный разбор стоит от 80 €\n\nА тем, кто ещё ищет квартиру, пригодится канал с объявлениями об аренде и продаже, он по кнопке ниже',
+};
+export function digestOffer(u) {
+  const m = chainStep3(u);
+  const seg = SEGS[u.seg] ? u.seg : ((u.guides || []).some(g => ['chek', 'lovushki', 'otkazy'].includes(g)) ? 'rent' : 'move');
+  m.text = DIGEST_INTRO + '\n\n' + (DIGEST_OFFER[seg] || OFFER[seg]);
+  return m;
+}
+
 // ——— дайджест раз в неделю ———
 export async function digestText() {
   const r = await fetch(SITE + '/novosti/_data.json', { cf: { cacheTtl: 600 } });
