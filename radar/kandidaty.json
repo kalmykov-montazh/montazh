@@ -1,16 +1,76 @@
 {
- "obnovleno": "2026-12-20T15:47Z",
+ "obnovleno": "2026-12-20T16:07Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 10 свежих",
-  "RTVE: 1 подходящих из 43 свежих",
-  "El País: 0 подходящих из 4 свежих",
-  "El Mundo: 1 подходящих из 2 свежих",
-  "20minutos: 2 подходящих из 14 свежих",
+  "EFE: 1 подходящих из 12 свежих",
+  "RTVE: 1 подходящих из 53 свежих",
+  "El País: 0 подходящих из 3 свежих",
+  "El Mundo: 2 подходящих из 3 свежих",
+  "20minutos: 2 подходящих из 16 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "La Asociación Española Contra el Cáncer alerta de un error en sus participaciones de la Lotería de Navidad",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-20T16:03Z",
+   "poslednee": "2026-12-20T16:03Z",
+   "ssylki": [
+    "https://www.20minutos.es/castilla-y-leon/leon/asociacion-espanola-contra-cancer-leon-alerta-un-error-sus-participaciones-loteria-navidad_7075882_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La Asociación Española Contra el Cáncer alerta de un error en sus participaciones de la Lotería de Navidad",
+     "ssylka": "https://www.20minutos.es/castilla-y-leon/leon/asociacion-espanola-contra-cancer-leon-alerta-un-error-sus-participaciones-loteria-navidad_7075882_0.html",
+     "vremya": "2026-12-20T16:03Z"
+    }
+   ]
+  },
+  {
+   "tema": "El ministro de Exteriores israelí pide a Francia trabajar juntos para que la ayuda llegue \"a los niños, no a Hamás\" - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-20T15:48Z",
+   "poslednee": "2026-12-20T15:48Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMzZiNDN5Mk9wRWJ3a09ZX1BHSjh4VC1GQVB3YURoakdFOVBQTUlKQzVQSUZHUU01OWJjWmVmQVVnUWRiNmtjTGpCMzF6bmRJNzVCeUZEX3djamU3elhlUy12aWZlcGhRWnJWWlUzM2Jqd05xZUxOd1F5QXNwRG5sQWMyRQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El ministro de Exteriores israelí pide a Francia trabajar juntos para que la ayuda llegue \"a los niños, no a Hamás\" - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMzZiNDN5Mk9wRWJ3a09ZX1BHSjh4VC1GQVB3YURoakdFOVBQTUlKQzVQSUZHUU01OWJjWmVmQVVnUWRiNmtjTGpCMzF6bmRJNzVCeUZEX3djamU3elhlUy12aWZlcGhRWnJWWlUzM2Jqd05xZUxOd1F5QXNwRG5sQWMyRQ?oc=5",
+     "vremya": "2026-12-20T15:48Z"
+    }
+   ]
+  },
+  {
+   "tema": "Muere una mujer de 82 años en Pamplona a causa de un incendio en su vivienda - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-20T15:43Z",
+   "poslednee": "2026-12-20T15:43Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdnQwT3hDbWVER09VczlKY3JwMUx2OXFiTVhHUGpZMUEwQ1llbjFRX25mRWtQajhfMExubEcxNWphZEdOVzJWcXdrRW5tbVNpa2lWUmIwb25ONnQ5enNsTDZEX1BNYnFqYXp2SWdhRHliUGdoc2JGQkhPMXRRT0Nuc182M2NHd29jZ01DZHpJd2JWU19nRVE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Muere una mujer de 82 años en Pamplona a causa de un incendio en su vivienda - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdnQwT3hDbWVER09VczlKY3JwMUx2OXFiTVhHUGpZMUEwQ1llbjFRX25mRWtQajhfMExubEcxNWphZEdOVzJWcXdrRW5tbVNpa2lWUmIwb25ONnQ5enNsTDZEX1BNYnFqYXp2SWdhRHliUGdoc2JGQkhPMXRRT0Nuc182M2NHd29jZ01DZHpJd2JWU19nRVE?oc=5",
+     "vremya": "2026-12-20T15:43Z"
+    }
+   ]
+  },
   {
    "tema": "La borrasca Diane deja árboles caídos, salidas de vía, cortes de carreteras o desprendimiento de fachadas en el norte y el sur y mantiene en alerta el litoral este domingo",
    "izdaniy": 1,
@@ -269,26 +329,6 @@
      "zagolovok": "La huelga ferroviaria en Portugal acumula más de 1.300 cancelaciones - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TSWNYSTZqaFhvU3FSNDR4M3lHc2R5X3JXUTY2akJ3Y1R3TEdSN2pndGhmXzJ2dXlfTWV0bkdhd2JGN25DbE1sZk4zZGpiUjNDT2ZUQngzOUZSRVdEbVB5VmxTQU9fOUpvM0dHaEE5dmM3Qm40SkE?oc=5",
      "vremya": "2026-12-20T10:18Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los impagos del alquiler y los desahucios también afectan a la Sareb: 1.349 viviendas judicializadas y 149 recuperadas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-20T09:59Z",
-   "poslednee": "2026-12-20T09:59Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-impagos-alquiler-desahucios-tambien-afectan-sareb-1349-viviendas-judicializadas-149-recuperadas-20261220105955.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Los impagos del alquiler y los desahucios también afectan a la Sareb: 1.349 viviendas judicializadas y 149 recuperadas",
-     "ssylka": "https://www.europapress.es/nacional/noticia-impagos-alquiler-desahucios-tambien-afectan-sareb-1349-viviendas-judicializadas-149-recuperadas-20261220105955.html",
-     "vremya": "2026-12-20T09:59Z"
     }
    ]
   }
