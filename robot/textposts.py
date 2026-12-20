@@ -570,7 +570,14 @@ GENERIC = {'люди': 0.3, 'город': 0.5, 'дом': 0.6, 'работа': 0.
 
 def _wanted_tags(meta, text):
     if meta.get('фото-тема'):
-        return {t.strip().lower(): 3.0 for t in re.split(r'[,;]', meta['фото-тема']) if t.strip()}, 'по @фото-тема'
+        # 20.12.2026: первое слово подсказки главное, остальные помогают выбрать. Раньше все весили одинаково,
+        # и к посту про собаку («животные, дом») ушла витрина с кроватями: ничья, а она лежала дольше.
+        w = {}
+        for t in re.split(r'[,;]', meta['фото-тема']):
+            t = t.strip().lower()
+            if t and t not in w:
+                w[t] = (4.0, 2.5)[len(w)] if len(w) < 2 else 2.0
+        return w, 'по @фото-тема'
     low = ' ' + re.sub(r'[^\w\s]', ' ', text.lower().replace('ё', 'е')) + ' '
     w = {}
     for tag, stems in KEYWORDS.items():
