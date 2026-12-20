@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-20T13:25Z",
+ "obnovleno": "2026-12-20T13:46Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 2 подходящих из 12 свежих",
-  "RTVE: 1 подходящих из 67 свежих",
+  "RTVE: 1 подходящих из 87 свежих",
   "El País: 1 подходящих из 3 свежих",
-  "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 1 подходящих из 11 свежих",
-  "Europa Press: 0 подходящих из 1 свежих",
+  "El Mundo: 0 подходящих из 6 свежих",
+  "20minutos: 2 подходящих из 12 свежих",
+  "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -36,6 +36,26 @@
      "zagolovok": "Más de 300 coches eléctricos dañados por el temporal marítimo en el puerto de Gijón",
      "ssylka": "https://elpais.com/espana/2026-12-20/mas-de-300-coches-electricos-danados-por-el-temporal-maritimo-en-el-puerto-de-gijon.html",
      "vremya": "2026-12-20T09:33Z"
+    }
+   ]
+  },
+  {
+   "tema": "Así quedan las nuevas cuantías de las pensiones no contributivas de 2027: esto es lo que se cobrará al mes",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-20T13:35Z",
+   "poslednee": "2026-12-20T13:35Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/asi-quedan-las-nuevas-cuantias-las-pensiones-no-contributivas-2027-esto-es-que-se-cobrara-mes_7074286_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Así quedan las nuevas cuantías de las pensiones no contributivas de 2027: esto es lo que se cobrará al mes",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/asi-quedan-las-nuevas-cuantias-las-pensiones-no-contributivas-2027-esto-es-que-se-cobrara-mes_7074286_0.html",
+     "vremya": "2026-12-20T13:35Z"
     }
    ]
   },
