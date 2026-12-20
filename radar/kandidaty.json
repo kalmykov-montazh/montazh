@@ -1,28 +1,30 @@
 {
- "obnovleno": "2026-12-20T17:48Z",
+ "obnovleno": "2026-12-20T18:09Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 2 подходящих из 11 свежих",
-  "RTVE: 0 подходящих из 55 свежих",
+  "RTVE: 1 подходящих из 72 свежих",
   "El País: 1 подходящих из 2 свежих",
   "El Mundo: 5 подходящих из 8 свежих",
-  "20minutos: 2 подходящих из 11 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "20minutos: 1 подходящих из 14 свежих",
+  "Europa Press: 1 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Vox dice que la documentación recibida del Gobierno para el traspaso de poderes \"es una tomadura de pelo\" - EFE - Agencia de noticias",
-   "izdaniy": 2,
+   "tema": "El PP dice que \"el 98,9%\" de las 2.000 páginas entregadas por el Gobierno \"está en Internet\" y Vox habla de \"tomadura de pelo\" - RTVE.es",
+   "izdaniy": 3,
    "izdaniya": [
     "EFE",
-    "El Mundo"
+    "El Mundo",
+    "RTVE"
    ],
    "pervoe": "2026-12-20T16:37Z",
-   "poslednee": "2026-12-20T17:18Z",
+   "poslednee": "2026-12-20T17:22Z",
    "ssylki": [
     "https://www.elmundo.es/espana/2026/12/20/6b27ff38e85ece6a588b4595.html",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVy0tN2JKWVVrNkFTeEFFTTJEM2RyY2J4cGZ3ZWVFNHFRY1FxNHVpUHNiQmFmejY5eVZFZmRqc0JHVzd5dkFVMnBHakZCNXdVUXlFUk1XbGhPREdWOWlVTVFQb3lEejZKdzlYaDFrWU14NW1RR0JKdERPdHI0TDBJdFV5Y0pQTHdlSVJ3?oc=5"
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVy0tN2JKWVVrNkFTeEFFTTJEM2RyY2J4cGZ3ZWVFNHFRY1FxNHVpUHNiQmFmejY5eVZFZmRqc0JHVzd5dkFVMnBHakZCNXdVUXlFUk1XbGhPREdWOWlVTVFQb3lEejZKdzlYaDFrWU14NW1RR0JKdERPdHI0TDBJdFV5Y0pQTHdlSVJ3?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLVhyU054UU5GZ0JqOW1KQ1VpMml4N19ITk1sVlMzZE1EV2JRWDJFSFFTaG5PTmZyZTBKc1o3czVBZEl5R1RlQk5PNS1VbmlTSVdmZmIySmc0N1FvMG9lSWNSX3pEcjlJVDFWbWJkTHdDTlFnYjh0bU01cmkzWDlMTjhRYjFmWkJhQ2MzZ0lDSmozc3JTcjM0ajBrbmI1bUt3Q0VHc1RFS3NNZnBYQmJzc3JoTWRiQXM?oc=5"
    ],
    "zametki": [
     {
@@ -36,11 +38,17 @@
      "zagolovok": "Vox dice que la documentación recibida del Gobierno para el traspaso de poderes \"es una tomadura de pelo\" - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVy0tN2JKWVVrNkFTeEFFTTJEM2RyY2J4cGZ3ZWVFNHFRY1FxNHVpUHNiQmFmejY5eVZFZmRqc0JHVzd5dkFVMnBHakZCNXdVUXlFUk1XbGhPREdWOWlVTVFQb3lEejZKdzlYaDFrWU14NW1RR0JKdERPdHI0TDBJdFV5Y0pQTHdlSVJ3?oc=5",
      "vremya": "2026-12-20T17:18Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El PP dice que \"el 98,9%\" de las 2.000 páginas entregadas por el Gobierno \"está en Internet\" y Vox habla de \"tomadura de pelo\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLVhyU054UU5GZ0JqOW1KQ1VpMml4N19ITk1sVlMzZE1EV2JRWDJFSFFTaG5PTmZyZTBKc1o3czVBZEl5R1RlQk5PNS1VbmlTSVdmZmIySmc0N1FvMG9lSWNSX3pEcjlJVDFWbWJkTHdDTlFnYjh0bU01cmkzWDlMTjhRYjFmWkJhQ2MzZ0lDSmozc3JTcjM0ajBrbmI1bUt3Q0VHc1RFS3NNZnBYQmJzc3JoTWRiQXM?oc=5",
+     "vremya": "2026-12-20T17:22Z"
     }
    ]
   },
   {
-   "tema": "El PP y Vox se revuelven contra el Gobierno tras recibir los documentos del traspaso de poderes y cargan contra el indulto al ex fiscal general",
+   "tema": "El PP y Vox se revuelven contra el Gobierno tras recibir los documentos del traspaso de poderes y cargan contra un indulto al ex fiscal general",
    "izdaniy": 2,
    "izdaniya": [
     "EFE",
@@ -50,6 +58,7 @@
    "poslednee": "2026-12-20T17:05Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxOemtkTXZwNUMzZy1xWERoNmlNTmJ4ejBvMlBNMVlKNmpHVTZyOFp5Mll0d28yMnJqUWpNRktqU0ItWGZXNjdycWdzTlVJa0F1VnlYTHRaX2didy03aTRSMmtmQmZNNnA4Q3Q3U1JlaHllVV9FMDhLT18tTmotb2s5cQ?oc=5",
+    "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html",
     "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html"
    ],
    "zametki": [
@@ -64,6 +73,32 @@
      "zagolovok": "El PP y Vox se revuelven contra el Gobierno tras recibir los documentos del traspaso de poderes y cargan contra el indulto al ex fiscal general",
      "ssylka": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html",
      "vremya": "2026-12-20T17:05Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El PP y Vox se revuelven contra el Gobierno tras recibir los documentos del traspaso de poderes y cargan contra un indulto al ex fiscal general",
+     "ssylka": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html",
+     "vremya": "2026-12-20T17:05Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno responde que la información remitida a PP y Vox es la que pidieron \"exactamente\" y les invita a estudiarla",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-20T18:00Z",
+   "poslednee": "2026-12-20T18:00Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-gobierno-responde-informacion-remitida-pp-vox-pidieron-exactamente-les-invita-estudiarla-20261220190008.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno responde que la información remitida a PP y Vox es la que pidieron \"exactamente\" y les invita a estudiarla",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-responde-informacion-remitida-pp-vox-pidieron-exactamente-les-invita-estudiarla-20261220190008.html",
+     "vremya": "2026-12-20T18:00Z"
     }
    ]
   },
@@ -318,46 +353,6 @@
      "zagolovok": "El escudo social y la moratoria contable marcan el posible último Consejo de Ministros de Sánchez - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVmVsVGZGS0g0aHFxcWdYVDd1d2VtZmpMX3kwVWVDSjRPUTcxdjB6akxWbWJGZm9nT3pzVlJVQ2k4RXNFUjRNaGhqWVlOa3RQNkFfVGhpMzhodFdQMUY1WTc1ZDNELWRleTNiMGt4aUIxQ3Z4elhOcVhMcDE0S3VTZHdPT3QxODlRX1lSX2FOUjc?oc=5",
      "vremya": "2026-12-20T12:37Z"
-    }
-   ]
-  },
-  {
-   "tema": "Una turista alemana exige 6.000 euros a su agencia de viajes por la lluvia y la niebla que encontró en sus vacaciones en Ecuador",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-20T12:06Z",
-   "poslednee": "2026-12-20T12:06Z",
-   "ssylki": [
-    "https://www.20minutos.es/gonzoo/turista-alemana-exige-euros-agencia-viajes-lluvia-niebla-encontro-vacaciones-ecuador_7075835_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Una turista alemana exige 6.000 euros a su agencia de viajes por la lluvia y la niebla que encontró en sus vacaciones en Ecuador",
-     "ssylka": "https://www.20minutos.es/gonzoo/turista-alemana-exige-euros-agencia-viajes-lluvia-niebla-encontro-vacaciones-ecuador_7075835_0.html",
-     "vremya": "2026-12-20T12:06Z"
-    }
-   ]
-  },
-  {
-   "tema": "\"La IA no te puede ayudar a ganar la Lotería de Navidad\" - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-20T11:58Z",
-   "poslednee": "2026-12-20T11:58Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkQ2NGJ3NXdZb0Zfam1GY3FueFR4ZGpUZlF2akdRUjV4ZndablBxd2ZsbTh6UjFjOFhOTUx0RG1Oc2VjTlZhd1ZGVjFuN29IaGh0dktaaGRzUXVXQlZHUUpkX19YN3N4TU9LTXhMMEYxeGdxeUMyMnBob0tHVk5IWkEzQlU4R1d3RVV2X2dhRE1pYlhldTA4Sk50Q0REY3R4YU5xN2xFVXhXN0txNTV2Wi1UWkQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "\"La IA no te puede ayudar a ganar la Lotería de Navidad\" - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkQ2NGJ3NXdZb0Zfam1GY3FueFR4ZGpUZlF2akdRUjV4ZndablBxd2ZsbTh6UjFjOFhOTUx0RG1Oc2VjTlZhd1ZGVjFuN29IaGh0dktaaGRzUXVXQlZHUUpkX19YN3N4TU9LTXhMMEYxeGdxeUMyMnBob0tHVk5IWkEzQlU4R1d3RVV2X2dhRE1pYlhldTA4Sk50Q0REY3R4YU5xN2xFVXhXN0txNTV2Wi1UWkQ?oc=5",
-     "vremya": "2026-12-20T11:58Z"
     }
    ]
   }
