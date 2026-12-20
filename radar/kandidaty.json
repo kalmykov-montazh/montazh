@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-20T14:09Z",
+ "obnovleno": "2026-12-20T14:26Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 2 подходящих из 11 свежих",
-  "RTVE: 0 подходящих из 58 свежих",
+  "RTVE: 1 подходящих из 67 свежих",
   "El País: 1 подходящих из 4 свежих",
   "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 1 подходящих из 11 свежих",
-  "Europa Press: 0 подходящих из 0 свежих",
+  "20minutos: 3 подходящих из 15 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -36,6 +36,66 @@
      "zagolovok": "Más de 300 coches eléctricos dañados por el temporal marítimo en el puerto de Gijón",
      "ssylka": "https://elpais.com/espana/2026-12-20/mas-de-300-coches-electricos-danados-por-el-temporal-maritimo-en-el-puerto-de-gijon.html",
      "vremya": "2026-12-20T09:33Z"
+    }
+   ]
+  },
+  {
+   "tema": "Avalancha de ciberataques a las puertas de la Navidad donde todos son objetivo: de Redsys y la AEAT a Renfe y GLS",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-20T14:11Z",
+   "poslednee": "2026-12-20T14:11Z",
+   "ssylki": [
+    "https://www.20minutos.es/tecnologia/actualidad/avalancha-ciberataques-puertas-navidad-donde-todos-son-objetivos-redsys-agencia-tributaria-renfe-gls_7075845_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Avalancha de ciberataques a las puertas de la Navidad donde todos son objetivo: de Redsys y la AEAT a Renfe y GLS",
+     "ssylka": "https://www.20minutos.es/tecnologia/actualidad/avalancha-ciberataques-puertas-navidad-donde-todos-son-objetivos-redsys-agencia-tributaria-renfe-gls_7075845_0.html",
+     "vremya": "2026-12-20T14:11Z"
+    }
+   ]
+  },
+  {
+   "tema": "El comparador hipotecario iAhorro augura una caída en compraventa e hipotecas en los próximos meses - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-20T13:57Z",
+   "poslednee": "2026-12-20T13:57Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQjFqRnZ5eXZsdVF5bDZRVlpBa0JJdDgtV0QyUjJFamcweDlscFo1ODZmMGhkZjFzOWlpbnd0UEVVaG1MVkVzZEN2R3g0RU9YYkdlQklrODVkT2p5a3pSZTNwbjNkQ0FWY1ROZm1KTWJOaFF5UnVITWJidFRKak5JU0UtekJwY1o0ZnBMdklXeVhlbExoeW5LQlpGVGF0c3dVb1E2R0h2cmNaTjNKQkVqOEw0UGNTNmxUZW1CaW1nWGxDMWdCVUZCLTNKdkZqeDhWRjVKT2lpN3J3Nlo0R0E?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El comparador hipotecario iAhorro augura una caída en compraventa e hipotecas en los próximos meses - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQjFqRnZ5eXZsdVF5bDZRVlpBa0JJdDgtV0QyUjJFamcweDlscFo1ODZmMGhkZjFzOWlpbnd0UEVVaG1MVkVzZEN2R3g0RU9YYkdlQklrODVkT2p5a3pSZTNwbjNkQ0FWY1ROZm1KTWJOaFF5UnVITWJidFRKak5JU0UtekJwY1o0ZnBMdklXeVhlbExoeW5LQlpGVGF0c3dVb1E2R0h2cmNaTjNKQkVqOEw0UGNTNmxUZW1CaW1nWGxDMWdCVUZCLTNKdkZqeDhWRjVKT2lpN3J3Nlo0R0E?oc=5",
+     "vremya": "2026-12-20T13:57Z"
+    }
+   ]
+  },
+  {
+   "tema": "Quién es Zaluzhnyi: el 'general de hierro' en el 'exilio' al que sitúan como gran rival de Zelenski en las elecciones de Ucrania",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-20T13:56Z",
+   "poslednee": "2026-12-20T13:56Z",
+   "ssylki": [
+    "https://www.20minutos.es/internacional/quien-es-zaluzhnyi-general-hierro-exilio-que-situan-como-gran-rival-zelenski-las-elecciones-ucrania_7075847_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Quién es Zaluzhnyi: el 'general de hierro' en el 'exilio' al que sitúan como gran rival de Zelenski en las elecciones de Ucrania",
+     "ssylka": "https://www.20minutos.es/internacional/quien-es-zaluzhnyi-general-hierro-exilio-que-situan-como-gran-rival-zelenski-las-elecciones-ucrania_7075847_0.html",
+     "vremya": "2026-12-20T13:56Z"
     }
    ]
   },
