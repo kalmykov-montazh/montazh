@@ -12,8 +12,9 @@ export async function onRequestGet({ params, request }) {
   const short = `https://${sub === '_' ? '' : sub + '.'}tpk.ro/${code}` + (/^[A-Za-z0-9]{4,30}$/.test(erid) ? `?erid=${erid}` : '');
   const cache = caches.default;
   const key = new Request(`https://kalmykovgroup.com/__tpcache/${sub}/${code}/${erid}`);
+  const rt = sub === 'aviasales' ? new URL(request.url).searchParams.get('r') || '' : '';
   const hit = await cache.match(key);
-  if (hit) { const loc = await hit.text(); if (loc) return go(loc); }
+  if (hit) { const loc = await hit.text(); if (loc) return go(flight(loc, rt)); }
   let loc = '', url = short;
   try {
     for (let i = 0; i < 3; i++) {
@@ -28,7 +29,20 @@ export async function onRequestGet({ params, request }) {
   if (/^https:\/\/tp\.media\//.test(loc)) {
     await cache.put(key, new Response(loc, { headers: { 'Cache-Control': 'max-age=604800' } }));
   }
-  return go(loc);
+  return go(flight(loc, rt));
+}
+
+// 20.12.2026: вместо главной Aviasales — поиск рейса (r=VLC1401ROM1). Меняем только путь в адресе назначения u, партнёрские метки не трогаем
+function flight(loc, rt) {
+  if (!/^[A-Z]{3}\d{4}[A-Z]{3}1$/.test(rt)) return loc;
+  try {
+    const u = new URL(loc), direct = /(^|\.)aviasales\.[a-z]+$/.test(u.hostname);
+    const t = direct ? u : new URL(u.searchParams.get('u') || 'x:');
+    if (!/(^|\.)aviasales\.[a-z]+$/.test(t.hostname)) return loc;
+    t.pathname = '/search/' + rt;
+    if (!direct) u.searchParams.set('u', t.toString());
+    return u.toString();
+  } catch (e) { return loc; }
 }
 
 function go(loc) {

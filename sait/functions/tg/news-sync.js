@@ -1,4 +1,5 @@
 import { pickAd, channelFoot } from '../../_kg/ads.js';
+import { livePrice, priceShown } from '../../_kg/bilety.js';
 // Новости сайта → Telegram-канал новостей (17.11.2026, решение Евгения: в канал идут ВСЕ новости, что вышли в Facebook и на сайт — обычно 2–3, бывает 4; по воскресеньям вечером — итог недели).
 // Вызывает задача novosti-sait.yml после каждой сборки сайта: GET https://kalmykovgroup.com/tg/news-sync
 // Переменные Cloudflare: TG_TOKEN, NEWS_CHANNEL (@имя канала). Бот должен быть админом канала.
@@ -146,7 +147,9 @@ export async function onRequestGet({ env, request }) {
     const link = `<a href="${url}">Читать полностью на сайте</a>`;
     // 14.12.2026: под новостью о смерти, гибели, трагедии рекламу услуг не ставим
     const sad = /умер|умерл|скончал|ушёл из жизни|ушел из жизни|ушла из жизни|погиб|траур|соболезн|прощани|трагеди|жертв/i.test(it.title + ' ' + (it.desc || '') + ' ' + (it.paras || []).map(p => p.join(' ')).join(' '));
-    const ad = pickAd(it.title + ' ' + (it.desc || ''), await env.BOT_KV.get('adlast'), await env.BOT_KV.get('adrota'), false);
+    const was = await env.BOT_KV.get('adrota');
+    let ad = pickAd(it.title + ' ' + (it.desc || ''), await env.BOT_KV.get('adlast'), was, false);
+    if (!sad) ad = await livePrice(env, ad, was, 'nov');
     const svcAd = sad ? null : ad;
     const foot = '\n\n' + channelFoot(svcAd, 'nov', LINKS).replace(/<br\/>/g, '\n');
     let r;
@@ -185,7 +188,7 @@ export async function onRequestGet({ env, request }) {
         body: JSON.stringify({ chat_id: env.NEWS_CHANNEL, text, parse_mode: 'HTML', link_preview_options: { is_disabled: true } }),
       })).json();
     }
-    if (r.ok) { if (!sad) { await env.BOT_KV.put('adlast', ad[3]); await env.BOT_KV.put('adrota', String(ad[2])); } if (!isRedo) { lastAt = now; await env.BOT_KV.put('nlast', String(now), { expirationTtl: 2 * 86400 }); } await env.BOT_KV.put('news:' + it.slug, day); await env.BOT_KV.put('msg:' + it.slug, String(r.result.message_id), { expirationTtl: 60 * 86400 }); if (!isRedo) done++; await env.BOT_KV.put('nday:' + day, String(done), { expirationTtl: 3 * 86400 }); posted.push(it.slug); }
+    if (r.ok) { if (!sad) { await env.BOT_KV.put('adlast', ad[3]); await env.BOT_KV.put('adrota', String(ad[2])); await priceShown(env, ad, 'nov'); } if (!isRedo) { lastAt = now; await env.BOT_KV.put('nlast', String(now), { expirationTtl: 2 * 86400 }); } await env.BOT_KV.put('news:' + it.slug, day); await env.BOT_KV.put('msg:' + it.slug, String(r.result.message_id), { expirationTtl: 60 * 86400 }); if (!isRedo) done++; await env.BOT_KV.put('nday:' + day, String(done), { expirationTtl: 3 * 86400 }); posted.push(it.slug); }
     else posted.push('ошибка: ' + r.description);
   }
   // Воскресенье после 19:00 по Испании — итог недели (один раз)

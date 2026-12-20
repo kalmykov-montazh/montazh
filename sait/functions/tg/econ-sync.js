@@ -1,4 +1,5 @@
 import { pickAd, channelFoot } from '../../_kg/ads.js';
+import { livePrice, priceShown } from '../../_kg/bilety.js';
 // Канал «Испания: экономика и цены | Kalmykov Group» — t.me/ispaniya_ekonomika (решение Евгения 28.11.2026).
 // Очередь — sait/ekonomika/_data.json (собирает .github/workflows/ekonomika.yml из постов задачи Claude).
 // Вызов: GET https://kalmykovgroup.com/tg/econ-sync — из novosti-sait.yml каждые 20 минут и сразу после ekonomika.yml.
@@ -44,7 +45,8 @@ export async function onRequestGet({ env }) {
   else if (now - lastAt < GAP) log.push('ждёт перерыв: ' + it.slug);
   else if (done >= PER_DAY) log.push('дневной предохранитель');
   else {
-    const ad = pickAd(it.title + ' ' + (it.paras || []).join(' '), await env.BOT_KV.get('eadlast'), await env.BOT_KV.get('eadrota'), true, it.ad);
+    const was = await env.BOT_KV.get('eadrota');
+    const ad = await livePrice(env, pickAd(it.title + ' ' + (it.paras || []).join(' '), await env.BOT_KV.get('eadlast'), was, true, it.ad), was, 'ek');
     const emo = it.srochno ? '🚨' : (it.emo || '💶');
     const pic = it.img ? RAW + it.img : await poolPic(data, it.slug);
     // 20.12.2026 (Евгений): низ в две строки — реклама и «Новости · Экономика · Сайт»
@@ -64,7 +66,7 @@ export async function onRequestGet({ env }) {
       await env.BOT_KV.put('econ:' + it.slug, day, { expirationTtl: 30 * 86400 });
       await env.BOT_KV.put('emsg:' + it.slug, String(r.result.message_id), { expirationTtl: 30 * 86400 });
       await env.BOT_KV.put('elast', String(now), { expirationTtl: 2 * 86400 });
-      await env.BOT_KV.put('eadlast', ad[3]); await env.BOT_KV.put('eadrota', String(ad[2]));
+      await env.BOT_KV.put('eadlast', ad[3]); await env.BOT_KV.put('eadrota', String(ad[2])); await priceShown(env, ad, 'ek');
       await env.BOT_KV.put('eday:' + day, String(done + 1), { expirationTtl: 3 * 86400 });
       log.push('вышел: ' + it.slug);
       if (it.news && !(await env.BOT_KV.get('eteaser:' + day))) await env.BOT_KV.put('eteaser-wait', it.slug, { expirationTtl: 86400 });

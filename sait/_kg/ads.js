@@ -335,6 +335,7 @@ const SHORT = {
   odezhda: '👗 Недорогая женская одежда Newchic', lampy: '💡 Лампы и свет для дома Minspira',
 };
 export function adShort(key, text) {
+  if (key === 'bilety' && /от \d+ €/.test(String(text))) return text; // живая цена — sait/_kg/bilety.js
   // 20.12.2026: у темы своя надпись (3-й элемент в TOPIC) — она главнее; у ключа несколько надписей — чередуются по дням
   if (text && text !== A[key] && [...String(text)].length <= 46) return text;
   const s = SHORT[key];
@@ -347,6 +348,6 @@ export function adShort(key, text) {
 // Низ поста: links = [['Новости', адрес], …] — в одну строку через точку
 export function channelFoot(ad, src, links) {
   const site = 'https://kalmykovgroup.com';
-  return (ad ? `<a href="${site}/go/${ad[0]}?src=${src}">${adShort(ad[0], ad[1])}</a><br/><br/>` : '') +
+  return (ad ? `<a href="${site}/go/${ad[0]}?src=${src}${ad[4] ? '&amp;r=' + ad[4].r + '&amp;d=' + ad[4].d : ''}">${adShort(ad[0], ad[1])}</a><br/><br/>` : '') +
     links.map(([n, u]) => `<a href="${u}">${n}</a>`).join(' · ');
 }

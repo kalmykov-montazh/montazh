@@ -233,6 +233,11 @@ export async function onRequestGet({ params, env, request, waitUntil }) {
       const t = amazonTag(s2);
       return Response.redirect(SERVICES[params.key].replace('tag=kalmykovgroup-21', 'tag=' + t), 302);
     }
+    // 20.12.2026: билет с живой ценой — сразу поиск этого рейса на эту дату (дата прошла — обычная главная)
+    if (params.key === 'bilety') {
+      const q = new URL(request.url).searchParams, r = q.get('r') || '', d = q.get('d') || '';
+      if (/^[A-Z]{3}\d{4}[A-Z]{3}1$/.test(r) && Date.parse(d) > Date.now()) return Response.redirect(SERVICES.bilety + '&r=' + r, 302);
+    }
     return Response.redirect(withTag(SERVICES[params.key], (new URL(request.url).searchParams.get('src') || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20)), 302);
   }
   const g = GUIDES[params.key];
