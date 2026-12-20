@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-20T14:26Z",
+ "obnovleno": "2026-12-20T14:47Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 11 свежих",
-  "RTVE: 1 подходящих из 73 свежих",
-  "El País: 1 подходящих из 4 свежих",
-  "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 3 подходящих из 14 свежих",
-  "Europa Press: 0 подходящих из 1 свежих",
+  "EFE: 1 подходящих из 11 свежих",
+  "RTVE: 1 подходящих из 71 свежих",
+  "El País: 0 подходящих из 3 свежих",
+  "El Mundo: 0 подходящих из 3 свежих",
+  "20minutos: 3 подходящих из 13 свежих",
+  "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -390,66 +390,6 @@
      "zagolovok": "Felipe VI igualará a Juan Carlos I en consultas de investidura, pero en menos tiempo: once en poco más de doce años",
      "ssylka": "https://www.europapress.es/nacional/noticia-felipe-vi-igualara-juan-carlos-consultas-investidura-menos-tiempo-once-poco-mas-doce-anos-20261220095959.html",
      "vremya": "2026-12-20T08:59Z"
-    }
-   ]
-  },
-  {
-   "tema": "La nieve no para de crecer - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-20T08:45Z",
-   "poslednee": "2026-12-20T08:45Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYnJVTXZtVmVkSTgwVnR5VF9UVjdXWlF0ZFQ3cmxlVFF6c3FoQmdpYzhSMGxINERfTXVSQXZQOHF1dFpNcEg0YU1UQnFycVAzdnQ1MEJpdy1fb1dLN054NTR5RU9zQ2dBQW5WNWxPVXFvMGFjaHJGdWthOUZFS20xMVlEMkdJVlNGdTRoa0Y0dlZicTVNcE1HZTFMZmstMVM5Q29CVjgybm9ubnM?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "La nieve no para de crecer - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYnJVTXZtVmVkSTgwVnR5VF9UVjdXWlF0ZFQ3cmxlVFF6c3FoQmdpYzhSMGxINERfTXVSQXZQOHF1dFpNcEg0YU1UQnFycVAzdnQ1MEJpdy1fb1dLN054NTR5RU9zQ2dBQW5WNWxPVXFvMGFjaHJGdWthOUZFS20xMVlEMkdJVlNGdTRoa0Y0dlZicTVNcE1HZTFMZmstMVM5Q29CVjgybm9ubnM?oc=5",
-     "vremya": "2026-12-20T08:45Z"
-    }
-   ]
-  },
-  {
-   "tema": "El proceso de investidura se abre paso con la constitución este miércoles de las Cortes - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-20T08:32Z",
-   "poslednee": "2026-12-20T08:32Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fUHRqVk5rcVBmYkl4MEt3UE03cEQyNkhleXdqRFNwSk94NUx2b0d6Tm5qUEtpenNCMmpBTzBQOWNOaGF1VmFMbXZwWUxLMVVjeG4zdmtzMmJHZw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El proceso de investidura se abre paso con la constitución este miércoles de las Cortes - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fUHRqVk5rcVBmYkl4MEt3UE03cEQyNkhleXdqRFNwSk94NUx2b0d6Tm5qUEtpenNCMmpBTzBQOWNOaGF1VmFMbXZwWUxLMVVjeG4zdmtzMmJHZw?oc=5",
-     "vremya": "2026-12-20T08:32Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PP retoma el martes el traspaso de poderes con el Gobierno destapando a sus ministrables",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-20T08:29Z",
-   "poslednee": "2026-12-20T08:29Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-pp-retoma-martes-traspaso-poderes-gobierno-destapando-ministrables-20261220092956.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El PP retoma el martes el traspaso de poderes con el Gobierno destapando a sus ministrables",
-     "ssylka": "https://www.europapress.es/nacional/noticia-pp-retoma-martes-traspaso-poderes-gobierno-destapando-ministrables-20261220092956.html",
-     "vremya": "2026-12-20T08:29Z"
     }
    ]
   }
