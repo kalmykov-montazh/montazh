@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-20T18:29Z",
+ "obnovleno": "2026-12-20T18:43Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 10 свежих",
-  "RTVE: 1 подходящих из 70 свежих",
-  "El País: 1 подходящих из 3 свежих",
-  "El Mundo: 3 подходящих из 5 свежих",
-  "20minutos: 2 подходящих из 16 свежих",
+  "EFE: 4 подходящих из 11 свежих",
+  "RTVE: 1 подходящих из 75 свежих",
+  "El País: 2 подходящих из 5 свежих",
+  "El Mundo: 1 подходящих из 3 свежих",
+  "20minutos: 2 подходящих из 15 свежих",
   "Europa Press: 1 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -142,6 +142,26 @@
      "zagolovok": "El PP y Vox se revuelven contra el Gobierno tras recibir los documentos del traspaso de poderes y cargan contra un indulto al ex fiscal general",
      "ssylka": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html",
      "vremya": "2026-12-20T17:05Z"
+    }
+   ]
+  },
+  {
+   "tema": "El escudo social y la moratoria contable marcan el posible último Consejo de Ministros de Sánchez - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-20T18:33Z",
+   "poslednee": "2026-12-20T18:33Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVmVsVGZGS0g0aHFxcWdYVDd1d2VtZmpMX3kwVWVDSjRPUTcxdjB6akxWbWJGZm9nT3pzVlJVQ2k4RXNFUjRNaGhqWVlOa3RQNkFfVGhpMzhodFdQMUY1WTc1ZDNELWRleTNiMGt4aUIxQ3Z4elhOcVhMcDE0S3VTZHdPT3QxODlRX1lSX2FOUjc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El escudo social y la moratoria contable marcan el posible último Consejo de Ministros de Sánchez - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVmVsVGZGS0g0aHFxcWdYVDd1d2VtZmpMX3kwVWVDSjRPUTcxdjB6akxWbWJGZm9nT3pzVlJVQ2k4RXNFUjRNaGhqWVlOa3RQNkFfVGhpMzhodFdQMUY1WTc1ZDNELWRleTNiMGt4aUIxQ3Z4elhOcVhMcDE0S3VTZHdPT3QxODlRX1lSX2FOUjc?oc=5",
+     "vremya": "2026-12-20T18:33Z"
     }
    ]
   },
@@ -329,46 +349,6 @@
      "zagolovok": "Así quedan las nuevas cuantías de las pensiones no contributivas de 2027: esto es lo que se cobrará al mes",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/asi-quedan-las-nuevas-cuantias-las-pensiones-no-contributivas-2027-esto-es-que-se-cobrara-mes_7074286_0.html",
      "vremya": "2026-12-20T13:35Z"
-    }
-   ]
-  },
-  {
-   "tema": "Trump anuncia que se ha presentado un informe sobre fraude e injerencia extranjera en las elecciones de noviembre",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-20T12:43Z",
-   "poslednee": "2026-12-20T12:43Z",
-   "ssylki": [
-    "https://elpais.com/internacional/2026-12-20/trump-anuncia-que-se-ha-presentado-un-informe-sobre-fraude-e-injerencia-extranjera-en-las-elecciones-de-noviembre.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Trump anuncia que se ha presentado un informe sobre fraude e injerencia extranjera en las elecciones de noviembre",
-     "ssylka": "https://elpais.com/internacional/2026-12-20/trump-anuncia-que-se-ha-presentado-un-informe-sobre-fraude-e-injerencia-extranjera-en-las-elecciones-de-noviembre.html",
-     "vremya": "2026-12-20T12:43Z"
-    }
-   ]
-  },
-  {
-   "tema": "El escudo social y la moratoria contable marcan el posible último Consejo de Ministros de Sánchez - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-20T12:37Z",
-   "poslednee": "2026-12-20T12:37Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVmVsVGZGS0g0aHFxcWdYVDd1d2VtZmpMX3kwVWVDSjRPUTcxdjB6akxWbWJGZm9nT3pzVlJVQ2k4RXNFUjRNaGhqWVlOa3RQNkFfVGhpMzhodFdQMUY1WTc1ZDNELWRleTNiMGt4aUIxQ3Z4elhOcVhMcDE0S3VTZHdPT3QxODlRX1lSX2FOUjc?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El escudo social y la moratoria contable marcan el posible último Consejo de Ministros de Sánchez - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVmVsVGZGS0g0aHFxcWdYVDd1d2VtZmpMX3kwVWVDSjRPUTcxdjB6akxWbWJGZm9nT3pzVlJVQ2k4RXNFUjRNaGhqWVlOa3RQNkFfVGhpMzhodFdQMUY1WTc1ZDNELWRleTNiMGt4aUIxQ3Z4elhOcVhMcDE0S3VTZHdPT3QxODlRX1lSX2FOUjc?oc=5",
-     "vremya": "2026-12-20T12:37Z"
     }
    ]
   }
