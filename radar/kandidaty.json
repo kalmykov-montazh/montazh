@@ -1,16 +1,66 @@
 {
- "obnovleno": "2026-12-20T18:49Z",
+ "obnovleno": "2026-12-20T19:09Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 11 свежих",
-  "RTVE: 1 подходящих из 46 свежих",
-  "El País: 2 подходящих из 5 свежих",
-  "El Mundo: 1 подходящих из 2 свежих",
-  "20minutos: 2 подходящих из 16 свежих",
-  "Europa Press: 1 подходящих из 3 свежих",
+  "EFE: 4 подходящих из 9 свежих",
+  "RTVE: 1 подходящих из 33 свежих",
+  "El País: 0 подходящих из 3 свежих",
+  "El Mundo: 0 подходящих из 1 свежих",
+  "20minutos: 6 подходящих из 18 свежих",
+  "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "PP y Gobierno chocan por el traspaso de poder y Génova afea a Moncloa no comunicar su decisión sobre el indulto a García Ortiz",
+   "izdaniy": 3,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El País"
+   ],
+   "pervoe": "2026-12-20T16:58Z",
+   "poslednee": "2026-12-20T18:42Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOemtkTXZwNUMzZy1xWERoNmlNTmJ4ejBvMlBNMVlKNmpHVTZyOFp5Mll0d28yMnJqUWpNRktqU0ItWGZXNjdycWdzTlVJa0F1VnlYTHRaX2didy03aTRSMmtmQmZNNnA4Q3Q3U1JlaHllVV9FMDhLT18tTmotb2s5cQ?oc=5",
+    "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html",
+    "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html",
+    "https://www.20minutos.es/nacional/pp-gobierno-chocan-por-traspaso-poder-genova-afea-moncloa-no-comunicar-su-decision-sobre-indulto-garcia-ortiz_7075912_0.html",
+    "https://www.20minutos.es/nacional/pp-gobierno-chocan-por-traspaso-poder-genova-afea-moncloa-no-comunicar-su-decision-sobre-indulto-garcia-ortiz_7075912_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El PP tacha de extrema gravedad que el Gobierno le oculte su decisión sobre el indulto al ex fiscal general García Ortiz - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOemtkTXZwNUMzZy1xWERoNmlNTmJ4ejBvMlBNMVlKNmpHVTZyOFp5Mll0d28yMnJqUWpNRktqU0ItWGZXNjdycWdzTlVJa0F1VnlYTHRaX2didy03aTRSMmtmQmZNNnA4Q3Q3U1JlaHllVV9FMDhLT18tTmotb2s5cQ?oc=5",
+     "vremya": "2026-12-20T16:58Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El PP y Vox se revuelven contra el Gobierno tras recibir los documentos del traspaso de poderes y cargan contra el indulto al ex fiscal general",
+     "ssylka": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html",
+     "vremya": "2026-12-20T17:05Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El PP y Vox se revuelven contra el Gobierno tras recibir los documentos del traspaso de poderes y cargan contra un indulto al ex fiscal general",
+     "ssylka": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html",
+     "vremya": "2026-12-20T17:05Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "PP y Gobierno chocan por el traspaso y Génova afea que no comuniquen su decisión sobre el indulto a García Ortiz",
+     "ssylka": "https://www.20minutos.es/nacional/pp-gobierno-chocan-por-traspaso-poder-genova-afea-moncloa-no-comunicar-su-decision-sobre-indulto-garcia-ortiz_7075912_0.html",
+     "vremya": "2026-12-20T18:42Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "PP y Gobierno chocan por el traspaso de poder y Génova afea a Moncloa no comunicar su decisión sobre el indulto a García Ortiz",
+     "ssylka": "https://www.20minutos.es/nacional/pp-gobierno-chocan-por-traspaso-poder-genova-afea-moncloa-no-comunicar-su-decision-sobre-indulto-garcia-ortiz_7075912_0.html",
+     "vremya": "2026-12-20T18:42Z"
+    }
+   ]
+  },
   {
    "tema": "El PP dice que \"el 98,9%\" de las 2.000 páginas entregadas por el Gobierno \"está en Internet\" y Vox habla de \"tomadura de pelo\" - RTVE.es",
    "izdaniy": 3,
@@ -111,37 +161,22 @@
    ]
   },
   {
-   "tema": "El PP y Vox se revuelven contra el Gobierno tras recibir los documentos del traspaso de poderes y cargan contra un indulto al ex fiscal general",
-   "izdaniy": 2,
+   "tema": "Adif empieza a publicar la información concreta de la Aemet de tramos de vía con mayor riesgo por motivos meteorológicos",
+   "izdaniy": 1,
    "izdaniya": [
-    "EFE",
-    "El País"
+    "20minutos"
    ],
-   "pervoe": "2026-12-20T16:58Z",
-   "poslednee": "2026-12-20T17:05Z",
+   "pervoe": "2026-12-20T18:52Z",
+   "poslednee": "2026-12-20T18:52Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOemtkTXZwNUMzZy1xWERoNmlNTmJ4ejBvMlBNMVlKNmpHVTZyOFp5Mll0d28yMnJqUWpNRktqU0ItWGZXNjdycWdzTlVJa0F1VnlYTHRaX2didy03aTRSMmtmQmZNNnA4Q3Q3U1JlaHllVV9FMDhLT18tTmotb2s5cQ?oc=5",
-    "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html",
-    "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html"
+    "https://www.20minutos.es/nacional/adif-empieza-publicar-informacion-concreta-aemet-tramos-via-con-mayor-riesgo-por-motivos-meteorologicos_7075921_0.html"
    ],
    "zametki": [
     {
-     "izd": "EFE",
-     "zagolovok": "El PP tacha de extrema gravedad que el Gobierno le oculte su decisión sobre el indulto al ex fiscal general García Ortiz - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOemtkTXZwNUMzZy1xWERoNmlNTmJ4ejBvMlBNMVlKNmpHVTZyOFp5Mll0d28yMnJqUWpNRktqU0ItWGZXNjdycWdzTlVJa0F1VnlYTHRaX2didy03aTRSMmtmQmZNNnA4Q3Q3U1JlaHllVV9FMDhLT18tTmotb2s5cQ?oc=5",
-     "vremya": "2026-12-20T16:58Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El PP y Vox se revuelven contra el Gobierno tras recibir los documentos del traspaso de poderes y cargan contra el indulto al ex fiscal general",
-     "ssylka": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html",
-     "vremya": "2026-12-20T17:05Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El PP y Vox se revuelven contra el Gobierno tras recibir los documentos del traspaso de poderes y cargan contra un indulto al ex fiscal general",
-     "ssylka": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html",
-     "vremya": "2026-12-20T17:05Z"
+     "izd": "20minutos",
+     "zagolovok": "Adif empieza a publicar la información concreta de la Aemet de tramos de vía con mayor riesgo por motivos meteorológicos",
+     "ssylka": "https://www.20minutos.es/nacional/adif-empieza-publicar-informacion-concreta-aemet-tramos-via-con-mayor-riesgo-por-motivos-meteorologicos_7075921_0.html",
+     "vremya": "2026-12-20T18:52Z"
     }
    ]
   },
