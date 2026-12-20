@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-20T17:28Z",
+ "obnovleno": "2026-12-20T17:48Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 15 свежих",
-  "RTVE: 1 подходящих из 50 свежих",
-  "El País: 1 подходящих из 3 свежих",
+  "EFE: 2 подходящих из 11 свежих",
+  "RTVE: 0 подходящих из 55 свежих",
+  "El País: 1 подходящих из 2 свежих",
   "El Mundo: 5 подходящих из 8 свежих",
-  "20minutos: 2 подходящих из 15 свежих",
+  "20minutos: 2 подходящих из 11 свежих",
   "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -358,26 +358,6 @@
      "zagolovok": "\"La IA no te puede ayudar a ganar la Lotería de Navidad\" - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkQ2NGJ3NXdZb0Zfam1GY3FueFR4ZGpUZlF2akdRUjV4ZndablBxd2ZsbTh6UjFjOFhOTUx0RG1Oc2VjTlZhd1ZGVjFuN29IaGh0dktaaGRzUXVXQlZHUUpkX19YN3N4TU9LTXhMMEYxeGdxeUMyMnBob0tHVk5IWkEzQlU4R1d3RVV2X2dhRE1pYlhldTA4Sk50Q0REY3R4YU5xN2xFVXhXN0txNTV2Wi1UWkQ?oc=5",
      "vremya": "2026-12-20T11:58Z"
-    }
-   ]
-  },
-  {
-   "tema": "Alerta roja por olas de 12 metros en el noroeste peninsular, y aviso naranja por nieve en Pirineos y Valle de Arán - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-20T11:43Z",
-   "poslednee": "2026-12-20T11:43Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHMFY3cGFsbVJEejR1c2FGMy0zTUlPUnFYT1hib0kzVTdIR3hPVGZYcTJOZ2c2T3NCWXpFX3VjU0ZlanAzMnhMTnhKS1V2bk1EN054eERKYmpnY2Y1M2M2Q2xVamw4M1lSNzZmVHBubw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Alerta roja por olas de 12 metros en el noroeste peninsular, y aviso naranja por nieve en Pirineos y Valle de Arán - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHMFY3cGFsbVJEejR1c2FGMy0zTUlPUnFYT1hib0kzVTdIR3hPVGZYcTJOZ2c2T3NCWXpFX3VjU0ZlanAzMnhMTnhKS1V2bk1EN054eERKYmpnY2Y1M2M2Q2xVamw4M1lSNzZmVHBubw?oc=5",
-     "vremya": "2026-12-20T11:43Z"
     }
    ]
   }
