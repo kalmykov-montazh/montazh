@@ -3,10 +3,10 @@
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 2 подходящих из 11 свежих",
-  "RTVE: 1 подходящих из 67 свежих",
+  "RTVE: 1 подходящих из 73 свежих",
   "El País: 1 подходящих из 4 свежих",
   "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 3 подходящих из 15 свежих",
+  "20minutos: 3 подходящих из 14 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -40,7 +40,7 @@
    ]
   },
   {
-   "tema": "Avalancha de ciberataques a las puertas de la Navidad donde todos son objetivo: de Redsys y la AEAT a Renfe y GLS",
+   "tema": "Avalancha de ciberataques a las puertas de la Navidad donde todos son objetivo: de Redsys y la AEAT a Renfe a GLS",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -48,12 +48,19 @@
    "pervoe": "2026-12-20T14:11Z",
    "poslednee": "2026-12-20T14:11Z",
    "ssylki": [
+    "https://www.20minutos.es/tecnologia/actualidad/avalancha-ciberataques-puertas-navidad-donde-todos-son-objetivos-redsys-agencia-tributaria-renfe-gls_7075845_0.html",
     "https://www.20minutos.es/tecnologia/actualidad/avalancha-ciberataques-puertas-navidad-donde-todos-son-objetivos-redsys-agencia-tributaria-renfe-gls_7075845_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "Avalancha de ciberataques a las puertas de la Navidad donde todos son objetivo: de Redsys y la AEAT a Renfe y GLS",
+     "ssylka": "https://www.20minutos.es/tecnologia/actualidad/avalancha-ciberataques-puertas-navidad-donde-todos-son-objetivos-redsys-agencia-tributaria-renfe-gls_7075845_0.html",
+     "vremya": "2026-12-20T14:11Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Avalancha de ciberataques a las puertas de la Navidad donde todos son objetivo: de Redsys y la AEAT a Renfe a GLS",
      "ssylka": "https://www.20minutos.es/tecnologia/actualidad/avalancha-ciberataques-puertas-navidad-donde-todos-son-objetivos-redsys-agencia-tributaria-renfe-gls_7075845_0.html",
      "vremya": "2026-12-20T14:11Z"
     }
