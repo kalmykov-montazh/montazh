@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-20T13:46Z",
+ "obnovleno": "2026-12-20T14:06Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 12 свежих",
-  "RTVE: 1 подходящих из 87 свежих",
-  "El País: 1 подходящих из 3 свежих",
-  "El Mundo: 0 подходящих из 6 свежих",
-  "20minutos: 2 подходящих из 12 свежих",
+  "EFE: 2 подходящих из 11 свежих",
+  "RTVE: 0 подходящих из 72 свежих",
+  "El País: 1 подходящих из 4 свежих",
+  "El Mundo: 0 подходящих из 5 свежих",
+  "20minutos: 1 подходящих из 10 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -125,19 +125,12 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-20T08:01Z",
+   "pervoe": "2026-12-20T11:58Z",
    "poslednee": "2026-12-20T11:58Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUDAzMVRYb005UURTS3hITmd4Zm9TeS1iWWlBYXY2YTUtaWhIQjJ5U1hodktCN2VpLVpoMXlSaGkteUFiZFFER0pYYkxMTGhXQ3FMTHNISnFnZmtyNjJzbzJYZll2ajhDMTZGMDZjV2RsNC1XbzFONmM4ZGp5VTUtY09XWklqVVdyNzNPeUg0d2x2N2h0c0hhQmR3?oc=5",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkQ2NGJ3NXdZb0Zfam1GY3FueFR4ZGpUZlF2akdRUjV4ZndablBxd2ZsbTh6UjFjOFhOTUx0RG1Oc2VjTlZhd1ZGVjFuN29IaGh0dktaaGRzUXVXQlZHUUpkX19YN3N4TU9LTXhMMEYxeGdxeUMyMnBob0tHVk5IWkEzQlU4R1d3RVV2X2dhRE1pYlhldTA4Sk50Q0REY3R4YU5xN2xFVXhXN0txNTV2Wi1UWkQ?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Lotería de Navidad 2026: ¿cuánto dinero del premio se queda Hacienda? - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUDAzMVRYb005UURTS3hITmd4Zm9TeS1iWWlBYXY2YTUtaWhIQjJ5U1hodktCN2VpLVpoMXlSaGkteUFiZFFER0pYYkxMTGhXQ3FMTHNISnFnZmtyNjJzbzJYZll2ajhDMTZGMDZjV2RsNC1XbzFONmM4ZGp5VTUtY09XWklqVVdyNzNPeUg0d2x2N2h0c0hhQmR3?oc=5",
-     "vremya": "2026-12-20T08:01Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "\"La IA no te puede ayudar a ganar la Lotería de Navidad\" - RTVE.es",
@@ -390,33 +383,6 @@
      "zagolovok": "El PP retoma el martes el traspaso de poderes con el Gobierno destapando a sus ministrables",
      "ssylka": "https://www.europapress.es/nacional/noticia-pp-retoma-martes-traspaso-poderes-gobierno-destapando-ministrables-20261220092956.html",
      "vremya": "2026-12-20T08:29Z"
-    }
-   ]
-  },
-  {
-   "tema": "Suben las pensiones, reabre la vía Sevilla-Madrid, La 1 vuelve a ser la primera y otras buenas noticias - RTVE.es - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-20T07:58Z",
-   "poslednee": "2026-12-20T08:00Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb3pBVlFXODZkYmdIbWtmTWZYTGEzdjJ2dnQwd3RyckRjOXFjSWhYWDdfYklqN2V2X1R1ZG5SdmgyeFhyRFdhRXhJSlRDdzZuTGRhaVRjdGx2c20xdmgtendscC1kSk1xcFB5WF9rdEExYnJMMHphNWFaSTB5bFB1X3lhTDJsLW1JNVk1cXV1TUcxUlEzUjcyOG5zeDFYbzJlTHlDVzJyTmtSdllYQUk1NmRXVQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb3pBVlFXODZkYmdIbWtmTWZYTGEzdjJ2dnQwd3RyckRjOXFjSWhYWDdfYklqN2V2X1R1ZG5SdmgyeFhyRFdhRXhJSlRDdzZuTGRhaVRjdGx2c20xdmgtendscC1kSk1xcFB5WF9rdEExYnJMMHphNWFaSTB5bFB1X3lhTDJsLW1JNVk1cXV1TUcxUlEzUjcyOG5zeDFYbzJlTHlDVzJyTmtSdllYQUk1NmRXVQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Suben las pensiones, reabre la vía Sevilla-Madrid, La 1 vuelve a ser la primera y otras buenas noticias - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb3pBVlFXODZkYmdIbWtmTWZYTGEzdjJ2dnQwd3RyckRjOXFjSWhYWDdfYklqN2V2X1R1ZG5SdmgyeFhyRFdhRXhJSlRDdzZuTGRhaVRjdGx2c20xdmgtendscC1kSk1xcFB5WF9rdEExYnJMMHphNWFaSTB5bFB1X3lhTDJsLW1JNVk1cXV1TUcxUlEzUjcyOG5zeDFYbzJlTHlDVzJyTmtSdllYQUk1NmRXVQ?oc=5",
-     "vremya": "2026-12-20T07:58Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Suben las pensiones, reabre la vía Sevilla-Madrid, La 1 vuelve a ser la primera y otras buenas noticias - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb3pBVlFXODZkYmdIbWtmTWZYTGEzdjJ2dnQwd3RyckRjOXFjSWhYWDdfYklqN2V2X1R1ZG5SdmgyeFhyRFdhRXhJSlRDdzZuTGRhaVRjdGx2c20xdmgtendscC1kSk1xcFB5WF9rdEExYnJMMHphNWFaSTB5bFB1X3lhTDJsLW1JNVk1cXV1TUcxUlEzUjcyOG5zeDFYbzJlTHlDVzJyTmtSdllYQUk1NmRXVQ?oc=5",
-     "vremya": "2026-12-20T08:00Z"
     }
    ]
   }
