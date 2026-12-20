@@ -1,12 +1,14 @@
 {
- "obnovleno": "2026-12-20T16:07Z",
+ "obnovleno": "2026-12-20T16:27Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 12 свежих",
-  "RTVE: 1 подходящих из 53 свежих",
+  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "EFE: 0 подходящих из 0 свежих",
+  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "RTVE: 0 подходящих из 0 свежих",
   "El País: 0 подходящих из 3 свежих",
-  "El Mundo: 2 подходящих из 3 свежих",
-  "20minutos: 2 подходящих из 16 свежих",
+  "El Mundo: 2 подходящих из 4 свежих",
+  "20minutos: 1 подходящих из 14 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -309,26 +311,6 @@
      "zagolovok": "Científicos en el exterior esperan que el cambio de Gobierno sea \"positivo\" para retener talento e \"investigar en casa\"",
      "ssylka": "https://www.europapress.es/ciencia/laboratorio/noticia-cientificos-exterior-esperan-cambio-gobierno-sea-positivo-retener-talento-investigar-casa-20261220114506.html",
      "vremya": "2026-12-20T10:45Z"
-    }
-   ]
-  },
-  {
-   "tema": "La huelga ferroviaria en Portugal acumula más de 1.300 cancelaciones - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-20T10:18Z",
-   "poslednee": "2026-12-20T10:18Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TSWNYSTZqaFhvU3FSNDR4M3lHc2R5X3JXUTY2akJ3Y1R3TEdSN2pndGhmXzJ2dXlfTWV0bkdhd2JGN25DbE1sZk4zZGpiUjNDT2ZUQngzOUZSRVdEbVB5VmxTQU9fOUpvM0dHaEE5dmM3Qm40SkE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La huelga ferroviaria en Portugal acumula más de 1.300 cancelaciones - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TSWNYSTZqaFhvU3FSNDR4M3lHc2R5X3JXUTY2akJ3Y1R3TEdSN2pndGhmXzJ2dXlfTWV0bkdhd2JGN25DbE1sZk4zZGpiUjNDT2ZUQngzOUZSRVdEbVB5VmxTQU9fOUpvM0dHaEE5dmM3Qm40SkE?oc=5",
-     "vremya": "2026-12-20T10:18Z"
     }
    ]
   }
