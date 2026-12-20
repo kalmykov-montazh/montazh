@@ -15,9 +15,9 @@ R = {
     "shpargalka": ok("shpargalka_oshibki.png", "Бесплатная шпаргалка: 5 ошибок при переходе с защиты на ВНЖ"),
     "ipoteka": ok("usl_ipoteka.png", "Ипотека в Испании? Подключим проверенного брокера"),
     "rastam": ok("usl_rastam.png", "Машина на испанских номерах — всё под ключ"),
-    "oae": ok("usl_oae.png", "Квартира в Дубае или Эмиратах? Подберём под ваш бюджет"),
+    "oae": ok("usl_oae.png", "Квартира в Дубае или Эмиратах"),
     "perevod": ok("usl_perevod.png", "Перевод денег в Испанию из вашей страны, с документами"),
-    "upravl": ok("usl_upravl.png", "Сдаёте квартиру в Валенсии? Возьмём в управление"),
+    "upravl": ok("usl_upravl.png", "Сдаёте квартиру? Управление под ключ"),
     "mebel": ok("usl_mebel.png", "Кухни и шкафы на заказ в Валенсии"),
     "remont": ok("usl_remont.png", "Ремонт квартиры под ключ в Валенсии"),
     "kondic": ok("usl_kondic.png", "Установка и чистка кондиционеров"),
@@ -41,7 +41,7 @@ R = {
     "reys": ok("razd_reys.png", "Рейс задержали или отменили? Можно вернуть деньги"),
     "bagazh": ok("razd_bagazh.png", "Где оставить чемодан в любом городе"),
     "avto": ok("razd_avto.png", "Аренда машины в Испании и Европе"),
-    "oteli": ok("razd_oteli.png", "Отели и жильё для поездки"),
+    "oteli": ok("razd_oteli.png", "Ещё ищете квартиру или едете в поездку? Отели по всему миру"),
     "transfer": ok("razd_transfer.png", "Трансфер из аэропорта до двери"),
     "paromy": ok("razd_paromy.png", "Билеты на паромы и на острова"),
     "poezda": ok("razd_poezda.png", "Билеты на поезда по Испании и Европе"),
@@ -77,8 +77,8 @@ TEMY = [
     (r"испанск\w* язык|языков\w* школ|\bdele\b|учебн\w* виз", ["espanole"]),
     (r"страхов", ["strahovka"]),
     (r"временн\w* защит|модификац|\bвнж\b|\btie\b|резиденц|гражданств|аутоном|автоном|налог|документ", ["yuristy", "shpargalka"]),
-    (r"залог|договор аренд|хозяин|выселен|съехать", ["razbor"]),
-    (r"снять квартир|аренд", ["chek"]),
+    (r"залог|договор аренд|хозяин|выселен|съехать", ["oteli", "strahovka", "oteli", "razbor"]),  # 20.12.2026: отель на первое время, разбор изредка
+    (r"снять квартир|аренд", ["oteli", "strahovka", "oteli", "chek"]),
     (r"спортзал|тренажерн|тренировк|фитнес|протеин|креатин|спортпит|спортивн\w* питани|качалк|мышц|похуде", ["dropply"]),
     (r"собак|кошк|питом|ветеринар|корм для|лакомств", ["maikai"]),  # 14.12.2026
     (r"парк развлечен|портавентур|portaventura|аквапарк|музе|достопримечат", ["tui"]),  # 14.12.2026
@@ -87,8 +87,9 @@ TEMY = [
     (r"сч[её]т в банке|открыть сч[её]т|банковск\w* сч[её]т", ["bbva"]),
 ]
 
-# 19.12.2026 (решение Евгения): общий круг. Протеин, корм, кухни, ремонт, растаможка, Дубай, кондиционеры, школы — только в ролик ровно на эту тему
-KRUG = ["yuristy", "oteli", "shpargalka", "bilety", "vpn", "yuristy", "esim", "perevod", "avto", "shpargalka", "str_poezdka", "poezdki", "transfer"]
+# Общий круг. Протеин, корм, кухни, ремонт, Дубай, кондиционеры — только в ролик ровно на эту тему
+# 20.12.2026 (Евгений, единая концепция): половина — поездки и VPN, юристы 3 из 20, остальное партнёры
+KRUG = ["oteli", "yuristy", "avto", "espanole", "bilety", "vpn", "ipoteka", "reys", "strahovka", "esim", "shpargalka", "bagazh", "transfer", "rastam", "str_poezdka", "perevod", "paromy", "yuristy", "poezdki", "oteli"]
 # скрин -> плашка Мус (hf/plashki_muse/<имя>.png). Нет пары — остаётся старый скрин
 MUSE = {"usl_yuristy.png": "yurist", "shpargalka_oshibki.png": "zashita_vnzh", "usl_ipoteka.png": "ipoteka", "usl_rastam.png": "avto", "usl_oae.png": "dubai", "usl_perevod.png": "perevod",
         "usl_upravl.png": "upravlenie", "usl_mebel.png": "kuhni", "usl_remont.png": "remont", "usl_kondic.png": "kond", "usl_strahovka.png": "strahovka", "usl_espanole.png": "shkoly",

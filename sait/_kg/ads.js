@@ -11,8 +11,8 @@ const A = {
   // поездки
   avto: '🚗 Аренда авто по Испании и Европе',
   bilety: '✈️ Дешёвые авиабилеты из Испании',
-  oteli: '🏨 Подберу 3 отеля на ваши даты за минуту — реальные цены, бронь у нас',   // 17.12.2026: наш сайт и бот, было Trip.com
-  falyas: '🔥 Отели на Фальяс в Валенсии, 15–20 марта: подберу 3 варианта по реальным ценам',   // 18.12.2026, убрать после 19.03.2027
+  oteli: '🏨 Ищете отель? 3 варианта на ваши даты с реальными ценами',   // 17.12.2026: наш сайт и бот, было Trip.com
+  falyas: '🔥 Отели на Фальяс в Валенсии, 15–20 марта: 3 варианта с реальными ценами',   // 18.12.2026, убрать после 19.03.2027
   sroki: '📅 Когда у вас 5 лет для ПМЖ и когда менять TIE: посчитает и напомнит бот',   // 18.12.2026
   simbye: '📲 eSIM −15% по промокоду KALMYKOV — интернет в поездке',
   transfer: '🚕 Трансфер из аэропорта — заранее и по фиксированной цене',
@@ -43,7 +43,7 @@ const A = {
   remont: '🔨 Ремонт квартиры под ключ',
   kondicionery: '❄️ Кондиционеры: установка и чистка',
   legalizaciya: '💶 Перевод денег из Украины в Испанию с документами для испанского банка',
-  upravlenie: '🏠 Сдаёте квартиру в Валенсии? Возьмём в управление: посуточно, надолго или по комнатам',
+  upravlenie: '🏠 Сдаёте квартиру в Валенсии? Управление под ключ: посуточно, надолго или по комнатам',
   bbva: '💳 Счёт в BBVA и бонус до 450 € по коду приглашения',
   cheklist: '📋 Бесплатный чек-лист: 10 пунктов до подписи договора аренды',
   oshibki: '⚠️ Переходите с защиты на ВНЖ? Бесплатная шпаргалка: 5 ошибок, на которых теряют месяцы',   // 13.12.2026 главный упор
@@ -140,56 +140,43 @@ const A = {
   alirasprodazha: '🛍 AliExpress на испанском — акции и купоны каждый день',
 };
 
-// 10.12.2026 23:02 (Евгений): недвижимость из рекламы убрана — нет 'investory' (Макс). Хозяевам — только 'upravlenie'
-// 13.12.2026: 'oae' вернули — у Яны своя форма kalmykovgroup.com/oae/ (2 раза за круг + по темам Эмиратов и Дубая)
-// Круг: поездки вперемешку с партнёрами, чтобы подряд не шло 5 прокатов машин
+// 20.12.2026 (решение Евгения 17:48 и 17:50, ЕДИНАЯ КОНЦЕПЦИЯ, файл проекта «Реклама и концовки — единая концепция»):
+// каждая вторая — поездки и VPN (50%), юристы 15% (потолок 35%), партнёры 20%, магазины 10%, свои гайды 5%. Калькулятора нет, разбор договора раз за круг.
+// Порядок двадцатки: П Ю П Пр П М П Пр П Ю П Пр П М П Пр П Ю П Св. Новый партнёр — заменить им строку того же вида, доли держать.
+// Не ставим: investory, iberdrola (пауза), автобусы, ситы. Круг до 20.12.2026 — в истории git
 const ROTA_KEYS = [
-  'avto', 'ipoteka', 'priehal', 'petplan', 'bilety', 'cheklist', 'oteli', 'rastamozhka', 'sroki', 'arendagaid', 'simbye', 'yuristy', 'espanole', 'muzei',
-  'transfer', 'vpn', 'bbva', 'aip', 'videogaid', 'ekskursii', 'fit2trip', 'mebel', 'bagazh', 'strahovka', 'priehal', 'audiogid', 'razbor', 'euroace', 'talkual', 'falyas',
-  'economybookings', 'surfshark', 'arendagaid', 'remont', 'airalo', 'legalizaciya', 'tiqets', 'kondicionery', 'petgood', 'espanole', 'welcome', 'upravlenie',
-  'sputnik', 'hidemy', 'videogaid', 'aviaapp', 'montazh', 'qeeq', 'esim', 'vosk', 'autoeurope', 'amigo', 'getrentacar',
-  'fallasgaid', 'amazon', 'vpechatleniya', 'kemping', 'vino', 'nordpass', 'chay', 'podarok', 'kosmetika',
-  // 08.12.2026: AliExpress — 5 раз за круг вперемешку
-  'alinovym', 'avto', 'alidom', 'oteli', 'alisklad', 'espanole', 'alitech', 'ipoteka', 'aliavto',
-  // 09.12.2026: Gshopper и Newchic — по 2 раза за круг
-  'tehnika', 'bilety', 'odezhda', 'yuristy', 'tehnika', 'priehal', 'odezhda',
-  // 10.12.2026: Amazon отдельно, скидки дня, распродажа AliExpress, английский онлайн
-  'amazones', 'falyas', 'amazonofertas', 'espanole', 'alirasprodazha', 'englisharmy', 'amazones',
-  // 10.12.2026: паромы 2 раза за круг, свет и текстиль по разу
-  'paromy', 'arendagaid', 'lampy', 'oteli', 'paromy', 'espanole', 'tekstil',
-  // 10.12.2026: зарядные станции ALLPOWERS 2 раза за круг
-  'zaryad', 'priehal', 'avto', 'zaryad',
-  // 10.12.2026 вечер: новые партнёры по разу, подарки (NOTINO) 2 раза до праздников
-  'notino', 'falyas', 'trainline', 'radio', 'axa', 'preply', 'notino', 'ferryhopper', 'gocity', 'saily', 'philips', 'tiendanimal', 'ecoflow', 'audible',
-  // 11.12.2026: Moulinex, SAILO, Plan B по разу за круг
-  'moulinex', 'oteli', 'sailo', 'espanole', 'planb',
-  // 12.12.2026: Söll (лыжи) по разу за круг
-  'soll',
-  // 13.12.2026: Dropply (спортпит) 2 раза за круг — Евгений «везде»
-  'dropply', 'falyas', 'yuristy', 'dropply',
-  // 14.12.2026: Maikai Pets (питомцы) по разу за круг
-  'maikai', 'avto',
-  // 14.12.2026: Webgains — TUI Musement и WattCycle по разу за круг
-  'tui', 'oteli', 'wattcycle', 'espanole',
-  // 16.12.2026: Iberdrola 2 раза за круг (70 € за договор), Fortuna Digital по разу
-  'falyas', 'igry', 'yuristy', 'avto', // ПАУЗА 18.12.2026: Iberdrola в соцсетях только по согласованию, ждём ответа David Sainero (Tradedoubler)
-  // 13.12.2026: недвижимость в ОАЭ (Яна) 2 раза за круг
-  'oae', 'oteli', 'yuristy', 'oae',
-  // 13.12.2026 (Евгений): мебель (Владимир Гой) и перевод денег (Даниил) — обязательно, ещё по разу за круг
-  'mebel', 'priehal', 'legalizaciya', 'avto',
-  // 13.12.2026: управление (Сергей и Кристина) ещё раз за круг
-  'upravlenie', 'falyas',
-  // 13.12.2026 (Евгений): модификация защиты в ВНЖ — главный упор: шпаргалка и юристы ещё по 2 раза за круг
-  'oshibki', 'sroki', 'avto', 'yuristy', 'oteli', 'oshibki', 'espanole', 'yuristy', 'bilety',
-  // 10.12.2026: новые гайды, покупка и поиск квартиры по 2 раза за круг
-  'pokupkagaid', 'falyas', 'poiskgaid', 'hozyaingaid', 'avto', 'ispanskiygaid', 'valenciagaid', 'pokupkagaid', 'espanole', 'poiskgaid',
-  'sroki', 'falyas',
+  'avto', 'yuristy', 'oteli', 'ipoteka', 'bilety', 'amazon', 'simbye', 'espanole', 'vpn', 'oshibki',
+  'kompensaciya', 'rastamozhka', 'transfer', 'alinovym', 'bagazh', 'strahovka', 'trainline', 'yuristy', 'axa', 'arendagaid',
+  'oteli', 'sroki', 'avto', 'aip', 'paromy', 'notino', 'falyas', 'legalizaciya', 'bilety', 'yuristy',
+  'surfshark', 'euroace', 'ekskursii', 'amazones', 'airalo', 'upravlenie', 'economybookings', 'yuristy', 'welcome', 'priehal',
+  'oteli', 'oshibki', 'avto', 'petplan', 'muzei', 'zaryad', 'fit2trip', 'espanole', 'bilety', 'yuristy',
+  'vpn', 'mebel', 'kompensaciya', 'petgood', 'getrentacar', 'bbva', 'planb', 'yuristy', 'tiqets', 'valenciagaid',
+  'bagazh', 'oshibki', 'simbye', 'ipoteka', 'trainline', 'amazonofertas', 'oteli', 'strahovka', 'tui', 'yuristy',
+  'transfer', 'rastamozhka', 'avto', 'philips', 'aviaapp', 'aip', 'saily', 'oshibki', 'gocity', 'cheklist',
+  'avto', 'yuristy', 'oteli', 'remont', 'bilety', 'alidom', 'esim', 'oae', 'vpn', 'sroki',
+  'kompensaciya', 'espanole', 'transfer', 'tehnika', 'bagazh', 'legalizaciya', 'trainline', 'yuristy', 'iati', 'pokupkagaid',
+  'oteli', 'oshibki', 'avto', 'ipoteka', 'ferryhopper', 'vpechatleniya', 'falyas', 'espanole', 'bilety', 'yuristy',
+  'hidemy', 'rastamozhka', 'sputnik', 'kosmetika', 'amigo', 'strahovka', 'qeeq', 'yuristy', 'welcome', 'ispanskiygaid',
+  'oteli', 'oshibki', 'avto', 'aip', 'audiogid', 'alitech', 'axa', 'legalizaciya', 'bilety', 'yuristy',
+  'surfshark', 'euroace', 'kompensaciya', 'amazon', 'autoeurope', 'upravlenie', 'sailo', 'yuristy', 'kemping', 'priehal',
+  'avto', 'oshibki', 'oteli', 'petplan', 'bilety', 'odezhda', 'simbye', 'espanole', 'vpn', 'yuristy',
+  'kompensaciya', 'mebel', 'transfer', 'nordpass', 'bagazh', 'bbva', 'trainline', 'sroki', 'fit2trip', 'fallasgaid',
+  'oteli', 'yuristy', 'avto', 'ipoteka', 'paromy', 'tekstil', 'falyas', 'strahovka', 'bilety', 'yuristy',
+  'vpn', 'rastamozhka', 'ekskursii', 'alirasprodazha', 'airalo', 'aip', 'economybookings', 'oshibki', 'welcome', 'razbor',
+  'vosk', 'yuristy', 'oteli', 'remont', 'avto', 'amazones', 'axa', 'oae', 'bilety', 'yuristy',
+  'simbye', 'espanole', 'kompensaciya', 'dropply', 'getrentacar', 'legalizaciya', 'tiqets', 'oshibki', 'bagazh', 'poiskgaid',
 ];
 export const ROTA = ROTA_KEYS.map(k => [k, A[k]]);
 
 // По теме: первое совпадение, которое не повторяет прошлую рекламу
 const TOPIC_NEWS = [
   [/эмират|\bоаэ\b|дуба[йея]|абу.даби|шарджа|\buae\b/, 'oae'],
+  // 20.12.2026 (Евгений): сначала то, на чём зарабатываем, и словами про ситуацию человека (3-й элемент — своя надпись, до 44 знаков)
+  [/покупк\S* (квартир|жиль|дом)|купить (квартир|жиль|дом)|цены на жиль/, 'ipoteka', '🏦 Покупаете квартиру? Брокер по ипотеке'],
+  [/сдают|сдать квартир|доход от аренд|нерезидент/, 'upravlenie', '🏠 Сдаёте квартиру? Управление под ключ'],
+  [/испанск\S* (язык|курс)|выучить испанск|учить испанск|языков\S* школ|\bdele\b/, 'espanole', '🇪🇸 Учите испанский? Языковая школа'],
+  [/испанск\S* (язык|курс)|учить испанск|языков\S* школ|\bdele\b/, 'euroace'],
+  [/валенси\S* (турист|поездк|выходн)|что посмотреть в валенси/, 'oteli', '🏨 Едете в Валенсию? Цены на отели'],
   // 10.12.2026: новые гайды по теме
   [/покупк\S* (квартир|жиль|дом)|купить (квартир|жиль|дом)|itp|налог на покупк|нотариус|задат/, 'pokupkagaid'],
   [/хозяев|хозяин\S* квартир|сдают|сдать квартир|доход от аренд|нерезидент/, 'hozyaingaid'],
@@ -239,8 +226,10 @@ const TOPIC_NEWS = [
   // 17.12.2026 (Евгений): договор покупки не разбираем — под такими новостями юристы и гайд по покупке
   [/договор\S* (купл|покуп)|купл\S*.продаж/, 'yuristy'],
   [/договор\S* (купл|покуп)|купл\S*.продаж/, 'pokupkagaid'],
+  // 20.12.2026: под арендой сначала отель на первое время и страховка, разбор и гайд — только если эти были недавно
+  [/договор\S* аренд|аренд\S* (квартир|жиль)|залог|хозяин|арендатор|жилец|съ[её]м/, 'oteli', '🏨 Ещё ищете квартиру? Отель на 2 недели'],
+  [/договор\S* аренд|аренд\S* (квартир|жиль)|залог|хозяин|арендатор|жилец|съ[её]м/, 'strahovka', '🛡 Снимаете квартиру? Страховка жилья'],
   [/договор\S* аренд/, 'razbor'],
-  [/договор\S* аренд/, 'videogaid'],
   [/аренд\S* (квартир|жиль)|залог|хозяин|арендатор|жилец|съ[её]м/, 'cheklist'],
   [/аренд\S* (квартир|жиль)|залог|хозяин|арендатор|жилец|съ[её]м/, 'arendagaid'],
   [/сдава\S* квартир|сда[тч]\S* квартир|туристическ\S* (квартир|лиценз)|посуточн|хозяев\S* квартир/, 'upravlenie'],
@@ -259,17 +248,20 @@ const TOPIC_NEWS = [
   [/страхов\S* (в поездк|путешеств|для визы)|шенген/, 'fit2trip'],
   [/страхов/, 'strahovka'],
   [/рейс|самол[её]т|аэропорт|авиа|лоукост|ryanair|vueling|iberia|wizz/, 'bilety'],
-  [/машин|авто|водител|дтп|\bdgt\b|прав[ао]? |бензин|трасс|itv|парков/, 'avto'],
+  [/машин|авто|водител|дтп|\bdgt\b|прав[ао]? |бензин|трасс|itv|парков/, 'avto', '🚗 Своей машины пока нет? Аренда авто'],
   [/роуминг|мобильн|связь|интернет|сим-карт|\besim\b/, 'simbye'],
   [/музе|выставк|достопримечат/, 'muzei'],
   [/парк развлечен|портавентур|portaventura|аквапарк|билет\S* в музе|без очеред|достопримечат/, 'tui'],   // 14.12.2026 TUI Musement
   [/экскурс|гид/, 'ekskursii'],
   [/экскурс|гид/, 'tui'],   // 14.12.2026: если Tripster был недавно — TUI Musement
   [/отпуск|турист|туризм|отел|путешеств|праздник|пасх|рождеств|мост/, 'oteli'],
+  [/отпуск|турист|туризм|путешеств|праздник|пасх|рождеств|мост/, 'bilety', '✈️ Родные летят в гости? Цены на билеты'],
+  [/отпуск|турист|туризм|путешеств|праздник|пасх|рождеств|мост/, 'axa'],
 ];
 const TOPIC_ECON = [
   [/эмират|\bоаэ\b|дуба[йея]|абу.даби|шарджа|\buae\b/, 'oae'],
   // ПАУЗА 18.12.2026, ждём ответа Tradedoubler: [/сч[её]т\S* за (свет|газ|электр)|тариф\S* (на )?(свет|газ|электр)|цен\S* (на )?(свет|газ|электр)|электроэнерг|электричеств|поставщик\S* (света|газа|электр)|iberdrola|ибердрол/, 'iberdrola'],   // 16.12.2026 Iberdrola
+  [/покупк\S* (квартир|жиль)|цены на жиль|ипотек|itp/, 'ipoteka', '🏦 Покупаете квартиру? Брокер по ипотеке'],
   [/покупк\S* (квартир|жиль)|цены на жиль|ипотек|itp/, 'pokupkagaid'],
   [/подар|рождеств|новогодн|нов\S* год|корол\S* маг|три корол|reyes/, 'vpechatleniya'],
   [/(^|[^а-яё])вин[оау]([^а-яё]|$)|винн|винодел/, 'vino'],
@@ -279,6 +271,8 @@ const TOPIC_ECON = [
   [/легализац|происхожден\S* (денег|средств)|перевести деньги|перевод\S* денег|ввоз\S* денег|завести деньги|крипт|биткоин|стейбл|usdt|наличн\S* (денег|деньг|евро|доллар)|сбережени|отмыван|блокир\S* сч[её]т/, 'legalizaciya'],
   [/налог|декларац|наследств|autónomo|автономо|irpf|hacienda|пособ|пенси/, 'yuristy'],
   [/банк|сч[её]т|вклад|депозит|\bbbva\b/, 'bbva'],
+  [/аренд|залог|хозяин|арендатор/, 'oteli', '🏨 Ещё ищете квартиру? Отель на 2 недели'],
+  [/аренд|залог|хозяин|арендатор/, 'strahovka', '🛡 Снимаете квартиру? Страховка жилья'],
   [/аренд|залог|хозяин|арендатор/, 'cheklist'],
   [/аренд|залог|хозяин|арендатор/, 'arendagaid'],
   [/собак|кошк|питом|ветеринар/, 'petplan'],
@@ -295,10 +289,10 @@ const TOPIC_ECON = [
 // pos — позиция круга (KV adrota / eadrota). Ни по теме, ни по кругу не ставим то, что было в последних 6 постах
 export function pickAd(text, last, pos, econ, forced) {
   const recent = String(last || '').split(',').filter(Boolean);
-  const out = (k, p) => [k, A[k], p, [k, ...recent.filter(x => x !== k)].slice(0, 6).join(',')];
+  const out = (k, p, own) => [k, own || A[k], p, [k, ...recent.filter(x => x !== k)].slice(0, 6).join(',')];
   if (forced && A[forced]) return out(forced, pos);
   const t = String(text || '').toLowerCase();
-  for (const [re, k] of (econ ? TOPIC_ECON : TOPIC_NEWS)) if (re.test(t) && !recent.includes(k)) return out(k, pos);
+  for (const [re, k, own] of (econ ? TOPIC_ECON : TOPIC_NEWS)) if (re.test(t) && !recent.includes(k)) return out(k, pos, own);
   let p = (parseInt(pos, 10) || 0) % ROTA.length;
   for (let i = 0; i < ROTA.length && recent.includes(ROTA[p][0]); i++) p = (p + 1) % ROTA.length;
   return out(ROTA[p][0], (p + 1) % ROTA.length);
@@ -308,13 +302,22 @@ export function pickAd(text, last, pos, econ, forced) {
 // Реклама в каналах короткая: хвост после тире, двоеточия, запятой или скобки отрезаем, если строка длиннее 44 знаков.
 // Пометку «партнёрская ссылка» у Amazon и цену гайда не теряем. Не нравится, как обрезалось, — своя надпись в SHORT
 const SHORT = {
-  oteli: '🏨 Подберу 3 отеля на ваши даты', falyas: '🔥 Отели на Фальяс, 15–20 марта', sroki: '📅 Когда у вас 5 лет для ПМЖ: посчитает бот',
-  simbye: '📲 eSIM −15% по промокоду KALMYKOV', yuristy: '⚖️ Бесплатная консультация юриста', ipoteka: '🏦 Ипотека в Испании: брокер подберёт банк',
-  rastamozhka: '🚙 Растаможка и перерегистрация авто', legalizaciya: '💶 Перевод денег из Украины в Испанию', bbva: '💳 Счёт в BBVA и бонус до 450 €',
-  kompensaciya: '✈️ Задержали рейс? Проверьте компенсацию', upravlenie: '🏠 Возьмём вашу квартиру в управление', cheklist: '📋 Чек-лист к договору аренды, бесплатно',
-  oshibki: '⚠️ Шпаргалка: 5 ошибок при переходе на ВНЖ', aviaapp: '🔔 Приложение Aviasales следит за ценой', vpn: '🔐 VPN NordVPN: свои сайты и банк из Испании',
-  surfshark: '🛡 VPN Surfshark на всю семью', aip: '🎓 Учебная виза в Испанию через курс языка', euroace: '🗣 Испанский вечером, школа Euroace',
-  espanole: '🇪🇸 Испанский в Валенсии, школа Españolé', priehal: '📗 Гайд «Приехал в Испанию» по шагам', arendagaid: '📘 Гайд «Аренда жилья в Испании»',
+  qeeq: "🚘 Нужна машина надолго? Прокат дешевле",
+  autoeurope: "🚗 Прокат авто со страховкой в цене",
+  economybookings: "🚙 Машина прямо в аэропорту: сравните цены",
+  fit2trip: "🧳 Страховка в поездку за пару минут",
+  welcome: "🚖 Встречаете родных? Водитель в аэропорту",
+  transfer: ["🚕 Прилетаете ночью? Трансфер до двери", "🚕 Из аэропорта до двери, цена заранее"],
+  bagazh: ["🧳 Выселились, а рейс вечером? Сдайте чемодан", "🧳 Куда деть чемодан? Хранение багажа"],
+  bilety: ["✈️ Летите к родным? Сравните цены билетов", "✈️ Авиабилеты: сравните цены по всему миру", "✈️ Родные летят в гости? Цены на билеты"],
+  avto: ["🚗 Нужна машина? Аренда по всему миру", "🚗 Своей машины пока нет? Аренда авто", "🚗 Едете на выходные? Аренда машины"],
+  oteli: ["🏨 Ищете отель? 3 варианта на ваши даты", "🏨 Ещё ищете квартиру? Отель на 2 недели", "🏨 Едете на выходные? Цены на отели"], falyas: "🔥 Едете на Фальяс? Отели 15–20 марта", sroki: '📅 Когда у вас 5 лет для ПМЖ: посчитает бот',
+  simbye: ["📲 Едете за границу? eSIM −15%, код KALMYKOV", "📲 eSIM −15% по промокоду KALMYKOV"], yuristy: ["⚖️ Вопрос по ВНЖ? Первая консультация бесплатно", "⚖️ Бесплатная консультация юриста"], ipoteka: ["🏦 Покупаете квартиру? Брокер по ипотеке", "🏦 Банк отказал в ипотеке? Поможет брокер"],
+  rastamozhka: ["🚙 Машина на своих номерах? Растаможка", "🚙 Растаможка и перерегистрация авто"], legalizaciya: '💶 Перевод денег из Украины в Испанию', bbva: '💳 Счёт в BBVA и бонус до 450 €',
+  kompensaciya: ["✈️ Рейс опоздал? Проверьте компенсацию", "✈️ Отменили рейс? Проверьте, что вам положено"], upravlenie: "🏠 Сдаёте квартиру? Управление под ключ", cheklist: '📋 Чек-лист к договору аренды, бесплатно',
+  oshibki: '⚠️ Шпаргалка: 5 ошибок при переходе на ВНЖ', aviaapp: '🔔 Приложение Aviasales следит за ценой', vpn: ["🔐 Не открывается сайт? Поможет VPN", "🔐 Свой банк и ТВ из Испании через VPN"],
+  surfshark: "🛡 Один VPN на все телефоны семьи", aip: '🎓 Учебная виза в Испанию через курс языка', euroace: '🗣 Испанский вечером, школа Euroace',
+  espanole: ["🇪🇸 Учите испанский? Школа Españolé", "🇪🇸 Испанский в Валенсии, школа Españolé"], priehal: '📗 Гайд «Приехал в Испанию» по шагам', arendagaid: '📘 Гайд «Аренда жилья в Испании»',
   videogaid: '🎬 Видеогайд «Договор без ловушек», 29 €', pokupkagaid: '🏠 Гайд «Покупка жилья 2027», 19 €', poiskgaid: '🔑 Таблица поиска квартиры, 5 €',
   hozyaingaid: '📊 Таблица хозяина квартиры, 9 €', ispanskiygaid: '🗣 100 фраз на испанском для жизни, 6 €', valenciagaid: '🌴 Валенсия за 3 дня, маршрут, 6 €',
   fallasgaid: '🔥 Гайд «Фальяс 2027 в Валенсии»', amazon: '🛒 Для съёмной квартиры на Amazon (партнёрская ссылка)', amazones: '📦 Amazon Испании (партнёрская ссылка)',
@@ -322,9 +325,9 @@ const SHORT = {
   zaryad: '🔋 Зарядные станции ALLPOWERS', wattcycle: '🔋 Аккумуляторы WattCycle для дома и автодома', gocity: '🎟 Одна карта на музеи Барселоны и Мадрида',
   petgood: '🦴 Всё для питомца с доставкой по Испании', petplan: '🐶 Страховка для собаки или кошки', montazh: '🎬 Монтаж роликов через Telegram-бота',
   tehnika: '📱 Телефоны Xiaomi, OPPO, Vivo', englisharmy: '💄 Духи и одежда известных марок', podarok: '💐 Подарок с доставкой вместо букета',
-  vpechatleniya: '🎁 Подарок-впечатление: ужин, СПА', iati: '🩺 Страховка в поездку IATI', axa: '🩺 Страховка в поездку AXA', sputnik: '🗺 Экскурсии на русском по Испании',
-  muzei: '🏛 Билеты и экскурсии по всему миру', planb: '🏡 Жильё в поездку: хозяева пишут сами', saily: '📶 eSIM Saily для поездок', trainline: '🚆 Билеты на поезда Испании и Европы',
-  strahovka: '🛡 Страховка квартиры, здоровья и жизни', alitech: '🔋 Пауэрбанки и зарядки с AliExpress', alinovym: '🛍 AliExpress: скидки на первый заказ', mebel: '🪑 Кухни и шкафы на заказ в Валенсии',
+  vpechatleniya: '🎁 Подарок-впечатление: ужин, СПА', iati: "🩺 Нужна страховка для визы? Онлайн", axa: "🩺 Едете в отпуск? Страховка за пару минут", sputnik: '🗺 Экскурсии на русском по Испании',
+  muzei: '🏛 Билеты и экскурсии по всему миру', planb: '🏡 Жильё в поездку: хозяева пишут сами', saily: '📶 eSIM Saily для поездок', trainline: ["🚆 Едете поездом? Все билеты в одном поиске", "🚆 Билеты на поезда Испании и Европы"],
+  strahovka: ["🛡 Нужна страховка для ВНЖ? Есть специалист", "🛡 Страховка квартиры, здоровья и жизни"], alitech: '🔋 Пауэрбанки и зарядки с AliExpress', alinovym: '🛍 AliExpress: скидки на первый заказ', mebel: '🪑 Кухни и шкафы на заказ в Валенсии',
   kosmetika: '🎀 Натуральная косметика Vixxar', philips: '🍳 Аэрогрили и кофемашины Philips', moulinex: '☕ Кофеварки и блендеры Moulinex', soll: '⛷ Одежда для лыж и сноуборда Söll',
   dropply: '💪 Протеин, креатин и витамины Dropply', maikai: '🐶 Лакомства для собак и кошек', tui: '🎟 Экскурсии и билеты TUI по всей Испании', nordpass: '🔑 NordPass: все пароли семьи в одном месте',
   paromy: '⛴ Паромы на Майорку, Ибицу и в Марокко', airalo: '📶 eSIM Airalo по всей Европе', amigo: '📶 eSIM Amigo для поездок', preply: '🗣 Уроки языков онлайн на Preply', igry: '🎮 Ключи к играм для Steam и Epic',
@@ -332,7 +335,10 @@ const SHORT = {
   odezhda: '👗 Недорогая женская одежда Newchic', lampy: '💡 Лампы и свет для дома Minspira',
 };
 export function adShort(key, text) {
-  if (SHORT[key]) return SHORT[key];
+  // 20.12.2026: у темы своя надпись (3-й элемент в TOPIC) — она главнее; у ключа несколько надписей — чередуются по дням
+  if (text && text !== A[key] && [...String(text)].length <= 46) return text;
+  const s = SHORT[key];
+  if (s) return Array.isArray(s) ? s[Math.floor(Date.now() / 864e5) % s.length] : s;
   const t = String(text || '');
   if ([...t].length <= 44) return t;
   const c = t.split(/ — |: |, | \(/)[0];
