@@ -1,32 +1,35 @@
 {
- "obnovleno": "2026-12-20T20:50Z",
+ "obnovleno": "2026-12-20T21:11Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 7 свежих",
-  "RTVE: 0 подходящих из 67 свежих",
+  "EFE: 0 подходящих из 6 свежих",
+  "RTVE: 0 подходящих из 63 свежих",
   "El País: 0 подходящих из 4 свежих",
-  "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 4 подходящих из 18 свежих",
+  "El Mundo: 2 подходящих из 3 свежих",
+  "20minutos: 1 подходящих из 10 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "PP y Gobierno chocan por el traspaso de poder y Génova afea a Moncloa no comunicar su decisión sobre el indulto a García Ortiz",
-   "izdaniy": 3,
+   "tema": "El Gobierno indultará al ex fiscal general Álvaro García Ortiz en el Consejo de Ministros",
+   "izdaniy": 4,
    "izdaniya": [
     "20minutos",
     "EFE",
+    "El Mundo",
     "El País"
    ],
    "pervoe": "2026-12-20T16:58Z",
-   "poslednee": "2026-12-20T18:42Z",
+   "poslednee": "2026-12-20T20:57Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxOemtkTXZwNUMzZy1xWERoNmlNTmJ4ejBvMlBNMVlKNmpHVTZyOFp5Mll0d28yMnJqUWpNRktqU0ItWGZXNjdycWdzTlVJa0F1VnlYTHRaX2didy03aTRSMmtmQmZNNnA4Q3Q3U1JlaHllVV9FMDhLT18tTmotb2s5cQ?oc=5",
     "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html",
     "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html",
     "https://www.20minutos.es/nacional/pp-gobierno-chocan-por-traspaso-poder-genova-afea-moncloa-no-comunicar-su-decision-sobre-indulto-garcia-ortiz_7075912_0.html",
-    "https://www.20minutos.es/nacional/pp-gobierno-chocan-por-traspaso-poder-genova-afea-moncloa-no-comunicar-su-decision-sobre-indulto-garcia-ortiz_7075912_0.html"
+    "https://www.20minutos.es/nacional/pp-gobierno-chocan-por-traspaso-poder-genova-afea-moncloa-no-comunicar-su-decision-sobre-indulto-garcia-ortiz_7075912_0.html",
+    "https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html",
+    "https://www.20minutos.es/nacional/gobierno-indultara-ex-fiscal-general-alvaro-garcia-ortiz-consejo-ministros-este-lunes_7075943_0.html"
    ],
    "zametki": [
     {
@@ -58,6 +61,18 @@
      "zagolovok": "PP y Gobierno chocan por el traspaso de poder y Génova afea a Moncloa no comunicar su decisión sobre el indulto a García Ortiz",
      "ssylka": "https://www.20minutos.es/nacional/pp-gobierno-chocan-por-traspaso-poder-genova-afea-moncloa-no-comunicar-su-decision-sobre-indulto-garcia-ortiz_7075912_0.html",
      "vremya": "2026-12-20T18:42Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Gobierno indultará este lunes a su fiscal general del Estado como último acto de la 'era Sánchez'",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html",
+     "vremya": "2026-12-20T20:49Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno indultará al ex fiscal general Álvaro García Ortiz en el Consejo de Ministros",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-indultara-ex-fiscal-general-alvaro-garcia-ortiz-consejo-ministros-este-lunes_7075943_0.html",
+     "vremya": "2026-12-20T20:57Z"
     }
    ]
   },
