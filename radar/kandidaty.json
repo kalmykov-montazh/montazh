@@ -1,16 +1,36 @@
 {
- "obnovleno": "2026-12-20T16:48Z",
+ "obnovleno": "2026-12-20T17:08Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 13 свежих",
-  "RTVE: 1 подходящих из 46 свежих",
-  "El País: 0 подходящих из 3 свежих",
-  "El Mundo: 4 подходящих из 7 свежих",
-  "20minutos: 1 подходящих из 16 свежих",
-  "Europa Press: 0 подходящих из 0 свежих",
+  "EFE: 2 подходящих из 15 свежих",
+  "RTVE: 1 подходящих из 69 свежих",
+  "El País: 0 подходящих из 2 свежих",
+  "El Mundo: 4 подходящих из 8 свежих",
+  "20minutos: 1 подходящих из 15 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "El PP tacha de extrema gravedad que el Gobierno le oculte su decisión sobre el indulto al ex fiscal general García Ortiz - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-20T16:58Z",
+   "poslednee": "2026-12-20T16:58Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOemtkTXZwNUMzZy1xWERoNmlNTmJ4ejBvMlBNMVlKNmpHVTZyOFp5Mll0d28yMnJqUWpNRktqU0ItWGZXNjdycWdzTlVJa0F1VnlYTHRaX2didy03aTRSMmtmQmZNNnA4Q3Q3U1JlaHllVV9FMDhLT18tTmotb2s5cQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El PP tacha de extrema gravedad que el Gobierno le oculte su decisión sobre el indulto al ex fiscal general García Ortiz - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOemtkTXZwNUMzZy1xWERoNmlNTmJ4ejBvMlBNMVlKNmpHVTZyOFp5Mll0d28yMnJqUWpNRktqU0ItWGZXNjdycWdzTlVJa0F1VnlYTHRaX2didy03aTRSMmtmQmZNNnA4Q3Q3U1JlaHllVV9FMDhLT18tTmotb2s5cQ?oc=5",
+     "vremya": "2026-12-20T16:58Z"
+    }
+   ]
+  },
   {
    "tema": "El PP reduce a \"24 páginas y un Excel\" el \"conocimiento\" aportado por el Gobierno en el traspaso de poderes y Vox lo califica de \"tomadura de pelo\"",
    "izdaniy": 1,
