@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-20T19:49Z",
+ "obnovleno": "2026-12-20T20:10Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 7 свежих",
-  "RTVE: 0 подходящих из 39 свежих",
-  "El País: 0 подходящих из 6 свежих",
+  "EFE: 2 подходящих из 8 свежих",
+  "RTVE: 0 подходящих из 38 свежих",
+  "El País: 0 подходящих из 4 свежих",
   "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 6 подходящих из 15 свежих",
-  "Europa Press: 1 подходящих из 1 свежих",
+  "20minutos: 7 подходящих из 19 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -157,6 +157,26 @@
      "zagolovok": "Diez comunidades estarán este lunes en alerta por la borrasca Diane, que comenzará a alejarse antes de Navidad",
      "ssylka": "https://www.20minutos.es/nacional/diez-comunidades-estaran-este-lunes-alerta-por-borrasca-diane-que-comenzara-alejarse-antes-navidad_7075916_0.html",
      "vremya": "2026-12-20T18:12Z"
+    }
+   ]
+  },
+  {
+   "tema": "Comprobar Bonoloto: resultados de hoy, domingo 20 de diciembre de 2026",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-20T19:00Z",
+   "poslednee": "2026-12-20T19:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-domingo-20-diciembre-2026_7075927_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Comprobar Bonoloto: resultados de hoy, domingo 20 de diciembre de 2026",
+     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-domingo-20-diciembre-2026_7075927_0.html",
+     "vremya": "2026-12-20T19:00Z"
     }
    ]
   },
@@ -324,46 +344,6 @@
      "zagolovok": "Avalancha de ciberataques a las puertas de la Navidad donde todos son objetivo: de Redsys y la AEAT a Renfe a GLS",
      "ssylka": "https://www.20minutos.es/tecnologia/actualidad/avalancha-ciberataques-puertas-navidad-donde-todos-son-objetivos-redsys-agencia-tributaria-renfe-gls_7075845_0.html",
      "vremya": "2026-12-20T14:11Z"
-    }
-   ]
-  },
-  {
-   "tema": "El comparador hipotecario iAhorro augura una caída en compraventa e hipotecas en los próximos meses - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-20T13:57Z",
-   "poslednee": "2026-12-20T13:57Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQjFqRnZ5eXZsdVF5bDZRVlpBa0JJdDgtV0QyUjJFamcweDlscFo1ODZmMGhkZjFzOWlpbnd0UEVVaG1MVkVzZEN2R3g0RU9YYkdlQklrODVkT2p5a3pSZTNwbjNkQ0FWY1ROZm1KTWJOaFF5UnVITWJidFRKak5JU0UtekJwY1o0ZnBMdklXeVhlbExoeW5LQlpGVGF0c3dVb1E2R0h2cmNaTjNKQkVqOEw0UGNTNmxUZW1CaW1nWGxDMWdCVUZCLTNKdkZqeDhWRjVKT2lpN3J3Nlo0R0E?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El comparador hipotecario iAhorro augura una caída en compraventa e hipotecas en los próximos meses - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQjFqRnZ5eXZsdVF5bDZRVlpBa0JJdDgtV0QyUjJFamcweDlscFo1ODZmMGhkZjFzOWlpbnd0UEVVaG1MVkVzZEN2R3g0RU9YYkdlQklrODVkT2p5a3pSZTNwbjNkQ0FWY1ROZm1KTWJOaFF5UnVITWJidFRKak5JU0UtekJwY1o0ZnBMdklXeVhlbExoeW5LQlpGVGF0c3dVb1E2R0h2cmNaTjNKQkVqOEw0UGNTNmxUZW1CaW1nWGxDMWdCVUZCLTNKdkZqeDhWRjVKT2lpN3J3Nlo0R0E?oc=5",
-     "vremya": "2026-12-20T13:57Z"
-    }
-   ]
-  },
-  {
-   "tema": "Quién es Zaluzhnyi: el 'general de hierro' en el 'exilio' al que sitúan como gran rival de Zelenski en las elecciones de Ucrania",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-20T13:56Z",
-   "poslednee": "2026-12-20T13:56Z",
-   "ssylki": [
-    "https://www.20minutos.es/internacional/quien-es-zaluzhnyi-general-hierro-exilio-que-situan-como-gran-rival-zelenski-las-elecciones-ucrania_7075847_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Quién es Zaluzhnyi: el 'general de hierro' en el 'exilio' al que sitúan como gran rival de Zelenski en las elecciones de Ucrania",
-     "ssylka": "https://www.20minutos.es/internacional/quien-es-zaluzhnyi-general-hierro-exilio-que-situan-como-gran-rival-zelenski-las-elecciones-ucrania_7075847_0.html",
-     "vremya": "2026-12-20T13:56Z"
     }
    ]
   }
