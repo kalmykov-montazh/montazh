@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-20T10:44Z",
+ "obnovleno": "2026-12-20T11:04Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 3 подходящих из 12 свежих",
-  "RTVE: 1 подходящих из 94 свежих",
+  "RTVE: 0 подходящих из 73 свежих",
   "El País: 1 подходящих из 7 свежих",
-  "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 2 подходящих из 24 свежих",
-  "Europa Press: 5 подходящих из 6 свежих",
+  "El Mundo: 1 подходящих из 3 свежих",
+  "20minutos: 2 подходящих из 25 свежих",
+  "Europa Press: 4 подходящих из 6 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -51,6 +51,54 @@
      "zagolovok": "Alerta roja por olas de 12 metros en el noroeste peninsular, naranja por nieve en Pirineos y Valle de Arán - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHMFY3cGFsbVJEejR1c2FGMy0zTUlPUnFYT1hib0kzVTdIR3hPVGZYcTJOZ2c2T3NCWXpFX3VjU0ZlanAzMnhMTnhKS1V2bk1EN054eERKYmpnY2Y1M2M2Q2xVamw4M1lSNzZmVHBubw?oc=5",
      "vremya": "2026-12-20T10:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "Más de 300 coches eléctricos dañados por el temporal marítimo en el puerto de Gijón",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "El País"
+   ],
+   "pervoe": "2026-12-20T09:05Z",
+   "poslednee": "2026-12-20T09:33Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/20/6b27934ffc6c83ae6f8b45b2.html",
+    "https://elpais.com/espana/2026-12-20/mas-de-300-coches-electricos-danados-por-el-temporal-maritimo-en-el-puerto-de-gijon.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "320 vehículos eléctricos listos para su comercialización han sido dañados en un incendio en el Puerto de El Musel (Gijón) causado por la borrasca Diane",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/20/6b27934ffc6c83ae6f8b45b2.html",
+     "vremya": "2026-12-20T09:05Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Más de 300 coches eléctricos dañados por el temporal marítimo en el puerto de Gijón",
+     "ssylka": "https://elpais.com/espana/2026-12-20/mas-de-300-coches-electricos-danados-por-el-temporal-maritimo-en-el-puerto-de-gijon.html",
+     "vremya": "2026-12-20T09:33Z"
+    }
+   ]
+  },
+  {
+   "tema": "Científicos en el exterior esperan que el cambio de Gobierno sea \"positivo\" para retener talento e \"investigar en casa\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-20T10:45Z",
+   "poslednee": "2026-12-20T10:45Z",
+   "ssylki": [
+    "https://www.europapress.es/ciencia/laboratorio/noticia-cientificos-exterior-esperan-cambio-gobierno-sea-positivo-retener-talento-investigar-casa-20261220114506.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Científicos en el exterior esperan que el cambio de Gobierno sea \"positivo\" para retener talento e \"investigar en casa\"",
+     "ssylka": "https://www.europapress.es/ciencia/laboratorio/noticia-cientificos-exterior-esperan-cambio-gobierno-sea-positivo-retener-talento-investigar-casa-20261220114506.html",
+     "vremya": "2026-12-20T10:45Z"
     }
    ]
   },
@@ -131,26 +179,6 @@
      "zagolovok": "Detenido por estafar 1.650 euros con un falso contrato de alquiler en Manacor",
      "ssylka": "https://www.20minutos.es/baleares/detenido-por-estafar-1-650-euros-con-un-falso-contrato-alquiler-manacor_7075797_0.html",
      "vremya": "2026-12-20T09:40Z"
-    }
-   ]
-  },
-  {
-   "tema": "Más de 300 coches eléctricos dañados por el temporal marítimo en el puerto de Gijón",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-20T09:33Z",
-   "poslednee": "2026-12-20T09:33Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-20/mas-de-300-coches-electricos-danados-por-el-temporal-maritimo-en-el-puerto-de-gijon.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Más de 300 coches eléctricos dañados por el temporal marítimo en el puerto de Gijón",
-     "ssylka": "https://elpais.com/espana/2026-12-20/mas-de-300-coches-electricos-danados-por-el-temporal-maritimo-en-el-puerto-de-gijon.html",
-     "vremya": "2026-12-20T09:33Z"
     }
    ]
   },
