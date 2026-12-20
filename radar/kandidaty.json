@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-20T18:09Z",
+ "obnovleno": "2026-12-20T18:29Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 11 свежих",
-  "RTVE: 1 подходящих из 72 свежих",
-  "El País: 1 подходящих из 2 свежих",
-  "El Mundo: 5 подходящих из 8 свежих",
-  "20minutos: 1 подходящих из 14 свежих",
+  "EFE: 3 подходящих из 10 свежих",
+  "RTVE: 1 подходящих из 70 свежих",
+  "El País: 1 подходящих из 3 свежих",
+  "El Mundo: 3 подходящих из 5 свежих",
+  "20minutos: 2 подходящих из 16 свежих",
   "Europa Press: 1 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -48,6 +48,69 @@
    ]
   },
   {
+   "tema": "El Gobierno responde a PP y Vox y les pide que se estudien la información remitida - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-20T18:00Z",
+   "poslednee": "2026-12-20T18:22Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-gobierno-responde-informacion-remitida-pp-vox-pidieron-exactamente-les-invita-estudiarla-20261220190008.html",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VZ3JERXBXT0VzTDVWX0xFcGJJQ3hOa2cwZGpSa3dZT25pTkN2U3U4XzREbjNDS3g5Wl83cGFoS1FFMExMb3N4RzRUUlAwWDBSWGFRRXpPeWhJTmlpUWl2VGItWmhObHJtX05MZUxlaw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno responde que la información remitida a PP y Vox es la que pidieron \"exactamente\" y les invita a estudiarla",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-responde-informacion-remitida-pp-vox-pidieron-exactamente-les-invita-estudiarla-20261220190008.html",
+     "vremya": "2026-12-20T18:00Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno responde a PP y Vox y les pide que se estudien la información remitida - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VZ3JERXBXT0VzTDVWX0xFcGJJQ3hOa2cwZGpSa3dZT25pTkN2U3U4XzREbjNDS3g5Wl83cGFoS1FFMExMb3N4RzRUUlAwWDBSWGFRRXpPeWhJTmlpUWl2VGItWmhObHJtX05MZUxlaw?oc=5",
+     "vremya": "2026-12-20T18:22Z"
+    }
+   ]
+  },
+  {
+   "tema": "Diez comunidades estarán este lunes en alerta por la borrasca Diane, que comenzará a alejarse antes de Navidad",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-20T15:16Z",
+   "poslednee": "2026-12-20T18:12Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/20/6b27769f21efa09c318b456d.html",
+    "https://www.elmundo.es/espana/2026/12/20/6b27769f21efa09c318b456d.html",
+    "https://www.20minutos.es/nacional/diez-comunidades-estaran-este-lunes-alerta-por-borrasca-diane-que-comenzara-alejarse-antes-navidad_7075916_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La borrasca Diane deja árboles caídos, salidas de vía, cortes de carreteras o desprendimiento de fachadas en todo el país y mantiene en alerta el litoral este domingo",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/20/6b27769f21efa09c318b456d.html",
+     "vremya": "2026-12-20T15:16Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La borrasca Diane deja árboles caídos, salidas de vía, cortes de carreteras o desprendimiento de fachadas en el norte y el sur y mantiene en alerta el litoral este domingo",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/20/6b27769f21efa09c318b456d.html",
+     "vremya": "2026-12-20T15:29Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Diez comunidades estarán este lunes en alerta por la borrasca Diane, que comenzará a alejarse antes de Navidad",
+     "ssylka": "https://www.20minutos.es/nacional/diez-comunidades-estaran-este-lunes-alerta-por-borrasca-diane-que-comenzara-alejarse-antes-navidad_7075916_0.html",
+     "vremya": "2026-12-20T18:12Z"
+    }
+   ]
+  },
+  {
    "tema": "El PP y Vox se revuelven contra el Gobierno tras recibir los documentos del traspaso de poderes y cargan contra un indulto al ex fiscal general",
    "izdaniy": 2,
    "izdaniya": [
@@ -79,26 +142,6 @@
      "zagolovok": "El PP y Vox se revuelven contra el Gobierno tras recibir los documentos del traspaso de poderes y cargan contra un indulto al ex fiscal general",
      "ssylka": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html",
      "vremya": "2026-12-20T17:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno responde que la información remitida a PP y Vox es la que pidieron \"exactamente\" y les invita a estudiarla",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-20T18:00Z",
-   "poslednee": "2026-12-20T18:00Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-gobierno-responde-informacion-remitida-pp-vox-pidieron-exactamente-les-invita-estudiarla-20261220190008.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno responde que la información remitida a PP y Vox es la que pidieron \"exactamente\" y les invita a estudiarla",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-responde-informacion-remitida-pp-vox-pidieron-exactamente-les-invita-estudiarla-20261220190008.html",
-     "vremya": "2026-12-20T18:00Z"
     }
    ]
   },
@@ -199,33 +242,6 @@
      "zagolovok": "Muere una mujer de 82 años en Pamplona a causa de un incendio en su vivienda - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdnQwT3hDbWVER09VczlKY3JwMUx2OXFiTVhHUGpZMUEwQ1llbjFRX25mRWtQajhfMExubEcxNWphZEdOVzJWcXdrRW5tbVNpa2lWUmIwb25ONnQ5enNsTDZEX1BNYnFqYXp2SWdhRHliUGdoc2JGQkhPMXRRT0Nuc182M2NHd29jZ01DZHpJd2JWU19nRVE?oc=5",
      "vremya": "2026-12-20T15:43Z"
-    }
-   ]
-  },
-  {
-   "tema": "La borrasca Diane deja árboles caídos, salidas de vía, cortes de carreteras o desprendimiento de fachadas en el norte y el sur y mantiene en alerta el litoral este domingo",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-20T15:16Z",
-   "poslednee": "2026-12-20T15:29Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/20/6b27769f21efa09c318b456d.html",
-    "https://www.elmundo.es/espana/2026/12/20/6b27769f21efa09c318b456d.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La borrasca Diane deja árboles caídos, salidas de vía, cortes de carreteras o desprendimiento de fachadas en todo el país y mantiene en alerta el litoral este domingo",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/20/6b27769f21efa09c318b456d.html",
-     "vremya": "2026-12-20T15:16Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La borrasca Diane deja árboles caídos, salidas de vía, cortes de carreteras o desprendimiento de fachadas en el norte y el sur y mantiene en alerta el litoral este domingo",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/20/6b27769f21efa09c318b456d.html",
-     "vremya": "2026-12-20T15:29Z"
     }
    ]
   },
