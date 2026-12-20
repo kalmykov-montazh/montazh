@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-20T19:29Z",
+ "obnovleno": "2026-12-20T19:49Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 6 свежих",
-  "RTVE: 0 подходящих из 46 свежих",
-  "El País: 0 подходящих из 4 свежих",
-  "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 6 подходящих из 18 свежих",
+  "EFE: 2 подходящих из 7 свежих",
+  "RTVE: 0 подходящих из 39 свежих",
+  "El País: 0 подходящих из 6 свежих",
+  "El Mundo: 0 подходящих из 3 свежих",
+  "20minutos: 6 подходящих из 15 свежих",
   "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -364,26 +364,6 @@
      "zagolovok": "Quién es Zaluzhnyi: el 'general de hierro' en el 'exilio' al que sitúan como gran rival de Zelenski en las elecciones de Ucrania",
      "ssylka": "https://www.20minutos.es/internacional/quien-es-zaluzhnyi-general-hierro-exilio-que-situan-como-gran-rival-zelenski-las-elecciones-ucrania_7075847_0.html",
      "vremya": "2026-12-20T13:56Z"
-    }
-   ]
-  },
-  {
-   "tema": "Así quedan las nuevas cuantías de las pensiones no contributivas de 2027: esto es lo que se cobrará al mes",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-20T13:35Z",
-   "poslednee": "2026-12-20T13:35Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/asi-quedan-las-nuevas-cuantias-las-pensiones-no-contributivas-2027-esto-es-que-se-cobrara-mes_7074286_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Así quedan las nuevas cuantías de las pensiones no contributivas de 2027: esto es lo que se cobrará al mes",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/asi-quedan-las-nuevas-cuantias-las-pensiones-no-contributivas-2027-esto-es-que-se-cobrara-mes_7074286_0.html",
-     "vremya": "2026-12-20T13:35Z"
     }
    ]
   }
