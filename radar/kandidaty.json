@@ -1,338 +1,41 @@
 {
- "obnovleno": "2026-12-19T21:56Z",
+ "obnovleno": "2026-12-20T07:02Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 6 свежих",
-  "RTVE: 2 подходящих из 63 свежих",
-  "El País: 1 подходящих из 8 свежих",
-  "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 1 подходящих из 10 свежих",
-  "Europa Press: 0 подходящих из 1 свежих",
+  "EFE: 1 подходящих из 13 свежих",
+  "RTVE: 1 подходящих из 38 свежих",
+  "El País: 0 подходящих из 4 свежих",
+  "El Mundo: 0 подходящих из 3 свежих",
+  "20minutos: 0 подходящих из 2 свежих",
+  "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Melania Trump niega que los archivos de Epstein tengan información \"vergonzosa\" sobre ella",
+   "tema": "El tiempo, hoy, 20 de diciembre en España: la borrasca Diane mantiene en alerta roja a Asturias, Cantabria, Galicia y País Vasco - RTVE.es",
    "izdaniy": 2,
    "izdaniya": [
-    "20minutos",
-    "EFE"
+    "EFE",
+    "RTVE"
    ],
-   "pervoe": "2026-12-19T20:54Z",
-   "poslednee": "2026-12-19T21:16Z",
+   "pervoe": "2026-12-20T06:22Z",
+   "poslednee": "2026-12-20T06:47Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ044R3hpNHEzYWVnQ2N6eGxpT3VYenNGU2F1N2pKc3l5RTJIdm9DREk1MDBWRzBjc0VYeG9nN0FMVUVJcXhVT0Zmdy1laG9DblRqX1NFLTZSMGRiaVlkX2pqQjJqdGZ3MkVzVnRMQ1JXNmpjLXJ3NzdnZl93anREY3BPTWl0QVlyUjRHQUtCNDZWeld4ajY1cg?oc=5",
-    "https://www.20minutos.es/internacional/melania-trump-niega-archivos-epstein-tengan-informacion-vergonzosa-sobre-ella_7075772_0.html"
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHMFY3cGFsbVJEejR1c2FGMy0zTUlPUnFYT1hib0kzVTdIR3hPVGZYcTJOZ2c2T3NCWXpFX3VjU0ZlanAzMnhMTnhKS1V2bk1EN054eERKYmpnY2Y1M2M2Q2xVamw4M1lSNzZmVHBubw?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWEp5WmhuQXlSSWg5ZmctTVBNX0VtOG5UcnhYR2tJeVFKU2x0bmZfVEFYSkxJSzl1ODdSNUQtemJUVl9lbFhDNGI2YzBMTzVtU3NxZ0ZmNWMtT3Voc014ajBXTUdkenY4d3QtaWRxSEhtRkMxTzhxWUF3bHBXZFRYM1lIRkI2YmlWOWhLd2pQTmgxNzIw?oc=5"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "Melania Trump niega que los archivos de Epstein tengan información \"vergonzosa\" sobre ella - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ044R3hpNHEzYWVnQ2N6eGxpT3VYenNGU2F1N2pKc3l5RTJIdm9DREk1MDBWRzBjc0VYeG9nN0FMVUVJcXhVT0Zmdy1laG9DblRqX1NFLTZSMGRiaVlkX2pqQjJqdGZ3MkVzVnRMQ1JXNmpjLXJ3NzdnZl93anREY3BPTWl0QVlyUjRHQUtCNDZWeld4ajY1cg?oc=5",
-     "vremya": "2026-12-19T20:54Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Melania Trump niega que los archivos de Epstein tengan información \"vergonzosa\" sobre ella",
-     "ssylka": "https://www.20minutos.es/internacional/melania-trump-niega-archivos-epstein-tengan-informacion-vergonzosa-sobre-ella_7075772_0.html",
-     "vremya": "2026-12-19T21:16Z"
-    }
-   ]
-  },
-  {
-   "tema": "Una ONG marroquí cifra en más de 1.000 los migrantes retornados desde Ceuta tras las elecciones en España",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "EFE"
-   ],
-   "pervoe": "2026-12-19T16:52Z",
-   "poslednee": "2026-12-19T17:12Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTjdqRjkwUzRxc3IxQXFGdzlOQ0tSNFZXbHJVLXRYdGVmZkFaR0RVbDhCV2dSY0dJSlRjSWdKbTVYVDQ1emNudmV0YWdEdllFVlJpRmlxZmFkY0thejhLQWNsU3FDYjRnSGphYURmT2xuLWF3TVBzT2JDZGpTMVZwYmVQa0ZRY08tSFE?oc=5",
-    "https://www.20minutos.es/internacional/una-ong-marroqui-cifra-mas-1-000-los-migrantes-retornados-desde-ceuta-tras-las-elecciones-espana_7075726_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "ONG marroquí cifra en más de 1.000 los retornados de Ceuta tras las elecciones en España - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTjdqRjkwUzRxc3IxQXFGdzlOQ0tSNFZXbHJVLXRYdGVmZkFaR0RVbDhCV2dSY0dJSlRjSWdKbTVYVDQ1emNudmV0YWdEdllFVlJpRmlxZmFkY0thejhLQWNsU3FDYjRnSGphYURmT2xuLWF3TVBzT2JDZGpTMVZwYmVQa0ZRY08tSFE?oc=5",
-     "vremya": "2026-12-19T16:52Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Una ONG marroquí cifra en más de 1.000 los migrantes retornados desde Ceuta tras las elecciones en España",
-     "ssylka": "https://www.20minutos.es/internacional/una-ong-marroqui-cifra-mas-1-000-los-migrantes-retornados-desde-ceuta-tras-las-elecciones-espana_7075726_0.html",
-     "vremya": "2026-12-19T17:12Z"
-    }
-   ]
-  },
-  {
-   "tema": "La borrasca ‘Diane’ provoca incidencias en Renfe e interrumpe la circulación entre Madrid y Andalucía",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-19T16:11Z",
-   "poslednee": "2026-12-19T16:32Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
-    "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html",
-    "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "La borrasca Diane pone en alerta por viento a los litorales cantábrico y atlántico con más de un centenar de incidencias - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z1ejY0cG13SXNqMGVVeHpzcTlFN0NaSktDVnFtVjN2MW4zZDdzZ21EUVpTTE5QS2VwREpmQklZMHZkN0lwcTE4QUR4VU5jc1FfOWRENW9SNFVvWlNQX195aEgxWU44eEFqNjlpTmhqLTFzWS1ETTNGcG1Fd3d1X0NtVVFkMExs?oc=5",
-     "vremya": "2026-12-19T16:11Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "La borrasca Diane provoca incidencias en Renfe e interrumpe la circulación entre Madrid y Andalucía",
-     "ssylka": "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html",
-     "vremya": "2026-12-19T16:32Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "La borrasca ‘Diane’ provoca incidencias en Renfe e interrumpe la circulación entre Madrid y Andalucía",
-     "ssylka": "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html",
-     "vremya": "2026-12-19T16:32Z"
-    }
-   ]
-  },
-  {
-   "tema": "🔶 Para Figaredo los corruptos siempre son los demás: \"Este gobierno sabemos que es absolutamente mafioso, un gobierno criminal\". - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-19T21:43Z",
-   "poslednee": "2026-12-19T21:43Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUDRFcVl3SWRIMERSc1l4MWM1SG5LU21BeHpUM1FpLXdYZ0pVQVJpcVo1Q1JiU2VwaTBRcUFvVjBuZjYtWkZjNFh1MWszeTJuZFhnZWRQT0lmc0tZV2IwLXhrcER6TElOc0lXZHlNWXB4bUNOTWIySzlVVXVqTjAwY3NfLVg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔶 Para Figaredo los corruptos siempre son los demás: \"Este gobierno sabemos que es absolutamente mafioso, un gobierno criminal\". - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUDRFcVl3SWRIMERSc1l4MWM1SG5LU21BeHpUM1FpLXdYZ0pVQVJpcVo1Q1JiU2VwaTBRcUFvVjBuZjYtWkZjNFh1MWszeTJuZFhnZWRQT0lmc0tZV2IwLXhrcER6TElOc0lXZHlNWXB4bUNOTWIySzlVVXVqTjAwY3NfLVg?oc=5",
-     "vremya": "2026-12-19T21:43Z"
-    }
-   ]
-  },
-  {
-   "tema": "Netanyahu promete manifestaciones hasta tumbar el Gobierno de Eisenkot: “Nuestra existencia está en peligro”",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-19T21:13Z",
-   "poslednee": "2026-12-19T21:13Z",
-   "ssylki": [
-    "https://elpais.com/internacional/2026-12-19/netanyahu-promete-manifestaciones-hasta-tumbar-el-gobierno-de-eisenkot-nuestra-existencia-esta-en-peligro.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Netanyahu promete manifestaciones hasta tumbar el Gobierno de Eisenkot: “Nuestra existencia está en peligro”",
-     "ssylka": "https://elpais.com/internacional/2026-12-19/netanyahu-promete-manifestaciones-hasta-tumbar-el-gobierno-de-eisenkot-nuestra-existencia-esta-en-peligro.html",
-     "vremya": "2026-12-19T21:13Z"
-    }
-   ]
-  },
-  {
-   "tema": "Sorteo de la Lotería Bonoloto del 19/12/2026 - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-19T20:36Z",
-   "poslednee": "2026-12-19T20:36Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYnlrczFkNXVXWHVUVm5QanVKMWxIUkU4ZVcwYkFLU1dhM19wN0w3OFFUOWhiU2J2cXB2cHBsS2JoY3V2TnZ1VWhneGNEcFg4ZzI4NDU3S19OZExBQzM0SlUtZFJwVUpDTG05TVVpbnpkNEFVeFJ1RkF3eFBTQzZtYXpudE5RT3BDWGcwSTFwSQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Sorteo de la Lotería Bonoloto del 19/12/2026 - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYnlrczFkNXVXWHVUVm5QanVKMWxIUkU4ZVcwYkFLU1dhM19wN0w3OFFUOWhiU2J2cXB2cHBsS2JoY3V2TnZ1VWhneGNEcFg4ZzI4NDU3S19OZExBQzM0SlUtZFJwVUpDTG05TVVpbnpkNEFVeFJ1RkF3eFBTQzZtYXpudE5RT3BDWGcwSTFwSQ?oc=5",
-     "vremya": "2026-12-19T20:36Z"
-    }
-   ]
-  },
-  {
-   "tema": "Cuidado que lo compras para ellos y acabas jugando tú: el Batmóvil Tumbler teledirigido que pisa nieve, barro y rocas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-19T19:00Z",
-   "poslednee": "2026-12-19T19:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/ofertas-descuentos/comprar-batmobile-tumbler-rc-comprar-batmovil-tumbler-teledirigido_7075737_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Cuidado que lo compras para ellos y acabas jugando tú: el Batmóvil Tumbler teledirigido que pisa nieve, barro y rocas",
-     "ssylka": "https://www.20minutos.es/ofertas-descuentos/comprar-batmobile-tumbler-rc-comprar-batmovil-tumbler-teledirigido_7075737_0.html",
-     "vremya": "2026-12-19T19:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Comprobar Bonoloto: resultados del sábado 19 de diciembre de 2026",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-19T19:00Z",
-   "poslednee": "2026-12-19T19:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-sabado-19-diciembre-2026_7075748_0.html",
-    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-sabado-19-diciembre-2026_7075748_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Comprobar Bonoloto: resultados de hoy, sábado 19 de diciembre de 2026",
-     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-sabado-19-diciembre-2026_7075748_0.html",
-     "vremya": "2026-12-19T19:00Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Comprobar Bonoloto: resultados del sábado 19 de diciembre de 2026",
-     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-sabado-19-diciembre-2026_7075748_0.html",
-     "vremya": "2026-12-19T19:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los bancos de Estados Unidos activan su alerta 'DEFCON 1' ante la ola de ciberataques: \"Está en riesgo nuestra estabilidad\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-19T18:55Z",
-   "poslednee": "2026-12-19T18:55Z",
-   "ssylki": [
-    "https://www.20minutos.es/internacional/bancos-estados-unidos-activan-alerta-defcon-ante-ola-ciberataques-esta-riesgo-nuestra-estabilidad_7075744_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Los bancos de Estados Unidos activan su alerta 'DEFCON 1' ante la ola de ciberataques: \"Está en riesgo nuestra estabilidad\"",
-     "ssylka": "https://www.20minutos.es/internacional/bancos-estados-unidos-activan-alerta-defcon-ante-ola-ciberataques-esta-riesgo-nuestra-estabilidad_7075744_0.html",
-     "vremya": "2026-12-19T18:55Z"
-    }
-   ]
-  },
-  {
-   "tema": "Cuidado si compartes un décimo de Lotería de Navidad: \"Si lo cobra uno, tendría que pagar impuesto\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-19T17:47Z",
-   "poslednee": "2026-12-19T17:47Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/advertencia-los-expertos-si-compartes-un-decimo-loteria-navidad-si-solo-cobra-uno-tendria-que-pagar-impuesto-donaciones_7075727_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Cuidado si compartes un décimo de Lotería de Navidad: \"Si lo cobra uno, tendría que pagar impuesto\"",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/advertencia-los-expertos-si-compartes-un-decimo-loteria-navidad-si-solo-cobra-uno-tendria-que-pagar-impuesto-donaciones_7075727_0.html",
-     "vremya": "2026-12-19T17:47Z"
-    }
-   ]
-  },
-  {
-   "tema": "La DGT avisa de los días con más tráfico esta Navidad: estas son las fechas y horarios que debes evitar",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-19T17:27Z",
-   "poslednee": "2026-12-19T17:27Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/dgt-avisa-los-dias-con-mas-trafico-esta-navidad-estas-son-las-fechas-horarios-que-debes-evitar_7075725_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La DGT avisa de los días con más tráfico esta Navidad: estas son las fechas y horarios que debes evitar",
-     "ssylka": "https://www.20minutos.es/nacional/dgt-avisa-los-dias-con-mas-trafico-esta-navidad-estas-son-las-fechas-horarios-que-debes-evitar_7075725_0.html",
-     "vremya": "2026-12-19T17:27Z"
-    }
-   ]
-  },
-  {
-   "tema": "🌨️ La AEMET señala que va nevar cada vez menos y más alto 🏔️. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-19T17:15Z",
-   "poslednee": "2026-12-19T17:15Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYVF2R05YWlloWGFuUEZrLVBtUWstT3ZNVE9kV0tsclVKSDdua1pfSXZHWUZBQmpiWXRORS1iQkpPLUpFOUlJcThHT2Ntc3dDWmFuNkRvQzY3YkFrY015SjBVWUtFOUpKLTdJakk0VmY3U2w0Nk93dF9WT1MwNkNmQnQ3SU1vZw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🌨️ La AEMET señala que va nevar cada vez menos y más alto 🏔️. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYVF2R05YWlloWGFuUEZrLVBtUWstT3ZNVE9kV0tsclVKSDdua1pfSXZHWUZBQmpiWXRORS1iQkpPLUpFOUlJcThHT2Ntc3dDWmFuNkRvQzY3YkFrY015SjBVWUtFOUpKLTdJakk0VmY3U2w0Nk93dF9WT1MwNkNmQnQ3SU1vZw?oc=5",
-     "vremya": "2026-12-19T17:15Z"
-    }
-   ]
-  },
-  {
-   "tema": "Illa se abre a \"colaborar\" con el próximo Gobierno de Feijóo si \"respeta\" a Cataluña - RTVE.es - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-19T17:11Z",
-   "poslednee": "2026-12-19T17:14Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3ZJZkNiUWp1Mnhxdl94RFlvU29qVnAtT2t6V2J5ck1uem5yRnJGalliNV92LVhrb3d0bXZMLVR0RHRaSnRyclRpUFVDWWlkMGtoa1lTNEItVWpUUUZ0WE12RUh6VDNIaVNqOUhIWTZsX2UyeHFtOWNfZ1ZUbUQ5VXFhdWIyVGVtWnMwb1NieDNnOW04MnpQLUZyNmd5ZlNJSlhvSFdGamdEajUyM1EwRE94RQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3ZJZkNiUWp1Mnhxdl94RFlvU29qVnAtT2t6V2J5ck1uem5yRnJGalliNV92LVhrb3d0bXZMLVR0RHRaSnRyclRpUFVDWWlkMGtoa1lTNEItVWpUUUZ0WE12RUh6VDNIaVNqOUhIWTZsX2UyeHFtOWNfZ1ZUbUQ5VXFhdWIyVGVtWnMwb1NieDNnOW04MnpQLUZyNmd5ZlNJSlhvSFdGamdEajUyM1EwRE94RQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Illa se abre a \"colaborar\" con el próximo Gobierno de Feijóo si \"respeta\" a Cataluña - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3ZJZkNiUWp1Mnhxdl94RFlvU29qVnAtT2t6V2J5ck1uem5yRnJGalliNV92LVhrb3d0bXZMLVR0RHRaSnRyclRpUFVDWWlkMGtoa1lTNEItVWpUUUZ0WE12RUh6VDNIaVNqOUhIWTZsX2UyeHFtOWNfZ1ZUbUQ5VXFhdWIyVGVtWnMwb1NieDNnOW04MnpQLUZyNmd5ZlNJSlhvSFdGamdEajUyM1EwRE94RQ?oc=5",
-     "vremya": "2026-12-19T17:11Z"
+     "zagolovok": "Alerta roja por Diane, que deja este domingo vientos huracanados y lluvias con tormentas en Pirineos y Cantábrico - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHMFY3cGFsbVJEejR1c2FGMy0zTUlPUnFYT1hib0kzVTdIR3hPVGZYcTJOZ2c2T3NCWXpFX3VjU0ZlanAzMnhMTnhKS1V2bk1EN054eERKYmpnY2Y1M2M2Q2xVamw4M1lSNzZmVHBubw?oc=5",
+     "vremya": "2026-12-20T06:22Z"
     },
     {
      "izd": "RTVE",
-     "zagolovok": "Illa se abre a \"colaborar\" con el próximo Gobierno de Feijóo si \"respeta\" a Cataluña - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3ZJZkNiUWp1Mnhxdl94RFlvU29qVnAtT2t6V2J5ck1uem5yRnJGalliNV92LVhrb3d0bXZMLVR0RHRaSnRyclRpUFVDWWlkMGtoa1lTNEItVWpUUUZ0WE12RUh6VDNIaVNqOUhIWTZsX2UyeHFtOWNfZ1ZUbUQ5VXFhdWIyVGVtWnMwb1NieDNnOW04MnpQLUZyNmd5ZlNJSlhvSFdGamdEajUyM1EwRE94RQ?oc=5",
-     "vremya": "2026-12-19T17:14Z"
-    }
-   ]
-  },
-  {
-   "tema": "La fórmula para donar una casa a los hijos sin pagar IRPF: el beneficio fiscal para mayores de 65 años",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-19T15:58Z",
-   "poslednee": "2026-12-19T15:58Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/formula-para-donar-una-casa-los-hijos-sin-pagar-irpf-beneficio-fiscal-para-mayores-65-anos_7075710_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La fórmula para donar una casa a los hijos sin pagar IRPF: el beneficio fiscal para mayores de 65 años",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/formula-para-donar-una-casa-los-hijos-sin-pagar-irpf-beneficio-fiscal-para-mayores-65-anos_7075710_0.html",
-     "vremya": "2026-12-19T15:58Z"
+     "zagolovok": "El tiempo, hoy, 20 de diciembre en España: la borrasca Diane mantiene en alerta roja a Asturias, Cantabria, Galicia y País Vasco - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWEp5WmhuQXlSSWg5ZmctTVBNX0VtOG5UcnhYR2tJeVFKU2x0bmZfVEFYSkxJSzl1ODdSNUQtemJUVl9lbFhDNGI2YzBMTzVtU3NxZ0ZmNWMtT3Voc014ajBXTUdkenY4d3QtaWRxSEhtRkMxTzhxWUF3bHBXZFRYM1lIRkI2YmlWOWhLd2pQTmgxNzIw?oc=5",
+     "vremya": "2026-12-20T06:47Z"
     }
    ]
   }
