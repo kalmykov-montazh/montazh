@@ -209,7 +209,15 @@ export async function onRequestGet({ env, request }) {
     const w = await fetch('https://raw.githubusercontent.com/kalmykov-montazh/montazh/main/sait/nedelya/_data.json?t=' + now, { cf: { cacheTtl: 0 } }).then(r => r.json()).catch(() => null);
     if (w && w.day === day) {
       const ad = pickAd(w.title, await env.BOT_KV.get('adlast'), await env.BOT_KV.get('adrota'), false);
-      const html = nedelyaHtml(w, ad, w.img ? SITE + w.img : (poolPic(data, 'week' + day) || SITE + '/og.jpg'));
+      // 20.12.2026 (Евгений): фото сверху только горизонтальное 16:9, как у всех постов. Итог 20.12 ушёл с вертикальным и белыми полосами по бокам.
+      // Берём копию из /novosti/img-wide/ (1200×675, её режет tools/novosti_build.py), нет её — пробуем другие фото архива
+      let wpic = '';
+      for (const cand of [w.img ? SITE + w.img : '', poolPic(data, 'week' + day), poolPic(data, 'week2' + day), poolPic(data, 'week3' + day)]) {
+        if (!cand || !cand.includes('/novosti/img/')) continue;
+        const wide = cand.replace('/novosti/img/', '/novosti/img-wide/');
+        if ((await fetch(wide, { method: 'HEAD' })).ok) { wpic = wide; break; }
+      }
+      const html = nedelyaHtml(w, ad, wpic || SITE + '/og.jpg');
       const r = await (await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/sendRichMessage`, {
         method: 'POST', headers: { 'content-type': 'application/json' },
         body: JSON.stringify({ chat_id: env.NEWS_CHANNEL, rich_message: { html } }),
