@@ -481,6 +481,7 @@ def update_sitemap(items):
     s = re.sub(r'</url><url>', '</url>\n  <url>', s)
     last = max((x.get('updated', x['date']) for x in items), default=datetime.date.today().isoformat())
     add = f'\n  <url><loc>{BASE}/polezno/</loc><lastmod>{last[:10]}</lastmod></url>'
+    if UA_SRC.is_dir(): add += f'\n  <url><loc>{BASE}/polezno/ua/</loc><lastmod>{last[:10]}</lastmod></url>'   # 20.12.2026
     add += ''.join(f'\n  <url><loc>{BASE}/polezno/{x["slug"]}</loc><lastmod>{x.get("updated", x["date"])[:10]}</lastmod></url>' for x in items)
     if UA_SRC.is_dir():
         add += ''.join(f'\n  <url><loc>{BASE}/polezno/ua/{f.stem}</loc><lastmod>{x.get("updated", x["date"])[:10]}</lastmod></url>' for x in items for f in [UA_SRC / (x['slug'] + '.md')] if f.exists())
@@ -491,7 +492,7 @@ def build_ua(items, ua):
     # оформление и кнопки — как у русской, подписи переводятся словарём sait/_i18n/ua.json (ua_build.translate)
     out = DIR / 'ua'; out.mkdir(exist_ok=True)
     for f in out.glob('*.html'):
-        if f.stem not in ua: f.unlink()
+        if f.stem not in ua and f.name != 'index.html': f.unlink()
     if not ua: return
     import ua_build
     d = json.loads((SITE / '_i18n' / 'ua.json').read_text(encoding='utf-8'))
@@ -510,6 +511,39 @@ def build_ua(items, ua):
     miss_all = [m for m in dict.fromkeys(miss_all) if len(m) < 90]
     if miss_all: print('UA статьи — без перевода подписи:', miss_all[:15])
 
+def build_ua_index(items, ua):
+    # 20.12.2026 (Евгений: «чтобы язык соответствовал»): украинский список статей /polezno/ua/. Раньше «Корисне» с украинских страниц вело на русский список
+    import ua_build
+    d = json.loads((SITE / '_i18n' / 'ua.json').read_text(encoding='utf-8'))
+    xs = [{**x, **{k: v for k, v in ua[x['slug']].items() if k in ('title', 'description')}} for x in items if x['slug'] in ua]
+    if not xs: return
+    h = redesign_index(index(xs), 'polezno')
+    for x in xs: h = h.replace(f'href="/polezno/{x["slug"]}"', f'href="/polezno/ua/{x["slug"]}"')
+    h, miss = ua_build.translate(h, d)
+    for k, v in UA_INDEX.items(): h = h.replace(k, v)
+    h = h.replace('<html lang="ru"', '<html lang="uk"', 1).replace('content="ru_RU"', 'content="uk_UA"')
+    h = h.replace(f'<link rel="canonical" href="{BASE}/polezno/">', f'<link rel="canonical" href="{BASE}/polezno/ua/">').replace(f'property="og:url" content="{BASE}/polezno/"', f'property="og:url" content="{BASE}/polezno/ua/"')
+    h = h.replace(f'"url": "{BASE}/polezno/"', f'"url": "{BASE}/polezno/ua/"')
+    alt = f'<link rel="alternate" hreflang="ru" href="{BASE}/polezno/"><link rel="alternate" hreflang="uk" href="{BASE}/polezno/ua/">'
+    h = re.sub(r'<link rel="alternate" hreflang="[^"]*"[^>]*>', '', h).replace('</head>', alt + '</head>', 1)
+    (DIR / 'ua' / 'index.html').write_text(h, encoding='utf-8')
+    ri = DIR / 'index.html'; r = ri.read_text(encoding='utf-8')
+    if f'hreflang="uk" href="{BASE}/polezno/ua/"' not in r: ri.write_text(re.sub(r'<link rel="alternate" hreflang="(ru|uk)"[^>]*>', '', r).replace('</head>', alt + '</head>', 1), encoding='utf-8')
+    miss = [m for m in dict.fromkeys(miss) if re.search('[ыэъё]', m) and m not in UA_INDEX]
+    if miss: print('UA список статей — без перевода:', miss[:15])
+
+UA_INDEX = {
+    'Новости каждый день в Telegram': 'Новини щодня в Telegram',
+    # четыре гайда есть только на русском — так и подписываем, чтобы человек знал, куда идёт
+    'Штрафы в Испании: 15 самых частых': 'Штрафи в Іспанії: 15 найчастіших (російською)', 'Временная защита → ВНЖ на 4 года': 'Тимчасовий захист → ВНЖ на 4 роки',
+    '17 ловушек аренды': '17 пасток оренди (російською)', 'Почему сложно снять квартиру': 'Чому складно зняти квартиру (російською)', 'Где жить: климат и цены аренды': 'Де жити: клімат і ціни оренди (російською)',
+    'Полезное о жизни в Испании': 'Корисне про життя в Іспанії', 'аренда, документы, деньги, быт': 'оренда, документи, гроші, побут',
+    'Короткие понятные ответы на частые вопросы о жизни в Испании: аренда, залог, прописка, ВНЖ, банки, транспорт. Проверено по законам и официальным источникам.': 'Короткі зрозумілі відповіді на часті запитання про життя в Іспанії: оренда, застава, прописка, ВНЖ, банки, транспорт. Перевірено за законами й офіційними джерелами.',
+    'Короткие ответы на вопросы, которые задают чаще всего': 'Короткі відповіді на запитання, які ставлять найчастіше',
+    'Каждая статья проверена по закону и официальным источникам, дата проверки — в начале статьи.': 'Кожна стаття перевірена за законом і офіційними джерелами, дата перевірки — на початку статті.',
+    'Большие гайды с PDF': 'Великі гайди з PDF', 'Гайд · PDF': 'Гайд · PDF', 'Читать →': 'Читати →', 'Разделы': 'Розділи',
+}
+
 def main():
     items = sorted((parse(f) for f in SRC.glob('*.md')), key=lambda x: (x.get('mesto', x.get('updated', x['date'])), x['date']), reverse=True)  # 18.12.2026: ключ mesto — правка старой статьи не поднимает её наверх списков
     fix = lambda h: h
@@ -521,6 +555,7 @@ def main():
         (DIR / f'{a["slug"]}.html').write_text(fix(redesign_polezno(article(a, items, ua_ok=a['slug'] in ua))), encoding='utf-8')
     build_ua(items, ua)
     (DIR / 'index.html').write_text(fix(redesign_index(index(items), 'polezno')), encoding='utf-8')
+    build_ua_index(items, ua)   # 20.12.2026
     update_home(items); update_sitemap(items)
     try:  # 26.11.2026: украинский заголовок статьи (ключ шапки ua_title) — для украинской главной
         import novosti_build; novosti_build.save_ua_titles({a['title']: a['ua_title'] for a in items if a.get('ua_title')})

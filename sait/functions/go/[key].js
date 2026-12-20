@@ -116,7 +116,7 @@ const SERVICES = {
   alirasprodazha: 'https://www.anrdoezrs.net/click-101952002-17242131', // распродажа до 90 %
   // 07.12.2026: Rentcarla (Addrevenue, 12 % частичная оплата / 5 % полная) — только в статьи-сравнения проката, главный прокат остаётся DiscoverCars (/go/avto)
   rentcarla: 'https://addrevenue.io/t?a=988475&c=3472925',
-  // 07.12.2026: English Army — одежда для болельщиков (10 %), только в товарные статьи
+  // 07.12.2026: English Army — духи, украшения и одежда известных марок (10 %), это не английский язык, только в товарные статьи
   englisharmy: 'https://addrevenue.io/t?a=987903&c=3472925',
   // 06.12.2026: VPN через CJ (одобрены сразу): NordVPN 40%, Surfshark 40%, HideMy.name 25% с продажи. /go/vpn — основной (NordVPN)
   vpn: 'https://www.tkqlhce.com/click-101952002-15545954',
@@ -174,6 +174,33 @@ const SITE = 'https://kalmykovgroup.com';
 // Общий счётчик go:<ключ> как был, плюс отдельный go:<ключ>:<метка>
 // 18.12.2026 («да» Евгения): наш поиск отелей и на EN/ES — язык по концу метки: siteen → en, sitees → es, stua → uk
 const hotelLang = src => /ua$/.test(src) ? 'uk' : /en$/.test(src) ? 'en' : /es$/.test(src) ? 'es' : 'ru';
+// 20.12.2026 (Евгений: «чтобы язык и ссылки соответствовали»): язык человека — по странице, с которой пришёл, иначе по концу метки (…ua, siteen, sitees).
+// Наши страницы услуг открываем на этом языке, если такая версия есть; DiscoverCars — по-русски для RU/UA (украинской нет), /es для испанцев
+function pageLang(request, src) {
+  let p = ''; try { const u = new URL(request.headers.get('Referer') || ''); if (/(^|\.)kalmykovgroup\.(com|pages\.dev)$/.test(u.hostname)) p = u.pathname; } catch (e) {}
+  if (/^\/en(\/|$)/.test(p)) return 'en';
+  if (/^\/es(\/|$)/.test(p)) return 'es';
+  if (/(^|\/)ua(\/|\.html|$)|-ua(\.html)?$/.test(p)) return 'uk';
+  if (p) return 'ru';
+  return /ua$/.test(src) ? 'uk' : /^(site|home|tick|katalog|page|main)_?en$/.test(src) ? 'en' : /^(site|home|tick|katalog|page|main)_?es$/.test(src) ? 'es' : 'ru';
+}
+const PAGE_LANG = {
+  '/yuristy/': { uk: '/yuristy/ua', en: '/en/lawyers/', es: '/es/abogados/' }, '/ipoteka/': { uk: '/ipoteka/ua', en: '/en/mortgage/', es: '/es/hipoteca/' },
+  '/strahovka/': { uk: '/strahovka/ua', en: '/en/insurance/', es: '/es/seguros/' }, '/poezdki/': { uk: '/poezdki/ua', en: '/en/travel/', es: '/es/viajes/' },
+  '/shkoly/': { uk: '/shkoly/ua', en: '/en/schools/', es: '/es/escuelas/' },
+  '/shkoly/espanole/': { uk: '/shkoly/espanole/ua', en: '/en/schools/espanole/', es: '/es/escuelas/espanole/' },
+  '/shkoly/aip/': { uk: '/shkoly/aip/ua', en: '/en/schools/aip/', es: '/es/escuelas/aip/' },
+  '/shkoly/euroace/': { uk: '/shkoly/euroace/ua', en: '/en/schools/euroace/', es: '/es/escuelas/euroace/' },
+  '/rastamozhka/': { uk: '/rastamozhka/ua' }, '/oae/': { uk: '/oae/ua' }, '/mebel/': { uk: '/mebel/ua' }, '/kondicionery/': { uk: '/kondicionery/ua' },
+  '/perevod-deneg/': { uk: '/perevod-deneg/ua' }, '/upravlenie/': { uk: '/upravlenie/ua' }, '/specialisty/': { uk: '/specialisty/ua' },
+};
+const WA_UA = { razbor: 'Добрий день! Потрібен розбір договору', remont: 'Добрий день! Цікавить ремонт під ключ', investory: 'Добрий день! Цікавлять квартири з мешканцями та з торгів для інвестицій' };
+export function naYazyke(key, url, lang) {
+  if (key === 'avto') return 'https://www.discovercars.com' + ({ en: '/', es: '/es/' }[lang] || '/ru') + '?a_aid=kalmykovgroup';
+  if (lang === 'uk' && WA_UA[key]) return WA(WA_UA[key]);
+  if (url.startsWith(SITE + '/')) { const t = PAGE_LANG[url.slice(SITE.length)]; if (t && t[lang]) return SITE + t[lang]; }
+  return url;
+}
 export async function onRequestGet({ params, env, request, waitUntil }) {
   // 04.12.2026: платные гайды — в бот с меткой источника (?src=nov → start=buy-pervye_nov), счётчик go:<ключ> и go:<ключ>:<метка>
   const BUY = { priehal: 'pervye', 'arendagaid': 'arenda', videogaid: 'video', fallasgaid: 'fallas', pokupkagaid: 'pokupka', poiskgaid: 'poisk', hozyaingaid: 'hozyain', ispanskiygaid: 'ispanskiy', valenciagaid: 'valencia' }; // 10.12.2026: +5 гайдов
@@ -218,13 +245,15 @@ export async function onRequestGet({ params, env, request, waitUntil }) {
     return Response.redirect(hotelSearchUrl({ referer: request.headers.get('Referer') || '', lang: hotelLang(src), g: (q.get('g') || '').toLowerCase(), n: parseInt(q.get('n'), 10) || 0 }), 302);
   }
   if (SERVICES[params.key]) {
+    const meta = (new URL(request.url).searchParams.get('src') || '').toLowerCase();
+    const adres = naYazyke(params.key, SERVICES[params.key], pageLang(request, meta));
     { const src = (new URL(request.url).searchParams.get('src') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 20);
       waitUntil(bump(env, request, src ? ['go:' + params.key, 'go:' + params.key + ':' + src] : ['go:' + params.key])); }
     // 06.12.2026: школам передаём метку источника (nov → tgnews, ek → tgeko), чтобы в заявке было видно, откуда человек
     if (/^(espanole|aip|euroace|shkoly)$/.test(params.key)) {
       const raw = (new URL(request.url).searchParams.get('src') || 'go').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20) || 'go';
       const src = ({ nov: 'tgnews', ek: 'tgeko' })[raw] || raw;
-      return Response.redirect(SERVICES[params.key] + '?src=' + src, 302);
+      return Response.redirect(adres + '?src=' + src, 302);
     }
     // 16.12.2026: Amazon — отдельный код отслеживания на каждую соцсеть (созданы в кабинете 16.12), чтобы в отчёте Amazon было видно, откуда покупка.
     // Без метки или с незнакомой — основной kalmykovgroup-21.
@@ -238,7 +267,7 @@ export async function onRequestGet({ params, env, request, waitUntil }) {
       const q = new URL(request.url).searchParams, r = q.get('r') || '', d = q.get('d') || '';
       if (/^[A-Z]{3}\d{4}[A-Z]{3}1$/.test(r) && Date.parse(d) > Date.now()) return Response.redirect(SERVICES.bilety + '&r=' + r, 302);
     }
-    return Response.redirect(withTag(SERVICES[params.key], (new URL(request.url).searchParams.get('src') || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20)), 302);
+    return Response.redirect(withTag(adres, (new URL(request.url).searchParams.get('src') || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20)), 302);
   }
   const g = GUIDES[params.key];
   if (!g) return Response.redirect('https://kalmykovgroup.com/gaidy/', 302);

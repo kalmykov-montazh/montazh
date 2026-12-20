@@ -249,6 +249,8 @@ def trip(lang, ru, ib):
     bk = ib.booking(lang)
     # 17.12.2026: менять только запасную (rel="sponsored"), а не первую kgh-alt — первой стоит кнопка бота, её ссылку раньше по ошибке заменяло на Booking
     b = re.sub(r'(<a class="kgh-alt" href=")[^"]+(" target="_blank" rel="sponsored)', lambda mm: mm.group(1) + bk[1] + mm.group(2), b, count=1)   # 16.12.2026 запасная кнопка EN/ES — Booking
+    # 20.12.2026: бот отвечает только по-русски, на EN/ES его кнопку не ставим — наш поиск отелей стоит прямо над ней
+    b = re.sub(r'<a class="kgh-alt" href="https://t\.me/kalmykov_spain_bot[^"]*"[^>]*>.*?</a>', '', b, flags=re.S)
     m = re.search(r'<section class="hp" data-p="ho">.*?</section>', b, re.S)
     if m:
         sec = m.group(0)

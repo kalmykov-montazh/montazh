@@ -19,6 +19,10 @@ def run():
         btn = f'<a class="btn lwgo" data-lw="1" href="{href}">{label}</a>'
         s2 = re.sub(r'(<div class="card help">.*?</ul>)', lambda mm: mm.group(1) + btn, s, count=1, flags=re.S)
         if s2 != s: p.write_text(s2, encoding='utf-8'); n += 1
+    try:  # 20.12.2026: ссылки и подписи на языке страницы — всегда последним шагом сборки
+        import sys; sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import ssylki_yazyk; print('ssylki_yazyk: поправлено страниц', ssylki_yazyk.run())
+    except Exception as e: print('ssylki_yazyk:', e)
     return n
 
 if __name__ == '__main__':
