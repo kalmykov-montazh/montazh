@@ -3,7 +3,7 @@ description: Qué datos necesitas para consultar tu expediente de nacionalidad e
 date: 2026-12-21
 tema: Documentos
 kind: guide
-sources: Ministerio de Justicia, consulta de expedientes de nacionalidad por residencia | https://sede.mjusticia.gob.es/eConsultas/inicioNacionalidad; Ministerio de Justicia, manual de notificaciones de nacionalidad en la DEHú | https://sede.mjusticia.gob.es/documents/d/guest/manual-acceso-a-notificaciones-de-nacionalidad-en-la-dehu; Agencia Tributaria, cómo recibir avisos de la DEHú | https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/notificaciones-electronicas-ayuda-tecnica/recibir-avisos-nuevas-notificaciones-comunicaciones-dehu.html
+sources: Ministerio de Justicia, consulta de expedientes de nacionalidad por residencia | https://sede.mjusticia.gob.es/eConsultas/inicioNacionalidad; Ministerio de Justicia, dónde pedir el número de expediente | https://www.mjusticia.gob.es/ciudadania/tramites/consulta-telematica-expedientes-nacionalidad-espanola-residencia; Ministerio de Justicia, manual de notificaciones de nacionalidad en la DEHú | https://sede.mjusticia.gob.es/documents/d/guest/manual-acceso-a-notificaciones-de-nacionalidad-en-la-dehu; Agencia Tributaria, cómo recibir avisos de la DEHú | https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/notificaciones-electronicas-ayuda-tecnica/recibir-avisos-nuevas-notificaciones-comunicaciones-dehu.html
 ---
 Cuando ya has presentado la solicitud de nacionalidad por residencia, hay dos páginas oficiales que te conviene conocer. En Cómo va lo mío ves en qué fase está tu expediente, y en la DEHú te llegan las notificaciones. Las dos son gratuitas y puedes usarlas desde casa.
 
@@ -19,6 +19,19 @@ Para la consulta básica no necesitas certificado digital. Abre la [consulta de 
 El número y el año van juntos en tu expediente. Si el tuyo es R500001/2015, el número es la parte de delante de la barra y el año es 2015.
 
 Si presentaste la solicitud por internet, el número R se asigna al registrarla. Quien la presentó a través del Registro Civil lo recibe más tarde, y el número propio del Registro Civil no sirve para esta consulta.
+
+## Dónde encontrar el número R de tu expediente
+
+En los papeles de la solicitud aparecen varios códigos y es fácil confundirlos. El identificador y el número de registro del justificante demuestran que presentaste la solicitud. La consulta de Cómo va lo mío te pide el número de expediente, que empieza por R.
+
+Puedes buscarlo en este orden:
+
+1. Mira el justificante en PDF que descargaste al presentar la solicitud
+2. Revisa las cartas y notificaciones que te haya enviado el Ministerio de Justicia
+3. Entra con Cl@ve o certificado digital en [Carpeta Ciudadana](https://carpetaciudadana.gob.es/) y abre tus expedientes
+4. Llama al Servicio de Atención al Ciudadano del Ministerio de Justicia, en el 918 372 295, y pregunta por tu número con el NIE a mano
+
+Cuando la solicitud es reciente o entró por el Registro Civil, es posible que el Ministerio todavía no te haya asignado la R. En ese caso, vuelve a mirarlo más adelante.
 
 ## Qué significa cada fase
 
