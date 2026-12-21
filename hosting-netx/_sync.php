@@ -53,7 +53,7 @@ foreach ($old as $p => $s) if (!isset($new[$p]) && !preg_match($SKIP, $p) && is_
 $red = req("https://raw.githubusercontent.com/$REPO/$commit/$PREFIX/_redirects", null, $code);
 $short = [];
 if ($code == 200) foreach (explode("\n", $red) as $l) {
-  if (preg_match('#^/([a-z0-9-]+)\s+/(\S*)\s+200#', trim($l), $m)) $short[] = 'RewriteRule ^' . $m[1] . '/?$ _s.php?src=' . $m[1] . '&f=' . ($m[2] === 'ua' ? 'ua.html' : 'index.html') . ' [L,QSA]';
+  if (preg_match('#^/([a-z0-9-]+)\s+/(\S*)\s+200#', trim($l), $m)) $short[] = 'RewriteRule ^' . $m[1] . '/?$ _s.php?src=' . $m[1] . '&f=' . ($m[2] === 'ua' ? 'ua.html' : 'index.html') . ' [L,QSA,NC]';
 }
 $https = is_file("$ROOT/_data/https.on");
 $ht = "# Сгенерировано _sync.php — руками не править\nOptions -Indexes\nDirectoryIndex index.html index.php\nAddDefaultCharset UTF-8\nAddCharset UTF-8 .txt .html .xml .vcf\nAddType application/manifest+json .webmanifest\nRewriteEngine On\n";
@@ -62,9 +62,11 @@ $ht .= "RewriteCond %{HTTP_HOST} ^www\\. [NC]\nRewriteRule ^ https://kalmykovgro
 $ht .= "RewriteRule ^\\.well-known/ - [L]\nRewriteRule ^_data(/|$) - [F,L]\nRewriteRule ^(go|p|tg)/ _proxy.php [L]\nRewriteRule ^montazh/start/?$ _proxy.php [L]\n";
 $ht .= implode("\n", $short) . "\n";
 $ht .= "RewriteCond %{REQUEST_FILENAME} !-f\nRewriteCond %{REQUEST_FILENAME}.html -f\nRewriteRule ^(.+?)/?$ $1.html [L]\n";
-$ht .= "RewriteCond %{REQUEST_FILENAME} !-f\nRewriteCond %{REQUEST_FILENAME} !-d\nRewriteRule ^ index.html [L]\n";
+// 22.12.2026: несуществующий адрес — честная страница 404 (раньше главная с кодом 200).
+if (is_file("$ROOT/404.html")) $ht .= "ErrorDocument 404 /404.html\n";
+else $ht .= "RewriteCond %{REQUEST_FILENAME} !-f\nRewriteCond %{REQUEST_FILENAME} !-d\nRewriteRule ^ index.html [L]\n";
 $ht .= "<Files \"ssylki.txt\">\nHeader set X-Robots-Tag \"noindex\"\nHeader set Cache-Control \"no-cache\"\n</Files>\n<FilesMatch \"^tg-.*\\.jpg$\">\nHeader set Access-Control-Allow-Origin \"*\"\n</FilesMatch>\n<FilesMatch \"\\.pdf$\">\nHeader set X-Robots-Tag \"noindex, nofollow\"\n</FilesMatch>\n<FilesMatch \"\\.(html|txt|xml)$\">\nHeader set Cache-Control \"no-cache\"\n</FilesMatch>\n";
 file_put_contents("$ROOT/.htaccess.tmp", $ht); rename("$ROOT/.htaccess.tmp", "$ROOT/.htaccess");
-if (!$err) $st['sait'] = $saitSha;
+if (!$err) $st['sait'] = $saitSha; else unset($st['etag']); // 22.12.2026: файл не скачался — следующий заход пробует снова, а не «без изменений»
 $st['files'] = $new; $st['commit'] = $commit;
 out($st, $stFile, "обновлено файлов $n, удалено $del, ошибок $err, коммит " . substr($commit, 0, 7));
