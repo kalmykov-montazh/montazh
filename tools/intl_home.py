@@ -454,9 +454,19 @@ def guides(lang):
         n = more.count('class="ngc"')
         lbl = {'More guides': 'See more guides and planners', 'Más guías': 'Ver más guías y tablas'}.get(g["more"], g["more"])
         more = f'<details class="ngmore"><summary><span class="ngcnt">+{n}</span>{lbl}</summary><div class="ngw">{more}</div></details>'
+    # 22.12.2026: бесплатное на EN/ES, как на русской главной. Бот отвечает только по-русски и по-украински, поэтому здесь сразу PDF со счётчиком
+    fr = {'en': (('Checklist', '10 things to check before you sign', 'Free · PDF', 'Rental checklist: 10 things to check before you sign', 'Owner, deposit, notice, rent increases and inventory on one page', '/go/cheken?src=home_en', 'Download PDF'),
+                 ('Calculator', 'Your electricity bill', 'Free · Online', 'Electricity bill calculator for Spain', 'Enter the figures from your bill and see what you are paying for', '/en/calculators/electricity-bill-spain/', 'Open calculator')),
+          'es': (('Lista', '10 puntos antes de firmar', 'Gratis · PDF', 'Alquiler: 10 puntos que revisar antes de firmar el contrato', 'Propietario, fianza, preaviso, subidas e inventario en una página', '/go/chekes?src=home_es', 'Descargar PDF'),
+                 ('Calculadora', 'Tu factura de la luz', 'Gratis · Online', 'Calculadora de la factura de la luz', 'Pon los datos de tu factura y mira qué estás pagando', '/es/calculadoras/factura-luz/', 'Abrir la calculadora'))}[lang]
+    def fm(c, k):
+        e, bt, tag, h, d, u, b = c; ex = ' target="_blank" rel="noopener"' if u.startswith('/go/') else ''
+        return (f'<article class="fm fm-{k}"><div class="fm-st" aria-hidden="true"><div class="bk bk-{k}"><div class="bk-c"><span class="bk-e">{e}</span><i class="bk-r"></i><b class="bk-t">{bt}</b><span class="bk-ln"><i></i><i></i><i></i></span><span class="bk-f">Kalmykov Group</span></div></div></div>'
+                f'<div class="fm-tx"><span class="fm-k">{tag}</span><h2>{h}</h2><p>{d}</p><a class="fm-b" href="{u}"{ex}><span>{b}</span></a></div></article>')
+    free = f'<div class="fmcol fmrow">{fm(fr[0], "a")}{fm(fr[1], "z")}</div>'
     return (f'<div class="kg-block kg-own"><section class="ng" aria-labelledby="h-ng"><div class="kg-sh"><div><p class="kg-eye">{g["eye"]}</p>'
             f'<h2 id="h-ng">{g["h"]}</h2><p class="ngs">{g["s"]} · <a href="{g["alt_url"]}" target="_blank" rel="noopener">{g["alt"]}</a> · <a class="kg-etsy" href="https://kalmykovgroup.etsy.com" target="_blank" rel="noopener">{g["etsy_s"]}</a></p></div></div>'
-            f'<div class="ngw">{main}{soon}</div>{more}</section></div>')
+            f'<div class="ngw">{main}{soon}</div>{more}</section>{free}</div>')
 
 # 09.12.2026: блок «Покупки» на EN/ES главных (Евгений: «все, что подключается, — на сайт»). Только магазины с доставкой по Испании.
 SHOP = {

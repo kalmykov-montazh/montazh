@@ -150,7 +150,7 @@ Many falla committees cook paella in the street for their own members, and it is
 
 With a guide you can see the best fallas in 2–3 hours and understand what the figures show, since many jokes on the ninots are lost without one. Walking tours and museum tickets are on [GetYourGuide](https://kalmykovgroup.com/go/tp/getyourguide/NcNMhyj4) and [Viator](https://kalmykovgroup.com/go/tp/viator/UFudzZpf).
 
-For one clear plan with what to see each day, the strongest fallas and a route between them without extra kilometres, our [Las Fallas 2027 guide](https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05?utm_source=site&utm_medium=article_en) has a calendar and a walking route.
+For one clear plan with what to see each day, the strongest fallas and a route between them without extra kilometres, our [Las Fallas 2027 guide](https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05?utm_source=site&utm_medium=article_en&prefilled_promo_code=FALLAS2027) has a calendar and a walking route.
 
 ## Where to stay so transport does not spoil the festival
 
@@ -167,7 +167,7 @@ Neighbourhoods, hotel prices for these dates and when to book are covered in [wh
 - Dragging a suitcase through the crowds all day instead of using luggage storage
 - Agreeing on no meeting point and losing each other when the signal drops
 
-If you want every day of the festival planned out, from the mascletà to the Cremà, the [Las Fallas 2027 guide](https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05?utm_source=site&utm_medium=article_en) puts it all in one place.
+If you want every day of the festival planned out, from the mascletà to the Cremà, the [Las Fallas 2027 guide](https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05?utm_source=site&utm_medium=article_en&prefilled_promo_code=FALLAS2027) puts it all in one place.
 
 ## FAQ
 

@@ -59,7 +59,7 @@ Una tarjeta regalo de una tienda es un regalo totalmente normal para un adulto.
 - **Deporte.** Un balón, unas palas de playa, una comba, una esterilla de yoga. En Decathlon casi todo entra en este presupuesto: [regalos en Decathlon](https://www.decathlon.es/es/search?Ntt=regalos)
 - **Un regalo para el perro o el gato.** Un juguete, una cama, premios. Petgood vende [productos para mascotas con envío](https://addrevenue.io/t?a=985509&c=3472925), y en la gran tienda española [Tiendanimal](/go/tiendanimal?src=st-es) hay todavía más variedad. Si tienes perro, échale un ojo a nuestra guía del [seguro de perro en España](/es/guias/seguro-perro-obligatorio-espana)
 - **Para la cocina.** Una buena sartén, un juego de cuchillos o una vajilla bonita para la mesa de fiesta. La tienda oficial de [Tefal](/go/tefal?src=st-es) vende sartenes y pequeño electrodoméstico, y en [Oh'Gar](/go/ohgar?src=st-es) hay menaje de marcas conocidas
-- **Una guía para quien va a las Fallas.** Nuestra [guía de Fallas 2027](https://buy.stripe.com/fZu8wI4D6geNcbMg8W1wY04?utm_source=site&utm_medium=article_es) trae el calendario día a día y una ruta por las mejores fallas
+- **Una guía para quien va a las Fallas.** Nuestra [guía de Fallas 2027](https://buy.stripe.com/fZu8wI4D6geNcbMg8W1wY04?utm_source=site&utm_medium=article_es&prefilled_promo_code=FALLAS2027) trae el calendario día a día y una ruta por las mejores fallas
 
 ## Ideas por menos de 50 € y más
 

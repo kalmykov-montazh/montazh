@@ -158,7 +158,7 @@ En España los petardos se venden legalmente y en Nochevieja suenan por toda la 
 
 Las rebajas de invierno empiezan el **7 de enero**, buen momento para ropa y tecnología.
 
-Dos meses después llega la fiesta grande de Valencia. Las Fallas duran todo marzo, con los días principales del 15 al 19, y mucha gente reserva hotel ya en invierno. Empieza por nuestra guía [qué son las Fallas de Valencia](/es/guias/que-son-las-fallas-de-valencia). Si quieres un plan día a día con la ruta de las mejores fallas y dónde ver la mascletà y la cremà, nuestra [guía Fallas 2027](https://buy.stripe.com/fZu8wI4D6geNcbMg8W1wY04?utm_source=site&utm_medium=article_es) también es un buen regalo para quien piensa venir en primavera.
+Dos meses después llega la fiesta grande de Valencia. Las Fallas duran todo marzo, con los días principales del 15 al 19, y mucha gente reserva hotel ya en invierno. Empieza por nuestra guía [qué son las Fallas de Valencia](/es/guias/que-son-las-fallas-de-valencia). Si quieres un plan día a día con la ruta de las mejores fallas y dónde ver la mascletà y la cremà, nuestra [guía Fallas 2027](https://buy.stripe.com/fZu8wI4D6geNcbMg8W1wY04?utm_source=site&utm_medium=article_es&prefilled_promo_code=FALLAS2027) también es un buen regalo para quien piensa venir en primavera.
 
 ## Preguntas frecuentes
 

@@ -2,6 +2,7 @@
 // Шлёт одно сообщение через 7 дней после первой шпаргалки про аренду (поле u.d7 ставит webhook.js).
 // Решение Евгения 18.11.2026: через неделю — предложение разбора договора. Пишем только с 10:00 до 20:00 по Мадриду.
 import { GUIDES, NEXT } from './webhook.js';
+import { toUa } from '../../_kg/ua.js'; // 22.12.2026: кто пользуется ботом по-украински, получает и напоминания по-украински
 import { srokiRun } from '../../_kg/sroki.js'; // 18.12.2026: напоминания «Мои сроки в Испании»
 import { PAID, payUrl, promoOn, REMIND_CODE, minus20, PREVIEW } from '../../_kg/paid.js'; // 11.12.2026: напоминание тем, кто смотрел платный гайд
 import { chainStep1, chainStep3, digestOffer, digestText, digestKeyboard, weekId } from '../../_kg/botplus.js'; // 03.12.2026: цепочка 1 и 3 день, новости недели
@@ -71,7 +72,7 @@ export async function onRequestGet({ env }) {
       if (!u) continue;
       // 03.12.2026: цепочка — день 1 (следующая шпаргалка) и день 3 (предложение по теме)
       for (const [f, step] of [['c1', chainStep1], ['c3', chainStep3]]) {
-        if (sent >= 25 || !u[f] || u[f + 'done'] || u[f] > now) continue;
+        if (u.ua || sent >= 25 || !u[f] || u[f + 'done'] || u[f] > now) continue;
         if (now - u[f] > 3 * 864e5) { u[f + 'done'] = 'просрочено'; await env.BOT_KV.put(k.name, JSON.stringify(u)); continue; }
         const msg = f === 'c1' ? chainStep1(u, GUIDES, NEXT) : chainStep3(u);
         if (!msg) { u[f + 'done'] = 'нечего'; await env.BOT_KV.put(k.name, JSON.stringify(u)); continue; }
@@ -105,14 +106,14 @@ export async function onRequestGet({ env }) {
           u.rv = u.rv || {};
           if (u.rv[bk] || !PAID[bk] || now - at < 3 * 864e5) continue;
           if (now - at > 10 * 864e5) { u.rv[bk] = 'просрочено'; ch = true; continue; }
-          const rr = await tg(env, 'sendMessage', { chat_id: u.id, text: reviewText(PAID[bk]), reply_markup: { inline_keyboard: [[{ text: '👍 Да, пригодился', callback_data: 'rev:' + bk + ':y' }, { text: '🤔 Есть замечания', callback_data: 'rev:' + bk + ':n' }]] } });
+          const rm = { chat_id: u.id, text: reviewText(PAID[bk]), reply_markup: { inline_keyboard: [[{ text: '👍 Да, пригодился', callback_data: 'rev:' + bk + ':y' }, { text: '🤔 Есть замечания', callback_data: 'rev:' + bk + ':n' }]] } }; const rr = await tg(env, 'sendMessage', u.ua ? toUa(rm) : rm);
           u.rv[bk] = rr.ok ? new Date().toISOString() : 'ошибка: ' + (rr.description || ''); ch = true; if (rr.ok) sent++;
         }
         if (ch) await env.BOT_KV.put(k.name, JSON.stringify(u));
       }
       if (VIEW_ON && sent < 25 && u.vw && !u.vwdone && !u.stop && PAID[u.vw.k] && !(u.bought || []).includes(u.vw.k) && now - u.vw.at > 864e5) {
         if (now - u.vw.at > 4 * 864e5) u.vwdone = 'просрочено';
-        else { const p = PAID[u.vw.k], disc = !promoOn(p); const rr = await tg(env, 'sendMessage', { chat_id: u.id, text: viewText(p, disc), reply_markup: { inline_keyboard: [[{ text: `💳 Оплатить ${disc ? minus20(p.price) : p.price}`, url: payUrl(u.vw.k, u.id, disc ? REMIND_CODE : '') }]].concat(PREVIEW[u.vw.k] ? [[{ text: '📄 Посмотреть 3 страницы бесплатно', callback_data: 'prev:' + u.vw.k }]] : []) } });
+        else { const p = PAID[u.vw.k], disc = !promoOn(p); const vm = { chat_id: u.id, text: viewText(p, disc), reply_markup: { inline_keyboard: [[{ text: `💳 Оплатить ${disc ? minus20(p.price) : p.price}`, url: payUrl(u.vw.k, u.id, disc ? REMIND_CODE : '') }]].concat(PREVIEW[u.vw.k] ? [[{ text: '📄 Посмотреть 3 страницы бесплатно', callback_data: 'prev:' + u.vw.k }]] : []) } }; const rr = await tg(env, 'sendMessage', u.ua ? toUa(vm) : vm);
           u.vwdone = rr.ok ? new Date().toISOString() : 'ошибка: ' + (rr.description || ''); if (rr.ok) sent++; }
         await env.BOT_KV.put(k.name, JSON.stringify(u));
       }

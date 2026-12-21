@@ -8,6 +8,14 @@ const GUIDES = {
   vnzh:     { slug: 'vnzh-posle-vremennoy-zashchity', title: 'Временная защита → ВНЖ на 4 года', rent: false },
   oshibki:  { slug: 'oshibki-perehod-s-zashchity-na-vnzh' },
   oshibkiua: { slug: 'oshibki-perehod-s-zashchity-na-vnzh-ua' },
+  // 22.12.2026: украинские шпаргалки и чек-лист на английском и испанском (sait/gaidy, tools/shpargalki_pdf.py)
+  shtrafyua: { slug: 'shtrafy-v-ispanii-ua' },
+  vnzhua: { slug: 'vnzh-posle-vremennoy-zashchity-ua' },
+  lovushkiua: { slug: 'lovushki-arendy-v-ispanii-ua' },
+  otkazyua: { slug: 'pochemu-slozhno-snyat-kvartiru-v-ispanii-ua' },
+  klimatua: { slug: 'gde-zhit-v-ispanii-klimat-i-arenda-ua' },
+  cheken: { slug: 'rental-checklist-spain-en' },
+  chekes: { slug: 'checklist-alquiler-es' },
   lovushki: { slug: 'lovushki-arendy-v-ispanii', title: 'Аренда в Испании: 17 ловушек и мошенничеств', rent: true },
   otkazy:   { slug: 'pochemu-slozhno-snyat-kvartiru-v-ispanii', title: 'Как снять квартиру в Испании: 7 причин отказов', rent: true },
   klimat:   { slug: 'gde-zhit-v-ispanii-klimat-i-arenda', title: 'Где жить в Испании: климат и аренда по регионам', rent: true },
@@ -213,13 +221,15 @@ export async function onRequestGet({ params, env, request, waitUntil }) {
   if (FREE[params.key]) {
     const src = (new URL(request.url).searchParams.get('src') || 'go').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20) || 'go';
     waitUntil(bump(env, request, ['go:' + params.key, 'go:' + params.key + ':' + src]));
-    return Response.redirect(SITE + FREE[params.key] + '?src=' + src, 302);
+    const fk = pageLang(request, src) === 'uk' ? 'oshibkiua' : params.key; // 22.12.2026: с украинской страницы — украинская шпаргалка
+    return Response.redirect(SITE + FREE[fk] + '?src=' + src, 302);
   }
   if (params.key === 'oshibki-pdf') { waitUntil(bump(env, request, ['dl:oshibki'])); return Response.redirect(SITE + '/gaidy/oshibki-perehod-s-zashchity-na-vnzh.pdf', 302); }
   if (BUY[params.key]) {
     const src = (new URL(request.url).searchParams.get('src') || 'go').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20) || 'go';
     waitUntil(bump(env, request, ['go:' + params.key, 'go:' + params.key + ':' + src]));
-    return Response.redirect(`https://t.me/kalmykov_spain_bot?start=buy-${BUY[params.key]}_${src}`, 302);
+    const us = pageLang(request, src) === 'uk' && !/ua$/.test(src) ? src + 'ua' : src; // 22.12.2026: с украинской страницы бот отвечает по-украински
+    return Response.redirect(`https://t.me/kalmykov_spain_bot?start=buy-${BUY[params.key]}_${us}`, 302);
   }
   // 17.12.2026 (Евгений): отели везде ведут к нам — наш сайт бронирования hotels.kalmykovgroup.com (наценка 5 %) или подборка в боте.
   // Trip.com и Vio в каналах, постах и боте больше не ставим; старые посты с /go/oteli и /go/vio сами ведут сюда.
@@ -228,7 +238,7 @@ export async function onRequestGet({ params, env, request, waitUntil }) {
   if (params.key === 'sroki' || params.key === 'sroki5') {
     const src = (new URL(request.url).searchParams.get('src') || 'go').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20) || 'go';
     waitUntil(bump(env, request, ['go:sroki', 'go:sroki:' + src]));
-    return Response.redirect('https://t.me/kalmykov_spain_bot?start=sroki' + (/ua$/.test(src) ? 'ua' : '') + (params.key === 'sroki5' ? '-z' : '') + '_' + src, 302);
+    return Response.redirect('https://t.me/kalmykov_spain_bot?start=sroki' + (pageLang(request, src) === 'uk' ? 'ua' : '') + (params.key === 'sroki5' ? '-z' : '') + '_' + src, 302);
   }
   // 18.12.2026 (Евгений: «Фальяс продаём уже сейчас»): /go/falyas — отели в Валенсии сразу на 15–20 марта 2027. Соцсети → подборка в боте, сайт → наш поиск с датами
   if (params.key === 'falyas') {

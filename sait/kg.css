@@ -996,3 +996,7 @@ section.trip[aria-labelledby=h-trip]>.kgst{order:2}
 .v3h-me{max-width:300px}
 @media (max-width:699px){.v3soc{justify-content:flex-start}}
 .kg-reads .newsbox ul li:nth-child(n+4){display:none}
+
+/* 22.12.2026: бесплатный чек-лист и калькулятор на EN/ES главных, две карточки в ряд */
+.kg-own .fmcol.fmrow{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto;margin-top:16px}
+@media (max-width:860px){.kg-own .fmcol.fmrow{grid-template-columns:1fr}}

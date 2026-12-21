@@ -96,6 +96,8 @@ What to check in the contract before signing:
 
 In November 2026 the consumer organisation OCU wrote about common contract mistakes: parties and the property described inaccurately, blank fields and contradictory options, and prices set without checking legal limits. There should be no blank fields in the contract, because each side later reads anything left empty in its own way.
 
+To go through your contract point by point, use our [free one-page rental checklist in PDF](/go/cheken?src=st).
+
 ## Deposit (fianza) and other guarantees: what is legal
 
 The law is clear here:

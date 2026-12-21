@@ -60,7 +60,7 @@ A gift card for a shop is a perfectly normal present for an adult.
 - **Sports gear.** A ball, a set of beach bats (palas), a skipping rope, a yoga mat. Decathlon has most of it in this range: [gift ideas at Decathlon](https://www.decathlon.es/es/search?Ntt=regalos)
 - **A present for the dog or cat.** A toy, a bed, treats. Petgood sells [pet supplies with delivery](https://addrevenue.io/t?a=985509&c=3472925), and the big Spanish pet shop [Tiendanimal](/go/tiendanimal?src=st-en) has an even wider range. If you have a dog yourself, read our guide to [dog insurance in Spain](/en/guides/dog-insurance-spain)
 - **For the kitchen.** A good frying pan, a knife set or nice tableware for the holiday dinner. The official [Tefal](/go/tefal?src=st-en) shop sells pans and small appliances, and [Oh'Gar](/go/ohgar?src=st-en) has cookware from well-known brands
-- **A guide for someone going to Las Fallas.** Our [Fallas 2027 guide](https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05?utm_source=site&utm_medium=article_en) has a day-by-day calendar and a route through the best monuments
+- **A guide for someone going to Las Fallas.** Our [Fallas 2027 guide](https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05?utm_source=site&utm_medium=article_en&prefilled_promo_code=FALLAS2027) has a day-by-day calendar and a route through the best monuments
 
 ## Gift ideas under €50 and up
 

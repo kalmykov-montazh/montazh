@@ -96,6 +96,8 @@ Qué revisar en el contrato antes de firmar:
 
 En noviembre de 2026 la OCU advirtió de los errores más habituales en los contratos: partes y vivienda mal identificadas, casillas en blanco, opciones contradictorias y precios fijados sin comprobar los límites legales. No dejes casillas vacías: lo que queda en blanco luego cada parte lo lee a su manera.
 
+Para repasar tu contrato punto por punto, usa nuestra [lista gratuita de una página en PDF](/go/chekes?src=st).
+
 ## Fianza y otras garantías: cuánto es legal
 
 Aquí la ley es clara:

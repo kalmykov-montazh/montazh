@@ -39,6 +39,8 @@ Para repasar qué puede y qué no puede pedirte un casero, tienes el artículo s
 
 La regla es sencilla: no pagues nada hasta ver el piso en persona y comprobar quién es el propietario.
 
+El resto de lo que conviene revisar antes de firmar está en nuestra [lista gratuita de una página en PDF](/go/chekes?src=st).
+
 ## Preguntas frecuentes
 
 ### ¿Es obligatorio pedir la nota simple?

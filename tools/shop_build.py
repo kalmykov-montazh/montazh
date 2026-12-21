@@ -251,6 +251,10 @@ def mag(n):
     return '%d %s' % (n, m)
 
 
+def serv(n):   # 22.12.2026: «44 магазина и сервиса», было «и сервисов»
+    return mag(n) + ' и ' + ('сервис' if n % 10 == 1 and n % 100 != 11 else ('сервиса' if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14 else 'сервисов'))
+
+
 def home_block():
     n = len(SHOP)
     cards = '\n'.join(card(*s) for s in SHOP)
@@ -258,7 +262,7 @@ def home_block():
             '<h2 id="h-shop">Покупки в Испании дешевле</h2><p class="lead">Техника, одежда, подарки и всё для дома. Магазины, которыми удобно пользоваться в Испании</p></div>'
             '<a class="allsv" href="/pokupki/"><span>Все %s</span><span class="arr">➜</span></a></div>@@TICK@@'
             '<div class="promo" id="shop" data-max="10" data-max-m="6" data-rotate="week">\n%s\n</div>'
-            '<a class="trip-all" href="/pokupki/"><span></span><span><b>Все %s и сервисов →</b><small>Техника, одежда, AliExpress, подарки, питомцы, всё для дома и машины</small></span></a>'
+            '<a class="trip-all" href="/pokupki/"><span></span><span><b>Все %s →</b><small>Техника, одежда, AliExpress, подарки, питомцы, всё для дома и машины</small></span></a>'
             '<p class="trip-n">Реклама. Партнёрские ссылки — для вас цена как на сайте магазина</p></section><!--/shop-->' % (mag(n), cards.replace('%', '%%'), mag(n))).replace('%%', '%').replace('@@TICK@@', ticker())
 
 
@@ -271,7 +275,7 @@ def catalog_page():
     n = len(SHOP)
     return f'''<!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Покупки в Испании дешевле — {mag(n)} и сервисов | Kalmykov Group</title>
+<title>Покупки в Испании дешевле — {serv(n)} | Kalmykov Group</title>
 <meta name="description" content="Магазины, которыми удобно пользоваться в Испании: техника, одежда, AliExpress со склада в Испании, подарки, питомцы, всё для дома и машины. Подборка Kalmykov Group">
 <link rel="canonical" href="https://kalmykovgroup.com/pokupki/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#101F3B">
@@ -289,7 +293,7 @@ def catalog_page():
 .note{{font-size:12.5px;color:#718096;margin-top:18px}}
 </style></head>
 <body><div class="w"><a class="back" href="/">← На главную</a>
-<div class="hero"><h1>Покупки в Испании дешевле</h1><p>{mag(n)} и сервисов, которыми удобно пользоваться в Испании. Все ссылки проверены, цена как на сайте самого магазина</p></div>
+<div class="hero"><h1>Покупки в Испании дешевле</h1><p>{serv(n)}, которыми удобно пользоваться в Испании. Все ссылки проверены, цена как на сайте самого магазина</p></div>
 {body}
 <p class="note">Реклама. Партнёрские ссылки — для вас цена как на сайте магазина, а мы получаем небольшой процент</p>
 </div></body></html>
@@ -300,7 +304,7 @@ def main():
     p = SITE / 'index.html'
     s = p.read_text(encoding='utf-8')
     s2 = re.sub(r'<!--shop-->.*?<!--/shop-->', lambda m: home_block(), s, count=1, flags=re.S)
-    if s2 == s and '<!--shop-->' not in s: raise SystemExit('нет метки <!--shop--> на главной')
+    if s2 == s and '<!--shop-->' not in s: print('на главной нового вида нет блока магазинов — обновляю только /pokupki/ и EN/ES')   # 22.12.2026: раньше тут скрипт падал, и /pokupki/ не обновлялась
     p.write_text(s2, encoding='utf-8')
     d = SITE / 'pokupki'; d.mkdir(exist_ok=True)
     (d / 'index.html').write_text(catalog_page(), encoding='utf-8')
@@ -312,7 +316,10 @@ def main():
     n = len(SHOP); uj = SITE / '_i18n' / 'ua.json'; d = json.loads(uj.read_text(encoding='utf-8'))
     um = 'магазин' if n % 10 == 1 and n % 100 != 11 else ('магазини' if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14 else 'магазинів')
     d['Все ' + mag(n)] = 'Усі %d %s' % (n, um)
-    d['Все %s и сервисов →' % mag(n)] = 'Усі %d %s та сервіси →' % (n, um)
+    d['Все %s →' % serv(n)] = 'Усі %d %s та сервіси →' % (n, um)
+    # 22.12.2026: заголовок и строка страницы /pokupki/ua — тоже сами под текущее число (раньше после каждого нового магазина оставались по-русски)
+    d['Покупки в Испании дешевле — %s | Kalmykov Group' % serv(n)] = 'Покупки в Іспанії дешевше — %d %s та сервіси | Kalmykov Group' % (n, um)
+    d['%s, которыми удобно пользоваться в Испании. Все ссылки проверены, цена как на сайте самого магазина' % serv(n)] = '%d %s та сервіси, якими зручно користуватися в Іспанії. Усі посилання перевірені, ціна як на сайті самого магазину' % (n, um)
     uj.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding='utf-8')
     for lang in INTL:
         dd = SITE / INTL[lang]['dir'].strip('/'); dd.mkdir(parents=True, exist_ok=True)

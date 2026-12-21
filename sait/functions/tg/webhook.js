@@ -2,18 +2,27 @@ import { PARTNERS, nextNumber, logLead } from '../../_kg/partners.js';
 import { PAID, FILE_KEYS, offerMsg, sendPaid, btnText, payUrl, PREVIEW, previewUrl, curPrice } from '../../_kg/paid.js'; // 04.12.2026: платные гайды через Stripe
 import { srokiStart, srokiStep, srokiText } from '../../_kg/sroki.js'; // 18.12.2026: «Мои сроки в Испании» — даты и напоминания
 import { hotelStep, hotelText, hotelDebug, askCity, askFallas } from '../../_kg/hotels.js'; // 16.12.2026: автоподборка отелей
+import { toUa, uaLink } from '../../_kg/ua.js'; // 22.12.2026: украинский режим бота
 import { segQuestion, segAnswer, guideRows, shareRow, humanRow, RAZBOR_TEXT, HUMAN_TEXT, vnzhStatusQ, vnzhStatusA } from '../../_kg/botplus.js'; // 03.12.2026: доработка бота
 // Публичный бот: выдаёт PDF-шпаргалки с сайта и запоминает людей (лиды).
 // Переменные в Cloudflare Pages: TG_TOKEN (секрет, вносит Евгений), ADMIN_USERNAME (Kalmykov_broker). Секрет вебхука выводится из токена.
 // Хранилище KV с привязкой BOT_KV.
 export const GUIDES = {
-  chek:     { slug: 'chek-list-arenda', title: 'Чек-лист: 10 пунктов проверить до подписи договора аренды', rent: true, nopage: true, btn: '✅ Чек-лист: 10 пунктов до подписи договора' },
-  chekua:   { slug: 'chek-list-arenda-ua', title: 'Чек-лист: 10 пунктів перевірити до підпису договору оренди', rent: true, nopage: true, ua: true, hidden: true },
+  chek:     { slug: 'chek-list-arenda', title: 'Чек-лист: 10 пунктов проверить до подписи договора аренды', rent: true, nopage: true, v: 2, btn: '✅ Чек-лист: 10 пунктов до подписи договора' },
+  chekua:   { slug: 'chek-list-arenda-ua', title: 'Чек-лист: 10 пунктів перевірити до підпису договору оренди', rent: true, nopage: true, ua: true, hidden: true, v: 2, btn: '✅ Чек-лист: 10 пунктів до підпису договору' },
   shtrafy:  { slug: 'shtrafy-v-ispanii', title: 'Штрафы в Испании: 15 самых частых для приезжих', rent: false },
-  vnzh:     { slug: 'vnzh-posle-vremennoy-zashchity', title: 'Временная защита → ВНЖ на 4 года', rent: false },
+  vnzh:     { slug: 'vnzh-posle-vremennoy-zashchity', title: 'Временная защита → ВНЖ на 4 года', rent: false, v: 2 },
   // 13.12.2026 (Евгений): главный упор — модификация защиты в ВНЖ, шпаргалка греет к юристам
   oshibki:  { slug: 'oshibki-perehod-s-zashchity-na-vnzh', title: 'Переход с защиты на ВНЖ: 5 ошибок, на которых теряют месяцы', rent: false, v: 2, btn: '⚠️ Защита → ВНЖ: 5 ошибок при переходе' },
-  oshibkiua: { slug: 'oshibki-perehod-s-zashchity-na-vnzh-ua', title: 'Перехід із захисту на ВНЖ: 5 помилок, на яких втрачають місяці', rent: false, nopage: true, ua: true, hidden: true, v: 2 },
+  oshibkiua: { slug: 'oshibki-perehod-s-zashchity-na-vnzh-ua', title: 'Перехід із захисту на ВНЖ: 5 помилок, на яких втрачають місяці', rent: false, ua: true, hidden: true, v: 2, btn: '⚠️ Захист → ВНЖ: 5 помилок при переході' },
+  // 22.12.2026: украинские версии остальных шпаргалок (tools/gaidy_ua.py и tools/shpargalki_pdf.py). Новая русская шпаргалка — сразу и ключ …ua
+  shtrafyua:  { slug: 'shtrafy-v-ispanii-ua', title: 'Штрафи в Іспанії: 15 найчастіших для приїжджих', rent: false, ua: true, hidden: true },
+  vnzhua:     { slug: 'vnzh-posle-vremennoy-zashchity-ua', title: 'Тимчасовий захист → ВНЖ на 4 роки', rent: false, ua: true, hidden: true },
+  lovushkiua: { slug: 'lovushki-arendy-v-ispanii-ua', title: 'Оренда в Іспанії: 17 пасток і шахрайств', rent: true, ua: true, hidden: true },
+  otkazyua:   { slug: 'pochemu-slozhno-snyat-kvartiru-v-ispanii-ua', title: 'Як зняти квартиру в Іспанії: 7 причин відмов', rent: true, ua: true, hidden: true },
+  klimatua:   { slug: 'gde-zhit-v-ispanii-klimat-i-arenda-ua', title: 'Де жити в Іспанії: клімат і оренда по регіонах', rent: true, ua: true, hidden: true },
+  uchebaua:   { slug: 'ucheba', title: 'Навчання в Іспанії через курс іспанської', rent: false, ua: true, hidden: true, nopage: true, btn: '🎓 Навчання і віза через курс іспанської', text: "Навчання в Іспанії через курс іспанської: шпаргалка\n\n1. Для візи потрібен повний курс, 20 годин на тиждень, у школі з акредитацією Інституту Сервантеса\n2. Консульство просить показати 600 € на кожен місяць навчання. За 9 місяців це 5 400 €, за рік 7 200 €\n3. Сам курс на 9 місяців коштує приблизно 5 000–5 300 €\n4. Кімната у Валенсії 400–500 € на місяць, а всього на життя без курсу йде близько 730–950 €\n5. Документи подають у консульстві своєї країни щонайменше за 2 місяці до початку курсу. Туристом з Іспанії подати під мовний курс не можна\n6. Працювати під час курсу можна тільки з окремим дозволом\n7. Після мови зазвичай ідуть до коледжу або університету, там уже дозволяють працювати до 30 годин на тиждень\n\nЦифри на грудень 2026 року. Увесь розрахунок по місяцях: https://kalmykovgroup.com/polezno/ua/skolko-stoit-uchitsya-9-mesyatsev-v-valensii\n\nТочну ціну на ваші дати назве спеціаліст школи, заявка безкоштовна: https://kalmykovgroup.com/shkoly/ua?src=botua" },
+  zadatokua:  { slug: 'pered-zadatkom', title: 'Купівля в Іспанії: 5 пунктів перевірити до завдатку', rent: false, ua: true, hidden: true, nopage: true, btn: '🏠 Купівля: 5 пунктів до завдатку', text: "Купівля квартири в Іспанії: 5 пунктів перевірити до завдатку\n\n1. Витяг із реєстру (nota simple). Хто реальний власник, чи немає іпотеки, арешту або інших обтяжень. Замовляється онлайн у Реєстрі власності. Дивіться свіжий, а не той, що продавець приніс місяць тому\n\n2. Довідка від спільноти будинку, що боргів немає. Борги перед спільнотою за поточний рік і 3 попередні переходять разом із квартирою на нового власника. Довідку підписує адміністратор або голова спільноти\n\n3. Податок на нерухомість (IBI). Попросіть останню квитанцію про оплату: несплачений податок теж лишається на квартирі\n\n4. Документи на саму квартиру: енергетичний сертифікат і дозвіл на заселення (у Валенсійській спільноті це ліцензія другого заселення). Без них бувають проблеми і з угодою, і з підключенням води та світла\n\n5. Який договір завдатку підписуєте. Найчастіше це arras penitenciales: передумали ви, і завдаток лишається продавцю, передумав продавець, і він повертає вам подвійну суму. У договорі мають бути ціна, строк угоди, хто платить витрати і що буде, якщо банк не дасть іпотеку\n\nДоговір завдатку до підпису краще показати юристу, бо купівлю я сам не розбираю. Перша консультація в юристів, з якими я працюю, безкоштовна: https://kalmykovgroup.com/yuristy/zayavka/?src=bot_zadatok&lang=ua" },
   lovushki: { slug: 'lovushki-arendy-v-ispanii', title: 'Аренда в Испании: 17 ловушек и мошенничеств', rent: true },
   otkazy:   { slug: 'pochemu-slozhno-snyat-kvartiru-v-ispanii', title: 'Как снять квартиру в Испании: 7 причин отказов', rent: true },
   klimat:   { slug: 'gde-zhit-v-ispanii-klimat-i-arenda', title: 'Где жить в Испании: климат и аренда по регионам', rent: true },
@@ -27,8 +36,12 @@ export const NEXT = { chek: 'lovushki', lovushki: 'chek', otkazy: 'chek', klimat
 
 // 10.12.2026 (решение Евгения): меню короткое — 3 бесплатные шпаргалки и 2 платных гайда, чередуются по дням и людям; остальное за кнопками «Все…»
 const FREE_ROWS = Object.entries(GUIDES).filter(([k, g]) => !g.hidden).map(([k, g]) => [{ text: g.btn || g.title, callback_data: 'g:' + k }]);
+const FREE_ROWS_UA = Object.keys(GUIDES).filter(k => !GUIDES[k].hidden && GUIDES[k + 'ua']).map(k => [{ text: GUIDES[k + 'ua'].btn || GUIDES[k + 'ua'].title, callback_data: 'g:' + k + 'ua' }]);
+const GUIDES_UA = Object.fromEntries(Object.keys(GUIDES).filter(k => GUIDES[k + 'ua']).map(k => [k, GUIDES[k + 'ua']]));
+const freeRows = env => env.UA ? FREE_ROWS_UA : FREE_ROWS;
 const PAID_ROWS = () => Object.entries(PAID).filter(([k, p]) => p.live).map(([k, p]) => [{ text: btnText(p), callback_data: 'buy:' + k }]);
 const NEWS_ROW = [{ text: '📰 Новости Испании каждый день', url: 'https://t.me/+DF-daga43CM5MzVk' }];
+const LANG_ROW = env => [{ text: '📰 Новости', url: 'https://t.me/+DF-daga43CM5MzVk' }, env.UA ? { text: 'По-русски', callback_data: 'lang:ru' } : { text: 'Українською', callback_data: 'lang:ua' }]; // 22.12.2026: язык — в той же строке, меню не длиннее
 // 16.12.2026 (Евгений): автоподборка отелей — кнопками город, даты, люди, бюджет; бот сам ищет в LiteAPI (sait/_kg/hotels.js)
 const HOTEL_ROW = [{ text: '🏨 Подобрать отель на ваши даты', callback_data: 'hh' }];
 const SROKI_ROW = [{ text: '📅 Мои сроки: напомню заранее', callback_data: 'sr:' }];
@@ -39,14 +52,13 @@ async function hotelAsk(env, chat, from, src, fallas) {
   if (admin && String(chat) !== admin) await tg(env, 'sendMessage', { chat_id: admin, text: `🏨 Открыл подборку отелей${fallas ? ' на Фальяс' : ''}: ${[from.first_name, from.last_name].filter(Boolean).join(' ')}${from.username ? ' @' + from.username : ''}${src ? ', откуда: ' + src : ''}` });
 }
 function pick(rows, n, seed) { if (rows.length <= n) return rows; const out = []; for (let i = 0; i < n; i++) out.push(rows[(seed + i) % rows.length]); return out; }
-function shortMenu(chat) {
+function shortMenu(chat, env) {
   const seed = Math.floor(Date.now() / 86400000) + (Number(String(chat).slice(-3)) || 0);
   const paid = PAID_ROWS();
   // 18.12.2026 (Евгений: «опять огромный список»): не больше 5 строк — одна шпаргалка дня, две кнопки «все», отель, сроки, новости. Новое не добавлять строкой, а менять местами
-  return pick(FREE_ROWS, 1, seed).concat([[{ text: '📚 Шпаргалки (' + FREE_ROWS.length + ')', callback_data: 'allfree' }, { text: '🛒 Гайды (' + paid.length + ')', callback_data: 'allpaid' }]],
-    [HOTEL_ROW, SROKI_ROW, NEWS_ROW]);
+  return pick(freeRows(env), 1, seed).concat([[{ text: '📚 Шпаргалки (' + freeRows(env).length + ')', callback_data: 'allfree' }, { text: '🛒 Гайды (' + paid.length + ')', callback_data: 'allpaid' }]],
+    [HOTEL_ROW, SROKI_ROW, LANG_ROW(env)]);
 }
-const MENU = FREE_ROWS.concat(PAID_ROWS(), [NEWS_ROW]);
 
 async function hookSecret(env) {
   const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('kalmykov-bot:' + env.TG_TOKEN));
@@ -54,6 +66,7 @@ async function hookSecret(env) {
 }
 
 async function tg(env, method, body) {
+  if (env.UA && body && String(body.chat_id) === env.UA) body = toUa(body); // сообщения Евгению и партнёрам (другой chat_id) не трогаем
   const r = await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/${method}`, {
     method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body),
   });
@@ -61,34 +74,34 @@ async function tg(env, method, body) {
 }
 
 async function sendGuide(env, chat, key, u) {
-  const g = GUIDES[key];
+  if (env.UA && GUIDES[key + 'ua']) key += 'ua';
+  const g = GUIDES[key], base = g && g.ua ? key.slice(0, -2) : key;
   if (!g) return sendMenu(env, chat);
   if (g.text) { await tg(env, 'sendMessage', { chat_id: chat, text: g.text }); } else
   await tg(env, 'sendDocument', {
     chat_id: chat,
     document: `${SITE}/gaidy/${g.slug}.pdf${g.v ? '?v=' + g.v : ''}`, // 13.12.2026: ?v= — чтобы Telegram не отдавал старую версию PDF
-    caption: g.ua ? `${g.title}\n\nЗбережіть, щоб був під рукою` : g.nopage ? `${g.title}\n\nСохраните, чтобы был под рукой` : `${g.title}\n\nСохраните, чтобы была под рукой. Подробнее на сайте: ${SITE}/gaidy/${g.slug}`,
+    caption: g.ua ? `${g.title}\n\nЗбережіть, щоб був під рукою${g.nopage ? '' : `. Докладніше на сайті: ${SITE}/gaidy/${g.slug}`}` : g.nopage ? `${g.title}\n\nСохраните, чтобы был под рукой` : `${g.title}\n\nСохраните, чтобы была под рукой. Подробнее на сайте: ${SITE}/gaidy/${g.slug}`,
   });
   // 05.12.2026 (решение Евгения): коротко — следующая шпаргалка, один канал, 4 кнопки, без большой карточки. Экономика — в цепочке через день
-  const nx = NEXT[key] ? (GUIDES[NEXT[key]].btn || GUIDES[NEXT[key]].title).replace(/^[^А-Яа-яЁёІіЇїЄє]+/, '') : '';
-  const text = g.ua
-    ? 'Новини та закони Іспанії щодня — в каналі https://t.me/+DF-daga43CM5MzVk'
-    : (nx ? `Следом пригодится шпаргалка «${nx}» 👇\n\n` : '') + 'Новости и законы Испании каждый день — в канале https://t.me/+DF-daga43CM5MzVk';
+  const nk = NEXT[base] && (g.ua ? NEXT[base] + 'ua' : NEXT[base]);
+  const nx = nk && GUIDES[nk] ? (GUIDES[nk].btn || GUIDES[nk].title).replace(/^[^А-Яа-яЁёІіЇїЄє]+/, '') : '';
+  const text = (nx ? `Следом пригодится шпаргалка «${nx}» 👇\n\n` : '') + 'Новости и законы Испании каждый день — в канале https://t.me/+DF-daga43CM5MzVk';
   await tg(env, 'sendMessage', {
     chat_id: chat, text, link_preview_options: { is_disabled: true },
-    reply_markup: { inline_keyboard: (NEXT[key] && !g.ua ? [[{ text: '👉 ' + nx, callback_data: 'g:' + NEXT[key] }]] : []).concat(guideRows(key, g.ua), [[{ text: '📚 Все шпаргалки и гайды', callback_data: 'menu' }]]) },
+    reply_markup: { inline_keyboard: (nx ? [[{ text: '👉 ' + nx, callback_data: 'g:' + nk }]] : []).concat(guideRows(base), [[{ text: '📚 Все шпаргалки и гайды', callback_data: 'menu' }]]) },
   });
   // 16.12.2026: после шпаргалки «Защита → ВНЖ» — вопрос о статусе и переход к юристам (вместо общего вопроса)
   if (key === 'oshibki' || key === 'oshibkiua') { await tg(env, 'sendMessage', Object.assign({ chat_id: chat }, vnzhStatusQ(!!g.ua))); return; }
   // 03.12.2026: первый раз — вопрос «Вы сейчас…», дальше шпаргалки и партнёры под человека
-  if (u && !u.seg && !u.segq && !g.ua) { await tg(env, 'sendMessage', Object.assign({ chat_id: chat }, segQuestion())); u.segq = 1; if (env.BOT_KV) await env.BOT_KV.put('u:' + u.id, JSON.stringify(u)); }
+  if (u && !u.seg && !u.segq) { await tg(env, 'sendMessage', Object.assign({ chat_id: chat }, segQuestion())); u.segq = 1; if (env.BOT_KV) await env.BOT_KV.put('u:' + u.id, JSON.stringify(u)); }
 }
 
 async function sendMenu(env, chat) {
   await tg(env, 'sendMessage', {
     chat_id: chat,
     text: 'Добрый день! Здесь бесплатные шпаргалки и гайды по жизни в Испании. Выберите, что прислать 👇',
-    reply_markup: { inline_keyboard: shortMenu(chat) },
+    reply_markup: { inline_keyboard: shortMenu(chat, env) },
   });
 }
 
@@ -98,6 +111,7 @@ async function remember(env, from, key, src) {
   const old = await env.BOT_KV.get('u:' + id, 'json');
   const now = new Date().toISOString();
   const u = old || { id, first: now, name: [from.first_name, from.last_name].filter(Boolean).join(' '), username: from.username || '', lang: from.language_code || '', guides: [] };
+  if (env.UA) u.ua = 1; // 22.12.2026: язык человека, дальше бот пишет по-украински сам
   if (key && !u.guides.includes(key)) u.guides.push(key);
   if (src && !u.src) u.src = src; // откуда пришёл впервые: site, ig, fb, tt, yt…
   // Прогрев: через 7 дней после первой шпаргалки про аренду — одно сообщение (отправляет /tg/drip)
@@ -128,7 +142,7 @@ async function paidView(env, u, from, k, src) {
   const admin = await env.BOT_KV.get('admin');
   if (!admin || String(from.id) === admin) return;
   const who = [from.first_name, from.last_name].filter(Boolean).join(' ') + (from.username ? ' @' + from.username : '');
-  const sn = s => SRC_NAMES[s] || s || 'без метки';
+  const sn = s => SRC_NAMES[s] || (/ua$/.test(s || '') && SRC_NAMES[s.slice(0, -2)] ? SRC_NAMES[s.slice(0, -2)] + ' (UA)' : s) || 'без метки';
   await tg(env, 'sendMessage', { chat_id: admin, text:
     `👀 Смотрит платный гайд: ${who}\n` +
     `Гайд: ${p.title || k}, ${p.price || ''}\n` +
@@ -184,6 +198,13 @@ async function partnerReg(env, m, key) {
   if (admin) await tg(env, 'sendMessage', { chat_id: admin, text: `✅ К заявкам «${key}» подключился ${f.first_name || ''} @${f.username || '—'}` });
 }
 
+// 22.12.2026: язык человека. Украинская ссылка главнее, иначе — что запомнили. env общий на все запросы, поэтому кладём в свою копию
+async function langEnv(env, from, chat, pl) {
+  const e = Object.create(env);
+  const u = env.BOT_KV && from && await env.BOT_KV.get('u:' + from.id, 'json');
+  if (uaLink(pl) || (u && u.ua)) e.UA = String(chat);
+  return e;
+}
 export async function onRequestPost({ request, env }) {
   if (!env.TG_TOKEN || request.headers.get('x-telegram-bot-api-secret-token') !== await hookSecret(env)) return new Response('no', { status: 403 });
   const up = await request.json();
@@ -204,6 +225,7 @@ export async function onRequestPost({ request, env }) {
         return new Response('ok');
       }
       const pl = text.startsWith('/start') ? (text.split(' ')[1] || '') : '';
+      env = await langEnv(env, m.from, chat, pl);
       const bm = pl.match(/^buy(?:-([a-z0-9]+))?(?:_([a-z0-9]*))?$/i);
       if (bm) {
         const k = PAID[(bm[1] || 'arenda').toLowerCase()] ? (bm[1] || 'arenda').toLowerCase() : 'arenda';
@@ -215,7 +237,7 @@ export async function onRequestPost({ request, env }) {
       if (pl === 'paid') {
         const u = await remember(env, m.from, '');
         const got = u && (u.bought || []).length;
-        await tg(env, 'sendMessage', { chat_id: chat, text: got ? 'Оплата прошла, гайд уже выше в этом чате. Сохраните его, чтобы был под рукой' : 'Оплата прошла. Гайд придёт сюда в течение минуты. Если не пришёл, напишите сюда, пришлю лично', reply_markup: { inline_keyboard: shortMenu(chat) } });
+        await tg(env, 'sendMessage', { chat_id: chat, text: got ? 'Оплата прошла, гайд уже выше в этом чате. Сохраните его, чтобы был под рукой' : 'Оплата прошла. Гайд придёт сюда в течение минуты. Если не пришёл, напишите сюда, пришлю лично', reply_markup: { inline_keyboard: shortMenu(chat, env) } });
         return new Response('ok');
       }
       const pm = pl.match(/^p_([a-z]+)(?:_([a-z0-9]*))?(?:_(ru|ua|en|es))?$/i), rm = pl.match(/^reg_([a-z]+)$/i);
@@ -223,7 +245,7 @@ export async function onRequestPost({ request, env }) {
       else if (rm && PARTNERS[rm[1]] && env.BOT_KV) { await partnerReg(env, m, rm[1]); }
       else if (/^srokiu?a?(-[a-z]+)?(_|$)/i.test(pl) && env.BOT_KV) {
         const [sk = '', ssrc = ''] = pl.toLowerCase().split('_'); await remember(env, m.from, '', ssrc);
-        await srokiStart({ tg, env, chat, from: m.from }, sk.split('-')[1] || '', sk.startsWith('srokiua'));
+        await srokiStart({ tg, env, chat, from: m.from }, sk.split('-')[1] || '', sk.startsWith('srokiua') || !!env.UA);
       }
       else if (/^hotel-fallas(_|$)/i.test(pl)) { await hotelAsk(env, chat, m.from, pl.split('_')[1] || '', true); }
       else if (/^hotel(_|$)/i.test(pl)) { await hotelAsk(env, chat, m.from, pl.split('_')[1] || ''); }
@@ -306,16 +328,23 @@ export async function onRequestPost({ request, env }) {
         if (m.from && text && await hotelText({ tg, env, chat, from: m.from }, text)) return new Response('ok');
         if (admin && String(chat) !== admin) await tg(env, 'forwardMessage', { chat_id: admin, from_chat_id: chat, message_id: m.message_id });
         await remember(env, m.from, '');
-        if (String(chat) !== admin) await tg(env, 'sendMessage', { chat_id: chat, text: 'Получил, отвечу лично. А пока шпаргалки — по кнопкам', reply_markup: { inline_keyboard: shortMenu(chat) } });
+        if (String(chat) !== admin) await tg(env, 'sendMessage', { chat_id: chat, text: 'Получил, отвечу лично. А пока шпаргалки — по кнопкам', reply_markup: { inline_keyboard: shortMenu(chat, env) } });
       }
     } else if (up.callback_query) {
       const q = up.callback_query, data = q.data || '', qc = q.message.chat.id;
+      env = await langEnv(env, q.from, qc, /^g:\w+ua$|:ua$/.test(data) ? 'ua' : '');
       await tg(env, 'answerCallbackQuery', { callback_query_id: q.id });
       const admin = env.BOT_KV && await env.BOT_KV.get('admin');
       const who = [q.from.first_name, q.from.last_name].filter(Boolean).join(' ') + (q.from.username ? ' @' + q.from.username : '');
-      if (data.startsWith('vs:')) {
+      if (data.startsWith('lang:')) {
+        // 22.12.2026: кнопка языка в меню
+        const u = await remember(env, q.from, '');
+        if (u && env.BOT_KV) { if (data === 'lang:ua') u.ua = 1; else delete u.ua; await env.BOT_KV.put('u:' + u.id, JSON.stringify(u)); }
+        if (data === 'lang:ua') env.UA = String(qc); else env.UA = '';
+        await sendMenu(env, qc);
+      } else if (data.startsWith('vs:')) {
         // 16.12.2026: ответ на вопрос о статусе после шпаргалки «Защита → ВНЖ»
-        const [, vk, vl] = data.split(':'), a = vnzhStatusA(vk, vl === 'ua');
+        const [, vk, vl] = data.split(':'), a = vnzhStatusA(vk, vl === 'ua' || !!env.UA);
         await remember(env, q.from, '');
         if (a) await tg(env, 'sendMessage', Object.assign({ chat_id: qc }, a));
         if (admin && String(qc) !== admin) await tg(env, 'sendMessage', { chat_id: admin, text: `🛂 Статус после шпаргалки ВНЖ: ${({ z: 'временная защита', v: 'другой ВНЖ', n: 'ещё не в Испании' })[vk] || vk} — ${who}` });
@@ -323,7 +352,7 @@ export async function onRequestPost({ request, env }) {
         // 03.12.2026: ответ на «Вы сейчас…»
         const seg = data.slice(4), u = await remember(env, q.from, '');
         if (u && env.BOT_KV) { u.seg = seg; await env.BOT_KV.put('u:' + u.id, JSON.stringify(u)); }
-        const a = segAnswer(seg, GUIDES); if (a) await tg(env, 'sendMessage', Object.assign({ chat_id: qc }, a));
+        const a = segAnswer(seg, env.UA ? GUIDES_UA : GUIDES); if (a) await tg(env, 'sendMessage', Object.assign({ chat_id: qc }, a));
       } else if (data.startsWith('buy:')) {
         // 04.12.2026: платный гайд — описание и личная кнопка оплаты. Уже купил — присылаем ещё раз
         const k = PAID[data.slice(4)] ? data.slice(4) : 'arenda';
@@ -357,7 +386,7 @@ export async function onRequestPost({ request, env }) {
         if (admin && String(qc) !== admin) await tg(env, 'sendMessage', { chat_id: admin, text: `🔔 Ждёт видеогайд: ${who}` });
       } else if (data.startsWith('sr:') && env.BOT_KV) {
         await remember(env, q.from, '');
-        await srokiStep({ tg, env, chat: qc, from: q.from }, data);
+        await srokiStep({ tg, env, chat: qc, from: q.from }, env.UA ? data.replace(/^(sr:[a-z]*).*$/, '$1:ua') : data);
       } else if (data === 'hotel' || data === 'hh' || data.startsWith('hh:')) {
         if (data === 'hotel' || data === 'hh') await hotelAsk(env, qc, q.from, 'menu');
         else if (data.endsWith(':x') && env.BOT_KV) { await env.BOT_KV.delete('ss:' + q.from.id); await hotelStep({ tg, env, chat: qc, from: q.from, admin, who }, data); }
@@ -365,7 +394,7 @@ export async function onRequestPost({ request, env }) {
       } else if (data === 'menu') {
         await sendMenu(env, qc);
       } else if (data === 'allfree') {
-        await tg(env, 'sendMessage', { chat_id: qc, text: 'Все бесплатные шпаргалки. Выберите, какую прислать', reply_markup: { inline_keyboard: FREE_ROWS.concat([[{ text: '⬅️ Назад', callback_data: 'menu' }]]) } });
+        await tg(env, 'sendMessage', { chat_id: qc, text: 'Все бесплатные шпаргалки. Выберите, какую прислать', reply_markup: { inline_keyboard: freeRows(env).concat([[{ text: '⬅️ Назад', callback_data: 'menu' }]]) } });
       } else if (data === 'allpaid') {
         await tg(env, 'sendMessage', { chat_id: qc, text: 'Платные гайды и таблицы. PDF или ссылка приходят сюда сразу после оплаты', reply_markup: { inline_keyboard: PAID_ROWS().concat([[{ text: '⬅️ Назад', callback_data: 'menu' }]]) } });
       } else if (data === 'razbor') {
@@ -379,9 +408,9 @@ export async function onRequestPost({ request, env }) {
       } else if (data === 'stop') {
         const u = await remember(env, q.from, '');
         if (u && env.BOT_KV) { u.stop = true; await env.BOT_KV.put('u:' + u.id, JSON.stringify(u)); }
-        await tg(env, 'sendMessage', { chat_id: qc, text: 'Хорошо, новости недели больше не пришлю. Шпаргалки — по-прежнему по кнопкам', reply_markup: { inline_keyboard: shortMenu(qc) } });
+        await tg(env, 'sendMessage', { chat_id: qc, text: 'Хорошо, новости недели больше не пришлю. Шпаргалки — по-прежнему по кнопкам', reply_markup: { inline_keyboard: shortMenu(qc, env) } });
       } else {
-        const key = data.replace('g:', '');
+        let key = data.replace('g:', ''); if (env.UA && GUIDES[key + 'ua']) key += 'ua';
         const u = await remember(env, q.from, key);
         await sendGuide(env, qc, key, u);
       }

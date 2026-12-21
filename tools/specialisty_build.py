@@ -80,7 +80,7 @@ a.kc:hover .kc-btn{background:var(--navy-2)}
 '''
 
 JS = '''<script>(function(){var q=document.getElementById("kq"),bs=document.querySelectorAll(".kat-bar button"),cur="all";
-function run(){var t=(q.value||"").trim().toLowerCase(),n=0;document.querySelectorAll(".kc").forEach(function(c){var ok=(cur==="all"||c.dataset.k===cur)&&(!t||c.dataset.s.indexOf(t)>-1);c.hidden=!ok;if(ok)n++});
+function run(){var t=(q.value||"").trim().toLowerCase(),n=0;document.querySelectorAll(".kc").forEach(function(c){var ok=(cur==="all"||c.dataset.k===cur)&&(!t||(c.dataset.s+" "+c.textContent.toLowerCase()).indexOf(t)>-1);c.hidden=!ok;if(ok)n++});
 document.querySelectorAll(".kat-sec").forEach(function(s){s.hidden=!s.querySelector(".kc:not([hidden])")});document.getElementById("kempty").style.display=n?"none":"block"}
 q.addEventListener("input",run);bs.forEach(function(b){b.addEventListener("click",function(){bs.forEach(function(x){x.classList.remove("on")});b.classList.add("on");cur=b.dataset.k;run()})});
 document.querySelectorAll("[data-copy]").forEach(function(b){b.addEventListener("click",function(){try{navigator.clipboard.writeText(b.dataset.copy);var t=b.textContent;b.textContent="Скопировано";setTimeout(function(){b.textContent=t},1800)}catch(e){}})});
@@ -156,11 +156,11 @@ def page():
 <script src="/pwa.js?v=5" defer></script>
 <link rel="stylesheet" href="/kg-pages.css?v=1"></head>
 <body class="kgp-trip"><div class="w"><a class="back" href="/">← На главную</a>
-<div class="kat-h"><h1>Проверенные специалисты</h1><p>Люди и компании, с которыми мы работаем напрямую. Выберите направление или найдите по слову. У каждого партнёра своя форма заявки: обращение уходит прямо к нему с пометкой «от Kalmykov Group»</p></div>
+<div class="kat-h"><h1>Проверенные специалисты</h1><p>Люди и компании, с которыми мы работаем напрямую. Выберите направление или найдите по слову. У каждого партнёра своя форма заявки, обращение уходит прямо к нему</p></div>
 <div class="kat-bar"><input id="kq" type="search" placeholder="Поиск: ВНЖ, ипотека, школа, авто…" aria-label="Поиск по специалистам">{btns}</div>
 {secs}
 <p class="kat-empty" id="kempty">Ничего не нашлось. Напишите в WhatsApp, подскажем нужного специалиста</p>
-<div class="kat-cta"><b>Не нашли нужного специалиста?</b> Напишите в <a href="https://wa.me/34624916605" target="_blank" rel="noopener">WhatsApp</a>, подскажем, к кому обратиться. Специалистов в каталоге: {n}</div>
+<div class="kat-cta"><b>Не нашли нужного специалиста?</b> Напишите в <a href="https://wa.me/34624916605" target="_blank" rel="noopener">WhatsApp</a>, подскажем, к кому обратиться. Специалистов в каталоге: <span>{n}</span></div>
 </div>{JS}</body></html>
 '''
 

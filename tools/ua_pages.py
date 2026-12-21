@@ -76,3 +76,5 @@ def build(check=False):
 
 if __name__ == '__main__':
     build('--check' in sys.argv)
+    # 22.12.2026: при отдельном запуске метки языков оставались двойными, а подписи русскими (15 страниц партнёров) — доводим до конца всегда
+    import kg_v2, help_yurist; kg_v2.run_all(); help_yurist.run()

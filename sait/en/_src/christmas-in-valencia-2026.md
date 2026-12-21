@@ -160,7 +160,7 @@ Firecrackers are sold legally in Spain and go off all over the city on New Year'
 
 The winter sales (rebajas) start on **7 January**, a good time to buy clothes and electronics.
 
-Two months later Valencia throws its biggest party of the year. Las Fallas runs all through March, with the main days from 15 to 19 March, and many visitors book their hotels in winter. Start with our guide [what are Las Fallas](/en/guides/what-are-las-fallas-valencia-explained). For a day-by-day plan with the best fallas route and where to watch the mascletà and the burning, our [Las Fallas 2027 guide](https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05?utm_source=site&utm_medium=article_en) also makes a nice gift for someone planning a spring trip.
+Two months later Valencia throws its biggest party of the year. Las Fallas runs all through March, with the main days from 15 to 19 March, and many visitors book their hotels in winter. Start with our guide [what are Las Fallas](/en/guides/what-are-las-fallas-valencia-explained). For a day-by-day plan with the best fallas route and where to watch the mascletà and the burning, our [Las Fallas 2027 guide](https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05?utm_source=site&utm_medium=article_en&prefilled_promo_code=FALLAS2027) also makes a nice gift for someone planning a spring trip.
 
 ## FAQ
 

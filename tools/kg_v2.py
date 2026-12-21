@@ -90,10 +90,10 @@ UA_TOPIC = {'ipoteka': ('Іпотека і купівля', ['Іпотека', '
             'dokumenty': ('Документи і ВНЖ', ['Документи', 'ВНЖ']), 'transport': ('Транспорт і поїздки', ['Транспорт', 'Поїздки']),
             'dengi': ('Гроші і ціни', ['Гроші', 'Ціни']), 'zhizn': ('Життя в Іспанії', ['Життя в Іспанії'])}
 UA_LINKS = {'/polezno/arenda-kvartiry-v-ispanii-polnyy-gayd': ('/polezno/ua/arenda-kvartiry-v-ispanii-polnyy-gayd', 'Оренда квартири в Іспанії: повний гайд', 'Ціни, документи, договір, застава'),
-            '/gaidy/lovushki-arendy-v-ispanii': (None, 'Пастки оренди в Іспанії', 'Безкоштовний гайд з PDF'),
+            '/gaidy/lovushki-arendy-v-ispanii': ('/gaidy/lovushki-arendy-v-ispanii-ua', 'Пастки оренди в Іспанії', 'Безкоштовний гайд з PDF'),
             '/yuristy/?src=statya': ('/yuristy/ua?src=statya', 'Перевірені юристи', 'ВНЖ, документи, податки, житло'),
             '/ipoteka/?src=statya': ('/ipoteka/ua?src=statya', 'Іпотека в Іспанії', 'Іпотечний брокер підбере банк'),
-            '/gaidy/gde-zhit-v-ispanii-klimat-i-arenda': (None, 'Де жити в Іспанії', 'Клімат і ціни по містах'),
+            '/gaidy/gde-zhit-v-ispanii-klimat-i-arenda': ('/gaidy/gde-zhit-v-ispanii-klimat-i-arenda-ua', 'Де жити в Іспанії', 'Клімат і ціни по містах'),
             '/gaidy/vnzh-posle-vremennoy-zashchity': ('/gaidy/vnzh-posle-vremennoy-zashchity-ua', 'ВНЖ після тимчасового захисту', 'Гайд: які є варіанти'),
             '/polezno/vremennaya-zashchita-v-ispanii-chto-dalshe-varianty-vnzh': ('/polezno/ua/vremennaya-zashchita-v-ispanii-chto-dalshe-varianty-vnzh', 'Тимчасовий захист у 2027 році', 'Що далі і яку посвідку обрати'),
             '/shkoly/?src=statya': (None, 'Мовні школи у Валенсії', 'Навчання, студентська віза, іспити'),
@@ -396,6 +396,9 @@ def run_all():
     try:  # 18.12.2026: карта сайта по языкам и разделам (sait/sitemap-*.xml)
         import sitemap_razdely; sitemap_razdely.main()
     except Exception as e: print('sitemap_razdely:', e)
+    try:  # 22.12.2026: языки ссылок и подписей — самым последним шагом. Раньше проверка шла ДО шапки, и меню украинских страниц партнёров снова вело на русские
+        import ssylki_yazyk; print('ssylki_yazyk: поправлено страниц', ssylki_yazyk.run())
+    except Exception as e: print('ssylki_yazyk:', e)
     return n
 
 

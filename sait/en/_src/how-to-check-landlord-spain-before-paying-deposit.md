@@ -35,6 +35,8 @@ A nota simple is an extract from the Property Registry. It shows who owns the fl
 
 The rule is simple: no money until you have seen the flat in person and checked the landlord.
 
+The rest of what is worth checking before you sign is on our [free one-page rental checklist in PDF](/go/cheken?src=st).
+
 ## FAQ
 
 ### Do I have to order a nota simple?
