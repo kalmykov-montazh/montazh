@@ -272,6 +272,13 @@ export async function onRequestPost({ request, env }) {
         rows.sort((a, b) => a[0] < b[0] ? 1 : -1); const out = [];
         for (const [tag, key, name] of rows.slice(0, 40)) out.push(`${tag.slice(5, 7)}.${tag.slice(3, 5)} ${({ n: 'новость', s: 'вечерний пост', l: 'ночной пост' })[tag[7]] || ''} (${tag}) → ${key}: ${await env.BOT_KV.get(name) || 0}`);
         await tg(env, 'sendMessage', { chat_id: chat, text: 'Клики по рекламе под постами Facebook\n\n' + (out.join('\n') || 'Пока пусто, метки работают с 18.12.2026') });
+      } else if (text === '/video' && m.from && (m.from.username === env.ADMIN_USERNAME || OWN.includes((m.from.username || '').toLowerCase()))) {
+        // 21.12.2026: переходы на лонги YouTube из Telegram-каналов — ссылки /go/yt-<ID>?src=nov|ek|kripto
+        const rows = []; let cur;
+        do { const l = await env.BOT_KV.list({ prefix: 'go:yt-', cursor: cur }); for (const k of l.keys) { const x = k.name.match(/^go:yt-([A-Za-z0-9_-]{11}):([a-z0-9]+)$/); if (x) rows.push([x[1], x[2], k.name]); } cur = l.list_complete ? null : l.cursor; } while (cur);
+        const out = [];
+        for (const [id, src, name] of rows.slice(-40)) out.push(`youtu.be/${id} — ${({ nov: 'канал новостей', ek: 'канал экономики', kripto: 'крипто-канал' })[src] || src}: ${await env.BOT_KV.get(name) || 0}`);
+        await tg(env, 'sendMessage', { chat_id: chat, disable_web_page_preview: true, text: 'Переходы на лонги YouTube из каналов\n\n' + (out.join('\n') || 'Пока пусто, считаем с 21.12.2026') });
       } else if (text === '/stat' && m.from && m.from.username === env.ADMIN_USERNAME) {
         const list = await env.BOT_KV.list({ prefix: 'u:' });
         const cnt = {}, srcs = {}, segs = {}; let blocked = 0, stopped = 0;

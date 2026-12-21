@@ -244,6 +244,15 @@ export async function onRequestGet({ params, env, request, waitUntil }) {
     const q = new URL(request.url).searchParams;
     return Response.redirect(hotelSearchUrl({ referer: request.headers.get('Referer') || '', lang: hotelLang(src), g: (q.get('g') || '').toLowerCase(), n: parseInt(q.get('n'), 10) || 0 }), 302);
   }
+  // 21.12.2026 (Евгений: анонсы лонгов в каналах): /go/yt-<ID ролика>?src=<канал> — считаем переходы из Telegram на YouTube.
+  // Метки: nov — канал новостей, ek — экономика, kripto — «Всё о крипте и рынках». Новый ролик сюда вписывать НЕ нужно, берётся ID из ссылки.
+  // Счётчики: go:yt-<ID> и go:yt-<ID>:<метка>. Посмотреть — /video в боте @kalmykov_spain_bot
+  const yt = /^yt-([A-Za-z0-9_-]{11})$/.exec(params.key);
+  if (yt) {
+    const src = (new URL(request.url).searchParams.get('src') || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20);
+    waitUntil(bump(env, request, src ? ['go:' + params.key, 'go:' + params.key + ':' + src] : ['go:' + params.key]));
+    return Response.redirect('https://www.youtube.com/watch?v=' + yt[1], 302);
+  }
   if (SERVICES[params.key]) {
     const meta = (new URL(request.url).searchParams.get('src') || '').toLowerCase();
     const adres = naYazyke(params.key, SERVICES[params.key], pageLang(request, meta));
