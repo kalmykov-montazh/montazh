@@ -1,16 +1,193 @@
 {
- "obnovleno": "2026-12-21T12:00Z",
+ "obnovleno": "2026-12-21T12:20Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 8 подходящих из 20 свежих",
-  "RTVE: 3 подходящих из 73 свежих",
-  "El País: 5 подходящих из 18 свежих",
-  "El Mundo: 5 подходящих из 13 свежих",
-  "20minutos: 9 подходящих из 33 свежих",
-  "Europa Press: 1 подходящих из 5 свежих",
+  "EFE: 8 подходящих из 21 свежих",
+  "RTVE: 6 подходящих из 96 свежих",
+  "El País: 5 подходящих из 19 свежих",
+  "El Mundo: 7 подходящих из 15 свежих",
+  "20minutos: 9 подходящих из 34 свежих",
+  "Europa Press: 0 подходящих из 9 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "El Gobierno prorroga el triple escudo a familias y empresas que PP y Vox deberán convalidar",
+   "izdaniy": 7,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El Mundo",
+    "El País",
+    "Europa Press",
+    "Expansión",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-21T06:33Z",
+   "poslednee": "2026-12-21T12:15Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxOX3FDVVhTU0VLZkczajJDdFl1NFV3Q0o5QXJEY2dfZkdjYWc1Z25pTWVmV21Bb1FEQjQ4elVkdWxsYktuV3puVmNYeXpOUERiU3lvaW95eXhUTW9MaEM3VDNpZkZacW9GS3FfMnByTnBhMHk5VVRONWxENDRfdjhFcmxiZXBnUDZTZ3kxQjVmano3SDNDMG5GQVl2al9Zdw?oc=5",
+    "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
+    "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
+    "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
+    "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9KNnI0bkM5cmpWSlA0aWw1MUZBTXZqR0ZJTHVuX0xsSzJ3NmhIVkc4NF9TYW9GRlB5Q1RXMnM5emlTV0FiUm1jNnBBZ2s1aTdBLXBiME9aMEdrR1E0ellDYkNOUm5ZU216bG5WOVNPZEQ2UQ?oc=5",
+    "https://www.europapress.es/nacional/noticia-gobierno-ve-razones-justicia-equidad-indultar-garcia-ortiz-reduce-mes-inhabilitacion-20261221094825.html",
+    "https://www.20minutos.es/nacional/gobierno-indulta-garcia-ortiz-por-razones-justicia-equidad-pp-califica-vergonzosa-decision_7076031_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno indultará al ex fiscal general del Estado Álvaro García Ortiz - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX3FDVVhTU0VLZkczajJDdFl1NFV3Q0o5QXJEY2dfZkdjYWc1Z25pTWVmV21Bb1FEQjQ4elVkdWxsYktuV3puVmNYeXpOUERiU3lvaW95eXhUTW9MaEM3VDNpZkZacW9GS3FfMnByTnBhMHk5VVRONWxENDRfdjhFcmxiZXBnUDZTZ3kxQjVmano3SDNDMG5GQVl2al9Zdw?oc=5",
+     "vremya": "2026-12-21T06:33Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Indulto a García Ortiz, en directo | El Gobierno en funciones indulta este lunes al ex fiscal general Álvaro García Ortiz",
+     "ssylka": "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
+     "vremya": "2026-12-21T06:55Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno indultará hoy a García Ortiz \"por razones de justicia y equidad\" y el PP tacha de \"vergonzosa\" la decisión",
+     "ssylka": "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
+     "vremya": "2026-12-21T06:55Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno indultará hoy a García Ortiz \"por razones de justicia y equidad\" y el PP tacha la decisión de \"vergonzosa\"",
+     "ssylka": "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
+     "vremya": "2026-12-21T06:55Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El Gobierno concederá por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes",
+     "ssylka": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html",
+     "vremya": "2026-12-21T07:59Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno indultará hoy a García Ortiz «por razones de justicia y equidad» - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KNnI0bkM5cmpWSlA0aWw1MUZBTXZqR0ZJTHVuX0xsSzJ3NmhIVkc4NF9TYW9GRlB5Q1RXMnM5emlTV0FiUm1jNnBBZ2s1aTdBLXBiME9aMEdrR1E0ellDYkNOUm5ZU216bG5WOVNPZEQ2UQ?oc=5",
+     "vremya": "2026-12-21T08:18Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno ve razones \"de justicia y equidad\" para indultar a García Ortiz y reduce a un mes su inhabilitación",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-ve-razones-justicia-equidad-indultar-garcia-ortiz-reduce-mes-inhabilitacion-20261221094825.html",
+     "vremya": "2026-12-21T08:48Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno indultará a García Ortiz \"por razones de justicia y equidad\" y el PP califica de \"vergonzosa\" la decisión",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-indulta-garcia-ortiz-por-razones-justicia-equidad-pp-califica-vergonzosa-decision_7076031_0.html",
+     "vremya": "2026-12-21T08:57Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔶Alberto González Amador recurrirá el indulto al ex fiscal general del Estado, Álvaro García Ortiz, que este lunes tiene previsto aprobar el Consejo de Ministros en la última reunión del Ejecutivo en funciones de 2027. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNVnRBUjlvRE9XY3BMNF95Qnk4Y29hRXpyQUs3cGVlNGNZRjlQUFBaemZjamtoSlhUQlpSQ0VRN2VVT2V3NnpkQXhVc29BNU5jU3pHalhjN0Z1UW1nbDVfTUVneGRydUd1TlplS1g3NjRwOEFRUnRweGlOQzNOWjBJeTdmVUpUV2FEZmhwVlBTUWk4UU1jYXU4S1UzZC1SaW54T0NYWGd5OTAyQUtNSktubkNVSnBkdXcxbHZheW10UXVQRE9LR3REMFVSenY5ZnBaTC1PMkVFNUdVM09HbGpGTG5Kclk4dElHbGFGMEtFczJGZzgtQWhXUUFFaHo4WUdERFZfRzBONEwxTFl3UzI4bm84aW0xV2pCVmpCUDF0QTBiZE5KLU8wcExHOWRqNE1FZ1FRSW14V0FNbXg5RzY5YkdURFdGWnBic1Bqd2I3ak1RUlZPRndEdUJB?oc=5",
+     "vremya": "2026-12-21T09:00Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "González Amador recurrirá el indulto del Gobierno al ex fiscal general ante el Supremo",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-supremo-20261221100427.html",
+     "vremya": "2026-12-21T09:06Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Los argumentos del Gobierno para justificar el indulto al ex fiscal general: \"Su finalidad fue preservar el prestigio de la Fiscalía\"",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-justifica-indulto-garcia-ortiz-que-su-finalidad-fue-preservar-prestigio-fiscalia_7076038_0.html",
+     "vremya": "2026-12-21T09:10Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno justifica el indulto a García Ortiz en que \"su finalidad fue preservar el prestigio de la Fiscalía\"",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-justifica-indulto-garcia-ortiz-que-su-finalidad-fue-preservar-prestigio-fiscalia_7076038_0.html",
+     "vremya": "2026-12-21T09:10Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno justifica el indulto a García Ortiz en que \"su finalidad fue preservar el prestigio del Ministerio Fiscal\"",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-justifica-indulto-garcia-ortiz-que-su-finalidad-fue-preservar-prestigio-fiscalia_7076038_0.html",
+     "vremya": "2026-12-21T09:10Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Feijóo ve en el indulto a García Ortiz \"el desprecio\" de Sánchez a la Justicia: \"Mi Gobierno no indultará a corruptos\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-ve-indulto-garcia-ortiz-desprecio-sanchez-justicia-gobierno-no-indultara-corruptos-20261221111149.html",
+     "vremya": "2026-12-21T10:11Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Feijóo dice que el indulto a García Ortiz muestra el desprecio del Gobierno a la Justicia - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbW9EMkRzY01yeUdkR3RUSmJHMXJCUmxXUXRrd2hsaThkTmJIYjdQdTFTMVptRjFDSnF3dkFqdVhTMV9IdjgtOXJjVFVTX3lzUnZkWjkzRjFiMC1MNS1IVWEwX1BkdmRyMGhST3I5LU9Lc0c4TUZMZEpEN21uNzJFTXJLZw?oc=5",
+     "vremya": "2026-12-21T10:29Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Feijóo cree que el indulto al ex fiscal general \"abunda en el desprecio profundo del Gobierno a la Justicia\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOFVvT0xjeUxTWVlFVmFDUU55ZlFONktKUXlPUi1NYmRTSjByLWw0Q1Z2T2prclNjekR6TFd4LVZsRkVZeVdMWTRSalIybDFjUm5jQ2dCQW5Rel9GZExuMllRZ1I2dDNCNDEyTVRsazJjR0x1a29yaWdkcWx5V0F1eXVIalN4Vkt3cFJYa2c3Y2xwb0tsVVQycm9jSmcybnlPaS1iMHhn?oc=5",
+     "vremya": "2026-12-21T10:30Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "González Amador recurrirá el indulto del Gobierno al ex fiscal general ante el Supremo",
+     "ssylka": "https://www.20minutos.es/nacional/gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-ante-supremo_7076107_0.html",
+     "vremya": "2026-12-21T10:30Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Vox considera que el indulto a García Ortiz es \"una traición a España\" y cree que el próximo Gobierno tendrá que restablecer la confianza",
+     "ssylka": "https://www.20minutos.es/nacional/vox-considera-que-indulto-garcia-ortiz-es-una-traicion-espana-cree-que-proximo-gobierno-tendra-que-restablecer-confianza_7076104_0.html",
+     "vremya": "2026-12-21T11:08Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "Sánchez renueva un mes las ayudas por la guerra, amplía el escudo antiopas e indulta al ex fiscal general en su último Consejo de Ministros",
+     "ssylka": "https://www.expansion.com/economia/2026/12/21/sanchez-renueva-mes-ayudas-guerra-amplia-escudo-antiopas-e-indulta-ex-fiscal-general-ultimo-consejo-ministros.html",
+     "vremya": "2026-12-21T11:34Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno indulta al ex fiscal general del Estado Álvaro García Ortiz - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSE50bUR4YlZ3ZU93NWloY0dVSklTQ2RwYWdpOUhvdnpHVWJnSVU0T3NFdUZDcUxpeHRIMG1HTWtaUDhjay02bnhnWXdBQnM4NGJxUldwbnZoalYxZWhRZjNiM2pOeGtxOHoxVGlseXRTRlhqeVlVRlNoUGxwQU54ZFJQTjBOLWJYRVlWQ1hSTFhrWnhqc3c3YVotOWNwR2hDNDNHNlR0TUtla0k1RHNGb3FCeGY?oc=5",
+     "vremya": "2026-12-21T11:36Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El ex fiscal general: “Entiendo el indulto aprobado hoy por el Gobierno como una reparación simbólica a un fallo profundamente injusto”",
+     "ssylka": "https://elpais.com/espana/2026-12-21/el-ex-fiscal-general-entiendo-el-indulto-aprobado-hoy-por-el-gobierno-como-una-reparacion-simbolica-a-un-fallo-profundamente-injusto.html",
+     "vremya": "2026-12-21T11:38Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El Gobierno en funciones intenta blindar in extremis la financiación de RTVE y la Agencia Efe, pero quedará en manos del PP",
+     "ssylka": "https://elpais.com/comunicacion/2026-12-21/el-gobierno-en-funciones-intenta-blindar-in-extremis-la-financiacion-de-rtve-y-la-agencia-efe-pero-quedara-en-manos-del-pp.html",
+     "vremya": "2026-12-21T11:38Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Gobierno prorroga un año más el 'escudo antiopas' ante el actual contexto internacional",
+     "ssylka": "https://www.elmundo.es/economia/dinero-inversion/2026/12/21/6b2916a2e9cf4a07208b4583.html",
+     "vremya": "2026-12-21T12:10Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno indulta al ex fiscal general del Estado Álvaro García Ortiz por \"justicia y equidad\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSE50bUR4YlZ3ZU93NWloY0dVSklTQ2RwYWdpOUhvdnpHVWJnSVU0T3NFdUZDcUxpeHRIMG1HTWtaUDhjay02bnhnWXdBQnM4NGJxUldwbnZoalYxZWhRZjNiM2pOeGtxOHoxVGlseXRTRlhqeVlVRlNoUGxwQU54ZFJQTjBOLWJYRVlWQ1hSTFhrWnhqc3c3YVotOWNwR2hDNDNHNlR0TUtla0k1RHNGb3FCeGY?oc=5",
+     "vremya": "2026-12-21T12:12Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El Gobierno prorroga el triple escudo a familias y empresas que PP y Vox deberán convalidar",
+     "ssylka": "https://elpais.com/economia/2026-12-21/el-gobierno-prorroga-el-triple-escudo-a-familias-y-empresas-que-pp-y-vox-deberan-convalidar.html",
+     "vremya": "2026-12-21T12:15Z"
+    }
+   ]
+  },
   {
    "tema": "Última hora de la actualidad política, en directo | El Gobierno justifica el indulto a García Ortiz porque la condena “ha supuesto un daño reputacional y desproporcionado”",
    "izdaniy": 6,
@@ -156,168 +333,16 @@
      "vremya": "2026-12-21T11:37Z"
     },
     {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno aprueba un decreto ley para resolver la deuda del IVA de RTVE que tendrá que pasar por el Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR1dFOHJPc3dCa2VWZXJFMWVZcTU4NGlESnhJM3RFNldjdG9RVVpSOTdxdGRPb1VjY01naWlDQlctVzJ4OEM2YzRGM0pFRXpMTjhOX1JPbkQwdHI4QUpyMUxaS0ZyOGx0Qi1zQVpSTFJDanRJb3pyUEd6N2pLY1E0LWVBM1J1UWxsY0hmZEd1c2s0dw?oc=5",
+     "vremya": "2026-12-21T11:51Z"
+    },
+    {
      "izd": "El País",
      "zagolovok": "Última hora de la actualidad política, en directo | El Gobierno justifica el indulto a García Ortiz porque la condena “ha supuesto un daño reputacional y desproporcionado”",
      "ssylka": "https://elpais.com/espana/2026-12-21/ultima-hora-de-la-actualidad-politica-en-directo.html",
      "vremya": "2026-12-21T11:56Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno en funciones intenta blindar in extremis la financiación de RTVE y la Agencia Efe, pero quedará en manos del PP",
-   "izdaniy": 6,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "El País",
-    "Europa Press",
-    "Expansión",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-21T06:33Z",
-   "poslednee": "2026-12-21T11:38Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxOX3FDVVhTU0VLZkczajJDdFl1NFV3Q0o5QXJEY2dfZkdjYWc1Z25pTWVmV21Bb1FEQjQ4elVkdWxsYktuV3puVmNYeXpOUERiU3lvaW95eXhUTW9MaEM3VDNpZkZacW9GS3FfMnByTnBhMHk5VVRONWxENDRfdjhFcmxiZXBnUDZTZ3kxQjVmano3SDNDMG5GQVl2al9Zdw?oc=5",
-    "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
-    "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
-    "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
-    "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE9KNnI0bkM5cmpWSlA0aWw1MUZBTXZqR0ZJTHVuX0xsSzJ3NmhIVkc4NF9TYW9GRlB5Q1RXMnM5emlTV0FiUm1jNnBBZ2s1aTdBLXBiME9aMEdrR1E0ellDYkNOUm5ZU216bG5WOVNPZEQ2UQ?oc=5",
-    "https://www.europapress.es/nacional/noticia-gobierno-ve-razones-justicia-equidad-indultar-garcia-ortiz-reduce-mes-inhabilitacion-20261221094825.html",
-    "https://www.20minutos.es/nacional/gobierno-indulta-garcia-ortiz-por-razones-justicia-equidad-pp-califica-vergonzosa-decision_7076031_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno indultará al ex fiscal general del Estado Álvaro García Ortiz - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX3FDVVhTU0VLZkczajJDdFl1NFV3Q0o5QXJEY2dfZkdjYWc1Z25pTWVmV21Bb1FEQjQ4elVkdWxsYktuV3puVmNYeXpOUERiU3lvaW95eXhUTW9MaEM3VDNpZkZacW9GS3FfMnByTnBhMHk5VVRONWxENDRfdjhFcmxiZXBnUDZTZ3kxQjVmano3SDNDMG5GQVl2al9Zdw?oc=5",
-     "vremya": "2026-12-21T06:33Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Indulto a García Ortiz, en directo | El Gobierno en funciones indulta este lunes al ex fiscal general Álvaro García Ortiz",
-     "ssylka": "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
-     "vremya": "2026-12-21T06:55Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno indultará hoy a García Ortiz \"por razones de justicia y equidad\" y el PP tacha de \"vergonzosa\" la decisión",
-     "ssylka": "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
-     "vremya": "2026-12-21T06:55Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno indultará hoy a García Ortiz \"por razones de justicia y equidad\" y el PP tacha la decisión de \"vergonzosa\"",
-     "ssylka": "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
-     "vremya": "2026-12-21T06:55Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El Gobierno concederá por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes",
-     "ssylka": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html",
-     "vremya": "2026-12-21T07:59Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno indultará hoy a García Ortiz «por razones de justicia y equidad» - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KNnI0bkM5cmpWSlA0aWw1MUZBTXZqR0ZJTHVuX0xsSzJ3NmhIVkc4NF9TYW9GRlB5Q1RXMnM5emlTV0FiUm1jNnBBZ2s1aTdBLXBiME9aMEdrR1E0ellDYkNOUm5ZU216bG5WOVNPZEQ2UQ?oc=5",
-     "vremya": "2026-12-21T08:18Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno ve razones \"de justicia y equidad\" para indultar a García Ortiz y reduce a un mes su inhabilitación",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-ve-razones-justicia-equidad-indultar-garcia-ortiz-reduce-mes-inhabilitacion-20261221094825.html",
-     "vremya": "2026-12-21T08:48Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno indultará a García Ortiz \"por razones de justicia y equidad\" y el PP califica de \"vergonzosa\" la decisión",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-indulta-garcia-ortiz-por-razones-justicia-equidad-pp-califica-vergonzosa-decision_7076031_0.html",
-     "vremya": "2026-12-21T08:57Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔶Alberto González Amador recurrirá el indulto al ex fiscal general del Estado, Álvaro García Ortiz, que este lunes tiene previsto aprobar el Consejo de Ministros en la última reunión del Ejecutivo en funciones de 2027. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNVnRBUjlvRE9XY3BMNF95Qnk4Y29hRXpyQUs3cGVlNGNZRjlQUFBaemZjamtoSlhUQlpSQ0VRN2VVT2V3NnpkQXhVc29BNU5jU3pHalhjN0Z1UW1nbDVfTUVneGRydUd1TlplS1g3NjRwOEFRUnRweGlOQzNOWjBJeTdmVUpUV2FEZmhwVlBTUWk4UU1jYXU4S1UzZC1SaW54T0NYWGd5OTAyQUtNSktubkNVSnBkdXcxbHZheW10UXVQRE9LR3REMFVSenY5ZnBaTC1PMkVFNUdVM09HbGpGTG5Kclk4dElHbGFGMEtFczJGZzgtQWhXUUFFaHo4WUdERFZfRzBONEwxTFl3UzI4bm84aW0xV2pCVmpCUDF0QTBiZE5KLU8wcExHOWRqNE1FZ1FRSW14V0FNbXg5RzY5YkdURFdGWnBic1Bqd2I3ak1RUlZPRndEdUJB?oc=5",
-     "vremya": "2026-12-21T09:00Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "González Amador recurrirá el indulto del Gobierno al ex fiscal general ante el Supremo",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-supremo-20261221100427.html",
-     "vremya": "2026-12-21T09:06Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Los argumentos del Gobierno para justificar el indulto al ex fiscal general: \"Su finalidad fue preservar el prestigio de la Fiscalía\"",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-justifica-indulto-garcia-ortiz-que-su-finalidad-fue-preservar-prestigio-fiscalia_7076038_0.html",
-     "vremya": "2026-12-21T09:10Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno justifica el indulto a García Ortiz en que \"su finalidad fue preservar el prestigio de la Fiscalía\"",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-justifica-indulto-garcia-ortiz-que-su-finalidad-fue-preservar-prestigio-fiscalia_7076038_0.html",
-     "vremya": "2026-12-21T09:10Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno justifica el indulto a García Ortiz en que \"su finalidad fue preservar el prestigio del Ministerio Fiscal\"",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-justifica-indulto-garcia-ortiz-que-su-finalidad-fue-preservar-prestigio-fiscalia_7076038_0.html",
-     "vremya": "2026-12-21T09:10Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Feijóo ve en el indulto a García Ortiz \"el desprecio\" de Sánchez a la Justicia: \"Mi Gobierno no indultará a corruptos\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-ve-indulto-garcia-ortiz-desprecio-sanchez-justicia-gobierno-no-indultara-corruptos-20261221111149.html",
-     "vremya": "2026-12-21T10:11Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Feijóo dice que el indulto a García Ortiz muestra el desprecio del Gobierno a la Justicia - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbW9EMkRzY01yeUdkR3RUSmJHMXJCUmxXUXRrd2hsaThkTmJIYjdQdTFTMVptRjFDSnF3dkFqdVhTMV9IdjgtOXJjVFVTX3lzUnZkWjkzRjFiMC1MNS1IVWEwX1BkdmRyMGhST3I5LU9Lc0c4TUZMZEpEN21uNzJFTXJLZw?oc=5",
-     "vremya": "2026-12-21T10:29Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Feijóo cree que el indulto al ex fiscal general \"abunda en el desprecio profundo del Gobierno a la Justicia\" - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOFVvT0xjeUxTWVlFVmFDUU55ZlFONktKUXlPUi1NYmRTSjByLWw0Q1Z2T2prclNjekR6TFd4LVZsRkVZeVdMWTRSalIybDFjUm5jQ2dCQW5Rel9GZExuMllRZ1I2dDNCNDEyTVRsazJjR0x1a29yaWdkcWx5V0F1eXVIalN4Vkt3cFJYa2c3Y2xwb0tsVVQycm9jSmcybnlPaS1iMHhn?oc=5",
-     "vremya": "2026-12-21T10:30Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "González Amador recurrirá el indulto del Gobierno al ex fiscal general ante el Supremo",
-     "ssylka": "https://www.20minutos.es/nacional/gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-ante-supremo_7076107_0.html",
-     "vremya": "2026-12-21T10:30Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Vox considera que el indulto a García Ortiz es \"una traición a España\" y cree que el próximo Gobierno tendrá que restablecer la confianza",
-     "ssylka": "https://www.20minutos.es/nacional/vox-considera-que-indulto-garcia-ortiz-es-una-traicion-espana-cree-que-proximo-gobierno-tendra-que-restablecer-confianza_7076104_0.html",
-     "vremya": "2026-12-21T11:08Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "Sánchez renueva un mes las ayudas por la guerra, amplía el escudo antiopas e indulta al ex fiscal general en su último Consejo de Ministros",
-     "ssylka": "https://www.expansion.com/economia/2026/12/21/sanchez-renueva-mes-ayudas-guerra-amplia-escudo-antiopas-e-indulta-ex-fiscal-general-ultimo-consejo-ministros.html",
-     "vremya": "2026-12-21T11:34Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno indulta al ex fiscal general del Estado Álvaro García Ortiz - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSE50bUR4YlZ3ZU93NWloY0dVSklTQ2RwYWdpOUhvdnpHVWJnSVU0T3NFdUZDcUxpeHRIMG1HTWtaUDhjay02bnhnWXdBQnM4NGJxUldwbnZoalYxZWhRZjNiM2pOeGtxOHoxVGlseXRTRlhqeVlVRlNoUGxwQU54ZFJQTjBOLWJYRVlWQ1hSTFhrWnhqc3c3YVotOWNwR2hDNDNHNlR0TUtla0k1RHNGb3FCeGY?oc=5",
-     "vremya": "2026-12-21T11:36Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El ex fiscal general: “Entiendo el indulto aprobado hoy por el Gobierno como una reparación simbólica a un fallo profundamente injusto”",
-     "ssylka": "https://elpais.com/espana/2026-12-21/el-ex-fiscal-general-entiendo-el-indulto-aprobado-hoy-por-el-gobierno-como-una-reparacion-simbolica-a-un-fallo-profundamente-injusto.html",
-     "vremya": "2026-12-21T11:38Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El Gobierno en funciones intenta blindar in extremis la financiación de RTVE y la Agencia Efe, pero quedará en manos del PP",
-     "ssylka": "https://elpais.com/comunicacion/2026-12-21/el-gobierno-en-funciones-intenta-blindar-in-extremis-la-financiacion-de-rtve-y-la-agencia-efe-pero-quedara-en-manos-del-pp.html",
-     "vremya": "2026-12-21T11:38Z"
     }
    ]
   },
@@ -480,6 +505,86 @@
      "zagolovok": "El Gobierno da por “superada la emergencia aguda” en Ceuta con 19.780 retornados desde agosto",
      "ssylka": "https://elpais.com/espana/2026-12-21/el-gobierno-da-por-superada-la-emergencia-aguda-en-ceuta-con-19780-retornados-desde-agosto.html",
      "vremya": "2026-12-21T10:22Z"
+    }
+   ]
+  },
+  {
+   "tema": "Vox pide asiento en la Mesa del Congreso y confirma que es uno de los puntos en negociación con el PP: \"No está cerrado\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-21T12:10Z",
+   "poslednee": "2026-12-21T12:10Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/21/6b290915e4d4d827728b4584.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Vox pide asiento en la Mesa del Congreso y confirma que es uno de los puntos en negociación con el PP: \"No está cerrado\"",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b290915e4d4d827728b4584.html",
+     "vremya": "2026-12-21T12:10Z"
+    }
+   ]
+  },
+  {
+   "tema": "Extorsión de okupas: Te Compro la Casa alerta sobre un nuevo modelo de 'negocio' inmobiliar - EFE Comunica",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-21T11:54Z",
+   "poslednee": "2026-12-21T11:54Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUW9mOXVmWTRZbEZ2N3FVbmRJUE9HTGdrcDRDME1jRC04OXphWEl4QkJTT25IRld2b2xHLUhEM19wR0hwajZtSEdzaWpUVkZjdVV6LVNLVDl4enBHNnVaZ3NVeThhVXp0V1lZbjFIQlBTYmZyUUZXYXhjb0UwbkpscW93bXNJOGhVSERVaTh3UHBDMXloUWxvV2NydDhTUDRmMUNMbE52aVVwVjFpOXZ5djMyUlpZOWdsamd3?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Extorsión de okupas: Te Compro la Casa alerta sobre un nuevo modelo de 'negocio' inmobiliar - EFE Comunica",
+     "ssylka": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUW9mOXVmWTRZbEZ2N3FVbmRJUE9HTGdrcDRDME1jRC04OXphWEl4QkJTT25IRld2b2xHLUhEM19wR0hwajZtSEdzaWpUVkZjdVV6LVNLVDl4enBHNnVaZ3NVeThhVXp0V1lZbjFIQlBTYmZyUUZXYXhjb0UwbkpscW93bXNJOGhVSERVaTh3UHBDMXloUWxvV2NydDhTUDRmMUNMbE52aVVwVjFpOXZ5djMyUlpZOWdsamd3?oc=5",
+     "vremya": "2026-12-21T11:54Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno prorroga un mes los descuentos a los combustibles y los bonos sociales a los vulnerables - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-21T11:46Z",
+   "poslednee": "2026-12-21T11:46Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXFLTURBb2RaV2lSRUZFbmJtVUk0VXM3emZ4S1BEc0NERlhWaHJvOUh6MUMxTXNzcHBGNWFoMmZ5Y0ViSWpRNVB4UXlwbV9xOXZEYXpfeE9Oa3pZX3JoRVR2Q0hvSmJBaElCbVNNTGd5NnU0X1hPYjcwald3Y0MyTUF5Wi0yLVhibWJ5N290VFh6WmJMS1U4bml2Mi1WMHN3Uk1VTmQxVkk5ZjFtbFliRzMwU290MVhNTHc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno prorroga un mes los descuentos a los combustibles y los bonos sociales a los vulnerables - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXFLTURBb2RaV2lSRUZFbmJtVUk0VXM3emZ4S1BEc0NERlhWaHJvOUh6MUMxTXNzcHBGNWFoMmZ5Y0ViSWpRNVB4UXlwbV9xOXZEYXpfeE9Oa3pZX3JoRVR2Q0hvSmJBaElCbVNNTGd5NnU0X1hPYjcwald3Y0MyTUF5Wi0yLVhibWJ5N290VFh6WmJMS1U4bml2Mi1WMHN3Uk1VTmQxVkk5ZjFtbFliRzMwU290MVhNTHc?oc=5",
+     "vremya": "2026-12-21T11:46Z"
+    }
+   ]
+  },
+  {
+   "tema": "Las víctimas de Adamuz y Urda podrán solicitar desde este martes las nuevas ayudas impulsadas por la Junta de Andalucía",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-21T11:37Z",
+   "poslednee": "2026-12-21T11:37Z",
+   "ssylki": [
+    "https://www.20minutos.es/andalucia/sevilla/las-victimas-adamuz-urda-podran-solicitar-desde-este-martes-las-nuevas-ayudas-impulsadas-por-junta-andalucia_7076143_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Las víctimas de Adamuz y Urda podrán solicitar desde este martes las nuevas ayudas impulsadas por la Junta de Andalucía",
+     "ssylka": "https://www.20minutos.es/andalucia/sevilla/las-victimas-adamuz-urda-podran-solicitar-desde-este-martes-las-nuevas-ayudas-impulsadas-por-junta-andalucia_7076143_0.html",
+     "vremya": "2026-12-21T11:37Z"
     }
    ]
   },
