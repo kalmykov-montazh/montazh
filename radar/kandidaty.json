@@ -1,70 +1,35 @@
 {
- "obnovleno": "2026-12-21T08:38Z",
+ "obnovleno": "2026-12-21T08:58Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "EFE: 0 подходящих из 0 свежих",
-  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "RTVE: 0 подходящих из 0 свежих",
-  "El País: 3 подходящих из 12 свежих",
+  "EFE: 4 подходящих из 14 свежих",
+  "RTVE: 3 подходящих из 99 свежих",
+  "El País: 3 подходящих из 14 свежих",
   "El Mundo: 0 подходящих из 6 свежих",
-  "20minutos: 3 подходящих из 21 свежих",
-  "Europa Press: 2 подходящих из 3 свежих",
+  "20minutos: 1 подходящих из 25 свежих",
+  "Europa Press: 3 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "El Consejo de Ministros concede el indulto parcial al maquinista del tren de Santiago en el que murieron 79 personas",
-   "izdaniy": 3,
-   "izdaniya": [
-    "El País",
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-21T06:43Z",
-   "poslednee": "2026-12-21T08:30Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-consejo-ministros-indulto-garcia-ortiz-negociaciones-pp-vox-20261221074306.html",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0FqQ3d3LTI4eWRKNFgtVTJfNEFsUGZQOUZPUW5BSi11bEdSSnE5Z0FQUTRlWVZ1TTViYlIxX0I5SDZnSDBJUFVEOXhxYU50R2VXYWxORGxpbXl1QUFkMVB4YXdocUZDOXNrb0F2MjFCeDkyZWZjUG92V1VxM0lkMndJTHVFNF83Wm5ka1FxZHNwejVyRFR4eXhoU1otUHNYU3dyMQ?oc=5",
-    "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Última hora de la actualidad política, en directo: Consejo de Ministros, indulto a García Ortiz y negociaciones PP-Vox",
-     "ssylka": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-consejo-ministros-indulto-garcia-ortiz-negociaciones-pp-vox-20261221074306.html",
-     "vremya": "2026-12-21T06:43Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Última hora política en España, en directo hoy: el indulto a García Ortiz eleva la confrontación entre el Gobierno en funciones y el PP - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0FqQ3d3LTI4eWRKNFgtVTJfNEFsUGZQOUZPUW5BSi11bEdSSnE5Z0FQUTRlWVZ1TTViYlIxX0I5SDZnSDBJUFVEOXhxYU50R2VXYWxORGxpbXl1QUFkMVB4YXdocUZDOXNrb0F2MjFCeDkyZWZjUG92V1VxM0lkMndJTHVFNF83Wm5ka1FxZHNwejVyRFR4eXhoU1otUHNYU3dyMQ?oc=5",
-     "vremya": "2026-12-21T07:24Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El Consejo de Ministros concede el indulto parcial al maquinista del tren de Santiago en el que murieron 79 personas",
-     "ssylka": "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html",
-     "vremya": "2026-12-21T08:30Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno concederá por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes",
-   "izdaniy": 3,
+   "tema": "El Gobierno ve razones \"de justicia y equidad\" para indultar a García Ortiz y reduce a un mes su inhabilitación",
+   "izdaniy": 4,
    "izdaniya": [
     "20minutos",
     "EFE",
-    "El País"
+    "El País",
+    "Europa Press"
    ],
    "pervoe": "2026-12-21T06:33Z",
-   "poslednee": "2026-12-21T07:59Z",
+   "poslednee": "2026-12-21T08:48Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMingFBVV95cUxOX3FDVVhTU0VLZkczajJDdFl1NFV3Q0o5QXJEY2dfZkdjYWc1Z25pTWVmV21Bb1FEQjQ4elVkdWxsYktuV3puVmNYeXpOUERiU3lvaW95eXhUTW9MaEM3VDNpZkZacW9GS3FfMnByTnBhMHk5VVRONWxENDRfdjhFcmxiZXBnUDZTZ3kxQjVmano3SDNDMG5GQVl2al9Zdw?oc=5",
     "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
     "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
     "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
-    "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html"
+    "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9KNnI0bkM5cmpWSlA0aWw1MUZBTXZqR0ZJTHVuX0xsSzJ3NmhIVkc4NF9TYW9GRlB5Q1RXMnM5emlTV0FiUm1jNnBBZ2s1aTdBLXBiME9aMEdrR1E0ellDYkNOUm5ZU216bG5WOVNPZEQ2UQ?oc=5",
+    "https://www.europapress.es/nacional/noticia-gobierno-ve-razones-justicia-equidad-indultar-garcia-ortiz-reduce-mes-inhabilitacion-20261221094825.html"
    ],
    "zametki": [
     {
@@ -96,6 +61,81 @@
      "zagolovok": "El Gobierno concederá por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes",
      "ssylka": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html",
      "vremya": "2026-12-21T07:59Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno indultará hoy a García Ortiz «por razones de justicia y equidad» - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KNnI0bkM5cmpWSlA0aWw1MUZBTXZqR0ZJTHVuX0xsSzJ3NmhIVkc4NF9TYW9GRlB5Q1RXMnM5emlTV0FiUm1jNnBBZ2s1aTdBLXBiME9aMEdrR1E0ellDYkNOUm5ZU216bG5WOVNPZEQ2UQ?oc=5",
+     "vremya": "2026-12-21T08:18Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno ve razones \"de justicia y equidad\" para indultar a García Ortiz y reduce a un mes su inhabilitación",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-ve-razones-justicia-equidad-indultar-garcia-ortiz-reduce-mes-inhabilitacion-20261221094825.html",
+     "vremya": "2026-12-21T08:48Z"
+    }
+   ]
+  },
+  {
+   "tema": "CONSEJO DE MINISTROS - RTVE.es",
+   "izdaniy": 3,
+   "izdaniya": [
+    "El País",
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-21T06:43Z",
+   "poslednee": "2026-12-21T08:35Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-consejo-ministros-indulto-garcia-ortiz-negociaciones-pp-vox-20261221074306.html",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0FqQ3d3LTI4eWRKNFgtVTJfNEFsUGZQOUZPUW5BSi11bEdSSnE5Z0FQUTRlWVZ1TTViYlIxX0I5SDZnSDBJUFVEOXhxYU50R2VXYWxORGxpbXl1QUFkMVB4YXdocUZDOXNrb0F2MjFCeDkyZWZjUG92V1VxM0lkMndJTHVFNF83Wm5ka1FxZHNwejVyRFR4eXhoU1otUHNYU3dyMQ?oc=5",
+    "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaUxtekFTQ2xVSkhMSkc5QzJLTzhmcmhZU3ZPZEE0dXlYLVptYW9mY2wweXVwcU9aY3Y1ZEZveTNEeWZLUkhPa2w4bFZPQ3g3MGQ4UU1WTVNaejlzdWstWHhNVnpxajZYNFI4LUdOckpYZkI0aTg4bTA4d2xtdVhkUTJ2V3JNQ0RK?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Última hora de la actualidad política, en directo: Consejo de Ministros, indulto a García Ortiz y negociaciones PP-Vox",
+     "ssylka": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-consejo-ministros-indulto-garcia-ortiz-negociaciones-pp-vox-20261221074306.html",
+     "vremya": "2026-12-21T06:43Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Última hora política en España, en directo hoy: el indulto a García Ortiz eleva la confrontación entre el Gobierno en funciones y el PP - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0FqQ3d3LTI4eWRKNFgtVTJfNEFsUGZQOUZPUW5BSi11bEdSSnE5Z0FQUTRlWVZ1TTViYlIxX0I5SDZnSDBJUFVEOXhxYU50R2VXYWxORGxpbXl1QUFkMVB4YXdocUZDOXNrb0F2MjFCeDkyZWZjUG92V1VxM0lkMndJTHVFNF83Wm5ka1FxZHNwejVyRFR4eXhoU1otUHNYU3dyMQ?oc=5",
+     "vremya": "2026-12-21T07:24Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El Consejo de Ministros concede el indulto parcial al maquinista del tren de Santiago en el que murieron 79 personas",
+     "ssylka": "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html",
+     "vremya": "2026-12-21T08:30Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "CONSEJO DE MINISTROS - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaUxtekFTQ2xVSkhMSkc5QzJLTzhmcmhZU3ZPZEE0dXlYLVptYW9mY2wweXVwcU9aY3Y1ZEZveTNEeWZLUkhPa2w4bFZPQ3g3MGQ4UU1WTVNaejlzdWstWHhNVnpxajZYNFI4LUdOckpYZkI0aTg4bTA4d2xtdVhkUTJ2V3JNQ0RK?oc=5",
+     "vremya": "2026-12-21T08:35Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Policía pide ayuda para atrapar a 10 fugados: violadores, narcos y el Ruso - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-21T08:40Z",
+   "poslednee": "2026-12-21T08:40Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOelktUEw1NFoyNlBBTjQ2UkN0LUVaYTBhX3d2U1c1dkk1SWpwX2FianpyMXo2ZnlZVXBNN0xnNndLaWZwNks0d1AtLU5RWFA3WVJhaVhMM2w0QWFoSXJwTHlBVVV4YUMwdFVxQWIyWUxRaGVqZkhyanN2a21xZGRjYkJtcEs3YWZhRjZ4RUNQYw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La Policía pide ayuda para atrapar a 10 fugados: violadores, narcos y el Ruso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOelktUEw1NFoyNlBBTjQ2UkN0LUVaYTBhX3d2U1c1dkk1SWpwX2FianpyMXo2ZnlZVXBNN0xnNndLaWZwNks0d1AtLU5RWFA3WVJhaVhMM2w0QWFoSXJwTHlBVVV4YUMwdFVxQWIyWUxRaGVqZkhyanN2a21xZGRjYkJtcEs3YWZhRjZ4RUNQYw?oc=5",
+     "vremya": "2026-12-21T08:40Z"
     }
    ]
   },
