@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-21T20:06Z",
+ "obnovleno": "2026-12-21T20:26Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 14 свежих",
-  "RTVE: 3 подходящих из 52 свежих",
-  "El País: 1 подходящих из 7 свежих",
-  "El Mundo: 3 подходящих из 6 свежих",
-  "20minutos: 6 подходящих из 20 свежих",
-  "Europa Press: 1 подходящих из 1 свежих",
+  "EFE: 3 подходящих из 13 свежих",
+  "RTVE: 3 подходящих из 48 свежих",
+  "El País: 2 подходящих из 6 свежих",
+  "El Mundo: 3 подходящих из 10 свежих",
+  "20minutos: 6 подходящих из 17 свежих",
+  "Europa Press: 2 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
@@ -279,6 +279,26 @@
      "zagolovok": "PP y Vox alejan un pacto programático antes del día 23 tras cerrar su primer acuerdo con las Mesas de Congreso y Senado",
      "ssylka": "https://www.europapress.es/nacional/noticia-pp-vox-alejan-pacto-programatico-antes-dia-23-cerrar-primer-acuerdo-mesas-congreso-senado-20261221180457.html",
      "vremya": "2026-12-21T17:04Z"
+    }
+   ]
+  },
+  {
+   "tema": "Consumo vuelve a ampliar su alerta sobre semillas tóxicas a sazonadores de pimienta",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-21T20:13Z",
+   "poslednee": "2026-12-21T20:13Z",
+   "ssylki": [
+    "https://elpais.com/sociedad/2026-12-21/consumo-vuelve-a-ampliar-su-alerta-sobre-semillas-toxicas-a-sazonadores-de-pimienta.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Consumo vuelve a ampliar su alerta sobre semillas tóxicas a sazonadores de pimienta",
+     "ssylka": "https://elpais.com/sociedad/2026-12-21/consumo-vuelve-a-ampliar-su-alerta-sobre-semillas-toxicas-a-sazonadores-de-pimienta.html",
+     "vremya": "2026-12-21T20:13Z"
     }
    ]
   },
