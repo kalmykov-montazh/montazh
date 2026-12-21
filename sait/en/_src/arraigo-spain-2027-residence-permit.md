@@ -68,6 +68,7 @@ The clock runs while you are still collecting papers, so show the decision to a 
 
 - Following old rules from the internet
 - Missing proof of residence for some months
+- Spending more than 90 days outside Spain in those 2 years
 - A contract under 20 hours a week or shorter than 90 days
 - Forgetting the criminal record certificate from a country you lived in before Spain
 - Counting months as an asylum seeker before that decision is final

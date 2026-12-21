@@ -78,6 +78,7 @@ El plazo corre aunque todavía estés buscando papeles, por eso lo mejor es ense
 
 - Seguir reglas antiguas de internet, como los 3 años o el arraigo laboral
 - No tener pruebas de permanencia de todos los meses
+- Haber pasado más de 90 días fuera de España en esos 2 años
 - Presentar un contrato de menos de 20 horas o de menos de 90 días
 - Olvidar los antecedentes penales de un país donde viviste antes de llegar
 - Contar los meses como solicitante de asilo antes de que la resolución sea firme
