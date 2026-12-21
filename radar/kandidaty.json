@@ -1,16 +1,44 @@
 {
- "obnovleno": "2026-12-21T07:37Z",
+ "obnovleno": "2026-12-21T07:42Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 3 подходящих из 15 свежих",
-  "RTVE: 0 подходящих из 52 свежих",
+  "RTVE: 0 подходящих из 30 свежих",
   "El País: 1 подходящих из 4 свежих",
   "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 1 подходящих из 12 свежих",
+  "20minutos: 2 подходящих из 15 свежих",
   "Europa Press: 1 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Indulto a García Ortiz, en directo | El Gobierno en funciones indulta este lunes al ex fiscal general Álvaro García Ortiz",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "EFE"
+   ],
+   "pervoe": "2026-12-21T06:33Z",
+   "poslednee": "2026-12-21T06:55Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxOX3FDVVhTU0VLZkczajJDdFl1NFV3Q0o5QXJEY2dfZkdjYWc1Z25pTWVmV21Bb1FEQjQ4elVkdWxsYktuV3puVmNYeXpOUERiU3lvaW95eXhUTW9MaEM3VDNpZkZacW9GS3FfMnByTnBhMHk5VVRONWxENDRfdjhFcmxiZXBnUDZTZ3kxQjVmano3SDNDMG5GQVl2al9Zdw?oc=5",
+    "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno indultará al ex fiscal general del Estado Álvaro García Ortiz - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX3FDVVhTU0VLZkczajJDdFl1NFV3Q0o5QXJEY2dfZkdjYWc1Z25pTWVmV21Bb1FEQjQ4elVkdWxsYktuV3puVmNYeXpOUERiU3lvaW95eXhUTW9MaEM3VDNpZkZacW9GS3FfMnByTnBhMHk5VVRONWxENDRfdjhFcmxiZXBnUDZTZ3kxQjVmano3SDNDMG5GQVl2al9Zdw?oc=5",
+     "vremya": "2026-12-21T06:33Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Indulto a García Ortiz, en directo | El Gobierno en funciones indulta este lunes al ex fiscal general Álvaro García Ortiz",
+     "ssylka": "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
+     "vremya": "2026-12-21T06:55Z"
+    }
+   ]
+  },
   {
    "tema": "La borrasca Diane mantiene a 11 CCAA en aviso por olas de 8 metros, lluvia, viento o nieve - EFE - Agencia de noticias",
    "izdaniy": 1,
@@ -108,26 +136,6 @@
      "zagolovok": "Última hora de la actualidad política, en directo: Consejo de Ministros, indulto a García Ortiz y negociaciones PP-Vox",
      "ssylka": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-consejo-ministros-indulto-garcia-ortiz-negociaciones-pp-vox-20261221074306.html",
      "vremya": "2026-12-21T06:43Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno indultará al ex fiscal general del Estado Álvaro García Ortiz - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-21T06:33Z",
-   "poslednee": "2026-12-21T06:33Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxOX3FDVVhTU0VLZkczajJDdFl1NFV3Q0o5QXJEY2dfZkdjYWc1Z25pTWVmV21Bb1FEQjQ4elVkdWxsYktuV3puVmNYeXpOUERiU3lvaW95eXhUTW9MaEM3VDNpZkZacW9GS3FfMnByTnBhMHk5VVRONWxENDRfdjhFcmxiZXBnUDZTZ3kxQjVmano3SDNDMG5GQVl2al9Zdw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno indultará al ex fiscal general del Estado Álvaro García Ortiz - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX3FDVVhTU0VLZkczajJDdFl1NFV3Q0o5QXJEY2dfZkdjYWc1Z25pTWVmV21Bb1FEQjQ4elVkdWxsYktuV3puVmNYeXpOUERiU3lvaW95eXhUTW9MaEM3VDNpZkZacW9GS3FfMnByTnBhMHk5VVRONWxENDRfdjhFcmxiZXBnUDZTZ3kxQjVmano3SDNDMG5GQVl2al9Zdw?oc=5",
-     "vremya": "2026-12-21T06:33Z"
     }
    ]
   }
