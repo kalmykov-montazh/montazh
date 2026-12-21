@@ -25,6 +25,10 @@ Amazon entrega en 1–2 días y la mayoría de productos se pueden devolver en 3
 
 Al comprar un móvil ahí, fíjate en una cosa del nombre. Cuando pone Global Version, es el modelo internacional con los servicios de Google y el menú en español. Cuando pone CN Version, es el modelo para el mercado chino, y puede que falten las aplicaciones de siempre. Para usarlo en España, elige la versión global y el móvil funcionará nada más sacarlo de la caja.
 
+## HONOR cuando quieres un móvil con garantía en España
+
+En la [tienda oficial de HONOR](/go/honor?src=stes) venden móviles, tablets, portátiles, relojes inteligentes y auriculares de la marca con envío a toda España. HONOR formaba parte de Huawei, pero desde 2020 es una empresa independiente, por eso sus móviles nuevos llevan los servicios de Google. La tienda vende para el mercado español, así que tienes la misma garantía de 3 años que en Amazon, y los descuentos y códigos cambian más o menos cada mes.
+
 ## AliExpress para las cosas pequeñas
 
 Cargadores, cables, fundas, soportes para el coche, bombillas y alargadores en [AliExpress](/go/alitech?src=st) cuestan dos o tres veces menos que en tienda. Parte de los productos está en almacenes de España y llega en pocos días, y el resto viene de China en unas dos semanas. Comprar tecnología cara ahí es arriesgado porque devolver a China lleva mucho tiempo, pero para cosas pequeñas merece la pena.

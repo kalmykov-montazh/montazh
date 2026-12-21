@@ -25,6 +25,10 @@ Amazon delivers in 1–2 days, and you can return most items within 30 days with
 
 If you buy a phone there, check one thing in the product name. When it says Global Version, it's the international model with Google services and English and Spanish menus. When it says CN Version, it's the Chinese domestic model, and the apps you're used to may be missing. For life in Spain, choose the global version and the phone will work straight out of the box.
 
+## HONOR when you want a phone with a Spanish guarantee
+
+The [official HONOR shop](/go/honor?src=sten) sells the brand's phones, tablets, laptops, smartwatches and earbuds with delivery across Spain. HONOR used to belong to Huawei, but it has been a separate company since 2020, so Google services work on its new phones. The shop sells for the Spanish market, so you get the same 3-year guarantee as on Amazon, and discounts and promo codes change about once a month.
+
 ## AliExpress for small things
 
 Chargers, cables, cases, car phone holders, bulbs and extension leads on [AliExpress](/go/alitech?src=st) are usually two or three times cheaper than in shops. Some items are stored in Spanish warehouses and arrive in a few days, while the rest ships from China in about two weeks. Expensive electronics are risky there because returns to China take a long time, but small things are a good buy.

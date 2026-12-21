@@ -462,6 +462,7 @@ def guides(lang):
 SHOP = {
  'en': ('Shopping', 'Shop in Spain for less', 'Electronics, clothes, gifts and home items. Online shops that work well in Spain',
         [('tehnika', '📱', 'Xiaomi, OPPO and Vivo gadgets', 'Including models not sold in Spain · Gshopper'),
+         ('honor', '📱', 'HONOR phones and watches', 'Official shop in Spain · HONOR'),
          ('odezhda', '👗', "Affordable women's clothing", 'Delivered across Spain · Newchic'),
          ('alinovym', '🛍', 'AliExpress', 'First-order discount, Spanish warehouse'),
          ('amazon', '🛒', 'First flat in Spain', 'Our picks on Amazon.es'),
@@ -470,6 +471,7 @@ SHOP = {
         'Ad. Affiliate links, the price is the same for you'),
  'es': ('Compras', 'Compra más barato en España', 'Tecnología, ropa, regalos y cosas para casa. Tiendas online que funcionan bien en España',
         [('tehnika', '📱', 'Gadgets de Xiaomi, OPPO y Vivo', 'Incluso modelos que no se venden en España · Gshopper'),
+         ('honor', '📱', 'Móviles y relojes HONOR', 'Tienda oficial en España · HONOR'),
          ('odezhda', '👗', 'Ropa de mujer a buen precio', 'Envío a toda España · Newchic'),
          ('alinovym', '🛍', 'AliExpress', 'Descuento en el primer pedido, almacén en España'),
          ('amazon', '🛒', 'Tu primer piso en España', 'Nuestra selección en Amazon.es'),

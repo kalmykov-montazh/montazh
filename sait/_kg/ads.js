@@ -112,6 +112,7 @@ const A = {
   // 16.12.2026: Iberdrola (Tradedoubler, 70 € за договор) и Fortuna Digital (Addrevenue, ключи к играм)
   iberdrola: '⚡ Договор на свет и газ с Iberdrola можно оформить онлайн за несколько минут',
   igry: '🎮 Официальные ключи к компьютерным играм для Steam, Epic и GOG со скидками — Fortuna Digital',
+  honor: '📱 Меняете телефон? Смартфоны, ноутбуки и часы HONOR из официального магазина в Испании',   // 21.12.2026 Awin, 5 %
   // 14.12.2026: Maikai Pets (Addrevenue) — лакомства и добавки для собак и кошек
   maikai: '🐶 Натуральные лакомства и добавки для собак и кошек с доставкой за 1–2 дня — Maikai Pets',
   // 13.12.2026: Dropply (Addrevenue) — спортивное питание
@@ -157,7 +158,7 @@ const ROTA_KEYS = [
   'kompensaciya', 'espanole', 'transfer', 'tehnika', 'bagazh', 'legalizaciya', 'trainline', 'yuristy', 'iati', 'pokupkagaid',
   'oteli', 'oshibki', 'avto', 'ipoteka', 'ferryhopper', 'vpechatleniya', 'falyas', 'espanole', 'bilety', 'yuristy',
   'hidemy', 'rastamozhka', 'sputnik', 'kosmetika', 'amigo', 'strahovka', 'qeeq', 'yuristy', 'welcome', 'ispanskiygaid',
-  'oteli', 'oshibki', 'avto', 'aip', 'audiogid', 'alitech', 'axa', 'legalizaciya', 'bilety', 'yuristy',
+  'oteli', 'oshibki', 'avto', 'aip', 'audiogid', 'honor', 'axa', 'legalizaciya', 'bilety', 'yuristy',
   'surfshark', 'euroace', 'kompensaciya', 'amazon', 'autoeurope', 'upravlenie', 'sailo', 'yuristy', 'kemping', 'priehal',
   'avto', 'oshibki', 'oteli', 'petplan', 'bilety', 'odezhda', 'simbye', 'espanole', 'vpn', 'yuristy',
   'kompensaciya', 'mebel', 'transfer', 'nordpass', 'bagazh', 'bbva', 'trainline', 'sroki', 'fit2trip', 'fallasgaid',
@@ -211,6 +212,7 @@ const TOPIC_NEWS = [
   // 08.12.2026: AliExpress по теме
   [/aliexpress|алиэкспресс|алиэкспрес|temu|shein|посылк\S* из кита|покупк\S* в интернет|онлайн-покупк|чёрн\S* пятниц|черн\S* пятниц|распродаж/, 'alinovym'],
   [/отключени\S* (свет|электр)|блэкаут|апагон|apag[oó]n|пауэрбанк|зарядк/, 'alitech'],
+  [/смартфон|нов\S* телефон|купить телефон|honor|хонор|умн\S* час|ноутбук/, 'honor', '📱 Меняете телефон? Магазин HONOR'],   // 21.12.2026: раньше Gshopper
   [/смартфон|телефон\S* (xiaomi|oppo|samsung)|xiaomi|гаджет|планшет|ноутбук|роутер|робот-пылесос|электроник|техник\S* (дешевл|подорож|цен)/, 'tehnika'],
   [/одежд|платье|платья|блузк|куртк|пуховик|модн|\bzara\b|primark|распродаж\S* одежд|сезон\S* скид/, 'odezhda'],
   [/видеорегистратор|автотовар|держател\S* для телефон/, 'aliavto'],
@@ -324,7 +326,7 @@ const SHORT = {
   amazonofertas: '🏷 Скидки дня на Amazon (партнёрская ссылка)', anker: '🔋 Anker на Amazon −10%, код ANKER10 (партнёрская ссылка)', medicube: '💄 Medicube на Amazon −15%, код ESMEDICUBE15 (партнёрская ссылка)',
   zaryad: '🔋 Зарядные станции ALLPOWERS', wattcycle: '🔋 Аккумуляторы WattCycle для дома и автодома', gocity: '🎟 Одна карта на музеи Барселоны и Мадрида',
   petgood: '🦴 Всё для питомца с доставкой по Испании', petplan: '🐶 Страховка для собаки или кошки', montazh: '🎬 Монтаж роликов через Telegram-бота',
-  tehnika: '📱 Телефоны Xiaomi, OPPO, Vivo', englisharmy: '💄 Духи и одежда известных марок', podarok: '💐 Подарок с доставкой вместо букета',
+  tehnika: '📱 Телефоны Xiaomi, OPPO, Vivo', honor: '📱 Смартфоны и часы HONOR', englisharmy: '💄 Духи и одежда известных марок', podarok: '💐 Подарок с доставкой вместо букета',
   vpechatleniya: '🎁 Подарок-впечатление: ужин, СПА', iati: "🩺 Нужна страховка для визы? Онлайн", axa: "🩺 Едете в отпуск? Страховка за пару минут", sputnik: '🗺 Экскурсии на русском по Испании',
   muzei: '🏛 Билеты и экскурсии по всему миру', planb: '🏡 Жильё в поездку: хозяева пишут сами', saily: '📶 eSIM Saily для поездок', trainline: ["🚆 Едете поездом? Все билеты в одном поиске", "🚆 Билеты на поезда Испании и Европы"],
   strahovka: ["🛡 Нужна страховка для ВНЖ? Есть специалист", "🛡 Страховка квартиры, здоровья и жизни"], alitech: '🔋 Пауэрбанки и зарядки с AliExpress', alinovym: '🛍 AliExpress: скидки на первый заказ', mebel: '🪑 Кухни и шкафы на заказ в Валенсии',

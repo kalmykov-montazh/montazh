@@ -203,6 +203,8 @@ PROMOS = [
     # 16.12.2026: Iberdrola (Tradedoubler), Fortuna Digital (Addrevenue)
     ('iberdrola', 'Договор на свет и газ с Iberdrola онлайн'),
     ('igry', 'Ключи к компьютерным играм со скидками'),
+    # 21.12.2026: HONOR ES (Awin)
+    ('honor', 'Смартфоны, ноутбуки и часы HONOR'),
     # 14.12.2026: Webgains — TUI Musement, WattCycle
     ('tui', 'Экскурсии и билеты в музеи и парки развлечений'),
     ('wattcycle', 'Аккумуляторы для дома и автодома на случай отключения света'),
