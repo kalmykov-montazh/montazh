@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-21T21:07Z",
+ "obnovleno": "2026-12-21T21:27Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 14 свежих",
-  "RTVE: 2 подходящих из 32 свежих",
-  "El País: 2 подходящих из 8 свежих",
+  "EFE: 2 подходящих из 13 свежих",
+  "RTVE: 2 подходящих из 97 свежих",
+  "El País: 2 подходящих из 9 свежих",
   "El Mundo: 4 подходящих из 13 свежих",
-  "20minutos: 4 подходящих из 9 свежих",
+  "20minutos: 3 подходящих из 15 свежих",
   "Europa Press: 2 подходящих из 2 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
@@ -283,34 +283,6 @@
    ]
   },
   {
-   "tema": "PP y Vox alejan un pacto programático antes del día 23 tras cerrar su primer acuerdo con las Mesas de Congreso y Senado",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El País",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-21T15:13Z",
-   "poslednee": "2026-12-21T17:04Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-21/el-pp-asumira-las-presidencias-del-congreso-y-el-senado-y-vox-tendra-puestos-en-las-mesas.html",
-    "https://www.europapress.es/nacional/noticia-pp-vox-alejan-pacto-programatico-antes-dia-23-cerrar-primer-acuerdo-mesas-congreso-senado-20261221180457.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El PP asumirá las presidencias del Congreso y el Senado y Vox tendrá puestos en las Mesas",
-     "ssylka": "https://elpais.com/espana/2026-12-21/el-pp-asumira-las-presidencias-del-congreso-y-el-senado-y-vox-tendra-puestos-en-las-mesas.html",
-     "vremya": "2026-12-21T15:13Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "PP y Vox alejan un pacto programático antes del día 23 tras cerrar su primer acuerdo con las Mesas de Congreso y Senado",
-     "ssylka": "https://www.europapress.es/nacional/noticia-pp-vox-alejan-pacto-programatico-antes-dia-23-cerrar-primer-acuerdo-mesas-congreso-senado-20261221180457.html",
-     "vremya": "2026-12-21T17:04Z"
-    }
-   ]
-  },
-  {
    "tema": "Recorre la ciudad en moto de alquiler esta Navidad por mucho menos con este descuento exclusivo",
    "izdaniy": 1,
    "izdaniya": [
@@ -535,6 +507,26 @@
      "zagolovok": "PP y Vox proponen 10 años empadronado para vivienda protegida - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR3dYSVlROG5XY25ObGFnblppajRHZ0NJNktzMGhkMFNWSTFEZTItTkJoNDZsWEdVV05yeGhhUzNXWHU1X2RoNFE1TGExUnZOODdCdDh1QWp6VVpsQk5lb0hQUkxjU2I1bmFxejF2V0F2Q2JLTFZESGhCX1JTeUR6dmRHRDFianNoWGdtVFlYVHlkN2FHNmx1c1pYRHRvRVBuZ09jbmlTaTB4d1YwQ09VcEZDMnNUZw?oc=5",
      "vremya": "2026-12-21T17:06Z"
+    }
+   ]
+  },
+  {
+   "tema": "PP y Vox alejan un pacto programático antes del día 23 tras cerrar su primer acuerdo con las Mesas de Congreso y Senado",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-21T17:04Z",
+   "poslednee": "2026-12-21T17:04Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-pp-vox-alejan-pacto-programatico-antes-dia-23-cerrar-primer-acuerdo-mesas-congreso-senado-20261221180457.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "PP y Vox alejan un pacto programático antes del día 23 tras cerrar su primer acuerdo con las Mesas de Congreso y Senado",
+     "ssylka": "https://www.europapress.es/nacional/noticia-pp-vox-alejan-pacto-programatico-antes-dia-23-cerrar-primer-acuerdo-mesas-congreso-senado-20261221180457.html",
+     "vremya": "2026-12-21T17:04Z"
     }
    ]
   },
