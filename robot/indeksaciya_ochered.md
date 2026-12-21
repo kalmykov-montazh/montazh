@@ -156,3 +156,5 @@
 2026-12-21 | https://kalmykovgroup.com/polezno/ua/pereoformit-svet-na-sebya-v-semnoy-kvartire | 
 2026-12-21 | https://kalmykovgroup.com/en/guides/change-electricity-contract-name-spain-rental | 
 2026-12-21 | https://kalmykovgroup.com/es/guias/cambiar-titular-luz-piso-alquiler | 
+2026-12-21 | https://kalmykovgroup.com/polezno/arraigo-dlya-ukraintsev-posle-vremennoy-zashchity | 
+2026-12-21 | https://kalmykovgroup.com/polezno/ua/arraigo-dlya-ukraintsev-posle-vremennoy-zashchity | 
