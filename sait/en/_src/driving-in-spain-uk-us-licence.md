@@ -4,6 +4,8 @@ date: 2026-11-22
 tema: Transport
 cta: car, car_vlc
 sources: DGT — exchanging a foreign licence | https://sede.dgt.gob.es/es/permisos-de-conducir/canjes-de-permisos/canjes-de-permisos-extranjeros/extracomunitarios/canje-paises-G4-CL-CP/index.html
+alt_ru: obmen-voditelskih-prav-v-ispanii-2027
+alt_es: canje-carnet-conducir-espana-2027
 ---
 The rules are different for tourists and for people who live in Spain, and different for UK and US licences.
 

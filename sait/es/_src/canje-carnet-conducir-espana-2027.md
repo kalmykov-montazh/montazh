@@ -4,6 +4,7 @@ date: 2026-12-15
 tema: Documentos
 kind: guide
 alt_ru: obmen-voditelskih-prav-v-ispanii-2027
+alt_en: driving-in-spain-uk-us-licence
 sources: DGT — canje de permisos extranjeros | https://sede.dgt.gob.es/es/permisos-de-conducir/canjes-de-permisos/canjes-de-permisos-extranjeros/extracomunitarios/canje-paises-G4-CL-CP/index.html
 ---
 Si tienes carnet de conducir de tu país y ya vives en España, el reloj empieza a correr desde el primer día. La DGT permite conducir con un permiso extranjero durante 6 meses como máximo desde que tienes la residencia normal en España. Después tienes que canjearlo por el español o sacar uno nuevo.

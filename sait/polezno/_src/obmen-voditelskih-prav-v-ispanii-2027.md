@@ -5,6 +5,7 @@ date: 2026-12-15
 tema: Документы
 partner: yuristy
 alt_es: canje-carnet-conducir-espana-2027
+alt_en: driving-in-spain-uk-us-licence
 sources: DGT — обмен иностранных прав | https://sede.dgt.gob.es/es/permisos-de-conducir/canjes-de-permisos/canjes-de-permisos-extranjeros/extracomunitarios/canje-paises-G4-CL-CP/index.html
 ---
 Когда человек переезжает в Испанию со своими правами, ездить на них можно только ограниченное время. По общему правилу дорожной службы DGT иностранные права действуют не больше 6 месяцев с того момента, как вы стали резидентом. Потом их нужно обменять на испанские или сдавать на права заново.

@@ -28,7 +28,7 @@ The tax office calculates this tax on at least the cadastral reference value (va
 
 ## New build from a developer
 
-When the home is new and you buy it from the developer, you pay VAT of 10% on the price instead of the transfer tax. Stamp duty (AJD) is added on top. It is 1.4% in the Valencia region, 0.75% in Madrid and 1.5% in most other regions. In the Canary Islands a local tax called IGIC replaces VAT.
+When the home is new and you buy it from the developer, you pay VAT of 10% on the price instead of the transfer tax. Stamp duty (AJD) is added on top. It is 1.4% in the Valencia region (0.1% if you buy the home to live in it yourself), 0.75% in Madrid and 1.5% in most other regions. In the Canary Islands a local tax called IGIC replaces VAT.
 
 That is why a new build usually costs a few thousand euros more than a resale home at the same price.
 
@@ -48,7 +48,7 @@ Since 2019 the costs of the mortgage itself (notary, registry, gestor and the ta
 
 Take a resale flat for €250,000. The 9% tax comes to €22,500, the notary, registry and gestor together about €1,900, and the bank valuation another €400. In total you pay €24,800 on top of the price, which is almost 10%.
 
-If the same flat is new and you buy it from the developer, VAT is €25,000 and stamp duty €3,500, and with the other costs the total on top reaches €30,800.
+If the same flat is new and you buy it from the developer, VAT is €25,000 and stamp duty at the general rate €3,500, and with the other costs the total on top reaches €30,800.
 
 When the bank lends 70% of the price, that is €175,000. You will need about €99,800 of your own money for the resale flat and about €105,800 for the new build. At 3% over 25 years the payment is roughly €830 a month.
 

@@ -28,7 +28,7 @@ Hacienda calcula este impuesto como mínimo sobre el valor de referencia del Cat
 
 ## Obra nueva de promotora
 
-Cuando la vivienda es nueva y la compras a la promotora, en lugar del ITP pagas un IVA del 10 % sobre el precio. Encima se suma el impuesto de Actos Jurídicos Documentados (AJD), que es del 1,4 % en la Comunitat Valenciana, del 0,75 % en Madrid y del 1,5 % en la mayoría de las demás comunidades. En Canarias el IVA se sustituye por el IGIC.
+Cuando la vivienda es nueva y la compras a la promotora, en lugar del ITP pagas un IVA del 10 % sobre el precio. Encima se suma el impuesto de Actos Jurídicos Documentados (AJD), que es del 1,4 % en la Comunitat Valenciana (0,1 % si va a ser tu vivienda habitual), del 0,75 % en Madrid y del 1,5 % en la mayoría de las demás comunidades. En Canarias el IVA se sustituye por el IGIC.
 
 Por eso una obra nueva suele costar unos miles de euros más que una de segunda mano al mismo precio.
 
@@ -48,7 +48,7 @@ Desde 2019 los gastos de la propia hipoteca (notaría, registro, gestoría y el 
 
 Pongamos un piso de segunda mano por 250.000 €. El ITP del 9 % son 22.500 €, notaría, registro y gestoría juntos unos 1.900 € y la tasación otros 400 €. En total pagas 24.800 € además del precio, casi un 10 %.
 
-Si el mismo piso es nuevo y lo compras a la promotora, el IVA es de 25.000 €, el AJD de 3.500 €, y con los demás gastos llegas a 30.800 € encima del precio.
+Si el mismo piso es nuevo y lo compras a la promotora, el IVA es de 25.000 €, el AJD al tipo general de 3.500 €, y con los demás gastos llegas a 30.800 € encima del precio.
 
 Cuando el banco presta el 70 % del precio, son 175.000 €. De tu bolsillo necesitarás unos 99.800 € para el piso de segunda mano y unos 105.800 € para la obra nueva. Al 3 % a 25 años la cuota sale por unos 830 € al mes.
 

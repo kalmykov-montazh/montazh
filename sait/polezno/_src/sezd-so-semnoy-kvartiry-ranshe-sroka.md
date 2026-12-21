@@ -6,6 +6,8 @@ tema: Аренда
 video: 8SsXNd0UHsc
 spec: razbor
 sources: Закон об аренде жилья, Ley 29/1994 (BOE) | https://www.boe.es/eli/es/l/1994/11/24/29
+alt_en: leave-rental-early-spain-notice-compensation
+alt_es: dejar-piso-alquiler-antes-de-tiempo-penalizacion
 ---
 Если вы прожили в съёмной квартире больше 6 месяцев, вы можете уехать раньше, чем закончится договор. Для этого нужно письменно предупредить хозяина минимум за 30 дней, так говорит статья 11 закона об аренде жилья.
 
