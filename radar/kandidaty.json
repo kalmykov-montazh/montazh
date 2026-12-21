@@ -1,10 +1,12 @@
 {
- "obnovleno": "2026-12-21T17:40Z",
+ "obnovleno": "2026-12-21T17:44Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 27 свежих",
-  "RTVE: 4 подходящих из 99 свежих",
-  "El País: 4 подходящих из 14 свежих",
+  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "EFE: 0 подходящих из 0 свежих",
+  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "RTVE: 0 подходящих из 0 свежих",
+  "El País: 3 подходящих из 13 свежих",
   "El Mundo: 3 подходящих из 8 свежих",
   "20minutos: 4 подходящих из 12 свежих",
   "Europa Press: 2 подходящих из 2 свежих",
