@@ -28,6 +28,8 @@ La regla general en España son 10 años de residencia legal para pedir la nacio
 
 La solicitud se presenta por internet en la sede electrónica del Ministerio de Justicia, con certificado digital o a través de un profesional. Después llega la resolución y, al final, la jura o promesa ante el Registro Civil.
 
+Mientras esperas, puedes ver la fase de tu expediente y recibir avisos por correo. Lo explico paso a paso en la guía sobre [Cómo va lo mío y la DEHú](/es/guias/como-va-lo-mio-nacionalidad-dehu).
+
 ## Doble nacionalidad
 
 España tiene convenios de doble nacionalidad con muchos países latinoamericanos: en ese caso no tienes que renunciar a tu nacionalidad de origen. Comprueba la situación concreta de tu país
