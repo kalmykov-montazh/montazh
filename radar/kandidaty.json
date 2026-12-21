@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-21T19:06Z",
+ "obnovleno": "2026-12-21T19:26Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 21 свежих",
-  "RTVE: 4 подходящих из 40 свежих",
-  "El País: 0 подходящих из 8 свежих",
+  "EFE: 4 подходящих из 20 свежих",
+  "RTVE: 3 подходящих из 37 свежих",
+  "El País: 1 подходящих из 8 свежих",
   "El Mundo: 5 подходящих из 9 свежих",
-  "20minutos: 1 подходящих из 18 свежих",
+  "20minutos: 4 подходящих из 28 свежих",
   "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 2 свежих"
  ],
@@ -66,6 +66,42 @@
      "zagolovok": "La Diputación de Badajoz se suma a la DGT y sufre un ciberataque que deja sin ordenadores ni teléfonos a los trabajadores durante toda la jornada laboral",
      "ssylka": "https://www.elmundo.es/economia/2026/12/21/6b29615de9cf4aba3f8b459a.html",
      "vremya": "2026-12-21T17:33Z"
+    }
+   ]
+  },
+  {
+   "tema": "El PSOE confía en López y Espadas como portavoces de continuidad y aparca el debate sucesorio a después de la investidura",
+   "izdaniy": 3,
+   "izdaniya": [
+    "20minutos",
+    "El Mundo",
+    "El País"
+   ],
+   "pervoe": "2026-12-21T19:05Z",
+   "poslednee": "2026-12-21T19:14Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
+    "https://elpais.com/espana/elecciones-generales/2026-12-21/el-psoe-confirma-a-patxi-lopez-y-juan-espadas-como-portavoces-en-el-congreso-y-el-senado.html",
+    "https://www.20minutos.es/nacional/psoe-confia-lopez-espadas-como-portavoces-continuidad-aparca-debate-sucesorio-despues-investidura_7076324_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La Gestora del PSOE mantiene a Patxi López y a Juan Espadas como portavoces del Congreso y del Senado",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
+     "vremya": "2026-12-21T19:05Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El PSOE confirma a Patxi López y Juan Espadas como portavoces en el Congreso y el Senado",
+     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-21/el-psoe-confirma-a-patxi-lopez-y-juan-espadas-como-portavoces-en-el-congreso-y-el-senado.html",
+     "vremya": "2026-12-21T19:06Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El PSOE confía en López y Espadas como portavoces de continuidad y aparca el debate sucesorio a después de la investidura",
+     "ssylka": "https://www.20minutos.es/nacional/psoe-confia-lopez-espadas-como-portavoces-continuidad-aparca-debate-sucesorio-despues-investidura_7076324_0.html",
+     "vremya": "2026-12-21T19:14Z"
     }
    ]
   },
@@ -170,7 +206,7 @@
    ]
   },
   {
-   "tema": "Un piloto se niega a embarcar a nueve migrantes en Tenerife que contaban con autorización para viajar",
+   "tema": "Un piloto de Vueling se niega a embarcar a nueve migrantes en Tenerife que contaban con autorización para viajar",
    "izdaniy": 2,
    "izdaniya": [
     "20minutos",
@@ -180,6 +216,7 @@
    "poslednee": "2026-12-21T18:45Z",
    "ssylki": [
     "https://www.elmundo.es/economia/empresas/2026/12/21/6b296fcffc6c83485d8b459f.html",
+    "https://www.20minutos.es/nacional/un-piloto-vueling-se-niega-embarcar-nueve-migrantes-tenerife-que-contaban-con-autorizacion-para-viajar_7076399_0.html",
     "https://www.20minutos.es/nacional/un-piloto-vueling-se-niega-embarcar-nueve-migrantes-tenerife-que-contaban-con-autorizacion-para-viajar_7076399_0.html"
    ],
    "zametki": [
@@ -192,6 +229,12 @@
     {
      "izd": "20minutos",
      "zagolovok": "Un piloto se niega a embarcar a nueve migrantes en Tenerife que contaban con autorización para viajar",
+     "ssylka": "https://www.20minutos.es/nacional/un-piloto-vueling-se-niega-embarcar-nueve-migrantes-tenerife-que-contaban-con-autorizacion-para-viajar_7076399_0.html",
+     "vremya": "2026-12-21T18:45Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Un piloto de Vueling se niega a embarcar a nueve migrantes en Tenerife que contaban con autorización para viajar",
      "ssylka": "https://www.20minutos.es/nacional/un-piloto-vueling-se-niega-embarcar-nueve-migrantes-tenerife-que-contaban-con-autorizacion-para-viajar_7076399_0.html",
      "vremya": "2026-12-21T18:45Z"
     }
@@ -254,22 +297,42 @@
    ]
   },
   {
-   "tema": "La Gestora del PSOE mantiene a Patxi López y a Juan Espadas como portavoces del Congreso y del Senado",
+   "tema": "El PSOE decide que Armengol sea quien replique a Feijóo y aplaza el debate sobre la fecha para el sustituto de Sánchez a después de la investidura",
    "izdaniy": 1,
    "izdaniya": [
     "El Mundo"
    ],
-   "pervoe": "2026-12-21T19:05Z",
-   "poslednee": "2026-12-21T19:05Z",
+   "pervoe": "2026-12-21T19:14Z",
+   "poslednee": "2026-12-21T19:14Z",
    "ssylki": [
     "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html"
    ],
    "zametki": [
     {
      "izd": "El Mundo",
-     "zagolovok": "La Gestora del PSOE mantiene a Patxi López y a Juan Espadas como portavoces del Congreso y del Senado",
+     "zagolovok": "El PSOE decide que Armengol sea quien replique a Feijóo y aplaza el debate sobre la fecha para el sustituto de Sánchez a después de la investidura",
      "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
-     "vremya": "2026-12-21T19:05Z"
+     "vremya": "2026-12-21T19:14Z"
+    }
+   ]
+  },
+  {
+   "tema": "Comprobar Bonoloto: resultados de hoy, lunes 21 de diciembre de 2026",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-21T19:00Z",
+   "poslednee": "2026-12-21T19:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-lunes-21-diciembre-2026_7076404_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Comprobar Bonoloto: resultados de hoy, lunes 21 de diciembre de 2026",
+     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-lunes-21-diciembre-2026_7076404_0.html",
+     "vremya": "2026-12-21T19:00Z"
     }
    ]
   },
@@ -671,113 +734,6 @@
      "zagolovok": "El Gobierno pide al PP \"respeto\" y recuerda que le corresponde conceder indultos",
      "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-pide-pp-respeto-recuerda-le-corresponde-conceder-indultos-20261221142949.html",
      "vremya": "2026-12-21T13:29Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno retira las Medallas del Trabajo a Pilar Primo de Rivera, hermana del fundador de Falange, y a otras figuras del franquismo",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-21T13:25Z",
-   "poslednee": "2026-12-21T13:25Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/gobierno-retira-las-medallas-merito-trabajo-6-figuras-represion-franquista_7076231_0.html",
-    "https://www.20minutos.es/nacional/gobierno-retira-las-medallas-merito-trabajo-6-figuras-represion-franquista_7076231_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno retira las medallas al mérito en el Trabajo a 6 figuras de la represión franquista",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-retira-las-medallas-merito-trabajo-6-figuras-represion-franquista_7076231_0.html",
-     "vremya": "2026-12-21T13:25Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno retira las Medallas del Trabajo a Pilar Primo de Rivera, hermana del fundador de Falange, y a otras figuras del franquismo",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-retira-las-medallas-merito-trabajo-6-figuras-represion-franquista_7076231_0.html",
-     "vremya": "2026-12-21T13:25Z"
-    }
-   ]
-  },
-  {
-   "tema": "Apelación revoca la multa al Barcelona por negociar con Julián Álvarez: la infracción ya había prescrito",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-21T13:17Z",
-   "poslednee": "2026-12-21T13:17Z",
-   "ssylki": [
-    "https://www.20minutos.es/deportes/futbol/apelacion-revoca-multa-barcelona-por-negociar-con-julian-alvarez-infraccion-ya-habia-prescrito_7076221_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Apelación revoca la multa al Barcelona por negociar con Julián Álvarez: la infracción ya había prescrito",
-     "ssylka": "https://www.20minutos.es/deportes/futbol/apelacion-revoca-multa-barcelona-por-negociar-con-julian-alvarez-infraccion-ya-habia-prescrito_7076221_0.html",
-     "vremya": "2026-12-21T13:17Z"
-    }
-   ]
-  },
-  {
-   "tema": "2026: Elecciones en América Latina - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-21T13:13Z",
-   "poslednee": "2026-12-21T13:13Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmItRW4tZUpoSTJLOGZKVkpXME8yM3g4NmRXYmEyUzl6a0dPSzBMZXd4ZEZZN05lZ0NvLThKMTk5dVlhUkRFNDhsRWdqRXRycTE5LTljNzR4blYweHpheGduLUdfVXVIYUlZbUpoc0NmbHk2VE5vMm9RSTVMaWVBZE5qLWRBQm4xVDBiQ3U4c2l6dWFLakVXb0VVZFBDUQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "2026: Elecciones en América Latina - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmItRW4tZUpoSTJLOGZKVkpXME8yM3g4NmRXYmEyUzl6a0dPSzBMZXd4ZEZZN05lZ0NvLThKMTk5dVlhUkRFNDhsRWdqRXRycTE5LTljNzR4blYweHpheGduLUdfVXVIYUlZbUpoc0NmbHk2VE5vMm9RSTVMaWVBZE5qLWRBQm4xVDBiQ3U4c2l6dWFLakVXb0VVZFBDUQ?oc=5",
-     "vremya": "2026-12-21T13:13Z"
-    }
-   ]
-  },
-  {
-   "tema": "La vivienda y la inmigración disparan la preocupación de los españoles, según el último Eurobarómetro - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-21T13:11Z",
-   "poslednee": "2026-12-21T13:11Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTXNHQlY2Q01GZWRLek5NbTRTSnRCT3B1VDl3MTRRVjdHTVFUc1EwTFc0WG0welNsZ0xrX1NoYXo4cmpDeEN4UzJhMHNidGU4M1ZXX0lfbDVZUmVNVkpmYjFfLUM2RG83UEczd3lTUnVtcUdNNXIteUV4VFF5N0FJNXFKWHlDZlAyZlFub0w0X25OeDRaSlIzUmNKVkd4YWt2X3ZGSUVmX3Uzd3phRFFNUkRiejlMVG8zMi1jemFmM0lQZw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "La vivienda y la inmigración disparan la preocupación de los españoles, según el último Eurobarómetro - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTXNHQlY2Q01GZWRLek5NbTRTSnRCT3B1VDl3MTRRVjdHTVFUc1EwTFc0WG0welNsZ0xrX1NoYXo4cmpDeEN4UzJhMHNidGU4M1ZXX0lfbDVZUmVNVkpmYjFfLUM2RG83UEczd3lTUnVtcUdNNXIteUV4VFF5N0FJNXFKWHlDZlAyZlFub0w0X25OeDRaSlIzUmNKVkd4YWt2X3ZGSUVmX3Uzd3phRFFNUkRiejlMVG8zMi1jemFmM0lQZw?oc=5",
-     "vremya": "2026-12-21T13:11Z"
-    }
-   ]
-  },
-  {
-   "tema": "Hacienda recuerda que hoy termina el plazo para presentar estos impuestos: los contribuyentes afectados",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-21T13:10Z",
-   "poslednee": "2026-12-21T13:10Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/hacienda-recuerda-lunes-termina-plazo-presentar-impuestos-contribuyentes-afectados_7076214_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Hacienda recuerda que hoy termina el plazo para presentar estos impuestos: los contribuyentes afectados",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/hacienda-recuerda-lunes-termina-plazo-presentar-impuestos-contribuyentes-afectados_7076214_0.html",
-     "vremya": "2026-12-21T13:10Z"
     }
    ]
   }
