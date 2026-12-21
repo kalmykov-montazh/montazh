@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-21T08:58Z",
+ "obnovleno": "2026-12-21T09:18Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 14 свежих",
-  "RTVE: 3 подходящих из 99 свежих",
-  "El País: 3 подходящих из 14 свежих",
-  "El Mundo: 0 подходящих из 6 свежих",
-  "20minutos: 1 подходящих из 25 свежих",
-  "Europa Press: 3 подходящих из 4 свежих",
+  "EFE: 3 подходящих из 10 свежих",
+  "RTVE: 3 подходящих из 100 свежих",
+  "El País: 4 подходящих из 22 свежих",
+  "El Mundo: 1 подходящих из 7 свежих",
+  "20minutos: 3 подходящих из 26 свежих",
+  "Europa Press: 6 подходящих из 8 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "El Gobierno ve razones \"de justicia y equidad\" para indultar a García Ortiz y reduce a un mes su inhabilitación",
+   "tema": "González Amador recurrirá el indulto del Gobierno al ex fiscal general ante el Supremo",
    "izdaniy": 4,
    "izdaniya": [
     "20minutos",
@@ -21,7 +21,7 @@
     "Europa Press"
    ],
    "pervoe": "2026-12-21T06:33Z",
-   "poslednee": "2026-12-21T08:48Z",
+   "poslednee": "2026-12-21T09:06Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMingFBVV95cUxOX3FDVVhTU0VLZkczajJDdFl1NFV3Q0o5QXJEY2dfZkdjYWc1Z25pTWVmV21Bb1FEQjQ4elVkdWxsYktuV3puVmNYeXpOUERiU3lvaW95eXhUTW9MaEM3VDNpZkZacW9GS3FfMnByTnBhMHk5VVRONWxENDRfdjhFcmxiZXBnUDZTZ3kxQjVmano3SDNDMG5GQVl2al9Zdw?oc=5",
     "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
@@ -29,7 +29,8 @@
     "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
     "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9KNnI0bkM5cmpWSlA0aWw1MUZBTXZqR0ZJTHVuX0xsSzJ3NmhIVkc4NF9TYW9GRlB5Q1RXMnM5emlTV0FiUm1jNnBBZ2s1aTdBLXBiME9aMEdrR1E0ellDYkNOUm5ZU216bG5WOVNPZEQ2UQ?oc=5",
-    "https://www.europapress.es/nacional/noticia-gobierno-ve-razones-justicia-equidad-indultar-garcia-ortiz-reduce-mes-inhabilitacion-20261221094825.html"
+    "https://www.europapress.es/nacional/noticia-gobierno-ve-razones-justicia-equidad-indultar-garcia-ortiz-reduce-mes-inhabilitacion-20261221094825.html",
+    "https://www.20minutos.es/nacional/gobierno-indulta-garcia-ortiz-por-razones-justicia-equidad-pp-califica-vergonzosa-decision_7076031_0.html"
    ],
    "zametki": [
     {
@@ -73,11 +74,23 @@
      "zagolovok": "El Gobierno ve razones \"de justicia y equidad\" para indultar a García Ortiz y reduce a un mes su inhabilitación",
      "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-ve-razones-justicia-equidad-indultar-garcia-ortiz-reduce-mes-inhabilitacion-20261221094825.html",
      "vremya": "2026-12-21T08:48Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno indultará a García Ortiz \"por razones de justicia y equidad\" y el PP califica de \"vergonzosa\" la decisión",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-indulta-garcia-ortiz-por-razones-justicia-equidad-pp-califica-vergonzosa-decision_7076031_0.html",
+     "vremya": "2026-12-21T08:57Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "González Amador recurrirá el indulto del Gobierno al ex fiscal general ante el Supremo",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-supremo-20261221100427.html",
+     "vremya": "2026-12-21T09:06Z"
     }
    ]
   },
   {
-   "tema": "CONSEJO DE MINISTROS - RTVE.es",
+   "tema": "El Gobierno aprueba el indulto parcial al maquinista del Alvia en el accidente ferroviario de Angrois",
    "izdaniy": 3,
    "izdaniya": [
     "El País",
@@ -85,12 +98,13 @@
     "RTVE"
    ],
    "pervoe": "2026-12-21T06:43Z",
-   "poslednee": "2026-12-21T08:35Z",
+   "poslednee": "2026-12-21T09:11Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-consejo-ministros-indulto-garcia-ortiz-negociaciones-pp-vox-20261221074306.html",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0FqQ3d3LTI4eWRKNFgtVTJfNEFsUGZQOUZPUW5BSi11bEdSSnE5Z0FQUTRlWVZ1TTViYlIxX0I5SDZnSDBJUFVEOXhxYU50R2VXYWxORGxpbXl1QUFkMVB4YXdocUZDOXNrb0F2MjFCeDkyZWZjUG92V1VxM0lkMndJTHVFNF83Wm5ka1FxZHNwejVyRFR4eXhoU1otUHNYU3dyMQ?oc=5",
     "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaUxtekFTQ2xVSkhMSkc5QzJLTzhmcmhZU3ZPZEE0dXlYLVptYW9mY2wweXVwcU9aY3Y1ZEZveTNEeWZLUkhPa2w4bFZPQ3g3MGQ4UU1WTVNaejlzdWstWHhNVnpxajZYNFI4LUdOckpYZkI0aTg4bTA4d2xtdVhkUTJ2V3JNQ0RK?oc=5"
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaUxtekFTQ2xVSkhMSkc5QzJLTzhmcmhZU3ZPZEE0dXlYLVptYW9mY2wweXVwcU9aY3Y1ZEZveTNEeWZLUkhPa2w4bFZPQ3g3MGQ4UU1WTVNaejlzdWstWHhNVnpxajZYNFI4LUdOckpYZkI0aTg4bTA4d2xtdVhkUTJ2V3JNQ0RK?oc=5",
+    "https://www.europapress.es/nacional/noticia-gobierno-aprueba-indulto-parcial-maquinista-alvia-accidente-ferroviario-angrois-20261221101117.html"
    ],
    "zametki": [
     {
@@ -116,6 +130,52 @@
      "zagolovok": "CONSEJO DE MINISTROS - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaUxtekFTQ2xVSkhMSkc5QzJLTzhmcmhZU3ZPZEE0dXlYLVptYW9mY2wweXVwcU9aY3Y1ZEZveTNEeWZLUkhPa2w4bFZPQ3g3MGQ4UU1WTVNaejlzdWstWHhNVnpxajZYNFI4LUdOckpYZkI0aTg4bTA4d2xtdVhkUTJ2V3JNQ0RK?oc=5",
      "vremya": "2026-12-21T08:35Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno aprueba el indulto parcial al maquinista del Alvia en el accidente ferroviario de Angrois",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-aprueba-indulto-parcial-maquinista-alvia-accidente-ferroviario-angrois-20261221101117.html",
+     "vremya": "2026-12-21T09:11Z"
+    }
+   ]
+  },
+  {
+   "tema": "El informe final del Gobierno sobre Ceuta da por \"superada\" la \"emergencia aguda\", pero reconoce que Marruecos no ha aceptado ni a un menor",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-21T09:15Z",
+   "poslednee": "2026-12-21T09:15Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/21/6b28ed91e9cf4aa5258b457e.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El informe final del Gobierno sobre Ceuta da por \"superada\" la \"emergencia aguda\", pero reconoce que Marruecos no ha aceptado ni a un menor",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b28ed91e9cf4aa5258b457e.html",
+     "vremya": "2026-12-21T09:15Z"
+    }
+   ]
+  },
+  {
+   "tema": "Alerta máxima por la rodilla de Jannik Sinner: camina sin muletas, pero peligra 2027",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-21T08:54Z",
+   "poslednee": "2026-12-21T08:54Z",
+   "ssylki": [
+    "https://www.20minutos.es/deportes/tenis/alerta-maxima-por-rodilla-jannik-sinner-camina-sin-muletas-pero-peligra-2027_7076021_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Alerta máxima por la rodilla de Jannik Sinner: camina sin muletas, pero peligra 2027",
+     "ssylka": "https://www.20minutos.es/deportes/tenis/alerta-maxima-por-rodilla-jannik-sinner-camina-sin-muletas-pero-peligra-2027_7076021_0.html",
+     "vremya": "2026-12-21T08:54Z"
     }
    ]
   },
