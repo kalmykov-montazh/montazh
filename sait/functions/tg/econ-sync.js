@@ -29,7 +29,10 @@ async function tg(env, method, body) {
     method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body),
   })).json();
 }
-export async function onRequestGet({ env }) {
+export async function onRequestGet({ env, request }) {
+  // 21.12.2026: тизер вышел дважды (153 в 09:40 и 154 в 09:41) — два робота вызвали почти одновременно, а KV отдаёт старую отметку до 60 с.
+  // Тизер ставит только novosti-sait.yml (?teaser=1), вызов из ekonomika.yml его не трогает
+  const mayTease = new URL(request.url).searchParams.get('teaser') === '1';
   if (!env.TG_TOKEN || !env.BOT_KV) return new Response('нет настроек', { status: 200 });
   const now = Date.now();
   const data = await (await fetch(RAW + 'ekonomika/_data.json?t=' + now, { cf: { cacheTtl: 0 } })).json().catch(() => []);
@@ -74,7 +77,7 @@ export async function onRequestGet({ env }) {
   }
   // Тизер в канал новостей: не чаще 1 в день и не ближе 40 минут к последней новости того канала
   const wait = await env.BOT_KV.get('eteaser-wait');
-  if (wait && env.NEWS_CHANNEL && !(await env.BOT_KV.get('eteaser:' + day))) {
+  if (mayTease && wait && env.NEWS_CHANNEL && !(await env.BOT_KV.get('eteaser:' + day))) {
     const nlast = parseInt(await env.BOT_KV.get('nlast') || '0', 10);
     const t = data.find(x => x.slug === wait);
     const mid = await env.BOT_KV.get('emsg:' + wait);

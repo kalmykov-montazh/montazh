@@ -72,6 +72,15 @@ export async function onRequestGet({ env, request }) {
     return new Response(JSON.stringify({ ok, bad }), { headers: { 'content-type': 'application/json; charset=utf-8' } });
   }
   if (!env.TG_TOKEN || !env.NEWS_CHANNEL || !env.BOT_KV) return new Response('нет настроек', { status: 200 });
+  // 21.12.2026, «да» Евгения: анонс про бензин вышел дважды — один раз убираем второй, 154 (09:41). Только по /tg/news-sync?check=del154, новости этот вызов не публикует
+  if (request && new URL(request.url).searchParams.get('check') === 'del154') {
+    let res = await env.BOT_KV.get('del:154');
+    if (!res) {
+      res = await (await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/deleteMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: env.NEWS_CHANNEL, message_id: 154 }) })).text();
+      if (JSON.parse(res).ok) await env.BOT_KV.put('del:154', res, { expirationTtl: 30 * 86400 });
+    }
+    return new Response(res, { headers: { 'content-type': 'application/json; charset=utf-8' } });
+  }
   const data = await (await fetch(`${SITE}/novosti/_data.json`, { cf: { cacheTtl: 0 } })).json();
   const now = Date.now();
   const day = new Date(now + 3600e3).toISOString().slice(0, 10); // день по Испании (зима)
