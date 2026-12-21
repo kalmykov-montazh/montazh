@@ -1,44 +1,39 @@
 {
- "obnovleno": "2026-12-21T18:25Z",
+ "obnovleno": "2026-12-21T18:45Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 22 свежих",
-  "RTVE: 5 подходящих из 71 свежих",
-  "El País: 3 подходящих из 10 свежих",
-  "El Mundo: 3 подходящих из 9 свежих",
-  "20minutos: 0 подходящих из 15 свежих",
+  "EFE: 3 подходящих из 17 свежих",
+  "RTVE: 4 подходящих из 50 свежих",
+  "El País: 0 подходящих из 5 свежих",
+  "El Mundo: 3 подходящих из 8 свежих",
+  "20minutos: 0 подходящих из 18 свежих",
   "Europa Press: 2 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
   {
    "tema": "El Gobierno extiende al mes de enero los descuentos de la gasolina y el diésel - EFE - Agencia de noticias",
-   "izdaniy": 4,
+   "izdaniy": 5,
    "izdaniya": [
+    "20minutos",
     "EFE",
     "El Mundo",
     "El País",
     "RTVE"
    ],
-   "pervoe": "2026-12-21T12:40Z",
+   "pervoe": "2026-12-21T12:46Z",
    "poslednee": "2026-12-21T17:48Z",
    "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/21/6b291e2fe85ece646c8b4587.html",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9KNnI0bkM5cmpWSlA0aWw1MUZBTXZqR0ZJTHVuX0xsSzJ3NmhIVkc4NF9TYW9GRlB5Q1RXMnM5emlTV0FiUm1jNnBBZ2s1aTdBLXBiME9aMEdrR1E0ellDYkNOUm5ZU216bG5WOVNPZEQ2UQ?oc=5",
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa2EwWGlWYkhCaktzRDc3cmlBM1lGSGxtNXFsdzluWDQ0OVd1bjdwMmFVaVdRZkU3TW12UTFmTHRnRVJ0MlZ2WlpXdlAxX0dhbE51WFRHMjBRTWcwS2c2bjRwZ3JoUkoxUTZMRk5ELWRxVkRCZkc0VGEyek1rYkxxbC1oYw?oc=5",
     "https://elpais.com/espana/2026-12-21/feijoo-considera-que-el-indulto-al-ex-fiscal-general-abunda-en-el-desprecio-profundo-del-gobierno-a-la-justicia.html",
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWllCNkpLOFJRNEFLeXhLX3VIT3B0WEtza0ZqTy1PdHJISmtPcFZOZzRZTkZoT291bUlWWmtEdWttWmlhWVhoRTY1UzhBdzRkSklhajJoVU93QW1laHllTkFUWThMR2M4bHlkbE1xcnJRSHRsdHRDVS05Y0lPcjAtWTRwUnd1b3NaS1lKdkx5Qm1XYUhERkNsYl82NzFhRWVjWW81WENsNjROSm9GdGwyRDFiRVR3WUVzMGhyTHZEdw?oc=5",
+    "https://www.20minutos.es/nacional/gobierno-da-por-superada-crisis-ceuta-pese-que-aun-quedan-mas-7-000-inmigrantes_7076113_0.html",
     "https://www.elmundo.es/economia/empresas/2026/12/21/6b292a6ffdddff88608b458d.html",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeDRlOG4yRnlkb2N5S3FwU3phT3hBYkdRVUJvUG8yWUxlZDFfOTdncVJTWTNmeWg5cjVzdFdVS2RhMlVET0R2U0JNTHd1R0wxZFpOUW1rN1BlOFFRUEpPeUNGVlB2SkZ3bUgyZEZrZHR2T1ZPYk9mUUx2dkdqVlpjemNqOE9JQnBIRXZFQlpKZk1NbGUtYVVFZDRKRnN1bmIzd0NHMzZxVF9aNVRwenhlMzEwVDFzRlVOZnF4ag?oc=5",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbkpKb0NURUVfcHpEWTBfaTZDM0dqem5YRkUxRFFNQVF3YS15WlQ4RFA2Z3QwblBxcWgwY1RxMEYzYk03aXU0MzNaVWl5Z2xRb1NCUmg1VlpLN0lnLU50ajJfLUNDZ0w5NjBaQmtBVEFJMWNFR1RpRjlGdzhUTVEzeGp3TnY5YWZnNFVQWEM1MEEtR1dqWDZ4VDE3dGV5Vk51UW44OElzMzFENWdmcFdaUHRLZHF1Zw?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Moncloa defiende su indulto 'in extremis' al ex fiscal general: \"La Justicia hizo su trabajo y el Gobierno hace uso de su prerrogativa\"",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b291e2fe85ece646c8b4587.html",
-     "vremya": "2026-12-21T12:40Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "El Gobierno en funciones aprueba el indulto parcial al ex fiscal general del Estado - EFE - Agencia de noticias",
@@ -62,6 +57,12 @@
      "zagolovok": "El Gobierno ve \"reconducida\" la crisis en Ceuta y cifra en 20.000 los retornos a Marruecos - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWllCNkpLOFJRNEFLeXhLX3VIT3B0WEtza0ZqTy1PdHJISmtPcFZOZzRZTkZoT291bUlWWmtEdWttWmlhWVhoRTY1UzhBdzRkSklhajJoVU93QW1laHllTkFUWThMR2M4bHlkbE1xcnJRSHRsdHRDVS05Y0lPcjAtWTRwUnd1b3NaS1lKdkx5Qm1XYUhERkNsYl82NzFhRWVjWW81WENsNjROSm9GdGwyRDFiRVR3WUVzMGhyTHZEdw?oc=5",
      "vremya": "2026-12-21T13:31Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno da por superada la crisis en Ceuta pese a que aún quedan más de 7.000 inmigrantes",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-da-por-superada-crisis-ceuta-pese-que-aun-quedan-mas-7-000-inmigrantes_7076113_0.html",
+     "vremya": "2026-12-21T13:37Z"
     },
     {
      "izd": "El Mundo",
@@ -290,21 +291,14 @@
     "El País",
     "RTVE"
    ],
-   "pervoe": "2026-12-21T12:30Z",
+   "pervoe": "2026-12-21T12:59Z",
    "poslednee": "2026-12-21T18:13Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaVlDekRhRmg4d3pwNTMyOTZLQ2VfLUFfcEZFeDRPdDZRVnNCSmpjYnJ6XzRYek1NN1pfd0lXSU9rejBZVGdBamJfVllCVkFFaUMzWVlkUFZYQ0k3WTlMRFZObU9tQ1VXRVFzdHVyZnBsX19DSkM2UGRwOHNFdXVoNzlYRjV4Nl9QR3diOGlzUXJlNTNreE9ocHZwbmhGLUNINVpVWEpIZFlhLWhLdWY4ZklEQ2xqalZyZFYtNVBWc2FmMGRFSEVJWk5OUGFQWUtkcTd5VEhoWkdPQ1JCc1lHNVQxTzM0c1U?oc=5",
     "https://elpais.com/espana/2026-12-21/las-claves-del-indulto-a-garcia-ortiz-como-lo-argumenta-el-gobierno-lo-puede-anular-el-supremo.html",
     "https://elpais.com/espana/2026-12-21/los-cuatro-indultados-por-el-gobierno-de-garcia-ortiz-a-un-exalcalde-condenado-por-adjudicar-a-dedo-la-compra-de-sidra-en-las-fiestas-locales.html",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSE50bUR4YlZ3ZU93NWloY0dVSklTQ2RwYWdpOUhvdnpHVWJnSVU0T3NFdUZDcUxpeHRIMG1HTWtaUDhjay02bnhnWXdBQnM4NGJxUldwbnZoalYxZWhRZjNiM2pOeGtxOHoxVGlseXRTRlhqeVlVRlNoUGxwQU54ZFJQTjBOLWJYRVlWQ1hSTFhrWnhqc3c3YVotOWNwR2hDNDNHNlR0TUtla0k1RHNGb3FCeGY?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "García Ortiz agradece al Gobierno en funciones el indulto - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaVlDekRhRmg4d3pwNTMyOTZLQ2VfLUFfcEZFeDRPdDZRVnNCSmpjYnJ6XzRYek1NN1pfd0lXSU9rejBZVGdBamJfVllCVkFFaUMzWVlkUFZYQ0k3WTlMRFZObU9tQ1VXRVFzdHVyZnBsX19DSkM2UGRwOHNFdXVoNzlYRjV4Nl9QR3diOGlzUXJlNTNreE9ocHZwbmhGLUNINVpVWEpIZFlhLWhLdWY4ZklEQ2xqalZyZFYtNVBWc2FmMGRFSEVJWk5OUGFQWUtkcTd5VEhoWkdPQ1JCc1lHNVQxTzM0c1U?oc=5",
-     "vremya": "2026-12-21T12:30Z"
-    },
     {
      "izd": "El País",
      "zagolovok": "Las claves del indulto a García Ortiz: ¿Cómo lo argumenta el Gobierno? ¿Lo puede anular el Supremo?",
@@ -350,62 +344,6 @@
      "zagolovok": "El Gobierno de Sánchez deja a Feijóo la necesidad de colocar una deuda total récord por valor de 307.000 millones en 2027",
      "ssylka": "https://www.elmundo.es/economia/2026/12/21/6b2955c2e85ece007a8b4593.html",
      "vremya": "2026-12-21T17:29Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno termina de aprobar el nuevo mapa concesional de autobuses la víspera de que lo desafíe una línea Sevilla-Ámsterdam",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-21T12:43Z",
-   "poslednee": "2026-12-21T15:45Z",
-   "ssylki": [
-    "https://www.europapress.es/economia/transportes-00343/noticia-gobierno-completa-mapa-concesional-autobuses-estatales-aprobacion-31-nuevos-corredores-20261221134320.html",
-    "https://www.20minutos.es/nacional/gobierno-termina-aprobar-nuevo-mapa-concesional-autobuses-vispera-que-desafie-una-linea-sevilla-amsterdam_7076227_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno completa el mapa concesional de autobuses estatales con la aprobación de 31 nuevos corredores",
-     "ssylka": "https://www.europapress.es/economia/transportes-00343/noticia-gobierno-completa-mapa-concesional-autobuses-estatales-aprobacion-31-nuevos-corredores-20261221134320.html",
-     "vremya": "2026-12-21T12:43Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno termina de aprobar el nuevo mapa concesional de autobuses la víspera de que lo desafíe una línea Sevilla-Ámsterdam",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-termina-aprobar-nuevo-mapa-concesional-autobuses-vispera-que-desafie-una-linea-sevilla-amsterdam_7076227_0.html",
-     "vremya": "2026-12-21T15:45Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno da por superada la crisis en Ceuta pese a que aún quedan más de 7.000 inmigrantes",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-21T12:33Z",
-   "poslednee": "2026-12-21T13:37Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/21/6b290b9de4d4d828608b4588.html",
-    "https://www.20minutos.es/nacional/gobierno-da-por-superada-crisis-ceuta-pese-que-aun-quedan-mas-7-000-inmigrantes_7076113_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Gobierno comienza a trasladar a la Península a los primeros inmigrantes adultos llegados a Ceuta hace cinco meses",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b290b9de4d4d828608b4588.html",
-     "vremya": "2026-12-21T12:33Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno da por superada la crisis en Ceuta pese a que aún quedan más de 7.000 inmigrantes",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-da-por-superada-crisis-ceuta-pese-que-aun-quedan-mas-7-000-inmigrantes_7076113_0.html",
-     "vremya": "2026-12-21T13:37Z"
     }
    ]
   },
@@ -546,6 +484,26 @@
      "zagolovok": "RTVE defiende que su batalla con Hacienda por el IVA es anterior a la gestión actual",
      "ssylka": "https://www.20minutos.es/comunicacion/rtve-defiende-que-su-batalla-con-hacienda-por-iva-es-anterior-actual-gestion-corporacion-se-remonta-2015_7076304_0.html",
      "vremya": "2026-12-21T15:52Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno termina de aprobar el nuevo mapa concesional de autobuses la víspera de que lo desafíe una línea Sevilla-Ámsterdam",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-21T15:45Z",
+   "poslednee": "2026-12-21T15:45Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/gobierno-termina-aprobar-nuevo-mapa-concesional-autobuses-vispera-que-desafie-una-linea-sevilla-amsterdam_7076227_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno termina de aprobar el nuevo mapa concesional de autobuses la víspera de que lo desafíe una línea Sevilla-Ámsterdam",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-termina-aprobar-nuevo-mapa-concesional-autobuses-vispera-que-desafie-una-linea-sevilla-amsterdam_7076227_0.html",
+     "vremya": "2026-12-21T15:45Z"
     }
    ]
   },
@@ -713,26 +671,6 @@
      "zagolovok": "Hacienda recuerda que hoy termina el plazo para presentar estos impuestos: los contribuyentes afectados",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/hacienda-recuerda-lunes-termina-plazo-presentar-impuestos-contribuyentes-afectados_7076214_0.html",
      "vremya": "2026-12-21T13:10Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno en funciones celebrará otro Consejo de Ministros a principios de enero",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-21T12:33Z",
-   "poslednee": "2026-12-21T12:33Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-gobierno-funciones-celebrara-otro-consejo-ministros-principios-enero-20261221133300.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno en funciones celebrará otro Consejo de Ministros a principios de enero",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-funciones-celebrara-otro-consejo-ministros-principios-enero-20261221133300.html",
-     "vremya": "2026-12-21T12:33Z"
     }
    ]
   }
