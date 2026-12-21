@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-21T20:46Z",
+ "obnovleno": "2026-12-21T21:07Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 18 свежих",
-  "RTVE: 2 подходящих из 74 свежих",
-  "El País: 2 подходящих из 6 свежих",
-  "El Mundo: 5 подходящих из 12 свежих",
-  "20minutos: 4 подходящих из 14 свежих",
+  "EFE: 2 подходящих из 14 свежих",
+  "RTVE: 2 подходящих из 32 свежих",
+  "El País: 2 подходящих из 8 свежих",
+  "El Mundo: 4 подходящих из 13 свежих",
+  "20minutos: 4 подходящих из 9 свежих",
   "Europa Press: 2 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
@@ -157,6 +157,34 @@
    ]
   },
   {
+   "tema": "Amplían la alerta por semillas tóxicas en pimienta, ahora a sazonadores repartidos por toda España",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "El País"
+   ],
+   "pervoe": "2026-12-21T20:13Z",
+   "poslednee": "2026-12-21T20:28Z",
+   "ssylki": [
+    "https://elpais.com/sociedad/2026-12-21/consumo-vuelve-a-ampliar-su-alerta-sobre-semillas-toxicas-a-sazonadores-de-pimienta.html",
+    "https://www.20minutos.es/salud/consumo-amplia-nuevo-alerta-por-semillas-toxicas-pimienta-ahora-sazonadores-repartidos-por-toda-espana_7076433_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Consumo vuelve a ampliar su alerta sobre semillas tóxicas a sazonadores de pimienta",
+     "ssylka": "https://elpais.com/sociedad/2026-12-21/consumo-vuelve-a-ampliar-su-alerta-sobre-semillas-toxicas-a-sazonadores-de-pimienta.html",
+     "vremya": "2026-12-21T20:13Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Amplían la alerta por semillas tóxicas en pimienta, ahora a sazonadores repartidos por toda España",
+     "ssylka": "https://www.20minutos.es/salud/consumo-amplia-nuevo-alerta-por-semillas-toxicas-pimienta-ahora-sazonadores-repartidos-por-toda-espana_7076433_0.html",
+     "vremya": "2026-12-21T20:28Z"
+    }
+   ]
+  },
+  {
    "tema": "Patxi López seguirá siendo portavoz del PSOE en el Congreso y Armengol estará en la Mesa - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
@@ -283,6 +311,53 @@
    ]
   },
   {
+   "tema": "Recorre la ciudad en moto de alquiler esta Navidad por mucho menos con este descuento exclusivo",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-21T21:00Z",
+   "poslednee": "2026-12-21T21:00Z",
+   "ssylki": [
+    "https://elpais.com/escaparate/ofertas-y-descuentos/alquiler-de-motos-cooltra-navidad-2026.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Recorre la ciudad en moto de alquiler esta Navidad por mucho menos con este descuento exclusivo",
+     "ssylka": "https://elpais.com/escaparate/ofertas-y-descuentos/alquiler-de-motos-cooltra-navidad-2026.html",
+     "vremya": "2026-12-21T21:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "El PP denuncia que el Gobierno deja \"vendido\" a Feijóo en la negociación de los Presupuestos europeos",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-21T17:29Z",
+   "poslednee": "2026-12-21T20:58Z",
+   "ssylki": [
+    "https://www.elmundo.es/economia/2026/12/21/6b2955c2e85ece007a8b4593.html",
+    "https://www.elmundo.es/espana/2026/12/21/6b29910a21efa0371b8b4576.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Gobierno de Sánchez deja a Feijóo la necesidad de colocar una deuda total récord por valor de 307.000 millones en 2027",
+     "ssylka": "https://www.elmundo.es/economia/2026/12/21/6b2955c2e85ece007a8b4593.html",
+     "vremya": "2026-12-21T17:29Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El PP denuncia que el Gobierno deja \"vendido\" a Feijóo en la negociación de los Presupuestos europeos",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b29910a21efa0371b8b4576.html",
+     "vremya": "2026-12-21T20:58Z"
+    }
+   ]
+  },
+  {
    "tema": "Tres detenidos en una protesta contra el Gobierno por provocar incendios en Jerusalén - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -340,26 +415,6 @@
      "zagolovok": "Primer acuerdo nacional PP-Vox sin disipar las dudas: \"No sabemos aún si quieren entrar al Gobierno o no\"",
      "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b29858421efa0ec208b459c.html",
      "vremya": "2026-12-21T20:24Z"
-    }
-   ]
-  },
-  {
-   "tema": "Consumo vuelve a ampliar su alerta sobre semillas tóxicas a sazonadores de pimienta",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-21T20:13Z",
-   "poslednee": "2026-12-21T20:13Z",
-   "ssylki": [
-    "https://elpais.com/sociedad/2026-12-21/consumo-vuelve-a-ampliar-su-alerta-sobre-semillas-toxicas-a-sazonadores-de-pimienta.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Consumo vuelve a ampliar su alerta sobre semillas tóxicas a sazonadores de pimienta",
-     "ssylka": "https://elpais.com/sociedad/2026-12-21/consumo-vuelve-a-ampliar-su-alerta-sobre-semillas-toxicas-a-sazonadores-de-pimienta.html",
-     "vremya": "2026-12-21T20:13Z"
     }
    ]
   },
@@ -460,26 +515,6 @@
      "zagolovok": "Netanyahu acusa al nuevo Gobierno israelí de cancelar un nuevo ataque contra Irán - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbmxsUS1zY3JxNFRvY2FBVVFIV2RvVjcyNXE1RXRVN25jVVFUa0JBT2tfWDRIanZScTBhekFhVUJHMXZlWDktMWp2eVhNalhDWFRLTC1YVW9MQlNZUHcwOEZkTTVlbFR5aVJKbGtfWHpLclJsMVJBSFI0dU52a0hFMEFORTZlbjh4SUQzX2R6ODdfeW1fckpwejFYRERpdjBQTTFueVVvcm0zdS1tal9ZSGR3?oc=5",
      "vremya": "2026-12-21T17:41Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno de Sánchez deja a Feijóo la necesidad de colocar una deuda total récord por valor de 307.000 millones en 2027",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-21T17:29Z",
-   "poslednee": "2026-12-21T17:29Z",
-   "ssylki": [
-    "https://www.elmundo.es/economia/2026/12/21/6b2955c2e85ece007a8b4593.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Gobierno de Sánchez deja a Feijóo la necesidad de colocar una deuda total récord por valor de 307.000 millones en 2027",
-     "ssylka": "https://www.elmundo.es/economia/2026/12/21/6b2955c2e85ece007a8b4593.html",
-     "vremya": "2026-12-21T17:29Z"
     }
    ]
   },
@@ -640,26 +675,6 @@
      "zagolovok": "El Gobierno termina de aprobar el nuevo mapa concesional de autobuses la víspera de que lo desafíe una línea Sevilla-Ámsterdam",
      "ssylka": "https://www.20minutos.es/nacional/gobierno-termina-aprobar-nuevo-mapa-concesional-autobuses-vispera-que-desafie-una-linea-sevilla-amsterdam_7076227_0.html",
      "vremya": "2026-12-21T15:45Z"
-    }
-   ]
-  },
-  {
-   "tema": "Eva Nangalo, matrona en Uganda: “A veces tienes una ambulancia, pero no hay gasolina”",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-21T15:00Z",
-   "poslednee": "2026-12-21T15:00Z",
-   "ssylki": [
-    "https://elpais.com/planeta-futuro/salud-materno-infantil/2026-12-21/eva-nangalo-matrona-en-uganda-a-veces-tienes-una-ambulancia-pero-no-hay-gasolina.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Eva Nangalo, matrona en Uganda: “A veces tienes una ambulancia, pero no hay gasolina”",
-     "ssylka": "https://elpais.com/planeta-futuro/salud-materno-infantil/2026-12-21/eva-nangalo-matrona-en-uganda-a-veces-tienes-una-ambulancia-pero-no-hay-gasolina.html",
-     "vremya": "2026-12-21T15:00Z"
     }
    ]
   }
