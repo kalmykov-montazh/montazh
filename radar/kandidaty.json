@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-21T09:59Z",
+ "obnovleno": "2026-12-21T10:19Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 14 свежих",
-  "RTVE: 3 подходящих из 78 свежих",
-  "El País: 5 подходящих из 23 свежих",
-  "El Mundo: 2 подходящих из 6 свежих",
-  "20minutos: 7 подходящих из 26 свежих",
-  "Europa Press: 6 подходящих из 8 свежих",
+  "EFE: 5 подходящих из 16 свежих",
+  "RTVE: 3 подходящих из 81 свежих",
+  "El País: 3 подходящих из 12 свежих",
+  "El Mundo: 2 подходящих из 7 свежих",
+  "20minutos: 8 подходящих из 31 свежих",
+  "Europa Press: 7 подходящих из 9 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
@@ -115,7 +115,7 @@
    ]
   },
   {
-   "tema": "El Gobierno justifica el indulto a García Ortiz en que \"su finalidad fue preservar el prestigio de la Fiscalía\"",
+   "tema": "Feijóo ve en el indulto a García Ortiz \"el desprecio\" de Sánchez a la Justicia: \"Mi Gobierno no indultará a corruptos\"",
    "izdaniy": 4,
    "izdaniya": [
     "20minutos",
@@ -124,7 +124,7 @@
     "Europa Press"
    ],
    "pervoe": "2026-12-21T06:33Z",
-   "poslednee": "2026-12-21T09:10Z",
+   "poslednee": "2026-12-21T10:11Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMingFBVV95cUxOX3FDVVhTU0VLZkczajJDdFl1NFV3Q0o5QXJEY2dfZkdjYWc1Z25pTWVmV21Bb1FEQjQ4elVkdWxsYktuV3puVmNYeXpOUERiU3lvaW95eXhUTW9MaEM3VDNpZkZacW9GS3FfMnByTnBhMHk5VVRONWxENDRfdjhFcmxiZXBnUDZTZ3kxQjVmano3SDNDMG5GQVl2al9Zdw?oc=5",
     "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
@@ -201,6 +201,40 @@
      "zagolovok": "El Gobierno justifica el indulto a García Ortiz en que \"su finalidad fue preservar el prestigio de la Fiscalía\"",
      "ssylka": "https://www.20minutos.es/nacional/gobierno-justifica-indulto-garcia-ortiz-que-su-finalidad-fue-preservar-prestigio-fiscalia_7076038_0.html",
      "vremya": "2026-12-21T09:10Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Feijóo ve en el indulto a García Ortiz \"el desprecio\" de Sánchez a la Justicia: \"Mi Gobierno no indultará a corruptos\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-ve-indulto-garcia-ortiz-desprecio-sanchez-justicia-gobierno-no-indultara-corruptos-20261221111149.html",
+     "vremya": "2026-12-21T10:11Z"
+    }
+   ]
+  },
+  {
+   "tema": "Largas colas en el aeropuerto de Barcelona por el paro de los vigilantes de los controles - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "EFE"
+   ],
+   "pervoe": "2026-12-21T09:51Z",
+   "poslednee": "2026-12-21T10:15Z",
+   "ssylki": [
+    "https://www.20minutos.es/cataluna/barcelona/largas-colas-aeropuerto-prat-por-huelga-personal-seguridad-plena-operacion-navidad_7076063_0.html",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxObWRjWFd1Q3pXQl8tRXNCWmxKMnZsRk52NnJBTmhLdkhhOG5qdHNIMHVGTExrOFRROERGRlp1dHJmSUdIN2FUcEdmWFROTnoxWU9LV1JfcW16OFpadnhUVjByUllCbTRieUlnNXpjYUFhcnZIWkV5QURHMkNRdnpPMmNmTDc3RXdpbHZtWGtia0RaREFvUHkteS1Cc0lxU1VPUjduNHplZzVZak5GbmNhV0dRTXdaTGxhSUVWcF9Bc3kySGpF?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Largas colas en el aeropuerto de El Prat por la huelga del personal de seguridad en plena operación Navidad",
+     "ssylka": "https://www.20minutos.es/cataluna/barcelona/largas-colas-aeropuerto-prat-por-huelga-personal-seguridad-plena-operacion-navidad_7076063_0.html",
+     "vremya": "2026-12-21T09:51Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Largas colas en el aeropuerto de Barcelona por el paro de los vigilantes de los controles - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObWRjWFd1Q3pXQl8tRXNCWmxKMnZsRk52NnJBTmhLdkhhOG5qdHNIMHVGTExrOFRROERGRlp1dHJmSUdIN2FUcEdmWFROTnoxWU9LV1JfcW16OFpadnhUVjByUllCbTRieUlnNXpjYUFhcnZIWkV5QURHMkNRdnpPMmNmTDc3RXdpbHZtWGtia0RaREFvUHkteS1Cc0lxU1VPUjduNHplZzVZak5GbmNhV0dRTXdaTGxhSUVWcF9Bc3kySGpF?oc=5",
+     "vremya": "2026-12-21T10:15Z"
     }
    ]
   },
