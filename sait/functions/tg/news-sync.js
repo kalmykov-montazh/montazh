@@ -45,7 +45,7 @@ const LINKS = [['Новости', 'https://t.me/ispaniya_zakony'], ['Эконо�
 async function buildHtml(env, data, it) {
   const url = `${SITE}/novosti/${it.slug}`;
   const link = `<a href="${url}">Читать полностью на сайте</a>`;
-  const sad = /умер|умерл|скончал|ушёл из жизни|ушел из жизни|ушла из жизни|погиб|траур|соболезн|прощани|трагеди|жертв/i.test(it.title + ' ' + (it.desc || '') + ' ' + (it.paras || []).map(p => p.join(' ')).join(' '));
+  const sad = /умер|умерл|скончал|ушёл из жизни|ушел из жизни|ушла из жизни|погиб|траур|соболезн|прощани|трагеди|жертв|смерт(?!ност)/i.test(it.title + ' ' + (it.desc || '') + ' ' + (it.paras || []).map(p => p.join(' ')).join(' '));
   let svcAd = null;
   if (!sad) { const ad = pickAd(it.title + ' ' + (it.desc || ''), await env.BOT_KV.get('adlast'), await env.BOT_KV.get('adrota'), false); svcAd = ad; }
   const paras = []; let len = 0;
@@ -180,7 +180,7 @@ export async function onRequestGet({ env, request }) {
     // 14.12.2026 (Евгений: «бредовая концовка»): «что делать» подходит не к каждой новости — нейтральная ссылка
     const link = `<a href="${url}">Читать полностью на сайте</a>`;
     // 14.12.2026: под новостью о смерти, гибели, трагедии рекламу услуг не ставим
-    const sad = /умер|умерл|скончал|ушёл из жизни|ушел из жизни|ушла из жизни|погиб|траур|соболезн|прощани|трагеди|жертв/i.test(it.title + ' ' + (it.desc || '') + ' ' + (it.paras || []).map(p => p.join(' ')).join(' '));
+    const sad = /умер|умерл|скончал|ушёл из жизни|ушел из жизни|ушла из жизни|погиб|траур|соболезн|прощани|трагеди|жертв|смерт(?!ност)/i.test(it.title + ' ' + (it.desc || '') + ' ' + (it.paras || []).map(p => p.join(' ')).join(' '));
     const was = await env.BOT_KV.get('adrota');
     let ad = pickAd(it.title + ' ' + (it.desc || ''), await env.BOT_KV.get('adlast'), was, false);
     if (!sad) ad = await livePrice(env, ad, was, 'nov');

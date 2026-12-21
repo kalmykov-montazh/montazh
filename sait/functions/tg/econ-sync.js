@@ -49,7 +49,7 @@ export async function onRequestGet({ env, request }) {
   else if (done >= PER_DAY) log.push('дневной предохранитель');
   else {
     const was = await env.BOT_KV.get('eadrota');
-    const ad = await livePrice(env, pickAd(it.title + ' ' + (it.paras || []).join(' '), await env.BOT_KV.get('eadlast'), was, true, it.ad), was, 'ek');
+    const ad = await livePrice(env, pickAd(it.title + ' ' + ((it.paras || [])[0] || ''), await env.BOT_KV.get('eadlast'), was, true, it.ad), was, 'ek');
     const emo = it.srochno ? '🚨' : (it.emo || '💶');
     const pic = it.img ? RAW + it.img : await poolPic(data, it.slug);
     // 20.12.2026 (Евгений): низ в две строки — реклама и «Новости · Экономика · Сайт»
