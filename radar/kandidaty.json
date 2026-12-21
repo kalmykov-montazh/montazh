@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-21T10:59Z",
+ "obnovleno": "2026-12-21T11:20Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 16 свежих",
-  "RTVE: 6 подходящих из 78 свежих",
-  "El País: 4 подходящих из 9 свежих",
-  "El Mundo: 4 подходящих из 10 свежих",
-  "20minutos: 7 подходящих из 32 свежих",
-  "Europa Press: 5 подходящих из 6 свежих",
+  "EFE: 6 подходящих из 17 свежих",
+  "RTVE: 3 подходящих из 76 свежих",
+  "El País: 4 подходящих из 14 свежих",
+  "El Mundo: 4 подходящих из 12 свежих",
+  "20minutos: 3 подходящих из 28 свежих",
+  "Europa Press: 1 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "El Gobierno concederá hoy el indulto parcial al maquinista del accidente ferroviario de Angrois",
+   "tema": "Última hora de la actualidad política, en directo | El Gobierno comparece tras el Consejo de Ministros para explicar el indulto a García Ortiz",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -23,7 +23,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-21T06:43Z",
-   "poslednee": "2026-12-21T10:46Z",
+   "poslednee": "2026-12-21T11:18Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-consejo-ministros-indulto-garcia-ortiz-negociaciones-pp-vox-20261221074306.html",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0FqQ3d3LTI4eWRKNFgtVTJfNEFsUGZQOUZPUW5BSi11bEdSSnE5Z0FQUTRlWVZ1TTViYlIxX0I5SDZnSDBJUFVEOXhxYU50R2VXYWxORGxpbXl1QUFkMVB4YXdocUZDOXNrb0F2MjFCeDkyZWZjUG92V1VxM0lkMndJTHVFNF83Wm5ka1FxZHNwejVyRFR4eXhoU1otUHNYU3dyMQ?oc=5",
@@ -124,6 +124,18 @@
      "zagolovok": "El Gobierno concederá hoy el indulto parcial al maquinista del accidente ferroviario de Angrois",
      "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b290364fdddff13378b457c.html",
      "vremya": "2026-12-21T10:46Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Consejo de Ministros y última hora política, en directo | Vídeo - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0FqQ3d3LTI4eWRKNFgtVTJfNEFsUGZQOUZPUW5BSi11bEdSSnE5Z0FQUTRlWVZ1TTViYlIxX0I5SDZnSDBJUFVEOXhxYU50R2VXYWxORGxpbXl1QUFkMVB4YXdocUZDOXNrb0F2MjFCeDkyZWZjUG92V1VxM0lkMndJTHVFNF83Wm5ka1FxZHNwejVyRFR4eXhoU1otUHNYU3dyMQ?oc=5",
+     "vremya": "2026-12-21T11:02Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | El Gobierno comparece tras el Consejo de Ministros para explicar el indulto a García Ortiz",
+     "ssylka": "https://elpais.com/espana/2026-12-21/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-21T11:18Z"
     }
    ]
   },
@@ -315,6 +327,26 @@
      "zagolovok": "El Gobierno da por “superada la emergencia aguda” en Ceuta con 19.780 retornados desde agosto",
      "ssylka": "https://elpais.com/espana/2026-12-21/el-gobierno-da-por-superada-la-emergencia-aguda-en-ceuta-con-19780-retornados-desde-agosto.html",
      "vremya": "2026-12-21T10:22Z"
+    }
+   ]
+  },
+  {
+   "tema": "Cáritas alerta de que en Las Palmas la exclusión crece un 7 % y se recrudece en hogares con hijos - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-21T11:11Z",
+   "poslednee": "2026-12-21T11:11Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeWFqYXJpYUp2Qzd6S1lzZHhxSC1RSlBnb3hBUUcwb2pFWVU0WHRTYkM3aFYwMHE5SW9nbm4xeUpzbmxIcTBydXg5V2h1R0twOGt6Y3JlZEpJQWU5SjgxcUV6ZnNoTWs4ZnI1eTBGMmZ5ajhCeGRQb1o1Ml9rbjJjbFJ2Z3hPeGlGVUJSb3hXLVY1NjNCNlgxRmNLM2xSVHhzSGVqdVlvQ19mR1ZnenZ2Z2k4WlRsSVo5RWFrM3c3UDcwMHc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Cáritas alerta de que en Las Palmas la exclusión crece un 7 % y se recrudece en hogares con hijos - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeWFqYXJpYUp2Qzd6S1lzZHhxSC1RSlBnb3hBUUcwb2pFWVU0WHRTYkM3aFYwMHE5SW9nbm4xeUpzbmxIcTBydXg5V2h1R0twOGt6Y3JlZEpJQWU5SjgxcUV6ZnNoTWs4ZnI1eTBGMmZ5ajhCeGRQb1o1Ml9rbjJjbFJ2Z3hPeGlGVUJSb3hXLVY1NjNCNlgxRmNLM2xSVHhzSGVqdVlvQ19mR1ZnenZ2Z2k4WlRsSVo5RWFrM3c3UDcwMHc?oc=5",
+     "vremya": "2026-12-21T11:11Z"
     }
    ]
   },
