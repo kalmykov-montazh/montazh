@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-21T19:26Z",
+ "obnovleno": "2026-12-21T19:46Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 20 свежих",
-  "RTVE: 3 подходящих из 37 свежих",
-  "El País: 1 подходящих из 8 свежих",
-  "El Mundo: 5 подходящих из 9 свежих",
-  "20minutos: 4 подходящих из 28 свежих",
+  "EFE: 5 подходящих из 17 свежих",
+  "RTVE: 2 подходящих из 49 свежих",
+  "El País: 1 подходящих из 9 свежих",
+  "El Mundo: 3 подходящих из 6 свежих",
+  "20minutos: 5 подходящих из 24 свежих",
   "Europa Press: 0 подходящих из 2 свежих",
-  "Expansión: 0 подходящих из 2 свежих"
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
@@ -70,7 +70,7 @@
    ]
   },
   {
-   "tema": "El PSOE confía en López y Espadas como portavoces de continuidad y aparca el debate sucesorio a después de la investidura",
+   "tema": "El PSOE decide que Armengol sea quien replique a Feijóo y aplaza el debate sobre la fecha para el sustituto de Sánchez a después de la investidura",
    "izdaniy": 3,
    "izdaniya": [
     "20minutos",
@@ -82,7 +82,8 @@
    "ssylki": [
     "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
     "https://elpais.com/espana/elecciones-generales/2026-12-21/el-psoe-confirma-a-patxi-lopez-y-juan-espadas-como-portavoces-en-el-congreso-y-el-senado.html",
-    "https://www.20minutos.es/nacional/psoe-confia-lopez-espadas-como-portavoces-continuidad-aparca-debate-sucesorio-despues-investidura_7076324_0.html"
+    "https://www.20minutos.es/nacional/psoe-confia-lopez-espadas-como-portavoces-continuidad-aparca-debate-sucesorio-despues-investidura_7076324_0.html",
+    "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html"
    ],
    "zametki": [
     {
@@ -102,42 +103,12 @@
      "zagolovok": "El PSOE confía en López y Espadas como portavoces de continuidad y aparca el debate sucesorio a después de la investidura",
      "ssylka": "https://www.20minutos.es/nacional/psoe-confia-lopez-espadas-como-portavoces-continuidad-aparca-debate-sucesorio-despues-investidura_7076324_0.html",
      "vremya": "2026-12-21T19:14Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno ve «reconducida» la crisis en Ceuta y cifra en 20.000 los retornos a Marruecos - EFE - Agencia de noticias",
-   "izdaniy": 3,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-21T13:31Z",
-   "poslednee": "2026-12-21T18:46Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWllCNkpLOFJRNEFLeXhLX3VIT3B0WEtza0ZqTy1PdHJISmtPcFZOZzRZTkZoT291bUlWWmtEdWttWmlhWVhoRTY1UzhBdzRkSklhajJoVU93QW1laHllTkFUWThMR2M4bHlkbE1xcnJRSHRsdHRDVS05Y0lPcjAtWTRwUnd1b3NaS1lKdkx5Qm1XYUhERkNsYl82NzFhRWVjWW81WENsNjROSm9GdGwyRDFiRVR3WUVzMGhyTHZEdw?oc=5",
-    "https://www.20minutos.es/nacional/gobierno-da-por-superada-crisis-ceuta-pese-que-aun-quedan-mas-7-000-inmigrantes_7076113_0.html",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa2EwWGlWYkhCaktzRDc3cmlBM1lGSGxtNXFsdzluWDQ0OVd1bjdwMmFVaVdRZkU3TW12UTFmTHRnRVJ0MlZ2WlpXdlAxX0dhbE51WFRHMjBRTWcwS2c2bjRwZ3JoUkoxUTZMRk5ELWRxVkRCZkc0VGEyek1rYkxxbC1oYw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno ve \"reconducida\" la crisis en Ceuta y cifra en 20.000 los retornos a Marruecos - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWllCNkpLOFJRNEFLeXhLX3VIT3B0WEtza0ZqTy1PdHJISmtPcFZOZzRZTkZoT291bUlWWmtEdWttWmlhWVhoRTY1UzhBdzRkSklhajJoVU93QW1laHllTkFUWThMR2M4bHlkbE1xcnJRSHRsdHRDVS05Y0lPcjAtWTRwUnd1b3NaS1lKdkx5Qm1XYUhERkNsYl82NzFhRWVjWW81WENsNjROSm9GdGwyRDFiRVR3WUVzMGhyTHZEdw?oc=5",
-     "vremya": "2026-12-21T13:31Z"
     },
     {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno da por superada la crisis en Ceuta pese a que aún quedan más de 7.000 inmigrantes",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-da-por-superada-crisis-ceuta-pese-que-aun-quedan-mas-7-000-inmigrantes_7076113_0.html",
-     "vremya": "2026-12-21T13:37Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno ve «reconducida» la crisis en Ceuta y cifra en 20.000 los retornos a Marruecos - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa2EwWGlWYkhCaktzRDc3cmlBM1lGSGxtNXFsdzluWDQ0OVd1bjdwMmFVaVdRZkU3TW12UTFmTHRnRVJ0MlZ2WlpXdlAxX0dhbE51WFRHMjBRTWcwS2c2bjRwZ3JoUkoxUTZMRk5ELWRxVkRCZkc0VGEyek1rYkxxbC1oYw?oc=5",
-     "vremya": "2026-12-21T18:46Z"
+     "izd": "El Mundo",
+     "zagolovok": "El PSOE decide que Armengol sea quien replique a Feijóo y aplaza el debate sobre la fecha para el sustituto de Sánchez a después de la investidura",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
+     "vremya": "2026-12-21T19:14Z"
     }
    ]
   },
@@ -178,17 +149,18 @@
    ]
   },
   {
-   "tema": "El PP y Vox acuerdan que el Congreso y el Senado estén presididos por los populares - EFE - Agencia de noticias",
+   "tema": "Patxi López seguirá siendo portavoz del PSOE en el Congreso y Armengol estará en la Mesa - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
     "EFE",
     "RTVE"
    ],
    "pervoe": "2026-12-21T15:30Z",
-   "poslednee": "2026-12-21T18:45Z",
+   "poslednee": "2026-12-21T19:29Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdnM5REw0NnYxcldlQjJDVWpLaEJnWFJyN1U3RVJEazlPb0pKOEh5SE12bGVlSHRLWTR5bWhkVHNudWI4ZGpMNFIyQi1Kd0d1SGdYV01ESkpEZEQ0Yk1wSS16UG5HeEFDSWhhZHFrZ2lldS1WQ2hOY3laTnJEamEwQkh4UTdjS2xIOEhaX3M1aTF3TTNrVlE?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN21QMG5LUGg4bGRrVVI4MDJWWmtZVWFTZGFSV2lYV1ZSRjVIY2FyZzVTWlczNmc2NG5SQ09iMFFQWVBaSF9SU3ktQTF5OHp6RkI5RjhQeFZOYXlDZ3c4QUduSjdmMUg0LTJxLWVSNDY0LXE1ZGEtUDd6TnF3c0dld1c4aw?oc=5"
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN21QMG5LUGg4bGRrVVI4MDJWWmtZVWFTZGFSV2lYV1ZSRjVIY2FyZzVTWlczNmc2NG5SQ09iMFFQWVBaSF9SU3ktQTF5OHp6RkI5RjhQeFZOYXlDZ3c4QUduSjdmMUg0LTJxLWVSNDY0LXE1ZGEtUDd6TnF3c0dld1c4aw?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE44SEttaDlUaXNndTR5dkxQdzZUaWRUdnJJS1JHelA2VlZ5UGhsVHNuaHhiVjhuTXA3ejhwejRNNmJ1YlJKc3NKV2RNUnhVWUhXVDNVMWpEQTd2OW5wempEbVNVcmZXMVdsdnliM2pDQkozcEY1MDF4Sg?oc=5"
    ],
    "zametki": [
     {
@@ -202,6 +174,12 @@
      "zagolovok": "El PP y Vox acuerdan que el Congreso y el Senado estén presididos por los populares - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN21QMG5LUGg4bGRrVVI4MDJWWmtZVWFTZGFSV2lYV1ZSRjVIY2FyZzVTWlczNmc2NG5SQ09iMFFQWVBaSF9SU3ktQTF5OHp6RkI5RjhQeFZOYXlDZ3c4QUduSjdmMUg0LTJxLWVSNDY0LXE1ZGEtUDd6TnF3c0dld1c4aw?oc=5",
      "vremya": "2026-12-21T18:45Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Patxi López seguirá siendo portavoz del PSOE en el Congreso y Armengol estará en la Mesa - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44SEttaDlUaXNndTR5dkxQdzZUaWRUdnJJS1JHelA2VlZ5UGhsVHNuaHhiVjhuTXA3ejhwejRNNmJ1YlJKc3NKV2RNUnhVWUhXVDNVMWpEQTd2OW5wempEbVNVcmZXMVdsdnliM2pDQkozcEY1MDF4Sg?oc=5",
+     "vremya": "2026-12-21T19:29Z"
     }
    ]
   },
@@ -247,18 +225,18 @@
     "El País",
     "RTVE"
    ],
-   "pervoe": "2026-12-21T13:28Z",
+   "pervoe": "2026-12-21T15:42Z",
    "poslednee": "2026-12-21T18:13Z",
    "ssylki": [
-    "https://elpais.com/espana/2026-12-21/feijoo-considera-que-el-indulto-al-ex-fiscal-general-abunda-en-el-desprecio-profundo-del-gobierno-a-la-justicia.html",
+    "https://elpais.com/espana/2026-12-21/los-cuatro-indultados-por-el-gobierno-de-garcia-ortiz-a-un-exalcalde-condenado-por-adjudicar-a-dedo-la-compra-de-sidra-en-las-fiestas-locales.html",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSE50bUR4YlZ3ZU93NWloY0dVSklTQ2RwYWdpOUhvdnpHVWJnSVU0T3NFdUZDcUxpeHRIMG1HTWtaUDhjay02bnhnWXdBQnM4NGJxUldwbnZoalYxZWhRZjNiM2pOeGtxOHoxVGlseXRTRlhqeVlVRlNoUGxwQU54ZFJQTjBOLWJYRVlWQ1hSTFhrWnhqc3c3YVotOWNwR2hDNDNHNlR0TUtla0k1RHNGb3FCeGY?oc=5"
    ],
    "zametki": [
     {
      "izd": "El País",
-     "zagolovok": "Feijóo considera que el indulto al ex fiscal general “abunda en el desprecio profundo del Gobierno a la justicia”",
-     "ssylka": "https://elpais.com/espana/2026-12-21/feijoo-considera-que-el-indulto-al-ex-fiscal-general-abunda-en-el-desprecio-profundo-del-gobierno-a-la-justicia.html",
-     "vremya": "2026-12-21T13:28Z"
+     "zagolovok": "Los cuatro indultados por el Gobierno: de García Ortiz a un exalcalde condenado por adjudicar a dedo la compra de sidra en las fiestas locales",
+     "ssylka": "https://elpais.com/espana/2026-12-21/los-cuatro-indultados-por-el-gobierno-de-garcia-ortiz-a-un-exalcalde-condenado-por-adjudicar-a-dedo-la-compra-de-sidra-en-las-fiestas-locales.html",
+     "vremya": "2026-12-21T15:42Z"
     },
     {
      "izd": "RTVE",
@@ -272,47 +250,27 @@
    "tema": "PP y Vox alejan un pacto programático antes del día 23 tras cerrar su primer acuerdo con las Mesas de Congreso y Senado",
    "izdaniy": 2,
    "izdaniya": [
-    "El Mundo",
+    "El País",
     "Europa Press"
    ],
-   "pervoe": "2026-12-21T13:29Z",
+   "pervoe": "2026-12-21T15:13Z",
    "poslednee": "2026-12-21T17:04Z",
    "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/21/6b2929d1fdddffd9628b45a5.html",
+    "https://elpais.com/espana/2026-12-21/el-pp-asumira-las-presidencias-del-congreso-y-el-senado-y-vox-tendra-puestos-en-las-mesas.html",
     "https://www.europapress.es/nacional/noticia-pp-vox-alejan-pacto-programatico-antes-dia-23-cerrar-primer-acuerdo-mesas-congreso-senado-20261221180457.html"
    ],
    "zametki": [
     {
-     "izd": "El Mundo",
-     "zagolovok": "El PP presidirá el Congreso y el Senado tras cerrar su primer acuerdo con Vox, mientras siguen buscando \"puntos de encuentro en lo referido al Ejecutivo\"",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b2929d1fdddffd9628b45a5.html",
-     "vremya": "2026-12-21T13:29Z"
+     "izd": "El País",
+     "zagolovok": "El PP asumirá las presidencias del Congreso y el Senado y Vox tendrá puestos en las Mesas",
+     "ssylka": "https://elpais.com/espana/2026-12-21/el-pp-asumira-las-presidencias-del-congreso-y-el-senado-y-vox-tendra-puestos-en-las-mesas.html",
+     "vremya": "2026-12-21T15:13Z"
     },
     {
      "izd": "Europa Press",
      "zagolovok": "PP y Vox alejan un pacto programático antes del día 23 tras cerrar su primer acuerdo con las Mesas de Congreso y Senado",
      "ssylka": "https://www.europapress.es/nacional/noticia-pp-vox-alejan-pacto-programatico-antes-dia-23-cerrar-primer-acuerdo-mesas-congreso-senado-20261221180457.html",
      "vremya": "2026-12-21T17:04Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PSOE decide que Armengol sea quien replique a Feijóo y aplaza el debate sobre la fecha para el sustituto de Sánchez a después de la investidura",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-21T19:14Z",
-   "poslednee": "2026-12-21T19:14Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El PSOE decide que Armengol sea quien replique a Feijóo y aplaza el debate sobre la fecha para el sustituto de Sánchez a después de la investidura",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
-     "vremya": "2026-12-21T19:14Z"
     }
    ]
   },
@@ -333,6 +291,47 @@
      "zagolovok": "Comprobar Bonoloto: resultados de hoy, lunes 21 de diciembre de 2026",
      "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-lunes-21-diciembre-2026_7076404_0.html",
      "vremya": "2026-12-21T19:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno ve «reconducida» la crisis en Ceuta y cifra en 20.000 los retornos a Marruecos - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-21T13:55Z",
+   "poslednee": "2026-12-21T18:46Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeDRlOG4yRnlkb2N5S3FwU3phT3hBYkdRVUJvUG8yWUxlZDFfOTdncVJTWTNmeWg5cjVzdFdVS2RhMlVET0R2U0JNTHd1R0wxZFpOUW1rN1BlOFFRUEpPeUNGVlB2SkZ3bUgyZEZrZHR2T1ZPYk9mUUx2dkdqVlpjemNqOE9JQnBIRXZFQlpKZk1NbGUtYVVFZDRKRnN1bmIzd0NHMzZxVF9aNVRwenhlMzEwVDFzRlVOZnF4ag?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbkpKb0NURUVfcHpEWTBfaTZDM0dqem5YRkUxRFFNQVF3YS15WlQ4RFA2Z3QwblBxcWgwY1RxMEYzYk03aXU0MzNaVWl5Z2xRb1NCUmg1VlpLN0lnLU50ajJfLUNDZ0w5NjBaQmtBVEFJMWNFR1RpRjlGdzhUTVEzeGp3TnY5YWZnNFVQWEM1MEEtR1dqWDZ4VDE3dGV5Vk51UW44OElzMzFENWdmcFdaUHRLZHF1Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYUZPam13VFMwNHFRWUN5R0RsZUlQM1ZDYXRPeUd4eEw5QUNVblJLa0toOFB1SS1EdW9CdTY4cUlITmRGS0VPMjN0QmFhM1pxZDY0WXNmS3JNVUVoRnBhS1NVMTcyOXBCdG15VTFPMUtlLWpFYTJlRnBiR3pYbjlrcEZLVkx1OE9TRjlacHZDeWVxQTJ4Wnc?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa2EwWGlWYkhCaktzRDc3cmlBM1lGSGxtNXFsdzluWDQ0OVd1bjdwMmFVaVdRZkU3TW12UTFmTHRnRVJ0MlZ2WlpXdlAxX0dhbE51WFRHMjBRTWcwS2c2bjRwZ3JoUkoxUTZMRk5ELWRxVkRCZkc0VGEyek1rYkxxbC1oYw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno riojano destina 3,1 millones al convenio de capitalidad en 2027, un 1 % más - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeDRlOG4yRnlkb2N5S3FwU3phT3hBYkdRVUJvUG8yWUxlZDFfOTdncVJTWTNmeWg5cjVzdFdVS2RhMlVET0R2U0JNTHd1R0wxZFpOUW1rN1BlOFFRUEpPeUNGVlB2SkZ3bUgyZEZrZHR2T1ZPYk9mUUx2dkdqVlpjemNqOE9JQnBIRXZFQlpKZk1NbGUtYVVFZDRKRnN1bmIzd0NHMzZxVF9aNVRwenhlMzEwVDFzRlVOZnF4ag?oc=5",
+     "vremya": "2026-12-21T13:55Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La Guardia Civil recaba documentos en el departamento de Medio Ambiente del Gobierno Foral - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbkpKb0NURUVfcHpEWTBfaTZDM0dqem5YRkUxRFFNQVF3YS15WlQ4RFA2Z3QwblBxcWgwY1RxMEYzYk03aXU0MzNaVWl5Z2xRb1NCUmg1VlpLN0lnLU50ajJfLUNDZ0w5NjBaQmtBVEFJMWNFR1RpRjlGdzhUTVEzeGp3TnY5YWZnNFVQWEM1MEEtR1dqWDZ4VDE3dGV5Vk51UW44OElzMzFENWdmcFdaUHRLZHF1Zw?oc=5",
+     "vremya": "2026-12-21T15:58Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno extiende al mes de enero los descuentos de la gasolina y el diésel - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYUZPam13VFMwNHFRWUN5R0RsZUlQM1ZDYXRPeUd4eEw5QUNVblJLa0toOFB1SS1EdW9CdTY4cUlITmRGS0VPMjN0QmFhM1pxZDY0WXNmS3JNVUVoRnBhS1NVMTcyOXBCdG15VTFPMUtlLWpFYTJlRnBiR3pYbjlrcEZLVkx1OE9TRjlacHZDeWVxQTJ4Wnc?oc=5",
+     "vremya": "2026-12-21T17:48Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno ve «reconducida» la crisis en Ceuta y cifra en 20.000 los retornos a Marruecos - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa2EwWGlWYkhCaktzRDc3cmlBM1lGSGxtNXFsdzluWDQ0OVd1bjdwMmFVaVdRZkU3TW12UTFmTHRnRVJ0MlZ2WlpXdlAxX0dhbE51WFRHMjBRTWcwS2c2bjRwZ3JoUkoxUTZMRk5ELWRxVkRCZkc0VGEyek1rYkxxbC1oYw?oc=5",
+     "vremya": "2026-12-21T18:46Z"
     }
    ]
   },
@@ -373,40 +372,6 @@
      "zagolovok": "La Junta Electoral multa con 600 euros a Ayuso por vulnerar la neutralidad institucional - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVFppRU0wdldOMXlOYWtRNjNITXl2clFSRVJxUlFfVGwxdTdFZnBlOF9GMmZnM3l5Sm5IdUJMVE5ZM01TZzNZb1kwX0ZtNm1DZnZNd0lwVmlxaHpGNGZpbWVlM1VCSXE0bWZVV3l1ZUstTC1HeUNSRTQ2V1QtaDdtaDdOSQ?oc=5",
      "vremya": "2026-12-21T18:01Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno extiende al mes de enero los descuentos de la gasolina y el diésel - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-21T13:55Z",
-   "poslednee": "2026-12-21T17:48Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeDRlOG4yRnlkb2N5S3FwU3phT3hBYkdRVUJvUG8yWUxlZDFfOTdncVJTWTNmeWg5cjVzdFdVS2RhMlVET0R2U0JNTHd1R0wxZFpOUW1rN1BlOFFRUEpPeUNGVlB2SkZ3bUgyZEZrZHR2T1ZPYk9mUUx2dkdqVlpjemNqOE9JQnBIRXZFQlpKZk1NbGUtYVVFZDRKRnN1bmIzd0NHMzZxVF9aNVRwenhlMzEwVDFzRlVOZnF4ag?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbkpKb0NURUVfcHpEWTBfaTZDM0dqem5YRkUxRFFNQVF3YS15WlQ4RFA2Z3QwblBxcWgwY1RxMEYzYk03aXU0MzNaVWl5Z2xRb1NCUmg1VlpLN0lnLU50ajJfLUNDZ0w5NjBaQmtBVEFJMWNFR1RpRjlGdzhUTVEzeGp3TnY5YWZnNFVQWEM1MEEtR1dqWDZ4VDE3dGV5Vk51UW44OElzMzFENWdmcFdaUHRLZHF1Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYUZPam13VFMwNHFRWUN5R0RsZUlQM1ZDYXRPeUd4eEw5QUNVblJLa0toOFB1SS1EdW9CdTY4cUlITmRGS0VPMjN0QmFhM1pxZDY0WXNmS3JNVUVoRnBhS1NVMTcyOXBCdG15VTFPMUtlLWpFYTJlRnBiR3pYbjlrcEZLVkx1OE9TRjlacHZDeWVxQTJ4Wnc?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno riojano destina 3,1 millones al convenio de capitalidad en 2027, un 1 % más - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeDRlOG4yRnlkb2N5S3FwU3phT3hBYkdRVUJvUG8yWUxlZDFfOTdncVJTWTNmeWg5cjVzdFdVS2RhMlVET0R2U0JNTHd1R0wxZFpOUW1rN1BlOFFRUEpPeUNGVlB2SkZ3bUgyZEZrZHR2T1ZPYk9mUUx2dkdqVlpjemNqOE9JQnBIRXZFQlpKZk1NbGUtYVVFZDRKRnN1bmIzd0NHMzZxVF9aNVRwenhlMzEwVDFzRlVOZnF4ag?oc=5",
-     "vremya": "2026-12-21T13:55Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La Guardia Civil recaba documentos en el departamento de Medio Ambiente del Gobierno Foral - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbkpKb0NURUVfcHpEWTBfaTZDM0dqem5YRkUxRFFNQVF3YS15WlQ4RFA2Z3QwblBxcWgwY1RxMEYzYk03aXU0MzNaVWl5Z2xRb1NCUmg1VlpLN0lnLU50ajJfLUNDZ0w5NjBaQmtBVEFJMWNFR1RpRjlGdzhUTVEzeGp3TnY5YWZnNFVQWEM1MEEtR1dqWDZ4VDE3dGV5Vk51UW44OElzMzFENWdmcFdaUHRLZHF1Zw?oc=5",
-     "vremya": "2026-12-21T15:58Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno extiende al mes de enero los descuentos de la gasolina y el diésel - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYUZPam13VFMwNHFRWUN5R0RsZUlQM1ZDYXRPeUd4eEw5QUNVblJLa0toOFB1SS1EdW9CdTY4cUlITmRGS0VPMjN0QmFhM1pxZDY0WXNmS3JNVUVoRnBhS1NVMTcyOXBCdG15VTFPMUtlLWpFYTJlRnBiR3pYbjlrcEZLVkx1OE9TRjlacHZDeWVxQTJ4Wnc?oc=5",
-     "vremya": "2026-12-21T17:48Z"
     }
    ]
   },
@@ -618,46 +583,6 @@
    ]
   },
   {
-   "tema": "Los cuatro indultados por el Gobierno: de García Ortiz a un exalcalde condenado por adjudicar a dedo la compra de sidra en las fiestas locales",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-21T15:42Z",
-   "poslednee": "2026-12-21T15:42Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-21/los-cuatro-indultados-por-el-gobierno-de-garcia-ortiz-a-un-exalcalde-condenado-por-adjudicar-a-dedo-la-compra-de-sidra-en-las-fiestas-locales.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Los cuatro indultados por el Gobierno: de García Ortiz a un exalcalde condenado por adjudicar a dedo la compra de sidra en las fiestas locales",
-     "ssylka": "https://elpais.com/espana/2026-12-21/los-cuatro-indultados-por-el-gobierno-de-garcia-ortiz-a-un-exalcalde-condenado-por-adjudicar-a-dedo-la-compra-de-sidra-en-las-fiestas-locales.html",
-     "vremya": "2026-12-21T15:42Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PP asumirá las presidencias del Congreso y el Senado y Vox tendrá puestos en las Mesas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-21T15:13Z",
-   "poslednee": "2026-12-21T15:13Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-21/el-pp-asumira-las-presidencias-del-congreso-y-el-senado-y-vox-tendra-puestos-en-las-mesas.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El PP asumirá las presidencias del Congreso y el Senado y Vox tendrá puestos en las Mesas",
-     "ssylka": "https://elpais.com/espana/2026-12-21/el-pp-asumira-las-presidencias-del-congreso-y-el-senado-y-vox-tendra-puestos-en-las-mesas.html",
-     "vremya": "2026-12-21T15:13Z"
-    }
-   ]
-  },
-  {
    "tema": "Eva Nangalo, matrona en Uganda: “A veces tienes una ambulancia, pero no hay gasolina”",
    "izdaniy": 1,
    "izdaniya": [
@@ -714,26 +639,6 @@
      "zagolovok": "El PP pide al Gobierno no usar el traspaso para \"vengarse\" de Feijóo y afea a Sánchez no tener \"altura institucional\"",
      "ssylka": "https://www.europapress.es/nacional/noticia-pp-pide-gobierno-no-usar-traspaso-vengarse-feijoo-afea-sanchez-no-tener-altura-institucional-20261221145939.html",
      "vremya": "2026-12-21T13:59Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno pide al PP \"respeto\" y recuerda que le corresponde conceder indultos",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-21T13:29Z",
-   "poslednee": "2026-12-21T13:29Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-gobierno-pide-pp-respeto-recuerda-le-corresponde-conceder-indultos-20261221142949.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno pide al PP \"respeto\" y recuerda que le corresponde conceder indultos",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-pide-pp-respeto-recuerda-le-corresponde-conceder-indultos-20261221142949.html",
-     "vremya": "2026-12-21T13:29Z"
     }
    ]
   }
