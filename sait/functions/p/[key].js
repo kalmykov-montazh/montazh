@@ -26,13 +26,14 @@ export async function onRequestGet({ params, request, env, waitUntil }) {
   if (!p) return Response.redirect('https://kalmykovgroup.com/', 302);
   const src = (new URL(request.url).searchParams.get('src') || 'site').replace(/[^a-z0-9]/gi, '').slice(0, 20) || 'site';
   const lang = (new URL(request.url).searchParams.get('lang') || 'ru').replace(/[^a-z]/g, '').slice(0, 2);
-  if (ch === 'tg') return Response.redirect(`https://t.me/${BOT}?start=p_${key}_${src}${['ua', 'en', 'es'].includes(lang) ? '_' + lang : ''}`, 302);
+  if (ch === 'tg' && !p.hidden) return Response.redirect(`https://t.me/${BOT}?start=p_${key}_${src}${['ua', 'en', 'es'].includes(lang) ? '_' + lang : ''}`, 302);
   // 26.11.2026: ночью поисковые роботы прошли по кнопкам на 4 языках и создали пустые заявки ЮР-18…21 —
   // роботов и превью ссылок пропускаем в WhatsApp без номера, таблицы и уведомлений
   const ua = request.headers.get('user-agent') || '';
-  if (!ua || /bot|crawl|spider|slurp|preview|gpt|claude|anthropic|perplexity|bytespider|amazonbot|facebookexternalhit|whatsapp\/|telegrambot|headless|lighthouse|python|curl|wget|httpclient|okhttp|java\//i.test(ua) || request.headers.get('purpose') === 'prefetch' || request.headers.get('sec-purpose')
+  // 21.12.2026: hidden (аренда) — номер партнёра без заявки не показываем никому, даже превью ссылки: всегда страница с окошком
+  if (!p.hidden && (!ua || /bot|crawl|spider|slurp|preview|gpt|claude|anthropic|perplexity|bytespider|amazonbot|facebookexternalhit|whatsapp\/|telegrambot|headless|lighthouse|python|curl|wget|httpclient|okhttp|java\//i.test(ua) || request.headers.get('purpose') === 'prefetch' || request.headers.get('sec-purpose')
       // кнопки на самом сайте (src=main/page/site): живой человек приходит со страницы сайта — без Referer считаем роботом
-      || (/^(main|page|site)$/.test(src) && !/kalmykovgroup\.(com|pages\.dev)/.test(request.headers.get('referer') || ''))) {
+      || (/^(main|page|site)$/.test(src) && !/kalmykovgroup\.(com|pages\.dev)/.test(request.headers.get('referer') || '')))) {
     return Response.redirect(`https://wa.me/${p.wa}`, 302);
   }
   // 26.11.2026 22:40 (ЮР-14 в 22:21 пришла без клиента: человек открыл ссылку в обход окошка —
@@ -53,9 +54,9 @@ function formPage(key, p, src, lang) {
   const t = PT[lang] || PT.ru, hl = lang === 'ua' ? 'uk' : (PT[lang] ? lang : 'ru');
   const home = lang === 'ru' || !PT[lang] ? '/' : '/' + lang + '/';
   const href = `/p/${key}-wa?src=${encodeURIComponent(src)}${lang === 'ru' ? '' : '&lang=' + lang}`;
-  return `<!doctype html><html lang="${hl}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>${t.t}</title>
+  return `<!doctype html><html lang="${hl}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>${(p.title && p.title[lang]) || t.t}</title>
 <style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#16294A;font:17px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#16294A;padding:16px;box-sizing:border-box}.c{background:#fff;border-radius:16px;max-width:400px;width:100%;padding:26px 22px;text-align:center}h1{font-size:21px;margin:0 0 10px}p{margin:0 0 18px;color:#445}.b{display:block;padding:15px;border-radius:12px;background:#25D366;color:#fff;font-weight:700;text-decoration:none}.h{display:inline-block;margin-top:14px;color:#667;font-size:15px}</style></head>
-<body><div class="c"><h1>${t.t}</h1><p>${t.s}</p><a class="b" id="go" href="${href}">${t.b}</a><a class="h" href="${home}">${t.h}</a></div>
+<body><div class="c"><h1>${(p.title && p.title[lang]) || t.t}</h1><p>${t.s}</p><a class="b" id="go" href="${href}">${t.b}</a><a class="h" href="${home}">${t.h}</a></div>
 <script src="/waform.js"></script><script>setTimeout(function(){var a=document.getElementById('go');if(a)a.click();},150)</script></body></html>`;
 }
 
@@ -76,6 +77,7 @@ export async function onRequestPost({ params, request, env, waitUntil }) {
   const client = name + ', ' + phone;
   const num = await nextNumber(env, key);
   await logLead(key, num, 'WhatsApp', client, lang === 'ru' ? src : src + '-' + lang);
+  if (p.hidden && env.BOT_KV) await env.BOT_KV.put(`zayavka:${key}:${num}`, JSON.stringify({ num, client, src, lang, t: new Date().toISOString() }));
   const n = notifyWa(env, key, num, lang, client);
   if (typeof waitUntil === 'function') waitUntil(n); else await n;
   return json({ url: `https://wa.me/${p.wa}?text=${encodeURIComponent(waText(key, num, lang))}` });

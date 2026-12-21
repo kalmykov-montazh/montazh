@@ -150,6 +150,7 @@ const SERVICES = {
   kondicionery: 'https://kalmykovgroup.com/kondicionery/', // 16.12.2026: форма Антона (AIR-SERVICE), заявки КОН-N в его таблицу и бот; раньше — прямой wa.me с «Kalmykov Group» в тексте
   legalizaciya: 'https://kalmykovgroup.com/perevod-deneg/', // 13.12.2026: форма Даниила, заявки ДЕН-N в его таблицу и бот
   perevod: 'https://kalmykovgroup.com/perevod-deneg/',
+  arenda: 'https://kalmykovgroup.com/p/arenda-wa', // 21.12.2026: аренда, Серж. Скрытая ссылка, только в личку, в рекламу не ставить
   upravlenie: 'https://kalmykovgroup.com/upravlenie/', // 13.12.2026: форма Сергея и Кристины, заявки УПР-N в их таблицу и бот
   razbor: WA('Здравствуйте! Нужен разбор договора'),
   bbva: 'https://kalmykovgroup.com/specialisty/', // 13.12.2026: BBVA снят с главной, код в каталоге

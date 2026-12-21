@@ -126,6 +126,20 @@ export const PARTNERS = {
       es: '¡Hola, Sergey! Me interesa la gestión de mi piso. Solicitud {num}',
     },
   },
+  // 21.12.2026: аренда — Серж (Сергей, Гандия/Валенсия, WhatsApp +34 643 25 62 58). 10 % с поселения, договорились устно, только аренда.
+  // СКРЫТЫЙ (hidden): на сайте, в каталоге и в рекламе его НЕТ и не ставим. Ссылку Евгений даёт людям сам в личку: kalmykovgroup.com/go/arenda?src=<сеть>.
+  // Прямой номер не светим: превью и роботы видят только страницу с окошком. Копия заявки — в BOT_KV zayavka:arenda:<номер>. Номер АР-N с 1. Бот: start=reg_arenda
+  arenda: {
+    prefix: 'АР', who: 'Сергей', topic: 'аренда жилья', hidden: true,
+    wa: '34643256258',
+    title: { ru: 'Аренда жилья в Валенсии и Гандии', ua: 'Оренда житла у Валенсії та Гандії' },
+    wat: {
+      ru: 'Здравствуйте, Сергей! Ищу жильё в аренду. Заявка {num}',
+      ua: 'Добрий день, Сергію! Шукаю житло в оренду. Заявка {num}',
+      en: 'Hello Sergey! I am looking for a place to rent. Request {num}',
+      es: '¡Hola, Sergey! Busco vivienda en alquiler. Solicitud {num}',
+    },
+  },
   // 05.12.2026: языковые школы (решение Евгения 30.11, контакты 05.12 — «Языковые школы — контакты для заявок по трём школам»).
   // Заявки через форму kalmykovgroup.com/shkoly/ (functions/p/shkola-zayavka.js): письмо школе «Alumno de Kalmykov Group» со студентом
   // в копии + строка в таблицу школы (Apps Script «Школы — заявки»); Españolé — Любе в WhatsApp. Номер ШК-N общий на все школы.
