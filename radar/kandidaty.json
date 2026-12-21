@@ -1,11 +1,11 @@
 {
- "obnovleno": "2026-12-21T19:05Z",
+ "obnovleno": "2026-12-21T19:06Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 20 свежих",
-  "RTVE: 4 подходящих из 41 свежих",
+  "EFE: 4 подходящих из 21 свежих",
+  "RTVE: 4 подходящих из 40 свежих",
   "El País: 0 подходящих из 8 свежих",
-  "El Mundo: 4 подходящих из 8 свежих",
+  "El Mundo: 5 подходящих из 9 свежих",
   "20minutos: 1 подходящих из 18 свежих",
   "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 2 свежих"
@@ -250,6 +250,26 @@
      "zagolovok": "PP y Vox alejan un pacto programático antes del día 23 tras cerrar su primer acuerdo con las Mesas de Congreso y Senado",
      "ssylka": "https://www.europapress.es/nacional/noticia-pp-vox-alejan-pacto-programatico-antes-dia-23-cerrar-primer-acuerdo-mesas-congreso-senado-20261221180457.html",
      "vremya": "2026-12-21T17:04Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Gestora del PSOE mantiene a Patxi López y a Juan Espadas como portavoces del Congreso y del Senado",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-21T19:05Z",
+   "poslednee": "2026-12-21T19:05Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La Gestora del PSOE mantiene a Patxi López y a Juan Espadas como portavoces del Congreso y del Senado",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
+     "vremya": "2026-12-21T19:05Z"
     }
    ]
   },
