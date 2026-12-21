@@ -1,28 +1,31 @@
 {
- "obnovleno": "2026-12-21T07:57Z",
+ "obnovleno": "2026-12-21T08:18Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 13 свежих",
-  "RTVE: 0 подходящих из 58 свежих",
-  "El País: 1 подходящих из 3 свежих",
-  "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 2 подходящих из 26 свежих",
-  "Europa Press: 1 подходящих из 2 свежих",
+  "EFE: 3 подходящих из 10 свежих",
+  "RTVE: 2 подходящих из 78 свежих",
+  "El País: 2 подходящих из 10 свежих",
+  "El Mundo: 0 подходящих из 8 свежих",
+  "20minutos: 3 подходящих из 26 свежих",
+  "Europa Press: 2 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Indulto a García Ortiz, en directo | El Gobierno en funciones indulta este lunes al ex fiscal general Álvaro García Ortiz",
-   "izdaniy": 2,
+   "tema": "El Gobierno concederá por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes",
+   "izdaniy": 3,
    "izdaniya": [
     "20minutos",
-    "EFE"
+    "EFE",
+    "El País"
    ],
    "pervoe": "2026-12-21T06:33Z",
-   "poslednee": "2026-12-21T06:55Z",
+   "poslednee": "2026-12-21T07:59Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMingFBVV95cUxOX3FDVVhTU0VLZkczajJDdFl1NFV3Q0o5QXJEY2dfZkdjYWc1Z25pTWVmV21Bb1FEQjQ4elVkdWxsYktuV3puVmNYeXpOUERiU3lvaW95eXhUTW9MaEM3VDNpZkZacW9GS3FfMnByTnBhMHk5VVRONWxENDRfdjhFcmxiZXBnUDZTZ3kxQjVmano3SDNDMG5GQVl2al9Zdw?oc=5",
-    "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html"
+    "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
+    "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
+    "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html"
    ],
    "zametki": [
     {
@@ -36,6 +39,86 @@
      "zagolovok": "Indulto a García Ortiz, en directo | El Gobierno en funciones indulta este lunes al ex fiscal general Álvaro García Ortiz",
      "ssylka": "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
      "vremya": "2026-12-21T06:55Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno indultará hoy a García Ortiz \"por razones de justicia y equidad\" y el PP tacha de \"vergonzosa\" la decisión",
+     "ssylka": "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
+     "vremya": "2026-12-21T06:55Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El Gobierno concederá por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes",
+     "ssylka": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html",
+     "vremya": "2026-12-21T07:59Z"
+    }
+   ]
+  },
+  {
+   "tema": "Última hora política en España, en directo hoy: el indulto a García Ortiz eleva la confrontación entre el Gobierno en funciones y el PP - RTVE.es",
+   "izdaniy": 2,
+   "izdaniya": [
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-21T06:43Z",
+   "poslednee": "2026-12-21T07:24Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-consejo-ministros-indulto-garcia-ortiz-negociaciones-pp-vox-20261221074306.html",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0FqQ3d3LTI4eWRKNFgtVTJfNEFsUGZQOUZPUW5BSi11bEdSSnE5Z0FQUTRlWVZ1TTViYlIxX0I5SDZnSDBJUFVEOXhxYU50R2VXYWxORGxpbXl1QUFkMVB4YXdocUZDOXNrb0F2MjFCeDkyZWZjUG92V1VxM0lkMndJTHVFNF83Wm5ka1FxZHNwejVyRFR4eXhoU1otUHNYU3dyMQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Última hora de la actualidad política, en directo: Consejo de Ministros, indulto a García Ortiz y negociaciones PP-Vox",
+     "ssylka": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-consejo-ministros-indulto-garcia-ortiz-negociaciones-pp-vox-20261221074306.html",
+     "vremya": "2026-12-21T06:43Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Última hora política en España, en directo hoy: el indulto a García Ortiz eleva la confrontación entre el Gobierno en funciones y el PP - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0FqQ3d3LTI4eWRKNFgtVTJfNEFsUGZQOUZPUW5BSi11bEdSSnE5Z0FQUTRlWVZ1TTViYlIxX0I5SDZnSDBJUFVEOXhxYU50R2VXYWxORGxpbXl1QUFkMVB4YXdocUZDOXNrb0F2MjFCeDkyZWZjUG92V1VxM0lkMndJTHVFNF83Wm5ka1FxZHNwejVyRFR4eXhoU1otUHNYU3dyMQ?oc=5",
+     "vremya": "2026-12-21T07:24Z"
+    }
+   ]
+  },
+  {
+   "tema": "Seisdedos, experto en ciberseguridad: \"Los malos están ayudándose de la IA para aprovechar vulnerabilidades\" - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-21T08:03Z",
+   "poslednee": "2026-12-21T08:03Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUS0wVDgtOGtybTRndVRYRHVvcGxQcTlHbWJCNy16OWhLSmpadkJ6Z25OVjRSUEhpUlN3QXZrV0Fnbk1UYlpMUXRzaVQwRjNIbld4X0Nlb0NrRzY4QUtfTk1xWFdaYkVkRE9rNlpHVzdYVkZYTm1iSXBMVFdjbjNEM3dlLTdzM3pHNVNnRG9EcENndnZFenNDNA?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Seisdedos, experto en ciberseguridad: \"Los malos están ayudándose de la IA para aprovechar vulnerabilidades\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUS0wVDgtOGtybTRndVRYRHVvcGxQcTlHbWJCNy16OWhLSmpadkJ6Z25OVjRSUEhpUlN3QXZrV0Fnbk1UYlpMUXRzaVQwRjNIbld4X0Nlb0NrRzY4QUtfTk1xWFdaYkVkRE9rNlpHVzdYVkZYTm1iSXBMVFdjbjNEM3dlLTdzM3pHNVNnRG9EcENndnZFenNDNA?oc=5",
+     "vremya": "2026-12-21T08:03Z"
+    }
+   ]
+  },
+  {
+   "tema": "Trump asegura que las elecciones en EEUU \"están amañadas\" tras el informe sobre posible fraude",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-21T07:59Z",
+   "poslednee": "2026-12-21T07:59Z",
+   "ssylki": [
+    "https://www.europapress.es/internacional/noticia-trump-asegura-elecciones-eeuu-estan-amanadas-informe-posible-fraude-20261221085911.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Trump asegura que las elecciones en EEUU \"están amañadas\" tras el informe sobre posible fraude",
+     "ssylka": "https://www.europapress.es/internacional/noticia-trump-asegura-elecciones-eeuu-estan-amanadas-informe-posible-fraude-20261221085911.html",
+     "vremya": "2026-12-21T07:59Z"
     }
    ]
   },
@@ -116,26 +199,6 @@
      "zagolovok": "Más de la mitad de los contratos firmados desde que hay topes al alquiler incumplen la ley",
      "ssylka": "https://elpais.com/espana/catalunya/2026-12-21/mas-de-la-mitad-de-los-contratos-firmados-desde-que-hay-topes-al-alquiler-incumplen-la-ley.html",
      "vremya": "2026-12-21T07:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Última hora de la actualidad política, en directo: Consejo de Ministros, indulto a García Ortiz y negociaciones PP-Vox",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-21T06:43Z",
-   "poslednee": "2026-12-21T06:43Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-consejo-ministros-indulto-garcia-ortiz-negociaciones-pp-vox-20261221074306.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Última hora de la actualidad política, en directo: Consejo de Ministros, indulto a García Ortiz y negociaciones PP-Vox",
-     "ssylka": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-consejo-ministros-indulto-garcia-ortiz-negociaciones-pp-vox-20261221074306.html",
-     "vremya": "2026-12-21T06:43Z"
     }
    ]
   }
