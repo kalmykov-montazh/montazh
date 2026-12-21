@@ -73,7 +73,7 @@
 2026-12-18 | https://kalmykovgroup.com/es/guias/mudarse-a-espana-2027-lista-paso-a-paso | 19.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/polezno/vremennaya-zashchita-v-ispanii-gde-podat-2026 | 18.12
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/vremennaya-zashchita-v-ispanii-gde-podat-2026 | 19.12 уже в индексе
-2026-12-18 | https://kalmykovgroup.com/polezno/kak-vykladyvat-roliki-vo-vse-sotsseti-blotato | 
+2026-12-18 | https://kalmykovgroup.com/polezno/kak-vykladyvat-roliki-vo-vse-sotsseti-blotato | 21.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/kak-vykladyvat-roliki-vo-vse-sotsseti-blotato | 
 2026-12-18 | https://kalmykovgroup.com/polezno/bazovyy-schet-v-banke-ispanii-3-evro | 18.12
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/bazovyy-schet-v-banke-ispanii-3-evro | 18.12
@@ -97,7 +97,7 @@
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/arenda-kvartiry-v-ispanii-polnyy-gayd | 
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/ukrainskie-prava-v-ispanii-kogda-menyat | 
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/zalog-i-propiska-pri-vyezde | 
-2026-12-18 | https://kalmykovgroup.com/kalkulyator/rastamozhka/ | 
+2026-12-18 | https://kalmykovgroup.com/kalkulyator/rastamozhka/ | 21.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/shkoly/espanole/ | 
 2026-12-18 | https://kalmykovgroup.com/shkoly/euroace/ | 
 2026-12-18 | https://kalmykovgroup.com/kalkulyator/svet/ua | 
@@ -128,19 +128,19 @@
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/skolko-deneg-nuzhno-chtoby-zaehat-v-kvartiru-valensiya | 
 2026-12-19 | https://kalmykovgroup.com/en/guides/landlord-keeping-deposit-until-deregistered-spain | 19.12 уже в индексе
 2026-12-19 | https://kalmykovgroup.com/es/guias/devolucion-fianza-alquiler-baja-padron | 19.12 уже в индексе
-2026-12-19 | https://kalmykovgroup.com/polezno/vnzh-posle-zashchity-bez-kontrakta | 
-2026-12-19 | https://kalmykovgroup.com/polezno/ua/vnzh-posle-zashchity-bez-kontrakta | 
-2026-12-20 | https://kalmykovgroup.com/polezno/ua/mozhet-li-hozyain-voyti-v-kvartiru-bez-razresheniya | 
-2026-12-20 | https://kalmykovgroup.com/en/guides/can-landlord-enter-rented-apartment-without-permission-spain | 
-2026-12-20 | https://kalmykovgroup.com/es/guias/puede-el-propietario-entrar-en-el-piso-alquilado-sin-permiso | 
-2026-12-20 | https://kalmykovgroup.com/polezno/marshrut-na-mashine-iz-valensii-na-7-dney | 
-2026-12-20 | https://kalmykovgroup.com/polezno/ua/marshrut-na-mashine-iz-valensii-na-7-dney | 
-2026-12-20 | https://kalmykovgroup.com/en/guides/spain-road-trip-itinerary-from-valencia | 
-2026-12-20 | https://kalmykovgroup.com/es/guias/ruta-en-coche-desde-valencia-7-dias | 
+2026-12-19 | https://kalmykovgroup.com/polezno/vnzh-posle-zashchity-bez-kontrakta | 21.12 уже в индексе
+2026-12-19 | https://kalmykovgroup.com/polezno/ua/vnzh-posle-zashchity-bez-kontrakta | 21.12 уже в индексе
+2026-12-20 | https://kalmykovgroup.com/polezno/ua/mozhet-li-hozyain-voyti-v-kvartiru-bez-razresheniya | 21.12 уже в индексе
+2026-12-20 | https://kalmykovgroup.com/en/guides/can-landlord-enter-rented-apartment-without-permission-spain | 21.12 уже в индексе
+2026-12-20 | https://kalmykovgroup.com/es/guias/puede-el-propietario-entrar-en-el-piso-alquilado-sin-permiso | 21.12 уже в индексе
+2026-12-20 | https://kalmykovgroup.com/polezno/marshrut-na-mashine-iz-valensii-na-7-dney | 21.12 уже в индексе
+2026-12-20 | https://kalmykovgroup.com/polezno/ua/marshrut-na-mashine-iz-valensii-na-7-dney | 21.12 уже в индексе
+2026-12-20 | https://kalmykovgroup.com/en/guides/spain-road-trip-itinerary-from-valencia | 21.12 уже в индексе
+2026-12-20 | https://kalmykovgroup.com/es/guias/ruta-en-coche-desde-valencia-7-dias | 21.12 уже в индексе
 2026-12-20 | https://obmen-gagarina.site/korysne/poyizdka-do-rymu-z-kharkova | 
 2026-12-20 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-rymu-z-kharkova | 
 2026-12-21 | https://kalmykovgroup.com/polezno/arraigo-v-ispanii-2027-vnzh-po-osedlosti | 21.12 запрошено
-2026-12-21 | https://kalmykovgroup.com/polezno/ua/arraigo-v-ispanii-2027-vnzh-po-osedlosti | 
+2026-12-21 | https://kalmykovgroup.com/polezno/ua/arraigo-v-ispanii-2027-vnzh-po-osedlosti | 21.12 уже в индексе
 2026-12-21 | https://kalmykovgroup.com/polezno/vremennaya-zashchita-v-ispanii-gde-podat-2026 | 21.12 запрошено
 2026-12-21 | https://kalmykovgroup.com/polezno/ua/vremennaya-zashchita-v-ispanii-gde-podat-2026 | 21.12 запрошено
 2026-12-21 | https://kalmykovgroup.com/polezno/vremennaya-zashchita-v-ispanii-chto-dalshe-varianty-vnzh | 21.12 запрошено
@@ -148,13 +148,13 @@
 2026-12-21 | https://kalmykovgroup.com/gaidy/vnzh-posle-vremennoy-zashchity | 21.12 запрошено
 2026-12-21 | https://kalmykovgroup.com/gaidy/vnzh-posle-vremennoy-zashchity-ua | 21.12 запрошено
 2026-12-21 | https://kalmykovgroup.com/es/guias/arraigo-2027-tipos-requisitos | 21.12 запрошено
-2026-12-21 | https://kalmykovgroup.com/en/guides/arraigo-spain-2027-residence-permit | 
-2026-12-21 | https://kalmykovgroup.com/en/guides/basic-bank-account-spain | 
-2026-12-21 | https://kalmykovgroup.com/es/guias/cuenta-de-pago-basica-espana | 
+2026-12-21 | https://kalmykovgroup.com/en/guides/arraigo-spain-2027-residence-permit | 21.12 уже в индексе
+2026-12-21 | https://kalmykovgroup.com/en/guides/basic-bank-account-spain | 21.12 уже в индексе
+2026-12-21 | https://kalmykovgroup.com/es/guias/cuenta-de-pago-basica-espana | 21.12 уже в индексе
 2026-12-21 | https://kalmykovgroup.com/es/guias/como-va-lo-mio-nacionalidad-dehu | 
 2026-12-21 | https://kalmykovgroup.com/polezno/pereoformit-svet-na-sebya-v-semnoy-kvartire | 
 2026-12-21 | https://kalmykovgroup.com/polezno/ua/pereoformit-svet-na-sebya-v-semnoy-kvartire | 
 2026-12-21 | https://kalmykovgroup.com/en/guides/change-electricity-contract-name-spain-rental | 
 2026-12-21 | https://kalmykovgroup.com/es/guias/cambiar-titular-luz-piso-alquiler | 
-2026-12-21 | https://kalmykovgroup.com/polezno/arraigo-dlya-ukraintsev-posle-vremennoy-zashchity | 
-2026-12-21 | https://kalmykovgroup.com/polezno/ua/arraigo-dlya-ukraintsev-posle-vremennoy-zashchity | 
+2026-12-21 | https://kalmykovgroup.com/polezno/arraigo-dlya-ukraintsev-posle-vremennoy-zashchity | 21.12 запрошено
+2026-12-21 | https://kalmykovgroup.com/polezno/ua/arraigo-dlya-ukraintsev-posle-vremennoy-zashchity | 21.12 запрошено
