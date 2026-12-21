@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-21T21:27Z",
+ "obnovleno": "2026-12-21T21:47Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 13 свежих",
-  "RTVE: 2 подходящих из 97 свежих",
-  "El País: 2 подходящих из 9 свежих",
+  "EFE: 1 подходящих из 14 свежих",
+  "RTVE: 1 подходящих из 66 свежих",
+  "El País: 2 подходящих из 7 свежих",
   "El Mundo: 4 подходящих из 13 свежих",
-  "20minutos: 3 подходящих из 15 свежих",
-  "Europa Press: 2 подходящих из 2 свежих",
+  "20minutos: 1 подходящих из 15 свежих",
+  "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -121,42 +121,6 @@
    ]
   },
   {
-   "tema": "El PP y Vox pactan conceder rango de ley a la \"prioridad nacional\" en vivienda en Castilla y León",
-   "izdaniy": 3,
-   "izdaniya": [
-    "El Mundo",
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-21T15:34Z",
-   "poslednee": "2026-12-21T17:25Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-21/pp-y-vox-acuerdan-por-primera-vez-en-castilla-y-leon-una-ley-de-vivienda-con-ayudas-que-incorpora-la-prioridad-nacional.html",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFFRSzNtakdrSjdHMmRnWko1Wlk5ZGlUdUhjTVdiVThJd2JtR05DZjUxVWZ0V0JEOW9HcXJ4NDRTMTU2Y0VlRm5yUDZBZGh3VDZ1bW56MDQ5WGN5LVo1UDhPNTNpNVdBVkxIMWdYNWNQSWlnbDZaSGlSWUZPNzdWOHpVdzVfaHQxTDdpYTE5bmRHazNNSUkzSXk3dzRjMmpreDRnRjEwYUwzS2RSLWhuX3JB?oc=5",
-    "https://www.elmundo.es/espana/2026/12/21/6b29527bfc6c831d548b4592.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "PP y Vox acuerdan por primera vez en Castilla y León una ley de Vivienda con ayudas que incorpora la “prioridad nacional”",
-     "ssylka": "https://elpais.com/espana/2026-12-21/pp-y-vox-acuerdan-por-primera-vez-en-castilla-y-leon-una-ley-de-vivienda-con-ayudas-que-incorpora-la-prioridad-nacional.html",
-     "vremya": "2026-12-21T15:34Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "PP y Vox poponen aplicar por ley la \"prioridad nacional\" para acceder a vivienda pública en Castilla y León - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFFRSzNtakdrSjdHMmRnWko1Wlk5ZGlUdUhjTVdiVThJd2JtR05DZjUxVWZ0V0JEOW9HcXJ4NDRTMTU2Y0VlRm5yUDZBZGh3VDZ1bW56MDQ5WGN5LVo1UDhPNTNpNVdBVkxIMWdYNWNQSWlnbDZaSGlSWUZPNzdWOHpVdzVfaHQxTDdpYTE5bmRHazNNSUkzSXk3dzRjMmpreDRnRjEwYUwzS2RSLWhuX3JB?oc=5",
-     "vremya": "2026-12-21T17:16Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El PP y Vox pactan conceder rango de ley a la \"prioridad nacional\" en vivienda en Castilla y León",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b29527bfc6c831d548b4592.html",
-     "vremya": "2026-12-21T17:25Z"
-    }
-   ]
-  },
-  {
    "tema": "Amplían la alerta por semillas tóxicas en pimienta, ahora a sazonadores repartidos por toda España",
    "izdaniy": 2,
    "izdaniya": [
@@ -181,41 +145,6 @@
      "zagolovok": "Amplían la alerta por semillas tóxicas en pimienta, ahora a sazonadores repartidos por toda España",
      "ssylka": "https://www.20minutos.es/salud/consumo-amplia-nuevo-alerta-por-semillas-toxicas-pimienta-ahora-sazonadores-repartidos-por-toda-espana_7076433_0.html",
      "vremya": "2026-12-21T20:28Z"
-    }
-   ]
-  },
-  {
-   "tema": "Patxi López seguirá siendo portavoz del PSOE en el Congreso y Armengol estará en la Mesa - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-21T15:30Z",
-   "poslednee": "2026-12-21T19:29Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdnM5REw0NnYxcldlQjJDVWpLaEJnWFJyN1U3RVJEazlPb0pKOEh5SE12bGVlSHRLWTR5bWhkVHNudWI4ZGpMNFIyQi1Kd0d1SGdYV01ESkpEZEQ0Yk1wSS16UG5HeEFDSWhhZHFrZ2lldS1WQ2hOY3laTnJEamEwQkh4UTdjS2xIOEhaX3M1aTF3TTNrVlE?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN21QMG5LUGg4bGRrVVI4MDJWWmtZVWFTZGFSV2lYV1ZSRjVIY2FyZzVTWlczNmc2NG5SQ09iMFFQWVBaSF9SU3ktQTF5OHp6RkI5RjhQeFZOYXlDZ3c4QUduSjdmMUg0LTJxLWVSNDY0LXE1ZGEtUDd6TnF3c0dld1c4aw?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE44SEttaDlUaXNndTR5dkxQdzZUaWRUdnJJS1JHelA2VlZ5UGhsVHNuaHhiVjhuTXA3ejhwejRNNmJ1YlJKc3NKV2RNUnhVWUhXVDNVMWpEQTd2OW5wempEbVNVcmZXMVdsdnliM2pDQkozcEY1MDF4Sg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El PP y Vox acuerdan que los 'populares' presidan el Congreso y el Senado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdnM5REw0NnYxcldlQjJDVWpLaEJnWFJyN1U3RVJEazlPb0pKOEh5SE12bGVlSHRLWTR5bWhkVHNudWI4ZGpMNFIyQi1Kd0d1SGdYV01ESkpEZEQ0Yk1wSS16UG5HeEFDSWhhZHFrZ2lldS1WQ2hOY3laTnJEamEwQkh4UTdjS2xIOEhaX3M1aTF3TTNrVlE?oc=5",
-     "vremya": "2026-12-21T15:30Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El PP y Vox acuerdan que el Congreso y el Senado estén presididos por los populares - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN21QMG5LUGg4bGRrVVI4MDJWWmtZVWFTZGFSV2lYV1ZSRjVIY2FyZzVTWlczNmc2NG5SQ09iMFFQWVBaSF9SU3ktQTF5OHp6RkI5RjhQeFZOYXlDZ3c4QUduSjdmMUg0LTJxLWVSNDY0LXE1ZGEtUDd6TnF3c0dld1c4aw?oc=5",
-     "vremya": "2026-12-21T18:45Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Patxi López seguirá siendo portavoz del PSOE en el Congreso y Armengol estará en la Mesa - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44SEttaDlUaXNndTR5dkxQdzZUaWRUdnJJS1JHelA2VlZ5UGhsVHNuaHhiVjhuTXA3ejhwejRNNmJ1YlJKc3NKV2RNUnhVWUhXVDNVMWpEQTd2OW5wempEbVNVcmZXMVdsdnliM2pDQkozcEY1MDF4Sg?oc=5",
-     "vremya": "2026-12-21T19:29Z"
     }
    ]
   },
@@ -255,30 +184,30 @@
    ]
   },
   {
-   "tema": "El Gobierno indulta al ex fiscal general del Estado Álvaro García Ortiz por \"justicia y equidad\" - RTVE.es",
+   "tema": "El PP y Vox pactan conceder rango de ley a la \"prioridad nacional\" en vivienda en Castilla y León",
    "izdaniy": 2,
    "izdaniya": [
-    "El País",
+    "El Mundo",
     "RTVE"
    ],
-   "pervoe": "2026-12-21T15:42Z",
-   "poslednee": "2026-12-21T18:13Z",
+   "pervoe": "2026-12-21T17:16Z",
+   "poslednee": "2026-12-21T17:25Z",
    "ssylki": [
-    "https://elpais.com/espana/2026-12-21/los-cuatro-indultados-por-el-gobierno-de-garcia-ortiz-a-un-exalcalde-condenado-por-adjudicar-a-dedo-la-compra-de-sidra-en-las-fiestas-locales.html",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSE50bUR4YlZ3ZU93NWloY0dVSklTQ2RwYWdpOUhvdnpHVWJnSVU0T3NFdUZDcUxpeHRIMG1HTWtaUDhjay02bnhnWXdBQnM4NGJxUldwbnZoalYxZWhRZjNiM2pOeGtxOHoxVGlseXRTRlhqeVlVRlNoUGxwQU54ZFJQTjBOLWJYRVlWQ1hSTFhrWnhqc3c3YVotOWNwR2hDNDNHNlR0TUtla0k1RHNGb3FCeGY?oc=5"
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFFRSzNtakdrSjdHMmRnWko1Wlk5ZGlUdUhjTVdiVThJd2JtR05DZjUxVWZ0V0JEOW9HcXJ4NDRTMTU2Y0VlRm5yUDZBZGh3VDZ1bW56MDQ5WGN5LVo1UDhPNTNpNVdBVkxIMWdYNWNQSWlnbDZaSGlSWUZPNzdWOHpVdzVfaHQxTDdpYTE5bmRHazNNSUkzSXk3dzRjMmpreDRnRjEwYUwzS2RSLWhuX3JB?oc=5",
+    "https://www.elmundo.es/espana/2026/12/21/6b29527bfc6c831d548b4592.html"
    ],
    "zametki": [
     {
-     "izd": "El País",
-     "zagolovok": "Los cuatro indultados por el Gobierno: de García Ortiz a un exalcalde condenado por adjudicar a dedo la compra de sidra en las fiestas locales",
-     "ssylka": "https://elpais.com/espana/2026-12-21/los-cuatro-indultados-por-el-gobierno-de-garcia-ortiz-a-un-exalcalde-condenado-por-adjudicar-a-dedo-la-compra-de-sidra-en-las-fiestas-locales.html",
-     "vremya": "2026-12-21T15:42Z"
+     "izd": "RTVE",
+     "zagolovok": "PP y Vox poponen aplicar por ley la \"prioridad nacional\" para acceder a vivienda pública en Castilla y León - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFFRSzNtakdrSjdHMmRnWko1Wlk5ZGlUdUhjTVdiVThJd2JtR05DZjUxVWZ0V0JEOW9HcXJ4NDRTMTU2Y0VlRm5yUDZBZGh3VDZ1bW56MDQ5WGN5LVo1UDhPNTNpNVdBVkxIMWdYNWNQSWlnbDZaSGlSWUZPNzdWOHpVdzVfaHQxTDdpYTE5bmRHazNNSUkzSXk3dzRjMmpreDRnRjEwYUwzS2RSLWhuX3JB?oc=5",
+     "vremya": "2026-12-21T17:16Z"
     },
     {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno indulta al ex fiscal general del Estado Álvaro García Ortiz por \"justicia y equidad\" - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSE50bUR4YlZ3ZU93NWloY0dVSklTQ2RwYWdpOUhvdnpHVWJnSVU0T3NFdUZDcUxpeHRIMG1HTWtaUDhjay02bnhnWXdBQnM4NGJxUldwbnZoalYxZWhRZjNiM2pOeGtxOHoxVGlseXRTRlhqeVlVRlNoUGxwQU54ZFJQTjBOLWJYRVlWQ1hSTFhrWnhqc3c3YVotOWNwR2hDNDNHNlR0TUtla0k1RHNGb3FCeGY?oc=5",
-     "vremya": "2026-12-21T18:13Z"
+     "izd": "El Mundo",
+     "zagolovok": "El PP y Vox pactan conceder rango de ley a la \"prioridad nacional\" en vivienda en Castilla y León",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b29527bfc6c831d548b4592.html",
+     "vremya": "2026-12-21T17:25Z"
     }
    ]
   },
@@ -391,6 +320,33 @@
    ]
   },
   {
+   "tema": "Patxi López seguirá siendo portavoz del PSOE en el Congreso y Armengol estará en la Mesa - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-21T18:45Z",
+   "poslednee": "2026-12-21T19:29Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN21QMG5LUGg4bGRrVVI4MDJWWmtZVWFTZGFSV2lYV1ZSRjVIY2FyZzVTWlczNmc2NG5SQ09iMFFQWVBaSF9SU3ktQTF5OHp6RkI5RjhQeFZOYXlDZ3c4QUduSjdmMUg0LTJxLWVSNDY0LXE1ZGEtUDd6TnF3c0dld1c4aw?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE44SEttaDlUaXNndTR5dkxQdzZUaWRUdnJJS1JHelA2VlZ5UGhsVHNuaHhiVjhuTXA3ejhwejRNNmJ1YlJKc3NKV2RNUnhVWUhXVDNVMWpEQTd2OW5wempEbVNVcmZXMVdsdnliM2pDQkozcEY1MDF4Sg?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El PP y Vox acuerdan que el Congreso y el Senado estén presididos por los populares - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN21QMG5LUGg4bGRrVVI4MDJWWmtZVWFTZGFSV2lYV1ZSRjVIY2FyZzVTWlczNmc2NG5SQ09iMFFQWVBaSF9SU3ktQTF5OHp6RkI5RjhQeFZOYXlDZ3c4QUduSjdmMUg0LTJxLWVSNDY0LXE1ZGEtUDd6TnF3c0dld1c4aw?oc=5",
+     "vremya": "2026-12-21T18:45Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Patxi López seguirá siendo portavoz del PSOE en el Congreso y Armengol estará en la Mesa - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44SEttaDlUaXNndTR5dkxQdzZUaWRUdnJJS1JHelA2VlZ5UGhsVHNuaHhiVjhuTXA3ejhwejRNNmJ1YlJKc3NKV2RNUnhVWUhXVDNVMWpEQTd2OW5wempEbVNVcmZXMVdsdnliM2pDQkozcEY1MDF4Sg?oc=5",
+     "vremya": "2026-12-21T19:29Z"
+    }
+   ]
+  },
+  {
    "tema": "España supera el medio millón de migrantes con residencia por arraigo tras crecer un 36,6% este año",
    "izdaniy": 1,
    "izdaniya": [
@@ -447,6 +403,26 @@
      "zagolovok": "Cinco Continentes - Israel cae en la inestabilidad tras las elecciones - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb0hzWm1RZEE4bnlaNVFnWkZVTVFFamtJdlljVUtLdzBwNzRNeEFUY1RCN19XbXFMeXdudW52RGE1SGw4aHh6YnNuZEJsYktEWXpmdmVZTkhqbDJ3UHkyWWFfSGNOYUZXdVNlYVJSTTBLWWRMTkMtVVBFTWlXdVBfenNTOGREdS1FdDhIT0FkQnBSdFhDdVVFc3JJcGRjTVNBampKUGQxN2NsZ3ZCU3BaaWd1M2dTLTdVUEE?oc=5",
      "vremya": "2026-12-21T18:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno indulta al ex fiscal general del Estado Álvaro García Ortiz por \"justicia y equidad\" - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-21T18:13Z",
+   "poslednee": "2026-12-21T18:13Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSE50bUR4YlZ3ZU93NWloY0dVSklTQ2RwYWdpOUhvdnpHVWJnSVU0T3NFdUZDcUxpeHRIMG1HTWtaUDhjay02bnhnWXdBQnM4NGJxUldwbnZoalYxZWhRZjNiM2pOeGtxOHoxVGlseXRTRlhqeVlVRlNoUGxwQU54ZFJQTjBOLWJYRVlWQ1hSTFhrWnhqc3c3YVotOWNwR2hDNDNHNlR0TUtla0k1RHNGb3FCeGY?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno indulta al ex fiscal general del Estado Álvaro García Ortiz por \"justicia y equidad\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSE50bUR4YlZ3ZU93NWloY0dVSklTQ2RwYWdpOUhvdnpHVWJnSVU0T3NFdUZDcUxpeHRIMG1HTWtaUDhjay02bnhnWXdBQnM4NGJxUldwbnZoalYxZWhRZjNiM2pOeGtxOHoxVGlseXRTRlhqeVlVRlNoUGxwQU54ZFJQTjBOLWJYRVlWQ1hSTFhrWnhqc3c3YVotOWNwR2hDNDNHNlR0TUtla0k1RHNGb3FCeGY?oc=5",
+     "vremya": "2026-12-21T18:13Z"
     }
    ]
   },
@@ -647,26 +623,6 @@
      "zagolovok": "RTVE defiende que su batalla con Hacienda por el IVA es anterior a la gestión actual",
      "ssylka": "https://www.20minutos.es/comunicacion/rtve-defiende-que-su-batalla-con-hacienda-por-iva-es-anterior-actual-gestion-corporacion-se-remonta-2015_7076304_0.html",
      "vremya": "2026-12-21T15:52Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno termina de aprobar el nuevo mapa concesional de autobuses la víspera de que lo desafíe una línea Sevilla-Ámsterdam",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-21T15:45Z",
-   "poslednee": "2026-12-21T15:45Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/gobierno-termina-aprobar-nuevo-mapa-concesional-autobuses-vispera-que-desafie-una-linea-sevilla-amsterdam_7076227_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno termina de aprobar el nuevo mapa concesional de autobuses la víspera de que lo desafíe una línea Sevilla-Ámsterdam",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-termina-aprobar-nuevo-mapa-concesional-autobuses-vispera-que-desafie-una-linea-sevilla-amsterdam_7076227_0.html",
-     "vremya": "2026-12-21T15:45Z"
     }
    ]
   }
