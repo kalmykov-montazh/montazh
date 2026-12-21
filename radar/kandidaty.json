@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-21T12:20Z",
+ "obnovleno": "2026-12-21T12:41Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 8 подходящих из 21 свежих",
-  "RTVE: 6 подходящих из 96 свежих",
-  "El País: 5 подходящих из 19 свежих",
-  "El Mundo: 7 подходящих из 15 свежих",
-  "20minutos: 9 подходящих из 34 свежих",
-  "Europa Press: 0 подходящих из 9 свежих",
+  "EFE: 8 подходящих из 22 свежих",
+  "RTVE: 7 подходящих из 99 свежих",
+  "El País: 4 подходящих из 20 свежих",
+  "El Mundo: 9 подходящих из 15 свежих",
+  "20minutos: 8 подходящих из 40 свежих",
+  "Europa Press: 4 подходящих из 10 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "El Gobierno prorroga el triple escudo a familias y empresas que PP y Vox deberán convalidar",
+   "tema": "El Gobierno en funciones celebrará otro Consejo de Ministros a principios de enero",
    "izdaniy": 7,
    "izdaniya": [
     "20minutos",
@@ -23,24 +23,24 @@
     "Expansión",
     "RTVE"
    ],
-   "pervoe": "2026-12-21T06:33Z",
-   "poslednee": "2026-12-21T12:15Z",
+   "pervoe": "2026-12-21T06:43Z",
+   "poslednee": "2026-12-21T12:33Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxOX3FDVVhTU0VLZkczajJDdFl1NFV3Q0o5QXJEY2dfZkdjYWc1Z25pTWVmV21Bb1FEQjQ4elVkdWxsYktuV3puVmNYeXpOUERiU3lvaW95eXhUTW9MaEM3VDNpZkZacW9GS3FfMnByTnBhMHk5VVRONWxENDRfdjhFcmxiZXBnUDZTZ3kxQjVmano3SDNDMG5GQVl2al9Zdw?oc=5",
+    "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-consejo-ministros-indulto-garcia-ortiz-negociaciones-pp-vox-20261221074306.html",
     "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
     "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
     "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0FqQ3d3LTI4eWRKNFgtVTJfNEFsUGZQOUZPUW5BSi11bEdSSnE5Z0FQUTRlWVZ1TTViYlIxX0I5SDZnSDBJUFVEOXhxYU50R2VXYWxORGxpbXl1QUFkMVB4YXdocUZDOXNrb0F2MjFCeDkyZWZjUG92V1VxM0lkMndJTHVFNF83Wm5ka1FxZHNwejVyRFR4eXhoU1otUHNYU3dyMQ?oc=5",
     "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9KNnI0bkM5cmpWSlA0aWw1MUZBTXZqR0ZJTHVuX0xsSzJ3NmhIVkc4NF9TYW9GRlB5Q1RXMnM5emlTV0FiUm1jNnBBZ2s1aTdBLXBiME9aMEdrR1E0ellDYkNOUm5ZU216bG5WOVNPZEQ2UQ?oc=5",
-    "https://www.europapress.es/nacional/noticia-gobierno-ve-razones-justicia-equidad-indultar-garcia-ortiz-reduce-mes-inhabilitacion-20261221094825.html",
-    "https://www.20minutos.es/nacional/gobierno-indulta-garcia-ortiz-por-razones-justicia-equidad-pp-califica-vergonzosa-decision_7076031_0.html"
+    "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html"
    ],
    "zametki": [
     {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno indultará al ex fiscal general del Estado Álvaro García Ortiz - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX3FDVVhTU0VLZkczajJDdFl1NFV3Q0o5QXJEY2dfZkdjYWc1Z25pTWVmV21Bb1FEQjQ4elVkdWxsYktuV3puVmNYeXpOUERiU3lvaW95eXhUTW9MaEM3VDNpZkZacW9GS3FfMnByTnBhMHk5VVRONWxENDRfdjhFcmxiZXBnUDZTZ3kxQjVmano3SDNDMG5GQVl2al9Zdw?oc=5",
-     "vremya": "2026-12-21T06:33Z"
+     "izd": "Europa Press",
+     "zagolovok": "Última hora de la actualidad política, en directo: Consejo de Ministros, indulto a García Ortiz y negociaciones PP-Vox",
+     "ssylka": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-consejo-ministros-indulto-garcia-ortiz-negociaciones-pp-vox-20261221074306.html",
+     "vremya": "2026-12-21T06:43Z"
     },
     {
      "izd": "20minutos",
@@ -61,6 +61,12 @@
      "vremya": "2026-12-21T06:55Z"
     },
     {
+     "izd": "RTVE",
+     "zagolovok": "Última hora política en España, en directo hoy: el indulto a García Ortiz eleva la confrontación entre el Gobierno en funciones y el PP - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0FqQ3d3LTI4eWRKNFgtVTJfNEFsUGZQOUZPUW5BSi11bEdSSnE5Z0FQUTRlWVZ1TTViYlIxX0I5SDZnSDBJUFVEOXhxYU50R2VXYWxORGxpbXl1QUFkMVB4YXdocUZDOXNrb0F2MjFCeDkyZWZjUG92V1VxM0lkMndJTHVFNF83Wm5ka1FxZHNwejVyRFR4eXhoU1otUHNYU3dyMQ?oc=5",
+     "vremya": "2026-12-21T07:24Z"
+    },
+    {
      "izd": "El País",
      "zagolovok": "El Gobierno concederá por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes",
      "ssylka": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html",
@@ -71,6 +77,18 @@
      "zagolovok": "El Gobierno indultará hoy a García Ortiz «por razones de justicia y equidad» - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KNnI0bkM5cmpWSlA0aWw1MUZBTXZqR0ZJTHVuX0xsSzJ3NmhIVkc4NF9TYW9GRlB5Q1RXMnM5emlTV0FiUm1jNnBBZ2s1aTdBLXBiME9aMEdrR1E0ellDYkNOUm5ZU216bG5WOVNPZEQ2UQ?oc=5",
      "vremya": "2026-12-21T08:18Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El Consejo de Ministros concede el indulto parcial al maquinista del tren de Santiago en el que murieron 79 personas",
+     "ssylka": "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html",
+     "vremya": "2026-12-21T08:30Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "CONSEJO DE MINISTROS - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaUxtekFTQ2xVSkhMSkc5QzJLTzhmcmhZU3ZPZEE0dXlYLVptYW9mY2wweXVwcU9aY3Y1ZEZveTNEeWZLUkhPa2w4bFZPQ3g3MGQ4UU1WTVNaejlzdWstWHhNVnpxajZYNFI4LUdOckpYZkI0aTg4bTA4d2xtdVhkUTJ2V3JNQ0RK?oc=5",
+     "vremya": "2026-12-21T08:35Z"
     },
     {
      "izd": "Europa Press",
@@ -91,152 +109,6 @@
      "vremya": "2026-12-21T09:00Z"
     },
     {
-     "izd": "Europa Press",
-     "zagolovok": "González Amador recurrirá el indulto del Gobierno al ex fiscal general ante el Supremo",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-supremo-20261221100427.html",
-     "vremya": "2026-12-21T09:06Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Los argumentos del Gobierno para justificar el indulto al ex fiscal general: \"Su finalidad fue preservar el prestigio de la Fiscalía\"",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-justifica-indulto-garcia-ortiz-que-su-finalidad-fue-preservar-prestigio-fiscalia_7076038_0.html",
-     "vremya": "2026-12-21T09:10Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno justifica el indulto a García Ortiz en que \"su finalidad fue preservar el prestigio de la Fiscalía\"",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-justifica-indulto-garcia-ortiz-que-su-finalidad-fue-preservar-prestigio-fiscalia_7076038_0.html",
-     "vremya": "2026-12-21T09:10Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno justifica el indulto a García Ortiz en que \"su finalidad fue preservar el prestigio del Ministerio Fiscal\"",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-justifica-indulto-garcia-ortiz-que-su-finalidad-fue-preservar-prestigio-fiscalia_7076038_0.html",
-     "vremya": "2026-12-21T09:10Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Feijóo ve en el indulto a García Ortiz \"el desprecio\" de Sánchez a la Justicia: \"Mi Gobierno no indultará a corruptos\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-ve-indulto-garcia-ortiz-desprecio-sanchez-justicia-gobierno-no-indultara-corruptos-20261221111149.html",
-     "vremya": "2026-12-21T10:11Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Feijóo dice que el indulto a García Ortiz muestra el desprecio del Gobierno a la Justicia - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbW9EMkRzY01yeUdkR3RUSmJHMXJCUmxXUXRrd2hsaThkTmJIYjdQdTFTMVptRjFDSnF3dkFqdVhTMV9IdjgtOXJjVFVTX3lzUnZkWjkzRjFiMC1MNS1IVWEwX1BkdmRyMGhST3I5LU9Lc0c4TUZMZEpEN21uNzJFTXJLZw?oc=5",
-     "vremya": "2026-12-21T10:29Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Feijóo cree que el indulto al ex fiscal general \"abunda en el desprecio profundo del Gobierno a la Justicia\" - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOFVvT0xjeUxTWVlFVmFDUU55ZlFONktKUXlPUi1NYmRTSjByLWw0Q1Z2T2prclNjekR6TFd4LVZsRkVZeVdMWTRSalIybDFjUm5jQ2dCQW5Rel9GZExuMllRZ1I2dDNCNDEyTVRsazJjR0x1a29yaWdkcWx5V0F1eXVIalN4Vkt3cFJYa2c3Y2xwb0tsVVQycm9jSmcybnlPaS1iMHhn?oc=5",
-     "vremya": "2026-12-21T10:30Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "González Amador recurrirá el indulto del Gobierno al ex fiscal general ante el Supremo",
-     "ssylka": "https://www.20minutos.es/nacional/gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-ante-supremo_7076107_0.html",
-     "vremya": "2026-12-21T10:30Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Vox considera que el indulto a García Ortiz es \"una traición a España\" y cree que el próximo Gobierno tendrá que restablecer la confianza",
-     "ssylka": "https://www.20minutos.es/nacional/vox-considera-que-indulto-garcia-ortiz-es-una-traicion-espana-cree-que-proximo-gobierno-tendra-que-restablecer-confianza_7076104_0.html",
-     "vremya": "2026-12-21T11:08Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "Sánchez renueva un mes las ayudas por la guerra, amplía el escudo antiopas e indulta al ex fiscal general en su último Consejo de Ministros",
-     "ssylka": "https://www.expansion.com/economia/2026/12/21/sanchez-renueva-mes-ayudas-guerra-amplia-escudo-antiopas-e-indulta-ex-fiscal-general-ultimo-consejo-ministros.html",
-     "vremya": "2026-12-21T11:34Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno indulta al ex fiscal general del Estado Álvaro García Ortiz - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSE50bUR4YlZ3ZU93NWloY0dVSklTQ2RwYWdpOUhvdnpHVWJnSVU0T3NFdUZDcUxpeHRIMG1HTWtaUDhjay02bnhnWXdBQnM4NGJxUldwbnZoalYxZWhRZjNiM2pOeGtxOHoxVGlseXRTRlhqeVlVRlNoUGxwQU54ZFJQTjBOLWJYRVlWQ1hSTFhrWnhqc3c3YVotOWNwR2hDNDNHNlR0TUtla0k1RHNGb3FCeGY?oc=5",
-     "vremya": "2026-12-21T11:36Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El ex fiscal general: “Entiendo el indulto aprobado hoy por el Gobierno como una reparación simbólica a un fallo profundamente injusto”",
-     "ssylka": "https://elpais.com/espana/2026-12-21/el-ex-fiscal-general-entiendo-el-indulto-aprobado-hoy-por-el-gobierno-como-una-reparacion-simbolica-a-un-fallo-profundamente-injusto.html",
-     "vremya": "2026-12-21T11:38Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El Gobierno en funciones intenta blindar in extremis la financiación de RTVE y la Agencia Efe, pero quedará en manos del PP",
-     "ssylka": "https://elpais.com/comunicacion/2026-12-21/el-gobierno-en-funciones-intenta-blindar-in-extremis-la-financiacion-de-rtve-y-la-agencia-efe-pero-quedara-en-manos-del-pp.html",
-     "vremya": "2026-12-21T11:38Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Gobierno prorroga un año más el 'escudo antiopas' ante el actual contexto internacional",
-     "ssylka": "https://www.elmundo.es/economia/dinero-inversion/2026/12/21/6b2916a2e9cf4a07208b4583.html",
-     "vremya": "2026-12-21T12:10Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno indulta al ex fiscal general del Estado Álvaro García Ortiz por \"justicia y equidad\" - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSE50bUR4YlZ3ZU93NWloY0dVSklTQ2RwYWdpOUhvdnpHVWJnSVU0T3NFdUZDcUxpeHRIMG1HTWtaUDhjay02bnhnWXdBQnM4NGJxUldwbnZoalYxZWhRZjNiM2pOeGtxOHoxVGlseXRTRlhqeVlVRlNoUGxwQU54ZFJQTjBOLWJYRVlWQ1hSTFhrWnhqc3c3YVotOWNwR2hDNDNHNlR0TUtla0k1RHNGb3FCeGY?oc=5",
-     "vremya": "2026-12-21T12:12Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El Gobierno prorroga el triple escudo a familias y empresas que PP y Vox deberán convalidar",
-     "ssylka": "https://elpais.com/economia/2026-12-21/el-gobierno-prorroga-el-triple-escudo-a-familias-y-empresas-que-pp-y-vox-deberan-convalidar.html",
-     "vremya": "2026-12-21T12:15Z"
-    }
-   ]
-  },
-  {
-   "tema": "Última hora de la actualidad política, en directo | El Gobierno justifica el indulto a García Ortiz porque la condena “ha supuesto un daño reputacional y desproporcionado”",
-   "izdaniy": 6,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "El Mundo",
-    "El País",
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-21T06:43Z",
-   "poslednee": "2026-12-21T11:56Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-consejo-ministros-indulto-garcia-ortiz-negociaciones-pp-vox-20261221074306.html",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0FqQ3d3LTI4eWRKNFgtVTJfNEFsUGZQOUZPUW5BSi11bEdSSnE5Z0FQUTRlWVZ1TTViYlIxX0I5SDZnSDBJUFVEOXhxYU50R2VXYWxORGxpbXl1QUFkMVB4YXdocUZDOXNrb0F2MjFCeDkyZWZjUG92V1VxM0lkMndJTHVFNF83Wm5ka1FxZHNwejVyRFR4eXhoU1otUHNYU3dyMQ?oc=5",
-    "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaUxtekFTQ2xVSkhMSkc5QzJLTzhmcmhZU3ZPZEE0dXlYLVptYW9mY2wweXVwcU9aY3Y1ZEZveTNEeWZLUkhPa2w4bFZPQ3g3MGQ4UU1WTVNaejlzdWstWHhNVnpxajZYNFI4LUdOckpYZkI0aTg4bTA4d2xtdVhkUTJ2V3JNQ0RK?oc=5",
-    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONWtndDAtNjh0NjFVUkRhYzRPZkEzRFhRUE5kT1BtYl9zY21xV25oRVZMZEs3bVZEcVhYalEyY1RjZEFhY3dJeG5KV19rUXM1Qms2MW9XM0d6Y2o5RlNFdFFuazhTekhueENTUUpfOXMwUGtsb2ZQbmxGWWZPRGRDQVZCWkRLMDdKVGNNZS1TWnRMSUdabWM3cmZQYWlzWDd0aEdMbkdvX0NUSXFGT1k3VERxQUlRZXRIN3NmNnIxWWZ4YktPdzNEV0RpX19fSWZuMndvREdCSWQ3RXZNR1E?oc=5",
-    "https://www.20minutos.es/nacional/gobierno-indulta-maquinista-alvia-angrois-que-evitara-entrar-prision_7076025_0.html",
-    "https://www.20minutos.es/nacional/gobierno-indulta-maquinista-alvia-angrois-que-evitara-entrar-prision_7076025_0.html",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XdERVNnJpNG9Fa3dzTUFHRjA0bkZqWHoxUGY1ZXZNWEJaVGNtSTJBeWFMRzVULUdJengyT09HajBDVHBlR05sQ2lRNkxyMmQzYUFlRjFEdUZpbzNTNU1ubmtlVjBwc2d3ckwwR1N6WDkyMGpYN2F1NzloclM?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Última hora de la actualidad política, en directo: Consejo de Ministros, indulto a García Ortiz y negociaciones PP-Vox",
-     "ssylka": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-consejo-ministros-indulto-garcia-ortiz-negociaciones-pp-vox-20261221074306.html",
-     "vremya": "2026-12-21T06:43Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Última hora política en España, en directo hoy: el indulto a García Ortiz eleva la confrontación entre el Gobierno en funciones y el PP - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0FqQ3d3LTI4eWRKNFgtVTJfNEFsUGZQOUZPUW5BSi11bEdSSnE5Z0FQUTRlWVZ1TTViYlIxX0I5SDZnSDBJUFVEOXhxYU50R2VXYWxORGxpbXl1QUFkMVB4YXdocUZDOXNrb0F2MjFCeDkyZWZjUG92V1VxM0lkMndJTHVFNF83Wm5ka1FxZHNwejVyRFR4eXhoU1otUHNYU3dyMQ?oc=5",
-     "vremya": "2026-12-21T07:24Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El Consejo de Ministros concede el indulto parcial al maquinista del tren de Santiago en el que murieron 79 personas",
-     "ssylka": "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html",
-     "vremya": "2026-12-21T08:30Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "CONSEJO DE MINISTROS - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaUxtekFTQ2xVSkhMSkc5QzJLTzhmcmhZU3ZPZEE0dXlYLVptYW9mY2wweXVwcU9aY3Y1ZEZveTNEeWZLUkhPa2w4bFZPQ3g3MGQ4UU1WTVNaejlzdWstWHhNVnpxajZYNFI4LUdOckpYZkI0aTg4bTA4d2xtdVhkUTJ2V3JNQ0RK?oc=5",
-     "vremya": "2026-12-21T08:35Z"
-    },
-    {
      "izd": "RTVE",
      "zagolovok": "El Gobierno concede el indulto parcial al maquinista del tren siniestrado en Angrois y evita que entre en prisión - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONWtndDAtNjh0NjFVUkRhYzRPZkEzRFhRUE5kT1BtYl9zY21xV25oRVZMZEs3bVZEcVhYalEyY1RjZEFhY3dJeG5KV19rUXM1Qms2MW9XM0d6Y2o5RlNFdFFuazhTekhueENTUUpfOXMwUGtsb2ZQbmxGWWZPRGRDQVZCWkRLMDdKVGNNZS1TWnRMSUdabWM3cmZQYWlzWDd0aEdMbkdvX0NUSXFGT1k3VERxQUlRZXRIN3NmNnIxWWZ4YktPdzNEV0RpX19fSWZuMndvREdCSWQ3RXZNR1E?oc=5",
@@ -255,10 +127,34 @@
      "vremya": "2026-12-21T09:04Z"
     },
     {
+     "izd": "Europa Press",
+     "zagolovok": "González Amador recurrirá el indulto del Gobierno al ex fiscal general ante el Supremo",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-supremo-20261221100427.html",
+     "vremya": "2026-12-21T09:06Z"
+    },
+    {
      "izd": "RTVE",
      "zagolovok": "🔶El Consejo de Ministros concede el indulto parcial al maquinista del Alvia de Santiago, Francisco Garzón Amo, que fue condenado en 2023 a dos años y seis meses de cárcel como autor de 79 delitos de homicidio y 143 de lesiones, en todos los casos por i - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XdERVNnJpNG9Fa3dzTUFHRjA0bkZqWHoxUGY1ZXZNWEJaVGNtSTJBeWFMRzVULUdJengyT09HajBDVHBlR05sQ2lRNkxyMmQzYUFlRjFEdUZpbzNTNU1ubmtlVjBwc2d3ckwwR1N6WDkyMGpYN2F1NzloclM?oc=5",
      "vremya": "2026-12-21T09:09Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Los argumentos del Gobierno para justificar el indulto al ex fiscal general: \"Su finalidad fue preservar el prestigio de la Fiscalía\"",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-justifica-indulto-garcia-ortiz-que-su-finalidad-fue-preservar-prestigio-fiscalia_7076038_0.html",
+     "vremya": "2026-12-21T09:10Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno justifica el indulto a García Ortiz en que \"su finalidad fue preservar el prestigio de la Fiscalía\"",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-justifica-indulto-garcia-ortiz-que-su-finalidad-fue-preservar-prestigio-fiscalia_7076038_0.html",
+     "vremya": "2026-12-21T09:10Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno justifica el indulto a García Ortiz en que \"su finalidad fue preservar el prestigio del Ministerio Fiscal\"",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-justifica-indulto-garcia-ortiz-que-su-finalidad-fue-preservar-prestigio-fiscalia_7076038_0.html",
+     "vremya": "2026-12-21T09:10Z"
     },
     {
      "izd": "Europa Press",
@@ -297,6 +193,30 @@
      "vremya": "2026-12-21T09:54Z"
     },
     {
+     "izd": "Europa Press",
+     "zagolovok": "Feijóo ve en el indulto a García Ortiz \"el desprecio\" de Sánchez a la Justicia: \"Mi Gobierno no indultará a corruptos\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-ve-indulto-garcia-ortiz-desprecio-sanchez-justicia-gobierno-no-indultara-corruptos-20261221111149.html",
+     "vremya": "2026-12-21T10:11Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Feijóo dice que el indulto a García Ortiz muestra el desprecio del Gobierno a la Justicia - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbW9EMkRzY01yeUdkR3RUSmJHMXJCUmxXUXRrd2hsaThkTmJIYjdQdTFTMVptRjFDSnF3dkFqdVhTMV9IdjgtOXJjVFVTX3lzUnZkWjkzRjFiMC1MNS1IVWEwX1BkdmRyMGhST3I5LU9Lc0c4TUZMZEpEN21uNzJFTXJLZw?oc=5",
+     "vremya": "2026-12-21T10:29Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Feijóo cree que el indulto al ex fiscal general \"abunda en el desprecio profundo del Gobierno a la Justicia\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOFVvT0xjeUxTWVlFVmFDUU55ZlFONktKUXlPUi1NYmRTSjByLWw0Q1Z2T2prclNjekR6TFd4LVZsRkVZeVdMWTRSalIybDFjUm5jQ2dCQW5Rel9GZExuMllRZ1I2dDNCNDEyTVRsazJjR0x1a29yaWdkcWx5V0F1eXVIalN4Vkt3cFJYa2c3Y2xwb0tsVVQycm9jSmcybnlPaS1iMHhn?oc=5",
+     "vremya": "2026-12-21T10:30Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "González Amador recurrirá el indulto del Gobierno al ex fiscal general ante el Supremo",
+     "ssylka": "https://www.20minutos.es/nacional/gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-ante-supremo_7076107_0.html",
+     "vremya": "2026-12-21T10:30Z"
+    },
+    {
      "izd": "El Mundo",
      "zagolovok": "El Gobierno concederá hoy el indulto parcial al maquinista del accidente ferroviario de Angrois",
      "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b290364fdddff13378b457c.html",
@@ -307,6 +227,12 @@
      "zagolovok": "Consejo de Ministros y última hora política, en directo | Vídeo - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0FqQ3d3LTI4eWRKNFgtVTJfNEFsUGZQOUZPUW5BSi11bEdSSnE5Z0FQUTRlWVZ1TTViYlIxX0I5SDZnSDBJUFVEOXhxYU50R2VXYWxORGxpbXl1QUFkMVB4YXdocUZDOXNrb0F2MjFCeDkyZWZjUG92V1VxM0lkMndJTHVFNF83Wm5ka1FxZHNwejVyRFR4eXhoU1otUHNYU3dyMQ?oc=5",
      "vremya": "2026-12-21T11:02Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Vox considera que el indulto a García Ortiz es \"una traición a España\" y cree que el próximo Gobierno tendrá que restablecer la confianza",
+     "ssylka": "https://www.20minutos.es/nacional/vox-considera-que-indulto-garcia-ortiz-es-una-traicion-espana-cree-que-proximo-gobierno-tendra-que-restablecer-confianza_7076104_0.html",
+     "vremya": "2026-12-21T11:08Z"
     },
     {
      "izd": "El País",
@@ -327,10 +253,34 @@
      "vremya": "2026-12-21T11:26Z"
     },
     {
+     "izd": "Expansión",
+     "zagolovok": "Sánchez renueva un mes las ayudas por la guerra, amplía el escudo antiopas e indulta al ex fiscal general en su último Consejo de Ministros",
+     "ssylka": "https://www.expansion.com/economia/2026/12/21/sanchez-renueva-mes-ayudas-guerra-amplia-escudo-antiopas-e-indulta-ex-fiscal-general-ultimo-consejo-ministros.html",
+     "vremya": "2026-12-21T11:34Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno indulta al ex fiscal general del Estado Álvaro García Ortiz - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSE50bUR4YlZ3ZU93NWloY0dVSklTQ2RwYWdpOUhvdnpHVWJnSVU0T3NFdUZDcUxpeHRIMG1HTWtaUDhjay02bnhnWXdBQnM4NGJxUldwbnZoalYxZWhRZjNiM2pOeGtxOHoxVGlseXRTRlhqeVlVRlNoUGxwQU54ZFJQTjBOLWJYRVlWQ1hSTFhrWnhqc3c3YVotOWNwR2hDNDNHNlR0TUtla0k1RHNGb3FCeGY?oc=5",
+     "vremya": "2026-12-21T11:36Z"
+    },
+    {
      "izd": "20minutos",
      "zagolovok": "El Consejo de Ministros aprueba la tarjeta europea de discapacidad que facilitará los viajes entre países de la UE",
      "ssylka": "https://www.20minutos.es/nacional/consejo-ministros-aprueba-tarjeta-europea-discapacidad-que-facilitara-los-viajes-entre-paises-ue_7076033_0.html",
      "vremya": "2026-12-21T11:37Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El ex fiscal general: “Entiendo el indulto aprobado hoy por el Gobierno como una reparación simbólica a un fallo profundamente injusto”",
+     "ssylka": "https://elpais.com/espana/2026-12-21/el-ex-fiscal-general-entiendo-el-indulto-aprobado-hoy-por-el-gobierno-como-una-reparacion-simbolica-a-un-fallo-profundamente-injusto.html",
+     "vremya": "2026-12-21T11:38Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El Gobierno en funciones intenta blindar in extremis la financiación de RTVE y la Agencia Efe, pero quedará en manos del PP",
+     "ssylka": "https://elpais.com/comunicacion/2026-12-21/el-gobierno-en-funciones-intenta-blindar-in-extremis-la-financiacion-de-rtve-y-la-agencia-efe-pero-quedara-en-manos-del-pp.html",
+     "vremya": "2026-12-21T11:38Z"
     },
     {
      "izd": "RTVE",
@@ -339,10 +289,131 @@
      "vremya": "2026-12-21T11:51Z"
     },
     {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno en funciones aprueba un real decreto ley sobre el  del IVA de RTVE que deberá convalidar el próximo Congreso",
+     "ssylka": "https://www.europapress.es/sociedad/noticia-gobierno-funciones-aprueba-real-decreto-ley-iva-rtve-debera-convalidar-proximo-congreso-20261221125305.html",
+     "vremya": "2026-12-21T11:53Z"
+    },
+    {
      "izd": "El País",
      "zagolovok": "Última hora de la actualidad política, en directo | El Gobierno justifica el indulto a García Ortiz porque la condena “ha supuesto un daño reputacional y desproporcionado”",
      "ssylka": "https://elpais.com/espana/2026-12-21/ultima-hora-de-la-actualidad-politica-en-directo.html",
      "vremya": "2026-12-21T11:56Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Gobierno prorroga un año más el 'escudo antiopas' ante el actual contexto internacional",
+     "ssylka": "https://www.elmundo.es/economia/dinero-inversion/2026/12/21/6b2916a2e9cf4a07208b4583.html",
+     "vremya": "2026-12-21T12:10Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno indulta al ex fiscal general del Estado Álvaro García Ortiz por \"justicia y equidad\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSE50bUR4YlZ3ZU93NWloY0dVSklTQ2RwYWdpOUhvdnpHVWJnSVU0T3NFdUZDcUxpeHRIMG1HTWtaUDhjay02bnhnWXdBQnM4NGJxUldwbnZoalYxZWhRZjNiM2pOeGtxOHoxVGlseXRTRlhqeVlVRlNoUGxwQU54ZFJQTjBOLWJYRVlWQ1hSTFhrWnhqc3c3YVotOWNwR2hDNDNHNlR0TUtla0k1RHNGb3FCeGY?oc=5",
+     "vremya": "2026-12-21T12:12Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El Gobierno prorroga el triple escudo a familias y empresas que PP y Vox deberán convalidar",
+     "ssylka": "https://elpais.com/economia/2026-12-21/el-gobierno-prorroga-el-triple-escudo-a-familias-y-empresas-que-pp-y-vox-deberan-convalidar.html",
+     "vremya": "2026-12-21T12:15Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno amplía un año los escudos 'antiopas' y 'antiquiebras' para proteger a las empresas - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOU5OTHc3am4xM0NGZE90NnZ6a2UtTjdlbHNDb2JsdWs3Q1hreUlYb2tuSDd6SnlMenZLckNqSEF5S3JrUFdDZ1NtR2RIUEp3VmQ2Szl4VHh4eG0tblFrMDlaeEFLdVhEb2lOenc3ektORlBza2QwSE1vaGtUb09qZFJLNl9XVW1Wd3hTME9SQmNNX3R0MUlBVUc2SEVudzA?oc=5",
+     "vremya": "2026-12-21T12:20Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "García Ortiz agradece al Gobierno en funciones el indulto - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaVlDekRhRmg4d3pwNTMyOTZLQ2VfLUFfcEZFeDRPdDZRVnNCSmpjYnJ6XzRYek1NN1pfd0lXSU9rejBZVGdBamJfVllCVkFFaUMzWVlkUFZYQ0k3WTlMRFZObU9tQ1VXRVFzdHVyZnBsX19DSkM2UGRwOHNFdXVoNzlYRjV4Nl9QR3diOGlzUXJlNTNreE9ocHZwbmhGLUNINVpVWEpIZFlhLWhLdWY4ZklEQ2xqalZyZFYtNVBWc2FmMGRFSEVJWk5OUGFQWUtkcTd5VEhoWkdPQ1JCc1lHNVQxTzM0c1U?oc=5",
+     "vremya": "2026-12-21T12:30Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno en funciones celebrará otro Consejo de Ministros a principios de enero",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-funciones-celebrara-otro-consejo-ministros-principios-enero-20261221133300.html",
+     "vremya": "2026-12-21T12:33Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno de Groenlandia preparó un plan por si EE.UU. secuestraba a su presidente - RTVE.es",
+   "izdaniy": 3,
+   "izdaniya": [
+    "EFE",
+    "El Mundo",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-21T11:14Z",
+   "poslednee": "2026-12-21T11:57Z",
+   "ssylki": [
+    "https://www.elmundo.es/internacional/2026/12/21/6b290a06e9cf4aad7c8b458f.html",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOUo1ZWhBMXlCVldZWmdNWU82TUVrZWlMTnVrQjIwMmYtclZDcFRVQXdETlhwNmVrN013OGxwM0hLenFpVzRPWEVQWHJVX3NTNWJtYzRpQV9Yd0Mwbk5wVGhROHllcGxHZFpwS0tYSk1iVHVteFhfSjZEbWlfV1NHNg?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQXhOaUpXZTVmMVpuVlQ3cTU1bXNDU2NTMmZ6ODlkYW1iUXlqVzJlRkdZQk80QkhQeXpROWlNX2liMUZnRGNnVXRFc2I1OUEwdFNTZTdRNWlGbnQ1R0d3a19IX3EzeXJKWlZUcjVZcnlaUzBRcHluN2hmbWdFZ2xYOWk2b3VqUGVsazJsdDJEci1lQlpHcnc?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNDNaYnU2dGtqQUQ4d0NNVzV1ZW9Ma2c3UUtiY3oyRVNfV0lmNzBnTGF1eDZiOWVvamRMejl1WEE0MXBBVjE4eWRxUW4tWVlVNFZGN0dPWURxdWt4cDZmd3p2Z0Q2MEJEai1hQkwzZjRVemRFcUxZc3JhMTZBX1F4Yjc4ajU4eVdkSHVGbG45YmgwLU9UYjZ5TDVrSzJSMTVCeE1KQXRJakREc3FMbER5QnhZUVdCeW9xVzl3Zlp2aUswQWla?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Gobierno de Groenlandia preparó un plan por si EEUU secuestraba a su presidente tras la captura de Maduro",
+     "ssylka": "https://www.elmundo.es/internacional/2026/12/21/6b290a06e9cf4aad7c8b458f.html",
+     "vremya": "2026-12-21T11:14Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno de Groenlandia preparó un plan por si EE.UU. secuestraba a su presidente - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOUo1ZWhBMXlCVldZWmdNWU82TUVrZWlMTnVrQjIwMmYtclZDcFRVQXdETlhwNmVrN013OGxwM0hLenFpVzRPWEVQWHJVX3NTNWJtYzRpQV9Yd0Mwbk5wVGhROHllcGxHZFpwS0tYSk1iVHVteFhfSjZEbWlfV1NHNg?oc=5",
+     "vremya": "2026-12-21T11:37Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno prorroga la moratoria contable para las pérdidas de la pandemia - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQXhOaUpXZTVmMVpuVlQ3cTU1bXNDU2NTMmZ6ODlkYW1iUXlqVzJlRkdZQk80QkhQeXpROWlNX2liMUZnRGNnVXRFc2I1OUEwdFNTZTdRNWlGbnQ1R0d3a19IX3EzeXJKWlZUcjVZcnlaUzBRcHluN2hmbWdFZ2xYOWk2b3VqUGVsazJsdDJEci1lQlpHcnc?oc=5",
+     "vremya": "2026-12-21T11:49Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno de Groenlandia preparó un plan por si EE.UU. secuestraba a su presidente - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNDNaYnU2dGtqQUQ4d0NNVzV1ZW9Ma2c3UUtiY3oyRVNfV0lmNzBnTGF1eDZiOWVvamRMejl1WEE0MXBBVjE4eWRxUW4tWVlVNFZGN0dPWURxdWt4cDZmd3p2Z0Q2MEJEai1hQkwzZjRVemRFcUxZc3JhMTZBX1F4Yjc4ajU4eVdkSHVGbG45YmgwLU9UYjZ5TDVrSzJSMTVCeE1KQXRJakREc3FMbER5QnhZUVdCeW9xVzl3Zlp2aUswQWla?oc=5",
+     "vremya": "2026-12-21T11:57Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno extiende al mes de enero los descuentos de la gasolina y el diésel - EFE - Agencia de noticias",
+   "izdaniy": 3,
+   "izdaniya": [
+    "EFE",
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-21T11:46Z",
+   "poslednee": "2026-12-21T11:52Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXFLTURBb2RaV2lSRUZFbmJtVUk0VXM3emZ4S1BEc0NERlhWaHJvOUh6MUMxTXNzcHBGNWFoMmZ5Y0ViSWpRNVB4UXlwbV9xOXZEYXpfeE9Oa3pZX3JoRVR2Q0hvSmJBaElCbVNNTGd5NnU0X1hPYjcwald3Y0MyTUF5Wi0yLVhibWJ5N290VFh6WmJMS1U4bml2Mi1WMHN3Uk1VTmQxVkk5ZjFtbFliRzMwU290MVhNTHc?oc=5",
+    "https://www.europapress.es/economia/macroeconomia-00338/noticia-gobierno-prorroga-enero-descuentos-carburantes-bono-social-subida-precios-20261221124835.html",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYUZPam13VFMwNHFRWUN5R0RsZUlQM1ZDYXRPeUd4eEw5QUNVblJLa0toOFB1SS1EdW9CdTY4cUlITmRGS0VPMjN0QmFhM1pxZDY0WXNmS3JNVUVoRnBhS1NVMTcyOXBCdG15VTFPMUtlLWpFYTJlRnBiR3pYbjlrcEZLVkx1OE9TRjlacHZDeWVxQTJ4Wnc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno prorroga un mes los descuentos a los combustibles y los bonos sociales a los vulnerables - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXFLTURBb2RaV2lSRUZFbmJtVUk0VXM3emZ4S1BEc0NERlhWaHJvOUh6MUMxTXNzcHBGNWFoMmZ5Y0ViSWpRNVB4UXlwbV9xOXZEYXpfeE9Oa3pZX3JoRVR2Q0hvSmJBaElCbVNNTGd5NnU0X1hPYjcwald3Y0MyTUF5Wi0yLVhibWJ5N290VFh6WmJMS1U4bml2Mi1WMHN3Uk1VTmQxVkk5ZjFtbFliRzMwU290MVhNTHc?oc=5",
+     "vremya": "2026-12-21T11:46Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno prorroga en enero los descuentos a carburantes y al bono social ante la subida de precios",
+     "ssylka": "https://www.europapress.es/economia/macroeconomia-00338/noticia-gobierno-prorroga-enero-descuentos-carburantes-bono-social-subida-precios-20261221124835.html",
+     "vremya": "2026-12-21T11:48Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno extiende al mes de enero los descuentos de la gasolina y el diésel - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYUZPam13VFMwNHFRWUN5R0RsZUlQM1ZDYXRPeUd4eEw5QUNVblJLa0toOFB1SS1EdW9CdTY4cUlITmRGS0VPMjN0QmFhM1pxZDY0WXNmS3JNVUVoRnBhS1NVMTcyOXBCdG15VTFPMUtlLWpFYTJlRnBiR3pYbjlrcEZLVkx1OE9TRjlacHZDeWVxQTJ4Wnc?oc=5",
+     "vremya": "2026-12-21T11:52Z"
     }
    ]
   },
@@ -379,48 +450,6 @@
      "zagolovok": "Largas colas en el aeropuerto de Barcelona por el paro de los vigilantes de seguridad",
      "ssylka": "https://elpais.com/espana/catalunya/2026-12-21/largas-colas-en-el-aeropuerto-de-barcelona-por-el-paro-de-los-vigilantes-de-seguridad.html",
      "vremya": "2026-12-21T10:20Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno extiende al mes de enero los descuentos de la gasolina y el diésel - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-21T11:14Z",
-   "poslednee": "2026-12-21T11:52Z",
-   "ssylki": [
-    "https://www.elmundo.es/internacional/2026/12/21/6b290a06e9cf4aad7c8b458f.html",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOUo1ZWhBMXlCVldZWmdNWU82TUVrZWlMTnVrQjIwMmYtclZDcFRVQXdETlhwNmVrN013OGxwM0hLenFpVzRPWEVQWHJVX3NTNWJtYzRpQV9Yd0Mwbk5wVGhROHllcGxHZFpwS0tYSk1iVHVteFhfSjZEbWlfV1NHNg?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQXhOaUpXZTVmMVpuVlQ3cTU1bXNDU2NTMmZ6ODlkYW1iUXlqVzJlRkdZQk80QkhQeXpROWlNX2liMUZnRGNnVXRFc2I1OUEwdFNTZTdRNWlGbnQ1R0d3a19IX3EzeXJKWlZUcjVZcnlaUzBRcHluN2hmbWdFZ2xYOWk2b3VqUGVsazJsdDJEci1lQlpHcnc?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYUZPam13VFMwNHFRWUN5R0RsZUlQM1ZDYXRPeUd4eEw5QUNVblJLa0toOFB1SS1EdW9CdTY4cUlITmRGS0VPMjN0QmFhM1pxZDY0WXNmS3JNVUVoRnBhS1NVMTcyOXBCdG15VTFPMUtlLWpFYTJlRnBiR3pYbjlrcEZLVkx1OE9TRjlacHZDeWVxQTJ4Wnc?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Gobierno de Groenlandia preparó un plan por si EEUU secuestraba a su presidente tras la captura de Maduro",
-     "ssylka": "https://www.elmundo.es/internacional/2026/12/21/6b290a06e9cf4aad7c8b458f.html",
-     "vremya": "2026-12-21T11:14Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno de Groenlandia preparó un plan por si EE.UU. secuestraba a su presidente - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOUo1ZWhBMXlCVldZWmdNWU82TUVrZWlMTnVrQjIwMmYtclZDcFRVQXdETlhwNmVrN013OGxwM0hLenFpVzRPWEVQWHJVX3NTNWJtYzRpQV9Yd0Mwbk5wVGhROHllcGxHZFpwS0tYSk1iVHVteFhfSjZEbWlfV1NHNg?oc=5",
-     "vremya": "2026-12-21T11:37Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno prorroga la moratoria contable para las pérdidas de la pandemia - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQXhOaUpXZTVmMVpuVlQ3cTU1bXNDU2NTMmZ6ODlkYW1iUXlqVzJlRkdZQk80QkhQeXpROWlNX2liMUZnRGNnVXRFc2I1OUEwdFNTZTdRNWlGbnQ1R0d3a19IX3EzeXJKWlZUcjVZcnlaUzBRcHluN2hmbWdFZ2xYOWk2b3VqUGVsazJsdDJEci1lQlpHcnc?oc=5",
-     "vremya": "2026-12-21T11:49Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno extiende al mes de enero los descuentos de la gasolina y el diésel - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYUZPam13VFMwNHFRWUN5R0RsZUlQM1ZDYXRPeUd4eEw5QUNVblJLa0toOFB1SS1EdW9CdTY4cUlITmRGS0VPMjN0QmFhM1pxZDY0WXNmS3JNVUVoRnBhS1NVMTcyOXBCdG15VTFPMUtlLWpFYTJlRnBiR3pYbjlrcEZLVkx1OE9TRjlacHZDeWVxQTJ4Wnc?oc=5",
-     "vremya": "2026-12-21T11:52Z"
     }
    ]
   },
@@ -509,6 +538,26 @@
    ]
   },
   {
+   "tema": "El Gobierno comienza a trasladar a la Península a los primeros inmigrantes adultos llegados a Ceuta hace cinco meses",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-21T12:33Z",
+   "poslednee": "2026-12-21T12:33Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/21/6b290b9de4d4d828608b4588.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Gobierno comienza a trasladar a la Península a los primeros inmigrantes adultos llegados a Ceuta hace cinco meses",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b290b9de4d4d828608b4588.html",
+     "vremya": "2026-12-21T12:33Z"
+    }
+   ]
+  },
+  {
    "tema": "Vox pide asiento en la Mesa del Congreso y confirma que es uno de los puntos en negociación con el PP: \"No está cerrado\"",
    "izdaniy": 1,
    "izdaniya": [
@@ -529,7 +578,7 @@
    ]
   },
   {
-   "tema": "Extorsión de okupas: Te Compro la Casa alerta sobre un nuevo modelo de 'negocio' inmobiliar - EFE Comunica",
+   "tema": "Extorsión de okupas: Te Compro la Casa alerta sobre un nuevo modelo de ‘negocio’ inmobiliario - EFE Comunica",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
@@ -537,6 +586,7 @@
    "pervoe": "2026-12-21T11:54Z",
    "poslednee": "2026-12-21T11:54Z",
    "ssylki": [
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUW9mOXVmWTRZbEZ2N3FVbmRJUE9HTGdrcDRDME1jRC04OXphWEl4QkJTT25IRld2b2xHLUhEM19wR0hwajZtSEdzaWpUVkZjdVV6LVNLVDl4enBHNnVaZ3NVeThhVXp0V1lZbjFIQlBTYmZyUUZXYXhjb0UwbkpscW93bXNJOGhVSERVaTh3UHBDMXloUWxvV2NydDhTUDRmMUNMbE52aVVwVjFpOXZ5djMyUlpZOWdsamd3?oc=5",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUW9mOXVmWTRZbEZ2N3FVbmRJUE9HTGdrcDRDME1jRC04OXphWEl4QkJTT25IRld2b2xHLUhEM19wR0hwajZtSEdzaWpUVkZjdVV6LVNLVDl4enBHNnVaZ3NVeThhVXp0V1lZbjFIQlBTYmZyUUZXYXhjb0UwbkpscW93bXNJOGhVSERVaTh3UHBDMXloUWxvV2NydDhTUDRmMUNMbE52aVVwVjFpOXZ5djMyUlpZOWdsamd3?oc=5"
    ],
    "zametki": [
@@ -545,26 +595,32 @@
      "zagolovok": "Extorsión de okupas: Te Compro la Casa alerta sobre un nuevo modelo de 'negocio' inmobiliar - EFE Comunica",
      "ssylka": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUW9mOXVmWTRZbEZ2N3FVbmRJUE9HTGdrcDRDME1jRC04OXphWEl4QkJTT25IRld2b2xHLUhEM19wR0hwajZtSEdzaWpUVkZjdVV6LVNLVDl4enBHNnVaZ3NVeThhVXp0V1lZbjFIQlBTYmZyUUZXYXhjb0UwbkpscW93bXNJOGhVSERVaTh3UHBDMXloUWxvV2NydDhTUDRmMUNMbE52aVVwVjFpOXZ5djMyUlpZOWdsamd3?oc=5",
      "vremya": "2026-12-21T11:54Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Extorsión de okupas: Te Compro la Casa alerta sobre un nuevo modelo de ‘negocio’ inmobiliario - EFE Comunica",
+     "ssylka": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUW9mOXVmWTRZbEZ2N3FVbmRJUE9HTGdrcDRDME1jRC04OXphWEl4QkJTT25IRld2b2xHLUhEM19wR0hwajZtSEdzaWpUVkZjdVV6LVNLVDl4enBHNnVaZ3NVeThhVXp0V1lZbjFIQlBTYmZyUUZXYXhjb0UwbkpscW93bXNJOGhVSERVaTh3UHBDMXloUWxvV2NydDhTUDRmMUNMbE52aVVwVjFpOXZ5djMyUlpZOWdsamd3?oc=5",
+     "vremya": "2026-12-21T11:54Z"
     }
    ]
   },
   {
-   "tema": "El Gobierno prorroga un mes los descuentos a los combustibles y los bonos sociales a los vulnerables - RTVE.es",
+   "tema": "España supera el medio millón de migrantes con autorización de residencia por arraigo tras crecer un 36,6% en un año",
    "izdaniy": 1,
    "izdaniya": [
-    "RTVE"
+    "Europa Press"
    ],
-   "pervoe": "2026-12-21T11:46Z",
-   "poslednee": "2026-12-21T11:46Z",
+   "pervoe": "2026-12-21T11:45Z",
+   "poslednee": "2026-12-21T11:45Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXFLTURBb2RaV2lSRUZFbmJtVUk0VXM3emZ4S1BEc0NERlhWaHJvOUh6MUMxTXNzcHBGNWFoMmZ5Y0ViSWpRNVB4UXlwbV9xOXZEYXpfeE9Oa3pZX3JoRVR2Q0hvSmJBaElCbVNNTGd5NnU0X1hPYjcwald3Y0MyTUF5Wi0yLVhibWJ5N290VFh6WmJMS1U4bml2Mi1WMHN3Uk1VTmQxVkk5ZjFtbFliRzMwU290MVhNTHc?oc=5"
+    "https://www.europapress.es/epsocial/migracion/noticia-espana-supera-medio-millon-migrantes-autorizacion-residencia-arraigo-crecer-366-ano-20261221124552.html"
    ],
    "zametki": [
     {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno prorroga un mes los descuentos a los combustibles y los bonos sociales a los vulnerables - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXFLTURBb2RaV2lSRUZFbmJtVUk0VXM3emZ4S1BEc0NERlhWaHJvOUh6MUMxTXNzcHBGNWFoMmZ5Y0ViSWpRNVB4UXlwbV9xOXZEYXpfeE9Oa3pZX3JoRVR2Q0hvSmJBaElCbVNNTGd5NnU0X1hPYjcwald3Y0MyTUF5Wi0yLVhibWJ5N290VFh6WmJMS1U4bml2Mi1WMHN3Uk1VTmQxVkk5ZjFtbFliRzMwU290MVhNTHc?oc=5",
-     "vremya": "2026-12-21T11:46Z"
+     "izd": "Europa Press",
+     "zagolovok": "España supera el medio millón de migrantes con autorización de residencia por arraigo tras crecer un 36,6% en un año",
+     "ssylka": "https://www.europapress.es/epsocial/migracion/noticia-espana-supera-medio-millon-migrantes-autorizacion-residencia-arraigo-crecer-366-ano-20261221124552.html",
+     "vremya": "2026-12-21T11:45Z"
     }
    ]
   },
