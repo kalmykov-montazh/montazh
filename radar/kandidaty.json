@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-21T15:23Z",
+ "obnovleno": "2026-12-21T15:43Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 19 свежих",
-  "RTVE: 3 подходящих из 97 свежих",
-  "El País: 3 подходящих из 14 свежих",
-  "El Mundo: 3 подходящих из 8 свежих",
-  "20minutos: 4 подходящих из 15 свежих",
+  "EFE: 1 подходящих из 17 свежих",
+  "RTVE: 2 подходящих из 89 свежих",
+  "El País: 3 подходящих из 16 свежих",
+  "El Mundo: 1 подходящих из 6 свежих",
+  "20minutos: 0 подходящих из 13 свежих",
   "Europa Press: 1 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
@@ -85,6 +85,18 @@
      "vremya": "2026-12-21T11:18Z"
     },
     {
+     "izd": "EFE",
+     "zagolovok": "Clavijo fija el decreto de medidas para Canarias como hoja de ruta ante el nuevo Gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRUtyZDRZYnlDU0plSVRxY2JxeE85QUNZUWg5aTZ6NFFNRU50aG9taUpfN3doRG15RkxZeVJLQ19Nc1hCUi13ZlRLbG42T1ZadWpiV0pkTGtwbWlMSVNVVmJtMkhCeExmclVoajJOSzMzQkswUlc2WnYyYmJaTmdIcDc0U1ZuekdKX01oMGRTajVDYnBPNVBqUy1aOVRXVkoyclBULXdaYVZWck1qemNXbndJM1ZkNkZvcmNDbWxITFZyem11?oc=5",
+     "vremya": "2026-12-21T11:21Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Clavijo niega divisiones en el Gobierno por la vivienda vacacional - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQWhKMmRuU0NMOTduYXF6LVlMcHVPbGlGU0xTUnIxbmNHWHNNY0FmUUljSFJEdVl4cmxNSTRLNHlJTF85a3RhTGlUbEd2TFBKbWlMektkNlVXSjhON1pMT2k0ZHhPMWhwcWJWQ04yMURDcl9tTHhsb2IxWDBWUndUQWdMR1pmbXZLb1hTQWM0SWVzZEF6ZGFpRjU2MFdaU2hHM1h0VG5R?oc=5",
+     "vremya": "2026-12-21T11:26Z"
+    },
+    {
      "izd": "RTVE",
      "zagolovok": "Isabel Díaz Ayuso critica el indulto al exfiscal general del Estado, Álvaro García Ortiz, por parte del Consejo de Ministros y lo califica de “autoindulto” de Pedro Sánchez. - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNd3ctaUZqT1BlVUtpVGFfZC10UEVTWnVQNi1UM0hpWGwwVXVKNWZhNTU2QlVya2pxZWtGeUhQYXJHTDdrVWNoaGRHdU9Wa1FFMFdpTlJ2eGxXQ3FhX3QxRzREQk5NQzZrbzlpem9lNHA1V2p2MEpWZnZPTUZkZ3B1X3ljSUozbU5sWTdHc3l4YnBndEFQSkFHLU5XaWE2WTVVbFpmT1NoWHhqUWZ5ZEdXbGU3emM2a2lEQWZVTVFkVkk3dkd0T21sSUUwVVRfVncyY05GYmo2NXJ4ZzZPaE1OS2ZSNWliWXVsbi1meE1USEFPb0M2aUo3djAxX2h5aEgzcFVNdDZkZC1acmJVWU55aS1KcFdMTjgxMEc5SmNMaHF5OGxkWUE3Y0xzaW0zMUVBQU1EWUx3R0dmWkgyVzlXRXZZQ0hLdGs?oc=5",
@@ -107,6 +119,24 @@
      "zagolovok": "El ex fiscal general: “Entiendo el indulto aprobado hoy por el Gobierno como una reparación simbólica a un fallo profundamente injusto”",
      "ssylka": "https://elpais.com/espana/2026-12-21/el-ex-fiscal-general-entiendo-el-indulto-aprobado-hoy-por-el-gobierno-como-una-reparacion-simbolica-a-un-fallo-profundamente-injusto.html",
      "vremya": "2026-12-21T11:38Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El Gobierno en funciones intenta blindar in extremis la financiación de RTVE y la Agencia Efe, pero quedará en manos del PP",
+     "ssylka": "https://elpais.com/comunicacion/2026-12-21/el-gobierno-en-funciones-intenta-blindar-in-extremis-la-financiacion-de-rtve-y-la-agencia-efe-pero-quedara-en-manos-del-pp.html",
+     "vremya": "2026-12-21T11:38Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno aprueba un decreto ley para resolver la deuda del IVA de RTVE que tendrá que pasar por el Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR1dFOHJPc3dCa2VWZXJFMWVZcTU4NGlESnhJM3RFNldjdG9RVVpSOTdxdGRPb1VjY01naWlDQlctVzJ4OEM2YzRGM0pFRXpMTjhOX1JPbkQwdHI4QUpyMUxaS0ZyOGx0Qi1zQVpSTFJDanRJb3pyUEd6N2pLY1E0LWVBM1J1UWxsY0hmZEd1c2s0dw?oc=5",
+     "vremya": "2026-12-21T11:51Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno en funciones aprueba un real decreto ley sobre el  del IVA de RTVE que deberá convalidar el próximo Congreso",
+     "ssylka": "https://www.europapress.es/sociedad/noticia-gobierno-funciones-aprueba-real-decreto-ley-iva-rtve-debera-convalidar-proximo-congreso-20261221125305.html",
+     "vremya": "2026-12-21T11:53Z"
     },
     {
      "izd": "El País",
@@ -145,16 +175,28 @@
      "vremya": "2026-12-21T12:20Z"
     },
     {
+     "izd": "RTVE",
+     "zagolovok": "García Ortiz agradece al Gobierno en funciones el indulto - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaVlDekRhRmg4d3pwNTMyOTZLQ2VfLUFfcEZFeDRPdDZRVnNCSmpjYnJ6XzRYek1NN1pfd0lXSU9rejBZVGdBamJfVllCVkFFaUMzWVlkUFZYQ0k3WTlMRFZObU9tQ1VXRVFzdHVyZnBsX19DSkM2UGRwOHNFdXVoNzlYRjV4Nl9QR3diOGlzUXJlNTNreE9ocHZwbmhGLUNINVpVWEpIZFlhLWhLdWY4ZklEQ2xqalZyZFYtNVBWc2FmMGRFSEVJWk5OUGFQWUtkcTd5VEhoWkdPQ1JCc1lHNVQxTzM0c1U?oc=5",
+     "vremya": "2026-12-21T12:30Z"
+    },
+    {
      "izd": "Europa Press",
      "zagolovok": "El Gobierno en funciones celebrará otro Consejo de Ministros a principios de enero",
      "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-funciones-celebrara-otro-consejo-ministros-principios-enero-20261221133300.html",
      "vremya": "2026-12-21T12:33Z"
     },
     {
+     "izd": "El Mundo",
+     "zagolovok": "Moncloa defiende su indulto 'in extremis' al ex fiscal general: \"La Justicia hizo su trabajo y el Gobierno hace uso de su prerrogativa\"",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b291e2fe85ece646c8b4587.html",
+     "vremya": "2026-12-21T12:40Z"
+    },
+    {
      "izd": "El País",
-     "zagolovok": "Feijóo considera que el indulto al ex fiscal general “abunda en el desprecio profundo del Gobierno a la justicia”",
-     "ssylka": "https://elpais.com/espana/2026-12-21/feijoo-considera-que-el-indulto-al-ex-fiscal-general-abunda-en-el-desprecio-profundo-del-gobierno-a-la-justicia.html",
-     "vremya": "2026-12-21T13:28Z"
+     "zagolovok": "Las claves del indulto a García Ortiz: ¿Cómo lo argumenta el Gobierno? ¿Lo puede anular el Supremo?",
+     "ssylka": "https://elpais.com/espana/2026-12-21/las-claves-del-indulto-a-garcia-ortiz-como-lo-argumenta-el-gobierno-lo-puede-anular-el-supremo.html",
+     "vremya": "2026-12-21T12:59Z"
     },
     {
      "izd": "Europa Press",
@@ -166,39 +208,24 @@
   },
   {
    "tema": "El Gobierno rectifica tras el \"no\" del Consejo de Estado y deja en manos del Congreso los 1.000 millones del IVA de RTVE",
-   "izdaniy": 5,
+   "izdaniy": 4,
    "izdaniya": [
     "EFE",
     "El Mundo",
     "El País",
-    "Europa Press",
     "RTVE"
    ],
-   "pervoe": "2026-12-21T09:25Z",
+   "pervoe": "2026-12-21T10:46Z",
    "poslednee": "2026-12-21T13:48Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT1hSYnVjUkVQTUJHUEU0V3RST2V0RVVfa0Jkd3M3WG5nZUhSalQwZldNVGdKTzFiZV9OYnlOOUw5NXZ1UVpzVFhPcGtPTVZxdnpHdEZPQktQd21hVGFzcFVQRGpHVmpXeDlEdFNmNkhvSjVfYkVmTFVQMDlpWHZVSF82clk2dnZYaGc?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PQ1F6THRiS0h6YkFHNi1nWmN3VkV1MXNCRWJZNWxBcEZHNmVkQUdTT1hzSkpCcVh0bkExanQxWFJmeHpnYUNMRExlREM3RHdiZ1ozcm9qbS1sRVVJblAwUmd6LXJRWk9SVW05UmFMT1lmajUzcHZ2N0duUmhoMmc?oc=5",
     "https://www.elmundo.es/espana/2026/12/21/6b290364fdddff13378b457c.html",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRUtyZDRZYnlDU0plSVRxY2JxeE85QUNZUWg5aTZ6NFFNRU50aG9taUpfN3doRG15RkxZeVJLQ19Nc1hCUi13ZlRLbG42T1ZadWpiV0pkTGtwbWlMSVNVVmJtMkhCeExmclVoajJOSzMzQkswUlc2WnYyYmJaTmdIcDc0U1ZuekdKX01oMGRTajVDYnBPNVBqUy1aOVRXVkoyclBULXdaYVZWck1qemNXbndJM1ZkNkZvcmNDbWxITFZyem11?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQWhKMmRuU0NMOTduYXF6LVlMcHVPbGlGU0xTUnIxbmNHWHNNY0FmUUljSFJEdVl4cmxNSTRLNHlJTF85a3RhTGlUbEd2TFBKbWlMektkNlVXSjhON1pMT2k0ZHhPMWhwcWJWQ04yMURDcl9tTHhsb2IxWDBWUndUQWdMR1pmbXZLb1hTQWM0SWVzZEF6ZGFpRjU2MFdaU2hHM1h0VG5R?oc=5",
-    "https://elpais.com/comunicacion/2026-12-21/el-gobierno-en-funciones-intenta-blindar-in-extremis-la-financiacion-de-rtve-y-la-agencia-efe-pero-quedara-en-manos-del-pp.html",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR1dFOHJPc3dCa2VWZXJFMWVZcTU4NGlESnhJM3RFNldjdG9RVVpSOTdxdGRPb1VjY01naWlDQlctVzJ4OEM2YzRGM0pFRXpMTjhOX1JPbkQwdHI4QUpyMUxaS0ZyOGx0Qi1zQVpSTFJDanRJb3pyUEd6N2pLY1E0LWVBM1J1UWxsY0hmZEd1c2s0dw?oc=5",
-    "https://www.europapress.es/sociedad/noticia-gobierno-funciones-aprueba-real-decreto-ley-iva-rtve-debera-convalidar-proximo-congreso-20261221125305.html"
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9KNnI0bkM5cmpWSlA0aWw1MUZBTXZqR0ZJTHVuX0xsSzJ3NmhIVkc4NF9TYW9GRlB5Q1RXMnM5emlTV0FiUm1jNnBBZ2s1aTdBLXBiME9aMEdrR1E0ellDYkNOUm5ZU216bG5WOVNPZEQ2UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa2EwWGlWYkhCaktzRDc3cmlBM1lGSGxtNXFsdzluWDQ0OVd1bjdwMmFVaVdRZkU3TW12UTFmTHRnRVJ0MlZ2WlpXdlAxX0dhbE51WFRHMjBRTWcwS2c2bjRwZ3JoUkoxUTZMRk5ELWRxVkRCZkc0VGEyek1rYkxxbC1oYw?oc=5",
+    "https://elpais.com/espana/2026-12-21/feijoo-considera-que-el-indulto-al-ex-fiscal-general-abunda-en-el-desprecio-profundo-del-gobierno-a-la-justicia.html",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWllCNkpLOFJRNEFLeXhLX3VIT3B0WEtza0ZqTy1PdHJISmtPcFZOZzRZTkZoT291bUlWWmtEdWttWmlhWVhoRTY1UzhBdzRkSklhajJoVU93QW1laHllTkFUWThMR2M4bHlkbE1xcnJRSHRsdHRDVS05Y0lPcjAtWTRwUnd1b3NaS1lKdkx5Qm1XYUhERkNsYl82NzFhRWVjWW81WENsNjROSm9GdGwyRDFiRVR3WUVzMGhyTHZEdw?oc=5",
+    "https://www.elmundo.es/economia/empresas/2026/12/21/6b292a6ffdddff88608b458d.html"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno en funciones indulta al maquinista del Alvia accidentado en Angrois en 2013 - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT1hSYnVjUkVQTUJHUEU0V3RST2V0RVVfa0Jkd3M3WG5nZUhSalQwZldNVGdKTzFiZV9OYnlOOUw5NXZ1UVpzVFhPcGtPTVZxdnpHdEZPQktQd21hVGFzcFVQRGpHVmpXeDlEdFNmNkhvSjVfYkVmTFVQMDlpWHZVSF82clk2dnZYaGc?oc=5",
-     "vremya": "2026-12-21T09:25Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno aprueba este lunes un decreto ley para resolver el problema del IVA de RTVE - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PQ1F6THRiS0h6YkFHNi1nWmN3VkV1MXNCRWJZNWxBcEZHNmVkQUdTT1hzSkpCcVh0bkExanQxWFJmeHpnYUNMRExlREM3RHdiZ1ozcm9qbS1sRVVJblAwUmd6LXJRWk9SVW05UmFMT1lmajUzcHZ2N0duUmhoMmc?oc=5",
-     "vremya": "2026-12-21T09:34Z"
-    },
     {
      "izd": "El Mundo",
      "zagolovok": "El Gobierno concederá hoy el indulto parcial al maquinista del accidente ferroviario de Angrois",
@@ -207,57 +234,27 @@
     },
     {
      "izd": "EFE",
-     "zagolovok": "Clavijo fija el decreto de medidas para Canarias como hoja de ruta ante el nuevo Gobierno - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRUtyZDRZYnlDU0plSVRxY2JxeE85QUNZUWg5aTZ6NFFNRU50aG9taUpfN3doRG15RkxZeVJLQ19Nc1hCUi13ZlRLbG42T1ZadWpiV0pkTGtwbWlMSVNVVmJtMkhCeExmclVoajJOSzMzQkswUlc2WnYyYmJaTmdIcDc0U1ZuekdKX01oMGRTajVDYnBPNVBqUy1aOVRXVkoyclBULXdaYVZWck1qemNXbndJM1ZkNkZvcmNDbWxITFZyem11?oc=5",
-     "vremya": "2026-12-21T11:21Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Clavijo niega divisiones en el Gobierno por la vivienda vacacional - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQWhKMmRuU0NMOTduYXF6LVlMcHVPbGlGU0xTUnIxbmNHWHNNY0FmUUljSFJEdVl4cmxNSTRLNHlJTF85a3RhTGlUbEd2TFBKbWlMektkNlVXSjhON1pMT2k0ZHhPMWhwcWJWQ04yMURDcl9tTHhsb2IxWDBWUndUQWdMR1pmbXZLb1hTQWM0SWVzZEF6ZGFpRjU2MFdaU2hHM1h0VG5R?oc=5",
-     "vremya": "2026-12-21T11:26Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El Gobierno en funciones intenta blindar in extremis la financiación de RTVE y la Agencia Efe, pero quedará en manos del PP",
-     "ssylka": "https://elpais.com/comunicacion/2026-12-21/el-gobierno-en-funciones-intenta-blindar-in-extremis-la-financiacion-de-rtve-y-la-agencia-efe-pero-quedara-en-manos-del-pp.html",
-     "vremya": "2026-12-21T11:38Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno aprueba un decreto ley para resolver la deuda del IVA de RTVE que tendrá que pasar por el Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR1dFOHJPc3dCa2VWZXJFMWVZcTU4NGlESnhJM3RFNldjdG9RVVpSOTdxdGRPb1VjY01naWlDQlctVzJ4OEM2YzRGM0pFRXpMTjhOX1JPbkQwdHI4QUpyMUxaS0ZyOGx0Qi1zQVpSTFJDanRJb3pyUEd6N2pLY1E0LWVBM1J1UWxsY0hmZEd1c2s0dw?oc=5",
-     "vremya": "2026-12-21T11:51Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno en funciones aprueba un real decreto ley sobre el  del IVA de RTVE que deberá convalidar el próximo Congreso",
-     "ssylka": "https://www.europapress.es/sociedad/noticia-gobierno-funciones-aprueba-real-decreto-ley-iva-rtve-debera-convalidar-proximo-congreso-20261221125305.html",
-     "vremya": "2026-12-21T11:53Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "García Ortiz agradece al Gobierno en funciones el indulto - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaVlDekRhRmg4d3pwNTMyOTZLQ2VfLUFfcEZFeDRPdDZRVnNCSmpjYnJ6XzRYek1NN1pfd0lXSU9rejBZVGdBamJfVllCVkFFaUMzWVlkUFZYQ0k3WTlMRFZObU9tQ1VXRVFzdHVyZnBsX19DSkM2UGRwOHNFdXVoNzlYRjV4Nl9QR3diOGlzUXJlNTNreE9ocHZwbmhGLUNINVpVWEpIZFlhLWhLdWY4ZklEQ2xqalZyZFYtNVBWc2FmMGRFSEVJWk5OUGFQWUtkcTd5VEhoWkdPQ1JCc1lHNVQxTzM0c1U?oc=5",
-     "vremya": "2026-12-21T12:30Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Moncloa defiende su indulto 'in extremis' al ex fiscal general: \"La Justicia hizo su trabajo y el Gobierno hace uso de su prerrogativa\"",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b291e2fe85ece646c8b4587.html",
-     "vremya": "2026-12-21T12:40Z"
-    },
-    {
-     "izd": "EFE",
      "zagolovok": "El Gobierno en funciones aprueba el indulto parcial al ex fiscal general del Estado - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KNnI0bkM5cmpWSlA0aWw1MUZBTXZqR0ZJTHVuX0xsSzJ3NmhIVkc4NF9TYW9GRlB5Q1RXMnM5emlTV0FiUm1jNnBBZ2s1aTdBLXBiME9aMEdrR1E0ellDYkNOUm5ZU216bG5WOVNPZEQ2UQ?oc=5",
      "vremya": "2026-12-21T12:46Z"
     },
     {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno ve «reconducida» la crisis en Ceuta y cifra en 20.000 los retornos a Marruecos - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa2EwWGlWYkhCaktzRDc3cmlBM1lGSGxtNXFsdzluWDQ0OVd1bjdwMmFVaVdRZkU3TW12UTFmTHRnRVJ0MlZ2WlpXdlAxX0dhbE51WFRHMjBRTWcwS2c2bjRwZ3JoUkoxUTZMRk5ELWRxVkRCZkc0VGEyek1rYkxxbC1oYw?oc=5",
+     "vremya": "2026-12-21T13:00Z"
+    },
+    {
      "izd": "El País",
-     "zagolovok": "Las claves del indulto a García Ortiz: ¿Cómo lo argumenta el Gobierno? ¿Lo puede anular el Supremo?",
-     "ssylka": "https://elpais.com/espana/2026-12-21/las-claves-del-indulto-a-garcia-ortiz-como-lo-argumenta-el-gobierno-lo-puede-anular-el-supremo.html",
-     "vremya": "2026-12-21T12:59Z"
+     "zagolovok": "Feijóo considera que el indulto al ex fiscal general “abunda en el desprecio profundo del Gobierno a la justicia”",
+     "ssylka": "https://elpais.com/espana/2026-12-21/feijoo-considera-que-el-indulto-al-ex-fiscal-general-abunda-en-el-desprecio-profundo-del-gobierno-a-la-justicia.html",
+     "vremya": "2026-12-21T13:28Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno ve \"reconducida\" la crisis en Ceuta y cifra en 20.000 los retornos a Marruecos - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWllCNkpLOFJRNEFLeXhLX3VIT3B0WEtza0ZqTy1PdHJISmtPcFZOZzRZTkZoT291bUlWWmtEdWttWmlhWVhoRTY1UzhBdzRkSklhajJoVU93QW1laHllTkFUWThMR2M4bHlkbE1xcnJRSHRsdHRDVS05Y0lPcjAtWTRwUnd1b3NaS1lKdkx5Qm1XYUhERkNsYl82NzFhRWVjWW81WENsNjROSm9GdGwyRDFiRVR3WUVzMGhyTHZEdw?oc=5",
+     "vremya": "2026-12-21T13:31Z"
     },
     {
      "izd": "El Mundo",
@@ -315,61 +312,17 @@
    "izdaniy": 3,
    "izdaniya": [
     "EFE",
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-21T11:46Z",
-   "poslednee": "2026-12-21T13:55Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXFLTURBb2RaV2lSRUZFbmJtVUk0VXM3emZ4S1BEc0NERlhWaHJvOUh6MUMxTXNzcHBGNWFoMmZ5Y0ViSWpRNVB4UXlwbV9xOXZEYXpfeE9Oa3pZX3JoRVR2Q0hvSmJBaElCbVNNTGd5NnU0X1hPYjcwald3Y0MyTUF5Wi0yLVhibWJ5N290VFh6WmJMS1U4bml2Mi1WMHN3Uk1VTmQxVkk5ZjFtbFliRzMwU290MVhNTHc?oc=5",
-    "https://www.europapress.es/economia/macroeconomia-00338/noticia-gobierno-prorroga-enero-descuentos-carburantes-bono-social-subida-precios-20261221124835.html",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYUZPam13VFMwNHFRWUN5R0RsZUlQM1ZDYXRPeUd4eEw5QUNVblJLa0toOFB1SS1EdW9CdTY4cUlITmRGS0VPMjN0QmFhM1pxZDY0WXNmS3JNVUVoRnBhS1NVMTcyOXBCdG15VTFPMUtlLWpFYTJlRnBiR3pYbjlrcEZLVkx1OE9TRjlacHZDeWVxQTJ4Wnc?oc=5",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeDRlOG4yRnlkb2N5S3FwU3phT3hBYkdRVUJvUG8yWUxlZDFfOTdncVJTWTNmeWg5cjVzdFdVS2RhMlVET0R2U0JNTHd1R0wxZFpOUW1rN1BlOFFRUEpPeUNGVlB2SkZ3bUgyZEZrZHR2T1ZPYk9mUUx2dkdqVlpjemNqOE9JQnBIRXZFQlpKZk1NbGUtYVVFZDRKRnN1bmIzd0NHMzZxVF9aNVRwenhlMzEwVDFzRlVOZnF4ag?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno prorroga un mes los descuentos a los combustibles y los bonos sociales a los vulnerables - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXFLTURBb2RaV2lSRUZFbmJtVUk0VXM3emZ4S1BEc0NERlhWaHJvOUh6MUMxTXNzcHBGNWFoMmZ5Y0ViSWpRNVB4UXlwbV9xOXZEYXpfeE9Oa3pZX3JoRVR2Q0hvSmJBaElCbVNNTGd5NnU0X1hPYjcwald3Y0MyTUF5Wi0yLVhibWJ5N290VFh6WmJMS1U4bml2Mi1WMHN3Uk1VTmQxVkk5ZjFtbFliRzMwU290MVhNTHc?oc=5",
-     "vremya": "2026-12-21T11:46Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno prorroga en enero los descuentos a carburantes y al bono social ante la subida de precios",
-     "ssylka": "https://www.europapress.es/economia/macroeconomia-00338/noticia-gobierno-prorroga-enero-descuentos-carburantes-bono-social-subida-precios-20261221124835.html",
-     "vremya": "2026-12-21T11:48Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno extiende al mes de enero los descuentos de la gasolina y el diésel - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYUZPam13VFMwNHFRWUN5R0RsZUlQM1ZDYXRPeUd4eEw5QUNVblJLa0toOFB1SS1EdW9CdTY4cUlITmRGS0VPMjN0QmFhM1pxZDY0WXNmS3JNVUVoRnBhS1NVMTcyOXBCdG15VTFPMUtlLWpFYTJlRnBiR3pYbjlrcEZLVkx1OE9TRjlacHZDeWVxQTJ4Wnc?oc=5",
-     "vremya": "2026-12-21T11:52Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno riojano destina 3,1 millones al convenio de capitalidad en 2027, un 1 % más - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeDRlOG4yRnlkb2N5S3FwU3phT3hBYkdRVUJvUG8yWUxlZDFfOTdncVJTWTNmeWg5cjVzdFdVS2RhMlVET0R2U0JNTHd1R0wxZFpOUW1rN1BlOFFRUEpPeUNGVlB2SkZ3bUgyZEZrZHR2T1ZPYk9mUUx2dkdqVlpjemNqOE9JQnBIRXZFQlpKZk1NbGUtYVVFZDRKRnN1bmIzd0NHMzZxVF9aNVRwenhlMzEwVDFzRlVOZnF4ag?oc=5",
-     "vremya": "2026-12-21T13:55Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno ve \"reconducida\" la crisis en Ceuta y cifra en 20.000 los retornos a Marruecos - RTVE.es",
-   "izdaniy": 3,
-   "izdaniya": [
-    "EFE",
     "El Mundo",
     "RTVE"
    ],
    "pervoe": "2026-12-21T11:14Z",
-   "poslednee": "2026-12-21T13:31Z",
+   "poslednee": "2026-12-21T13:55Z",
    "ssylki": [
     "https://www.elmundo.es/internacional/2026/12/21/6b290a06e9cf4aad7c8b458f.html",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOUo1ZWhBMXlCVldZWmdNWU82TUVrZWlMTnVrQjIwMmYtclZDcFRVQXdETlhwNmVrN013OGxwM0hLenFpVzRPWEVQWHJVX3NTNWJtYzRpQV9Yd0Mwbk5wVGhROHllcGxHZFpwS0tYSk1iVHVteFhfSjZEbWlfV1NHNg?oc=5",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQXhOaUpXZTVmMVpuVlQ3cTU1bXNDU2NTMmZ6ODlkYW1iUXlqVzJlRkdZQk80QkhQeXpROWlNX2liMUZnRGNnVXRFc2I1OUEwdFNTZTdRNWlGbnQ1R0d3a19IX3EzeXJKWlZUcjVZcnlaUzBRcHluN2hmbWdFZ2xYOWk2b3VqUGVsazJsdDJEci1lQlpHcnc?oc=5",
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNDNaYnU2dGtqQUQ4d0NNVzV1ZW9Ma2c3UUtiY3oyRVNfV0lmNzBnTGF1eDZiOWVvamRMejl1WEE0MXBBVjE4eWRxUW4tWVlVNFZGN0dPWURxdWt4cDZmd3p2Z0Q2MEJEai1hQkwzZjRVemRFcUxZc3JhMTZBX1F4Yjc4ajU4eVdkSHVGbG45YmgwLU9UYjZ5TDVrSzJSMTVCeE1KQXRJakREc3FMbER5QnhZUVdCeW9xVzl3Zlp2aUswQWla?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa2EwWGlWYkhCaktzRDc3cmlBM1lGSGxtNXFsdzluWDQ0OVd1bjdwMmFVaVdRZkU3TW12UTFmTHRnRVJ0MlZ2WlpXdlAxX0dhbE51WFRHMjBRTWcwS2c2bjRwZ3JoUkoxUTZMRk5ELWRxVkRCZkc0VGEyek1rYkxxbC1oYw?oc=5",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWllCNkpLOFJRNEFLeXhLX3VIT3B0WEtza0ZqTy1PdHJISmtPcFZOZzRZTkZoT291bUlWWmtEdWttWmlhWVhoRTY1UzhBdzRkSklhajJoVU93QW1laHllTkFUWThMR2M4bHlkbE1xcnJRSHRsdHRDVS05Y0lPcjAtWTRwUnd1b3NaS1lKdkx5Qm1XYUhERkNsYl82NzFhRWVjWW81WENsNjROSm9GdGwyRDFiRVR3WUVzMGhyTHZEdw?oc=5"
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeDRlOG4yRnlkb2N5S3FwU3phT3hBYkdRVUJvUG8yWUxlZDFfOTdncVJTWTNmeWg5cjVzdFdVS2RhMlVET0R2U0JNTHd1R0wxZFpOUW1rN1BlOFFRUEpPeUNGVlB2SkZ3bUgyZEZrZHR2T1ZPYk9mUUx2dkdqVlpjemNqOE9JQnBIRXZFQlpKZk1NbGUtYVVFZDRKRnN1bmIzd0NHMzZxVF9aNVRwenhlMzEwVDFzRlVOZnF4ag?oc=5"
    ],
    "zametki": [
     {
@@ -398,15 +351,45 @@
     },
     {
      "izd": "EFE",
-     "zagolovok": "El Gobierno ve «reconducida» la crisis en Ceuta y cifra en 20.000 los retornos a Marruecos - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa2EwWGlWYkhCaktzRDc3cmlBM1lGSGxtNXFsdzluWDQ0OVd1bjdwMmFVaVdRZkU3TW12UTFmTHRnRVJ0MlZ2WlpXdlAxX0dhbE51WFRHMjBRTWcwS2c2bjRwZ3JoUkoxUTZMRk5ELWRxVkRCZkc0VGEyek1rYkxxbC1oYw?oc=5",
-     "vremya": "2026-12-21T13:00Z"
-    },
+     "zagolovok": "El Gobierno riojano destina 3,1 millones al convenio de capitalidad en 2027, un 1 % más - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeDRlOG4yRnlkb2N5S3FwU3phT3hBYkdRVUJvUG8yWUxlZDFfOTdncVJTWTNmeWg5cjVzdFdVS2RhMlVET0R2U0JNTHd1R0wxZFpOUW1rN1BlOFFRUEpPeUNGVlB2SkZ3bUgyZEZrZHR2T1ZPYk9mUUx2dkdqVlpjemNqOE9JQnBIRXZFQlpKZk1NbGUtYVVFZDRKRnN1bmIzd0NHMzZxVF9aNVRwenhlMzEwVDFzRlVOZnF4ag?oc=5",
+     "vremya": "2026-12-21T13:55Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno extiende al mes de enero los descuentos de la gasolina y el diésel - EFE - Agencia de noticias",
+   "izdaniy": 3,
+   "izdaniya": [
+    "EFE",
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-21T11:46Z",
+   "poslednee": "2026-12-21T11:52Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXFLTURBb2RaV2lSRUZFbmJtVUk0VXM3emZ4S1BEc0NERlhWaHJvOUh6MUMxTXNzcHBGNWFoMmZ5Y0ViSWpRNVB4UXlwbV9xOXZEYXpfeE9Oa3pZX3JoRVR2Q0hvSmJBaElCbVNNTGd5NnU0X1hPYjcwald3Y0MyTUF5Wi0yLVhibWJ5N290VFh6WmJMS1U4bml2Mi1WMHN3Uk1VTmQxVkk5ZjFtbFliRzMwU290MVhNTHc?oc=5",
+    "https://www.europapress.es/economia/macroeconomia-00338/noticia-gobierno-prorroga-enero-descuentos-carburantes-bono-social-subida-precios-20261221124835.html",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYUZPam13VFMwNHFRWUN5R0RsZUlQM1ZDYXRPeUd4eEw5QUNVblJLa0toOFB1SS1EdW9CdTY4cUlITmRGS0VPMjN0QmFhM1pxZDY0WXNmS3JNVUVoRnBhS1NVMTcyOXBCdG15VTFPMUtlLWpFYTJlRnBiR3pYbjlrcEZLVkx1OE9TRjlacHZDeWVxQTJ4Wnc?oc=5"
+   ],
+   "zametki": [
     {
      "izd": "RTVE",
-     "zagolovok": "El Gobierno ve \"reconducida\" la crisis en Ceuta y cifra en 20.000 los retornos a Marruecos - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWllCNkpLOFJRNEFLeXhLX3VIT3B0WEtza0ZqTy1PdHJISmtPcFZOZzRZTkZoT291bUlWWmtEdWttWmlhWVhoRTY1UzhBdzRkSklhajJoVU93QW1laHllTkFUWThMR2M4bHlkbE1xcnJRSHRsdHRDVS05Y0lPcjAtWTRwUnd1b3NaS1lKdkx5Qm1XYUhERkNsYl82NzFhRWVjWW81WENsNjROSm9GdGwyRDFiRVR3WUVzMGhyTHZEdw?oc=5",
-     "vremya": "2026-12-21T13:31Z"
+     "zagolovok": "El Gobierno prorroga un mes los descuentos a los combustibles y los bonos sociales a los vulnerables - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXFLTURBb2RaV2lSRUZFbmJtVUk0VXM3emZ4S1BEc0NERlhWaHJvOUh6MUMxTXNzcHBGNWFoMmZ5Y0ViSWpRNVB4UXlwbV9xOXZEYXpfeE9Oa3pZX3JoRVR2Q0hvSmJBaElCbVNNTGd5NnU0X1hPYjcwald3Y0MyTUF5Wi0yLVhibWJ5N290VFh6WmJMS1U4bml2Mi1WMHN3Uk1VTmQxVkk5ZjFtbFliRzMwU290MVhNTHc?oc=5",
+     "vremya": "2026-12-21T11:46Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno prorroga en enero los descuentos a carburantes y al bono social ante la subida de precios",
+     "ssylka": "https://www.europapress.es/economia/macroeconomia-00338/noticia-gobierno-prorroga-enero-descuentos-carburantes-bono-social-subida-precios-20261221124835.html",
+     "vremya": "2026-12-21T11:48Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno extiende al mes de enero los descuentos de la gasolina y el diésel - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYUZPam13VFMwNHFRWUN5R0RsZUlQM1ZDYXRPeUd4eEw5QUNVblJLa0toOFB1SS1EdW9CdTY4cUlITmRGS0VPMjN0QmFhM1pxZDY0WXNmS3JNVUVoRnBhS1NVMTcyOXBCdG15VTFPMUtlLWpFYTJlRnBiR3pYbjlrcEZLVkx1OE9TRjlacHZDeWVxQTJ4Wnc?oc=5",
+     "vremya": "2026-12-21T11:52Z"
     }
    ]
   },
@@ -527,6 +510,26 @@
      "zagolovok": "La vivienda y la inmigración disparan la preocupación de los españoles, según el último Eurobarómetro - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTXNHQlY2Q01GZWRLek5NbTRTSnRCT3B1VDl3MTRRVjdHTVFUc1EwTFc0WG0welNsZ0xrX1NoYXo4cmpDeEN4UzJhMHNidGU4M1ZXX0lfbDVZUmVNVkpmYjFfLUM2RG83UEczd3lTUnVtcUdNNXIteUV4VFF5N0FJNXFKWHlDZlAyZlFub0w0X25OeDRaSlIzUmNKVkd4YWt2X3ZGSUVmX3Uzd3phRFFNUkRiejlMVG8zMi1jemFmM0lQZw?oc=5",
      "vremya": "2026-12-21T13:11Z"
+    }
+   ]
+  },
+  {
+   "tema": "Eva Nangalo, matrona en Uganda: “A veces tienes una ambulancia, pero no hay gasolina”",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-21T15:00Z",
+   "poslednee": "2026-12-21T15:00Z",
+   "ssylki": [
+    "https://elpais.com/planeta-futuro/salud-materno-infantil/2026-12-21/eva-nangalo-matrona-en-uganda-a-veces-tienes-una-ambulancia-pero-no-hay-gasolina.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Eva Nangalo, matrona en Uganda: “A veces tienes una ambulancia, pero no hay gasolina”",
+     "ssylka": "https://elpais.com/planeta-futuro/salud-materno-infantil/2026-12-21/eva-nangalo-matrona-en-uganda-a-veces-tienes-una-ambulancia-pero-no-hay-gasolina.html",
+     "vremya": "2026-12-21T15:00Z"
     }
    ]
   },
