@@ -82,6 +82,20 @@ export async function onRequestGet({ env, request }) {
     return new Response(res, { headers: { 'content-type': 'application/json; charset=utf-8' } });
   }
   const data = await (await fetch(`${SITE}/novosti/_data.json`, { cf: { cacheTtl: 0 } })).json();
+  // 21.12.2026, «да» Евгения: заголовок новости про генпрокурора поправлен («отстранённого»), правим пост в канале на месте один раз. Только по /tg/news-sync?check=edit2112
+  if (request && new URL(request.url).searchParams.get('check') === 'edit2112') {
+    const sl = '2026-12-21-pravitelstvo-pomiluet-byvshego-genprokurora-osuzhdennogo-na';
+    let res = await env.BOT_KV.get('edit:2112');
+    if (!res) {
+      const it = Object.values(data).find(x => x.slug === sl); const mid = Number(await env.BOT_KV.get('msg:' + sl));
+      if (!it || !mid) res = JSON.stringify({ ok: false, description: 'нет новости или номера поста' });
+      else {
+        res = await (await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/editMessageText`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: env.NEWS_CHANNEL, message_id: mid, rich_message: { html: await buildHtml(env, data, it) } }) })).text();
+        if (JSON.parse(res).ok) await env.BOT_KV.put('edit:2112', JSON.stringify({ ok: true, message_id: mid }), { expirationTtl: 30 * 86400 });
+      }
+    }
+    return new Response(res, { headers: { 'content-type': 'application/json; charset=utf-8' } });
+  }
   const now = Date.now();
   const day = new Date(now + 3600e3).toISOString().slice(0, 10); // день по Испании (зима)
   let done = parseInt(await env.BOT_KV.get('nday:' + day) || '0', 10);
