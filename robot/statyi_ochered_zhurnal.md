@@ -3,3 +3,4 @@
 - 18.12.2026 | вышли из очереди: chek-list-pereezda-v-ispaniyu-2027 | адресов 4
 - 19.12.2026 | вышли из очереди: vnzh-posle-zashchity-bez-kontrakta | адресов 2
 - 20.12.2026 | вышли из очереди: marshrut-na-mashine-iz-valensii-na-7-dney | адресов 4
+- 21.12.2026 | вышли из очереди: pereoformit-svet-na-sebya-v-semnoy-kvartire | адресов 4

@@ -152,3 +152,7 @@
 2026-12-21 | https://kalmykovgroup.com/en/guides/basic-bank-account-spain | 
 2026-12-21 | https://kalmykovgroup.com/es/guias/cuenta-de-pago-basica-espana | 
 2026-12-21 | https://kalmykovgroup.com/es/guias/como-va-lo-mio-nacionalidad-dehu | 
+2026-12-21 | https://kalmykovgroup.com/polezno/pereoformit-svet-na-sebya-v-semnoy-kvartire | 
+2026-12-21 | https://kalmykovgroup.com/polezno/ua/pereoformit-svet-na-sebya-v-semnoy-kvartire | 
+2026-12-21 | https://kalmykovgroup.com/en/guides/change-electricity-contract-name-spain-rental | 
+2026-12-21 | https://kalmykovgroup.com/es/guias/cambiar-titular-luz-piso-alquiler | 
