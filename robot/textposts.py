@@ -267,7 +267,7 @@ def plan():
     except Exception as e: log(f"на удаление: ошибка {str(e)[:150]}")
     try: move_any_to_trash()                   # 09.11.2026: любые файлы из «Общее\\Робот\\_на удаление (любые).txt»
     except Exception as e: log(f"на удаление (любые): ошибка {str(e)[:150]}")
-    for d in (SHORT, LONG, PHOTO, PHOTOPOST, NEWS_AM, NEWS_DAY, NEWS_EVE, NEWS_UA, DONE, SYS):
+    for d in (SHORT, LONG, PHOTO, PHOTOPOST, NEWS_AM, NEWS_DAY, NEWS_EVE, NEWS_UA, DONE, SYS, REPEAT):
         d.mkdir(parents=True, exist_ok=True)
     days = _jload(DAYPLAN, {})
     now = datetime.datetime.now()
@@ -320,7 +320,48 @@ def mark(j, status):
     _jsave(DAYPLAN, days)
 
 # ---------- тексты и фото ----------
-def _next_text(kind):
+# 21.12.2026 (Евгений: «публикуй по одному в неделю… запускай»): повторы залетевших постов — папка «Посты\\Повторы»,
+# имя файла начинается с даты выхода: «2026-12-30 ХИТ Друзья.txt». В этот день вечерний сильный слот (news_day, 21:30–22:30)
+# берёт повтор первым, обычный «С-…» сдвигается на день. Слот сорвался — догоняет ещё REPEAT_LATE дня. Без даты не берём.
+# Строки файла: «@повтор: первые слова прошлого поста», «@кроме: группа; группа» — группы первого выхода обходим.
+# Копия до правки — textposts.py.bak-2112povtor
+REPEAT = POSTS / 'Повторы'
+REPEAT_LATE = 3
+
+def _repeat_for(day):
+    try: d0 = datetime.date.fromisoformat(str(day))
+    except Exception: return None
+    for f in (sorted(REPEAT.glob('*.txt')) if REPEAT.exists() else []):
+        m = re.match(r'(\d{4}-\d\d-\d\d) ', f.name)
+        try: d = datetime.date.fromisoformat(m.group(1)) if m else None
+        except ValueError: d = None
+        if d and 0 <= (d0 - d).days <= REPEAT_LATE:
+            return f
+    return None
+
+def _repeat_photos():
+    """Фото, отложенные для повторов: другим постам автоматически не отдаём."""
+    out = set()
+    for f in (REPEAT.glob('*.txt') if REPEAT.exists() else []):
+        try: out.add(re.split(r'[\\/]', _parse(f)[0].get('фото', ''))[-1])
+        except Exception: pass
+    return out - {''}
+
+def _old_groups(meta):
+    """Группы, где этот пост уже был: по реестру («@повтор») и по списку «@кроме»."""
+    out = {x.strip() for x in (meta.get('кроме') or '').split(';') if x.strip()}
+    old = (meta.get('повтор') or '').strip().lower()[:35]
+    if len(old) >= 12:
+        for n, g in _jload(GROUPS, {}).items():
+            if any((p.get('пост') or '').strip().lower().startswith(old) for p in g.get('посты', [])):
+                out.add(n)
+    return out
+
+def _next_text(kind, day=None):
+    if kind == 'news_day' and day:
+        f = _repeat_for(day)
+        if f:
+            return f
     folder = FOLDERS.get(kind, LONG)
     files = sorted(f for f in folder.glob('*.txt') if not f.name.startswith('_')) if folder.exists() else []
     # 11.11.2026: запасной фото-пост для новости убран — пустая папка = ПРОПУСК
@@ -614,11 +655,53 @@ def _score(wanted, tags):
     foreign = {SPECIFIC[t] for t in tags if t in SPECIFIC and SPECIFIC[t] not in wanted_cats}
     return sc - 3.0 * len(foreign)
 
+# 21.12.2026 (Евгений: «чтоб фотка была та же, что с поста, а не непонятно что»). После выхода русского поста фото
+# уезжает в «Фото\\использованные», а робот искал только в «Фото». Теперь ищет везде, а какое фото ушло с каким
+# постом — помнит в «_служебное\\фото постов.json». Копия до правки — textposts.py.bak-2112uafoto
+POST_PHOTO = SYS / 'фото постов.json'
+
+def _find_photo(name):
+    """Фото по имени: «Фото» → «Фото\\использованные» → любая подпапка «Фото». Нет нигде — None."""
+    name = (name or '').strip()
+    if not name:
+        return None
+    base = re.split(r'[\\/]', name)[-1]
+    for p in (PHOTO / name, PHOTO / base, USED_PHOTO / base):
+        if p.is_file():
+            return p
+    return next((p for p in PHOTO.rglob('*') if p.name == base and p.is_file()), None)
+
+def _remember_photo(post, photo):
+    try:
+        d = _jload(POST_PHOTO, {})
+        d.pop(post, None)
+        d[post] = photo.name
+        _jsave(POST_PHOTO, dict(list(d.items())[-400:]))
+    except Exception as e:
+        log(f"фото постов: не записал ({str(e)[:100]})")
+
+def _ua_photo(meta, name, paired=None):
+    """Фото украинской версии: «@фото» из файла → фото русского поста. Случайное вместо указанного не ставим.
+    Возвращает (фото или None, решено ли). Перевод новости называется «000 …»; под именем «С-…» может лежать
+    перевод другого поста (хит), поэтому без «@фото» память постов берём только для «000 …»."""
+    if meta.get('фото'):
+        p = _find_photo(meta['фото'])
+        log(f"фото UA: {p.name} (указано в посте)" if p else f"фото UA: «{meta['фото']}» нет нигде — ставлю без фото, случайное не беру")
+        return p, True
+    if paired:
+        return paired, True
+    if name.startswith('000 '):
+        p = _find_photo(_jload(POST_PHOTO, {}).get(name))
+        if p:
+            log(f"фото UA: {p.name} (то же, что у русского поста)")
+            return p, True
+    return None, False
+
 def _pick_photo(meta, text=''):
     files = [f for f in PHOTO.iterdir() if f.is_file() and f.suffix.lower() in PHOTO_EXT]
     if meta.get('фото'):
-        p = PHOTO / meta['фото']
-        if p.exists():
+        p = _find_photo(meta['фото'])
+        if p:
             log(f"фото: {p.name} (указано в посте)")
             return p
         log(f"фото «{meta['фото']}» не найдено, подбираю по теме")
@@ -626,6 +709,8 @@ def _pick_photo(meta, text=''):
         return None
     tags = _photo_tags()
     untagged = [f.name for f in files if f.name not in tags]
+    kept = _repeat_photos()                    # 21.12.2026: фото, отложенные для повторов
+    files = [f for f in files if f.name not in kept]
     if untagged:
         log(f"фото без разметки ({len(untagged)} шт.) не беру — пусть Claude разметит в «_темы фото.json»")
     wanted, how = _wanted_tags(meta, text)
@@ -730,6 +815,26 @@ def topic_of(meta, path):
             return {'новост': 'новости', 'испан': 'испания', 'юмор': 'юмор'}[k]
     return 'общая'
 
+# 21.12.2026 (Евгений: «сильный пост, который залетел, кидать только в сильные группы… на все остальные разы также»).
+# Украинская версия хита — файл в «Новости UA» НЕ с «000 » (обычные новости всегда «000 …») или «сильные»: true в задании.
+# Хит идёт ТОЛЬКО в «проверенные» группы, до 6. Свободных меньше HIT_MIN — переносится на завтра, до HIT_DEFER раз.
+# Копия до правки — textposts.py.bak-2112hit
+HIT_MIN, HIT_DEFER = 3, 5
+_HIT = False
+# То же для русского поста, который выпускаем повторно (Евгений 21.12.2026, «да»): до 9 групп, только «проверенные».
+# Узнаём по строке «@хит: да» в начале файла, по слову ХИТ в имени или по тому, что файл с таким именем уже выходил
+# («Опубликовано»). Сильных мало — пост выходит в профиль и в те, что есть. Копия — textposts.py.bak-2112hitru
+_HIT_RU = False
+_OLD_GROUPS = set()                       # группы первого выхода повторяемого поста
+
+def _is_hit_ru(name, meta):
+    if (meta.get('хит') or '').strip().lower() in ('да', 'yes', '1') or re.search(r'\bХИТ\b', name):
+        return True
+    return any(re.sub(r'^\d{4}-\d\d-\d\d [\d-]{4,5} ', '', f.name) == name for f in DONE.glob('*.txt'))
+
+def _is_hit(name, j=None):
+    return bool((j or {}).get('сильные')) or not name.startswith('000 ')
+
 def choose_groups(available, topic, day, region=None, lang='ru', ua_skip=False):
     """Набор групп на пост.
     Темы «новости», «испания» (01.12.2026, ускоренный тест): 2 сильные + 2 средние + 5 тестовых;
@@ -774,9 +879,9 @@ def choose_groups(available, topic, day, region=None, lang='ru', ua_skip=False):
     other = 'общая' if main == 'испания' else 'испания'
     quota = dict(rule['quota'])
     if lang == 'ua':
-        n_proven, n_medium, n_tests = MIX_UA
+        n_proven, n_medium, n_tests = (UA_LIMIT, 0, 0) if _HIT else MIX_UA
     else:
-        n_proven, n_medium, n_tests = MIX.get(topic, (PROVEN, MEDIUM, TESTS))
+        n_proven, n_medium, n_tests = (9, 0, 0) if _HIT_RU else MIX.get(topic, (PROVEN, MEDIUM, TESTS))
     size = n_proven + n_medium + n_tests
     if sum(quota.values()) > size:           # квоты типов под размер набора (у новостей всё в «испания»)
         quota[main] = max(0, size - quota[other])
@@ -792,7 +897,7 @@ def choose_groups(available, topic, day, region=None, lang='ru', ua_skip=False):
     def pool(typ, status, relax, taken):
         if lang == 'ua':                     # 18.11.2026, Евгений: украинские группы строго по ротации, без послаблений
             relax = 0
-        out = [n for n in available if n in reg and n not in used_today and n not in taken
+        out = [n for n in available if n in reg and n not in used_today and n not in taken and n not in skip_old
                and reg[n]['тип'] == typ and _status(reg[n], today) == status
                and reg[n].get('жанр', 'интересное') in genres
                and ((reg[n].get('язык') == 'ua') if lang == 'ua' else reg[n].get('язык') != 'ua')   # 18.12.2026, Евгений: русский пост в украинские группы не идёт никогда, нет украинской версии — пост туда не попадает
@@ -832,12 +937,16 @@ def choose_groups(available, topic, day, region=None, lang='ru', ua_skip=False):
                     log(f'«{typ}»: групп с перерывом не хватает, ослабляю перерыв')
         return got
 
+    skip_old = set(_OLD_GROUPS) if (_HIT_RU and lang != 'ua') else set()
     picked = []
     # 1) тестовые, 2) средние, 3) сильные (проверенные)
     take('тест', n_tests)
     take('средняя', n_medium)
     take('проверенная', n_proven)
-    if len(picked) < size:                   # какого-то уровня не хватило — добираем другими (перерыв испанских не ослабляется)
+    if skip_old and len(picked) < HIT_MIN:     # новых сильных почти нет — берём и прошлые (Евгений: «даже если в те пройдёт, ничего страшного»)
+        skip_old = set()
+        take('проверенная', n_proven - len(picked))
+    if len(picked) < size and not (_HIT if lang == 'ua' else _HIT_RU):   # какого-то уровня не хватило — добираем другими (перерыв испанских не ослабляется)
         for status in ('проверенная', 'средняя', 'тест'):
             take(status, size - len(picked))
     if len(picked) < size:
@@ -999,19 +1108,23 @@ def _ua_only(page, j):
         raise RuntimeError(f"нет текста в «Посты\\Новости UA»: {j['file']}")
     meta, text = _parse(ua_path)
     text, _cut = fb_clean(text)
-    photo = _pick_photo(meta, text)
+    photo, known = _ua_photo(meta, ua_path.name)
+    if not known:
+        photo = _pick_photo(meta, text)
     j['_meta'] = meta
     kind = j.get('ua_kind', 'news_evening')
-    global _UA_FEW
+    global _UA_FEW, _HIT
     _UA_FEW = False
+    _HIT = _is_hit(j['file'], j)              # 21.12.2026: хит — только сильные группы
     _window(page, 'normal')
     try:
         warm_up(page)
         ok = _headline_groups(page, j, kind, ua_path, text, 'новости', photo, lang='ua')
     finally:
+        hit, _HIT = _HIT, False
         _window(page, 'minimized')
-    if not ok and _UA_FEW and not j.get('dry') and j.get('defer', 0) < 2:
-        _ua_defer(j['file'], kind, j.get('defer', 0))   # 30.11.2026: групп мало — на завтра, сегодняшние повторы не нужны
+    if not ok and _UA_FEW and not j.get('dry') and j.get('defer', 0) < (HIT_DEFER if hit else 2):
+        _ua_defer(j['file'], kind, j.get('defer', 0), hit)   # 30.11.2026: групп мало — на завтра, сегодняшние повторы не нужны
         raise DryRun()                                  # задание закрывается без «ГОТОВО» и без «ОШИБКА»
     if not ok:
         raise RuntimeError('украинская версия не ушла — см. строку «ШАПКА UA» выше')
@@ -1028,7 +1141,7 @@ def publish(page, j):
     kind = j['kind']
     if kind == 'ua_only':                      # 28.11.2026: дослать только украинскую версию
         return _ua_only(page, j)
-    path = _next_text(kind)
+    path = _next_text(kind, j.get('day'))
     if not path:
         raise RuntimeError(f"нет текста в «Посты!\\{FOLDER_NAMES.get(kind, 'Длинные')}» — слот пропущен")
     meta, text = _parse(path)
@@ -1048,6 +1161,12 @@ def publish(page, j):
     photo = _pick_photo(meta, text) if kind in ('long', 'photo') + NEWS_KINDS else None
     j['_meta'] = meta
     bg = ''
+    global _HIT_RU, _OLD_GROUPS
+    _HIT_RU = _is_hit_ru(path.name, meta)      # 21.12.2026: повтор залетевшего — только сильные группы
+    if _HIT_RU:
+        try: _OLD_GROUPS = _old_groups(meta)
+        except Exception as e: log(f"повтор: группы первого выхода не прочитал ({str(e)[:100]})")
+        log(f"ХИТ повторно: «{path.name[:50]}» — только сильные группы, обхожу прошлые ({len(_OLD_GROUPS)})")
 
     _window(page, 'normal')
     try:
@@ -1067,6 +1186,8 @@ def publish(page, j):
                 except Exception: pass
                 time.sleep(random.uniform(90, 180))
     finally:
+        _HIT_RU = False
+        _OLD_GROUPS = set()
         _window(page, 'minimized')
 
 # ---------- ШАПКА В ГРУППАХ (решение Евгения 12.11.2026 10:39–10:44, файл «FB — новости с шапкой-заголовком в группах») ----------
@@ -1192,15 +1313,23 @@ def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip
     lines = text.split('\n')
     head = lines[0].strip()
     body = '\n'.join(lines[1:]).strip('\n')
+    if lang == 'ua' and len(head) > 150:
+        # 21.12.2026 (сбой UA «Лосось»): первый абзац длиннее 150 знаков — шапкой берём первое предложение,
+        # остаток абзаца уходит в текст. Только украинская версия. Копия до правки — textposts.py.bak-2112uahead
+        m = re.match(r'(.{20,149}?[.!?…])\s+(?=[«"A-ZА-ЯЁІЇЄҐ0-9])(.+)$', head)
+        if m:
+            head = m.group(1).rstrip('.')
+            body = (m.group(2) + '\n\n' + body).strip('\n')
+            log(f'{tag}: первый абзац длинный, шапкой взял первое предложение ({len(head)} зн.)')
     if not head or len(head) > 150 or not body:
-        log('ШАПКА: не вышло — нет шапки первой строкой, ушло старым способом')
+        log(f'{tag}: не вышло — нет шапки первой строкой, ушло старым способом')
         return False
     step, sent = 'выбор групп', False
     try:
         reg = _jload(GROUPS, {})
         avail = [n for n, g in reg.items() if _status(g) in ('проверенная', 'средняя', 'тест')]
         plan9 = choose_groups(avail, topic, j['day'], (j.get('_meta') or {}).get('регион'), lang, ua_skip)[:limit]
-        if len(plan9) < 2:
+        if len(plan9) < (HIT_MIN if _HIT and lang == 'ua' else 2):
             if lang == 'ua':
                 global _UA_FEW
                 _UA_FEW = True               # 30.11.2026: украинских групп с перерывом 3 дня к вечеру не хватает — перенос на завтра
@@ -1374,14 +1503,16 @@ def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip
 _UA_FEW = False
 UA_DEFER_TIMES = ('12:40', '13:50', '16:30', '20:10', '21:50')
 
-def _ua_defer(name, ua_kind, defer=0):
+def _ua_defer(name, ua_kind, defer=0, strong=False):
     """30.11.2026 (Евгений: «чини»): украинская версия не ушла, потому что свободных украинских групп мало
     (перерыв 3 дня, к вечеру все заняты). Сегодня повторять бесполезно — ставлю задание ua_only на завтра,
     на свободное время (не ближе 40 минут к другим заданиям дня). Уже стоит ua_only на этот файл — второй не ставлю.
     Копия до правки — textposts.py.bak-3011few"""
     for f in QUEUE.glob('*_fbtext_ua_only*.json'):
         try:
-            if json.loads(f.read_text(encoding='utf-8-sig')).get('file') == name:
+            q = json.loads(f.read_text(encoding='utf-8-sig'))
+            # 21.12.2026: задание, которое идёт прямо сейчас (время уже наступило), — это мы сами, иначе перенос терялся
+            if q.get('file') == name and q.get('at', '') > f'{datetime.datetime.now():%Y-%m-%d %H:%M}':
                 log(f"ШАПКА UA: досылка «{name[:40]}» уже стоит ({f.name[:16]})")
                 return f.name[:16]
         except Exception:
@@ -1401,6 +1532,8 @@ def _ua_defer(name, ua_kind, defer=0):
         pick = UA_DEFER_TIMES[-1]
     job = {'platform': 'fbtext', 'kind': 'ua_only', 'file': name, 'ua_kind': ua_kind,
            'day': f'{day:%Y-%m-%d}', 'slot': 'UA', 'at': f'{day:%Y-%m-%d} {pick}', 'defer': defer + 1}
+    if strong:
+        job['сильные'] = True
     words = '_'.join(re.sub(r'^000 \d\d\.\d\d ', '', Path(name).stem).split()[:3])
     (QUEUE / f"{day:%Y-%m-%d}_{pick.replace(':', '')}_fbtext_ua_only_{words}.json").write_text(
         json.dumps(job, ensure_ascii=False), encoding='utf-8')
@@ -1412,18 +1545,22 @@ def _ua_groups(page, j, kind, path, topic, photo, ua_path):
     try:
         ua_meta, ua_text = _parse(ua_path)
         ua_text, _cut = fb_clean(ua_text)
-        global _UA_FEW
+        photo, _ = _ua_photo(ua_meta, ua_path.name, photo)   # 21.12.2026: у хита под именем «С-…» своё «@фото»
+        global _UA_FEW, _HIT
+        _HIT = _is_hit(ua_path.name)
         _UA_FEW = False
         ok = _headline_groups(page, j, kind, path, ua_text, topic, photo, lang='ua')
         if ok:
             (DONE / 'UA').mkdir(exist_ok=True)
             shutil.move(str(ua_path), str(DONE / 'UA' / f'{datetime.datetime.now():%Y-%m-%d %H%M} {ua_path.name}'))
         elif _UA_FEW and not j.get('dry'):
-            _ua_defer(ua_path.name, kind)
+            _ua_defer(ua_path.name, kind, strong=_HIT)
     except DryRun:
         raise
     except Exception as e:
         log(f"ШАПКА UA: сбой — {str(e).splitlines()[0][:150] if str(e) else type(e).__name__}")
+    finally:
+        _HIT = False
 
 def _publish(page, j, kind, path, text, topic, photo, bg):
     warm_up(page)
@@ -1528,6 +1665,7 @@ def _after_post(j, kind, path, text, photo, up, picked, bg, page, note=None, top
     stamp = f'{datetime.datetime.now():%Y-%m-%d %H%M}'
     shutil.move(str(path), str(DONE / f'{stamp} {path.name}'))
     if photo:
+        _remember_photo(path.name, photo)
         USED_PHOTO.mkdir(exist_ok=True)
         shutil.move(str(photo), str(USED_PHOTO / photo.name))
         if up != photo:
