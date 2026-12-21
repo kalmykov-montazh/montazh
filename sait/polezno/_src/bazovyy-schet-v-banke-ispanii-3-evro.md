@@ -6,6 +6,8 @@ updated: 2026-12-18
 mesto: 2026-12-05
 sources: Банк Испании — базовый платёжный счёт | https://www.bde.es/f/webbe/INF/MenuHorizontal/AreasActuacion/conducta/ficheros/Sesion2GuiaAccesoalosserviciosbancariosbasicosCpb.pdf; Союз потребителей Мадрида — бесплатный базовый счёт | https://ucemadrid.com/gratuidad-de-las-cuentas-de-pago-basicas-para-colectivos-en-situacion-de-vulnerabilidad/
 tema: Деньги
+alt_en: basic-bank-account-spain
+alt_es: cuenta-de-pago-basica-espana
 ---
 В Испании есть счёт, который любой банк обязан открыть почти каждому, кто живёт в Евросоюзе, и брать за него не больше 3 евро в месяц. Называется он базовый платёжный счёт (cuenta de pago básica). Сами банки о нём рассказывают редко, поэтому о нём нужно спросить прямо.
 

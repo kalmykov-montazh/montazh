@@ -149,3 +149,5 @@
 2026-12-21 | https://kalmykovgroup.com/gaidy/vnzh-posle-vremennoy-zashchity-ua | 21.12 запрошено
 2026-12-21 | https://kalmykovgroup.com/es/guias/arraigo-2027-tipos-requisitos | 21.12 запрошено
 2026-12-21 | https://kalmykovgroup.com/en/guides/arraigo-spain-2027-residence-permit | 
+2026-12-21 | https://kalmykovgroup.com/en/guides/basic-bank-account-spain | 
+2026-12-21 | https://kalmykovgroup.com/es/guias/cuenta-de-pago-basica-espana | 

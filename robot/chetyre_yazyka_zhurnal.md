@@ -11,3 +11,4 @@
 - 18.12 03:06 | kak-proverit-hozyaina-kvartiry-v-ispanii — добавлены EN, ES | EN how-to-check-landlord-spain-before-paying-deposit | ES como-comprobar-propietario-piso-alquiler-espana | осталось статей 17
 - 19.12 03:04 | zalog-i-propiska-pri-vyezde — добавлены EN, ES | EN landlord-keeping-deposit-until-deregistered-spain | ES devolucion-fianza-alquiler-baja-padron | осталось статей 15
 - 20.12 03:19 | mozhet-li-hozyain-voyti-v-kvartiru-bez-razresheniya — добавлены UA, EN, ES | EN can-landlord-enter-rented-apartment-without-permission-spain | ES puede-el-propietario-entrar-en-el-piso-alquilado-sin-permiso | осталось статей 14
+- 21.12 03:34 | bazovyy-schet-v-banke-ispanii-3-evro — добавлены EN, ES | EN basic-bank-account-spain | ES cuenta-de-pago-basica-espana | осталось статей 13
