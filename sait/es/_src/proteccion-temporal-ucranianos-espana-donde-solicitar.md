@@ -1,6 +1,7 @@
 title: Protección temporal en España para ucranianos: dónde solicitarla y qué hacer los primeros días
 description: Teléfonos de cita en Madrid, Málaga y Barcelona, correo de la comisaría de Valencia, qué documentos llevar y qué hacer después de la resolución.
 date: 2026-12-14
+updated: 2026-12-21
 tema: Documentos
 kind: guide
 cta: esim
@@ -10,9 +11,13 @@ sources: Ministerio de Inclusión y Migraciones — régimen general de extranje
 ---
 La protección temporal en España se solicita en persona, en la Policía Nacional. Es gratuita y la resolución llega en 24 horas. Para los ucranianos, la protección en la Unión Europea está prorrogada hasta el 4 de marzo de 2028. Aquí tienes un resumen de adónde acudir según la ciudad y qué hacer justo después de presentar la solicitud.
 
+## Prórroga hasta 2028 y tarjeta TIE
+
+La prórroga es automática y no hay que presentar nada. Las tarjetas TIE ya expedidas valen hasta el 4 de marzo de 2027 por la Orden INT/96/2026, aunque la tarjeta muestre una fecha anterior. A 21 de diciembre de 2026 todavía no hay una orden nueva para las tarjetas. La última salió el 17 de febrero.
+
 ## Adónde llamar y adónde ir
 
-Si no sabes por dónde empezar, llama a la línea gratuita del ministerio sobre protección temporal: **+34 91 399 00 09**. Te explicarán el procedimiento de tu provincia.
+Si no sabes por dónde empezar, llama a la línea gratuita del ministerio sobre protección temporal, **+34 91 399 00 09**. Te explicarán el procedimiento de tu provincia.
 
 - Madrid: cita en el centro CREADE de Pozuelo de Alarcón, **+34 666 800 194**. Atienden en español y en ucraniano.
 - Málaga: CREADE, **+34 628 216 478**, de lunes a viernes de 8 a 18 h.

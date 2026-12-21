@@ -502,7 +502,7 @@ def build_ua(items, ua):
     for slug, u in ua.items():
         ru = next((x for x in items if x['slug'] == slug), None)
         if not ru: continue
-        a = {**ru, **{k: v for k, v in u.items() if k in ('title', 'description', 'body', 'updated')}}
+        a = {**ru, **{k: v for k, v in u.items() if k in ('title', 'description', 'body', 'updated', 'sources')}}
         h = redesign_polezno(article(a, items, lang='uk', ua_ok=True))
         h, miss = ua_build.translate(h, d)
         h = h.replace('<html lang="ru"', '<html lang="uk"').replace('href="/polezno/"', 'href="/ua"')
