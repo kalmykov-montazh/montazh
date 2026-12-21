@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+21.12 Фейхоо и Vox договор о парламенте | https://kalmykovgroup.com/novosti/2026-12-21-pp-i-vox-dogovorilis-kto-vozglavit-novyy-parlament-ispanii | полная
 21.12 Скидка на бензин в январе 15 центов вместо 20 на д | https://kalmykovgroup.com/novosti/2026-12-21-skidka-na-benzin-v-yanvare-15-tsentov-vmesto-20-na-dizel-ost | коротко
 21.12 Перец и семена, список вырос | https://kalmykovgroup.com/novosti/2026-12-21-spisok-produktov-s-yadovitymi-semenami-v-ispanii-snova-vyros | коротко
 21.12 Последний Совет министров Санчеса | https://kalmykovgroup.com/novosti/2026-12-21-pravitelstvo-pomiluet-byvshego-genprokurora-osuzhdennogo-na | полная
@@ -38,4 +39,3 @@
 09.12 Лотерея сколько остаётся после налога | https://kalmykovgroup.com/novosti/2026-12-09-skolko-ostaetsya-ot-vyigrysha-v-rozhdestvenskoy-loteree-posl | полная
 08.12 Новое правительство в январе | https://kalmykovgroup.com/novosti/2026-12-08-novoe-pravitelstvo-v-ispanii-zhdut-ne-ranshe-serediny-yanvar | полная
 07.12 Радар больше всех штрафов | https://kalmykovgroup.com/novosti/2026-12-07-radar-kotoryy-vypisal-bolshe-vseh-shtrafov-v-ispanii-stoit-p | полная
-07.12 Забастовка автотранспорта 23 и 24 декабря | https://kalmykovgroup.com/novosti/2026-12-07-zabastovka-avtobusov-i-gruzovikov-23-i-24-dekabrya-poka-v-si | полная
