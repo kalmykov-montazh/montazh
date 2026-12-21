@@ -5,6 +5,7 @@ import json,os,re,sys
 D=os.path.dirname(os.path.abspath(__file__)); S=json.load(open(f'{D}/spisok.json')); P={x['imya']:x for x in S}
 # 20.12.2026 (Евгений, единая концепция): половина круга — поездки и VPN, юристы 3 из 20 (потолок 35%), остальное партнёры. Калькулятор и разбор договора — только в ролик ровно на эту тему
 # 21.12.2026: круг 30 — 16 поездки и VPN, юристы 5, партнёры 7, своё 2; плашки-ситуации Muse
+# 21.12.2026: круг 30 — 16 поездки и VPN, юристы 5, партнёры 7, своё 2; плашки-ситуации Muse
 KRUG=['oteli', 'yurist', 'otel_pervye', 'shkoly', 'bilety', 'vpn_bank', 'ipoteka', 'reys_otmenili', 'strahovka_vnzh', 'arenda_avto', 'zashita_vnzh', 'rodnye', 'esim', 'perevod', 'bagazh_vecher', 'yuristy', 'poezda', 'avto', 'transfer', 'vpn', 'shkoly_viza', 'avto_svoey', 'yurist', 'strahovka_poezdka', 'shpargalki', 'paromy', 'strahovka', 'polet', 'yuristy', 'vse_dlya_zhizni']
 def png(i): return f'{D}/png/{i}.png'
 def krug(n): return KRUG[n%len(KRUG)]
