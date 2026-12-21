@@ -307,7 +307,7 @@ def mapdown(lang, ru):
 
 def schools(lang):
     x = TX[lang]; base = SCH_DIR[lang]
-    cards = ''.join(f'<a class="shkc" href="{base}{k}/?src=main"><b>{n}</b><span>{d}</span><i>{c}</i><em>{x["shk_req"]} {n.split()[0]} →</em></a>' for k, n, d, c in x['shk'])
+    cards = ''.join(f'<a class="shkc shkph-on" href="{base}{k}/?src=main"><span class="shkph" style="background-image:url(/img/d/shk{nn}.webp);background-size:cover;background-position:center" aria-hidden="true"></span><b>{n}</b><span>{d}</span><i>{c}</i><em>{x["shk_req"]} {n.split()[0]} →</em></a>' for nn, (k, n, d, c) in enumerate(x['shk'], 1))
     return (f'<section class="shk" aria-labelledby="h-shk"><div class="kg-sh"><div><p class="kg-eye">{x["shk_eye"]}</p><h2 id="h-shk">{x["shk_h"]}</h2>'
             f'<p class="shks">{x["shk_s"]}</p></div></div><div class="shkw">{cards}'
             f'<a class="shkb" href="{base}?src=main">{x["shk_b"]}<small>{x["shk_bs"]}</small></a></div>'
