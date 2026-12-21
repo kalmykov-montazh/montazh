@@ -10,7 +10,7 @@ SITE = Path(__file__).resolve().parent.parent / 'sait'
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 PAGES = ['shkoly', 'shkoly/aip', 'shkoly/espanole', 'shkoly/euroace', 'strahovka', 'poezdki', 'pokupki', 'specialisty',
-         'oae', 'kondicionery', 'mebel', 'upravlenie', 'perevod-deneg', 'rastamozhka']
+         'oae', 'zhile', 'kondicionery', 'mebel', 'upravlenie', 'perevod-deneg', 'rastamozhka']
 
 def ua_url(path):
     """/shkoly/aip/ -> /shkoly/aip/ua, если украинская версия есть."""

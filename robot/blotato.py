@@ -144,6 +144,7 @@ _TH_LBL = {
  "remont": "🔨 Ремонт квартиры под ключ",
  "kondicionery": "❄️ Кондиционеры: установка и чистка",
  "legalizaciya": "💶 Перевод денег из Украины в Испанию с документами для испанского банка",
+ "zhile": "🔑 Хотите снять, сдать, купить или продать квартиру в Валенсии? Оставьте заявку, агент свяжется с вами",
  "upravlenie": "🏠 Сдаёте квартиру и некогда ею заниматься? Управление под ключ",
  "bbva": "💳 Счёт в BBVA и бонус до 450 € по коду приглашения",
  "cheklist": "📋 Бесплатный чек-лист: 10 пунктов до подписи договора аренды",
@@ -198,6 +199,7 @@ _TH_TOPIC = [
     ('временн\\S* защит|\\bnie\\b|\\btie\\b|прописк|empadron|переезд|приехал|украин\\S* беженц|creade', 'priehal'),
     ('открыть сч[её]т|банковск\\S* сч[её]т|\\bbbva\\b|банк\\S* (комисс|карт)', 'bbva'),
     ('договор\\S* (купл|покуп)|купл\\S*.продаж', 'yuristy'),   # 17.12.2026: покупку не разбираем, к юристам
+    ('(снять|продать|купить|покупк\\S*|продаж\\S*|аренд\\S*|съ[её]м\\S*) (квартир|жиль|комнат)', 'zhile'),  # 21.12.2026 Сергей берёт всех
     ('договор\\S* аренд|аренд\\S* (квартир|жиль)|залог|хозяин|арендатор|съ[её]м', 'oteli'),  # 20.12.2026: продаём отель на первое время, гайд реже
     ('договор\\S* аренд', 'razbor'),
     ('договор\\S* аренд', 'videogaid'),
@@ -237,10 +239,10 @@ _TH_TOPIC = [
     ('цен[аыу]|св[её]т\\b|зарплат|пенси|меркадон|деньг|\\bевро\\b', 'ekonomika'),
     ('закон|новост|забастов', 'novosti'),
 ]
-_TH_RING = ["avto", "yuristy", "oteli", "espanole", "bilety", "petgood", "vpn", "ipoteka", "transfer", "simbye", "kompensaciya", "strahovka", "bagazh", "amazon", "trainline", "legalizaciya", "oteli", "novosti", "avto", "yuristy", "bilety", "aip", "muzei", "petplan", "paromy", "rastamozhka", "airalo", "priehal", "surfshark", "euroace", "welcome", "ekonomika", "oteli", "economybookings", "upravlenie", "axa", "wattcycle", "kompensaciya", "sroki", "avto", "espanole", "ekskursii", "tui", "ipoteka", "bilety", "vpn", "mebel", "fit2trip", "novosti", "falyas", "bbva", "esim", "transfer", "arendagaid", "simbye", "oae", "bagazh", "igry", "getrentacar", "remont", "tiqets", "ekonomika", "saily"]  # 20.12.2026: та же концепция, калькулятора и разбора нет
+_TH_RING = ["avto", "yuristy", "oteli", "espanole", "bilety", "petgood", "vpn", "ipoteka", "transfer", "simbye", "kompensaciya", "zhile", "bagazh", "amazon", "trainline", "legalizaciya", "oteli", "novosti", "avto", "yuristy", "bilety", "aip", "muzei", "petplan", "paromy", "rastamozhka", "airalo", "priehal", "surfshark", "euroace", "welcome", "ekonomika", "oteli", "economybookings", "upravlenie", "axa", "wattcycle", "kompensaciya", "sroki", "avto", "espanole", "ekskursii", "tui", "ipoteka", "bilety", "vpn", "mebel", "fit2trip", "novosti", "falyas", "bbva", "esim", "transfer", "arendagaid", "simbye", "oae", "bagazh", "igry", "getrentacar", "zhile", "tiqets", "ekonomika", "saily"]  # 20.12.2026: та же концепция, калькулятора и разбора нет
 
 # 08.12.2026 (решение Евгения): текстовые посты в Threads залетают чаще роликов — под ними только денежная реклама (состав с 20.12.2026 — «Реклама и концовки — единая концепция»)
-_TH_MONEY = ["avto", "yuristy", "oteli", "espanole", "bilety", "ipoteka", "simbye", "vpn", "strahovka", "kompensaciya", "yuristy", "avto", "rastamozhka", "transfer", "aip", "oteli", "legalizaciya", "bagazh", "euroace", "trainline", "yuristy", "bilety", "upravlenie", "axa", "arendagaid", "vpn", "oteli", "ipoteka", "falyas", "espanole"]  # 20.12.2026: единая концепция — половина поездки и VPN, юристы 10%, остальное партнёры, своё раз за круг
+_TH_MONEY = ["avto", "yuristy", "oteli", "espanole", "bilety", "ipoteka", "simbye", "vpn", "zhile", "kompensaciya", "yuristy", "avto", "rastamozhka", "transfer", "aip", "oteli", "legalizaciya", "bagazh", "euroace", "trainline", "yuristy", "bilety", "upravlenie", "axa", "zhile", "vpn", "oteli", "ipoteka", "falyas", "espanole"]  # 20.12.2026: единая концепция — половина поездки и VPN, юристы 10%, остальное партнёры, своё раз за круг
 
 def _th_is_text(c):
     m = [str(u).lower() for u in (c.get('mediaUrls') or [])]

@@ -51,12 +51,12 @@ textarea{min-height:96px;resize:vertical}.ph{display:flex;gap:8px}.ph select{fle
 <div id="tgw" style="display:none"><label for="tg">Имя пользователя в Telegram <span class="muted">(если есть)</span></label><input type="text" id="tg" maxlength="41" placeholder="@username"></div>
 <label>Что вас интересует? <i>*</i> <span class="muted">можно несколько</span></label>
 <div class="svc" id="svc">
-<button type="button">Сдавать посуточно туристам</button>
-<button type="button">Сдавать на сезон, от 11 дней</button>
-<button type="button">Сдавать надолго, от 11 месяцев</button>
-<button type="button">Сдавать по комнатам</button>
-<button type="button">Подготовить квартиру к сдаче</button>
-<button type="button">Прочее</button>
+<button type="button" data-v="Сдавать посуточно туристам">Сдавать посуточно туристам</button>
+<button type="button" data-v="Сдавать на сезон, от 11 дней">Сдавать на сезон, от 11 дней</button>
+<button type="button" data-v="Сдавать надолго, от 11 месяцев">Сдавать надолго, от 11 месяцев</button>
+<button type="button" data-v="Сдавать по комнатам">Сдавать по комнатам</button>
+<button type="button" data-v="Подготовить квартиру к сдаче">Подготовить квартиру к сдаче</button>
+<button type="button" data-v="Прочее">Прочее</button>
 </div>
 <label>Где квартира? <i>*</i></label>
 <div class="chips" id="sum"><button type="button" data-v="Валенсия">Валенсия</button><button type="button" data-v="До 40 км от Валенсии">До 40 км от Валенсии</button><button type="button" data-v="Другой город">Другой город</button></div>
@@ -81,7 +81,7 @@ document.querySelectorAll('#svc button').forEach(function(b){b.addEventListener(
 document.querySelectorAll('#sum button').forEach(function(b){b.addEventListener('click',function(){sum=b.dataset.v;document.querySelectorAll('#sum button').forEach(function(x){x.classList.toggle('on',x.dataset.v===sum)})})});
 $('frm').addEventListener('submit',function(e){e.preventDefault();
   var name=$('nm').value.trim(),num=$('tl').value.replace(/[^0-9]/g,''),cc=$('cc').value,tgu=$('tg').value.trim();
-  var svc=[].map.call(document.querySelectorAll('#svc button.on'),function(b){return b.textContent});
+  var svc=[].map.call(document.querySelectorAll('#svc button.on'),function(b){return b.dataset.v||b.textContent});
   var phone=cc?cc+num.replace(/^0+/,''):'+'+num,er=$('er');
   if(name.length<2)return er.textContent='Укажите имя';
   if(phone.replace(/\D/g,'').length<8)return er.textContent='Проверьте номер телефона';

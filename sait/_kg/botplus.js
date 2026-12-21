@@ -35,6 +35,7 @@ const P = {
   arendagaid:  { text: '📘 Гайд «Аренда жилья в Испании» — 19 €', url: SITE + '/go/arendagaid?src=bot' },
   pokupkagaid: { text: '🏠 Гайд «Покупка жилья 2027» + калькулятор — 19 €', url: SITE + '/go/pokupkagaid?src=bot' },
   strahovka:   { text: '🛡 Страховка жилья и здоровья: заявка специалисту', url: SITE + '/strahovka/?src=bot' },
+  zhile:       { text: '🔑 Снять, сдать, купить или продать квартиру', url: SITE + '/zhile/?src=bot' },
   upravlenie:  { text: '🏠 Сдаёте квартиру? Возьмём в управление', url: SITE + '/upravlenie/?src=bot' },
   espanole:    { text: '🇪🇸 Испанский в Валенсии — школа Españolé', url: SITE + '/shkoly/espanole/?src=bot' },
   aip:         { text: '🎓 Учебная виза: годовой курс испанского', url: SITE + '/shkoly/aip/?src=bot' },
@@ -50,19 +51,19 @@ const P = {
 // Какие партнёры под какой шпаргалкой
 // 13.12.2026 (Евгений): только по теме шпаргалки. Было: BBVA под ВНЖ, юристы под штрафами, канал квартир под арендой
 const BY_GUIDE = {
-  chek: ['razbor', 'videogaid'], chekua: ['razbor', 'videogaid'], lovushki: ['videogaid', 'razbor'], otkazy: ['poiskgaid', 'razbor'],
+  chek: ['razbor', 'videogaid'], chekua: ['razbor', 'videogaid'], lovushki: ['videogaid', 'razbor'], otkazy: ['zhile', 'poiskgaid', 'razbor'],
   klimat: ['poiskgaid', 'priehal'], zadatok: ['ipoteka', 'pokupkagaid', 'yuristy'], vnzh: ['yuristy', 'priehal'],
   ucheba: ['aip', 'espanole'],
   oshibki: ['yuristy', 'priehal'], oshibkiua: ['yuristy', 'priehal'], shtrafy: ['rastamozhka', 'avto'],
 };
 // 13.12.2026: после выдачи платного гайда — сообщение «Пригодится по теме» с партнёрами по теме гайда
 export const BY_PAID = {
-  arenda: ['razbor', 'strahovka'], poisk: ['razbor', 'strahovka'], video: ['razbor', 'strahovka'], pervye: ['yuristy', 'bbva', 'strahovka'],
-  pokupka: ['ipoteka', 'yuristy'], hozyain: ['upravlenie', 'yuristy'], ispanskiy: ['espanole', 'aip'], valencia: ['oteli', 'transfer'], fallas: ['oteli', 'transfer'],
+  arenda: ['razbor', 'zhile'], poisk: ['zhile', 'razbor'], video: ['razbor', 'strahovka'], pervye: ['yuristy', 'bbva', 'strahovka'],
+  pokupka: ['ipoteka', 'zhile'], hozyain: ['upravlenie', 'zhile'], ispanskiy: ['espanole', 'aip'], valencia: ['oteli', 'transfer'], fallas: ['oteli', 'transfer'],
 };
 // украинские подписи для кнопок под украинскими шпаргалками
-const UA_TXT = { yuristy: '⚖️ Юрист: безкоштовна консультація', priehal: '📗 Гайд «Приїхав в Іспанію»: захист, TIE, банк покроково', razbor: '📝 Розбір договору оренди — від 80 €', videogaid: '🎬 Відеогайд «Договір без пасток» — 29 €' };
-const BY_SEG = { rent: ['razbor', 'realty'], buy: ['ipoteka', 'yuristy'], move: ['yuristy', 'priehal', 'rastamozhka'], live: ['yuristy', 'iberdrola', 'bbva'], trip: ['oteli', 'avto', 'esim'],
+const UA_TXT = { zhile: '🔑 Зняти, здати, купити або продати квартиру', yuristy: '⚖️ Юрист: безкоштовна консультація', priehal: '📗 Гайд «Приїхав в Іспанію»: захист, TIE, банк покроково', razbor: '📝 Розбір договору оренди — від 80 €', videogaid: '🎬 Відеогайд «Договір без пасток» — 29 €' };
+const BY_SEG = { rent: ['zhile', 'razbor', 'realty'], buy: ['zhile', 'ipoteka', 'yuristy'], move: ['yuristy', 'priehal', 'rastamozhka'], live: ['yuristy', 'iberdrola', 'bbva'], trip: ['oteli', 'avto', 'esim'],
   learn: ['espanole', 'aip', 'shkoly'], car: ['calcrast', 'rastamozhka'] };   // 17.12.2026
 
 export function partnerRows(keys) { return (keys || []).filter(k => P[k]).map(k => [P[k]]); }

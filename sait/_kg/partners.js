@@ -126,9 +126,9 @@ export const PARTNERS = {
       es: '¡Hola, Sergey! Me interesa la gestión de mi piso. Solicitud {num}',
     },
   },
-  // 21.12.2026: аренда — Серж (Сергей, Гандия/Валенсия, WhatsApp +34 643 25 62 58). 10 % с поселения, договорились устно, только аренда.
-  // СКРЫТЫЙ (hidden): на сайте, в каталоге и в рекламе его НЕТ и не ставим. Ссылку Евгений даёт людям сам в личку: kalmykovgroup.com/go/arenda?src=<сеть>.
-  // Прямой номер не светим: превью и роботы видят только страницу с окошком. Копия заявки — в BOT_KV zayavka:arenda:<номер>. Номер АР-N с 1. Бот: start=reg_arenda
+  // 21.12.2026: недвижимость — Сергей (Серж, Валенсия и Гандия, WhatsApp +34 643 25 62 58). 10 % с поселения, договорились устно.
+  // Берёт всех: снять, сдать, купить, продать. Страница и форма /zhile/ (functions/p/zhile-zayavka.js), она на сайте и в рекламе (ключ zhile);
+  // ссылки в личку /go/arenda и /go/arenda-s ведут туда же. Прямой номер до заявки не светим (hidden). Номер АР-N с 1. Бот: start=reg_arenda
   arenda: {
     prefix: 'АР', who: 'Сергей', topic: 'аренда жилья', hidden: true,
     sheet: 'Аренда (Сергей)',               // таблица «Заявки — Аренда (Сергей)…»: пишет общий Apps Script школ (SHEET_SCRIPT), новые сверху, без Google-формы
@@ -164,12 +164,17 @@ export async function nextNumber(env, key) {
 
 // 21.12.2026: таблица без Google-формы. Скрипт «Школы — заявки» (scripts/shkoly/shkoly_zayavki.gs) сам создаёт таблицу по ключу и ставит новую строку сверху; поле to не шлём — письма не уходят
 const SHEET_SCRIPT = 'https://script.google.com/macros/s/AKfycbx7YqbieDuLXDAb46pAXBXW7zHEKEcT71p8pVZWC10RoXV064SMiTWcc_mOeCq-uI518g/exec';
+// строки, которые начинаются с = + - @, таблица приняла бы за формулу — ставим апостроф
+export async function sheetRow(row) {
+  const safe = {};
+  for (const k in row) safe[k] = typeof row[k] === 'string' && /^[=+\-@]/.test(row[k]) ? "'" + row[k] : row[k];
+  try { await fetch(SHEET_SCRIPT, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(safe), redirect: 'follow' }); } catch (e) {}
+}
 export async function logLead(key, num, channel, client, src) {
   const p = PARTNERS[key]; if (!p) return;
   if (p.sheet) {
     const i = String(client || '').lastIndexOf(', ');
-    const row = { school: key, schoolName: p.sheet, num, name: i > 0 ? client.slice(0, i) : client, phone: i > 0 ? "'" + client.slice(i + 2) : '', how: channel, src: src === 'site' ? 'личка' : src, test: /ТЕСТ$/.test(num) };
-    try { await fetch(SHEET_SCRIPT, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(row), redirect: 'follow' }); } catch (e) {}
+    await sheetRow({ school: key, schoolName: p.sheet, num, name: i > 0 ? client.slice(0, i) : client, phone: i > 0 ? client.slice(i + 2) : '', how: channel, src: src === 'site' ? 'личка' : src, test: /ТЕСТ$/.test(num) });
     return;
   }
   if (!p.form) return;

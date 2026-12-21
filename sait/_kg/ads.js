@@ -43,6 +43,7 @@ const A = {
   remont: '🔨 Ремонт квартиры под ключ',
   kondicionery: '❄️ Кондиционеры: установка и чистка',
   legalizaciya: '💶 Перевод денег из Украины в Испанию с документами для испанского банка',
+  zhile: '🔑 Снять, сдать, купить или продать квартиру в Валенсии и Гандии: агент ответит на вашу заявку',   // 21.12.2026 Сергей
   upravlenie: '🏠 Сдаёте квартиру в Валенсии? Управление под ключ: посуточно, надолго или по комнатам',
   bbva: '💳 Счёт в BBVA и бонус до 450 € по коду приглашения',
   cheklist: '📋 Бесплатный чек-лист: 10 пунктов до подписи договора аренды',
@@ -147,21 +148,21 @@ const A = {
 // Не ставим: investory, iberdrola (пауза), автобусы, ситы. Круг до 20.12.2026 — в истории git
 const ROTA_KEYS = [
   'avto', 'yuristy', 'oteli', 'ipoteka', 'bilety', 'amazon', 'simbye', 'espanole', 'vpn', 'oshibki',
-  'kompensaciya', 'rastamozhka', 'transfer', 'alinovym', 'bagazh', 'strahovka', 'trainline', 'yuristy', 'axa', 'arendagaid',
+  'kompensaciya', 'rastamozhka', 'transfer', 'alinovym', 'bagazh', 'zhile', 'trainline', 'yuristy', 'axa', 'arendagaid',
   'oteli', 'sroki', 'avto', 'aip', 'paromy', 'notino', 'falyas', 'legalizaciya', 'bilety', 'yuristy',
   'surfshark', 'euroace', 'ekskursii', 'amazones', 'airalo', 'upravlenie', 'economybookings', 'yuristy', 'welcome', 'priehal',
   'oteli', 'oshibki', 'avto', 'petplan', 'muzei', 'zaryad', 'fit2trip', 'espanole', 'bilety', 'yuristy',
   'vpn', 'mebel', 'kompensaciya', 'petgood', 'getrentacar', 'bbva', 'planb', 'yuristy', 'tiqets', 'valenciagaid',
   'bagazh', 'oshibki', 'simbye', 'ipoteka', 'trainline', 'amazonofertas', 'oteli', 'strahovka', 'tui', 'yuristy',
   'transfer', 'rastamozhka', 'avto', 'philips', 'aviaapp', 'aip', 'saily', 'oshibki', 'gocity', 'cheklist',
-  'avto', 'yuristy', 'oteli', 'remont', 'bilety', 'alidom', 'esim', 'oae', 'vpn', 'sroki',
+  'avto', 'yuristy', 'oteli', 'zhile', 'bilety', 'alidom', 'esim', 'oae', 'vpn', 'sroki',
   'kompensaciya', 'espanole', 'transfer', 'tehnika', 'bagazh', 'legalizaciya', 'trainline', 'yuristy', 'iati', 'pokupkagaid',
   'oteli', 'oshibki', 'avto', 'ipoteka', 'ferryhopper', 'vpechatleniya', 'falyas', 'espanole', 'bilety', 'yuristy',
-  'hidemy', 'rastamozhka', 'sputnik', 'kosmetika', 'amigo', 'strahovka', 'qeeq', 'yuristy', 'welcome', 'ispanskiygaid',
+  'hidemy', 'rastamozhka', 'sputnik', 'kosmetika', 'amigo', 'zhile', 'qeeq', 'yuristy', 'welcome', 'ispanskiygaid',
   'oteli', 'oshibki', 'avto', 'aip', 'audiogid', 'honor', 'axa', 'legalizaciya', 'bilety', 'yuristy',
   'surfshark', 'euroace', 'kompensaciya', 'amazon', 'autoeurope', 'upravlenie', 'sailo', 'yuristy', 'kemping', 'priehal',
   'avto', 'oshibki', 'oteli', 'petplan', 'bilety', 'odezhda', 'simbye', 'espanole', 'vpn', 'yuristy',
-  'kompensaciya', 'mebel', 'transfer', 'nordpass', 'bagazh', 'bbva', 'trainline', 'sroki', 'fit2trip', 'fallasgaid',
+  'kompensaciya', 'mebel', 'transfer', 'nordpass', 'bagazh', 'zhile', 'trainline', 'sroki', 'fit2trip', 'fallasgaid',
   'oteli', 'yuristy', 'avto', 'ipoteka', 'paromy', 'tekstil', 'falyas', 'strahovka', 'bilety', 'yuristy',
   'vpn', 'rastamozhka', 'ekskursii', 'alirasprodazha', 'airalo', 'aip', 'economybookings', 'oshibki', 'welcome', 'razbor',
   'vosk', 'yuristy', 'oteli', 'remont', 'avto', 'amazones', 'axa', 'oae', 'bilety', 'yuristy',
@@ -173,7 +174,10 @@ export const ROTA = ROTA_KEYS.map(k => [k, A[k]]);
 const TOPIC_NEWS = [
   [/эмират|\bоаэ\b|дуба[йея]|абу.даби|шарджа|\buae\b/, 'oae'],
   // 20.12.2026 (Евгений): сначала то, на чём зарабатываем, и словами про ситуацию человека (3-й элемент — своя надпись, до 44 знаков)
+  // 21.12.2026 (Евгений): Сергей берёт всех — снять, сдать, купить, продать (Валенсия и Гандия), страница /zhile/
+  [/(снять|продать|продаж\S*|снима\S*) (квартир|жиль|комнат)|поиск\S* (квартир|жиль)/, 'zhile', '🔑 Нужна квартира в Валенсии? Есть агент'],
   [/покупк\S* (квартир|жиль|дом)|купить (квартир|жиль|дом)|цены на жиль/, 'ipoteka', '🏦 Покупаете квартиру? Брокер по ипотеке'],
+  [/покупк\S* (квартир|жиль|дом)|купить (квартир|жиль|дом)|цены на жиль/, 'zhile', '🏠 Купить или продать квартиру: есть агент'],
   [/сдают|сдать квартир|доход от аренд|нерезидент/, 'upravlenie', '🏠 Сдаёте квартиру? Управление под ключ'],
   [/испанск\S* (язык|курс)|выучить испанск|учить испанск|языков\S* школ|\bdele\b/, 'espanole', '🇪🇸 Учите испанский? Языковая школа'],
   [/испанск\S* (язык|курс)|учить испанск|языков\S* школ|\bdele\b/, 'euroace'],
@@ -229,6 +233,7 @@ const TOPIC_NEWS = [
   [/договор\S* (купл|покуп)|купл\S*.продаж/, 'yuristy'],
   [/договор\S* (купл|покуп)|купл\S*.продаж/, 'pokupkagaid'],
   // 20.12.2026: под арендой сначала отель на первое время и страховка, разбор и гайд — только если эти были недавно
+  [/договор\S* аренд|аренд\S* (квартир|жиль)|залог|хозяин|арендатор|жилец|съ[её]м/, 'zhile', '🔑 Нужна квартира в Валенсии? Есть агент'],
   [/договор\S* аренд|аренд\S* (квартир|жиль)|залог|хозяин|арендатор|жилец|съ[её]м/, 'oteli', '🏨 Ещё ищете квартиру? Отель на 2 недели'],
   [/договор\S* аренд|аренд\S* (квартир|жиль)|залог|хозяин|арендатор|жилец|съ[её]м/, 'strahovka', '🛡 Снимаете квартиру? Страховка жилья'],
   [/договор\S* аренд/, 'razbor'],
@@ -264,6 +269,7 @@ const TOPIC_ECON = [
   [/эмират|\bоаэ\b|дуба[йея]|абу.даби|шарджа|\buae\b/, 'oae'],
   // ПАУЗА 18.12.2026, ждём ответа Tradedoubler: [/сч[её]т\S* за (свет|газ|электр)|тариф\S* (на )?(свет|газ|электр)|цен\S* (на )?(свет|газ|электр)|электроэнерг|электричеств|поставщик\S* (света|газа|электр)|iberdrola|ибердрол/, 'iberdrola'],   // 16.12.2026 Iberdrola
   [/покупк\S* (квартир|жиль)|цены на жиль|ипотек|itp/, 'ipoteka', '🏦 Покупаете квартиру? Брокер по ипотеке'],
+  [/покупк\S* (квартир|жиль)|цены на жиль/, 'zhile', '🏠 Купить или продать квартиру: есть агент'],
   [/покупк\S* (квартир|жиль)|цены на жиль|ипотек|itp/, 'pokupkagaid'],
   [/подар|рождеств|новогодн|нов\S* год|корол\S* маг|три корол|reyes/, 'vpechatleniya'],
   [/(^|[^а-яё])вин[оау]([^а-яё]|$)|винн|винодел/, 'vino'],
@@ -273,6 +279,7 @@ const TOPIC_ECON = [
   [/легализац|происхожден\S* (денег|средств)|перевести деньги|перевод\S* денег|ввоз\S* денег|завести деньги|крипт|биткоин|стейбл|usdt|наличн\S* (денег|деньг|евро|доллар)|сбережени|отмыван|блокир\S* сч[её]т/, 'legalizaciya'],
   [/налог|декларац|наследств|autónomo|автономо|irpf|hacienda|пособ|пенси/, 'yuristy'],
   [/банк|сч[её]т|вклад|депозит|\bbbva\b/, 'bbva'],
+  [/аренд\S* (квартир|жиль)|залог|хозяин|арендатор/, 'zhile', '🔑 Нужна квартира в Валенсии? Есть агент'],
   [/аренд|залог|хозяин|арендатор/, 'oteli', '🏨 Ещё ищете квартиру? Отель на 2 недели'],
   [/аренд|залог|хозяин|арендатор/, 'strahovka', '🛡 Снимаете квартиру? Страховка жилья'],
   [/аренд|залог|хозяин|арендатор/, 'cheklist'],
@@ -316,7 +323,7 @@ const SHORT = {
   oteli: ["🏨 Ищете отель? 3 варианта на ваши даты", "🏨 Ещё ищете квартиру? Отель на 2 недели", "🏨 Едете на выходные? Цены на отели"], falyas: "🔥 Едете на Фальяс? Отели 15–20 марта", sroki: '📅 Когда у вас 5 лет для ПМЖ: посчитает бот',
   simbye: ["📲 Едете за границу? eSIM −15%, код KALMYKOV", "📲 eSIM −15% по промокоду KALMYKOV"], yuristy: ["⚖️ Вопрос по ВНЖ? Первая консультация бесплатно", "⚖️ Бесплатная консультация юриста"], ipoteka: ["🏦 Покупаете квартиру? Брокер по ипотеке", "🏦 Банк отказал в ипотеке? Поможет брокер"],
   rastamozhka: ["🚙 Машина на своих номерах? Растаможка", "🚙 Растаможка и перерегистрация авто"], legalizaciya: '💶 Перевод денег из Украины в Испанию', bbva: '💳 Счёт в BBVA и бонус до 450 €',
-  kompensaciya: ["✈️ Рейс опоздал? Проверьте компенсацию", "✈️ Отменили рейс? Проверьте, что вам положено"], upravlenie: "🏠 Сдаёте квартиру? Управление под ключ", cheklist: '📋 Чек-лист к договору аренды, бесплатно',
+  kompensaciya: ["✈️ Рейс опоздал? Проверьте компенсацию", "✈️ Отменили рейс? Проверьте, что вам положено"], zhile: ["🔑 Нужна квартира в Валенсии? Есть агент", "🏠 Продаёте или сдаёте квартиру? Есть агент"], upravlenie: "🏠 Сдаёте квартиру? Управление под ключ", cheklist: '📋 Чек-лист к договору аренды, бесплатно',
   oshibki: '⚠️ Шпаргалка: 5 ошибок при переходе на ВНЖ', aviaapp: '🔔 Приложение Aviasales следит за ценой', vpn: ["🔐 Не открывается сайт? Поможет VPN", "🔐 Свой банк и ТВ из Испании через VPN"],
   surfshark: "🛡 Один VPN на все телефоны семьи", aip: '🎓 Учебная виза в Испанию через курс языка', euroace: '🗣 Испанский вечером, школа Euroace',
   espanole: ["🇪🇸 Учите испанский? Школа Españolé", "🇪🇸 Испанский в Валенсии, школа Españolé"], priehal: '📗 Гайд «Приехал в Испанию» по шагам', arendagaid: '📘 Гайд «Аренда жилья в Испании»',

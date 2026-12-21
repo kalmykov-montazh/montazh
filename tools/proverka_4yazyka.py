@@ -6,7 +6,7 @@ import re, glob, os
 from pathlib import Path
 
 S = Path(__file__).resolve().parent.parent / 'sait'
-SKIP_GO = {'tp', 'rastamozhka', 'montazh', 'remont', 'kondicionery'}   # 13.12.2026: ремонт и кондиционеры — местные русскоязычные мастера, на EN/ES не ставим (правило 22.11)          # русскоязычные услуги, на EN/ES не переносим (решение 10.12.2026)
+SKIP_GO = {'tp', 'rastamozhka', 'montazh', 'remont', 'kondicionery', 'zhile'}   # 13.12.2026: ремонт и кондиционеры — местные русскоязычные мастера, на EN/ES не ставим (правило 22.11)          # русскоязычные услуги, на EN/ES не переносим (решение 10.12.2026)
 NO_INTL = {'rastamozhka'}                            # статьи-исключения (слаг содержит)
 bad = 0
 

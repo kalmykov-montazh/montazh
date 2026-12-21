@@ -46,13 +46,13 @@ textarea{min-height:96px;resize:vertical}.ph{display:flex;gap:8px}.ph select{fle
 <div id="tgw" style="display:none"><label for="tg">Имя пользователя в Telegram <span class="muted">(если есть)</span></label><input type="text" id="tg" maxlength="41" placeholder="@username"></div>
 <label>Что вас интересует? <i>*</i> <span class="muted">можно несколько</span></label>
 <div class="svc" id="svc">
-<button type="button">Растаможка авто из Украины и других стран вне ЕС</button>
-<button type="button">Перерегистрация авто из Европы на испанские номера</button>
-<button type="button">Прохождение ITV</button>
-<button type="button">Обмен водительских прав на испанские</button>
-<button type="button">Перегон авто из Украины, в Украину и по Европе</button>
-<button type="button">Покупка авто на европейских аукционах</button>
-<button type="button">Прочее</button>
+<button type="button" data-v="Растаможка авто из Украины и других стран вне ЕС">Растаможка авто из Украины и других стран вне ЕС</button>
+<button type="button" data-v="Перерегистрация авто из Европы на испанские номера">Перерегистрация авто из Европы на испанские номера</button>
+<button type="button" data-v="Прохождение ITV">Прохождение ITV</button>
+<button type="button" data-v="Обмен водительских прав на испанские">Обмен водительских прав на испанские</button>
+<button type="button" data-v="Перегон авто из Украины, в Украину и по Европе">Перегон авто из Украины, в Украину и по Европе</button>
+<button type="button" data-v="Покупка авто на европейских аукционах">Покупка авто на европейских аукционах</button>
+<button type="button" data-v="Прочее">Прочее</button>
 </div>
 <div class="hp" aria-hidden="true"><label for="ws">Company website</label><input type="text" id="ws" tabindex="-1" autocomplete="off"></div>
 <label class="ok"><input type="checkbox" id="ok"><span>Я согласен(на) на обработку моих данных для рассмотрения заявки и связи со мной. Данные получает специалист по авто. <a href="/privacidad.html" target="_blank">Политика конфиденциальности</a></span></label>
@@ -74,7 +74,7 @@ document.querySelectorAll('#how button').forEach(function(b){b.addEventListener(
 document.querySelectorAll('#svc button').forEach(function(b){b.addEventListener('click',function(){b.classList.toggle('on')})});
 $('frm').addEventListener('submit',function(e){e.preventDefault();
   var name=$('nm').value.trim(),num=$('tl').value.replace(/[^0-9]/g,''),cc=$('cc').value,tgu=$('tg').value.trim();
-  var svc=[].map.call(document.querySelectorAll('#svc button.on'),function(b){return b.textContent});
+  var svc=[].map.call(document.querySelectorAll('#svc button.on'),function(b){return b.dataset.v||b.textContent});
   var phone=cc?cc+num.replace(/^0+/,''):'+'+num,er=$('er');
   if(name.length<2)return er.textContent='Укажите имя';
   if(phone.replace(/\D/g,'').length<8)return er.textContent='Проверьте номер телефона';

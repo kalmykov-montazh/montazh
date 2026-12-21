@@ -128,6 +128,7 @@ import urllib.parse as _up
 ICONS['transfer'] = f'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="{G}" d="M7 3h10v3h1.5A1.5 1.5 0 0 1 20 7.5V17a1 1 0 0 1-1 1h-1v1a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-1H9v1a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1v-1H5a1 1 0 0 1-1-1V7.5A1.5 1.5 0 0 1 5.5 6H7zm2 0v3h6V3zM6 9v4h12V9zm1.5 5.5a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm9 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg>'
 ICONS['vpn'] = ICONS['strahovka']
 ICONS['legalizaciya'] = ICONS.get('bbva', ICONS['strahovka'])
+ICONS['zhile'] = ICONS.get('priehal', ICONS['strahovka'])
 ICONS['upravlenie'] = ICONS.get('priehal', ICONS['strahovka'])
 ICONS['mebel'] = ICONS.get('priehal', ICONS['strahovka'])
 ICONS['oae'] = ICONS.get('priehal', ICONS['strahovka'])
@@ -173,6 +174,7 @@ PROMOS = [
     ('oae', 'Квартира в Дубае и Эмиратах: подбор под ваш бюджет'),
     # 13.12.2026: управление квартирой (Сергей и Кристина)
     ('upravlenie', 'Сдаёте квартиру в Валенсии? Возьмём в управление'),
+    ('zhile', 'Снять, сдать, купить или продать квартиру в Валенсии'),   # 21.12.2026 Сергей
     # 13.12.2026: мебель на заказ (Владимир Гой)
     ('mebel', 'Кухни и шкафы на заказ в Валенсии'),
     # 06.12.2026: VPN (CJ)

@@ -51,12 +51,12 @@ textarea{min-height:96px;resize:vertical}.ph{display:flex;gap:8px}.ph select{fle
 <div id="tgw" style="display:none"><label for="tg">Имя пользователя в Telegram <span class="muted">(если есть)</span></label><input type="text" id="tg" maxlength="41" placeholder="@username"></div>
 <label>Что вас интересует? <i>*</i> <span class="muted">можно несколько</span></label>
 <div class="svc" id="svc">
-<button type="button">Купить квартиру для жизни</button>
-<button type="button">Купить, чтобы сдавать в аренду</button>
-<button type="button">Новостройка от застройщика</button>
-<button type="button">Готовое жильё</button>
-<button type="button">Узнать цены и районы</button>
-<button type="button">Прочее</button>
+<button type="button" data-v="Купить квартиру для жизни">Купить квартиру для жизни</button>
+<button type="button" data-v="Купить, чтобы сдавать в аренду">Купить, чтобы сдавать в аренду</button>
+<button type="button" data-v="Новостройка от застройщика">Новостройка от застройщика</button>
+<button type="button" data-v="Готовое жильё">Готовое жильё</button>
+<button type="button" data-v="Узнать цены и районы">Узнать цены и районы</button>
+<button type="button" data-v="Прочее">Прочее</button>
 </div>
 <label>Примерный бюджет <i>*</i></label>
 <div class="chips" id="sum"><button type="button" data-v="До 250 000 $">До 250 000 $</button><button type="button" data-v="250 000 – 500 000 $">250 000 – 500 000 $</button><button type="button" data-v="500 000 – 1 000 000 $">500 000 – 1 000 000 $</button><button type="button" data-v="Больше 1 000 000 $">Больше 1 000 000 $</button><button type="button" data-v="Пока не знаю">Пока не знаю</button></div>
@@ -81,7 +81,7 @@ document.querySelectorAll('#svc button').forEach(function(b){b.addEventListener(
 document.querySelectorAll('#sum button').forEach(function(b){b.addEventListener('click',function(){sum=b.dataset.v;document.querySelectorAll('#sum button').forEach(function(x){x.classList.toggle('on',x.dataset.v===sum)})})});
 $('frm').addEventListener('submit',function(e){e.preventDefault();
   var name=$('nm').value.trim(),num=$('tl').value.replace(/[^0-9]/g,''),cc=$('cc').value,tgu=$('tg').value.trim();
-  var svc=[].map.call(document.querySelectorAll('#svc button.on'),function(b){return b.textContent});
+  var svc=[].map.call(document.querySelectorAll('#svc button.on'),function(b){return b.dataset.v||b.textContent});
   var phone=cc?cc+num.replace(/^0+/,''):'+'+num,er=$('er');
   if(name.length<2)return er.textContent='Укажите имя';
   if(phone.replace(/\D/g,'').length<8)return er.textContent='Проверьте номер телефона';

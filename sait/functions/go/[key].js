@@ -150,8 +150,9 @@ const SERVICES = {
   kondicionery: 'https://kalmykovgroup.com/kondicionery/', // 16.12.2026: форма Антона (AIR-SERVICE), заявки КОН-N в его таблицу и бот; раньше — прямой wa.me с «Kalmykov Group» в тексте
   legalizaciya: 'https://kalmykovgroup.com/perevod-deneg/', // 13.12.2026: форма Даниила, заявки ДЕН-N в его таблицу и бот
   perevod: 'https://kalmykovgroup.com/perevod-deneg/',
-  'arenda-s': 'https://kalmykovgroup.com/p/arenda-wa', // 21.12.2026: s = Сергей. Позже 'arenda-t' — Толик (Анатолий): своя запись в partners.js, свой номер и таблица
-  arenda: 'https://kalmykovgroup.com/p/arenda-wa', // 21.12.2026: аренда, Серж. Скрытая ссылка, только в личку, в рекламу не ставить
+  zhile: 'https://kalmykovgroup.com/zhile/', // 21.12.2026: снять, сдать, купить, продать — Сергей, заявки АР-N
+  'arenda-s': 'https://kalmykovgroup.com/zhile/?src=lichka', // s = Сергей, ссылка для лички. Позже 'arenda-t' — Толик (Анатолий): своя запись в partners.js, свой номер и таблица
+  arenda: 'https://kalmykovgroup.com/zhile/?src=lichka', // первая ссылка на Сергея, уже разослана людям — не убирать
   upravlenie: 'https://kalmykovgroup.com/upravlenie/', // 13.12.2026: форма Сергея и Кристины, заявки УПР-N в их таблицу и бот
   razbor: WA('Здравствуйте! Нужен разбор договора'),
   bbva: 'https://kalmykovgroup.com/specialisty/', // 13.12.2026: BBVA снят с главной, код в каталоге
@@ -195,7 +196,7 @@ const PAGE_LANG = {
   '/shkoly/aip/': { uk: '/shkoly/aip/ua', en: '/en/schools/aip/', es: '/es/escuelas/aip/' },
   '/shkoly/euroace/': { uk: '/shkoly/euroace/ua', en: '/en/schools/euroace/', es: '/es/escuelas/euroace/' },
   '/rastamozhka/': { uk: '/rastamozhka/ua' }, '/oae/': { uk: '/oae/ua' }, '/mebel/': { uk: '/mebel/ua' }, '/kondicionery/': { uk: '/kondicionery/ua' },
-  '/perevod-deneg/': { uk: '/perevod-deneg/ua' }, '/upravlenie/': { uk: '/upravlenie/ua' }, '/specialisty/': { uk: '/specialisty/ua' },
+  '/perevod-deneg/': { uk: '/perevod-deneg/ua' }, '/upravlenie/': { uk: '/upravlenie/ua' }, '/zhile/': { uk: '/zhile/ua' }, '/specialisty/': { uk: '/specialisty/ua' },
 };
 const WA_UA = { razbor: 'Добрий день! Потрібен розбір договору', remont: 'Добрий день! Цікавить ремонт під ключ', investory: 'Добрий день! Цікавлять квартири з мешканцями та з торгів для інвестицій' };
 export function naYazyke(key, url, lang) {

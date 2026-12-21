@@ -51,12 +51,12 @@ textarea{min-height:96px;resize:vertical}.ph{display:flex;gap:8px}.ph select{fle
 <div id="tgw" style="display:none"><label for="tg">Имя пользователя в Telegram <span class="muted">(если есть)</span></label><input type="text" id="tg" maxlength="41" placeholder="@username"></div>
 <label>Что вас интересует? <i>*</i> <span class="muted">можно несколько</span></label>
 <div class="svc" id="svc">
-<button type="button">Кухня</button>
-<button type="button">Шкаф или гардеробная</button>
-<button type="button">Прихожая</button>
-<button type="button">Спальня или гостиная</button>
-<button type="button">Мебель в ванную</button>
-<button type="button">Прочее</button>
+<button type="button" data-v="Кухня">Кухня</button>
+<button type="button" data-v="Шкаф или гардеробная">Шкаф или гардеробная</button>
+<button type="button" data-v="Прихожая">Прихожая</button>
+<button type="button" data-v="Спальня или гостиная">Спальня или гостиная</button>
+<button type="button" data-v="Мебель в ванную">Мебель в ванную</button>
+<button type="button" data-v="Прочее">Прочее</button>
 </div>
 <label>Где вы находитесь? <i>*</i></label>
 <div class="chips" id="sum"><button type="button" data-v="Валенсия">Валенсия</button><button type="button" data-v="Провинция Валенсия">Провинция Валенсия</button><button type="button" data-v="Другой город Испании">Другой город Испании</button></div>
@@ -81,7 +81,7 @@ document.querySelectorAll('#svc button').forEach(function(b){b.addEventListener(
 document.querySelectorAll('#sum button').forEach(function(b){b.addEventListener('click',function(){sum=b.dataset.v;document.querySelectorAll('#sum button').forEach(function(x){x.classList.toggle('on',x.dataset.v===sum)})})});
 $('frm').addEventListener('submit',function(e){e.preventDefault();
   var name=$('nm').value.trim(),num=$('tl').value.replace(/[^0-9]/g,''),cc=$('cc').value,tgu=$('tg').value.trim();
-  var svc=[].map.call(document.querySelectorAll('#svc button.on'),function(b){return b.textContent});
+  var svc=[].map.call(document.querySelectorAll('#svc button.on'),function(b){return b.dataset.v||b.textContent});
   var phone=cc?cc+num.replace(/^0+/,''):'+'+num,er=$('er');
   if(name.length<2)return er.textContent='Укажите имя';
   if(phone.replace(/\D/g,'').length<8)return er.textContent='Проверьте номер телефона';
