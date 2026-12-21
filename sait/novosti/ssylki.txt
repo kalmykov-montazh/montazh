@@ -1,5 +1,6 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
 21.12 Перец и семена, список вырос | https://kalmykovgroup.com/novosti/2026-12-21-spisok-produktov-s-yadovitymi-semenami-v-ispanii-snova-vyros | коротко
+21.12 Последний Совет министров Санчеса | https://kalmykovgroup.com/novosti/2026-12-21-pravitelstvo-pomiluet-byvshego-genprokurora-osuzhdennogo-na | полная
 20.12 Пять декретов во вторник | https://kalmykovgroup.com/novosti/2026-12-20-vo-vtornik-69-deputatov-reshat-sudbu-pensiy-3-5-i-esche-4-de | полная
 20.12 Волна кибератак перед Рождеством | https://kalmykovgroup.com/novosti/2026-12-20-bolshe-20-kiberatak-za-nedelyu-u-gls-i-renfe-utekli-dannye-k | полная
 19.12 Поезда Мадрид Андалусия встали | https://kalmykovgroup.com/novosti/2026-12-19-poezda-madrid-andalusiya-snova-vstali-cherez-2-dnya-posle-ot | полная
@@ -38,4 +39,3 @@
 07.12 Радар больше всех штрафов | https://kalmykovgroup.com/novosti/2026-12-07-radar-kotoryy-vypisal-bolshe-vseh-shtrafov-v-ispanii-stoit-p | полная
 07.12 Забастовка автотранспорта 23 и 24 декабря | https://kalmykovgroup.com/novosti/2026-12-07-zabastovka-avtobusov-i-gruzovikov-23-i-24-dekabrya-poka-v-si | полная
 06.12 Испания за неделю | https://kalmykovgroup.com/novosti/2026-12-06-ispaniya-za-nedelyu-ot-itogov-vyborov-do-ocheredi-na-operats | коротко
-06.12 Пенсия в 67 с января | https://kalmykovgroup.com/novosti/2026-12-06-s-1-yanvarya-vozrast-vyhoda-na-pensiyu-dohodit-do-67-let | полная
