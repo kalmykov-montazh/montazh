@@ -1,18 +1,103 @@
 {
- "obnovleno": "2026-12-21T09:18Z",
+ "obnovleno": "2026-12-21T09:39Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 10 свежих",
-  "RTVE: 3 подходящих из 100 свежих",
-  "El País: 4 подходящих из 22 свежих",
-  "El Mundo: 1 подходящих из 7 свежих",
-  "20minutos: 3 подходящих из 26 свежих",
-  "Europa Press: 6 подходящих из 8 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "EFE: 4 подходящих из 11 свежих",
+  "RTVE: 3 подходящих из 71 свежих",
+  "El País: 4 подходящих из 21 свежих",
+  "El Mundo: 2 подходящих из 7 свежих",
+  "20minutos: 4 подходящих из 23 свежих",
+  "Europa Press: 7 подходящих из 9 свежих",
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "González Amador recurrirá el indulto del Gobierno al ex fiscal general ante el Supremo",
+   "tema": "El Gobierno aprueba este lunes un decreto ley para resolver el problema del IVA de RTVE - EFE - Agencia de noticias",
+   "izdaniy": 5,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El País",
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-21T06:43Z",
+   "poslednee": "2026-12-21T09:34Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-consejo-ministros-indulto-garcia-ortiz-negociaciones-pp-vox-20261221074306.html",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0FqQ3d3LTI4eWRKNFgtVTJfNEFsUGZQOUZPUW5BSi11bEdSSnE5Z0FQUTRlWVZ1TTViYlIxX0I5SDZnSDBJUFVEOXhxYU50R2VXYWxORGxpbXl1QUFkMVB4YXdocUZDOXNrb0F2MjFCeDkyZWZjUG92V1VxM0lkMndJTHVFNF83Wm5ka1FxZHNwejVyRFR4eXhoU1otUHNYU3dyMQ?oc=5",
+    "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaUxtekFTQ2xVSkhMSkc5QzJLTzhmcmhZU3ZPZEE0dXlYLVptYW9mY2wweXVwcU9aY3Y1ZEZveTNEeWZLUkhPa2w4bFZPQ3g3MGQ4UU1WTVNaejlzdWstWHhNVnpxajZYNFI4LUdOckpYZkI0aTg4bTA4d2xtdVhkUTJ2V3JNQ0RK?oc=5",
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONWtndDAtNjh0NjFVUkRhYzRPZkEzRFhRUE5kT1BtYl9zY21xV25oRVZMZEs3bVZEcVhYalEyY1RjZEFhY3dJeG5KV19rUXM1Qms2MW9XM0d6Y2o5RlNFdFFuazhTekhueENTUUpfOXMwUGtsb2ZQbmxGWWZPRGRDQVZCWkRLMDdKVGNNZS1TWnRMSUdabWM3cmZQYWlzWDd0aEdMbkdvX0NUSXFGT1k3VERxQUlRZXRIN3NmNnIxWWZ4YktPdzNEV0RpX19fSWZuMndvREdCSWQ3RXZNR1E?oc=5",
+    "https://www.20minutos.es/nacional/gobierno-indulta-maquinista-alvia-angrois-que-evitara-entrar-prision_7076025_0.html",
+    "https://www.europapress.es/nacional/noticia-gobierno-aprueba-indulto-parcial-maquinista-alvia-accidente-ferroviario-angrois-20261221101117.html",
+    "https://www.europapress.es/nacional/noticia-gobierno-aprueba-indulto-parcial-maquinista-alvia-accidente-ferroviario-angrois-20261221101117.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Última hora de la actualidad política, en directo: Consejo de Ministros, indulto a García Ortiz y negociaciones PP-Vox",
+     "ssylka": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-consejo-ministros-indulto-garcia-ortiz-negociaciones-pp-vox-20261221074306.html",
+     "vremya": "2026-12-21T06:43Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Última hora política en España, en directo hoy: el indulto a García Ortiz eleva la confrontación entre el Gobierno en funciones y el PP - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0FqQ3d3LTI4eWRKNFgtVTJfNEFsUGZQOUZPUW5BSi11bEdSSnE5Z0FQUTRlWVZ1TTViYlIxX0I5SDZnSDBJUFVEOXhxYU50R2VXYWxORGxpbXl1QUFkMVB4YXdocUZDOXNrb0F2MjFCeDkyZWZjUG92V1VxM0lkMndJTHVFNF83Wm5ka1FxZHNwejVyRFR4eXhoU1otUHNYU3dyMQ?oc=5",
+     "vremya": "2026-12-21T07:24Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El Consejo de Ministros concede el indulto parcial al maquinista del tren de Santiago en el que murieron 79 personas",
+     "ssylka": "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html",
+     "vremya": "2026-12-21T08:30Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "CONSEJO DE MINISTROS - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaUxtekFTQ2xVSkhMSkc5QzJLTzhmcmhZU3ZPZEE0dXlYLVptYW9mY2wweXVwcU9aY3Y1ZEZveTNEeWZLUkhPa2w4bFZPQ3g3MGQ4UU1WTVNaejlzdWstWHhNVnpxajZYNFI4LUdOckpYZkI0aTg4bTA4d2xtdVhkUTJ2V3JNQ0RK?oc=5",
+     "vremya": "2026-12-21T08:35Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno concede el indulto parcial al maquinista del tren siniestrado en Angrois y evita que entre en prisión - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONWtndDAtNjh0NjFVUkRhYzRPZkEzRFhRUE5kT1BtYl9zY21xV25oRVZMZEs3bVZEcVhYalEyY1RjZEFhY3dJeG5KV19rUXM1Qms2MW9XM0d6Y2o5RlNFdFFuazhTekhueENTUUpfOXMwUGtsb2ZQbmxGWWZPRGRDQVZCWkRLMDdKVGNNZS1TWnRMSUdabWM3cmZQYWlzWDd0aEdMbkdvX0NUSXFGT1k3VERxQUlRZXRIN3NmNnIxWWZ4YktPdzNEV0RpX19fSWZuMndvREdCSWQ3RXZNR1E?oc=5",
+     "vremya": "2026-12-21T09:00Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno indulta también al maquinista del Alvia del accidente en Angrois, que evitará entrar en prisión",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-indulta-maquinista-alvia-angrois-que-evitara-entrar-prision_7076025_0.html",
+     "vremya": "2026-12-21T09:04Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno aprueba el indulto parcial al maquinista del Alvia en el accidente ferroviario de Angrois",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-aprueba-indulto-parcial-maquinista-alvia-accidente-ferroviario-angrois-20261221101117.html",
+     "vremya": "2026-12-21T09:11Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno aprueba este lunes el indulto parcial al maquinista del Alvia en el accidente ferroviario de Angrois",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-aprueba-indulto-parcial-maquinista-alvia-accidente-ferroviario-angrois-20261221101117.html",
+     "vremya": "2026-12-21T09:11Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno en funciones indulta al maquinista del Alvia accidentado en Angrois en 2013 - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT1hSYnVjUkVQTUJHUEU0V3RST2V0RVVfa0Jkd3M3WG5nZUhSalQwZldNVGdKTzFiZV9OYnlOOUw5NXZ1UVpzVFhPcGtPTVZxdnpHdEZPQktQd21hVGFzcFVQRGpHVmpXeDlEdFNmNkhvSjVfYkVmTFVQMDlpWHZVSF82clk2dnZYaGc?oc=5",
+     "vremya": "2026-12-21T09:25Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno aprueba este lunes un decreto ley para resolver el problema del IVA de RTVE - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PQ1F6THRiS0h6YkFHNi1nWmN3VkV1MXNCRWJZNWxBcEZHNmVkQUdTT1hzSkpCcVh0bkExanQxWFJmeHpnYUNMRExlREM3RHdiZ1ozcm9qbS1sRVVJblAwUmd6LXJRWk9SVW05UmFMT1lmajUzcHZ2N0duUmhoMmc?oc=5",
+     "vremya": "2026-12-21T09:34Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los argumentos del Gobierno para justificar el indulto al ex fiscal general: \"Su finalidad fue preservar el prestigio de la Fiscalía\"",
    "izdaniy": 4,
    "izdaniya": [
     "20minutos",
@@ -21,7 +106,7 @@
     "Europa Press"
    ],
    "pervoe": "2026-12-21T06:33Z",
-   "poslednee": "2026-12-21T09:06Z",
+   "poslednee": "2026-12-21T09:10Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMingFBVV95cUxOX3FDVVhTU0VLZkczajJDdFl1NFV3Q0o5QXJEY2dfZkdjYWc1Z25pTWVmV21Bb1FEQjQ4elVkdWxsYktuV3puVmNYeXpOUERiU3lvaW95eXhUTW9MaEM3VDNpZkZacW9GS3FfMnByTnBhMHk5VVRONWxENDRfdjhFcmxiZXBnUDZTZ3kxQjVmano3SDNDMG5GQVl2al9Zdw?oc=5",
     "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
@@ -86,56 +171,12 @@
      "zagolovok": "González Amador recurrirá el indulto del Gobierno al ex fiscal general ante el Supremo",
      "ssylka": "https://www.europapress.es/nacional/noticia-gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-supremo-20261221100427.html",
      "vremya": "2026-12-21T09:06Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno aprueba el indulto parcial al maquinista del Alvia en el accidente ferroviario de Angrois",
-   "izdaniy": 3,
-   "izdaniya": [
-    "El País",
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-21T06:43Z",
-   "poslednee": "2026-12-21T09:11Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-consejo-ministros-indulto-garcia-ortiz-negociaciones-pp-vox-20261221074306.html",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0FqQ3d3LTI4eWRKNFgtVTJfNEFsUGZQOUZPUW5BSi11bEdSSnE5Z0FQUTRlWVZ1TTViYlIxX0I5SDZnSDBJUFVEOXhxYU50R2VXYWxORGxpbXl1QUFkMVB4YXdocUZDOXNrb0F2MjFCeDkyZWZjUG92V1VxM0lkMndJTHVFNF83Wm5ka1FxZHNwejVyRFR4eXhoU1otUHNYU3dyMQ?oc=5",
-    "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaUxtekFTQ2xVSkhMSkc5QzJLTzhmcmhZU3ZPZEE0dXlYLVptYW9mY2wweXVwcU9aY3Y1ZEZveTNEeWZLUkhPa2w4bFZPQ3g3MGQ4UU1WTVNaejlzdWstWHhNVnpxajZYNFI4LUdOckpYZkI0aTg4bTA4d2xtdVhkUTJ2V3JNQ0RK?oc=5",
-    "https://www.europapress.es/nacional/noticia-gobierno-aprueba-indulto-parcial-maquinista-alvia-accidente-ferroviario-angrois-20261221101117.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Última hora de la actualidad política, en directo: Consejo de Ministros, indulto a García Ortiz y negociaciones PP-Vox",
-     "ssylka": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-consejo-ministros-indulto-garcia-ortiz-negociaciones-pp-vox-20261221074306.html",
-     "vremya": "2026-12-21T06:43Z"
     },
     {
-     "izd": "RTVE",
-     "zagolovok": "Última hora política en España, en directo hoy: el indulto a García Ortiz eleva la confrontación entre el Gobierno en funciones y el PP - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0FqQ3d3LTI4eWRKNFgtVTJfNEFsUGZQOUZPUW5BSi11bEdSSnE5Z0FQUTRlWVZ1TTViYlIxX0I5SDZnSDBJUFVEOXhxYU50R2VXYWxORGxpbXl1QUFkMVB4YXdocUZDOXNrb0F2MjFCeDkyZWZjUG92V1VxM0lkMndJTHVFNF83Wm5ka1FxZHNwejVyRFR4eXhoU1otUHNYU3dyMQ?oc=5",
-     "vremya": "2026-12-21T07:24Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El Consejo de Ministros concede el indulto parcial al maquinista del tren de Santiago en el que murieron 79 personas",
-     "ssylka": "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html",
-     "vremya": "2026-12-21T08:30Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "CONSEJO DE MINISTROS - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaUxtekFTQ2xVSkhMSkc5QzJLTzhmcmhZU3ZPZEE0dXlYLVptYW9mY2wweXVwcU9aY3Y1ZEZveTNEeWZLUkhPa2w4bFZPQ3g3MGQ4UU1WTVNaejlzdWstWHhNVnpxajZYNFI4LUdOckpYZkI0aTg4bTA4d2xtdVhkUTJ2V3JNQ0RK?oc=5",
-     "vremya": "2026-12-21T08:35Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno aprueba el indulto parcial al maquinista del Alvia en el accidente ferroviario de Angrois",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-aprueba-indulto-parcial-maquinista-alvia-accidente-ferroviario-angrois-20261221101117.html",
-     "vremya": "2026-12-21T09:11Z"
+     "izd": "20minutos",
+     "zagolovok": "Los argumentos del Gobierno para justificar el indulto al ex fiscal general: \"Su finalidad fue preservar el prestigio de la Fiscalía\"",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-justifica-indulto-garcia-ortiz-que-su-finalidad-fue-preservar-prestigio-fiscalia_7076038_0.html",
+     "vremya": "2026-12-21T09:10Z"
     }
    ]
   },
