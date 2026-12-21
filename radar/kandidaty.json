@@ -1,16 +1,67 @@
 {
- "obnovleno": "2026-12-21T19:46Z",
+ "obnovleno": "2026-12-21T20:06Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 17 свежих",
-  "RTVE: 2 подходящих из 49 свежих",
-  "El País: 1 подходящих из 9 свежих",
+  "EFE: 3 подходящих из 14 свежих",
+  "RTVE: 3 подходящих из 52 свежих",
+  "El País: 1 подходящих из 7 свежих",
   "El Mundo: 3 подходящих из 6 свежих",
-  "20minutos: 5 подходящих из 24 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "20minutos: 6 подходящих из 20 свежих",
+  "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "El PSOE opta por Patxi López y Juan Espadas para continuar como portavoces en Congreso y Senado",
+   "izdaniy": 4,
+   "izdaniya": [
+    "20minutos",
+    "El Mundo",
+    "El País",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-21T19:05Z",
+   "poslednee": "2026-12-21T19:42Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
+    "https://elpais.com/espana/elecciones-generales/2026-12-21/el-psoe-confirma-a-patxi-lopez-y-juan-espadas-como-portavoces-en-el-congreso-y-el-senado.html",
+    "https://www.20minutos.es/nacional/psoe-confia-lopez-espadas-como-portavoces-continuidad-aparca-debate-sucesorio-despues-investidura_7076324_0.html",
+    "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
+    "https://www.europapress.es/nacional/noticia-psoe-opta-patxi-lopez-juan-espadas-continuar-portavoces-congreso-senado-20261221204212.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La Gestora del PSOE mantiene a Patxi López y a Juan Espadas como portavoces del Congreso y del Senado",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
+     "vremya": "2026-12-21T19:05Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El PSOE confirma a Patxi López y Juan Espadas como portavoces en el Congreso y el Senado",
+     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-21/el-psoe-confirma-a-patxi-lopez-y-juan-espadas-como-portavoces-en-el-congreso-y-el-senado.html",
+     "vremya": "2026-12-21T19:06Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El PSOE confía en López y Espadas como portavoces de continuidad y aparca el debate sucesorio a después de la investidura",
+     "ssylka": "https://www.20minutos.es/nacional/psoe-confia-lopez-espadas-como-portavoces-continuidad-aparca-debate-sucesorio-despues-investidura_7076324_0.html",
+     "vremya": "2026-12-21T19:14Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El PSOE decide que Armengol sea quien replique a Feijóo y aplaza el debate sobre la fecha para el sustituto de Sánchez a después de la investidura",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
+     "vremya": "2026-12-21T19:14Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El PSOE opta por Patxi López y Juan Espadas para continuar como portavoces en Congreso y Senado",
+     "ssylka": "https://www.europapress.es/nacional/noticia-psoe-opta-patxi-lopez-juan-espadas-continuar-portavoces-congreso-senado-20261221204212.html",
+     "vremya": "2026-12-21T19:42Z"
+    }
+   ]
+  },
   {
    "tema": "La Diputación de Badajoz se suma a la DGT y sufre un ciberataque que deja sin ordenadores ni teléfonos a los trabajadores durante toda la jornada laboral",
    "izdaniy": 4,
@@ -66,49 +117,6 @@
      "zagolovok": "La Diputación de Badajoz se suma a la DGT y sufre un ciberataque que deja sin ordenadores ni teléfonos a los trabajadores durante toda la jornada laboral",
      "ssylka": "https://www.elmundo.es/economia/2026/12/21/6b29615de9cf4aba3f8b459a.html",
      "vremya": "2026-12-21T17:33Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PSOE decide que Armengol sea quien replique a Feijóo y aplaza el debate sobre la fecha para el sustituto de Sánchez a después de la investidura",
-   "izdaniy": 3,
-   "izdaniya": [
-    "20minutos",
-    "El Mundo",
-    "El País"
-   ],
-   "pervoe": "2026-12-21T19:05Z",
-   "poslednee": "2026-12-21T19:14Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
-    "https://elpais.com/espana/elecciones-generales/2026-12-21/el-psoe-confirma-a-patxi-lopez-y-juan-espadas-como-portavoces-en-el-congreso-y-el-senado.html",
-    "https://www.20minutos.es/nacional/psoe-confia-lopez-espadas-como-portavoces-continuidad-aparca-debate-sucesorio-despues-investidura_7076324_0.html",
-    "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La Gestora del PSOE mantiene a Patxi López y a Juan Espadas como portavoces del Congreso y del Senado",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
-     "vremya": "2026-12-21T19:05Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El PSOE confirma a Patxi López y Juan Espadas como portavoces en el Congreso y el Senado",
-     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-21/el-psoe-confirma-a-patxi-lopez-y-juan-espadas-como-portavoces-en-el-congreso-y-el-senado.html",
-     "vremya": "2026-12-21T19:06Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El PSOE confía en López y Espadas como portavoces de continuidad y aparca el debate sucesorio a después de la investidura",
-     "ssylka": "https://www.20minutos.es/nacional/psoe-confia-lopez-espadas-como-portavoces-continuidad-aparca-debate-sucesorio-despues-investidura_7076324_0.html",
-     "vremya": "2026-12-21T19:14Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El PSOE decide que Armengol sea quien replique a Feijóo y aplaza el debate sobre la fecha para el sustituto de Sánchez a después de la investidura",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
-     "vremya": "2026-12-21T19:14Z"
     }
    ]
   },
@@ -275,6 +283,26 @@
    ]
   },
   {
+   "tema": "España supera el medio millón de migrantes con residencia por arraigo tras crecer un 36,6% este año",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-21T19:29Z",
+   "poslednee": "2026-12-21T19:29Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/espana-supera-medio-millon-migrantes-con-residencia-por-arraigo-tras-crecer-un-36-6-este-ano_7076417_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "España supera el medio millón de migrantes con residencia por arraigo tras crecer un 36,6% este año",
+     "ssylka": "https://www.20minutos.es/nacional/espana-supera-medio-millon-migrantes-con-residencia-por-arraigo-tras-crecer-un-36-6-este-ano_7076417_0.html",
+     "vremya": "2026-12-21T19:29Z"
+    }
+   ]
+  },
+  {
    "tema": "Comprobar Bonoloto: resultados de hoy, lunes 21 de diciembre de 2026",
    "izdaniy": 1,
    "izdaniya": [
@@ -300,21 +328,14 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-21T13:55Z",
+   "pervoe": "2026-12-21T15:58Z",
    "poslednee": "2026-12-21T18:46Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeDRlOG4yRnlkb2N5S3FwU3phT3hBYkdRVUJvUG8yWUxlZDFfOTdncVJTWTNmeWg5cjVzdFdVS2RhMlVET0R2U0JNTHd1R0wxZFpOUW1rN1BlOFFRUEpPeUNGVlB2SkZ3bUgyZEZrZHR2T1ZPYk9mUUx2dkdqVlpjemNqOE9JQnBIRXZFQlpKZk1NbGUtYVVFZDRKRnN1bmIzd0NHMzZxVF9aNVRwenhlMzEwVDFzRlVOZnF4ag?oc=5",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbkpKb0NURUVfcHpEWTBfaTZDM0dqem5YRkUxRFFNQVF3YS15WlQ4RFA2Z3QwblBxcWgwY1RxMEYzYk03aXU0MzNaVWl5Z2xRb1NCUmg1VlpLN0lnLU50ajJfLUNDZ0w5NjBaQmtBVEFJMWNFR1RpRjlGdzhUTVEzeGp3TnY5YWZnNFVQWEM1MEEtR1dqWDZ4VDE3dGV5Vk51UW44OElzMzFENWdmcFdaUHRLZHF1Zw?oc=5",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYUZPam13VFMwNHFRWUN5R0RsZUlQM1ZDYXRPeUd4eEw5QUNVblJLa0toOFB1SS1EdW9CdTY4cUlITmRGS0VPMjN0QmFhM1pxZDY0WXNmS3JNVUVoRnBhS1NVMTcyOXBCdG15VTFPMUtlLWpFYTJlRnBiR3pYbjlrcEZLVkx1OE9TRjlacHZDeWVxQTJ4Wnc?oc=5",
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa2EwWGlWYkhCaktzRDc3cmlBM1lGSGxtNXFsdzluWDQ0OVd1bjdwMmFVaVdRZkU3TW12UTFmTHRnRVJ0MlZ2WlpXdlAxX0dhbE51WFRHMjBRTWcwS2c2bjRwZ3JoUkoxUTZMRk5ELWRxVkRCZkc0VGEyek1rYkxxbC1oYw?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno riojano destina 3,1 millones al convenio de capitalidad en 2027, un 1 % más - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeDRlOG4yRnlkb2N5S3FwU3phT3hBYkdRVUJvUG8yWUxlZDFfOTdncVJTWTNmeWg5cjVzdFdVS2RhMlVET0R2U0JNTHd1R0wxZFpOUW1rN1BlOFFRUEpPeUNGVlB2SkZ3bUgyZEZrZHR2T1ZPYk9mUUx2dkdqVlpjemNqOE9JQnBIRXZFQlpKZk1NbGUtYVVFZDRKRnN1bmIzd0NHMzZxVF9aNVRwenhlMzEwVDFzRlVOZnF4ag?oc=5",
-     "vremya": "2026-12-21T13:55Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "La Guardia Civil recaba documentos en el departamento de Medio Ambiente del Gobierno Foral - EFE - Agencia de noticias",
@@ -401,19 +422,12 @@
    "izdaniya": [
     "El Mundo"
    ],
-   "pervoe": "2026-12-21T13:48Z",
+   "pervoe": "2026-12-21T17:29Z",
    "poslednee": "2026-12-21T17:29Z",
    "ssylki": [
-    "https://www.elmundo.es/economia/empresas/2026/12/21/6b292a6ffdddff88608b458d.html",
     "https://www.elmundo.es/economia/2026/12/21/6b2955c2e85ece007a8b4593.html"
    ],
    "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Gobierno rectifica tras el \"no\" del Consejo de Estado y deja en manos del Congreso los 1.000 millones del IVA de RTVE",
-     "ssylka": "https://www.elmundo.es/economia/empresas/2026/12/21/6b292a6ffdddff88608b458d.html",
-     "vremya": "2026-12-21T13:48Z"
-    },
     {
      "izd": "El Mundo",
      "zagolovok": "El Gobierno de Sánchez deja a Feijóo la necesidad de colocar una deuda total récord por valor de 307.000 millones en 2027",
@@ -599,46 +613,6 @@
      "zagolovok": "Eva Nangalo, matrona en Uganda: “A veces tienes una ambulancia, pero no hay gasolina”",
      "ssylka": "https://elpais.com/planeta-futuro/salud-materno-infantil/2026-12-21/eva-nangalo-matrona-en-uganda-a-veces-tienes-una-ambulancia-pero-no-hay-gasolina.html",
      "vremya": "2026-12-21T15:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Generalitat sancionará con 720.000 euros a un gran tenedor por vulnerar el tope del alquiler",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-21T14:05Z",
-   "poslednee": "2026-12-21T14:05Z",
-   "ssylki": [
-    "https://elpais.com/espana/catalunya/2026-12-21/el-gobierno-sancionara-con-720000-euros-a-un-gran-tenedor-por-vulnerar-el-tope-del-alquiler.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "La Generalitat sancionará con 720.000 euros a un gran tenedor por vulnerar el tope del alquiler",
-     "ssylka": "https://elpais.com/espana/catalunya/2026-12-21/el-gobierno-sancionara-con-720000-euros-a-un-gran-tenedor-por-vulnerar-el-tope-del-alquiler.html",
-     "vremya": "2026-12-21T14:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PP pide al Gobierno no usar el traspaso para \"vengarse\" de Feijóo y afea a Sánchez no tener \"altura institucional\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-21T13:59Z",
-   "poslednee": "2026-12-21T13:59Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-pp-pide-gobierno-no-usar-traspaso-vengarse-feijoo-afea-sanchez-no-tener-altura-institucional-20261221145939.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El PP pide al Gobierno no usar el traspaso para \"vengarse\" de Feijóo y afea a Sánchez no tener \"altura institucional\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-pp-pide-gobierno-no-usar-traspaso-vengarse-feijoo-afea-sanchez-no-tener-altura-institucional-20261221145939.html",
-     "vremya": "2026-12-21T13:59Z"
     }
    ]
   }
