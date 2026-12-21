@@ -1,44 +1,45 @@
 {
- "obnovleno": "2026-12-21T16:44Z",
+ "obnovleno": "2026-12-21T17:04Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 23 свежих",
+  "EFE: 2 подходящих из 26 свежих",
   "RTVE: 3 подходящих из 99 свежих",
-  "El País: 7 подходящих из 22 свежих",
-  "El Mundo: 1 подходящих из 6 свежих",
-  "20minutos: 4 подходящих из 17 свежих",
+  "El País: 6 подходящих из 18 свежих",
+  "El Mundo: 1 подходящих из 7 свежих",
+  "20minutos: 4 подходящих из 15 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
    "tema": "El Gobierno en funciones celebrará otro Consejo de Ministros a principios de enero",
-   "izdaniy": 5,
+   "izdaniy": 6,
    "izdaniya": [
+    "20minutos",
     "El Mundo",
     "El País",
     "Europa Press",
     "Expansión",
     "RTVE"
    ],
-   "pervoe": "2026-12-21T11:02Z",
+   "pervoe": "2026-12-21T11:08Z",
    "poslednee": "2026-12-21T12:33Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0FqQ3d3LTI4eWRKNFgtVTJfNEFsUGZQOUZPUW5BSi11bEdSSnE5Z0FQUTRlWVZ1TTViYlIxX0I5SDZnSDBJUFVEOXhxYU50R2VXYWxORGxpbXl1QUFkMVB4YXdocUZDOXNrb0F2MjFCeDkyZWZjUG92V1VxM0lkMndJTHVFNF83Wm5ka1FxZHNwejVyRFR4eXhoU1otUHNYU3dyMQ?oc=5",
+    "https://www.20minutos.es/nacional/vox-considera-que-indulto-garcia-ortiz-es-una-traicion-espana-cree-que-proximo-gobierno-tendra-que-restablecer-confianza_7076104_0.html",
     "https://elpais.com/espana/2026-12-21/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://news.google.com/rss/articles/CBMixwJBVV95cUxNd3ctaUZqT1BlVUtpVGFfZC10UEVTWnVQNi1UM0hpWGwwVXVKNWZhNTU2QlVya2pxZWtGeUhQYXJHTDdrVWNoaGRHdU9Wa1FFMFdpTlJ2eGxXQ3FhX3QxRzREQk5NQzZrbzlpem9lNHA1V2p2MEpWZnZPTUZkZ3B1X3ljSUozbU5sWTdHc3l4YnBndEFQSkFHLU5XaWE2WTVVbFpmT1NoWHhqUWZ5ZEdXbGU3emM2a2lEQWZVTVFkVkk3dkd0T21sSUUwVVRfVncyY05GYmo2NXJ4ZzZPaE1OS2ZSNWliWXVsbi1meE1USEFPb0M2aUo3djAxX2h5aEgzcFVNdDZkZC1acmJVWU55aS1KcFdMTjgxMEc5SmNMaHF5OGxkWUE3Y0xzaW0zMUVBQU1EWUx3R0dmWkgyVzlXRXZZQ0hLdGs?oc=5",
     "https://www.expansion.com/economia/2026/12/21/sanchez-renueva-mes-ayudas-guerra-amplia-escudo-antiopas-e-indulta-ex-fiscal-general-ultimo-consejo-ministros.html",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSE50bUR4YlZ3ZU93NWloY0dVSklTQ2RwYWdpOUhvdnpHVWJnSVU0T3NFdUZDcUxpeHRIMG1HTWtaUDhjay02bnhnWXdBQnM4NGJxUldwbnZoalYxZWhRZjNiM2pOeGtxOHoxVGlseXRTRlhqeVlVRlNoUGxwQU54ZFJQTjBOLWJYRVlWQ1hSTFhrWnhqc3c3YVotOWNwR2hDNDNHNlR0TUtla0k1RHNGb3FCeGY?oc=5",
     "https://elpais.com/espana/2026-12-21/el-ex-fiscal-general-entiendo-el-indulto-aprobado-hoy-por-el-gobierno-como-una-reparacion-simbolica-a-un-fallo-profundamente-injusto.html",
-    "https://www.elmundo.es/economia/dinero-inversion/2026/12/21/6b2916a2e9cf4a07208b4583.html",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSE50bUR4YlZ3ZU93NWloY0dVSklTQ2RwYWdpOUhvdnpHVWJnSVU0T3NFdUZDcUxpeHRIMG1HTWtaUDhjay02bnhnWXdBQnM4NGJxUldwbnZoalYxZWhRZjNiM2pOeGtxOHoxVGlseXRTRlhqeVlVRlNoUGxwQU54ZFJQTjBOLWJYRVlWQ1hSTFhrWnhqc3c3YVotOWNwR2hDNDNHNlR0TUtla0k1RHNGb3FCeGY?oc=5"
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR1dFOHJPc3dCa2VWZXJFMWVZcTU4NGlESnhJM3RFNldjdG9RVVpSOTdxdGRPb1VjY01naWlDQlctVzJ4OEM2YzRGM0pFRXpMTjhOX1JPbkQwdHI4QUpyMUxaS0ZyOGx0Qi1zQVpSTFJDanRJb3pyUEd6N2pLY1E0LWVBM1J1UWxsY0hmZEd1c2s0dw?oc=5",
+    "https://elpais.com/espana/2026-12-21/ultima-hora-de-la-actualidad-politica-en-directo.html"
    ],
    "zametki": [
     {
-     "izd": "RTVE",
-     "zagolovok": "Consejo de Ministros y última hora política, en directo | Vídeo - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0FqQ3d3LTI4eWRKNFgtVTJfNEFsUGZQOUZPUW5BSi11bEdSSnE5Z0FQUTRlWVZ1TTViYlIxX0I5SDZnSDBJUFVEOXhxYU50R2VXYWxORGxpbXl1QUFkMVB4YXdocUZDOXNrb0F2MjFCeDkyZWZjUG92V1VxM0lkMndJTHVFNF83Wm5ka1FxZHNwejVyRFR4eXhoU1otUHNYU3dyMQ?oc=5",
-     "vremya": "2026-12-21T11:02Z"
+     "izd": "20minutos",
+     "zagolovok": "Vox considera que el indulto a García Ortiz es \"una traición a España\" y cree que el próximo Gobierno tendrá que restablecer la confianza",
+     "ssylka": "https://www.20minutos.es/nacional/vox-considera-que-indulto-garcia-ortiz-es-una-traicion-espana-cree-que-proximo-gobierno-tendra-que-restablecer-confianza_7076104_0.html",
+     "vremya": "2026-12-21T11:08Z"
     },
     {
      "izd": "El País",
@@ -69,6 +70,18 @@
      "zagolovok": "El ex fiscal general: “Entiendo el indulto aprobado hoy por el Gobierno como una reparación simbólica a un fallo profundamente injusto”",
      "ssylka": "https://elpais.com/espana/2026-12-21/el-ex-fiscal-general-entiendo-el-indulto-aprobado-hoy-por-el-gobierno-como-una-reparacion-simbolica-a-un-fallo-profundamente-injusto.html",
      "vremya": "2026-12-21T11:38Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno aprueba un decreto ley para resolver la deuda del IVA de RTVE que tendrá que pasar por el Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR1dFOHJPc3dCa2VWZXJFMWVZcTU4NGlESnhJM3RFNldjdG9RVVpSOTdxdGRPb1VjY01naWlDQlctVzJ4OEM2YzRGM0pFRXpMTjhOX1JPbkQwdHI4QUpyMUxaS0ZyOGx0Qi1zQVpSTFJDanRJb3pyUEd6N2pLY1E0LWVBM1J1UWxsY0hmZEd1c2s0dw?oc=5",
+     "vremya": "2026-12-21T11:51Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | El Gobierno justifica el indulto a García Ortiz porque la condena “ha supuesto un daño reputacional y desproporcionado”",
+     "ssylka": "https://elpais.com/espana/2026-12-21/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-21T11:56Z"
     },
     {
      "izd": "El Mundo",
@@ -109,67 +122,26 @@
    ]
   },
   {
-   "tema": "El PP y Vox acuerdan que los 'populares' presidan el Congreso y el Senado - RTVE.es",
-   "izdaniy": 4,
-   "izdaniya": [
-    "EFE",
-    "El País",
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-21T12:46Z",
-   "poslednee": "2026-12-21T15:30Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-pp-vox-cierran-acuerdo-mesas-congreso-senado-populares-presidiendo-dos-camaras-20261221134646.html",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN21QMG5LUGg4bGRrVVI4MDJWWmtZVWFTZGFSV2lYV1ZSRjVIY2FyZzVTWlczNmc2NG5SQ09iMFFQWVBaSF9SU3ktQTF5OHp6RkI5RjhQeFZOYXlDZ3c4QUduSjdmMUg0LTJxLWVSNDY0LXE1ZGEtUDd6TnF3c0dld1c4aw?oc=5",
-    "https://elpais.com/espana/2026-12-21/el-pp-asumira-las-presidencias-del-congreso-y-el-senado-y-vox-tendra-puestos-en-las-mesas.html",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdnM5REw0NnYxcldlQjJDVWpLaEJnWFJyN1U3RVJEazlPb0pKOEh5SE12bGVlSHRLWTR5bWhkVHNudWI4ZGpMNFIyQi1Kd0d1SGdYV01ESkpEZEQ0Yk1wSS16UG5HeEFDSWhhZHFrZ2lldS1WQ2hOY3laTnJEamEwQkh4UTdjS2xIOEhaX3M1aTF3TTNrVlE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "PP y Vox cierran un acuerdo para las Mesas de Congreso y Senado, con los 'populares' presidiendo las dos Cámaras",
-     "ssylka": "https://www.europapress.es/nacional/noticia-pp-vox-cierran-acuerdo-mesas-congreso-senado-populares-presidiendo-dos-camaras-20261221134646.html",
-     "vremya": "2026-12-21T12:46Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El PP y Vox acuerdan que el Congreso y el Senado estén presididos por los populares - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN21QMG5LUGg4bGRrVVI4MDJWWmtZVWFTZGFSV2lYV1ZSRjVIY2FyZzVTWlczNmc2NG5SQ09iMFFQWVBaSF9SU3ktQTF5OHp6RkI5RjhQeFZOYXlDZ3c4QUduSjdmMUg0LTJxLWVSNDY0LXE1ZGEtUDd6TnF3c0dld1c4aw?oc=5",
-     "vremya": "2026-12-21T12:52Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El PP asumirá las presidencias del Congreso y el Senado y Vox tendrá puestos en las Mesas",
-     "ssylka": "https://elpais.com/espana/2026-12-21/el-pp-asumira-las-presidencias-del-congreso-y-el-senado-y-vox-tendra-puestos-en-las-mesas.html",
-     "vremya": "2026-12-21T15:13Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El PP y Vox acuerdan que los 'populares' presidan el Congreso y el Senado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdnM5REw0NnYxcldlQjJDVWpLaEJnWFJyN1U3RVJEazlPb0pKOEh5SE12bGVlSHRLWTR5bWhkVHNudWI4ZGpMNFIyQi1Kd0d1SGdYV01ESkpEZEQ0Yk1wSS16UG5HeEFDSWhhZHFrZ2lldS1WQ2hOY3laTnJEamEwQkh4UTdjS2xIOEhaX3M1aTF3TTNrVlE?oc=5",
-     "vremya": "2026-12-21T15:30Z"
-    }
-   ]
-  },
-  {
-   "tema": "Feijóo considera que el indulto al ex fiscal general “abunda en el desprecio profundo del Gobierno a la justicia”",
-   "izdaniy": 4,
+   "tema": "El Consejo de Ministros concede el indulto parcial al maquinista del tren de Santiago en el que murieron 79 personas",
+   "izdaniy": 5,
    "izdaniya": [
     "EFE",
     "El Mundo",
     "El País",
+    "Europa Press",
     "RTVE"
    ],
    "pervoe": "2026-12-21T11:38Z",
-   "poslednee": "2026-12-21T13:28Z",
+   "poslednee": "2026-12-21T16:30Z",
    "ssylki": [
     "https://elpais.com/comunicacion/2026-12-21/el-gobierno-en-funciones-intenta-blindar-in-extremis-la-financiacion-de-rtve-y-la-agencia-efe-pero-quedara-en-manos-del-pp.html",
+    "https://www.europapress.es/sociedad/noticia-gobierno-funciones-aprueba-real-decreto-ley-iva-rtve-debera-convalidar-proximo-congreso-20261221125305.html",
     "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaVlDekRhRmg4d3pwNTMyOTZLQ2VfLUFfcEZFeDRPdDZRVnNCSmpjYnJ6XzRYek1NN1pfd0lXSU9rejBZVGdBamJfVllCVkFFaUMzWVlkUFZYQ0k3WTlMRFZObU9tQ1VXRVFzdHVyZnBsX19DSkM2UGRwOHNFdXVoNzlYRjV4Nl9QR3diOGlzUXJlNTNreE9ocHZwbmhGLUNINVpVWEpIZFlhLWhLdWY4ZklEQ2xqalZyZFYtNVBWc2FmMGRFSEVJWk5OUGFQWUtkcTd5VEhoWkdPQ1JCc1lHNVQxTzM0c1U?oc=5",
     "https://www.elmundo.es/espana/2026/12/21/6b291e2fe85ece646c8b4587.html",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9KNnI0bkM5cmpWSlA0aWw1MUZBTXZqR0ZJTHVuX0xsSzJ3NmhIVkc4NF9TYW9GRlB5Q1RXMnM5emlTV0FiUm1jNnBBZ2s1aTdBLXBiME9aMEdrR1E0ellDYkNOUm5ZU216bG5WOVNPZEQ2UQ?oc=5",
     "https://elpais.com/espana/2026-12-21/las-claves-del-indulto-a-garcia-ortiz-como-lo-argumenta-el-gobierno-lo-puede-anular-el-supremo.html",
-    "https://elpais.com/espana/2026-12-21/feijoo-considera-que-el-indulto-al-ex-fiscal-general-abunda-en-el-desprecio-profundo-del-gobierno-a-la-justicia.html"
+    "https://elpais.com/espana/2026-12-21/feijoo-considera-que-el-indulto-al-ex-fiscal-general-abunda-en-el-desprecio-profundo-del-gobierno-a-la-justicia.html",
+    "https://www.elmundo.es/economia/empresas/2026/12/21/6b292a6ffdddff88608b458d.html"
    ],
    "zametki": [
     {
@@ -177,6 +149,12 @@
      "zagolovok": "El Gobierno en funciones intenta blindar in extremis la financiación de RTVE y la Agencia Efe, pero quedará en manos del PP",
      "ssylka": "https://elpais.com/comunicacion/2026-12-21/el-gobierno-en-funciones-intenta-blindar-in-extremis-la-financiacion-de-rtve-y-la-agencia-efe-pero-quedara-en-manos-del-pp.html",
      "vremya": "2026-12-21T11:38Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno en funciones aprueba un real decreto ley sobre el  del IVA de RTVE que deberá convalidar el próximo Congreso",
+     "ssylka": "https://www.europapress.es/sociedad/noticia-gobierno-funciones-aprueba-real-decreto-ley-iva-rtve-debera-convalidar-proximo-congreso-20261221125305.html",
+     "vremya": "2026-12-21T11:53Z"
     },
     {
      "izd": "RTVE",
@@ -207,23 +185,43 @@
      "zagolovok": "Feijóo considera que el indulto al ex fiscal general “abunda en el desprecio profundo del Gobierno a la justicia”",
      "ssylka": "https://elpais.com/espana/2026-12-21/feijoo-considera-que-el-indulto-al-ex-fiscal-general-abunda-en-el-desprecio-profundo-del-gobierno-a-la-justicia.html",
      "vremya": "2026-12-21T13:28Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Gobierno rectifica tras el \"no\" del Consejo de Estado y deja en manos del Congreso los 1.000 millones del IVA de RTVE",
+     "ssylka": "https://www.elmundo.es/economia/empresas/2026/12/21/6b292a6ffdddff88608b458d.html",
+     "vremya": "2026-12-21T13:48Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Los cuatro indultados por el Gobierno: de García Ortiz a un exalcalde condenado por adjudicar a dedo la compra de sidra en las fiestas locales",
+     "ssylka": "https://elpais.com/espana/2026-12-21/los-cuatro-indultados-por-el-gobierno-de-garcia-ortiz-a-un-exalcalde-condenado-por-adjudicar-a-dedo-la-compra-de-sidra-en-las-fiestas-locales.html",
+     "vremya": "2026-12-21T15:42Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El Consejo de Ministros concede el indulto parcial al maquinista del tren de Santiago en el que murieron 79 personas",
+     "ssylka": "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html",
+     "vremya": "2026-12-21T16:30Z"
     }
    ]
   },
   {
-   "tema": "La DGT sufre un ciberataque que puede provocar limitaciones temporales en sus servicios durante los próximos días",
-   "izdaniy": 3,
+   "tema": "Un ciberataque contra la DGT obliga a interrumpir temporalmente varios servicios durante los próximos días - RTVE.es",
+   "izdaniy": 4,
    "izdaniya": [
     "20minutos",
     "El Mundo",
-    "El País"
+    "El País",
+    "RTVE"
    ],
    "pervoe": "2026-12-21T15:56Z",
-   "poslednee": "2026-12-21T16:28Z",
+   "poslednee": "2026-12-21T16:36Z",
    "ssylki": [
     "https://www.elmundo.es/motor/2026/12/21/6b294c02fdddffc9078b4597.html",
     "https://www.20minutos.es/nacional/dgt-sufre-un-ciberataque-que-podria-provocar-limitaciones-temporales-determinados-servicios-los-proximos-dias_7076309_0.html",
-    "https://elpais.com/economia/2026-12-21/la-dgt-sufre-un-ciberataque-que-puede-provocar-limitaciones-temporales-en-sus-servicios-durante-los-proximos-dias.html"
+    "https://elpais.com/economia/2026-12-21/la-dgt-sufre-un-ciberataque-que-puede-provocar-limitaciones-temporales-en-sus-servicios-durante-los-proximos-dias.html",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTjk1WHpVeFlsMnRKaUFqSnZXbDBVNzljcnNKb3FLd2dhcGljZmNqU1RLQ2VCSDV0Y0JKMWRrMDBpUUdSZHgtbEltbjQ2UkZDcjR3ck13Q0lIM1FkNldCUnpVdWdZNXE1MEJqNjNGNjlDM3A2Snh5LXhEQ1B4WVdPU0s0eGlNR3lUS3dnTGp2RGhfb291Ti0waVRHMEo?oc=5"
    ],
    "zametki": [
     {
@@ -243,6 +241,63 @@
      "zagolovok": "La DGT sufre un ciberataque que puede provocar limitaciones temporales en sus servicios durante los próximos días",
      "ssylka": "https://elpais.com/economia/2026-12-21/la-dgt-sufre-un-ciberataque-que-puede-provocar-limitaciones-temporales-en-sus-servicios-durante-los-proximos-dias.html",
      "vremya": "2026-12-21T16:28Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Un ciberataque contra la DGT obliga a interrumpir temporalmente varios servicios durante los próximos días - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTjk1WHpVeFlsMnRKaUFqSnZXbDBVNzljcnNKb3FLd2dhcGljZmNqU1RLQ2VCSDV0Y0JKMWRrMDBpUUdSZHgtbEltbjQ2UkZDcjR3ck13Q0lIM1FkNldCUnpVdWdZNXE1MEJqNjNGNjlDM3A2Snh5LXhEQ1B4WVdPU0s0eGlNR3lUS3dnTGp2RGhfb291Ti0waVRHMEo?oc=5",
+     "vremya": "2026-12-21T16:36Z"
+    }
+   ]
+  },
+  {
+   "tema": "El PP y Vox acuerdan que los 'populares' presidan el Congreso y el Senado - RTVE.es",
+   "izdaniy": 4,
+   "izdaniya": [
+    "EFE",
+    "El País",
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-21T12:46Z",
+   "poslednee": "2026-12-21T15:30Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-pp-vox-cierran-acuerdo-mesas-congreso-senado-populares-presidiendo-dos-camaras-20261221134646.html",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN21QMG5LUGg4bGRrVVI4MDJWWmtZVWFTZGFSV2lYV1ZSRjVIY2FyZzVTWlczNmc2NG5SQ09iMFFQWVBaSF9SU3ktQTF5OHp6RkI5RjhQeFZOYXlDZ3c4QUduSjdmMUg0LTJxLWVSNDY0LXE1ZGEtUDd6TnF3c0dld1c4aw?oc=5",
+    "https://elpais.com/espana/2026-12-21/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://elpais.com/espana/2026-12-21/el-pp-asumira-las-presidencias-del-congreso-y-el-senado-y-vox-tendra-puestos-en-las-mesas.html",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdnM5REw0NnYxcldlQjJDVWpLaEJnWFJyN1U3RVJEazlPb0pKOEh5SE12bGVlSHRLWTR5bWhkVHNudWI4ZGpMNFIyQi1Kd0d1SGdYV01ESkpEZEQ0Yk1wSS16UG5HeEFDSWhhZHFrZ2lldS1WQ2hOY3laTnJEamEwQkh4UTdjS2xIOEhaX3M1aTF3TTNrVlE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "PP y Vox cierran un acuerdo para las Mesas de Congreso y Senado, con los 'populares' presidiendo las dos Cámaras",
+     "ssylka": "https://www.europapress.es/nacional/noticia-pp-vox-cierran-acuerdo-mesas-congreso-senado-populares-presidiendo-dos-camaras-20261221134646.html",
+     "vremya": "2026-12-21T12:46Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El PP y Vox acuerdan que el Congreso y el Senado estén presididos por los populares - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN21QMG5LUGg4bGRrVVI4MDJWWmtZVWFTZGFSV2lYV1ZSRjVIY2FyZzVTWlczNmc2NG5SQ09iMFFQWVBaSF9SU3ktQTF5OHp6RkI5RjhQeFZOYXlDZ3c4QUduSjdmMUg0LTJxLWVSNDY0LXE1ZGEtUDd6TnF3c0dld1c4aw?oc=5",
+     "vremya": "2026-12-21T12:52Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | El PP se queda con las presidencias del Congreso y el Senado, tras llegar a un acuerdo con Vox",
+     "ssylka": "https://elpais.com/espana/2026-12-21/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-21T12:56Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El PP asumirá las presidencias del Congreso y el Senado y Vox tendrá puestos en las Mesas",
+     "ssylka": "https://elpais.com/espana/2026-12-21/el-pp-asumira-las-presidencias-del-congreso-y-el-senado-y-vox-tendra-puestos-en-las-mesas.html",
+     "vremya": "2026-12-21T15:13Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El PP y Vox acuerdan que los 'populares' presidan el Congreso y el Senado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdnM5REw0NnYxcldlQjJDVWpLaEJnWFJyN1U3RVJEazlPb0pKOEh5SE12bGVlSHRLWTR5bWhkVHNudWI4ZGpMNFIyQi1Kd0d1SGdYV01ESkpEZEQ0Yk1wSS16UG5HeEFDSWhhZHFrZ2lldS1WQ2hOY3laTnJEamEwQkh4UTdjS2xIOEhaX3M1aTF3TTNrVlE?oc=5",
+     "vremya": "2026-12-21T15:30Z"
     }
    ]
   },
@@ -311,70 +366,6 @@
    ]
   },
   {
-   "tema": "El Gobierno rectifica tras el \"no\" del Consejo de Estado y deja en manos del Congreso los 1.000 millones del IVA de RTVE",
-   "izdaniy": 3,
-   "izdaniya": [
-    "El Mundo",
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-21T11:51Z",
-   "poslednee": "2026-12-21T13:48Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR1dFOHJPc3dCa2VWZXJFMWVZcTU4NGlESnhJM3RFNldjdG9RVVpSOTdxdGRPb1VjY01naWlDQlctVzJ4OEM2YzRGM0pFRXpMTjhOX1JPbkQwdHI4QUpyMUxaS0ZyOGx0Qi1zQVpSTFJDanRJb3pyUEd6N2pLY1E0LWVBM1J1UWxsY0hmZEd1c2s0dw?oc=5",
-    "https://www.europapress.es/sociedad/noticia-gobierno-funciones-aprueba-real-decreto-ley-iva-rtve-debera-convalidar-proximo-congreso-20261221125305.html",
-    "https://www.elmundo.es/economia/empresas/2026/12/21/6b292a6ffdddff88608b458d.html"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno aprueba un decreto ley para resolver la deuda del IVA de RTVE que tendrá que pasar por el Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR1dFOHJPc3dCa2VWZXJFMWVZcTU4NGlESnhJM3RFNldjdG9RVVpSOTdxdGRPb1VjY01naWlDQlctVzJ4OEM2YzRGM0pFRXpMTjhOX1JPbkQwdHI4QUpyMUxaS0ZyOGx0Qi1zQVpSTFJDanRJb3pyUEd6N2pLY1E0LWVBM1J1UWxsY0hmZEd1c2s0dw?oc=5",
-     "vremya": "2026-12-21T11:51Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno en funciones aprueba un real decreto ley sobre el  del IVA de RTVE que deberá convalidar el próximo Congreso",
-     "ssylka": "https://www.europapress.es/sociedad/noticia-gobierno-funciones-aprueba-real-decreto-ley-iva-rtve-debera-convalidar-proximo-congreso-20261221125305.html",
-     "vremya": "2026-12-21T11:53Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Gobierno rectifica tras el \"no\" del Consejo de Estado y deja en manos del Congreso los 1.000 millones del IVA de RTVE",
-     "ssylka": "https://www.elmundo.es/economia/empresas/2026/12/21/6b292a6ffdddff88608b458d.html",
-     "vremya": "2026-12-21T13:48Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Consejo de Ministros concede el indulto parcial al maquinista del tren de Santiago en el que murieron 79 personas",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El Mundo",
-    "El País"
-   ],
-   "pervoe": "2026-12-21T10:46Z",
-   "poslednee": "2026-12-21T16:30Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/21/6b290364fdddff13378b457c.html",
-    "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Gobierno concederá hoy el indulto parcial al maquinista del accidente ferroviario de Angrois",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b290364fdddff13378b457c.html",
-     "vremya": "2026-12-21T10:46Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El Consejo de Ministros concede el indulto parcial al maquinista del tren de Santiago en el que murieron 79 personas",
-     "ssylka": "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html",
-     "vremya": "2026-12-21T16:30Z"
-    }
-   ]
-  },
-  {
    "tema": "El Gobierno termina de aprobar el nuevo mapa concesional de autobuses la víspera de que lo desafíe una línea Sevilla-Ámsterdam",
    "izdaniy": 2,
    "izdaniya": [
@@ -399,48 +390,6 @@
      "zagolovok": "El Gobierno termina de aprobar el nuevo mapa concesional de autobuses la víspera de que lo desafíe una línea Sevilla-Ámsterdam",
      "ssylka": "https://www.20minutos.es/nacional/gobierno-termina-aprobar-nuevo-mapa-concesional-autobuses-vispera-que-desafie-una-linea-sevilla-amsterdam_7076227_0.html",
      "vremya": "2026-12-21T15:45Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los cuatro indultados por el Gobierno: de García Ortiz a un exalcalde condenado por adjudicar a dedo la compra de sidra en las fiestas locales",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "El País"
-   ],
-   "pervoe": "2026-12-21T11:08Z",
-   "poslednee": "2026-12-21T15:42Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/vox-considera-que-indulto-garcia-ortiz-es-una-traicion-espana-cree-que-proximo-gobierno-tendra-que-restablecer-confianza_7076104_0.html",
-    "https://elpais.com/espana/2026-12-21/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://elpais.com/espana/2026-12-21/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://elpais.com/espana/2026-12-21/los-cuatro-indultados-por-el-gobierno-de-garcia-ortiz-a-un-exalcalde-condenado-por-adjudicar-a-dedo-la-compra-de-sidra-en-las-fiestas-locales.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Vox considera que el indulto a García Ortiz es \"una traición a España\" y cree que el próximo Gobierno tendrá que restablecer la confianza",
-     "ssylka": "https://www.20minutos.es/nacional/vox-considera-que-indulto-garcia-ortiz-es-una-traicion-espana-cree-que-proximo-gobierno-tendra-que-restablecer-confianza_7076104_0.html",
-     "vremya": "2026-12-21T11:08Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | El Gobierno justifica el indulto a García Ortiz porque la condena “ha supuesto un daño reputacional y desproporcionado”",
-     "ssylka": "https://elpais.com/espana/2026-12-21/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-21T11:56Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | El PP se queda con las presidencias del Congreso y el Senado, tras llegar a un acuerdo con Vox",
-     "ssylka": "https://elpais.com/espana/2026-12-21/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-21T12:56Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Los cuatro indultados por el Gobierno: de García Ortiz a un exalcalde condenado por adjudicar a dedo la compra de sidra en las fiestas locales",
-     "ssylka": "https://elpais.com/espana/2026-12-21/los-cuatro-indultados-por-el-gobierno-de-garcia-ortiz-a-un-exalcalde-condenado-por-adjudicar-a-dedo-la-compra-de-sidra-en-las-fiestas-locales.html",
-     "vremya": "2026-12-21T15:42Z"
     }
    ]
   },
@@ -497,34 +446,6 @@
      "zagolovok": "El PP presidirá el Congreso y el Senado tras cerrar su primer acuerdo con Vox, mientras siguen buscando \"puntos de encuentro en lo referido al Ejecutivo\"",
      "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b2929d1fdddffd9628b45a5.html",
      "vremya": "2026-12-21T13:29Z"
-    }
-   ]
-  },
-  {
-   "tema": "La vivienda y la inmigración disparan la preocupación de los españoles, según el último Eurobarómetro - RTVE.es",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-21T10:55Z",
-   "poslednee": "2026-12-21T13:11Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/preocupacion-por-vivienda-se-dispara-espana-aumenta-tambien-inquietud-por-inmigracion_7076125_0.html",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTXNHQlY2Q01GZWRLek5NbTRTSnRCT3B1VDl3MTRRVjdHTVFUc1EwTFc0WG0welNsZ0xrX1NoYXo4cmpDeEN4UzJhMHNidGU4M1ZXX0lfbDVZUmVNVkpmYjFfLUM2RG83UEczd3lTUnVtcUdNNXIteUV4VFF5N0FJNXFKWHlDZlAyZlFub0w0X25OeDRaSlIzUmNKVkd4YWt2X3ZGSUVmX3Uzd3phRFFNUkRiejlMVG8zMi1jemFmM0lQZw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La preocupación por la vivienda se dispara en España y aumenta también la inquietud por la inmigración",
-     "ssylka": "https://www.20minutos.es/nacional/preocupacion-por-vivienda-se-dispara-espana-aumenta-tambien-inquietud-por-inmigracion_7076125_0.html",
-     "vremya": "2026-12-21T10:55Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "La vivienda y la inmigración disparan la preocupación de los españoles, según el último Eurobarómetro - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTXNHQlY2Q01GZWRLek5NbTRTSnRCT3B1VDl3MTRRVjdHTVFUc1EwTFc0WG0welNsZ0xrX1NoYXo4cmpDeEN4UzJhMHNidGU4M1ZXX0lfbDVZUmVNVkpmYjFfLUM2RG83UEczd3lTUnVtcUdNNXIteUV4VFF5N0FJNXFKWHlDZlAyZlFub0w0X25OeDRaSlIzUmNKVkd4YWt2X3ZGSUVmX3Uzd3phRFFNUkRiejlMVG8zMi1jemFmM0lQZw?oc=5",
-     "vremya": "2026-12-21T13:11Z"
     }
    ]
   },
@@ -845,6 +766,26 @@
    ]
   },
   {
+   "tema": "La vivienda y la inmigración disparan la preocupación de los españoles, según el último Eurobarómetro - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-21T13:11Z",
+   "poslednee": "2026-12-21T13:11Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTXNHQlY2Q01GZWRLek5NbTRTSnRCT3B1VDl3MTRRVjdHTVFUc1EwTFc0WG0welNsZ0xrX1NoYXo4cmpDeEN4UzJhMHNidGU4M1ZXX0lfbDVZUmVNVkpmYjFfLUM2RG83UEczd3lTUnVtcUdNNXIteUV4VFF5N0FJNXFKWHlDZlAyZlFub0w0X25OeDRaSlIzUmNKVkd4YWt2X3ZGSUVmX3Uzd3phRFFNUkRiejlMVG8zMi1jemFmM0lQZw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "La vivienda y la inmigración disparan la preocupación de los españoles, según el último Eurobarómetro - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTXNHQlY2Q01GZWRLek5NbTRTSnRCT3B1VDl3MTRRVjdHTVFUc1EwTFc0WG0welNsZ0xrX1NoYXo4cmpDeEN4UzJhMHNidGU4M1ZXX0lfbDVZUmVNVkpmYjFfLUM2RG83UEczd3lTUnVtcUdNNXIteUV4VFF5N0FJNXFKWHlDZlAyZlFub0w0X25OeDRaSlIzUmNKVkd4YWt2X3ZGSUVmX3Uzd3phRFFNUkRiejlMVG8zMi1jemFmM0lQZw?oc=5",
+     "vremya": "2026-12-21T13:11Z"
+    }
+   ]
+  },
+  {
    "tema": "Hacienda recuerda que hoy termina el plazo para presentar estos impuestos: los contribuyentes afectados",
    "izdaniy": 1,
    "izdaniya": [
@@ -1008,46 +949,6 @@
      "zagolovok": "Cáritas alerta de que en Las Palmas la exclusión crece un 7 % y se recrudece en hogares con hijos - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeWFqYXJpYUp2Qzd6S1lzZHhxSC1RSlBnb3hBUUcwb2pFWVU0WHRTYkM3aFYwMHE5SW9nbm4xeUpzbmxIcTBydXg5V2h1R0twOGt6Y3JlZEpJQWU5SjgxcUV6ZnNoTWs4ZnI1eTBGMmZ5ajhCeGRQb1o1Ml9rbjJjbFJ2Z3hPeGlGVUJSb3hXLVY1NjNCNlgxRmNLM2xSVHhzSGVqdVlvQ19mR1ZnenZ2Z2k4WlRsSVo5RWFrM3c3UDcwMHc?oc=5",
      "vremya": "2026-12-21T11:11Z"
-    }
-   ]
-  },
-  {
-   "tema": "Serbia pide ayuda a la UE para investigar la autoría de la explosión de la fábrica de Baric",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-21T10:47Z",
-   "poslednee": "2026-12-21T10:47Z",
-   "ssylki": [
-    "https://elpais.com/internacional/2026-12-21/un-equipo-de-investigadores-europeos-se-suma-a-las-pesquisas-de-la-explosion-mortal-de-la-fabrica-de-municion-en-serbia.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Serbia pide ayuda a la UE para investigar la autoría de la explosión de la fábrica de Baric",
-     "ssylka": "https://elpais.com/internacional/2026-12-21/un-equipo-de-investigadores-europeos-se-suma-a-las-pesquisas-de-la-explosion-mortal-de-la-fabrica-de-municion-en-serbia.html",
-     "vremya": "2026-12-21T10:47Z"
-    }
-   ]
-  },
-  {
-   "tema": "Más de la mitad de los nuevos contratos de alquiler firmados en las zonas tensionadas incumplen el tope de precios, según IDRA",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-21T10:46Z",
-   "poslednee": "2026-12-21T10:46Z",
-   "ssylki": [
-    "https://www.20minutos.es/cataluna/mas-mitad-los-nuevos-contratos-alquiler-firmados-las-zonas-tensionadas-incumplen-tope-precios-segun-idra_7076112_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Más de la mitad de los nuevos contratos de alquiler firmados en las zonas tensionadas incumplen el tope de precios, según IDRA",
-     "ssylka": "https://www.20minutos.es/cataluna/mas-mitad-los-nuevos-contratos-alquiler-firmados-las-zonas-tensionadas-incumplen-tope-precios-segun-idra_7076112_0.html",
-     "vremya": "2026-12-21T10:46Z"
     }
    ]
   }
