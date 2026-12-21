@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-21T11:40Z",
+ "obnovleno": "2026-12-21T12:00Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 7 подходящих из 21 свежих",
-  "RTVE: 3 подходящих из 63 свежих",
-  "El País: 4 подходящих из 16 свежих",
-  "El Mundo: 5 подходящих из 12 свежих",
-  "20minutos: 6 подходящих из 28 свежих",
-  "Europa Press: 1 подходящих из 3 свежих",
+  "EFE: 8 подходящих из 20 свежих",
+  "RTVE: 3 подходящих из 73 свежих",
+  "El País: 5 подходящих из 18 свежих",
+  "El Mundo: 5 подходящих из 13 свежих",
+  "20minutos: 9 подходящих из 33 свежих",
+  "Europa Press: 1 подходящих из 5 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "El Consejo de Ministros aprueba la tarjeta europea de discapacidad que facilitará los viajes entre países de la UE",
+   "tema": "Última hora de la actualidad política, en directo | El Gobierno justifica el indulto a García Ortiz porque la condena “ha supuesto un daño reputacional y desproporcionado”",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -23,7 +23,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-21T06:43Z",
-   "poslednee": "2026-12-21T11:37Z",
+   "poslednee": "2026-12-21T11:56Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-consejo-ministros-indulto-garcia-ortiz-negociaciones-pp-vox-20261221074306.html",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0FqQ3d3LTI4eWRKNFgtVTJfNEFsUGZQOUZPUW5BSi11bEdSSnE5Z0FQUTRlWVZ1TTViYlIxX0I5SDZnSDBJUFVEOXhxYU50R2VXYWxORGxpbXl1QUFkMVB4YXdocUZDOXNrb0F2MjFCeDkyZWZjUG92V1VxM0lkMndJTHVFNF83Wm5ka1FxZHNwejVyRFR4eXhoU1otUHNYU3dyMQ?oc=5",
@@ -154,11 +154,17 @@
      "zagolovok": "El Consejo de Ministros aprueba la tarjeta europea de discapacidad que facilitará los viajes entre países de la UE",
      "ssylka": "https://www.20minutos.es/nacional/consejo-ministros-aprueba-tarjeta-europea-discapacidad-que-facilitara-los-viajes-entre-paises-ue_7076033_0.html",
      "vremya": "2026-12-21T11:37Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | El Gobierno justifica el indulto a García Ortiz porque la condena “ha supuesto un daño reputacional y desproporcionado”",
+     "ssylka": "https://elpais.com/espana/2026-12-21/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-21T11:56Z"
     }
    ]
   },
   {
-   "tema": "Sánchez renueva un mes las ayudas por la guerra, amplía el escudo antiopas e indulta al ex fiscal general en su último Consejo de Ministros",
+   "tema": "El Gobierno en funciones intenta blindar in extremis la financiación de RTVE y la Agencia Efe, pero quedará en manos del PP",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -169,7 +175,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-21T06:33Z",
-   "poslednee": "2026-12-21T11:34Z",
+   "poslednee": "2026-12-21T11:38Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMingFBVV95cUxOX3FDVVhTU0VLZkczajJDdFl1NFV3Q0o5QXJEY2dfZkdjYWc1Z25pTWVmV21Bb1FEQjQ4elVkdWxsYktuV3puVmNYeXpOUERiU3lvaW95eXhUTW9MaEM3VDNpZkZacW9GS3FfMnByTnBhMHk5VVRONWxENDRfdjhFcmxiZXBnUDZTZ3kxQjVmano3SDNDMG5GQVl2al9Zdw?oc=5",
     "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
@@ -294,6 +300,24 @@
      "zagolovok": "Sánchez renueva un mes las ayudas por la guerra, amplía el escudo antiopas e indulta al ex fiscal general en su último Consejo de Ministros",
      "ssylka": "https://www.expansion.com/economia/2026/12/21/sanchez-renueva-mes-ayudas-guerra-amplia-escudo-antiopas-e-indulta-ex-fiscal-general-ultimo-consejo-ministros.html",
      "vremya": "2026-12-21T11:34Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno indulta al ex fiscal general del Estado Álvaro García Ortiz - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSE50bUR4YlZ3ZU93NWloY0dVSklTQ2RwYWdpOUhvdnpHVWJnSVU0T3NFdUZDcUxpeHRIMG1HTWtaUDhjay02bnhnWXdBQnM4NGJxUldwbnZoalYxZWhRZjNiM2pOeGtxOHoxVGlseXRTRlhqeVlVRlNoUGxwQU54ZFJQTjBOLWJYRVlWQ1hSTFhrWnhqc3c3YVotOWNwR2hDNDNHNlR0TUtla0k1RHNGb3FCeGY?oc=5",
+     "vremya": "2026-12-21T11:36Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El ex fiscal general: “Entiendo el indulto aprobado hoy por el Gobierno como una reparación simbólica a un fallo profundamente injusto”",
+     "ssylka": "https://elpais.com/espana/2026-12-21/el-ex-fiscal-general-entiendo-el-indulto-aprobado-hoy-por-el-gobierno-como-una-reparacion-simbolica-a-un-fallo-profundamente-injusto.html",
+     "vremya": "2026-12-21T11:38Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El Gobierno en funciones intenta blindar in extremis la financiación de RTVE y la Agencia Efe, pero quedará en manos del PP",
+     "ssylka": "https://elpais.com/comunicacion/2026-12-21/el-gobierno-en-funciones-intenta-blindar-in-extremis-la-financiacion-de-rtve-y-la-agencia-efe-pero-quedara-en-manos-del-pp.html",
+     "vremya": "2026-12-21T11:38Z"
     }
    ]
   },
@@ -334,17 +358,19 @@
    ]
   },
   {
-   "tema": "El Gobierno de Groenlandia preparó un plan por si EE.UU. secuestraba a su presidente - EFE - Agencia de noticias",
+   "tema": "El Gobierno extiende al mes de enero los descuentos de la gasolina y el diésel - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
     "EFE",
     "El Mundo"
    ],
    "pervoe": "2026-12-21T11:14Z",
-   "poslednee": "2026-12-21T11:37Z",
+   "poslednee": "2026-12-21T11:52Z",
    "ssylki": [
     "https://www.elmundo.es/internacional/2026/12/21/6b290a06e9cf4aad7c8b458f.html",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOUo1ZWhBMXlCVldZWmdNWU82TUVrZWlMTnVrQjIwMmYtclZDcFRVQXdETlhwNmVrN013OGxwM0hLenFpVzRPWEVQWHJVX3NTNWJtYzRpQV9Yd0Mwbk5wVGhROHllcGxHZFpwS0tYSk1iVHVteFhfSjZEbWlfV1NHNg?oc=5"
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOUo1ZWhBMXlCVldZWmdNWU82TUVrZWlMTnVrQjIwMmYtclZDcFRVQXdETlhwNmVrN013OGxwM0hLenFpVzRPWEVQWHJVX3NTNWJtYzRpQV9Yd0Mwbk5wVGhROHllcGxHZFpwS0tYSk1iVHVteFhfSjZEbWlfV1NHNg?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQXhOaUpXZTVmMVpuVlQ3cTU1bXNDU2NTMmZ6ODlkYW1iUXlqVzJlRkdZQk80QkhQeXpROWlNX2liMUZnRGNnVXRFc2I1OUEwdFNTZTdRNWlGbnQ1R0d3a19IX3EzeXJKWlZUcjVZcnlaUzBRcHluN2hmbWdFZ2xYOWk2b3VqUGVsazJsdDJEci1lQlpHcnc?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYUZPam13VFMwNHFRWUN5R0RsZUlQM1ZDYXRPeUd4eEw5QUNVblJLa0toOFB1SS1EdW9CdTY4cUlITmRGS0VPMjN0QmFhM1pxZDY0WXNmS3JNVUVoRnBhS1NVMTcyOXBCdG15VTFPMUtlLWpFYTJlRnBiR3pYbjlrcEZLVkx1OE9TRjlacHZDeWVxQTJ4Wnc?oc=5"
    ],
    "zametki": [
     {
@@ -358,6 +384,18 @@
      "zagolovok": "El Gobierno de Groenlandia preparó un plan por si EE.UU. secuestraba a su presidente - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOUo1ZWhBMXlCVldZWmdNWU82TUVrZWlMTnVrQjIwMmYtclZDcFRVQXdETlhwNmVrN013OGxwM0hLenFpVzRPWEVQWHJVX3NTNWJtYzRpQV9Yd0Mwbk5wVGhROHllcGxHZFpwS0tYSk1iVHVteFhfSjZEbWlfV1NHNg?oc=5",
      "vremya": "2026-12-21T11:37Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno prorroga la moratoria contable para las pérdidas de la pandemia - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQXhOaUpXZTVmMVpuVlQ3cTU1bXNDU2NTMmZ6ODlkYW1iUXlqVzJlRkdZQk80QkhQeXpROWlNX2liMUZnRGNnVXRFc2I1OUEwdFNTZTdRNWlGbnQ1R0d3a19IX3EzeXJKWlZUcjVZcnlaUzBRcHluN2hmbWdFZ2xYOWk2b3VqUGVsazJsdDJEci1lQlpHcnc?oc=5",
+     "vremya": "2026-12-21T11:49Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno extiende al mes de enero los descuentos de la gasolina y el diésel - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYUZPam13VFMwNHFRWUN5R0RsZUlQM1ZDYXRPeUd4eEw5QUNVblJLa0toOFB1SS1EdW9CdTY4cUlITmRGS0VPMjN0QmFhM1pxZDY0WXNmS3JNVUVoRnBhS1NVMTcyOXBCdG15VTFPMUtlLWpFYTJlRnBiR3pYbjlrcEZLVkx1OE9TRjlacHZDeWVxQTJ4Wnc?oc=5",
+     "vremya": "2026-12-21T11:52Z"
     }
    ]
   },
@@ -386,6 +424,34 @@
      "zagolovok": "La Policía pide ayuda para atrapar a los 10 fugitivos más buscados: violadores, narcos y El Ruso",
      "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b28db63e85eced6558b457b.html",
      "vremya": "2026-12-21T11:24Z"
+    }
+   ]
+  },
+  {
+   "tema": "Más de la mitad de los nuevos contratos de alquiler firmados en las zonas tensionadas incumplen el tope de precios, según IDRA",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "El País"
+   ],
+   "pervoe": "2026-12-21T07:00Z",
+   "poslednee": "2026-12-21T10:46Z",
+   "ssylki": [
+    "https://elpais.com/espana/catalunya/2026-12-21/mas-de-la-mitad-de-los-contratos-firmados-desde-que-hay-topes-al-alquiler-incumplen-la-ley.html",
+    "https://www.20minutos.es/cataluna/mas-mitad-los-nuevos-contratos-alquiler-firmados-las-zonas-tensionadas-incumplen-tope-precios-segun-idra_7076112_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Más de la mitad de los contratos firmados desde que hay topes al alquiler incumplen la ley",
+     "ssylka": "https://elpais.com/espana/catalunya/2026-12-21/mas-de-la-mitad-de-los-contratos-firmados-desde-que-hay-topes-al-alquiler-incumplen-la-ley.html",
+     "vremya": "2026-12-21T07:00Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Más de la mitad de los nuevos contratos de alquiler firmados en las zonas tensionadas incumplen el tope de precios, según IDRA",
+     "ssylka": "https://www.20minutos.es/cataluna/mas-mitad-los-nuevos-contratos-alquiler-firmados-las-zonas-tensionadas-incumplen-tope-precios-segun-idra_7076112_0.html",
+     "vremya": "2026-12-21T10:46Z"
     }
    ]
   },
@@ -614,26 +680,6 @@
      "zagolovok": "Las fechas del eclipse, el Mundial y las elecciones, peticiones para el gordo de Navidad - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSXI3RnZBaW1HRXBYOWFKZnFtNTdjdk5qbnQzYjNOcm5XX05YMXpVaUNRQTg5T0dRei05X3V3ZmJraHF6aks4anFvUWdpbm0xWDZRQS1GQVdqSmg5Qy1vbkdhdkV6M2dkenVkSGZQdEUtVWZBbThYTUhEUnkxdzFkeWFtZ1lmTUdINGhGS3ZUREl2ZjFjQWtLV0FkUEVlLW4xX2lmZUxwcjZoX21nQUhyVjdZa3JFLXNZNWpaY01aYjg?oc=5",
      "vremya": "2026-12-21T07:02Z"
-    }
-   ]
-  },
-  {
-   "tema": "Más de la mitad de los contratos firmados desde que hay topes al alquiler incumplen la ley",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-21T07:00Z",
-   "poslednee": "2026-12-21T07:00Z",
-   "ssylki": [
-    "https://elpais.com/espana/catalunya/2026-12-21/mas-de-la-mitad-de-los-contratos-firmados-desde-que-hay-topes-al-alquiler-incumplen-la-ley.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Más de la mitad de los contratos firmados desde que hay topes al alquiler incumplen la ley",
-     "ssylka": "https://elpais.com/espana/catalunya/2026-12-21/mas-de-la-mitad-de-los-contratos-firmados-desde-que-hay-topes-al-alquiler-incumplen-la-ley.html",
-     "vremya": "2026-12-21T07:00Z"
     }
    ]
   }
