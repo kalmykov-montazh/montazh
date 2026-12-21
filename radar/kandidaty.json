@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-21T11:20Z",
+ "obnovleno": "2026-12-21T11:40Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 17 свежих",
-  "RTVE: 3 подходящих из 76 свежих",
-  "El País: 4 подходящих из 14 свежих",
-  "El Mundo: 4 подходящих из 12 свежих",
-  "20minutos: 3 подходящих из 28 свежих",
+  "EFE: 7 подходящих из 21 свежих",
+  "RTVE: 3 подходящих из 63 свежих",
+  "El País: 4 подходящих из 16 свежих",
+  "El Mundo: 5 подходящих из 12 свежих",
+  "20minutos: 6 подходящих из 28 свежих",
   "Europa Press: 1 подходящих из 3 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "Última hora de la actualidad política, en directo | El Gobierno comparece tras el Consejo de Ministros para explicar el indulto a García Ortiz",
+   "tema": "El Consejo de Ministros aprueba la tarjeta europea de discapacidad que facilitará los viajes entre países de la UE",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -23,7 +23,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-21T06:43Z",
-   "poslednee": "2026-12-21T11:18Z",
+   "poslednee": "2026-12-21T11:37Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-consejo-ministros-indulto-garcia-ortiz-negociaciones-pp-vox-20261221074306.html",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0FqQ3d3LTI4eWRKNFgtVTJfNEFsUGZQOUZPUW5BSi11bEdSSnE5Z0FQUTRlWVZ1TTViYlIxX0I5SDZnSDBJUFVEOXhxYU50R2VXYWxORGxpbXl1QUFkMVB4YXdocUZDOXNrb0F2MjFCeDkyZWZjUG92V1VxM0lkMndJTHVFNF83Wm5ka1FxZHNwejVyRFR4eXhoU1otUHNYU3dyMQ?oc=5",
@@ -136,21 +136,40 @@
      "zagolovok": "Última hora de la actualidad política, en directo | El Gobierno comparece tras el Consejo de Ministros para explicar el indulto a García Ortiz",
      "ssylka": "https://elpais.com/espana/2026-12-21/ultima-hora-de-la-actualidad-politica-en-directo.html",
      "vremya": "2026-12-21T11:18Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Clavijo fija el decreto de medidas para Canarias como hoja de ruta ante el nuevo Gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRUtyZDRZYnlDU0plSVRxY2JxeE85QUNZUWg5aTZ6NFFNRU50aG9taUpfN3doRG15RkxZeVJLQ19Nc1hCUi13ZlRLbG42T1ZadWpiV0pkTGtwbWlMSVNVVmJtMkhCeExmclVoajJOSzMzQkswUlc2WnYyYmJaTmdIcDc0U1ZuekdKX01oMGRTajVDYnBPNVBqUy1aOVRXVkoyclBULXdaYVZWck1qemNXbndJM1ZkNkZvcmNDbWxITFZyem11?oc=5",
+     "vremya": "2026-12-21T11:21Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Clavijo niega divisiones en el Gobierno por la vivienda vacacional - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQWhKMmRuU0NMOTduYXF6LVlMcHVPbGlGU0xTUnIxbmNHWHNNY0FmUUljSFJEdVl4cmxNSTRLNHlJTF85a3RhTGlUbEd2TFBKbWlMektkNlVXSjhON1pMT2k0ZHhPMWhwcWJWQ04yMURDcl9tTHhsb2IxWDBWUndUQWdMR1pmbXZLb1hTQWM0SWVzZEF6ZGFpRjU2MFdaU2hHM1h0VG5R?oc=5",
+     "vremya": "2026-12-21T11:26Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Consejo de Ministros aprueba la tarjeta europea de discapacidad que facilitará los viajes entre países de la UE",
+     "ssylka": "https://www.20minutos.es/nacional/consejo-ministros-aprueba-tarjeta-europea-discapacidad-que-facilitara-los-viajes-entre-paises-ue_7076033_0.html",
+     "vremya": "2026-12-21T11:37Z"
     }
    ]
   },
   {
-   "tema": "González Amador recurrirá el indulto del Gobierno al ex fiscal general ante el Supremo",
-   "izdaniy": 5,
+   "tema": "Sánchez renueva un mes las ayudas por la guerra, amplía el escudo antiopas e indulta al ex fiscal general en su último Consejo de Ministros",
+   "izdaniy": 6,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El País",
     "Europa Press",
+    "Expansión",
     "RTVE"
    ],
    "pervoe": "2026-12-21T06:33Z",
-   "poslednee": "2026-12-21T10:30Z",
+   "poslednee": "2026-12-21T11:34Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMingFBVV95cUxOX3FDVVhTU0VLZkczajJDdFl1NFV3Q0o5QXJEY2dfZkdjYWc1Z25pTWVmV21Bb1FEQjQ4elVkdWxsYktuV3puVmNYeXpOUERiU3lvaW95eXhUTW9MaEM3VDNpZkZacW9GS3FfMnByTnBhMHk5VVRONWxENDRfdjhFcmxiZXBnUDZTZ3kxQjVmano3SDNDMG5GQVl2al9Zdw?oc=5",
     "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
@@ -263,6 +282,18 @@
      "zagolovok": "González Amador recurrirá el indulto del Gobierno al ex fiscal general ante el Supremo",
      "ssylka": "https://www.20minutos.es/nacional/gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-ante-supremo_7076107_0.html",
      "vremya": "2026-12-21T10:30Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Vox considera que el indulto a García Ortiz es \"una traición a España\" y cree que el próximo Gobierno tendrá que restablecer la confianza",
+     "ssylka": "https://www.20minutos.es/nacional/vox-considera-que-indulto-garcia-ortiz-es-una-traicion-espana-cree-que-proximo-gobierno-tendra-que-restablecer-confianza_7076104_0.html",
+     "vremya": "2026-12-21T11:08Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "Sánchez renueva un mes las ayudas por la guerra, amplía el escudo antiopas e indulta al ex fiscal general en su último Consejo de Ministros",
+     "ssylka": "https://www.expansion.com/economia/2026/12/21/sanchez-renueva-mes-ayudas-guerra-amplia-escudo-antiopas-e-indulta-ex-fiscal-general-ultimo-consejo-ministros.html",
+     "vremya": "2026-12-21T11:34Z"
     }
    ]
   },
@@ -299,6 +330,62 @@
      "zagolovok": "Largas colas en el aeropuerto de Barcelona por el paro de los vigilantes de seguridad",
      "ssylka": "https://elpais.com/espana/catalunya/2026-12-21/largas-colas-en-el-aeropuerto-de-barcelona-por-el-paro-de-los-vigilantes-de-seguridad.html",
      "vremya": "2026-12-21T10:20Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno de Groenlandia preparó un plan por si EE.UU. secuestraba a su presidente - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-21T11:14Z",
+   "poslednee": "2026-12-21T11:37Z",
+   "ssylki": [
+    "https://www.elmundo.es/internacional/2026/12/21/6b290a06e9cf4aad7c8b458f.html",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOUo1ZWhBMXlCVldZWmdNWU82TUVrZWlMTnVrQjIwMmYtclZDcFRVQXdETlhwNmVrN013OGxwM0hLenFpVzRPWEVQWHJVX3NTNWJtYzRpQV9Yd0Mwbk5wVGhROHllcGxHZFpwS0tYSk1iVHVteFhfSjZEbWlfV1NHNg?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Gobierno de Groenlandia preparó un plan por si EEUU secuestraba a su presidente tras la captura de Maduro",
+     "ssylka": "https://www.elmundo.es/internacional/2026/12/21/6b290a06e9cf4aad7c8b458f.html",
+     "vremya": "2026-12-21T11:14Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno de Groenlandia preparó un plan por si EE.UU. secuestraba a su presidente - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOUo1ZWhBMXlCVldZWmdNWU82TUVrZWlMTnVrQjIwMmYtclZDcFRVQXdETlhwNmVrN013OGxwM0hLenFpVzRPWEVQWHJVX3NTNWJtYzRpQV9Yd0Mwbk5wVGhROHllcGxHZFpwS0tYSk1iVHVteFhfSjZEbWlfV1NHNg?oc=5",
+     "vremya": "2026-12-21T11:37Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Policía pide ayuda para atrapar a los 10 fugitivos más buscados: violadores, narcos y El Ruso",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-21T08:40Z",
+   "poslednee": "2026-12-21T11:24Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOelktUEw1NFoyNlBBTjQ2UkN0LUVaYTBhX3d2U1c1dkk1SWpwX2FianpyMXo2ZnlZVXBNN0xnNndLaWZwNks0d1AtLU5RWFA3WVJhaVhMM2w0QWFoSXJwTHlBVVV4YUMwdFVxQWIyWUxRaGVqZkhyanN2a21xZGRjYkJtcEs3YWZhRjZ4RUNQYw?oc=5",
+    "https://www.elmundo.es/espana/2026/12/21/6b28db63e85eced6558b457b.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La Policía pide ayuda para atrapar a 10 fugados: violadores, narcos y el Ruso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOelktUEw1NFoyNlBBTjQ2UkN0LUVaYTBhX3d2U1c1dkk1SWpwX2FianpyMXo2ZnlZVXBNN0xnNndLaWZwNks0d1AtLU5RWFA3WVJhaVhMM2w0QWFoSXJwTHlBVVV4YUMwdFVxQWIyWUxRaGVqZkhyanN2a21xZGRjYkJtcEs3YWZhRjZ4RUNQYw?oc=5",
+     "vremya": "2026-12-21T08:40Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La Policía pide ayuda para atrapar a los 10 fugitivos más buscados: violadores, narcos y El Ruso",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b28db63e85eced6558b457b.html",
+     "vremya": "2026-12-21T11:24Z"
     }
    ]
   },
@@ -347,6 +434,26 @@
      "zagolovok": "Cáritas alerta de que en Las Palmas la exclusión crece un 7 % y se recrudece en hogares con hijos - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeWFqYXJpYUp2Qzd6S1lzZHhxSC1RSlBnb3hBUUcwb2pFWVU0WHRTYkM3aFYwMHE5SW9nbm4xeUpzbmxIcTBydXg5V2h1R0twOGt6Y3JlZEpJQWU5SjgxcUV6ZnNoTWs4ZnI1eTBGMmZ5ajhCeGRQb1o1Ml9rbjJjbFJ2Z3hPeGlGVUJSb3hXLVY1NjNCNlgxRmNLM2xSVHhzSGVqdVlvQ19mR1ZnenZ2Z2k4WlRsSVo5RWFrM3c3UDcwMHc?oc=5",
      "vremya": "2026-12-21T11:11Z"
+    }
+   ]
+  },
+  {
+   "tema": "La preocupación por la vivienda se dispara en España y aumenta también la inquietud por la inmigración",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-21T10:55Z",
+   "poslednee": "2026-12-21T10:55Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/preocupacion-por-vivienda-se-dispara-espana-aumenta-tambien-inquietud-por-inmigracion_7076125_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La preocupación por la vivienda se dispara en España y aumenta también la inquietud por la inmigración",
+     "ssylka": "https://www.20minutos.es/nacional/preocupacion-por-vivienda-se-dispara-espana-aumenta-tambien-inquietud-por-inmigracion_7076125_0.html",
+     "vremya": "2026-12-21T10:55Z"
     }
    ]
   },
@@ -407,26 +514,6 @@
      "zagolovok": "Alerta máxima por la rodilla de Jannik Sinner: camina sin muletas, pero peligra 2027",
      "ssylka": "https://www.20minutos.es/deportes/tenis/alerta-maxima-por-rodilla-jannik-sinner-camina-sin-muletas-pero-peligra-2027_7076021_0.html",
      "vremya": "2026-12-21T08:54Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Policía pide ayuda para atrapar a 10 fugados: violadores, narcos y el Ruso - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-21T08:40Z",
-   "poslednee": "2026-12-21T08:40Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOelktUEw1NFoyNlBBTjQ2UkN0LUVaYTBhX3d2U1c1dkk1SWpwX2FianpyMXo2ZnlZVXBNN0xnNndLaWZwNks0d1AtLU5RWFA3WVJhaVhMM2w0QWFoSXJwTHlBVVV4YUMwdFVxQWIyWUxRaGVqZkhyanN2a21xZGRjYkJtcEs3YWZhRjZ4RUNQYw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La Policía pide ayuda para atrapar a 10 fugados: violadores, narcos y el Ruso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOelktUEw1NFoyNlBBTjQ2UkN0LUVaYTBhX3d2U1c1dkk1SWpwX2FianpyMXo2ZnlZVXBNN0xnNndLaWZwNks0d1AtLU5RWFA3WVJhaVhMM2w0QWFoSXJwTHlBVVV4YUMwdFVxQWIyWUxRaGVqZkhyanN2a21xZGRjYkJtcEs3YWZhRjZ4RUNQYw?oc=5",
-     "vremya": "2026-12-21T08:40Z"
     }
    ]
   },
