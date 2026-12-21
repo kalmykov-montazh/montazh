@@ -131,6 +131,7 @@ export const PARTNERS = {
   // Прямой номер не светим: превью и роботы видят только страницу с окошком. Копия заявки — в BOT_KV zayavka:arenda:<номер>. Номер АР-N с 1. Бот: start=reg_arenda
   arenda: {
     prefix: 'АР', who: 'Сергей', topic: 'аренда жилья', hidden: true,
+    sheet: 'Аренда (Сергей)',               // таблица «Заявки — Аренда (Сергей)…»: пишет общий Apps Script школ (SHEET_SCRIPT), новые сверху, без Google-формы
     wa: '34643256258',
     title: { ru: 'Аренда жилья в Валенсии и Гандии', ua: 'Оренда житла у Валенсії та Гандії' },
     wat: {
@@ -161,8 +162,17 @@ export async function nextNumber(env, key) {
   return p.prefix + '-' + n;
 }
 
+// 21.12.2026: таблица без Google-формы. Скрипт «Школы — заявки» (scripts/shkoly/shkoly_zayavki.gs) сам создаёт таблицу по ключу и ставит новую строку сверху; поле to не шлём — письма не уходят
+const SHEET_SCRIPT = 'https://script.google.com/macros/s/AKfycbx7YqbieDuLXDAb46pAXBXW7zHEKEcT71p8pVZWC10RoXV064SMiTWcc_mOeCq-uI518g/exec';
 export async function logLead(key, num, channel, client, src) {
-  const p = PARTNERS[key]; if (!p || !p.form) return;
+  const p = PARTNERS[key]; if (!p) return;
+  if (p.sheet) {
+    const i = String(client || '').lastIndexOf(', ');
+    const row = { school: key, schoolName: p.sheet, num, name: i > 0 ? client.slice(0, i) : client, phone: i > 0 ? "'" + client.slice(i + 2) : '', how: channel, src: src === 'site' ? 'личка' : src, test: /ТЕСТ$/.test(num) };
+    try { await fetch(SHEET_SCRIPT, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(row), redirect: 'follow' }); } catch (e) {}
+    return;
+  }
+  if (!p.form) return;
   const b = new URLSearchParams();
   b.set('entry.' + p.e.num, num); b.set('entry.' + p.e.ch, channel); b.set('entry.' + p.e.topic, p.topic);
   b.set('entry.' + p.e.client, client || ''); b.set('entry.' + p.e.src, src || '');

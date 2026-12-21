@@ -75,10 +75,13 @@ export async function onRequestPost({ params, request, env, waitUntil }) {
   const src = String(d.src || 'site').replace(/[^a-z0-9]/gi, '').slice(0, 20) || 'site';
   const lang = String(d.lang || 'ru').replace(/[^a-z]/g, '').slice(0, 2) || 'ru';
   const client = name + ', ' + phone;
-  const num = await nextNumber(env, key);
-  await logLead(key, num, 'WhatsApp', client, lang === 'ru' ? src : src + '-' + lang);
-  if (p.hidden && env.BOT_KV) await env.BOT_KV.put(`zayavka:${key}:${num}`, JSON.stringify({ num, client, src, lang, t: new Date().toISOString() }));
-  const n = notifyWa(env, key, num, lang, client);
+  // 21.12.2026: hidden (аренда) — имя «ТЕСТ…» даёт пробу: номер АР-ТЕСТ, строка ПРОБА в таблице, партнёра и админа не будим
+  const test = p.hidden && /^тест/i.test(name);
+  const num = test ? p.prefix + '-ТЕСТ' : await nextNumber(env, key);
+  const zapis = logLead(key, num, 'WhatsApp', client, lang === 'ru' ? src : src + '-' + lang);
+  if (!p.sheet) await zapis; // скрипт таблицы отвечает несколько секунд — человека не держим
+  if (p.hidden && !test && env.BOT_KV) await env.BOT_KV.put(`zayavka:${key}:${num}`, JSON.stringify({ num, client, src, lang, t: new Date().toISOString() }));
+  const n = Promise.all([zapis, test ? null : notifyWa(env, key, num, lang, client)]);
   if (typeof waitUntil === 'function') waitUntil(n); else await n;
   return json({ url: `https://wa.me/${p.wa}?text=${encodeURIComponent(waText(key, num, lang))}` });
 }
