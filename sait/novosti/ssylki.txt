@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+21.12 Кибератака на дорожную службу | https://kalmykovgroup.com/novosti/2026-12-21-kiberataka-na-dorozhnuyu-sluzhbu-ispanii-prava-v-telefone-mo | полная
 21.12 Забастовка транспорта перенесена на январь | https://kalmykovgroup.com/novosti/2026-12-21-zabastovku-23-i-24-dekabrya-otmenili-s-15-yanvarya-grozit-be | полная
 21.12 Фейхоо и Vox договор о парламенте | https://kalmykovgroup.com/novosti/2026-12-21-pp-i-vox-dogovorilis-kto-vozglavit-novyy-parlament-ispanii | полная
 21.12 Скидка на бензин в январе 15 центов вместо 20 на д | https://kalmykovgroup.com/novosti/2026-12-21-skidka-na-benzin-v-yanvare-15-tsentov-vmesto-20-na-dizel-ost | коротко
@@ -38,4 +39,3 @@
 09.12 Поезда в Андалусию с 17 декабря | https://kalmykovgroup.com/novosti/2026-12-09-skorostnye-poezda-iz-madrida-v-andalusiyu-ne-prodayut-do-17 | полная
 09.12 Зарплаты плюс 2,8 цены плюс 4,1 | https://kalmykovgroup.com/novosti/2026-12-09-zarplaty-v-ispanii-za-god-vyrosli-na-2-8-a-tseny-v-noyabre-n | коротко
 09.12 Лотерея сколько остаётся после налога | https://kalmykovgroup.com/novosti/2026-12-09-skolko-ostaetsya-ot-vyigrysha-v-rozhdestvenskoy-loteree-posl | полная
-08.12 Новое правительство в январе | https://kalmykovgroup.com/novosti/2026-12-08-novoe-pravitelstvo-v-ispanii-zhdut-ne-ranshe-serediny-yanvar | полная
