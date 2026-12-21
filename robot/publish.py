@@ -438,5 +438,10 @@ if __name__ == '__main__':
                 fb_playlists.maybe_run()                     # раз в 3 часа: вышедшие рилсы без плейлиста — в плейлист
             except Exception as e:
                 log(f"плейлист FB: ошибка {str(e)[:150]}")
+            try:
+                import tt_dubli                              # 20.12.2026: раз в 2 часа ищет дубли роликов в профиле TikTok
+                tt_dubli.maybe_run()
+            except Exception as e:
+                log(f"дубли TikTok: ошибка {str(e)[:150]}")
         finally:
             pulse_end()                                      # 06.11.2026: конец запуска — даже при ошибке
