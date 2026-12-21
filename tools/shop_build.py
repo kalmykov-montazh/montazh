@@ -67,6 +67,7 @@ SHOP = [
     # 16.12.2026: Iberdrola (Tradedoubler, 70 € за договор), Fortuna Digital (Addrevenue, 5 %)
     ('iberdrola', 'Для дома', 'Свет и газ от Iberdrola', 'Договор онлайн за несколько минут · Iberdrola', 'photo-1473341304170-971dccb5ac1e'),
     ('igry', 'Техника', 'Ключи к компьютерным играм', 'Steam, Epic, GOG со скидками · Fortuna Digital', 'photo-1542751371-adc38448a05e'),
+    ('honor', 'Техника', 'Телефоны, ноутбуки и часы HONOR', 'Официальный магазин в Испании', 'photo-1511707171634-5f897ff02aa9'),   # 21.12.2026 Awin
     ('preply', 'Сервисы', 'Уроки языка онлайн с репетитором', 'Испанский, английский и другие · Preply', 'photo-1543269865-cbf427effbad'),
 ]
 
@@ -115,6 +116,7 @@ SHOP_X = {
     'wattcycle': ('For home', 'Home and campervan batteries', 'Lights and fridge during power cuts, solar setups · WattCycle', 'Para casa', 'Baterías para casa y autocaravana', 'Luz y nevera en un apagón, placas solares · WattCycle'),
     'iberdrola': ('For home', 'Electricity and gas from Iberdrola', 'Sign the contract online in minutes · Iberdrola', 'Para casa', 'Luz y gas de Iberdrola', 'Contrata online en pocos minutos · Iberdrola'),
     'igry': ('Tech', 'PC game keys', 'Steam, Epic, GOG on sale · Fortuna Digital', 'Tecnología', 'Claves de juegos para PC', 'Steam, Epic y GOG en oferta · Fortuna Digital'),
+    'honor': ('Tech', 'HONOR phones, laptops and watches', 'Official shop in Spain', 'Tecnología', 'Móviles, portátiles y relojes HONOR', 'Tienda oficial en España'),
     'preply': ('Services', 'Online language lessons with a tutor', 'Spanish, English and more · Preply', 'Servicios', 'Clases de idiomas online con profesor', 'Español, inglés y más · Preply'),
     # 11.12.2026: Raisin убран с витрины по слову Евгения, ссылка /go/raisin осталась
     'raisin': ('Services', 'Savings deposits in European banks', 'Compare deposit rates online · Raisin', 'Servicios', 'Depósitos en bancos europeos', 'Compara intereses de depósitos online · Raisin'),

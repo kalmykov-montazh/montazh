@@ -65,6 +65,7 @@ const SERVICES = {
   tekstil: 'https://clk.tradedoubler.com/click?p=402671&a=3512101&g=26197174',
   // 10.12.2026: Awin одобрил ALLPOWERS ES — зарядные станции, пауэрбанки, солнечные панели; 5 %, кука 30 дней (проверено в Chrome Евгения → iallpowers.es)
   zaryad: 'https://www.awin1.com/cread.php?awinmid=107468&awinaffid=3169689&clickref=go',
+  honor: 'https://www.awin1.com/cread.php?awinmid=28527&awinaffid=3169689&clickref=go', // 21.12.2026 HONOR ES (Awin), одобрен: 5 % с продажи, кука 30 дней. Нельзя: платная реклама по слову Honor, менять тексты их акций
   // 10.12.2026 вечер: Tradedoubler (site 3512101) одобрил пачку, ссылки p+a без баннера (проверено в Chrome Евгения, Avast пропускает)
   axa: 'https://clk.tradedoubler.com/click?p=343758&a=3512101',          // AXA — страховка в поездку
   iati: 'https://clk.tradedoubler.com/click?p=403039&a=3512101',         // IATI Seguros — страховка в поездку (ES)
