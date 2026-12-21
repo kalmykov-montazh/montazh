@@ -9,6 +9,8 @@ SITE = Path(__file__).resolve().parent.parent / 'sait'
 TOKEN = 'ef679be80f984a5b876121ecba20c470'
 SNIPPET = ("<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' "
            f"data-cf-beacon='{{\"token\": \"{TOKEN}\"}}'></script><!-- End Cloudflare Web Analytics -->")
+# 21.12.2026: свой счётчик заходов по соцсетям (/vis.js → /p/vis), смотреть — /sait в боте
+VIS = "<script defer src='/vis.js?v=1'></script>"
 SKIP = {'tg-test', 'montazh'}  # служебные страницы не считаем
 
 
@@ -18,10 +20,13 @@ def add_all():
         if SKIP & set(f.relative_to(SITE).parts):
             continue
         s = f.read_text(encoding='utf-8', errors='ignore')
-        if TOKEN in s or '</body>' not in s:
+        if '</body>' not in s:
+            continue
+        add = ('' if TOKEN in s else SNIPPET) + ('' if '/vis.js' in s else VIS)
+        if not add:
             continue
         i = s.rindex('</body>')
-        f.write_text(s[:i] + SNIPPET + s[i:], encoding='utf-8')
+        f.write_text(s[:i] + add + s[i:], encoding='utf-8')
         n += 1
     return n
 

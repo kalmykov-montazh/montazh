@@ -279,6 +279,15 @@ export async function onRequestPost({ request, env }) {
         const out = [];
         for (const [id, src, name] of rows.slice(-40)) out.push(`youtu.be/${id} — ${({ nov: 'канал новостей', ek: 'канал экономики', kripto: 'крипто-канал' })[src] || src}: ${await env.BOT_KV.get(name) || 0}`);
         await tg(env, 'sendMessage', { chat_id: chat, disable_web_page_preview: true, text: 'Переходы на лонги YouTube из каналов\n\n' + (out.join('\n') || 'Пока пусто, считаем с 21.12.2026') });
+      } else if (text === '/sait' && m.from && m.from.username === env.ADMIN_USERNAME) {
+        // 21.12.2026: заходы на сайт по соцсетям (/p/vis), 7 и 30 дней
+        const NM = { fb: 'Facebook', fbg: 'Группы Facebook', ig: 'Instagram', tt: 'TikTok', yt: 'YouTube', th: 'Threads', tg: 'Telegram', wa: 'WhatsApp', bot: 'Бот', x: 'X', bs: 'Bluesky', li: 'LinkedIn', pin: 'Pinterest', google: 'Google', bing: 'Другие поисковики', ai: 'Нейросети', other: 'Другие сайты', direct: 'Прямые и закладки' };
+        const d7 = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10), d30 = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
+        const w = {}, mo = {}; let cur;
+        do { const l = await env.BOT_KV.list({ prefix: 'vis:', cursor: cur }); for (const k of l.keys) { const [, nt, d] = k.name.split(':'); if (d < d30) continue; const v = Number(await env.BOT_KV.get(k.name) || 0); mo[nt] = (mo[nt] || 0) + v; if (d >= d7) w[nt] = (w[nt] || 0) + v; } cur = l.list_complete ? null : l.cursor; } while (cur);
+        const rows = Object.keys(mo).sort((x, y) => (mo[y] || 0) - (mo[x] || 0)).map(k => `${NM[k] || k}: ${w[k] || 0} за 7 дн., ${mo[k]} за 30 дн.`);
+        const sw = Object.values(w).reduce((s, v) => s + v, 0), sm = Object.values(mo).reduce((s, v) => s + v, 0);
+        await tg(env, 'sendMessage', { chat_id: chat, text: `Заходы на сайт по соцсетям (считаем с 21.12.2026)\nВсего: ${sw} за 7 дн., ${sm} за 30 дн.\n\n` + (rows.join('\n') || 'Пока пусто') });
       } else if (text === '/stat' && m.from && m.from.username === env.ADMIN_USERNAME) {
         const list = await env.BOT_KV.list({ prefix: 'u:' });
         const cnt = {}, srcs = {}, segs = {}; let blocked = 0, stopped = 0;
