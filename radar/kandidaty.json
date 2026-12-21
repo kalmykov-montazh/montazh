@@ -1,16 +1,56 @@
 {
- "obnovleno": "2026-12-21T07:17Z",
+ "obnovleno": "2026-12-21T07:37Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 13 свежих",
-  "RTVE: 0 подходящих из 45 свежих",
-  "El País: 1 подходящих из 5 свежих",
-  "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 0 подходящих из 9 свежих",
-  "Europa Press: 1 подходящих из 3 свежих",
+  "EFE: 3 подходящих из 15 свежих",
+  "RTVE: 0 подходящих из 56 свежих",
+  "El País: 1 подходящих из 4 свежих",
+  "El Mundo: 0 подходящих из 4 свежих",
+  "20minutos: 1 подходящих из 12 свежих",
+  "Europa Press: 1 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "La borrasca Diane mantiene a 11 CCAA en aviso por olas de 8 metros, lluvia, viento o nieve - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-21T07:33Z",
+   "poslednee": "2026-12-21T07:33Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTXBnWFN1b25CS3AtaXZ4amVSMjVDRzFxTnV2X1FhOGtuNHNzdUNZc1BEc1VrTVk3Y3pzT0xhS1NYTDZzbW4wTWg2bTdVZzQ5VEhmUFdEVGVMT0doRGJNci1jLUllTDdVclVsUmVtTzMwbzZCUFR0SDBKNmNCdVNBb3BLMkVUS0VZUXg1dkZvNGJPYUludm52ajlEQjQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La borrasca Diane mantiene a 11 CCAA en aviso por olas de 8 metros, lluvia, viento o nieve - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTXBnWFN1b25CS3AtaXZ4amVSMjVDRzFxTnV2X1FhOGtuNHNzdUNZc1BEc1VrTVk3Y3pzT0xhS1NYTDZzbW4wTWg2bTdVZzQ5VEhmUFdEVGVMT0doRGJNci1jLUllTDdVclVsUmVtTzMwbzZCUFR0SDBKNmNCdVNBb3BLMkVUS0VZUXg1dkZvNGJPYUludm52ajlEQjQ?oc=5",
+     "vremya": "2026-12-21T07:33Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los errores que debemos evitar si llevamos a nuestro perro a la nieve",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-21T07:22Z",
+   "poslednee": "2026-12-21T07:22Z",
+   "ssylki": [
+    "https://www.20minutos.es/animaleros/perros/los-errores-que-debemos-evitar-si-llevamos-nuestro-perro-nieve_7073123_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Los errores que debemos evitar si llevamos a nuestro perro a la nieve",
+     "ssylka": "https://www.20minutos.es/animaleros/perros/los-errores-que-debemos-evitar-si-llevamos-nuestro-perro-nieve_7073123_0.html",
+     "vremya": "2026-12-21T07:22Z"
+    }
+   ]
+  },
   {
    "tema": "Las fechas del eclipse, el Mundial y las elecciones, peticiones para el gordo de Navidad - EFE - Agencia de noticias",
    "izdaniy": 1,
