@@ -47,6 +47,8 @@ def parse(text):
 
 
 REMOTE = 'montazh:Брокер/Посты/Фото/'
+# 23.12.2026: фото магазинов и ценников живут в «Посты/Цены/<месяц>/<магазин>»; в списке у них путь «Цены/…»
+def _put(rel): return ('montazh:Брокер/Посты/' if rel.startswith('Цены/') else REMOTE) + rel
 
 # 01.12.2026, Евгений: к посту «Свет 1 декабря» ушло случайное фото — мясо на харьковском рынке. «Ставь нормальные фотки:
 # домик какой-то, вид Валенсии». Теперь фото выбирается ПО ТЕМЕ поста из разметки «_темы фото.json», а не случайно.
@@ -109,7 +111,7 @@ def pick_photo(listing, used, meta=None, title='', paras=()):
         if exact:
             rel = exact[0]
             tmp = Path('/tmp/ek_src' + Path(rel).suffix.lower())
-            subprocess.run(['rclone', 'copyto', REMOTE + rel, str(tmp)], check=True, timeout=180)
+            subprocess.run(['rclone', 'copyto', _put(rel), str(tmp)], check=True, timeout=180)
             print(f'::notice::фото {rel} — указано в посте')
             return rel, tmp
     tags = _load_tags()
@@ -137,7 +139,7 @@ def pick_photo(listing, used, meta=None, title='', paras=()):
     sc, rel, t = random.choice(cand)
     print(f'::notice::фото {rel} [{", ".join(sorted(t))}] ← {how} ({", ".join(sorted(wanted)) or "—"})')
     tmp = Path('/tmp/ek_src' + Path(rel).suffix.lower())
-    subprocess.run(['rclone', 'copyto', REMOTE + rel, str(tmp)], check=True, timeout=180)
+    subprocess.run(['rclone', 'copyto', _put(rel), str(tmp)], check=True, timeout=180)
     return rel, tmp
 
 

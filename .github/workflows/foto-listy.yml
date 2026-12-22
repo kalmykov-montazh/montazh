@@ -51,6 +51,7 @@ jobs:
           PY
           rclone copy "montazh:Брокер/Посты/Фото" src --files-from need.txt
           rclone copy "montazh:Брокер/Посты/Фото/использованные" src --files-from need.txt
+          rclone lsf "montazh:Брокер/Посты/Цены" -R --files-only | grep -F -f need.txt | while read -r x; do rclone copy "montazh:Брокер/Посты/Цены/$x" src < /dev/null; done || true   # 23.12.2026
           python3 - <<'PY'
           from PIL import Image, ImageOps, ImageDraw
           import os

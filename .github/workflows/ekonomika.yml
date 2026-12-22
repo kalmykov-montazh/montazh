@@ -31,6 +31,7 @@ jobs:
         run: |
           rclone lsf "montazh:Брокер/Посты/Фото" --files-only --max-depth 1 > foto.txt || true
           rclone lsf "montazh:Брокер/Посты/Фото/использованные" --files-only --max-depth 1 | sed 's#^#использованные/#' >> foto.txt || true
+          rclone lsf "montazh:Брокер/Посты/Цены" -R --files-only | sed 's#^#Цены/#' >> foto.txt || true
           echo "::notice::фото в списке: $(wc -l < foto.txt)"
       - name: Посты в очередь
         run: |

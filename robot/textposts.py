@@ -22,6 +22,13 @@ from common import ROOT, QUEUE, log, pause, human_click, human_type, warm_up, fb
 
 POSTS = ROOT / 'Брокер' / 'Посты'
 SHORT, LONG, PHOTO, DONE = POSTS / 'Коротыши', POSTS / 'Длинные', POSTS / 'Фото', POSTS / 'Опубликовано'
+# 23.12.2026 (Евгений: «чтобы робот не брал какое-нибудь мясо и не прицеплял непонятно куда»): фото магазинов, ценников
+# и заправок живут в «Посты\Цены\<месяц>\<магазин>», в «Фото» их больше нет. Робот берёт оттуда снимок, только если он
+# назван в посте («@фото: имя») или первое слово «@фото-тема» про магазин. Копия до правки — textposts.py.bak-2312ceny
+PRICES = POSTS / 'Цены'
+PRICE_HINTS = {'магазин', 'супермаркет', 'цены', 'ценник', 'меркадона', 'консум', 'lidl', 'продукты', 'рыба', 'морепродукты',
+               'креветки', 'хамон', 'мясо', 'курица', 'масло', 'оливковое масло', 'молоко', 'яйца', 'фрукты', 'овощи', 'хлеб',
+               'роскон', 'бензин', 'заправка', 'специи', 'напитки', 'скидка'}
 PHOTOPOST = POSTS / 'Фото-посты'          # короткие посты с фото (2–4 строки), слот днём
 SOCIAL = POSTS / 'Соцсети'               # задания для Threads / X / Bluesky (их отправляет blotato.py)
 # УТРЕННЯЯ НОВОСТЬ (решение Евгения 10.11.2026 00:45, файл «FB — решения 10.11.2026»): с 11.11 слот коротыша
@@ -669,7 +676,7 @@ def _find_photo(name):
     for p in (PHOTO / name, PHOTO / base, USED_PHOTO / base):
         if p.is_file():
             return p
-    return next((p for p in PHOTO.rglob('*') if p.name == base and p.is_file()), None)
+    return next((p for d in (PHOTO, PRICES) if d.exists() for p in d.rglob('*') if p.name == base and p.is_file()), None)
 
 def _remember_photo(post, photo):
     try:
@@ -705,6 +712,10 @@ def _pick_photo(meta, text=''):
             log(f"фото: {p.name} (указано в посте)")
             return p
         log(f"фото «{meta['фото']}» не найдено, подбираю по теме")
+    first = re.split(r'[,;]', meta.get('фото-тема', ''))[0].strip().lower()
+    if first in PRICE_HINTS and PRICES.exists():   # пост про магазин и цены — добавляем фото ценников, ещё не выходившие
+        done = {f.name for f in USED_PHOTO.iterdir()} if USED_PHOTO.exists() else set()
+        files += [f for f in PRICES.rglob('*') if f.is_file() and f.suffix.lower() in PHOTO_EXT and f.name not in done]
     if not files:
         return None
     tags = _photo_tags()
@@ -1668,7 +1679,10 @@ def _after_post(j, kind, path, text, photo, up, picked, bg, page, note=None, top
     if photo:
         _remember_photo(path.name, photo)
         USED_PHOTO.mkdir(exist_ok=True)
-        shutil.move(str(photo), str(USED_PHOTO / photo.name))
+        if PRICES in photo.parents:                # архив цен не разбираем: в «использованные» идёт копия
+            shutil.copy2(str(photo), str(USED_PHOTO / photo.name))
+        else:
+            shutil.move(str(photo), str(USED_PHOTO / photo.name))
         if up != photo:
             try: up.unlink()                   # временная копия 4:5 больше не нужна
             except Exception: pass
