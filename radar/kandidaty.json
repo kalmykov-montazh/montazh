@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-22T13:38Z",
+ "obnovleno": "2026-12-22T13:58Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 23 свежих",
-  "RTVE: 3 подходящих из 100 свежих",
-  "El País: 5 подходящих из 18 свежих",
-  "El Mundo: 7 подходящих из 19 свежих",
-  "20minutos: 7 подходящих из 35 свежих",
-  "Europa Press: 3 подходящих из 6 свежих",
-  "Expansión: 2 подходящих из 2 свежих"
+  "EFE: 6 подходящих из 31 свежих",
+  "RTVE: 4 подходящих из 99 свежих",
+  "El País: 7 подходящих из 18 свежих",
+  "El Mundo: 5 подходящих из 19 свежих",
+  "20minutos: 6 подходящих из 33 свежих",
+  "Europa Press: 2 подходящих из 4 свежих",
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
@@ -87,17 +87,18 @@
    ]
   },
   {
-   "tema": "Vox despeja la investidura de Feijóo, pero mantiene la incógnita sobre su entrada en el Gobierno",
-   "izdaniy": 5,
+   "tema": "Abascal da por \"hecha\" la investidura de Feijóo, pero no sabe \"cuál será la posición de Vox después\" - RTVE.es",
+   "izdaniy": 6,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El Mundo",
     "El País",
-    "Europa Press"
+    "Europa Press",
+    "RTVE"
    ],
    "pervoe": "2026-12-22T09:36Z",
-   "poslednee": "2026-12-22T13:06Z",
+   "poslednee": "2026-12-22T13:47Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-pnv-facilitara-convalidacion-decretos-diputacion-permanente-abstendra-permisos-duelo-20261222103606.html",
     "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
@@ -158,10 +159,28 @@
      "vremya": "2026-12-22T12:52Z"
     },
     {
+     "izd": "20minutos",
+     "zagolovok": "Abascal confirma que la investidura de Feijóo está garantizada pero no asegura llegar a las consultas del Rey con un acuerdo con el PP",
+     "ssylka": "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
+     "vremya": "2026-12-22T12:52Z"
+    },
+    {
      "izd": "El País",
      "zagolovok": "Vox despeja la investidura de Feijóo, pero mantiene la incógnita sobre su entrada en el Gobierno",
      "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
      "vremya": "2026-12-22T13:06Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Vox despeja la investidura de Feijóo, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
+     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
+     "vremya": "2026-12-22T13:06Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Abascal da por \"hecha\" la investidura de Feijóo, pero no sabe \"cuál será la posición de Vox después\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnNvZnNMVkJiUmVvaVFtcFBMVGFRMUZOVXprME5QSDFpMFJWb1V0VVlKeEZqUTBnaUFVWmlvYVpaZGtrWFBRMFluaWZWUlMwX2FpWE41c3BVSHhWckI2YlZoRGFNZVVXemZBU2NCdzdPSGtRbzNtc3U4WjF3Vmk2T1B6NWh1MXhPdG5yWkpqNnFSOEY5Ql9CU0I4RFpMYWp6a0E?oc=5",
+     "vremya": "2026-12-22T13:47Z"
     }
    ]
   },
@@ -323,22 +342,15 @@
     "Expansión",
     "RTVE"
    ],
-   "pervoe": "2026-12-22T07:40Z",
+   "pervoe": "2026-12-22T09:52Z",
    "poslednee": "2026-12-22T12:23Z",
    "ssylki": [
-    "https://www.20minutos.es/loterias/loteria-navidad/cuanto-se-queda-hacienda-premio-loteria-navidad-gordo-gravamen-impuesto_5655229_0.html",
     "https://www.20minutos.es/lainformacion/economia-y-finanzas/gordo-loteria-navidad-vivienda-cuando-amortizar-cancelar-hipoteca-cuanto-destinar-compra-una-casa_7076540_0.html",
     "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html",
     "https://www.expansion.com/economia/2026/12/22/toca-gordo-loteria-navidad-perder-pension-ingreso-minimo-vital.html",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkQ2NGJ3NXdZb0Zfam1GY3FueFR4ZGpUZlF2akdRUjV4ZndablBxd2ZsbTh6UjFjOFhOTUx0RG1Oc2VjTlZhd1ZGVjFuN29IaGh0dktaaGRzUXVXQlZHUUpkX19YN3N4TU9LTXhMMEYxeGdxeUMyMnBob0tHVk5IWkEzQlU4R1d3RVV2X2dhRE1pYlhldTA4Sk50Q0REY3R4YU5xN2xFVXhXN0txNTV2Wi1UWkQ?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Cuánto se queda Hacienda de cada uno de los premios de la Lotería de Navidad",
-     "ssylka": "https://www.20minutos.es/loterias/loteria-navidad/cuanto-se-queda-hacienda-premio-loteria-navidad-gordo-gravamen-impuesto_5655229_0.html",
-     "vremya": "2026-12-22T07:40Z"
-    },
     {
      "izd": "20minutos",
      "zagolovok": "El Gordo de la Lotería de Navidad y la vivienda: cuándo amortizar o cancelar la hipoteca y cuánto destinar a la compra de una casa",
@@ -366,17 +378,19 @@
    ]
   },
   {
-   "tema": "El Constitucional suspende temporalmente la “prioridad nacional” en vivienda y ayudas sociales acordada por PP y Vox en Valencia",
-   "izdaniy": 2,
+   "tema": "El TC suspende la \"prioridad nacional\" en vivienda en la Comunidad Valenciana - RTVE.es",
+   "izdaniy": 3,
    "izdaniya": [
     "El Mundo",
-    "El País"
+    "El País",
+    "RTVE"
    ],
    "pervoe": "2026-12-22T12:39Z",
-   "poslednee": "2026-12-22T12:50Z",
+   "poslednee": "2026-12-22T13:44Z",
    "ssylki": [
     "https://www.elmundo.es/comunidad-valenciana/2026/12/22/6b2a6af1fdddff1f278b457c.html",
-    "https://elpais.com/espana/2026-12-22/el-constitucional-admite-el-recurso-a-la-ley-valenciana-que-recoge-la-prioridad-nacional.html"
+    "https://elpais.com/espana/2026-12-22/el-constitucional-admite-el-recurso-a-la-ley-valenciana-que-recoge-la-prioridad-nacional.html",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHUyVFNnSU5OMTVtaXdVamNDMklFd1dIeUh4bXFueFkzV2FfM01xc1BPaTZaTnBLeEpmQXhWOWkxMzduTFNUVkFaeHhyam9PcmlwOUgyX2d5a21PclhRX2Nrand4MXZDQTlBN1U5czNfT3BKYjdPbXhEc3J0cTNnODNSY3Y2SG5FQTA4TFdsdVR4UkRaRkhiRG1aRnZVSndNWEpHazdBdVpfaWF6NDVRQzJEUWlYYU5XM0FhN1luMm1xQQ?oc=5"
    ],
    "zametki": [
     {
@@ -390,6 +404,12 @@
      "zagolovok": "El Constitucional suspende temporalmente la “prioridad nacional” en vivienda y ayudas sociales acordada por PP y Vox en Valencia",
      "ssylka": "https://elpais.com/espana/2026-12-22/el-constitucional-admite-el-recurso-a-la-ley-valenciana-que-recoge-la-prioridad-nacional.html",
      "vremya": "2026-12-22T12:50Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El TC suspende la \"prioridad nacional\" en vivienda en la Comunidad Valenciana - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHUyVFNnSU5OMTVtaXdVamNDMklFd1dIeUh4bXFueFkzV2FfM01xc1BPaTZaTnBLeEpmQXhWOWkxMzduTFNUVkFaeHhyam9PcmlwOUgyX2d5a21PclhRX2Nrand4MXZDQTlBN1U5czNfT3BKYjdPbXhEc3J0cTNnODNSY3Y2SG5FQTA4TFdsdVR4UkRaRkhiRG1aRnZVSndNWEpHazdBdVpfaWF6NDVRQzJEUWlYYU5XM0FhN1luMm1xQQ?oc=5",
+     "vremya": "2026-12-22T13:44Z"
     }
    ]
   },
@@ -509,6 +529,26 @@
      "zagolovok": "Largas colas en la segunda jornada de huelga en El Prat: “He venido con más de cinco horas de antelación”",
      "ssylka": "https://elpais.com/espana/catalunya/2026-12-22/largas-colas-en-la-segunda-jornada-de-huelga-en-el-prat-he-venido-con-mas-de-cinco-horas-de-antelacion.html",
      "vremya": "2026-12-22T10:48Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Bono Social Térmico 2026 movilizará 4 millones de euros para ayudar a 14.169 familias - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-22T13:41Z",
+   "poslednee": "2026-12-22T13:41Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUDNNZlN1N3FqY0txZGhNNmhQODlGdEs4T1Vld3ZZREVvbjZlRmtwOUZzM0h5VEMyaFhqV1NuYVdTR1FaMVV0NTBHdEg5YVdjbkV4dEFGb3E0N1hFbDgxOUFaUXBraTc0djY1R05mRGNZQWdCaEllSXhsbWQ5eDlXR3RSdl9sNTMtRlV1UjVGUl9UeDA1QUs4N1RCUnZoc3phbHdCcTBxNVhabjNaaFpoRXpVczQ5aE5aTGNMdjc1ck1XejA?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El Bono Social Térmico 2026 movilizará 4 millones de euros para ayudar a 14.169 familias - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUDNNZlN1N3FqY0txZGhNNmhQODlGdEs4T1Vld3ZZREVvbjZlRmtwOUZzM0h5VEMyaFhqV1NuYVdTR1FaMVV0NTBHdEg5YVdjbkV4dEFGb3E0N1hFbDgxOUFaUXBraTc0djY1R05mRGNZQWdCaEllSXhsbWQ5eDlXR3RSdl9sNTMtRlV1UjVGUl9UeDA1QUs4N1RCUnZoc3phbHdCcTBxNVhabjNaaFpoRXpVczQ5aE5aTGNMdjc1ck1XejA?oc=5",
+     "vremya": "2026-12-22T13:41Z"
     }
    ]
   },
@@ -899,21 +939,14 @@
    "izdaniya": [
     "El Mundo"
    ],
-   "pervoe": "2026-12-22T07:50Z",
+   "pervoe": "2026-12-22T07:59Z",
    "poslednee": "2026-12-22T08:52Z",
    "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html",
     "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html",
     "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html",
     "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html"
    ],
    "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "ERC ocupará un puesto en la Mesa del Congreso y Frente Amplio en la del Senado",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html",
-     "vremya": "2026-12-22T07:50Z"
-    },
     {
      "izd": "El Mundo",
      "zagolovok": "ERC tendrá un puesto en la Mesa del Congreso por primera vez en su historia tras el pacto con PSOE y Frente Amplio, que estará en la del Senado",
