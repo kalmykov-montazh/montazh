@@ -10,3 +10,5 @@
 - _s.php — короткие ссылки из шапок (/ig, /fb…): пишет переход в _data/hits-ГГГГ-ММ.log и показывает главную (вместо счётчика Cloudflare)
 - Откат на Cloudflare: в DNS вернуть CNAME kalmykovgroup.com → kalmykovgroup.pages.dev (проксирование включить) и в Pages → Custom domains нажать «Reactivate»
 - Поменяли _sync.php, _proxy.php или _s.php здесь — на хостинге сами они НЕ обновятся: netx.com.ua (вход сохранён в Chrome Евгения) → услуга Master → «Login to ISP Manager» → File manager → www/kalmykovgroup.com → файл → вставить текст → Save → открыть /_sync.php?force=1
+- 22.12.2026: _sync.php каждые 40 файлов записывает сделанное в _data/sync.json. Хостинг оборвал долгий заход — следующий продолжит с того же места. Установлен на хостинг (6515 знаков, коммит f4d0760)
+- 22.12.2026: Cloudflare Pages собирается только при правках sait/functions, sait/_kg, sait/gaidy/*.pdf, sait/_redirects, sait/_headers (Settings → Build → Build watch paths). Копия страниц на kalmykovgroup.pages.dev поэтому отстаёт. Перед откатом сайта на Cloudflare сначала вернуть там sait/* и нажать Retry deployment
