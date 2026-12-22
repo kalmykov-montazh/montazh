@@ -11,6 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       vladelec: {description: 'Подтвердить права робота на сайт (разово)', type: boolean, default: false}
+      mesyac: {description: 'Только отчёт за месяц ГГГГ-ММ (проба)', type: string, default: ''}
 
 permissions:
   contents: write
@@ -46,14 +47,21 @@ jobs:
           git diff --cached --quiet || { git commit -qm "Файл подтверждения Google для робота (не удалять)"; for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 7; done; }
           python3 scripts/gsc_vladelec.py podtverdit
       - run: python3 scripts/gsc_robot.py
+        if: inputs.mesyac == '' || inputs.mesyac == null
         env:
           GSC_TOKEN: ${{ steps.auth.outputs.access_token }}
+      # 22.12.2026: отчёт раз в месяц, сам срабатывает с 4-го числа, пишет robot/gsc_mesyac.md
+      - run: python3 scripts/gsc_mesyac.py
+        env:
+          GSC_TOKEN: ${{ steps.auth.outputs.access_token }}
+          GSC_MESYAC: ${{ inputs.mesyac }}
       - name: Коммит
         run: |
           git config user.name "gsc-robot"
           git config user.email "gsc-robot@users.noreply.github.com"
           [ -f robot/gsc_status.csv ] || exit 0
           git add robot/gsc_status.csv robot/gsc_ne_vzyal.md
+          [ -f robot/gsc_mesyac.md ] && git add robot/gsc_mesyac.md
           git diff --cached --quiet && exit 0
           git commit -m "Google: что взял в индекс $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 7; done
