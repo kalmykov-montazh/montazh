@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-22T14:19Z",
+ "obnovleno": "2026-12-22T14:39Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 31 свежих",
+  "EFE: 3 подходящих из 33 свежих",
   "RTVE: 4 подходящих из 78 свежих",
-  "El País: 8 подходящих из 19 свежих",
-  "El Mundo: 6 подходящих из 18 свежих",
-  "20minutos: 4 подходящих из 28 свежих",
-  "Europa Press: 2 подходящих из 3 свежих",
+  "El País: 10 подходящих из 18 свежих",
+  "El Mundo: 3 подходящих из 14 свежих",
+  "20minutos: 4 подходящих из 22 свежих",
+  "Europa Press: 1 подходящих из 2 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "Feijóo propone a Cayetana Álvarez de Toledo y a Pedro Rollán para presidir el Congreso y el Senado - EFE - Agencia de noticias",
+   "tema": "Feijóo acusa al Gobierno en funciones de «obstrucción» en el traspaso de poderes - EFE - Agencia de noticias",
    "izdaniy": 7,
    "izdaniya": [
     "20minutos",
@@ -24,7 +24,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-22T11:54Z",
-   "poslednee": "2026-12-22T12:13Z",
+   "poslednee": "2026-12-22T14:37Z",
    "ssylki": [
     "https://www.elmundo.es/espana/2026/12/22/6b2a64b021efa0b8098b4573.html",
     "https://www.expansion.com/economia/2026/12/22/cayetana-alvarez-toledo-presidira-congreso-pedro-rollan-senado.html",
@@ -83,22 +83,29 @@
      "zagolovok": "Feijóo propone a Cayetana Álvarez de Toledo y a Pedro Rollán para presidir el Congreso y el Senado - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEI4VkRtSzZfVzhrX1BZLVRWRkFrQ2xmTjJwcHAtYzRvQVhxbVpLRXVRM21GOG1uN25QN3RTb3Jpa1RjRzdLeGE3WGlkWW14WmNJbTY3dHdHVjlMSzVpQVVuemhhN2l5YnNrWXNwSERZeEtTNmtmNURLZ0VTZFFnWDJBRW5nR3J5SXo5YV90M2hkUjNGaUlWckdjRkVQRl9aQVh5ZkpDSzN6N2s?oc=5",
      "vremya": "2026-12-22T12:13Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Feijóo acusa al Gobierno en funciones de «obstrucción» en el traspaso de poderes - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWVpLMnZGZzdxTmUwS0k2ZjhWSzladmpNQVRBOFktNDg5UndxNHJDME16OVZmUzVJb2ctamNMeGFoVzBtVWdmNnJxODFEUTFsZUtaUWFjRjR4ZzFVcTVJVm52VFQ5dTMtcmJJSGV6LXBOd1VjYjBROWQteThBWFpBYzNKZjZoVUN5?oc=5",
+     "vremya": "2026-12-22T14:37Z"
     }
    ]
   },
   {
-   "tema": "Abascal da por \"hecha\" la investidura de Feijóo, pero no sabe \"cuál será la posición de Vox después\" - RTVE.es",
-   "izdaniy": 6,
+   "tema": "La Diputación Permanente convalida la subida de las pensiones con apoyo del PP en una sesión de ajuste de cuentas entre vencedores y vencidos",
+   "izdaniy": 7,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El Mundo",
     "El País",
     "Europa Press",
+    "Expansión",
     "RTVE"
    ],
    "pervoe": "2026-12-22T09:36Z",
-   "poslednee": "2026-12-22T13:47Z",
+   "poslednee": "2026-12-22T14:10Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-pnv-facilitara-convalidacion-decretos-diputacion-permanente-abstendra-permisos-duelo-20261222103606.html",
     "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
@@ -187,11 +194,29 @@
      "zagolovok": "Abascal da por \"hecha\" la investidura de Feijóo, pero no sabe \"cuál será la posición de Vox después\" - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnNvZnNMVkJiUmVvaVFtcFBMVGFRMUZOVXprME5QSDFpMFJWb1V0VVlKeEZqUTBnaUFVWmlvYVpaZGtrWFBRMFluaWZWUlMwX2FpWE41c3BVSHhWckI2YlZoRGFNZVVXemZBU2NCdzdPSGtRbzNtc3U4WjF3Vmk2T1B6NWh1MXhPdG5yWkpqNnFSOEY5Ql9CU0I4RFpMYWp6a0E?oc=5",
      "vremya": "2026-12-22T13:47Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "La Diputación Permanente aprueba la subida de las pensiones - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOUdBS183S2ZtTV9aWGV5aFlDMUVyV2NvUnNCczREMUpqTTZwTkEzVUtQSDRfam1UVXlYdy1aX094aXRTVFVGeDY1dFZBUDRtbjlSZ2xzTGZBRDdhanpNeGFqWjRaZWVWUEVsa3RYWkZ3eG05RFBuaEh3Q1VKanNsOXNheHluckR5VEl4VXZJWjN4OGtwd1d1V2lSX2FobEU1NHhtYjR2THgyeUZ4TVFDSXpCM2o4WXJnVV9GSmdqV3I0aGhza0Z3MXBtQUdoaXNFWm5BVQ?oc=5",
+     "vremya": "2026-12-22T14:06Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "Pensiones, impuesto a la banca o los nuevos permisos por nacimiento y duelo: la Diputación convalida los decretos electorales de Sánchez",
+     "ssylka": "https://www.expansion.com/economia/2026/12/22/pensiones-impuesto-banca-nuevos-permisos-nacimiento-duelo-diputacion-convalida-decretos-electorales-sanchez.html",
+     "vremya": "2026-12-22T14:09Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La Diputación Permanente convalida la subida de las pensiones con apoyo del PP en una sesión de ajuste de cuentas entre vencedores y vencidos",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a38c5fdddffab2f8b459d.html",
+     "vremya": "2026-12-22T14:10Z"
     }
    ]
   },
   {
-   "tema": "El PNV y Coalición Canaria tendrán grupo propio en el Congreso de los Diputados con Maribel Vaquero de portavoz - RTVE.es",
+   "tema": "El Congreso convalida una batería de medidas sociales y el impuesto a la banca en el último día de legislatura",
    "izdaniy": 5,
    "izdaniya": [
     "20minutos",
@@ -201,7 +226,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-22T09:00Z",
-   "poslednee": "2026-12-22T12:57Z",
+   "poslednee": "2026-12-22T14:06Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-bng-adelante-andalucia-constituiran-propio-grupo-congreso-toda-legislatura-20261222100023.html",
     "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
@@ -274,6 +299,18 @@
      "vremya": "2026-12-22T10:47Z"
     },
     {
+     "izd": "EFE",
+     "zagolovok": "El Congreso aprobará la prórroga del impuesto a la banca con el apoyo de Junts - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMUVhS0JTNDJXenFfYVF6WkNYM1FBaUpZQ0lENTJPWXdKWDFhTFlVZlZiRW15aTJuOFNGcDRadDNpc0FNbWpsckRUVHNFTHRueUk1NjMtRjRPZVE4bHVzd1pQSlBDNi1MaU14by1zM2VxdDNENnQzVQ?oc=5",
+     "vremya": "2026-12-22T11:47Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La abstención de Junts salvará la convalidación del decreto de permisos laborales - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
+     "vremya": "2026-12-22T12:15Z"
+    },
+    {
      "izd": "Europa Press",
      "zagolovok": "PNV y CC sellan su grupo parlamentario conjunto en el Congreso, con Maribel Vaquero como portavoz",
      "ssylka": "https://www.europapress.es/nacional/noticia-pnv-cc-sellan-grupo-parlamentario-conjunto-congreso-maribel-vaquero-portavoz-20261222135447.html",
@@ -284,6 +321,12 @@
      "zagolovok": "El PNV y Coalición Canaria tendrán grupo propio en el Congreso de los Diputados con Maribel Vaquero de portavoz - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlBXbjlQXzJCMkFyMnpvX1V6REw5RG53RzhIZENRSlB2TWJsM0FtZ0VKU3RTVS01b3EyeWw2WURCc3J6dnF5aFRDWUUxcFdPd05IYS1zUDBTRzB1SlVNbDBqRUlsSlJ5Yy13VDY2Y2xpOXQwYWd0RGxwQUdZaUkxTlN5QzY5SjNGYUNzdWZQY1BMNTlWTHF5WjZPaEtlU1p4U0RJaUxJOWNhbTc4WG5hdEoxN2FuV3hoN1pXcTZn?oc=5",
      "vremya": "2026-12-22T12:57Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El Congreso convalida una batería de medidas sociales y el impuesto a la banca en el último día de legislatura",
+     "ssylka": "https://elpais.com/economia/2026-12-22/el-congreso-convalida-una-bateria-de-medidas-sociales-y-el-impuesto-a-la-banca-en-el-ultimo-dia-de-legislatura.html",
+     "vremya": "2026-12-22T14:06Z"
     }
    ]
   },
@@ -340,64 +383,6 @@
    ]
   },
   {
-   "tema": "La Diputación Permanente convalida la subida de las pensiones con apoyo del PP en una sesión de ajuste de cuentas entre vencedores y vencidos",
-   "izdaniy": 4,
-   "izdaniya": [
-    "EFE",
-    "El Mundo",
-    "El País",
-    "Expansión"
-   ],
-   "pervoe": "2026-12-22T08:37Z",
-   "poslednee": "2026-12-22T14:10Z",
-   "ssylki": [
-    "https://www.elmundo.es/economia/2026/12/22/6b2a3091fc6c83756f8b45a5.html",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMUVhS0JTNDJXenFfYVF6WkNYM1FBaUpZQ0lENTJPWXdKWDFhTFlVZlZiRW15aTJuOFNGcDRadDNpc0FNbWpsckRUVHNFTHRueUk1NjMtRjRPZVE4bHVzd1pQSlBDNi1MaU14by1zM2VxdDNENnQzVQ?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
-    "https://elpais.com/economia/2026-12-22/el-congreso-convalida-una-bateria-de-medidas-sociales-y-el-impuesto-a-la-banca-en-el-ultimo-dia-de-legislatura.html",
-    "https://www.expansion.com/economia/2026/12/22/pensiones-impuesto-banca-nuevos-permisos-nacimiento-duelo-diputacion-convalida-decretos-electorales-sanchez.html",
-    "https://www.elmundo.es/espana/2026/12/22/6b2a38c5fdddffab2f8b459d.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "PNV y Junts salvan la prórroga del impuesto a la banca y el alivio a los autónomos aprobado por el Gobierno antes del 29-N",
-     "ssylka": "https://www.elmundo.es/economia/2026/12/22/6b2a3091fc6c83756f8b45a5.html",
-     "vremya": "2026-12-22T08:37Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Congreso aprobará la prórroga del impuesto a la banca con el apoyo de Junts - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMUVhS0JTNDJXenFfYVF6WkNYM1FBaUpZQ0lENTJPWXdKWDFhTFlVZlZiRW15aTJuOFNGcDRadDNpc0FNbWpsckRUVHNFTHRueUk1NjMtRjRPZVE4bHVzd1pQSlBDNi1MaU14by1zM2VxdDNENnQzVQ?oc=5",
-     "vremya": "2026-12-22T11:47Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La abstención de Junts salvará la convalidación del decreto de permisos laborales - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
-     "vremya": "2026-12-22T12:15Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El Congreso convalida una batería de medidas sociales y el impuesto a la banca en el último día de legislatura",
-     "ssylka": "https://elpais.com/economia/2026-12-22/el-congreso-convalida-una-bateria-de-medidas-sociales-y-el-impuesto-a-la-banca-en-el-ultimo-dia-de-legislatura.html",
-     "vremya": "2026-12-22T14:06Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "Pensiones, impuesto a la banca o los nuevos permisos por nacimiento y duelo: la Diputación convalida los decretos electorales de Sánchez",
-     "ssylka": "https://www.expansion.com/economia/2026/12/22/pensiones-impuesto-banca-nuevos-permisos-nacimiento-duelo-diputacion-convalida-decretos-electorales-sanchez.html",
-     "vremya": "2026-12-22T14:09Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La Diputación Permanente convalida la subida de las pensiones con apoyo del PP en una sesión de ajuste de cuentas entre vencedores y vencidos",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a38c5fdddffab2f8b459d.html",
-     "vremya": "2026-12-22T14:10Z"
-    }
-   ]
-  },
-  {
    "tema": "\"La IA no te puede ayudar a ganar la Lotería de Navidad\" - RTVE.es",
    "izdaniy": 4,
    "izdaniya": [
@@ -438,6 +423,42 @@
      "zagolovok": "\"La IA no te puede ayudar a ganar la Lotería de Navidad\" - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkQ2NGJ3NXdZb0Zfam1GY3FueFR4ZGpUZlF2akdRUjV4ZndablBxd2ZsbTh6UjFjOFhOTUx0RG1Oc2VjTlZhd1ZGVjFuN29IaGh0dktaaGRzUXVXQlZHUUpkX19YN3N4TU9LTXhMMEYxeGdxeUMyMnBob0tHVk5IWkEzQlU4R1d3RVV2X2dhRE1pYlhldTA4Sk50Q0REY3R4YU5xN2xFVXhXN0txNTV2Wi1UWkQ?oc=5",
      "vremya": "2026-12-22T12:23Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno en funciones concede a Marlaska la máxima distinción de Justicia",
+   "izdaniy": 3,
+   "izdaniya": [
+    "El Mundo",
+    "El País",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-22T09:54Z",
+   "poslednee": "2026-12-22T14:23Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-gobierno-concede-marlaska-gran-cruz-orden-san-raimundo-penafort-maxima-distincion-juridica-20261222105439.html",
+    "https://www.elmundo.es/espana/2026/12/22/6b2a5179e9cf4a78298b4571.html",
+    "https://elpais.com/espana/2026-12-22/el-gobierno-en-funciones-concede-a-marlaska-la-maxima-distincion-de-justicia.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno concede a Marlaska la Gran Cruz de la Orden de San Raimundo de Peñafort, máxima distinción jurídica",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-concede-marlaska-gran-cruz-orden-san-raimundo-penafort-maxima-distincion-juridica-20261222105439.html",
+     "vremya": "2026-12-22T09:54Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Gobierno concede la máxima distinción jurídica a Marlaska... por sus años en el CGPJ, donde entró a propuesta del PP",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a5179e9cf4a78298b4571.html",
+     "vremya": "2026-12-22T10:54Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El Gobierno en funciones concede a Marlaska la máxima distinción de Justicia",
+     "ssylka": "https://elpais.com/espana/2026-12-22/el-gobierno-en-funciones-concede-a-marlaska-la-maxima-distincion-de-justicia.html",
+     "vremya": "2026-12-22T14:23Z"
     }
    ]
   },
@@ -506,34 +527,6 @@
    ]
   },
   {
-   "tema": "El Gobierno concede la máxima distinción jurídica a Marlaska... por sus años en el CGPJ, donde entró a propuesta del PP",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El Mundo",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-22T09:54Z",
-   "poslednee": "2026-12-22T10:54Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-gobierno-concede-marlaska-gran-cruz-orden-san-raimundo-penafort-maxima-distincion-juridica-20261222105439.html",
-    "https://www.elmundo.es/espana/2026/12/22/6b2a5179e9cf4a78298b4571.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno concede a Marlaska la Gran Cruz de la Orden de San Raimundo de Peñafort, máxima distinción jurídica",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-concede-marlaska-gran-cruz-orden-san-raimundo-penafort-maxima-distincion-juridica-20261222105439.html",
-     "vremya": "2026-12-22T09:54Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Gobierno concede la máxima distinción jurídica a Marlaska... por sus años en el CGPJ, donde entró a propuesta del PP",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a5179e9cf4a78298b4571.html",
-     "vremya": "2026-12-22T10:54Z"
-    }
-   ]
-  },
-  {
    "tema": "Largas colas en la segunda jornada de huelga en El Prat: “He venido con más de cinco horas de antelación”",
    "izdaniy": 2,
    "izdaniya": [
@@ -558,6 +551,46 @@
      "zagolovok": "Largas colas en la segunda jornada de huelga en El Prat: “He venido con más de cinco horas de antelación”",
      "ssylka": "https://elpais.com/espana/catalunya/2026-12-22/largas-colas-en-la-segunda-jornada-de-huelga-en-el-prat-he-venido-con-mas-de-cinco-horas-de-antelacion.html",
      "vremya": "2026-12-22T10:48Z"
+    }
+   ]
+  },
+  {
+   "tema": "El último pelotazo de Donald Trump: compra la sede de la Cruz Roja al Gobierno que preside para su fundación personal",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-22T14:29Z",
+   "poslednee": "2026-12-22T14:29Z",
+   "ssylki": [
+    "https://elpais.com/us/2026-12-22/el-ultimo-pelotazo-de-donald-trump-compra-la-sede-de-la-cruz-roja-al-gobierno-que-preside-para-su-fundacion-personal.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El último pelotazo de Donald Trump: compra la sede de la Cruz Roja al Gobierno que preside para su fundación personal",
+     "ssylka": "https://elpais.com/us/2026-12-22/el-ultimo-pelotazo-de-donald-trump-compra-la-sede-de-la-cruz-roja-al-gobierno-que-preside-para-su-fundacion-personal.html",
+     "vremya": "2026-12-22T14:29Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Congreso acuerda prorrogar en 2027 los descuentos para el transporte público",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-22T14:15Z",
+   "poslednee": "2026-12-22T14:15Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/congreso-acuerda-prorrogar-2027-los-descuentos-para-transporte-publico-pero-con-clausula-revision-mitad-ano_7076739_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Congreso acuerda prorrogar en 2027 los descuentos para el transporte público",
+     "ssylka": "https://www.20minutos.es/nacional/congreso-acuerda-prorrogar-2027-los-descuentos-para-transporte-publico-pero-con-clausula-revision-mitad-ano_7076739_0.html",
+     "vremya": "2026-12-22T14:15Z"
     }
    ]
   },
@@ -961,19 +994,12 @@
    "izdaniya": [
     "El Mundo"
    ],
-   "pervoe": "2026-12-22T08:29Z",
+   "pervoe": "2026-12-22T08:52Z",
    "poslednee": "2026-12-22T08:52Z",
    "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html",
     "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html"
    ],
    "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Pacto del PSOE con todas las izquierdas: ERC tendrá por primera vez un puesto en la Mesa del Congreso y el Frente Amplio se asegura plaza en la del Senado",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html",
-     "vremya": "2026-12-22T08:29Z"
-    },
     {
      "izd": "El Mundo",
      "zagolovok": "Pacto del PSOE con todas las izquierdas: ERC tendrá por primera vez desde la Transición un puesto en la Mesa del Congreso y el Frente Amplio se asegura plaza en la del Senado",
@@ -999,66 +1025,6 @@
      "zagolovok": "El Gobierno amplía la prohibición de despedir a empresas que reciban ayudas del decreto anticrisis",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-amplia-prohibicion-despedir-empresas-que-reciban-ayudas-decreto-anticrisis_7076528_0.html",
      "vremya": "2026-12-22T08:47Z"
-    }
-   ]
-  },
-  {
-   "tema": "Muere de un paro cardíaco un conductor del autobús urbano de Badajoz mientras estaba de servicio",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-22T08:37Z",
-   "poslednee": "2026-12-22T08:37Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/22/6b2a3636e4d4d8ad3d8b45a2.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Muere de un paro cardíaco un conductor del autobús urbano de Badajoz mientras estaba de servicio",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a3636e4d4d8ad3d8b45a2.html",
-     "vremya": "2026-12-22T08:37Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PP rompe el cordón sanitario a Vox en Ceuta y allana el camino al pacto de Gobierno en España",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-22T08:33Z",
-   "poslednee": "2026-12-22T08:33Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-22/el-pp-rompe-el-cordon-sanitario-a-vox-en-ceuta-y-allana-el-camino-al-pacto-de-gobierno-en-espana.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El PP rompe el cordón sanitario a Vox en Ceuta y allana el camino al pacto de Gobierno en España",
-     "ssylka": "https://elpais.com/espana/2026-12-22/el-pp-rompe-el-cordon-sanitario-a-vox-en-ceuta-y-allana-el-camino-al-pacto-de-gobierno-en-espana.html",
-     "vremya": "2026-12-22T08:33Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno declara Lugar de Memoria de Democrática la antigua cárcel de Yeserías - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-22T08:23Z",
-   "poslednee": "2026-12-22T08:23Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOGtLMkVUOFFmS2IzNDdHM1dmQV8wdlMyMG45MEJlQmtvUGNnSDRXTWFGVVVnNWxpUFY2SElMb2FLMG9xMlBXa2F5bnRMTTFXT2ZULWVfWlJjbjU5a0kzSmhpZ3lGOWhvRE5YNGZqdlBoWnpVd2dUZjlscG9BTkJQR2l3?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno declara Lugar de Memoria de Democrática la antigua cárcel de Yeserías - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOGtLMkVUOFFmS2IzNDdHM1dmQV8wdlMyMG45MEJlQmtvUGNnSDRXTWFGVVVnNWxpUFY2SElMb2FLMG9xMlBXa2F5bnRMTTFXT2ZULWVfWlJjbjU5a0kzSmhpZ3lGOWhvRE5YNGZqdlBoWnpVd2dUZjlscG9BTkJQR2l3?oc=5",
-     "vremya": "2026-12-22T08:23Z"
     }
    ]
   }
