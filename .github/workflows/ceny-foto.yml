@@ -1,0 +1,22 @@
+name: Архив цен — разложить фото ценников
+
+# 22.12.2026 (Евгений): фото ценников копируются из «Посты/Фото» в «Посты/Цены/<месяц>/<магазин>» (tools/ceny_foto.py).
+on:
+  schedule:
+    - cron: "10 3 * * 1"
+  workflow_dispatch:
+
+concurrency: {group: ceny-foto, cancel-in-progress: false}
+
+jobs:
+  f:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/rclone
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - run: python3 tools/ceny_foto.py
