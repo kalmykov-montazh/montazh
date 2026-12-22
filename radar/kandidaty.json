@@ -1,14 +1,13 @@
 {
- "obnovleno": "2026-12-22T10:16Z",
+ "obnovleno": "2026-12-22T10:36Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 7 подходящих из 25 свежих",
-  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "RTVE: 0 подходящих из 0 свежих",
-  "El País: 4 подходящих из 11 свежих",
-  "El Mundo: 4 подходящих из 12 свежих",
-  "20minutos: 4 подходящих из 49 свежих",
-  "Europa Press: 5 подходящих из 12 свежих",
+  "EFE: 7 подходящих из 27 свежих",
+  "RTVE: 1 подходящих из 80 свежих",
+  "El País: 3 подходящих из 10 свежих",
+  "El Mundo: 4 подходящих из 13 свежих",
+  "20minutos: 4 подходящих из 44 свежих",
+  "Europa Press: 5 подходящих из 11 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -266,6 +265,26 @@
      "zagolovok": "El temporal de nieve afecta a 21 carreteras, cuatro de ellas con tramos cortados - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52NEZ0S2hkMTdmMnFKZFlkbTVWb3owVnB5ZVBCVkRqMTVGaUlnRlN2VlRrT2pSQ1dkaWM0X2RPUjRxUXdaS01mcnI2eXpjZXB5ckZPWFNRUFdLRnVvZkE5YkJrUElwRGJIQWlWM0dzWHlEOFlweHpFcTE1MC0?oc=5",
      "vremya": "2026-12-22T07:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "Reunificar las deudas con la hipoteca y pagar hasta un 70 % menos - EFE Comunica",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-22T10:18Z",
+   "poslednee": "2026-12-22T10:18Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeGhrN2lZSkdyUmNkTnVzdmJURXpNcGk4eGxjaW95OXZxbGY2bEdSemJDTGZCT3B3WVRhRFBwR0k0ejVzZC1ieENrX2ctV0JyeXZ3R25Nay1MdHVGM21DSjBPdkFTQnFJWVlVVWhoUEQ4RVBrand3VkpFM3k0QmFnUjNDU08tMDFQU20wX29rOVJmSFlDQjcw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Reunificar las deudas con la hipoteca y pagar hasta un 70 % menos - EFE Comunica",
+     "ssylka": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeGhrN2lZSkdyUmNkTnVzdmJURXpNcGk4eGxjaW95OXZxbGY2bEdSemJDTGZCT3B3WVRhRFBwR0k0ejVzZC1ieENrX2ctV0JyeXZ3R25Nay1MdHVGM21DSjBPdkFTQnFJWVlVVWhoUEQ4RVBrand3VkpFM3k0QmFnUjNDU08tMDFQU20wX29rOVJmSFlDQjcw?oc=5",
+     "vremya": "2026-12-22T10:18Z"
     }
    ]
   },
