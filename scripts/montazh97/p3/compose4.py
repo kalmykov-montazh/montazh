@@ -380,7 +380,9 @@ def main():
     # ЗАГОЛОВОК В НАЧАЛЕ (Евгений 22.12.2026 20:19 «заголовок возвращай», обязательно): ролик начинается с живого лица — первые 2–3 с над головой две короткие строки из title и sub
     ZAG = None
     if T_BODY0 < 0.05 and CFG.get('zag', 1) and ''.join(CFG['hook_title']).strip():
-        br0 = CFG['broll'][0] if CFG['broll'] else None; z1 = 2.8; foto = br0 and br0[2].startswith('skr:') and '|' in br0[2] and not br0[2].split('|')[1]  # снимок на весь экран: заголовок поверх него
+        br0 = CFG['broll'][0] if CFG['broll'] else None; z1 = 2.8; foto = False
+        if br0 and br0[2].startswith('skr:'):  # скрин во весь экран — заголовок поверх него; полоска над головой — ждёт, пока заголовок уйдёт
+            _q = cv2.imread(f"/home/claude/bank/skr/{br0[2][4:].split('|')[0]}.png"); foto = _q is not None and _q.shape[0] * 1000 / _q.shape[1] > 335
         if br0 and not foto and br0[0] < 3.1:
             if br0[0] < 2.0: br0 = CFG['broll'][0] = [min(2.0, br0[1] - 0.9)] + list(br0[1:])
             z1 = br0[0] - 0.25
