@@ -1,16 +1,68 @@
 {
- "obnovleno": "2026-12-22T11:16Z",
+ "obnovleno": "2026-12-22T11:37Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 7 подходящих из 25 свежих",
-  "RTVE: 1 подходящих из 98 свежих",
-  "El País: 3 подходящих из 17 свежих",
-  "El Mundo: 3 подходящих из 9 свежих",
-  "20minutos: 6 подходящих из 62 свежих",
-  "Europa Press: 3 подходящих из 10 свежих",
+  "EFE: 5 подходящих из 24 свежих",
+  "RTVE: 1 подходящих из 95 свежих",
+  "El País: 4 подходящих из 18 свежих",
+  "El Mundo: 3 подходящих из 11 свежих",
+  "20minutos: 5 подходящих из 54 свежих",
+  "Europa Press: 2 подходящих из 8 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "Condenado a 24 años de prisión Sergio Ruiz, el novio de Dana Leonte, por asesinarla y ocultar su cuerpo",
+   "izdaniy": 5,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El Mundo",
+    "El País",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-22T10:00Z",
+   "poslednee": "2026-12-22T11:20Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnVhT1c1SWxHckUwTlliS1VKbmF3dnZMRjhaREYwWldmRzkyclZnTU9zczR1dFFRSXV3NFVMY0ZCX09KV1Y3OS1paUNHZ1hNZzl4ZExrUURfUWhIbmxETmhHRHcwTFdvM2p6UHNKcUM0Z0xGWmJmbXBTYmJQM2VTODVDZk54dGFWYUZYY0MyMjF4NVhtZ2QzMkJ2a0dSZEtxMmZpN1pTaExZNDdzSEYwMDNaMDhTU2htYzBGcWhhN0F2QVZ4?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVk1NWUVwUE4wanRvMjRKSjJlSDBkT3BPLWlmS2JxSGxtZXduY25FLTYyR19pdlFYNmJoWmotS1ljQ09vbnRiQndRMF9YamNTSWhUdlExVVdOaWJyRWdZWHhiajd1aTAwZjJ1T3hFLXlxdUpyREttY1RPemFFa21MS3E2R3hVZDE1c3N0Ni14VVMtaWs?oc=5",
+    "https://www.20minutos.es/andalucia/malaga/condenan-24-anos-medio-carcel-novio-dana-leonte-por-su-desaparicion-asesinato_7076615_0.html",
+    "https://www.elmundo.es/andalucia/2026/12/22/6b2a4c3b21efa08f528b45b3.html",
+    "https://elpais.com/sociedad/2026-12-22/condenado-a-24-anos-de-prision-sergio-ruiz-el-novio-de-dana-leonte-por-asesinarla-y-ocultar-su-cuerpo.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnVhT1c1SWxHckUwTlliS1VKbmF3dnZMRjhaREYwWldmRzkyclZnTU9zczR1dFFRSXV3NFVMY0ZCX09KV1Y3OS1paUNHZ1hNZzl4ZExrUURfUWhIbmxETmhHRHcwTFdvM2p6UHNKcUM0Z0xGWmJmbXBTYmJQM2VTODVDZk54dGFWYUZYY0MyMjF4NVhtZ2QzMkJ2a0dSZEtxMmZpN1pTaExZNDdzSEYwMDNaMDhTU2htYzBGcWhhN0F2QVZ4?oc=5",
+     "vremya": "2026-12-22T10:00Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Condenado a 24 años de cárcel al novio de Dana Leonte por asesinarla y ocultar su cuerpo - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVk1NWUVwUE4wanRvMjRKSjJlSDBkT3BPLWlmS2JxSGxtZXduY25FLTYyR19pdlFYNmJoWmotS1ljQ09vbnRiQndRMF9YamNTSWhUdlExVVdOaWJyRWdZWHhiajd1aTAwZjJ1T3hFLXlxdUpyREttY1RPemFFa21MS3E2R3hVZDE1c3N0Ni14VVMtaWs?oc=5",
+     "vremya": "2026-12-22T10:37Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Condenan a 24 años al novio de Dana Leonte por su desaparición y asesinato",
+     "ssylka": "https://www.20minutos.es/andalucia/malaga/condenan-24-anos-medio-carcel-novio-dana-leonte-por-su-desaparicion-asesinato_7076615_0.html",
+     "vremya": "2026-12-22T10:38Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo",
+     "ssylka": "https://www.elmundo.es/andalucia/2026/12/22/6b2a4c3b21efa08f528b45b3.html",
+     "vremya": "2026-12-22T11:10Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Condenado a 24 años de prisión Sergio Ruiz, el novio de Dana Leonte, por asesinarla y ocultar su cuerpo",
+     "ssylka": "https://elpais.com/sociedad/2026-12-22/condenado-a-24-anos-de-prision-sergio-ruiz-el-novio-de-dana-leonte-por-asesinarla-y-ocultar-su-cuerpo.html",
+     "vremya": "2026-12-22T11:20Z"
+    }
+   ]
+  },
   {
    "tema": "Si toca el Gordo de la Lotería de Navidad, ¿puede perder la pensión o el Ingreso Mínimo Vital?",
    "izdaniy": 5,
@@ -160,50 +212,6 @@
      "zagolovok": "La abstención del PNV pone en peligro el decreto que amplía los permisos laborales por fallecimiento, nacimiento y cuidado",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/abstencion-pnv-pone-peligro-decreto-que-amplia-los-permisos-laborales-por-fallecimiento-nacimiento-cuidado_7076607_0.html",
      "vremya": "2026-12-22T10:47Z"
-    }
-   ]
-  },
-  {
-   "tema": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo",
-   "izdaniy": 4,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "El Mundo",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-22T10:00Z",
-   "poslednee": "2026-12-22T11:10Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnVhT1c1SWxHckUwTlliS1VKbmF3dnZMRjhaREYwWldmRzkyclZnTU9zczR1dFFRSXV3NFVMY0ZCX09KV1Y3OS1paUNHZ1hNZzl4ZExrUURfUWhIbmxETmhHRHcwTFdvM2p6UHNKcUM0Z0xGWmJmbXBTYmJQM2VTODVDZk54dGFWYUZYY0MyMjF4NVhtZ2QzMkJ2a0dSZEtxMmZpN1pTaExZNDdzSEYwMDNaMDhTU2htYzBGcWhhN0F2QVZ4?oc=5",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVk1NWUVwUE4wanRvMjRKSjJlSDBkT3BPLWlmS2JxSGxtZXduY25FLTYyR19pdlFYNmJoWmotS1ljQ09vbnRiQndRMF9YamNTSWhUdlExVVdOaWJyRWdZWHhiajd1aTAwZjJ1T3hFLXlxdUpyREttY1RPemFFa21MS3E2R3hVZDE1c3N0Ni14VVMtaWs?oc=5",
-    "https://www.20minutos.es/andalucia/malaga/condenan-24-anos-medio-carcel-novio-dana-leonte-por-su-desaparicion-asesinato_7076615_0.html",
-    "https://www.elmundo.es/andalucia/2026/12/22/6b2a4c3b21efa08f528b45b3.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnVhT1c1SWxHckUwTlliS1VKbmF3dnZMRjhaREYwWldmRzkyclZnTU9zczR1dFFRSXV3NFVMY0ZCX09KV1Y3OS1paUNHZ1hNZzl4ZExrUURfUWhIbmxETmhHRHcwTFdvM2p6UHNKcUM0Z0xGWmJmbXBTYmJQM2VTODVDZk54dGFWYUZYY0MyMjF4NVhtZ2QzMkJ2a0dSZEtxMmZpN1pTaExZNDdzSEYwMDNaMDhTU2htYzBGcWhhN0F2QVZ4?oc=5",
-     "vremya": "2026-12-22T10:00Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Condenado a 24 años de cárcel al novio de Dana Leonte por asesinarla y ocultar su cuerpo - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVk1NWUVwUE4wanRvMjRKSjJlSDBkT3BPLWlmS2JxSGxtZXduY25FLTYyR19pdlFYNmJoWmotS1ljQ09vbnRiQndRMF9YamNTSWhUdlExVVdOaWJyRWdZWHhiajd1aTAwZjJ1T3hFLXlxdUpyREttY1RPemFFa21MS3E2R3hVZDE1c3N0Ni14VVMtaWs?oc=5",
-     "vremya": "2026-12-22T10:37Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Condenan a 24 años al novio de Dana Leonte por su desaparición y asesinato",
-     "ssylka": "https://www.20minutos.es/andalucia/malaga/condenan-24-anos-medio-carcel-novio-dana-leonte-por-su-desaparicion-asesinato_7076615_0.html",
-     "vremya": "2026-12-22T10:38Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo",
-     "ssylka": "https://www.elmundo.es/andalucia/2026/12/22/6b2a4c3b21efa08f528b45b3.html",
-     "vremya": "2026-12-22T11:10Z"
     }
    ]
   },
