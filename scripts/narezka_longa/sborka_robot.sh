@@ -1,0 +1,28 @@
+#!/bin/bash
+# Сборка нарезок целиком на роботе GitHub (ves-bash.yml), 22.12.2026. Перед запуском строка: ROLIKI="p01 p31 …"
+# Конфиги — primery/konfigi_22.12, исходники — Диск «работа/Нарезки новый формат 18.12». Итог: Диск «работа/…/sborka2212/<ролик>.mp4», в pics/k лёгкая копия, лист кадров и звук.
+S=$PWD/scripts; N=$S/narezka_longa; B="montazh:Брокер"; W="$B/работа/Нарезки новый формат 18.12"; H=/home/claude
+(sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg) >/dev/null 2>&1
+pip install -q --break-system-packages opencv-python-headless numpy pillow ai-edge-litert >/dev/null 2>&1
+sudo mkdir -p $H /mnt/user-data/uploads; sudo chown $USER $H /mnt/user-data/uploads; mkdir -p pics/k $H/{repo,p3,p4/plashki,nz/karty,nz/foto,w/e,r,tools,kl,s} /tmp/mp/mediapipe/modules/selfie_segmentation
+rclone copy "$B/скрипты/Нарезка из лонга — новый формат/resursy.zip" $H/; (cd $H && unzip -qo resursy.zip); X=$H/resursy
+cp -r $X/fonts $H/repo/; cp $X/tools/yunet.onnx $H/tools/; cp $X/selfie_segmentation.tflite /tmp/mp/mediapipe/modules/selfie_segmentation/; cp $X/p3/* $H/p3/; cp -r $X/p4/* $H/p4/
+cp $S/montazh97/p4/plashki/* $H/p4/plashki/; for f in $S/plashki_muse/png/*.png; do cp $f $H/p4/plashki/plashka_new_$(basename $f); done; cp $S/plashki_muse/spisok.json $H/p4/plashki/
+cp $N/foto/* $H/nz/foto/; cp $N/koncovki/* $H/w/e/; python3 -c "
+from PIL import Image;import glob,os
+for f in glob.glob('$N/karty/*.webp'): Image.open(f).save('$H/nz/karty/'+os.path.basename(f)[:-4]+'png')"
+curl -sSL -o $H/tools/df https://github.com/Rikorose/DeepFilterNet/releases/download/v0.5.6/deep-filter-0.5.6-x86_64-unknown-linux-musl; chmod +x $H/tools/df
+K="/mnt/user-data/uploads/Монтаж!/Брокер/работа/Нарезки новый формат 18.12/kamera"; mkdir -p "$K"
+G="$B/Готовые/Шортсы"
+for n in $ROLIKI; do C=$N/primery/konfigi_22.12/$n.py; mkdir -p $H/s/$n $H/kl/$n; cp $C $H/s/$n/cfg.py; cp $N/primery/konfigi_22.12/$n.slova.json $H/s/$n/slova.json
+  L=$(grep -o "L_[a-z0-9]*_mix" $C | head -1 | sed 's/_mix//')
+  if [ ! -f $H/r/${L}_mix.wav ]; then rclone copy "$W/razbor/$L.m4a" $H/r/ && ffmpeg -v error -y -i $H/r/$L.m4a -ac 1 -ar 48000 $H/r/$L.wav && $H/tools/df -D -a 12 -o $H/r/out $H/r/$L.wav && mv $H/r/out/$L.wav $H/r/${L}_clean.wav && python3 $N/mix.py $L; fi
+  rclone copy "$W/kamera/$(basename "$(grep '^cam=' $C | cut -d"'" -f2)")" "$K"
+  case $n in p*) Q="$G/Перезапуск провалов";; l*) Q="$G/Шортс 17 ловушек аренды";; m*) Q="$G/Шортс Медицина в Испании";; k*) Q="$G/Шортс Одна страна, два климата";; esac
+  D="$Q/$(rclone lsf "$Q" --dirs-only | grep "^${n:1} " | head -1)"; [ $n = p01 ] && D="$B/К публикации/306 01 Опоздали с продлением ВНЖ"
+  rclone copy "$D" $H/kl/$n --include "обложка.jpg"; mv $H/kl/$n/обложка.jpg $H/kl/$n/cover.png; [ -f $H/kl/$n/cover.png ] || echo "НЕТ ОБЛОЖКИ $n $D"
+done
+sob(){ n=$1; cd $N; python3 narezka.py $H/s/$n/cfg.py > $H/s/$n/log 2>&1 || { echo "ОШИБКА $n"; tail -3 $H/s/$n/log; return; }; tail -1 $H/s/$n/log
+  F=$H/s/$n/final.mp4; rclone copyto $F "$W/sborka2212/$n.mp4"; cp $H/s/$n/times.json $P/$n.json; bash $S/legkaya_kopiya.sh $F $P/$n.mp4; ffmpeg -v error -y -i $F -vn -ac 1 -c:a libopus -b:a 64k $P/$n.opus; ffmpeg -v error -y -i $F -vf "fps=1,scale=216:-2,tile=9x5" -frames:v 1 $P/$n.jpg; }
+P=$PWD/pics/k; export -f sob; export N H S W P
+echo $ROLIKI | tr ' ' '\n' | xargs -P 2 -I{} bash -c 'sob {}'

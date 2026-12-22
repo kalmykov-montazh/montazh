@@ -11,6 +11,16 @@ F=lambda s,p=M9: ImageFont.truetype(p,s)
 C={}; D=os.path.dirname(os.path.abspath(sys.argv[1])); C['D']=D; exec(open(sys.argv[1]).read(),globals(),C)
 def run(*a): subprocess.run([str(x) for x in a],check=True)
 # ---------- звук
+def vy(p): return sorted(p.get('vyrez',()))   # вырезы внутри куска: [(начало,конец)] в секундах сырой записи (22.12.2026)
+def kuda(p,r):  # время сырой записи -> секунды от начала куска (до ускорения)
+    d=0
+    for u,v in vy(p): d+=max(0,min(r,v)-u) if r>u else 0
+    return r-p['a']-d
+def otkuda(p,q):  # обратно
+    r=p['a']+q
+    for u,v in vy(p):
+        if r>=u-1e-6: r+=v-u
+    return r
 def seg_audio():
     w=wave.open(C['snd']); ch=w.getnchannels(); sr=w.getframerate(); x=np.frombuffer(w.readframes(w.getnframes()),np.int16).reshape(-1,ch).mean(1)/32768
     # концы и начала слов: дотянуть рез до настоящей тишины (Евгений 18.12.2026: «концовочка на миллисекунды срезана»)
@@ -33,13 +43,30 @@ def seg_audio():
             if p['a']!=a0 or p['b']!=b0: print(f"рез {a0}-{b0} -> {p['a']}-{p['b']}")
     t=0; P=[]; fs=[]
     for k,p in enumerate(C['parts']):
-        a,b=p['a'],p['b']; f=f'{D}/p{k}.wav'; L=(b-a)/SP
-        run('ffmpeg','-v','error','-y','-ss',a,'-to',b,'-i',C['snd'],'-af',f'afade=t=in:d=0.012,afade=t=out:st={b-a-0.03:.3f}:d=0.03,atempo={SP},highpass=f=70,volume={p.get("v",0)}dB,apad=pad_dur={p.get("gap",0)}','-ac',1,'-ar',48000,f)
-        ww=wave.open(f); L=ww.getnframes()/48000; s=x[int(a*sr):int(b*sr)]; n=sr//100; e=np.sqrt((s[:len(s)//n*n].reshape(-1,n)**2).mean(1)); v=(20*np.log10(e+1e-6)>-42).astype(float)
+        a,b=p['a'],p['b']; f=f'{D}/p{k}.wav'
+        y=x[int(a*sr):int(b*sr)].astype(np.float32).copy(); r_=int(.012*sr); O=C.get('off',0)
+        for q in p.get('tiho',()):   # вдохи и щелчки: (начало,конец[,дБ])
+            i0,i1=int((q[0]-a)*sr),int((q[1]-a)*sr); i0,i1=max(0,i0),min(len(y),i1); g=np.full(i1-i0,10**((q[2] if len(q)>2 else -24)/20),np.float32); n_=min(r_,len(g)//2)
+            if n_: g[:n_]=np.linspace(1,g[0],n_) if i0>0 else g[n_]; g[-n_:]=np.linspace(g[-1],1,n_) if i1<len(y) else g[-n_-1]
+            y[i0:i1]*=g
+        if C.get('avtotiho',1):   # тихие вдохи в паузах: всё, что на 24 дБ тише голоса дольше 0,09 с, глушим ещё на 20 дБ
+            h_=sr//100; m_=len(y)//h_; lv=20*np.log10(np.sqrt((y[:m_*h_].reshape(-1,h_)**2).mean(1))+1e-6); q_=lv<np.percentile(lv,90)-24; g=np.ones(m_,np.float32); i=0
+            while i<m_:
+                j=i
+                while j<m_ and q_[j]: j+=1
+                if j-i>=9: g[(i+3 if i else 0):(j-2 if j<m_ else m_)]=.1
+                i=max(j,i+1)
+            y[:m_*h_]*=np.interp(np.arange(m_*h_),np.arange(m_)*h_+h_/2,np.convolve(np.pad(g,1,'edge'),np.ones(3)/3,'valid')).astype(np.float32)
+        c_=int(.008*sr)
+        for u,v in reversed(vy(p)):
+            i0,i1=int((u-a)*sr),int((v-a)*sr); l_,r2=y[:i0].copy(),y[i1:].copy(); m_=min(c_,len(l_),len(r2)); w_=np.linspace(0,1,m_); l_[-m_:]*=1-w_; r2[:m_]*=w_; y=np.concatenate([l_,r2])
+        fi=f'{D}/i{k}.wav'; q=wave.open(fi,'wb'); q.setnchannels(1); q.setsampwidth(2); q.setframerate(sr); q.writeframes((np.clip(y,-1,1)*32767).astype('<i2').tobytes()); q.close(); du=len(y)/sr
+        run('ffmpeg','-v','error','-y','-i',fi,'-af',f'afade=t=in:d=0.012,afade=t=out:st={du-0.03:.3f}:d=0.03,atempo={SP},highpass=f=70,volume={p.get("v",0)}dB,apad=pad_dur={p.get("gap",0)}','-ac',1,'-ar',48000,f)
+        ww=wave.open(f); L=ww.getnframes()/48000; s=y; n=sr//100; e=np.sqrt((s[:len(s)//n*n].reshape(-1,n)**2).mean(1)); v=(20*np.log10(e+1e-6)>-42).astype(float)
         cv=np.cumsum(v)/max(1,v.sum()); ws=p['t'].split(); tot=sum(len(q)+1 for q in ws); c=0; out=[]
         for q in ws:
             i0=int(np.searchsorted(cv,c/tot+1e-4)); c+=len(q)+1; i1=int(np.searchsorted(cv,min(1,c/tot)-1e-4)); out.append([q,t+i0/100/SP,t+i1/100/SP])
-        tochnye(out,a,b,t); P.append(dict(p,t0=t,t1=t+L,words=out)); t+=L; fs.append(f)
+        tochnye(out,a,b,t,p); P.append(dict(p,t0=t,t1=t+L,words=out)); t+=L; fs.append(f)
     open(f'{D}/l.txt','w').write(''.join(f"file '{q}'\n" for q in fs)); run('ffmpeg','-v','error','-y','-f','concat','-safe',0,'-i',f'{D}/l.txt',f'{D}/body.wav')
     e0,e1=C['end_seg']; run('ffmpeg','-v','error','-y','-ss',e0,'-to',e1,'-i',C['end_snd'],'-af',f'afade=t=in:d=0.02,afade=t=out:st={e1-e0-0.05}:d=0.05,atempo={SP},highpass=f=70','-ac',1,'-ar',48000,f'{D}/end.wav')
     def lufs(f): return float(re.findall(r'I:\s+(-?[\d.]+) LUFS',subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',f,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr)[-1])
@@ -48,18 +75,24 @@ def seg_audio():
     fc=f"[0:a]volume={gb:.2f}dB,apad=whole_dur={TE:.3f}[b];[1:a]volume={ge:.2f}dB,apad=whole_dur={TT-TE:.3f}[e];[b][e]concat=n=2:v=0:a=1[v];[2:a]aresample=48000,aformat=channel_layouts=mono,adelay={int(ts*1000)}:all=1[w];[v][w]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.82:level=0[a]"
     run('ffmpeg','-v','error','-y','-i',f'{D}/body.wav','-i',f'{D}/end.wav','-i','/home/claude/p4/vzhih.wav','-filter_complex',fc,'-map','[a]','-ar',48000,f'{D}/audio.wav')
     print('тело',round(t,2),'конец',round(TE,2),'всего',round(TT,2),'громкость',round(gb,1),round(ge,1)); return P,t,TE,TT
-def tochnye(out,a,b,t):  # время слов от большой распознавалки: slova.json рядом с cfg — [[слово,начало,конец],…] в секундах сырой записи (19.12.2026)
+def tochnye(out,a,b,t,p):  # время слов от большой распознавалки: slova.json рядом с cfg — [[слово,начало,конец],…] в секундах сырой записи (19.12.2026)
     f=f'{D}/slova.json'
     if not os.path.exists(f): return
-    n=lambda q: re.sub(r'[^а-яa-z0-9]','',q.lower().replace('ё','е')); R=[q for q in json.load(open(f)) if a-.25<(q[1]+q[2])/2<b+.25 and n(q[0])]
+    n=lambda q: re.sub(r'[^а-яa-z0-9]','',q.lower().replace('ё','е')); R=[q for q in json.load(open(f)) if a-.25<(q[1]+q[2])/2<b+.25 and n(q[0]) and not any(u<(q[1]+q[2])/2<v for u,v in vy(p))]
     X=[n(q[0]) for q in out]; Y=[n(q[0]) for q in R]; T={}
     for i,j,k in difflib.SequenceMatcher(None,X,Y,autojunk=False).get_matching_blocks():
-        for z in range(k): T[i+z]=(t+max(0,R[j+z][1]-a)/SP,t+(min(b,R[j+z][2])-a)/SP)
+        for z in range(k): T[i+z]=(t+kuda(p,max(a,R[j+z][1]))/SP,t+kuda(p,min(b,R[j+z][2]))/SP)
     if len(T)<len(out)*.5: return
-    E=t+(b-a)/SP; K=sorted(T)
+    E=t+kuda(p,b)/SP; K=sorted(T)
     for i in range(len(out)):
         if i in T: out[i][1],out[i][2]=T[i]; continue
         p0=max([k for k in K if k<i],default=None); p1=min([k for k in K if k>i],default=None); u=T[p0][1] if p0 is not None else t; v=T[p1][0] if p1 is not None else E; i0=(p0 if p0 is not None else -1); i1=p1 if p1 is not None else len(out); st=(v-u)/(i1-i0-1); out[i][1]=u+st*(i-i0-1); out[i][2]=out[i][1]+st
+def chisla(L):   # «10 000» — одно слово субтитра, строка внутри числа не рвётся (22.12.2026)
+    o=[]
+    for w in L:
+        if o and re.fullmatch(r'\d{3}[.,?!]?',w['w']) and re.fullmatch(r'\d{1,3}( \d{3})*',o[-1]['w']): o[-1]['w']+=' '+w['w']; o[-1]['e']=w['e']
+        else: o.append(w)
+    return o
 def pt(P,ref):  # ref=(кусок, слово с которого) -> время
     k,w=ref; 
     for q in P[k]['words']:
@@ -200,7 +233,7 @@ def okno(f,z):
     X0=(W-WW)//2; q=b[Y0:Y0+HH,X0:X0+WW]; b[Y0:Y0+HH,X0:X0+WW]=(v*OK_+q*(1-OK_)).astype(np.uint8); return b
 def body(t,P):
     global pm
-    k=max([i for i,p in enumerate(P) if p['t0']<=t+1e-6] or [0]); p=P[k]; st=min(p['b'],p['a']+(t-p['t0'])*SP)
+    k=max([i for i,p in enumerate(P) if p['t0']<=t+1e-6] or [0]); p=P[k]; st=min(p['b'],otkuda(p,(t-p['t0'])*SP))
     f=camframe(st+C['sync'])
     if C.get('okno'): return okno(f,p.get('z',1.0))
     x0=C['cx']-304; f=f[:,x0:x0+608]
@@ -219,7 +252,7 @@ def main():
     chin=int(np.max(B[:,1]+B[:,3])*1920/1080)+C.get('shift',0); C['room']=C['top']-40
     if C.get('okno'): C['top']=C.get('okno_y',640)-10; C['room']=C['top']-30
     print('лицо',x,y,w,h,'верх головы',C['top'],'подбородок',chin)
-    SY=C.get('sub_y',chin+95); SUB=subs_mix.timed([{'w':w[0],'s':w[1],'e':w[2]} for p in P for w in p['words']],None); KEY={subs_mix.norm(k) for k in C['key']}; SC={}
+    SY=C.get('sub_y',chin+95); SUB=subs_mix.timed(chisla([{'w':w[0],'s':w[1],'e':w[2]} for p in P for w in p['words']]),None); KEY={subs_mix.norm(k) for k in C['key']}; SC={}
     EV=[]
     for e in C['cards']: EV.append((pt(P,e[0]),pt(P,e[1]) if isinstance(e[1],tuple) else pt(P,e[0])+e[1],e[2],e[3:] ))
     cache={}
