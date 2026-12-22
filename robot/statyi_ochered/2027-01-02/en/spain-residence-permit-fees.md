@@ -1,4 +1,4 @@
-title: Spain residence permit fees 2027: full table for TIE, work, family, digital nomad and citizenship
+title: Spain residence permit fees 2027: full table for TIE, work, family, digital nomad and renewals
 description: What the Spanish state charges for each residence permit. Work, family, study, arraigo, digital nomad, self-employed, renewals, TIE card, NIE and citizenship, who pays and which 790 form to use
 date: 2027-01-02
 tema: Documents

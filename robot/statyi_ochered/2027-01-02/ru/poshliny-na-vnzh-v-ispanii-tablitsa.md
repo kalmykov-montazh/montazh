@@ -6,7 +6,7 @@ tema: Документы
 partner: yuristy
 alt_en: spain-residence-permit-fees
 alt_es: tasas-extranjeria-tabla-precios
-sources: Приказ PJC/617/2025 с суммами пошлин (BOE) | https://www.boe.es/eli/es/o/2025/06/13/pjc617/con; Таблица пошлин 790-012, 052 и 062 | https://citaenextranjeria.com/tramites/guia-definitiva-de-tasas-de-extranjeria-790-modelos-012-052-y-062-actualizado-2026/; Пошлины и гражданство | https://legatiq.ai/guias/extranjeria/tasas-extranjeria-nacionalidad-2026-cuanto-cuesta; Пошлина 790-038 для цифрового кочевника | https://gestionlegal.com/2026/11/12/visado-nomada-digital-espana/
+sources: Orden PJC/617/2025 (BOE) | https://www.boe.es/eli/es/o/2025/06/13/pjc617/con; Citaenextranjeria, 790-012, 052, 062 | https://citaenextranjeria.com/tramites/guia-definitiva-de-tasas-de-extranjeria-790-modelos-012-052-y-062-actualizado-2026/; Legatiq, tasas de extranjería y nacionalidad | https://legatiq.ai/guias/extranjeria/tasas-extranjeria-nacionalidad-2026-cuanto-cuesta; Gestión Legal, 790-038 | https://gestionlegal.com/2026/11/12/visado-nomada-digital-espana/
 ---
 Государственные пошлины за первый ВНЖ в Испании вместе с картой TIE стоят от 27 до 231 € на человека, и сумма зависит от вида ВНЖ. Дешевле всего выходят семья, работа по найму и учёба, дороже всего ВНЖ для самозанятых.
 
