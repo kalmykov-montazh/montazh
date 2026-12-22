@@ -1,0 +1,32 @@
+name: Индекс цен Валенсии (1-го и 20-го числа)
+
+# 22.12.2026: снимает цены Mercadona, бензина и света (tools/ceny_snyat.py), пересобирает страницу «Цены в Валенсии» на 4 языках.
+on:
+  schedule:
+    - cron: "20 7 1,20 * *"
+  workflow_dispatch:
+    inputs:
+      zanovo: {description: "1 — снять цены месяца заново", default: "0"}
+
+permissions:
+  contents: write
+
+concurrency: {group: ceny, cancel-in-progress: false}
+
+jobs:
+  ceny:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/ceny_snyat.py ${{ inputs.zanovo == '1' && '--zanovo' || '' }}
+      - name: Собрать сайт
+        run: |
+          pip install -q pillow >/dev/null 2>&1 || true
+          [ -f tools/ceny_valensiya.py ] && python3 tools/ceny_valensiya.py && python3 tools/polezno_build.py && python3 tools/intl_build.py | tail -3 || true
+      - name: Сохранить
+        run: |
+          git config user.name "kalmykov-robot"; git config user.email "robot@kalmykovgroup.com"
+          git add sait; git diff --cached --quiet && exit 0
+          git commit -qm "Индекс цен Валенсии: $(date +%d.%m.%Y)"
+          for i in 1 2 3 4; do git pull -q --rebase --autostash && git push -q && break; sleep 7; done
