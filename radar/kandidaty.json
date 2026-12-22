@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-22T16:00Z",
+ "obnovleno": "2026-12-22T16:20Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 24 свежих",
-  "RTVE: 3 подходящих из 98 свежих",
-  "El País: 5 подходящих из 16 свежих",
-  "El Mundo: 2 подходящих из 8 свежих",
-  "20minutos: 3 подходящих из 20 свежих",
-  "Europa Press: 2 подходящих из 2 свежих",
-  "Expansión: 1 подходящих из 1 свежих"
+  "EFE: 6 подходящих из 25 свежих",
+  "RTVE: 2 подходящих из 98 свежих",
+  "El País: 4 подходящих из 15 свежих",
+  "El Mundo: 1 подходящих из 7 свежих",
+  "20minutos: 2 подходящих из 13 свежих",
+  "Europa Press: 2 подходящих из 6 свежих",
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
@@ -98,9 +98,9 @@
     },
     {
      "izd": "EFE",
-     "zagolovok": "Inés Granollers será la representante de ERC en la Mesa del Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5",
-     "vremya": "2026-12-22T15:42Z"
+     "zagolovok": "Feijóo propone a Álvarez de Toledo y a Pedro Rollán para presidir el Congreso y el Senado - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEI4VkRtSzZfVzhrX1BZLVRWRkFrQ2xmTjJwcHAtYzRvQVhxbVpLRXVRM21GOG1uN25QN3RTb3Jpa1RjRzdLeGE3WGlkWW14WmNJbTY3dHdHVjlMSzVpQVVuemhhN2l5YnNrWXNwSERZeEtTNmtmNURLZ0VTZFFnWDJBRW5nR3J5SXo5YV90M2hkUjNGaUlWckdjRkVQRl9aQVh5ZkpDSzN6N2s?oc=5",
+     "vremya": "2026-12-22T15:25Z"
     },
     {
      "izd": "Europa Press",
@@ -209,7 +209,66 @@
    ]
   },
   {
-   "tema": "El Congreso aprueba la ampliación de los permisos por nacimiento y fallecimiento - EFE - Agencia de noticias",
+   "tema": "Condenado a diez años de prisión el médico de cabecera de Maradona por la muerte del astro encerrado en una vivienda sin atención suficiente",
+   "izdaniy": 5,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El Mundo",
+    "El País",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-22T10:37Z",
+   "poslednee": "2026-12-22T16:12Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVk1NWUVwUE4wanRvMjRKSjJlSDBkT3BPLWlmS2JxSGxtZXduY25FLTYyR19pdlFYNmJoWmotS1ljQ09vbnRiQndRMF9YamNTSWhUdlExVVdOaWJyRWdZWHhiajd1aTAwZjJ1T3hFLXlxdUpyREttY1RPemFFa21MS3E2R3hVZDE1c3N0Ni14VVMtaWs?oc=5",
+    "https://www.20minutos.es/andalucia/malaga/condenan-24-anos-medio-carcel-novio-dana-leonte-por-su-desaparicion-asesinato_7076615_0.html",
+    "https://www.elmundo.es/andalucia/2026/12/22/6b2a4c3b21efa08f528b45b3.html",
+    "https://elpais.com/sociedad/2026-12-22/condenado-a-24-anos-de-prision-sergio-ruiz-el-novio-de-dana-leonte-por-asesinarla-y-ocultar-su-cuerpo.html",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnVhT1c1SWxHckUwTlliS1VKbmF3dnZMRjhaREYwWldmRzkyclZnTU9zczR1dFFRSXV3NFVMY0ZCX09KV1Y3OS1paUNHZ1hNZzl4ZExrUURfUWhIbmxETmhHRHcwTFdvM2p6UHNKcUM0Z0xGWmJmbXBTYmJQM2VTODVDZk54dGFWYUZYY0MyMjF4NVhtZ2QzMkJ2a0dSZEtxMmZpN1pTaExZNDdzSEYwMDNaMDhTU2htYzBGcWhhN0F2QVZ4?oc=5",
+    "https://www.elmundo.es/deportes/2026/12/22/6b2a9bb9e85eced07a8b4581.html"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Condenado a 24 años de cárcel al novio de Dana Leonte por asesinarla y ocultar su cuerpo - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVk1NWUVwUE4wanRvMjRKSjJlSDBkT3BPLWlmS2JxSGxtZXduY25FLTYyR19pdlFYNmJoWmotS1ljQ09vbnRiQndRMF9YamNTSWhUdlExVVdOaWJyRWdZWHhiajd1aTAwZjJ1T3hFLXlxdUpyREttY1RPemFFa21MS3E2R3hVZDE1c3N0Ni14VVMtaWs?oc=5",
+     "vremya": "2026-12-22T10:37Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Condenan a 24 años al novio de Dana Leonte por su desaparición y asesinato",
+     "ssylka": "https://www.20minutos.es/andalucia/malaga/condenan-24-anos-medio-carcel-novio-dana-leonte-por-su-desaparicion-asesinato_7076615_0.html",
+     "vremya": "2026-12-22T10:38Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo",
+     "ssylka": "https://www.elmundo.es/andalucia/2026/12/22/6b2a4c3b21efa08f528b45b3.html",
+     "vremya": "2026-12-22T11:10Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Condenado a 24 años de prisión Sergio Ruiz, el novio de Dana Leonte, por asesinarla y ocultar su cuerpo",
+     "ssylka": "https://elpais.com/sociedad/2026-12-22/condenado-a-24-anos-de-prision-sergio-ruiz-el-novio-de-dana-leonte-por-asesinarla-y-ocultar-su-cuerpo.html",
+     "vremya": "2026-12-22T11:20Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnVhT1c1SWxHckUwTlliS1VKbmF3dnZMRjhaREYwWldmRzkyclZnTU9zczR1dFFRSXV3NFVMY0ZCX09KV1Y3OS1paUNHZ1hNZzl4ZExrUURfUWhIbmxETmhHRHcwTFdvM2p6UHNKcUM0Z0xGWmJmbXBTYmJQM2VTODVDZk54dGFWYUZYY0MyMjF4NVhtZ2QzMkJ2a0dSZEtxMmZpN1pTaExZNDdzSEYwMDNaMDhTU2htYzBGcWhhN0F2QVZ4?oc=5",
+     "vremya": "2026-12-22T15:04Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Condenado a diez años de prisión el médico de cabecera de Maradona por la muerte del astro encerrado en una vivienda sin atención suficiente",
+     "ssylka": "https://www.elmundo.es/deportes/2026/12/22/6b2a9bb9e85eced07a8b4581.html",
+     "vremya": "2026-12-22T16:12Z"
+    }
+   ]
+  },
+  {
+   "tema": "Inés Granollers será la representante de ERC en la Mesa del Congreso - EFE - Agencia de noticias",
    "izdaniy": 4,
    "izdaniya": [
     "20minutos",
@@ -217,48 +276,22 @@
     "El País",
     "Expansión"
    ],
-   "pervoe": "2026-12-22T10:07Z",
+   "pervoe": "2026-12-22T11:47Z",
    "poslednee": "2026-12-22T15:42Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/abstencion-pnv-pone-peligro-decreto-que-amplia-los-permisos-laborales-por-fallecimiento-nacimiento-cuidado_7076607_0.html",
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/abstencion-pnv-pone-peligro-decreto-que-amplia-los-permisos-laborales-por-fallecimiento-nacimiento-cuidado_7076607_0.html",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMUVhS0JTNDJXenFfYVF6WkNYM1FBaUpZQ0lENTJPWXdKWDFhTFlVZlZiRW15aTJuOFNGcDRadDNpc0FNbWpsckRUVHNFTHRueUk1NjMtRjRPZVE4bHVzd1pQSlBDNi1MaU14by1zM2VxdDNENnQzVQ?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
     "https://elpais.com/economia/2026-12-22/el-congreso-convalida-una-bateria-de-medidas-sociales-y-el-impuesto-a-la-banca-en-el-ultimo-dia-de-legislatura.html",
     "https://www.expansion.com/economia/2026/12/22/pensiones-impuesto-banca-nuevos-permisos-nacimiento-duelo-diputacion-convalida-decretos-electorales-sanchez.html",
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/congreso-da-luz-verde-subida-las-pensiones-impuesto-banca-amplia-los-permisos-por-nacimiento-fallecimiento_7076779_0.html"
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/congreso-da-luz-verde-subida-las-pensiones-impuesto-banca-amplia-los-permisos-por-nacimiento-fallecimiento_7076779_0.html",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oOV83VFpyVXJiTmJOVklOWkRralZDTnZBdXZqbHFTUF9qdW5LOFBYRlBFNFh2Q3BTdk1lWXIwZ3ZOaDd2NU5XaldTdHFoZ2w0SHd1UVpOZE5pTWVCcHN1YVJMY2MteGhPeWpZcWJQMDA1WlNaanNLQWd1T2o?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El decreto de permisos laborales, en peligro tras anunciar el PNV que se abstendrá - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
-     "vremya": "2026-12-22T10:07Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La abstención del PNV pone en peligro el decreto que amplía los permisos laborales por fallecimiento, nacimiento y cuidado",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/abstencion-pnv-pone-peligro-decreto-que-amplia-los-permisos-laborales-por-fallecimiento-nacimiento-cuidado_7076607_0.html",
-     "vremya": "2026-12-22T10:47Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La abstención de Junts permitirá sacar adelante el decreto de permisos laborales por fallecimiento, nacimiento y cuidado",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/abstencion-pnv-pone-peligro-decreto-que-amplia-los-permisos-laborales-por-fallecimiento-nacimiento-cuidado_7076607_0.html",
-     "vremya": "2026-12-22T10:47Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "El Congreso aprobará la prórroga del impuesto a la banca con el apoyo de Junts - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMUVhS0JTNDJXenFfYVF6WkNYM1FBaUpZQ0lENTJPWXdKWDFhTFlVZlZiRW15aTJuOFNGcDRadDNpc0FNbWpsckRUVHNFTHRueUk1NjMtRjRPZVE4bHVzd1pQSlBDNi1MaU14by1zM2VxdDNENnQzVQ?oc=5",
      "vremya": "2026-12-22T11:47Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La abstención de Junts salvará la convalidación del decreto de permisos laborales - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
-     "vremya": "2026-12-22T12:15Z"
     },
     {
      "izd": "El País",
@@ -286,53 +319,9 @@
     },
     {
      "izd": "EFE",
-     "zagolovok": "El Congreso aprueba la ampliación de los permisos por nacimiento y fallecimiento - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
+     "zagolovok": "Inés Granollers será la representante de ERC en la Mesa del Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5",
      "vremya": "2026-12-22T15:42Z"
-    }
-   ]
-  },
-  {
-   "tema": "Condenado a 24 años de prisión Sergio Ruiz, el novio de Dana Leonte, por asesinarla y ocultar su cuerpo",
-   "izdaniy": 4,
-   "izdaniya": [
-    "20minutos",
-    "El Mundo",
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-22T10:37Z",
-   "poslednee": "2026-12-22T11:20Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVk1NWUVwUE4wanRvMjRKSjJlSDBkT3BPLWlmS2JxSGxtZXduY25FLTYyR19pdlFYNmJoWmotS1ljQ09vbnRiQndRMF9YamNTSWhUdlExVVdOaWJyRWdZWHhiajd1aTAwZjJ1T3hFLXlxdUpyREttY1RPemFFa21MS3E2R3hVZDE1c3N0Ni14VVMtaWs?oc=5",
-    "https://www.20minutos.es/andalucia/malaga/condenan-24-anos-medio-carcel-novio-dana-leonte-por-su-desaparicion-asesinato_7076615_0.html",
-    "https://www.elmundo.es/andalucia/2026/12/22/6b2a4c3b21efa08f528b45b3.html",
-    "https://elpais.com/sociedad/2026-12-22/condenado-a-24-anos-de-prision-sergio-ruiz-el-novio-de-dana-leonte-por-asesinarla-y-ocultar-su-cuerpo.html"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Condenado a 24 años de cárcel al novio de Dana Leonte por asesinarla y ocultar su cuerpo - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVk1NWUVwUE4wanRvMjRKSjJlSDBkT3BPLWlmS2JxSGxtZXduY25FLTYyR19pdlFYNmJoWmotS1ljQ09vbnRiQndRMF9YamNTSWhUdlExVVdOaWJyRWdZWHhiajd1aTAwZjJ1T3hFLXlxdUpyREttY1RPemFFa21MS3E2R3hVZDE1c3N0Ni14VVMtaWs?oc=5",
-     "vremya": "2026-12-22T10:37Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Condenan a 24 años al novio de Dana Leonte por su desaparición y asesinato",
-     "ssylka": "https://www.20minutos.es/andalucia/malaga/condenan-24-anos-medio-carcel-novio-dana-leonte-por-su-desaparicion-asesinato_7076615_0.html",
-     "vremya": "2026-12-22T10:38Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo",
-     "ssylka": "https://www.elmundo.es/andalucia/2026/12/22/6b2a4c3b21efa08f528b45b3.html",
-     "vremya": "2026-12-22T11:10Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Condenado a 24 años de prisión Sergio Ruiz, el novio de Dana Leonte, por asesinarla y ocultar su cuerpo",
-     "ssylka": "https://elpais.com/sociedad/2026-12-22/condenado-a-24-anos-de-prision-sergio-ruiz-el-novio-de-dana-leonte-por-asesinarla-y-ocultar-su-cuerpo.html",
-     "vremya": "2026-12-22T11:20Z"
     }
    ]
   },
@@ -369,6 +358,48 @@
      "zagolovok": "El TC suspende la \"prioridad nacional\" en vivienda en la Comunidad Valenciana - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHUyVFNnSU5OMTVtaXdVamNDMklFd1dIeUh4bXFueFkzV2FfM01xc1BPaTZaTnBLeEpmQXhWOWkxMzduTFNUVkFaeHhyam9PcmlwOUgyX2d5a21PclhRX2Nrand4MXZDQTlBN1U5czNfT3BKYjdPbXhEc3J0cTNnODNSY3Y2SG5FQTA4TFdsdVR4UkRaRkhiRG1aRnZVSndNWEpHazdBdVpfaWF6NDVRQzJEUWlYYU5XM0FhN1luMm1xQQ?oc=5",
      "vremya": "2026-12-22T13:44Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Congreso aprueba la ampliación de los permisos por nacimiento y fallecimiento - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "EFE"
+   ],
+   "pervoe": "2026-12-22T10:47Z",
+   "poslednee": "2026-12-22T15:42Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/abstencion-pnv-pone-peligro-decreto-que-amplia-los-permisos-laborales-por-fallecimiento-nacimiento-cuidado_7076607_0.html",
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/abstencion-pnv-pone-peligro-decreto-que-amplia-los-permisos-laborales-por-fallecimiento-nacimiento-cuidado_7076607_0.html",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La abstención del PNV pone en peligro el decreto que amplía los permisos laborales por fallecimiento, nacimiento y cuidado",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/abstencion-pnv-pone-peligro-decreto-que-amplia-los-permisos-laborales-por-fallecimiento-nacimiento-cuidado_7076607_0.html",
+     "vremya": "2026-12-22T10:47Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "La abstención de Junts permitirá sacar adelante el decreto de permisos laborales por fallecimiento, nacimiento y cuidado",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/abstencion-pnv-pone-peligro-decreto-que-amplia-los-permisos-laborales-por-fallecimiento-nacimiento-cuidado_7076607_0.html",
+     "vremya": "2026-12-22T10:47Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La abstención de Junts salvará la convalidación del decreto de permisos laborales - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
+     "vremya": "2026-12-22T12:15Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Congreso aprueba la ampliación de los permisos por nacimiento y fallecimiento - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
+     "vremya": "2026-12-22T15:42Z"
     }
    ]
   },
@@ -509,6 +540,26 @@
      "zagolovok": "Illa avisa de que serán \"radicales\" en la defensa del autogobierno de Cataluña ante la llegada de PP y Vox al Gobierno",
      "ssylka": "https://www.20minutos.es/cataluna/barcelona/illa-avisa-que-seran-radicales-defensa-autogobierno-catalunya-ante-llegada-pp-vox-gobierno_7076719_0.html",
      "vremya": "2026-12-22T12:20Z"
+    }
+   ]
+  },
+  {
+   "tema": "Una jueza pregunta a la Fiscalía si debe investigar a Bono por irregularidades en contratos de renovables",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-22T16:03Z",
+   "poslednee": "2026-12-22T16:03Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/una-jueza-madrid-pregunta-fiscalia-si-debe-investigar-bono-por-irregularidades-contratos-renovables_7076828_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Una jueza pregunta a la Fiscalía si debe investigar a Bono por irregularidades en contratos de renovables",
+     "ssylka": "https://www.20minutos.es/nacional/una-jueza-madrid-pregunta-fiscalia-si-debe-investigar-bono-por-irregularidades-contratos-renovables_7076828_0.html",
+     "vremya": "2026-12-22T16:03Z"
     }
    ]
   },
@@ -876,66 +927,6 @@
      "zagolovok": "Aina Vidal se despide del Congreso animando a \"incomodar a la izquierda\": \"Devuelvo el escaño, no las convicciones\"",
      "ssylka": "https://www.europapress.es/nacional/noticia-aina-vidal-despide-congreso-animando-incomodar-izquierda-devuelvo-escano-no-convicciones-20261222113724.html",
      "vremya": "2026-12-22T10:37Z"
-    }
-   ]
-  },
-  {
-   "tema": "Reunificar las deudas con la hipoteca y pagar hasta un 70 % menos - EFE Comunica",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-22T10:18Z",
-   "poslednee": "2026-12-22T10:18Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeGhrN2lZSkdyUmNkTnVzdmJURXpNcGk4eGxjaW95OXZxbGY2bEdSemJDTGZCT3B3WVRhRFBwR0k0ejVzZC1ieENrX2ctV0JyeXZ3R25Nay1MdHVGM21DSjBPdkFTQnFJWVlVVWhoUEQ4RVBrand3VkpFM3k0QmFnUjNDU08tMDFQU20wX29rOVJmSFlDQjcw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Reunificar las deudas con la hipoteca y pagar hasta un 70 % menos - EFE Comunica",
-     "ssylka": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeGhrN2lZSkdyUmNkTnVzdmJURXpNcGk4eGxjaW95OXZxbGY2bEdSemJDTGZCT3B3WVRhRFBwR0k0ejVzZC1ieENrX2ctV0JyeXZ3R25Nay1MdHVGM21DSjBPdkFTQnFJWVlVVWhoUEQ4RVBrand3VkpFM3k0QmFnUjNDU08tMDFQU20wX29rOVJmSFlDQjcw?oc=5",
-     "vremya": "2026-12-22T10:18Z"
-    }
-   ]
-  },
-  {
-   "tema": "¿Cuánto recauda Hacienda con la Lotería de Navidad? ¿Qué premios hay que declarar?",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-22T10:12Z",
-   "poslednee": "2026-12-22T10:12Z",
-   "ssylki": [
-    "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "¿Cuánto recauda Hacienda con la Lotería de Navidad? ¿Qué premios hay que declarar?",
-     "ssylka": "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html",
-     "vremya": "2026-12-22T10:12Z"
-    }
-   ]
-  },
-  {
-   "tema": "Merz rechaza crear un grupo de trabajo entre Gobierno alemán y estados federados para prohibir la AfD",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-22T10:03Z",
-   "poslednee": "2026-12-22T10:03Z",
-   "ssylki": [
-    "https://www.20minutos.es/internacional/merz-rechaza-crear-un-grupo-trabajo-entre-gobierno-aleman-estados-federados-para-prohibir-afd_7076588_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Merz rechaza crear un grupo de trabajo entre Gobierno alemán y estados federados para prohibir la AfD",
-     "ssylka": "https://www.20minutos.es/internacional/merz-rechaza-crear-un-grupo-trabajo-entre-gobierno-aleman-estados-federados-para-prohibir-afd_7076588_0.html",
-     "vremya": "2026-12-22T10:03Z"
     }
    ]
   }
