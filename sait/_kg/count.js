@@ -68,6 +68,24 @@ export async function tooFast(request, tag) {
   return false;
 }
 
+// 22.12.2026 (да Евгения): робот, который меняет адреса (22.12 в 22:08–22:17 около 340 записей за 10 минут).
+// Общий предел на весь сайт: не больше 30 засчитанных кликов за 10 минут, остальное до конца окна не пишем.
+// Переходы по ссылкам работают как всегда.
+const ALL_MAX = 30;
+const allCount = new Map();   // окно -> сколько засчитали
+export async function tooManyAll() {
+  const win = Math.floor(Date.now() / BURST_WIN);
+  if (allCount.size > 50) allCount.clear();
+  let n = 0, cache = null;
+  const key = 'https://kalmykovgroup.com/__all/' + win;
+  try { cache = caches.default; const r = await cache.match(new Request(key)); if (r) n = parseInt(await r.text(), 10) || 0; } catch (e) { /* кэша нет — хватит памяти */ }
+  n = Math.max(n, allCount.get(win) || 0) + 1;
+  allCount.set(win, n);
+  if (n > ALL_MAX) return true;
+  if (cache) { try { await cache.put(new Request(key), new Response(String(n), { headers: { 'Cache-Control': 'max-age=1200' } })); } catch (e) { /* молча дальше */ } }
+  return false;
+}
+
 function clientIp(request) {
   // сайт идёт через хостинг NetX: настоящий адрес — первый в X-Forwarded-For
   const xff = (request.headers.get('x-forwarded-for') || '').split(',')[0].trim();
@@ -98,6 +116,7 @@ export async function bump(env, request, keys, ttl) {
   if (!env.BOT_KV || !keys.length || !isHuman(request)) return;
   if (await tooFast(request, keys[0])) return;
   if (!(await firstTime(request, keys[0]))) return;
+  if (await tooManyAll()) return;
   for (const k of keys) {
     try {
       const n = parseInt((await env.BOT_KV.get(k)) || '0', 10) + 1;
