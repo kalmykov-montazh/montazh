@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-22T19:46Z",
+ "obnovleno": "2026-12-22T20:06Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 19 свежих",
-  "RTVE: 1 подходящих из 92 свежих",
+  "EFE: 0 подходящих из 14 свежих",
+  "RTVE: 1 подходящих из 68 свежих",
   "El País: 0 подходящих из 5 свежих",
-  "El Mundo: 4 подходящих из 11 свежих",
-  "20minutos: 1 подходящих из 10 свежих",
+  "El Mundo: 4 подходящих из 9 свежих",
+  "20minutos: 3 подходящих из 14 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
@@ -27,11 +27,11 @@
    "ssylki": [
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWVpLMnZGZzdxTmUwS0k2ZjhWSzladmpNQVRBOFktNDg5UndxNHJDME16OVZmUzVJb2ctamNMeGFoVzBtVWdmNnJxODFEUTFsZUtaUWFjRjR4ZzFVcTVJVm52VFQ5dTMtcmJJSGV6LXBOd1VjYjBROWQteThBWFpBYzNKZjZoVUN5?oc=5",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEI4VkRtSzZfVzhrX1BZLVRWRkFrQ2xmTjJwcHAtYzRvQVhxbVpLRXVRM21GOG1uN25QN3RTb3Jpa1RjRzdLeGE3WGlkWW14WmNJbTY3dHdHVjlMSzVpQVVuemhhN2l5YnNrWXNwSERZeEtTNmtmNURLZ0VTZFFnWDJBRW5nR3J5SXo5YV90M2hkUjNGaUlWckdjRkVQRl9aQVh5ZkpDSzN6N2s?oc=5",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oOV83VFpyVXJiTmJOVklOWkRralZDTnZBdXZqbHFTUF9qdW5LOFBYRlBFNFh2Q3BTdk1lWXIwZ3ZOaDd2NU5XaldTdHFoZ2w0SHd1UVpOZE5pTWVCcHN1YVJMY2MteGhPeWpZcWJQMDA1WlNaanNLQWd1T2o?oc=5",
     "https://www.europapress.es/nacional/noticia-feijoo-dice-negociacion-vox-avanza-acuerdo-congreso-senado-primer-hito-hemos-cumplido-20261222164217.html",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5",
     "https://elpais.com/espana/2026-12-22/cayetana-alvarez-de-toledo-presidira-el-congreso-de-los-diputados.html",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcDdXOGZnb3l2RXBpSHVjcVFaNzFZN0x5SWl0dlVSbVlQbEprMDAyVDJQQUNveHh4X081MW5qcWcyRWdPdkwxdl9GNFd1aG1JZkVaSkJqdlRJa3VubEt2Qm5pWVJaemwyX2M5RUdLNTRSRTgxcUhDV2w2LTBwVFprZjBFNVVuRF9NX0J6LTZRQS1ldnZmMDhwc1pKeFozVFU?oc=5",
-    "https://www.20minutos.es/nacional/gobierno-pp-vox-retoman-este-martes-traspaso-poderes-entre-reproches-cruzados-acusaciones-obstruccion_7076866_0.html",
     "https://www.20minutos.es/nacional/gobierno-pp-vox-retoman-este-martes-traspaso-poderes-entre-reproches-cruzados-acusaciones-obstruccion_7076866_0.html"
    ],
    "zametki": [
@@ -46,6 +46,12 @@
      "zagolovok": "Feijóo propone a Álvarez de Toledo y a Pedro Rollán para presidir el Congreso y el Senado - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEI4VkRtSzZfVzhrX1BZLVRWRkFrQ2xmTjJwcHAtYzRvQVhxbVpLRXVRM21GOG1uN25QN3RTb3Jpa1RjRzdLeGE3WGlkWW14WmNJbTY3dHdHVjlMSzVpQVVuemhhN2l5YnNrWXNwSERZeEtTNmtmNURLZ0VTZFFnWDJBRW5nR3J5SXo5YV90M2hkUjNGaUlWckdjRkVQRl9aQVh5ZkpDSzN6N2s?oc=5",
      "vremya": "2026-12-22T15:25Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "¿Qué medidas ha aprobado el Congreso el último día de legislatura? - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oOV83VFpyVXJiTmJOVklOWkRralZDTnZBdXZqbHFTUF9qdW5LOFBYRlBFNFh2Q3BTdk1lWXIwZ3ZOaDd2NU5XaldTdHFoZ2w0SHd1UVpOZE5pTWVCcHN1YVJMY2MteGhPeWpZcWJQMDA1WlNaanNLQWd1T2o?oc=5",
+     "vremya": "2026-12-22T15:35Z"
     },
     {
      "izd": "Europa Press",
@@ -103,26 +109,19 @@
    "izdaniya": [
     "20minutos",
     "EFE",
-    "El País",
+    "El Mundo",
     "Expansión"
    ],
-   "pervoe": "2026-12-22T14:06Z",
+   "pervoe": "2026-12-22T14:09Z",
    "poslednee": "2026-12-22T16:16Z",
    "ssylki": [
-    "https://elpais.com/economia/2026-12-22/el-congreso-convalida-una-bateria-de-medidas-sociales-y-el-impuesto-a-la-banca-en-el-ultimo-dia-de-legislatura.html",
     "https://www.expansion.com/economia/2026/12/22/pensiones-impuesto-banca-nuevos-permisos-nacimiento-duelo-diputacion-convalida-decretos-electorales-sanchez.html",
+    "https://www.elmundo.es/espana/2026/12/22/6b2a38c5fdddffab2f8b459d.html",
     "https://www.20minutos.es/lainformacion/economia-y-finanzas/congreso-da-luz-verde-subida-las-pensiones-impuesto-banca-amplia-los-permisos-por-nacimiento-fallecimiento_7076779_0.html",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oOV83VFpyVXJiTmJOVklOWkRralZDTnZBdXZqbHFTUF9qdW5LOFBYRlBFNFh2Q3BTdk1lWXIwZ3ZOaDd2NU5XaldTdHFoZ2w0SHd1UVpOZE5pTWVCcHN1YVJMY2MteGhPeWpZcWJQMDA1WlNaanNLQWd1T2o?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeEhwV1Z5UkFrOGFPWWRlNTJOVTAxYUY3ZXBvWFpmVmRZUzVzNnNXRnNzb3dRT3NQc3NnSmNieUVUX0xabVBySVpaN2NNb1RycmZQMjV6SjdqemRyUXAwd3g4NlhMbW9nV2VUVXVJNWtWa0pXMHhSRXlWUzFwM3lBSkR3?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Congreso convalida una batería de medidas sociales y el impuesto a la banca en el último día de legislatura",
-     "ssylka": "https://elpais.com/economia/2026-12-22/el-congreso-convalida-una-bateria-de-medidas-sociales-y-el-impuesto-a-la-banca-en-el-ultimo-dia-de-legislatura.html",
-     "vremya": "2026-12-22T14:06Z"
-    },
     {
      "izd": "Expansión",
      "zagolovok": "Pensiones, impuesto a la banca o los nuevos permisos por nacimiento y duelo: la Diputación convalida los decretos electorales de Sánchez",
@@ -130,16 +129,16 @@
      "vremya": "2026-12-22T14:09Z"
     },
     {
+     "izd": "El Mundo",
+     "zagolovok": "La Diputación Permanente convalida la subida de las pensiones con apoyo del PP en una sesión de ajuste de cuentas entre vencedores y vencidos",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a38c5fdddffab2f8b459d.html",
+     "vremya": "2026-12-22T14:10Z"
+    },
+    {
      "izd": "20minutos",
      "zagolovok": "El Congreso da luz verde a la subida de las pensiones y el impuesto a la banca y amplía los permisos por nacimiento y fallecimiento",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/congreso-da-luz-verde-subida-las-pensiones-impuesto-banca-amplia-los-permisos-por-nacimiento-fallecimiento_7076779_0.html",
      "vremya": "2026-12-22T14:36Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "¿Qué medidas ha aprobado el Congreso el último día de legislatura? - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oOV83VFpyVXJiTmJOVklOWkRralZDTnZBdXZqbHFTUF9qdW5LOFBYRlBFNFh2Q3BTdk1lWXIwZ3ZOaDd2NU5XaldTdHFoZ2w0SHd1UVpOZE5pTWVCcHN1YVJMY2MteGhPeWpZcWJQMDA1WlNaanNLQWd1T2o?oc=5",
-     "vremya": "2026-12-22T15:35Z"
     },
     {
      "izd": "EFE",
@@ -184,35 +183,7 @@
    ]
   },
   {
-   "tema": "La Diputación Permanente convalida la subida de las pensiones con apoyo del PP en una sesión de ajuste de cuentas entre vencedores y vencidos",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El Mundo",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-22T14:06Z",
-   "poslednee": "2026-12-22T14:10Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOUdBS183S2ZtTV9aWGV5aFlDMUVyV2NvUnNCczREMUpqTTZwTkEzVUtQSDRfam1UVXlYdy1aX094aXRTVFVGeDY1dFZBUDRtbjlSZ2xzTGZBRDdhanpNeGFqWjRaZWVWUEVsa3RYWkZ3eG05RFBuaEh3Q1VKanNsOXNheHluckR5VEl4VXZJWjN4OGtwd1d1V2lSX2FobEU1NHhtYjR2THgyeUZ4TVFDSXpCM2o4WXJnVV9GSmdqV3I0aGhza0Z3MXBtQUdoaXNFWm5BVQ?oc=5",
-    "https://www.elmundo.es/espana/2026/12/22/6b2a38c5fdddffab2f8b459d.html"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "La Diputación Permanente aprueba la subida de las pensiones - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOUdBS183S2ZtTV9aWGV5aFlDMUVyV2NvUnNCczREMUpqTTZwTkEzVUtQSDRfam1UVXlYdy1aX094aXRTVFVGeDY1dFZBUDRtbjlSZ2xzTGZBRDdhanpNeGFqWjRaZWVWUEVsa3RYWkZ3eG05RFBuaEh3Q1VKanNsOXNheHluckR5VEl4VXZJWjN4OGtwd1d1V2lSX2FobEU1NHhtYjR2THgyeUZ4TVFDSXpCM2o4WXJnVV9GSmdqV3I0aGhza0Z3MXBtQUdoaXNFWm5BVQ?oc=5",
-     "vremya": "2026-12-22T14:06Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La Diputación Permanente convalida la subida de las pensiones con apoyo del PP en una sesión de ajuste de cuentas entre vencedores y vencidos",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a38c5fdddffab2f8b459d.html",
-     "vremya": "2026-12-22T14:10Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los diputados que no repiten escaño podrán quedarse con el iPad del Congreso por 550 euros y el iPhone, por 190",
+   "tema": "Los diputados que no repiten escaño podrán quedarse con el iPad del Congreso por 550 euros y el iPhone por 190 euros",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -220,12 +191,19 @@
    "pervoe": "2026-12-22T19:27Z",
    "poslednee": "2026-12-22T19:27Z",
    "ssylki": [
+    "https://www.20minutos.es/nacional/los-diputados-que-no-repiten-escano-podran-quedarse-con-ipad-congreso-por-550-euros-iphone-por-190-euros_7076902_0.html",
     "https://www.20minutos.es/nacional/los-diputados-que-no-repiten-escano-podran-quedarse-con-ipad-congreso-por-550-euros-iphone-por-190-euros_7076902_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "Los diputados que no repiten escaño podrán quedarse con el iPad del Congreso por 550 euros y el iPhone, por 190",
+     "ssylka": "https://www.20minutos.es/nacional/los-diputados-que-no-repiten-escano-podran-quedarse-con-ipad-congreso-por-550-euros-iphone-por-190-euros_7076902_0.html",
+     "vremya": "2026-12-22T19:27Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Los diputados que no repiten escaño podrán quedarse con el iPad del Congreso por 550 euros y el iPhone por 190 euros",
      "ssylka": "https://www.20minutos.es/nacional/los-diputados-que-no-repiten-escano-podran-quedarse-con-ipad-congreso-por-550-euros-iphone-por-190-euros_7076902_0.html",
      "vremya": "2026-12-22T19:27Z"
     }
@@ -248,6 +226,26 @@
      "zagolovok": "Lotería de Navidad 2026: ¿cuánto dinero del premio se queda Hacienda? - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUDAzMVRYb005UURTS3hITmd4Zm9TeS1iWWlBYXY2YTUtaWhIQjJ5U1hodktCN2VpLVpoMXlSaGkteUFiZFFER0pYYkxMTGhXQ3FMTHNISnFnZmtyNjJzbzJYZll2ajhDMTZGMDZjV2RsNC1XbzFONmM4ZGp5VTUtY09XWklqVVdyNzNPeUg0d2x2N2h0c0hhQmR3?oc=5",
      "vremya": "2026-12-22T19:06Z"
+    }
+   ]
+  },
+  {
+   "tema": "Comprobar Bonoloto: resultados de hoy, martes 22 de diciembre de 2026",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-22T19:00Z",
+   "poslednee": "2026-12-22T19:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-martes-22-diciembre-2026_7076899_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Comprobar Bonoloto: resultados de hoy, martes 22 de diciembre de 2026",
+     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-martes-22-diciembre-2026_7076899_0.html",
+     "vremya": "2026-12-22T19:00Z"
     }
    ]
   },
@@ -549,26 +547,6 @@
      "zagolovok": "El Congreso acuerda prorrogar en 2027 los descuentos para el transporte público pero con cláusula de revisión a mitad de año",
      "ssylka": "https://www.20minutos.es/nacional/congreso-acuerda-prorrogar-2027-los-descuentos-para-transporte-publico-pero-con-clausula-revision-mitad-ano_7076739_0.html",
      "vremya": "2026-12-22T14:15Z"
-    }
-   ]
-  },
-  {
-   "tema": "Abascal da por \"hecha\" la investidura de Feijóo, pero no sabe \"cuál será la posición de Vox después\" - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-22T13:47Z",
-   "poslednee": "2026-12-22T13:47Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnNvZnNMVkJiUmVvaVFtcFBMVGFRMUZOVXprME5QSDFpMFJWb1V0VVlKeEZqUTBnaUFVWmlvYVpaZGtrWFBRMFluaWZWUlMwX2FpWE41c3BVSHhWckI2YlZoRGFNZVVXemZBU2NCdzdPSGtRbzNtc3U4WjF3Vmk2T1B6NWh1MXhPdG5yWkpqNnFSOEY5Ql9CU0I4RFpMYWp6a0E?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Abascal da por \"hecha\" la investidura de Feijóo, pero no sabe \"cuál será la posición de Vox después\" - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnNvZnNMVkJiUmVvaVFtcFBMVGFRMUZOVXprME5QSDFpMFJWb1V0VVlKeEZqUTBnaUFVWmlvYVpaZGtrWFBRMFluaWZWUlMwX2FpWE41c3BVSHhWckI2YlZoRGFNZVVXemZBU2NCdzdPSGtRbzNtc3U4WjF3Vmk2T1B6NWh1MXhPdG5yWkpqNnFSOEY5Ql9CU0I4RFpMYWp6a0E?oc=5",
-     "vremya": "2026-12-22T13:47Z"
     }
    ]
   }
