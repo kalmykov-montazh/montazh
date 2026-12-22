@@ -89,6 +89,7 @@ import difflib
 def nrm(w): return re.sub(r'[^а-яёa-z0-9]','',w.lower().replace('ё','е'))
 import os
 OW=[x for x in wc(f'{d}/osn_wc2.json' if os.path.exists(f'{d}/osn_wc2.json') else f'{d}/osn_wc.json') if nrm(x['w'])]
+if IN.get('ow') and len(body)==1: OW=[{'w':w,'s':body[0][0]+s_,'e':body[0][0]+e_} for w,s_,e_ in IN['ow']]; print('время слов: точное из описания',len(OW))  # ow — [слово, начало, конец] от начала тела, по GigaAM с готового ролика (22.12.2026): субтитры точно по голосу
 out=[]; hw=[] if NH else IN['hook_text'].split(); tot=sum(len(w)+1 for w in hw); t=0.05; span=HD-0.15
 for w_ in hw:
     dd=span*(len(w_)+1)/tot; out.append({'w':w_,'s':round(t,2),'e':round(t+dd,2),'hook':1}); t+=dd
