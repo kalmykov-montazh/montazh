@@ -372,15 +372,19 @@ def main():
                 if '@@' in k:
                     t_ans = float(k.split('@@')[1]); st_ = 1 if t < t_ans else 99; key_ = key_ + (st_,)
                     if st_ == 99: pop = 1 + (t - t_ans) / 0.24
+                bs_ = kartochki.beg_spec(k, st_) if kartochki.is_card(k) else None; pr_ = 1.0
+                if bs_:  # бегущая цифра (22.12.2026): число накручивается, пока карточка въезжает справа
+                    t_b = float(k.split('@@')[1]) if '@@' in k and st_ == 99 else a_ev - 0.25
+                    pr_ = min(1.0, max(0.0, round((t - t_b) / kartochki.BEG_T * 60) / 60)); key_ = key_ + (pr_,)
                 if key_ not in sub_cache:
                     ang = [3, -3, 2.5, -2.5][key_[2] % 4]
                     e_ = CFG["broll"][key_[2]]; okb = okno(e_[0], e_[1])
                     if okb:  # окошко с лицом на своём месте: карточка его не задевает
-                        pc, x_, y_ = pod_oknom(kartochki.make(k, st_) if kartochki.is_card(k) else photo_card(_do43(imgs_raw[k]), 760, ang), okb); print('карточка у окошка', pc.size, (x_, y_))
+                        pc, x_, y_ = pod_oknom(kartochki.make(k, st_, pr_) if kartochki.is_card(k) else photo_card(_do43(imgs_raw[k]), 760, ang), okb); print('карточка у окошка', pc.size, (x_, y_))
                     elif kartochki.is_card(k):  # карточка-цифра, срок, столбики, список
-                        q_ = kartochki.place(k, int(FB[1] - FB[3] * 0.42) if FB else 520, step=st_)
+                        q_ = kartochki.place(k, int(FB[1] - FB[3] * 0.42) if FB else 520, step=st_, p=pr_)
                         if FB and FB[2] < 300 and not 0.33 < (FB[0] + FB[2] / 2) / W < 0.64:  # лицо в маленьком окошке: карточка во всю величину под окошком (18.12.2026)
-                            im_ = kartochki.make(k, st_); im_ = im_.resize((int(im_.width * min(1, 1000 / im_.width)), int(im_.height * min(1, 1000 / im_.width)))); q_ = (im_, (W - im_.width) // 2, int(FB[1] + FB[3] * 1.95))
+                            im_ = kartochki.make(k, st_, pr_); im_ = im_.resize((int(im_.width * min(1, 1000 / im_.width)), int(im_.height * min(1, 1000 / im_.width)))); q_ = (im_, (W - im_.width) // 2, int(FB[1] + FB[3] * 1.95))
                         if q_ is None: print('карточка: места нет, пропуск', k); q_ = (None, 0, 0)
                         pc, x_, y_ = q_
                     else: pc, x_, y_ = place_card(imgs_raw[k], ang, key_[2], FB)
@@ -393,7 +397,8 @@ def main():
                 if abs(z_ - 1) > 0.004 and L_[1].shape[0] > 10:
                     h_, w_ = L_[1].shape[:2]; nw, nh = int(round(w_ * z_)), int(round(h_ * z_))
                     L_ = tuple(cv2.resize(q, (nw, nh), interpolation=cv2.INTER_LINEAR).reshape(nh, nw, -1) for q in L_); x_ += (w_ - nw) // 2; y_ += (h_ - nh) // 2
-                blit(fr, L_, x_, int(y_ + 30 * (1 - sc_in)), al)
+                if bs_ and not ('@@' in k and st_ == 99): x_ += int(900 * (1 - min(1, max(0, (t - a_ev + 0.25) / 0.45))) ** 4)
+                blit(fr, L_, x_, int(y_ + (0 if bs_ else 30 * (1 - sc_in))), al)
         # окошко сайта
         sa, sb = S["t"], S["t"] + S["dur"]
         in_sait = sa <= t <= sb

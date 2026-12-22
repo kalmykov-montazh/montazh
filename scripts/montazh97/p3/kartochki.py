@@ -8,15 +8,18 @@
 #      только там, где штраф или сумма, и не больше раза за ролик. step=1 — вопрос, иначе ответ
 # make('png:k06_vs')   ГОТОВАЯ КАРТОЧКА МУС, чёрная с золотом (с 19.12.2026 главный вид), файл bank/<имя>.png; полный путь тоже можно
 # make('vopros:png=p01_v=>png=p01_o=>500')   вопрос и ответ двумя картинками Мус, открывается на слове «500»
+# make('beg:до 10 000 €|налог за год')   БЕГУЩАЯ ЦИФРА (Евгений 22.12.2026, рисует CLAUDE, у Мус не заказывать): всё с цифрами — суммы, проценты, сроки, температура.
+#      число накручивается, пока карточка въезжает справа; процент до 100 ещё и с кольцом; третье поле red — красная цифра (штраф). pr — ход 0…1
+#      вопрос с ответом: vopros:beg=??? €|какой штраф?=>beg=до 500 €|если не сообщили|red=>500
 # step (1,2,3…) — сколько точек/строк уже показано; без него показано всё. Проба: python3 kartochki.py 'num:…' out.png
-import os,sys
+import os,sys,re,math
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 for _R in ('/home/claude/repo/fonts/','/home/claude/montazh/fonts/',os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../../fonts/')):
     if os.path.exists(_R+'montserrat-900.ttf'): break
 M9,M8=_R+'montserrat-900.ttf',_R+'montserrat-800.ttf'
 NAVY,RED,GRN,GRY,TXT=(22,42,84),(206,44,46),(30,140,78),(140,140,150),(60,60,72)
 COL={'red':RED,'green':GRN,'gray':GRY,'navy':NAVY,'':NAVY}
-TYPES=('num','srok','vs','bars','list','vopros','png'); S=2
+TYPES=('num','srok','vs','bars','list','vopros','png','beg'); S=2
 is_card=lambda k: ':' in k and k.split(':',1)[0] in TYPES
 def _F(s,p): return ImageFont.truetype(p,int(s))
 def _card(w,h):
@@ -30,7 +33,46 @@ def _fin(im,pad=34):
 BANK=['','/home/claude/bank/','/home/claude/nz/foto/','/home/claude/nz/karty/']
 def _png(n,w=880):
     f=next(b+n+e for b in BANK for e in ('','.png') if os.path.isfile(b+n+e)); i=Image.open(f).convert('RGBA'); i=i.resize((w*S,round(i.height*w*S/i.width)),Image.LANCZOS); return _fin(i)
+BEG_T=1.15  # секунд бежит цифра
+_NUM=re.compile(r'\d+(?:[ \u00a0]\d{3})+(?:,\d+)?|\d+(?:[.,]\d+)?')
+def beg_spec(spec,step=99):
+    spec=spec.split('@@')[0]
+    if spec.startswith('vopros:'): spec=spec[7:].split('=>')[0 if step==1 else 1].replace('beg=','beg:',1)
+    return spec if spec.startswith('beg:') else None
+def beg_text(a,pr):
+    e=1-(1-max(0.0,min(1.0,pr)))**3
+    def f(m):
+        q=m.group(0); v=float(re.sub('[ \u00a0]','',q).replace(',','.')); nd=len(re.split('[.,]',q)[1]) if re.search('[.,]',q) else 0
+        z=v-15 if (1900<=v<=2100 and nd==0 and ' ' not in q) else 0.0
+        if pr>=1: return q
+        x=z+(v-z)*e; r=f'{x:.{nd}f}'.replace('.',',') if nd else str(int(x))
+        if v>=1000 and ' ' in q and len(r)>3: r=r[:-3]+' '+r[-3:]
+        return r
+    return _NUM.sub(f,a)
+def beg(spec,pr=1.0):
+    A=spec[4:].split('|'); a,b=A[0],A[1] if len(A)>1 else ''; red=len(A)>2 and A[2]=='red'
+    m=re.search(r'(\d+(?:,\d+)?) ?%',a); ring=bool(m) and float(m.group(1).replace(',','.'))<=100
+    W0,H0=880,(300 if b else 220); im=Image.new('RGBA',(W0*S,H0*S),(0,0,0,0)); d=ImageDraw.Draw(im)
+    g=Image.linear_gradient('L').resize((W0*S,H0*S)); bg=Image.composite(Image.new('RGBA',g.size,(8,8,10,255)),Image.new('RGBA',g.size,(34,30,24,255)),g)
+    mk=Image.new('L',im.size,0); ImageDraw.Draw(mk).rounded_rectangle((0,0,W0*S-1,H0*S-1),30*S,fill=255); im.paste(bg,(0,0),mk)
+    d.rounded_rectangle((3*S,3*S,W0*S-1-3*S,H0*S-1-3*S),28*S,outline=(214,170,84,255),width=5*S)
+    x0=250 if ring else 0; cx=(W0+x0)/2-(10 if ring else 0); mx=W0-x0-70; t=beg_text(a,pr)
+    if ring:
+        e=1-(1-max(0.0,min(1.0,pr)))**3; bx=[46*S,(H0/2-92)*S,230*S,(H0/2+92)*S]; d.arc(bx,0,360,fill=(70,62,48,255),width=24*S)
+        d.arc(bx,-90,-90+360*float(m.group(1).replace(',','.'))/100*e,fill=((226,62,54) if red else (240,196,92))+(255,),width=24*S)
+    s=150
+    cw=lambda f:max(f.getlength(c) for c in '0123456789')
+    L=lambda q,f:sum(cw(f) if c.isdigit() else f.getlength(c) for c in q)
+    while L(a,_F(s*S,M9))/S>mx: s-=2
+    f=_F(s*S,M9); y=(H0*.40 if b else H0*.5)*S; x=cx*S-L(t,f)/2; tm=Image.new('L',im.size,0); dt=ImageDraw.Draw(tm)
+    for c in t:
+        w=cw(f) if c.isdigit() else f.getlength(c); dt.text((x+w/2,y),c,font=f,fill=255,anchor='ms' if False else 'mm') if c.isdigit() else dt.text((x,y),c,font=f,fill=255,anchor='lm'); x+=w
+    c1,c2=((255,120,104),(206,34,34)) if red else ((255,232,160),(214,160,58)); gr=Image.linear_gradient('L').resize(im.size)
+    im.paste(Image.composite(Image.new('RGBA',im.size,c2+(255,)),Image.new('RGBA',im.size,c1+(255,)),gr),(0,0),tm)
+    if b: _t(ImageDraw.Draw(im),cx,H0*.79,b,60,(255,255,255),M8,mx=mx)
+    return _fin(im)
 def make(spec,step=99,p=1.0):
+    if beg_spec(spec,step): return beg(beg_spec(spec,step),p)
     spec=spec.split('@@')[0]
     if spec.startswith('vopros:'): q=spec[7:].split('=>')[0 if step==1 else 1]; spec='png:'+q[4:] if q.startswith('png=') else 'num:'+q
     if spec.startswith('png:'): return _png(spec[4:])

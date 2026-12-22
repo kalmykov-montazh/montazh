@@ -40,7 +40,7 @@ if 'шапк' in rezy.tr(f'{v}/end.wav',es[0],es[1]).lower():
     for _t in _c:
         if 'сайт' in rezy.tr(f'{v}/end.wav',es[0],_t).lower():
             es[1]=round(min([x for x in _c if _t<=x<=_t+.6],key=lambda x:sm[int(x*100)]),2); print('концовка: убрал лишнюю фразу, рез',es[1]); break
-J={'hook_text':s['hook'],'texts':[s['text']],'hook_title':s['title'],'hook_sub':s['sub'],'key':s['key'],'images':sorted(set(s['hi']+[x[1] for x in s['br'] if x[1].split(':')[0] not in('num','srok','vs','bars','list','vopros','png')])),'hook_imgs':s['hi'],'broll':s['br'],'sait':s['end'][1],'end':s['end']+['Ссылка в шапке профиля'],'hook_seg':hs,'end_seg':es,'sait_img':f"plashki/{s['pl']}.png",'end_gap':0.3}
+J={'hook_text':s['hook'],'texts':[s['text']],'hook_title':s['title'],'hook_sub':s['sub'],'key':s['key'],'images':sorted(set(s['hi']+[x[1] for x in s['br'] if x[1].split(':')[0] not in('num','srok','vs','bars','list','vopros','png','beg')])),'hook_imgs':s['hi'],'broll':s['br'],'sait':s['end'][1],'end':s['end']+['Ссылка в шапке профиля'],'hook_seg':hs,'end_seg':es,'sait_img':f"plashki/{s['pl']}.png",'end_gap':0.3}
 for q in('sait_at','sait_dur','lut','end_pl'):
     if q in s: J[q]=s[q]
 if NH: J['nohook']=1; J['hook_seg']=[0.0,0.0]; J['hook_text']=''

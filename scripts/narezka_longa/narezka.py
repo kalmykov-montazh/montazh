@@ -272,9 +272,11 @@ def main():
         elif kind=='mes': n=max(1,min(5,1+int((t-a)/0.42))); k=(kind,n); mk=lambda:c_mes(n)
         elif kind=='kart':  # ('kart', spec, (кусок,слово) второго шага, третьего…)
             n=1+sum(t>=pt(P,r)-0.05 for r in args[1:]) if len(args)>1 else 99; k=(kind,args[0],n); mk=lambda:kartochki.make(args[0],n)
+            if kartochki.beg_spec(args[0]): pr=min(1.0,max(0.0,round((t-a+0.05)/kartochki.BEG_T*60)/60)); k=(kind,args[0],pr); mk=lambda:kartochki.make(args[0],99,pr)   # бегущая цифра, рисует Claude (22.12.2026)
         elif kind=='png': k=(kind,args[0]); mk=lambda:kartochki.make('png:'+args[0])   # карточка Мус
         elif kind=='vopros':  # ('vopros', spec вопроса, spec ответа, (кусок,слово) ответа): «??? €» открывается суммой
             o=t>=pt(P,args[2])-0.05; k=(kind,args[int(o)]); mk=lambda:kartochki.make(args[int(o)])
+            if kartochki.beg_spec(args[int(o)]): pr=min(1.0,max(0.0,round((t-(pt(P,args[2])-0.05 if o else a-0.05))/kartochki.BEG_T*60)/60)); k=(kind,args[int(o)],pr); mk=lambda:kartochki.make(args[int(o)],99,pr)
         if k not in cache: cache[k]=rgba(mk())
         return cache[k]
     logo=Image.open('/home/claude/p3/kg_big.png').convert('RGBA'); LS=rgba(logo.resize((84,84),Image.LANCZOS)); TL=rgba(title(*C['title'])); tt=pt(P,C['title_end']); tt=min([tt]+[e[0]-0.32 for e in EV if e[0]>0.8])   # заголовок уходит до первой карточки
@@ -298,7 +300,7 @@ def main():
                     v=(t-pt(P,ar[2])+0.05)/0.24
                     if 0<=v<1: sc=1+0.10*math.sin(math.pi*v)
                 if abs(sc-1)>0.004: L=tuple(cv2.resize(z_,None,fx=sc,fy=sc,interpolation=cv2.INTER_LINEAR).reshape(int(round(z_.shape[0]*sc)),int(round(z_.shape[1]*sc)),-1) for z_ in L)
-                lw,lh=L[1].shape[1],L[1].shape[0]; cy=40+(C['room']-40)//2; blit(fr,L,(W-lw)//2-(0 if lw<800 else 44 if lw<960 else 50),int(cy-lh/2+24*(1-al)),al)
+                lw,lh=L[1].shape[1],L[1].shape[0]; cy=40+(C['room']-40)//2; dx=int(900*(1-min(1,(t-a+0.05)/0.45))**4) if ar and isinstance(ar[0],str) and kartochki.beg_spec(ar[0]) else 0; blit(fr,L,dx+(W-lw)//2-(0 if lw<800 else 44 if lw<960 else 50),int(cy-lh/2+24*(1-al)),al)
         if t_pl-0.05<=t<t_pe: al=ez(min((t-t_pl+0.05)/0.25,(t_pe-t)/0.2)); busy=True; blit(fr,PL,(W-PL[1].shape[1])//2,int(48-(PL[1].shape[0]+60)*(1-ez((t-t_pl+0.05)/0.32))**3),min(1,al*3))
         if not busy: blit(fr,LS,W-84-28,50)
         for i,(s0,e0,ph) in enumerate(SUB):   # «микс»: слова по одному, шрифты чередуются
