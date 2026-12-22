@@ -350,7 +350,7 @@ def main():
     BR = min(2900, int(22.5 * 8192 / T_TOTAL - 170))
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                             "-i", CFG["audio"], "-filter_complex", f"[1:a]apad=whole_dur={T_TOTAL}[a]", "-map", "0:v", "-map", "[a]",
-                            "-c:v", "libx264", "-preset", "fast", "-b:v", f"{BR}k", "-maxrate", f"{BR*12//10}k", "-bufsize", "6000k", "-pix_fmt", "yuv420p",
+                            "-vf", "deband=1thr=0.03:2thr=0.03:3thr=0.03:range=24:blur=1,noise=alls=3:allf=t,format=yuv420p", "-c:v", "libx264", "-preset", "fast", "-crf", "18", "-maxrate", "10000k", "-bufsize", "20000k", "-x264-params", "aq-mode=3", "-pix_fmt", "yuv420p",  # 22.12.2026: вернул качество старого монтажа (было 2,9 Мбит/с, кожа размазывалась) и зерно от «радуги» на стене
                             "-c:a", "aac", "-b:a", "192k", "-t", str(T_TOTAL), "-movflags", "+faststart", CFG["out"]], stdin=subprocess.PIPE)
     last_body = None
     OBL = cv2.resize(cv2.imread(CFG["oblozhka"]), (W, H), interpolation=cv2.INTER_AREA)
