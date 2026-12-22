@@ -118,7 +118,7 @@ All the big rental companies are at the airport. You can compare them in one sea
 ## Before you land: internet, tickets, luggage
 
 - **Mobile data.** To book a taxi, check the Aerobús stop or show your ticket you need internet from the moment you land. An eSIM installed at home starts working at the gate — for example [Airalo](https://kalmykovgroup.com/go/tp/airalo/9SV4RThp) or [Yesim](https://kalmykovgroup.com/go/tp/yesim/P3EoaA79). Which one to choose — in our guide [Best eSIM for Spain](/en/guides/best-esim-for-spain)
-- **Sagrada Família, Park Güell and museums.** The popular sights sell out days ahead, especially in high season. Timed tickets are available on [Tiqets](https://kalmykovgroup.com/go/tp/tiqets/wzopqNYX) and tours and day trips on [Klook](https://kalmykovgroup.com/go/tp/klook/lyyMwM9o)
+- **Sagrada Família, Park Güell and museums.** The popular sights sell out days ahead, especially in high season. Timed tickets are available on [Tiqets](https://kalmykovgroup.com/go/tp/tiqets/wzopqNYX) and tours and day trips on [Klook](https://kalmykovgroup.com/go/tp/klook/lyyMwM9o). Thinking about a city pass? We did the sums in [Barcelona in 3 days: is the Go City pass worth it?](/en/guides/barcelona-city-pass-3-days-worth-it)
 - **Luggage.** If you arrive before check-in time or leave after check-out, you can store bags near your hotel with [Radical Storage](https://kalmykovgroup.com/go/tp/radicalstorage/pXSE2KQv) instead of carrying them around
 
 ## Flight delayed or cancelled?
