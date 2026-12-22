@@ -158,3 +158,5 @@
 2026-12-21 | https://kalmykovgroup.com/es/guias/cambiar-titular-luz-piso-alquiler | 
 2026-12-21 | https://kalmykovgroup.com/polezno/arraigo-dlya-ukraintsev-posle-vremennoy-zashchity | 21.12 запрошено
 2026-12-21 | https://kalmykovgroup.com/polezno/ua/arraigo-dlya-ukraintsev-posle-vremennoy-zashchity | 21.12 запрошено
+2026-12-22 | https://kalmykovgroup.com/en/guides/spain-strikes-calendar | 
+2026-12-22 | https://kalmykovgroup.com/es/guias/huelgas-espana-calendario | 
