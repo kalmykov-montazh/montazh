@@ -16,7 +16,8 @@ if not(os.path.exists(f'{v}/words_final.json') and len(json.load(open(f'{v}/word
 k=L[L.rfind('| конц'):].split('\n')[0] if '| конц' in L else ''   # что сказано в записи концовки
 if 'профил' in k.lower():
     z=L[L.rfind('последнее:'):].split('\n')[0] if 'последнее:' in L else ''
-    if 'профил' not in z.lower(): bad.append('концовка срезана: в записи «в шапке профиля» есть, в ролике нет')
+    # маленькая распознавалка иногда слышит «прошли» вместо «профиля»
+    if not re.search(r'профил|шапк\w* пр\w+',z.lower()): bad.append('концовка срезана: в записи «в шапке профиля» есть, в ролике нет')
 f=f'{v}/final.mp4'
 if os.path.exists(f):
     import cv2,numpy as np
