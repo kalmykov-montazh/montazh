@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-22T10:56Z",
+ "obnovleno": "2026-12-22T11:16Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 7 подходящих из 25 свежих",
-  "RTVE: 1 подходящих из 92 свежих",
-  "El País: 3 подходящих из 9 свежих",
-  "El Mundo: 0 подходящих из 7 свежих",
+  "RTVE: 1 подходящих из 98 свежих",
+  "El País: 3 подходящих из 17 свежих",
+  "El Mundo: 3 подходящих из 9 свежих",
   "20minutos: 6 подходящих из 62 свежих",
-  "Europa Press: 5 подходящих из 10 свежих",
+  "Europa Press: 3 подходящих из 10 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
@@ -91,7 +91,7 @@
    ]
   },
   {
-   "tema": "El decreto de permisos laborales, en peligro tras anunciar el PNV que se abstendrá - EFE - Agencia de noticias",
+   "tema": "La abstención del PNV pone en peligro el decreto que amplía los permisos laborales por fallecimiento, nacimiento y cuidado",
    "izdaniy": 5,
    "izdaniya": [
     "20minutos",
@@ -101,7 +101,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-22T09:00Z",
-   "poslednee": "2026-12-22T10:07Z",
+   "poslednee": "2026-12-22T10:47Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-bng-adelante-andalucia-constituiran-propio-grupo-congreso-toda-legislatura-20261222100023.html",
     "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
@@ -109,7 +109,8 @@
     "https://www.20minutos.es/nacional/adelante-andalucia-bng-constituyen-un-grupo-parlamentario-conjunto-congreso_7076546_0.html",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLTRtX2hXUGM1a3poUURxajRadFp3aGJka2lEdnVSOVFQcno1TjFxOUpaN3Q1aE5RQWhyWVBQTk82LXo0OXBkbXBUTHUzX2pibzRRUEtwckMwcjNBeHliY1dnYy1TNjkxbHAzWGxUZkVTVTFTMHEzSE1XTHVkMmxnX0pUVDdELXU0X2lXdjl5MA?oc=5",
     "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5"
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/abstencion-pnv-pone-peligro-decreto-que-amplia-los-permisos-laborales-por-fallecimiento-nacimiento-cuidado_7076607_0.html"
    ],
    "zametki": [
     {
@@ -153,21 +154,31 @@
      "zagolovok": "El decreto de permisos laborales, en peligro tras anunciar el PNV que se abstendrá - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
      "vremya": "2026-12-22T10:07Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "La abstención del PNV pone en peligro el decreto que amplía los permisos laborales por fallecimiento, nacimiento y cuidado",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/abstencion-pnv-pone-peligro-decreto-que-amplia-los-permisos-laborales-por-fallecimiento-nacimiento-cuidado_7076607_0.html",
+     "vremya": "2026-12-22T10:47Z"
     }
    ]
   },
   {
-   "tema": "Condenan a 24 años al novio de Dana Leonte por su desaparición y asesinato",
-   "izdaniy": 2,
+   "tema": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo",
+   "izdaniy": 4,
    "izdaniya": [
     "20minutos",
-    "EFE"
+    "EFE",
+    "El Mundo",
+    "RTVE"
    ],
    "pervoe": "2026-12-22T10:00Z",
-   "poslednee": "2026-12-22T10:38Z",
+   "poslednee": "2026-12-22T11:10Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnVhT1c1SWxHckUwTlliS1VKbmF3dnZMRjhaREYwWldmRzkyclZnTU9zczR1dFFRSXV3NFVMY0ZCX09KV1Y3OS1paUNHZ1hNZzl4ZExrUURfUWhIbmxETmhHRHcwTFdvM2p6UHNKcUM0Z0xGWmJmbXBTYmJQM2VTODVDZk54dGFWYUZYY0MyMjF4NVhtZ2QzMkJ2a0dSZEtxMmZpN1pTaExZNDdzSEYwMDNaMDhTU2htYzBGcWhhN0F2QVZ4?oc=5",
-    "https://www.20minutos.es/andalucia/malaga/condenan-24-anos-medio-carcel-novio-dana-leonte-por-su-desaparicion-asesinato_7076615_0.html"
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVk1NWUVwUE4wanRvMjRKSjJlSDBkT3BPLWlmS2JxSGxtZXduY25FLTYyR19pdlFYNmJoWmotS1ljQ09vbnRiQndRMF9YamNTSWhUdlExVVdOaWJyRWdZWHhiajd1aTAwZjJ1T3hFLXlxdUpyREttY1RPemFFa21MS3E2R3hVZDE1c3N0Ni14VVMtaWs?oc=5",
+    "https://www.20minutos.es/andalucia/malaga/condenan-24-anos-medio-carcel-novio-dana-leonte-por-su-desaparicion-asesinato_7076615_0.html",
+    "https://www.elmundo.es/andalucia/2026/12/22/6b2a4c3b21efa08f528b45b3.html"
    ],
    "zametki": [
     {
@@ -177,10 +188,78 @@
      "vremya": "2026-12-22T10:00Z"
     },
     {
+     "izd": "RTVE",
+     "zagolovok": "Condenado a 24 años de cárcel al novio de Dana Leonte por asesinarla y ocultar su cuerpo - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVk1NWUVwUE4wanRvMjRKSjJlSDBkT3BPLWlmS2JxSGxtZXduY25FLTYyR19pdlFYNmJoWmotS1ljQ09vbnRiQndRMF9YamNTSWhUdlExVVdOaWJyRWdZWHhiajd1aTAwZjJ1T3hFLXlxdUpyREttY1RPemFFa21MS3E2R3hVZDE1c3N0Ni14VVMtaWs?oc=5",
+     "vremya": "2026-12-22T10:37Z"
+    },
+    {
      "izd": "20minutos",
      "zagolovok": "Condenan a 24 años al novio de Dana Leonte por su desaparición y asesinato",
      "ssylka": "https://www.20minutos.es/andalucia/malaga/condenan-24-anos-medio-carcel-novio-dana-leonte-por-su-desaparicion-asesinato_7076615_0.html",
      "vremya": "2026-12-22T10:38Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo",
+     "ssylka": "https://www.elmundo.es/andalucia/2026/12/22/6b2a4c3b21efa08f528b45b3.html",
+     "vremya": "2026-12-22T11:10Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno concede la máxima distinción jurídica a Marlaska... por sus años en el CGPJ, donde entró a propuesta del PP",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-22T09:54Z",
+   "poslednee": "2026-12-22T10:54Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-gobierno-concede-marlaska-gran-cruz-orden-san-raimundo-penafort-maxima-distincion-juridica-20261222105439.html",
+    "https://www.elmundo.es/espana/2026/12/22/6b2a5179e9cf4a78298b4571.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno concede a Marlaska la Gran Cruz de la Orden de San Raimundo de Peñafort, máxima distinción jurídica",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-concede-marlaska-gran-cruz-orden-san-raimundo-penafort-maxima-distincion-juridica-20261222105439.html",
+     "vremya": "2026-12-22T09:54Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Gobierno concede la máxima distinción jurídica a Marlaska... por sus años en el CGPJ, donde entró a propuesta del PP",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a5179e9cf4a78298b4571.html",
+     "vremya": "2026-12-22T10:54Z"
+    }
+   ]
+  },
+  {
+   "tema": "Largas colas en la segunda jornada de huelga en El Prat: “He venido con más de cinco horas de antelación”",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "El País"
+   ],
+   "pervoe": "2026-12-22T09:44Z",
+   "poslednee": "2026-12-22T10:48Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbXJfaXlkYWRTMWpYSE1wbjZTXzVuVlJod21LbnFLVUd5dDdWUFljdTAxN2pKajlOeUdjazdjUU9JUG04dGJJV05HdEVTV2kwWTBITW1MeWx0eE9LM0ZNUGN6ZmVMNFVDOUtMWHc5RUdHemJlT3pSQjRZc0J6bFk2NENWeDNyems2OGRYUlFXNk5rYjlDSlo1aTd3cnZqTy1OczlWRFFIanN3VzdJNlpsdDlCUTU1NWJMbjRsdFdTWDRYdw?oc=5",
+    "https://elpais.com/espana/catalunya/2026-12-22/largas-colas-en-la-segunda-jornada-de-huelga-en-el-prat-he-venido-con-mas-de-cinco-horas-de-antelacion.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La huelga de vigilantes sigue provocando colas en los controles del aeropuerto de El Prat - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbXJfaXlkYWRTMWpYSE1wbjZTXzVuVlJod21LbnFLVUd5dDdWUFljdTAxN2pKajlOeUdjazdjUU9JUG04dGJJV05HdEVTV2kwWTBITW1MeWx0eE9LM0ZNUGN6ZmVMNFVDOUtMWHc5RUdHemJlT3pSQjRZc0J6bFk2NENWeDNyems2OGRYUlFXNk5rYjlDSlo1aTd3cnZqTy1OczlWRFFIanN3VzdJNlpsdDlCUTU1NWJMbjRsdFdTWDRYdw?oc=5",
+     "vremya": "2026-12-22T09:44Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Largas colas en la segunda jornada de huelga en El Prat: “He venido con más de cinco horas de antelación”",
+     "ssylka": "https://elpais.com/espana/catalunya/2026-12-22/largas-colas-en-la-segunda-jornada-de-huelga-en-el-prat-he-venido-con-mas-de-cinco-horas-de-antelacion.html",
+     "vremya": "2026-12-22T10:48Z"
     }
    ]
   },
@@ -304,6 +383,26 @@
    ]
   },
   {
+   "tema": "Almeida aprueba sus últimos presupuestos antes de las elecciones de 2027",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-22T10:55Z",
+   "poslednee": "2026-12-22T10:55Z",
+   "ssylki": [
+    "https://elpais.com/espana/madrid/2026-12-22/almeida-aprueba-sus-ultimos-presupuestos-antes-de-las-elecciones-de-2027.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Almeida aprueba sus últimos presupuestos antes de las elecciones de 2027",
+     "ssylka": "https://elpais.com/espana/madrid/2026-12-22/almeida-aprueba-sus-ultimos-presupuestos-antes-de-las-elecciones-de-2027.html",
+     "vremya": "2026-12-22T10:55Z"
+    }
+   ]
+  },
+  {
    "tema": "Reunificar las deudas con la hipoteca y pagar hasta un 70 % menos - EFE Comunica",
    "izdaniy": 1,
    "izdaniya": [
@@ -371,26 +470,6 @@
    ]
   },
   {
-   "tema": "El Gobierno concede a Marlaska la Gran Cruz de la Orden de San Raimundo de Peñafort, máxima distinción jurídica",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-22T09:54Z",
-   "poslednee": "2026-12-22T09:54Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-gobierno-concede-marlaska-gran-cruz-orden-san-raimundo-penafort-maxima-distincion-juridica-20261222105439.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno concede a Marlaska la Gran Cruz de la Orden de San Raimundo de Peñafort, máxima distinción jurídica",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-concede-marlaska-gran-cruz-orden-san-raimundo-penafort-maxima-distincion-juridica-20261222105439.html",
-     "vremya": "2026-12-22T09:54Z"
-    }
-   ]
-  },
-  {
    "tema": "El Gobierno rechaza la solicitud de Treviño para someter a consulta su segregación de Burgos y anexión a Álava",
    "izdaniy": 1,
    "izdaniya": [
@@ -434,26 +513,6 @@
      "zagolovok": "Rufián destaca como un «acto de madurez» la entrada de ERC en la Mesa del Congreso - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5",
      "vremya": "2026-12-22T09:47Z"
-    }
-   ]
-  },
-  {
-   "tema": "La huelga de vigilantes sigue provocando colas en los controles del aeropuerto de El Prat - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-22T09:44Z",
-   "poslednee": "2026-12-22T09:44Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbXJfaXlkYWRTMWpYSE1wbjZTXzVuVlJod21LbnFLVUd5dDdWUFljdTAxN2pKajlOeUdjazdjUU9JUG04dGJJV05HdEVTV2kwWTBITW1MeWx0eE9LM0ZNUGN6ZmVMNFVDOUtMWHc5RUdHemJlT3pSQjRZc0J6bFk2NENWeDNyems2OGRYUlFXNk5rYjlDSlo1aTd3cnZqTy1OczlWRFFIanN3VzdJNlpsdDlCUTU1NWJMbjRsdFdTWDRYdw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La huelga de vigilantes sigue provocando colas en los controles del aeropuerto de El Prat - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbXJfaXlkYWRTMWpYSE1wbjZTXzVuVlJod21LbnFLVUd5dDdWUFljdTAxN2pKajlOeUdjazdjUU9JUG04dGJJV05HdEVTV2kwWTBITW1MeWx0eE9LM0ZNUGN6ZmVMNFVDOUtMWHc5RUdHemJlT3pSQjRZc0J6bFk2NENWeDNyems2OGRYUlFXNk5rYjlDSlo1aTd3cnZqTy1OczlWRFFIanN3VzdJNlpsdDlCUTU1NWJMbjRsdFdTWDRYdw?oc=5",
-     "vremya": "2026-12-22T09:44Z"
     }
    ]
   },
