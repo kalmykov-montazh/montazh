@@ -4,7 +4,7 @@ R='/mnt/user-data/uploads/Монтаж!/Брокер/Архив Google Фото/
 h=lambda x:hashlib.md5(x.encode()).hexdigest()
 code=''.join(open(f).read() for f in('fromraw.py',)); code2=''.join(open(f).read() for f in('stage1.py','stage2.py','kartochki.py','compose4.py','fin5.py','../job.py'))
 for n in sys.argv[1:]:
-    s=json.load(open('/home/claude/spec.json'))[n]; PS=s.get('parts') or [dict(raw=s['raw'],cuts=s['cuts'],cc=s.get('cc'))]; b=h(code+(json.dumps(PS) if s.get('parts') else json.dumps([s['raw'],s['cuts'],s.get('cc')]))); t=h(b+code2+json.dumps(s,ensure_ascii=False)+str(os.path.getmtime(f'/home/claude/covers/cover_{n}.png')))
+    s=json.load(open('/home/claude/spec.json'))[n]; PS=s.get('parts') or [dict(raw=s['raw'],cuts=s['cuts'],cc=s.get('cc'))]; b=h(code+(json.dumps(PS) if s.get('parts') else json.dumps([s['raw'],s['cuts'],s.get('cc'),s.get('grom')]))); t=h(b+code2+json.dumps(s,ensure_ascii=False)+str(os.path.getmtime(f'/home/claude/covers/cover_{n}.png')))
     rd=lambda f:open(f).read() if os.path.exists(f) else ''
     if rd(f'v{n}/gotovo.txt')==t: print(n,'уже готов',flush=True); continue
     e=dict(os.environ,PYTHONPATH='/home/claude/p2'); e.pop('CC',None)
@@ -14,6 +14,7 @@ for n in sys.argv[1:]:
         for i,q in enumerate(PS):  # тело из нескольких записей: parts=[{raw,cuts,cc},…]
             e.pop('CC',None)
             if q.get('cc'): e['CC']='1'
+            e['GROM']=json.dumps(q.get('grom') or s.get('grom') or [])
             o=f'o{n}.mp4' if len(PS)==1 else f'o{n}_{i}.mp4'; F.append(o)
             r=subprocess.run(['python3','fromraw.py',R+q['raw']+'.mp4',json.dumps(q['cuts']),o],env=e,capture_output=True,text=True); print(r.stdout[-200:],r.stderr[-300:],flush=True)
             if r.returncode: ok=0; print('СБОЙ тела',n,flush=True); break
