@@ -237,6 +237,27 @@ def load_img(p):
     im = cv2.imread(p); return cover(im)
 
 import kartochki
+def skrin_kadr(k, p):  # скрин сайта во весь кадр: песочный фон, тень, медленное приближение, золотая рамка на нужной строке (22.12.2026)
+    q = k[4:].split('|'); key = ('skr', q[0], k)
+    if key not in skrin_kadr.C:
+        im = cv2.imread(f'/home/claude/bank/skr/{q[0]}.png'); assert im is not None, q[0]
+        h, w = im.shape[:2]; z = min(1000 / w, 1080 / h); im = cv2.resize(im, (int(w * z), int(h * z)), interpolation=cv2.INTER_AREA if z < 1 else cv2.INTER_CUBIC); h, w = im.shape[:2]
+        if len(q) > 1 and q[1]:
+            a = [float(v) for v in q[1].split(',')]; cv2.rectangle(im, (int(a[0] * w), int(a[1] * h)), (int(a[2] * w), int(a[3] * h)), (40, 170, 235), 7, cv2.LINE_AA)
+        if h <= 335:  # низкий скрин: карточкой над головой, лицо остаётся в кадре
+            pil = Image.fromarray(cv2.cvtColor(im, cv2.COLOR_BGR2RGB)).convert('RGBA'); m = Image.new('L', (w * 2, h * 2), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, w * 2 - 1, h * 2 - 1), 44, fill=255); pil.putalpha(m.resize((w, h), Image.LANCZOS))
+            o = Image.new('RGBA', (W, h + 60), (0, 0, 0, 0)); d_ = ImageDraw.Draw(o); x0 = (W - w) // 2; d_.rounded_rectangle((x0 + 2, 22, x0 + w - 2, h + 40), 24, fill=(0, 0, 0, 130)); o = o.filter(ImageFilter.GaussianBlur(9)); o.alpha_composite(pil, (x0, 15)); ImageDraw.Draw(o).rounded_rectangle((x0, 15, x0 + w - 1, 15 + h - 1), 22, outline=(214, 170, 84, 255), width=5)
+            skrin_kadr.C[key] = ('polosa', rgba_from_pil(o), 330 - h // 2)
+        else:
+            bg = np.full((H, W, 3), (222, 236, 244), np.uint8); x, y = (W - w) // 2, 190 + (1080 - h) // 2
+            sh = np.zeros((H, W), np.uint8); cv2.rectangle(sh, (x + 6, y + 18), (x + w - 6, y + h + 18), 255, -1); sh = cv2.GaussianBlur(sh, (0, 0), 22)
+            bg = (bg * (1 - 0.32 * (sh[:, :, None] / 255))).astype(np.uint8)
+            m = Image.new('L', (w, h), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, w - 1, h - 1), 26, fill=255); m = np.array(m)[:, :, None] / 255
+            bg[y:y + h, x:x + w] = (bg[y:y + h, x:x + w] * (1 - m) + im * m).astype(np.uint8); skrin_kadr.C[key] = bg
+    if isinstance(skrin_kadr.C[key], tuple): return skrin_kadr.C[key]
+    s = 1.0 + 0.035 * p
+    return cv2.warpAffine(skrin_kadr.C[key], cv2.getRotationMatrix2D((W / 2, 730), 0, s), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+skrin_kadr.C = {}
 def main():
     words = json.load(open(CFG["words"]))
     import subs_mix
@@ -364,8 +385,13 @@ def main():
             fr = last_body.copy() if last_body is not None else np.zeros((H, W, 3), np.uint8)
             if t < T_BODY0 + 0.2 and fi > 0:
                 pass
-            br = broll_at(t, CFG["broll"])
-            if br:
+            br = broll_at(t, CFG["broll"]); SKR = [x for x in CFG["broll"] if x[2].startswith('skr:') and x[0] <= t <= x[1]]
+            if br and br[0].startswith('skr:'):
+                if SKR:
+                    a_, b_, k = SKR[-1]; kd = skrin_kadr(k, (t - a_) / max(0.1, b_ - a_)); q = min(1, (t - a_) / 0.12, (b_ - t) / 0.12 if not any(abs(x[0] - b_) < 0.1 for x in CFG["broll"] if x[2].startswith('skr:')) else 1)
+                    if isinstance(kd, tuple): q = max(0, min(1, (t - a_ + 0.1) / 0.22, (b_ - t) / 0.18)); blit(fr, kd[1], 0, int(kd[2] - 45 * (1 - q)), q)
+                    else: fr = kd if q >= 1 else cv2.addWeighted(fr, 1 - max(0, q), kd, max(0, q), 0)
+            elif br:
                 k, al, p = br
                 key_ = ('bc', k, CFG["broll"].index(next(x for x in CFG["broll"] if x[2] == k and x[0] - 0.3 <= t <= x[1] + 0.3)))
                 a_ev = CFG["broll"][key_[2]][0]; pop = (t - (a_ev - 0.25)) / 0.28; st_ = 99
@@ -407,7 +433,7 @@ def main():
             blit(fr, sait_l, (W - sait_l[1].shape[1]) // 2, int(SAIT_Y - 40 * (1 - al)), al)
         # логотип
         ok_ = okno(t) if OKN and T_BODY0 <= t < T_END0 else None
-        if t < T_END0 and not in_sait and not (ok_ and ok_[0] < 300) and not (FB is not None and FB[0] + FB[2] > W - 200 and FB[1] < 220):
+        if t < T_END0 and not in_sait and not (t >= T_BODY0 and SKR) and not (ok_ and ok_[0] < 300) and not (FB is not None and FB[0] + FB[2] > W - 200 and FB[1] < 220):
             blit(fr, logo_s, W - 96 - 44, 70)
         # субтитры «микс», как в основном монтаже
         if t < T_END0:

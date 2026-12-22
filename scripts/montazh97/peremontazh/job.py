@@ -10,6 +10,13 @@ NH=s.get('nohook')  # обычный ролик: свой живой хук с �
 if NH: shutil.copy(one(f"{H}/Концовки/КОНЦОВКА {s['ending']} *.mp4"),f'{v}/hook.mp4')
 else: shutil.copy(one(f"{H}/ХУК {n} *.mp4"),f'{v}/hook.mp4')
 shutil.copy(one(f"{H}/Концовки/КОНЦОВКА {s['ending']} *.mp4"),f'{v}/end.mp4')
+if s.get('end_raw'):  # концовка его же голосом из этой записи: [начало, конец] в секундах сырой, голос чистим, лица нет (22.12.2026)
+    a_,b_=s['end_raw']; R_='/mnt/user-data/uploads/Монтаж!/Брокер/Архив Google Фото/'+s['raw']+'.mp4'; os.remove(f'{v}/end.mp4')
+    sh('ffmpeg','-v','error','-y','-ss',str(max(0,a_-1)),'-to',str(b_+1),'-i',R_,'-vn','-ac','1','-ar','48000',f'{v}/er.wav')
+    sys.path.insert(0,'/home/claude/p3'); from shumodav import chistka
+    q_=chistka(f'{v}/er.wav',f'{v}/er_c.wav',12.0) or f'{v}/er.wav'
+    sh('ffmpeg','-v','error','-y','-ss',str(min(1,a_)),'-t',str(round(b_-a_,3)),'-i',q_,'-f','lavfi','-i','color=black:s=64x64:r=5','-shortest','-map','1:v','-map','0:a','-c:v','libx264','-c:a','aac','-b:a','256k',f'{v}/end.mp4')
+    if NH: shutil.copy(f'{v}/end.mp4',f'{v}/hook.mp4')
 for k in('hook','end'):
     os.chmod(f'{v}/{k}.mp4',0o644); sh('ffmpeg','-v','error','-y','-i',f'{v}/{k}.mp4','-vn','-ac','1','-ar','16000',f'{v}/{k}.wav')
 def ship(f,a):  # первый звук — тихий шипящий (С, Ш, Х): сдвигаем начало к нему, иначе «Снимаете» превращается в «нимаете» (18.12.2026)
@@ -23,7 +30,7 @@ d,a,b=sp(f'{v}/hook.wav'); a=ship(f'{v}/hook.wav',a); hs=[float(round(max(0,a-.0
 hs=s.get('hs',hs)  # точный рез хука из spec
 d,a,_=sp(f'{v}/end.wav'); a=ship(f'{v}/end.wav',a)
 sh('python3','/home/claude/words.py',f'{v}/end.wav')
-W=json.load(open(f'{v}/end_w.json')); ki=[i for i,x in enumerate(W) if x[0].lower().startswith('сайт')][-1]; k=W[ki]
+W=json.load(open(f'{v}/end_w.json')); ki=([i for i,x in enumerate(W) if x[0].lower().startswith('сайт')] or [len(W)-1])[-1]; k=W[ki]
 nx=W[ki+1][1]+.1 if ki+1<len(W) else k[2]+.4
 sm=np.convolve(d,np.ones(5)/5,'same'); i0=int((k[1]+.2)*100); i1=max(i0+5,min(len(d)-1,int(nx*100))); i=i0+int(np.argmin(sm[i0:i1]))
 es=[float(round(max(0,a-.06),2)),round(i/100,2)]
@@ -40,7 +47,8 @@ if 'шапк' in rezy.tr(f'{v}/end.wav',es[0],es[1]).lower():
     for _t in _c:
         if 'сайт' in rezy.tr(f'{v}/end.wav',es[0],_t).lower():
             es[1]=round(min([x for x in _c if _t<=x<=_t+.6],key=lambda x:sm[int(x*100)]),2); print('концовка: убрал лишнюю фразу, рез',es[1]); break
-J={'hook_text':s['hook'],'texts':[s['text']],'hook_title':s['title'],'hook_sub':s['sub'],'key':s['key'],'images':sorted(set(s['hi']+[x[1] for x in s['br'] if x[1].split(':')[0] not in('num','srok','vs','bars','list','vopros','png','beg')])),'hook_imgs':s['hi'],'broll':s['br'],'sait':s['end'][1],'end':s['end']+['Ссылка в шапке профиля'],'hook_seg':hs,'end_seg':es,'sait_img':f"plashki/{s['pl']}.png",'end_gap':0.3}
+if s.get('end_raw'): es=[0.0,round(s['end_raw'][1]-s['end_raw'][0]-.02,2)]
+J={'hook_text':s['hook'],'texts':[s['text']],'hook_title':s['title'],'hook_sub':s['sub'],'key':s['key'],'images':sorted(set(s['hi']+[x[1] for x in s['br'] if x[1].split(':')[0] not in('num','srok','vs','bars','list','vopros','png','beg','skr')])),'hook_imgs':s['hi'],'broll':s['br'],'sait':s['end'][1],'end':s['end']+['Ссылка в шапке профиля'],'hook_seg':hs,'end_seg':es,'sait_img':f"plashki/{s['pl']}.png",'end_gap':0.3}
 for q in('sait_at','sait_dur','lut','end_pl'):
     if q in s: J[q]=s[q]
 if NH: J['nohook']=1; J['hook_seg']=[0.0,0.0]; J['hook_text']=''
