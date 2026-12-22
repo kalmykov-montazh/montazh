@@ -61,7 +61,7 @@ jobs:
           git config user.email "gsc-robot@users.noreply.github.com"
           [ -f robot/gsc_status.csv ] || exit 0
           git add robot/gsc_status.csv robot/gsc_ne_vzyal.md
-          [ -f robot/gsc_mesyac.md ] && git add robot/gsc_mesyac.md
+          for f in robot/gsc_mesyac.md robot/gsc_dorabotka.md; do [ -f $f ] && git add $f; done
           git diff --cached --quiet && exit 0
           git commit -m "Google: что взял в индекс $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 7; done

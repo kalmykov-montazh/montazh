@@ -2,7 +2,8 @@
 """Отчёт по Google раз в месяц (решение Евгения 22.12.2026). Запускает .github/workflows/gsc-robot.yml каждый день,
 сам срабатывает с 4-го числа: прошлый месяц целиком, данные Google отстают на 2–3 дня. Отчёт уже есть — выходит.
 Пишет robot/gsc_mesyac.md (новый месяц сверху): сколько страниц взял Google, клики и показы по разделам, клики на денежные страницы,
-и «тормоза» с совещания 22.12. Итог Евгению отдаёт задача «Итог месяца — план 10 000 €», она читает этот файл.
+и «тормоза» с совещания 22.12. Итог Евгению отдаёт задача «Статьи на сайт» в первую субботу после 4-го числа.
+Заодно каждый день обновляет robot/gsc_dorabotka.md: какие старые статьи дорабатывать первыми (EN и ES, места 15–40, по показам).
 Проба за любой месяц: GSC_MESYAC=2026-12 python3 scripts/gsc_mesyac.py"""
 import csv, datetime, json, os, re, sys, urllib.error, urllib.parse, urllib.request
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'tools'))
@@ -41,7 +42,27 @@ def razbor(rows):
     return d, dn
 
 
+def dorabotka():
+    seg = datetime.date.today(); a, b = (seg - datetime.timedelta(days=30)).isoformat(), (seg - datetime.timedelta(days=2)).isoformat()
+    st = {}
+    for x in zapros(a, b, ('page', 'query')):
+        u, q = x['keys']; p = '/' + u[len(SITE):].split('#')[0]
+        if not re.match(r'/(en/guides|es/guias)/[a-z]', p): continue   # новости начинаются с даты, их не дорабатываем
+        c = st.setdefault(p, [0, 0.0, 0, []]); c[0] += x['impressions']; c[1] += x['position'] * x['impressions']; c[2] += x['clicks']; c[3].append((x['impressions'], x['position'], q))
+    rows = sorted(((p, c[0], c[1] / c[0], c[2], sorted(c[3], reverse=True)) for p, c in st.items() if c[0] >= 5), key=lambda r: -r[1])
+    def tab(rs): return ''.join(f'| {p} | {i} | {m:.0f} | {k} | {"; ".join(f"{q} ({int(n)}, место {w:.0f})" for n, w, q in qs[:5])} |\n' for p, i, m, k, qs in rs)
+    sh = '| Страница | Показы | Место | Клики | Запросы |\n|---|---|---|---|---|\n'
+    blizko = [r for r in rows if 15 <= r[2] <= 40]; pervye = [r for r in rows if r[2] < 15]; daleko = [r for r in rows if r[2] > 40]
+    open(os.path.join(ROOT, 'robot/gsc_dorabotka.md'), 'w', encoding='utf-8').write(
+        f'# Что дорабатывать на EN и ES — {b}, данные за 28 дней\n\nПишет робот scripts/gsc_mesyac.py, руками не править. Что уже сделано, смотреть в «Ближние запросы — журнал».\n\n'
+        f'## 1. Места 15–40, до первой страницы близко: брать первыми, сверху вниз\n{sh}{tab(blizko)}\n## 2. Места 1–14: поправить заголовок, если показы есть, а кликов нет\n{sh}{tab(pervye)}\n'
+        f'## 3. Дальше 40-го, но показов много: брать, когда первый список пуст\n{sh}{tab(daleko[:25])}')
+    print('доработка:', len(blizko), len(pervye), len(daleko))
+
+
 def main():
+    try: dorabotka()
+    except Exception as e: print('::warning::список доработки не обновился:', e)
     seg = datetime.date.today(); m = os.environ.get('GSC_MESYAC') or (seg.replace(day=1) - datetime.timedelta(days=1)).strftime('%Y-%m')
     star = open(OUT, encoding='utf-8').read() if os.path.exists(OUT) else SHAPKA
     if not os.environ.get('GSC_MESYAC') and (seg.day < 4 or f'## {m}\n' in star): print('отчёт не нужен'); return
