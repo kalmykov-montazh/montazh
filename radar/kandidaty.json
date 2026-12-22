@@ -1,102 +1,16 @@
 {
- "obnovleno": "2026-12-22T18:09Z",
+ "obnovleno": "2026-12-22T18:28Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 14 свежих",
-  "RTVE: 3 подходящих из 90 свежих",
-  "El País: 1 подходящих из 11 свежих",
-  "El Mundo: 1 подходящих из 7 свежих",
-  "20minutos: 2 подходящих из 20 свежих",
-  "Europa Press: 2 подходящих из 4 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "EFE: 1 подходящих из 16 свежих",
+  "RTVE: 3 подходящих из 75 свежих",
+  "El País: 1 подходящих из 8 свежих",
+  "El Mundo: 1 подходящих из 9 свежих",
+  "20minutos: 2 подходящих из 19 свежих",
+  "Europa Press: 2 подходящих из 3 свежих",
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
-  {
-   "tema": "Abascal da por \"hecha\" la investidura de Feijóo, pero no sabe \"cuál será la posición de Vox después\" - RTVE.es",
-   "izdaniy": 6,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "El Mundo",
-    "El País",
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-22T12:28Z",
-   "poslednee": "2026-12-22T13:47Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/22/6b2a6903fc6c83bb198b45c6.html",
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMUpkSkUwZHI4QUF1dE8yNEZEQ1Z3WlRfRjJ1OGpzdDJ6aEhlbmZlak9tSDRuVi1hUVB2bkRaMVFMMjRzSVVQeTVZQjgwVXB1MTBma1daUXp2MFJYM2I4SW1vcE1fVHFlN3N2MEhxU0JveVBPUWExTkRob0NIbG5scEZB?oc=5",
-    "https://www.europapress.es/nacional/noticia-abascal-da-hecha-investidura-feijoo-cree-pp-vox-podrian-llegar-consultas-rey-acuerdo-20261222133028.html",
-    "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
-    "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
-    "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
-    "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
-    "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "\"La investidura está hecha\": Abascal garantiza su apoyo a Feijóo pero mantiene en el aire la \"posición de Vox después\"",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a6903fc6c83bb198b45c6.html",
-     "vremya": "2026-12-22T12:28Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Abascal garantiza la investidura de Feijóo aunque el acuerdo no esté aún cerrado - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMUpkSkUwZHI4QUF1dE8yNEZEQ1Z3WlRfRjJ1OGpzdDJ6aEhlbmZlak9tSDRuVi1hUVB2bkRaMVFMMjRzSVVQeTVZQjgwVXB1MTBma1daUXp2MFJYM2I4SW1vcE1fVHFlN3N2MEhxU0JveVBPUWExTkRob0NIbG5scEZB?oc=5",
-     "vremya": "2026-12-22T12:30Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Abascal da por hecha la investidura de Feijóo y cree PP y Vox podrían llegar a las consultas con el Rey sin acuerdo",
-     "ssylka": "https://www.europapress.es/nacional/noticia-abascal-da-hecha-investidura-feijoo-cree-pp-vox-podrian-llegar-consultas-rey-acuerdo-20261222133028.html",
-     "vremya": "2026-12-22T12:30Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Abascal dice que la investidura de Feijóo está garantizada pero no asegura llegar a las consultas con el Rey con un acuerdo con el PP",
-     "ssylka": "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
-     "vremya": "2026-12-22T12:52Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Abascal dice que la investidura de Feijóo está garantizada pero no asegura llegar a las consultas del Rey con un acuerdo con el PP",
-     "ssylka": "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
-     "vremya": "2026-12-22T12:52Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Abascal confirma que la investidura de Feijóo está garantizada pero no asegura llegar a las consultas del Rey con un acuerdo con el PP",
-     "ssylka": "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
-     "vremya": "2026-12-22T12:52Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Vox despeja la investidura de Feijóo, pero mantiene la incógnita sobre su entrada en el Gobierno",
-     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
-     "vremya": "2026-12-22T13:06Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Vox despeja la investidura de Feijóo, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
-     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
-     "vremya": "2026-12-22T13:06Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Abascal asegura que “la investidura está hecha”, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
-     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
-     "vremya": "2026-12-22T13:06Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Abascal da por \"hecha\" la investidura de Feijóo, pero no sabe \"cuál será la posición de Vox después\" - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnNvZnNMVkJiUmVvaVFtcFBMVGFRMUZOVXprME5QSDFpMFJWb1V0VVlKeEZqUTBnaUFVWmlvYVpaZGtrWFBRMFluaWZWUlMwX2FpWE41c3BVSHhWckI2YlZoRGFNZVVXemZBU2NCdzdPSGtRbzNtc3U4WjF3Vmk2T1B6NWh1MXhPdG5yWkpqNnFSOEY5Ql9CU0I4RFpMYWp6a0E?oc=5",
-     "vremya": "2026-12-22T13:47Z"
-    }
-   ]
-  },
   {
    "tema": "Fernández Calle anuncia reforma de la Ley de Vivienda para incluir la prioridad nacional - EFE - Agencia de noticias",
    "izdaniy": 4,
@@ -157,30 +71,48 @@
     "El País",
     "Europa Press"
    ],
-   "pervoe": "2026-12-22T12:11Z",
+   "pervoe": "2026-12-22T12:30Z",
    "poslednee": "2026-12-22T17:28Z",
    "ssylki": [
-    "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEI4VkRtSzZfVzhrX1BZLVRWRkFrQ2xmTjJwcHAtYzRvQVhxbVpLRXVRM21GOG1uN25QN3RTb3Jpa1RjRzdLeGE3WGlkWW14WmNJbTY3dHdHVjlMSzVpQVVuemhhN2l5YnNrWXNwSERZeEtTNmtmNURLZ0VTZFFnWDJBRW5nR3J5SXo5YV90M2hkUjNGaUlWckdjRkVQRl9aQVh5ZkpDSzN6N2s?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMUpkSkUwZHI4QUF1dE8yNEZEQ1Z3WlRfRjJ1OGpzdDJ6aEhlbmZlak9tSDRuVi1hUVB2bkRaMVFMMjRzSVVQeTVZQjgwVXB1MTBma1daUXp2MFJYM2I4SW1vcE1fVHFlN3N2MEhxU0JveVBPUWExTkRob0NIbG5scEZB?oc=5",
+    "https://www.europapress.es/nacional/noticia-abascal-da-hecha-investidura-feijoo-cree-pp-vox-podrian-llegar-consultas-rey-acuerdo-20261222133028.html",
+    "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
+    "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
+    "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWVpLMnZGZzdxTmUwS0k2ZjhWSzladmpNQVRBOFktNDg5UndxNHJDME16OVZmUzVJb2ctamNMeGFoVzBtVWdmNnJxODFEUTFsZUtaUWFjRjR4ZzFVcTVJVm52VFQ5dTMtcmJJSGV6LXBOd1VjYjBROWQteThBWFpBYzNKZjZoVUN5?oc=5",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEI4VkRtSzZfVzhrX1BZLVRWRkFrQ2xmTjJwcHAtYzRvQVhxbVpLRXVRM21GOG1uN25QN3RTb3Jpa1RjRzdLeGE3WGlkWW14WmNJbTY3dHdHVjlMSzVpQVVuemhhN2l5YnNrWXNwSERZeEtTNmtmNURLZ0VTZFFnWDJBRW5nR3J5SXo5YV90M2hkUjNGaUlWckdjRkVQRl9aQVh5ZkpDSzN6N2s?oc=5",
-    "https://www.europapress.es/nacional/noticia-feijoo-dice-negociacion-vox-avanza-acuerdo-congreso-senado-primer-hito-hemos-cumplido-20261222164217.html",
-    "https://elpais.com/espana/2026-12-22/cayetana-alvarez-de-toledo-presidira-el-congreso-de-los-diputados.html",
-    "https://www.20minutos.es/nacional/gobierno-pp-vox-retoman-este-martes-traspaso-poderes-entre-reproches-cruzados-acusaciones-obstruccion_7076866_0.html",
-    "https://www.20minutos.es/nacional/gobierno-pp-vox-retoman-este-martes-traspaso-poderes-entre-reproches-cruzados-acusaciones-obstruccion_7076866_0.html"
+    "https://www.europapress.es/nacional/noticia-feijoo-dice-negociacion-vox-avanza-acuerdo-congreso-senado-primer-hito-hemos-cumplido-20261222164217.html"
    ],
    "zametki": [
     {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán repetirá en el Senado",
-     "ssylka": "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-22T12:11Z"
+     "izd": "EFE",
+     "zagolovok": "Abascal garantiza la investidura de Feijóo aunque el acuerdo no esté aún cerrado - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMUpkSkUwZHI4QUF1dE8yNEZEQ1Z3WlRfRjJ1OGpzdDJ6aEhlbmZlak9tSDRuVi1hUVB2bkRaMVFMMjRzSVVQeTVZQjgwVXB1MTBma1daUXp2MFJYM2I4SW1vcE1fVHFlN3N2MEhxU0JveVBPUWExTkRob0NIbG5scEZB?oc=5",
+     "vremya": "2026-12-22T12:30Z"
     },
     {
-     "izd": "EFE",
-     "zagolovok": "Feijóo propone a Cayetana Álvarez de Toledo y a Pedro Rollán para presidir el Congreso y el Senado - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEI4VkRtSzZfVzhrX1BZLVRWRkFrQ2xmTjJwcHAtYzRvQVhxbVpLRXVRM21GOG1uN25QN3RTb3Jpa1RjRzdLeGE3WGlkWW14WmNJbTY3dHdHVjlMSzVpQVVuemhhN2l5YnNrWXNwSERZeEtTNmtmNURLZ0VTZFFnWDJBRW5nR3J5SXo5YV90M2hkUjNGaUlWckdjRkVQRl9aQVh5ZkpDSzN6N2s?oc=5",
-     "vremya": "2026-12-22T12:13Z"
+     "izd": "Europa Press",
+     "zagolovok": "Abascal da por hecha la investidura de Feijóo y cree PP y Vox podrían llegar a las consultas con el Rey sin acuerdo",
+     "ssylka": "https://www.europapress.es/nacional/noticia-abascal-da-hecha-investidura-feijoo-cree-pp-vox-podrian-llegar-consultas-rey-acuerdo-20261222133028.html",
+     "vremya": "2026-12-22T12:30Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Abascal dice que la investidura de Feijóo está garantizada pero no asegura llegar a las consultas con el Rey con un acuerdo con el PP",
+     "ssylka": "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
+     "vremya": "2026-12-22T12:52Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Abascal dice que la investidura de Feijóo está garantizada pero no asegura llegar a las consultas del Rey con un acuerdo con el PP",
+     "ssylka": "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
+     "vremya": "2026-12-22T12:52Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Abascal confirma que la investidura de Feijóo está garantizada pero no asegura llegar a las consultas del Rey con un acuerdo con el PP",
+     "ssylka": "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
+     "vremya": "2026-12-22T12:52Z"
     },
     {
      "izd": "EFE",
@@ -243,6 +175,7 @@
     "https://www.20minutos.es/lainformacion/economia-y-finanzas/congreso-da-luz-verde-subida-las-pensiones-impuesto-banca-amplia-los-permisos-por-nacimiento-fallecimiento_7076779_0.html",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oOV83VFpyVXJiTmJOVklOWkRralZDTnZBdXZqbHFTUF9qdW5LOFBYRlBFNFh2Q3BTdk1lWXIwZ3ZOaDd2NU5XaldTdHFoZ2w0SHd1UVpOZE5pTWVCcHN1YVJMY2MteGhPeWpZcWJQMDA1WlNaanNLQWd1T2o?oc=5",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeEhwV1Z5UkFrOGFPWWRlNTJOVTAxYUY3ZXBvWFpmVmRZUzVzNnNXRnNzb3dRT3NQc3NnSmNieUVUX0xabVBySVpaN2NNb1RycmZQMjV6SjdqemRyUXAwd3g4NlhMbW9nV2VUVXVJNWtWa0pXMHhSRXlWUzFwM3lBSkR3?oc=5"
    ],
    "zametki": [
@@ -278,6 +211,12 @@
     },
     {
      "izd": "EFE",
+     "zagolovok": "El Congreso aprueba la ampliación de los permisos por nacimiento y fallecimiento - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
+     "vremya": "2026-12-22T15:42Z"
+    },
+    {
+     "izd": "EFE",
      "zagolovok": "El Congreso convalida la subida del 3,5 % de las pensiones con el voto a favor de todos menos Vox - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeEhwV1Z5UkFrOGFPWWRlNTJOVTAxYUY3ZXBvWFpmVmRZUzVzNnNXRnNzb3dRT3NQc3NnSmNieUVUX0xabVBySVpaN2NNb1RycmZQMjV6SjdqemRyUXAwd3g4NlhMbW9nV2VUVXVJNWtWa0pXMHhSRXlWUzFwM3lBSkR3?oc=5",
      "vremya": "2026-12-22T16:16Z"
@@ -309,6 +248,48 @@
      "zagolovok": "La Diputación Permanente convalida la subida de las pensiones con apoyo del PP en una sesión de ajuste de cuentas entre vencedores y vencidos",
      "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a38c5fdddffab2f8b459d.html",
      "vremya": "2026-12-22T14:10Z"
+    }
+   ]
+  },
+  {
+   "tema": "Abascal da por \"hecha\" la investidura de Feijóo, pero no sabe \"cuál será la posición de Vox después\" - RTVE.es",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El País",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-22T13:06Z",
+   "poslednee": "2026-12-22T13:47Z",
+   "ssylki": [
+    "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
+    "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
+    "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnNvZnNMVkJiUmVvaVFtcFBMVGFRMUZOVXprME5QSDFpMFJWb1V0VVlKeEZqUTBnaUFVWmlvYVpaZGtrWFBRMFluaWZWUlMwX2FpWE41c3BVSHhWckI2YlZoRGFNZVVXemZBU2NCdzdPSGtRbzNtc3U4WjF3Vmk2T1B6NWh1MXhPdG5yWkpqNnFSOEY5Ql9CU0I4RFpMYWp6a0E?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Vox despeja la investidura de Feijóo, pero mantiene la incógnita sobre su entrada en el Gobierno",
+     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
+     "vremya": "2026-12-22T13:06Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Vox despeja la investidura de Feijóo, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
+     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
+     "vremya": "2026-12-22T13:06Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Abascal asegura que “la investidura está hecha”, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
+     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
+     "vremya": "2026-12-22T13:06Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Abascal da por \"hecha\" la investidura de Feijóo, pero no sabe \"cuál será la posición de Vox después\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnNvZnNMVkJiUmVvaVFtcFBMVGFRMUZOVXprME5QSDFpMFJWb1V0VVlKeEZqUTBnaUFVWmlvYVpaZGtrWFBRMFluaWZWUlMwX2FpWE41c3BVSHhWckI2YlZoRGFNZVVXemZBU2NCdzdPSGtRbzNtc3U4WjF3Vmk2T1B6NWh1MXhPdG5yWkpqNnFSOEY5Ql9CU0I4RFpMYWp6a0E?oc=5",
+     "vremya": "2026-12-22T13:47Z"
     }
    ]
   },
@@ -491,33 +472,6 @@
      "zagolovok": "Una jueza de Madrid pregunta a la Fiscalía si debe investigar a Bono por irregularidades en contratos de renovables",
      "ssylka": "https://www.20minutos.es/nacional/una-jueza-madrid-pregunta-fiscalia-si-debe-investigar-bono-por-irregularidades-contratos-renovables_7076828_0.html",
      "vremya": "2026-12-22T16:03Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Congreso aprueba la ampliación de los permisos por nacimiento y fallecimiento - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-22T12:15Z",
-   "poslednee": "2026-12-22T15:42Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La abstención de Junts salvará la convalidación del decreto de permisos laborales - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
-     "vremya": "2026-12-22T12:15Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Congreso aprueba la ampliación de los permisos por nacimiento y fallecimiento - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
-     "vremya": "2026-12-22T15:42Z"
     }
    ]
   },
@@ -765,66 +719,6 @@
      "zagolovok": "IU impulsa los primeros cambios tras el revolcón de las elecciones: nombra nuevos portavoces para dar un salto en la comunicación",
      "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a65a0e85eceee758b457a.html",
      "vremya": "2026-12-22T12:31Z"
-    }
-   ]
-  },
-  {
-   "tema": "\"La IA no te puede ayudar a ganar la Lotería de Navidad\" - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-22T12:23Z",
-   "poslednee": "2026-12-22T12:23Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkQ2NGJ3NXdZb0Zfam1GY3FueFR4ZGpUZlF2akdRUjV4ZndablBxd2ZsbTh6UjFjOFhOTUx0RG1Oc2VjTlZhd1ZGVjFuN29IaGh0dktaaGRzUXVXQlZHUUpkX19YN3N4TU9LTXhMMEYxeGdxeUMyMnBob0tHVk5IWkEzQlU4R1d3RVV2X2dhRE1pYlhldTA4Sk50Q0REY3R4YU5xN2xFVXhXN0txNTV2Wi1UWkQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "\"La IA no te puede ayudar a ganar la Lotería de Navidad\" - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkQ2NGJ3NXdZb0Zfam1GY3FueFR4ZGpUZlF2akdRUjV4ZndablBxd2ZsbTh6UjFjOFhOTUx0RG1Oc2VjTlZhd1ZGVjFuN29IaGh0dktaaGRzUXVXQlZHUUpkX19YN3N4TU9LTXhMMEYxeGdxeUMyMnBob0tHVk5IWkEzQlU4R1d3RVV2X2dhRE1pYlhldTA4Sk50Q0REY3R4YU5xN2xFVXhXN0txNTV2Wi1UWkQ?oc=5",
-     "vremya": "2026-12-22T12:23Z"
-    }
-   ]
-  },
-  {
-   "tema": "Illa avisa de que serán \"radicales\" en la defensa del autogobierno de Cataluña ante la llegada de PP y Vox al Gobierno",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-22T12:20Z",
-   "poslednee": "2026-12-22T12:20Z",
-   "ssylki": [
-    "https://www.20minutos.es/cataluna/barcelona/illa-avisa-que-seran-radicales-defensa-autogobierno-catalunya-ante-llegada-pp-vox-gobierno_7076719_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Illa avisa de que serán \"radicales\" en la defensa del autogobierno de Cataluña ante la llegada de PP y Vox al Gobierno",
-     "ssylka": "https://www.20minutos.es/cataluna/barcelona/illa-avisa-que-seran-radicales-defensa-autogobierno-catalunya-ante-llegada-pp-vox-gobierno_7076719_0.html",
-     "vremya": "2026-12-22T12:20Z"
-    }
-   ]
-  },
-  {
-   "tema": "Un estanco de una localidad afectada por la DANA reparte un quinto premio en la Lotería: \"Qué emoción traer alegría al pueblo\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-22T12:13Z",
-   "poslednee": "2026-12-22T12:13Z",
-   "ssylki": [
-    "https://www.20minutos.es/loterias/loteria-navidad/un-estanco-una-localidad-afectada-por-dana-reparte-un-quinto-premio-loteria-que-emocion-traer-alegria-pueblo_7076689_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Un estanco de una localidad afectada por la DANA reparte un quinto premio en la Lotería: \"Qué emoción traer alegría al pueblo\"",
-     "ssylka": "https://www.20minutos.es/loterias/loteria-navidad/un-estanco-una-localidad-afectada-por-dana-reparte-un-quinto-premio-loteria-que-emocion-traer-alegria-pueblo_7076689_0.html",
-     "vremya": "2026-12-22T12:13Z"
     }
    ]
   }
