@@ -1,16 +1,95 @@
 {
- "obnovleno": "2026-12-22T10:36Z",
+ "obnovleno": "2026-12-22T10:56Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 7 подходящих из 27 свежих",
-  "RTVE: 1 подходящих из 80 свежих",
-  "El País: 3 подходящих из 10 свежих",
-  "El Mundo: 4 подходящих из 13 свежих",
-  "20minutos: 4 подходящих из 44 свежих",
-  "Europa Press: 5 подходящих из 11 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "EFE: 7 подходящих из 25 свежих",
+  "RTVE: 1 подходящих из 92 свежих",
+  "El País: 3 подходящих из 9 свежих",
+  "El Mundo: 0 подходящих из 7 свежих",
+  "20minutos: 6 подходящих из 62 свежих",
+  "Europa Press: 5 подходящих из 10 свежих",
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "Si toca el Gordo de la Lotería de Navidad, ¿puede perder la pensión o el Ingreso Mínimo Vital?",
+   "izdaniy": 5,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El Mundo",
+    "El País",
+    "Expansión"
+   ],
+   "pervoe": "2026-12-22T06:01Z",
+   "poslednee": "2026-12-22T10:53Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yeWpHY0FYQV96MnM2WldveE5iUTJrZGhiOURPU0VnWTFHanI5WVV0OU9pckF1TXlCT29wYjBOOFFSdGF0WWp0aVduSTZucm5rVDBmbGU2V21qbHpLLTAxUkEwcURtemRQLVh5Y1Q4UjFjVmYzbjV0TGtn?oc=5",
+    "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b23c64ee4d4d8af348b45a6.html",
+    "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a2477fdddff13268b45c9.html",
+    "https://www.20minutos.es/loterias/loteria-navidad/cuanto-se-queda-hacienda-premio-loteria-navidad-gordo-gravamen-impuesto_5655229_0.html",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlVsNnY1UG5xMWQwVmxRS1JWbllVMU1kM3J1WWVEb2tuSlluREl0SXlfNFhZcW83ejhaeDduY1B5cTJmWUpwd21xYUZ4TE90LVpjZWFBT2Z4OTQ4WG5pN2VBSU1XVWJJZlRCQ2ZHdEU3bXhXN2tnVUV2VVVwUG9xbDJXY09yLUdKTERv?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEQyNl9kMUs3MTVzZUF4NnVGbWU5WUZtS1laa21iZWdtVjkteUJGbWJJREV3V0FhX25NRjJPWGtLbEQ0ZzhpUWJrRlozcmVjNUV4RmUtQklXUW1OeHJ5VVE5Mnl2UDd6NUxXZUxxWUZZLWpNMi0yMDlpN01CLTRzUXpwTDBkeHliQ3h1RlRlQkVTWXJtcExHUVdHcERnRWljOTE5eXRyOUhiNDk2TEdxRmpZT3loSVNKTFQ4MQ?oc=5",
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/gordo-loteria-navidad-vivienda-cuando-amortizar-cancelar-hipoteca-cuanto-destinar-compra-una-casa_7076540_0.html",
+    "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Cuánto tienes que pagar a Hacienda si te toca un premio de la Lotería de Navidad - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yeWpHY0FYQV96MnM2WldveE5iUTJrZGhiOURPU0VnWTFHanI5WVV0OU9pckF1TXlCT29wYjBOOFFSdGF0WWp0aVduSTZucm5rVDBmbGU2V21qbHpLLTAxUkEwcURtemRQLVh5Y1Q4UjFjVmYzbjV0TGtn?oc=5",
+     "vremya": "2026-12-22T06:01Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "¿Cuánto dinero se queda Hacienda de cada premio de la Lotería de Navidad 2026?",
+     "ssylka": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b23c64ee4d4d8af348b45a6.html",
+     "vremya": "2026-12-22T06:10Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "¿Dónde puedes comprar vivienda si te toca El Gordo de la Lotería de Navidad? Su precio reduce el alcance del premio",
+     "ssylka": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a2477fdddff13268b45c9.html",
+     "vremya": "2026-12-22T07:24Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Cuánto se queda Hacienda de cada uno de los premios de la Lotería de Navidad",
+     "ssylka": "https://www.20minutos.es/loterias/loteria-navidad/cuanto-se-queda-hacienda-premio-loteria-navidad-gordo-gravamen-impuesto_5655229_0.html",
+     "vremya": "2026-12-22T07:40Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "¿Dónde puedes comprar vivienda si te toca El Gordo? - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlVsNnY1UG5xMWQwVmxRS1JWbllVMU1kM3J1WWVEb2tuSlluREl0SXlfNFhZcW83ejhaeDduY1B5cTJmWUpwd21xYUZ4TE90LVpjZWFBT2Z4OTQ4WG5pN2VBSU1XVWJJZlRCQ2ZHdEU3bXhXN2tnVUV2VVVwUG9xbDJXY09yLUdKTERv?oc=5",
+     "vremya": "2026-12-22T08:13Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La vivienda y la sanidad, principales problemas para la ciudadanía, según una encuesta - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEQyNl9kMUs3MTVzZUF4NnVGbWU5WUZtS1laa21iZWdtVjkteUJGbWJJREV3V0FhX25NRjJPWGtLbEQ0ZzhpUWJrRlozcmVjNUV4RmUtQklXUW1OeHJ5VVE5Mnl2UDd6NUxXZUxxWUZZLWpNMi0yMDlpN01CLTRzUXpwTDBkeHliQ3h1RlRlQkVTWXJtcExHUVdHcERnRWljOTE5eXRyOUhiNDk2TEdxRmpZT3loSVNKTFQ4MQ?oc=5",
+     "vremya": "2026-12-22T09:22Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gordo de la Lotería de Navidad y la vivienda: cuándo amortizar o cancelar la hipoteca y cuánto destinar a la compra de una casa",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gordo-loteria-navidad-vivienda-cuando-amortizar-cancelar-hipoteca-cuanto-destinar-compra-una-casa_7076540_0.html",
+     "vremya": "2026-12-22T09:52Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "¿Cuánto recauda Hacienda con la Lotería de Navidad? ¿Qué premios hay que declarar?",
+     "ssylka": "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html",
+     "vremya": "2026-12-22T10:12Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "Si toca el Gordo de la Lotería de Navidad, ¿puede perder la pensión o el Ingreso Mínimo Vital?",
+     "ssylka": "https://www.expansion.com/economia/2026/12/22/toca-gordo-loteria-navidad-perder-pension-ingreso-minimo-vital.html",
+     "vremya": "2026-12-22T10:53Z"
+    }
+   ]
+  },
   {
    "tema": "El decreto de permisos laborales, en peligro tras anunciar el PNV que se abstendrá - EFE - Agencia de noticias",
    "izdaniy": 5,
@@ -78,74 +157,30 @@
    ]
   },
   {
-   "tema": "¿Cuánto recauda Hacienda con la Lotería de Navidad? ¿Qué premios hay que declarar?",
-   "izdaniy": 4,
+   "tema": "Condenan a 24 años al novio de Dana Leonte por su desaparición y asesinato",
+   "izdaniy": 2,
    "izdaniya": [
     "20minutos",
-    "EFE",
-    "El Mundo",
-    "El País"
+    "EFE"
    ],
-   "pervoe": "2026-12-22T06:01Z",
-   "poslednee": "2026-12-22T10:12Z",
+   "pervoe": "2026-12-22T10:00Z",
+   "poslednee": "2026-12-22T10:38Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yeWpHY0FYQV96MnM2WldveE5iUTJrZGhiOURPU0VnWTFHanI5WVV0OU9pckF1TXlCT29wYjBOOFFSdGF0WWp0aVduSTZucm5rVDBmbGU2V21qbHpLLTAxUkEwcURtemRQLVh5Y1Q4UjFjVmYzbjV0TGtn?oc=5",
-    "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b23c64ee4d4d8af348b45a6.html",
-    "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a2477fdddff13268b45c9.html",
-    "https://www.20minutos.es/loterias/loteria-navidad/cuanto-se-queda-hacienda-premio-loteria-navidad-gordo-gravamen-impuesto_5655229_0.html",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlVsNnY1UG5xMWQwVmxRS1JWbllVMU1kM3J1WWVEb2tuSlluREl0SXlfNFhZcW83ejhaeDduY1B5cTJmWUpwd21xYUZ4TE90LVpjZWFBT2Z4OTQ4WG5pN2VBSU1XVWJJZlRCQ2ZHdEU3bXhXN2tnVUV2VVVwUG9xbDJXY09yLUdKTERv?oc=5",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEQyNl9kMUs3MTVzZUF4NnVGbWU5WUZtS1laa21iZWdtVjkteUJGbWJJREV3V0FhX25NRjJPWGtLbEQ0ZzhpUWJrRlozcmVjNUV4RmUtQklXUW1OeHJ5VVE5Mnl2UDd6NUxXZUxxWUZZLWpNMi0yMDlpN01CLTRzUXpwTDBkeHliQ3h1RlRlQkVTWXJtcExHUVdHcERnRWljOTE5eXRyOUhiNDk2TEdxRmpZT3loSVNKTFQ4MQ?oc=5",
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/gordo-loteria-navidad-vivienda-cuando-amortizar-cancelar-hipoteca-cuanto-destinar-compra-una-casa_7076540_0.html",
-    "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html"
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnVhT1c1SWxHckUwTlliS1VKbmF3dnZMRjhaREYwWldmRzkyclZnTU9zczR1dFFRSXV3NFVMY0ZCX09KV1Y3OS1paUNHZ1hNZzl4ZExrUURfUWhIbmxETmhHRHcwTFdvM2p6UHNKcUM0Z0xGWmJmbXBTYmJQM2VTODVDZk54dGFWYUZYY0MyMjF4NVhtZ2QzMkJ2a0dSZEtxMmZpN1pTaExZNDdzSEYwMDNaMDhTU2htYzBGcWhhN0F2QVZ4?oc=5",
+    "https://www.20minutos.es/andalucia/malaga/condenan-24-anos-medio-carcel-novio-dana-leonte-por-su-desaparicion-asesinato_7076615_0.html"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "Cuánto tienes que pagar a Hacienda si te toca un premio de la Lotería de Navidad - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yeWpHY0FYQV96MnM2WldveE5iUTJrZGhiOURPU0VnWTFHanI5WVV0OU9pckF1TXlCT29wYjBOOFFSdGF0WWp0aVduSTZucm5rVDBmbGU2V21qbHpLLTAxUkEwcURtemRQLVh5Y1Q4UjFjVmYzbjV0TGtn?oc=5",
-     "vremya": "2026-12-22T06:01Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "¿Cuánto dinero se queda Hacienda de cada premio de la Lotería de Navidad 2026?",
-     "ssylka": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b23c64ee4d4d8af348b45a6.html",
-     "vremya": "2026-12-22T06:10Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "¿Dónde puedes comprar vivienda si te toca El Gordo de la Lotería de Navidad? Su precio reduce el alcance del premio",
-     "ssylka": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a2477fdddff13268b45c9.html",
-     "vremya": "2026-12-22T07:24Z"
+     "zagolovok": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnVhT1c1SWxHckUwTlliS1VKbmF3dnZMRjhaREYwWldmRzkyclZnTU9zczR1dFFRSXV3NFVMY0ZCX09KV1Y3OS1paUNHZ1hNZzl4ZExrUURfUWhIbmxETmhHRHcwTFdvM2p6UHNKcUM0Z0xGWmJmbXBTYmJQM2VTODVDZk54dGFWYUZYY0MyMjF4NVhtZ2QzMkJ2a0dSZEtxMmZpN1pTaExZNDdzSEYwMDNaMDhTU2htYzBGcWhhN0F2QVZ4?oc=5",
+     "vremya": "2026-12-22T10:00Z"
     },
     {
      "izd": "20minutos",
-     "zagolovok": "Cuánto se queda Hacienda de cada uno de los premios de la Lotería de Navidad",
-     "ssylka": "https://www.20minutos.es/loterias/loteria-navidad/cuanto-se-queda-hacienda-premio-loteria-navidad-gordo-gravamen-impuesto_5655229_0.html",
-     "vremya": "2026-12-22T07:40Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "¿Dónde puedes comprar vivienda si te toca El Gordo? - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlVsNnY1UG5xMWQwVmxRS1JWbllVMU1kM3J1WWVEb2tuSlluREl0SXlfNFhZcW83ejhaeDduY1B5cTJmWUpwd21xYUZ4TE90LVpjZWFBT2Z4OTQ4WG5pN2VBSU1XVWJJZlRCQ2ZHdEU3bXhXN2tnVUV2VVVwUG9xbDJXY09yLUdKTERv?oc=5",
-     "vremya": "2026-12-22T08:13Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La vivienda y la sanidad, principales problemas para la ciudadanía, según una encuesta - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEQyNl9kMUs3MTVzZUF4NnVGbWU5WUZtS1laa21iZWdtVjkteUJGbWJJREV3V0FhX25NRjJPWGtLbEQ0ZzhpUWJrRlozcmVjNUV4RmUtQklXUW1OeHJ5VVE5Mnl2UDd6NUxXZUxxWUZZLWpNMi0yMDlpN01CLTRzUXpwTDBkeHliQ3h1RlRlQkVTWXJtcExHUVdHcERnRWljOTE5eXRyOUhiNDk2TEdxRmpZT3loSVNKTFQ4MQ?oc=5",
-     "vremya": "2026-12-22T09:22Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gordo de la Lotería de Navidad y la vivienda: cuándo amortizar o cancelar la hipoteca y cuánto destinar a la compra de una casa",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gordo-loteria-navidad-vivienda-cuando-amortizar-cancelar-hipoteca-cuanto-destinar-compra-una-casa_7076540_0.html",
-     "vremya": "2026-12-22T09:52Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "¿Cuánto recauda Hacienda con la Lotería de Navidad? ¿Qué premios hay que declarar?",
-     "ssylka": "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html",
-     "vremya": "2026-12-22T10:12Z"
+     "zagolovok": "Condenan a 24 años al novio de Dana Leonte por su desaparición y asesinato",
+     "ssylka": "https://www.20minutos.es/andalucia/malaga/condenan-24-anos-medio-carcel-novio-dana-leonte-por-su-desaparicion-asesinato_7076615_0.html",
+     "vremya": "2026-12-22T10:38Z"
     }
    ]
   },
@@ -289,22 +324,49 @@
    ]
   },
   {
-   "tema": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo - EFE - Agencia de noticias",
+   "tema": "Merz rechaza crear un grupo de trabajo entre Gobierno alemán y estados federados para prohibir la AfD",
    "izdaniy": 1,
    "izdaniya": [
-    "EFE"
+    "20minutos"
    ],
-   "pervoe": "2026-12-22T10:00Z",
-   "poslednee": "2026-12-22T10:00Z",
+   "pervoe": "2026-12-22T10:03Z",
+   "poslednee": "2026-12-22T10:03Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnVhT1c1SWxHckUwTlliS1VKbmF3dnZMRjhaREYwWldmRzkyclZnTU9zczR1dFFRSXV3NFVMY0ZCX09KV1Y3OS1paUNHZ1hNZzl4ZExrUURfUWhIbmxETmhHRHcwTFdvM2p6UHNKcUM0Z0xGWmJmbXBTYmJQM2VTODVDZk54dGFWYUZYY0MyMjF4NVhtZ2QzMkJ2a0dSZEtxMmZpN1pTaExZNDdzSEYwMDNaMDhTU2htYzBGcWhhN0F2QVZ4?oc=5"
+    "https://www.20minutos.es/internacional/merz-rechaza-crear-un-grupo-trabajo-entre-gobierno-aleman-estados-federados-para-prohibir-afd_7076588_0.html"
    ],
    "zametki": [
     {
-     "izd": "EFE",
-     "zagolovok": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnVhT1c1SWxHckUwTlliS1VKbmF3dnZMRjhaREYwWldmRzkyclZnTU9zczR1dFFRSXV3NFVMY0ZCX09KV1Y3OS1paUNHZ1hNZzl4ZExrUURfUWhIbmxETmhHRHcwTFdvM2p6UHNKcUM0Z0xGWmJmbXBTYmJQM2VTODVDZk54dGFWYUZYY0MyMjF4NVhtZ2QzMkJ2a0dSZEtxMmZpN1pTaExZNDdzSEYwMDNaMDhTU2htYzBGcWhhN0F2QVZ4?oc=5",
-     "vremya": "2026-12-22T10:00Z"
+     "izd": "20minutos",
+     "zagolovok": "Merz rechaza crear un grupo de trabajo entre Gobierno alemán y estados federados para prohibir la AfD",
+     "ssylka": "https://www.20minutos.es/internacional/merz-rechaza-crear-un-grupo-trabajo-entre-gobierno-aleman-estados-federados-para-prohibir-afd_7076588_0.html",
+     "vremya": "2026-12-22T10:03Z"
+    }
+   ]
+  },
+  {
+   "tema": "Toda España, salvo Extremadura, en aviso por nieve, viento o fuerte temporal marítimo",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-22T09:59Z",
+   "poslednee": "2026-12-22T09:59Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/toda-espana-salvo-extremadura-aviso-por-nieve-viento-fuerte-temporal-maritimo_7076555_0.html",
+    "https://www.20minutos.es/nacional/toda-espana-salvo-extremadura-aviso-por-nieve-viento-fuerte-temporal-maritimo_7076555_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Casi toda España en alerta por nieve, viento y temporal marítimo",
+     "ssylka": "https://www.20minutos.es/nacional/toda-espana-salvo-extremadura-aviso-por-nieve-viento-fuerte-temporal-maritimo_7076555_0.html",
+     "vremya": "2026-12-22T09:59Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Toda España, salvo Extremadura, en aviso por nieve, viento o fuerte temporal marítimo",
+     "ssylka": "https://www.20minutos.es/nacional/toda-espana-salvo-extremadura-aviso-por-nieve-viento-fuerte-temporal-maritimo_7076555_0.html",
+     "vremya": "2026-12-22T09:59Z"
     }
    ]
   },
