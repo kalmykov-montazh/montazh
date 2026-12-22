@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-22T21:27Z",
+ "obnovleno": "2026-12-22T21:47Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 1 подходящих из 9 свежих",
-  "RTVE: 0 подходящих из 80 свежих",
-  "El País: 0 подходящих из 6 свежих",
-  "El Mundo: 0 подходящих из 1 свежих",
-  "20minutos: 2 подходящих из 13 свежих",
+  "RTVE: 0 подходящих из 93 свежих",
+  "El País: 1 подходящих из 5 свежих",
+  "El Mundo: 3 подходящих из 5 свежих",
+  "20minutos: 0 подходящих из 11 свежих",
   "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
@@ -62,34 +62,6 @@
    ]
   },
   {
-   "tema": "Cayetana Álvarez de Toledo será la nueva presidenta del Congreso y Pedro Rollán  repetirá en el Senado",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El Mundo",
-    "El País"
-   ],
-   "pervoe": "2026-12-22T15:46Z",
-   "poslednee": "2026-12-22T18:56Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-22/cayetana-alvarez-de-toledo-presidira-el-congreso-de-los-diputados.html",
-    "https://www.elmundo.es/espana/2026/12/22/6b2a64b021efa0b8098b4573.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados",
-     "ssylka": "https://elpais.com/espana/2026-12-22/cayetana-alvarez-de-toledo-presidira-el-congreso-de-los-diputados.html",
-     "vremya": "2026-12-22T15:46Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Cayetana Álvarez de Toledo será la nueva presidenta del Congreso y Pedro Rollán  repetirá en el Senado",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a64b021efa0b8098b4573.html",
-     "vremya": "2026-12-22T18:56Z"
-    }
-   ]
-  },
-  {
    "tema": "Fernández Calle anuncia reforma de la Ley de Vivienda para incluir la prioridad nacional - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
@@ -114,6 +86,86 @@
      "zagolovok": "Fernández Calle anuncia reforma de la Ley de Vivienda para incluir la prioridad nacional - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMzdja0JVNzJzZWNkSjJoMW00TlhZWDNnVlNEVDd6bDRwYjRFMUh1d0J4T0NHUURtRUpXV1o4YTBmZGV5bXJZOXJOTE44bTd0Wml2bTUzZl95MUV3MTRuVTdUUi1iOGkxMFQ1ZkZkSGNIVlV5ZEZmakxvaW0tU3d3TzFmM1FJdw?oc=5",
      "vremya": "2026-12-22T18:02Z"
+    }
+   ]
+  },
+  {
+   "tema": "Feijóo aúpa a Cayetana para \"elevar la categoría\" del Congreso y perfila a Gamarra como ministra",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-22T21:41Z",
+   "poslednee": "2026-12-22T21:41Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/22/6b2ac915e85ece011a8b4580.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Feijóo aúpa a Cayetana para \"elevar la categoría\" del Congreso y perfila a Gamarra como ministra",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2ac915e85ece011a8b4580.html",
+     "vremya": "2026-12-22T21:41Z"
+    }
+   ]
+  },
+  {
+   "tema": "El dilema de Vox: sus dirigentes ven más incentivos para no entrar en el Gobierno",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-22T21:40Z",
+   "poslednee": "2026-12-22T21:40Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/22/6b2ac963e85ece63208b456f.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El dilema de Vox: sus dirigentes ven más incentivos para no entrar en el Gobierno",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2ac963e85ece63208b456f.html",
+     "vremya": "2026-12-22T21:40Z"
+    }
+   ]
+  },
+  {
+   "tema": "Anatomía del nuevo Congreso: de la paridad milimétrica del PP a los dos oros olímpicos que ahora se sientan en la Cámara",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-22T21:40Z",
+   "poslednee": "2026-12-22T21:40Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/22/6b2aaf5dfc6c8351068b458f.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Anatomía del nuevo Congreso: de la paridad milimétrica del PP a los dos oros olímpicos que ahora se sientan en la Cámara",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2aaf5dfc6c8351068b458f.html",
+     "vremya": "2026-12-22T21:40Z"
+    }
+   ]
+  },
+  {
+   "tema": "EE UU alerta de que tardará hasta siete años en erradicar el sarampión, pero no prioriza la vacunación",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-22T21:30Z",
+   "poslednee": "2026-12-22T21:30Z",
+   "ssylki": [
+    "https://elpais.com/us/2026-12-22/ee-uu-alerta-de-que-tardara-hasta-siete-anos-en-erradicar-el-sarampion-pero-no-prioriza-la-vacunacion.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "EE UU alerta de que tardará hasta siete años en erradicar el sarampión, pero no prioriza la vacunación",
+     "ssylka": "https://elpais.com/us/2026-12-22/ee-uu-alerta-de-que-tardara-hasta-siete-anos-en-erradicar-el-sarampion-pero-no-prioriza-la-vacunacion.html",
+     "vremya": "2026-12-22T21:30Z"
     }
    ]
   },
@@ -201,6 +253,26 @@
      "zagolovok": "Comprobar Bonoloto: resultados de hoy, martes 22 de diciembre de 2026",
      "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-martes-22-diciembre-2026_7076899_0.html",
      "vremya": "2026-12-22T19:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "Cayetana Álvarez de Toledo será la nueva presidenta del Congreso y Pedro Rollán  repetirá en el Senado",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-22T18:56Z",
+   "poslednee": "2026-12-22T18:56Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/22/6b2a64b021efa0b8098b4573.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Cayetana Álvarez de Toledo será la nueva presidenta del Congreso y Pedro Rollán  repetirá en el Senado",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a64b021efa0b8098b4573.html",
+     "vremya": "2026-12-22T18:56Z"
     }
    ]
   },
@@ -357,33 +429,12 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-22T15:35Z",
+   "pervoe": "2026-12-22T16:16Z",
    "poslednee": "2026-12-22T16:16Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oOV83VFpyVXJiTmJOVklOWkRralZDTnZBdXZqbHFTUF9qdW5LOFBYRlBFNFh2Q3BTdk1lWXIwZ3ZOaDd2NU5XaldTdHFoZ2w0SHd1UVpOZE5pTWVCcHN1YVJMY2MteGhPeWpZcWJQMDA1WlNaanNLQWd1T2o?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeEhwV1Z5UkFrOGFPWWRlNTJOVTAxYUY3ZXBvWFpmVmRZUzVzNnNXRnNzb3dRT3NQc3NnSmNieUVUX0xabVBySVpaN2NNb1RycmZQMjV6SjdqemRyUXAwd3g4NlhMbW9nV2VUVXVJNWtWa0pXMHhSRXlWUzFwM3lBSkR3?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "¿Qué medidas ha aprobado el Congreso el último día de legislatura? - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oOV83VFpyVXJiTmJOVklOWkRralZDTnZBdXZqbHFTUF9qdW5LOFBYRlBFNFh2Q3BTdk1lWXIwZ3ZOaDd2NU5XaldTdHFoZ2w0SHd1UVpOZE5pTWVCcHN1YVJMY2MteGhPeWpZcWJQMDA1WlNaanNLQWd1T2o?oc=5",
-     "vremya": "2026-12-22T15:35Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Inés Granollers será la representante de ERC en la Mesa del Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5",
-     "vremya": "2026-12-22T15:42Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Congreso aprueba la ampliación de los permisos por nacimiento y fallecimiento - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
-     "vremya": "2026-12-22T15:42Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "El Congreso convalida la subida del 3,5 % de las pensiones con el voto a favor de todos menos Vox - EFE - Agencia de noticias",
@@ -436,46 +487,6 @@
      "zagolovok": "Una jueza de Madrid pregunta a la Fiscalía si debe investigar a Bono por irregularidades en contratos de renovables",
      "ssylka": "https://www.20minutos.es/nacional/una-jueza-madrid-pregunta-fiscalia-si-debe-investigar-bono-por-irregularidades-contratos-renovables_7076828_0.html",
      "vremya": "2026-12-22T16:03Z"
-    }
-   ]
-  },
-  {
-   "tema": "Feijóo dice que la negociación con Vox avanza tras el acuerdo en Congreso y Senado: \"El primer hito lo hemos cumplido\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-22T15:42Z",
-   "poslednee": "2026-12-22T15:42Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-feijoo-dice-negociacion-vox-avanza-acuerdo-congreso-senado-primer-hito-hemos-cumplido-20261222164217.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Feijóo dice que la negociación con Vox avanza tras el acuerdo en Congreso y Senado: \"El primer hito lo hemos cumplido\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-dice-negociacion-vox-avanza-acuerdo-congreso-senado-primer-hito-hemos-cumplido-20261222164217.html",
-     "vremya": "2026-12-22T15:42Z"
-    }
-   ]
-  },
-  {
-   "tema": "Vox apunta a la primera quincena de enero para dar a conocer su decisión sobre entrar en el gobierno",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-22T15:38Z",
-   "poslednee": "2026-12-22T15:38Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-vox-apunta-primera-quincena-enero-dar-conocer-decision-entrar-gobierno-20261222163806.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Vox apunta a la primera quincena de enero para dar a conocer su decisión sobre entrar en el gobierno",
-     "ssylka": "https://www.europapress.es/nacional/noticia-vox-apunta-primera-quincena-enero-dar-conocer-decision-entrar-gobierno-20261222163806.html",
-     "vremya": "2026-12-22T15:38Z"
     }
    ]
   }
