@@ -1,28 +1,29 @@
 {
- "obnovleno": "2026-12-22T18:50Z",
+ "obnovleno": "2026-12-22T19:05Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 18 свежих",
-  "RTVE: 2 подходящих из 74 свежих",
+  "EFE: 1 подходящих из 19 свежих",
+  "RTVE: 0 подходящих из 77 свежих",
   "El País: 1 подходящих из 6 свежих",
-  "El Mundo: 2 подходящих из 10 свежих",
-  "20minutos: 2 подходящих из 16 свежих",
+  "El Mundo: 4 подходящих из 14 свежих",
+  "20minutos: 2 подходящих из 12 свежих",
   "Europa Press: 2 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "El Congreso concluye la acreditación de diputados electos, con Feijóo, Abascal, Colau y Rufián entre los últimos",
-   "izdaniy": 5,
+   "tema": "Cayetana Álvarez de Toledo será la nueva presidenta del Congreso y Pedro Rollán  repetirá en el Senado",
+   "izdaniy": 6,
    "izdaniya": [
     "20minutos",
     "EFE",
+    "El Mundo",
     "El País",
     "Europa Press",
     "RTVE"
    ],
    "pervoe": "2026-12-22T14:37Z",
-   "poslednee": "2026-12-22T17:28Z",
+   "poslednee": "2026-12-22T18:56Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWVpLMnZGZzdxTmUwS0k2ZjhWSzladmpNQVRBOFktNDg5UndxNHJDME16OVZmUzVJb2ctamNMeGFoVzBtVWdmNnJxODFEUTFsZUtaUWFjRjR4ZzFVcTVJVm52VFQ5dTMtcmJJSGV6LXBOd1VjYjBROWQteThBWFpBYzNKZjZoVUN5?oc=5",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEI4VkRtSzZfVzhrX1BZLVRWRkFrQ2xmTjJwcHAtYzRvQVhxbVpLRXVRM21GOG1uN25QN3RTb3Jpa1RjRzdLeGE3WGlkWW14WmNJbTY3dHdHVjlMSzVpQVVuemhhN2l5YnNrWXNwSERZeEtTNmtmNURLZ0VTZFFnWDJBRW5nR3J5SXo5YV90M2hkUjNGaUlWckdjRkVQRl9aQVh5ZkpDSzN6N2s?oc=5",
@@ -87,6 +88,12 @@
      "zagolovok": "El Congreso concluye la acreditación de diputados electos, con Feijóo, Abascal, Colau y Rufián entre los últimos",
      "ssylka": "https://www.europapress.es/nacional/noticia-congreso-concluye-acreditacion-diputados-electos-feijoo-abascal-colau-rufian-ultimos-20261222182844.html",
      "vremya": "2026-12-22T17:28Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Cayetana Álvarez de Toledo será la nueva presidenta del Congreso y Pedro Rollán  repetirá en el Senado",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a64b021efa0b8098b4573.html",
+     "vremya": "2026-12-22T18:56Z"
     }
    ]
   },
@@ -145,63 +152,6 @@
      "zagolovok": "El Congreso convalida la subida del 3,5 % de las pensiones con el voto a favor de todos menos Vox - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeEhwV1Z5UkFrOGFPWWRlNTJOVTAxYUY3ZXBvWFpmVmRZUzVzNnNXRnNzb3dRT3NQc3NnSmNieUVUX0xabVBySVpaN2NNb1RycmZQMjV6SjdqemRyUXAwd3g4NlhMbW9nV2VUVXVJNWtWa0pXMHhSRXlWUzFwM3lBSkR3?oc=5",
      "vremya": "2026-12-22T16:16Z"
-    }
-   ]
-  },
-  {
-   "tema": "Abascal da por \"hecha\" la investidura de Feijóo, pero no sabe \"cuál será la posición de Vox después\" - RTVE.es",
-   "izdaniy": 3,
-   "izdaniya": [
-    "20minutos",
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-22T12:52Z",
-   "poslednee": "2026-12-22T13:47Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
-    "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
-    "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
-    "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
-    "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnNvZnNMVkJiUmVvaVFtcFBMVGFRMUZOVXprME5QSDFpMFJWb1V0VVlKeEZqUTBnaUFVWmlvYVpaZGtrWFBRMFluaWZWUlMwX2FpWE41c3BVSHhWckI2YlZoRGFNZVVXemZBU2NCdzdPSGtRbzNtc3U4WjF3Vmk2T1B6NWh1MXhPdG5yWkpqNnFSOEY5Ql9CU0I4RFpMYWp6a0E?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Abascal dice que la investidura de Feijóo está garantizada pero no asegura llegar a las consultas con el Rey con un acuerdo con el PP",
-     "ssylka": "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
-     "vremya": "2026-12-22T12:52Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Abascal dice que la investidura de Feijóo está garantizada pero no asegura llegar a las consultas del Rey con un acuerdo con el PP",
-     "ssylka": "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
-     "vremya": "2026-12-22T12:52Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Abascal confirma que la investidura de Feijóo está garantizada pero no asegura llegar a las consultas del Rey con un acuerdo con el PP",
-     "ssylka": "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
-     "vremya": "2026-12-22T12:52Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Vox despeja la investidura de Feijóo, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
-     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
-     "vremya": "2026-12-22T13:06Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Abascal asegura que “la investidura está hecha”, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
-     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
-     "vremya": "2026-12-22T13:06Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Abascal da por \"hecha\" la investidura de Feijóo, pero no sabe \"cuál será la posición de Vox después\" - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnNvZnNMVkJiUmVvaVFtcFBMVGFRMUZOVXprME5QSDFpMFJWb1V0VVlKeEZqUTBnaUFVWmlvYVpaZGtrWFBRMFluaWZWUlMwX2FpWE41c3BVSHhWckI2YlZoRGFNZVVXemZBU2NCdzdPSGtRbzNtc3U4WjF3Vmk2T1B6NWh1MXhPdG5yWkpqNnFSOEY5Ql9CU0I4RFpMYWp6a0E?oc=5",
-     "vremya": "2026-12-22T13:47Z"
     }
    ]
   },
@@ -269,30 +219,44 @@
    ]
   },
   {
-   "tema": "El PNV y Coalición Canaria tendrán grupo propio en el Congreso de los Diputados con Maribel Vaquero de portavoz - RTVE.es",
+   "tema": "Abascal da por \"hecha\" la investidura de Feijóo, pero no sabe \"cuál será la posición de Vox después\" - RTVE.es",
    "izdaniy": 2,
    "izdaniya": [
-    "Europa Press",
+    "El País",
     "RTVE"
    ],
-   "pervoe": "2026-12-22T12:54Z",
-   "poslednee": "2026-12-22T12:57Z",
+   "pervoe": "2026-12-22T13:06Z",
+   "poslednee": "2026-12-22T13:47Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-pnv-cc-sellan-grupo-parlamentario-conjunto-congreso-maribel-vaquero-portavoz-20261222135447.html",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlBXbjlQXzJCMkFyMnpvX1V6REw5RG53RzhIZENRSlB2TWJsM0FtZ0VKU3RTVS01b3EyeWw2WURCc3J6dnF5aFRDWUUxcFdPd05IYS1zUDBTRzB1SlVNbDBqRUlsSlJ5Yy13VDY2Y2xpOXQwYWd0RGxwQUdZaUkxTlN5QzY5SjNGYUNzdWZQY1BMNTlWTHF5WjZPaEtlU1p4U0RJaUxJOWNhbTc4WG5hdEoxN2FuV3hoN1pXcTZn?oc=5"
+    "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
+    "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
+    "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnNvZnNMVkJiUmVvaVFtcFBMVGFRMUZOVXprME5QSDFpMFJWb1V0VVlKeEZqUTBnaUFVWmlvYVpaZGtrWFBRMFluaWZWUlMwX2FpWE41c3BVSHhWckI2YlZoRGFNZVVXemZBU2NCdzdPSGtRbzNtc3U4WjF3Vmk2T1B6NWh1MXhPdG5yWkpqNnFSOEY5Ql9CU0I4RFpMYWp6a0E?oc=5"
    ],
    "zametki": [
     {
-     "izd": "Europa Press",
-     "zagolovok": "PNV y CC sellan su grupo parlamentario conjunto en el Congreso, con Maribel Vaquero como portavoz",
-     "ssylka": "https://www.europapress.es/nacional/noticia-pnv-cc-sellan-grupo-parlamentario-conjunto-congreso-maribel-vaquero-portavoz-20261222135447.html",
-     "vremya": "2026-12-22T12:54Z"
+     "izd": "El País",
+     "zagolovok": "Vox despeja la investidura de Feijóo, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
+     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
+     "vremya": "2026-12-22T13:06Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Abascal asegura que “la investidura está hecha”, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
+     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
+     "vremya": "2026-12-22T13:06Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Vox despeja la investidura de Feijóo, pero mantiene la incógnita sobre su entrada en el Gobierno",
+     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
+     "vremya": "2026-12-22T13:06Z"
     },
     {
      "izd": "RTVE",
-     "zagolovok": "El PNV y Coalición Canaria tendrán grupo propio en el Congreso de los Diputados con Maribel Vaquero de portavoz - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlBXbjlQXzJCMkFyMnpvX1V6REw5RG53RzhIZENRSlB2TWJsM0FtZ0VKU3RTVS01b3EyeWw2WURCc3J6dnF5aFRDWUUxcFdPd05IYS1zUDBTRzB1SlVNbDBqRUlsSlJ5Yy13VDY2Y2xpOXQwYWd0RGxwQUdZaUkxTlN5QzY5SjNGYUNzdWZQY1BMNTlWTHF5WjZPaEtlU1p4U0RJaUxJOWNhbTc4WG5hdEoxN2FuV3hoN1pXcTZn?oc=5",
-     "vremya": "2026-12-22T12:57Z"
+     "zagolovok": "Abascal da por \"hecha\" la investidura de Feijóo, pero no sabe \"cuál será la posición de Vox después\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnNvZnNMVkJiUmVvaVFtcFBMVGFRMUZOVXprME5QSDFpMFJWb1V0VVlKeEZqUTBnaUFVWmlvYVpaZGtrWFBRMFluaWZWUlMwX2FpWE41c3BVSHhWckI2YlZoRGFNZVVXemZBU2NCdzdPSGtRbzNtc3U4WjF3Vmk2T1B6NWh1MXhPdG5yWkpqNnFSOEY5Ql9CU0I4RFpMYWp6a0E?oc=5",
+     "vremya": "2026-12-22T13:47Z"
     }
    ]
   },
@@ -634,26 +598,6 @@
      "zagolovok": "Salud alerta de que la gripe alcanza los 114,62 casos por 100.000 habitantes en La Rioja - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcWM3TEtDWkdZdE9JQ1dXLWFibmVwaHhIN2paYjNwZHo1T05UcDZWRW1MWnRHcG92TklyLW53bThHbHFKa2JuTXNtZ1RkS0RLX3dDTWt1VDJKSExsUmNRZEE1SHNpZWtvSFlaSnpaa2k3d0hsenN6TkxoY1AwWVEyRE1VT0FDUlhxM0czeTlROVg4SEVsbXRRT2FtWWFQZUpsb1p4WkJnN01tUF9scktFd0RuSVIxbEJ5d2lYX2VZQlk5UQ?oc=5",
      "vremya": "2026-12-22T13:35Z"
-    }
-   ]
-  },
-  {
-   "tema": "Vox despeja la investidura de Feijóo, pero mantiene la incógnita sobre su entrada en el Gobierno",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-22T13:06Z",
-   "poslednee": "2026-12-22T13:06Z",
-   "ssylki": [
-    "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Vox despeja la investidura de Feijóo, pero mantiene la incógnita sobre su entrada en el Gobierno",
-     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
-     "vremya": "2026-12-22T13:06Z"
     }
    ]
   }
