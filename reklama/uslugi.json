@@ -1,0 +1,896 @@
+{
+ "_kak": "Правится только командой reklama/reklama.py, руками не трогать",
+ "uslugi": {
+  "avto": {
+   "nazvanie": "Аренда авто по Испании и Европе",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "arenda_avto",
+    "avto_svoey"
+   ]
+  },
+  "bilety": {
+   "nazvanie": "Дешёвые авиабилеты из Испании",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "bilety",
+    "polet"
+   ]
+  },
+  "oteli": {
+   "nazvanie": "Ищете отель? 3 варианта на ваши даты с реальными ценами",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "oteli",
+    "otel_pervye"
+   ]
+  },
+  "falyas": {
+   "nazvanie": "Отели на Фальяс в Валенсии, 15–20 марта: 3 варианта с реальными ценами",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "sroki": {
+   "nazvanie": "Когда у вас 5 лет для ПМЖ и когда менять TIE: посчитает и напомнит бот",
+   "vid": "yurist",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "simbye": {
+   "nazvanie": "eSIM −15% по промокоду KALMYKOV — интернет в поездке",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "esim"
+   ]
+  },
+  "transfer": {
+   "nazvanie": "Трансфер из аэропорта — заранее и по фиксированной цене",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "transfer"
+   ]
+  },
+  "ekskursii": {
+   "nazvanie": "Экскурсии по Испании на русском от местных гидов",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "ekskursii"
+   ]
+  },
+  "muzei": {
+   "nazvanie": "Экскурсии и билеты на достопримечательности по всему миру",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "tiqets": {
+   "nazvanie": "Билеты в музеи без очереди",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "audiogid": {
+   "nazvanie": "Аудиогид на русском в телефоне — гуляете сами",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "sputnik": {
+   "nazvanie": "Экскурсии по Валенсии, Барселоне и Мадриду на русском",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "bagazh": {
+   "nazvanie": "Камера хранения — оставить чемодан на пару часов",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "bagazh",
+    "bagazh_vecher"
+   ]
+  },
+  "vio": {
+   "nazvanie": "Отели по всему миру с реальными ценами",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "airalo": {
+   "nazvanie": "eSIM Airalo — интернет по всей Европе без роуминга",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "esim": {
+   "nazvanie": "eSIM Yesim — интернет в 200+ странах",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "economybookings": {
+   "nazvanie": "Прокат авто в аэропортах Испании — сравнение цен",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "qeeq": {
+   "nazvanie": "Прокат авто на долгий срок дешевле",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "autoeurope": {
+   "nazvanie": "Прокат авто с базовой страховкой в цене",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "getrentacar": {
+   "nazvanie": "Машина от местных прокатов без большого депозита",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "welcome": {
+   "nazvanie": "Встреча в аэропорту с водителем, цена известна заранее",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "aviaapp": {
+   "nazvanie": "Приложение Aviasales — сообщит, когда билет подешевеет",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "kompensaciya": {
+   "nazvanie": "Задержали или отменили рейс — проверьте, положена ли компенсация",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "reys",
+    "reys_otmenili"
+   ]
+  },
+  "yuristy": {
+   "nazvanie": "Бесплатная консультация юриста: ВНЖ, временная защита, налоги",
+   "vid": "yurist",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "yurist",
+    "yuristy",
+    "zashita_vnzh",
+    "nalogi",
+    "avtonomo"
+   ]
+  },
+  "strahovka": {
+   "nazvanie": "Страховка квартиры, здоровья, жизни — напишите специалисту",
+   "vid": "partner",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "strahovka",
+    "strahovka_vnzh"
+   ]
+  },
+  "ipoteka": {
+   "nazvanie": "Ипотека в Испании — брокер подберёт банк, помогает и после отказов",
+   "vid": "partner",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "ipoteka"
+   ]
+  },
+  "rastamozhka": {
+   "nazvanie": "Растаможка и перерегистрация авто, обмен прав, пригон и покупка на аукционах",
+   "vid": "partner",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "avto"
+   ]
+  },
+  "investory": {
+   "nazvanie": "Квартиры с жильцами и с торгов — для инвесторов",
+   "vid": "partner",
+   "status": "снято",
+   "data": "10.12.2026",
+   "plashki": [],
+   "pochemu": "Квартиры с жильцами и торги не рекламируем"
+  },
+  "oae": {
+   "nazvanie": "Квартира в Дубае и Эмиратах: подбор под ваш бюджет, для жизни или сдачи",
+   "vid": "partner",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "dubai"
+   ]
+  },
+  "mebel": {
+   "nazvanie": "Кухни, шкафы и гардеробные на заказ в Валенсии: замер, изготовление и установка",
+   "vid": "partner",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "kuhni"
+   ]
+  },
+  "remont": {
+   "nazvanie": "Ремонт квартиры под ключ",
+   "vid": "partner",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "remont"
+   ]
+  },
+  "kondicionery": {
+   "nazvanie": "Кондиционеры: установка и чистка",
+   "vid": "partner",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "kond"
+   ]
+  },
+  "legalizaciya": {
+   "nazvanie": "Перевод денег из Украины в Испанию с документами для испанского банка",
+   "vid": "partner",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "perevod",
+    "perevod_ua"
+   ]
+  },
+  "zhile": {
+   "nazvanie": "Снять, сдать, купить или продать квартиру в Валенсии и Гандии: агент ответит на вашу заявку",
+   "vid": "partner",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "zhile"
+   ]
+  },
+  "upravlenie": {
+   "nazvanie": "Сдаёте квартиру в Валенсии? Управление под ключ: посуточно, надолго или по комнатам",
+   "vid": "partner",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "upravlenie"
+   ]
+  },
+  "bbva": {
+   "nazvanie": "Счёт в BBVA и бонус до 450 € по коду приглашения",
+   "vid": "partner",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "cheklist": {
+   "nazvanie": "Бесплатный чек-лист: 10 пунктов до подписи договора аренды",
+   "vid": "svoe",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "oshibki": {
+   "nazvanie": "Переходите с защиты на ВНЖ? Бесплатная шпаргалка: 5 ошибок, на которых теряют месяцы",
+   "vid": "yurist",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "shpargalki"
+   ]
+  },
+  "razbor": {
+   "nazvanie": "Разбор договора аренды — от 80 €",
+   "vid": "svoe",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "dogovor"
+   ]
+  },
+  "priehal": {
+   "nazvanie": "Гайд «Приехал в Испанию»: защита, TIE, прописка, банк — всё по шагам, с телефонами",
+   "vid": "svoe",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "arendagaid": {
+   "nazvanie": "Гайд «Аренда жилья в Испании»: что проверить, прежде чем отдать деньги",
+   "vid": "svoe",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "arenda"
+   ]
+  },
+  "videogaid": {
+   "nazvanie": "Видеогайд «Договор без ловушек»: проверьте свой договор аренды сами — 29 €",
+   "vid": "svoe",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "montazh": {
+   "nazvanie": "Монтаж роликов через Telegram-бота — 200 бесплатных кредитов",
+   "vid": "partner",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "espanole": {
+   "nazvanie": "Испанский в Валенсии — школа Españolé: курсы от 16 лет, жильё от школы, экзамен DELE",
+   "vid": "partner",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "shkoly"
+   ]
+  },
+  "aip": {
+   "nazvanie": "Учебная виза в Испанию — годовой курс испанского в AIP Language Institute",
+   "vid": "partner",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "shkoly_viza"
+   ]
+  },
+  "euroace": {
+   "nazvanie": "Разговорный испанский вечером после работы — школа Euroace в Валенсии",
+   "vid": "partner",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "vpn": {
+   "nazvanie": "VPN NordVPN: свои сайты, банк и ТВ из Испании, защита в кафе и аэропорту",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "vpn",
+    "vpn_bank"
+   ]
+  },
+  "surfshark": {
+   "nazvanie": "VPN Surfshark: одна подписка на все телефоны и ноутбуки семьи",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "hidemy": {
+   "nazvanie": "VPN HideMy.name: сайт и поддержка на русском",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "petplan": {
+   "nazvanie": "Страховка для собаки или кошки в Испании — лечение и ответственность",
+   "vid": "partner",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "pitomets"
+   ]
+  },
+  "petgood": {
+   "nazvanie": "Корм, лакомства и всё для питомца с доставкой по Испании",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "fit2trip": {
+   "nazvanie": "Страховка в поездку онлайн — оформляется за пару минут",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "amigo": {
+   "nazvanie": "eSIM Amigo — интернет в поездке без роуминга",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "talkual": {
+   "nazvanie": "Фрукты и овощи с фермы с доставкой по Испании — Talkual",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "englisharmy": {
+   "nazvanie": "Духи, украшения и одежда известных марок — English Army",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "vosk": {
+   "nazvanie": "Музей восковых фигур Барселоны — билеты онлайн",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "vino": {
+   "nazvanie": "Вино к праздникам с доставкой по Испании — 8Wines",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "chay": {
+   "nazvanie": "Чай и подарочные наборы к Новому году — Moychay Barcelona",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "podarok": {
+   "nazvanie": "Подарок с доставкой по Испании вместо букета — En Vez de Flores",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "vpechatleniya": {
+   "nazvanie": "Подарок-впечатление: ужин, СПА, приключения — Repagalia",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "kemping": {
+   "nazvanie": "Кемпинги и глэмпинги в Испании и Европе — Campcation",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "nordpass": {
+   "nazvanie": "NordPass: все пароли семьи в одном надёжном месте",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "kosmetika": {
+   "nazvanie": "Натуральная косметика и подарочные наборы с доставкой по Испании — Vixxar",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "tehnika": {
+   "nazvanie": "Телефоны и гаджеты Xiaomi, OPPO, Vivo, включая модели, которых нет в Испании — Gshopper",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "odezhda": {
+   "nazvanie": "Недорогая женская одежда с доставкой по Испании — Newchic",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "paromy": {
+   "nazvanie": "Паромы на Майорку, Ибицу, в Марокко и Италию — сравнить цены и рейсы",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "paromy"
+   ]
+  },
+  "lampy": {
+   "nazvanie": "Лампы и свет для дома с доставкой по Испании — Minspira",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "tekstil": {
+   "nazvanie": "Постельное бельё и полотенца для дома — Resuinsa Home",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "zaryad": {
+   "nazvanie": "Зарядные станции ALLPOWERS: свет, роутер и телефоны работают, даже когда отключили электричество",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "notino": {
+   "nazvanie": "Духи и косметика NOTINO: больше 80 000 товаров с доставкой по Испании",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "radio": {
+   "nazvanie": "Радиоприёмники Sangean, есть на батарейках, работают и без электричества",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "ecoflow": {
+   "nazvanie": "Зарядные станции EcoFlow для дома, дачи и кемпинга",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "iati": {
+   "nazvanie": "Страховка в поездку IATI онлайн за пару минут, есть варианты для визы",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "axa": {
+   "nazvanie": "Страховка в поездку AXA: отпуск, круизы, учёба, полис сразу на почту",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "preply": {
+   "nazvanie": "Уроки английского, испанского и других языков онлайн с репетитором — Preply",
+   "vid": "partner",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "trainline": {
+   "nazvanie": "Билеты на поезда Renfe, Iryo, Ouigo и по Европе в одном поиске",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "poezda"
+   ]
+  },
+  "ferryhopper": {
+   "nazvanie": "Паромы на Балеары, в Грецию, Италию и Марокко — Ferryhopper",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "gocity": {
+   "nazvanie": "Одна карта на музеи Барселоны и Мадрида — выходит дешевле, чем по отдельности",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "saily": {
+   "nazvanie": "eSIM Saily от создателей NordVPN: интернет в поездке без роуминга",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "philips": {
+   "nazvanie": "Аэрогрили, кофемашины и утюги Philips из официального магазина",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "tiendanimal": {
+   "nazvanie": "Корм, игрушки и лежанки для питомцев — Tiendanimal",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "moulinex": {
+   "nazvanie": "Кофеварки, блендеры и аэрогрили Moulinex из официального магазина",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "soll": {
+   "nazvanie": "Куртки, штаны и термобельё для лыж и сноуборда — Söll",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "tui": {
+   "nazvanie": "Экскурсии, билеты в музеи и парки развлечений по всей Испании и миру — TUI Musement",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "wattcycle": {
+   "nazvanie": "Аккумуляторы WattCycle для дома, автодома и лодки: свет и холодильник работают, даже когда отключили электричество",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "anker": {
+   "nazvanie": "Пауэрбанки и зарядки Anker на Amazon −10% по коду ANKER10 до 20 декабря",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "medicube": {
+   "nazvanie": "Корейская косметика Medicube на Amazon −15% по коду ESMEDICUBE15 до 20 декабря",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "iberdrola": {
+   "nazvanie": "Договор на свет и газ с Iberdrola можно оформить онлайн за несколько минут",
+   "vid": "partner",
+   "status": "пауза",
+   "data": "18.12.2026",
+   "plashki": [],
+   "pochemu": "ждём ответа Tradedoubler"
+  },
+  "igry": {
+   "nazvanie": "Официальные ключи к компьютерным играм для Steam, Epic и GOG со скидками — Fortuna Digital",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "honor": {
+   "nazvanie": "Меняете телефон? Смартфоны, ноутбуки и часы HONOR из официального магазина в Испании",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "maikai": {
+   "nazvanie": "Натуральные лакомства и добавки для собак и кошек с доставкой за 1–2 дня — Maikai Pets",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "lakomstva"
+   ]
+  },
+  "dropply": {
+   "nazvanie": "Протеин, креатин и витамины для тренировок с доставкой по Испании — Dropply",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "protein"
+   ]
+  },
+  "sailo": {
+   "nazvanie": "Аренда лодки или яхты на день: Валенсия, Балеары и всё Средиземное море",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "planb": {
+   "nazvanie": "Жильё в поездку: пишете даты и бюджет, а хозяева сами присылают варианты",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "audible": {
+   "nazvanie": "Аудиокниги и подкасты Audible: слушать в дороге и учить язык",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "alinovym": {
+   "nazvanie": "AliExpress: скидки на первый заказ, доставка в Испанию",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "alisklad": {
+   "nazvanie": "AliExpress в Испании — ищите товары с отправкой из Испании",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "alidom": {
+   "nazvanie": "Мелочи для дома с AliExpress — дешевле, чем в магазинах",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "aliavto": {
+   "nazvanie": "Автотовары с AliExpress: держатели, регистраторы, чехлы",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "alitech": {
+   "nazvanie": "Пауэрбанки, зарядки и чехлы для телефона с AliExpress",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "pokupkagaid": {
+   "nazvanie": "Гайд «Покупка жилья в Испании 2027»: налоги по регионам, ипотека и калькулятор расходов — 19 €",
+   "vid": "svoe",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "poiskgaid": {
+   "nazvanie": "Таблица поиска квартиры: сравните варианты, посчитайте деньги на въезд и узнайте свои права — 5 €",
+   "vid": "svoe",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "hozyaingaid": {
+   "nazvanie": "Таблица хозяина квартиры: аренда, расходы, налоги и правила 2027 года в одном месте — 9 €",
+   "vid": "svoe",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "ispanskiygaid": {
+   "nazvanie": "Испанский для жизни: 100 фраз для врача, банка, школы и миграционной службы с произношением — 6 €",
+   "vid": "svoe",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "valenciagaid": {
+   "nazvanie": "Валенсия за 3 дня: маршрут по часам, еда, транспорт и планировщик поездки — 6 €",
+   "vid": "svoe",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "gid_valensiya"
+   ]
+  },
+  "fallasgaid": {
+   "nazvanie": "Гайд «Фальяс 2027 в Валенсии»: что смотреть, когда и где жить — 4,95 € до 31 января",
+   "vid": "svoe",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "amazon": {
+   "nazvanie": "Что купить в съёмную квартиру в Испании — подборка на Amazon (партнёрская ссылка)",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "amazones": {
+   "nazvanie": "Amazon Испании — всё с доставкой, часто на следующий день (партнёрская ссылка)",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "amazonofertas": {
+   "nazvanie": "Скидки дня на Amazon Испании (партнёрская ссылка)",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "alirasprodazha": {
+   "nazvanie": "AliExpress на испанском — акции и купоны каждый день",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "strahovka-poezdka": {
+   "nazvanie": "Страховка в поездку",
+   "vid": "partner",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": [
+    "strahovka_poezdka"
+   ]
+  },
+  "poezdki": {
+   "nazvanie": "Все поездки, раздел сайта",
+   "vid": "poezdka",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "ekonomika": {
+   "nazvanie": "Канал экономики",
+   "vid": "kanal",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "novosti": {
+   "nazvanie": "Канал новостей",
+   "vid": "kanal",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "sait": {
+   "nazvanie": "Главная сайта",
+   "vid": "svoe",
+   "status": "работает",
+   "data": "22.12.2026",
+   "plashki": []
+  },
+  "avtobus": {
+   "nazvanie": "Автобусы",
+   "vid": "partner",
+   "status": "снято",
+   "data": "02.12.2026",
+   "plashki": [],
+   "pochemu": "нет партнёра"
+  }
+ }
+}

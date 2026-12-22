@@ -23,6 +23,9 @@ const GUIDES = {
 // 22.11.2026: короткие ссылки на услуги для постов и каналов — kalmykovgroup.com/go/<услуга>. Партнёра меняем здесь, старые посты не трогаем
 // WhatsApp Евгения с подставленным текстом
 const WA = t => 'https://wa.me/34624916605?text=' + encodeURIComponent(t);
+// 22.12.2026: снятые партнёры. Пишет reklama/reklama.py snyat: ключ → на что вести старые ссылки ('' — каталог специалистов)
+const SNYATO = {
+};
 const SERVICES = {
   avto: 'https://www.discovercars.com/?a_aid=kalmykovgroup',
   bilety: 'https://kalmykovgroup.com/go/tp/aviasales/Y9TqwkLa?erid=2VtzqvviSsy',
@@ -214,6 +217,10 @@ export function naYazyke(key, url, lang) {
   return url;
 }
 export async function onRequestGet({ params, env, request, waitUntil }) {
+  if (Object.hasOwn(SNYATO, params.key)) {
+    const src = (new URL(request.url).searchParams.get('src') || 'go').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20) || 'go';
+    return Response.redirect(SITE + (SNYATO[params.key] ? '/go/' + SNYATO[params.key] : '/specialisty/') + '?src=' + src, 302);
+  }
   // 04.12.2026: платные гайды — в бот с меткой источника (?src=nov → start=buy-pervye_nov), счётчик go:<ключ> и go:<ключ>:<метка>
   const BUY = { priehal: 'pervye', 'arendagaid': 'arenda', videogaid: 'video', fallasgaid: 'fallas', pokupkagaid: 'pokupka', poiskgaid: 'poisk', hozyaingaid: 'hozyain', ispanskiygaid: 'ispanskiy', valenciagaid: 'valencia' }; // 10.12.2026: +5 гайдов
   // 13.12.2026 (Евгений): шпаргалка «5 ошибок при переходе с защиты» — клик из рекламы ведёт НА САЙТ, на страницу шпаргалки (там бот, PDF и юристы)

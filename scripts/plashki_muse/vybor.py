@@ -9,6 +9,9 @@ D=os.path.dirname(os.path.abspath(__file__)); S=json.load(open(f'{D}/spisok.json
 # 21.12.2026: круг 30 — 16 поездки и VPN, юристы 5, партнёры 7, своё 2; плашки-ситуации Muse
 # 21.12.2026 вечер: zhile (Сергей: снять, сдать, купить, продать) вместо медстраховки, страховка для ВНЖ в круге осталась
 KRUG=['oteli', 'yurist', 'otel_pervye', 'shkoly', 'bilety', 'vpn_bank', 'ipoteka', 'reys_otmenili', 'strahovka_vnzh', 'arenda_avto', 'zashita_vnzh', 'rodnye', 'esim', 'perevod', 'bagazh_vecher', 'yuristy', 'poezda', 'avto', 'transfer', 'vpn', 'shkoly_viza', 'avto_svoey', 'yurist', 'strahovka_poezdka', 'shpargalki', 'paromy', 'zhile', 'polet', 'yuristy', 'vse_dlya_zhizni']
+# 22.12.2026: снятые и приостановленные услуги пишет reklama/reklama.py в snyato.json — их плашки не ставим ни по кругу, ни по теме
+SN=set(json.load(open(f'{D}/snyato.json'))) if os.path.exists(f'{D}/snyato.json') else set()
+KRUG=[i for i in KRUG if i not in SN]; S=[x for x in S if x['imya'] not in SN]
 def png(i): return f'{D}/png/{i}.png'
 def krug(n): return KRUG[n%len(KRUG)]
 # концовка: по её тексту найти плашку той же темы (первое совпадение)
@@ -16,7 +19,7 @@ TX=[('снять, сдать|сдать, купить|купить или про
 def po_tekstu(t,zapas=None):
     t=t.lower()
     for r,k in TX:
-        if re.search(r,t): return k
+        if k not in SN and re.search(r,t): return k
     return zapas
 if __name__=='__main__':
     if sys.argv[1:2]==['krug']: print(krug(int(sys.argv[2])))
