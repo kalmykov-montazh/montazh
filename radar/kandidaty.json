@@ -1,16 +1,58 @@
 {
- "obnovleno": "2026-12-22T07:54Z",
+ "obnovleno": "2026-12-22T08:14Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 14 свежих",
+  "EFE: 5 подходящих из 12 свежих",
   "RTVE: 0 подходящих из 99 свежих",
-  "El País: 0 подходящих из 3 свежих",
-  "El Mundo: 2 подходящих из 3 свежих",
-  "20minutos: 1 подходящих из 30 свежих",
-  "Europa Press: 6 подходящих из 10 свежих",
+  "El País: 0 подходящих из 2 свежих",
+  "El Mundo: 3 подходящих из 7 свежих",
+  "20minutos: 1 подходящих из 26 свежих",
+  "Europa Press: 7 подходящих из 10 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "¿Dónde puedes comprar vivienda si te toca El Gordo? - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-22T06:01Z",
+   "poslednee": "2026-12-22T08:13Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yeWpHY0FYQV96MnM2WldveE5iUTJrZGhiOURPU0VnWTFHanI5WVV0OU9pckF1TXlCT29wYjBOOFFSdGF0WWp0aVduSTZucm5rVDBmbGU2V21qbHpLLTAxUkEwcURtemRQLVh5Y1Q4UjFjVmYzbjV0TGtn?oc=5",
+    "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b23c64ee4d4d8af348b45a6.html",
+    "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a2477fdddff13268b45c9.html",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlVsNnY1UG5xMWQwVmxRS1JWbllVMU1kM3J1WWVEb2tuSlluREl0SXlfNFhZcW83ejhaeDduY1B5cTJmWUpwd21xYUZ4TE90LVpjZWFBT2Z4OTQ4WG5pN2VBSU1XVWJJZlRCQ2ZHdEU3bXhXN2tnVUV2VVVwUG9xbDJXY09yLUdKTERv?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Cuánto tienes que pagar a Hacienda si te toca un premio de la Lotería de Navidad - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yeWpHY0FYQV96MnM2WldveE5iUTJrZGhiOURPU0VnWTFHanI5WVV0OU9pckF1TXlCT29wYjBOOFFSdGF0WWp0aVduSTZucm5rVDBmbGU2V21qbHpLLTAxUkEwcURtemRQLVh5Y1Q4UjFjVmYzbjV0TGtn?oc=5",
+     "vremya": "2026-12-22T06:01Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "¿Cuánto dinero se queda Hacienda de cada premio de la Lotería de Navidad 2026?",
+     "ssylka": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b23c64ee4d4d8af348b45a6.html",
+     "vremya": "2026-12-22T06:10Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "¿Dónde puedes comprar vivienda si te toca El Gordo de la Lotería de Navidad? Su precio reduce el alcance del premio",
+     "ssylka": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a2477fdddff13268b45c9.html",
+     "vremya": "2026-12-22T07:24Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "¿Dónde puedes comprar vivienda si te toca El Gordo? - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlVsNnY1UG5xMWQwVmxRS1JWbllVMU1kM3J1WWVEb2tuSlluREl0SXlfNFhZcW83ejhaeDduY1B5cTJmWUpwd21xYUZ4TE90LVpjZWFBT2Z4OTQ4WG5pN2VBSU1XVWJJZlRCQ2ZHdEU3bXhXN2tnVUV2VVVwUG9xbDJXY09yLUdKTERv?oc=5",
+     "vremya": "2026-12-22T08:13Z"
+    }
+   ]
+  },
   {
    "tema": "El Gobierno publica en el BOE el indulto del ex fiscal general del Estado - EFE - Agencia de noticias",
    "izdaniy": 2,
@@ -96,42 +138,15 @@
    ]
   },
   {
-   "tema": "¿Cuánto dinero se queda Hacienda de cada premio de la Lotería de Navidad 2026?",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-22T06:01Z",
-   "poslednee": "2026-12-22T06:10Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yeWpHY0FYQV96MnM2WldveE5iUTJrZGhiOURPU0VnWTFHanI5WVV0OU9pckF1TXlCT29wYjBOOFFSdGF0WWp0aVduSTZucm5rVDBmbGU2V21qbHpLLTAxUkEwcURtemRQLVh5Y1Q4UjFjVmYzbjV0TGtn?oc=5",
-    "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b23c64ee4d4d8af348b45a6.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Cuánto tienes que pagar a Hacienda si te toca un premio de la Lotería de Navidad - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yeWpHY0FYQV96MnM2WldveE5iUTJrZGhiOURPU0VnWTFHanI5WVV0OU9pckF1TXlCT29wYjBOOFFSdGF0WWp0aVduSTZucm5rVDBmbGU2V21qbHpLLTAxUkEwcURtemRQLVh5Y1Q4UjFjVmYzbjV0TGtn?oc=5",
-     "vremya": "2026-12-22T06:01Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "¿Cuánto dinero se queda Hacienda de cada premio de la Lotería de Navidad 2026?",
-     "ssylka": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b23c64ee4d4d8af348b45a6.html",
-     "vremya": "2026-12-22T06:10Z"
-    }
-   ]
-  },
-  {
-   "tema": "ERC ocupará un puesto en la Mesa del Congreso y Frente Amplio en la del Senado",
+   "tema": "ERC tendrá un puesto en la Mesa del Congreso por primera vez en su historia tras el pacto con PSOE y Frente Amplio, que estará en la del Senado",
    "izdaniy": 1,
    "izdaniya": [
     "El Mundo"
    ],
    "pervoe": "2026-12-22T07:50Z",
-   "poslednee": "2026-12-22T07:50Z",
+   "poslednee": "2026-12-22T07:59Z",
    "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html",
     "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html"
    ],
    "zametki": [
@@ -140,6 +155,12 @@
      "zagolovok": "ERC ocupará un puesto en la Mesa del Congreso y Frente Amplio en la del Senado",
      "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html",
      "vremya": "2026-12-22T07:50Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "ERC tendrá un puesto en la Mesa del Congreso por primera vez en su historia tras el pacto con PSOE y Frente Amplio, que estará en la del Senado",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html",
+     "vremya": "2026-12-22T07:59Z"
     }
    ]
   },
