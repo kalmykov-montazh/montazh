@@ -354,6 +354,8 @@ def main():
         pw = 860  # 19.12.2026: плашка Мус как можно шире (до 980), пока вся помещается над головой
         for w_ in (980, 940, 900, 860, 820, 780, 740, 700, 660):
             if FB is None or okno(S['t'], S['t'] + S['dur']) or 45 + pim.height * w_ / pim.width < FB[1] - FB[3] * 0.5: pw = w_; break
+        else:  # 23.12.2026: лицо крупно — плашку ужимаем до макушки, вниз на грудь не уводим
+            w_ = int(min(860, (SKR_NIZ[0] - 40) * pim.width / pim.height)); pw = w_ if w_ >= 520 else pw
         ph = int(pim.height * pw / pim.width); card = pim.resize((pw, ph), Image.LANCZOS)
     sait_l = rgba_from_pil(card)
     sh_ = sait_l[1].shape[0]
@@ -366,6 +368,7 @@ def main():
                 if not (yc < 1520 and yc + hh > 1330): return yc
         return cands[-1]
     SAIT_Y = free_y(sh_, [70, 45, 25, 560, 1000, 1560])
+    if SAIT_Y >= 560 and SKR_NIZ[0] - sh_ >= 20: SAIT_Y = max(20, min(45, int(SKR_NIZ[0] - sh_)))  # 23.12.2026: плашка всегда над головой, если помещается до макушки
     ok_ = okno(S['t'], S['t'] + S['dur'])
     if ok_: SAIT_Y = ok_[1] + 33 if ok_[0] < 300 else max(30, (ok_[0] - sh_) // 2 - 10)
     print('плашка y', SAIT_Y)
