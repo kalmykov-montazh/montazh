@@ -11,10 +11,23 @@ F=lambda s,p=M9: ImageFont.truetype(p,s)
 C={}; D=os.path.dirname(os.path.abspath(sys.argv[1])); C['D']=D; exec(open(sys.argv[1]).read(),globals(),C)
 def run(*a): subprocess.run([str(x) for x in a],check=True)
 # ---------- звук
+def tihie(y,sr):   # вдохи в паузах (22.12.2026): 1) на 24 дБ тише голоса дольше 0,09 с; 2) шум без голоса на 19 дБ тише голоса дольше 0,14 с
+    y=np.asarray(y,np.float32).copy(); h=sr//100; m=len(y)//h; lv=20*np.log10(np.sqrt((y[:m*h].reshape(-1,h)**2).mean(1))+1e-6); v90=np.percentile(lv,90); go=np.zeros(m,bool)
+    for i in range(m):
+        z=y[max(0,i*h-h):i*h+2*h]; z=z-z.mean(); f=np.fft.rfft(z,4096); c=np.fft.irfft(np.abs(f)**2)[:len(z)]; lo,hi=int(sr/300),int(sr/75); go[i]=len(z)>hi and c[lo:hi].max()>.5*c[0]+1e-9
+    g=np.ones(m,np.float32)
+    for q,n_,k in ((lv<v90-24,9,.1),((lv<v90-19)&(~go|(lv<v90-24)),14,.15)):
+        i=0
+        while i<m:
+            j=i
+            while j<m and q[j]: j+=1
+            if j-i>=n_: a_,b_=(i+3 if i else 0),(j-2 if j<m else m); g[a_:b_]=np.minimum(g[a_:b_],k)
+            i=max(j,i+1)
+    y[:m*h]*=np.interp(np.arange(m*h),np.arange(m)*h+h/2,np.convolve(np.pad(g,1,'edge'),np.ones(3)/3,'valid')).astype(np.float32); return y
 def vy(p): return sorted(p.get('vyrez',()))   # вырезы внутри куска: [(начало,конец)] в секундах сырой записи (22.12.2026)
 def kuda(p,r):  # время сырой записи -> секунды от начала куска (до ускорения)
     d=0
-    for u,v in vy(p): d+=max(0,min(r,v)-u) if r>u else 0
+    for u,v in vy(p): d+=(max(0,min(r,v)-u) if v>u else v-u) if r>u else 0
     return r-p['a']-d
 def otkuda(p,q):  # обратно
     r=p['a']+q
@@ -49,14 +62,7 @@ def seg_audio():
             i0,i1=int((q[0]-a)*sr),int((q[1]-a)*sr); i0,i1=max(0,i0),min(len(y),i1); g=np.full(i1-i0,10**((q[2] if len(q)>2 else -24)/20),np.float32); n_=min(r_,len(g)//2)
             if n_: g[:n_]=np.linspace(1,g[0],n_) if i0>0 else g[n_]; g[-n_:]=np.linspace(g[-1],1,n_) if i1<len(y) else g[-n_-1]
             y[i0:i1]*=g
-        if C.get('avtotiho',1):   # тихие вдохи в паузах: всё, что на 24 дБ тише голоса дольше 0,09 с, глушим ещё на 20 дБ
-            h_=sr//100; m_=len(y)//h_; lv=20*np.log10(np.sqrt((y[:m_*h_].reshape(-1,h_)**2).mean(1))+1e-6); q_=lv<np.percentile(lv,90)-24; g=np.ones(m_,np.float32); i=0
-            while i<m_:
-                j=i
-                while j<m_ and q_[j]: j+=1
-                if j-i>=9: g[(i+3 if i else 0):(j-2 if j<m_ else m_)]=.1
-                i=max(j,i+1)
-            y[:m_*h_]*=np.interp(np.arange(m_*h_),np.arange(m_)*h_+h_/2,np.convolve(np.pad(g,1,'edge'),np.ones(3)/3,'valid')).astype(np.float32)
+        if C.get('avtotiho',1): y=tihie(y,sr)
         c_=int(.008*sr)
         for u,v in reversed(vy(p)):
             i0,i1=int((u-a)*sr),int((v-a)*sr); l_,r2=y[:i0].copy(),y[i1:].copy(); m_=min(c_,len(l_),len(r2)); w_=np.linspace(0,1,m_); l_[-m_:]*=1-w_; r2[:m_]*=w_; y=np.concatenate([l_,r2])
@@ -68,7 +74,9 @@ def seg_audio():
             i0=int(np.searchsorted(cv,c/tot+1e-4)); c+=len(q)+1; i1=int(np.searchsorted(cv,min(1,c/tot)-1e-4)); out.append([q,t+i0/100/SP,t+i1/100/SP])
         tochnye(out,a,b,t,p); P.append(dict(p,t0=t,t1=t+L,words=out)); t+=L; fs.append(f)
     open(f'{D}/l.txt','w').write(''.join(f"file '{q}'\n" for q in fs)); run('ffmpeg','-v','error','-y','-f','concat','-safe',0,'-i',f'{D}/l.txt',f'{D}/body.wav')
-    e0,e1=C['end_seg']; run('ffmpeg','-v','error','-y','-ss',e0,'-to',e1,'-i',C['end_snd'],'-af',f'afade=t=in:d=0.02,afade=t=out:st={e1-e0-0.05}:d=0.05,atempo={SP},highpass=f=70','-ac',1,'-ar',48000,f'{D}/end.wav')
+    e0,e1=C['end_seg']; ez_=subprocess.run(['ffmpeg','-v','error','-ss',str(e0),'-to',str(e1),'-i',str(C['end_snd']),'-ac','1','-ar','48000','-f','f32le','-'],capture_output=True).stdout; ez_=tihie(np.frombuffer(ez_,np.float32),48000)
+    q=wave.open(f'{D}/ei.wav','wb'); q.setnchannels(1); q.setsampwidth(2); q.setframerate(48000); q.writeframes((np.clip(ez_,-1,1)*32767).astype('<i2').tobytes()); q.close()
+    run('ffmpeg','-v','error','-y','-i',f'{D}/ei.wav','-af',f'afade=t=in:d=0.02,afade=t=out:st={e1-e0-0.05}:d=0.05,atempo={SP},highpass=f=70','-ac',1,'-ar',48000,f'{D}/end.wav')
     def lufs(f): return float(re.findall(r'I:\s+(-?[\d.]+) LUFS',subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',f,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr)[-1])
     gb,ge=-14.5-lufs(f'{D}/body.wav'),-14.5-lufs(f'{D}/end.wav'); G=0.22; TE=t+G; EL=wave.open(f'{D}/end.wav').getnframes()/48000; TT=TE+EL+0.5
     ts=max(0,pt(P,C['plate'][0])-0.18); C['plate_t']=pt(P,C['plate'][0])
@@ -269,7 +277,7 @@ def main():
             o=t>=pt(P,args[2])-0.05; k=(kind,args[int(o)]); mk=lambda:kartochki.make(args[int(o)])
         if k not in cache: cache[k]=rgba(mk())
         return cache[k]
-    logo=Image.open('/home/claude/p3/kg_big.png').convert('RGBA'); LS=rgba(logo.resize((84,84),Image.LANCZOS)); TL=rgba(title(*C['title'])); tt=pt(P,C['title_end'])
+    logo=Image.open('/home/claude/p3/kg_big.png').convert('RGBA'); LS=rgba(logo.resize((84,84),Image.LANCZOS)); TL=rgba(title(*C['title'])); tt=pt(P,C['title_end']); tt=min([tt]+[e[0]-0.32 for e in EV if e[0]>0.8])   # заголовок уходит до первой карточки
     pl=Image.open(f"/home/claude/p4/plashki/plashka_new_{C['plate'][1]}.png").convert('RGBA'); pl=pl.crop(Image.fromarray((np.array(pl)[:,:,3]>30).astype(np.uint8)*255).getbbox()); pw=min(980,int(pl.width*(C['top']-62)/pl.height)); PL=rgba(pl.resize((pw,int(pl.height*pw/pl.width)),Image.LANCZOS)); t_pl=C['plate_t']; t_pe=min(TB-0.05,t_pl+C['plate'][2])
     gr=(np.clip(1-np.arange(H)/470,0,1)*0.72)[:,None,None].astype(np.float32)
     i=cv2.imread(C['end_bg']); s=max(W/i.shape[1],H/i.shape[0])*1.02; i=cv2.resize(i,None,fx=s,fy=s); i=i[(i.shape[0]-H)//2:][:H,(i.shape[1]-W)//2:][:,:W]; EB=(cv2.GaussianBlur(i,(0,0),8)*0.5).astype(np.uint8)

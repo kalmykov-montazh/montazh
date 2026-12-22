@@ -23,6 +23,19 @@ for n in $ROLIKI; do C=$N/primery/konfigi_22.12/$n.py; mkdir -p $H/s/$n $H/kl/$n
   rclone copy "$D" $H/kl/$n --include "обложка.jpg"; mv $H/kl/$n/обложка.jpg $H/kl/$n/cover.png; [ -f $H/kl/$n/cover.png ] || echo "НЕТ ОБЛОЖКИ $n $D"
 done
 sob(){ n=$1; cd $N; python3 narezka.py $H/s/$n/cfg.py > $H/s/$n/log 2>&1 || { echo "ОШИБКА $n"; tail -3 $H/s/$n/log; return; }; tail -1 $H/s/$n/log
-  F=$H/s/$n/final.mp4; rclone copyto $F "$W/sborka2212/$n.mp4"; cp $H/s/$n/times.json $P/$n.json; bash $S/legkaya_kopiya.sh $F $P/$n.mp4; ffmpeg -v error -y -i $F -vn -ac 1 -c:a libopus -b:a 64k $P/$n.opus; ffmpeg -v error -y -i $F -vf "fps=1,scale=216:-2,tile=9x5" -frames:v 1 $P/$n.jpg; }
+  F=$H/s/$n/final.mp4; rclone copyto $F "$W/sborka2212/$n.mp4"; cp $H/s/$n/times.json $P/$n.json; bash $S/legkaya_kopiya.sh $F $P/$n.mp4 >/dev/null; ffmpeg -v error -y -i $F -vn -ac 1 -c:a libopus -b:a 64k $P/$n.opus; ffmpeg -v error -y -i $F -vf "fps=1,scale=216:-2,tile=9x5" -frames:v 1 $P/$n.jpg; }
 P=$PWD/pics/k; export -f sob; export N H S W P
 echo $ROLIKI | tr ' ' '\n' | xargs -P 2 -I{} bash -c 'sob {}'
+# сверка: GigaAM по готовому звуку
+cd $P/../..; pip install -q --break-system-packages "onnx-asr[cpu,hub]" >/dev/null 2>&1
+cat > sv.py <<'Q'
+import glob,subprocess,numpy as np,onnx_asr,json
+g=onnx_asr.load_model('gigaam-v3-rnnt').with_timestamps()
+for f in sorted(glob.glob('pics/k/*.opus')):
+    x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar','16000','-f','f32le','-'],capture_output=True).stdout,np.float32); T=json.load(open(f[:-5]+'.json')); o=''
+    for a,b,t in T['P']+[(T['TE'],T['TT'],'концовка')]:
+        q=g.recognize(x[max(0,int((a-.05)*16000)):int((b+.08)*16000)],sample_rate=16000); o+=f"{a:.1f} {''.join(q.tokens).replace('▁',' ').strip()} || {t}\n"
+    open(f[:-5]+'.txt','w').write(o)
+Q
+python3 sv.py 2>&1 | grep -v -i "warn\|fetch" | tail -3
+rclone copy $P "$W/sborka2212/kopii"; rm -rf pics/k/*; ls $H/s
