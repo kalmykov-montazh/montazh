@@ -242,6 +242,13 @@ def okno(f,z):
     b=cv2.resize(cv2.GaussianBlur(cv2.resize(c,(108,75)),(0,0),5)[:,20:88],(W,H),interpolation=cv2.INTER_CUBIC); b=cv2.convertScaleAbs(b,alpha=0.62,beta=14)
     b[okno.ram>127]=(252,250,246); v=cv2.resize(c,(WW,HH),interpolation=cv2.INTER_LANCZOS4); v=warm(cv2.addWeighted(v,1.5,cv2.GaussianBlur(v,(0,0),2.4),-0.5,0))
     X0=(W-WW)//2; q=b[Y0:Y0+HH,X0:X0+WW]; b[Y0:Y0+HH,X0:X0+WW]=(v*OK_+q*(1-OK_)).astype(np.uint8); return b
+VOLNY=[(5,1.09),(3,1.0),(8,1.12),(4,1.0),(6,1.08),(3,1.0),(7,1.11),(4,1.0)]
+def kadr(t):
+    t=t%sum(d for d,_ in VOLNY); z0=1.0
+    for d,z1 in VOLNY:
+        if t<=d: return float(z0+(z1-z0)*(0.5-0.5*math.cos(math.pi*t/d)))
+        t-=d; z0=z1
+    return 1.0
 def body(t,P):
     global pm
     k=max([i for i,p in enumerate(P) if p['t0']<=t+1e-6] or [0]); p=P[k]; st=min(p['b'],otkuda(p,(t-p['t0'])*SP))
@@ -253,9 +260,9 @@ def body(t,P):
         g=cv2.cvtColor(f,6).astype(np.float32)/255; a=cv2.resize(pm,(608,1080),interpolation=cv2.INTER_LINEAR); r=(14,14); mg,ma=cv2.blur(g,r),cv2.blur(a,r); A=(cv2.blur(g*a,r)-mg*ma)/(cv2.blur(g*g,r)-mg*mg+2e-3); a=cv2.blur(A,r)*g+cv2.blur(ma-A*mg,r); a=np.clip((a-0.25)/0.5,0,1)[:,:,None]
         q=cv2.resize(f,(152,270),interpolation=cv2.INTER_AREA); aq=cv2.resize(a,(152,270))[:,:,None]; w=1-aq+0.02; num=cv2.GaussianBlur(q*w,(0,0),C['blur']); den=cv2.GaussianBlur(w.astype(np.float32),(0,0),C['blur'])
         bg=cv2.resize((num/den[:,:,None] if den.ndim==2 else num/den).astype(np.float32),(608,1080)); f=(f*a+bg*(1-a)).clip(0,255).astype(np.uint8)
-    z=p.get('z',1.0); s=1920/1080*z; tx=540-(C['fx']-x0)*s if z>1 else 0; ty=(C['top']-C['top_src']*s) if z>1 else 0
-    if z>1: tx=min(0,max(W-608*s,tx)); 
-    SH=C.get('shift',0); M=np.float32([[s if z>1 else 1080/608,0,tx],[0,s,(ty if z>1 else 0)+(SH if z<=1 else 0)]]); f=cv2.warpAffine(f,M,(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT_101)
+    # КАДРИРОВАНИЕ (Евгений 22.12.2026 20:08, обязательно): лёгкое плавное увеличение и уменьшение, без движения вбок и без рывков, опора — макушка. Как в montazh97/p3/compose4.py; скачки крупности 1,07 на стыках убраны
+    z=kadr(t) if C.get('kadr',1) else 1.0; sx,sy,SH=1080/608,1920/1080,C.get('shift',0); ax=(C['fx']-x0)*sx; ay=max(0,C['top'])
+    f=cv2.warpAffine(f,np.float32([[sx*z,0,ax*(1-z)],[0,sy*z,SH*z+ay*(1-z)]]),(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT_101)
     f=cv2.addWeighted(f,1.35,cv2.GaussianBlur(f,(0,0),2.2),-0.35,0); return warm(f)
 body.k=-1
 def main():
@@ -318,7 +325,7 @@ def main():
         while len(ims)%n: ims.append(np.zeros_like(ims[0]))
         cv2.imwrite(f'{D}/still.jpg',np.vstack([np.hstack(ims[k:k+n]) for k in range(0,len(ims),n)])); return
     cov=cv2.resize(cv2.imread(C['cover']),(W,H),interpolation=cv2.INTER_AREA); cv2.imwrite(f'{D}/oblozhka.jpg',cov,[1,93]); BR=int(min(2900,22.5*8192/TT-170))
-    e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',f'{D}/audio.wav','-map','0:v','-map','1:a','-c:v','libx264','-preset','medium','-b:v',f'{BR}k','-maxrate',f'{BR*12//10}k','-bufsize','6000k','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-map_metadata','-1','-movflags','+faststart','-t',f'{TT:.3f}',f'{D}/final.mp4'],stdin=subprocess.PIPE)
+    e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',f'{D}/audio.wav','-map','0:v','-map','1:a','-vf','deband=1thr=0.03:2thr=0.03:3thr=0.03:range=24:blur=1,noise=alls=3:allf=t,format=yuv420p','-c:v','libx264','-preset','fast','-crf','18','-maxrate','10000k','-bufsize','20000k','-x264-params','aq-mode=3','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-map_metadata','-1','-movflags','+faststart','-t',f'{TT:.3f}',f'{D}/final.mp4'],stdin=subprocess.PIPE)
     for n in range(int(round(TT*FPS))): e.stdin.write((cov if n<4 else frame(n/FPS)).tobytes())
-    e.stdin.close(); e.wait(); print('готово',os.path.getsize(f'{D}/final.mp4'))
+    e.stdin.close(); e.wait(); print('кадрирование: волны' if not C.get('okno') else 'кадрирование: НЕТ (лицо в окошке)'); print('готово',os.path.getsize(f'{D}/final.mp4'))
 main()
