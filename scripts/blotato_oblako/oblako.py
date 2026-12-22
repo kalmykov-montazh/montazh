@@ -62,7 +62,14 @@ def main():
     for n in todo:                                            # только нужное: готовое видео, упаковка, обложка
         d = W / 'Брокер' / 'К публикации' / n
         rc('copy', f'{PUBR}/{n}', str(d), '--include', '!!!*.mp4', '--include', 'упаковка.txt',
-           '--include', 'обложка.jpg', check=False)
+           '--include', 'обложка.jpg', '--include', 'обложка инста.jpg', check=False)
+        try:                                                  # 22.12.2026: надпись срезается сеткой Instagram — делаем обложку для инсты
+            if (d / 'обложка.jpg').exists() and not (d / 'обложка инста.jpg').exists():
+                r = subprocess.run([sys.executable, 'scripts/setka_oblozhka.py', str(d / 'обложка.jpg'), str(d / 'обложка инста.jpg'), 'надо'],
+                                   capture_output=True, text=True, timeout=120)
+                print('обложка инста:', n, r.stdout.strip() or r.stderr[-150:])
+        except Exception as ex:
+            print('обложка инста не вышла:', n, ex)
 
     logs = []
     def log(m):

@@ -434,6 +434,16 @@ def _yt_title(title):
         title += ' #shorts'
     return title
 
+def _ig_cover(name, cover_url, key):
+    """22.12.2026: сетка Instagram срезает верх обложки. Рядом лежит «обложка инста.jpg» (надпись ниже) — в Instagram идёт она,
+    в остальные сети обычная обложка.jpg. Нет файла или не загрузился — как раньше."""
+    f = PUB / name / 'обложка инста.jpg'
+    try:
+        return _upload(f, key) if f.exists() else cover_url
+    except Exception as ex:
+        log(f"blotato {name}: обложка инста не загрузилась ({str(ex)[:100]}) — ставлю обычную")
+        return cover_url
+
 def _target(platform, title, cover_url, acc, folder):
     if platform == 'youtube':
         t = {'targetType': 'youtube', 'title': _yt_title(title), 'privacyStatus': 'public',
@@ -803,7 +813,7 @@ def schedule(key, s):
                 continue
             body = {'post': {'accountId': acc[p],
                              'content': {'text': ptext, 'mediaUrls': [tturl if p == 'tiktok' else vurl], 'platform': p},
-                             'target': _target(p, title, curl, acc, name)},
+                             'target': _target(p, title, _ig_cover(name, curl, key) if p == 'instagram' else curl, acc, name)},
                     'scheduledTime': at.astimezone().isoformat(timespec='seconds')}
             try:
                 r = _req('POST', '/posts', body, key)
@@ -1750,7 +1760,7 @@ def _retry_full(key, s):
                 continue
             body = {'post': {'accountId': acc[p],
                              'content': {'text': ptext, 'mediaUrls': [e.get('video_tt') or e['video'] if p == 'tiktok' else e['video']], 'platform': p},
-                             'target': _target(p, title, curl, acc, name)},
+                             'target': _target(p, title, _ig_cover(name, curl, key) if p == 'instagram' else curl, acc, name)},
                     'scheduledTime': at.astimezone().isoformat(timespec='seconds')}
             try:
                 r = _req('POST', '/posts', body, key)

@@ -38,6 +38,9 @@ jobs:
           sudo rm -f /etc/apt/sources.list.d/microsoft*.list /etc/apt/sources.list.d/microsoft*.sources
           sudo apt-get update -qq || true
           sudo apt-get install -y -qq ffmpeg
+      - name: Для обложки инсты
+        continue-on-error: true
+        run: pip install -q --break-system-packages opencv-python-headless
       - name: Постановка
         env:
           M: ${{ inputs.mode }}
