@@ -113,6 +113,17 @@ for k,(a,b) in enumerate(body):
                 dz=(t1_-t0_)*(len(tw[z])+1)/max(L,1); tm[z]=(c,c+dz); c+=dz
             q=r
         q+=1
+    # СЛОВО НЕ МЕЛЬКАЕТ (22.12.2026, замечание Astra: «не» и «второе» видно 1–4 кадра): короткому слову добираем время у соседей
+    for _ in range(2):
+        for z,w_ in enumerate(tw):
+            need=min(.34,.12+.03*len(nrm(w_))); lack=need-(tm[z][1]-tm[z][0])
+            if lack<=0 or not nrm(w_): continue
+            for y in (z-1,z+1):
+                if lack<=0 or not 0<=y<len(tw): continue
+                sp_=(tm[y][1]-tm[y][0])-min(.34,.12+.03*len(nrm(tw[y]))); g_=min(lack,max(0,sp_),.18)
+                if g_<=0: continue
+                if y<z and abs(tm[y][1]-tm[z][0])<.03: tm[y]=(tm[y][0],tm[y][1]-g_); tm[z]=(tm[z][0]-g_,tm[z][1]); lack-=g_
+                elif y>z and abs(tm[y][0]-tm[z][1])<.03: tm[y]=(tm[y][0]+g_,tm[y][1]); tm[z]=(tm[z][0],tm[z][1]+g_); lack-=g_
     for z,w_ in enumerate(tw):
         s0,e0=tm[z]; s0=min(max(s0,a),b); e0=min(max(e0,s0+0.05),b)
         out.append({'w':w_,'s':round(off+s0-a,2),'e':round(off+e0-a,2)})
