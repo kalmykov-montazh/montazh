@@ -23,6 +23,6 @@ Guarda el enlace de lo que quieres un par de semanas antes y apunta el precio. A
 
 ## También puedes bajar la factura de la luz
 
-En enero llega a muchas casas la primera factura del invierno. Puedes calcular lo que pagas al año y compararlo con otra tarifa en nuestra [calculadora de la luz](/es/calculadoras/factura-luz)
+En enero llega a muchas casas la primera factura del invierno. Puedes calcular lo que pagas al año y compararlo con otra tarifa en nuestra [calculadora de la luz](/es/calculadoras/factura-luz/)
 
 Publicidad. Los enlaces son de afiliado: para ti el precio es el mismo y la tienda nos paga un pequeño porcentaje

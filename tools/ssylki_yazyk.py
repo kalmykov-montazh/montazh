@@ -101,6 +101,8 @@ def run():
     for p, rel in stranicy():
         s = p.read_text(encoding='utf-8'); t = pravka(s, yazyk(rel))
         if t != s: p.write_text(t, encoding='utf-8'); n += 1
+    # 22.12.2026: страница 404 без шапки и вставок сборщиков, правится только в tools/404_src.html
+    (SITE / '404.html').write_text((Path(__file__).resolve().parent / '404_src.html').read_text(encoding='utf-8'), encoding='utf-8')
     return n
 
 # ——— проверка ———

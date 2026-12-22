@@ -21,7 +21,7 @@ SAIT = os.path.join(ROOT, 'sait')
 CSS_V = '3'   # 16.12.2026 песочный стиль: новая версия, чтобы браузеры взяли свежий CSS
 MARK = '<!--kg-v2-->'
 
-SKIP = {'index.html', 'ua.html', 'en/index.html', 'es/index.html', 'googleff1495450774c840.html',
+SKIP = {'404.html', 'index.html', 'ua.html', 'en/index.html', 'es/index.html', 'googleff1495450774c840.html',
         'yandex_e8fb6e7bd373e00e.html', 'montazh/index.html'}
 SKIP_DIRS = ('_', 'functions', 'tg-test', 'soc', 'pins', 'escuelas-captura', 'prazdniki', 'img')
 

@@ -23,6 +23,6 @@ Save the link to what you want a couple of weeks before the sales and note the p
 
 ## You can lower your electricity bill as well
 
-January is when many people get their first winter bill. You can work out what you pay per year and compare it with another tariff in our [electricity bill calculator](/en/calculators/electricity-bill-spain)
+January is when many people get their first winter bill. You can work out what you pay per year and compare it with another tariff in our [electricity bill calculator](/en/calculators/electricity-bill-spain/)
 
 Advertising. These are affiliate links: the price for you is the same, and the shop pays us a small percentage
