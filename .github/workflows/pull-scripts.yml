@@ -29,6 +29,7 @@ jobs:
         run: |
           mkdir -p scripts
           rclone copy 'montazh:Брокер/скрипты' scripts --max-size 2M \
+            --exclude '*ключ*' --exclude '*token*' --exclude '*secret*' \
             --include '*.py' --include '*.json' --include '*.txt' --include '*.md' \
             --include '*.ps1' --include '*.bat' --include '*.cmd' --include '*.sh' --include '*.ass' --include '*.cfg'
           echo "::notice::Скопировано: $(cd scripts && find . -type f | sort | tr '\n' ' ' | cut -c1-900)"

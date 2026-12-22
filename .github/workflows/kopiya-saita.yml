@@ -1,0 +1,30 @@
+name: Копия сайта на Диск (раз в неделю)
+# 22.12.2026, «да» Евгения: запас на случай потери GitHub или хостинга.
+# Папка Диска «Монтаж!/Общее/Копии сайта», хранятся 8 последних архивов. Внутри: сайт, функции, серверные файлы NetX, сборщики.
+on:
+  schedule:
+    - cron: "17 3 * * 0"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  kopiya:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/rclone
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - name: Архив на Диск
+        run: |
+          set -e
+          F="sait-$(date +%F).tar.gz"
+          tar czf "$F" sait hosting-netx tools robot .github
+          tar tzf "$F" | grep -q '^sait/index.html$'
+          rclone copyto "$F" "montazh:Общее/Копии сайта/$F"
+          A=$(stat -c %s "$F"); B=$(rclone lsf "montazh:Общее/Копии сайта/$F" --format s)
+          [ "$A" = "$B" ] || { echo "::error::Копия не совпала по размеру: $A и $B"; exit 1; }
+          rclone lsf "montazh:Общее/Копии сайта" --include 'sait-20*.tar.gz' | sort | head -n -8 | while read -r O; do rclone deletefile "montazh:Общее/Копии сайта/$O"; done
+          echo "::notice::Копия готова: $F, $((A/1048576)) МБ"

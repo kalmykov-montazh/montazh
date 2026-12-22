@@ -12,7 +12,8 @@ if (!flock($lock, LOCK_EX | LOCK_NB)) exit("занято\n");
 $stFile = "$ROOT/_data/sync.json";
 $st = is_file($stFile) ? json_decode(file_get_contents($stFile), true) : [];
 $force = isset($_GET['force']) || (isset($argv[1]) && $argv[1] === 'force');
-if (PHP_SAPI !== 'cli' && !$force && time() - ($st['t'] ?? 0) < 20) exit("рано\n");
+// 22.12.2026: и ?force=1 не чаще раза в минуту, чтобы посторонний не нагружал сервер
+if (PHP_SAPI !== 'cli' && time() - ($st['t'] ?? 0) < ($force ? 60 : 20)) exit("рано\n");
 function req($url, $etag = null, &$code = 0, &$newEtag = null) {
   $h = ['User-Agent: kalmykovgroup-sync', 'Accept: application/vnd.github+json'];
   if ($etag) $h[] = "If-None-Match: $etag";
