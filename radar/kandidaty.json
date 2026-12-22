@@ -1,16 +1,66 @@
 {
- "obnovleno": "2026-12-22T08:34Z",
+ "obnovleno": "2026-12-22T08:55Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 13 свежих",
-  "RTVE: 0 подходящих из 71 свежих",
-  "El País: 0 подходящих из 3 свежих",
-  "El Mundo: 2 подходящих из 5 свежих",
-  "20minutos: 1 подходящих из 24 свежих",
-  "Europa Press: 7 подходящих из 10 свежих",
+  "EFE: 6 подходящих из 14 свежих",
+  "RTVE: 0 подходящих из 88 свежих",
+  "El País: 1 подходящих из 7 свежих",
+  "El Mundo: 5 подходящих из 10 свежих",
+  "20minutos: 1 подходящих из 32 свежих",
+  "Europa Press: 5 подходящих из 7 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "¿Dónde puedes comprar vivienda si te toca El Gordo? - EFE - Agencia de noticias",
+   "izdaniy": 3,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-22T06:01Z",
+   "poslednee": "2026-12-22T08:13Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yeWpHY0FYQV96MnM2WldveE5iUTJrZGhiOURPU0VnWTFHanI5WVV0OU9pckF1TXlCT29wYjBOOFFSdGF0WWp0aVduSTZucm5rVDBmbGU2V21qbHpLLTAxUkEwcURtemRQLVh5Y1Q4UjFjVmYzbjV0TGtn?oc=5",
+    "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b23c64ee4d4d8af348b45a6.html",
+    "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a2477fdddff13268b45c9.html",
+    "https://www.20minutos.es/loterias/loteria-navidad/cuanto-se-queda-hacienda-premio-loteria-navidad-gordo-gravamen-impuesto_5655229_0.html",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlVsNnY1UG5xMWQwVmxRS1JWbllVMU1kM3J1WWVEb2tuSlluREl0SXlfNFhZcW83ejhaeDduY1B5cTJmWUpwd21xYUZ4TE90LVpjZWFBT2Z4OTQ4WG5pN2VBSU1XVWJJZlRCQ2ZHdEU3bXhXN2tnVUV2VVVwUG9xbDJXY09yLUdKTERv?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Cuánto tienes que pagar a Hacienda si te toca un premio de la Lotería de Navidad - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yeWpHY0FYQV96MnM2WldveE5iUTJrZGhiOURPU0VnWTFHanI5WVV0OU9pckF1TXlCT29wYjBOOFFSdGF0WWp0aVduSTZucm5rVDBmbGU2V21qbHpLLTAxUkEwcURtemRQLVh5Y1Q4UjFjVmYzbjV0TGtn?oc=5",
+     "vremya": "2026-12-22T06:01Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "¿Cuánto dinero se queda Hacienda de cada premio de la Lotería de Navidad 2026?",
+     "ssylka": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b23c64ee4d4d8af348b45a6.html",
+     "vremya": "2026-12-22T06:10Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "¿Dónde puedes comprar vivienda si te toca El Gordo de la Lotería de Navidad? Su precio reduce el alcance del premio",
+     "ssylka": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a2477fdddff13268b45c9.html",
+     "vremya": "2026-12-22T07:24Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Cuánto se queda Hacienda de cada uno de los premios de la Lotería de Navidad",
+     "ssylka": "https://www.20minutos.es/loterias/loteria-navidad/cuanto-se-queda-hacienda-premio-loteria-navidad-gordo-gravamen-impuesto_5655229_0.html",
+     "vremya": "2026-12-22T07:40Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "¿Dónde puedes comprar vivienda si te toca El Gordo? - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlVsNnY1UG5xMWQwVmxRS1JWbllVMU1kM3J1WWVEb2tuSlluREl0SXlfNFhZcW83ejhaeDduY1B5cTJmWUpwd21xYUZ4TE90LVpjZWFBT2Z4OTQ4WG5pN2VBSU1XVWJJZlRCQ2ZHdEU3bXhXN2tnVUV2VVVwUG9xbDJXY09yLUdKTERv?oc=5",
+     "vremya": "2026-12-22T08:13Z"
+    }
+   ]
+  },
   {
    "tema": "El Gobierno declara Lugar de Memoria de Democrática la antigua cárcel de Yeserías - EFE - Agencia de noticias",
    "izdaniy": 2,
@@ -43,48 +93,6 @@
      "zagolovok": "El Gobierno declara Lugar de Memoria de Democrática la antigua cárcel de Yeserías - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOGtLMkVUOFFmS2IzNDdHM1dmQV8wdlMyMG45MEJlQmtvUGNnSDRXTWFGVVVnNWxpUFY2SElMb2FLMG9xMlBXa2F5bnRMTTFXT2ZULWVfWlJjbjU5a0kzSmhpZ3lGOWhvRE5YNGZqdlBoWnpVd2dUZjlscG9BTkJQR2l3?oc=5",
      "vremya": "2026-12-22T08:23Z"
-    }
-   ]
-  },
-  {
-   "tema": "¿Dónde puedes comprar vivienda si te toca El Gordo? - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-22T06:01Z",
-   "poslednee": "2026-12-22T08:13Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yeWpHY0FYQV96MnM2WldveE5iUTJrZGhiOURPU0VnWTFHanI5WVV0OU9pckF1TXlCT29wYjBOOFFSdGF0WWp0aVduSTZucm5rVDBmbGU2V21qbHpLLTAxUkEwcURtemRQLVh5Y1Q4UjFjVmYzbjV0TGtn?oc=5",
-    "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b23c64ee4d4d8af348b45a6.html",
-    "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a2477fdddff13268b45c9.html",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlVsNnY1UG5xMWQwVmxRS1JWbllVMU1kM3J1WWVEb2tuSlluREl0SXlfNFhZcW83ejhaeDduY1B5cTJmWUpwd21xYUZ4TE90LVpjZWFBT2Z4OTQ4WG5pN2VBSU1XVWJJZlRCQ2ZHdEU3bXhXN2tnVUV2VVVwUG9xbDJXY09yLUdKTERv?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Cuánto tienes que pagar a Hacienda si te toca un premio de la Lotería de Navidad - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yeWpHY0FYQV96MnM2WldveE5iUTJrZGhiOURPU0VnWTFHanI5WVV0OU9pckF1TXlCT29wYjBOOFFSdGF0WWp0aVduSTZucm5rVDBmbGU2V21qbHpLLTAxUkEwcURtemRQLVh5Y1Q4UjFjVmYzbjV0TGtn?oc=5",
-     "vremya": "2026-12-22T06:01Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "¿Cuánto dinero se queda Hacienda de cada premio de la Lotería de Navidad 2026?",
-     "ssylka": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b23c64ee4d4d8af348b45a6.html",
-     "vremya": "2026-12-22T06:10Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "¿Dónde puedes comprar vivienda si te toca El Gordo de la Lotería de Navidad? Su precio reduce el alcance del premio",
-     "ssylka": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a2477fdddff13268b45c9.html",
-     "vremya": "2026-12-22T07:24Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "¿Dónde puedes comprar vivienda si te toca El Gordo? - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlVsNnY1UG5xMWQwVmxRS1JWbllVMU1kM3J1WWVEb2tuSlluREl0SXlfNFhZcW83ejhaeDduY1B5cTJmWUpwd21xYUZ4TE90LVpjZWFBT2Z4OTQ4WG5pN2VBSU1XVWJJZlRCQ2ZHdEU3bXhXN2tnVUV2VVVwUG9xbDJXY09yLUdKTERv?oc=5",
-     "vremya": "2026-12-22T08:13Z"
     }
    ]
   },
@@ -141,6 +149,66 @@
      "zagolovok": "El temporal de nieve afecta a 21 carreteras, cuatro de ellas con tramos cortados - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52NEZ0S2hkMTdmMnFKZFlkbTVWb3owVnB5ZVBCVkRqMTVGaUlnRlN2VlRrT2pSQ1dkaWM0X2RPUjRxUXdaS01mcnI2eXpjZXB5ckZPWFNRUFdLRnVvZkE5YkJrUElwRGJIQWlWM0dzWHlEOFlweHpFcTE1MC0?oc=5",
      "vremya": "2026-12-22T07:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "PNV y Junts salvan la prórroga del impuesto a la banca y el alivio a los autónomos aprobado por el Gobierno antes del 29-N",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-22T08:37Z",
+   "poslednee": "2026-12-22T08:37Z",
+   "ssylki": [
+    "https://www.elmundo.es/economia/2026/12/22/6b2a3091fc6c83756f8b45a5.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "PNV y Junts salvan la prórroga del impuesto a la banca y el alivio a los autónomos aprobado por el Gobierno antes del 29-N",
+     "ssylka": "https://www.elmundo.es/economia/2026/12/22/6b2a3091fc6c83756f8b45a5.html",
+     "vremya": "2026-12-22T08:37Z"
+    }
+   ]
+  },
+  {
+   "tema": "Muere de un paro cardíaco un conductor del autobús urbano de Badajoz mientras estaba de servicio",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-22T08:37Z",
+   "poslednee": "2026-12-22T08:37Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/22/6b2a3636e4d4d8ad3d8b45a2.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Muere de un paro cardíaco un conductor del autobús urbano de Badajoz mientras estaba de servicio",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a3636e4d4d8ad3d8b45a2.html",
+     "vremya": "2026-12-22T08:37Z"
+    }
+   ]
+  },
+  {
+   "tema": "El PP rompe el cordón sanitario a Vox en Ceuta y allana el camino al pacto de Gobierno en España",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-22T08:33Z",
+   "poslednee": "2026-12-22T08:33Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-22/el-pp-rompe-el-cordon-sanitario-a-vox-en-ceuta-y-allana-el-camino-al-pacto-de-gobierno-en-espana.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El PP rompe el cordón sanitario a Vox en Ceuta y allana el camino al pacto de Gobierno en España",
+     "ssylka": "https://elpais.com/espana/2026-12-22/el-pp-rompe-el-cordon-sanitario-a-vox-en-ceuta-y-allana-el-camino-al-pacto-de-gobierno-en-espana.html",
+     "vremya": "2026-12-22T08:33Z"
     }
    ]
   },
