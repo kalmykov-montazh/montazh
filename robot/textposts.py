@@ -1503,7 +1503,7 @@ def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip
 _UA_FEW = False
 UA_DEFER_TIMES = ('12:40', '13:50', '16:30', '20:10', '21:50')
 
-def _ua_defer(name, ua_kind, defer=0, strong=False):
+def _ua_defer(name, ua_kind, defer=0, strong=False):   # копия до правки 22.12 — textposts.py.bak-2212uaearly
     """30.11.2026 (Евгений: «чини»): украинская версия не ушла, потому что свободных украинских групп мало
     (перерыв 3 дня, к вечеру все заняты). Сегодня повторять бесполезно — ставлю задание ua_only на завтра,
     на свободное время (не ближе 40 минут к другим заданиям дня). Уже стоит ua_only на этот файл — второй не ставлю.
@@ -1524,7 +1524,8 @@ def _ua_defer(name, ua_kind, defer=0, strong=False):
         if m:
             busy.append(int(m.group(1)) * 60 + int(m.group(2)))
     pick = None
-    for t in UA_DEFER_TIMES:
+    # 22.12.2026: хит раньше утренней новости, иначе её украинская версия забирает сильные группы и хит снова переносится
+    for t in (('09:40', '09:10', '10:00') if strong else ()) + tuple(UA_DEFER_TIMES):
         mins = int(t[:2]) * 60 + int(t[3:])
         if all(abs(mins - b) >= 40 for b in busy):
             pick = t; break
@@ -1683,6 +1684,7 @@ def _after_post(j, kind, path, text, photo, up, picked, bg, page, note=None, top
     _channel_comment(page, title, kind, path, text, j.get('_meta', {}))
     # 09.12.2026: и в группах — комментарий с каналом под нашей копией поста (русские, потом украинские)
     if kind in NEWS_KINDS + ('long',) and not j.get('dry'):
+        _gc_check(page)                            # 22.12.2026: сначала посмотреть, вышли ли прошлые комментарии
         _group_comments(page, title, text, _groups_of_post(path.name, picked), 'ru')
         ua_groups = _groups_of_post(path.name, [], ua=True)
         if ua_groups:
@@ -1926,17 +1928,30 @@ def _channel_comment(page, title, kind, path, text='', meta=None):
 # стоп до конца дня (файл _группы_комменты.json). Группа с полем «без ссылок» в реестре — пропуск.
 # Пост на модерации (не виден на странице «мои публикации в группе») — пропуск. Копия до правки — textposts.py.bak-0912grp
 MY_FB_ID = '61576419612412'
-GC_NEWS = 'https://t.me/+guWgewAzde9jMTlk'      # канал новостей, ссылка «FB группы — комментарии»
+# 22.12.2026 (решение Евгения, «делай все 4 пункта»): проверка 244 комментариев — со ссылкой на канал новостей вышли
+# 35 из 201 (152 висят у админов), со ссылкой на экономику 42 из 43. Поэтому: новости — БЕЗ ссылки, имя канала для поиска
+# в Telegram; ссылка на экономику реже (GC_ECON_*); через 2 часа робот сам смотрит, вышел ли комментарий (_gc_check),
+# повис, отклонён или пропал 2 раза подряд — группе «без ссылок»: true. Новые ссылки вместо помеченной не заводить.
+# Копия до правки — textposts.py.bak-2212grlinks
+GC_NEWS = 'ispaniya_zakony'                     # канал новостей, имя для поиска в Telegram (без ссылки)
 GC_ECON = 'https://t.me/+F_5PWfE-6XtlM2Fk'      # канал экономики, ссылка «FB группы — комментарии»
 GC_PER_POST, GC_PER_POST_UA, GC_DAY = 4, 3, 20
+GC_ECON_POST, GC_ECON_DAY = 2, 4                 # ссылка на экономику: не больше 2 групп на пост и 4 в день, дальше текст без ссылки
+GC_CHECK_FILE = Path(__file__).with_name('_группы_проверка.json')   # что ждёт проверки и история по группам
+GC_CHECK_AFTER, GC_CHECK_MAX = 2, 25             # часов до проверки; сколько комментариев проверяем за раз
 GC_FILE = Path(__file__).with_name('_группы_комменты.json')
-GC_RU_NEWS = ('Все новости и изменения в законах Испании каждый день собираю в своём Telegram-канале: {u}',
-              'Если хотите получать такие новости про Испанию каждый день, они есть в моём Telegram-канале: {u}',
-              'Новости и законы Испании коротко и каждый день, без ленты Facebook, в Telegram-канале: {u}')
+GC_RU_NEWS = ('Новости и изменения в законах Испании каждый день собираю в своём Telegram-канале «Испания: новости и законы». '
+              'Чтобы его найти, наберите в поиске Telegram {u}',
+              'Если хотите получать такие новости про Испанию каждый день, они есть в моём Telegram-канале. '
+              'В поиске Telegram он находится по имени {u}',
+              'Такие новости про Испанию коротко выходят каждый день в моём Telegram-канале «Испания: новости и законы», '
+              'в поиске Telegram он находится по имени {u}')
 GC_RU_ECON = ('Цены, налоги, зарплаты и пенсии в Испании коротко каждый день в моём канале про экономику: {u}',
               'Если следите за ценами и деньгами в Испании, всё это каждый день в моём Telegram-канале: {u}')
-GC_UA_NEWS = ('Усі новини та зміни в законах Іспанії щодня збираю у своєму Telegram-каналі: {u}',
-              'Якщо хочете отримувати такі новини про Іспанію щодня, вони є в моєму Telegram-каналі: {u}')
+GC_UA_NEWS = ('Новини та зміни в законах Іспанії щодня збираю у своєму Telegram-каналі «Испания: новости и законы». '
+              'Щоб його знайти, наберіть у пошуку Telegram {u}',
+              'Якщо хочете отримувати такі новини про Іспанію щодня, вони є в моєму Telegram-каналі. '
+              'У пошуку Telegram він знаходиться за іменем {u}')
 GC_STOP_WORDS = ('Действие заблокировано', 'Вы временно заблокированы', 'Подтвердите, что это вы',
                  'подтвердите, что вы', 'Ваш комментарий не опубликован', 'Мы ограничиваем', 'Дія заблокована')
 
@@ -1946,6 +1961,114 @@ def _gc_state():
     if st.get('день') != today:
         st = {'день': today, 'сделано': 0, 'стоп': False}
     return st
+
+# Статус комментария по его адресу: висит у админа / отклонён / вышел / пропал. Проверено 22.12.2026 на 244 комментариях
+GC_STATUS_JS = """async (u) => {
+  const c = new URL(u).searchParams.get('comment_id');
+  const r = await fetch(u, {credentials: 'include', headers: {Accept: 'text/html'}});
+  const h = await r.text();
+  if (!r.ok || !c || h.length < 200000) return 'ошибка';
+  if (h.includes('"comment_privacy_value":"PENDING_APPROVAL"')) return 'висит';
+  if (/"declined_feedback_text":\\s*\\{/.test(h)) return 'отклонён';
+  return h.split('comment_id=' + c + '"').length - 1 >= 4 ? 'вышел' : 'пропал';
+}"""
+# Адреса своих свежих комментариев в группах — из «Журнала действий» (сверху самые новые)
+GC_LINKS_JS = """(marks) => {
+  const out = [];
+  document.querySelectorAll('a[href*="/groups/"][href*="comment_id="]').forEach(a => {
+    let p = a;
+    for (let i = 0; i < 14 && p.parentElement; i++) { p = p.parentElement; if (marks.some(m => (p.innerText || '').includes(m))) break; }
+    const t = p.innerText || '';
+    if (t.length > 900 || !marks.some(m => t.includes(m))) return;
+    const u = new URL(a.href), q = u.pathname.split('/').filter(Boolean);
+    const c = u.searchParams.get('comment_id');
+    if (q[0] === 'groups' && q[2] === 'posts' && c)
+      out.push({g: q[1].toLowerCase(), url: 'https://www.facebook.com/groups/' + q[1] + '/posts/' + q[3] + '/?comment_id=' + c});
+  });
+  return out;
+}"""
+
+def _gc_slug(url):
+    m = re.search(r'/groups/([^/?]+)', url or '')
+    return m.group(1).lower() if m else ''
+
+def _gc_remember(page, posted):
+    """Записать адреса только что поставленных комментариев — через 2 часа робот посмотрит, вышли ли они."""
+    if not posted:
+        return
+    try:
+        page.goto('https://www.facebook.com/me/allactivity/?category_key=COMMENTSCLUSTER', wait_until='domcontentloaded')
+        pause(7, 10)
+        found = {}
+        for _ in range(4):
+            for x in page.evaluate(GC_LINKS_JS, [GC_NEWS, 't.me/+F_5P']):
+                found.setdefault(x['g'], x['url'])       # первый сверху — самый новый
+            if all(_gc_slug(p['ссылка']) in found for p in posted):
+                break
+            page.mouse.wheel(0, random.randint(700, 1000)); pause(2, 3)
+        d = _jload(GC_CHECK_FILE, {})
+        known = {x['url'] for x in d.get('ждут', [])} | {x.get('url') for h in d.get('история', {}).values() for x in h}
+        n = 0
+        for p in posted:
+            u = found.get(_gc_slug(p['ссылка']))
+            if not u or u in known:
+                log(f"ГРУППЫ проверка: адрес комментария в «{p['группа']}» не нашёл — этот раз не считаю")
+                continue
+            d.setdefault('ждут', []).append({'группа': p['группа'], 'url': u, 'вид': p['вид'],
+                                             'когда': f'{datetime.datetime.now():%Y-%m-%d %H:%M}'})
+            n += 1
+        _jsave(GC_CHECK_FILE, d)
+        log(f'ГРУППЫ проверка: записал {n} из {len(posted)}, посмотрю через {GC_CHECK_AFTER} ч')
+    except Exception as e:
+        log(f"ГРУППЫ проверка: адреса не записал — {str(e).splitlines()[0][:120] if str(e) else type(e).__name__}")
+
+def _gc_check(page):
+    """Комментарии старше 2 часов: вышли или нет. 2 раза подряд не вышло — группе «без ссылок». Ошибка ничего не ломает."""
+    try:
+        d = _jload(GC_CHECK_FILE, {})
+        now = datetime.datetime.now()
+        ripe = [x for x in d.get('ждут', [])
+                if now - datetime.datetime.strptime(x['когда'], '%Y-%m-%d %H:%M') >= datetime.timedelta(hours=GC_CHECK_AFTER)]
+        if not ripe or _gc_state().get('стоп'):
+            return
+        if not re.match(r'https://www\.facebook\.com/', page.url or ''):
+            page.goto('https://www.facebook.com/', wait_until='domcontentloaded'); pause(5, 8)
+        hist, cnt = d.setdefault('история', {}), {}
+        for x in ripe[:GC_CHECK_MAX]:
+            try: s = page.evaluate(GC_STATUS_JS, x['url'])
+            except Exception: s = 'ошибка'
+            pause(2, 4)
+            if s == 'ошибка':
+                x['попыток'] = x.get('попыток', 0) + 1
+                if x['попыток'] < 3:
+                    cnt[s] = cnt.get(s, 0) + 1
+                    continue                              # в следующий раз ещё раз
+            d['ждут'].remove(x)
+            cnt[s] = cnt.get(s, 0) + 1
+            if s == 'ошибка':
+                _jsave(GC_CHECK_FILE, d)
+                continue                                  # не узнали — группу за это не наказываем
+            h = hist.setdefault(x['группа'], [])
+            h.append({'когда': x['когда'], 'вид': x['вид'], 'url': x['url'], 'итог': s})
+            del h[:-6]
+            if s != 'вышел' and len(h) >= 2 and h[-2]['итог'] != 'вышел':
+                try: again = page.evaluate(GC_STATUS_JS, h[-2]['url'])      # прошлый админ мог одобрить позже
+                except Exception: again = 'ошибка'
+                pause(2, 4)
+                if again == 'вышел':
+                    h[-2]['итог'] = 'вышел'
+                elif again != 'ошибка':
+                    reg = _jload(GROUPS, {})
+                    if x['группа'] in reg and not reg[x['группа']].get('без ссылок'):
+                        reg[x['группа']]['без ссылок'] = True
+                        reg[x['группа']]['без ссылок почему'] = f"{now:%d.%m.%Y} робот: 2 раза подряд не вышло ({h[-2]['итог']}, {s})"
+                        _jsave(GROUPS, reg)
+                        log(f"ГРУППЫ проверка: в «{x['группа']}» 2 раза подряд не вышло ({h[-2]['итог']}, {s}) — больше комментарий туда не ставлю")
+            _jsave(GC_CHECK_FILE, d)
+        _jsave(GC_CHECK_FILE, d)
+        log('ГРУППЫ проверка: ' + ', '.join(f'{k} {v}' for k, v in cnt.items()))
+    except Exception as e:
+        log(f"ГРУППЫ проверка: сбой {str(e).splitlines()[0][:120] if str(e) else type(e).__name__}")
 
 def _group_comments(page, title, text, groups, lang='ru'):
     """Комментарий с каналом под нашей копией поста в группах. Ошибка здесь ничего не ломает — только журнал."""
@@ -1958,12 +2081,6 @@ def _group_comments(page, title, text, groups, lang='ru'):
             log('ГРУППЫ коммент: сегодня стоп (был блок или проверка) — пропускаю')
             return
         money = lang == 'ru' and _is_money(title, text)
-        if lang == 'ua':
-            line = random.choice(GC_UA_NEWS).format(u=GC_NEWS)
-        elif money:
-            line = random.choice(GC_RU_ECON).format(u=GC_ECON)
-        else:
-            line = random.choice(GC_RU_NEWS).format(u=GC_NEWS)
         reg = _jload(GROUPS, {})
         order = {'проверенная': 0, 'средняя': 1, 'тест': 2}
         cands = [g for g in groups if reg.get(g, {}).get('ссылка') and not reg.get(g, {}).get('без ссылок')]
@@ -1971,10 +2088,16 @@ def _group_comments(page, title, text, groups, lang='ru'):
         limit = GC_PER_POST_UA if lang == 'ua' else GC_PER_POST
         norm = lambda t: re.sub(r'\s+', ' ', t or '').strip()
         key = re.sub(r'^[^0-9A-Za-zА-Яа-яЁёІіЇїЄєҐґ]+', '', norm(title))[:28]
-        done_here = 0
+        done_here, econ_here, posted = 0, 0, []
         for g in cands:
             if done_here >= limit or st['сделано'] >= GC_DAY:
                 break
+            econ = money and econ_here < GC_ECON_POST and st.get('эко', 0) < GC_ECON_DAY
+            if econ:
+                line = random.choice(GC_RU_ECON).format(u=GC_ECON)
+            else:
+                line = random.choice(GC_UA_NEWS if lang == 'ua' else GC_RU_NEWS).format(u=GC_NEWS)
+            mark = 't.me/+F_5P' if econ else GC_NEWS
             url = reg[g]['ссылка'].split('?')[0].rstrip('/') + f'/user/{MY_FB_ID}/'
             try:
                 page.goto(url, wait_until='domcontentloaded')
@@ -1993,8 +2116,8 @@ def _group_comments(page, title, text, groups, lang='ru'):
                 if art is None:
                     log(f'ГРУППЫ коммент: в «{g}» поста «{key}» не видно (модерация или не вышел) — пропуск')
                     continue
-                if any(m in art.inner_text() for m in CH_MARKS + ('t.me/+guWg', 't.me/+F_5P')):
-                    log(f'ГРУППЫ коммент: в «{g}» наша ссылка уже есть — пропуск')
+                if any(m in art.inner_text() for m in CH_MARKS + ('t.me/+guWg', 't.me/+F_5P', GC_NEWS)):
+                    log(f'ГРУППЫ коммент: в «{g}» наш комментарий уже есть — пропуск')
                     continue
                 tb = art.get_by_role('textbox', name=re.compile('Комментировать как|Коментувати як|Comment as'))
                 if not tb.count():
@@ -2006,7 +2129,7 @@ def _group_comments(page, title, text, groups, lang='ru'):
                 pause(0.8, 1.6)
                 page.keyboard.insert_text(line)
                 pause(1, 2)
-                if 't.me/+' not in norm(tb.inner_text()):
+                if mark not in norm(tb.inner_text()):
                     log(f'ГРУППЫ коммент: текст не встал в поле в «{g}» — не отправляю')
                     page.keyboard.press('Control+A'); page.keyboard.press('Delete')
                     continue
@@ -2017,14 +2140,19 @@ def _group_comments(page, title, text, groups, lang='ru'):
                     st['стоп'] = True; _jsave(GC_FILE, st)
                     log(f'ГРУППЫ коммент: после отправки в «{g}» Facebook показал блок — стоп на сегодня')
                     return
-                if line.split('://')[-1][:20] in body:
-                    done_here += 1; st['сделано'] += 1; _jsave(GC_FILE, st)
-                    log(f"ГОТОВО ГРУППЫ коммент: «{key}» в «{g}» ({'экономика' if money else 'новости'}{', UA' if lang == 'ua' else ''}), за день {st['сделано']}")
+                if mark in body:
+                    done_here += 1; st['сделано'] += 1
+                    if econ:
+                        econ_here += 1; st['эко'] = st.get('эко', 0) + 1
+                    _jsave(GC_FILE, st)
+                    posted.append({'группа': g, 'ссылка': url, 'вид': 'экономика' if econ else 'новости'})
+                    log(f"ГОТОВО ГРУППЫ коммент: «{key}» в «{g}» ({'экономика, ссылка' if econ else 'новости, без ссылки'}{', UA' if lang == 'ua' else ''}), за день {st['сделано']}")
                 else:
-                    log(f'ГРУППЫ коммент: после Enter ссылки не видно в «{g}» — не повторяю')
+                    log(f'ГРУППЫ коммент: после Enter комментария не видно в «{g}» — не повторяю')
             except Exception as e:
                 log(f"ГРУППЫ коммент: «{g}» — сбой {str(e).splitlines()[0][:120] if str(e) else type(e).__name__}")
             pause(40, 90)
+        _gc_remember(page, posted)
     except Exception as e:
         log(f"ОШИБКА ГРУППЫ коммент: {str(e).splitlines()[0][:150] if str(e) else type(e).__name__}")
 
