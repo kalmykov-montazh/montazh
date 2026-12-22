@@ -237,10 +237,28 @@ def load_img(p):
     im = cv2.imread(p); return cover(im)
 
 import kartochki
+SKR_NIZ = [365]  # до какой высоты можно ставить карточку над головой, считает main по лицу
 def skrin_kadr(k, p):  # скрин сайта во весь кадр: песочный фон, тень, медленное приближение, золотая рамка на нужной строке (22.12.2026)
     q = k[4:].split('|'); key = ('skr', q[0], k)
     if key not in skrin_kadr.C:
         im = cv2.imread(f'/home/claude/bank/skr/{q[0]}.png'); assert im is not None, q[0]
+        # ПРАВИЛО ЕВГЕНИЯ 22.12.2026 23:45, ГЛАВНЕЕ: скрин НАД ГОЛОВОЙ, лицо не убирать. Во весь кадр только с пометкой full, не больше раза за ролик
+        rez = q[3] if len(q) > 3 else ''; full = rez == 'full' or SKR_NIZ[0] < 250; av = SKR_NIZ[0] - 40
+        if rez == 'full': print('во весь кадр:', q[0])
+        if not full:
+            h, w = im.shape[:2]; z = 1000 / w
+            if len(q) > 1 and q[1]:
+                a = [float(v) for v in q[1].split(',')]; cv2.rectangle(im, (int(a[0] * w), int(a[1] * h)), (int(a[2] * w), int(a[3] * h)), (40, 170, 235), 7, cv2.LINE_AA)
+            if rez: a = [float(v) for v in rez.split(',')]; im = im[int(a[1] * h):int(a[3] * h), int(a[0] * w):int(a[2] * w)]
+            elif h * z > av * 1.3:  # высокий скрин: вырезаем окно вокруг рамки, без рамки — верх
+                hh = int(av * 1.12 / z); c_ = (float(q[1].split(',')[1]) + float(q[1].split(',')[3])) / 2 * h if q[1:2] and q[1] else 0; y0 = int(min(max(0, c_ - hh / 2), h - hh)); im = im[y0:y0 + hh]
+            h, w = im.shape[:2]; z = min(1000 / w, av / h); im = cv2.resize(im, (int(w * z), int(h * z)), interpolation=cv2.INTER_AREA if z < 1 else cv2.INTER_CUBIC); h, w = im.shape[:2]
+            pil = Image.fromarray(cv2.cvtColor(im, cv2.COLOR_BGR2RGB)).convert('RGBA')
+            if len(q) > 2 and q[2]:
+                f_ = ImageFont.truetype(kartochki.M8, 27); dd_ = ImageDraw.Draw(pil); tw_ = dd_.textlength(q[2], font=f_); dd_.rounded_rectangle((w - tw_ - 44, h - 52, w - 14, h - 12), 16, fill=(12, 12, 12, 255)); dd_.text((w - tw_ / 2 - 29, h - 33), q[2], font=f_, fill=(244, 196, 72), anchor='mm')
+            m = Image.new('L', (w * 2, h * 2), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, w * 2 - 1, h * 2 - 1), 46, fill=255); pil.putalpha(m.resize((w, h), Image.LANCZOS))
+            o = Image.new('RGBA', (W, h + 60), (0, 0, 0, 0)); d_ = ImageDraw.Draw(o); x0 = (W - w) // 2; d_.rounded_rectangle((x0 + 2, 24, x0 + w - 2, h + 38), 24, fill=(0, 0, 0, 140)); o = o.filter(ImageFilter.GaussianBlur(10)); o.alpha_composite(pil, (x0, 15)); ImageDraw.Draw(o).rounded_rectangle((x0, 15, x0 + w - 1, 15 + h - 1), 23, outline=(214, 170, 84, 255), width=5)
+            skrin_kadr.C[key] = ('polosa', rgba_from_pil(o), 40 + max(0, (av - h) // 2) - 15); return skrin_kadr.C[key]
         h, w = im.shape[:2]; z = min(1000 / w, 1080 / h); im = cv2.resize(im, (int(w * z), int(h * z)), interpolation=cv2.INTER_AREA if z < 1 else cv2.INTER_CUBIC); h, w = im.shape[:2]
         if len(q) > 1 and q[1]:
             a = [float(v) for v in q[1].split(',')]; cv2.rectangle(im, (int(a[0] * w), int(a[1] * h)), (int(a[2] * w), int(a[3] * h)), (40, 170, 235), 7, cv2.LINE_AA)
@@ -284,6 +302,8 @@ def main():
         z = [q for q in z if q[1]]
         return (z[0][1], z[0][2]) if z else None
     BIG = FB is not None and FB[2] > 220
+    SKR_NIZ[0] = 0 if OKN else int(FB[1] - FB[3] * 0.24 - 22) if FB else 365; print('скрины над головой: до y', SKR_NIZ[0])  # макушка по снимкам на 0,2 высоты лица выше рамки лица
+    FACE_END = bool(CFG.get('face_end'))
     T_BODY0, T_END0, T_TOTAL = CFG["body_start"], CFG["end_start"], CFG["total"]
     # хук: заголовок
     hl = strict_title([''.join(CFG['hook_title']).strip()]+CFG['hook_sub'])
@@ -342,7 +362,19 @@ def main():
     k_ = CFG.get('end_pl') or plashki_vybor.po_tekstu(CFG["end"][0] + ' ' + ' '.join(CFG["end"][1]))
     ep_ = plashki_vybor.png(k_) if k_ else S["img2"]; print('концовка плашка', k_)
     sb_ = Image.open(ep_).convert('RGBA'); sb_ = sb_.resize((980, int(sb_.height * 980 / sb_.width)), Image.LANCZOS)
-    E.alpha_composite(sb_, ((W - sb_.width) // 2, 760))
+    if FACE_END:
+        _c = Image.open(ep_).convert('RGBA'); _c = _c.crop(Image.fromarray((np.array(_c)[:, :, 3] > 30).astype(np.uint8) * 255).getbbox()); _av = max(SKR_NIZ[0], 260) - 40; _z = min(1010 / _c.width, _av / _c.height); _c = _c.resize((int(_c.width * _z), int(_c.height * _z)), Image.LANCZOS)
+        end_pl_l = rgba_from_pil(_c); end_pl_y = 40 + (_av - _c.height) // 2; print('концовка: лицо в кадре, плашка', _c.size, 'y', end_pl_y)
+    # концовка записана только голосом: крупная карточка почти на пол-экрана вместо мелкой плашки (22.12.2026 23:45)
+    E = Image.new('RGBA', (W, H), (0, 0, 0, 0)); de = ImageDraw.Draw(E); cw_, ch_, cx_, cy_ = 1000, 840, 40, 400
+    de.rounded_rectangle((cx_ + 4, cy_ + 16, cx_ + cw_ - 4, cy_ + ch_ + 20), 44, fill=(0, 0, 0, 170)); E = E.filter(ImageFilter.GaussianBlur(20)); de = ImageDraw.Draw(E)
+    de.rounded_rectangle((cx_, cy_, cx_ + cw_, cy_ + ch_), 40, fill=(12, 12, 12, 255), outline=(214, 170, 84, 255), width=6)
+    def et(y, t, s, col, p=kartochki.M9):
+        f = ImageFont.truetype(p, s)
+        while de.textlength(t, font=f) > cw_ - 90: s -= 2; f = ImageFont.truetype(p, s)
+        de.text((W / 2, y), t, font=f, fill=col + (255,), anchor='mm')
+    et(cy_ + 110, CFG['end'][0], 54, (214, 170, 84), kartochki.M8); et(cy_ + 260, CFG['end'][1][0], 104, (255, 255, 255)); et(cy_ + 385, CFG['end'][1][1], 104, (255, 255, 255)); et(cy_ + 545, 'kalmykovgroup.com', 92, (244, 196, 72))
+    de.rounded_rectangle((W / 2 - 390, cy_ + 650, W / 2 + 390, cy_ + 765), 34, fill=(250, 196, 0, 255)); et(cy_ + 708, 'Ссылка в шапке профиля', 52, (12, 12, 12))
 
     end_l = rgba_from_pil(E)
 
@@ -369,7 +401,7 @@ def main():
     if KADR:
         KAX, KAY = FB[0] + FB[2] / 2, max(0, FB[1] - FB[3] * 0.42)
         KZ_ = [(T_BODY0, 1.0)]; _i = 0
-        while KZ_[-1][0] < T_END0 + 1: _d, _m = VOLNY[_i % len(VOLNY)]; KZ_.append((KZ_[-1][0] + _d, _m)); _i += 1
+        while KZ_[-1][0] < T_TOTAL + 1: _d, _m = VOLNY[_i % len(VOLNY)]; KZ_.append((KZ_[-1][0] + _d, _m)); _i += 1
         def kadr_z(t):
             z = 1.0
             for (t0, z0), (t1, z1) in zip(KZ_, KZ_[1:]):
@@ -380,10 +412,10 @@ def main():
     # ЗАГОЛОВОК В НАЧАЛЕ (Евгений 22.12.2026 20:19 «заголовок возвращай», обязательно): ролик начинается с живого лица — первые 2–3 с над головой две короткие строки из title и sub
     ZAG = None
     if T_BODY0 < 0.05 and CFG.get('zag', 1) and ''.join(CFG['hook_title']).strip():
-        br0 = CFG['broll'][0] if CFG['broll'] else None; z1 = 2.8; foto = False
+        br0 = CFG['broll'][0] if CFG['broll'] else None; z1 = CFG.get('zag_t', 2.8); foto = False
         if br0 and br0[2].startswith('skr:'):  # скрин во весь экран — заголовок поверх него; полоска над головой — ждёт, пока заголовок уйдёт
-            _q = cv2.imread(f"/home/claude/bank/skr/{br0[2][4:].split('|')[0]}.png"); foto = _q is not None and _q.shape[0] * 1000 / _q.shape[1] > 335
-        if br0 and not foto and br0[0] < 3.1:
+            foto = br0[2].endswith('|full') or SKR_NIZ[0] < 250
+        if br0 and not foto and br0[0] < z1 + .3:
             if br0[0] < 2.0: br0 = CFG['broll'][0] = [min(2.0, br0[1] - 0.9)] + list(br0[1:])
             z1 = br0[0] - 0.25
         z1 = min(z1, S['t'] - 0.2) if S['dur'] > 0 else z1
@@ -394,8 +426,8 @@ def main():
     for fi in range(nfr):
         t = fi / FPS
         SPLIT = False
-        if T_BODY0 - 0.0001 <= t < T_END0 + 0.4:
-            if t < T_END0 + 0.4 and (last_body is None or t >= T_BODY0):
+        if T_BODY0 - 0.0001 <= t < (T_TOTAL if FACE_END else T_END0 + 0.4):
+            if (last_body is None or t >= T_BODY0):
                 raw = body.stdout.read(W * H * 3)
                 if raw and len(raw) == W * H * 3: last_body = np.frombuffer(raw, np.uint8).reshape(H, W, 3).copy()
         if t < T_BODY0:
@@ -472,7 +504,7 @@ def main():
         if t < T_END0 and not in_sait and not (ZAG and t < ZAG[3]) and not (t >= T_BODY0 and SKR) and not (ok_ and ok_[0] < 300) and not (FB is not None and FB[0] + FB[2] > W - 200 and FB[1] < 220):
             blit(fr, logo_s, W - 96 - 44, 70)
         # субтитры «микс», как в основном монтаже
-        if t < T_END0:
+        if t < T_END0 or FACE_END:
             for i, (s0, e0, ph) in enumerate(PHT):
                 if s0 <= t < e0:
                     cur = max([k for k, w in enumerate(ph) if w['s'] <= t] or [0])
@@ -482,7 +514,9 @@ def main():
                     blit(fr, L, (W - L[1].shape[1]) // 2, (min(1640, 1850 - L[1].shape[0]) if t < T_BODY0 else 1770 if SPLIT else min(1850 - L[1].shape[0], (min(1700, max(MIXY[i % 4], FB[1] + FB[3] + 150)) if BIG and not ok_ else MIXY[i % 4]))) if not (in_sait and SAIT_Y > 1200) else SAIT_Y - 110 - L[1].shape[0] // 2)
                     break
         # концовка
-        if t >= T_END0:
+        if t >= T_END0 and FACE_END:  # лицо до последнего слова, плашка над головой, заставки нет (22.12.2026 23:45)
+            al = min(1, (t - T_END0) / 0.3); blit(fr, end_pl_l, (W - end_pl_l[1].shape[1]) // 2, int(end_pl_y - 40 * (1 - al)), al)
+        elif t >= T_END0:
             al = min(1, (t - T_END0) / 0.3)
             ef = endfull
             if al < 1:

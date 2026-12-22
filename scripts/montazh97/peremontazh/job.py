@@ -44,9 +44,14 @@ if s.get('end_raw'): es=[0.0,round(s['end_raw'][1]-s['end_raw'][0]-.02,2)]
 _g=s['end_raw'][0]-s['cuts'][-1][1] if s.get('end_raw') and s.get('cuts') else 9
 EG=round(max(.01,_g/1.2),3) if -.3<=_g<.6 else .3
 J={'hook_text':s['hook'],'texts':[s['text']],'hook_title':s['title'],'hook_sub':s['sub'],'key':s['key'],'images':sorted(set(s['hi']+[x[1] for x in s['br'] if x[1].split(':')[0] not in('num','srok','vs','bars','list','vopros','png','beg','skr')])),'hook_imgs':s['hi'],'broll':s['br'],'sait':s['end'][1],'end':s['end']+['Ссылка в шапке профиля'],'hook_seg':hs,'end_seg':es,'sait_img':f"plashki/{s['pl']}.png",'end_gap':EG}  # концовка сказана подряд за последней фразой: пауза как в записи, без провала
-for q in('sait_at','sait_dur','lut','end_pl','kadr','zag','ow','owh'):
+for q in('sait_at','sait_dur','lut','end_pl','kadr','zag','zag_t','ow','owh','end_text'):
     if q in s: J[q]=s[q]
 if NH: J['nohook']=1; J['hook_seg']=[0.0,0.0]; J['hook_text']=''
 J['df']=int(open(f'/home/claude/p3/o{n}.mp4.df').read()) if os.path.exists(f'/home/claude/p3/o{n}.mp4.df') else 0
+if s.get('end_raw') and s.get('end_face',1):  # ЛИЦО В КОНЦОВКЕ (22.12.2026 23:45): картинка из той же записи, губы и голос вместе; запас 0,25 с после последнего слова
+    a_,b_=s['end_raw']; ld=min(a_,EG*1.2+.01*1.2); e_=dict(os.environ); e_.pop('CC',None)
+    if s.get('cc'): e_['CC']='1'
+    subprocess.run(['python3','/home/claude/p3/end_vid.py',R_,str(round(a_-ld,3)),str(round(ld+es[1]-es[0]+.36,3)),f'{v}/endraw.mkv'],check=True,env=e_)
+elif os.path.exists(f'{v}/endraw.mkv'): os.remove(f'{v}/endraw.mkv')
 json.dump(J,open(f'{v}/in.json','w'),ensure_ascii=False,indent=1)
 print(n,'хук',hs,rezy.tr(f'{v}/hook.wav',*hs),'| конц',es,rezy.tr(f'{v}/end.wav',*es))

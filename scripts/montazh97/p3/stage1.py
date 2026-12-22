@@ -65,7 +65,8 @@ f.append(''.join(labs)+f"concat=n={len(labs)}:v=0:a=1,highpass=f=70{"" if IN.get
 if not WO: run('ffmpeg','-v','error','-y','-i',f'{d}/osnova.mp4','-i',f'{d}/hook.mp4','-i',f'{d}/o48.wav','-i',f'{d}/end.mp4','-i',f'{d}/fon.wav','-filter_complex',';'.join(f),'-map','[out]','-ar','48000',f'{d}/audio.wav')
 HD=(h1-h0)/1.2; T0=0.0 if NH else HD+0.12
 BL=sum(b-a for a,b in body)+G*(len(body)-1)
-TE=T0+BL+IN.get('end_gap',0.12); TT=TE+ED+0.6
+FE=os.path.exists(f'{d}/endraw.mkv'); TAIL=0.25 if FE else 0.6  # с лицом в концовке ролик кончается на нём, без заставки (22.12.2026)
+TE=T0+BL+IN.get('end_gap',0.12); TT=TE+ED+TAIL
 # --- тело кусками (экономно по памяти), паузы стоп-кадром, тёплый LUT 35%
 def mklut(k):  # тёплый цвет сразу нужной силы одной таблицей (быстрее, чем split+blend)
     if not k: return ''
@@ -82,6 +83,8 @@ if not WO and not os.environ.get('NOBODY'):
         pad=f",tpad=stop_mode=clone:stop_duration={G}" if i<len(body)-1 else ""
         o=f'{d}/_b{i}.mp4'; parts.append(os.path.abspath(o))
         run('ffmpeg','-v','error','-y','-ss',str(a),'-to',str(b),'-i',f'{d}/osnova.mp4','-filter_complex',f"[0:v]setpts=PTS-STARTPTS{pad}{mklut(IN.get('lut',0.35))},deband,fps=30[vo]",'-map','[vo]','-c:v','libx264','-preset','veryfast','-crf','16','-pix_fmt','yuv420p','-threads','2',o)
+    if FE:
+        o=f'{d}/_be.mp4'; parts.append(os.path.abspath(o)); run('ffmpeg','-v','error','-y','-i',f'{d}/endraw.mkv','-vf',f"null{mklut(IN.get('lut',0.35))},deband,fps=30",'-c:v','libx264','-preset','veryfast','-crf','16','-pix_fmt','yuv420p','-threads','2',o); print('концовка: лицо в кадре')
     open(f'{d}/_b.txt','w').write(''.join(f"file '{p}'\n" for p in parts))
     run('ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',f'{d}/_b.txt','-c','copy',f'{d}/body.mp4')
 # --- слова для субтитров: правильный текст (in.json texts) по времени слов whisper.cpp
@@ -144,8 +147,21 @@ for k,(a,b) in enumerate(body):
         s0,e0=tm[z]; s0=min(max(s0,a),b); e0=min(max(e0,s0+0.05),b)
         out.append({'w':w_,'s':round(off+s0-a,2),'e':round(off+e0-a,2)})
     off+=(b-a)+(G if k<len(body)-1 else 0)
+if FE and IN.get('end_text') and os.path.exists(f'{d}/end_w.json'):  # субтитры в концовке, раз лицо в кадре
+    ew=IN['end_text'].split(); EW=[x for x in json.load(open(f'{d}/end_w.json')) if nrm(x[0])]; at=[None]*len(ew)
+    for blk in difflib.SequenceMatcher(None,[nrm(x[0])[:4] for x in EW],[nrm(w)[:4] for w in ew],autojunk=False).get_matching_blocks():
+        for q in range(blk.size): at[blk.b+q]=max(0,(EW[blk.a+q][1]-e0)/1.2)
+    if at[0] is None: at[0]=0.02
+    at.append(ED-.05); last=0
+    for q in range(1,len(at)):
+        if at[q] is not None and at[q]<at[last]+.05*(q-last) and q<len(at)-1: at[q]=None
+        if at[q] is None: continue
+        L_=[len(w)+1 for w in ew[last:q]]; c=at[last]; s_=at[q]-at[last]
+        for z in range(last,q): at[z]=c; c+=s_*L_[z-last]/sum(L_)
+        last=q
+    for q,w_ in enumerate(ew): out.append({'w':w_,'s':round(TE+at[q],2),'e':round(TE+at[q+1],2),'konc':1})
 json.dump(out,open(f'{d}/words_final.json','w'),ensure_ascii=False)
-_da=dur(f'{d}/audio.wav'); assert abs(_da-(TT-0.6))<0.12,('ЗВУК НЕ СОШЁЛСЯ',_da,TT-0.6)
-json.dump({'body_start':round(T0,3),'end_start':round(TE,3),'total':round(TT,3),'audio':dur(f'{d}/audio.wav'),'body':dur(f'{d}/body.mp4')},open(f'{d}/times.json','w'))
+_da=dur(f'{d}/audio.wav'); assert abs(_da-(TT-TAIL))<0.12,('ЗВУК НЕ СОШЁЛСЯ',_da,TT-TAIL)
+json.dump({'face_end':int(FE),'body_start':round(T0,3),'end_start':round(TE,3),'total':round(TT,3),'audio':dur(f'{d}/audio.wav'),'body':dur(f'{d}/body.mp4')},open(f'{d}/times.json','w'))
 print(open(f'{d}/times.json').read())
 print(len(out),'слов')

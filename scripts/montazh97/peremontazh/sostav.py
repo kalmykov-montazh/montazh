@@ -18,6 +18,8 @@ if 'профил' in k.lower():
     z=L[L.rfind('последнее:'):].split('\n')[0] if 'последнее:' in L else ''
     # маленькая распознавалка иногда слышит «прошли» вместо «профиля»
     if not re.search(r'профил|шапк\w* пр\w+',z.lower()): bad.append('концовка срезана: в записи «в шапке профиля» есть, в ролике нет')
+if spec.get('end_raw') and spec.get('end_face',1) and 'концовка: лицо в кадре, плашка' not in L: bad.append('в концовке НЕТ ЛИЦА, а запись есть')
+if L.count('во весь кадр:')>1: bad.append('скринов во весь кадр больше одного, остальные ставить над головой')
 f=f'{v}/final.mp4'
 if os.path.exists(f):
     import cv2,numpy as np
