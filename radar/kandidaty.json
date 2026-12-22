@@ -1,16 +1,51 @@
 {
- "obnovleno": "2026-12-22T08:14Z",
+ "obnovleno": "2026-12-22T08:34Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 12 свежих",
-  "RTVE: 0 подходящих из 99 свежих",
-  "El País: 0 подходящих из 2 свежих",
-  "El Mundo: 3 подходящих из 7 свежих",
-  "20minutos: 1 подходящих из 26 свежих",
+  "EFE: 6 подходящих из 13 свежих",
+  "RTVE: 0 подходящих из 71 свежих",
+  "El País: 0 подходящих из 3 свежих",
+  "El Mundo: 2 подходящих из 5 свежих",
+  "20minutos: 1 подходящих из 24 свежих",
   "Europa Press: 7 подходящих из 10 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "El Gobierno declara Lugar de Memoria de Democrática la antigua cárcel de Yeserías - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-22T06:54Z",
+   "poslednee": "2026-12-22T08:23Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-boe-publica-indulto-ex-fiscal-general-estado-razones-justicia-equidad-20261222075454.html",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNC1yams1N255aVZmSW84bDhIYWZndXZRd2piOWswaUdEWWo5OXRlZnU4OU1vY0ktVWVLSVdOTldhS0oxbXpmMkR6em9xazNaRnhnbkxnLXBNVWdfb2puSlR1M3lEUENYMFVOSU9BOHZ0RVlrWW9aSGtJaDRBQzVCYVpEQWRTZEV1RXhaT1d1eWxRMmRP?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOGtLMkVUOFFmS2IzNDdHM1dmQV8wdlMyMG45MEJlQmtvUGNnSDRXTWFGVVVnNWxpUFY2SElMb2FLMG9xMlBXa2F5bnRMTTFXT2ZULWVfWlJjbjU5a0kzSmhpZ3lGOWhvRE5YNGZqdlBoWnpVd2dUZjlscG9BTkJQR2l3?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El BOE publica el indulto al ex fiscal general del Estado por razones de \"justicia y equidad\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-boe-publica-indulto-ex-fiscal-general-estado-razones-justicia-equidad-20261222075454.html",
+     "vremya": "2026-12-22T06:54Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno publica en el BOE el indulto del ex fiscal general del Estado - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNC1yams1N255aVZmSW84bDhIYWZndXZRd2piOWswaUdEWWo5OXRlZnU4OU1vY0ktVWVLSVdOTldhS0oxbXpmMkR6em9xazNaRnhnbkxnLXBNVWdfb2puSlR1M3lEUENYMFVOSU9BOHZ0RVlrWW9aSGtJaDRBQzVCYVpEQWRTZEV1RXhaT1d1eWxRMmRP?oc=5",
+     "vremya": "2026-12-22T07:17Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno declara Lugar de Memoria de Democrática la antigua cárcel de Yeserías - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOGtLMkVUOFFmS2IzNDdHM1dmQV8wdlMyMG45MEJlQmtvUGNnSDRXTWFGVVVnNWxpUFY2SElMb2FLMG9xMlBXa2F5bnRMTTFXT2ZULWVfWlJjbjU5a0kzSmhpZ3lGOWhvRE5YNGZqdlBoWnpVd2dUZjlscG9BTkJQR2l3?oc=5",
+     "vremya": "2026-12-22T08:23Z"
+    }
+   ]
+  },
   {
    "tema": "¿Dónde puedes comprar vivienda si te toca El Gordo? - EFE - Agencia de noticias",
    "izdaniy": 2,
@@ -50,34 +85,6 @@
      "zagolovok": "¿Dónde puedes comprar vivienda si te toca El Gordo? - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlVsNnY1UG5xMWQwVmxRS1JWbllVMU1kM3J1WWVEb2tuSlluREl0SXlfNFhZcW83ejhaeDduY1B5cTJmWUpwd21xYUZ4TE90LVpjZWFBT2Z4OTQ4WG5pN2VBSU1XVWJJZlRCQ2ZHdEU3bXhXN2tnVUV2VVVwUG9xbDJXY09yLUdKTERv?oc=5",
      "vremya": "2026-12-22T08:13Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno publica en el BOE el indulto del ex fiscal general del Estado - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-22T06:54Z",
-   "poslednee": "2026-12-22T07:17Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-boe-publica-indulto-ex-fiscal-general-estado-razones-justicia-equidad-20261222075454.html",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNC1yams1N255aVZmSW84bDhIYWZndXZRd2piOWswaUdEWWo5OXRlZnU4OU1vY0ktVWVLSVdOTldhS0oxbXpmMkR6em9xazNaRnhnbkxnLXBNVWdfb2puSlR1M3lEUENYMFVOSU9BOHZ0RVlrWW9aSGtJaDRBQzVCYVpEQWRTZEV1RXhaT1d1eWxRMmRP?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El BOE publica el indulto al ex fiscal general del Estado por razones de \"justicia y equidad\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-boe-publica-indulto-ex-fiscal-general-estado-razones-justicia-equidad-20261222075454.html",
-     "vremya": "2026-12-22T06:54Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno publica en el BOE el indulto del ex fiscal general del Estado - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNC1yams1N255aVZmSW84bDhIYWZndXZRd2piOWswaUdEWWo5OXRlZnU4OU1vY0ktVWVLSVdOTldhS0oxbXpmMkR6em9xazNaRnhnbkxnLXBNVWdfb2puSlR1M3lEUENYMFVOSU9BOHZ0RVlrWW9aSGtJaDRBQzVCYVpEQWRTZEV1RXhaT1d1eWxRMmRP?oc=5",
-     "vremya": "2026-12-22T07:17Z"
     }
    ]
   },
@@ -138,14 +145,15 @@
    ]
   },
   {
-   "tema": "ERC tendrá un puesto en la Mesa del Congreso por primera vez en su historia tras el pacto con PSOE y Frente Amplio, que estará en la del Senado",
+   "tema": "Pacto del PSOE con todas las izquierdas: ERC tendrá por primera vez un puesto en la Mesa del Congreso y el Frente Amplio se asegura plaza en la del Senado",
    "izdaniy": 1,
    "izdaniya": [
     "El Mundo"
    ],
    "pervoe": "2026-12-22T07:50Z",
-   "poslednee": "2026-12-22T07:59Z",
+   "poslednee": "2026-12-22T08:29Z",
    "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html",
     "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html",
     "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html"
    ],
@@ -161,6 +169,12 @@
      "zagolovok": "ERC tendrá un puesto en la Mesa del Congreso por primera vez en su historia tras el pacto con PSOE y Frente Amplio, que estará en la del Senado",
      "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html",
      "vremya": "2026-12-22T07:59Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Pacto del PSOE con todas las izquierdas: ERC tendrá por primera vez un puesto en la Mesa del Congreso y el Frente Amplio se asegura plaza en la del Senado",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html",
+     "vremya": "2026-12-22T08:29Z"
     }
    ]
   },
