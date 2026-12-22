@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-22T18:02Z",
+ "obnovleno": "2026-12-22T18:09Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 15 свежих",
-  "RTVE: 4 подходящих из 40 свежих",
+  "EFE: 2 подходящих из 14 свежих",
+  "RTVE: 3 подходящих из 90 свежих",
   "El País: 1 подходящих из 11 свежих",
   "El Mundo: 1 подходящих из 7 свежих",
-  "20minutos: 4 подходящих из 19 свежих",
+  "20minutos: 2 подходящих из 20 свежих",
   "Europa Press: 2 подходящих из 4 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
@@ -94,6 +94,57 @@
      "zagolovok": "Abascal da por \"hecha\" la investidura de Feijóo, pero no sabe \"cuál será la posición de Vox después\" - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnNvZnNMVkJiUmVvaVFtcFBMVGFRMUZOVXprME5QSDFpMFJWb1V0VVlKeEZqUTBnaUFVWmlvYVpaZGtrWFBRMFluaWZWUlMwX2FpWE41c3BVSHhWckI2YlZoRGFNZVVXemZBU2NCdzdPSGtRbzNtc3U4WjF3Vmk2T1B6NWh1MXhPdG5yWkpqNnFSOEY5Ql9CU0I4RFpMYWp6a0E?oc=5",
      "vremya": "2026-12-22T13:47Z"
+    }
+   ]
+  },
+  {
+   "tema": "Fernández Calle anuncia reforma de la Ley de Vivienda para incluir la prioridad nacional - EFE - Agencia de noticias",
+   "izdaniy": 4,
+   "izdaniya": [
+    "EFE",
+    "El Mundo",
+    "El País",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-22T12:39Z",
+   "poslednee": "2026-12-22T18:02Z",
+   "ssylki": [
+    "https://www.elmundo.es/comunidad-valenciana/2026/12/22/6b2a6af1fdddff1f278b457c.html",
+    "https://elpais.com/espana/2026-12-22/el-constitucional-admite-el-recurso-a-la-ley-valenciana-que-recoge-la-prioridad-nacional.html",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHUyVFNnSU5OMTVtaXdVamNDMklFd1dIeUh4bXFueFkzV2FfM01xc1BPaTZaTnBLeEpmQXhWOWkxMzduTFNUVkFaeHhyam9PcmlwOUgyX2d5a21PclhRX2Nrand4MXZDQTlBN1U5czNfT3BKYjdPbXhEc3J0cTNnODNSY3Y2SG5FQTA4TFdsdVR4UkRaRkhiRG1aRnZVSndNWEpHazdBdVpfaWF6NDVRQzJEUWlYYU5XM0FhN1luMm1xQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPLUlVNnZBeVRJQmEzRkdhZW5VN0gybDBoOTZvemQ4T0xfdzVMZndrdkNTaFhQajdmSVM5OFo0UGdEalI4VXNLTnlMdjJPRmNWSHU4RDQ5YjhQY09SZTFxNlZ6dHdYUDlRbmhZR3VzVGhic1RvaWw3OTF4QkRuclVZRlNPTE4wNTFSdjV4c0VWWDRaS1ZpUzd5WUdCXzJOck41QTcxQk1McHgzNUNzLUIwU0RTcV9GLV9BbzFMdUZFbklQVmpuMGp4V01lc0JOdmR5OUJheDFYdzZaejZibkYyQmpTNjZaczc2dWhaVi1OY3NEYjlYZzNqUE5WeUZxQ3YwdGQ3MFVnQTM?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMzdja0JVNzJzZWNkSjJoMW00TlhZWDNnVlNEVDd6bDRwYjRFMUh1d0J4T0NHUURtRUpXV1o4YTBmZGV5bXJZOXJOTE44bTd0Wml2bTUzZl95MUV3MTRuVTdUUi1iOGkxMFQ1ZkZkSGNIVlV5ZEZmakxvaW0tU3d3TzFmM1FJdw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Constitucional suspende la \"prioridad nacional\" en vivienda y ayudas públicas que pactó el PP valenciano con Vox",
+     "ssylka": "https://www.elmundo.es/comunidad-valenciana/2026/12/22/6b2a6af1fdddff1f278b457c.html",
+     "vremya": "2026-12-22T12:39Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El Constitucional suspende temporalmente la “prioridad nacional” en vivienda y ayudas sociales acordada por PP y Vox en Valencia",
+     "ssylka": "https://elpais.com/espana/2026-12-22/el-constitucional-admite-el-recurso-a-la-ley-valenciana-que-recoge-la-prioridad-nacional.html",
+     "vremya": "2026-12-22T12:50Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El TC suspende la \"prioridad nacional\" en vivienda en la Comunidad Valenciana - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHUyVFNnSU5OMTVtaXdVamNDMklFd1dIeUh4bXFueFkzV2FfM01xc1BPaTZaTnBLeEpmQXhWOWkxMzduTFNUVkFaeHhyam9PcmlwOUgyX2d5a21PclhRX2Nrand4MXZDQTlBN1U5czNfT3BKYjdPbXhEc3J0cTNnODNSY3Y2SG5FQTA4TFdsdVR4UkRaRkhiRG1aRnZVSndNWEpHazdBdVpfaWF6NDVRQzJEUWlYYU5XM0FhN1luMm1xQQ?oc=5",
+     "vremya": "2026-12-22T13:44Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔶 El Constitucional suspende la \"prioridad nacional\" en vivienda y ayudas acordada por PP y Vox en la Comunidad Valenciana. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPLUlVNnZBeVRJQmEzRkdhZW5VN0gybDBoOTZvemQ4T0xfdzVMZndrdkNTaFhQajdmSVM5OFo0UGdEalI4VXNLTnlMdjJPRmNWSHU4RDQ5YjhQY09SZTFxNlZ6dHdYUDlRbmhZR3VzVGhic1RvaWw3OTF4QkRuclVZRlNPTE4wNTFSdjV4c0VWWDRaS1ZpUzd5WUdCXzJOck41QTcxQk1McHgzNUNzLUIwU0RTcV9GLV9BbzFMdUZFbklQVmpuMGp4V01lc0JOdmR5OUJheDFYdzZaejZibkYyQmpTNjZaczc2dWhaVi1OY3NEYjlYZzNqUE5WeUZxQ3YwdGQ3MFVnQTM?oc=5",
+     "vremya": "2026-12-22T16:56Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Fernández Calle anuncia reforma de la Ley de Vivienda para incluir la prioridad nacional - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMzdja0JVNzJzZWNkSjJoMW00TlhZWDNnVlNEVDd6bDRwYjRFMUh1d0J4T0NHUURtRUpXV1o4YTBmZGV5bXJZOXJOTE44bTd0Wml2bTUzZl95MUV3MTRuVTdUUi1iOGkxMFQ1ZkZkSGNIVlV5ZEZmakxvaW0tU3d3TzFmM1FJdw?oc=5",
+     "vremya": "2026-12-22T18:02Z"
     }
    ]
   },
@@ -230,49 +281,6 @@
      "zagolovok": "El Congreso convalida la subida del 3,5 % de las pensiones con el voto a favor de todos menos Vox - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeEhwV1Z5UkFrOGFPWWRlNTJOVTAxYUY3ZXBvWFpmVmRZUzVzNnNXRnNzb3dRT3NQc3NnSmNieUVUX0xabVBySVpaN2NNb1RycmZQMjV6SjdqemRyUXAwd3g4NlhMbW9nV2VUVXVJNWtWa0pXMHhSRXlWUzFwM3lBSkR3?oc=5",
      "vremya": "2026-12-22T16:16Z"
-    }
-   ]
-  },
-  {
-   "tema": "🔶 El Constitucional suspende la \"prioridad nacional\" en vivienda y ayudas acordada por PP y Vox en la Comunidad Valenciana. - RTVE Stories",
-   "izdaniy": 3,
-   "izdaniya": [
-    "El Mundo",
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-22T12:39Z",
-   "poslednee": "2026-12-22T16:56Z",
-   "ssylki": [
-    "https://www.elmundo.es/comunidad-valenciana/2026/12/22/6b2a6af1fdddff1f278b457c.html",
-    "https://elpais.com/espana/2026-12-22/el-constitucional-admite-el-recurso-a-la-ley-valenciana-que-recoge-la-prioridad-nacional.html",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHUyVFNnSU5OMTVtaXdVamNDMklFd1dIeUh4bXFueFkzV2FfM01xc1BPaTZaTnBLeEpmQXhWOWkxMzduTFNUVkFaeHhyam9PcmlwOUgyX2d5a21PclhRX2Nrand4MXZDQTlBN1U5czNfT3BKYjdPbXhEc3J0cTNnODNSY3Y2SG5FQTA4TFdsdVR4UkRaRkhiRG1aRnZVSndNWEpHazdBdVpfaWF6NDVRQzJEUWlYYU5XM0FhN1luMm1xQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPLUlVNnZBeVRJQmEzRkdhZW5VN0gybDBoOTZvemQ4T0xfdzVMZndrdkNTaFhQajdmSVM5OFo0UGdEalI4VXNLTnlMdjJPRmNWSHU4RDQ5YjhQY09SZTFxNlZ6dHdYUDlRbmhZR3VzVGhic1RvaWw3OTF4QkRuclVZRlNPTE4wNTFSdjV4c0VWWDRaS1ZpUzd5WUdCXzJOck41QTcxQk1McHgzNUNzLUIwU0RTcV9GLV9BbzFMdUZFbklQVmpuMGp4V01lc0JOdmR5OUJheDFYdzZaejZibkYyQmpTNjZaczc2dWhaVi1OY3NEYjlYZzNqUE5WeUZxQ3YwdGQ3MFVnQTM?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Constitucional suspende la \"prioridad nacional\" en vivienda y ayudas públicas que pactó el PP valenciano con Vox",
-     "ssylka": "https://www.elmundo.es/comunidad-valenciana/2026/12/22/6b2a6af1fdddff1f278b457c.html",
-     "vremya": "2026-12-22T12:39Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El Constitucional suspende temporalmente la “prioridad nacional” en vivienda y ayudas sociales acordada por PP y Vox en Valencia",
-     "ssylka": "https://elpais.com/espana/2026-12-22/el-constitucional-admite-el-recurso-a-la-ley-valenciana-que-recoge-la-prioridad-nacional.html",
-     "vremya": "2026-12-22T12:50Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El TC suspende la \"prioridad nacional\" en vivienda en la Comunidad Valenciana - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHUyVFNnSU5OMTVtaXdVamNDMklFd1dIeUh4bXFueFkzV2FfM01xc1BPaTZaTnBLeEpmQXhWOWkxMzduTFNUVkFaeHhyam9PcmlwOUgyX2d5a21PclhRX2Nrand4MXZDQTlBN1U5czNfT3BKYjdPbXhEc3J0cTNnODNSY3Y2SG5FQTA4TFdsdVR4UkRaRkhiRG1aRnZVSndNWEpHazdBdVpfaWF6NDVRQzJEUWlYYU5XM0FhN1luMm1xQQ?oc=5",
-     "vremya": "2026-12-22T13:44Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔶 El Constitucional suspende la \"prioridad nacional\" en vivienda y ayudas acordada por PP y Vox en la Comunidad Valenciana. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPLUlVNnZBeVRJQmEzRkdhZW5VN0gybDBoOTZvemQ4T0xfdzVMZndrdkNTaFhQajdmSVM5OFo0UGdEalI4VXNLTnlMdjJPRmNWSHU4RDQ5YjhQY09SZTFxNlZ6dHdYUDlRbmhZR3VzVGhic1RvaWw3OTF4QkRuclVZRlNPTE4wNTFSdjV4c0VWWDRaS1ZpUzd5WUdCXzJOck41QTcxQk1McHgzNUNzLUIwU0RTcV9GLV9BbzFMdUZFbklQVmpuMGp4V01lc0JOdmR5OUJheDFYdzZaejZibkYyQmpTNjZaczc2dWhaVi1OY3NEYjlYZzNqUE5WeUZxQ3YwdGQ3MFVnQTM?oc=5",
-     "vremya": "2026-12-22T16:56Z"
     }
    ]
   },
