@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-22T19:28Z",
+ "obnovleno": "2026-12-22T19:46Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 21 свежих",
-  "RTVE: 1 подходящих из 97 свежих",
-  "El País: 1 подходящих из 6 свежих",
-  "El Mundo: 4 подходящих из 13 свежих",
-  "20minutos: 0 подходящих из 5 свежих",
-  "Europa Press: 2 подходящих из 4 свежих",
+  "EFE: 1 подходящих из 19 свежих",
+  "RTVE: 1 подходящих из 92 свежих",
+  "El País: 0 подходящих из 5 свежих",
+  "El Mundo: 4 подходящих из 11 свежих",
+  "20minutos: 1 подходящих из 10 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
@@ -162,20 +162,13 @@
     "EFE",
     "RTVE"
    ],
-   "pervoe": "2026-12-22T13:44Z",
+   "pervoe": "2026-12-22T16:56Z",
    "poslednee": "2026-12-22T18:02Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHUyVFNnSU5OMTVtaXdVamNDMklFd1dIeUh4bXFueFkzV2FfM01xc1BPaTZaTnBLeEpmQXhWOWkxMzduTFNUVkFaeHhyam9PcmlwOUgyX2d5a21PclhRX2Nrand4MXZDQTlBN1U5czNfT3BKYjdPbXhEc3J0cTNnODNSY3Y2SG5FQTA4TFdsdVR4UkRaRkhiRG1aRnZVSndNWEpHazdBdVpfaWF6NDVRQzJEUWlYYU5XM0FhN1luMm1xQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPLUlVNnZBeVRJQmEzRkdhZW5VN0gybDBoOTZvemQ4T0xfdzVMZndrdkNTaFhQajdmSVM5OFo0UGdEalI4VXNLTnlMdjJPRmNWSHU4RDQ5YjhQY09SZTFxNlZ6dHdYUDlRbmhZR3VzVGhic1RvaWw3OTF4QkRuclVZRlNPTE4wNTFSdjV4c0VWWDRaS1ZpUzd5WUdCXzJOck41QTcxQk1McHgzNUNzLUIwU0RTcV9GLV9BbzFMdUZFbklQVmpuMGp4V01lc0JOdmR5OUJheDFYdzZaejZibkYyQmpTNjZaczc2dWhaVi1OY3NEYjlYZzNqUE5WeUZxQ3YwdGQ3MFVnQTM?oc=5",
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMzdja0JVNzJzZWNkSjJoMW00TlhZWDNnVlNEVDd6bDRwYjRFMUh1d0J4T0NHUURtRUpXV1o4YTBmZGV5bXJZOXJOTE44bTd0Wml2bTUzZl95MUV3MTRuVTdUUi1iOGkxMFQ1ZkZkSGNIVlV5ZEZmakxvaW0tU3d3TzFmM1FJdw?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El TC suspende la \"prioridad nacional\" en vivienda en la Comunidad Valenciana - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHUyVFNnSU5OMTVtaXdVamNDMklFd1dIeUh4bXFueFkzV2FfM01xc1BPaTZaTnBLeEpmQXhWOWkxMzduTFNUVkFaeHhyam9PcmlwOUgyX2d5a21PclhRX2Nrand4MXZDQTlBN1U5czNfT3BKYjdPbXhEc3J0cTNnODNSY3Y2SG5FQTA4TFdsdVR4UkRaRkhiRG1aRnZVSndNWEpHazdBdVpfaWF6NDVRQzJEUWlYYU5XM0FhN1luMm1xQQ?oc=5",
-     "vremya": "2026-12-22T13:44Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "🔶 El Constitucional suspende la \"prioridad nacional\" en vivienda y ayudas acordada por PP y Vox en la Comunidad Valenciana. - RTVE Stories",
@@ -215,6 +208,26 @@
      "zagolovok": "La Diputación Permanente convalida la subida de las pensiones con apoyo del PP en una sesión de ajuste de cuentas entre vencedores y vencidos",
      "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a38c5fdddffab2f8b459d.html",
      "vremya": "2026-12-22T14:10Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los diputados que no repiten escaño podrán quedarse con el iPad del Congreso por 550 euros y el iPhone, por 190",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-22T19:27Z",
+   "poslednee": "2026-12-22T19:27Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/los-diputados-que-no-repiten-escano-podran-quedarse-con-ipad-congreso-por-550-euros-iphone-por-190-euros_7076902_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Los diputados que no repiten escaño podrán quedarse con el iPad del Congreso por 550 euros y el iPhone, por 190",
+     "ssylka": "https://www.20minutos.es/nacional/los-diputados-que-no-repiten-escano-podran-quedarse-con-ipad-congreso-por-550-euros-iphone-por-190-euros_7076902_0.html",
+     "vremya": "2026-12-22T19:27Z"
     }
    ]
   },
@@ -556,46 +569,6 @@
      "zagolovok": "Abascal da por \"hecha\" la investidura de Feijóo, pero no sabe \"cuál será la posición de Vox después\" - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnNvZnNMVkJiUmVvaVFtcFBMVGFRMUZOVXprME5QSDFpMFJWb1V0VVlKeEZqUTBnaUFVWmlvYVpaZGtrWFBRMFluaWZWUlMwX2FpWE41c3BVSHhWckI2YlZoRGFNZVVXemZBU2NCdzdPSGtRbzNtc3U4WjF3Vmk2T1B6NWh1MXhPdG5yWkpqNnFSOEY5Ql9CU0I4RFpMYWp6a0E?oc=5",
      "vremya": "2026-12-22T13:47Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Bono Social Térmico 2026 movilizará 4 millones de euros para ayudar a 14.169 familias - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-22T13:41Z",
-   "poslednee": "2026-12-22T13:41Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUDNNZlN1N3FqY0txZGhNNmhQODlGdEs4T1Vld3ZZREVvbjZlRmtwOUZzM0h5VEMyaFhqV1NuYVdTR1FaMVV0NTBHdEg5YVdjbkV4dEFGb3E0N1hFbDgxOUFaUXBraTc0djY1R05mRGNZQWdCaEllSXhsbWQ5eDlXR3RSdl9sNTMtRlV1UjVGUl9UeDA1QUs4N1RCUnZoc3phbHdCcTBxNVhabjNaaFpoRXpVczQ5aE5aTGNMdjc1ck1XejA?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El Bono Social Térmico 2026 movilizará 4 millones de euros para ayudar a 14.169 familias - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUDNNZlN1N3FqY0txZGhNNmhQODlGdEs4T1Vld3ZZREVvbjZlRmtwOUZzM0h5VEMyaFhqV1NuYVdTR1FaMVV0NTBHdEg5YVdjbkV4dEFGb3E0N1hFbDgxOUFaUXBraTc0djY1R05mRGNZQWdCaEllSXhsbWQ5eDlXR3RSdl9sNTMtRlV1UjVGUl9UeDA1QUs4N1RCUnZoc3phbHdCcTBxNVhabjNaaFpoRXpVczQ5aE5aTGNMdjc1ck1XejA?oc=5",
-     "vremya": "2026-12-22T13:41Z"
-    }
-   ]
-  },
-  {
-   "tema": "Salud alerta de que la gripe alcanza los 114,62 casos por 100.000 habitantes en La Rioja - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-22T13:35Z",
-   "poslednee": "2026-12-22T13:35Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcWM3TEtDWkdZdE9JQ1dXLWFibmVwaHhIN2paYjNwZHo1T05UcDZWRW1MWnRHcG92TklyLW53bThHbHFKa2JuTXNtZ1RkS0RLX3dDTWt1VDJKSExsUmNRZEE1SHNpZWtvSFlaSnpaa2k3d0hsenN6TkxoY1AwWVEyRE1VT0FDUlhxM0czeTlROVg4SEVsbXRRT2FtWWFQZUpsb1p4WkJnN01tUF9scktFd0RuSVIxbEJ5d2lYX2VZQlk5UQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Salud alerta de que la gripe alcanza los 114,62 casos por 100.000 habitantes en La Rioja - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcWM3TEtDWkdZdE9JQ1dXLWFibmVwaHhIN2paYjNwZHo1T05UcDZWRW1MWnRHcG92TklyLW53bThHbHFKa2JuTXNtZ1RkS0RLX3dDTWt1VDJKSExsUmNRZEE1SHNpZWtvSFlaSnpaa2k3d0hsenN6TkxoY1AwWVEyRE1VT0FDUlhxM0czeTlROVg4SEVsbXRRT2FtWWFQZUpsb1p4WkJnN01tUF9scktFd0RuSVIxbEJ5d2lYX2VZQlk5UQ?oc=5",
-     "vremya": "2026-12-22T13:35Z"
     }
    ]
   }
