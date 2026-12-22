@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-22T12:37Z",
+ "obnovleno": "2026-12-22T12:58Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 22 свежих",
+  "EFE: 5 подходящих из 24 свежих",
   "RTVE: 2 подходящих из 99 свежих",
-  "El País: 4 подходящих из 23 свежих",
-  "El Mundo: 7 подходящих из 18 свежих",
-  "20minutos: 5 подходящих из 40 свежих",
-  "Europa Press: 3 подходящих из 8 свежих",
-  "Expansión: 3 подходящих из 3 свежих"
+  "El País: 2 подходящих из 20 свежих",
+  "El Mundo: 8 подходящих из 20 свежих",
+  "20minutos: 6 подходящих из 45 свежих",
+  "Europa Press: 3 подходящих из 7 свежих",
+  "Expansión: 2 подходящих из 2 свежих"
  ],
  "temy": [
   {
@@ -480,19 +480,26 @@
     "EFE",
     "Europa Press"
    ],
-   "pervoe": "2026-12-22T06:54Z",
+   "pervoe": "2026-12-22T07:03Z",
    "poslednee": "2026-12-22T08:23Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-boe-publica-indulto-ex-fiscal-general-estado-razones-justicia-equidad-20261222075454.html",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmtSbzlYQUk1d2VrdzBkR1N6SVBTUE5reDFrOWRSWlBwd3kyV0tncC05dWxWTUl0T2dLRW9kd3ZKX1V6bGRRN0pMM1huVkdlWExXNTRYby1PeWZUVW9fUHFYVjBGUWtveUpvTThWMUcwUEhPV2I0N2hHVFQwSFJOVFVCdy04V05SZUpXZEE1MTdHZ1pGQ29Gcy1R?oc=5",
+    "https://www.europapress.es/nacional/noticia-gobierno-pp-vox-retoman-martes-negociacion-traspaso-poderes-choques-reproches-mutuos-20261222081549.html",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNC1yams1N255aVZmSW84bDhIYWZndXZRd2piOWswaUdEWWo5OXRlZnU4OU1vY0ktVWVLSVdOTldhS0oxbXpmMkR6em9xazNaRnhnbkxnLXBNVWdfb2puSlR1M3lEUENYMFVOSU9BOHZ0RVlrWW9aSGtJaDRBQzVCYVpEQWRTZEV1RXhaT1d1eWxRMmRP?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOGtLMkVUOFFmS2IzNDdHM1dmQV8wdlMyMG45MEJlQmtvUGNnSDRXTWFGVVVnNWxpUFY2SElMb2FLMG9xMlBXa2F5bnRMTTFXT2ZULWVfWlJjbjU5a0kzSmhpZ3lGOWhvRE5YNGZqdlBoWnpVd2dUZjlscG9BTkJQR2l3?oc=5"
    ],
    "zametki": [
     {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno, PP y Vox abordan la economía y la política exterior en el traspaso de poderes - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmtSbzlYQUk1d2VrdzBkR1N6SVBTUE5reDFrOWRSWlBwd3kyV0tncC05dWxWTUl0T2dLRW9kd3ZKX1V6bGRRN0pMM1huVkdlWExXNTRYby1PeWZUVW9fUHFYVjBGUWtveUpvTThWMUcwUEhPV2I0N2hHVFQwSFJOVFVCdy04V05SZUpXZEE1MTdHZ1pGQ29Gcy1R?oc=5",
+     "vremya": "2026-12-22T07:03Z"
+    },
+    {
      "izd": "Europa Press",
-     "zagolovok": "El BOE publica el indulto al ex fiscal general del Estado por razones de \"justicia y equidad\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-boe-publica-indulto-ex-fiscal-general-estado-razones-justicia-equidad-20261222075454.html",
-     "vremya": "2026-12-22T06:54Z"
+     "zagolovok": "Gobierno, PP y Vox retoman este martes la negociación para el traspaso de poderes entre choques y reproches mutuos",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-pp-vox-retoman-martes-negociacion-traspaso-poderes-choques-reproches-mutuos-20261222081549.html",
+     "vremya": "2026-12-22T07:15Z"
     },
     {
      "izd": "EFE",
@@ -509,30 +516,62 @@
    ]
   },
   {
-   "tema": "Gobierno, PP y Vox retoman este martes la negociación para el traspaso de poderes entre choques y reproches mutuos",
-   "izdaniy": 2,
+   "tema": "Dónde ver nieve en Cataluña esta Navidad sin necesidad de esquiar: cinco destinos para disfrutar en familia",
+   "izdaniy": 1,
    "izdaniya": [
-    "EFE",
-    "Europa Press"
+    "20minutos"
    ],
-   "pervoe": "2026-12-22T07:03Z",
-   "poslednee": "2026-12-22T07:15Z",
+   "pervoe": "2026-12-22T12:41Z",
+   "poslednee": "2026-12-22T12:41Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmtSbzlYQUk1d2VrdzBkR1N6SVBTUE5reDFrOWRSWlBwd3kyV0tncC05dWxWTUl0T2dLRW9kd3ZKX1V6bGRRN0pMM1huVkdlWExXNTRYby1PeWZUVW9fUHFYVjBGUWtveUpvTThWMUcwUEhPV2I0N2hHVFQwSFJOVFVCdy04V05SZUpXZEE1MTdHZ1pGQ29Gcy1R?oc=5",
-    "https://www.europapress.es/nacional/noticia-gobierno-pp-vox-retoman-martes-negociacion-traspaso-poderes-choques-reproches-mutuos-20261222081549.html"
+    "https://www.20minutos.es/cataluna/barcelona/donde-ver-nieve-catalunya-esta-navidad-sin-necesidad-esquiar-cinco-destinos-para-disfrutar-familia_7076467_0.html"
    ],
    "zametki": [
     {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno, PP y Vox abordan la economía y la política exterior en el traspaso de poderes - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmtSbzlYQUk1d2VrdzBkR1N6SVBTUE5reDFrOWRSWlBwd3kyV0tncC05dWxWTUl0T2dLRW9kd3ZKX1V6bGRRN0pMM1huVkdlWExXNTRYby1PeWZUVW9fUHFYVjBGUWtveUpvTThWMUcwUEhPV2I0N2hHVFQwSFJOVFVCdy04V05SZUpXZEE1MTdHZ1pGQ29Gcy1R?oc=5",
-     "vremya": "2026-12-22T07:03Z"
-    },
+     "izd": "20minutos",
+     "zagolovok": "Dónde ver nieve en Cataluña esta Navidad sin necesidad de esquiar: cinco destinos para disfrutar en familia",
+     "ssylka": "https://www.20minutos.es/cataluna/barcelona/donde-ver-nieve-catalunya-esta-navidad-sin-necesidad-esquiar-cinco-destinos-para-disfrutar-familia_7076467_0.html",
+     "vremya": "2026-12-22T12:41Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Constitucional suspende la \"prioridad nacional\" en vivienda y ayudas públicas que pactó el PP valenciano con Vox",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-22T12:39Z",
+   "poslednee": "2026-12-22T12:39Z",
+   "ssylki": [
+    "https://www.elmundo.es/comunidad-valenciana/2026/12/22/6b2a6af1fdddff1f278b457c.html"
+   ],
+   "zametki": [
     {
-     "izd": "Europa Press",
-     "zagolovok": "Gobierno, PP y Vox retoman este martes la negociación para el traspaso de poderes entre choques y reproches mutuos",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-pp-vox-retoman-martes-negociacion-traspaso-poderes-choques-reproches-mutuos-20261222081549.html",
-     "vremya": "2026-12-22T07:15Z"
+     "izd": "El Mundo",
+     "zagolovok": "El Constitucional suspende la \"prioridad nacional\" en vivienda y ayudas públicas que pactó el PP valenciano con Vox",
+     "ssylka": "https://www.elmundo.es/comunidad-valenciana/2026/12/22/6b2a6af1fdddff1f278b457c.html",
+     "vremya": "2026-12-22T12:39Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los profesores en huelga llevan sus protestas a la T4 de Barajas con un piquete informativo en varios idiomas para los turistas que visitan Madrid",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-22T12:34Z",
+   "poslednee": "2026-12-22T12:34Z",
+   "ssylki": [
+    "https://www.elmundo.es/madrid/2026/12/22/6b2a6c4121efa035708b45bd.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Los profesores en huelga llevan sus protestas a la T4 de Barajas con un piquete informativo en varios idiomas para los turistas que visitan Madrid",
+     "ssylka": "https://www.elmundo.es/madrid/2026/12/22/6b2a6c4121efa035708b45bd.html",
+     "vremya": "2026-12-22T12:34Z"
     }
    ]
   },
@@ -1015,26 +1054,6 @@
      "zagolovok": "El temporal de nieve afecta a 21 carreteras, cuatro de ellas con tramos cortados - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52NEZ0S2hkMTdmMnFKZFlkbTVWb3owVnB5ZVBCVkRqMTVGaUlnRlN2VlRrT2pSQ1dkaWM0X2RPUjRxUXdaS01mcnI2eXpjZXB5ckZPWFNRUFdLRnVvZkE5YkJrUElwRGJIQWlWM0dzWHlEOFlweHpFcTE1MC0?oc=5",
      "vremya": "2026-12-22T07:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "El ciberataque a la DGT podría haber comprometido datos que permiten localizar vehículos en un lugar y momento concretos",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-22T06:40Z",
-   "poslednee": "2026-12-22T06:40Z",
-   "ssylki": [
-    "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataque-dgt-datos-denuncias-multas-trafico_7076478_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El ciberataque a la DGT podría haber comprometido datos que permiten localizar vehículos en un lugar y momento concretos",
-     "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataque-dgt-datos-denuncias-multas-trafico_7076478_0.html",
-     "vremya": "2026-12-22T06:40Z"
     }
    ]
   }
