@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+22.12 Пенсии и проездные 2027 утвердили | https://kalmykovgroup.com/novosti/2026-12-22-kongress-utverdil-rost-pensiy-na-3-5-v-2027-godu | полная
 22.12 Гордо лотерея | https://kalmykovgroup.com/novosti/2026-12-22-gordo-dostalsya-nomeru-11076-po-400-000-na-desyatuyu | полная
 22.12 Рождественская лотерея сегодня розыгрыш | https://kalmykovgroup.com/novosti/2026-12-22-lotereya-razdaet-segodnya-2-870-mln-gordo-platit-400-000-na | полная
 21.12 Кибератака на дорожную службу | https://kalmykovgroup.com/novosti/2026-12-21-kiberataka-na-dorozhnuyu-sluzhbu-ispanii-prava-v-telefone-mo | полная
@@ -38,4 +39,3 @@
 10.12 Цифровой евро ЕС договорился о запуске в 2029 году | https://kalmykovgroup.com/novosti/2026-12-10-tsifrovoy-evro-es-dogovorilsya-o-zapuske-v-2029-godu-limit-o | коротко
 10.12 Рекордная налоговая нагрузка ОЭСР | https://kalmykovgroup.com/novosti/2026-12-10-nalogi-i-vznosy-v-ispanii-doshli-do-rekorda-37-6-vvp-za-2025 | полная
 10.12 Пенсия без стажа условия | https://kalmykovgroup.com/novosti/2026-12-10-pensiya-bez-stazha-i-10-let-legalnogo-prozhivaniya-v-ispanii | полная
-09.12 Поезда в Андалусию с 17 декабря | https://kalmykovgroup.com/novosti/2026-12-09-skorostnye-poezda-iz-madrida-v-andalusiyu-ne-prodayut-do-17 | полная
