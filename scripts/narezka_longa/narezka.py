@@ -74,7 +74,10 @@ def seg_audio():
             i0=int(np.searchsorted(cv,c/tot+1e-4)); c+=len(q)+1; i1=int(np.searchsorted(cv,min(1,c/tot)-1e-4)); out.append([q,t+i0/100/SP,t+i1/100/SP])
         tochnye(out,a,b,t,p); P.append(dict(p,t0=t,t1=t+L,words=out)); t+=L; fs.append(f)
     open(f'{D}/l.txt','w').write(''.join(f"file '{q}'\n" for q in fs)); run('ffmpeg','-v','error','-y','-f','concat','-safe',0,'-i',f'{D}/l.txt',f'{D}/body.wav')
-    e0,e1=C['end_seg']; ez_=subprocess.run(['ffmpeg','-v','error','-ss',str(e0),'-to',str(e1),'-i',str(C['end_snd']),'-ac','1','-ar','48000','-f','f32le','-'],capture_output=True).stdout; ez_=tihie(np.frombuffer(ez_,np.float32),48000)
+    # Евгений 22.12.2026, ГЛАВНЕЕ: слова не срезать, «ссылка в шапке профиля» звучит целиком. Конец слова «профиля» в каждой концовке банка; в 31–41 этой фразы в записи нет
+    POLN={'01': 6.46, '02': 6.5, '03': 6.08, '04': 6.22, '05': 6.86, '06': 8.76, '07': 6.84, '08': 8.52, '09': 6.58, '10': 6.34, '11': 6.36, '12': 6.5, '13': 5.92, '14': 6.26, '15': 7.26, '16': 5.58, '17': 6.92, '18': 5.6, '19': 6.32, '20': 6.2, '21': 5.68, '22': 7.22, '23': 5.9, '24': 7.2, '25': 7.72, '26': 6.0, '27': 5.82, '28': 5.92, '30': 6.76, '42': 7.36}
+    e0,e1=C['end_seg']; _m=re.search(r'(\d\d)\.(?:mp4|wav)$',str(C['end_snd'])); e1=max(e1,POLN.get(_m.group(1),e1)) if _m else e1; C['end_seg']=(e0,e1)
+    ez_=subprocess.run(['ffmpeg','-v','error','-ss',str(e0),'-to',str(e1),'-i',str(C['end_snd']),'-ac','1','-ar','48000','-f','f32le','-'],capture_output=True).stdout; ez_=tihie(np.frombuffer(ez_,np.float32),48000)
     q=wave.open(f'{D}/ei.wav','wb'); q.setnchannels(1); q.setsampwidth(2); q.setframerate(48000); q.writeframes((np.clip(ez_,-1,1)*32767).astype('<i2').tobytes()); q.close()
     run('ffmpeg','-v','error','-y','-i',f'{D}/ei.wav','-af',f'afade=t=in:d=0.02,afade=t=out:st={e1-e0-0.05}:d=0.05,atempo={SP},highpass=f=70','-ac',1,'-ar',48000,f'{D}/end.wav')
     def lufs(f): return float(re.findall(r'I:\s+(-?[\d.]+) LUFS',subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',f,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr)[-1])
