@@ -469,7 +469,7 @@ def main():
             if br and br[0].startswith('skr:'):
                 if SKR:
                     a_, b_, k = SKR[-1]; kd = skrin_kadr(k, (t - a_) / max(0.1, b_ - a_)); q = min(1, (t - a_) / 0.12, (b_ - t) / 0.12 if not any(abs(x[0] - b_) < 0.1 for x in CFG["broll"] if x[2].startswith('skr:')) else 1)
-                    if isinstance(kd, tuple): q = max(0, min(1, (t - a_ + 0.1) / 0.22, (b_ - t) / 0.18)); blit(fr, kd[1], 0, int(kd[2] - 45 * (1 - q)), q)
+                    if isinstance(kd, tuple): q = max(0, min(1, (t - a_ + 0.1) / 0.22, (b_ - t) / 0.18)); okk = okno(a_, b_); y0k = kd[2] if not okk else okk[1] + 15 if okk[0] < 300 else max(10, okk[0] - kd[1][1].shape[0] - 10); blit(fr, kd[1], 0, int(y0k - 45 * (1 - q)), q)  # лицо в окошке не закрывать (23.12.2026)
                     else: fr = kd if q >= 1 else cv2.addWeighted(fr, 1 - max(0, q), kd, max(0, q), 0)
             elif br:
                 k, al, p = br
