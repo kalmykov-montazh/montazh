@@ -310,7 +310,7 @@ def main():
         pim = Image.open(S["img2"]).convert("RGBA"); al = np.array(pim)[:, :, 3]
         pim = pim.crop(Image.fromarray((al > 30).astype(np.uint8) * 255).getbbox())
         pw = 860  # 19.12.2026: плашка Мус как можно шире (до 980), пока вся помещается над головой
-        for w_ in (980, 940, 900, 860, 820, 780, 740):
+        for w_ in (980, 940, 900, 860, 820, 780, 740, 700, 660):
             if FB is None or okno(S['t'], S['t'] + S['dur']) or 45 + pim.height * w_ / pim.width < FB[1] - FB[3] * 0.5: pw = w_; break
         ph = int(pim.height * pw / pim.width); card = pim.resize((pw, ph), Image.LANCZOS)
     sait_l = rgba_from_pil(card)

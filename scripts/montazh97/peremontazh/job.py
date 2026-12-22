@@ -30,6 +30,7 @@ d,a,b=sp(f'{v}/hook.wav'); a=ship(f'{v}/hook.wav',a); hs=[float(round(max(0,a-.0
 hs=s.get('hs',hs)  # точный рез хука из spec
 d,a,b=sp(f'{v}/end.wav'); a=ship(f'{v}/end.wav',a)
 sh('python3','/home/claude/words.py',f'{v}/end.wav')
+if not NH: sh('python3','/home/claude/words.py',f'{v}/hook.wav')  # время слов хука: субтитры хука идут за голосом, а не ровным шагом (22.12.2026, замечание Astra)
 W=json.load(open(f'{v}/end_w.json')); ki=([i for i,x in enumerate(W) if x[0].lower().startswith('сайт')] or [len(W)-1])[-1]; k=W[ki]
 nx=W[ki+1][1]+.1 if ki+1<len(W) else k[2]+.4
 sm=np.convolve(d,np.ones(5)/5,'same'); i0=int((k[1]+.2)*100); i1=max(i0+5,min(len(d)-1,int(nx*100))); i=i0+int(np.argmin(sm[i0:i1]))

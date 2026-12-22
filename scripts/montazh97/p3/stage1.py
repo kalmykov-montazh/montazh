@@ -92,6 +92,21 @@ OW=[x for x in wc(f'{d}/osn_wc2.json' if os.path.exists(f'{d}/osn_wc2.json') els
 out=[]; hw=[] if NH else IN['hook_text'].split(); tot=sum(len(w)+1 for w in hw); t=0.05; span=HD-0.15
 for w_ in hw:
     dd=span*(len(w_)+1)/tot; out.append({'w':w_,'s':round(t,2),'e':round(t+dd,2),'hook':1}); t+=dd
+if hw and os.path.exists(f'{d}/hook_w.json'):  # хук по голосу: совпавшие слова берут своё время, остальные делят промежуток
+    HW=[x for x in json.load(open(f'{d}/hook_w.json')) if nrm(x[0])]; at=[None]*len(hw)
+    for blk in difflib.SequenceMatcher(None,[nrm(x[0])[:4] for x in HW],[nrm(w)[:4] for w in hw],autojunk=False).get_matching_blocks():
+        for q in range(blk.size): at[blk.b+q]=(HW[blk.a+q][1]-h0)/1.2
+    if sum(x is not None for x in at)>=len(hw)*.6:
+        if at[0] is None: at[0]=0.05
+        at=[None if x is None else min(max(.05,x),HD-.2) for x in at]; at.append(HD-.1); last=0
+        for q in range(1,len(at)):  # только вперёд
+            if at[q] is not None and at[q]<at[last]+.04*(q-last): at[q]=None if q<len(at)-1 else at[q]
+            if at[q] is None: continue
+            L_=[len(w)+1 for w in hw[last:q]]; c=at[last]; s_=at[q]-at[last]
+            for z in range(last,q): at[z]=c; c+=s_*L_[z-last]/sum(L_)
+            last=q
+        for q in range(len(hw)): out[q]['s']=round(at[q],2); out[q]['e']=round(at[q+1],2)
+        print('хук по голосу: слов',sum(1 for x in at if x is not None)-1)
 off=T0
 for k,(a,b) in enumerate(body):
     src=[x for x in OW if a-0.05<=x['s']+0.03<=b]
