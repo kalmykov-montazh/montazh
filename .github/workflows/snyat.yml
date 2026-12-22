@@ -96,9 +96,10 @@ jobs:
             rclone copyto plan.json "$Z/_план.json"; rclone copyto bl.json "$Z/_blotato.json"
             [ "$(cat ob.json)" != "{}" ] && rclone copyto ob.json "$Z/_blotato_облако.json"
             # файлы-задания FB этих роликов — в архив, иначе робот ночью всё равно поставит их в Facebook (урок 28.10.2026)
+            # 22.12.2026: с окончанием .snyato, иначе planner.py считает ролик поставленным и ту же папку больше никогда не берёт (306)
             IFS=';' read -ra fs0 <<< "$F"
             for f in "${fs0[@]}"; do f="$(echo "$f" | sed 's/^ *//;s/ *$//')"
-              rclone lsf "$Z" --max-depth 1 --files-only --include "*_fb_${f}.json" | while IFS= read -r jf; do rclone moveto "$Z/$jf" "$Z/архив/$jf" && echo "::notice::Задание FB в архив: $jf"; done; done
+              rclone lsf "$Z" --max-depth 1 --files-only --include "*_fb_${f}.json" | while IFS= read -r jf; do rclone moveto "$Z/$jf" "$Z/архив/$jf.snyato" && echo "::notice::Задание FB в архив: $jf"; done; done
             rclone copyto plan.bak.json "$Z/архив/_план до снятия $(date +%H%M).json"; rclone copyto bl.bak.json "$Z/архив/_blotato до снятия $(date +%H%M).json"; rclone copyto ob.bak.json "$Z/архив/_blotato_облако до снятия $(date +%H%M).json"
             IFS=';' read -ra fs <<< "$F"
             for f in "${fs[@]}"; do f="$(echo "$f" | sed 's/^ *//;s/ *$//')"; n="$(echo "$f" | sed -E 's/^[0-9]+ //')"
