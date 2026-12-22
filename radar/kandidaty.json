@@ -1,119 +1,39 @@
 {
- "obnovleno": "2026-12-22T18:28Z",
+ "obnovleno": "2026-12-22T18:50Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 16 свежих",
-  "RTVE: 3 подходящих из 75 свежих",
-  "El País: 1 подходящих из 8 свежих",
-  "El Mundo: 1 подходящих из 9 свежих",
-  "20minutos: 2 подходящих из 19 свежих",
+  "EFE: 1 подходящих из 18 свежих",
+  "RTVE: 2 подходящих из 74 свежих",
+  "El País: 1 подходящих из 6 свежих",
+  "El Mundo: 2 подходящих из 10 свежих",
+  "20minutos: 2 подходящих из 16 свежих",
   "Europa Press: 2 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "Fernández Calle anuncia reforma de la Ley de Vivienda para incluir la prioridad nacional - EFE - Agencia de noticias",
-   "izdaniy": 4,
-   "izdaniya": [
-    "EFE",
-    "El Mundo",
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-22T12:39Z",
-   "poslednee": "2026-12-22T18:02Z",
-   "ssylki": [
-    "https://www.elmundo.es/comunidad-valenciana/2026/12/22/6b2a6af1fdddff1f278b457c.html",
-    "https://elpais.com/espana/2026-12-22/el-constitucional-admite-el-recurso-a-la-ley-valenciana-que-recoge-la-prioridad-nacional.html",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHUyVFNnSU5OMTVtaXdVamNDMklFd1dIeUh4bXFueFkzV2FfM01xc1BPaTZaTnBLeEpmQXhWOWkxMzduTFNUVkFaeHhyam9PcmlwOUgyX2d5a21PclhRX2Nrand4MXZDQTlBN1U5czNfT3BKYjdPbXhEc3J0cTNnODNSY3Y2SG5FQTA4TFdsdVR4UkRaRkhiRG1aRnZVSndNWEpHazdBdVpfaWF6NDVRQzJEUWlYYU5XM0FhN1luMm1xQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPLUlVNnZBeVRJQmEzRkdhZW5VN0gybDBoOTZvemQ4T0xfdzVMZndrdkNTaFhQajdmSVM5OFo0UGdEalI4VXNLTnlMdjJPRmNWSHU4RDQ5YjhQY09SZTFxNlZ6dHdYUDlRbmhZR3VzVGhic1RvaWw3OTF4QkRuclVZRlNPTE4wNTFSdjV4c0VWWDRaS1ZpUzd5WUdCXzJOck41QTcxQk1McHgzNUNzLUIwU0RTcV9GLV9BbzFMdUZFbklQVmpuMGp4V01lc0JOdmR5OUJheDFYdzZaejZibkYyQmpTNjZaczc2dWhaVi1OY3NEYjlYZzNqUE5WeUZxQ3YwdGQ3MFVnQTM?oc=5",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMzdja0JVNzJzZWNkSjJoMW00TlhZWDNnVlNEVDd6bDRwYjRFMUh1d0J4T0NHUURtRUpXV1o4YTBmZGV5bXJZOXJOTE44bTd0Wml2bTUzZl95MUV3MTRuVTdUUi1iOGkxMFQ1ZkZkSGNIVlV5ZEZmakxvaW0tU3d3TzFmM1FJdw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Constitucional suspende la \"prioridad nacional\" en vivienda y ayudas públicas que pactó el PP valenciano con Vox",
-     "ssylka": "https://www.elmundo.es/comunidad-valenciana/2026/12/22/6b2a6af1fdddff1f278b457c.html",
-     "vremya": "2026-12-22T12:39Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El Constitucional suspende temporalmente la “prioridad nacional” en vivienda y ayudas sociales acordada por PP y Vox en Valencia",
-     "ssylka": "https://elpais.com/espana/2026-12-22/el-constitucional-admite-el-recurso-a-la-ley-valenciana-que-recoge-la-prioridad-nacional.html",
-     "vremya": "2026-12-22T12:50Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El TC suspende la \"prioridad nacional\" en vivienda en la Comunidad Valenciana - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHUyVFNnSU5OMTVtaXdVamNDMklFd1dIeUh4bXFueFkzV2FfM01xc1BPaTZaTnBLeEpmQXhWOWkxMzduTFNUVkFaeHhyam9PcmlwOUgyX2d5a21PclhRX2Nrand4MXZDQTlBN1U5czNfT3BKYjdPbXhEc3J0cTNnODNSY3Y2SG5FQTA4TFdsdVR4UkRaRkhiRG1aRnZVSndNWEpHazdBdVpfaWF6NDVRQzJEUWlYYU5XM0FhN1luMm1xQQ?oc=5",
-     "vremya": "2026-12-22T13:44Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔶 El Constitucional suspende la \"prioridad nacional\" en vivienda y ayudas acordada por PP y Vox en la Comunidad Valenciana. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPLUlVNnZBeVRJQmEzRkdhZW5VN0gybDBoOTZvemQ4T0xfdzVMZndrdkNTaFhQajdmSVM5OFo0UGdEalI4VXNLTnlMdjJPRmNWSHU4RDQ5YjhQY09SZTFxNlZ6dHdYUDlRbmhZR3VzVGhic1RvaWw3OTF4QkRuclVZRlNPTE4wNTFSdjV4c0VWWDRaS1ZpUzd5WUdCXzJOck41QTcxQk1McHgzNUNzLUIwU0RTcV9GLV9BbzFMdUZFbklQVmpuMGp4V01lc0JOdmR5OUJheDFYdzZaejZibkYyQmpTNjZaczc2dWhaVi1OY3NEYjlYZzNqUE5WeUZxQ3YwdGQ3MFVnQTM?oc=5",
-     "vremya": "2026-12-22T16:56Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Fernández Calle anuncia reforma de la Ley de Vivienda para incluir la prioridad nacional - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMzdja0JVNzJzZWNkSjJoMW00TlhZWDNnVlNEVDd6bDRwYjRFMUh1d0J4T0NHUURtRUpXV1o4YTBmZGV5bXJZOXJOTE44bTd0Wml2bTUzZl95MUV3MTRuVTdUUi1iOGkxMFQ1ZkZkSGNIVlV5ZEZmakxvaW0tU3d3TzFmM1FJdw?oc=5",
-     "vremya": "2026-12-22T18:02Z"
-    }
-   ]
-  },
-  {
    "tema": "El Congreso concluye la acreditación de diputados electos, con Feijóo, Abascal, Colau y Rufián entre los últimos",
-   "izdaniy": 4,
+   "izdaniy": 5,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El País",
-    "Europa Press"
+    "Europa Press",
+    "RTVE"
    ],
-   "pervoe": "2026-12-22T12:30Z",
+   "pervoe": "2026-12-22T14:37Z",
    "poslednee": "2026-12-22T17:28Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMUpkSkUwZHI4QUF1dE8yNEZEQ1Z3WlRfRjJ1OGpzdDJ6aEhlbmZlak9tSDRuVi1hUVB2bkRaMVFMMjRzSVVQeTVZQjgwVXB1MTBma1daUXp2MFJYM2I4SW1vcE1fVHFlN3N2MEhxU0JveVBPUWExTkRob0NIbG5scEZB?oc=5",
-    "https://www.europapress.es/nacional/noticia-abascal-da-hecha-investidura-feijoo-cree-pp-vox-podrian-llegar-consultas-rey-acuerdo-20261222133028.html",
-    "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
-    "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
-    "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWVpLMnZGZzdxTmUwS0k2ZjhWSzladmpNQVRBOFktNDg5UndxNHJDME16OVZmUzVJb2ctamNMeGFoVzBtVWdmNnJxODFEUTFsZUtaUWFjRjR4ZzFVcTVJVm52VFQ5dTMtcmJJSGV6LXBOd1VjYjBROWQteThBWFpBYzNKZjZoVUN5?oc=5",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEI4VkRtSzZfVzhrX1BZLVRWRkFrQ2xmTjJwcHAtYzRvQVhxbVpLRXVRM21GOG1uN25QN3RTb3Jpa1RjRzdLeGE3WGlkWW14WmNJbTY3dHdHVjlMSzVpQVVuemhhN2l5YnNrWXNwSERZeEtTNmtmNURLZ0VTZFFnWDJBRW5nR3J5SXo5YV90M2hkUjNGaUlWckdjRkVQRl9aQVh5ZkpDSzN6N2s?oc=5",
-    "https://www.europapress.es/nacional/noticia-feijoo-dice-negociacion-vox-avanza-acuerdo-congreso-senado-primer-hito-hemos-cumplido-20261222164217.html"
+    "https://www.europapress.es/nacional/noticia-feijoo-dice-negociacion-vox-avanza-acuerdo-congreso-senado-primer-hito-hemos-cumplido-20261222164217.html",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5",
+    "https://elpais.com/espana/2026-12-22/cayetana-alvarez-de-toledo-presidira-el-congreso-de-los-diputados.html",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcDdXOGZnb3l2RXBpSHVjcVFaNzFZN0x5SWl0dlVSbVlQbEprMDAyVDJQQUNveHh4X081MW5qcWcyRWdPdkwxdl9GNFd1aG1JZkVaSkJqdlRJa3VubEt2Qm5pWVJaemwyX2M5RUdLNTRSRTgxcUhDV2w2LTBwVFprZjBFNVVuRF9NX0J6LTZRQS1ldnZmMDhwc1pKeFozVFU?oc=5",
+    "https://www.20minutos.es/nacional/gobierno-pp-vox-retoman-este-martes-traspaso-poderes-entre-reproches-cruzados-acusaciones-obstruccion_7076866_0.html",
+    "https://www.20minutos.es/nacional/gobierno-pp-vox-retoman-este-martes-traspaso-poderes-entre-reproches-cruzados-acusaciones-obstruccion_7076866_0.html"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Abascal garantiza la investidura de Feijóo aunque el acuerdo no esté aún cerrado - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMUpkSkUwZHI4QUF1dE8yNEZEQ1Z3WlRfRjJ1OGpzdDJ6aEhlbmZlak9tSDRuVi1hUVB2bkRaMVFMMjRzSVVQeTVZQjgwVXB1MTBma1daUXp2MFJYM2I4SW1vcE1fVHFlN3N2MEhxU0JveVBPUWExTkRob0NIbG5scEZB?oc=5",
-     "vremya": "2026-12-22T12:30Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Abascal da por hecha la investidura de Feijóo y cree PP y Vox podrían llegar a las consultas con el Rey sin acuerdo",
-     "ssylka": "https://www.europapress.es/nacional/noticia-abascal-da-hecha-investidura-feijoo-cree-pp-vox-podrian-llegar-consultas-rey-acuerdo-20261222133028.html",
-     "vremya": "2026-12-22T12:30Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Abascal dice que la investidura de Feijóo está garantizada pero no asegura llegar a las consultas con el Rey con un acuerdo con el PP",
-     "ssylka": "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
-     "vremya": "2026-12-22T12:52Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Abascal dice que la investidura de Feijóo está garantizada pero no asegura llegar a las consultas del Rey con un acuerdo con el PP",
-     "ssylka": "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
-     "vremya": "2026-12-22T12:52Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Abascal confirma que la investidura de Feijóo está garantizada pero no asegura llegar a las consultas del Rey con un acuerdo con el PP",
-     "ssylka": "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
-     "vremya": "2026-12-22T12:52Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Feijóo acusa al Gobierno en funciones de «obstrucción» en el traspaso de poderes - EFE - Agencia de noticias",
@@ -133,10 +53,22 @@
      "vremya": "2026-12-22T15:42Z"
     },
     {
+     "izd": "EFE",
+     "zagolovok": "Inés Granollers será la representante de ERC en la Mesa del Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5",
+     "vremya": "2026-12-22T15:42Z"
+    },
+    {
      "izd": "El País",
      "zagolovok": "Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados",
      "ssylka": "https://elpais.com/espana/2026-12-22/cayetana-alvarez-de-toledo-presidira-el-congreso-de-los-diputados.html",
      "vremya": "2026-12-22T15:46Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "¿Por qué es tan importante el reparto de la Mesa del Congreso? Llega el primer pacto de poder entre PP y Vox - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcDdXOGZnb3l2RXBpSHVjcVFaNzFZN0x5SWl0dlVSbVlQbEprMDAyVDJQQUNveHh4X081MW5qcWcyRWdPdkwxdl9GNFd1aG1JZkVaSkJqdlRJa3VubEt2Qm5pWVJaemwyX2M5RUdLNTRSRTgxcUhDV2w2LTBwVFprZjBFNVVuRF9NX0J6LTZRQS1ldnZmMDhwc1pKeFozVFU?oc=5",
+     "vremya": "2026-12-22T16:47Z"
     },
     {
      "izd": "20minutos",
@@ -174,7 +106,6 @@
     "https://www.expansion.com/economia/2026/12/22/pensiones-impuesto-banca-nuevos-permisos-nacimiento-duelo-diputacion-convalida-decretos-electorales-sanchez.html",
     "https://www.20minutos.es/lainformacion/economia-y-finanzas/congreso-da-luz-verde-subida-las-pensiones-impuesto-banca-amplia-los-permisos-por-nacimiento-fallecimiento_7076779_0.html",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oOV83VFpyVXJiTmJOVklOWkRralZDTnZBdXZqbHFTUF9qdW5LOFBYRlBFNFh2Q3BTdk1lWXIwZ3ZOaDd2NU5XaldTdHFoZ2w0SHd1UVpOZE5pTWVCcHN1YVJMY2MteGhPeWpZcWJQMDA1WlNaanNLQWd1T2o?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeEhwV1Z5UkFrOGFPWWRlNTJOVTAxYUY3ZXBvWFpmVmRZUzVzNnNXRnNzb3dRT3NQc3NnSmNieUVUX0xabVBySVpaN2NNb1RycmZQMjV6SjdqemRyUXAwd3g4NlhMbW9nV2VUVXVJNWtWa0pXMHhSRXlWUzFwM3lBSkR3?oc=5"
    ],
@@ -205,12 +136,6 @@
     },
     {
      "izd": "EFE",
-     "zagolovok": "Inés Granollers será la representante de ERC en la Mesa del Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5",
-     "vremya": "2026-12-22T15:42Z"
-    },
-    {
-     "izd": "EFE",
      "zagolovok": "El Congreso aprueba la ampliación de los permisos por nacimiento y fallecimiento - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
      "vremya": "2026-12-22T15:42Z"
@@ -220,6 +145,98 @@
      "zagolovok": "El Congreso convalida la subida del 3,5 % de las pensiones con el voto a favor de todos menos Vox - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeEhwV1Z5UkFrOGFPWWRlNTJOVTAxYUY3ZXBvWFpmVmRZUzVzNnNXRnNzb3dRT3NQc3NnSmNieUVUX0xabVBySVpaN2NNb1RycmZQMjV6SjdqemRyUXAwd3g4NlhMbW9nV2VUVXVJNWtWa0pXMHhSRXlWUzFwM3lBSkR3?oc=5",
      "vremya": "2026-12-22T16:16Z"
+    }
+   ]
+  },
+  {
+   "tema": "Abascal da por \"hecha\" la investidura de Feijóo, pero no sabe \"cuál será la posición de Vox después\" - RTVE.es",
+   "izdaniy": 3,
+   "izdaniya": [
+    "20minutos",
+    "El País",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-22T12:52Z",
+   "poslednee": "2026-12-22T13:47Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
+    "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
+    "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
+    "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
+    "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnNvZnNMVkJiUmVvaVFtcFBMVGFRMUZOVXprME5QSDFpMFJWb1V0VVlKeEZqUTBnaUFVWmlvYVpaZGtrWFBRMFluaWZWUlMwX2FpWE41c3BVSHhWckI2YlZoRGFNZVVXemZBU2NCdzdPSGtRbzNtc3U4WjF3Vmk2T1B6NWh1MXhPdG5yWkpqNnFSOEY5Ql9CU0I4RFpMYWp6a0E?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Abascal dice que la investidura de Feijóo está garantizada pero no asegura llegar a las consultas con el Rey con un acuerdo con el PP",
+     "ssylka": "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
+     "vremya": "2026-12-22T12:52Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Abascal dice que la investidura de Feijóo está garantizada pero no asegura llegar a las consultas del Rey con un acuerdo con el PP",
+     "ssylka": "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
+     "vremya": "2026-12-22T12:52Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Abascal confirma que la investidura de Feijóo está garantizada pero no asegura llegar a las consultas del Rey con un acuerdo con el PP",
+     "ssylka": "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
+     "vremya": "2026-12-22T12:52Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Vox despeja la investidura de Feijóo, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
+     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
+     "vremya": "2026-12-22T13:06Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Abascal asegura que “la investidura está hecha”, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
+     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
+     "vremya": "2026-12-22T13:06Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Abascal da por \"hecha\" la investidura de Feijóo, pero no sabe \"cuál será la posición de Vox después\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnNvZnNMVkJiUmVvaVFtcFBMVGFRMUZOVXprME5QSDFpMFJWb1V0VVlKeEZqUTBnaUFVWmlvYVpaZGtrWFBRMFluaWZWUlMwX2FpWE41c3BVSHhWckI2YlZoRGFNZVVXemZBU2NCdzdPSGtRbzNtc3U4WjF3Vmk2T1B6NWh1MXhPdG5yWkpqNnFSOEY5Ql9CU0I4RFpMYWp6a0E?oc=5",
+     "vremya": "2026-12-22T13:47Z"
+    }
+   ]
+  },
+  {
+   "tema": "Fernández Calle anuncia reforma de la Ley de Vivienda para incluir la prioridad nacional - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-22T13:44Z",
+   "poslednee": "2026-12-22T18:02Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHUyVFNnSU5OMTVtaXdVamNDMklFd1dIeUh4bXFueFkzV2FfM01xc1BPaTZaTnBLeEpmQXhWOWkxMzduTFNUVkFaeHhyam9PcmlwOUgyX2d5a21PclhRX2Nrand4MXZDQTlBN1U5czNfT3BKYjdPbXhEc3J0cTNnODNSY3Y2SG5FQTA4TFdsdVR4UkRaRkhiRG1aRnZVSndNWEpHazdBdVpfaWF6NDVRQzJEUWlYYU5XM0FhN1luMm1xQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPLUlVNnZBeVRJQmEzRkdhZW5VN0gybDBoOTZvemQ4T0xfdzVMZndrdkNTaFhQajdmSVM5OFo0UGdEalI4VXNLTnlMdjJPRmNWSHU4RDQ5YjhQY09SZTFxNlZ6dHdYUDlRbmhZR3VzVGhic1RvaWw3OTF4QkRuclVZRlNPTE4wNTFSdjV4c0VWWDRaS1ZpUzd5WUdCXzJOck41QTcxQk1McHgzNUNzLUIwU0RTcV9GLV9BbzFMdUZFbklQVmpuMGp4V01lc0JOdmR5OUJheDFYdzZaejZibkYyQmpTNjZaczc2dWhaVi1OY3NEYjlYZzNqUE5WeUZxQ3YwdGQ3MFVnQTM?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMzdja0JVNzJzZWNkSjJoMW00TlhZWDNnVlNEVDd6bDRwYjRFMUh1d0J4T0NHUURtRUpXV1o4YTBmZGV5bXJZOXJOTE44bTd0Wml2bTUzZl95MUV3MTRuVTdUUi1iOGkxMFQ1ZkZkSGNIVlV5ZEZmakxvaW0tU3d3TzFmM1FJdw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El TC suspende la \"prioridad nacional\" en vivienda en la Comunidad Valenciana - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHUyVFNnSU5OMTVtaXdVamNDMklFd1dIeUh4bXFueFkzV2FfM01xc1BPaTZaTnBLeEpmQXhWOWkxMzduTFNUVkFaeHhyam9PcmlwOUgyX2d5a21PclhRX2Nrand4MXZDQTlBN1U5czNfT3BKYjdPbXhEc3J0cTNnODNSY3Y2SG5FQTA4TFdsdVR4UkRaRkhiRG1aRnZVSndNWEpHazdBdVpfaWF6NDVRQzJEUWlYYU5XM0FhN1luMm1xQQ?oc=5",
+     "vremya": "2026-12-22T13:44Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔶 El Constitucional suspende la \"prioridad nacional\" en vivienda y ayudas acordada por PP y Vox en la Comunidad Valenciana. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPLUlVNnZBeVRJQmEzRkdhZW5VN0gybDBoOTZvemQ4T0xfdzVMZndrdkNTaFhQajdmSVM5OFo0UGdEalI4VXNLTnlMdjJPRmNWSHU4RDQ5YjhQY09SZTFxNlZ6dHdYUDlRbmhZR3VzVGhic1RvaWw3OTF4QkRuclVZRlNPTE4wNTFSdjV4c0VWWDRaS1ZpUzd5WUdCXzJOck41QTcxQk1McHgzNUNzLUIwU0RTcV9GLV9BbzFMdUZFbklQVmpuMGp4V01lc0JOdmR5OUJheDFYdzZaejZibkYyQmpTNjZaczc2dWhaVi1OY3NEYjlYZzNqUE5WeUZxQ3YwdGQ3MFVnQTM?oc=5",
+     "vremya": "2026-12-22T16:56Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Fernández Calle anuncia reforma de la Ley de Vivienda para incluir la prioridad nacional - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMzdja0JVNzJzZWNkSjJoMW00TlhZWDNnVlNEVDd6bDRwYjRFMUh1d0J4T0NHUURtRUpXV1o4YTBmZGV5bXJZOXJOTE44bTd0Wml2bTUzZl95MUV3MTRuVTdUUi1iOGkxMFQ1ZkZkSGNIVlV5ZEZmakxvaW0tU3d3TzFmM1FJdw?oc=5",
+     "vremya": "2026-12-22T18:02Z"
     }
    ]
   },
@@ -252,48 +269,6 @@
    ]
   },
   {
-   "tema": "Abascal da por \"hecha\" la investidura de Feijóo, pero no sabe \"cuál será la posición de Vox después\" - RTVE.es",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-22T13:06Z",
-   "poslednee": "2026-12-22T13:47Z",
-   "ssylki": [
-    "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
-    "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
-    "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnNvZnNMVkJiUmVvaVFtcFBMVGFRMUZOVXprME5QSDFpMFJWb1V0VVlKeEZqUTBnaUFVWmlvYVpaZGtrWFBRMFluaWZWUlMwX2FpWE41c3BVSHhWckI2YlZoRGFNZVVXemZBU2NCdzdPSGtRbzNtc3U4WjF3Vmk2T1B6NWh1MXhPdG5yWkpqNnFSOEY5Ql9CU0I4RFpMYWp6a0E?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Vox despeja la investidura de Feijóo, pero mantiene la incógnita sobre su entrada en el Gobierno",
-     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
-     "vremya": "2026-12-22T13:06Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Vox despeja la investidura de Feijóo, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
-     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
-     "vremya": "2026-12-22T13:06Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Abascal asegura que “la investidura está hecha”, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
-     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
-     "vremya": "2026-12-22T13:06Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Abascal da por \"hecha\" la investidura de Feijóo, pero no sabe \"cuál será la posición de Vox después\" - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnNvZnNMVkJiUmVvaVFtcFBMVGFRMUZOVXprME5QSDFpMFJWb1V0VVlKeEZqUTBnaUFVWmlvYVpaZGtrWFBRMFluaWZWUlMwX2FpWE41c3BVSHhWckI2YlZoRGFNZVVXemZBU2NCdzdPSGtRbzNtc3U4WjF3Vmk2T1B6NWh1MXhPdG5yWkpqNnFSOEY5Ql9CU0I4RFpMYWp6a0E?oc=5",
-     "vremya": "2026-12-22T13:47Z"
-    }
-   ]
-  },
-  {
    "tema": "El PNV y Coalición Canaria tendrán grupo propio en el Congreso de los Diputados con Maribel Vaquero de portavoz - RTVE.es",
    "izdaniy": 2,
    "izdaniya": [
@@ -318,6 +293,26 @@
      "zagolovok": "El PNV y Coalición Canaria tendrán grupo propio en el Congreso de los Diputados con Maribel Vaquero de portavoz - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlBXbjlQXzJCMkFyMnpvX1V6REw5RG53RzhIZENRSlB2TWJsM0FtZ0VKU3RTVS01b3EyeWw2WURCc3J6dnF5aFRDWUUxcFdPd05IYS1zUDBTRzB1SlVNbDBqRUlsSlJ5Yy13VDY2Y2xpOXQwYWd0RGxwQUdZaUkxTlN5QzY5SjNGYUNzdWZQY1BMNTlWTHF5WjZPaEtlU1p4U0RJaUxJOWNhbTc4WG5hdEoxN2FuV3hoN1pXcTZn?oc=5",
      "vremya": "2026-12-22T12:57Z"
+    }
+   ]
+  },
+  {
+   "tema": "Armengol instruye al PSOE para construir un \"muro de contención\" frente al PP y Vox ganando las elecciones del 23-M",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-22T18:30Z",
+   "poslednee": "2026-12-22T18:30Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/22/6b2a857bfdddff100b8b458f.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Armengol instruye al PSOE para construir un \"muro de contención\" frente al PP y Vox ganando las elecciones del 23-M",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a857bfdddff100b8b458f.html",
+     "vremya": "2026-12-22T18:30Z"
     }
    ]
   },
@@ -378,26 +373,6 @@
      "zagolovok": "Un juzgado de Madrid abre diligencias contra Bono por tráfico de influencias - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdXpLTHhNc1pQWlcwTS1uVmZRYUc4bXZTUUtjNjRSZUtFcHYybF9KZnlla2VIemNHMXpYcUVLb05PelRhTzJiVHA0ZVEyN1laSnBubHBzNzVTSnVWZUM5X0t2a29XQzNVWUNMdzBkOFFYakRJX1oxUHJnQ2Jxcy1ybjZmSUNQZzRVanY4UGVHQWNud3lDVVlYX2UzcGRTQkZOWHkwekIwTGVUazJ3V3VlbzJ4MXlDWTR1dXI2dTNPcmdDTXl4X0pXX0FNOFZTSHNGeXlmMWF5YllMN08wR1dzeW1kYmRLRklUMVZmNTlyc28?oc=5",
      "vremya": "2026-12-22T17:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "¿Por qué es tan importante el reparto de la Mesa del Congreso? Llega el primer pacto de poder entre PP y Vox - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-22T16:47Z",
-   "poslednee": "2026-12-22T16:47Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcDdXOGZnb3l2RXBpSHVjcVFaNzFZN0x5SWl0dlVSbVlQbEprMDAyVDJQQUNveHh4X081MW5qcWcyRWdPdkwxdl9GNFd1aG1JZkVaSkJqdlRJa3VubEt2Qm5pWVJaemwyX2M5RUdLNTRSRTgxcUhDV2w2LTBwVFprZjBFNVVuRF9NX0J6LTZRQS1ldnZmMDhwc1pKeFozVFU?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "¿Por qué es tan importante el reparto de la Mesa del Congreso? Llega el primer pacto de poder entre PP y Vox - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcDdXOGZnb3l2RXBpSHVjcVFaNzFZN0x5SWl0dlVSbVlQbEprMDAyVDJQQUNveHh4X081MW5qcWcyRWdPdkwxdl9GNFd1aG1JZkVaSkJqdlRJa3VubEt2Qm5pWVJaemwyX2M5RUdLNTRSRTgxcUhDV2w2LTBwVFprZjBFNVVuRF9NX0J6LTZRQS1ldnZmMDhwc1pKeFozVFU?oc=5",
-     "vremya": "2026-12-22T16:47Z"
     }
    ]
   },
@@ -663,62 +638,22 @@
    ]
   },
   {
-   "tema": "Dónde ver nieve en Cataluña esta Navidad sin necesidad de esquiar: cinco destinos para disfrutar en familia",
+   "tema": "Vox despeja la investidura de Feijóo, pero mantiene la incógnita sobre su entrada en el Gobierno",
    "izdaniy": 1,
    "izdaniya": [
-    "20minutos"
+    "El País"
    ],
-   "pervoe": "2026-12-22T12:41Z",
-   "poslednee": "2026-12-22T12:41Z",
+   "pervoe": "2026-12-22T13:06Z",
+   "poslednee": "2026-12-22T13:06Z",
    "ssylki": [
-    "https://www.20minutos.es/cataluna/barcelona/donde-ver-nieve-catalunya-esta-navidad-sin-necesidad-esquiar-cinco-destinos-para-disfrutar-familia_7076467_0.html"
+    "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html"
    ],
    "zametki": [
     {
-     "izd": "20minutos",
-     "zagolovok": "Dónde ver nieve en Cataluña esta Navidad sin necesidad de esquiar: cinco destinos para disfrutar en familia",
-     "ssylka": "https://www.20minutos.es/cataluna/barcelona/donde-ver-nieve-catalunya-esta-navidad-sin-necesidad-esquiar-cinco-destinos-para-disfrutar-familia_7076467_0.html",
-     "vremya": "2026-12-22T12:41Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los profesores en huelga llevan sus protestas a la T4 de Barajas con un piquete informativo en varios idiomas para los turistas que visitan Madrid",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-22T12:34Z",
-   "poslednee": "2026-12-22T12:34Z",
-   "ssylki": [
-    "https://www.elmundo.es/madrid/2026/12/22/6b2a6c4121efa035708b45bd.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Los profesores en huelga llevan sus protestas a la T4 de Barajas con un piquete informativo en varios idiomas para los turistas que visitan Madrid",
-     "ssylka": "https://www.elmundo.es/madrid/2026/12/22/6b2a6c4121efa035708b45bd.html",
-     "vremya": "2026-12-22T12:34Z"
-    }
-   ]
-  },
-  {
-   "tema": "IU impulsa los primeros cambios tras el revolcón de las elecciones: nombra nuevos portavoces para dar un salto en la comunicación",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-22T12:31Z",
-   "poslednee": "2026-12-22T12:31Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/22/6b2a65a0e85eceee758b457a.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "IU impulsa los primeros cambios tras el revolcón de las elecciones: nombra nuevos portavoces para dar un salto en la comunicación",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a65a0e85eceee758b457a.html",
-     "vremya": "2026-12-22T12:31Z"
+     "izd": "El País",
+     "zagolovok": "Vox despeja la investidura de Feijóo, pero mantiene la incógnita sobre su entrada en el Gobierno",
+     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
+     "vremya": "2026-12-22T13:06Z"
     }
    ]
   }
