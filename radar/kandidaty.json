@@ -1,26 +1,27 @@
 {
- "obnovleno": "2026-12-22T12:17Z",
+ "obnovleno": "2026-12-22T12:37Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 24 свежих",
-  "RTVE: 1 подходящих из 99 свежих",
-  "El País: 4 подходящих из 21 свежих",
-  "El Mundo: 5 подходящих из 15 свежих",
-  "20minutos: 3 подходящих из 49 свежих",
-  "Europa Press: 3 подходящих из 9 свежих",
+  "EFE: 5 подходящих из 22 свежих",
+  "RTVE: 2 подходящих из 99 свежих",
+  "El País: 4 подходящих из 23 свежих",
+  "El Mundo: 7 подходящих из 18 свежих",
+  "20minutos: 5 подходящих из 40 свежих",
+  "Europa Press: 3 подходящих из 8 свежих",
   "Expansión: 3 подходящих из 3 свежих"
  ],
  "temy": [
   {
    "tema": "Feijóo propone a Cayetana Álvarez de Toledo y a Pedro Rollán para presidir el Congreso y el Senado - EFE - Agencia de noticias",
-   "izdaniy": 6,
+   "izdaniy": 7,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El Mundo",
     "El País",
     "Europa Press",
-    "Expansión"
+    "Expansión",
+    "RTVE"
    ],
    "pervoe": "2026-12-22T11:54Z",
    "poslednee": "2026-12-22T12:13Z",
@@ -29,6 +30,8 @@
     "https://www.expansion.com/economia/2026/12/22/cayetana-alvarez-toledo-presidira-congreso-pedro-rollan-senado.html",
     "https://www.20minutos.es/nacional/feijoo-propone-cayetana-alvarez-toledo-para-presidir-congreso-pedro-rollan-para-senado_7076348_0.html",
     "https://www.europapress.es/nacional/noticia-feijoo-elige-cayetana-alvarez-toledo-presidir-congreso-pedro-rollan-repetira-senado-20261222125512.html",
+    "https://www.europapress.es/nacional/noticia-feijoo-elige-cayetana-alvarez-toledo-presidir-congreso-pedro-rollan-repetira-senado-20261222125512.html",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNmVnbTJCUHV0eWFKZXdVMjVaTlY5aU01b3RmYkducFU4dTlQd3pMemRhTHUtcm1kNjM4cEpGOUdTM3EtLVdRZUJ5SGNFb01Pa2ItcTBEaFRFMjdHSm05b3pva2I3YjEtbkVPZkg4UjFONGFlaU5mb1QzdjlHTnZlRnM1NkhXQ2ZlQVI1M2tEdEFrNEgyd3RBd3RtUHRwX3h0clVNVVpiZUM?oc=5",
     "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEI4VkRtSzZfVzhrX1BZLVRWRkFrQ2xmTjJwcHAtYzRvQVhxbVpLRXVRM21GOG1uN25QN3RTb3Jpa1RjRzdLeGE3WGlkWW14WmNJbTY3dHdHVjlMSzVpQVVuemhhN2l5YnNrWXNwSERZeEtTNmtmNURLZ0VTZFFnWDJBRW5nR3J5SXo5YV90M2hkUjNGaUlWckdjRkVQRl9aQVh5ZkpDSzN6N2s?oc=5"
    ],
@@ -56,6 +59,18 @@
      "zagolovok": "Feijóo elige a Cayetana Álvarez de Toledo para presidir el Congreso y Pedro Rollán repetirá en el Senado",
      "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-elige-cayetana-alvarez-toledo-presidir-congreso-pedro-rollan-repetira-senado-20261222125512.html",
      "vremya": "2026-12-22T11:55Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Feijóo apuesta por Cayetana Álvarez de Toledo para presidir el Congreso y Pedro Rollán repetirá en el Senado",
+     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-elige-cayetana-alvarez-toledo-presidir-congreso-pedro-rollan-repetira-senado-20261222125512.html",
+     "vremya": "2026-12-22T11:55Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán volverá a ser presidente del Senado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNmVnbTJCUHV0eWFKZXdVMjVaTlY5aU01b3RmYkducFU4dTlQd3pMemRhTHUtcm1kNjM4cEpGOUdTM3EtLVdRZUJ5SGNFb01Pa2ItcTBEaFRFMjdHSm05b3pva2I3YjEtbkVPZkg4UjFONGFlaU5mb1QzdjlHTnZlRnM1NkhXQ2ZlQVI1M2tEdEFrNEgyd3RBd3RtUHRwX3h0clVNVVpiZUM?oc=5",
+     "vremya": "2026-12-22T11:56Z"
     },
     {
      "izd": "El País",
@@ -203,20 +218,80 @@
    ]
   },
   {
-   "tema": "Si toca el Gordo de la Lotería de Navidad, ¿puede perder la pensión o el Ingreso Mínimo Vital?",
-   "izdaniy": 3,
+   "tema": "Abascal da por hecha la investidura de Feijóo y cree PP y Vox podrían llegar a las consultas con el Rey sin acuerdo",
+   "izdaniy": 4,
    "izdaniya": [
     "EFE",
     "El Mundo",
-    "Expansión"
+    "El País",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-22T09:36Z",
+   "poslednee": "2026-12-22T12:30Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-pnv-facilitara-convalidacion-decretos-diputacion-permanente-abstendra-permisos-duelo-20261222103606.html",
+    "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://www.elmundo.es/espana/2026/12/22/6b2a6903fc6c83bb198b45c6.html",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMUpkSkUwZHI4QUF1dE8yNEZEQ1Z3WlRfRjJ1OGpzdDJ6aEhlbmZlak9tSDRuVi1hUVB2bkRaMVFMMjRzSVVQeTVZQjgwVXB1MTBma1daUXp2MFJYM2I4SW1vcE1fVHFlN3N2MEhxU0JveVBPUWExTkRob0NIbG5scEZB?oc=5",
+    "https://www.europapress.es/nacional/noticia-abascal-da-hecha-investidura-feijoo-cree-pp-vox-podrian-llegar-consultas-rey-acuerdo-20261222133028.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El PNV facilitará la convalidación de los decretos en la Diputación Permanente y se abstendrá en los permisos por duelo",
+     "ssylka": "https://www.europapress.es/nacional/noticia-pnv-facilitara-convalidacion-decretos-diputacion-permanente-abstendra-permisos-duelo-20261222103606.html",
+     "vremya": "2026-12-22T09:36Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | El Gobierno se asegura la aprobación de los decretos que somete hoy a votación en la Diputación Permanente",
+     "ssylka": "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-22T09:50Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Vox garantiza la investidura de Feijóo, pero avisa de que puede llegar a la ronda con el Rey sin acuerdo",
+     "ssylka": "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-22T11:52Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "\"La investidura está hecha\": Abascal garantiza su apoyo a Feijóo pero mantiene en el aire la \"posición de Vox después\"",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a6903fc6c83bb198b45c6.html",
+     "vremya": "2026-12-22T12:28Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Abascal garantiza la investidura de Feijóo aunque el acuerdo no esté aún cerrado - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMUpkSkUwZHI4QUF1dE8yNEZEQ1Z3WlRfRjJ1OGpzdDJ6aEhlbmZlak9tSDRuVi1hUVB2bkRaMVFMMjRzSVVQeTVZQjgwVXB1MTBma1daUXp2MFJYM2I4SW1vcE1fVHFlN3N2MEhxU0JveVBPUWExTkRob0NIbG5scEZB?oc=5",
+     "vremya": "2026-12-22T12:30Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Abascal da por hecha la investidura de Feijóo y cree PP y Vox podrían llegar a las consultas con el Rey sin acuerdo",
+     "ssylka": "https://www.europapress.es/nacional/noticia-abascal-da-hecha-investidura-feijoo-cree-pp-vox-podrian-llegar-consultas-rey-acuerdo-20261222133028.html",
+     "vremya": "2026-12-22T12:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "\"La IA no te puede ayudar a ganar la Lotería de Navidad\" - RTVE.es",
+   "izdaniy": 4,
+   "izdaniya": [
+    "EFE",
+    "El Mundo",
+    "Expansión",
+    "RTVE"
    ],
    "pervoe": "2026-12-22T07:24Z",
-   "poslednee": "2026-12-22T10:53Z",
+   "poslednee": "2026-12-22T12:23Z",
    "ssylki": [
     "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a2477fdddff13268b45c9.html",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlVsNnY1UG5xMWQwVmxRS1JWbllVMU1kM3J1WWVEb2tuSlluREl0SXlfNFhZcW83ejhaeDduY1B5cTJmWUpwd21xYUZ4TE90LVpjZWFBT2Z4OTQ4WG5pN2VBSU1XVWJJZlRCQ2ZHdEU3bXhXN2tnVUV2VVVwUG9xbDJXY09yLUdKTERv?oc=5",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEQyNl9kMUs3MTVzZUF4NnVGbWU5WUZtS1laa21iZWdtVjkteUJGbWJJREV3V0FhX25NRjJPWGtLbEQ0ZzhpUWJrRlozcmVjNUV4RmUtQklXUW1OeHJ5VVE5Mnl2UDd6NUxXZUxxWUZZLWpNMi0yMDlpN01CLTRzUXpwTDBkeHliQ3h1RlRlQkVTWXJtcExHUVdHcERnRWljOTE5eXRyOUhiNDk2TEdxRmpZT3loSVNKTFQ4MQ?oc=5",
-    "https://www.expansion.com/economia/2026/12/22/toca-gordo-loteria-navidad-perder-pension-ingreso-minimo-vital.html"
+    "https://www.expansion.com/economia/2026/12/22/toca-gordo-loteria-navidad-perder-pension-ingreso-minimo-vital.html",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkQ2NGJ3NXdZb0Zfam1GY3FueFR4ZGpUZlF2akdRUjV4ZndablBxd2ZsbTh6UjFjOFhOTUx0RG1Oc2VjTlZhd1ZGVjFuN29IaGh0dktaaGRzUXVXQlZHUUpkX19YN3N4TU9LTXhMMEYxeGdxeUMyMnBob0tHVk5IWkEzQlU4R1d3RVV2X2dhRE1pYlhldTA4Sk50Q0REY3R4YU5xN2xFVXhXN0txNTV2Wi1UWkQ?oc=5"
    ],
    "zametki": [
     {
@@ -242,41 +317,40 @@
      "zagolovok": "Si toca el Gordo de la Lotería de Navidad, ¿puede perder la pensión o el Ingreso Mínimo Vital?",
      "ssylka": "https://www.expansion.com/economia/2026/12/22/toca-gordo-loteria-navidad-perder-pension-ingreso-minimo-vital.html",
      "vremya": "2026-12-22T10:53Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "\"La IA no te puede ayudar a ganar la Lotería de Navidad\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkQ2NGJ3NXdZb0Zfam1GY3FueFR4ZGpUZlF2akdRUjV4ZndablBxd2ZsbTh6UjFjOFhOTUx0RG1Oc2VjTlZhd1ZGVjFuN29IaGh0dktaaGRzUXVXQlZHUUpkX19YN3N4TU9LTXhMMEYxeGdxeUMyMnBob0tHVk5IWkEzQlU4R1d3RVV2X2dhRE1pYlhldTA4Sk50Q0REY3R4YU5xN2xFVXhXN0txNTV2Wi1UWkQ?oc=5",
+     "vremya": "2026-12-22T12:23Z"
     }
    ]
   },
   {
-   "tema": "Última hora de la actualidad política, en directo | Vox garantiza la investidura de Feijóo, pero avisa de que puede llegar a la ronda con el Rey sin acuerdo",
+   "tema": "Illa avisa de que serán \"radicales\" en la defensa del autogobierno de Cataluña ante la llegada de PP y Vox al Gobierno",
    "izdaniy": 2,
    "izdaniya": [
-    "El País",
-    "Europa Press"
+    "20minutos",
+    "Expansión"
    ],
-   "pervoe": "2026-12-22T09:36Z",
-   "poslednee": "2026-12-22T11:52Z",
+   "pervoe": "2026-12-22T11:47Z",
+   "poslednee": "2026-12-22T12:20Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-pnv-facilitara-convalidacion-decretos-diputacion-permanente-abstendra-permisos-duelo-20261222103606.html",
-    "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html"
+    "https://www.expansion.com/catalunya/2026/12/22/illa-avisa-pp-vox-defendera-ultranza-autogobierno-tope-alquileres.html",
+    "https://www.20minutos.es/cataluna/barcelona/illa-avisa-que-seran-radicales-defensa-autogobierno-catalunya-ante-llegada-pp-vox-gobierno_7076719_0.html"
    ],
    "zametki": [
     {
-     "izd": "Europa Press",
-     "zagolovok": "El PNV facilitará la convalidación de los decretos en la Diputación Permanente y se abstendrá en los permisos por duelo",
-     "ssylka": "https://www.europapress.es/nacional/noticia-pnv-facilitara-convalidacion-decretos-diputacion-permanente-abstendra-permisos-duelo-20261222103606.html",
-     "vremya": "2026-12-22T09:36Z"
+     "izd": "Expansión",
+     "zagolovok": "Illa avisa a PP y Vox: defenderá a ultranza el autogobierno y el tope a los alquileres",
+     "ssylka": "https://www.expansion.com/catalunya/2026/12/22/illa-avisa-pp-vox-defendera-ultranza-autogobierno-tope-alquileres.html",
+     "vremya": "2026-12-22T11:47Z"
     },
     {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | El Gobierno se asegura la aprobación de los decretos que somete hoy a votación en la Diputación Permanente",
-     "ssylka": "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-22T09:50Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Vox garantiza la investidura de Feijóo, pero avisa de que puede llegar a la ronda con el Rey sin acuerdo",
-     "ssylka": "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-22T11:52Z"
+     "izd": "20minutos",
+     "zagolovok": "Illa avisa de que serán \"radicales\" en la defensa del autogobierno de Cataluña ante la llegada de PP y Vox al Gobierno",
+     "ssylka": "https://www.20minutos.es/cataluna/barcelona/illa-avisa-que-seran-radicales-defensa-autogobierno-catalunya-ante-llegada-pp-vox-gobierno_7076719_0.html",
+     "vremya": "2026-12-22T12:20Z"
     }
    ]
   },
@@ -463,6 +537,46 @@
    ]
   },
   {
+   "tema": "IU impulsa los primeros cambios tras el revolcón de las elecciones: nombra nuevos portavoces para dar un salto en la comunicación",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-22T12:31Z",
+   "poslednee": "2026-12-22T12:31Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/22/6b2a65a0e85eceee758b457a.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "IU impulsa los primeros cambios tras el revolcón de las elecciones: nombra nuevos portavoces para dar un salto en la comunicación",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a65a0e85eceee758b457a.html",
+     "vremya": "2026-12-22T12:31Z"
+    }
+   ]
+  },
+  {
+   "tema": "Un estanco de una localidad afectada por la DANA reparte un quinto premio en la Lotería: \"Qué emoción traer alegría al pueblo\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-22T12:13Z",
+   "poslednee": "2026-12-22T12:13Z",
+   "ssylki": [
+    "https://www.20minutos.es/loterias/loteria-navidad/un-estanco-una-localidad-afectada-por-dana-reparte-un-quinto-premio-loteria-que-emocion-traer-alegria-pueblo_7076689_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Un estanco de una localidad afectada por la DANA reparte un quinto premio en la Lotería: \"Qué emoción traer alegría al pueblo\"",
+     "ssylka": "https://www.20minutos.es/loterias/loteria-navidad/un-estanco-una-localidad-afectada-por-dana-reparte-un-quinto-premio-loteria-que-emocion-traer-alegria-pueblo_7076689_0.html",
+     "vremya": "2026-12-22T12:13Z"
+    }
+   ]
+  },
+  {
    "tema": "Mohamed VI no amenazó a España si retira ayudas a marroquíes - EFE Verifica",
    "izdaniy": 1,
    "izdaniya": [
@@ -479,26 +593,6 @@
      "zagolovok": "Mohamed VI no amenazó a España si retira ayudas a marroquíes - EFE Verifica",
      "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVE5WblFOYTdEUnlNWnUxQ25GZEUtYkZrUUprUVlVV0tDOFMxRVFwM01LamhmUnFTSkNRWjVvdDFJOWdMLXhLX1JOMV81eEw4Vl80RXBoalluWHBFamhfQUN6a2d5WklUTWdmUWNZMTJZYmJvZV80dllPaGZ5V0xEV1Ewd0FWb0p0eFE?oc=5",
      "vremya": "2026-12-22T12:02Z"
-    }
-   ]
-  },
-  {
-   "tema": "Illa avisa a PP y Vox: defenderá a ultranza el autogobierno y el tope a los alquileres",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-22T11:47Z",
-   "poslednee": "2026-12-22T11:47Z",
-   "ssylki": [
-    "https://www.expansion.com/catalunya/2026/12/22/illa-avisa-pp-vox-defendera-ultranza-autogobierno-tope-alquileres.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "Illa avisa a PP y Vox: defenderá a ultranza el autogobierno y el tope a los alquileres",
-     "ssylka": "https://www.expansion.com/catalunya/2026/12/22/illa-avisa-pp-vox-defendera-ultranza-autogobierno-tope-alquileres.html",
-     "vremya": "2026-12-22T11:47Z"
     }
    ]
   },
