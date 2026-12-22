@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-22T13:58Z",
+ "obnovleno": "2026-12-22T14:19Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 31 свежих",
-  "RTVE: 4 подходящих из 99 свежих",
-  "El País: 7 подходящих из 18 свежих",
-  "El Mundo: 5 подходящих из 19 свежих",
-  "20minutos: 6 подходящих из 33 свежих",
-  "Europa Press: 2 подходящих из 4 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "EFE: 3 подходящих из 31 свежих",
+  "RTVE: 4 подходящих из 78 свежих",
+  "El País: 8 подходящих из 19 свежих",
+  "El Mundo: 6 подходящих из 18 свежих",
+  "20minutos: 4 подходящих из 28 свежих",
+  "Europa Press: 2 подходящих из 3 свежих",
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
@@ -177,6 +177,12 @@
      "vremya": "2026-12-22T13:06Z"
     },
     {
+     "izd": "El País",
+     "zagolovok": "Abascal asegura que “la investidura está hecha”, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
+     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
+     "vremya": "2026-12-22T13:06Z"
+    },
+    {
      "izd": "RTVE",
      "zagolovok": "Abascal da por \"hecha\" la investidura de Feijóo, pero no sabe \"cuál será la posición de Vox después\" - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnNvZnNMVkJiUmVvaVFtcFBMVGFRMUZOVXprME5QSDFpMFJWb1V0VVlKeEZqUTBnaUFVWmlvYVpaZGtrWFBRMFluaWZWUlMwX2FpWE41c3BVSHhWckI2YlZoRGFNZVVXemZBU2NCdzdPSGtRbzNtc3U4WjF3Vmk2T1B6NWh1MXhPdG5yWkpqNnFSOEY5Ql9CU0I4RFpMYWp6a0E?oc=5",
@@ -334,6 +340,64 @@
    ]
   },
   {
+   "tema": "La Diputación Permanente convalida la subida de las pensiones con apoyo del PP en una sesión de ajuste de cuentas entre vencedores y vencidos",
+   "izdaniy": 4,
+   "izdaniya": [
+    "EFE",
+    "El Mundo",
+    "El País",
+    "Expansión"
+   ],
+   "pervoe": "2026-12-22T08:37Z",
+   "poslednee": "2026-12-22T14:10Z",
+   "ssylki": [
+    "https://www.elmundo.es/economia/2026/12/22/6b2a3091fc6c83756f8b45a5.html",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMUVhS0JTNDJXenFfYVF6WkNYM1FBaUpZQ0lENTJPWXdKWDFhTFlVZlZiRW15aTJuOFNGcDRadDNpc0FNbWpsckRUVHNFTHRueUk1NjMtRjRPZVE4bHVzd1pQSlBDNi1MaU14by1zM2VxdDNENnQzVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
+    "https://elpais.com/economia/2026-12-22/el-congreso-convalida-una-bateria-de-medidas-sociales-y-el-impuesto-a-la-banca-en-el-ultimo-dia-de-legislatura.html",
+    "https://www.expansion.com/economia/2026/12/22/pensiones-impuesto-banca-nuevos-permisos-nacimiento-duelo-diputacion-convalida-decretos-electorales-sanchez.html",
+    "https://www.elmundo.es/espana/2026/12/22/6b2a38c5fdddffab2f8b459d.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "PNV y Junts salvan la prórroga del impuesto a la banca y el alivio a los autónomos aprobado por el Gobierno antes del 29-N",
+     "ssylka": "https://www.elmundo.es/economia/2026/12/22/6b2a3091fc6c83756f8b45a5.html",
+     "vremya": "2026-12-22T08:37Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Congreso aprobará la prórroga del impuesto a la banca con el apoyo de Junts - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMUVhS0JTNDJXenFfYVF6WkNYM1FBaUpZQ0lENTJPWXdKWDFhTFlVZlZiRW15aTJuOFNGcDRadDNpc0FNbWpsckRUVHNFTHRueUk1NjMtRjRPZVE4bHVzd1pQSlBDNi1MaU14by1zM2VxdDNENnQzVQ?oc=5",
+     "vremya": "2026-12-22T11:47Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La abstención de Junts salvará la convalidación del decreto de permisos laborales - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
+     "vremya": "2026-12-22T12:15Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El Congreso convalida una batería de medidas sociales y el impuesto a la banca en el último día de legislatura",
+     "ssylka": "https://elpais.com/economia/2026-12-22/el-congreso-convalida-una-bateria-de-medidas-sociales-y-el-impuesto-a-la-banca-en-el-ultimo-dia-de-legislatura.html",
+     "vremya": "2026-12-22T14:06Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "Pensiones, impuesto a la banca o los nuevos permisos por nacimiento y duelo: la Diputación convalida los decretos electorales de Sánchez",
+     "ssylka": "https://www.expansion.com/economia/2026/12/22/pensiones-impuesto-banca-nuevos-permisos-nacimiento-duelo-diputacion-convalida-decretos-electorales-sanchez.html",
+     "vremya": "2026-12-22T14:09Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La Diputación Permanente convalida la subida de las pensiones con apoyo del PP en una sesión de ajuste de cuentas entre vencedores y vencidos",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a38c5fdddffab2f8b459d.html",
+     "vremya": "2026-12-22T14:10Z"
+    }
+   ]
+  },
+  {
    "tema": "\"La IA no te puede ayudar a ganar la Lotería de Navidad\" - RTVE.es",
    "izdaniy": 4,
    "izdaniya": [
@@ -438,41 +502,6 @@
      "zagolovok": "Illa avisa de que serán \"radicales\" en la defensa del autogobierno de Cataluña ante la llegada de PP y Vox al Gobierno",
      "ssylka": "https://www.20minutos.es/cataluna/barcelona/illa-avisa-que-seran-radicales-defensa-autogobierno-catalunya-ante-llegada-pp-vox-gobierno_7076719_0.html",
      "vremya": "2026-12-22T12:20Z"
-    }
-   ]
-  },
-  {
-   "tema": "La abstención de Junts salvará la convalidación del decreto de permisos laborales - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-22T08:37Z",
-   "poslednee": "2026-12-22T12:15Z",
-   "ssylki": [
-    "https://www.elmundo.es/economia/2026/12/22/6b2a3091fc6c83756f8b45a5.html",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMUVhS0JTNDJXenFfYVF6WkNYM1FBaUpZQ0lENTJPWXdKWDFhTFlVZlZiRW15aTJuOFNGcDRadDNpc0FNbWpsckRUVHNFTHRueUk1NjMtRjRPZVE4bHVzd1pQSlBDNi1MaU14by1zM2VxdDNENnQzVQ?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "PNV y Junts salvan la prórroga del impuesto a la banca y el alivio a los autónomos aprobado por el Gobierno antes del 29-N",
-     "ssylka": "https://www.elmundo.es/economia/2026/12/22/6b2a3091fc6c83756f8b45a5.html",
-     "vremya": "2026-12-22T08:37Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Congreso aprobará la prórroga del impuesto a la banca con el apoyo de Junts - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMUVhS0JTNDJXenFfYVF6WkNYM1FBaUpZQ0lENTJPWXdKWDFhTFlVZlZiRW15aTJuOFNGcDRadDNpc0FNbWpsckRUVHNFTHRueUk1NjMtRjRPZVE4bHVzd1pQSlBDNi1MaU14by1zM2VxdDNENnQzVQ?oc=5",
-     "vremya": "2026-12-22T11:47Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La abstención de Junts salvará la convalidación del decreto de permisos laborales - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
-     "vremya": "2026-12-22T12:15Z"
     }
    ]
   },
@@ -885,19 +914,12 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-22T08:13Z",
+   "pervoe": "2026-12-22T09:22Z",
    "poslednee": "2026-12-22T09:22Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlVsNnY1UG5xMWQwVmxRS1JWbllVMU1kM3J1WWVEb2tuSlluREl0SXlfNFhZcW83ejhaeDduY1B5cTJmWUpwd21xYUZ4TE90LVpjZWFBT2Z4OTQ4WG5pN2VBSU1XVWJJZlRCQ2ZHdEU3bXhXN2tnVUV2VVVwUG9xbDJXY09yLUdKTERv?oc=5",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEQyNl9kMUs3MTVzZUF4NnVGbWU5WUZtS1laa21iZWdtVjkteUJGbWJJREV3V0FhX25NRjJPWGtLbEQ0ZzhpUWJrRlozcmVjNUV4RmUtQklXUW1OeHJ5VVE5Mnl2UDd6NUxXZUxxWUZZLWpNMi0yMDlpN01CLTRzUXpwTDBkeHliQ3h1RlRlQkVTWXJtcExHUVdHcERnRWljOTE5eXRyOUhiNDk2TEdxRmpZT3loSVNKTFQ4MQ?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "¿Dónde puedes comprar vivienda si te toca El Gordo? - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlVsNnY1UG5xMWQwVmxRS1JWbllVMU1kM3J1WWVEb2tuSlluREl0SXlfNFhZcW83ejhaeDduY1B5cTJmWUpwd21xYUZ4TE90LVpjZWFBT2Z4OTQ4WG5pN2VBSU1XVWJJZlRCQ2ZHdEU3bXhXN2tnVUV2VVVwUG9xbDJXY09yLUdKTERv?oc=5",
-     "vremya": "2026-12-22T08:13Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "La vivienda y la sanidad, principales problemas para la ciudadanía, según una encuesta - EFE - Agencia de noticias",
@@ -939,20 +961,13 @@
    "izdaniya": [
     "El Mundo"
    ],
-   "pervoe": "2026-12-22T07:59Z",
+   "pervoe": "2026-12-22T08:29Z",
    "poslednee": "2026-12-22T08:52Z",
    "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html",
     "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html",
     "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html"
    ],
    "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "ERC tendrá un puesto en la Mesa del Congreso por primera vez en su historia tras el pacto con PSOE y Frente Amplio, que estará en la del Senado",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html",
-     "vremya": "2026-12-22T07:59Z"
-    },
     {
      "izd": "El Mundo",
      "zagolovok": "Pacto del PSOE con todas las izquierdas: ERC tendrá por primera vez un puesto en la Mesa del Congreso y el Frente Amplio se asegura plaza en la del Senado",
