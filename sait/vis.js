@@ -4,7 +4,7 @@ if(sessionStorage.getItem('kgv'))return;sessionStorage.setItem('kgv','1');
 var q=new URLSearchParams(location.search),s=(q.get('src')||q.get('utm_source')||'').toLowerCase(),p=location.pathname.replace(/\/$/,''),r='',n='';
 try{r=document.referrer?new URL(document.referrer).hostname:''}catch(e){}
 if(r==location.hostname)return;
-var S={fbg:'fbg',fb:'fb',ig:'ig',tt:'tt',yt:'yt',th:'th',nov:'tg',ek:'tg',tg:'tg',tgnews:'tg',tgeko:'tg',kripto:'tg',wa:'wa',bot:'bot',x:'x',bs:'bs',li:'li',pin:'pin'};
+var S={fbg:'fbg',fb:'fb',ig:'ig',tt:'tt',yt:'yt',th:'th',nov:'tg',ek:'tg',tg:'tg',tgnews:'tg',tgeko:'tg',kripto:'tg',wa:'wa',bot:'bot',x:'x',bs:'bs',li:'li',pin:'pin',lichka:'dm',dm:'dm'};
 var P={'/ig':'ig','/fb':'fb','/fbg':'fbg','/tt':'tt','/yt':'yt','/th':'th','/tg':'tg','/wa':'wa','/x':'x','/bs':'bs','/li':'li','/pin':'pin'};
 if(s){n=S[s]||(/^fbp/.test(s)?'fb':/^(ig|tt|yt|th|fbg|fb|pin|li|x|bs)/.test(s)?s.match(/^(ig|tt|yt|th|fbg|fb|pin|li|x|bs)/)[1]:'')}
 if(!n&&P[p])n=P[p];
