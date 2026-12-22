@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-22T17:01Z",
+ "obnovleno": "2026-12-22T17:21Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 24 свежих",
-  "RTVE: 3 подходящих из 98 свежих",
-  "El País: 1 подходящих из 12 свежих",
-  "El Mundo: 1 подходящих из 4 свежих",
-  "20minutos: 2 подходящих из 12 свежих",
-  "Europa Press: 2 подходящих из 6 свежих",
+  "EFE: 5 подходящих из 19 свежих",
+  "RTVE: 2 подходящих из 85 свежих",
+  "El País: 2 подходящих из 13 свежих",
+  "El Mundo: 1 подходящих из 5 свежих",
+  "20minutos: 2 подходящих из 14 свежих",
+  "Europa Press: 2 подходящих из 5 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
@@ -317,49 +317,6 @@
    ]
   },
   {
-   "tema": "Condenado a diez años de prisión el médico de cabecera de Maradona por la muerte del astro encerrado en una vivienda sin atención suficiente",
-   "izdaniy": 3,
-   "izdaniya": [
-    "EFE",
-    "El Mundo",
-    "El País"
-   ],
-   "pervoe": "2026-12-22T11:10Z",
-   "poslednee": "2026-12-22T16:12Z",
-   "ssylki": [
-    "https://www.elmundo.es/andalucia/2026/12/22/6b2a4c3b21efa08f528b45b3.html",
-    "https://elpais.com/sociedad/2026-12-22/condenado-a-24-anos-de-prision-sergio-ruiz-el-novio-de-dana-leonte-por-asesinarla-y-ocultar-su-cuerpo.html",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnVhT1c1SWxHckUwTlliS1VKbmF3dnZMRjhaREYwWldmRzkyclZnTU9zczR1dFFRSXV3NFVMY0ZCX09KV1Y3OS1paUNHZ1hNZzl4ZExrUURfUWhIbmxETmhHRHcwTFdvM2p6UHNKcUM0Z0xGWmJmbXBTYmJQM2VTODVDZk54dGFWYUZYY0MyMjF4NVhtZ2QzMkJ2a0dSZEtxMmZpN1pTaExZNDdzSEYwMDNaMDhTU2htYzBGcWhhN0F2QVZ4?oc=5",
-    "https://www.elmundo.es/deportes/2026/12/22/6b2a9bb9e85eced07a8b4581.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo",
-     "ssylka": "https://www.elmundo.es/andalucia/2026/12/22/6b2a4c3b21efa08f528b45b3.html",
-     "vremya": "2026-12-22T11:10Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Condenado a 24 años de prisión Sergio Ruiz, el novio de Dana Leonte, por asesinarla y ocultar su cuerpo",
-     "ssylka": "https://elpais.com/sociedad/2026-12-22/condenado-a-24-anos-de-prision-sergio-ruiz-el-novio-de-dana-leonte-por-asesinarla-y-ocultar-su-cuerpo.html",
-     "vremya": "2026-12-22T11:20Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnVhT1c1SWxHckUwTlliS1VKbmF3dnZMRjhaREYwWldmRzkyclZnTU9zczR1dFFRSXV3NFVMY0ZCX09KV1Y3OS1paUNHZ1hNZzl4ZExrUURfUWhIbmxETmhHRHcwTFdvM2p6UHNKcUM0Z0xGWmJmbXBTYmJQM2VTODVDZk54dGFWYUZYY0MyMjF4NVhtZ2QzMkJ2a0dSZEtxMmZpN1pTaExZNDdzSEYwMDNaMDhTU2htYzBGcWhhN0F2QVZ4?oc=5",
-     "vremya": "2026-12-22T15:04Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Condenado a diez años de prisión el médico de cabecera de Maradona por la muerte del astro encerrado en una vivienda sin atención suficiente",
-     "ssylka": "https://www.elmundo.es/deportes/2026/12/22/6b2a9bb9e85eced07a8b4581.html",
-     "vremya": "2026-12-22T16:12Z"
-    }
-   ]
-  },
-  {
    "tema": "El TC suspende la \"prioridad nacional\" en vivienda en la Comunidad Valenciana - RTVE.es",
    "izdaniy": 3,
    "izdaniya": [
@@ -452,6 +409,33 @@
    ]
   },
   {
+   "tema": "Condenado a 10 años de prisión el médico de Maradona por la muerte del astro encerrado en una vivienda sin atención suficiente",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-22T16:12Z",
+   "poslednee": "2026-12-22T16:22Z",
+   "ssylki": [
+    "https://www.elmundo.es/deportes/2026/12/22/6b2a9bb9e85eced07a8b4581.html",
+    "https://www.elmundo.es/deportes/2026/12/22/6b2a9bb9e85eced07a8b4581.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Condenado a diez años de prisión el médico de cabecera de Maradona por la muerte del astro encerrado en una vivienda sin atención suficiente",
+     "ssylka": "https://www.elmundo.es/deportes/2026/12/22/6b2a9bb9e85eced07a8b4581.html",
+     "vremya": "2026-12-22T16:12Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Condenado a 10 años de prisión el médico de Maradona por la muerte del astro encerrado en una vivienda sin atención suficiente",
+     "ssylka": "https://www.elmundo.es/deportes/2026/12/22/6b2a9bb9e85eced07a8b4581.html",
+     "vremya": "2026-12-22T16:22Z"
+    }
+   ]
+  },
+  {
    "tema": "Ciberataques: la Agencia de Protección de Datos alerta de una ola de fraudes y pide extremar las precauciones - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
@@ -515,6 +499,26 @@
      "zagolovok": "Vox apunta a la primera quincena de enero para dar a conocer su decisión sobre entrar en el gobierno",
      "ssylka": "https://www.europapress.es/nacional/noticia-vox-apunta-primera-quincena-enero-dar-conocer-decision-entrar-gobierno-20261222163806.html",
      "vremya": "2026-12-22T15:38Z"
+    }
+   ]
+  },
+  {
+   "tema": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-22T15:04Z",
+   "poslednee": "2026-12-22T15:04Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnVhT1c1SWxHckUwTlliS1VKbmF3dnZMRjhaREYwWldmRzkyclZnTU9zczR1dFFRSXV3NFVMY0ZCX09KV1Y3OS1paUNHZ1hNZzl4ZExrUURfUWhIbmxETmhHRHcwTFdvM2p6UHNKcUM0Z0xGWmJmbXBTYmJQM2VTODVDZk54dGFWYUZYY0MyMjF4NVhtZ2QzMkJ2a0dSZEtxMmZpN1pTaExZNDdzSEYwMDNaMDhTU2htYzBGcWhhN0F2QVZ4?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnVhT1c1SWxHckUwTlliS1VKbmF3dnZMRjhaREYwWldmRzkyclZnTU9zczR1dFFRSXV3NFVMY0ZCX09KV1Y3OS1paUNHZ1hNZzl4ZExrUURfUWhIbmxETmhHRHcwTFdvM2p6UHNKcUM0Z0xGWmJmbXBTYmJQM2VTODVDZk54dGFWYUZYY0MyMjF4NVhtZ2QzMkJ2a0dSZEtxMmZpN1pTaExZNDdzSEYwMDNaMDhTU2htYzBGcWhhN0F2QVZ4?oc=5",
+     "vremya": "2026-12-22T15:04Z"
     }
    ]
   },
@@ -802,26 +806,6 @@
      "zagolovok": "El temporal de nieve afecta a 30 carreteras, cuatro de ellas cortadas - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52NEZ0S2hkMTdmMnFKZFlkbTVWb3owVnB5ZVBCVkRqMTVGaUlnRlN2VlRrT2pSQ1dkaWM0X2RPUjRxUXdaS01mcnI2eXpjZXB5ckZPWFNRUFdLRnVvZkE5YkJrUElwRGJIQWlWM0dzWHlEOFlweHpFcTE1MC0?oc=5",
      "vremya": "2026-12-22T11:22Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PP acusa a la izquierda de “dos años de odio” contra Mazón y niega que sea equiparable con sus críticas a Sánchez",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-22T11:09Z",
-   "poslednee": "2026-12-22T11:09Z",
-   "ssylki": [
-    "https://www.europapress.es/comunitat-valenciana/noticia-pp-acusa-izquierda-dos-anos-odio-contra-mazon-niega-sea-equiparable-criticas-sanchez-20261222120907.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El PP acusa a la izquierda de “dos años de odio” contra Mazón y niega que sea equiparable con sus críticas a Sánchez",
-     "ssylka": "https://www.europapress.es/comunitat-valenciana/noticia-pp-acusa-izquierda-dos-anos-odio-contra-mazon-niega-sea-equiparable-criticas-sanchez-20261222120907.html",
-     "vremya": "2026-12-22T11:09Z"
     }
    ]
   }
