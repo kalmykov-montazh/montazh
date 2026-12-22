@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-22T15:19Z",
+ "obnovleno": "2026-12-22T15:40Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 33 свежих",
-  "RTVE: 4 подходящих из 82 свежих",
-  "El País: 5 подходящих из 15 свежих",
-  "El Mundo: 2 подходящих из 9 свежих",
-  "20minutos: 3 подходящих из 18 свежих",
-  "Europa Press: 0 подходящих из 1 свежих",
+  "EFE: 5 подходящих из 31 свежих",
+  "RTVE: 4 подходящих из 99 свежих",
+  "El País: 5 подходящих из 14 свежих",
+  "El Mundo: 2 подходящих из 7 свежих",
+  "20minutos: 3 подходящих из 20 свежих",
+  "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "Feijóo acusa al Gobierno en funciones de «obstrucción» en el traspaso de poderes - EFE - Agencia de noticias",
+   "tema": "El Gobierno en funciones se vuelve a reunir con PP y Vox - RTVE.es",
    "izdaniy": 7,
    "izdaniya": [
     "20minutos",
@@ -24,7 +24,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-22T11:54Z",
-   "poslednee": "2026-12-22T14:37Z",
+   "poslednee": "2026-12-22T15:20Z",
    "ssylki": [
     "https://www.elmundo.es/espana/2026/12/22/6b2a64b021efa0b8098b4573.html",
     "https://www.expansion.com/economia/2026/12/22/cayetana-alvarez-toledo-presidira-congreso-pedro-rollan-senado.html",
@@ -89,6 +89,12 @@
      "zagolovok": "Feijóo acusa al Gobierno en funciones de «obstrucción» en el traspaso de poderes - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWVpLMnZGZzdxTmUwS0k2ZjhWSzladmpNQVRBOFktNDg5UndxNHJDME16OVZmUzVJb2ctamNMeGFoVzBtVWdmNnJxODFEUTFsZUtaUWFjRjR4ZzFVcTVJVm52VFQ5dTMtcmJJSGV6LXBOd1VjYjBROWQteThBWFpBYzNKZjZoVUN5?oc=5",
      "vremya": "2026-12-22T14:37Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno en funciones se vuelve a reunir con PP y Vox - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR1NMeTdFOUhyRGktc0ZMTmFIbVdoM29qb2MxRkpvWEZtMERKV1BvaDZISU1KVURfMVprOEdLdWN3SkxYRkhmeF82VjNKbmw0VVlmY09lRk5LZGlxRmxFMDZleTUzVXFaSkxVWFB5RkRSZWtmVzlhaWxvZFRBSkgzZkt4cUhoUDQ3ZWRESTdiNm54YklTRGtXYnVlSV9HZndZcXFJVVlVcS1EWGIzcXdOOWl2c1ZnSnJQLVR4eGt1Zw?oc=5",
+     "vremya": "2026-12-22T15:20Z"
     }
    ]
   },
@@ -103,25 +109,19 @@
     "Europa Press",
     "RTVE"
    ],
-   "pervoe": "2026-12-22T09:35Z",
+   "pervoe": "2026-12-22T09:50Z",
    "poslednee": "2026-12-22T14:06Z",
    "ssylki": [
-    "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://www.elmundo.es/espana/2026/12/22/6b2a6903fc6c83bb198b45c6.html",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMUpkSkUwZHI4QUF1dE8yNEZEQ1Z3WlRfRjJ1OGpzdDJ6aEhlbmZlak9tSDRuVi1hUVB2bkRaMVFMMjRzSVVQeTVZQjgwVXB1MTBma1daUXp2MFJYM2I4SW1vcE1fVHFlN3N2MEhxU0JveVBPUWExTkRob0NIbG5scEZB?oc=5",
     "https://www.europapress.es/nacional/noticia-abascal-da-hecha-investidura-feijoo-cree-pp-vox-podrian-llegar-consultas-rey-acuerdo-20261222133028.html",
     "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
+    "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
     "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html"
    ],
    "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | PNV y Junts apoyarán el impuesto a la banca y se abstendrán en la ampliación de permisos",
-     "ssylka": "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-22T09:35Z"
-    },
     {
      "izd": "El País",
      "zagolovok": "Última hora de la actualidad política, en directo | El Gobierno se asegura la aprobación de los decretos que somete hoy a votación en la Diputación Permanente",
@@ -203,6 +203,72 @@
    ]
   },
   {
+   "tema": "¿Qué medidas ha aprobado el Congreso el último día de legislatura? - EFE - Agencia de noticias",
+   "izdaniy": 5,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El Mundo",
+    "El País",
+    "Expansión"
+   ],
+   "pervoe": "2026-12-22T09:47Z",
+   "poslednee": "2026-12-22T15:35Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMUVhS0JTNDJXenFfYVF6WkNYM1FBaUpZQ0lENTJPWXdKWDFhTFlVZlZiRW15aTJuOFNGcDRadDNpc0FNbWpsckRUVHNFTHRueUk1NjMtRjRPZVE4bHVzd1pQSlBDNi1MaU14by1zM2VxdDNENnQzVQ?oc=5",
+    "https://elpais.com/economia/2026-12-22/el-congreso-convalida-una-bateria-de-medidas-sociales-y-el-impuesto-a-la-banca-en-el-ultimo-dia-de-legislatura.html",
+    "https://www.expansion.com/economia/2026/12/22/pensiones-impuesto-banca-nuevos-permisos-nacimiento-duelo-diputacion-convalida-decretos-electorales-sanchez.html",
+    "https://www.elmundo.es/espana/2026/12/22/6b2a38c5fdddffab2f8b459d.html",
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/congreso-da-luz-verde-subida-las-pensiones-impuesto-banca-amplia-los-permisos-por-nacimiento-fallecimiento_7076779_0.html",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oOV83VFpyVXJiTmJOVklOWkRralZDTnZBdXZqbHFTUF9qdW5LOFBYRlBFNFh2Q3BTdk1lWXIwZ3ZOaDd2NU5XaldTdHFoZ2w0SHd1UVpOZE5pTWVCcHN1YVJMY2MteGhPeWpZcWJQMDA1WlNaanNLQWd1T2o?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Rufián destaca como un «acto de madurez» la entrada de ERC en la Mesa del Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5",
+     "vremya": "2026-12-22T09:47Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Congreso aprobará la prórroga del impuesto a la banca con el apoyo de Junts - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMUVhS0JTNDJXenFfYVF6WkNYM1FBaUpZQ0lENTJPWXdKWDFhTFlVZlZiRW15aTJuOFNGcDRadDNpc0FNbWpsckRUVHNFTHRueUk1NjMtRjRPZVE4bHVzd1pQSlBDNi1MaU14by1zM2VxdDNENnQzVQ?oc=5",
+     "vremya": "2026-12-22T11:47Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El Congreso convalida una batería de medidas sociales y el impuesto a la banca en el último día de legislatura",
+     "ssylka": "https://elpais.com/economia/2026-12-22/el-congreso-convalida-una-bateria-de-medidas-sociales-y-el-impuesto-a-la-banca-en-el-ultimo-dia-de-legislatura.html",
+     "vremya": "2026-12-22T14:06Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "Pensiones, impuesto a la banca o los nuevos permisos por nacimiento y duelo: la Diputación convalida los decretos electorales de Sánchez",
+     "ssylka": "https://www.expansion.com/economia/2026/12/22/pensiones-impuesto-banca-nuevos-permisos-nacimiento-duelo-diputacion-convalida-decretos-electorales-sanchez.html",
+     "vremya": "2026-12-22T14:09Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La Diputación Permanente convalida la subida de las pensiones con apoyo del PP en una sesión de ajuste de cuentas entre vencedores y vencidos",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a38c5fdddffab2f8b459d.html",
+     "vremya": "2026-12-22T14:10Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Congreso da luz verde a la subida de las pensiones y el impuesto a la banca y amplía los permisos por nacimiento y fallecimiento",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/congreso-da-luz-verde-subida-las-pensiones-impuesto-banca-amplia-los-permisos-por-nacimiento-fallecimiento_7076779_0.html",
+     "vremya": "2026-12-22T14:36Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "¿Qué medidas ha aprobado el Congreso el último día de legislatura? - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oOV83VFpyVXJiTmJOVklOWkRralZDTnZBdXZqbHFTUF9qdW5LOFBYRlBFNFh2Q3BTdk1lWXIwZ3ZOaDd2NU5XaldTdHFoZ2w0SHd1UVpOZE5pTWVCcHN1YVJMY2MteGhPeWpZcWJQMDA1WlNaanNLQWd1T2o?oc=5",
+     "vremya": "2026-12-22T15:35Z"
+    }
+   ]
+  },
+  {
    "tema": "Condenado a 24 años de prisión Sergio Ruiz, el novio de Dana Leonte, por asesinarla y ocultar su cuerpo",
    "izdaniy": 5,
    "izdaniya": [
@@ -251,108 +317,6 @@
      "zagolovok": "Condenado a 24 años de prisión Sergio Ruiz, el novio de Dana Leonte, por asesinarla y ocultar su cuerpo",
      "ssylka": "https://elpais.com/sociedad/2026-12-22/condenado-a-24-anos-de-prision-sergio-ruiz-el-novio-de-dana-leonte-por-asesinarla-y-ocultar-su-cuerpo.html",
      "vremya": "2026-12-22T11:20Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Congreso da luz verde a la subida de las pensiones y el impuesto a la banca y amplía los permisos por nacimiento y fallecimiento",
-   "izdaniy": 4,
-   "izdaniya": [
-    "20minutos",
-    "El Mundo",
-    "Europa Press",
-    "Expansión"
-   ],
-   "pervoe": "2026-12-22T09:36Z",
-   "poslednee": "2026-12-22T14:36Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-pnv-facilitara-convalidacion-decretos-diputacion-permanente-abstendra-permisos-duelo-20261222103606.html",
-    "https://www.expansion.com/economia/2026/12/22/pensiones-impuesto-banca-nuevos-permisos-nacimiento-duelo-diputacion-convalida-decretos-electorales-sanchez.html",
-    "https://www.elmundo.es/espana/2026/12/22/6b2a38c5fdddffab2f8b459d.html",
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/congreso-da-luz-verde-subida-las-pensiones-impuesto-banca-amplia-los-permisos-por-nacimiento-fallecimiento_7076779_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El PNV facilitará la convalidación de los decretos en la Diputación Permanente y se abstendrá en los permisos por duelo",
-     "ssylka": "https://www.europapress.es/nacional/noticia-pnv-facilitara-convalidacion-decretos-diputacion-permanente-abstendra-permisos-duelo-20261222103606.html",
-     "vremya": "2026-12-22T09:36Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "Pensiones, impuesto a la banca o los nuevos permisos por nacimiento y duelo: la Diputación convalida los decretos electorales de Sánchez",
-     "ssylka": "https://www.expansion.com/economia/2026/12/22/pensiones-impuesto-banca-nuevos-permisos-nacimiento-duelo-diputacion-convalida-decretos-electorales-sanchez.html",
-     "vremya": "2026-12-22T14:09Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La Diputación Permanente convalida la subida de las pensiones con apoyo del PP en una sesión de ajuste de cuentas entre vencedores y vencidos",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a38c5fdddffab2f8b459d.html",
-     "vremya": "2026-12-22T14:10Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Congreso da luz verde a la subida de las pensiones y el impuesto a la banca y amplía los permisos por nacimiento y fallecimiento",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/congreso-da-luz-verde-subida-las-pensiones-impuesto-banca-amplia-los-permisos-por-nacimiento-fallecimiento_7076779_0.html",
-     "vremya": "2026-12-22T14:36Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Congreso convalida una batería de medidas sociales y el impuesto a la banca en el último día de legislatura",
-   "izdaniy": 4,
-   "izdaniya": [
-    "EFE",
-    "El País",
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-22T09:30Z",
-   "poslednee": "2026-12-22T14:06Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLTRtX2hXUGM1a3poUURxajRadFp3aGJka2lEdnVSOVFQcno1TjFxOUpaN3Q1aE5RQWhyWVBQTk82LXo0OXBkbXBUTHUzX2pibzRRUEtwckMwcjNBeHliY1dnYy1TNjkxbHAzWGxUZkVTVTFTMHEzSE1XTHVkMmxnX0pUVDdELXU0X2lXdjl5MA?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMUVhS0JTNDJXenFfYVF6WkNYM1FBaUpZQ0lENTJPWXdKWDFhTFlVZlZiRW15aTJuOFNGcDRadDNpc0FNbWpsckRUVHNFTHRueUk1NjMtRjRPZVE4bHVzd1pQSlBDNi1MaU14by1zM2VxdDNENnQzVQ?oc=5",
-    "https://www.europapress.es/nacional/noticia-pnv-cc-sellan-grupo-parlamentario-conjunto-congreso-maribel-vaquero-portavoz-20261222135447.html",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlBXbjlQXzJCMkFyMnpvX1V6REw5RG53RzhIZENRSlB2TWJsM0FtZ0VKU3RTVS01b3EyeWw2WURCc3J6dnF5aFRDWUUxcFdPd05IYS1zUDBTRzB1SlVNbDBqRUlsSlJ5Yy13VDY2Y2xpOXQwYWd0RGxwQUdZaUkxTlN5QzY5SjNGYUNzdWZQY1BMNTlWTHF5WjZPaEtlU1p4U0RJaUxJOWNhbTc4WG5hdEoxN2FuV3hoN1pXcTZn?oc=5",
-    "https://elpais.com/economia/2026-12-22/el-congreso-convalida-una-bateria-de-medidas-sociales-y-el-impuesto-a-la-banca-en-el-ultimo-dia-de-legislatura.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El BNG y Adelante Andalucía constituyen un grupo parlamentario conjunto en el Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLTRtX2hXUGM1a3poUURxajRadFp3aGJka2lEdnVSOVFQcno1TjFxOUpaN3Q1aE5RQWhyWVBQTk82LXo0OXBkbXBUTHUzX2pibzRRUEtwckMwcjNBeHliY1dnYy1TNjkxbHAzWGxUZkVTVTFTMHEzSE1XTHVkMmxnX0pUVDdELXU0X2lXdjl5MA?oc=5",
-     "vremya": "2026-12-22T09:30Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Rufián destaca como un «acto de madurez» la entrada de ERC en la Mesa del Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5",
-     "vremya": "2026-12-22T09:47Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Congreso aprobará la prórroga del impuesto a la banca con el apoyo de Junts - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMUVhS0JTNDJXenFfYVF6WkNYM1FBaUpZQ0lENTJPWXdKWDFhTFlVZlZiRW15aTJuOFNGcDRadDNpc0FNbWpsckRUVHNFTHRueUk1NjMtRjRPZVE4bHVzd1pQSlBDNi1MaU14by1zM2VxdDNENnQzVQ?oc=5",
-     "vremya": "2026-12-22T11:47Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "PNV y CC sellan su grupo parlamentario conjunto en el Congreso, con Maribel Vaquero como portavoz",
-     "ssylka": "https://www.europapress.es/nacional/noticia-pnv-cc-sellan-grupo-parlamentario-conjunto-congreso-maribel-vaquero-portavoz-20261222135447.html",
-     "vremya": "2026-12-22T12:54Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El PNV y Coalición Canaria tendrán grupo propio en el Congreso de los Diputados con Maribel Vaquero de portavoz - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlBXbjlQXzJCMkFyMnpvX1V6REw5RG53RzhIZENRSlB2TWJsM0FtZ0VKU3RTVS01b3EyeWw2WURCc3J6dnF5aFRDWUUxcFdPd05IYS1zUDBTRzB1SlVNbDBqRUlsSlJ5Yy13VDY2Y2xpOXQwYWd0RGxwQUdZaUkxTlN5QzY5SjNGYUNzdWZQY1BMNTlWTHF5WjZPaEtlU1p4U0RJaUxJOWNhbTc4WG5hdEoxN2FuV3hoN1pXcTZn?oc=5",
-     "vremya": "2026-12-22T12:57Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El Congreso convalida una batería de medidas sociales y el impuesto a la banca en el último día de legislatura",
-     "ssylka": "https://elpais.com/economia/2026-12-22/el-congreso-convalida-una-bateria-de-medidas-sociales-y-el-impuesto-a-la-banca-en-el-ultimo-dia-de-legislatura.html",
-     "vremya": "2026-12-22T14:06Z"
     }
    ]
   },
@@ -469,6 +433,34 @@
      "zagolovok": "El TC suspende la \"prioridad nacional\" en vivienda en la Comunidad Valenciana - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHUyVFNnSU5OMTVtaXdVamNDMklFd1dIeUh4bXFueFkzV2FfM01xc1BPaTZaTnBLeEpmQXhWOWkxMzduTFNUVkFaeHhyam9PcmlwOUgyX2d5a21PclhRX2Nrand4MXZDQTlBN1U5czNfT3BKYjdPbXhEc3J0cTNnODNSY3Y2SG5FQTA4TFdsdVR4UkRaRkhiRG1aRnZVSndNWEpHazdBdVpfaWF6NDVRQzJEUWlYYU5XM0FhN1luMm1xQQ?oc=5",
      "vremya": "2026-12-22T13:44Z"
+    }
+   ]
+  },
+  {
+   "tema": "El PNV y Coalición Canaria tendrán grupo propio en el Congreso de los Diputados con Maribel Vaquero de portavoz - RTVE.es",
+   "izdaniy": 2,
+   "izdaniya": [
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-22T12:54Z",
+   "poslednee": "2026-12-22T12:57Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-pnv-cc-sellan-grupo-parlamentario-conjunto-congreso-maribel-vaquero-portavoz-20261222135447.html",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlBXbjlQXzJCMkFyMnpvX1V6REw5RG53RzhIZENRSlB2TWJsM0FtZ0VKU3RTVS01b3EyeWw2WURCc3J6dnF5aFRDWUUxcFdPd05IYS1zUDBTRzB1SlVNbDBqRUlsSlJ5Yy13VDY2Y2xpOXQwYWd0RGxwQUdZaUkxTlN5QzY5SjNGYUNzdWZQY1BMNTlWTHF5WjZPaEtlU1p4U0RJaUxJOWNhbTc4WG5hdEoxN2FuV3hoN1pXcTZn?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "PNV y CC sellan su grupo parlamentario conjunto en el Congreso, con Maribel Vaquero como portavoz",
+     "ssylka": "https://www.europapress.es/nacional/noticia-pnv-cc-sellan-grupo-parlamentario-conjunto-congreso-maribel-vaquero-portavoz-20261222135447.html",
+     "vremya": "2026-12-22T12:54Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El PNV y Coalición Canaria tendrán grupo propio en el Congreso de los Diputados con Maribel Vaquero de portavoz - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlBXbjlQXzJCMkFyMnpvX1V6REw5RG53RzhIZENRSlB2TWJsM0FtZ0VKU3RTVS01b3EyeWw2WURCc3J6dnF5aFRDWUUxcFdPd05IYS1zUDBTRzB1SlVNbDBqRUlsSlJ5Yy13VDY2Y2xpOXQwYWd0RGxwQUdZaUkxTlN5QzY5SjNGYUNzdWZQY1BMNTlWTHF5WjZPaEtlU1p4U0RJaUxJOWNhbTc4WG5hdEoxN2FuV3hoN1pXcTZn?oc=5",
+     "vremya": "2026-12-22T12:57Z"
     }
    ]
   },
@@ -981,26 +973,6 @@
      "zagolovok": "El Gobierno rechaza la solicitud de Treviño para someter a consulta su segregación de Burgos y anexión a Álava",
      "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-rechaza-solicitud-trevino-someter-consulta-segregacion-burgos-anexion-alava-20261222105203.html",
      "vremya": "2026-12-22T09:52Z"
-    }
-   ]
-  },
-  {
-   "tema": "La vivienda y la sanidad, principales problemas para la ciudadanía, según una encuesta - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-22T09:22Z",
-   "poslednee": "2026-12-22T09:22Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEQyNl9kMUs3MTVzZUF4NnVGbWU5WUZtS1laa21iZWdtVjkteUJGbWJJREV3V0FhX25NRjJPWGtLbEQ0ZzhpUWJrRlozcmVjNUV4RmUtQklXUW1OeHJ5VVE5Mnl2UDd6NUxXZUxxWUZZLWpNMi0yMDlpN01CLTRzUXpwTDBkeHliQ3h1RlRlQkVTWXJtcExHUVdHcERnRWljOTE5eXRyOUhiNDk2TEdxRmpZT3loSVNKTFQ4MQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La vivienda y la sanidad, principales problemas para la ciudadanía, según una encuesta - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEQyNl9kMUs3MTVzZUF4NnVGbWU5WUZtS1laa21iZWdtVjkteUJGbWJJREV3V0FhX25NRjJPWGtLbEQ0ZzhpUWJrRlozcmVjNUV4RmUtQklXUW1OeHJ5VVE5Mnl2UDd6NUxXZUxxWUZZLWpNMi0yMDlpN01CLTRzUXpwTDBkeHliQ3h1RlRlQkVTWXJtcExHUVdHcERnRWljOTE5eXRyOUhiNDk2TEdxRmpZT3loSVNKTFQ4MQ?oc=5",
-     "vremya": "2026-12-22T09:22Z"
     }
    ]
   }
