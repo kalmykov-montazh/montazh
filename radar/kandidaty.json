@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-22T08:55Z",
+ "obnovleno": "2026-12-22T09:15Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 14 свежих",
-  "RTVE: 0 подходящих из 88 свежих",
-  "El País: 1 подходящих из 7 свежих",
-  "El Mundo: 5 подходящих из 10 свежих",
-  "20minutos: 1 подходящих из 32 свежих",
-  "Europa Press: 5 подходящих из 7 свежих",
+  "EFE: 4 подходящих из 14 свежих",
+  "RTVE: 0 подходящих из 97 свежих",
+  "El País: 2 подходящих из 8 свежих",
+  "El Mundo: 4 подходящих из 10 свежих",
+  "20minutos: 2 подходящих из 42 свежих",
+  "Europa Press: 2 подходящих из 4 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
@@ -149,6 +149,46 @@
      "zagolovok": "El temporal de nieve afecta a 21 carreteras, cuatro de ellas con tramos cortados - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52NEZ0S2hkMTdmMnFKZFlkbTVWb3owVnB5ZVBCVkRqMTVGaUlnRlN2VlRrT2pSQ1dkaWM0X2RPUjRxUXdaS01mcnI2eXpjZXB5ckZPWFNRUFdLRnVvZkE5YkJrUElwRGJIQWlWM0dzWHlEOFlweHpFcTE1MC0?oc=5",
      "vremya": "2026-12-22T07:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "Última hora de la actualidad política, en directo | Adelante Andalucía y BNG formarán un grupo parlamentario conjunto en el Congreso",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-22T09:07Z",
+   "poslednee": "2026-12-22T09:07Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Adelante Andalucía y BNG formarán un grupo parlamentario conjunto en el Congreso",
+     "ssylka": "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-22T09:07Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno amplía la prohibición de despedir a empresas que reciban ayudas del decreto anticrisis",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-22T08:47Z",
+   "poslednee": "2026-12-22T08:47Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-amplia-prohibicion-despedir-empresas-que-reciban-ayudas-decreto-anticrisis_7076528_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno amplía la prohibición de despedir a empresas que reciban ayudas del decreto anticrisis",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-amplia-prohibicion-despedir-empresas-que-reciban-ayudas-decreto-anticrisis_7076528_0.html",
+     "vremya": "2026-12-22T08:47Z"
     }
    ]
   },
