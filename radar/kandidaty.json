@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-22T16:40Z",
+ "obnovleno": "2026-12-22T17:01Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 25 свежих",
-  "RTVE: 2 подходящих из 98 свежих",
-  "El País: 2 подходящих из 14 свежих",
+  "EFE: 6 подходящих из 24 свежих",
+  "RTVE: 3 подходящих из 98 свежих",
+  "El País: 1 подходящих из 12 свежих",
   "El Mundo: 1 подходящих из 4 свежих",
-  "20minutos: 1 подходящих из 12 свежих",
-  "Europa Press: 2 подходящих из 7 свежих",
+  "20minutos: 2 подходящих из 12 свежих",
+  "Europa Press: 2 подходящих из 6 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
@@ -209,7 +209,7 @@
    ]
   },
   {
-   "tema": "El Congreso convalida la subida del 3,5 % de las pensiones con el voto a favor de todos menos Vox - EFE - Agencia de noticias",
+   "tema": "El Congreso aprueba la ampliación de los permisos por nacimiento y fallecimiento - EFE - Agencia de noticias",
    "izdaniy": 4,
    "izdaniya": [
     "20minutos",
@@ -218,15 +218,16 @@
     "Expansión"
    ],
    "pervoe": "2026-12-22T11:47Z",
-   "poslednee": "2026-12-22T16:16Z",
+   "poslednee": "2026-12-22T15:42Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMUVhS0JTNDJXenFfYVF6WkNYM1FBaUpZQ0lENTJPWXdKWDFhTFlVZlZiRW15aTJuOFNGcDRadDNpc0FNbWpsckRUVHNFTHRueUk1NjMtRjRPZVE4bHVzd1pQSlBDNi1MaU14by1zM2VxdDNENnQzVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
     "https://elpais.com/economia/2026-12-22/el-congreso-convalida-una-bateria-de-medidas-sociales-y-el-impuesto-a-la-banca-en-el-ultimo-dia-de-legislatura.html",
     "https://www.expansion.com/economia/2026/12/22/pensiones-impuesto-banca-nuevos-permisos-nacimiento-duelo-diputacion-convalida-decretos-electorales-sanchez.html",
     "https://www.20minutos.es/lainformacion/economia-y-finanzas/congreso-da-luz-verde-subida-las-pensiones-impuesto-banca-amplia-los-permisos-por-nacimiento-fallecimiento_7076779_0.html",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oOV83VFpyVXJiTmJOVklOWkRralZDTnZBdXZqbHFTUF9qdW5LOFBYRlBFNFh2Q3BTdk1lWXIwZ3ZOaDd2NU5XaldTdHFoZ2w0SHd1UVpOZE5pTWVCcHN1YVJMY2MteGhPeWpZcWJQMDA1WlNaanNLQWd1T2o?oc=5",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5",
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeEhwV1Z5UkFrOGFPWWRlNTJOVTAxYUY3ZXBvWFpmVmRZUzVzNnNXRnNzb3dRT3NQc3NnSmNieUVUX0xabVBySVpaN2NNb1RycmZQMjV6SjdqemRyUXAwd3g4NlhMbW9nV2VUVXVJNWtWa0pXMHhSRXlWUzFwM3lBSkR3?oc=5"
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5"
    ],
    "zametki": [
     {
@@ -234,6 +235,12 @@
      "zagolovok": "El Congreso aprobará la prórroga del impuesto a la banca con el apoyo de Junts - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMUVhS0JTNDJXenFfYVF6WkNYM1FBaUpZQ0lENTJPWXdKWDFhTFlVZlZiRW15aTJuOFNGcDRadDNpc0FNbWpsckRUVHNFTHRueUk1NjMtRjRPZVE4bHVzd1pQSlBDNi1MaU14by1zM2VxdDNENnQzVQ?oc=5",
      "vremya": "2026-12-22T11:47Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La abstención de Junts salvará la convalidación del decreto de permisos laborales - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
+     "vremya": "2026-12-22T12:15Z"
     },
     {
      "izd": "El País",
@@ -264,6 +271,42 @@
      "zagolovok": "Inés Granollers será la representante de ERC en la Mesa del Congreso - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5",
      "vremya": "2026-12-22T15:42Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Congreso aprueba la ampliación de los permisos por nacimiento y fallecimiento - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
+     "vremya": "2026-12-22T15:42Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Congreso convalida la subida del 3,5 % de las pensiones con el voto a favor de todos menos Vox - EFE - Agencia de noticias",
+   "izdaniy": 3,
+   "izdaniya": [
+    "EFE",
+    "El Mundo",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-22T14:06Z",
+   "poslednee": "2026-12-22T16:16Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOUdBS183S2ZtTV9aWGV5aFlDMUVyV2NvUnNCczREMUpqTTZwTkEzVUtQSDRfam1UVXlYdy1aX094aXRTVFVGeDY1dFZBUDRtbjlSZ2xzTGZBRDdhanpNeGFqWjRaZWVWUEVsa3RYWkZ3eG05RFBuaEh3Q1VKanNsOXNheHluckR5VEl4VXZJWjN4OGtwd1d1V2lSX2FobEU1NHhtYjR2THgyeUZ4TVFDSXpCM2o4WXJnVV9GSmdqV3I0aGhza0Z3MXBtQUdoaXNFWm5BVQ?oc=5",
+    "https://www.elmundo.es/espana/2026/12/22/6b2a38c5fdddffab2f8b459d.html",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeEhwV1Z5UkFrOGFPWWRlNTJOVTAxYUY3ZXBvWFpmVmRZUzVzNnNXRnNzb3dRT3NQc3NnSmNieUVUX0xabVBySVpaN2NNb1RycmZQMjV6SjdqemRyUXAwd3g4NlhMbW9nV2VUVXVJNWtWa0pXMHhSRXlWUzFwM3lBSkR3?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "La Diputación Permanente aprueba la subida de las pensiones - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOUdBS183S2ZtTV9aWGV5aFlDMUVyV2NvUnNCczREMUpqTTZwTkEzVUtQSDRfam1UVXlYdy1aX094aXRTVFVGeDY1dFZBUDRtbjlSZ2xzTGZBRDdhanpNeGFqWjRaZWVWUEVsa3RYWkZ3eG05RFBuaEh3Q1VKanNsOXNheHluckR5VEl4VXZJWjN4OGtwd1d1V2lSX2FobEU1NHhtYjR2THgyeUZ4TVFDSXpCM2o4WXJnVV9GSmdqV3I0aGhza0Z3MXBtQUdoaXNFWm5BVQ?oc=5",
+     "vremya": "2026-12-22T14:06Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La Diputación Permanente convalida la subida de las pensiones con apoyo del PP en una sesión de ajuste de cuentas entre vencedores y vencidos",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a38c5fdddffab2f8b459d.html",
+     "vremya": "2026-12-22T14:10Z"
     },
     {
      "izd": "EFE",
@@ -353,104 +396,6 @@
    ]
   },
   {
-   "tema": "El Congreso aprueba la ampliación de los permisos por nacimiento y fallecimiento - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "EFE"
-   ],
-   "pervoe": "2026-12-22T10:47Z",
-   "poslednee": "2026-12-22T15:42Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/abstencion-pnv-pone-peligro-decreto-que-amplia-los-permisos-laborales-por-fallecimiento-nacimiento-cuidado_7076607_0.html",
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/abstencion-pnv-pone-peligro-decreto-que-amplia-los-permisos-laborales-por-fallecimiento-nacimiento-cuidado_7076607_0.html",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La abstención del PNV pone en peligro el decreto que amplía los permisos laborales por fallecimiento, nacimiento y cuidado",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/abstencion-pnv-pone-peligro-decreto-que-amplia-los-permisos-laborales-por-fallecimiento-nacimiento-cuidado_7076607_0.html",
-     "vremya": "2026-12-22T10:47Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La abstención de Junts permitirá sacar adelante el decreto de permisos laborales por fallecimiento, nacimiento y cuidado",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/abstencion-pnv-pone-peligro-decreto-que-amplia-los-permisos-laborales-por-fallecimiento-nacimiento-cuidado_7076607_0.html",
-     "vremya": "2026-12-22T10:47Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La abstención de Junts salvará la convalidación del decreto de permisos laborales - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
-     "vremya": "2026-12-22T12:15Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Congreso aprueba la ampliación de los permisos por nacimiento y fallecimiento - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
-     "vremya": "2026-12-22T15:42Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno en funciones concede a Marlaska la máxima distinción de Justicia",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El Mundo",
-    "El País"
-   ],
-   "pervoe": "2026-12-22T10:54Z",
-   "poslednee": "2026-12-22T14:23Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/22/6b2a5179e9cf4a78298b4571.html",
-    "https://elpais.com/espana/2026-12-22/el-gobierno-en-funciones-concede-a-marlaska-la-maxima-distincion-de-justicia.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Gobierno concede la máxima distinción jurídica a Marlaska... por sus años en el CGPJ, donde entró a propuesta del PP",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a5179e9cf4a78298b4571.html",
-     "vremya": "2026-12-22T10:54Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El Gobierno en funciones concede a Marlaska la máxima distinción de Justicia",
-     "ssylka": "https://elpais.com/espana/2026-12-22/el-gobierno-en-funciones-concede-a-marlaska-la-maxima-distincion-de-justicia.html",
-     "vremya": "2026-12-22T14:23Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Diputación Permanente convalida la subida de las pensiones con apoyo del PP en una sesión de ajuste de cuentas entre vencedores y vencidos",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El Mundo",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-22T14:06Z",
-   "poslednee": "2026-12-22T14:10Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOUdBS183S2ZtTV9aWGV5aFlDMUVyV2NvUnNCczREMUpqTTZwTkEzVUtQSDRfam1UVXlYdy1aX094aXRTVFVGeDY1dFZBUDRtbjlSZ2xzTGZBRDdhanpNeGFqWjRaZWVWUEVsa3RYWkZ3eG05RFBuaEh3Q1VKanNsOXNheHluckR5VEl4VXZJWjN4OGtwd1d1V2lSX2FobEU1NHhtYjR2THgyeUZ4TVFDSXpCM2o4WXJnVV9GSmdqV3I0aGhza0Z3MXBtQUdoaXNFWm5BVQ?oc=5",
-    "https://www.elmundo.es/espana/2026/12/22/6b2a38c5fdddffab2f8b459d.html"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "La Diputación Permanente aprueba la subida de las pensiones - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOUdBS183S2ZtTV9aWGV5aFlDMUVyV2NvUnNCczREMUpqTTZwTkEzVUtQSDRfam1UVXlYdy1aX094aXRTVFVGeDY1dFZBUDRtbjlSZ2xzTGZBRDdhanpNeGFqWjRaZWVWUEVsa3RYWkZ3eG05RFBuaEh3Q1VKanNsOXNheHluckR5VEl4VXZJWjN4OGtwd1d1V2lSX2FobEU1NHhtYjR2THgyeUZ4TVFDSXpCM2o4WXJnVV9GSmdqV3I0aGhza0Z3MXBtQUdoaXNFWm5BVQ?oc=5",
-     "vremya": "2026-12-22T14:06Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La Diputación Permanente convalida la subida de las pensiones con apoyo del PP en una sesión de ajuste de cuentas entre vencedores y vencidos",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a38c5fdddffab2f8b459d.html",
-     "vremya": "2026-12-22T14:10Z"
-    }
-   ]
-  },
-  {
    "tema": "El PNV y Coalición Canaria tendrán grupo propio en el Congreso de los Diputados con Maribel Vaquero de portavoz - RTVE.es",
    "izdaniy": 2,
    "izdaniya": [
@@ -475,34 +420,6 @@
      "zagolovok": "El PNV y Coalición Canaria tendrán grupo propio en el Congreso de los Diputados con Maribel Vaquero de portavoz - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlBXbjlQXzJCMkFyMnpvX1V6REw5RG53RzhIZENRSlB2TWJsM0FtZ0VKU3RTVS01b3EyeWw2WURCc3J6dnF5aFRDWUUxcFdPd05IYS1zUDBTRzB1SlVNbDBqRUlsSlJ5Yy13VDY2Y2xpOXQwYWd0RGxwQUdZaUkxTlN5QzY5SjNGYUNzdWZQY1BMNTlWTHF5WjZPaEtlU1p4U0RJaUxJOWNhbTc4WG5hdEoxN2FuV3hoN1pXcTZn?oc=5",
      "vremya": "2026-12-22T12:57Z"
-    }
-   ]
-  },
-  {
-   "tema": "\"La IA no te puede ayudar a ganar la Lotería de Navidad\" - RTVE.es",
-   "izdaniy": 2,
-   "izdaniya": [
-    "Expansión",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-22T10:53Z",
-   "poslednee": "2026-12-22T12:23Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2026/12/22/toca-gordo-loteria-navidad-perder-pension-ingreso-minimo-vital.html",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkQ2NGJ3NXdZb0Zfam1GY3FueFR4ZGpUZlF2akdRUjV4ZndablBxd2ZsbTh6UjFjOFhOTUx0RG1Oc2VjTlZhd1ZGVjFuN29IaGh0dktaaGRzUXVXQlZHUUpkX19YN3N4TU9LTXhMMEYxeGdxeUMyMnBob0tHVk5IWkEzQlU4R1d3RVV2X2dhRE1pYlhldTA4Sk50Q0REY3R4YU5xN2xFVXhXN0txNTV2Wi1UWkQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "Si toca el Gordo de la Lotería de Navidad, ¿puede perder la pensión o el Ingreso Mínimo Vital?",
-     "ssylka": "https://www.expansion.com/economia/2026/12/22/toca-gordo-loteria-navidad-perder-pension-ingreso-minimo-vital.html",
-     "vremya": "2026-12-22T10:53Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "\"La IA no te puede ayudar a ganar la Lotería de Navidad\" - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkQ2NGJ3NXdZb0Zfam1GY3FueFR4ZGpUZlF2akdRUjV4ZndablBxd2ZsbTh6UjFjOFhOTUx0RG1Oc2VjTlZhd1ZGVjFuN29IaGh0dktaaGRzUXVXQlZHUUpkX19YN3N4TU9LTXhMMEYxeGdxeUMyMnBob0tHVk5IWkEzQlU4R1d3RVV2X2dhRE1pYlhldTA4Sk50Q0REY3R4YU5xN2xFVXhXN0txNTV2Wi1UWkQ?oc=5",
-     "vremya": "2026-12-22T12:23Z"
     }
    ]
   },
@@ -535,7 +452,27 @@
    ]
   },
   {
-   "tema": "Una jueza pregunta a la Fiscalía si debe investigar a Bono por irregularidades en contratos de renovables",
+   "tema": "Ciberataques: la Agencia de Protección de Datos alerta de una ola de fraudes y pide extremar las precauciones - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-22T16:07Z",
+   "poslednee": "2026-12-22T16:07Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQanVhWmMzTVNNbzFxRDF0ZVRuZDlSazZobDNSMWc4NDdXMGxjOTJ6NUxYQnc0aHk3eHRDZW5fbGZCRmw5Q1hWb3E4MUFNS3V4RWRjMFJqRlZhY29BTkU1MmotTTNaZWQzbWtXR25jai1tR1A5VWQxZ09JdlpENkNLVmJORnRZZFZNUWtPbHZGUmpvSVlIbDFRdkpXeUhUcnFLNVd4dzhNTUxrcjFZZlRNSlJCNmhCcG5tTkhWRVVzVXVyMDcyeTVBbmRVai04WGtKZGFKc3NLalM?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Ciberataques: la Agencia de Protección de Datos alerta de una ola de fraudes y pide extremar las precauciones - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQanVhWmMzTVNNbzFxRDF0ZVRuZDlSazZobDNSMWc4NDdXMGxjOTJ6NUxYQnc0aHk3eHRDZW5fbGZCRmw5Q1hWb3E4MUFNS3V4RWRjMFJqRlZhY29BTkU1MmotTTNaZWQzbWtXR25jai1tR1A5VWQxZ09JdlpENkNLVmJORnRZZFZNUWtPbHZGUmpvSVlIbDFRdkpXeUhUcnFLNVd4dzhNTUxrcjFZZlRNSlJCNmhCcG5tTkhWRVVzVXVyMDcyeTVBbmRVai04WGtKZGFKc3NLalM?oc=5",
+     "vremya": "2026-12-22T16:07Z"
+    }
+   ]
+  },
+  {
+   "tema": "Una jueza de Madrid pregunta a la Fiscalía si debe investigar a Bono por irregularidades en contratos de renovables",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -543,12 +480,19 @@
    "pervoe": "2026-12-22T16:03Z",
    "poslednee": "2026-12-22T16:03Z",
    "ssylki": [
+    "https://www.20minutos.es/nacional/una-jueza-madrid-pregunta-fiscalia-si-debe-investigar-bono-por-irregularidades-contratos-renovables_7076828_0.html",
     "https://www.20minutos.es/nacional/una-jueza-madrid-pregunta-fiscalia-si-debe-investigar-bono-por-irregularidades-contratos-renovables_7076828_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "Una jueza pregunta a la Fiscalía si debe investigar a Bono por irregularidades en contratos de renovables",
+     "ssylka": "https://www.20minutos.es/nacional/una-jueza-madrid-pregunta-fiscalia-si-debe-investigar-bono-por-irregularidades-contratos-renovables_7076828_0.html",
+     "vremya": "2026-12-22T16:03Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Una jueza de Madrid pregunta a la Fiscalía si debe investigar a Bono por irregularidades en contratos de renovables",
      "ssylka": "https://www.20minutos.es/nacional/una-jueza-madrid-pregunta-fiscalia-si-debe-investigar-bono-por-irregularidades-contratos-renovables_7076828_0.html",
      "vremya": "2026-12-22T16:03Z"
     }
@@ -611,6 +555,26 @@
      "zagolovok": "El último pelotazo de Donald Trump: compra la sede de la Cruz Roja al Gobierno que preside para su fundación personal",
      "ssylka": "https://elpais.com/us/2026-12-22/el-ultimo-pelotazo-de-donald-trump-compra-la-sede-de-la-cruz-roja-al-gobierno-que-preside-para-su-fundacion-personal.html",
      "vremya": "2026-12-22T14:29Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno en funciones concede a Marlaska la máxima distinción de Justicia",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-22T14:23Z",
+   "poslednee": "2026-12-22T14:23Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-22/el-gobierno-en-funciones-concede-a-marlaska-la-maxima-distincion-de-justicia.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Gobierno en funciones concede a Marlaska la máxima distinción de Justicia",
+     "ssylka": "https://elpais.com/espana/2026-12-22/el-gobierno-en-funciones-concede-a-marlaska-la-maxima-distincion-de-justicia.html",
+     "vremya": "2026-12-22T14:23Z"
     }
    ]
   },
@@ -742,6 +706,26 @@
    ]
   },
   {
+   "tema": "\"La IA no te puede ayudar a ganar la Lotería de Navidad\" - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-22T12:23Z",
+   "poslednee": "2026-12-22T12:23Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkQ2NGJ3NXdZb0Zfam1GY3FueFR4ZGpUZlF2akdRUjV4ZndablBxd2ZsbTh6UjFjOFhOTUx0RG1Oc2VjTlZhd1ZGVjFuN29IaGh0dktaaGRzUXVXQlZHUUpkX19YN3N4TU9LTXhMMEYxeGdxeUMyMnBob0tHVk5IWkEzQlU4R1d3RVV2X2dhRE1pYlhldTA4Sk50Q0REY3R4YU5xN2xFVXhXN0txNTV2Wi1UWkQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "\"La IA no te puede ayudar a ganar la Lotería de Navidad\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkQ2NGJ3NXdZb0Zfam1GY3FueFR4ZGpUZlF2akdRUjV4ZndablBxd2ZsbTh6UjFjOFhOTUx0RG1Oc2VjTlZhd1ZGVjFuN29IaGh0dktaaGRzUXVXQlZHUUpkX19YN3N4TU9LTXhMMEYxeGdxeUMyMnBob0tHVk5IWkEzQlU4R1d3RVV2X2dhRE1pYlhldTA4Sk50Q0REY3R4YU5xN2xFVXhXN0txNTV2Wi1UWkQ?oc=5",
+     "vremya": "2026-12-22T12:23Z"
+    }
+   ]
+  },
+  {
    "tema": "Un estanco de una localidad afectada por la DANA reparte un quinto premio en la Lotería: \"Qué emoción traer alegría al pueblo\"",
    "izdaniy": 1,
    "izdaniya": [
@@ -838,66 +822,6 @@
      "zagolovok": "El PP acusa a la izquierda de “dos años de odio” contra Mazón y niega que sea equiparable con sus críticas a Sánchez",
      "ssylka": "https://www.europapress.es/comunitat-valenciana/noticia-pp-acusa-izquierda-dos-anos-odio-contra-mazon-niega-sea-equiparable-criticas-sanchez-20261222120907.html",
      "vremya": "2026-12-22T11:09Z"
-    }
-   ]
-  },
-  {
-   "tema": "Aagesen da un paso más en la planificación por cuencas separadas de ríos que rechaza el PP a pocas semanas de dejar el Gobierno",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-22T10:56Z",
-   "poslednee": "2026-12-22T10:56Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/aagesen-da-un-paso-mas-planificacion-por-cuencas-separadas-rios-que-rechaza-pp-pocas-semanas-dejar-gobierno_7076582_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Aagesen da un paso más en la planificación por cuencas separadas de ríos que rechaza el PP a pocas semanas de dejar el Gobierno",
-     "ssylka": "https://www.20minutos.es/nacional/aagesen-da-un-paso-mas-planificacion-por-cuencas-separadas-rios-que-rechaza-pp-pocas-semanas-dejar-gobierno_7076582_0.html",
-     "vremya": "2026-12-22T10:56Z"
-    }
-   ]
-  },
-  {
-   "tema": "Almeida aprueba sus últimos presupuestos antes de las elecciones de 2027",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-22T10:55Z",
-   "poslednee": "2026-12-22T10:55Z",
-   "ssylki": [
-    "https://elpais.com/espana/madrid/2026-12-22/almeida-aprueba-sus-ultimos-presupuestos-antes-de-las-elecciones-de-2027.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Almeida aprueba sus últimos presupuestos antes de las elecciones de 2027",
-     "ssylka": "https://elpais.com/espana/madrid/2026-12-22/almeida-aprueba-sus-ultimos-presupuestos-antes-de-las-elecciones-de-2027.html",
-     "vremya": "2026-12-22T10:55Z"
-    }
-   ]
-  },
-  {
-   "tema": "Largas colas en la segunda jornada de huelga en El Prat: “He venido con más de cinco horas de antelación”",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-22T10:48Z",
-   "poslednee": "2026-12-22T10:48Z",
-   "ssylki": [
-    "https://elpais.com/espana/catalunya/2026-12-22/largas-colas-en-la-segunda-jornada-de-huelga-en-el-prat-he-venido-con-mas-de-cinco-horas-de-antelacion.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Largas colas en la segunda jornada de huelga en El Prat: “He venido con más de cinco horas de antelación”",
-     "ssylka": "https://elpais.com/espana/catalunya/2026-12-22/largas-colas-en-la-segunda-jornada-de-huelga-en-el-prat-he-venido-con-mas-de-cinco-horas-de-antelacion.html",
-     "vremya": "2026-12-22T10:48Z"
     }
    ]
   }
