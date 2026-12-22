@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-22T20:47Z",
+ "obnovleno": "2026-12-22T21:07Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 1 подходящих из 10 свежих",
-  "RTVE: 1 подходящих из 71 свежих",
-  "El País: 0 подходящих из 6 свежих",
-  "El Mundo: 2 подходящих из 5 свежих",
-  "20minutos: 3 подходящих из 16 свежих",
+  "RTVE: 0 подходящих из 78 свежих",
+  "El País: 0 подходящих из 7 свежих",
+  "El Mundo: 0 подходящих из 1 свежих",
+  "20minutos: 2 подходящих из 10 свежих",
   "Europa Press: 1 подходящих из 2 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
@@ -103,7 +103,7 @@
    ]
   },
   {
-   "tema": "El Gobierno enviará más información a PP y Vox tras conversar sobre Gibraltar, el Sáhara y Marco Financiero Plurianual",
+   "tema": "El Gobierno enviará información a PP y Vox tras conversar sobre Gibraltar, el Sáhara y Marco Financiero Plurianual",
    "izdaniy": 3,
    "izdaniya": [
     "20minutos",
@@ -116,6 +116,7 @@
     "https://www.20minutos.es/nacional/gobierno-pp-vox-retoman-este-martes-traspaso-poderes-entre-reproches-cruzados-acusaciones-obstruccion_7076866_0.html",
     "https://www.20minutos.es/nacional/gobierno-pp-vox-retoman-este-martes-traspaso-poderes-entre-reproches-cruzados-acusaciones-obstruccion_7076866_0.html",
     "https://www.expansion.com/economia/politica/2026/12/22/pp-pide-gobierno-informacion-sobre-cuentas-acuerdo-gibraltar-sahara-traspaso-poderes.html",
+    "https://www.europapress.es/nacional/noticia-gobierno-enviara-mas-informacion-pp-vox-conversar-gibraltar-sahara-marco-financiero-plurianual-20261222211147.html",
     "https://www.europapress.es/nacional/noticia-gobierno-enviara-mas-informacion-pp-vox-conversar-gibraltar-sahara-marco-financiero-plurianual-20261222211147.html"
    ],
    "zametki": [
@@ -140,6 +141,12 @@
     {
      "izd": "Europa Press",
      "zagolovok": "El Gobierno enviará más información a PP y Vox tras conversar sobre Gibraltar, el Sáhara y Marco Financiero Plurianual",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-enviara-mas-informacion-pp-vox-conversar-gibraltar-sahara-marco-financiero-plurianual-20261222211147.html",
+     "vremya": "2026-12-22T20:11Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno enviará información a PP y Vox tras conversar sobre Gibraltar, el Sáhara y Marco Financiero Plurianual",
      "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-enviara-mas-informacion-pp-vox-conversar-gibraltar-sahara-marco-financiero-plurianual-20261222211147.html",
      "vremya": "2026-12-22T20:11Z"
     }
@@ -431,46 +438,6 @@
      "zagolovok": "El Gobierno en funciones se vuelve a reunir con PP y Vox - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR1NMeTdFOUhyRGktc0ZMTmFIbVdoM29qb2MxRkpvWEZtMERKV1BvaDZISU1KVURfMVprOEdLdWN3SkxYRkhmeF82VjNKbmw0VVlmY09lRk5LZGlxRmxFMDZleTUzVXFaSkxVWFB5RkRSZWtmVzlhaWxvZFRBSkgzZkt4cUhoUDQ3ZWRESTdiNm54YklTRGtXYnVlSV9HZndZcXFJVVlVcS1EWGIzcXdOOWl2c1ZnSnJQLVR4eGt1Zw?oc=5",
      "vremya": "2026-12-22T15:20Z"
-    }
-   ]
-  },
-  {
-   "tema": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-22T15:04Z",
-   "poslednee": "2026-12-22T15:04Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnVhT1c1SWxHckUwTlliS1VKbmF3dnZMRjhaREYwWldmRzkyclZnTU9zczR1dFFRSXV3NFVMY0ZCX09KV1Y3OS1paUNHZ1hNZzl4ZExrUURfUWhIbmxETmhHRHcwTFdvM2p6UHNKcUM0Z0xGWmJmbXBTYmJQM2VTODVDZk54dGFWYUZYY0MyMjF4NVhtZ2QzMkJ2a0dSZEtxMmZpN1pTaExZNDdzSEYwMDNaMDhTU2htYzBGcWhhN0F2QVZ4?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnVhT1c1SWxHckUwTlliS1VKbmF3dnZMRjhaREYwWldmRzkyclZnTU9zczR1dFFRSXV3NFVMY0ZCX09KV1Y3OS1paUNHZ1hNZzl4ZExrUURfUWhIbmxETmhHRHcwTFdvM2p6UHNKcUM0Z0xGWmJmbXBTYmJQM2VTODVDZk54dGFWYUZYY0MyMjF4NVhtZ2QzMkJ2a0dSZEtxMmZpN1pTaExZNDdzSEYwMDNaMDhTU2htYzBGcWhhN0F2QVZ4?oc=5",
-     "vremya": "2026-12-22T15:04Z"
-    }
-   ]
-  },
-  {
-   "tema": "Raj Patel, experto en el sistema alimentario global: “Las etiquetas de comercio justo ayudan sobre todo al sentimiento de culpa de los consumidores”",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-22T15:00Z",
-   "poslednee": "2026-12-22T15:00Z",
-   "ssylki": [
-    "https://elpais.com/planeta-futuro/2026-12-22/raj-patel-experto-en-el-sistema-alimentario-global-las-etiquetas-de-comercio-justo-ayudan-sobre-todo-al-sentimiento-de-culpa-de-los-consumidores.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Raj Patel, experto en el sistema alimentario global: “Las etiquetas de comercio justo ayudan sobre todo al sentimiento de culpa de los consumidores”",
-     "ssylka": "https://elpais.com/planeta-futuro/2026-12-22/raj-patel-experto-en-el-sistema-alimentario-global-las-etiquetas-de-comercio-justo-ayudan-sobre-todo-al-sentimiento-de-culpa-de-los-consumidores.html",
-     "vremya": "2026-12-22T15:00Z"
     }
    ]
   }
