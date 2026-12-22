@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-22T09:35Z",
+ "obnovleno": "2026-12-22T09:55Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 19 свежих",
+  "EFE: 6 подходящих из 23 свежих",
   "RTVE: 1 подходящих из 100 свежих",
   "El País: 3 подходящих из 9 свежих",
-  "El Mundo: 4 подходящих из 10 свежих",
-  "20minutos: 3 подходящих из 39 свежих",
+  "El Mundo: 4 подходящих из 8 свежих",
+  "20minutos: 3 подходящих из 49 свежих",
   "Europa Press: 0 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Última hora de la actualidad política, en directo | PNV y Junts apoyarán el impuesto a la banca y se abstendrán en la ampliación de permisos",
+   "tema": "Última hora de la actualidad política, en directo | El Gobierno se asegura la aprobación de los decretos que somete hoy a votación en la Diputación Permanente",
    "izdaniy": 4,
    "izdaniya": [
     "20minutos",
@@ -21,12 +21,13 @@
     "RTVE"
    ],
    "pervoe": "2026-12-22T09:07Z",
-   "poslednee": "2026-12-22T09:35Z",
+   "poslednee": "2026-12-22T09:50Z",
    "ssylki": [
     "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSDBxMGZ1LTc2SEdDaUlYRDRlWk9ZMmdhN0VGU2hrQWhIb09MaGZ0RlY4b01uMGI3eGxDenc2cko1a1ZkNTJaaVo4WnpIdDRZX0dERlp2a1ZuNGNWRnBfS3dpZUZKUklfZUN6X1dGalZzZnRDSUtqUHRpOWp2SjNJRWoxbjc4M2J3LWJuc3JpNlZqVkMxOXQ2NnBsUXFuODgxSE5PaUg2cUdnZVdBSmNBNG1RcnhHRVloalJsYTdKS2tzT0FCUHc?oc=5",
     "https://www.20minutos.es/nacional/adelante-andalucia-bng-constituyen-un-grupo-parlamentario-conjunto-congreso_7076546_0.html",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLTRtX2hXUGM1a3poUURxajRadFp3aGJka2lEdnVSOVFQcno1TjFxOUpaN3Q1aE5RQWhyWVBQTk82LXo0OXBkbXBUTHUzX2pibzRRUEtwckMwcjNBeHliY1dnYy1TNjkxbHAzWGxUZkVTVTFTMHEzSE1XTHVkMmxnX0pUVDdELXU0X2lXdjl5MA?oc=5",
+    "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html"
    ],
    "zametki": [
@@ -59,6 +60,12 @@
      "zagolovok": "Última hora de la actualidad política, en directo | PNV y Junts apoyarán el impuesto a la banca y se abstendrán en la ampliación de permisos",
      "ssylka": "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
      "vremya": "2026-12-22T09:35Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | El Gobierno se asegura la aprobación de los decretos que somete hoy a votación en la Diputación Permanente",
+     "ssylka": "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-22T09:50Z"
     }
    ]
   },
@@ -207,6 +214,53 @@
      "zagolovok": "El temporal de nieve afecta a 21 carreteras, cuatro de ellas con tramos cortados - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52NEZ0S2hkMTdmMnFKZFlkbTVWb3owVnB5ZVBCVkRqMTVGaUlnRlN2VlRrT2pSQ1dkaWM0X2RPUjRxUXdaS01mcnI2eXpjZXB5ckZPWFNRUFdLRnVvZkE5YkJrUElwRGJIQWlWM0dzWHlEOFlweHpFcTE1MC0?oc=5",
      "vremya": "2026-12-22T07:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "Rufián destaca como un «acto de madurez» la entrada de ERC en la Mesa del Congreso - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-22T07:27Z",
+   "poslednee": "2026-12-22T09:47Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeEhwV1Z5UkFrOGFPWWRlNTJOVTAxYUY3ZXBvWFpmVmRZUzVzNnNXRnNzb3dRT3NQc3NnSmNieUVUX0xabVBySVpaN2NNb1RycmZQMjV6SjdqemRyUXAwd3g4NlhMbW9nV2VUVXVJNWtWa0pXMHhSRXlWUzFwM3lBSkR3?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La actual Diputación Permanente del Congreso se despedirá votando el alza de las pensiones - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeEhwV1Z5UkFrOGFPWWRlNTJOVTAxYUY3ZXBvWFpmVmRZUzVzNnNXRnNzb3dRT3NQc3NnSmNieUVUX0xabVBySVpaN2NNb1RycmZQMjV6SjdqemRyUXAwd3g4NlhMbW9nV2VUVXVJNWtWa0pXMHhSRXlWUzFwM3lBSkR3?oc=5",
+     "vremya": "2026-12-22T07:27Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Rufián destaca como un «acto de madurez» la entrada de ERC en la Mesa del Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5",
+     "vremya": "2026-12-22T09:47Z"
+    }
+   ]
+  },
+  {
+   "tema": "La huelga de vigilantes sigue provocando colas en los controles del aeropuerto de El Prat - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-22T09:44Z",
+   "poslednee": "2026-12-22T09:44Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbXJfaXlkYWRTMWpYSE1wbjZTXzVuVlJod21LbnFLVUd5dDdWUFljdTAxN2pKajlOeUdjazdjUU9JUG04dGJJV05HdEVTV2kwWTBITW1MeWx0eE9LM0ZNUGN6ZmVMNFVDOUtMWHc5RUdHemJlT3pSQjRZc0J6bFk2NENWeDNyems2OGRYUlFXNk5rYjlDSlo1aTd3cnZqTy1OczlWRFFIanN3VzdJNlpsdDlCUTU1NWJMbjRsdFdTWDRYdw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La huelga de vigilantes sigue provocando colas en los controles del aeropuerto de El Prat - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbXJfaXlkYWRTMWpYSE1wbjZTXzVuVlJod21LbnFLVUd5dDdWUFljdTAxN2pKajlOeUdjazdjUU9JUG04dGJJV05HdEVTV2kwWTBITW1MeWx0eE9LM0ZNUGN6ZmVMNFVDOUtMWHc5RUdHemJlT3pSQjRZc0J6bFk2NENWeDNyems2OGRYUlFXNk5rYjlDSlo1aTd3cnZqTy1OczlWRFFIanN3VzdJNlpsdDlCUTU1NWJMbjRsdFdTWDRYdw?oc=5",
+     "vremya": "2026-12-22T09:44Z"
     }
    ]
   },
@@ -368,26 +422,6 @@
      "zagolovok": "La Seguridad Social paga una pensión a la hija soltera que convivió con su padre y lo cuidó hasta su muerte: así es la pensión en favor de familiares",
      "ssylka": "https://www.expansion.com/economia/2026/12/22/seguridad-social-paga-pension-hija-soltera-convivio-padre-cuido-muerte-asi-pension-favor-familiares.html",
      "vremya": "2026-12-22T07:28Z"
-    }
-   ]
-  },
-  {
-   "tema": "La actual Diputación Permanente del Congreso se despedirá votando el alza de las pensiones - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-22T07:27Z",
-   "poslednee": "2026-12-22T07:27Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeEhwV1Z5UkFrOGFPWWRlNTJOVTAxYUY3ZXBvWFpmVmRZUzVzNnNXRnNzb3dRT3NQc3NnSmNieUVUX0xabVBySVpaN2NNb1RycmZQMjV6SjdqemRyUXAwd3g4NlhMbW9nV2VUVXVJNWtWa0pXMHhSRXlWUzFwM3lBSkR3?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La actual Diputación Permanente del Congreso se despedirá votando el alza de las pensiones - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeEhwV1Z5UkFrOGFPWWRlNTJOVTAxYUY3ZXBvWFpmVmRZUzVzNnNXRnNzb3dRT3NQc3NnSmNieUVUX0xabVBySVpaN2NNb1RycmZQMjV6SjdqemRyUXAwd3g4NlhMbW9nV2VUVXVJNWtWa0pXMHhSRXlWUzFwM3lBSkR3?oc=5",
-     "vremya": "2026-12-22T07:27Z"
     }
    ]
   },
