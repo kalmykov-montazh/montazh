@@ -238,6 +238,27 @@ def load_img(p):
     im = cv2.imread(p); return cover(im)
 
 import kartochki
+def huk_karta(im, lines):  # ХУК БЕЗ ЛИЦА: крупная чёрно-золотая карточка, фото сверху, под ним большой заголовок (Евгений 22.12.2026 23:59: «вот такую большую будем вставлять»). Рекламной кнопки в хуке нет
+    P = Image.fromarray(cv2.cvtColor(im, cv2.COLOR_BGR2RGB)); lines = [l for l in lines if l.strip()]
+    def kr(w, h):
+        z = max(w / P.width, h / P.height); q = P.resize((int(np.ceil(P.width * z)), int(np.ceil(P.height * z))), Image.LANCZOS); x, y = (q.width - w) // 2, int((q.height - h) * 0.42); return q.crop((x, y, x + w, y + h))
+    bg = Image.eval(kr(W, H).filter(ImageFilter.GaussianBlur(24)), lambda v: int(v * 0.5)).convert('RGBA'); X, Y, w, h, ph = 35, 150, 1010, 1190, 690
+    sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle((X + 4, Y + 16, X + w - 4, Y + h + 20), 50, fill=(0, 0, 0, 170)); bg.alpha_composite(sh.filter(ImageFilter.GaussianBlur(20)))
+    c = Image.new('RGBA', (w * 2, h * 2), (0, 0, 0, 0)); ImageDraw.Draw(c).rounded_rectangle((3, 3, w * 2 - 4, h * 2 - 4), 100, fill=(0, 0, 0, 255), outline=(203, 158, 60, 255), width=11); c = c.resize((w, h), Image.LANCZOS)
+    m = Image.new('L', ((w - 76) * 2, ph * 2), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, (w - 76) * 2 - 1, ph * 2 - 1), 76, fill=255); c.paste(kr(w - 76, ph), (38, 38), m.resize((w - 76, ph), Image.LANCZOS))
+    ImageDraw.Draw(c).rounded_rectangle((38, 38, w - 39, 37 + ph), 38, outline=(222, 196, 150, 255), width=3)
+    d = ImageDraw.Draw(c); room = h - ph - 38 - 50; s0 = 104
+    while True:
+        F_ = [ImageFont.truetype(kartochki.M9, s0 if i == 0 else int(s0 * 0.84)) for i in range(len(lines))]; hs = [f.size * 1.16 for f in F_]
+        if max(d.textlength(l, font=f) for l, f in zip(lines, F_)) <= w - 90 and sum(hs) <= room: break
+        s0 -= 2
+    y = 38 + ph + 22 + (room - sum(hs)) / 2; cif = any(re.search(r'\d', l) for l in lines)
+    for i, (l, f) in enumerate(zip(lines, F_)):
+        ws = l.split(' '); x = (w - d.textlength(l, font=f)) / 2
+        for q in ws:
+            zh = bool(re.search(r'\d', q)) or '€' in q or (not cif and i == len(lines) - 1); d.text((x, y + hs[i] / 2), q, font=f, fill=(255, 210, 25, 255) if zh else (255, 255, 255, 255), anchor='lm'); x += d.textlength(q + ' ', font=f)
+        y += hs[i]
+    bg.alpha_composite(c, (X, Y)); print('хук: крупная карточка'); return cv2.cvtColor(np.array(bg.convert('RGB')), cv2.COLOR_RGB2BGR)
 SKR_NIZ = [365]  # до какой высоты можно ставить карточку над головой, считает main по лицу
 def skrin_kadr(k, p):  # скрин сайта во весь кадр: песочный фон, тень, медленное приближение, золотая рамка на нужной строке (22.12.2026)
     q = k[4:].split('|'); key = ('skr', q[0], k)
@@ -430,17 +451,11 @@ def main():
             # хук: картинки на весь экран
             cur = [x for x in CFG["hook_imgs"] if x[0] <= t < x[1] + 0.001] or [CFG["hook_imgs"][-1]]
             a_, b_, k = cur[0]
-            if ('hk', k) not in sub_cache:
-                bgi = cover(imgs_raw[k]); bh, bw = bgi.shape[:2]; bgi = bgi[(bh - H) // 2:(bh - H) // 2 + H, (bw - W) // 2:(bw - W) // 2 + W]
-                bgi = (cv2.GaussianBlur(bgi, (0, 0), 25).astype(np.float32) * 0.55).astype(np.uint8)
-                ih_, iw_ = imgs_raw[k].shape[:2]; cw_ = int(min(960, 820 * iw_ / ih_)); pc = photo_card(imgs_raw[k], cw_, 0, border=8); L_ = rgba_from_pil(pc)
-                f0 = bgi.copy(); blit(f0, L_, (W - pc.width) // 2, 560 + max(0, (900 - pc.height) // 2)); sub_cache[('hk', k)] = f0
+            if ('hk', k) not in sub_cache: sub_cache[('hk', k)] = huk_karta(imgs_raw[k], [''.join(CFG['hook_title']).strip()] + CFG['hook_sub'])
             fr = sub_cache[('hk', k)].copy()
             if t - a_ < 0.25 and CFG["hook_imgs"].index(cur[0]) > 0:
                 pk = CFG["hook_imgs"][CFG["hook_imgs"].index(cur[0]) - 1][2]
                 if ('hk', pk) in sub_cache: fr = cv2.addWeighted(sub_cache[('hk', pk)], 1 - (t - a_) / 0.25, fr, (t - a_) / 0.25, 0)
-            a_in = min(1, t / 0.35)
-            blit(fr, hook_title, (W - hook_title[1].shape[1]) // 2, int(200 + 30 * (1 - a_in)), a_in)
         else:
             fr = last_body.copy() if last_body is not None else np.zeros((H, W, 3), np.uint8)
             z_k = kadr_z(t) if KADR else 1.0
