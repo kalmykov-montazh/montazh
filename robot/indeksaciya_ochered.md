@@ -164,3 +164,5 @@
 2026-12-22 | https://kalmykovgroup.com/polezno/ua/ispaniya-za-10-dney-marshrut | 
 2026-12-22 | https://kalmykovgroup.com/en/guides/spain-itinerary-10-days | 
 2026-12-22 | https://kalmykovgroup.com/es/guias/espana-en-10-dias-ruta-en-tren | 
+2026-12-22 | https://obmen-gagarina.site/korysne/poyizdka-do-krakova-z-kharkova | 
+2026-12-22 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-krakova-z-kharkova | 
