@@ -253,7 +253,10 @@ def skrin_kadr(k, p):  # скрин сайта во весь кадр: песо�
             sh = np.zeros((H, W), np.uint8); cv2.rectangle(sh, (x + 6, y + 18), (x + w - 6, y + h + 18), 255, -1); sh = cv2.GaussianBlur(sh, (0, 0), 22)
             bg = (bg * (1 - 0.32 * (sh[:, :, None] / 255))).astype(np.uint8)
             m = Image.new('L', (w, h), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, w - 1, h - 1), 26, fill=255); m = np.array(m)[:, :, None] / 255
-            bg[y:y + h, x:x + w] = (bg[y:y + h, x:x + w] * (1 - m) + im * m).astype(np.uint8); skrin_kadr.C[key] = bg
+            bg[y:y + h, x:x + w] = (bg[y:y + h, x:x + w] * (1 - m) + im * m).astype(np.uint8)
+            if len(q) > 2 and q[2]:  # мелкая подпись под скрином: «цены на 22.12.2026»
+                pb = Image.fromarray(cv2.cvtColor(bg, cv2.COLOR_BGR2RGB)); ImageDraw.Draw(pb).text((W / 2, y + h + 46), q[2], font=ImageFont.truetype(kartochki.M8, 32), fill=(120, 108, 90), anchor='mm'); bg = cv2.cvtColor(np.array(pb), cv2.COLOR_RGB2BGR)
+            skrin_kadr.C[key] = bg
     if isinstance(skrin_kadr.C[key], tuple): return skrin_kadr.C[key]
     s = 1.0 + 0.035 * p
     return cv2.warpAffine(skrin_kadr.C[key], cv2.getRotationMatrix2D((W / 2, 730), 0, s), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
