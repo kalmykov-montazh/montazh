@@ -12,9 +12,11 @@
 import datetime
 import importlib.util
 import json
+import os
 import re
 import subprocess
 import sys
+import urllib.error
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -28,6 +30,10 @@ OCHERED = ROOT / "robot" / "indeksaciya_ochered.md"
 DRY = "--dry" in sys.argv
 nr.METKA = "korysne" + ("-dry" if DRY else "")  # учёт расхода API
 NOW = nr.NOW
+# 22.12.2026, проба новой модели (решение Евгения): только этот робот, остальные на 5.5.
+# Вернуть назад: поменять строку MODEL на "claude-opus-5-5". Сравнение расхода — robot/api_rashod.csv, метка korysne.
+MODEL = os.environ.get("KORYSNE_MODEL", "claude-opus-5-6")
+MODEL_ZAPAS = "claude-opus-5-5"  # если новая модель отклонит запрос, статья выйдет на прежней
 
 SSYLKI = """Партнёрские ссылки (только эти, только через наш адрес t.php; короткие tpk.ro не ставить никогда):
 - перелёты Aviasales: https://obmen-gagarina.site/t.php?s=aviasales&c=kqcuiFhL&erid=2VtzqvviSsy
@@ -93,7 +99,7 @@ date: {day}
 
 
 
-def s_proverkoi(system, user, proverka, tries=3, model=None, poiskov=6, max_tokens=20000):
+def s_proverkoi(system, user, proverka, tries=3, model=None, poiskov=6, max_tokens=32000):
     """Как в novosti_robot, но с большим лимитом вывода (статья UA+RU не влезает в 8000 токенов)."""
     otvet, _ = nr.claude(system, [{"role": "user", "content": user}], model=model, poiskov=poiskov,
                          search=poiskov > 0, max_tokens=max_tokens)
@@ -214,7 +220,15 @@ def main():
             "опт, злотий, як обміняти великі суми, долар старого зразка). В статье про поездку ОБЯЗАТЕЛЬНО перелёты (Aviasales) "
             "+ аренда авто (GetRentacar или Economybookings) + 1–3 сервиса по теме. Сначала найди свежие цифры поиском.\n\n"
             + FORMAT.format(day=day))
-    otvet, ok = s_proverkoi(SYSTEM, user, proverka, tries=3, model=nr.MODEL, poiskov=6)
+    model = MODEL
+    try:
+        otvet, ok = s_proverkoi(SYSTEM, user, proverka, tries=3, model=model, poiskov=6)
+    except urllib.error.HTTPError as e:
+        if model == MODEL_ZAPAS or e.code not in (400, 404):
+            raise
+        nr.log(f"::warning::{model} отклонила запрос ({e.code}), пишу на {MODEL_ZAPAS}")
+        model = MODEL_ZAPAS
+        otvet, ok = s_proverkoi(SYSTEM, user, proverka, tries=3, model=model, poiskov=6)
     slug, fajl = razobrat(otvet)
     if not ok or not fajl:
         zapisat_zhurnal(f"НЕ ВЫШЛА: проверка не пройдена за 3 попытки ({(slug or '?')})")
@@ -224,7 +238,7 @@ def main():
     head = fajl.split("\n---\n", 1)[0]
     title = re.search(r"^title:\s*(.+)$", head, re.M).group(1)
     if DRY:
-        print(fajl[:3000])
+        print(fajl)
         zapisat_zhurnal(f"проба: {slug}")
         return 0
     (SRC / f"{slug}.md").write_text(fajl, encoding="utf-8")
@@ -239,7 +253,7 @@ def main():
     nu = len((it.get("faq") or {}).get("mainEntity", [])) if isinstance(it.get("faq"), dict) else len(it.get("faq") or [])
     nru = len((it.get("faq_ru") or {}).get("mainEntity", [])) if isinstance(it.get("faq_ru"), dict) else len(it.get("faq_ru") or [])
     _, ua, ru = chasti(fajl)
-    zapisat_zhurnal(f"НОВАЯ | {title} | {slug} | UA {len(ua)} зн., RU {len(ru)} зн. | FAQ UA {nu}, RU {nru} | проверка скриптом чисто")
+    zapisat_zhurnal(f"НОВАЯ | {title} | {slug} | UA {len(ua)} зн., RU {len(ru)} зн. | FAQ UA {nu}, RU {nru} | проверка скриптом чисто | {model}")
     v_ochered([f"https://obmen-gagarina.site/korysne/{slug}", f"https://obmen-gagarina.site/ru/korysne/{slug}"])
     return 0
 
