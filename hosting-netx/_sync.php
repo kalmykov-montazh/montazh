@@ -45,6 +45,8 @@ foreach ($t['tree'] as $e) {
   if ($code != 200 || $data === null) { $err++; unset($new[$p]); continue; }
   @mkdir(dirname("$ROOT/$p"), 0755, true);
   file_put_contents("$ROOT/$p.tmp", $data); rename("$ROOT/$p.tmp", "$ROOT/$p"); $n++;
+  // 22.12.2026: каждые 40 файлов запоминаем сделанное. Время вышло — следующий запуск продолжит, а не начнёт сначала
+  if ($n % 40 == 0) { $h = $st; unset($h['etag'], $h['sait']); $h['files'] = $new + $old; $h['msg'] = date('Y-m-d H:i:s') . " в работе, файлов $n"; file_put_contents("$stFile.tmp", json_encode($h, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES)); rename("$stFile.tmp", $stFile); }
 }
 $del = 0;
 foreach ($old as $p => $s) if (!isset($new[$p]) && !preg_match($SKIP, $p) && is_file("$ROOT/$p")) { unlink("$ROOT/$p"); $del++; }

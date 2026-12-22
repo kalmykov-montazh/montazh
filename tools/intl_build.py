@@ -604,6 +604,38 @@ PIN = {
     'madrid|barajas': ('aeropuerto-de-madrid-al-centro', 'Del aeropuerto de Madrid al centro'),
     'valencia': ('aeropuerto-de-valencia-al-centro', 'Del aeropuerto de Valencia al centro')}),
 }
+# 22.12.2026 (решение Евгения): в новостях EN/ES услуга по теме стоит в начале текста, после второго абзаца.
+# Тему берём из заголовка и адреса. Трагедии пропускаем. Уже стоит карточка гайда (promo_top) — вторую рекламу не ставим
+USL = {
+ 'air': (r'flight|airport|airline|vuelo|aeropuerto|aerol[ií]nea|controlador|air traffic|\batc\b|ryanair|iberia|air europa|equipaj|baggage',
+         {'en': [('flights', 'Need a different flight? Compare airlines'), ('claim', 'Delayed or cancelled? Check if you are owed money')],
+          'es': [('flights', '¿Necesitas otro vuelo? Compara aerolíneas'), ('claim', '¿Retraso o cancelación? Mira si te deben dinero')]}),
+ 'rail': (r'train|rail|renfe|\bave\b|ouigo|iryo|\btren(es)?\b|cercan[ií]as',
+          {'en': [('trains', 'Compare other trains and buses'), ('car', 'No train? Compare rental cars')],
+           'es': [('trains', 'Compara otros trenes y autobuses'), ('car', '¿Sin tren? Compara coches de alquiler')]}),
+ 'road': (r'\bbus(es)?\b|autob[uú]s|road transport|transporte por carretera|transporte-carretera|coach',
+          {'en': [('trains', 'Compare trains and other buses'), ('car', 'Need wheels? Compare rental cars')],
+           'es': [('trains', 'Compara trenes y otros autobuses'), ('car', '¿Necesitas coche? Compara alquileres')]}),
+ 'sea': (r'ferr(y|ies)|storm|borrasca|temporal|wind|snow|nieve|weather',
+         {'en': [('ours', 'Stuck for a night? See hotel prices'), ('flights', 'Compare flights for other dates')],
+          'es': [('ours', '¿Te quedas una noche más? Mira hoteles'), ('flights', 'Compara vuelos en otras fechas')]}),
+}
+USL_NET = r'dead|killed|deaths?\b|crash|muert|fallec|v[ií]ctima|accident'
+def usluga_top(lang, a, h):
+    if a.get('kind') != 'news' or promo_top(lang, a): return h
+    key = (a['slug'].replace('-', ' ') + ' ' + a.get('title', '')).lower()
+    if re.search(USL_NET, key): return h
+    v = next((d[lang] for rx, d in USL.values() if re.search(rx, key)), None)
+    ps = [m.end() for m in re.finditer(r'</p>', h)]
+    if not v or not ps: return h
+    h2 = h.find('<h2'); i = ps[1] if len(ps) > 1 and (h2 < 0 or ps[1] < h2) else ps[0]
+    P = partners(lang)
+    kn = ''.join(f'<a href="{esc(P[k][1])}" target="_blank" rel="sponsored noopener" style="display:block;background:#101F3B;color:#fff;border-radius:12px;padding:11px 14px;margin:8px 0 0;font-weight:700;font-size:15.5px;text-decoration:none">{esc(t)} →</a>' for k, t in v if k in P)
+    kal = {'en': ('spain-strikes-calendar', 'All strike dates in Spain'), 'es': ('huelgas-espana-calendario', 'Todas las fechas de huelga en España')}[lang]
+    cal = f'<p style="margin:10px 0 0;font-size:15px"><a href="{art_url(lang, kal[0])}"><b>{kal[1]}</b></a></p>' if re.search(r'strike|huelga|paro', key) else ''
+    lbl = 'Partner links' if lang == 'en' else 'Enlaces de socios'
+    return h[:i] + f'<div class="usl" style="background:#FFF8DB;border:1px solid #E8D29A;border-radius:16px;padding:12px 16px 14px;margin:6px 0 20px">{kn}{cal}<p style="margin:8px 0 0;font-size:12.5px;color:#667085">{lbl}</p></div>' + h[i:]
+
 def pin_box(lang, a):
     if a.get('kind') != 'news' or lang not in PIN: return ''
     h, base, air = PIN[lang]
@@ -653,7 +685,7 @@ def article_page(lang, a, items):
     return (head + '<body class="v-c"><div class="wrap">'
             f'<div class="topbar"><a href="/{lang}/{u["art"]}/" >{u["back"]}</a>{langsw(lang, alts)}</div>'
             f'<article class="art"><p class="meta"><span class="kind">{kind}</span>{u["updated"]}: {a.get("updated", a["date"])}</p>'
-            f'<h1>{esc(a["title"])}</h1>{after_first_p(render(a["body"]), promo_top(lang, a))}{promo_box(lang, a)}{book_box(lang, a.get("cta", ""), a.get("slug", ""))}{trust_box(lang, a)}<p class="adn">{u["ad"]}</p></article>'
+            f'<h1>{esc(a["title"])}</h1>{usluga_top(lang, a, after_first_p(render(a["body"]), promo_top(lang, a)))}{promo_box(lang, a)}{book_box(lang, a.get("cta", ""), a.get("slug", ""))}{trust_box(lang, a)}<p class="adn">{u["ad"]}</p></article>'
             + pin_box(lang, a)
             + (f'<section class="art"><h2 style="margin-top:0">{u["read_also"]}</h2><ul class="alist">{more_html}</ul></section>' if more else '')
             + foot(lang) + '</div></body></html>\n')
@@ -783,6 +815,9 @@ def update_sitemap(all_urls):
 
 def main():
     write_css()
+    try:  # 22.12.2026: календарь забастовок EN/ES из sait/_i18n/zabastovki.json
+        import zabastovki; zabastovki.sobrat()
+    except Exception as e: print('zabastovki:', e)
     urls = []
     report = []
     for lang in ('en', 'es'):

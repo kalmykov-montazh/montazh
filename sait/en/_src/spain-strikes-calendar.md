@@ -1,0 +1,56 @@
+title: Strikes in Spain, December 2026: airport, train and bus dates
+description: Which transport strikes are on in Spain now and which are announced, with dates, minimum services and what to do if your trip is affected
+date: 2026-12-22
+updated: 2026-12-22
+tema: Travel
+kind: guide
+cta: flights, claim, trains, car
+alt_es: huelgas-espana-calendario
+sources: elnacional.cat | https://www.elnacional.cat/es/sociedad/colas-horas-en-aeropuerto-prat-por-huelga-personal-seguridad_1743216_102.html; laciutat.cat | https://laciutat.cat/es/laciutatdebarcelona/aeropuerto-prat-afronta-navidad-complicada-con-huelga-21000-vuelos-previstos_908224_102.html; pixidia.com | https://pixidia.com/es/huelga-seguridad-aeropuerto-barcelona-el-prat/; democrata.es | https://www.democrata.es/en/economy/strikes-at-airports-on-christmas-2026-the-eight-affected-airports-and-passengers-rights/; travelextra.ie | https://www.travelextra.ie/christmas-strike-alerts-at-eight-spanish-airports/; catalunyainfo.com | https://www.catalunyainfo.com/en/guides/strikes-spain/; travelandtourworld.com | https://www.travelandtourworld.com/news/article/spain-might-face-issues-due-to-strikes-during-christmas/; autonocion.com | https://www.autonocion.com/huelga-indefinida-camiones-autobuses-15-enero-jubilacion-anticipada/; camionactualidad.es | https://www.camionactualidad.es/destacadas-noticias/item/11906-huelga-transporte-indefinida-15-enero-2027
+---
+On 22 December 2026 there are 3 transport strikes under way in Spain, and 1 more is announced. We check this page several times a week and change it when a date moves or a strike is called off.
+
+## Strikes happening now
+
+| Dates | Where | Who is on strike |
+| 21 December 2026 – 7 January 2027 | Barcelona–El Prat Airport | Security screening staff (I-SEC, called by CSIF) |
+| From 17 April 2026, no end date | Seville, Jerez, A Coruña, Vigo, Madrid-Cuatro Vientos, Fuerteventura, Lanzarote and La Palma airports | SAERCO air traffic controllers (USCA and CCOO), open-ended |
+| From 11 December 2026, no end date | Madrid-Barajas Airport | Baggage system staff (Outsmart), open-ended |
+
+**Barcelona–El Prat Airport.** Flights operate, but queues at security reached two hours on 21 December. Minimum service is 90%. One published schedule lists stoppages on 21–24 and 31 December and on 1, 5, 6 and 7 January.
+
+**Seville, Jerez, A Coruña, Vigo, Madrid-Cuatro Vientos, Fuerteventura, Lanzarote and La Palma airports.** Minimum services are set until 31 January 2027 and are higher from 21 December to 10 January. That date is when the current rules end, and the strike itself has no end date.
+
+**Madrid-Barajas Airport.** Stoppages on Mondays, Thursdays, Fridays, Saturdays and Sundays at 06:00–07:00, 14:00–15:00 and 22:00–23:00. Checked bags may arrive late. Minimum service is 50%, set until 31 January 2027.
+
+## Announced strikes
+
+| Dates | Where | Who is on strike |
+| From 15 January 2027, no end date | Buses and road haulage across Spain | Drivers (CCOO, UGT, CGT, USO and other unions), open-ended |
+
+**Buses and road haulage across Spain.** Agreed by the unions on 16 December. Each union still has to ratify it, and minimum services have not been published yet.
+
+## Trains
+
+We found no Renfe, Ouigo or Iryo strike with a future date when we last checked. If one is announced, it will appear in the tables above.
+
+## What to do if a strike affects your trip
+
+- Check your flight in the airline app or on the Aena website on the day you travel, and trains on the operator's website
+- If security staff are on strike, get to the airport earlier than usual and travel with hand luggage if you can
+- When the airline cancels your flight, it has to offer you another flight or your money back
+- Compensation depends on who is on strike. A strike by the airline's own staff often counts, and one by air traffic controllers or airport security usually doesn't. Our guide to [flight delay compensation in Spain](/en/guides/flight-delay-compensation-spain) explains the rules
+
+## Frequently asked questions
+
+### What are minimum services?
+
+Spanish authorities set a share of flights, trains or buses that must run even during a strike. That is why many trips go ahead, sometimes with delays.
+
+### Can a strike be called off at the last minute?
+
+Yes, it happens often. Unions and companies may reach an agreement the day before, so check again shortly before you leave.
+
+## Finished or called off
+
+- 23 December – 24 December 2026: Buses and road haulage across Spain. Called off on 16 December and moved to 15 January

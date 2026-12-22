@@ -601,6 +601,9 @@ EN и ES — не перевод друг друга, каждая под сво
 Пиши так же по-человечески и легко, как Евгений по-русски: целые фразы, без пустых связок (let's be honest, here's the thing, seamos sinceros, ojo,
 te lo cuento), без кавычек, кроме прямой речи, тире максимум одно на 1500 знаков, без «not X, but Y» / «no X, sino Y». Без «я», без Claude и ИИ.
 Последняя строка без точки.
+В первых двух абзацах скажи, что человеку делать со своей поездкой (другой рейс, поезд, машина, ночь в отеле): сразу под ними на сайте стоит кнопка по теме
+(решение Евгения 22.12.2026). Сами партнёрские ссылки в текст не ставь. В новости о забастовке к месту ссылка на календарь
+/en/guides/spain-strikes-calendar (ES: /es/guias/huelgas-espana-calendario).
 С 15 декабря по 10 января (решение Евгения 16.12.2026) сначала ищи то, что ломает поездки на праздники: забастовки в аэропортах,
 на поездах и автобусах, отмены рейсов, погода, закрытые дороги. Эти новости Google ставит в топ за 1–2 дня. Если про ту же забастовку
 у нас уже есть новость (смотри список ниже), пиши только при новом факте (новые даты, договорились, отменили) и в заголовке сразу
@@ -641,6 +644,48 @@ def proverka_enes(otvet):
     return ok, "\n".join(otchet)
 
 
+ZAB_RULES = """Ты ведёшь календарь забастовок транспорта в Испании для сайта (английский и испанский). Проверь поиском каждую запись со статусом
+active и planned: не отменили ли, не перенесли ли даты, не изменились ли минимальные услуги. Найди новые забастовки на ближайшие 60 дней: аэропорты и
+авиакомпании, Renfe, Adif, Ouigo, Iryo, метро Мадрида, Барселоны и Валенсии, междугородние автобусы, паромы. Другие отрасли не брать.
+Каждый факт по 2 разным сайтам. Сайты спорят или подтверждение одно — запись не добавлять. Ничего не выдумывать.
+status: active — идёт или точно состоится, planned — объявлена, но не ратифицирована или дата не окончательная, off — отменена.
+Существующие записи не удалять и id не менять: закончилась — оставь с датой end, отменили — status off и коротко напиши в note, когда.
+note_en и note_es: 1–3 целые фразы для пассажира, без оценок и политики, без тире, без символа | и без точки в конце. where, who — коротко.
+Ответь строго: строка ===JSON===, затем массив JSON со всеми записями (поля как в образце, даты ГГГГ-ММ-ДД, end пустая строка, если конца нет), затем ===КОНЕЦ==="""
+
+
+def obnovit_zabastovki():
+    """22.12.2026: календарь забастовок EN/ES. Ошибка в ответе — остаются прежние данные и прежняя дата проверки."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    import zabastovki as z
+    D = json.loads(z.DATA.read_text(encoding="utf-8"))
+    def proverka(otvet):
+        m = re.search(r"===JSON===\s*(\[.*\])\s*===КОНЕЦ===", otvet, re.S)
+        if not m:
+            return False, "нет блока ===JSON=== … ===КОНЕЦ==="
+        try:
+            n = json.loads(m.group(1))
+        except Exception as e:
+            return False, f"JSON не читается: {e}"
+        o = z.oshibki(n)
+        poteryano = {x["id"] for x in D["list"]} - {x.get("id") for x in n if isinstance(x, dict)}
+        if poteryano:
+            o.append(f"пропали записи: {', '.join(sorted(poteryano))}")
+        return not o, "; ".join(o)
+    otvet, ok = s_proverkoi(ZAB_RULES, f"Сегодня {DAY}. Сейчас в календаре:\n{json.dumps(D['list'], ensure_ascii=False, indent=1)}", proverka, model=MODEL_DESHEVLE, poiskov=6)
+    if not ok:
+        zhurnal("календарь забастовок: ответ не прошёл проверку, данные прежние")
+        return
+    novye = json.loads(re.search(r"===JSON===\s*(\[.*\])\s*===КОНЕЦ===", otvet, re.S).group(1))
+    star = (datetime.date.today() - datetime.timedelta(days=60)).isoformat()   # что кончилось больше 60 дней назад — убираем
+    novye = [x for x in novye if not ((x["end"] and x["end"] < star) or (x["status"] == "off" and x["start"] < star))]
+    byli = {x["id"]: x for x in D["list"]}
+    izm = [x["id"] for x in novye if byli.get(x["id"]) != x]
+    if not DRY:
+        z.DATA.write_text(json.dumps({"checked": DAY, "list": novye}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    zhurnal(f"календарь забастовок: проверен, записей {len(novye)}, изменилось: {', '.join(izm) or 'ничего'}")
+
+
 def slot_enes(slot, st):
     sp = {}
     for yaz in ("en", "es"):
@@ -668,6 +713,7 @@ def slot_enes(slot, st):
         fail = re.sub(r"^\d{4}-\d\d-\d\d-", "", re.sub(r"[^a-z0-9-]", "", fail.lower()))[:70] or "news"
         tekst = "\n".join(l for l in stroki if not l.startswith("ФАЙЛ:")).strip()
         tekst = re.sub(r"(?m)^date:.*$", f"date: {DAY}", tekst)
+        fail = re.sub(r"-+$", "", re.sub(r"(?<=[a-z])md$", "", fail) or fail)   # 22.12.2026: было «…buses-christmas-evemd»
         imya = f"{DAY}-{fail}.md"
         if DRY:
             rclone_put(chistka(tekst) + "\n", f"{POSTY}/{yaz}/{imya}")
@@ -675,6 +721,10 @@ def slot_enes(slot, st):
             (ROOT / "sait" / yaz.lower() / "_src" / imya).write_text(chistka(tekst) + "\n", encoding="utf-8")
         title = next((l[6:].strip() for l in stroki if l.startswith("title:")), "")
         imena.append(f"{yaz} «{title}»")
+    try:
+        obnovit_zabastovki()
+    except Exception as e:
+        zhurnal(f"календарь забастовок: ОШИБКА {e}, данные прежние")
     if not DRY:
         r = subprocess.run([sys.executable, str(ROOT / "tools" / "intl_build.py")], capture_output=True, text=True)
         if r.returncode:
