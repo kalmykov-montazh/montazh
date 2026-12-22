@@ -26,7 +26,8 @@ OCHERED = ROOT / "robot" / "indeksaciya_ochered.md"
 DRY = "--dry" in sys.argv
 nr.METKA = "4yazyka" + ("-dry" if DRY else "")  # учёт расхода API
 NOW = nr.NOW
-NO_INTL = ("rastamozhka",)
+# 22.12.2026: темы только для русскоязычных и украинцев на EN/ES не переводим (решение Евгения 16.12.2026)
+NO_INTL = ("rastamozhka", "zashchit", "ukrain", "govoryat-po-russki", "s-chego-nachat-v-ispanii")
 
 # порядок по пользе для Google и партнёрок (из задачи 10.12.2026), остальное — после
 PORYADOK = [
