@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-22T14:50Z",
+ "obnovleno": "2026-12-22T14:59Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 3 подходящих из 31 свежих",
-  "RTVE: 4 подходящих из 93 свежих",
-  "El País: 10 подходящих из 19 свежих",
-  "El Mundo: 2 подходящих из 10 свежих",
-  "20minutos: 4 подходящих из 23 свежих",
-  "Europa Press: 1 подходящих из 2 свежих",
+  "RTVE: 3 подходящих из 57 свежих",
+  "El País: 6 подходящих из 10 свежих",
+  "El Mundo: 2 подходящих из 9 свежих",
+  "20minutos: 2 подходящих из 20 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
@@ -992,26 +992,6 @@
      "zagolovok": "El Congreso de Estados Unidos aprueba restricciones al comercio de chips en medio del escándalo de Nvidia",
      "ssylka": "https://elpais.com/internacional/2026-12-22/el-congreso-de-ee-uu-aprueba-restricciones-al-comercio-de-chips.html",
      "vremya": "2026-12-22T09:12Z"
-    }
-   ]
-  },
-  {
-   "tema": "Pacto del PSOE con todas las izquierdas: ERC tendrá por primera vez desde la Transición un puesto en la Mesa del Congreso y el Frente Amplio se asegura plaza en la del Senado",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-22T08:52Z",
-   "poslednee": "2026-12-22T08:52Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Pacto del PSOE con todas las izquierdas: ERC tendrá por primera vez desde la Transición un puesto en la Mesa del Congreso y el Frente Amplio se asegura plaza en la del Senado",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html",
-     "vremya": "2026-12-22T08:52Z"
     }
    ]
   }
