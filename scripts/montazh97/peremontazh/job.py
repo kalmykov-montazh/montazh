@@ -17,6 +17,19 @@ if s.get('end_raw'):  # концовка его же голосом из это�
     q_=chistka(f'{v}/er.wav',f'{v}/er_c.wav',12.0) or f'{v}/er.wav'
     sh('ffmpeg','-v','error','-y','-ss',str(min(1,a_)),'-t',str(round(b_-a_,3)),'-i',q_,'-f','lavfi','-i','color=black:s=64x64:r=5','-shortest','-map','1:v','-map','0:a','-c:v','libx264','-c:a','aac','-b:a','256k',f'{v}/end.mp4')
     if NH: shutil.copy(f'{v}/end.mp4',f'{v}/hook.mp4')
+# ШУМ (Евгений 23.12.2026: сырые приходят нечищеные): тело всегда чистит fromraw.py. Хук и концовка — отдельные записи: меряем фон, шумный чистим тем же DeepFilterNet, чистый второй раз не трогаем
+def shum(f):
+    q=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar','16000','-f','s16le','-'],capture_output=True).stdout,np.int16)/32768; h=np.array([20*np.log10(np.sqrt((q[i:i+320]**2).mean())+1e-6) for i in range(0,len(q)-320,320)])
+    return float(np.percentile(h,85)-np.percentile(h,5)),float(np.percentile(h,5))
+for k in(('hook','end') if not NH else ('end',)):
+    r_,f_=shum(f'{v}/{k}.mp4')
+    if r_<42:
+        sys.path.insert(0,'/home/claude/p3'); from shumodav import chistka
+        c_=chistka(f'{v}/{k}.mp4',f'{v}/{k}_chist.wav',12.0)
+        if c_:
+            os.chmod(f'{v}/{k}.mp4',0o644); sh('ffmpeg','-v','error','-y','-i',f'{v}/{k}.mp4','-i',c_,'-map','0:v?','-map','1:a','-c:v','copy','-c:a','aac','-b:a','256k',f'{v}/{k}_c.mp4'); os.replace(f'{v}/{k}_c.mp4',f'{v}/{k}.mp4')
+        print('шум:',k,'фон',round(f_),'дБ, почищен' if c_ else 'дБ, ПОЧИСТИТЬ НЕ ВЫШЛО', '-> фон',round(shum(f'{v}/{k}.mp4')[1]))
+    else: print('шум:',k,'фон',round(f_),'дБ, уже чистый')
 for k in('hook','end'):
     os.chmod(f'{v}/{k}.mp4',0o644); sh('ffmpeg','-v','error','-y','-i',f'{v}/{k}.mp4','-vn','-ac','1','-ar','16000',f'{v}/{k}.wav')
 def ship(f,a):  # первый звук — тихий шипящий (С, Ш, Х): сдвигаем начало к нему, иначе «Снимаете» превращается в «нимаете» (18.12.2026)
@@ -53,5 +66,6 @@ if s.get('end_raw') and s.get('end_face',1):  # ЛИЦО В КОНЦОВКЕ (22
     if s.get('cc'): e_['CC']='1'
     subprocess.run(['python3','/home/claude/p3/end_vid.py',R_,str(round(a_-ld,3)),str(round(ld+es[1]-es[0]+.36,3)),f'{v}/endraw.mkv'],check=True,env=e_)
 elif os.path.exists(f'{v}/endraw.mkv'): os.remove(f'{v}/endraw.mkv')
+print('шум: тело почищено DeepFilterNet' if J['df'] else 'шум: тело ЧЕРЕЗ ЗАПАСНОЙ afftdn')
 json.dump(J,open(f'{v}/in.json','w'),ensure_ascii=False,indent=1)
 print(n,'хук',hs,rezy.tr(f'{v}/hook.wav',*hs),'| конц',es,rezy.tr(f'{v}/end.wav',*es))
