@@ -41,4 +41,15 @@ for (const ua of [false, true]) {
 }
 // тексты после оплаты и напоминания
 for (const p of Object.values(PAID)) if (p.live) for (const t of [p.title, p.after, p.upd, ...(p.names || [])]) for (const l of String(t || '').split('\n')) if (RU.test(perevod(l)) && !/^https/.test(l)) bad.add('RU после оплаты: ' + perevod(l).slice(0, 140));
+// прогрев через 1 и 3 дня и воскресные подборки по-украински
+{ const B = await import(D + '/_kg/botplus.js'), { toUa } = await import(D + '/_kg/ua.js'); const out = [];
+  const segs = ['', ...Object.keys(B.SEGS)];
+  for (const seg of segs) for (const g of ['chekua', 'vnzhua', 'shtrafyua', 'oshibkiua', 'klimatua']) { const u = { id: 1, ua: 1, seg, guides: [g] };
+    const a = B.chainStep1(u, W.GUIDES, W.NEXT); if (a) { out.push(toUa(a)); const k = a.reply_markup.inline_keyboard[0][0].callback_data.slice(2); if (!W.GUIDES[k].ua) bad.add('прогрев: русская шпаргалка ' + k); if (k === g) bad.add('прогрев: та же шпаргалка ' + k); }
+    out.push(toUa(B.chainStep3(u))); }
+  for (const m of ['2026-12', '2027-01', '2027-02', '2027-03']) { const o = B.digestOffer(m); if (o) { o.msg.reply_markup.inline_keyboard.push([{ text: '🔕 Не присылать подборки', callback_data: 'stop' }]); out.push(toUa(o.msg)); } }
+  const nw = fs.readFileSync(S + '/novosti/_data.json', 'utf8'), f0 = globalThis.fetch; globalThis.fetch = async () => new Response(nw);
+  const dg = await B.digestText(true); globalThis.fetch = f0; if (dg) out.push(toUa({ text: dg, reply_markup: B.digestKeyboard() }));
+  for (const b of out) { b._m = 'sendMessage'; look([b], true, 'прогрев'); }
+  if (process.argv.includes('--teksty')) for (const t of new Set(out.map(b => b.text + '\n   [' + b.reply_markup.inline_keyboard.flat().map(x => x.text).join(' | ') + ']'))) console.log(t + '\n———'); }
 console.log('шагов проверено:', n); console.log(bad.size ? [...bad].join('\n') : 'БОТ В ПОРЯДКЕ: все кнопки отвечают, в украинском режиме русского нет, ссылки живые'); process.exit(bad.size ? 1 : 0);

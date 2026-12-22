@@ -7,6 +7,8 @@ import { srokiRun } from '../../_kg/sroki.js'; // 18.12.2026: напоминан
 import { PAID, payUrl, promoOn, REMIND_CODE, minus20, PREVIEW } from '../../_kg/paid.js'; // 11.12.2026: напоминание тем, кто смотрел платный гайд
 import { chainStep1, chainStep3, digestOffer, digestText, digestKeyboard, weekId } from '../../_kg/botplus.js'; // 03.12.2026: цепочка 1 и 3 день, новости недели
 // 11.12.2026: смотрел платный гайд и не купил — через сутки одно сообщение. Включить VIEW_ON = true после «да» Евгения на текст
+// 22.12.2026: цепочка 1 и 3 дня и воскресные подборки по-украински. Включить UA_ON = true после «да» Евгения на украинские тексты
+export const UA_ON = false;
 const VIEW_ON = true; // «да» Евгения 11.12.2026 21:50, со скидкой 20 % на 2 дня
 const viewText = (p, disc) => `Добрый день! Вчера вы смотрели ${p.title}. Если хотите понять, подойдёт ли он именно вам, напишите сюда пару слов о своей ситуации, я отвечу лично.\n\n` +
   (disc ? `Если решите взять, для вас скидка 20 % на 2 дня, цена ${minus20(p.price)} вместо ${p.price}. Оплатить можно по кнопке ниже, файл придёт в этот чат сразу после оплаты`
@@ -59,7 +61,7 @@ export async function onRequestGet({ env }) {
   const dom = Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Madrid', day: 'numeric' }).format(new Date()));
   const kind = (wd === 'Sun' && h >= 12) ? (dom <= 7 ? 'news' : (dom >= 15 && dom <= 21 ? 'offer' : '')) : '';
   const dgKey = digestAll ? wk : wk + ':p3'; // у превью своя метка: после правки текста Евгению приходит новое превью (сменить p3 на p4)
-  const digest = kind === 'news' ? await digestText() : null;
+  const digest = kind === 'news' ? await digestText() : null, digestUa = kind === 'news' && UA_ON ? await digestText(true) : null;
   // 11.12.2026: понедельник после 10:00 — Евгению отчёт по воронке за неделю (один раз)
   if (wd === 'Mon' && admin && !(await env.BOT_KV.get('rep:' + wk))) {
     await env.BOT_KV.put('rep:' + wk, '1');
@@ -72,11 +74,11 @@ export async function onRequestGet({ env }) {
       if (!u) continue;
       // 03.12.2026: цепочка — день 1 (следующая шпаргалка) и день 3 (предложение по теме)
       for (const [f, step] of [['c1', chainStep1], ['c3', chainStep3]]) {
-        if (u.ua || sent >= 25 || !u[f] || u[f + 'done'] || u[f] > now) continue;
+        if ((u.ua && !UA_ON) || sent >= 25 || !u[f] || u[f + 'done'] || u[f] > now) continue;
         if (now - u[f] > 3 * 864e5) { u[f + 'done'] = 'просрочено'; await env.BOT_KV.put(k.name, JSON.stringify(u)); continue; }
         const msg = f === 'c1' ? chainStep1(u, GUIDES, NEXT) : chainStep3(u);
         if (!msg) { u[f + 'done'] = 'нечего'; await env.BOT_KV.put(k.name, JSON.stringify(u)); continue; }
-        const rr = await tg(env, 'sendMessage', Object.assign({ chat_id: u.id }, msg));
+        const rr = await tg(env, 'sendMessage', Object.assign({ chat_id: u.id }, u.ua ? toUa(msg) : msg));
         if (rr.ok && f === 'c3' && JSON.stringify(msg.reply_markup).includes('"sr:"')) u.srs = 1;
         u[f + 'done'] = rr.ok ? new Date().toISOString() : 'ошибка: ' + (rr.description || '');
         await env.BOT_KV.put(k.name, JSON.stringify(u));
@@ -92,6 +94,7 @@ export async function onRequestGet({ env }) {
           const has = o && o.sroki && digestAll && (u.srs || await env.BOT_KV.get('sr:' + u.id));
           if (o && !has) { msg = o.msg; msg.reply_markup.inline_keyboard.push([{ text: '🔕 Не присылать подборки', callback_data: 'stop' }]); }
         }
+        if (msg && u.ua && UA_ON) { if (kind === 'news' && digestUa) msg.text = digestUa; msg = toUa(msg); }
         if (msg) {
           if (!digestAll) msg.text = 'ПРЕВЬЮ (сейчас уходит только вам; всем — команда /digest_on)\n\n' + msg.text;
           const rr = await tg(env, 'sendMessage', Object.assign({ chat_id: u.id }, msg)); if (rr.ok) sent++;

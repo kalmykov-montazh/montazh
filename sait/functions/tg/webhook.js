@@ -117,7 +117,7 @@ async function remember(env, from, key, src) {
   // Прогрев: через 7 дней после первой шпаргалки про аренду — одно сообщение (отправляет /tg/drip)
   if (key && GUIDES[key] && GUIDES[key].rent && !GUIDES[key].ua && !u.d7) u.d7 = Date.now() + 7 * 864e5;
   // 03.12.2026: цепочка — через 1 день следующая шпаргалка, через 3 дня предложение по теме (/tg/drip)
-  if (key && GUIDES[key] && !GUIDES[key].ua && !u.c1) { u.c1 = Date.now() + 864e5; u.c3 = Date.now() + 3 * 864e5; }
+  if (key && GUIDES[key] && !u.c1) { u.c1 = Date.now() + 864e5; u.c3 = Date.now() + 3 * 864e5; }
   u.last = now;
   await env.BOT_KV.put('u:' + id, JSON.stringify(u));
   // Евгению — уведомление о каждом новом человеке

@@ -127,8 +127,11 @@ export const HUMAN_TEXT = 'Напишите сюда одним сообщени
 // ——— цепочка для /tg/drip ———
 export function chainStep1(u, GUIDES, NEXT) {
   // через 1 день: следующая шпаргалка по теме, которую человек ещё не брал
-  const pool = (SEGS[u.seg] ? SEGS[u.seg].guides : []).concat(NEXT[u.guides[0]] || [], ['oshibki', 'lovushki', 'shtrafy', 'vnzh']);
-  const g = pool.find(k => GUIDES[k] && !GUIDES[k].hidden && !u.guides.includes(k));
+  // 22.12.2026: украинские ключи (chekua) считаем той же шпаргалкой, что и русские, а в украинском режиме даём украинскую версию
+  const got = (u.guides || []).map(k => k.replace(/ua$/, ''));
+  const pool = (SEGS[u.seg] ? SEGS[u.seg].guides : []).concat(NEXT[got[0]] || [], ['oshibki', 'lovushki', 'shtrafy', 'vnzh']);
+  let g = pool.find(k => GUIDES[k] && !GUIDES[k].hidden && !got.includes(k));
+  if (g && u.ua && GUIDES[g + 'ua']) g += 'ua';
   if (!g) return null;
   return {
     text: `Добрый день! Вчера вы брали у меня шпаргалку. Вот ещё одна, которая обычно нужна следом: «${GUIDES[g].btn || GUIDES[g].title}»\n\nА цены, зарплаты и деньги в Испании — в канале https://t.me/+mycffc-5M0Q4MTlk`, link_preview_options: { is_disabled: true },
@@ -144,7 +147,7 @@ const OFFER = {
   car: 'Если машина ещё в Украине или уже здесь на чужих номерах, посчитайте растаможку в калькуляторе, а точную цену скажет партнёр',
 };
 export function chainStep3(u) {
-  const seg = SEGS[u.seg] ? u.seg : ((u.guides || []).some(g => ['chek', 'lovushki', 'otkazy'].includes(g)) ? 'rent' : 'move');
+  const seg = SEGS[u.seg] ? u.seg : ((u.guides || []).some(g => ['chek', 'lovushki', 'otkazy'].includes(g.replace(/ua$/, ''))) ? 'rent' : 'move');
   if (seg === 'rent') return { text: SROKI_MSG.text, reply_markup: { inline_keyboard: SROKI_MSG.rows.map(r => r.slice()) } }; // 20.12.2026: вместо разбора договора
   return { text: 'Добрый день! ' + OFFER[seg], reply_markup: { inline_keyboard: partnerRows(BY_SEG[seg]).concat([humanRow()]) } };
 }
@@ -169,15 +172,15 @@ export function digestOffer(month) {
 }
 
 // ——— дайджест раз в неделю ———
-export async function digestText() {
+export async function digestText(ua) {
   const r = await fetch(SITE + '/novosti/_data.json', { cf: { cacheTtl: 600 } });
   if (!r.ok) return null;
   const d = await r.json();
   const week = Date.now() - 7 * 864e5;
-  const items = Object.values(d).filter(x => x && x.slug && Date.parse(x.published) > week)
+  const items = Object.values(d).filter(x => x && x.slug && (!ua || (x.ua_site && x.ua_site.title)) && Date.parse(x.published) > week)
     .sort((a, b) => Date.parse(b.published) - Date.parse(a.published)).slice(0, 3);
   if (!items.length) return null;
-  const lines = items.map((x, i) => `${i + 1}. ${x.title}\n${SITE}/novosti/${x.slug}`);
+  const lines = items.map((x, i) => ua ? `${i + 1}. ${x.ua_site.title}\n${SITE}/novosti/ua/${x.slug}` : `${i + 1}. ${x.title}\n${SITE}/novosti/${x.slug}`);
   return 'Главное за неделю в Испании\n\n' + lines.join('\n\n') + '\n\nВсе новости каждый день — в канале https://t.me/+DF-daga43CM5MzVk';
 }
 export const digestKeyboard = () => ({ inline_keyboard: [partnerRows(['bbva'])[0], [{ text: '🔕 Не присылать новости недели', callback_data: 'stop' }]] });
