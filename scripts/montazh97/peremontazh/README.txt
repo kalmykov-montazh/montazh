@@ -1,3 +1,5 @@
+ВАЖНО, 22.12.2026: GPT-6.3 Astra слушает и смотрит готовый ролик (с 22.12.2026, вместо Мус): bash scripts/legkaya_kopiya.sh final.mp4 kopiya.mp4, порядок и вопрос — файл проекта «Проверка готового ролика — GPT-6.3 Astra…». Строки ниже про проверку звука у Muse не действуют.
+
 ПЕРЕМОНТАЖ РОБОТОМ — КАК ПОВТОРИТЬ (18.12.2026, вечер)
 
 Где код: GitHub kalmykov-montazh/montazh, scripts/montazh97 (p2, p3, p4) и scripts/montazh97/peremontazh. Этот архив — копия на 20:40.
