@@ -39,7 +39,7 @@ _e=len(d)-1
 while _e>0 and d[_e]<-46: _e-=1
 es[1]=round(min(len(d)/100,max(b,_e/100)+.12),2)
 if s.get('end_raw'): es=[0.0,round(s['end_raw'][1]-s['end_raw'][0]-.02,2)]
-J={'hook_text':s['hook'],'texts':[s['text']],'hook_title':s['title'],'hook_sub':s['sub'],'key':s['key'],'images':sorted(set(s['hi']+[x[1] for x in s['br'] if x[1].split(':')[0] not in('num','srok','vs','bars','list','vopros','png','beg','skr')])),'hook_imgs':s['hi'],'broll':s['br'],'sait':s['end'][1],'end':s['end']+['Ссылка в шапке профиля'],'hook_seg':hs,'end_seg':es,'sait_img':f"plashki/{s['pl']}.png",'end_gap':(0.1 if s.get('end_raw') and s.get('cuts') and 0<=s['end_raw'][0]-s['cuts'][-1][1]<0.6 else 0.3)}  # концовка сказана подряд за последней фразой: пауза как в записи, без провала
+J={'hook_text':s['hook'],'texts':[s['text']],'hook_title':s['title'],'hook_sub':s['sub'],'key':s['key'],'images':sorted(set(s['hi']+[x[1] for x in s['br'] if x[1].split(':')[0] not in('num','srok','vs','bars','list','vopros','png','beg','skr')])),'hook_imgs':s['hi'],'broll':s['br'],'sait':s['end'][1],'end':s['end']+['Ссылка в шапке профиля'],'hook_seg':hs,'end_seg':es,'sait_img':f"plashki/{s['pl']}.png",'end_gap':(0.1 if s.get('end_raw') and s.get('cuts') and -0.3<=s['end_raw'][0]-s['cuts'][-1][1]<0.6 else 0.3)}  # концовка сказана подряд за последней фразой: пауза как в записи, без провала
 for q in('sait_at','sait_dur','lut','end_pl'):
     if q in s: J[q]=s[q]
 if NH: J['nohook']=1; J['hook_seg']=[0.0,0.0]; J['hook_text']=''
