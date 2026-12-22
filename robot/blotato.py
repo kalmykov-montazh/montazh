@@ -223,7 +223,7 @@ _TH_TOPIC = [
     ('собак|кошк|питом|корм|лакомств|ветеринар', 'maikai'),  # 14.12.2026
     # ПАУЗА 18.12.2026, Iberdrola в соцсетях ждём ответа Tradedoubler: ('сч[её]т\\S* за (свет|газ|электр)|тариф\\S* (на )?(свет|газ|электр)|цен\\S* (на )?(свет|газ|электр)|электроэнерг|электричеств|поставщик\\S* (света|газа|электр)|iberdrola|ибердрол', 'iberdrola'),  # 16.12.2026
     ('смартфон|нов\\S* телефон|купить телефон|honor|хонор|умн\\S* час|ноутбук', 'honor'),  # 21.12.2026
-# СНЯТО:igry     ('видеоигр|компьютерн\\S* игр|\\bsteam\\b|playstation|xbox|nintendo|геймер|игров\\S* (приставк|консол)', 'igry'),  # 16.12.2026
+    ('видеоигр|компьютерн\\S* игр|\\bsteam\\b|playstation|xbox|nintendo|геймер|игров\\S* (приставк|консол)', 'igry'),  # 16.12.2026
     ('парк развлечен|портавентур|аквапарк|билет\\S* в музе|достопримечат', 'tui'),  # 14.12.2026 Webgains
     ('автодом|кемпер|караван|отключени\\S* (свет|электрич)|без света|блэкаут|апагон|солнечн\\S* панел', 'wattcycle'),  # 14.12.2026 Webgains
     ('спортзал|тренажерн|тренажёрн|тренировк|фитнес|протеин|креатин|спортпит|качалк|бодибилд|мышц', 'dropply'),  # 13.12.2026
@@ -239,7 +239,7 @@ _TH_TOPIC = [
     ('цен[аыу]|св[её]т\\b|зарплат|пенси|меркадон|деньг|\\bевро\\b', 'ekonomika'),
     ('закон|новост|забастов', 'novosti'),
 ]
-_TH_RING = ["avto", "yuristy", "oteli", "espanole", "bilety", "petgood", "vpn", "ipoteka", "transfer", "simbye", "kompensaciya", "zhile", "bagazh", "amazon", "trainline", "legalizaciya", "oteli", "novosti", "avto", "yuristy", "bilety", "aip", "muzei", "petplan", "paromy", "rastamozhka", "airalo", "priehal", "surfshark", "euroace", "welcome", "ekonomika", "oteli", "economybookings", "upravlenie", "axa", "wattcycle", "kompensaciya", "sroki", "avto", "espanole", "ekskursii", "tui", "ipoteka", "bilety", "vpn", "mebel", "fit2trip", "novosti", "falyas", "bbva", "esim", "transfer", "arendagaid", "simbye", "oae", "bagazh", "getrentacar", "zhile", "tiqets", "ekonomika", "saily"]  # 20.12.2026: та же концепция, калькулятора и разбора нет
+_TH_RING = ["avto", "yuristy", "oteli", "espanole", "bilety", "petgood", "vpn", "ipoteka", "transfer", "simbye", "kompensaciya", "zhile", "bagazh", "amazon", "trainline", "legalizaciya", "oteli", "novosti", "avto", "yuristy", "bilety", "aip", "muzei", "petplan", "paromy", "rastamozhka", "airalo", "priehal", "surfshark", "euroace", "welcome", "ekonomika", "oteli", "economybookings", "upravlenie", "axa", "wattcycle", "kompensaciya", "sroki", "avto", "espanole", "ekskursii", "tui", "ipoteka", "bilety", "vpn", "mebel", "fit2trip", "novosti", "falyas", "bbva", "esim", "transfer", "arendagaid", "simbye", "oae", "bagazh", "igry", "getrentacar", "zhile", "tiqets", "ekonomika", "saily"]  # 20.12.2026: та же концепция, калькулятора и разбора нет
 
 # 08.12.2026 (решение Евгения): текстовые посты в Threads залетают чаще роликов — под ними только денежная реклама (состав с 20.12.2026 — «Реклама и концовки — единая концепция»)
 _TH_MONEY = ["avto", "yuristy", "oteli", "espanole", "bilety", "ipoteka", "simbye", "vpn", "zhile", "kompensaciya", "yuristy", "avto", "rastamozhka", "transfer", "aip", "oteli", "legalizaciya", "bagazh", "euroace", "trainline", "yuristy", "bilety", "upravlenie", "axa", "zhile", "vpn", "oteli", "ipoteka", "falyas", "espanole"]  # 20.12.2026: единая концепция — половина поездки и VPN, юристы 10%, остальное партнёры, своё раз за круг
