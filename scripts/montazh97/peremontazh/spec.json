@@ -6392,7 +6392,8 @@
   "end_pl": "yurist",
   "pl": "strahovka_vnzh",
   "sait_at": 0.45,
-  "sait_dur": 5.0
+  "sait_dur": 5.0,
+  "kadr": 2
  },
  "123": {
   "name": "ВНЖ От защиты до паспорта",
