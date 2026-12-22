@@ -25,6 +25,7 @@ const GUIDES = {
 const WA = t => 'https://wa.me/34624916605?text=' + encodeURIComponent(t);
 // 22.12.2026: снятые партнёры. Пишет reklama/reklama.py snyat: ключ → на что вести старые ссылки ('' — каталог специалистов)
 const SNYATO = {
+  'igry': '', // снято 22.12.2026
 };
 const SERVICES = {
   avto: 'https://www.discovercars.com/?a_aid=kalmykovgroup',

@@ -690,9 +690,16 @@
   "igry": {
    "nazvanie": "Официальные ключи к компьютерным играм для Steam, Epic и GOG со скидками — Fortuna Digital",
    "vid": "magazin",
-   "status": "работает",
+   "status": "снято",
    "data": "22.12.2026",
-   "plashki": []
+   "plashki": [],
+   "mesta": {
+    "threads_obshiy": [
+     57
+    ]
+   },
+   "kartochka_snyata": false,
+   "pochemu": "проверка новой схемы, вернуть сразу"
   },
   "honor": {
    "nazvanie": "Меняете телефон? Смартфоны, ноутбуки и часы HONOR из официального магазина в Испании",
