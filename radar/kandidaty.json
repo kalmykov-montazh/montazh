@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-22T07:34Z",
+ "obnovleno": "2026-12-22T07:54Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 5 подходящих из 14 свежих",
-  "RTVE: 0 подходящих из 87 свежих",
+  "RTVE: 0 подходящих из 99 свежих",
   "El País: 0 подходящих из 3 свежих",
-  "El Mundo: 1 подходящих из 2 свежих",
-  "20minutos: 1 подходящих из 17 свежих",
-  "Europa Press: 5 подходящих из 9 свежих",
+  "El Mundo: 2 подходящих из 3 свежих",
+  "20minutos: 1 подходящих из 30 свежих",
+  "Europa Press: 6 подходящих из 10 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
@@ -36,6 +36,34 @@
      "zagolovok": "El Gobierno publica en el BOE el indulto del ex fiscal general del Estado - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNC1yams1N255aVZmSW84bDhIYWZndXZRd2piOWswaUdEWWo5OXRlZnU4OU1vY0ktVWVLSVdOTldhS0oxbXpmMkR6em9xazNaRnhnbkxnLXBNVWdfb2puSlR1M3lEUENYMFVOSU9BOHZ0RVlrWW9aSGtJaDRBQzVCYVpEQWRTZEV1RXhaT1d1eWxRMmRP?oc=5",
      "vremya": "2026-12-22T07:17Z"
+    }
+   ]
+  },
+  {
+   "tema": "Gobierno, PP y Vox retoman este martes la negociación para el traspaso de poderes entre choques y reproches mutuos",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-22T07:03Z",
+   "poslednee": "2026-12-22T07:15Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmtSbzlYQUk1d2VrdzBkR1N6SVBTUE5reDFrOWRSWlBwd3kyV0tncC05dWxWTUl0T2dLRW9kd3ZKX1V6bGRRN0pMM1huVkdlWExXNTRYby1PeWZUVW9fUHFYVjBGUWtveUpvTThWMUcwUEhPV2I0N2hHVFQwSFJOVFVCdy04V05SZUpXZEE1MTdHZ1pGQ29Gcy1R?oc=5",
+    "https://www.europapress.es/nacional/noticia-gobierno-pp-vox-retoman-martes-negociacion-traspaso-poderes-choques-reproches-mutuos-20261222081549.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno, PP y Vox abordan la economía y la política exterior en el traspaso de poderes - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmtSbzlYQUk1d2VrdzBkR1N6SVBTUE5reDFrOWRSWlBwd3kyV0tncC05dWxWTUl0T2dLRW9kd3ZKX1V6bGRRN0pMM1huVkdlWExXNTRYby1PeWZUVW9fUHFYVjBGUWtveUpvTThWMUcwUEhPV2I0N2hHVFQwSFJOVFVCdy04V05SZUpXZEE1MTdHZ1pGQ29Gcy1R?oc=5",
+     "vremya": "2026-12-22T07:03Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Gobierno, PP y Vox retoman este martes la negociación para el traspaso de poderes entre choques y reproches mutuos",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-pp-vox-retoman-martes-negociacion-traspaso-poderes-choques-reproches-mutuos-20261222081549.html",
+     "vremya": "2026-12-22T07:15Z"
     }
    ]
   },
@@ -92,6 +120,26 @@
      "zagolovok": "¿Cuánto dinero se queda Hacienda de cada premio de la Lotería de Navidad 2026?",
      "ssylka": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b23c64ee4d4d8af348b45a6.html",
      "vremya": "2026-12-22T06:10Z"
+    }
+   ]
+  },
+  {
+   "tema": "ERC ocupará un puesto en la Mesa del Congreso y Frente Amplio en la del Senado",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-22T07:50Z",
+   "poslednee": "2026-12-22T07:50Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "ERC ocupará un puesto en la Mesa del Congreso y Frente Amplio en la del Senado",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html",
+     "vremya": "2026-12-22T07:50Z"
     }
    ]
   },
@@ -172,26 +220,6 @@
      "zagolovok": "El Congreso se prepara para votar la convalidación de cuatro decretos anteriores al 29N y el de subida de pensiones",
      "ssylka": "https://www.europapress.es/nacional/noticia-congreso-prepara-votar-convalidacion-cuatro-decretos-anteriores-29n-subida-pensiones-20261222080459.html",
      "vremya": "2026-12-22T07:04Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno, PP y Vox abordan la economía y la política exterior en el traspaso de poderes - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-22T07:03Z",
-   "poslednee": "2026-12-22T07:03Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmtSbzlYQUk1d2VrdzBkR1N6SVBTUE5reDFrOWRSWlBwd3kyV0tncC05dWxWTUl0T2dLRW9kd3ZKX1V6bGRRN0pMM1huVkdlWExXNTRYby1PeWZUVW9fUHFYVjBGUWtveUpvTThWMUcwUEhPV2I0N2hHVFQwSFJOVFVCdy04V05SZUpXZEE1MTdHZ1pGQ29Gcy1R?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno, PP y Vox abordan la economía y la política exterior en el traspaso de poderes - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmtSbzlYQUk1d2VrdzBkR1N6SVBTUE5reDFrOWRSWlBwd3kyV0tncC05dWxWTUl0T2dLRW9kd3ZKX1V6bGRRN0pMM1huVkdlWExXNTRYby1PeWZUVW9fUHFYVjBGUWtveUpvTThWMUcwUEhPV2I0N2hHVFQwSFJOVFVCdy04V05SZUpXZEE1MTdHZ1pGQ29Gcy1R?oc=5",
-     "vremya": "2026-12-22T07:03Z"
     }
    ]
   },
