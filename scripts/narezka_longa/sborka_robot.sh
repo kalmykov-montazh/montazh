@@ -8,7 +8,7 @@ sudo mkdir -p $H /mnt/user-data/uploads; sudo chown $USER $H /mnt/user-data/uplo
 rclone copy "$B/скрипты/Нарезка из лонга — новый формат/resursy.zip" $H/; (cd $H && unzip -qo resursy.zip); X=$H/resursy
 cp -r $X/fonts $H/repo/; cp $X/tools/yunet.onnx $H/tools/; cp $X/selfie_segmentation.tflite /tmp/mp/mediapipe/modules/selfie_segmentation/; cp $X/p3/* $H/p3/; cp -r $X/p4/* $H/p4/
 cp $S/montazh97/p4/plashki/* $H/p4/plashki/; for f in $S/plashki_muse/png/*.png; do cp $f $H/p4/plashki/plashka_new_$(basename $f); done; cp $S/plashki_muse/spisok.json $H/p4/plashki/
-cp $N/foto/* $H/nz/foto/; cp $N/koncovki/* $H/w/e/; python3 -c "
+cp $N/foto/* $H/nz/foto/; for f in $H/nz/foto/*.jpg; do [ -f "${f%.jpg}.png" ] || cp "$f" "${f%.jpg}.png"; done; cp $N/koncovki/* $H/w/e/; python3 -c "
 from PIL import Image;import glob,os
 for f in glob.glob('$N/karty/*.webp'): Image.open(f).save('$H/nz/karty/'+os.path.basename(f)[:-4]+'png')"
 curl -sSL -o $H/tools/df https://github.com/Rikorose/DeepFilterNet/releases/download/v0.5.6/deep-filter-0.5.6-x86_64-unknown-linux-musl; chmod +x $H/tools/df
@@ -16,7 +16,7 @@ K="/mnt/user-data/uploads/Монтаж!/Брокер/работа/Нарезки
 G="$B/Готовые/Шортсы"
 for n in $ROLIKI; do C=$N/primery/konfigi_22.12/$n.py; mkdir -p $H/s/$n $H/kl/$n; cp $C $H/s/$n/cfg.py; cp $N/primery/konfigi_22.12/$n.slova.json $H/s/$n/slova.json
   L=$(grep -o "L_[a-z0-9]*_mix" $C | head -1 | sed 's/_mix//')
-  if [ ! -f $H/r/${L}_mix.wav ]; then rclone copy "$W/razbor/$L.m4a" $H/r/ && ffmpeg -v error -y -i $H/r/$L.m4a -ac 1 -ar 48000 $H/r/$L.wav && $H/tools/df -D -a 12 -o $H/r/out $H/r/$L.wav && mv $H/r/out/$L.wav $H/r/${L}_clean.wav && python3 $N/mix.py $L; fi
+  if [ ! -f $H/r/${L}_mix.wav ]; then rclone copy "$W/razbor/$L.m4a" $H/r/ && ffmpeg -v error -y -i $H/r/$L.m4a -ac 1 -ar 48000 $H/r/$L.wav && $H/tools/df -D -a 12 -o $H/r/out $H/r/$L.wav 2>/dev/null && mv $H/r/out/$L.wav $H/r/${L}_clean.wav && python3 $N/mix.py $L; fi
   rclone copy "$W/kamera/$(basename "$(grep '^cam=' $C | cut -d"'" -f2)")" "$K"
   case $n in p*) Q="$G/Перезапуск провалов";; l*) Q="$G/Шортс 17 ловушек аренды";; m*) Q="$G/Шортс Медицина в Испании";; k*) Q="$G/Шортс Одна страна, два климата";; esac
   D="$Q/$(rclone lsf "$Q" --dirs-only | grep "^${n:1} " | head -1)"; [ $n = p01 ] && D="$B/К публикации/306 01 Опоздали с продлением ВНЖ"
