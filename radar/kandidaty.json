@@ -1,16 +1,76 @@
 {
- "obnovleno": "2026-12-22T11:57Z",
+ "obnovleno": "2026-12-22T12:17Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 22 свежих",
-  "RTVE: 1 подходящих из 99 свежих",
+  "EFE: 5 подходящих из 24 свежих",
+  "RTVE: 1 подходящих из 98 свежих",
   "El País: 4 подходящих из 21 свежих",
-  "El Mundo: 4 подходящих из 13 свежих",
-  "20minutos: 4 подходящих из 57 свежих",
-  "Europa Press: 2 подходящих из 11 свежих",
+  "El Mundo: 5 подходящих из 15 свежих",
+  "20minutos: 3 подходящих из 49 свежих",
+  "Europa Press: 3 подходящих из 9 свежих",
   "Expansión: 3 подходящих из 3 свежих"
  ],
  "temy": [
+  {
+   "tema": "Feijóo propone a Cayetana Álvarez de Toledo y a Pedro Rollán para presidir el Congreso y el Senado - EFE - Agencia de noticias",
+   "izdaniy": 6,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El Mundo",
+    "El País",
+    "Europa Press",
+    "Expansión"
+   ],
+   "pervoe": "2026-12-22T11:54Z",
+   "poslednee": "2026-12-22T12:13Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/22/6b2a64b021efa0b8098b4573.html",
+    "https://www.expansion.com/economia/2026/12/22/cayetana-alvarez-toledo-presidira-congreso-pedro-rollan-senado.html",
+    "https://www.20minutos.es/nacional/feijoo-propone-cayetana-alvarez-toledo-para-presidir-congreso-pedro-rollan-para-senado_7076348_0.html",
+    "https://www.europapress.es/nacional/noticia-feijoo-elige-cayetana-alvarez-toledo-presidir-congreso-pedro-rollan-repetira-senado-20261222125512.html",
+    "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEI4VkRtSzZfVzhrX1BZLVRWRkFrQ2xmTjJwcHAtYzRvQVhxbVpLRXVRM21GOG1uN25QN3RTb3Jpa1RjRzdLeGE3WGlkWW14WmNJbTY3dHdHVjlMSzVpQVVuemhhN2l5YnNrWXNwSERZeEtTNmtmNURLZ0VTZFFnWDJBRW5nR3J5SXo5YV90M2hkUjNGaUlWckdjRkVQRl9aQVh5ZkpDSzN6N2s?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Cayetana Álvarez de Toledo será la nueva presidenta del Congreso y Pedro Rollán  repetirá en el Senado",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a64b021efa0b8098b4573.html",
+     "vremya": "2026-12-22T11:54Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán el Senado",
+     "ssylka": "https://www.expansion.com/economia/2026/12/22/cayetana-alvarez-toledo-presidira-congreso-pedro-rollan-senado.html",
+     "vremya": "2026-12-22T11:54Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Cayetana Álvarez de Toledo será la presidenta del Congreso y Pedro Rollán repetirá en el Senado",
+     "ssylka": "https://www.20minutos.es/nacional/feijoo-propone-cayetana-alvarez-toledo-para-presidir-congreso-pedro-rollan-para-senado_7076348_0.html",
+     "vremya": "2026-12-22T11:54Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Feijóo elige a Cayetana Álvarez de Toledo para presidir el Congreso y Pedro Rollán repetirá en el Senado",
+     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-elige-cayetana-alvarez-toledo-presidir-congreso-pedro-rollan-repetira-senado-20261222125512.html",
+     "vremya": "2026-12-22T11:55Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán repetirá en el Senado",
+     "ssylka": "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-22T12:11Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Feijóo propone a Cayetana Álvarez de Toledo y a Pedro Rollán para presidir el Congreso y el Senado - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEI4VkRtSzZfVzhrX1BZLVRWRkFrQ2xmTjJwcHAtYzRvQVhxbVpLRXVRM21GOG1uN25QN3RTb3Jpa1RjRzdLeGE3WGlkWW14WmNJbTY3dHdHVjlMSzVpQVVuemhhN2l5YnNrWXNwSERZeEtTNmtmNURLZ0VTZFFnWDJBRW5nR3J5SXo5YV90M2hkUjNGaUlWckdjRkVQRl9aQVh5ZkpDSzN6N2s?oc=5",
+     "vremya": "2026-12-22T12:13Z"
+    }
+   ]
+  },
   {
    "tema": "Condenado a 24 años de prisión Sergio Ruiz, el novio de Dana Leonte, por asesinarla y ocultar su cuerpo",
    "izdaniy": 5,
@@ -64,86 +124,7 @@
    ]
   },
   {
-   "tema": "Si toca el Gordo de la Lotería de Navidad, ¿puede perder la pensión o el Ingreso Mínimo Vital?",
-   "izdaniy": 5,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "El Mundo",
-    "El País",
-    "Expansión"
-   ],
-   "pervoe": "2026-12-22T06:01Z",
-   "poslednee": "2026-12-22T10:53Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yeWpHY0FYQV96MnM2WldveE5iUTJrZGhiOURPU0VnWTFHanI5WVV0OU9pckF1TXlCT29wYjBOOFFSdGF0WWp0aVduSTZucm5rVDBmbGU2V21qbHpLLTAxUkEwcURtemRQLVh5Y1Q4UjFjVmYzbjV0TGtn?oc=5",
-    "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b23c64ee4d4d8af348b45a6.html",
-    "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a2477fdddff13268b45c9.html",
-    "https://www.20minutos.es/loterias/loteria-navidad/cuanto-se-queda-hacienda-premio-loteria-navidad-gordo-gravamen-impuesto_5655229_0.html",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlVsNnY1UG5xMWQwVmxRS1JWbllVMU1kM3J1WWVEb2tuSlluREl0SXlfNFhZcW83ejhaeDduY1B5cTJmWUpwd21xYUZ4TE90LVpjZWFBT2Z4OTQ4WG5pN2VBSU1XVWJJZlRCQ2ZHdEU3bXhXN2tnVUV2VVVwUG9xbDJXY09yLUdKTERv?oc=5",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEQyNl9kMUs3MTVzZUF4NnVGbWU5WUZtS1laa21iZWdtVjkteUJGbWJJREV3V0FhX25NRjJPWGtLbEQ0ZzhpUWJrRlozcmVjNUV4RmUtQklXUW1OeHJ5VVE5Mnl2UDd6NUxXZUxxWUZZLWpNMi0yMDlpN01CLTRzUXpwTDBkeHliQ3h1RlRlQkVTWXJtcExHUVdHcERnRWljOTE5eXRyOUhiNDk2TEdxRmpZT3loSVNKTFQ4MQ?oc=5",
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/gordo-loteria-navidad-vivienda-cuando-amortizar-cancelar-hipoteca-cuanto-destinar-compra-una-casa_7076540_0.html",
-    "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Cuánto tienes que pagar a Hacienda si te toca un premio de la Lotería de Navidad - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yeWpHY0FYQV96MnM2WldveE5iUTJrZGhiOURPU0VnWTFHanI5WVV0OU9pckF1TXlCT29wYjBOOFFSdGF0WWp0aVduSTZucm5rVDBmbGU2V21qbHpLLTAxUkEwcURtemRQLVh5Y1Q4UjFjVmYzbjV0TGtn?oc=5",
-     "vremya": "2026-12-22T06:01Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "¿Cuánto dinero se queda Hacienda de cada premio de la Lotería de Navidad 2026?",
-     "ssylka": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b23c64ee4d4d8af348b45a6.html",
-     "vremya": "2026-12-22T06:10Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "¿Dónde puedes comprar vivienda si te toca El Gordo de la Lotería de Navidad? Su precio reduce el alcance del premio",
-     "ssylka": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a2477fdddff13268b45c9.html",
-     "vremya": "2026-12-22T07:24Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Cuánto se queda Hacienda de cada uno de los premios de la Lotería de Navidad",
-     "ssylka": "https://www.20minutos.es/loterias/loteria-navidad/cuanto-se-queda-hacienda-premio-loteria-navidad-gordo-gravamen-impuesto_5655229_0.html",
-     "vremya": "2026-12-22T07:40Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "¿Dónde puedes comprar vivienda si te toca El Gordo? - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlVsNnY1UG5xMWQwVmxRS1JWbllVMU1kM3J1WWVEb2tuSlluREl0SXlfNFhZcW83ejhaeDduY1B5cTJmWUpwd21xYUZ4TE90LVpjZWFBT2Z4OTQ4WG5pN2VBSU1XVWJJZlRCQ2ZHdEU3bXhXN2tnVUV2VVVwUG9xbDJXY09yLUdKTERv?oc=5",
-     "vremya": "2026-12-22T08:13Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La vivienda y la sanidad, principales problemas para la ciudadanía, según una encuesta - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEQyNl9kMUs3MTVzZUF4NnVGbWU5WUZtS1laa21iZWdtVjkteUJGbWJJREV3V0FhX25NRjJPWGtLbEQ0ZzhpUWJrRlozcmVjNUV4RmUtQklXUW1OeHJ5VVE5Mnl2UDd6NUxXZUxxWUZZLWpNMi0yMDlpN01CLTRzUXpwTDBkeHliQ3h1RlRlQkVTWXJtcExHUVdHcERnRWljOTE5eXRyOUhiNDk2TEdxRmpZT3loSVNKTFQ4MQ?oc=5",
-     "vremya": "2026-12-22T09:22Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gordo de la Lotería de Navidad y la vivienda: cuándo amortizar o cancelar la hipoteca y cuánto destinar a la compra de una casa",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gordo-loteria-navidad-vivienda-cuando-amortizar-cancelar-hipoteca-cuanto-destinar-compra-una-casa_7076540_0.html",
-     "vremya": "2026-12-22T09:52Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "¿Cuánto recauda Hacienda con la Lotería de Navidad? ¿Qué premios hay que declarar?",
-     "ssylka": "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html",
-     "vremya": "2026-12-22T10:12Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "Si toca el Gordo de la Lotería de Navidad, ¿puede perder la pensión o el Ingreso Mínimo Vital?",
-     "ssylka": "https://www.expansion.com/economia/2026/12/22/toca-gordo-loteria-navidad-perder-pension-ingreso-minimo-vital.html",
-     "vremya": "2026-12-22T10:53Z"
-    }
-   ]
-  },
-  {
-   "tema": "La abstención del PNV pone en peligro el decreto que amplía los permisos laborales por fallecimiento, nacimiento y cuidado",
+   "tema": "La abstención de Junts permitirá sacar adelante el decreto de permisos laborales por fallecimiento, nacimiento y cuidado",
    "izdaniy": 5,
    "izdaniya": [
     "20minutos",
@@ -212,34 +193,55 @@
      "zagolovok": "La abstención del PNV pone en peligro el decreto que amplía los permisos laborales por fallecimiento, nacimiento y cuidado",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/abstencion-pnv-pone-peligro-decreto-que-amplia-los-permisos-laborales-por-fallecimiento-nacimiento-cuidado_7076607_0.html",
      "vremya": "2026-12-22T10:47Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "La abstención de Junts permitirá sacar adelante el decreto de permisos laborales por fallecimiento, nacimiento y cuidado",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/abstencion-pnv-pone-peligro-decreto-que-amplia-los-permisos-laborales-por-fallecimiento-nacimiento-cuidado_7076607_0.html",
+     "vremya": "2026-12-22T10:47Z"
     }
    ]
   },
   {
-   "tema": "Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán el Senado",
-   "izdaniy": 2,
+   "tema": "Si toca el Gordo de la Lotería de Navidad, ¿puede perder la pensión o el Ingreso Mínimo Vital?",
+   "izdaniy": 3,
    "izdaniya": [
+    "EFE",
     "El Mundo",
     "Expansión"
    ],
-   "pervoe": "2026-12-22T11:54Z",
-   "poslednee": "2026-12-22T11:54Z",
+   "pervoe": "2026-12-22T07:24Z",
+   "poslednee": "2026-12-22T10:53Z",
    "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/22/6b2a64b021efa0b8098b4573.html",
-    "https://www.expansion.com/economia/2026/12/22/cayetana-alvarez-toledo-presidira-congreso-pedro-rollan-senado.html"
+    "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a2477fdddff13268b45c9.html",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlVsNnY1UG5xMWQwVmxRS1JWbllVMU1kM3J1WWVEb2tuSlluREl0SXlfNFhZcW83ejhaeDduY1B5cTJmWUpwd21xYUZ4TE90LVpjZWFBT2Z4OTQ4WG5pN2VBSU1XVWJJZlRCQ2ZHdEU3bXhXN2tnVUV2VVVwUG9xbDJXY09yLUdKTERv?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEQyNl9kMUs3MTVzZUF4NnVGbWU5WUZtS1laa21iZWdtVjkteUJGbWJJREV3V0FhX25NRjJPWGtLbEQ0ZzhpUWJrRlozcmVjNUV4RmUtQklXUW1OeHJ5VVE5Mnl2UDd6NUxXZUxxWUZZLWpNMi0yMDlpN01CLTRzUXpwTDBkeHliQ3h1RlRlQkVTWXJtcExHUVdHcERnRWljOTE5eXRyOUhiNDk2TEdxRmpZT3loSVNKTFQ4MQ?oc=5",
+    "https://www.expansion.com/economia/2026/12/22/toca-gordo-loteria-navidad-perder-pension-ingreso-minimo-vital.html"
    ],
    "zametki": [
     {
      "izd": "El Mundo",
-     "zagolovok": "Cayetana Álvarez de Toledo será la nueva presidenta del Congreso y Pedro Rollán  repetirá en el Senado",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a64b021efa0b8098b4573.html",
-     "vremya": "2026-12-22T11:54Z"
+     "zagolovok": "¿Dónde puedes comprar vivienda si te toca El Gordo de la Lotería de Navidad? Su precio reduce el alcance del premio",
+     "ssylka": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a2477fdddff13268b45c9.html",
+     "vremya": "2026-12-22T07:24Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "¿Dónde puedes comprar vivienda si te toca El Gordo? - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlVsNnY1UG5xMWQwVmxRS1JWbllVMU1kM3J1WWVEb2tuSlluREl0SXlfNFhZcW83ejhaeDduY1B5cTJmWUpwd21xYUZ4TE90LVpjZWFBT2Z4OTQ4WG5pN2VBSU1XVWJJZlRCQ2ZHdEU3bXhXN2tnVUV2VVVwUG9xbDJXY09yLUdKTERv?oc=5",
+     "vremya": "2026-12-22T08:13Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La vivienda y la sanidad, principales problemas para la ciudadanía, según una encuesta - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEQyNl9kMUs3MTVzZUF4NnVGbWU5WUZtS1laa21iZWdtVjkteUJGbWJJREV3V0FhX25NRjJPWGtLbEQ0ZzhpUWJrRlozcmVjNUV4RmUtQklXUW1OeHJ5VVE5Mnl2UDd6NUxXZUxxWUZZLWpNMi0yMDlpN01CLTRzUXpwTDBkeHliQ3h1RlRlQkVTWXJtcExHUVdHcERnRWljOTE5eXRyOUhiNDk2TEdxRmpZT3loSVNKTFQ4MQ?oc=5",
+     "vremya": "2026-12-22T09:22Z"
     },
     {
      "izd": "Expansión",
-     "zagolovok": "Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán el Senado",
-     "ssylka": "https://www.expansion.com/economia/2026/12/22/cayetana-alvarez-toledo-presidira-congreso-pedro-rollan-senado.html",
-     "vremya": "2026-12-22T11:54Z"
+     "zagolovok": "Si toca el Gordo de la Lotería de Navidad, ¿puede perder la pensión o el Ingreso Mínimo Vital?",
+     "ssylka": "https://www.expansion.com/economia/2026/12/22/toca-gordo-loteria-navidad-perder-pension-ingreso-minimo-vital.html",
+     "vremya": "2026-12-22T10:53Z"
     }
    ]
   },
@@ -363,6 +365,41 @@
    ]
   },
   {
+   "tema": "¿Cuánto recauda Hacienda con la Lotería de Navidad? ¿Qué premios hay que declarar?",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "El País"
+   ],
+   "pervoe": "2026-12-22T07:40Z",
+   "poslednee": "2026-12-22T10:12Z",
+   "ssylki": [
+    "https://www.20minutos.es/loterias/loteria-navidad/cuanto-se-queda-hacienda-premio-loteria-navidad-gordo-gravamen-impuesto_5655229_0.html",
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/gordo-loteria-navidad-vivienda-cuando-amortizar-cancelar-hipoteca-cuanto-destinar-compra-una-casa_7076540_0.html",
+    "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Cuánto se queda Hacienda de cada uno de los premios de la Lotería de Navidad",
+     "ssylka": "https://www.20minutos.es/loterias/loteria-navidad/cuanto-se-queda-hacienda-premio-loteria-navidad-gordo-gravamen-impuesto_5655229_0.html",
+     "vremya": "2026-12-22T07:40Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gordo de la Lotería de Navidad y la vivienda: cuándo amortizar o cancelar la hipoteca y cuánto destinar a la compra de una casa",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gordo-loteria-navidad-vivienda-cuando-amortizar-cancelar-hipoteca-cuanto-destinar-compra-una-casa_7076540_0.html",
+     "vremya": "2026-12-22T09:52Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "¿Cuánto recauda Hacienda con la Lotería de Navidad? ¿Qué premios hay que declarar?",
+     "ssylka": "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html",
+     "vremya": "2026-12-22T10:12Z"
+    }
+   ]
+  },
+  {
    "tema": "El Gobierno declara Lugar de Memoria de Democrática la antigua cárcel de Yeserías - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
@@ -426,30 +463,22 @@
    ]
   },
   {
-   "tema": "El temporal de nieve afecta a 21 carreteras, cuatro de ellas con tramos cortados - EFE - Agencia de noticias",
-   "izdaniy": 2,
+   "tema": "Mohamed VI no amenazó a España si retira ayudas a marroquíes - EFE Verifica",
+   "izdaniy": 1,
    "izdaniya": [
-    "EFE",
-    "El Mundo"
+    "EFE"
    ],
-   "pervoe": "2026-12-22T06:13Z",
-   "poslednee": "2026-12-22T07:00Z",
+   "pervoe": "2026-12-22T12:02Z",
+   "poslednee": "2026-12-22T12:02Z",
    "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/22/6b2a145de4d4d829158b456f.html",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE52NEZ0S2hkMTdmMnFKZFlkbTVWb3owVnB5ZVBCVkRqMTVGaUlnRlN2VlRrT2pSQ1dkaWM0X2RPUjRxUXdaS01mcnI2eXpjZXB5ckZPWFNRUFdLRnVvZkE5YkJrUElwRGJIQWlWM0dzWHlEOFlweHpFcTE1MC0?oc=5"
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVE5WblFOYTdEUnlNWnUxQ25GZEUtYkZrUUprUVlVV0tDOFMxRVFwM01LamhmUnFTSkNRWjVvdDFJOWdMLXhLX1JOMV81eEw4Vl80RXBoalluWHBFamhfQUN6a2d5WklUTWdmUWNZMTJZYmJvZV80dllPaGZ5V0xEV1Ewd0FWb0p0eFE?oc=5"
    ],
    "zametki": [
     {
-     "izd": "El Mundo",
-     "zagolovok": "El temporal de nieve afecta a 21 carreteras, cuatro de ellas con tramos cortados",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a145de4d4d829158b456f.html",
-     "vremya": "2026-12-22T06:13Z"
-    },
-    {
      "izd": "EFE",
-     "zagolovok": "El temporal de nieve afecta a 21 carreteras, cuatro de ellas con tramos cortados - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52NEZ0S2hkMTdmMnFKZFlkbTVWb3owVnB5ZVBCVkRqMTVGaUlnRlN2VlRrT2pSQ1dkaWM0X2RPUjRxUXdaS01mcnI2eXpjZXB5ckZPWFNRUFdLRnVvZkE5YkJrUElwRGJIQWlWM0dzWHlEOFlweHpFcTE1MC0?oc=5",
-     "vremya": "2026-12-22T07:00Z"
+     "zagolovok": "Mohamed VI no amenazó a España si retira ayudas a marroquíes - EFE Verifica",
+     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVE5WblFOYTdEUnlNWnUxQ25GZEUtYkZrUUprUVlVV0tDOFMxRVFwM01LamhmUnFTSkNRWjVvdDFJOWdMLXhLX1JOMV81eEw4Vl80RXBoalluWHBFamhfQUN6a2d5WklUTWdmUWNZMTJZYmJvZV80dllPaGZ5V0xEV1Ewd0FWb0p0eFE?oc=5",
+     "vremya": "2026-12-22T12:02Z"
     }
    ]
   },
@@ -470,6 +499,26 @@
      "zagolovok": "Illa avisa a PP y Vox: defenderá a ultranza el autogobierno y el tope a los alquileres",
      "ssylka": "https://www.expansion.com/catalunya/2026/12/22/illa-avisa-pp-vox-defendera-ultranza-autogobierno-tope-alquileres.html",
      "vremya": "2026-12-22T11:47Z"
+    }
+   ]
+  },
+  {
+   "tema": "El nuevo Congreso tendrá diez grupos parlamentarios, uno más que la legislatura que acaba",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-22T11:32Z",
+   "poslednee": "2026-12-22T11:32Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-nuevo-congreso-tendra-diez-grupos-parlamentarios-mas-legislatura-acaba-20261222123208.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El nuevo Congreso tendrá diez grupos parlamentarios, uno más que la legislatura que acaba",
+     "ssylka": "https://www.europapress.es/nacional/noticia-nuevo-congreso-tendra-diez-grupos-parlamentarios-mas-legislatura-acaba-20261222123208.html",
+     "vremya": "2026-12-22T11:32Z"
     }
    ]
   },
@@ -852,6 +901,26 @@
      "zagolovok": "El Congreso se prepara para votar la convalidación de cuatro decretos anteriores al 29N y el de subida de pensiones",
      "ssylka": "https://www.europapress.es/nacional/noticia-congreso-prepara-votar-convalidacion-cuatro-decretos-anteriores-29n-subida-pensiones-20261222080459.html",
      "vremya": "2026-12-22T07:04Z"
+    }
+   ]
+  },
+  {
+   "tema": "El temporal de nieve afecta a 21 carreteras, cuatro de ellas con tramos cortados - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-22T07:00Z",
+   "poslednee": "2026-12-22T07:00Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE52NEZ0S2hkMTdmMnFKZFlkbTVWb3owVnB5ZVBCVkRqMTVGaUlnRlN2VlRrT2pSQ1dkaWM0X2RPUjRxUXdaS01mcnI2eXpjZXB5ckZPWFNRUFdLRnVvZkE5YkJrUElwRGJIQWlWM0dzWHlEOFlweHpFcTE1MC0?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El temporal de nieve afecta a 21 carreteras, cuatro de ellas con tramos cortados - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52NEZ0S2hkMTdmMnFKZFlkbTVWb3owVnB5ZVBCVkRqMTVGaUlnRlN2VlRrT2pSQ1dkaWM0X2RPUjRxUXdaS01mcnI2eXpjZXB5ckZPWFNRUFdLRnVvZkE5YkJrUElwRGJIQWlWM0dzWHlEOFlweHpFcTE1MC0?oc=5",
+     "vremya": "2026-12-22T07:00Z"
     }
    ]
   },
