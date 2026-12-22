@@ -88,13 +88,13 @@
 2026-12-18 | https://kalmykovgroup.com/gaidy/oshibki-perehod-s-zashchity-na-vnzh-ua | 18.12
 2026-12-18 | https://kalmykovgroup.com/polezno/pmzh-posle-vremennoy-zashchity | 18.12
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/pmzh-posle-vremennoy-zashchity | 19.12 запрошен
-2026-12-18 | https://kalmykovgroup.com/polezno/arenda-kvartiry-v-ispanii-polnyy-gayd | 
+2026-12-18 | https://kalmykovgroup.com/polezno/arenda-kvartiry-v-ispanii-polnyy-gayd | 22.12
 2026-12-18 | https://kalmykovgroup.com/polezno/nie-i-tie-v-chem-raznitsa-i-kak-prodlit | 19.12 запрошен
 2026-12-18 | https://kalmykovgroup.com/polezno/obmen-voditelskih-prav-v-ispanii-2027 | 19.12 запрошен
 2026-12-18 | https://kalmykovgroup.com/polezno/podtverzhdenie-diploma-v-ispanii-2027 | 19.12 запрошен
 2026-12-18 | https://kalmykovgroup.com/polezno/propiska-v-ispanii-empadronamiento-kak-sdelat | 19.12 запрошен
 2026-12-18 | https://kalmykovgroup.com/polezno/ukrainskie-prava-v-ispanii-kogda-menyat | 19.12 запрошен
-2026-12-18 | https://kalmykovgroup.com/polezno/ua/arenda-kvartiry-v-ispanii-polnyy-gayd | 
+2026-12-18 | https://kalmykovgroup.com/polezno/ua/arenda-kvartiry-v-ispanii-polnyy-gayd | 22.12
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/ukrainskie-prava-v-ispanii-kogda-menyat | 
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/zalog-i-propiska-pri-vyezde | 
 2026-12-18 | https://kalmykovgroup.com/kalkulyator/rastamozhka/ | 21.12 уже в индексе
@@ -111,7 +111,7 @@
 2026-12-18 | https://kalmykovgroup.com/shkoly/espanole/ua | 
 2026-12-18 | https://kalmykovgroup.com/shkoly/euroace/ua | 
 2026-12-18 | https://kalmykovgroup.com/upravlenie/ua | 
-2026-12-18 | https://kalmykovgroup.com/gaidy/shtrafy-v-ispanii | 
+2026-12-18 | https://kalmykovgroup.com/gaidy/shtrafy-v-ispanii | 22.12
 2026-12-18 | https://kalmykovgroup.com/polezno/avariynyy-mayachok-v-16-v-ispanii | 
 2026-12-18 | https://kalmykovgroup.com/polezno/gde-kupit-tehniku-deshevle-v-ispanii | 
 2026-12-18 | https://kalmykovgroup.com/polezno/kak-proverit-hozyaina-kvartiry-v-ispanii | 
@@ -152,8 +152,8 @@
 2026-12-21 | https://kalmykovgroup.com/en/guides/basic-bank-account-spain | 21.12 уже в индексе
 2026-12-21 | https://kalmykovgroup.com/es/guias/cuenta-de-pago-basica-espana | 21.12 уже в индексе
 2026-12-21 | https://kalmykovgroup.com/es/guias/como-va-lo-mio-nacionalidad-dehu | 
-2026-12-21 | https://kalmykovgroup.com/polezno/pereoformit-svet-na-sebya-v-semnoy-kvartire | 
-2026-12-21 | https://kalmykovgroup.com/polezno/ua/pereoformit-svet-na-sebya-v-semnoy-kvartire | 
+2026-12-21 | https://kalmykovgroup.com/polezno/pereoformit-svet-na-sebya-v-semnoy-kvartire | 22.12 уже в индексе
+2026-12-21 | https://kalmykovgroup.com/polezno/ua/pereoformit-svet-na-sebya-v-semnoy-kvartire | 22.12
 2026-12-21 | https://kalmykovgroup.com/en/guides/change-electricity-contract-name-spain-rental | 
 2026-12-21 | https://kalmykovgroup.com/es/guias/cambiar-titular-luz-piso-alquiler | 
 2026-12-21 | https://kalmykovgroup.com/polezno/arraigo-dlya-ukraintsev-posle-vremennoy-zashchity | 21.12 запрошено
