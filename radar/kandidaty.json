@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-22T17:21Z",
+ "obnovleno": "2026-12-22T17:41Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 19 свежих",
-  "RTVE: 2 подходящих из 85 свежих",
-  "El País: 2 подходящих из 13 свежих",
-  "El Mundo: 1 подходящих из 5 свежих",
-  "20minutos: 2 подходящих из 14 свежих",
-  "Europa Press: 2 подходящих из 5 свежих",
+  "EFE: 3 подходящих из 18 свежих",
+  "RTVE: 3 подходящих из 96 свежих",
+  "El País: 2 подходящих из 11 свежих",
+  "El Mundo: 1 подходящих из 6 свежих",
+  "20minutos: 3 подходящих из 14 свежих",
+  "Europa Press: 3 подходящих из 5 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados",
+   "tema": "El Congreso concluye la acreditación de diputados electos, con Feijóo, Abascal, Colau y Rufián entre los últimos",
    "izdaniy": 7,
    "izdaniya": [
     "20minutos",
@@ -24,7 +24,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-22T11:54Z",
-   "poslednee": "2026-12-22T15:46Z",
+   "poslednee": "2026-12-22T17:28Z",
    "ssylki": [
     "https://www.elmundo.es/espana/2026/12/22/6b2a64b021efa0b8098b4573.html",
     "https://www.expansion.com/economia/2026/12/22/cayetana-alvarez-toledo-presidira-congreso-pedro-rollan-senado.html",
@@ -113,6 +113,24 @@
      "zagolovok": "Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados",
      "ssylka": "https://elpais.com/espana/2026-12-22/cayetana-alvarez-de-toledo-presidira-el-congreso-de-los-diputados.html",
      "vremya": "2026-12-22T15:46Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "¿Por qué es tan importante el reparto de la Mesa del Congreso? Llega el primer pacto de poder entre PP y Vox - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcDdXOGZnb3l2RXBpSHVjcVFaNzFZN0x5SWl0dlVSbVlQbEprMDAyVDJQQUNveHh4X081MW5qcWcyRWdPdkwxdl9GNFd1aG1JZkVaSkJqdlRJa3VubEt2Qm5pWVJaemwyX2M5RUdLNTRSRTgxcUhDV2w2LTBwVFprZjBFNVVuRF9NX0J6LTZRQS1ldnZmMDhwc1pKeFozVFU?oc=5",
+     "vremya": "2026-12-22T16:47Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Gobierno, PP y Vox retoman el traspaso entre reproches y acusaciones de \"obstrucción\"",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-pp-vox-retoman-este-martes-traspaso-poderes-entre-reproches-cruzados-acusaciones-obstruccion_7076866_0.html",
+     "vremya": "2026-12-22T17:06Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Congreso concluye la acreditación de diputados electos, con Feijóo, Abascal, Colau y Rufián entre los últimos",
+     "ssylka": "https://www.europapress.es/nacional/noticia-congreso-concluye-acreditacion-diputados-electos-feijoo-abascal-colau-rufian-ultimos-20261222182844.html",
+     "vremya": "2026-12-22T17:28Z"
     }
    ]
   },
@@ -405,6 +423,46 @@
      "zagolovok": "Illa avisa de que serán \"radicales\" en la defensa del autogobierno de Cataluña ante la llegada de PP y Vox al Gobierno",
      "ssylka": "https://www.20minutos.es/cataluna/barcelona/illa-avisa-que-seran-radicales-defensa-autogobierno-catalunya-ante-llegada-pp-vox-gobierno_7076719_0.html",
      "vremya": "2026-12-22T12:20Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Gestora del PSOE acuerda celebrar las conferencias políticas municipal y autonómica ante las elecciones de mayo",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-22T17:35Z",
+   "poslednee": "2026-12-22T17:35Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-gestora-psoe-acuerda-celebrar-conferencias-politicas-municipal-autonomica-elecciones-mayo-20261222183531.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "La Gestora del PSOE acuerda celebrar las conferencias políticas municipal y autonómica ante las elecciones de mayo",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gestora-psoe-acuerda-celebrar-conferencias-politicas-municipal-autonomica-elecciones-mayo-20261222183531.html",
+     "vremya": "2026-12-22T17:35Z"
+    }
+   ]
+  },
+  {
+   "tema": "Un juzgado de Madrid abre diligencias contra Bono por tráfico de influencias - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-22T17:05Z",
+   "poslednee": "2026-12-22T17:05Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdXpLTHhNc1pQWlcwTS1uVmZRYUc4bXZTUUtjNjRSZUtFcHYybF9KZnlla2VIemNHMXpYcUVLb05PelRhTzJiVHA0ZVEyN1laSnBubHBzNzVTSnVWZUM5X0t2a29XQzNVWUNMdzBkOFFYakRJX1oxUHJnQ2Jxcy1ybjZmSUNQZzRVanY4UGVHQWNud3lDVVlYX2UzcGRTQkZOWHkwekIwTGVUazJ3V3VlbzJ4MXlDWTR1dXI2dTNPcmdDTXl4X0pXX0FNOFZTSHNGeXlmMWF5YllMN08wR1dzeW1kYmRLRklUMVZmNTlyc28?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Un juzgado de Madrid abre diligencias contra Bono por tráfico de influencias - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdXpLTHhNc1pQWlcwTS1uVmZRYUc4bXZTUUtjNjRSZUtFcHYybF9KZnlla2VIemNHMXpYcUVLb05PelRhTzJiVHA0ZVEyN1laSnBubHBzNzVTSnVWZUM5X0t2a29XQzNVWUNMdzBkOFFYakRJX1oxUHJnQ2Jxcy1ybjZmSUNQZzRVanY4UGVHQWNud3lDVVlYX2UzcGRTQkZOWHkwekIwTGVUazJ3V3VlbzJ4MXlDWTR1dXI2dTNPcmdDTXl4X0pXX0FNOFZTSHNGeXlmMWF5YllMN08wR1dzeW1kYmRLRklUMVZmNTlyc28?oc=5",
+     "vremya": "2026-12-22T17:05Z"
     }
    ]
   },
@@ -766,46 +824,6 @@
      "zagolovok": "Mohamed VI no amenazó a España si retira ayudas a marroquíes - EFE Verifica",
      "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVE5WblFOYTdEUnlNWnUxQ25GZEUtYkZrUUprUVlVV0tDOFMxRVFwM01LamhmUnFTSkNRWjVvdDFJOWdMLXhLX1JOMV81eEw4Vl80RXBoalluWHBFamhfQUN6a2d5WklUTWdmUWNZMTJZYmJvZV80dllPaGZ5V0xEV1Ewd0FWb0p0eFE?oc=5",
      "vremya": "2026-12-22T12:02Z"
-    }
-   ]
-  },
-  {
-   "tema": "El nuevo Congreso tendrá diez grupos parlamentarios, uno más que la legislatura que acaba",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-22T11:32Z",
-   "poslednee": "2026-12-22T11:32Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-nuevo-congreso-tendra-diez-grupos-parlamentarios-mas-legislatura-acaba-20261222123208.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El nuevo Congreso tendrá diez grupos parlamentarios, uno más que la legislatura que acaba",
-     "ssylka": "https://www.europapress.es/nacional/noticia-nuevo-congreso-tendra-diez-grupos-parlamentarios-mas-legislatura-acaba-20261222123208.html",
-     "vremya": "2026-12-22T11:32Z"
-    }
-   ]
-  },
-  {
-   "tema": "El temporal de nieve afecta a 30 carreteras, cuatro de ellas cortadas - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-22T11:22Z",
-   "poslednee": "2026-12-22T11:22Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE52NEZ0S2hkMTdmMnFKZFlkbTVWb3owVnB5ZVBCVkRqMTVGaUlnRlN2VlRrT2pSQ1dkaWM0X2RPUjRxUXdaS01mcnI2eXpjZXB5ckZPWFNRUFdLRnVvZkE5YkJrUElwRGJIQWlWM0dzWHlEOFlweHpFcTE1MC0?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El temporal de nieve afecta a 30 carreteras, cuatro de ellas cortadas - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52NEZ0S2hkMTdmMnFKZFlkbTVWb3owVnB5ZVBCVkRqMTVGaUlnRlN2VlRrT2pSQ1dkaWM0X2RPUjRxUXdaS01mcnI2eXpjZXB5ckZPWFNRUFdLRnVvZkE5YkJrUElwRGJIQWlWM0dzWHlEOFlweHpFcTE1MC0?oc=5",
-     "vremya": "2026-12-22T11:22Z"
     }
    ]
   }
