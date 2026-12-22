@@ -160,3 +160,7 @@
 2026-12-21 | https://kalmykovgroup.com/polezno/ua/arraigo-dlya-ukraintsev-posle-vremennoy-zashchity | 21.12 запрошено
 2026-12-22 | https://kalmykovgroup.com/en/guides/spain-strikes-calendar | 
 2026-12-22 | https://kalmykovgroup.com/es/guias/huelgas-espana-calendario | 
+2026-12-22 | https://kalmykovgroup.com/polezno/ispaniya-za-10-dney-marshrut | 
+2026-12-22 | https://kalmykovgroup.com/polezno/ua/ispaniya-za-10-dney-marshrut | 
+2026-12-22 | https://kalmykovgroup.com/en/guides/spain-itinerary-10-days | 
+2026-12-22 | https://kalmykovgroup.com/es/guias/espana-en-10-dias-ruta-en-tren | 
