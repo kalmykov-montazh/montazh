@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-22T13:18Z",
+ "obnovleno": "2026-12-22T13:38Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 28 свежих",
-  "RTVE: 2 подходящих из 99 свежих",
-  "El País: 5 подходящих из 22 свежих",
+  "EFE: 6 подходящих из 23 свежих",
+  "RTVE: 3 подходящих из 100 свежих",
+  "El País: 5 подходящих из 18 свежих",
   "El Mundo: 7 подходящих из 19 свежих",
-  "20minutos: 7 подходящих из 47 свежих",
-  "Europa Press: 4 подходящих из 7 свежих",
+  "20minutos: 7 подходящих из 35 свежих",
+  "Europa Press: 3 подходящих из 6 свежих",
   "Expansión: 2 подходящих из 2 свежих"
  ],
  "temy": [
@@ -106,7 +106,7 @@
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMUpkSkUwZHI4QUF1dE8yNEZEQ1Z3WlRfRjJ1OGpzdDJ6aEhlbmZlak9tSDRuVi1hUVB2bkRaMVFMMjRzSVVQeTVZQjgwVXB1MTBma1daUXp2MFJYM2I4SW1vcE1fVHFlN3N2MEhxU0JveVBPUWExTkRob0NIbG5scEZB?oc=5",
     "https://www.europapress.es/nacional/noticia-abascal-da-hecha-investidura-feijoo-cree-pp-vox-podrian-llegar-consultas-rey-acuerdo-20261222133028.html",
     "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
-    "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html"
+    "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html"
    ],
    "zametki": [
     {
@@ -152,6 +152,12 @@
      "vremya": "2026-12-22T12:52Z"
     },
     {
+     "izd": "20minutos",
+     "zagolovok": "Abascal dice que la investidura de Feijóo está garantizada pero no asegura llegar a las consultas del Rey con un acuerdo con el PP",
+     "ssylka": "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html",
+     "vremya": "2026-12-22T12:52Z"
+    },
+    {
      "izd": "El País",
      "zagolovok": "Vox despeja la investidura de Feijóo, pero mantiene la incógnita sobre su entrada en el Gobierno",
      "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
@@ -160,7 +166,7 @@
    ]
   },
   {
-   "tema": "PNV y CC sellan su grupo parlamentario conjunto en el Congreso, con Maribel Vaquero como portavoz",
+   "tema": "El PNV y Coalición Canaria tendrán grupo propio en el Congreso de los Diputados con Maribel Vaquero de portavoz - RTVE.es",
    "izdaniy": 5,
    "izdaniya": [
     "20minutos",
@@ -170,7 +176,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-22T09:00Z",
-   "poslednee": "2026-12-22T12:54Z",
+   "poslednee": "2026-12-22T12:57Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-bng-adelante-andalucia-constituiran-propio-grupo-congreso-toda-legislatura-20261222100023.html",
     "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
@@ -178,8 +184,8 @@
     "https://www.20minutos.es/nacional/adelante-andalucia-bng-constituyen-un-grupo-parlamentario-conjunto-congreso_7076546_0.html",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLTRtX2hXUGM1a3poUURxajRadFp3aGJka2lEdnVSOVFQcno1TjFxOUpaN3Q1aE5RQWhyWVBQTk82LXo0OXBkbXBUTHUzX2pibzRRUEtwckMwcjNBeHliY1dnYy1TNjkxbHAzWGxUZkVTVTFTMHEzSE1XTHVkMmxnX0pUVDdELXU0X2lXdjl5MA?oc=5",
     "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/abstencion-pnv-pone-peligro-decreto-que-amplia-los-permisos-laborales-por-fallecimiento-nacimiento-cuidado_7076607_0.html"
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5"
    ],
    "zametki": [
     {
@@ -220,6 +226,12 @@
     },
     {
      "izd": "EFE",
+     "zagolovok": "Rufián destaca como un «acto de madurez» la entrada de ERC en la Mesa del Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5",
+     "vremya": "2026-12-22T09:47Z"
+    },
+    {
+     "izd": "EFE",
      "zagolovok": "El decreto de permisos laborales, en peligro tras anunciar el PNV que se abstendrá - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
      "vremya": "2026-12-22T10:07Z"
@@ -237,16 +249,16 @@
      "vremya": "2026-12-22T10:47Z"
     },
     {
-     "izd": "EFE",
-     "zagolovok": "La abstención de Junts salvará la convalidación del decreto de permisos laborales - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
-     "vremya": "2026-12-22T12:15Z"
-    },
-    {
      "izd": "Europa Press",
      "zagolovok": "PNV y CC sellan su grupo parlamentario conjunto en el Congreso, con Maribel Vaquero como portavoz",
      "ssylka": "https://www.europapress.es/nacional/noticia-pnv-cc-sellan-grupo-parlamentario-conjunto-congreso-maribel-vaquero-portavoz-20261222135447.html",
      "vremya": "2026-12-22T12:54Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El PNV y Coalición Canaria tendrán grupo propio en el Congreso de los Diputados con Maribel Vaquero de portavoz - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlBXbjlQXzJCMkFyMnpvX1V6REw5RG53RzhIZENRSlB2TWJsM0FtZ0VKU3RTVS01b3EyeWw2WURCc3J6dnF5aFRDWUUxcFdPd05IYS1zUDBTRzB1SlVNbDBqRUlsSlJ5Yy13VDY2Y2xpOXQwYWd0RGxwQUdZaUkxTlN5QzY5SjNGYUNzdWZQY1BMNTlWTHF5WjZPaEtlU1p4U0RJaUxJOWNhbTc4WG5hdEoxN2FuV3hoN1pXcTZn?oc=5",
+     "vremya": "2026-12-22T12:57Z"
     }
    ]
   },
@@ -306,38 +318,38 @@
    "tema": "\"La IA no te puede ayudar a ganar la Lotería de Navidad\" - RTVE.es",
    "izdaniy": 4,
    "izdaniya": [
-    "EFE",
-    "El Mundo",
+    "20minutos",
+    "El País",
     "Expansión",
     "RTVE"
    ],
-   "pervoe": "2026-12-22T07:24Z",
+   "pervoe": "2026-12-22T07:40Z",
    "poslednee": "2026-12-22T12:23Z",
    "ssylki": [
-    "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a2477fdddff13268b45c9.html",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlVsNnY1UG5xMWQwVmxRS1JWbllVMU1kM3J1WWVEb2tuSlluREl0SXlfNFhZcW83ejhaeDduY1B5cTJmWUpwd21xYUZ4TE90LVpjZWFBT2Z4OTQ4WG5pN2VBSU1XVWJJZlRCQ2ZHdEU3bXhXN2tnVUV2VVVwUG9xbDJXY09yLUdKTERv?oc=5",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEQyNl9kMUs3MTVzZUF4NnVGbWU5WUZtS1laa21iZWdtVjkteUJGbWJJREV3V0FhX25NRjJPWGtLbEQ0ZzhpUWJrRlozcmVjNUV4RmUtQklXUW1OeHJ5VVE5Mnl2UDd6NUxXZUxxWUZZLWpNMi0yMDlpN01CLTRzUXpwTDBkeHliQ3h1RlRlQkVTWXJtcExHUVdHcERnRWljOTE5eXRyOUhiNDk2TEdxRmpZT3loSVNKTFQ4MQ?oc=5",
+    "https://www.20minutos.es/loterias/loteria-navidad/cuanto-se-queda-hacienda-premio-loteria-navidad-gordo-gravamen-impuesto_5655229_0.html",
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/gordo-loteria-navidad-vivienda-cuando-amortizar-cancelar-hipoteca-cuanto-destinar-compra-una-casa_7076540_0.html",
+    "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html",
     "https://www.expansion.com/economia/2026/12/22/toca-gordo-loteria-navidad-perder-pension-ingreso-minimo-vital.html",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkQ2NGJ3NXdZb0Zfam1GY3FueFR4ZGpUZlF2akdRUjV4ZndablBxd2ZsbTh6UjFjOFhOTUx0RG1Oc2VjTlZhd1ZGVjFuN29IaGh0dktaaGRzUXVXQlZHUUpkX19YN3N4TU9LTXhMMEYxeGdxeUMyMnBob0tHVk5IWkEzQlU4R1d3RVV2X2dhRE1pYlhldTA4Sk50Q0REY3R4YU5xN2xFVXhXN0txNTV2Wi1UWkQ?oc=5"
    ],
    "zametki": [
     {
-     "izd": "El Mundo",
-     "zagolovok": "¿Dónde puedes comprar vivienda si te toca El Gordo de la Lotería de Navidad? Su precio reduce el alcance del premio",
-     "ssylka": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a2477fdddff13268b45c9.html",
-     "vremya": "2026-12-22T07:24Z"
+     "izd": "20minutos",
+     "zagolovok": "Cuánto se queda Hacienda de cada uno de los premios de la Lotería de Navidad",
+     "ssylka": "https://www.20minutos.es/loterias/loteria-navidad/cuanto-se-queda-hacienda-premio-loteria-navidad-gordo-gravamen-impuesto_5655229_0.html",
+     "vremya": "2026-12-22T07:40Z"
     },
     {
-     "izd": "EFE",
-     "zagolovok": "¿Dónde puedes comprar vivienda si te toca El Gordo? - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlVsNnY1UG5xMWQwVmxRS1JWbllVMU1kM3J1WWVEb2tuSlluREl0SXlfNFhZcW83ejhaeDduY1B5cTJmWUpwd21xYUZ4TE90LVpjZWFBT2Z4OTQ4WG5pN2VBSU1XVWJJZlRCQ2ZHdEU3bXhXN2tnVUV2VVVwUG9xbDJXY09yLUdKTERv?oc=5",
-     "vremya": "2026-12-22T08:13Z"
+     "izd": "20minutos",
+     "zagolovok": "El Gordo de la Lotería de Navidad y la vivienda: cuándo amortizar o cancelar la hipoteca y cuánto destinar a la compra de una casa",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gordo-loteria-navidad-vivienda-cuando-amortizar-cancelar-hipoteca-cuanto-destinar-compra-una-casa_7076540_0.html",
+     "vremya": "2026-12-22T09:52Z"
     },
     {
-     "izd": "EFE",
-     "zagolovok": "La vivienda y la sanidad, principales problemas para la ciudadanía, según una encuesta - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEQyNl9kMUs3MTVzZUF4NnVGbWU5WUZtS1laa21iZWdtVjkteUJGbWJJREV3V0FhX25NRjJPWGtLbEQ0ZzhpUWJrRlozcmVjNUV4RmUtQklXUW1OeHJ5VVE5Mnl2UDd6NUxXZUxxWUZZLWpNMi0yMDlpN01CLTRzUXpwTDBkeHliQ3h1RlRlQkVTWXJtcExHUVdHcERnRWljOTE5eXRyOUhiNDk2TEdxRmpZT3loSVNKTFQ4MQ?oc=5",
-     "vremya": "2026-12-22T09:22Z"
+     "izd": "El País",
+     "zagolovok": "¿Cuánto recauda Hacienda con la Lotería de Navidad? ¿Qué premios hay que declarar?",
+     "ssylka": "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html",
+     "vremya": "2026-12-22T10:12Z"
     },
     {
      "izd": "Expansión",
@@ -350,6 +362,34 @@
      "zagolovok": "\"La IA no te puede ayudar a ganar la Lotería de Navidad\" - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkQ2NGJ3NXdZb0Zfam1GY3FueFR4ZGpUZlF2akdRUjV4ZndablBxd2ZsbTh6UjFjOFhOTUx0RG1Oc2VjTlZhd1ZGVjFuN29IaGh0dktaaGRzUXVXQlZHUUpkX19YN3N4TU9LTXhMMEYxeGdxeUMyMnBob0tHVk5IWkEzQlU4R1d3RVV2X2dhRE1pYlhldTA4Sk50Q0REY3R4YU5xN2xFVXhXN0txNTV2Wi1UWkQ?oc=5",
      "vremya": "2026-12-22T12:23Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Constitucional suspende temporalmente la “prioridad nacional” en vivienda y ayudas sociales acordada por PP y Vox en Valencia",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "El País"
+   ],
+   "pervoe": "2026-12-22T12:39Z",
+   "poslednee": "2026-12-22T12:50Z",
+   "ssylki": [
+    "https://www.elmundo.es/comunidad-valenciana/2026/12/22/6b2a6af1fdddff1f278b457c.html",
+    "https://elpais.com/espana/2026-12-22/el-constitucional-admite-el-recurso-a-la-ley-valenciana-que-recoge-la-prioridad-nacional.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Constitucional suspende la \"prioridad nacional\" en vivienda y ayudas públicas que pactó el PP valenciano con Vox",
+     "ssylka": "https://www.elmundo.es/comunidad-valenciana/2026/12/22/6b2a6af1fdddff1f278b457c.html",
+     "vremya": "2026-12-22T12:39Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El Constitucional suspende temporalmente la “prioridad nacional” en vivienda y ayudas sociales acordada por PP y Vox en Valencia",
+     "ssylka": "https://elpais.com/espana/2026-12-22/el-constitucional-admite-el-recurso-a-la-ley-valenciana-que-recoge-la-prioridad-nacional.html",
+     "vremya": "2026-12-22T12:50Z"
     }
    ]
   },
@@ -382,17 +422,18 @@
    ]
   },
   {
-   "tema": "El Congreso aprobará la prórroga del impuesto a la banca con el apoyo de Junts - EFE - Agencia de noticias",
+   "tema": "La abstención de Junts salvará la convalidación del decreto de permisos laborales - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
     "EFE",
     "El Mundo"
    ],
    "pervoe": "2026-12-22T08:37Z",
-   "poslednee": "2026-12-22T11:47Z",
+   "poslednee": "2026-12-22T12:15Z",
    "ssylki": [
     "https://www.elmundo.es/economia/2026/12/22/6b2a3091fc6c83756f8b45a5.html",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMUVhS0JTNDJXenFfYVF6WkNYM1FBaUpZQ0lENTJPWXdKWDFhTFlVZlZiRW15aTJuOFNGcDRadDNpc0FNbWpsckRUVHNFTHRueUk1NjMtRjRPZVE4bHVzd1pQSlBDNi1MaU14by1zM2VxdDNENnQzVQ?oc=5"
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMUVhS0JTNDJXenFfYVF6WkNYM1FBaUpZQ0lENTJPWXdKWDFhTFlVZlZiRW15aTJuOFNGcDRadDNpc0FNbWpsckRUVHNFTHRueUk1NjMtRjRPZVE4bHVzd1pQSlBDNi1MaU14by1zM2VxdDNENnQzVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5"
    ],
    "zametki": [
     {
@@ -406,6 +447,12 @@
      "zagolovok": "El Congreso aprobará la prórroga del impuesto a la banca con el apoyo de Junts - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMUVhS0JTNDJXenFfYVF6WkNYM1FBaUpZQ0lENTJPWXdKWDFhTFlVZlZiRW15aTJuOFNGcDRadDNpc0FNbWpsckRUVHNFTHRueUk1NjMtRjRPZVE4bHVzd1pQSlBDNi1MaU14by1zM2VxdDNENnQzVQ?oc=5",
      "vremya": "2026-12-22T11:47Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La abstención de Junts salvará la convalidación del decreto de permisos laborales - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
+     "vremya": "2026-12-22T12:15Z"
     }
    ]
   },
@@ -466,37 +513,22 @@
    ]
   },
   {
-   "tema": "¿Cuánto recauda Hacienda con la Lotería de Navidad? ¿Qué premios hay que declarar?",
-   "izdaniy": 2,
+   "tema": "Salud alerta de que la gripe alcanza los 114,62 casos por 100.000 habitantes en La Rioja - EFE - Agencia de noticias",
+   "izdaniy": 1,
    "izdaniya": [
-    "20minutos",
-    "El País"
+    "EFE"
    ],
-   "pervoe": "2026-12-22T07:40Z",
-   "poslednee": "2026-12-22T10:12Z",
+   "pervoe": "2026-12-22T13:35Z",
+   "poslednee": "2026-12-22T13:35Z",
    "ssylki": [
-    "https://www.20minutos.es/loterias/loteria-navidad/cuanto-se-queda-hacienda-premio-loteria-navidad-gordo-gravamen-impuesto_5655229_0.html",
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/gordo-loteria-navidad-vivienda-cuando-amortizar-cancelar-hipoteca-cuanto-destinar-compra-una-casa_7076540_0.html",
-    "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html"
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcWM3TEtDWkdZdE9JQ1dXLWFibmVwaHhIN2paYjNwZHo1T05UcDZWRW1MWnRHcG92TklyLW53bThHbHFKa2JuTXNtZ1RkS0RLX3dDTWt1VDJKSExsUmNRZEE1SHNpZWtvSFlaSnpaa2k3d0hsenN6TkxoY1AwWVEyRE1VT0FDUlhxM0czeTlROVg4SEVsbXRRT2FtWWFQZUpsb1p4WkJnN01tUF9scktFd0RuSVIxbEJ5d2lYX2VZQlk5UQ?oc=5"
    ],
    "zametki": [
     {
-     "izd": "20minutos",
-     "zagolovok": "Cuánto se queda Hacienda de cada uno de los premios de la Lotería de Navidad",
-     "ssylka": "https://www.20minutos.es/loterias/loteria-navidad/cuanto-se-queda-hacienda-premio-loteria-navidad-gordo-gravamen-impuesto_5655229_0.html",
-     "vremya": "2026-12-22T07:40Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gordo de la Lotería de Navidad y la vivienda: cuándo amortizar o cancelar la hipoteca y cuánto destinar a la compra de una casa",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gordo-loteria-navidad-vivienda-cuando-amortizar-cancelar-hipoteca-cuanto-destinar-compra-una-casa_7076540_0.html",
-     "vremya": "2026-12-22T09:52Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "¿Cuánto recauda Hacienda con la Lotería de Navidad? ¿Qué premios hay que declarar?",
-     "ssylka": "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html",
-     "vremya": "2026-12-22T10:12Z"
+     "izd": "EFE",
+     "zagolovok": "Salud alerta de que la gripe alcanza los 114,62 casos por 100.000 habitantes en La Rioja - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcWM3TEtDWkdZdE9JQ1dXLWFibmVwaHhIN2paYjNwZHo1T05UcDZWRW1MWnRHcG92TklyLW53bThHbHFKa2JuTXNtZ1RkS0RLX3dDTWt1VDJKSExsUmNRZEE1SHNpZWtvSFlaSnpaa2k3d0hsenN6TkxoY1AwWVEyRE1VT0FDUlhxM0czeTlROVg4SEVsbXRRT2FtWWFQZUpsb1p4WkJnN01tUF9scktFd0RuSVIxbEJ5d2lYX2VZQlk5UQ?oc=5",
+     "vremya": "2026-12-22T13:35Z"
     }
    ]
   },
@@ -517,26 +549,6 @@
      "zagolovok": "Dónde ver nieve en Cataluña esta Navidad sin necesidad de esquiar: cinco destinos para disfrutar en familia",
      "ssylka": "https://www.20minutos.es/cataluna/barcelona/donde-ver-nieve-catalunya-esta-navidad-sin-necesidad-esquiar-cinco-destinos-para-disfrutar-familia_7076467_0.html",
      "vremya": "2026-12-22T12:41Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Constitucional suspende la \"prioridad nacional\" en vivienda y ayudas públicas que pactó el PP valenciano con Vox",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-22T12:39Z",
-   "poslednee": "2026-12-22T12:39Z",
-   "ssylki": [
-    "https://www.elmundo.es/comunidad-valenciana/2026/12/22/6b2a6af1fdddff1f278b457c.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Constitucional suspende la \"prioridad nacional\" en vivienda y ayudas públicas que pactó el PP valenciano con Vox",
-     "ssylka": "https://www.elmundo.es/comunidad-valenciana/2026/12/22/6b2a6af1fdddff1f278b457c.html",
-     "vremya": "2026-12-22T12:39Z"
     }
    ]
   },
@@ -828,29 +840,29 @@
    ]
   },
   {
-   "tema": "Rufián destaca como un «acto de madurez» la entrada de ERC en la Mesa del Congreso - EFE - Agencia de noticias",
+   "tema": "La vivienda y la sanidad, principales problemas para la ciudadanía, según una encuesta - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-22T07:27Z",
-   "poslednee": "2026-12-22T09:47Z",
+   "pervoe": "2026-12-22T08:13Z",
+   "poslednee": "2026-12-22T09:22Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeEhwV1Z5UkFrOGFPWWRlNTJOVTAxYUY3ZXBvWFpmVmRZUzVzNnNXRnNzb3dRT3NQc3NnSmNieUVUX0xabVBySVpaN2NNb1RycmZQMjV6SjdqemRyUXAwd3g4NlhMbW9nV2VUVXVJNWtWa0pXMHhSRXlWUzFwM3lBSkR3?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5"
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlVsNnY1UG5xMWQwVmxRS1JWbllVMU1kM3J1WWVEb2tuSlluREl0SXlfNFhZcW83ejhaeDduY1B5cTJmWUpwd21xYUZ4TE90LVpjZWFBT2Z4OTQ4WG5pN2VBSU1XVWJJZlRCQ2ZHdEU3bXhXN2tnVUV2VVVwUG9xbDJXY09yLUdKTERv?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEQyNl9kMUs3MTVzZUF4NnVGbWU5WUZtS1laa21iZWdtVjkteUJGbWJJREV3V0FhX25NRjJPWGtLbEQ0ZzhpUWJrRlozcmVjNUV4RmUtQklXUW1OeHJ5VVE5Mnl2UDd6NUxXZUxxWUZZLWpNMi0yMDlpN01CLTRzUXpwTDBkeHliQ3h1RlRlQkVTWXJtcExHUVdHcERnRWljOTE5eXRyOUhiNDk2TEdxRmpZT3loSVNKTFQ4MQ?oc=5"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "La actual Diputación Permanente del Congreso se despedirá votando el alza de las pensiones - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeEhwV1Z5UkFrOGFPWWRlNTJOVTAxYUY3ZXBvWFpmVmRZUzVzNnNXRnNzb3dRT3NQc3NnSmNieUVUX0xabVBySVpaN2NNb1RycmZQMjV6SjdqemRyUXAwd3g4NlhMbW9nV2VUVXVJNWtWa0pXMHhSRXlWUzFwM3lBSkR3?oc=5",
-     "vremya": "2026-12-22T07:27Z"
+     "zagolovok": "¿Dónde puedes comprar vivienda si te toca El Gordo? - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlVsNnY1UG5xMWQwVmxRS1JWbllVMU1kM3J1WWVEb2tuSlluREl0SXlfNFhZcW83ejhaeDduY1B5cTJmWUpwd21xYUZ4TE90LVpjZWFBT2Z4OTQ4WG5pN2VBSU1XVWJJZlRCQ2ZHdEU3bXhXN2tnVUV2VVVwUG9xbDJXY09yLUdKTERv?oc=5",
+     "vremya": "2026-12-22T08:13Z"
     },
     {
      "izd": "EFE",
-     "zagolovok": "Rufián destaca como un «acto de madurez» la entrada de ERC en la Mesa del Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5",
-     "vremya": "2026-12-22T09:47Z"
+     "zagolovok": "La vivienda y la sanidad, principales problemas para la ciudadanía, según una encuesta - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEQyNl9kMUs3MTVzZUF4NnVGbWU5WUZtS1laa21iZWdtVjkteUJGbWJJREV3V0FhX25NRjJPWGtLbEQ0ZzhpUWJrRlozcmVjNUV4RmUtQklXUW1OeHJ5VVE5Mnl2UDd6NUxXZUxxWUZZLWpNMi0yMDlpN01CLTRzUXpwTDBkeHliQ3h1RlRlQkVTWXJtcExHUVdHcERnRWljOTE5eXRyOUhiNDk2TEdxRmpZT3loSVNKTFQ4MQ?oc=5",
+     "vremya": "2026-12-22T09:22Z"
     }
    ]
   },
@@ -999,46 +1011,6 @@
      "zagolovok": "El Gobierno declara Lugar de Memoria de Democrática la antigua cárcel de Yeserías - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOGtLMkVUOFFmS2IzNDdHM1dmQV8wdlMyMG45MEJlQmtvUGNnSDRXTWFGVVVnNWxpUFY2SElMb2FLMG9xMlBXa2F5bnRMTTFXT2ZULWVfWlJjbjU5a0kzSmhpZ3lGOWhvRE5YNGZqdlBoWnpVd2dUZjlscG9BTkJQR2l3?oc=5",
      "vremya": "2026-12-22T08:23Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Seguridad Social paga una pensión a la hija soltera que convivió con su padre y lo cuidó hasta su muerte: así es la pensión en favor de familiares",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-22T07:28Z",
-   "poslednee": "2026-12-22T07:28Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2026/12/22/seguridad-social-paga-pension-hija-soltera-convivio-padre-cuido-muerte-asi-pension-favor-familiares.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "La Seguridad Social paga una pensión a la hija soltera que convivió con su padre y lo cuidó hasta su muerte: así es la pensión en favor de familiares",
-     "ssylka": "https://www.expansion.com/economia/2026/12/22/seguridad-social-paga-pension-hija-soltera-convivio-padre-cuido-muerte-asi-pension-favor-familiares.html",
-     "vremya": "2026-12-22T07:28Z"
-    }
-   ]
-  },
-  {
-   "tema": "El BOE publica la prórroga del escudo anticrisis, que incluye más tiempo para justificar ayudas del Moves III",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-22T07:24Z",
-   "poslednee": "2026-12-22T07:24Z",
-   "ssylki": [
-    "https://www.europapress.es/economia/macroeconomia-00338/noticia-boe-publica-prorroga-escudo-anticrisis-incluye-mas-tiempo-justificar-ayudas-moves-iii-20261222082406.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El BOE publica la prórroga del escudo anticrisis, que incluye más tiempo para justificar ayudas del Moves III",
-     "ssylka": "https://www.europapress.es/economia/macroeconomia-00338/noticia-boe-publica-prorroga-escudo-anticrisis-incluye-mas-tiempo-justificar-ayudas-moves-iii-20261222082406.html",
-     "vremya": "2026-12-22T07:24Z"
     }
    ]
   }
