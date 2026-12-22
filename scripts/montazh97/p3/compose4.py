@@ -1,3 +1,4 @@
+import os
 # Склейка нового формата (17.12.2026): хук из картинок GPT на весь экран, тело с лицом,
 # вставки по теме, один стиль субтитров, окошко сайта в песочном стиле, концовка с логотипом KG.
 import json, subprocess, sys, re
@@ -365,16 +366,11 @@ def main():
     if FACE_END:
         _c = Image.open(ep_).convert('RGBA'); _c = _c.crop(Image.fromarray((np.array(_c)[:, :, 3] > 30).astype(np.uint8) * 255).getbbox()); _av = max(SKR_NIZ[0], 260) - 40; _z = min(1010 / _c.width, _av / _c.height); _c = _c.resize((int(_c.width * _z), int(_c.height * _z)), Image.LANCZOS)
         end_pl_l = rgba_from_pil(_c); end_pl_y = 40 + (_av - _c.height) // 2; print('концовка: лицо в кадре, плашка', _c.size, 'y', end_pl_y)
-    # концовка записана только голосом: крупная карточка почти на пол-экрана вместо мелкой плашки (22.12.2026 23:45)
-    E = Image.new('RGBA', (W, H), (0, 0, 0, 0)); de = ImageDraw.Draw(E); cw_, ch_, cx_, cy_ = 1000, 840, 40, 400
-    de.rounded_rectangle((cx_ + 4, cy_ + 16, cx_ + cw_ - 4, cy_ + ch_ + 20), 44, fill=(0, 0, 0, 170)); E = E.filter(ImageFilter.GaussianBlur(20)); de = ImageDraw.Draw(E)
-    de.rounded_rectangle((cx_, cy_, cx_ + cw_, cy_ + ch_), 40, fill=(12, 12, 12, 255), outline=(214, 170, 84, 255), width=6)
-    def et(y, t, s, col, p=kartochki.M9):
-        f = ImageFont.truetype(p, s)
-        while de.textlength(t, font=f) > cw_ - 90: s -= 2; f = ImageFont.truetype(p, s)
-        de.text((W / 2, y), t, font=f, fill=col + (255,), anchor='mm')
-    et(cy_ + 110, CFG['end'][0], 54, (214, 170, 84), kartochki.M8); et(cy_ + 260, CFG['end'][1][0], 104, (255, 255, 255)); et(cy_ + 385, CFG['end'][1][1], 104, (255, 255, 255)); et(cy_ + 545, 'kalmykovgroup.com', 92, (244, 196, 72))
-    de.rounded_rectangle((W / 2 - 390, cy_ + 650, W / 2 + 390, cy_ + 765), 34, fill=(250, 196, 0, 255)); et(cy_ + 708, 'Ссылка в шапке профиля', 52, (12, 12, 12))
+    # концовка записана ТОЛЬКО ГОЛОСОМ: та же плашка Muse крупно на весь экран, фон — её же фото (Евгений 22.12.2026 23:49). Замороженное лицо не ставить
+    if not FACE_END:
+        fv_ = '/home/claude/p4/plashki_ves/' + os.path.basename(ep_).replace('plashka_new_', '')[:-4] + '.jpg'; b_ = Image.open(fv_).convert('RGB'); print('концовка: крупная плашка', os.path.basename(fv_))
+        q_ = b_.crop((40, 40, 1040, 740)).resize((2743, 1920), Image.LANCZOS).crop((830, 0, 1910, 1920)).filter(ImageFilter.GaussianBlur(24)); endbg = (cv2.cvtColor(np.array(q_), cv2.COLOR_RGB2BGR).astype(np.float32) * 0.5).astype(np.uint8)
+        E = Image.new('RGBA', (W, H), (0, 0, 0, 0)); w_, h_ = 1010, int(1600 * 1010 / 1080); m_ = Image.new('L', (w_ * 2, h_ * 2), 0); ImageDraw.Draw(m_).rounded_rectangle((0, 0, w_ * 2 - 1, h_ * 2 - 1), 104, fill=255); E.paste(b_.resize((w_, h_), Image.LANCZOS), ((W - w_) // 2, 110), m_.resize((w_, h_), Image.LANCZOS))
 
     end_l = rgba_from_pil(E)
 

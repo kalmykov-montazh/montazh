@@ -295,7 +295,12 @@ def main():
     i=cv2.imread(C['end_bg']); s=max(W/i.shape[1],H/i.shape[0])*1.02; i=cv2.resize(i,None,fx=s,fy=s); i=i[(i.shape[0]-H)//2:][:H,(i.shape[1]-W)//2:][:,:W]; EB=(cv2.GaussianBlur(i,(0,0),8)*0.5).astype(np.uint8)
     E=Image.new('RGBA',(W,H),(0,0,0,0)); E.alpha_composite(logo.resize((240,240),Image.LANCZOS),(420,400)); d=ImageDraw.Draw(E); f=F(52,M8)
     while d.textlength(C['end_txt'][0],font=f)>980: f=F(f.size-2,M8)
-    d.text((540,730),C['end_txt'][0],font=f,fill=(255,255,255,255),anchor='mm',stroke_width=4,stroke_fill=(10,10,12,255)); EK=C.get('end_pl') or plashki_vybor.po_tekstu(' '.join(C['end_txt']),C['plate'][1]); print('концовка плашка',EK); q=Image.open(plashki_vybor.png(EK)).convert('RGBA'); q=q.resize((980,int(q.height*980/q.width)),Image.LANCZOS); E.alpha_composite(q,(50,830)); blit(EB,rgba(E),0,0)
+    d.text((540,730),C['end_txt'][0],font=f,fill=(255,255,255,255),anchor='mm',stroke_width=4,stroke_fill=(10,10,12,255)); EK=C.get('end_pl') or plashki_vybor.po_tekstu(' '.join(C['end_txt']),C['plate'][1]); print('концовка плашка',EK); q=Image.open(plashki_vybor.png(EK)).convert('RGBA'); q=q.resize((980,int(q.height*980/q.width)),Image.LANCZOS); E.alpha_composite(q,(50,830))
+    ves=f'/home/claude/p4/plashki_ves/{EK}.jpg'   # концовка только голосом: та же плашка Muse крупно на весь экран (Евгений 22.12.2026 23:49)
+    if os.path.exists(ves):
+        b_=Image.open(ves).convert('RGB'); q_=b_.crop((40,40,1040,740)).resize((2743,1920),Image.LANCZOS).crop((830,0,1910,1920)); EB=(cv2.GaussianBlur(cv2.cvtColor(np.array(q_),cv2.COLOR_RGB2BGR),(0,0),24)*0.5).astype(np.uint8)
+        E=Image.new('RGBA',(W,H),(0,0,0,0)); h_=int(1600*1010/1080); m_=Image.new('L',(2020,h_*2),0); ImageDraw.Draw(m_).rounded_rectangle((0,0,2019,h_*2-1),104,fill=255); E.paste(b_.resize((1010,h_),Image.LANCZOS),(35,110),m_.resize((1010,h_),Image.LANCZOS)); print('концовка: крупная плашка',EK)
+    blit(EB,rgba(E),0,0)
     for e in EV: print('карточка',round(e[0],2),round(e[1],2),e[2])
     print('заголовок до',round(tt,2),'плашка',round(t_pl,2),round(t_pe,2)); json.dump({'P':[(p['t0'],p['t1'],p['t']) for p in P],'TE':TE,'TT':TT,'EV':[(a,b,c) for a,b,c,_ in EV],'pl':(t_pl,t_pe)},open(f'{D}/times.json','w'),ensure_ascii=False)
     ez=lambda v:max(0,min(1,v)); 

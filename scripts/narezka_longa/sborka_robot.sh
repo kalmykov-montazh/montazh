@@ -7,7 +7,7 @@ pip install -q --break-system-packages opencv-python-headless numpy pillow ai-ed
 sudo mkdir -p $H /mnt/user-data/uploads; sudo chown $USER $H /mnt/user-data/uploads; mkdir -p pics/k $H/{repo,p3,p4/plashki,nz/karty,nz/foto,w/e,r,tools,kl,s} /tmp/mp/mediapipe/modules/selfie_segmentation
 rclone copy "$B/скрипты/Нарезка из лонга — новый формат/resursy.zip" $H/; (cd $H && unzip -qo resursy.zip); X=$H/resursy
 cp -r $X/fonts $H/repo/; cp $X/tools/yunet.onnx $H/tools/; cp $X/selfie_segmentation.tflite /tmp/mp/mediapipe/modules/selfie_segmentation/; cp $X/p3/* $H/p3/; cp -r $X/p4/* $H/p4/
-cp $S/montazh97/p4/plashki/* $H/p4/plashki/; for f in $S/plashki_muse/png/*.png; do cp $f $H/p4/plashki/plashka_new_$(basename $f); done; cp $S/plashki_muse/spisok.json $H/p4/plashki/
+cp $S/montazh97/p4/plashki/* $H/p4/plashki/; cp -r $S/montazh97/p4/plashki_ves $H/p4/; for f in $S/plashki_muse/png/*.png; do cp $f $H/p4/plashki/plashka_new_$(basename $f); done; cp $S/plashki_muse/spisok.json $H/p4/plashki/
 cp $N/foto/* $H/nz/foto/; for f in $H/nz/foto/*.jpg; do [ -f "${f%.jpg}.png" ] || cp "$f" "${f%.jpg}.png"; done; cp $N/koncovki/* $H/w/e/; python3 -c "
 from PIL import Image;import glob,os
 for f in glob.glob('$N/karty/*.webp'): Image.open(f).save('$H/nz/karty/'+os.path.basename(f)[:-4]+'png')"
