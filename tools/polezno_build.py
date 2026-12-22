@@ -549,6 +549,9 @@ UA_INDEX = {
 }
 
 def main():
+    try:  # 22.12.2026: «Цены в Валенсии» из sait/_i18n/ceny_valensiya.json, с 26.12
+        import ceny_valensiya; ceny_valensiya.sobrat()
+    except Exception as e: print('ceny_valensiya:', e)
     items = sorted((parse(f) for f in SRC.glob('*.md')), key=lambda x: (x.get('mesto', x.get('updated', x['date'])), x['date']), reverse=True)  # 18.12.2026: ключ mesto — правка старой статьи не поднимает её наверх списков
     fix = lambda h: h
     keep = {x['slug'] for x in items}

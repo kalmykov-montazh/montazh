@@ -1,5 +1,21 @@
 {
  "months": {
+  "2026-10": {
+   "rent": 16.5,
+   "power": 0.1992
+  },
+  "2026-11": {
+   "power": 0.2109,
+   "rent": 16.6,
+   "fish": {
+    "bream": 9.5,
+    "bass": 9.95,
+    "cod": 12.95,
+    "salmon": 10.95,
+    "salmon_cut": 20.75,
+    "shrimp": 10.95
+   }
+  },
   "2026-12": {
    "food": {
     "milk": 0.83,
@@ -16,10 +32,84 @@
    },
    "food_date": "2026-12-22",
    "power": 0.2249
-  },
-  "2026-11": {
-   "power": 0.2109
   }
  },
- "updated": "2026-12-22"
+ "updated": "2026-12-22",
+ "now": {
+  "menu": 15.2,
+  "suma": 21.0,
+  "suma10": 5.4,
+  "suma_full": 35.0,
+  "suma10_full": 9.0,
+  "bill": 98.99,
+  "groceries": 470,
+  "rent_fotocasa": 18.81,
+  "districts": [
+   [
+    "Ciutat Vella",
+    19.3
+   ],
+   [
+    "L'Eixample",
+    18.8
+   ],
+   [
+    "Campanar",
+    17.8
+   ],
+   [
+    "Poblats Marítims",
+    16.8
+   ],
+   [
+    "Camins al Grau",
+    16.7
+   ],
+   [
+    "Extramurs",
+    16.5
+   ],
+   [
+    "Benicalap",
+    16.4
+   ],
+   [
+    "Quatre Carreres",
+    16.3
+   ],
+   [
+    "El Pla del Real",
+    16.1
+   ],
+   [
+    "Rascanya",
+    15.0
+   ],
+   [
+    "Algirós",
+    14.8
+   ],
+   [
+    "Benimaclet",
+    14.7
+   ],
+   [
+    "Jesús",
+    14.7
+   ],
+   [
+    "L'Olivereta",
+    14.5
+   ],
+   [
+    "La Saïdia",
+    14.5
+   ],
+   [
+    "Patraix",
+    13.8
+   ]
+  ],
+  "district_month": "2026-11"
+ }
 }
