@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+22.12 Автономы с оборотом до 85 000  смогут сдавать НДС | https://kalmykovgroup.com/novosti/2026-12-22-avtonomy-s-oborotom-do-85-000-smogut-sdavat-nds-raz-v-god-vm | коротко
 22.12 Суд остановил приоритет местных | https://kalmykovgroup.com/novosti/2026-12-22-sud-priostanovil-19-statey-zakona-valensii-vklyuchaya-priori | полная
 22.12 Пенсии и проездные 2027 утвердили | https://kalmykovgroup.com/novosti/2026-12-22-kongress-utverdil-rost-pensiy-na-3-5-v-2027-godu | полная
 22.12 Гордо лотерея | https://kalmykovgroup.com/novosti/2026-12-22-gordo-dostalsya-nomeru-11076-po-400-000-na-desyatuyu | полная
@@ -38,4 +39,3 @@
 11.12 PP и Vox договор до 23 декабря | https://kalmykovgroup.com/novosti/2026-12-11-pp-i-vox-hotyat-dogovoritsya-do-23-dekabrya-vmeste-u-nih-184 | полная
 10.12 Пост-услуга хозяин вернуть квартиру | https://kalmykovgroup.com/novosti/2026-12-10-esli-hozyain-govorit-chto-kvartira-nuzhna-ego-synu-a-po-dogo | коротко
 10.12 Цифровой евро ЕС договорился о запуске в 2029 году | https://kalmykovgroup.com/novosti/2026-12-10-tsifrovoy-evro-es-dogovorilsya-o-zapuske-v-2029-godu-limit-o | коротко
-10.12 Рекордная налоговая нагрузка ОЭСР | https://kalmykovgroup.com/novosti/2026-12-10-nalogi-i-vznosy-v-ispanii-doshli-do-rekorda-37-6-vvp-za-2025 | полная
