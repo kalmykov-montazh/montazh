@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-22T16:20Z",
+ "obnovleno": "2026-12-22T16:40Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 6 подходящих из 25 свежих",
   "RTVE: 2 подходящих из 98 свежих",
-  "El País: 4 подходящих из 15 свежих",
-  "El Mundo: 1 подходящих из 7 свежих",
-  "20minutos: 2 подходящих из 13 свежих",
-  "Europa Press: 2 подходящих из 6 свежих",
+  "El País: 2 подходящих из 14 свежих",
+  "El Mundo: 1 подходящих из 4 свежих",
+  "20minutos: 1 подходящих из 12 свежих",
+  "Europa Press: 2 подходящих из 7 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
@@ -209,66 +209,7 @@
    ]
   },
   {
-   "tema": "Condenado a diez años de prisión el médico de cabecera de Maradona por la muerte del astro encerrado en una vivienda sin atención suficiente",
-   "izdaniy": 5,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "El Mundo",
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-22T10:37Z",
-   "poslednee": "2026-12-22T16:12Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVk1NWUVwUE4wanRvMjRKSjJlSDBkT3BPLWlmS2JxSGxtZXduY25FLTYyR19pdlFYNmJoWmotS1ljQ09vbnRiQndRMF9YamNTSWhUdlExVVdOaWJyRWdZWHhiajd1aTAwZjJ1T3hFLXlxdUpyREttY1RPemFFa21MS3E2R3hVZDE1c3N0Ni14VVMtaWs?oc=5",
-    "https://www.20minutos.es/andalucia/malaga/condenan-24-anos-medio-carcel-novio-dana-leonte-por-su-desaparicion-asesinato_7076615_0.html",
-    "https://www.elmundo.es/andalucia/2026/12/22/6b2a4c3b21efa08f528b45b3.html",
-    "https://elpais.com/sociedad/2026-12-22/condenado-a-24-anos-de-prision-sergio-ruiz-el-novio-de-dana-leonte-por-asesinarla-y-ocultar-su-cuerpo.html",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnVhT1c1SWxHckUwTlliS1VKbmF3dnZMRjhaREYwWldmRzkyclZnTU9zczR1dFFRSXV3NFVMY0ZCX09KV1Y3OS1paUNHZ1hNZzl4ZExrUURfUWhIbmxETmhHRHcwTFdvM2p6UHNKcUM0Z0xGWmJmbXBTYmJQM2VTODVDZk54dGFWYUZYY0MyMjF4NVhtZ2QzMkJ2a0dSZEtxMmZpN1pTaExZNDdzSEYwMDNaMDhTU2htYzBGcWhhN0F2QVZ4?oc=5",
-    "https://www.elmundo.es/deportes/2026/12/22/6b2a9bb9e85eced07a8b4581.html"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Condenado a 24 años de cárcel al novio de Dana Leonte por asesinarla y ocultar su cuerpo - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVk1NWUVwUE4wanRvMjRKSjJlSDBkT3BPLWlmS2JxSGxtZXduY25FLTYyR19pdlFYNmJoWmotS1ljQ09vbnRiQndRMF9YamNTSWhUdlExVVdOaWJyRWdZWHhiajd1aTAwZjJ1T3hFLXlxdUpyREttY1RPemFFa21MS3E2R3hVZDE1c3N0Ni14VVMtaWs?oc=5",
-     "vremya": "2026-12-22T10:37Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Condenan a 24 años al novio de Dana Leonte por su desaparición y asesinato",
-     "ssylka": "https://www.20minutos.es/andalucia/malaga/condenan-24-anos-medio-carcel-novio-dana-leonte-por-su-desaparicion-asesinato_7076615_0.html",
-     "vremya": "2026-12-22T10:38Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo",
-     "ssylka": "https://www.elmundo.es/andalucia/2026/12/22/6b2a4c3b21efa08f528b45b3.html",
-     "vremya": "2026-12-22T11:10Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Condenado a 24 años de prisión Sergio Ruiz, el novio de Dana Leonte, por asesinarla y ocultar su cuerpo",
-     "ssylka": "https://elpais.com/sociedad/2026-12-22/condenado-a-24-anos-de-prision-sergio-ruiz-el-novio-de-dana-leonte-por-asesinarla-y-ocultar-su-cuerpo.html",
-     "vremya": "2026-12-22T11:20Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnVhT1c1SWxHckUwTlliS1VKbmF3dnZMRjhaREYwWldmRzkyclZnTU9zczR1dFFRSXV3NFVMY0ZCX09KV1Y3OS1paUNHZ1hNZzl4ZExrUURfUWhIbmxETmhHRHcwTFdvM2p6UHNKcUM0Z0xGWmJmbXBTYmJQM2VTODVDZk54dGFWYUZYY0MyMjF4NVhtZ2QzMkJ2a0dSZEtxMmZpN1pTaExZNDdzSEYwMDNaMDhTU2htYzBGcWhhN0F2QVZ4?oc=5",
-     "vremya": "2026-12-22T15:04Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Condenado a diez años de prisión el médico de cabecera de Maradona por la muerte del astro encerrado en una vivienda sin atención suficiente",
-     "ssylka": "https://www.elmundo.es/deportes/2026/12/22/6b2a9bb9e85eced07a8b4581.html",
-     "vremya": "2026-12-22T16:12Z"
-    }
-   ]
-  },
-  {
-   "tema": "Inés Granollers será la representante de ERC en la Mesa del Congreso - EFE - Agencia de noticias",
+   "tema": "El Congreso convalida la subida del 3,5 % de las pensiones con el voto a favor de todos menos Vox - EFE - Agencia de noticias",
    "izdaniy": 4,
    "izdaniya": [
     "20minutos",
@@ -277,14 +218,15 @@
     "Expansión"
    ],
    "pervoe": "2026-12-22T11:47Z",
-   "poslednee": "2026-12-22T15:42Z",
+   "poslednee": "2026-12-22T16:16Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMUVhS0JTNDJXenFfYVF6WkNYM1FBaUpZQ0lENTJPWXdKWDFhTFlVZlZiRW15aTJuOFNGcDRadDNpc0FNbWpsckRUVHNFTHRueUk1NjMtRjRPZVE4bHVzd1pQSlBDNi1MaU14by1zM2VxdDNENnQzVQ?oc=5",
     "https://elpais.com/economia/2026-12-22/el-congreso-convalida-una-bateria-de-medidas-sociales-y-el-impuesto-a-la-banca-en-el-ultimo-dia-de-legislatura.html",
     "https://www.expansion.com/economia/2026/12/22/pensiones-impuesto-banca-nuevos-permisos-nacimiento-duelo-diputacion-convalida-decretos-electorales-sanchez.html",
     "https://www.20minutos.es/lainformacion/economia-y-finanzas/congreso-da-luz-verde-subida-las-pensiones-impuesto-banca-amplia-los-permisos-por-nacimiento-fallecimiento_7076779_0.html",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oOV83VFpyVXJiTmJOVklOWkRralZDTnZBdXZqbHFTUF9qdW5LOFBYRlBFNFh2Q3BTdk1lWXIwZ3ZOaDd2NU5XaldTdHFoZ2w0SHd1UVpOZE5pTWVCcHN1YVJMY2MteGhPeWpZcWJQMDA1WlNaanNLQWd1T2o?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5"
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeEhwV1Z5UkFrOGFPWWRlNTJOVTAxYUY3ZXBvWFpmVmRZUzVzNnNXRnNzb3dRT3NQc3NnSmNieUVUX0xabVBySVpaN2NNb1RycmZQMjV6SjdqemRyUXAwd3g4NlhMbW9nV2VUVXVJNWtWa0pXMHhSRXlWUzFwM3lBSkR3?oc=5"
    ],
    "zametki": [
     {
@@ -322,6 +264,55 @@
      "zagolovok": "Inés Granollers será la representante de ERC en la Mesa del Congreso - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kc3o1QVhueldhTzdRSEU3VEZDMXZ1YVhQWXBCR3pfcWNnV2xzMzdyNzMtSVlNQkFGOU11N0pqOHdESmo4WXBtazd4VnlBTG1rSDIwNE95NlFkUXZtOWplNTdxdnJGYjJYVlpV?oc=5",
      "vremya": "2026-12-22T15:42Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Congreso convalida la subida del 3,5 % de las pensiones con el voto a favor de todos menos Vox - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeEhwV1Z5UkFrOGFPWWRlNTJOVTAxYUY3ZXBvWFpmVmRZUzVzNnNXRnNzb3dRT3NQc3NnSmNieUVUX0xabVBySVpaN2NNb1RycmZQMjV6SjdqemRyUXAwd3g4NlhMbW9nV2VUVXVJNWtWa0pXMHhSRXlWUzFwM3lBSkR3?oc=5",
+     "vremya": "2026-12-22T16:16Z"
+    }
+   ]
+  },
+  {
+   "tema": "Condenado a diez años de prisión el médico de cabecera de Maradona por la muerte del astro encerrado en una vivienda sin atención suficiente",
+   "izdaniy": 3,
+   "izdaniya": [
+    "EFE",
+    "El Mundo",
+    "El País"
+   ],
+   "pervoe": "2026-12-22T11:10Z",
+   "poslednee": "2026-12-22T16:12Z",
+   "ssylki": [
+    "https://www.elmundo.es/andalucia/2026/12/22/6b2a4c3b21efa08f528b45b3.html",
+    "https://elpais.com/sociedad/2026-12-22/condenado-a-24-anos-de-prision-sergio-ruiz-el-novio-de-dana-leonte-por-asesinarla-y-ocultar-su-cuerpo.html",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnVhT1c1SWxHckUwTlliS1VKbmF3dnZMRjhaREYwWldmRzkyclZnTU9zczR1dFFRSXV3NFVMY0ZCX09KV1Y3OS1paUNHZ1hNZzl4ZExrUURfUWhIbmxETmhHRHcwTFdvM2p6UHNKcUM0Z0xGWmJmbXBTYmJQM2VTODVDZk54dGFWYUZYY0MyMjF4NVhtZ2QzMkJ2a0dSZEtxMmZpN1pTaExZNDdzSEYwMDNaMDhTU2htYzBGcWhhN0F2QVZ4?oc=5",
+    "https://www.elmundo.es/deportes/2026/12/22/6b2a9bb9e85eced07a8b4581.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo",
+     "ssylka": "https://www.elmundo.es/andalucia/2026/12/22/6b2a4c3b21efa08f528b45b3.html",
+     "vremya": "2026-12-22T11:10Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Condenado a 24 años de prisión Sergio Ruiz, el novio de Dana Leonte, por asesinarla y ocultar su cuerpo",
+     "ssylka": "https://elpais.com/sociedad/2026-12-22/condenado-a-24-anos-de-prision-sergio-ruiz-el-novio-de-dana-leonte-por-asesinarla-y-ocultar-su-cuerpo.html",
+     "vremya": "2026-12-22T11:20Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnVhT1c1SWxHckUwTlliS1VKbmF3dnZMRjhaREYwWldmRzkyclZnTU9zczR1dFFRSXV3NFVMY0ZCX09KV1Y3OS1paUNHZ1hNZzl4ZExrUURfUWhIbmxETmhHRHcwTFdvM2p6UHNKcUM0Z0xGWmJmbXBTYmJQM2VTODVDZk54dGFWYUZYY0MyMjF4NVhtZ2QzMkJ2a0dSZEtxMmZpN1pTaExZNDdzSEYwMDNaMDhTU2htYzBGcWhhN0F2QVZ4?oc=5",
+     "vremya": "2026-12-22T15:04Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Condenado a diez años de prisión el médico de cabecera de Maradona por la muerte del astro encerrado en una vivienda sin atención suficiente",
+     "ssylka": "https://www.elmundo.es/deportes/2026/12/22/6b2a9bb9e85eced07a8b4581.html",
+     "vremya": "2026-12-22T16:12Z"
     }
    ]
   },
@@ -907,26 +898,6 @@
      "zagolovok": "Largas colas en la segunda jornada de huelga en El Prat: “He venido con más de cinco horas de antelación”",
      "ssylka": "https://elpais.com/espana/catalunya/2026-12-22/largas-colas-en-la-segunda-jornada-de-huelga-en-el-prat-he-venido-con-mas-de-cinco-horas-de-antelacion.html",
      "vremya": "2026-12-22T10:48Z"
-    }
-   ]
-  },
-  {
-   "tema": "Aina Vidal se despide del Congreso animando a \"incomodar a la izquierda\": \"Devuelvo el escaño, no las convicciones\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-22T10:37Z",
-   "poslednee": "2026-12-22T10:37Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-aina-vidal-despide-congreso-animando-incomodar-izquierda-devuelvo-escano-no-convicciones-20261222113724.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Aina Vidal se despide del Congreso animando a \"incomodar a la izquierda\": \"Devuelvo el escaño, no las convicciones\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-aina-vidal-despide-congreso-animando-incomodar-izquierda-devuelvo-escano-no-convicciones-20261222113724.html",
-     "vremya": "2026-12-22T10:37Z"
     }
    ]
   }
