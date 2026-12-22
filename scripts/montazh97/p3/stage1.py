@@ -93,8 +93,8 @@ if IN.get('ow') and len(body)==1: OW=[{'w':w,'s':body[0][0]+s_,'e':body[0][0]+e_
 out=[]; hw=[] if NH else IN['hook_text'].split(); tot=sum(len(w)+1 for w in hw); t=0.05; span=HD-0.15
 for w_ in hw:
     dd=span*(len(w_)+1)/tot; out.append({'w':w_,'s':round(t,2),'e':round(t+dd,2),'hook':1}); t+=dd
-if hw and os.path.exists(f'{d}/hook_w.json'):  # хук по голосу: совпавшие слова берут своё время, остальные делят промежуток
-    HW=[x for x in json.load(open(f'{d}/hook_w.json')) if nrm(x[0])]; at=[None]*len(hw)
+if hw and (IN.get('owh') or os.path.exists(f'{d}/hook_w.json')):  # хук по голосу: совпавшие слова берут своё время, остальные делят промежуток
+    HW=[[x[0],x[1]*1.2+h0] for x in IN['owh']] if IN.get('owh') else [x for x in json.load(open(f'{d}/hook_w.json')) if nrm(x[0])]; at=[None]*len(hw)
     for blk in difflib.SequenceMatcher(None,[nrm(x[0])[:4] for x in HW],[nrm(w)[:4] for w in hw],autojunk=False).get_matching_blocks():
         for q in range(blk.size): at[blk.b+q]=(HW[blk.a+q][1]-h0)/1.2
     if sum(x is not None for x in at)>=len(hw)*.6:
