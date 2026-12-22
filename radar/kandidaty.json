@@ -1,16 +1,44 @@
 {
- "obnovleno": "2026-12-22T07:14Z",
+ "obnovleno": "2026-12-22T07:34Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 12 свежих",
-  "RTVE: 0 подходящих из 67 свежих",
-  "El País: 0 подходящих из 4 свежих",
-  "El Mundo: 2 подходящих из 3 свежих",
-  "20minutos: 1 подходящих из 16 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "EFE: 5 подходящих из 14 свежих",
+  "RTVE: 0 подходящих из 87 свежих",
+  "El País: 0 подходящих из 3 свежих",
+  "El Mundo: 1 подходящих из 2 свежих",
+  "20minutos: 1 подходящих из 17 свежих",
+  "Europa Press: 5 подходящих из 9 свежих",
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "El Gobierno publica en el BOE el indulto del ex fiscal general del Estado - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-22T06:54Z",
+   "poslednee": "2026-12-22T07:17Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-boe-publica-indulto-ex-fiscal-general-estado-razones-justicia-equidad-20261222075454.html",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNC1yams1N255aVZmSW84bDhIYWZndXZRd2piOWswaUdEWWo5OXRlZnU4OU1vY0ktVWVLSVdOTldhS0oxbXpmMkR6em9xazNaRnhnbkxnLXBNVWdfb2puSlR1M3lEUENYMFVOSU9BOHZ0RVlrWW9aSGtJaDRBQzVCYVpEQWRTZEV1RXhaT1d1eWxRMmRP?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El BOE publica el indulto al ex fiscal general del Estado por razones de \"justicia y equidad\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-boe-publica-indulto-ex-fiscal-general-estado-razones-justicia-equidad-20261222075454.html",
+     "vremya": "2026-12-22T06:54Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno publica en el BOE el indulto del ex fiscal general del Estado - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNC1yams1N255aVZmSW84bDhIYWZndXZRd2piOWswaUdEWWo5OXRlZnU4OU1vY0ktVWVLSVdOTldhS0oxbXpmMkR6em9xazNaRnhnbkxnLXBNVWdfb2puSlR1M3lEUENYMFVOSU9BOHZ0RVlrWW9aSGtJaDRBQzVCYVpEQWRTZEV1RXhaT1d1eWxRMmRP?oc=5",
+     "vremya": "2026-12-22T07:17Z"
+    }
+   ]
+  },
   {
    "tema": "El temporal de nieve afecta a 21 carreteras, cuatro de ellas con tramos cortados - EFE - Agencia de noticias",
    "izdaniy": 2,
@@ -64,6 +92,86 @@
      "zagolovok": "¿Cuánto dinero se queda Hacienda de cada premio de la Lotería de Navidad 2026?",
      "ssylka": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b23c64ee4d4d8af348b45a6.html",
      "vremya": "2026-12-22T06:10Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Seguridad Social paga una pensión a la hija soltera que convivió con su padre y lo cuidó hasta su muerte: así es la pensión en favor de familiares",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Expansión"
+   ],
+   "pervoe": "2026-12-22T07:28Z",
+   "poslednee": "2026-12-22T07:28Z",
+   "ssylki": [
+    "https://www.expansion.com/economia/2026/12/22/seguridad-social-paga-pension-hija-soltera-convivio-padre-cuido-muerte-asi-pension-favor-familiares.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Expansión",
+     "zagolovok": "La Seguridad Social paga una pensión a la hija soltera que convivió con su padre y lo cuidó hasta su muerte: así es la pensión en favor de familiares",
+     "ssylka": "https://www.expansion.com/economia/2026/12/22/seguridad-social-paga-pension-hija-soltera-convivio-padre-cuido-muerte-asi-pension-favor-familiares.html",
+     "vremya": "2026-12-22T07:28Z"
+    }
+   ]
+  },
+  {
+   "tema": "La actual Diputación Permanente del Congreso se despedirá votando el alza de las pensiones - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-22T07:27Z",
+   "poslednee": "2026-12-22T07:27Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeEhwV1Z5UkFrOGFPWWRlNTJOVTAxYUY3ZXBvWFpmVmRZUzVzNnNXRnNzb3dRT3NQc3NnSmNieUVUX0xabVBySVpaN2NNb1RycmZQMjV6SjdqemRyUXAwd3g4NlhMbW9nV2VUVXVJNWtWa0pXMHhSRXlWUzFwM3lBSkR3?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La actual Diputación Permanente del Congreso se despedirá votando el alza de las pensiones - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeEhwV1Z5UkFrOGFPWWRlNTJOVTAxYUY3ZXBvWFpmVmRZUzVzNnNXRnNzb3dRT3NQc3NnSmNieUVUX0xabVBySVpaN2NNb1RycmZQMjV6SjdqemRyUXAwd3g4NlhMbW9nV2VUVXVJNWtWa0pXMHhSRXlWUzFwM3lBSkR3?oc=5",
+     "vremya": "2026-12-22T07:27Z"
+    }
+   ]
+  },
+  {
+   "tema": "El BOE publica la prórroga del escudo anticrisis, que incluye más tiempo para justificar ayudas del Moves III",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-22T07:24Z",
+   "poslednee": "2026-12-22T07:24Z",
+   "ssylki": [
+    "https://www.europapress.es/economia/macroeconomia-00338/noticia-boe-publica-prorroga-escudo-anticrisis-incluye-mas-tiempo-justificar-ayudas-moves-iii-20261222082406.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El BOE publica la prórroga del escudo anticrisis, que incluye más tiempo para justificar ayudas del Moves III",
+     "ssylka": "https://www.europapress.es/economia/macroeconomia-00338/noticia-boe-publica-prorroga-escudo-anticrisis-incluye-mas-tiempo-justificar-ayudas-moves-iii-20261222082406.html",
+     "vremya": "2026-12-22T07:24Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Congreso se prepara para votar la convalidación de cuatro decretos anteriores al 29N y el de subida de pensiones",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-22T07:04Z",
+   "poslednee": "2026-12-22T07:04Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-congreso-prepara-votar-convalidacion-cuatro-decretos-anteriores-29n-subida-pensiones-20261222080459.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Congreso se prepara para votar la convalidación de cuatro decretos anteriores al 29N y el de subida de pensiones",
+     "ssylka": "https://www.europapress.es/nacional/noticia-congreso-prepara-votar-convalidacion-cuatro-decretos-anteriores-29n-subida-pensiones-20261222080459.html",
+     "vremya": "2026-12-22T07:04Z"
     }
    ]
   },
