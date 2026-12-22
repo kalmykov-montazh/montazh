@@ -442,7 +442,8 @@ def main():
         top_ = int(FB[1] - FB[3] * 0.42) if BIG and not okno(0, 3) else 380
         zi = hl; k_z = min(1.0, (top_ - 12 - 48) / zi.height)
         if k_z < 1: zi = zi.resize((int(zi.width * k_z), int(zi.height * k_z)), Image.LANCZOS)
-        ZAG = (rgba_from_pil(zi), (W - zi.width) // 2, max(48, top_ - 12 - zi.height - 20), z1); print('заголовок в начале: до', round(z1, 2), 'с, размер', zi.size, 'y', ZAG[2])
+        okz = okno(T_BODY0, T_BODY0 + 3); y_z = okz[1] + 40 if okz and okz[0] < 300 else max(48, top_ - 12 - zi.height - 20)  # окошко с лицом вверху — заголовок под ним (23.12.2026)
+        ZAG = (rgba_from_pil(zi), (W - zi.width) // 2, y_z, z1); print('заголовок в начале: до', round(z1, 2), 'с, размер', zi.size, 'y', ZAG[2])
     for fi in range(nfr):
         t = fi / FPS
         SPLIT = False
