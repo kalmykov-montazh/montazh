@@ -362,27 +362,20 @@ def main():
                 al = min(1, (t - (a - 0.25)) / 0.25, ((b + 0.25) - t) / 0.25)
                 return k, max(0, min(1, al)), (t - a + 0.25) / (b - a + 0.5)
         return None
-    # КАДРИРОВАНИЕ (Евгений 22.12.2026 20:06, обязательно): камера плавно ближе и дальше волнами + резкие наезды +8% на первом слове, на цифрах и на возврате к лицу. В старом montage.py было, в формат 97 не перенесли
+    # КАДРИРОВАНИЕ (Евгений 22.12.2026 20:06, обязательно): ЛЁГКОЕ, только плавное увеличение и уменьшение кадра. ВЛЕВО-ВПРАВО НЕ ДВИГАТЬ, НЕ ТРЯСТИ, резких рывков нет. В старом montage.py было, в формат 97 не перенесли
     # точка опоры — макушка: голова растёт вниз, карточки над головой не задеваются
-    VOLNY = [(4, 1.10), (3, 1.02), (6, 1.13), (3, 1.0), (5, 1.08), (3, 1.03), (6, 1.12), (4, 1.0)]
+    VOLNY = [(5, 1.09), (3, 1.0), (8, 1.12), (4, 1.0), (6, 1.08), (3, 1.0), (7, 1.11), (4, 1.0)]  # как в утверждённом montage.py
     KADR = BIG and not OKN and CFG.get('kadr', 1)
     if KADR:
         KAX, KAY = FB[0] + FB[2] / 2, max(0, FB[1] - FB[3] * 0.42)
         KZ_ = [(T_BODY0, 1.0)]; _i = 0
         while KZ_[-1][0] < T_END0 + 1: _d, _m = VOLNY[_i % len(VOLNY)]; KZ_.append((KZ_[-1][0] + _d, _m)); _i += 1
-        _c = [T_BODY0 + 0.05] + sorted([x[1] for x in CFG['broll'] if x[2].startswith('skr:')] + [x[0] for x in CFG['broll'] if 'beg' in x[2].split(':')[0] or '@@' in x[2]] + [x[0] for x in CFG['broll'] if x[2].startswith('png:')])
-        NAEZD = []
-        for _x in _c:
-            if len(NAEZD) < 6 and _x < T_END0 - 1.5 and (not NAEZD or _x - NAEZD[-1] >= 5): NAEZD.append(_x)
         def kadr_z(t):
             z = 1.0
             for (t0, z0), (t1, z1) in zip(KZ_, KZ_[1:]):
                 if t0 <= t <= t1: z = z0 + (z1 - z0) * (0.5 - 0.5 * np.cos(np.pi * (t - t0) / (t1 - t0))); break
-            for a_ in NAEZD:
-                if a_ <= t <= a_ + 1.0: z *= 1 + 0.08 * min(1, (t - a_) / 0.15); break
-                if a_ + 1.0 < t < a_ + 1.45: z *= 1 + 0.08 * (0.5 + 0.5 * np.cos(np.pi * (t - a_ - 1.0) / 0.45)); break
             return float(min(z, 1.18))
-        print('кадрирование: волн', len(KZ_) - 1, 'наезды', [round(x, 1) for x in NAEZD])
+        print('кадрирование: волн', len(KZ_) - 1)
     else: print('кадрирование: НЕТ (лицо мелкое или в окошке)')
     for fi in range(nfr):
         t = fi / FPS
