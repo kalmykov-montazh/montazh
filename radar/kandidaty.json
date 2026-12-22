@@ -1,628 +1,109 @@
 {
- "obnovleno": "2026-12-21T21:47Z",
+ "obnovleno": "2026-12-22T07:14Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 14 свежих",
-  "RTVE: 1 подходящих из 66 свежих",
-  "El País: 2 подходящих из 7 свежих",
-  "El Mundo: 4 подходящих из 13 свежих",
-  "20minutos: 1 подходящих из 15 свежих",
-  "Europa Press: 0 подходящих из 0 свежих",
+  "EFE: 3 подходящих из 12 свежих",
+  "RTVE: 0 подходящих из 67 свежих",
+  "El País: 0 подходящих из 4 свежих",
+  "El Mundo: 2 подходящих из 3 свежих",
+  "20minutos: 1 подходящих из 16 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "El PSOE opta por Patxi López y Juan Espadas para continuar como portavoces en Congreso y Senado",
-   "izdaniy": 4,
-   "izdaniya": [
-    "20minutos",
-    "El Mundo",
-    "El País",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-21T19:05Z",
-   "poslednee": "2026-12-21T19:42Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
-    "https://elpais.com/espana/elecciones-generales/2026-12-21/el-psoe-confirma-a-patxi-lopez-y-juan-espadas-como-portavoces-en-el-congreso-y-el-senado.html",
-    "https://www.20minutos.es/nacional/psoe-confia-lopez-espadas-como-portavoces-continuidad-aparca-debate-sucesorio-despues-investidura_7076324_0.html",
-    "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
-    "https://www.europapress.es/nacional/noticia-psoe-opta-patxi-lopez-juan-espadas-continuar-portavoces-congreso-senado-20261221204212.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La Gestora del PSOE mantiene a Patxi López y a Juan Espadas como portavoces del Congreso y del Senado",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
-     "vremya": "2026-12-21T19:05Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El PSOE confirma a Patxi López y Juan Espadas como portavoces en el Congreso y el Senado",
-     "ssylka": "https://elpais.com/espana/elecciones-generales/2026-12-21/el-psoe-confirma-a-patxi-lopez-y-juan-espadas-como-portavoces-en-el-congreso-y-el-senado.html",
-     "vremya": "2026-12-21T19:06Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El PSOE confía en López y Espadas como portavoces de continuidad y aparca el debate sucesorio a después de la investidura",
-     "ssylka": "https://www.20minutos.es/nacional/psoe-confia-lopez-espadas-como-portavoces-continuidad-aparca-debate-sucesorio-despues-investidura_7076324_0.html",
-     "vremya": "2026-12-21T19:14Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El PSOE decide que Armengol sea quien replique a Feijóo y aplaza el debate sobre la fecha para el sustituto de Sánchez a después de la investidura",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
-     "vremya": "2026-12-21T19:14Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El PSOE opta por Patxi López y Juan Espadas para continuar como portavoces en Congreso y Senado",
-     "ssylka": "https://www.europapress.es/nacional/noticia-psoe-opta-patxi-lopez-juan-espadas-continuar-portavoces-congreso-senado-20261221204212.html",
-     "vremya": "2026-12-21T19:42Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Diputación de Badajoz se suma a la DGT y sufre un ciberataque que deja sin ordenadores ni teléfonos a los trabajadores durante toda la jornada laboral",
-   "izdaniy": 4,
-   "izdaniya": [
-    "20minutos",
-    "El Mundo",
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-21T15:56Z",
-   "poslednee": "2026-12-21T17:33Z",
-   "ssylki": [
-    "https://www.elmundo.es/motor/2026/12/21/6b294c02fdddffc9078b4597.html",
-    "https://www.20minutos.es/nacional/dgt-sufre-un-ciberataque-que-podria-provocar-limitaciones-temporales-determinados-servicios-los-proximos-dias_7076309_0.html",
-    "https://elpais.com/economia/2026-12-21/la-dgt-sufre-un-ciberataque-que-puede-provocar-limitaciones-temporales-en-sus-servicios-durante-los-proximos-dias.html",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTjk1WHpVeFlsMnRKaUFqSnZXbDBVNzljcnNKb3FLd2dhcGljZmNqU1RLQ2VCSDV0Y0JKMWRrMDBpUUdSZHgtbEltbjQ2UkZDcjR3ck13Q0lIM1FkNldCUnpVdWdZNXE1MEJqNjNGNjlDM3A2Snh5LXhEQ1B4WVdPU0s0eGlNR3lUS3dnTGp2RGhfb291Ti0waVRHMEo?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTjk1WHpVeFlsMnRKaUFqSnZXbDBVNzljcnNKb3FLd2dhcGljZmNqU1RLQ2VCSDV0Y0JKMWRrMDBpUUdSZHgtbEltbjQ2UkZDcjR3ck13Q0lIM1FkNldCUnpVdWdZNXE1MEJqNjNGNjlDM3A2Snh5LXhEQ1B4WVdPU0s0eGlNR3lUS3dnTGp2RGhfb291Ti0waVRHMEo?oc=5",
-    "https://www.elmundo.es/economia/2026/12/21/6b29615de9cf4aba3f8b459a.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La DGT sufre un ciberataque que interrumpe varios de sus servicios",
-     "ssylka": "https://www.elmundo.es/motor/2026/12/21/6b294c02fdddffc9078b4597.html",
-     "vremya": "2026-12-21T15:56Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La DGT sufre un ciberataque que podría provocar limitaciones temporales en determinados servicios los próximos días",
-     "ssylka": "https://www.20minutos.es/nacional/dgt-sufre-un-ciberataque-que-podria-provocar-limitaciones-temporales-determinados-servicios-los-proximos-dias_7076309_0.html",
-     "vremya": "2026-12-21T15:58Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "La DGT sufre un ciberataque que puede provocar limitaciones temporales en sus servicios durante los próximos días",
-     "ssylka": "https://elpais.com/economia/2026-12-21/la-dgt-sufre-un-ciberataque-que-puede-provocar-limitaciones-temporales-en-sus-servicios-durante-los-proximos-dias.html",
-     "vremya": "2026-12-21T16:28Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Un ciberataque contra la DGT obliga a interrumpir temporalmente varios servicios durante los próximos días - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTjk1WHpVeFlsMnRKaUFqSnZXbDBVNzljcnNKb3FLd2dhcGljZmNqU1RLQ2VCSDV0Y0JKMWRrMDBpUUdSZHgtbEltbjQ2UkZDcjR3ck13Q0lIM1FkNldCUnpVdWdZNXE1MEJqNjNGNjlDM3A2Snh5LXhEQ1B4WVdPU0s0eGlNR3lUS3dnTGp2RGhfb291Ti0waVRHMEo?oc=5",
-     "vremya": "2026-12-21T16:36Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Un ciberataque contra la DGT obliga a interrumpir varios de sus servicios durante los próximos días - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTjk1WHpVeFlsMnRKaUFqSnZXbDBVNzljcnNKb3FLd2dhcGljZmNqU1RLQ2VCSDV0Y0JKMWRrMDBpUUdSZHgtbEltbjQ2UkZDcjR3ck13Q0lIM1FkNldCUnpVdWdZNXE1MEJqNjNGNjlDM3A2Snh5LXhEQ1B4WVdPU0s0eGlNR3lUS3dnTGp2RGhfb291Ti0waVRHMEo?oc=5",
-     "vremya": "2026-12-21T16:36Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La Diputación de Badajoz se suma a la DGT y sufre un ciberataque que deja sin ordenadores ni teléfonos a los trabajadores durante toda la jornada laboral",
-     "ssylka": "https://www.elmundo.es/economia/2026/12/21/6b29615de9cf4aba3f8b459a.html",
-     "vremya": "2026-12-21T17:33Z"
-    }
-   ]
-  },
-  {
-   "tema": "Amplían la alerta por semillas tóxicas en pimienta, ahora a sazonadores repartidos por toda España",
+   "tema": "El temporal de nieve afecta a 21 carreteras, cuatro de ellas con tramos cortados - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
-    "20minutos",
-    "El País"
+    "EFE",
+    "El Mundo"
    ],
-   "pervoe": "2026-12-21T20:13Z",
-   "poslednee": "2026-12-21T20:28Z",
+   "pervoe": "2026-12-22T06:13Z",
+   "poslednee": "2026-12-22T07:00Z",
    "ssylki": [
-    "https://elpais.com/sociedad/2026-12-21/consumo-vuelve-a-ampliar-su-alerta-sobre-semillas-toxicas-a-sazonadores-de-pimienta.html",
-    "https://www.20minutos.es/salud/consumo-amplia-nuevo-alerta-por-semillas-toxicas-pimienta-ahora-sazonadores-repartidos-por-toda-espana_7076433_0.html"
+    "https://www.elmundo.es/espana/2026/12/22/6b2a145de4d4d829158b456f.html",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE52NEZ0S2hkMTdmMnFKZFlkbTVWb3owVnB5ZVBCVkRqMTVGaUlnRlN2VlRrT2pSQ1dkaWM0X2RPUjRxUXdaS01mcnI2eXpjZXB5ckZPWFNRUFdLRnVvZkE5YkJrUElwRGJIQWlWM0dzWHlEOFlweHpFcTE1MC0?oc=5"
    ],
    "zametki": [
     {
-     "izd": "El País",
-     "zagolovok": "Consumo vuelve a ampliar su alerta sobre semillas tóxicas a sazonadores de pimienta",
-     "ssylka": "https://elpais.com/sociedad/2026-12-21/consumo-vuelve-a-ampliar-su-alerta-sobre-semillas-toxicas-a-sazonadores-de-pimienta.html",
-     "vremya": "2026-12-21T20:13Z"
+     "izd": "El Mundo",
+     "zagolovok": "El temporal de nieve afecta a 21 carreteras, cuatro de ellas con tramos cortados",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a145de4d4d829158b456f.html",
+     "vremya": "2026-12-22T06:13Z"
     },
     {
-     "izd": "20minutos",
-     "zagolovok": "Amplían la alerta por semillas tóxicas en pimienta, ahora a sazonadores repartidos por toda España",
-     "ssylka": "https://www.20minutos.es/salud/consumo-amplia-nuevo-alerta-por-semillas-toxicas-pimienta-ahora-sazonadores-repartidos-por-toda-espana_7076433_0.html",
-     "vremya": "2026-12-21T20:28Z"
+     "izd": "EFE",
+     "zagolovok": "El temporal de nieve afecta a 21 carreteras, cuatro de ellas con tramos cortados - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52NEZ0S2hkMTdmMnFKZFlkbTVWb3owVnB5ZVBCVkRqMTVGaUlnRlN2VlRrT2pSQ1dkaWM0X2RPUjRxUXdaS01mcnI2eXpjZXB5ckZPWFNRUFdLRnVvZkE5YkJrUElwRGJIQWlWM0dzWHlEOFlweHpFcTE1MC0?oc=5",
+     "vremya": "2026-12-22T07:00Z"
     }
    ]
   },
   {
-   "tema": "Un piloto de Vueling se niega a embarcar a nueve migrantes en Tenerife que contaban con autorización para viajar",
+   "tema": "¿Cuánto dinero se queda Hacienda de cada premio de la Lotería de Navidad 2026?",
    "izdaniy": 2,
    "izdaniya": [
-    "20minutos",
+    "EFE",
     "El Mundo"
    ],
-   "pervoe": "2026-12-21T18:34Z",
-   "poslednee": "2026-12-21T18:45Z",
+   "pervoe": "2026-12-22T06:01Z",
+   "poslednee": "2026-12-22T06:10Z",
    "ssylki": [
-    "https://www.elmundo.es/economia/empresas/2026/12/21/6b296fcffc6c83485d8b459f.html",
-    "https://www.20minutos.es/nacional/un-piloto-vueling-se-niega-embarcar-nueve-migrantes-tenerife-que-contaban-con-autorizacion-para-viajar_7076399_0.html",
-    "https://www.20minutos.es/nacional/un-piloto-vueling-se-niega-embarcar-nueve-migrantes-tenerife-que-contaban-con-autorizacion-para-viajar_7076399_0.html"
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yeWpHY0FYQV96MnM2WldveE5iUTJrZGhiOURPU0VnWTFHanI5WVV0OU9pckF1TXlCT29wYjBOOFFSdGF0WWp0aVduSTZucm5rVDBmbGU2V21qbHpLLTAxUkEwcURtemRQLVh5Y1Q4UjFjVmYzbjV0TGtn?oc=5",
+    "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b23c64ee4d4d8af348b45a6.html"
    ],
    "zametki": [
     {
+     "izd": "EFE",
+     "zagolovok": "Cuánto tienes que pagar a Hacienda si te toca un premio de la Lotería de Navidad - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yeWpHY0FYQV96MnM2WldveE5iUTJrZGhiOURPU0VnWTFHanI5WVV0OU9pckF1TXlCT29wYjBOOFFSdGF0WWp0aVduSTZucm5rVDBmbGU2V21qbHpLLTAxUkEwcURtemRQLVh5Y1Q4UjFjVmYzbjV0TGtn?oc=5",
+     "vremya": "2026-12-22T06:01Z"
+    },
+    {
      "izd": "El Mundo",
-     "zagolovok": "Un piloto de Vueling se niega a embarcar a nueve migrantes y la compañía le abre una investigación interna",
-     "ssylka": "https://www.elmundo.es/economia/empresas/2026/12/21/6b296fcffc6c83485d8b459f.html",
-     "vremya": "2026-12-21T18:34Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Un piloto se niega a embarcar a nueve migrantes en Tenerife que contaban con autorización para viajar",
-     "ssylka": "https://www.20minutos.es/nacional/un-piloto-vueling-se-niega-embarcar-nueve-migrantes-tenerife-que-contaban-con-autorizacion-para-viajar_7076399_0.html",
-     "vremya": "2026-12-21T18:45Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Un piloto de Vueling se niega a embarcar a nueve migrantes en Tenerife que contaban con autorización para viajar",
-     "ssylka": "https://www.20minutos.es/nacional/un-piloto-vueling-se-niega-embarcar-nueve-migrantes-tenerife-que-contaban-con-autorizacion-para-viajar_7076399_0.html",
-     "vremya": "2026-12-21T18:45Z"
+     "zagolovok": "¿Cuánto dinero se queda Hacienda de cada premio de la Lotería de Navidad 2026?",
+     "ssylka": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b23c64ee4d4d8af348b45a6.html",
+     "vremya": "2026-12-22T06:10Z"
     }
    ]
   },
   {
-   "tema": "El PP y Vox pactan conceder rango de ley a la \"prioridad nacional\" en vivienda en Castilla y León",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El Mundo",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-21T17:16Z",
-   "poslednee": "2026-12-21T17:25Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFFRSzNtakdrSjdHMmRnWko1Wlk5ZGlUdUhjTVdiVThJd2JtR05DZjUxVWZ0V0JEOW9HcXJ4NDRTMTU2Y0VlRm5yUDZBZGh3VDZ1bW56MDQ5WGN5LVo1UDhPNTNpNVdBVkxIMWdYNWNQSWlnbDZaSGlSWUZPNzdWOHpVdzVfaHQxTDdpYTE5bmRHazNNSUkzSXk3dzRjMmpreDRnRjEwYUwzS2RSLWhuX3JB?oc=5",
-    "https://www.elmundo.es/espana/2026/12/21/6b29527bfc6c831d548b4592.html"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "PP y Vox poponen aplicar por ley la \"prioridad nacional\" para acceder a vivienda pública en Castilla y León - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFFRSzNtakdrSjdHMmRnWko1Wlk5ZGlUdUhjTVdiVThJd2JtR05DZjUxVWZ0V0JEOW9HcXJ4NDRTMTU2Y0VlRm5yUDZBZGh3VDZ1bW56MDQ5WGN5LVo1UDhPNTNpNVdBVkxIMWdYNWNQSWlnbDZaSGlSWUZPNzdWOHpVdzVfaHQxTDdpYTE5bmRHazNNSUkzSXk3dzRjMmpreDRnRjEwYUwzS2RSLWhuX3JB?oc=5",
-     "vremya": "2026-12-21T17:16Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El PP y Vox pactan conceder rango de ley a la \"prioridad nacional\" en vivienda en Castilla y León",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b29527bfc6c831d548b4592.html",
-     "vremya": "2026-12-21T17:25Z"
-    }
-   ]
-  },
-  {
-   "tema": "Recorre la ciudad en moto de alquiler esta Navidad por mucho menos con este descuento exclusivo",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-21T21:00Z",
-   "poslednee": "2026-12-21T21:00Z",
-   "ssylki": [
-    "https://elpais.com/escaparate/ofertas-y-descuentos/alquiler-de-motos-cooltra-navidad-2026.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Recorre la ciudad en moto de alquiler esta Navidad por mucho menos con este descuento exclusivo",
-     "ssylka": "https://elpais.com/escaparate/ofertas-y-descuentos/alquiler-de-motos-cooltra-navidad-2026.html",
-     "vremya": "2026-12-21T21:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PP denuncia que el Gobierno deja \"vendido\" a Feijóo en la negociación de los Presupuestos europeos",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-21T17:29Z",
-   "poslednee": "2026-12-21T20:58Z",
-   "ssylki": [
-    "https://www.elmundo.es/economia/2026/12/21/6b2955c2e85ece007a8b4593.html",
-    "https://www.elmundo.es/espana/2026/12/21/6b29910a21efa0371b8b4576.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Gobierno de Sánchez deja a Feijóo la necesidad de colocar una deuda total récord por valor de 307.000 millones en 2027",
-     "ssylka": "https://www.elmundo.es/economia/2026/12/21/6b2955c2e85ece007a8b4593.html",
-     "vremya": "2026-12-21T17:29Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El PP denuncia que el Gobierno deja \"vendido\" a Feijóo en la negociación de los Presupuestos europeos",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b29910a21efa0371b8b4576.html",
-     "vremya": "2026-12-21T20:58Z"
-    }
-   ]
-  },
-  {
-   "tema": "Tres detenidos en una protesta contra el Gobierno por provocar incendios en Jerusalén - EFE - Agencia de noticias",
+   "tema": "El Gobierno, PP y Vox abordan la economía y la política exterior en el traspaso de poderes - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-21T15:58Z",
-   "poslednee": "2026-12-21T20:41Z",
+   "pervoe": "2026-12-22T07:03Z",
+   "poslednee": "2026-12-22T07:03Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbkpKb0NURUVfcHpEWTBfaTZDM0dqem5YRkUxRFFNQVF3YS15WlQ4RFA2Z3QwblBxcWgwY1RxMEYzYk03aXU0MzNaVWl5Z2xRb1NCUmg1VlpLN0lnLU50ajJfLUNDZ0w5NjBaQmtBVEFJMWNFR1RpRjlGdzhUTVEzeGp3TnY5YWZnNFVQWEM1MEEtR1dqWDZ4VDE3dGV5Vk51UW44OElzMzFENWdmcFdaUHRLZHF1Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYUZPam13VFMwNHFRWUN5R0RsZUlQM1ZDYXRPeUd4eEw5QUNVblJLa0toOFB1SS1EdW9CdTY4cUlITmRGS0VPMjN0QmFhM1pxZDY0WXNmS3JNVUVoRnBhS1NVMTcyOXBCdG15VTFPMUtlLWpFYTJlRnBiR3pYbjlrcEZLVkx1OE9TRjlacHZDeWVxQTJ4Wnc?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa2EwWGlWYkhCaktzRDc3cmlBM1lGSGxtNXFsdzluWDQ0OVd1bjdwMmFVaVdRZkU3TW12UTFmTHRnRVJ0MlZ2WlpXdlAxX0dhbE51WFRHMjBRTWcwS2c2bjRwZ3JoUkoxUTZMRk5ELWRxVkRCZkc0VGEyek1rYkxxbC1oYw?oc=5",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE50azQyME9JV1RHRExuVzA5N21tMi1XaWJhTFZzOTBlaDRKd1V2Qk9qcEljTUxaY3R1MHRDaUgwYndYa1U5dHVTYXlyNUxoM01nOGxjaEZ0Q0M3RFNSWnQ1anpMR0tLY0V0T1ZKYWR3?oc=5"
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmtSbzlYQUk1d2VrdzBkR1N6SVBTUE5reDFrOWRSWlBwd3kyV0tncC05dWxWTUl0T2dLRW9kd3ZKX1V6bGRRN0pMM1huVkdlWExXNTRYby1PeWZUVW9fUHFYVjBGUWtveUpvTThWMUcwUEhPV2I0N2hHVFQwSFJOVFVCdy04V05SZUpXZEE1MTdHZ1pGQ29Gcy1R?oc=5"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "La Guardia Civil recaba documentos en el departamento de Medio Ambiente del Gobierno Foral - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbkpKb0NURUVfcHpEWTBfaTZDM0dqem5YRkUxRFFNQVF3YS15WlQ4RFA2Z3QwblBxcWgwY1RxMEYzYk03aXU0MzNaVWl5Z2xRb1NCUmg1VlpLN0lnLU50ajJfLUNDZ0w5NjBaQmtBVEFJMWNFR1RpRjlGdzhUTVEzeGp3TnY5YWZnNFVQWEM1MEEtR1dqWDZ4VDE3dGV5Vk51UW44OElzMzFENWdmcFdaUHRLZHF1Zw?oc=5",
-     "vremya": "2026-12-21T15:58Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno extiende al mes de enero los descuentos de la gasolina y el diésel - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYUZPam13VFMwNHFRWUN5R0RsZUlQM1ZDYXRPeUd4eEw5QUNVblJLa0toOFB1SS1EdW9CdTY4cUlITmRGS0VPMjN0QmFhM1pxZDY0WXNmS3JNVUVoRnBhS1NVMTcyOXBCdG15VTFPMUtlLWpFYTJlRnBiR3pYbjlrcEZLVkx1OE9TRjlacHZDeWVxQTJ4Wnc?oc=5",
-     "vremya": "2026-12-21T17:48Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno ve «reconducida» la crisis en Ceuta y cifra en 20.000 los retornos a Marruecos - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa2EwWGlWYkhCaktzRDc3cmlBM1lGSGxtNXFsdzluWDQ0OVd1bjdwMmFVaVdRZkU3TW12UTFmTHRnRVJ0MlZ2WlpXdlAxX0dhbE51WFRHMjBRTWcwS2c2bjRwZ3JoUkoxUTZMRk5ELWRxVkRCZkc0VGEyek1rYkxxbC1oYw?oc=5",
-     "vremya": "2026-12-21T18:46Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Tres detenidos en una protesta contra el Gobierno por provocar incendios en Jerusalén - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50azQyME9JV1RHRExuVzA5N21tMi1XaWJhTFZzOTBlaDRKd1V2Qk9qcEljTUxaY3R1MHRDaUgwYndYa1U5dHVTYXlyNUxoM01nOGxjaEZ0Q0M3RFNSWnQ1anpMR0tLY0V0T1ZKYWR3?oc=5",
-     "vremya": "2026-12-21T20:41Z"
+     "zagolovok": "El Gobierno, PP y Vox abordan la economía y la política exterior en el traspaso de poderes - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmtSbzlYQUk1d2VrdzBkR1N6SVBTUE5reDFrOWRSWlBwd3kyV0tncC05dWxWTUl0T2dLRW9kd3ZKX1V6bGRRN0pMM1huVkdlWExXNTRYby1PeWZUVW9fUHFYVjBGUWtveUpvTThWMUcwUEhPV2I0N2hHVFQwSFJOVFVCdy04V05SZUpXZEE1MTdHZ1pGQ29Gcy1R?oc=5",
+     "vremya": "2026-12-22T07:03Z"
     }
    ]
   },
   {
-   "tema": "Primer acuerdo nacional PP-Vox sin disipar las dudas: \"No sabemos aún si quieren entrar al Gobierno o no\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-21T20:24Z",
-   "poslednee": "2026-12-21T20:24Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/21/6b29858421efa0ec208b459c.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Primer acuerdo nacional PP-Vox sin disipar las dudas: \"No sabemos aún si quieren entrar al Gobierno o no\"",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/21/6b29858421efa0ec208b459c.html",
-     "vremya": "2026-12-21T20:24Z"
-    }
-   ]
-  },
-  {
-   "tema": "Patxi López seguirá siendo portavoz del PSOE en el Congreso y Armengol estará en la Mesa - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-21T18:45Z",
-   "poslednee": "2026-12-21T19:29Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN21QMG5LUGg4bGRrVVI4MDJWWmtZVWFTZGFSV2lYV1ZSRjVIY2FyZzVTWlczNmc2NG5SQ09iMFFQWVBaSF9SU3ktQTF5OHp6RkI5RjhQeFZOYXlDZ3c4QUduSjdmMUg0LTJxLWVSNDY0LXE1ZGEtUDd6TnF3c0dld1c4aw?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE44SEttaDlUaXNndTR5dkxQdzZUaWRUdnJJS1JHelA2VlZ5UGhsVHNuaHhiVjhuTXA3ejhwejRNNmJ1YlJKc3NKV2RNUnhVWUhXVDNVMWpEQTd2OW5wempEbVNVcmZXMVdsdnliM2pDQkozcEY1MDF4Sg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El PP y Vox acuerdan que el Congreso y el Senado estén presididos por los populares - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN21QMG5LUGg4bGRrVVI4MDJWWmtZVWFTZGFSV2lYV1ZSRjVIY2FyZzVTWlczNmc2NG5SQ09iMFFQWVBaSF9SU3ktQTF5OHp6RkI5RjhQeFZOYXlDZ3c4QUduSjdmMUg0LTJxLWVSNDY0LXE1ZGEtUDd6TnF3c0dld1c4aw?oc=5",
-     "vremya": "2026-12-21T18:45Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Patxi López seguirá siendo portavoz del PSOE en el Congreso y Armengol estará en la Mesa - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44SEttaDlUaXNndTR5dkxQdzZUaWRUdnJJS1JHelA2VlZ5UGhsVHNuaHhiVjhuTXA3ejhwejRNNmJ1YlJKc3NKV2RNUnhVWUhXVDNVMWpEQTd2OW5wempEbVNVcmZXMVdsdnliM2pDQkozcEY1MDF4Sg?oc=5",
-     "vremya": "2026-12-21T19:29Z"
-    }
-   ]
-  },
-  {
-   "tema": "España supera el medio millón de migrantes con residencia por arraigo tras crecer un 36,6% este año",
+   "tema": "El ciberataque a la DGT podría haber comprometido datos que permiten localizar vehículos en un lugar y momento concretos",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
    ],
-   "pervoe": "2026-12-21T19:29Z",
-   "poslednee": "2026-12-21T19:29Z",
+   "pervoe": "2026-12-22T06:40Z",
+   "poslednee": "2026-12-22T06:40Z",
    "ssylki": [
-    "https://www.20minutos.es/nacional/espana-supera-medio-millon-migrantes-con-residencia-por-arraigo-tras-crecer-un-36-6-este-ano_7076417_0.html"
+    "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataque-dgt-datos-denuncias-multas-trafico_7076478_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
-     "zagolovok": "España supera el medio millón de migrantes con residencia por arraigo tras crecer un 36,6% este año",
-     "ssylka": "https://www.20minutos.es/nacional/espana-supera-medio-millon-migrantes-con-residencia-por-arraigo-tras-crecer-un-36-6-este-ano_7076417_0.html",
-     "vremya": "2026-12-21T19:29Z"
-    }
-   ]
-  },
-  {
-   "tema": "Comprobar Bonoloto: resultados de hoy, lunes 21 de diciembre de 2026",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-21T19:00Z",
-   "poslednee": "2026-12-21T19:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-lunes-21-diciembre-2026_7076404_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Comprobar Bonoloto: resultados de hoy, lunes 21 de diciembre de 2026",
-     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-lunes-21-diciembre-2026_7076404_0.html",
-     "vremya": "2026-12-21T19:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Cinco Continentes - Israel cae en la inestabilidad tras las elecciones - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-21T18:30Z",
-   "poslednee": "2026-12-21T18:30Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb0hzWm1RZEE4bnlaNVFnWkZVTVFFamtJdlljVUtLdzBwNzRNeEFUY1RCN19XbXFMeXdudW52RGE1SGw4aHh6YnNuZEJsYktEWXpmdmVZTkhqbDJ3UHkyWWFfSGNOYUZXdVNlYVJSTTBLWWRMTkMtVVBFTWlXdVBfenNTOGREdS1FdDhIT0FkQnBSdFhDdVVFc3JJcGRjTVNBampKUGQxN2NsZ3ZCU3BaaWd1M2dTLTdVUEE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Cinco Continentes - Israel cae en la inestabilidad tras las elecciones - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb0hzWm1RZEE4bnlaNVFnWkZVTVFFamtJdlljVUtLdzBwNzRNeEFUY1RCN19XbXFMeXdudW52RGE1SGw4aHh6YnNuZEJsYktEWXpmdmVZTkhqbDJ3UHkyWWFfSGNOYUZXdVNlYVJSTTBLWWRMTkMtVVBFTWlXdVBfenNTOGREdS1FdDhIT0FkQnBSdFhDdVVFc3JJcGRjTVNBampKUGQxN2NsZ3ZCU3BaaWd1M2dTLTdVUEE?oc=5",
-     "vremya": "2026-12-21T18:30Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno indulta al ex fiscal general del Estado Álvaro García Ortiz por \"justicia y equidad\" - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-21T18:13Z",
-   "poslednee": "2026-12-21T18:13Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSE50bUR4YlZ3ZU93NWloY0dVSklTQ2RwYWdpOUhvdnpHVWJnSVU0T3NFdUZDcUxpeHRIMG1HTWtaUDhjay02bnhnWXdBQnM4NGJxUldwbnZoalYxZWhRZjNiM2pOeGtxOHoxVGlseXRTRlhqeVlVRlNoUGxwQU54ZFJQTjBOLWJYRVlWQ1hSTFhrWnhqc3c3YVotOWNwR2hDNDNHNlR0TUtla0k1RHNGb3FCeGY?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno indulta al ex fiscal general del Estado Álvaro García Ortiz por \"justicia y equidad\" - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSE50bUR4YlZ3ZU93NWloY0dVSklTQ2RwYWdpOUhvdnpHVWJnSVU0T3NFdUZDcUxpeHRIMG1HTWtaUDhjay02bnhnWXdBQnM4NGJxUldwbnZoalYxZWhRZjNiM2pOeGtxOHoxVGlseXRTRlhqeVlVRlNoUGxwQU54ZFJQTjBOLWJYRVlWQ1hSTFhrWnhqc3c3YVotOWNwR2hDNDNHNlR0TUtla0k1RHNGb3FCeGY?oc=5",
-     "vremya": "2026-12-21T18:13Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Junta Electoral multa con 600 euros a Ayuso por vulnerar la neutralidad institucional - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-21T18:01Z",
-   "poslednee": "2026-12-21T18:01Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVFppRU0wdldOMXlOYWtRNjNITXl2clFSRVJxUlFfVGwxdTdFZnBlOF9GMmZnM3l5Sm5IdUJMVE5ZM01TZzNZb1kwX0ZtNm1DZnZNd0lwVmlxaHpGNGZpbWVlM1VCSXE0bWZVV3l1ZUstTC1HeUNSRTQ2V1QtaDdtaDdOSQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La Junta Electoral multa con 600 euros a Ayuso por vulnerar la neutralidad institucional - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVFppRU0wdldOMXlOYWtRNjNITXl2clFSRVJxUlFfVGwxdTdFZnBlOF9GMmZnM3l5Sm5IdUJMVE5ZM01TZzNZb1kwX0ZtNm1DZnZNd0lwVmlxaHpGNGZpbWVlM1VCSXE0bWZVV3l1ZUstTC1HeUNSRTQ2V1QtaDdtaDdOSQ?oc=5",
-     "vremya": "2026-12-21T18:01Z"
-    }
-   ]
-  },
-  {
-   "tema": "Netanyahu acusa al nuevo Gobierno israelí de cancelar un nuevo ataque contra Irán - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-21T17:41Z",
-   "poslednee": "2026-12-21T17:41Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbmxsUS1zY3JxNFRvY2FBVVFIV2RvVjcyNXE1RXRVN25jVVFUa0JBT2tfWDRIanZScTBhekFhVUJHMXZlWDktMWp2eVhNalhDWFRLTC1YVW9MQlNZUHcwOEZkTTVlbFR5aVJKbGtfWHpLclJsMVJBSFI0dU52a0hFMEFORTZlbjh4SUQzX2R6ODdfeW1fckpwejFYRERpdjBQTTFueVVvcm0zdS1tal9ZSGR3?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Netanyahu acusa al nuevo Gobierno israelí de cancelar un nuevo ataque contra Irán - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbmxsUS1zY3JxNFRvY2FBVVFIV2RvVjcyNXE1RXRVN25jVVFUa0JBT2tfWDRIanZScTBhekFhVUJHMXZlWDktMWp2eVhNalhDWFRLTC1YVW9MQlNZUHcwOEZkTTVlbFR5aVJKbGtfWHpLclJsMVJBSFI0dU52a0hFMEFORTZlbjh4SUQzX2R6ODdfeW1fckpwejFYRERpdjBQTTFueVVvcm0zdS1tal9ZSGR3?oc=5",
-     "vremya": "2026-12-21T17:41Z"
-    }
-   ]
-  },
-  {
-   "tema": "PP y Vox proponen 10 años empadronado para vivienda protegida - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-21T17:06Z",
-   "poslednee": "2026-12-21T17:06Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR3dYSVlROG5XY25ObGFnblppajRHZ0NJNktzMGhkMFNWSTFEZTItTkJoNDZsWEdVV05yeGhhUzNXWHU1X2RoNFE1TGExUnZOODdCdDh1QWp6VVpsQk5lb0hQUkxjU2I1bmFxejF2V0F2Q2JLTFZESGhCX1JTeUR6dmRHRDFianNoWGdtVFlYVHlkN2FHNmx1c1pYRHRvRVBuZ09jbmlTaTB4d1YwQ09VcEZDMnNUZw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "PP y Vox proponen 10 años empadronado para vivienda protegida - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR3dYSVlROG5XY25ObGFnblppajRHZ0NJNktzMGhkMFNWSTFEZTItTkJoNDZsWEdVV05yeGhhUzNXWHU1X2RoNFE1TGExUnZOODdCdDh1QWp6VVpsQk5lb0hQUkxjU2I1bmFxejF2V0F2Q2JLTFZESGhCX1JTeUR6dmRHRDFianNoWGdtVFlYVHlkN2FHNmx1c1pYRHRvRVBuZ09jbmlTaTB4d1YwQ09VcEZDMnNUZw?oc=5",
-     "vremya": "2026-12-21T17:06Z"
-    }
-   ]
-  },
-  {
-   "tema": "PP y Vox alejan un pacto programático antes del día 23 tras cerrar su primer acuerdo con las Mesas de Congreso y Senado",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-21T17:04Z",
-   "poslednee": "2026-12-21T17:04Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-pp-vox-alejan-pacto-programatico-antes-dia-23-cerrar-primer-acuerdo-mesas-congreso-senado-20261221180457.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "PP y Vox alejan un pacto programático antes del día 23 tras cerrar su primer acuerdo con las Mesas de Congreso y Senado",
-     "ssylka": "https://www.europapress.es/nacional/noticia-pp-vox-alejan-pacto-programatico-antes-dia-23-cerrar-primer-acuerdo-mesas-congreso-senado-20261221180457.html",
-     "vremya": "2026-12-21T17:04Z"
-    }
-   ]
-  },
-  {
-   "tema": "Consejo de Ministros y última hora política, en directo | Vídeo - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-21T16:58Z",
-   "poslednee": "2026-12-21T16:58Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0FqQ3d3LTI4eWRKNFgtVTJfNEFsUGZQOUZPUW5BSi11bEdSSnE5Z0FQUTRlWVZ1TTViYlIxX0I5SDZnSDBJUFVEOXhxYU50R2VXYWxORGxpbXl1QUFkMVB4YXdocUZDOXNrb0F2MjFCeDkyZWZjUG92V1VxM0lkMndJTHVFNF83Wm5ka1FxZHNwejVyRFR4eXhoU1otUHNYU3dyMQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Consejo de Ministros y última hora política, en directo | Vídeo - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0FqQ3d3LTI4eWRKNFgtVTJfNEFsUGZQOUZPUW5BSi11bEdSSnE5Z0FQUTRlWVZ1TTViYlIxX0I5SDZnSDBJUFVEOXhxYU50R2VXYWxORGxpbXl1QUFkMVB4YXdocUZDOXNrb0F2MjFCeDkyZWZjUG92V1VxM0lkMndJTHVFNF83Wm5ka1FxZHNwejVyRFR4eXhoU1otUHNYU3dyMQ?oc=5",
-     "vremya": "2026-12-21T16:58Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Consejo de Ministros concede el indulto parcial al maquinista del tren de Santiago en el que murieron 79 personas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-21T16:30Z",
-   "poslednee": "2026-12-21T16:30Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Consejo de Ministros concede el indulto parcial al maquinista del tren de Santiago en el que murieron 79 personas",
-     "ssylka": "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html",
-     "vremya": "2026-12-21T16:30Z"
-    }
-   ]
-  },
-  {
-   "tema": "La DGT interrumpe temporalmente algunos de sus servicios tras un incidente de ciberseguridad - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-21T16:18Z",
-   "poslednee": "2026-12-21T16:18Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vR2ZrSVRnd0ZqN1V0bF9keGw5WGQtVVN3MnI4Q0FRTHkwZFZVT3pRVTZkdGNrbERMRHh1a3JfMEJmZ0RaY3ZPQVdSaEdHUEpjYlEwS3JYZXJBSTVyUHpmdGdRa201VlVmMkw5SkdSQ0huaFY2M0ZRX1YtNTJOUQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La DGT interrumpe temporalmente algunos de sus servicios tras un incidente de ciberseguridad - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vR2ZrSVRnd0ZqN1V0bF9keGw5WGQtVVN3MnI4Q0FRTHkwZFZVT3pRVTZkdGNrbERMRHh1a3JfMEJmZ0RaY3ZPQVdSaEdHUEpjYlEwS3JYZXJBSTVyUHpmdGdRa201VlVmMkw5SkdSQ0huaFY2M0ZRX1YtNTJOUQ?oc=5",
-     "vremya": "2026-12-21T16:18Z"
-    }
-   ]
-  },
-  {
-   "tema": "La DGT sufre un incidente de ciberseguridad que afecta al acceso a su aplicación y a su sede electrónica",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-21T15:58Z",
-   "poslednee": "2026-12-21T15:58Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/dgt-sufre-un-ciberataque-que-podria-provocar-limitaciones-temporales-determinados-servicios-los-proximos-dias_7076309_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La DGT sufre un incidente de ciberseguridad que afecta al acceso a su aplicación y a su sede electrónica",
-     "ssylka": "https://www.20minutos.es/nacional/dgt-sufre-un-ciberataque-que-podria-provocar-limitaciones-temporales-determinados-servicios-los-proximos-dias_7076309_0.html",
-     "vremya": "2026-12-21T15:58Z"
-    }
-   ]
-  },
-  {
-   "tema": "Ni el Vaticano alerta de la \"última Navidad\" ni Bill Gates dice que será \"la última como la conocemos\", es falso - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-21T15:55Z",
-   "poslednee": "2026-12-21T15:55Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaFF6S053RWRITkdEVnV6MGZIWFF0SnFheUpXVG9ZelZOdEJVZGFFdXNERkhMYV9qVVI4cW9FT09KaUJiSFFUMUV5ZWg2ZUdSQzBKbHdxZWU1RHhzOUtPaVRSWk9fdHVlc3lROWhQRjU1YUtETU84R1FhWnVNWVZua1c5SlVLVTQ0c3NhZXNlaGNYbE9HWldnTXVhSlBoOGNqbVg0d2NB?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Ni el Vaticano alerta de la \"última Navidad\" ni Bill Gates dice que será \"la última como la conocemos\", es falso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaFF6S053RWRITkdEVnV6MGZIWFF0SnFheUpXVG9ZelZOdEJVZGFFdXNERkhMYV9qVVI4cW9FT09KaUJiSFFUMUV5ZWg2ZUdSQzBKbHdxZWU1RHhzOUtPaVRSWk9fdHVlc3lROWhQRjU1YUtETU84R1FhWnVNWVZua1c5SlVLVTQ0c3NhZXNlaGNYbE9HWldnTXVhSlBoOGNqbVg0d2NB?oc=5",
-     "vremya": "2026-12-21T15:55Z"
-    }
-   ]
-  },
-  {
-   "tema": "RTVE defiende que su batalla con Hacienda por el IVA es anterior a la gestión actual",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-21T15:52Z",
-   "poslednee": "2026-12-21T15:52Z",
-   "ssylki": [
-    "https://www.20minutos.es/comunicacion/rtve-defiende-que-su-batalla-con-hacienda-por-iva-es-anterior-actual-gestion-corporacion-se-remonta-2015_7076304_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "RTVE defiende que su batalla con Hacienda por el IVA es anterior a la gestión actual",
-     "ssylka": "https://www.20minutos.es/comunicacion/rtve-defiende-que-su-batalla-con-hacienda-por-iva-es-anterior-actual-gestion-corporacion-se-remonta-2015_7076304_0.html",
-     "vremya": "2026-12-21T15:52Z"
+     "zagolovok": "El ciberataque a la DGT podría haber comprometido datos que permiten localizar vehículos en un lugar y momento concretos",
+     "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataque-dgt-datos-denuncias-multas-trafico_7076478_0.html",
+     "vremya": "2026-12-22T06:40Z"
     }
    ]
   }
