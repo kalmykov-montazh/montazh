@@ -90,3 +90,4 @@
 - 22.12 09:35 | экономика ek1: постов нет (ПОСТОВ: 0, ПРИЧИНА: за ночь нет свежей темы с цифрой, которую подтверждают два источника. Euríbor 3,368% и скидка на топ)
 - 22.12 12:37 | календарь забастовок: проверен, записей 5, изменилось: barcelona-security, saerco-atc, barajas-baggage, road-january, road-december
 - 22.12 12:37 | EN/ES: EN «Barcelona airport security strike resumes, so arrive 2 to 3 hours early» / ES «Huelga de controladores en 8 aeropuertos en Navidad y qué vuelos están protegidos» | проверка: скрипт чисто
+- 22.12 13:38 | экономика ek2: 2 пост(ов): Euríbor 22 декабря снизился до 3,352% годовых после пяти подъёмов подряд / Свет в среду 23 декабря оптом 140,97 € за МВт·ч, на 20,5% дороже, чем во вторник | FB5 нет | проверка: скрипт чисто
