@@ -1,0 +1,31 @@
+# sostav.py N — ПРОВЕРКА СОСТАВА: ничего из утверждённого формата не потерялось (Евгений 22.12.2026 20:14).
+# Нет кадрирования, полной концовки, плашки, обложки или субтитров — ролик в «Перемонтаж готовые» не попадает.
+# Новое в формате добавили — дописать пункт сюда же. Убирать пункт можно только по слову Евгения.
+import sys,os,json,re,subprocess
+n=sys.argv[1]; v=sys.argv[2] if len(sys.argv)>2 else f'/home/claude/p3/v{n}'; L=open(f'{v}/log.txt').read(); bad=[]; vni=[]
+spec={}
+for p in('/home/claude/spec.json',os.path.join(os.path.dirname(os.path.abspath(__file__)),'spec.json')):
+    if os.path.exists(p): spec=json.load(open(p)).get(n,{}); break
+m=re.findall(r'кадрирование: волн (\d+)',L)
+if not(m and int(m[-1])>=3) and 'ОКОШКО на' not in L and spec.get('kadr',1): bad.append('нет КАДРИРОВАНИЯ')
+if (spec.get('nohook') and spec.get('zag',1)) and 'заголовок в начале' not in L: bad.append('нет ЗАГОЛОВКА в начале')
+if 'плашка y' not in L: bad.append('нет рекламной ПЛАШКИ')
+if 'концовка плашка' not in L: bad.append('нет КОНЦОВКИ с плашкой')
+if not re.search(r'^ok ',L,re.M): bad.append('монтаж не дошёл до конца')
+if not(os.path.exists(f'{v}/words_final.json') and len(json.load(open(f'{v}/words_final.json')))>20): bad.append('нет СУБТИТРОВ')
+k=L[L.rfind('| конц'):].split('\n')[0] if '| конц' in L else ''   # что сказано в записи концовки
+if 'профил' in k.lower():
+    z=L[L.rfind('последнее:'):].split('\n')[0] if 'последнее:' in L else ''
+    if 'профил' not in z.lower(): bad.append('концовка срезана: в записи «в шапке профиля» есть, в ролике нет')
+f=f'{v}/final.mp4'
+if os.path.exists(f):
+    import cv2,numpy as np
+    c=cv2.VideoCapture(f); fps=c.get(5) or 30; N=int(c.get(7)); w,h=int(c.get(3)),int(c.get(4))
+    if (w,h)!=(1080,1920): bad.append(f'размер {w}x{h}')
+    _,a=c.read(); c.set(1,int(fps*.6)); _,b=c.read()
+    if a is None or b is None or np.abs(cv2.resize(a,(90,160)).astype(int)-cv2.resize(b,(90,160))).mean()<8: bad.append('нет ОБЛОЖКИ первыми кадрами')
+    mb=os.path.getsize(f)*8/1e6/max(1,N/fps)
+    if mb<3: vni.append(f'слабое качество {mb:.1f} Мбит/с')
+else: bad.append('нет final.mp4')
+print('СОСТАВ',n,'ОК' if not bad else 'НЕ СДАВАТЬ: '+'; '.join(bad),'| внимание: '+'; '.join(vni) if vni else '')
+sys.exit(1 if bad else 0)

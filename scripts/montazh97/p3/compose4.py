@@ -377,6 +377,18 @@ def main():
             return float(min(z, 1.18))
         print('кадрирование: волн', len(KZ_) - 1)
     else: print('кадрирование: НЕТ (лицо мелкое или в окошке)')
+    # ЗАГОЛОВОК В НАЧАЛЕ (Евгений 22.12.2026 20:19 «заголовок возвращай», обязательно): ролик начинается с живого лица — первые 2–3 с над головой две короткие строки из title и sub
+    ZAG = None
+    if T_BODY0 < 0.05 and CFG.get('zag', 1) and ''.join(CFG['hook_title']).strip():
+        br0 = CFG['broll'][0] if CFG['broll'] else None; z1 = 2.8; foto = br0 and br0[2].startswith('skr:') and '|' in br0[2] and not br0[2].split('|')[1]  # снимок на весь экран: заголовок поверх него
+        if br0 and not foto and br0[0] < 3.1:
+            if br0[0] < 2.0: br0 = CFG['broll'][0] = [min(2.0, br0[1] - 0.9)] + list(br0[1:])
+            z1 = br0[0] - 0.25
+        z1 = min(z1, S['t'] - 0.2) if S['dur'] > 0 else z1
+        top_ = int(FB[1] - FB[3] * 0.42) if BIG and not okno(0, 3) else 380
+        zi = hl; k_z = min(1.0, (top_ - 12 - 48) / zi.height)
+        if k_z < 1: zi = zi.resize((int(zi.width * k_z), int(zi.height * k_z)), Image.LANCZOS)
+        ZAG = (rgba_from_pil(zi), (W - zi.width) // 2, max(48, top_ - 12 - zi.height - 20), z1); print('заголовок в начале: до', round(z1, 2), 'с, размер', zi.size, 'y', ZAG[2])
     for fi in range(nfr):
         t = fi / FPS
         SPLIT = False
@@ -451,9 +463,11 @@ def main():
         if in_sait:
             al = min(1, (t - sa) / 0.3, (sb - t) / 0.3)
             blit(fr, sait_l, (W - sait_l[1].shape[1]) // 2, int(SAIT_Y - 40 * (1 - al)), al)
+        if ZAG and t < ZAG[3]:
+            al = min(1, max(0, (t - 0.13) / 0.25), (ZAG[3] - t) / 0.25); blit(fr, ZAG[0], ZAG[1], int(ZAG[2] - 24 * (1 - min(1, max(0, t - 0.13) / 0.25))), al)
         # логотип
         ok_ = okno(t) if OKN and T_BODY0 <= t < T_END0 else None
-        if t < T_END0 and not in_sait and not (t >= T_BODY0 and SKR) and not (ok_ and ok_[0] < 300) and not (FB is not None and FB[0] + FB[2] > W - 200 and FB[1] < 220):
+        if t < T_END0 and not in_sait and not (ZAG and t < ZAG[3]) and not (t >= T_BODY0 and SKR) and not (ok_ and ok_[0] < 300) and not (FB is not None and FB[0] + FB[2] > W - 200 and FB[1] < 220):
             blit(fr, logo_s, W - 96 - 44, 70)
         # субтитры «микс», как в основном монтаже
         if t < T_END0:
