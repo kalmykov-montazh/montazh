@@ -45,8 +45,8 @@ def sections(lang):
             ('esim3', 'Mobile data abroad without roaming', 'Datos móviles en el extranjero sin roaming'),
             (('Saily', '/go/saily?src=katalog-' + lang), 'eSIM from the makers of NordVPN, plans by country or for all of Europe', 'eSIM de los creadores de NordVPN, planes por país o para toda Europa')]),
         ('VPN', 'VPN', 'photo-1563986768609-322da13575f3', [
-            ('vpn', 'Your home banking, streaming and sites from abroad, safe on public Wi-Fi', 'La banca, las plataformas y las webs de tu país desde fuera, seguro en wifi pública'),
-            ('vpn2', 'Cheaper VPN, one plan for every device in the family', 'VPN más barata, una suscripción para todos los dispositivos de la familia')]),
+            ('vpn', 'Your home banking, streaming and sites from abroad, safe on public Wi-Fi. From €2.99 a month on the 2-year plan (Dec 2026)', 'La banca, las plataformas y las webs de tu país desde fuera, seguro en wifi pública. Desde 2,99 € al mes con el plan de 2 años (dic. 2026)'),
+            ('vpn2', 'Cheaper VPN, one plan for every device in the family. From €2.09 a month on the 2-year plan (Dec 2026)', 'VPN más barata, una suscripción para todos los dispositivos de la familia. Desde 2,09 € al mes con el plan de 2 años (dic. 2026)')]),
         ('Tours and tickets', 'Tours y entradas', 'photo-1488646953014-85cb44e25828', [
             ('tours', 'Tours, day trips and skip-the-line tickets with easy cancellation', 'Tours, excursiones y entradas sin colas, cancelación fácil'),
             ('tours2', 'Guided tours in Valencia, Barcelona, Madrid and worldwide', 'Tours guiados en Valencia, Barcelona, Madrid y todo el mundo'),

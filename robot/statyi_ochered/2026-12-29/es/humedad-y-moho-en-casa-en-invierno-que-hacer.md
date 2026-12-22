@@ -28,6 +28,17 @@ Un [higrómetro digital](https://www.amazon.es/s?k=higrometro+digital&tag=kalmyk
 - Separa unos centímetros los armarios y la cama de la pared exterior
 - Evita la estufa de butano sin ventilación, porque añade mucha humedad
 
+## Qué comprar para pasar menos frío en casa
+
+Muchas casas de la costa se construyeron pensando en el calor, así que en invierno se enfrían por las ventanas y el suelo de baldosa. Empieza por estas cosas, que son baratas y ayudan junto con el deshumidificador.
+
+- [Burlete para ventanas y puertas](https://www.amazon.es/s?k=burlete+ventanas&tag=kalmykovgroup-21): tapa las rendijas por donde entra el aire. Mide la rendija antes de comprarlo
+- [Cortinas térmicas](https://www.amazon.es/s?k=cortinas+termicas&tag=kalmykovgroup-21): guardan el calor por la noche. De día, abre las del lado del sol
+- [Una alfombra](https://www.amazon.es/s?k=alfombra+salon&tag=kalmykovgroup-21): se nota mucho donde te sientas o andas descalzo. Pon debajo una base antideslizante
+- [Manta eléctrica](https://www.amazon.es/s?k=manta+electrica&tag=kalmykovgroup-21): te calienta a ti y gasta menos que un calefactor para toda la habitación. Para dormir, mejor con apagado automático
+
+Si tu aire acondicionado tiene modo calor, prueba primero con él. Suele salir más barato que un radiador de aceite.
+
 ## Cuándo hace falta un deshumidificador
 
 Si ventilas y sigues por encima del 60 %, un [deshumidificador](https://www.amazon.es/s?k=deshumidificador&tag=kalmykovgroup-21) ayuda. En las comparativas de 2026 hay modelos domésticos desde unos 109 €.

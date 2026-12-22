@@ -28,6 +28,17 @@ A [digital hygrometer](https://www.amazon.es/s?k=higrometro+digital&tag=kalmykov
 - Pull wardrobes and beds a few centimetres away from outside walls
 - Avoid butane heaters without ventilation, because they add a lot of moisture
 
+## What to buy to keep a Spanish flat warmer
+
+Many homes on the Spanish coast were built for hot summers, so heat escapes through the windows and tiled floors stay cold. Start with these cheaper items, which work well alongside a dehumidifier.
+
+- [Draught seal for windows and doors](https://www.amazon.es/s?k=burlete+ventanas&tag=kalmykovgroup-21) closes the gaps where cold air gets in. Measure the gap before you order
+- [Thermal curtains](https://www.amazon.es/s?k=cortinas+termicas&tag=kalmykovgroup-21) hold the heat in the evening. Open the ones on the sunny side during the day
+- [A rug](https://www.amazon.es/s?k=alfombra+salon&tag=kalmykovgroup-21) helps on tiles where you sit or walk barefoot. Put a non-slip pad under it
+- [An electric blanket](https://www.amazon.es/s?k=manta+electrica&tag=kalmykovgroup-21) warms you and uses less power than heating a whole room. For the night, choose one with automatic shut-off
+
+If your air conditioner has a heating mode, try that first. It usually costs less to run than an oil-filled radiator.
+
 ## When you need a dehumidifier
 
 If humidity stays above 60% after airing, get a [dehumidifier](https://www.amazon.es/s?k=deshumidificador&tag=kalmykovgroup-21). Decent home models in 2026 round-ups start at about €109.
