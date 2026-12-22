@@ -1,36 +1,45 @@
 {
- "obnovleno": "2026-12-22T09:55Z",
+ "obnovleno": "2026-12-22T10:16Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 23 свежих",
-  "RTVE: 1 подходящих из 100 свежих",
-  "El País: 3 подходящих из 9 свежих",
-  "El Mundo: 4 подходящих из 8 свежих",
-  "20minutos: 3 подходящих из 49 свежих",
-  "Europa Press: 0 подходящих из 3 свежих",
+  "EFE: 7 подходящих из 25 свежих",
+  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "RTVE: 0 подходящих из 0 свежих",
+  "El País: 4 подходящих из 11 свежих",
+  "El Mundo: 4 подходящих из 12 свежих",
+  "20minutos: 4 подходящих из 49 свежих",
+  "Europa Press: 5 подходящих из 12 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Última hora de la actualidad política, en directo | El Gobierno se asegura la aprobación de los decretos que somete hoy a votación en la Diputación Permanente",
-   "izdaniy": 4,
+   "tema": "El decreto de permisos laborales, en peligro tras anunciar el PNV que se abstendrá - EFE - Agencia de noticias",
+   "izdaniy": 5,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El País",
+    "Europa Press",
     "RTVE"
    ],
-   "pervoe": "2026-12-22T09:07Z",
-   "poslednee": "2026-12-22T09:50Z",
+   "pervoe": "2026-12-22T09:00Z",
+   "poslednee": "2026-12-22T10:07Z",
    "ssylki": [
+    "https://www.europapress.es/nacional/noticia-bng-adelante-andalucia-constituiran-propio-grupo-congreso-toda-legislatura-20261222100023.html",
     "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSDBxMGZ1LTc2SEdDaUlYRDRlWk9ZMmdhN0VGU2hrQWhIb09MaGZ0RlY4b01uMGI3eGxDenc2cko1a1ZkNTJaaVo4WnpIdDRZX0dERlp2a1ZuNGNWRnBfS3dpZUZKUklfZUN6X1dGalZzZnRDSUtqUHRpOWp2SjNJRWoxbjc4M2J3LWJuc3JpNlZqVkMxOXQ2NnBsUXFuODgxSE5PaUg2cUdnZVdBSmNBNG1RcnhHRVloalJsYTdKS2tzT0FCUHc?oc=5",
     "https://www.20minutos.es/nacional/adelante-andalucia-bng-constituyen-un-grupo-parlamentario-conjunto-congreso_7076546_0.html",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLTRtX2hXUGM1a3poUURxajRadFp3aGJka2lEdnVSOVFQcno1TjFxOUpaN3Q1aE5RQWhyWVBQTk82LXo0OXBkbXBUTHUzX2pibzRRUEtwckMwcjNBeHliY1dnYy1TNjkxbHAzWGxUZkVTVTFTMHEzSE1XTHVkMmxnX0pUVDdELXU0X2lXdjl5MA?oc=5",
     "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html"
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5"
    ],
    "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "BNG y Adelante Andalucía constituirán un grupo parlamentario en el Congreso para toda la legislatura",
+     "ssylka": "https://www.europapress.es/nacional/noticia-bng-adelante-andalucia-constituiran-propio-grupo-congreso-toda-legislatura-20261222100023.html",
+     "vremya": "2026-12-22T09:00Z"
+    },
     {
      "izd": "El País",
      "zagolovok": "Última hora de la actualidad política, en directo | Adelante Andalucía y BNG formarán un grupo parlamentario conjunto en el Congreso",
@@ -62,30 +71,33 @@
      "vremya": "2026-12-22T09:35Z"
     },
     {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | El Gobierno se asegura la aprobación de los decretos que somete hoy a votación en la Diputación Permanente",
-     "ssylka": "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-22T09:50Z"
+     "izd": "EFE",
+     "zagolovok": "El decreto de permisos laborales, en peligro tras anunciar el PNV que se abstendrá - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDlQMjMyMXREV0h0V2FKektaVC0xZkktZElIRUkySXNYOWE3TXh3TWhXUXpxS2dXZVNfWGhqUWE1bHZfVXVuWXd1N0I1RXlvR0VqMFlxdUF2QmNjbFF5blBBR1ZWeV9feFo4cHJ2QnBvZGVSa1RuRUdhTG9kVGhIWmhBWktkM1A4VXNwSFN3?oc=5",
+     "vremya": "2026-12-22T10:07Z"
     }
    ]
   },
   {
-   "tema": "La vivienda y la sanidad, principales problemas para la ciudadanía, según una encuesta - EFE - Agencia de noticias",
-   "izdaniy": 3,
+   "tema": "¿Cuánto recauda Hacienda con la Lotería de Navidad? ¿Qué premios hay que declarar?",
+   "izdaniy": 4,
    "izdaniya": [
     "20minutos",
     "EFE",
-    "El Mundo"
+    "El Mundo",
+    "El País"
    ],
    "pervoe": "2026-12-22T06:01Z",
-   "poslednee": "2026-12-22T09:22Z",
+   "poslednee": "2026-12-22T10:12Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yeWpHY0FYQV96MnM2WldveE5iUTJrZGhiOURPU0VnWTFHanI5WVV0OU9pckF1TXlCT29wYjBOOFFSdGF0WWp0aVduSTZucm5rVDBmbGU2V21qbHpLLTAxUkEwcURtemRQLVh5Y1Q4UjFjVmYzbjV0TGtn?oc=5",
     "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b23c64ee4d4d8af348b45a6.html",
     "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a2477fdddff13268b45c9.html",
     "https://www.20minutos.es/loterias/loteria-navidad/cuanto-se-queda-hacienda-premio-loteria-navidad-gordo-gravamen-impuesto_5655229_0.html",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlVsNnY1UG5xMWQwVmxRS1JWbllVMU1kM3J1WWVEb2tuSlluREl0SXlfNFhZcW83ejhaeDduY1B5cTJmWUpwd21xYUZ4TE90LVpjZWFBT2Z4OTQ4WG5pN2VBSU1XVWJJZlRCQ2ZHdEU3bXhXN2tnVUV2VVVwUG9xbDJXY09yLUdKTERv?oc=5",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEQyNl9kMUs3MTVzZUF4NnVGbWU5WUZtS1laa21iZWdtVjkteUJGbWJJREV3V0FhX25NRjJPWGtLbEQ0ZzhpUWJrRlozcmVjNUV4RmUtQklXUW1OeHJ5VVE5Mnl2UDd6NUxXZUxxWUZZLWpNMi0yMDlpN01CLTRzUXpwTDBkeHliQ3h1RlRlQkVTWXJtcExHUVdHcERnRWljOTE5eXRyOUhiNDk2TEdxRmpZT3loSVNKTFQ4MQ?oc=5"
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEQyNl9kMUs3MTVzZUF4NnVGbWU5WUZtS1laa21iZWdtVjkteUJGbWJJREV3V0FhX25NRjJPWGtLbEQ0ZzhpUWJrRlozcmVjNUV4RmUtQklXUW1OeHJ5VVE5Mnl2UDd6NUxXZUxxWUZZLWpNMi0yMDlpN01CLTRzUXpwTDBkeHliQ3h1RlRlQkVTWXJtcExHUVdHcERnRWljOTE5eXRyOUhiNDk2TEdxRmpZT3loSVNKTFQ4MQ?oc=5",
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/gordo-loteria-navidad-vivienda-cuando-amortizar-cancelar-hipoteca-cuanto-destinar-compra-una-casa_7076540_0.html",
+    "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html"
    ],
    "zametki": [
     {
@@ -123,6 +135,46 @@
      "zagolovok": "La vivienda y la sanidad, principales problemas para la ciudadanía, según una encuesta - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEQyNl9kMUs3MTVzZUF4NnVGbWU5WUZtS1laa21iZWdtVjkteUJGbWJJREV3V0FhX25NRjJPWGtLbEQ0ZzhpUWJrRlozcmVjNUV4RmUtQklXUW1OeHJ5VVE5Mnl2UDd6NUxXZUxxWUZZLWpNMi0yMDlpN01CLTRzUXpwTDBkeHliQ3h1RlRlQkVTWXJtcExHUVdHcERnRWljOTE5eXRyOUhiNDk2TEdxRmpZT3loSVNKTFQ4MQ?oc=5",
      "vremya": "2026-12-22T09:22Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gordo de la Lotería de Navidad y la vivienda: cuándo amortizar o cancelar la hipoteca y cuánto destinar a la compra de una casa",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gordo-loteria-navidad-vivienda-cuando-amortizar-cancelar-hipoteca-cuanto-destinar-compra-una-casa_7076540_0.html",
+     "vremya": "2026-12-22T09:52Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "¿Cuánto recauda Hacienda con la Lotería de Navidad? ¿Qué premios hay que declarar?",
+     "ssylka": "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html",
+     "vremya": "2026-12-22T10:12Z"
+    }
+   ]
+  },
+  {
+   "tema": "Última hora de la actualidad política, en directo | El Gobierno se asegura la aprobación de los decretos que somete hoy a votación en la Diputación Permanente",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El País",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-22T09:36Z",
+   "poslednee": "2026-12-22T09:50Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-pnv-facilitara-convalidacion-decretos-diputacion-permanente-abstendra-permisos-duelo-20261222103606.html",
+    "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El PNV facilitará la convalidación de los decretos en la Diputación Permanente y se abstendrá en los permisos por duelo",
+     "ssylka": "https://www.europapress.es/nacional/noticia-pnv-facilitara-convalidacion-decretos-diputacion-permanente-abstendra-permisos-duelo-20261222103606.html",
+     "vremya": "2026-12-22T09:36Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | El Gobierno se asegura la aprobación de los decretos que somete hoy a votación en la Diputación Permanente",
+     "ssylka": "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-22T09:50Z"
     }
    ]
   },
@@ -218,6 +270,66 @@
    ]
   },
   {
+   "tema": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-22T10:00Z",
+   "poslednee": "2026-12-22T10:00Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnVhT1c1SWxHckUwTlliS1VKbmF3dnZMRjhaREYwWldmRzkyclZnTU9zczR1dFFRSXV3NFVMY0ZCX09KV1Y3OS1paUNHZ1hNZzl4ZExrUURfUWhIbmxETmhHRHcwTFdvM2p6UHNKcUM0Z0xGWmJmbXBTYmJQM2VTODVDZk54dGFWYUZYY0MyMjF4NVhtZ2QzMkJ2a0dSZEtxMmZpN1pTaExZNDdzSEYwMDNaMDhTU2htYzBGcWhhN0F2QVZ4?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnVhT1c1SWxHckUwTlliS1VKbmF3dnZMRjhaREYwWldmRzkyclZnTU9zczR1dFFRSXV3NFVMY0ZCX09KV1Y3OS1paUNHZ1hNZzl4ZExrUURfUWhIbmxETmhHRHcwTFdvM2p6UHNKcUM0Z0xGWmJmbXBTYmJQM2VTODVDZk54dGFWYUZYY0MyMjF4NVhtZ2QzMkJ2a0dSZEtxMmZpN1pTaExZNDdzSEYwMDNaMDhTU2htYzBGcWhhN0F2QVZ4?oc=5",
+     "vremya": "2026-12-22T10:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno concede a Marlaska la Gran Cruz de la Orden de San Raimundo de Peñafort, máxima distinción jurídica",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-22T09:54Z",
+   "poslednee": "2026-12-22T09:54Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-gobierno-concede-marlaska-gran-cruz-orden-san-raimundo-penafort-maxima-distincion-juridica-20261222105439.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno concede a Marlaska la Gran Cruz de la Orden de San Raimundo de Peñafort, máxima distinción jurídica",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-concede-marlaska-gran-cruz-orden-san-raimundo-penafort-maxima-distincion-juridica-20261222105439.html",
+     "vremya": "2026-12-22T09:54Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno rechaza la solicitud de Treviño para someter a consulta su segregación de Burgos y anexión a Álava",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-22T09:52Z",
+   "poslednee": "2026-12-22T09:52Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-gobierno-rechaza-solicitud-trevino-someter-consulta-segregacion-burgos-anexion-alava-20261222105203.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Gobierno rechaza la solicitud de Treviño para someter a consulta su segregación de Burgos y anexión a Álava",
+     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-rechaza-solicitud-trevino-someter-consulta-segregacion-burgos-anexion-alava-20261222105203.html",
+     "vremya": "2026-12-22T09:52Z"
+    }
+   ]
+  },
+  {
    "tema": "Rufián destaca como un «acto de madurez» la entrada de ERC en la Mesa del Congreso - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -265,7 +377,7 @@
    ]
   },
   {
-   "tema": "El Congreso de Estados Unidos aprueba restricciones al comercio de chips en medio del escándalo Nvidia",
+   "tema": "El Congreso de Estados Unidos aprueba restricciones al comercio de chips en medio del escándalo de Nvidia",
    "izdaniy": 1,
    "izdaniya": [
     "El País"
@@ -273,12 +385,19 @@
    "pervoe": "2026-12-22T09:12Z",
    "poslednee": "2026-12-22T09:12Z",
    "ssylki": [
+    "https://elpais.com/internacional/2026-12-22/el-congreso-de-ee-uu-aprueba-restricciones-al-comercio-de-chips.html",
     "https://elpais.com/internacional/2026-12-22/el-congreso-de-ee-uu-aprueba-restricciones-al-comercio-de-chips.html"
    ],
    "zametki": [
     {
      "izd": "El País",
      "zagolovok": "El Congreso de Estados Unidos aprueba restricciones al comercio de chips en medio del escándalo Nvidia",
+     "ssylka": "https://elpais.com/internacional/2026-12-22/el-congreso-de-ee-uu-aprueba-restricciones-al-comercio-de-chips.html",
+     "vremya": "2026-12-22T09:12Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El Congreso de Estados Unidos aprueba restricciones al comercio de chips en medio del escándalo de Nvidia",
      "ssylka": "https://elpais.com/internacional/2026-12-22/el-congreso-de-ee-uu-aprueba-restricciones-al-comercio-de-chips.html",
      "vremya": "2026-12-22T09:12Z"
     }
