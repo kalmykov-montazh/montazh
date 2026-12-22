@@ -1,0 +1,25 @@
+{
+ "months": {
+  "2026-12": {
+   "food": {
+    "milk": 0.83,
+    "eggs": 3.05,
+    "bread": 0.5,
+    "oil": 4.0,
+    "rice": 1.15,
+    "chicken": 7.7,
+    "potatoes": 1.4,
+    "tomatoes": 2.0,
+    "bananas": 1.55,
+    "coffee": 2.5,
+    "water": 1.3
+   },
+   "food_date": "2026-12-22",
+   "power": 0.2249
+  },
+  "2026-11": {
+   "power": 0.2109
+  }
+ },
+ "updated": "2026-12-22"
+}
