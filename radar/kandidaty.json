@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-22T14:39Z",
+ "obnovleno": "2026-12-22T14:50Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 33 свежих",
-  "RTVE: 4 подходящих из 78 свежих",
-  "El País: 10 подходящих из 18 свежих",
-  "El Mundo: 3 подходящих из 14 свежих",
-  "20minutos: 4 подходящих из 22 свежих",
+  "EFE: 3 подходящих из 31 свежих",
+  "RTVE: 4 подходящих из 93 свежих",
+  "El País: 10 подходящих из 19 свежих",
+  "El Mundo: 2 подходящих из 10 свежих",
+  "20minutos: 4 подходящих из 23 свежих",
   "Europa Press: 1 подходящих из 2 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
@@ -575,7 +575,7 @@
    ]
   },
   {
-   "tema": "El Congreso acuerda prorrogar en 2027 los descuentos para el transporte público",
+   "tema": "El Congreso acuerda prorrogar en 2027 los descuentos para el transporte público pero con cláusula de revisión a mitad de año",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -583,12 +583,19 @@
    "pervoe": "2026-12-22T14:15Z",
    "poslednee": "2026-12-22T14:15Z",
    "ssylki": [
+    "https://www.20minutos.es/nacional/congreso-acuerda-prorrogar-2027-los-descuentos-para-transporte-publico-pero-con-clausula-revision-mitad-ano_7076739_0.html",
     "https://www.20minutos.es/nacional/congreso-acuerda-prorrogar-2027-los-descuentos-para-transporte-publico-pero-con-clausula-revision-mitad-ano_7076739_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "El Congreso acuerda prorrogar en 2027 los descuentos para el transporte público",
+     "ssylka": "https://www.20minutos.es/nacional/congreso-acuerda-prorrogar-2027-los-descuentos-para-transporte-publico-pero-con-clausula-revision-mitad-ano_7076739_0.html",
+     "vremya": "2026-12-22T14:15Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Congreso acuerda prorrogar en 2027 los descuentos para el transporte público pero con cláusula de revisión a mitad de año",
      "ssylka": "https://www.20minutos.es/nacional/congreso-acuerda-prorrogar-2027-los-descuentos-para-transporte-publico-pero-con-clausula-revision-mitad-ano_7076739_0.html",
      "vremya": "2026-12-22T14:15Z"
     }
@@ -1005,26 +1012,6 @@
      "zagolovok": "Pacto del PSOE con todas las izquierdas: ERC tendrá por primera vez desde la Transición un puesto en la Mesa del Congreso y el Frente Amplio se asegura plaza en la del Senado",
      "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html",
      "vremya": "2026-12-22T08:52Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno amplía la prohibición de despedir a empresas que reciban ayudas del decreto anticrisis",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-22T08:47Z",
-   "poslednee": "2026-12-22T08:47Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-amplia-prohibicion-despedir-empresas-que-reciban-ayudas-decreto-anticrisis_7076528_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno amplía la prohibición de despedir a empresas que reciban ayudas del decreto anticrisis",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-amplia-prohibicion-despedir-empresas-que-reciban-ayudas-decreto-anticrisis_7076528_0.html",
-     "vremya": "2026-12-22T08:47Z"
     }
    ]
   }
