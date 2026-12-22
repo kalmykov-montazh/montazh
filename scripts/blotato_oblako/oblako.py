@@ -68,6 +68,8 @@ def main():
                 r = subprocess.run([sys.executable, 'scripts/setka_oblozhka.py', str(d / 'обложка.jpg'), str(d / 'обложка инста.jpg'), 'надо'],
                                    capture_output=True, text=True, timeout=120)
                 print('обложка инста:', n, r.stdout.strip() or r.stderr[-150:])
+                if (d / 'обложка инста.jpg').exists():        # на Диск — её же возьмёт Facebook
+                    rc('copyto', str(d / 'обложка инста.jpg'), f'{PUBR}/{n}/обложка инста.jpg', check=False)
         except Exception as ex:
             print('обложка инста не вышла:', n, ex)
 

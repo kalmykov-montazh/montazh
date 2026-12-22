@@ -20,6 +20,9 @@ def _publish(page, j, folder):
     # "video": "shorts.mp4", "cover_file": "01.jpg", "groups": [названия групп], "dry": true — проверка без публикации
     video = folder / j['video'] if j.get('video') else _find_video(folder)
     cover = folder / j.get('cover_file', 'обложка.jpg')
+    # 22.12.2026 (Евгений): Facebook тоже срезает верх обложки — берём сдвинутую «обложка инста.jpg», если она лежит в папке
+    if not j.get('cover_file') and (folder / 'обложка инста.jpg').exists():
+        cover = folder / 'обложка инста.jpg'
     text = j.get('text') or read_pack(folder)
     # 14.11.2026 (Евгений): ссылок в тексте FB нет — Telegram-канал строкой «…ссылка в первом комментарии»
     text, cut = fb_clean(text)
