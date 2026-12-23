@@ -37,6 +37,21 @@ import ek_vhod  # noqa: E402
 CEL = '@значок: 💶\n@срочно: да\n@в_новости: нет\n@тизер: Коротко.\n@фото-тема: город\n\nЗаголовок срочного поста\n\n' + '\n\n'.join(['Абзац с фактом и цифрой. ' * 6] * 3)
 if ek_vhod.prichina(CEL) or not ek_vhod.prichina(CEL[:200]) or not ek_vhod.prichina('просто текст'):
     bad.append('пост экономики с Диска: проверка целого и оборванного поста не работает')
+# 23.12.2026: публикатор узнаёт немой режим в группе Facebook и дату его конца
+import datetime  # noqa: E402
+tn = {'re': re, 'datetime': datetime}
+for fn in ast.parse((ROOT / 'robot/textposts.py').read_text('utf-8')).body:
+    if (isinstance(fn, ast.FunctionDef) and fn.name == '_mute_until') or \
+       (isinstance(fn, ast.Assign) and getattr(fn.targets[0], 'id', '') in ('_MONTHS', 'NO_FIELD_DAYS')):
+        exec(compile(ast.Module([fn], []), 'textposts', 'exec'), tn)
+NEM = 'В группе\nВаш профиль переведен в немой режим в этой группе\nЭтот профиль по-прежнему имеет доступ к своим публикациям и чатам. Однако ваши возможности будут ограничены до {}, 12:43. Подробнее'
+SEG = datetime.date(2026, 12, 23)
+for srok, zhdu in (('14 янв 2027\u202fг.', '2027-01-15'), ('25 дек 2026 г.', '2026-12-26'), ('31 мая 2027 г.', '2027-06-01'),
+                   ('1 мар. 2027 г.', '2027-03-02'), ('30 июн. 2027 г.', '2027-07-01'), ('скоро', '2026-12-30')):
+    if str(tn['_mute_until'](NEM.format(srok), SEG)) != zhdu:
+        bad.append(f'немой режим: срок «{srok}» прочитан как {tn["_mute_until"](NEM.format(srok), SEG)}')
+if tn['_mute_until']('Пост в ленте: меня перевели в немой режим до 14 янв 2027 г.', SEG) is not None:
+    bad.append('немой режим: обычный пост в ленте принят за плашку')
 files = [x for x in subprocess.check_output(['git', '-c', 'core.quotepath=off', 'ls-files'], cwd=ROOT, text=True).split('\n') if x]
 KEY = re.compile(r'\b\d{8,10}:AA[\w-]{30,}|sk-ant-[\w-]{20}|sk_live_\w{10}|gh[pousr]_\w{30}|github_pat_\w{30}|AIza[\w-]{33}|whsec_\w{16}|GOCSPX-[\w-]{10}|-----BEGIN [A-Z ]*PRIVATE KEY')
 for x in files:

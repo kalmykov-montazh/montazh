@@ -1383,6 +1383,44 @@ def _mark_no_field(name):
     except Exception as e:
         log(f'нет_поля: не записал ({str(e)[:100]})')
 
+# 23.12.2026 (Евгений «да»): немой режим робот узнаёт сам. Копия до правки — textposts.py.bak-2312nemoy
+_MONTHS = ('янв', 'фев', 'мар', 'апр', 'ма', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек')
+
+def _mute_until(text, today=None):
+    """Плашка «Ваш профиль переведен в немой режим в этой группе… ограничены до 14 янв 2027 г., 12:43» →
+    день возвращения (следующий после конца). Плашки нет — None. Срок не прочитался или прошёл — через 7 дней."""
+    today = today or datetime.date.today()
+    text = re.sub(r'\s+', ' ', text or '')
+    m = re.search(r'профиль перевед[её]н в немой режим в этой группе(.{0,300})', text, re.I)
+    if not m:
+        return None
+    d = re.search(r'ограничены до (\d{1,2}) ([а-я]+)\.? (\d{4})', m.group(1), re.I)
+    try:
+        mon = next(i for i, x in enumerate(_MONTHS, 1) if d.group(2).lower().startswith(x))
+        end = datetime.date(int(d.group(3)), mon, int(d.group(1)))
+        if end >= today:
+            return end + datetime.timedelta(days=1)
+    except Exception:
+        pass
+    return today + datetime.timedelta(days=NO_FIELD_DAYS)
+
+def _mark_muted(name, back):
+    """Пауза в группы.json до back, потом группа сама вернётся в прежний статус, не чаще раза в 7 дней."""
+    try:
+        rg = _jload(GROUPS, {})
+        g = rg.get(name)
+        if not g:
+            return
+        g['статус_после'] = _status(g) or 'средняя'
+        g['статус'], g['пауза_до'] = 'пауза', back.isoformat()
+        g['перерыв'] = max(g.get('перерыв') or 0, 7)
+        old = g.get('заметка')
+        g['заметка'] = (f"{datetime.date.today():%d.%m.%Y}: немой режим, робот убрал на паузу до {back:%d.%m.%Y}, потом не чаще раза в 7 дней"
+                        + (f' | {old}' if old else ''))
+        _jsave(GROUPS, rg)
+    except Exception as e:
+        log(f'немой режим: не записал ({str(e)[:100]})')
+
 def _groups_with_backup(page, j, kind, path, text, topic, photo, ua_skip=False):
     """23.12.2026: срочная новость в русские группы — с шапкой, не вышло — запасным путём без шапки.
     «Поделиться в группах» из профиля тут нельзя: профиль уже опубликован, вышел бы второй раз.
@@ -1473,6 +1511,11 @@ def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip
                             pass
                         log(f"{tag}: группа «{cand}» недоступна (нас удалили или её нет) — убрал из ротации, статус «удалена»")
                         raise RuntimeError('группа недоступна — статус «удалена»')
+                    back = _mute_until(page.locator('body').inner_text())
+                    if back:                       # 23.12.2026: немой режим — пауза до его конца
+                        _mark_muted(cand, back)
+                        log(f"{tag}: группа «{cand}» — немой режим, убрал на паузу, вернётся {back:%d.%m.%Y}")
+                        raise RuntimeError('немой режим — группа на паузе')
                     _mark_no_field(cand)           # 23.12.2026: 7 дней не ставить первой
                     raise RuntimeError('нет поля «Напишите что-нибудь»')
                 human_click(page, opener)
