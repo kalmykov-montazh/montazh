@@ -21,6 +21,7 @@ if 'профил' in k.lower():
 if spec.get('end_raw') and spec.get('end_face',1) and 'концовка: лицо в кадре, плашка' not in L: bad.append('в концовке НЕТ ЛИЦА, а запись есть')
 if not(spec.get('end_raw') and spec.get('end_face',1)) and 'концовка: крупная плашка' not in L: bad.append('голосовая концовка без КРУПНОЙ плашки')
 if 'шум: тело почищено DeepFilterNet' not in L or 'ПОЧИСТИТЬ НЕ ВЫШЛО' in L: bad.append('звук НЕ ПОЧИЩЕН от шума')
+for z_ in re.findall(r'^ВЫРЕЗАНО (.+)$',L,re.M): bad.append('СРЕЗАНЫ СЛОВА '+z_+' (вернуть, а если он сам сказал «вырезай», записать начало фразы в поле mozhno)')   # Евгений 23.12.2026
 if 'НЕ УБРАНЫ' in L or 'вдохи: тело' not in L: bad.append('ВДОХИ не убраны (git pull, в /home/claude/p3 скопировать свежие shumodav.py и fromraw.py, рядом job.py, all.py, mk.sh)')   # Евгений 23.12.2026
 if L.count('во весь кадр:')>1: bad.append('скринов во весь кадр больше одного, остальные ставить над головой')
 f=f'{v}/final.mp4'

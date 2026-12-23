@@ -3,6 +3,7 @@
 import sys,os,re,json,subprocess,wave,math
 import numpy as np, cv2, kartochki, subs_mix, difflib
 sys.path.insert(0,'/home/claude/p4'); import plashki_vybor
+sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')); import shumodav   # общий шумодав и глушитель вдохов, один на все виды роликов (23.12.2026)
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 W,H,FPS,SP=1080,1920,30,1.2
 R='/home/claude/repo/'; M9,M8=R+'fonts/montserrat-900.ttf',R+'fonts/montserrat-800.ttf'
@@ -11,19 +12,14 @@ F=lambda s,p=M9: ImageFont.truetype(p,s)
 C={}; D=os.path.dirname(os.path.abspath(sys.argv[1])); C['D']=D; exec(open(sys.argv[1]).read(),globals(),C)
 def run(*a): subprocess.run([str(x) for x in a],check=True)
 # ---------- звук
-def tihie(y,sr):   # вдохи в паузах (22.12.2026): 1) на 24 дБ тише голоса дольше 0,09 с; 2) шум без голоса на 19 дБ тише голоса дольше 0,14 с
-    y=np.asarray(y,np.float32).copy(); h=sr//100; m=len(y)//h; lv=20*np.log10(np.sqrt((y[:m*h].reshape(-1,h)**2).mean(1))+1e-6); v90=np.percentile(lv,90); go=np.zeros(m,bool)
-    for i in range(m):
-        z=y[max(0,i*h-h):i*h+2*h]; z=z-z.mean(); f=np.fft.rfft(z,4096); c=np.fft.irfft(np.abs(f)**2)[:len(z)]; lo,hi=int(sr/300),int(sr/75); go[i]=len(z)>hi and c[lo:hi].max()>.5*c[0]+1e-9
-    g=np.ones(m,np.float32)
-    for q,n_,k in ((lv<v90-24,9,.1),((lv<v90-19)&(~go|(lv<v90-24)),14,.15)):
-        i=0
-        while i<m:
-            j=i
-            while j<m and q[j]: j+=1
-            if j-i>=n_: a_,b_=(i+3 if i else 0),(j-2 if j<m else m); g[a_:b_]=np.minimum(g[a_:b_],k)
-            i=max(j,i+1)
-    y[:m*h]*=np.interp(np.arange(m*h),np.arange(m)*h+h/2,np.convolve(np.pad(g,1,'edge'),np.ones(3)/3,'valid')).astype(np.float32); return y
+def konec_zvuk(y):   # концовка голосом: меряем фон, шумную чистим тем же DeepFilterNet, вдохи убираем всегда (23.12.2026, как в montazh97/peremontazh/job.py)
+    h=960; q=np.array([20*np.log10(np.sqrt((y[i:i+h]**2).mean())+1e-6) for i in range(0,len(y)-h,h)]); r_,f_=float(np.percentile(q,85)-np.percentile(q,5)),float(np.percentile(q,5))
+    a_,b_=f'{D}/ek.wav',f'{D}/ekc.wav'; w=wave.open(a_,'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(48000); w.writeframes((np.clip(y,-1,1)*32767).astype('<i2').tobytes()); w.close()
+    if r_<42:
+        c_=shumodav.chistka(a_,b_,12); print('шум: концовка фон',round(f_),'дБ,','почищена' if c_ else 'ПОЧИСТИТЬ НЕ ВЫШЛО')
+        if c_: w=wave.open(b_); z=np.frombuffer(w.readframes(w.getnframes()),np.int16).reshape(-1,w.getnchannels()).mean(1).astype(np.float32)/32768; return np.pad(z,(0,max(0,len(y)-len(z))))[:len(y)]
+    else: print('шум: концовка фон',round(f_),'дБ, чистая')
+    z,o=shumodav.ubrat(y,48000); print('вдохи: концовка, убавлено',o['vdohov']); return z
 def vy(p): return sorted(p.get('vyrez',()))   # вырезы внутри куска: [(начало,конец)] в секундах сырой записи (22.12.2026)
 def kuda(p,r):  # время сырой записи -> секунды от начала куска (до ускорения)
     d=0
@@ -54,6 +50,26 @@ def seg_audio():
         if not p.get('tochno'):
             a0,b0=p['a'],p['b']; p['a'],p['b']=tyan(a0,-1,8),tyan(b0,1,22)
             if p['a']!=a0 or p['b']!=b0: print(f"рез {a0}-{b0} -> {p['a']}-{p['b']}")
+    # ВДОХИ (Евгений 23.12.2026, обязательно): общий глушитель из scripts/shumodav.py, работает только в паузах между словами. Старый tihie задевал тихие звуки внутри слов
+    w0,w1=max(0,int((min(p['a'] for p in C['parts'])-6)*sr)),min(len(x),int((max(p['b'] for p in C['parts'])+6)*sr)); GV=np.ones(len(x),np.float32)
+    if C.get('avtotiho',1): GV[w0:w1],o_=shumodav.krivaya(x[w0:w1],sr); print('вдохи: убавлено',o_['vdohov'],'из',o_['pauz'],'пауз')
+    else: print('вдохи: НЕ УБРАНЫ, выключено avtotiho=0')
+    print('шум: тело почищено DeepFilterNet' if re.search('_(mix|clean)\\.wav$',C['snd']) else 'шум: тело НЕ ЧИЩЕНО')
+    x=x*GV
+    # ПАУЗЫ (23.12.2026): тишину длиннее 0,45 с укорачиваем до 0,28 с сами, слова не трогаем. Поэтому в cfg пишем кусок целиком «от первого слова до последнего», а не режем речь на обрывки
+    if C.get('avtopauza',1):
+        h_=sr//100; np_=0; dl_=0
+        for p in C['parts']:
+            y_=x[int(p['a']*sr):int(p['b']*sr)]; m_=len(y_)//h_; l_=20*np.log10(np.sqrt((y_[:m_*h_].reshape(-1,h_)**2).mean(1))+1e-7); tq=l_<np.percentile(l_,90)-32; i=0; V=[tuple(q) for q in p.get('vyrez',())]
+            while i<m_:
+                j=i
+                while j<m_ and tq[j]: j+=1
+                if j-i>=45 and i>0 and j<m_:
+                    u,v=round(p['a']+i/100+.15,3),round(p['a']+j/100-.13,3)
+                    if not any(u<q[1] and v>q[0] for q in V): V.append((u,v)); np_+=1; dl_+=v-u
+                i=max(j,i+1)
+            p['vyrez']=sorted(V)
+        print('паузы: укорочено',np_,'на',round(dl_,1),'с')
     t=0; P=[]; fs=[]
     for k,p in enumerate(C['parts']):
         a,b=p['a'],p['b']; f=f'{D}/p{k}.wav'
@@ -62,7 +78,6 @@ def seg_audio():
             i0,i1=int((q[0]-a)*sr),int((q[1]-a)*sr); i0,i1=max(0,i0),min(len(y),i1); g=np.full(i1-i0,10**((q[2] if len(q)>2 else -24)/20),np.float32); n_=min(r_,len(g)//2)
             if n_: g[:n_]=np.linspace(1,g[0],n_) if i0>0 else g[n_]; g[-n_:]=np.linspace(g[-1],1,n_) if i1<len(y) else g[-n_-1]
             y[i0:i1]*=g
-        if C.get('avtotiho',1): y=tihie(y,sr)
         c_=int(.008*sr)
         for u,v in reversed(vy(p)):
             i0,i1=int((u-a)*sr),int((v-a)*sr); l_,r2=y[:i0].copy(),y[i1:].copy(); m_=min(c_,len(l_),len(r2)); w_=np.linspace(0,1,m_); l_[-m_:]*=1-w_; r2[:m_]*=w_; y=np.concatenate([l_,r2])
@@ -77,13 +92,21 @@ def seg_audio():
     # Евгений 22.12.2026, ГЛАВНЕЕ: слова не срезать, «ссылка в шапке профиля» звучит целиком. Конец слова «профиля» в каждой концовке банка; в 31–41 этой фразы в записи нет
     POLN={'01': 6.46, '02': 6.5, '03': 6.08, '04': 6.22, '05': 6.86, '06': 8.76, '07': 6.84, '08': 8.52, '09': 6.58, '10': 6.34, '11': 6.36, '12': 6.5, '13': 5.92, '14': 6.26, '15': 7.26, '16': 5.58, '17': 6.92, '18': 5.6, '19': 6.32, '20': 6.2, '21': 5.68, '22': 7.22, '23': 5.9, '24': 7.2, '25': 7.72, '26': 6.0, '27': 5.82, '28': 5.92, '30': 6.76, '42': 7.36}
     e0,e1=C['end_seg']; _m=re.search(r'(\d\d)\.(?:mp4|wav)$',str(C['end_snd'])); e1=max(e1,POLN.get(_m.group(1),e1)) if _m else e1; C['end_seg']=(e0,e1)
-    ez_=subprocess.run(['ffmpeg','-v','error','-ss',str(e0),'-to',str(e1),'-i',str(C['end_snd']),'-ac','1','-ar','48000','-f','f32le','-'],capture_output=True).stdout; ez_=tihie(np.frombuffer(ez_,np.float32),48000)
+    ez_=subprocess.run(['ffmpeg','-v','error','-ss',str(e0),'-to',str(e1),'-i',str(C['end_snd']),'-ac','1','-ar','48000','-f','f32le','-'],capture_output=True).stdout; ez_=konec_zvuk(np.frombuffer(ez_,np.float32))
     q=wave.open(f'{D}/ei.wav','wb'); q.setnchannels(1); q.setsampwidth(2); q.setframerate(48000); q.writeframes((np.clip(ez_,-1,1)*32767).astype('<i2').tobytes()); q.close()
     run('ffmpeg','-v','error','-y','-i',f'{D}/ei.wav','-af',f'afade=t=in:d=0.02,afade=t=out:st={e1-e0-0.05}:d=0.05,atempo={SP},highpass=f=70','-ac',1,'-ar',48000,f'{D}/end.wav')
     def lufs(f): return float(re.findall(r'I:\s+(-?[\d.]+) LUFS',subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',f,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr)[-1])
     gb,ge=-14.5-lufs(f'{D}/body.wav'),-14.5-lufs(f'{D}/end.wav'); G=0.22; TE=t+G; EL=wave.open(f'{D}/end.wav').getnframes()/48000; TT=TE+EL+0.5
-    ts=max(0,pt(P,C['plate'][0])-0.18); C['plate_t']=pt(P,C['plate'][0])
-    fc=f"[0:a]volume={gb:.2f}dB,apad=whole_dur={TE:.3f}[b];[1:a]volume={ge:.2f}dB,apad=whole_dur={TT-TE:.3f}[e];[b][e]concat=n=2:v=0:a=1[v];[2:a]aresample=48000,aformat=channel_layouts=mono,adelay={int(ts*1000)}:all=1[w];[v][w]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.82:level=0[a]"
+    # ЗВУК ПЛАШКИ В ПАУЗУ (23.12.2026, как fin5.py): громкое место звука «дзынь» (0,28–0,68 с) ставим туда, где он молчит, в пределах −2,5…+2 с; на карточки не наезжаем
+    t0=pt(P,C['plate'][0]); PD=C['plate'][2]; KV=[(pt(P,e[0]),pt(P,e[1]) if isinstance(e[1],tuple) else pt(P,e[0])+e[1]) for e in C['cards']]
+    q=wave.open(f'{D}/body.wav'); bz=np.frombuffer(q.readframes(q.getnframes()),np.int16).astype(np.float32)/32768; bz=np.pad(bz,(0,480)); bd=np.array([20*np.log10(np.sqrt((bz[i:i+480]**2).mean())+1e-9) for i in range(0,len(bz)-480,480)])+gb
+    lo=max([max(3.0,t0-2.5)]+[b_+.3 for a_,b_ in KV if a_<t0]); hi=min([t0+2,t-PD-.1]+[a_-PD-.2 for a_,b_ in KV if a_>=t0]); best=None
+    for i in range(int(lo*100),max(int(hi*100),int(lo*100))+1):
+        if i<0 or i+70>len(bd): continue
+        m_=bd[i+28:i+68].mean()+abs(i/100+.18-t0)*1.5
+        if best is None or m_<best[0]: best=(m_,i/100)
+    ts=best[1] if best else max(0,t0-.18); C['plate_t']=ts+.18; TIHO=-1.5 if best and best[0]<-42 else -4.0; print('плашка в паузе',round(t0,2),'->',round(C['plate_t'],2),'громкость речи там',round(best[0],1) if best else '?','звук',TIHO,'дБ')
+    fc=f"[0:a]volume={gb:.2f}dB,apad=whole_dur={TE:.3f}[b];[1:a]volume={ge:.2f}dB,apad=whole_dur={TT-TE:.3f}[e];[b][e]concat=n=2:v=0:a=1[v];[2:a]aresample=48000,aformat=channel_layouts=mono,adelay={int(ts*1000)}:all=1,volume={TIHO}dB[w];[v][w]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.82:level=0[a]"
     run('ffmpeg','-v','error','-y','-i',f'{D}/body.wav','-i',f'{D}/end.wav','-i','/home/claude/p4/vzhih.wav','-filter_complex',fc,'-map','[a]','-ar',48000,f'{D}/audio.wav')
     print('тело',round(t,2),'конец',round(TE,2),'всего',round(TT,2),'громкость',round(gb,1),round(ge,1)); return P,t,TE,TT
 def tochnye(out,a,b,t,p):  # время слов от большой распознавалки: slova.json рядом с cfg — [[слово,начало,конец],…] в секундах сырой записи (19.12.2026)
@@ -105,9 +128,11 @@ def chisla(L):   # «10 000» — одно слово субтитра, стро
         else: o.append(w)
     return o
 def pt(P,ref):  # ref=(кусок, слово с которого) -> время
-    k,w=ref; 
+    k,w=ref; w,_,z=w.partition('#'); z=int(z or 1)   # 'защиту#2' — второе такое слово в куске (23.12.2026: куски теперь длинные, слова повторяются)
     for q in P[k]['words']:
-        if (q[0].lower().strip('.,?!')==w[1:].lower()) if w[0]=='=' else q[0].lower().strip('.,').startswith(w.lower()): return q[1]
+        if (q[0].lower().strip('.,?!')==w[1:].lower()) if w[0]=='=' else q[0].lower().strip('.,').startswith(w.lower()):
+            z-=1
+            if z==0: return q[1]
     raise Exception(f'нет слова {ref}')
 # ---------- графика
 def rgba(im): a=np.array(im.convert('RGBA')); return a[:,:,[2,1,0]].astype(np.float32),a[:,:,3:4].astype(np.float32)/255
@@ -131,6 +156,13 @@ def c_photo(p,bw=700):
     i=Image.open(p).convert('RGB'); mh=C['room']-70; r=min(bw/i.width,mh/i.height); i=i.resize((int(i.width*r),int(i.height*r)),Image.LANCZOS); b=11
     k=Image.new('RGBA',(i.width+2*b,i.height+2*b),(255,255,255,255)); k.paste(i,(b,b)); m=Image.new('L',k.size,0); ImageDraw.Draw(m).rounded_rectangle((0,0,k.width-1,k.height-1),16,fill=255); k.putalpha(m)
     return shadowed(k).rotate(C.get('ang',2),resample=Image.BICUBIC,expand=True)
+def c_skr(spec):   # СКРИН САЙТА, СТАТЬИ, ВЕДОМСТВА НАД ГОЛОВОЙ (23.12.2026), как в montazh97: 'файл|x0,y0,x1,y1 золотой рамки|подпись|x0,y0,x1,y1 вырезки', доли картинки; лицо не закрывает
+    q=(spec.split('|')+['','',''])[:4]; f=q[0] if os.path.exists(q[0]) else f'/home/claude/bank/skr/{q[0]}.png'; im=Image.open(f).convert('RGBA'); w,h=im.size
+    if q[1]: a=[float(v) for v in q[1].split(',')]; ImageDraw.Draw(im).rounded_rectangle((a[0]*w,a[1]*h,a[2]*w,a[3]*h),max(6,w//120),outline=(235,170,40,255),width=max(4,w//200))
+    if q[3]: a=[float(v) for v in q[3].split(',')]; im=im.crop((int(a[0]*w),int(a[1]*h),int(a[2]*w),int(a[3]*h))); w,h=im.size
+    z=min(960/w,(C['room']-56)/h); im=im.resize((max(2,int(w*z)),max(2,int(h*z))),Image.LANCZOS); w,h=im.size
+    if q[2]: ff=F(26,M8); d=ImageDraw.Draw(im); tw=d.textlength(q[2],font=ff); d.rounded_rectangle((w-tw-42,h-50,w-12,h-12),16,fill=(12,12,12,255)); d.text((w-tw/2-27,h-32),q[2],font=ff,fill=(244,196,72,255),anchor='mm')
+    m=Image.new('L',(w*2,h*2),0); ImageDraw.Draw(m).rounded_rectangle((0,0,w*2-1,h*2-1),44,fill=255); im.putalpha(m.resize((w,h),Image.LANCZOS)); ImageDraw.Draw(im).rounded_rectangle((0,0,w-1,h-1),22,outline=(214,170,84,255),width=5); print('скрин над головой',q[0],w,h); return shadowed(im,24)
 def c_srok(step):
     im,d=card(920,312); y=96; xs=(160,460,760)
     d.line((xs[0]*S2,y*S2,xs[1]*S2,y*S2),fill=(170,170,178,255),width=11*S2)
@@ -283,6 +315,7 @@ def main():
         elif kind=='kart':  # ('kart', spec, (кусок,слово) второго шага, третьего…)
             n=1+sum(t>=pt(P,r)-0.05 for r in args[1:]) if len(args)>1 else 99; k=(kind,args[0],n); mk=lambda:kartochki.make(args[0],n)
             if kartochki.beg_spec(args[0]): pr=min(1.0,max(0.0,round((t-a+0.05)/kartochki.BEG_T*60)/60)); k=(kind,args[0],pr); mk=lambda:kartochki.make(args[0],99,pr)   # бегущая цифра, рисует Claude (22.12.2026)
+        elif kind=='skr': k=(kind,args[0]); mk=lambda:c_skr(args[0])
         elif kind=='png': k=(kind,args[0]); mk=lambda:kartochki.make('png:'+args[0])   # карточка Мус
         elif kind=='vopros':  # ('vopros', spec вопроса, spec ответа, (кусок,слово) ответа): «??? €» открывается суммой
             o=t>=pt(P,args[2])-0.05; k=(kind,args[int(o)]); mk=lambda:kartochki.make(args[int(o)])
@@ -302,7 +335,7 @@ def main():
         E=Image.new('RGBA',(W,H),(0,0,0,0)); h_=int(1600*1010/1080); m_=Image.new('L',(2020,h_*2),0); ImageDraw.Draw(m_).rounded_rectangle((0,0,2019,h_*2-1),104,fill=255); E.paste(b_.resize((1010,h_),Image.LANCZOS),(35,110),m_.resize((1010,h_),Image.LANCZOS)); print('концовка: крупная плашка',EK)
     blit(EB,rgba(E),0,0)
     for e in EV: print('карточка',round(e[0],2),round(e[1],2),e[2])
-    print('заголовок до',round(tt,2),'плашка',round(t_pl,2),round(t_pe,2)); json.dump({'P':[(p['t0'],p['t1'],p['t']) for p in P],'TE':TE,'TT':TT,'EV':[(a,b,c) for a,b,c,_ in EV],'pl':(t_pl,t_pe)},open(f'{D}/times.json','w'),ensure_ascii=False)
+    print('заголовок до',round(tt,2),'субтитров',len(SUB),'плашка',round(t_pl,2),round(t_pe,2)); json.dump({'P':[(p['t0'],p['t1'],p['t']) for p in P],'TE':TE,'TT':TT,'EV':[(a,b,c) for a,b,c,_ in EV],'pl':(t_pl,t_pe)},open(f'{D}/times.json','w'),ensure_ascii=False)
     ez=lambda v:max(0,min(1,v)); 
     def frame(t):
         if t>=TE+0.25: return EB.copy()
@@ -310,6 +343,7 @@ def main():
         if t<tt+0.25: al=ez((tt+0.25-t)/0.25); fr=(fr*(1-gr*al)).astype(np.uint8); blit(fr,TL,0,30,al)
         for a,b,kd,ar in EV:
             if a-0.05<=t<b:
+                busy=busy or kd=='skr'   # широкий скрин: значок KG в углу прячем, чтобы не налезал
                 al=ez(min((t-a+0.05)/0.22,(b-t)/0.2)); L=lay(kd,ar,t,a,b); q=min(1,(t-a+0.05)/0.26); sc=0.86+0.14*(1-(1-q)**3)+0.035*math.sin(math.pi*q)
                 if kd=='vopros':
                     v=(t-pt(P,ar[2])+0.05)/0.24
@@ -332,5 +366,5 @@ def main():
     cov=cv2.resize(cv2.imread(C['cover']),(W,H),interpolation=cv2.INTER_AREA); cv2.imwrite(f'{D}/oblozhka.jpg',cov,[1,93]); BR=int(min(2900,22.5*8192/TT-170))
     e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',f'{D}/audio.wav','-map','0:v','-map','1:a','-vf','deband=1thr=0.03:2thr=0.03:3thr=0.03:range=24:blur=1,noise=alls=3:allf=t,format=yuv420p','-c:v','libx264','-preset','fast','-crf','18','-maxrate','10000k','-bufsize','20000k','-x264-params','aq-mode=3','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-map_metadata','-1','-movflags','+faststart','-t',f'{TT:.3f}',f'{D}/final.mp4'],stdin=subprocess.PIPE)
     for n in range(int(round(TT*FPS))): e.stdin.write((cov if n<4 else frame(n/FPS)).tobytes())
-    e.stdin.close(); e.wait(); print('кадрирование: волны' if not C.get('okno') else 'кадрирование: НЕТ (лицо в окошке)'); print('готово',os.path.getsize(f'{D}/final.mp4'))
+    e.stdin.close(); e.wait(); print('кадрирование: волн',int(TB/4.9)+1) if not C.get('okno') else print('кадрирование: НЕТ (лицо в окошке)'); print('готово',os.path.getsize(f'{D}/final.mp4'))
 main()
