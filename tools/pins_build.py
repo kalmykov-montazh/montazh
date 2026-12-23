@@ -350,7 +350,7 @@ TOPICS = {
     'valencia': ('en', 'Valencia Travel Guide', re.compile(r'valencia|albufera')),
     'vervlc':   ('es', 'Qué ver en Valencia', re.compile(r'valencia|albufera')),
 }
-TOPICS_ON = {'moving', 'routes', 'valencia', 'vervlc'}      # 19–22.12.2026 — доски созданы и ленты подключены
+TOPICS_ON = {'moving', 'routes', 'valencia', 'vervlc', 'spanish'}      # 19–23.12.2026 — все 5 досок созданы, ленты подключены
 
 def topic_of(key, slug, only_on=True):
     for t, (lang, _, rx) in TOPICS.items():
