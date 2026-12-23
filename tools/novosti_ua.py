@@ -60,7 +60,7 @@ def ask(it, key):
            'more': [' '.join(p) for p in ex.get('more') or []], 'todo': ex.get('todo') or [],
            'src': [n for _, n in ex.get('src') or []]}
     hint = f"\n\nУкраинский заголовок этой новости в Facebook (можно взять за основу, но под поиск сделать лучше): {it['ua']}" if it.get('ua') else ''
-    body = json.dumps({'model': os.environ.get('PEREVOD_MODEL', 'claude-opus-5-5'), 'max_tokens': 6000, 'system': PRAVILA,
+    body = json.dumps({'model': os.environ.get('PEREVOD_MODEL', 'claude-opus-5-6'), 'max_tokens': 18000, 'system': PRAVILA,
                        'messages': [{'role': 'user', 'content': json.dumps(src, ensure_ascii=False) + hint}]}).encode()
     req = urllib.request.Request('https://api.anthropic.com/v1/messages', data=body, headers={
         'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json'})

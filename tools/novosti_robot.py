@@ -32,8 +32,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TZ = zoneinfo.ZoneInfo("Europe/Madrid")
-MODEL = os.environ.get("ROBOT_MODEL", "claude-opus-5-5")          # новости дня
-MODEL_DESHEVLE = os.environ.get("ROBOT_MODEL_EK", "claude-sonnet-5-5")  # экономика и EN/ES
+# 23.12.2026 (решение Евгения): всё, что от его лица, на моделях 5.6. Вернуть назад: поменять две строки на claude-opus-5-5 и claude-sonnet-5-5
+MODEL = os.environ.get("ROBOT_MODEL", "claude-opus-5-6")          # новости дня
+MODEL_DESHEVLE = os.environ.get("ROBOT_MODEL_EK", "claude-sonnet-5-6")  # экономика и EN/ES
 API = "https://api.anthropic.com/v1/messages"
 STATE = ROOT / "robot" / "novosti_sostoyanie.json"
 ZHURNAL = ROOT / "robot" / "novosti_zhurnal.md"
@@ -167,6 +168,9 @@ def claude(system, messages, search=True, max_tokens=8000, model=None, poiskov=6
     kluch = os.environ.get("ANTHROPIC_API_KEY", "")
     if not kluch:
         raise RuntimeError("нет секрета ANTHROPIC_API_KEY")
+    model = model or MODEL
+    if "-5-6" in model and max_tokens < 32000:
+        max_tokens += 12000  # у 5.6 размышления всегда включены и входят в лимит ответа
     msgs = list(messages)
     tools = [{"type": "web_search_20250305", "name": "web_search", "max_uses": poiskov}] if search else []
     for _ in range(6):  # pause_turn у долгого поиска — продолжаем
@@ -187,6 +191,10 @@ def claude(system, messages, search=True, max_tokens=8000, model=None, poiskov=6
             except urllib.error.HTTPError as e:
                 soob = e.read().decode(errors="replace")[:400]
                 log(f"::warning::API {e.code}: {soob}")
+                if e.code in (400, 404) and model.endswith("-5-6"):
+                    zapas = model[:-1] + "5"
+                    log(f"::warning::{model} отклонила запрос, пишу на {zapas}")
+                    return claude(system, messages, search=search, max_tokens=max_tokens, model=zapas, poiskov=poiskov)
                 if e.code in (400, 401, 403, 404):
                     raise
             except Exception as e:
@@ -202,6 +210,12 @@ def claude(system, messages, search=True, max_tokens=8000, model=None, poiskov=6
         msgs.append({"role": "assistant", "content": otvet["content"]})
         if otvet.get("stop_reason") == "pause_turn":
             continue
+        if otvet.get("stop_reason") == "refusal" and model.endswith("-5-6"):
+            zapas = model[:-1] + "5"
+            log(f"::warning::{model} отказалась отвечать, пишу на {zapas}")
+            return claude(system, messages, search=search, max_tokens=max_tokens, model=zapas, poiskov=poiskov)
+        if otvet.get("stop_reason") == "max_tokens":
+            log(f"::warning::{model}: ответ обрезан по лимиту {max_tokens}")
         tekst = "".join(c.get("text", "") for c in otvet["content"] if c.get("type") == "text")
         # 10.12.2026: блоки thinking привязаны к разговору и списку tools — при следующем вызове
         # (например, проверка без поиска) API отвечает 400 «Invalid signature». Убираем их из истории.

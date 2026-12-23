@@ -82,7 +82,7 @@ def ua_titles_api(items):
     prompt = ('Переведи заголовки новостей про Испанию с русского на украинский: жива українська мова, без суржика і русизмів, '
               'дати («6 декабря:») теж перекласти («6 грудня:»), числа, відсотки, назви і абревіатури (ВНЖ, NIE, TIE, DGT) не міняти, нічого не додавати. '
               'Відповідь — тільки рядки у форматі «номер. переклад», стільки ж рядків, скільки заголовків.\n\n' + num)
-    body = json.dumps({'model': os.environ.get('PEREVOD_MODEL', 'claude-opus-5-5'), 'max_tokens': 4000,
+    body = json.dumps({'model': os.environ.get('PEREVOD_MODEL', 'claude-opus-5-6'), 'max_tokens': 16000,
                        'messages': [{'role': 'user', 'content': prompt}]}).encode()
     req = urllib.request.Request('https://api.anthropic.com/v1/messages', data=body, headers={
         'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json'})

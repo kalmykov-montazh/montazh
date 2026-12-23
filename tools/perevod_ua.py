@@ -19,7 +19,7 @@ import time
 import urllib.error
 import urllib.request
 
-MODEL = os.environ.get("PEREVOD_MODEL", "claude-opus-5-5")
+MODEL = os.environ.get("PEREVOD_MODEL", "claude-opus-5-6")
 API = "https://api.anthropic.com/v1/messages"
 
 PRAVILA = """Ты переводишь новостной пост Евгения Калмыкова (Валенсия, соцсети про жизнь в Испании) с русского на украинский. Пост уйдёт в украинские группы Facebook.
@@ -44,7 +44,7 @@ PRAVILA = """Ты переводишь новостной пост Евгени�
 def perevesti(tekst: str, kluch: str) -> str:
     telo = json.dumps({
         "model": MODEL,
-        "max_tokens": 4000,
+        "max_tokens": 16000,
         "system": PRAVILA,
         "messages": [{"role": "user", "content": tekst}],
     }).encode()
