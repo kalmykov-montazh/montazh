@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-23T08:16Z",
+ "obnovleno": "2026-12-23T08:36Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 10 свежих",
-  "RTVE: 2 подходящих из 57 свежих",
-  "El País: 0 подходящих из 5 свежих",
+  "EFE: 1 подходящих из 13 свежих",
+  "RTVE: 2 подходящих из 76 свежих",
+  "El País: 0 подходящих из 6 свежих",
   "El Mundo: 1 подходящих из 4 свежих",
-  "20minutos: 1 подходящих из 13 свежих",
-  "Europa Press: 4 подходящих из 6 свежих",
-  "Expansión: 0 подходящих из 2 свежих"
+  "20minutos: 3 подходящих из 8 свежих",
+  "Europa Press: 3 подходящих из 6 свежих",
+  "Expansión: 1 подходящих из 3 свежих"
  ],
  "temy": [
   {
@@ -70,6 +70,46 @@
    ]
   },
   {
+   "tema": "La inflación industrial se modera al 19,6% en noviembre por el abaratamiento del refino de petróleo",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Expansión"
+   ],
+   "pervoe": "2026-12-23T08:32Z",
+   "poslednee": "2026-12-23T08:32Z",
+   "ssylki": [
+    "https://www.expansion.com/economia/2026/12/23/inflacion-industrial-modera-19-6-noviembre-abaratamiento-refino-petroleo.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Expansión",
+     "zagolovok": "La inflación industrial se modera al 19,6% en noviembre por el abaratamiento del refino de petróleo",
+     "ssylka": "https://www.expansion.com/economia/2026/12/23/inflacion-industrial-modera-19-6-noviembre-abaratamiento-refino-petroleo.html",
+     "vremya": "2026-12-23T08:32Z"
+    }
+   ]
+  },
+  {
+   "tema": "¿Habrá 'pinganillos' en el nuevo Congreso? La nueva presidenta se mostró partidaria de eliminarlos",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-23T08:31Z",
+   "poslednee": "2026-12-23T08:31Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/habra-pinganillos-nuevo-congreso-nueva-presidenta-alvarez-toledo-se-mostro-hace-unos-dias-partidaria-eliminarlos_7077011_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "¿Habrá 'pinganillos' en el nuevo Congreso? La nueva presidenta se mostró partidaria de eliminarlos",
+     "ssylka": "https://www.20minutos.es/nacional/habra-pinganillos-nuevo-congreso-nueva-presidenta-alvarez-toledo-se-mostro-hace-unos-dias-partidaria-eliminarlos_7077011_0.html",
+     "vremya": "2026-12-23T08:31Z"
+    }
+   ]
+  },
+  {
    "tema": "Al menos nueve muertos en ataques nocturnos rusos contra las ciudades ucranianas de Zaporiyia y Kiev - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -86,6 +126,26 @@
      "zagolovok": "Al menos nueve muertos en ataques nocturnos rusos contra las ciudades ucranianas de Zaporiyia y Kiev - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5",
      "vremya": "2026-12-23T08:06Z"
+    }
+   ]
+  },
+  {
+   "tema": "Elisa Gómez-Caminero (Vox) formará parte de la Mesa de Edad como diputada más joven de la historia del Congreso con 21 años",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-23T07:54Z",
+   "poslednee": "2026-12-23T07:54Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Elisa Gómez-Caminero (Vox) formará parte de la Mesa de Edad como diputada más joven de la historia del Congreso con 21 años",
+     "ssylka": "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
+     "vremya": "2026-12-23T07:54Z"
     }
    ]
   },
