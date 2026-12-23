@@ -1,43 +1,37 @@
 {
- "obnovleno": "2026-12-23T20:05Z",
+ "obnovleno": "2026-12-23T20:25Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 12 свежих",
-  "RTVE: 1 подходящих из 67 свежих",
-  "El País: 2 подходящих из 5 свежих",
+  "EFE: 4 подходящих из 11 свежих",
+  "RTVE: 1 подходящих из 62 свежих",
+  "El País: 0 подходящих из 4 свежих",
   "El Mundo: 2 подходящих из 4 свежих",
-  "20minutos: 4 подходящих из 16 свежих",
-  "Europa Press: 2 подходящих из 3 свежих",
+  "20minutos: 3 подходящих из 14 свежих",
+  "Europa Press: 2 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "La mayoría de PP y Vox destituye al letrado de confianza de Armengol y propone reducir el dinero a los grupos del Congreso",
+   "tema": "Álvarez de Toledo arranca sus reformas \"vigorosas\" en el Congreso y plantea reducir a la mitad la asignación económica a los grupos",
    "izdaniy": 5,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El Mundo",
     "El País",
-    "RTVE"
+    "Expansión"
    ],
-   "pervoe": "2026-12-23T14:09Z",
-   "poslednee": "2026-12-23T15:55Z",
+   "pervoe": "2026-12-23T14:58Z",
+   "poslednee": "2026-12-23T16:11Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa1ByNjAtTVZTQWVVbHV0ajlQOXE0UTNsOGthRzBsZVI2U3NscWE3NTdkc19NSWVDTFA0T0ZPV25IUTFHZnFkZlBzak9ncWNTLVZnQVN6aTZhZG9WR2YxeXlwOEJYT3pKOEI3bXpJVDVVTUozRUdkM1BDWVNTMWVhRWkwOFNvalI1RGltMVZtLUNPNkNwdWhaUlhoZkx2UE9JbVFuaHl5SDI5X1dPRC1Ea28wUE5CVjJRTFhJTFJHdWZYUkMtaDlIR0hycnc?oc=5",
     "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
     "https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html",
     "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html",
-    "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html"
+    "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html",
+    "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El blanco impoluto de Álvarez de Toledo, el juego de sillas y la emoción de un 'primer día de colegio' en el Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa1ByNjAtTVZTQWVVbHV0ajlQOXE0UTNsOGthRzBsZVI2U3NscWE3NTdkc19NSWVDTFA0T0ZPV25IUTFHZnFkZlBzak9ncWNTLVZnQVN6aTZhZG9WR2YxeXlwOEJYT3pKOEI3bXpJVDVVTUozRUdkM1BDWVNTMWVhRWkwOFNvalI1RGltMVZtLUNPNkNwdWhaUlhoZkx2UE9JbVFuaHl5SDI5X1dPRC1Ea28wUE5CVjJRTFhJTFJHdWZYUkMtaDlIR0hycnc?oc=5",
-     "vremya": "2026-12-23T14:09Z"
-    },
     {
      "izd": "El País",
      "zagolovok": "Álvarez de Toledo se estrena como presidenta del Congreso anunciando una reforma para “regenerar” la Cámara baja",
@@ -67,6 +61,12 @@
      "zagolovok": "La mayoría de PP y Vox destituye al letrado de confianza de Armengol y propone reducir el dinero a los grupos del Congreso",
      "ssylka": "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html",
      "vremya": "2026-12-23T15:55Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "Álvarez de Toledo arranca sus reformas \"vigorosas\" en el Congreso y plantea reducir a la mitad la asignación económica a los grupos",
+     "ssylka": "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html",
+     "vremya": "2026-12-23T16:11Z"
     }
    ]
   },
@@ -114,160 +114,6 @@
    ]
   },
   {
-   "tema": "El rey Felipe VI recibirá a los grupos el 28 y el 29 para proponer al candidato a presidente del Gobierno - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-23T14:23Z",
-   "poslednee": "2026-12-23T19:36Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaU1Oa2tTajhZay0tOE9tdkd6MWU3bHdaZnFDNUdXQmd6Sk1kUzJ2UDBjSVNkV3RQNXV4QkxVckMxek1DbmlIa2VMWGhNcFlvcDVDYi1wVmFiSHQzRWp4MHZVbzNIcm1jaEljag?oc=5",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUktQOGNXdHVpMmhlR09paWNXQl84eWVlSDV1eGxPYk44a3N1LWQ5UlFvQ0s2OURYRDc2UGl1RGhIS21FdnQzUzQxWGZ2MThEUGlEcnFmMS1PMXdEb2lNb0x0a3BwUndpRFBDcGI4c2x0aHJhbTkyVHZmYi1KZnNoZXhEUWhmanFCaUxESXl1Y3JYVHgt?oc=5",
-    "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOazFvZHlpMHlLbWxtT1haVGJVemMtUE1QNE5GOFR0d2Nod2lYYVNld1B1MDBVYXFGWWFyeVVEZi12S2hjWWlNRWxHazhmbi1UZTNsRlhvS1BmdFdfbXBUZTRfd1RWTjg2cXdtWUpheU16MlEtRk9SYmlENEEwbENzZ1ZsV0J3NVU?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOamtudkE2T1hYcllfUXVtYkhIX1g4TGROVDZyRFlkSlhuQkppSmt0VVAxZU5wclVhMXdBVndSdEVvUWh5WFRrYXFFeDl3RkNkZFg3cl9GemZDVURJMXlGQkRjUk51bE5hWnc2TmV5bzNhLUtSeE9ac0R2VzdtLWc5RkhNZjhwdVFGWkNFZzFXOFBtbDdVd0Z0TmFrdWtYQzg5?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Feijóo prevé que su investidura como presidente del Gobierno sea la semana del 11 de enero - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaU1Oa2tTajhZay0tOE9tdkd6MWU3bHdaZnFDNUdXQmd6Sk1kUzJ2UDBjSVNkV3RQNXV4QkxVckMxek1DbmlIa2VMWGhNcFlvcDVDYi1wVmFiSHQzRWp4MHZVbzNIcm1jaEljag?oc=5",
-     "vremya": "2026-12-23T14:23Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Lanzan una operación contra 15 sospechosos de planear atentados en la investidura de Lula - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUktQOGNXdHVpMmhlR09paWNXQl84eWVlSDV1eGxPYk44a3N1LWQ5UlFvQ0s2OURYRDc2UGl1RGhIS21FdnQzUzQxWGZ2MThEUGlEcnFmMS1PMXdEb2lNb0x0a3BwUndpRFBDcGI4c2x0aHJhbTkyVHZmYi1KZnNoZXhEUWhmanFCaUxESXl1Y3JYVHgt?oc=5",
-     "vremya": "2026-12-23T14:23Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
-     "vremya": "2026-12-23T16:27Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El economista independiente Dejan Soskic recibe el encargo de formar Gobierno en Serbia - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOazFvZHlpMHlLbWxtT1haVGJVemMtUE1QNE5GOFR0d2Nod2lYYVNld1B1MDBVYXFGWWFyeVVEZi12S2hjWWlNRWxHazhmbi1UZTNsRlhvS1BmdFdfbXBUZTRfd1RWTjg2cXdtWUpheU16MlEtRk9SYmlENEEwbENzZ1ZsV0J3NVU?oc=5",
-     "vremya": "2026-12-23T19:07Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El rey Felipe VI recibirá a los grupos el 28 y el 29 para proponer al candidato a presidente del Gobierno - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOamtudkE2T1hYcllfUXVtYkhIX1g4TGROVDZyRFlkSlhuQkppSmt0VVAxZU5wclVhMXdBVndSdEVvUWh5WFRrYXFFeDl3RkNkZFg3cl9GemZDVURJMXlGQkRjUk51bE5hWnc2TmV5bzNhLUtSeE9ac0R2VzdtLWc5RkhNZjhwdVFGWkNFZzFXOFBtbDdVd0Z0TmFrdWtYQzg5?oc=5",
-     "vremya": "2026-12-23T19:36Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El País",
-    "Expansión"
-   ],
-   "pervoe": "2026-12-23T15:09Z",
-   "poslednee": "2026-12-23T18:16Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html",
-    "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | El Rey recibe esta tarde a los presidentes del Congreso y Senado",
-     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-23T15:09Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | La Mesa del Congreso cesa al letrado mayor y PP y Vox proponen reducir a la mitad la asignación por grupo parlamentario",
-     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-23T16:00Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "Álvarez de Toledo arranca sus reformas \"vigorosas\" en el Congreso y plantea reducir a la mitad la asignación económica a los grupos",
-     "ssylka": "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html",
-     "vremya": "2026-12-23T16:11Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
-     "ssylka": "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html",
-     "vremya": "2026-12-23T18:16Z"
-    }
-   ]
-  },
-  {
-   "tema": "Consumo alerta de la posible presencia de semillas \"altamente tóxicas\" también en lotes de aceite picante",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "EFE"
-   ],
-   "pervoe": "2026-12-23T14:15Z",
-   "poslednee": "2026-12-23T15:20Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUjNaNUU1N1VXemhXbXN6YWNRTmJPYmRUcHI2VjZzT3hoVmFuQV9XV3NDLWZqbjNRbUV4ZFBSTEFhWkZUVWlLYjRJcHdtd1d1RmlEWWk2ZWRvcWhqdG9zRTV2bENMX1ZDYzVZRU9wZzRDQmg0XzZfUXkwdnc4b1MzcjRqcw?oc=5",
-    "https://www.20minutos.es/salud/consumo-alerta-posible-presencia-semillas-altamente-toxicas-lotes-aceite-picante_7077276_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Consumo amplía la alerta por semillas tóxicas a más de 40 envases de pimienta - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUjNaNUU1N1VXemhXbXN6YWNRTmJPYmRUcHI2VjZzT3hoVmFuQV9XV3NDLWZqbjNRbUV4ZFBSTEFhWkZUVWlLYjRJcHdtd1d1RmlEWWk2ZWRvcWhqdG9zRTV2bENMX1ZDYzVZRU9wZzRDQmg0XzZfUXkwdnc4b1MzcjRqcw?oc=5",
-     "vremya": "2026-12-23T14:15Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Consumo alerta de la posible presencia de semillas \"altamente tóxicas\" también en lotes de aceite picante",
-     "ssylka": "https://www.20minutos.es/salud/consumo-alerta-posible-presencia-semillas-altamente-toxicas-lotes-aceite-picante_7077276_0.html",
-     "vremya": "2026-12-23T15:20Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "EFE"
-   ],
-   "pervoe": "2026-12-23T14:16Z",
-   "poslednee": "2026-12-23T14:59Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/vox-nombra-carlos-hernandez-quero-como-portavoz-congreso-sustitucion-pepa-millan_7077243_0.html",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tVUlaWGRGelphYmNCaksxeEoyT1RFNHJ3VGFRUER1NVVicDBkTWZicW1LajFnd2RDYk9ZeXBsbFBIT1RxVHFSd0U0eGpSci1wamtTRXRTODBqNXFSdHlLbXZlU0ZLMjdRUWxPaHd2OA?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Vox nombra a Carlos Hernández Quero como portavoz en el Congreso en sustitución de Pepa Millán",
-     "ssylka": "https://www.20minutos.es/nacional/vox-nombra-carlos-hernandez-quero-como-portavoz-congreso-sustitucion-pepa-millan_7077243_0.html",
-     "vremya": "2026-12-23T14:16Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Vox nombra a Hernández Quero como portavoz en el Congreso en sustitución de Pepa Millán - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tVUlaWGRGelphYmNCaksxeEoyT1RFNHJ3VGFRUER1NVVicDBkTWZicW1LajFnd2RDYk9ZeXBsbFBIT1RxVHFSd0U0eGpSci1wamtTRXRTODBqNXFSdHlLbXZlU0ZLMjdRUWxPaHd2OA?oc=5",
-     "vremya": "2026-12-23T14:30Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5",
-     "vremya": "2026-12-23T14:59Z"
-    }
-   ]
-  },
-  {
    "tema": "Los sindicatos rechazan que la Mesa Sectorial aborde la huelga de profesores en Madrid y avisan de bloqueo",
    "izdaniy": 1,
    "izdaniya": [
@@ -284,6 +130,53 @@
      "zagolovok": "Los sindicatos rechazan que la Mesa Sectorial aborde la huelga de profesores en Madrid y avisan de bloqueo",
      "ssylka": "https://www.20minutos.es/madrid/los-sindicatos-rechazan-que-mesa-sectorial-aborde-huelga-profesores-avisan-bloqueo-si-zarzalejo-no-negocia-con-comite_7077312_0.html",
      "vremya": "2026-12-23T19:42Z"
+    }
+   ]
+  },
+  {
+   "tema": "Al menos doce muertos en ataques nocturnos rusos contra las ciudades ucranianas de Zaporiyia y Kiev - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-23T19:37Z",
+   "poslednee": "2026-12-23T19:37Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Al menos doce muertos en ataques nocturnos rusos contra las ciudades ucranianas de Zaporiyia y Kiev - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5",
+     "vremya": "2026-12-23T19:37Z"
+    }
+   ]
+  },
+  {
+   "tema": "El rey Felipe VI recibirá a los grupos el 28 y el 29 para proponer al candidato a presidente del Gobierno - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-23T19:07Z",
+   "poslednee": "2026-12-23T19:36Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOazFvZHlpMHlLbWxtT1haVGJVemMtUE1QNE5GOFR0d2Nod2lYYVNld1B1MDBVYXFGWWFyeVVEZi12S2hjWWlNRWxHazhmbi1UZTNsRlhvS1BmdFdfbXBUZTRfd1RWTjg2cXdtWUpheU16MlEtRk9SYmlENEEwbENzZ1ZsV0J3NVU?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOamtudkE2T1hYcllfUXVtYkhIX1g4TGROVDZyRFlkSlhuQkppSmt0VVAxZU5wclVhMXdBVndSdEVvUWh5WFRrYXFFeDl3RkNkZFg3cl9GemZDVURJMXlGQkRjUk51bE5hWnc2TmV5bzNhLUtSeE9ac0R2VzdtLWc5RkhNZjhwdVFGWkNFZzFXOFBtbDdVd0Z0TmFrdWtYQzg5?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El economista independiente Dejan Soskic recibe el encargo de formar Gobierno en Serbia - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOazFvZHlpMHlLbWxtT1haVGJVemMtUE1QNE5GOFR0d2Nod2lYYVNld1B1MDBVYXFGWWFyeVVEZi12S2hjWWlNRWxHazhmbi1UZTNsRlhvS1BmdFdfbXBUZTRfd1RWTjg2cXdtWUpheU16MlEtRk9SYmlENEEwbENzZ1ZsV0J3NVU?oc=5",
+     "vremya": "2026-12-23T19:07Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El rey Felipe VI recibirá a los grupos el 28 y el 29 para proponer al candidato a presidente del Gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOamtudkE2T1hYcllfUXVtYkhIX1g4TGROVDZyRFlkSlhuQkppSmt0VVAxZU5wclVhMXdBVndSdEVvUWh5WFRrYXFFeDl3RkNkZFg3cl9GemZDVURJMXlGQkRjUk51bE5hWnc2TmV5bzNhLUtSeE9ac0R2VzdtLWc5RkhNZjhwdVFGWkNFZzFXOFBtbDdVd0Z0TmFrdWtYQzg5?oc=5",
+     "vremya": "2026-12-23T19:36Z"
     }
    ]
   },
@@ -344,6 +237,40 @@
      "zagolovok": "La Rioja adelanta los plazos de las ayudas a la reconversión cualitativa de viñedo - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSndZOWNIRjkwNHU0WFpOX1BBbGZEMXp5eENoTk8yTWNXT0NkeTBUck15dk41NEU3NTVQZXB1dTdKeHhvWkFiQmp2M1llZ01PMk44Z01LNUw4YVhOZjNaSVlKTE1aNlYweGNITW84cy1RS1lwa2NMMUZMZzRaa1ZGRzlhYk1wY3pGTFVtTmtpRVhZdHltN0d2bktzcWRCU2dFcEYyR0kyNGVTRDlFUTNaVk5SSjB6STAtSnU0?oc=5",
      "vremya": "2026-12-23T18:27Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-23T15:09Z",
+   "poslednee": "2026-12-23T18:16Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | El Rey recibe esta tarde a los presidentes del Congreso y Senado",
+     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-23T15:09Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | La Mesa del Congreso cesa al letrado mayor y PP y Vox proponen reducir a la mitad la asignación por grupo parlamentario",
+     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-23T16:00Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
+     "ssylka": "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html",
+     "vremya": "2026-12-23T18:16Z"
     }
    ]
   },
@@ -475,6 +402,26 @@
    ]
   },
   {
+   "tema": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-23T16:27Z",
+   "poslednee": "2026-12-23T16:27Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
+     "vremya": "2026-12-23T16:27Z"
+    }
+   ]
+  },
+  {
    "tema": "Hacienda recauda hasta noviembre más que en todo 2025 pese a la rebaja fiscal a la energía",
    "izdaniy": 1,
    "izdaniya": [
@@ -491,6 +438,26 @@
      "zagolovok": "Hacienda recauda hasta noviembre más que en todo 2025 pese a la rebaja fiscal a la energía",
      "ssylka": "https://elpais.com/economia/2026-12-23/hacienda-recauda-hasta-noviembre-mas-que-en-todo-2025-pese-a-la-rebaja-fiscal-a-la-energia.html",
      "vremya": "2026-12-23T15:49Z"
+    }
+   ]
+  },
+  {
+   "tema": "Consumo alerta de la posible presencia de semillas \"altamente tóxicas\" también en lotes de aceite picante",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-23T15:20Z",
+   "poslednee": "2026-12-23T15:20Z",
+   "ssylki": [
+    "https://www.20minutos.es/salud/consumo-alerta-posible-presencia-semillas-altamente-toxicas-lotes-aceite-picante_7077276_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Consumo alerta de la posible presencia de semillas \"altamente tóxicas\" también en lotes de aceite picante",
+     "ssylka": "https://www.20minutos.es/salud/consumo-alerta-posible-presencia-semillas-altamente-toxicas-lotes-aceite-picante_7077276_0.html",
+     "vremya": "2026-12-23T15:20Z"
     }
    ]
   },
@@ -515,6 +482,33 @@
    ]
   },
   {
+   "tema": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-23T14:30Z",
+   "poslednee": "2026-12-23T14:59Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tVUlaWGRGelphYmNCaksxeEoyT1RFNHJ3VGFRUER1NVVicDBkTWZicW1LajFnd2RDYk9ZeXBsbFBIT1RxVHFSd0U0eGpSci1wamtTRXRTODBqNXFSdHlLbXZlU0ZLMjdRUWxPaHd2OA?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Vox nombra a Hernández Quero como portavoz en el Congreso en sustitución de Pepa Millán - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tVUlaWGRGelphYmNCaksxeEoyT1RFNHJ3VGFRUER1NVVicDBkTWZicW1LajFnd2RDYk9ZeXBsbFBIT1RxVHFSd0U0eGpSci1wamtTRXRTODBqNXFSdHlLbXZlU0ZLMjdRUWxPaHd2OA?oc=5",
+     "vremya": "2026-12-23T14:30Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5",
+     "vremya": "2026-12-23T14:59Z"
+    }
+   ]
+  },
+  {
    "tema": "El pleno de Barcelona pide la dimisión de Xavier Marcé por la residencia literaria ‘Narrar Barcelona’",
    "izdaniy": 1,
    "izdaniya": [
@@ -531,46 +525,6 @@
      "zagolovok": "El pleno de Barcelona pide la dimisión de Xavier Marcé por la residencia literaria ‘Narrar Barcelona’",
      "ssylka": "https://elpais.com/espana/catalunya/2026-12-23/el-pleno-de-barcelona-pide-la-dimision-de-xavier-marce-por-la-residencia-literaria-narrar-barcelona.html",
      "vremya": "2026-12-23T14:48Z"
-    }
-   ]
-  },
-  {
-   "tema": "Feijóo mantiene a Ester Muñoz como portavoz en el Congreso y habrá cambio en Senado al entrar Alicia García en la Mesa",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-23T14:17Z",
-   "poslednee": "2026-12-23T14:17Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-feijoo-mantiene-ester-munoz-portavoz-congreso-habra-cambio-senado-entrar-alicia-garcia-mesa-20261223151733.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Feijóo mantiene a Ester Muñoz como portavoz en el Congreso y habrá cambio en Senado al entrar Alicia García en la Mesa",
-     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-mantiene-ester-munoz-portavoz-congreso-habra-cambio-senado-entrar-alicia-garcia-mesa-20261223151733.html",
-     "vremya": "2026-12-23T14:17Z"
-    }
-   ]
-  },
-  {
-   "tema": "Sonrisas, caras largas y un homenaje a Labordeta: la constitución del Congreso y del Senado, en imágenes - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-23T14:09Z",
-   "poslednee": "2026-12-23T14:09Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaTAtVlVGZXg2bmh2NzlRSW45Tm9aWFhvU3RnSV9kSElXc1NzU3lPYk9feGxnR01PYUw2QkNtaXBCZGVLN0NBMjVITVI3RGpYeHdHZzFKRWRiZ2xwbGJqWUdIZWlNYmdsWEhmekxnMU54TlVvLWdsTExTbGNyNTZ6LVZtS3Q3VnpibXZFT1pscHFMN21yY0hzaVJmNmJjZUpvQ0xfOTNyWWdTRWd3NUE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Sonrisas, caras largas y un homenaje a Labordeta: la constitución del Congreso y del Senado, en imágenes - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaTAtVlVGZXg2bmh2NzlRSW45Tm9aWFhvU3RnSV9kSElXc1NzU3lPYk9feGxnR01PYUw2QkNtaXBCZGVLN0NBMjVITVI3RGpYeHdHZzFKRWRiZ2xwbGJqWUdIZWlNYmdsWEhmekxnMU54TlVvLWdsTExTbGNyNTZ6LVZtS3Q3VnpibXZFT1pscHFMN21yY0hzaVJmNmJjZUpvQ0xfOTNyWWdTRWd3NUE?oc=5",
-     "vremya": "2026-12-23T14:09Z"
     }
    ]
   }
