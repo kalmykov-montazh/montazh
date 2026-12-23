@@ -1166,8 +1166,42 @@ def _ua_only(page, j):
     finally:
         _window(page, 'minimized')
 
+def _ru_only(page, j):
+    """23.12.2026 (Евгений): дослать вышедшую новость ТОЛЬКО в русские группы. Профиль и украинские группы не трогаем.
+    Задание: {"platform":"fbtext","kind":"ru_only","file":"<имя файла в «Опубликовано»>","ru_kind":"news","only_day":"ГГГГ-ММ-ДД","day":..,"slot":"RU","at":..}.
+    Отметка в шапка_группы.json — под именем без даты выхода, дубля не будет. only_day — в другой день не публиковать."""
+    if j.get('only_day') and j['only_day'] != f'{datetime.date.today():%Y-%m-%d}':
+        log(f"ДОСЛАТЬ RU: «{j['file'][:50]}» — день прошёл, не публикую")
+        raise DryRun()
+    src = DONE / j['file']
+    if not src.exists():
+        raise RuntimeError(f"нет текста в «Посты\\Опубликовано»: {j['file']}")
+    meta, text = _parse(src)
+    text, _cut = fb_clean(text)
+    name = re.sub(r'^\d{4}-\d\d-\d\d \d{4} ', '', src.name)     # как файл назывался до выхода
+    path = src.with_name(name)                                     # только имя для отметок, файла с ним нет
+    photo = _find_photo(_jload(POST_PHOTO, {}).get(name)) or _pick_photo(meta, text)
+    j['_meta'] = meta
+    _window(page, 'normal')
+    try:
+        warm_up(page)
+        if j.get('plain'):                     # проверка запасного пути
+            ok = _headline_groups(page, j, j.get('ru_kind', 'news'), path, text, 'новости', photo, ua_skip=True, _plain=True)
+        else:
+            ok = _groups_with_backup(page, j, j.get('ru_kind', 'news'), path, text, 'новости', photo, ua_skip=True)
+        if not ok:
+            log('ДОСЛАТЬ RU: не ушло — см. строки «ШАПКА» выше, сам не повторяю')
+            raise DryRun()
+        log(f"ДОСЛАТЬ RU: «{name[:50]}» ушла в русские группы, профиль не трогал")
+        try: _group_comments(page, text.split('\n')[0], text, _groups_of_post(name, []), 'ru')
+        except Exception as e: log(f"ДОСЛАТЬ RU: комментарии — сбой {str(e)[:120]}")
+    finally:
+        _window(page, 'minimized')
+
 def publish(page, j):
     kind = j['kind']
+    if kind == 'ru_only':                      # 23.12.2026: дослать только в русские группы
+        return _ru_only(page, j)
     if kind == 'ua_only':                      # 28.11.2026: дослать только украинскую версию
         return _ua_only(page, j)
     path = _next_text(kind, j.get('day'))
@@ -1328,7 +1362,40 @@ def _strip_fc(t):
         log('ГРУППЫ: убрал фразу про первый комментарий из текста для групп (там комментария нет)')
     return t2
 
-def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip=False, _again=False, _skip_first=()):
+# 23.12.2026 (Евгений, срочные новости 23.12 не дошли до русских групп): 3 группы Тенерифе в немом режиме каждый раз
+# вставали первыми, после третьей неудачи раскидка обрывалась. Теперь группа без поля для поста 7 дней не ставится
+# первой («нет_поля» в группы.json), пробуем до 8 групп. Копия до правки — textposts.py.bak-2312pole
+FIRST_TRIES = 8
+NO_FIELD_DAYS = 7
+
+def _no_field(g):
+    try:
+        return (datetime.date.today() - datetime.date.fromisoformat(g['нет_поля'])).days < NO_FIELD_DAYS
+    except Exception:
+        return False
+
+def _mark_no_field(name):
+    try:
+        rg = _jload(GROUPS, {})
+        if name in rg:
+            rg[name]['нет_поля'] = f'{datetime.date.today():%Y-%m-%d}'
+            _jsave(GROUPS, rg)
+    except Exception as e:
+        log(f'нет_поля: не записал ({str(e)[:100]})')
+
+def _groups_with_backup(page, j, kind, path, text, topic, photo, ua_skip=False):
+    """23.12.2026: срочная новость в русские группы — с шапкой, не вышло — запасным путём без шапки.
+    «Поделиться в группах» из профиля тут нельзя: профиль уже опубликован, вышел бы второй раз.
+    Повтор не даст дубля: ушедшее отмечено в шапка_группы.json."""
+    ok = _headline_groups(page, j, kind, path, text, topic, photo, ua_skip=ua_skip)
+    if not ok:
+        log('СРОЧНО: с шапкой не вышло — отправляю в группы запасным путём, без шапки')
+        ok = _headline_groups(page, j, kind, path, text, topic, photo, ua_skip=ua_skip, _plain=True)
+        if not ok:
+            log(f'НЕ ПОПАЛО: «{path.name[:50]}» — русские группы (оба способа)')
+    return ok
+
+def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip=False, _again=False, _skip_first=(), _plain=False):
     """True — группы получили пост (сейчас или раньше), профиль публикуем без раскидки. False — старый способ.
     14.11.2026: lang='ua' — украинская версия в украинские группы (до UA_LIMIT), ua_skip — русская без украинских групп."""
     text = _strip_fc(text)    # 09.12.2026: в группах нашего первого комментария нет — фразу про него убираем
@@ -1336,6 +1403,11 @@ def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip
     key = path.name + (' UA' if lang == 'ua' else '')
     tag = 'ШАПКА UA' if lang == 'ua' else 'ШАПКА'
     limit = UA_LIMIT if lang == 'ua' else 9
+    # 23.12.2026: _plain — запасной путь срочного выпуска: окно группы, обычный текст без «Заголовка 1»;
+    # окно «Добавить группы» не открылось — уходит хотя бы в одну открытую группу
+    if _plain:
+        tag += ' (запасной путь)'
+    old_way = lang != 'ua' and not _plain and str(j.get('slot')) != 'СРОЧНО' and j.get('kind') != 'ru_only'
     if key in done:
         log(f"{tag}: группы для «{path.name[:40]}» уже получили пост")
         return True
@@ -1350,8 +1422,8 @@ def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip
             head = m.group(1).rstrip('.')
             body = (m.group(2) + '\n\n' + body).strip('\n')
             log(f'{tag}: первый абзац длинный, шапкой взял первое предложение ({len(head)} зн.)')
-    if not head or len(head) > 150 or not body:
-        log(f'{tag}: не вышло — нет шапки первой строкой, ушло старым способом')
+    if not head or not body or (len(head) > 150 and not _plain):
+        log(f'{tag}: не вышло — нет шапки первой строкой' + (', ушло старым способом' if old_way else ''))
         return False
     step, sent = 'выбор групп', False
     try:
@@ -1371,12 +1443,12 @@ def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip
         # после «Добавить группы» окно поста закрывается — 4 раза подряд, повтор брал ту же первую группу.
         # Теперь при повторе первой ставим другую группу, та может попасть только в добавленные.
         # Копия до правки — textposts.py.bak-1312first
-        cands = sorted([n for n in plan9 if n in links and n not in _skip_first], key=lambda n: (order.get(reg.get(n, {}).get('статус'), 9), plan9.index(n)))
+        cands = sorted([n for n in plan9 if n in links and n not in _skip_first and not _no_field(reg.get(n, {}))], key=lambda n: (order.get(reg.get(n, {}).get('статус'), 9), plan9.index(n)))
         if not cands:
-            raise RuntimeError('ни у одной из выбранных групп нет ссылки')
+            raise RuntimeError('первой поставить некого: нет ссылки или недавно не было поля для поста')
         step = 'окно поста в группе'
         first, dlg, bad = None, None, []
-        for cand in cands[:3]:                    # 27.11.2026: окно не открылось в первой группе — пробуем следующую (до 3)
+        for cand in cands[:FIRST_TRIES]:          # 27.11.2026: окно не открылось в первой группе — пробуем следующую (23.12.2026: до 8, было 3)
             try:
                 page.goto(links[cand], wait_until='domcontentloaded')
                 pause(6, 10)
@@ -1401,6 +1473,7 @@ def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip
                             pass
                         log(f"{tag}: группа «{cand}» недоступна (нас удалили или её нет) — убрал из ротации, статус «удалена»")
                         raise RuntimeError('группа недоступна — статус «удалена»')
+                    _mark_no_field(cand)           # 23.12.2026: 7 дней не ставить первой
                     raise RuntimeError('нет поля «Напишите что-нибудь»')
                 human_click(page, opener)
                 d = page.locator('[role="dialog"]').filter(has=page.locator('[role="textbox"]')).last
@@ -1428,15 +1501,19 @@ def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip
         step = 'шапка «Заголовок 1»'
         human_type(page, head)
         pause(1, 2)
-        page.keyboard.press('Control+A')                          # выделяем шапку — появляется меню
-        pause(1, 2)
-        h1 = page.locator('[aria-label="Заголовок 1"]').last
-        h1.wait_for(state='visible', timeout=10000)
-        human_click(page, h1)
-        if not dlg.locator('[role="textbox"] h1, [role="textbox"] h2').count():
-            raise RuntimeError('после «Заголовок 1» в редакторе нет заголовка')
-        page.keyboard.press('Control+End'); pause(0.3, 0.7)
-        page.keyboard.press('Enter'); pause(0.6, 1.2)            # новый обычный абзац под шапкой
+        if _plain:
+            page.keyboard.press('Shift+Enter'); pause(0.3, 0.7)
+            page.keyboard.press('Shift+Enter'); pause(0.6, 1.2)
+        else:
+            page.keyboard.press('Control+A')                      # выделяем шапку — появляется меню
+            pause(1, 2)
+            h1 = page.locator('[aria-label="Заголовок 1"]').last
+            h1.wait_for(state='visible', timeout=10000)
+            human_click(page, h1)
+            if not dlg.locator('[role="textbox"] h1, [role="textbox"] h2').count():
+                raise RuntimeError('после «Заголовок 1» в редакторе нет заголовка')
+            page.keyboard.press('Control+End'); pause(0.3, 0.7)
+            page.keyboard.press('Enter'); pause(0.6, 1.2)        # новый обычный абзац под шапкой
         human_type(page, body)
         pause(2, 4)
         step = 'фото'
@@ -1480,21 +1557,28 @@ def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip
                 try: page.screenshot(path=str(QUEUE / f'_скрин {tag} группы {datetime.datetime.now():%Y-%m-%d %H%M}.png'))
                 except Exception: pass
                 if tryn == 2:
+                    if _plain and dlg.count() and dlg.is_visible():
+                        names = []                   # запасной путь: список групп не открылся — хотя бы в одну
+                        break
                     raise
                 pause(6, 10)
-        others = [n for n in plan9 if n != first and n in names]
-        if len(others) < limit - 1:                                # кого-то из выбранных нет в окне — добираем по тем же правилам
-            more = [n for n in choose_groups(names, topic, j['day'], (j.get('_meta') or {}).get('регион'), lang, ua_skip) if n != first and n not in others]
-            others += more[:limit - 1 - len(others)]
-        ticked = _tick(page, G_ROWS, others[:limit - 1])
-        human_click(page, page.locator('[role="dialog"]').filter(has_text=G_TITLE).last.get_by_role('button', name='Готово', exact=True).last)
-        pause(2, 4)
+        ticked = []
+        if names or not _plain:
+            others = [n for n in plan9 if n != first and n in names]
+            if len(others) < limit - 1:                                # кого-то из выбранных нет в окне — добираем по тем же правилам
+                more = [n for n in choose_groups(names, topic, j['day'], (j.get('_meta') or {}).get('регион'), lang, ua_skip) if n != first and n not in others]
+                others += more[:limit - 1 - len(others)]
+            ticked = _tick(page, G_ROWS, others[:limit - 1])
+            human_click(page, page.locator('[role="dialog"]').filter(has_text=G_TITLE).last.get_by_role('button', name='Готово', exact=True).last)
+            pause(2, 4)
         step = 'проверка перед «Отправить»'
         dlg = page.locator('[role="dialog"]').filter(has=page.locator('[role="textbox"]')).last
-        if not dlg.locator('[role="textbox"] h1, [role="textbox"] h2').count():
+        if not _plain and not dlg.locator('[role="textbox"] h1, [role="textbox"] h2').count():
             raise RuntimeError('шапка-заголовок пропала из редактора')
+        if _plain and head[-20:] not in dlg.get_by_role('textbox').first.inner_text():
+            raise RuntimeError('в редакторе нет текста новости')
         if j.get('dry'):
-            log(f"ПРОВЕРКА {tag} без публикации: первая группа {first}, отмечено {len(ticked)}: {'; '.join(ticked)}; заголовок h1 на месте")
+            log(f"ПРОВЕРКА {tag} без публикации: первая группа {first}, отмечено {len(ticked)}: {'; '.join(ticked)}; " + ('текст на месте' if _plain else 'заголовок h1 на месте'))
             _discard(page)
             raise DryRun()
         step = '«Отправить»'
@@ -1521,8 +1605,8 @@ def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip
             if first:
                 log(f"{tag}: повтор начну с другой группы, не с «{first}»")
             return _headline_groups(page, j, kind, path, text, topic, photo, lang, ua_skip, _again=True,
-                                    _skip_first=tuple(_skip_first) + ((first,) if first else ()))
-        log(f"{tag}: не вышло — {step}: {msg}" + ('' if lang == 'ua' else ', ушло старым способом'))
+                                    _skip_first=tuple(_skip_first) + ((first,) if first else ()), _plain=_plain)
+        log(f"{tag}: не вышло — {step}: {msg}" + (', ушло старым способом' if old_way else ''))
         try: _discard(page)
         except Exception: pass
         if j.get('dry'):
@@ -1642,7 +1726,7 @@ def _publish(page, j, kind, path, text, topic, photo, bg):
         log('СРОЧНО: профиль опубликован первым, дальше группы')
         pause(10, 15)
         try:
-            _headline_groups(page, j, kind, path, text, topic, photo, ua_skip=ua_on)
+            _groups_with_backup(page, j, kind, path, text, topic, photo, ua_skip=ua_on)
         except Exception as e:
             log(f"СРОЧНО: группы — сбой {str(e).splitlines()[0][:150] if str(e) else type(e).__name__}")
         if ua_on:
