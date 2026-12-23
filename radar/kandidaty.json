@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-23T12:39Z",
+ "obnovleno": "2026-12-23T12:59Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 28 свежих",
-  "RTVE: 4 подходящих из 48 свежих",
-  "El País: 5 подходящих из 23 свежих",
-  "El Mundo: 9 подходящих из 20 свежих",
-  "20minutos: 13 подходящих из 33 свежих",
+  "EFE: 5 подходящих из 29 свежих",
+  "RTVE: 3 подходящих из 59 свежих",
+  "El País: 5 подходящих из 19 свежих",
+  "El Mundo: 9 подходящих из 19 свежих",
+  "20minutos: 11 подходящих из 34 свежих",
   "Europa Press: 2 подходящих из 3 свежих",
-  "Expansión: 0 подходящих из 2 свежих"
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
@@ -85,34 +85,27 @@
    ]
   },
   {
-   "tema": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso - EFE - Agencia de noticias",
-   "izdaniy": 5,
+   "tema": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo anuncia tras ser elegida presidenta del Congreso una “ambiciosa” reforma del reglamento de la Cámara",
+   "izdaniy": 4,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El País",
-    "Europa Press",
     "RTVE"
    ],
-   "pervoe": "2026-12-23T06:59Z",
-   "poslednee": "2026-12-23T10:52Z",
+   "pervoe": "2026-12-23T07:07Z",
+   "poslednee": "2026-12-23T12:56Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-constitucion-congreso-senado-negociaciones-pp-vox-20261223075950.html",
     "https://www.20minutos.es/nacional/ultima-hora-directo-congreso-senado-constitucion-mesa-video_7076972_6.html",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPODlpVUVONTRURmVjVDRYUHZzcEZQU2U2dDEweFZFNzdVcjhDZ2VDeEZxT1Zoc2tUQzdOeEdudmM3ZDFkajZhd3B0Z0JXUWExM2dwZnBwaktCZERHQzVwVjhYUTJEekN2UVR5R2tnNmlJWTBpV2Q2YWJUZ3Z0TGZ4Tm8yN1V6SWxUbjNHUVB4a2twbEZ2dlFoZ2QxQVNPQWlwYllUa2gyWDZVbGY0WmJncWlwb3Y?oc=5",
     "https://elpais.com/espana/2026-12-23/la-constitucion-del-congreso-y-el-senado-programa-en-directo.html",
     "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-nueva-presidenta-congreso-edad-estudios-trayectoria-politica_7077101_0.html",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5"
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
+    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html"
    ],
    "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Última hora de la actualidad política, en directo: constitución del Congreso y del Senado y negociaciones PP-Vox",
-     "ssylka": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-constitucion-congreso-senado-negociaciones-pp-vox-20261223075950.html",
-     "vremya": "2026-12-23T06:59Z"
-    },
     {
      "izd": "20minutos",
      "zagolovok": "Última hora de Congreso y Senado, en directo | La constitución del Congreso y el Senado da inicio a la XVI legislatura",
@@ -154,6 +147,12 @@
      "zagolovok": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
      "vremya": "2026-12-23T10:52Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo anuncia tras ser elegida presidenta del Congreso una “ambiciosa” reforma del reglamento de la Cámara",
+     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-23T12:56Z"
     }
    ]
   },
@@ -169,6 +168,7 @@
    "poslednee": "2026-12-23T12:34Z",
    "ssylki": [
     "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
+    "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
     "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
     "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
     "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html"
@@ -189,6 +189,12 @@
     {
      "izd": "20minutos",
      "zagolovok": "Feijóo calcula que su investidura podría celebrarse la semana del 11 de enero",
+     "ssylka": "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
+     "vremya": "2026-12-23T11:35Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Feijóo calcula que su investidura podría celebrarse la semana del 11",
      "ssylka": "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
      "vremya": "2026-12-23T11:35Z"
     },
@@ -426,30 +432,42 @@
    ]
   },
   {
-   "tema": "El diputado de más edad, Alberto Asarta Cuevas (Vox), ha dado inicio a la legislatura en el Congreso al frente de la mesa de edad. - RTVE Stories",
-   "izdaniy": 2,
+   "tema": "Cómo afectan los premios de Lotería a los pensionistas, parados y personas que cobran ayudas",
+   "izdaniy": 1,
    "izdaniya": [
-    "Europa Press",
-    "RTVE"
+    "20minutos"
    ],
-   "pervoe": "2026-12-23T06:40Z",
-   "poslednee": "2026-12-23T10:25Z",
+   "pervoe": "2026-12-23T12:41Z",
+   "poslednee": "2026-12-23T12:41Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-nuevo-congreso-arranca-xvi-legislatura-diputados-acatando-constitucion-eligiendo-mesa-20261223074049.html",
-    "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbUlydDRDYWtTdVlsdDNDVm9EX0dFTmt3ZTY4T29MTDhRS0RsMDN2Vi1uY1MwTFZDQkc1RmZJYzJmem1EMHNyTERlOEdYSzBhTE55RmtUYXhFVUN6cmtoN3FFaGtRRWpVeHhQOEZwWkFkUldmeVN6bEtmQlQ3TDhHcHFzd2tkOVFscjlQaHI1OVFqMEVBcDlCTTkwcmw2Y0FYM0lKdGI0NHc2UV9MSU5HNVRaQXdwUEJzaVU2S2JzRmg2LXpnVERzNXNIUkM4b3F6TEMwcGdHLUZvMmtMZ0thZGRhM2FIMVQ2Y1A0SU5ReDlTN3gwRnUwQTJhbDJJVVBMUElmVnh2dVZjRTZIS1E?oc=5"
+    "https://www.20minutos.es/loterias/loteria-navidad/como-afecta-premio-loteria-navidad-pensionistas-parados-imv_5665388_0.html"
    ],
    "zametki": [
     {
-     "izd": "Europa Press",
-     "zagolovok": "El nuevo Congreso arranca la XVI Legislatura con los diputados acatando la Constitución y eligiendo a su Mesa",
-     "ssylka": "https://www.europapress.es/nacional/noticia-nuevo-congreso-arranca-xvi-legislatura-diputados-acatando-constitucion-eligiendo-mesa-20261223074049.html",
-     "vremya": "2026-12-23T06:40Z"
-    },
+     "izd": "20minutos",
+     "zagolovok": "Cómo afectan los premios de Lotería a los pensionistas, parados y personas que cobran ayudas",
+     "ssylka": "https://www.20minutos.es/loterias/loteria-navidad/como-afecta-premio-loteria-navidad-pensionistas-parados-imv_5665388_0.html",
+     "vremya": "2026-12-23T12:41Z"
+    }
+   ]
+  },
+  {
+   "tema": "La sospecha de que Rusia está detrás de la explosión en Belgrado mantiene en alerta a la UE",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-23T12:36Z",
+   "poslednee": "2026-12-23T12:36Z",
+   "ssylki": [
+    "https://elpais.com/internacional/2026-12-23/la-sospecha-de-que-rusia-esta-detras-de-la-explosion-en-belgrado-mantiene-en-alerta-a-la-ue.html"
+   ],
+   "zametki": [
     {
-     "izd": "RTVE",
-     "zagolovok": "El diputado de más edad, Alberto Asarta Cuevas (Vox), ha dado inicio a la legislatura en el Congreso al frente de la mesa de edad. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbUlydDRDYWtTdVlsdDNDVm9EX0dFTmt3ZTY4T29MTDhRS0RsMDN2Vi1uY1MwTFZDQkc1RmZJYzJmem1EMHNyTERlOEdYSzBhTE55RmtUYXhFVUN6cmtoN3FFaGtRRWpVeHhQOEZwWkFkUldmeVN6bEtmQlQ3TDhHcHFzd2tkOVFscjlQaHI1OVFqMEVBcDlCTTkwcmw2Y0FYM0lKdGI0NHc2UV9MSU5HNVRaQXdwUEJzaVU2S2JzRmg2LXpnVERzNXNIUkM4b3F6TEMwcGdHLUZvMmtMZ0thZGRhM2FIMVQ2Y1A0SU5ReDlTN3gwRnUwQTJhbDJJVVBMUElmVnh2dVZjRTZIS1E?oc=5",
-     "vremya": "2026-12-23T10:25Z"
+     "izd": "El País",
+     "zagolovok": "La sospecha de que Rusia está detrás de la explosión en Belgrado mantiene en alerta a la UE",
+     "ssylka": "https://elpais.com/internacional/2026-12-23/la-sospecha-de-que-rusia-esta-detras-de-la-explosion-en-belgrado-mantiene-en-alerta-a-la-ue.html",
+     "vremya": "2026-12-23T12:36Z"
     }
    ]
   },
@@ -664,6 +682,33 @@
      "zagolovok": "China exhíbe su control sobre las materias primas estratégicas para fabricar chips multando a dos empresas niponas",
      "ssylka": "https://elpais.com/internacional/2026-12-23/china-exhibe-su-control-sobre-las-materias-primas-estrategicas-para-fabricar-chips-multando-a-dos-empresas-niponas.html",
      "vremya": "2026-12-23T10:38Z"
+    }
+   ]
+  },
+  {
+   "tema": "El diputado de más edad, Alberto Asarta Cuevas (Vox), ha dado inicio a la legislatura en el Congreso al frente de la mesa de edad. - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-23T07:33Z",
+   "poslednee": "2026-12-23T10:25Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05dVVmeWR1WTRJZ0RfWDhIRzIyWC0wSkdQMUtadTVDbXc0SlZBQjNUbUdVU1M5TTIxaHdiSFhpSTJWVElkMlZad3VKYThocnVmMzM2WTlmTEFsMDlpUFVz?oc=5",
+    "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbUlydDRDYWtTdVlsdDNDVm9EX0dFTmt3ZTY4T29MTDhRS0RsMDN2Vi1uY1MwTFZDQkc1RmZJYzJmem1EMHNyTERlOEdYSzBhTE55RmtUYXhFVUN6cmtoN3FFaGtRRWpVeHhQOEZwWkFkUldmeVN6bEtmQlQ3TDhHcHFzd2tkOVFscjlQaHI1OVFqMEVBcDlCTTkwcmw2Y0FYM0lKdGI0NHc2UV9MSU5HNVRaQXdwUEJzaVU2S2JzRmg2LXpnVERzNXNIUkM4b3F6TEMwcGdHLUZvMmtMZ0thZGRhM2FIMVQ2Y1A0SU5ReDlTN3gwRnUwQTJhbDJJVVBMUElmVnh2dVZjRTZIS1E?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "¿Por qué es tan importante el reparto de la Mesa del Congreso? Llega el primer pacto de poder entre PP y Vox - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05dVVmeWR1WTRJZ0RfWDhIRzIyWC0wSkdQMUtadTVDbXc0SlZBQjNUbUdVU1M5TTIxaHdiSFhpSTJWVElkMlZad3VKYThocnVmMzM2WTlmTEFsMDlpUFVz?oc=5",
+     "vremya": "2026-12-23T07:33Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El diputado de más edad, Alberto Asarta Cuevas (Vox), ha dado inicio a la legislatura en el Congreso al frente de la mesa de edad. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbUlydDRDYWtTdVlsdDNDVm9EX0dFTmt3ZTY4T29MTDhRS0RsMDN2Vi1uY1MwTFZDQkc1RmZJYzJmem1EMHNyTERlOEdYSzBhTE55RmtUYXhFVUN6cmtoN3FFaGtRRWpVeHhQOEZwWkFkUldmeVN6bEtmQlQ3TDhHcHFzd2tkOVFscjlQaHI1OVFqMEVBcDlCTTkwcmw2Y0FYM0lKdGI0NHc2UV9MSU5HNVRaQXdwUEJzaVU2S2JzRmg2LXpnVERzNXNIUkM4b3F6TEMwcGdHLUZvMmtMZ0thZGRhM2FIMVQ2Y1A0SU5ReDlTN3gwRnUwQTJhbDJJVVBMUElmVnh2dVZjRTZIS1E?oc=5",
+     "vremya": "2026-12-23T10:25Z"
     }
    ]
   },
@@ -884,26 +929,6 @@
      "zagolovok": "Viento, olas, frío, niebla y nieve ponen en aviso cuatro CCAA antes de Navidad: Baleares y Cataluña en nivel naranja",
      "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b7a4d21efa08c198b456d.html",
      "vremya": "2026-12-23T07:38Z"
-    }
-   ]
-  },
-  {
-   "tema": "¿Por qué es tan importante el reparto de la Mesa del Congreso? Llega el primer pacto de poder entre PP y Vox - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-23T07:33Z",
-   "poslednee": "2026-12-23T07:33Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05dVVmeWR1WTRJZ0RfWDhIRzIyWC0wSkdQMUtadTVDbXc0SlZBQjNUbUdVU1M5TTIxaHdiSFhpSTJWVElkMlZad3VKYThocnVmMzM2WTlmTEFsMDlpUFVz?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "¿Por qué es tan importante el reparto de la Mesa del Congreso? Llega el primer pacto de poder entre PP y Vox - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05dVVmeWR1WTRJZ0RfWDhIRzIyWC0wSkdQMUtadTVDbXc0SlZBQjNUbUdVU1M5TTIxaHdiSFhpSTJWVElkMlZad3VKYThocnVmMzM2WTlmTEFsMDlpUFVz?oc=5",
-     "vremya": "2026-12-23T07:33Z"
     }
    ]
   },
