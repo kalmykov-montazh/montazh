@@ -24,6 +24,10 @@ if 'шум: тело почищено DeepFilterNet' not in L or 'ПОЧИСТИ
 for z_ in re.findall(r'^ВЫРЕЗАНО (.+)$',L,re.M): bad.append('СРЕЗАНЫ СЛОВА '+z_+' (вернуть, а если он сам сказал «вырезай», записать начало фразы в поле mozhno)')   # Евгений 23.12.2026
 if 'НЕ УБРАНЫ' in L or 'вдохи: тело' not in L: bad.append('ВДОХИ не убраны (git pull, в /home/claude/p3 скопировать свежие shumodav.py и fromraw.py, рядом job.py, all.py, mk.sh)')   # Евгений 23.12.2026
 if L.count('во весь кадр:')>1: bad.append('скринов во весь кадр больше одного, остальные ставить над головой')
+# СМЫСЛ (Евгений 23.12.2026 03:48): текст прочитан целиком Claude и вторым читателем, отметка в scripts/smysl/otmetki
+for p in('/home/claude/repo/scripts/smysl',os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../smysl')):
+    if os.path.exists(p+'/smysl.py'): sys.path.insert(0,p); import smysl; q=smysl.proverit(n,d=spec); bad+=[q] if q else []; break
+else: bad.append('СМЫСЛ НЕ ПРОЧИТАН: нет scripts/smysl, сделать git pull')
 f=f'{v}/final.mp4'
 if os.path.exists(f):
     import cv2,numpy as np

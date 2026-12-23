@@ -49,5 +49,7 @@ if not tolko_slova:
         mb=os.path.getsize(f)*8/1e6/max(1,N/fps); print(f'длина {N/fps:.0f} с, качество {mb:.1f} Мбит/с')
         if mb<2.5: vni.append(f'слабое качество {mb:.1f} Мбит/с')
     else: bad.append('нет final.mp4')
+if not tolko_slova:   # СМЫСЛ (Евгений 23.12.2026 03:48): текст прочитан целиком Claude и вторым читателем
+    sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'../smysl')); import smysl; q=smysl.proverit(os.path.basename(D),cfg=C); bad+=[q] if q else []
 for q in vni: print('внимание:',q)
 print('СОСТАВ',os.path.basename(D),'ОК' if not bad else 'НЕ СДАВАТЬ: '+'; '.join(bad)); sys.exit(1 if bad else 0)
