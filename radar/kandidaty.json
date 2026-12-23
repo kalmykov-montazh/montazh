@@ -1,9 +1,9 @@
 {
- "obnovleno": "2026-12-23T17:02Z",
+ "obnovleno": "2026-12-23T17:03Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 15 свежих",
-  "RTVE: 0 подходящих из 96 свежих",
+  "EFE: 2 подходящих из 14 свежих",
+  "RTVE: 0 подходящих из 99 свежих",
   "El País: 2 подходящих из 7 свежих",
   "El Mundo: 4 подходящих из 11 свежих",
   "20minutos: 3 подходящих из 16 свежих",
@@ -352,6 +352,34 @@
    ]
   },
   {
+   "tema": "Abascal aleja la idea de que su partido entre en el Gobierno sin él si hay coalición: \"Donde esté Vox, estaré yo\"",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "El País"
+   ],
+   "pervoe": "2026-12-23T12:22Z",
+   "poslednee": "2026-12-23T16:39Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-23/santiago-abascal-descarta-quedarse-fuera-del-gobierno-si-entra-su-partido.html",
+    "https://www.elmundo.es/espana/2026/12/23/6b2b9c0be85ece8b1a8b456e.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Santiago Abascal descarta quedarse fuera del Gobierno si entra su partido",
+     "ssylka": "https://elpais.com/espana/2026-12-23/santiago-abascal-descarta-quedarse-fuera-del-gobierno-si-entra-su-partido.html",
+     "vremya": "2026-12-23T12:22Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Abascal aleja la idea de que su partido entre en el Gobierno sin él si hay coalición: \"Donde esté Vox, estaré yo\"",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b9c0be85ece8b1a8b456e.html",
+     "vremya": "2026-12-23T16:39Z"
+    }
+   ]
+  },
+  {
    "tema": "Consumo alerta de la posible presencia de semillas \"altamente tóxicas\" también en lotes de aceite picante",
    "izdaniy": 2,
    "izdaniya": [
@@ -376,34 +404,6 @@
      "zagolovok": "Consumo alerta de la posible presencia de semillas \"altamente tóxicas\" también en lotes de aceite picante",
      "ssylka": "https://www.20minutos.es/salud/consumo-alerta-posible-presencia-semillas-altamente-toxicas-lotes-aceite-picante_7077276_0.html",
      "vremya": "2026-12-23T15:20Z"
-    }
-   ]
-  },
-  {
-   "tema": "Santiago Abascal descarta quedarse fuera del Gobierno si entra su partido",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El Mundo",
-    "El País"
-   ],
-   "pervoe": "2026-12-23T11:03Z",
-   "poslednee": "2026-12-23T12:22Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/23/6b2b9c0be85ece8b1a8b456e.html",
-    "https://elpais.com/espana/2026-12-23/santiago-abascal-descarta-quedarse-fuera-del-gobierno-si-entra-su-partido.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Abascal aleja la idea de que su partido entre en el Gobierno sin él si hay coalición: \"Donde esté Vox, estaré yo\"",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b9c0be85ece8b1a8b456e.html",
-     "vremya": "2026-12-23T11:03Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Santiago Abascal descarta quedarse fuera del Gobierno si entra su partido",
-     "ssylka": "https://elpais.com/espana/2026-12-23/santiago-abascal-descarta-quedarse-fuera-del-gobierno-si-entra-su-partido.html",
-     "vremya": "2026-12-23T12:22Z"
     }
    ]
   },
@@ -866,26 +866,6 @@
      "zagolovok": "Récord de presencia femenina, diferencia de 54 años entre el más joven y el más mayor... todos los detalles sobre el nuevo Congreso",
      "ssylka": "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html",
      "vremya": "2026-12-23T11:04Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno de Aragón cesa a su director de Gestión Ambiental después de que la Guardia Civil destapara su estrecha relación con el fundador de Forestalia",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-23T11:03Z",
-   "poslednee": "2026-12-23T11:03Z",
-   "ssylki": [
-    "https://www.elmundo.es/aragon/2026/12/23/6b2ba319fdddff41548b45b8.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Gobierno de Aragón cesa a su director de Gestión Ambiental después de que la Guardia Civil destapara su estrecha relación con el fundador de Forestalia",
-     "ssylka": "https://www.elmundo.es/aragon/2026/12/23/6b2ba319fdddff41548b45b8.html",
-     "vremya": "2026-12-23T11:03Z"
     }
    ]
   }
