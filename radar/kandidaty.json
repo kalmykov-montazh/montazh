@@ -1,492 +1,74 @@
 {
- "obnovleno": "2026-12-22T21:47Z",
+ "obnovleno": "2026-12-23T07:15Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 9 свежих",
-  "RTVE: 0 подходящих из 93 свежих",
-  "El País: 1 подходящих из 5 свежих",
-  "El Mundo: 3 подходящих из 5 свежих",
-  "20minutos: 0 подходящих из 11 свежих",
-  "Europa Press: 1 подходящих из 1 свежих",
-  "Expansión: 1 подходящих из 1 свежих"
+  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "EFE: 0 подходящих из 0 свежих",
+  "RTVE: 0 подходящих из 28 свежих",
+  "El País: 0 подходящих из 3 свежих",
+  "El Mundo: 0 подходящих из 2 свежих",
+  "20minutos: 0 подходящих из 15 свежих",
+  "Europa Press: 3 подходящих из 3 свежих",
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "El Gobierno enviará información a PP y Vox tras conversar sobre Gibraltar, el Sáhara y Marco Financiero Plurianual",
-   "izdaniy": 3,
-   "izdaniya": [
-    "20minutos",
-    "Europa Press",
-    "Expansión"
-   ],
-   "pervoe": "2026-12-22T17:06Z",
-   "poslednee": "2026-12-22T20:11Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/gobierno-pp-vox-retoman-este-martes-traspaso-poderes-entre-reproches-cruzados-acusaciones-obstruccion_7076866_0.html",
-    "https://www.20minutos.es/nacional/gobierno-pp-vox-retoman-este-martes-traspaso-poderes-entre-reproches-cruzados-acusaciones-obstruccion_7076866_0.html",
-    "https://www.expansion.com/economia/politica/2026/12/22/pp-pide-gobierno-informacion-sobre-cuentas-acuerdo-gibraltar-sahara-traspaso-poderes.html",
-    "https://www.europapress.es/nacional/noticia-gobierno-enviara-mas-informacion-pp-vox-conversar-gibraltar-sahara-marco-financiero-plurianual-20261222211147.html",
-    "https://www.europapress.es/nacional/noticia-gobierno-enviara-mas-informacion-pp-vox-conversar-gibraltar-sahara-marco-financiero-plurianual-20261222211147.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Gobierno, PP y Vox retoman el traspaso entre reproches y acusaciones de \"obstrucción\"",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-pp-vox-retoman-este-martes-traspaso-poderes-entre-reproches-cruzados-acusaciones-obstruccion_7076866_0.html",
-     "vremya": "2026-12-22T17:06Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Gobierno, PP y Vox retoman este martes el traspaso de poderes entre reproches cruzados y acusaciones de \"obstrucción\"",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-pp-vox-retoman-este-martes-traspaso-poderes-entre-reproches-cruzados-acusaciones-obstruccion_7076866_0.html",
-     "vremya": "2026-12-22T17:06Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "El PP pide al Gobierno más información sobre las cuentas del Estado, el acuerdo con Gibraltar y el Sáhara para el traspaso de poderes",
-     "ssylka": "https://www.expansion.com/economia/politica/2026/12/22/pp-pide-gobierno-informacion-sobre-cuentas-acuerdo-gibraltar-sahara-traspaso-poderes.html",
-     "vremya": "2026-12-22T20:06Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno enviará más información a PP y Vox tras conversar sobre Gibraltar, el Sáhara y Marco Financiero Plurianual",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-enviara-mas-informacion-pp-vox-conversar-gibraltar-sahara-marco-financiero-plurianual-20261222211147.html",
-     "vremya": "2026-12-22T20:11Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno enviará información a PP y Vox tras conversar sobre Gibraltar, el Sáhara y Marco Financiero Plurianual",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gobierno-enviara-mas-informacion-pp-vox-conversar-gibraltar-sahara-marco-financiero-plurianual-20261222211147.html",
-     "vremya": "2026-12-22T20:11Z"
-    }
-   ]
-  },
-  {
-   "tema": "Fernández Calle anuncia reforma de la Ley de Vivienda para incluir la prioridad nacional - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-22T16:56Z",
-   "poslednee": "2026-12-22T18:02Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPLUlVNnZBeVRJQmEzRkdhZW5VN0gybDBoOTZvemQ4T0xfdzVMZndrdkNTaFhQajdmSVM5OFo0UGdEalI4VXNLTnlMdjJPRmNWSHU4RDQ5YjhQY09SZTFxNlZ6dHdYUDlRbmhZR3VzVGhic1RvaWw3OTF4QkRuclVZRlNPTE4wNTFSdjV4c0VWWDRaS1ZpUzd5WUdCXzJOck41QTcxQk1McHgzNUNzLUIwU0RTcV9GLV9BbzFMdUZFbklQVmpuMGp4V01lc0JOdmR5OUJheDFYdzZaejZibkYyQmpTNjZaczc2dWhaVi1OY3NEYjlYZzNqUE5WeUZxQ3YwdGQ3MFVnQTM?oc=5",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMzdja0JVNzJzZWNkSjJoMW00TlhZWDNnVlNEVDd6bDRwYjRFMUh1d0J4T0NHUURtRUpXV1o4YTBmZGV5bXJZOXJOTE44bTd0Wml2bTUzZl95MUV3MTRuVTdUUi1iOGkxMFQ1ZkZkSGNIVlV5ZEZmakxvaW0tU3d3TzFmM1FJdw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔶 El Constitucional suspende la \"prioridad nacional\" en vivienda y ayudas acordada por PP y Vox en la Comunidad Valenciana. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPLUlVNnZBeVRJQmEzRkdhZW5VN0gybDBoOTZvemQ4T0xfdzVMZndrdkNTaFhQajdmSVM5OFo0UGdEalI4VXNLTnlMdjJPRmNWSHU4RDQ5YjhQY09SZTFxNlZ6dHdYUDlRbmhZR3VzVGhic1RvaWw3OTF4QkRuclVZRlNPTE4wNTFSdjV4c0VWWDRaS1ZpUzd5WUdCXzJOck41QTcxQk1McHgzNUNzLUIwU0RTcV9GLV9BbzFMdUZFbklQVmpuMGp4V01lc0JOdmR5OUJheDFYdzZaejZibkYyQmpTNjZaczc2dWhaVi1OY3NEYjlYZzNqUE5WeUZxQ3YwdGQ3MFVnQTM?oc=5",
-     "vremya": "2026-12-22T16:56Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Fernández Calle anuncia reforma de la Ley de Vivienda para incluir la prioridad nacional - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMzdja0JVNzJzZWNkSjJoMW00TlhZWDNnVlNEVDd6bDRwYjRFMUh1d0J4T0NHUURtRUpXV1o4YTBmZGV5bXJZOXJOTE44bTd0Wml2bTUzZl95MUV3MTRuVTdUUi1iOGkxMFQ1ZkZkSGNIVlV5ZEZmakxvaW0tU3d3TzFmM1FJdw?oc=5",
-     "vremya": "2026-12-22T18:02Z"
-    }
-   ]
-  },
-  {
-   "tema": "Feijóo aúpa a Cayetana para \"elevar la categoría\" del Congreso y perfila a Gamarra como ministra",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-22T21:41Z",
-   "poslednee": "2026-12-22T21:41Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/22/6b2ac915e85ece011a8b4580.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Feijóo aúpa a Cayetana para \"elevar la categoría\" del Congreso y perfila a Gamarra como ministra",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2ac915e85ece011a8b4580.html",
-     "vremya": "2026-12-22T21:41Z"
-    }
-   ]
-  },
-  {
-   "tema": "El dilema de Vox: sus dirigentes ven más incentivos para no entrar en el Gobierno",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-22T21:40Z",
-   "poslednee": "2026-12-22T21:40Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/22/6b2ac963e85ece63208b456f.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El dilema de Vox: sus dirigentes ven más incentivos para no entrar en el Gobierno",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2ac963e85ece63208b456f.html",
-     "vremya": "2026-12-22T21:40Z"
-    }
-   ]
-  },
-  {
-   "tema": "Anatomía del nuevo Congreso: de la paridad milimétrica del PP a los dos oros olímpicos que ahora se sientan en la Cámara",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-22T21:40Z",
-   "poslednee": "2026-12-22T21:40Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/22/6b2aaf5dfc6c8351068b458f.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Anatomía del nuevo Congreso: de la paridad milimétrica del PP a los dos oros olímpicos que ahora se sientan en la Cámara",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2aaf5dfc6c8351068b458f.html",
-     "vremya": "2026-12-22T21:40Z"
-    }
-   ]
-  },
-  {
-   "tema": "EE UU alerta de que tardará hasta siete años en erradicar el sarampión, pero no prioriza la vacunación",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-22T21:30Z",
-   "poslednee": "2026-12-22T21:30Z",
-   "ssylki": [
-    "https://elpais.com/us/2026-12-22/ee-uu-alerta-de-que-tardara-hasta-siete-anos-en-erradicar-el-sarampion-pero-no-prioriza-la-vacunacion.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "EE UU alerta de que tardará hasta siete años en erradicar el sarampión, pero no prioriza la vacunación",
-     "ssylka": "https://elpais.com/us/2026-12-22/ee-uu-alerta-de-que-tardara-hasta-siete-anos-en-erradicar-el-sarampion-pero-no-prioriza-la-vacunacion.html",
-     "vremya": "2026-12-22T21:30Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno promete más documentación al PP, pero reserva parte a que Feijóo sea investido - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-22T20:22Z",
-   "poslednee": "2026-12-22T20:22Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYXU1ZmNfdURZQzNVU2IwcXBMSVRBTkhPdjJocE1LeEVXWEVZbVdPNFRsek5QakNfYXVLSWhPMGN3YkxMaENSME9qSlNuT3ZjTndYeVZfUlY0RDc1M1JIbFEyYThhY3hDTHNDcmRpV3l4Sm9lbW1zc3QtT01TRlJNdGNkTQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno promete más documentación al PP, pero reserva parte a que Feijóo sea investido - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYXU1ZmNfdURZQzNVU2IwcXBMSVRBTkhPdjJocE1LeEVXWEVZbVdPNFRsek5QakNfYXVLSWhPMGN3YkxMaENSME9qSlNuT3ZjTndYeVZfUlY0RDc1M1JIbFEyYThhY3hDTHNDcmRpV3l4Sm9lbW1zc3QtT01TRlJNdGNkTQ?oc=5",
-     "vremya": "2026-12-22T20:22Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los diputados que no repiten escaño podrán quedarse con el iPad del Congreso por 550 euros y el iPhone por 190 euros",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-22T19:27Z",
-   "poslednee": "2026-12-22T19:27Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/los-diputados-que-no-repiten-escano-podran-quedarse-con-ipad-congreso-por-550-euros-iphone-por-190-euros_7076902_0.html",
-    "https://www.20minutos.es/nacional/los-diputados-que-no-repiten-escano-podran-quedarse-con-ipad-congreso-por-550-euros-iphone-por-190-euros_7076902_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Los diputados que no repiten escaño podrán quedarse con el iPad del Congreso por 550 euros y el iPhone, por 190",
-     "ssylka": "https://www.20minutos.es/nacional/los-diputados-que-no-repiten-escano-podran-quedarse-con-ipad-congreso-por-550-euros-iphone-por-190-euros_7076902_0.html",
-     "vremya": "2026-12-22T19:27Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Los diputados que no repiten escaño podrán quedarse con el iPad del Congreso por 550 euros y el iPhone por 190 euros",
-     "ssylka": "https://www.20minutos.es/nacional/los-diputados-que-no-repiten-escano-podran-quedarse-con-ipad-congreso-por-550-euros-iphone-por-190-euros_7076902_0.html",
-     "vremya": "2026-12-22T19:27Z"
-    }
-   ]
-  },
-  {
-   "tema": "Lotería de Navidad 2026: ¿cuánto dinero del premio se queda Hacienda? - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-22T19:06Z",
-   "poslednee": "2026-12-22T19:06Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUDAzMVRYb005UURTS3hITmd4Zm9TeS1iWWlBYXY2YTUtaWhIQjJ5U1hodktCN2VpLVpoMXlSaGkteUFiZFFER0pYYkxMTGhXQ3FMTHNISnFnZmtyNjJzbzJYZll2ajhDMTZGMDZjV2RsNC1XbzFONmM4ZGp5VTUtY09XWklqVVdyNzNPeUg0d2x2N2h0c0hhQmR3?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Lotería de Navidad 2026: ¿cuánto dinero del premio se queda Hacienda? - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUDAzMVRYb005UURTS3hITmd4Zm9TeS1iWWlBYXY2YTUtaWhIQjJ5U1hodktCN2VpLVpoMXlSaGkteUFiZFFER0pYYkxMTGhXQ3FMTHNISnFnZmtyNjJzbzJYZll2ajhDMTZGMDZjV2RsNC1XbzFONmM4ZGp5VTUtY09XWklqVVdyNzNPeUg0d2x2N2h0c0hhQmR3?oc=5",
-     "vremya": "2026-12-22T19:06Z"
-    }
-   ]
-  },
-  {
-   "tema": "Comprobar Bonoloto: resultados de hoy, martes 22 de diciembre de 2026",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-22T19:00Z",
-   "poslednee": "2026-12-22T19:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-martes-22-diciembre-2026_7076899_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Comprobar Bonoloto: resultados de hoy, martes 22 de diciembre de 2026",
-     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-martes-22-diciembre-2026_7076899_0.html",
-     "vremya": "2026-12-22T19:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Cayetana Álvarez de Toledo será la nueva presidenta del Congreso y Pedro Rollán  repetirá en el Senado",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-22T18:56Z",
-   "poslednee": "2026-12-22T18:56Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/22/6b2a64b021efa0b8098b4573.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Cayetana Álvarez de Toledo será la nueva presidenta del Congreso y Pedro Rollán  repetirá en el Senado",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a64b021efa0b8098b4573.html",
-     "vremya": "2026-12-22T18:56Z"
-    }
-   ]
-  },
-  {
-   "tema": "Armengol instruye al PSOE para construir un \"muro de contención\" frente al PP y Vox ganando las elecciones del 23-M",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-22T18:30Z",
-   "poslednee": "2026-12-22T18:30Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/22/6b2a857bfdddff100b8b458f.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Armengol instruye al PSOE para construir un \"muro de contención\" frente al PP y Vox ganando las elecciones del 23-M",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/22/6b2a857bfdddff100b8b458f.html",
-     "vremya": "2026-12-22T18:30Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Congreso de EE UU aprueba un proyecto de ley para prohibir las apuestas sobre la muerte y la guerra",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-22T17:37Z",
-   "poslednee": "2026-12-22T17:37Z",
-   "ssylki": [
-    "https://elpais.com/us/2026-12-22/el-congreso-de-ee-uu-aprueba-un-proyecto-de-ley-para-prohibir-las-apuestas-sobre-la-muerte-y-la-guerra.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Congreso de EE UU aprueba un proyecto de ley para prohibir las apuestas sobre la muerte y la guerra",
-     "ssylka": "https://elpais.com/us/2026-12-22/el-congreso-de-ee-uu-aprueba-un-proyecto-de-ley-para-prohibir-las-apuestas-sobre-la-muerte-y-la-guerra.html",
-     "vremya": "2026-12-22T17:37Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Gestora del PSOE acuerda celebrar las conferencias políticas municipal y autonómica ante las elecciones de mayo",
+   "tema": "El nuevo Congreso arranca la XVI Legislatura con los diputados acatando la Constitución y eligiendo a su Mesa",
    "izdaniy": 1,
    "izdaniya": [
     "Europa Press"
    ],
-   "pervoe": "2026-12-22T17:35Z",
-   "poslednee": "2026-12-22T17:35Z",
+   "pervoe": "2026-12-23T06:40Z",
+   "poslednee": "2026-12-23T06:40Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-gestora-psoe-acuerda-celebrar-conferencias-politicas-municipal-autonomica-elecciones-mayo-20261222183531.html"
+    "https://www.europapress.es/nacional/noticia-nuevo-congreso-arranca-xvi-legislatura-diputados-acatando-constitucion-eligiendo-mesa-20261223074049.html"
    ],
    "zametki": [
     {
      "izd": "Europa Press",
-     "zagolovok": "La Gestora del PSOE acuerda celebrar las conferencias políticas municipal y autonómica ante las elecciones de mayo",
-     "ssylka": "https://www.europapress.es/nacional/noticia-gestora-psoe-acuerda-celebrar-conferencias-politicas-municipal-autonomica-elecciones-mayo-20261222183531.html",
-     "vremya": "2026-12-22T17:35Z"
+     "zagolovok": "El nuevo Congreso arranca la XVI Legislatura con los diputados acatando la Constitución y eligiendo a su Mesa",
+     "ssylka": "https://www.europapress.es/nacional/noticia-nuevo-congreso-arranca-xvi-legislatura-diputados-acatando-constitucion-eligiendo-mesa-20261223074049.html",
+     "vremya": "2026-12-23T06:40Z"
     }
    ]
   },
   {
-   "tema": "El Congreso concluye la acreditación de diputados electos, con Feijóo, Abascal, Colau y Rufián entre los últimos",
+   "tema": "Un militar de Vox y dos jóvenes de Vox y ERC dirigirán la sesión constitutiva del nuevo Congreso",
    "izdaniy": 1,
    "izdaniya": [
     "Europa Press"
    ],
-   "pervoe": "2026-12-22T17:28Z",
-   "poslednee": "2026-12-22T17:28Z",
+   "pervoe": "2026-12-23T06:33Z",
+   "poslednee": "2026-12-23T06:33Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-congreso-concluye-acreditacion-diputados-electos-feijoo-abascal-colau-rufian-ultimos-20261222182844.html"
+    "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-vox-erc-dirigiran-sesion-constitutiva-nuevo-congreso-20261223073337.html"
    ],
    "zametki": [
     {
      "izd": "Europa Press",
-     "zagolovok": "El Congreso concluye la acreditación de diputados electos, con Feijóo, Abascal, Colau y Rufián entre los últimos",
-     "ssylka": "https://www.europapress.es/nacional/noticia-congreso-concluye-acreditacion-diputados-electos-feijoo-abascal-colau-rufian-ultimos-20261222182844.html",
-     "vremya": "2026-12-22T17:28Z"
+     "zagolovok": "Un militar de Vox y dos jóvenes de Vox y ERC dirigirán la sesión constitutiva del nuevo Congreso",
+     "ssylka": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-vox-erc-dirigiran-sesion-constitutiva-nuevo-congreso-20261223073337.html",
+     "vremya": "2026-12-23T06:33Z"
     }
    ]
   },
   {
-   "tema": "Un juzgado de Madrid abre diligencias contra Bono por tráfico de influencias - RTVE.es",
+   "tema": "Desconvocan la huelga de vigilantes del aeropuerto de Barcelona tras un acuerdo entre las partes",
    "izdaniy": 1,
    "izdaniya": [
-    "RTVE"
+    "Europa Press"
    ],
-   "pervoe": "2026-12-22T17:05Z",
-   "poslednee": "2026-12-22T17:05Z",
+   "pervoe": "2026-12-23T06:31Z",
+   "poslednee": "2026-12-23T06:31Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdXpLTHhNc1pQWlcwTS1uVmZRYUc4bXZTUUtjNjRSZUtFcHYybF9KZnlla2VIemNHMXpYcUVLb05PelRhTzJiVHA0ZVEyN1laSnBubHBzNzVTSnVWZUM5X0t2a29XQzNVWUNMdzBkOFFYakRJX1oxUHJnQ2Jxcy1ybjZmSUNQZzRVanY4UGVHQWNud3lDVVlYX2UzcGRTQkZOWHkwekIwTGVUazJ3V3VlbzJ4MXlDWTR1dXI2dTNPcmdDTXl4X0pXX0FNOFZTSHNGeXlmMWF5YllMN08wR1dzeW1kYmRLRklUMVZmNTlyc28?oc=5"
+    "https://www.europapress.es/catalunya/noticia-desconvocan-huelga-vigilantes-aeropuerto-barcelona-acuerdo-partes-20261223073109.html"
    ],
    "zametki": [
     {
-     "izd": "RTVE",
-     "zagolovok": "Un juzgado de Madrid abre diligencias contra Bono por tráfico de influencias - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdXpLTHhNc1pQWlcwTS1uVmZRYUc4bXZTUUtjNjRSZUtFcHYybF9KZnlla2VIemNHMXpYcUVLb05PelRhTzJiVHA0ZVEyN1laSnBubHBzNzVTSnVWZUM5X0t2a29XQzNVWUNMdzBkOFFYakRJX1oxUHJnQ2Jxcy1ybjZmSUNQZzRVanY4UGVHQWNud3lDVVlYX2UzcGRTQkZOWHkwekIwTGVUazJ3V3VlbzJ4MXlDWTR1dXI2dTNPcmdDTXl4X0pXX0FNOFZTSHNGeXlmMWF5YllMN08wR1dzeW1kYmRLRklUMVZmNTlyc28?oc=5",
-     "vremya": "2026-12-22T17:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "¿Por qué es tan importante el reparto de la Mesa del Congreso? Llega el primer pacto de poder entre PP y Vox - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-22T16:47Z",
-   "poslednee": "2026-12-22T16:47Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcDdXOGZnb3l2RXBpSHVjcVFaNzFZN0x5SWl0dlVSbVlQbEprMDAyVDJQQUNveHh4X081MW5qcWcyRWdPdkwxdl9GNFd1aG1JZkVaSkJqdlRJa3VubEt2Qm5pWVJaemwyX2M5RUdLNTRSRTgxcUhDV2w2LTBwVFprZjBFNVVuRF9NX0J6LTZRQS1ldnZmMDhwc1pKeFozVFU?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "¿Por qué es tan importante el reparto de la Mesa del Congreso? Llega el primer pacto de poder entre PP y Vox - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcDdXOGZnb3l2RXBpSHVjcVFaNzFZN0x5SWl0dlVSbVlQbEprMDAyVDJQQUNveHh4X081MW5qcWcyRWdPdkwxdl9GNFd1aG1JZkVaSkJqdlRJa3VubEt2Qm5pWVJaemwyX2M5RUdLNTRSRTgxcUhDV2w2LTBwVFprZjBFNVVuRF9NX0J6LTZRQS1ldnZmMDhwc1pKeFozVFU?oc=5",
-     "vremya": "2026-12-22T16:47Z"
-    }
-   ]
-  },
-  {
-   "tema": "Condenado a 10 años de prisión el médico de Maradona por la muerte del astro encerrado en una vivienda sin atención suficiente",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-22T16:12Z",
-   "poslednee": "2026-12-22T16:22Z",
-   "ssylki": [
-    "https://www.elmundo.es/deportes/2026/12/22/6b2a9bb9e85eced07a8b4581.html",
-    "https://www.elmundo.es/deportes/2026/12/22/6b2a9bb9e85eced07a8b4581.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Condenado a diez años de prisión el médico de cabecera de Maradona por la muerte del astro encerrado en una vivienda sin atención suficiente",
-     "ssylka": "https://www.elmundo.es/deportes/2026/12/22/6b2a9bb9e85eced07a8b4581.html",
-     "vremya": "2026-12-22T16:12Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Condenado a 10 años de prisión el médico de Maradona por la muerte del astro encerrado en una vivienda sin atención suficiente",
-     "ssylka": "https://www.elmundo.es/deportes/2026/12/22/6b2a9bb9e85eced07a8b4581.html",
-     "vremya": "2026-12-22T16:22Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Congreso convalida la subida del 3,5 % de las pensiones con el voto a favor de todos menos Vox - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-22T16:16Z",
-   "poslednee": "2026-12-22T16:16Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeEhwV1Z5UkFrOGFPWWRlNTJOVTAxYUY3ZXBvWFpmVmRZUzVzNnNXRnNzb3dRT3NQc3NnSmNieUVUX0xabVBySVpaN2NNb1RycmZQMjV6SjdqemRyUXAwd3g4NlhMbW9nV2VUVXVJNWtWa0pXMHhSRXlWUzFwM3lBSkR3?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El Congreso convalida la subida del 3,5 % de las pensiones con el voto a favor de todos menos Vox - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeEhwV1Z5UkFrOGFPWWRlNTJOVTAxYUY3ZXBvWFpmVmRZUzVzNnNXRnNzb3dRT3NQc3NnSmNieUVUX0xabVBySVpaN2NNb1RycmZQMjV6SjdqemRyUXAwd3g4NlhMbW9nV2VUVXVJNWtWa0pXMHhSRXlWUzFwM3lBSkR3?oc=5",
-     "vremya": "2026-12-22T16:16Z"
-    }
-   ]
-  },
-  {
-   "tema": "Ciberataques: la Agencia de Protección de Datos alerta de una ola de fraudes y pide extremar las precauciones - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-22T16:07Z",
-   "poslednee": "2026-12-22T16:07Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQanVhWmMzTVNNbzFxRDF0ZVRuZDlSazZobDNSMWc4NDdXMGxjOTJ6NUxYQnc0aHk3eHRDZW5fbGZCRmw5Q1hWb3E4MUFNS3V4RWRjMFJqRlZhY29BTkU1MmotTTNaZWQzbWtXR25jai1tR1A5VWQxZ09JdlpENkNLVmJORnRZZFZNUWtPbHZGUmpvSVlIbDFRdkpXeUhUcnFLNVd4dzhNTUxrcjFZZlRNSlJCNmhCcG5tTkhWRVVzVXVyMDcyeTVBbmRVai04WGtKZGFKc3NLalM?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Ciberataques: la Agencia de Protección de Datos alerta de una ola de fraudes y pide extremar las precauciones - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQanVhWmMzTVNNbzFxRDF0ZVRuZDlSazZobDNSMWc4NDdXMGxjOTJ6NUxYQnc0aHk3eHRDZW5fbGZCRmw5Q1hWb3E4MUFNS3V4RWRjMFJqRlZhY29BTkU1MmotTTNaZWQzbWtXR25jai1tR1A5VWQxZ09JdlpENkNLVmJORnRZZFZNUWtPbHZGUmpvSVlIbDFRdkpXeUhUcnFLNVd4dzhNTUxrcjFZZlRNSlJCNmhCcG5tTkhWRVVzVXVyMDcyeTVBbmRVai04WGtKZGFKc3NLalM?oc=5",
-     "vremya": "2026-12-22T16:07Z"
-    }
-   ]
-  },
-  {
-   "tema": "Una jueza de Madrid pregunta a la Fiscalía si debe investigar a Bono por irregularidades en contratos de renovables",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-22T16:03Z",
-   "poslednee": "2026-12-22T16:03Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/una-jueza-madrid-pregunta-fiscalia-si-debe-investigar-bono-por-irregularidades-contratos-renovables_7076828_0.html",
-    "https://www.20minutos.es/nacional/una-jueza-madrid-pregunta-fiscalia-si-debe-investigar-bono-por-irregularidades-contratos-renovables_7076828_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Una jueza pregunta a la Fiscalía si debe investigar a Bono por irregularidades en contratos de renovables",
-     "ssylka": "https://www.20minutos.es/nacional/una-jueza-madrid-pregunta-fiscalia-si-debe-investigar-bono-por-irregularidades-contratos-renovables_7076828_0.html",
-     "vremya": "2026-12-22T16:03Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Una jueza de Madrid pregunta a la Fiscalía si debe investigar a Bono por irregularidades en contratos de renovables",
-     "ssylka": "https://www.20minutos.es/nacional/una-jueza-madrid-pregunta-fiscalia-si-debe-investigar-bono-por-irregularidades-contratos-renovables_7076828_0.html",
-     "vremya": "2026-12-22T16:03Z"
+     "izd": "Europa Press",
+     "zagolovok": "Desconvocan la huelga de vigilantes del aeropuerto de Barcelona tras un acuerdo entre las partes",
+     "ssylka": "https://www.europapress.es/catalunya/noticia-desconvocan-huelga-vigilantes-aeropuerto-barcelona-acuerdo-partes-20261223073109.html",
+     "vremya": "2026-12-23T06:31Z"
     }
    ]
   }
