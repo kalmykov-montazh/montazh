@@ -21,13 +21,16 @@ for n in $ROLIKI; do C=$N/primery/konfigi_23.12/$n.py; mkdir -p $H/s/$n $H/kl/$n
   [ $n = nm ] || rclone copy "$W/kamera/$(basename "$(grep '^cam=' $C | cut -d"'" -f2)")" "$K"
   case $n in nm) Q="$G/Шортс Штрафы 15 законов";; p*) Q="$G/Перезапуск провалов";; l*) Q="$G/Шортс 17 ловушек аренды";; m*) Q="$G/Шортс Медицина в Испании";; k*) Q="$G/Шортс Одна страна, два климата";; esac
   D="$Q/$(rclone lsf "$Q" --dirs-only | grep "^$([ $n = nm ] && echo 06 || echo ${n:1}) " | head -1)"; [ $n = p01 ] && D="$B/К публикации/306 01 Опоздали с продлением ВНЖ"
-  rclone copy "$D" $H/kl/$n --include "обложка.jpg"; mv $H/kl/$n/обложка.jpg $H/kl/$n/cover.png; [ -f $H/kl/$n/cover.png ] || echo "НЕТ ОБЛОЖКИ $n $D"
+  echo "$D" > $H/s/$n/papka; rclone copy "$D" $H/kl/$n --include "обложка.jpg"; mv $H/kl/$n/обложка.jpg $H/kl/$n/cover.png; [ -f $H/kl/$n/cover.png ] || echo "НЕТ ОБЛОЖКИ $n $D"
 done
 sob(){ n=$1; cd $N; python3 narezka.py $H/s/$n/cfg.py > $H/s/$n/log 2>&1 || { echo "ОШИБКА $n"; tail -3 $H/s/$n/log; return; }; tail -1 $H/s/$n/log
   python3 sostav_narezka.py $H/s/$n > $H/s/$n/sostav.txt 2>&1; SK=$?; cat $H/s/$n/sostav.txt; cat $H/s/$n/log $H/s/$n/sostav.txt > $P/$n.log.txt
   if [ $SK -ne 0 ]; then rclone copyto $H/s/$n/final.mp4 "$W/sborka2312/не прошёл/$n.mp4"; rclone copyto $P/$n.log.txt "$W/sborka2312/не прошёл/$n.txt"; echo "НЕ СДАВАТЬ $n"; return; fi
+  # готовый и проверенный — сразу папкой в «На проверке» с обложкой, описанием и плейлистом из старой папки (Евгений 23.12.2026 02:54)
+  D=$(cat $H/s/$n/papka); Z="$B/На проверке/Нарезки из лонгов 23.12/$(basename "$D")"; M=$(rclone lsf "$D" | grep '^!!!.*mp4$' | head -1); [ -n "$M" ] || M="!!! $(basename "$D").mp4"
+  rclone copyto $H/s/$n/final.mp4 "$Z/$M"; rclone copy "$D" "$Z" --include "обложка*.jpg" --include "упаковка.txt" --include "плейлист.txt"
   F=$H/s/$n/final.mp4; rclone copyto $F "$W/sborka2312/$n.mp4"; cp $H/s/$n/times.json $P/$n.json; bash $S/legkaya_kopiya.sh $F $P/$n.mp4 >/dev/null; ffmpeg -v error -y -i $F -vn -ac 1 -c:a libopus -b:a 64k $P/$n.opus; ffmpeg -v error -y -i $F -vf "fps=1,scale=216:-2,tile=9x5" -frames:v 1 $P/$n.jpg; }
-P=$PWD/pics/k; export -f sob; export N H S W P
+P=$PWD/pics/k; export -f sob; export N H S W P B
 echo $ROLIKI | tr ' ' '\n' | xargs -P 2 -I{} bash -c 'sob {}'
 # сверка: GigaAM по готовому звуку
 cd $P/../..; pip install -q --break-system-packages "onnx-asr[cpu,hub]" >/dev/null 2>&1
