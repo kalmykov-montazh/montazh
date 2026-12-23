@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-23T09:37Z",
+ "obnovleno": "2026-12-23T09:57Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 1 подходящих из 13 свежих",
-  "RTVE: 1 подходящих из 88 свежих",
-  "El País: 2 подходящих из 12 свежих",
-  "El Mundo: 2 подходящих из 7 свежих",
-  "20minutos: 4 подходящих из 15 свежих",
-  "Europa Press: 7 подходящих из 15 свежих",
+  "RTVE: 1 подходящих из 99 свежих",
+  "El País: 1 подходящих из 14 свежих",
+  "El Mundo: 3 подходящих из 8 свежих",
+  "20minutos: 2 подходящих из 15 свежих",
+  "Europa Press: 12 подходящих из 16 свежих",
   "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
@@ -127,6 +127,46 @@
    ]
   },
   {
+   "tema": "El alcalde Xavier García Albiol avisa a los piquetes de la huelga de limpieza en Badalona: \"Si tengo que apartar las barricadas con mis manos, lo haré\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-23T09:42Z",
+   "poslednee": "2026-12-23T09:42Z",
+   "ssylki": [
+    "https://www.elmundo.es/cataluna/2026/12/23/6b2b8b0ee9cf4a94088b459c.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El alcalde Xavier García Albiol avisa a los piquetes de la huelga de limpieza en Badalona: \"Si tengo que apartar las barricadas con mis manos, lo haré\"",
+     "ssylka": "https://www.elmundo.es/cataluna/2026/12/23/6b2b8b0ee9cf4a94088b459c.html",
+     "vremya": "2026-12-23T09:42Z"
+    }
+   ]
+  },
+  {
+   "tema": "El PP defiende el castellano como lengua \"común y de trabajo\" en el Congreso y Vox no ve prioritario retirar pinganillos",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-23T09:38Z",
+   "poslednee": "2026-12-23T09:38Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-pp-defiende-castellano-lengua-comun-trabajo-congreso-vox-no-ve-prioritario-retirar-pinganillos-20261223103830.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El PP defiende el castellano como lengua \"común y de trabajo\" en el Congreso y Vox no ve prioritario retirar pinganillos",
+     "ssylka": "https://www.europapress.es/nacional/noticia-pp-defiende-castellano-lengua-comun-trabajo-congreso-vox-no-ve-prioritario-retirar-pinganillos-20261223103830.html",
+     "vremya": "2026-12-23T09:38Z"
+    }
+   ]
+  },
+  {
    "tema": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
    "izdaniy": 1,
    "izdaniya": [
@@ -143,6 +183,60 @@
      "zagolovok": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
      "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
      "vremya": "2026-12-23T09:36Z"
+    }
+   ]
+  },
+  {
+   "tema": "Vox 'asalta' el quesito central del hemiciclo del Congreso, con Abascal en el escaño del portavoz del PNV",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-23T09:36Z",
+   "poslednee": "2026-12-23T09:36Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-vox-asalta-quesito-central-hemiciclo-congreso-abascal-escano-portavoz-pnv-20261223103606.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Vox 'asalta' el quesito central del hemiciclo del Congreso, con Abascal en el escaño del portavoz del PNV",
+     "ssylka": "https://www.europapress.es/nacional/noticia-vox-asalta-quesito-central-hemiciclo-congreso-abascal-escano-portavoz-pnv-20261223103606.html",
+     "vremya": "2026-12-23T09:36Z"
+    }
+   ]
+  },
+  {
+   "tema": "El general de Vox abre la sesión constitutiva del Congreso defendiendo la pluralidad y cierra con un \"¡Viva España!\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-23T06:33Z",
+   "poslednee": "2026-12-23T09:35Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-vox-erc-dirigiran-sesion-constitutiva-nuevo-congreso-20261223073337.html",
+    "https://www.europapress.es/nacional/noticia-constituida-mesa-edad-dirigira-sesion-constitutiva-congreso-surgido-elecciones-29n-20261223100638.html",
+    "https://www.europapress.es/nacional/noticia-general-vox-abre-sesion-constitutiva-congreso-defendiendo-pluralidad-cierra-viva-espana-20261223103511.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Un militar de Vox y dos jóvenes de Vox y ERC dirigirán la sesión constitutiva del nuevo Congreso",
+     "ssylka": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-vox-erc-dirigiran-sesion-constitutiva-nuevo-congreso-20261223073337.html",
+     "vremya": "2026-12-23T06:33Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Constituida la Mesa de Edad que dirigirá la sesión constitutiva del del Congreso surgido de las elecciones del 29N",
+     "ssylka": "https://www.europapress.es/nacional/noticia-constituida-mesa-edad-dirigira-sesion-constitutiva-congreso-surgido-elecciones-29n-20261223100638.html",
+     "vremya": "2026-12-23T09:06Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El general de Vox abre la sesión constitutiva del Congreso defendiendo la pluralidad y cierra con un \"¡Viva España!\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-general-vox-abre-sesion-constitutiva-congreso-defendiendo-pluralidad-cierra-viva-espana-20261223103511.html",
+     "vremya": "2026-12-23T09:35Z"
     }
    ]
   },
@@ -167,29 +261,22 @@
    ]
   },
   {
-   "tema": "Constituida la Mesa de Edad que dirigirá la sesión constitutiva del del Congreso surgido de las elecciones del 29N",
+   "tema": "La diputada de CHA mantiene la tradición y luce la corbata de Labordeta el primer día del Congreso",
    "izdaniy": 1,
    "izdaniya": [
     "Europa Press"
    ],
-   "pervoe": "2026-12-23T06:33Z",
-   "poslednee": "2026-12-23T09:06Z",
+   "pervoe": "2026-12-23T09:12Z",
+   "poslednee": "2026-12-23T09:12Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-vox-erc-dirigiran-sesion-constitutiva-nuevo-congreso-20261223073337.html",
-    "https://www.europapress.es/nacional/noticia-constituida-mesa-edad-dirigira-sesion-constitutiva-congreso-surgido-elecciones-29n-20261223100638.html"
+    "https://www.europapress.es/nacional/noticia-diputada-cha-mantiene-tradicion-luce-corbata-labordeta-primer-dia-congreso-20261223101223.html"
    ],
    "zametki": [
     {
      "izd": "Europa Press",
-     "zagolovok": "Un militar de Vox y dos jóvenes de Vox y ERC dirigirán la sesión constitutiva del nuevo Congreso",
-     "ssylka": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-vox-erc-dirigiran-sesion-constitutiva-nuevo-congreso-20261223073337.html",
-     "vremya": "2026-12-23T06:33Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Constituida la Mesa de Edad que dirigirá la sesión constitutiva del del Congreso surgido de las elecciones del 29N",
-     "ssylka": "https://www.europapress.es/nacional/noticia-constituida-mesa-edad-dirigira-sesion-constitutiva-congreso-surgido-elecciones-29n-20261223100638.html",
-     "vremya": "2026-12-23T09:06Z"
+     "zagolovok": "La diputada de CHA mantiene la tradición y luce la corbata de Labordeta el primer día del Congreso",
+     "ssylka": "https://www.europapress.es/nacional/noticia-diputada-cha-mantiene-tradicion-luce-corbata-labordeta-primer-dia-congreso-20261223101223.html",
+     "vremya": "2026-12-23T09:12Z"
     }
    ]
   },
