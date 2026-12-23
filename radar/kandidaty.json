@@ -1,103 +1,18 @@
 {
- "obnovleno": "2026-12-23T13:40Z",
+ "obnovleno": "2026-12-23T14:00Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 29 свежих",
-  "RTVE: 3 подходящих из 97 свежих",
-  "El País: 6 подходящих из 18 свежих",
-  "El Mundo: 8 подходящих из 16 свежих",
-  "20minutos: 3 подходящих из 27 свежих",
-  "Europa Press: 3 подходящих из 7 свежих",
+  "EFE: 7 подходящих из 34 свежих",
+  "RTVE: 4 подходящих из 94 свежих",
+  "El País: 6 подходящих из 13 свежих",
+  "El Mundo: 4 подходящих из 11 свежих",
+  "20minutos: 5 подходящих из 21 свежих",
+  "Europa Press: 4 подходящих из 7 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Álvarez de Toledo anuncia una ambiciosa reforma del Reglamento en su estreno como presidenta y marca ya el cambio: \"Este Congreso tiene que ser contrapeso\"",
-   "izdaniy": 5,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "El Mundo",
-    "El País",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-23T07:44Z",
-   "poslednee": "2026-12-23T13:11Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-23/la-constitucion-del-congreso-y-el-senado-programa-en-directo.html",
-    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-nueva-presidenta-congreso-edad-estudios-trayectoria-politica_7077101_0.html",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
-    "https://www.europapress.es/nacional/noticia-alvarez-toledo-acepta-congreso-acatamientos-catalan-imperativo-legal-doctrina-tc-20261223133200.html",
-    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdDd1Tm0ydVpPWWpoZlVfWDUzVzAzNThKcGVUWVAzbDdoSzhXei1iNEF1ZGpGV01zOS0tUkwtMEt1aG12TXhCSHhscUQ1TkxhZ1NBX0RackZoNXdUVGFveEw1a2FYOWViQTZPSDQyMy0yMWVybmpQMEYyZkhzbnJreXhwbjRJQQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "La constitución del Congreso y el Senado | Programa en directo",
-     "ssylka": "https://elpais.com/espana/2026-12-23/la-constitucion-del-congreso-y-el-senado-programa-en-directo.html",
-     "vremya": "2026-12-23T07:44Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | El Congreso y el Senado inauguran la nueva legislatura",
-     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-23T08:52Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo, presidenta del Congreso con el apoyo del PP y Vox",
-     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-23T10:35Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Cayetana Álvarez de Toledo, la nueva presidenta del Congreso: edad, estudios y trayectoria política",
-     "ssylka": "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-nueva-presidenta-congreso-edad-estudios-trayectoria-politica_7077101_0.html",
-     "vremya": "2026-12-23T10:42Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
-     "vremya": "2026-12-23T10:52Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Álvarez de Toledo acepta en el Congreso acatamientos en lenguas cooficiales y por imperativo legal",
-     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-acepta-congreso-acatamientos-catalan-imperativo-legal-doctrina-tc-20261223133200.html",
-     "vremya": "2026-12-23T12:32Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo anuncia tras ser elegida presidenta del Congreso una “ambiciosa” reforma del reglamento de la Cámara",
-     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-23T12:56Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Álvarez de Toledo, tras ser elegida presidenta del Congreso: \"Esta tiene que ser la legislatura de la regeneración\" - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdDd1Tm0ydVpPWWpoZlVfWDUzVzAzNThKcGVUWVAzbDdoSzhXei1iNEF1ZGpGV01zOS0tUkwtMEt1aG12TXhCSHhscUQ1TkxhZ1NBX0RackZoNXdUVGFveEw1a2FYOWViQTZPSDQyMy0yMWVybmpQMEYyZkhzbnJreXhwbjRJQQ?oc=5",
-     "vremya": "2026-12-23T13:01Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Álvarez de Toledo anuncia una reforma ambicionsa del reglamento en su estreno como tercera autoridad de Estado: \"Esta tiene que ser la legislatura de la regeneración y el Congreso debe ser su centro y su símbolo\"",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html",
-     "vremya": "2026-12-23T13:11Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Álvarez de Toledo anuncia una ambiciosa reforma del Reglamento en su estreno como presidenta y marca ya el cambio: \"Este Congreso tiene que ser contrapeso\"",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html",
-     "vremya": "2026-12-23T13:11Z"
-    }
-   ]
-  },
-  {
-   "tema": "Así queda la mesa del Congreso: Álvarez de Toledo presidenta con Millán, Armengol, Simancas y Olano de vicepresidentes - RTVE.es",
+   "tema": "Vox nombra portavoz en el Congreso a Carlos Hernández Quero y mantiene a Figaredo como 'número dos'",
    "izdaniy": 5,
    "izdaniya": [
     "20minutos",
@@ -107,7 +22,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-23T10:55Z",
-   "poslednee": "2026-12-23T12:20Z",
+   "poslednee": "2026-12-23T13:40Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-vox-coloca-pepa-millan-portavoz-congreso-vicepresidencia-camara-20261223115534.html",
     "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
@@ -184,6 +99,91 @@
      "zagolovok": "Así queda la mesa del Congreso: Álvarez de Toledo presidenta con Millán, Armengol, Simancas y Olano de vicepresidentes - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM2RieWVpbFNfV2pWenI1UVJMQURZWkRGZzBsWlZXbFc4Nkh3X0s2ZlZBVjQyd0pMSHBORFNNRVNwdkM4T0ZabE44VlhfLS1Rb0s2czlqakdqcnJoX3R5YkNBRWl4OVViTzI1dm9DaFFja2R4ZGt1bGRVeFAyd2xscnBaNWdBWDFOa05ab1ZvT1I2bUt2X3BvNnAxLWJKeWJ5VExXZTRPcFEzQmJwQXBvTkNtRko4LTFIQW1MY3pZbXJMOURFaVYwR05xSGRia2xCM2ZCLW53?oc=5",
      "vremya": "2026-12-23T12:20Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Vox nombra portavoz en el Congreso a Carlos Hernández Quero y mantiene a Figaredo como 'número dos'",
+     "ssylka": "https://www.europapress.es/nacional/noticia-vox-nombra-portavoz-congreso-carlos-hernandez-quero-mantiene-figaredo-numero-dos-20261223144047.html",
+     "vremya": "2026-12-23T13:40Z"
+    }
+   ]
+  },
+  {
+   "tema": "Álvarez de Toledo anuncia una ambiciosa reforma del Reglamento en su estreno como presidenta y marca ya el cambio: \"Este Congreso tiene que ser contrapeso\"",
+   "izdaniy": 5,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El Mundo",
+    "El País",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-23T08:52Z",
+   "poslednee": "2026-12-23T13:11Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-nueva-presidenta-congreso-edad-estudios-trayectoria-politica_7077101_0.html",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
+    "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOZE41UmdpbF9MU1dtRHp1RHpiRlJkZTUzLXZraUotSFRZRjZlUmJrZnV3VWd5SGkzM0lJQmdObzVkQUVNZWhVM3lLakFOMUZNOVFXcUVYbF9WZGY1ZVNHbldZdVhpOXFwN1QxeGlxNTRaVzZLOXVzQ2dFeC0tZW5PSGhYN0tvTWNyM0dVU2dTX0d0QWs3SW5nV1B1UzVXV2NmWlY4NzN4aElRR1BzUE1TTDNIdnBPS01qaGFaVW9fYzMtcVZ1ZGRWR2l2d1VnSkpiY29JVkpXWDA4eFJ3eW5mV0t2ampwMm45RVU5Z1l3d3FtbTNLRFRkbUh3NEZrWW16clFVcXpLb0dpbmY4TC11WjF0LWNEcFVTWF9sTVhvWjRVWVJkRGZmQmFmd2pOX0dlcko3ekg5Z0JxLWFfa2lhVVBTMW9pd3h2b2M2eHk1bHNab2FOYUFrZA?oc=5",
+    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdDd1Tm0ydVpPWWpoZlVfWDUzVzAzNThKcGVUWVAzbDdoSzhXei1iNEF1ZGpGV01zOS0tUkwtMEt1aG12TXhCSHhscUQ1TkxhZ1NBX0RackZoNXdUVGFveEw1a2FYOWViQTZPSDQyMy0yMWVybmpQMEYyZkhzbnJreXhwbjRJQQ?oc=5",
+    "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | El Congreso y el Senado inauguran la nueva legislatura",
+     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-23T08:52Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo, presidenta del Congreso con el apoyo del PP y Vox",
+     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-23T10:35Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Cayetana Álvarez de Toledo, la nueva presidenta del Congreso: edad, estudios y trayectoria política",
+     "ssylka": "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-nueva-presidenta-congreso-edad-estudios-trayectoria-politica_7077101_0.html",
+     "vremya": "2026-12-23T10:42Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
+     "vremya": "2026-12-23T10:52Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔶La nueva presidenta de la Cámara Baja, Cayetana Álvarez de Toledo, anuncia que impulsará la reforma del Reglamento del Congreso: \"Esta tiene que ser la legislatura de la regeneración (...) que las leyes vuelvan a ser verdaderamente de esta Cámara, q - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOZE41UmdpbF9MU1dtRHp1RHpiRlJkZTUzLXZraUotSFRZRjZlUmJrZnV3VWd5SGkzM0lJQmdObzVkQUVNZWhVM3lLakFOMUZNOVFXcUVYbF9WZGY1ZVNHbldZdVhpOXFwN1QxeGlxNTRaVzZLOXVzQ2dFeC0tZW5PSGhYN0tvTWNyM0dVU2dTX0d0QWs3SW5nV1B1UzVXV2NmWlY4NzN4aElRR1BzUE1TTDNIdnBPS01qaGFaVW9fYzMtcVZ1ZGRWR2l2d1VnSkpiY29JVkpXWDA4eFJ3eW5mV0t2ampwMm45RVU5Z1l3d3FtbTNLRFRkbUh3NEZrWW16clFVcXpLb0dpbmY4TC11WjF0LWNEcFVTWF9sTVhvWjRVWVJkRGZmQmFmd2pOX0dlcko3ekg5Z0JxLWFfa2lhVVBTMW9pd3h2b2M2eHk1bHNab2FOYUFrZA?oc=5",
+     "vremya": "2026-12-23T12:18Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo anuncia tras ser elegida presidenta del Congreso una “ambiciosa” reforma del reglamento de la Cámara",
+     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-23T12:56Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Álvarez de Toledo, tras ser elegida presidenta del Congreso: \"Esta tiene que ser la legislatura de la regeneración\" - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdDd1Tm0ydVpPWWpoZlVfWDUzVzAzNThKcGVUWVAzbDdoSzhXei1iNEF1ZGpGV01zOS0tUkwtMEt1aG12TXhCSHhscUQ1TkxhZ1NBX0RackZoNXdUVGFveEw1a2FYOWViQTZPSDQyMy0yMWVybmpQMEYyZkhzbnJreXhwbjRJQQ?oc=5",
+     "vremya": "2026-12-23T13:01Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Álvarez de Toledo anuncia una reforma ambicionsa del reglamento en su estreno como tercera autoridad de Estado: \"Esta tiene que ser la legislatura de la regeneración y el Congreso debe ser su centro y su símbolo\"",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html",
+     "vremya": "2026-12-23T13:11Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Álvarez de Toledo anuncia una ambiciosa reforma del Reglamento en su estreno como presidenta y marca ya el cambio: \"Este Congreso tiene que ser contrapeso\"",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html",
+     "vremya": "2026-12-23T13:11Z"
     }
    ]
   },
@@ -246,71 +246,7 @@
    ]
   },
   {
-   "tema": "Récord de presencia femenina, diferencia de 54 años entre el más joven y el más mayor... todos los detalles sobre el nuevo Congreso",
-   "izdaniy": 3,
-   "izdaniya": [
-    "20minutos",
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-23T07:54Z",
-   "poslednee": "2026-12-23T11:04Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
-    "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
-    "https://www.europapress.es/nacional/noticia-constituida-mesa-edad-dirigira-sesion-constitutiva-congreso-surgido-elecciones-29n-20261223100638.html",
-    "https://www.europapress.es/nacional/noticia-general-vox-abre-sesion-constitutiva-congreso-defendiendo-pluralidad-cierra-viva-espana-20261223103511.html",
-    "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbUlydDRDYWtTdVlsdDNDVm9EX0dFTmt3ZTY4T29MTDhRS0RsMDN2Vi1uY1MwTFZDQkc1RmZJYzJmem1EMHNyTERlOEdYSzBhTE55RmtUYXhFVUN6cmtoN3FFaGtRRWpVeHhQOEZwWkFkUldmeVN6bEtmQlQ3TDhHcHFzd2tkOVFscjlQaHI1OVFqMEVBcDlCTTkwcmw2Y0FYM0lKdGI0NHc2UV9MSU5HNVRaQXdwUEJzaVU2S2JzRmg2LXpnVERzNXNIUkM4b3F6TEMwcGdHLUZvMmtMZ0thZGRhM2FIMVQ2Y1A0SU5ReDlTN3gwRnUwQTJhbDJJVVBMUElmVnh2dVZjRTZIS1E?oc=5",
-    "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html",
-    "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Elisa Gómez-Caminero (Vox) formará parte de la Mesa de Edad como diputada más joven de la historia del Congreso con 21 años",
-     "ssylka": "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
-     "vremya": "2026-12-23T07:54Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Elisa Gómez-Caminero (Vox) se convierte en la diputada más joven de la historia del Congreso con 21 años",
-     "ssylka": "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
-     "vremya": "2026-12-23T07:54Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Constituida la Mesa de Edad que dirigirá la sesión constitutiva del del Congreso surgido de las elecciones del 29N",
-     "ssylka": "https://www.europapress.es/nacional/noticia-constituida-mesa-edad-dirigira-sesion-constitutiva-congreso-surgido-elecciones-29n-20261223100638.html",
-     "vremya": "2026-12-23T09:06Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El general de Vox abre la sesión constitutiva del Congreso defendiendo la pluralidad y cierra con un \"¡Viva España!\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-general-vox-abre-sesion-constitutiva-congreso-defendiendo-pluralidad-cierra-viva-espana-20261223103511.html",
-     "vremya": "2026-12-23T09:35Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El diputado de más edad, Alberto Asarta Cuevas (Vox), ha dado inicio a la legislatura en el Congreso al frente de la mesa de edad. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbUlydDRDYWtTdVlsdDNDVm9EX0dFTmt3ZTY4T29MTDhRS0RsMDN2Vi1uY1MwTFZDQkc1RmZJYzJmem1EMHNyTERlOEdYSzBhTE55RmtUYXhFVUN6cmtoN3FFaGtRRWpVeHhQOEZwWkFkUldmeVN6bEtmQlQ3TDhHcHFzd2tkOVFscjlQaHI1OVFqMEVBcDlCTTkwcmw2Y0FYM0lKdGI0NHc2UV9MSU5HNVRaQXdwUEJzaVU2S2JzRmg2LXpnVERzNXNIUkM4b3F6TEMwcGdHLUZvMmtMZ0thZGRhM2FIMVQ2Y1A0SU5ReDlTN3gwRnUwQTJhbDJJVVBMUElmVnh2dVZjRTZIS1E?oc=5",
-     "vremya": "2026-12-23T10:25Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Récord de presencia femenina, diferencia de 54 años entre el más joven y el más mayor... los detalles sobre el nuevo Congreso",
-     "ssylka": "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html",
-     "vremya": "2026-12-23T11:04Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Récord de presencia femenina, diferencia de 54 años entre el más joven y el más mayor... todos los detalles sobre el nuevo Congreso",
-     "ssylka": "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html",
-     "vremya": "2026-12-23T11:04Z"
-    }
-   ]
-  },
-  {
-   "tema": "🔴El Congreso elige a Cayetana Álvarez de Toledo como presidenta con los votos de PP y Vox. - RTVE Stories",
+   "tema": "Álvarez de Toledo acepta en el Congreso acatamientos en lenguas cooficiales y por imperativo legal",
    "izdaniy": 3,
    "izdaniya": [
     "20minutos",
@@ -318,13 +254,14 @@
     "RTVE"
    ],
    "pervoe": "2026-12-23T08:31Z",
-   "poslednee": "2026-12-23T10:30Z",
+   "poslednee": "2026-12-23T12:32Z",
    "ssylki": [
     "https://www.20minutos.es/nacional/habra-pinganillos-nuevo-congreso-nueva-presidenta-alvarez-toledo-se-mostro-hace-unos-dias-partidaria-eliminarlos_7077011_0.html",
     "https://www.20minutos.es/nacional/habra-pinganillos-nuevo-congreso-nueva-presidenta-alvarez-toledo-se-mostro-hace-unos-dias-partidaria-eliminarlos_7077011_0.html",
     "https://www.europapress.es/nacional/noticia-adelante-andalucia-cuestiona-idoneidad-alvarez-toledo-presidir-congreso-perfil-ultra-20261223094014.html",
     "https://www.europapress.es/nacional/noticia-montero-cuestiona-alvarez-toledo-presida-congreso-posicion-pluralidad-territorial-20261223095329.html",
-    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTGV0U0xCNWcyZ2NpYVdOMEtmQUU0Y3BIQmpteHZoVnpkT3FxZS1MQkdHVVVuRlZjbEJLVjAzd2lPdGFyWjdfY2hmZENtWGVTNElPWEJBVl9xcWVnaHdCdl9hM1ZmbWFmZ1A3bk1XYzVwQ2JvNnNzemVmM0pvVFlQZ2FUSlBmWENGanlyYlVLWnl0eGNiSVRrRW90eGpSWWk4aGw1WW9vMnQzTWw1bkluUmlVVS1VVWU0czlNNGJKeFNMQ2RyVktpZmJQSkNzbXlkVENjWmZxWkUzb3dGLXhtaQ?oc=5"
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTGV0U0xCNWcyZ2NpYVdOMEtmQUU0Y3BIQmpteHZoVnpkT3FxZS1MQkdHVVVuRlZjbEJLVjAzd2lPdGFyWjdfY2hmZENtWGVTNElPWEJBVl9xcWVnaHdCdl9hM1ZmbWFmZ1A3bk1XYzVwQ2JvNnNzemVmM0pvVFlQZ2FUSlBmWENGanlyYlVLWnl0eGNiSVRrRW90eGpSWWk4aGw1WW9vMnQzTWw1bkluUmlVVS1VVWU0czlNNGJKeFNMQ2RyVktpZmJQSkNzbXlkVENjWmZxWkUzb3dGLXhtaQ?oc=5",
+    "https://www.europapress.es/nacional/noticia-alvarez-toledo-acepta-congreso-acatamientos-catalan-imperativo-legal-doctrina-tc-20261223133200.html"
    ],
    "zametki": [
     {
@@ -356,6 +293,47 @@
      "zagolovok": "🔴El Congreso elige a Cayetana Álvarez de Toledo como presidenta con los votos de PP y Vox. - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTGV0U0xCNWcyZ2NpYVdOMEtmQUU0Y3BIQmpteHZoVnpkT3FxZS1MQkdHVVVuRlZjbEJLVjAzd2lPdGFyWjdfY2hmZENtWGVTNElPWEJBVl9xcWVnaHdCdl9hM1ZmbWFmZ1A3bk1XYzVwQ2JvNnNzemVmM0pvVFlQZ2FUSlBmWENGanlyYlVLWnl0eGNiSVRrRW90eGpSWWk4aGw1WW9vMnQzTWw1bkluUmlVVS1VVWU0czlNNGJKeFNMQ2RyVktpZmJQSkNzbXlkVENjWmZxWkUzb3dGLXhtaQ?oc=5",
      "vremya": "2026-12-23T10:30Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Álvarez de Toledo acepta en el Congreso acatamientos en lenguas cooficiales y por imperativo legal",
+     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-acepta-congreso-acatamientos-catalan-imperativo-legal-doctrina-tc-20261223133200.html",
+     "vremya": "2026-12-23T12:32Z"
+    }
+   ]
+  },
+  {
+   "tema": "Álvarez de Toledo promete una \"ambiciosa\" reforma del reglamento del Congreso y el uso del español como \"lengua común\" - RTVE.es",
+   "izdaniy": 2,
+   "izdaniya": [
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-23T09:38Z",
+   "poslednee": "2026-12-23T13:25Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-pp-defiende-castellano-lengua-comun-trabajo-congreso-vox-no-ve-prioritario-retirar-pinganillos-20261223103830.html",
+    "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ1BFOGhwRXRXXzhzcFo3X25adTMzeDlRdTcyZlQtd3UzU0hzTjNxUVV4V2lvUXRDekR4ZnhfaWtQTC1TREZtTnd2UmpVdm1iNHVmM29YdHo4QUtPWlB6R2w3LXRkNXk3SUQ1a2c5MnhNWTl6aUo3TlU5UHdVc0ZUSll1YURHempBd3VUN2lETmIwWllSaVBDX2tsMmQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El PP defiende el castellano como lengua \"común y de trabajo\" en el Congreso y Vox no ve prioritario retirar pinganillos",
+     "ssylka": "https://www.europapress.es/nacional/noticia-pp-defiende-castellano-lengua-comun-trabajo-congreso-vox-no-ve-prioritario-retirar-pinganillos-20261223103830.html",
+     "vremya": "2026-12-23T09:38Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Álvarez de Toledo promete \"regenerar\" el Congreso y presidir con \"independencia\" y con el español como \"lengua común\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
+     "vremya": "2026-12-23T13:13Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Álvarez de Toledo promete una \"ambiciosa\" reforma del reglamento del Congreso y el uso del español como \"lengua común\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ1BFOGhwRXRXXzhzcFo3X25adTMzeDlRdTcyZlQtd3UzU0hzTjNxUVV4V2lvUXRDekR4ZnhfaWtQTC1TREZtTnd2UmpVdm1iNHVmM29YdHo4QUtPWlB6R2w3LXRkNXk3SUQ1a2c5MnhNWTl6aUo3TlU5UHdVc0ZUSll1YURHempBd3VUN2lETmIwWllSaVBDX2tsMmQ?oc=5",
+     "vremya": "2026-12-23T13:25Z"
     }
    ]
   },
@@ -479,6 +457,81 @@
    ]
   },
   {
+   "tema": "El diputado de más edad, Alberto Asarta Cuevas (Vox), ha dado inicio a la legislatura en el Congreso al frente de la mesa de edad. - RTVE Stories",
+   "izdaniy": 2,
+   "izdaniya": [
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-23T09:06Z",
+   "poslednee": "2026-12-23T10:25Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-constituida-mesa-edad-dirigira-sesion-constitutiva-congreso-surgido-elecciones-29n-20261223100638.html",
+    "https://www.europapress.es/nacional/noticia-general-vox-abre-sesion-constitutiva-congreso-defendiendo-pluralidad-cierra-viva-espana-20261223103511.html",
+    "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbUlydDRDYWtTdVlsdDNDVm9EX0dFTmt3ZTY4T29MTDhRS0RsMDN2Vi1uY1MwTFZDQkc1RmZJYzJmem1EMHNyTERlOEdYSzBhTE55RmtUYXhFVUN6cmtoN3FFaGtRRWpVeHhQOEZwWkFkUldmeVN6bEtmQlQ3TDhHcHFzd2tkOVFscjlQaHI1OVFqMEVBcDlCTTkwcmw2Y0FYM0lKdGI0NHc2UV9MSU5HNVRaQXdwUEJzaVU2S2JzRmg2LXpnVERzNXNIUkM4b3F6TEMwcGdHLUZvMmtMZ0thZGRhM2FIMVQ2Y1A0SU5ReDlTN3gwRnUwQTJhbDJJVVBMUElmVnh2dVZjRTZIS1E?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Constituida la Mesa de Edad que dirigirá la sesión constitutiva del del Congreso surgido de las elecciones del 29N",
+     "ssylka": "https://www.europapress.es/nacional/noticia-constituida-mesa-edad-dirigira-sesion-constitutiva-congreso-surgido-elecciones-29n-20261223100638.html",
+     "vremya": "2026-12-23T09:06Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El general de Vox abre la sesión constitutiva del Congreso defendiendo la pluralidad y cierra con un \"¡Viva España!\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-general-vox-abre-sesion-constitutiva-congreso-defendiendo-pluralidad-cierra-viva-espana-20261223103511.html",
+     "vremya": "2026-12-23T09:35Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El diputado de más edad, Alberto Asarta Cuevas (Vox), ha dado inicio a la legislatura en el Congreso al frente de la mesa de edad. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbUlydDRDYWtTdVlsdDNDVm9EX0dFTmt3ZTY4T29MTDhRS0RsMDN2Vi1uY1MwTFZDQkc1RmZJYzJmem1EMHNyTERlOEdYSzBhTE55RmtUYXhFVUN6cmtoN3FFaGtRRWpVeHhQOEZwWkFkUldmeVN6bEtmQlQ3TDhHcHFzd2tkOVFscjlQaHI1OVFqMEVBcDlCTTkwcmw2Y0FYM0lKdGI0NHc2UV9MSU5HNVRaQXdwUEJzaVU2S2JzRmg2LXpnVERzNXNIUkM4b3F6TEMwcGdHLUZvMmtMZ0thZGRhM2FIMVQ2Y1A0SU5ReDlTN3gwRnUwQTJhbDJJVVBMUElmVnh2dVZjRTZIS1E?oc=5",
+     "vremya": "2026-12-23T10:25Z"
+    }
+   ]
+  },
+  {
+   "tema": "\"Juro\", \"prometo\", \"por imperativo legal\" o \"por la vivienda\": las distintas fórmulas de los diputados para acatar la Constitución",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-23T13:40Z",
+   "poslednee": "2026-12-23T13:40Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/juro-prometo-por-imperativo-legal-por-vivienda-las-distintas-formulas-los-diputados-para-acatar-constitucion_7077238_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "\"Juro\", \"prometo\", \"por imperativo legal\" o \"por la vivienda\": las distintas fórmulas de los diputados para acatar la Constitución",
+     "ssylka": "https://www.20minutos.es/nacional/juro-prometo-por-imperativo-legal-por-vivienda-las-distintas-formulas-los-diputados-para-acatar-constitucion_7077238_0.html",
+     "vremya": "2026-12-23T13:40Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los 'sobresueldos' de los diputados por formar parte de la Mesa del Congreso",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-23T13:33Z",
+   "poslednee": "2026-12-23T13:33Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/sobresueldos-diputados-formar-parte-mesa-congreso_7077236_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Los 'sobresueldos' de los diputados por formar parte de la Mesa del Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/sobresueldos-diputados-formar-parte-mesa-congreso_7077236_0.html",
+     "vremya": "2026-12-23T13:33Z"
+    }
+   ]
+  },
+  {
    "tema": "La nueva legislatura echa a andar con las Cortes en manos de PP y Vox y la investidura de Feijóo en el horizonte - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
@@ -522,33 +575,6 @@
      "zagolovok": "Guardiola dice que no hay propuesta para incluir la prioridad nacional en vivienda - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb3BsRE91TzlmR1BUeTZyekgzQ0s5Y3VmU0p5S2tiby1LMVVMM0h6TW80VlYyVUgwSkFKeDd0dE5nSHhUekQ4V0MyYzgxVjVnUzhCc2pUYnEybEZOVWNsSWh1QkdjQnZBRlBjQTd1QTdYQW5Ubi1OaTRYcXd4c2FlcTJ5aGpaTGpWcjAyX204ckdfMUpoX3FKRWtVR292WTF5bXJnUEs1M2YxSVE?oc=5",
      "vremya": "2026-12-23T13:24Z"
-    }
-   ]
-  },
-  {
-   "tema": "Álvarez de Toledo promete \"regenerar\" el Congreso y presidir con \"independencia\" y con el español como \"lengua común\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-23T09:38Z",
-   "poslednee": "2026-12-23T13:13Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-pp-defiende-castellano-lengua-comun-trabajo-congreso-vox-no-ve-prioritario-retirar-pinganillos-20261223103830.html",
-    "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El PP defiende el castellano como lengua \"común y de trabajo\" en el Congreso y Vox no ve prioritario retirar pinganillos",
-     "ssylka": "https://www.europapress.es/nacional/noticia-pp-defiende-castellano-lengua-comun-trabajo-congreso-vox-no-ve-prioritario-retirar-pinganillos-20261223103830.html",
-     "vremya": "2026-12-23T09:38Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Álvarez de Toledo promete \"regenerar\" el Congreso y presidir con \"independencia\" y con el español como \"lengua común\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
-     "vremya": "2026-12-23T13:13Z"
     }
    ]
   },
@@ -723,6 +749,33 @@
      "zagolovok": "El comentado chándal y cadena de Àlex Ramon, diputado de ERC, en su estreno en el Congreso",
      "ssylka": "https://www.20minutos.es/nacional/comentado-chandal-cadena-alex-ramon-diputado-erc-que-ha-llamado-atencion-su-estreno-congreso_7077100_0.html",
      "vremya": "2026-12-23T11:20Z"
+    }
+   ]
+  },
+  {
+   "tema": "Récord de presencia femenina, diferencia de 54 años entre el más joven y el más mayor... todos los detalles sobre el nuevo Congreso",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-23T11:04Z",
+   "poslednee": "2026-12-23T11:04Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html",
+    "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Récord de presencia femenina, diferencia de 54 años entre el más joven y el más mayor... los detalles sobre el nuevo Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html",
+     "vremya": "2026-12-23T11:04Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Récord de presencia femenina, diferencia de 54 años entre el más joven y el más mayor... todos los detalles sobre el nuevo Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html",
+     "vremya": "2026-12-23T11:04Z"
     }
    ]
   },
