@@ -1,34 +1,91 @@
 {
- "obnovleno": "2026-12-23T07:15Z",
+ "obnovleno": "2026-12-23T07:35Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "EFE: 0 подходящих из 0 свежих",
-  "RTVE: 0 подходящих из 28 свежих",
-  "El País: 0 подходящих из 3 свежих",
+  "EFE: 1 подходящих из 8 свежих",
+  "RTVE: 2 подходящих из 40 свежих",
+  "El País: 0 подходящих из 1 свежих",
   "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 0 подходящих из 15 свежих",
-  "Europa Press: 3 подходящих из 3 свежих",
+  "20minutos: 1 подходящих из 16 свежих",
+  "Europa Press: 6 подходящих из 6 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "El nuevo Congreso arranca la XVI Legislatura con los diputados acatando la Constitución y eligiendo a su Mesa",
-   "izdaniy": 1,
+   "tema": "¿Por qué es tan importante el reparto de la Mesa del Congreso? Llega el primer pacto de poder entre PP y Vox - RTVE.es",
+   "izdaniy": 4,
    "izdaniya": [
-    "Europa Press"
+    "20minutos",
+    "EFE",
+    "Europa Press",
+    "RTVE"
    ],
-   "pervoe": "2026-12-23T06:40Z",
-   "poslednee": "2026-12-23T06:40Z",
+   "pervoe": "2026-12-23T06:22Z",
+   "poslednee": "2026-12-23T07:33Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-nuevo-congreso-arranca-xvi-legislatura-diputados-acatando-constitucion-eligiendo-mesa-20261223074049.html"
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
+    "https://www.europapress.es/nacional/noticia-nuevo-congreso-arranca-xvi-legislatura-diputados-acatando-constitucion-eligiendo-mesa-20261223074049.html",
+    "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-constitucion-congreso-senado-negociaciones-pp-vox-20261223075950.html",
+    "https://www.20minutos.es/nacional/ultima-hora-directo-congreso-senado-constitucion-mesa-video_7076972_6.html",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPODlpVUVONTRURmVjVDRYUHZzcEZQU2U2dDEweFZFNzdVcjhDZ2VDeEZxT1Zoc2tUQzdOeEdudmM3ZDFkajZhd3B0Z0JXUWExM2dwZnBwaktCZERHQzVwVjhYUTJEekN2UVR5R2tnNmlJWTBpV2Q2YWJUZ3Z0TGZ4Tm8yN1V6SWxUbjNHUVB4a2twbEZ2dlFoZ2QxQVNPQWlwYllUa2gyWDZVbGY0WmJncWlwb3Y?oc=5",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05dVVmeWR1WTRJZ0RfWDhIRzIyWC0wSkdQMUtadTVDbXc0SlZBQjNUbUdVU1M5TTIxaHdiSFhpSTJWVElkMlZad3VKYThocnVmMzM2WTlmTEFsMDlpUFVz?oc=5"
    ],
    "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La constitución del Congreso y el Senado da inicio a la XVI legislatura - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
+     "vremya": "2026-12-23T06:22Z"
+    },
     {
      "izd": "Europa Press",
      "zagolovok": "El nuevo Congreso arranca la XVI Legislatura con los diputados acatando la Constitución y eligiendo a su Mesa",
      "ssylka": "https://www.europapress.es/nacional/noticia-nuevo-congreso-arranca-xvi-legislatura-diputados-acatando-constitucion-eligiendo-mesa-20261223074049.html",
      "vremya": "2026-12-23T06:40Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Última hora de la actualidad política, en directo: constitución del Congreso y del Senado y negociaciones PP-Vox",
+     "ssylka": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-constitucion-congreso-senado-negociaciones-pp-vox-20261223075950.html",
+     "vremya": "2026-12-23T06:59Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Última hora de Congreso y Senado, en directo | La constitución del Congreso y el Senado da inicio a la XVI legislatura",
+     "ssylka": "https://www.20minutos.es/nacional/ultima-hora-directo-congreso-senado-constitucion-mesa-video_7076972_6.html",
+     "vremya": "2026-12-23T07:07Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Constitución de las Cortes Generales, en directo hoy: el Congreso y el Senado surgidos del 29N inician su andadura - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPODlpVUVONTRURmVjVDRYUHZzcEZQU2U2dDEweFZFNzdVcjhDZ2VDeEZxT1Zoc2tUQzdOeEdudmM3ZDFkajZhd3B0Z0JXUWExM2dwZnBwaktCZERHQzVwVjhYUTJEekN2UVR5R2tnNmlJWTBpV2Q2YWJUZ3Z0TGZ4Tm8yN1V6SWxUbjNHUVB4a2twbEZ2dlFoZ2QxQVNPQWlwYllUa2gyWDZVbGY0WmJncWlwb3Y?oc=5",
+     "vremya": "2026-12-23T07:23Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "¿Por qué es tan importante el reparto de la Mesa del Congreso? Llega el primer pacto de poder entre PP y Vox - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05dVVmeWR1WTRJZ0RfWDhIRzIyWC0wSkdQMUtadTVDbXc0SlZBQjNUbUdVU1M5TTIxaHdiSFhpSTJWVElkMlZad3VKYThocnVmMzM2WTlmTEFsMDlpUFVz?oc=5",
+     "vremya": "2026-12-23T07:33Z"
+    }
+   ]
+  },
+  {
+   "tema": "El real decreto-ley sobre el IVA de RTVE entra hoy en vigor, pero deberá ser convalidado por el nuevo Congreso",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-23T07:28Z",
+   "poslednee": "2026-12-23T07:28Z",
+   "ssylki": [
+    "https://www.europapress.es/sociedad/noticia-real-decreto-ley-iva-rtve-entra-hoy-vigor-debera-ser-convalidado-nuevo-congreso-20261223082845.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El real decreto-ley sobre el IVA de RTVE entra hoy en vigor, pero deberá ser convalidado por el nuevo Congreso",
+     "ssylka": "https://www.europapress.es/sociedad/noticia-real-decreto-ley-iva-rtve-entra-hoy-vigor-debera-ser-convalidado-nuevo-congreso-20261223082845.html",
+     "vremya": "2026-12-23T07:28Z"
     }
    ]
   },
