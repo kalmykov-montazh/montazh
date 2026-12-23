@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-23T20:25Z",
+ "obnovleno": "2026-12-23T20:45Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 11 свежих",
-  "RTVE: 1 подходящих из 62 свежих",
+  "EFE: 4 подходящих из 12 свежих",
+  "RTVE: 1 подходящих из 56 свежих",
   "El País: 0 подходящих из 4 свежих",
-  "El Mundo: 2 подходящих из 4 свежих",
-  "20minutos: 3 подходящих из 14 свежих",
-  "Europa Press: 2 подходящих из 2 свежих",
+  "El Mundo: 2 подходящих из 5 свежих",
+  "20minutos: 4 подходящих из 14 свежих",
+  "Europa Press: 2 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -110,6 +110,46 @@
      "zagolovok": "Felipe VI cita a los partidos el 28 y 29 de diciembre para sondear los apoyos a Feijóo para su investidura",
      "ssylka": "https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html",
      "vremya": "2026-12-23T19:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "SpaceX dice que detectó un amplio uso «no autorizado» de Starlink por drones ucranianos - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-23T20:36Z",
+   "poslednee": "2026-12-23T20:36Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMk5iV3pUT2VYZ1hZRUR5WENIQUNicW5ZZjFNUS1tUmpUSHRGMmZMVDMwdUxfWWo5cE16dVNMek9iQ29PV1FSLTlTbVhINmpVQnV6d2s5UUtHV0JVRTY3elRCQjJMYjM0T1Q3a3BmNTFRd3I3S3loRVZMX3ByZWlCcmgzeTdVTldkbjhVQUdSQQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "SpaceX dice que detectó un amplio uso «no autorizado» de Starlink por drones ucranianos - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMk5iV3pUT2VYZ1hZRUR5WENIQUNicW5ZZjFNUS1tUmpUSHRGMmZMVDMwdUxfWWo5cE16dVNMek9iQ29PV1FSLTlTbVhINmpVQnV6d2s5UUtHV0JVRTY3elRCQjJMYjM0T1Q3a3BmNTFRd3I3S3loRVZMX3ByZWlCcmgzeTdVTldkbjhVQUdSQQ?oc=5",
+     "vremya": "2026-12-23T20:36Z"
+    }
+   ]
+  },
+  {
+   "tema": "Sonsoles Ónega y Pilar Vidal niegan su supuesta enemistad: \"No entienden que a veces discutamos\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-23T20:19Z",
+   "poslednee": "2026-12-23T20:19Z",
+   "ssylki": [
+    "https://www.20minutos.es/television/sonsoles-onega-pilar-vidal-niegan-sobre-su-supuesta-enemistad-no-entienden-que-veces-discutamos_7077356_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Sonsoles Ónega y Pilar Vidal niegan su supuesta enemistad: \"No entienden que a veces discutamos\"",
+     "ssylka": "https://www.20minutos.es/television/sonsoles-onega-pilar-vidal-niegan-sobre-su-supuesta-enemistad-no-entienden-que-veces-discutamos_7077356_0.html",
+     "vremya": "2026-12-23T20:19Z"
     }
    ]
   },
@@ -487,19 +527,12 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-23T14:30Z",
+   "pervoe": "2026-12-23T14:59Z",
    "poslednee": "2026-12-23T14:59Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tVUlaWGRGelphYmNCaksxeEoyT1RFNHJ3VGFRUER1NVVicDBkTWZicW1LajFnd2RDYk9ZeXBsbFBIT1RxVHFSd0U0eGpSci1wamtTRXRTODBqNXFSdHlLbXZlU0ZLMjdRUWxPaHd2OA?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Vox nombra a Hernández Quero como portavoz en el Congreso en sustitución de Pepa Millán - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tVUlaWGRGelphYmNCaksxeEoyT1RFNHJ3VGFRUER1NVVicDBkTWZicW1LajFnd2RDYk9ZeXBsbFBIT1RxVHFSd0U0eGpSci1wamtTRXRTODBqNXFSdHlLbXZlU0ZLMjdRUWxPaHd2OA?oc=5",
-     "vremya": "2026-12-23T14:30Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
