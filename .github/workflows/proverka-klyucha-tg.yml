@@ -1,0 +1,38 @@
+name: Проверка ключа служебного бота
+# 23.12.2026: смотрит, что ключ @kalmykov_assistant_bot на Диске и в секрете TG_BOT_TOKEN рабочий.
+# Сам ключ в журнал не выводит и никому ничего не пишет. Запуск вручную после смены ключа.
+on: {workflow_dispatch: {}}
+permissions: {contents: read}
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/rclone
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - name: Проверка
+        env:
+          SEKRET: ${{ secrets.TG_BOT_TOKEN }}
+        run: |
+          rclone copyto "montazh:Общее/Робот/telegram_ключ.txt.txt" /tmp/k.txt 2>/dev/null
+          python3 - <<'P'
+          import os, json, re, urllib.request
+          def t(imya, k):
+              k = k.lstrip('\ufeff').strip()
+              if not re.fullmatch(r'\d+:[\w-]{30,}', k):
+                  print(imya, '— НЕ ПОХОЖЕ НА КЛЮЧ, знаков', len(k)); return
+              print(f'::add-mask::{k}')
+              try:
+                  r = json.load(urllib.request.urlopen(f'https://api.telegram.org/bot{k}/getMe', timeout=20))
+                  print(imya, '— РАБОТАЕТ, бот', r['result']['username'])
+              except Exception as e:
+                  print(imya, '— НЕ РАБОТАЕТ, код', getattr(e, 'code', type(e).__name__))
+          d = open('/tmp/k.txt', encoding='utf-8-sig').read()
+          t('Диск', d); t('Секрет', os.environ['SEKRET'])
+          print('Одинаковые:', d.strip() == os.environ['SEKRET'].strip())
+          P
+          rm -f /tmp/k.txt
