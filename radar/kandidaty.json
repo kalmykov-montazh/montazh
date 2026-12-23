@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-23T17:23Z",
+ "obnovleno": "2026-12-23T17:43Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 18 свежих",
-  "RTVE: 0 подходящих из 58 свежих",
-  "El País: 4 подходящих из 10 свежих",
-  "El Mundo: 4 подходящих из 12 свежих",
-  "20minutos: 3 подходящих из 14 свежих",
-  "Europa Press: 0 подходящих из 1 свежих",
+  "EFE: 1 подходящих из 18 свежих",
+  "RTVE: 0 подходящих из 74 свежих",
+  "El País: 5 подходящих из 11 свежих",
+  "El Mundo: 4 подходящих из 11 свежих",
+  "20minutos: 4 подходящих из 22 свежих",
+  "Europa Press: 1 подходящих из 2 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
@@ -22,31 +22,19 @@
     "Europa Press",
     "RTVE"
    ],
-   "pervoe": "2026-12-23T11:26Z",
+   "pervoe": "2026-12-23T11:51Z",
    "poslednee": "2026-12-23T16:56Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
-    "https://www.europapress.es/nacional/noticia-pepa-millan-francina-armengol-rafael-simancas-jaime-olano-nuevos-vicepresidentes-congreso-20261223123350.html",
     "https://www.elmundo.es/espana/2026/12/23/6b2b8e5de4d4d8376b8b45ae.html",
     "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html",
     "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html",
     "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html",
     "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOZE41UmdpbF9MU1dtRHp1RHpiRlJkZTUzLXZraUotSFRZRjZlUmJrZnV3VWd5SGkzM0lJQmdObzVkQUVNZWhVM3lLakFOMUZNOVFXcUVYbF9WZGY1ZVNHbldZdVhpOXFwN1QxeGlxNTRaVzZLOXVzQ2dFeC0tZW5PSGhYN0tvTWNyM0dVU2dTX0d0QWs3SW5nV1B1UzVXV2NmWlY4NzN4aElRR1BzUE1TTDNIdnBPS01qaGFaVW9fYzMtcVZ1ZGRWR2l2d1VnSkpiY29JVkpXWDA4eFJ3eW5mV0t2ampwMm45RVU5Z1l3d3FtbTNLRFRkbUh3NEZrWW16clFVcXpLb0dpbmY4TC11WjF0LWNEcFVTWF9sTVhvWjRVWVJkRGZmQmFmd2pOX0dlcko3ekg5Z0JxLWFfa2lhVVBTMW9pd3h2b2M2eHk1bHNab2FOYUFrZA?oc=5",
-    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM2RieWVpbFNfV2pWenI1UVJMQURZWkRGZzBsWlZXbFc4Nkh3X0s2ZlZBVjQyd0pMSHBORFNNRVNwdkM4T0ZabE44VlhfLS1Rb0s2czlqakdqcnJoX3R5YkNBRWl4OVViTzI1dm9DaFFja2R4ZGt1bGRVeFAyd2xscnBaNWdBWDFOa05ab1ZvT1I2bUt2X3BvNnAxLWJKeWJ5VExXZTRPcFEzQmJwQXBvTkNtRko4LTFIQW1MY3pZbXJMOURFaVYwR05xSGRia2xCM2ZCLW53?oc=5"
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM2RieWVpbFNfV2pWenI1UVJMQURZWkRGZzBsWlZXbFc4Nkh3X0s2ZlZBVjQyd0pMSHBORFNNRVNwdkM4T0ZabE44VlhfLS1Rb0s2czlqakdqcnJoX3R5YkNBRWl4OVViTzI1dm9DaFFja2R4ZGt1bGRVeFAyd2xscnBaNWdBWDFOa05ab1ZvT1I2bUt2X3BvNnAxLWJKeWJ5VExXZTRPcFEzQmJwQXBvTkNtRko4LTFIQW1MY3pZbXJMOURFaVYwR05xSGRia2xCM2ZCLW53?oc=5",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM2RieWVpbFNfV2pWenI1UVJMQURZWkRGZzBsWlZXbFc4Nkh3X0s2ZlZBVjQyd0pMSHBORFNNRVNwdkM4T0ZabE44VlhfLS1Rb0s2czlqakdqcnJoX3R5YkNBRWl4OVViTzI1dm9DaFFja2R4ZGt1bGRVeFAyd2xscnBaNWdBWDFOa05ab1ZvT1I2bUt2X3BvNnAxLWJKeWJ5VExXZTRPcFEzQmJwQXBvTkNtRko4LTFIQW1MY3pZbXJMOURFaVYwR05xSGRia2xCM2ZCLW53?oc=5",
+    "https://www.europapress.es/nacional/noticia-alvarez-toledo-acepta-congreso-acatamientos-catalan-imperativo-legal-doctrina-tc-20261223133200.html"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Cayetana Álvarez de Toledo, presidenta del Congreso, Pepa Millán vicepresidencia primera y Armengol segunda - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
-     "vremya": "2026-12-23T11:26Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Pepa Millán, Francina Armengol, Rafael Simancas y Jaime de Olano, nuevos vicepresidentes del Congreso",
-     "ssylka": "https://www.europapress.es/nacional/noticia-pepa-millan-francina-armengol-rafael-simancas-jaime-olano-nuevos-vicepresidentes-congreso-20261223123350.html",
-     "vremya": "2026-12-23T11:33Z"
-    },
     {
      "izd": "El Mundo",
      "zagolovok": "Feijóo y Abascal sellan su hermandad en la Mesa del Congreso con Álvarez de Toledo presidenta y Pepa Millán de número dos",
@@ -233,37 +221,19 @@
     "El País",
     "Europa Press"
    ],
-   "pervoe": "2026-12-23T11:35Z",
+   "pervoe": "2026-12-23T12:34Z",
    "poslednee": "2026-12-23T16:27Z",
    "ssylki": [
-    "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
-    "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
-    "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
     "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
     "https://www.europapress.es/nacional/noticia-feijoo-situa-investidura-semana-11-enero-poco-antes-consejo-europeo-bruselas-20261223134524.html",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaU1Oa2tTajhZay0tOE9tdkd6MWU3bHdaZnFDNUdXQmd6Sk1kUzJ2UDBjSVNkV3RQNXV4QkxVckMxek1DbmlIa2VMWGhNcFlvcDVDYi1wVmFiSHQzRWp4MHZVbzNIcm1jaEljag?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5"
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
+    "https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html",
+    "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html",
+    "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html"
    ],
    "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Feijóo calcula que su investidura podría ser la semana del 11 de enero",
-     "ssylka": "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
-     "vremya": "2026-12-23T11:35Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Feijóo calcula que su investidura podría celebrarse la semana del 11 de enero",
-     "ssylka": "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
-     "vremya": "2026-12-23T11:35Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Feijóo calcula que su investidura podría celebrarse la semana del 11",
-     "ssylka": "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
-     "vremya": "2026-12-23T11:35Z"
-    },
     {
      "izd": "El País",
      "zagolovok": "El PP quiere que la investidura de Feijóo se celebre el 11 y el 12 de enero",
@@ -420,7 +390,61 @@
    ]
   },
   {
-   "tema": "Puente ataca a la nueva presidenta del Congreso: \"La prioridad nacional comienza con una argentina\"",
+   "tema": "Chivite afronta 2027 con buenas perspectivas y sitúa la vivienda como principal prioridad - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-23T12:26Z",
+   "poslednee": "2026-12-23T17:37Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX0ZhSGxHLXZ4dnR0VWZ2Rk9ISGxBaU5WNlhYaHc1VXN2bmRtbnN1VXhMNGFaRHFfcFZkNVR3RTI2Zlp3NGl4cUk3cnRhNWRfNUhyMlNLc0MycWprYmRvaWZsX2FEWUwycUdsWVBzd0pBTTJJczYxWlV4TWRLUDgyMWFCMEZsOFhPTTJYUXZQeTNfbHRleUMwSHhEQi0wODlNNWVFX0tBSXdVY0hmcGdIZjFwNE5JTzV4VVNGQ2dSaTJMV1JBUk9CR0dsTU1sRTZnWmpVX3Z2LUF0Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb3BsRE91TzlmR1BUeTZyekgzQ0s5Y3VmU0p5S2tiby1LMVVMM0h6TW80VlYyVUgwSkFKeDd0dE5nSHhUekQ4V0MyYzgxVjVnUzhCc2pUYnEybEZOVWNsSWh1QkdjQnZBRlBjQTd1QTdYQW5Ubi1OaTRYcXd4c2FlcTJ5aGpaTGpWcjAyX204ckdfMUpoX3FKRWtVR292WTF5bXJnUEs1M2YxSVE?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa0hrZXlUYVZVSVZSaHVoUUExSnpHNVp1ZzI0SUpyQXZPVXhrNHVvQk1heGd5MS1SbVVWeEJ0SFBWREdmeUxJZXl3aS1EdHRMVWxObXVSWTV2WWlEeGtFNWl0M2laa0s5UExSZXNJUDFLbVMyakVNa0VoVFdwY19tbUNaeDFHTHJIUFdzZHhVRUhYUjdRb2h0Ynl0ZHppOW1zbmhQVmIxdFF5d3k0LWpUZlRhaTMtWGJGZ3VTWWpCZ2g4eUk?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El nuevo Fdcan busca priorizar la vivienda y las infraestructuras sociosanitarias en los próximos 10 años - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX0ZhSGxHLXZ4dnR0VWZ2Rk9ISGxBaU5WNlhYaHc1VXN2bmRtbnN1VXhMNGFaRHFfcFZkNVR3RTI2Zlp3NGl4cUk3cnRhNWRfNUhyMlNLc0MycWprYmRvaWZsX2FEWUwycUdsWVBzd0pBTTJJczYxWlV4TWRLUDgyMWFCMEZsOFhPTTJYUXZQeTNfbHRleUMwSHhEQi0wODlNNWVFX0tBSXdVY0hmcGdIZjFwNE5JTzV4VVNGQ2dSaTJMV1JBUk9CR0dsTU1sRTZnWmpVX3Z2LUF0Zw?oc=5",
+     "vremya": "2026-12-23T12:26Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Guardiola dice que no hay propuesta para incluir la prioridad nacional en vivienda - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb3BsRE91TzlmR1BUeTZyekgzQ0s5Y3VmU0p5S2tiby1LMVVMM0h6TW80VlYyVUgwSkFKeDd0dE5nSHhUekQ4V0MyYzgxVjVnUzhCc2pUYnEybEZOVWNsSWh1QkdjQnZBRlBjQTd1QTdYQW5Ubi1OaTRYcXd4c2FlcTJ5aGpaTGpWcjAyX204ckdfMUpoX3FKRWtVR292WTF5bXJnUEs1M2YxSVE?oc=5",
+     "vremya": "2026-12-23T13:24Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Chivite afronta 2027 con buenas perspectivas y sitúa la vivienda como principal prioridad - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa0hrZXlUYVZVSVZSaHVoUUExSnpHNVp1ZzI0SUpyQXZPVXhrNHVvQk1heGd5MS1SbVVWeEJ0SFBWREdmeUxJZXl3aS1EdHRMVWxObXVSWTV2WWlEeGtFNWl0M2laa0s5UExSZXNJUDFLbVMyakVNa0VoVFdwY19tbUNaeDFHTHJIUFdzZHhVRUhYUjdRb2h0Ynl0ZHppOW1zbmhQVmIxdFF5d3k0LWpUZlRhaTMtWGJGZ3VTWWpCZ2g4eUk?oc=5",
+     "vremya": "2026-12-23T17:37Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Rey, ante su primer mensaje de Navidad con un Gobierno en funciones y otro distinto en camino",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-23T17:23Z",
+   "poslednee": "2026-12-23T17:23Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-rey-primer-mensaje-navidad-gobierno-funciones-otro-distinto-camino-20261223182308.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Rey, ante su primer mensaje de Navidad con un Gobierno en funciones y otro distinto en camino",
+     "ssylka": "https://www.europapress.es/nacional/noticia-rey-primer-mensaje-navidad-gobierno-funciones-otro-distinto-camino-20261223182308.html",
+     "vremya": "2026-12-23T17:23Z"
+    }
+   ]
+  },
+  {
+   "tema": "Puente ataca a Álvarez de Toledo tras su estreno al frente del Congreso: \"La prioridad nacional comienza con una argentina\"",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -428,12 +452,19 @@
    "pervoe": "2026-12-23T17:10Z",
    "poslednee": "2026-12-23T17:10Z",
    "ssylki": [
+    "https://www.20minutos.es/nacional/puente-ataca-alvarez-toledo-tras-su-estreno-frente-congreso-prioridad-nacional-comienza-con-una-argentina_7077321_0.html",
     "https://www.20minutos.es/nacional/puente-ataca-alvarez-toledo-tras-su-estreno-frente-congreso-prioridad-nacional-comienza-con-una-argentina_7077321_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "Puente ataca a la nueva presidenta del Congreso: \"La prioridad nacional comienza con una argentina\"",
+     "ssylka": "https://www.20minutos.es/nacional/puente-ataca-alvarez-toledo-tras-su-estreno-frente-congreso-prioridad-nacional-comienza-con-una-argentina_7077321_0.html",
+     "vremya": "2026-12-23T17:10Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Puente ataca a Álvarez de Toledo tras su estreno al frente del Congreso: \"La prioridad nacional comienza con una argentina\"",
      "ssylka": "https://www.20minutos.es/nacional/puente-ataca-alvarez-toledo-tras-su-estreno-frente-congreso-prioridad-nacional-comienza-con-una-argentina_7077321_0.html",
      "vremya": "2026-12-23T17:10Z"
     }
@@ -610,33 +641,6 @@
      "zagolovok": "Cuánto cobrarán los diputados por formar parte de la Mesa del Congreso: el 'extra' para la presidenta, vicepresidentes y secretarios",
      "ssylka": "https://www.20minutos.es/nacional/sobresueldos-diputados-formar-parte-mesa-congreso_7077236_0.html",
      "vremya": "2026-12-23T13:33Z"
-    }
-   ]
-  },
-  {
-   "tema": "Guardiola dice que no hay propuesta para incluir la prioridad nacional en vivienda - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-23T12:26Z",
-   "poslednee": "2026-12-23T13:24Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX0ZhSGxHLXZ4dnR0VWZ2Rk9ISGxBaU5WNlhYaHc1VXN2bmRtbnN1VXhMNGFaRHFfcFZkNVR3RTI2Zlp3NGl4cUk3cnRhNWRfNUhyMlNLc0MycWprYmRvaWZsX2FEWUwycUdsWVBzd0pBTTJJczYxWlV4TWRLUDgyMWFCMEZsOFhPTTJYUXZQeTNfbHRleUMwSHhEQi0wODlNNWVFX0tBSXdVY0hmcGdIZjFwNE5JTzV4VVNGQ2dSaTJMV1JBUk9CR0dsTU1sRTZnWmpVX3Z2LUF0Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb3BsRE91TzlmR1BUeTZyekgzQ0s5Y3VmU0p5S2tiby1LMVVMM0h6TW80VlYyVUgwSkFKeDd0dE5nSHhUekQ4V0MyYzgxVjVnUzhCc2pUYnEybEZOVWNsSWh1QkdjQnZBRlBjQTd1QTdYQW5Ubi1OaTRYcXd4c2FlcTJ5aGpaTGpWcjAyX204ckdfMUpoX3FKRWtVR292WTF5bXJnUEs1M2YxSVE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El nuevo Fdcan busca priorizar la vivienda y las infraestructuras sociosanitarias en los próximos 10 años - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX0ZhSGxHLXZ4dnR0VWZ2Rk9ISGxBaU5WNlhYaHc1VXN2bmRtbnN1VXhMNGFaRHFfcFZkNVR3RTI2Zlp3NGl4cUk3cnRhNWRfNUhyMlNLc0MycWprYmRvaWZsX2FEWUwycUdsWVBzd0pBTTJJczYxWlV4TWRLUDgyMWFCMEZsOFhPTTJYUXZQeTNfbHRleUMwSHhEQi0wODlNNWVFX0tBSXdVY0hmcGdIZjFwNE5JTzV4VVNGQ2dSaTJMV1JBUk9CR0dsTU1sRTZnWmpVX3Z2LUF0Zw?oc=5",
-     "vremya": "2026-12-23T12:26Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Guardiola dice que no hay propuesta para incluir la prioridad nacional en vivienda - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb3BsRE91TzlmR1BUeTZyekgzQ0s5Y3VmU0p5S2tiby1LMVVMM0h6TW80VlYyVUgwSkFKeDd0dE5nSHhUekQ4V0MyYzgxVjVnUzhCc2pUYnEybEZOVWNsSWh1QkdjQnZBRlBjQTd1QTdYQW5Ubi1OaTRYcXd4c2FlcTJ5aGpaTGpWcjAyX204ckdfMUpoX3FKRWtVR292WTF5bXJnUEs1M2YxSVE?oc=5",
-     "vremya": "2026-12-23T13:24Z"
     }
    ]
   },
@@ -824,26 +828,6 @@
      "zagolovok": "La Gala 'Inocente 2026' ayudará a los niños con discapacidad y a sus familias - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2M5aHNneHE4T0JIaTZ4Y244WGlUTXJTR3F3Zm5MR1BnQlN5UzA5azZoOGxoVHh0bS1lSGlZUkQ3OUVqd040a3ZIZjdrSGdtZlZsU0JhZUJYemNzY3dJYnZmVXZENnEyRDRHSWJGUDUwb3p0a0J0NmRTVXhSekZzcnA2cFVublN6SU1PNExEaHN0dXhFQllsT3VYNWJRMm9SZkc3TG5uWHkzNlVQSy14Sg?oc=5",
      "vremya": "2026-12-23T11:52Z"
-    }
-   ]
-  },
-  {
-   "tema": "Solo el 3,2% de los trabajadores secundaron la huelga general del 11N: Euskadi fue la comunidad con más respaldo - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-23T11:37Z",
-   "poslednee": "2026-12-23T11:37Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWm1sSmllbWJiQW16VUtxZkY5UllubDBHRlZsVTl5cTV0YkdMa2t3NlBQR1pVY3VlYkUzNVd5UEZlNUJLWEduMjRUWDgtYWVsVldON1lmcFJ2YTk1a0p1WU9KVzc1SEVCdWlSNlp3UGstdkNtRkRKNXJJVnp6UXdMXzNXNElFMEpoY1pKZTNiTzRCTVpGNmFadWRLYjdFQnhyRjBSeg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Solo el 3,2% de los trabajadores secundaron la huelga general del 11N: Euskadi fue la comunidad con más respaldo - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWm1sSmllbWJiQW16VUtxZkY5UllubDBHRlZsVTl5cTV0YkdMa2t3NlBQR1pVY3VlYkUzNVd5UEZlNUJLWEduMjRUWDgtYWVsVldON1lmcFJ2YTk1a0p1WU9KVzc1SEVCdWlSNlp3UGstdkNtRkRKNXJJVnp6UXdMXzNXNElFMEpoY1pKZTNiTzRCTVpGNmFadWRLYjdFQnhyRjBSeg?oc=5",
-     "vremya": "2026-12-23T11:37Z"
     }
    ]
   }
