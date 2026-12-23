@@ -1,30 +1,28 @@
 {
- "obnovleno": "2026-12-23T20:45Z",
+ "obnovleno": "2026-12-23T21:05Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 4 подходящих из 12 свежих",
-  "RTVE: 1 подходящих из 56 свежих",
+  "RTVE: 1 подходящих из 42 свежих",
   "El País: 0 подходящих из 4 свежих",
   "El Mundo: 2 подходящих из 5 свежих",
-  "20minutos: 4 подходящих из 14 свежих",
+  "20minutos: 3 подходящих из 10 свежих",
   "Europa Press: 2 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
    "tema": "Álvarez de Toledo arranca sus reformas \"vigorosas\" en el Congreso y plantea reducir a la mitad la asignación económica a los grupos",
-   "izdaniy": 5,
+   "izdaniy": 4,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El Mundo",
-    "El País",
     "Expansión"
    ],
-   "pervoe": "2026-12-23T14:58Z",
+   "pervoe": "2026-12-23T15:30Z",
    "poslednee": "2026-12-23T16:11Z",
    "ssylki": [
-    "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
     "https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html",
     "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html",
@@ -32,12 +30,6 @@
     "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html"
    ],
    "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Álvarez de Toledo se estrena como presidenta del Congreso anunciando una reforma para “regenerar” la Cámara baja",
-     "ssylka": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html",
-     "vremya": "2026-12-23T14:58Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso - EFE - Agencia de noticias",
@@ -84,6 +76,7 @@
     "https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html",
     "https://www.20minutos.es/nacional/rey-abrira-proximo-lunes-ronda-consultas-para-investidura-recibira-feijoo-martes-29-diciembre_7077383_0.html",
     "https://www.20minutos.es/nacional/rey-abrira-proximo-lunes-ronda-consultas-para-investidura-recibira-feijoo-martes-29-diciembre_7077383_0.html",
+    "https://www.20minutos.es/nacional/rey-abrira-proximo-lunes-ronda-consultas-para-investidura-recibira-feijoo-martes-29-diciembre_7077383_0.html",
     "https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html"
    ],
    "zametki": [
@@ -102,6 +95,12 @@
     {
      "izd": "20minutos",
      "zagolovok": "El Rey abrirá el próximo lunes la ronda de consultas para la investidura y recibirá a Feijóo el martes 29 de diciembre",
+     "ssylka": "https://www.20minutos.es/nacional/rey-abrira-proximo-lunes-ronda-consultas-para-investidura-recibira-feijoo-martes-29-diciembre_7077383_0.html",
+     "vremya": "2026-12-23T19:16Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Rey abrirá el lunes la ronda de consultas para la investidura con la ausencia de ERC, Bildu, Junts, BNG y Adelante Andalucía",
      "ssylka": "https://www.20minutos.es/nacional/rey-abrira-proximo-lunes-ronda-consultas-para-investidura-recibira-feijoo-martes-29-diciembre_7077383_0.html",
      "vremya": "2026-12-23T19:16Z"
     },
@@ -518,46 +517,6 @@
      "zagolovok": "El índice favorito de la Fed para seguir la inflación sube al 3,8% en noviembre",
      "ssylka": "https://www.expansion.com/economia/2026/12/23/indice-favorito-fed-seguir-inflacion-sube-3-8-noviembre.html",
      "vremya": "2026-12-23T15:16Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-23T14:59Z",
-   "poslednee": "2026-12-23T14:59Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5",
-     "vremya": "2026-12-23T14:59Z"
-    }
-   ]
-  },
-  {
-   "tema": "El pleno de Barcelona pide la dimisión de Xavier Marcé por la residencia literaria ‘Narrar Barcelona’",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-23T14:48Z",
-   "poslednee": "2026-12-23T14:48Z",
-   "ssylki": [
-    "https://elpais.com/espana/catalunya/2026-12-23/el-pleno-de-barcelona-pide-la-dimision-de-xavier-marce-por-la-residencia-literaria-narrar-barcelona.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El pleno de Barcelona pide la dimisión de Xavier Marcé por la residencia literaria ‘Narrar Barcelona’",
-     "ssylka": "https://elpais.com/espana/catalunya/2026-12-23/el-pleno-de-barcelona-pide-la-dimision-de-xavier-marce-por-la-residencia-literaria-narrar-barcelona.html",
-     "vremya": "2026-12-23T14:48Z"
     }
    ]
   }
