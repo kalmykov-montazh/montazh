@@ -8,7 +8,7 @@ title=('Въезжаете в квартиру?', 'сначала сделайт
 title_end=(0, '=причём')
 cards=[((0, 'Хозяин'), 2.6, 'photo', '/home/claude/nz/foto/vyezd.jpg'), ((0, 'трещины'), 2.6, 'photo', '/home/claude/nz/foto/carapiny.jpg'), ((0, 'дефекты'), 2.4, 'photo', '/home/claude/nz/foto/vyezd.jpg'), ((0, 'сантехнику'), (0, 'холодильник'), 'png', '/home/claude/nz/karty/l07_l.png'), ((0, 'холодильник'), 2.4, 'photo', '/home/claude/nz/foto/tehnika.jpg'), ((0, 'описью'), 2.6, 'photo', '/home/claude/nz/foto/dogovor.jpg'), ((0, 'подписываются'), 2.8, 'png', '/home/claude/nz/karty/l07_c.png'), ((0, 'отправить'), 2.4, 'photo', '/home/claude/nz/foto/tehnika.jpg'), ((0, 'комплект'), 2.4, 'photo', '/home/claude/nz/foto/klyuchi.jpg'), ((0, 'спорить'), 2.4, 'photo', '/home/claude/nz/foto/carapiny.jpg')]
 nosub=()
-key={'договору', 'дату', 'сторон', 'whatsapp', 'сантехнику', 'холодильник', 'спорить', 'описью', 'защита', 'зафиксировано', 'стены', 'подписываются', 'ущерб', 'комнаты', 'фотографии'}
+key={'описью', 'зафиксировано', 'ущерб', 'подписываются', 'whatsapp', 'сантехнику', 'холодильник', 'защита', 'договору', 'стены', 'фотографии', 'комнаты', 'спорить', 'дату', 'сторон'}
 plate=((0, 'стороны'), 'transfer', 3.2)
 end_snd='/home/claude/w/e/19.mp4'
 end_seg=(0.93, 4.9)

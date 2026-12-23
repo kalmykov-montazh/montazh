@@ -7,6 +7,7 @@ T={}
 for bl in open('/home/claude/w/g23/teksty.txt').read().split('@')[1:]:
     h,t=bl.split('\n',1); n,a,b=h.split(); T[n]=(float(a),float(b),t.strip())
 WAV={}
+KON={'p38':723.45,'k02':124.33,'k09':617.79,'k10':659.59,'p60':963.06,'p30':609.85,'l19':2056.22}   # хвосты последних слов до тишины
 def wav(k):
     if k not in WAV:
         f=f'/home/claude/r/L_{k}_mix.wav'; f=f if os.path.exists(f) else f'/home/claude/r/L_{k}.wav'
@@ -34,6 +35,7 @@ if __name__=='__main__':
     a,b,t=T[n]; old=runpy.run_path(P+f'konfigi_22.12/{n}.py',init_globals={'D':''}); S=slova(n); k=re.search(r'L_(\w+)_mix',old['snd']).group(1)
     last=[q for q in S if q[1]<b][-1]; bo=old['parts']; ob=max(p['b'] for p in bo)
     if abs(b-ob)>.05: b=tiho(k,max(last[2]+.12,b-.15),.35)
+    b=KON.get(n,b)
     if n=='p59': a=tiho(k,1181.75,.3)
     vy=[]; 
     for u,v,_ in CUT.get(n,()): vy+=[(u,v)] if v else []
@@ -43,7 +45,8 @@ if __name__=='__main__':
        'title':old['title'],'title_end':(0,'~'),'cards':cards,'nosub':(),'key':old['key'],'plate':((0,pw),old['plate'][1],pd)}
     for q in ('end_snd','end_seg','end_txt','end_bg','cover','blur','brk','shift','sub_y','okno'):
         if q in old: c[q]=old[q]
-    c['kart_ok']=1
+    c['kart_ok']=1; pl={'p30':'yuristy','p57':'yuristy','p38':'yuristy','k07':'polet'}.get(n)   # плашка в конце = то, что звучит
+    if pl: c['end_pl']=pl
     # время слов в ролике
     ws=t.split(); X=[N(q) for q in ws]; Y=[N(q[0]) for q in S]; tm={}
     I=[i for i,q in enumerate(S) if a-.25<(q[1]+q[2])/2<b+.25 and not any(u<(q[1]+q[2])/2<v for u,v in vy)]
