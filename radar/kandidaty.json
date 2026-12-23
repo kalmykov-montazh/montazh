@@ -1,34 +1,37 @@
 {
- "obnovleno": "2026-12-23T08:36Z",
+ "obnovleno": "2026-12-23T08:56Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 1 подходящих из 13 свежих",
-  "RTVE: 2 подходящих из 76 свежих",
-  "El País: 0 подходящих из 6 свежих",
-  "El Mundo: 1 подходящих из 4 свежих",
-  "20minutos: 3 подходящих из 8 свежих",
+  "RTVE: 2 подходящих из 42 свежих",
+  "El País: 2 подходящих из 9 свежих",
+  "El Mundo: 1 подходящих из 5 свежих",
+  "20minutos: 3 подходящих из 9 свежих",
   "Europa Press: 3 подходящих из 6 свежих",
   "Expansión: 1 подходящих из 3 свежих"
  ],
  "temy": [
   {
-   "tema": "¿Por qué es tan importante el reparto de la Mesa del Congreso? Llega el primer pacto de poder entre PP y Vox - RTVE.es",
-   "izdaniy": 4,
+   "tema": "Última hora de la actualidad política, en directo | El Congreso y el Senado inauguran la nueva legislatura",
+   "izdaniy": 5,
    "izdaniya": [
     "20minutos",
     "EFE",
+    "El País",
     "Europa Press",
     "RTVE"
    ],
    "pervoe": "2026-12-23T06:22Z",
-   "poslednee": "2026-12-23T07:33Z",
+   "poslednee": "2026-12-23T08:52Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
     "https://www.europapress.es/nacional/noticia-nuevo-congreso-arranca-xvi-legislatura-diputados-acatando-constitucion-eligiendo-mesa-20261223074049.html",
     "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-constitucion-congreso-senado-negociaciones-pp-vox-20261223075950.html",
     "https://www.20minutos.es/nacional/ultima-hora-directo-congreso-senado-constitucion-mesa-video_7076972_6.html",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPODlpVUVONTRURmVjVDRYUHZzcEZQU2U2dDEweFZFNzdVcjhDZ2VDeEZxT1Zoc2tUQzdOeEdudmM3ZDFkajZhd3B0Z0JXUWExM2dwZnBwaktCZERHQzVwVjhYUTJEekN2UVR5R2tnNmlJWTBpV2Q2YWJUZ3Z0TGZ4Tm8yN1V6SWxUbjNHUVB4a2twbEZ2dlFoZ2QxQVNPQWlwYllUa2gyWDZVbGY0WmJncWlwb3Y?oc=5",
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05dVVmeWR1WTRJZ0RfWDhIRzIyWC0wSkdQMUtadTVDbXc0SlZBQjNUbUdVU1M5TTIxaHdiSFhpSTJWVElkMlZad3VKYThocnVmMzM2WTlmTEFsMDlpUFVz?oc=5"
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05dVVmeWR1WTRJZ0RfWDhIRzIyWC0wSkdQMUtadTVDbXc0SlZBQjNUbUdVU1M5TTIxaHdiSFhpSTJWVElkMlZad3VKYThocnVmMzM2WTlmTEFsMDlpUFVz?oc=5",
+    "https://elpais.com/espana/2026-12-23/la-constitucion-del-congreso-y-el-senado-programa-en-directo.html",
+    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html"
    ],
    "zametki": [
     {
@@ -66,6 +69,38 @@
      "zagolovok": "¿Por qué es tan importante el reparto de la Mesa del Congreso? Llega el primer pacto de poder entre PP y Vox - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05dVVmeWR1WTRJZ0RfWDhIRzIyWC0wSkdQMUtadTVDbXc0SlZBQjNUbUdVU1M5TTIxaHdiSFhpSTJWVElkMlZad3VKYThocnVmMzM2WTlmTEFsMDlpUFVz?oc=5",
      "vremya": "2026-12-23T07:33Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "La constitución del Congreso y el Senado | Programa en directo",
+     "ssylka": "https://elpais.com/espana/2026-12-23/la-constitucion-del-congreso-y-el-senado-programa-en-directo.html",
+     "vremya": "2026-12-23T07:44Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | El Congreso y el Senado inauguran la nueva legislatura",
+     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-23T08:52Z"
+    }
+   ]
+  },
+  {
+   "tema": "¿Quiénes son los 350 diputados del nuevo Congreso? Consulta el buscador por provincias y partidos",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-23T08:37Z",
+   "poslednee": "2026-12-23T08:37Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-quienes-son-350-diputados-nuevo-congreso-consulta-buscador-provincias-partidos-20261223093704.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "¿Quiénes son los 350 diputados del nuevo Congreso? Consulta el buscador por provincias y partidos",
+     "ssylka": "https://www.europapress.es/nacional/noticia-quienes-son-350-diputados-nuevo-congreso-consulta-buscador-provincias-partidos-20261223093704.html",
+     "vremya": "2026-12-23T08:37Z"
     }
    ]
   },
