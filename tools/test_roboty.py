@@ -27,6 +27,12 @@ for fn in ast.parse(src).body:
         exec(compile(ast.Module([fn], []), 'novosti_robot', 'exec'), ns)
 if ns['bez_meta'](ns['tizer_v_stroku'](SH.format('\nВторая строка.'))).split('\n')[0] != 'Заголовок поста':
     bad.append('робот-автор: анонс в 2 строки становится заголовком')
+# 23.12.2026: «ссылка в первом комментарии» — только для Facebook, на сайт и в канал не попадает
+import novosti_build as nb  # noqa: E402
+FCP = [['Первый абзац.'], ['Такие новости про деньги коротко и каждый день — в нашем канале «Испания: экономика и цены», ссылка в первом комментарии'],
+       ['Скидка 20%. Ссылка — в первом комментарии.'], ['Последняя мысль']]
+if nb.bez_fc(FCP) != [['Первый абзац.'], ['Скидка 20%.'], ['Последняя мысль']]:
+    bad.append(f'фраза про первый комментарий доходит до сайта и канала: {nb.bez_fc(FCP)}')
 files = [x for x in subprocess.check_output(['git', '-c', 'core.quotepath=off', 'ls-files'], cwd=ROOT, text=True).split('\n') if x]
 KEY = re.compile(r'\b\d{8,10}:AA[\w-]{30,}|sk-ant-[\w-]{20}|sk_live_\w{10}|gh[pousr]_\w{30}|github_pat_\w{30}|AIza[\w-]{33}|whsec_\w{16}|GOCSPX-[\w-]{10}|-----BEGIN [A-Z ]*PRIVATE KEY')
 for x in files:

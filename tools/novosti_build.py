@@ -42,6 +42,24 @@ def clean_title(s):
     s = re.sub(r'^[^\w«"]+', '', s.strip())   # эмодзи и мигалка в начале
     return s.rstrip('.').strip()
 
+# 23.12.2026: «ссылка в первом комментарии» — это про Facebook. На сайте и в Telegram-канале (он берёт тексты отсюда же)
+# такого комментария нет, 11 новостей так и вышли. Рекламный абзац канала экономики убираем целиком, у остальных — только эту фразу.
+_FC = r'(?:перв(?:ом|ый)|перш(?:ому|ий))\s+ком+ентар\w*'
+def bez_fc(paras):
+    out = []
+    for p in paras:
+        ls = []
+        for l in p:
+            if not re.search(_FC, l, re.I): ls.append(l); continue
+            if re.match(r'\s*(?:Такие новости про деньги|Такі новини про гроші)', l): continue
+            l = ' '.join(x for x in re.split(r'(?<=[.!?…])\s+', l) if not re.search(_FC, x, re.I)
+                         or (re.sub(r'\s*[,;—-]\s*(?:а\s+)?(?:ссылк|посилан|она\b|вона\b|он\b)[^,;.!?]*' + _FC, '', x, flags=re.I) != x and not re.match(r'\s*(?:ссылк|посилан)', x, re.I))
+                         )
+            l = re.sub(r'\s*[,;—-]\s*(?:а\s+)?(?:ссылк|посилан|она\b|вона\b|он\b)[^,;.!?]*' + _FC, '', l, flags=re.I).strip()
+            if l: ls.append(l)
+        if ls: out.append(ls)
+    return out
+
 def parse(text):
     lines = text.replace('\r\n', '\n').replace('﻿', '').split('\n')
     meta, i = {}, 0
@@ -407,6 +425,9 @@ def main(src_dir, removed_list, extra_dir=None):
         if k in removed and age < datetime.timedelta(days=3):
             (NEWS / f"{it['slug']}.html").unlink(missing_ok=True); del data[k]; changed = True
             print('убрана', k)
+    for it in data.values():
+        np = bez_fc(it.get('paras') or [])
+        if np and np != it['paras']: it['paras'] = np; changed = True; print('убрал «первый комментарий»', it['slug'])
     used = {it['slug'] for it in data.values()}
     for f in sorted(Path(src_dir).glob('*.txt')):
         k = key_of(f.name)
@@ -422,6 +443,7 @@ def main(src_dir, removed_list, extra_dir=None):
             if (pub.month, pub.day) != (mm, dd): pub = datetime.datetime(y, mm, dd, 12, 0, tzinfo=TZ)
         if now - pub > datetime.timedelta(days=10): continue   # старьё не тащим
         meta, head, paras = parse(f.read_text(encoding='utf-8', errors='replace'))
+        paras = bez_fc(paras)
         if not head or not paras: continue
         title = clean_title(head)
         first = ' '.join(paras[0])
