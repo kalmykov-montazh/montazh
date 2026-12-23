@@ -106,6 +106,16 @@ def _load_tags():
         return {}
 
 
+# 23.12.2026, Евгений: фото роскона было в архиве, но робот его не взял (теги «праздник» и «рождество» под запретом).
+# Предмет из заголовка поста прямо стоит в тегах фото — берём такое фото первым
+OBSHIE = {'люди', 'день', 'ночь', 'вечер', 'работа', 'вода', 'вход', 'скидка', 'скидки', 'природа', 'традиции', 'супермаркет', 'запрет', 'аренда'}
+
+
+def _tochno(tegi, title):
+    slova = re.findall(r'\w+', title.lower().replace('ё', 'е'))
+    return {x for x in tegi - BAN - NICE - ONLY_OWN - OBSHIE if len(x) >= 5 and any(w.startswith(x.lower().replace('ё', 'е')) for w in slova)}
+
+
 def _wanted(meta, title, paras):
     if meta.get('фото-тема'):
         return {t.strip() for t in re.split(r'[,;]', meta['фото-тема']) if t.strip()}, 'по @фото-тема'
@@ -138,6 +148,10 @@ def pick_photo(listing, used, meta=None, title='', paras=()):
     scored = []
     for n in names:
         t = set(tags.get(n.split('/')[-1], []))
+        tochno = _tochno(t, title)
+        if tochno and not t & (BAN - {'еда', 'праздник', 'рождество', 'традиции'}):
+            scored.append((20, n, t))
+            continue
         if not t or t & ban:
             continue                      # без разметки и «запрещённые» не берём никогда
         foreign = (t & ONLY_OWN) - wanted

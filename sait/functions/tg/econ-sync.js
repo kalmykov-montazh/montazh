@@ -39,16 +39,16 @@ const postHtml = (it, pic, ad) => (pic ? `<img src="${pic}"/>` : '') + `<h2>${it
 const footEk = ad => channelFoot(ad, 'ek', [['Новости', NEWS_FROM_EK], ['Экономика', 'https://t.me/ispaniya_ekonomika'], ['Сайт', SITE]]);
 // Служебная строка «@…» в заголовке или тексте — пост сломан, не выпускаем
 const broken = it => [it.title, ...(it.paras || [])].some(x => /^\s*@[\p{L}_-]+\s*:/u.test(x || ''));
-// 23.12.2026, «да» Евгения: у трёх постов заголовком стала вторая строка тизера. Правим на месте, один раз: /tg/econ-sync?check=fix2312
+// 23.12.2026 (2), Евгений: к роскону его фото роскона из Mercadona (пост 67 и анонс 170). До этого: у трёх постов заголовком стала вторая строка тизера. Правим на месте, один раз: /tg/econ-sync?check=roskon2
 async function fix2312(env, data) {
   const res = {}, last = String(await env.BOT_KV.get('eadlast') || '').split(',');
-  const jobs = [['20261223-iz-22-proverennyh-horoshuyu-otsenku-poluchili-5', 1], ['20261223-samyy-dorogoy-chas-s-18-do-19', 0], ['20261210-dnem-s-14-do-15-chasov-tsena-nizkaya-a-s-18-do-22-chasov-po', 2]];
+  const jobs = [['20261223-iz-22-proverennyh-horoshuyu-otsenku-poluchili-5', 1]];
   const edit = async (key, chat_id, mid, html) => {
-    if (await env.BOT_KV.get('fix2312:' + key)) { res[key] = 'уже'; return; }
+    if (await env.BOT_KV.get('roskon2:' + key)) { res[key] = 'уже'; return; }
     if (!mid) { res[key] = 'нет номера поста'; return; }
     const r = await tg(env, 'editMessageText', { chat_id, message_id: Number(mid), rich_message: { html } });
     res[key] = r.ok ? 'ok ' + mid : r.description;
-    if (r.ok) await env.BOT_KV.put('fix2312:' + key, '1', { expirationTtl: 30 * 86400 });
+    if (r.ok) await env.BOT_KV.put('roskon2:' + key, '1', { expirationTtl: 30 * 86400 });
   };
   for (const [slug, n] of jobs) {
     const it = data.find(x => x.slug === slug);
@@ -69,7 +69,7 @@ export async function onRequestGet({ env, request }) {
   if (!env.TG_TOKEN || !env.BOT_KV) return new Response('нет настроек', { status: 200 });
   const now = Date.now();
   const data = await (await fetch(RAW + 'ekonomika/_data.json?t=' + now, { cf: { cacheTtl: 0 } })).json().catch(() => []);
-  if (new URL(request.url).searchParams.get('check') === 'fix2312') return fix2312(env, data);
+  if (new URL(request.url).searchParams.get('check') === 'roskon2') return fix2312(env, data);
   const day = new Date(now + 3600e3).toISOString().slice(0, 10); // день по Испании (зима)
   let done = parseInt(await env.BOT_KV.get('eday:' + day) || '0', 10);
   const lastAt = parseInt(await env.BOT_KV.get('elast') || '0', 10);
