@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-23T09:57Z",
+ "obnovleno": "2026-12-23T10:17Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 13 свежих",
+  "EFE: 0 подходящих из 13 свежих",
   "RTVE: 1 подходящих из 99 свежих",
   "El País: 1 подходящих из 14 свежих",
-  "El Mundo: 3 подходящих из 8 свежих",
+  "El Mundo: 4 подходящих из 11 свежих",
   "20minutos: 2 подходящих из 15 свежих",
-  "Europa Press: 12 подходящих из 16 свежих",
-  "Expansión: 1 подходящих из 2 свежих"
+  "Europa Press: 12 подходящих из 17 свежих",
+  "Expansión: 2 подходящих из 2 свежих"
  ],
  "temy": [
   {
@@ -123,6 +123,46 @@
      "zagolovok": "Montero cuestiona que Álvarez de Toledo presida el Congreso por su posición sobre la pluralidad territorial",
      "ssylka": "https://www.europapress.es/nacional/noticia-montero-cuestiona-alvarez-toledo-presida-congreso-posicion-pluralidad-territorial-20261223095329.html",
      "vremya": "2026-12-23T08:53Z"
+    }
+   ]
+  },
+  {
+   "tema": "Alertan de que la mayoría de roscones de supermercado son ultraprocesados pese a que su precio ha subido  un 6,4% de media",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-23T09:54Z",
+   "poslednee": "2026-12-23T09:54Z",
+   "ssylki": [
+    "https://www.elmundo.es/economia/2026/12/23/6b2b9a38fc6c83d3668b4598.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Alertan de que la mayoría de roscones de supermercado son ultraprocesados pese a que su precio ha subido  un 6,4% de media",
+     "ssylka": "https://www.elmundo.es/economia/2026/12/23/6b2b9a38fc6c83d3668b4598.html",
+     "vremya": "2026-12-23T09:54Z"
+    }
+   ]
+  },
+  {
+   "tema": "Sólo el 3,2% de los trabajadores secundó la huelga general del 11-N, según datos oficiales",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Expansión"
+   ],
+   "pervoe": "2026-12-23T09:53Z",
+   "poslednee": "2026-12-23T09:53Z",
+   "ssylki": [
+    "https://www.expansion.com/economia/2026/12/23/3-2-trabajadores-secundo-huelga-general-11-n-datos-oficiales.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Expansión",
+     "zagolovok": "Sólo el 3,2% de los trabajadores secundó la huelga general del 11-N, según datos oficiales",
+     "ssylka": "https://www.expansion.com/economia/2026/12/23/3-2-trabajadores-secundo-huelga-general-11-n-datos-oficiales.html",
+     "vremya": "2026-12-23T09:53Z"
     }
    ]
   },
