@@ -13,7 +13,7 @@ sd(){ # номер | полная папка | папка в старых вер
  a=$(rclone lsjson "$B/работа/Перемонтаж готовые/$1/final.mp4" | grep -o '"Size":[0-9]*'); [ -z "$a" ] && { echo "СДАЧА $1 НЕТ НОВОГО"; return; }
  b=$(rclone lsjson "$D/$O" | grep -o '"Size":[0-9]*'); [ "$a" = "$b" ] && { echo "СДАЧА $1 УЖЕ НОВЫЙ $a"; return; }
  rclone copyto "$B/работа/Перемонтаж готовые/$1/final.mp4" n.mp4 || { echo "СДАЧА $1 НЕ СКАЧАЛСЯ"; return; }
- rclone moveto "$D/$O" "$S/$3/до 23.12 $O" || { echo "СДАЧА $1 СТАРЫЙ НЕ ПЕРЕНЁССЯ"; return; }
+ rclone moveto "$D/$O" "$S/$3/ночь 23.12 без глушителя вдохов $O" || { echo "СДАЧА $1 СТАРЫЙ НЕ ПЕРЕНЁССЯ"; return; }
  rclone copyto n.mp4 "$D/$O"; b=$(rclone lsjson "$D/$O" | grep -o '"Size":[0-9]*'); [ "$a" = "$b" ] && echo "СДАЧА $1 ОК $a | $O | обложка $(rclone lsf "$D" | grep -c облож)" || echo "СДАЧА $1 РАЗМЕР НЕ СОШЁЛСЯ $a $b"; }''']
     for n in ' '.join(sys.argv[1:]).split():
         if n in P: c.append(f'sd {n} "$B/На проверке/Срочно 22.12/"{q(P[n])} {q("Срочно 22.12/"+P[n])}')
