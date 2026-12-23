@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-23T11:39Z",
+ "obnovleno": "2026-12-23T11:59Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 20 свежих",
-  "RTVE: 3 подходящих из 78 свежих",
-  "El País: 3 подходящих из 23 свежих",
-  "El Mundo: 5 подходящих из 17 свежих",
-  "20minutos: 12 подходящих из 39 свежих",
+  "EFE: 1 подходящих из 24 свежих",
+  "RTVE: 5 подходящих из 57 свежих",
+  "El País: 3 подходящих из 19 свежих",
+  "El Mundo: 7 подходящих из 19 свежих",
+  "20minutos: 11 подходящих из 31 свежих",
   "Europa Press: 2 подходящих из 3 свежих",
-  "Expansión: 1 подходящих из 3 свежих"
+  "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
   {
@@ -97,6 +97,56 @@
    ]
   },
   {
+   "tema": "Vox sorprende con la vicepresidencia del Congreso para Pepa Millán: abre un hueco en la portavocía y cae de las quinielas para ministerios",
+   "izdaniy": 3,
+   "izdaniya": [
+    "20minutos",
+    "El Mundo",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-23T10:55Z",
+   "poslednee": "2026-12-23T11:55Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-vox-coloca-pepa-millan-portavoz-congreso-vicepresidencia-camara-20261223115534.html",
+    "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
+    "https://www.europapress.es/nacional/noticia-pepa-millan-francina-armengol-rafael-simancas-jaime-olano-nuevos-vicepresidentes-congreso-20261223123350.html",
+    "https://www.elmundo.es/espana/2026/12/23/6b2b8e5de4d4d8376b8b45ae.html",
+    "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Vox coloca a Pepa Millán, su portavoz en el Congreso, en una Vicepresidencia de la Cámara",
+     "ssylka": "https://www.europapress.es/nacional/noticia-vox-coloca-pepa-millan-portavoz-congreso-vicepresidencia-camara-20261223115534.html",
+     "vremya": "2026-12-23T10:55Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Cayetana Álvarez de Toledo es proclamada presidenta del Congreso y el PP cede a Pepa Millán, de Vox, la vicepresidencia primera",
+     "ssylka": "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
+     "vremya": "2026-12-23T11:21Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Pepa Millán, Francina Armengol, Rafael Simancas y Jaime de Olano, nuevos vicepresidentes del Congreso",
+     "ssylka": "https://www.europapress.es/nacional/noticia-pepa-millan-francina-armengol-rafael-simancas-jaime-olano-nuevos-vicepresidentes-congreso-20261223123350.html",
+     "vremya": "2026-12-23T11:33Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Feijóo y Abascal sellan su hermandad en la Mesa del Congreso con Álvarez de Toledo presidenta y Pepa Millán de número dos",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b8e5de4d4d8376b8b45ae.html",
+     "vremya": "2026-12-23T11:51Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Vox sorprende con la vicepresidencia del Congreso para Pepa Millán: abre un hueco en la portavocía y cae de las quinielas para ministerios",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html",
+     "vremya": "2026-12-23T11:55Z"
+    }
+   ]
+  },
+  {
    "tema": "Álvarez de Toledo, presidenta de un Congreso que tendrá mujeres como vicepresidentas primera y segunda: Millán y Armengol",
    "izdaniy": 3,
    "izdaniya": [
@@ -161,6 +211,34 @@
    ]
   },
   {
+   "tema": "Solo el 3,2% de los trabajadores secundaron la huelga general del 11N: Euskadi fue la comunidad con más respaldo - RTVE.es",
+   "izdaniy": 2,
+   "izdaniya": [
+    "Expansión",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-23T09:53Z",
+   "poslednee": "2026-12-23T11:37Z",
+   "ssylki": [
+    "https://www.expansion.com/economia/2026/12/23/3-2-trabajadores-secundo-huelga-general-11-n-datos-oficiales.html",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWm1sSmllbWJiQW16VUtxZkY5UllubDBHRlZsVTl5cTV0YkdMa2t3NlBQR1pVY3VlYkUzNVd5UEZlNUJLWEduMjRUWDgtYWVsVldON1lmcFJ2YTk1a0p1WU9KVzc1SEVCdWlSNlp3UGstdkNtRkRKNXJJVnp6UXdMXzNXNElFMEpoY1pKZTNiTzRCTVpGNmFadWRLYjdFQnhyRjBSeg?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "Expansión",
+     "zagolovok": "Sólo el 3,2% de los trabajadores secundó la huelga general del 11-N, según datos oficiales",
+     "ssylka": "https://www.expansion.com/economia/2026/12/23/3-2-trabajadores-secundo-huelga-general-11-n-datos-oficiales.html",
+     "vremya": "2026-12-23T09:53Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Solo el 3,2% de los trabajadores secundaron la huelga general del 11N: Euskadi fue la comunidad con más respaldo - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWm1sSmllbWJiQW16VUtxZkY5UllubDBHRlZsVTl5cTV0YkdMa2t3NlBQR1pVY3VlYkUzNVd5UEZlNUJLWEduMjRUWDgtYWVsVldON1lmcFJ2YTk1a0p1WU9KVzc1SEVCdWlSNlp3UGstdkNtRkRKNXJJVnp6UXdMXzNXNElFMEpoY1pKZTNiTzRCTVpGNmFadWRLYjdFQnhyRjBSeg?oc=5",
+     "vremya": "2026-12-23T11:37Z"
+    }
+   ]
+  },
+  {
    "tema": "Feijóo calcula que su investidura podría ser la semana del 11 de enero",
    "izdaniy": 2,
    "izdaniya": [
@@ -185,41 +263,6 @@
      "zagolovok": "Feijóo calcula que su investidura podría ser la semana del 11 de enero",
      "ssylka": "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
      "vremya": "2026-12-23T11:35Z"
-    }
-   ]
-  },
-  {
-   "tema": "Pepa Millán, Francina Armengol, Rafael Simancas y Jaime de Olano, nuevos vicepresidentes del Congreso",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-23T10:55Z",
-   "poslednee": "2026-12-23T11:33Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-vox-coloca-pepa-millan-portavoz-congreso-vicepresidencia-camara-20261223115534.html",
-    "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
-    "https://www.europapress.es/nacional/noticia-pepa-millan-francina-armengol-rafael-simancas-jaime-olano-nuevos-vicepresidentes-congreso-20261223123350.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Vox coloca a Pepa Millán, su portavoz en el Congreso, en una Vicepresidencia de la Cámara",
-     "ssylka": "https://www.europapress.es/nacional/noticia-vox-coloca-pepa-millan-portavoz-congreso-vicepresidencia-camara-20261223115534.html",
-     "vremya": "2026-12-23T10:55Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Cayetana Álvarez de Toledo es proclamada presidenta del Congreso y el PP cede a Pepa Millán, de Vox, la vicepresidencia primera",
-     "ssylka": "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
-     "vremya": "2026-12-23T11:21Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Pepa Millán, Francina Armengol, Rafael Simancas y Jaime de Olano, nuevos vicepresidentes del Congreso",
-     "ssylka": "https://www.europapress.es/nacional/noticia-pepa-millan-francina-armengol-rafael-simancas-jaime-olano-nuevos-vicepresidentes-congreso-20261223123350.html",
-     "vremya": "2026-12-23T11:33Z"
     }
    ]
   },
@@ -476,26 +519,6 @@
      "zagolovok": "Alertan de que la mayoría de roscones de supermercado son ultraprocesados pese a que su precio ha subido  un 6,4% de media",
      "ssylka": "https://www.elmundo.es/economia/2026/12/23/6b2b9a38fc6c83d3668b4598.html",
      "vremya": "2026-12-23T09:54Z"
-    }
-   ]
-  },
-  {
-   "tema": "Sólo el 3,2% de los trabajadores secundó la huelga general del 11-N, según datos oficiales",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-23T09:53Z",
-   "poslednee": "2026-12-23T09:53Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2026/12/23/3-2-trabajadores-secundo-huelga-general-11-n-datos-oficiales.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "Sólo el 3,2% de los trabajadores secundó la huelga general del 11-N, según datos oficiales",
-     "ssylka": "https://www.expansion.com/economia/2026/12/23/3-2-trabajadores-secundo-huelga-general-11-n-datos-oficiales.html",
-     "vremya": "2026-12-23T09:53Z"
     }
    ]
   },
