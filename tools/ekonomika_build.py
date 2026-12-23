@@ -26,15 +26,32 @@ def slugify(s):
 
 
 def parse(text):
-    lines = text.replace('\r\n', '\n').replace('﻿', '').split('\n')
-    meta, i = {}, 0
-    while i < len(lines) and (lines[i].startswith('@') or not lines[i].strip()):
-        if lines[i].startswith('@') and ':' in lines[i]:
-            k, v = lines[i][1:].split(':', 1)
-            meta[k.strip().lower()] = v.strip()
-        i += 1
-    body = [l.rstrip() for l in lines[i:]]
-    title = body[0].strip() if body else ''
+    """Шапка из строк «@ключ: значение», потом заголовок, потом абзацы.
+    23.12.2026: @тизер бывает в 2 строки. Раньше вторая строка становилась заголовком, а «@фото-тема» попадала в текст поста.
+    Теперь шапка — всё до последней строки «@…», строка без @ внутри неё продолжает предыдущий ключ"""
+    lines = [l.rstrip() for l in text.replace('\r\n', '\n').replace('\ufeff', '').split('\n')]
+    marks = [n for n, l in enumerate(lines) if re.match(r'@[\w-]+\s*:', l)]
+    i = marks[-1] + 1 if marks else 0
+    meta, key = {}, None
+    for l in lines[:i]:
+        m = re.match(r'@([\w-]+)\s*:(.*)$', l)
+        if m:
+            key = m.group(1).strip().lower()
+            meta[key] = m.group(2).strip()
+        elif l.strip() and key:
+            meta[key] = (meta[key] + ' ' + l.strip()).strip()
+    # @тизер стоит последним и сам в 2 строки: продолжение идёт вплотную, а дальше через пустую строку заголовок и текст
+    if key == 'тизер' and i < len(lines) and lines[i].strip():
+        j = i
+        while j < len(lines) and lines[j].strip():
+            j += 1
+        if len([1 for blok in re.split(r'\n\s*\n', '\n'.join(lines[j:])) if blok.strip()]) >= 2 and len(lines[j + 1].strip()) <= 95:
+            meta[key] = ' '.join([meta[key]] + [l.strip() for l in lines[i:j]]).strip()
+            i = j
+    body = lines[i:]
+    while body and not body[0].strip():
+        body.pop(0)
+    title = re.sub(r'(?<!\.)\.$', '', body[0].strip()) if body else ''
     paras, cur = [], []
     for l in body[1:]:
         if l.strip():
@@ -116,10 +133,12 @@ def pick_photo(listing, used, meta=None, title='', paras=()):
             return rel, tmp
     tags = _load_tags()
     wanted, how = _wanted(meta, title, paras)
+    # 23.12.2026: к роскону встала ночная улица, хотя автор просил «еда, выпечка, магазин». Просят еду — фото магазина с едой можно (мясо, рыба, рынок и люди по-прежнему нет)
+    ban = BAN - {'еда'} if wanted & {'еда', 'выпечка', 'хлеб'} else BAN
     scored = []
     for n in names:
         t = set(tags.get(n.split('/')[-1], []))
-        if not t or t & BAN:
+        if not t or t & ban:
             continue                      # без разметки и «запрещённые» не берём никогда
         foreign = (t & ONLY_OWN) - wanted
         if foreign:
@@ -169,6 +188,8 @@ def main():
         meta, title, paras = parse(f.read_text('utf-8'))
         if not title or not paras:
             print(f'::warning::пустой пост {f.name}'); continue
+        if title.startswith('@') or any(p.startswith('@') for p in paras):  # 23.12.2026: служебная строка в тексте — не выпускаем
+            print(f'::error::в тексте поста служебная строка «@…», не выпускаю: {f.name}'); continue
         slug = now.strftime('%Y%m%d') + '-' + slugify(title)
         if any(it['slug'] == slug for it in data):
             slug += '-' + now.strftime('%H%M')

@@ -239,6 +239,11 @@ def proverit(tekst, statya=False):
     return r.returncode == 0, r.stdout
 
 
+def tizer_v_stroku(t):
+    """23.12.2026: @тизер в 2 строки ломал пост (вторая строка становилась заголовком) — склеиваем до следующей «@…» строки"""
+    return re.sub(r"(?m)^@тизер:.*(?:\n(?!@).*)*(?=\n@)", lambda m: " ".join(m.group(0).split()), t)
+
+
 def bez_meta(t):
     return "\n".join(l for l in t.splitlines() if not l.startswith("@")).strip()
 
@@ -488,7 +493,7 @@ EK_RULES = """
 @значок: один из ⛽ 💡 🛒 💶 🏠 📉 📈 🧾 👴 ₿ 🗳
 @срочно: нет   (да — только если касается почти всех и сегодня-завтра)
 @в_новости: да или нет   (да — максимум у одного поста, самого интересного)
-@тизер: 1–2 строки для канала новостей
+@тизер: 1–2 предложения для канала новостей, всё ОДНОЙ строкой без переноса. Заголовок не повторять, понятно без самого поста, незнакомое слово пояснить
 @фото-тема: дома, улицы города, архитектура, площади, море, магазин, транспорт (еда и рынки — только для постов про цены на еду)
 
 Заголовок
@@ -509,7 +514,7 @@ def proverka_ek(otvet):
     bloki, _ = sekcii(otvet)
     otchet, ok = [], True
     for i, p in enumerate(bloki.get("ПОСТ", [])):
-        telo = bez_meta("\n".join(l for l in p.splitlines() if not l.startswith("ФАЙЛ:")))
+        telo = bez_meta(tizer_v_stroku("\n".join(l for l in p.splitlines() if not l.startswith("ФАЙЛ:"))))
         zag, _, telo = telo.partition("\n")
         g, o = proverit(chistka(telo))
         if not g:
@@ -561,7 +566,7 @@ def slot_ek(slot, st):
         stroki = p.splitlines()
         fail = next((l.split(":", 1)[1].strip() for l in stroki if l.startswith("ФАЙЛ:")), f"post-{i + 1}")
         fail = re.sub(r"[^a-z0-9-]", "", fail.lower())[:50] or f"post-{i + 1}"
-        tekst = "\n".join(l for l in stroki if not l.startswith("ФАЙЛ:")).strip()
+        tekst = tizer_v_stroku("\n".join(l for l in stroki if not l.startswith("ФАЙЛ:")).strip())
         if re.search(r"(?m)^@в_новости:\s*да", tekst):  # тизер максимум один в день
             if news_dano or bloki.get("FB5"):
                 tekst = re.sub(r"(?m)^@в_новости:.*$", "@в_новости: нет", tekst)
@@ -725,7 +730,7 @@ def slot_enes(slot, st):
         stroki = b.splitlines()
         fail = next((l.split(":", 1)[1].strip() for l in stroki if l.startswith("ФАЙЛ:")), "news")
         fail = re.sub(r"^\d{4}-\d\d-\d\d-", "", re.sub(r"[^a-z0-9-]", "", fail.lower()))[:70] or "news"
-        tekst = "\n".join(l for l in stroki if not l.startswith("ФАЙЛ:")).strip()
+        tekst = tizer_v_stroku("\n".join(l for l in stroki if not l.startswith("ФАЙЛ:")).strip())
         tekst = re.sub(r"(?m)^date:.*$", f"date: {DAY}", tekst)
         fail = re.sub(r"-+$", "", re.sub(r"(?<=[a-z])md$", "", fail) or fail)   # 22.12.2026: было «…buses-christmas-evemd»
         imya = f"{DAY}-{fail}.md"
