@@ -33,6 +33,10 @@ FCP = [['Первый абзац.'], ['Такие новости про день
        ['Скидка 20%. Ссылка — в первом комментарии.'], ['Последняя мысль']]
 if nb.bez_fc(FCP) != [['Первый абзац.'], ['Скидка 20%.'], ['Последняя мысль']]:
     bad.append(f'фраза про первый комментарий доходит до сайта и канала: {nb.bez_fc(FCP)}')
+import ek_vhod  # noqa: E402
+CEL = '@значок: 💶\n@срочно: да\n@в_новости: нет\n@тизер: Коротко.\n@фото-тема: город\n\nЗаголовок срочного поста\n\n' + '\n\n'.join(['Абзац с фактом и цифрой. ' * 6] * 3)
+if ek_vhod.prichina(CEL) or not ek_vhod.prichina(CEL[:200]) or not ek_vhod.prichina('просто текст'):
+    bad.append('пост экономики с Диска: проверка целого и оборванного поста не работает')
 files = [x for x in subprocess.check_output(['git', '-c', 'core.quotepath=off', 'ls-files'], cwd=ROOT, text=True).split('\n') if x]
 KEY = re.compile(r'\b\d{8,10}:AA[\w-]{30,}|sk-ant-[\w-]{20}|sk_live_\w{10}|gh[pousr]_\w{30}|github_pat_\w{30}|AIza[\w-]{33}|whsec_\w{16}|GOCSPX-[\w-]{10}|-----BEGIN [A-Z ]*PRIVATE KEY')
 for x in files:

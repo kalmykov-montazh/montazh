@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # 23.12.2026: запуск ekonomika.yml для постов с Диска
 
 concurrency: {group: novosti-sait, cancel-in-progress: false}
 
@@ -63,6 +64,26 @@ jobs:
           # 23.11.2026: сборка теперь трогает и sait/en, sait/es — без --autostash pull падал «unstaged changes», новости не пушились с 22.11 вечера
           for i in 1 2 3; do git pull -q --rebase --autostash && git push -q && break; sleep 5; done
           echo "::notice::$(git log -1 --stat --format=%s | tail -3 | tr '\n' ' ')"
+      - name: Срочные посты экономики с Диска
+        # 23.12.2026: задачи без доступа к GitHub (радар) кладут пост в «Брокер/Посты/Экономика вход», см. tools/ek_vhod.py
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          D="montazh:Брокер/Посты/Экономика вход"
+          rclone mkdir "$D" || true
+          mkdir -p ekv && rclone copy "$D" ekv --include "*.txt" --max-depth 1 || true
+          ls ekv/*.txt > /dev/null 2>&1 || exit 0
+          python3 tools/ek_vhod.py ekv | tee ek.log
+          if grep -q '^взял ' ek.log; then
+            git config user.name "kalmykov-robot"; git config user.email "robot@kalmykovgroup.com"
+            git add ekonomika/vhod && git commit -qm "Экономика: срочный пост с Диска"
+            ok=; for i in 1 2 3; do git pull -q --rebase --autostash && git push -q && ok=1 && break; sleep 5; done
+            [ -n "$ok" ] || { echo "::warning::пост экономики не записался, повторю через 20 минут"; exit 0; }
+            sed -n 's/^взял //p' ek.log | while read -r x; do rclone moveto "$D/$x" "$D/_взято/$(date +%d.%m_%H%M) $x" < /dev/null; done
+            gh workflow run ekonomika.yml --ref main
+          fi
+          sed -n 's/^СЛОМАН \(.*\): .*/\1/p' ek.log | while read -r x; do rclone moveto "$D/$x" "$D/_не вышло/$(date +%d.%m_%H%M) $x" < /dev/null; echo "::warning::пост экономики с Диска сломан: $x"; done
       - name: Новости в Telegram-канал @ispaniya_zakony
         # 17.11.2026, решение Евгения: в канал идут все новости, что вышли на сайт (обычно 2–3), по воскресеньям вечером — итог недели.
         # Публикует бот @kalmykov_spain_bot через сайт (sait/functions/tg/news-sync.js); ждём, пока Cloudflare выложит свежие новости.
