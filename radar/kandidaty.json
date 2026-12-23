@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-23T07:56Z",
+ "obnovleno": "2026-12-23T08:16Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 9 свежих",
-  "RTVE: 2 подходящих из 55 свежих",
-  "El País: 0 подходящих из 3 свежих",
-  "El Mundo: 1 подходящих из 3 свежих",
-  "20minutos: 1 подходящих из 16 свежих",
-  "Europa Press: 5 подходящих из 6 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "EFE: 2 подходящих из 10 свежих",
+  "RTVE: 2 подходящих из 57 свежих",
+  "El País: 0 подходящих из 5 свежих",
+  "El Mundo: 1 подходящих из 4 свежих",
+  "20minutos: 1 подходящих из 13 свежих",
+  "Europa Press: 4 подходящих из 6 свежих",
+  "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
   {
@@ -66,6 +66,26 @@
      "zagolovok": "¿Por qué es tan importante el reparto de la Mesa del Congreso? Llega el primer pacto de poder entre PP y Vox - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05dVVmeWR1WTRJZ0RfWDhIRzIyWC0wSkdQMUtadTVDbXc0SlZBQjNUbUdVU1M5TTIxaHdiSFhpSTJWVElkMlZad3VKYThocnVmMzM2WTlmTEFsMDlpUFVz?oc=5",
      "vremya": "2026-12-23T07:33Z"
+    }
+   ]
+  },
+  {
+   "tema": "Al menos nueve muertos en ataques nocturnos rusos contra las ciudades ucranianas de Zaporiyia y Kiev - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-23T08:06Z",
+   "poslednee": "2026-12-23T08:06Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Al menos nueve muertos en ataques nocturnos rusos contra las ciudades ucranianas de Zaporiyia y Kiev - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5",
+     "vremya": "2026-12-23T08:06Z"
     }
    ]
   },
