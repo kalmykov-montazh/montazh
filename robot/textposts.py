@@ -2031,14 +2031,14 @@ def _gc_remember(page, posted):
         for _ in range(4):
             for x in page.evaluate(GC_LINKS_JS, list(GC_MARKS)):
                 found.setdefault(x['g'], x['url'])       # первый сверху — самый новый
-            if all(_gc_slug(p['ссылка']) in found for p in posted):
+            if all(set(p['имена']) & set(found) for p in posted):
                 break
             page.mouse.wheel(0, random.randint(700, 1000)); pause(2, 3)
         d = _jload(GC_CHECK_FILE, {})
         known = {x['url'] for x in d.get('ждут', [])} | {x.get('url') for h in d.get('история', {}).values() for x in h}
         n = 0
         for p in posted:
-            u = found.get(_gc_slug(p['ссылка']))
+            u = next((found[n] for n in p['имена'] if n in found), None)
             if not u or u in known:
                 log(f"ГРУППЫ проверка: адрес комментария в «{p['группа']}» не нашёл — этот раз не считаю")
                 continue
@@ -2173,7 +2173,11 @@ def _group_comments(page, title, text, groups, lang='ru'):
                     if econ:
                         econ_here += 1; st['эко'] = st.get('эко', 0) + 1
                     _jsave(GC_FILE, st)
-                    posted.append({'группа': g, 'ссылка': url, 'вид': 'экономика' if econ else 'новости'})
+                    # 23.12.2026: в реестре адрес группы бывает номером, а Facebook пишет именем (canaryua) — берём оба
+                    names = [_gc_slug(url)]
+                    try: names += [_gc_slug(h) for h in art.evaluate("a => [...a.querySelectorAll('a[href*=\"/groups/\"][href*=\"/posts/\"]')].map(x => x.href)")]
+                    except Exception: pass
+                    posted.append({'группа': g, 'имена': [n for n in dict.fromkeys(names) if n], 'вид': 'экономика' if econ else 'новости'})
                     log(f"ГОТОВО ГРУППЫ коммент: «{key}» в «{g}» ({'экономика, ссылка' if econ else 'новости, без ссылки'}{', UA' if lang == 'ua' else ''}), за день {st['сделано']}")
                 else:
                     log(f'ГРУППЫ коммент: после Enter комментария не видно в «{g}» — не повторяю')
