@@ -1,32 +1,31 @@
 {
- "obnovleno": "2026-12-23T19:44Z",
+ "obnovleno": "2026-12-23T20:05Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 13 свежих",
-  "RTVE: 1 подходящих из 63 свежих",
+  "EFE: 3 подходящих из 12 свежих",
+  "RTVE: 1 подходящих из 67 свежих",
   "El País: 2 подходящих из 5 свежих",
-  "El Mundo: 2 подходящих из 6 свежих",
-  "20minutos: 1 подходящих из 13 свежих",
-  "Europa Press: 1 подходящих из 2 свежих",
+  "El Mundo: 2 подходящих из 4 свежих",
+  "20minutos: 4 подходящих из 16 свежих",
+  "Europa Press: 2 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
    "tema": "La mayoría de PP y Vox destituye al letrado de confianza de Armengol y propone reducir el dinero a los grupos del Congreso",
-   "izdaniy": 4,
+   "izdaniy": 5,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El Mundo",
-    "El País"
+    "El País",
+    "RTVE"
    ],
-   "pervoe": "2026-12-23T14:00Z",
+   "pervoe": "2026-12-23T14:09Z",
    "poslednee": "2026-12-23T15:55Z",
    "ssylki": [
-    "https://elpais.com/espana/2026-12-23/pepa-millan-vicepresidenta-primera-del-congreso-de-los-diputados.html",
-    "https://www.20minutos.es/nacional/vox-nombra-carlos-hernandez-quero-como-portavoz-congreso-sustitucion-pepa-millan_7077243_0.html",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tVUlaWGRGelphYmNCaksxeEoyT1RFNHJ3VGFRUER1NVVicDBkTWZicW1LajFnd2RDYk9ZeXBsbFBIT1RxVHFSd0U0eGpSci1wamtTRXRTODBqNXFSdHlLbXZlU0ZLMjdRUWxPaHd2OA?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa1ByNjAtTVZTQWVVbHV0ajlQOXE0UTNsOGthRzBsZVI2U3NscWE3NTdkc19NSWVDTFA0T0ZPV25IUTFHZnFkZlBzak9ncWNTLVZnQVN6aTZhZG9WR2YxeXlwOEJYT3pKOEI3bXpJVDVVTUozRUdkM1BDWVNTMWVhRWkwOFNvalI1RGltMVZtLUNPNkNwdWhaUlhoZkx2UE9JbVFuaHl5SDI5X1dPRC1Ea28wUE5CVjJRTFhJTFJHdWZYUkMtaDlIR0hycnc?oc=5",
+    "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
     "https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html",
     "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html",
@@ -34,28 +33,16 @@
    ],
    "zametki": [
     {
+     "izd": "RTVE",
+     "zagolovok": "El blanco impoluto de Álvarez de Toledo, el juego de sillas y la emoción de un 'primer día de colegio' en el Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa1ByNjAtTVZTQWVVbHV0ajlQOXE0UTNsOGthRzBsZVI2U3NscWE3NTdkc19NSWVDTFA0T0ZPV25IUTFHZnFkZlBzak9ncWNTLVZnQVN6aTZhZG9WR2YxeXlwOEJYT3pKOEI3bXpJVDVVTUozRUdkM1BDWVNTMWVhRWkwOFNvalI1RGltMVZtLUNPNkNwdWhaUlhoZkx2UE9JbVFuaHl5SDI5X1dPRC1Ea28wUE5CVjJRTFhJTFJHdWZYUkMtaDlIR0hycnc?oc=5",
+     "vremya": "2026-12-23T14:09Z"
+    },
+    {
      "izd": "El País",
-     "zagolovok": "Pepa Millán, vicepresidenta primera del Congreso de los Diputados",
-     "ssylka": "https://elpais.com/espana/2026-12-23/pepa-millan-vicepresidenta-primera-del-congreso-de-los-diputados.html",
-     "vremya": "2026-12-23T14:00Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Vox nombra a Carlos Hernández Quero como portavoz en el Congreso en sustitución de Pepa Millán",
-     "ssylka": "https://www.20minutos.es/nacional/vox-nombra-carlos-hernandez-quero-como-portavoz-congreso-sustitucion-pepa-millan_7077243_0.html",
-     "vremya": "2026-12-23T14:16Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Vox nombra a Hernández Quero como portavoz en el Congreso en sustitución de Pepa Millán - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tVUlaWGRGelphYmNCaksxeEoyT1RFNHJ3VGFRUER1NVVicDBkTWZicW1LajFnd2RDYk9ZeXBsbFBIT1RxVHFSd0U0eGpSci1wamtTRXRTODBqNXFSdHlLbXZlU0ZLMjdRUWxPaHd2OA?oc=5",
-     "vremya": "2026-12-23T14:30Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5",
-     "vremya": "2026-12-23T14:59Z"
+     "zagolovok": "Álvarez de Toledo se estrena como presidenta del Congreso anunciando una reforma para “regenerar” la Cámara baja",
+     "ssylka": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html",
+     "vremya": "2026-12-23T14:58Z"
     },
     {
      "izd": "EFE",
@@ -96,6 +83,7 @@
    "ssylki": [
     "https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html",
     "https://www.20minutos.es/nacional/rey-abrira-proximo-lunes-ronda-consultas-para-investidura-recibira-feijoo-martes-29-diciembre_7077383_0.html",
+    "https://www.20minutos.es/nacional/rey-abrira-proximo-lunes-ronda-consultas-para-investidura-recibira-feijoo-martes-29-diciembre_7077383_0.html",
     "https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html"
    ],
    "zametki": [
@@ -112,60 +100,16 @@
      "vremya": "2026-12-23T19:16Z"
     },
     {
+     "izd": "20minutos",
+     "zagolovok": "El Rey abrirá el próximo lunes la ronda de consultas para la investidura y recibirá a Feijóo el martes 29 de diciembre",
+     "ssylka": "https://www.20minutos.es/nacional/rey-abrira-proximo-lunes-ronda-consultas-para-investidura-recibira-feijoo-martes-29-diciembre_7077383_0.html",
+     "vremya": "2026-12-23T19:16Z"
+    },
+    {
      "izd": "Europa Press",
      "zagolovok": "Felipe VI cita a los partidos el 28 y 29 de diciembre para sondear los apoyos a Feijóo para su investidura",
      "ssylka": "https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html",
      "vremya": "2026-12-23T19:21Z"
-    }
-   ]
-  },
-  {
-   "tema": "Álvarez de Toledo se estrena como presidenta del Congreso anunciando una reforma para “regenerar” la Cámara baja",
-   "izdaniy": 3,
-   "izdaniya": [
-    "20minutos",
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-23T13:54Z",
-   "poslednee": "2026-12-23T14:58Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
-    "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
-    "https://www.20minutos.es/nacional/armengol-critica-que-alvarez-toledo-asigne-labores-todos-ve-un-error-quitar-derechos-lingueisticos-congreso_7077250_0.html",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa1ByNjAtTVZTQWVVbHV0ajlQOXE0UTNsOGthRzBsZVI2U3NscWE3NTdkc19NSWVDTFA0T0ZPV25IUTFHZnFkZlBzak9ncWNTLVZnQVN6aTZhZG9WR2YxeXlwOEJYT3pKOEI3bXpJVDVVTUozRUdkM1BDWVNTMWVhRWkwOFNvalI1RGltMVZtLUNPNkNwdWhaUlhoZkx2UE9JbVFuaHl5SDI5X1dPRC1Ea28wUE5CVjJRTFhJTFJHdWZYUkMtaDlIR0hycnc?oc=5",
-    "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Álvarez de Toledo plantea una \"legislatura de regeneración\" y promueve una reforma \"ambiciosa\" del Congreso",
-     "ssylka": "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
-     "vremya": "2026-12-23T13:54Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Álvarez de Toledo plantea una \"legislatura de regeneración\" y promueve una reforma \"ambiciosa\" del reglamento del Congreso",
-     "ssylka": "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
-     "vremya": "2026-12-23T13:54Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Armengol critica que Álvarez de Toledo asigne \"labores a todos\" y ve un error \"quitar derechos lingüísticos\" en el Congreso",
-     "ssylka": "https://www.20minutos.es/nacional/armengol-critica-que-alvarez-toledo-asigne-labores-todos-ve-un-error-quitar-derechos-lingueisticos-congreso_7077250_0.html",
-     "vremya": "2026-12-23T13:54Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El blanco impoluto de Álvarez de Toledo, el juego de sillas y la emoción de un 'primer día de colegio' en el Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa1ByNjAtTVZTQWVVbHV0ajlQOXE0UTNsOGthRzBsZVI2U3NscWE3NTdkc19NSWVDTFA0T0ZPV25IUTFHZnFkZlBzak9ncWNTLVZnQVN6aTZhZG9WR2YxeXlwOEJYT3pKOEI3bXpJVDVVTUozRUdkM1BDWVNTMWVhRWkwOFNvalI1RGltMVZtLUNPNkNwdWhaUlhoZkx2UE9JbVFuaHl5SDI5X1dPRC1Ea28wUE5CVjJRTFhJTFJHdWZYUkMtaDlIR0hycnc?oc=5",
-     "vremya": "2026-12-23T14:09Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Álvarez de Toledo se estrena como presidenta del Congreso anunciando una reforma para “regenerar” la Cámara baja",
-     "ssylka": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html",
-     "vremya": "2026-12-23T14:58Z"
     }
    ]
   },
@@ -289,6 +233,61 @@
    ]
   },
   {
+   "tema": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "EFE"
+   ],
+   "pervoe": "2026-12-23T14:16Z",
+   "poslednee": "2026-12-23T14:59Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/vox-nombra-carlos-hernandez-quero-como-portavoz-congreso-sustitucion-pepa-millan_7077243_0.html",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tVUlaWGRGelphYmNCaksxeEoyT1RFNHJ3VGFRUER1NVVicDBkTWZicW1LajFnd2RDYk9ZeXBsbFBIT1RxVHFSd0U0eGpSci1wamtTRXRTODBqNXFSdHlLbXZlU0ZLMjdRUWxPaHd2OA?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Vox nombra a Carlos Hernández Quero como portavoz en el Congreso en sustitución de Pepa Millán",
+     "ssylka": "https://www.20minutos.es/nacional/vox-nombra-carlos-hernandez-quero-como-portavoz-congreso-sustitucion-pepa-millan_7077243_0.html",
+     "vremya": "2026-12-23T14:16Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Vox nombra a Hernández Quero como portavoz en el Congreso en sustitución de Pepa Millán - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tVUlaWGRGelphYmNCaksxeEoyT1RFNHJ3VGFRUER1NVVicDBkTWZicW1LajFnd2RDYk9ZeXBsbFBIT1RxVHFSd0U0eGpSci1wamtTRXRTODBqNXFSdHlLbXZlU0ZLMjdRUWxPaHd2OA?oc=5",
+     "vremya": "2026-12-23T14:30Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5",
+     "vremya": "2026-12-23T14:59Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los sindicatos rechazan que la Mesa Sectorial aborde la huelga de profesores en Madrid y avisan de bloqueo",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-23T19:42Z",
+   "poslednee": "2026-12-23T19:42Z",
+   "ssylki": [
+    "https://www.20minutos.es/madrid/los-sindicatos-rechazan-que-mesa-sectorial-aborde-huelga-profesores-avisan-bloqueo-si-zarzalejo-no-negocia-con-comite_7077312_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Los sindicatos rechazan que la Mesa Sectorial aborde la huelga de profesores en Madrid y avisan de bloqueo",
+     "ssylka": "https://www.20minutos.es/madrid/los-sindicatos-rechazan-que-mesa-sectorial-aborde-huelga-profesores-avisan-bloqueo-si-zarzalejo-no-negocia-con-comite_7077312_0.html",
+     "vremya": "2026-12-23T19:42Z"
+    }
+   ]
+  },
+  {
    "tema": "Cine infantil: Orm en el Reino de las Nieves - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
@@ -305,6 +304,26 @@
      "zagolovok": "Cine infantil: Orm en el Reino de las Nieves - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ERGRZbjF5Z3lodnZiQW9ZUGlIel8wQ3NEbURYNUFFUjk0Z2FMeE9pdkMxamFiZE95ZXB6RmJhMzVoX2U4Y2c2ZXJVN2dnMlZadUhaYXRWcXFRd0JmeUhrWkRNSHhuY0ZOUkdCVEZfWFdNZjVhZVFPMm05RjhTZw?oc=5",
      "vremya": "2026-12-23T19:08Z"
+    }
+   ]
+  },
+  {
+   "tema": "Comprobar Bonoloto: resultados de hoy, miércoles 23 de diciembre de 2026",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-23T19:00Z",
+   "poslednee": "2026-12-23T19:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-miercoles-23-diciembre-2026_7077377_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Comprobar Bonoloto: resultados de hoy, miércoles 23 de diciembre de 2026",
+     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-miercoles-23-diciembre-2026_7077377_0.html",
+     "vremya": "2026-12-23T19:00Z"
     }
    ]
   },
@@ -552,53 +571,6 @@
      "zagolovok": "Sonrisas, caras largas y un homenaje a Labordeta: la constitución del Congreso y del Senado, en imágenes - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaTAtVlVGZXg2bmh2NzlRSW45Tm9aWFhvU3RnSV9kSElXc1NzU3lPYk9feGxnR01PYUw2QkNtaXBCZGVLN0NBMjVITVI3RGpYeHdHZzFKRWRiZ2xwbGJqWUdIZWlNYmdsWEhmekxnMU54TlVvLWdsTExTbGNyNTZ6LVZtS3Q3VnpibXZFT1pscHFMN21yY0hzaVJmNmJjZUpvQ0xfOTNyWWdTRWd3NUE?oc=5",
      "vremya": "2026-12-23T14:09Z"
-    }
-   ]
-  },
-  {
-   "tema": "Quién es quién en la nueva Mesa del Congreso que arrancó este miércoles: tres mujeres en los tres puestos de mayor importancia",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-23T14:00Z",
-   "poslednee": "2026-12-23T14:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html",
-    "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Quién es quién en la nueva Mesa del Congreso: tres mujeres en los tres puestos de mayor importancia",
-     "ssylka": "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html",
-     "vremya": "2026-12-23T14:00Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Quién es quién en la nueva Mesa del Congreso que arrancó este miércoles: tres mujeres en los tres puestos de mayor importancia",
-     "ssylka": "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html",
-     "vremya": "2026-12-23T14:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Al menos doce muertos en ataques nocturnos rusos contra las ciudades ucranianas de Zaporiyia y Kiev - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-23T13:55Z",
-   "poslednee": "2026-12-23T13:55Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Al menos doce muertos en ataques nocturnos rusos contra las ciudades ucranianas de Zaporiyia y Kiev - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5",
-     "vremya": "2026-12-23T13:55Z"
     }
    ]
   }
