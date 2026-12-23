@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-23T10:17Z",
+ "obnovleno": "2026-12-23T10:37Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 13 свежих",
-  "RTVE: 1 подходящих из 99 свежих",
-  "El País: 1 подходящих из 14 свежих",
-  "El Mundo: 4 подходящих из 11 свежих",
-  "20minutos: 2 подходящих из 15 свежих",
-  "Europa Press: 12 подходящих из 17 свежих",
-  "Expansión: 2 подходящих из 2 свежих"
+  "EFE: 0 подходящих из 14 свежих",
+  "RTVE: 1 подходящих из 87 свежих",
+  "El País: 1 подходящих из 17 свежих",
+  "El Mundo: 4 подходящих из 12 свежих",
+  "20minutos: 0 подходящих из 25 свежих",
+  "Europa Press: 10 подходящих из 15 свежих",
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "Última hora de la actualidad política, en directo | El Congreso y el Senado inauguran la nueva legislatura",
+   "tema": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo, presidenta del Congreso con el apoyo del PP y Vox",
    "izdaniy": 5,
    "izdaniya": [
     "20minutos",
@@ -22,7 +22,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-23T06:22Z",
-   "poslednee": "2026-12-23T08:52Z",
+   "poslednee": "2026-12-23T10:35Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
     "https://www.europapress.es/nacional/noticia-nuevo-congreso-arranca-xvi-legislatura-diputados-acatando-constitucion-eligiendo-mesa-20261223074049.html",
@@ -81,6 +81,12 @@
      "zagolovok": "Última hora de la actualidad política, en directo | El Congreso y el Senado inauguran la nueva legislatura",
      "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
      "vremya": "2026-12-23T08:52Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo, presidenta del Congreso con el apoyo del PP y Vox",
+     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-23T10:35Z"
     }
    ]
   },
