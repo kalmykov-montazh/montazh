@@ -56,6 +56,7 @@ Kalmykov Group is an international platform for living, moving and travelling in
 
 - [Полезное о жизни в Испании — аренда, документы, деньги, быт](https://kalmykovgroup.com/polezno/)
 - [Корисне про життя в Іспанії — оренда, документи, гроші, побут](https://kalmykovgroup.com/polezno/ua/)
+- [Что взять с собой в Испанию: список вещей по сезонам, весна, лето, осень и зима](https://kalmykovgroup.com/polezno/chto-vzyat-v-ispaniyu-spisok-veshchey)
 - [Испания за 10 дней: два маршрута на поезде, сколько ехать и где ночевать](https://kalmykovgroup.com/polezno/ispaniya-za-10-dney-marshrut)
 - [Права на лодку в Испании без экзамена: лицензия навигации на катер до 6 метров](https://kalmykovgroup.com/polezno/prava-na-lodku-bez-ekzamena)
 - [Как переоформить свет на себя в съёмной квартире в Испании и не платить чужой долг](https://kalmykovgroup.com/polezno/pereoformit-svet-na-sebya-v-semnoy-kvartire)
@@ -115,6 +116,7 @@ Kalmykov Group is an international platform for living, moving and travelling in
 - [Прописка в Испании 2026–2027: документы и как сделать без договора](https://kalmykovgroup.com/polezno/propiska-v-ispanii-empadronamiento-kak-sdelat)
 - [eSIM для Испании: сколько стоит на неделю и на месяц и какую взять](https://kalmykovgroup.com/polezno/kakuyu-esim-vzyat-v-ispaniyu)
 - [Аэропорт Валенсии: как добраться в центр в 2026–2027, цены и время](https://kalmykovgroup.com/polezno/kak-dobratsya-iz-aeroporta-valensii-v-tsentr)
+- [Що взяти з собою в Іспанію: список речей за сезонами, весна, літо, осінь і зима](https://kalmykovgroup.com/polezno/ua/chto-vzyat-v-ispaniyu-spisok-veshchey)
 - [Іспанія за 10 днів: два маршрути потягом, скільки їхати і де ночувати](https://kalmykovgroup.com/polezno/ua/ispaniya-za-10-dney-marshrut)
 - [Права на човен в Іспанії без іспиту: ліцензія навігації на катер до 6 метрів](https://kalmykovgroup.com/polezno/ua/prava-na-lodku-bez-ekzamena)
 - [Як переоформити світло на себе в орендованій квартирі в Іспанії та не платити чужий борг](https://kalmykovgroup.com/polezno/ua/pereoformit-svet-na-sebya-v-semnoy-kvartire)
@@ -177,7 +179,10 @@ Kalmykov Group is an international platform for living, moving and travelling in
 
 ## English
 
+- [Spain packing list by season: what to wear and what to bring in spring, summer, autumn and winter | Kalmykov Group](https://kalmykovgroup.com/en/guides/spain-packing-list)
 - [Barcelona airport security strike resumes, so arrive 2 to 3 hours early | Kalmykov Group](https://kalmykovgroup.com/en/guides/2026-12-22-barcelona-airport-security-strike-christmas-queues)
+- [Barcelona airport security strike resumes: long queues until 7 January | Kalmykov Group](https://kalmykovgroup.com/en/guides/2026-12-22-barcelona-airport-security-strike-queues-until-7-january)
+- [Barcelona in 3 days: is the Go City pass worth it? Real prices for 2027 | Kalmykov Group](https://kalmykovgroup.com/en/guides/barcelona-city-pass-3-days-worth-it)
 - [Boat licence in Spain without an exam: the 6-hour licencia de navegación | Kalmykov Group](https://kalmykovgroup.com/en/guides/boat-licence-spain-without-exam)
 - [January sales in Spain 2027: when they start and where to find deals online | Kalmykov Group](https://kalmykovgroup.com/en/guides/january-sales-spain-2027)
 - [Leaving a rented flat in Spain early: notice period and what you owe the landlord | Kalmykov Group](https://kalmykovgroup.com/en/guides/leave-rental-early-spain-notice-compensation)
@@ -280,8 +285,11 @@ Kalmykov Group is an international platform for living, moving and travelling in
 
 ## Español
 
+- [Qué llevar en la maleta a España según la época: primavera, verano, otoño e invierno | Kalmykov Group](https://kalmykovgroup.com/es/guias/que-llevar-en-la-maleta-viaje-a-espana)
+- [Ciberataque a la DGT: miDGT no funciona, lleva el carné en físico esta Navidad | Kalmykov Group](https://kalmykovgroup.com/es/guias/2026-12-22-ciberataque-dgt-midgt-permiso-fisico-navidad)
 - [Huelga de controladores en 8 aeropuertos en Navidad y qué vuelos están protegidos | Kalmykov Group](https://kalmykovgroup.com/es/guias/2026-12-22-huelga-controladores-saerco-navidad-vuelos-protegidos)
 - [Baliza V16 en España: quién la necesita, multa de 80 euros y cómo elegirla | Kalmykov Group](https://kalmykovgroup.com/es/guias/baliza-v16-espana-multa-como-elegir)
+- [Barcelona en 3 días: ¿merece la pena el pase Go City? Precios reales para 2027 | Kalmykov Group](https://kalmykovgroup.com/es/guias/barcelona-city-pass-3-dias-merece-la-pena)
 - [Cuánto dinero necesitas para entrar en un piso de alquiler en Valencia | Kalmykov Group](https://kalmykovgroup.com/es/guias/cuanto-dinero-para-entrar-piso-alquiler-valencia)
 - [Dejar un piso de alquiler antes de tiempo: preaviso y penalización | Kalmykov Group](https://kalmykovgroup.com/es/guias/dejar-piso-alquiler-antes-de-tiempo-penalizacion)
 - [España en 10 días: dos rutas en tren, tiempos de viaje y dónde dormir | Kalmykov Group](https://kalmykovgroup.com/es/guias/espana-en-10-dias-ruta-en-tren)
@@ -386,8 +394,12 @@ Kalmykov Group is an international platform for living, moving and travelling in
 ## Новости Испании (свежие)
 
 - [Все новости](https://kalmykovgroup.com/novosti/)
+- [Переїзд у село в Іспанії: Галісія витратить 9 мільйонів євро на коливінги, але виплат мешканцям не обіцяє — новини Іспанії](https://kalmykovgroup.com/novosti/ua/2026-12-23-galisiya-potratit-9-millionov-evro-na-zhizn-v-derevnyah-no-z)
+- [Валенсія: Конституційний суд Іспанії призупинив пріоритет для місцевих на соцжитло й допомогу — новини Іспанії](https://kalmykovgroup.com/novosti/ua/2026-12-22-sud-priostanovil-19-statey-zakona-valensii-vklyuchaya-priori)
 - [Різдвяна лотерея в Іспанії 22 грудня: 2 870 млн €, Гордо дає 400 000 € на десяту — новини Іспанії](https://kalmykovgroup.com/novosti/ua/2026-12-22-lotereya-razdaet-segodnya-2-870-mln-gordo-platit-400-000-na)
+- [Пенсії в Іспанії у 2027 році зростуть на 3,5%: Конгрес затвердив підвищення і знижки на проїзд — новини Іспанії](https://kalmykovgroup.com/novosti/ua/2026-12-22-kongress-utverdil-rost-pensiy-na-3-5-v-2027-godu)
 - [Різдвяна лотерея в Іспанії: Гордо виграв номер 11076, 400 000 € на десяту частку квитка — новини Іспанії](https://kalmykovgroup.com/novosti/ua/2026-12-22-gordo-dostalsya-nomeru-11076-po-400-000-na-desyatuyu)
+- [Самозайняті в Іспанії з оборотом до 85 000 € зможуть подавати декларацію з ПДВ раз на рік — новини Іспанії](https://kalmykovgroup.com/novosti/ua/2026-12-22-avtonomy-s-oborotom-do-85-000-smogut-sdavat-nds-raz-v-god-vm)
 - [Страйк автобусів і вантажівок в Іспанії 23 і 24 грудня скасували, з 15 січня загрожує безстроковий — новини Іспанії](https://kalmykovgroup.com/novosti/ua/2026-12-21-zabastovku-23-i-24-dekabrya-otmenili-s-15-yanvarya-grozit-be)
 - [Отруйне насіння в перці в Іспанії: до відкликання додали суміш перців горошком з El Corte Inglés — новини Іспанії](https://kalmykovgroup.com/novosti/ua/2026-12-21-spisok-produktov-s-yadovitymi-semenami-v-ispanii-snova-vyros)
 - [Знижка на пальне в Іспанії у січні: бензин 15 центів замість 20, дизель залишається 20 центів — новини Іспанії](https://kalmykovgroup.com/novosti/ua/2026-12-21-skidka-na-benzin-v-yanvare-15-tsentov-vmesto-20-na-dizel-ost)
@@ -397,10 +409,6 @@ Kalmykov Group is an international platform for living, moving and travelling in
 - [Пенсії в Іспанії +3,5% з січня: 22 грудня Конгрес голосує за 5 декретів, серед них податок на банки — новини Іспанії](https://kalmykovgroup.com/novosti/ua/2026-12-20-vo-vtornik-69-deputatov-reshat-sudbu-pensiy-3-5-i-esche-4-de)
 - [Кібератаки в Іспанії: понад 20 за тиждень, у GLS і Renfe витекли дані клієнтів — новини Іспанії](https://kalmykovgroup.com/novosti/ua/2026-12-20-bolshe-20-kiberatak-za-nedelyu-u-gls-i-renfe-utekli-dannye-k)
 - [Знижки на бензин і світло в Іспанії можуть закінчитися 31 грудня: уряд вирішить 21 грудня — новини Іспанії](https://kalmykovgroup.com/novosti/ua/2026-12-19-skidki-na-benzin-i-svet-mogut-zakonchitsya-cherez-12-dney)
-- [Шторм Діана в Іспанії: хвилі до 12 метрів, у Галісії закрили набережні та скасували пороми — новини Іспанії](https://kalmykovgroup.com/novosti/ua/2026-12-19-shtorm-diana-doshel-do-ispanii-v-galisii-zakryli-naberezhnye)
-- [Поїзди Мадрид – Андалусія в Іспанії знову зупинились 19 грудня, через 2 дні після відкриття лінії — новини Іспанії](https://kalmykovgroup.com/novosti/ua/2026-12-19-poezda-madrid-andalusiya-snova-vstali-cherez-2-dnya-posle-ot)
-- [Страйк кур'єрів Glovo, Just Eat і Uber Eats в Іспанії 25 грудня та 1 січня: що буде з доставкою — новини Іспанії](https://kalmykovgroup.com/novosti/ua/2026-12-19-kurery-glovo-just-eat-i-uber-eats-bastuyut-25-dekabrya-i-1-y)
-- [Отруйне насіння в курці з Carrefour, перці та паштетах: в Іспанії відкликають продукти — новини Іспанії](https://kalmykovgroup.com/novosti/ua/2026-12-18-v-gotovoy-kuritse-iz-carrefour-mogut-byt-yadovitye-semena-ee)
 
 ## Optional
 
