@@ -87,7 +87,25 @@ def pauzy(lv, hf):
                 b -= 2
             if b - a >= 6: R.append((a, b))
         i = max(j, i + 1)
-    return R, d
+    # тихие длинные С, Ш, Щ у края слова: почти весь звук выше 4 кГц (доля от 0,75; у вдоха она 0,1-0,5). Их не глушим (23.12.2026: съедалось «С» в «справочная»)
+    z = shipyaschie(hf, d); Q = []
+    for a, b in R:
+        k = a
+        while k < b:
+            while k < b and z[k]: k += 1
+            u = k
+            while k < b and not z[k]: k += 1
+            if k - u >= 6: Q.append((u, k))
+    return Q, d
+
+def shipyaschie(hf, d):
+    z = np.zeros(len(hf), bool); q = (hf > .75) & (d < 42); i = 0
+    while i < len(q):
+        j = i
+        while j < len(q) and q[j]: j += 1
+        if j - i >= 4: z[max(0, i - 2):j + 2] = True
+        i = max(j, i + 1)
+    return z
 
 def krivaya(y, sr):
     y = np.asarray(y, np.float32); h = sr // 100; lv, hf = priznaki(y, sr); R, d = pauzy(lv, hf); g = np.zeros(len(lv)); n = 0; mx = 0; T = []

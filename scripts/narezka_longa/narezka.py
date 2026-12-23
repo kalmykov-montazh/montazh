@@ -60,7 +60,7 @@ def seg_audio():
     if C.get('avtopauza',1):
         h_=sr//100; np_=0; dl_=0
         for p in C['parts']:
-            y_=x[int(p['a']*sr):int(p['b']*sr)]; m_=len(y_)//h_; l_=20*np.log10(np.sqrt((y_[:m_*h_].reshape(-1,h_)**2).mean(1))+1e-7); tq=l_<np.percentile(l_,90)-32; i=0; V=[tuple(q) for q in p.get('vyrez',())]
+            y_=x[int(p['a']*sr):int(p['b']*sr)]; m_=len(y_)//h_; l_=20*np.log10(np.sqrt((y_[:m_*h_].reshape(-1,h_)**2).mean(1))+1e-7); tq=l_<np.percentile(l_,90)-32; v_,q_=shumodav.priznaki(y_,sr); k_=min(m_,len(v_)); tq[:k_]&=~shumodav.shipyaschie(q_[:k_],shumodav.golos(v_)[:k_]-v_[:k_]); i=0; V=[tuple(q) for q in p.get('vyrez',())]
             while i<m_:
                 j=i
                 while j<m_ and tq[j]: j+=1
@@ -108,6 +108,12 @@ def seg_audio():
     ts=best[1] if best else max(0,t0-.18); C['plate_t']=ts+.18; TIHO=-1.5 if best and best[0]<-42 else -4.0; print('плашка в паузе',round(t0,2),'->',round(C['plate_t'],2),'громкость речи там',round(best[0],1) if best else '?','звук',TIHO,'дБ')
     fc=f"[0:a]volume={gb:.2f}dB,apad=whole_dur={TE:.3f}[b];[1:a]volume={ge:.2f}dB,apad=whole_dur={TT-TE:.3f}[e];[b][e]concat=n=2:v=0:a=1[v];[2:a]aresample=48000,aformat=channel_layouts=mono,adelay={int(ts*1000)}:all=1,volume={TIHO}dB[w];[v][w]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.82:level=0[a]"
     run('ffmpeg','-v','error','-y','-i',f'{D}/body.wav','-i',f'{D}/end.wav','-i','/home/claude/p4/vzhih.wav','-filter_complex',fc,'-map','[a]','-ar',48000,f'{D}/audio.wav')
+    # ГРОМКОСТЬ ИТОГА -14 (23.12.2026): ограничитель пиков съедал около 2 дБ, готовый ролик выходил на -16,4. Поднимаем, пока не станет -14
+    for _ in range(4):
+        u_=-14-lufs(f'{D}/audio.wav')
+        if u_<.25: break
+        run('ffmpeg','-v','error','-y','-i',f'{D}/audio.wav','-af',f'volume={u_:.2f}dB,alimiter=limit=0.82:level=0:attack=5:release=60','-ar',48000,f'{D}/audio2.wav'); os.replace(f'{D}/audio2.wav',f'{D}/audio.wav')
+    print('громкость итога',lufs(f'{D}/audio.wav'))
     print('тело',round(t,2),'конец',round(TE,2),'всего',round(TT,2),'громкость',round(gb,1),round(ge,1)); return P,t,TE,TT
 def tochnye(out,a,b,t,p):  # время слов от большой распознавалки: slova.json рядом с cfg — [[слово,начало,конец],…] в секундах сырой записи (19.12.2026)
     f=f'{D}/slova.json'
