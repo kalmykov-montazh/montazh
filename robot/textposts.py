@@ -654,6 +654,23 @@ SPECIFIC['война'] = 'война'
 # Фото с этим тегом робот не берёт никогда (дети, чеки, чужие лица крупно, дубли) — 09.11.2026
 SKIP_TAG = 'не публиковать'
 MIN_SCORE = 2.0   # слабое совпадение — не тема, берём нейтральный город/море
+# 23.12.2026 (по «да» Евгения): фото по главному слову подсказки нет — общее слово («дом», «люди», «работа») темой
+# не считаем, берём спокойный вид города. Раньше второе слово «дом» давало 2.5 ≥ MIN_SCORE, и к посту про собаку
+# ушла витрина с кроватями. Точное второе слово («банк», «кафе») по-прежнему годится. Копия — textposts.py.bak-2312foto
+WEAK_HINT = {'дом', 'люди', 'работа', 'отдых', 'реклама', 'витрина'}
+# На нейтральном фото не должно быть своего сюжета: витрины, вывески, толпа, стройка и т. п.
+NOT_CALM = {'магазин', 'витрина', 'реклама', 'цены', 'покупки', 'салон красоты', 'чёрная пятница', 'мусор', 'толпа',
+            'стройка', 'граффити', 'юмор', 'киоск', 'госучреждение', 'администрация', 'флаги', 'табличка', 'рынок',
+            'объявления', 'агентство', 'продажа', 'аренда', 'услуги', 'школа', 'работа', 'церковь', 'автобус',
+            'такси', 'велосипед', 'авто', 'машина', 'транспорт', 'мотоцикл', 'дубль кадра', 'отель', 'афиша', 'чек'}
+
+def _hint_miss(meta, wanted, tags):
+    """Подсказка есть, а у лучшего фото из неё совпали только общие слова, главного нет."""
+    first = re.split(r'[,;]', meta.get('фото-тема') or '')[0].strip().lower()
+    if not first or first in tags:
+        return False
+    hit = {k for k in wanted if k in tags}
+    return bool(hit) and hit <= WEAK_HINT
 
 def _score(wanted, tags):
     hit = sorted((v for k, v in wanted.items() if k in tags), reverse=True)
@@ -740,10 +757,11 @@ def _pick_photo(meta, text=''):
         rest = sorted((f for f in files if f.name in untagged), key=lambda f: (f.stat().st_mtime, f.name))
         return rest[0] if rest else None
     best = max(p[0] for p in pool)
-    if best >= MIN_SCORE:
-        cand = [p for p in pool if p[0] == best]
-    else:  # тема не угадана — спокойный город/море, без людей в палатках
-        cand = [p for p in pool if p[2] & set(NEUTRAL) and not (p[2] & set(SPECIFIC))] \
+    cand = [p for p in pool if p[0] == best and not _hint_miss(meta, wanted, p[2])] if best >= MIN_SCORE else []
+    if not cand:  # тема не угадана — спокойный город/море, без людей в палатках
+        calm = [p for p in pool if p[2] & set(NEUTRAL) and not (p[2] & (set(SPECIFIC) | NOT_CALM))]
+        cand = [p for p in calm if 'валенсия' in p[2] and p[2] & {'город', 'улица', 'архитектура'} and 'пляж' not in p[2]] or calm \
+            or [p for p in pool if p[2] & set(NEUTRAL) and not (p[2] & set(SPECIFIC))] \
             or [p for p in pool if p[2] & set(NEUTRAL)] or pool
         how = 'тема не найдена, нейтральное'
     cand.sort(key=lambda p: (p[1].stat().st_mtime, p[1].name))
