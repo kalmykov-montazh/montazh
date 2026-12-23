@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-23T17:43Z",
+ "obnovleno": "2026-12-23T18:03Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 18 свежих",
-  "RTVE: 0 подходящих из 74 свежих",
-  "El País: 5 подходящих из 11 свежих",
-  "El Mundo: 4 подходящих из 11 свежих",
-  "20minutos: 4 подходящих из 22 свежих",
-  "Europa Press: 1 подходящих из 2 свежих",
+  "EFE: 1 подходящих из 17 свежих",
+  "RTVE: 0 подходящих из 57 свежих",
+  "El País: 4 подходящих из 12 свежих",
+  "El Mundo: 2 подходящих из 11 свежих",
+  "20minutos: 2 подходящих из 16 свежих",
+  "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
@@ -22,43 +22,19 @@
     "Europa Press",
     "RTVE"
    ],
-   "pervoe": "2026-12-23T11:51Z",
+   "pervoe": "2026-12-23T12:18Z",
    "poslednee": "2026-12-23T16:56Z",
    "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/23/6b2b8e5de4d4d8376b8b45ae.html",
-    "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html",
-    "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html",
-    "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html",
     "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOZE41UmdpbF9MU1dtRHp1RHpiRlJkZTUzLXZraUotSFRZRjZlUmJrZnV3VWd5SGkzM0lJQmdObzVkQUVNZWhVM3lLakFOMUZNOVFXcUVYbF9WZGY1ZVNHbldZdVhpOXFwN1QxeGlxNTRaVzZLOXVzQ2dFeC0tZW5PSGhYN0tvTWNyM0dVU2dTX0d0QWs3SW5nV1B1UzVXV2NmWlY4NzN4aElRR1BzUE1TTDNIdnBPS01qaGFaVW9fYzMtcVZ1ZGRWR2l2d1VnSkpiY29JVkpXWDA4eFJ3eW5mV0t2ampwMm45RVU5Z1l3d3FtbTNLRFRkbUh3NEZrWW16clFVcXpLb0dpbmY4TC11WjF0LWNEcFVTWF9sTVhvWjRVWVJkRGZmQmFmd2pOX0dlcko3ekg5Z0JxLWFfa2lhVVBTMW9pd3h2b2M2eHk1bHNab2FOYUFrZA?oc=5",
     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM2RieWVpbFNfV2pWenI1UVJMQURZWkRGZzBsWlZXbFc4Nkh3X0s2ZlZBVjQyd0pMSHBORFNNRVNwdkM4T0ZabE44VlhfLS1Rb0s2czlqakdqcnJoX3R5YkNBRWl4OVViTzI1dm9DaFFja2R4ZGt1bGRVeFAyd2xscnBaNWdBWDFOa05ab1ZvT1I2bUt2X3BvNnAxLWJKeWJ5VExXZTRPcFEzQmJwQXBvTkNtRko4LTFIQW1MY3pZbXJMOURFaVYwR05xSGRia2xCM2ZCLW53?oc=5",
     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM2RieWVpbFNfV2pWenI1UVJMQURZWkRGZzBsWlZXbFc4Nkh3X0s2ZlZBVjQyd0pMSHBORFNNRVNwdkM4T0ZabE44VlhfLS1Rb0s2czlqakdqcnJoX3R5YkNBRWl4OVViTzI1dm9DaFFja2R4ZGt1bGRVeFAyd2xscnBaNWdBWDFOa05ab1ZvT1I2bUt2X3BvNnAxLWJKeWJ5VExXZTRPcFEzQmJwQXBvTkNtRko4LTFIQW1MY3pZbXJMOURFaVYwR05xSGRia2xCM2ZCLW53?oc=5",
-    "https://www.europapress.es/nacional/noticia-alvarez-toledo-acepta-congreso-acatamientos-catalan-imperativo-legal-doctrina-tc-20261223133200.html"
+    "https://www.europapress.es/nacional/noticia-alvarez-toledo-acepta-congreso-acatamientos-catalan-imperativo-legal-doctrina-tc-20261223133200.html",
+    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdDd1Tm0ydVpPWWpoZlVfWDUzVzAzNThKcGVUWVAzbDdoSzhXei1iNEF1ZGpGV01zOS0tUkwtMEt1aG12TXhCSHhscUQ1TkxhZ1NBX0RackZoNXdUVGFveEw1a2FYOWViQTZPSDQyMy0yMWVybmpQMEYyZkhzbnJreXhwbjRJQQ?oc=5",
+    "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html",
+    "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html"
    ],
    "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Feijóo y Abascal sellan su hermandad en la Mesa del Congreso con Álvarez de Toledo presidenta y Pepa Millán de número dos",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b8e5de4d4d8376b8b45ae.html",
-     "vremya": "2026-12-23T11:51Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Vox sorprende con la vicepresidencia del Congreso para Pepa Millán: abre un hueco en la portavocía y cae de las quinielas para ministerios",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html",
-     "vremya": "2026-12-23T11:55Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Vox sorprende con la vicepresidencia del Congreso para Pepa Millán y nombra portavoz a Carlos Hernández Quero",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html",
-     "vremya": "2026-12-23T11:58Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Vox sorprende con la vicepresidencia del Congreso para Pepa Millán y elige a Carlos Hernández Quero como portavoz",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html",
-     "vremya": "2026-12-23T11:58Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "🔶La nueva presidenta de la Cámara Baja, Cayetana Álvarez de Toledo, anuncia que impulsará la reforma del Reglamento del Congreso: \"Esta tiene que ser la legislatura de la regeneración (...) que las leyes vuelvan a ser verdaderamente de esta Cámara, q - RTVE Stories",
@@ -127,21 +103,9 @@
     },
     {
      "izd": "RTVE",
-     "zagolovok": "La nueva legislatura echa a andar con las Cortes en manos de PP y Vox y la investidura de Feijóo en el horizonte - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZUVuXzFqS0lublhGMjBhaUlGVVNiX09qMDJCbENNSUVrMnFrWDU4ZVFVcHN1TEN6NUZZZkY0RG9HOTUzalZmNXdKelBfMGM1cVBWdEc5Q0N0OUlrRmxrSk9PYTRjNzg5Y0RBNDl5SC1FT2lYOWt3THJXY00tVkxHYUp0WjA0eFpDTXc4OVYzU0Y?oc=5",
-     "vremya": "2026-12-23T13:27Z"
-    },
-    {
-     "izd": "RTVE",
      "zagolovok": "Cayetana Álvarez de Toledo ha sido elegida como presidenta del Congreso. - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRGd1LTFhaDQ5WV9RVV9Idkx2c0ZQb0FwZWlORFdnX3Z2MjdTTzBfWUo2aktLWEtiRUhlV0pEckNzUUNzcGRMMEdnaTlCbUVwam0yUThSYWtuSzRzZ21QMHl3WU9BQUVJbEtsN25VVkJVQnFDSVNkT1dtbEhSMzdiM0JJVjZrazdOZHhiOWdKajVZM1E1ZnROdFE1V291X2FYanFFOHdGcWFZb19PNDNwREJmUUJfeFdIRHlxV05NVm1GcWFla0E?oc=5",
      "vremya": "2026-12-23T13:36Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Vox nombra portavoz en el Congreso a Carlos Hernández Quero y mantiene a Figaredo como 'número dos'",
-     "ssylka": "https://www.europapress.es/nacional/noticia-vox-nombra-portavoz-congreso-carlos-hernandez-quero-mantiene-figaredo-numero-dos-20261223144047.html",
-     "vremya": "2026-12-23T13:40Z"
     },
     {
      "izd": "20minutos",
@@ -162,34 +126,10 @@
      "vremya": "2026-12-23T13:54Z"
     },
     {
-     "izd": "El País",
-     "zagolovok": "Pepa Millán, vicepresidenta primera del Congreso de los Diputados",
-     "ssylka": "https://elpais.com/espana/2026-12-23/pepa-millan-vicepresidenta-primera-del-congreso-de-los-diputados.html",
-     "vremya": "2026-12-23T14:00Z"
-    },
-    {
      "izd": "RTVE",
      "zagolovok": "El blanco impoluto de Álvarez de Toledo, el juego de sillas y la emoción de un 'primer día de colegio' en el Congreso - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa1ByNjAtTVZTQWVVbHV0ajlQOXE0UTNsOGthRzBsZVI2U3NscWE3NTdkc19NSWVDTFA0T0ZPV25IUTFHZnFkZlBzak9ncWNTLVZnQVN6aTZhZG9WR2YxeXlwOEJYT3pKOEI3bXpJVDVVTUozRUdkM1BDWVNTMWVhRWkwOFNvalI1RGltMVZtLUNPNkNwdWhaUlhoZkx2UE9JbVFuaHl5SDI5X1dPRC1Ea28wUE5CVjJRTFhJTFJHdWZYUkMtaDlIR0hycnc?oc=5",
      "vremya": "2026-12-23T14:09Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Vox nombra a Carlos Hernández Quero como portavoz en el Congreso en sustitución de Pepa Millán",
-     "ssylka": "https://www.20minutos.es/nacional/vox-nombra-carlos-hernandez-quero-como-portavoz-congreso-sustitucion-pepa-millan_7077243_0.html",
-     "vremya": "2026-12-23T14:16Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Feijóo mantiene a Ester Muñoz como portavoz en el Congreso y habrá cambio en Senado al entrar Alicia García en la Mesa",
-     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-mantiene-ester-munoz-portavoz-congreso-habra-cambio-senado-entrar-alicia-garcia-mesa-20261223151733.html",
-     "vremya": "2026-12-23T14:17Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Vox nombra a Hernández Quero como portavoz en el Congreso en sustitución de Pepa Millán - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tVUlaWGRGelphYmNCaksxeEoyT1RFNHJ3VGFRUER1NVVicDBkTWZicW1LajFnd2RDYk9ZeXBsbFBIT1RxVHFSd0U0eGpSci1wamtTRXRTODBqNXFSdHlLbXZlU0ZLMjdRUWxPaHd2OA?oc=5",
-     "vremya": "2026-12-23T14:30Z"
     },
     {
      "izd": "El País",
@@ -202,61 +142,6 @@
      "zagolovok": "Última hora de la actualidad política, en directo | El Rey recibe esta tarde a los presidentes del Congreso y Senado",
      "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
      "vremya": "2026-12-23T15:09Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El PSOE y las izquierdas cargan contra la prohibición de las lenguas cooficiales en el Congreso: “Mal vamos”",
-     "ssylka": "https://elpais.com/espana/2026-12-23/el-psoe-y-las-izquierdas-cargan-contra-la-prohibicion-de-las-lenguas-cooficiales-en-el-congreso-mal-vamos.html",
-     "vremya": "2026-12-23T16:56Z"
-    }
-   ]
-  },
-  {
-   "tema": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
-   "izdaniy": 5,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "El Mundo",
-    "El País",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-23T12:34Z",
-   "poslednee": "2026-12-23T16:27Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
-    "https://www.europapress.es/nacional/noticia-feijoo-situa-investidura-semana-11-enero-poco-antes-consejo-europeo-bruselas-20261223134524.html",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaU1Oa2tTajhZay0tOE9tdkd6MWU3bHdaZnFDNUdXQmd6Sk1kUzJ2UDBjSVNkV3RQNXV4QkxVckMxek1DbmlIa2VMWGhNcFlvcDVDYi1wVmFiSHQzRWp4MHZVbzNIcm1jaEljag?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
-    "https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html",
-    "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html",
-    "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El PP quiere que la investidura de Feijóo se celebre el 11 y el 12 de enero",
-     "ssylka": "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
-     "vremya": "2026-12-23T12:34Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Feijóo sitúa su investidura la semana del 11 de enero, poco antes del Consejo Europeo en Bruselas",
-     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-situa-investidura-semana-11-enero-poco-antes-consejo-europeo-bruselas-20261223134524.html",
-     "vremya": "2026-12-23T12:45Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Feijóo prevé que su investidura como presidente del Gobierno sea la semana del 11 de enero - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaU1Oa2tTajhZay0tOE9tdkd6MWU3bHdaZnFDNUdXQmd6Sk1kUzJ2UDBjSVNkV3RQNXV4QkxVckMxek1DbmlIa2VMWGhNcFlvcDVDYi1wVmFiSHQzRWp4MHZVbzNIcm1jaEljag?oc=5",
-     "vremya": "2026-12-23T14:23Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5",
-     "vremya": "2026-12-23T14:59Z"
     },
     {
      "izd": "EFE",
@@ -281,6 +166,50 @@
      "zagolovok": "La mayoría de PP y Vox destituye al letrado de confianza de Armengol y propone reducir el dinero a los grupos del Congreso",
      "ssylka": "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html",
      "vremya": "2026-12-23T15:55Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El PSOE y las izquierdas cargan contra la prohibición de las lenguas cooficiales en el Congreso: “Mal vamos”",
+     "ssylka": "https://elpais.com/espana/2026-12-23/el-psoe-y-las-izquierdas-cargan-contra-la-prohibicion-de-las-lenguas-cooficiales-en-el-congreso-mal-vamos.html",
+     "vremya": "2026-12-23T16:56Z"
+    }
+   ]
+  },
+  {
+   "tema": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
+   "izdaniy": 4,
+   "izdaniya": [
+    "EFE",
+    "El Mundo",
+    "El País",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-23T12:34Z",
+   "poslednee": "2026-12-23T16:27Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
+    "https://www.europapress.es/nacional/noticia-feijoo-situa-investidura-semana-11-enero-poco-antes-consejo-europeo-bruselas-20261223134524.html",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaU1Oa2tTajhZay0tOE9tdkd6MWU3bHdaZnFDNUdXQmd6Sk1kUzJ2UDBjSVNkV3RQNXV4QkxVckMxek1DbmlIa2VMWGhNcFlvcDVDYi1wVmFiSHQzRWp4MHZVbzNIcm1jaEljag?oc=5",
+    "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El PP quiere que la investidura de Feijóo se celebre el 11 y el 12 de enero",
+     "ssylka": "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
+     "vremya": "2026-12-23T12:34Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Feijóo sitúa su investidura la semana del 11 de enero, poco antes del Consejo Europeo en Bruselas",
+     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-situa-investidura-semana-11-enero-poco-antes-consejo-europeo-bruselas-20261223134524.html",
+     "vremya": "2026-12-23T12:45Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Feijóo prevé que su investidura como presidente del Gobierno sea la semana del 11 de enero - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaU1Oa2tTajhZay0tOE9tdkd6MWU3bHdaZnFDNUdXQmd6Sk1kUzJ2UDBjSVNkV3RQNXV4QkxVckMxek1DbmlIa2VMWGhNcFlvcDVDYi1wVmFiSHQzRWp4MHZVbzNIcm1jaEljag?oc=5",
+     "vremya": "2026-12-23T14:23Z"
     },
     {
      "izd": "El Mundo",
@@ -330,6 +259,56 @@
      "zagolovok": "Álvarez de Toledo arranca sus reformas \"vigorosas\" en el Congreso y plantea reducir a la mitad la asignación económica a los grupos",
      "ssylka": "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html",
      "vremya": "2026-12-23T16:11Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
+   "izdaniy": 3,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-23T13:40Z",
+   "poslednee": "2026-12-23T14:59Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-vox-nombra-portavoz-congreso-carlos-hernandez-quero-mantiene-figaredo-numero-dos-20261223144047.html",
+    "https://www.20minutos.es/nacional/vox-nombra-carlos-hernandez-quero-como-portavoz-congreso-sustitucion-pepa-millan_7077243_0.html",
+    "https://www.europapress.es/nacional/noticia-feijoo-mantiene-ester-munoz-portavoz-congreso-habra-cambio-senado-entrar-alicia-garcia-mesa-20261223151733.html",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tVUlaWGRGelphYmNCaksxeEoyT1RFNHJ3VGFRUER1NVVicDBkTWZicW1LajFnd2RDYk9ZeXBsbFBIT1RxVHFSd0U0eGpSci1wamtTRXRTODBqNXFSdHlLbXZlU0ZLMjdRUWxPaHd2OA?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Vox nombra portavoz en el Congreso a Carlos Hernández Quero y mantiene a Figaredo como 'número dos'",
+     "ssylka": "https://www.europapress.es/nacional/noticia-vox-nombra-portavoz-congreso-carlos-hernandez-quero-mantiene-figaredo-numero-dos-20261223144047.html",
+     "vremya": "2026-12-23T13:40Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Vox nombra a Carlos Hernández Quero como portavoz en el Congreso en sustitución de Pepa Millán",
+     "ssylka": "https://www.20minutos.es/nacional/vox-nombra-carlos-hernandez-quero-como-portavoz-congreso-sustitucion-pepa-millan_7077243_0.html",
+     "vremya": "2026-12-23T14:16Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Feijóo mantiene a Ester Muñoz como portavoz en el Congreso y habrá cambio en Senado al entrar Alicia García en la Mesa",
+     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-mantiene-ester-munoz-portavoz-congreso-habra-cambio-senado-entrar-alicia-garcia-mesa-20261223151733.html",
+     "vremya": "2026-12-23T14:17Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Vox nombra a Hernández Quero como portavoz en el Congreso en sustitución de Pepa Millán - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tVUlaWGRGelphYmNCaksxeEoyT1RFNHJ3VGFRUER1NVVicDBkTWZicW1LajFnd2RDYk9ZeXBsbFBIT1RxVHFSd0U0eGpSci1wamtTRXRTODBqNXFSdHlLbXZlU0ZLMjdRUWxPaHd2OA?oc=5",
+     "vremya": "2026-12-23T14:30Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5",
+     "vremya": "2026-12-23T14:59Z"
     }
    ]
   },
@@ -598,6 +577,26 @@
    ]
   },
   {
+   "tema": "Pepa Millán, vicepresidenta primera del Congreso de los Diputados",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-23T14:00Z",
+   "poslednee": "2026-12-23T14:00Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-23/pepa-millan-vicepresidenta-primera-del-congreso-de-los-diputados.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Pepa Millán, vicepresidenta primera del Congreso de los Diputados",
+     "ssylka": "https://elpais.com/espana/2026-12-23/pepa-millan-vicepresidenta-primera-del-congreso-de-los-diputados.html",
+     "vremya": "2026-12-23T14:00Z"
+    }
+   ]
+  },
+  {
    "tema": "\"Juro\", \"prometo\", \"por imperativo legal\" o \"por la vivienda\": las distintas fórmulas de los diputados para acatar la Constitución",
    "izdaniy": 1,
    "izdaniya": [
@@ -641,6 +640,26 @@
      "zagolovok": "Cuánto cobrarán los diputados por formar parte de la Mesa del Congreso: el 'extra' para la presidenta, vicepresidentes y secretarios",
      "ssylka": "https://www.20minutos.es/nacional/sobresueldos-diputados-formar-parte-mesa-congreso_7077236_0.html",
      "vremya": "2026-12-23T13:33Z"
+    }
+   ]
+  },
+  {
+   "tema": "La nueva legislatura echa a andar con las Cortes en manos de PP y Vox y la investidura de Feijóo en el horizonte - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-23T13:27Z",
+   "poslednee": "2026-12-23T13:27Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZUVuXzFqS0lublhGMjBhaUlGVVNiX09qMDJCbENNSUVrMnFrWDU4ZVFVcHN1TEN6NUZZZkY0RG9HOTUzalZmNXdKelBfMGM1cVBWdEc5Q0N0OUlrRmxrSk9PYTRjNzg5Y0RBNDl5SC1FT2lYOWt3THJXY00tVkxHYUp0WjA0eFpDTXc4OVYzU0Y?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "La nueva legislatura echa a andar con las Cortes en manos de PP y Vox y la investidura de Feijóo en el horizonte - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZUVuXzFqS0lublhGMjBhaUlGVVNiX09qMDJCbENNSUVrMnFrWDU4ZVFVcHN1TEN6NUZZZkY0RG9HOTUzalZmNXdKelBfMGM1cVBWdEc5Q0N0OUlrRmxrSk9PYTRjNzg5Y0RBNDl5SC1FT2lYOWt3THJXY00tVkxHYUp0WjA0eFpDTXc4OVYzU0Y?oc=5",
+     "vremya": "2026-12-23T13:27Z"
     }
    ]
   },
@@ -808,26 +827,6 @@
      "zagolovok": "CCOO denuncia a Glovo, Uber Eats y sus flotas ante Trabajo por frenar el derecho a la huelga - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdUIyZjVUbXNrUFhIQ3lGSDlGb0F1bm5uWG9pQ3hWcWIySDBoQ2JqNktuQzc0OWx4ZFJ4TW9Kc0JBTUhwREpwa2R0dE5nODJJVmh4YnBDUVhEeXpXaE1uWDhWZWJUWUkxRXhOeUxxUkY2WFNtX19objlpNDJrSl81LU9KSGVCSGNReEd5LWFNM0oxSGFyMHdIZUg0Y0JTQQ?oc=5",
      "vremya": "2026-12-23T12:10Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Gala 'Inocente 2026' ayudará a los niños con discapacidad y a sus familias - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-23T11:52Z",
-   "poslednee": "2026-12-23T11:52Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2M5aHNneHE4T0JIaTZ4Y244WGlUTXJTR3F3Zm5MR1BnQlN5UzA5azZoOGxoVHh0bS1lSGlZUkQ3OUVqd040a3ZIZjdrSGdtZlZsU0JhZUJYemNzY3dJYnZmVXZENnEyRDRHSWJGUDUwb3p0a0J0NmRTVXhSekZzcnA2cFVublN6SU1PNExEaHN0dXhFQllsT3VYNWJRMm9SZkc3TG5uWHkzNlVQSy14Sg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "La Gala 'Inocente 2026' ayudará a los niños con discapacidad y a sus familias - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2M5aHNneHE4T0JIaTZ4Y244WGlUTXJTR3F3Zm5MR1BnQlN5UzA5azZoOGxoVHh0bS1lSGlZUkQ3OUVqd040a3ZIZjdrSGdtZlZsU0JhZUJYemNzY3dJYnZmVXZENnEyRDRHSWJGUDUwb3p0a0J0NmRTVXhSekZzcnA2cFVublN6SU1PNExEaHN0dXhFQllsT3VYNWJRMm9SZkc3TG5uWHkzNlVQSy14Sg?oc=5",
-     "vremya": "2026-12-23T11:52Z"
     }
    ]
   }
