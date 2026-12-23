@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-23T10:58Z",
+ "obnovleno": "2026-12-23T11:18Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 14 свежих",
-  "RTVE: 1 подходящих из 93 свежих",
-  "El País: 2 подходящих из 26 свежих",
-  "El Mundo: 4 подходящих из 12 свежих",
-  "20minutos: 1 подходящих из 25 свежих",
-  "Europa Press: 8 подходящих из 13 свежих",
-  "Expansión: 1 подходящих из 2 свежих"
+  "EFE: 1 подходящих из 18 свежих",
+  "RTVE: 2 подходящих из 99 свежих",
+  "El País: 3 подходящих из 27 свежих",
+  "El Mundo: 6 подходящих из 18 свежих",
+  "20minutos: 2 подходящих из 28 свежих",
+  "Europa Press: 6 подходящих из 8 свежих",
+  "Expansión: 1 подходящих из 3 свежих"
  ],
  "temy": [
   {
-   "tema": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo, presidenta del Congreso con el apoyo del PP y Vox",
+   "tema": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso - EFE - Agencia de noticias",
    "izdaniy": 5,
    "izdaniya": [
     "20minutos",
@@ -22,7 +22,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-23T06:22Z",
-   "poslednee": "2026-12-23T10:35Z",
+   "poslednee": "2026-12-23T10:52Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
     "https://www.europapress.es/nacional/noticia-nuevo-congreso-arranca-xvi-legislatura-diputados-acatando-constitucion-eligiendo-mesa-20261223074049.html",
@@ -87,23 +87,31 @@
      "zagolovok": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo, presidenta del Congreso con el apoyo del PP y Vox",
      "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
      "vremya": "2026-12-23T10:35Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
+     "vremya": "2026-12-23T10:52Z"
     }
    ]
   },
   {
-   "tema": "Montero cuestiona que Álvarez de Toledo presida el Congreso por su posición sobre la pluralidad territorial",
-   "izdaniy": 2,
+   "tema": "🔴El Congreso elige a Cayetana Álvarez de Toledo como presidenta con los votos de PP y Vox. - RTVE Stories",
+   "izdaniy": 3,
    "izdaniya": [
     "20minutos",
-    "Europa Press"
+    "Europa Press",
+    "RTVE"
    ],
    "pervoe": "2026-12-23T08:31Z",
-   "poslednee": "2026-12-23T08:53Z",
+   "poslednee": "2026-12-23T10:30Z",
    "ssylki": [
     "https://www.20minutos.es/nacional/habra-pinganillos-nuevo-congreso-nueva-presidenta-alvarez-toledo-se-mostro-hace-unos-dias-partidaria-eliminarlos_7077011_0.html",
     "https://www.20minutos.es/nacional/habra-pinganillos-nuevo-congreso-nueva-presidenta-alvarez-toledo-se-mostro-hace-unos-dias-partidaria-eliminarlos_7077011_0.html",
     "https://www.europapress.es/nacional/noticia-adelante-andalucia-cuestiona-idoneidad-alvarez-toledo-presidir-congreso-perfil-ultra-20261223094014.html",
-    "https://www.europapress.es/nacional/noticia-montero-cuestiona-alvarez-toledo-presida-congreso-posicion-pluralidad-territorial-20261223095329.html"
+    "https://www.europapress.es/nacional/noticia-montero-cuestiona-alvarez-toledo-presida-congreso-posicion-pluralidad-territorial-20261223095329.html",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTGV0U0xCNWcyZ2NpYVdOMEtmQUU0Y3BIQmpteHZoVnpkT3FxZS1MQkdHVVVuRlZjbEJLVjAzd2lPdGFyWjdfY2hmZENtWGVTNElPWEJBVl9xcWVnaHdCdl9hM1ZmbWFmZ1A3bk1XYzVwQ2JvNnNzemVmM0pvVFlQZ2FUSlBmWENGanlyYlVLWnl0eGNiSVRrRW90eGpSWWk4aGw1WW9vMnQzTWw1bkluUmlVVS1VVWU0czlNNGJKeFNMQ2RyVktpZmJQSkNzbXlkVENjWmZxWkUzb3dGLXhtaQ?oc=5"
    ],
    "zametki": [
     {
@@ -129,6 +137,112 @@
      "zagolovok": "Montero cuestiona que Álvarez de Toledo presida el Congreso por su posición sobre la pluralidad territorial",
      "ssylka": "https://www.europapress.es/nacional/noticia-montero-cuestiona-alvarez-toledo-presida-congreso-posicion-pluralidad-territorial-20261223095329.html",
      "vremya": "2026-12-23T08:53Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔴El Congreso elige a Cayetana Álvarez de Toledo como presidenta con los votos de PP y Vox. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTGV0U0xCNWcyZ2NpYVdOMEtmQUU0Y3BIQmpteHZoVnpkT3FxZS1MQkdHVVVuRlZjbEJLVjAzd2lPdGFyWjdfY2hmZENtWGVTNElPWEJBVl9xcWVnaHdCdl9hM1ZmbWFmZ1A3bk1XYzVwQ2JvNnNzemVmM0pvVFlQZ2FUSlBmWENGanlyYlVLWnl0eGNiSVRrRW90eGpSWWk4aGw1WW9vMnQzTWw1bkluUmlVVS1VVWU0czlNNGJKeFNMQ2RyVktpZmJQSkNzbXlkVENjWmZxWkUzb3dGLXhtaQ?oc=5",
+     "vremya": "2026-12-23T10:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "Abascal aleja la idea de que su partido entre en el Gobierno sin él si hay coalición: \"Donde esté Vox, estaré yo\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-23T11:03Z",
+   "poslednee": "2026-12-23T11:03Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/23/6b2b9c0be85ece8b1a8b456e.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Abascal aleja la idea de que su partido entre en el Gobierno sin él si hay coalición: \"Donde esté Vox, estaré yo\"",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b9c0be85ece8b1a8b456e.html",
+     "vremya": "2026-12-23T11:03Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno de Aragón cesa a su director de Gestión Ambiental después de que la Guardia Civil destapara su estrecha relación con el fundador de Forestalia",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-23T11:03Z",
+   "poslednee": "2026-12-23T11:03Z",
+   "ssylki": [
+    "https://www.elmundo.es/aragon/2026/12/23/6b2ba319fdddff41548b45b8.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Gobierno de Aragón cesa a su director de Gestión Ambiental después de que la Guardia Civil destapara su estrecha relación con el fundador de Forestalia",
+     "ssylka": "https://www.elmundo.es/aragon/2026/12/23/6b2ba319fdddff41548b45b8.html",
+     "vremya": "2026-12-23T11:03Z"
+    }
+   ]
+  },
+  {
+   "tema": "CC OO acusa a Glovo y Uber Eats de reforzar las subcontratas para “obstruir” la huelga de repartidores del día de Navidad",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-23T10:59Z",
+   "poslednee": "2026-12-23T10:59Z",
+   "ssylki": [
+    "https://elpais.com/economia/2026-12-23/cc-oo-acusa-a-glovo-y-uber-eats-de-reforzar-las-subcontratas-para-obstruir-la-huelga-de-repartidores-del-dia-de-navidad.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "CC OO acusa a Glovo y Uber Eats de reforzar las subcontratas para “obstruir” la huelga de repartidores del día de Navidad",
+     "ssylka": "https://elpais.com/economia/2026-12-23/cc-oo-acusa-a-glovo-y-uber-eats-de-reforzar-las-subcontratas-para-obstruir-la-huelga-de-repartidores-del-dia-de-navidad.html",
+     "vremya": "2026-12-23T10:59Z"
+    }
+   ]
+  },
+  {
+   "tema": "Vox coloca a Pepa Millán, su portavoz en el Congreso, en una Vicepresidencia de la Cámara",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-23T10:55Z",
+   "poslednee": "2026-12-23T10:55Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-vox-coloca-pepa-millan-portavoz-congreso-vicepresidencia-camara-20261223115534.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Vox coloca a Pepa Millán, su portavoz en el Congreso, en una Vicepresidencia de la Cámara",
+     "ssylka": "https://www.europapress.es/nacional/noticia-vox-coloca-pepa-millan-portavoz-congreso-vicepresidencia-camara-20261223115534.html",
+     "vremya": "2026-12-23T10:55Z"
+    }
+   ]
+  },
+  {
+   "tema": "Gabriel Rufián asegura que ERC desobedecerá si se eliminan los 'pinganillos' en el Congreso",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-23T10:53Z",
+   "poslednee": "2026-12-23T10:53Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/rufian-afirma-que-erc-desobedecera-si-se-eliminan-los-pinganillos-congreso_7077108_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Gabriel Rufián asegura que ERC desobedecerá si se eliminan los 'pinganillos' en el Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/rufian-afirma-que-erc-desobedecera-si-se-eliminan-los-pinganillos-congreso_7077108_0.html",
+     "vremya": "2026-12-23T10:53Z"
     }
    ]
   },
@@ -149,6 +263,26 @@
      "zagolovok": "China exhíbe su control sobre las materias primas estratégicas para fabricar chips multando a dos empresas niponas",
      "ssylka": "https://elpais.com/internacional/2026-12-23/china-exhibe-su-control-sobre-las-materias-primas-estrategicas-para-fabricar-chips-multando-a-dos-empresas-niponas.html",
      "vremya": "2026-12-23T10:38Z"
+    }
+   ]
+  },
+  {
+   "tema": "Lotería de Navidad 2026: ¿cuánto dinero del premio se queda Hacienda? - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-23T10:23Z",
+   "poslednee": "2026-12-23T10:23Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUDAzMVRYb005UURTS3hITmd4Zm9TeS1iWWlBYXY2YTUtaWhIQjJ5U1hodktCN2VpLVpoMXlSaGkteUFiZFFER0pYYkxMTGhXQ3FMTHNISnFnZmtyNjJzbzJYZll2ajhDMTZGMDZjV2RsNC1XbzFONmM4ZGp5VTUtY09XWklqVVdyNzNPeUg0d2x2N2h0c0hhQmR3?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Lotería de Navidad 2026: ¿cuánto dinero del premio se queda Hacienda? - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUDAzMVRYb005UURTS3hITmd4Zm9TeS1iWWlBYXY2YTUtaWhIQjJ5U1hodktCN2VpLVpoMXlSaGkteUFiZFFER0pYYkxMTGhXQ3FMTHNISnFnZmtyNjJzbzJYZll2ajhDMTZGMDZjV2RsNC1XbzFONmM4ZGp5VTUtY09XWklqVVdyNzNPeUg0d2x2N2h0c0hhQmR3?oc=5",
+     "vremya": "2026-12-23T10:23Z"
     }
    ]
   },
