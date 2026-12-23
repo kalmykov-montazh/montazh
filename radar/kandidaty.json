@@ -1,118 +1,37 @@
 {
- "obnovleno": "2026-12-23T12:19Z",
+ "obnovleno": "2026-12-23T12:39Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 22 свежих",
-  "RTVE: 6 подходящих из 69 свежих",
-  "El País: 3 подходящих из 26 свежих",
-  "El Mundo: 7 подходящих из 22 свежих",
-  "20minutos: 11 подходящих из 32 свежих",
-  "Europa Press: 2 подходящих из 2 свежих",
+  "EFE: 5 подходящих из 28 свежих",
+  "RTVE: 4 подходящих из 48 свежих",
+  "El País: 5 подходящих из 23 свежих",
+  "El Mundo: 9 подходящих из 20 свежих",
+  "20minutos: 13 подходящих из 33 свежих",
+  "Europa Press: 2 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
   {
-   "tema": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso - EFE - Agencia de noticias",
+   "tema": "Así queda la mesa del Congreso: Álvarez de Toledo será presidenta con Millán, Armengol, Simancas y Olano de vicepresidentes - RTVE.es",
    "izdaniy": 5,
    "izdaniya": [
     "20minutos",
     "EFE",
-    "El País",
+    "El Mundo",
     "Europa Press",
     "RTVE"
    ],
-   "pervoe": "2026-12-23T06:22Z",
-   "poslednee": "2026-12-23T10:52Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
-    "https://www.europapress.es/nacional/noticia-nuevo-congreso-arranca-xvi-legislatura-diputados-acatando-constitucion-eligiendo-mesa-20261223074049.html",
-    "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-constitucion-congreso-senado-negociaciones-pp-vox-20261223075950.html",
-    "https://www.20minutos.es/nacional/ultima-hora-directo-congreso-senado-constitucion-mesa-video_7076972_6.html",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPODlpVUVONTRURmVjVDRYUHZzcEZQU2U2dDEweFZFNzdVcjhDZ2VDeEZxT1Zoc2tUQzdOeEdudmM3ZDFkajZhd3B0Z0JXUWExM2dwZnBwaktCZERHQzVwVjhYUTJEekN2UVR5R2tnNmlJWTBpV2Q2YWJUZ3Z0TGZ4Tm8yN1V6SWxUbjNHUVB4a2twbEZ2dlFoZ2QxQVNPQWlwYllUa2gyWDZVbGY0WmJncWlwb3Y?oc=5",
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05dVVmeWR1WTRJZ0RfWDhIRzIyWC0wSkdQMUtadTVDbXc0SlZBQjNUbUdVU1M5TTIxaHdiSFhpSTJWVElkMlZad3VKYThocnVmMzM2WTlmTEFsMDlpUFVz?oc=5",
-    "https://elpais.com/espana/2026-12-23/la-constitucion-del-congreso-y-el-senado-programa-en-directo.html",
-    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La constitución del Congreso y el Senado da inicio a la XVI legislatura - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
-     "vremya": "2026-12-23T06:22Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El nuevo Congreso arranca la XVI Legislatura con los diputados acatando la Constitución y eligiendo a su Mesa",
-     "ssylka": "https://www.europapress.es/nacional/noticia-nuevo-congreso-arranca-xvi-legislatura-diputados-acatando-constitucion-eligiendo-mesa-20261223074049.html",
-     "vremya": "2026-12-23T06:40Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Última hora de la actualidad política, en directo: constitución del Congreso y del Senado y negociaciones PP-Vox",
-     "ssylka": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-constitucion-congreso-senado-negociaciones-pp-vox-20261223075950.html",
-     "vremya": "2026-12-23T06:59Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Última hora de Congreso y Senado, en directo | La constitución del Congreso y el Senado da inicio a la XVI legislatura",
-     "ssylka": "https://www.20minutos.es/nacional/ultima-hora-directo-congreso-senado-constitucion-mesa-video_7076972_6.html",
-     "vremya": "2026-12-23T07:07Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Constitución de las Cortes Generales, en directo hoy: el Congreso y el Senado surgidos del 29N inician su andadura - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPODlpVUVONTRURmVjVDRYUHZzcEZQU2U2dDEweFZFNzdVcjhDZ2VDeEZxT1Zoc2tUQzdOeEdudmM3ZDFkajZhd3B0Z0JXUWExM2dwZnBwaktCZERHQzVwVjhYUTJEekN2UVR5R2tnNmlJWTBpV2Q2YWJUZ3Z0TGZ4Tm8yN1V6SWxUbjNHUVB4a2twbEZ2dlFoZ2QxQVNPQWlwYllUa2gyWDZVbGY0WmJncWlwb3Y?oc=5",
-     "vremya": "2026-12-23T07:23Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "¿Por qué es tan importante el reparto de la Mesa del Congreso? Llega el primer pacto de poder entre PP y Vox - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05dVVmeWR1WTRJZ0RfWDhIRzIyWC0wSkdQMUtadTVDbXc0SlZBQjNUbUdVU1M5TTIxaHdiSFhpSTJWVElkMlZad3VKYThocnVmMzM2WTlmTEFsMDlpUFVz?oc=5",
-     "vremya": "2026-12-23T07:33Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "La constitución del Congreso y el Senado | Programa en directo",
-     "ssylka": "https://elpais.com/espana/2026-12-23/la-constitucion-del-congreso-y-el-senado-programa-en-directo.html",
-     "vremya": "2026-12-23T07:44Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | El Congreso y el Senado inauguran la nueva legislatura",
-     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-23T08:52Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo, presidenta del Congreso con el apoyo del PP y Vox",
-     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-23T10:35Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
-     "vremya": "2026-12-23T10:52Z"
-    }
-   ]
-  },
-  {
-   "tema": "Vox sorprende con la vicepresidencia del Congreso para Pepa Millán: abre un hueco en la portavocía y cae de las quinielas para ministerios",
-   "izdaniy": 3,
-   "izdaniya": [
-    "20minutos",
-    "El Mundo",
-    "Europa Press"
-   ],
    "pervoe": "2026-12-23T10:55Z",
-   "poslednee": "2026-12-23T11:55Z",
+   "poslednee": "2026-12-23T12:20Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-vox-coloca-pepa-millan-portavoz-congreso-vicepresidencia-camara-20261223115534.html",
     "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
     "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
     "https://www.europapress.es/nacional/noticia-pepa-millan-francina-armengol-rafael-simancas-jaime-olano-nuevos-vicepresidentes-congreso-20261223123350.html",
     "https://www.elmundo.es/espana/2026/12/23/6b2b8e5de4d4d8376b8b45ae.html",
-    "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html"
+    "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM2RieWVpbFNfV2pWenI1UVJMQURZWkRGZzBsWlZXbFc4Nkh3X0s2ZlZBVjQyd0pMSHBORFNNRVNwdkM4T0ZabE44VlhfLS1Rb0s2czlqakdqcnJoX3R5YkNBRWl4OVViTzI1dm9DaFFja2R4ZGt1bGRVeFAyd2xscnBaNWdBWDFOa05ab1ZvT1I2bUt2X3BvNnAxLWJKeWJ5VExXZTRPcFEzQmJwQXBvTkNtRko4LTFIQW1MY3pZbXJMOURFaVYwR05xSGRia2xCM2ZCLW53?oc=5"
    ],
    "zametki": [
     {
@@ -134,6 +53,12 @@
      "vremya": "2026-12-23T11:21Z"
     },
     {
+     "izd": "EFE",
+     "zagolovok": "Cayetana Álvarez de Toledo, presidenta del Congreso, Pepa Millán vicepresidencia primera y Armengol segunda - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
+     "vremya": "2026-12-23T11:26Z"
+    },
+    {
      "izd": "Europa Press",
      "zagolovok": "Pepa Millán, Francina Armengol, Rafael Simancas y Jaime de Olano, nuevos vicepresidentes del Congreso",
      "ssylka": "https://www.europapress.es/nacional/noticia-pepa-millan-francina-armengol-rafael-simancas-jaime-olano-nuevos-vicepresidentes-congreso-20261223123350.html",
@@ -150,11 +75,133 @@
      "zagolovok": "Vox sorprende con la vicepresidencia del Congreso para Pepa Millán: abre un hueco en la portavocía y cae de las quinielas para ministerios",
      "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html",
      "vremya": "2026-12-23T11:55Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Así queda la mesa del Congreso: Álvarez de Toledo será presidenta con Millán, Armengol, Simancas y Olano de vicepresidentes - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM2RieWVpbFNfV2pWenI1UVJMQURZWkRGZzBsWlZXbFc4Nkh3X0s2ZlZBVjQyd0pMSHBORFNNRVNwdkM4T0ZabE44VlhfLS1Rb0s2czlqakdqcnJoX3R5YkNBRWl4OVViTzI1dm9DaFFja2R4ZGt1bGRVeFAyd2xscnBaNWdBWDFOa05ab1ZvT1I2bUt2X3BvNnAxLWJKeWJ5VExXZTRPcFEzQmJwQXBvTkNtRko4LTFIQW1MY3pZbXJMOURFaVYwR05xSGRia2xCM2ZCLW53?oc=5",
+     "vremya": "2026-12-23T12:20Z"
     }
    ]
   },
   {
-   "tema": "Cayetana Álvarez de Toledo, la nueva presidenta del Congreso: edad, estudios y trayectoria política",
+   "tema": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso - EFE - Agencia de noticias",
+   "izdaniy": 5,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El País",
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-23T06:59Z",
+   "poslednee": "2026-12-23T10:52Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-constitucion-congreso-senado-negociaciones-pp-vox-20261223075950.html",
+    "https://www.20minutos.es/nacional/ultima-hora-directo-congreso-senado-constitucion-mesa-video_7076972_6.html",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPODlpVUVONTRURmVjVDRYUHZzcEZQU2U2dDEweFZFNzdVcjhDZ2VDeEZxT1Zoc2tUQzdOeEdudmM3ZDFkajZhd3B0Z0JXUWExM2dwZnBwaktCZERHQzVwVjhYUTJEekN2UVR5R2tnNmlJWTBpV2Q2YWJUZ3Z0TGZ4Tm8yN1V6SWxUbjNHUVB4a2twbEZ2dlFoZ2QxQVNPQWlwYllUa2gyWDZVbGY0WmJncWlwb3Y?oc=5",
+    "https://elpais.com/espana/2026-12-23/la-constitucion-del-congreso-y-el-senado-programa-en-directo.html",
+    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-nueva-presidenta-congreso-edad-estudios-trayectoria-politica_7077101_0.html",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Última hora de la actualidad política, en directo: constitución del Congreso y del Senado y negociaciones PP-Vox",
+     "ssylka": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-constitucion-congreso-senado-negociaciones-pp-vox-20261223075950.html",
+     "vremya": "2026-12-23T06:59Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Última hora de Congreso y Senado, en directo | La constitución del Congreso y el Senado da inicio a la XVI legislatura",
+     "ssylka": "https://www.20minutos.es/nacional/ultima-hora-directo-congreso-senado-constitucion-mesa-video_7076972_6.html",
+     "vremya": "2026-12-23T07:07Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Constitución de las Cortes Generales, en directo hoy: el Congreso y el Senado surgidos del 29N inician su andadura - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPODlpVUVONTRURmVjVDRYUHZzcEZQU2U2dDEweFZFNzdVcjhDZ2VDeEZxT1Zoc2tUQzdOeEdudmM3ZDFkajZhd3B0Z0JXUWExM2dwZnBwaktCZERHQzVwVjhYUTJEekN2UVR5R2tnNmlJWTBpV2Q2YWJUZ3Z0TGZ4Tm8yN1V6SWxUbjNHUVB4a2twbEZ2dlFoZ2QxQVNPQWlwYllUa2gyWDZVbGY0WmJncWlwb3Y?oc=5",
+     "vremya": "2026-12-23T07:23Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "La constitución del Congreso y el Senado | Programa en directo",
+     "ssylka": "https://elpais.com/espana/2026-12-23/la-constitucion-del-congreso-y-el-senado-programa-en-directo.html",
+     "vremya": "2026-12-23T07:44Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | El Congreso y el Senado inauguran la nueva legislatura",
+     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-23T08:52Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo, presidenta del Congreso con el apoyo del PP y Vox",
+     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-23T10:35Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Cayetana Álvarez de Toledo, la nueva presidenta del Congreso: edad, estudios y trayectoria política",
+     "ssylka": "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-nueva-presidenta-congreso-edad-estudios-trayectoria-politica_7077101_0.html",
+     "vremya": "2026-12-23T10:42Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
+     "vremya": "2026-12-23T10:52Z"
+    }
+   ]
+  },
+  {
+   "tema": "El PP quiere que la investidura de Feijóo se celebre el 11 y el 12 de enero",
+   "izdaniy": 3,
+   "izdaniya": [
+    "20minutos",
+    "El Mundo",
+    "El País"
+   ],
+   "pervoe": "2026-12-23T09:36Z",
+   "poslednee": "2026-12-23T12:34Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
+    "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
+    "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
+    "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
+     "vremya": "2026-12-23T09:36Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Feijóo calcula que su investidura podría ser la semana del 11 de enero",
+     "ssylka": "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
+     "vremya": "2026-12-23T11:35Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Feijóo calcula que su investidura podría celebrarse la semana del 11 de enero",
+     "ssylka": "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
+     "vremya": "2026-12-23T11:35Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El PP quiere que la investidura de Feijóo se celebre el 11 y el 12 de enero",
+     "ssylka": "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
+     "vremya": "2026-12-23T12:34Z"
+    }
+   ]
+  },
+  {
+   "tema": "🔴El Congreso elige a Cayetana Álvarez de Toledo como presidenta con los votos de PP y Vox. - RTVE Stories",
    "izdaniy": 3,
    "izdaniya": [
     "20minutos",
@@ -162,14 +209,13 @@
     "RTVE"
    ],
    "pervoe": "2026-12-23T08:31Z",
-   "poslednee": "2026-12-23T10:42Z",
+   "poslednee": "2026-12-23T10:30Z",
    "ssylki": [
     "https://www.20minutos.es/nacional/habra-pinganillos-nuevo-congreso-nueva-presidenta-alvarez-toledo-se-mostro-hace-unos-dias-partidaria-eliminarlos_7077011_0.html",
     "https://www.20minutos.es/nacional/habra-pinganillos-nuevo-congreso-nueva-presidenta-alvarez-toledo-se-mostro-hace-unos-dias-partidaria-eliminarlos_7077011_0.html",
     "https://www.europapress.es/nacional/noticia-adelante-andalucia-cuestiona-idoneidad-alvarez-toledo-presidir-congreso-perfil-ultra-20261223094014.html",
     "https://www.europapress.es/nacional/noticia-montero-cuestiona-alvarez-toledo-presida-congreso-posicion-pluralidad-territorial-20261223095329.html",
-    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTGV0U0xCNWcyZ2NpYVdOMEtmQUU0Y3BIQmpteHZoVnpkT3FxZS1MQkdHVVVuRlZjbEJLVjAzd2lPdGFyWjdfY2hmZENtWGVTNElPWEJBVl9xcWVnaHdCdl9hM1ZmbWFmZ1A3bk1XYzVwQ2JvNnNzemVmM0pvVFlQZ2FUSlBmWENGanlyYlVLWnl0eGNiSVRrRW90eGpSWWk4aGw1WW9vMnQzTWw1bkluUmlVVS1VVWU0czlNNGJKeFNMQ2RyVktpZmJQSkNzbXlkVENjWmZxWkUzb3dGLXhtaQ?oc=5",
-    "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-nueva-presidenta-congreso-edad-estudios-trayectoria-politica_7077101_0.html"
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTGV0U0xCNWcyZ2NpYVdOMEtmQUU0Y3BIQmpteHZoVnpkT3FxZS1MQkdHVVVuRlZjbEJLVjAzd2lPdGFyWjdfY2hmZENtWGVTNElPWEJBVl9xcWVnaHdCdl9hM1ZmbWFmZ1A3bk1XYzVwQ2JvNnNzemVmM0pvVFlQZ2FUSlBmWENGanlyYlVLWnl0eGNiSVRrRW90eGpSWWk4aGw1WW9vMnQzTWw1bkluUmlVVS1VVWU0czlNNGJKeFNMQ2RyVktpZmJQSkNzbXlkVENjWmZxWkUzb3dGLXhtaQ?oc=5"
    ],
    "zametki": [
     {
@@ -201,27 +247,22 @@
      "zagolovok": "🔴El Congreso elige a Cayetana Álvarez de Toledo como presidenta con los votos de PP y Vox. - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTGV0U0xCNWcyZ2NpYVdOMEtmQUU0Y3BIQmpteHZoVnpkT3FxZS1MQkdHVVVuRlZjbEJLVjAzd2lPdGFyWjdfY2hmZENtWGVTNElPWEJBVl9xcWVnaHdCdl9hM1ZmbWFmZ1A3bk1XYzVwQ2JvNnNzemVmM0pvVFlQZ2FUSlBmWENGanlyYlVLWnl0eGNiSVRrRW90eGpSWWk4aGw1WW9vMnQzTWw1bkluUmlVVS1VVWU0czlNNGJKeFNMQ2RyVktpZmJQSkNzbXlkVENjWmZxWkUzb3dGLXhtaQ?oc=5",
      "vremya": "2026-12-23T10:30Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Cayetana Álvarez de Toledo, la nueva presidenta del Congreso: edad, estudios y trayectoria política",
-     "ssylka": "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-nueva-presidenta-congreso-edad-estudios-trayectoria-politica_7077101_0.html",
-     "vremya": "2026-12-23T10:42Z"
     }
    ]
   },
   {
-   "tema": "CCOO denuncia a Glovo, Uber Eats y sus flotas ante Trabajo por frenar el derecho a la huelga - EFE - Agencia de noticias",
+   "tema": "El precio de la gasolina marca su mínimo del año antes de la Navidad - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
     "EFE",
     "El País"
    ],
    "pervoe": "2026-12-23T10:59Z",
-   "poslednee": "2026-12-23T12:10Z",
+   "poslednee": "2026-12-23T12:28Z",
    "ssylki": [
     "https://elpais.com/economia/2026-12-23/cc-oo-acusa-a-glovo-y-uber-eats-de-reforzar-las-subcontratas-para-obstruir-la-huelga-de-repartidores-del-dia-de-navidad.html",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxQdUIyZjVUbXNrUFhIQ3lGSDlGb0F1bm5uWG9pQ3hWcWIySDBoQ2JqNktuQzc0OWx4ZFJ4TW9Kc0JBTUhwREpwa2R0dE5nODJJVmh4YnBDUVhEeXpXaE1uWDhWZWJUWUkxRXhOeUxxUkY2WFNtX19objlpNDJrSl81LU9KSGVCSGNReEd5LWFNM0oxSGFyMHdIZUg0Y0JTQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxQdUIyZjVUbXNrUFhIQ3lGSDlGb0F1bm5uWG9pQ3hWcWIySDBoQ2JqNktuQzc0OWx4ZFJ4TW9Kc0JBTUhwREpwa2R0dE5nODJJVmh4YnBDUVhEeXpXaE1uWDhWZWJUWUkxRXhOeUxxUkY2WFNtX19objlpNDJrSl81LU9KSGVCSGNReEd5LWFNM0oxSGFyMHdIZUg0Y0JTQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNFBISTZuMlJ5YU5vTUFVenc1LV9jcU5BY2FfOF85WER2Y1NkUFdXejZEOUFDTVhLb3FrVGgyYVp0ZVdzdlQzeUJ4WWF3VG1PbWNYTzZraTFzcW5XTERjVzZwV0h6MGd5MEFaWGVpMFVGWkVoWnNQTjB4TlliSjFMWUQ5by1QWmtiTVhr?oc=5"
    ],
    "zametki": [
     {
@@ -235,6 +276,40 @@
      "zagolovok": "CCOO denuncia a Glovo, Uber Eats y sus flotas ante Trabajo por frenar el derecho a la huelga - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdUIyZjVUbXNrUFhIQ3lGSDlGb0F1bm5uWG9pQ3hWcWIySDBoQ2JqNktuQzc0OWx4ZFJ4TW9Kc0JBTUhwREpwa2R0dE5nODJJVmh4YnBDUVhEeXpXaE1uWDhWZWJUWUkxRXhOeUxxUkY2WFNtX19objlpNDJrSl81LU9KSGVCSGNReEd5LWFNM0oxSGFyMHdIZUg0Y0JTQQ?oc=5",
      "vremya": "2026-12-23T12:10Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El precio de la gasolina marca su mínimo del año antes de la Navidad - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNFBISTZuMlJ5YU5vTUFVenc1LV9jcU5BY2FfOF85WER2Y1NkUFdXejZEOUFDTVhLb3FrVGgyYVp0ZVdzdlQzeUJ4WWF3VG1PbWNYTzZraTFzcW5XTERjVzZwV0h6MGd5MEFaWGVpMFVGWkVoWnNQTjB4TlliSjFMWUQ5by1QWmtiTVhr?oc=5",
+     "vremya": "2026-12-23T12:28Z"
+    }
+   ]
+  },
+  {
+   "tema": "Santiago Abascal descarta quedarse fuera del Gobierno si entra su partido",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El País",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-23T09:30Z",
+   "poslednee": "2026-12-23T12:22Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-abascal-adelanta-si-vox-entra-gobierno-estara-ejecutivo-20261223103043.html",
+    "https://elpais.com/espana/2026-12-23/santiago-abascal-descarta-quedarse-fuera-del-gobierno-si-entra-su-partido.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Abascal adelanta que, si Vox entra en el Gobierno, estará él en el Ejecutivo",
+     "ssylka": "https://www.europapress.es/nacional/noticia-abascal-adelanta-si-vox-entra-gobierno-estara-ejecutivo-20261223103043.html",
+     "vremya": "2026-12-23T09:30Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Santiago Abascal descarta quedarse fuera del Gobierno si entra su partido",
+     "ssylka": "https://elpais.com/espana/2026-12-23/santiago-abascal-descarta-quedarse-fuera-del-gobierno-si-entra-su-partido.html",
+     "vremya": "2026-12-23T12:22Z"
     }
    ]
   },
@@ -263,34 +338,6 @@
      "zagolovok": "Solo el 3,2% de los trabajadores secundaron la huelga general del 11N: Euskadi fue la comunidad con más respaldo - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWm1sSmllbWJiQW16VUtxZkY5UllubDBHRlZsVTl5cTV0YkdMa2t3NlBQR1pVY3VlYkUzNVd5UEZlNUJLWEduMjRUWDgtYWVsVldON1lmcFJ2YTk1a0p1WU9KVzc1SEVCdWlSNlp3UGstdkNtRkRKNXJJVnp6UXdMXzNXNElFMEpoY1pKZTNiTzRCTVpGNmFadWRLYjdFQnhyRjBSeg?oc=5",
      "vremya": "2026-12-23T11:37Z"
-    }
-   ]
-  },
-  {
-   "tema": "Feijóo calcula que su investidura podría ser la semana del 11 de enero",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-23T09:36Z",
-   "poslednee": "2026-12-23T11:35Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
-    "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
-     "vremya": "2026-12-23T09:36Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Feijóo calcula que su investidura podría ser la semana del 11 de enero",
-     "ssylka": "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
-     "vremya": "2026-12-23T11:35Z"
     }
    ]
   },
@@ -327,14 +374,15 @@
    "izdaniy": 2,
    "izdaniya": [
     "20minutos",
-    "RTVE"
+    "Europa Press"
    ],
    "pervoe": "2026-12-23T07:54Z",
    "poslednee": "2026-12-23T11:04Z",
    "ssylki": [
     "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
     "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
-    "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbUlydDRDYWtTdVlsdDNDVm9EX0dFTmt3ZTY4T29MTDhRS0RsMDN2Vi1uY1MwTFZDQkc1RmZJYzJmem1EMHNyTERlOEdYSzBhTE55RmtUYXhFVUN6cmtoN3FFaGtRRWpVeHhQOEZwWkFkUldmeVN6bEtmQlQ3TDhHcHFzd2tkOVFscjlQaHI1OVFqMEVBcDlCTTkwcmw2Y0FYM0lKdGI0NHc2UV9MSU5HNVRaQXdwUEJzaVU2S2JzRmg2LXpnVERzNXNIUkM4b3F6TEMwcGdHLUZvMmtMZ0thZGRhM2FIMVQ2Y1A0SU5ReDlTN3gwRnUwQTJhbDJJVVBMUElmVnh2dVZjRTZIS1E?oc=5",
+    "https://www.europapress.es/nacional/noticia-constituida-mesa-edad-dirigira-sesion-constitutiva-congreso-surgido-elecciones-29n-20261223100638.html",
+    "https://www.europapress.es/nacional/noticia-general-vox-abre-sesion-constitutiva-congreso-defendiendo-pluralidad-cierra-viva-espana-20261223103511.html",
     "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html",
     "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html"
    ],
@@ -352,10 +400,16 @@
      "vremya": "2026-12-23T07:54Z"
     },
     {
-     "izd": "RTVE",
-     "zagolovok": "El diputado de más edad, Alberto Asarta Cuevas (Vox), ha dado inicio a la legislatura en el Congreso al frente de la mesa de edad. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbUlydDRDYWtTdVlsdDNDVm9EX0dFTmt3ZTY4T29MTDhRS0RsMDN2Vi1uY1MwTFZDQkc1RmZJYzJmem1EMHNyTERlOEdYSzBhTE55RmtUYXhFVUN6cmtoN3FFaGtRRWpVeHhQOEZwWkFkUldmeVN6bEtmQlQ3TDhHcHFzd2tkOVFscjlQaHI1OVFqMEVBcDlCTTkwcmw2Y0FYM0lKdGI0NHc2UV9MSU5HNVRaQXdwUEJzaVU2S2JzRmg2LXpnVERzNXNIUkM4b3F6TEMwcGdHLUZvMmtMZ0thZGRhM2FIMVQ2Y1A0SU5ReDlTN3gwRnUwQTJhbDJJVVBMUElmVnh2dVZjRTZIS1E?oc=5",
-     "vremya": "2026-12-23T10:25Z"
+     "izd": "Europa Press",
+     "zagolovok": "Constituida la Mesa de Edad que dirigirá la sesión constitutiva del del Congreso surgido de las elecciones del 29N",
+     "ssylka": "https://www.europapress.es/nacional/noticia-constituida-mesa-edad-dirigira-sesion-constitutiva-congreso-surgido-elecciones-29n-20261223100638.html",
+     "vremya": "2026-12-23T09:06Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El general de Vox abre la sesión constitutiva del Congreso defendiendo la pluralidad y cierra con un \"¡Viva España!\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-general-vox-abre-sesion-constitutiva-congreso-defendiendo-pluralidad-cierra-viva-espana-20261223103511.html",
+     "vremya": "2026-12-23T09:35Z"
     },
     {
      "izd": "20minutos",
@@ -372,7 +426,115 @@
    ]
   },
   {
-   "tema": "El comentado chándal y cadena de Àlex Ramon, el diputado de ERC que ha llamado la atención en su estreno en el Congreso",
+   "tema": "El diputado de más edad, Alberto Asarta Cuevas (Vox), ha dado inicio a la legislatura en el Congreso al frente de la mesa de edad. - RTVE Stories",
+   "izdaniy": 2,
+   "izdaniya": [
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-23T06:40Z",
+   "poslednee": "2026-12-23T10:25Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-nuevo-congreso-arranca-xvi-legislatura-diputados-acatando-constitucion-eligiendo-mesa-20261223074049.html",
+    "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbUlydDRDYWtTdVlsdDNDVm9EX0dFTmt3ZTY4T29MTDhRS0RsMDN2Vi1uY1MwTFZDQkc1RmZJYzJmem1EMHNyTERlOEdYSzBhTE55RmtUYXhFVUN6cmtoN3FFaGtRRWpVeHhQOEZwWkFkUldmeVN6bEtmQlQ3TDhHcHFzd2tkOVFscjlQaHI1OVFqMEVBcDlCTTkwcmw2Y0FYM0lKdGI0NHc2UV9MSU5HNVRaQXdwUEJzaVU2S2JzRmg2LXpnVERzNXNIUkM4b3F6TEMwcGdHLUZvMmtMZ0thZGRhM2FIMVQ2Y1A0SU5ReDlTN3gwRnUwQTJhbDJJVVBMUElmVnh2dVZjRTZIS1E?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El nuevo Congreso arranca la XVI Legislatura con los diputados acatando la Constitución y eligiendo a su Mesa",
+     "ssylka": "https://www.europapress.es/nacional/noticia-nuevo-congreso-arranca-xvi-legislatura-diputados-acatando-constitucion-eligiendo-mesa-20261223074049.html",
+     "vremya": "2026-12-23T06:40Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El diputado de más edad, Alberto Asarta Cuevas (Vox), ha dado inicio a la legislatura en el Congreso al frente de la mesa de edad. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbUlydDRDYWtTdVlsdDNDVm9EX0dFTmt3ZTY4T29MTDhRS0RsMDN2Vi1uY1MwTFZDQkc1RmZJYzJmem1EMHNyTERlOEdYSzBhTE55RmtUYXhFVUN6cmtoN3FFaGtRRWpVeHhQOEZwWkFkUldmeVN6bEtmQlQ3TDhHcHFzd2tkOVFscjlQaHI1OVFqMEVBcDlCTTkwcmw2Y0FYM0lKdGI0NHc2UV9MSU5HNVRaQXdwUEJzaVU2S2JzRmg2LXpnVERzNXNIUkM4b3F6TEMwcGdHLUZvMmtMZ0thZGRhM2FIMVQ2Y1A0SU5ReDlTN3gwRnUwQTJhbDJJVVBMUElmVnh2dVZjRTZIS1E?oc=5",
+     "vremya": "2026-12-23T10:25Z"
+    }
+   ]
+  },
+  {
+   "tema": "PP y Vox aprueban las cuentas extremeñas de 2027, las segundas del Gobierno de coalición - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-23T12:29Z",
+   "poslednee": "2026-12-23T12:29Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UR2FGWGRIaDl5OENWZmVaLU0xX3Z5RS1uZEZYSm5kVWVudjVLenVhVEVlWGQ2U3dnRGlpQlBaWVBCalRUVmtGOHlEeDgzM0JRVnFRVmxPNzNTTnF6N2V0X0x1Ujc3M0doMnN6REp1T2tqUlN6TWhV?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "PP y Vox aprueban las cuentas extremeñas de 2027, las segundas del Gobierno de coalición - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UR2FGWGRIaDl5OENWZmVaLU0xX3Z5RS1uZEZYSm5kVWVudjVLenVhVEVlWGQ2U3dnRGlpQlBaWVBCalRUVmtGOHlEeDgzM0JRVnFRVmxPNzNTTnF6N2V0X0x1Ujc3M0doMnN6REp1T2tqUlN6TWhV?oc=5",
+     "vremya": "2026-12-23T12:29Z"
+    }
+   ]
+  },
+  {
+   "tema": "El nuevo Fdcan busca priorizar la vivienda y las infraestructuras sociosanitarias en los próximos 10 años - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-23T12:26Z",
+   "poslednee": "2026-12-23T12:26Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX0ZhSGxHLXZ4dnR0VWZ2Rk9ISGxBaU5WNlhYaHc1VXN2bmRtbnN1VXhMNGFaRHFfcFZkNVR3RTI2Zlp3NGl4cUk3cnRhNWRfNUhyMlNLc0MycWprYmRvaWZsX2FEWUwycUdsWVBzd0pBTTJJczYxWlV4TWRLUDgyMWFCMEZsOFhPTTJYUXZQeTNfbHRleUMwSHhEQi0wODlNNWVFX0tBSXdVY0hmcGdIZjFwNE5JTzV4VVNGQ2dSaTJMV1JBUk9CR0dsTU1sRTZnWmpVX3Z2LUF0Zw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El nuevo Fdcan busca priorizar la vivienda y las infraestructuras sociosanitarias en los próximos 10 años - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX0ZhSGxHLXZ4dnR0VWZ2Rk9ISGxBaU5WNlhYaHc1VXN2bmRtbnN1VXhMNGFaRHFfcFZkNVR3RTI2Zlp3NGl4cUk3cnRhNWRfNUhyMlNLc0MycWprYmRvaWZsX2FEWUwycUdsWVBzd0pBTTJJczYxWlV4TWRLUDgyMWFCMEZsOFhPTTJYUXZQeTNfbHRleUMwSHhEQi0wODlNNWVFX0tBSXdVY0hmcGdIZjFwNE5JTzV4VVNGQ2dSaTJMV1JBUk9CR0dsTU1sRTZnWmpVX3Z2LUF0Zw?oc=5",
+     "vremya": "2026-12-23T12:26Z"
+    }
+   ]
+  },
+  {
+   "tema": "Congreso, día uno",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-23T12:18Z",
+   "poslednee": "2026-12-23T12:18Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/23/6b2bba9cfc6c83126d8b45cd.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Congreso, día uno",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2bba9cfc6c83126d8b45cd.html",
+     "vremya": "2026-12-23T12:18Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Gala 'Inocente 2026' ayudará a los niños con discapacidad y a sus familias - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-23T11:52Z",
+   "poslednee": "2026-12-23T11:52Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2M5aHNneHE4T0JIaTZ4Y244WGlUTXJTR3F3Zm5MR1BnQlN5UzA5azZoOGxoVHh0bS1lSGlZUkQ3OUVqd040a3ZIZjdrSGdtZlZsU0JhZUJYemNzY3dJYnZmVXZENnEyRDRHSWJGUDUwb3p0a0J0NmRTVXhSekZzcnA2cFVublN6SU1PNExEaHN0dXhFQllsT3VYNWJRMm9SZkc3TG5uWHkzNlVQSy14Sg?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "La Gala 'Inocente 2026' ayudará a los niños con discapacidad y a sus familias - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2M5aHNneHE4T0JIaTZ4Y244WGlUTXJTR3F3Zm5MR1BnQlN5UzA5azZoOGxoVHh0bS1lSGlZUkQ3OUVqd040a3ZIZjdrSGdtZlZsU0JhZUJYemNzY3dJYnZmVXZENnEyRDRHSWJGUDUwb3p0a0J0NmRTVXhSekZzcnA2cFVublN6SU1PNExEaHN0dXhFQllsT3VYNWJRMm9SZkc3TG5uWHkzNlVQSy14Sg?oc=5",
+     "vremya": "2026-12-23T11:52Z"
+    }
+   ]
+  },
+  {
+   "tema": "El comentado chándal y cadena de Àlex Ramon, diputado de ERC, en su estreno en el Congreso",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -380,12 +542,19 @@
    "pervoe": "2026-12-23T11:20Z",
    "poslednee": "2026-12-23T11:20Z",
    "ssylki": [
+    "https://www.20minutos.es/nacional/comentado-chandal-cadena-alex-ramon-diputado-erc-que-ha-llamado-atencion-su-estreno-congreso_7077100_0.html",
     "https://www.20minutos.es/nacional/comentado-chandal-cadena-alex-ramon-diputado-erc-que-ha-llamado-atencion-su-estreno-congreso_7077100_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "El comentado chándal y cadena de Àlex Ramon, el diputado de ERC que ha llamado la atención en su estreno en el Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/comentado-chandal-cadena-alex-ramon-diputado-erc-que-ha-llamado-atencion-su-estreno-congreso_7077100_0.html",
+     "vremya": "2026-12-23T11:20Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El comentado chándal y cadena de Àlex Ramon, diputado de ERC, en su estreno en el Congreso",
      "ssylka": "https://www.20minutos.es/nacional/comentado-chandal-cadena-alex-ramon-diputado-erc-que-ha-llamado-atencion-su-estreno-congreso_7077100_0.html",
      "vremya": "2026-12-23T11:20Z"
     }
@@ -619,60 +788,6 @@
    ]
   },
   {
-   "tema": "El general de Vox abre la sesión constitutiva del Congreso defendiendo la pluralidad y cierra con un \"¡Viva España!\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-23T06:33Z",
-   "poslednee": "2026-12-23T09:35Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-vox-erc-dirigiran-sesion-constitutiva-nuevo-congreso-20261223073337.html",
-    "https://www.europapress.es/nacional/noticia-constituida-mesa-edad-dirigira-sesion-constitutiva-congreso-surgido-elecciones-29n-20261223100638.html",
-    "https://www.europapress.es/nacional/noticia-general-vox-abre-sesion-constitutiva-congreso-defendiendo-pluralidad-cierra-viva-espana-20261223103511.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Un militar de Vox y dos jóvenes de Vox y ERC dirigirán la sesión constitutiva del nuevo Congreso",
-     "ssylka": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-vox-erc-dirigiran-sesion-constitutiva-nuevo-congreso-20261223073337.html",
-     "vremya": "2026-12-23T06:33Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Constituida la Mesa de Edad que dirigirá la sesión constitutiva del del Congreso surgido de las elecciones del 29N",
-     "ssylka": "https://www.europapress.es/nacional/noticia-constituida-mesa-edad-dirigira-sesion-constitutiva-congreso-surgido-elecciones-29n-20261223100638.html",
-     "vremya": "2026-12-23T09:06Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El general de Vox abre la sesión constitutiva del Congreso defendiendo la pluralidad y cierra con un \"¡Viva España!\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-general-vox-abre-sesion-constitutiva-congreso-defendiendo-pluralidad-cierra-viva-espana-20261223103511.html",
-     "vremya": "2026-12-23T09:35Z"
-    }
-   ]
-  },
-  {
-   "tema": "Abascal adelanta que, si Vox entra en el Gobierno, estará él en el Ejecutivo",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-23T09:30Z",
-   "poslednee": "2026-12-23T09:30Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-abascal-adelanta-si-vox-entra-gobierno-estara-ejecutivo-20261223103043.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Abascal adelanta que, si Vox entra en el Gobierno, estará él en el Ejecutivo",
-     "ssylka": "https://www.europapress.es/nacional/noticia-abascal-adelanta-si-vox-entra-gobierno-estara-ejecutivo-20261223103043.html",
-     "vremya": "2026-12-23T09:30Z"
-    }
-   ]
-  },
-  {
    "tema": "PNV y CC se repartirán tiempos y portavocías en el Congreso en función de su representación",
    "izdaniy": 1,
    "izdaniya": [
@@ -773,6 +888,26 @@
    ]
   },
   {
+   "tema": "¿Por qué es tan importante el reparto de la Mesa del Congreso? Llega el primer pacto de poder entre PP y Vox - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-23T07:33Z",
+   "poslednee": "2026-12-23T07:33Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05dVVmeWR1WTRJZ0RfWDhIRzIyWC0wSkdQMUtadTVDbXc0SlZBQjNUbUdVU1M5TTIxaHdiSFhpSTJWVElkMlZad3VKYThocnVmMzM2WTlmTEFsMDlpUFVz?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "¿Por qué es tan importante el reparto de la Mesa del Congreso? Llega el primer pacto de poder entre PP y Vox - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05dVVmeWR1WTRJZ0RfWDhIRzIyWC0wSkdQMUtadTVDbXc0SlZBQjNUbUdVU1M5TTIxaHdiSFhpSTJWVElkMlZad3VKYThocnVmMzM2WTlmTEFsMDlpUFVz?oc=5",
+     "vremya": "2026-12-23T07:33Z"
+    }
+   ]
+  },
+  {
    "tema": "El real decreto-ley sobre el IVA de RTVE entra hoy en vigor, pero deberá ser convalidado por el nuevo Congreso",
    "izdaniy": 1,
    "izdaniya": [
@@ -789,26 +924,6 @@
      "zagolovok": "El real decreto-ley sobre el IVA de RTVE entra hoy en vigor, pero deberá ser convalidado por el nuevo Congreso",
      "ssylka": "https://www.europapress.es/sociedad/noticia-real-decreto-ley-iva-rtve-entra-hoy-vigor-debera-ser-convalidado-nuevo-congreso-20261223082845.html",
      "vremya": "2026-12-23T07:28Z"
-    }
-   ]
-  },
-  {
-   "tema": "Desconvocan la huelga de vigilantes del aeropuerto de Barcelona tras un acuerdo entre las partes",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-23T06:31Z",
-   "poslednee": "2026-12-23T06:31Z",
-   "ssylki": [
-    "https://www.europapress.es/catalunya/noticia-desconvocan-huelga-vigilantes-aeropuerto-barcelona-acuerdo-partes-20261223073109.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Desconvocan la huelga de vigilantes del aeropuerto de Barcelona tras un acuerdo entre las partes",
-     "ssylka": "https://www.europapress.es/catalunya/noticia-desconvocan-huelga-vigilantes-aeropuerto-barcelona-acuerdo-partes-20261223073109.html",
-     "vremya": "2026-12-23T06:31Z"
     }
    ]
   }
