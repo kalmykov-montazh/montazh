@@ -1,30 +1,29 @@
 {
- "obnovleno": "2026-12-23T21:26Z",
+ "obnovleno": "2026-12-23T21:46Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 13 свежих",
-  "RTVE: 0 подходящих из 40 свежих",
-  "El País: 0 подходящих из 5 свежих",
-  "El Mundo: 2 подходящих из 3 свежих",
-  "20minutos: 2 подходящих из 17 свежих",
-  "Europa Press: 0 подходящих из 1 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "EFE: 2 подходящих из 14 свежих",
+  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "RTVE: 0 подходящих из 0 свежих",
+  "El País: 0 подходящих из 6 свежих",
+  "El Mundo: 2 подходящих из 5 свежих",
+  "20minutos: 1 подходящих из 14 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
    "tema": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
-   "izdaniy": 5,
+   "izdaniy": 4,
    "izdaniya": [
     "20minutos",
-    "EFE",
     "El Mundo",
     "El País",
     "Expansión"
    ],
-   "pervoe": "2026-12-23T15:30Z",
+   "pervoe": "2026-12-23T15:47Z",
    "poslednee": "2026-12-23T18:16Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
     "https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html",
     "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html",
     "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html",
@@ -33,12 +32,6 @@
     "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
-     "vremya": "2026-12-23T15:30Z"
-    },
     {
      "izd": "El Mundo",
      "zagolovok": "Álvarez de Toledo destituye de manera fulminante al letrado mayor del Congreso",
@@ -128,15 +121,16 @@
    ]
   },
   {
-   "tema": "SpaceX dice que detectó un amplio uso «no autorizado» de Starlink por drones ucranianos - EFE - Agencia de noticias",
+   "tema": "Entra en vigor la primera tregua navideña tras muerte de 17 ucranianos en bombardeos rusos - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
    "pervoe": "2026-12-23T20:36Z",
-   "poslednee": "2026-12-23T20:36Z",
+   "poslednee": "2026-12-23T21:34Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMk5iV3pUT2VYZ1hZRUR5WENIQUNicW5ZZjFNUS1tUmpUSHRGMmZMVDMwdUxfWWo5cE16dVNMek9iQ29PV1FSLTlTbVhINmpVQnV6d2s5UUtHV0JVRTY3elRCQjJMYjM0T1Q3a3BmNTFRd3I3S3loRVZMX3ByZWlCcmgzeTdVTldkbjhVQUdSQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMk5iV3pUT2VYZ1hZRUR5WENIQUNicW5ZZjFNUS1tUmpUSHRGMmZMVDMwdUxfWWo5cE16dVNMek9iQ29PV1FSLTlTbVhINmpVQnV6d2s5UUtHV0JVRTY3elRCQjJMYjM0T1Q3a3BmNTFRd3I3S3loRVZMX3ByZWlCcmgzeTdVTldkbjhVQUdSQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pU3dQdDJWZ2tMWUVtRy1UZm1yS0xHSlBwZ3dPdUNSSTFTemhfYzZ1c1hadGhOMVF5WWdlQ29LV2ozVjlrU29GWlNIZXdpdHZTTVE5MHNrRHJmVGpfVlMwSG8xQlZxSnZtVy1XR2lIRGE2ck4zMFRkcjhiQQ?oc=5"
    ],
    "zametki": [
     {
@@ -144,6 +138,12 @@
      "zagolovok": "SpaceX dice que detectó un amplio uso «no autorizado» de Starlink por drones ucranianos - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMk5iV3pUT2VYZ1hZRUR5WENIQUNicW5ZZjFNUS1tUmpUSHRGMmZMVDMwdUxfWWo5cE16dVNMek9iQ29PV1FSLTlTbVhINmpVQnV6d2s5UUtHV0JVRTY3elRCQjJMYjM0T1Q3a3BmNTFRd3I3S3loRVZMX3ByZWlCcmgzeTdVTldkbjhVQUdSQQ?oc=5",
      "vremya": "2026-12-23T20:36Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Entra en vigor la primera tregua navideña tras muerte de 17 ucranianos en bombardeos rusos - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pU3dQdDJWZ2tMWUVtRy1UZm1yS0xHSlBwZ3dPdUNSSTFTemhfYzZ1c1hadGhOMVF5WWdlQ29LV2ozVjlrU29GWlNIZXdpdHZTTVE5MHNrRHJmVGpfVlMwSG8xQlZxSnZtVy1XR2lIRGE2ck4zMFRkcjhiQQ?oc=5",
+     "vremya": "2026-12-23T21:34Z"
     }
    ]
   },
