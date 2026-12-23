@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-23T15:41Z",
+ "obnovleno": "2026-12-23T16:01Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 26 свежих",
-  "RTVE: 3 подходящих из 77 свежих",
-  "El País: 4 подходящих из 10 свежих",
-  "El Mundo: 2 подходящих из 4 свежих",
-  "20minutos: 7 подходящих из 13 свежих",
-  "Europa Press: 0 подходящих из 0 свежих",
+  "EFE: 5 подходящих из 18 свежих",
+  "RTVE: 3 подходящих из 43 свежих",
+  "El País: 4 подходящих из 11 свежих",
+  "El Mundo: 3 подходящих из 6 свежих",
+  "20minutos: 2 подходящих из 7 свежих",
+  "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 1 подходящих из 3 свежих"
  ],
  "temy": [
   {
-   "tema": "Última hora de la actualidad política, en directo | El Rey recibe esta tarde a los presidentes del Congreso y Senado",
+   "tema": "Última hora de la actualidad política, en directo | La Mesa del Congreso cesa al letrado mayor y PP y Vox proponen reducir a la mitad la asignación por grupo parlamentario",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -23,7 +23,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-23T10:25Z",
-   "poslednee": "2026-12-23T15:09Z",
+   "poslednee": "2026-12-23T16:00Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbUlydDRDYWtTdVlsdDNDVm9EX0dFTmt3ZTY4T29MTDhRS0RsMDN2Vi1uY1MwTFZDQkc1RmZJYzJmem1EMHNyTERlOEdYSzBhTE55RmtUYXhFVUN6cmtoN3FFaGtRRWpVeHhQOEZwWkFkUldmeVN6bEtmQlQ3TDhHcHFzd2tkOVFscjlQaHI1OVFqMEVBcDlCTTkwcmw2Y0FYM0lKdGI0NHc2UV9MSU5HNVRaQXdwUEJzaVU2S2JzRmg2LXpnVERzNXNIUkM4b3F6TEMwcGdHLUZvMmtMZ0thZGRhM2FIMVQ2Y1A0SU5ReDlTN3gwRnUwQTJhbDJJVVBMUElmVnh2dVZjRTZIS1E?oc=5",
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTGV0U0xCNWcyZ2NpYVdOMEtmQUU0Y3BIQmpteHZoVnpkT3FxZS1MQkdHVVVuRlZjbEJLVjAzd2lPdGFyWjdfY2hmZENtWGVTNElPWEJBVl9xcWVnaHdCdl9hM1ZmbWFmZ1A3bk1XYzVwQ2JvNnNzemVmM0pvVFlQZ2FUSlBmWENGanlyYlVLWnl0eGNiSVRrRW90eGpSWWk4aGw1WW9vMnQzTWw1bkluUmlVVS1VVWU0czlNNGJKeFNMQ2RyVktpZmJQSkNzbXlkVENjWmZxWkUzb3dGLXhtaQ?oc=5",
@@ -136,11 +136,17 @@
      "zagolovok": "Última hora de la actualidad política, en directo | El Rey recibe esta tarde a los presidentes del Congreso y Senado",
      "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
      "vremya": "2026-12-23T15:09Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | La Mesa del Congreso cesa al letrado mayor y PP y Vox proponen reducir a la mitad la asignación por grupo parlamentario",
+     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-23T16:00Z"
     }
    ]
   },
   {
-   "tema": "Vox nombra a Hernández Quero como portavoz en el Congreso en sustitución de Pepa Millán - EFE - Agencia de noticias",
+   "tema": "Álvarez de Toledo destituye de manera fulminante al letrado mayor del Congreso",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -151,7 +157,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-23T10:55Z",
-   "poslednee": "2026-12-23T14:30Z",
+   "poslednee": "2026-12-23T15:47Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-vox-coloca-pepa-millan-portavoz-congreso-vicepresidencia-camara-20261223115534.html",
     "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
@@ -284,10 +290,22 @@
      "vremya": "2026-12-23T14:16Z"
     },
     {
+     "izd": "Europa Press",
+     "zagolovok": "Feijóo mantiene a Ester Muñoz como portavoz en el Congreso y habrá cambio en Senado al entrar Alicia García en la Mesa",
+     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-mantiene-ester-munoz-portavoz-congreso-habra-cambio-senado-entrar-alicia-garcia-mesa-20261223151733.html",
+     "vremya": "2026-12-23T14:17Z"
+    },
+    {
      "izd": "EFE",
      "zagolovok": "Vox nombra a Hernández Quero como portavoz en el Congreso en sustitución de Pepa Millán - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tVUlaWGRGelphYmNCaksxeEoyT1RFNHJ3VGFRUER1NVVicDBkTWZicW1LajFnd2RDYk9ZeXBsbFBIT1RxVHFSd0U0eGpSci1wamtTRXRTODBqNXFSdHlLbXZlU0ZLMjdRUWxPaHd2OA?oc=5",
      "vremya": "2026-12-23T14:30Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Álvarez de Toledo destituye de manera fulminante al letrado mayor del Congreso",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html",
+     "vremya": "2026-12-23T15:47Z"
     }
    ]
   },
@@ -448,30 +466,22 @@
    ]
   },
   {
-   "tema": "Solo el 3,2% de los trabajadores secundaron la huelga general del 11N: Euskadi fue la comunidad con más respaldo - RTVE.es",
-   "izdaniy": 2,
+   "tema": "Hacienda recauda hasta noviembre más que en todo 2025 pese a la rebaja fiscal a la energía",
+   "izdaniy": 1,
    "izdaniya": [
-    "Expansión",
-    "RTVE"
+    "El País"
    ],
-   "pervoe": "2026-12-23T09:53Z",
-   "poslednee": "2026-12-23T11:37Z",
+   "pervoe": "2026-12-23T15:49Z",
+   "poslednee": "2026-12-23T15:49Z",
    "ssylki": [
-    "https://www.expansion.com/economia/2026/12/23/3-2-trabajadores-secundo-huelga-general-11-n-datos-oficiales.html",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWm1sSmllbWJiQW16VUtxZkY5UllubDBHRlZsVTl5cTV0YkdMa2t3NlBQR1pVY3VlYkUzNVd5UEZlNUJLWEduMjRUWDgtYWVsVldON1lmcFJ2YTk1a0p1WU9KVzc1SEVCdWlSNlp3UGstdkNtRkRKNXJJVnp6UXdMXzNXNElFMEpoY1pKZTNiTzRCTVpGNmFadWRLYjdFQnhyRjBSeg?oc=5"
+    "https://elpais.com/economia/2026-12-23/hacienda-recauda-hasta-noviembre-mas-que-en-todo-2025-pese-a-la-rebaja-fiscal-a-la-energia.html"
    ],
    "zametki": [
     {
-     "izd": "Expansión",
-     "zagolovok": "Sólo el 3,2% de los trabajadores secundó la huelga general del 11-N, según datos oficiales",
-     "ssylka": "https://www.expansion.com/economia/2026/12/23/3-2-trabajadores-secundo-huelga-general-11-n-datos-oficiales.html",
-     "vremya": "2026-12-23T09:53Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Solo el 3,2% de los trabajadores secundaron la huelga general del 11N: Euskadi fue la comunidad con más respaldo - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWm1sSmllbWJiQW16VUtxZkY5UllubDBHRlZsVTl5cTV0YkdMa2t3NlBQR1pVY3VlYkUzNVd5UEZlNUJLWEduMjRUWDgtYWVsVldON1lmcFJ2YTk1a0p1WU9KVzc1SEVCdWlSNlp3UGstdkNtRkRKNXJJVnp6UXdMXzNXNElFMEpoY1pKZTNiTzRCTVpGNmFadWRLYjdFQnhyRjBSeg?oc=5",
-     "vremya": "2026-12-23T11:37Z"
+     "izd": "El País",
+     "zagolovok": "Hacienda recauda hasta noviembre más que en todo 2025 pese a la rebaja fiscal a la energía",
+     "ssylka": "https://elpais.com/economia/2026-12-23/hacienda-recauda-hasta-noviembre-mas-que-en-todo-2025-pese-a-la-rebaja-fiscal-a-la-energia.html",
+     "vremya": "2026-12-23T15:49Z"
     }
    ]
   },
@@ -804,6 +814,26 @@
    ]
   },
   {
+   "tema": "Solo el 3,2% de los trabajadores secundaron la huelga general del 11N: Euskadi fue la comunidad con más respaldo - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-23T11:37Z",
+   "poslednee": "2026-12-23T11:37Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWm1sSmllbWJiQW16VUtxZkY5UllubDBHRlZsVTl5cTV0YkdMa2t3NlBQR1pVY3VlYkUzNVd5UEZlNUJLWEduMjRUWDgtYWVsVldON1lmcFJ2YTk1a0p1WU9KVzc1SEVCdWlSNlp3UGstdkNtRkRKNXJJVnp6UXdMXzNXNElFMEpoY1pKZTNiTzRCTVpGNmFadWRLYjdFQnhyRjBSeg?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Solo el 3,2% de los trabajadores secundaron la huelga general del 11N: Euskadi fue la comunidad con más respaldo - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWm1sSmllbWJiQW16VUtxZkY5UllubDBHRlZsVTl5cTV0YkdMa2t3NlBQR1pVY3VlYkUzNVd5UEZlNUJLWEduMjRUWDgtYWVsVldON1lmcFJ2YTk1a0p1WU9KVzc1SEVCdWlSNlp3UGstdkNtRkRKNXJJVnp6UXdMXzNXNElFMEpoY1pKZTNiTzRCTVpGNmFadWRLYjdFQnhyRjBSeg?oc=5",
+     "vremya": "2026-12-23T11:37Z"
+    }
+   ]
+  },
+  {
    "tema": "Marina Rodríguez, diputada de Chunta, toma posesión de su escaño con la corbata que usó Labordeta en su estreno en el Congreso",
    "izdaniy": 1,
    "izdaniya": [
@@ -981,66 +1011,6 @@
      "zagolovok": "Lotería de Navidad 2026: ¿cuánto dinero del premio se queda Hacienda? - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUDAzMVRYb005UURTS3hITmd4Zm9TeS1iWWlBYXY2YTUtaWhIQjJ5U1hodktCN2VpLVpoMXlSaGkteUFiZFFER0pYYkxMTGhXQ3FMTHNISnFnZmtyNjJzbzJYZll2ajhDMTZGMDZjV2RsNC1XbzFONmM4ZGp5VTUtY09XWklqVVdyNzNPeUg0d2x2N2h0c0hhQmR3?oc=5",
      "vremya": "2026-12-23T10:23Z"
-    }
-   ]
-  },
-  {
-   "tema": "Alertan de que la mayoría de roscones de supermercado son ultraprocesados pese a que su precio ha subido  un 6,4% de media",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-23T09:54Z",
-   "poslednee": "2026-12-23T09:54Z",
-   "ssylki": [
-    "https://www.elmundo.es/economia/2026/12/23/6b2b9a38fc6c83d3668b4598.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Alertan de que la mayoría de roscones de supermercado son ultraprocesados pese a que su precio ha subido  un 6,4% de media",
-     "ssylka": "https://www.elmundo.es/economia/2026/12/23/6b2b9a38fc6c83d3668b4598.html",
-     "vremya": "2026-12-23T09:54Z"
-    }
-   ]
-  },
-  {
-   "tema": "El vídeo de Milei burlándose de la oposición con gestos de llanto en el Congreso que se ha hecho viral",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-23T09:47Z",
-   "poslednee": "2026-12-23T09:47Z",
-   "ssylki": [
-    "https://www.20minutos.es/internacional/video-milei-burlandose-oposicion-con-gestos-llanto-congreso-argentino-que-se-ha-hecho-viral-instante_7077029_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El vídeo de Milei burlándose de la oposición con gestos de llanto en el Congreso que se ha hecho viral",
-     "ssylka": "https://www.20minutos.es/internacional/video-milei-burlandose-oposicion-con-gestos-llanto-congreso-argentino-que-se-ha-hecho-viral-instante_7077029_0.html",
-     "vremya": "2026-12-23T09:47Z"
-    }
-   ]
-  },
-  {
-   "tema": "El alcalde Xavier García Albiol avisa a los piquetes de la huelga de limpieza en Badalona: \"Si tengo que apartar las barricadas con mis manos, lo haré\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-23T09:42Z",
-   "poslednee": "2026-12-23T09:42Z",
-   "ssylki": [
-    "https://www.elmundo.es/cataluna/2026/12/23/6b2b8b0ee9cf4a94088b459c.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El alcalde Xavier García Albiol avisa a los piquetes de la huelga de limpieza en Badalona: \"Si tengo que apartar las barricadas con mis manos, lo haré\"",
-     "ssylka": "https://www.elmundo.es/cataluna/2026/12/23/6b2b8b0ee9cf4a94088b459c.html",
-     "vremya": "2026-12-23T09:42Z"
     }
    ]
   }
