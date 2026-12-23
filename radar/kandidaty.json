@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-23T10:37Z",
+ "obnovleno": "2026-12-23T10:58Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 0 подходящих из 14 свежих",
-  "RTVE: 1 подходящих из 87 свежих",
-  "El País: 1 подходящих из 17 свежих",
+  "RTVE: 1 подходящих из 93 свежих",
+  "El País: 2 подходящих из 26 свежих",
   "El Mundo: 4 подходящих из 12 свежих",
-  "20minutos: 0 подходящих из 25 свежих",
-  "Europa Press: 10 подходящих из 15 свежих",
-  "Expansión: 1 подходящих из 1 свежих"
+  "20minutos: 1 подходящих из 25 свежих",
+  "Europa Press: 8 подходящих из 13 свежих",
+  "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
   {
@@ -133,6 +133,26 @@
    ]
   },
   {
+   "tema": "China exhíbe su control sobre las materias primas estratégicas para fabricar chips multando a dos empresas niponas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-23T10:38Z",
+   "poslednee": "2026-12-23T10:38Z",
+   "ssylki": [
+    "https://elpais.com/internacional/2026-12-23/china-exhibe-su-control-sobre-las-materias-primas-estrategicas-para-fabricar-chips-multando-a-dos-empresas-niponas.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "China exhíbe su control sobre las materias primas estratégicas para fabricar chips multando a dos empresas niponas",
+     "ssylka": "https://elpais.com/internacional/2026-12-23/china-exhibe-su-control-sobre-las-materias-primas-estrategicas-para-fabricar-chips-multando-a-dos-empresas-niponas.html",
+     "vremya": "2026-12-23T10:38Z"
+    }
+   ]
+  },
+  {
    "tema": "Alertan de que la mayoría de roscones de supermercado son ultraprocesados pese a que su precio ha subido  un 6,4% de media",
    "izdaniy": 1,
    "izdaniya": [
@@ -169,6 +189,26 @@
      "zagolovok": "Sólo el 3,2% de los trabajadores secundó la huelga general del 11-N, según datos oficiales",
      "ssylka": "https://www.expansion.com/economia/2026/12/23/3-2-trabajadores-secundo-huelga-general-11-n-datos-oficiales.html",
      "vremya": "2026-12-23T09:53Z"
+    }
+   ]
+  },
+  {
+   "tema": "El vídeo de Milei burlándose de la oposición con gestos de llanto en el Congreso que se ha hecho viral",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-23T09:47Z",
+   "poslednee": "2026-12-23T09:47Z",
+   "ssylki": [
+    "https://www.20minutos.es/internacional/video-milei-burlandose-oposicion-con-gestos-llanto-congreso-argentino-que-se-ha-hecho-viral-instante_7077029_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El vídeo de Milei burlándose de la oposición con gestos de llanto en el Congreso que se ha hecho viral",
+     "ssylka": "https://www.20minutos.es/internacional/video-milei-burlandose-oposicion-con-gestos-llanto-congreso-argentino-que-se-ha-hecho-viral-instante_7077029_0.html",
+     "vremya": "2026-12-23T09:47Z"
     }
    ]
   },
