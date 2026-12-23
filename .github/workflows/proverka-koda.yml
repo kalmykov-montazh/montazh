@@ -1,0 +1,42 @@
+name: Проверка кода — роботы, каналы, бот, сайт
+
+# 23.12.2026 (Евгений: «постарайся наладить, чтобы такого больше не было»).
+# После каждой правки роботов, бота, каналов и ссылок и раз в день (будильник, 8:30) прогоняет tools/proverka.sh.
+# Нашла ошибку — одно сообщение Евгению в Telegram, повторно о той же поломке не пишет. Перед выкладкой Claude запускает ту же команду сам.
+
+on:
+  push:
+    branches: [main]
+    paths: ["sait/functions/**", "sait/_kg/**", "tools/**", "robot/*.py", "ekonomika/vhod/**", ".github/workflows/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency: {group: proverka-koda, cancel-in-progress: true}
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - name: Проверить
+        run: |
+          pip install -q pillow pyyaml
+          bash tools/proverka.sh
+      - name: Сообщить один раз
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TOK: ${{ secrets.TG_BOT_TOKEN }}
+          CHAT: ${{ secrets.TG_CHAT_ID || '8341379322' }}
+        run: |
+          pred=$(gh api "repos/${{ github.repository }}/actions/workflows/proverka-koda.yml/runs?status=completed&per_page=10" --jq '[.workflow_runs[]|select(.conclusion=="success" or .conclusion=="failure")][0].conclusion // ""')
+          [ "$pred" = "failure" ] && { echo "::notice::о поломке уже писали"; exit 0; }
+          [ -z "$TOK" ] && exit 0
+          { echo "🔴 ПРОВЕРКА НАШЛА ОШИБКУ В РОБОТАХ ИЛИ НА САЙТЕ"; echo "Напишите Claude в чате проекта: «почини проверку кода»"; echo; head -c 700 /tmp/proverka.txt; } > /tmp/msg.txt
+          curl -s -o /dev/null --max-time 30 "https://api.telegram.org/bot${TOK}/sendMessage" --data-urlencode "chat_id=${CHAT}" --data-urlencode "text@/tmp/msg.txt" || true

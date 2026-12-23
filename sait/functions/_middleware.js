@@ -6,6 +6,7 @@ function safeKV(kv) {
   const warn = (op, e) => console.log('KV ' + op + ' ошибка: ' + (e && e.message));
   return {
     __safe: true,
+    strict: kv, // 23.12.2026: настоящее хранилище с ошибками — для публикаций (sait/_kg/strogo.js)
     get: (...a) => kv.get(...a).catch(e => { warn('get', e); return null; }),
     getWithMetadata: (...a) => kv.getWithMetadata(...a).catch(e => { warn('getmeta', e); return { value: null, metadata: null }; }),
     put: (...a) => kv.put(...a).catch(e => warn('put', e)),

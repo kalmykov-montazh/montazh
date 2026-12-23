@@ -1,0 +1,70 @@
+// 23.12.2026 (Евгений: «чтобы такого больше не было»): каналы Telegram, рассылки бота и ссылки /go/ без настоящего Telegram.
+// Запуск: node tools/test_kanaly.mjs. Проверяет: пост выходит один раз; при сбое хранилища не уходит ничего и ничего не удаляется;
+// сломанный пост не выходит; все прошлые посты проходят проверку; каждая ссылка /go/ на сайте и в рекламе куда-то ведёт.
+import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url'; import { webcrypto as wc } from 'crypto';
+const S = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'sait'), D = fs.mkdtempSync('/tmp/kan-');
+fs.cpSync(S + '/functions', D + '/functions', { recursive: true }); fs.cpSync(S + '/_kg', D + '/_kg', { recursive: true }); fs.writeFileSync(D + '/package.json', '{"type":"module"}');
+globalThis.crypto ??= wc;
+const MW = await import(D + '/functions/_middleware.js'), N = await import(D + '/functions/tg/news-sync.js'), E = await import(D + '/functions/tg/econ-sync.js');
+const DR = await import(D + '/functions/tg/drip.js'), GO = await import(D + '/functions/go/[key].js'), { slomano } = await import(D + '/_kg/strogo.js');
+const { TOPIC_NEWS, TOPIC_ECON, ROTA } = await import(D + '/_kg/ads.js');
+const bad = []; const ok = (c, t) => { if (!c) bad.push(t); };
+const news = JSON.parse(fs.readFileSync(S + '/novosti/_data.json')), econ = JSON.parse(fs.readFileSync(S + '/ekonomika/_data.json'));
+
+// среда: хранилище с выбором сбоя, Telegram-пустышка, часы
+const RealDate = Date; let T0;
+const clock = iso => { T0 = RealDate.parse(iso); globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.length ? a : [T0])); } static now() { return T0; } }; };
+const kv = (init, fail = '') => { const m = new Map(Object.entries(init)); const f = op => { if (fail.includes(op)) throw new Error('KV ' + op); };
+  return { m, get: async (k, t) => { f('get'); const v = m.get(k); return v == null ? null : t === 'json' ? JSON.parse(v) : v; }, put: async (k, v) => { f('put'); m.set(k, String(v)); }, delete: async k => { f('del'); m.delete(k); },
+    getWithMetadata: async k => ({ value: m.get(k) ?? null }), list: async ({ prefix = '' } = {}) => { f('list'); return { keys: [...m.keys()].filter(k => k.startsWith(prefix)).map(name => ({ name })), list_complete: true }; } }; };
+let calls = [], tgOk = true, D_NEWS = news, D_ECON = econ;
+globalThis.fetch = async (u, o = {}) => { u = String(u);
+  if (u.includes('api.telegram.org')) { calls.push([u.split('/').pop(), typeof o.body === 'string' ? JSON.parse(o.body) : {}]); return new Response(JSON.stringify(tgOk ? { ok: true, result: { message_id: 1000 + calls.length } } : { ok: false, description: 'проба' })); }
+  if (o.method === 'HEAD') return new Response(''); if (u.includes('ekonomika/_data')) return new Response(JSON.stringify(D_ECON)); if (u.includes('novosti/_data')) return new Response(JSON.stringify(D_NEWS)); return new Response('{}', { status: 404 }); };
+globalThis.caches = { default: { match: async () => null, put: async () => {} } };
+async function go(mod, url, store) { calls = []; const env = { TG_TOKEN: 'T', NEWS_CHANNEL: '@ispaniya_zakony', ADMIN_USERNAME: 'z', BOT_KV: store };
+  const ctx = { env, request: new Request('https://kalmykovgroup.com' + url), waitUntil() {} }; ctx.next = () => mod.onRequestGet(ctx); const r = await MW.onRequest(ctx); return { status: r.status, text: await r.text(), calls }; }
+const sends = c => c.filter(x => /^send/.test(x[0])), dels = c => c.filter(x => /^delete|^edit/.test(x[0]));
+
+// 1. новости
+const n1 = Object.values(news).filter(x => x.published && x.img).sort((a, b) => RealDate.parse(b.published) - RealDate.parse(a.published))[0];
+D_NEWS = { a: n1 }; clock(new RealDate(RealDate.parse(n1.published) + 5 * 3600e3).toISOString());
+let st = kv({}), r = await go(N, '/tg/news-sync', st); ok(sends(r.calls).length === 1, 'новость не вышла: ' + r.text);
+ok(dels(r.calls).length === 0, 'робот новостей что-то удаляет или правит сам');
+clock(new RealDate(T0 + 3 * 3600e3).toISOString()); r = await go(N, '/tg/news-sync', st); ok(sends(r.calls).length === 0, 'новость вышла второй раз');
+// то, что уже стоит в канале, остаётся на месте при любом сбое
+const full = { ['msg:' + n1.slug]: '5', ['news:' + n1.slug]: 'x', 'msg:drugaya': '6' };
+for (const f of ['get', 'put', 'get put', 'list', 'get put del list']) { st = kv(f.includes('get') ? full : { 'msg:drugaya': '6' }, f); r = await go(N, '/tg/news-sync', st);
+  if (f !== 'list') ok(sends(r.calls).length === 0, `новости: сбой «${f}», а пост ушёл`); ok(dels(r.calls).length === 0, `новости: сбой «${f}», и робот удаляет посты`); }
+tgOk = false; st = kv({}); r = await go(N, '/tg/news-sync', st); ok(!st.m.has('news:' + n1.slug), 'новость не ушла, а отметка осталась'); tgOk = true;
+D_NEWS = { a: { ...n1, paras: [['@фото-тема: дом'], ...n1.paras] } }; r = await go(N, '/tg/news-sync', kv({})); ok(sends(r.calls).length === 0, 'вышла новость со служебной строкой');
+
+// 2. экономика и анонс
+const e1 = { ...econ[econ.length - 1], news: true, added: new RealDate(T0 - 3600e3).toISOString() }; D_ECON = [e1];
+st = kv({ nlast: String(T0 - 3 * 3600e3), 'eteaser-at': String(T0 - 9 * 3600e3) }); r = await go(E, '/tg/econ-sync?teaser=1', st);
+ok(sends(r.calls).length === 2, 'экономика и анонс: ждали 2 сообщения, ушло ' + sends(r.calls).length + ' ' + r.text);
+const tz = sends(r.calls)[1]; ok(tz && /t\.me\/ispaniya_ekonomika\/\d+/.test(JSON.stringify(tz[1])), 'анонс не ведёт на сам пост');
+r = await go(E, '/tg/econ-sync?teaser=1', st); ok(sends(r.calls).length === 0, 'экономика вышла второй раз');
+for (const f of ['get', 'put', 'get put']) { r = await go(E, '/tg/econ-sync?teaser=1', kv({}, f)); ok(sends(r.calls).length === 0, `экономика: сбой «${f}», а пост ушёл`); }
+tgOk = false; st = kv({}); await go(E, '/tg/econ-sync', st); ok(!st.m.has('econ:' + e1.slug), 'экономика не ушла, а отметка осталась'); tgOk = true;
+D_ECON = [{ ...e1, paras: ['@фото-тема: дом', ...e1.paras] }]; r = await go(E, '/tg/econ-sync', kv({})); ok(sends(r.calls).length === 0, 'вышла экономика со служебной строкой');
+
+// 3. бот: напоминания людям
+clock('2026-12-22T11:00:00Z'); const chel = { 'u:1': JSON.stringify({ id: '1', guides: ['chek'], c1: T0 - 1000, first: '2026-12-01' }) };
+st = kv(chel); r = await go(DR, '/tg/drip', st); ok(sends(r.calls).length === 1, 'напоминание бота не ушло: ' + sends(r.calls).length); r = await go(DR, '/tg/drip', st); ok(sends(r.calls).length === 0, 'напоминание бота ушло второй раз');
+r = await go(DR, '/tg/drip', kv(chel, 'put')); ok(sends(r.calls).length === 0, 'бот шлёт людям, хотя хранилище не пишет');
+globalThis.Date = RealDate;
+
+// 4. все прошлые посты проходят проверку
+for (const x of Object.values(news).filter(x => x.published)) { const b = slomano(x.title, x.paras); if (b) bad.push('новость ' + x.slug + ': ' + b); }
+for (const x of econ) { const b = slomano(x.title, x.paras); if (b) bad.push('экономика ' + x.slug + ': ' + b); }
+ok(slomano('Самый дорогой час с 18 до 19', ['@фото-тема: дома, вечерние улицы города', 'т'.repeat(90)]), 'проверка не видит служебную строку');
+
+// 5. ссылки /go/
+const keys = new Set([...ROTA.map(x => x[0]), ...TOPIC_NEWS.map(x => x[1]), ...TOPIC_ECON.map(x => x[1])]);
+for (const f of fs.readdirSync(S, { recursive: true })) if (String(f).endsWith('.html')) for (const m of fs.readFileSync(path.join(S, String(f)), 'utf8').matchAll(/(?:href="|kalmykovgroup\.com)\/go\/([A-Za-z0-9_-]+)["?&]/g)) keys.add(m[1]);
+for (const key of keys) { const e = { BOT_KV: kv({}) }; const x = await GO.onRequestGet({ params: { key }, env: e, request: new Request('https://kalmykovgroup.com/go/' + key + '?src=site'), waitUntil() {} }); const l = x.headers.get('location') || '';
+  if (x.status !== 302 || !/^https:\/\//.test(l) || (l === 'https://kalmykovgroup.com/gaidy/')) bad.push('ссылка /go/' + key + ' никуда не ведёт: ' + x.status + ' ' + l); }
+const st2 = async (src, ua) => { let k = []; const x = await GO.onRequestGet({ params: { key: 'yuristy' }, env: { BOT_KV: kv({}) }, request: new Request('https://kalmykovgroup.com/go/yuristy?src=' + src, { headers: { 'User-Agent': ua } }), waitUntil() {} }); return x.headers.get('location'); };
+ok(/ig-?s03/.test(await st2('ig-s03', 'Instagram 300')), 'сторис Instagram: метка потерялась'); ok(/fb-?s03/.test(await st2('ig-s03', '[FB_IAB/FB4A;FBAV/490.0;]')), 'сторис Facebook: метка не поменялась');
+console.log('ссылок /go/ проверено:', keys.size); console.log(bad.length ? 'НАЙДЕНО ' + bad.length + ':\n' + bad.join('\n') : 'КАНАЛЫ, РАССЫЛКИ И ССЫЛКИ В ПОРЯДКЕ'); process.exit(bad.length ? 1 : 0);

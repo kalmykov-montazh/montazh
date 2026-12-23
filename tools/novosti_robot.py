@@ -510,10 +510,35 @@ EK_RULES = """
 """
 
 
+def slomano_ek(p):
+    """23.12.2026: пост читает тот же разборщик, что ставит его в очередь. 15.12 ответ оборвался, и пост про бензин молча пропал,
+    23.12 анонс в 2 строки стал заголовком. Возвращает причину или пустую строку"""
+    sys.path.insert(0, str(ROOT / "tools"))
+    try:
+        import ekonomika_build as eb
+    except ImportError as e:  # нет Pillow — не повод терять пост
+        log(f"::warning::проверка поста пропущена: {e}")
+        return ""
+    meta, zag, abz = eb.parse(tizer_v_stroku("\n".join(l for l in p.splitlines() if not l.startswith("ФАЙЛ:")).strip()))
+    if len(zag) < 12 or zag.startswith("@"):
+        return "нет заголовка"
+    if len(abz) < 3 or sum(map(len, abz)) < 300:
+        return "текст оборван или слишком короткий"
+    if any(a.startswith("@") or "===" in a for a in abz):
+        return "служебная строка внутри текста"
+    if not meta.get("тизер") or "фото-тема" not in meta:
+        return "нет строки @тизер или @фото-тема"
+    return ""
+
+
 def proverka_ek(otvet):
     bloki, _ = sekcii(otvet)
     otchet, ok = [], True
     for i, p in enumerate(bloki.get("ПОСТ", [])):
+        s = slomano_ek(p)
+        if s:
+            ok = False
+            otchet.append(f"ПОСТ {i + 1}: {s}, пришли пост целиком в том же формате")
         telo = bez_meta(tizer_v_stroku("\n".join(l for l in p.splitlines() if not l.startswith("ФАЙЛ:"))))
         zag, _, telo = telo.partition("\n")
         g, o = proverit(chistka(telo))

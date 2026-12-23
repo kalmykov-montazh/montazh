@@ -108,7 +108,8 @@ async function sendMenu(env, chat) {
 async function remember(env, from, key, src) {
   if (!env.BOT_KV || !from) return;
   const id = String(from.id);
-  const old = await env.BOT_KV.get('u:' + id, 'json');
+  // 23.12.2026: хранилище не ответило — человека не трогаем. Раньше сбой читался как «новый», и запись с его покупками затиралась
+  let old; try { old = await (env.BOT_KV.strict || env.BOT_KV).get('u:' + id, 'json'); } catch (e) { return; }
   const now = new Date().toISOString();
   const u = old || { id, first: now, name: [from.first_name, from.last_name].filter(Boolean).join(' '), username: from.username || '', lang: from.language_code || '', guides: [] };
   if (env.UA) u.ua = 1; // 22.12.2026: язык человека, дальше бот пишет по-украински сам

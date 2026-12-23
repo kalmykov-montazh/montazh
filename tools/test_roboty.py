@@ -1,0 +1,53 @@
+#!/usr/bin/env python3
+"""23.12.2026 (Евгений: «чтобы такого больше не было»): роботы-авторы и сборщики понимают друг друга. Запуск: python3 tools/test_roboty.py
+Проверяет: разбор постов экономики (анонс в 1, 2 и 3 строки, анонс последней строкой), все прошлые файлы, синтаксис всех программ
+и расписаний, ключи и пароли в открытом хранилище."""
+import ast, json, re, subprocess, sys
+from pathlib import Path
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / 'tools'))
+bad = []
+import ekonomika_build as e  # noqa: E402
+SH = '@значок: 🛒\n@в_новости: да\n@тизер: Первая строка.{}\n@фото-тема: еда\n\nЗаголовок поста\n\nПервый абзац.\n\nВторой абзац'
+for n, dop in enumerate(['', '\nВторая строка.', '\nВторая.\nТретья.']):
+    m, t, p = e.parse(SH.format(dop))
+    if t != 'Заголовок поста' or len(p) != 2 or m.get('фото-тема') != 'еда':
+        bad.append(f'анонс в {n + 1} строки ломает пост: заголовок «{t}»')
+m, t, p = e.parse('@значок: 🛒\n@тизер: Первая.\nВторая.\n\nЗаголовок поста\n\nПервый абзац.\n\nВторой абзац')
+if t != 'Заголовок поста' or m['тизер'] != 'Первая. Вторая.':
+    bad.append(f'анонс последней строкой ломает пост: «{t}»')
+for f in sorted((ROOT / 'ekonomika/vhod').glob('*.txt')):
+    m, t, p = e.parse(f.read_text('utf-8'))
+    if not t or not p or t.startswith('@') or any(x.startswith('@') for x in p) or t in m.get('тизер', '').split('. ')[1:]:
+        bad.append(f'экономика, файл {f.name}: заголовок «{t}»')
+ns = {'re': re}
+src = (ROOT / 'tools/novosti_robot.py').read_text('utf-8')
+for fn in ast.parse(src).body:
+    if isinstance(fn, ast.FunctionDef) and fn.name in ('tizer_v_stroku', 'bez_meta', 'sekcii', 'chistka'):
+        exec(compile(ast.Module([fn], []), 'novosti_robot', 'exec'), ns)
+if ns['bez_meta'](ns['tizer_v_stroku'](SH.format('\nВторая строка.'))).split('\n')[0] != 'Заголовок поста':
+    bad.append('робот-автор: анонс в 2 строки становится заголовком')
+files = [x for x in subprocess.check_output(['git', '-c', 'core.quotepath=off', 'ls-files'], cwd=ROOT, text=True).split('\n') if x]
+KEY = re.compile(r'\b\d{8,10}:AA[\w-]{30,}|sk-ant-[\w-]{20}|sk_live_\w{10}|gh[pousr]_\w{30}|github_pat_\w{30}|AIza[\w-]{33}|whsec_\w{16}|GOCSPX-[\w-]{10}|-----BEGIN [A-Z ]*PRIVATE KEY')
+for x in files:
+    f = ROOT / x
+    if not f.is_file() or f.stat().st_size > 3_000_000:
+        continue
+    if f.suffix not in ('.py', '.js', '.mjs', '.yml', '.json', '.html', '.txt', '.md', '.csv', '.php', '.sh', '.ps1', '.pyw', '.bat', '.xml', ''):
+        continue
+    s = f.read_text('utf-8', errors='ignore')
+    if KEY.search(s):
+        bad.append(f'🔴 ПОХОЖЕ НА КЛЮЧ ИЛИ ПАРОЛЬ в открытом хранилище: {x}')
+    try:
+        if f.suffix == '.py':
+            ast.parse(s.lstrip('\ufeff'))
+        elif f.suffix == '.json':
+            json.loads(s.lstrip('\ufeff'))
+        elif x.startswith('.github/workflows/') and f.suffix == '.yml':
+            import yaml
+            yaml.safe_load(s)
+    except Exception as ex:
+        bad.append(f'не читается {x}: {str(ex)[:120]}')
+print('файлов проверено:', len(files))
+print('НАЙДЕНО %d:\n%s' % (len(bad), '\n'.join(bad)) if bad else 'РОБОТЫ В ПОРЯДКЕ')
+sys.exit(1 if bad else 0)

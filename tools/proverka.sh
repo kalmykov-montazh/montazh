@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# 23.12.2026: ОДНА КОМАНДА ПЕРЕД КАЖДЫМ git push, если менялись sait/functions, sait/_kg, tools, robot, ekonomika или .github.
+# bash tools/proverka.sh   → «ВСЁ В ПОРЯДКЕ» — можно выкладывать. Иначе сначала починить, потом push.
+# То же самое запускает .github/workflows/proverka-koda.yml после каждой выкладки и раз в день.
+cd "$(dirname "$0")/.." || exit 1
+rc=0; : > /tmp/proverka.txt
+shag() { local n="$1"; shift; if "$@" > /tmp/shag.txt 2>&1; then echo "✅ $n"; else echo "❌ $n"; tail -15 /tmp/shag.txt; { echo "❌ $n"; tail -6 /tmp/shag.txt; } >> /tmp/proverka.txt; rc=1; fi; }
+shag "Роботы, программы, ключи" python3 tools/test_roboty.py
+shag "Каналы Telegram, рассылки, ссылки" node tools/test_kanaly.mjs
+shag "Бот: все кнопки, RU и UA" node tools/test_bot_ua.mjs
+shag "Бот: сроки документов" node tools/test_sroki.mjs
+shag "Сайт: язык и подписи" python3 tools/ssylki_yazyk.py --check
+[ $rc = 0 ] && echo "ВСЁ В ПОРЯДКЕ" || echo "ЕСТЬ ОШИБКИ, НЕ ВЫКЛАДЫВАТЬ"
+exit $rc

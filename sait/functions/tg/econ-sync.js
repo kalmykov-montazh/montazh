@@ -1,4 +1,5 @@
 import { pickAd, channelFoot } from '../../_kg/ads.js';
+import { strogo, stop, slomano } from '../../_kg/strogo.js';
 import { livePrice, priceShown } from '../../_kg/bilety.js';
 // Канал «Испания: экономика и цены | Kalmykov Group» — t.me/ispaniya_ekonomika (решение Евгения 28.11.2026).
 // Очередь — sait/ekonomika/_data.json (собирает .github/workflows/ekonomika.yml из постов задачи Claude).
@@ -37,47 +38,24 @@ const teaserHtml = (t, mid, pic) => `<img src="${pic}"/><h2>${t.emo || '💶'} $
 const postHtml = (it, pic, ad) => (pic ? `<img src="${pic}"/>` : '') + `<h2>${it.srochno ? '🚨' : (it.emo || '💶')} ${esc(it.title.toUpperCase())}</h2><p> </p>` +
   `<p>${(it.paras || []).map(md).join('<br/><br/>')}<br/><br/>${footEk(ad)}</p>`;
 const footEk = ad => channelFoot(ad, 'ek', [['Новости', NEWS_FROM_EK], ['Экономика', 'https://t.me/ispaniya_ekonomika'], ['Сайт', SITE]]);
-// Служебная строка «@…» в заголовке или тексте — пост сломан, не выпускаем
-const broken = it => [it.title, ...(it.paras || [])].some(x => /^\s*@[\p{L}_-]+\s*:/u.test(x || ''));
-// 23.12.2026 (2), Евгений: к роскону его фото роскона из Mercadona (пост 67 и анонс 170). До этого: у трёх постов заголовком стала вторая строка тизера. Правим на месте, один раз: /tg/econ-sync?check=roskon2
-async function fix2312(env, data) {
-  const res = {}, last = String(await env.BOT_KV.get('eadlast') || '').split(',');
-  const jobs = [['20261223-iz-22-proverennyh-horoshuyu-otsenku-poluchili-5', 1]];
-  const edit = async (key, chat_id, mid, html) => {
-    if (await env.BOT_KV.get('roskon2:' + key)) { res[key] = 'уже'; return; }
-    if (!mid) { res[key] = 'нет номера поста'; return; }
-    const r = await tg(env, 'editMessageText', { chat_id, message_id: Number(mid), rich_message: { html } });
-    res[key] = r.ok ? 'ok ' + mid : r.description;
-    if (r.ok) await env.BOT_KV.put('roskon2:' + key, '1', { expirationTtl: 30 * 86400 });
-  };
-  for (const [slug, n] of jobs) {
-    const it = data.find(x => x.slug === slug);
-    if (!it || broken(it)) { res[slug] = 'данные ещё старые'; continue; }
-    // реклама та же, что была под постом: последние показанные ключи лежат в eadlast
-    let ad = pickAd(it.title, '', 0, true, last[n]);
-    if (ad[0] === 'bilety') { const b = JSON.parse(await env.BOT_KV.get('bcena:' + new Date(Date.now() + 3600e3).toISOString().slice(0, 10)) || 'null'); if (b && b.t) ad = ['bilety', b.t, 0, '', b]; }
-    await edit(slug, ECON, await env.BOT_KV.get('emsg:' + slug), postHtml(it, it.img ? RAW + it.img : '', ad));
-  }
-  const t = data.find(x => x.slug === jobs[0][0]);
-  if (t && !broken(t)) await edit('teaser170', env.NEWS_CHANNEL, 170, teaserHtml(t, await env.BOT_KV.get('emsg:' + t.slug), RAW + t.img));
-  return new Response(JSON.stringify(res), { headers: { 'content-type': 'application/json; charset=utf-8' } });
-}
-export async function onRequestGet({ env, request }) {
+const broken = it => slomano(it.title, it.paras);
+export async function onRequestGet(ctx) { try { return await run(ctx); } catch (e) { return stop(e); } }
+async function run({ env, request }) {
   // 21.12.2026: тизер вышел дважды (153 в 09:40 и 154 в 09:41) — два робота вызвали почти одновременно, а KV отдаёт старую отметку до 60 с.
   // Тизер ставит только novosti-sait.yml (?teaser=1), вызов из ekonomika.yml его не трогает
   const mayTease = new URL(request.url).searchParams.get('teaser') === '1';
   if (!env.TG_TOKEN || !env.BOT_KV) return new Response('нет настроек', { status: 200 });
+  const KV = strogo(env); // отметки «вышло»: сбой хранилища останавливает публикацию
   const now = Date.now();
   const data = await (await fetch(RAW + 'ekonomika/_data.json?t=' + now, { cf: { cacheTtl: 0 } })).json().catch(() => []);
-  if (new URL(request.url).searchParams.get('check') === 'roskon2') return fix2312(env, data);
   const day = new Date(now + 3600e3).toISOString().slice(0, 10); // день по Испании (зима)
-  let done = parseInt(await env.BOT_KV.get('eday:' + day) || '0', 10);
-  const lastAt = parseInt(await env.BOT_KV.get('elast') || '0', 10);
+  let done = parseInt(await KV.get('eday:' + day) || '0', 10);
+  const lastAt = parseInt(await KV.get('elast') || '0', 10);
   const log = [];
   // Очередь: самый старый неопубликованный пост за последние 2 суток
   const queue = data.filter(it => now - Date.parse(it.added) < 48 * 3600e3);
   let it = null;
-  for (const x of queue) { if (broken(x)) { log.push('сломан, не выпускаю: ' + x.slug); continue; } if (!(await env.BOT_KV.get('econ:' + x.slug))) { it = x; break; } }
+  for (const x of queue) { if (broken(x)) { log.push('сломан, не выпускаю: ' + x.slug + ' (' + broken(x) + ')'); continue; } if (!(await KV.get('econ:' + x.slug))) { it = x; break; } }
   if (!it) log.push('очередь пуста');
   else if (now - lastAt < GAP) log.push('ждёт перерыв: ' + it.slug);
   else if (done >= PER_DAY) log.push('дневной предохранитель');
@@ -89,6 +67,7 @@ export async function onRequestGet({ env, request }) {
     // 20.12.2026 (Евгений): низ в две строки — реклама и «Новости · Экономика · Сайт»
     const foot = footEk(ad);
     const html = postHtml(it, pic, ad);
+    await KV.put('econ:' + it.slug, 'идёт', { expirationTtl: 30 * 86400 }); // отметка до отправки: не записалась — не публикуем
     let r = await tg(env, 'sendRichMessage', { chat_id: ECON, rich_message: { html } });
     if (!r.ok) {
       log.push('rich не вышел: ' + r.description);
@@ -105,33 +84,34 @@ export async function onRequestGet({ env, request }) {
       await env.BOT_KV.put('eadlast', ad[3]); await env.BOT_KV.put('eadrota', String(ad[2])); await priceShown(env, ad, 'ek');
       await env.BOT_KV.put('eday:' + day, String(done + 1), { expirationTtl: 3 * 86400 });
       log.push('вышел: ' + it.slug);
-      if (it.news && !(await env.BOT_KV.get('eteaser:' + day))) await env.BOT_KV.put('eteaser-wait', it.slug, { expirationTtl: 86400 });
-    } else log.push('ошибка: ' + r.description);
+      if (it.news && !(await KV.get('eteaser:' + day))) await env.BOT_KV.put('eteaser-wait', it.slug, { expirationTtl: 86400 });
+    } else { await env.BOT_KV.delete('econ:' + it.slug); log.push('ошибка: ' + r.description); }
   }
   // Тизер в канал новостей: не чаще 1 в день и не ближе 40 минут к последней новости того канала
-  const wait = await env.BOT_KV.get('eteaser-wait');
-  if (mayTease && wait && env.NEWS_CHANNEL && !(await env.BOT_KV.get('eteaser:' + day))) {
-    const nlast = parseInt(await env.BOT_KV.get('nlast') || '0', 10);
+  const wait = await KV.get('eteaser-wait');
+  if (mayTease && wait && env.NEWS_CHANNEL && !(await KV.get('eteaser:' + day))) {
+    const nlast = parseInt(await KV.get('nlast') || '0', 10);
     const t = data.find(x => x.slug === wait);
-    const mid = await env.BOT_KV.get('emsg:' + wait);
+    const mid = await KV.get('emsg:' + wait);
     // 29.11.2026 (Евгений): два анонса подряд — некрасиво. Тизер только если после прошлого тизера вышла хотя бы одна новость
-    let tlast = parseInt(await env.BOT_KV.get('eteaser-at') || '0', 10);
+    let tlast = parseInt(await KV.get('eteaser-at') || '0', 10);
     if (!tlast) { tlast = now; await env.BOT_KV.put('eteaser-at', String(now), { expirationTtl: 30 * 86400 }); } // первый запуск: ждём новость после правки
     if (!t) await env.BOT_KV.delete('eteaser-wait');
     else if (nlast <= tlast) log.push('тизер ждёт: после прошлого тизера ещё не было новости');
     // 14.12.2026 (Евгений): 2 часа после любого поста в канале новостей (новость, анонс эфира, ручной пост)
-    else if (now - Math.max(nlast, parseInt(await env.BOT_KV.get('chan:last') || '0', 10)) < 120 * 60e3) log.push('тизер ждёт: рядом другой пост');
+    else if (now - Math.max(nlast, parseInt(await KV.get('chan:last') || '0', 10)) < 120 * 60e3) log.push('тизер ждёт: рядом другой пост');
     else {
       const teaser = t.teaser || (t.paras || [])[0] || '';
       // 30.11.2026 (Евгений): в канале новостей всё с фото — анонс с картинкой поста экономики, нет её — общая og.jpg
       let tpic = (await poolPic(data, t.slug)) || SITE + '/og.jpg';
       if (t.img && (await fetch(RAW + t.img, { method: 'HEAD' })).ok) tpic = RAW + t.img;
       const html = teaserHtml(t, mid, tpic);
+      await KV.put('eteaser:' + day, wait, { expirationTtl: 3 * 86400 });
       let r = await tg(env, 'sendRichMessage', { chat_id: env.NEWS_CHANNEL, rich_message: { html } });
       if (!r.ok) r = await tg(env, 'sendPhoto', { chat_id: env.NEWS_CHANNEL, parse_mode: 'HTML', photo: tpic,
         caption: `${t.emo || '💶'} <b>${esc(t.title)}</b>\n\n${md(teaser)}\n\n${teaserLinks(mid).replace(/<br\/>/g, '\n')}` });
       if (r.ok) { await env.BOT_KV.put('eteaser:' + day, wait, { expirationTtl: 3 * 86400 }); await env.BOT_KV.put('eteaser-at', String(now), { expirationTtl: 30 * 86400 }); await env.BOT_KV.delete('eteaser-wait'); log.push('тизер в новости: ' + wait); }
-      else log.push('тизер ошибка: ' + r.description);
+      else { await env.BOT_KV.delete('eteaser:' + day); log.push('тизер ошибка: ' + r.description); }
     }
   }
   return new Response(JSON.stringify({ day, done, log }), { headers: { 'content-type': 'application/json; charset=utf-8' } });

@@ -36,6 +36,10 @@ jobs:
             gh workflow run radar-rss.yml --ref main -f vsegda=нет && echo "$(date -u +%H:%M) запущена radar-rss.yml" || echo "::warning::не запустилась radar-rss.yml"
             # 16.12.2026: робот «4 языка» — сам выходит за секунды, если раньше 03:00 по Мадриду или статья сегодня уже есть
             gh workflow run chetyre-yazyka.yml --ref main -f avto=да && echo "$(date -u +%H:%M) запущена chetyre-yazyka.yml" || echo "::warning::не запустилась chetyre-yazyka.yml"
+            # 23.12.2026: контроль каналов и проверка кода — вовремя (по расписанию GitHub они опаздывали на 5–8 часов, сбой видели только ночью)
+            hm=$(TZ=Europe/Madrid date +%-H%M)
+            [ "$hm" -ge 1537 ] && [ "$hm" -lt 1557 ] && { gh workflow run kontrol-kanalov.yml --ref main || true; }
+            [ "$hm" -ge 830 ] && [ "$hm" -lt 850 ] && { gh workflow run proverka-koda.yml --ref main || true; }
             ost=$(( konec - $(date +%s) ))
             [ $ost -le 1200 ] && break
             sleep 1200
