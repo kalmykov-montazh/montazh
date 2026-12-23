@@ -5,3 +5,4 @@
 - 20.12.2026 | вышли из очереди: marshrut-na-mashine-iz-valensii-na-7-dney | адресов 4
 - 21.12.2026 | вышли из очереди: pereoformit-svet-na-sebya-v-semnoy-kvartire | адресов 4
 - 22.12.2026 | вышли из очереди: ispaniya-za-10-dney-marshrut | адресов 4
+- 23.12.2026 | вышли из очереди: chto-vzyat-v-ispaniyu-spisok-veshchey | адресов 4

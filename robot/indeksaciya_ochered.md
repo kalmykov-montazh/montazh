@@ -166,3 +166,7 @@
 2026-12-22 | https://kalmykovgroup.com/es/guias/espana-en-10-dias-ruta-en-tren | 
 2026-12-22 | https://obmen-gagarina.site/korysne/poyizdka-do-krakova-z-kharkova | 
 2026-12-22 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-krakova-z-kharkova | 
+2026-12-23 | https://kalmykovgroup.com/polezno/chto-vzyat-v-ispaniyu-spisok-veshchey | 
+2026-12-23 | https://kalmykovgroup.com/polezno/ua/chto-vzyat-v-ispaniyu-spisok-veshchey | 
+2026-12-23 | https://kalmykovgroup.com/en/guides/spain-packing-list | 
+2026-12-23 | https://kalmykovgroup.com/es/guias/que-llevar-en-la-maleta-viaje-a-espana | 
