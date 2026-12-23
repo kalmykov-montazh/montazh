@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-23T11:18Z",
+ "obnovleno": "2026-12-23T11:39Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 18 свежих",
-  "RTVE: 1 подходящих из 99 свежих",
-  "El País: 3 подходящих из 27 свежих",
-  "El Mundo: 7 подходящих из 19 свежих",
-  "20minutos: 2 подходящих из 28 свежих",
-  "Europa Press: 6 подходящих из 8 свежих",
+  "EFE: 1 подходящих из 20 свежих",
+  "RTVE: 3 подходящих из 78 свежих",
+  "El País: 3 подходящих из 23 свежих",
+  "El Mundo: 5 подходящих из 17 свежих",
+  "20minutos: 12 подходящих из 39 свежих",
+  "Europa Press: 2 подходящих из 3 свежих",
   "Expansión: 1 подходящих из 3 свежих"
  ],
  "temy": [
@@ -97,7 +97,7 @@
    ]
   },
   {
-   "tema": "🔴El Congreso elige a Cayetana Álvarez de Toledo como presidenta con los votos de PP y Vox. - RTVE Stories",
+   "tema": "Álvarez de Toledo, presidenta de un Congreso que tendrá mujeres como vicepresidentas primera y segunda: Millán y Armengol",
    "izdaniy": 3,
    "izdaniya": [
     "20minutos",
@@ -105,13 +105,15 @@
     "RTVE"
    ],
    "pervoe": "2026-12-23T08:31Z",
-   "poslednee": "2026-12-23T10:30Z",
+   "poslednee": "2026-12-23T11:21Z",
    "ssylki": [
     "https://www.20minutos.es/nacional/habra-pinganillos-nuevo-congreso-nueva-presidenta-alvarez-toledo-se-mostro-hace-unos-dias-partidaria-eliminarlos_7077011_0.html",
     "https://www.20minutos.es/nacional/habra-pinganillos-nuevo-congreso-nueva-presidenta-alvarez-toledo-se-mostro-hace-unos-dias-partidaria-eliminarlos_7077011_0.html",
     "https://www.europapress.es/nacional/noticia-adelante-andalucia-cuestiona-idoneidad-alvarez-toledo-presidir-congreso-perfil-ultra-20261223094014.html",
     "https://www.europapress.es/nacional/noticia-montero-cuestiona-alvarez-toledo-presida-congreso-posicion-pluralidad-territorial-20261223095329.html",
-    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTGV0U0xCNWcyZ2NpYVdOMEtmQUU0Y3BIQmpteHZoVnpkT3FxZS1MQkdHVVVuRlZjbEJLVjAzd2lPdGFyWjdfY2hmZENtWGVTNElPWEJBVl9xcWVnaHdCdl9hM1ZmbWFmZ1A3bk1XYzVwQ2JvNnNzemVmM0pvVFlQZ2FUSlBmWENGanlyYlVLWnl0eGNiSVRrRW90eGpSWWk4aGw1WW9vMnQzTWw1bkluUmlVVS1VVWU0czlNNGJKeFNMQ2RyVktpZmJQSkNzbXlkVENjWmZxWkUzb3dGLXhtaQ?oc=5"
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTGV0U0xCNWcyZ2NpYVdOMEtmQUU0Y3BIQmpteHZoVnpkT3FxZS1MQkdHVVVuRlZjbEJLVjAzd2lPdGFyWjdfY2hmZENtWGVTNElPWEJBVl9xcWVnaHdCdl9hM1ZmbWFmZ1A3bk1XYzVwQ2JvNnNzemVmM0pvVFlQZ2FUSlBmWENGanlyYlVLWnl0eGNiSVRrRW90eGpSWWk4aGw1WW9vMnQzTWw1bkluUmlVVS1VVWU0czlNNGJKeFNMQ2RyVktpZmJQSkNzbXlkVENjWmZxWkUzb3dGLXhtaQ?oc=5",
+    "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-nueva-presidenta-congreso-edad-estudios-trayectoria-politica_7077101_0.html",
+    "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html"
    ],
    "zametki": [
     {
@@ -143,6 +145,170 @@
      "zagolovok": "🔴El Congreso elige a Cayetana Álvarez de Toledo como presidenta con los votos de PP y Vox. - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTGV0U0xCNWcyZ2NpYVdOMEtmQUU0Y3BIQmpteHZoVnpkT3FxZS1MQkdHVVVuRlZjbEJLVjAzd2lPdGFyWjdfY2hmZENtWGVTNElPWEJBVl9xcWVnaHdCdl9hM1ZmbWFmZ1A3bk1XYzVwQ2JvNnNzemVmM0pvVFlQZ2FUSlBmWENGanlyYlVLWnl0eGNiSVRrRW90eGpSWWk4aGw1WW9vMnQzTWw1bkluUmlVVS1VVWU0czlNNGJKeFNMQ2RyVktpZmJQSkNzbXlkVENjWmZxWkUzb3dGLXhtaQ?oc=5",
      "vremya": "2026-12-23T10:30Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Cayetana Álvarez de Toledo, la nueva presidenta del Congreso: edad, estudios y trayectoria política",
+     "ssylka": "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-nueva-presidenta-congreso-edad-estudios-trayectoria-politica_7077101_0.html",
+     "vremya": "2026-12-23T10:42Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Álvarez de Toledo, presidenta de un Congreso que tendrá mujeres como vicepresidentas primera y segunda: Millán y Armengol",
+     "ssylka": "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
+     "vremya": "2026-12-23T11:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "Feijóo calcula que su investidura podría ser la semana del 11 de enero",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-23T09:36Z",
+   "poslednee": "2026-12-23T11:35Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
+    "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
+     "vremya": "2026-12-23T09:36Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Feijóo calcula que su investidura podría ser la semana del 11 de enero",
+     "ssylka": "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
+     "vremya": "2026-12-23T11:35Z"
+    }
+   ]
+  },
+  {
+   "tema": "Pepa Millán, Francina Armengol, Rafael Simancas y Jaime de Olano, nuevos vicepresidentes del Congreso",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-23T10:55Z",
+   "poslednee": "2026-12-23T11:33Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-vox-coloca-pepa-millan-portavoz-congreso-vicepresidencia-camara-20261223115534.html",
+    "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
+    "https://www.europapress.es/nacional/noticia-pepa-millan-francina-armengol-rafael-simancas-jaime-olano-nuevos-vicepresidentes-congreso-20261223123350.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Vox coloca a Pepa Millán, su portavoz en el Congreso, en una Vicepresidencia de la Cámara",
+     "ssylka": "https://www.europapress.es/nacional/noticia-vox-coloca-pepa-millan-portavoz-congreso-vicepresidencia-camara-20261223115534.html",
+     "vremya": "2026-12-23T10:55Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Cayetana Álvarez de Toledo es proclamada presidenta del Congreso y el PP cede a Pepa Millán, de Vox, la vicepresidencia primera",
+     "ssylka": "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
+     "vremya": "2026-12-23T11:21Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Pepa Millán, Francina Armengol, Rafael Simancas y Jaime de Olano, nuevos vicepresidentes del Congreso",
+     "ssylka": "https://www.europapress.es/nacional/noticia-pepa-millan-francina-armengol-rafael-simancas-jaime-olano-nuevos-vicepresidentes-congreso-20261223123350.html",
+     "vremya": "2026-12-23T11:33Z"
+    }
+   ]
+  },
+  {
+   "tema": "Marina Rodríguez, diputada de Chunta, toma posesión de su escaño con la corbata que usó Labordeta en su estreno en el Congreso",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-23T09:12Z",
+   "poslednee": "2026-12-23T11:21Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-diputada-cha-mantiene-tradicion-luce-corbata-labordeta-primer-dia-congreso-20261223101223.html",
+    "https://www.20minutos.es/nacional/marina-rodriguez-diputada-chunta-toma-posesion-su-escano-con-corbata-que-uso-labordeta-su-estreno-congreso_7077106_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "La diputada de CHA mantiene la tradición y luce la corbata de Labordeta el primer día del Congreso",
+     "ssylka": "https://www.europapress.es/nacional/noticia-diputada-cha-mantiene-tradicion-luce-corbata-labordeta-primer-dia-congreso-20261223101223.html",
+     "vremya": "2026-12-23T09:12Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Marina Rodríguez, diputada de Chunta, toma posesión de su escaño con la corbata que usó Labordeta en su estreno en el Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/marina-rodriguez-diputada-chunta-toma-posesion-su-escano-con-corbata-que-uso-labordeta-su-estreno-congreso_7077106_0.html",
+     "vremya": "2026-12-23T11:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "El comentado chándal y cadena de Àlex Ramon, el diputado de ERC que ha llamado la atención en su estreno en el Congreso",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-23T11:20Z",
+   "poslednee": "2026-12-23T11:20Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/comentado-chandal-cadena-alex-ramon-diputado-erc-que-ha-llamado-atencion-su-estreno-congreso_7077100_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El comentado chándal y cadena de Àlex Ramon, el diputado de ERC que ha llamado la atención en su estreno en el Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/comentado-chandal-cadena-alex-ramon-diputado-erc-que-ha-llamado-atencion-su-estreno-congreso_7077100_0.html",
+     "vremya": "2026-12-23T11:20Z"
+    }
+   ]
+  },
+  {
+   "tema": "Récord de presencia femenina, diferencia de 54 años entre el más joven y el más mayor... todos los detalles sobre el nuevo Congreso",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-23T07:54Z",
+   "poslednee": "2026-12-23T11:04Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
+    "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
+    "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html",
+    "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Elisa Gómez-Caminero (Vox) formará parte de la Mesa de Edad como diputada más joven de la historia del Congreso con 21 años",
+     "ssylka": "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
+     "vremya": "2026-12-23T07:54Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Elisa Gómez-Caminero (Vox) se convierte en la diputada más joven de la historia del Congreso con 21 años",
+     "ssylka": "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
+     "vremya": "2026-12-23T07:54Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Récord de presencia femenina, diferencia de 54 años entre el más joven y el más mayor... los detalles sobre el nuevo Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html",
+     "vremya": "2026-12-23T11:04Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Récord de presencia femenina, diferencia de 54 años entre el más joven y el más mayor... todos los detalles sobre el nuevo Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html",
+     "vremya": "2026-12-23T11:04Z"
     }
    ]
   },
@@ -207,27 +373,7 @@
    ]
   },
   {
-   "tema": "Vox coloca a Pepa Millán, su portavoz en el Congreso, en una Vicepresidencia de la Cámara",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-23T10:55Z",
-   "poslednee": "2026-12-23T10:55Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-vox-coloca-pepa-millan-portavoz-congreso-vicepresidencia-camara-20261223115534.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Vox coloca a Pepa Millán, su portavoz en el Congreso, en una Vicepresidencia de la Cámara",
-     "ssylka": "https://www.europapress.es/nacional/noticia-vox-coloca-pepa-millan-portavoz-congreso-vicepresidencia-camara-20261223115534.html",
-     "vremya": "2026-12-23T10:55Z"
-    }
-   ]
-  },
-  {
-   "tema": "Gabriel Rufián asegura que ERC desobedecerá si se eliminan los 'pinganillos' en el Congreso",
+   "tema": "Rufián afirma que ERC desobedecerá si se eliminan los 'pinganillos' en el Congreso",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -235,6 +381,7 @@
    "pervoe": "2026-12-23T10:53Z",
    "poslednee": "2026-12-23T10:53Z",
    "ssylki": [
+    "https://www.20minutos.es/nacional/rufian-afirma-que-erc-desobedecera-si-se-eliminan-los-pinganillos-congreso_7077108_0.html",
     "https://www.20minutos.es/nacional/rufian-afirma-que-erc-desobedecera-si-se-eliminan-los-pinganillos-congreso_7077108_0.html"
    ],
    "zametki": [
@@ -243,6 +390,32 @@
      "zagolovok": "Gabriel Rufián asegura que ERC desobedecerá si se eliminan los 'pinganillos' en el Congreso",
      "ssylka": "https://www.20minutos.es/nacional/rufian-afirma-que-erc-desobedecera-si-se-eliminan-los-pinganillos-congreso_7077108_0.html",
      "vremya": "2026-12-23T10:53Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Rufián afirma que ERC desobedecerá si se eliminan los 'pinganillos' en el Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/rufian-afirma-que-erc-desobedecera-si-se-eliminan-los-pinganillos-congreso_7077108_0.html",
+     "vremya": "2026-12-23T10:53Z"
+    }
+   ]
+  },
+  {
+   "tema": "Abascal enfría un acuerdo con el PP antes de fin de año, ni despeja si entrará en el Gobierno - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-23T10:43Z",
+   "poslednee": "2026-12-23T10:43Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb2xvRmtNRmphY0hmeXl4a2pLMlFUdjJiRVdxdldibVNXeF82WFBZUGVEeHplM0ZIdVdidlNuS0ZIQ3ctVjZya2ZrTVdfU2JBX0xtVjNYa3JybTFscXhXeVF3NWtMV1oxX2xqNl9hdHM4OE82cXZtWE1JYmRRTkFXeW9QOFljU2JiOHVRY3Zxbm9DUHd2UEtTMzF6bnVFUW9ORi1WM0lOa0o?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Abascal enfría un acuerdo con el PP antes de fin de año, ni despeja si entrará en el Gobierno - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb2xvRmtNRmphY0hmeXl4a2pLMlFUdjJiRVdxdldibVNXeF82WFBZUGVEeHplM0ZIdVdidlNuS0ZIQ3ctVjZya2ZrTVdfU2JBX0xtVjNYa3JybTFscXhXeVF3NWtMV1oxX2xqNl9hdHM4OE82cXZtWE1JYmRRTkFXeW9QOFljU2JiOHVRY3Zxbm9DUHd2UEtTMzF6bnVFUW9ORi1WM0lOa0o?oc=5",
+     "vremya": "2026-12-23T10:43Z"
     }
    ]
   },
@@ -387,26 +560,6 @@
    ]
   },
   {
-   "tema": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-23T09:36Z",
-   "poslednee": "2026-12-23T09:36Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
-     "vremya": "2026-12-23T09:36Z"
-    }
-   ]
-  },
-  {
    "tema": "Vox 'asalta' el quesito central del hemiciclo del Congreso, con Abascal en el escaño del portavoz del PNV",
    "izdaniy": 1,
    "izdaniya": [
@@ -477,26 +630,6 @@
      "zagolovok": "Abascal adelanta que, si Vox entra en el Gobierno, estará él en el Ejecutivo",
      "ssylka": "https://www.europapress.es/nacional/noticia-abascal-adelanta-si-vox-entra-gobierno-estara-ejecutivo-20261223103043.html",
      "vremya": "2026-12-23T09:30Z"
-    }
-   ]
-  },
-  {
-   "tema": "La diputada de CHA mantiene la tradición y luce la corbata de Labordeta el primer día del Congreso",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-23T09:12Z",
-   "poslednee": "2026-12-23T09:12Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-diputada-cha-mantiene-tradicion-luce-corbata-labordeta-primer-dia-congreso-20261223101223.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "La diputada de CHA mantiene la tradición y luce la corbata de Labordeta el primer día del Congreso",
-     "ssylka": "https://www.europapress.es/nacional/noticia-diputada-cha-mantiene-tradicion-luce-corbata-labordeta-primer-dia-congreso-20261223101223.html",
-     "vremya": "2026-12-23T09:12Z"
     }
    ]
   },
@@ -577,33 +710,6 @@
      "zagolovok": "Al menos nueve muertos en ataques nocturnos rusos contra las ciudades ucranianas de Zaporiyia y Kiev - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5",
      "vremya": "2026-12-23T08:06Z"
-    }
-   ]
-  },
-  {
-   "tema": "Elisa Gómez-Caminero (Vox) se convierte en la diputada más joven de la historia del Congreso con 21 años",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-23T07:54Z",
-   "poslednee": "2026-12-23T07:54Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
-    "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Elisa Gómez-Caminero (Vox) formará parte de la Mesa de Edad como diputada más joven de la historia del Congreso con 21 años",
-     "ssylka": "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
-     "vremya": "2026-12-23T07:54Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Elisa Gómez-Caminero (Vox) se convierte en la diputada más joven de la historia del Congreso con 21 años",
-     "ssylka": "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
-     "vremya": "2026-12-23T07:54Z"
     }
    ]
   },
