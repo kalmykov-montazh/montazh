@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-23T09:17Z",
+ "obnovleno": "2026-12-23T09:37Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 12 свежих",
-  "RTVE: 3 подходящих из 85 свежих",
-  "El País: 2 подходящих из 11 свежих",
-  "El Mundo: 1 подходящих из 6 свежих",
-  "20minutos: 3 подходящих из 13 свежих",
-  "Europa Press: 5 подходящих из 11 свежих",
+  "EFE: 1 подходящих из 13 свежих",
+  "RTVE: 1 подходящих из 88 свежих",
+  "El País: 2 подходящих из 12 свежих",
+  "El Mundo: 2 подходящих из 7 свежих",
+  "20minutos: 4 подходящих из 15 свежих",
+  "Europa Press: 7 подходящих из 15 свежих",
   "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
@@ -85,6 +85,115 @@
    ]
   },
   {
+   "tema": "Montero cuestiona que Álvarez de Toledo presida el Congreso por su posición sobre la pluralidad territorial",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-23T08:31Z",
+   "poslednee": "2026-12-23T08:53Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/habra-pinganillos-nuevo-congreso-nueva-presidenta-alvarez-toledo-se-mostro-hace-unos-dias-partidaria-eliminarlos_7077011_0.html",
+    "https://www.20minutos.es/nacional/habra-pinganillos-nuevo-congreso-nueva-presidenta-alvarez-toledo-se-mostro-hace-unos-dias-partidaria-eliminarlos_7077011_0.html",
+    "https://www.europapress.es/nacional/noticia-adelante-andalucia-cuestiona-idoneidad-alvarez-toledo-presidir-congreso-perfil-ultra-20261223094014.html",
+    "https://www.europapress.es/nacional/noticia-montero-cuestiona-alvarez-toledo-presida-congreso-posicion-pluralidad-territorial-20261223095329.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "¿Habrá 'pinganillos' en el nuevo Congreso? La nueva presidenta se mostró partidaria de eliminarlos",
+     "ssylka": "https://www.20minutos.es/nacional/habra-pinganillos-nuevo-congreso-nueva-presidenta-alvarez-toledo-se-mostro-hace-unos-dias-partidaria-eliminarlos_7077011_0.html",
+     "vremya": "2026-12-23T08:31Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "¿Habrá 'pinganillos' en el nuevo Congreso? La nueva presidenta Álvarez de Toledo se mostró hace unos días partidaria de eliminarlos",
+     "ssylka": "https://www.20minutos.es/nacional/habra-pinganillos-nuevo-congreso-nueva-presidenta-alvarez-toledo-se-mostro-hace-unos-dias-partidaria-eliminarlos_7077011_0.html",
+     "vremya": "2026-12-23T08:31Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Adelante Andalucía cuestiona la idoneidad de Álvarez de Toledo para presidir del Congreso por su perfil \"ultra\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-adelante-andalucia-cuestiona-idoneidad-alvarez-toledo-presidir-congreso-perfil-ultra-20261223094014.html",
+     "vremya": "2026-12-23T08:40Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Montero cuestiona que Álvarez de Toledo presida el Congreso por su posición sobre la pluralidad territorial",
+     "ssylka": "https://www.europapress.es/nacional/noticia-montero-cuestiona-alvarez-toledo-presida-congreso-posicion-pluralidad-territorial-20261223095329.html",
+     "vremya": "2026-12-23T08:53Z"
+    }
+   ]
+  },
+  {
+   "tema": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-23T09:36Z",
+   "poslednee": "2026-12-23T09:36Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
+     "vremya": "2026-12-23T09:36Z"
+    }
+   ]
+  },
+  {
+   "tema": "Abascal adelanta que, si Vox entra en el Gobierno, estará él en el Ejecutivo",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-23T09:30Z",
+   "poslednee": "2026-12-23T09:30Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-abascal-adelanta-si-vox-entra-gobierno-estara-ejecutivo-20261223103043.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Abascal adelanta que, si Vox entra en el Gobierno, estará él en el Ejecutivo",
+     "ssylka": "https://www.europapress.es/nacional/noticia-abascal-adelanta-si-vox-entra-gobierno-estara-ejecutivo-20261223103043.html",
+     "vremya": "2026-12-23T09:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "Constituida la Mesa de Edad que dirigirá la sesión constitutiva del del Congreso surgido de las elecciones del 29N",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-23T06:33Z",
+   "poslednee": "2026-12-23T09:06Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-vox-erc-dirigiran-sesion-constitutiva-nuevo-congreso-20261223073337.html",
+    "https://www.europapress.es/nacional/noticia-constituida-mesa-edad-dirigira-sesion-constitutiva-congreso-surgido-elecciones-29n-20261223100638.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Un militar de Vox y dos jóvenes de Vox y ERC dirigirán la sesión constitutiva del nuevo Congreso",
+     "ssylka": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-vox-erc-dirigiran-sesion-constitutiva-nuevo-congreso-20261223073337.html",
+     "vremya": "2026-12-23T06:33Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Constituida la Mesa de Edad que dirigirá la sesión constitutiva del del Congreso surgido de las elecciones del 29N",
+     "ssylka": "https://www.europapress.es/nacional/noticia-constituida-mesa-edad-dirigira-sesion-constitutiva-congreso-surgido-elecciones-29n-20261223100638.html",
+     "vremya": "2026-12-23T09:06Z"
+    }
+   ]
+  },
+  {
    "tema": "PNV y CC se repartirán tiempos y portavocías en el Congreso en función de su representación",
    "izdaniy": 1,
    "izdaniya": [
@@ -101,33 +210,6 @@
      "zagolovok": "PNV y CC se repartirán tiempos y portavocías en el Congreso en función de su representación",
      "ssylka": "https://www.europapress.es/nacional/noticia-pnv-cc-repartiran-tiempos-portavocias-congreso-funcion-representacion-20261223095432.html",
      "vremya": "2026-12-23T08:54Z"
-    }
-   ]
-  },
-  {
-   "tema": "Montero cuestiona que Álvarez de Toledo presida el Congreso por su posición sobre la pluralidad territorial",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-23T08:40Z",
-   "poslednee": "2026-12-23T08:53Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-adelante-andalucia-cuestiona-idoneidad-alvarez-toledo-presidir-congreso-perfil-ultra-20261223094014.html",
-    "https://www.europapress.es/nacional/noticia-montero-cuestiona-alvarez-toledo-presida-congreso-posicion-pluralidad-territorial-20261223095329.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Adelante Andalucía cuestiona la idoneidad de Álvarez de Toledo para presidir del Congreso por su perfil \"ultra\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-adelante-andalucia-cuestiona-idoneidad-alvarez-toledo-presidir-congreso-perfil-ultra-20261223094014.html",
-     "vremya": "2026-12-23T08:40Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Montero cuestiona que Álvarez de Toledo presida el Congreso por su posición sobre la pluralidad territorial",
-     "ssylka": "https://www.europapress.es/nacional/noticia-montero-cuestiona-alvarez-toledo-presida-congreso-posicion-pluralidad-territorial-20261223095329.html",
-     "vremya": "2026-12-23T08:53Z"
     }
    ]
   },
@@ -168,26 +250,6 @@
      "zagolovok": "La inflación industrial se modera al 19,6% en noviembre por el abaratamiento del refino de petróleo",
      "ssylka": "https://www.expansion.com/economia/2026/12/23/inflacion-industrial-modera-19-6-noviembre-abaratamiento-refino-petroleo.html",
      "vremya": "2026-12-23T08:32Z"
-    }
-   ]
-  },
-  {
-   "tema": "¿Habrá 'pinganillos' en el nuevo Congreso? La nueva presidenta se mostró partidaria de eliminarlos",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-23T08:31Z",
-   "poslednee": "2026-12-23T08:31Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/habra-pinganillos-nuevo-congreso-nueva-presidenta-alvarez-toledo-se-mostro-hace-unos-dias-partidaria-eliminarlos_7077011_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "¿Habrá 'pinganillos' en el nuevo Congreso? La nueva presidenta se mostró partidaria de eliminarlos",
-     "ssylka": "https://www.20minutos.es/nacional/habra-pinganillos-nuevo-congreso-nueva-presidenta-alvarez-toledo-se-mostro-hace-unos-dias-partidaria-eliminarlos_7077011_0.html",
-     "vremya": "2026-12-23T08:31Z"
     }
    ]
   },
@@ -275,26 +337,6 @@
      "zagolovok": "El real decreto-ley sobre el IVA de RTVE entra hoy en vigor, pero deberá ser convalidado por el nuevo Congreso",
      "ssylka": "https://www.europapress.es/sociedad/noticia-real-decreto-ley-iva-rtve-entra-hoy-vigor-debera-ser-convalidado-nuevo-congreso-20261223082845.html",
      "vremya": "2026-12-23T07:28Z"
-    }
-   ]
-  },
-  {
-   "tema": "Un militar de Vox y dos jóvenes de Vox y ERC dirigirán la sesión constitutiva del nuevo Congreso",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-23T06:33Z",
-   "poslednee": "2026-12-23T06:33Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-vox-erc-dirigiran-sesion-constitutiva-nuevo-congreso-20261223073337.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Un militar de Vox y dos jóvenes de Vox y ERC dirigirán la sesión constitutiva del nuevo Congreso",
-     "ssylka": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-vox-erc-dirigiran-sesion-constitutiva-nuevo-congreso-20261223073337.html",
-     "vremya": "2026-12-23T06:33Z"
     }
    ]
   },
