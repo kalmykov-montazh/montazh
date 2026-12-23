@@ -1,11 +1,11 @@
 {
- "obnovleno": "2026-12-23T15:21Z",
+ "obnovleno": "2026-12-23T15:36Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 7 подходящих из 29 свежих",
-  "RTVE: 6 подходящих из 68 свежих",
+  "EFE: 6 подходящих из 28 свежих",
+  "RTVE: 4 подходящих из 91 свежих",
   "El País: 4 подходящих из 9 свежих",
-  "El Mundo: 2 подходящих из 5 свежих",
+  "El Mundo: 2 подходящих из 4 свежих",
   "20minutos: 9 подходящих из 14 свежих",
   "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 1 подходящих из 3 свежих"
@@ -238,6 +238,71 @@
    ]
   },
   {
+   "tema": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
+   "izdaniy": 4,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El País",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-23T11:35Z",
+   "poslednee": "2026-12-23T14:59Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
+    "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
+    "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
+    "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
+    "https://www.europapress.es/nacional/noticia-feijoo-situa-investidura-semana-11-enero-poco-antes-consejo-europeo-bruselas-20261223134524.html",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaU1Oa2tTajhZay0tOE9tdkd6MWU3bHdaZnFDNUdXQmd6Sk1kUzJ2UDBjSVNkV3RQNXV4QkxVckMxek1DbmlIa2VMWGhNcFlvcDVDYi1wVmFiSHQzRWp4MHZVbzNIcm1jaEljag?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Feijóo calcula que su investidura podría ser la semana del 11 de enero",
+     "ssylka": "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
+     "vremya": "2026-12-23T11:35Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Feijóo calcula que su investidura podría celebrarse la semana del 11 de enero",
+     "ssylka": "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
+     "vremya": "2026-12-23T11:35Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Feijóo calcula que su investidura podría celebrarse la semana del 11",
+     "ssylka": "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
+     "vremya": "2026-12-23T11:35Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El PP quiere que la investidura de Feijóo se celebre el 11 y el 12 de enero",
+     "ssylka": "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
+     "vremya": "2026-12-23T12:34Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Feijóo sitúa su investidura la semana del 11 de enero, poco antes del Consejo Europeo en Bruselas",
+     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-situa-investidura-semana-11-enero-poco-antes-consejo-europeo-bruselas-20261223134524.html",
+     "vremya": "2026-12-23T12:45Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Feijóo prevé que su investidura como presidente del Gobierno sea la semana del 11 de enero - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaU1Oa2tTajhZay0tOE9tdkd6MWU3bHdaZnFDNUdXQmd6Sk1kUzJ2UDBjSVNkV3RQNXV4QkxVckMxek1DbmlIa2VMWGhNcFlvcDVDYi1wVmFiSHQzRWp4MHZVbzNIcm1jaEljag?oc=5",
+     "vremya": "2026-12-23T14:23Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5",
+     "vremya": "2026-12-23T14:59Z"
+    }
+   ]
+  },
+  {
    "tema": "Álvarez de Toledo se estrena como presidenta del Congreso anunciando una reforma para “regenerar” la Cámara baja",
    "izdaniy": 4,
    "izdaniya": [
@@ -322,60 +387,30 @@
    ]
   },
   {
-   "tema": "Feijóo sitúa su investidura la semana del 11 de enero, poco antes del Consejo Europeo en Bruselas",
-   "izdaniy": 4,
+   "tema": "Consumo alerta de la posible presencia de semillas \"altamente tóxicas\" también en lotes de aceite picante",
+   "izdaniy": 2,
    "izdaniya": [
     "20minutos",
-    "El Mundo",
-    "El País",
-    "Europa Press"
+    "EFE"
    ],
-   "pervoe": "2026-12-23T09:36Z",
-   "poslednee": "2026-12-23T12:45Z",
+   "pervoe": "2026-12-23T14:15Z",
+   "poslednee": "2026-12-23T15:20Z",
    "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
-    "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
-    "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
-    "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
-    "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
-    "https://www.europapress.es/nacional/noticia-feijoo-situa-investidura-semana-11-enero-poco-antes-consejo-europeo-bruselas-20261223134524.html"
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUjNaNUU1N1VXemhXbXN6YWNRTmJPYmRUcHI2VjZzT3hoVmFuQV9XV3NDLWZqbjNRbUV4ZFBSTEFhWkZUVWlLYjRJcHdtd1d1RmlEWWk2ZWRvcWhqdG9zRTV2bENMX1ZDYzVZRU9wZzRDQmg0XzZfUXkwdnc4b1MzcjRqcw?oc=5",
+    "https://www.20minutos.es/salud/consumo-alerta-posible-presencia-semillas-altamente-toxicas-lotes-aceite-picante_7077276_0.html"
    ],
    "zametki": [
     {
-     "izd": "El Mundo",
-     "zagolovok": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
-     "vremya": "2026-12-23T09:36Z"
+     "izd": "EFE",
+     "zagolovok": "Consumo amplía la alerta por semillas tóxicas a más de 40 envases de pimienta - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUjNaNUU1N1VXemhXbXN6YWNRTmJPYmRUcHI2VjZzT3hoVmFuQV9XV3NDLWZqbjNRbUV4ZFBSTEFhWkZUVWlLYjRJcHdtd1d1RmlEWWk2ZWRvcWhqdG9zRTV2bENMX1ZDYzVZRU9wZzRDQmg0XzZfUXkwdnc4b1MzcjRqcw?oc=5",
+     "vremya": "2026-12-23T14:15Z"
     },
     {
      "izd": "20minutos",
-     "zagolovok": "Feijóo calcula que su investidura podría ser la semana del 11 de enero",
-     "ssylka": "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
-     "vremya": "2026-12-23T11:35Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Feijóo calcula que su investidura podría celebrarse la semana del 11 de enero",
-     "ssylka": "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
-     "vremya": "2026-12-23T11:35Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Feijóo calcula que su investidura podría celebrarse la semana del 11",
-     "ssylka": "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
-     "vremya": "2026-12-23T11:35Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El PP quiere que la investidura de Feijóo se celebre el 11 y el 12 de enero",
-     "ssylka": "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
-     "vremya": "2026-12-23T12:34Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Feijóo sitúa su investidura la semana del 11 de enero, poco antes del Consejo Europeo en Bruselas",
-     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-situa-investidura-semana-11-enero-poco-antes-consejo-europeo-bruselas-20261223134524.html",
-     "vremya": "2026-12-23T12:45Z"
+     "zagolovok": "Consumo alerta de la posible presencia de semillas \"altamente tóxicas\" también en lotes de aceite picante",
+     "ssylka": "https://www.20minutos.es/salud/consumo-alerta-posible-presencia-semillas-altamente-toxicas-lotes-aceite-picante_7077276_0.html",
+     "vremya": "2026-12-23T15:20Z"
     }
    ]
   },
@@ -418,21 +453,21 @@
    "tema": "Santiago Abascal descarta quedarse fuera del Gobierno si entra su partido",
    "izdaniy": 2,
    "izdaniya": [
-    "El País",
-    "Europa Press"
+    "El Mundo",
+    "El País"
    ],
-   "pervoe": "2026-12-23T09:30Z",
+   "pervoe": "2026-12-23T11:03Z",
    "poslednee": "2026-12-23T12:22Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-abascal-adelanta-si-vox-entra-gobierno-estara-ejecutivo-20261223103043.html",
+    "https://www.elmundo.es/espana/2026/12/23/6b2b9c0be85ece8b1a8b456e.html",
     "https://elpais.com/espana/2026-12-23/santiago-abascal-descarta-quedarse-fuera-del-gobierno-si-entra-su-partido.html"
    ],
    "zametki": [
     {
-     "izd": "Europa Press",
-     "zagolovok": "Abascal adelanta que, si Vox entra en el Gobierno, estará él en el Ejecutivo",
-     "ssylka": "https://www.europapress.es/nacional/noticia-abascal-adelanta-si-vox-entra-gobierno-estara-ejecutivo-20261223103043.html",
-     "vremya": "2026-12-23T09:30Z"
+     "izd": "El Mundo",
+     "zagolovok": "Abascal aleja la idea de que su partido entre en el Gobierno sin él si hay coalición: \"Donde esté Vox, estaré yo\"",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b9c0be85ece8b1a8b456e.html",
+     "vremya": "2026-12-23T11:03Z"
     },
     {
      "izd": "El País",
@@ -491,40 +526,6 @@
    ]
   },
   {
-   "tema": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-23T13:55Z",
-   "poslednee": "2026-12-23T14:59Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUktQOGNXdHVpMmhlR09paWNXQl84eWVlSDV1eGxPYk44a3N1LWQ5UlFvQ0s2OURYRDc2UGl1RGhIS21FdnQzUzQxWGZ2MThEUGlEcnFmMS1PMXdEb2lNb0x0a3BwUndpRFBDcGI4c2x0aHJhbTkyVHZmYi1KZnNoZXhEUWhmanFCaUxESXl1Y3JYVHgt?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Al menos doce muertos en ataques nocturnos rusos contra las ciudades ucranianas de Zaporiyia y Kiev - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5",
-     "vremya": "2026-12-23T13:55Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Lanzan una operación contra 15 sospechosos de planear atentados en la investidura de Lula - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUktQOGNXdHVpMmhlR09paWNXQl84eWVlSDV1eGxPYk44a3N1LWQ5UlFvQ0s2OURYRDc2UGl1RGhIS21FdnQzUzQxWGZ2MThEUGlEcnFmMS1PMXdEb2lNb0x0a3BwUndpRFBDcGI4c2x0aHJhbTkyVHZmYi1KZnNoZXhEUWhmanFCaUxESXl1Y3JYVHgt?oc=5",
-     "vremya": "2026-12-23T14:23Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5",
-     "vremya": "2026-12-23T14:59Z"
-    }
-   ]
-  },
-  {
    "tema": "El pleno de Barcelona pide la dimisión de Xavier Marcé por la residencia literaria ‘Narrar Barcelona’",
    "izdaniy": 1,
    "izdaniya": [
@@ -545,22 +546,29 @@
    ]
   },
   {
-   "tema": "Consumo amplía la alerta por semillas tóxicas a más de 40 envases de pimienta - EFE - Agencia de noticias",
+   "tema": "Lanzan una operación contra 15 sospechosos de planear atentados en la investidura de Lula - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-23T14:15Z",
-   "poslednee": "2026-12-23T14:15Z",
+   "pervoe": "2026-12-23T13:55Z",
+   "poslednee": "2026-12-23T14:23Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUjNaNUU1N1VXemhXbXN6YWNRTmJPYmRUcHI2VjZzT3hoVmFuQV9XV3NDLWZqbjNRbUV4ZFBSTEFhWkZUVWlLYjRJcHdtd1d1RmlEWWk2ZWRvcWhqdG9zRTV2bENMX1ZDYzVZRU9wZzRDQmg0XzZfUXkwdnc4b1MzcjRqcw?oc=5"
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUktQOGNXdHVpMmhlR09paWNXQl84eWVlSDV1eGxPYk44a3N1LWQ5UlFvQ0s2OURYRDc2UGl1RGhIS21FdnQzUzQxWGZ2MThEUGlEcnFmMS1PMXdEb2lNb0x0a3BwUndpRFBDcGI4c2x0aHJhbTkyVHZmYi1KZnNoZXhEUWhmanFCaUxESXl1Y3JYVHgt?oc=5"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "Consumo amplía la alerta por semillas tóxicas a más de 40 envases de pimienta - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUjNaNUU1N1VXemhXbXN6YWNRTmJPYmRUcHI2VjZzT3hoVmFuQV9XV3NDLWZqbjNRbUV4ZFBSTEFhWkZUVWlLYjRJcHdtd1d1RmlEWWk2ZWRvcWhqdG9zRTV2bENMX1ZDYzVZRU9wZzRDQmg0XzZfUXkwdnc4b1MzcjRqcw?oc=5",
-     "vremya": "2026-12-23T14:15Z"
+     "zagolovok": "Al menos doce muertos en ataques nocturnos rusos contra las ciudades ucranianas de Zaporiyia y Kiev - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5",
+     "vremya": "2026-12-23T13:55Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Lanzan una operación contra 15 sospechosos de planear atentados en la investidura de Lula - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUktQOGNXdHVpMmhlR09paWNXQl84eWVlSDV1eGxPYk44a3N1LWQ5UlFvQ0s2OURYRDc2UGl1RGhIS21FdnQzUzQxWGZ2MThEUGlEcnFmMS1PMXdEb2lNb0x0a3BwUndpRFBDcGI4c2x0aHJhbTkyVHZmYi1KZnNoZXhEUWhmanFCaUxESXl1Y3JYVHgt?oc=5",
+     "vremya": "2026-12-23T14:23Z"
     }
    ]
   },
@@ -900,26 +908,6 @@
    ]
   },
   {
-   "tema": "Abascal aleja la idea de que su partido entre en el Gobierno sin él si hay coalición: \"Donde esté Vox, estaré yo\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-23T11:03Z",
-   "poslednee": "2026-12-23T11:03Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/23/6b2b9c0be85ece8b1a8b456e.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Abascal aleja la idea de que su partido entre en el Gobierno sin él si hay coalición: \"Donde esté Vox, estaré yo\"",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b9c0be85ece8b1a8b456e.html",
-     "vremya": "2026-12-23T11:03Z"
-    }
-   ]
-  },
-  {
    "tema": "El Gobierno de Aragón cesa a su director de Gestión Ambiental después de que la Guardia Civil destapara su estrecha relación con el fundador de Forestalia",
    "izdaniy": 1,
    "izdaniya": [
@@ -1083,46 +1071,6 @@
      "zagolovok": "El alcalde Xavier García Albiol avisa a los piquetes de la huelga de limpieza en Badalona: \"Si tengo que apartar las barricadas con mis manos, lo haré\"",
      "ssylka": "https://www.elmundo.es/cataluna/2026/12/23/6b2b8b0ee9cf4a94088b459c.html",
      "vremya": "2026-12-23T09:42Z"
-    }
-   ]
-  },
-  {
-   "tema": "Vox 'asalta' el quesito central del hemiciclo del Congreso, con Abascal en el escaño del portavoz del PNV",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-23T09:36Z",
-   "poslednee": "2026-12-23T09:36Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-vox-asalta-quesito-central-hemiciclo-congreso-abascal-escano-portavoz-pnv-20261223103606.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Vox 'asalta' el quesito central del hemiciclo del Congreso, con Abascal en el escaño del portavoz del PNV",
-     "ssylka": "https://www.europapress.es/nacional/noticia-vox-asalta-quesito-central-hemiciclo-congreso-abascal-escano-portavoz-pnv-20261223103606.html",
-     "vremya": "2026-12-23T09:36Z"
-    }
-   ]
-  },
-  {
-   "tema": "El general de Vox abre la sesión constitutiva del Congreso defendiendo la pluralidad y cierra con un \"¡Viva España!\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-23T09:35Z",
-   "poslednee": "2026-12-23T09:35Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-general-vox-abre-sesion-constitutiva-congreso-defendiendo-pluralidad-cierra-viva-espana-20261223103511.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El general de Vox abre la sesión constitutiva del Congreso defendiendo la pluralidad y cierra con un \"¡Viva España!\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-general-vox-abre-sesion-constitutiva-congreso-defendiendo-pluralidad-cierra-viva-espana-20261223103511.html",
-     "vremya": "2026-12-23T09:35Z"
     }
    ]
   }
