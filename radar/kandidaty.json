@@ -1,128 +1,18 @@
 {
- "obnovleno": "2026-12-23T17:03Z",
+ "obnovleno": "2026-12-23T17:23Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 14 свежих",
-  "RTVE: 0 подходящих из 99 свежих",
-  "El País: 2 подходящих из 7 свежих",
-  "El Mundo: 4 подходящих из 11 свежих",
-  "20minutos: 3 подходящих из 16 свежих",
+  "EFE: 2 подходящих из 18 свежих",
+  "RTVE: 0 подходящих из 58 свежих",
+  "El País: 4 подходящих из 10 свежих",
+  "El Mundo: 4 подходящих из 12 свежих",
+  "20minutos: 3 подходящих из 14 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
-  "Expansión: 2 подходящих из 3 свежих"
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
-   "izdaniy": 6,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "El Mundo",
-    "El País",
-    "Europa Press",
-    "Expansión"
-   ],
-   "pervoe": "2026-12-23T11:35Z",
-   "poslednee": "2026-12-23T16:27Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
-    "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
-    "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
-    "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
-    "https://www.europapress.es/nacional/noticia-feijoo-situa-investidura-semana-11-enero-poco-antes-consejo-europeo-bruselas-20261223134524.html",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaU1Oa2tTajhZay0tOE9tdkd6MWU3bHdaZnFDNUdXQmd6Sk1kUzJ2UDBjSVNkV3RQNXV4QkxVckMxek1DbmlIa2VMWGhNcFlvcDVDYi1wVmFiSHQzRWp4MHZVbzNIcm1jaEljag?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Feijóo calcula que su investidura podría ser la semana del 11 de enero",
-     "ssylka": "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
-     "vremya": "2026-12-23T11:35Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Feijóo calcula que su investidura podría celebrarse la semana del 11 de enero",
-     "ssylka": "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
-     "vremya": "2026-12-23T11:35Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Feijóo calcula que su investidura podría celebrarse la semana del 11",
-     "ssylka": "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
-     "vremya": "2026-12-23T11:35Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El PP quiere que la investidura de Feijóo se celebre el 11 y el 12 de enero",
-     "ssylka": "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
-     "vremya": "2026-12-23T12:34Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Feijóo sitúa su investidura la semana del 11 de enero, poco antes del Consejo Europeo en Bruselas",
-     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-situa-investidura-semana-11-enero-poco-antes-consejo-europeo-bruselas-20261223134524.html",
-     "vremya": "2026-12-23T12:45Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Feijóo prevé que su investidura como presidente del Gobierno sea la semana del 11 de enero - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaU1Oa2tTajhZay0tOE9tdkd6MWU3bHdaZnFDNUdXQmd6Sk1kUzJ2UDBjSVNkV3RQNXV4QkxVckMxek1DbmlIa2VMWGhNcFlvcDVDYi1wVmFiSHQzRWp4MHZVbzNIcm1jaEljag?oc=5",
-     "vremya": "2026-12-23T14:23Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5",
-     "vremya": "2026-12-23T14:59Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
-     "vremya": "2026-12-23T15:30Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Álvarez de Toledo destituye de manera fulminante al letrado mayor del Congreso",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html",
-     "vremya": "2026-12-23T15:47Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La nueva mayoría de PP y Vox destituye al letrado de confianza de Armengol y propone reducir el dinero a los partidos en el Congreso",
-     "ssylka": "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html",
-     "vremya": "2026-12-23T15:55Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La mayoría de PP y Vox destituye al letrado de confianza de Armengol y propone reducir el dinero a los grupos del Congreso",
-     "ssylka": "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html",
-     "vremya": "2026-12-23T15:55Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | La Mesa del Congreso cesa al letrado mayor y PP y Vox proponen reducir a la mitad la asignación por grupo parlamentario",
-     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-23T16:00Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "Álvarez de Toledo arranca sus reformas \"vigorosas\" en el Congreso y plantea reducir a la mitad la asignación económica a los grupos",
-     "ssylka": "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html",
-     "vremya": "2026-12-23T16:11Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
-     "vremya": "2026-12-23T16:27Z"
-    }
-   ]
-  },
-  {
-   "tema": "Última hora de la actualidad política, en directo | El Rey recibe esta tarde a los presidentes del Congreso y Senado",
+   "tema": "El PSOE y las izquierdas cargan contra la prohibición de las lenguas cooficiales en el Congreso: “Mal vamos”",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -132,31 +22,19 @@
     "Europa Press",
     "RTVE"
    ],
-   "pervoe": "2026-12-23T11:21Z",
-   "poslednee": "2026-12-23T15:09Z",
+   "pervoe": "2026-12-23T11:26Z",
+   "poslednee": "2026-12-23T16:56Z",
    "ssylki": [
-    "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
-    "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
     "https://www.europapress.es/nacional/noticia-pepa-millan-francina-armengol-rafael-simancas-jaime-olano-nuevos-vicepresidentes-congreso-20261223123350.html",
     "https://www.elmundo.es/espana/2026/12/23/6b2b8e5de4d4d8376b8b45ae.html",
     "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html",
     "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html",
-    "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html"
+    "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html",
+    "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOZE41UmdpbF9MU1dtRHp1RHpiRlJkZTUzLXZraUotSFRZRjZlUmJrZnV3VWd5SGkzM0lJQmdObzVkQUVNZWhVM3lLakFOMUZNOVFXcUVYbF9WZGY1ZVNHbldZdVhpOXFwN1QxeGlxNTRaVzZLOXVzQ2dFeC0tZW5PSGhYN0tvTWNyM0dVU2dTX0d0QWs3SW5nV1B1UzVXV2NmWlY4NzN4aElRR1BzUE1TTDNIdnBPS01qaGFaVW9fYzMtcVZ1ZGRWR2l2d1VnSkpiY29JVkpXWDA4eFJ3eW5mV0t2ampwMm45RVU5Z1l3d3FtbTNLRFRkbUh3NEZrWW16clFVcXpLb0dpbmY4TC11WjF0LWNEcFVTWF9sTVhvWjRVWVJkRGZmQmFmd2pOX0dlcko3ekg5Z0JxLWFfa2lhVVBTMW9pd3h2b2M2eHk1bHNab2FOYUFrZA?oc=5",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM2RieWVpbFNfV2pWenI1UVJMQURZWkRGZzBsWlZXbFc4Nkh3X0s2ZlZBVjQyd0pMSHBORFNNRVNwdkM4T0ZabE44VlhfLS1Rb0s2czlqakdqcnJoX3R5YkNBRWl4OVViTzI1dm9DaFFja2R4ZGt1bGRVeFAyd2xscnBaNWdBWDFOa05ab1ZvT1I2bUt2X3BvNnAxLWJKeWJ5VExXZTRPcFEzQmJwQXBvTkNtRko4LTFIQW1MY3pZbXJMOURFaVYwR05xSGRia2xCM2ZCLW53?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Cayetana Álvarez de Toledo es proclamada presidenta del Congreso y el PP cede a Pepa Millán, de Vox, la vicepresidencia primera",
-     "ssylka": "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
-     "vremya": "2026-12-23T11:21Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Álvarez de Toledo, presidenta de un Congreso que tendrá mujeres como vicepresidentas primera y segunda: Millán y Armengol",
-     "ssylka": "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
-     "vremya": "2026-12-23T11:21Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Cayetana Álvarez de Toledo, presidenta del Congreso, Pepa Millán vicepresidencia primera y Armengol segunda - EFE - Agencia de noticias",
@@ -296,18 +174,6 @@
      "vremya": "2026-12-23T13:54Z"
     },
     {
-     "izd": "20minutos",
-     "zagolovok": "Quién es quién en la nueva Mesa del Congreso: tres mujeres en los tres puestos de mayor importancia",
-     "ssylka": "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html",
-     "vremya": "2026-12-23T14:00Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Quién es quién en la nueva Mesa del Congreso que arrancó este miércoles: tres mujeres en los tres puestos de mayor importancia",
-     "ssylka": "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html",
-     "vremya": "2026-12-23T14:00Z"
-    },
-    {
      "izd": "El País",
      "zagolovok": "Pepa Millán, vicepresidenta primera del Congreso de los Diputados",
      "ssylka": "https://elpais.com/espana/2026-12-23/pepa-millan-vicepresidenta-primera-del-congreso-de-los-diputados.html",
@@ -348,6 +214,152 @@
      "zagolovok": "Última hora de la actualidad política, en directo | El Rey recibe esta tarde a los presidentes del Congreso y Senado",
      "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
      "vremya": "2026-12-23T15:09Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El PSOE y las izquierdas cargan contra la prohibición de las lenguas cooficiales en el Congreso: “Mal vamos”",
+     "ssylka": "https://elpais.com/espana/2026-12-23/el-psoe-y-las-izquierdas-cargan-contra-la-prohibicion-de-las-lenguas-cooficiales-en-el-congreso-mal-vamos.html",
+     "vremya": "2026-12-23T16:56Z"
+    }
+   ]
+  },
+  {
+   "tema": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
+   "izdaniy": 5,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El Mundo",
+    "El País",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-23T11:35Z",
+   "poslednee": "2026-12-23T16:27Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
+    "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
+    "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
+    "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
+    "https://www.europapress.es/nacional/noticia-feijoo-situa-investidura-semana-11-enero-poco-antes-consejo-europeo-bruselas-20261223134524.html",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaU1Oa2tTajhZay0tOE9tdkd6MWU3bHdaZnFDNUdXQmd6Sk1kUzJ2UDBjSVNkV3RQNXV4QkxVckMxek1DbmlIa2VMWGhNcFlvcDVDYi1wVmFiSHQzRWp4MHZVbzNIcm1jaEljag?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Feijóo calcula que su investidura podría ser la semana del 11 de enero",
+     "ssylka": "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
+     "vremya": "2026-12-23T11:35Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Feijóo calcula que su investidura podría celebrarse la semana del 11 de enero",
+     "ssylka": "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
+     "vremya": "2026-12-23T11:35Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Feijóo calcula que su investidura podría celebrarse la semana del 11",
+     "ssylka": "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
+     "vremya": "2026-12-23T11:35Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El PP quiere que la investidura de Feijóo se celebre el 11 y el 12 de enero",
+     "ssylka": "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
+     "vremya": "2026-12-23T12:34Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Feijóo sitúa su investidura la semana del 11 de enero, poco antes del Consejo Europeo en Bruselas",
+     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-situa-investidura-semana-11-enero-poco-antes-consejo-europeo-bruselas-20261223134524.html",
+     "vremya": "2026-12-23T12:45Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Feijóo prevé que su investidura como presidente del Gobierno sea la semana del 11 de enero - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaU1Oa2tTajhZay0tOE9tdkd6MWU3bHdaZnFDNUdXQmd6Sk1kUzJ2UDBjSVNkV3RQNXV4QkxVckMxek1DbmlIa2VMWGhNcFlvcDVDYi1wVmFiSHQzRWp4MHZVbzNIcm1jaEljag?oc=5",
+     "vremya": "2026-12-23T14:23Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5",
+     "vremya": "2026-12-23T14:59Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
+     "vremya": "2026-12-23T15:30Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Álvarez de Toledo destituye de manera fulminante al letrado mayor del Congreso",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html",
+     "vremya": "2026-12-23T15:47Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "La nueva mayoría de PP y Vox destituye al letrado de confianza de Armengol y propone reducir el dinero a los partidos en el Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html",
+     "vremya": "2026-12-23T15:55Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "La mayoría de PP y Vox destituye al letrado de confianza de Armengol y propone reducir el dinero a los grupos del Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html",
+     "vremya": "2026-12-23T15:55Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
+     "vremya": "2026-12-23T16:27Z"
+    }
+   ]
+  },
+  {
+   "tema": "Álvarez de Toledo arranca sus reformas \"vigorosas\" en el Congreso y plantea reducir a la mitad la asignación económica a los grupos",
+   "izdaniy": 3,
+   "izdaniya": [
+    "20minutos",
+    "El País",
+    "Expansión"
+   ],
+   "pervoe": "2026-12-23T14:00Z",
+   "poslednee": "2026-12-23T16:11Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html",
+    "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html",
+    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Quién es quién en la nueva Mesa del Congreso: tres mujeres en los tres puestos de mayor importancia",
+     "ssylka": "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html",
+     "vremya": "2026-12-23T14:00Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Quién es quién en la nueva Mesa del Congreso que arrancó este miércoles: tres mujeres en los tres puestos de mayor importancia",
+     "ssylka": "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html",
+     "vremya": "2026-12-23T14:00Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | La Mesa del Congreso cesa al letrado mayor y PP y Vox proponen reducir a la mitad la asignación por grupo parlamentario",
+     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-23T16:00Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "Álvarez de Toledo arranca sus reformas \"vigorosas\" en el Congreso y plantea reducir a la mitad la asignación económica a los grupos",
+     "ssylka": "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html",
+     "vremya": "2026-12-23T16:11Z"
     }
    ]
   },
@@ -404,6 +416,46 @@
      "zagolovok": "Consumo alerta de la posible presencia de semillas \"altamente tóxicas\" también en lotes de aceite picante",
      "ssylka": "https://www.20minutos.es/salud/consumo-alerta-posible-presencia-semillas-altamente-toxicas-lotes-aceite-picante_7077276_0.html",
      "vremya": "2026-12-23T15:20Z"
+    }
+   ]
+  },
+  {
+   "tema": "Puente ataca a la nueva presidenta del Congreso: \"La prioridad nacional comienza con una argentina\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-23T17:10Z",
+   "poslednee": "2026-12-23T17:10Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/puente-ataca-alvarez-toledo-tras-su-estreno-frente-congreso-prioridad-nacional-comienza-con-una-argentina_7077321_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Puente ataca a la nueva presidenta del Congreso: \"La prioridad nacional comienza con una argentina\"",
+     "ssylka": "https://www.20minutos.es/nacional/puente-ataca-alvarez-toledo-tras-su-estreno-frente-congreso-prioridad-nacional-comienza-con-una-argentina_7077321_0.html",
+     "vremya": "2026-12-23T17:10Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno de Bolivia coordina el rescate de 34 mineros atrapados a 60 metros bajo tierra por una riada",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-23T16:38Z",
+   "poslednee": "2026-12-23T16:38Z",
+   "ssylki": [
+    "https://elpais.com/america/2026-12-23/el-gobierno-de-bolivia-coordina-el-rescate-de-34-mineros-atrapados-a-60-metros-bajo-tierra-por-una-riada.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Gobierno de Bolivia coordina el rescate de 34 mineros atrapados a 60 metros bajo tierra por una riada",
+     "ssylka": "https://elpais.com/america/2026-12-23/el-gobierno-de-bolivia-coordina-el-rescate-de-34-mineros-atrapados-a-60-metros-bajo-tierra-por-una-riada.html",
+     "vremya": "2026-12-23T16:38Z"
     }
    ]
   },
@@ -792,80 +844,6 @@
      "zagolovok": "Solo el 3,2% de los trabajadores secundaron la huelga general del 11N: Euskadi fue la comunidad con más respaldo - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWm1sSmllbWJiQW16VUtxZkY5UllubDBHRlZsVTl5cTV0YkdMa2t3NlBQR1pVY3VlYkUzNVd5UEZlNUJLWEduMjRUWDgtYWVsVldON1lmcFJ2YTk1a0p1WU9KVzc1SEVCdWlSNlp3UGstdkNtRkRKNXJJVnp6UXdMXzNXNElFMEpoY1pKZTNiTzRCTVpGNmFadWRLYjdFQnhyRjBSeg?oc=5",
      "vremya": "2026-12-23T11:37Z"
-    }
-   ]
-  },
-  {
-   "tema": "Marina Rodríguez, diputada de Chunta, toma posesión de su escaño con la corbata que usó Labordeta en su estreno en el Congreso",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-23T11:21Z",
-   "poslednee": "2026-12-23T11:21Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/marina-rodriguez-diputada-chunta-toma-posesion-su-escano-con-corbata-que-uso-labordeta-su-estreno-congreso_7077106_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Marina Rodríguez, diputada de Chunta, toma posesión de su escaño con la corbata que usó Labordeta en su estreno en el Congreso",
-     "ssylka": "https://www.20minutos.es/nacional/marina-rodriguez-diputada-chunta-toma-posesion-su-escano-con-corbata-que-uso-labordeta-su-estreno-congreso_7077106_0.html",
-     "vremya": "2026-12-23T11:21Z"
-    }
-   ]
-  },
-  {
-   "tema": "El comentado chándal y cadena de Àlex Ramon, diputado de ERC, en su estreno en el Congreso",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-23T11:20Z",
-   "poslednee": "2026-12-23T11:20Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/comentado-chandal-cadena-alex-ramon-diputado-erc-que-ha-llamado-atencion-su-estreno-congreso_7077100_0.html",
-    "https://www.20minutos.es/nacional/comentado-chandal-cadena-alex-ramon-diputado-erc-que-ha-llamado-atencion-su-estreno-congreso_7077100_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El comentado chándal y cadena de Àlex Ramon, el diputado de ERC que ha llamado la atención en su estreno en el Congreso",
-     "ssylka": "https://www.20minutos.es/nacional/comentado-chandal-cadena-alex-ramon-diputado-erc-que-ha-llamado-atencion-su-estreno-congreso_7077100_0.html",
-     "vremya": "2026-12-23T11:20Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El comentado chándal y cadena de Àlex Ramon, diputado de ERC, en su estreno en el Congreso",
-     "ssylka": "https://www.20minutos.es/nacional/comentado-chandal-cadena-alex-ramon-diputado-erc-que-ha-llamado-atencion-su-estreno-congreso_7077100_0.html",
-     "vremya": "2026-12-23T11:20Z"
-    }
-   ]
-  },
-  {
-   "tema": "Récord de presencia femenina, diferencia de 54 años entre el más joven y el más mayor... todos los detalles sobre el nuevo Congreso",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-23T11:04Z",
-   "poslednee": "2026-12-23T11:04Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html",
-    "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Récord de presencia femenina, diferencia de 54 años entre el más joven y el más mayor... los detalles sobre el nuevo Congreso",
-     "ssylka": "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html",
-     "vremya": "2026-12-23T11:04Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Récord de presencia femenina, diferencia de 54 años entre el más joven y el más mayor... todos los detalles sobre el nuevo Congreso",
-     "ssylka": "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html",
-     "vremya": "2026-12-23T11:04Z"
     }
    ]
   }
