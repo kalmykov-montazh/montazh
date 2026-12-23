@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-23T08:56Z",
+ "obnovleno": "2026-12-23T09:17Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 13 свежих",
-  "RTVE: 2 подходящих из 42 свежих",
-  "El País: 2 подходящих из 9 свежих",
-  "El Mundo: 1 подходящих из 5 свежих",
-  "20minutos: 3 подходящих из 9 свежих",
-  "Europa Press: 3 подходящих из 6 свежих",
-  "Expansión: 1 подходящих из 3 свежих"
+  "EFE: 1 подходящих из 12 свежих",
+  "RTVE: 3 подходящих из 85 свежих",
+  "El País: 2 подходящих из 11 свежих",
+  "El Mundo: 1 подходящих из 6 свежих",
+  "20minutos: 3 подходящих из 13 свежих",
+  "Europa Press: 5 подходящих из 11 свежих",
+  "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
   {
@@ -81,6 +81,53 @@
      "zagolovok": "Última hora de la actualidad política, en directo | El Congreso y el Senado inauguran la nueva legislatura",
      "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
      "vremya": "2026-12-23T08:52Z"
+    }
+   ]
+  },
+  {
+   "tema": "PNV y CC se repartirán tiempos y portavocías en el Congreso en función de su representación",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-23T08:54Z",
+   "poslednee": "2026-12-23T08:54Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-pnv-cc-repartiran-tiempos-portavocias-congreso-funcion-representacion-20261223095432.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "PNV y CC se repartirán tiempos y portavocías en el Congreso en función de su representación",
+     "ssylka": "https://www.europapress.es/nacional/noticia-pnv-cc-repartiran-tiempos-portavocias-congreso-funcion-representacion-20261223095432.html",
+     "vremya": "2026-12-23T08:54Z"
+    }
+   ]
+  },
+  {
+   "tema": "Montero cuestiona que Álvarez de Toledo presida el Congreso por su posición sobre la pluralidad territorial",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-23T08:40Z",
+   "poslednee": "2026-12-23T08:53Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-adelante-andalucia-cuestiona-idoneidad-alvarez-toledo-presidir-congreso-perfil-ultra-20261223094014.html",
+    "https://www.europapress.es/nacional/noticia-montero-cuestiona-alvarez-toledo-presida-congreso-posicion-pluralidad-territorial-20261223095329.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Adelante Andalucía cuestiona la idoneidad de Álvarez de Toledo para presidir del Congreso por su perfil \"ultra\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-adelante-andalucia-cuestiona-idoneidad-alvarez-toledo-presidir-congreso-perfil-ultra-20261223094014.html",
+     "vremya": "2026-12-23T08:40Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Montero cuestiona que Álvarez de Toledo presida el Congreso por su posición sobre la pluralidad territorial",
+     "ssylka": "https://www.europapress.es/nacional/noticia-montero-cuestiona-alvarez-toledo-presida-congreso-posicion-pluralidad-territorial-20261223095329.html",
+     "vremya": "2026-12-23T08:53Z"
     }
    ]
   },
@@ -165,7 +212,7 @@
    ]
   },
   {
-   "tema": "Elisa Gómez-Caminero (Vox) formará parte de la Mesa de Edad como diputada más joven de la historia del Congreso con 21 años",
+   "tema": "Elisa Gómez-Caminero (Vox) se convierte en la diputada más joven de la historia del Congreso con 21 años",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -173,12 +220,19 @@
    "pervoe": "2026-12-23T07:54Z",
    "poslednee": "2026-12-23T07:54Z",
    "ssylki": [
+    "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
     "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "Elisa Gómez-Caminero (Vox) formará parte de la Mesa de Edad como diputada más joven de la historia del Congreso con 21 años",
+     "ssylka": "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
+     "vremya": "2026-12-23T07:54Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Elisa Gómez-Caminero (Vox) se convierte en la diputada más joven de la historia del Congreso con 21 años",
      "ssylka": "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
      "vremya": "2026-12-23T07:54Z"
     }
