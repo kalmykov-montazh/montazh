@@ -1430,6 +1430,17 @@ def _tidy_done():
         except Exception as ex:
             log(f"раскладка по месяцам {d.name}: {str(ex)[:150]}")
 
+def _nizkaya(d):
+    """23.12.2026 (Евгений): YouTube тоже срезает верх обложки. Задачи YouTube берут из «Опубликованные» файл «обложка.jpg»,
+    поэтому кладём туда опущенную «обложка инста.jpg», а прежнюю сохраняем как «обложка высокая.jpg»."""
+    try:
+        n, o, h = d / 'обложка инста.jpg', d / 'обложка.jpg', d / 'обложка высокая.jpg'
+        if n.exists() and o.exists() and not h.exists():
+            shutil.copy2(str(o), str(h))
+            shutil.copyfile(str(n), str(o))
+    except Exception as ex:
+        log(f"обложка для YouTube {d.name}: {str(ex)[:150]}")
+
 def archive(s):
     """Вышло в Facebook и во всех 4 сетях — папку в «!!!ШОРТЫ ОПУБЛИКОВАННЫЕ»."""
     fb = _load(FBPLAN, {})
@@ -1450,6 +1461,7 @@ def archive(s):
                     dst = mdir / f"{dst.name} {datetime.date.today():%d.%m}"
                 title = (read_pack(src).splitlines() or [''])[0].strip()
                 shutil.move(str(src), str(dst))
+                _nizkaya(dst)
                 log(f"ОПУБЛИКОВАНО везде — {name} → «{DONE_DIR.name}\\{mdir.name}»")
                 links = ' '.join(f"{p}: {x['url']}" for p, x in e.get('posts', {}).items() if x.get('url'))
                 with open(DONE_DIR / '_список роликов.txt', 'a', encoding='utf-8') as f:
