@@ -4,6 +4,8 @@
 Программа качается с официальной страницы github.com/Rikorose/DeepFilterNet и сверяется по SHA-256.
 Из кода: from shumodav import chistka; wav = chistka(видео_или_звук, 'чисто.wav', limit=12) — None, если не вышло.
 Вручную: python3 scripts/shumodav.py вход выход.wav [предел_дБ]
+С 23.12.2026 здесь же ГЛУШИТЕЛЬ ВДОХОВ (Евгений: «вдохи убирай, это очень важно»): шумодав принимает вдох за голос и оставляет его.
+Он убавляет вдохи только в паузах между словами, слова не трогает. Выключить: VDOHI=0. В шумном месте (предел меньше 12 дБ) не работает: там в паузах говорит второй человек.
 Длина и начало звука совпадают с исходником, поэтому тайминги и резы не сдвигаются."""
 import hashlib, os, subprocess, sys, tempfile, urllib.request, wave
 URL = 'https://github.com/Rikorose/DeepFilterNet/releases/download/v0.5.6/deep-filter-0.5.6-x86_64-unknown-linux-musl'
@@ -50,6 +52,63 @@ def hvosty(syr, chist):
         o.writeframes(b[m:].astype('i2').tobytes())
     print('хвосты слов возвращены, доля', round(float((w > .1).mean()) * 100), '%')
 
+# ---------- ВДОХИ (23.12.2026). Пауза — это звук тише голоса на 17 дБ и больше, дольше 0,15 с. Затухающий конец слова остаётся до первого провала
+# громкости, начало следующего слова — от последнего провала, шипящие (С, Ш, Щ, Х) по краям паузы не трогаются
+import numpy as np
+TISHE, DLINA, POL = 17, 15, 50   # порог «тише голоса», дБ; самая короткая пауза, сотые секунды; до какого уровня убавлять (дБ ниже голоса)
+
+def priznaki(y, sr):
+    h = sr // 100; m = len(y) // h; yy = np.pad(y, (h, 2 * h)); n = 2048 if sr <= 24000 else 4096; w = np.hanning(2 * h).astype(np.float32)
+    fr = np.fft.rfftfreq(n, 1 / sr); lv = np.empty(m); hf = np.empty(m)
+    for a in range(0, m, 2000):
+        k = np.arange(a, min(m, a + 2000)); Z = np.abs(np.fft.rfft(yy[(k * h + h // 2)[:, None] + np.arange(2 * h)] * w, n)) ** 2
+        Z[:, fr < 70] = 0; e = Z.sum(1) + 1e-12; lv[k] = 10 * np.log10(e / n / (w ** 2).sum() * 2 + 1e-12); hf[k] = Z[:, fr > 4000].sum(1) / e
+    return lv, hf
+
+def golos(lv):  # громкость голоса рядом: 90-я часть в окне 10 с (в длинной записи он говорит то громче, то тише)
+    g0 = np.percentile(lv, 90); c = np.arange(0, len(lv) + 250, 250)
+    v = [max(np.percentile(lv[max(0, i - 500):i + 500], 90), g0 - 10) for i in c]
+    return np.interp(np.arange(len(lv)), c, v)
+
+def pauzy(lv, hf):
+    v = golos(lv); d = v - lv; q = d > TISHE; m = len(lv); R = []; i = 0
+    while i < m:
+        j = i
+        while j < m and q[j]: j += 1
+        if j - i >= DLINA:
+            a, b = i, j
+            if i > 0:       # хвост слова: до первого провала
+                a = i + 1
+                while a < min(b, i + 14) and (lv[a] < lv[a - 1] - .3 or hf[a] > .35) and d[a] < 36: a += 1
+                a += 1
+            if j < m:       # начало следующего слова: от последнего провала
+                b = j - 1
+                while b > max(a, j - 14) and (lv[b - 1] < lv[b] - .3 or hf[b - 1] > .35) and d[b - 1] < 40: b -= 1
+                b -= 2
+            if b - a >= 6: R.append((a, b))
+        i = max(j, i + 1)
+    return R, d
+
+def krivaya(y, sr):
+    y = np.asarray(y, np.float32); h = sr // 100; lv, hf = priznaki(y, sr); R, d = pauzy(lv, hf); g = np.zeros(len(lv)); n = 0; mx = 0; T = []
+    for a, b in R:
+        k = np.minimum(0, d[a:b] - POL); g[a:b] = np.maximum(k, -34)
+        gr = d[a:b]; s = int((gr < 34).sum())
+        if s >= 8: n += 1; T.append((a / 100, b / 100, round(float(gr.min()))))
+    g = np.minimum(g, 0); g = np.convolve(np.pad(g, 1, 'edge'), np.ones(3) / 3, 'valid')
+    G = 10 ** (np.interp(np.arange(len(y)), np.arange(len(g)) * h + h / 2, g) / 20)
+    return G.astype(np.float32), {'vdohov': n, 'mesta': T, 'pauz': len(R)}
+
+def ubrat(y, sr):
+    G, o = krivaya(y, sr); return np.asarray(y, np.float32) * G, o
+
+def vdohi_wav(f):
+    """Убрать вдохи прямо в wav-файле. Печатает, сколько убавлено."""
+    with wave.open(f) as w: c, sr = w.getnchannels(), w.getframerate(); x = np.frombuffer(w.readframes(w.getnframes()), '<i2').reshape(-1, c).astype(np.float32) / 32768
+    G, o = krivaya(x.mean(1), sr)
+    with wave.open(f, 'wb') as w: w.setnchannels(c); w.setsampwidth(2); w.setframerate(sr); w.writeframes((np.clip(x * G[:, None], -1, 1) * 32767).astype('<i2').tobytes())
+    print('вдохи: убавлено', o['vdohov'], 'из', o['pauz'], 'пауз'); return o
+
 def chistka(src, out, limit=12):
     try:
         prog = programma()
@@ -62,6 +121,9 @@ def chistka(src, out, limit=12):
             if abs(dlina(b) - L) > 0.2: raise RuntimeError(f'длина изменилась: {L:.2f} → {dlina(b):.2f} с')
             try: hvosty(a, b)
             except Exception as e: print('::warning::хвосты слов не вернулись:', str(e)[:200])
+            if limit >= 12 and os.environ.get('VDOHI', '1') != '0':
+                try: vdohi_wav(b)
+                except Exception as e: print('::warning::вдохи не убраны:', str(e)[:200])
             subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', b, '-af', f'apad=whole_dur={L:.4f}', '-c:a', 'pcm_s16le', out], check=True)
         return out
     except Exception as e:

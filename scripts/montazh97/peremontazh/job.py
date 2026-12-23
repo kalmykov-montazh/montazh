@@ -29,7 +29,14 @@ for k in(('hook','end') if not NH else ('end',)):
         if c_:
             os.chmod(f'{v}/{k}.mp4',0o644); sh('ffmpeg','-v','error','-y','-i',f'{v}/{k}.mp4','-i',c_,'-map','0:v?','-map','1:a','-c:v','copy','-c:a','aac','-b:a','256k',f'{v}/{k}_c.mp4'); os.replace(f'{v}/{k}_c.mp4',f'{v}/{k}.mp4')
         print('шум:',k,'фон',round(f_),'дБ, почищен' if c_ else 'дБ, ПОЧИСТИТЬ НЕ ВЫШЛО', '-> фон',round(shum(f'{v}/{k}.mp4')[1]))
-    else: print('шум:',k,'фон',round(f_),'дБ, уже чистый')
+    else:
+        print('шум:',k,'фон',round(f_),'дБ, уже чистый')
+        # ВДОХИ (Евгений 23.12.2026): фон чистый, но вдохи в записи остались — убираем их отдельно, слова не трогаем
+        try:
+            sys.path.insert(0,'/home/claude/p3'); from shumodav import vdohi_wav
+            os.chmod(f'{v}/{k}.mp4',0o644); sh('ffmpeg','-v','error','-y','-i',f'{v}/{k}.mp4','-vn','-c:a','pcm_s16le',f'{v}/{k}_vd.wav'); vdohi_wav(f'{v}/{k}_vd.wav')
+            sh('ffmpeg','-v','error','-y','-i',f'{v}/{k}.mp4','-i',f'{v}/{k}_vd.wav','-map','0:v?','-map','1:a','-c:v','copy','-c:a','aac','-b:a','256k',f'{v}/{k}_c.mp4'); os.replace(f'{v}/{k}_c.mp4',f'{v}/{k}.mp4')
+        except Exception as q: print('вдохи:',k,'НЕ УБРАНЫ',str(q)[:150])
 for k in('hook','end'):
     os.chmod(f'{v}/{k}.mp4',0o644); sh('ffmpeg','-v','error','-y','-i',f'{v}/{k}.mp4','-vn','-ac','1','-ar','16000',f'{v}/{k}.wav')
 def ship(f,a):  # первый звук — тихий шипящий (С, Ш, Х): сдвигаем начало к нему, иначе «Снимаете» превращается в «нимаете» (18.12.2026)
@@ -67,5 +74,6 @@ if s.get('end_raw') and s.get('end_face',1):  # ЛИЦО В КОНЦОВКЕ (22
     subprocess.run(['python3','/home/claude/p3/end_vid.py',R_,str(round(a_-ld,3)),str(round(ld+es[1]-es[0]+.36,3)),f'{v}/endraw.mkv'],check=True,env=e_)
 elif os.path.exists(f'{v}/endraw.mkv'): os.remove(f'{v}/endraw.mkv')
 print('шум: тело почищено DeepFilterNet' if J['df'] else 'шум: тело ЧЕРЕЗ ЗАПАСНОЙ afftdn')
+print('вдохи: тело',open(f'/home/claude/p3/o{n}.mp4.vd').read() if os.path.exists(f'/home/claude/p3/o{n}.mp4.vd') else 'НЕ УБРАНЫ')
 json.dump(J,open(f'{v}/in.json','w'),ensure_ascii=False,indent=1)
 print(n,'хук',hs,rezy.tr(f'{v}/hook.wav',*hs),'| конц',es,rezy.tr(f'{v}/end.wav',*es))

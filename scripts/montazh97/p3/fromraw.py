@@ -73,7 +73,7 @@ trc=subprocess.check_output(['ffprobe','-v','error','-select_streams','v','-show
 _cc='selectivecolor=reds=0.16 -0.06 -0.06 0:yellows=0.04 0 -0.06 0,colorbalance=rm=-0.03:bm=0.03,eq=saturation=0.92:gamma=1.06,' if _o.environ.get('CC') else ''  # CC=1 — убрать красноту лица
 tm=tm+_cc if trc in('arib-std-b67','smpte2084') else _cc
 sys.path.insert(0,'/home/claude/p3'); from shumodav import chistka
-DF=chistka(src,f'/tmp/df{os.getpid()}.wav',float(os.environ.get('DF_LIMIT','12'))); open(out+'.df','w').write('1' if DF else '0'); print('шумодав','да' if DF else 'НЕТ')
+DF=chistka(src,f'/tmp/df{os.getpid()}.wav',float(os.environ.get('DF_LIMIT','12'))); open(out+'.df','w').write('1' if DF else '0'); open(out+'.vd','w').write('убраны' if DF and float(os.environ.get('DF_LIMIT','12'))>=12 and os.environ.get('VDOHI','1')!='0' and 'vdohi_wav' in open('/home/claude/p3/shumodav.py').read() else 'не убраны (шумное место или выключено)' if DF else 'НЕ УБРАНЫ'); print('шумодав','да' if DF else 'НЕТ')
 GRM=lambda x,y: next((g[2] for g in json.loads(os.environ.get('GROM') or '[]') if min(y,g[1])-max(x,g[0])>.5*(y-x)),0)  # grom в описании: [[начало, конец, дБ]] в секундах сырой — тихую фразу громче (22.12.2026)
 os.makedirs('/tmp/frseg'+str(os.getpid())+'',exist_ok=True); lst=[]
 for k,(x,y) in enumerate(keep):
