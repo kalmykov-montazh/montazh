@@ -5,7 +5,7 @@
 #   вместо хука    — только склейка: начало записи о том же, что записанный им новый хук, можно
 #   вместо концовки — только склейка: старый призыв в конце записи («напишите в личку… пошёл работать»), вместо него записан новый, можно
 #   ВЫРЕЗАНО       — причины нет, sostav.py ролик не пропустит. Вернуть слова в cuts. Если Евгений САМ согласился вырезать — начало фразы в поле mozhno и строкой в журнал, когда он это сказал
-#   ПРОВЕРЬ ДУБЛЬ  — «заново» есть, но этих слов потом в ролике почти нет: возможно, вместе с дублем ушла нужная мысль
+#   «заново» есть, но слов потом в ролике почти нет — тоже ВЫРЕЗАНО. Прочитал сырую запись глазами и это правда дубль — секунду в поле dubl_prochitan: [48.0]
 # Поле do_pravila (стоит у роликов, собранных до 23.12.2026 15:26) — края и куски склейки только показывает. Новым роликам НЕ СТАВИТЬ.
 import json,sys,os,subprocess,re
 import numpy as np
@@ -13,7 +13,7 @@ sys.path.insert(0,'/home/claude/p2'); import rezy
 n=sys.argv[1]; s=json.load(open('/home/claude/spec.json'))[n]; skl=not s.get('nohook'); old=bool(s.get('do_pravila'))
 norm=lambda t: re.sub(r'[^а-яa-z0-9 ]','',t.lower().replace('ё','е'))
 kor=lambda t: {q[:5] for q in norm(t).split() if len(q)>3 or q.isdigit()}
-ZAN=r'занов|со слов|перезапис|за нов|дубль|\bповтор(яю|ю)?\b'
+ZAN=r'занов|со слов|перезапис|за нов|дубль|\bповтор(яю|ю)?\b|\bзан\w+ (со? )?слов'
 def slushat(w,d,a,b):                                     # распознавалка берёт до 15 с, длинное делим в самом тихом месте
     o=[]
     while b-a>14:
@@ -32,16 +32,16 @@ for raw,c in Z.items():
         if (np.convolve(d[int(a*100):int(b*100)]>-40,np.ones(5),'same')>=4).sum()<25: continue   # тишина
         t=slushat(w,d,a,b); q=norm(t)
         if len(q.split())<2: continue
-        zan=re.search(ZAN,q); m=any(norm(x) in q for x in s.get('mozhno',[])); K=kor(t)
-        huk=skl and kray==-1 and len(K&kor(s.get('hook','')))>=.35*max(1,min(len(K),len(kor(s.get('hook','')))))
+        zz=list(re.finditer(ZAN,q)); zan=zz[-1] if zz else None; m=any(norm(x) in q for x in s.get('mozhno',[])); K=kor(t); H=kor(s.get('hook',''))
+        nov=bool(zan) and len(q[zan.end():].split())>8       # выброшено и то, что сказано ПОСЛЕ «заново», то есть удачный дубль
+        net=''                                                # слова «неудачного дубля», которых в новом дубле нет: значит, ушла мысль или «заново» было обычным словом
+        if zan and not m and not nov and not any(a-1<=x<=b+1 for x in s.get('dubl_prochitan',[])):
+            y=next((x for x in c if x[0]>=b-.05),None); D=kor(q[:zan.start()]); p=kor(slushat(w,d,y[0],min(T,y[0]+max(15,1.3*(b-a))))) if y else set()
+            if len(D)>=4 and len(D&p)<.4*len(D): net=' '.join(sorted(D-p))
+        huk=skl and kray==-1 and len(K&H)>=.35*max(1,min(len(K),len(H)))
         kon=skl and kray==1 and re.search(r'личк|шапк\w* проф|на моем сайте|пошел работать|подпис(ыв|ат)',' '.join(q.split()[:20]))
-        slovo='по его согласию' if m else 'вырезан дубль' if zan else 'вместо хука' if huk else 'вместо концовки' if kon else 'ВЫРЕЗАНО'
+        slovo='по его согласию' if m else 'вырезан дубль' if zan and not nov and not net else 'вместо хука' if huk else 'вместо концовки' if kon else 'ВЫРЕЗАНО'
         if slovo=='ВЫРЕЗАНО' and old and (skl or s.get('parts') or kray): slovo='срезано до правила'
-        k+=slovo=='ВЫРЕЗАНО'; print(slovo,f'{a:.1f}–{b:.1f}:',t.strip())
-        if zan and not m:
-            y=next((x for x in c if x[0]>=b-.05),None)
-            if y:
-                D=kor(q[:zan.start()]); p=kor(slushat(w,d,y[0],min(T,y[0]+max(15,1.3*(b-a)))))
-                if len(D)>=6 and len(D&p)<.4*len(D): print('ПРОВЕРЬ ДУБЛЬ',f'{a:.1f}–{b:.1f}: в новом дубле нет слов',' '.join(sorted(D-p)))
+        k+=slovo=='ВЫРЕЗАНО'; print(slovo,f'{a:.1f}–{b:.1f}:',t.strip(),'| похоже на дубль, но в новом дубле нет слов: '+net if net else '')
     os.remove(w)
 print('слова: вырезанных мест без причины',k)
