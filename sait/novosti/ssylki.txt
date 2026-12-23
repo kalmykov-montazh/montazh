@@ -1,4 +1,6 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+23.12 Бензин 1432  за литр перед Рождеством это минимум | https://kalmykovgroup.com/novosti/2026-12-23-benzin-1-432-za-litr-pered-rozhdestvom-eto-minimum-s-yanvary | коротко
+23.12 Новый Конгресс | https://kalmykovgroup.com/novosti/2026-12-23-kongress-ispanii-vozglavila-kaetana-alvares-de-toledo-186-go | полная
 23.12 Галисия деревни 9 миллионов | https://kalmykovgroup.com/novosti/2026-12-23-galisiya-potratit-9-millionov-evro-na-zhizn-v-derevnyah-no-z | полная
 22.12 Автономы с оборотом до 85 000  смогут сдавать НДС | https://kalmykovgroup.com/novosti/2026-12-22-avtonomy-s-oborotom-do-85-000-smogut-sdavat-nds-raz-v-god-vm | коротко
 22.12 Суд остановил приоритет местных | https://kalmykovgroup.com/novosti/2026-12-22-sud-priostanovil-19-statey-zakona-valensii-vklyuchaya-priori | полная
@@ -37,5 +39,3 @@
 12.12 Пучдемон возвращается в Каталонию | https://kalmykovgroup.com/novosti/2026-12-12-puchdemon-vozvraschaetsya-v-kataloniyu-posle-9-let-v-belgii | полная
 11.12 Забастовка транспорта подтверждена | https://kalmykovgroup.com/novosti/2026-12-11-zabastovka-avtobusov-i-gruzovikov-23-i-24-dekabrya-ostaetsya | полная
 11.12 Пенсии с января 15 декабря назовут точную прибавку | https://kalmykovgroup.com/novosti/2026-12-11-pensii-s-yanvarya-15-dekabrya-nazovut-tochnuyu-pribavku-zhdu | коротко
-11.12 PP и Vox договор до 23 декабря | https://kalmykovgroup.com/novosti/2026-12-11-pp-i-vox-hotyat-dogovoritsya-do-23-dekabrya-vmeste-u-nih-184 | полная
-10.12 Пост-услуга хозяин вернуть квартиру | https://kalmykovgroup.com/novosti/2026-12-10-esli-hozyain-govorit-chto-kvartira-nuzhna-ego-synu-a-po-dogo | коротко
