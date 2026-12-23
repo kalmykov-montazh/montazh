@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-23T11:59Z",
+ "obnovleno": "2026-12-23T12:19Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 24 свежих",
-  "RTVE: 5 подходящих из 57 свежих",
-  "El País: 3 подходящих из 19 свежих",
-  "El Mundo: 7 подходящих из 19 свежих",
-  "20minutos: 11 подходящих из 31 свежих",
-  "Europa Press: 2 подходящих из 3 свежих",
+  "EFE: 2 подходящих из 22 свежих",
+  "RTVE: 6 подходящих из 69 свежих",
+  "El País: 3 подходящих из 26 свежих",
+  "El Mundo: 7 подходящих из 22 свежих",
+  "20minutos: 11 подходящих из 32 свежих",
+  "Europa Press: 2 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
@@ -109,6 +109,7 @@
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-vox-coloca-pepa-millan-portavoz-congreso-vicepresidencia-camara-20261223115534.html",
     "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
+    "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
     "https://www.europapress.es/nacional/noticia-pepa-millan-francina-armengol-rafael-simancas-jaime-olano-nuevos-vicepresidentes-congreso-20261223123350.html",
     "https://www.elmundo.es/espana/2026/12/23/6b2b8e5de4d4d8376b8b45ae.html",
     "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html"
@@ -123,6 +124,12 @@
     {
      "izd": "20minutos",
      "zagolovok": "Cayetana Álvarez de Toledo es proclamada presidenta del Congreso y el PP cede a Pepa Millán, de Vox, la vicepresidencia primera",
+     "ssylka": "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
+     "vremya": "2026-12-23T11:21Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Álvarez de Toledo, presidenta de un Congreso que tendrá mujeres como vicepresidentas primera y segunda: Millán y Armengol",
      "ssylka": "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
      "vremya": "2026-12-23T11:21Z"
     },
@@ -147,7 +154,7 @@
    ]
   },
   {
-   "tema": "Álvarez de Toledo, presidenta de un Congreso que tendrá mujeres como vicepresidentas primera y segunda: Millán y Armengol",
+   "tema": "Cayetana Álvarez de Toledo, la nueva presidenta del Congreso: edad, estudios y trayectoria política",
    "izdaniy": 3,
    "izdaniya": [
     "20minutos",
@@ -155,15 +162,14 @@
     "RTVE"
    ],
    "pervoe": "2026-12-23T08:31Z",
-   "poslednee": "2026-12-23T11:21Z",
+   "poslednee": "2026-12-23T10:42Z",
    "ssylki": [
     "https://www.20minutos.es/nacional/habra-pinganillos-nuevo-congreso-nueva-presidenta-alvarez-toledo-se-mostro-hace-unos-dias-partidaria-eliminarlos_7077011_0.html",
     "https://www.20minutos.es/nacional/habra-pinganillos-nuevo-congreso-nueva-presidenta-alvarez-toledo-se-mostro-hace-unos-dias-partidaria-eliminarlos_7077011_0.html",
     "https://www.europapress.es/nacional/noticia-adelante-andalucia-cuestiona-idoneidad-alvarez-toledo-presidir-congreso-perfil-ultra-20261223094014.html",
     "https://www.europapress.es/nacional/noticia-montero-cuestiona-alvarez-toledo-presida-congreso-posicion-pluralidad-territorial-20261223095329.html",
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTGV0U0xCNWcyZ2NpYVdOMEtmQUU0Y3BIQmpteHZoVnpkT3FxZS1MQkdHVVVuRlZjbEJLVjAzd2lPdGFyWjdfY2hmZENtWGVTNElPWEJBVl9xcWVnaHdCdl9hM1ZmbWFmZ1A3bk1XYzVwQ2JvNnNzemVmM0pvVFlQZ2FUSlBmWENGanlyYlVLWnl0eGNiSVRrRW90eGpSWWk4aGw1WW9vMnQzTWw1bkluUmlVVS1VVWU0czlNNGJKeFNMQ2RyVktpZmJQSkNzbXlkVENjWmZxWkUzb3dGLXhtaQ?oc=5",
-    "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-nueva-presidenta-congreso-edad-estudios-trayectoria-politica_7077101_0.html",
-    "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html"
+    "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-nueva-presidenta-congreso-edad-estudios-trayectoria-politica_7077101_0.html"
    ],
    "zametki": [
     {
@@ -201,12 +207,34 @@
      "zagolovok": "Cayetana Álvarez de Toledo, la nueva presidenta del Congreso: edad, estudios y trayectoria política",
      "ssylka": "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-nueva-presidenta-congreso-edad-estudios-trayectoria-politica_7077101_0.html",
      "vremya": "2026-12-23T10:42Z"
+    }
+   ]
+  },
+  {
+   "tema": "CCOO denuncia a Glovo, Uber Eats y sus flotas ante Trabajo por frenar el derecho a la huelga - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "El País"
+   ],
+   "pervoe": "2026-12-23T10:59Z",
+   "poslednee": "2026-12-23T12:10Z",
+   "ssylki": [
+    "https://elpais.com/economia/2026-12-23/cc-oo-acusa-a-glovo-y-uber-eats-de-reforzar-las-subcontratas-para-obstruir-la-huelga-de-repartidores-del-dia-de-navidad.html",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxQdUIyZjVUbXNrUFhIQ3lGSDlGb0F1bm5uWG9pQ3hWcWIySDBoQ2JqNktuQzc0OWx4ZFJ4TW9Kc0JBTUhwREpwa2R0dE5nODJJVmh4YnBDUVhEeXpXaE1uWDhWZWJUWUkxRXhOeUxxUkY2WFNtX19objlpNDJrSl81LU9KSGVCSGNReEd5LWFNM0oxSGFyMHdIZUg0Y0JTQQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "CC OO acusa a Glovo y Uber Eats de reforzar las subcontratas para “obstruir” la huelga de repartidores del día de Navidad",
+     "ssylka": "https://elpais.com/economia/2026-12-23/cc-oo-acusa-a-glovo-y-uber-eats-de-reforzar-las-subcontratas-para-obstruir-la-huelga-de-repartidores-del-dia-de-navidad.html",
+     "vremya": "2026-12-23T10:59Z"
     },
     {
-     "izd": "20minutos",
-     "zagolovok": "Álvarez de Toledo, presidenta de un Congreso que tendrá mujeres como vicepresidentas primera y segunda: Millán y Armengol",
-     "ssylka": "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
-     "vremya": "2026-12-23T11:21Z"
+     "izd": "EFE",
+     "zagolovok": "CCOO denuncia a Glovo, Uber Eats y sus flotas ante Trabajo por frenar el derecho a la huelga - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdUIyZjVUbXNrUFhIQ3lGSDlGb0F1bm5uWG9pQ3hWcWIySDBoQ2JqNktuQzc0OWx4ZFJ4TW9Kc0JBTUhwREpwa2R0dE5nODJJVmh4YnBDUVhEeXpXaE1uWDhWZWJUWUkxRXhOeUxxUkY2WFNtX19objlpNDJrSl81LU9KSGVCSGNReEd5LWFNM0oxSGFyMHdIZUg0Y0JTQQ?oc=5",
+     "vremya": "2026-12-23T12:10Z"
     }
    ]
   },
@@ -295,36 +323,18 @@
    ]
   },
   {
-   "tema": "El comentado chándal y cadena de Àlex Ramon, el diputado de ERC que ha llamado la atención en su estreno en el Congreso",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-23T11:20Z",
-   "poslednee": "2026-12-23T11:20Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/comentado-chandal-cadena-alex-ramon-diputado-erc-que-ha-llamado-atencion-su-estreno-congreso_7077100_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El comentado chándal y cadena de Àlex Ramon, el diputado de ERC que ha llamado la atención en su estreno en el Congreso",
-     "ssylka": "https://www.20minutos.es/nacional/comentado-chandal-cadena-alex-ramon-diputado-erc-que-ha-llamado-atencion-su-estreno-congreso_7077100_0.html",
-     "vremya": "2026-12-23T11:20Z"
-    }
-   ]
-  },
-  {
    "tema": "Récord de presencia femenina, diferencia de 54 años entre el más joven y el más mayor... todos los detalles sobre el nuevo Congreso",
-   "izdaniy": 1,
+   "izdaniy": 2,
    "izdaniya": [
-    "20minutos"
+    "20minutos",
+    "RTVE"
    ],
    "pervoe": "2026-12-23T07:54Z",
    "poslednee": "2026-12-23T11:04Z",
    "ssylki": [
     "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
     "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
+    "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbUlydDRDYWtTdVlsdDNDVm9EX0dFTmt3ZTY4T29MTDhRS0RsMDN2Vi1uY1MwTFZDQkc1RmZJYzJmem1EMHNyTERlOEdYSzBhTE55RmtUYXhFVUN6cmtoN3FFaGtRRWpVeHhQOEZwWkFkUldmeVN6bEtmQlQ3TDhHcHFzd2tkOVFscjlQaHI1OVFqMEVBcDlCTTkwcmw2Y0FYM0lKdGI0NHc2UV9MSU5HNVRaQXdwUEJzaVU2S2JzRmg2LXpnVERzNXNIUkM4b3F6TEMwcGdHLUZvMmtMZ0thZGRhM2FIMVQ2Y1A0SU5ReDlTN3gwRnUwQTJhbDJJVVBMUElmVnh2dVZjRTZIS1E?oc=5",
     "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html",
     "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html"
    ],
@@ -342,6 +352,12 @@
      "vremya": "2026-12-23T07:54Z"
     },
     {
+     "izd": "RTVE",
+     "zagolovok": "El diputado de más edad, Alberto Asarta Cuevas (Vox), ha dado inicio a la legislatura en el Congreso al frente de la mesa de edad. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbUlydDRDYWtTdVlsdDNDVm9EX0dFTmt3ZTY4T29MTDhRS0RsMDN2Vi1uY1MwTFZDQkc1RmZJYzJmem1EMHNyTERlOEdYSzBhTE55RmtUYXhFVUN6cmtoN3FFaGtRRWpVeHhQOEZwWkFkUldmeVN6bEtmQlQ3TDhHcHFzd2tkOVFscjlQaHI1OVFqMEVBcDlCTTkwcmw2Y0FYM0lKdGI0NHc2UV9MSU5HNVRaQXdwUEJzaVU2S2JzRmg2LXpnVERzNXNIUkM4b3F6TEMwcGdHLUZvMmtMZ0thZGRhM2FIMVQ2Y1A0SU5ReDlTN3gwRnUwQTJhbDJJVVBMUElmVnh2dVZjRTZIS1E?oc=5",
+     "vremya": "2026-12-23T10:25Z"
+    },
+    {
      "izd": "20minutos",
      "zagolovok": "Récord de presencia femenina, diferencia de 54 años entre el más joven y el más mayor... los detalles sobre el nuevo Congreso",
      "ssylka": "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html",
@@ -352,6 +368,26 @@
      "zagolovok": "Récord de presencia femenina, diferencia de 54 años entre el más joven y el más mayor... todos los detalles sobre el nuevo Congreso",
      "ssylka": "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html",
      "vremya": "2026-12-23T11:04Z"
+    }
+   ]
+  },
+  {
+   "tema": "El comentado chándal y cadena de Àlex Ramon, el diputado de ERC que ha llamado la atención en su estreno en el Congreso",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-23T11:20Z",
+   "poslednee": "2026-12-23T11:20Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/comentado-chandal-cadena-alex-ramon-diputado-erc-que-ha-llamado-atencion-su-estreno-congreso_7077100_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El comentado chándal y cadena de Àlex Ramon, el diputado de ERC que ha llamado la atención en su estreno en el Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/comentado-chandal-cadena-alex-ramon-diputado-erc-que-ha-llamado-atencion-su-estreno-congreso_7077100_0.html",
+     "vremya": "2026-12-23T11:20Z"
     }
    ]
   },
@@ -392,26 +428,6 @@
      "zagolovok": "El Gobierno de Aragón cesa a su director de Gestión Ambiental después de que la Guardia Civil destapara su estrecha relación con el fundador de Forestalia",
      "ssylka": "https://www.elmundo.es/aragon/2026/12/23/6b2ba319fdddff41548b45b8.html",
      "vremya": "2026-12-23T11:03Z"
-    }
-   ]
-  },
-  {
-   "tema": "CC OO acusa a Glovo y Uber Eats de reforzar las subcontratas para “obstruir” la huelga de repartidores del día de Navidad",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-23T10:59Z",
-   "poslednee": "2026-12-23T10:59Z",
-   "ssylki": [
-    "https://elpais.com/economia/2026-12-23/cc-oo-acusa-a-glovo-y-uber-eats-de-reforzar-las-subcontratas-para-obstruir-la-huelga-de-repartidores-del-dia-de-navidad.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "CC OO acusa a Glovo y Uber Eats de reforzar las subcontratas para “obstruir” la huelga de repartidores del día de Navidad",
-     "ssylka": "https://elpais.com/economia/2026-12-23/cc-oo-acusa-a-glovo-y-uber-eats-de-reforzar-las-subcontratas-para-obstruir-la-huelga-de-repartidores-del-dia-de-navidad.html",
-     "vremya": "2026-12-23T10:59Z"
     }
    ]
   },
