@@ -1,28 +1,29 @@
 {
- "obnovleno": "2026-12-23T14:00Z",
+ "obnovleno": "2026-12-23T14:20Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 7 подходящих из 34 свежих",
-  "RTVE: 4 подходящих из 94 свежих",
-  "El País: 6 подходящих из 13 свежих",
-  "El Mundo: 4 подходящих из 11 свежих",
-  "20minutos: 5 подходящих из 21 свежих",
-  "Europa Press: 4 подходящих из 7 свежих",
+  "EFE: 8 подходящих из 38 свежих",
+  "RTVE: 3 подходящих из 96 свежих",
+  "El País: 7 подходящих из 12 свежих",
+  "El Mundo: 2 подходящих из 6 свежих",
+  "20minutos: 8 подходящих из 21 свежих",
+  "Europa Press: 4 подходящих из 5 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Vox nombra portavoz en el Congreso a Carlos Hernández Quero y mantiene a Figaredo como 'número dos'",
-   "izdaniy": 5,
+   "tema": "Quién es quién en la nueva Mesa del Congreso: tres mujeres en los tres puestos de mayor importancia",
+   "izdaniy": 6,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El Mundo",
+    "El País",
     "Europa Press",
     "RTVE"
    ],
    "pervoe": "2026-12-23T10:55Z",
-   "poslednee": "2026-12-23T13:40Z",
+   "poslednee": "2026-12-23T14:00Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-vox-coloca-pepa-millan-portavoz-congreso-vicepresidencia-camara-20261223115534.html",
     "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
@@ -105,6 +106,18 @@
      "zagolovok": "Vox nombra portavoz en el Congreso a Carlos Hernández Quero y mantiene a Figaredo como 'número dos'",
      "ssylka": "https://www.europapress.es/nacional/noticia-vox-nombra-portavoz-congreso-carlos-hernandez-quero-mantiene-figaredo-numero-dos-20261223144047.html",
      "vremya": "2026-12-23T13:40Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Pepa Millán, vicepresidenta primera del Congreso de los Diputados",
+     "ssylka": "https://elpais.com/espana/2026-12-23/pepa-millan-vicepresidenta-primera-del-congreso-de-los-diputados.html",
+     "vremya": "2026-12-23T14:00Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Quién es quién en la nueva Mesa del Congreso: tres mujeres en los tres puestos de mayor importancia",
+     "ssylka": "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html",
+     "vremya": "2026-12-23T14:00Z"
     }
    ]
   },
@@ -246,6 +259,56 @@
    ]
   },
   {
+   "tema": "Armengol critica que Álvarez de Toledo asigne \"labores a todos\" y ve un error \"quitar derechos lingüísticos\" en el Congreso",
+   "izdaniy": 3,
+   "izdaniya": [
+    "20minutos",
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-23T09:38Z",
+   "poslednee": "2026-12-23T13:54Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-pp-defiende-castellano-lengua-comun-trabajo-congreso-vox-no-ve-prioritario-retirar-pinganillos-20261223103830.html",
+    "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ1BFOGhwRXRXXzhzcFo3X25adTMzeDlRdTcyZlQtd3UzU0hzTjNxUVV4V2lvUXRDekR4ZnhfaWtQTC1TREZtTnd2UmpVdm1iNHVmM29YdHo4QUtPWlB6R2w3LXRkNXk3SUQ1a2c5MnhNWTl6aUo3TlU5UHdVc0ZUSll1YURHempBd3VUN2lETmIwWllSaVBDX2tsMmQ?oc=5",
+    "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
+    "https://www.20minutos.es/nacional/armengol-critica-que-alvarez-toledo-asigne-labores-todos-ve-un-error-quitar-derechos-lingueisticos-congreso_7077250_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El PP defiende el castellano como lengua \"común y de trabajo\" en el Congreso y Vox no ve prioritario retirar pinganillos",
+     "ssylka": "https://www.europapress.es/nacional/noticia-pp-defiende-castellano-lengua-comun-trabajo-congreso-vox-no-ve-prioritario-retirar-pinganillos-20261223103830.html",
+     "vremya": "2026-12-23T09:38Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Álvarez de Toledo promete \"regenerar\" el Congreso y presidir con \"independencia\" y con el español como \"lengua común\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
+     "vremya": "2026-12-23T13:13Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Álvarez de Toledo promete una \"ambiciosa\" reforma del reglamento del Congreso y el uso del español como \"lengua común\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ1BFOGhwRXRXXzhzcFo3X25adTMzeDlRdTcyZlQtd3UzU0hzTjNxUVV4V2lvUXRDekR4ZnhfaWtQTC1TREZtTnd2UmpVdm1iNHVmM29YdHo4QUtPWlB6R2w3LXRkNXk3SUQ1a2c5MnhNWTl6aUo3TlU5UHdVc0ZUSll1YURHempBd3VUN2lETmIwWllSaVBDX2tsMmQ?oc=5",
+     "vremya": "2026-12-23T13:25Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Álvarez de Toledo plantea una \"legislatura de regeneración\" y promueve una reforma \"ambiciosa\" del Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
+     "vremya": "2026-12-23T13:54Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Armengol critica que Álvarez de Toledo asigne \"labores a todos\" y ve un error \"quitar derechos lingüísticos\" en el Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/armengol-critica-que-alvarez-toledo-asigne-labores-todos-ve-un-error-quitar-derechos-lingueisticos-congreso_7077250_0.html",
+     "vremya": "2026-12-23T13:54Z"
+    }
+   ]
+  },
+  {
    "tema": "Álvarez de Toledo acepta en el Congreso acatamientos en lenguas cooficiales y por imperativo legal",
    "izdaniy": 3,
    "izdaniya": [
@@ -299,41 +362,6 @@
      "zagolovok": "Álvarez de Toledo acepta en el Congreso acatamientos en lenguas cooficiales y por imperativo legal",
      "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-acepta-congreso-acatamientos-catalan-imperativo-legal-doctrina-tc-20261223133200.html",
      "vremya": "2026-12-23T12:32Z"
-    }
-   ]
-  },
-  {
-   "tema": "Álvarez de Toledo promete una \"ambiciosa\" reforma del reglamento del Congreso y el uso del español como \"lengua común\" - RTVE.es",
-   "izdaniy": 2,
-   "izdaniya": [
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-23T09:38Z",
-   "poslednee": "2026-12-23T13:25Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-pp-defiende-castellano-lengua-comun-trabajo-congreso-vox-no-ve-prioritario-retirar-pinganillos-20261223103830.html",
-    "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ1BFOGhwRXRXXzhzcFo3X25adTMzeDlRdTcyZlQtd3UzU0hzTjNxUVV4V2lvUXRDekR4ZnhfaWtQTC1TREZtTnd2UmpVdm1iNHVmM29YdHo4QUtPWlB6R2w3LXRkNXk3SUQ1a2c5MnhNWTl6aUo3TlU5UHdVc0ZUSll1YURHempBd3VUN2lETmIwWllSaVBDX2tsMmQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El PP defiende el castellano como lengua \"común y de trabajo\" en el Congreso y Vox no ve prioritario retirar pinganillos",
-     "ssylka": "https://www.europapress.es/nacional/noticia-pp-defiende-castellano-lengua-comun-trabajo-congreso-vox-no-ve-prioritario-retirar-pinganillos-20261223103830.html",
-     "vremya": "2026-12-23T09:38Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Álvarez de Toledo promete \"regenerar\" el Congreso y presidir con \"independencia\" y con el español como \"lengua común\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
-     "vremya": "2026-12-23T13:13Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Álvarez de Toledo promete una \"ambiciosa\" reforma del reglamento del Congreso y el uso del español como \"lengua común\" - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ1BFOGhwRXRXXzhzcFo3X25adTMzeDlRdTcyZlQtd3UzU0hzTjNxUVV4V2lvUXRDekR4ZnhfaWtQTC1TREZtTnd2UmpVdm1iNHVmM29YdHo4QUtPWlB6R2w3LXRkNXk3SUQ1a2c5MnhNWTl6aUo3TlU5UHdVc0ZUSll1YURHempBd3VUN2lETmIwWllSaVBDX2tsMmQ?oc=5",
-     "vremya": "2026-12-23T13:25Z"
     }
    ]
   },
@@ -488,6 +516,46 @@
      "zagolovok": "El diputado de más edad, Alberto Asarta Cuevas (Vox), ha dado inicio a la legislatura en el Congreso al frente de la mesa de edad. - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbUlydDRDYWtTdVlsdDNDVm9EX0dFTmt3ZTY4T29MTDhRS0RsMDN2Vi1uY1MwTFZDQkc1RmZJYzJmem1EMHNyTERlOEdYSzBhTE55RmtUYXhFVUN6cmtoN3FFaGtRRWpVeHhQOEZwWkFkUldmeVN6bEtmQlQ3TDhHcHFzd2tkOVFscjlQaHI1OVFqMEVBcDlCTTkwcmw2Y0FYM0lKdGI0NHc2UV9MSU5HNVRaQXdwUEJzaVU2S2JzRmg2LXpnVERzNXNIUkM4b3F6TEMwcGdHLUZvMmtMZ0thZGRhM2FIMVQ2Y1A0SU5ReDlTN3gwRnUwQTJhbDJJVVBMUElmVnh2dVZjRTZIS1E?oc=5",
      "vremya": "2026-12-23T10:25Z"
+    }
+   ]
+  },
+  {
+   "tema": "Consumo amplía la alerta por semillas tóxicas a más de 40 envases de pimienta - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-23T14:15Z",
+   "poslednee": "2026-12-23T14:15Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUjNaNUU1N1VXemhXbXN6YWNRTmJPYmRUcHI2VjZzT3hoVmFuQV9XV3NDLWZqbjNRbUV4ZFBSTEFhWkZUVWlLYjRJcHdtd1d1RmlEWWk2ZWRvcWhqdG9zRTV2bENMX1ZDYzVZRU9wZzRDQmg0XzZfUXkwdnc4b1MzcjRqcw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Consumo amplía la alerta por semillas tóxicas a más de 40 envases de pimienta - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUjNaNUU1N1VXemhXbXN6YWNRTmJPYmRUcHI2VjZzT3hoVmFuQV9XV3NDLWZqbjNRbUV4ZFBSTEFhWkZUVWlLYjRJcHdtd1d1RmlEWWk2ZWRvcWhqdG9zRTV2bENMX1ZDYzVZRU9wZzRDQmg0XzZfUXkwdnc4b1MzcjRqcw?oc=5",
+     "vremya": "2026-12-23T14:15Z"
+    }
+   ]
+  },
+  {
+   "tema": "Al menos doce muertos en ataques nocturnos rusos contra las ciudades ucranianas de Zaporiyia y Kiev - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-23T13:55Z",
+   "poslednee": "2026-12-23T13:55Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Al menos doce muertos en ataques nocturnos rusos contra las ciudades ucranianas de Zaporiyia y Kiev - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5",
+     "vremya": "2026-12-23T13:55Z"
     }
    ]
   },
@@ -1043,26 +1111,6 @@
      "zagolovok": "La inflación industrial se modera al 19,6% en noviembre por el abaratamiento del refino de petróleo",
      "ssylka": "https://www.expansion.com/economia/2026/12/23/inflacion-industrial-modera-19-6-noviembre-abaratamiento-refino-petroleo.html",
      "vremya": "2026-12-23T08:32Z"
-    }
-   ]
-  },
-  {
-   "tema": "Al menos nueve muertos en ataques nocturnos rusos contra las ciudades ucranianas de Zaporiyia y Kiev - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-23T08:06Z",
-   "poslednee": "2026-12-23T08:06Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Al menos nueve muertos en ataques nocturnos rusos contra las ciudades ucranianas de Zaporiyia y Kiev - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5",
-     "vremya": "2026-12-23T08:06Z"
     }
    ]
   }
