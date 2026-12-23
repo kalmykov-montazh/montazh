@@ -1,33 +1,36 @@
 {
- "obnovleno": "2026-12-23T21:08Z",
+ "obnovleno": "2026-12-23T21:26Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 11 свежих",
-  "RTVE: 0 подходящих из 30 свежих",
-  "El País: 0 подходящих из 4 свежих",
-  "El Mundo: 2 подходящих из 4 свежих",
-  "20minutos: 3 подходящих из 14 свежих",
-  "Europa Press: 2 подходящих из 3 свежих",
+  "EFE: 3 подходящих из 13 свежих",
+  "RTVE: 0 подходящих из 40 свежих",
+  "El País: 0 подходящих из 5 свежих",
+  "El Mundo: 2 подходящих из 3 свежих",
+  "20minutos: 2 подходящих из 17 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Álvarez de Toledo arranca sus reformas \"vigorosas\" en el Congreso y plantea reducir a la mitad la asignación económica a los grupos",
-   "izdaniy": 4,
+   "tema": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
+   "izdaniy": 5,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El Mundo",
+    "El País",
     "Expansión"
    ],
    "pervoe": "2026-12-23T15:30Z",
-   "poslednee": "2026-12-23T16:11Z",
+   "poslednee": "2026-12-23T18:16Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
     "https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html",
     "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html",
     "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html",
-    "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html"
+    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html",
+    "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html"
    ],
    "zametki": [
     {
@@ -55,10 +58,22 @@
      "vremya": "2026-12-23T15:55Z"
     },
     {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | La Mesa del Congreso cesa al letrado mayor y PP y Vox proponen reducir a la mitad la asignación por grupo parlamentario",
+     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-23T16:00Z"
+    },
+    {
      "izd": "Expansión",
      "zagolovok": "Álvarez de Toledo arranca sus reformas \"vigorosas\" en el Congreso y plantea reducir a la mitad la asignación económica a los grupos",
      "ssylka": "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html",
      "vremya": "2026-12-23T16:11Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
+     "ssylka": "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html",
+     "vremya": "2026-12-23T18:16Z"
     }
    ]
   },
@@ -280,40 +295,6 @@
    ]
   },
   {
-   "tema": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-23T15:09Z",
-   "poslednee": "2026-12-23T18:16Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | El Rey recibe esta tarde a los presidentes del Congreso y Senado",
-     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-23T15:09Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | La Mesa del Congreso cesa al letrado mayor y PP y Vox proponen reducir a la mitad la asignación por grupo parlamentario",
-     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-23T16:00Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
-     "ssylka": "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html",
-     "vremya": "2026-12-23T18:16Z"
-    }
-   ]
-  },
-  {
    "tema": "Chivite afronta 2027 con buenas perspectivas y sitúa la vivienda como principal prioridad - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -477,46 +458,6 @@
      "zagolovok": "Hacienda recauda hasta noviembre más que en todo 2025 pese a la rebaja fiscal a la energía",
      "ssylka": "https://elpais.com/economia/2026-12-23/hacienda-recauda-hasta-noviembre-mas-que-en-todo-2025-pese-a-la-rebaja-fiscal-a-la-energia.html",
      "vremya": "2026-12-23T15:49Z"
-    }
-   ]
-  },
-  {
-   "tema": "Consumo alerta de la posible presencia de semillas \"altamente tóxicas\" también en lotes de aceite picante",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-23T15:20Z",
-   "poslednee": "2026-12-23T15:20Z",
-   "ssylki": [
-    "https://www.20minutos.es/salud/consumo-alerta-posible-presencia-semillas-altamente-toxicas-lotes-aceite-picante_7077276_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Consumo alerta de la posible presencia de semillas \"altamente tóxicas\" también en lotes de aceite picante",
-     "ssylka": "https://www.20minutos.es/salud/consumo-alerta-posible-presencia-semillas-altamente-toxicas-lotes-aceite-picante_7077276_0.html",
-     "vremya": "2026-12-23T15:20Z"
-    }
-   ]
-  },
-  {
-   "tema": "El índice favorito de la Fed para seguir la inflación sube al 3,8% en noviembre",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-23T15:16Z",
-   "poslednee": "2026-12-23T15:16Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2026/12/23/indice-favorito-fed-seguir-inflacion-sube-3-8-noviembre.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "El índice favorito de la Fed para seguir la inflación sube al 3,8% en noviembre",
-     "ssylka": "https://www.expansion.com/economia/2026/12/23/indice-favorito-fed-seguir-inflacion-sube-3-8-noviembre.html",
-     "vremya": "2026-12-23T15:16Z"
     }
    ]
   }
