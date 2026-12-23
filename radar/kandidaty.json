@@ -1,18 +1,104 @@
 {
- "obnovleno": "2026-12-23T12:59Z",
+ "obnovleno": "2026-12-23T13:20Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 29 свежих",
-  "RTVE: 3 подходящих из 59 свежих",
-  "El País: 5 подходящих из 19 свежих",
-  "El Mundo: 9 подходящих из 19 свежих",
-  "20minutos: 11 подходящих из 34 свежих",
-  "Europa Press: 2 подходящих из 3 свежих",
+  "EFE: 6 подходящих из 32 свежих",
+  "RTVE: 3 подходящих из 85 свежих",
+  "El País: 5 подходящих из 18 свежих",
+  "El Mundo: 8 подходящих из 17 свежих",
+  "20minutos: 10 подходящих из 31 свежих",
+  "Europa Press: 5 подходящих из 8 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Así queda la mesa del Congreso: Álvarez de Toledo será presidenta con Millán, Armengol, Simancas y Olano de vicepresidentes - RTVE.es",
+   "tema": "Álvarez de Toledo anuncia una reforma ambicionsa del reglamento en su estreno como tercera autoridad de Estado: \"Esta tiene que ser la legislatura de la regeneración y el Congreso debe ser su centro y su símbolo\"",
+   "izdaniy": 6,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El Mundo",
+    "El País",
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-23T07:23Z",
+   "poslednee": "2026-12-23T13:11Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPODlpVUVONTRURmVjVDRYUHZzcEZQU2U2dDEweFZFNzdVcjhDZ2VDeEZxT1Zoc2tUQzdOeEdudmM3ZDFkajZhd3B0Z0JXUWExM2dwZnBwaktCZERHQzVwVjhYUTJEekN2UVR5R2tnNmlJWTBpV2Q2YWJUZ3Z0TGZ4Tm8yN1V6SWxUbjNHUVB4a2twbEZ2dlFoZ2QxQVNPQWlwYllUa2gyWDZVbGY0WmJncWlwb3Y?oc=5",
+    "https://elpais.com/espana/2026-12-23/la-constitucion-del-congreso-y-el-senado-programa-en-directo.html",
+    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-nueva-presidenta-congreso-edad-estudios-trayectoria-politica_7077101_0.html",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
+    "https://www.europapress.es/nacional/noticia-alvarez-toledo-acepta-congreso-acatamientos-catalan-imperativo-legal-doctrina-tc-20261223133200.html",
+    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Constitución de las Cortes Generales, en directo hoy: el Congreso y el Senado surgidos del 29N inician su andadura - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPODlpVUVONTRURmVjVDRYUHZzcEZQU2U2dDEweFZFNzdVcjhDZ2VDeEZxT1Zoc2tUQzdOeEdudmM3ZDFkajZhd3B0Z0JXUWExM2dwZnBwaktCZERHQzVwVjhYUTJEekN2UVR5R2tnNmlJWTBpV2Q2YWJUZ3Z0TGZ4Tm8yN1V6SWxUbjNHUVB4a2twbEZ2dlFoZ2QxQVNPQWlwYllUa2gyWDZVbGY0WmJncWlwb3Y?oc=5",
+     "vremya": "2026-12-23T07:23Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "La constitución del Congreso y el Senado | Programa en directo",
+     "ssylka": "https://elpais.com/espana/2026-12-23/la-constitucion-del-congreso-y-el-senado-programa-en-directo.html",
+     "vremya": "2026-12-23T07:44Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | El Congreso y el Senado inauguran la nueva legislatura",
+     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-23T08:52Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo, presidenta del Congreso con el apoyo del PP y Vox",
+     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-23T10:35Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Cayetana Álvarez de Toledo, la nueva presidenta del Congreso: edad, estudios y trayectoria política",
+     "ssylka": "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-nueva-presidenta-congreso-edad-estudios-trayectoria-politica_7077101_0.html",
+     "vremya": "2026-12-23T10:42Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
+     "vremya": "2026-12-23T10:52Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Álvarez de Toledo acepta en el Congreso acatamientos en lenguas cooficiales y por imperativo legal",
+     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-acepta-congreso-acatamientos-catalan-imperativo-legal-doctrina-tc-20261223133200.html",
+     "vremya": "2026-12-23T12:32Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo anuncia tras ser elegida presidenta del Congreso una “ambiciosa” reforma del reglamento de la Cámara",
+     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-23T12:56Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Álvarez de Toledo, tras ser elegida presidenta del Congreso: \"Esta tiene que ser la legislatura de la regeneración\" - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdDd1Tm0ydVpPWWpoZlVfWDUzVzAzNThKcGVUWVAzbDdoSzhXei1iNEF1ZGpGV01zOS0tUkwtMEt1aG12TXhCSHhscUQ1TkxhZ1NBX0RackZoNXdUVGFveEw1a2FYOWViQTZPSDQyMy0yMWVybmpQMEYyZkhzbnJreXhwbjRJQQ?oc=5",
+     "vremya": "2026-12-23T13:01Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Álvarez de Toledo anuncia una reforma ambicionsa del reglamento en su estreno como tercera autoridad de Estado: \"Esta tiene que ser la legislatura de la regeneración y el Congreso debe ser su centro y su símbolo\"",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html",
+     "vremya": "2026-12-23T13:11Z"
+    }
+   ]
+  },
+  {
+   "tema": "Así queda la mesa del Congreso: Álvarez de Toledo presidenta con Millán, Armengol, Simancas y Olano de vicepresidentes - RTVE.es",
    "izdaniy": 5,
    "izdaniya": [
     "20minutos",
@@ -81,97 +167,33 @@
      "zagolovok": "Así queda la mesa del Congreso: Álvarez de Toledo será presidenta con Millán, Armengol, Simancas y Olano de vicepresidentes - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM2RieWVpbFNfV2pWenI1UVJMQURZWkRGZzBsWlZXbFc4Nkh3X0s2ZlZBVjQyd0pMSHBORFNNRVNwdkM4T0ZabE44VlhfLS1Rb0s2czlqakdqcnJoX3R5YkNBRWl4OVViTzI1dm9DaFFja2R4ZGt1bGRVeFAyd2xscnBaNWdBWDFOa05ab1ZvT1I2bUt2X3BvNnAxLWJKeWJ5VExXZTRPcFEzQmJwQXBvTkNtRko4LTFIQW1MY3pZbXJMOURFaVYwR05xSGRia2xCM2ZCLW53?oc=5",
      "vremya": "2026-12-23T12:20Z"
-    }
-   ]
-  },
-  {
-   "tema": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo anuncia tras ser elegida presidenta del Congreso una “ambiciosa” reforma del reglamento de la Cámara",
-   "izdaniy": 4,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-23T07:07Z",
-   "poslednee": "2026-12-23T12:56Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/ultima-hora-directo-congreso-senado-constitucion-mesa-video_7076972_6.html",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPODlpVUVONTRURmVjVDRYUHZzcEZQU2U2dDEweFZFNzdVcjhDZ2VDeEZxT1Zoc2tUQzdOeEdudmM3ZDFkajZhd3B0Z0JXUWExM2dwZnBwaktCZERHQzVwVjhYUTJEekN2UVR5R2tnNmlJWTBpV2Q2YWJUZ3Z0TGZ4Tm8yN1V6SWxUbjNHUVB4a2twbEZ2dlFoZ2QxQVNPQWlwYllUa2gyWDZVbGY0WmJncWlwb3Y?oc=5",
-    "https://elpais.com/espana/2026-12-23/la-constitucion-del-congreso-y-el-senado-programa-en-directo.html",
-    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-nueva-presidenta-congreso-edad-estudios-trayectoria-politica_7077101_0.html",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
-    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Última hora de Congreso y Senado, en directo | La constitución del Congreso y el Senado da inicio a la XVI legislatura",
-     "ssylka": "https://www.20minutos.es/nacional/ultima-hora-directo-congreso-senado-constitucion-mesa-video_7076972_6.html",
-     "vremya": "2026-12-23T07:07Z"
     },
     {
      "izd": "RTVE",
-     "zagolovok": "Constitución de las Cortes Generales, en directo hoy: el Congreso y el Senado surgidos del 29N inician su andadura - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPODlpVUVONTRURmVjVDRYUHZzcEZQU2U2dDEweFZFNzdVcjhDZ2VDeEZxT1Zoc2tUQzdOeEdudmM3ZDFkajZhd3B0Z0JXUWExM2dwZnBwaktCZERHQzVwVjhYUTJEekN2UVR5R2tnNmlJWTBpV2Q2YWJUZ3Z0TGZ4Tm8yN1V6SWxUbjNHUVB4a2twbEZ2dlFoZ2QxQVNPQWlwYllUa2gyWDZVbGY0WmJncWlwb3Y?oc=5",
-     "vremya": "2026-12-23T07:23Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "La constitución del Congreso y el Senado | Programa en directo",
-     "ssylka": "https://elpais.com/espana/2026-12-23/la-constitucion-del-congreso-y-el-senado-programa-en-directo.html",
-     "vremya": "2026-12-23T07:44Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | El Congreso y el Senado inauguran la nueva legislatura",
-     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-23T08:52Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo, presidenta del Congreso con el apoyo del PP y Vox",
-     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-23T10:35Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Cayetana Álvarez de Toledo, la nueva presidenta del Congreso: edad, estudios y trayectoria política",
-     "ssylka": "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-nueva-presidenta-congreso-edad-estudios-trayectoria-politica_7077101_0.html",
-     "vremya": "2026-12-23T10:42Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
-     "vremya": "2026-12-23T10:52Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo anuncia tras ser elegida presidenta del Congreso una “ambiciosa” reforma del reglamento de la Cámara",
-     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-23T12:56Z"
+     "zagolovok": "Así queda la mesa del Congreso: Álvarez de Toledo presidenta con Millán, Armengol, Simancas y Olano de vicepresidentes - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM2RieWVpbFNfV2pWenI1UVJMQURZWkRGZzBsWlZXbFc4Nkh3X0s2ZlZBVjQyd0pMSHBORFNNRVNwdkM4T0ZabE44VlhfLS1Rb0s2czlqakdqcnJoX3R5YkNBRWl4OVViTzI1dm9DaFFja2R4ZGt1bGRVeFAyd2xscnBaNWdBWDFOa05ab1ZvT1I2bUt2X3BvNnAxLWJKeWJ5VExXZTRPcFEzQmJwQXBvTkNtRko4LTFIQW1MY3pZbXJMOURFaVYwR05xSGRia2xCM2ZCLW53?oc=5",
+     "vremya": "2026-12-23T12:20Z"
     }
    ]
   },
   {
-   "tema": "El PP quiere que la investidura de Feijóo se celebre el 11 y el 12 de enero",
-   "izdaniy": 3,
+   "tema": "Feijóo sitúa su investidura la semana del 11 de enero, poco antes del Consejo Europeo en Bruselas",
+   "izdaniy": 4,
    "izdaniya": [
     "20minutos",
     "El Mundo",
-    "El País"
+    "El País",
+    "Europa Press"
    ],
    "pervoe": "2026-12-23T09:36Z",
-   "poslednee": "2026-12-23T12:34Z",
+   "poslednee": "2026-12-23T12:45Z",
    "ssylki": [
     "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
     "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
     "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
     "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
-    "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html"
+    "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
+    "https://www.europapress.es/nacional/noticia-feijoo-situa-investidura-semana-11-enero-poco-antes-consejo-europeo-bruselas-20261223134524.html"
    ],
    "zametki": [
     {
@@ -203,6 +225,12 @@
      "zagolovok": "El PP quiere que la investidura de Feijóo se celebre el 11 y el 12 de enero",
      "ssylka": "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
      "vremya": "2026-12-23T12:34Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Feijóo sitúa su investidura la semana del 11 de enero, poco antes del Consejo Europeo en Bruselas",
+     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-situa-investidura-semana-11-enero-poco-antes-consejo-europeo-bruselas-20261223134524.html",
+     "vremya": "2026-12-23T12:45Z"
     }
    ]
   },
@@ -428,6 +456,26 @@
      "zagolovok": "Récord de presencia femenina, diferencia de 54 años entre el más joven y el más mayor... todos los detalles sobre el nuevo Congreso",
      "ssylka": "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html",
      "vremya": "2026-12-23T11:04Z"
+    }
+   ]
+  },
+  {
+   "tema": "Claude ya puede iniciar sesión en páginas web sin pedirte permiso: necesitará tus contraseñas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-23T12:53Z",
+   "poslednee": "2026-12-23T12:53Z",
+   "ssylki": [
+    "https://www.20minutos.es/tecnologia/inteligencia-artificial/claude-puede-iniciar-sesion-paginas-web-sin-pedirte-permiso-necesitara-tus-contrasenas_7077221_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Claude ya puede iniciar sesión en páginas web sin pedirte permiso: necesitará tus contraseñas",
+     "ssylka": "https://www.20minutos.es/tecnologia/inteligencia-artificial/claude-puede-iniciar-sesion-paginas-web-sin-pedirte-permiso-necesitara-tus-contrasenas_7077221_0.html",
+     "vremya": "2026-12-23T12:53Z"
     }
    ]
   },
