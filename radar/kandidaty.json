@@ -1,29 +1,30 @@
 {
- "obnovleno": "2026-12-23T16:01Z",
+ "obnovleno": "2026-12-23T16:22Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 18 свежих",
-  "RTVE: 3 подходящих из 43 свежих",
+  "EFE: 4 подходящих из 17 свежих",
+  "RTVE: 1 подходящих из 75 свежих",
   "El País: 4 подходящих из 11 свежих",
-  "El Mundo: 3 подходящих из 6 свежих",
-  "20minutos: 2 подходящих из 7 свежих",
-  "Europa Press: 1 подходящих из 1 свежих",
-  "Expansión: 1 подходящих из 3 свежих"
+  "El Mundo: 3 подходящих из 8 свежих",
+  "20minutos: 2 подходящих из 9 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
+  "Expansión: 2 подходящих из 4 свежих"
  ],
  "temy": [
   {
-   "tema": "Última hora de la actualidad política, en directo | La Mesa del Congreso cesa al letrado mayor y PP y Vox proponen reducir a la mitad la asignación por grupo parlamentario",
-   "izdaniy": 6,
+   "tema": "Álvarez de Toledo arranca sus reformas \"vigorosas\" en el Congreso y plantea reducir a la mitad la asignación económica a los grupos",
+   "izdaniy": 7,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El Mundo",
     "El País",
     "Europa Press",
+    "Expansión",
     "RTVE"
    ],
    "pervoe": "2026-12-23T10:25Z",
-   "poslednee": "2026-12-23T16:00Z",
+   "poslednee": "2026-12-23T16:11Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbUlydDRDYWtTdVlsdDNDVm9EX0dFTmt3ZTY4T29MTDhRS0RsMDN2Vi1uY1MwTFZDQkc1RmZJYzJmem1EMHNyTERlOEdYSzBhTE55RmtUYXhFVUN6cmtoN3FFaGtRRWpVeHhQOEZwWkFkUldmeVN6bEtmQlQ3TDhHcHFzd2tkOVFscjlQaHI1OVFqMEVBcDlCTTkwcmw2Y0FYM0lKdGI0NHc2UV9MSU5HNVRaQXdwUEJzaVU2S2JzRmg2LXpnVERzNXNIUkM4b3F6TEMwcGdHLUZvMmtMZ0thZGRhM2FIMVQ2Y1A0SU5ReDlTN3gwRnUwQTJhbDJJVVBMUElmVnh2dVZjRTZIS1E?oc=5",
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTGV0U0xCNWcyZ2NpYVdOMEtmQUU0Y3BIQmpteHZoVnpkT3FxZS1MQkdHVVVuRlZjbEJLVjAzd2lPdGFyWjdfY2hmZENtWGVTNElPWEJBVl9xcWVnaHdCdl9hM1ZmbWFmZ1A3bk1XYzVwQ2JvNnNzemVmM0pvVFlQZ2FUSlBmWENGanlyYlVLWnl0eGNiSVRrRW90eGpSWWk4aGw1WW9vMnQzTWw1bkluUmlVVS1VVWU0czlNNGJKeFNMQ2RyVktpZmJQSkNzbXlkVENjWmZxWkUzb3dGLXhtaQ?oc=5",
@@ -142,11 +143,17 @@
      "zagolovok": "Última hora de la actualidad política, en directo | La Mesa del Congreso cesa al letrado mayor y PP y Vox proponen reducir a la mitad la asignación por grupo parlamentario",
      "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
      "vremya": "2026-12-23T16:00Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "Álvarez de Toledo arranca sus reformas \"vigorosas\" en el Congreso y plantea reducir a la mitad la asignación económica a los grupos",
+     "ssylka": "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html",
+     "vremya": "2026-12-23T16:11Z"
     }
    ]
   },
   {
-   "tema": "Álvarez de Toledo destituye de manera fulminante al letrado mayor del Congreso",
+   "tema": "La nueva mayoría de PP y Vox destituye al letrado de confianza de Armengol y propone reducir el dinero a los partidos en el Congreso",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -157,7 +164,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-23T10:55Z",
-   "poslednee": "2026-12-23T15:47Z",
+   "poslednee": "2026-12-23T15:55Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-vox-coloca-pepa-millan-portavoz-congreso-vicepresidencia-camara-20261223115534.html",
     "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
@@ -306,6 +313,12 @@
      "zagolovok": "Álvarez de Toledo destituye de manera fulminante al letrado mayor del Congreso",
      "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html",
      "vremya": "2026-12-23T15:47Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "La nueva mayoría de PP y Vox destituye al letrado de confianza de Armengol y propone reducir el dinero a los partidos en el Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html",
+     "vremya": "2026-12-23T15:55Z"
     }
    ]
   },
