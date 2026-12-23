@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-23T14:20Z",
+ "obnovleno": "2026-12-23T14:40Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 8 подходящих из 38 свежих",
-  "RTVE: 3 подходящих из 96 свежих",
-  "El País: 7 подходящих из 12 свежих",
-  "El Mundo: 2 подходящих из 6 свежих",
-  "20minutos: 8 подходящих из 21 свежих",
-  "Europa Press: 4 подходящих из 5 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "EFE: 7 подходящих из 33 свежих",
+  "RTVE: 4 подходящих из 71 свежих",
+  "El País: 3 подходящих из 8 свежих",
+  "El Mundo: 2 подходящих из 4 свежих",
+  "20minutos: 13 подходящих из 24 свежих",
+  "Europa Press: 4 подходящих из 4 свежих",
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "Quién es quién en la nueva Mesa del Congreso: tres mujeres en los tres puestos de mayor importancia",
+   "tema": "Vox nombra a Hernández Quero como portavoz en el Congreso en sustitución de Pepa Millán - EFE - Agencia de noticias",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -23,7 +23,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-23T10:55Z",
-   "poslednee": "2026-12-23T14:00Z",
+   "poslednee": "2026-12-23T14:30Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-vox-coloca-pepa-millan-portavoz-congreso-vicepresidencia-camara-20261223115534.html",
     "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
@@ -118,18 +118,35 @@
      "zagolovok": "Quién es quién en la nueva Mesa del Congreso: tres mujeres en los tres puestos de mayor importancia",
      "ssylka": "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html",
      "vremya": "2026-12-23T14:00Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Quién es quién en la nueva Mesa del Congreso que arrancó este miércoles: tres mujeres en los tres puestos de mayor importancia",
+     "ssylka": "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html",
+     "vremya": "2026-12-23T14:00Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Vox nombra a Carlos Hernández Quero como portavoz en el Congreso en sustitución de Pepa Millán",
+     "ssylka": "https://www.20minutos.es/nacional/vox-nombra-carlos-hernandez-quero-como-portavoz-congreso-sustitucion-pepa-millan_7077243_0.html",
+     "vremya": "2026-12-23T14:16Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Vox nombra a Hernández Quero como portavoz en el Congreso en sustitución de Pepa Millán - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tVUlaWGRGelphYmNCaksxeEoyT1RFNHJ3VGFRUER1NVVicDBkTWZicW1LajFnd2RDYk9ZeXBsbFBIT1RxVHFSd0U0eGpSci1wamtTRXRTODBqNXFSdHlLbXZlU0ZLMjdRUWxPaHd2OA?oc=5",
+     "vremya": "2026-12-23T14:30Z"
     }
    ]
   },
   {
    "tema": "Álvarez de Toledo anuncia una ambiciosa reforma del Reglamento en su estreno como presidenta y marca ya el cambio: \"Este Congreso tiene que ser contrapeso\"",
-   "izdaniy": 5,
+   "izdaniy": 4,
    "izdaniya": [
     "20minutos",
-    "EFE",
     "El Mundo",
     "El País",
-    "RTVE"
+    "Europa Press"
    ],
    "pervoe": "2026-12-23T08:52Z",
    "poslednee": "2026-12-23T13:11Z",
@@ -137,10 +154,8 @@
     "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-nueva-presidenta-congreso-edad-estudios-trayectoria-politica_7077101_0.html",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
-    "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOZE41UmdpbF9MU1dtRHp1RHpiRlJkZTUzLXZraUotSFRZRjZlUmJrZnV3VWd5SGkzM0lJQmdObzVkQUVNZWhVM3lLakFOMUZNOVFXcUVYbF9WZGY1ZVNHbldZdVhpOXFwN1QxeGlxNTRaVzZLOXVzQ2dFeC0tZW5PSGhYN0tvTWNyM0dVU2dTX0d0QWs3SW5nV1B1UzVXV2NmWlY4NzN4aElRR1BzUE1TTDNIdnBPS01qaGFaVW9fYzMtcVZ1ZGRWR2l2d1VnSkpiY29JVkpXWDA4eFJ3eW5mV0t2ampwMm45RVU5Z1l3d3FtbTNLRFRkbUh3NEZrWW16clFVcXpLb0dpbmY4TC11WjF0LWNEcFVTWF9sTVhvWjRVWVJkRGZmQmFmd2pOX0dlcko3ekg5Z0JxLWFfa2lhVVBTMW9pd3h2b2M2eHk1bHNab2FOYUFrZA?oc=5",
+    "https://www.europapress.es/nacional/noticia-alvarez-toledo-acepta-congreso-acatamientos-catalan-imperativo-legal-doctrina-tc-20261223133200.html",
     "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdDd1Tm0ydVpPWWpoZlVfWDUzVzAzNThKcGVUWVAzbDdoSzhXei1iNEF1ZGpGV01zOS0tUkwtMEt1aG12TXhCSHhscUQ1TkxhZ1NBX0RackZoNXdUVGFveEw1a2FYOWViQTZPSDQyMy0yMWVybmpQMEYyZkhzbnJreXhwbjRJQQ?oc=5",
     "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html"
    ],
    "zametki": [
@@ -163,6 +178,58 @@
      "vremya": "2026-12-23T10:42Z"
     },
     {
+     "izd": "Europa Press",
+     "zagolovok": "Álvarez de Toledo acepta en el Congreso acatamientos en lenguas cooficiales y por imperativo legal",
+     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-acepta-congreso-acatamientos-catalan-imperativo-legal-doctrina-tc-20261223133200.html",
+     "vremya": "2026-12-23T12:32Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo anuncia tras ser elegida presidenta del Congreso una “ambiciosa” reforma del reglamento de la Cámara",
+     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-23T12:56Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Álvarez de Toledo anuncia una ambiciosa reforma del Reglamento en su estreno como presidenta y marca ya el cambio: \"Este Congreso tiene que ser contrapeso\"",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html",
+     "vremya": "2026-12-23T13:11Z"
+    }
+   ]
+  },
+  {
+   "tema": "Álvarez de Toledo anuncia una reforma ambicionsa del reglamento en su estreno como tercera autoridad de Estado: \"Esta tiene que ser la legislatura de la regeneración y el Congreso debe ser su centro y su símbolo\"",
+   "izdaniy": 4,
+   "izdaniya": [
+    "EFE",
+    "El Mundo",
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-23T08:53Z",
+   "poslednee": "2026-12-23T13:11Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-montero-cuestiona-alvarez-toledo-presida-congreso-posicion-pluralidad-territorial-20261223095329.html",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTGV0U0xCNWcyZ2NpYVdOMEtmQUU0Y3BIQmpteHZoVnpkT3FxZS1MQkdHVVVuRlZjbEJLVjAzd2lPdGFyWjdfY2hmZENtWGVTNElPWEJBVl9xcWVnaHdCdl9hM1ZmbWFmZ1A3bk1XYzVwQ2JvNnNzemVmM0pvVFlQZ2FUSlBmWENGanlyYlVLWnl0eGNiSVRrRW90eGpSWWk4aGw1WW9vMnQzTWw1bkluUmlVVS1VVWU0czlNNGJKeFNMQ2RyVktpZmJQSkNzbXlkVENjWmZxWkUzb3dGLXhtaQ?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
+    "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOZE41UmdpbF9MU1dtRHp1RHpiRlJkZTUzLXZraUotSFRZRjZlUmJrZnV3VWd5SGkzM0lJQmdObzVkQUVNZWhVM3lLakFOMUZNOVFXcUVYbF9WZGY1ZVNHbldZdVhpOXFwN1QxeGlxNTRaVzZLOXVzQ2dFeC0tZW5PSGhYN0tvTWNyM0dVU2dTX0d0QWs3SW5nV1B1UzVXV2NmWlY4NzN4aElRR1BzUE1TTDNIdnBPS01qaGFaVW9fYzMtcVZ1ZGRWR2l2d1VnSkpiY29JVkpXWDA4eFJ3eW5mV0t2ampwMm45RVU5Z1l3d3FtbTNLRFRkbUh3NEZrWW16clFVcXpLb0dpbmY4TC11WjF0LWNEcFVTWF9sTVhvWjRVWVJkRGZmQmFmd2pOX0dlcko3ekg5Z0JxLWFfa2lhVVBTMW9pd3h2b2M2eHk1bHNab2FOYUFrZA?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdDd1Tm0ydVpPWWpoZlVfWDUzVzAzNThKcGVUWVAzbDdoSzhXei1iNEF1ZGpGV01zOS0tUkwtMEt1aG12TXhCSHhscUQ1TkxhZ1NBX0RackZoNXdUVGFveEw1a2FYOWViQTZPSDQyMy0yMWVybmpQMEYyZkhzbnJreXhwbjRJQQ?oc=5",
+    "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Montero cuestiona que Álvarez de Toledo presida el Congreso por su posición sobre la pluralidad territorial",
+     "ssylka": "https://www.europapress.es/nacional/noticia-montero-cuestiona-alvarez-toledo-presida-congreso-posicion-pluralidad-territorial-20261223095329.html",
+     "vremya": "2026-12-23T08:53Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔴El Congreso elige a Cayetana Álvarez de Toledo como presidenta con los votos de PP y Vox. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTGV0U0xCNWcyZ2NpYVdOMEtmQUU0Y3BIQmpteHZoVnpkT3FxZS1MQkdHVVVuRlZjbEJLVjAzd2lPdGFyWjdfY2hmZENtWGVTNElPWEJBVl9xcWVnaHdCdl9hM1ZmbWFmZ1A3bk1XYzVwQ2JvNnNzemVmM0pvVFlQZ2FUSlBmWENGanlyYlVLWnl0eGNiSVRrRW90eGpSWWk4aGw1WW9vMnQzTWw1bkluUmlVVS1VVWU0czlNNGJKeFNMQ2RyVktpZmJQSkNzbXlkVENjWmZxWkUzb3dGLXhtaQ?oc=5",
+     "vremya": "2026-12-23T10:30Z"
+    },
+    {
      "izd": "EFE",
      "zagolovok": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
@@ -175,12 +242,6 @@
      "vremya": "2026-12-23T12:18Z"
     },
     {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo anuncia tras ser elegida presidenta del Congreso una “ambiciosa” reforma del reglamento de la Cámara",
-     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-23T12:56Z"
-    },
-    {
      "izd": "EFE",
      "zagolovok": "Álvarez de Toledo, tras ser elegida presidenta del Congreso: \"Esta tiene que ser la legislatura de la regeneración\" - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdDd1Tm0ydVpPWWpoZlVfWDUzVzAzNThKcGVUWVAzbDdoSzhXei1iNEF1ZGpGV01zOS0tUkwtMEt1aG12TXhCSHhscUQ1TkxhZ1NBX0RackZoNXdUVGFveEw1a2FYOWViQTZPSDQyMy0yMWVybmpQMEYyZkhzbnJreXhwbjRJQQ?oc=5",
@@ -189,12 +250,6 @@
     {
      "izd": "El Mundo",
      "zagolovok": "Álvarez de Toledo anuncia una reforma ambicionsa del reglamento en su estreno como tercera autoridad de Estado: \"Esta tiene que ser la legislatura de la regeneración y el Congreso debe ser su centro y su símbolo\"",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html",
-     "vremya": "2026-12-23T13:11Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Álvarez de Toledo anuncia una ambiciosa reforma del Reglamento en su estreno como presidenta y marca ya el cambio: \"Este Congreso tiene que ser contrapeso\"",
      "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html",
      "vremya": "2026-12-23T13:11Z"
     }
@@ -259,7 +314,7 @@
    ]
   },
   {
-   "tema": "Armengol critica que Álvarez de Toledo asigne \"labores a todos\" y ve un error \"quitar derechos lingüísticos\" en el Congreso",
+   "tema": "El blanco impoluto de Álvarez de Toledo, el juego de sillas y la emoción de un 'primer día de colegio' en el Congreso - RTVE.es",
    "izdaniy": 3,
    "izdaniya": [
     "20minutos",
@@ -267,13 +322,16 @@
     "RTVE"
    ],
    "pervoe": "2026-12-23T09:38Z",
-   "poslednee": "2026-12-23T13:54Z",
+   "poslednee": "2026-12-23T14:09Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-pp-defiende-castellano-lengua-comun-trabajo-congreso-vox-no-ve-prioritario-retirar-pinganillos-20261223103830.html",
     "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
+    "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ1BFOGhwRXRXXzhzcFo3X25adTMzeDlRdTcyZlQtd3UzU0hzTjNxUVV4V2lvUXRDekR4ZnhfaWtQTC1TREZtTnd2UmpVdm1iNHVmM29YdHo4QUtPWlB6R2w3LXRkNXk3SUQ1a2c5MnhNWTl6aUo3TlU5UHdVc0ZUSll1YURHempBd3VUN2lETmIwWllSaVBDX2tsMmQ?oc=5",
     "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
-    "https://www.20minutos.es/nacional/armengol-critica-que-alvarez-toledo-asigne-labores-todos-ve-un-error-quitar-derechos-lingueisticos-congreso_7077250_0.html"
+    "https://www.20minutos.es/nacional/armengol-critica-que-alvarez-toledo-asigne-labores-todos-ve-un-error-quitar-derechos-lingueisticos-congreso_7077250_0.html",
+    "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa1ByNjAtTVZTQWVVbHV0ajlQOXE0UTNsOGthRzBsZVI2U3NscWE3NTdkc19NSWVDTFA0T0ZPV25IUTFHZnFkZlBzak9ncWNTLVZnQVN6aTZhZG9WR2YxeXlwOEJYT3pKOEI3bXpJVDVVTUozRUdkM1BDWVNTMWVhRWkwOFNvalI1RGltMVZtLUNPNkNwdWhaUlhoZkx2UE9JbVFuaHl5SDI5X1dPRC1Ea28wUE5CVjJRTFhJTFJHdWZYUkMtaDlIR0hycnc?oc=5"
    ],
    "zametki": [
     {
@@ -285,6 +343,12 @@
     {
      "izd": "Europa Press",
      "zagolovok": "Álvarez de Toledo promete \"regenerar\" el Congreso y presidir con \"independencia\" y con el español como \"lengua común\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
+     "vremya": "2026-12-23T13:13Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Álvarez de Toledo busca regenerar el Congreso ejerciendo con \"independencia\" y con el español como \"lengua común\"",
      "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
      "vremya": "2026-12-23T13:13Z"
     },
@@ -305,63 +369,18 @@
      "zagolovok": "Armengol critica que Álvarez de Toledo asigne \"labores a todos\" y ve un error \"quitar derechos lingüísticos\" en el Congreso",
      "ssylka": "https://www.20minutos.es/nacional/armengol-critica-que-alvarez-toledo-asigne-labores-todos-ve-un-error-quitar-derechos-lingueisticos-congreso_7077250_0.html",
      "vremya": "2026-12-23T13:54Z"
-    }
-   ]
-  },
-  {
-   "tema": "Álvarez de Toledo acepta en el Congreso acatamientos en lenguas cooficiales y por imperativo legal",
-   "izdaniy": 3,
-   "izdaniya": [
-    "20minutos",
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-23T08:31Z",
-   "poslednee": "2026-12-23T12:32Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/habra-pinganillos-nuevo-congreso-nueva-presidenta-alvarez-toledo-se-mostro-hace-unos-dias-partidaria-eliminarlos_7077011_0.html",
-    "https://www.20minutos.es/nacional/habra-pinganillos-nuevo-congreso-nueva-presidenta-alvarez-toledo-se-mostro-hace-unos-dias-partidaria-eliminarlos_7077011_0.html",
-    "https://www.europapress.es/nacional/noticia-adelante-andalucia-cuestiona-idoneidad-alvarez-toledo-presidir-congreso-perfil-ultra-20261223094014.html",
-    "https://www.europapress.es/nacional/noticia-montero-cuestiona-alvarez-toledo-presida-congreso-posicion-pluralidad-territorial-20261223095329.html",
-    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTGV0U0xCNWcyZ2NpYVdOMEtmQUU0Y3BIQmpteHZoVnpkT3FxZS1MQkdHVVVuRlZjbEJLVjAzd2lPdGFyWjdfY2hmZENtWGVTNElPWEJBVl9xcWVnaHdCdl9hM1ZmbWFmZ1A3bk1XYzVwQ2JvNnNzemVmM0pvVFlQZ2FUSlBmWENGanlyYlVLWnl0eGNiSVRrRW90eGpSWWk4aGw1WW9vMnQzTWw1bkluUmlVVS1VVWU0czlNNGJKeFNMQ2RyVktpZmJQSkNzbXlkVENjWmZxWkUzb3dGLXhtaQ?oc=5",
-    "https://www.europapress.es/nacional/noticia-alvarez-toledo-acepta-congreso-acatamientos-catalan-imperativo-legal-doctrina-tc-20261223133200.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "¿Habrá 'pinganillos' en el nuevo Congreso? La nueva presidenta se mostró partidaria de eliminarlos",
-     "ssylka": "https://www.20minutos.es/nacional/habra-pinganillos-nuevo-congreso-nueva-presidenta-alvarez-toledo-se-mostro-hace-unos-dias-partidaria-eliminarlos_7077011_0.html",
-     "vremya": "2026-12-23T08:31Z"
     },
     {
      "izd": "20minutos",
-     "zagolovok": "¿Habrá 'pinganillos' en el nuevo Congreso? La nueva presidenta Álvarez de Toledo se mostró hace unos días partidaria de eliminarlos",
-     "ssylka": "https://www.20minutos.es/nacional/habra-pinganillos-nuevo-congreso-nueva-presidenta-alvarez-toledo-se-mostro-hace-unos-dias-partidaria-eliminarlos_7077011_0.html",
-     "vremya": "2026-12-23T08:31Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Adelante Andalucía cuestiona la idoneidad de Álvarez de Toledo para presidir del Congreso por su perfil \"ultra\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-adelante-andalucia-cuestiona-idoneidad-alvarez-toledo-presidir-congreso-perfil-ultra-20261223094014.html",
-     "vremya": "2026-12-23T08:40Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Montero cuestiona que Álvarez de Toledo presida el Congreso por su posición sobre la pluralidad territorial",
-     "ssylka": "https://www.europapress.es/nacional/noticia-montero-cuestiona-alvarez-toledo-presida-congreso-posicion-pluralidad-territorial-20261223095329.html",
-     "vremya": "2026-12-23T08:53Z"
+     "zagolovok": "Álvarez de Toledo plantea una \"legislatura de regeneración\" y promueve una reforma \"ambiciosa\" del reglamento del Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
+     "vremya": "2026-12-23T13:54Z"
     },
     {
      "izd": "RTVE",
-     "zagolovok": "🔴El Congreso elige a Cayetana Álvarez de Toledo como presidenta con los votos de PP y Vox. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTGV0U0xCNWcyZ2NpYVdOMEtmQUU0Y3BIQmpteHZoVnpkT3FxZS1MQkdHVVVuRlZjbEJLVjAzd2lPdGFyWjdfY2hmZENtWGVTNElPWEJBVl9xcWVnaHdCdl9hM1ZmbWFmZ1A3bk1XYzVwQ2JvNnNzemVmM0pvVFlQZ2FUSlBmWENGanlyYlVLWnl0eGNiSVRrRW90eGpSWWk4aGw1WW9vMnQzTWw1bkluUmlVVS1VVWU0czlNNGJKeFNMQ2RyVktpZmJQSkNzbXlkVENjWmZxWkUzb3dGLXhtaQ?oc=5",
-     "vremya": "2026-12-23T10:30Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Álvarez de Toledo acepta en el Congreso acatamientos en lenguas cooficiales y por imperativo legal",
-     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-acepta-congreso-acatamientos-catalan-imperativo-legal-doctrina-tc-20261223133200.html",
-     "vremya": "2026-12-23T12:32Z"
+     "zagolovok": "El blanco impoluto de Álvarez de Toledo, el juego de sillas y la emoción de un 'primer día de colegio' en el Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa1ByNjAtTVZTQWVVbHV0ajlQOXE0UTNsOGthRzBsZVI2U3NscWE3NTdkc19NSWVDTFA0T0ZPV25IUTFHZnFkZlBzak9ncWNTLVZnQVN6aTZhZG9WR2YxeXlwOEJYT3pKOEI3bXpJVDVVTUozRUdkM1BDWVNTMWVhRWkwOFNvalI1RGltMVZtLUNPNkNwdWhaUlhoZkx2UE9JbVFuaHl5SDI5X1dPRC1Ea28wUE5CVjJRTFhJTFJHdWZYUkMtaDlIR0hycnc?oc=5",
+     "vremya": "2026-12-23T14:09Z"
     }
    ]
   },
@@ -520,6 +539,33 @@
    ]
   },
   {
+   "tema": "Lanzan una operación contra 15 sospechosos de planear atentados en la investidura de Lula - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-23T13:55Z",
+   "poslednee": "2026-12-23T14:23Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUktQOGNXdHVpMmhlR09paWNXQl84eWVlSDV1eGxPYk44a3N1LWQ5UlFvQ0s2OURYRDc2UGl1RGhIS21FdnQzUzQxWGZ2MThEUGlEcnFmMS1PMXdEb2lNb0x0a3BwUndpRFBDcGI4c2x0aHJhbTkyVHZmYi1KZnNoZXhEUWhmanFCaUxESXl1Y3JYVHgt?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Al menos doce muertos en ataques nocturnos rusos contra las ciudades ucranianas de Zaporiyia y Kiev - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5",
+     "vremya": "2026-12-23T13:55Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Lanzan una operación contra 15 sospechosos de planear atentados en la investidura de Lula - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUktQOGNXdHVpMmhlR09paWNXQl84eWVlSDV1eGxPYk44a3N1LWQ5UlFvQ0s2OURYRDc2UGl1RGhIS21FdnQzUzQxWGZ2MThEUGlEcnFmMS1PMXdEb2lNb0x0a3BwUndpRFBDcGI4c2x0aHJhbTkyVHZmYi1KZnNoZXhEUWhmanFCaUxESXl1Y3JYVHgt?oc=5",
+     "vremya": "2026-12-23T14:23Z"
+    }
+   ]
+  },
+  {
    "tema": "Consumo amplía la alerta por semillas tóxicas a más de 40 envases de pimienta - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -540,22 +586,22 @@
    ]
   },
   {
-   "tema": "Al menos doce muertos en ataques nocturnos rusos contra las ciudades ucranianas de Zaporiyia y Kiev - EFE - Agencia de noticias",
+   "tema": "Sonrisas, caras largas y un homenaje a Labordeta: la constitución del Congreso y del Senado, en imágenes - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
-    "EFE"
+    "RTVE"
    ],
-   "pervoe": "2026-12-23T13:55Z",
-   "poslednee": "2026-12-23T13:55Z",
+   "pervoe": "2026-12-23T14:09Z",
+   "poslednee": "2026-12-23T14:09Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5"
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaTAtVlVGZXg2bmh2NzlRSW45Tm9aWFhvU3RnSV9kSElXc1NzU3lPYk9feGxnR01PYUw2QkNtaXBCZGVLN0NBMjVITVI3RGpYeHdHZzFKRWRiZ2xwbGJqWUdIZWlNYmdsWEhmekxnMU54TlVvLWdsTExTbGNyNTZ6LVZtS3Q3VnpibXZFT1pscHFMN21yY0hzaVJmNmJjZUpvQ0xfOTNyWWdTRWd3NUE?oc=5"
    ],
    "zametki": [
     {
-     "izd": "EFE",
-     "zagolovok": "Al menos doce muertos en ataques nocturnos rusos contra las ciudades ucranianas de Zaporiyia y Kiev - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5",
-     "vremya": "2026-12-23T13:55Z"
+     "izd": "RTVE",
+     "zagolovok": "Sonrisas, caras largas y un homenaje a Labordeta: la constitución del Congreso y del Senado, en imágenes - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaTAtVlVGZXg2bmh2NzlRSW45Tm9aWFhvU3RnSV9kSElXc1NzU3lPYk9feGxnR01PYUw2QkNtaXBCZGVLN0NBMjVITVI3RGpYeHdHZzFKRWRiZ2xwbGJqWUdIZWlNYmdsWEhmekxnMU54TlVvLWdsTExTbGNyNTZ6LVZtS3Q3VnpibXZFT1pscHFMN21yY0hzaVJmNmJjZUpvQ0xfOTNyWWdTRWd3NUE?oc=5",
+     "vremya": "2026-12-23T14:09Z"
     }
    ]
   },
@@ -1071,46 +1117,6 @@
      "zagolovok": "PNV y CC se repartirán tiempos y portavocías en el Congreso en función de su representación",
      "ssylka": "https://www.europapress.es/nacional/noticia-pnv-cc-repartiran-tiempos-portavocias-congreso-funcion-representacion-20261223095432.html",
      "vremya": "2026-12-23T08:54Z"
-    }
-   ]
-  },
-  {
-   "tema": "¿Quiénes son los 350 diputados del nuevo Congreso? Consulta el buscador por provincias y partidos",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-23T08:37Z",
-   "poslednee": "2026-12-23T08:37Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-quienes-son-350-diputados-nuevo-congreso-consulta-buscador-provincias-partidos-20261223093704.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "¿Quiénes son los 350 diputados del nuevo Congreso? Consulta el buscador por provincias y partidos",
-     "ssylka": "https://www.europapress.es/nacional/noticia-quienes-son-350-diputados-nuevo-congreso-consulta-buscador-provincias-partidos-20261223093704.html",
-     "vremya": "2026-12-23T08:37Z"
-    }
-   ]
-  },
-  {
-   "tema": "La inflación industrial se modera al 19,6% en noviembre por el abaratamiento del refino de petróleo",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-23T08:32Z",
-   "poslednee": "2026-12-23T08:32Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2026/12/23/inflacion-industrial-modera-19-6-noviembre-abaratamiento-refino-petroleo.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "La inflación industrial se modera al 19,6% en noviembre por el abaratamiento del refino de petróleo",
-     "ssylka": "https://www.expansion.com/economia/2026/12/23/inflacion-industrial-modera-19-6-noviembre-abaratamiento-refino-petroleo.html",
-     "vremya": "2026-12-23T08:32Z"
     }
    ]
   }
