@@ -23,6 +23,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with: {ref: "${{ github.ref_name }}"}
       - name: Картинки и ленты
         run: |
           pip install -q pillow
@@ -33,5 +34,5 @@ jobs:
           if git diff --cached --quiet; then echo "::notice::новых пинов нет"; exit 0; fi
           git config user.name "kalmykov-robot"; git config user.email "robot@kalmykovgroup.com"
           git commit -qm "Pinterest: пины и ленты $(date -u +%F\ %H:%M)"
-          for i in 1 2 3; do git pull -q --rebase --autostash && git push -q && break; sleep 5; done
+          bash tools/otpravit.sh
           echo "::notice::$(git log -1 --stat --format=%s | tail -1)"

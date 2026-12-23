@@ -73,6 +73,22 @@ for x in files:
             yaml.safe_load(s)
     except Exception as ex:
         bad.append(f'не читается {x}: {str(ex)[:120]}')
+# 23.12.2026: отправка роботов: спор за файл не вешает слияние, потеря видна, своих циклов отправки нет
+import subprocess as _sp, tempfile as _tf, os as _os, glob as _gl
+for _w in _gl.glob('.github/workflows/*.yml'):
+    if '--autostash && git push' in open(_w, encoding='utf-8').read():
+        bad.append(f'{_w}: свой цикл отправки, нужен tools/otpravit.sh')
+with _tf.TemporaryDirectory() as _d:
+    _o = _os.path.abspath('tools/otpravit.sh')
+    _sh = f"""set -e; cd {_d}; export GIT_AUTHOR_NAME=t GIT_AUTHOR_EMAIL=t@t GIT_COMMITTER_NAME=t GIT_COMMITTER_EMAIL=t@t PAUZA=0
+git init -q --bare -b main r; git clone -q r a 2>/dev/null; cd a; git checkout -q -B main; echo 1 > f; git add f; git commit -qm 1; git push -q origin main
+cd ..; git clone -q r b; cd a; echo 2 > f; git commit -qam 2; bash {_o} > /dev/null; cd ../b
+echo 9 > g; git add g; git commit -qm chuzhoy; bash {_o} > /dev/null; test "$(cat f)" = 2
+cd ../a; echo A > f; git commit -qam A; bash {_o} > /dev/null; cd ../b; echo B > f; git commit -qam B
+if bash {_o} > /dev/null 2>&1; then exit 7; fi; test "$(cat f)" = A; test -z "$(git status --porcelain)"; test ! -d .git/rebase-merge"""
+    _r = _sp.run(['bash', '-c', _sh], capture_output=True, text=True)
+    if _r.returncode:
+        bad.append(f'tools/otpravit.sh работает не так: код {_r.returncode} {_r.stderr[-200:]}')
 print('файлов проверено:', len(files))
 print('НАЙДЕНО %d:\n%s' % (len(bad), '\n'.join(bad)) if bad else 'РОБОТЫ В ПОРЯДКЕ')
 sys.exit(1 if bad else 0)

@@ -28,6 +28,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
+        with: {ref: "${{ github.ref_name }}"}
       - name: Есть ли слот
         id: slot
         run: |
@@ -65,7 +66,7 @@ jobs:
           econ=$(git diff --cached --name-only | grep -c '^ekonomika/vhod/' || true)
           git config user.name "kalmykov-robot"; git config user.email "robot@kalmykovgroup.com"
           git commit -qm "Робот новостей: ${{ steps.slot.outputs.slot }}"
-          for i in 1 2 3 4; do git pull -q --rebase --autostash && git push -q && break; sleep 7; done
+          bash tools/otpravit.sh
           # пуш встроенным ключом сам не запускает другие workflow — запускаем руками
           [ "$econ" -gt 0 ] && gh workflow run ekonomika.yml --ref main && echo "::notice::экономика: запустил постановку в очередь"
           git diff HEAD~1 --name-only | grep -q '^sait/' && gh workflow run indexnow.yml --ref main 2>/dev/null || true

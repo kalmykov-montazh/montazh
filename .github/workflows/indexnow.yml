@@ -36,6 +36,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: ${{ github.ref_name }}
           fetch-depth: 300
       - name: Собрать адреса
         id: urls
@@ -114,5 +115,5 @@ jobs:
           if git diff --cached --quiet; then [ -f indexnow.failed ] && exit 1; exit 0; fi
           git config user.name "kalmykov-robot"; git config user.email "robot@kalmykovgroup.com"
           git commit -qm "IndexNow: журнал $(date -u +%F\ %H:%M)"
-          for i in 1 2 3; do git pull -q --rebase --autostash && git push -q && break; sleep 5; done
+          bash tools/otpravit.sh
           if [ -f indexnow.failed ]; then echo "::error::IndexNow не принял — повтор в следующий заход"; exit 1; fi
