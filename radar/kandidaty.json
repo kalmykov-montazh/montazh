@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-23T15:36Z",
+ "obnovleno": "2026-12-23T15:41Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 28 свежих",
-  "RTVE: 4 подходящих из 91 свежих",
-  "El País: 4 подходящих из 9 свежих",
+  "EFE: 6 подходящих из 26 свежих",
+  "RTVE: 3 подходящих из 77 свежих",
+  "El País: 4 подходящих из 10 свежих",
   "El Mundo: 2 подходящих из 4 свежих",
-  "20minutos: 9 подходящих из 14 свежих",
-  "Europa Press: 1 подходящих из 1 свежих",
+  "20minutos: 7 подходящих из 13 свежих",
+  "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 1 подходящих из 3 свежих"
  ],
  "temy": [
@@ -100,6 +100,36 @@
      "zagolovok": "Álvarez de Toledo anuncia una reforma ambicionsa del reglamento en su estreno como tercera autoridad de Estado: \"Esta tiene que ser la legislatura de la regeneración y el Congreso debe ser su centro y su símbolo\"",
      "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html",
      "vremya": "2026-12-23T13:11Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Cayetana Álvarez de Toledo ha sido elegida como presidenta del Congreso. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRGd1LTFhaDQ5WV9RVV9Idkx2c0ZQb0FwZWlORFdnX3Z2MjdTTzBfWUo2aktLWEtiRUhlV0pEckNzUUNzcGRMMEdnaTlCbUVwam0yUThSYWtuSzRzZ21QMHl3WU9BQUVJbEtsN25VVkJVQnFDSVNkT1dtbEhSMzdiM0JJVjZrazdOZHhiOWdKajVZM1E1ZnROdFE1V291X2FYanFFOHdGcWFZb19PNDNwREJmUUJfeFdIRHlxV05NVm1GcWFla0E?oc=5",
+     "vremya": "2026-12-23T13:36Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Álvarez de Toledo plantea una \"legislatura de regeneración\" y promueve una reforma \"ambiciosa\" del Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
+     "vremya": "2026-12-23T13:54Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Álvarez de Toledo plantea una \"legislatura de regeneración\" y promueve una reforma \"ambiciosa\" del reglamento del Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
+     "vremya": "2026-12-23T13:54Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El blanco impoluto de Álvarez de Toledo, el juego de sillas y la emoción de un 'primer día de colegio' en el Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa1ByNjAtTVZTQWVVbHV0ajlQOXE0UTNsOGthRzBsZVI2U3NscWE3NTdkc19NSWVDTFA0T0ZPV25IUTFHZnFkZlBzak9ncWNTLVZnQVN6aTZhZG9WR2YxeXlwOEJYT3pKOEI3bXpJVDVVTUozRUdkM1BDWVNTMWVhRWkwOFNvalI1RGltMVZtLUNPNkNwdWhaUlhoZkx2UE9JbVFuaHl5SDI5X1dPRC1Ea28wUE5CVjJRTFhJTFJHdWZYUkMtaDlIR0hycnc?oc=5",
+     "vremya": "2026-12-23T14:09Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Álvarez de Toledo se estrena como presidenta del Congreso anunciando una reforma para “regenerar” la Cámara baja",
+     "ssylka": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html",
+     "vremya": "2026-12-23T14:58Z"
     },
     {
      "izd": "El País",
@@ -201,9 +231,33 @@
     },
     {
      "izd": "Europa Press",
+     "zagolovok": "Álvarez de Toledo promete \"regenerar\" el Congreso y presidir con \"independencia\" y con el español como \"lengua común\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
+     "vremya": "2026-12-23T13:13Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Álvarez de Toledo busca regenerar el Congreso ejerciendo con \"independencia\" y con el español como \"lengua común\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
+     "vremya": "2026-12-23T13:13Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Álvarez de Toledo promete una \"ambiciosa\" reforma del reglamento del Congreso y el uso del español como \"lengua común\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ1BFOGhwRXRXXzhzcFo3X25adTMzeDlRdTcyZlQtd3UzU0hzTjNxUVV4V2lvUXRDekR4ZnhfaWtQTC1TREZtTnd2UmpVdm1iNHVmM29YdHo4QUtPWlB6R2w3LXRkNXk3SUQ1a2c5MnhNWTl6aUo3TlU5UHdVc0ZUSll1YURHempBd3VUN2lETmIwWllSaVBDX2tsMmQ?oc=5",
+     "vremya": "2026-12-23T13:25Z"
+    },
+    {
+     "izd": "Europa Press",
      "zagolovok": "Vox nombra portavoz en el Congreso a Carlos Hernández Quero y mantiene a Figaredo como 'número dos'",
      "ssylka": "https://www.europapress.es/nacional/noticia-vox-nombra-portavoz-congreso-carlos-hernandez-quero-mantiene-figaredo-numero-dos-20261223144047.html",
      "vremya": "2026-12-23T13:40Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Armengol critica que Álvarez de Toledo asigne \"labores a todos\" y ve un error \"quitar derechos lingüísticos\" en el Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/armengol-critica-que-alvarez-toledo-asigne-labores-todos-ve-un-error-quitar-derechos-lingueisticos-congreso_7077250_0.html",
+     "vremya": "2026-12-23T13:54Z"
     },
     {
      "izd": "El País",
@@ -299,90 +353,6 @@
      "zagolovok": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5",
      "vremya": "2026-12-23T14:59Z"
-    }
-   ]
-  },
-  {
-   "tema": "Álvarez de Toledo se estrena como presidenta del Congreso anunciando una reforma para “regenerar” la Cámara baja",
-   "izdaniy": 4,
-   "izdaniya": [
-    "20minutos",
-    "El País",
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-23T09:38Z",
-   "poslednee": "2026-12-23T14:58Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-pp-defiende-castellano-lengua-comun-trabajo-congreso-vox-no-ve-prioritario-retirar-pinganillos-20261223103830.html",
-    "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
-    "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ1BFOGhwRXRXXzhzcFo3X25adTMzeDlRdTcyZlQtd3UzU0hzTjNxUVV4V2lvUXRDekR4ZnhfaWtQTC1TREZtTnd2UmpVdm1iNHVmM29YdHo4QUtPWlB6R2w3LXRkNXk3SUQ1a2c5MnhNWTl6aUo3TlU5UHdVc0ZUSll1YURHempBd3VUN2lETmIwWllSaVBDX2tsMmQ?oc=5",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRGd1LTFhaDQ5WV9RVV9Idkx2c0ZQb0FwZWlORFdnX3Z2MjdTTzBfWUo2aktLWEtiRUhlV0pEckNzUUNzcGRMMEdnaTlCbUVwam0yUThSYWtuSzRzZ21QMHl3WU9BQUVJbEtsN25VVkJVQnFDSVNkT1dtbEhSMzdiM0JJVjZrazdOZHhiOWdKajVZM1E1ZnROdFE1V291X2FYanFFOHdGcWFZb19PNDNwREJmUUJfeFdIRHlxV05NVm1GcWFla0E?oc=5",
-    "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
-    "https://www.20minutos.es/nacional/armengol-critica-que-alvarez-toledo-asigne-labores-todos-ve-un-error-quitar-derechos-lingueisticos-congreso_7077250_0.html",
-    "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El PP defiende el castellano como lengua \"común y de trabajo\" en el Congreso y Vox no ve prioritario retirar pinganillos",
-     "ssylka": "https://www.europapress.es/nacional/noticia-pp-defiende-castellano-lengua-comun-trabajo-congreso-vox-no-ve-prioritario-retirar-pinganillos-20261223103830.html",
-     "vremya": "2026-12-23T09:38Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Álvarez de Toledo promete \"regenerar\" el Congreso y presidir con \"independencia\" y con el español como \"lengua común\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
-     "vremya": "2026-12-23T13:13Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Álvarez de Toledo busca regenerar el Congreso ejerciendo con \"independencia\" y con el español como \"lengua común\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
-     "vremya": "2026-12-23T13:13Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Álvarez de Toledo promete una \"ambiciosa\" reforma del reglamento del Congreso y el uso del español como \"lengua común\" - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ1BFOGhwRXRXXzhzcFo3X25adTMzeDlRdTcyZlQtd3UzU0hzTjNxUVV4V2lvUXRDekR4ZnhfaWtQTC1TREZtTnd2UmpVdm1iNHVmM29YdHo4QUtPWlB6R2w3LXRkNXk3SUQ1a2c5MnhNWTl6aUo3TlU5UHdVc0ZUSll1YURHempBd3VUN2lETmIwWllSaVBDX2tsMmQ?oc=5",
-     "vremya": "2026-12-23T13:25Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Cayetana Álvarez de Toledo ha sido elegida como presidenta del Congreso. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRGd1LTFhaDQ5WV9RVV9Idkx2c0ZQb0FwZWlORFdnX3Z2MjdTTzBfWUo2aktLWEtiRUhlV0pEckNzUUNzcGRMMEdnaTlCbUVwam0yUThSYWtuSzRzZ21QMHl3WU9BQUVJbEtsN25VVkJVQnFDSVNkT1dtbEhSMzdiM0JJVjZrazdOZHhiOWdKajVZM1E1ZnROdFE1V291X2FYanFFOHdGcWFZb19PNDNwREJmUUJfeFdIRHlxV05NVm1GcWFla0E?oc=5",
-     "vremya": "2026-12-23T13:36Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Álvarez de Toledo plantea una \"legislatura de regeneración\" y promueve una reforma \"ambiciosa\" del Congreso",
-     "ssylka": "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
-     "vremya": "2026-12-23T13:54Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Armengol critica que Álvarez de Toledo asigne \"labores a todos\" y ve un error \"quitar derechos lingüísticos\" en el Congreso",
-     "ssylka": "https://www.20minutos.es/nacional/armengol-critica-que-alvarez-toledo-asigne-labores-todos-ve-un-error-quitar-derechos-lingueisticos-congreso_7077250_0.html",
-     "vremya": "2026-12-23T13:54Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Álvarez de Toledo plantea una \"legislatura de regeneración\" y promueve una reforma \"ambiciosa\" del reglamento del Congreso",
-     "ssylka": "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
-     "vremya": "2026-12-23T13:54Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El blanco impoluto de Álvarez de Toledo, el juego de sillas y la emoción de un 'primer día de colegio' en el Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa1ByNjAtTVZTQWVVbHV0ajlQOXE0UTNsOGthRzBsZVI2U3NscWE3NTdkc19NSWVDTFA0T0ZPV25IUTFHZnFkZlBzak9ncWNTLVZnQVN6aTZhZG9WR2YxeXlwOEJYT3pKOEI3bXpJVDVVTUozRUdkM1BDWVNTMWVhRWkwOFNvalI1RGltMVZtLUNPNkNwdWhaUlhoZkx2UE9JbVFuaHl5SDI5X1dPRC1Ea28wUE5CVjJRTFhJTFJHdWZYUkMtaDlIR0hycnc?oc=5",
-     "vremya": "2026-12-23T14:09Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Álvarez de Toledo se estrena como presidenta del Congreso anunciando una reforma para “regenerar” la Cámara baja",
-     "ssylka": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html",
-     "vremya": "2026-12-23T14:58Z"
     }
    ]
   },
