@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-23T18:44Z",
+ "obnovleno": "2026-12-23T19:04Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 21 свежих",
-  "RTVE: 0 подходящих из 91 свежих",
-  "El País: 4 подходящих из 10 свежих",
-  "El Mundo: 0 подходящих из 6 свежих",
-  "20minutos: 2 подходящих из 19 свежих",
+  "EFE: 2 подходящих из 17 свежих",
+  "RTVE: 0 подходящих из 93 свежих",
+  "El País: 2 подходящих из 6 свежих",
+  "El Mundo: 0 подходящих из 4 свежих",
+  "20minutos: 2 подходящих из 20 свежих",
   "Europa Press: 1 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -22,31 +22,19 @@
     "Europa Press",
     "RTVE"
    ],
-   "pervoe": "2026-12-23T12:56Z",
+   "pervoe": "2026-12-23T13:11Z",
    "poslednee": "2026-12-23T15:55Z",
    "ssylki": [
-    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdDd1Tm0ydVpPWWpoZlVfWDUzVzAzNThKcGVUWVAzbDdoSzhXei1iNEF1ZGpGV01zOS0tUkwtMEt1aG12TXhCSHhscUQ1TkxhZ1NBX0RackZoNXdUVGFveEw1a2FYOWViQTZPSDQyMy0yMWVybmpQMEYyZkhzbnJreXhwbjRJQQ?oc=5",
     "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html",
     "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html",
     "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
     "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ1BFOGhwRXRXXzhzcFo3X25adTMzeDlRdTcyZlQtd3UzU0hzTjNxUVV4V2lvUXRDekR4ZnhfaWtQTC1TREZtTnd2UmpVdm1iNHVmM29YdHo4QUtPWlB6R2w3LXRkNXk3SUQ1a2c5MnhNWTl6aUo3TlU5UHdVc0ZUSll1YURHempBd3VUN2lETmIwWllSaVBDX2tsMmQ?oc=5",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRGd1LTFhaDQ5WV9RVV9Idkx2c0ZQb0FwZWlORFdnX3Z2MjdTTzBfWUo2aktLWEtiRUhlV0pEckNzUUNzcGRMMEdnaTlCbUVwam0yUThSYWtuSzRzZ21QMHl3WU9BQUVJbEtsN25VVkJVQnFDSVNkT1dtbEhSMzdiM0JJVjZrazdOZHhiOWdKajVZM1E1ZnROdFE1V291X2FYanFFOHdGcWFZb19PNDNwREJmUUJfeFdIRHlxV05NVm1GcWFla0E?oc=5"
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRGd1LTFhaDQ5WV9RVV9Idkx2c0ZQb0FwZWlORFdnX3Z2MjdTTzBfWUo2aktLWEtiRUhlV0pEckNzUUNzcGRMMEdnaTlCbUVwam0yUThSYWtuSzRzZ21QMHl3WU9BQUVJbEtsN25VVkJVQnFDSVNkT1dtbEhSMzdiM0JJVjZrazdOZHhiOWdKajVZM1E1ZnROdFE1V291X2FYanFFOHdGcWFZb19PNDNwREJmUUJfeFdIRHlxV05NVm1GcWFla0E?oc=5",
+    "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
+    "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html"
    ],
    "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo anuncia tras ser elegida presidenta del Congreso una “ambiciosa” reforma del reglamento de la Cámara",
-     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-23T12:56Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Álvarez de Toledo, tras ser elegida presidenta del Congreso: \"Esta tiene que ser la legislatura de la regeneración\" - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdDd1Tm0ydVpPWWpoZlVfWDUzVzAzNThKcGVUWVAzbDdoSzhXei1iNEF1ZGpGV01zOS0tUkwtMEt1aG12TXhCSHhscUQ1TkxhZ1NBX0RackZoNXdUVGFveEw1a2FYOWViQTZPSDQyMy0yMWVybmpQMEYyZkhzbnJreXhwbjRJQQ?oc=5",
-     "vremya": "2026-12-23T13:01Z"
-    },
     {
      "izd": "El Mundo",
      "zagolovok": "Álvarez de Toledo anuncia una ambiciosa reforma del Reglamento en su estreno como presidenta y marca ya el cambio: \"Este Congreso tiene que ser contrapeso\"",
@@ -114,12 +102,6 @@
      "vremya": "2026-12-23T14:58Z"
     },
     {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | El Rey recibe esta tarde a los presidentes del Congreso y Senado",
-     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-23T15:09Z"
-    },
-    {
      "izd": "EFE",
      "zagolovok": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
@@ -146,100 +128,7 @@
    ]
   },
   {
-   "tema": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
-   "izdaniy": 3,
-   "izdaniya": [
-    "20minutos",
-    "El País",
-    "Expansión"
-   ],
-   "pervoe": "2026-12-23T14:00Z",
-   "poslednee": "2026-12-23T18:16Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html",
-    "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html",
-    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html",
-    "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Quién es quién en la nueva Mesa del Congreso: tres mujeres en los tres puestos de mayor importancia",
-     "ssylka": "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html",
-     "vremya": "2026-12-23T14:00Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Quién es quién en la nueva Mesa del Congreso que arrancó este miércoles: tres mujeres en los tres puestos de mayor importancia",
-     "ssylka": "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html",
-     "vremya": "2026-12-23T14:00Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | La Mesa del Congreso cesa al letrado mayor y PP y Vox proponen reducir a la mitad la asignación por grupo parlamentario",
-     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-23T16:00Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "Álvarez de Toledo arranca sus reformas \"vigorosas\" en el Congreso y plantea reducir a la mitad la asignación económica a los grupos",
-     "ssylka": "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html",
-     "vremya": "2026-12-23T16:11Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
-     "ssylka": "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html",
-     "vremya": "2026-12-23T18:16Z"
-    }
-   ]
-  },
-  {
-   "tema": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
-   "izdaniy": 3,
-   "izdaniya": [
-    "EFE",
-    "El Mundo",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-23T12:45Z",
-   "poslednee": "2026-12-23T16:27Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-feijoo-situa-investidura-semana-11-enero-poco-antes-consejo-europeo-bruselas-20261223134524.html",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaU1Oa2tTajhZay0tOE9tdkd6MWU3bHdaZnFDNUdXQmd6Sk1kUzJ2UDBjSVNkV3RQNXV4QkxVckMxek1DbmlIa2VMWGhNcFlvcDVDYi1wVmFiSHQzRWp4MHZVbzNIcm1jaEljag?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5",
-    "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Feijóo sitúa su investidura la semana del 11 de enero, poco antes del Consejo Europeo en Bruselas",
-     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-situa-investidura-semana-11-enero-poco-antes-consejo-europeo-bruselas-20261223134524.html",
-     "vremya": "2026-12-23T12:45Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Feijóo prevé que su investidura como presidente del Gobierno sea la semana del 11 de enero - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaU1Oa2tTajhZay0tOE9tdkd6MWU3bHdaZnFDNUdXQmd6Sk1kUzJ2UDBjSVNkV3RQNXV4QkxVckMxek1DbmlIa2VMWGhNcFlvcDVDYi1wVmFiSHQzRWp4MHZVbzNIcm1jaEljag?oc=5",
-     "vremya": "2026-12-23T14:23Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5",
-     "vremya": "2026-12-23T14:59Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
-     "vremya": "2026-12-23T16:27Z"
-    }
-   ]
-  },
-  {
-   "tema": "Vox nombra a Hernández Quero como portavoz en el Congreso en sustitución de Pepa Millán - EFE - Agencia de noticias",
+   "tema": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
    "izdaniy": 3,
    "izdaniya": [
     "20minutos",
@@ -247,12 +136,13 @@
     "Europa Press"
    ],
    "pervoe": "2026-12-23T13:40Z",
-   "poslednee": "2026-12-23T14:30Z",
+   "poslednee": "2026-12-23T14:59Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-vox-nombra-portavoz-congreso-carlos-hernandez-quero-mantiene-figaredo-numero-dos-20261223144047.html",
     "https://www.20minutos.es/nacional/vox-nombra-carlos-hernandez-quero-como-portavoz-congreso-sustitucion-pepa-millan_7077243_0.html",
     "https://www.europapress.es/nacional/noticia-feijoo-mantiene-ester-munoz-portavoz-congreso-habra-cambio-senado-entrar-alicia-garcia-mesa-20261223151733.html",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tVUlaWGRGelphYmNCaksxeEoyT1RFNHJ3VGFRUER1NVVicDBkTWZicW1LajFnd2RDYk9ZeXBsbFBIT1RxVHFSd0U0eGpSci1wamtTRXRTODBqNXFSdHlLbXZlU0ZLMjdRUWxPaHd2OA?oc=5"
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tVUlaWGRGelphYmNCaksxeEoyT1RFNHJ3VGFRUER1NVVicDBkTWZicW1LajFnd2RDYk9ZeXBsbFBIT1RxVHFSd0U0eGpSci1wamtTRXRTODBqNXFSdHlLbXZlU0ZLMjdRUWxPaHd2OA?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5"
    ],
    "zametki": [
     {
@@ -278,6 +168,89 @@
      "zagolovok": "Vox nombra a Hernández Quero como portavoz en el Congreso en sustitución de Pepa Millán - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tVUlaWGRGelphYmNCaksxeEoyT1RFNHJ3VGFRUER1NVVicDBkTWZicW1LajFnd2RDYk9ZeXBsbFBIT1RxVHFSd0U0eGpSci1wamtTRXRTODBqNXFSdHlLbXZlU0ZLMjdRUWxPaHd2OA?oc=5",
      "vremya": "2026-12-23T14:30Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5",
+     "vremya": "2026-12-23T14:59Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El País",
+    "Expansión"
+   ],
+   "pervoe": "2026-12-23T15:09Z",
+   "poslednee": "2026-12-23T18:16Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html",
+    "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | El Rey recibe esta tarde a los presidentes del Congreso y Senado",
+     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-23T15:09Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | La Mesa del Congreso cesa al letrado mayor y PP y Vox proponen reducir a la mitad la asignación por grupo parlamentario",
+     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-23T16:00Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "Álvarez de Toledo arranca sus reformas \"vigorosas\" en el Congreso y plantea reducir a la mitad la asignación económica a los grupos",
+     "ssylka": "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html",
+     "vremya": "2026-12-23T16:11Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
+     "ssylka": "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html",
+     "vremya": "2026-12-23T18:16Z"
+    }
+   ]
+  },
+  {
+   "tema": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-23T14:23Z",
+   "poslednee": "2026-12-23T16:27Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaU1Oa2tTajhZay0tOE9tdkd6MWU3bHdaZnFDNUdXQmd6Sk1kUzJ2UDBjSVNkV3RQNXV4QkxVckMxek1DbmlIa2VMWGhNcFlvcDVDYi1wVmFiSHQzRWp4MHZVbzNIcm1jaEljag?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUktQOGNXdHVpMmhlR09paWNXQl84eWVlSDV1eGxPYk44a3N1LWQ5UlFvQ0s2OURYRDc2UGl1RGhIS21FdnQzUzQxWGZ2MThEUGlEcnFmMS1PMXdEb2lNb0x0a3BwUndpRFBDcGI4c2x0aHJhbTkyVHZmYi1KZnNoZXhEUWhmanFCaUxESXl1Y3JYVHgt?oc=5",
+    "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Feijóo prevé que su investidura como presidente del Gobierno sea la semana del 11 de enero - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaU1Oa2tTajhZay0tOE9tdkd6MWU3bHdaZnFDNUdXQmd6Sk1kUzJ2UDBjSVNkV3RQNXV4QkxVckMxek1DbmlIa2VMWGhNcFlvcDVDYi1wVmFiSHQzRWp4MHZVbzNIcm1jaEljag?oc=5",
+     "vremya": "2026-12-23T14:23Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Lanzan una operación contra 15 sospechosos de planear atentados en la investidura de Lula - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUktQOGNXdHVpMmhlR09paWNXQl84eWVlSDV1eGxPYk44a3N1LWQ5UlFvQ0s2OURYRDc2UGl1RGhIS21FdnQzUzQxWGZ2MThEUGlEcnFmMS1PMXdEb2lNb0x0a3BwUndpRFBDcGI4c2x0aHJhbTkyVHZmYi1KZnNoZXhEUWhmanFCaUxESXl1Y3JYVHgt?oc=5",
+     "vremya": "2026-12-23T14:23Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
+     "vremya": "2026-12-23T16:27Z"
     }
    ]
   },
@@ -524,33 +497,6 @@
    ]
   },
   {
-   "tema": "Lanzan una operación contra 15 sospechosos de planear atentados en la investidura de Lula - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-23T13:55Z",
-   "poslednee": "2026-12-23T14:23Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUktQOGNXdHVpMmhlR09paWNXQl84eWVlSDV1eGxPYk44a3N1LWQ5UlFvQ0s2OURYRDc2UGl1RGhIS21FdnQzUzQxWGZ2MThEUGlEcnFmMS1PMXdEb2lNb0x0a3BwUndpRFBDcGI4c2x0aHJhbTkyVHZmYi1KZnNoZXhEUWhmanFCaUxESXl1Y3JYVHgt?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Al menos doce muertos en ataques nocturnos rusos contra las ciudades ucranianas de Zaporiyia y Kiev - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5",
-     "vremya": "2026-12-23T13:55Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Lanzan una operación contra 15 sospechosos de planear atentados en la investidura de Lula - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUktQOGNXdHVpMmhlR09paWNXQl84eWVlSDV1eGxPYk44a3N1LWQ5UlFvQ0s2OURYRDc2UGl1RGhIS21FdnQzUzQxWGZ2MThEUGlEcnFmMS1PMXdEb2lNb0x0a3BwUndpRFBDcGI4c2x0aHJhbTkyVHZmYi1KZnNoZXhEUWhmanFCaUxESXl1Y3JYVHgt?oc=5",
-     "vremya": "2026-12-23T14:23Z"
-    }
-   ]
-  },
-  {
    "tema": "Sonrisas, caras largas y un homenaje a Labordeta: la constitución del Congreso y del Senado, en imágenes - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
@@ -571,6 +517,33 @@
    ]
   },
   {
+   "tema": "Quién es quién en la nueva Mesa del Congreso que arrancó este miércoles: tres mujeres en los tres puestos de mayor importancia",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-23T14:00Z",
+   "poslednee": "2026-12-23T14:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html",
+    "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Quién es quién en la nueva Mesa del Congreso: tres mujeres en los tres puestos de mayor importancia",
+     "ssylka": "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html",
+     "vremya": "2026-12-23T14:00Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Quién es quién en la nueva Mesa del Congreso que arrancó este miércoles: tres mujeres en los tres puestos de mayor importancia",
+     "ssylka": "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html",
+     "vremya": "2026-12-23T14:00Z"
+    }
+   ]
+  },
+  {
    "tema": "Pepa Millán, vicepresidenta primera del Congreso de los Diputados",
    "izdaniy": 1,
    "izdaniya": [
@@ -587,6 +560,26 @@
      "zagolovok": "Pepa Millán, vicepresidenta primera del Congreso de los Diputados",
      "ssylka": "https://elpais.com/espana/2026-12-23/pepa-millan-vicepresidenta-primera-del-congreso-de-los-diputados.html",
      "vremya": "2026-12-23T14:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "Al menos doce muertos en ataques nocturnos rusos contra las ciudades ucranianas de Zaporiyia y Kiev - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-23T13:55Z",
+   "poslednee": "2026-12-23T13:55Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Al menos doce muertos en ataques nocturnos rusos contra las ciudades ucranianas de Zaporiyia y Kiev - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5",
+     "vremya": "2026-12-23T13:55Z"
     }
    ]
   },
@@ -674,26 +667,6 @@
      "zagolovok": "El patriarca latino de Jerusalén aplaude el “cambio de lenguaje” del nuevo Gobierno israelí, pero espera “cambios sobre el terreno”",
      "ssylka": "https://elpais.com/internacional/2026-12-23/el-patriarca-latino-de-jerusalen-aplaude-el-cambio-de-lenguaje-del-nuevo-gobierno-israeli-pero-espera-cambios-sobre-el-terreno.html",
      "vremya": "2026-12-23T13:10Z"
-    }
-   ]
-  },
-  {
-   "tema": "Claude ya puede iniciar sesión en páginas web sin pedirte permiso: necesitará tus contraseñas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-23T12:53Z",
-   "poslednee": "2026-12-23T12:53Z",
-   "ssylki": [
-    "https://www.20minutos.es/tecnologia/inteligencia-artificial/claude-puede-iniciar-sesion-paginas-web-sin-pedirte-permiso-necesitara-tus-contrasenas_7077221_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Claude ya puede iniciar sesión en páginas web sin pedirte permiso: necesitará tus contraseñas",
-     "ssylka": "https://www.20minutos.es/tecnologia/inteligencia-artificial/claude-puede-iniciar-sesion-paginas-web-sin-pedirte-permiso-necesitara-tus-contrasenas_7077221_0.html",
-     "vremya": "2026-12-23T12:53Z"
     }
    ]
   }
