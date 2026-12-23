@@ -1,19 +1,45 @@
-# slova_syrye.py N — ЧТО ВЫРЕЗАНО ИЗ РЕЧИ (Евгений 22–23.12.2026: «не режь ты мои слова»). Слушает в сырой записи промежутки между кусками cuts и печатает, что там сказано.
-# Каждая строка «ВЫРЕЗАНО» должна объясняться его «заново / со слов / перезаписываю» или его «вырезай» в чате (поле mozhno в spec.json: ["начало фразы", …]).
-# Для обычных шортсов (одна запись). В склейках куски выбраны из разных мест нарочно, там не нужно.
+# slova_syrye.py N — ЧТО ВЫРЕЗАНО ИЗ РЕЧИ. Правило Евгения 23.12.2026 15:26: «Ты вырезаешь мои слова только там, где я говорю повтор, перезапись с таких-то слов.
+# Паузы подрезаешь. Всё остальное не вырезаешь без моего согласия». Для ВСЕХ видов: обычный шортс, склейка, склейка из нескольких записей.
+# Слушает в сырой записи всё, что не попало в cuts (начало, промежутки, конец), и печатает, что там сказано:
+#   вырезан дубль  — он сам сказал «заново / со слов / перезапись / повтор», можно
+#   вместо хука    — только склейка: начало записи о том же, что записанный им новый хук, можно
+#   ВЫРЕЗАНО       — причины нет, sostav.py ролик не пропустит. Вернуть слова в cuts. Если Евгений САМ согласился вырезать — начало фразы в поле mozhno и строкой в журнал, когда он это сказал
+#   ПРОВЕРЬ ДУБЛЬ  — «заново» есть, но этих слов потом в ролике почти нет: возможно, вместе с дублем ушла нужная мысль
+# Поле do_pravila (стоит у роликов, собранных до 23.12.2026 15:26) — края и куски склейки только показывает. Новым роликам НЕ СТАВИТЬ.
 import json,sys,os,subprocess,re
 import numpy as np
 sys.path.insert(0,'/home/claude/p2'); import rezy
-n=sys.argv[1]; s=json.load(open('/home/claude/spec.json'))[n]
-if not s.get('nohook') or s.get('parts'): sys.exit(0)
-R='/mnt/user-data/uploads/Монтаж!/Брокер/Архив Google Фото/'+s['raw']+'.mp4'; w=f'/tmp/syr{n}.wav'
-subprocess.run(['ffmpeg','-v','error','-y','-i',R,'-ac','1','-ar','16000',w],check=True)
-_,d=rezy.load(w); c=sorted([q[0],q[1]] for q in s['cuts']); e=s.get('end_raw'); c+=[list(e)] if e else []; c.sort(); G=[(a[1],b[0]) for a,b in zip(c,c[1:]) if b[0]-a[1]>.35]
-norm=lambda t: re.sub(r'[^а-яa-z0-9 ]','',t.lower().replace('ё','е')); k=0
-for a,b in G:
-    if (np.convolve(d[int(a*100):int(b*100)]>-40,np.ones(5),'same')>=4).sum()<25: continue   # тишина
-    t=rezy.tr(w,a,b); q=norm(t)
-    if len(q.split())<2: continue
-    ok=bool(re.search(r'занов|со слов|перезапис|за нов|дубль',q)) or any(norm(m) in q for m in s.get('mozhno',[])); k+=not ok
-    print('ВЫРЕЗАНО' if not ok else 'вырезан дубль',f'{a:.1f}–{b:.1f}:',t.strip())
-print('слова: вырезанных мест без причины',k); os.remove(w)
+n=sys.argv[1]; s=json.load(open('/home/claude/spec.json'))[n]; skl=not s.get('nohook'); old=bool(s.get('do_pravila'))
+norm=lambda t: re.sub(r'[^а-яa-z0-9 ]','',t.lower().replace('ё','е'))
+kor=lambda t: {q[:5] for q in norm(t).split() if len(q)>3 or q.isdigit()}
+ZAN=r'занов|со слов|перезапис|за нов|дубль|\bповтор(яю|ю)?\b'
+def slushat(w,d,a,b):                                     # распознавалка берёт до 15 с, длинное делим в самом тихом месте
+    o=[]
+    while b-a>14:
+        i=int((a+8)*100); r=a+8+int(np.argmin(np.convolve(d[i:i+600],np.ones(15),'same')[8:-8])+8)/100; o.append(rezy.tr(w,a,r)); a=r
+    return ' '.join(o+[rezy.tr(w,a,b)])
+Z={}                                                     # запись -> взятые куски
+for q in (s.get('parts') or [s]): Z.setdefault(q['raw'],[]).extend([c[0],c[1]] for c in q['cuts'])
+if s.get('end_raw') and s.get('raw') in Z: Z[s['raw']].append(list(s['end_raw'])[:2])
+k=0
+for raw,c in Z.items():
+    R=os.path.normpath('/mnt/user-data/uploads/Монтаж!/Брокер/Архив Google Фото/'+raw+'.mp4'); w=f'/tmp/syr{n}.wav'
+    subprocess.run(['ffmpeg','-v','error','-y','-i',R,'-ac','1','-ar','16000',w],check=True)
+    _,d=rezy.load(w); c.sort(); T=len(d)/100; G=[(a,b,0) for (_,a),(b,_) in zip(c,c[1:]) if b-a>.35]
+    G=[(0,c[0][0],-1)]*(c[0][0]>.35)+G+[(c[-1][1],T,1)]*(T-c[-1][1]>.35)
+    for a,b,kray in G:
+        if (np.convolve(d[int(a*100):int(b*100)]>-40,np.ones(5),'same')>=4).sum()<25: continue   # тишина
+        t=slushat(w,d,a,b); q=norm(t)
+        if len(q.split())<2: continue
+        zan=re.search(ZAN,q); m=any(norm(x) in q for x in s.get('mozhno',[])); K=kor(t)
+        huk=skl and kray==-1 and len(K&kor(s.get('hook','')))>=.35*max(1,min(len(K),len(kor(s.get('hook','')))))
+        slovo='по его согласию' if m else 'вырезан дубль' if zan else 'вместо хука' if huk else 'ВЫРЕЗАНО'
+        if slovo=='ВЫРЕЗАНО' and old and (skl or s.get('parts') or kray): slovo='срезано до правила'
+        k+=slovo=='ВЫРЕЗАНО'; print(slovo,f'{a:.1f}–{b:.1f}:',t.strip())
+        if zan and not m:
+            y=next((x for x in c if x[0]>=b-.05),None)
+            if y:
+                D=kor(q[:zan.start()]); p=kor(slushat(w,d,y[0],min(T,y[0]+max(15,1.3*(b-a)))))
+                if len(D)>=6 and len(D&p)<.4*len(D): print('ПРОВЕРЬ ДУБЛЬ',f'{a:.1f}–{b:.1f}: в новом дубле нет слов',' '.join(sorted(D-p)))
+    os.remove(w)
+print('слова: вырезанных мест без причины',k)
