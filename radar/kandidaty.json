@@ -1,46 +1,39 @@
 {
- "obnovleno": "2026-12-23T13:20Z",
+ "obnovleno": "2026-12-23T13:40Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 32 свежих",
-  "RTVE: 3 подходящих из 85 свежих",
-  "El País: 5 подходящих из 18 свежих",
-  "El Mundo: 8 подходящих из 17 свежих",
-  "20minutos: 10 подходящих из 31 свежих",
-  "Europa Press: 5 подходящих из 8 свежих",
+  "EFE: 6 подходящих из 29 свежих",
+  "RTVE: 3 подходящих из 97 свежих",
+  "El País: 6 подходящих из 18 свежих",
+  "El Mundo: 8 подходящих из 16 свежих",
+  "20minutos: 3 подходящих из 27 свежих",
+  "Europa Press: 3 подходящих из 7 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Álvarez de Toledo anuncia una reforma ambicionsa del reglamento en su estreno como tercera autoridad de Estado: \"Esta tiene que ser la legislatura de la regeneración y el Congreso debe ser su centro y su símbolo\"",
-   "izdaniy": 6,
+   "tema": "Álvarez de Toledo anuncia una ambiciosa reforma del Reglamento en su estreno como presidenta y marca ya el cambio: \"Este Congreso tiene que ser contrapeso\"",
+   "izdaniy": 5,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El Mundo",
     "El País",
-    "Europa Press",
-    "RTVE"
+    "Europa Press"
    ],
-   "pervoe": "2026-12-23T07:23Z",
+   "pervoe": "2026-12-23T07:44Z",
    "poslednee": "2026-12-23T13:11Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPODlpVUVONTRURmVjVDRYUHZzcEZQU2U2dDEweFZFNzdVcjhDZ2VDeEZxT1Zoc2tUQzdOeEdudmM3ZDFkajZhd3B0Z0JXUWExM2dwZnBwaktCZERHQzVwVjhYUTJEekN2UVR5R2tnNmlJWTBpV2Q2YWJUZ3Z0TGZ4Tm8yN1V6SWxUbjNHUVB4a2twbEZ2dlFoZ2QxQVNPQWlwYllUa2gyWDZVbGY0WmJncWlwb3Y?oc=5",
     "https://elpais.com/espana/2026-12-23/la-constitucion-del-congreso-y-el-senado-programa-en-directo.html",
     "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-nueva-presidenta-congreso-edad-estudios-trayectoria-politica_7077101_0.html",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
     "https://www.europapress.es/nacional/noticia-alvarez-toledo-acepta-congreso-acatamientos-catalan-imperativo-legal-doctrina-tc-20261223133200.html",
-    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html"
+    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdDd1Tm0ydVpPWWpoZlVfWDUzVzAzNThKcGVUWVAzbDdoSzhXei1iNEF1ZGpGV01zOS0tUkwtMEt1aG12TXhCSHhscUQ1TkxhZ1NBX0RackZoNXdUVGFveEw1a2FYOWViQTZPSDQyMy0yMWVybmpQMEYyZkhzbnJreXhwbjRJQQ?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Constitución de las Cortes Generales, en directo hoy: el Congreso y el Senado surgidos del 29N inician su andadura - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPODlpVUVONTRURmVjVDRYUHZzcEZQU2U2dDEweFZFNzdVcjhDZ2VDeEZxT1Zoc2tUQzdOeEdudmM3ZDFkajZhd3B0Z0JXUWExM2dwZnBwaktCZERHQzVwVjhYUTJEekN2UVR5R2tnNmlJWTBpV2Q2YWJUZ3Z0TGZ4Tm8yN1V6SWxUbjNHUVB4a2twbEZ2dlFoZ2QxQVNPQWlwYllUa2gyWDZVbGY0WmJncWlwb3Y?oc=5",
-     "vremya": "2026-12-23T07:23Z"
-    },
     {
      "izd": "El País",
      "zagolovok": "La constitución del Congreso y el Senado | Programa en directo",
@@ -94,6 +87,12 @@
      "zagolovok": "Álvarez de Toledo anuncia una reforma ambicionsa del reglamento en su estreno como tercera autoridad de Estado: \"Esta tiene que ser la legislatura de la regeneración y el Congreso debe ser su centro y su símbolo\"",
      "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html",
      "vremya": "2026-12-23T13:11Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Álvarez de Toledo anuncia una ambiciosa reforma del Reglamento en su estreno como presidenta y marca ya el cambio: \"Este Congreso tiene que ser contrapeso\"",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html",
+     "vremya": "2026-12-23T13:11Z"
     }
    ]
   },
@@ -117,7 +116,7 @@
     "https://www.europapress.es/nacional/noticia-pepa-millan-francina-armengol-rafael-simancas-jaime-olano-nuevos-vicepresidentes-congreso-20261223123350.html",
     "https://www.elmundo.es/espana/2026/12/23/6b2b8e5de4d4d8376b8b45ae.html",
     "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html",
-    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM2RieWVpbFNfV2pWenI1UVJMQURZWkRGZzBsWlZXbFc4Nkh3X0s2ZlZBVjQyd0pMSHBORFNNRVNwdkM4T0ZabE44VlhfLS1Rb0s2czlqakdqcnJoX3R5YkNBRWl4OVViTzI1dm9DaFFja2R4ZGt1bGRVeFAyd2xscnBaNWdBWDFOa05ab1ZvT1I2bUt2X3BvNnAxLWJKeWJ5VExXZTRPcFEzQmJwQXBvTkNtRko4LTFIQW1MY3pZbXJMOURFaVYwR05xSGRia2xCM2ZCLW53?oc=5"
+    "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html"
    ],
    "zametki": [
     {
@@ -161,6 +160,18 @@
      "zagolovok": "Vox sorprende con la vicepresidencia del Congreso para Pepa Millán: abre un hueco en la portavocía y cae de las quinielas para ministerios",
      "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html",
      "vremya": "2026-12-23T11:55Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Vox sorprende con la vicepresidencia del Congreso para Pepa Millán y nombra portavoz a Carlos Hernández Quero",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html",
+     "vremya": "2026-12-23T11:58Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Vox sorprende con la vicepresidencia del Congreso para Pepa Millán y elige a Carlos Hernández Quero como portavoz",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html",
+     "vremya": "2026-12-23T11:58Z"
     },
     {
      "izd": "RTVE",
@@ -231,6 +242,70 @@
      "zagolovok": "Feijóo sitúa su investidura la semana del 11 de enero, poco antes del Consejo Europeo en Bruselas",
      "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-situa-investidura-semana-11-enero-poco-antes-consejo-europeo-bruselas-20261223134524.html",
      "vremya": "2026-12-23T12:45Z"
+    }
+   ]
+  },
+  {
+   "tema": "Récord de presencia femenina, diferencia de 54 años entre el más joven y el más mayor... todos los detalles sobre el nuevo Congreso",
+   "izdaniy": 3,
+   "izdaniya": [
+    "20minutos",
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-23T07:54Z",
+   "poslednee": "2026-12-23T11:04Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
+    "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
+    "https://www.europapress.es/nacional/noticia-constituida-mesa-edad-dirigira-sesion-constitutiva-congreso-surgido-elecciones-29n-20261223100638.html",
+    "https://www.europapress.es/nacional/noticia-general-vox-abre-sesion-constitutiva-congreso-defendiendo-pluralidad-cierra-viva-espana-20261223103511.html",
+    "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbUlydDRDYWtTdVlsdDNDVm9EX0dFTmt3ZTY4T29MTDhRS0RsMDN2Vi1uY1MwTFZDQkc1RmZJYzJmem1EMHNyTERlOEdYSzBhTE55RmtUYXhFVUN6cmtoN3FFaGtRRWpVeHhQOEZwWkFkUldmeVN6bEtmQlQ3TDhHcHFzd2tkOVFscjlQaHI1OVFqMEVBcDlCTTkwcmw2Y0FYM0lKdGI0NHc2UV9MSU5HNVRaQXdwUEJzaVU2S2JzRmg2LXpnVERzNXNIUkM4b3F6TEMwcGdHLUZvMmtMZ0thZGRhM2FIMVQ2Y1A0SU5ReDlTN3gwRnUwQTJhbDJJVVBMUElmVnh2dVZjRTZIS1E?oc=5",
+    "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html",
+    "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Elisa Gómez-Caminero (Vox) formará parte de la Mesa de Edad como diputada más joven de la historia del Congreso con 21 años",
+     "ssylka": "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
+     "vremya": "2026-12-23T07:54Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Elisa Gómez-Caminero (Vox) se convierte en la diputada más joven de la historia del Congreso con 21 años",
+     "ssylka": "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
+     "vremya": "2026-12-23T07:54Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Constituida la Mesa de Edad que dirigirá la sesión constitutiva del del Congreso surgido de las elecciones del 29N",
+     "ssylka": "https://www.europapress.es/nacional/noticia-constituida-mesa-edad-dirigira-sesion-constitutiva-congreso-surgido-elecciones-29n-20261223100638.html",
+     "vremya": "2026-12-23T09:06Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El general de Vox abre la sesión constitutiva del Congreso defendiendo la pluralidad y cierra con un \"¡Viva España!\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-general-vox-abre-sesion-constitutiva-congreso-defendiendo-pluralidad-cierra-viva-espana-20261223103511.html",
+     "vremya": "2026-12-23T09:35Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El diputado de más edad, Alberto Asarta Cuevas (Vox), ha dado inicio a la legislatura en el Congreso al frente de la mesa de edad. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbUlydDRDYWtTdVlsdDNDVm9EX0dFTmt3ZTY4T29MTDhRS0RsMDN2Vi1uY1MwTFZDQkc1RmZJYzJmem1EMHNyTERlOEdYSzBhTE55RmtUYXhFVUN6cmtoN3FFaGtRRWpVeHhQOEZwWkFkUldmeVN6bEtmQlQ3TDhHcHFzd2tkOVFscjlQaHI1OVFqMEVBcDlCTTkwcmw2Y0FYM0lKdGI0NHc2UV9MSU5HNVRaQXdwUEJzaVU2S2JzRmg2LXpnVERzNXNIUkM4b3F6TEMwcGdHLUZvMmtMZ0thZGRhM2FIMVQ2Y1A0SU5ReDlTN3gwRnUwQTJhbDJJVVBMUElmVnh2dVZjRTZIS1E?oc=5",
+     "vremya": "2026-12-23T10:25Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Récord de presencia femenina, diferencia de 54 años entre el más joven y el más mayor... los detalles sobre el nuevo Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html",
+     "vremya": "2026-12-23T11:04Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Récord de presencia femenina, diferencia de 54 años entre el más joven y el más mayor... todos los detalles sobre el nuevo Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html",
+     "vremya": "2026-12-23T11:04Z"
     }
    ]
   },
@@ -404,58 +479,96 @@
    ]
   },
   {
-   "tema": "Récord de presencia femenina, diferencia de 54 años entre el más joven y el más mayor... todos los detalles sobre el nuevo Congreso",
-   "izdaniy": 2,
+   "tema": "La nueva legislatura echa a andar con las Cortes en manos de PP y Vox y la investidura de Feijóo en el horizonte - RTVE.es",
+   "izdaniy": 1,
    "izdaniya": [
-    "20minutos",
-    "Europa Press"
+    "RTVE"
    ],
-   "pervoe": "2026-12-23T07:54Z",
-   "poslednee": "2026-12-23T11:04Z",
+   "pervoe": "2026-12-23T13:27Z",
+   "poslednee": "2026-12-23T13:27Z",
    "ssylki": [
-    "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
-    "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
-    "https://www.europapress.es/nacional/noticia-constituida-mesa-edad-dirigira-sesion-constitutiva-congreso-surgido-elecciones-29n-20261223100638.html",
-    "https://www.europapress.es/nacional/noticia-general-vox-abre-sesion-constitutiva-congreso-defendiendo-pluralidad-cierra-viva-espana-20261223103511.html",
-    "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html",
-    "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html"
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZUVuXzFqS0lublhGMjBhaUlGVVNiX09qMDJCbENNSUVrMnFrWDU4ZVFVcHN1TEN6NUZZZkY0RG9HOTUzalZmNXdKelBfMGM1cVBWdEc5Q0N0OUlrRmxrSk9PYTRjNzg5Y0RBNDl5SC1FT2lYOWt3THJXY00tVkxHYUp0WjA0eFpDTXc4OVYzU0Y?oc=5"
    ],
    "zametki": [
     {
-     "izd": "20minutos",
-     "zagolovok": "Elisa Gómez-Caminero (Vox) formará parte de la Mesa de Edad como diputada más joven de la historia del Congreso con 21 años",
-     "ssylka": "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
-     "vremya": "2026-12-23T07:54Z"
+     "izd": "RTVE",
+     "zagolovok": "La nueva legislatura echa a andar con las Cortes en manos de PP y Vox y la investidura de Feijóo en el horizonte - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZUVuXzFqS0lublhGMjBhaUlGVVNiX09qMDJCbENNSUVrMnFrWDU4ZVFVcHN1TEN6NUZZZkY0RG9HOTUzalZmNXdKelBfMGM1cVBWdEc5Q0N0OUlrRmxrSk9PYTRjNzg5Y0RBNDl5SC1FT2lYOWt3THJXY00tVkxHYUp0WjA0eFpDTXc4OVYzU0Y?oc=5",
+     "vremya": "2026-12-23T13:27Z"
+    }
+   ]
+  },
+  {
+   "tema": "Guardiola dice que no hay propuesta para incluir la prioridad nacional en vivienda - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-23T12:26Z",
+   "poslednee": "2026-12-23T13:24Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX0ZhSGxHLXZ4dnR0VWZ2Rk9ISGxBaU5WNlhYaHc1VXN2bmRtbnN1VXhMNGFaRHFfcFZkNVR3RTI2Zlp3NGl4cUk3cnRhNWRfNUhyMlNLc0MycWprYmRvaWZsX2FEWUwycUdsWVBzd0pBTTJJczYxWlV4TWRLUDgyMWFCMEZsOFhPTTJYUXZQeTNfbHRleUMwSHhEQi0wODlNNWVFX0tBSXdVY0hmcGdIZjFwNE5JTzV4VVNGQ2dSaTJMV1JBUk9CR0dsTU1sRTZnWmpVX3Z2LUF0Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb3BsRE91TzlmR1BUeTZyekgzQ0s5Y3VmU0p5S2tiby1LMVVMM0h6TW80VlYyVUgwSkFKeDd0dE5nSHhUekQ4V0MyYzgxVjVnUzhCc2pUYnEybEZOVWNsSWh1QkdjQnZBRlBjQTd1QTdYQW5Ubi1OaTRYcXd4c2FlcTJ5aGpaTGpWcjAyX204ckdfMUpoX3FKRWtVR292WTF5bXJnUEs1M2YxSVE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El nuevo Fdcan busca priorizar la vivienda y las infraestructuras sociosanitarias en los próximos 10 años - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX0ZhSGxHLXZ4dnR0VWZ2Rk9ISGxBaU5WNlhYaHc1VXN2bmRtbnN1VXhMNGFaRHFfcFZkNVR3RTI2Zlp3NGl4cUk3cnRhNWRfNUhyMlNLc0MycWprYmRvaWZsX2FEWUwycUdsWVBzd0pBTTJJczYxWlV4TWRLUDgyMWFCMEZsOFhPTTJYUXZQeTNfbHRleUMwSHhEQi0wODlNNWVFX0tBSXdVY0hmcGdIZjFwNE5JTzV4VVNGQ2dSaTJMV1JBUk9CR0dsTU1sRTZnWmpVX3Z2LUF0Zw?oc=5",
+     "vremya": "2026-12-23T12:26Z"
     },
     {
-     "izd": "20minutos",
-     "zagolovok": "Elisa Gómez-Caminero (Vox) se convierte en la diputada más joven de la historia del Congreso con 21 años",
-     "ssylka": "https://www.20minutos.es/nacional/elisa-gomez-caminero-vox-formara-parte-mesa-edad-como-diputada-mas-joven-historia-congreso-con-21-anos_7076984_0.html",
-     "vremya": "2026-12-23T07:54Z"
+     "izd": "EFE",
+     "zagolovok": "Guardiola dice que no hay propuesta para incluir la prioridad nacional en vivienda - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb3BsRE91TzlmR1BUeTZyekgzQ0s5Y3VmU0p5S2tiby1LMVVMM0h6TW80VlYyVUgwSkFKeDd0dE5nSHhUekQ4V0MyYzgxVjVnUzhCc2pUYnEybEZOVWNsSWh1QkdjQnZBRlBjQTd1QTdYQW5Ubi1OaTRYcXd4c2FlcTJ5aGpaTGpWcjAyX204ckdfMUpoX3FKRWtVR292WTF5bXJnUEs1M2YxSVE?oc=5",
+     "vremya": "2026-12-23T13:24Z"
+    }
+   ]
+  },
+  {
+   "tema": "Álvarez de Toledo promete \"regenerar\" el Congreso y presidir con \"independencia\" y con el español como \"lengua común\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-23T09:38Z",
+   "poslednee": "2026-12-23T13:13Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-pp-defiende-castellano-lengua-comun-trabajo-congreso-vox-no-ve-prioritario-retirar-pinganillos-20261223103830.html",
+    "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El PP defiende el castellano como lengua \"común y de trabajo\" en el Congreso y Vox no ve prioritario retirar pinganillos",
+     "ssylka": "https://www.europapress.es/nacional/noticia-pp-defiende-castellano-lengua-comun-trabajo-congreso-vox-no-ve-prioritario-retirar-pinganillos-20261223103830.html",
+     "vremya": "2026-12-23T09:38Z"
     },
     {
      "izd": "Europa Press",
-     "zagolovok": "Constituida la Mesa de Edad que dirigirá la sesión constitutiva del del Congreso surgido de las elecciones del 29N",
-     "ssylka": "https://www.europapress.es/nacional/noticia-constituida-mesa-edad-dirigira-sesion-constitutiva-congreso-surgido-elecciones-29n-20261223100638.html",
-     "vremya": "2026-12-23T09:06Z"
-    },
+     "zagolovok": "Álvarez de Toledo promete \"regenerar\" el Congreso y presidir con \"independencia\" y con el español como \"lengua común\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
+     "vremya": "2026-12-23T13:13Z"
+    }
+   ]
+  },
+  {
+   "tema": "El patriarca latino de Jerusalén aplaude el “cambio de lenguaje” del nuevo Gobierno israelí, pero espera “cambios sobre el terreno”",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-23T13:10Z",
+   "poslednee": "2026-12-23T13:10Z",
+   "ssylki": [
+    "https://elpais.com/internacional/2026-12-23/el-patriarca-latino-de-jerusalen-aplaude-el-cambio-de-lenguaje-del-nuevo-gobierno-israeli-pero-espera-cambios-sobre-el-terreno.html"
+   ],
+   "zametki": [
     {
-     "izd": "Europa Press",
-     "zagolovok": "El general de Vox abre la sesión constitutiva del Congreso defendiendo la pluralidad y cierra con un \"¡Viva España!\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-general-vox-abre-sesion-constitutiva-congreso-defendiendo-pluralidad-cierra-viva-espana-20261223103511.html",
-     "vremya": "2026-12-23T09:35Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Récord de presencia femenina, diferencia de 54 años entre el más joven y el más mayor... los detalles sobre el nuevo Congreso",
-     "ssylka": "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html",
-     "vremya": "2026-12-23T11:04Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Récord de presencia femenina, diferencia de 54 años entre el más joven y el más mayor... todos los detalles sobre el nuevo Congreso",
-     "ssylka": "https://www.20minutos.es/nacional/record-presencia-femenina-diferencia-54-anos-entre-mas-joven-mas-mayor-todos-los-detalles-sobre-nuevo-congreso_7077097_0.html",
-     "vremya": "2026-12-23T11:04Z"
+     "izd": "El País",
+     "zagolovok": "El patriarca latino de Jerusalén aplaude el “cambio de lenguaje” del nuevo Gobierno israelí, pero espera “cambios sobre el terreno”",
+     "ssylka": "https://elpais.com/internacional/2026-12-23/el-patriarca-latino-de-jerusalen-aplaude-el-cambio-de-lenguaje-del-nuevo-gobierno-israeli-pero-espera-cambios-sobre-el-terreno.html",
+     "vremya": "2026-12-23T13:10Z"
     }
    ]
   },
@@ -480,7 +593,7 @@
    ]
   },
   {
-   "tema": "Cómo afectan los premios de Lotería a los pensionistas, parados y personas que cobran ayudas",
+   "tema": "Cómo afectan los premios de Lotería de Navidad a los pensionistas, parados y otros ciudadanos que cobran ayudas como el IMV",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -488,12 +601,19 @@
    "pervoe": "2026-12-23T12:41Z",
    "poslednee": "2026-12-23T12:41Z",
    "ssylki": [
+    "https://www.20minutos.es/loterias/loteria-navidad/como-afecta-premio-loteria-navidad-pensionistas-parados-imv_5665388_0.html",
     "https://www.20minutos.es/loterias/loteria-navidad/como-afecta-premio-loteria-navidad-pensionistas-parados-imv_5665388_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "Cómo afectan los premios de Lotería a los pensionistas, parados y personas que cobran ayudas",
+     "ssylka": "https://www.20minutos.es/loterias/loteria-navidad/como-afecta-premio-loteria-navidad-pensionistas-parados-imv_5665388_0.html",
+     "vremya": "2026-12-23T12:41Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Cómo afectan los premios de Lotería de Navidad a los pensionistas, parados y otros ciudadanos que cobran ayudas como el IMV",
      "ssylka": "https://www.20minutos.es/loterias/loteria-navidad/como-afecta-premio-loteria-navidad-pensionistas-parados-imv_5665388_0.html",
      "vremya": "2026-12-23T12:41Z"
     }
@@ -536,26 +656,6 @@
      "zagolovok": "PP y Vox aprueban las cuentas extremeñas de 2027, las segundas del Gobierno de coalición - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UR2FGWGRIaDl5OENWZmVaLU0xX3Z5RS1uZEZYSm5kVWVudjVLenVhVEVlWGQ2U3dnRGlpQlBaWVBCalRUVmtGOHlEeDgzM0JRVnFRVmxPNzNTTnF6N2V0X0x1Ujc3M0doMnN6REp1T2tqUlN6TWhV?oc=5",
      "vremya": "2026-12-23T12:29Z"
-    }
-   ]
-  },
-  {
-   "tema": "El nuevo Fdcan busca priorizar la vivienda y las infraestructuras sociosanitarias en los próximos 10 años - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-23T12:26Z",
-   "poslednee": "2026-12-23T12:26Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX0ZhSGxHLXZ4dnR0VWZ2Rk9ISGxBaU5WNlhYaHc1VXN2bmRtbnN1VXhMNGFaRHFfcFZkNVR3RTI2Zlp3NGl4cUk3cnRhNWRfNUhyMlNLc0MycWprYmRvaWZsX2FEWUwycUdsWVBzd0pBTTJJczYxWlV4TWRLUDgyMWFCMEZsOFhPTTJYUXZQeTNfbHRleUMwSHhEQi0wODlNNWVFX0tBSXdVY0hmcGdIZjFwNE5JTzV4VVNGQ2dSaTJMV1JBUk9CR0dsTU1sRTZnWmpVX3Z2LUF0Zw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El nuevo Fdcan busca priorizar la vivienda y las infraestructuras sociosanitarias en los próximos 10 años - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX0ZhSGxHLXZ4dnR0VWZ2Rk9ISGxBaU5WNlhYaHc1VXN2bmRtbnN1VXhMNGFaRHFfcFZkNVR3RTI2Zlp3NGl4cUk3cnRhNWRfNUhyMlNLc0MycWprYmRvaWZsX2FEWUwycUdsWVBzd0pBTTJJczYxWlV4TWRLUDgyMWFCMEZsOFhPTTJYUXZQeTNfbHRleUMwSHhEQi0wODlNNWVFX0tBSXdVY0hmcGdIZjFwNE5JTzV4VVNGQ2dSaTJMV1JBUk9CR0dsTU1sRTZnWmpVX3Z2LUF0Zw?oc=5",
-     "vremya": "2026-12-23T12:26Z"
     }
    ]
   },
@@ -734,33 +834,6 @@
    ]
   },
   {
-   "tema": "El diputado de más edad, Alberto Asarta Cuevas (Vox), ha dado inicio a la legislatura en el Congreso al frente de la mesa de edad. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-23T07:33Z",
-   "poslednee": "2026-12-23T10:25Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05dVVmeWR1WTRJZ0RfWDhIRzIyWC0wSkdQMUtadTVDbXc0SlZBQjNUbUdVU1M5TTIxaHdiSFhpSTJWVElkMlZad3VKYThocnVmMzM2WTlmTEFsMDlpUFVz?oc=5",
-    "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbUlydDRDYWtTdVlsdDNDVm9EX0dFTmt3ZTY4T29MTDhRS0RsMDN2Vi1uY1MwTFZDQkc1RmZJYzJmem1EMHNyTERlOEdYSzBhTE55RmtUYXhFVUN6cmtoN3FFaGtRRWpVeHhQOEZwWkFkUldmeVN6bEtmQlQ3TDhHcHFzd2tkOVFscjlQaHI1OVFqMEVBcDlCTTkwcmw2Y0FYM0lKdGI0NHc2UV9MSU5HNVRaQXdwUEJzaVU2S2JzRmg2LXpnVERzNXNIUkM4b3F6TEMwcGdHLUZvMmtMZ0thZGRhM2FIMVQ2Y1A0SU5ReDlTN3gwRnUwQTJhbDJJVVBMUElmVnh2dVZjRTZIS1E?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "¿Por qué es tan importante el reparto de la Mesa del Congreso? Llega el primer pacto de poder entre PP y Vox - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05dVVmeWR1WTRJZ0RfWDhIRzIyWC0wSkdQMUtadTVDbXc0SlZBQjNUbUdVU1M5TTIxaHdiSFhpSTJWVElkMlZad3VKYThocnVmMzM2WTlmTEFsMDlpUFVz?oc=5",
-     "vremya": "2026-12-23T07:33Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El diputado de más edad, Alberto Asarta Cuevas (Vox), ha dado inicio a la legislatura en el Congreso al frente de la mesa de edad. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbUlydDRDYWtTdVlsdDNDVm9EX0dFTmt3ZTY4T29MTDhRS0RsMDN2Vi1uY1MwTFZDQkc1RmZJYzJmem1EMHNyTERlOEdYSzBhTE55RmtUYXhFVUN6cmtoN3FFaGtRRWpVeHhQOEZwWkFkUldmeVN6bEtmQlQ3TDhHcHFzd2tkOVFscjlQaHI1OVFqMEVBcDlCTTkwcmw2Y0FYM0lKdGI0NHc2UV9MSU5HNVRaQXdwUEJzaVU2S2JzRmg2LXpnVERzNXNIUkM4b3F6TEMwcGdHLUZvMmtMZ0thZGRhM2FIMVQ2Y1A0SU5ReDlTN3gwRnUwQTJhbDJJVVBMUElmVnh2dVZjRTZIS1E?oc=5",
-     "vremya": "2026-12-23T10:25Z"
-    }
-   ]
-  },
-  {
    "tema": "Lotería de Navidad 2026: ¿cuánto dinero del premio se queda Hacienda? - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
@@ -837,26 +910,6 @@
      "zagolovok": "El alcalde Xavier García Albiol avisa a los piquetes de la huelga de limpieza en Badalona: \"Si tengo que apartar las barricadas con mis manos, lo haré\"",
      "ssylka": "https://www.elmundo.es/cataluna/2026/12/23/6b2b8b0ee9cf4a94088b459c.html",
      "vremya": "2026-12-23T09:42Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PP defiende el castellano como lengua \"común y de trabajo\" en el Congreso y Vox no ve prioritario retirar pinganillos",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-23T09:38Z",
-   "poslednee": "2026-12-23T09:38Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-pp-defiende-castellano-lengua-comun-trabajo-congreso-vox-no-ve-prioritario-retirar-pinganillos-20261223103830.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El PP defiende el castellano como lengua \"común y de trabajo\" en el Congreso y Vox no ve prioritario retirar pinganillos",
-     "ssylka": "https://www.europapress.es/nacional/noticia-pp-defiende-castellano-lengua-comun-trabajo-congreso-vox-no-ve-prioritario-retirar-pinganillos-20261223103830.html",
-     "vremya": "2026-12-23T09:38Z"
     }
    ]
   },
@@ -957,46 +1010,6 @@
      "zagolovok": "Al menos nueve muertos en ataques nocturnos rusos contra las ciudades ucranianas de Zaporiyia y Kiev - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5",
      "vremya": "2026-12-23T08:06Z"
-    }
-   ]
-  },
-  {
-   "tema": "Viento, olas, frío, niebla y nieve ponen en aviso cuatro CCAA antes de Navidad: Baleares y Cataluña en nivel naranja",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-23T07:38Z",
-   "poslednee": "2026-12-23T07:38Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/23/6b2b7a4d21efa08c198b456d.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Viento, olas, frío, niebla y nieve ponen en aviso cuatro CCAA antes de Navidad: Baleares y Cataluña en nivel naranja",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b7a4d21efa08c198b456d.html",
-     "vremya": "2026-12-23T07:38Z"
-    }
-   ]
-  },
-  {
-   "tema": "El real decreto-ley sobre el IVA de RTVE entra hoy en vigor, pero deberá ser convalidado por el nuevo Congreso",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-23T07:28Z",
-   "poslednee": "2026-12-23T07:28Z",
-   "ssylki": [
-    "https://www.europapress.es/sociedad/noticia-real-decreto-ley-iva-rtve-entra-hoy-vigor-debera-ser-convalidado-nuevo-congreso-20261223082845.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El real decreto-ley sobre el IVA de RTVE entra hoy en vigor, pero deberá ser convalidado por el nuevo Congreso",
-     "ssylka": "https://www.europapress.es/sociedad/noticia-real-decreto-ley-iva-rtve-entra-hoy-vigor-debera-ser-convalidado-nuevo-congreso-20261223082845.html",
-     "vremya": "2026-12-23T07:28Z"
     }
    ]
   }
