@@ -37,7 +37,7 @@ for raw,c in Z.items():
         net=''                                                # слова «неудачного дубля», которых в новом дубле нет: значит, ушла мысль или «заново» было обычным словом
         if zan and not m and not nov and not any(a-1<=x<=b+1 for x in s.get('dubl_prochitan',[])):
             y=next((x for x in c if x[0]>=b-.05),None); D=kor(q[:zan.start()]); p=kor(slushat(w,d,y[0],min(T,y[0]+max(15,1.3*(b-a))))) if y else set()
-            if len(D)>=4 and len(D&p)<.4*len(D): net=' '.join(sorted(D-p))
+            if len(D)>=3 and len(D&p)<.4*len(D): net=' '.join(sorted(D-p))
         huk=skl and kray==-1 and len(K&H)>=.35*max(1,min(len(K),len(H)))
         kon=skl and kray==1 and re.search(r'личк|шапк\w* проф|на моем сайте|пошел работать|подпис(ыв|ат)',' '.join(q.split()[:20]))
         slovo='по его согласию' if m else 'вырезан дубль' if zan and not nov and not net else 'вместо хука' if huk else 'вместо концовки' if kon else 'ВЫРЕЗАНО'
