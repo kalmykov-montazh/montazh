@@ -217,6 +217,7 @@ export function naYazyke(key, url, lang) {
   return url;
 }
 export async function onRequestGet({ params, env, request, waitUntil }) {
+  request = storisSet(request);
   if (Object.hasOwn(SNYATO, params.key)) {
     const src = (new URL(request.url).searchParams.get('src') || 'go').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20) || 'go';
     return Response.redirect(SITE + (SNYATO[params.key] ? '/go/' + SNYATO[params.key] : '/specialisty/') + '?src=' + src, 302);
@@ -305,9 +306,22 @@ export async function onRequestGet({ params, env, request, waitUntil }) {
   return Response.redirect(`https://kalmykovgroup.com/gaidy/${g.slug}.pdf`, 302);
 }
 
+// 23.12.2026 (да Евгения): сторис из Instagram сама уходит в Facebook с той же ссылкой ?src=ig-s04.
+// Где нажали, видно по приложению или Referer. Нажали в Facebook — метка становится fb-s04, дальше всё считается отдельно.
+export function storisSet(request) {
+  const u = new URL(request.url), src = (u.searchParams.get('src') || '').toLowerCase();
+  if (!/^ig-(s\d+|stories)$/.test(src)) return request;
+  const ua = request.headers.get('User-Agent') || '';
+  let h = ''; try { h = new URL(request.headers.get('Referer') || '').hostname; } catch (e) { /* пусто */ }
+  if (/Instagram/i.test(ua) || /(^|\.)instagram\.com$/.test(h)) return request;
+  if (!/FBAN|FBAV|FB_IAB|FBIOS/.test(ua) && !/(^|\.)(facebook\.com|fb\.com|messenger\.com)$/.test(h)) return request;
+  u.searchParams.set('src', 'fb' + src.slice(2));
+  return new Request(u.toString(), request);
+}
 // 18.12.2026: откуда клик. Посты Facebook несут свою метку fbp<ММДД><буква> (ставит робот textposts.py), старая общая — fbpost
 function netOf(src) {
   if (/^fbp/.test(src)) return 'fb';
+  const st = /^(ig|fb)(?:s\d+|stories|kanal)$/.exec(src); if (st) return st[1]; // 23.12.2026: сторис и каналы «Третий раз с нуля»
   return { nov: 'tg', ek: 'tg', tgnews: 'tg', tgeko: 'tg', tg: 'tg', fb: 'fb', fbg: 'fb', yt: 'yt', ig: 'ig', tt: 'tt', th: 'th' }[src];
 }
 // 18.12.2026 («метка у каждого поста» — да Евгения): метка едет дальше, к партнёру и в заявку, чтобы видеть, какой пост дал продажу.

@@ -294,6 +294,13 @@ export async function onRequestPost({ request, env }) {
         rows.sort((a, b) => a[0] < b[0] ? 1 : -1); const out = [];
         for (const [tag, key, name] of rows.slice(0, 40)) out.push(`${tag.slice(5, 7)}.${tag.slice(3, 5)} ${({ n: 'новость', s: 'вечерний пост', l: 'ночной пост' })[tag[7]] || ''} (${tag}) → ${key}: ${await env.BOT_KV.get(name) || 0}`);
         await tg(env, 'sendMessage', { chat_id: chat, text: 'Клики по рекламе под постами Facebook\n\n' + (out.join('\n') || 'Пока пусто, метки работают с 18.12.2026') });
+      } else if (text === '/storis' && m.from && (m.from.username === env.ADMIN_USERNAME || OWN.includes((m.from.username || '').toLowerCase()))) {
+        // 23.12.2026: переходы из сторис (ig-sNN, ig-stories) и каналов «Третий раз с нуля», Instagram и Facebook отдельно
+        const rows = []; let cur;
+        do { const l = await env.BOT_KV.list({ prefix: 'go:', cursor: cur }); for (const k of l.keys) { const x = k.name.match(/^go:([^:]+):(ig|fb)-?(s\d+|stories|kanal)$/); if (x) rows.push([x[3], x[2], x[1], k.name]); } cur = l.list_complete ? null : l.cursor; } while (cur);
+        rows.sort((a, b) => a[0].localeCompare(b[0], 'en', { numeric: true }) || a[2].localeCompare(b[2]) || b[1].localeCompare(a[1])); const out = [];
+        for (const [tag, net, key, name] of rows.slice(-40)) out.push(`${({ stories: 'сторис 23.12', kanal: 'канал' })[tag] || 'сторис ' + tag.slice(1)}, ${net === 'ig' ? 'Instagram' : 'Facebook'} → ${key}: ${await env.BOT_KV.get(name) || 0}`);
+        await tg(env, 'sendMessage', { chat_id: chat, text: 'Переходы из сторис и каналов\n\n' + (out.join('\n') || 'Пока пусто, считаем с 23.12.2026') });
       } else if (text === '/video' && m.from && (m.from.username === env.ADMIN_USERNAME || OWN.includes((m.from.username || '').toLowerCase()))) {
         // 21.12.2026: переходы на лонги YouTube из Telegram-каналов — ссылки /go/yt-<ID>?src=nov|ek|kripto
         const rows = []; let cur;
