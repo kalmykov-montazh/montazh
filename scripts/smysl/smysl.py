@@ -36,6 +36,7 @@ def tekst(n):
     if c: return None,c,[(f"кусок {i+1}",p['t']) for i,p in enumerate(c['parts'])]
     sys.exit(f'нет такого ролика: {n}')
 def dubli(n,d,papka):   # взята ли в ролик фраза, которую он забраковал словом «заново»
+    # «заново» бывает словом самой фразы («бронируете заново») или относится к следующей. Прочитал это место глазами в сырой записи — секунду слова в spec: "dubli_ok":[17.8]
     bad=[]
     for q in d.get('parts') or [d]:
         f=f"{papka}/{q['raw'].split('/')[-1]}.json"
@@ -45,7 +46,7 @@ def dubli(n,d,papka):   # взята ли в ролик фраза, котору
             nx=g[i+1][0] if i+1<len(g) else ''
             if not (re.match(r'занов|перезап',w) or (w=='со' and nx.startswith('слов'))) or t-last<4: continue
             last=t; L=[x[0] for x in g[max(0,i-3):i] if inn(x[1])]
-            if L: bad.append(f'{t:.1f} с: перед его «{w}» в ролик взято «'+' '.join(x[0] for x in g[max(0,i-8):i] if inn(x[1]))+'»')
+            if L and not any(abs(t-o)<.6 for o in d.get('dubli_ok') or []): bad.append(f'{t:.1f} с: перед его «{w}» в ролик взято «'+' '.join(x[0] for x in g[max(0,i-8):i] if inn(x[1]))+'»')
     return bad
 VOPROS='''Это Claude. Прочитай текст короткого ролика как зритель, который видит его впервые. Ничего не переписывай. Ответь по пунктам:
 1) есть ли фраза или 2–3 слова, которые не к месту, оборваны или ни к чему не относятся (процитируй);
