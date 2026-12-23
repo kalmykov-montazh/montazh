@@ -1,64 +1,39 @@
 {
- "obnovleno": "2026-12-23T19:04Z",
+ "obnovleno": "2026-12-23T19:24Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 17 свежих",
-  "RTVE: 0 подходящих из 93 свежих",
+  "EFE: 3 подходящих из 14 свежих",
+  "RTVE: 0 подходящих из 98 свежих",
   "El País: 2 подходящих из 6 свежих",
-  "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 2 подходящих из 20 свежих",
+  "El Mundo: 2 подходящих из 6 свежих",
+  "20minutos: 0 подходящих из 16 свежих",
   "Europa Press: 1 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
    "tema": "La mayoría de PP y Vox destituye al letrado de confianza de Armengol y propone reducir el dinero a los grupos del Congreso",
-   "izdaniy": 6,
+   "izdaniy": 5,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El Mundo",
     "El País",
-    "Europa Press",
     "RTVE"
    ],
-   "pervoe": "2026-12-23T13:11Z",
+   "pervoe": "2026-12-23T13:25Z",
    "poslednee": "2026-12-23T15:55Z",
    "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html",
-    "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html",
-    "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
-    "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ1BFOGhwRXRXXzhzcFo3X25adTMzeDlRdTcyZlQtd3UzU0hzTjNxUVV4V2lvUXRDekR4ZnhfaWtQTC1TREZtTnd2UmpVdm1iNHVmM29YdHo4QUtPWlB6R2w3LXRkNXk3SUQ1a2c5MnhNWTl6aUo3TlU5UHdVc0ZUSll1YURHempBd3VUN2lETmIwWllSaVBDX2tsMmQ?oc=5",
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRGd1LTFhaDQ5WV9RVV9Idkx2c0ZQb0FwZWlORFdnX3Z2MjdTTzBfWUo2aktLWEtiRUhlV0pEckNzUUNzcGRMMEdnaTlCbUVwam0yUThSYWtuSzRzZ21QMHl3WU9BQUVJbEtsN25VVkJVQnFDSVNkT1dtbEhSMzdiM0JJVjZrazdOZHhiOWdKajVZM1E1ZnROdFE1V291X2FYanFFOHdGcWFZb19PNDNwREJmUUJfeFdIRHlxV05NVm1GcWFla0E?oc=5",
     "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
-    "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html"
+    "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
+    "https://www.20minutos.es/nacional/armengol-critica-que-alvarez-toledo-asigne-labores-todos-ve-un-error-quitar-derechos-lingueisticos-congreso_7077250_0.html",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa1ByNjAtTVZTQWVVbHV0ajlQOXE0UTNsOGthRzBsZVI2U3NscWE3NTdkc19NSWVDTFA0T0ZPV25IUTFHZnFkZlBzak9ncWNTLVZnQVN6aTZhZG9WR2YxeXlwOEJYT3pKOEI3bXpJVDVVTUozRUdkM1BDWVNTMWVhRWkwOFNvalI1RGltMVZtLUNPNkNwdWhaUlhoZkx2UE9JbVFuaHl5SDI5X1dPRC1Ea28wUE5CVjJRTFhJTFJHdWZYUkMtaDlIR0hycnc?oc=5",
+    "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Álvarez de Toledo anuncia una ambiciosa reforma del Reglamento en su estreno como presidenta y marca ya el cambio: \"Este Congreso tiene que ser contrapeso\"",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html",
-     "vremya": "2026-12-23T13:11Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Álvarez de Toledo anuncia una reforma ambicionsa del reglamento en su estreno como tercera autoridad de Estado: \"Esta tiene que ser la legislatura de la regeneración y el Congreso debe ser su centro y su símbolo\"",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html",
-     "vremya": "2026-12-23T13:11Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Álvarez de Toledo promete \"regenerar\" el Congreso y presidir con \"independencia\" y con el español como \"lengua común\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
-     "vremya": "2026-12-23T13:13Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Álvarez de Toledo busca regenerar el Congreso ejerciendo con \"independencia\" y con el español como \"lengua común\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
-     "vremya": "2026-12-23T13:13Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Álvarez de Toledo promete una \"ambiciosa\" reforma del reglamento del Congreso y el uso del español como \"lengua común\" - RTVE.es",
@@ -128,21 +103,24 @@
    ]
   },
   {
-   "tema": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
-   "izdaniy": 3,
+   "tema": "Felipe VI cita a los partidos el 28 y 29 de diciembre para sondear los apoyos a Feijóo para su investidura",
+   "izdaniy": 4,
    "izdaniya": [
     "20minutos",
     "EFE",
+    "El Mundo",
     "Europa Press"
    ],
    "pervoe": "2026-12-23T13:40Z",
-   "poslednee": "2026-12-23T14:59Z",
+   "poslednee": "2026-12-23T19:21Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-vox-nombra-portavoz-congreso-carlos-hernandez-quero-mantiene-figaredo-numero-dos-20261223144047.html",
     "https://www.20minutos.es/nacional/vox-nombra-carlos-hernandez-quero-como-portavoz-congreso-sustitucion-pepa-millan_7077243_0.html",
     "https://www.europapress.es/nacional/noticia-feijoo-mantiene-ester-munoz-portavoz-congreso-habra-cambio-senado-entrar-alicia-garcia-mesa-20261223151733.html",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tVUlaWGRGelphYmNCaksxeEoyT1RFNHJ3VGFRUER1NVVicDBkTWZicW1LajFnd2RDYk9ZeXBsbFBIT1RxVHFSd0U0eGpSci1wamtTRXRTODBqNXFSdHlLbXZlU0ZLMjdRUWxPaHd2OA?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5"
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5",
+    "https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html",
+    "https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html"
    ],
    "zametki": [
     {
@@ -174,6 +152,60 @@
      "zagolovok": "La Mesa del Congreso, primer ensayo del futuro acuerdo de investidura entre PP y Vox - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mU2Y2Q0J4S0NqaGdVWXVZT2QyanVtQ0NBMWdZYUp2UlZXQjFKZHR4WDZnTjFpSlZvU3MyMTVfRG9yWnI0Z3NJYXhBbERmQVBzc3ZzLUR5aWFOWW9ra2RCU0xGRDhnamJUa3pQNWpubmU2T0RFUlBtVw?oc=5",
      "vremya": "2026-12-23T14:59Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Felipe VI convoca su undécima ronda de consultas el 28 y 29 de diciembre para la investidura de Feijóo: iguala en 12 años la marca de Juan Carlos I en 38",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html",
+     "vremya": "2026-12-23T19:07Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Felipe VI cita a los partidos el 28 y 29 de diciembre para sondear los apoyos a Feijóo para su investidura",
+     "ssylka": "https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html",
+     "vremya": "2026-12-23T19:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "El economista independiente Dejan Soskic recibe el encargo de formar Gobierno en Serbia - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-23T14:23Z",
+   "poslednee": "2026-12-23T19:07Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaU1Oa2tTajhZay0tOE9tdkd6MWU3bHdaZnFDNUdXQmd6Sk1kUzJ2UDBjSVNkV3RQNXV4QkxVckMxek1DbmlIa2VMWGhNcFlvcDVDYi1wVmFiSHQzRWp4MHZVbzNIcm1jaEljag?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUktQOGNXdHVpMmhlR09paWNXQl84eWVlSDV1eGxPYk44a3N1LWQ5UlFvQ0s2OURYRDc2UGl1RGhIS21FdnQzUzQxWGZ2MThEUGlEcnFmMS1PMXdEb2lNb0x0a3BwUndpRFBDcGI4c2x0aHJhbTkyVHZmYi1KZnNoZXhEUWhmanFCaUxESXl1Y3JYVHgt?oc=5",
+    "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOazFvZHlpMHlLbWxtT1haVGJVemMtUE1QNE5GOFR0d2Nod2lYYVNld1B1MDBVYXFGWWFyeVVEZi12S2hjWWlNRWxHazhmbi1UZTNsRlhvS1BmdFdfbXBUZTRfd1RWTjg2cXdtWUpheU16MlEtRk9SYmlENEEwbENzZ1ZsV0J3NVU?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Feijóo prevé que su investidura como presidente del Gobierno sea la semana del 11 de enero - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaU1Oa2tTajhZay0tOE9tdkd6MWU3bHdaZnFDNUdXQmd6Sk1kUzJ2UDBjSVNkV3RQNXV4QkxVckMxek1DbmlIa2VMWGhNcFlvcDVDYi1wVmFiSHQzRWp4MHZVbzNIcm1jaEljag?oc=5",
+     "vremya": "2026-12-23T14:23Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Lanzan una operación contra 15 sospechosos de planear atentados en la investidura de Lula - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUktQOGNXdHVpMmhlR09paWNXQl84eWVlSDV1eGxPYk44a3N1LWQ5UlFvQ0s2OURYRDc2UGl1RGhIS21FdnQzUzQxWGZ2MThEUGlEcnFmMS1PMXdEb2lNb0x0a3BwUndpRFBDcGI4c2x0aHJhbTkyVHZmYi1KZnNoZXhEUWhmanFCaUxESXl1Y3JYVHgt?oc=5",
+     "vremya": "2026-12-23T14:23Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
+     "vremya": "2026-12-23T16:27Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El economista independiente Dejan Soskic recibe el encargo de formar Gobierno en Serbia - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOazFvZHlpMHlLbWxtT1haVGJVemMtUE1QNE5GOFR0d2Nod2lYYVNld1B1MDBVYXFGWWFyeVVEZi12S2hjWWlNRWxHazhmbi1UZTNsRlhvS1BmdFdfbXBUZTRfd1RWTjg2cXdtWUpheU16MlEtRk9SYmlENEEwbENzZ1ZsV0J3NVU?oc=5",
+     "vremya": "2026-12-23T19:07Z"
     }
    ]
   },
@@ -216,41 +248,6 @@
      "zagolovok": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
      "ssylka": "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html",
      "vremya": "2026-12-23T18:16Z"
-    }
-   ]
-  },
-  {
-   "tema": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-23T14:23Z",
-   "poslednee": "2026-12-23T16:27Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaU1Oa2tTajhZay0tOE9tdkd6MWU3bHdaZnFDNUdXQmd6Sk1kUzJ2UDBjSVNkV3RQNXV4QkxVckMxek1DbmlIa2VMWGhNcFlvcDVDYi1wVmFiSHQzRWp4MHZVbzNIcm1jaEljag?oc=5",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUktQOGNXdHVpMmhlR09paWNXQl84eWVlSDV1eGxPYk44a3N1LWQ5UlFvQ0s2OURYRDc2UGl1RGhIS21FdnQzUzQxWGZ2MThEUGlEcnFmMS1PMXdEb2lNb0x0a3BwUndpRFBDcGI4c2x0aHJhbTkyVHZmYi1KZnNoZXhEUWhmanFCaUxESXl1Y3JYVHgt?oc=5",
-    "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Feijóo prevé que su investidura como presidente del Gobierno sea la semana del 11 de enero - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaU1Oa2tTajhZay0tOE9tdkd6MWU3bHdaZnFDNUdXQmd6Sk1kUzJ2UDBjSVNkV3RQNXV4QkxVckMxek1DbmlIa2VMWGhNcFlvcDVDYi1wVmFiSHQzRWp4MHZVbzNIcm1jaEljag?oc=5",
-     "vremya": "2026-12-23T14:23Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Lanzan una operación contra 15 sospechosos de planear atentados en la investidura de Lula - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUktQOGNXdHVpMmhlR09paWNXQl84eWVlSDV1eGxPYk44a3N1LWQ5UlFvQ0s2OURYRDc2UGl1RGhIS21FdnQzUzQxWGZ2MThEUGlEcnFmMS1PMXdEb2lNb0x0a3BwUndpRFBDcGI4c2x0aHJhbTkyVHZmYi1KZnNoZXhEUWhmanFCaUxESXl1Y3JYVHgt?oc=5",
-     "vremya": "2026-12-23T14:23Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
-     "vremya": "2026-12-23T16:27Z"
     }
    ]
   },
@@ -308,19 +305,12 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-23T13:24Z",
+   "pervoe": "2026-12-23T17:37Z",
    "poslednee": "2026-12-23T17:37Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb3BsRE91TzlmR1BUeTZyekgzQ0s5Y3VmU0p5S2tiby1LMVVMM0h6TW80VlYyVUgwSkFKeDd0dE5nSHhUekQ4V0MyYzgxVjVnUzhCc2pUYnEybEZOVWNsSWh1QkdjQnZBRlBjQTd1QTdYQW5Ubi1OaTRYcXd4c2FlcTJ5aGpaTGpWcjAyX204ckdfMUpoX3FKRWtVR292WTF5bXJnUEs1M2YxSVE?oc=5",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa0hrZXlUYVZVSVZSaHVoUUExSnpHNVp1ZzI0SUpyQXZPVXhrNHVvQk1heGd5MS1SbVVWeEJ0SFBWREdmeUxJZXl3aS1EdHRMVWxObXVSWTV2WWlEeGtFNWl0M2laa0s5UExSZXNJUDFLbVMyakVNa0VoVFdwY19tbUNaeDFHTHJIUFdzZHhVRUhYUjdRb2h0Ynl0ZHppOW1zbmhQVmIxdFF5d3k0LWpUZlRhaTMtWGJGZ3VTWWpCZ2g4eUk?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Guardiola dice que no hay propuesta para incluir la prioridad nacional en vivienda - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb3BsRE91TzlmR1BUeTZyekgzQ0s5Y3VmU0p5S2tiby1LMVVMM0h6TW80VlYyVUgwSkFKeDd0dE5nSHhUekQ4V0MyYzgxVjVnUzhCc2pUYnEybEZOVWNsSWh1QkdjQnZBRlBjQTd1QTdYQW5Ubi1OaTRYcXd4c2FlcTJ5aGpaTGpWcjAyX204ckdfMUpoX3FKRWtVR292WTF5bXJnUEs1M2YxSVE?oc=5",
-     "vremya": "2026-12-23T13:24Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Chivite afronta 2027 con buenas perspectivas y sitúa la vivienda como principal prioridad - EFE - Agencia de noticias",
@@ -647,26 +637,6 @@
      "zagolovok": "La nueva legislatura echa a andar con las Cortes en manos de PP y Vox y la investidura de Feijóo en el horizonte - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZUVuXzFqS0lublhGMjBhaUlGVVNiX09qMDJCbENNSUVrMnFrWDU4ZVFVcHN1TEN6NUZZZkY0RG9HOTUzalZmNXdKelBfMGM1cVBWdEc5Q0N0OUlrRmxrSk9PYTRjNzg5Y0RBNDl5SC1FT2lYOWt3THJXY00tVkxHYUp0WjA0eFpDTXc4OVYzU0Y?oc=5",
      "vremya": "2026-12-23T13:27Z"
-    }
-   ]
-  },
-  {
-   "tema": "El patriarca latino de Jerusalén aplaude el “cambio de lenguaje” del nuevo Gobierno israelí, pero espera “cambios sobre el terreno”",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-23T13:10Z",
-   "poslednee": "2026-12-23T13:10Z",
-   "ssylki": [
-    "https://elpais.com/internacional/2026-12-23/el-patriarca-latino-de-jerusalen-aplaude-el-cambio-de-lenguaje-del-nuevo-gobierno-israeli-pero-espera-cambios-sobre-el-terreno.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El patriarca latino de Jerusalén aplaude el “cambio de lenguaje” del nuevo Gobierno israelí, pero espera “cambios sobre el terreno”",
-     "ssylka": "https://elpais.com/internacional/2026-12-23/el-patriarca-latino-de-jerusalen-aplaude-el-cambio-de-lenguaje-del-nuevo-gobierno-israeli-pero-espera-cambios-sobre-el-terreno.html",
-     "vremya": "2026-12-23T13:10Z"
     }
    ]
   }
