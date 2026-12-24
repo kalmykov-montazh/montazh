@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-24T12:57Z",
+ "obnovleno": "2026-12-24T13:17Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 8 свежих",
-  "RTVE: 1 подходящих из 40 свежих",
-  "El País: 3 подходящих из 6 свежих",
-  "El Mundo: 3 подходящих из 6 свежих",
-  "20minutos: 3 подходящих из 13 свежих",
-  "Europa Press: 2 подходящих из 6 свежих",
-  "Expansión: 1 подходящих из 1 свежих"
+  "EFE: 1 подходящих из 12 свежих",
+  "RTVE: 1 подходящих из 44 свежих",
+  "El País: 2 подходящих из 5 свежих",
+  "El Mundo: 1 подходящих из 6 свежих",
+  "20minutos: 3 подходящих из 22 свежих",
+  "Europa Press: 2 подходящих из 5 свежих",
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
@@ -86,6 +86,42 @@
    ]
   },
   {
+   "tema": "Las víctimas de la dana bajan de 234 a 233 al estimar la Audiencia de Valencia un recurso de Argüeso",
+   "izdaniy": 3,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-24T10:39Z",
+   "poslednee": "2026-12-24T12:00Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYW5OM3o3NUlkRXhFQWF0TllzSjhIU2ZvYndGWjFvblBxeXJJY2NjUEd6NTJmeWNxVFBLamI0Yi0xTTNGQmxBZGFodkpNRUEtUnZick16aHpWb1ZmZk92V3hEMk9NdEItT01BZkN6T18yek83R044ZXZ0R193LVMtcjhfMHFpZGJVUlZNVU15QjlIbWgyZFVQRUI5YzAxMEFkLVE?oc=5",
+    "https://www.20minutos.es/comunidad-valenciana/valencia/audiencia-valencia-excluye-una-mujer-lista-victimas-mortales-dana-reduce-cifra-233_7077533_0.html",
+    "https://www.europapress.es/comunitat-valenciana/noticia-victimas-dana-bajan-234-233-estimar-audiencia-valencia-recurso-argueso-20261224130021.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Las víctimas de la dana bajan a 233 tras estimar un recurso la Audiencia de Valencia - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYW5OM3o3NUlkRXhFQWF0TllzSjhIU2ZvYndGWjFvblBxeXJJY2NjUEd6NTJmeWNxVFBLamI0Yi0xTTNGQmxBZGFodkpNRUEtUnZick16aHpWb1ZmZk92V3hEMk9NdEItT01BZkN6T18yek83R044ZXZ0R193LVMtcjhfMHFpZGJVUlZNVU15QjlIbWgyZFVQRUI5YzAxMEFkLVE?oc=5",
+     "vremya": "2026-12-24T10:39Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "La Audiencia de Valencia excluye a una mujer de la lista de víctimas mortales de la DANA y reduce la cifra",
+     "ssylka": "https://www.20minutos.es/comunidad-valenciana/valencia/audiencia-valencia-excluye-una-mujer-lista-victimas-mortales-dana-reduce-cifra-233_7077533_0.html",
+     "vremya": "2026-12-24T11:34Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Las víctimas de la dana bajan de 234 a 233 al estimar la Audiencia de Valencia un recurso de Argüeso",
+     "ssylka": "https://www.europapress.es/comunitat-valenciana/noticia-victimas-dana-bajan-234-233-estimar-audiencia-valencia-recurso-argueso-20261224130021.html",
+     "vremya": "2026-12-24T12:00Z"
+    }
+   ]
+  },
+  {
    "tema": "La DGT amplía los plazos para pagar multas y hacer gestiones tras sufrir un ciberataque",
    "izdaniy": 3,
    "izdaniya": [
@@ -132,34 +168,6 @@
      "zagolovok": "La DGT amplía los plazos para pagar multas y hacer gestiones tras sufrir un ciberataque",
      "ssylka": "https://elpais.com/espana/2026-12-24/la-dgt-amplia-los-plazos-para-pagar-multas-y-hacer-gestiones-tras-sufrir-un-ciberataque.html",
      "vremya": "2026-12-24T11:27Z"
-    }
-   ]
-  },
-  {
-   "tema": "Las víctimas de la dana bajan de 234 a 233 al estimar la Audiencia de Valencia un recurso de Argüeso",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-24T10:39Z",
-   "poslednee": "2026-12-24T12:00Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYW5OM3o3NUlkRXhFQWF0TllzSjhIU2ZvYndGWjFvblBxeXJJY2NjUEd6NTJmeWNxVFBLamI0Yi0xTTNGQmxBZGFodkpNRUEtUnZick16aHpWb1ZmZk92V3hEMk9NdEItT01BZkN6T18yek83R044ZXZ0R193LVMtcjhfMHFpZGJVUlZNVU15QjlIbWgyZFVQRUI5YzAxMEFkLVE?oc=5",
-    "https://www.europapress.es/comunitat-valenciana/noticia-victimas-dana-bajan-234-233-estimar-audiencia-valencia-recurso-argueso-20261224130021.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Las víctimas de la dana bajan a 233 tras estimar un recurso la Audiencia de Valencia - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYW5OM3o3NUlkRXhFQWF0TllzSjhIU2ZvYndGWjFvblBxeXJJY2NjUEd6NTJmeWNxVFBLamI0Yi0xTTNGQmxBZGFodkpNRUEtUnZick16aHpWb1ZmZk92V3hEMk9NdEItT01BZkN6T18yek83R044ZXZ0R193LVMtcjhfMHFpZGJVUlZNVU15QjlIbWgyZFVQRUI5YzAxMEFkLVE?oc=5",
-     "vremya": "2026-12-24T10:39Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Las víctimas de la dana bajan de 234 a 233 al estimar la Audiencia de Valencia un recurso de Argüeso",
-     "ssylka": "https://www.europapress.es/comunitat-valenciana/noticia-victimas-dana-bajan-234-233-estimar-audiencia-valencia-recurso-argueso-20261224130021.html",
-     "vremya": "2026-12-24T12:00Z"
     }
    ]
   },
@@ -232,6 +240,26 @@
    ]
   },
   {
+   "tema": "Pepa Millán y Carlos Quero: Vox apuesta por perfiles jóvenes en el Congreso - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-24T12:40Z",
+   "poslednee": "2026-12-24T12:40Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ3Y5YVRSQnJWV0tEVHhfeDZxM2ZENHpiMGxUUmxlZnFSWTc0a3pLMUwzMkU1c0RLYkY0SUpBV3lEUzVkV1hwWGd3SHA4Q1lyMkI1WTIzRkExbEZwYWRoWE1pSUlPdDJYTHlBYW5aTUttRGxSdi1mbURkT3FMRmI3ajVGWFByWnRoTHVDc0ZYbUYtWUR3X1lWVHN0Yw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Pepa Millán y Carlos Quero: Vox apuesta por perfiles jóvenes en el Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ3Y5YVRSQnJWV0tEVHhfeDZxM2ZENHpiMGxUUmxlZnFSWTc0a3pLMUwzMkU1c0RLYkY0SUpBV3lEUzVkV1hwWGd3SHA4Q1lyMkI1WTIzRkExbEZwYWRoWE1pSUlPdDJYTHlBYW5aTUttRGxSdi1mbURkT3FMRmI3ajVGWFByWnRoTHVDc0ZYbUYtWUR3X1lWVHN0Yw?oc=5",
+     "vremya": "2026-12-24T12:40Z"
+    }
+   ]
+  },
+  {
    "tema": "El PSOE cuestiona la neutralidad de la nueva letrada del Congreso y recuerda que el PP la propuso para el TC",
    "izdaniy": 1,
    "izdaniya": [
@@ -248,6 +276,26 @@
      "zagolovok": "El PSOE cuestiona la neutralidad de la nueva letrada del Congreso y recuerda que el PP la propuso para el TC",
      "ssylka": "https://www.europapress.es/nacional/noticia-psoe-cuestiona-neutralidad-nueva-letrada-congreso-recuerda-pp-propuso-tc-20261224132145.html",
      "vremya": "2026-12-24T12:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Agencia del Medicamento de EEUU da luz verde a un ensayo contra el cáncer que utiliza un desinfectante pese a las alertas médicas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-24T11:45Z",
+   "poslednee": "2026-12-24T11:45Z",
+   "ssylki": [
+    "https://www.20minutos.es/internacional/agencia-medicamento-eeuu-da-luz-verde-un-ensayo-contra-cancer-que-utiliza-un-desinfectante-pese-las-alertas-medicas_7077476_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La Agencia del Medicamento de EEUU da luz verde a un ensayo contra el cáncer que utiliza un desinfectante pese a las alertas médicas",
+     "ssylka": "https://www.20minutos.es/internacional/agencia-medicamento-eeuu-da-luz-verde-un-ensayo-contra-cancer-que-utiliza-un-desinfectante-pese-las-alertas-medicas_7077476_0.html",
+     "vremya": "2026-12-24T11:45Z"
     }
    ]
   },
