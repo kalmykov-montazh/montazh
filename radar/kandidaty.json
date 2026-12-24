@@ -1,18 +1,20 @@
 {
- "obnovleno": "2026-12-24T17:00Z",
+ "obnovleno": "2026-12-24T17:20Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 9 свежих",
-  "RTVE: 1 подходящих из 58 свежих",
-  "El País: 0 подходящих из 3 свежих",
+  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "EFE: 0 подходящих из 0 свежих",
+  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "RTVE: 0 подходящих из 0 свежих",
+  "El País: 0 подходящих из 2 свежих",
   "El Mundo: 0 подходящих из 1 свежих",
-  "20minutos: 3 подходящих из 11 свежих",
+  "20minutos: 3 подходящих из 17 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "La lluvia y la nieve regresan el domingo tras una Navidad casi primaveral: una DANA podría dejar fuertes precipitaciones",
+   "tema": "La lluvia y la nieve regresan el domingo tras una Navidad casi primaveral",
    "izdaniy": 2,
    "izdaniya": [
     "20minutos",
@@ -22,6 +24,7 @@
    "poslednee": "2026-12-24T16:32Z",
    "ssylki": [
     "https://www.elmundo.es/espana/2026/12/24/6b2d2234e9cf4a3f148b4573.html",
+    "https://www.20minutos.es/nacional/lluvia-nieve-regresan-domingo-tras-una-navidad-casi-primaveral-una-dana-podria-dejar-fuertes-precipitaciones_7077643_0.html",
     "https://www.20minutos.es/nacional/lluvia-nieve-regresan-domingo-tras-una-navidad-casi-primaveral-una-dana-podria-dejar-fuertes-precipitaciones_7077643_0.html"
    ],
    "zametki": [
@@ -34,6 +37,12 @@
     {
      "izd": "20minutos",
      "zagolovok": "La lluvia y la nieve regresan el domingo tras una Navidad casi primaveral: una DANA podría dejar fuertes precipitaciones",
+     "ssylka": "https://www.20minutos.es/nacional/lluvia-nieve-regresan-domingo-tras-una-navidad-casi-primaveral-una-dana-podria-dejar-fuertes-precipitaciones_7077643_0.html",
+     "vremya": "2026-12-24T16:32Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "La lluvia y la nieve regresan el domingo tras una Navidad casi primaveral",
      "ssylka": "https://www.20minutos.es/nacional/lluvia-nieve-regresan-domingo-tras-una-navidad-casi-primaveral-una-dana-podria-dejar-fuertes-precipitaciones_7077643_0.html",
      "vremya": "2026-12-24T16:32Z"
     }
@@ -327,26 +336,6 @@
      "zagolovok": "La Agencia del Medicamento de EEUU da luz verde a un ensayo contra el cáncer que utiliza un desinfectante pese a las alertas médicas",
      "ssylka": "https://www.20minutos.es/internacional/agencia-medicamento-eeuu-da-luz-verde-un-ensayo-contra-cancer-que-utiliza-un-desinfectante-pese-las-alertas-medicas_7077476_0.html",
      "vremya": "2026-12-24T11:45Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PSOE estudiará ir al Constitucional si el PP y Vox prohíben el uso de las lenguas cooficiales en el Congreso - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-24T11:06Z",
-   "poslednee": "2026-12-24T11:06Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWhVemR5YlpsdjBHamxnQi1CbVBrSGZZbFRaT09sYUFJbnFyNHNOUXNoVjBaQWhNcUd4QWNQV2h2bnBJZFF5RmJuTzVHY2FUdmdvSG1zVE41V3p3MGlCVVVPSGo4d1ZPSF8wUXhvYUZ4N1pwUGtwbl9VdkRpZWVUVUlJLWthVm5OSFpUZW8yUkNXNEt3Y2dIaS1mNFlTbk5SVklTZTc1Ym9SNGky?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El PSOE estudiará ir al Constitucional si el PP y Vox prohíben el uso de las lenguas cooficiales en el Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWhVemR5YlpsdjBHamxnQi1CbVBrSGZZbFRaT09sYUFJbnFyNHNOUXNoVjBaQWhNcUd4QWNQV2h2bnBJZFF5RmJuTzVHY2FUdmdvSG1zVE41V3p3MGlCVVVPSGo4d1ZPSF8wUXhvYUZ4N1pwUGtwbl9VdkRpZWVUVUlJLWthVm5OSFpUZW8yUkNXNEt3Y2dIaS1mNFlTbk5SVklTZTc1Ym9SNGky?oc=5",
-     "vremya": "2026-12-24T11:06Z"
     }
    ]
   }
