@@ -23,10 +23,20 @@ for f in sorted((ROOT / 'ekonomika/vhod').glob('*.txt')):
 ns = {'re': re}
 src = (ROOT / 'tools/novosti_robot.py').read_text('utf-8')
 for fn in ast.parse(src).body:
-    if isinstance(fn, ast.FunctionDef) and fn.name in ('tizer_v_stroku', 'bez_meta', 'sekcii', 'chistka'):
+    if isinstance(fn, ast.FunctionDef) and fn.name in ('tizer_v_stroku', 'bez_meta', 'sekcii', 'chistka', 'oborvan', 's_proverkoi'):
         exec(compile(ast.Module([fn], []), 'novosti_robot', 'exec'), ns)
 if ns['bez_meta'](ns['tizer_v_stroku'](SH.format('\nВторая строка.'))).split('\n')[0] != 'Заголовок поста':
     bad.append('робот-автор: анонс в 2 строки становится заголовком')
+# 24.12.2026: оборванный ответ (нет ===КОНЕЦ===) робот просит дописать и сам не публикует
+_CEL = 'ФАЙЛ: a\n===ПОСТ===\nТекст.\n===КОНЕЦ==='; _OB = '===ПОСТ===\nПервый.\n===КОНЕЦ===\n===FB5===\nпотолок с 2 000 до'
+if ns['oborvan'](_CEL) or not ns['oborvan'](_OB) or ns['oborvan']('ПОСТОВ: 0, ПРИЧИНА: тихо'):
+    bad.append('робот-автор: оборванный ответ не распознаётся')
+_ot = [_OB, _CEL]; ns['log'] = lambda *a: None; ns['claude'] = lambda *a, **k: (_ot.pop(0), [])
+if ns['s_proverkoi']('', '', lambda o: (True, '')) != (_CEL, True):
+    bad.append('робот-автор: оборванный ответ принят как готовый')
+_ot = [_OB] * 5
+if ns['s_proverkoi']('', '', lambda o: (True, ''))[1]:
+    bad.append('робот-автор: ответ оборван 3 раза, а он всё равно публикуется')
 # 23.12.2026: «ссылка в первом комментарии» — только для Facebook, на сайт и в канал не попадает
 import novosti_build as nb  # noqa: E402
 FCP = [['Первый абзац.'], ['Такие новости про деньги коротко и каждый день — в нашем канале «Испания: экономика и цены», ссылка в первом комментарии'],

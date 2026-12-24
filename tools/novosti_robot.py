@@ -170,7 +170,7 @@ def claude(system, messages, search=True, max_tokens=8000, model=None, poiskov=6
         raise RuntimeError("нет секрета ANTHROPIC_API_KEY")
     model = model or MODEL
     if "-5-6" in model and max_tokens < 32000:
-        max_tokens += 12000  # у 5.6 размышления всегда включены и входят в лимит ответа
+        max_tokens += 24000  # 24.12.2026: было 12000, ответы экономики обрывались; у 5.6 размышления всегда включены и входят в лимит ответа
     msgs = list(messages)
     tools = [{"type": "web_search_20250305", "name": "web_search", "max_uses": poiskov}] if search else []
     for _ in range(6):  # pause_turn у долгого поиска — продолжаем
@@ -275,6 +275,13 @@ def sekcii(t):
     return bloki, keys
 
 
+def oborvan(t):
+    """24.12.2026: ответ обрезан по длине — последний блок ===…=== остался без ===КОНЕЦ===. 21.12 так вышел Euríbor («выше нояб»),
+    22.12 новость про автономов («с 2 000 до») в Facebook, на сайте и в канале"""
+    m = re.findall(r"(?m)^\s*===\s*([^=]+?)\s*===\s*$", t)
+    return bool(m) and m[-1].upper() != "КОНЕЦ"
+
+
 def chistka(t):
     t = re.sub(r"[ \t]+\n", "\n", t.strip())
     t = re.sub(r"\n{3,}", "\n\n", t)
@@ -288,6 +295,10 @@ def s_proverkoi(system, user, proverka, tries=3, model=None, poiskov=6):
     otvet, msgs = claude(system, [{"role": "user", "content": user}], model=model, poiskov=poiskov)
     for i in range(tries):
         ok, otchet = proverka(otvet)
+        if oborvan(otvet):
+            ok = False
+            otchet = ("ОТВЕТ ОБОРВАН: в конце нет строки ===КОНЕЦ===, последний блок обрезан на полуслове. Допиши его до конца, "
+                      "остальное сохрани, последней строкой поставь ===КОНЕЦ===\n" + (otchet or ""))
         if ok:
             return otvet, True
         log(f"  проверка {i + 1}: СТОП\n{otchet}")
