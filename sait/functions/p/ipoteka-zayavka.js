@@ -64,7 +64,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
     const pchat = test ? null : await env.BOT_KV.get('pchat3:ipoteka');
     const got = pchat ? await send(pchat, card) : false;
     const admin = await env.BOT_KV.get('admin');
-    if (admin) await send(admin, card + (test ? '\n(проба — Максиму не ушло)' : pchat ? (got ? '' : NE_DOSHLO) : '\n⚠️ Максим ещё не подключён к боту') + (inTab ? '' : NE_V_TABLICE));
+    if (admin) await send(admin, card + (test ? '\n(проба — Максиму не ушло)' : pchat ? (got ? '' : NE_DOSHLO) : '\nℹ️ Максиму заявка идёт письмом на почту, Telegram-бот у него не подключён') + (inTab ? '' : NE_V_TABLICE));
   })();
   if (typeof waitUntil === 'function') waitUntil(notify); else await notify;
   return json({ ok: true });
