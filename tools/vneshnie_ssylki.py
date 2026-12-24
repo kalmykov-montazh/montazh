@@ -1,20 +1,37 @@
 # -*- coding: utf-8 -*-
 """24.12.2026 (Евгений: «проверяй, чтобы всё чётко работало»): открываются ли сайты партнёров и источников.
 Собирает ссылки со всех страниц sait/, короткие /go/ открывает с ?chk=1 (наш счётчик их не считает), каждую один раз.
-Запуск — .github/workflows/vneshnie-ssylki.yml, вручную. Ничего не меняет, ключей не использует."""
+Запуск — .github/workflows/vneshnie-ssylki.yml, вручную или задачей «Сайт: все ссылки раз в месяц» (1-го числа). Ничего не меняет, ключей не использует.
+Отчёт: подписи кнопки на каждом языке → сайт, куда привела ссылка → его заголовок и язык. «ИЗМЕНИЛОСЬ» — сайт или заголовок не тот, что в robot/ssylki_partnerov.json.
+Последняя строка BAZA — новая база: её после разбора кладут в robot/ssylki_partnerov.json (python3 tools/vneshnie_ssylki.py --baza <журнал запуска>)."""
+import json, os, sys
 import collections, concurrent.futures as cf, glob, html, http.cookiejar, re, socket, urllib.request, urllib.error
 BASE = 'https://kalmykovgroup.com'
 SVOI = re.compile(r'//(www\.)?kalmykovgroup\.com(?!/go/)|//(wa\.me|api\.whatsapp)', re.I)
-U = collections.defaultdict(set)
+U = collections.defaultdict(set); POD = collections.defaultdict(lambda: collections.defaultdict(collections.Counter))
+BAZA = 'robot/ssylki_partnerov.json'
+def yaz(f):
+    m = re.match(r'(en|es|de|nl)/', f)
+    return m[1] if m else 'ua' if re.search(r'(^|/)ua(/|\.html$)|-ua\.html$', f) else 'ru'
 for f in glob.glob('sait/**/*.html', recursive=True):
     s = open(f, encoding='utf-8').read()
-    for u in re.findall(r'<a\b[^>]*?href="([^"]+)"', s):
+    for u, vnutri in re.findall(r'<a\b[^>]*?href="([^"]+)"[^>]*>(.*?)</a>', re.sub(r'<script.*?</script>', '', s, flags=re.S), re.S):
         u = html.unescape(u)
         if u.startswith('/go/'): u = BASE + u
         if '//kalmykovgroup.com/go/' in u: u = u.split('?')[0].split('#')[0] + '?chk=1'
-        if u.startswith('http') and not SVOI.search(u): U[u.split('#')[0]].add(f[5:])
+        if u.startswith('http') and not SVOI.search(u):
+            u = u.split('#')[0]; U[u].add(f[5:])
+            t = html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', vnutri))).strip()
+            if t: POD[u][yaz(f[5:])][t[:110]] += 1
+for k, x in json.load(open('reklama/uslugi.json', encoding='utf-8')).items() if os.path.exists('reklama/uslugi.json') else []:   # реклама в каналах и комментариях, даже если на сайте кнопки нет
+    if isinstance(x, dict) and x.get('status') == 'работает' and k not in ('novosti', 'ekonomika'):
+        u = f'{BASE}/go/{k}?chk=1'; U[u].add('реклама'); POD[u]['реклама'][x.get('nazvanie', '')[:110]] += 1
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36',
       'Accept': 'text/html,application/xhtml+xml,*/*;q=0.8', 'Accept-Language': 'es-ES,es;q=0.9,en;q=0.8'}
+
+LANG = {}
+PARTN = re.compile(r'kalmykovgroup\.com/go/|tp\.media|awin1|addrevenue|tradedoubler|anrdoezrs|dpbolvw|tkqlhce|jdoqocy|discovercars|amazon\.|sovrn|stripe\.com|etsy\.com')
+chist = lambda e: re.sub(r'https?://(www\.)?', '', e).split('?')[0][:90]
 
 def odna(u):
     for popytka in (1, 2):
@@ -28,6 +45,7 @@ def odna(u):
                 if not m: return u, 'ДАЛЬШЕ НЕ ВИДНО', e, re.sub(r'\s+', ' ', b)[:200]
                 r = op.open(urllib.request.Request(m[1], headers=UA), timeout=30); b = r.read(300000).decode('utf-8', 'replace'); e = r.geturl()
             t = re.search(r'<title[^>]*>(.*?)</title>', b, re.S | re.I); t = html.unescape(re.sub(r'\s+', ' ', t[1])).strip() if t else ''
+            l = re.search(r'<html[^>]*\blang=["\']?([a-zA-Z-]{2,7})', b); LANG[u] = l[1].lower() if l else ''
             if re.search(r'\b404\b|no encontrad|not found|no existe|expired|inactive', t, re.I): return u, 'СТРАНИЦЫ НЕТ', e, t
             put = lambda x: re.sub(r'https?://[^/]+/?', '', x).split('?')[0]
             if '/go/' not in u and len(put(u)) > 12 and len(put(e)) < 4: return u, 'УВЕЛИ НА ГЛАВНУЮ', e, t
@@ -39,11 +57,28 @@ def odna(u):
     return ans
 
 if __name__ == '__main__':
+    if '--baza' in sys.argv:   # после разбора: журнал запуска → база для сравнения в следующем месяце
+        t = open(sys.argv[sys.argv.index('--baza') + 1], encoding='utf-8').read(); m = re.search(r'BAZA (\{.*\})', t)
+        json.dump(json.loads(m[1]), open(BAZA, 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True); print('база записана'); sys.exit()
     with cf.ThreadPoolExecutor(16) as p: R = list(p.map(odna, sorted(U)))
     print('ссылок', len(R), dict(collections.Counter(x[1] for x in R)))
-    print('--- КОРОТКИЕ')
+    staro = json.load(open(BAZA, encoding='utf-8')) if os.path.exists(BAZA) else {}
+    novo = {}
+    print('--- ПАРТНЁРЫ И НАШИ ТОВАРЫ: что | статус | куда пришли | язык сайта | заголовок | подписи')
     for u, s, e, t in R:
-        if '/go/' in u: print(u.split('/go/')[1].split('?')[0], '|', s, '|', re.sub(r'https?://(www\.)?', '', e).split('/')[0], '|', t[:200])
-    print('--- ОСТАЛЬНЫЕ НЕ ОК')
+        if not PARTN.search(u): continue
+        k = u.split('/go/')[1].split('?')[0] if '/go/' in u else u.split('&clickref')[0][:150]
+        d = chist(e).split('/')[0]
+        novo[k] = dict(sait=d, zagolovok=t[:120], status=s)
+        b = staro.get(k); izm = ''
+        if b is None: izm = 'НОВАЯ '
+        elif b['sait'] != d and s == 'ок' and b['status'] == 'ок': izm = f"ИЗМЕНИЛОСЬ (был {b['sait']}) "
+        elif b['status'] != s: izm = f"ИЗМЕНИЛОСЬ (было {b['status']}) "
+        elif s == 'ок' and b['zagolovok'][:40] != t[:40]: izm = f"ЗАГОЛОВОК ДРУГОЙ (был «{b['zagolovok'][:60]}») "
+        pod = ' · '.join(f"{l}: {' / '.join(x for x, _ in c.most_common(2))}" for l, c in sorted(POD[u].items()))
+        print(f"{izm}{k} | {s} | {chist(e)} | {LANG.get(u, '')} | {t[:120]} | {pod[:900]}")
+    for k in sorted(set(staro) - set(novo)): print('ПРОПАЛА С САЙТА', k)
+    print('--- ИСТОЧНИКИ, КОТОРЫЕ НЕ ОТКРЫЛИСЬ')
     for u, s, e, t in R:
-        if '/go/' not in u and s != 'ок': print(s, '|', u, '|', e[:80] if e != u else '', '|', t[:60], '|', len(U[u]), sorted(U[u])[0])
+        if not PARTN.search(u) and s != 'ок': print(s, '|', u, '|', e[:80] if e != u else '', '|', t[:60], '|', len(U[u]), sorted(U[u])[0])
+    print('BAZA', json.dumps(novo, ensure_ascii=False))
