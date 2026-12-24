@@ -78,7 +78,7 @@ def page(l, a, items):
     blok = f'<div class="usl" style="background:#FFF8DB;border:1px solid #E8D29A;border-radius:16px;padding:12px 16px 14px;margin:6px 0 20px">{kn}<p style="margin:8px 0 0;font-size:12.5px;color:#667085">{u["btn_l"]}</p></div>'
     fo = f'\n\n![{podp}]({img})\n\n'; p1, _, ost = a['body'].lstrip('\n').partition('\n\n')
     more = ''.join(f'<li><a href="{url(l, x)}"><b>{esc(x["title"])}</b></a></li>' for x in items if x['slug'] != a['slug'])
-    return (head + f'<body class="v-c"><div class="wrap"><section class="art"><p class="date">{u["upd"]}: {upd}</p><h1>{esc(a["title"])}</h1>'
+    return (head + f'<body class="v-c"><div class="wrap" style="max-width:800px;margin-left:auto;margin-right:auto"><section class="art"><p class="date">{u["upd"]}: {upd}</p><h1>{esc(a["title"])}</h1>'
             + after_first_p(render(p1 + fo + ost), blok) + blok + f'<p style="font-size:14px;color:#667085">{u["by"]}</p></section>'
             f'<section class="art"><h2 style="margin-top:0">{u["more"]}</h2><ul class="alist">{more}</ul><p><a href="{alts["en"]}" lang="en">{u["en"]}</a> · <a href="/en/legal">{u["legal"]}</a></p></section></div></body></html>\n')
 
