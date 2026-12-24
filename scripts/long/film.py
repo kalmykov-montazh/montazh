@@ -40,10 +40,42 @@ def view(im,zoom,ac,out=(W,H)):    # ac 0 — разговор, 1 — лицо �
     w2=w/zoom;h2=w2*9/16;x=x0+(FX-x0)*(1-1/zoom);y=y0+(FY-y0)*(1-1/zoom)
     x=min(x,1388-w2);y=min(max(0,y),778-h2);s=out[0]/w2
     return cv2.warpAffine(im,np.float32([[s,0,-x*s],[0,s,-y*s]]),out,flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
-def karta(f,key,x,dt,dend):        # карточка въезжает, цифра бежит
-    ns=[k for k in D if isinstance(k,tuple) and k[:len(key)]==key and k[-2:-1]==('n',)];n=len(ns)
-    j=n-1 if n==1 else min(n-1,int(max(0,dt-.12)/(.55 if n>3 else .14*n)*n))
-    p=out3(dt/.26);q=ez(dend/.16);nal(f,key+('n',j),min(1,dt/.12)*q,dx=(1-p)*150,sc=1+.0*p)
+import plashki as P
+FO={('h',0,0):'stoika',('h',1,0):'nebo',('h',1,1):'ekrany',('h',2,0):'krasny',('b',0):'ekrany',('b',2):'dva',('b',3):'krasny',('b',5):'zemlya',('b',6):'klyuchi',('b',7):'bereg',('b',8):'samolet',('b',10):'stoika',('b',12):'fasad',('b',13):'monety',('b',15):'kvart',('b',17):'nebo',('b',18):'ekrany',('b',19):'tri',('b',20):'grafik'}
+PL2={}
+for key,foto in FO.items():
+    x=K.HK[key[1]][key[2]][2:] if key[0]=='h' else K.K[key[1]][3:];PL2[key]=P.Plashka(foto,x[0],x[1],x[2],red=x[4]=='r')
+def stroka(t,v,y,h):               # строка чека: подпись белым, сумма золотыми цифрами
+    r=P.tekst(np.zeros((h,640,3),np.uint8),t,38,y,36);tk=P.tokens(v,0);k=44/200;x=604-sum(P.G[q][0].shape[1]*k+3 if q!=' ' else 10 for q in tk)
+    for q in tk:
+        if q==' ':x+=10;continue
+        c,a,dn=P.G[q];w,hh=max(1,round(c.shape[1]*k)),max(1,round(c.shape[0]*k));c=cv2.resize(c,(w,hh),interpolation=cv2.INTER_AREA);yy=y+42-hh+round(dn*k);r[yy:yy+hh,round(x):round(x)+w]=c;x+=c.shape[1]+3
+    return r
+CHK=P.Plashka('nomer','','1050 €',0,h=640,maxh=122,fy=260,rowsx=[stroka('Цена поставщика','1000 €',292,640),stroka('Моя наценка','+50 €',354,640),P.tekst(np.zeros((640,640,3),np.uint8),'Вы видите на сайте',38,424,40)])
+CMP=[P.Plashka('fasad','Booking<br>берёт около 15%','150 €',0,w=560),P.Plashka('stol','Мой сайт<br>наценка 5%','50 €',0,w=560)]
+x,y,c,a=D['srr'];y1=np.flatnonzero(a.sum(1)==0)[0];y1+=np.flatnonzero(a[y1:].sum(1)>0)[0];D['srr']=(x,y+int(y1),c[y1:],a[y1:])
+TIT=np.zeros((H,W,3),np.uint8)
+for i,l in enumerate(('С номера за 1000 €','зарабатывают')):
+    wd=P.ImageDraw.Draw(P.Image.new('L',(9,9))).textlength(l,font=P.ImageFont.truetype(P.FN,54));TIT=P.tekst(TIT,l,960-wd/2,120+i*68,54,(218,235,244))
+TEN={(w,h):P.ten(w,h) for w,h in((640,560),(640,640),(560,560))}
+def post(f,pl,t,x,y,op=1.,sc=1.,dx=0,**kw):
+    if op<=.01:return
+    im=pl.draw(t,**kw);h,w=im.shape[:2];m=pl.mask;tn=TEN[w,h]
+    if sc!=1:
+        nw,nh=max(2,round(w*sc)),max(2,round(h*sc));im=cv2.resize(im,(nw,nh),interpolation=cv2.INTER_AREA if sc<1 else cv2.INTER_LINEAR);m=cv2.resize(m,(nw,nh),interpolation=cv2.INTER_AREA);tn=cv2.resize(tn,(nw+120,nh+120));x+=(w-nw)/2;y+=(h-nh)/2;w,h=nw,nh
+    x,y=round(x+dx),round(y);a=(tn*255*op).astype(np.uint8);sl((a*0)[...,None].repeat(3,2),a,f,x-60,y-34)
+    if op<1:m=cv2.convertScaleAbs(m,alpha=op)
+    sl(im,m,f,x,y)
+def sl(c,a,f,x,y):
+    h,w=a.shape;x0,y0,x1,y1=max(0,x),max(0,y),min(W,x+w),min(H,y+h)
+    if x1<=x0 or y1<=y0:return
+    c=c[y0-y:y1-y,x0-x:x1-x];a=a[y0-y:y1-y,x0-x:x1-x];r=f[y0:y1,x0:x1]
+    cv2.add(cv2.multiply(r,cv2.merge([255-a]*3),scale=1/255),cv2.multiply(c,cv2.merge([a]*3),scale=1/255),dst=r)
+def vhod(t):                       # въезд с лёгким отскоком
+    p=min(1,max(0,t/.34));q=p-1;return 1+2.4*q**3+1.4*q**2,min(1,t/.12)
+def karta(f,key,x,dt,dend,pred=None):
+    if pred and dt<.34:post(f,PL2[pred],9,1240,70)
+    p,o=vhod(dt);q=ez(dend/.16);post(f,PL2[key],dt,1240,70,op=o*q,sc=.84+.16*p,dx=(1-p)*170)
 def lenta(f,on,pos,mk,dy=0):
     nal(f,('tr',on),dy=dy)
     for x,r in mk:nal(f,'mkr' if r else 'mk',dx=x-940,dy=dy)
@@ -52,7 +84,7 @@ POS=[470,940,1420];ON=[1,3,5];RED=[0,0,1]
 def hook(i,t):
     s,_=syr(R['hk'][i],t);d=TL['seg'][i][1];f=view(kadr(s),1+.03*t/d,1)
     for j,h in enumerate(K.HK[i]):
-        if h[0]<=t<h[1]:karta(f,('h',i,j),h[2:],t-h[0],9)
+        if h[0]<=t<h[1]:karta(f,('h',i,j),h[2:],t-h[0],9,('h',i,j-1) if j else None)
     return f
 def smaz(f,k):
     k=int(k)|1
@@ -65,8 +97,7 @@ def vstup(t):
         if i<2 and t<a+d+TL['JP']:         # карточка складывается в закладку, бегунок прыгает
             p=(t-a-d)/TL['JP'];s,_=syr(R['hk'][i],d-.02);j=len(K.HK[i])-1
             f=view(kadr(s),1.03,1);f=smaz(f,90*p)
-            n=max(k[-1] for k in D if isinstance(k,tuple) and k[:3]==('h',i,j));e=ez(p/.85);cx,cy=1545,385
-            nal(f,('h',i,j,'n',n),1-ez((p-.6)/.4),dx=(POS[i]-cx)*e,dy=(930-cy)*e,sc=1-.92*e)
+            e=ez(p/.85);post(f,PL2['h',i,j],9,1240+(POS[i]-1560)*e,70+(930-350)*e,op=1-ez((p-.6)/.4),sc=1-.92*e)
             lenta(f,ON[i] if p<.5 else ON[i+1],POS[i]+(POS[i+1]-60-POS[i])*ez(p),mk+([(POS[i],RED[i])] if p>.75 else []));return f
     p=(t-TL['rw'])/TL['RW'];s=244-6*0-p*0;s,_=syr(R['hk'][2],4.3)
     f=view(kadr(s),1.03,1);f=smaz(f,64*min(1,min(p*7,(1-p)*9)+.25));f=cv2.convertScaleAbs(f,alpha=.66)
@@ -112,17 +143,18 @@ def telo(t):
             p=out3((d-.55)/.3);nal(f,'lens',ez((d-.55)/.15),sc=.7+.3*p)
         else:
             x=view(im,1.,0,(1200,675));f=cv2.resize(cv2.blur(cv2.resize(x,(240,135)),(9,9)),(W,H));f=cv2.convertScaleAbs(f,alpha=.33)
-            vstav(f,x[:650,313:843],695,335,M3);nal(f,'srr');p=out3((d-.1)/.3);nal(f,'sr1',ez((d-.1)/.15),dx=-(1-p)*200)
-            t2=K.T(138.9)-K.T(136.63);p=out3((d-t2+.3)/.3);nal(f,'sr2',ez((d-t2+.3)/.15),dx=(1-p)*200)
+            vstav(f,x[:650,313:843],695,335,M3);nal(f,'srr');f=cv2.add(f,TIT)
+            p,o=vhod(d-.1);post(f,CMP[0],d-.1,85,150,op=max(0,o),dx=-(1-p)*200) if d>.1 else 0
+            t2=K.T(138.9)-K.T(136.63)-.3;p,o=vhod(d-t2);post(f,CMP[1],d-t2,1275,150,op=o,dx=(1-p)*200) if d>t2 else 0
         if d<.2:f=cv2.addWeighted(f,ez(d/.2),view(im,zm,ac),1-ez(d/.2),0)
         elif l<.2:f=cv2.addWeighted(f,ez(l/.2),view(im,1,0),1-ez(l/.2),0)
         return f
     f=view(im,zm,ac)
     for a,b,i,k in cur:
         d,l=t-a,b-t
-        if k[0]=='k':karta(f,('b',i),k[3:],d,l if not any(abs(e[0]-b)<.02 for e in E) else 9)
+        if k[0]=='k':karta(f,('b',i),k[3:],d,l if not any(abs(e[0]-b)<.02 for e in E) else 9,next((('b',e[2]) for e in E if abs(e[1]-a)<.02 and e[3][0]=='k'),None))
         elif k[0]=='ch':
-            n=1+(t>=BODY+K.T(106.3))+(t>=BODY+K.T(111.2));p=out3(d/.28);nal(f,('ch',n),min(1,d/.12)*ez(l/.16),dy=-(1-p)*160)
+            t3=t-BODY-K.T(111.2);n=1+(t>=BODY+K.T(106.3))+(t3>=0);p,o=vhod(d);post(f,CHK,max(d,0) if t3<0 else t3,1240,60,op=o*ez(l/.16),sc=.84+.16*p,dx=(1-p)*170,nr=n,big=t3>=0)
         else:
             p=out3(d/.35);nal(f,('b',i),ez(d/.2)*ez(l/.25),dx=-(1-p)*90)
             if k[4]:
@@ -137,6 +169,6 @@ if __name__=='__main__':
         while len(L)%3:L.append(L[0]*0)
         cv2.imwrite('kadry.jpg',cv2.vconcat([cv2.hconcat(L[i:i+3]) for i in range(0,len(L),3)]),[1,88])
     else:
-        ff=subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt bgr24 -s {W}x{H} -r 30 -i - -i mixf.wav -c:v libx264 -preset veryfast -crf 19 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart proba.mp4'.split(),stdin=subprocess.PIPE)
+        ff=subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt bgr24 -s {W}x{H} -r 30 -i - -i mixf.wav -c:v libx264 -preset veryfast -crf 19 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart proba2.mp4'.split(),stdin=subprocess.PIPE)
         for n in range(int(TOT*FPS)):ff.stdin.write(fr(n/FPS).tobytes())
         ff.stdin.close();print('ок',ff.wait())
