@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-24T08:54Z",
+ "obnovleno": "2026-12-24T09:14Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 8 свежих",
-  "RTVE: 0 подходящих из 33 свежих",
-  "El País: 0 подходящих из 0 свежих",
-  "El Mundo: 1 подходящих из 3 свежих",
-  "20minutos: 0 подходящих из 8 свежих",
+  "EFE: 0 подходящих из 12 свежих",
+  "RTVE: 0 подходящих из 47 свежих",
+  "El País: 0 подходящих из 1 свежих",
+  "El Mundo: 1 подходящих из 5 свежих",
+  "20minutos: 2 подходящих из 13 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
@@ -28,6 +28,33 @@
      "zagolovok": "España vivirá una Nochebuena y Navidad soleadas, aunque con nieblas en el interior, y hasta 25ºC en el Mediterráneo",
      "ssylka": "https://www.elmundo.es/espana/2026/12/24/6b2cdceee85ece72668b456e.html",
      "vremya": "2026-12-24T08:50Z"
+    }
+   ]
+  },
+  {
+   "tema": "El PSOE estudiará acudir al Constitucional si se prohíben las lenguas en el Congreso",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-24T08:41Z",
+   "poslednee": "2026-12-24T08:41Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/psoe-estudiara-acudir-constitucional-si-se-prohiben-las-lenguas-congreso_7077456_0.html",
+    "https://www.20minutos.es/nacional/psoe-estudiara-acudir-constitucional-si-se-prohiben-las-lenguas-congreso_7077456_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El PSOE estudiará acudir al TC si se prohíben las lenguas en el Congreso: \"Las nacionalidades se tienen que ver reflejadas\"",
+     "ssylka": "https://www.20minutos.es/nacional/psoe-estudiara-acudir-constitucional-si-se-prohiben-las-lenguas-congreso_7077456_0.html",
+     "vremya": "2026-12-24T08:41Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El PSOE estudiará acudir al Constitucional si se prohíben las lenguas en el Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/psoe-estudiara-acudir-constitucional-si-se-prohiben-las-lenguas-congreso_7077456_0.html",
+     "vremya": "2026-12-24T08:41Z"
     }
    ]
   },
