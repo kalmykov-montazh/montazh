@@ -4,7 +4,7 @@
 Запуск — .github/workflows/vneshnie-ssylki.yml, вручную или задачей «Сайт: все ссылки раз в месяц» (1-го числа). Ничего не меняет, ключей не использует.
 Отчёт: подписи кнопки на каждом языке → сайт, куда привела ссылка → его заголовок и язык. «ИЗМЕНИЛОСЬ» — сайт или заголовок не тот, что в robot/ssylki_partnerov.json.
 Последняя строка BAZA — новая база: её после разбора кладут в robot/ssylki_partnerov.json (python3 tools/vneshnie_ssylki.py --baza <журнал запуска>)."""
-import json, os, sys
+import json, os, sys, time
 import collections, concurrent.futures as cf, glob, html, http.cookiejar, re, socket, urllib.request, urllib.error
 BASE = 'https://kalmykovgroup.com'
 SVOI = re.compile(r'//(www\.)?kalmykovgroup\.com(?!/go/)|//(wa\.me|api\.whatsapp)', re.I)
@@ -67,6 +67,10 @@ if __name__ == '__main__':
             if k in staro and (x['status'] in ZASHCHITA or not x['zagolovok']) and staro[k]['zagolovok']: novo[k] = staro[k]
         json.dump(novo, open(BAZA, 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True); print('база записана'); sys.exit()
     with cf.ThreadPoolExecutor(16) as p: R = list(p.map(odna, sorted(U)))
+    plohie = [x[0] for x in R if x[1] in ('ошибка', 'не ответил', '503', '429', '500')]   # госсайты и Amazon устают от потока: второй раз спокойно, по две
+    time.sleep(40)
+    with cf.ThreadPoolExecutor(2) as p: povtor = {x[0]: x for x in p.map(odna, plohie)}
+    R = [povtor.get(x[0], x) for x in R]
     print('ссылок', len(R), dict(collections.Counter(x[1] for x in R)))
     staro = json.load(open(BAZA, encoding='utf-8')) if os.path.exists(BAZA) else {}
     novo = {}

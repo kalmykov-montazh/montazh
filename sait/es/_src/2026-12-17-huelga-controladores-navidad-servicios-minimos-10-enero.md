@@ -19,7 +19,7 @@ Si tu billete sale o llega a alguno de esos aeropuertos, mira la app de la aerol
 Cuando cancelan un vuelo, la aerolínea debe ofrecerte atención, un cambio de vuelo o el reembolso según el Reglamento europeo 261. Primero pide el cambio de vuelo y después valora el reembolso. Cuándo corresponde además una indemnización lo explicamos en la guía [vuelo retrasado, indemnización de hasta 600 euros](/es/guias/vuelo-retrasado-indemnizacion-600-euros).
 
 Fuentes:
-[Sevilla Secreta, huelga de controladores en Sevilla](https://sevillasecreta.co/huelga-controladores-aeropuerto-de-sevilla-navidad-transportes-servicios-minimos)
+[Sevilla Secreta, huelga de controladores en Sevilla](https://sevillasecreta.co/huelga-controladores-aereos-aeropuerto-de-sevilla-navidad-transportes-servicios-minimos)
 [Deep Arrival, huelga en Canarias y vuelos de Navidad](https://deeparrival.com/news/spain-saerco-tower-strike-christmas-minimum-flights-january-31-2027/)
 [Travelers Today, vuelos de Navidad y huelga de torres](https://www.travelerstoday.com/articles/61593/20261203/spain-guarantees-most-christmas-flights-lanzarote-fuerteventura-seville-tower-strike-drags.htm)
 [World Today Journal, servicios mínimos del 21 de diciembre al 10 de enero](https://world-today-journal.com/spain-christmas-travel-hit-by-two-airport-strikes-and-portugal-action/)
