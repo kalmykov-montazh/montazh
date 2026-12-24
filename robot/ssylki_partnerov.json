@@ -47,7 +47,7 @@
  "amazones": {
   "sait": "amazon.es",
   "status": "ок",
-  "zagolovok": ""
+  "zagolovok": "Amazon.es"
  },
  "amazonofertas": {
   "sait": "amazon.es",
@@ -62,7 +62,7 @@
  "anker": {
   "sait": "amazon.es",
   "status": "ок",
-  "zagolovok": ""
+  "zagolovok": "Amazon.es"
  },
  "arendagaid": {
   "sait": "t.me",
@@ -206,8 +206,8 @@
  },
  "getrentacar": {
   "sait": "getrentacar.com",
-  "status": "403",
-  "zagolovok": ""
+  "status": "ок",
+  "zagolovok": "Alquiler de coches en todo el mundo | GetRentacar.com"
  },
  "gocity": {
   "sait": "clk.tradedoubler.com",
@@ -566,112 +566,112 @@
  },
  "https://www.amazon.es/s?k=acumuladores+de+frio&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=botiquin+primeros+auxilios&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=cargador+solar+portatil&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=cortinas+opacas+blackout&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=deshumidificador&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=detector+humo&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=estacion+de+energia+portatil&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
   "status": "ок",
-  "zagolovok": ""
+  "zagolovok": "Amazon.es : estacion de energia portatil"
  },
  "https://www.amazon.es/s?k=hornillo+gas+camping&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
   "status": "ок",
-  "zagolovok": ""
+  "zagolovok": "Amazon.es : hornillo gas camping"
  },
  "https://www.amazon.es/s?k=juegos+de+mesa+familia&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=juguetes+construccion+ni%C3%B1os&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=lampara+camping+led+recargable&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=libros+infantiles+en+espa%C3%B1ol&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=linterna+frontal+led+recargable&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=orejeras+antiruido+ninos&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=pilas+alcalinas+aa+aaa&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=powerbank+20000mah&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=radiador+aceite+bajo+consumo&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=radio+dinamo+solar+emergencia&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=regalos+tecnologia&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=regleta+enchufes+proteccion&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
   "status": "ок",
-  "zagolovok": ""
+  "zagolovok": "Amazon.es : regleta enchufes proteccion"
  },
  "https://www.amazon.es/s?k=tapones+oidos+ruido&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=taza+termica&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/shop/kalmykov.rieltor.valencia": {
@@ -1206,8 +1206,8 @@
  },
  "tp/getrentacar/Dqsx6PVW": {
   "sait": "getrentacar.com",
-  "status": "403",
-  "zagolovok": ""
+  "status": "ок",
+  "zagolovok": "Alquiler de coches en todo el mundo | GetRentacar.com"
  },
  "tp/getyourguide/Aois9paS": {
   "sait": "getyourguide.es",
@@ -1236,13 +1236,13 @@
  },
  "tp/kiwitaxi/11m18X2U": {
   "sait": "kiwitaxi.com",
-  "status": "429",
-  "zagolovok": ""
+  "status": "ок",
+  "zagolovok": "Book Airport Transfers in Advance at Affordable Prices | Kiwitaxi"
  },
  "tp/kiwitaxi/4SiOYekY": {
   "sait": "kiwitaxi.com",
-  "status": "429",
-  "zagolovok": ""
+  "status": "ок",
+  "zagolovok": "Book Airport Transfers in Advance at Affordable Prices | Kiwitaxi"
  },
  "tp/kiwitaxi/BZ25O3ly": {
   "sait": "kiwitaxi.tpk.ro",
@@ -1251,8 +1251,8 @@
  },
  "tp/kiwitaxi/MxN3zjHJ": {
   "sait": "kiwitaxi.com",
-  "status": "429",
-  "zagolovok": ""
+  "status": "ок",
+  "zagolovok": "Book Airport Transfers in Advance at Affordable Prices | Kiwitaxi"
  },
  "tp/klook/ft6zyxhP": {
   "sait": "klook.com",
@@ -1386,8 +1386,8 @@
  },
  "transfer": {
   "sait": "kiwitaxi.com",
-  "status": "429",
-  "zagolovok": ""
+  "status": "ок",
+  "zagolovok": "Book Airport Transfers in Advance at Affordable Prices | Kiwitaxi"
  },
  "tui": {
   "sait": "tuimusement.com",
@@ -1406,7 +1406,7 @@
  },
  "v16": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "valenciagaid": {

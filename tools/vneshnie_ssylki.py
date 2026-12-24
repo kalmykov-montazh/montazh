@@ -32,6 +32,7 @@ UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
       'Accept': 'text/html,application/xhtml+xml,*/*;q=0.8', 'Accept-Language': 'es-ES,es;q=0.9,en;q=0.8'}
 
 LANG = {}
+ZASHCHITA = {'401', '403', '429', '503', 'не ответил'}
 PARTN = re.compile(r'kalmykovgroup\.com/go/|tp\.media|awin1|addrevenue|tradedoubler|anrdoezrs|dpbolvw|tkqlhce|jdoqocy|discovercars|amazon\.|sovrn|stripe\.com|etsy\.com')
 chist = lambda e: re.sub(r'https?://(www\.)?', '', e).split('?')[0][:90]
 
@@ -61,7 +62,10 @@ def odna(u):
 if __name__ == '__main__':
     if '--baza' in sys.argv:   # после разбора: журнал запуска → база для сравнения в следующем месяце
         t = open(sys.argv[sys.argv.index('--baza') + 1], encoding='utf-8').read(); m = re.search(r'BAZA (\{.*\})', t)
-        json.dump(json.loads(m[1]), open(BAZA, 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True); print('база записана'); sys.exit()
+        novo, staro = json.loads(m[1]), json.load(open(BAZA, encoding='utf-8')) if os.path.exists(BAZA) else {}
+        for k, x in novo.items():   # закрылся от робота или без заголовка — помним прошлый хороший ответ
+            if k in staro and (x['status'] in ZASHCHITA or not x['zagolovok']) and staro[k]['zagolovok']: novo[k] = staro[k]
+        json.dump(novo, open(BAZA, 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True); print('база записана'); sys.exit()
     with cf.ThreadPoolExecutor(16) as p: R = list(p.map(odna, sorted(U)))
     print('ссылок', len(R), dict(collections.Counter(x[1] for x in R)))
     staro = json.load(open(BAZA, encoding='utf-8')) if os.path.exists(BAZA) else {}
@@ -75,8 +79,9 @@ if __name__ == '__main__':
         b = staro.get(k); izm = ''
         if b is None: izm = 'НОВАЯ '
         elif b['sait'] != d and s == 'ок' and b['status'] == 'ок': izm = f"ИЗМЕНИЛОСЬ (был {b['sait']}) "
+        elif s in ZASHCHITA or (b['status'] in ZASHCHITA and s == 'ок'): izm = ''   # сайт сегодня закрылся от робота, это не поломка
         elif b['status'] != s: izm = f"ИЗМЕНИЛОСЬ (было {b['status']}) "
-        elif s == 'ок' and b['zagolovok'][:40] != t[:40]: izm = f"ЗАГОЛОВОК ДРУГОЙ (был «{b['zagolovok'][:60]}») "
+        elif s == 'ок' and t and b['zagolovok'] and b['zagolovok'][:40] != t[:40]: izm = f"ЗАГОЛОВОК ДРУГОЙ (был «{b['zagolovok'][:60]}») "
         pod = ' · '.join(f"{l}: {' / '.join(x for x, _ in c.most_common(2))}" for l, c in sorted(POD[u].items()))
         print(f"{izm}{k} | {s} | {chist(e)} | {LANG.get(u, '')} | {t[:120]} | {pod[:900]}")
     for k in sorted(set(staro) - set(novo)): print('ПРОПАЛА С САЙТА', k)
