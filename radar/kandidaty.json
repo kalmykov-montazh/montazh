@@ -1,26 +1,28 @@
 {
- "obnovleno": "2026-12-24T20:22Z",
+ "obnovleno": "2026-12-24T20:42Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 8 свежих",
-  "RTVE: 1 подходящих из 44 свежих",
-  "El País: 0 подходящих из 5 свежих",
-  "El Mundo: 3 подходящих из 18 свежих",
-  "20minutos: 1 подходящих из 11 свежих",
-  "Europa Press: 0 подходящих из 0 свежих",
+  "EFE: 2 подходящих из 10 свежих",
+  "RTVE: 0 подходящих из 64 свежих",
+  "El País: 0 подходящих из 9 свежих",
+  "El Mundo: 3 подходящих из 17 свежих",
+  "20minutos: 2 подходящих из 12 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "El Rey alerta de la pérdida de poder adquisitivo y la crisis de vivienda",
-   "izdaniy": 1,
+   "tema": "Felipe VI alerta de la pérdida de poder adquisitivo y la crisis de vivienda - EFE - Agencia de noticias",
+   "izdaniy": 2,
    "izdaniya": [
+    "EFE",
     "Expansión"
    ],
    "pervoe": "2026-12-24T20:11Z",
-   "poslednee": "2026-12-24T20:11Z",
+   "poslednee": "2026-12-24T20:38Z",
    "ssylki": [
-    "https://www.expansion.com/economia/2026/12/24/rey-alerta-perdida-adquisitivo-crisis-vivienda.html"
+    "https://www.expansion.com/economia/2026/12/24/rey-alerta-perdida-adquisitivo-crisis-vivienda.html",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY3ZQSUk2d0pUQUgtZFZncXg3VlVaamVUNE9PQlNtZ3dWQVlmdFdCTkZaSXEyeFdibnM3dFU4d1lNYy02aUs4UW9JU1FLLXRfSkJnajJjaklqTzRvbTl0dVVUOVJvX3VUNU5uazdlcGpaQS1VMEllQVI5LVBLVlk1UVBXZ0M1WEZLSTVsTzVpSGZmdDVwbHNHNw?oc=5"
    ],
    "zametki": [
     {
@@ -28,6 +30,32 @@
      "zagolovok": "El Rey alerta de la pérdida de poder adquisitivo y la crisis de vivienda",
      "ssylka": "https://www.expansion.com/economia/2026/12/24/rey-alerta-perdida-adquisitivo-crisis-vivienda.html",
      "vremya": "2026-12-24T20:11Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Felipe VI alerta de la pérdida de poder adquisitivo y la crisis de vivienda - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY3ZQSUk2d0pUQUgtZFZncXg3VlVaamVUNE9PQlNtZ3dWQVlmdFdCTkZaSXEyeFdibnM3dFU4d1lNYy02aUs4UW9JU1FLLXRfSkJnajJjaklqTzRvbTl0dVVUOVJvX3VUNU5uazdlcGpaQS1VMEllQVI5LVBLVlk1UVBXZ0M1WEZLSTVsTzVpSGZmdDVwbHNHNw?oc=5",
+     "vremya": "2026-12-24T20:38Z"
+    }
+   ]
+  },
+  {
+   "tema": "El recuerdo de Adamuz y Urda, la crisis de la vivienda y la llamada a la concordia: lee íntegro el texto",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-24T20:10Z",
+   "poslednee": "2026-12-24T20:10Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/recuerdo-adamuz-urda-crisis-vivienda-una-llamada-concordia-lee-integro-discurso-navidad-felipe-vi_7077596_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El recuerdo de Adamuz y Urda, la crisis de la vivienda y la llamada a la concordia: lee íntegro el texto",
+     "ssylka": "https://www.20minutos.es/nacional/recuerdo-adamuz-urda-crisis-vivienda-una-llamada-concordia-lee-integro-discurso-navidad-felipe-vi_7077596_0.html",
+     "vremya": "2026-12-24T20:10Z"
     }
    ]
   },
