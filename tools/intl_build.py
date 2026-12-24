@@ -535,9 +535,9 @@ PROMO_TX = {
                        buy=('🏠 Home Buying Guide and Calculator Spain 2027', '21-page guide and a Google Sheets calculator: transfer tax in all 17 regions, costs, mortgage and the cash you need year by year', '€24.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4636577037'),
                        hunt=('🔑 Apartment Hunting Spreadsheet Spain 2027', 'Compare up to 30 flats by score, move-in cash, viewing questions and tenant documents. Google Sheets', '€5.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4636578381'),
                        ll=('📊 Landlord Spreadsheet Spain 2027', 'Rent by month, costs, depreciation, Modelo 210 by quarter, 15-day repairs and the 2027 rules. Google Sheets for up to 5 flats', '€9.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4637305474'),
-                       vl=('🌴 Valencia in 3 Days Travel Guide', 'Hour by hour route, what to eat, getting around, Fallas 2027, budget and a trip planner. Printable PDF', '€6.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4637308284'),
-                       sp=('🗣 Spanish Cheat Sheet for Living in Spain', '100 phrases for the doctor, the bank, renting, school and the immigration office, with easy pronunciation. Printable PDF', '€6.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4637307875'),
-                       mov=('🧳 Moving to Spain Checklist and Planner 2027', 'From 3 months before to year one: visa route, NIE, TIE, padrón, flat viewings, budget and renewal calendar. Printable 16-page PDF', '€7.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4635940385'),
+                       vl=('🌴 Valencia in 3 Days Travel Guide', 'Hour by hour route, what to eat, getting around, Fallas 2027, budget and a trip planner. Printable PDF', '€6.90 · Buy', 'https://buy.stripe.com/5kQbIUc5yfaJb7IaOC1wY0m?utm_source=site&utm_medium=art_en', 'https://kalmykovgroup.etsy.com/listing/4637308284'),
+                       sp=('🗣 Spanish Cheat Sheet for Living in Spain', '100 phrases for the doctor, the bank, renting, school and the immigration office, with easy pronunciation. Printable PDF', '€6.90 · Buy', 'https://buy.stripe.com/fZu5kw2uY3s18ZA1e21wY0l?utm_source=site&utm_medium=art_en', 'https://kalmykovgroup.etsy.com/listing/4637307875'),
+                       mov=('🧳 Moving to Spain Checklist and Planner 2027', 'From 3 months before to year one: visa route, NIE, TIE, padrón, flat viewings, budget and renewal calendar. Printable 16-page PDF', '€7.90 · Buy', 'https://buy.stripe.com/4gM8wI6Le4w51x86ym1wY0k?utm_source=site&utm_medium=art_en', 'https://kalmykovgroup.etsy.com/listing/4635940385'),
                        uk=('🇬🇧🇺🇸 Moving to Spain from the UK or USA 2027', 'Visa routes, documents from home, tax, pensions, healthcare and driving, step by step. Printable 16-page PDF', '€9.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4636346688')),
              gl=dict(
                        nac=('🇪🇸 PDF guide «Spanish citizenship in 2 years» (in Spanish)', 'For Latin Americans: who qualifies, CCSE and DELE, documents by country, fee, online application and real timelines', '€19 · Buy', 'https://buy.stripe.com/aFa9AMfhK1jTejUbSG1wY0d?utm_source=site&utm_medium=art_en', 'https://kalmykovgroup.etsy.com/listing/4637494397'),
@@ -557,6 +557,8 @@ def promo_box(lang, a):
                 f'<b style="display:block;font-size:16px;margin-bottom:4px">{x[0]}</b><span style="display:block;font-size:14px;color:#667085;line-height:1.45">{x[1]}</span>'
                 f'<span style="display:inline-block;margin-top:10px;background:#101F3B;color:#fff;border-radius:10px;padding:7px 12px;font-size:13.5px;font-weight:700">{x[2]} →</span></a>')
     E = t.get('etsy', {})
+    def ecard(x):  # 24.12.2026: товар продаётся у нас (Stripe), Etsy второй кнопкой; пятое поле — адрес на Etsy
+        return card(x, x[3]) + (elink((x[4], ebtn)) if len(x) > 4 else '')
     def elink(x):  # 09.12.2026: вторая кнопка «Купить на Etsy» под нашим гайдом
         return f'<a class="kg-etsy" href="{x[0]}" target="_blank" rel="noopener" style="display:inline-block;margin:-6px 0 14px;font-size:14px;font-weight:700;color:#F1641E;text-decoration:none">{x[1]}</a>'
     G = t.get('gl', {})  # 11.12.2026: гайды ES для латиноамериканцев
@@ -569,12 +571,14 @@ def promo_box(lang, a):
     if re.search(r'cost-of-buying|comprar-vivienda|buying a home|comprar una vivienda', key) and 'buy' in E: out += card(E['buy'], E['buy'][3])
     if re.search(r'apartment-hunting|buscar-piso', key) and 'hunt' in E: out += card(E['hunt'], E['hunt'][3])
     if re.search(r'landlord|propietario|casero', key) and 'll' in E: out += card(E['ll'], E['ll'][3])
-    if re.search(r'3-days|3-dias|in 3 days|en 3 d', key) and 'vl' in E: out += card(E['vl'], E['vl'][3])
-    if re.search(r'phrases|frases', key) and 'sp' in E: out += card(E['sp'], E['sp'][3])
+    if re.search(r'3-days|3-dias|in 3 days|en 3 d' + (r'|10-days|road-trip' if lang == 'en' else ''), key) and 'vl' in E: out += ecard(E['vl'])
+    if re.search(r'phrases|frases' + (r'|packing|spanish-courses|studying-spanish' if lang == 'en' else ''), key) and 'sp' in E: out += ecard(E['sp'])
+    mov1 = lang == 'en' and 'moving-to-spain-checklist' in key and 'mov' in E   # 24.12.2026: в статье про чек-лист первым стоит сам чек-лист
+    if mov1: out += ecard(E['mov'])
     if re.search(r'\buk\b|brit|brexit|american|usa|\bus\b|90-180|etias|ees', key) and 'uk' in E:
         out += card(E['uk'], E['uk'][3])
-    if re.search(r'mudan|moving|move-to|primeros|first-steps|\bnie\b|\btie\b|padron|empadron|visa\b|visado|residen|nomad|tramit|paperwork', key) and 'mov' in E:
-        out += card(E['mov'], E['mov'][3])
+    if re.search(r'mudan|moving|move-to|primeros|first-steps|\bnie\b|\btie\b|padron|empadron|visa\b|visado|residen|nomad|tramit|paperwork', key) and 'mov' in E and not mov1:
+        out += ecard(E['mov'])
     if re.search(r'alquil|rent|piso|flat|home|vivienda|mudan|moving|primeros|first-steps|dog|perro', key):
         out += card(t['ren'], t['ren'][3]) + (elink(E['ren']) if 'ren' in E else '')
         a2 = t['amz']
