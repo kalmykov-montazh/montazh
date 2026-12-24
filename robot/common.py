@@ -155,6 +155,12 @@ def search_phrase(title, folder=None):
         pass
     return 'жизнь в Испании'
 
+def _svoya_fraza(l):
+    """24.12.2026: Claude уже поставил поисковую фразу («дешёвые авиабилеты из Валенсии», «vpn в поездке»): с маленькой буквы, без точки.
+    Раньше без слов «в Испании» робот её не узнавал и вставлял сверху ещё одну, «жизнь в Испании»."""
+    s = l.strip()
+    return bool(s) and s[0].islower() and s[-1] not in '.!?…:»),' and len(s) <= 70 and len(s.split()) >= 2
+
 def ensure_search(text, folder=None):
     """Первая строка описания (после названия и ⠀) — поисковая фраза. Есть — не трогаем, нет — вставляем."""
     lines = (text or '').splitlines()
@@ -166,9 +172,11 @@ def ensure_search(text, folder=None):
     if i >= len(lines):
         return text
     first = lines[i].strip()
-    if first.startswith('#') or (_SEARCH_HAS.search(first) and len(first) <= 70):
+    if first.startswith('#') or (_SEARCH_HAS.search(first) and len(first) <= 70) or _svoya_fraza(first):
         return text
     ph = search_phrase(lines[0], folder)
+    if ph.lower() in lines[0].lower():     # 24.12.2026: фраза уже есть в названии («Продление ВНЖ в Испании…») — второй раз не пишем
+        return text
     return '\n'.join(lines[:i] + [ph] + lines[i:])
 
 # 19.11.2026 (решение Евгения 18.11, файл «FB — качество рилсов…»): ПОДПИСЬ РИЛСА FACEBOOK 100–200 ЗНАКОВ.
@@ -186,8 +194,12 @@ _TIMECODE = _re.compile(r'^\s*\(?\d{1,2}:\d{2}(:\d{2})?\)?\s')
 _CTA = _re.compile(r'(пишите|напишите|перешлите|сохраните|ссылк|в личку|в комментари|telegram|телеграм|сайт)', _re.I)
 _END = '.!?…:»)'
 
+_SEARCH_ALL = {x.lower() for x in [ph for _, ph in _SEARCH_MAP] + list(_SEARCH_PL.values())} | {'жизнь в испании'}
+
 def _is_search_line(l):
     s = l.strip()
+    if s.lower() in _SEARCH_ALL:            # 24.12.2026: «ВНЖ в Испании», «NIE и TIE в Испании» начинаются с большой буквы и проскакивали
+        return True
     return bool(s) and s[0].islower() and s[-1] not in _END and len(s) <= 60 and bool(_SEARCH_HAS.search(s))
 
 def _sentences(p):
@@ -208,7 +220,7 @@ def fb_short(text):
     if not body:
         return ' '.join(tags[:FB_TAGS])
     title = body[0].rstrip('.')
-    desc = [l for l in body[1:] if not _is_search_line(l)]
+    desc = [l for i, l in enumerate(body[1:]) if not (_is_search_line(l) or (i == 0 and len(body) > 2 and _svoya_fraza(l)))]
     # пункты строками → предложения: с большой буквы, точка в конце, если её нет
     sents = []
     for l in desc:
@@ -237,6 +249,16 @@ def fb_short(text):
             keep.append(s)
         else:
             break
+    if rest and not keep:                              # 24.12.2026: первая фраза длинная — лучше меньше хэштегов, чем подпись без смысла
+        t2 = tags[:FB_TAGS]
+        while len(t2) > 1 and len(build([rest[0]])) > FB_MAX:
+            t2.pop(); tail = ' '.join(t2)
+        if len(build([rest[0]])) <= FB_MAX:
+            keep = [rest[0]]
+            if len(build(keep + cta)) > FB_MAX:
+                cta = []
+        else:
+            tail = ' '.join(tags[:FB_TAGS])
     out = build(keep + cta)
     if len(out) > FB_MAX and cta:                      # призыв не влез — без него (его ставят комментарием)
         out = build(keep)

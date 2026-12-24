@@ -161,6 +161,18 @@ if bash {_o} > /dev/null 2>&1; then exit 7; fi; test "$(cat f)" = A; test -z "$(
     _r = _sp.run(['bash', '-c', _sh], capture_output=True, text=True)
     if _r.returncode:
         bad.append(f'tools/otpravit.sh работает не так: код {_r.returncode} {_r.stderr[-200:]}')
+# 24.12.2026: подпись рилса Facebook выходила «Продление ВНЖ… / ВНЖ в Испании» без самой сути
+sys.path.insert(0, 'robot')
+import common as _c
+_u = 'Продление ВНЖ в Испании: что будет, если опоздать\n⠀\n{}Подавать на продление можно за 60 дней до конца срока и ещё 90 дней после, но за опоздание могут выписать штраф. Лучше подать заранее, пока карта действует\n⠀\n#внжиспания #документыиспания #продлениевнж'
+for _x in ('', 'ВНЖ в Испании\n'):
+    _f = _c.fb_short(_u.format(_x))
+    if '60 дней' not in _f or '\n\nВНЖ в Испании' in _f or len(_f) > 200: bad.append(f'подпись рилса Facebook без сути: {_f!r}')
+if _c.ensure_search(_u.format('')) != _u.format(''): bad.append('ensure_search повторяет фразу, которая уже в названии')
+_b = 'Рейс опоздал: сколько денег ваши\n⠀\nкомпенсация за задержку рейса\nОт 250 до 600 евро за опоздание от 3 часов, сервис берёт около трети\n⠀\n#задержкарейса #компенсация'
+if _c.ensure_search(_b) != _b: bad.append('ensure_search вставляет вторую поисковую фразу поверх своей')
+if 'омпенсация за задержку' in _c.fb_short(_b) or '250' not in _c.fb_short(_b): bad.append('поисковая фраза попала в подпись Facebook')
+if 'штраф в Испании' not in _c.ensure_search('Собака одна дома: штраф\n⠀\nКошку можно оставить на 3 дня\n#x'): bad.append('ensure_search перестал ставить поисковую фразу')
 print('файлов проверено:', len(files))
 print('НАЙДЕНО %d:\n%s' % (len(bad), '\n'.join(bad)) if bad else 'РОБОТЫ В ПОРЯДКЕ')
 sys.exit(1 if bad else 0)
