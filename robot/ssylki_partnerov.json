@@ -7,7 +7,7 @@
  "airalo": {
   "sait": "airalo.com",
   "status": "ок",
-  "zagolovok": "Spain eSIM, from 4.00 € | World’s first eSIM store · Airalo"
+  "zagolovok": "Spain eSIM, from $4.00 USD | World’s first eSIM store · Airalo"
  },
  "aliavto": {
   "sait": "aliexpress.com",
@@ -51,8 +51,8 @@
  },
  "amazonofertas": {
   "sait": "amazon.es",
-  "status": "503",
-  "zagolovok": ""
+  "status": "ок",
+  "zagolovok": "Las ofertas por tiempo limitado de Amazon.es"
  },
  "amigo": {
   "sait": "amigosim.com",
@@ -591,8 +591,8 @@
  },
  "https://www.amazon.es/s?k=detector+humo&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "503",
-  "zagolovok": ""
+  "status": "ок",
+  "zagolovok": "Amazon.es : detector humo"
  },
  "https://www.amazon.es/s?k=estacion+de+energia+portatil&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
@@ -646,8 +646,8 @@
  },
  "https://www.amazon.es/s?k=radiador+aceite+bajo+consumo&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "503",
-  "zagolovok": ""
+  "status": "ок",
+  "zagolovok": "Amazon.es : radiador aceite bajo consumo"
  },
  "https://www.amazon.es/s?k=radio+dinamo+solar+emergencia&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
@@ -1132,17 +1132,17 @@
  "tp/airalo/9SV4RThp": {
   "sait": "airalo.com",
   "status": "ок",
-  "zagolovok": "Spain eSIM, from 4.00 € | World’s first eSIM store · Airalo"
+  "zagolovok": "Spain eSIM, from $4.00 USD | World’s first eSIM store · Airalo"
  },
  "tp/airalo/TzviVL3v": {
   "sait": "airalo.com",
   "status": "ок",
-  "zagolovok": "eSIM de España, desde 4.00 € | La primera tienda de eSIM del mundo · Airalo"
+  "zagolovok": "eSIM de España, desde $4.00 USD | La primera tienda de eSIM del mundo · Airalo"
  },
  "tp/airalo/VEBEeOcy": {
   "sait": "airalo.com",
   "status": "ок",
-  "zagolovok": "Spain eSIM, from 4.00 € | World’s first eSIM store · Airalo"
+  "zagolovok": "Spain eSIM, from $4.00 USD | World’s first eSIM store · Airalo"
  },
  "tp/autoeurope/JZXJeunA": {
   "sait": "autoeurope.eu",
@@ -1242,12 +1242,7 @@
  "tp/kiwitaxi/4SiOYekY": {
   "sait": "kiwitaxi.com",
   "status": "ок",
-  "zagolovok": "Book Airport Transfers in Advance at Affordable Prices | Kiwitaxi"
- },
- "tp/kiwitaxi/BZ25O3ly": {
-  "sait": "kiwitaxi.tpk.ro",
-  "status": "ок",
-  "zagolovok": "Kiwitaxi – онлайн-сервис для поиска и бронирования трансферов"
+  "zagolovok": "Reserve traslado de aeropuerto con antelación a buen precio"
  },
  "tp/kiwitaxi/MxN3zjHJ": {
   "sait": "kiwitaxi.com",
@@ -1377,7 +1372,7 @@
  "tp/yesim/yAGmI4AL": {
   "sait": "yesim.app",
   "status": "ок",
-  "zagolovok": "eSIM Service - Prepaid Virtual SIM Cards for Travelers - Yesim"
+  "zagolovok": "Servicio eSIM: tarjetas SIM virtuales prepago para viajeros - Yesim"
  },
  "trainline": {
   "sait": "clk.tradedoubler.com",
