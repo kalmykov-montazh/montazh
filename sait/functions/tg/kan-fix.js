@@ -22,11 +22,13 @@ export function build(data) {
   }
   return out;
 }
-export async function onRequestGet({ env }) {
+export async function onRequestGet({ env, request }) {
+  const ids = (new URL(request.url).searchParams.get('ids') || '').split(',').map(Number);
   const data = await (await fetch(`${SITE}/novosti/_data.json?t=` + Date.now(), { cf: { cacheTtl: 0 } })).json(), log = [];
   for (const [id, html] of build(data)) {
-    const r = await (await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/editMessageText`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: '@ispaniya_zakony', message_id: id, rich_message: { html } }) })).json();
-    log.push(id + ' ' + (r.ok ? 'ок' : r.description)); await new Promise(z => setTimeout(z, 700));
+    if (!ids.includes(id)) continue;
+    let r; try { r = await (await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/editMessageText`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: '@ispaniya_zakony', message_id: id, rich_message: { html } }) })).json(); } catch (e) { r = { description: 'сбой ' + e.message }; }
+    log.push(id + ' ' + (r.ok ? 'ок' : r.description));
   }
   return new Response(log.join('\n'), { headers: { 'content-type': 'text/plain; charset=utf-8' } });
 }
