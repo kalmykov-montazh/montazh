@@ -136,6 +136,20 @@ for _l in ('nl', 'de'):
 for _v in _nd.SVYAZ.values():
     _t = open(f'sait/en/guides/{_v["en"]}.html', encoding='utf-8').read()
     if 'href="/nl/' not in _t or 'href="/de/' not in _t: bad.append(f'{_v["en"]}: нет ссылок на NL и DE')
+import datetime as _dt
+# 24.12.2026: сторож транспорта: 3 издания, одно событие один раз, чужие страны мимо, отмена — новое событие
+import radar_transport as _rt
+_t0 = _dt.datetime(2026, 12, 23, 10, 0, tzinfo=_dt.timezone.utc)
+_z = [(t, f'izd{i}', _t0) for i, t in enumerate(('Desconvocan la huelga de vigilantes del Aeropuerto de Barcelona', 'Desconvocada la huelga de los filtros de seguridad del aeropuerto de Barcelona', 'Los vigilantes del Aeropuerto de Barcelona desconvocan la huelga de Navidad'))]
+_z += [('Huelga indefinida en los aeropuertos de Argentina', f'a{i}', _t0) for i in range(5)] + [('Vuelos cancelados en Canarias por el viento', 'odno', _t0)]
+_s = _rt.sobytiya(_z, {}, _t0)
+if [x[0] for x in _s] != ['otmena|aeropuerto|barcelona']: bad.append(f'радар транспорта: {_s}')
+if _rt.sobytiya(_z, {'2026-12-22 srochno otmena|aeropuerto|barcelona': 'ok'}, _t0): bad.append('радар транспорта: событие взято второй раз')
+if len(_rt.sobytiya(_z, {'2026-12-22 srochno huelga|aeropuerto|barcelona': 'ok'}, _t0)) != 1: bad.append('радар транспорта: отмену после объявления не увидел')
+_rt.lenty = lambda: _z
+if not _rt.nayti({}, _t0) or _rt.nayti({f'2026-12-23 srochno x{i}': 'ok' for i in range(2)}, _t0) or _rt.nayti({}, _t0.replace(hour=23)): bad.append('радар транспорта: предел в день или часы не работают')
+for _x in ('Huelga de médicos en Madrid', 'Ryanair convoca elecciones', 'El metro de Madrid estrena trenes', 'Muere un hombre en el aeropuerto de Sevilla'):
+    if _rt.klyuch(_x): bad.append(f'радар транспорта взял лишнее: {_x} {_rt.klyuch(_x)}')
 # 24.12.2026: карта для Google Новостей: 2 последних дня, без старых
 import datetime as _dt
 with _tf.TemporaryDirectory() as _d:
