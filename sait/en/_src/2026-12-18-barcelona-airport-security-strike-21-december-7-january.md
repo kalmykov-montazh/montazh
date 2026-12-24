@@ -4,6 +4,7 @@ date: 2026-12-18
 tema: Travel
 kind: news
 cta: flights, claim
+glavnaya: 2026-12-01-barcelona-airport-security-strike-3-december-7-january
 ---
 Security screening staff at Barcelona-El Prat, employed by the contractor I-SEC and called out by the CSIF union, are due to strike again from 21 December to 7 January unless an agreement is reached first. That covers the whole Christmas and New Year period. As of 14 December, no agreement had been announced after the 11 December mediation.
 

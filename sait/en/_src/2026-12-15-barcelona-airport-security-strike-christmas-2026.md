@@ -4,6 +4,7 @@ date: 2026-12-15
 tema: Travel
 kind: news
 cta: flights, transfer, claim
+glavnaya: 2026-12-01-barcelona-airport-security-strike-3-december-7-january
 ---
 Security guards at Barcelona-El Prat Airport plan to go back on strike on 21 December, with action scheduled until 7 January 2027 unless the sides reach a deal. The strike involves staff of I-SEC, the company that runs passenger screening. The CSIF union says the problem is staffing levels and workloads. The guards already stopped work on 4, 5 and 8 December, so this matters to anyone flying out of Barcelona over Christmas, New Year and Three Kings.
 

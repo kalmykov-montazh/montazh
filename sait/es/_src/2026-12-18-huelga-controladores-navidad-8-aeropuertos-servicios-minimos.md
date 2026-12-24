@@ -4,6 +4,7 @@ date: 2026-12-18
 tema: Travel
 kind: news
 cta: flights, claim
+svezhee: 2026-12-22-huelga-controladores-saerco-navidad-vuelos-protegidos
 ---
 Si vas a volar en Navidad desde o hacia Lanzarote, Fuerteventura, La Palma, Sevilla, Jerez, A Coruña, Vigo o Madrid-Cuatro Vientos, te afecta la huelga indefinida de los controladores aéreos de SAERCO. Esta huelga empezó el 17 de abril. Transportes fijó servicios mínimos del 1 de diciembre al 31 de enero, y añadió un periodo de protección especial del 21 de diciembre al 10 de enero. El Hierro queda fuera de la nueva resolución, porque SAERCO dejó de prestar servicio en su torre el 17 de noviembre.
 

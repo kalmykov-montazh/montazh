@@ -53,6 +53,8 @@ def load():
         head = s.split('</head>')[0]
         if re.search(r'<meta name="robots" content="[^"]*noindex', head): continue
         can = re.findall(r'<link rel="canonical" href="([^"]*)"', head)
+        svoy = norm('/' + rel)
+        if len(can) == 1 and norm(can[0]) != svoy and 'data-glavnaya' in s: continue   # 24.12.2026: старая новость той же истории, главная страница другая (intl_build, «glavnaya:»)
         lang = re.search(r'<html lang="([a-zA-Z-]+)"', s)
         alts = re.findall(r'hreflang="([^"]*)" href="([^"]*)"', head) + [(b, a) for a, b in re.findall(r'<link rel="alternate" href="([^"]*)" hreflang="([^"]*)"', head)]
         pages[rel] = dict(f=f, s=s, can=can, lang=(lang.group(1)[:2].lower() if lang else '?'), alts=alts)

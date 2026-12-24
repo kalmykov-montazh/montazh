@@ -4,6 +4,7 @@ date: 2026-11-29
 tema: Viajes
 kind: news
 cta: flights, claim, car
+svezhee: 2026-12-22-huelga-controladores-saerco-navidad-vuelos-protegidos
 ---
 Si vuelas en diciembre desde o hacia **Lanzarote, Fuerteventura, La Palma, El Hierro, Sevilla, Jerez, Vigo o A Coruña**, te conviene saber esto. Los controladores aéreos de **Saerco**, la empresa privada que gestiona las torres de control de 9 aeropuertos españoles, están en **huelga indefinida desde el 17 de abril de 2026**. La convocaron USCA y CCOO, y por ahora no hay fecha de final ni nueva negociación a la vista.
 

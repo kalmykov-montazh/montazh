@@ -1,25 +1,23 @@
 {
- "checked": "2026-12-22",
+ "checked": "2026-12-24",
  "list": [
   {
    "id": "barcelona-security",
    "type": "airport",
    "start": "2026-12-04",
    "end": "2027-01-07",
-   "status": "active",
+   "status": "off",
    "where_en": "Barcelona–El Prat Airport",
    "where_es": "Aeropuerto de Barcelona-El Prat",
    "who_en": "Security screening staff (I-SEC, called by CSIF)",
    "who_es": "Vigilantes de los controles de seguridad (I-SEC, convoca CSIF)",
-   "note_en": "Queues at security can be long on strike days. Minimum service is 90%. Stoppages are registered for 22, 23, 24 and 31 December and for 1, 5, 6 and 7 January",
-   "note_es": "Las colas en el control de seguridad pueden ser largas los días de paro. Los servicios mínimos son del 90 %. Hay paros registrados el 22, 23, 24 y 31 de diciembre y el 1, 5, 6 y 7 de enero",
+   "note_en": "Called off on the night of 22 December after a deal between CSIF and I-SEC. The January dates are suspended and depend on the company keeping the agreement, so check again around 30 December",
+   "note_es": "Desconvocada la noche del 22 de diciembre tras un acuerdo entre CSIF e I-SEC. Los paros de enero quedan suspendidos y dependen de que la empresa cumpla, así que conviene volver a mirar hacia el 30 de diciembre",
    "src": [
-    "https://www.moncloa.com/2026/12/21/huelga-vigilantes-el-prat-3491276/",
-    "https://barcelonasecreta.com/huelga-vigilantes-aeropuerto-prat-barcelona/",
-    "https://metropoliabierta.elespanol.com/vivir-en-barcelona/20261221/comite-huelga-aeropuerto-barcelona-acusa-racismo-empresa-seguridad-despido-vigilante/1003742822379_0.html",
-    "https://www.elnacional.cat/es/sociedad/colas-horas-en-aeropuerto-prat-por-huelga-personal-seguridad_1743216_102.html",
-    "https://laciutat.cat/es/laciutatdebarcelona/aeropuerto-prat-afronta-navidad-complicada-con-huelga-21000-vuelos-previstos_908224_102.html",
-    "https://pixidia.com/es/huelga-seguridad-aeropuerto-barcelona-el-prat/"
+    "https://www.ultimahora.es/noticias/comunidades/2026/12/23/2775779/desconvocan-huelga-vigilantes-del-aeropuerto-barcelona-tras-acuerdo-entre-partes.html",
+    "https://www.publico.es/economia/desconvocada-huelga-trabajadores-filtros-seguridad-aeropuerto-barcelona.html",
+    "https://www.democrata.es/economia/desconvocada-huelga-controles-seguridad-aeropuerto-barcelona/",
+    "https://metropoliabierta.elespanol.com/el-pulso-de-la-ciudad/20261223/desconvocan-huelga-vigilantes-aeropuerto-barcelona-acuerdo-partes/1003742822947_0.html"
    ]
   },
   {

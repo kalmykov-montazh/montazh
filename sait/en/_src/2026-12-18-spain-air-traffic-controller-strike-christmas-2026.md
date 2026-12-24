@@ -4,6 +4,7 @@ date: 2026-12-18
 tema: Travel
 kind: news
 cta: flights, claim
+svezhee: 2026-12-20-spain-atc-strike-christmas-minimum-flights-21-december
 ---
 Spain's transport ministry has set minimum services of 71% to 86% at eight airports from 21 December to 10 January. The airports are Lanzarote, Seville, Fuerteventura, La Palma, A Coruña, Vigo, Jerez and Madrid Cuatro Vientos. This matters most if you are flying from the UK or US to the Canary Islands or Andalucía over the holidays. The strike by Saerco tower controllers has been open-ended since April, and the ministry expects more than 3.4 million passengers to be affected.
 

@@ -9,7 +9,7 @@
   vecher  16:40–19:00  то же → «Новости вечер»
   ek1..4  09:20, 13:20, 17:20, 21:20  посты канала экономики → ekonomika/vhod/*.txt (+ раз в день «пятая новость» в Facebook)
   nedelya 08:00–11:30  воскресенье: «Что важно на неделе» → sait/nedelya/_data.json, в канал его ставит news-sync.js с 11:00
-  enes    12:35–18:00  1 новость EN + 1 ES → sait/en/_src, sait/es/_src (с 17.12.2026 через день, по чётным дням)
+  enes    12:35–18:00  1 новость EN + 1 ES → sait/en/_src, sait/es/_src (с 17.12.2026 через день; 24.12.2026: в сезон 15.12–10.01 каждый день, enes2 через день)
 Будильник (budilnik.yml) запускает робота каждые 20 минут, робот делает один ближайший несделанный слот.
 
 Каждый текст проходит scripts/proverka_teksta.py; есть СТОП — модель правит, до 3 раз. Не прошёл — не публикуем
@@ -156,7 +156,7 @@ def vybrat_slot(st):
         if name == "enes2" and not (md >= SEZON_ENES2[0] or md <= SEZON_ENES2[1]):
             continue
         # 17.12.2026 (решение Евгения после совещания с GPT и Muse): новости EN и ES через день, в свободные дни — статьи под запросы
-        if name in ("enes", "enes2") and NOW.date().toordinal() % 2:
+        if NOW.date().toordinal() % 2 and (name == "enes2" or (name == "enes" and SEZON_ENES2[1] < md < SEZON_ENES2[0])):
             continue
         if a <= hm <= b and st.get(f"{DAY} {name}") in (None, "oshibka"):
             return name
@@ -660,15 +660,18 @@ te lo cuento), без кавычек, кроме прямой речи, тире
 (решение Евгения 22.12.2026). Сами партнёрские ссылки в текст не ставь. В новости о забастовке к месту ссылка на календарь
 /en/guides/spain-strikes-calendar (ES: /es/guias/huelgas-espana-calendario).
 С 15 декабря по 10 января (решение Евгения 16.12.2026) сначала ищи то, что ломает поездки на праздники: забастовки в аэропортах,
-на поездах и автобусах, отмены рейсов, погода, закрытые дороги. Эти новости Google ставит в топ за 1–2 дня. Если про ту же забастовку
-у нас уже есть новость (смотри список ниже), пиши только при новом факте (новые даты, договорились, отменили) и в заголовке сразу
-этот новый факт, иначе бери другую тему. В тексте к месту 1 ссылка на наш постоянный гайд: /en/guides/best-esim-for-spain,
+на поездах и автобусах, отмены рейсов, погода, закрытые дороги. Эти новости Google ставит в топ за 1–2 дня.
+ОДНА ИСТОРИЯ — ОДНА СТРАНИЦА (24.12.2026). Если у нас уже есть новость про то же самое событие (та же забастовка, тот же шторм, то же закрытие линии),
+новую страницу не делай: Google показывает первую, а копии не показывает. Есть новый факт (новые даты, договорились, отменили) — обнови ту страницу:
+вместо строки ФАЙЛ напиши «ОБНОВИТЬ: имя файла из списка буква в букву» и дай текст целиком заново, как он верен сегодня, с новым фактом в title
+и первом абзаце. Устаревшее убери. Нового факта нет — бери другую тему. Отмена забастовки или шторма, о которых мы писали, важнее любой новой темы.
+ В тексте к месту 1 ссылка на наш постоянный гайд: /en/guides/best-esim-for-spain,
 /en/guides/flight-delay-compensation-spain, /en/guides/<город>-airport-to-city-centre (ES: /es/guias/que-esim-comprar-para-espana,
 /es/guias/vuelo-retrasado-indemnizacion-600-euros, /es/guias/aeropuerto-de-<ciudad>-al-centro), если такой гайд есть в списке.
 
 ФОРМАТ ОТВЕТА (строго):
 ===EN===
-ФАЙЛ: короткий-адрес-латиницей
+ФАЙЛ: короткий-адрес-латиницей   (или «ОБНОВИТЬ: 2026-….md» из списка, если это та же история)
 title: как ищут в Google, до ~90 знаков
 description: до 160 знаков
 date: ГГГГ-ММ-ДД (сегодня)
@@ -683,6 +686,42 @@ cta: 1–3 из flights, hotels, car, car_vlc, transfer, esim, tours, claim
 """
 
 
+def enes_obnovit(yaz, blok, papka=None):
+    """24.12.2026: «ОБНОВИТЬ: файл.md» → путь страницы, которую переписываем. None — новая страница, False — такого файла нет или он не новость."""
+    m = re.search(r"(?m)^ОБНОВИТЬ:\s*(\S+)", blok.split("\n---\n")[0])
+    if not m:
+        return None
+    d = Path(papka or ROOT / "sait" / yaz.lower() / "_src")
+    imya = re.sub(r"\.md$", "", m.group(1).strip("«»`\"'"))
+    if not re.fullmatch(r"20\d\d-\d\d-\d\d-[a-z0-9-]+", imya) or not (d / f"{imya}.md").exists():
+        return False
+    gl = re.search(r"(?m)^glavnaya:\s*(\S+)", (d / f"{imya}.md").read_text(encoding="utf-8").split("\n---\n")[0])
+    if gl and (d / f"{gl.group(1)}.md").exists():   # назвал копию — обновляем главную страницу истории
+        imya = gl.group(1)
+    return d / f"{imya}.md"
+
+
+def enes_slit(novyi, staryi):
+    """Новый текст на старый адрес: дата выхода прежняя, updated сегодня, поля, которых нет в новой шапке (alt_*), остаются."""
+    h, t = novyi.split("\n---\n", 1)
+    sh = dict(l.split(":", 1) for l in staryi.split("\n---\n")[0].splitlines() if ":" in l)
+    nh = dict(l.split(":", 1) for l in h.splitlines() if ":" in l and not l.startswith(("ФАЙЛ:", "ОБНОВИТЬ:")))
+    nh = {**{k: v for k, v in sh.items() if k not in nh and k not in ("glavnaya", "svezhee")}, **nh, "date": sh.get("date", nh.get("date", "")), "updated": f" {DAY}"}
+    return "\n".join(f"{k}:{v}" for k, v in nh.items()) + "\n---\n" + t
+
+
+def enes_spisok(yaz):
+    """Последние 40 страниц с заголовками: по одному адресу робот не понимал, что история та же."""
+    d = ROOT / "sait" / yaz / "_src"
+    r = []
+    for p in sorted(d.glob("20*.md"))[-40:] if d.exists() else []:
+        h = p.read_text(encoding="utf-8").split("\n---\n")[0]
+        if not re.search(r"(?m)^glavnaya:", h):
+            r.append(f"{p.name} | {(re.search(r'(?m)^title:(.*)$', h) or [0, ''])[1].strip()}")
+    postoyannye = sorted(x.name for x in d.glob("[a-z]*.md")) if d.exists() else []
+    return "\n".join(r) + "\nПостоянные гайды (не повторять, на них ссылаемся): " + ", ".join(postoyannye)
+
+
 def proverka_enes(otvet):
     bloki, _ = sekcii(otvet)
     otchet, ok = [], True
@@ -692,6 +731,9 @@ def proverka_enes(otvet):
             ok = False
             otchet.append(f"{yaz}: нет шапки с --- или блока")
             continue
+        if enes_obnovit(yaz, b) is False:
+            ok = False
+            otchet.append(f"{yaz}: в строке ОБНОВИТЬ имя файла не из списка")
         g, o = proverit(bez_frontmatter(b), statya=True)
         if not g:
             ok = False
@@ -742,17 +784,14 @@ def obnovit_zabastovki():
 
 
 def slot_enes(slot, st):
-    sp = {}
-    for yaz in ("en", "es"):
-        d = ROOT / "sait" / yaz / "_src"
-        sp[yaz] = sorted(x.name for x in d.glob("*.md"))[-40:] if d.exists() else []
+    sp = {yaz: enes_spisok(yaz) for yaz in ("en", "es")}
     ru = []
     try:  # 16.12.2026: свежие русские новости сайта — кандидаты тем для EN/ES (только то, что интересно их аудитории)
         dd = json.loads((ROOT / "sait" / "novosti" / "_data.json").read_text(encoding="utf-8"))
         ru = [x["title"] for x in sorted(dd.values(), key=lambda x: x["published"], reverse=True)[:8]]
     except Exception:
         pass
-    user = (f"Сегодня {DAY}. Уже есть на сайте (не повторять темы):\nEN: {', '.join(sp['en'])}\nES: {', '.join(sp['es'])}\n\n"
+    user = (f"Сегодня {DAY}. Уже есть на сайте, файл | заголовок (та же история — ОБНОВИТЬ, не новая страница):\nEN:\n{sp['en']}\n\nES:\n{sp['es']}\n\n"
             + (f"Наши свежие русские новости (кандидаты, если тема подходит аудитории):\n" + "\n".join("- " + t for t in ru) + "\n\n" if ru else "")
             + "Найди поиском свежие новости (до 4 запросов), напиши EN и ES и ответь строго в формате.")
     otvet, ok = s_proverkoi(GOLOS + "\n" + ENES_RULES, user, proverka_enes, model=MODEL_DESHEVLE, poiskov=4)
@@ -770,12 +809,15 @@ def slot_enes(slot, st):
         tekst = re.sub(r"(?m)^date:.*$", f"date: {DAY}", tekst)
         fail = re.sub(r"-+$", "", re.sub(r"(?<=[a-z])md$", "", fail) or fail)   # 22.12.2026: было «…buses-christmas-evemd»
         imya = f"{DAY}-{fail}.md"
+        star = enes_obnovit(yaz, b)
+        if star:
+            tekst, imya = enes_slit(chistka(tekst), star.read_text(encoding="utf-8")), star.name
         if DRY:
             rclone_put(chistka(tekst) + "\n", f"{POSTY}/{yaz}/{imya}")
         else:
             (ROOT / "sait" / yaz.lower() / "_src" / imya).write_text(chistka(tekst) + "\n", encoding="utf-8")
         title = next((l[6:].strip() for l in stroki if l.startswith("title:")), "")
-        imena.append(f"{yaz} «{title}»")
+        imena.append(f"{yaz} {'обновил ' if star else ''}«{title}»")
     try:
         obnovit_zabastovki()
     except Exception as e:

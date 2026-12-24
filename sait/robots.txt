@@ -32,3 +32,4 @@ Sitemap: https://kalmykovgroup.com/sitemap-novosti-ru.xml
 Sitemap: https://kalmykovgroup.com/sitemap-novosti-ua.xml
 Sitemap: https://kalmykovgroup.com/sitemap-en.xml
 Sitemap: https://kalmykovgroup.com/sitemap-es.xml
+Sitemap: https://kalmykovgroup.com/sitemap-news.xml

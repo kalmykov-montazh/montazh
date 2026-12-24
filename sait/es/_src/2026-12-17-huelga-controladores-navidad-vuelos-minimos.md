@@ -4,6 +4,7 @@ date: 2026-12-17
 tema: Travel
 kind: news
 cta: flights, claim
+svezhee: 2026-12-22-huelga-controladores-saerco-navidad-vuelos-protegidos
 ---
 La huelga indefinida de los controladores aéreos de SAERCO, iniciada el 17 de abril, coincidirá con los desplazamientos de Navidad. Transportes ha establecido servicios mínimos hasta el 31 de enero de 2027. Afecta a ocho aeropuertos, que son Jerez, A Coruña, Madrid-Cuatro Vientos, Sevilla, Vigo, Fuerteventura, Lanzarote y La Palma. El Hierro quedó excluido de la nueva resolución después de que SAERCO dejara de prestar servicios en su torre el 17 de noviembre. El ministerio calcula que en diciembre y enero podrían verse afectados más de 3,4 millones de pasajeros.
 

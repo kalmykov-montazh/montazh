@@ -4,6 +4,7 @@ date: 2026-12-16
 tema: Travel
 kind: news
 cta: flights, transfer, claim
+glavnaya: 2026-12-01-barcelona-airport-security-strike-3-december-7-january
 ---
 Security staff at Barcelona-El Prat have called strikes that run until 7 January 2027 unless an agreement is reached. Air traffic controllers at eight smaller Spanish airports are also on an open-ended strike. Both disputes matter to anyone flying to or from Spain over Christmas and New Year.
 

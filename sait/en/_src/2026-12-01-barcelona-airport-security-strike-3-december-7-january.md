@@ -1,30 +1,34 @@
-title: Barcelona airport security strike from 3 December to 7 January: what to expect
-description: Security screeners at Barcelona-El Prat have called a strike over Christmas and New Year. No hours or minimum services yet. How to plan your flight home
+title: Barcelona airport security strike called off: no stoppages on 24 and 31 December
+description: Security staff at Barcelona-El Prat reached a deal on the night of 22 December. Which strike dates are cancelled, what happens in January and how early to arrive
 date: 2026-12-01
-updated: 2026-12-13
+updated: 2026-12-24
 tema: Travel
 kind: news
 cta: flights, transfer, hotels
 ---
-If you're flying **out of Barcelona** between early December and Twelfth Night, add some time to your plans. Security staff at **Barcelona-El Prat** have called a strike running from **Thursday 3 December 2026 to Thursday 7 January 2027**, right across the Christmas and New Year rush.
+The security strike at **Barcelona-El Prat** airport has been called off. The CSIF union and the security company I-SEC reached a deal on the night of 22 December, with the regional government as mediator, and the stoppages planned for **23, 24 and 31 December are cancelled**. If you fly from Barcelona over Christmas, you can plan a normal trip to the airport, with the usual extra time for a busy holiday week.
 
-**Update, 13 December.** The first strike days fell on 4, 5 and 8 December, with minimum services set at 90%, and queues at Terminal 1 were long at peak times. If no agreement is reached, the union plans the next stoppages from 21 December to 7 January. The latest on the talks is in our [follow-up from 10 December](/en/guides/2026-12-10-barcelona-airport-security-strike-friday-talks-18-days-christmas). If you are landing in Barcelona rather than leaving, our guide to [getting from Barcelona airport to the city centre](/en/guides/barcelona-airport-to-city-centre) compares the metro, Aerobús, train and taxi.
-
-The walkout was called by the **CSIF** union and approved unanimously by the works committee at **I-SEC**, the private firm Aena pays to run the passenger security checks (the contract known as "lot 4"). The union's complaints are about staffing: it says some screeners are doing up to 260 hours a month against a standard 162, along with unclear rotas, unpaid parking and earlier agreements that were never honoured.
-
-What nobody has published yet is the detail. As of 30 November there were **no daily strike hours** and **no minimum services order** from the Ministry of Transport. In Spain that order usually keeps most staff at work. When the previous contractor's screeners struck at El Prat in 2019, minimum services were set at 90% and the impact on passengers was small.
+The January dates depend on the deal being kept. The original strike notice ran until **7 January 2027** and listed 1, 5, 6 and 7 January. Those stoppages are suspended, and the cancellation becomes final if the company does what it promised. The company has until 29 December to announce the new January holidays, and a joint committee has until 30 December to review the penalties given to staff. If you fly in the first week of January, check the news again on 30 or 31 December.
 
 ## What it means for you
 
-- **Arrivals aren't affected.** You don't pass outbound security when you land, so the risk is on your flight home or onward.
-- **Flights are unlikely to be cancelled.** Airlines normally keep flying during a screening strike. The likely effect is longer queues, especially around 5–8 December (the long weekend), the days before Christmas and 2–7 January.
-- **Get to the airport earlier than usual**, check in online and go straight to security after bag drop. Keep liquids and laptops easy to reach.
-- **If you miss your flight because of a queue**, UK261 and EU261 generally won't help: that's on the passenger. If the airline cancels or delays your flight by 3+ hours, the usual rules apply, see our guide to [flight delay compensation in Spain](/en/guides/flight-delay-compensation-spain).
-- **Separate tickets are the riskiest.** If you're connecting in Barcelona on two bookings, leave a much bigger gap.
-- **Watch for the minimum services order** on the Ministry of Transport website and updates from Aena and your airline
+- **Your flight was never the problem.** Airlines kept flying during the strike, and the trouble was the queue at security, which went past an hour at Terminal 1 on 21 December.
+- **Arrive two hours early for flights inside Europe and three for the rest.** Christmas week is busy even without a strike.
+- **If you missed a flight because of the queue on a strike day**, EU261 and UK261 compensation doesn't normally cover it, because the airline didn't cancel or delay the flight. Our guide to [flight delay compensation in Spain](/en/guides/flight-delay-compensation-spain) explains what is covered.
+- **If you are landing in Barcelona**, you don't go through this check at all. Our guide to [getting from the airport to the city centre](/en/guides/barcelona-airport-to-city-centre) compares the metro, Aerobús, train and taxi.
+
+## How the strike went
+
+Screeners stopped work on several days in December, most recently on 21 and 22 December, with minimum services set at 90%. A first deal signed in the middle of the month broke down over penalties for staff who had been on strike. Under the new one, the company will correct mistakes in the rotas and announce holidays on time.
+
+A separate group of I-SEC guards, who watch the airport buildings and don't work at passenger screening, had announced an open-ended strike from 21 December. The reports about the deal don't mention them, and we found no sign that they affect passenger queues.
+
+## Other airport strikes this Christmas
+
+Air traffic controllers at eight smaller airports, including Seville, Lanzarote, Fuerteventura and La Palma, are still on strike. The full list with dates is in our [Spain strikes calendar](/en/guides/spain-strikes-calendar)
 
 Sources:
-- [VilaPress — CSIF calls a one-month strike at El Prat airport security (27 Nov 2026)](https://www.vilapress.cat/articulo/el-prat/2026-11-27/6111080-csif-denuncia-coacciones-empresa-aeropuerto-prat-convoca-huelga-mes)
-- [Deep Arrival — Barcelona airport security strike could delay checks until 7 January (28 Nov 2026)](https://deeparrival.com/news/barcelona-el-prat-security-screeners-strike-december-3-january-7/)
-- [Travelers Today — El Prat security screeners call strike through Christmas (30 Nov 2026)](https://www.travelerstoday.com/articles/61509/20261130/barcelona-el-prat-security-screeners-call-strike-through-christmas-new-year-travel-peak.htm)
-- [Spanish Ministry of Transport — minimum services orders](https://www.transportes.gob.es/aviacion-civil/informacion-util-al-pasajero/huelga-servicios-minimos)
+- [Última Hora: the strike is called off after a deal (23 Dec 2026)](https://www.ultimahora.es/noticias/comunidades/2026/12/23/2775779/desconvocan-huelga-vigilantes-del-aeropuerto-barcelona-tras-acuerdo-entre-partes.html)
+- [Público: which dates are cancelled and what the company promised (23 Dec 2026)](https://www.publico.es/economia/desconvocada-huelga-trabajadores-filtros-seguridad-aeropuerto-barcelona.html)
+- [Demócrata: the deal and its deadlines (23 Dec 2026)](https://www.democrata.es/economia/desconvocada-huelga-controles-seguridad-aeropuerto-barcelona/)
+- [Metrópoli Abierta: queues earlier this week and the agreement (23 Dec 2026)](https://metropoliabierta.elespanol.com/el-pulso-de-la-ciudad/20261223/desconvocan-huelga-vigilantes-aeropuerto-barcelona-acuerdo-partes/1003742822947_0.html)

@@ -4,6 +4,7 @@ date: 2026-12-17
 tema: Travel
 kind: news
 cta: flights, claim
+svezhee: 2026-12-22-huelga-controladores-saerco-navidad-vuelos-protegidos
 ---
 Quien tenga un vuelo entre el 21 de diciembre de 2026 y el 10 de enero de 2027 desde o hacia Sevilla, Jerez, Vigo, A Coruña, Madrid Cuatro Vientos, Lanzarote, Fuerteventura o La Palma puede verse afectado por la huelga de controladores aéreos. El Ministerio de Transportes ha fijado servicios mínimos para esas ocho torres, que son de gestión privada, y los ha reforzado durante las fiestas.
 

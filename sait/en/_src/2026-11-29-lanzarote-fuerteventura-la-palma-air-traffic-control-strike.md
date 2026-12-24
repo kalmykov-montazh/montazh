@@ -4,6 +4,7 @@ date: 2026-11-29
 tema: Travel
 kind: news
 cta: flights, claim, hotels
+svezhee: 2026-12-20-spain-atc-strike-christmas-minimum-flights-21-december
 ---
 If you're flying to **Lanzarote, Fuerteventura or La Palma** for some winter sun, there's a strike in the background you may not have heard of. Air traffic controllers working for **Saerco**, the private company that runs the control towers at nine Spanish airports, have been on an **indefinite strike since 17 April 2026**. It was called by the unions USCA and CCOO, and no end date has been announced. Seville is on the list too.
 

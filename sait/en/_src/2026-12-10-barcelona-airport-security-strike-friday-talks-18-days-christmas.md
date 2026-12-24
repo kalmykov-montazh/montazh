@@ -4,6 +4,7 @@ date: 2026-12-10
 tema: Travel
 kind: news
 cta: transfer, hotels, flights
+glavnaya: 2026-12-01-barcelona-airport-security-strike-3-december-7-january
 ---
 Security screening staff at Barcelona El Prat were on strike again on Tuesday 8 December, the third strike day this month after walkouts on Friday 4 and Saturday 5 December. Workers are threatening 18 days of strikes unless a deal is reached at talks on Friday, and the dates cover Christmas, New Year's Day and Three Kings' Day. That matters for anyone flying out of Barcelona over the holidays, including British and American travellers heading home.
 

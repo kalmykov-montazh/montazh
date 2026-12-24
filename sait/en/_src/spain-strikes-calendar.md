@@ -1,23 +1,20 @@
 title: Strikes in Spain, December 2026: airport, train and bus dates
 description: Which transport strikes are on in Spain now and which are announced, with dates, minimum services and what to do if your trip is affected
 date: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 tema: Travel
 kind: guide
 cta: flights, claim, trains, car
 alt_es: huelgas-espana-calendario
-sources: moncloa.com | https://www.moncloa.com/2026/12/21/huelga-vigilantes-el-prat-3491276/; barcelonasecreta.com | https://barcelonasecreta.com/huelga-vigilantes-aeropuerto-prat-barcelona/; metropoliabierta.elespanol.com | https://metropoliabierta.elespanol.com/vivir-en-barcelona/20261221/comite-huelga-aeropuerto-barcelona-acusa-racismo-empresa-seguridad-despido-vigilante/1003742822379_0.html; elnacional.cat | https://www.elnacional.cat/es/sociedad/colas-horas-en-aeropuerto-prat-por-huelga-personal-seguridad_1743216_102.html; laciutat.cat | https://laciutat.cat/es/laciutatdebarcelona/aeropuerto-prat-afronta-navidad-complicada-con-huelga-21000-vuelos-previstos_908224_102.html; pixidia.com | https://pixidia.com/es/huelga-seguridad-aeropuerto-barcelona-el-prat/; transportes.gob.es | https://www.transportes.gob.es/aviacion-civil/informacion-util-al-pasajero/huelga-servicios-minimos; reclamea.com | https://reclamea.com/guias/huelga-vuelo-indemnizacion/; estrelladigital.es | https://www.estrelladigital.es/sociedad/consumo/huelga-controladores-saerco-navidad-servicios-minimos-aeropuertos-derechos-pasajeros/20261220194500455406.html; que.es | https://www.que.es/2026/12/20/huelga-controladores-saerco-navidad/; democrata.es | https://www.democrata.es/en/economy/strikes-at-airports-on-christmas-2026-the-eight-affected-airports-and-passengers-rights/; travelextra.ie | https://www.travelextra.ie/christmas-strike-alerts-at-eight-spanish-airports/; reclamea.com | https://reclamea.com/guias/huelga-barajas/; aeropuertosenred.com | https://www.aeropuertosenred.com/noticias/aeropuerto-barcelona/las-huelgas-que-afectan-a-los-aeropuertos-espanoles-esta-navidad/; volclaim.com | https://www.volclaim.com/en/air-travel-news/christmas-2026-airport-strikes-calendar.html; pixidia.com | https://pixidia.com/en/madrid-barajas-baggage-strike-2027/; catalunyainfo.com | https://www.catalunyainfo.com/en/guides/strikes-spain/; autonocion.com | https://www.autonocion.com/huelga-indefinida-camiones-autobuses-15-enero-jubilacion-anticipada/; camionactualidad.es | https://www.camionactualidad.es/destacadas-noticias/item/11906-huelga-transporte-indefinida-15-enero-2027; telefonos.es | https://telefonos.es/huelga-transporte-23-24-diciembre-desconvocada-paquete; herqles.com | https://herqles.com/2026/12/16/huelga-indefinida-transporte-15-enero/
+sources: transportes.gob.es | https://www.transportes.gob.es/aviacion-civil/informacion-util-al-pasajero/huelga-servicios-minimos; reclamea.com | https://reclamea.com/guias/huelga-vuelo-indemnizacion/; estrelladigital.es | https://www.estrelladigital.es/sociedad/consumo/huelga-controladores-saerco-navidad-servicios-minimos-aeropuertos-derechos-pasajeros/20261220194500455406.html; que.es | https://www.que.es/2026/12/20/huelga-controladores-saerco-navidad/; democrata.es | https://www.democrata.es/en/economy/strikes-at-airports-on-christmas-2026-the-eight-affected-airports-and-passengers-rights/; travelextra.ie | https://www.travelextra.ie/christmas-strike-alerts-at-eight-spanish-airports/; reclamea.com | https://reclamea.com/guias/huelga-barajas/; aeropuertosenred.com | https://www.aeropuertosenred.com/noticias/aeropuerto-barcelona/las-huelgas-que-afectan-a-los-aeropuertos-espanoles-esta-navidad/; volclaim.com | https://www.volclaim.com/en/air-travel-news/christmas-2026-airport-strikes-calendar.html; pixidia.com | https://pixidia.com/en/madrid-barajas-baggage-strike-2027/; catalunyainfo.com | https://www.catalunyainfo.com/en/guides/strikes-spain/; autonocion.com | https://www.autonocion.com/huelga-indefinida-camiones-autobuses-15-enero-jubilacion-anticipada/; camionactualidad.es | https://www.camionactualidad.es/destacadas-noticias/item/11906-huelga-transporte-indefinida-15-enero-2027; telefonos.es | https://telefonos.es/huelga-transporte-23-24-diciembre-desconvocada-paquete; herqles.com | https://herqles.com/2026/12/16/huelga-indefinida-transporte-15-enero/
 ---
-On 22 December 2026 there are 3 transport strikes under way in Spain, and 1 more is announced. We check this page several times a week and change it when a date moves or a strike is called off.
+On 24 December 2026 there are 2 transport strikes under way in Spain, and 1 more is announced. We check this page several times a week and change it when a date moves or a strike is called off.
 
 ## Strikes happening now
 
 | Dates | Where | Who is on strike |
-| 4 December 2026 – 7 January 2027 | Barcelona–El Prat Airport | Security screening staff (I-SEC, called by CSIF) |
 | From 17 April 2026, no end date | Seville, Jerez, A Coruña, Vigo, Madrid-Cuatro Vientos, Fuerteventura, Lanzarote and La Palma airports | SAERCO air traffic controllers (USCA and CCOO), open-ended |
 | From 24 January 2025, no end date | Madrid-Barajas Airport | Baggage system maintenance staff (Outsmart, called by ASC), open-ended |
-
-**Barcelona–El Prat Airport.** Queues at security can be long on strike days. Minimum service is 90%. Stoppages are registered for 22, 23, 24 and 31 December and for 1, 5, 6 and 7 January.
 
 **Seville, Jerez, A Coruña, Vigo, Madrid-Cuatro Vientos, Fuerteventura, Lanzarote and La Palma airports.** Minimum services are set until 31 January 2027 and are higher from 21 December to 10 January. The strike itself has no end date.
 
@@ -53,4 +50,5 @@ Yes, it happens often. Unions and companies may reach an agreement the day befor
 
 ## Finished or called off
 
+- 4 December 2026 – 7 January 2027: Barcelona–El Prat Airport. Called off on the night of 22 December after a deal between CSIF and I-SEC. The January dates are suspended and depend on the company keeping the agreement, so check again around 30 December
 - 23 December – 24 December 2026: Buses and road haulage across Spain. Called off on 16 December and moved to 15 January

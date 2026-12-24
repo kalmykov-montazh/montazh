@@ -4,6 +4,7 @@ date: 2026-12-12
 tema: Travel
 kind: news
 cta: flights, hotels, claim
+svezhee: 2026-12-20-spain-atc-strike-christmas-minimum-flights-21-december
 ---
 Air traffic controllers at the SAERCO-run towers have been on an open-ended strike since 17 April 2026, and the Transport Ministry has now set minimum services for the winter. The rules cover 1 December 2026 to 31 January 2027 at eight towers, including Lanzarote, Fuerteventura and La Palma in the Canary Islands. On the mainland the list adds Jerez, A Coruña, Madrid-Cuatro Vientos, Seville and Vigo. This matters most for Brits and Americans flying to the Canaries over Christmas, and for anyone connecting through Seville.
 

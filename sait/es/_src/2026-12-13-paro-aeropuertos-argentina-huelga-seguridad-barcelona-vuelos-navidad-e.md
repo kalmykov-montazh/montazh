@@ -4,6 +4,7 @@ date: 2026-12-13
 tema: Travel
 kind: news
 cta: flights, claim, transfer
+svezhee: 2026-12-01-huelga-seguridad-aeropuerto-barcelona-el-prat-navidad
 ---
 Si vuelas entre Latinoamérica y España estas Navidades, hay dos conflictos laborales que conviene tener presentes. En Argentina, el sindicato ATE ha anunciado medidas de fuerza del 15 al 31 de diciembre en 24 aeropuertos, entre ellos Ezeiza y Aeroparque. En Barcelona, el personal de control de seguridad de El Prat iniciaría una huelga indefinida el 21 de diciembre, en principio hasta el 7 de enero, si no hay acuerdo antes del 20.
 

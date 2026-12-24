@@ -116,6 +116,40 @@ for _r in Path('robot/statyi_ochered').glob('*/ru/*.md'):
 import kg_v2 as _kg
 for _z, _t2 in (('Автономы с оборотом до 85 000 € смогут сдавать НДС раз в год', 'dengi'), ('Рождественский ужин самый дорогой в Европе', 'zhizn'), ('Аренда авто в аэропорту', 'transport'), ('Кибератака на дорожную службу', 'transport')):
     if _kg.topic_by_text(_z)[0] != _t2: bad.append(f'рубрика не та: {_z} → {_kg.topic_by_text(_z)[0]}')
+# 24.12.2026: у каждой статьи на 4 языках своё фото, и оно же в разметке; у снимков есть файл и подпись на 4 языках
+import foto_temy as _ft
+for _k, _v in _ft.PODPISI.items():
+    if not _os.path.exists(f'sait/foto/tema/{_k}.jpg') or len(_v) != 4: bad.append(f'фото темы {_k}: нет файла или подписи')
+for _r2, _f2 in _ft.PRAVILA:
+    if _f2 not in _ft.PODPISI: bad.append(f'фото темы: правило ведёт на {_f2}, такого нет')
+for _p in [x for m in ('sait/en/guides', 'sait/es/guias', 'sait/polezno', 'sait/polezno/ua') for x in _gl.glob(m + '/*.html') if not x.endswith('index.html')]:
+    _t = open(_p, encoding='utf-8').read()
+    if '"dateModified"' in _t and ('"image"' not in _t or 'content="https://kalmykovgroup.com/og.jpg"' in _t): bad.append(f'{_p}: нет своей картинки в разметке')
+# 24.12.2026: карта для Google Новостей: 2 последних дня, без старых
+import datetime as _dt
+with _tf.TemporaryDirectory() as _d:
+    _os.makedirs(_d + '/en/guides')
+    for _n in ('2026-12-23-a', '2026-12-01-b'): open(f'{_d}/en/guides/{_n}.html', 'w').write(f'<html lang="en"><h1>A &amp; B</h1>"datePublished": "{_n[:10]}"')
+    open(_d + '/sitemap.xml', 'w').write(''.join(f'<url><loc>https://kalmykovgroup.com/en/guides/{x}</loc></url>' for x in ('2026-12-23-a', '2026-12-01-b')))
+    _st, _sr.SAIT = _sr.SAIT, _d; _add = _sr.novosti_google(_dt.date(2026, 12, 24)); _sr.SAIT = _st
+    if len(_add) != 1 or 'A &amp; B' not in _add[0]: bad.append(f'карта Google Новостей не та: {_add}')
+# 24.12.2026: одна история — одна страница: робот EN/ES переписывает прежний адрес, копия ведёт на главную, чужое имя не проходит
+sys.path.insert(0, 'tools')
+import ast as _ast
+_ns = dict(re=re, Path=Path, ROOT=Path('.'), DAY='2026-12-24')
+exec(compile(_ast.Module([x for x in _ast.parse(open('tools/novosti_robot.py', encoding='utf-8').read()).body if isinstance(x, _ast.FunctionDef) and x.name in ('enes_obnovit', 'enes_slit', 'enes_spisok')], []), 'enes', 'exec'), _ns)
+with _tf.TemporaryDirectory() as _d:
+    Path(_d, '2026-12-01-a.md').write_text('title: S\ndate: 2026-12-01\nalt_es: x\n---\nold', 'utf-8'); Path(_d, '2026-12-05-b.md').write_text('title: K\nglavnaya: 2026-12-01-a\n---\nold', 'utf-8')
+    _g = lambda s: _ns['enes_obnovit']('EN', s, _d)
+    if _g('ФАЙЛ: x\ntitle: t\n---\n') is not None or _g('ОБНОВИТЬ: ../../x.md\n---\n') is not False or _g('ОБНОВИТЬ: 2026-12-05-b.md\n---\n').name != '2026-12-01-a.md': bad.append('enes_obnovit работает не так')
+    _s2 = _ns['enes_slit']('ОБНОВИТЬ: 2026-12-01-a.md\ntitle: N: 1\ndate: 2026-12-24\n---\nnew', Path(_d, '2026-12-01-a.md').read_text('utf-8'))
+    if _s2 != 'title: N: 1\nalt_es: x\ndate: 2026-12-01\nupdated: 2026-12-24\n---\nnew' and sorted(_s2.split('\n')) != sorted('title: N: 1\nalt_es: x\ndate: 2026-12-01\nupdated: 2026-12-24\n---\nnew'.split('\n')): bad.append(f'enes_slit: {_s2}')
+if 'barcelona' not in _ns['enes_spisok']('en'): bad.append('enes_spisok пуст')
+# 24.12.2026: очередь индексации: страницы услуг впереди
+_src = open('scripts/gsc_robot.py', encoding='utf-8').read(); _n3 = dict(re=re)
+exec(_src[_src.index('def vazhnost'):_src.index('def zakryt_ochered')], _n3)
+_q = ['# x'] + [f'2026-12-1{i} | https://kalmykovgroup.com{u} |' for i, u in enumerate(('/novosti/2026-12-01-a', '/polezno/b', '/yuristy/'))]
+if [x.split('.com')[-1] for x in _n3['po_vazhnosti'](list(_q))] != ['# x', '/yuristy/ |', '/polezno/b |', '/novosti/2026-12-01-a |']: bad.append('очередь индексации: порядок не тот')
 with _tf.TemporaryDirectory() as _d:
     _o = _os.path.abspath('tools/otpravit.sh')
     _sh = f"""set -e; cd {_d}; export GIT_AUTHOR_NAME=t GIT_AUTHOR_EMAIL=t@t GIT_COMMITTER_NAME=t GIT_COMMITTER_EMAIL=t@t PAUZA=0

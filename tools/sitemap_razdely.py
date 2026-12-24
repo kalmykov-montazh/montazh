@@ -40,8 +40,29 @@ def dopisat():
     return add
 
 
+def novosti_google(segodnya=None):
+    """24.12.2026: карта для Google Новостей: только новости за 2 последних дня, 4 языка. Google ходит в неё чаще, чем в общую."""
+    import datetime, html
+    den = segodnya or (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=1)).date(); out = []
+    for u in re.findall(r'<loc>([^<]+)</loc>', open(os.path.join(SAIT, 'sitemap.xml'), encoding='utf-8').read()):
+        put = re.sub(r'^https?://[^/]+/', '', u); m = re.search(r'/(20\d\d-\d\d-\d\d)-', '/' + put)
+        if not m or not 0 <= (den - datetime.date.fromisoformat(m.group(1))).days <= 2: continue
+        p = os.path.join(SAIT, put + '.html')
+        if not os.path.exists(p): continue
+        t = open(p, encoding='utf-8').read()
+        z = re.search(r'<h1[^>]*>(.*?)</h1>', t, re.S); l = re.search(r'<html lang="([a-z]{2})', t); d = re.search(r'"datePublished": ?"([^"]+)"', t)
+        if not z or not l: continue
+        zag = html.escape(html.unescape(re.sub(r'<[^>]+>', '', z.group(1)).strip()), quote=False)
+        out.append(f'  <url><loc>{u}</loc><news:news><news:publication><news:name>Kalmykov Group</news:name><news:language>{l.group(1)}</news:language></news:publication>'
+                   f'<news:publication_date>{d.group(1) if d else m.group(1)}</news:publication_date><news:title>{zag}</news:title></news:news></url>')
+    new = HEAD.replace('0.9">', '0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">') + '\n'.join(out) + '\n</urlset>\n'
+    p = os.path.join(SAIT, 'sitemap-news.xml')
+    if not os.path.exists(p) or open(p, encoding='utf-8').read() != new: open(p, 'w', encoding='utf-8').write(new)
+    print('sitemap-news:', len(out)); return out
+
+
 def main():
-    dopisat()
+    dopisat(); novosti_google()
     s = open(os.path.join(SAIT, 'sitemap.xml'), encoding='utf-8').read()
     kuchi = {r: [] for r in RAZDELY}
     for blok, loc in re.findall(r'(<url>\s*<loc>([^<]+)</loc>.*?</url>)', s, re.S):

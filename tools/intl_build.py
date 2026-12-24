@@ -665,11 +665,20 @@ def trust_box(lang, a):
     lst = f'<ul>{li}</ul>' if li else ''
     return f'<div class="trust" style="margin:18px 0 0;padding:14px 16px;border:1px solid #E3E8EF;border-radius:14px;font-size:14.5px"><b style="display:block;margin-bottom:6px">{h}</b><p style="margin:0"><b>{chk}.</b> {who}</p>{lst}</div>'
 
+def svezhee_box(lang, x, gl=False):
+    if not x: return ''
+    t = 'There is newer information on this story:' if lang == 'en' else 'Hay información más reciente sobre este tema:'
+    return f'<p{" data-glavnaya" if gl else ""} style="margin:14px 0;padding:12px 16px;border-left:4px solid #D6B25E;background:#FBF7EC;border-radius:8px">{t} <a href="{art_url(lang, x["slug"])}"><b>{esc(x["title"])}</b></a></p>'
+
 @og_foto
 def article_page(lang, a, items):
+    import foto_temy
+    # 24.12.2026: одно событие — одна страница. «glavnaya:» в шапке: Google считает главной ту страницу, эту в поиск не просим.
+    # «svezhee:» — просто ссылка наверху на новость посвежее. Данные Google: первая страница о забастовке в Барселоне собрала 202 показа, 7 следующих вместе 42
+    gl = next((x for x in items if x['slug'] == a.get('glavnaya')), None); sv = gl or next((x for x in items if x['slug'] == a.get('svezhee')), None)
     u = UI[lang]
-    canon = art_url(lang, a['slug'])
-    alts = alts_for(lang, a)
+    canon = art_url(lang, (gl or a)['slug'])
+    alts = {} if gl else alts_for(lang, a)
     ld = {"@context": "https://schema.org", "@type": "NewsArticle" if a['kind'] == 'news' else "Article",
           "headline": a['title'], "description": a.get('description', ''), "inLanguage": lang,
           "datePublished": a['date'], "dateModified": a.get('updated', a['date']),
@@ -681,13 +690,13 @@ def article_page(lang, a, items):
                      f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n')
     import pohozhie   # 24.12.2026: близкие гайды вместо одних и тех же последних статей
     gaidy = [x for x in items if x['kind'] != 'news']
-    more = pohozhie.podobrat(a, gaidy, 4) + [x for x in items if x['kind'] == 'news' and x['slug'] != a['slug']][:1]
+    more = pohozhie.podobrat(a, gaidy, 4) + [x for x in items if x['kind'] == 'news' and x['slug'] != a['slug'] and not x.get('glavnaya')][:1]
     more_html = ''.join(f'<li><a href="{art_url(lang, x["slug"])}"><b>{esc(x["title"])}</b></a></li>' for x in more)
     kind = u['news_lbl'] if a['kind'] == 'news' else u['guide_lbl']
     return (head + '<body class="v-c"><div class="wrap">'
             f'<div class="topbar"><a href="/{lang}/{u["art"]}/" >{u["back"]}</a>{langsw(lang, alts)}</div>'
             f'<article class="art"><p class="meta"><span class="kind">{kind}</span>{u["updated"]}: {a.get("updated", a["date"])}</p>'
-            f'<h1>{esc(a["title"])}</h1>{usluga_top(lang, a, after_first_p(render(a["body"]), promo_top(lang, a)))}{promo_box(lang, a)}{book_box(lang, a.get("cta", ""), a.get("slug", ""))}{trust_box(lang, a)}<p class="adn">{u["ad"]}</p></article>'
+            f'<h1>{esc(a["title"])}</h1>{svezhee_box(lang, sv, bool(gl))}{usluga_top(lang, a, after_first_p(render(foto_temy.vstavit(a["slug"], a["body"], lang)), promo_top(lang, a)))}{promo_box(lang, a)}{book_box(lang, a.get("cta", ""), a.get("slug", ""))}{trust_box(lang, a)}<p class="adn">{u["ad"]}</p></article>'
             + pin_box(lang, a)
             + (f'<section class="art"><h2 style="margin-top:0">{u["read_also"]}</h2><ul class="alist">{more_html}</ul></section>' if more else '')
             + foot(lang) + '</div></body></html>\n')
@@ -830,7 +839,7 @@ def main():
             if f.stem not in keep and f.name != 'index.html': f.unlink()
         for a in items:
             (d / UI[lang]['art'] / f'{a["slug"]}.html').write_text(article_page(lang, a, items), encoding='utf-8')
-            urls.append((art_url(lang, a['slug']), a.get('updated', a['date'])))
+            if not a.get('glavnaya'): urls.append((art_url(lang, a['slug']), a.get('updated', a['date'])))
         (d / UI[lang]['art'] / 'index.html').write_text(list_page(lang, items), encoding='utf-8')
         h, miss = home_page(lang, items)
         (d / 'index.html').write_text(h, encoding='utf-8')

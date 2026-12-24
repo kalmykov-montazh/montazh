@@ -4,6 +4,7 @@ date: 2026-12-22
 tema: Travel
 kind: news
 cta: transfer, hotels, claim
+glavnaya: 2026-12-01-barcelona-airport-security-strike-3-december-7-january
 ---
 Security guards at Barcelona airport resumed a strike on Monday that could last until January. Long queues formed again on Tuesday 22 December at the T1 security checkpoints. If you fly out of Barcelona in the coming days, plan to reach the airport earlier than usual, because the real risk is missing your flight in the security line.
 

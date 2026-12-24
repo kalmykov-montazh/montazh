@@ -71,7 +71,10 @@ def og_foto(fn):
     def w(*a, **k):
         s = fn(*a, **k)
         m = re.search(r'<figure class="foto"[^>]*><img src="([^"]+)"', s)
-        return s.replace(f'{BASE}/og.jpg', BASE + m.group(1), 1) if m else s
+        if not m: return s
+        # 24.12.2026: картинка и в разметке Article/NewsArticle, иначе Google её не берёт
+        s = s.replace(f'{BASE}/og.jpg', BASE + m.group(1), 1)
+        return s if '"image"' in s else re.sub(r'("dateModified": )', lambda x: f'"image": ["{BASE}{m.group(1)}"], ' + x.group(1), s, count=1)
     return w
 
 def render(body):
@@ -94,7 +97,7 @@ def render(body):
         l = raw.strip()
         if not l: flush(); continue
         if l.startswith('### '): flush(); out.append(f'<h3>{inline(l[4:])}</h3>'); continue  # 26.11.2026: вопросы FAQ
-        m = re.fullmatch(r'!\[([^\]]+)\]\((/foto/[\w.-]+)\)', l)   # 18.12.2026: наши фото «![подпись](/foto/файл.jpg)», подпись = alt для Google Картинок
+        m = re.fullmatch(r'!\[([^\]]+)\]\((/foto/[\w./-]+)\)', l)   # 18.12.2026: наши фото «![подпись](/foto/файл.jpg)», подпись = alt для Google Картинок
         if m: flush(); out.append(foto(m.group(1), m.group(2))); continue
         if l.startswith('|') and l.endswith('|'):   # 18.12.2026: таблицы «| a | b |», первая строка — шапка
             if kind != 'table': flush(); kind = 'table'
@@ -429,6 +432,7 @@ def article(a, items, lang='ru', ua_ok=False):
         if l.strip().startswith('Реклама'): ad = l.strip()
         else: body_lines.append(l)
     body = '\n'.join(body_lines)
+    import foto_temy; body = foto_temy.vstavit(a['slug'], body, lang)   # 24.12.2026
     ad_html = f'<br><span style="font-size:11px;color:#8a94a0">{esc(ad)}</span>' if ad else ''
     import pohozhie; blizkie = pohozhie.podobrat(a, items, 6)   # 24.12.2026: близкие по смыслу, на каждую статью есть ссылка
     if lang == 'uk':  # 26.11.2026: в украинской статье — украинские заголовки и украинские версии, где они есть

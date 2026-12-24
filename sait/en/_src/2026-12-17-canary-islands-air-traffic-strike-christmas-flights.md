@@ -4,6 +4,7 @@ date: 2026-12-17
 tema: Travel
 kind: news
 cta: flights, claim
+svezhee: 2026-12-20-spain-atc-strike-christmas-minimum-flights-21-december
 ---
 Spain's long-running air traffic control strike at privately run airport towers will continue into the Christmas holidays, and the government has set strike minimums to 31 January. The Saerco controllers' indefinite strike began on 17 April. It matters most if you are flying to or from Lanzarote, Fuerteventura or La Palma, or taking a domestic flight through Seville, Jerez, A Coruña, Vigo or Madrid Cuatro Vientos. The ministry estimates that more than 3.4 million passengers could be affected in December and January.
 

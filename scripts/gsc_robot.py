@@ -34,6 +34,22 @@ def karta():
     return out
 
 
+def vazhnost(l):
+    """Что просить у Google первым: страницы, где человек оставляет заявку, потом гайды и статьи, потом новости и чужие сайты."""
+    p = re.sub(r'^.*?https://kalmykovgroup\.com', '', l).split(' ')[0]
+    if 'kalmykovgroup.com' not in l: return 3
+    if re.search(r'/20\d\d-\d\d-\d\d-', p): return 2
+    return 1 if re.match(r'/(polezno|gaidy|en/guides|es/guias)/', p) else 0
+
+
+def po_vazhnosti(stroki):
+    """24.12.2026: ждущие строки меняются местами между собой: важные выше. Закрытые строки и текст стоят где стояли."""
+    zhdut = re.compile(r'\d{4}-\d\d-\d\d \| https://\S+ \|\s*$')
+    mesta = [i for i, l in enumerate(stroki) if zhdut.match(l)]
+    for i, l in zip(mesta, sorted((stroki[i] for i in mesta), key=vazhnost)): stroki[i] = l
+    return stroki
+
+
 def zakryt_ochered(vzyato):
     """24.12.2026: строки robot/indeksaciya_ochered.md, которые Google уже взял сам, закрываем здесь: задачи не тратят на них время и квоту.
     Формат тот же, что пишут задачи: «дата | адрес | ДД.ММ уже в индексе». Возвращает (закрыто, ждут)."""
@@ -45,7 +61,8 @@ def zakryt_ochered(vzyato):
         if m and m.group(2) in vzyato: l = f'{m.group(1)} {today[8:10]}.{today[5:7]} уже в индексе'; n += 1
         elif m: zhdut += 1
         out.append(l)
-    if n: open(p, 'w', encoding='utf-8').write('\n'.join(out))
+    byl = list(out); out = po_vazhnosti(out)
+    if n or out != byl: open(p, 'w', encoding='utf-8').write('\n'.join(out))
     return n, zhdut
 
 
