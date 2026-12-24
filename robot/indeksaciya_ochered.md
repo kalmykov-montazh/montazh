@@ -118,7 +118,7 @@
 2026-12-18 | https://kalmykovgroup.com/polezno/nalog-pri-pokupke-kvartiry-valensiya | 
 2026-12-18 | https://kalmykovgroup.com/polezno/rasprodazhi-v-ispanii-yanvar-2027 | 24.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/polezno/sezd-so-semnoy-kvartiry-ranshe-sroka | 
-2026-12-18 | https://kalmykovgroup.com/polezno/skolko-deneg-nuzhno-chtoby-zaehat-v-kvartiru-valensiya | 
+2026-12-18 | https://kalmykovgroup.com/polezno/skolko-deneg-nuzhno-chtoby-zaehat-v-kvartiru-valensiya | 24.12 запрошено
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/chto-derzhat-doma-na-sluchay-otklyucheniya-sveta | 
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/kak-proverit-hozyaina-kvartiry-v-ispanii | 24.12 запрошено
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/nalog-pri-pokupke-kvartiry-valensiya | 
