@@ -75,6 +75,8 @@ def build(check=False):
     s = re.sub(r'(<nav class="langsw"[^>]*>)(.*?)(</nav>)', lambda m: m.group(1) + re.sub(r' class="on"', '', m.group(2)).replace('href="ua.html"', 'class="on" href="ua.html"', 1).replace('href="/ua"', 'class="on" href="/ua"', 1) + m.group(3), s, flags=re.S)
     # 24.12.2026: у обложек гайдов есть украинские версии: файл sait/img/d/c-<ключ>-ua.webp лежит рядом — ставим его сам
     s = re.sub(r'/img/d/(c-[a-z0-9]+(?:-t)?)\.webp', lambda m: f'/img/d/{m.group(1)}-ua.webp' if (SITE / 'img/d' / (m.group(1) + '-ua.webp')).exists() else m.group(0), s)
+    # 24.12.2026: ссылки от корня сайта, иначе по адресу /ua/ (с чертой на конце) они вели в /ua/… и давали ошибку
+    s = re.sub(r'(href|src)="(aviso-legal\.html|cookies\.html|index\.html|kalmykov\.vcf|privacidad\.html|photo\.jpeg|otzyvy/)', r'\1="/\2', s)
     (SITE / 'ua.html').write_text(s, encoding='utf-8')
     miss = list(dict.fromkeys(miss))
     if check:
