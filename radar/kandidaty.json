@@ -1,10 +1,10 @@
 {
- "obnovleno": "2026-12-24T20:42Z",
+ "obnovleno": "2026-12-24T21:02Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 10 свежих",
-  "RTVE: 0 подходящих из 64 свежих",
-  "El País: 0 подходящих из 9 свежих",
+  "EFE: 2 подходящих из 12 свежих",
+  "RTVE: 0 подходящих из 100 свежих",
+  "El País: 0 подходящих из 8 свежих",
   "El Mundo: 3 подходящих из 17 свежих",
   "20minutos: 2 подходящих из 12 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
@@ -40,7 +40,7 @@
    ]
   },
   {
-   "tema": "El recuerdo de Adamuz y Urda, la crisis de la vivienda y la llamada a la concordia: lee íntegro el texto",
+   "tema": "El recuerdo de Adamuz y Urda, la crisis de la vivienda y una llamada a la concordia: lee íntegro el discurso de Navidad de Felipe VI",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -48,12 +48,19 @@
    "pervoe": "2026-12-24T20:10Z",
    "poslednee": "2026-12-24T20:10Z",
    "ssylki": [
+    "https://www.20minutos.es/nacional/recuerdo-adamuz-urda-crisis-vivienda-una-llamada-concordia-lee-integro-discurso-navidad-felipe-vi_7077596_0.html",
     "https://www.20minutos.es/nacional/recuerdo-adamuz-urda-crisis-vivienda-una-llamada-concordia-lee-integro-discurso-navidad-felipe-vi_7077596_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "El recuerdo de Adamuz y Urda, la crisis de la vivienda y la llamada a la concordia: lee íntegro el texto",
+     "ssylka": "https://www.20minutos.es/nacional/recuerdo-adamuz-urda-crisis-vivienda-una-llamada-concordia-lee-integro-discurso-navidad-felipe-vi_7077596_0.html",
+     "vremya": "2026-12-24T20:10Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El recuerdo de Adamuz y Urda, la crisis de la vivienda y una llamada a la concordia: lee íntegro el discurso de Navidad de Felipe VI",
      "ssylka": "https://www.20minutos.es/nacional/recuerdo-adamuz-urda-crisis-vivienda-una-llamada-concordia-lee-integro-discurso-navidad-felipe-vi_7077596_0.html",
      "vremya": "2026-12-24T20:10Z"
     }
