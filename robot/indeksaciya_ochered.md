@@ -198,3 +198,5 @@
 2026-12-24 | https://obmen-gagarina.site/ru/kurs-dolara-kharkiv | 
 2026-12-24 | https://obmen-gagarina.site/ru/kurs-yevro-kharkiv | 
 2026-12-24 | https://obmen-gagarina.site/ru/korysne/yaku-valyutu-braty-za-kordon | 
+2026-12-24 | https://obmen-gagarina.site/korysne/kurs-kupivli-i-prodazhu-valyuty | 
+2026-12-24 | https://obmen-gagarina.site/ru/korysne/kurs-kupivli-i-prodazhu-valyuty | 
