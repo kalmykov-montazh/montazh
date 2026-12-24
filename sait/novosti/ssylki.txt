@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+24.12 ДГТ продлила сроки штрафов и прав | https://kalmykovgroup.com/novosti/2026-12-24-iz-za-kiberataki-dgt-prodlila-sroki-po-shtrafam-i-voditelski | полная
 24.12 Взлом Endesa данные клиентов | https://kalmykovgroup.com/novosti/2026-12-24-u-klientov-endesa-ukrali-imena-telefony-i-nomera-dokumentov | полная
 24.12 Налог на вторую квартиру 2027 | https://kalmykovgroup.com/novosti/2026-12-24-nalog-za-vtoruyu-kvartiru-s-1-yanvarya-schitayut-inache-komu | полная
 23.12 Магазины в Сочельник и Рождество | https://kalmykovgroup.com/novosti/2026-12-23-zavtra-za-produktami-v-mercadona-nado-uspet-do-18-chasov | полная
@@ -38,4 +39,3 @@
 14.12 Выселений за квартал меньше | https://kalmykovgroup.com/novosti/2026-12-14-vyseleniy-iz-za-dolgov-po-arende-na-40-8-menshe-chem-god-naz | полная
 14.12 Умер Паскуаль Марагаль | https://kalmykovgroup.com/novosti/2026-12-14-umer-paskual-maragal-mer-barselony-vremen-olimpiady-1992-god | полная
 13.12 Санчес и Фейхоо передача власти | https://kalmykovgroup.com/novosti/2026-12-13-93-prosby-ot-pp-i-pervaya-vstrecha-sanchesa-s-feyhoo | полная
-12.12 Некому заменить пенсионеров | https://kalmykovgroup.com/novosti/2026-12-12-do-2040-goda-na-pensiyu-v-ispanii-uydut-4-7-milliona-rabotni | полная
