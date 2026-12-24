@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-24T13:37Z",
+ "obnovleno": "2026-12-24T13:57Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 11 свежих",
-  "RTVE: 1 подходящих из 31 свежих",
-  "El País: 1 подходящих из 4 свежих",
-  "El Mundo: 1 подходящих из 7 свежих",
-  "20minutos: 2 подходящих из 19 свежих",
-  "Europa Press: 2 подходящих из 4 свежих",
+  "EFE: 1 подходящих из 9 свежих",
+  "RTVE: 2 подходящих из 43 свежих",
+  "El País: 0 подходящих из 3 свежих",
+  "El Mundo: 2 подходящих из 8 свежих",
+  "20minutos: 1 подходящих из 14 свежих",
+  "Europa Press: 1 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -86,6 +86,64 @@
    ]
   },
   {
+   "tema": "La DGT amplía los plazos de todos los trámites telemáticos tras el ciberataque sufrido hace unos días - RTVE.es",
+   "izdaniy": 4,
+   "izdaniya": [
+    "20minutos",
+    "El País",
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-24T09:55Z",
+   "poslednee": "2026-12-24T13:21Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
+    "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
+    "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
+    "https://www.europapress.es/sociedad/noticia-dgt-amplia-plazos-todos-tramites-ciberataque-lunes-restablecer-servicio-20261224105859.html",
+    "https://elpais.com/espana/2026-12-24/la-dgt-amplia-los-plazos-para-pagar-multas-y-hacer-gestiones-tras-sufrir-un-ciberataque.html",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxORFp1TXZmOWdqUW51QU9OWjR3ZTdnRmJiQ2IwQVFkdVJXTkpxQ1I0TVplR0VlMElzU1dfVU53ejlIVVFzLVNldk5JbDRKa3phV0NYUG54dkR0aEZTMGhSTHk2Q2hUOGh3X2JrTEo4VEl0cFdWc19iVzFwa21kZVliTVhIUkk5RHBkNWJBREdCRHRQdjNvYXMxYjN4YlZTWExJeUVvMDBrcUVTSjdN?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La DGT amplía el plazo para pagar las multas y realizar otros trámites tras sufrir un ciberataque",
+     "ssylka": "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
+     "vremya": "2026-12-24T09:55Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "La DGT amplía el plazo para pagar las multas y realizar otros trámites tras el ciberataque del lunes",
+     "ssylka": "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
+     "vremya": "2026-12-24T09:55Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "La DGT amplía el plazo para pagar las multas y realizar otros trámites tras el ciberataque sufrido el pasado lunes",
+     "ssylka": "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
+     "vremya": "2026-12-24T09:55Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "La DGT amplía los plazos de todos sus trámites tras el ciberataque del lunes hasta restablecer el servicio",
+     "ssylka": "https://www.europapress.es/sociedad/noticia-dgt-amplia-plazos-todos-tramites-ciberataque-lunes-restablecer-servicio-20261224105859.html",
+     "vremya": "2026-12-24T09:58Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "La DGT amplía los plazos para pagar multas y hacer gestiones tras sufrir un ciberataque",
+     "ssylka": "https://elpais.com/espana/2026-12-24/la-dgt-amplia-los-plazos-para-pagar-multas-y-hacer-gestiones-tras-sufrir-un-ciberataque.html",
+     "vremya": "2026-12-24T11:27Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "La DGT amplía los plazos de todos los trámites telemáticos tras el ciberataque sufrido hace unos días - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORFp1TXZmOWdqUW51QU9OWjR3ZTdnRmJiQ2IwQVFkdVJXTkpxQ1I0TVplR0VlMElzU1dfVU53ejlIVVFzLVNldk5JbDRKa3phV0NYUG54dkR0aEZTMGhSTHk2Q2hUOGh3X2JrTEo4VEl0cFdWc19iVzFwa21kZVliTVhIUkk5RHBkNWJBREdCRHRQdjNvYXMxYjN4YlZTWExJeUVvMDBrcUVTSjdN?oc=5",
+     "vremya": "2026-12-24T13:21Z"
+    }
+   ]
+  },
+  {
    "tema": "Las víctimas de la dana bajan de 234 a 233 al estimar la Audiencia de Valencia un recurso de Argüeso",
    "izdaniy": 3,
    "izdaniya": [
@@ -122,56 +180,6 @@
    ]
   },
   {
-   "tema": "La DGT amplía los plazos para pagar multas y hacer gestiones tras sufrir un ciberataque",
-   "izdaniy": 3,
-   "izdaniya": [
-    "20minutos",
-    "El País",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-24T09:55Z",
-   "poslednee": "2026-12-24T11:27Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
-    "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
-    "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
-    "https://www.europapress.es/sociedad/noticia-dgt-amplia-plazos-todos-tramites-ciberataque-lunes-restablecer-servicio-20261224105859.html",
-    "https://elpais.com/espana/2026-12-24/la-dgt-amplia-los-plazos-para-pagar-multas-y-hacer-gestiones-tras-sufrir-un-ciberataque.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La DGT amplía el plazo para pagar las multas y realizar otros trámites tras sufrir un ciberataque",
-     "ssylka": "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
-     "vremya": "2026-12-24T09:55Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La DGT amplía el plazo para pagar las multas y realizar otros trámites tras el ciberataque del lunes",
-     "ssylka": "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
-     "vremya": "2026-12-24T09:55Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La DGT amplía el plazo para pagar las multas y realizar otros trámites tras el ciberataque sufrido el pasado lunes",
-     "ssylka": "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
-     "vremya": "2026-12-24T09:55Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "La DGT amplía los plazos de todos sus trámites tras el ciberataque del lunes hasta restablecer el servicio",
-     "ssylka": "https://www.europapress.es/sociedad/noticia-dgt-amplia-plazos-todos-tramites-ciberataque-lunes-restablecer-servicio-20261224105859.html",
-     "vremya": "2026-12-24T09:58Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "La DGT amplía los plazos para pagar multas y hacer gestiones tras sufrir un ciberataque",
-     "ssylka": "https://elpais.com/espana/2026-12-24/la-dgt-amplia-los-plazos-para-pagar-multas-y-hacer-gestiones-tras-sufrir-un-ciberataque.html",
-     "vremya": "2026-12-24T11:27Z"
-    }
-   ]
-  },
-  {
    "tema": "Adelante Andalucía, Bildu, ERC, Junts y BNG plantan al Rey y no acudirán a las consultas para la investidura de Feijóo",
    "izdaniy": 2,
    "izdaniya": [
@@ -196,6 +204,26 @@
      "zagolovok": "Adelante Andalucía, Bildu, ERC, Junts y BNG plantan al Rey y no acudirán a las consultas para la investidura de Feijóo",
      "ssylka": "https://www.europapress.es/nacional/noticia-adelante-andalucia-bildu-erc-junts-bng-plantan-rey-no-acudiran-consultas-investidura-feijoo-20261224124447.html",
      "vremya": "2026-12-24T11:44Z"
+    }
+   ]
+  },
+  {
+   "tema": "La lluvia y la nieve vuelven el domingo tras un soleado y cálido inicio de Navidad",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-24T13:48Z",
+   "poslednee": "2026-12-24T13:48Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/24/6b2d2234e9cf4a3f148b4573.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La lluvia y la nieve vuelven el domingo tras un soleado y cálido inicio de Navidad",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/24/6b2d2234e9cf4a3f148b4573.html",
+     "vremya": "2026-12-24T13:48Z"
     }
    ]
   },
