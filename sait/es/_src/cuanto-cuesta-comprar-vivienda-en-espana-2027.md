@@ -78,4 +78,4 @@ Una vez comprado, el piso tiene sus propios gastos anuales. Son el IBI, la tasa 
 
 ## Calculadora y guía de compra
 
-Para no hacer todo esto a mano, hemos preparado una calculadora en Google Sheets. Metes el precio, la comunidad y los datos de la hipoteca, y te muestra los impuestos, todos los gastos, el dinero propio y la cuota año por año. Va junto con una guía de 20 páginas que explica la compra paso a paso, desde el NIE hasta las llaves y los primeros recibos
+Para no hacer todo esto a mano, hemos preparado una calculadora en Google Sheets. Metes el precio, la comunidad y los datos de la hipoteca, y te muestra los impuestos, todos los gastos, el dinero propio y la cuota año por año. Va junto con una guía de 21 páginas que explica la compra paso a paso, desde el NIE hasta las llaves y los primeros recibos

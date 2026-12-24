@@ -78,4 +78,4 @@ Once you own the flat, it has its own yearly costs. These are the IBI property t
 
 ## Calculator and buying guide
 
-To avoid doing all of this by hand, we built a calculator in Google Sheets. You enter the price, the region and your mortgage details, and it shows the taxes, every cost, the cash you need and the payment year by year. It comes with a 20-page guide that takes you through the purchase step by step, from the NIE to the keys and the first bills
+To avoid doing all of this by hand, we built a calculator in Google Sheets. You enter the price, the region and your mortgage details, and it shows the taxes, every cost, the cash you need and the payment year by year. It comes with a 21-page guide that takes you through the purchase step by step, from the NIE to the keys and the first bills

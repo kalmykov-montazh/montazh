@@ -513,7 +513,7 @@ PROMO_TX = {
              etsy=dict(fal=('https://kalmykovgroup.etsy.com/listing/4634074665', '¿Prefieres Etsy? Comprar en Etsy →'),
                        ren=('https://kalmykovgroup.etsy.com/listing/4634077443', '¿Prefieres Etsy? Comprar en Etsy →'),
                        # 11.12.2026: guía de compra y tabla de búsqueda de piso (Etsy)
-                       buy=('🏠 Guía Comprar Vivienda en España 2027 + calculadora', 'Guía de 20 páginas y calculadora en Google Sheets: ITP de las 17 comunidades, gastos, hipoteca y dinero propio año por año', '24,90 € · En Etsy', 'https://kalmykovgroup.etsy.com/listing/4636577752'),
+                       buy=('🏠 Guía Comprar Vivienda en España 2027 + calculadora', 'Guía de 21 páginas y calculadora en Google Sheets: ITP de las 17 comunidades, gastos, hipoteca y dinero propio año por año', '24,90 € · En Etsy', 'https://kalmykovgroup.etsy.com/listing/4636577752'),
                        hunt=('🔑 Tabla para buscar piso de alquiler 2027', 'Compara hasta 30 pisos por puntos, dinero para entrar, preguntas para la visita y documentos del inquilino. Google Sheets', '5,90 € · En Etsy', 'https://kalmykovgroup.etsy.com/listing/4636579210'),
                        ll=('📊 Tabla del Propietario 2027', 'Rentas por meses, gastos, amortización, modelo 210 por trimestres, reparaciones en 15 días y las normas de 2027. Google Sheets para hasta 5 viviendas', '9,90 € · En Etsy', 'https://kalmykovgroup.etsy.com/listing/4637306548'),
                        vl=('🌴 Guía Valencia en 3 días', 'Ruta hora a hora, qué comer, transporte, Fallas 2027, presupuesto y planificador. PDF para imprimir', '6,90 € · En Etsy', 'https://kalmykovgroup.etsy.com/listing/4637309379'),
@@ -532,7 +532,7 @@ PROMO_TX = {
              etsy=dict(fal=('https://kalmykovgroup.etsy.com/listing/4634073821', 'Prefer Etsy? Buy on Etsy →'),
                        ren=('https://kalmykovgroup.etsy.com/listing/4634081214', 'Prefer Etsy? Buy on Etsy →'),
                        # 11.12.2026: home buying guide and apartment hunting spreadsheet (Etsy)
-                       buy=('🏠 Home Buying Guide and Calculator Spain 2027', '20-page guide and a Google Sheets calculator: transfer tax in all 17 regions, costs, mortgage and the cash you need year by year', '€24.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4636577037'),
+                       buy=('🏠 Home Buying Guide and Calculator Spain 2027', '21-page guide and a Google Sheets calculator: transfer tax in all 17 regions, costs, mortgage and the cash you need year by year', '€24.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4636577037'),
                        hunt=('🔑 Apartment Hunting Spreadsheet Spain 2027', 'Compare up to 30 flats by score, move-in cash, viewing questions and tenant documents. Google Sheets', '€5.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4636578381'),
                        ll=('📊 Landlord Spreadsheet Spain 2027', 'Rent by month, costs, depreciation, Modelo 210 by quarter, 15-day repairs and the 2027 rules. Google Sheets for up to 5 flats', '€9.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4637305474'),
                        vl=('🌴 Valencia in 3 Days Travel Guide', 'Hour by hour route, what to eat, getting around, Fallas 2027, budget and a trip planner. Printable PDF', '€6.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4637308284'),
