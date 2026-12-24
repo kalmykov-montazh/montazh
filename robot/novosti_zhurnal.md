@@ -107,3 +107,4 @@
 - 24.12 12:36 | календарь забастовок: проверен, записей 5, изменилось: barcelona-security, saerco-atc, barajas-baggage, road-january
 - 24.12 12:36 | EN/ES: EN обновил «Barcelona airport security strike called off: no stoppages on 24 or 31 December» / ES обновил «Desconvocada la huelga de seguridad en El Prat: sin paros el 24 ni el 31 de diciembre» | проверка: скрипт чисто
 - 24.12 13:37 | экономика ek2: постов нет (ПОСТОВ: 0, ПРИЧИНА: сильной новой темы после 9:20 в найденном нет: пенсии из сегодняшнего BOE и скидка на топливо уже вы)
+- 24.12 16:59 | вечер | 👑 24 декабря: Сегодня в 9 вечера речь короля, а с 28-го встречи о новом премьере | политика и деньги | что будет дальше по датам и что с кошельком при смене правительства | пункты 1, 2, 3, 4 | Infobae, La Región, El Español, Canal Sur, Mundiario, Estrella Digital | знаков 2088 | проверка: скрипт чисто
