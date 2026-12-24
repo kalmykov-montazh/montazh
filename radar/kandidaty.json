@@ -1,48 +1,74 @@
 {
- "obnovleno": "2026-12-24T19:41Z",
+ "obnovleno": "2026-12-24T20:01Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 12 свежих",
-  "RTVE: 1 подходящих из 44 свежих",
-  "El País: 0 подходящих из 2 свежих",
-  "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 0 подходящих из 6 свежих",
+  "EFE: 1 подходящих из 7 свежих",
+  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "RTVE: 0 подходящих из 0 свежих",
+  "El País: 0 подходящих из 3 свежих",
+  "El Mundo: 3 подходящих из 14 свежих",
+  "20minutos: 1 подходящих из 12 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "La lluvia y la nieve regresan el domingo tras una Navidad casi primaveral",
-   "izdaniy": 2,
+   "tema": "Dentro de la mayor cárcel de Japón, que se está convirtiendo en una residencia de ancianos",
+   "izdaniy": 1,
    "izdaniya": [
-    "20minutos",
     "El Mundo"
    ],
-   "pervoe": "2026-12-24T13:48Z",
-   "poslednee": "2026-12-24T16:32Z",
+   "pervoe": "2026-12-24T19:49Z",
+   "poslednee": "2026-12-24T19:49Z",
    "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/24/6b2d2234e9cf4a3f148b4573.html",
-    "https://www.20minutos.es/nacional/lluvia-nieve-regresan-domingo-tras-una-navidad-casi-primaveral-una-dana-podria-dejar-fuertes-precipitaciones_7077643_0.html",
-    "https://www.20minutos.es/nacional/lluvia-nieve-regresan-domingo-tras-una-navidad-casi-primaveral-una-dana-podria-dejar-fuertes-precipitaciones_7077643_0.html"
+    "https://www.elmundo.es/internacional/2026/12/24/6af2f183fdddff4c0a8b459c.html"
    ],
    "zametki": [
     {
      "izd": "El Mundo",
-     "zagolovok": "La lluvia y la nieve vuelven el domingo tras un soleado y cálido inicio de Navidad",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/24/6b2d2234e9cf4a3f148b4573.html",
-     "vremya": "2026-12-24T13:48Z"
-    },
+     "zagolovok": "Dentro de la mayor cárcel de Japón, que se está convirtiendo en una residencia de ancianos",
+     "ssylka": "https://www.elmundo.es/internacional/2026/12/24/6af2f183fdddff4c0a8b459c.html",
+     "vremya": "2026-12-24T19:49Z"
+    }
+   ]
+  },
+  {
+   "tema": "Todo lo que subirá en 2027: alimentos, logística, hipotecas, SMI, telefonía...",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-24T19:49Z",
+   "poslednee": "2026-12-24T19:49Z",
+   "ssylki": [
+    "https://www.elmundo.es/economia/ahorro-y-consumo/2026/12/24/6a706817fdddff7f5a8b45a5.html"
+   ],
+   "zametki": [
     {
-     "izd": "20minutos",
-     "zagolovok": "La lluvia y la nieve regresan el domingo tras una Navidad casi primaveral: una DANA podría dejar fuertes precipitaciones",
-     "ssylka": "https://www.20minutos.es/nacional/lluvia-nieve-regresan-domingo-tras-una-navidad-casi-primaveral-una-dana-podria-dejar-fuertes-precipitaciones_7077643_0.html",
-     "vremya": "2026-12-24T16:32Z"
-    },
+     "izd": "El Mundo",
+     "zagolovok": "Todo lo que subirá en 2027: alimentos, logística, hipotecas, SMI, telefonía...",
+     "ssylka": "https://www.elmundo.es/economia/ahorro-y-consumo/2026/12/24/6a706817fdddff7f5a8b45a5.html",
+     "vremya": "2026-12-24T19:49Z"
+    }
+   ]
+  },
+  {
+   "tema": "La doble okupación a M., ex funcionario de Hacienda de 75 años, en el centro de Madrid: \"Toda la vida trabajando para el Estado y ahora me lo paga así\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-24T19:41Z",
+   "poslednee": "2026-12-24T19:41Z",
+   "ssylki": [
+    "https://www.elmundo.es/madrid/2026/12/24/6b2cf7cefc6c83a37b8b4576.html"
+   ],
+   "zametki": [
     {
-     "izd": "20minutos",
-     "zagolovok": "La lluvia y la nieve regresan el domingo tras una Navidad casi primaveral",
-     "ssylka": "https://www.20minutos.es/nacional/lluvia-nieve-regresan-domingo-tras-una-navidad-casi-primaveral-una-dana-podria-dejar-fuertes-precipitaciones_7077643_0.html",
-     "vremya": "2026-12-24T16:32Z"
+     "izd": "El Mundo",
+     "zagolovok": "La doble okupación a M., ex funcionario de Hacienda de 75 años, en el centro de Madrid: \"Toda la vida trabajando para el Estado y ahora me lo paga así\"",
+     "ssylka": "https://www.elmundo.es/madrid/2026/12/24/6b2cf7cefc6c83a37b8b4576.html",
+     "vremya": "2026-12-24T19:41Z"
     }
    ]
   },
@@ -67,6 +93,26 @@
    ]
   },
   {
+   "tema": "Comprobar Bonoloto: resultados de hoy, jueves 24 de diciembre de 2026",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-24T19:00Z",
+   "poslednee": "2026-12-24T19:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-jueves-24-diciembre-2026_7077655_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Comprobar Bonoloto: resultados de hoy, jueves 24 de diciembre de 2026",
+     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-jueves-24-diciembre-2026_7077655_0.html",
+     "vremya": "2026-12-24T19:00Z"
+    }
+   ]
+  },
+  {
    "tema": "Sorteo de la Lotería Bonoloto del 24/12/2026 - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
@@ -83,6 +129,33 @@
      "zagolovok": "Sorteo de la Lotería Bonoloto del 24/12/2026 - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPamJvbTRYbTNMSlVDUlppMzQ3YlpQSnl2bUVzekhCd3BRR2dKWVlGcnlEb1g0N014MmgwUUx5NmpnQkFRd2JRcGV5ZG50cjFKR1ZqbjRGSlRhcFdCM0RIYThKNWZONi1hVVN6SkJoWWVMa3FkNHJUMmNrdno3NnQ4dWtHMnZSWm5Rd0RVREZRNA?oc=5",
      "vremya": "2026-12-24T18:35Z"
+    }
+   ]
+  },
+  {
+   "tema": "La lluvia y la nieve regresan el domingo tras una Navidad casi primaveral",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-24T16:32Z",
+   "poslednee": "2026-12-24T16:32Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/lluvia-nieve-regresan-domingo-tras-una-navidad-casi-primaveral-una-dana-podria-dejar-fuertes-precipitaciones_7077643_0.html",
+    "https://www.20minutos.es/nacional/lluvia-nieve-regresan-domingo-tras-una-navidad-casi-primaveral-una-dana-podria-dejar-fuertes-precipitaciones_7077643_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La lluvia y la nieve regresan el domingo tras una Navidad casi primaveral: una DANA podría dejar fuertes precipitaciones",
+     "ssylka": "https://www.20minutos.es/nacional/lluvia-nieve-regresan-domingo-tras-una-navidad-casi-primaveral-una-dana-podria-dejar-fuertes-precipitaciones_7077643_0.html",
+     "vremya": "2026-12-24T16:32Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "La lluvia y la nieve regresan el domingo tras una Navidad casi primaveral",
+     "ssylka": "https://www.20minutos.es/nacional/lluvia-nieve-regresan-domingo-tras-una-navidad-casi-primaveral-una-dana-podria-dejar-fuertes-precipitaciones_7077643_0.html",
+     "vremya": "2026-12-24T16:32Z"
     }
    ]
   },
