@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-24T18:41Z",
+ "obnovleno": "2026-12-24T19:01Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 15 свежих",
-  "RTVE: 0 подходящих из 39 свежих",
+  "EFE: 0 подходящих из 13 свежих",
+  "RTVE: 0 подходящих из 36 свежих",
   "El País: 0 подходящих из 0 свежих",
-  "El Mundo: 0 подходящих из 1 свежих",
-  "20minutos: 0 подходящих из 13 свежих",
+  "El Mundo: 0 подходящих из 2 свежих",
+  "20minutos: 0 подходящих из 6 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -143,73 +143,6 @@
      "zagolovok": "Ya tenemos jersey navideño feo de Microsoft y hasta los copos de nieve son de Excel",
      "ssylka": "https://www.20minutos.es/tecnologia/fabricantes/jerseis-navidenos-feos-microsoft-2026-excel-clippy_7077512_0.html",
      "vremya": "2026-12-24T13:10Z"
-    }
-   ]
-  },
-  {
-   "tema": "La hora azul - La luz de la nieve - 24/12/26 - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-24T13:00Z",
-   "poslednee": "2026-12-24T13:00Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fQVF0Z09iWjFIR3UzR0tUMndzN2kxLW1URzFVTFgxWDB2T0dwT0ZyLU8wbmw3ZFAtRkl6TW5pN0FCZUFUUlJfNXZOcjBmckFjSGl5cW5IZWVscHFtZDR4OWc4ZlRwUzRCbDlvQ2g5UEI2dkU3ZHhRVzFNM3RLUQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "La hora azul - La luz de la nieve - 24/12/26 - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fQVF0Z09iWjFIR3UzR0tUMndzN2kxLW1URzFVTFgxWDB2T0dwT0ZyLU8wbmw3ZFAtRkl6TW5pN0FCZUFUUlJfNXZOcjBmckFjSGl5cW5IZWVscHFtZDR4OWc4ZlRwUzRCbDlvQ2g5UEI2dkU3ZHhRVzFNM3RLUQ?oc=5",
-     "vremya": "2026-12-24T13:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Sanidad amplía la alerta por semillas tóxicas y retira del mercado más de 80 productos de pimienta",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-24T12:49Z",
-   "poslednee": "2026-12-24T12:49Z",
-   "ssylki": [
-    "https://www.20minutos.es/salud/aesan-amplia-alerta-por-semillas-toxicas-retira-mas-80-productos-pimienta_7077559_0.html",
-    "https://www.20minutos.es/salud/aesan-amplia-alerta-por-semillas-toxicas-retira-mas-80-productos-pimienta_7077559_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La Aesan amplía la alerta por semillas tóxicas y retira más de 80 productos de pimienta",
-     "ssylka": "https://www.20minutos.es/salud/aesan-amplia-alerta-por-semillas-toxicas-retira-mas-80-productos-pimienta_7077559_0.html",
-     "vremya": "2026-12-24T12:49Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Sanidad amplía la alerta por semillas tóxicas y retira del mercado más de 80 productos de pimienta",
-     "ssylka": "https://www.20minutos.es/salud/aesan-amplia-alerta-por-semillas-toxicas-retira-mas-80-productos-pimienta_7077559_0.html",
-     "vremya": "2026-12-24T12:49Z"
-    }
-   ]
-  },
-  {
-   "tema": "Álvarez de Toledo a su homólogo ucraniano: «Que la fuerza no se imponga al Derecho» - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-24T12:43Z",
-   "poslednee": "2026-12-24T12:43Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2hFXzV1Mk80SjFLckpmc0JRVkZhYXFuY1RxRzh5QU5MbUNfRTlmYmJMNFZUSDc2NXpKNlNERjJ3elZybE11Y0V4ZkhfdUdyVEpRc3dzZmpQaE9kMHN4MGRudnVtTUZLdV95VjQ0MW84UTlTb2dHUGF0el9BWDh4R29qanlSWGN3SEJjVTlGTDNlS3ZK?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Álvarez de Toledo a su homólogo ucraniano: «Que la fuerza no se imponga al Derecho» - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2hFXzV1Mk80SjFLckpmc0JRVkZhYXFuY1RxRzh5QU5MbUNfRTlmYmJMNFZUSDc2NXpKNlNERjJ3elZybE11Y0V4ZkhfdUdyVEpRc3dzZmpQaE9kMHN4MGRudnVtTUZLdV95VjQ0MW84UTlTb2dHUGF0el9BWDh4R29qanlSWGN3SEJjVTlGTDNlS3ZK?oc=5",
-     "vremya": "2026-12-24T12:43Z"
     }
    ]
   }
