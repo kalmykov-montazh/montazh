@@ -333,7 +333,16 @@ DAY_MAX = 5
 SLOTS = ['en', 'es', 'fallas', 'en', 'ru']           # кому достаются места дня
 SPARE = ['es', 'en', 'ru', 'fallas']                 # 18.12.2026: новости в пины больше не идут, они живут день-два; кто берёт место, если своей ленте нечего дать
 URL_GAP = 7
-KEEP = 3
+# 24.12.2026: было 3 дня. Pinterest читает ленту раз в сутки и часть пинов на той же доске делал заново (2–3 раза).
+# 30 часов хватает на одно чтение, повтору взяться неоткуда
+KEEP = 1.25
+# 24.12.2026: что ищут в Pinterest по Испании (Trends, США): spain outfits, winter outfits, aesthetic, города. Про хозяев,
+# залоги, счета и налоги не ищут, а с 18.12 они заняли 8 из 12 английских мест. На EN сначала поездки, остальное — когда поездок нет
+POEZDKI = re.compile(r'fallas|valencia-in|itinerary|road-trip|packing|airport|barcelona|city-of-arts|albufera|day-trips|train|ferry|luggage|esim|car-rental|christmas|new-years|three-kings|january-sales|flight|boat|90-180|driving|summer-camp|spanish-(?:courses|phrases)|moving-to')
+NE_POEZDKI = re.compile(r'renting|landlord|deposit-until|upfront')
+def poezdka(key, url):
+    s = url.rsplit('/', 1)[-1]
+    return key != 'en' or bool(POEZDKI.search(s) and not NE_POEZDKI.search(s))
 NEWS_FRESH = 3                                       # новость старше 3 дней в очередь не идёт
 QUEUE = OUT / 'queue.json'
 NEWS_SLUG = re.compile(r'\d{4}-\d\d-\d\d-')
@@ -411,7 +420,7 @@ def release(cand, q, now):
             if key == 'news' and now - c['when'] > datetime.timedelta(days=NEWS_FRESH): continue
             t = last.get(c['url'])
             if t and now - datetime.datetime.fromisoformat(t) < datetime.timedelta(days=URL_GAP): continue
-            rank = (c['v'] == 0, c['when'])          # сначала новые статьи, потом новые картинки старых
+            rank = (poezdka(key, c['url']), c['v'] == 0, c['when'])   # сначала поездки (EN), потом новые статьи, потом новые картинки старых
             if best is None or rank > best[0]: best = (rank, c)
         return best and best[1]
 
