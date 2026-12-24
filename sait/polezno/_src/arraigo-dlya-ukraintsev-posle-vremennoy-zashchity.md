@@ -5,6 +5,8 @@ date: 2026-12-21
 tema: Документы
 partner: yuristy
 sources: Инструкция миграционной службы SEM 2/2026 | https://legalteam.es/pdf/instrucciones-extranjeria/2026/instruccion-sem-2-ucranianos.pdf; Регламент об иностранцах, Real Decreto 1155/2024 (BOE) | https://www.boe.es/eli/es/rd/2024/11/19/1155; Памятка министерства № 28, социальное арайго | https://www.inclusion.gob.es/web/migraciones/w/autorizacion-residencia-temporal-por-circunstancias-excepcionales.-arraigo-social; Памятка министерства № 29, трудовое арайго | https://www.inclusion.gob.es/web/migraciones/w/29.-autorizacion-de-residencia-temporal-por-circunstancias-excepcionales.-arraigo-sociolaboral.; Инструкция SEM 4/2025 об отчёте об интеграции | https://ciudadaniaexterior.inclusion.gob.es/documents/d/migraciones/report_250709-instrucciones-informe-arraigo-v-10-tras-clti.pdf; Дія, справка о несудимости с апостилем | https://diia.gov.ua/news/vytiah-pro-nesudymist-z-apostylem-teper-zamovliaite-i-na-portali-diia
+updated: 2026-12-24
+mesto: 2026-12-21
 ---
 Украинцы с временной защитой могут получить в Испании ВНЖ по оседлости, его называют арайго. Для этого нужно прожить в стране 2 года, и время на защите в этот срок засчитывают. Подают заявление прямо в Испании, а от защиты отказываются после того, как новый ВНЖ одобрили.
 
@@ -26,7 +28,7 @@ sources: Инструкция миграционной службы SEM 2/2026 |
 | 2 года в Испании, договора нет, есть семья с ВНЖ или связи с местной жизнью | социальное арайго |
 | 2 года в Испании, поступаете на профессиональное обучение | арайго через учёбу |
 
-Первые четыре строки подробно разобраны в статье [продление временной защиты и какой ВНЖ выбрать](/polezno/vremennaya-zashchita-v-ispanii-chto-dalshe-varianty-vnzh). Если договора у вас нет совсем, полезнее начать со статьи [ВНЖ после защиты без контракта](/polezno/vnzh-posle-zashchity-bez-kontrakta).
+Первые четыре строки подробно разобраны в статье [продление временной защиты и какой ВНЖ выбрать](/polezno/vremennaya-zashchita-v-ispanii-chto-dalshe-varianty-vnzh). Тем, кто уже работает по договору, пригодится статья [ВНЖ по работе для украинцев с защитой](/polezno/vnzh-po-rabote-posle-vremennoy-zashchity). Если договора у вас нет совсем, полезнее начать со статьи [ВНЖ после защиты без контракта](/polezno/vnzh-posle-zashchity-bez-kontrakta).
 
 Тем, кто приехал весной 2022 года, стоит посчитать сроки. Весной 2027 года у них набирается 5 лет, и подавать на [ПМЖ после временной защиты](/polezno/pmzh-posle-vremennoy-zashchity) может быть разумнее, чем оформлять арайго на один год.
 

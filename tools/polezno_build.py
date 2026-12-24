@@ -111,7 +111,7 @@ def render(body):
     flush()
     return '\n'.join(out)
 
-FAQ_RE = re.compile(r'(частые вопросы|часто задаваемые|часті питання|поширені питання|faq|frequently asked|preguntas frecuentes|veelgestelde vragen|häufige fragen)', re.I)
+FAQ_RE = re.compile(r'(частые вопросы|часто задаваемые|часті питання|часті запитання|поширені питання|faq|frequently asked|preguntas frecuentes|veelgestelde vragen|häufige fragen)', re.I)
 
 def faq_ld(body):
     # 26.11.2026 (SEO, решение Евгения «раскручиваем через Google»): блок «## Частые вопросы» + «### Вопрос» + ответ

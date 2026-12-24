@@ -7,7 +7,7 @@ gaid: priehal
 alt_en: temporary-protection-spain-ukrainians-where-to-apply
 alt_es: proteccion-temporal-ucranianos-espana-donde-solicitar
 sources: Министерство инклюзии и миграций — режим иностранцев | https://www.inclusion.gob.es/web/migraciones/regimen-general-de-extranjeria; Решение Совета ЕС 2026/1912 о продлении защиты | https://eur-lex.europa.eu/legal-content/es/ALL/?uri=CELEX%3A32026D1912
-updated: 2026-12-21
+updated: 2026-12-24
 mesto: 2026-12-04
 ---
 Временную защиту в Испании оформляют лично в Национальной полиции, бесплатно, решение приходит в течение 24 часов. Для украинцев защита в Евросоюзе продлена до 4 марта 2028 года. Ниже коротко, куда обращаться в разных городах и что делать сразу после подачи.
@@ -65,7 +65,7 @@ mesto: 2026-12-04
 
 Защита временная, поэтому тем, кто собирается остаться надолго, стоит посмотреть, какой ВНЖ им подходит. Перейти можно прямо в Испании, без выезда из страны, и время на защите засчитывают. От защиты отказываются только после того, как новый ВНЖ одобрили.
 
-Все пути собраны в гайде [временная защита и ВНЖ на 4 года](/gaidy/vnzh-posle-vremennoy-zashchity). Тем, у кого нет трудового договора, подойдёт статья [ВНЖ без контракта, 6 путей](/polezno/vnzh-posle-zashchity-bez-kontrakta). Свою ситуацию можно бесплатно показать юристу, для этого [оставьте заявку](https://kalmykovgroup.com/yuristy/zayavka/?src=zashchita).
+Все пути собраны в гайде [временная защита и ВНЖ на 4 года](/gaidy/vnzh-posle-vremennoy-zashchity). Если вы уже работаете по договору, посмотрите статью [ВНЖ по работе для украинцев с защитой](/polezno/vnzh-po-rabote-posle-vremennoy-zashchity). Тем, у кого нет трудового договора, подойдёт статья [ВНЖ без контракта, 6 путей](/polezno/vnzh-posle-zashchity-bez-kontrakta). Свою ситуацию можно бесплатно показать юристу, для этого [оставьте заявку](https://kalmykovgroup.com/yuristy/zayavka/?src=zashchita).
 
 ## Частые вопросы
 

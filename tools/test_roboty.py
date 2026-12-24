@@ -211,6 +211,11 @@ _b = 'Рейс опоздал: сколько денег ваши\n⠀\nкомп
 if _c.ensure_search(_b) != _b: bad.append('ensure_search вставляет вторую поисковую фразу поверх своей')
 if 'омпенсация за задержку' in _c.fb_short(_b) or '250' not in _c.fb_short(_b): bad.append('поисковая фраза попала в подпись Facebook')
 if 'штраф в Испании' not in _c.ensure_search('Собака одна дома: штраф\n⠀\nКошку можно оставить на 3 дня\n#x'): bad.append('ensure_search перестал ставить поисковую фразу')
+# 24.12.2026: в украинских статьях с «## Часті запитання» сборка молча не ставила разметку FAQPage для Google
+sys.path.insert(0, 'tools')
+import polezno_build as _pb
+for _z in ('Частые вопросы', 'Часті питання', 'Часті запитання', 'FAQ', 'Preguntas frecuentes'):
+    if not _pb.faq_ld(f'## {_z}\n### Раз?\nДа\n### Два?\nНет'): bad.append(f'сборка статей не ставит FAQPage под «## {_z}»')
 print('файлов проверено:', len(files))
 print('НАЙДЕНО %d:\n%s' % (len(bad), '\n'.join(bad)) if bad else 'РОБОТЫ В ПОРЯДКЕ')
 sys.exit(1 if bad else 0)
