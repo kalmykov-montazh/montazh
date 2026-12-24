@@ -671,7 +671,7 @@ def svezhee_box(lang, x, gl=False):
 
 @og_foto
 def article_page(lang, a, items):
-    import foto_temy
+    import foto_temy, nl_de_build
     # 24.12.2026: одно событие — одна страница. «glavnaya:» в шапке: Google считает главной ту страницу, эту в поиск не просим.
     # «svezhee:» — просто ссылка наверху на новость посвежее. Данные Google: первая страница о забастовке в Барселоне собрала 202 показа, 7 следующих вместе 42
     gl = next((x for x in items if x['slug'] == a.get('glavnaya')), None); sv = gl or next((x for x in items if x['slug'] == a.get('svezhee')), None)
@@ -695,7 +695,7 @@ def article_page(lang, a, items):
     return (head + '<body class="v-c"><div class="wrap">'
             f'<div class="topbar"><a href="/{lang}/{u["art"]}/" >{u["back"]}</a>{langsw(lang, alts)}</div>'
             f'<article class="art"><p class="meta"><span class="kind">{kind}</span>{u["updated"]}: {a.get("updated", a["date"])}</p>'
-            f'<h1>{esc(a["title"])}</h1>{svezhee_box(lang, sv, bool(gl))}{usluga_top(lang, a, after_first_p(render(foto_temy.vstavit(a["slug"], a["body"], lang)), promo_top(lang, a)))}{promo_box(lang, a)}{book_box(lang, a.get("cta", ""), a.get("slug", ""))}{trust_box(lang, a)}<p class="adn">{u["ad"]}</p></article>'
+            f'<h1>{esc(a["title"])}</h1>{svezhee_box(lang, sv, bool(gl))}{usluga_top(lang, a, after_first_p(render(foto_temy.vstavit(a["slug"], a["body"], lang)), promo_top(lang, a)))}{promo_box(lang, a)}{book_box(lang, a.get("cta", ""), a.get("slug", ""))}{trust_box(lang, a)}{nl_de_build.stroka_en(a["slug"]) if lang == "en" else ""}<p class="adn">{u["ad"]}</p></article>'
             + pin_box(lang, a)
             + (f'<section class="art"><h2 style="margin-top:0">{u["read_also"]}</h2><ul class="alist">{more_html}</ul></section>' if more else '')
             + foot(lang) + '</div></body></html>\n')
@@ -866,6 +866,9 @@ def main():
         import strahovka_intl; strahovka_intl.main()
         urls += [('/en/insurance/', TODAY), ('/es/seguros/', TODAY)]
     except Exception as e: print('strahovka_intl:', e)
+    try:  # 24.12.2026: 6 страниц на нидерландском и немецком (tools/nl_de_build.py)
+        import nl_de_build; urls += [(x, TODAY) for x in nl_de_build.main()]
+    except Exception as e: print('nl_de_build:', e)
     urls += [('/en/lawyers/', TODAY), ('/es/abogados/', TODAY), ('/en/mortgage/', TODAY), ('/es/hipoteca/', TODAY)]  # 26.11.2026: страницы юристов (tools/yuristy_build.py)
     update_sitemap(urls)
     print('; '.join(report))

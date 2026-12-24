@@ -38,6 +38,7 @@ ISTOCH = {
 def yazyk(rel):
     if rel.startswith('en/'): return 'en'
     if rel.startswith('es/'): return 'es'
+    if rel.startswith(('nl/', 'de/')): return rel[:2]
     return 'uk' if re.search(r'(^|/)ua(/|\.html$)|-ua\.html$', rel) else 'ru'
 
 @lru_cache(None)
@@ -170,7 +171,7 @@ def check():
                 f = naiti(h)
                 if f and 'data-glavnaya' in (SITE / f).read_text(encoding='utf-8'): bad.append((rel, 'на главной устаревшая новость ' + h))
         if re.search(r'no tiene (registro ni )?formularios que guarden|no forms that store', txt): bad.append((rel, 'политика говорит, что форм нет, а они есть'))
-        if L in ('en', 'es'):
+        if L in ('en', 'es', 'nl', 'de'):
             w = re.findall(r'[А-Яа-яёіїєґ]{3,}', txt)
             if w: bad.append((rel, 'кириллица: ' + ', '.join(w[:8])))
             if 't.me/kalmykov_spain_bot' in chist: bad.append((rel, 'ссылка на бота, а бот отвечает по-русски'))

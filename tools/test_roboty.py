@@ -125,6 +125,17 @@ for _r2, _f2 in _ft.PRAVILA:
 for _p in [x for m in ('sait/en/guides', 'sait/es/guias', 'sait/polezno', 'sait/polezno/ua') for x in _gl.glob(m + '/*.html') if not x.endswith('index.html')]:
     _t = open(_p, encoding='utf-8').read()
     if '"dateModified"' in _t and ('"image"' not in _t or 'content="https://kalmykovgroup.com/og.jpg"' in _t): bad.append(f'{_p}: нет своей картинки в разметке')
+# 24.12.2026: 6 страниц NL и DE: у каждой темы оба языка, кнопки на том же языке, нет кириллицы, английская страница на них ссылается
+import nl_de_build as _nd
+for _l in ('nl', 'de'):
+    if {x['par'] for x in _nd.load(_l)} != set(_nd.SVYAZ): bad.append(f'{_l}: не все темы')
+    for _a in _nd.load(_l):
+        _t = open(f'sait/{_l}/{_a["slug"]}.html', encoding='utf-8').read(); _b = re.search(r'<article.*?</article>|<section class="art">.*?</section>', _t, re.S).group(0)
+        if re.search('[а-яё]{3}', re.sub(r'<[^>]+>', '', _b), re.I): bad.append(f'{_l}/{_a["slug"]}: кириллица')
+        if 'rel="sponsored' not in _b or not re.search(r'(%2F|/)(nl|de)(-nl|-de)?(%2F|/)', _b): bad.append(f'{_l}/{_a["slug"]}: нет кнопки на своём языке')
+for _v in _nd.SVYAZ.values():
+    _t = open(f'sait/en/guides/{_v["en"]}.html', encoding='utf-8').read()
+    if 'href="/nl/' not in _t or 'href="/de/' not in _t: bad.append(f'{_v["en"]}: нет ссылок на NL и DE')
 # 24.12.2026: карта для Google Новостей: 2 последних дня, без старых
 import datetime as _dt
 with _tf.TemporaryDirectory() as _d:

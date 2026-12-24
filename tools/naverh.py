@@ -7,8 +7,8 @@ from pathlib import Path
 
 SITE = Path(__file__).resolve().parent.parent / 'sait'
 SKIP = {'tg-test', 'montazh'}
-LBL = {'uk': 'Вгору', 'en': 'Top', 'es': 'Arriba'}
-ARIA = {'uk': 'Вгору', 'en': 'Back to top', 'es': 'Volver arriba'}
+LBL = {'uk': 'Вгору', 'en': 'Top', 'es': 'Arriba', 'nl': 'Omhoog', 'de': 'Nach oben'}
+ARIA = {'uk': 'Вгору', 'en': 'Back to top', 'es': 'Volver arriba', 'nl': 'Naar boven', 'de': 'Nach oben'}
 
 
 def snippet():

@@ -7,7 +7,7 @@ from pathlib import Path
 
 SITE = Path(__file__).resolve().parent.parent / 'sait'
 LINK = '<link rel="stylesheet" href="/kg-pages.css?v=1">'
-SKIP_DIRS = {'en', 'es', 'tg-test', 'montazh', '_i18n', '_kg', 'functions'}
+SKIP_DIRS = {'en', 'es', 'nl', 'de', 'tg-test', 'montazh', '_i18n', '_kg', 'functions'}
 SKIP_ROOT = {'index.html', 'ua.html', 'redesign.html'}
 
 

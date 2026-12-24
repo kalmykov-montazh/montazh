@@ -37,7 +37,8 @@ NAV = {
     'es': [('/es/escuelas/', 'Escuelas de español', '/es/escuelas/'), ('/es/abogados/', 'Abogados', '/es/abogados/'), ('/es/hipoteca/', 'Hipoteca', '/es/hipoteca/'),
            ('/es/seguros/', 'Seguros', '/es/seguros/'), ('/es/guias/', 'Guías', '/es/guias/')],
 }
-HOME = {'ru': '/', 'uk': '/ua', 'en': '/en/', 'es': '/es/'}
+NAV['nl'] = [('/en/guides/', 'English guides', '/en/guides/')]; NAV['de'] = [('/en/guides/', 'English guides', '/en/guides/')]   # 24.12.2026: отдельные страницы, меню не переводим
+HOME = {'ru': '/', 'uk': '/ua', 'en': '/en/', 'es': '/es/', 'nl': '/en/', 'de': '/en/'}
 LANGS = [('ru', 'RU', '/'), ('uk', 'UA', '/ua'), ('en', 'EN', '/en/'), ('es', 'ES', '/es/')]
 
 
@@ -68,7 +69,7 @@ def header(rel, s, lang):
         # 16.12.2026: если у страницы есть переводы (hreflang) — переключатель ведёт на ту же страницу на другом языке
         alt = {a: re.sub(r'^https://kalmykovgroup\.com', '', b) for a, b in re.findall(r'<link rel="alternate" hreflang="([a-z]+)" href="([^"]+)"', s)}
         ls = ''.join('<a%s href="%s" lang="%s">%s</a>' % (' class="on"' if l == lang else '', alt.get(l, h), l, t) for l, t, h in LANGS)
-    wa = {'ru': 'WhatsApp', 'uk': 'WhatsApp', 'en': 'WhatsApp', 'es': 'WhatsApp'}[lang]
+    wa = {'ru': 'WhatsApp', 'uk': 'WhatsApp', 'en': 'WhatsApp', 'es': 'WhatsApp'}.get(lang, 'WhatsApp')
     return ('<header class="kg-top"><a class="kg-logo" href="%s"><img src="/favicon.svg" alt="" width="30" height="30"><span>Kalmykov <i>Group</i></span></a>'
             '<nav class="kg-nav" aria-label="Menu">%s</nav><nav class="langsw" aria-label="Language">%s</nav>'
             '<a class="kg-topwa" href="https://wa.me/34624916605" target="_blank" rel="noopener">%s<span>%s</span></a></header>'

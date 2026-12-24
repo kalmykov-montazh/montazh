@@ -39,7 +39,7 @@ def vazhnost(l):
     p = re.sub(r'^.*?https://kalmykovgroup\.com', '', l).split(' ')[0]
     if 'kalmykovgroup.com' not in l: return 3
     if re.search(r'/20\d\d-\d\d-\d\d-', p): return 2
-    return 1 if re.match(r'/(polezno|gaidy|en/guides|es/guias)/', p) else 0
+    return 1 if re.match(r'/(polezno|gaidy|en/guides|es/guias|nl|de)/', p) else 0
 
 
 def po_vazhnosti(stroki):

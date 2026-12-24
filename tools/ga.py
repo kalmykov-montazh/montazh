@@ -17,6 +17,8 @@ TXT = {
     'uk': ('Сайт використовує cookie Google Analytics і партнерських посилань, щоб розуміти, звідки приходять відвідувачі', 'Прийняти', 'Відхилити', 'Докладніше'),
     'en': ('We use Google Analytics and affiliate-link cookies to understand where our visitors come from', 'Accept', 'Decline', 'Details'),
     'es': ('Usamos cookies de Google Analytics y de enlaces de afiliados para saber de dónde vienen nuestros visitantes', 'Aceptar', 'Rechazar', 'Más info'),
+    'nl': ('We gebruiken cookies van Google Analytics en partnerlinks om te zien waar bezoekers vandaan komen', 'Accepteren', 'Weigeren', 'Meer info'),
+    'de': ('Wir nutzen Cookies von Google Analytics und Partnerlinks, um zu sehen, woher unsere Besucher kommen', 'Akzeptieren', 'Ablehnen', 'Mehr Infos'),
 }
 
 

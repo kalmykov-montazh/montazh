@@ -6,12 +6,13 @@
 import os, re
 SAIT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'sait')
 HEAD = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-RAZDELY = ('uslugi-ru', 'uslugi-ua', 'statyi-ru', 'statyi-ua', 'novosti-ru', 'novosti-ua', 'en', 'es')
+RAZDELY = ('uslugi-ru', 'uslugi-ua', 'statyi-ru', 'statyi-ua', 'novosti-ru', 'novosti-ua', 'en', 'es', 'nl-de')
 
 
 def razdel(put):
     if re.match(r'/en(/|$)', put): return 'en'
     if re.match(r'/es(/|$)', put): return 'es'
+    if re.match(r'/(nl|de)/', put): return 'nl-de'
     ua = 'ua' if re.search(r'(/ua(/|$)|-ua$|-ua\.html$)', put) else 'ru'
     for nach, imya in (('/polezno', 'statyi'), ('/gaidy', 'statyi'), ('/novosti', 'novosti')):
         if put.startswith(nach): return f'{imya}-{ua}'

@@ -21,7 +21,7 @@ SAIT = os.path.normpath(SAIT)
 BASE = 'https://kalmykovgroup.com'
 SKIP = ('montazh/', 'tg-test/', 'escuelas-captura/', 'functions/', '_i18n/', '_kg/', 'pins/', 'soc/', 'prazdniki/',
         'google', 'yandex', 'sait-varianty/')
-LANGS = ('ru', 'uk', 'en', 'es')
+LANGS = ('ru', 'uk', 'en', 'es', 'nl', 'de')   # nl, de — 6 страниц под покупку, 24.12.2026
 # Переводы, у которых на страницах пока нет меток вовсе — связываем вручную (адреса как в canonical)
 EXTRA = [
     ('/shkoly/', '/en/schools/', '/es/escuelas/'),
