@@ -19,7 +19,6 @@ function short(paras, max = 650) {
 }
 // 17.11.2026: значок рубрики перед заголовком в канале (легенда Евгения). Из файла новости (@значок:) или по словам
 const RUBRICS = [
-  ['🚨', /срочн|сегодня|с завтра|вступ(ил|ает|ит)|последний день/],
   ['⚠️', /штраф|мошен|провер|предупрежд|непогод|ливн|alerta|наводн|осторожн/],
   ['🏠', /аренд|квартир|жиль|окупас|ипотек|хозяин|жилец|недвижим/],
   ['📜', /внж|\bnie\b|\btie\b|закон|документ|миграц|легализ|паспорт|декрет|указ|прописк|empadron/],
@@ -27,11 +26,24 @@ const RUBRICS = [
   ['🚆', /поезд|железн|электрич|автобус|забаст|транспорт|renfe|метро|трамва/],
   ['💶', /цен[аыу]|налог|пособ|зарплат|подорож|деньг|пенси|€|евро\b|ипц|инфляц/],
 ];
-const rubric = it => it.emo || (RUBRICS.find(([, re]) => re.test((it.title + ' ' + (it.desc || '')).toLowerCase())) || ['🇪🇸'])[0];
+// 24.12.2026: мигалку 🚨 по словам не ставим. Слово «сегодня» есть почти в каждой новости, и за 2 недели 🚨 вышла у 18 новостей из 46,
+// а правило — не чаще раза в день и только у сильных. Теперь 🚨 только та, что автор поставил сам (в шапке или строкой «@значок:»)
+export const rubric = it => it.emo || (RUBRICS.find(([, re]) => re.test((it.title + ' ' + (it.desc || '')).toLowerCase())) || ['🇪🇸'])[0];
 // 05.12.2026 (Евгений: «вместо фотографии идёт моя фотография… везде ставь какую-то из фотоархива»):
 // своей картинки нет — берём фото из архива (картинки прошлых новостей сайта, это фото из нашего архива), а не og.jpg с портретом
+const shir = u => u.replace('/novosti/img/', '/novosti/img-wide/'); // горизонтальная копия 1200×675, режет tools/novosti_build.py
+// 24.12.2026: вид заголовка в канале. Дату «23 декабря:» убираем (Telegram сам показывает день, и она была не у всех), первая буква большая.
+// Вместо заголовка целый абзац (21.12, перец из El Corte Inglés) — заголовок первое предложение, остальное уходит в текст
+export function vid(it) {
+  let t = String(it.title || '').trim().replace(/^\d{1,2}\s+(января|февраля|марта|апреля|мая|июня|июля|августа|сентября|октября|ноября|декабря)\s*:\s*/i, ''), paras = it.paras || [];
+  const m = t.length > 110 && t.match(/^(.{25,140}?[^\s.!?]{3,})[.!?]\s+([А-ЯЁA-Z«].*)$/s);
+  if (m) { t = m[1]; paras = [[m[2]], ...paras]; }
+  return { ...it, title: t.charAt(0).toUpperCase() + t.slice(1), paras };
+}
 function poolPic(data, seed) {
-  const pool = Object.values(data).filter(x => x.img).map(x => x.img);
+  // 24.12.2026 (Евгений): отсюда уходили ВЕРТИКАЛЬНЫЕ оригиналы, и по бокам были пустые полосы. Берём только горизонтальные копии img-wide.
+  // Мост 4 декабря не берём: на этом фото надпись с датой
+  const pool = Object.values(data).filter(x => x.img && !x.img.includes('s-15-00-nachinaetsya-most')).map(x => shir(x.img));
   if (!pool.length) return '';
   let h = 0; for (const ch of String(seed)) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
   return SITE + pool[h % pool.length];
@@ -91,7 +103,8 @@ async function run({ env }) {
   const hMad = Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Madrid', hour: 'numeric', hour12: false }).format(new Date(now)));
   const gapFor = it => (hMad >= 19 || /🚨/.test((it.title || '') + (it.emo || '')) ? 60 : 120) * 60e3;
   let lastAt = Math.max(...await Promise.all(['nlast', 'eteaser-at', 'chan:last'].map(async k => parseInt(await KV.get(k) || '0', 10))));
-  for (const it of items) {
+  for (const it0 of items) {
+    const it = vid(it0);
     const isRedo = redo.includes(it.slug);
     if (done >= PER_DAY && !isRedo) continue;
     if (await KV.get('news:' + it.slug)) continue;
@@ -99,6 +112,8 @@ async function run({ env }) {
     // 17.11.2026: ждём фото из Facebook (робот публикует в окно слота) — до 4 часов, потом без фото
     if (!isRedo && !it.img && now - Date.parse(it.published) < 4 * 3600e3) continue;
     if (!isRedo && now - lastAt < gapFor(it)) { posted.push('ждёт перерыв: ' + it.slug); continue; } // continue: важная не ждёт за обычной
+    // 24.12.2026: ночью (0:00–8:00) обычная новость ждёт утра. 23.12 «Автономы» вышла в 1:53. Сильная (🚨) выходит в любое время
+    if (!isRedo && hMad % 24 < 8 && !/🚨/.test((it.title || '') + (it.emo || ''))) { posted.push('ждёт утра: ' + it.slug); continue; }
     const url = `${SITE}/novosti/${it.slug}`;
     // 14.12.2026 (Евгений: «бредовая концовка»): «что делать» подходит не к каждой новости — нейтральная ссылка
     const link = `<a href="${url}">Читать полностью на сайте</a>`;
@@ -115,8 +130,8 @@ async function run({ env }) {
     let len = 0;
     for (const p of (it.paras || [])) { const t = p.join(' ').trim(); if (!t) continue; if ((len + t.length > 1000 || paras.length >= 4) && paras.length) break; paras.push(t); len += t.length; }
     // 17.11.2026 (Евгений выбрал вариант 1): фото 16:9 на всю ширину, крупный заголовок, пустая строка, текст
-    let pic = it.img ? SITE + it.img : '';
-    if (pic) { const wide = pic.replace('/novosti/img/', '/novosti/img-wide/'); if ((await fetch(wide, { method: 'HEAD' })).ok) pic = wide; }
+    // 24.12.2026: только горизонтальная копия. Её нет — ждём или берём горизонтальную из архива, вертикальный оригинал не ставим никогда
+    let pic = it.img ? SITE + shir(it.img) : '';
     // 30.11.2026 (Евгений: «чтобы выкладывало всё как полагается»): «Мост в декабре» ушёл текстом — пост в 11:59, картинка на сайте с 12:00.
     // Фото обязательно: картинки ещё нет на сайте — не шлём, ждём следующий проход (20 мин). Через 4 часа без своей — общая og.jpg.
     if (pic && !(await fetch(pic, { method: 'HEAD', cf: { cacheTtl: 0 } })).ok) {
@@ -160,8 +175,8 @@ async function run({ env }) {
       // Берём копию из /novosti/img-wide/ (1200×675, её режет tools/novosti_build.py), нет её — пробуем другие фото архива
       let wpic = '';
       for (const cand of [w.img ? SITE + w.img : '', poolPic(data, 'week' + day), poolPic(data, 'week2' + day), poolPic(data, 'week3' + day)]) {
-        if (!cand || !cand.includes('/novosti/img/')) continue;
-        const wide = cand.replace('/novosti/img/', '/novosti/img-wide/');
+        if (!cand) continue;
+        const wide = shir(cand);
         if ((await fetch(wide, { method: 'HEAD' })).ok) { wpic = wide; break; }
       }
       const html = nedelyaHtml(w, ad, wpic || SITE + '/og.jpg');

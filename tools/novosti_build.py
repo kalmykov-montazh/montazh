@@ -377,7 +377,7 @@ def attach_photos(data, zhurnal='zhurnal.txt'):
     for it in data.values():
         if it.get('img'): continue
         t = _norm(it['title'])
-        name = next((ph for head, ph in reversed(pairs) if len(head) >= 15 and t.startswith(head[:40])), None)
+        name = next((ph for head, ph in reversed(pairs) if len(head) >= 15 and (t.startswith(head[:40]) or (len(t) >= 25 and head.startswith(t[:40])))), None)
         if not name: continue
         out = NEWS / 'img' / f"{it['slug']}.jpg"
         try:
@@ -446,6 +446,11 @@ def main(src_dir, removed_list, extra_dir=None):
         paras = bez_fc(paras)
         if not head or not paras: continue
         title = clean_title(head)
+        # 24.12.2026: значок из шапки (🚨, 🏠, 💶) раньше терялся, и канал подбирал свой по словам. Теперь ставится тот, что выбрал автор
+        em = re.match(r'\s*([\u2600-\u27bf\U0001f1e6-\U0001faff][\ufe0f\u200d\u2600-\u27bf\U0001f1e6-\U0001faff]*)', head)
+        # Пост без шапки: заголовком становился весь первый абзац. Заголовок — первое предложение, остальное в текст
+        mz = len(title) > 110 and re.match(r'(.{25,140}?[^\s.!?]{3,})[.!?]\s+([А-ЯЁA-Z«].*)$', title, re.S)
+        if mz: title = mz[1]; paras = [[mz[2]]] + paras
         first = ' '.join(paras[0])
         desc = first if len(first) <= 155 else first[:152].rsplit(' ', 1)[0] + '…'
         slug = f'{y}-{mm:02d}-{dd:02d}-' + slugify(re.sub(r'^\d+\s+\S+:\s*', '', title) or m.group(3))
@@ -453,7 +458,7 @@ def main(src_dir, removed_list, extra_dir=None):
         while slug in used: slug = f'{base}-{n}'; n += 1
         used.add(slug)
         data[k] = {'slug': slug, 'title': title, 'desc': desc, 'published': pub.isoformat(), 'paras': paras,
-                   'source': f.name, 'emo': meta.get('значок', '').strip()}
+                   'source': f.name, 'emo': meta.get('значок', '').strip() or (em[1] if em else '')}
         changed = True
         print('новая', k, '→', slug)
     if extra_dir and Path(extra_dir).exists():

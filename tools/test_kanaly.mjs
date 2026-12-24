@@ -27,8 +27,8 @@ async function go(mod, url, store) { calls = []; const env = { TG_TOKEN: 'T', NE
 const sends = c => c.filter(x => /^send/.test(x[0])), dels = c => c.filter(x => /^delete|^edit/.test(x[0]));
 
 // 1. новости
-const n1 = Object.values(news).filter(x => x.published && x.img).sort((a, b) => RealDate.parse(b.published) - RealDate.parse(a.published))[0];
-D_NEWS = { a: n1 }; clock(new RealDate(RealDate.parse(n1.published) + 5 * 3600e3).toISOString());
+const n1 = { ...Object.values(news).filter(x => x.published && x.img).sort((a, b) => RealDate.parse(b.published) - RealDate.parse(a.published))[0], published: '2026-12-22T09:00:00+01:00' };
+D_NEWS = { a: n1 }; clock('2026-12-22T14:00:00+01:00');
 let st = kv({}), r = await go(N, '/tg/news-sync', st); ok(sends(r.calls).length === 1, 'новость не вышла: ' + r.text);
 ok(dels(r.calls).length === 0, 'робот новостей что-то удаляет или правит сам');
 clock(new RealDate(T0 + 3 * 3600e3).toISOString()); r = await go(N, '/tg/news-sync', st); ok(sends(r.calls).length === 0, 'новость вышла второй раз');
@@ -38,6 +38,21 @@ for (const f of ['get', 'put', 'get put', 'list', 'get put del list']) { st = kv
   if (f !== 'list') ok(sends(r.calls).length === 0, `новости: сбой «${f}», а пост ушёл`); ok(dels(r.calls).length === 0, `новости: сбой «${f}», и робот удаляет посты`); }
 tgOk = false; st = kv({}); r = await go(N, '/tg/news-sync', st); ok(!st.m.has('news:' + n1.slug), 'новость не ушла, а отметка осталась'); tgOk = true;
 D_NEWS = { a: { ...n1, paras: [['@фото-тема: дом'], ...n1.paras] } }; r = await go(N, '/tg/news-sync', kv({})); ok(sends(r.calls).length === 0, 'вышла новость со служебной строкой');
+
+// 24.12.2026 (Евгений: «фотография идёт не на всю ширину»): в канал уходит только горизонтальная копия, даже когда своего фото нет
+const pics = c => [...JSON.stringify(sends(c)).matchAll(/<img src=\\"([^"\\]+)/g)].map(m => m[1]);
+const shirokoe = (c, t) => { const p = pics(c); ok(p.length && p.every(u => !u.includes('/novosti/img/')), t + ': ушло негоризонтальное фото ' + p); };
+D_NEWS = { a: n1 }; r = await go(N, '/tg/news-sync', kv({})); shirokoe(r.calls, 'новость со своим фото');
+for (const s of ['aa', 'bb', 'cc', 'dd']) { D_NEWS = { ...news, z: { ...n1, img: '', slug: s } }; for (const k in D_NEWS) if (k !== 'z') D_NEWS[k] = { ...D_NEWS[k], published: '2026-11-01T09:00:00+01:00' };
+  r = await go(N, '/tg/news-sync', kv({})); shirokoe(r.calls, 'новость без своего фото'); }
+for (const x of Object.values(news).filter(x => x.img)) ok(fs.existsSync(S + x.img.replace('/img/', '/img-wide/')), 'нет горизонтальной копии фото: ' + x.slug);
+D_NEWS = { a: n1 }; clock('2026-12-22T01:53:00Z'); D_NEWS.a = { ...n1, published: '2026-12-21T21:47:00+01:00' }; r = await go(N, '/tg/news-sync', kv({})); ok(sends(r.calls).length === 0, 'обычная новость вышла ночью');
+D_NEWS.a = { ...D_NEWS.a, emo: '🚨' }; r = await go(N, '/tg/news-sync', kv({})); ok(sends(r.calls).length === 1, 'сильная новость ночью не вышла');
+clock('2026-12-22T14:00:00+01:00');
+ok(N.vid({ title: '15 декабря: инфляция упала', paras: [] }).title === 'Инфляция упала', 'дата в заголовке канала осталась');
+const dl = N.vid({ title: 'Список продуктов с ядовитыми семенами снова вырос. ' + 'После курицы добавили смесь перцев. '.repeat(3), paras: [['х']] }); ok(dl.title.length < 60 && dl.paras.length === 2, 'длинный заголовок не делится');
+ok(N.rubric({ title: 'Гордо достался номеру', desc: 'Сегодня пропели' }) !== '🚨', 'мигалка ставится по слову «сегодня»');
+ok(slomano('Заголовок новости тут', ['т'.repeat(90), 'вычет растёт, потолок с 2 000 до']), 'проверка не видит оборванный текст');
 
 // 2. экономика и анонс
 const e1 = { ...econ[econ.length - 1], news: true, added: new RealDate(T0 - 3600e3).toISOString() }; D_ECON = [e1];

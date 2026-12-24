@@ -20,7 +20,7 @@ const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
 // 05.12.2026 (Евгений): нет своей картинки — фото из архива (картинки прошлых постов и новостей), не og.jpg с портретом
 async function poolPic(data, seed) {
   let pool = data.filter(x => x.img).map(x => RAW + x.img);
-  if (!pool.length) { const nd = await fetch(SITE + '/novosti/_data.json').then(r => r.json()).catch(() => ({})); pool = Object.values(nd).filter(x => x.img).map(x => SITE + x.img); }
+  if (!pool.length) { const nd = await fetch(SITE + '/novosti/_data.json').then(r => r.json()).catch(() => ({})); pool = Object.values(nd).filter(x => x.img).map(x => SITE + x.img.replace('/novosti/img/', '/novosti/img-wide/')); } // 24.12.2026: только горизонтальные
   if (!pool.length) return '';
   let h = 0; for (const ch of String(seed)) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
   return pool[h % pool.length];
