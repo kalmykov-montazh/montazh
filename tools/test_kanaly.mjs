@@ -17,10 +17,10 @@ const clock = iso => { T0 = RealDate.parse(iso); globalThis.Date = class extends
 const kv = (init, fail = '') => { const m = new Map(Object.entries(init)); const f = op => { if (fail.includes(op)) throw new Error('KV ' + op); };
   return { m, get: async (k, t) => { f('get'); const v = m.get(k); return v == null ? null : t === 'json' ? JSON.parse(v) : v; }, put: async (k, v) => { f('put'); m.set(k, String(v)); }, delete: async k => { f('del'); m.delete(k); },
     getWithMetadata: async k => ({ value: m.get(k) ?? null }), list: async ({ prefix = '' } = {}) => { f('list'); return { keys: [...m.keys()].filter(k => k.startsWith(prefix)).map(name => ({ name })), list_complete: true }; } }; };
-let calls = [], tgOk = true, D_NEWS = news, D_ECON = econ;
+let calls = [], tgOk = true, D_NEWS = news, D_ECON = econ, D_WEEK = {};
 globalThis.fetch = async (u, o = {}) => { u = String(u);
   if (u.includes('api.telegram.org')) { calls.push([u.split('/').pop(), typeof o.body === 'string' ? JSON.parse(o.body) : {}]); return new Response(JSON.stringify(tgOk ? { ok: true, result: { message_id: 1000 + calls.length } } : { ok: false, description: 'проба' })); }
-  if (o.method === 'HEAD') return new Response(''); if (u.includes('ekonomika/_data')) return new Response(JSON.stringify(D_ECON)); if (u.includes('novosti/_data')) return new Response(JSON.stringify(D_NEWS)); return new Response('{}', { status: 404 }); };
+  if (o.method === 'HEAD') return new Response(''); if (u.includes('nedelya/_data')) return new Response(JSON.stringify(D_WEEK)); if (u.includes('ekonomika/_data')) return new Response(JSON.stringify(D_ECON)); if (u.includes('novosti/_data')) return new Response(JSON.stringify(D_NEWS)); return new Response('{}', { status: 404 }); };
 globalThis.caches = { default: { match: async () => null, put: async () => {} } };
 async function go(mod, url, store) { calls = []; const env = { TG_TOKEN: 'T', NEWS_CHANNEL: '@ispaniya_zakony', ADMIN_USERNAME: 'z', BOT_KV: store };
   const ctx = { env, request: new Request('https://kalmykovgroup.com' + url), waitUntil() {} }; ctx.next = () => mod.onRequestGet(ctx); const r = await MW.onRequest(ctx); return { status: r.status, text: await r.text(), calls }; }
@@ -51,6 +51,15 @@ D_NEWS.a = { ...D_NEWS.a, emo: '🚨' }; r = await go(N, '/tg/news-sync', kv({})
 clock('2026-12-22T14:00:00+01:00');
 ok(N.vid({ title: '15 декабря: инфляция упала', paras: [] }).title === 'Инфляция упала', 'дата в заголовке канала осталась');
 const dl = N.vid({ title: 'Список продуктов с ядовитыми семенами снова вырос. ' + 'После курицы добавили смесь перцев. '.repeat(3), paras: [['х']] }); ok(dl.title.length < 60 && dl.paras.length === 2, 'длинный заголовок не делится');
+// 24.12.2026: пост недели (воскресенье 11:00): строка «перешлите» от робота или общая, закреп нового, снятие прошлого, второй раз не выходит
+{ D_NEWS = { a: { ...n1, published: '2026-12-20T09:00:00+01:00' } }; clock('2026-12-27T11:20:00+01:00');
+  D_WEEK = { day: '2026-12-27', title: 'Пенсии и электрички, что важно до 3 января', budet: [{ d: '29 декабря', t: 'Пенсионерам придёт прибавка' }], bylo: [{ slug: n1.slug, t: 'Новость недели' }], img: n1.img, pereshli: 'Перешлите тем, кто едет на праздники.' };
+  st = kv({ 'week:pin': '77' }); r = await go(N, '/tg/news-sync', st); const wk = sends(r.calls), html = JSON.stringify(wk);
+  ok(wk.length === 1 && html.includes('Перешлите тем, кто едет на праздники<'), 'пост недели: нет строки «перешлите» от робота ' + r.text);
+  ok(r.calls.some(c => c[0] === 'pinChatMessage') && r.calls.some(c => c[0] === 'unpinChatMessage' && c[1].message_id === 77), 'пост недели: не закреплён или прошлый не снят');
+  r = await go(N, '/tg/news-sync', st); ok(sends(r.calls).length === 0, 'пост недели вышел второй раз');
+  D_WEEK = { ...D_WEEK, pereshli: '' }; r = await go(N, '/tg/news-sync', kv({})); ok(JSON.stringify(sends(r.calls)).includes(N.PERESHLI), 'пост недели без строки робота: нет общей «перешлите»');
+  D_WEEK = {}; D_NEWS = { a: n1 }; clock('2026-12-22T14:00:00+01:00'); }
 ok(N.rubric({ title: 'Гордо достался номеру', desc: 'Сегодня пропели' }) !== '🚨', 'мигалка ставится по слову «сегодня»');
 ok(slomano('Заголовок новости тут', ['т'.repeat(90), 'вычет растёт, потолок с 2 000 до']), 'проверка не видит оборванный текст');
 

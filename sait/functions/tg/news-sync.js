@@ -55,12 +55,14 @@ const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&
 // 20.12.2026 (Евгений): одна строка вместо трёх
 const LINKS = [['Новости', 'https://t.me/ispaniya_zakony'], ['Экономика', 'https://t.me/+_I_NsC6SU4U3NDVk'], ['Сайт', SITE]];
 // Вид воскресного поста: сначала даты впереди, потом 3 главные новости, низ как у всех
+// 24.12.2026 (Евгений, совещание GPT и Muse): перед низом строка с просьбой переслать. Её пишет робот (pereshli в sait/nedelya/_data.json), нет — общая
+export const PERESHLI = 'Перешлите этот пост знакомым в Испании, чтобы у них тоже был план на неделю';
 export function nedelyaHtml(w, ad, pic) {
   const li = x => `<li>${x}</li>`;
   return `<img src="${pic}"/><h2>🗓 ${esc(w.title)}</h2><p>\u00a0</p><p><b>📅 Что впереди</b></p><ul>` +
     w.budet.map(x => li(`<b>${esc(x.d)}.</b> ${esc(x.t)}`)).join('') + '</ul><p><b>📌 Что было важного</b></p><ul>' +
     w.bylo.map(x => li(`${esc(x.t)} <a href="${SITE}/novosti/${x.slug}">Подробнее</a>`)).join('') +
-    `</ul><p>${READ_EMO} <b><a href="${SITE}/novosti/">Читать все новости на сайте</a></b><br/><br/>${channelFoot(ad, 'nov', LINKS)}</p>`;
+    `</ul><p>📨 <b>${esc(String(w.pereshli || PERESHLI).trim().replace(/\.$/, ''))}</b></p><p>${READ_EMO} <b><a href="${SITE}/novosti/">Читать все новости на сайте</a></b><br/><br/>${channelFoot(ad, 'nov', LINKS)}</p>`;
 }
 export async function onRequestGet(ctx) { try { return await run(ctx); } catch (e) { return stop(e); } }
 async function run({ env }) {
@@ -190,6 +192,15 @@ async function run({ env }) {
         await env.BOT_KV.put('chan:last', String(now), { expirationTtl: 3 * 86400 });
         await env.BOT_KV.put('adlast', ad[3]); await env.BOT_KV.put('adrota', String(ad[2]));
         posted.push('что важно на неделе');
+        // 24.12.2026 (Евгений): пост недели висит в закрепе до следующего воскресенья, прошлый пост недели снимаем с закрепа (другие закрепы не трогаем)
+        try {
+          const tg = (m, b) => fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/${m}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: env.NEWS_CHANNEL, ...b }) }).then(x => x.json());
+          const prev = await env.BOT_KV.get('week:pin'), id = r.result && r.result.message_id;
+          if (id && (await tg('pinChatMessage', { message_id: id, disable_notification: true })).ok) {
+            await env.BOT_KV.put('week:pin', String(id), { expirationTtl: 30 * 86400 });
+            if (prev && prev !== String(id)) await tg('unpinChatMessage', { message_id: Number(prev) });
+          } else posted.push('закреп не вышел');
+        } catch (e) { posted.push('закреп: ' + e.message); }
       } else { await env.BOT_KV.delete('week:' + day); posted.push('неделя, ошибка: ' + r.description); }
     } else posted.push('неделя: текста на сегодня нет');
   }

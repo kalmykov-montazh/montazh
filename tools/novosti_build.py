@@ -23,6 +23,16 @@ TR = dict(zip('абвгдеёжзийклмнопрстуфхцчшщъыьэю�
 NAME_RE = re.compile(r'(?:^|\s)000 (\d{2})\.(\d{2}) (.+)\.txt$')
 STAMP_RE = re.compile(r'^(\d{4})-(\d{2})-(\d{2})[ _](\d{2})[-:.]?(\d{2})')
 
+def srez_169(w, h):
+    """Рамка 16:9 из фото w×h. 24.12.2026 (Евгений, совещание с GPT и Muse): вертикальное режем на 40% сверху, лица и дома вверху, внизу асфальт"""
+    nh = int(w * 9 / 16)
+    if nh > h:
+        nw = int(h * 16 / 9); l = (w - nw) // 2
+        return (l, 0, l + nw, h)
+    t = int((h - nh) * 0.4)
+    return (0, t, w, t + nh)
+
+
 def slugify(s):
     s = ''.join(TR.get(c, c) for c in s.lower())
     s = re.sub(r'[^a-z0-9]+', '-', s).strip('-')
@@ -402,11 +412,7 @@ def attach_photos(data, zhurnal='zhurnal.txt'):
             try:
                 from PIL import Image, ImageOps
                 (NEWS / 'img-wide').mkdir(exist_ok=True)
-                im = ImageOps.exif_transpose(Image.open('/tmp/ph_src')).convert('RGB'); w, h = im.size; nh = int(w * 9 / 16)   # 06.12.2026: из оригинала, 1200×675 для Discover
-                if nh > h:
-                    nw = int(h * 16 / 9); l = (w - nw) // 2; c = im.crop((l, 0, l + nw, h))
-                else:
-                    t = (h - nh) // 2; c = im.crop((0, t, w, t + nh))
+                im = ImageOps.exif_transpose(Image.open('/tmp/ph_src')).convert('RGB'); c = im.crop(srez_169(*im.size))   # 06.12.2026: из оригинала, 1200×675 для Discover
                 c = c.convert('RGB').resize((1200, 675), Image.LANCZOS)
                 c.save(str(NEWS / 'img-wide' / f"{it['slug']}.jpg"), 'JPEG', quality=86)
             except Exception as e3:

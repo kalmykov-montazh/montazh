@@ -878,11 +878,14 @@ NEDELYA_RULES = """
 Бери те, что касаются кошелька, документов, жилья или транспорта миллионов людей и о которых говорила вся страна. Событие, о котором уже есть
 строка в блоке «впереди», второй раз не брать. Смерть и трагедию не брать.
 Каждый пункт — 1 целая фраза, 70–170 знаков: что случилось или будет и кого касается. Простыми словами, как рассказываешь знакомому.
+В каждой строке ВПЕРЕДИ прямо назови, кого это касается и что у них изменится (24.12.2026): «пенсионерам придёт…», «всем, кто ездит на электричках…», «тем, кто снимает жильё…». Без этого дата висит в воздухе.
+ПЕРЕСЛАТЬ: одна целая фраза 50–140 знаков, просьба переслать пост тем, кому он пригодится, своя под темы этой недели (например, тем, кто едет на праздники, родителям на пенсии, знакомым, кто снимает жильё). Без слов «подпишитесь» и «ставьте лайк».
 ЗАГОЛОВОК: 2–3 темы недели и до какого числа, до 70 знаков, например: Пенсии, бензин и курьеры, что важно до 27 декабря. Без слов «главное за неделю».
 Без тире, двоеточий, кавычек, «не X, а Y», советов идти к специалисту и оценок политиков.
 
 ФОРМАТ ОТВЕТА (строго):
 ЗАГОЛОВОК: …
+ПЕРЕСЛАТЬ: …
 ===БУДЕТ===
 22 декабря | фраза
 (3–4 строки)
@@ -907,7 +910,8 @@ def razbor_nedeli(otvet):
     def stroki(k):
         return [[c.strip() for c in l.split("|", 1)] for l in (bloki.get(k) or [""])[0].splitlines() if "|" in l]
     return (keys.get("ЗАГОЛОВОК", "").rstrip("."), [dict(d=a, t=b.rstrip(".")) for a, b in stroki("БУДЕТ")],
-            [dict(slug=a, t=b.rstrip(".")) for a, b in stroki("БЫЛО")], (bloki.get("ИСТОЧНИКИ") or [""])[0])
+            [dict(slug=a, t=b.rstrip(".")) for a, b in stroki("БЫЛО")], (bloki.get("ИСТОЧНИКИ") or [""])[0],
+            keys.get("ПЕРЕСЛАТЬ", "").strip())
 
 
 def slot_nedelya(slot, st):
@@ -915,8 +919,10 @@ def slot_nedelya(slot, st):
     slugi = {v["slug"] for v in nov}
 
     def proverka(otvet):
-        zag, budet, bylo, _ = razbor_nedeli(otvet)
+        zag, budet, bylo, _, pereshli = razbor_nedeli(otvet)
         o = []
+        if not 40 <= len(pereshli) <= 160:
+            o.append("ПЕРЕСЛАТЬ: нужна одна фраза 50–140 знаков")
         if not 15 <= len(zag) <= 80:
             o.append("ЗАГОЛОВОК: нужен, до 70 знаков")
         if not 3 <= len(budet) <= 4:
@@ -939,7 +945,7 @@ def slot_nedelya(slot, st):
         for x in budet + bylo:
             if not 40 <= len(x["t"]) <= 200:
                 o.append(f"длина фразы 70–170 знаков: {x['t'][:60]}")
-        g, ot = proverit("\n\n".join([zag] + [x["t"] for x in budet + bylo]))
+        g, ot = proverit("\n\n".join([zag, pereshli] + [x["t"] for x in budet + bylo]))
         if not g:
             o.append(ot)
         return not o, "\n".join(o)
@@ -948,13 +954,13 @@ def slot_nedelya(slot, st):
     user = (f"Сегодня воскресенье, {NOW.day} {MES[NOW.month - 1]} {NOW.year}. Собери пост (до 6 поисков, в основном даты впереди).\n\n"
             f"НАШИ НОВОСТИ НЕДЕЛИ (slug | заголовок | суть):\n{spisok}\n\n{kontekst_novostei()}\n\nОтветь строго в формате.")
     otvet, ok = s_proverkoi(GOLOS + "\n" + NEDELYA_RULES, user, proverka, poiskov=6)
-    zag, budet, bylo, ist = razbor_nedeli(otvet)
+    zag, budet, bylo, ist, pereshli = razbor_nedeli(otvet)
     log(f"--- НЕДЕЛЯ ---\n{otvet}\n--- конец ---")
     if not ok:
         zhurnal("неделя: текст не прошёл проверку за 3 раза, поста не будет")
         return "stop"
     img = next((v["img"] for x in bylo for v in nov if v["slug"] == x["slug"] and v.get("img")), "")
-    w = {"day": DAY, "title": zag, "budet": budet, "bylo": bylo, "img": img, "ist": ist}
+    w = {"day": DAY, "title": zag, "budet": budet, "bylo": bylo, "img": img, "ist": ist, "pereshli": pereshli}  # pereshli читает news-sync.js (nedelyaHtml)
     if not DRY:
         NEDELYA.parent.mkdir(parents=True, exist_ok=True)
         NEDELYA.write_text(json.dumps(w, ensure_ascii=False, indent=1), encoding="utf-8")
