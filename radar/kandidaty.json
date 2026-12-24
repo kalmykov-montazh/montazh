@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-24T15:18Z",
+ "obnovleno": "2026-12-24T15:38Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 0 подходящих из 6 свежих",
-  "RTVE: 1 подходящих из 82 свежих",
-  "El País: 1 подходящих из 10 свежих",
-  "El Mundo: 1 подходящих из 6 свежих",
-  "20minutos: 0 подходящих из 11 свежих",
+  "RTVE: 0 подходящих из 71 свежих",
+  "El País: 1 подходящих из 11 свежих",
+  "El Mundo: 1 подходящих из 5 свежих",
+  "20minutos: 0 подходящих из 9 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -70,50 +70,6 @@
    ]
   },
   {
-   "tema": "El PSOE estudiará ir al Constitucional si el PP y Vox prohíben el uso de las lenguas cooficiales en el Congreso - RTVE.es",
-   "izdaniy": 4,
-   "izdaniya": [
-    "EFE",
-    "El Mundo",
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-24T09:24Z",
-   "poslednee": "2026-12-24T11:06Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSkpHZDZ4WEpoZlB6bFFpR3FmUERWSzJ4cXZvbUhPNVNxblZZdkFyUmpOVkpRbEMxOFppWU5aTlNzUEVXMUUzckRsZjNiU1hFSERJWVh2SzhFbDVZM1V0eC01Wlc2T0FvZFZCWWhmcnIwTVBBN3k2VU5aZlphVkF4Z3RnRDhULTNqcXBRNDdxWlMxZ2tGUzhZRVQ3TzlmX0t2Z1dFVlpR?oc=5",
-    "https://www.elmundo.es/espana/2026/12/24/6b2cee01fdddff941d8b457f.html",
-    "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWhVemR5YlpsdjBHamxnQi1CbVBrSGZZbFRaT09sYUFJbnFyNHNOUXNoVjBaQWhNcUd4QWNQV2h2bnBJZFF5RmJuTzVHY2FUdmdvSG1zVE41V3p3MGlCVVVPSGo4d1ZPSF8wUXhvYUZ4N1pwUGtwbl9VdkRpZWVUVUlJLWthVm5OSFpUZW8yUkNXNEt3Y2dIaS1mNFlTbk5SVklTZTc1Ym9SNGky?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El PSOE estudiará acudir al Constitucional si se prohíben las lenguas en el Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSkpHZDZ4WEpoZlB6bFFpR3FmUERWSzJ4cXZvbUhPNVNxblZZdkFyUmpOVkpRbEMxOFppWU5aTlNzUEVXMUUzckRsZjNiU1hFSERJWVh2SzhFbDVZM1V0eC01Wlc2T0FvZFZCWWhmcnIwTVBBN3k2VU5aZlphVkF4Z3RnRDhULTNqcXBRNDdxWlMxZ2tGUzhZRVQ3TzlmX0t2Z1dFVlpR?oc=5",
-     "vremya": "2026-12-24T09:24Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/24/6b2cee01fdddff941d8b457f.html",
-     "vremya": "2026-12-24T10:03Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El PSOE estudiará acudir al Tribunal Constitucional si el Congreso prohíbe el uso de las lenguas cooficiales",
-     "ssylka": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html",
-     "vremya": "2026-12-24T10:07Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El PSOE estudiará ir al Constitucional si el PP y Vox prohíben el uso de las lenguas cooficiales en el Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWhVemR5YlpsdjBHamxnQi1CbVBrSGZZbFRaT09sYUFJbnFyNHNOUXNoVjBaQWhNcUd4QWNQV2h2bnBJZFF5RmJuTzVHY2FUdmdvSG1zVE41V3p3MGlCVVVPSGo4d1ZPSF8wUXhvYUZ4N1pwUGtwbl9VdkRpZWVUVUlJLWthVm5OSFpUZW8yUkNXNEt3Y2dIaS1mNFlTbk5SVklTZTc1Ym9SNGky?oc=5",
-     "vremya": "2026-12-24T11:06Z"
-    }
-   ]
-  },
-  {
    "tema": "Las víctimas de la dana bajan de 234 a 233 al estimar la Audiencia de Valencia un recurso de Argüeso",
    "izdaniy": 3,
    "izdaniya": [
@@ -146,6 +102,42 @@
      "zagolovok": "Las víctimas de la dana bajan de 234 a 233 al estimar la Audiencia de Valencia un recurso de Argüeso",
      "ssylka": "https://www.europapress.es/comunitat-valenciana/noticia-victimas-dana-bajan-234-233-estimar-audiencia-valencia-recurso-argueso-20261224130021.html",
      "vremya": "2026-12-24T12:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "El PSOE estudiará ir al Constitucional si el PP y Vox prohíben el uso de las lenguas cooficiales en el Congreso - RTVE.es",
+   "izdaniy": 3,
+   "izdaniya": [
+    "El Mundo",
+    "El País",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-24T10:03Z",
+   "poslednee": "2026-12-24T11:06Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/24/6b2cee01fdddff941d8b457f.html",
+    "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWhVemR5YlpsdjBHamxnQi1CbVBrSGZZbFRaT09sYUFJbnFyNHNOUXNoVjBaQWhNcUd4QWNQV2h2bnBJZFF5RmJuTzVHY2FUdmdvSG1zVE41V3p3MGlCVVVPSGo4d1ZPSF8wUXhvYUZ4N1pwUGtwbl9VdkRpZWVUVUlJLWthVm5OSFpUZW8yUkNXNEt3Y2dIaS1mNFlTbk5SVklTZTc1Ym9SNGky?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/24/6b2cee01fdddff941d8b457f.html",
+     "vremya": "2026-12-24T10:03Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El PSOE estudiará acudir al Tribunal Constitucional si el Congreso prohíbe el uso de las lenguas cooficiales",
+     "ssylka": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html",
+     "vremya": "2026-12-24T10:07Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El PSOE estudiará ir al Constitucional si el PP y Vox prohíben el uso de las lenguas cooficiales en el Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWhVemR5YlpsdjBHamxnQi1CbVBrSGZZbFRaT09sYUFJbnFyNHNOUXNoVjBaQWhNcUd4QWNQV2h2bnBJZFF5RmJuTzVHY2FUdmdvSG1zVE41V3p3MGlCVVVPSGo4d1ZPSF8wUXhvYUZ4N1pwUGtwbl9VdkRpZWVUVUlJLWthVm5OSFpUZW8yUkNXNEt3Y2dIaS1mNFlTbk5SVklTZTc1Ym9SNGky?oc=5",
+     "vremya": "2026-12-24T11:06Z"
     }
    ]
   },
