@@ -273,7 +273,6 @@ UI = {
    back='← Todas las guías', home='← Inicio', updated='Actualizado', read_also='Más guías', book_h='Tu siguiente paso',
    list_title='Guías para viajar y vivir en España — Kalmykov Group', list_desc='Aeropuerto, alquiler de coche, eSIM, trenes, vuelos retrasados, nacionalidad: guías prácticas sobre España',
    news_lbl='Noticia', guide_lbl='Guía', empty='Las primeras guías llegan pronto',
-   teaser_h='Próximamente: guía «Nacionalidad española en 2 años»', teaser='Para latinoamericanos que viven en España: requisitos, documentos, examen CCSE y plazos, paso a paso. Disponible en diciembre',
  ),
 }
 SOC = [('Facebook', 'https://kalmykovgroup.com/fb'), ('Instagram', 'https://kalmykovgroup.com/ig'),
@@ -721,7 +720,7 @@ def list_page(lang, items):
     head = page_head(lang, u['list_title'], u['list_desc'], canon, alts)
     return (head + '<body class="v-c"><div class="wrap">'
             f'<div class="topbar"><a href="/{lang}/" >{u["home"]}</a>{langsw(lang, alts)}</div>'
-            f'<section class="art"><h1>{u["arts_h"]}</h1>{alist(lang, items)}</section>' + foot(lang) + '</div></body></html>\n')
+            f'<section class="art"><h1>{u["arts_h"]}</h1>{alist(lang, [x for x in items if not x.get("glavnaya")])}</section>' + foot(lang) + '</div></body></html>\n')
 
 # 03.12.2026: «Проверенные специалисты» на EN/ES — юристы и ипотечный брокер (Максим работает с испано- и англоязычными)
 SPEC = {
@@ -789,10 +788,16 @@ This website publishes travel information about Spain and links to third-party b
 Some links are affiliate links (Travelpayouts network, DiscoverCars and others). If you book through them, we may receive a commission. The price for you is the same as on the provider's website.
 
 ## Privacy
-This site has no registration and no forms that store personal data. If you write to us by email or WhatsApp, we use your message only to reply (art. 6.1.a GDPR) and keep it only as long as needed. You can ask for access, correction or deletion of your data at the contact above and complain to the Spanish Data Protection Agency (aepd.es).
+This site has no user accounts. If you fill in a request form (language schools, lawyers, mortgage and other services), we receive only what you enter: name, phone number, email, contact preference, your question and, for some language schools, date of birth. We use it to handle your request and pass it to the specialist or school you chose, so they can contact you. The legal basis is your consent (art. 6.1.a GDPR), which you can withdraw at any time. Requests are stored in Google Sheets and sent through Telegram or email, and we keep them only as long as needed to handle the request and settle accounts with the partner.
+
+If you write to us by email or WhatsApp, we use your message only to reply. Card payments for our guides are processed by Stripe, and we never see your card number.
+
+You can ask for access, correction or deletion of your data at the contact above. You can also complain to the Spanish Data Protection Agency (aepd.es).
 
 ## Cookies
-We do not set our own cookies and do not run our own analytics. The search forms and the price map on the home page are loaded from Travelpayouts and may use their own cookies; when you open a provider's website, that provider applies its own cookie policy.'''),
+We use Google Analytics and the Skimlinks and Awin affiliate scripts, and they set cookies only if you accept them in the cookie notice. If you decline, the site and all links work the same way. We also count visits and link clicks in total, without cookies. Some search forms and price maps are loaded from Travelpayouts and may use their own cookies. When you open a provider's website, that provider applies its own cookie policy.
+
+To change your choice, clear this site's data in your browser and the notice will appear again. Details are on the [cookie policy page](/cookies) (in Spanish).'''),
  'es': ('Aviso legal, privacidad y cookies', '''## Aviso legal
 Titular de este sitio web: Ievgen Kalmykov (Kalmykov Group), Valencia, España. Contacto: hola@kalmykovgroup.com · WhatsApp +34 624 916 605. NIF/NIE: se indicará tras el alta como autónomo. En cumplimiento de la Ley 34/2002 (LSSI-CE).
 
@@ -802,10 +807,16 @@ Este sitio publica información de viaje sobre España y enlaces a servicios de 
 Algunos enlaces son de afiliados (red Travelpayouts, DiscoverCars y otros). Si reservas a través de ellos, podemos recibir una comisión. El precio para ti es el mismo que en la web del proveedor.
 
 ## Privacidad
-Este sitio no tiene registro ni formularios que guarden datos personales. Si nos escribes por correo o WhatsApp, usamos tu mensaje solo para responderte (art. 6.1.a RGPD) y lo conservamos el tiempo necesario. Puedes pedir acceso, rectificación o supresión de tus datos en el contacto indicado y reclamar ante la Agencia Española de Protección de Datos (aepd.es).
+Este sitio no tiene registro de usuarios. Si rellenas un formulario de solicitud (escuelas de español, abogados, hipoteca y otros servicios), recibimos solo lo que escribes: nombre, teléfono, correo, forma de contacto, tu consulta y, en algunas escuelas, la fecha de nacimiento. Usamos esos datos para gestionar tu solicitud y los enviamos al especialista o a la escuela que has elegido para que te contacte. La base legal es tu consentimiento (art. 6.1.a RGPD), que puedes retirar en cualquier momento. Las solicitudes se guardan en Google Sheets, se envían por Telegram o correo electrónico y se conservan solo el tiempo necesario para gestionarlas y liquidar cuentas con el colaborador.
+
+Si nos escribes por correo o WhatsApp, usamos tu mensaje solo para responderte. Los pagos con tarjeta de nuestras guías los procesa Stripe y nosotros no vemos el número de tu tarjeta.
+
+Puedes pedir acceso, rectificación o supresión de tus datos en el contacto indicado y reclamar ante la Agencia Española de Protección de Datos (aepd.es).
 
 ## Cookies
-No instalamos cookies propias ni usamos analítica propia. Los buscadores y el mapa de precios de la página de inicio se cargan desde Travelpayouts y pueden usar sus propias cookies; al abrir la web de un proveedor, se aplica su política de cookies.'''),
+Usamos Google Analytics y los scripts de afiliación de Skimlinks y Awin, que instalan cookies solo si las aceptas en el aviso. Si las rechazas, la web y los enlaces funcionan igual. También contamos el total de visitas y clics, sin cookies. Algunos buscadores y mapas de precios se cargan desde Travelpayouts y pueden usar sus propias cookies. Al abrir la web de un proveedor, se aplica su política de cookies.
+
+Para cambiar tu elección, borra los datos de este sitio en tu navegador y el aviso volverá a aparecer. Más detalles en la [política de cookies](/cookies).'''),
 }
 
 def legal_page(lang):

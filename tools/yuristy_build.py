@@ -26,7 +26,7 @@ T = {
   wa='WhatsApp', tg='Telegram', form='Получить бесплатную консультацию', orwa='или написать сразу в WhatsApp →', all='Все услуги юристов →', back='← На главную', home='/', tgon=True,
   h1='Юристы в Испании: бесплатная консультация', intro='Проверенная юридическая компания, с которой я работаю. Напишите в WhatsApp или Telegram — юрист разберёт вашу ситуацию бесплатно и скажет, что делать и сколько это стоит',
   cats=[
-   ('🛂 ВНЖ и документы', ['Модификация временной защиты на ВНЖ — по контракту или как ЧП (аутономо)', 'ВНЖ цифрового кочевника — для работы на иностранную компанию или как ЧП (аутономо)', 'Виза высококвалифицированного специалиста', 'ВНЖ предпринимателя и стартапа', 'Перевод сотрудника в испанскую компанию', 'Студенческая виза', 'Продление и смена вида ВНЖ', 'Массовая легализация', 'Гражданство Испании']),
+   ('🛂 ВНЖ и документы', ['Модификация временной защиты на ВНЖ — по контракту или как ЧП (аутономо)', 'ВНЖ цифрового кочевника — для работы на иностранную компанию или как ЧП (аутономо)', 'Виза высококвалифицированного специалиста', 'ВНЖ предпринимателя и стартапа', 'Перевод сотрудника в испанскую компанию', 'Студенческая виза', 'Продление и смена вида ВНЖ', 'Арайго: ВНЖ для тех, кто живёт в Испании без документов', 'Гражданство Испании']),
    ('🧾 Налоги и бухгалтерия', ['Консультация налогового специалиста', 'Аутономо: постановка на учёт и ведение', 'Бухгалтерия компании', 'Годовая декларация о доходах (модель 100)', 'Налог для владельцев жилья без резидентства (модель 210)', 'Декларация имущества за границей (модель 720)', 'Налог на богатство (модель 714)', 'Смена налоговой резиденции (модель 030)', 'Закон Бекхема — особый налоговый режим и продление']),
    ('🏠 Недвижимость и наследство', ['Сопровождение покупки и продажи: проверка задатка (аррас), договора, обременений и долгов', 'Вступление в наследство на имущество в Испании']),
    ('🏢 Бизнес', ['Открытие компании под ключ и сопровождение']),
@@ -45,7 +45,7 @@ T = {
   wa='WhatsApp', tg='Telegram', form='Отримати безкоштовну консультацію', orwa='або написати одразу у WhatsApp →', all='Усі послуги юристів →', back='← На головну', home='/ua', tgon=True,
   h1='Юристи в Іспанії: безкоштовна консультація', intro='Перевірена юридична компанія, з якою я працюю. Напишіть у WhatsApp або Telegram — юрист безкоштовно розбере вашу ситуацію і скаже, що робити і скільки це коштує',
   cats=[
-   ('🛂 ВНЖ і документи', ['Модифікація тимчасового захисту на ВНЖ — за контрактом або як ФОП', 'ВНЖ цифрового кочівника — для роботи на іноземну компанію або як ФОП', 'Віза висококваліфікованого спеціаліста', 'ВНЖ підприємця і стартапу', 'Переведення працівника в іспанську компанію', 'Студентська віза', 'Продовження і зміна виду ВНЖ', 'Масова легалізація', 'Громадянство Іспанії']),
+   ('🛂 ВНЖ і документи', ['Модифікація тимчасового захисту на ВНЖ — за контрактом або як ФОП', 'ВНЖ цифрового кочівника — для роботи на іноземну компанію або як ФОП', 'Віза висококваліфікованого спеціаліста', 'ВНЖ підприємця і стартапу', 'Переведення працівника в іспанську компанію', 'Студентська віза', 'Продовження і зміна виду ВНЖ', 'Арайго: ВНЖ для тих, хто живе в Іспанії без документів', 'Громадянство Іспанії']),
    ('🧾 Податки і бухгалтерія', ['Консультація податкового спеціаліста', 'Автономо: постановка на облік і ведення', 'Бухгалтерія компанії', 'Річна декларація про доходи (модель 100)', 'Податок для власників житла без резидентства (модель 210)', 'Декларація майна за кордоном (модель 720)', 'Податок на багатство (модель 714)', 'Зміна податкової резидентності (модель 030)', 'Закон Бекхема — особливий податковий режим і продовження']),
    ('🏠 Нерухомість і спадщина', ['Супровід купівлі та продажу: перевірка завдатку (аррас), договору, обтяжень і боргів', 'Вступ у спадщину на майно в Іспанії']),
    ('🏢 Бізнес', ['Відкриття компанії під ключ і супровід']),
@@ -74,16 +74,16 @@ T = {
   note='The lawyer quotes a price after the consultation, based on your case', ad='Partner link: your request reaches the lawyer marked “from Kalmykov Group”'),
  'es': dict(
   page='/es/abogados/', html_lang='es', title='Abogados en España — consulta gratuita | Kalmykov Group',
-  desc='Despacho de abogados colaborador en España: residencia, arraigo, regularización, nacionalidad española, impuestos, autónomos y compra de vivienda. Consulta gratuita en español',
+  desc='Despacho de abogados colaborador en España: residencia, arraigo, nacionalidad española, impuestos, autónomos y compra de vivienda. Consulta gratuita en español',
   kick='Despacho de abogados colaborador', free='CONSULTA GRATUITA', freesub='Un abogado revisa tu caso y te dice qué hacer',
-  hl='Residencia y nacionalidad española', hlsub='Arraigo, regularización, renovaciones y cambios de residencia: te acompañan en todo el trámite',
+  hl='Residencia y nacionalidad española', hlsub='Arraigo, renovaciones y cambios de residencia: te acompañan en todo el trámite',
   chips=[('🛂', 'Residencia y arraigo'), ('🇪🇸', 'Nacionalidad española'), ('🔁', 'Renovación y modificación'), ('🎓', 'Visado de estudiante'),
          ('💻', 'Visado nómada digital'), ('🧾', 'Impuestos y declaraciones'), ('💼', 'Alta de autónomo y gestoría'), ('🏠', 'Compra de vivienda segura')],
   trust='10 años en España · 35+ abogados y asesores fiscales · 4 000+ casos', langs='Atienden en español, inglés, ruso y ucraniano',
   wa='WhatsApp', tg='Telegram', form='Pedir consulta gratuita', orwa='o escribir directamente por WhatsApp →', all='Todos los servicios →', back='← Inicio', home='/es/', tgon=True,
   h1='Abogados en España: consulta gratuita', intro='Un despacho con el que trabajamos y en el que confiamos. Escríbeles por WhatsApp o Telegram: un abogado revisa tu caso gratis y te dice qué hacer y cuánto cuesta',
   cats=[
-   ('🛂 Residencia y documentos', ['Regularización extraordinaria', 'Arraigo y renovaciones de residencia', 'Cambio de tipo de residencia (modificación)', 'Nacionalidad española', 'Visado de estudiante', 'Visado nómada digital', 'Visado de profesional altamente cualificado', 'Residencia de emprendedor', 'Traslado intraempresarial']),
+   ('🛂 Residencia y documentos', ['Arraigo y renovaciones de residencia', 'Cambio de tipo de residencia (modificación)', 'Nacionalidad española', 'Visado de estudiante', 'Visado nómada digital', 'Visado de profesional altamente cualificado', 'Residencia de emprendedor', 'Traslado intraempresarial']),
    ('🧾 Impuestos y contabilidad', ['Consulta con asesor fiscal', 'Alta de autónomo y gestoría mensual', 'Contabilidad de empresa', 'Declaración de la renta (Modelo 100)', 'Impuesto de no residentes (Modelo 210)', 'Bienes en el extranjero (Modelo 720)', 'Impuesto sobre el patrimonio (Modelo 714)', 'Cambio de residencia fiscal (Modelo 030)', 'Ley Beckham y su renovación']),
    ('🏠 Vivienda y herencias', ['Compraventa de vivienda: revisión de arras, contrato, cargas y deudas', 'Herencias de bienes en España']),
    ('🏢 Empresa', ['Constitución de sociedad y acompañamiento']),

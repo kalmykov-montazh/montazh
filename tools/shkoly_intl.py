@@ -64,7 +64,7 @@ T = {
  'es': [
   ('Языковые школы в Валенсии — испанский, учебная виза, DELE | Kalmykov Group', 'Escuelas de español en Valencia — visado de estudiante, DELE, cursos | Kalmykov Group'),
   ('Три проверенные языковые школы в Валенсии: курсы испанского для учебной визы, подготовка к DELE, разговорные курсы для тех, кто уже живёт в Испании, летний лагерь для детей. Оставьте заявку, школа ответит сама.',
-   'Tres escuelas de español de confianza en Valencia: cursos para el visado de estudiante, preparación del DELE cursos de conversación para quien ya vive en España y campamento de verano para niños. Deja tu solicitud y la escuela te responde directamente.'),
+   'Tres escuelas de español de confianza en Valencia: cursos para el visado de estudiante, preparación del DELE, cursos de conversación para quien ya vive en España y campamento de verano para niños. Deja tu solicitud y la escuela te responde directamente.'),
   ('Языковые школы в Валенсии — оставьте заявку', 'Escuelas de español en Valencia — deja tu solicitud'),
   ('AIP Language Institute в Валенсии — испанский для учебной визы и DELE | Kalmykov Group', 'AIP Language Institute Valencia — español para el visado de estudiante y DELE | Kalmykov Group'),
   ('Курс испанского для учебной визы в Испании и подготовка к DELE в школе AIP, Валенсия. Оставьте заявку, школа ответит сама.', 'Curso de español para el visado de estudiante en España y preparación del DELE en AIP, Valencia. Deja tu solicitud y la escuela te responde directamente.'),

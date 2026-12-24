@@ -349,7 +349,10 @@ def reads(lang, items, ib):
     x = TX[lang]; u = ib.UI[lang]
     box = 'style="background:var(--surface);border-radius:20px;padding:20px 24px"'
     def ul(lst): return '<ul style="margin:0;padding-left:20px;line-height:1.6">' + ''.join(f'<li><a href="{ib.art_url(lang, a["slug"])}">{esc(a["title"])}</a></li>' for a in lst) + '</ul>'
-    guides = [a for a in items if a['kind'] != 'news'][:6]; news = [a for a in items if a['kind'] == 'news'][:5]
+    guides = [a for a in items if a['kind'] != 'news'][:6]; news = sorted((a for a in items if a['kind'] == 'news' and not (a.get('glavnaya') or a.get('svezhee'))), key=lambda a: a.get('updated') or a['date'], reverse=True)   # 24.12.2026: устаревшие новости одной истории на главную не ставим
+    import datetime as _dt
+    _s = (_dt.date.today() - _dt.timedelta(days=12)).isoformat()
+    news = ([a for a in news if (a.get('updated') or a['date']) >= _s] + [a for a in news if (a.get('updated') or a['date']) < _s][:0 if sum((a.get('updated') or a['date']) >= _s for a in news) >= 3 else 3])[:5]   # прогноз погоды двухнедельной давности тоже не ставим
     h2 = 'style="margin:0 0 10px;font-family:var(--display);font-size:20px"'
     out = '<div class="kg-reads">'
     out += (f'<section class="newsbox" {box}><h2 {h2}>{x["guides_h"]}</h2>{ul(guides)}'
