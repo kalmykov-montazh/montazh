@@ -1,52 +1,18 @@
 {
- "obnovleno": "2026-12-24T16:19Z",
+ "obnovleno": "2026-12-24T16:39Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 8 свежих",
-  "RTVE: 0 подходящих из 51 свежих",
-  "El País: 0 подходящих из 9 свежих",
+  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "EFE: 0 подходящих из 0 свежих",
+  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "RTVE: 0 подходящих из 0 свежих",
+  "El País: 0 подходящих из 6 свежих",
   "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 1 подходящих из 7 свежих",
+  "20minutos: 1 подходящих из 12 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
-  {
-   "tema": "Las víctimas de la dana bajan de 234 a 233 al estimar la Audiencia de Valencia un recurso de Argüeso",
-   "izdaniy": 3,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-24T10:39Z",
-   "poslednee": "2026-12-24T12:00Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYW5OM3o3NUlkRXhFQWF0TllzSjhIU2ZvYndGWjFvblBxeXJJY2NjUEd6NTJmeWNxVFBLamI0Yi0xTTNGQmxBZGFodkpNRUEtUnZick16aHpWb1ZmZk92V3hEMk9NdEItT01BZkN6T18yek83R044ZXZ0R193LVMtcjhfMHFpZGJVUlZNVU15QjlIbWgyZFVQRUI5YzAxMEFkLVE?oc=5",
-    "https://www.20minutos.es/comunidad-valenciana/valencia/audiencia-valencia-excluye-una-mujer-lista-victimas-mortales-dana-reduce-cifra-233_7077533_0.html",
-    "https://www.europapress.es/comunitat-valenciana/noticia-victimas-dana-bajan-234-233-estimar-audiencia-valencia-recurso-argueso-20261224130021.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Las víctimas de la dana bajan a 233 tras estimar un recurso la Audiencia de Valencia - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYW5OM3o3NUlkRXhFQWF0TllzSjhIU2ZvYndGWjFvblBxeXJJY2NjUEd6NTJmeWNxVFBLamI0Yi0xTTNGQmxBZGFodkpNRUEtUnZick16aHpWb1ZmZk92V3hEMk9NdEItT01BZkN6T18yek83R044ZXZ0R193LVMtcjhfMHFpZGJVUlZNVU15QjlIbWgyZFVQRUI5YzAxMEFkLVE?oc=5",
-     "vremya": "2026-12-24T10:39Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La Audiencia de Valencia excluye a una mujer de la lista de víctimas mortales de la DANA y reduce la cifra",
-     "ssylka": "https://www.20minutos.es/comunidad-valenciana/valencia/audiencia-valencia-excluye-una-mujer-lista-victimas-mortales-dana-reduce-cifra-233_7077533_0.html",
-     "vremya": "2026-12-24T11:34Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Las víctimas de la dana bajan de 234 a 233 al estimar la Audiencia de Valencia un recurso de Argüeso",
-     "ssylka": "https://www.europapress.es/comunitat-valenciana/noticia-victimas-dana-bajan-234-233-estimar-audiencia-valencia-recurso-argueso-20261224130021.html",
-     "vremya": "2026-12-24T12:00Z"
-    }
-   ]
-  },
   {
    "tema": "La DGT amplía los plazos de todos los trámites telemáticos tras el ciberataque sufrido hace unos días - RTVE.es",
    "izdaniy": 2,
@@ -72,6 +38,34 @@
      "zagolovok": "La DGT amplía los plazos de todos los trámites telemáticos tras el ciberataque sufrido hace unos días - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORFp1TXZmOWdqUW51QU9OWjR3ZTdnRmJiQ2IwQVFkdVJXTkpxQ1I0TVplR0VlMElzU1dfVU53ejlIVVFzLVNldk5JbDRKa3phV0NYUG54dkR0aEZTMGhSTHk2Q2hUOGh3X2JrTEo4VEl0cFdWc19iVzFwa21kZVliTVhIUkk5RHBkNWJBREdCRHRQdjNvYXMxYjN4YlZTWExJeUVvMDBrcUVTSjdN?oc=5",
      "vremya": "2026-12-24T13:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "Las víctimas de la dana bajan de 234 a 233 al estimar la Audiencia de Valencia un recurso de Argüeso",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-24T11:34Z",
+   "poslednee": "2026-12-24T12:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/comunidad-valenciana/valencia/audiencia-valencia-excluye-una-mujer-lista-victimas-mortales-dana-reduce-cifra-233_7077533_0.html",
+    "https://www.europapress.es/comunitat-valenciana/noticia-victimas-dana-bajan-234-233-estimar-audiencia-valencia-recurso-argueso-20261224130021.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La Audiencia de Valencia excluye a una mujer de la lista de víctimas mortales de la DANA y reduce la cifra",
+     "ssylka": "https://www.20minutos.es/comunidad-valenciana/valencia/audiencia-valencia-excluye-una-mujer-lista-victimas-mortales-dana-reduce-cifra-233_7077533_0.html",
+     "vremya": "2026-12-24T11:34Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Las víctimas de la dana bajan de 234 a 233 al estimar la Audiencia de Valencia un recurso de Argüeso",
+     "ssylka": "https://www.europapress.es/comunitat-valenciana/noticia-victimas-dana-bajan-234-233-estimar-audiencia-valencia-recurso-argueso-20261224130021.html",
+     "vremya": "2026-12-24T12:00Z"
     }
    ]
   },
@@ -336,26 +330,12 @@
    "izdaniya": [
     "20minutos"
    ],
-   "pervoe": "2026-12-24T10:38Z",
+   "pervoe": "2026-12-24T10:59Z",
    "poslednee": "2026-12-24T10:59Z",
    "ssylki": [
-    "https://www.20minutos.es/nacional/alex-ramon-ironiza-con-gente-con-traje-congreso-sube-una-foto-grupal-erc-que-aparece-junto-un-rufian-trajeado_7077500_0.html",
-    "https://www.20minutos.es/nacional/alex-ramon-ironiza-con-gente-con-traje-congreso-sube-una-foto-grupal-erc-que-aparece-junto-un-rufian-trajeado_7077500_0.html",
     "https://www.20minutos.es/nacional/chandal-alex-ramon-congreso-diputados-detalle-fred-perry-negro-detalles-blancos_7077525_0.html"
    ],
    "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Àlex Ramon ironiza con la \"gente con traje\" en el Congreso y sube una foto grupal de ERC en la que aparece junto a un Rufián... trajeado",
-     "ssylka": "https://www.20minutos.es/nacional/alex-ramon-ironiza-con-gente-con-traje-congreso-sube-una-foto-grupal-erc-que-aparece-junto-un-rufian-trajeado_7077500_0.html",
-     "vremya": "2026-12-24T10:38Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El diputado de ERC que fue al Congreso en chándal ironiza en redes con la \"gente con traje\" y sube una foto con Rufián... trajeado",
-     "ssylka": "https://www.20minutos.es/nacional/alex-ramon-ironiza-con-gente-con-traje-congreso-sube-una-foto-grupal-erc-que-aparece-junto-un-rufian-trajeado_7077500_0.html",
-     "vremya": "2026-12-24T10:38Z"
-    },
     {
      "izd": "20minutos",
      "zagolovok": "El chándal de Àlex Ramon en el Congreso de los Diputados al detalle: de Fred Perry, en negro y con detalles blancos",
@@ -401,46 +381,6 @@
      "zagolovok": "El rey pronunciará su decimotercer mensaje de Navidad, con un Gobierno en funciones y otro distinto en camino - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNFVmREk2d0VYbjd6aXhUbjJfUmZYWVBpTWlscmJxU1Q1V210cXpiZlFVNTRXd194R2FqcnhZaDJpZFlFOFNzQmR3dUpkTzhpVmZVc1kxdTlrbGVyZEx6U0NqR2pXZ2VRSnJPamhmdWRaU2FZeU1rUkduWFNlbjhjTGhBUmRTdFpRR3VKbmR0aHRMZUxTZXVxaHVGMWkyVTJKRGJJc2hLV1ZYTXh0dEs2TGV3?oc=5",
      "vremya": "2026-12-24T10:47Z"
-    }
-   ]
-  },
-  {
-   "tema": "Detenidos cuatro directivos de una fundación en Valencia por financiar a Hamás con fondos de ayuda humanitaria",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-24T10:34Z",
-   "poslednee": "2026-12-24T10:34Z",
-   "ssylki": [
-    "https://www.20minutos.es/comunidad-valenciana/valencia/detenidos-cuatro-directivos-una-fundacion-valencia-por-financiar-hamas-con-fondos-ayuda-humanitaria_7077509_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Detenidos cuatro directivos de una fundación en Valencia por financiar a Hamás con fondos de ayuda humanitaria",
-     "ssylka": "https://www.20minutos.es/comunidad-valenciana/valencia/detenidos-cuatro-directivos-una-fundacion-valencia-por-financiar-hamas-con-fondos-ayuda-humanitaria_7077509_0.html",
-     "vremya": "2026-12-24T10:34Z"
-    }
-   ]
-  },
-  {
-   "tema": "Finaliza la extracción de las 7.000 toneladas de carburante del buque naufragado en Ibiza",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-24T10:28Z",
-   "poslednee": "2026-12-24T10:28Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-24/finaliza-la-extraccion-de-las-7000-toneladas-de-carburante-del-buque-naufragado-en-ibiza.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Finaliza la extracción de las 7.000 toneladas de carburante del buque naufragado en Ibiza",
-     "ssylka": "https://elpais.com/espana/2026-12-24/finaliza-la-extraccion-de-las-7000-toneladas-de-carburante-del-buque-naufragado-en-ibiza.html",
-     "vremya": "2026-12-24T10:28Z"
     }
    ]
   }
