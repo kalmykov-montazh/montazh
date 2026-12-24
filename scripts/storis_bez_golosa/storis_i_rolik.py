@@ -1,5 +1,5 @@
 from mk import *
-def join(clips,out,ov,audio=None,cover=None):
+def join(clips,out,ov,audio=None,cover=None,pl=None):
     """ov: [(png,с,по)]"""
     inp=[];n=0
     if cover: inp+=["-loop",1,"-framerate",30,"-t",4/30,"-i",cover];n+=1
@@ -8,11 +8,22 @@ def join(clips,out,ov,audio=None,cover=None):
     off=4/30 if cover else 0
     for j,(p,a,b) in enumerate(ov):
         inp+=["-i",p]; fc+=f"[b{j}][{n+j}:v]overlay=0:0:enable='between(t,{a+off:.3f},{b+off:.3f})'[b{j+1}];"
-    fc=fc.rstrip(";");m=["-map",f"[b{len(ov)}]"]
+    if pl:  # рекламная плашка: (png, с какой секунды, сколько держать, y), въезжает снизу за 0,32 с
+        a=pl[1]+off;inp+=["-loop",1,"-framerate",30,"-t",60,"-i",pl[0]]
+        fc+=f"[{n+len(ov)}:v]scale=980:-2,format=rgba[pl];[b{len(ov)}][pl]overlay=50:'{pl[3]}+(1920-{pl[3]})*pow(1-min(1,max(0,(t-{a:.3f})/0.32)),3)':enable='between(t,{a:.3f},{a+pl[2]:.3f})':shortest=0[z];"
+    fc=fc.rstrip(";");m=["-map","[z]" if pl else f"[b{len(ov)}]"]
     T=sum(c[2] for c in clips)+off
+    k=n+len(ov)+(1 if pl else 0)
+    if not audio:   # тихая дорожка: музыку Евгений ставит в соцсети сам
+        inp+=["-f","lavfi","-t",T,"-i","anullsrc=r=48000:cl=stereo"];m+=["-map",f"{k}:a","-c:a","aac","-b:a","96k"]
     if audio:
-        k=n+len(ov); inp+=["-ss",audio[1],"-t",T,"-i",audio[0]]
-        fc+=f";[{k}:a]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,afade=t=in:d=0.3,afade=t=out:st={T-1.5:.2f}:d=1.5[a]";m+=["-map","[a]","-c:a","aac","-b:a","192k"]
+        inp+=["-ss",audio[1],"-t",T,"-i",audio[0]]
+        fc+=f";[{k}:a]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,afade=t=in:d=0.3,afade=t=out:st={T-1.5:.2f}:d=1.5[mu]"
+        if pl:
+            inp+=["-i",D+"/../plashki_muse/zvuk/vzhik_dzyn.wav"];ms=int((pl[1]+off-.18)*1000)
+            fc+=f";[{k+1}:a]aresample=48000,adelay={ms}:all=1[zv];[mu][zv]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.89[a]"
+        else: fc+=";[mu]anull[a]"
+        m+=["-map","[a]","-c:a","aac","-b:a","192k"]
     run(*inp,"-filter_complex",fc,*m,"-t",T,"-c:v","libx264","-preset","medium","-crf",18,"-maxrate","10M","-bufsize","15M","-pix_fmt","yuv420p","-map_metadata",-1,"-movflags","+faststart",out)
 Y,B="y","b"
 png("s1.png",[(["Валенсия,","площадь мэрии"],1200,54,Y),(["Угадайте, это статуя","или живой человек"],1410,50,B)])
@@ -32,9 +43,8 @@ png("r5.png",[(["Встретите его,","не жалейте монетку
 run("-ss",1.25,"-i","c.mp4","-frames:v",1,"cv0.png")
 png("cvt.png",[(["СТАТУЯ","ПОЖАЛА РУКУ"],1160,96,Y),(["Валенсия, площадь мэрии"],1490,54,B)])
 Image.alpha_composite(Image.open("cv0.png").convert("RGBA"),Image.open("cvt.png")).convert("RGB").save("обложка.jpg",quality=93)
-R=[("b",0,2.0),("c",0,4.6),("d",0,4.2),("e",0,2.3),("f",0,4.6)]
-OV=[("r1.png",0,2.9),("r2.png",2.9,6.6),("r3.png",6.6,10.8),("r4.png",10.8,14.3),("r5.png",14.3,30)]
-M="/mnt/user-data/uploads/Монтаж!/Брокер/Вставки/Музыка FreePD/"
-import sys
-join(R,"!!! ВАЛЕНСИЯ Статуя пожала руку.mp4",OV,(M+"upbeat - Be Chillin.mp3",float(sys.argv[1])),"обложка.jpg")
-join(R,"вариант 2 с другой музыкой.mp4",OV,(M+"romantic - Pina Colada.mp3",float(sys.argv[2])),"обложка.jpg")
+R=[("b",0,2.0),("c",0,4.6),("d",0,5.6),("e",0,2.3),("f",0,4.6)]
+OV=[("r1.png",0,2.9),("r2.png",2.9,6.6),("r3.png",6.6,8.9),("r4.png",12.2,15.7),("r5.png",15.7,30)]
+PL=(D+"/../plashki_muse/png/gid_valensiya.png",8.95,3.2,1200)
+join(R,"rolik_bez_muzyki.mp4",OV,None,"обложка.jpg",PL)
+join(R,"rolik_s_muzykoy.mp4",OV,("muzyka.mp3",6),"обложка.jpg",PL)

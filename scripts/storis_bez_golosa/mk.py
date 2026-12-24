@@ -1,7 +1,8 @@
 import subprocess,cv2,numpy as np,os,sys
 from PIL import Image,ImageDraw,ImageFont
-SRC="/mnt/user-data/uploads/Монтаж!/Брокер/Сырые/Шортсы/20261212_220256.mp4"
-FT="/home/claude/montazh/fonts/montserrat-800.ttf"
+D=os.path.dirname(os.path.abspath(__file__))
+SRC=os.environ.get("SRC","syroy.mp4")
+FT=D+"/../../fonts/montserrat-800.ttf"
 W,H=1080,1920
 def run(*a): subprocess.run(["ffmpeg","-v","error","-y",*map(str,a)],check=True)
 # имя: начало, длина, увеличение, сдвиг x (0 лево..1 право), сдвиг y
