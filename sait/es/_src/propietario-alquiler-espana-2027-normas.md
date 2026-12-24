@@ -27,7 +27,7 @@ Si el contrato no tiene cláusula de actualización anual, la renta no se actual
 
 ## Prórroga de 2 años
 
-El inquilino cuyo contrato termina antes del 31 de diciembre de 2028 y que ha pagado sin deudas los últimos 8 meses puede pedir hasta 2 años más en las mismas condiciones. El propietario puede negarse cuando necesita la vivienda para sí mismo o para familiares cercanos. También puede negarse si ofrece un contrato nuevo con una renta al menos un 5 % más baja.
+El inquilino cuyo contrato ya estaba vigente el 8 de octubre de 2026 y termina antes del 31 de diciembre de 2028, y que ha pagado sin deudas los últimos 8 meses puede pedir hasta 2 años más en las mismas condiciones. El propietario puede negarse cuando necesita la vivienda para sí mismo o para familiares cercanos. También puede negarse si ofrece un contrato nuevo con una renta al menos un 5 % más baja.
 
 ## Reparaciones en 15 días
 

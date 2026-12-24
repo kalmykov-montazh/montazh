@@ -62,8 +62,21 @@ def novosti_google(segodnya=None):
     print('sitemap-news:', len(out)); return out
 
 
+def odin_raz():
+    """24.12.2026: адрес в карте один раз. Страницы NL и DE дописывались при каждой сборке, набралось по 35 повторов."""
+    p = os.path.join(SAIT, 'sitemap.xml'); s = open(p, encoding='utf-8').read(); bylo = set(); snyato = 0
+    def f(m):
+        nonlocal snyato
+        if m.group(2) in bylo: snyato += 1; return ''
+        bylo.add(m.group(2)); return m.group(0)
+    new = re.sub(r'(\n?[ \t]*)<url>\s*<loc>([^<]+)</loc>.*?</url>', f, s, flags=re.S)
+    if snyato: open(p, 'w', encoding='utf-8').write(new); print('карта сайта: снято повторов', snyato)
+    return snyato
+
+
 def main():
     dopisat(); novosti_google()
+    odin_raz()
     s = open(os.path.join(SAIT, 'sitemap.xml'), encoding='utf-8').read()
     kuchi = {r: [] for r in RAZDELY}
     for blok, loc in re.findall(r'(<url>\s*<loc>([^<]+)</loc>.*?</url>)', s, re.S):

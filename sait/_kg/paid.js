@@ -11,11 +11,12 @@ export const PAID = {
     plink: 'plink_1Uj1KS3Ip4no8kRhWYpvXz1N',
     url: 'https://buy.stripe.com/28E14gc5y6Ed6Rs7Cq1wY00',
     btn: '📘 Гайд «Аренда жилья в Испании» — 19 €',
-    offer: 'Гайд «Аренда жилья в Испании» — всё, что проверить, прежде чем отдать деньги за квартиру.\n\n' +
+    wait: ['arendaua'], // 24.12.2026: украинский файл, /setfile arendaua
+    offer: 'Гайд «Аренда жилья в Испании» — всё, что проверить, прежде чем отдать деньги за квартиру, на русском и украинском.\n\n' +
       'Внутри: сколько денег нужно на заезд, пакет документов, как не попасть на мошенников, как проверить хозяина и квартиру, ' +
       'что должно и чего не должно быть в договоре, день заезда, подорожание и продление, выезд и возврат залога, ' +
       'временные договоры по новым правилам, словарик и чек-лист на одну страницу для печати.\n\n' +
-      'Цена 19 €. Оплата картой, Apple Pay или Google Pay. PDF придёт сюда, в этот чат, сразу после оплаты',
+      'Цена 19 €. Оплата картой, Apple Pay или Google Pay. Оба файла, русский и украинский, придут сюда сразу после оплаты',
     upd: 'Когда поменяются законы по аренде, пришлю обновлённую версию сюда же',
   },
   // 04.12.2026: третий гайд, один товар — два файла (RU и UA). Загрузка: /setfile pervye (RU) и /setfile pervyeua (UA)
@@ -95,7 +96,7 @@ export const PAID = {
     btn: '🎁 Комплект: Аренда + Таблица поиска — 21 € вместо 24 €',
     files: ['arenda', 'poisk', 'poiskua'],
     parts: ['arenda', 'poisk'],
-    offer: 'Комплект для тех, кто ищет квартиру: гайд «Аренда жилья в Испании» и Таблица поиска квартиры.\n\n' +
+    offer: 'Комплект для тех, кто ищет квартиру: гайд «Аренда жилья в Испании» и Таблица поиска квартиры, на русском и украинском.\n\n' +
       'Гайд проведёт по всему пути аренды, от денег на заезд и документов до договора, продления и возврата залога. ' +
       'Таблица поможет сравнить до 30 квартир по баллам, посчитать деньги на въезд и не забыть вопросы на просмотре.\n\n' +
       'Отдельно они стоят 24 €, в комплекте 21 €. Оплата картой, Apple Pay или Google Pay. Всё придёт сюда сразу после оплаты',
@@ -275,7 +276,8 @@ export const PAID = {
 };
 
 // Все ключи файлов, которые можно загрузить через /setfile
-export const FILE_KEYS = Object.entries(PAID).flatMap(([k, p]) => p.files || [k]);
+// wait: новый файл ещё не в продаже, но /setfile его уже принимает (24.12.2026). Загрузили — перенести ключ в files
+export const FILE_KEYS = Object.entries(PAID).flatMap(([k, p]) => (p.files || [k]).concat(p.wait || []));
 
 async function tg(env, method, body) {
   if (body && body.chat_id && env.BOT_KV) { const u = await env.BOT_KV.get('u:' + body.chat_id, 'json').catch(() => null); if (u && u.ua) body = toUa(body); }
@@ -312,8 +314,9 @@ export function minus20(price) {
 
 // 11.12.2026: бесплатный отрывок (3 страницы) — файлы sait/gaidy/otryvok-<ключ>.pdf, открытые, это реклама
 export const PREVIEW = { arenda: 'arenda', pervye: 'pervye', pokupka: 'pokupka', ispanskiy: 'ispanskiy', valencia: 'valencia', fallas: 'fallas', komplekt1: 'arenda', komplekt2: 'pervye' };
-export const PREVIEW_V = 24123; // 24.12.2026: поменяли отрывки — поднять число, иначе Telegram отдаёт старый файл
-export const previewUrl = k => `https://kalmykovgroup.pages.dev/gaidy/otryvok-${PREVIEW[k]}.pdf?v=${PREVIEW_V}`;
+export const PREVIEW_V = 24124; // 24.12.2026: поменяли отрывки — поднять число, иначе Telegram отдаёт старый файл
+export const PREVIEW_UA = { arenda: 'arendaua', komplekt1: 'arendaua' }; // 24.12.2026: есть украинский отрывок — в украинском боте отдаём его
+export const previewUrl = (k, ua) => `https://kalmykovgroup.pages.dev/gaidy/otryvok-${(ua && PREVIEW_UA[k]) || PREVIEW[k]}.pdf?v=${PREVIEW_V}`;
 
 export function offerMsg(key, tgId) {
   const p = PAID[key];

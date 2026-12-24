@@ -27,7 +27,7 @@ If the contract has no yearly update clause, the rent does not go up at all. Tha
 
 ## The 2-year extension
 
-A tenant whose contract ends before 31 December 2028 and who has paid without arrears for the last 8 months can ask for up to 2 more years on the same terms. The owner can refuse when they or close family need the flat. The owner can also refuse by offering a new contract with rent at least 5% lower.
+A tenant whose contract was already in force on 8 October 2026 and ends before 31 December 2028, and who has paid without arrears for the last 8 months can ask for up to 2 more years on the same terms. The owner can refuse when they or close family need the flat. The owner can also refuse by offering a new contract with rent at least 5% lower.
 
 ## Repairs within 15 days
 
