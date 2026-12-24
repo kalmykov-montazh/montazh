@@ -130,6 +130,7 @@ def check():
         q = path.strip('/')
         for x in ((q, q + '.html', q + '/index.html') if q else ('index.html',)):
             if (SITE / x).is_file(): return x
+    snyato = set(re.findall(r"'([\w-]+)':", re.search(r'const SNYATO = \{(.*?)\n?\};', (SITE / 'functions' / 'go' / '[key].js').read_text(encoding='utf-8'), re.S)[1]))
     for rel, s in pages.items():
         L = yazyk(rel)
         if pravka(s, L) != s: bad.append((rel, 'ссылка или подпись не на том языке, запустить tools/ssylki_yazyk.py'))
@@ -164,6 +165,12 @@ def check():
             t2 = ' '.join(re.findall(r'<title>(.*?)</title>', s)) + ' ' + ' '.join(re.findall(r'<meta (?:name|property)="(?:description|og:title|og:description)" content="([^"]*)"', s)) + ' ' + txt
             w = sorted(set(x.lower() for x in RU_SLOVA.findall(t2)))
             if w: bad.append((rel, 'русские слова: ' + ', '.join(w[:8])))
+        # 24.12.2026: «Facebook» внизу EN/ES вёл на нашу же главную, YouTube — на несуществующий канал, снятый партнёр оставался в статьях
+        for h, t in re.findall(r'<a\b[^>]*href="([^"]*)"[^>]*>\s*(?:<[^>]*>\s*)*(Facebook|Instagram|TikTok|YouTube)\b', chist):
+            if re.match(r'(https://kalmykovgroup\.com)?/(fb|ig|tt|yt)$', h): bad.append((rel, f'«{t}» ведёт на нашу главную: {h}'))
+        for h in set(re.findall(r'https://www\.youtube\.com/@([\w.-]+)', chist)):
+            if h != 'StartSpainLife': bad.append((rel, 'чужой или несуществующий канал YouTube @' + h))
+        for k in set(re.findall(r'/go/([A-Za-z0-9_-]+)', chist)) & snyato: bad.append((rel, f'снятый партнёр /go/{k}'))
         # 24.12.2026: опечатка из испанского (no contributiva), новости отменённой истории на главной, политика «форм нет» при живых формах
         if re.search('екотрибутивн', txt): bad.append((rel, 'опечатка: некотрибутивный, надо неконтрибутивный'))
         if rel in ('en/index.html', 'es/index.html'):

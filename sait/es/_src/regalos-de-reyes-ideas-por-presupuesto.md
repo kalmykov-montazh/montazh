@@ -63,7 +63,7 @@ Una tarjeta regalo de una tienda es un regalo totalmente normal para un adulto.
 
 ## Ideas por menos de 50 € y más
 
-- **Una experiencia.** Una cena, un spa, un paseo en barco, un taller, un vuelo en globo. Repagalia las vende en caja regalo y la persona elige fecha y lugar: [experiencias de Repagalia](https://addrevenue.io/t?a=985583&c=3472925). Perfecto cuando no sabes qué necesita
+- **Una experiencia.** Una visita guiada, un paseo en barco, un taller o una entrada de museo: [entradas y visitas en GetYourGuide](https://kalmykovgroup.com/go/tp/getyourguide/Aois9paS). La fecha se elige al reservar, así que pregunta antes cuándo está libre la persona
 - **Un regalo a domicilio.** En Vez de Flores manda a casa packs en lugar de un ramo (dulces, vino, cosmética) a cualquier punto de España: [regalos con envío a domicilio](https://addrevenue.io/t?a=988661&c=3472925)
 - **Un perfume o cosmética.** La tienda europea NOTINO tiene más de 80 000 productos y envía a toda España ([perfumes y cosmética en NOTINO](/go/notino?src=st-es)). English Army vende perfumes de grandes marcas, pendientes y collares con envío a toda la UE ([perfumes y joyas en English Army](https://addrevenue.io/t?a=987903&c=3472925))
 - **Electrodomésticos para casa.** Una freidora de aire, una cafetera o una plancha nueva se usan todos los días del año. Las tiendas oficiales de [Philips](/go/philips?src=st-es) y [Rowenta](/go/rowenta?src=st-es) las venden con garantía y envío a toda España

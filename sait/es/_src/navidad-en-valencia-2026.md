@@ -130,7 +130,7 @@ Otras ideas para un día de lluvia se recogen aquí.
 - **Museo de las Ciencias**, con salas para tocarlo todo
 - **Bioparc**, el zoo sin jaulas del parque de Cabecera
 
-Para regalar algo distinto, Repagalia vende [experiencias como cenas, spa o paseos en barco](https://addrevenue.io/t?a=985583&c=3472925), y la persona elige la fecha.
+Para regalar algo distinto, puedes regalar una visita guiada, un paseo en barco o un taller, con [entradas en GetYourGuide](https://kalmykovgroup.com/go/tp/getyourguide/Aois9paS). La fecha se elige al reservar.
 
 ## Cómo moverte en fiestas
 

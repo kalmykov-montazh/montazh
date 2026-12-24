@@ -64,7 +64,7 @@ A gift card for a shop is a perfectly normal present for an adult.
 
 ## Gift ideas under €50 and up
 
-- **An experience.** Dinner at a restaurant, a spa, a boat trip, a workshop, a balloon flight. Repagalia sells these as gift boxes, and the person picks the date and place: [experience gifts at Repagalia](https://addrevenue.io/t?a=985583&c=3472925). Handy when you have no idea what someone needs
+- **An experience.** A guided tour, a boat trip, a workshop or a museum ticket: [tours and tickets on GetYourGuide](https://kalmykovgroup.com/go/tp/getyourguide/NcNMhyj4). You choose the date when you book, so check when the person is free first
 - **Flowers or a gift delivered to the door.** En Vez de Flores sends gift sets instead of a bouquet (sweets, wine, cosmetics) anywhere in Spain: [gifts with home delivery](https://addrevenue.io/t?a=988661&c=3472925)
 - **Perfume or cosmetics.** The European shop NOTINO has a huge range, more than 80,000 products with delivery across Spain ([perfume and cosmetics at NOTINO](/go/notino?src=st-en)). English Army sells perfume from big brands, earrings and necklaces with delivery across the EU ([perfume and jewellery at English Army](https://addrevenue.io/t?a=987903&c=3472925))
 - **Home appliances.** An air fryer, a coffee machine or a new iron gets used every day of the year. The official [Philips](/go/philips?src=st-en) and [Rowenta](/go/rowenta?src=st-en) shops sell them with a warranty and delivery across Spain

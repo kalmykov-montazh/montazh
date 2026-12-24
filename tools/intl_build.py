@@ -275,8 +275,9 @@ UI = {
    news_lbl='Noticia', guide_lbl='Guía', empty='Las primeras guías llegan pronto',
  ),
 }
-SOC = [('Facebook', 'https://kalmykovgroup.com/fb'), ('Instagram', 'https://kalmykovgroup.com/ig'),
-       ('TikTok', 'https://kalmykovgroup.com/tt'), ('YouTube', 'https://www.youtube.com/@kalmykov_evgeniy')]
+# 24.12.2026: /fb, /ig, /tt — это наша главная со счётчиком (для шапок соцсетей), а канала @kalmykov_evgeniy на YouTube нет
+SOC = [('Facebook', 'https://www.facebook.com/kalmykov.rieltor.valencia/'), ('Instagram', 'https://www.instagram.com/kalmykov.rieltor.valencia'),
+       ('TikTok', 'https://www.tiktok.com/@kalmykov_evgeniy'), ('YouTube', 'https://www.youtube.com/@StartSpainLife')]
 
 def langsw(cur, alts):
     # alts: {'ru': '/', 'ua': '/ua', 'en': '/en/', 'es': '/es/'}

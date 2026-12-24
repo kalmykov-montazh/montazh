@@ -22,6 +22,11 @@ def odna(u):
             op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
             r = op.open(urllib.request.Request(u, headers=UA), timeout=30)
             b = r.read(300000).decode('utf-8', 'replace'); e = r.geturl()
+            for _ in range(3):   # Tradedoubler переводит дальше скриптом на странице, обычный переход его не видит
+                if 'tradedoubler' not in e: break
+                m = re.search(r'''(?:location(?:\.href|\.replace)?\s*(?:=|\()\s*|url=|href=)["']?(https?:[^"'<>\s)]+)''', b.replace('\\/', '/').replace('&amp;', '&'), re.I)
+                if not m: return u, 'ДАЛЬШЕ НЕ ВИДНО', e, re.sub(r'\s+', ' ', b)[:200]
+                r = op.open(urllib.request.Request(m[1], headers=UA), timeout=30); b = r.read(300000).decode('utf-8', 'replace'); e = r.geturl()
             t = re.search(r'<title[^>]*>(.*?)</title>', b, re.S | re.I); t = html.unescape(re.sub(r'\s+', ' ', t[1])).strip() if t else ''
             if re.search(r'\b404\b|no encontrad|not found|no existe|expired|inactive', t, re.I): return u, 'СТРАНИЦЫ НЕТ', e, t
             put = lambda x: re.sub(r'https?://[^/]+/?', '', x).split('?')[0]
@@ -38,7 +43,7 @@ if __name__ == '__main__':
     print('ссылок', len(R), dict(collections.Counter(x[1] for x in R)))
     print('--- КОРОТКИЕ')
     for u, s, e, t in R:
-        if '/go/' in u: print(u.split('/go/')[1].split('?')[0], '|', s, '|', re.sub(r'https?://(www\.)?', '', e).split('/')[0], '|', t[:60])
+        if '/go/' in u: print(u.split('/go/')[1].split('?')[0], '|', s, '|', re.sub(r'https?://(www\.)?', '', e).split('/')[0], '|', t[:200])
     print('--- ОСТАЛЬНЫЕ НЕ ОК')
     for u, s, e, t in R:
         if '/go/' not in u and s != 'ок': print(s, '|', u, '|', e[:80] if e != u else '', '|', t[:60], '|', len(U[u]), sorted(U[u])[0])

@@ -98,7 +98,7 @@ T = {
 }
 SRC = {
  'rast': [('Agencia Tributaria — Importar un vehículo de un país no UE', 'https://sede.agenciatributaria.gob.es/static_files/Sede/Tema/Vehiculos/Importar_vehiculo/Import_veh_particul_nv8.pdf'),
-          ('administracion.gob.es — Compraventa de vehículos: impuestos', 'https://administracion.gob.es/pag_Home/es/Tu-espacio-europeo/derechos-obligaciones/ciudadanos/vehiculos/compraventa/impuestos'),
+          ('administracion.gob.es — Compraventa de vehículos', 'https://administracion.gob.es/tu-espacio-europeo/derechos-obligaciones/ciudadanos/vehiculos/compraventa'),
           ('RACE — Impuesto de matriculación 2026', 'https://www.race.es/impuesto-matriculacion-coche')],
  'svet': [('OCU — El IVA del gas y la luz vuelve al 21 %', 'https://www.ocu.org/vivienda-y-energia/gas-luz/noticias/vuelve-iva-normal-gas-luz'),
           ('Endesa — IVA de la luz en España', 'https://www.endesa.com/es/blog/blog-de-endesa/luz/IVA-luz-espana')],

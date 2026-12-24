@@ -132,7 +132,7 @@ More ideas for a rainy day are below.
 - **Science Museum** next door, with hands-on halls
 - **Bioparc**, a zoo without cages in Parque de Cabecera
 
-Shopping for someone who has everything? Repagalia sells [experience gifts](https://addrevenue.io/t?a=985583&c=3472925) such as a dinner, a spa day or a boat trip, and the person picks the date.
+Shopping for someone who has everything? A guided tour, a boat trip or a workshop works well, and you can [book tickets on GetYourGuide](https://kalmykovgroup.com/go/tp/getyourguide/NcNMhyj4). You choose the date when you book.
 
 ## Getting around during the holidays
 

@@ -479,7 +479,6 @@ SHOP = {
          ('odezhda', '👗', "Affordable women's clothing", 'Delivered across Spain · Newchic'),
          ('alinovym', '🛍', 'AliExpress', 'First-order discount, Spanish warehouse'),
          ('amazon', '🛒', 'First flat in Spain', 'Our picks on Amazon.es'),
-         ('vpechatleniya', '🎁', 'Experience gifts', 'Dinners, spa, adventures · Repagalia'),
          ('nordpass', '🔑', 'All your passwords in one place', 'Bank, tax office, school · NordPass')],
         'Ad. Affiliate links, the price is the same for you'),
  'es': ('Compras', 'Compra más barato en España', 'Tecnología, ropa, regalos y cosas para casa. Tiendas online que funcionan bien en España',
@@ -488,7 +487,6 @@ SHOP = {
          ('odezhda', '👗', 'Ropa de mujer a buen precio', 'Envío a toda España · Newchic'),
          ('alinovym', '🛍', 'AliExpress', 'Descuento en el primer pedido, almacén en España'),
          ('amazon', '🛒', 'Tu primer piso en España', 'Nuestra selección en Amazon.es'),
-         ('vpechatleniya', '🎁', 'Regala experiencias', 'Cenas, spa, aventuras · Repagalia'),
          ('nordpass', '🔑', 'Todas tus contraseñas en un sitio', 'Banco, Hacienda, colegio · NordPass')],
         'Publicidad. Enlaces de afiliado, para ti el precio es el mismo'),
 }
