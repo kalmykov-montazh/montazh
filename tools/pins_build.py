@@ -330,8 +330,17 @@ def fallas_extra_row(i):
 #   — в ленте лежит только вышедшее за KEEP дней, чтобы Pinterest не делал старое повторно
 # Поменять темп — DAY_MAX и SLOTS.
 DAY_MAX = 5
-SLOTS = ['en', 'es', 'fallas', 'en', 'ru']           # кому достаются места дня
-SPARE = ['es', 'en', 'ru', 'fallas']                 # 18.12.2026: новости в пины больше не идут, они живут день-два; кто берёт место, если своей ленте нечего дать
+# 24.12.2026 (Евгений «да» 23:20, после совещания с GPT и Muse): места дня раздаются по темам.
+# 2 поездки и Фальяс, 1 чек-листы и наши PDF, 1 испанский и школы, 1 документы на испанском. Русских пинов больше нет:
+# русских подписчиков в Pinterest мало, а язык сбивает алгоритм. Лента rss-ru.xml остаётся, новое в неё не идёт.
+# Место = (лента, что искать в адресе страницы); None — любая страница ленты
+R = re.compile
+SLOTS = [('en', None),
+         ('en', R(r'moving-to-spain-checklist|packing|valencia-in-3-days|phrases|/en/$')),
+         ('fallas', None),
+         ('en', R(r'spanish-(?!phrases|citiz)|learn-spanish|studying-spanish|summer-camp|student-visa')),
+         ('es', R(r'/(?:arraigo|nacional|homolog|canje|examen-ccse|nie-|empadron|protec|visado|mudarse|primeros|como-va-lo-mio)|/es/$'))]
+SPARE = [('en', None), ('es', None), ('fallas', None)]      # кто берёт место, если по теме дать нечего
 URL_GAP = 7
 # 24.12.2026: было 3 дня. Pinterest читает ленту раз в сутки и часть пинов на той же доске делал заново (2–3 раза).
 # 30 часов хватает на одно чтение, повтору взяться неоткуда
@@ -413,10 +422,11 @@ def release(cand, q, now):
     for x in out.values():
         last[x['url']] = max(last.get(x['url'], ''), x['t'])
 
-    def pick(key):
+    def pick(slot):
+        key, rx = slot
         best = None
         for c in cand[key]:
-            if c['id'] in out: continue
+            if c['id'] in out or (rx and not rx.search(c['url'])): continue
             if key == 'news' and now - c['when'] > datetime.timedelta(days=NEWS_FRESH): continue
             t = last.get(c['url'])
             if t and now - datetime.datetime.fromisoformat(t) < datetime.timedelta(days=URL_GAP): continue
@@ -426,8 +436,8 @@ def release(cand, q, now):
 
     n = 0
     for slot in SLOTS[DAY_MAX - left:] if left > 0 else []:
-        for key in [slot] + [k for k in SPARE if k != slot]:
-            c = pick(key)
+        for s in [slot] + [k for k in SPARE if k != slot]:
+            c = pick(s)
             if not c: continue
             t = now.isoformat(timespec='seconds')
             out[c['id']] = {'t': t, 'url': c['url']}
