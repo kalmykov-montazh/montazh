@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-24T10:15Z",
+ "obnovleno": "2026-12-24T10:35Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 11 свежих",
-  "RTVE: 0 подходящих из 62 свежих",
-  "El País: 2 подходящих из 7 свежих",
+  "EFE: 1 подходящих из 14 свежих",
+  "RTVE: 0 подходящих из 72 свежих",
+  "El País: 4 подходящих из 12 свежих",
   "El Mundo: 3 подходящих из 8 свежих",
-  "20minutos: 3 подходящих из 27 свежих",
-  "Europa Press: 1 подходящих из 5 свежих",
-  "Expansión: 1 подходящих из 1 свежих"
+  "20minutos: 4 подходящих из 29 свежих",
+  "Europa Press: 1 подходящих из 6 свежих",
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
@@ -88,6 +88,7 @@
    "poslednee": "2026-12-24T09:58Z",
    "ssylki": [
     "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
+    "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
     "https://www.europapress.es/sociedad/noticia-dgt-amplia-plazos-todos-tramites-ciberataque-lunes-restablecer-servicio-20261224105859.html"
    ],
    "zametki": [
@@ -98,10 +99,56 @@
      "vremya": "2026-12-24T09:55Z"
     },
     {
+     "izd": "20minutos",
+     "zagolovok": "La DGT amplía el plazo para pagar las multas y realizar otros trámites tras el ciberataque del lunes",
+     "ssylka": "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
+     "vremya": "2026-12-24T09:55Z"
+    },
+    {
      "izd": "Europa Press",
      "zagolovok": "La DGT amplía los plazos de todos sus trámites tras el ciberataque del lunes hasta restablecer el servicio",
      "ssylka": "https://www.europapress.es/sociedad/noticia-dgt-amplia-plazos-todos-tramites-ciberataque-lunes-restablecer-servicio-20261224105859.html",
      "vremya": "2026-12-24T09:58Z"
+    }
+   ]
+  },
+  {
+   "tema": "Finaliza la extracción de las 7.000 toneladas de carburante del buque naufragado en Ibiza",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-24T10:28Z",
+   "poslednee": "2026-12-24T10:28Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-24/finaliza-la-extraccion-de-las-7000-toneladas-de-carburante-del-buque-naufragado-en-ibiza.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Finaliza la extracción de las 7.000 toneladas de carburante del buque naufragado en Ibiza",
+     "ssylka": "https://elpais.com/espana/2026-12-24/finaliza-la-extraccion-de-las-7000-toneladas-de-carburante-del-buque-naufragado-en-ibiza.html",
+     "vremya": "2026-12-24T10:28Z"
+    }
+   ]
+  },
+  {
+   "tema": "El precio de la gasolina y del diésel siguen su tendencia a la baja en plena temporada de fiestas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-24T10:09Z",
+   "poslednee": "2026-12-24T10:09Z",
+   "ssylki": [
+    "https://elpais.com/economia/2026-12-24/el-precio-de-la-gasolina-y-del-diesel-siguen-su-tendencia-a-la-baja-en-plena-temporada-de-fiestas.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El precio de la gasolina y del diésel siguen su tendencia a la baja en plena temporada de fiestas",
+     "ssylka": "https://elpais.com/economia/2026-12-24/el-precio-de-la-gasolina-y-del-diesel-siguen-su-tendencia-a-la-baja-en-plena-temporada-de-fiestas.html",
+     "vremya": "2026-12-24T10:09Z"
     }
    ]
   },
