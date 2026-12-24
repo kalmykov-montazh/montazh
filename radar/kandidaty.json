@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-24T17:40Z",
+ "obnovleno": "2026-12-24T18:00Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 15 свежих",
-  "RTVE: 1 подходящих из 47 свежих",
-  "El País: 0 подходящих из 1 свежих",
-  "El Mundo: 0 подходящих из 1 свежих",
-  "20minutos: 3 подходящих из 18 свежих",
+  "EFE: 0 подходящих из 16 свежих",
+  "RTVE: 1 подходящих из 43 свежих",
+  "El País: 0 подходящих из 0 свежих",
+  "El Mundo: 0 подходящих из 2 свежих",
+  "20minutos: 3 подходящих из 17 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -43,34 +43,6 @@
      "zagolovok": "La lluvia y la nieve regresan el domingo tras una Navidad casi primaveral",
      "ssylka": "https://www.20minutos.es/nacional/lluvia-nieve-regresan-domingo-tras-una-navidad-casi-primaveral-una-dana-podria-dejar-fuertes-precipitaciones_7077643_0.html",
      "vremya": "2026-12-24T16:32Z"
-    }
-   ]
-  },
-  {
-   "tema": "Adelante Andalucía, Bildu, ERC, Junts y BNG plantan al Rey y no acudirán a las consultas para la investidura de Feijóo",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El Mundo",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-24T11:43Z",
-   "poslednee": "2026-12-24T11:44Z",
-   "ssylki": [
-    "https://www.elmundo.es/andalucia/2026/12/24/6b2d021521efa08c198b459c.html",
-    "https://www.europapress.es/nacional/noticia-adelante-andalucia-bildu-erc-junts-bng-plantan-rey-no-acudiran-consultas-investidura-feijoo-20261224124447.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Adelante Andalucía se estrena en el Congreso dando plantón a Felipe VI: \"Un rey no elegido democráticamente no puede intervenir en la investidura\"",
-     "ssylka": "https://www.elmundo.es/andalucia/2026/12/24/6b2d021521efa08c198b459c.html",
-     "vremya": "2026-12-24T11:43Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Adelante Andalucía, Bildu, ERC, Junts y BNG plantan al Rey y no acudirán a las consultas para la investidura de Feijóo",
-     "ssylka": "https://www.europapress.es/nacional/noticia-adelante-andalucia-bildu-erc-junts-bng-plantan-rey-no-acudiran-consultas-investidura-feijoo-20261224124447.html",
-     "vremya": "2026-12-24T11:44Z"
     }
    ]
   },
@@ -278,46 +250,6 @@
      "zagolovok": "El PSOE cuestiona la neutralidad de la nueva letrada del Congreso y recuerda que el PP la propuso para el TC",
      "ssylka": "https://www.europapress.es/nacional/noticia-psoe-cuestiona-neutralidad-nueva-letrada-congreso-recuerda-pp-propuso-tc-20261224132145.html",
      "vremya": "2026-12-24T12:21Z"
-    }
-   ]
-  },
-  {
-   "tema": "Las víctimas de la dana bajan de 234 a 233 al estimar la Audiencia de Valencia un recurso de Argüeso",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-24T12:00Z",
-   "poslednee": "2026-12-24T12:00Z",
-   "ssylki": [
-    "https://www.europapress.es/comunitat-valenciana/noticia-victimas-dana-bajan-234-233-estimar-audiencia-valencia-recurso-argueso-20261224130021.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Las víctimas de la dana bajan de 234 a 233 al estimar la Audiencia de Valencia un recurso de Argüeso",
-     "ssylka": "https://www.europapress.es/comunitat-valenciana/noticia-victimas-dana-bajan-234-233-estimar-audiencia-valencia-recurso-argueso-20261224130021.html",
-     "vremya": "2026-12-24T12:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Agencia del Medicamento de EEUU da luz verde a un ensayo contra el cáncer que utiliza un desinfectante pese a las alertas médicas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-24T11:45Z",
-   "poslednee": "2026-12-24T11:45Z",
-   "ssylki": [
-    "https://www.20minutos.es/internacional/agencia-medicamento-eeuu-da-luz-verde-un-ensayo-contra-cancer-que-utiliza-un-desinfectante-pese-las-alertas-medicas_7077476_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La Agencia del Medicamento de EEUU da luz verde a un ensayo contra el cáncer que utiliza un desinfectante pese a las alertas médicas",
-     "ssylka": "https://www.20minutos.es/internacional/agencia-medicamento-eeuu-da-luz-verde-un-ensayo-contra-cancer-que-utiliza-un-desinfectante-pese-las-alertas-medicas_7077476_0.html",
-     "vremya": "2026-12-24T11:45Z"
     }
    ]
   }
