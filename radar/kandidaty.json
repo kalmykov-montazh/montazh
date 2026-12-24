@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-24T15:38Z",
+ "obnovleno": "2026-12-24T15:51Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 6 свежих",
-  "RTVE: 0 подходящих из 71 свежих",
-  "El País: 1 подходящих из 11 свежих",
-  "El Mundo: 1 подходящих из 5 свежих",
-  "20minutos: 0 подходящих из 9 свежих",
+  "EFE: 0 подходящих из 9 свежих",
+  "RTVE: 0 подходящих из 55 свежих",
+  "El País: 1 подходящих из 10 свежих",
+  "El Mundo: 0 подходящих из 4 свежих",
+  "20minutos: 0 подходящих из 10 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -166,6 +166,26 @@
      "zagolovok": "Adelante Andalucía, Bildu, ERC, Junts y BNG plantan al Rey y no acudirán a las consultas para la investidura de Feijóo",
      "ssylka": "https://www.europapress.es/nacional/noticia-adelante-andalucia-bildu-erc-junts-bng-plantan-rey-no-acudiran-consultas-investidura-feijoo-20261224124447.html",
      "vremya": "2026-12-24T11:44Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud y su portavoz lo omite en la última rueda de prensa del año",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-24T14:06Z",
+   "poslednee": "2026-12-24T14:06Z",
+   "ssylki": [
+    "https://elpais.com/espana/madrid/2026-12-24/el-gobierno-de-ayuso-aprueba-426-millones-mas-para-quiron-y-ribera-salud-y-su-portavoz-lo-omite-en-la-ultima-rueda-de-prensa-del-ano.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud y su portavoz lo omite en la última rueda de prensa del año",
+     "ssylka": "https://elpais.com/espana/madrid/2026-12-24/el-gobierno-de-ayuso-aprueba-426-millones-mas-para-quiron-y-ribera-salud-y-su-portavoz-lo-omite-en-la-ultima-rueda-de-prensa-del-ano.html",
+     "vremya": "2026-12-24T14:06Z"
     }
    ]
   },
@@ -487,26 +507,6 @@
      "zagolovok": "El precio de la gasolina y del diésel siguen su tendencia a la baja en plena temporada de fiestas",
      "ssylka": "https://elpais.com/economia/2026-12-24/el-precio-de-la-gasolina-y-del-diesel-siguen-su-tendencia-a-la-baja-en-plena-temporada-de-fiestas.html",
      "vremya": "2026-12-24T10:09Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud y su portavoz lo omite en la última rueda de prensa del año",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-24T09:39Z",
-   "poslednee": "2026-12-24T09:39Z",
-   "ssylki": [
-    "https://elpais.com/espana/madrid/2026-12-24/el-gobierno-de-ayuso-aprueba-426-millones-mas-para-quiron-y-ribera-salud-y-su-portavoz-lo-omite-en-la-ultima-rueda-de-prensa-del-ano.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud y su portavoz lo omite en la última rueda de prensa del año",
-     "ssylka": "https://elpais.com/espana/madrid/2026-12-24/el-gobierno-de-ayuso-aprueba-426-millones-mas-para-quiron-y-ribera-salud-y-su-portavoz-lo-omite-en-la-ultima-rueda-de-prensa-del-ano.html",
-     "vremya": "2026-12-24T09:39Z"
     }
    ]
   }
