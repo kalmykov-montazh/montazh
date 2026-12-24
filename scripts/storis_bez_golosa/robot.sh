@@ -2,6 +2,8 @@
 set -e
 B="ves:Монтаж!/Брокер"; P="$B/На проверке/ЖИЗНЬ Статуя пожала руку"; S="$B/Готовые/Сторис/Статуя у мэрии 24.12"; O="$B/На удаление/Статуя, прежние версии 24.12"
 H=$PWD; pip install -q opencv-python-headless pillow numpy 2>/dev/null || pip install -q --break-system-packages opencv-python-headless pillow numpy
+command -v ffmpeg >/dev/null || { sudo apt-get update -qq >/dev/null 2>&1; sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1; } || true
+command -v ffmpeg >/dev/null || bash "$H/scripts/bez_apt.sh"
 mkdir -p w; cd w
 rclone copyto "$P/20261212_220256.mp4" syroy.mp4
 rclone copyto "$B/Вставки/Музыка FreePD/upbeat - Be Chillin.mp3" muzyka.mp3
