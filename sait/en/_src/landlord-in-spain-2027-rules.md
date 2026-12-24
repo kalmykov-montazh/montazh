@@ -17,7 +17,7 @@ The deposit (fianza) for a home is 1 month of rent, furnished or not. In most re
 
 On top of the deposit the owner can ask for an extra guarantee of up to 2 months of rent on contracts of up to 5 years. Since October 2026 the owner cannot require the tenant to take out rent default insurance (seguro de impago).
 
-Agency fees, contract costs and the owner's own taxes stay with the owner by law and cannot be passed on to the tenant.
+The owner's own taxes stay with the owner by law and cannot be passed on to the tenant.
 
 ## Rent increases
 

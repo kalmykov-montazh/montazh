@@ -34,7 +34,7 @@ Take a flat at €1,000 a month. By law the deposit is 1 month of rent, furnishe
 
 Add about €150 to connect electricity, water and internet and about €400 for the move and first shopping. In total you should have up to €5,550 ready.
 
-Since 2023 the agency fee on a residential rental is paid by the landlord by law. Since October 2026 a landlord cannot require the tenant to take out rent default insurance.
+Since October 2026 a landlord cannot require the tenant to take out rent default insurance.
 
 ## What to ask at a viewing
 

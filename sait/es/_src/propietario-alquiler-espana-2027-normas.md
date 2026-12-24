@@ -17,7 +17,7 @@ La fianza de una vivienda es de 1 mes de renta, con muebles o sin ellos. En la m
 
 Además de la fianza, el propietario puede pedir una garantía adicional de hasta 2 meses de renta en contratos de hasta 5 años. Desde octubre de 2026 no se puede exigir al inquilino que contrate un seguro de impago.
 
-Los gastos de agencia, de formalización del contrato y los impuestos del propietario corren por cuenta del propietario por ley y no se pueden pasar al inquilino.
+Los impuestos del propietario corren por su cuenta por ley y no se pueden pasar al inquilino.
 
 ## Subida del alquiler
 

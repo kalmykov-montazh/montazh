@@ -8,7 +8,7 @@ alt_ru: arenda-kvartiry-v-ispanii-polnyy-gayd
 alt_en: renting-apartment-in-spain-guide
 sources: Ley 29/1994 de Arrendamientos Urbanos (BOE) | https://www.boe.es/eli/es/l/1994/11/24/29
 ---
-Alquilar un piso en España a largo plazo es posible aunque no tengas nómina española ni años de historia en el país. Necesitas un documento (pasaporte o NIE), justificar tus ingresos, dinero para la fianza y el primer mes, y un contrato donde estén claros el plazo, el precio y quién paga cada cosa. Según la Ley de Arrendamientos Urbanos (LAU), el contrato de vivienda habitual dura como mínimo 5 años, la fianza es de un mes exacto, las garantías adicionales no pueden pasar de dos meses y los gastos de la inmobiliaria los paga el propietario.
+Alquilar un piso en España a largo plazo es posible aunque no tengas nómina española ni años de historia en el país. Necesitas un documento (pasaporte o NIE), justificar tus ingresos, dinero para la fianza y el primer mes, y un contrato donde estén claros el plazo, el precio y quién paga cada cosa. Según la Ley de Arrendamientos Urbanos (LAU), el contrato de vivienda habitual dura como mínimo 5 años, la fianza es de un mes exacto y las garantías adicionales no pueden pasar de dos meses.
 
 Aquí tienes todo en orden: cuánto cuesta ahora el alquiler por ciudades, qué piden propietarios e inmobiliarias, cómo leer el contrato, cuánto pueden subirte la renta en 2026–2027, cómo irte antes de tiempo y cómo recuperar la fianza. Al final, las preguntas más frecuentes.
 
@@ -108,14 +108,6 @@ Aquí la ley es clara:
 Es decir, legalmente te pueden pedir como máximo tres mensualidades de garantías, más el primer mes de renta. Además, en la mayoría de comunidades autónomas el propietario tiene que depositar la fianza en el organismo de su región, y puedes pedirle una copia del justificante.
 
 Si alquilas para uso distinto de vivienda habitual (una temporada, unos meses), la fianza legal es de 2 mensualidades.
-
-## Quién paga a la inmobiliaria
-
-Desde 2023 (Ley de Vivienda 12/2023, que modificó el artículo 20 de la LAU), los gastos de gestión inmobiliaria y de formalización del contrato los paga el **propietario**. Aunque el anuncio o el contrato digan otra cosa.
-
-En la práctica, algunas agencias le ponen otro nombre a su cobro: «por búsqueda», «por preparar la documentación», «por la visita». Si no has contratado tú un servicio aparte con la agencia (por ejemplo, que te busque piso con un contrato firmado contigo), no tienes que pagar nada por formalizar el alquiler.
-
-> La inmobiliaria trabaja para el propietario y cobra al propietario. Tú pagas al propietario la fianza, las garantías y la renta, y a nadie más
 
 ## Cuánto pueden subirte el alquiler en 2026–2027
 
@@ -226,7 +218,6 @@ Cómo protegerte:
 - pagar la fianza «para no perder el piso» sin haberlo visto
 - firmar un contrato con casillas en blanco
 - no leer la cláusula de actualización de la renta ni la de penalización por irte
-- aceptar pagar a la inmobiliaria por la gestión
 - no documentar el estado del piso al entrar (un vídeo el día de la entrada puede salvarte la fianza años después)
 - alquilar sin poder empadronarte y luego no poder hacer los trámites
 
@@ -245,10 +236,6 @@ Puedes firmar el contrato con el pasaporte, la ley no lo prohíbe. Pero sin NIE 
 ### ¿Cuánto dinero necesito para entrar a vivir?
 
 Normalmente, el primer mes de renta más 1 mes de fianza. Si el propietario pide una garantía adicional, hasta 2 meses más. En total, entre 2 y 4 mensualidades al empezar.
-
-### ¿Es legal cobrar al inquilino los honorarios de la inmobiliaria?
-
-No. Desde 2023, los gastos de la inmobiliaria y de formalizar el contrato los paga el propietario, aunque el contrato diga otra cosa.
 
 ### ¿Cuánto pueden subir el alquiler en 2026?
 

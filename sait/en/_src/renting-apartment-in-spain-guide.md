@@ -8,7 +8,7 @@ alt_ru: arenda-kvartiry-v-ispanii-polnyy-gayd
 alt_es: alquilar-piso-en-espana-guia-completa
 sources: Urban Leases Act, Ley 29/1994 (BOE) | https://www.boe.es/eli/es/l/1994/11/24/29
 ---
-You can rent a flat in Spain for the long term without a Spanish salary and without years of history in the country. You need an ID (passport or NIE), proof of income, money for the deposit and the first month, and a contract that clearly states the term, the price and who pays for what. Under the Spanish tenancy law (LAU), a contract for a permanent home lasts at least 5 years, the deposit is exactly one month's rent, extra guarantees are capped at two months, and the landlord pays the agency fees.
+You can rent a flat in Spain for the long term without a Spanish salary and without years of history in the country. You need an ID (passport or NIE), proof of income, money for the deposit and the first month, and a contract that clearly states the term, the price and who pays for what. Under the Spanish tenancy law (LAU), a contract for a permanent home lasts at least 5 years, the deposit is exactly one month's rent, and extra guarantees are capped at two months.
 
 Below is everything in order: current rents by city, what landlords and agencies ask for, how to read the contract, how much the rent can go up in 2026–2027, how to leave early and how to get your deposit back. The FAQ is at the end.
 
@@ -108,14 +108,6 @@ The law is clear here:
 So legally you can be asked for a maximum of three monthly amounts in guarantees, plus the first month's rent. In most regions the landlord must also lodge the deposit with the regional authority, and you can simply ask for a copy of the receipt.
 
 If you rent for a non-permanent purpose (for a season or a few months), the legal deposit is 2 months.
-
-## Who pays the agency
-
-Since 2023 (housing law 12/2023, amendment to article 20 of the LAU), the costs of the agency and of drawing up the contract are paid by the **landlord**, even if the listing or contract says otherwise.
-
-In practice, some agencies give their fee another name: "search fee", "document preparation", "viewing fee". If you did not order a separate service from the agency (for example, a flat search for you under a contract with you), you do not have to pay for arranging the rental.
-
-> The agency works for the landlord and takes its fee from the landlord. You pay the landlord the deposit, the guarantees and the rent, and nobody else
 
 ## How much rent can go up in 2026–2027
 
@@ -226,7 +218,6 @@ How to protect yourself:
 - paying a deposit "so as not to lose the flat" without seeing it
 - signing a contract with blank fields
 - not reading the clauses on price updates and the penalty for leaving
-- agreeing to pay the agency for arranging the contract
 - not recording the condition of the flat at move-in (a video on the day you arrive can save your deposit years later)
 - renting a place where you cannot register, and then being unable to get your paperwork done
 
@@ -245,10 +236,6 @@ You can sign a contract with a passport, and the law does not forbid it. Without
 ### How much money do I need to move into a flat?
 
 Usually the first month's rent plus a 1-month deposit. If the landlord asks for an additional guarantee, add up to 2 more months. That is 2 to 4 months' rent at the start.
-
-### Is it legal to charge the tenant an agency fee?
-
-No. Since 2023 the landlord pays the costs of the agency and of arranging the contract, even if the contract says otherwise.
 
 ### How much can rent go up in 2026?
 

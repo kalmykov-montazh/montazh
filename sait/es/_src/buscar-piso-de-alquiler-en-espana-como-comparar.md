@@ -34,7 +34,7 @@ Pongamos un piso de 1.000 € al mes. Por ley la fianza es de 1 mes de alquiler,
 
 Suma unos 150 € para dar de alta la luz, el agua e internet y unos 400 € para la mudanza y las primeras compras. En total conviene tener preparados hasta 5.550 €.
 
-Desde 2023 los honorarios de la agencia en el alquiler de vivienda los paga el propietario por ley. Desde octubre de 2026 el propietario no puede exigir al inquilino un seguro de impago.
+Desde octubre de 2026 el propietario no puede exigir al inquilino un seguro de impago.
 
 ## Qué preguntar en la visita
 
