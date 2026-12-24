@@ -1,13 +1,12 @@
 {
- "obnovleno": "2026-12-24T18:20Z",
+ "obnovleno": "2026-12-24T18:41Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "EFE: 0 подходящих из 0 свежих",
-  "RTVE: 0 подходящих из 31 свежих",
+  "EFE: 0 подходящих из 15 свежих",
+  "RTVE: 0 подходящих из 39 свежих",
   "El País: 0 подходящих из 0 свежих",
   "El Mundo: 0 подходящих из 1 свежих",
-  "20minutos: 2 подходящих из 14 свежих",
+  "20minutos: 0 подходящих из 13 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -211,46 +210,6 @@
      "zagolovok": "Álvarez de Toledo a su homólogo ucraniano: «Que la fuerza no se imponga al Derecho» - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2hFXzV1Mk80SjFLckpmc0JRVkZhYXFuY1RxRzh5QU5MbUNfRTlmYmJMNFZUSDc2NXpKNlNERjJ3elZybE11Y0V4ZkhfdUdyVEpRc3dzZmpQaE9kMHN4MGRudnVtTUZLdV95VjQ0MW84UTlTb2dHUGF0el9BWDh4R29qanlSWGN3SEJjVTlGTDNlS3ZK?oc=5",
      "vremya": "2026-12-24T12:43Z"
-    }
-   ]
-  },
-  {
-   "tema": "Pepa Millán y Carlos Quero: Vox apuesta por perfiles jóvenes en el Congreso - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-24T12:40Z",
-   "poslednee": "2026-12-24T12:40Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ3Y5YVRSQnJWV0tEVHhfeDZxM2ZENHpiMGxUUmxlZnFSWTc0a3pLMUwzMkU1c0RLYkY0SUpBV3lEUzVkV1hwWGd3SHA4Q1lyMkI1WTIzRkExbEZwYWRoWE1pSUlPdDJYTHlBYW5aTUttRGxSdi1mbURkT3FMRmI3ajVGWFByWnRoTHVDc0ZYbUYtWUR3X1lWVHN0Yw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Pepa Millán y Carlos Quero: Vox apuesta por perfiles jóvenes en el Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ3Y5YVRSQnJWV0tEVHhfeDZxM2ZENHpiMGxUUmxlZnFSWTc0a3pLMUwzMkU1c0RLYkY0SUpBV3lEUzVkV1hwWGd3SHA4Q1lyMkI1WTIzRkExbEZwYWRoWE1pSUlPdDJYTHlBYW5aTUttRGxSdi1mbURkT3FMRmI3ajVGWFByWnRoTHVDc0ZYbUYtWUR3X1lWVHN0Yw?oc=5",
-     "vremya": "2026-12-24T12:40Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PSOE cuestiona la neutralidad de la nueva letrada del Congreso y recuerda que el PP la propuso para el TC",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-24T12:21Z",
-   "poslednee": "2026-12-24T12:21Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-psoe-cuestiona-neutralidad-nueva-letrada-congreso-recuerda-pp-propuso-tc-20261224132145.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El PSOE cuestiona la neutralidad de la nueva letrada del Congreso y recuerda que el PP la propuso para el TC",
-     "ssylka": "https://www.europapress.es/nacional/noticia-psoe-cuestiona-neutralidad-nueva-letrada-congreso-recuerda-pp-propuso-tc-20261224132145.html",
-     "vremya": "2026-12-24T12:21Z"
     }
    ]
   }
