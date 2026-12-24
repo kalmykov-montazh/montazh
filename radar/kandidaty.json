@@ -1,31 +1,36 @@
 {
- "obnovleno": "2026-12-24T09:54Z",
+ "obnovleno": "2026-12-24T10:15Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 10 свежих",
-  "RTVE: 0 подходящих из 58 свежих",
-  "El País: 1 подходящих из 5 свежих",
-  "El Mundo: 1 подходящих из 6 свежих",
-  "20minutos: 2 подходящих из 22 свежих",
-  "Europa Press: 2 подходящих из 3 свежих",
+  "EFE: 1 подходящих из 11 свежих",
+  "RTVE: 0 подходящих из 70 свежих",
+  "El País: 2 подходящих из 7 свежих",
+  "El Mundo: 3 подходящих из 8 свежих",
+  "20minutos: 3 подходящих из 27 свежих",
+  "Europa Press: 1 подходящих из 5 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "El PSOE estudiará acudir al Constitucional si se prohíben las lenguas en el Congreso - EFE - Agencia de noticias",
-   "izdaniy": 3,
+   "tema": "El PSOE estudiará acudir al Tribunal Constitucional si el Congreso prohíbe el uso de las lenguas cooficiales",
+   "izdaniy": 5,
    "izdaniya": [
     "20minutos",
     "EFE",
+    "El Mundo",
+    "El País",
     "Europa Press"
    ],
    "pervoe": "2026-12-24T08:14Z",
-   "poslednee": "2026-12-24T09:24Z",
+   "poslednee": "2026-12-24T10:07Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-psoe-critica-alvarez-toledo-actuar-buena-marquesa-reducir-asignaciones-partidos-congreso-20261224091407.html",
     "https://www.20minutos.es/nacional/psoe-estudiara-acudir-constitucional-si-se-prohiben-las-lenguas-congreso_7077456_0.html",
     "https://www.20minutos.es/nacional/psoe-estudiara-acudir-constitucional-si-se-prohiben-las-lenguas-congreso_7077456_0.html",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSkpHZDZ4WEpoZlB6bFFpR3FmUERWSzJ4cXZvbUhPNVNxblZZdkFyUmpOVkpRbEMxOFppWU5aTlNzUEVXMUUzckRsZjNiU1hFSERJWVh2SzhFbDVZM1V0eC01Wlc2T0FvZFZCWWhmcnIwTVBBN3k2VU5aZlphVkF4Z3RnRDhULTNqcXBRNDdxWlMxZ2tGUzhZRVQ3TzlmX0t2Z1dFVlpR?oc=5"
+    "https://www.20minutos.es/nacional/psoe-estudiara-acudir-constitucional-si-se-prohiben-las-lenguas-congreso_7077456_0.html",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSkpHZDZ4WEpoZlB6bFFpR3FmUERWSzJ4cXZvbUhPNVNxblZZdkFyUmpOVkpRbEMxOFppWU5aTlNzUEVXMUUzckRsZjNiU1hFSERJWVh2SzhFbDVZM1V0eC01Wlc2T0FvZFZCWWhmcnIwTVBBN3k2VU5aZlphVkF4Z3RnRDhULTNqcXBRNDdxWlMxZ2tGUzhZRVQ3TzlmX0t2Z1dFVlpR?oc=5",
+    "https://www.elmundo.es/espana/2026/12/24/6b2cee01fdddff941d8b457f.html",
+    "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html"
    ],
    "zametki": [
     {
@@ -47,10 +52,56 @@
      "vremya": "2026-12-24T08:41Z"
     },
     {
+     "izd": "20minutos",
+     "zagolovok": "El PSOE estudiará acudir al TC si se prohíben las lenguas en el Congreso: \"Todas las nacionalidades se tienen que ver reflejadas\"",
+     "ssylka": "https://www.20minutos.es/nacional/psoe-estudiara-acudir-constitucional-si-se-prohiben-las-lenguas-congreso_7077456_0.html",
+     "vremya": "2026-12-24T08:41Z"
+    },
+    {
      "izd": "EFE",
      "zagolovok": "El PSOE estudiará acudir al Constitucional si se prohíben las lenguas en el Congreso - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSkpHZDZ4WEpoZlB6bFFpR3FmUERWSzJ4cXZvbUhPNVNxblZZdkFyUmpOVkpRbEMxOFppWU5aTlNzUEVXMUUzckRsZjNiU1hFSERJWVh2SzhFbDVZM1V0eC01Wlc2T0FvZFZCWWhmcnIwTVBBN3k2VU5aZlphVkF4Z3RnRDhULTNqcXBRNDdxWlMxZ2tGUzhZRVQ3TzlmX0t2Z1dFVlpR?oc=5",
      "vremya": "2026-12-24T09:24Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/24/6b2cee01fdddff941d8b457f.html",
+     "vremya": "2026-12-24T10:03Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "El PSOE estudiará acudir al Tribunal Constitucional si el Congreso prohíbe el uso de las lenguas cooficiales",
+     "ssylka": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html",
+     "vremya": "2026-12-24T10:07Z"
+    }
+   ]
+  },
+  {
+   "tema": "La DGT amplía los plazos de todos sus trámites tras el ciberataque del lunes hasta restablecer el servicio",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-24T09:55Z",
+   "poslednee": "2026-12-24T09:58Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
+    "https://www.europapress.es/sociedad/noticia-dgt-amplia-plazos-todos-tramites-ciberataque-lunes-restablecer-servicio-20261224105859.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La DGT amplía el plazo para pagar las multas y realizar otros trámites tras sufrir un ciberataque",
+     "ssylka": "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
+     "vremya": "2026-12-24T09:55Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "La DGT amplía los plazos de todos sus trámites tras el ciberataque del lunes hasta restablecer el servicio",
+     "ssylka": "https://www.europapress.es/sociedad/noticia-dgt-amplia-plazos-todos-tramites-ciberataque-lunes-restablecer-servicio-20261224105859.html",
+     "vremya": "2026-12-24T09:58Z"
     }
    ]
   },
