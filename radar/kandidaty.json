@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-24T19:21Z",
+ "obnovleno": "2026-12-24T19:41Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 12 свежих",
-  "RTVE: 0 подходящих из 46 свежих",
+  "EFE: 1 подходящих из 12 свежих",
+  "RTVE: 1 подходящих из 44 свежих",
   "El País: 0 подходящих из 2 свежих",
-  "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 0 подходящих из 7 свежих",
+  "El Mundo: 0 подходящих из 2 свежих",
+  "20minutos: 0 подходящих из 6 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -43,6 +43,46 @@
      "zagolovok": "La lluvia y la nieve regresan el domingo tras una Navidad casi primaveral",
      "ssylka": "https://www.20minutos.es/nacional/lluvia-nieve-regresan-domingo-tras-una-navidad-casi-primaveral-una-dana-podria-dejar-fuertes-precipitaciones_7077643_0.html",
      "vremya": "2026-12-24T16:32Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno de Chile anuncia demanda contra Anglo American por contaminación del río Mapocho - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-24T19:31Z",
+   "poslednee": "2026-12-24T19:31Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdFoxTVF3LXhMUmhaYXBvaFZLY3FYS0tTRk1aalNZc3RsYUd3TzVwbkwwb0tYZmhfdi1oR0diQm1BUDRzb19BYzZZRk8wZjJ0c2NfN0VDcnJQZmRQZ0czdnhWa3pocGFVM0Y5T0EzWnR0bDY3WkY1Q1hCY3hpWkd0ZVN0TFFwbE11cTR4MFFTNnpVUDhQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno de Chile anuncia demanda contra Anglo American por contaminación del río Mapocho - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdFoxTVF3LXhMUmhaYXBvaFZLY3FYS0tTRk1aalNZc3RsYUd3TzVwbkwwb0tYZmhfdi1oR0diQm1BUDRzb19BYzZZRk8wZjJ0c2NfN0VDcnJQZmRQZ0czdnhWa3pocGFVM0Y5T0EzWnR0bDY3WkY1Q1hCY3hpWkd0ZVN0TFFwbE11cTR4MFFTNnpVUDhQ?oc=5",
+     "vremya": "2026-12-24T19:31Z"
+    }
+   ]
+  },
+  {
+   "tema": "Sorteo de la Lotería Bonoloto del 24/12/2026 - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-24T18:35Z",
+   "poslednee": "2026-12-24T18:35Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPamJvbTRYbTNMSlVDUlppMzQ3YlpQSnl2bUVzekhCd3BRR2dKWVlGcnlEb1g0N014MmgwUUx5NmpnQkFRd2JRcGV5ZG50cjFKR1ZqbjRGSlRhcFdCM0RIYThKNWZONi1hVVN6SkJoWWVMa3FkNHJUMmNrdno3NnQ4dWtHMnZSWm5Rd0RVREZRNA?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Sorteo de la Lotería Bonoloto del 24/12/2026 - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPamJvbTRYbTNMSlVDUlppMzQ3YlpQSnl2bUVzekhCd3BRR2dKWVlGcnlEb1g0N014MmgwUUx5NmpnQkFRd2JRcGV5ZG50cjFKR1ZqbjRGSlRhcFdCM0RIYThKNWZONi1hVVN6SkJoWWVMa3FkNHJUMmNrdno3NnQ4dWtHMnZSWm5Rd0RVREZRNA?oc=5",
+     "vremya": "2026-12-24T18:35Z"
     }
    ]
   },
