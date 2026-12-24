@@ -10,13 +10,13 @@ import { segQuestion, segAnswer, guideRows, shareRow, humanRow, RAZBOR_TEXT, HUM
 export const GUIDES = {
   chek:     { slug: 'chek-list-arenda', title: 'Чек-лист: 10 пунктов проверить до подписи договора аренды', rent: true, nopage: true, v: 4, btn: '✅ Чек-лист: 10 пунктов до подписи договора' },
   chekua:   { slug: 'chek-list-arenda-ua', title: 'Чек-лист: 10 пунктів перевірити до підпису договору оренди', rent: true, nopage: true, ua: true, hidden: true, v: 4, btn: '✅ Чек-лист: 10 пунктів до підпису договору' },
-  shtrafy:  { slug: 'shtrafy-v-ispanii', title: 'Штрафы в Испании: 15 самых частых для приезжих', rent: false, v: 5 },
+  shtrafy:  { slug: 'shtrafy-v-ispanii', title: 'Штрафы в Испании: 15 самых частых для приезжих', rent: false, v: 6 },
   vnzh:     { slug: 'vnzh-posle-vremennoy-zashchity', title: 'Временная защита → ВНЖ на 4 года', rent: false, v: 4 },
   // 13.12.2026 (Евгений): главный упор — модификация защиты в ВНЖ, шпаргалка греет к юристам
   oshibki:  { slug: 'oshibki-perehod-s-zashchity-na-vnzh', title: 'Переход с защиты на ВНЖ: 5 ошибок, на которых теряют месяцы', rent: false, v: 4, btn: '⚠️ Защита → ВНЖ: 5 ошибок при переходе' },
   oshibkiua: { slug: 'oshibki-perehod-s-zashchity-na-vnzh-ua', title: 'Перехід із захисту на ВНЖ: 5 помилок, на яких втрачають місяці', rent: false, ua: true, hidden: true, v: 4, btn: '⚠️ Захист → ВНЖ: 5 помилок при переході' },
   // 22.12.2026: украинские версии остальных шпаргалок (tools/gaidy_ua.py и tools/shpargalki_pdf.py). Новая русская шпаргалка — сразу и ключ …ua
-  shtrafyua:  { slug: 'shtrafy-v-ispanii-ua', title: 'Штрафи в Іспанії: 15 найчастіших для приїжджих', rent: false, v: 5, ua: true, hidden: true },
+  shtrafyua:  { slug: 'shtrafy-v-ispanii-ua', title: 'Штрафи в Іспанії: 15 найчастіших для приїжджих', rent: false, v: 6, ua: true, hidden: true },
   vnzhua:     { slug: 'vnzh-posle-vremennoy-zashchity-ua', title: 'Тимчасовий захист → ВНЖ на 4 роки', rent: false, v: 4, ua: true, hidden: true },
   lovushkiua: { slug: 'lovushki-arendy-v-ispanii-ua', title: 'Оренда в Іспанії: 17 пасток і шахрайств', rent: true, v: 5, ua: true, hidden: true },
   otkazyua:   { slug: 'pochemu-slozhno-snyat-kvartiru-v-ispanii-ua', title: 'Як зняти квартиру в Іспанії: 7 причин відмов', rent: true, v: 5, ua: true, hidden: true },

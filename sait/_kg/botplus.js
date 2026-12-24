@@ -62,7 +62,7 @@ export const BY_PAID = {
   pokupka: ['ipoteka', 'zhile'], hozyain: ['upravlenie', 'zhile'], ispanskiy: ['espanole', 'aip'], valencia: ['oteli', 'transfer'], fallas: ['oteli', 'transfer'],
 };
 // украинские подписи для кнопок под украинскими шпаргалками
-const UA_TXT = { zhile: '🔑 Зняти, здати, купити або продати квартиру', yuristy: '⚖️ Юрист: безкоштовна консультація', priehal: '📗 Гайд «Приїхав в Іспанію»: захист, TIE, банк покроково', razbor: '📝 Розбір договору оренди — від 80 €', videogaid: '🎬 Відеогайд «Договір без пасток» — 29 €' };
+const UA_TXT = { zhile: '🔑 Зняти, здати, купити або продати квартиру', yuristy: '⚖️ Юрист: безкоштовна консультація', priehal: '📗 Гайд «Приїхав до Іспанії»: захист, TIE, банк покроково', razbor: '📝 Розбір договору оренди — від 80 €', videogaid: '🎬 Відеогайд «Договір без пасток» — 29 €' };
 const BY_SEG = { rent: ['zhile', 'razbor', 'realty'], buy: ['zhile', 'ipoteka', 'yuristy'], move: ['yuristy', 'priehal', 'rastamozhka'], live: ['yuristy', 'iberdrola', 'bbva'], trip: ['oteli', 'avto', 'esim'],
   learn: ['espanole', 'aip', 'shkoly'], car: ['calcrast', 'rastamozhka'] };   // 17.12.2026
 

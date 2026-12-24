@@ -314,8 +314,8 @@ export function minus20(price) {
 
 // 11.12.2026: бесплатный отрывок (3 страницы) — файлы sait/gaidy/otryvok-<ключ>.pdf, открытые, это реклама
 export const PREVIEW = { arenda: 'arenda', pervye: 'pervye', pokupka: 'pokupka', ispanskiy: 'ispanskiy', valencia: 'valencia', fallas: 'fallas', komplekt1: 'arenda', komplekt2: 'pervye' };
-export const PREVIEW_V = 24124; // 24.12.2026: поменяли отрывки — поднять число, иначе Telegram отдаёт старый файл
-export const PREVIEW_UA = { arenda: 'arendaua', komplekt1: 'arendaua' }; // 24.12.2026: есть украинский отрывок — в украинском боте отдаём его
+export const PREVIEW_V = 24125; // 24.12.2026: поменяли отрывки — поднять число, иначе Telegram отдаёт старый файл
+export const PREVIEW_UA = { arenda: 'arendaua', komplekt1: 'arendaua', pervye: 'pervyeua', komplekt2: 'pervyeua', pokupka: 'pokupkaua', ispanskiy: 'ispanskiyua', valencia: 'valenciaua', fallas: 'fallasua' }; // 24.12.2026: в украинском боте отдаём украинский отрывок
 export const previewUrl = (k, ua) => `https://kalmykovgroup.pages.dev/gaidy/otryvok-${(ua && PREVIEW_UA[k]) || PREVIEW[k]}.pdf?v=${PREVIEW_V}`;
 
 export function offerMsg(key, tgId) {
