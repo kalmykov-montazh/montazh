@@ -80,6 +80,13 @@ if __name__ == '__main__':
         pod = ' · '.join(f"{l}: {' / '.join(x for x, _ in c.most_common(2))}" for l, c in sorted(POD[u].items()))
         print(f"{izm}{k} | {s} | {chist(e)} | {LANG.get(u, '')} | {t[:120]} | {pod[:900]}")
     for k in sorted(set(staro) - set(novo)): print('ПРОПАЛА С САЙТА', k)
+    print('--- СРОКИ, СКИДКИ И КОДЫ В ПОДПИСЯХ: сверить с сегодняшней датой и страницей партнёра')
+    SR = re.compile(r'\d ?%|\b(до|until|hasta|bis|tot)\b.{0,12}\d|промокод|код[уом]* [A-Z]|\bcode\b|código', re.I)
+    for u in sorted(POD):
+        if PARTN.search(u):
+            for l, c in sorted(POD[u].items()):
+                for x in c:
+                    if SR.search(x): print(u.split('kalmykovgroup.com')[-1].split('?chk')[0][:80], '|', l, '|', x)
     print('--- ИСТОЧНИКИ, КОТОРЫЕ НЕ ОТКРЫЛИСЬ')
     for u, s, e, t in R:
         if not PARTN.search(u) and s != 'ок': print(s, '|', u, '|', e[:80] if e != u else '', '|', t[:60], '|', len(U[u]), sorted(U[u])[0])
