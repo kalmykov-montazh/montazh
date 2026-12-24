@@ -110,7 +110,7 @@
 2026-12-18 | https://kalmykovgroup.com/shkoly/aip/ua | 
 2026-12-18 | https://kalmykovgroup.com/shkoly/espanole/ua | 
 2026-12-18 | https://kalmykovgroup.com/shkoly/euroace/ua | 
-2026-12-18 | https://kalmykovgroup.com/upravlenie/ua | 
+2026-12-18 | https://kalmykovgroup.com/upravlenie/ua | 24.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/gaidy/shtrafy-v-ispanii | 22.12
 2026-12-18 | https://kalmykovgroup.com/polezno/avariynyy-mayachok-v-16-v-ispanii | 
 2026-12-18 | https://kalmykovgroup.com/polezno/gde-kupit-tehniku-deshevle-v-ispanii | 
@@ -166,7 +166,7 @@
 2026-12-22 | https://kalmykovgroup.com/es/guias/espana-en-10-dias-ruta-en-tren | 24.12 уже в индексе
 2026-12-22 | https://obmen-gagarina.site/korysne/poyizdka-do-krakova-z-kharkova | 
 2026-12-22 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-krakova-z-kharkova | 
-2026-12-23 | https://kalmykovgroup.com/polezno/chto-vzyat-v-ispaniyu-spisok-veshchey | 
+2026-12-23 | https://kalmykovgroup.com/polezno/chto-vzyat-v-ispaniyu-spisok-veshchey | 24.12 уже в индексе
 2026-12-23 | https://kalmykovgroup.com/polezno/ua/chto-vzyat-v-ispaniyu-spisok-veshchey | 
-2026-12-23 | https://kalmykovgroup.com/en/guides/spain-packing-list | 
+2026-12-23 | https://kalmykovgroup.com/en/guides/spain-packing-list | 24.12 уже в индексе
 2026-12-23 | https://kalmykovgroup.com/es/guias/que-llevar-en-la-maleta-viaje-a-espana | 
