@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-24T10:35Z",
+ "obnovleno": "2026-12-24T10:56Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 14 свежих",
-  "RTVE: 0 подходящих из 72 свежих",
-  "El País: 4 подходящих из 12 свежих",
-  "El Mundo: 3 подходящих из 8 свежих",
-  "20minutos: 4 подходящих из 29 свежих",
+  "EFE: 2 подходящих из 12 свежих",
+  "RTVE: 0 подходящих из 74 свежих",
+  "El País: 4 подходящих из 13 свежих",
+  "El Mundo: 2 подходящих из 4 свежих",
+  "20minutos: 3 подходящих из 26 свежих",
   "Europa Press: 1 подходящих из 6 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -109,6 +109,46 @@
      "zagolovok": "La DGT amplía los plazos de todos sus trámites tras el ciberataque del lunes hasta restablecer el servicio",
      "ssylka": "https://www.europapress.es/sociedad/noticia-dgt-amplia-plazos-todos-tramites-ciberataque-lunes-restablecer-servicio-20261224105859.html",
      "vremya": "2026-12-24T09:58Z"
+    }
+   ]
+  },
+  {
+   "tema": "Las víctimas de la dana bajan a 233 tras estimar un recurso la Audiencia de Valencia - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-24T10:39Z",
+   "poslednee": "2026-12-24T10:39Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYW5OM3o3NUlkRXhFQWF0TllzSjhIU2ZvYndGWjFvblBxeXJJY2NjUEd6NTJmeWNxVFBLamI0Yi0xTTNGQmxBZGFodkpNRUEtUnZick16aHpWb1ZmZk92V3hEMk9NdEItT01BZkN6T18yek83R044ZXZ0R193LVMtcjhfMHFpZGJVUlZNVU15QjlIbWgyZFVQRUI5YzAxMEFkLVE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Las víctimas de la dana bajan a 233 tras estimar un recurso la Audiencia de Valencia - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYW5OM3o3NUlkRXhFQWF0TllzSjhIU2ZvYndGWjFvblBxeXJJY2NjUEd6NTJmeWNxVFBLamI0Yi0xTTNGQmxBZGFodkpNRUEtUnZick16aHpWb1ZmZk92V3hEMk9NdEItT01BZkN6T18yek83R044ZXZ0R193LVMtcjhfMHFpZGJVUlZNVU15QjlIbWgyZFVQRUI5YzAxMEFkLVE?oc=5",
+     "vremya": "2026-12-24T10:39Z"
+    }
+   ]
+  },
+  {
+   "tema": "Detenidos cuatro directivos de una fundación en Valencia por financiar a Hamás con fondos de ayuda humanitaria",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-24T10:34Z",
+   "poslednee": "2026-12-24T10:34Z",
+   "ssylki": [
+    "https://www.20minutos.es/comunidad-valenciana/valencia/detenidos-cuatro-directivos-una-fundacion-valencia-por-financiar-hamas-con-fondos-ayuda-humanitaria_7077509_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Detenidos cuatro directivos de una fundación en Valencia por financiar a Hamás con fondos de ayuda humanitaria",
+     "ssylka": "https://www.20minutos.es/comunidad-valenciana/valencia/detenidos-cuatro-directivos-una-fundacion-valencia-por-financiar-hamas-con-fondos-ayuda-humanitaria_7077509_0.html",
+     "vremya": "2026-12-24T10:34Z"
     }
    ]
   },
