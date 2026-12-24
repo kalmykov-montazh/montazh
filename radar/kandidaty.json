@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-24T14:17Z",
+ "obnovleno": "2026-12-24T14:38Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 10 свежих",
-  "RTVE: 2 подходящих из 55 свежих",
-  "El País: 1 подходящих из 4 свежих",
-  "El Mundo: 1 подходящих из 8 свежих",
-  "20minutos: 2 подходящих из 15 свежих",
-  "Europa Press: 1 подходящих из 3 свежих",
+  "EFE: 1 подходящих из 8 свежих",
+  "RTVE: 3 подходящих из 69 свежих",
+  "El País: 1 подходящих из 8 свежих",
+  "El Mundo: 1 подходящих из 7 свежих",
+  "20minutos: 2 подходящих из 10 свежих",
+  "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -240,7 +240,27 @@
    ]
   },
   {
-   "tema": "La Aesan amplía la alerta por semillas tóxicas y retira más de 80 productos de pimienta",
+   "tema": "La hora azul - La luz de la nieve - 24/12/26 - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-24T13:00Z",
+   "poslednee": "2026-12-24T13:00Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fQVF0Z09iWjFIR3UzR0tUMndzN2kxLW1URzFVTFgxWDB2T0dwT0ZyLU8wbmw3ZFAtRkl6TW5pN0FCZUFUUlJfNXZOcjBmckFjSGl5cW5IZWVscHFtZDR4OWc4ZlRwUzRCbDlvQ2g5UEI2dkU3ZHhRVzFNM3RLUQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "La hora azul - La luz de la nieve - 24/12/26 - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fQVF0Z09iWjFIR3UzR0tUMndzN2kxLW1URzFVTFgxWDB2T0dwT0ZyLU8wbmw3ZFAtRkl6TW5pN0FCZUFUUlJfNXZOcjBmckFjSGl5cW5IZWVscHFtZDR4OWc4ZlRwUzRCbDlvQ2g5UEI2dkU3ZHhRVzFNM3RLUQ?oc=5",
+     "vremya": "2026-12-24T13:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "Sanidad amplía la alerta por semillas tóxicas y retira del mercado más de 80 productos de pimienta",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -248,12 +268,19 @@
    "pervoe": "2026-12-24T12:49Z",
    "poslednee": "2026-12-24T12:49Z",
    "ssylki": [
+    "https://www.20minutos.es/salud/aesan-amplia-alerta-por-semillas-toxicas-retira-mas-80-productos-pimienta_7077559_0.html",
     "https://www.20minutos.es/salud/aesan-amplia-alerta-por-semillas-toxicas-retira-mas-80-productos-pimienta_7077559_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "La Aesan amplía la alerta por semillas tóxicas y retira más de 80 productos de pimienta",
+     "ssylka": "https://www.20minutos.es/salud/aesan-amplia-alerta-por-semillas-toxicas-retira-mas-80-productos-pimienta_7077559_0.html",
+     "vremya": "2026-12-24T12:49Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Sanidad amplía la alerta por semillas tóxicas y retira del mercado más de 80 productos de pimienta",
      "ssylka": "https://www.20minutos.es/salud/aesan-amplia-alerta-por-semillas-toxicas-retira-mas-80-productos-pimienta_7077559_0.html",
      "vremya": "2026-12-24T12:49Z"
     }
@@ -530,26 +557,6 @@
      "zagolovok": "España vivirá una Nochebuena y Navidad soleadas, aunque con nieblas en el interior, y hasta 25ºC en el Mediterráneo",
      "ssylka": "https://www.elmundo.es/espana/2026/12/24/6b2cdceee85ece72668b456e.html",
      "vremya": "2026-12-24T08:50Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Seguridad Social paga una ayuda a la familia para los gastos del entierro: así es el auxilio por defunción y quién puede pedirlo",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-24T08:31Z",
-   "poslednee": "2026-12-24T08:31Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2026/12/24/seguridad-social-paga-ayuda-familia-gastos-entierro-asi-auxilio-defuncion-pedirlo.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "La Seguridad Social paga una ayuda a la familia para los gastos del entierro: así es el auxilio por defunción y quién puede pedirlo",
-     "ssylka": "https://www.expansion.com/economia/2026/12/24/seguridad-social-paga-ayuda-familia-gastos-entierro-asi-auxilio-defuncion-pedirlo.html",
-     "vremya": "2026-12-24T08:31Z"
     }
    ]
   }
