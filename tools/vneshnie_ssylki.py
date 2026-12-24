@@ -32,6 +32,21 @@ UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
       'Accept': 'text/html,application/xhtml+xml,*/*;q=0.8', 'Accept-Language': 'es-ES,es;q=0.9,en;q=0.8'}
 
 LANG = {}
+METKI = {}   # 24.12.2026: метки, которые были по дороге (проект Travelpayouts trs, marker), и застрявшие на tpk.ro
+
+class Put(urllib.request.HTTPRedirectHandler):
+    def __init__(self): self.put = []
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        self.put.append(newurl); return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+def metki(u, put, e, b):
+    vse = ' '.join(put)
+    m = {k: sorted(set(re.findall(r'[?&]' + k + r'=([\w.]+)', vse))) for k in ('trs', 'marker')}
+    r = ' '.join(f"{k}={','.join(v)}" for k, v in m.items() if v)
+    if re.match(r'https?://([\w-]+\.)?tpk\.ro/', e):   # человек остаётся на коротком домене, Avast его блокирует
+        nashli = re.findall(r'''https?://(?:tp\.media|[\w.-]*kiwitaxi\.com)/[^"'<>\s\\]{0,200}''', b)
+        r += f" ОСТАЛСЯ НА tpk.ro, на странице {len(b)} знаков: {nashli[:3]} {re.sub(r'<[^>]+>|\s+', ' ', re.sub(r'<(script|style).*?</(script|style)>', '', b, flags=re.S))[:200]}"
+    if r: METKI[u] = r
 ZASHCHITA = {'401', '403', '429', '503', 'не ответил'}
 PARTN = re.compile(r'kalmykovgroup\.com/go/|tp\.media|awin1|addrevenue|tradedoubler|anrdoezrs|dpbolvw|tkqlhce|jdoqocy|discovercars|amazon\.|sovrn|stripe\.com|etsy\.com')
 chist = lambda e: re.sub(r'https?://(www\.)?', '', e).split('?')[0][:90]
@@ -39,7 +54,8 @@ chist = lambda e: re.sub(r'https?://(www\.)?', '', e).split('?')[0][:90]
 def odna(u):
     for popytka in (1, 2):
         try:
-            op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+            put_ = Put()
+            op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()), put_)
             r = op.open(urllib.request.Request(u, headers=UA), timeout=30)
             b = r.read(300000).decode('utf-8', 'replace'); e = r.geturl()
             for _ in range(3):   # Tradedoubler переводит дальше скриптом на странице, обычный переход его не видит
@@ -47,6 +63,7 @@ def odna(u):
                 m = re.search(r'''(?:location(?:\.href|\.replace)?\s*(?:=|\()\s*|url=|href=)["']?(https?:[^"'<>\s)]+)''', b.replace('\\/', '/').replace('&amp;', '&'), re.I)
                 if not m: return u, 'ДАЛЬШЕ НЕ ВИДНО', e, re.sub(r'\s+', ' ', b)[:200]
                 r = op.open(urllib.request.Request(m[1], headers=UA), timeout=30); b = r.read(300000).decode('utf-8', 'replace'); e = r.geturl()
+            if '/go/' in u: metki(u, put_.put, e, b)
             t = re.search(r'<title[^>]*>(.*?)</title>', b, re.S | re.I); t = html.unescape(re.sub(r'\s+', ' ', t[1])).strip() if t else ''
             l = re.search(r'<html[^>]*\blang=["\']?([a-zA-Z-]{2,7})', b); LANG[u] = l[1].lower() if l else ''
             if re.search(r'\b404\b|no encontrad|not found|no existe|expired|inactive', t, re.I): return u, 'СТРАНИЦЫ НЕТ', e, t
@@ -89,6 +106,9 @@ if __name__ == '__main__':
         pod = ' · '.join(f"{l}: {' / '.join(x for x, _ in c.most_common(2))}" for l, c in sorted(POD[u].items()))
         print(f"{izm}{k} | {s} | {chist(e)} | {LANG.get(u, '')} | {t[:120]} | {pod[:900]}")
     for k in sorted(set(staro) - set(novo)): print('ПРОПАЛА С САЙТА', k)
+    print('--- МЕТКИ ПО ДОРОГЕ: ссылка | на каких языках стоит | что увидели')
+    for u in sorted(METKI):
+        print(u.split('kalmykovgroup.com')[-1].split('?chk')[0], '|', ','.join(sorted(POD[u])), '|', METKI[u][:700])
     print('--- СРОКИ, СКИДКИ И КОДЫ В ПОДПИСЯХ: сверить с сегодняшней датой и страницей партнёра')
     SR = re.compile(r'\d ?%|\b(до|until|hasta|bis|tot)\b.{0,12}\d|промокод|код[уом]* [A-Z]|\bcode\b|código', re.I)
     for u in sorted(POD):
