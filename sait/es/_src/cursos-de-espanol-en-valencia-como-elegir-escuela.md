@@ -1,11 +1,13 @@
-title: Cursos de español en Valencia 2026–2027: cómo elegir escuela y por dónde empezar
-description: Qué tipos de cursos de español hay en Valencia, en qué se diferencia una escuela privada de la EOI, cómo comprobar la acreditación del Instituto Cervantes, qué curso necesitas para el visado de estudiante y qué opción va mejor si ya vives y trabajas aquí
+title: Cursos de español en Valencia 2027: escuelas, precios y cómo elegir
+description: Cuánto cuestan los cursos de español en Valencia: escuelas privadas desde 133 € a la semana, la Universitat, la EOI y clases gratis. Cómo elegir escuela
 date: 2026-12-13
+updated: 2026-12-24
 tema: Estudios
-cta: flights, esim
+cta: schools, flights, esim
 kind: guide
 alt_ru: kursy-ispanskogo-v-valensii-kak-vybrat-shkolu
 alt_en: spanish-courses-valencia-how-to-choose-a-school
+sources: Centre d'Idiomes de la Universitat de València, cursos y precios | https://cursoscdi.uv.es/area/33; LanguageCourse, precios de las escuelas de Valencia | https://www.languagecourse.net/escuelas-cursos-valencia/curso-general
 ---
 Si acabas de llegar a Valencia o estás pensando en venir y el español no es tu lengua materna, el idioma se convierte en una cuestión práctica casi desde el primer día. Sin él cuesta más ir al centro de salud, hablar con el casero, abrir una cuenta en el banco y trabajar. En la ciudad hay muchas escuelas con precios muy distintos, así que en esta guía verás qué tipos de curso hay, cómo reconocer una buena escuela y qué opción encaja con tu situación.
 
@@ -27,6 +29,30 @@ Una buena escuela te hace una prueba de nivel antes de matricularte y te coloca 
 
 Pregunta también cuántas personas hay por grupo, a qué hora son las clases y si puedes cambiar de grupo cuando el nivel no encaja. Esas respuestas dicen más de la escuela que su publicidad.
 
+## Escuelas de español en Valencia: cuánto cuesta cada opción
+
+| Opción | Horario | Precio |
+|---|---|---|
+| Escuela privada, intensivo | 20 clases a la semana | 133–295 € por semana |
+| Universitat de València, intensivo A1 | de lunes a viernes, 9:00–13:30 | 700 € el curso |
+| Universitat de València, intensivo A2 | de lunes a viernes, 9:00–13:30 | 840 € el curso |
+| Universitat de València, intensivo B1, B2 o C1 | de lunes a viernes, 9:00–13:30 | 1.540 € el curso |
+| Universitat de València, B2 por la tarde | dos días a la semana, 19:00–21:00 | 408 € el cuatrimestre |
+| Curso de 9 meses para el visado | 20 horas a la semana | 5.000–5.300 € |
+| Cáritas y otras entidades | según la entidad | gratis |
+
+Los precios semanales son los de 15 escuelas de la ciudad en el comparador LanguageCourse, revisados el 24 de diciembre de 2026. Muchos aparecen como oferta, así que la tarifa normal puede ser más alta. En esa lista el intensivo de AIP sale por 249 € a la semana y el de Españolé por 295 €.
+
+Cuando comparas dos escuelas, divide el precio entre las horas de clase reales. En algunas la clase dura 45 o 50 minutos, y con 20 clases a la semana la diferencia se nota. Pregunta también si la matrícula y el libro van aparte.
+
+El presupuesto completo de un año, con habitación y comida, está en la guía [cuánto cuesta estudiar español en Valencia 9 meses](/es/guias/cuanto-cuesta-estudiar-espanol-en-valencia-9-meses).
+
+## Aprender español en Valencia en 2027: cuándo empezar
+
+En las escuelas privadas entran alumnos nuevos casi todos los lunes, y si partes de cero te dirán la fecha del próximo grupo de principiantes.
+
+La Universitat de València va por calendario. En su web los próximos intensivos llevan fecha de 7 de enero para B1 y B2, de 25 de enero para A1 y de 1 de marzo para A2. El grupo de tarde de B2 está anunciado para el 28 de enero y el 1 de febrero. Confirma la plaza en la página del [Centre d'Idiomes](https://cursoscdi.uv.es/area/33), porque los grupos se llenan.
+
 ## La escuela pública, la EOI
 
 En la Comunitat Valenciana el español para extranjeros se enseña en las escuelas oficiales de idiomas, las EOI. Estudiar allí sale bastante más barato que en una escuela privada, aunque hay pocas plazas y la matrícula sigue un calendario fijo. La admisión principal es en junio y julio, y hay un segundo periodo en septiembre. Algunas escuelas cubren las últimas vacantes hasta el 31 de enero de 2027, así que si estás en Valencia ahora mismo merece la pena preguntar en la EOI más cercana. Para matricularte como extranjero necesitas una copia del NIE.
@@ -45,11 +71,14 @@ Si no sabes qué escuela te conviene, deja tu solicitud en nuestra [página de e
 
 ## Preguntas frecuentes
 
-**¿Cuánto tiempo hace falta para empezar a hablar?**
+### ¿Cuánto cuesta un curso de español en Valencia?
+Un intensivo de 20 clases a la semana en una escuela privada cuesta entre 133 y 295 € por semana. En la Universitat de València un nivel A1 intensivo completo son 700 €, y en las entidades sociales las clases son gratis.
+
+### ¿Cuánto tiempo hace falta para empezar a hablar?
 Depende de cuántas horas estudies a la semana y de si hablas español fuera de clase. Con un intensivo la gente llega al nivel básico para el día a día en unos meses, y con cursos de tarde se tarda más.
 
-**¿Se puede estudiar y trabajar a la vez?**
+### ¿Se puede estudiar y trabajar a la vez?
 Sí, con grupos de tarde o clases particulares. Con visado de estudiante las horas de trabajo tienen límites, y nuestra guía del visado lo explica.
 
-**¿Hace falta una escuela acreditada si solo quiero aprender el idioma?**
+### ¿Hace falta una escuela acreditada si solo quiero aprender el idioma?
 Para el visado es obligatoria. Aunque no necesites visado, la acreditación es una buena señal, porque el programa y el profesorado de la escuela han pasado controles

@@ -98,7 +98,7 @@
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/ukrainskie-prava-v-ispanii-kogda-menyat | 
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/zalog-i-propiska-pri-vyezde | 
 2026-12-18 | https://kalmykovgroup.com/kalkulyator/rastamozhka/ | 21.12 уже в индексе
-2026-12-18 | https://kalmykovgroup.com/shkoly/espanole/ | 
+2026-12-18 | https://kalmykovgroup.com/shkoly/espanole/ | 24.12 запрошено
 2026-12-18 | https://kalmykovgroup.com/shkoly/euroace/ | 
 2026-12-18 | https://kalmykovgroup.com/kalkulyator/svet/ua | 
 2026-12-18 | https://kalmykovgroup.com/kondicionery/ua | 
@@ -106,9 +106,9 @@
 2026-12-18 | https://kalmykovgroup.com/oae/ua | 
 2026-12-18 | https://kalmykovgroup.com/perevod-deneg/ua | 
 2026-12-18 | https://kalmykovgroup.com/pokupki/ua | 
-2026-12-18 | https://kalmykovgroup.com/rastamozhka/ua | 
+2026-12-18 | https://kalmykovgroup.com/rastamozhka/ua | 24.12 запрошено
 2026-12-18 | https://kalmykovgroup.com/shkoly/aip/ua | 
-2026-12-18 | https://kalmykovgroup.com/shkoly/espanole/ua | 
+2026-12-18 | https://kalmykovgroup.com/shkoly/espanole/ua | 24.12 запрошено
 2026-12-18 | https://kalmykovgroup.com/shkoly/euroace/ua | 
 2026-12-18 | https://kalmykovgroup.com/upravlenie/ua | 24.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/gaidy/shtrafy-v-ispanii | 22.12
@@ -120,7 +120,7 @@
 2026-12-18 | https://kalmykovgroup.com/polezno/sezd-so-semnoy-kvartiry-ranshe-sroka | 
 2026-12-18 | https://kalmykovgroup.com/polezno/skolko-deneg-nuzhno-chtoby-zaehat-v-kvartiru-valensiya | 
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/chto-derzhat-doma-na-sluchay-otklyucheniya-sveta | 
-2026-12-18 | https://kalmykovgroup.com/polezno/ua/kak-proverit-hozyaina-kvartiry-v-ispanii | 
+2026-12-18 | https://kalmykovgroup.com/polezno/ua/kak-proverit-hozyaina-kvartiry-v-ispanii | 24.12 запрошено
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/nalog-pri-pokupke-kvartiry-valensiya | 
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/podarki-na-den-koroley-6-yanvarya-v-ispanii | 
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/sezd-so-semnoy-kvartiry-ranshe-sroka | 
@@ -170,3 +170,16 @@
 2026-12-23 | https://kalmykovgroup.com/polezno/ua/chto-vzyat-v-ispaniyu-spisok-veshchey | 
 2026-12-23 | https://kalmykovgroup.com/en/guides/spain-packing-list | 24.12 уже в индексе
 2026-12-23 | https://kalmykovgroup.com/es/guias/que-llevar-en-la-maleta-viaje-a-espana | 
+2026-12-24 | https://kalmykovgroup.com/rastamozhka/ | 24.12 запрошено
+2026-12-24 | https://kalmykovgroup.com/zhile/ | 24.12 запрошено
+2026-12-24 | https://kalmykovgroup.com/gaidy/lovushki-arendy-v-ispanii-ua | 24.12 запрошено
+2026-12-24 | https://kalmykovgroup.com/es/guias/regalos-de-reyes-ideas-por-presupuesto | 24.12 запрошено
+2026-12-24 | https://kalmykovgroup.com/es/guias/empadronamiento-como-hacerlo-documentos | 24.12 запрошено
+2026-12-24 | https://kalmykovgroup.com/zhile/ua | 24.12 запрошено
+2026-12-24 | https://kalmykovgroup.com/kondicionery/ | 
+2026-12-24 | https://kalmykovgroup.com/mebel/ | 
+2026-12-24 | https://kalmykovgroup.com/perevod-deneg/ | 
+2026-12-24 | https://kalmykovgroup.com/polezno/kursy-ispanskogo-v-valensii-kak-vybrat-shkolu | 
+2026-12-24 | https://kalmykovgroup.com/es/guias/cursos-de-espanol-en-valencia-como-elegir-escuela | 
+2026-12-24 | https://kalmykovgroup.com/en/guides/spanish-courses-valencia-how-to-choose-a-school | 
+2026-12-24 | https://kalmykovgroup.com/polezno/ua/kursy-ispanskogo-v-valensii-kak-vybrat-shkolu | 

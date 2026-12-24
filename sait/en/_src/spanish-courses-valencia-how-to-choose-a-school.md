@@ -1,11 +1,13 @@
-title: Spanish courses in Valencia 2026–2027: how to choose a language school and where to start
-description: The types of Spanish courses in Valencia, how a private school compares with the state-run EOI, how to check Instituto Cervantes accreditation, which course you need for a student visa and what works if you already live and work here
+title: Spanish courses in Valencia 2027: schools, prices and how to choose
+description: What Spanish courses in Valencia cost: private schools from €133 a week, the University of Valencia, the state-run EOI and free classes. How to choose a school
 date: 2026-12-13
+updated: 2026-12-24
 tema: Study
-cta: flights, esim
+cta: schools, flights, esim
 kind: guide
 alt_ru: kursy-ispanskogo-v-valensii-kak-vybrat-shkolu
 alt_es: cursos-de-espanol-en-valencia-como-elegir-escuela
+sources: Centre d'Idiomes, University of Valencia, courses and prices | https://cursoscdi.uv.es/area/33; LanguageCourse, prices of Valencia schools | https://www.languagecourse.net/escuelas-cursos-valencia/curso-general
 ---
 If you have moved to Valencia or are planning to, Spanish becomes a practical question almost straight away. Without it, the health centre, your landlord, the bank and any job all get harder. The city has plenty of schools at very different prices, so this guide covers the types of course, how to tell a good school from a weak one and which option fits your situation.
 
@@ -27,6 +29,30 @@ A good school gives you a placement test before you enrol and puts you in a grou
 
 Ask how many people are in a group, what time classes run and whether you can move to another group if the level turns out wrong. The answers tell you more about a school than its adverts.
 
+## Spanish language schools in Valencia: what each option costs
+
+| Option | Timetable | Price |
+|---|---|---|
+| Private school, intensive | 20 lessons a week | €133–295 a week |
+| University of Valencia, intensive A1 | Monday to Friday, 9:00–13:30 | €700 for the course |
+| University of Valencia, intensive A2 | Monday to Friday, 9:00–13:30 | €840 for the course |
+| University of Valencia, intensive B1, B2 or C1 | Monday to Friday, 9:00–13:30 | €1,540 for the course |
+| University of Valencia, B2 evening course | two days a week, 19:00–21:00 | €408 a semester |
+| Nine-month course for a student visa | 20 hours a week | €5,000–5,300 |
+| Cáritas and other charities | depends on the charity | free |
+
+The weekly prices come from 15 schools in the city listed on the comparison site LanguageCourse, checked on 24 December 2026. Many are shown as special offers, so the regular rate can be higher. On that list the intensive course costs €249 a week at AIP and €295 at Españolé.
+
+When you compare two schools, divide the price by the real teaching time. In some of them a lesson lasts 45 or 50 minutes, and over 20 lessons a week that adds up. Ask if the enrolment fee and the book are extra.
+
+For a full-year budget with a room and food, see our guide to the [cost of studying Spanish in Valencia for 9 months](/en/guides/cost-of-studying-spanish-in-valencia-9-months).
+
+## Learn Spanish in Valencia in 2027: when you can start
+
+Private schools take new students almost every Monday. Complete beginners should ask for the date of the next beginner group.
+
+The University of Valencia follows a calendar. Its website lists the next intensive courses under 7 January for B1 and B2, 25 January for A1 and 1 March for A2. The B2 evening groups are listed for 28 January and 1 February. Check for a free place on the [Centre d'Idiomes page](https://cursoscdi.uv.es/area/33), because groups fill up.
+
 ## The state school, EOI
 
 In the Valencian Community, Spanish for foreigners is taught at the official language schools, known as EOI. Courses there cost noticeably less than at a private school, but places are limited and enrolment follows a fixed calendar. The main intake runs in June and July, with a second period in September. Some schools fill their remaining places until 31 January 2027, so if you are in Valencia right now it is worth asking at your nearest EOI. Foreign students need a copy of their NIE to enrol.
@@ -45,11 +71,14 @@ If you cannot decide which school fits you, send a request on our [language scho
 
 ## FAQ
 
-**How long does it take to start speaking?**
+### How much does a Spanish course in Valencia cost?
+An intensive course of 20 lessons a week at a private school costs €133 to €295 a week. A full intensive A1 level at the University of Valencia is €700, and classes run by charities are free.
+
+### How long does it take to start speaking?
 It depends on how many hours a week you study and whether you speak Spanish outside class. On an intensive course people reach everyday basics within a few months, while evening courses take longer.
 
-**Can I study and work at the same time?**
+### Can I study and work at the same time?
 Yes, if you choose evening groups or private lessons. On a student visa, work hours are limited, and our student visa guide explains how.
 
-**Do I need an accredited school if I only want to learn the language?**
+### Do I need an accredited school if I only want to learn the language?
 For a visa it is required. Even without a visa, accreditation is a good sign, because the school's programme and teachers have been checked
