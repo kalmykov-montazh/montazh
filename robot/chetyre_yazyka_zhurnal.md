@@ -14,3 +14,4 @@
 - 21.12 03:34 | bazovyy-schet-v-banke-ispanii-3-evro — добавлены EN, ES | EN basic-bank-account-spain | ES cuenta-de-pago-basica-espana | осталось статей 13
 - 22.12 03:10 | ВСЁ НА 4 ЯЗЫКАХ — делать нечего
 - 23.12 03:12 | ВСЁ НА 4 ЯЗЫКАХ — делать нечего
+- 24.12 03:09 | ВСЁ НА 4 ЯЗЫКАХ — делать нечего
