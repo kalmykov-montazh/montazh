@@ -1,463 +1,147 @@
 {
- "obnovleno": "2026-12-23T21:46Z",
+ "obnovleno": "2026-12-24T07:13Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 14 свежих",
-  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "RTVE: 0 подходящих из 0 свежих",
-  "El País: 0 подходящих из 6 свежих",
-  "El Mundo: 2 подходящих из 5 свежих",
-  "20minutos: 1 подходящих из 14 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "EFE: 0 подходящих из 9 свежих",
+  "RTVE: 1 подходящих из 39 свежих",
+  "El País: 0 подходящих из 5 свежих",
+  "El Mundo: 0 подходящих из 1 свежих",
+  "20minutos: 8 подходящих из 43 свежих",
+  "Europa Press: 0 подходящих из 0 свежих",
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
-   "izdaniy": 4,
-   "izdaniya": [
-    "20minutos",
-    "El Mundo",
-    "El País",
-    "Expansión"
-   ],
-   "pervoe": "2026-12-23T15:47Z",
-   "poslednee": "2026-12-23T18:16Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html",
-    "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html",
-    "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html",
-    "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html",
-    "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Álvarez de Toledo destituye de manera fulminante al letrado mayor del Congreso",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html",
-     "vremya": "2026-12-23T15:47Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La nueva mayoría de PP y Vox destituye al letrado de confianza de Armengol y propone reducir el dinero a los partidos en el Congreso",
-     "ssylka": "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html",
-     "vremya": "2026-12-23T15:55Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La mayoría de PP y Vox destituye al letrado de confianza de Armengol y propone reducir el dinero a los grupos del Congreso",
-     "ssylka": "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html",
-     "vremya": "2026-12-23T15:55Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | La Mesa del Congreso cesa al letrado mayor y PP y Vox proponen reducir a la mitad la asignación por grupo parlamentario",
-     "ssylka": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-23T16:00Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "Álvarez de Toledo arranca sus reformas \"vigorosas\" en el Congreso y plantea reducir a la mitad la asignación económica a los grupos",
-     "ssylka": "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html",
-     "vremya": "2026-12-23T16:11Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
-     "ssylka": "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html",
-     "vremya": "2026-12-23T18:16Z"
-    }
-   ]
-  },
-  {
-   "tema": "Felipe VI cita a los partidos el 28 y 29 de diciembre para sondear los apoyos a Feijóo para su investidura",
-   "izdaniy": 3,
-   "izdaniya": [
-    "20minutos",
-    "El Mundo",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-23T19:07Z",
-   "poslednee": "2026-12-23T19:21Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html",
-    "https://www.20minutos.es/nacional/rey-abrira-proximo-lunes-ronda-consultas-para-investidura-recibira-feijoo-martes-29-diciembre_7077383_0.html",
-    "https://www.20minutos.es/nacional/rey-abrira-proximo-lunes-ronda-consultas-para-investidura-recibira-feijoo-martes-29-diciembre_7077383_0.html",
-    "https://www.20minutos.es/nacional/rey-abrira-proximo-lunes-ronda-consultas-para-investidura-recibira-feijoo-martes-29-diciembre_7077383_0.html",
-    "https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Felipe VI convoca su undécima ronda de consultas el 28 y 29 de diciembre para la investidura de Feijóo: iguala en 12 años la marca de Juan Carlos I en 38",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html",
-     "vremya": "2026-12-23T19:07Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Rey abrirá el próximo lunes la ronda de consultas para la investidura",
-     "ssylka": "https://www.20minutos.es/nacional/rey-abrira-proximo-lunes-ronda-consultas-para-investidura-recibira-feijoo-martes-29-diciembre_7077383_0.html",
-     "vremya": "2026-12-23T19:16Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Rey abrirá el próximo lunes la ronda de consultas para la investidura y recibirá a Feijóo el martes 29 de diciembre",
-     "ssylka": "https://www.20minutos.es/nacional/rey-abrira-proximo-lunes-ronda-consultas-para-investidura-recibira-feijoo-martes-29-diciembre_7077383_0.html",
-     "vremya": "2026-12-23T19:16Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Rey abrirá el lunes la ronda de consultas para la investidura con la ausencia de ERC, Bildu, Junts, BNG y Adelante Andalucía",
-     "ssylka": "https://www.20minutos.es/nacional/rey-abrira-proximo-lunes-ronda-consultas-para-investidura-recibira-feijoo-martes-29-diciembre_7077383_0.html",
-     "vremya": "2026-12-23T19:16Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Felipe VI cita a los partidos el 28 y 29 de diciembre para sondear los apoyos a Feijóo para su investidura",
-     "ssylka": "https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html",
-     "vremya": "2026-12-23T19:21Z"
-    }
-   ]
-  },
-  {
-   "tema": "Entra en vigor la primera tregua navideña tras muerte de 17 ucranianos en bombardeos rusos - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-23T20:36Z",
-   "poslednee": "2026-12-23T21:34Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMk5iV3pUT2VYZ1hZRUR5WENIQUNicW5ZZjFNUS1tUmpUSHRGMmZMVDMwdUxfWWo5cE16dVNMek9iQ29PV1FSLTlTbVhINmpVQnV6d2s5UUtHV0JVRTY3elRCQjJMYjM0T1Q3a3BmNTFRd3I3S3loRVZMX3ByZWlCcmgzeTdVTldkbjhVQUdSQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pU3dQdDJWZ2tMWUVtRy1UZm1yS0xHSlBwZ3dPdUNSSTFTemhfYzZ1c1hadGhOMVF5WWdlQ29LV2ozVjlrU29GWlNIZXdpdHZTTVE5MHNrRHJmVGpfVlMwSG8xQlZxSnZtVy1XR2lIRGE2ck4zMFRkcjhiQQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "SpaceX dice que detectó un amplio uso «no autorizado» de Starlink por drones ucranianos - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMk5iV3pUT2VYZ1hZRUR5WENIQUNicW5ZZjFNUS1tUmpUSHRGMmZMVDMwdUxfWWo5cE16dVNMek9iQ29PV1FSLTlTbVhINmpVQnV6d2s5UUtHV0JVRTY3elRCQjJMYjM0T1Q3a3BmNTFRd3I3S3loRVZMX3ByZWlCcmgzeTdVTldkbjhVQUdSQQ?oc=5",
-     "vremya": "2026-12-23T20:36Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Entra en vigor la primera tregua navideña tras muerte de 17 ucranianos en bombardeos rusos - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pU3dQdDJWZ2tMWUVtRy1UZm1yS0xHSlBwZ3dPdUNSSTFTemhfYzZ1c1hadGhOMVF5WWdlQ29LV2ozVjlrU29GWlNIZXdpdHZTTVE5MHNrRHJmVGpfVlMwSG8xQlZxSnZtVy1XR2lIRGE2ck4zMFRkcjhiQQ?oc=5",
-     "vremya": "2026-12-23T21:34Z"
-    }
-   ]
-  },
-  {
-   "tema": "Sonsoles Ónega y Pilar Vidal niegan su supuesta enemistad: \"No entienden que a veces discutamos\"",
+   "tema": "Las medidas para ahorrar más de 3.000 € y combatir el frío invernal en tu vivienda",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
    ],
-   "pervoe": "2026-12-23T20:19Z",
-   "poslednee": "2026-12-23T20:19Z",
+   "pervoe": "2026-12-24T06:28Z",
+   "poslednee": "2026-12-24T06:28Z",
    "ssylki": [
-    "https://www.20minutos.es/television/sonsoles-onega-pilar-vidal-niegan-sobre-su-supuesta-enemistad-no-entienden-que-veces-discutamos_7077356_0.html"
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-medidas-para-ahorrar-mas-3-000-euros-anuales-combatir-frio-invernal-tu-vivienda_7071017_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
-     "zagolovok": "Sonsoles Ónega y Pilar Vidal niegan su supuesta enemistad: \"No entienden que a veces discutamos\"",
-     "ssylka": "https://www.20minutos.es/television/sonsoles-onega-pilar-vidal-niegan-sobre-su-supuesta-enemistad-no-entienden-que-veces-discutamos_7077356_0.html",
-     "vremya": "2026-12-23T20:19Z"
+     "zagolovok": "Las medidas para ahorrar más de 3.000 € y combatir el frío invernal en tu vivienda",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-medidas-para-ahorrar-mas-3-000-euros-anuales-combatir-frio-invernal-tu-vivienda_7071017_0.html",
+     "vremya": "2026-12-24T06:28Z"
     }
    ]
   },
   {
-   "tema": "Los sindicatos rechazan que la Mesa Sectorial aborde la huelga de profesores en Madrid y avisan de bloqueo",
+   "tema": "\"Bajo la atenta mirada de Isabel y Fernando\": a qué se refería Alberto Asarta en su discurso al citar a los Reyes Católicos en el Congreso",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
    ],
-   "pervoe": "2026-12-23T19:42Z",
-   "poslednee": "2026-12-23T19:42Z",
+   "pervoe": "2026-12-24T06:24Z",
+   "poslednee": "2026-12-24T06:24Z",
    "ssylki": [
-    "https://www.20minutos.es/madrid/los-sindicatos-rechazan-que-mesa-sectorial-aborde-huelga-profesores-avisan-bloqueo-si-zarzalejo-no-negocia-con-comite_7077312_0.html"
+    "https://www.20minutos.es/nacional/bajo-atenta-mirada-isabel-fernando-que-se-referia-alberto-asarta-su-discurso-citar-los-reyes-catolicos-congreso_7077322_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
-     "zagolovok": "Los sindicatos rechazan que la Mesa Sectorial aborde la huelga de profesores en Madrid y avisan de bloqueo",
-     "ssylka": "https://www.20minutos.es/madrid/los-sindicatos-rechazan-que-mesa-sectorial-aborde-huelga-profesores-avisan-bloqueo-si-zarzalejo-no-negocia-con-comite_7077312_0.html",
-     "vremya": "2026-12-23T19:42Z"
+     "zagolovok": "\"Bajo la atenta mirada de Isabel y Fernando\": a qué se refería Alberto Asarta en su discurso al citar a los Reyes Católicos en el Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/bajo-atenta-mirada-isabel-fernando-que-se-referia-alberto-asarta-su-discurso-citar-los-reyes-catolicos-congreso_7077322_0.html",
+     "vremya": "2026-12-24T06:24Z"
     }
    ]
   },
   {
-   "tema": "Al menos doce muertos en ataques nocturnos rusos contra las ciudades ucranianas de Zaporiyia y Kiev - EFE - Agencia de noticias",
+   "tema": "Escándalo en el Congreso: el español es la lengua común de España",
    "izdaniy": 1,
    "izdaniya": [
-    "EFE"
+    "20minutos"
    ],
-   "pervoe": "2026-12-23T19:37Z",
-   "poslednee": "2026-12-23T19:37Z",
+   "pervoe": "2026-12-24T06:23Z",
+   "poslednee": "2026-12-24T06:23Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5"
+    "https://www.20minutos.es/nacional/escandalo-congreso-espanol-es-lengua-comun-espana_7077266_0.html",
+    "https://www.20minutos.es/nacional/escandalo-congreso-espanol-es-lengua-comun-espana_7077266_0.html"
    ],
    "zametki": [
     {
-     "izd": "EFE",
-     "zagolovok": "Al menos doce muertos en ataques nocturnos rusos contra las ciudades ucranianas de Zaporiyia y Kiev - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHVUM3pqRVZxVTh5Rjl3dFNaTjNleUdjdWV5ZWUtMVlxUTVQQlFDblRxOTUzNXhjdWt5RkRFMnptWHY0UlI0azhNMEVKSmM3WkNmYk5SZm5aajBEYlFyX0RxNVNPNDl4dTJNYUZmVUpvenp5MjJMN0pMcFBWS0sybzg3bVJWdmM2cXc?oc=5",
-     "vremya": "2026-12-23T19:37Z"
-    }
-   ]
-  },
-  {
-   "tema": "El rey Felipe VI recibirá a los grupos el 28 y el 29 para proponer al candidato a presidente del Gobierno - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-23T19:07Z",
-   "poslednee": "2026-12-23T19:36Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOazFvZHlpMHlLbWxtT1haVGJVemMtUE1QNE5GOFR0d2Nod2lYYVNld1B1MDBVYXFGWWFyeVVEZi12S2hjWWlNRWxHazhmbi1UZTNsRlhvS1BmdFdfbXBUZTRfd1RWTjg2cXdtWUpheU16MlEtRk9SYmlENEEwbENzZ1ZsV0J3NVU?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOamtudkE2T1hYcllfUXVtYkhIX1g4TGROVDZyRFlkSlhuQkppSmt0VVAxZU5wclVhMXdBVndSdEVvUWh5WFRrYXFFeDl3RkNkZFg3cl9GemZDVURJMXlGQkRjUk51bE5hWnc2TmV5bzNhLUtSeE9ac0R2VzdtLWc5RkhNZjhwdVFGWkNFZzFXOFBtbDdVd0Z0TmFrdWtYQzg5?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El economista independiente Dejan Soskic recibe el encargo de formar Gobierno en Serbia - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOazFvZHlpMHlLbWxtT1haVGJVemMtUE1QNE5GOFR0d2Nod2lYYVNld1B1MDBVYXFGWWFyeVVEZi12S2hjWWlNRWxHazhmbi1UZTNsRlhvS1BmdFdfbXBUZTRfd1RWTjg2cXdtWUpheU16MlEtRk9SYmlENEEwbENzZ1ZsV0J3NVU?oc=5",
-     "vremya": "2026-12-23T19:07Z"
+     "izd": "20minutos",
+     "zagolovok": "Escándalo en el Congreso: el español es la lengua común",
+     "ssylka": "https://www.20minutos.es/nacional/escandalo-congreso-espanol-es-lengua-comun-espana_7077266_0.html",
+     "vremya": "2026-12-24T06:23Z"
     },
     {
-     "izd": "EFE",
-     "zagolovok": "El rey Felipe VI recibirá a los grupos el 28 y el 29 para proponer al candidato a presidente del Gobierno - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOamtudkE2T1hYcllfUXVtYkhIX1g4TGROVDZyRFlkSlhuQkppSmt0VVAxZU5wclVhMXdBVndSdEVvUWh5WFRrYXFFeDl3RkNkZFg3cl9GemZDVURJMXlGQkRjUk51bE5hWnc2TmV5bzNhLUtSeE9ac0R2VzdtLWc5RkhNZjhwdVFGWkNFZzFXOFBtbDdVd0Z0TmFrdWtYQzg5?oc=5",
-     "vremya": "2026-12-23T19:36Z"
+     "izd": "20minutos",
+     "zagolovok": "Escándalo en el Congreso: el español es la lengua común de España",
+     "ssylka": "https://www.20minutos.es/nacional/escandalo-congreso-espanol-es-lengua-comun-espana_7077266_0.html",
+     "vremya": "2026-12-24T06:23Z"
     }
    ]
   },
   {
-   "tema": "Cine infantil: Orm en el Reino de las Nieves - RTVE.es",
+   "tema": "El PP admite que no sabe si Vox entrará en el Gobierno tras tantearle varias veces sin éxito y aleja el pacto hasta después de Reyes",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-24T06:19Z",
+   "poslednee": "2026-12-24T06:19Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/pp-admite-que-no-sabe-si-vox-entrara-gobierno-tras-tantearle-varias-veces-sin-exito-aleja-pacto-hasta-despues-reyes_7077314_0.html",
+    "https://www.20minutos.es/nacional/pp-admite-que-no-sabe-si-vox-entrara-gobierno-tras-tantearle-varias-veces-sin-exito-aleja-pacto-hasta-despues-reyes_7077314_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El PP admite que no sabe si Vox entrará en el Gobierno tras tantearle sin éxito y aleja el pacto hasta después de Reyes",
+     "ssylka": "https://www.20minutos.es/nacional/pp-admite-que-no-sabe-si-vox-entrara-gobierno-tras-tantearle-varias-veces-sin-exito-aleja-pacto-hasta-despues-reyes_7077314_0.html",
+     "vremya": "2026-12-24T06:19Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El PP admite que no sabe si Vox entrará en el Gobierno tras tantearle varias veces sin éxito y aleja el pacto hasta después de Reyes",
+     "ssylka": "https://www.20minutos.es/nacional/pp-admite-que-no-sabe-si-vox-entrara-gobierno-tras-tantearle-varias-veces-sin-exito-aleja-pacto-hasta-despues-reyes_7077314_0.html",
+     "vremya": "2026-12-24T06:19Z"
+    }
+   ]
+  },
+  {
+   "tema": "El papel de Felipe VI en la formación de un nuevo Gobierno: de la ronda de consultas a la investidura - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-23T19:08Z",
-   "poslednee": "2026-12-23T19:08Z",
+   "pervoe": "2026-12-24T05:58Z",
+   "poslednee": "2026-12-24T05:58Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ERGRZbjF5Z3lodnZiQW9ZUGlIel8wQ3NEbURYNUFFUjk0Z2FMeE9pdkMxamFiZE95ZXB6RmJhMzVoX2U4Y2c2ZXJVN2dnMlZadUhaYXRWcXFRd0JmeUhrWkRNSHhuY0ZOUkdCVEZfWFdNZjVhZVFPMm05RjhTZw?oc=5"
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxORkpkakc1RF81NUFGNms5U0lrblhVUVA4UURBNkt6X3ZWMDg0Q0Z3NUFPZUdZdnFGbjlhN0FKd2k0b1BMVDFRUlJsOTVLU0hVU2tZUXM5NmZqdXBwdU0zc21VdF9DYTdOQURMMlQtSzRzWkI4Q1JEMUZNbG1EVlhIcHdvNmpVUWNIRGlTUWNTQmo1Wi00SjZhT3RWRU50YUpDMTUzOG93?oc=5"
    ],
    "zametki": [
     {
      "izd": "RTVE",
-     "zagolovok": "Cine infantil: Orm en el Reino de las Nieves - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ERGRZbjF5Z3lodnZiQW9ZUGlIel8wQ3NEbURYNUFFUjk0Z2FMeE9pdkMxamFiZE95ZXB6RmJhMzVoX2U4Y2c2ZXJVN2dnMlZadUhaYXRWcXFRd0JmeUhrWkRNSHhuY0ZOUkdCVEZfWFdNZjVhZVFPMm05RjhTZw?oc=5",
-     "vremya": "2026-12-23T19:08Z"
+     "zagolovok": "El papel de Felipe VI en la formación de un nuevo Gobierno: de la ronda de consultas a la investidura - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORkpkakc1RF81NUFGNms5U0lrblhVUVA4UURBNkt6X3ZWMDg0Q0Z3NUFPZUdZdnFGbjlhN0FKd2k0b1BMVDFRUlJsOTVLU0hVU2tZUXM5NmZqdXBwdU0zc21VdF9DYTdOQURMMlQtSzRzWkI4Q1JEMUZNbG1EVlhIcHdvNmpVUWNIRGlTUWNTQmo1Wi00SjZhT3RWRU50YUpDMTUzOG93?oc=5",
+     "vremya": "2026-12-24T05:58Z"
     }
    ]
   },
   {
-   "tema": "Comprobar Bonoloto: resultados de hoy, miércoles 23 de diciembre de 2026",
+   "tema": "Endesa alerta de un ciberataque que deja al descubierto datos de clientes",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
    ],
-   "pervoe": "2026-12-23T19:00Z",
-   "poslednee": "2026-12-23T19:00Z",
+   "pervoe": "2026-12-24T05:56Z",
+   "poslednee": "2026-12-24T05:56Z",
    "ssylki": [
-    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-miercoles-23-diciembre-2026_7077377_0.html"
+    "https://www.20minutos.es/tecnologia/ciberseguridad/endesa-alerta-ciberataque-deja-descubierto-nombres-telefonos-dni-clientes_7077420_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
-     "zagolovok": "Comprobar Bonoloto: resultados de hoy, miércoles 23 de diciembre de 2026",
-     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-miercoles-23-diciembre-2026_7077377_0.html",
-     "vremya": "2026-12-23T19:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Rioja adelanta los plazos de las ayudas a la reconversión cualitativa de viñedo - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-23T18:27Z",
-   "poslednee": "2026-12-23T18:27Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSndZOWNIRjkwNHU0WFpOX1BBbGZEMXp5eENoTk8yTWNXT0NkeTBUck15dk41NEU3NTVQZXB1dTdKeHhvWkFiQmp2M1llZ01PMk44Z01LNUw4YVhOZjNaSVlKTE1aNlYweGNITW84cy1RS1lwa2NMMUZMZzRaa1ZGRzlhYk1wY3pGTFVtTmtpRVhZdHltN0d2bktzcWRCU2dFcEYyR0kyNGVTRDlFUTNaVk5SSjB6STAtSnU0?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La Rioja adelanta los plazos de las ayudas a la reconversión cualitativa de viñedo - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSndZOWNIRjkwNHU0WFpOX1BBbGZEMXp5eENoTk8yTWNXT0NkeTBUck15dk41NEU3NTVQZXB1dTdKeHhvWkFiQmp2M1llZ01PMk44Z01LNUw4YVhOZjNaSVlKTE1aNlYweGNITW84cy1RS1lwa2NMMUZMZzRaa1ZGRzlhYk1wY3pGTFVtTmtpRVhZdHltN0d2bktzcWRCU2dFcEYyR0kyNGVTRDlFUTNaVk5SSjB6STAtSnU0?oc=5",
-     "vremya": "2026-12-23T18:27Z"
-    }
-   ]
-  },
-  {
-   "tema": "Chivite afronta 2027 con buenas perspectivas y sitúa la vivienda como principal prioridad - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-23T17:37Z",
-   "poslednee": "2026-12-23T17:37Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa0hrZXlUYVZVSVZSaHVoUUExSnpHNVp1ZzI0SUpyQXZPVXhrNHVvQk1heGd5MS1SbVVWeEJ0SFBWREdmeUxJZXl3aS1EdHRMVWxObXVSWTV2WWlEeGtFNWl0M2laa0s5UExSZXNJUDFLbVMyakVNa0VoVFdwY19tbUNaeDFHTHJIUFdzZHhVRUhYUjdRb2h0Ynl0ZHppOW1zbmhQVmIxdFF5d3k0LWpUZlRhaTMtWGJGZ3VTWWpCZ2g4eUk?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Chivite afronta 2027 con buenas perspectivas y sitúa la vivienda como principal prioridad - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa0hrZXlUYVZVSVZSaHVoUUExSnpHNVp1ZzI0SUpyQXZPVXhrNHVvQk1heGd5MS1SbVVWeEJ0SFBWREdmeUxJZXl3aS1EdHRMVWxObXVSWTV2WWlEeGtFNWl0M2laa0s5UExSZXNJUDFLbVMyakVNa0VoVFdwY19tbUNaeDFHTHJIUFdzZHhVRUhYUjdRb2h0Ynl0ZHppOW1zbmhQVmIxdFF5d3k0LWpUZlRhaTMtWGJGZ3VTWWpCZ2g4eUk?oc=5",
-     "vremya": "2026-12-23T17:37Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Rey, ante su primer mensaje de Navidad con un Gobierno en funciones y otro distinto en camino",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-23T17:23Z",
-   "poslednee": "2026-12-23T17:23Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-rey-primer-mensaje-navidad-gobierno-funciones-otro-distinto-camino-20261223182308.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Rey, ante su primer mensaje de Navidad con un Gobierno en funciones y otro distinto en camino",
-     "ssylka": "https://www.europapress.es/nacional/noticia-rey-primer-mensaje-navidad-gobierno-funciones-otro-distinto-camino-20261223182308.html",
-     "vremya": "2026-12-23T17:23Z"
-    }
-   ]
-  },
-  {
-   "tema": "Puente ataca a Álvarez de Toledo tras su estreno al frente del Congreso: \"La prioridad nacional comienza con una argentina\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-23T17:10Z",
-   "poslednee": "2026-12-23T17:10Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/puente-ataca-alvarez-toledo-tras-su-estreno-frente-congreso-prioridad-nacional-comienza-con-una-argentina_7077321_0.html",
-    "https://www.20minutos.es/nacional/puente-ataca-alvarez-toledo-tras-su-estreno-frente-congreso-prioridad-nacional-comienza-con-una-argentina_7077321_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Puente ataca a la nueva presidenta del Congreso: \"La prioridad nacional comienza con una argentina\"",
-     "ssylka": "https://www.20minutos.es/nacional/puente-ataca-alvarez-toledo-tras-su-estreno-frente-congreso-prioridad-nacional-comienza-con-una-argentina_7077321_0.html",
-     "vremya": "2026-12-23T17:10Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Puente ataca a Álvarez de Toledo tras su estreno al frente del Congreso: \"La prioridad nacional comienza con una argentina\"",
-     "ssylka": "https://www.20minutos.es/nacional/puente-ataca-alvarez-toledo-tras-su-estreno-frente-congreso-prioridad-nacional-comienza-con-una-argentina_7077321_0.html",
-     "vremya": "2026-12-23T17:10Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PSOE y las izquierdas cargan contra la prohibición de las lenguas cooficiales en el Congreso: “Mal vamos”",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-23T16:56Z",
-   "poslednee": "2026-12-23T16:56Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-23/el-psoe-y-las-izquierdas-cargan-contra-la-prohibicion-de-las-lenguas-cooficiales-en-el-congreso-mal-vamos.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El PSOE y las izquierdas cargan contra la prohibición de las lenguas cooficiales en el Congreso: “Mal vamos”",
-     "ssylka": "https://elpais.com/espana/2026-12-23/el-psoe-y-las-izquierdas-cargan-contra-la-prohibicion-de-las-lenguas-cooficiales-en-el-congreso-mal-vamos.html",
-     "vremya": "2026-12-23T16:56Z"
-    }
-   ]
-  },
-  {
-   "tema": "Abascal aleja la idea de que su partido entre en el Gobierno sin él si hay coalición: \"Donde esté Vox, estaré yo\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-23T16:39Z",
-   "poslednee": "2026-12-23T16:39Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/23/6b2b9c0be85ece8b1a8b456e.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Abascal aleja la idea de que su partido entre en el Gobierno sin él si hay coalición: \"Donde esté Vox, estaré yo\"",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b9c0be85ece8b1a8b456e.html",
-     "vremya": "2026-12-23T16:39Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno de Bolivia coordina el rescate de 34 mineros atrapados a 60 metros bajo tierra por una riada",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-23T16:38Z",
-   "poslednee": "2026-12-23T16:38Z",
-   "ssylki": [
-    "https://elpais.com/america/2026-12-23/el-gobierno-de-bolivia-coordina-el-rescate-de-34-mineros-atrapados-a-60-metros-bajo-tierra-por-una-riada.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Gobierno de Bolivia coordina el rescate de 34 mineros atrapados a 60 metros bajo tierra por una riada",
-     "ssylka": "https://elpais.com/america/2026-12-23/el-gobierno-de-bolivia-coordina-el-rescate-de-34-mineros-atrapados-a-60-metros-bajo-tierra-por-una-riada.html",
-     "vremya": "2026-12-23T16:38Z"
-    }
-   ]
-  },
-  {
-   "tema": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-23T16:27Z",
-   "poslednee": "2026-12-23T16:27Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
-     "vremya": "2026-12-23T16:27Z"
-    }
-   ]
-  },
-  {
-   "tema": "Hacienda recauda hasta noviembre más que en todo 2025 pese a la rebaja fiscal a la energía",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-23T15:49Z",
-   "poslednee": "2026-12-23T15:49Z",
-   "ssylki": [
-    "https://elpais.com/economia/2026-12-23/hacienda-recauda-hasta-noviembre-mas-que-en-todo-2025-pese-a-la-rebaja-fiscal-a-la-energia.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Hacienda recauda hasta noviembre más que en todo 2025 pese a la rebaja fiscal a la energía",
-     "ssylka": "https://elpais.com/economia/2026-12-23/hacienda-recauda-hasta-noviembre-mas-que-en-todo-2025-pese-a-la-rebaja-fiscal-a-la-energia.html",
-     "vremya": "2026-12-23T15:49Z"
+     "zagolovok": "Endesa alerta de un ciberataque que deja al descubierto datos de clientes",
+     "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/endesa-alerta-ciberataque-deja-descubierto-nombres-telefonos-dni-clientes_7077420_0.html",
+     "vremya": "2026-12-24T05:56Z"
     }
    ]
   }
