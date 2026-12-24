@@ -171,7 +171,7 @@ def vybrat_slot(st):
 def radar(st):
     sys.path.insert(0, str(ROOT / "tools"))
     import radar_transport
-    return radar_transport.nayti(st, NOW)
+    return radar_transport.nayti({} if DRY else st, NOW.replace(hour=12) if DRY else NOW, NOW)   # проба работает и ночью
 
 
 # ---------- Claude API ----------

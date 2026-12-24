@@ -4,7 +4,7 @@
 (забастовку объявили, отменили, рейсы или поезда встали), робот пишет новость сразу, слот srochno. Claude API до этого не вызывается.
 Не чаще 2 раз в день, с 8 до 22 по Мадриду, одно событие один раз за 4 дня (память — robot/novosti_sostoyanie.json, ключи «дата srochno …»).
 Проверка без сети — tools/test_roboty.py."""
-import re, unicodedata, urllib.request, urllib.parse, datetime
+import re, sys, unicodedata, urllib.request, urllib.parse, datetime
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 
@@ -40,7 +40,7 @@ def lenty():
         u = 'https://news.google.com/rss/search?' + urllib.parse.urlencode({'q': f'{z} when:{CHASOV}h', 'hl': 'es', 'gl': 'ES', 'ceid': 'ES:es'})
         try:
             with urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (kalmykovgroup.com)'}), timeout=15) as f: x = ET.fromstring(f.read())
-        except Exception as e: print('радар транспорта:', z, type(e).__name__); continue
+        except Exception as e: print('радар транспорта:', z, type(e).__name__, file=sys.stderr); continue
         for i in x.iter('item'):
             t = i.findtext('title') or ''; izd = i.findtext('source') or t.rsplit(' - ', 1)[-1]
             try: v = parsedate_to_datetime(i.findtext('pubDate'))
@@ -60,10 +60,11 @@ def sobytiya(zametki, st, seychas):
     return sorted(r, key=lambda x: (not x[0].startswith('otmena'), -len(x[1])))
 
 
-def nayti(st, seychas):
+def nayti(st, seychas, teper=None):
     den = f'{seychas.date().isoformat()} srochno '
     if not 8 <= seychas.hour < 22 or sum(k.startswith(den) for k in st) >= V_DEN: return None
-    s = sobytiya(lenty(), st, seychas)
+    z = lenty(); s = sobytiya(z, st, teper or seychas)
+    print('радар транспорта: заметок', len(z), 'новых событий', len(s), ' // '.join(f'{k} ({len(v)})' for k, v in s[:6]), file=sys.stderr)   # не в stdout: оттуда workflow берёт имя слота
     return s[0] if s else None
 
 

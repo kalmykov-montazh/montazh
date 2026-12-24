@@ -66,7 +66,7 @@ Si tu crucero termina en Valencia y el tren o el vuelo sale más tarde:
 
 Precios de partida en la web de cada servicio, noviembre de 2026:
 
-- **Radical Storage**: desde **1,60 €** al día; en los puntos más populares **3,40 €**; taquillas junto a Nord, unos **5,90 €**. 101 puntos en Valencia
+- **Radical Storage**: desde **1,60 €** al día; en los puntos más populares **3,40 €** por un bulto pequeño, **5 €** por una maleta normal y **6 €** por una grande, más **1,99 €** de gestión por maleta al pagar (diciembre de 2026). 99 puntos en Valencia
 - **Stasher**: desde **1,49 €** al día
 - **Nannybag**: desde **3,50 €** al día por maleta, de cualquier tamaño
 - **Bounce**: desde **4,08 €** al día

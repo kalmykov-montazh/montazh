@@ -66,7 +66,7 @@ If your cruise ends in Valencia and your train or flight is later, you have two 
 
 Starting prices on each service's own website, November 2026:
 
-- **Radical Storage** — from **€1.60** per day; most popular points **€3.40**; lockers near Nord about **€5.90**. 101 locations in Valencia
+- **Radical Storage** — from **€1.60** per day; most popular points **€3.40** for a small bag, **€5** for a normal suitcase and **€6** for a large one, plus a **€1.99** service fee per bag at checkout (December 2026). 99 locations in Valencia
 - **Stasher** — from **€1.49** per day
 - **Nannybag** — from **€3.50** per day per bag, any size
 - **Bounce** — from **€4.08** per day
