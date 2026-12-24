@@ -111,3 +111,4 @@
 - 24.12 17:40 | экономика ek3: 2 пост(ов): Оливковое масло у производителей подешевело на 41% за год / В Рождество свет оптом подешевеет на 23,7% за сутки | FB5 да, выйдет 24.12 21:00 | проверка: скрипт чисто
 - 24.12 19:21 | календарь забастовок: проверен, записей 6, изменилось: barcelona-security, saerco-atc, barajas-baggage, barcelona-facilities
 - 24.12 19:21 | EN/ES: EN обновил «Spain bus strike on 23-24 December called off: new indefinite strike from 15 January 2027» / ES обновил «Huelga de autobuses del 24 de diciembre desconvocada: nuevo paro indefinido el 15 de enero» | проверка: скрипт чисто
+- 24.12 21:22 | экономика ek4: 2 пост(ов): Euribor в Сочельник поднялся до 3,369% годовых, это максимум декабря / Платные дороги с 1 января подорожают, ожидают около 4,5% за год | FB5 нет | проверка: скрипт чисто
