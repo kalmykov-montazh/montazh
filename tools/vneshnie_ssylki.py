@@ -67,6 +67,7 @@ def odna(u):
             if '/go/' in u: metki(u, put_.put, e, b)
             t = re.search(r'<title[^>]*>(.*?)</title>', b, re.S | re.I); t = html.unescape(re.sub(r'\s+', ' ', t[1])).strip() if t else ''
             l = re.search(r'<html[^>]*\blang=["\']?([a-zA-Z-]{2,7})', b); LANG[u] = l[1].lower() if l else ''
+            if '/go/' in u and re.match(r'https?://([\w-]+\.)?tpk\.ro/', e): return u, 'ОСТАЛСЯ НА tpk.ro', e, t
             if re.search(r'\b404\b|no encontrad|not found|no existe|expired|inactive', t, re.I): return u, 'СТРАНИЦЫ НЕТ', e, t
             put = lambda x: re.sub(r'https?://[^/]+/?', '', x).split('?')[0]
             if '/go/' not in u and len(put(u)) > 12 and len(put(e)) < 4: return u, 'УВЕЛИ НА ГЛАВНУЮ', e, t

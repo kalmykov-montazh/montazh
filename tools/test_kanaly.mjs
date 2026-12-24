@@ -83,6 +83,10 @@ for (const key of keys) { const e = { BOT_KV: kv({}) }; const x = await GO.onReq
 // 24.12.2026: Sputnik8 вёл на удалённую страницу Испании
 { const { strana } = await import(D + '/functions/go/tp/[[path]].js');
   { ok(/%2Fru%2Fvalencia/.test(strana('https://tp.media/r?marker=809770&u=https%3A%2F%2Fwww.sputnik8.com%2Fru%2Fspain')), 'Sputnik8 ведёт на удалённую страницу'); ok(strana('https://tp.media/r?marker=809770&u=https%3A%2F%2Fwww.airalo.com%2Fru%2Fspain').includes('spain'), 'чужая ссылка изменилась'); } }
+// 24.12.2026: ES-ссылки ведут на испанский сайт партнёра; ссылка, застрявшая на tpk.ro (Avast), на страницы не возвращается
+{ const { espanol } = await import(D + '/functions/go/tp/[[path]].js');
+  ok(espanol('https://kiwitaxi.com/?tpo=1', '4SiOYekY') === 'https://kiwitaxi.com/es?tpo=1', 'Kiwitaxi ES не на испанском'); ok(espanol('https://x.sjv.io/c?u=https%3A%2F%2Fyesim.app%2F', 'yAGmI4AL').includes('yesim.app%2Fes%2F'), 'Yesim ES не на испанском'); ok(espanol('https://kiwitaxi.com/?tpo=1', 'MxN3zjHJ') === 'https://kiwitaxi.com/?tpo=1', 'чужой язык изменился'); }
+for (const f of fs.readdirSync(S, { recursive: true })) if (/\.(html|json)$/.test(String(f)) && fs.statSync(path.join(S, String(f))).isFile() && fs.readFileSync(path.join(S, String(f)), 'utf8').includes('kiwitaxi/BZ25O3ly')) bad.push('ссылка остаётся на tpk.ro (Avast): ' + f);
 const st2 = async (src, ua) => { let k = []; const x = await GO.onRequestGet({ params: { key: 'yuristy' }, env: { BOT_KV: kv({}) }, request: new Request('https://kalmykovgroup.com/go/yuristy?src=' + src, { headers: { 'User-Agent': ua } }), waitUntil() {} }); return x.headers.get('location'); };
 ok(/ig-?s03/.test(await st2('ig-s03', 'Instagram 300')), 'сторис Instagram: метка потерялась'); ok(/fb-?s03/.test(await st2('ig-s03', '[FB_IAB/FB4A;FBAV/490.0;]')), 'сторис Facebook: метка не поменялась');
 console.log('ссылок /go/ проверено:', keys.size); console.log(bad.length ? 'НАЙДЕНО ' + bad.length + ':\n' + bad.join('\n') : 'КАНАЛЫ, РАССЫЛКИ И ССЫЛКИ В ПОРЯДКЕ'); process.exit(bad.length ? 1 : 0);

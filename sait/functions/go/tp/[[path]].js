@@ -14,7 +14,7 @@ export async function onRequestGet({ params, request }) {
   const key = new Request(`https://kalmykovgroup.com/__tpcache/${sub}/${code}/${erid}`);
   const rt = sub === 'aviasales' ? new URL(request.url).searchParams.get('r') || '' : '';
   const hit = await cache.match(key);
-  if (hit) { const loc = await hit.text(); if (loc) return go(strana(flight(loc, rt))); }
+  if (hit) { const loc = await hit.text(); if (loc) return go(espanol(strana(flight(loc, rt)), code)); }
   let loc = '', url = short;
   try {
     for (let i = 0; i < 3; i++) {
@@ -29,7 +29,7 @@ export async function onRequestGet({ params, request }) {
   if (/^https:\/\/tp\.media\//.test(loc)) {
     await cache.put(key, new Response(loc, { headers: { 'Cache-Control': 'max-age=604800' } }));
   }
-  return go(strana(flight(loc, rt)));
+  return go(espanol(strana(flight(loc, rt)), code));
 }
 
 // 20.12.2026: вместо главной Aviasales — поиск рейса (r=VLC1401ROM1). Меняем только путь в адресе назначения u, партнёрские метки не трогаем
@@ -52,6 +52,21 @@ export function strana(loc) {
     const t = direct ? u : new URL(u.searchParams.get('u') || 'x:');
     if (!/(^|\.)sputnik8\.com$/.test(t.hostname) || !/^\/ru\/spain\/?$/.test(t.pathname)) return loc;
     t.pathname = '/ru/valencia';
+    if (!direct) u.searchParams.set('u', t.toString());
+    return u.toString();
+  } catch (e) { return loc; }
+}
+
+// 24.12.2026: короткие ссылки испанских страниц открывали английский сайт, хотя у партнёра есть испанский. Меняем только путь, метки не трогаем
+const ES = { '4SiOYekY': ['kiwitaxi.com', '/es'], yAGmI4AL: ['yesim.app', '/es/'] };
+export function espanol(loc, code) {
+  if (!ES[code]) return loc;
+  try {
+    const [host, path] = ES[code], nash = h => h.replace(/^www\./, '') === host;
+    const u = new URL(loc), direct = nash(u.hostname);
+    const t = direct ? u : new URL(u.searchParams.get('u') || 'x:');
+    if (!nash(t.hostname) || t.pathname !== '/') return loc;
+    t.pathname = path;
     if (!direct) u.searchParams.set('u', t.toString());
     return u.toString();
   } catch (e) { return loc; }
