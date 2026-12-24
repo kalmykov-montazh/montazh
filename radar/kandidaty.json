@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-24T11:56Z",
+ "obnovleno": "2026-12-24T12:16Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 13 свежих",
-  "RTVE: 2 подходящих из 82 свежих",
-  "El País: 5 подходящих из 12 свежих",
-  "El Mundo: 3 подходящих из 6 свежих",
-  "20minutos: 5 подходящих из 22 свежих",
+  "EFE: 1 подходящих из 14 свежих",
+  "RTVE: 2 подходящих из 87 свежих",
+  "El País: 4 подходящих из 7 свежих",
+  "El Mundo: 3 подходящих из 7 свежих",
+  "20minutos: 5 подходящих из 18 свежих",
   "Europa Press: 2 подходящих из 5 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
@@ -136,6 +136,34 @@
    ]
   },
   {
+   "tema": "Las víctimas de la dana bajan de 234 a 233 al estimar la Audiencia de Valencia un recurso de Argüeso",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-24T10:39Z",
+   "poslednee": "2026-12-24T12:00Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYW5OM3o3NUlkRXhFQWF0TllzSjhIU2ZvYndGWjFvblBxeXJJY2NjUEd6NTJmeWNxVFBLamI0Yi0xTTNGQmxBZGFodkpNRUEtUnZick16aHpWb1ZmZk92V3hEMk9NdEItT01BZkN6T18yek83R044ZXZ0R193LVMtcjhfMHFpZGJVUlZNVU15QjlIbWgyZFVQRUI5YzAxMEFkLVE?oc=5",
+    "https://www.europapress.es/comunitat-valenciana/noticia-victimas-dana-bajan-234-233-estimar-audiencia-valencia-recurso-argueso-20261224130021.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Las víctimas de la dana bajan a 233 tras estimar un recurso la Audiencia de Valencia - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYW5OM3o3NUlkRXhFQWF0TllzSjhIU2ZvYndGWjFvblBxeXJJY2NjUEd6NTJmeWNxVFBLamI0Yi0xTTNGQmxBZGFodkpNRUEtUnZick16aHpWb1ZmZk92V3hEMk9NdEItT01BZkN6T18yek83R044ZXZ0R193LVMtcjhfMHFpZGJVUlZNVU15QjlIbWgyZFVQRUI5YzAxMEFkLVE?oc=5",
+     "vremya": "2026-12-24T10:39Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Las víctimas de la dana bajan de 234 a 233 al estimar la Audiencia de Valencia un recurso de Argüeso",
+     "ssylka": "https://www.europapress.es/comunitat-valenciana/noticia-victimas-dana-bajan-234-233-estimar-audiencia-valencia-recurso-argueso-20261224130021.html",
+     "vremya": "2026-12-24T12:00Z"
+    }
+   ]
+  },
+  {
    "tema": "Adelante Andalucía, Bildu, ERC, Junts y BNG plantan al Rey y no acudirán a las consultas para la investidura de Feijóo",
    "izdaniy": 2,
    "izdaniya": [
@@ -234,26 +262,6 @@
      "zagolovok": "El rey pronunciará su decimotercer mensaje de Navidad, con un Gobierno en funciones y otro distinto en camino - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNFVmREk2d0VYbjd6aXhUbjJfUmZYWVBpTWlscmJxU1Q1V210cXpiZlFVNTRXd194R2FqcnhZaDJpZFlFOFNzQmR3dUpkTzhpVmZVc1kxdTlrbGVyZEx6U0NqR2pXZ2VRSnJPamhmdWRaU2FZeU1rUkduWFNlbjhjTGhBUmRTdFpRR3VKbmR0aHRMZUxTZXVxaHVGMWkyVTJKRGJJc2hLV1ZYTXh0dEs2TGV3?oc=5",
      "vremya": "2026-12-24T10:47Z"
-    }
-   ]
-  },
-  {
-   "tema": "Las víctimas de la dana bajan a 233 tras estimar un recurso la Audiencia de Valencia - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-24T10:39Z",
-   "poslednee": "2026-12-24T10:39Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYW5OM3o3NUlkRXhFQWF0TllzSjhIU2ZvYndGWjFvblBxeXJJY2NjUEd6NTJmeWNxVFBLamI0Yi0xTTNGQmxBZGFodkpNRUEtUnZick16aHpWb1ZmZk92V3hEMk9NdEItT01BZkN6T18yek83R044ZXZ0R193LVMtcjhfMHFpZGJVUlZNVU15QjlIbWgyZFVQRUI5YzAxMEFkLVE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Las víctimas de la dana bajan a 233 tras estimar un recurso la Audiencia de Valencia - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYW5OM3o3NUlkRXhFQWF0TllzSjhIU2ZvYndGWjFvblBxeXJJY2NjUEd6NTJmeWNxVFBLamI0Yi0xTTNGQmxBZGFodkpNRUEtUnZick16aHpWb1ZmZk92V3hEMk9NdEItT01BZkN6T18yek83R044ZXZ0R193LVMtcjhfMHFpZGJVUlZNVU15QjlIbWgyZFVQRUI5YzAxMEFkLVE?oc=5",
-     "vremya": "2026-12-24T10:39Z"
     }
    ]
   },
@@ -488,26 +496,6 @@
      "zagolovok": "El PP admite que no sabe si Vox entrará en el Gobierno tras tantearle varias veces sin éxito y aleja el pacto hasta después de Reyes",
      "ssylka": "https://www.20minutos.es/nacional/pp-admite-que-no-sabe-si-vox-entrara-gobierno-tras-tantearle-varias-veces-sin-exito-aleja-pacto-hasta-despues-reyes_7077314_0.html",
      "vremya": "2026-12-24T06:19Z"
-    }
-   ]
-  },
-  {
-   "tema": "El papel de Felipe VI en la formación de un nuevo Gobierno: de la ronda de consultas a la investidura - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-24T05:58Z",
-   "poslednee": "2026-12-24T05:58Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxORkpkakc1RF81NUFGNms5U0lrblhVUVA4UURBNkt6X3ZWMDg0Q0Z3NUFPZUdZdnFGbjlhN0FKd2k0b1BMVDFRUlJsOTVLU0hVU2tZUXM5NmZqdXBwdU0zc21VdF9DYTdOQURMMlQtSzRzWkI4Q1JEMUZNbG1EVlhIcHdvNmpVUWNIRGlTUWNTQmo1Wi00SjZhT3RWRU50YUpDMTUzOG93?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El papel de Felipe VI en la formación de un nuevo Gobierno: de la ronda de consultas a la investidura - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORkpkakc1RF81NUFGNms5U0lrblhVUVA4UURBNkt6X3ZWMDg0Q0Z3NUFPZUdZdnFGbjlhN0FKd2k0b1BMVDFRUlJsOTVLU0hVU2tZUXM5NmZqdXBwdU0zc21VdF9DYTdOQURMMlQtSzRzWkI4Q1JEMUZNbG1EVlhIcHdvNmpVUWNIRGlTUWNTQmo1Wi00SjZhT3RWRU50YUpDMTUzOG93?oc=5",
-     "vremya": "2026-12-24T05:58Z"
     }
    ]
   }
