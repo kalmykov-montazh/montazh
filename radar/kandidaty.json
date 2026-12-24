@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-24T12:16Z",
+ "obnovleno": "2026-12-24T12:37Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 14 свежих",
-  "RTVE: 2 подходящих из 87 свежих",
-  "El País: 4 подходящих из 7 свежих",
-  "El Mundo: 3 подходящих из 7 свежих",
-  "20minutos: 5 подходящих из 18 свежих",
-  "Europa Press: 2 подходящих из 5 свежих",
+  "EFE: 1 подходящих из 9 свежих",
+  "RTVE: 2 подходящих из 51 свежих",
+  "El País: 3 подходящих из 7 свежих",
+  "El Mundo: 3 подходящих из 8 свежих",
+  "20minutos: 4 подходящих из 14 свежих",
+  "Europa Press: 2 подходящих из 6 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
@@ -188,6 +188,26 @@
      "zagolovok": "Adelante Andalucía, Bildu, ERC, Junts y BNG plantan al Rey y no acudirán a las consultas para la investidura de Feijóo",
      "ssylka": "https://www.europapress.es/nacional/noticia-adelante-andalucia-bildu-erc-junts-bng-plantan-rey-no-acudiran-consultas-investidura-feijoo-20261224124447.html",
      "vremya": "2026-12-24T11:44Z"
+    }
+   ]
+  },
+  {
+   "tema": "El PSOE cuestiona la neutralidad de la nueva letrada del Congreso y recuerda que el PP la propuso para el TC",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-24T12:21Z",
+   "poslednee": "2026-12-24T12:21Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-psoe-cuestiona-neutralidad-nueva-letrada-congreso-recuerda-pp-propuso-tc-20261224132145.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El PSOE cuestiona la neutralidad de la nueva letrada del Congreso y recuerda que el PP la propuso para el TC",
+     "ssylka": "https://www.europapress.es/nacional/noticia-psoe-cuestiona-neutralidad-nueva-letrada-congreso-recuerda-pp-propuso-tc-20261224132145.html",
+     "vremya": "2026-12-24T12:21Z"
     }
    ]
   },
@@ -402,100 +422,6 @@
      "zagolovok": "La Seguridad Social paga una ayuda a la familia para los gastos del entierro: así es el auxilio por defunción y quién puede pedirlo",
      "ssylka": "https://www.expansion.com/economia/2026/12/24/seguridad-social-paga-ayuda-familia-gastos-entierro-asi-auxilio-defuncion-pedirlo.html",
      "vremya": "2026-12-24T08:31Z"
-    }
-   ]
-  },
-  {
-   "tema": "Las medidas para ahorrar más de 3.000 € y combatir el frío invernal en tu vivienda",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-24T06:28Z",
-   "poslednee": "2026-12-24T06:28Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-medidas-para-ahorrar-mas-3-000-euros-anuales-combatir-frio-invernal-tu-vivienda_7071017_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Las medidas para ahorrar más de 3.000 € y combatir el frío invernal en tu vivienda",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-medidas-para-ahorrar-mas-3-000-euros-anuales-combatir-frio-invernal-tu-vivienda_7071017_0.html",
-     "vremya": "2026-12-24T06:28Z"
-    }
-   ]
-  },
-  {
-   "tema": "\"Bajo la atenta mirada de Isabel y Fernando\": a qué se refería Alberto Asarta en su discurso al citar a los Reyes Católicos en el Congreso",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-24T06:24Z",
-   "poslednee": "2026-12-24T06:24Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/bajo-atenta-mirada-isabel-fernando-que-se-referia-alberto-asarta-su-discurso-citar-los-reyes-catolicos-congreso_7077322_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "\"Bajo la atenta mirada de Isabel y Fernando\": a qué se refería Alberto Asarta en su discurso al citar a los Reyes Católicos en el Congreso",
-     "ssylka": "https://www.20minutos.es/nacional/bajo-atenta-mirada-isabel-fernando-que-se-referia-alberto-asarta-su-discurso-citar-los-reyes-catolicos-congreso_7077322_0.html",
-     "vremya": "2026-12-24T06:24Z"
-    }
-   ]
-  },
-  {
-   "tema": "Escándalo en el Congreso: el español es la lengua común de España",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-24T06:23Z",
-   "poslednee": "2026-12-24T06:23Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/escandalo-congreso-espanol-es-lengua-comun-espana_7077266_0.html",
-    "https://www.20minutos.es/nacional/escandalo-congreso-espanol-es-lengua-comun-espana_7077266_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Escándalo en el Congreso: el español es la lengua común",
-     "ssylka": "https://www.20minutos.es/nacional/escandalo-congreso-espanol-es-lengua-comun-espana_7077266_0.html",
-     "vremya": "2026-12-24T06:23Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Escándalo en el Congreso: el español es la lengua común de España",
-     "ssylka": "https://www.20minutos.es/nacional/escandalo-congreso-espanol-es-lengua-comun-espana_7077266_0.html",
-     "vremya": "2026-12-24T06:23Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PP admite que no sabe si Vox entrará en el Gobierno tras tantearle varias veces sin éxito y aleja el pacto hasta después de Reyes",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-24T06:19Z",
-   "poslednee": "2026-12-24T06:19Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/pp-admite-que-no-sabe-si-vox-entrara-gobierno-tras-tantearle-varias-veces-sin-exito-aleja-pacto-hasta-despues-reyes_7077314_0.html",
-    "https://www.20minutos.es/nacional/pp-admite-que-no-sabe-si-vox-entrara-gobierno-tras-tantearle-varias-veces-sin-exito-aleja-pacto-hasta-despues-reyes_7077314_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El PP admite que no sabe si Vox entrará en el Gobierno tras tantearle sin éxito y aleja el pacto hasta después de Reyes",
-     "ssylka": "https://www.20minutos.es/nacional/pp-admite-que-no-sabe-si-vox-entrara-gobierno-tras-tantearle-varias-veces-sin-exito-aleja-pacto-hasta-despues-reyes_7077314_0.html",
-     "vremya": "2026-12-24T06:19Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El PP admite que no sabe si Vox entrará en el Gobierno tras tantearle varias veces sin éxito y aleja el pacto hasta después de Reyes",
-     "ssylka": "https://www.20minutos.es/nacional/pp-admite-que-no-sabe-si-vox-entrara-gobierno-tras-tantearle-varias-veces-sin-exito-aleja-pacto-hasta-despues-reyes_7077314_0.html",
-     "vremya": "2026-12-24T06:19Z"
     }
    ]
   }
