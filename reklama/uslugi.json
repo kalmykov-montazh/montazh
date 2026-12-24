@@ -482,9 +482,16 @@
   "vpechatleniya": {
    "nazvanie": "Подарок-впечатление: ужин, СПА, приключения — Repagalia",
    "vid": "magazin",
-   "status": "работает",
-   "data": "22.12.2026",
-   "plashki": []
+   "status": "снято",
+   "data": "24.12.2026",
+   "plashki": [],
+   "mesta": {
+    "tg": [
+     105
+    ]
+   },
+   "kartochka_snyata": false,
+   "pochemu": "ссылка ведёт на сайт о долгах, подарков там нет (24.12.2026)"
   },
   "kemping": {
    "nazvanie": "Кемпинги и глэмпинги в Испании и Европе — Campcation",
