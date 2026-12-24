@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-24T15:59Z",
+ "obnovleno": "2026-12-24T16:19Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 9 свежих",
-  "RTVE: 0 подходящих из 91 свежих",
-  "El País: 1 подходящих из 9 свежих",
-  "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 0 подходящих из 9 свежих",
+  "EFE: 0 подходящих из 8 свежих",
+  "RTVE: 0 подходящих из 51 свежих",
+  "El País: 0 подходящих из 9 свежих",
+  "El Mundo: 0 подходящих из 3 свежих",
+  "20minutos: 1 подходящих из 7 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -44,42 +44,6 @@
      "zagolovok": "Las víctimas de la dana bajan de 234 a 233 al estimar la Audiencia de Valencia un recurso de Argüeso",
      "ssylka": "https://www.europapress.es/comunitat-valenciana/noticia-victimas-dana-bajan-234-233-estimar-audiencia-valencia-recurso-argueso-20261224130021.html",
      "vremya": "2026-12-24T12:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PSOE estudiará ir al Constitucional si el PP y Vox prohíben el uso de las lenguas cooficiales en el Congreso - RTVE.es",
-   "izdaniy": 3,
-   "izdaniya": [
-    "El Mundo",
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-24T10:03Z",
-   "poslednee": "2026-12-24T11:06Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/24/6b2cee01fdddff941d8b457f.html",
-    "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWhVemR5YlpsdjBHamxnQi1CbVBrSGZZbFRaT09sYUFJbnFyNHNOUXNoVjBaQWhNcUd4QWNQV2h2bnBJZFF5RmJuTzVHY2FUdmdvSG1zVE41V3p3MGlCVVVPSGo4d1ZPSF8wUXhvYUZ4N1pwUGtwbl9VdkRpZWVUVUlJLWthVm5OSFpUZW8yUkNXNEt3Y2dIaS1mNFlTbk5SVklTZTc1Ym9SNGky?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/24/6b2cee01fdddff941d8b457f.html",
-     "vremya": "2026-12-24T10:03Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "El PSOE estudiará acudir al Tribunal Constitucional si el Congreso prohíbe el uso de las lenguas cooficiales",
-     "ssylka": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html",
-     "vremya": "2026-12-24T10:07Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El PSOE estudiará ir al Constitucional si el PP y Vox prohíben el uso de las lenguas cooficiales en el Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWhVemR5YlpsdjBHamxnQi1CbVBrSGZZbFRaT09sYUFJbnFyNHNOUXNoVjBaQWhNcUd4QWNQV2h2bnBJZFF5RmJuTzVHY2FUdmdvSG1zVE41V3p3MGlCVVVPSGo4d1ZPSF8wUXhvYUZ4N1pwUGtwbl9VdkRpZWVUVUlJLWthVm5OSFpUZW8yUkNXNEt3Y2dIaS1mNFlTbk5SVklTZTc1Ym9SNGky?oc=5",
-     "vremya": "2026-12-24T11:06Z"
     }
    ]
   },
@@ -136,6 +100,26 @@
      "zagolovok": "Adelante Andalucía, Bildu, ERC, Junts y BNG plantan al Rey y no acudirán a las consultas para la investidura de Feijóo",
      "ssylka": "https://www.europapress.es/nacional/noticia-adelante-andalucia-bildu-erc-junts-bng-plantan-rey-no-acudiran-consultas-investidura-feijoo-20261224124447.html",
      "vremya": "2026-12-24T11:44Z"
+    }
+   ]
+  },
+  {
+   "tema": "Netanyahu insta a los manifestantes a volver a las calles contra el nuevo Gobierno de Israel, pero pide que se evite la violencia",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-24T16:04Z",
+   "poslednee": "2026-12-24T16:04Z",
+   "ssylki": [
+    "https://www.20minutos.es/internacional/netanyahu-llama-los-manifestantes-volver-las-calles-contra-nuevo-gobierno-israel-pero-pide-evitar-violencia_7077633_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Netanyahu insta a los manifestantes a volver a las calles contra el nuevo Gobierno de Israel, pero pide que se evite la violencia",
+     "ssylka": "https://www.20minutos.es/internacional/netanyahu-llama-los-manifestantes-volver-las-calles-contra-nuevo-gobierno-israel-pero-pide-evitar-violencia_7077633_0.html",
+     "vremya": "2026-12-24T16:04Z"
     }
    ]
   },
@@ -327,6 +311,26 @@
    ]
   },
   {
+   "tema": "El PSOE estudiará ir al Constitucional si el PP y Vox prohíben el uso de las lenguas cooficiales en el Congreso - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-24T11:06Z",
+   "poslednee": "2026-12-24T11:06Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWhVemR5YlpsdjBHamxnQi1CbVBrSGZZbFRaT09sYUFJbnFyNHNOUXNoVjBaQWhNcUd4QWNQV2h2bnBJZFF5RmJuTzVHY2FUdmdvSG1zVE41V3p3MGlCVVVPSGo4d1ZPSF8wUXhvYUZ4N1pwUGtwbl9VdkRpZWVUVUlJLWthVm5OSFpUZW8yUkNXNEt3Y2dIaS1mNFlTbk5SVklTZTc1Ym9SNGky?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El PSOE estudiará ir al Constitucional si el PP y Vox prohíben el uso de las lenguas cooficiales en el Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWhVemR5YlpsdjBHamxnQi1CbVBrSGZZbFRaT09sYUFJbnFyNHNOUXNoVjBaQWhNcUd4QWNQV2h2bnBJZFF5RmJuTzVHY2FUdmdvSG1zVE41V3p3MGlCVVVPSGo4d1ZPSF8wUXhvYUZ4N1pwUGtwbl9VdkRpZWVUVUlJLWthVm5OSFpUZW8yUkNXNEt3Y2dIaS1mNFlTbk5SVklTZTc1Ym9SNGky?oc=5",
+     "vremya": "2026-12-24T11:06Z"
+    }
+   ]
+  },
+  {
    "tema": "El chándal de Àlex Ramon en el Congreso de los Diputados al detalle: de Fred Perry, en negro y con detalles blancos",
    "izdaniy": 1,
    "izdaniya": [
@@ -437,46 +441,6 @@
      "zagolovok": "Finaliza la extracción de las 7.000 toneladas de carburante del buque naufragado en Ibiza",
      "ssylka": "https://elpais.com/espana/2026-12-24/finaliza-la-extraccion-de-las-7000-toneladas-de-carburante-del-buque-naufragado-en-ibiza.html",
      "vremya": "2026-12-24T10:28Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los 'riders' están llamados a la huelga mañana, día de Navidad: por qué protestan y cómo te afecta",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-24T10:10Z",
-   "poslednee": "2026-12-24T10:10Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-riders-estan-llamados-huelga-este-viernes-25-diciembre-dia-navidad-por-que-protestan-que-reclama-colectivo-como-te-afecta_7077497_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Los 'riders' están llamados a la huelga mañana, día de Navidad: por qué protestan y cómo te afecta",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-riders-estan-llamados-huelga-este-viernes-25-diciembre-dia-navidad-por-que-protestan-que-reclama-colectivo-como-te-afecta_7077497_0.html",
-     "vremya": "2026-12-24T10:10Z"
-    }
-   ]
-  },
-  {
-   "tema": "El precio de la gasolina y del diésel siguen su tendencia a la baja en plena temporada de fiestas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-24T10:09Z",
-   "poslednee": "2026-12-24T10:09Z",
-   "ssylki": [
-    "https://elpais.com/economia/2026-12-24/el-precio-de-la-gasolina-y-del-diesel-siguen-su-tendencia-a-la-baja-en-plena-temporada-de-fiestas.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El precio de la gasolina y del diésel siguen su tendencia a la baja en plena temporada de fiestas",
-     "ssylka": "https://elpais.com/economia/2026-12-24/el-precio-de-la-gasolina-y-del-diesel-siguen-su-tendencia-a-la-baja-en-plena-temporada-de-fiestas.html",
-     "vremya": "2026-12-24T10:09Z"
     }
    ]
   }
