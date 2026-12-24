@@ -1,74 +1,16 @@
 {
- "obnovleno": "2026-12-24T15:51Z",
+ "obnovleno": "2026-12-24T15:59Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 0 подходящих из 9 свежих",
-  "RTVE: 0 подходящих из 55 свежих",
-  "El País: 1 подходящих из 10 свежих",
+  "RTVE: 0 подходящих из 90 свежих",
+  "El País: 1 подходящих из 9 свежих",
   "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 0 подходящих из 10 свежих",
+  "20minutos: 0 подходящих из 9 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
-  {
-   "tema": "La DGT amplía los plazos de todos los trámites telemáticos tras el ciberataque sufrido hace unos días - RTVE.es",
-   "izdaniy": 4,
-   "izdaniya": [
-    "20minutos",
-    "El País",
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-24T09:55Z",
-   "poslednee": "2026-12-24T13:21Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
-    "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
-    "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
-    "https://www.europapress.es/sociedad/noticia-dgt-amplia-plazos-todos-tramites-ciberataque-lunes-restablecer-servicio-20261224105859.html",
-    "https://elpais.com/espana/2026-12-24/la-dgt-amplia-los-plazos-para-pagar-multas-y-hacer-gestiones-tras-sufrir-un-ciberataque.html",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxORFp1TXZmOWdqUW51QU9OWjR3ZTdnRmJiQ2IwQVFkdVJXTkpxQ1I0TVplR0VlMElzU1dfVU53ejlIVVFzLVNldk5JbDRKa3phV0NYUG54dkR0aEZTMGhSTHk2Q2hUOGh3X2JrTEo4VEl0cFdWc19iVzFwa21kZVliTVhIUkk5RHBkNWJBREdCRHRQdjNvYXMxYjN4YlZTWExJeUVvMDBrcUVTSjdN?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La DGT amplía el plazo para pagar las multas y realizar otros trámites tras sufrir un ciberataque",
-     "ssylka": "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
-     "vremya": "2026-12-24T09:55Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La DGT amplía el plazo para pagar las multas y realizar otros trámites tras el ciberataque del lunes",
-     "ssylka": "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
-     "vremya": "2026-12-24T09:55Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La DGT amplía el plazo para pagar las multas y realizar otros trámites tras el ciberataque sufrido el pasado lunes",
-     "ssylka": "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
-     "vremya": "2026-12-24T09:55Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "La DGT amplía los plazos de todos sus trámites tras el ciberataque del lunes hasta restablecer el servicio",
-     "ssylka": "https://www.europapress.es/sociedad/noticia-dgt-amplia-plazos-todos-tramites-ciberataque-lunes-restablecer-servicio-20261224105859.html",
-     "vremya": "2026-12-24T09:58Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "La DGT amplía los plazos para pagar multas y hacer gestiones tras sufrir un ciberataque",
-     "ssylka": "https://elpais.com/espana/2026-12-24/la-dgt-amplia-los-plazos-para-pagar-multas-y-hacer-gestiones-tras-sufrir-un-ciberataque.html",
-     "vremya": "2026-12-24T11:27Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "La DGT amplía los plazos de todos los trámites telemáticos tras el ciberataque sufrido hace unos días - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORFp1TXZmOWdqUW51QU9OWjR3ZTdnRmJiQ2IwQVFkdVJXTkpxQ1I0TVplR0VlMElzU1dfVU53ejlIVVFzLVNldk5JbDRKa3phV0NYUG54dkR0aEZTMGhSTHk2Q2hUOGh3X2JrTEo4VEl0cFdWc19iVzFwa21kZVliTVhIUkk5RHBkNWJBREdCRHRQdjNvYXMxYjN4YlZTWExJeUVvMDBrcUVTSjdN?oc=5",
-     "vremya": "2026-12-24T13:21Z"
-    }
-   ]
-  },
   {
    "tema": "Las víctimas de la dana bajan de 234 a 233 al estimar la Audiencia de Valencia un recurso de Argüeso",
    "izdaniy": 3,
@@ -138,6 +80,34 @@
      "zagolovok": "El PSOE estudiará ir al Constitucional si el PP y Vox prohíben el uso de las lenguas cooficiales en el Congreso - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWhVemR5YlpsdjBHamxnQi1CbVBrSGZZbFRaT09sYUFJbnFyNHNOUXNoVjBaQWhNcUd4QWNQV2h2bnBJZFF5RmJuTzVHY2FUdmdvSG1zVE41V3p3MGlCVVVPSGo4d1ZPSF8wUXhvYUZ4N1pwUGtwbl9VdkRpZWVUVUlJLWthVm5OSFpUZW8yUkNXNEt3Y2dIaS1mNFlTbk5SVklTZTc1Ym9SNGky?oc=5",
      "vremya": "2026-12-24T11:06Z"
+    }
+   ]
+  },
+  {
+   "tema": "La DGT amplía los plazos de todos los trámites telemáticos tras el ciberataque sufrido hace unos días - RTVE.es",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El País",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-24T11:27Z",
+   "poslednee": "2026-12-24T13:21Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-24/la-dgt-amplia-los-plazos-para-pagar-multas-y-hacer-gestiones-tras-sufrir-un-ciberataque.html",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxORFp1TXZmOWdqUW51QU9OWjR3ZTdnRmJiQ2IwQVFkdVJXTkpxQ1I0TVplR0VlMElzU1dfVU53ejlIVVFzLVNldk5JbDRKa3phV0NYUG54dkR0aEZTMGhSTHk2Q2hUOGh3X2JrTEo4VEl0cFdWc19iVzFwa21kZVliTVhIUkk5RHBkNWJBREdCRHRQdjNvYXMxYjN4YlZTWExJeUVvMDBrcUVTSjdN?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "La DGT amplía los plazos para pagar multas y hacer gestiones tras sufrir un ciberataque",
+     "ssylka": "https://elpais.com/espana/2026-12-24/la-dgt-amplia-los-plazos-para-pagar-multas-y-hacer-gestiones-tras-sufrir-un-ciberataque.html",
+     "vremya": "2026-12-24T11:27Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "La DGT amplía los plazos de todos los trámites telemáticos tras el ciberataque sufrido hace unos días - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORFp1TXZmOWdqUW51QU9OWjR3ZTdnRmJiQ2IwQVFkdVJXTkpxQ1I0TVplR0VlMElzU1dfVU53ejlIVVFzLVNldk5JbDRKa3phV0NYUG54dkR0aEZTMGhSTHk2Q2hUOGh3X2JrTEo4VEl0cFdWc19iVzFwa21kZVliTVhIUkk5RHBkNWJBREdCRHRQdjNvYXMxYjN4YlZTWExJeUVvMDBrcUVTSjdN?oc=5",
+     "vremya": "2026-12-24T13:21Z"
     }
    ]
   },
