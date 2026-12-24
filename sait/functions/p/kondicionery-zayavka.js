@@ -3,7 +3,7 @@
 // обслуживания и ремонта (без IVA, оборудования и материалов), продажа техники отдельно; Антон просил заявки в WhatsApp.
 // Заявка: номер КОН-N → строка в таблицу «Заявки — Кондиционеры (Антон)» → карточка Антону в бот (после start=reg_kondicionery) + копия админу.
 // Клиент связку с Kalmykov Group не видит (правило 26.11.2026). Имя на «ТЕСТ» — КОН-ТЕСТ, без счётчика, только админу.
-import { nextNumber } from '../../_kg/partners.js';
+import { nextNumber, NE_DOSHLO, NE_V_TABLICE } from '../../_kg/partners.js';
 
 const FORM = '1FAIpQLSeFT8ZMgqF7Rog7YUZIU4VzTCRHjq6gpeFUrxOskuCeXS2ZHw'; // форма 17RSbEMShK_jXHfvJO01BWOx4ZUSsbaRMS9JedQFnUec, таблица 11cJIDwTYw3ckelM74-mOeDyoV9uI_aYrJ3U0TI18BEg
 const E = { num: '744127141', name: '1070701604', phone: '1763216325', how: '1445868189', svc: '1072425006', src: '1216089740' };
@@ -42,7 +42,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   const b = new URLSearchParams();
   b.set('entry.' + E.num, num); b.set('entry.' + E.name, name); b.set('entry.' + E.phone, phone);
   b.set('entry.' + E.how, howFull); b.set('entry.' + E.svc, svcTxt); b.set('entry.' + E.src, src);
-  const log = fetch(`https://docs.google.com/forms/d/e/${FORM}/formResponse`, { method: 'POST', body: b }).catch(() => {});
+  const log = fetch(`https://docs.google.com/forms/d/e/${FORM}/formResponse`, { method: 'POST', body: b }).then(r => r.ok).catch(() => false);
 
   const card = `🆕 Заявка ${num} от Kalmykov Group\nТема: кондиционеры\nИмя: ${name}\nТелефон: ${phone}\nСвязь: ${howFull}\nГде: ${sum}\nНужно: ${svc.map(s => '\n• ' + s).join('')}`;
   const kb = [[{ text: 'WhatsApp', url: 'https://wa.me/' + phone.replace(/\D/g, '') }]];
@@ -51,14 +51,14 @@ export async function onRequestPost({ request, env, waitUntil }) {
   const send = (chat, text) => fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/sendMessage`, {
     method: 'POST', headers: { 'content-type': 'application/json' },
     body: JSON.stringify({ chat_id: chat, text, reply_markup: { inline_keyboard: kb } }),
-  }).catch(() => {});
+  }).then(r => r.ok).catch(() => false);
   const notify = (async () => {
-    await log;
+    const inTab = await log;
     if (!env.TG_TOKEN || !env.BOT_KV) return;
     const pchat = test ? null : await env.BOT_KV.get('pchat3:kondicionery');
-    if (pchat) await send(pchat, card);
+    const got = pchat ? await send(pchat, card) : false;
     const admin = await env.BOT_KV.get('admin');
-    if (admin) await send(admin, card + (test ? '\n(проба — Антону не ушло)' : pchat ? '' : '\n⚠️ Антон ещё не подключён к боту'));
+    if (admin) await send(admin, card + (test ? '\n(проба — Антону не ушло)' : pchat ? (got ? '' : NE_DOSHLO) : '\n⚠️ Антон ещё не подключён к боту') + (inTab ? '' : NE_V_TABLICE));
   })();
   if (typeof waitUntil === 'function') waitUntil(notify); else await notify;
   return json({ ok: true, num });

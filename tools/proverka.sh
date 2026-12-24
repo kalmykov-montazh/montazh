@@ -9,6 +9,7 @@ shag "Роботы, программы, ключи" python3 tools/test_roboty.py
 shag "Каналы Telegram, рассылки, ссылки" node tools/test_kanaly.mjs
 shag "Бот: все кнопки, RU и UA" node tools/test_bot_ua.mjs
 shag "Бот: сроки документов" node tools/test_sroki.mjs
+shag "Заявки партнёрам не теряются" node tools/test_zayavki.mjs
 shag "Сайт: язык и подписи" python3 tools/ssylki_yazyk.py --check
 [ $rc = 0 ] && echo "ВСЁ В ПОРЯДКЕ" || echo "ЕСТЬ ОШИБКИ, НЕ ВЫКЛАДЫВАТЬ"
 exit $rc

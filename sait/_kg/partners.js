@@ -155,12 +155,23 @@ export const PARTNERS = {
   },
 };
 
+// 24.12.2026: номер читаем и пишем строго (strict). Обычный env.BOT_KV прячет сбой, и в день с исчерпанным лимитом разные клиенты
+// получали бы одинаковый номер. Хранилище не ответило — номер по дате и времени, заявка уходит как обычно
 export async function nextNumber(env, key) {
   const p = PARTNERS[key];
   let n = 1;
-  if (env.BOT_KV) { n = Math.max(parseInt(await env.BOT_KV.get('lead:' + key) || '0', 10), p.start || 0) + 1; await env.BOT_KV.put('lead:' + key, String(n)); }
+  if (env.BOT_KV) {
+    const kv = env.BOT_KV.strict || env.BOT_KV;
+    try {
+      n = Math.max(parseInt(await kv.get('lead:' + key) || '0', 10), p.start || 0) + 1;
+      await kv.put('lead:' + key, String(n));
+    } catch (e) { return p.prefix + '-' + new Date().toISOString().slice(2, 16).replace(/[^0-9]/g, ''); }
+  }
   return p.prefix + '-' + n;
 }
+// 24.12.2026: приписки к карточке Евгению, если заявка по дороге потерялась (раньше сбой был молчаливый)
+export const NE_DOSHLO = '\n🔴 Партнёр эту карточку НЕ получил, перешлите ему вручную';
+export const NE_V_TABLICE = '\n🔴 В таблицу заявка НЕ записалась, внесите вручную';
 
 // 21.12.2026: таблица без Google-формы. Скрипт «Школы — заявки» (scripts/shkoly/shkoly_zayavki.gs) сам создаёт таблицу по ключу и ставит новую строку сверху; поле to не шлём — письма не уходят
 const SHEET_SCRIPT = 'https://script.google.com/macros/s/AKfycbx7YqbieDuLXDAb46pAXBXW7zHEKEcT71p8pVZWC10RoXV064SMiTWcc_mOeCq-uI518g/exec';
@@ -168,7 +179,7 @@ const SHEET_SCRIPT = 'https://script.google.com/macros/s/AKfycbx7YqbieDuLXDAb46p
 export async function sheetRow(row) {
   const safe = {};
   for (const k in row) safe[k] = typeof row[k] === 'string' && /^[=+\-@]/.test(row[k]) ? "'" + row[k] : row[k];
-  try { await fetch(SHEET_SCRIPT, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(safe), redirect: 'follow' }); } catch (e) {}
+  try { return (await fetch(SHEET_SCRIPT, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(safe), redirect: 'follow' })).ok; } catch (e) { return false; }
 }
 export async function logLead(key, num, channel, client, src) {
   const p = PARTNERS[key]; if (!p) return;

@@ -6,7 +6,7 @@
 // Почту Алине не шлём (решение 03.12.2026: ей хватит Telegram). Клиент связку с Kalmykov Group не видит.
 // Имя, начинающееся с «ТЕСТ», — проба: без номера, без таблицы, карточка только админу.
 // Лежит в /p/, потому что NetX передаёт на Cloudflare только /p/, /go/, /tg/.
-import { PARTNERS, nextNumber } from '../../_kg/partners.js';
+import { PARTNERS, nextNumber, NE_DOSHLO, NE_V_TABLICE } from '../../_kg/partners.js';
 
 const HOW = ['WhatsApp', 'Telegram'];
 const TOPICS = ['ВНЖ и модификация защиты', 'Аутономо и налоги', 'Покупка жилья', 'Открыть компанию', 'Наследство', 'Другое',
@@ -36,12 +36,12 @@ export async function onRequestPost({ request, env, waitUntil }) {
   const client = [name, phone, mail].filter(Boolean).join(', ');
   const p = PARTNERS.yuristy;
 
-  const log = test ? Promise.resolve() : (() => {
+  const log = test ? Promise.resolve(true) : (() => {
     const b = new URLSearchParams();
     b.set('entry.' + p.e.num, num); b.set('entry.' + p.e.ch, 'Форма → ' + howFull);
     b.set('entry.' + p.e.topic, (topic || 'юристы') + (note ? ' — ' + line(note, 600) : ''));
     b.set('entry.' + p.e.client, client); b.set('entry.' + p.e.src, lang === 'ru' ? src : src + '-' + lang);
-    return fetch(`https://docs.google.com/forms/d/e/${p.form}/formResponse`, { method: 'POST', body: b }).catch(() => {});
+    return fetch(`https://docs.google.com/forms/d/e/${p.form}/formResponse`, { method: 'POST', body: b }).then(r => r.ok).catch(() => false);
   })();
 
   const card = `🆕 Заявка ${num} от Kalmykov Group\nТема: юристы${topic ? ' — ' + topic : ''}${lang === 'ru' ? '' : '\nЯзык клиента: ' + lang.toUpperCase()}\nИмя: ${name}\nТелефон: ${phone}${mail ? '\nПочта: ' + mail : ''}\nГде ответить: ${howFull}${note ? '\nСитуация: ' + note : ''}\nКлиент оставил заявку на сайте и ждёт ответа`;
@@ -50,14 +50,14 @@ export async function onRequestPost({ request, env, waitUntil }) {
   const send = (chat, text) => fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/sendMessage`, {
     method: 'POST', headers: { 'content-type': 'application/json' },
     body: JSON.stringify({ chat_id: chat, text, reply_markup: { inline_keyboard: kb } }),
-  }).catch(() => {});
+  }).then(r => r.ok).catch(() => false);
   const notify = (async () => {
-    await log;
+    const inTab = await log;
     if (!env.TG_TOKEN || !env.BOT_KV) return;
     const pchat = test ? null : await env.BOT_KV.get('pchat3:yuristy');
-    if (pchat) await send(pchat, card);
+    const got = pchat ? await send(pchat, card) : false;
     const admin = await env.BOT_KV.get('admin');
-    if (admin) await send(admin, card + (test ? '\n(проба — Алине не ушло, в таблицу не записано)' : pchat ? '' : '\n⚠️ Алина ещё не подключена к боту'));
+    if (admin) await send(admin, card + (test ? '\n(проба — Алине не ушло, в таблицу не записано)' : pchat ? (got ? '' : NE_DOSHLO) : '\n⚠️ Алина ещё не подключена к боту') + (inTab ? '' : NE_V_TABLICE));
   })();
   if (typeof waitUntil === 'function') waitUntil(notify); else await notify;
   return json({ ok: true });

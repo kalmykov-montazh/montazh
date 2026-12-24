@@ -13,11 +13,11 @@ async function notifyWa(env, key, num, lang, client) {
   const card = `🆕 Заявка ${num} от Kalmykov Group\nТема: ${p.topic}${lang === 'ru' ? '' : '\nЯзык клиента: ' + lang.toUpperCase()}${client ? '\nКлиент: ' + client : ''}\nКлиент нажал WhatsApp в ${time} и сейчас напишет вам туда.\nЕсли номера заявки в его сообщении не будет — это он, сверяйте по ${client ? 'телефону и ' : ''}времени`;
   const send = (chat, text) => fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/sendMessage`, {
     method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: chat, text }),
-  }).catch(() => {});
+  }).then(r => r.ok).catch(() => false);
   const pchat = await env.BOT_KV.get('pchat3:' + key);
-  if (pchat) await send(pchat, card);
+  const got = pchat ? await send(pchat, card) : false;
   const admin = await env.BOT_KV.get('admin');
-  if (admin) await send(admin, card.replace(' и сейчас напишет вам туда', ' (уведомление партнёру ' + (pchat ? 'ушло' : 'НЕ ушло — партнёр не подключён к боту') + ')'));
+  if (admin) await send(admin, card.replace(' и сейчас напишет вам туда', ' (уведомление партнёру ' + (got ? 'ушло' : pchat ? 'НЕ ушло, перешлите вручную' : 'НЕ ушло — партнёр не подключён к боту') + ')'));
 }
 
 export async function onRequestGet({ params, request, env, waitUntil }) {
