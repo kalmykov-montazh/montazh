@@ -1,17 +1,36 @@
 {
- "obnovleno": "2026-12-24T20:01Z",
+ "obnovleno": "2026-12-24T20:22Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 7 свежих",
-  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "RTVE: 0 подходящих из 0 свежих",
-  "El País: 0 подходящих из 3 свежих",
-  "El Mundo: 3 подходящих из 14 свежих",
-  "20minutos: 1 подходящих из 12 свежих",
+  "EFE: 1 подходящих из 8 свежих",
+  "RTVE: 1 подходящих из 44 свежих",
+  "El País: 0 подходящих из 5 свежих",
+  "El Mundo: 3 подходящих из 18 свежих",
+  "20minutos: 1 подходящих из 11 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "El Rey alerta de la pérdida de poder adquisitivo y la crisis de vivienda",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Expansión"
+   ],
+   "pervoe": "2026-12-24T20:11Z",
+   "poslednee": "2026-12-24T20:11Z",
+   "ssylki": [
+    "https://www.expansion.com/economia/2026/12/24/rey-alerta-perdida-adquisitivo-crisis-vivienda.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Expansión",
+     "zagolovok": "El Rey alerta de la pérdida de poder adquisitivo y la crisis de vivienda",
+     "ssylka": "https://www.expansion.com/economia/2026/12/24/rey-alerta-perdida-adquisitivo-crisis-vivienda.html",
+     "vremya": "2026-12-24T20:11Z"
+    }
+   ]
+  },
   {
    "tema": "Dentro de la mayor cárcel de Japón, que se está convirtiendo en una residencia de ancianos",
    "izdaniy": 1,
@@ -196,26 +215,6 @@
      "zagolovok": "Netanyahu insta a los manifestantes a volver a las calles contra el nuevo Gobierno de Israel, pero pide que se evite la violencia",
      "ssylka": "https://www.20minutos.es/internacional/netanyahu-llama-los-manifestantes-volver-las-calles-contra-nuevo-gobierno-israel-pero-pide-evitar-violencia_7077633_0.html",
      "vremya": "2026-12-24T16:04Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud y su portavoz lo omite en la última rueda de prensa del año",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-24T14:06Z",
-   "poslednee": "2026-12-24T14:06Z",
-   "ssylki": [
-    "https://elpais.com/espana/madrid/2026-12-24/el-gobierno-de-ayuso-aprueba-426-millones-mas-para-quiron-y-ribera-salud-y-su-portavoz-lo-omite-en-la-ultima-rueda-de-prensa-del-ano.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud y su portavoz lo omite en la última rueda de prensa del año",
-     "ssylka": "https://elpais.com/espana/madrid/2026-12-24/el-gobierno-de-ayuso-aprueba-426-millones-mas-para-quiron-y-ribera-salud-y-su-portavoz-lo-omite-en-la-ultima-rueda-de-prensa-del-ano.html",
-     "vremya": "2026-12-24T14:06Z"
     }
    ]
   }
