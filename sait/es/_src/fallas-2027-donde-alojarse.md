@@ -185,7 +185,7 @@ Un clásico de Fallas: aterrizas por la mañana y el check-in es a las 15:00. O 
 
 Los hoteles suelen guardarte el equipaje. Con los pisos es más difícil, y ahí ayudan las consignas en tiendas y cafeterías junto a las estaciones y en el centro, que se reservan en [Radical Storage](https://kalmykovgroup.com/go/tp/radicalstorage/HnXUo3lB). Dónde están y cuánto cuestan lo tienes en [consigna de equipaje en Valencia](/es/guias/consigna-equipaje-valencia).
 
-Y otra cosa que ahorra muchos nervios si vienes de fuera de la UE: datos desde el primer minuto para el mapa, la dirección del alojamiento y no perder al grupo. La eSIM se instala antes de volar; [Yesim](https://kalmykovgroup.com/go/tp/yesim/laKWgO1o) tiene un 20% de descuento hasta el 28 de febrero de 2027. La comparativa completa está en [qué eSIM comprar para España](/es/guias/que-esim-comprar-para-espana).
+Y otra cosa que ahorra muchos nervios si vienes de fuera de la UE: datos desde el primer minuto para el mapa, la dirección del alojamiento y no perder al grupo. La eSIM se instala antes de volar; [Yesim](https://kalmykovgroup.com/go/tp/yesim/laKWgO1o) tiene un 20% de descuento en la primera compra con el código YESIMX. La comparativa completa está en [qué eSIM comprar para España](/es/guias/que-esim-comprar-para-espana).
 
 ## Errores típicos al buscar alojamiento en Fallas
 

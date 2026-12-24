@@ -80,7 +80,7 @@ Lo más cómodo es elegir una consigna junto a la estación de metro desde la qu
 
 En Fallas hay cientos de miles de personas a la vez en el centro, y la red móvil junto a la Plaza del Ayuntamiento a veces va lenta durante la mascletà. Aun así necesitas datos desde el primer minuto para abrir el mapa, encontrar la dirección del alojamiento, pedir el traslado y escribir a los tuyos si os separáis.
 
-Viniendo de fuera de la UE, lo más práctico es instalar una eSIM en casa y activarla en el avión. [Yesim](https://kalmykovgroup.com/go/tp/yesim/laKWgO1o) tiene un 20% de descuento hasta el 28 de febrero de 2027. Comparamos las tarifas de varios operadores en [qué eSIM comprar para España](/es/guias/que-esim-comprar-para-espana).
+Viniendo de fuera de la UE, lo más práctico es instalar una eSIM en casa y activarla en el avión. [Yesim](https://kalmykovgroup.com/go/tp/yesim/laKWgO1o) tiene un 20% de descuento en la primera compra con el código YESIMX. Comparamos las tarifas de varios operadores en [qué eSIM comprar para España](/es/guias/que-esim-comprar-para-espana).
 
 Acuerda dos cosas con tu grupo. La primera es un punto de encuentro por si se cae la cobertura, por ejemplo una esquina concreta o la puerta de una tienda cerca de la plaza. La segunda es una hora a la que os veis ahí pase lo que pase.
 

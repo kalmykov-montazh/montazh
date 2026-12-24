@@ -42,16 +42,16 @@ def gocity(lang):
 
 # 28.11.2026 (суббота, ЧАСТЬ Г): акции Travelpayouts Tools → Promo codes, ссылки проектов EN/ES.
 # До даты конца — промо-ссылка и подпись со скидкой, потом сама возвращается обычная ссылка и подпись.
-YESIM_SALE_END = '2027-02-28'      # Yesim −20%, 11.11.2026–28.02.2027
+YESIM_SALE_END = '2027-02-28'      # Yesim −20% на первую покупку по коду YESIMX. 24.12.2026 проверено в корзине: сам по ссылке код не показывается, поэтому пишем его. В кабинете Travelpayouts срока нет, после этой даты перепроверить
 def yesim(lang):
     en = lang == 'en'
     if TODAY <= YESIM_SALE_END:
-        return ('Yesim — 20% off' if en else 'Yesim — 20 % de descuento',
+        return ('Yesim — 20% off, code YESIMX' if en else 'Yesim — 20 % de descuento, código YESIMX',
                 'https://kalmykovgroup.com/go/tp/yesim/ryGZk5gU' if en else 'https://kalmykovgroup.com/go/tp/yesim/laKWgO1o',
-                ('eSIM data for Spain and 200+ countries. 20% off until 28 Feb 2027, '
-                 'the code is shown after you click') if en else
-                ('eSIM con datos para España y más de 200 países. 20 % de descuento hasta el 28 de febrero de 2027, '
-                 'el código aparece al hacer clic'))
+                ('eSIM data for Spain and 200+ countries. 20% off your first purchase, '
+                 'enter the code YESIMX at checkout') if en else
+                ('eSIM con datos para España y más de 200 países. 20 % de descuento en la primera compra '
+                 'con el código YESIMX al pagar'))
     return ('Yesim', 'https://kalmykovgroup.com/go/tp/yesim/PINKVK34?erid=2VtzqvYUdeo',
             'eSIM data for Spain and 200+ countries' if en else 'eSIM con datos para España y más de 200 países')
 

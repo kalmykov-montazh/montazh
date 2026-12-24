@@ -184,7 +184,7 @@ A classic Fallas problem: you land in the morning but check-in is at 3 pm. Or yo
 
 Hotels usually keep your bags. With flats it is harder, which is where luggage storage in shops and cafés near the stations and in the centre helps, bookable through [Radical Storage](https://kalmykovgroup.com/go/tp/radicalstorage/pXSE2KQv). Locations and prices are in our guide [luggage storage in Valencia](/en/guides/luggage-storage-valencia).
 
-You will also want mobile data from the minute you land: maps, your address, staying in touch with your group in the crowd. An eSIM can be installed before you fly; [Yesim](https://kalmykovgroup.com/go/tp/yesim/ryGZk5gU) has 20% off until 28 February 2027. A full comparison is in [best eSIM for Spain](/en/guides/best-esim-for-spain).
+You will also want mobile data from the minute you land: maps, your address, staying in touch with your group in the crowd. An eSIM can be installed before you fly; [Yesim](https://kalmykovgroup.com/go/tp/yesim/ryGZk5gU) has 20% off your first purchase with the code YESIMX. A full comparison is in [best eSIM for Spain](/en/guides/best-esim-for-spain).
 
 ## Common mistakes when booking for Las Fallas
 

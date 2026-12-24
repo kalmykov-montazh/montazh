@@ -14,7 +14,7 @@ export async function onRequestGet({ params, request }) {
   const key = new Request(`https://kalmykovgroup.com/__tpcache/${sub}/${code}/${erid}`);
   const rt = sub === 'aviasales' ? new URL(request.url).searchParams.get('r') || '' : '';
   const hit = await cache.match(key);
-  if (hit) { const loc = await hit.text(); if (loc) return go(espanol(strana(flight(loc, rt)), code)); }
+  if (hit) { const loc = await hit.text(); if (loc) return go(espanol(strana(flight(loc, rt)), code, request.headers.get('Referer'))); }
   let loc = '', url = short;
   try {
     for (let i = 0; i < 3; i++) {
@@ -29,7 +29,7 @@ export async function onRequestGet({ params, request }) {
   if (/^https:\/\/tp\.media\//.test(loc)) {
     await cache.put(key, new Response(loc, { headers: { 'Cache-Control': 'max-age=604800' } }));
   }
-  return go(espanol(strana(flight(loc, rt)), code));
+  return go(espanol(strana(flight(loc, rt)), code, request.headers.get('Referer')));
 }
 
 // 20.12.2026: вместо главной Aviasales — поиск рейса (r=VLC1401ROM1). Меняем только путь в адресе назначения u, партнёрские метки не трогаем
@@ -58,11 +58,15 @@ export function strana(loc) {
 }
 
 // 24.12.2026: короткие ссылки испанских страниц открывали английский сайт, хотя у партнёра есть испанский. Меняем только путь, метки не трогаем
-const ES = { '4SiOYekY': ['kiwitaxi.com', '/es'], yAGmI4AL: ['yesim.app', '/es/'] };
-export function espanol(loc, code) {
-  if (!ES[code]) return loc;
+// 24.12.2026 вечер: laKWgO1o (Yesim −20%, испанские страницы) тоже на испанский; общие ссылки RU/UA — по странице, с которой пришли: Yesim /ru/ или /uk/, Kiwitaxi украинский /ua (русский у него на другом домене, kiwitaxi.ru, не трогаем)
+const ES = { '4SiOYekY': ['kiwitaxi.com', '/es'], yAGmI4AL: ['yesim.app', '/es/'], laKWgO1o: ['yesim.tech', '/es/'] };
+const RUUA = { PINKVK34: ['yesim.app', { ru: '/ru/', uk: '/uk/' }], MxN3zjHJ: ['kiwitaxi.com', { uk: '/ua' }] };
+export const uaStranica = ref => { try { const u = new URL(ref || ''); return /(^|\.)kalmykovgroup\.(com|pages\.dev)$/.test(u.hostname) && /(^|\/)ua(\/|\.html|$)|-ua(\.html)?$/.test(u.pathname); } catch (e) { return false; } };
+export function espanol(loc, code, ref = '') {
+  const r = RUUA[code], p = r && r[1][uaStranica(ref) ? 'uk' : 'ru'], para = ES[code] || (p && [r[0], p]);
+  if (!para) return loc;
   try {
-    const [host, path] = ES[code], nash = h => h.replace(/^www\./, '') === host;
+    const [host, path] = para, nash = h => h.replace(/^www\./, '') === host;
     const u = new URL(loc), direct = nash(u.hostname);
     const t = direct ? u : new URL(u.searchParams.get('u') || 'x:');
     if (!nash(t.hostname) || t.pathname !== '/') return loc;
