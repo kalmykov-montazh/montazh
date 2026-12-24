@@ -675,9 +675,11 @@
   "anker": {
    "nazvanie": "Пауэрбанки и зарядки Anker на Amazon −10% по коду ANKER10 до 20 декабря",
    "vid": "magazin",
-   "status": "работает",
-   "data": "22.12.2026",
-   "plashki": []
+   "status": "пауза",
+   "data": "24.12.2026",
+   "plashki": [],
+   "mesta": {},
+   "pochemu": "код Amazon закончился 20.12.2026"
   },
   "medicube": {
    "nazvanie": "Корейская косметика Medicube на Amazon −15% по коду ESMEDICUBE15 до 20 декабря",
