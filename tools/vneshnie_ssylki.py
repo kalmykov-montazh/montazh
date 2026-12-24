@@ -41,15 +41,12 @@ class Put(urllib.request.HTTPRedirectHandler):
 
 def metki(u, put, e, b):
     vse = ' '.join(put)
-    m = {k: sorted(set(re.findall(r'[?&]' + k + r'=([\w.]+)', vse))) for k in ('trs', 'marker')}
-    r = ' '.join(f"{k}={','.join(v)}" for k, v in m.items() if v)
+    r = ' '.join(f"{k}={','.join(sorted(set(v)))}" for k in ('trs', 'marker') if (v := re.findall(r'[?&]' + k + r'=([\w.]+)', vse)))
+    if '/go/tp/' in u: r += ' путь: ' + ' → '.join(x[:260] for x in put[:3])
     if re.match(r'https?://([\w-]+\.)?tpk\.ro/', e):   # человек остаётся на коротком домене, Avast его блокирует
-        nashli = re.findall(r'''https?://(?:tp\.media|[\w.-]*kiwitaxi\.com)/[^"'<>\s\\]{0,200}''', b)
-        r += f" ОСТАЛСЯ НА tpk.ro, на странице {len(b)} знаков: {nashli[:3]} {re.sub(r'<[^>]+>|\s+', ' ', re.sub(r'<(script|style).*?</(script|style)>', '', b, flags=re.S))[:200]}"
+        t = re.sub(r'<(script|style)\b.*?</\1>', '', b, flags=re.S)
+        r += ' ОСТАЛСЯ НА tpk.ro. ТЕКСТ: ' + re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', t))).strip()[:900] + ' АДРЕСА: ' + ' '.join(sorted(set(re.findall(r'https?://[^"'+"'"+r'<>\s\\]{5,200}', html.unescape(b))))[:15])
     if r: METKI[u] = r
-ZASHCHITA = {'401', '403', '429', '503', 'не ответил'}
-PARTN = re.compile(r'kalmykovgroup\.com/go/|tp\.media|awin1|addrevenue|tradedoubler|anrdoezrs|dpbolvw|tkqlhce|jdoqocy|discovercars|amazon\.|sovrn|stripe\.com|etsy\.com')
-chist = lambda e: re.sub(r'https?://(www\.)?', '', e).split('?')[0][:90]
 
 def odna(u):
     for popytka in (1, 2):
@@ -108,7 +105,7 @@ if __name__ == '__main__':
     for k in sorted(set(staro) - set(novo)): print('ПРОПАЛА С САЙТА', k)
     print('--- МЕТКИ ПО ДОРОГЕ: ссылка | на каких языках стоит | что увидели')
     for u in sorted(METKI):
-        print(u.split('kalmykovgroup.com')[-1].split('?chk')[0], '|', ','.join(sorted(POD[u])), '|', METKI[u][:700])
+        print(u.split('kalmykovgroup.com')[-1].split('?chk')[0], '|', ','.join(sorted(POD[u])), '|', METKI[u][:2500])
     print('--- СРОКИ, СКИДКИ И КОДЫ В ПОДПИСЯХ: сверить с сегодняшней датой и страницей партнёра')
     SR = re.compile(r'\d ?%|\b(до|until|hasta|bis|tot)\b.{0,12}\d|промокод|код[уом]* [A-Z]|\bcode\b|código', re.I)
     for u in sorted(POD):
