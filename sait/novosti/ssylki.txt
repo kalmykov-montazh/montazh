@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+24.12 Налог на вторую квартиру 2027 | https://kalmykovgroup.com/novosti/2026-12-24-nalog-za-vtoruyu-kvartiru-s-1-yanvarya-schitayut-inache-komu | полная
 23.12 Магазины в Сочельник и Рождество | https://kalmykovgroup.com/novosti/2026-12-23-zavtra-za-produktami-v-mercadona-nado-uspet-do-18-chasov | полная
 23.12 Бензин 1432  за литр перед Рождеством это минимум | https://kalmykovgroup.com/novosti/2026-12-23-benzin-1-432-za-litr-pered-rozhdestvom-eto-minimum-s-yanvary | коротко
 23.12 Новый Конгресс | https://kalmykovgroup.com/novosti/2026-12-23-kongress-ispanii-vozglavila-kaetana-alvares-de-toledo-186-go | полная
@@ -38,4 +39,3 @@
 13.12 Санчес и Фейхоо передача власти | https://kalmykovgroup.com/novosti/2026-12-13-93-prosby-ot-pp-i-pervaya-vstrecha-sanchesa-s-feyhoo | полная
 12.12 Некому заменить пенсионеров | https://kalmykovgroup.com/novosti/2026-12-12-do-2040-goda-na-pensiyu-v-ispanii-uydut-4-7-milliona-rabotni | полная
 12.12 Пучдемон возвращается в Каталонию | https://kalmykovgroup.com/novosti/2026-12-12-puchdemon-vozvraschaetsya-v-kataloniyu-posle-9-let-v-belgii | полная
-11.12 Забастовка транспорта подтверждена | https://kalmykovgroup.com/novosti/2026-12-11-zabastovka-avtobusov-i-gruzovikov-23-i-24-dekabrya-ostaetsya | полная
