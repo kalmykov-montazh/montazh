@@ -323,6 +323,58 @@ def fallas_extra_row(i):
             f"<enclosure url=\"{img}\" type=\"image/jpeg\" length=\"{out.stat().st_size}\"/>"
             f"<media:content url=\"{img}\" medium=\"image\" type=\"image/jpeg\" width=\"{W}\" height=\"{H}\"/></item>")
 
+# 24.12.2026 (Евгений «да» 23:45): 12 пинов под запросы из Pinterest Trends, свои фото, без его лица. Ведут на статьи.
+# (лента, номер, адрес статьи, шаблон, фото, заголовок, строки чек-листа или подпись, кнопка или цвет, описание пина)
+ZAPROS_KOGDA = datetime.datetime(2026, 12, 24, 23, 0, tzinfo=datetime.timezone.utc)
+ZAPROS = [
+    ('en', 1, 'en/guides/moving-to-spain-checklist', 'check', 'vlc_20260221_173901.jpg', 'Moving to Spain Checklist',
+     ['Choose the right visa', 'Gather your documents', 'Find a place to live', 'Register your address', 'Get your TIE card'], 'Full list + PDF planner',
+     'Moving abroad checklist for Spain: visa, documents, housing, address registration and TIE card, step by step'),
+    ('en', 2, 'en/guides/spain-packing-list', 'answer', 'f_b23.jpg', 'What to Pack for Spain in March', 'Clothes, shoes and what most people forget', 'WARM',
+     'Spain packing list for spring: what to wear in March, day and night temperatures, shoes and what to leave at home'),
+    ('fallas', 3, 'en/guides/where-to-stay-las-fallas-valencia', 'answer', 'fallas_20260313_230422.jpg', 'Las Fallas 2027: Where to Stay in Valencia', 'Best areas, prices and when to book', 'GOLD',
+     'Where to stay in Valencia for Las Fallas 2027: Old Town, Ruzafa, the beach or a quiet area on the metro'),
+    ('en', 4, 'en/guides/spanish-phrases-for-living-in-spain', 'check', 'f_b45.jpg', 'Spanish Phrases for Travelers',
+     ['¿Cuánto cuesta? How much is it?', 'No entiendo. I do not understand', 'Me duele aquí. It hurts here', 'Es una urgencia. An emergency', '¿Lo puede repetir? Can you repeat it?'], 'More phrases on the site',
+     'Useful Spanish phrases with pronunciation: at the doctor, bank, pharmacy and when renting a home'),
+    ('en', 5, 'en/guides/spain-packing-list', 'check', 'f_b12.jpg', 'Study Abroad in Spain: Packing List',
+     ['School letter and insurance', 'Photos for your cards', 'Two plug adapters', 'Medicines for the first weeks', 'One warm set for the room'], 'Full list on the site',
+     'Study abroad packing list for a semester in Spain: papers, clothes, adapters and what is cheaper to buy there'),
+    ('en', 6, 'en/guides/spanish-courses-valencia-how-to-choose-a-school', 'answer', 'f_b26.jpg', 'Learn Spanish in Valencia, Spain', 'Schools, prices and how to choose', 'LIGHT',
+     'How to learn Spanish in Spain: types of courses, language school prices in Valencia, free classes and start dates in 2027'),
+    ('en', 7, 'en/guides/valencia-in-3-days-itinerary', 'answer', 'vlc_20260221_174113.jpg', 'Valencia, Spain: What to Do in 3 Days', 'Old town, City of Arts, beach and Albufera', 'GOLD',
+     'Valencia Spain itinerary for 3 days: walking route, where to eat, prices and getting around'),
+    ('en', 8, 'en/guides/spain-itinerary-10-days', 'answer', 'f_a17.jpg', 'Madrid, Valencia and Barcelona in 10 Days', 'Spain itinerary by fast train', 'WARM',
+     '10 days in Spain by train: Madrid, Valencia and Barcelona with travel times and how many nights to stay'),
+    ('en', 9, 'en/guides/spain-road-trip-itinerary-from-valencia', 'answer', 'f_a40.jpg', 'Spain Road Trip: 7 Days from Valencia', 'Castles, walled towns and driving times', 'LIGHT',
+     'Spain road trip itinerary for a week: Peñíscola, Morella, Teruel, Albarracín and Cuenca, with driving times'),
+    ('fallas', 10, 'en/guides/las-fallas-valencia-transport-safety-tips', 'check', 'fallas_20260313_214621.jpg', 'Las Fallas 2027 Packing List',
+     ['Earplugs for the mascletà', 'Comfortable shoes', 'Warm jacket for the night', 'Power bank', 'Small bag with a zip'], 'Full tips on the site',
+     'What to bring to Las Fallas in Valencia: March weather, earplugs, shoes and small things visitors forget'),
+    ('es', 11, 'es/guias/que-llevar-en-la-maleta-viaje-a-espana', 'check', 'vlc_20260221_173827.jpg', 'Lista de maleta para viajar a España',
+     ['Documentos y copia en el móvil', 'Zapatos cómodos', 'Una capa de abrigo', 'Adaptador de enchufe', 'Batería externa'], 'Lista completa en la web',
+     'Lista de maleta para un viaje a España según la época del año: ropa, documentos y qué dejar en casa'),
+    ('fallas', 12, 'es/guias/que-son-las-fallas-de-valencia', 'answer', 'fallas_20260311_234119.jpg', 'Fallas de Valencia 2027: qué ver y cuándo', 'Fechas, actos y lo que es gratis', 'WARM',
+     'Fallas de Valencia 2027: calendario del 28 de febrero al 19 de marzo, mascletà, Ofrenda, Cremà y qué ver gratis'),
+]
+
+def zapros_row(z):
+    import pin_tpl as T
+    key, n, path, kind, src, title, a, b, desc = z
+    out = IMG / key / f'z{n}.jpg'
+    if not out.exists():
+        src = ROOT / 'tools' / 'pin_src' / src
+        im = T.checklist(src, title, a, b, center=(.5, .5)) if kind == 'check' else T.answer(src, title, a, '', getattr(T, b), (.5, .4))
+        out.parent.mkdir(parents=True, exist_ok=True)
+        im.save(out, 'JPEG', quality=82, optimize=True)
+    img = f"{BASE}/pins/img/{key}/{out.name}"
+    link = f"{BASE}/{path}?src=pin&v=z{n}" + utm(key, f'z{n}')
+    return (f"<item><title>{html.escape(title)}</title><link>{html.escape(link)}</link>"
+            f"<guid isPermaLink=\"false\">zapros-{n}</guid><pubDate>{format_datetime(ZAPROS_KOGDA)}</pubDate>"
+            f"<description>{html.escape(desc)}</description>"
+            f"<enclosure url=\"{img}\" type=\"image/jpeg\" length=\"{out.stat().st_size}\"/>"
+            f"<media:content url=\"{img}\" medium=\"image\" type=\"image/jpeg\" width=\"{W}\" height=\"{H}\"/></item>")
+
 # 18.12.2026 (Евгений «да», срочно): потолок — не больше DAY_MAX новых пинов в день на ВЕСЬ аккаунт.
 # Раньше выходило около 75 в день, новому аккаунту это грозит блокировкой домена за спам.
 #   — что и когда вышло, хранит sait/pins/queue.json (ключ «лента/имя картинки»)
@@ -339,7 +391,7 @@ SLOTS = [('en', None),
          ('en', R(r'moving-to-spain-checklist|packing|valencia-in-3-days|phrases|/en/$')),
          ('fallas', None),
          ('en', R(r'spanish-(?!phrases|citiz)|learn-spanish|studying-spanish|summer-camp|student-visa')),
-         ('es', R(r'/(?:arraigo|nacional|homolog|canje|examen-ccse|nie-|empadron|protec|visado|mudarse|primeros|como-va-lo-mio)|/es/$'))]
+         ('es', R(r'/(?:arraigo|nacional|homolog|canje|examen-ccse|nie-|empadron|protec|visado|mudarse|que-llevar|primeros|como-va-lo-mio)|/es/$'))]
 SPARE = [('en', None), ('es', None), ('fallas', None)]      # кто берёт место, если по теме дать нечего
 URL_GAP = 7
 # 24.12.2026: было 3 дня. Pinterest читает ленту раз в сутки и часть пинов на той же доске делал заново (2–3 раза).
@@ -409,6 +461,9 @@ def candidates(now):
         if now < when: continue
         cand['fallas'].append(dict(id=f'fallas/extra-{i + 1}', url=f'{BASE}/{path}', when=when, v=0,
                                    row=lambda i=i: fallas_extra_row(i)))
+    for z in ZAPROS:
+        if now >= ZAPROS_KOGDA:
+            cand[z[0]].append(dict(id=f'zapros/{z[1]}', url=f'{BASE}/{z[2]}', when=ZAPROS_KOGDA, v=0, first=1, row=lambda z=z: zapros_row(z)))
     return cand
 
 def release(cand, q, now):
@@ -430,7 +485,7 @@ def release(cand, q, now):
             if key == 'news' and now - c['when'] > datetime.timedelta(days=NEWS_FRESH): continue
             t = last.get(c['url'])
             if t and now - datetime.datetime.fromisoformat(t) < datetime.timedelta(days=URL_GAP): continue
-            rank = (poezdka(key, c['url']), c['v'] == 0, c['when'])   # сначала поездки (EN), потом новые статьи, потом новые картинки старых
+            rank = (c.get('first', 0), poezdka(key, c['url']), c['v'] == 0, c['when'])   # сначала поездки (EN), потом новые статьи, потом новые картинки старых
             if best is None or rank > best[0]: best = (rank, c)
         return best and best[1]
 

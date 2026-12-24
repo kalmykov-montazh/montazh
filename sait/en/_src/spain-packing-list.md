@@ -1,6 +1,7 @@
 title: Spain packing list by season: what to wear and what to bring in spring, summer, autumn and winter
 description: What to pack for Spain in every season, with average temperatures in Madrid, Barcelona, Valencia and Seville, a checklist for each season, the plug type and what you can buy there
 date: 2026-12-23
+updated: 2026-12-24
 tema: Travel
 kind: guide
 cta: esim, hotels, insurance2, storage, clothes
@@ -51,6 +52,32 @@ Mornings are cool and lunch in the sun feels like summer, so clothes in layers w
 - Sunglasses and sunscreen from April
 
 If you are coming to Valencia for [Las Fallas](/en/guides/what-are-las-fallas-valencia-explained) in March, add earplugs and cotton clothes you do not mind getting smoky. My [Fallas tips](/en/guides/las-fallas-valencia-transport-safety-tips) have the full list for those days.
+
+## What to pack for Spain in March
+
+March is a month of two halves in one day. In Valencia it is around 18–20 °C in the afternoon and 8–10 °C at night, while Madrid and the inland towns feel colder in the morning. One jacket that you can take off and carry works better than a heavy coat.
+
+- Light jacket for the evening and a thin jumper under it
+- Three or four T-shirts and one long-sleeved top
+- Long trousers and trainers that can handle a wet street
+- Compact umbrella and sunglasses in the same bag
+- Earplugs and a power bank if you come for Las Fallas
+
+The sea is still cold in March, so most visitors only walk along the beach. A swimsuit makes sense if your hotel has a heated pool.
+
+## Study abroad in Spain: what to bring for a semester
+
+For a few months the clothes list stays almost the same, because you will do laundry every week. Papers and small things for the room take more thought.
+
+- Passport, acceptance letter from the school and your insurance policy, printed and saved on your phone
+- Passport-size photos for the residence card and the transport card
+- Medicines for the first weeks, with the prescription
+- Two plug adapters and a small extension lead from home, so one adapter charges everything
+- Flip-flops for a shared bathroom
+- One warm set for the evenings, since many rooms have weak heating in winter
+- One smart outfit for a dinner or an interview
+
+Bedding, towels, hangers and kitchen things are cheap in Spain, and it is easier to buy them after you see the room. My guide to [studying Spanish in Valencia for 9 months](/en/guides/cost-of-studying-spanish-in-valencia-9-months) shows how much a room, food and transport cost.
 
 ## Summer, June to August
 
