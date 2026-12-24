@@ -194,3 +194,5 @@
 2026-12-24 | https://kalmykovgroup.com/de/gepaeckaufbewahrung-valencia | 
 2026-12-24 | https://kalmykovgroup.com/nl/auto-huren-spanje-zonder-creditcard | 
 2026-12-24 | https://kalmykovgroup.com/de/mietwagen-spanien-ohne-kreditkarte | 
+2026-12-24 | https://kalmykovgroup.com/polezno/vnzh-po-rabote-posle-vremennoy-zashchity | 
+2026-12-24 | https://kalmykovgroup.com/polezno/ua/vnzh-po-rabote-posle-vremennoy-zashchity | 
