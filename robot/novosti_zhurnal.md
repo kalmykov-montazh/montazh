@@ -106,3 +106,4 @@
 - 24.12 09:33 | экономика ek1: постов нет (ПОСТОВ: 0, ПРИЧИНА: за ночь не нашлось сильной новой темы: бензин, скидка на топливо в январе и свет в Сочельник в канал)
 - 24.12 12:36 | календарь забастовок: проверен, записей 5, изменилось: barcelona-security, saerco-atc, barajas-baggage, road-january
 - 24.12 12:36 | EN/ES: EN обновил «Barcelona airport security strike called off: no stoppages on 24 or 31 December» / ES обновил «Desconvocada la huelga de seguridad en El Prat: sin paros el 24 ni el 31 de diciembre» | проверка: скрипт чисто
+- 24.12 13:37 | экономика ek2: постов нет (ПОСТОВ: 0, ПРИЧИНА: сильной новой темы после 9:20 в найденном нет: пенсии из сегодняшнего BOE и скидка на топливо уже вы)
