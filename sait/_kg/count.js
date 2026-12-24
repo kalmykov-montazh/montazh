@@ -86,7 +86,7 @@ export async function tooManyAll() {
   return false;
 }
 
-function clientIp(request) {
+export function clientIp(request) {
   // сайт идёт через хостинг NetX: настоящий адрес — первый в X-Forwarded-For
   const xff = (request.headers.get('x-forwarded-for') || '').split(',')[0].trim();
   return xff || request.headers.get('cf-connecting-ip') || '';

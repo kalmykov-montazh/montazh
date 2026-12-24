@@ -100,6 +100,21 @@ for (const key of keys) { const e = { BOT_KV: kv({}) }; const x = await GO.onReq
 // 24.12.2026: Yesim обещали «код покажется после перехода» и срок до 28.02, на сайте партнёра этого нет. Код пишем сами
 for (const f of fs.readdirSync(S, { recursive: true })) if (/\.html$/.test(String(f)) && /code is shown after you click|código aparece al hacer clic/.test(fs.readFileSync(path.join(S, String(f)), 'utf8'))) bad.push('Yesim: код по ссылке не показывается, писать YESIMX: ' + f);
 for (const f of fs.readdirSync(S, { recursive: true })) if (/\.(html|json)$/.test(String(f)) && fs.statSync(path.join(S, String(f))).isFile() && fs.readFileSync(path.join(S, String(f)), 'utf8').includes('kiwitaxi/BZ25O3ly')) bad.push('ссылка остаётся на tpk.ro (Avast): ' + f);
+// 24.12.2026: робот и проверки накручивали клики в Travelpayouts (Omio, 837 за день). Человек всегда попадает к партнёру
+{ const TP = await import(D + '/functions/go/tp/[[path]].js'), bylo = globalThis.caches, f0 = globalThis.fetch, M = new Map(); let kl = 0;
+  globalThis.caches = { default: { match: async r => M.has(r.url) ? new Response(M.get(r.url)) : undefined, put: async (r, x) => { M.set(r.url, await x.text()); } } };
+  globalThis.fetch = async () => { kl++; return new Response(null, { status: 302, headers: { Location: 'https://www.omio.com/?clickid=' + kl } }); };
+  const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/140.0 Safari/537.36';
+  const hod = async (ip, code = 'scakTqoP', q = '', ua = UA) => (await TP.onRequestGet({ params: { path: ['omio', code] }, request: new Request('https://kalmykovgroup.com/go/tp/omio/' + code + q, { headers: { 'User-Agent': ua, 'X-Forwarded-For': ip } }) })).headers.get('location') || '';
+  let vse = true; const est = l => { if (!l.startsWith('https://www.omio.com/?clickid=')) vse = false; };
+  est(await hod('1.1.1.1')); est(await hod('1.1.1.1')); ok(kl === 1, 'Travelpayouts: повтор одного человека дал новый клик');
+  est(await hod('1.1.1.2')); ok(kl === 2, 'Travelpayouts: второй живой человек не засчитан');
+  for (let i = 0; i < 20; i++) { est(await hod('2.2.2.' + i, 'scakTqoP', '?chk=1')); est(await hod('3.3.3.' + i, 'scakTqoP', '', 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)')); }
+  ok(kl === 2, 'Travelpayouts: проверка ?chk=1 или робот дали клик: ' + kl);
+  for (let i = 0; i < 837; i++) est(await hod('10.0.' + (i >> 8) + '.' + (i & 255))); ok(kl <= 12, 'Travelpayouts: накрутка со сменой адреса прошла, кликов ' + kl);
+  for (let i = 0; i < 30; i++) est(await hod('4.4.4.4', 'code' + i)); for (let i = 0; i < 30; i++) est(await hod('5.5.5.5', 'code' + i)); ok(kl <= 12 + 30 + 8, 'Travelpayouts: обход всех ссылок с одного адреса дал кликов ' + kl);
+  ok(vse, 'Travelpayouts: человек не попал к партнёру'); console.log('Travelpayouts: 837 заходов робота и обходы ссылок, новых кликов', kl);
+  globalThis.caches = bylo; globalThis.fetch = f0; }
 const st2 = async (src, ua) => { let k = []; const x = await GO.onRequestGet({ params: { key: 'yuristy' }, env: { BOT_KV: kv({}) }, request: new Request('https://kalmykovgroup.com/go/yuristy?src=' + src, { headers: { 'User-Agent': ua } }), waitUntil() {} }); return x.headers.get('location'); };
 ok(/ig-?s03/.test(await st2('ig-s03', 'Instagram 300')), 'сторис Instagram: метка потерялась'); ok(/fb-?s03/.test(await st2('ig-s03', '[FB_IAB/FB4A;FBAV/490.0;]')), 'сторис Facebook: метка не поменялась');
 console.log('ссылок /go/ проверено:', keys.size); console.log(bad.length ? 'НАЙДЕНО ' + bad.length + ':\n' + bad.join('\n') : 'КАНАЛЫ, РАССЫЛКИ И ССЫЛКИ В ПОРЯДКЕ'); process.exit(bad.length ? 1 : 0);
