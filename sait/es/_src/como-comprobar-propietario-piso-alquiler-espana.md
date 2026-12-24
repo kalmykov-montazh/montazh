@@ -24,7 +24,7 @@ La nota simple es un extracto del Registro de la Propiedad. En ella ves quién e
 ## Qué más comprobar
 
 1. El documento del propietario al firmar. Compara el nombre con el de la nota simple. Es una práctica habitual y nadie se ofende por pedirlo
-2. El catastro en sede.catastro.gob.es, gratis: la superficie y el año de construcción deben coincidir con el anuncio
+2. El catastro en www.sedecatastro.gob.es, gratis: la superficie y el año de construcción deben coincidir con el anuncio
 3. El certificado de eficiencia energética. Es obligatorio para alquilar, y su letra (de la A a la G) debe aparecer en el anuncio
 
 Para repasar qué puede y qué no puede pedirte un casero, tienes el artículo sobre las [normas del alquiler para propietarios](/es/guias/propietario-alquiler-espana-2027-normas). El texto legal es la [Ley 29/1994 de Arrendamientos Urbanos](https://www.boe.es/eli/es/l/1994/11/24/29).

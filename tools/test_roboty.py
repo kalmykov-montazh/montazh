@@ -150,6 +150,19 @@ _rt.lenty = lambda: _z
 if not _rt.nayti({}, _t0) or _rt.nayti({f'2026-12-23 srochno x{i}': 'ok' for i in range(2)}, _t0) or _rt.nayti({}, _t0.replace(hour=23)): bad.append('радар транспорта: предел в день или часы не работают')
 for _x in ('Huelga de médicos en Madrid', 'Ryanair convoca elecciones', 'El metro de Madrid estrena trenes', 'Muere un hombre en el aeropuerto de Sevilla'):
     if _rt.klyuch(_x): bad.append(f'радар транспорта взял лишнее: {_x} {_rt.klyuch(_x)}')
+# 24.12.2026: правка готовой страницы без исходника: ближайшая сборка вернула бы старый текст (так чуть не стёрлись правила аренды с 8.10.2026). Править _src/*.md
+import html as _html
+def _pl(x): return re.sub(r'\W+', '', _html.unescape(re.sub(r'<[^>]+>', '', x))).lower()
+for _src, _gde in (('sait/en/_src', 'sait/en/guides'), ('sait/es/_src', 'sait/es/guias'), ('sait/polezno/_src', 'sait/polezno'), ('sait/polezno/_src_ua', 'sait/polezno/ua'), ('sait/nl/_src', 'sait/nl'), ('sait/de/_src', 'sait/de')):
+    for _p in Path(_src).glob('*.md'):
+        _h = Path(_gde, _p.stem + '.html')
+        if not _h.exists(): continue
+        _t = _pl(re.sub(r'<(script|style).*?</\1>', '', _h.read_text('utf-8'), flags=re.S))
+        for _l in _p.read_text('utf-8').split('\n---\n', 1)[-1].splitlines():
+            _l = re.sub(r'^(\d+[.)]|[-•>#]+)\s+', '', _l.strip())
+            if len(_l) < 60 or _l.startswith(('|', '![', 'Реклама', '[')): continue
+            _l = re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', _l)
+            if _pl(_l) not in _t: bad.append(f'{_h}: текст не как в исходнике {_p.name}: «{_l[:70]}»'); break
 # 24.12.2026: карта для Google Новостей: 2 последних дня, без старых
 import datetime as _dt
 with _tf.TemporaryDirectory() as _d:

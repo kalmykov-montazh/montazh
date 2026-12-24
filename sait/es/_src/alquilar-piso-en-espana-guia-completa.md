@@ -153,7 +153,7 @@ Además de la renta, normalmente pagas:
 - internet, con contrato a tu nombre
 - a veces, la tasa de basuras, si el propietario te la repercute
 
-La comunidad y el IBI suelen ser del propietario. Se pueden repercutir al inquilino, pero solo por escrito en el contrato y con el importe anual.
+La comunidad suele ser del propietario. Se puede repercutir al inquilino, pero solo por escrito en el contrato y con el importe anual. En los contratos firmados desde el 8 de octubre de 2026 el IBI no se puede repercutir al inquilino.
 
 Si el propietario deja los recibos a su nombre y te los reclama, que te enseñe las facturas reales.
 
@@ -181,9 +181,10 @@ Si el contrato es de vivienda habitual según la LAU:
 
 1. Puedes irte en cualquier momento **pasados los primeros 6 meses**
 2. Tienes que avisar al propietario con al menos **30 días** de antelación, por escrito, para que quede constancia
-3. Solo hay indemnización si está en el contrato: **1 mensualidad por cada año que quede** de contrato, y los periodos inferiores a un año se calculan en proporción
+3. En los contratos firmados **desde el 8 de octubre de 2026** no hay indemnización (Real Decreto-ley 29/2026)
+4. En los anteriores solo la hay si está en el contrato: **1 mensualidad por cada año que quede**, y los periodos inferiores a un año se calculan en proporción
 
-Ejemplo: renta de 900 € y quedan 8 meses de contrato, la indemnización es de 600 €. Si el contrato no tiene esa cláusula, el propietario solo puede exigir el preaviso de 30 días y no hay indemnización.
+Ejemplo con un contrato antiguo: renta de 900 € y quedan 8 meses, la indemnización es de 600 €. Si el contrato no tiene esa cláusula, solo tienes que avisar con 30 días.
 
 Irte antes de los 6 meses ya es incumplir el contrato. En ese caso el propietario puede reclamarte la renta hasta completar los 6 meses (o hasta que alquile el piso a otro inquilino), más la indemnización del contrato, si la hay.
 
@@ -255,7 +256,7 @@ En la actualización anual, un máximo del 2 % (real decreto-ley 29/2026, vigent
 
 ### ¿Se puede romper el contrato de alquiler antes de tiempo?
 
-Sí, pasados los primeros 6 meses y avisando al propietario con 30 días. La indemnización es de un máximo de 1 mes por cada año que quede, y solo si está en el contrato.
+Sí, pasados los primeros 6 meses y avisando al propietario con 30 días. En los contratos firmados desde el 8 de octubre de 2026 no hay indemnización. En los anteriores es de un máximo de 1 mes por cada año que quede, y solo si está en el contrato.
 
 ### ¿En cuánto tiempo tiene que devolverme la fianza el propietario?
 

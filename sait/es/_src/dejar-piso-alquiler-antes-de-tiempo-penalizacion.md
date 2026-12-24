@@ -11,9 +11,11 @@ Cuando llevas al menos 6 meses en un piso de alquiler, puedes irte antes de que 
 
 ## Cuándo se paga penalización
 
-Solo se paga si tu contrato lo dice. Si no hay ninguna cláusula, no debes nada más. Si la hay, la cantidad es una mensualidad por cada año que quede de contrato, y los periodos de menos de un año se calculan en proporción.
+Mira primero la fecha de tu contrato. Si se firmó a partir del 8 de octubre de 2026, no hay indemnización por irte así, aunque el contrato la mencione. Es una regla nueva del Real Decreto-ley 29/2026.
 
-Imagina que pagas 1.000 € al mes, firmaste por un año y te vas a los 6 meses. Queda medio año, así que la penalización es de 500 €.
+En los contratos anteriores solo se paga si el contrato lo dice. Si no hay ninguna cláusula, no debes nada más. Si la hay, la cantidad es una mensualidad por cada año que quede de contrato, y los periodos de menos de un año se calculan en proporción.
+
+Imagina que tu contrato es antiguo, pagas 1.000 € al mes, firmaste por un año y te vas a los 6 meses. Queda medio año, así que la penalización es de 500 €.
 
 ## Si te vas antes de los 6 meses
 

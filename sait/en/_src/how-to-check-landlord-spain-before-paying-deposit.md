@@ -22,7 +22,7 @@ A nota simple is an extract from the Property Registry. It shows who owns the fl
 ## What else to check
 
 1. The landlord's ID when you sign. Compare the name with the nota simple. This is normal practice and nobody will be offended
-2. The cadastre at sede.catastro.gob.es, free of charge. The floor area and year of construction should match the listing
+2. The cadastre at www.sedecatastro.gob.es, free of charge. The floor area and year of construction should match the listing
 3. The energy certificate. It is required when a flat is rented out, and its rating (from A to G) should appear in the listing
 
 ## Signs of a scam

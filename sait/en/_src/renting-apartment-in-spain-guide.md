@@ -153,7 +153,7 @@ Besides rent you usually pay:
 - internet, separately, with a contract in your name
 - sometimes a rubbish charge (tasa de basuras), if the landlord passes it on to you
 
-The building fee (comunidad) and the property tax (IBI) are usually paid by the landlord. They can be passed on to the tenant, but only in writing in the contract and with the annual amount stated.
+The building fee (comunidad) is usually paid by the landlord. It can be passed on to the tenant, but only in writing in the contract and with the annual amount stated. In contracts signed on or after 8 October 2026 the property tax (IBI) cannot be passed on to the tenant.
 
 If the landlord wants to keep the bills in their name and charge you, ask to see the real invoices rather than "around €100 a month".
 
@@ -181,9 +181,10 @@ If the contract is a permanent-home contract under the LAU:
 
 1. You can leave at any moment **after the first 6 months**
 2. You must give the landlord at least **30 days' notice**, in writing so you have proof
-3. A penalty applies only if the contract includes one: **1 month of rent for each remaining year** of the contract, with a partial year counted proportionally
+3. In contracts signed **on or after 8 October 2026** there is no compensation to pay (Royal Decree-Law 29/2026)
+4. In older contracts you pay it only if the contract includes it: **1 month of rent for each remaining year**, with a partial year counted proportionally
 
-Example: rent €900, 8 months left on the contract, so the penalty is €600. If the contract has no penalty clause, the landlord can only require the 30 days' notice, and there is no penalty.
+Example with an older contract: rent €900, 8 months left, so the compensation is €600. If the contract has no such clause, all you owe is the 30 days' notice.
 
 Leaving before 6 months is a breach of the contract. The landlord can then claim rent up to 6 months (or until a new tenant moves in) plus the contractual penalty, if there is one.
 
@@ -255,7 +256,7 @@ At the annual update, by no more than 2% (royal decree-law 29/2026, valid until 
 
 ### Can I end a rental contract early?
 
-Yes, after the first 6 months, with 30 days' notice to the landlord. The penalty is at most 1 month of rent for each remaining year, and only if the contract includes it.
+Yes, after the first 6 months, with 30 days' notice to the landlord. Contracts signed on or after 8 October 2026 carry no penalty for this. In older ones it is at most 1 month of rent for each remaining year, and only if the contract includes it.
 
 ### How long does the landlord have to return the deposit?
 

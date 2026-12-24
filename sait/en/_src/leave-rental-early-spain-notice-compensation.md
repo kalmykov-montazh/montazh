@@ -11,9 +11,11 @@ Once you have lived in a rented home for at least 6 months, you can leave before
 
 ## When you owe compensation
 
-You pay compensation only if your contract says so. If there is no such clause, you owe nothing extra. If there is one, the amount is one month's rent for each year left on the contract, and part of a year is counted in proportion.
+Check the date of your contract first. If it was signed on or after 8 October 2026, you owe no compensation for leaving this way, even if the contract mentions one. This rule comes from Royal Decree-Law 29/2026.
 
-Let's say the rent is €1,000 a month, you signed for one year and you leave after 6 months. Half a year is left, so the compensation is €500.
+In older contracts you pay compensation only if the contract says so. If there is no such clause, you owe nothing extra. If there is one, the amount is one month's rent for each year left on the contract, and part of a year is counted in proportion.
+
+Let's say you have an older contract, the rent is €1,000 a month, you signed for one year and you leave after 6 months. Half a year is left, so the compensation is €500.
 
 ## If you leave before 6 months
 
