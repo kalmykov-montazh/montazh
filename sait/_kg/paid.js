@@ -151,6 +151,29 @@ export const PAID = {
     url: 'https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05?prefilled_promo_code=FALLAS2027',
     file: 'Guide-Las-Fallas-2027-Valencia-Kalmykov-Group.pdf',
   },
+  // 24.12.2026: три английских PDF, которые раньше были только на Etsy («да» Евгения 23:20, упор под Pinterest).
+  // Файлы: /setfile movingen, /setfile phrasesen, /setfile valenciaen
+  movingen: {
+    title: 'Moving to Spain Checklist and Planner 2027 (EN)',
+    price: '7,90 €', live: false, web: true, lang: 'en',
+    plink: 'plink_1UqKSc3Ip4no8kRhnFKNiPeB',
+    url: 'https://buy.stripe.com/4gM8wI6Le4w51x86ym1wY0k',
+    file: 'Moving-to-Spain-Checklist-2027-Kalmykov-Group.pdf',
+  },
+  phrasesen: {
+    title: 'Spanish Cheat Sheet for Living in Spain, 100 phrases (EN)',
+    price: '6,90 €', live: false, web: true, lang: 'en',
+    plink: 'plink_1UqKTt3Ip4no8kRhJqjs2xuH',
+    url: 'https://buy.stripe.com/fZu5kw2uY3s18ZA1e21wY0l',
+    file: 'Spanish-Cheat-Sheet-for-Living-in-Spain-Kalmykov-Group.pdf',
+  },
+  valenciaen: {
+    title: 'Valencia in 3 Days Travel Guide 2027 (EN)',
+    price: '6,90 €', live: false, web: true, lang: 'en',
+    plink: 'plink_1UqKUw3Ip4no8kRhxTKPXVJn',
+    url: 'https://buy.stripe.com/5kQbIUc5yfaJb7IaOC1wY0m',
+    file: 'Spain-Travel-Guide-Valencia-3-Days-Kalmykov-Group.pdf',
+  },
   // 10.12.2026: гайд «Покупка жилья в Испании 2027» RU + UA + калькулятор (Google Таблицы). Файлы: /setfile pokupka (RU) и /setfile pokupkaua (UA)
   pokupka: {
     title: 'Гайд «Покупка жилья в Испании 2027»',
