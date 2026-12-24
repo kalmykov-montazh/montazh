@@ -6,18 +6,21 @@
    "type": "airport",
    "start": "2026-12-04",
    "end": "2027-01-07",
-   "status": "off",
+   "status": "planned",
    "where_en": "Barcelona–El Prat Airport",
    "where_es": "Aeropuerto de Barcelona-El Prat",
    "who_en": "Security screening staff (I-SEC, called by CSIF)",
    "who_es": "Vigilantes de los controles de seguridad (I-SEC, convoca CSIF)",
-   "note_en": "Called off on the night of 22 December after a deal between CSIF and I-SEC. The January dates are suspended and depend on the company keeping the agreement, so check again around 30 December",
-   "note_es": "Desconvocada la noche del 22 de diciembre tras un acuerdo entre CSIF e I-SEC. Los paros de enero quedan suspendidos y dependen de que la empresa cumpla, así que conviene volver a mirar hacia el 30 de diciembre",
+   "note_en": "There are no stoppages on 23, 24 and 31 December after a deal between CSIF and I-SEC. The January strike days up to 7 January are suspended but depend on the company keeping the agreement, so check again before you fly",
+   "note_es": "No hay paros los días 23, 24 y 31 de diciembre tras un acuerdo entre CSIF e I-SEC. Los días de huelga de enero hasta el día 7 quedan suspendidos pero dependen de que la empresa cumpla el acuerdo, así que conviene volver a mirar antes de volar",
    "src": [
     "https://www.ultimahora.es/noticias/comunidades/2026/12/23/2775779/desconvocan-huelga-vigilantes-del-aeropuerto-barcelona-tras-acuerdo-entre-partes.html",
     "https://www.publico.es/economia/desconvocada-huelga-trabajadores-filtros-seguridad-aeropuerto-barcelona.html",
     "https://www.democrata.es/economia/desconvocada-huelga-controles-seguridad-aeropuerto-barcelona/",
-    "https://metropoliabierta.elespanol.com/el-pulso-de-la-ciudad/20261223/desconvocan-huelga-vigilantes-aeropuerto-barcelona-acuerdo-partes/1003742822947_0.html"
+    "https://metropoliabierta.elespanol.com/el-pulso-de-la-ciudad/20261223/desconvocan-huelga-vigilantes-aeropuerto-barcelona-acuerdo-partes/1003742822947_0.html",
+    "https://www.telecinco.es/noticias/catalunya/20261223/fin-huelga-vigilantes-aeropuerto-barcelona_18_021039429.html",
+    "https://elfolio.es/huelga-aeropuerto-barcelona-navidad/",
+    "https://www.que.es/2026/12/23/huelga-aeropuerto-el-prat-desconvocada"
    ]
   },
   {
@@ -38,7 +41,8 @@
     "https://www.estrelladigital.es/sociedad/consumo/huelga-controladores-saerco-navidad-servicios-minimos-aeropuertos-derechos-pasajeros/20261220194500455406.html",
     "https://www.que.es/2026/12/20/huelga-controladores-saerco-navidad/",
     "https://www.democrata.es/en/economy/strikes-at-airports-on-christmas-2026-the-eight-affected-airports-and-passengers-rights/",
-    "https://www.travelextra.ie/christmas-strike-alerts-at-eight-spanish-airports/"
+    "https://www.travelextra.ie/christmas-strike-alerts-at-eight-spanish-airports/",
+    "https://rtvc.es/vuelos-navidad-canarias-32423-movimientos-23-diciembre-2026"
    ]
   },
   {
@@ -59,7 +63,8 @@
     "https://www.aeropuertosenred.com/noticias/aeropuerto-barcelona/las-huelgas-que-afectan-a-los-aeropuertos-espanoles-esta-navidad/",
     "https://www.volclaim.com/en/air-travel-news/christmas-2026-airport-strikes-calendar.html",
     "https://pixidia.com/en/madrid-barajas-baggage-strike-2027/",
-    "https://www.catalunyainfo.com/en/guides/strikes-spain/"
+    "https://www.catalunyainfo.com/en/guides/strikes-spain/",
+    "https://elcierredigital.com/economia/huelgas-hacen-peligrar-navidad-retrasos-aeropuertos-parones-repartidores-personal-seguridad"
    ]
   },
   {
@@ -78,7 +83,9 @@
     "https://www.autonocion.com/huelga-indefinida-camiones-autobuses-15-enero-jubilacion-anticipada/",
     "https://www.camionactualidad.es/destacadas-noticias/item/11906-huelga-transporte-indefinida-15-enero-2027",
     "https://telefonos.es/huelga-transporte-23-24-diciembre-desconvocada-paquete",
-    "https://herqles.com/2026/12/16/huelga-indefinida-transporte-15-enero/"
+    "https://herqles.com/2026/12/16/huelga-indefinida-transporte-15-enero/",
+    "https://www.hosteltur.com/180658_los-sindicatos-de-transporte-convocan-una-huelga-estatal-de-autobuses-a-partir-del-15-de-enero.html",
+    "https://cronicasdelaaxarquia.com/sociedad/hoy-no-hay-huelga-autobuses-sindicatos-aplazan-convocan-otra-indefinida-desde-15-enero"
    ]
   },
   {
