@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-24T19:01Z",
+ "obnovleno": "2026-12-24T19:21Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 13 свежих",
-  "RTVE: 0 подходящих из 36 свежих",
-  "El País: 0 подходящих из 0 свежих",
-  "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 0 подходящих из 6 свежих",
+  "EFE: 0 подходящих из 12 свежих",
+  "RTVE: 0 подходящих из 46 свежих",
+  "El País: 0 подходящих из 2 свежих",
+  "El Mundo: 0 подходящих из 3 свежих",
+  "20minutos: 0 подходящих из 7 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -103,46 +103,6 @@
      "zagolovok": "El Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud y su portavoz lo omite en la última rueda de prensa del año",
      "ssylka": "https://elpais.com/espana/madrid/2026-12-24/el-gobierno-de-ayuso-aprueba-426-millones-mas-para-quiron-y-ribera-salud-y-su-portavoz-lo-omite-en-la-ultima-rueda-de-prensa-del-ano.html",
      "vremya": "2026-12-24T14:06Z"
-    }
-   ]
-  },
-  {
-   "tema": "La DGT amplía los plazos de todos los trámites telemáticos tras el ciberataque sufrido hace unos días - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-24T13:21Z",
-   "poslednee": "2026-12-24T13:21Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxORFp1TXZmOWdqUW51QU9OWjR3ZTdnRmJiQ2IwQVFkdVJXTkpxQ1I0TVplR0VlMElzU1dfVU53ejlIVVFzLVNldk5JbDRKa3phV0NYUG54dkR0aEZTMGhSTHk2Q2hUOGh3X2JrTEo4VEl0cFdWc19iVzFwa21kZVliTVhIUkk5RHBkNWJBREdCRHRQdjNvYXMxYjN4YlZTWExJeUVvMDBrcUVTSjdN?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "La DGT amplía los plazos de todos los trámites telemáticos tras el ciberataque sufrido hace unos días - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORFp1TXZmOWdqUW51QU9OWjR3ZTdnRmJiQ2IwQVFkdVJXTkpxQ1I0TVplR0VlMElzU1dfVU53ejlIVVFzLVNldk5JbDRKa3phV0NYUG54dkR0aEZTMGhSTHk2Q2hUOGh3X2JrTEo4VEl0cFdWc19iVzFwa21kZVliTVhIUkk5RHBkNWJBREdCRHRQdjNvYXMxYjN4YlZTWExJeUVvMDBrcUVTSjdN?oc=5",
-     "vremya": "2026-12-24T13:21Z"
-    }
-   ]
-  },
-  {
-   "tema": "Ya tenemos jersey navideño feo de Microsoft y hasta los copos de nieve son de Excel",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-24T13:10Z",
-   "poslednee": "2026-12-24T13:10Z",
-   "ssylki": [
-    "https://www.20minutos.es/tecnologia/fabricantes/jerseis-navidenos-feos-microsoft-2026-excel-clippy_7077512_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Ya tenemos jersey navideño feo de Microsoft y hasta los copos de nieve son de Excel",
-     "ssylka": "https://www.20minutos.es/tecnologia/fabricantes/jerseis-navidenos-feos-microsoft-2026-excel-clippy_7077512_0.html",
-     "vremya": "2026-12-24T13:10Z"
     }
    ]
   }
