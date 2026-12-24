@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+24.12 Оливковое масло у производителей подешевело на 41 | https://kalmykovgroup.com/novosti/2026-12-24-olivkovoe-maslo-u-proizvoditeley-podeshevelo-na-41-za-god | коротко
 24.12 Речь короля и новый премьер | https://kalmykovgroup.com/novosti/2026-12-24-segodnya-v-9-vechera-rech-korolya-a-s-28-go-vstrechi-o-novom | полная
 24.12 ДГТ продлила сроки штрафов и прав | https://kalmykovgroup.com/novosti/2026-12-24-iz-za-kiberataki-dgt-prodlila-sroki-po-shtrafam-i-voditelski | полная
 24.12 Взлом Endesa данные клиентов | https://kalmykovgroup.com/novosti/2026-12-24-u-klientov-endesa-ukrali-imena-telefony-i-nomera-dokumentov | полная
@@ -38,4 +39,3 @@
 15.12 Инфляция и аренда INE | https://kalmykovgroup.com/novosti/2026-12-15-inflyatsiya-v-ispanii-upala-do-4-pensii-vyrastut-na-3-5 | коротко
 15.12 Самым маленьким пенсиям прибавят больше | https://kalmykovgroup.com/novosti/2026-12-15-segodnya-utverzhdayut-pensii-na-2027-god-malenkim-pribavyat | полная
 14.12 Выселений за квартал меньше | https://kalmykovgroup.com/novosti/2026-12-14-vyseleniy-iz-za-dolgov-po-arende-na-40-8-menshe-chem-god-naz | полная
-14.12 Умер Паскуаль Марагаль | https://kalmykovgroup.com/novosti/2026-12-14-umer-paskual-maragal-mer-barselony-vremen-olimpiady-1992-god | полная
