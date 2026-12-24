@@ -18,7 +18,30 @@ def razdel(put):
     return f'uslugi-{ua}'
 
 
+def dopisat():
+    """24.12.2026: сборка EN/ES стирала из карты страницы поездок, магазинов и калькуляторов, а русские страницы партнёров
+    (растаможка, мебель, перевод денег…) в неё вообще не попадали: 15 страниц Google в карте не видел. Теперь всё, что открыто
+    для поиска (canonical на саму себя, нет noindex), дописывается само перед раскладкой по разделам."""
+    p = os.path.join(SAIT, 'sitemap.xml'); s = open(p, encoding='utf-8').read()
+    est = set(re.findall(r'<loc>([^<]+)</loc>', s)); add = []
+    for d, papki, files in os.walk(SAIT):
+        papki[:] = [x for x in papki if not x.startswith('_') and x != 'functions']
+        for f in files:
+            if not f.endswith('.html') or f in ('404.html', 'legal.html'): continue
+            t = open(os.path.join(d, f), encoding='utf-8', errors='ignore').read()
+            c = re.search(r'<link rel="canonical" href="(https://kalmykovgroup\.com[^"]*)"', t)
+            if not c or c.group(1) in est or re.search(r'<meta[^>]+name="robots"[^>]+noindex', t): continue
+            put = c.group(1)[len('https://kalmykovgroup.com'):]
+            rel = os.path.relpath(os.path.join(d, f), SAIT).replace(os.sep, '/')
+            if rel in ((put + 'index.html').lstrip('/'), put.lstrip('/') + '.html'): add.append(c.group(1)); est.add(c.group(1))
+    if add:
+        s = re.sub(r'\s*</urlset>\s*$', '', s) + ''.join(f'\n  <url><loc>{u}</loc></url>' for u in sorted(add)) + '\n</urlset>\n'
+        open(p, 'w', encoding='utf-8').write(s); print('в карту сайта дописано:', len(add), ' '.join(sorted(add)))
+    return add
+
+
 def main():
+    dopisat()
     s = open(os.path.join(SAIT, 'sitemap.xml'), encoding='utf-8').read()
     kuchi = {r: [] for r in RAZDELY}
     for blok, loc in re.findall(r'(<url>\s*<loc>([^<]+)</loc>.*?</url>)', s, re.S):

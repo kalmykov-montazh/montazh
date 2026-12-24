@@ -430,12 +430,11 @@ def article(a, items, lang='ru', ua_ok=False):
         else: body_lines.append(l)
     body = '\n'.join(body_lines)
     ad_html = f'<br><span style="font-size:11px;color:#8a94a0">{esc(ad)}</span>' if ad else ''
-    same = [x for x in items if x['slug'] != a['slug'] and x['tema'] == a['tema']]
-    other = [x for x in items if x['slug'] != a['slug'] and x['tema'] != a['tema']]
+    import pohozhie; blizkie = pohozhie.podobrat(a, items, 6)   # 24.12.2026: близкие по смыслу, на каждую статью есть ссылка
     if lang == 'uk':  # 26.11.2026: в украинской статье — украинские заголовки и украинские версии, где они есть
-        more = ''.join(f'<a href="/polezno/{"ua/" if (UA_SRC / (x["slug"] + ".md")).exists() else ""}{x["slug"]}">→ {esc(x.get("ua_title") or x["title"])}</a>' for x in (same + other)[:5])
+        more = ''.join(f'<a href="/polezno/{"ua/" if (UA_SRC / (x["slug"] + ".md")).exists() else ""}{x["slug"]}">→ {esc(x.get("ua_title") or x["title"])}</a>' for x in blizkie)
     else:
-        more = ''.join(f'<a href="/polezno/{x["slug"]}">→ {esc(x["title"])}</a>' for x in (same + other)[:5])
+        more = ''.join(f'<a href="/polezno/{x["slug"]}">→ {esc(x["title"])}</a>' for x in blizkie)
     more += ''.join(f'<a href="{u}">→ {esc(t)} (гайд с PDF)</a>' for u, t in GAIDY[:2])
     return (head(a['title'], a.get('description', ''), canon, ld, alt_links(a, ua_ok)) +
             f'<body><div class="w"><a class="back" href="/polezno/">← Полезное</a>\n'

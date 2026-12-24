@@ -11,7 +11,7 @@ from sitemap_razdely import razdel, RAZDELY
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 SITE, TOK = 'https://kalmykovgroup.com/', os.environ['GSC_TOKEN']
 CSV, MD = os.path.join(ROOT, 'robot/gsc_status.csv'), os.path.join(ROOT, 'robot/gsc_ne_vzyal.md')
-LIMIT = int(os.environ.get('GSC_LIMIT', '600'))   # у Google 2 000 проверок в день и 600 в минуту
+LIMIT = int(os.environ.get('GSC_LIMIT', '1500'))   # у Google 2 000 проверок в день и 600 в минуту
 now = datetime.datetime.now(datetime.timezone.utc); today = now.date().isoformat()
 
 
@@ -32,6 +32,21 @@ def karta():
         if dn is None or dn >= 7: api('PUT', base + '/' + urllib.parse.quote(p, safe='')); out.append(f'{p}: {"не читали" if dn is None else f"{dn} дн."} → отправлена заново')
         else: out.append(f'{p}: читали {dn} дн. назад')
     return out
+
+
+def zakryt_ochered(vzyato):
+    """24.12.2026: строки robot/indeksaciya_ochered.md, которые Google уже взял сам, закрываем здесь: задачи не тратят на них время и квоту.
+    Формат тот же, что пишут задачи: «дата | адрес | ДД.ММ уже в индексе». Возвращает (закрыто, ждут)."""
+    p = os.path.join(ROOT, 'robot/indeksaciya_ochered.md')
+    if not os.path.exists(p): return 0, 0
+    out, n, zhdut = [], 0, 0
+    for l in open(p, encoding='utf-8').read().split('\n'):
+        m = re.match(r'(\d{4}-\d\d-\d\d \| (https://\S+) \|)\s*$', l)
+        if m and m.group(2) in vzyato: l = f'{m.group(1)} {today[8:10]}.{today[5:7]} уже в индексе'; n += 1
+        elif m: zhdut += 1
+        out.append(l)
+    if n: open(p, 'w', encoding='utf-8').write('\n'.join(out))
+    return n, zhdut
 
 
 def main():
@@ -66,6 +81,7 @@ def main():
     for x in rows:
         if x['vzyal'] == 'нет': t += f'- {x["url"]} | {x["status"]} | Google заходил: {x["zahodil"] or "нет"} | не взято с {x["s_daty"]}\n'
     open(MD, 'w', encoding='utf-8').write(t); print(t[:1500])
+    print('очередь: закрыто, ждут', zakryt_ochered({x['url'] for x in rows if x['vzyal'] == 'да'}))
 
 
 if __name__ == '__main__': main()

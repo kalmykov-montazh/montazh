@@ -19,14 +19,14 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with: {ref: "${{ github.ref_name }}"}
+      - run: python3 tools/sitemap_razdely.py   # 18.12.2026: карта сайта по разделам; 24.12.2026: первым, он дописывает потерянные страницы
       - run: python3 tools/llms_build.py
-      - run: python3 tools/sitemap_razdely.py   # 18.12.2026: карта сайта по разделам
       - name: Коммит
         run: |
           git config user.name "llms-robot"
           git config user.email "llms-robot@users.noreply.github.com"
-          git add sait/llms.txt sait/llms-full.txt sait/sitemap-*.xml
+          git add sait/llms.txt sait/llms-full.txt sait/sitemap*.xml
           git diff --cached --quiet && exit 0
           git commit -m "llms.txt: обновил карту для нейросетей"
-          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 7; done
-          exit 1
+          bash tools/otpravit.sh

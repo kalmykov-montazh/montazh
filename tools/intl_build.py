@@ -679,7 +679,9 @@ def article_page(lang, a, items):
     if fq: ld = [ld, fq]
     head = page_head(lang, a['title'] + ' | Kalmykov Group', a.get('description', ''), canon, alts,
                      f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n')
-    more = [x for x in items if x['slug'] != a['slug']][:4]
+    import pohozhie   # 24.12.2026: близкие гайды вместо одних и тех же последних статей
+    gaidy = [x for x in items if x['kind'] != 'news']
+    more = pohozhie.podobrat(a, gaidy, 4) + [x for x in items if x['kind'] == 'news' and x['slug'] != a['slug']][:1]
     more_html = ''.join(f'<li><a href="{art_url(lang, x["slug"])}"><b>{esc(x["title"])}</b></a></li>' for x in more)
     kind = u['news_lbl'] if a['kind'] == 'news' else u['guide_lbl']
     return (head + '<body class="v-c"><div class="wrap">'

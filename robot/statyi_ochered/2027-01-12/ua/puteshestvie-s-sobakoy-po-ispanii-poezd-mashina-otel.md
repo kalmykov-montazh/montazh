@@ -1,5 +1,6 @@
 title: Подорож із собакою Іспанією: потяг, авто, готель і що взяти з собою
 description: Як возити собаку Іспанією у 2027 році: правила й ціна Renfe для собак до 40 кг, перевезення в авто, готелі з тваринами, документи, пляжі та список речей
+sources: El Español, собаки до 40 кг у потягах Renfe, 21.07.2026 | https://www.elespanol.com/mascotario/20260721/oficial-perros-kilos-pueden-subir-trenes-espana-partir-hoy-euros/1003744328840_0.html; Cronista, вимоги Renfe | https://www.cronista.com/espana/actualidad-es/renfe-permite-perros-de-hasta-40-kilos-en-sus-trenes-todos-los-requisitos-para-viajar-con-tu-mascota/; eDreams, тварини в потягах Іспанії | https://www.edreams.es/our-brand/news/guia-mascotas-tren/
 ---
 З 21 липня 2026 року собака вагою до 40 кілограмів може їхати з вами майже в будь-якому потязі Renfe. У швидкісних і далеких потягах за неї доплачують **40 євро**, а в потягах середньої відстані та Avant собаці купують звичайний квиток. Місць мало, на весь потяг лише 2 великі собаки, тому квиток беріть заздалегідь.
 

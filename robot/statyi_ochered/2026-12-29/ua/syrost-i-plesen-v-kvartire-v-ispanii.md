@@ -1,5 +1,6 @@
 title: Холодно й волого у квартирі в Іспанії взимку: що купити і який осушувач обрати
 description: Чому взимку в іспанській квартирі вогко, як перевірити вологість, скільки провітрювати, коли потрібен осушувач і скільки він бере світла. Хто платить за плісняву, мешканець чи господар
+sources: Wwwhatsnew, осушувачі й норми вологості, листопад 2026 року | https://wwwhatsnew.com/2026/11/13/deshumidificador-cuando-compensa-tipos-consumo/; OCU, як вибрати осушувач | https://www.ocu.org/vivienda-y-energia/equipamiento-hogar/informe/deshumidificadores-elegir; Xataka, осушувачі 2026 року | https://www.xataka.com/seleccion/mejores-deshumidificadores-para-hogar-2026-cinco-modelos-recomendados-109-euros
 ---
 Якщо взимку у вашій іспанській квартирі пітніють вікна, а в кутках з’являються чорні цятки, у домі надто волого. Нормою вважають вологість нижче 60%, а краще від 30 до 50%. Біля моря без опалення її часто більше, і самою ганчіркою з хлоркою це не вирішити, бо пліснява повернеться.
 

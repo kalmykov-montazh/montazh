@@ -78,6 +78,34 @@ import subprocess as _sp, tempfile as _tf, os as _os, glob as _gl
 for _w in _gl.glob('.github/workflows/*.yml'):
     if '--autostash && git push' in open(_w, encoding='utf-8').read():
         bad.append(f'{_w}: свой цикл отправки, нужен tools/otpravit.sh')
+    _t = open(_w, encoding='utf-8').read()   # 24.12.2026: ещё 5 роботов по расписанию отправляли своим циклом, при неудаче запуск был «успешный»
+    if 'schedule:' in _t and re.search(r'git pull[^\n]*rebase[^\n]*&&\s*git push', _t) and not _w.endswith('radar-rss.yml'):
+        bad.append(f'{_w}: свой цикл отправки, нужен tools/otpravit.sh')
+# 24.12.2026: карта сайта: всё, что открыто для поиска, в ней есть (сборка EN/ES стирала страницы, партнёров не было совсем)
+sys.path.insert(0, 'tools')
+import sitemap_razdely as _sr, shutil as _sh2
+with _tf.TemporaryDirectory() as _d:
+    _os.makedirs(_d + '/mebel'); _os.makedirs(_d + '/_kg'); _can = '<link rel="canonical" href="https://kalmykovgroup.com%s">'
+    for _n, _h in (('index.html', _can % '/'), ('mebel/index.html', _can % '/mebel/'), ('mebel/ua.html', _can % '/mebel/ua'), ('zakryto.html', '<meta name="robots" content="noindex">' + _can % '/zakryto'), ('kopiya.html', _can % '/')):
+        open(f'{_d}/{_n}', 'w', encoding='utf-8').write(_h)
+    open(_d + '/sitemap.xml', 'w').write('<urlset>\n  <url><loc>https://kalmykovgroup.com/</loc></url>\n</urlset>\n')
+    _st, _sr.SAIT = _sr.SAIT, _d; _add = _sr.dopisat(); _e2 = _sr.dopisat(); _sr.SAIT = _st
+    if sorted(_add) != ['https://kalmykovgroup.com/mebel/', 'https://kalmykovgroup.com/mebel/ua'] or _e2:
+        bad.append(f'карта сайта дописывается не так: {_add} {_e2}')
+# 24.12.2026: «Ещё по теме»: на каждую статью ведёт хотя бы одна соседняя, себя не показываем
+import pohozhie as _ph
+_it = [dict(slug=f's{i:02d}', title=f'статья номер {i} про аренду', description='', date=f'2026-12-{i + 1:02d}') for i in range(12)]
+_na = {x['slug'] for a in _it for x in _ph.podobrat(a, _it, 5)}
+if len(_na) != 12 or any(a in _ph.podobrat(a, _it, 5) or len(_ph.podobrat(a, _it, 5)) != 5 for a in _it): bad.append('pohozhie.podobrat: есть статьи без ссылок')
+# 24.12.2026: у украинской статьи в очереди свои подписи источников (вышедшие проверяет ssylki_yazyk): 23.12 русские слова поправили в готовой странице, первая же сборка их вернула
+for _r in Path('robot/statyi_ochered').glob('*/ru/*.md'):
+    _u = Path(str(_r).replace('/_src/', '/_src_ua/').replace('/ru/', '/ua/')); _m = re.search(r'^sources:(.*)$', _r.read_text('utf-8').split('\n---\n')[0], re.M)
+    if _m and _u.exists() and re.search('[а-яё]{4}', ' '.join(x.split('|')[0] for x in _m.group(1).split(';')), re.I) and not re.search(r'^sources:', _u.read_text('utf-8').split('\n---\n')[0], re.M):
+        bad.append(f'{_u}: нет строки sources по-украински, на странице вылезут русские подписи')
+# 24.12.2026: рубрики новостей: «автономы» не транспорт, «дорогой ужин» не дорога
+import kg_v2 as _kg
+for _z, _t2 in (('Автономы с оборотом до 85 000 € смогут сдавать НДС раз в год', 'dengi'), ('Рождественский ужин самый дорогой в Европе', 'zhizn'), ('Аренда авто в аэропорту', 'transport'), ('Кибератака на дорожную службу', 'transport')):
+    if _kg.topic_by_text(_z)[0] != _t2: bad.append(f'рубрика не та: {_z} → {_kg.topic_by_text(_z)[0]}')
 with _tf.TemporaryDirectory() as _d:
     _o = _os.path.abspath('tools/otpravit.sh')
     _sh = f"""set -e; cd {_d}; export GIT_AUTHOR_NAME=t GIT_AUTHOR_EMAIL=t@t GIT_COMMITTER_NAME=t GIT_COMMITTER_EMAIL=t@t PAUZA=0

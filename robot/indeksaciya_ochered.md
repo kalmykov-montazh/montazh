@@ -116,7 +116,7 @@
 2026-12-18 | https://kalmykovgroup.com/polezno/gde-kupit-tehniku-deshevle-v-ispanii | 
 2026-12-18 | https://kalmykovgroup.com/polezno/kak-proverit-hozyaina-kvartiry-v-ispanii | 
 2026-12-18 | https://kalmykovgroup.com/polezno/nalog-pri-pokupke-kvartiry-valensiya | 
-2026-12-18 | https://kalmykovgroup.com/polezno/rasprodazhi-v-ispanii-yanvar-2027 | 
+2026-12-18 | https://kalmykovgroup.com/polezno/rasprodazhi-v-ispanii-yanvar-2027 | 24.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/polezno/sezd-so-semnoy-kvartiry-ranshe-sroka | 
 2026-12-18 | https://kalmykovgroup.com/polezno/skolko-deneg-nuzhno-chtoby-zaehat-v-kvartiru-valensiya | 
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/chto-derzhat-doma-na-sluchay-otklyucheniya-sveta | 
@@ -125,7 +125,7 @@
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/podarki-na-den-koroley-6-yanvarya-v-ispanii | 
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/sezd-so-semnoy-kvartiry-ranshe-sroka | 
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/shkola-ispanskogo-gde-govoryat-po-russki | 
-2026-12-18 | https://kalmykovgroup.com/polezno/ua/skolko-deneg-nuzhno-chtoby-zaehat-v-kvartiru-valensiya | 
+2026-12-18 | https://kalmykovgroup.com/polezno/ua/skolko-deneg-nuzhno-chtoby-zaehat-v-kvartiru-valensiya | 24.12 уже в индексе
 2026-12-19 | https://kalmykovgroup.com/en/guides/landlord-keeping-deposit-until-deregistered-spain | 19.12 уже в индексе
 2026-12-19 | https://kalmykovgroup.com/es/guias/devolucion-fianza-alquiler-baja-padron | 19.12 уже в индексе
 2026-12-19 | https://kalmykovgroup.com/polezno/vnzh-posle-zashchity-bez-kontrakta | 21.12 уже в индексе
@@ -151,19 +151,19 @@
 2026-12-21 | https://kalmykovgroup.com/en/guides/arraigo-spain-2027-residence-permit | 21.12 уже в индексе
 2026-12-21 | https://kalmykovgroup.com/en/guides/basic-bank-account-spain | 21.12 уже в индексе
 2026-12-21 | https://kalmykovgroup.com/es/guias/cuenta-de-pago-basica-espana | 21.12 уже в индексе
-2026-12-21 | https://kalmykovgroup.com/es/guias/como-va-lo-mio-nacionalidad-dehu | 
+2026-12-21 | https://kalmykovgroup.com/es/guias/como-va-lo-mio-nacionalidad-dehu | 24.12 уже в индексе
 2026-12-21 | https://kalmykovgroup.com/polezno/pereoformit-svet-na-sebya-v-semnoy-kvartire | 22.12 уже в индексе
 2026-12-21 | https://kalmykovgroup.com/polezno/ua/pereoformit-svet-na-sebya-v-semnoy-kvartire | 22.12
-2026-12-21 | https://kalmykovgroup.com/en/guides/change-electricity-contract-name-spain-rental | 
-2026-12-21 | https://kalmykovgroup.com/es/guias/cambiar-titular-luz-piso-alquiler | 
+2026-12-21 | https://kalmykovgroup.com/en/guides/change-electricity-contract-name-spain-rental | 24.12 уже в индексе
+2026-12-21 | https://kalmykovgroup.com/es/guias/cambiar-titular-luz-piso-alquiler | 24.12 уже в индексе
 2026-12-21 | https://kalmykovgroup.com/polezno/arraigo-dlya-ukraintsev-posle-vremennoy-zashchity | 21.12 запрошено
 2026-12-21 | https://kalmykovgroup.com/polezno/ua/arraigo-dlya-ukraintsev-posle-vremennoy-zashchity | 21.12 запрошено
-2026-12-22 | https://kalmykovgroup.com/en/guides/spain-strikes-calendar | 
-2026-12-22 | https://kalmykovgroup.com/es/guias/huelgas-espana-calendario | 
+2026-12-22 | https://kalmykovgroup.com/en/guides/spain-strikes-calendar | 24.12 уже в индексе
+2026-12-22 | https://kalmykovgroup.com/es/guias/huelgas-espana-calendario | 24.12 уже в индексе
 2026-12-22 | https://kalmykovgroup.com/polezno/ispaniya-za-10-dney-marshrut | 
-2026-12-22 | https://kalmykovgroup.com/polezno/ua/ispaniya-za-10-dney-marshrut | 
-2026-12-22 | https://kalmykovgroup.com/en/guides/spain-itinerary-10-days | 
-2026-12-22 | https://kalmykovgroup.com/es/guias/espana-en-10-dias-ruta-en-tren | 
+2026-12-22 | https://kalmykovgroup.com/polezno/ua/ispaniya-za-10-dney-marshrut | 24.12 уже в индексе
+2026-12-22 | https://kalmykovgroup.com/en/guides/spain-itinerary-10-days | 24.12 уже в индексе
+2026-12-22 | https://kalmykovgroup.com/es/guias/espana-en-10-dias-ruta-en-tren | 24.12 уже в индексе
 2026-12-22 | https://obmen-gagarina.site/korysne/poyizdka-do-krakova-z-kharkova | 
 2026-12-22 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-krakova-z-kharkova | 
 2026-12-23 | https://kalmykovgroup.com/polezno/chto-vzyat-v-ispaniyu-spisok-veshchey | 

@@ -23,6 +23,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with: {ref: "${{ github.ref_name }}"}
       - name: Проверить карточки
         id: k
         continue-on-error: true
@@ -38,10 +39,7 @@ jobs:
           git config user.email "robot@kalmykovgroup.com"
           git add robot/katalogi.md
           git commit -q -m "Каталоги $(date +%d.%m)" || exit 0
-          for i in 1 2 3; do
-            git pull -q --rebase origin main && git push -q origin HEAD:main && break
-            sleep 5
-          done
+          bash tools/otpravit.sh main
       - name: Итог
         if: steps.k.outcome == 'failure'
         run: |
