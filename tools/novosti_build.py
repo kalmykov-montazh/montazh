@@ -60,7 +60,13 @@ def bez_fc(paras):
         if ls: out.append(ls)
     return out
 
+def opechatki(t):
+    """24.12.2026: файлы новостей с Диска читаются каждый запуск, поэтому правка готовой страницы затиралась. Чиним на входе."""
+    return t.replace('екотрибутивн', 'еконтрибутивн')
+
+
 def parse(text):
+    text = opechatki(text)
     lines = text.replace('\r\n', '\n').replace('﻿', '').split('\n')
     meta, i = {}, 0
     while i < len(lines) and (lines[i].startswith('@') or not lines[i].strip()):
@@ -119,6 +125,7 @@ def ua_titles_api(items):
 
 def parse_extra(text):
     """Файл «Новости сайт/ДД.ММ тема.txt»: разделы @что делать: / @подробнее: / @источники: (строки «ссылка | название»)"""
+    text = opechatki(text)
     sec, out = None, {'todo': [], 'more': [], 'src': []}
     cur = []
     def flush():
