@@ -183,8 +183,11 @@
 2026-12-17 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-berlina-z-kharkova | 
 2026-12-20 | https://obmen-gagarina.site/korysne/poyizdka-do-rymu-z-kharkova | 
 2026-12-20 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-rymu-z-kharkova | 
-2026-12-22 | https://obmen-gagarina.site/korysne/poyizdka-do-krakova-z-kharkova | 
+2026-12-22 | https://obmen-gagarina.site/korysne/poyizdka-do-krakova-z-kharkova | 24.12 запрошено
 2026-12-22 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-krakova-z-kharkova | 
+2026-12-24 | https://obmen-gagarina.site/ru/kurs-dolara-kharkiv | 
+2026-12-24 | https://obmen-gagarina.site/ru/kurs-yevro-kharkiv | 
+2026-12-24 | https://obmen-gagarina.site/ru/korysne/yaku-valyutu-braty-za-kordon | 
 2026-12-24 | https://kalmykovgroup.com/nl/boottocht-albufera-valencia | 
 2026-12-24 | https://kalmykovgroup.com/de/bootsfahrt-albufera-valencia | 
 2026-12-24 | https://kalmykovgroup.com/nl/bagage-opslag-valencia | 
