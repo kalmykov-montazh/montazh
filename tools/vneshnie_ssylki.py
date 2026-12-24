@@ -20,10 +20,12 @@ for f in glob.glob('sait/**/*.html', recursive=True):
         if u.startswith('/go/'): u = BASE + u
         if '//kalmykovgroup.com/go/' in u: u = u.split('?')[0].split('#')[0] + '?chk=1'
         if u.startswith('http') and not SVOI.search(u):
-            u = u.split('#')[0]; U[u].add(f[5:])
+            u = u.split('#')[0]
+            if 'stripe.com' in u or 'etsy.com' in u or 'amazon.' in u: u = re.sub(r'[?&](utm_\w+|src)=[^&]*', '', u); u = u if '?' in u else u.replace('&', '?', 1)   # одна страница с разными метками — одна строка
+            U[u].add(f[5:])
             t = html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', vnutri))).strip()
             if t: POD[u][yaz(f[5:])][t[:110]] += 1
-for k, x in json.load(open('reklama/uslugi.json', encoding='utf-8')).items() if os.path.exists('reklama/uslugi.json') else []:   # реклама в каналах и комментариях, даже если на сайте кнопки нет
+for k, x in json.load(open('reklama/uslugi.json', encoding='utf-8'))['uslugi'].items() if os.path.exists('reklama/uslugi.json') else []:   # реклама в каналах и комментариях, даже если на сайте кнопки нет
     if isinstance(x, dict) and x.get('status') == 'работает' and k not in ('novosti', 'ekonomika'):
         u = f'{BASE}/go/{k}?chk=1'; U[u].add('реклама'); POD[u]['реклама'][x.get('nazvanie', '')[:110]] += 1
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36',
