@@ -48,6 +48,10 @@ def metki(u, put, e, b):
         r += ' ОСТАЛСЯ НА tpk.ro. ТЕКСТ: ' + re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', t))).strip()[:900] + ' АДРЕСА: ' + ' '.join(sorted(set(re.findall(r'https?://[^"'+"'"+r'<>\s\\]{5,200}', html.unescape(b))))[:15])
     if r: METKI[u] = r
 
+ZASHCHITA = {'401', '403', '429', '503', 'не ответил'}
+PARTN = re.compile(r'kalmykovgroup\.com/go/|tp\.media|awin1|addrevenue|tradedoubler|anrdoezrs|dpbolvw|tkqlhce|jdoqocy|discovercars|amazon\.|sovrn|stripe\.com|etsy\.com')
+chist = lambda e: re.sub(r'https?://(www\.)?', '', e).split('?')[0][:90]
+
 def odna(u):
     for popytka in (1, 2):
         try:
