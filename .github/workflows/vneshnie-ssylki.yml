@@ -1,0 +1,21 @@
+name: Сайт — открываются ли сайты партнёров и источников
+
+# 24.12.2026, «да» Евгения: проверка внешних ссылок сайта. Только чтение, без ключей и без Диска. Запуск вручную.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  proverka:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Открыть все ссылки
+        run: |
+          python3 tools/vneshnie_ssylki.py > out.txt 2>&1 || echo "EXIT $?" >> out.txt
+          cat out.txt
