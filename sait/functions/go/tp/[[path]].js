@@ -14,7 +14,7 @@ export async function onRequestGet({ params, request }) {
   const key = new Request(`https://kalmykovgroup.com/__tpcache/${sub}/${code}/${erid}`);
   const rt = sub === 'aviasales' ? new URL(request.url).searchParams.get('r') || '' : '';
   const hit = await cache.match(key);
-  if (hit) { const loc = await hit.text(); if (loc) return go(flight(loc, rt)); }
+  if (hit) { const loc = await hit.text(); if (loc) return go(strana(flight(loc, rt))); }
   let loc = '', url = short;
   try {
     for (let i = 0; i < 3; i++) {
@@ -29,7 +29,7 @@ export async function onRequestGet({ params, request }) {
   if (/^https:\/\/tp\.media\//.test(loc)) {
     await cache.put(key, new Response(loc, { headers: { 'Cache-Control': 'max-age=604800' } }));
   }
-  return go(flight(loc, rt));
+  return go(strana(flight(loc, rt)));
 }
 
 // 20.12.2026: вместо главной Aviasales — поиск рейса (r=VLC1401ROM1). Меняем только путь в адресе назначения u, партнёрские метки не трогаем
@@ -40,6 +40,18 @@ function flight(loc, rt) {
     const t = direct ? u : new URL(u.searchParams.get('u') || 'x:');
     if (!/(^|\.)aviasales\.[a-z]+$/.test(t.hostname)) return loc;
     t.pathname = '/search/' + rt;
+    if (!direct) u.searchParams.set('u', t.toString());
+    return u.toString();
+  } catch (e) { return loc; }
+}
+
+// 24.12.2026: у Sputnik8 страницы «вся Испания» больше нет (404), ведём на Валенсию. Меняем только путь в адресе назначения u
+export function strana(loc) {
+  try {
+    const u = new URL(loc), direct = /(^|\.)sputnik8\.com$/.test(u.hostname);
+    const t = direct ? u : new URL(u.searchParams.get('u') || 'x:');
+    if (!/(^|\.)sputnik8\.com$/.test(t.hostname) || !/^\/ru\/spain\/?$/.test(t.pathname)) return loc;
+    t.pathname = '/ru/valencia';
     if (!direct) u.searchParams.set('u', t.toString());
     return u.toString();
   } catch (e) { return loc; }
