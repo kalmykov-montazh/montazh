@@ -1,16 +1,56 @@
 {
- "obnovleno": "2026-12-24T08:33Z",
+ "obnovleno": "2026-12-24T08:54Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 7 свежих",
-  "RTVE: 0 подходящих из 55 свежих",
-  "El País: 0 подходящих из 1 свежих",
-  "El Mundo: 0 подходящих из 1 свежих",
-  "20minutos: 0 подходящих из 13 свежих",
+  "EFE: 0 подходящих из 8 свежих",
+  "RTVE: 0 подходящих из 33 свежих",
+  "El País: 0 подходящих из 0 свежих",
+  "El Mundo: 1 подходящих из 3 свежих",
+  "20minutos: 0 подходящих из 8 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "España vivirá una Nochebuena y Navidad soleadas, aunque con nieblas en el interior, y hasta 25ºC en el Mediterráneo",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-24T08:50Z",
+   "poslednee": "2026-12-24T08:50Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/24/6b2cdceee85ece72668b456e.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "España vivirá una Nochebuena y Navidad soleadas, aunque con nieblas en el interior, y hasta 25ºC en el Mediterráneo",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/24/6b2cdceee85ece72668b456e.html",
+     "vremya": "2026-12-24T08:50Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Seguridad Social paga una ayuda a la familia para los gastos del entierro: así es el auxilio por defunción y quién puede pedirlo",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Expansión"
+   ],
+   "pervoe": "2026-12-24T08:31Z",
+   "poslednee": "2026-12-24T08:31Z",
+   "ssylki": [
+    "https://www.expansion.com/economia/2026/12/24/seguridad-social-paga-ayuda-familia-gastos-entierro-asi-auxilio-defuncion-pedirlo.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Expansión",
+     "zagolovok": "La Seguridad Social paga una ayuda a la familia para los gastos del entierro: así es el auxilio por defunción y quién puede pedirlo",
+     "ssylka": "https://www.expansion.com/economia/2026/12/24/seguridad-social-paga-ayuda-familia-gastos-entierro-asi-auxilio-defuncion-pedirlo.html",
+     "vremya": "2026-12-24T08:31Z"
+    }
+   ]
+  },
   {
    "tema": "Las medidas para ahorrar más de 3.000 € y combatir el frío invernal en tu vivienda",
    "izdaniy": 1,
