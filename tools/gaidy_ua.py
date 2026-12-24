@@ -64,6 +64,7 @@ def main():
         h = re.sub(r'(<meta (?:name="description"|property="og:description") content=")[^"]*', lambda m: m.group(1) + desc, h)
         h = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + title, h)
         h = h.replace(f'<link rel="canonical" href="{B}{slug}">', f'<link rel="canonical" href="{B}{slug}-ua">').replace(f'og:url" content="{B}{slug}"', f'og:url" content="{B}{slug}-ua"')
+        h = h.replace(f'/img/og/gaid-{key}.jpg', f'/img/og/gaid-{key}-ua.jpg')  # 24.12.2026: своя картинка для ссылки на украинском
         h = h.replace('<html lang="ru"', '<html lang="uk"', 1).replace('<a class="back" href="/">', '<a class="back" href="/ua">')
         # шапка — с готовой украинской страницы, кнопки языков — на эту же статью
         hd = re.search(r'<header class="kg-top">.*?</header>', (G / 'vnzh-posle-vremennoy-zashchity-ua.html').read_text(encoding='utf-8'), re.S).group(0).replace('vnzh-posle-vremennoy-zashchity', slug)
