@@ -1,31 +1,39 @@
 {
- "obnovleno": "2026-12-24T09:34Z",
+ "obnovleno": "2026-12-24T09:54Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 11 свежих",
-  "RTVE: 0 подходящих из 55 свежих",
-  "El País: 0 подходящих из 1 свежих",
-  "El Mundo: 1 подходящих из 5 свежих",
-  "20minutos: 2 подходящих из 18 свежих",
-  "Europa Press: 0 подходящих из 0 свежих",
+  "EFE: 1 подходящих из 10 свежих",
+  "RTVE: 0 подходящих из 58 свежих",
+  "El País: 1 подходящих из 5 свежих",
+  "El Mundo: 1 подходящих из 6 свежих",
+  "20minutos: 2 подходящих из 22 свежих",
+  "Europa Press: 2 подходящих из 3 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
    "tema": "El PSOE estudiará acudir al Constitucional si se prohíben las lenguas en el Congreso - EFE - Agencia de noticias",
-   "izdaniy": 2,
+   "izdaniy": 3,
    "izdaniya": [
     "20minutos",
-    "EFE"
+    "EFE",
+    "Europa Press"
    ],
-   "pervoe": "2026-12-24T08:41Z",
+   "pervoe": "2026-12-24T08:14Z",
    "poslednee": "2026-12-24T09:24Z",
    "ssylki": [
+    "https://www.europapress.es/nacional/noticia-psoe-critica-alvarez-toledo-actuar-buena-marquesa-reducir-asignaciones-partidos-congreso-20261224091407.html",
     "https://www.20minutos.es/nacional/psoe-estudiara-acudir-constitucional-si-se-prohiben-las-lenguas-congreso_7077456_0.html",
     "https://www.20minutos.es/nacional/psoe-estudiara-acudir-constitucional-si-se-prohiben-las-lenguas-congreso_7077456_0.html",
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSkpHZDZ4WEpoZlB6bFFpR3FmUERWSzJ4cXZvbUhPNVNxblZZdkFyUmpOVkpRbEMxOFppWU5aTlNzUEVXMUUzckRsZjNiU1hFSERJWVh2SzhFbDVZM1V0eC01Wlc2T0FvZFZCWWhmcnIwTVBBN3k2VU5aZlphVkF4Z3RnRDhULTNqcXBRNDdxWlMxZ2tGUzhZRVQ3TzlmX0t2Z1dFVlpR?oc=5"
    ],
    "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
+     "ssylka": "https://www.europapress.es/nacional/noticia-psoe-critica-alvarez-toledo-actuar-buena-marquesa-reducir-asignaciones-partidos-congreso-20261224091407.html",
+     "vremya": "2026-12-24T08:14Z"
+    },
     {
      "izd": "20minutos",
      "zagolovok": "El PSOE estudiará acudir al TC si se prohíben las lenguas en el Congreso: \"Las nacionalidades se tienen que ver reflejadas\"",
@@ -43,6 +51,26 @@
      "zagolovok": "El PSOE estudiará acudir al Constitucional si se prohíben las lenguas en el Congreso - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSkpHZDZ4WEpoZlB6bFFpR3FmUERWSzJ4cXZvbUhPNVNxblZZdkFyUmpOVkpRbEMxOFppWU5aTlNzUEVXMUUzckRsZjNiU1hFSERJWVh2SzhFbDVZM1V0eC01Wlc2T0FvZFZCWWhmcnIwTVBBN3k2VU5aZlphVkF4Z3RnRDhULTNqcXBRNDdxWlMxZ2tGUzhZRVQ3TzlmX0t2Z1dFVlpR?oc=5",
      "vremya": "2026-12-24T09:24Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud y su portavoz lo omite en la última rueda de prensa del año",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-24T09:39Z",
+   "poslednee": "2026-12-24T09:39Z",
+   "ssylki": [
+    "https://elpais.com/espana/madrid/2026-12-24/el-gobierno-de-ayuso-aprueba-426-millones-mas-para-quiron-y-ribera-salud-y-su-portavoz-lo-omite-en-la-ultima-rueda-de-prensa-del-ano.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud y su portavoz lo omite en la última rueda de prensa del año",
+     "ssylka": "https://elpais.com/espana/madrid/2026-12-24/el-gobierno-de-ayuso-aprueba-426-millones-mas-para-quiron-y-ribera-salud-y-su-portavoz-lo-omite-en-la-ultima-rueda-de-prensa-del-ano.html",
+     "vremya": "2026-12-24T09:39Z"
     }
    ]
   },
