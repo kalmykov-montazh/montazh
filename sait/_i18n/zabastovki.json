@@ -11,8 +11,8 @@
    "where_es": "Aeropuerto de Barcelona-El Prat",
    "who_en": "Security screening staff (I-SEC, called by CSIF)",
    "who_es": "Vigilantes de los controles de seguridad (I-SEC, convoca CSIF)",
-   "note_en": "There are no stoppages on 23, 24 and 31 December after a deal between CSIF and I-SEC. The January strike days up to 7 January are suspended but depend on the company keeping the agreement, so check again before you fly",
-   "note_es": "No hay paros los días 23, 24 y 31 de diciembre tras un acuerdo entre CSIF e I-SEC. Los días de huelga de enero hasta el día 7 quedan suspendidos pero dependen de que la empresa cumpla el acuerdo, así que conviene volver a mirar antes de volar",
+   "note_en": "The stoppages of 23 and 24 December were called off after a deal between CSIF and I-SEC. Reports differ on whether 31 December is definitively cancelled, and the January days depend on that deal being closed and kept, with a meeting due on 30 December. Check again before you fly",
+   "note_es": "Los paros del 23 y 24 de diciembre se desconvocaron tras un acuerdo entre CSIF e I-SEC. Las informaciones difieren sobre si el 31 de diciembre está anulado de forma definitiva, y los días de enero dependen de que el acuerdo se cierre y se cumpla, con una reunión prevista el 30 de diciembre. Conviene volver a mirar antes de volar",
    "src": [
     "https://www.ultimahora.es/noticias/comunidades/2026/12/23/2775779/desconvocan-huelga-vigilantes-del-aeropuerto-barcelona-tras-acuerdo-entre-partes.html",
     "https://www.publico.es/economia/desconvocada-huelga-trabajadores-filtros-seguridad-aeropuerto-barcelona.html",
@@ -20,7 +20,9 @@
     "https://metropoliabierta.elespanol.com/el-pulso-de-la-ciudad/20261223/desconvocan-huelga-vigilantes-aeropuerto-barcelona-acuerdo-partes/1003742822947_0.html",
     "https://www.telecinco.es/noticias/catalunya/20261223/fin-huelga-vigilantes-aeropuerto-barcelona_18_021039429.html",
     "https://elfolio.es/huelga-aeropuerto-barcelona-navidad/",
-    "https://www.que.es/2026/12/23/huelga-aeropuerto-el-prat-desconvocada"
+    "https://www.que.es/2026/12/23/huelga-aeropuerto-el-prat-desconvocada",
+    "https://absolutviajes.com/barcelona/la-huelga-de-los-vigilantes-de-seguridad-de-el-prat-se-suspende-el-100-del-servicio-vuelve-en-nochebuena",
+    "https://www.catalunyapress.es/articulo/sucesos/2026-12-23/6143067-desconvocan-huelga-vigilantes-prat"
    ]
   },
   {
@@ -42,7 +44,8 @@
     "https://www.que.es/2026/12/20/huelga-controladores-saerco-navidad/",
     "https://www.democrata.es/en/economy/strikes-at-airports-on-christmas-2026-the-eight-affected-airports-and-passengers-rights/",
     "https://www.travelextra.ie/christmas-strike-alerts-at-eight-spanish-airports/",
-    "https://rtvc.es/vuelos-navidad-canarias-32423-movimientos-23-diciembre-2026"
+    "https://rtvc.es/vuelos-navidad-canarias-32423-movimientos-23-diciembre-2026",
+    "https://www.que.es/2026/12/18/huelga-controladores-sevilla-navidad/"
    ]
   },
   {
@@ -64,7 +67,8 @@
     "https://www.volclaim.com/en/air-travel-news/christmas-2026-airport-strikes-calendar.html",
     "https://pixidia.com/en/madrid-barajas-baggage-strike-2027/",
     "https://www.catalunyainfo.com/en/guides/strikes-spain/",
-    "https://elcierredigital.com/economia/huelgas-hacen-peligrar-navidad-retrasos-aeropuertos-parones-repartidores-personal-seguridad"
+    "https://elcierredigital.com/economia/huelgas-hacen-peligrar-navidad-retrasos-aeropuertos-parones-repartidores-personal-seguridad",
+    "https://www.transportes.gob.es/aviacion-civil/informacion-util-al-pasajero/huelga-servicios-minimos"
    ]
   },
   {
@@ -104,6 +108,25 @@
     "https://www.camionactualidad.es/destacadas-noticias/item/11906-huelga-transporte-indefinida-15-enero-2027",
     "https://telefonos.es/huelga-transporte-23-24-diciembre-desconvocada-paquete",
     "https://herqles.com/2026/12/16/huelga-indefinida-transporte-15-enero/"
+   ]
+  },
+  {
+   "id": "barcelona-facilities",
+   "type": "airport",
+   "start": "2026-12-21",
+   "end": "",
+   "status": "planned",
+   "where_en": "Barcelona–El Prat Airport",
+   "where_es": "Aeropuerto de Barcelona-El Prat",
+   "who_en": "Airport facility security guards (I-SEC), open-ended",
+   "who_es": "Vigilantes de las instalaciones del aeropuerto (I-SEC), indefinida",
+   "note_en": "An open-ended strike was called from 21 December by a group of I-SEC guards other than the screening checkpoint staff. It is not confirmed whether stoppages are taking place",
+   "note_es": "Hay una huelga indefinida convocada desde el 21 de diciembre por un grupo de vigilantes de I-SEC distinto del de los controles de seguridad. No está confirmado si se están haciendo paros",
+   "src": [
+    "https://elfolio.es/huelga-aeropuerto-barcelona-navidad-2026/",
+    "https://www.aeropuertosenred.com/noticias/aeropuerto-barcelona/las-huelgas-que-afectan-a-los-aeropuertos-espanoles-esta-navidad/",
+    "https://airkarma.fr/es/calendario-huelgas-aereas",
+    "https://reclamea.com/guias/huelga-aeropuerto-barcelona/"
    ]
   }
  ]

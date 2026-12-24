@@ -1,20 +1,25 @@
-title: Huelga de transporte por carretera 23 y 24 de diciembre 2026 en España
-description: CCOO mantiene la huelga de autobuses y mercancías del 23 y 24 de diciembre. El martes 15 se decide si sigue. Qué hacer si viajas en Navidad.
+title: Huelga de autobuses del 24 de diciembre desconvocada: nuevo paro indefinido el 15 de enero
+description: No hay huelga de autobuses en Nochebuena. Los sindicatos convocan un paro indefinido de autobuses y mercancías desde el 15 de enero de 2027.
 date: 2026-12-14
 tema: Travel
 kind: news
-cta: transfer, car
+cta: car, transfer, flights
+updated: 2026-12-24
 ---
-CCOO mantiene la huelga del transporte por carretera convocada para el 23 y el 24 de diciembre de 2026, justo antes de Nochebuena. La protesta afecta a conductores de mercancías, de autobús de viajeros y de transporte urbano. Si vas a visitar a tu familia en España o a moverte por el país en esos días, te toca revisar cómo viajas.
+La huelga de transporte por carretera del 23 y 24 de diciembre está desconvocada, así que puedes mantener tu billete de autobús para Nochebuena. La novedad afecta a quienes viajen en enero, porque los sindicatos han convocado un paro indefinido de autobuses y mercancías desde el viernes 15 de enero de 2027.
 
-El motivo es la jubilación anticipada de los conductores profesionales. La decisión depende de la comisión del martes 15 de diciembre. Si avala los coeficientes reductores, CCOO se ha comprometido a desconvocar los paros. Si el bloqueo sigue, el sindicato quiere avanzar hacia una huelga indefinida en todo el sector. La reivindicación tiene casi 14 meses.
+Si tienes un viaje largo en autobús a partir de ese día, ten pensada una alternativa en tren, avión o coche de alquiler. Cuando compres un billete nuevo, elige una tarifa que permita cambios o devolución, y consulta con la empresa antes de salir.
+
+CCOO retiró el paro de Navidad el 16 de diciembre. Ese mismo día se conoció la nueva convocatoria, que reúne a CCOO, UGT y otros cinco sindicatos en toda España. Piden que los conductores profesionales puedan jubilarse antes y plantean mantener la huelga hasta conseguirlo.
+
+La fecha de enero todavía puede cambiar. Según las últimas informaciones que hemos encontrado, falta que los órganos de cada sindicato ratifiquen la convocatoria.
 
 ## Qué significa para ti
 
-Si ya tienes billete de autobús interurbano para el 23 o el 24, entra el 15 y el 16 de diciembre en la web o la app de la empresa, porque ahí verás si hay cambios. Si todavía no has comprado, elige una tarifa flexible o valora viajar el 22 o el 25. Un traslado privado con hora fija o un coche de alquiler te dejan una opción que no depende de los horarios de autobús.
+Para hoy y el resto de las fiestas, esta huelga ya no es motivo para cambiar tus planes. Puede haber conflictos locales o mal tiempo en rutas concretas, por eso conviene revisar los avisos de tu compañía el mismo día.
 
-Para trenes no hay aviso en este conflicto. A 30 de noviembre no se había convocado huelga en Renfe, Adif, Ouigo ni Iryo para diciembre. Aun así, mira tu billete otra vez antes de salir.
+Para viajar desde el 15 de enero, estate pendiente de la confirmación del paro y de los servicios mínimos, que fijan cuántos autobuses deben circular. Si llegas en avión, prepara una segunda forma de ir del aeropuerto a tu alojamiento, por ejemplo con nuestra guía para [ir del aeropuerto de Madrid al centro](/es/guias/aeropuerto-de-madrid-al-centro).
 
-También conviene adelantar la compra de Nochebuena. La huelga afecta a quienes abastecen Mercamadrid y la distribución de alimentos, y de rebote a cualquiera que haga la compra el 23 y el 24. Lo que no sea fresco, mejor comprarlo un día antes.
+Las fechas nuevas y las cancelaciones están en nuestro [calendario de huelgas en España](/es/guias/huelgas-espana-calendario)
 
-Fuentes: [Forbes España](https://forbes.es/ultima-hora/1086414/ccoo-confirma-la-huelga-de-transportistas-del-23-y-24-con-el-objetivo-de-avanzar-hacia-una-huelga-indefinida/), [Cadena de Suministro](https://www.cadenadesuministro.es/transporte-carretera/comisiones-obreras-mantiene-convocatoria-huelga-en-transporte-proximos-23-24-diciembre_1520256_102.html), [Moncloa](https://www.moncloa.com/2026/12/14/huelga-transporte-carretera-23-24-diciembre-3486560), [Trans.info](https://trans.info/es/espana-los-conductores-anuncian-una-huelga-justo-antes-de-navidad-los-transportistas-rechazan-la-decision-de-los-sindicatos-515152)
+Fuentes: [Forbes España](https://forbes.es/ultima-hora/1090600/transportistas-cancelan-la-huelga-del-23-y-24-de-diciembre-y-convocan-otra-indefinida-desde-el-15-de-enero/), [Diario de Transporte](https://www.diariodetransporte.com/general/ministerios-y-leyes/los-sindicatos-convocan-huelga-indefinida-de-conductores-profesionales-en-enero/), [Actualidad Viajes](https://www.actualidadviajes.com/siete-sindicatos-convocan-una-huelga-indefinida-en-autobuses-y-mercancias-desde-el-15-de-enero-de-2027/)
