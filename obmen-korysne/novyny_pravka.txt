@@ -1,0 +1,26 @@
+<?php
+// Разовая правка 24.12.2026: убрать из новостей концовки про обменник. После запуска удалить.
+header('Content-Type: text/plain; charset=utf-8');
+$f = __DIR__ . '/_data/news.json';
+$raw = file_get_contents($f); $a = json_decode($raw, true);
+if (!is_array($a)) exit('нет данных');
+file_put_contents(__DIR__ . '/_data/news-20261224-before-clean.json', $raw);
+$ban = '/слідом|вслед|следом|наш(ому|ий|ого) обмінник|нашем обменник|у нас|обм[іе]н валют|харк[оі]в|харьков|не знайшл|не нашлось|на главной странице|на головній/ui';
+function cl($t, $ban) {
+    $out = [];
+    foreach (preg_split('/\n/u', $t) as $p) {
+        $p = trim($p);
+        if ($p === '') { $out[] = ''; continue; }
+        if (preg_match('/→/u', $p)) { $out[] = $p; continue; }
+        $k = [];
+        foreach (preg_split('/(?<=[.!?…])\s+(?=[А-ЯІЇЄҐЁA-Z0-9«$€])/u', $p) as $s) if (!preg_match($ban, $s)) $k[] = $s;
+        if ($k) $out[] = implode(' ', $k);
+    }
+    $r = trim(preg_replace('/\n{3,}/', "\n\n", implode("\n", $out)));
+    return rtrim($r, '.');
+}
+$walk = function (&$n) use ($ban) { foreach (['text', 'text_ru'] as $k) if (!empty($n[$k])) $n[$k] = cl($n[$k], $ban); };
+foreach ($a as &$n) if (is_array($n)) $walk($n);
+unset($n);
+file_put_contents($f, json_encode($a, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT));
+foreach ($a as $n) echo ($n['slug'] ?? '?'), "\n", ($n['text'] ?? ''), "\n---\n", ($n['text_ru'] ?? ''), "\n=====\n";
