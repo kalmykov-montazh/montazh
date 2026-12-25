@@ -6,8 +6,8 @@ import mediapipe as mp
 cv2.setNumThreads(1)
 M='/home/claude/montazh/scripts/narezka_longa/selfie_segmentation.tflite'
 seg=V.ImageSegmenter.create_from_options(V.ImageSegmenterOptions(base_options=P.BaseOptions(model_asset_path=M),output_confidence_masks=True))
-a,b,out=float(sys.argv[1]),float(sys.argv[2]),sys.argv[3]
-c=cv2.VideoCapture('telo.mp4');c.set(cv2.CAP_PROP_POS_FRAMES,int(a*30));W,H=1388,778;w,h=W//2,H//2
+a,b,out,SRCF=float(sys.argv[1]),float(sys.argv[2]),sys.argv[3],sys.argv[4]
+c=cv2.VideoCapture(SRCF);c.set(cv2.CAP_PROP_POS_FRAMES,int(a*30));W,H=1388,778;w,h=W//2,H//2
 yy,xx=np.mgrid[0:h,0:w].astype(np.float32);g=np.exp(-(((xx-w*.80)/(w*.30))**2+((yy-h*.30)/(h*.42))**2))[...,None]*np.float32([4,26,48])
 el=cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(7,7));pm=None
 ff=subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt bgr24 -s {W}x{H} -r 30 -i - -c:v libx264 -preset veryfast -crf 12 -pix_fmt yuv420p {out}'.split(),stdin=subprocess.PIPE)

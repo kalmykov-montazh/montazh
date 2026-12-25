@@ -34,5 +34,5 @@ y,_=sf.read('g2.wav');rms=np.sqrt(np.mean(y[np.abs(y)>.02]**2))
 for t0,k,g in ev:
     z=zv(k);z=z/np.abs(z).max();a=S(t0);y[a:a+len(z)]+=z[:len(y)-a]*g*rms*1.5
 sf.write('mix.wav',y,sr)
-subprocess.run('ffmpeg -v error -y -i mix.wav -af "loudnorm=I=-14:TP=-1.5:LRA=11,volume=1.7dB,alimiter=limit=0.84:level=disabled" -ar 48000 mixf.wav',shell=True,check=True)
+subprocess.run('ffmpeg -v error -y -i mix.wav -af "loudnorm=I=-14:TP=-1.5:LRA=11,volume=2.4dB,alimiter=limit=0.84:level=disabled" -ar 48000 mixf.wav',shell=True,check=True)
 print(subprocess.run('ffmpeg -hide_banner -i mixf.wav -af ebur128=peak=true -f null - 2>&1 | grep -E "I:|Peak:" | tail -2',shell=True,capture_output=True,text=True).stdout)
