@@ -1,16 +1,51 @@
 {
- "obnovleno": "2026-12-25T13:13Z",
+ "obnovleno": "2026-12-25T13:33Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 13 свежих",
-  "RTVE: 0 подходящих из 31 свежих",
+  "EFE: 1 подходящих из 14 свежих",
+  "RTVE: 0 подходящих из 32 свежих",
   "El País: 0 подходящих из 5 свежих",
-  "El Mundo: 1 подходящих из 6 свежих",
+  "El Mundo: 0 подходящих из 6 свежих",
   "20minutos: 3 подходящих из 24 свежих",
   "Europa Press: 0 подходящих из 5 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Navidad con altas temperaturas en el Mediterráneo y niebla densa en el norte peninsular - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-25T10:27Z",
+   "poslednee": "2026-12-25T13:22Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOHNEZV82NEVVYjdwWDNyS0lIU1MtTUZfeEExT3RZOXl4S3Flb08xTTFESVM4MmhYZ1MxVGw2b3pqTGVLYlExSzNxVEhsZDlmUzYzcXBsZDR5WWdNYWpNYzJ1YVRiaWh0R0t3OFBiSHdVOFpXSDlTRDZJNFBfZ2lxOVplWQ?oc=5",
+    "https://www.elmundo.es/espana/2026/12/25/6b2e46b1fc6c83db1c8b4578.html",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rVGtndGFmRDNaR1Yxc1F0Q0xNcExjbjk0UDZCelZYbUdYZlBRTGFpV3dCTW40eVBBMzdjMkJ6VEo4R1NOcUNGSGZQTHh4UU5YN2FYaHlyaFRYNC0wbzZYanFn?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Aviso naranja por viento en Canarias y amarillo por niebla en norte y noreste peninsular - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOHNEZV82NEVVYjdwWDNyS0lIU1MtTUZfeEExT3RZOXl4S3Flb08xTTFESVM4MmhYZ1MxVGw2b3pqTGVLYlExSzNxVEhsZDlmUzYzcXBsZDR5WWdNYWpNYzJ1YVRiaWh0R0t3OFBiSHdVOFpXSDlTRDZJNFBfZ2lxOVplWQ?oc=5",
+     "vremya": "2026-12-25T10:27Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Viento, niebla, olas y calima ponen el día de Navidad en aviso a seis CCAA, con El Hierro en nivel naranja por viento",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/25/6b2e46b1fc6c83db1c8b4578.html",
+     "vremya": "2026-12-25T10:34Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Navidad con altas temperaturas en el Mediterráneo y niebla densa en el norte peninsular - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rVGtndGFmRDNaR1Yxc1F0Q0xNcExjbjk0UDZCelZYbUdYZlBRTGFpV3dCTW40eVBBMzdjMkJ6VEo4R1NOcUNGSGZQTHh4UU5YN2FYaHlyaFRYNC0wbzZYanFn?oc=5",
+     "vremya": "2026-12-25T13:22Z"
+    }
+   ]
+  },
   {
    "tema": "Dos intoxicadas por monóxido de carbono en una vivienda en Ávila",
    "izdaniy": 2,
@@ -36,34 +71,6 @@
      "zagolovok": "Dos intoxicadas por monóxido de carbono en una vivienda en Ávila",
      "ssylka": "https://www.20minutos.es/castilla-y-leon/avila/dos-intoxicadas-por-monoxido-carbono-una-vivienda-avila-nochebuena_7077707_0.html",
      "vremya": "2026-12-25T11:34Z"
-    }
-   ]
-  },
-  {
-   "tema": "Viento, niebla, olas y calima ponen el día de Navidad en aviso a seis CCAA, con El Hierro en nivel naranja por viento",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-25T10:27Z",
-   "poslednee": "2026-12-25T10:34Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOHNEZV82NEVVYjdwWDNyS0lIU1MtTUZfeEExT3RZOXl4S3Flb08xTTFESVM4MmhYZ1MxVGw2b3pqTGVLYlExSzNxVEhsZDlmUzYzcXBsZDR5WWdNYWpNYzJ1YVRiaWh0R0t3OFBiSHdVOFpXSDlTRDZJNFBfZ2lxOVplWQ?oc=5",
-    "https://www.elmundo.es/espana/2026/12/25/6b2e46b1fc6c83db1c8b4578.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Aviso naranja por viento en Canarias y amarillo por niebla en norte y noreste peninsular - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOHNEZV82NEVVYjdwWDNyS0lIU1MtTUZfeEExT3RZOXl4S3Flb08xTTFESVM4MmhYZ1MxVGw2b3pqTGVLYlExSzNxVEhsZDlmUzYzcXBsZDR5WWdNYWpNYzJ1YVRiaWh0R0t3OFBiSHdVOFpXSDlTRDZJNFBfZ2lxOVplWQ?oc=5",
-     "vremya": "2026-12-25T10:27Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Viento, niebla, olas y calima ponen el día de Navidad en aviso a seis CCAA, con El Hierro en nivel naranja por viento",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/25/6b2e46b1fc6c83db1c8b4578.html",
-     "vremya": "2026-12-25T10:34Z"
     }
    ]
   },
@@ -291,26 +298,6 @@
      "zagolovok": "David Jiménez, abogado experto en herencias: \"La Seguridad Social reparte la pensión de viudedad entre la viuda y la exmujer\"",
      "ssylka": "https://www.expansion.com/economia/2026/12/25/david-jimenez-abogado-experto-herencias-seguridad-social-reparte-pension-viudedad-viuda-exmujer.html",
      "vremya": "2026-12-25T08:31Z"
-    }
-   ]
-  },
-  {
-   "tema": "La izquierda despide el año de su naufragio: la desaparición de Podemos del Congreso y el golpe de los soberanistas a Frente Amplio",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-25T07:20Z",
-   "poslednee": "2026-12-25T07:20Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/izquierda-despide-ano-su-naufragio-desaparicion-podemos-congreso-golpe-los-soberanistas-frente-amplio_7074751_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La izquierda despide el año de su naufragio: la desaparición de Podemos del Congreso y el golpe de los soberanistas a Frente Amplio",
-     "ssylka": "https://www.20minutos.es/nacional/izquierda-despide-ano-su-naufragio-desaparicion-podemos-congreso-golpe-los-soberanistas-frente-amplio_7074751_0.html",
-     "vremya": "2026-12-25T07:20Z"
     }
    ]
   }
