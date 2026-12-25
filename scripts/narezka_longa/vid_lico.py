@@ -21,7 +21,9 @@ def main(N,P,TB,TT):
     ep=[(T(r)-.05,n) for r,n in C['end_plashki']]
     for i,(a,n) in enumerate(ep): EV.append((a,ep[i+1][0] if i+1<len(ep) else TT+1,'rek',(n,)))
     EV.sort(key=lambda e:e[0])
-    for a,b in zip(EV,EV[1:]): assert a[1]<=b[0]+.01,('карточки налезли',a,b)
+    for i in range(len(EV)-1):   # соседние карточки: прошлую убираем чуть раньше, но не короче 1,3 с
+        a,b=EV[i],EV[i+1]
+        if a[1]>b[0]-.12: EV[i]=(a[0],min(a[1],b[0]),*a[2:]); assert EV[i][1]-a[0]>1.3,('карточки налезли',a,b)
     print('концовка: лицо и плашка',ep[-1][1]); print('концовка плашка',ep[-1][1])
     tt=min(T(C['title_end']),EV[0][0]-.3)
     SH=cv2.cvtColor(np.array(shadowed(Image.new('RGBA',(PW,PH),(0,0,0,255)),44,190)),cv2.COLOR_RGBA2BGRA)
