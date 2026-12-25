@@ -1,16 +1,36 @@
 {
- "obnovleno": "2026-12-25T07:29Z",
+ "obnovleno": "2026-12-25T07:49Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 10 свежих",
-  "RTVE: 0 подходящих из 22 свежих",
-  "El País: 1 подходящих из 3 свежих",
+  "EFE: 1 подходящих из 11 свежих",
+  "RTVE: 0 подходящих из 30 свежих",
+  "El País: 0 подходящих из 1 свежих",
   "El Mundo: 0 подходящих из 4 свежих",
   "20minutos: 0 подходящих из 3 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Los ucranianos viven el primer día de tregua navideña entre el alivio y la desconfianza - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-25T06:16Z",
+   "poslednee": "2026-12-25T06:16Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE8yUDkzai1aR1VsTFgwN1gwSmpZUlBhTVNBUWVCTjJ6VzBZV29UakdVSTFsemNlLV9Bek04UmZvXzdwaXFQTzVOODRGbHQwaEthdkdYaEFtdWM3SlNwTWJYT2drZWhCZ3BGQmRuZ0dfa29ydW5xVnNfYjJvVQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Los ucranianos viven el primer día de tregua navideña entre el alivio y la desconfianza - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8yUDkzai1aR1VsTFgwN1gwSmpZUlBhTVNBUWVCTjJ6VzBZV29UakdVSTFsemNlLV9Bek04UmZvXzdwaXFQTzVOODRGbHQwaEthdkdYaEFtdWM3SlNwTWJYT2drZWhCZ3BGQmRuZ0dfa29ydW5xVnNfYjJvVQ?oc=5",
+     "vremya": "2026-12-25T06:16Z"
+    }
+   ]
+  },
   {
    "tema": "El deshumidificador de bajo consumo que ayuda a controlar la humedad en casa: compacto y silencioso",
    "izdaniy": 1,
