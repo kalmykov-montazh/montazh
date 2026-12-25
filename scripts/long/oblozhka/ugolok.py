@@ -8,4 +8,6 @@ svg=f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1
 <text x="162" y="87" font-family="Montserrat" font-weight="900" font-size="53" fill="#fff" textLength="568" lengthAdjust="spacingAndGlyphs">KALMYKOV <tspan fill="#F0C75E">GROUP</tspan></text></svg>'''
 open('u.svg','w').write(svg);subprocess.run(['rsvg-convert','u.svg','-o','u.png'],check=True)
 im=ImageOps.fit(Image.open(sys.argv[1]).convert('RGB'),(1280,720),Image.LANCZOS)
-u=Image.open('u.png');w=400;u=u.resize((w,round(w*136/760)),Image.LANCZOS);im.paste(u,(26,22),u);im.save(sys.argv[2],quality=93)
+u=Image.open('u.png');w=400;u=u.resize((w,round(w*136/760)),Image.LANCZOS);im.paste(u,(26,22),u);k=Image.open('sait/icon-512.png').convert('RGBA').resize((124,124),Image.LANCZOS)  # KG справа вверху
+from PIL import ImageDraw
+m=Image.new('L',(496,496),0);ImageDraw.Draw(m).rounded_rectangle((0,0,495,495),124,fill=255);m=m.resize((124,124),Image.LANCZOS);im.paste(k.convert('RGB'),(1280-124-26,22),m);im.save(sys.argv[2],quality=93)
