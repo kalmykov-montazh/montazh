@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-25T18:36Z",
+ "obnovleno": "2026-12-25T18:56Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 6 свежих",
-  "RTVE: 1 подходящих из 46 свежих",
+  "EFE: 1 подходящих из 5 свежих",
+  "RTVE: 0 подходящих из 32 свежих",
   "El País: 0 подходящих из 0 свежих",
   "El Mundo: 1 подходящих из 7 свежих",
-  "20minutos: 0 подходящих из 17 свежих",
+  "20minutos: 0 подходящих из 16 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -91,33 +91,6 @@
      "zagolovok": "Navidad con altas temperaturas en el Mediterráneo y niebla densa en el norte peninsular - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rVGtndGFmRDNaR1Yxc1F0Q0xNcExjbjk0UDZCelZYbUdYZlBRTGFpV3dCTW40eVBBMzdjMkJ6VEo4R1NOcUNGSGZQTHh4UU5YN2FYaHlyaFRYNC0wbzZYanFn?oc=5",
      "vremya": "2026-12-25T13:22Z"
-    }
-   ]
-  },
-  {
-   "tema": "Las ONG ecologistas alertan del agravamiento de la crisis climática en España en 2026 y temen retrocesos ambientales",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-25T12:51Z",
-   "poslednee": "2026-12-25T12:51Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/las-ong-ecologistas-alertan-agravamiento-crisis-climatica-espana-2026-temen-retrocesos-ambientales_7077726_0.html",
-    "https://www.20minutos.es/nacional/las-ong-ecologistas-alertan-agravamiento-crisis-climatica-espana-2026-temen-retrocesos-ambientales_7077726_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Las ONG ecologistas alertan del agravamiento de la crisis climática en España y temen retrocesos ambientales",
-     "ssylka": "https://www.20minutos.es/nacional/las-ong-ecologistas-alertan-agravamiento-crisis-climatica-espana-2026-temen-retrocesos-ambientales_7077726_0.html",
-     "vremya": "2026-12-25T12:51Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Las ONG ecologistas alertan del agravamiento de la crisis climática en España en 2026 y temen retrocesos ambientales",
-     "ssylka": "https://www.20minutos.es/nacional/las-ong-ecologistas-alertan-agravamiento-crisis-climatica-espana-2026-temen-retrocesos-ambientales_7077726_0.html",
-     "vremya": "2026-12-25T12:51Z"
     }
    ]
   }
