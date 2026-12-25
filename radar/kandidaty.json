@@ -1,13 +1,12 @@
 {
- "obnovleno": "2026-12-25T15:35Z",
+ "obnovleno": "2026-12-25T15:55Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "EFE: 0 подходящих из 0 свежих",
-  "RTVE: 0 подходящих из 26 свежих",
-  "El País: 0 подходящих из 4 свежих",
-  "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 1 подходящих из 8 свежих",
+  "EFE: 1 подходящих из 10 свежих",
+  "RTVE: 0 подходящих из 36 свежих",
+  "El País: 0 подходящих из 3 свежих",
+  "El Mundo: 0 подходящих из 2 свежих",
+  "20minutos: 0 подходящих из 7 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -194,113 +193,6 @@
      "zagolovok": "Juan Habichuela Nieto, \"Suena una guitarra\"- 25/12/26 - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMGh2QUhGRWNqVWJnUFdERHpQYWZJSS1Cd0ZlWkVGVXFrSkw0eWg2Q2RIbGF3VjJ2bm0wREhFTWdiT3MtRTd0aFd3OTZVczNmWmxSdDB2TEx0Ujk2M0lDa3B0TzAtX3hsbjBFZE01cFpYNFZTMlN2S0RISFZmSEEzZzhaU1cybEo3dTRtU2hoMGZqblF6VFlCdndXVk56a0pZeVg3MXdDY0p4Tm9PT0hxX3NPdS1UdDdmN0NlekFKbHk?oc=5",
      "vremya": "2026-12-25T10:25Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Fiscalía pide que se incluya como una víctima de la DANA a un anciano de 90 años que murió por un infarto",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-25T09:55Z",
-   "poslednee": "2026-12-25T09:55Z",
-   "ssylki": [
-    "https://www.20minutos.es/comunidad-valenciana/fiscal-pide-incluir-como-victima-dana-un-anciano-que-murio-por-una-parada-cardiaca_7077690_0.html",
-    "https://www.20minutos.es/comunidad-valenciana/fiscal-pide-incluir-como-victima-dana-un-anciano-que-murio-por-una-parada-cardiaca_7077690_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El fiscal pide incluir como una víctima de la DANA a un anciano que murió a causa de una parada cardíaca",
-     "ssylka": "https://www.20minutos.es/comunidad-valenciana/fiscal-pide-incluir-como-victima-dana-un-anciano-que-murio-por-una-parada-cardiaca_7077690_0.html",
-     "vremya": "2026-12-25T09:55Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La Fiscalía pide que se incluya como una víctima de la DANA a un anciano de 90 años que murió por un infarto",
-     "ssylka": "https://www.20minutos.es/comunidad-valenciana/fiscal-pide-incluir-como-victima-dana-un-anciano-que-murio-por-una-parada-cardiaca_7077690_0.html",
-     "vremya": "2026-12-25T09:55Z"
-    }
-   ]
-  },
-  {
-   "tema": "Puigdemont llama al \"espíritu combativo\" de Macià y pide \"confrontar\" y \"plantar cara a los herederos de los duques de Alba\" en el Congreso",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-25T09:50Z",
-   "poslednee": "2026-12-25T09:50Z",
-   "ssylki": [
-    "https://www.elmundo.es/cataluna/2026/12/25/6b2e30a721efa061558b456f.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Puigdemont llama al \"espíritu combativo\" de Macià y pide \"confrontar\" y \"plantar cara a los herederos de los duques de Alba\" en el Congreso",
-     "ssylka": "https://www.elmundo.es/cataluna/2026/12/25/6b2e30a721efa061558b456f.html",
-     "vremya": "2026-12-25T09:50Z"
-    }
-   ]
-  },
-  {
-   "tema": "La deuda española se estabiliza a final de año pese a la subida de tipos y a la elevada inflación - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-25T09:48Z",
-   "poslednee": "2026-12-25T09:48Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWWlXbnd4dlNsZjNrUnRfNkU2SEItWjVjbDZsdkFMejhIMm10WWNkQ21ZeTBvUnRjbGhWNlFteXFRSDRWdlhoR0hpR0xvRXMzV2FibFhJblVJN2w3MU1uOVVXbTFPYWpRb1NMWXc3OWs1cVV1aVQ0WnMyM2trU0x1WmZyYklkR29vWVFn?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La deuda española se estabiliza a final de año pese a la subida de tipos y a la elevada inflación - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWWlXbnd4dlNsZjNrUnRfNkU2SEItWjVjbDZsdkFMejhIMm10WWNkQ21ZeTBvUnRjbGhWNlFteXFRSDRWdlhoR0hpR0xvRXMzV2FibFhJblVJN2w3MU1uOVVXbTFPYWpRb1NMWXc3OWs1cVV1aVQ0WnMyM2trU0x1WmZyYklkR29vWVFn?oc=5",
-     "vremya": "2026-12-25T09:48Z"
-    }
-   ]
-  },
-  {
-   "tema": "Pepe Álvarez (UGT) valora el discurso del Rey como \"más necesario que nunca\" por su defensa del derecho a la vivienda",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-25T09:45Z",
-   "poslednee": "2026-12-25T09:45Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-pepe-alvarez-ugt-valora-discurso-rey-mas-necesario-nunca-defensa-derecho-vivienda-20261225104514.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Pepe Álvarez (UGT) valora el discurso del Rey como \"más necesario que nunca\" por su defensa del derecho a la vivienda",
-     "ssylka": "https://www.europapress.es/nacional/noticia-pepe-alvarez-ugt-valora-discurso-rey-mas-necesario-nunca-defensa-derecho-vivienda-20261225104514.html",
-     "vremya": "2026-12-25T09:45Z"
-    }
-   ]
-  },
-  {
-   "tema": "Saqueo en una residencia de mayores en Nochebuena: los ladrones se llevaron todo el marisco... y la olla exprés",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-25T09:39Z",
-   "poslednee": "2026-12-25T09:39Z",
-   "ssylki": [
-    "https://www.20minutos.es/andalucia/saqueo-una-residencia-mayores-huelva-plena-nochebuena-los-ladrones-se-llevaron-marisco-olla-expres_7077688_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Saqueo en una residencia de mayores en Nochebuena: los ladrones se llevaron todo el marisco... y la olla exprés",
-     "ssylka": "https://www.20minutos.es/andalucia/saqueo-una-residencia-mayores-huelva-plena-nochebuena-los-ladrones-se-llevaron-marisco-olla-expres_7077688_0.html",
-     "vremya": "2026-12-25T09:39Z"
     }
    ]
   }
