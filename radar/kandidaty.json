@@ -1,16 +1,44 @@
 {
- "obnovleno": "2026-12-25T11:32Z",
+ "obnovleno": "2026-12-25T11:52Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 11 свежих",
-  "RTVE: 2 подходящих из 54 свежих",
-  "El País: 0 подходящих из 7 свежих",
-  "El Mundo: 3 подходящих из 5 свежих",
-  "20minutos: 2 подходящих из 23 свежих",
-  "Europa Press: 1 подходящих из 7 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "EFE: 1 подходящих из 10 свежих",
+  "RTVE: 2 подходящих из 48 свежих",
+  "El País: 0 подходящих из 8 свежих",
+  "El Mundo: 2 подходящих из 7 свежих",
+  "20minutos: 2 подходящих из 27 свежих",
+  "Europa Press: 0 подходящих из 10 свежих",
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Dos intoxicadas por monóxido de carbono en una vivienda en Ávila",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-25T11:24Z",
+   "poslednee": "2026-12-25T11:34Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/25/6b2e5256e85ece4a268b456d.html",
+    "https://www.20minutos.es/castilla-y-leon/avila/dos-intoxicadas-por-monoxido-carbono-una-vivienda-avila-nochebuena_7077707_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Dos mujeres intoxicadas por monóxido de carbono en Nochebuena en una vivienda de Ávila",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/25/6b2e5256e85ece4a268b456d.html",
+     "vremya": "2026-12-25T11:24Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Dos intoxicadas por monóxido de carbono en una vivienda en Ávila",
+     "ssylka": "https://www.20minutos.es/castilla-y-leon/avila/dos-intoxicadas-por-monoxido-carbono-una-vivienda-avila-nochebuena_7077707_0.html",
+     "vremya": "2026-12-25T11:34Z"
+    }
+   ]
+  },
   {
    "tema": "Viento, niebla, olas y calima ponen el día de Navidad en aviso a seis CCAA, con El Hierro en nivel naranja por viento",
    "izdaniy": 2,
@@ -36,26 +64,6 @@
      "zagolovok": "Viento, niebla, olas y calima ponen el día de Navidad en aviso a seis CCAA, con El Hierro en nivel naranja por viento",
      "ssylka": "https://www.elmundo.es/espana/2026/12/25/6b2e46b1fc6c83db1c8b4578.html",
      "vremya": "2026-12-25T10:34Z"
-    }
-   ]
-  },
-  {
-   "tema": "Dos mujeres intoxicadas por monóxido de carbono en Nochebuena en una vivienda de Ávila",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-25T11:24Z",
-   "poslednee": "2026-12-25T11:24Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/25/6b2e5256e85ece4a268b456d.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Dos mujeres intoxicadas por monóxido de carbono en Nochebuena en una vivienda de Ávila",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/25/6b2e5256e85ece4a268b456d.html",
-     "vremya": "2026-12-25T11:24Z"
     }
    ]
   },
@@ -100,7 +108,7 @@
    ]
   },
   {
-   "tema": "El fiscal pide incluir como una víctima de la DANA a un anciano que murió a causa de una parada cardíaca",
+   "tema": "La Fiscalía pide que se incluya como una víctima de la DANA a un anciano de 90 años que murió por un infarto",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -108,12 +116,19 @@
    "pervoe": "2026-12-25T09:55Z",
    "poslednee": "2026-12-25T09:55Z",
    "ssylki": [
+    "https://www.20minutos.es/comunidad-valenciana/fiscal-pide-incluir-como-victima-dana-un-anciano-que-murio-por-una-parada-cardiaca_7077690_0.html",
     "https://www.20minutos.es/comunidad-valenciana/fiscal-pide-incluir-como-victima-dana-un-anciano-que-murio-por-una-parada-cardiaca_7077690_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "El fiscal pide incluir como una víctima de la DANA a un anciano que murió a causa de una parada cardíaca",
+     "ssylka": "https://www.20minutos.es/comunidad-valenciana/fiscal-pide-incluir-como-victima-dana-un-anciano-que-murio-por-una-parada-cardiaca_7077690_0.html",
+     "vremya": "2026-12-25T09:55Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "La Fiscalía pide que se incluya como una víctima de la DANA a un anciano de 90 años que murió por un infarto",
      "ssylka": "https://www.20minutos.es/comunidad-valenciana/fiscal-pide-incluir-como-victima-dana-un-anciano-que-murio-por-una-parada-cardiaca_7077690_0.html",
      "vremya": "2026-12-25T09:55Z"
     }
@@ -276,26 +291,6 @@
      "zagolovok": "Los ucranianos viven el primer día de tregua navideña entre el alivio y la desconfianza - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8yUDkzai1aR1VsTFgwN1gwSmpZUlBhTVNBUWVCTjJ6VzBZV29UakdVSTFsemNlLV9Bek04UmZvXzdwaXFQTzVOODRGbHQwaEthdkdYaEFtdWM3SlNwTWJYT2drZWhCZ3BGQmRuZ0dfa29ydW5xVnNfYjJvVQ?oc=5",
      "vremya": "2026-12-25T06:16Z"
-    }
-   ]
-  },
-  {
-   "tema": "El deshumidificador de bajo consumo que ayuda a controlar la humedad en casa: compacto y silencioso",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-25T05:45Z",
-   "poslednee": "2026-12-25T05:45Z",
-   "ssylki": [
-    "https://elpais.com/escaparate/estilo-de-vida/deshumidificador-bajo-consumo.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El deshumidificador de bajo consumo que ayuda a controlar la humedad en casa: compacto y silencioso",
-     "ssylka": "https://elpais.com/escaparate/estilo-de-vida/deshumidificador-bajo-consumo.html",
-     "vremya": "2026-12-25T05:45Z"
     }
    ]
   }
