@@ -144,9 +144,10 @@ def rakurs(s):                     # какая часть экрана в ка�
         q=K.V[i-1];p=ez((s-t)/.8);b=tight(*q[1:4],1-.045*min(1,(t-q[0])/14));c=tuple(u+(v-u)*p for u,v in zip(b,c))
     return c
 def ekran(s):
-    x,y,w=rakurs(s);h=w*748/1330;y=min(max(y,12),1068-h);k=1330/w;im=EK.get(int(round(s*30)))
+    x,y,w=rakurs(s);h=w*748/1330;y=min(max(y,12),1068-h);k=1330/w;im=menyu.nalozhi(EK.get(int(round(s*30))),int(round(s*30)))
     if x+w>1466 and y+h>744:im=im.copy();im[744:1068,1466:1700]=im[744:1068,1458:1459]
     return cv2.warpAffine(im,np.float32([[k,0,-x*k],[0,k,-y*k]]),(1330,748),flags=cv2.INTER_CUBIC if k>1 else cv2.INTER_AREA,borderMode=cv2.BORDER_REPLICATE)
+import menyu
 RAM=None
 def ramka2(f,x,y,w,h,r,b):         # золотая рамка вокруг окна
     global RAM
