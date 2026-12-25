@@ -46,7 +46,7 @@
 2026-12-15 | https://kalmykovgroup.com/en/guides/car-rental-valencia-airport | 16.12 уже в индексе
 2026-12-15 | https://kalmykovgroup.com/es/guias/alquiler-coche-aeropuerto-valencia | 19.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/kondicionery/ua | 
-2026-12-18 | https://kalmykovgroup.com/mebel/ua | 
+2026-12-18 | https://kalmykovgroup.com/mebel/ua | 25.12 уже в индексе
 2026-12-16 | https://kalmykovgroup.com/polezno/ua/strahovka-pri-arende-avto-v-ispanii | 17.12
 2026-12-16 | https://kalmykovgroup.com/en/guides/car-rental-insurance-spain-excess-deposit-full-coverage | 16.12 уже в индексе
 2026-12-16 | https://kalmykovgroup.com/es/guias/seguro-alquiler-coche-espana-franquicia-fianza | 16.12
@@ -103,8 +103,8 @@
 2026-12-24 | https://kalmykovgroup.com/kondicionery/ | 
 2026-12-18 | https://kalmykovgroup.com/kalkulyator/rastamozhka/ | 21.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/shkoly/espanole/ | 24.12 запрошено
-2026-12-24 | https://kalmykovgroup.com/mebel/ | 
-2026-12-24 | https://kalmykovgroup.com/perevod-deneg/ | 
+2026-12-24 | https://kalmykovgroup.com/mebel/ | 25.12 уже в индексе
+2026-12-24 | https://kalmykovgroup.com/perevod-deneg/ | 25.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/kak-vykladyvat-roliki-vo-vse-sotsseti-blotato | 25.12 запрошено
 2026-12-18 | https://kalmykovgroup.com/en/guides/winter-day-trips-from-valencia-snow-christmas | 
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/ukrainskie-prava-v-ispanii-kogda-menyat | 25.12 запрошено
@@ -123,12 +123,12 @@
 2026-12-18 | https://kalmykovgroup.com/polezno/rasprodazhi-v-ispanii-yanvar-2027 | 24.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/podarki-na-den-koroley-6-yanvarya-v-ispanii | 
 2026-12-18 | https://kalmykovgroup.com/polezno/skolko-deneg-nuzhno-chtoby-zaehat-v-kvartiru-valensiya | 24.12 запрошено
-2026-12-18 | https://kalmykovgroup.com/polezno/ua/sezd-so-semnoy-kvartiry-ranshe-sroka | 
+2026-12-18 | https://kalmykovgroup.com/polezno/ua/sezd-so-semnoy-kvartiry-ranshe-sroka | 25.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/kak-proverit-hozyaina-kvartiry-v-ispanii | 24.12 запрошено
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/shkola-ispanskogo-gde-govoryat-po-russki | 
 2026-12-22 | https://kalmykovgroup.com/polezno/ispaniya-za-10-dney-marshrut | 
-2026-12-23 | https://kalmykovgroup.com/polezno/ua/chto-vzyat-v-ispaniyu-spisok-veshchey | 
-2026-12-23 | https://kalmykovgroup.com/es/guias/que-llevar-en-la-maleta-viaje-a-espana | 
+2026-12-23 | https://kalmykovgroup.com/polezno/ua/chto-vzyat-v-ispaniyu-spisok-veshchey | 25.12 уже в индексе
+2026-12-23 | https://kalmykovgroup.com/es/guias/que-llevar-en-la-maleta-viaje-a-espana | 25.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/skolko-deneg-nuzhno-chtoby-zaehat-v-kvartiru-valensiya | 24.12 уже в индексе
 2026-12-19 | https://kalmykovgroup.com/en/guides/landlord-keeping-deposit-until-deregistered-spain | 19.12 уже в индексе
 2026-12-19 | https://kalmykovgroup.com/es/guias/devolucion-fianza-alquiler-baja-padron | 19.12 уже в индексе
