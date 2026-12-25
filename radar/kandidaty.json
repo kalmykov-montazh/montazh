@@ -1,86 +1,16 @@
 {
- "obnovleno": "2026-12-25T16:19Z",
+ "obnovleno": "2026-12-25T16:35Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 8 свежих",
-  "RTVE: 0 подходящих из 37 свежих",
-  "El País: 0 подходящих из 2 свежих",
-  "El Mundo: 0 подходящих из 1 свежих",
-  "20minutos: 0 подходящих из 6 свежих",
+  "EFE: 0 подходящих из 9 свежих",
+  "RTVE: 0 подходящих из 29 свежих",
+  "El País: 0 подходящих из 3 свежих",
+  "El Mundo: 0 подходящих из 2 свежих",
+  "20minutos: 0 подходящих из 7 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
-  {
-   "tema": "CCOO celebra el \"amplio\" seguimiento del primer día de huelga de los 'riders'",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-25T10:22Z",
-   "poslednee": "2026-12-25T13:43Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU3dMVmVIM2FCWEhydU5ja1VsejExaWlkVlE0OHhIVFExSUVyN21TTDMzRVhNdFFKc19hTGI4NzFpX2dRN2U4ZTVCVDhNTzFEY3Zpd3R2Z2VhSmtxTUVCdXZ0ZzVram5vd0FEcW1XWElGSmI2OHQ4em1tMXB6Vzh6ZTRsN1JOWnNSeGdTanZMNVViaUdmc1pMR2JwNkduV256Q3AtZUx6YzZnN2pndFBfNE1OUl9lcjZydGlPeXVJQ2FSZTBxU25BV2ZMUQ?oc=5",
-    "https://www.20minutos.es/nacional/cc-oo-celebra-amplio-seguimiento-primera-jornada-huelga-los-riders_7077731_0.html",
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/cc-oo-celebra-amplio-seguimiento-primera-jornada-huelga-los-riders_7077731_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Los 'riders' van a su primera huelga nacional el día de Navidad para denunciar la precariedad - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU3dMVmVIM2FCWEhydU5ja1VsejExaWlkVlE0OHhIVFExSUVyN21TTDMzRVhNdFFKc19hTGI4NzFpX2dRN2U4ZTVCVDhNTzFEY3Zpd3R2Z2VhSmtxTUVCdXZ0ZzVram5vd0FEcW1XWElGSmI2OHQ4em1tMXB6Vzh6ZTRsN1JOWnNSeGdTanZMNVViaUdmc1pMR2JwNkduV256Q3AtZUx6YzZnN2pndFBfNE1OUl9lcjZydGlPeXVJQ2FSZTBxU25BV2ZMUQ?oc=5",
-     "vremya": "2026-12-25T10:22Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "CC.OO. celebra el \"amplio\" seguimiento de la primera jornada de huelga de los 'riders'",
-     "ssylka": "https://www.20minutos.es/nacional/cc-oo-celebra-amplio-seguimiento-primera-jornada-huelga-los-riders_7077731_0.html",
-     "vremya": "2026-12-25T13:31Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "CCOO celebra el \"amplio\" seguimiento del primer día de huelga de los 'riders'",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cc-oo-celebra-amplio-seguimiento-primera-jornada-huelga-los-riders_7077731_0.html",
-     "vremya": "2026-12-25T13:43Z"
-    }
-   ]
-  },
-  {
-   "tema": "Navidad con altas temperaturas en el Mediterráneo y niebla densa en el norte peninsular - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-25T10:27Z",
-   "poslednee": "2026-12-25T13:22Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOHNEZV82NEVVYjdwWDNyS0lIU1MtTUZfeEExT3RZOXl4S3Flb08xTTFESVM4MmhYZ1MxVGw2b3pqTGVLYlExSzNxVEhsZDlmUzYzcXBsZDR5WWdNYWpNYzJ1YVRiaWh0R0t3OFBiSHdVOFpXSDlTRDZJNFBfZ2lxOVplWQ?oc=5",
-    "https://www.elmundo.es/espana/2026/12/25/6b2e46b1fc6c83db1c8b4578.html",
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rVGtndGFmRDNaR1Yxc1F0Q0xNcExjbjk0UDZCelZYbUdYZlBRTGFpV3dCTW40eVBBMzdjMkJ6VEo4R1NOcUNGSGZQTHh4UU5YN2FYaHlyaFRYNC0wbzZYanFn?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Aviso naranja por viento en Canarias y amarillo por niebla en norte y noreste peninsular - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOHNEZV82NEVVYjdwWDNyS0lIU1MtTUZfeEExT3RZOXl4S3Flb08xTTFESVM4MmhYZ1MxVGw2b3pqTGVLYlExSzNxVEhsZDlmUzYzcXBsZDR5WWdNYWpNYzJ1YVRiaWh0R0t3OFBiSHdVOFpXSDlTRDZJNFBfZ2lxOVplWQ?oc=5",
-     "vremya": "2026-12-25T10:27Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Viento, niebla, olas y calima ponen el día de Navidad en aviso a seis CCAA, con El Hierro en nivel naranja por viento",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/25/6b2e46b1fc6c83db1c8b4578.html",
-     "vremya": "2026-12-25T10:34Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Navidad con altas temperaturas en el Mediterráneo y niebla densa en el norte peninsular - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rVGtndGFmRDNaR1Yxc1F0Q0xNcExjbjk0UDZCelZYbUdYZlBRTGFpV3dCTW40eVBBMzdjMkJ6VEo4R1NOcUNGSGZQTHh4UU5YN2FYaHlyaFRYNC0wbzZYanFn?oc=5",
-     "vremya": "2026-12-25T13:22Z"
-    }
-   ]
-  },
   {
    "tema": "Dos intoxicadas por monóxido de carbono en una vivienda en Ávila",
    "izdaniy": 2,
@@ -130,6 +60,53 @@
    ]
   },
   {
+   "tema": "CCOO celebra el \"amplio\" seguimiento del primer día de huelga de los 'riders'",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-25T13:31Z",
+   "poslednee": "2026-12-25T13:43Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/cc-oo-celebra-amplio-seguimiento-primera-jornada-huelga-los-riders_7077731_0.html",
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/cc-oo-celebra-amplio-seguimiento-primera-jornada-huelga-los-riders_7077731_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "CC.OO. celebra el \"amplio\" seguimiento de la primera jornada de huelga de los 'riders'",
+     "ssylka": "https://www.20minutos.es/nacional/cc-oo-celebra-amplio-seguimiento-primera-jornada-huelga-los-riders_7077731_0.html",
+     "vremya": "2026-12-25T13:31Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "CCOO celebra el \"amplio\" seguimiento del primer día de huelga de los 'riders'",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cc-oo-celebra-amplio-seguimiento-primera-jornada-huelga-los-riders_7077731_0.html",
+     "vremya": "2026-12-25T13:43Z"
+    }
+   ]
+  },
+  {
+   "tema": "Navidad con altas temperaturas en el Mediterráneo y niebla densa en el norte peninsular - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-25T13:22Z",
+   "poslednee": "2026-12-25T13:22Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rVGtndGFmRDNaR1Yxc1F0Q0xNcExjbjk0UDZCelZYbUdYZlBRTGFpV3dCTW40eVBBMzdjMkJ6VEo4R1NOcUNGSGZQTHh4UU5YN2FYaHlyaFRYNC0wbzZYanFn?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Navidad con altas temperaturas en el Mediterráneo y niebla densa en el norte peninsular - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rVGtndGFmRDNaR1Yxc1F0Q0xNcExjbjk0UDZCelZYbUdYZlBRTGFpV3dCTW40eVBBMzdjMkJ6VEo4R1NOcUNGSGZQTHh4UU5YN2FYaHlyaFRYNC0wbzZYanFn?oc=5",
+     "vremya": "2026-12-25T13:22Z"
+    }
+   ]
+  },
+  {
    "tema": "Las ONG ecologistas alertan del agravamiento de la crisis climática en España en 2026 y temen retrocesos ambientales",
    "izdaniy": 1,
    "izdaniya": [
@@ -173,26 +150,6 @@
      "zagolovok": "España suma 302.131 hectáreas quemadas en 2026 por calor y abandono rural, según alertan los expertos, que piden prevención",
      "ssylka": "https://www.20minutos.es/nacional/espana-suma-302-131-hectareas-quemadas-2026-por-calor-abandono-rural-segun-expertos-que-piden-mas-prevencion_7077712_0.html",
      "vremya": "2026-12-25T11:59Z"
-    }
-   ]
-  },
-  {
-   "tema": "Juan Habichuela Nieto, \"Suena una guitarra\"- 25/12/26 - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-25T10:25Z",
-   "poslednee": "2026-12-25T10:25Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMGh2QUhGRWNqVWJnUFdERHpQYWZJSS1Cd0ZlWkVGVXFrSkw0eWg2Q2RIbGF3VjJ2bm0wREhFTWdiT3MtRTd0aFd3OTZVczNmWmxSdDB2TEx0Ujk2M0lDa3B0TzAtX3hsbjBFZE01cFpYNFZTMlN2S0RISFZmSEEzZzhaU1cybEo3dTRtU2hoMGZqblF6VFlCdndXVk56a0pZeVg3MXdDY0p4Tm9PT0hxX3NPdS1UdDdmN0NlekFKbHk?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Juan Habichuela Nieto, \"Suena una guitarra\"- 25/12/26 - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMGh2QUhGRWNqVWJnUFdERHpQYWZJSS1Cd0ZlWkVGVXFrSkw0eWg2Q2RIbGF3VjJ2bm0wREhFTWdiT3MtRTd0aFd3OTZVczNmWmxSdDB2TEx0Ujk2M0lDa3B0TzAtX3hsbjBFZE01cFpYNFZTMlN2S0RISFZmSEEzZzhaU1cybEo3dTRtU2hoMGZqblF6VFlCdndXVk56a0pZeVg3MXdDY0p4Tm9PT0hxX3NPdS1UdDdmN0NlekFKbHk?oc=5",
-     "vremya": "2026-12-25T10:25Z"
     }
    ]
   }
