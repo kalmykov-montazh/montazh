@@ -105,11 +105,11 @@
 2026-12-18 | https://kalmykovgroup.com/shkoly/espanole/ | 24.12 запрошено
 2026-12-24 | https://kalmykovgroup.com/mebel/ | 
 2026-12-24 | https://kalmykovgroup.com/perevod-deneg/ | 
-2026-12-18 | https://kalmykovgroup.com/polezno/ua/kak-vykladyvat-roliki-vo-vse-sotsseti-blotato | 
+2026-12-18 | https://kalmykovgroup.com/polezno/ua/kak-vykladyvat-roliki-vo-vse-sotsseti-blotato | 25.12 запрошено
 2026-12-18 | https://kalmykovgroup.com/en/guides/winter-day-trips-from-valencia-snow-christmas | 
-2026-12-18 | https://kalmykovgroup.com/polezno/ua/ukrainskie-prava-v-ispanii-kogda-menyat | 
-2026-12-18 | https://kalmykovgroup.com/polezno/ua/zalog-i-propiska-pri-vyezde | 
-2026-12-18 | https://kalmykovgroup.com/polezno/avariynyy-mayachok-v-16-v-ispanii | 
+2026-12-18 | https://kalmykovgroup.com/polezno/ua/ukrainskie-prava-v-ispanii-kogda-menyat | 25.12 запрошено
+2026-12-18 | https://kalmykovgroup.com/polezno/ua/zalog-i-propiska-pri-vyezde | 25.12 запрошено
+2026-12-18 | https://kalmykovgroup.com/polezno/avariynyy-mayachok-v-16-v-ispanii | 25.12 запрошено
 2026-12-18 | https://kalmykovgroup.com/rastamozhka/ua | 24.12 запрошено
 2026-12-18 | https://kalmykovgroup.com/polezno/gde-kupit-tehniku-deshevle-v-ispanii | 
 2026-12-18 | https://kalmykovgroup.com/shkoly/espanole/ua | 24.12 запрошено
@@ -180,8 +180,8 @@
 2026-12-24 | https://kalmykovgroup.com/es/guias/regalos-de-reyes-ideas-por-presupuesto | 24.12 запрошено
 2026-12-24 | https://kalmykovgroup.com/es/guias/empadronamiento-como-hacerlo-documentos | 24.12 запрошено
 2026-12-24 | https://kalmykovgroup.com/zhile/ua | 24.12 запрошено
-2026-12-24 | https://kalmykovgroup.com/polezno/vnzh-po-rabote-posle-vremennoy-zashchity | 
-2026-12-24 | https://kalmykovgroup.com/polezno/ua/vnzh-po-rabote-posle-vremennoy-zashchity | 
+2026-12-24 | https://kalmykovgroup.com/polezno/vnzh-po-rabote-posle-vremennoy-zashchity | 25.12 уже в индексе
+2026-12-24 | https://kalmykovgroup.com/polezno/ua/vnzh-po-rabote-posle-vremennoy-zashchity | 25.12 запрошено
 2026-12-14 | https://obmen-gagarina.site/korysne/poyizdka-do-budapeshta-z-kharkova | 
 2026-12-14 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-budapeshta-z-kharkova | 
 2026-12-16 | https://obmen-gagarina.site/korysne/poyizdka-do-vidnya-z-kharkova | 

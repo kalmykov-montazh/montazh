@@ -11,7 +11,7 @@
 | № | Файл в sait/foto | Что на снимке | Загружено |
 |---|---|---|---|
 | 1 | valencia-rozhdestvenskaya-yarmarka-20261207.jpg | рождественский рынок у Северного вокзала | 22.12.2026 |
-| 2 | valencia-ploshchad-devy-fontan-turia-20250901.jpg | площадь Девы Марии, фонтан Турия |  |
+| 2 | valencia-ploshchad-devy-fontan-turia-20250901.jpg | площадь Девы Марии, фонтан Турия | 25.12.2026 |
 | 3 | valencia-fontan-ploshchad-ayuntamento-20260120.jpg | фонтан на площади мэрии вечером |  |
 | 4 | valencia-gorod-iskusstv-i-nauk-20260221.jpg | Город искусств и наук |  |
 | 5 | valencia-bashni-serranos-20250812.jpg | башни Серранос |  |
