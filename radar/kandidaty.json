@@ -1,12 +1,13 @@
 {
- "obnovleno": "2026-12-25T11:52Z",
+ "obnovleno": "2026-12-25T12:12Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 10 свежих",
-  "RTVE: 2 подходящих из 48 свежих",
+  "EFE: 1 подходящих из 9 свежих",
+  "RTVE: https://api2.rtve.es/rss/temas_noticias.xml — ошибка HTTPError",
+  "RTVE: 2 подходящих из 56 свежих",
   "El País: 0 подходящих из 8 свежих",
-  "El Mundo: 2 подходящих из 7 свежих",
-  "20minutos: 2 подходящих из 27 свежих",
+  "El Mundo: 2 подходящих из 6 свежих",
+  "20minutos: 2 подходящих из 24 свежих",
   "Europa Press: 0 подходящих из 10 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -64,6 +65,26 @@
      "zagolovok": "Viento, niebla, olas y calima ponen el día de Navidad en aviso a seis CCAA, con El Hierro en nivel naranja por viento",
      "ssylka": "https://www.elmundo.es/espana/2026/12/25/6b2e46b1fc6c83db1c8b4578.html",
      "vremya": "2026-12-25T10:34Z"
+    }
+   ]
+  },
+  {
+   "tema": "España suma 302.131 hectáreas quemadas en 2026 por calor y abandono rural, según alertan los expertos, que piden prevención",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-25T11:59Z",
+   "poslednee": "2026-12-25T11:59Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/espana-suma-302-131-hectareas-quemadas-2026-por-calor-abandono-rural-segun-expertos-que-piden-mas-prevencion_7077712_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "España suma 302.131 hectáreas quemadas en 2026 por calor y abandono rural, según alertan los expertos, que piden prevención",
+     "ssylka": "https://www.20minutos.es/nacional/espana-suma-302-131-hectareas-quemadas-2026-por-calor-abandono-rural-segun-expertos-que-piden-mas-prevencion_7077712_0.html",
+     "vremya": "2026-12-25T11:59Z"
     }
    ]
   },
