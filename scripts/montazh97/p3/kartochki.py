@@ -8,7 +8,8 @@
 #      только там, где штраф или сумма, и не больше раза за ролик. step=1 — вопрос, иначе ответ
 # make('png:k06_vs')   ГОТОВАЯ КАРТОЧКА МУС, чёрная с золотом (с 19.12.2026 главный вид), файл bank/<имя>.png; полный путь тоже можно
 # make('vopros:png=p01_v=>png=p01_o=>500')   вопрос и ответ двумя картинками Мус, открывается на слове «500»
-# make('beg:до 10 000 €|налог за год')   БЕГУЩАЯ ЦИФРА (Евгений 22.12.2026, рисует CLAUDE, у Мус не заказывать): всё с цифрами — суммы, проценты, сроки, температура.
+# make('beg:до 10 000 €|налог за год|foto=nalichnye')   БЕГУЩАЯ ЦИФРА, вид утверждён Евгением 25.12.2026: ФОТО справа + золотые цифры МУС крутятся. Всё с цифрами — суммы, проценты, сроки, температура.
+#      foto= ставить ВСЕГДА, картинка по смыслу фразы: scripts/plashki_cifry/foto или narezka_longa/foto; нужной нет — заказать Мус (запрос в scripts/plashki_cifry/README.md). Без foto= рисуется старый вид, это брак.
 #      число накручивается, пока карточка въезжает справа; процент до 100 ещё и с кольцом; третье поле red — красная цифра (штраф). pr — ход 0…1
 #      вопрос с ответом: vopros:beg=??? €|какой штраф?=>beg=до 500 €|если не сообщили|red=>500
 # step (1,2,3…) — сколько точек/строк уже показано; без него показано всё. Проба: python3 kartochki.py 'num:…' out.png
@@ -33,7 +34,13 @@ def _fin(im,pad=34):
 BANK=['','/home/claude/bank/','/home/claude/nz/foto/','/home/claude/nz/karty/']
 def _png(n,w=880):
     f=next(b+n+e for b in BANK for e in ('','.png') if os.path.isfile(b+n+e)); i=Image.open(f).convert('RGBA'); i=i.resize((w*S,round(i.height*w*S/i.width)),Image.LANCZOS); return _fin(i)
-BEG_T=1.15  # секунд бежит цифра
+BEG_T=1.8  # секунд: цифры крутятся, встают, по ним проходит блик
+def _cifry():
+    for d in ('/home/claude/repo/scripts/plashki_cifry',os.path.join(os.path.dirname(os.path.abspath(__file__)),'../plashki_cifry'),os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../plashki_cifry'),'/home/claude/montazh/scripts/plashki_cifry'):
+        if os.path.isfile(d+'/cifry.py'):
+            if d not in sys.path: sys.path.insert(0,d)
+            import cifry; return cifry
+_BEZ=set()
 _NUM=re.compile(r'\d+(?:[ \u00a0]\d{3})+(?:,\d+)?|\d+(?:[.,]\d+)?')
 def beg_spec(spec,step=99):
     spec=spec.split('@@')[0]
@@ -50,7 +57,14 @@ def beg_text(a,pr):
         return r
     return _NUM.sub(f,a)
 def beg(spec,pr=1.0):
-    A=spec[4:].split('|'); a,b=A[0],A[1] if len(A)>1 else ''; red=len(A)>2 and A[2]=='red'
+    A=spec[4:].split('|'); ft=next((q[5:] for q in A if q.startswith('foto=')),None); A=[q for q in A if not q.startswith('foto=')]
+    C=_cifry() if ft else None
+    if C:
+        import numpy as np
+        q=C.shorts(A[0],A[1] if len(A)>1 else '',len(A)>2 and A[2]=='red',ft,pr,sec=None if pr>=1 else pr*BEG_T)
+        return _fin(Image.fromarray(np.ascontiguousarray(q[...,[2,1,0,3]]),'RGBA').resize((q.shape[1]*S,q.shape[0]*S),Image.BILINEAR))
+    if spec not in _BEZ: _BEZ.add(spec); print('::warning::карточка с числом БЕЗ ФОТО, старый вид, добавь |foto=<имя>:',spec)
+    pr=min(1.0,pr*BEG_T/1.15); a,b=A[0],A[1] if len(A)>1 else ''; red=len(A)>2 and A[2]=='red'
     m=re.search(r'(\d+(?:,\d+)?) ?%',a); ring=bool(m) and float(m.group(1).replace(',','.'))<=100
     W0,H0=880,(300 if b else 220); im=Image.new('RGBA',(W0*S,H0*S),(0,0,0,0)); d=ImageDraw.Draw(im)
     g=Image.linear_gradient('L').resize((W0*S,H0*S)); bg=Image.composite(Image.new('RGBA',g.size,(8,8,10,255)),Image.new('RGBA',g.size,(34,30,24,255)),g)
