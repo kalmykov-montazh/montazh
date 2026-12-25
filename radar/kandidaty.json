@@ -1,10 +1,10 @@
 {
- "obnovleno": "2026-12-25T21:38Z",
+ "obnovleno": "2026-12-25T21:59Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 2 свежих",
-  "RTVE: 0 подходящих из 47 свежих",
-  "El País: 0 подходящих из 2 свежих",
+  "EFE: 0 подходящих из 1 свежих",
+  "RTVE: 0 подходящих из 42 свежих",
+  "El País: 0 подходящих из 3 свежих",
   "El Mundo: 0 подходящих из 2 свежих",
   "20minutos: 1 подходящих из 6 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
@@ -36,6 +36,26 @@
      "zagolovok": "Primer día de huelga nacional de 'riders' en Navidad: \"Estoy de acuerdo con todo, pero necesito trabajar para poder tener mi sueldo asegurado a fin de mes\"",
      "ssylka": "https://www.elmundo.es/economia/2026/12/25/6b2e83fbe85ece53778b458a.html",
      "vremya": "2026-12-25T17:08Z"
+    }
+   ]
+  },
+  {
+   "tema": "Nuevo millonario: un acertante de la Bonoloto gana más de 1,9 millones",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-25T21:43Z",
+   "poslednee": "2026-12-25T21:43Z",
+   "ssylki": [
+    "https://www.20minutos.es/madrid/nuevo-millonario-un-acertante-bonoloto-gana-mas-1-9-millones-euros_7077794_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Nuevo millonario: un acertante de la Bonoloto gana más de 1,9 millones",
+     "ssylka": "https://www.20minutos.es/madrid/nuevo-millonario-un-acertante-bonoloto-gana-mas-1-9-millones-euros_7077794_0.html",
+     "vremya": "2026-12-25T21:43Z"
     }
    ]
   },
