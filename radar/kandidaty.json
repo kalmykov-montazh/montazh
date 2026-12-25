@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-25T19:37Z",
+ "obnovleno": "2026-12-25T19:57Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 1 подходящих из 4 свежих",
-  "RTVE: 1 подходящих из 38 свежих",
+  "RTVE: 1 подходящих из 31 свежих",
   "El País: 0 подходящих из 1 свежих",
   "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 0 подходящих из 8 свежих",
+  "20minutos: 2 подходящих из 14 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -40,6 +40,26 @@
    ]
   },
   {
+   "tema": "Muere una bebé de un año después de caer a una piscina en una vivienda de Medina Sidonia",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-25T19:48Z",
+   "poslednee": "2026-12-25T19:48Z",
+   "ssylki": [
+    "https://www.20minutos.es/andalucia/cadiz/muere-una-bebe-un-ano-tras-caer-una-piscina-una-vivienda-medina-sidonia_7077787_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Muere una bebé de un año después de caer a una piscina en una vivienda de Medina Sidonia",
+     "ssylka": "https://www.20minutos.es/andalucia/cadiz/muere-una-bebe-un-ano-tras-caer-una-piscina-una-vivienda-medina-sidonia_7077787_0.html",
+     "vremya": "2026-12-25T19:48Z"
+    }
+   ]
+  },
+  {
    "tema": "Leves retenciones en Madrid, Barcelona y Valencia y nieve en 12 carreteras - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -56,6 +76,26 @@
      "zagolovok": "Leves retenciones en Madrid, Barcelona y Valencia y nieve en 12 carreteras - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOckhNeFBYb3RUTWphU1k0dFdJaUJ4dXdmaVZfdTcxYzN5R3F6Q2I5UFY5eVo1RUc3dFE2SU9vdlY2Y2N0S1ZnQ213TzlnQ25tYzdwVXFRdTREMWlLX2cxeHY0R0d6VFZXcDZwYkFtd2Y1Ym01dXlwTnJYSVRIOC11NzhVRQ?oc=5",
      "vremya": "2026-12-25T19:26Z"
+    }
+   ]
+  },
+  {
+   "tema": "Comprobar Bonoloto: resultados de hoy, viernes 25 de diciembre de 2026",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-25T19:00Z",
+   "poslednee": "2026-12-25T19:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-viernes-25-diciembre-2026_7077780_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Comprobar Bonoloto: resultados de hoy, viernes 25 de diciembre de 2026",
+     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-viernes-25-diciembre-2026_7077780_0.html",
+     "vremya": "2026-12-25T19:00Z"
     }
    ]
   },
@@ -96,26 +136,6 @@
      "zagolovok": "Plataformas de reparto advierten a sus clientes de afectaciones por la huelga de los rider - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52dmhlYVpXRElXak5odF84dlA4Nzh4NkJEOGs1TThyR3FvdTVxbU91bHpDU3Zxc2VfUk9Ob0pZR01Mc0JHLWY0dmhxa3pxcWVOZ0RMVkVuNGJYZ2IwSTBzZWUteDhrV1ZNX0E?oc=5",
      "vremya": "2026-12-25T14:13Z"
-    }
-   ]
-  },
-  {
-   "tema": "CCOO celebra el \"amplio\" seguimiento del primer día de huelga de los 'riders'",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-25T13:43Z",
-   "poslednee": "2026-12-25T13:43Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/cc-oo-celebra-amplio-seguimiento-primera-jornada-huelga-los-riders_7077731_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "CCOO celebra el \"amplio\" seguimiento del primer día de huelga de los 'riders'",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cc-oo-celebra-amplio-seguimiento-primera-jornada-huelga-los-riders_7077731_0.html",
-     "vremya": "2026-12-25T13:43Z"
     }
    ]
   }
