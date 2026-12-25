@@ -1,16 +1,51 @@
 {
- "obnovleno": "2026-12-25T16:55Z",
+ "obnovleno": "2026-12-25T17:16Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 9 свежих",
-  "RTVE: 0 подходящих из 34 свежих",
+  "EFE: 1 подходящих из 9 свежих",
+  "RTVE: 1 подходящих из 28 свежих",
   "El País: 0 подходящих из 1 свежих",
   "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 0 подходящих из 11 свежих",
-  "Europa Press: 0 подходящих из 1 свежих",
+  "20minutos: 0 подходящих из 20 свежих",
+  "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Los 'riders' van a su primera huelga nacional el día de Navidad para denunciar la precariedad - RTVE.es",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-25T13:31Z",
+   "poslednee": "2026-12-25T16:37Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/cc-oo-celebra-amplio-seguimiento-primera-jornada-huelga-los-riders_7077731_0.html",
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/cc-oo-celebra-amplio-seguimiento-primera-jornada-huelga-los-riders_7077731_0.html",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU3dMVmVIM2FCWEhydU5ja1VsejExaWlkVlE0OHhIVFExSUVyN21TTDMzRVhNdFFKc19hTGI4NzFpX2dRN2U4ZTVCVDhNTzFEY3Zpd3R2Z2VhSmtxTUVCdXZ0ZzVram5vd0FEcW1XWElGSmI2OHQ4em1tMXB6Vzh6ZTRsN1JOWnNSeGdTanZMNVViaUdmc1pMR2JwNkduV256Q3AtZUx6YzZnN2pndFBfNE1OUl9lcjZydGlPeXVJQ2FSZTBxU25BV2ZMUQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "CC.OO. celebra el \"amplio\" seguimiento de la primera jornada de huelga de los 'riders'",
+     "ssylka": "https://www.20minutos.es/nacional/cc-oo-celebra-amplio-seguimiento-primera-jornada-huelga-los-riders_7077731_0.html",
+     "vremya": "2026-12-25T13:31Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "CCOO celebra el \"amplio\" seguimiento del primer día de huelga de los 'riders'",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cc-oo-celebra-amplio-seguimiento-primera-jornada-huelga-los-riders_7077731_0.html",
+     "vremya": "2026-12-25T13:43Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Los 'riders' van a su primera huelga nacional el día de Navidad para denunciar la precariedad - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU3dMVmVIM2FCWEhydU5ja1VsejExaWlkVlE0OHhIVFExSUVyN21TTDMzRVhNdFFKc19hTGI4NzFpX2dRN2U4ZTVCVDhNTzFEY3Zpd3R2Z2VhSmtxTUVCdXZ0ZzVram5vd0FEcW1XWElGSmI2OHQ4em1tMXB6Vzh6ZTRsN1JOWnNSeGdTanZMNVViaUdmc1pMR2JwNkduV256Q3AtZUx6YzZnN2pndFBfNE1OUl9lcjZydGlPeXVJQ2FSZTBxU25BV2ZMUQ?oc=5",
+     "vremya": "2026-12-25T16:37Z"
+    }
+   ]
+  },
   {
    "tema": "Dos intoxicadas por monóxido de carbono en una vivienda en Ávila",
    "izdaniy": 2,
@@ -56,33 +91,6 @@
      "zagolovok": "Plataformas de reparto advierten a sus clientes de afectaciones por la huelga de los rider - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52dmhlYVpXRElXak5odF84dlA4Nzh4NkJEOGs1TThyR3FvdTVxbU91bHpDU3Zxc2VfUk9Ob0pZR01Mc0JHLWY0dmhxa3pxcWVOZ0RMVkVuNGJYZ2IwSTBzZWUteDhrV1ZNX0E?oc=5",
      "vremya": "2026-12-25T14:13Z"
-    }
-   ]
-  },
-  {
-   "tema": "CCOO celebra el \"amplio\" seguimiento del primer día de huelga de los 'riders'",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-25T13:31Z",
-   "poslednee": "2026-12-25T13:43Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/cc-oo-celebra-amplio-seguimiento-primera-jornada-huelga-los-riders_7077731_0.html",
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/cc-oo-celebra-amplio-seguimiento-primera-jornada-huelga-los-riders_7077731_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "CC.OO. celebra el \"amplio\" seguimiento de la primera jornada de huelga de los 'riders'",
-     "ssylka": "https://www.20minutos.es/nacional/cc-oo-celebra-amplio-seguimiento-primera-jornada-huelga-los-riders_7077731_0.html",
-     "vremya": "2026-12-25T13:31Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "CCOO celebra el \"amplio\" seguimiento del primer día de huelga de los 'riders'",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cc-oo-celebra-amplio-seguimiento-primera-jornada-huelga-los-riders_7077731_0.html",
-     "vremya": "2026-12-25T13:43Z"
     }
    ]
   },
