@@ -1,10 +1,10 @@
 {
- "obnovleno": "2026-12-25T19:57Z",
+ "obnovleno": "2026-12-25T20:17Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 1 подходящих из 4 свежих",
-  "RTVE: 1 подходящих из 31 свежих",
-  "El País: 0 подходящих из 1 свежих",
+  "RTVE: 1 подходящих из 28 свежих",
+  "El País: 0 подходящих из 3 свежих",
   "El Mundo: 0 подходящих из 5 свежих",
   "20minutos: 2 подходящих из 14 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
@@ -116,26 +116,6 @@
      "zagolovok": "⚽ Con la ayuda de Hugo Sánchez construimos el delantero centro perfecto. - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZGJyaThicU1sdnBVZHE4cTBhSmpwZ09HUWN3U2FBVGUwU282ZkRwc2pGNXZvUU5JOFZXMWR2S0lldF9GNVlKTWJRdWNjN3hLMEI0Z2RMRzNvaVVxdnF6UnpJQUIwQlFOWDJMWjFyQzBtWmRCSUdvMTdEcmw3Y2JNRklFSU1SVFV2eDJtdmVETnFWVGViRVZZb1BjUHdHLS03Z1lTbXZ4NW5nb2ozUEMtb1prMGItVV93Z1NpTHB5ZzVFeV93VnA4?oc=5",
      "vremya": "2026-12-25T18:51Z"
-    }
-   ]
-  },
-  {
-   "tema": "Plataformas de reparto advierten a sus clientes de afectaciones por la huelga de los rider - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-25T14:13Z",
-   "poslednee": "2026-12-25T14:13Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE52dmhlYVpXRElXak5odF84dlA4Nzh4NkJEOGs1TThyR3FvdTVxbU91bHpDU3Zxc2VfUk9Ob0pZR01Mc0JHLWY0dmhxa3pxcWVOZ0RMVkVuNGJYZ2IwSTBzZWUteDhrV1ZNX0E?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Plataformas de reparto advierten a sus clientes de afectaciones por la huelga de los rider - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52dmhlYVpXRElXak5odF84dlA4Nzh4NkJEOGs1TThyR3FvdTVxbU91bHpDU3Zxc2VfUk9Ob0pZR01Mc0JHLWY0dmhxa3pxcWVOZ0RMVkVuNGJYZ2IwSTBzZWUteDhrV1ZNX0E?oc=5",
-     "vremya": "2026-12-25T14:13Z"
     }
    ]
   }
