@@ -1,9 +1,9 @@
 import kartochki as K,json,subprocess,numpy as np,soundfile as sf
-R=json.load(open('rez.json'));x,sr=sf.read('ch.wav');x=x if x.ndim==1 else x[:,0]
+R=json.load(open('rez.json'));x,sr=sf.read('ch.wav',dtype='float32');x=x if x.ndim==1 else x[:,0];xb,_=sf.read('ch2.wav',dtype='float32');xb=(xb if xb.ndim==1 else xb[:,0])*.891
 def skl(ks):
     o=[]
     for a,b in ks:
-        y=x[int(a*sr):int(b*sr)].copy();n=int(.006*sr);y[:n]*=np.linspace(0,1,n);y[-n:]*=np.linspace(1,0,n);o.append(y)
+        q=x if a<10000 else xb;o0=0 if a<10000 else 10000;y=q[int((a-o0)*sr):int((b-o0)*sr)].copy();n=int(.006*sr);y[:n]*=np.linspace(0,1,n);y[-n:]*=np.linspace(1,0,n);o.append(y)
     return np.concatenate(o)
 def tempo(y,f):
     sf.write('_a.wav',y,sr);subprocess.run(f'ffmpeg -v error -y -i _a.wav -af atempo=1.2 {f}',shell=True,check=True);return sf.read(f)[0]

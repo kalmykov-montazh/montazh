@@ -20,3 +20,5 @@
 Одна картинка годится и лонгу, и шортсу. Положить в plashki_cifry/foto/<имя>.webp и отправить в GitHub.
 
 Цифры Мус — w_cifry.webp, слова — w_slova, w_red, w_dol. Остальные слова («дней», «до», «месяцев») cifry.py рисует тем же золотом сам.
+
+Новые фото 25.12 (12 штук): ipoteka, dubai, avto, rim, vrach, diplom, niderlandy, perevod, karta_bank, gaidy, zont, otkaz_bank (красное).
