@@ -1,14 +1,13 @@
 {
- "obnovleno": "2026-12-25T12:12Z",
+ "obnovleno": "2026-12-25T12:32Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 9 свежих",
-  "RTVE: https://api2.rtve.es/rss/temas_noticias.xml — ошибка HTTPError",
-  "RTVE: 2 подходящих из 56 свежих",
-  "El País: 0 подходящих из 8 свежих",
-  "El Mundo: 2 подходящих из 6 свежих",
-  "20minutos: 2 подходящих из 24 свежих",
-  "Europa Press: 0 подходящих из 10 свежих",
+  "EFE: 0 подходящих из 10 свежих",
+  "RTVE: 0 подходящих из 46 свежих",
+  "El País: 0 подходящих из 6 свежих",
+  "El Mundo: 2 подходящих из 8 свежих",
+  "20minutos: 2 подходящих из 26 свежих",
+  "Europa Press: 0 подходящих из 8 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -292,26 +291,6 @@
      "zagolovok": "La izquierda despide el año de su naufragio: la desaparición de Podemos del Congreso y el golpe de los soberanistas a Frente Amplio",
      "ssylka": "https://www.20minutos.es/nacional/izquierda-despide-ano-su-naufragio-desaparicion-podemos-congreso-golpe-los-soberanistas-frente-amplio_7074751_0.html",
      "vremya": "2026-12-25T07:20Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los ucranianos viven el primer día de tregua navideña entre el alivio y la desconfianza - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-25T06:16Z",
-   "poslednee": "2026-12-25T06:16Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE8yUDkzai1aR1VsTFgwN1gwSmpZUlBhTVNBUWVCTjJ6VzBZV29UakdVSTFsemNlLV9Bek04UmZvXzdwaXFQTzVOODRGbHQwaEthdkdYaEFtdWM3SlNwTWJYT2drZWhCZ3BGQmRuZ0dfa29ydW5xVnNfYjJvVQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Los ucranianos viven el primer día de tregua navideña entre el alivio y la desconfianza - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8yUDkzai1aR1VsTFgwN1gwSmpZUlBhTVNBUWVCTjJ6VzBZV29UakdVSTFsemNlLV9Bek04UmZvXzdwaXFQTzVOODRGbHQwaEthdkdYaEFtdWM3SlNwTWJYT2drZWhCZ3BGQmRuZ0dfa29ydW5xVnNfYjJvVQ?oc=5",
-     "vremya": "2026-12-25T06:16Z"
     }
    ]
   }
