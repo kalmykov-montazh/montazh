@@ -10,6 +10,7 @@ R='/home/claude/repo/'; M9,M8=R+'fonts/montserrat-900.ttf',R+'fonts/montserrat-8
 NAVY,RED,GRN,GRY,YEL=(22,42,84),(206,44,46),(30,140,78),(105,105,115),(255,214,40)
 F=lambda s,p=M9: ImageFont.truetype(p,s)
 C={}; D=os.path.dirname(os.path.abspath(sys.argv[1])); C['D']=D; exec(open(sys.argv[1]).read(),globals(),C)
+SP=C.get('sp',SP)   # нарезка из готового лонга (iz_longa.py): голос уже на скорости 1,2, тогда sp=1
 def run(*a): subprocess.run([str(x) for x in a],check=True)
 # ---------- звук
 def konec_zvuk(y):   # концовка голосом: меряем фон, шумную чистим тем же DeepFilterNet, вдохи убираем всегда (23.12.2026, как в montazh97/peremontazh/job.py)
@@ -91,6 +92,7 @@ def seg_audio():
     open(f'{D}/l.txt','w').write(''.join(f"file '{q}'\n" for q in fs)); run('ffmpeg','-v','error','-y','-f','concat','-safe',0,'-i',f'{D}/l.txt',f'{D}/body.wav')
     # Евгений 22.12.2026, ГЛАВНЕЕ: слова не срезать, «ссылка в шапке профиля» звучит целиком. Конец слова «профиля» в каждой концовке банка; в 31–41 этой фразы в записи нет
     POLN={'01': 6.46, '02': 6.5, '03': 6.08, '04': 6.22, '05': 6.86, '06': 8.76, '07': 6.84, '08': 8.52, '09': 6.58, '10': 6.34, '11': 6.36, '12': 6.5, '13': 5.92, '14': 6.26, '15': 7.26, '16': 5.58, '17': 6.92, '18': 5.6, '19': 6.32, '20': 6.2, '21': 5.68, '22': 7.22, '23': 5.9, '24': 7.2, '25': 7.72, '26': 6.0, '27': 5.82, '28': 5.92, '30': 6.76, '42': 7.36}
+    if C.get('end_cam'): return zvuk_cam(P,t)
     e0,e1=C['end_seg']; _m=re.search(r'(\d\d)\.(?:mp4|wav)$',str(C['end_snd'])); e1=max(e1,POLN.get(_m.group(1),e1)) if _m else e1; C['end_seg']=(e0,e1)
     ez_=subprocess.run(['ffmpeg','-v','error','-ss',str(e0),'-to',str(e1),'-i',str(C['end_snd']),'-ac','1','-ar','48000','-f','f32le','-'],capture_output=True).stdout; ez_=konec_zvuk(np.frombuffer(ez_,np.float32))
     q=wave.open(f'{D}/ei.wav','wb'); q.setnchannels(1); q.setsampwidth(2); q.setframerate(48000); q.writeframes((np.clip(ez_,-1,1)*32767).astype('<i2').tobytes()); q.close()
@@ -115,6 +117,16 @@ def seg_audio():
         run('ffmpeg','-v','error','-y','-i',f'{D}/audio.wav','-af',f'volume={u_:.2f}dB,alimiter=limit=0.82:level=0:attack=5:release=60','-ar',48000,f'{D}/audio2.wav'); os.replace(f'{D}/audio2.wav',f'{D}/audio.wav')
     print('громкость итога',lufs(f'{D}/audio.wav'))
     print('тело',round(t,2),'конец',round(TE,2),'всего',round(TT,2),'громкость',round(gb,1),round(ge,1)); return P,t,TE,TT
+def lufs_(f): return float(re.findall(r'I:\s+(-?[\d.]+) LUFS',subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',f,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr)[-1])
+def zvuk_cam(P,t):   # концовка в камеру (25.12.2026): лицо до последнего слова, отдельного голоса нет
+    TT=t+.15; gb=-14.5-lufs_(f'{D}/body.wav'); q=wave.open(f'{D}/body.wav'); bz=np.frombuffer(q.readframes(q.getnframes()),np.int16).astype(np.float32)/32768; bz=np.pad(bz,(0,480)); bd=np.array([20*np.log10(np.sqrt((bz[i:i+480]**2).mean())+1e-9) for i in range(0,len(bz)-480,480)])+gb
+    t0=pt(P,C['plate'][0]); best=min((bd[i+28:i+68].mean()+abs(i/100+.18-t0)*3,i/100) for i in range(int((t0-.9)*100),int((t0+.9)*100)) if i+70<len(bd)); ts=best[1]; C['plate_t']=ts+.18; TIHO=-1.5 if best[0]<-42 else -5.0; print('плашка в паузе',round(t0,2),'->',round(C['plate_t'],2),'звук',TIHO,'дБ')
+    run('ffmpeg','-v','error','-y','-i',f'{D}/body.wav','-i','/home/claude/p4/vzhih.wav','-filter_complex',f"[0:a]volume={gb:.2f}dB,apad=whole_dur={TT:.3f}[v];[1:a]aresample=48000,aformat=channel_layouts=mono,adelay={int(ts*1000)}:all=1,volume={TIHO}dB[w];[v][w]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.82:level=0[a]",'-map','[a]','-ar',48000,f'{D}/audio.wav')
+    for _ in range(4):
+        u_=-14-lufs_(f'{D}/audio.wav')
+        if u_<.25: break
+        run('ffmpeg','-v','error','-y','-i',f'{D}/audio.wav','-af',f'volume={u_:.2f}dB,alimiter=limit=0.82:level=0:attack=5:release=60','-ar',48000,f'{D}/audio2.wav'); os.replace(f'{D}/audio2.wav',f'{D}/audio.wav')
+    print('громкость итога',lufs_(f'{D}/audio.wav')); print('тело',round(t,2),'всего',round(TT,2)); return P,t,t,TT
 def tochnye(out,a,b,t,p):  # время слов от большой распознавалки: slova.json рядом с cfg — [[слово,начало,конец],…] в секундах сырой записи (19.12.2026)
     f=f'{D}/slova.json'
     if not os.path.exists(f): return
@@ -291,6 +303,7 @@ def body(t,P):
     global pm
     k=max([i for i,p in enumerate(P) if p['t0']<=t+1e-6] or [0]); p=P[k]; st=min(p['b'],otkuda(p,(t-p['t0'])*SP))
     f=camframe(st+C['sync'])
+    if C.get('lico'): return f
     if C.get('okno'): return okno(f,p.get('z',1.0))
     x0=C['cx']-304; f=f[:,x0:x0+608]
     if C.get('blur'):
@@ -304,7 +317,9 @@ def body(t,P):
     f=cv2.addWeighted(f,1.35,cv2.GaussianBlur(f,(0,0),2.2),-0.35,0); return warm(f)
 body.k=-1
 def main():
-    P,TB,TE,TT=seg_audio(); B=faces() if not C.get('okno') else np.array([[500,200,200,280]]*3,float); x,y,w,h=np.median(B,0); C['fx']=int(x+w/2); C.setdefault('cx',C['fx']); C['top_src']=int(np.min(B[:,1]-0.28*B[:,3])); C['top']=int(C['top_src']*1920/1080)+C.get('shift',0)
+    P,TB,TE,TT=seg_audio()
+    if C.get('lico'): import vid_lico; return vid_lico.main(sys.modules['__main__'],P,TB,TT)   # лицо во весь экран из горизонтальной камеры лонга, 25.12.2026
+    B=faces() if not C.get('okno') else np.array([[500,200,200,280]]*3,float); x,y,w,h=np.median(B,0); C['fx']=int(x+w/2); C.setdefault('cx',C['fx']); C['top_src']=int(np.min(B[:,1]-0.28*B[:,3])); C['top']=int(C['top_src']*1920/1080)+C.get('shift',0)
     chin=int(np.max(B[:,1]+B[:,3])*1920/1080)+C.get('shift',0); C['room']=C['top']-40
     if C.get('okno'): C['top']=C.get('okno_y',640)-10; C['room']=C['top']-30
     print('лицо',x,y,w,h,'верх головы',C['top'],'подбородок',chin)

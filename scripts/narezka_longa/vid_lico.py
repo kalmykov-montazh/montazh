@@ -1,0 +1,111 @@
+# ВИД «ЛИЦО ВО ВЕСЬ ЭКРАН» для шортсов из лонга (совещание 25.12.2026, образцы s01 и s08). Зовёт narezka.py, когда в cfg.py есть lico=(x лица,).
+# Камера лонга горизонтальная 1388×778: вырезаем лицо, стену сверху дотягиваем размытием. Плашки 1000×400 над головой, между ними только лицо крупнее.
+# cards: ('kart','beg:178 €|на Booking|foto=fasad'), ('ceny',[(слово,подпись,цена,цвет)…],(слово,'ДЕШЕВЛЕ НА 15 €')) — карточка цен, он чуть меньше.
+# end_plashki=[((кусок,слово),'zashita_vnzh'),…] — концовка: лицо и рекламная плашка с адресом до последнего кадра.
+import cv2,numpy as np,math,re,sys,os,json,subprocess
+from PIL import Image,ImageDraw,ImageFont
+sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'../plashki_cifry')); import cifry
+import subs_mix
+W,H=1080,1920; PW,PH,PY=1000,400,205
+SHIR={'lico':463,'plashka':549,'ceny':700}   # сколько точек камеры влезает в ширину: меньше — крупнее
+ez=lambda v:max(0.,min(1.,v))
+sm=lambda v:(lambda x:x*x*(3-2*x))(ez(v))
+def otskok(t): p=min(1,max(0,t/.34)); q=p-1; return 1+2.4*q**3+1.4*q**2
+def main(N,P,TB,TT):
+    C,D=N.C,N.D; pt,rgba,blit,shadowed=N.pt,N.rgba,N.blit,N.shadowed; fx=C['lico'][0] if isinstance(C['lico'][0],(int,float)) else None; FX=[fx]*len(P) if fx else [q[0] for q in C['lico']]
+    SUB=subs_mix.timed(N.chisla([{'w':w[0],'s':w[1],'e':w[2]} for p in P for w in p['words']]),None); KEY={subs_mix.norm(k) for k in C['key']}; SC={}
+    T=lambda r,a=0:pt(P,r) if isinstance(r,tuple) else a+r
+    EV=[]
+    for e in C['cards']: a=T(e[0])-.05; EV.append((a,T(e[1],a),e[2],e[3:]))
+    pa=C['plate_t']-.05; EV.append((pa,min(TB-.05,pa+C['plate'][2]),'rek',(C['plate'][1],)))
+    ep=[(T(r)-.05,n) for r,n in C['end_plashki']]
+    for i,(a,n) in enumerate(ep): EV.append((a,ep[i+1][0] if i+1<len(ep) else TT+1,'rek',(n,)))
+    EV.sort(key=lambda e:e[0])
+    for a,b in zip(EV,EV[1:]): assert a[1]<=b[0]+.01,('карточки налезли',a,b)
+    print('концовка: лицо и плашка',ep[-1][1]); print('концовка плашка',ep[-1][1])
+    tt=min(T(C['title_end']),EV[0][0]-.3)
+    SH=cv2.cvtColor(np.array(shadowed(Image.new('RGBA',(PW,PH),(0,0,0,255)),44,190)),cv2.COLOR_RGBA2BGRA)
+    def plashka(im,x,y,al,fr,dx=0,sc=1.):   # im BGRA
+        h,w=im.shape[:2]; m=cv2.copyMakeBorder(im[:,:,3],50,50,50,50,cv2.BORDER_CONSTANT); s=cv2.GaussianBlur(m,(0,0),18)
+        for img,a,oy in((np.zeros(m.shape+(3,),np.uint8),(s*.62).astype(np.uint8),16),(cv2.copyMakeBorder(im[:,:,:3],50,50,50,50,cv2.BORDER_CONSTANT),m,0)):
+            if sc!=1: img=cv2.resize(img,None,fx=sc,fy=sc); a=cv2.resize(a,None,fx=sc,fy=sc)
+            blit(fr,(img.astype(np.float32),a[:,:,None].astype(np.float32)/255),int(x+w/2-img.shape[1]/2+dx),int(y+h/2-img.shape[0]/2+oy),al)
+    RK={}
+    def rek(n):
+        if n not in RK: i=Image.open(f'/home/claude/p4/plashki/plashka_new_{n}.png').convert('RGBA'); i=i.crop(Image.fromarray((np.array(i)[:,:,3]>30).astype(np.uint8)*255).getbbox()); RK[n]=cv2.cvtColor(np.array(i.resize((1010,round(i.height*1010/i.width)),Image.LANCZOS)),cv2.COLOR_RGBA2BGRA)
+        return RK[n]
+    F9,F8=cifry.F9,cifry.F8; ft=lambda s,p=F9:ImageFont.truetype(p,s); CN={}
+    CV={'booking':((18,60,160),(14,86,205)),'moy':((255,138,20),(240,20,140))}
+    def ceny(shapka,ryad,itog,t,a):   # две цены: строки встают по словам, цифры бегут, итог в конце
+        k='fon'
+        if k not in CN:
+            im,_=cifry.foto('nomer'); im=im[:int(im.shape[0]*.62)]; s=max(1000/im.shape[1],720/im.shape[0]); im=cv2.resize(im,None,fx=s,fy=s,interpolation=cv2.INTER_CUBIC)[:720,:1000]; im=cv2.convertScaleAbs(im,alpha=.5); p=Image.fromarray(im[:,:,::-1]); d=ImageDraw.Draw(p); d.text((500,62),shapka,font=ft(50),fill='white',anchor='mm',stroke_width=4,stroke_fill='black'); im=np.array(p)[:,:,::-1].copy(); m,e=cifry.ramka(1000,720,44,7); CN[k]=(cifry.kraska(im,cifry.metall(1000,720,False),e),m)
+        fon,m=CN[k]; o=fon.copy()
+        for j,(ref,lab,cen,cv) in enumerate(ryad):
+            q=(t-T(ref)+.08); 
+            if q<0: continue
+            big=C.get('ceny_luchshe')==j; y,h=((118,175),(312,175)) [j]; key=(j,)
+            if key not in CN:
+                l=np.linspace(0,1,900)[None,:,None]; g=np.repeat((np.array(CV[cv][0])*(1-l)+np.array(CV[cv][1])*l),h,0).astype(np.uint8); p=Image.fromarray(g); d=ImageDraw.Draw(p); d.text((46,h/2),lab,font=ft(64),fill='white',anchor='lm'); mm,ee=cifry.ramka(900,h,36,6); g=np.array(p)[:,:,::-1].copy()
+                if big: g=cifry.kraska(g,cifry.metall(900,h,False),ee)
+                CN[key]=(g,mm)
+            g,mm=CN[key]; g=g.copy(); n=int(re.sub(r'\D','',cen)); v=n if q>.55 else int(n*(1-(1-q/.55)**3)); pp=Image.fromarray(g[:,:,::-1]); ImageDraw.Draw(pp).text((856,h/2),f'{v} €',font=ft(132 if big else 112),fill='white',anchor='rm'); g=np.array(pp)[:,:,::-1]
+            x=int(50+(1-otskok(q))*160); al=min(1,q/.12); tmp=np.zeros_like(o); mk=np.zeros(o.shape[:2],np.uint8); x1=min(1000,x+900); tmp[y:y+h,x:x1]=g[:,:x1-x]; mk[y:y+h,x:x1]=(mm[:,:x1-x]*al).astype(np.uint8); o=cifry.kraska(o,tmp,mk)
+        q=t-T(itog[0])+.08
+        if q>0:
+            z=.7+.3*otskok(q); p=Image.fromarray(o[:,:,::-1]); f=ft(int(88*z)); ImageDraw.Draw(p).text((500,604),itog[1],font=f,fill=(255,210,63),anchor='mm',stroke_width=7,stroke_fill='black'); o=np.array(p)[:,:,::-1]
+        return np.dstack([o,m])
+    # крупность: рядом с карточкой отъезжаем, между карточками ближе
+    kind=lambda e:'ceny' if e[2]=='ceny' else 'plashka'
+    KT=[(0,'plashka')]; 
+    for i,e in enumerate(EV):
+        KT.append((e[0]-.30,kind(e))); nx=EV[i+1][0] if i+1<len(EV) else TT+9
+        if nx-e[1]>1.3: KT.append((e[1]-.05,'lico'))
+        elif kind(e)=='ceny': KT.append((e[1]-.05,'plashka'))
+    if EV[0][0]-tt>1.6: KT.insert(1,(tt+.05,'lico'))
+    def shir(t):
+        w=SHIR[KT[0][1]]
+        for a,k in KT[1:]:
+            if t>a: w=SHIR[k] if any(abs(a+.05-q['t0'])<.12 and t>=q['t0'] for q in P[1:]) else w+(SHIR[k]-w)*(0 if any(abs(a+.05-q['t0'])<.12 for q in P[1:]) else sm((t-a)/(.55 if k!='lico' else .9)))   # на склейке меняем сразу
+        return w/(1+.022*math.sin(2*math.pi*t/9.5))
+    posl=[None]; st=[None]; logo=Image.open('/home/claude/p3/kg_big.png').convert('RGBA'); LS=rgba(logo.resize((84,84),Image.LANCZOS))
+    ti=Image.new('RGBA',(W,360),(0,0,0,0)); d=ImageDraw.Draw(ti); y=110
+    for s,c,z in((C['title'][0],(255,214,40,255),132),(C['title'][1],(255,255,255,255),84)):
+        while d.textlength(s,font=ft(z))>960: z-=2
+        d.text((540,y),s,font=ft(z),fill=c,anchor='mm',stroke_width=8,stroke_fill=(10,12,20,255)); y+=128
+    TL=rgba(shadowed(ti,0)); gr=(np.clip(1-np.arange(H)/760,0,1)*.5)[:,None,None].astype(np.float32)
+    def frame(t):
+        f=N.body(min(t,TB-.06),P); f=posl[0] if f is None else f; posl[0]=f; kk=max([i for i,p in enumerate(P) if p['t0']<=t+1e-6] or [0]); cw=shir(t); k=W/cw; Y=H-778*k
+        v=cv2.warpAffine(f,np.float32([[k,0,W/2-FX[kk]*k],[0,k,Y]]),(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE); v=cv2.addWeighted(v,1.45,cv2.GaussianBlur(v,(0,0),2.6),-.45,0)
+        y0=int(Y)+130; q=cv2.resize(f[:46],(174,6),interpolation=cv2.INTER_AREA).astype(np.float32); x0=(FX[kk]-cw/2)/8; q=q[:,max(0,int(x0)):int(x0+cw/8)+1].mean(0,keepdims=True); q=cv2.GaussianBlur(q,(0,0),3); q=cv2.resize(q,(60,1)); q=q[None] if q.ndim==2 else q
+        if st[0] is None or st[0][0]!=kk: st[0]=(kk,q)
+        st[0]=(kk,st[0][1]*.9+q*.1); up=cv2.resize(st[0][1],(W,1),interpolation=cv2.INTER_CUBIC); up=np.repeat(up,max(1,y0),0); up*=np.linspace(.90,1,max(1,y0))[:,None,None]; a=np.clip((y0-np.arange(y0))/125,0,1)[:,None,None].astype(np.float32); v[:y0]=(v[:y0]*(1-a)+up*a).clip(0,255).astype(np.uint8)
+        busy=False
+        if t<tt+.25: al=ez((tt+.25-t)/.25); v=(v*(1-gr*al)).astype(np.uint8); blit(v,TL,0,225,al)
+        for a,b,kd,ar in EV:
+            if a<=t<b:
+                busy=True; s=t-a; nx=any(abs(e[0]-b)<.06 for e in EV); al=min(1,s/.14)*(1 if nx or b>TT else ez((b-t)/.18)); o=otskok(s); sc=.86+.14*o; dx=(1-o)*150
+                if kd=='rek': im=rek(ar[0]); plashka(im,35,PY+4,al,v,0,sc)
+                elif kd=='ceny': plashka(ceny(ar[0],ar[1],ar[2],t,a),40,150,al,v,0,sc)
+                else:
+                    z=ar[0][4:].split('|'); fo=next((q[5:] for q in z if q.startswith('foto=')),None); assert fo,'плашка без фото: '+ar[0]; im=cifry.shorts(z[0],z[1] if len(z)>1 and '=' not in z[1] else '','red' in z,fo,0.5,sec=s,W=PW,H=PH); plashka(im,40,PY,al,v,dx,sc)
+        if not busy and t>tt+.3: blit(v,LS,W-84-28,150)
+        for i,(s0,e0,ph) in enumerate(SUB):
+            if s0-.03<=t<e0:
+                cur=max([k for k,w in enumerate(ph) if w['s']-.03<=t] or [0]); k2=(i,cur)
+                if k2 not in SC: SC[k2]=rgba(subs_mix.sub_mix(ph,i,cur,KEY))
+                L=SC[k2]; blit(v,L,(W-L[1].shape[1])//2,int(min(C.get('sub_y',1430),1860-L[1].shape[0]))); break
+        return v
+    for e in EV: print('карточка',round(e[0],2),round(e[1],2),e[2],e[3][0] if isinstance(e[3][0],str) else '')
+    print('заголовок до',round(tt,2),'субтитров',len(SUB)); json.dump({'P':[(p['t0'],p['t1'],p['t']) for p in P],'TT':TT,'TE':TT,'EV':[e[:3] for e in EV]},open(f'{D}/times.json','w'),ensure_ascii=False)
+    if len(sys.argv)>2 and sys.argv[2]=='still':
+        ts=[float(v) for v in sys.argv[3:]] or list(np.arange(.5,TT,2)); L=[]
+        for t in ts:
+            st[0]=None; q=frame(t); L.append(cv2.resize(q,(360,640),interpolation=cv2.INTER_AREA) if len(ts)>1 else q)
+        n=min(6,len(L)); L+=[L[0]*0]*(-len(L)%n); cv2.imwrite(f'{D}/still.jpg',np.vstack([np.hstack(L[i:i+n]) for i in range(0,len(L),n)])); return
+    cov=cv2.imread(C['cover']) if C.get('cover') and os.path.exists(C['cover']) else None
+    if cov is None: print('ОБЛОЖКИ ПОКА НЕТ')
+    else: cov=cv2.resize(cov,(W,H),interpolation=cv2.INTER_AREA); cv2.imwrite(f'{D}/oblozhka.jpg',cov,[1,93])
+    e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r','30','-i','-','-i',f'{D}/audio.wav','-map','0:v','-map','1:a','-vf','deband=1thr=0.03:2thr=0.03:3thr=0.03:range=24:blur=1,noise=alls=3:allf=t,format=yuv420p','-c:v','libx264','-preset','fast','-crf','18','-maxrate','10000k','-bufsize','20000k','-x264-params','aq-mode=3','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-map_metadata','-1','-movflags','+faststart','-t',f'{TT:.3f}',f'{D}/final.mp4'],stdin=subprocess.PIPE)
+    for n in range(int(round(TT*30))): e.stdin.write((cov if cov is not None and n<4 else frame(n/30)).tobytes())
+    e.stdin.close(); e.wait(); print('кадрирование: волн',len(KT)); print('готово',os.path.getsize(f'{D}/final.mp4'))

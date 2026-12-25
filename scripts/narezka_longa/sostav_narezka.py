@@ -32,7 +32,9 @@ if not tolko_slova:
     if not re.search(r'кадрирование: волн \d+',L) and not C.get('okno'): bad.append('нет КАДРИРОВАНИЯ')
     if 'заголовок до' not in L: bad.append('нет ЗАГОЛОВКА в начале')
     if 'плашка в паузе' not in L: bad.append('нет рекламной ПЛАШКИ или она не искала паузу')
-    if 'концовка: крупная плашка' not in L: bad.append('концовка без БОЛЬШОЙ плашки')
+    if C.get('end_cam'):
+        if 'концовка: лицо и плашка' not in L: bad.append('концовка в камеру без ПЛАШКИ с адресом')
+    elif 'концовка: крупная плашка' not in L: bad.append('концовка без БОЛЬШОЙ плашки')
     m=re.search(r'субтитров (\d+)',L)
     if not m or int(m.group(1))<8: bad.append('нет СУБТИТРОВ')
     m=re.search(r'концовка плашка (\w+)',L)
