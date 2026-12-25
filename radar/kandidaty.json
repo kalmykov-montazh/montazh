@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-25T14:14Z",
+ "obnovleno": "2026-12-25T14:34Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 15 свежих",
-  "RTVE: 0 подходящих из 50 свежих",
+  "EFE: 2 подходящих из 14 свежих",
+  "RTVE: 0 подходящих из 29 свежих",
   "El País: 0 подходящих из 3 свежих",
-  "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 4 подходящих из 23 свежих",
+  "El Mundo: 0 подходящих из 3 свежих",
+  "20minutos: 4 подходящих из 19 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -106,6 +106,26 @@
      "zagolovok": "Dos intoxicadas por monóxido de carbono en una vivienda en Ávila",
      "ssylka": "https://www.20minutos.es/castilla-y-leon/avila/dos-intoxicadas-por-monoxido-carbono-una-vivienda-avila-nochebuena_7077707_0.html",
      "vremya": "2026-12-25T11:34Z"
+    }
+   ]
+  },
+  {
+   "tema": "Plataformas de reparto advierten a sus clientes de afectaciones por la huelga de los rider - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-25T14:13Z",
+   "poslednee": "2026-12-25T14:13Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE52dmhlYVpXRElXak5odF84dlA4Nzh4NkJEOGs1TThyR3FvdTVxbU91bHpDU3Zxc2VfUk9Ob0pZR01Mc0JHLWY0dmhxa3pxcWVOZ0RMVkVuNGJYZ2IwSTBzZWUteDhrV1ZNX0E?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Plataformas de reparto advierten a sus clientes de afectaciones por la huelga de los rider - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52dmhlYVpXRElXak5odF84dlA4Nzh4NkJEOGs1TThyR3FvdTVxbU91bHpDU3Zxc2VfUk9Ob0pZR01Mc0JHLWY0dmhxa3pxcWVOZ0RMVkVuNGJYZ2IwSTBzZWUteDhrV1ZNX0E?oc=5",
+     "vremya": "2026-12-25T14:13Z"
     }
    ]
   },
@@ -300,26 +320,6 @@
      "zagolovok": "La CUP llama a que el independentismo vuelva a \"tomar la iniciativa\" ante el próximo Gobierno",
      "ssylka": "https://www.europapress.es/catalunya/noticia-cup-llama-independentismo-vuelva-tomar-iniciativa-proximo-gobierno-20261225095933.html",
      "vremya": "2026-12-25T08:59Z"
-    }
-   ]
-  },
-  {
-   "tema": "David Jiménez, abogado experto en herencias: \"La Seguridad Social reparte la pensión de viudedad entre la viuda y la exmujer\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-25T08:31Z",
-   "poslednee": "2026-12-25T08:31Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2026/12/25/david-jimenez-abogado-experto-herencias-seguridad-social-reparte-pension-viudedad-viuda-exmujer.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "David Jiménez, abogado experto en herencias: \"La Seguridad Social reparte la pensión de viudedad entre la viuda y la exmujer\"",
-     "ssylka": "https://www.expansion.com/economia/2026/12/25/david-jimenez-abogado-experto-herencias-seguridad-social-reparte-pension-viudedad-viuda-exmujer.html",
-     "vremya": "2026-12-25T08:31Z"
     }
    ]
   }
