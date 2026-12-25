@@ -1,3 +1,4 @@
+import { kvSchet } from '../_kg/schet.js'; // 26.12.2026: счётчики кликов читаются из D1
 // 11.12.2026: страховка от лимита Cloudflare KV (бесплатно 1000 записей и 100 000 чтений в сутки).
 // Если лимит кончился или хранилище сбоит, бот, ссылки /go/ и заявки партнёрам продолжают работать:
 // ошибка записи глотается, ошибка чтения даёт «пусто». Раньше любая ошибка KV ломала переход.
@@ -47,6 +48,6 @@ export async function stopLimit(request) {
 export async function onRequest(context) {
   const stop = await stopLimit(context.request);
   if (stop) return stop;
-  try { if (context.env && context.env.BOT_KV) context.env.BOT_KV = safeKV(context.env.BOT_KV); } catch (e) { /* env только для чтения — работаем как раньше */ }
+  try { if (context.env && context.env.BOT_KV && !context.env.BOT_KV.__safe) context.env.BOT_KV = kvSchet(safeKV(context.env.BOT_KV), context.env.STAT_DB); } catch (e) { /* env только для чтения — работаем как раньше */ }
   return context.next();
 }

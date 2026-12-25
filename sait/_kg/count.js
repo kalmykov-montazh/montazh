@@ -4,6 +4,8 @@
 // клики одного человека по той же ссылке в течение 30 минут в счётчик не пишутся.
 // Переход к партнёру при этом работает всегда, счётчик пишется в фоне (waitUntil).
 
+import { schetPlus } from './schet.js'; // 26.12.2026: счётчики в D1, а не в KV
+
 // Роботы и программы: поисковики, превью соцсетей и мессенджеров, нейросети, скрипты, антивирусные сканеры
 const BOT_UA = /bot\b|bot\/|crawl|spider|slurp|preview|facebookexternalhit|facebookcatalog|meta-external|whatsapp|telegrambot|twitterbot|discord|slackbot|linkedinbot|skypeuripreview|vkshare|pinterestbot|embedly|quora link|outbrain|curl|wget|python|httpclient|okhttp|go-http|java\/|axios|node-fetch|undici|headless|phantom|puppeteer|playwright|selenium|lighthouse|pagespeed|gtmetrix|uptime|monitor|claude|anthropic|openai|gpt|perplexity|bytespider|petalbot|semrush|ahrefs|mj12|dotbot|yandex|baidu|applebot|duckduck|bingpreview|scanner|avast|avg\/|kaspersky|eset|sophos|virustotal/i;
 
@@ -69,21 +71,30 @@ export async function tooFast(request, tag) {
 }
 
 // 22.12.2026 (да Евгения): робот, который меняет адреса (22.12 в 22:08–22:17 около 340 записей за 10 минут).
-// Общий предел на весь сайт: не больше 30 засчитанных кликов за 10 минут, остальное до конца окна не пишем.
-// Переходы по ссылкам работают как всегда.
-const ALL_MAX = 30;
-const allCount = new Map();   // окно -> сколько засчитали
-export async function tooManyAll() {
-  const win = Math.floor(Date.now() / BURST_WIN);
+// Общий предел на весь сайт за 10 минут. 26.12.2026, после переезда в D1: живых до 100, остальное в подозрительные (не теряется);
+// подозрительных записываем до 100, чтобы накрутка не съела и лимит D1. Без D1 — прежние 30. Переходы по ссылкам работают всегда.
+const allCount = new Map();   // вид|окно -> сколько засчитали
+export async function tooManyAll(max = 30, vid = '') {
+  const win = vid + Math.floor(Date.now() / BURST_WIN);
   if (allCount.size > 50) allCount.clear();
   let n = 0, cache = null;
   const key = 'https://kalmykovgroup.com/__all/' + win;
   try { cache = caches.default; const r = await cache.match(new Request(key)); if (r) n = parseInt(await r.text(), 10) || 0; } catch (e) { /* кэша нет — хватит памяти */ }
   n = Math.max(n, allCount.get(win) || 0) + 1;
   allCount.set(win, n);
-  if (n > ALL_MAX) return true;
+  if (n > max) return true;
   if (cache) { try { await cache.put(new Request(key), new Response(String(n), { headers: { 'Cache-Control': 'max-age=1200' } })); } catch (e) { /* молча дальше */ } }
   return false;
+}
+
+// 26.12.2026: признаки робота, который притворился браузером. Клик не выбрасываем, а считаем отдельно (колонка s).
+// Метка нашей страницы (главная, каталог, статья), а страницы, с которой пришли, нет: робот взял адреса ссылок списком.
+const SO_STRANICY = /^(home|katalog|main|tick|statya|site|art[_-]?(en|es)|st([_-]?(ua|es|en|top|spec|side)|svet(ua|es|en)?)?)([_-]|en$|es$|ua$|$)/;
+export function podozritelno(request) {
+  const h = request.headers, src = (new URL(request.url).searchParams.get('src') || '').toLowerCase();
+  if (!h.get('accept-language')) return 'браузер без языка';
+  if (SO_STRANICY.test(src) && !h.get('referer')) return 'метка страницы, а страницы нет';
+  return '';
 }
 
 export function clientIp(request) {
@@ -113,10 +124,17 @@ async function firstTime(request, tag) {
 
 // Прибавить 1 к счётчикам keys (например ['go:oteli', 'go:oteli:nov']), только для живого человека и один раз за 30 минут
 export async function bump(env, request, keys, ttl) {
-  if (!env.BOT_KV || !keys.length || !isHuman(request)) return;
-  if (await tooFast(request, keys[0])) return;
-  if (!(await firstTime(request, keys[0]))) return;
-  if (await tooManyAll()) return;
+  if (!keys.length || !isHuman(request)) return;
+  if (env.STAT_DB) {
+    if (!(await firstTime(request, keys[0]))) return;
+    let p = await tooFast(request, keys[0]) ? 'много разных ссылок подряд' : podozritelno(request);
+    if (!p && await tooManyAll(100, 'z')) p = 'наплыв на весь сайт';
+    if (p && await tooManyAll(100, 's')) return;
+    try { await schetPlus(env.STAT_DB, keys, p); } catch (e) { console.log('D1 запись, ошибка: ' + (e && e.message)); }
+    return;
+  }
+  if (!env.BOT_KV || await tooFast(request, keys[0])) return;
+  if (!(await firstTime(request, keys[0])) || await tooManyAll()) return;
   for (const k of keys) {
     try {
       const n = parseInt((await env.BOT_KV.get(k)) || '0', 10) + 1;

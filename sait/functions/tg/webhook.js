@@ -1,3 +1,4 @@
+import { otchet } from '../../_kg/schet.js';
 import { PARTNERS, nextNumber, logLead, NE_DOSHLO } from '../../_kg/partners.js';
 import { PAID, FILE_KEYS, offerMsg, sendPaid, btnText, payUrl, PREVIEW, PREVIEW_UA, previewUrl, curPrice } from '../../_kg/paid.js'; // 04.12.2026: платные гайды через Stripe
 import { srokiStart, srokiStep, srokiText } from '../../_kg/sroki.js'; // 18.12.2026: «Мои сроки в Испании» — даты и напоминания
@@ -309,6 +310,9 @@ export async function onRequestPost({ request, env }) {
         const out = [];
         for (const [id, src, name] of rows.slice(-40)) out.push(`youtu.be/${id} — ${({ nov: 'канал новостей', ek: 'канал экономики', kripto: 'крипто-канал' })[src] || src}: ${await env.BOT_KV.get(name) || 0}`);
         await tg(env, 'sendMessage', { chat_id: chat, disable_web_page_preview: true, text: 'Переходы на лонги YouTube из каналов\n\n' + (out.join('\n') || 'Пока пусто, считаем с 21.12.2026') });
+      } else if (text === '/kliki' && m.from && (m.from.username === env.ADMIN_USERNAME || OWN.includes((m.from.username || '').toLowerCase()))) {
+        // 26.12.2026: клики по ссылкам по дням, живые и подозрительные отдельно
+        await tg(env, 'sendMessage', { chat_id: chat, text: env.STAT_DB ? await otchet(env.STAT_DB).catch(e => 'База не ответила: ' + e.message) : 'База D1 не подключена' });
       } else if (text === '/sait' && m.from && m.from.username === env.ADMIN_USERNAME) {
         // 21.12.2026: заходы на сайт по соцсетям (/p/vis), 7 и 30 дней
         const NM = { fb: 'Facebook', fbg: 'Группы Facebook', ig: 'Instagram', tt: 'TikTok', yt: 'YouTube', th: 'Threads', tg: 'Telegram', wa: 'WhatsApp', bot: 'Бот', x: 'X', bs: 'Bluesky', li: 'LinkedIn', pin: 'Pinterest', dm: 'Личка (ваши ссылки)', google: 'Google', bing: 'Другие поисковики', ai: 'Нейросети', other: 'Другие сайты', direct: 'Прямые и закладки' };
