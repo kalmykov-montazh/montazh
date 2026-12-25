@@ -1,17 +1,56 @@
 {
- "obnovleno": "2026-12-25T09:31Z",
+ "obnovleno": "2026-12-25T09:51Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "EFE: 0 подходящих из 0 свежих",
-  "RTVE: 0 подходящих из 27 свежих",
-  "El País: 0 подходящих из 3 свежих",
+  "EFE: 1 подходящих из 11 свежих",
+  "RTVE: 0 подходящих из 37 свежих",
+  "El País: 0 подходящих из 5 свежих",
   "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 0 подходящих из 15 свежих",
+  "20minutos: 1 подходящих из 14 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
-  "Expansión: 1 подходящих из 1 свежих"
+  "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
+  {
+   "tema": "La deuda española se estabiliza a final de año pese a la subida de tipos y a la elevada inflación - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-25T09:48Z",
+   "poslednee": "2026-12-25T09:48Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWWlXbnd4dlNsZjNrUnRfNkU2SEItWjVjbDZsdkFMejhIMm10WWNkQ21ZeTBvUnRjbGhWNlFteXFRSDRWdlhoR0hpR0xvRXMzV2FibFhJblVJN2w3MU1uOVVXbTFPYWpRb1NMWXc3OWs1cVV1aVQ0WnMyM2trU0x1WmZyYklkR29vWVFn?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La deuda española se estabiliza a final de año pese a la subida de tipos y a la elevada inflación - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWWlXbnd4dlNsZjNrUnRfNkU2SEItWjVjbDZsdkFMejhIMm10WWNkQ21ZeTBvUnRjbGhWNlFteXFRSDRWdlhoR0hpR0xvRXMzV2FibFhJblVJN2w3MU1uOVVXbTFPYWpRb1NMWXc3OWs1cVV1aVQ0WnMyM2trU0x1WmZyYklkR29vWVFn?oc=5",
+     "vremya": "2026-12-25T09:48Z"
+    }
+   ]
+  },
+  {
+   "tema": "Saqueo en una residencia de mayores en Nochebuena: los ladrones se llevaron todo el marisco... y la olla exprés",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-25T09:39Z",
+   "poslednee": "2026-12-25T09:39Z",
+   "ssylki": [
+    "https://www.20minutos.es/andalucia/saqueo-una-residencia-mayores-huelva-plena-nochebuena-los-ladrones-se-llevaron-marisco-olla-expres_7077688_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Saqueo en una residencia de mayores en Nochebuena: los ladrones se llevaron todo el marisco... y la olla exprés",
+     "ssylka": "https://www.20minutos.es/andalucia/saqueo-una-residencia-mayores-huelva-plena-nochebuena-los-ladrones-se-llevaron-marisco-olla-expres_7077688_0.html",
+     "vremya": "2026-12-25T09:39Z"
+    }
+   ]
+  },
   {
    "tema": "David Jiménez, abogado experto en herencias: \"La Seguridad Social reparte la pensión de viudedad entre la viuda y la exmujer\"",
    "izdaniy": 1,
