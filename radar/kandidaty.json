@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-25T11:12Z",
+ "obnovleno": "2026-12-25T11:32Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 12 свежих",
-  "RTVE: 2 подходящих из 73 свежих",
-  "El País: 0 подходящих из 6 свежих",
-  "El Mundo: 2 подходящих из 5 свежих",
-  "20minutos: 2 подходящих из 24 свежих",
+  "EFE: 2 подходящих из 11 свежих",
+  "RTVE: 2 подходящих из 54 свежих",
+  "El País: 0 подходящих из 7 свежих",
+  "El Mundo: 3 подходящих из 5 свежих",
+  "20minutos: 2 подходящих из 23 свежих",
   "Europa Press: 1 подходящих из 7 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
@@ -36,6 +36,26 @@
      "zagolovok": "Viento, niebla, olas y calima ponen el día de Navidad en aviso a seis CCAA, con El Hierro en nivel naranja por viento",
      "ssylka": "https://www.elmundo.es/espana/2026/12/25/6b2e46b1fc6c83db1c8b4578.html",
      "vremya": "2026-12-25T10:34Z"
+    }
+   ]
+  },
+  {
+   "tema": "Dos mujeres intoxicadas por monóxido de carbono en Nochebuena en una vivienda de Ávila",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-25T11:24Z",
+   "poslednee": "2026-12-25T11:24Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/25/6b2e5256e85ece4a268b456d.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Dos mujeres intoxicadas por monóxido de carbono en Nochebuena en una vivienda de Ávila",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/25/6b2e5256e85ece4a268b456d.html",
+     "vremya": "2026-12-25T11:24Z"
     }
    ]
   },
