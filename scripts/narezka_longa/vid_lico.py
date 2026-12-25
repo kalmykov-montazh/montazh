@@ -7,7 +7,7 @@ from PIL import Image,ImageDraw,ImageFont
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'../plashki_cifry')); import cifry
 import subs_mix
 W,H=1080,1920; PW,PH,PY=1000,400,205
-SHIR={'lico':463,'plashka':549,'ceny':700}   # сколько точек камеры влезает в ширину: меньше — крупнее
+SHIR={'lico':463,'plashka':549,'ceny':700,'zagl':590}   # сколько точек камеры влезает в ширину: меньше — крупнее
 ez=lambda v:max(0.,min(1.,v))
 sm=lambda v:(lambda x:x*x*(3-2*x))(ez(v))
 def otskok(t): p=min(1,max(0,t/.34)); q=p-1; return 1+2.4*q**3+1.4*q**2
@@ -57,7 +57,7 @@ def main(N,P,TB,TT):
         return np.dstack([o,m])
     # крупность: рядом с карточкой отъезжаем, между карточками ближе
     kind=lambda e:'ceny' if e[2]=='ceny' else 'plashka'
-    KT=[(0,'plashka')]; 
+    KT=[(0,'zagl' if C.get('zagolovok') else 'plashka')]; 
     for i,e in enumerate(EV):
         KT.append((e[0]-.30,kind(e))); nx=EV[i+1][0] if i+1<len(EV) else TT+9
         if nx-e[1]>1.3: KT.append((e[1]-.05,'lico'))
@@ -73,6 +73,10 @@ def main(N,P,TB,TT):
     for s,c,z in((C['title'][0],(255,214,40,255),132),(C['title'][1],(255,255,255,255),84)):
         while d.textlength(s,font=ft(z))>960: z-=2
         d.text((540,y),s,font=ft(z),fill=c,anchor='mm',stroke_width=8,stroke_fill=(10,12,20,255)); y+=128
+    ZP=None; zf=C.get('zagolovok')
+    if zf:
+        im=cv2.imread(os.path.join(os.path.dirname(os.path.abspath(__file__)),f'../plashki_cifry/zagolovki/{zf}.webp')); im=cv2.resize(im,(1000,500),interpolation=cv2.INTER_AREA); ZP=np.dstack([im,cifry.ramka(1000,500,34)[0]]); print('заглавная плашка',zf)
+    else: print('БЕЗ ЗАГЛАВНОЙ ПЛАШКИ: заказать у Muse, голые буквы не ставить')
     TL=rgba(shadowed(ti,0)); gr=(np.clip(1-np.arange(H)/760,0,1)*.5)[:,None,None].astype(np.float32)
     def frame(t):
         f=N.body(min(t,TB-.06),P); f=posl[0] if f is None else f; posl[0]=f; kk=max([i for i,p in enumerate(P) if p['t0']<=t+1e-6] or [0]); cw=shir(t); k=W/cw; Y=H-778*k
@@ -81,7 +85,10 @@ def main(N,P,TB,TT):
         if st[0] is None or st[0][0]!=kk: st[0]=(kk,q)
         st[0]=(kk,st[0][1]*.9+q*.1); up=cv2.resize(st[0][1],(W,1),interpolation=cv2.INTER_CUBIC); up=np.repeat(up,max(1,y0),0); up*=np.linspace(.90,1,max(1,y0))[:,None,None]; a=np.clip((y0-np.arange(y0))/125,0,1)[:,None,None].astype(np.float32); v[:y0]=(v[:y0]*(1-a)+up*a).clip(0,255).astype(np.uint8)
         busy=False
-        if t<tt+.25: al=ez((tt+.25-t)/.25); v=(v*(1-gr*al)).astype(np.uint8); blit(v,TL,0,225,al)
+        if t<tt+.25:
+            al=ez((tt+.25-t)/.25)
+            if ZP is not None: busy=True; plashka(ZP,40,130,al,v,0,1+.012*math.sin(math.pi*min(1,t/max(.5,tt))))   # заглавная плашка Muse: фото и золотые буквы (Евгений 25.12.2026 19:07, голые буквы забраковал)
+            else: v=(v*(1-gr*al)).astype(np.uint8); blit(v,TL,0,225,al)
         for a,b,kd,ar in EV:
             if a<=t<b:
                 busy=True; s=t-a; nx=any(abs(e[0]-b)<.06 for e in EV); al=min(1,s/.14)*(1 if nx or b>TT else ez((b-t)/.18)); o=otskok(s); sc=.86+.14*o; dx=(1-o)*150
