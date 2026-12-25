@@ -1,3 +1,4 @@
+import { otchet } from '../../_kg/schet.js';
 // РАЗОВО 26.12.2026: копия старых счётчиков из KV в D1 (колонка base) и сверка. Удалить в тот же день.
 // Повторный запуск безопасен: base просто записывается заново, новые клики (n, s) не трогает. В KV ничего не меняет и не удаляет.
 export async function onRequestGet({ env }) {
@@ -15,6 +16,9 @@ export async function onRequestGet({ env }) {
       const est = new Map((await db.prepare('SELECT k, base FROM kliki WHERE k>=?1 AND k<?2').bind(prefix, prefix.slice(0, -1) + ';').all()).results.map(x => [x.k, x.base]));
       out[prefix] = { kv: names.length, kvSumma: good.reduce((s, x) => s + x.v, 0), d1: good.filter(x => est.has(x.k)).length, d1Summa: [...est.values()].reduce((s, x) => s + x, 0), neSoshlos: good.filter(x => est.get(x.k) !== x.v).map(x => x.k), neChislo: plohie };
     }
+    // отчёты через ту же обёртку, что и бот
+    const g = await env.BOT_KV.list({ prefix: 'go:' }), v = await env.BOT_KV.list({ prefix: 'vis:' }); let sv = 0; for (const k of v.keys) sv += Number(await env.BOT_KV.get(k.name));
+    out.bot = { go: g.keys.length, vis: v.keys.length, visSumma: sv, chek: await env.BOT_KV.get('dl:chek'), goAvto: await env.BOT_KV.get('go:avto'), admin: !!(await env.BOT_KV.get('admin')), kliki: (await otchet(db)).split('\n') };
   } catch (e) { return new Response('ошибка: ' + e.message + ' ' + JSON.stringify(out), { status: 500 }); }
   return new Response(JSON.stringify(out, null, 1), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
 }
