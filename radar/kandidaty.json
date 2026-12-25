@@ -1,16 +1,36 @@
 {
- "obnovleno": "2026-12-25T09:51Z",
+ "obnovleno": "2026-12-25T10:11Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 11 свежих",
-  "RTVE: 0 подходящих из 37 свежих",
-  "El País: 0 подходящих из 5 свежих",
+  "EFE: 1 подходящих из 13 свежих",
+  "RTVE: 0 подходящих из 49 свежих",
+  "El País: 0 подходящих из 4 свежих",
   "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 1 подходящих из 14 свежих",
-  "Europa Press: 0 подходящих из 0 свежих",
+  "20minutos: 2 подходящих из 18 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
+  {
+   "tema": "El fiscal pide incluir como una víctima de la DANA a un anciano que murió a causa de una parada cardíaca",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-25T09:55Z",
+   "poslednee": "2026-12-25T09:55Z",
+   "ssylki": [
+    "https://www.20minutos.es/comunidad-valenciana/fiscal-pide-incluir-como-victima-dana-un-anciano-que-murio-por-una-parada-cardiaca_7077690_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El fiscal pide incluir como una víctima de la DANA a un anciano que murió a causa de una parada cardíaca",
+     "ssylka": "https://www.20minutos.es/comunidad-valenciana/fiscal-pide-incluir-como-victima-dana-un-anciano-que-murio-por-una-parada-cardiaca_7077690_0.html",
+     "vremya": "2026-12-25T09:55Z"
+    }
+   ]
+  },
   {
    "tema": "La deuda española se estabiliza a final de año pese a la subida de tipos y a la elevada inflación - EFE - Agencia de noticias",
    "izdaniy": 1,
