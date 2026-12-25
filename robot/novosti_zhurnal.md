@@ -116,3 +116,4 @@
 - 25.12 09:30 | экономика ek1: постов нет (ПОСТОВ: 0, ПРИЧИНА: в найденном за рождественскую ночь нет сильной новой темы: бензин, свет 25 декабря, январская скидка)
 - 25.12 12:52 | календарь забастовок: проверен, записей 6, изменилось: barcelona-security, saerco-atc, barajas-baggage, road-january
 - 25.12 12:52 | EN/ES: EN «easyJet strike 30 December to 3 January: are flights to Spain affected?» / ES «Huelgas en los aeropuertos de Portugal en fin de año: qué pasa si vuelas desde España» | проверка: скрипт чисто
+- 25.12 13:33 | экономика ek2: постов нет (ПОСТОВ: 0, ПРИЧИНА: с 9:20 сильной новой темы с подтверждённой цифрой не нашлось: свет и топливо на Рождество повторяют )
