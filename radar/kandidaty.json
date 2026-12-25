@@ -1,16 +1,36 @@
 {
- "obnovleno": "2026-12-25T08:30Z",
+ "obnovleno": "2026-12-25T08:43Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 7 свежих",
-  "RTVE: 0 подходящих из 12 свежих",
+  "EFE: 0 подходящих из 5 свежих",
+  "RTVE: 0 подходящих из 29 свежих",
   "El País: 0 подходящих из 1 свежих",
   "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 2 подходящих из 17 свежих",
+  "20minutos: 2 подходящих из 20 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "David Jiménez, abogado experto en herencias: \"La Seguridad Social reparte la pensión de viudedad entre la viuda y la exmujer\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Expansión"
+   ],
+   "pervoe": "2026-12-25T08:31Z",
+   "poslednee": "2026-12-25T08:31Z",
+   "ssylki": [
+    "https://www.expansion.com/economia/2026/12/25/david-jimenez-abogado-experto-herencias-seguridad-social-reparte-pension-viudedad-viuda-exmujer.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Expansión",
+     "zagolovok": "David Jiménez, abogado experto en herencias: \"La Seguridad Social reparte la pensión de viudedad entre la viuda y la exmujer\"",
+     "ssylka": "https://www.expansion.com/economia/2026/12/25/david-jimenez-abogado-experto-herencias-seguridad-social-reparte-pension-viudedad-viuda-exmujer.html",
+     "vremya": "2026-12-25T08:31Z"
+    }
+   ]
+  },
   {
    "tema": "La izquierda despide el año de su naufragio: la desaparición de Podemos del Congreso y el golpe de los soberanistas a Frente Amplio",
    "izdaniy": 1,
