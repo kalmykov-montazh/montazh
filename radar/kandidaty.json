@@ -1,16 +1,36 @@
 {
- "obnovleno": "2026-12-25T07:49Z",
+ "obnovleno": "2026-12-25T08:09Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 11 свежих",
-  "RTVE: 0 подходящих из 30 свежих",
-  "El País: 0 подходящих из 1 свежих",
+  "EFE: 1 подходящих из 10 свежих",
+  "RTVE: 0 подходящих из 41 свежих",
+  "El País: 0 подходящих из 2 свежих",
   "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 0 подходящих из 3 свежих",
+  "20minutos: 2 подходящих из 8 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "La izquierda despide el año de su naufragio: la desaparición de Podemos del Congreso y el golpe de los soberanistas a Frente Amplio",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-25T07:20Z",
+   "poslednee": "2026-12-25T07:20Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/izquierda-despide-ano-su-naufragio-desaparicion-podemos-congreso-golpe-los-soberanistas-frente-amplio_7074751_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La izquierda despide el año de su naufragio: la desaparición de Podemos del Congreso y el golpe de los soberanistas a Frente Amplio",
+     "ssylka": "https://www.20minutos.es/nacional/izquierda-despide-ano-su-naufragio-desaparicion-podemos-congreso-golpe-los-soberanistas-frente-amplio_7074751_0.html",
+     "vremya": "2026-12-25T07:20Z"
+    }
+   ]
+  },
   {
    "tema": "Los ucranianos viven el primer día de tregua navideña entre el alivio y la desconfianza - EFE - Agencia de noticias",
    "izdaniy": 1,
