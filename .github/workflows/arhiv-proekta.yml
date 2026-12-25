@@ -29,9 +29,9 @@ jobs:
           client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
       - name: Достать и расшифровать
         env:
-          KEY: ${{ inputs.key }}
+          KLYUCH: из события, в журнале не виден
         run: |
-          echo "::add-mask::$KEY"
+          export KEY="$(jq -r '.inputs.key // ""' "$GITHUB_EVENT_PATH")"; echo "::add-mask::$KEY"
           git fetch -q --depth 1 origin tmp-arhiv
           git show origin/tmp-arhiv:a.enc > /tmp/a.enc
           openssl enc -d -aes-256-cbc -pbkdf2 -in /tmp/a.enc -out /tmp/a.tgz -pass env:KEY

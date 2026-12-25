@@ -69,9 +69,9 @@ jobs:
           ls out/listy | wc -l; ls out/kadry | wc -l
       - name: Зашифровать
         env:
-          KEY: ${{ inputs.key }}
+          KLYUCH: из события, в журнале не виден
         run: |
-          echo "::add-mask::$KEY"
+          export KEY="$(jq -r '.inputs.key // ""' "$GITHUB_EVENT_PATH")"; echo "::add-mask::$KEY"
           tar czf p.tgz -C out .
           ls -la p.tgz
           openssl enc -aes-256-cbc -pbkdf2 -salt -in p.tgz -out /tmp/p.enc -pass env:KEY

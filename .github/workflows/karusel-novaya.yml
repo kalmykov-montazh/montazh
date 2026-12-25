@@ -30,11 +30,11 @@ jobs:
           client_id: ${{ secrets.RCLONE_CLIENT_ID }}
           client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
       - env:
-          KEY: ${{ inputs.key }}
+          KLYUCH: из события, в журнале не виден
           F: ${{ inputs.file }}
           DST: montazh:Брокер/Посты/Карусели
         run: |
-          echo "::add-mask::$KEY"
+          export KEY="$(jq -r '.inputs.key // ""' "$GITHUB_EVENT_PATH")"; echo "::add-mask::$KEY"
           which ffmpeg > /dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null; }
           pip install -q pillow numpy
           python3 scripts/karusel/novye_pachka.py "$F" 2>&1 | tee log.txt | tail -20 || true

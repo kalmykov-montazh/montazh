@@ -31,10 +31,10 @@ jobs:
           run-id: ${{ inputs.run }}
           github-token: ${{ github.token }}
       - env:
-          KEY: ${{ inputs.key }}
+          KLYUCH: из события, в журнале не виден
           BR: ${{ inputs.branch }}
         run: |
-          echo "::add-mask::$KEY"
+          export KEY="$(jq -r '.inputs.key // ""' "$GITHUB_EVENT_PATH")"; echo "::add-mask::$KEY"
           ls a | wc -l
           tar czf p.tgz a && openssl enc -aes-256-cbc -pbkdf2 -salt -in p.tgz -out p.enc -pass env:KEY
           mkdir g && cd g && cp ../p.enc . && git init -q && git checkout -q -b "$BR"

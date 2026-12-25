@@ -99,6 +99,11 @@ for _w in _gl.glob('.github/workflows/*.yml'):
     _t = open(_w, encoding='utf-8').read()   # 24.12.2026: ещё 5 роботов по расписанию отправляли своим циклом, при неудаче запуск был «успешный»
     if 'schedule:' in _t and re.search(r'git pull[^\n]*rebase[^\n]*&&\s*git push', _t) and not _w.endswith('radar-rss.yml'):
         bad.append(f'{_w}: свой цикл отправки, нужен tools/otpravit.sh')
+# 25.12.2026: ключ шифрования картинок был виден в открытом журнале запуска (env печатается до маски), берём его из файла события
+for _w in _gl.glob('.github/workflows/*.yml'):
+    for _s in open(_w, encoding='utf-8').read().split('\n      - '):
+        if 'KEY: ${{ inputs.key }}' in _s and 'pass env:KEY' in _s:
+            bad.append(f'{_w}: ключ виден в журнале, брать из $GITHUB_EVENT_PATH, как в ves-bash.yml')
 # 24.12.2026: карта сайта: всё, что открыто для поиска, в ней есть (сборка EN/ES стирала страницы, партнёров не было совсем)
 sys.path.insert(0, 'tools')
 import sitemap_razdely as _sr, shutil as _sh2

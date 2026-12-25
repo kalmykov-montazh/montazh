@@ -53,9 +53,9 @@ jobs:
           echo "::notice::Кадров: $(ls out | wc -l)"
       - name: Зашифровать и положить в ветку tmp-pics
         env:
-          KEY: ${{ inputs.key }}
+          KLYUCH: из события, в журнале не виден
         run: |
-          echo "::add-mask::$KEY"
+          export KEY="$(jq -r '.inputs.key // ""' "$GITHUB_EVENT_PATH")"; echo "::add-mask::$KEY"
           tar czf p.tgz -C out .
           openssl enc -aes-256-cbc -pbkdf2 -salt -in p.tgz -out /tmp/p.enc -pass env:KEY
           git config user.name montazh; git config user.email montazh@users.noreply.github.com

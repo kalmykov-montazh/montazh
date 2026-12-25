@@ -46,9 +46,9 @@ jobs:
       - name: Картинки
         if: ${{ inputs.key != '' }}
         env:
-          KEY: ${{ inputs.key }}
+          KLYUCH: из события, в журнале не виден
         run: |
-          echo "::add-mask::$KEY"
+          export KEY="$(jq -r '.inputs.key // ""' "$GITHUB_EVENT_PATH")"; echo "::add-mask::$KEY"
           [ -n "$(ls pics)" ] || exit 0
           tar czf p.tgz pics
           openssl enc -aes-256-cbc -pbkdf2 -salt -in p.tgz -out /tmp/p.enc -pass env:KEY

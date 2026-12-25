@@ -18,10 +18,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - env:
-          KEY: ${{ inputs.key }}
+          KLYUCH: из события, в журнале не виден
           ONLY: ${{ inputs.only }}
         run: |
-          echo "::add-mask::$KEY"
+          export KEY="$(jq -r '.inputs.key // ""' "$GITHUB_EVENT_PATH")"; echo "::add-mask::$KEY"
           pip install -q pillow
           [ -n "$ONLY" ] || ONLY=$(python3 -c 'import sys;sys.path.insert(0,"hf/oblozhki");from b_zaprosy import Q;print("|".join(Q))'); export ONLY; timeout 2400 python3 scripts/kartinki_kandidaty.py out || true
           tar czf p.tgz out && openssl enc -aes-256-cbc -pbkdf2 -salt -in p.tgz -out p.enc -pass env:KEY
