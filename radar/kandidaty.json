@@ -1,255 +1,33 @@
 {
- "obnovleno": "2026-12-24T21:43Z",
+ "obnovleno": "2026-12-25T07:09Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 15 свежих",
-  "RTVE: 0 подходящих из 100 свежих",
-  "El País: 0 подходящих из 7 свежих",
-  "El Mundo: 2 подходящих из 10 свежих",
-  "20minutos: 2 подходящих из 11 свежих",
-  "Europa Press: 0 подходящих из 1 свежих",
-  "Expansión: 1 подходящих из 1 свежих"
+  "EFE: 0 подходящих из 8 свежих",
+  "RTVE: 0 подходящих из 29 свежих",
+  "El País: 1 подходящих из 4 свежих",
+  "El Mundo: 0 подходящих из 4 свежих",
+  "20minutos: 0 подходящих из 3 свежих",
+  "Europa Press: 0 подходящих из 0 свежих",
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Felipe VI alerta de la pérdida de poder adquisitivo y la crisis de vivienda - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "Expansión"
-   ],
-   "pervoe": "2026-12-24T20:11Z",
-   "poslednee": "2026-12-24T20:38Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2026/12/24/rey-alerta-perdida-adquisitivo-crisis-vivienda.html",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY3ZQSUk2d0pUQUgtZFZncXg3VlVaamVUNE9PQlNtZ3dWQVlmdFdCTkZaSXEyeFdibnM3dFU4d1lNYy02aUs4UW9JU1FLLXRfSkJnajJjaklqTzRvbTl0dVVUOVJvX3VUNU5uazdlcGpaQS1VMEllQVI5LVBLVlk1UVBXZ0M1WEZLSTVsTzVpSGZmdDVwbHNHNw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "El Rey alerta de la pérdida de poder adquisitivo y la crisis de vivienda",
-     "ssylka": "https://www.expansion.com/economia/2026/12/24/rey-alerta-perdida-adquisitivo-crisis-vivienda.html",
-     "vremya": "2026-12-24T20:11Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Felipe VI alerta de la pérdida de poder adquisitivo y la crisis de vivienda - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY3ZQSUk2d0pUQUgtZFZncXg3VlVaamVUNE9PQlNtZ3dWQVlmdFdCTkZaSXEyeFdibnM3dFU4d1lNYy02aUs4UW9JU1FLLXRfSkJnajJjaklqTzRvbTl0dVVUOVJvX3VUNU5uazdlcGpaQS1VMEllQVI5LVBLVlk1UVBXZ0M1WEZLSTVsTzVpSGZmdDVwbHNHNw?oc=5",
-     "vremya": "2026-12-24T20:38Z"
-    }
-   ]
-  },
-  {
-   "tema": "El recuerdo de Adamuz y Urda, la crisis de la vivienda y una llamada a la concordia: lee íntegro el discurso de Navidad de Felipe VI",
+   "tema": "El deshumidificador de bajo consumo que ayuda a controlar la humedad en casa: compacto y silencioso",
    "izdaniy": 1,
    "izdaniya": [
-    "20minutos"
+    "El País"
    ],
-   "pervoe": "2026-12-24T20:10Z",
-   "poslednee": "2026-12-24T20:10Z",
+   "pervoe": "2026-12-25T05:45Z",
+   "poslednee": "2026-12-25T05:45Z",
    "ssylki": [
-    "https://www.20minutos.es/nacional/recuerdo-adamuz-urda-crisis-vivienda-una-llamada-concordia-lee-integro-discurso-navidad-felipe-vi_7077596_0.html",
-    "https://www.20minutos.es/nacional/recuerdo-adamuz-urda-crisis-vivienda-una-llamada-concordia-lee-integro-discurso-navidad-felipe-vi_7077596_0.html"
+    "https://elpais.com/escaparate/estilo-de-vida/deshumidificador-bajo-consumo.html"
    ],
    "zametki": [
     {
-     "izd": "20minutos",
-     "zagolovok": "El recuerdo de Adamuz y Urda, la crisis de la vivienda y la llamada a la concordia: lee íntegro el texto",
-     "ssylka": "https://www.20minutos.es/nacional/recuerdo-adamuz-urda-crisis-vivienda-una-llamada-concordia-lee-integro-discurso-navidad-felipe-vi_7077596_0.html",
-     "vremya": "2026-12-24T20:10Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El recuerdo de Adamuz y Urda, la crisis de la vivienda y una llamada a la concordia: lee íntegro el discurso de Navidad de Felipe VI",
-     "ssylka": "https://www.20minutos.es/nacional/recuerdo-adamuz-urda-crisis-vivienda-una-llamada-concordia-lee-integro-discurso-navidad-felipe-vi_7077596_0.html",
-     "vremya": "2026-12-24T20:10Z"
-    }
-   ]
-  },
-  {
-   "tema": "Dentro de la mayor cárcel de Japón, que se está convirtiendo en una residencia de ancianos",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-24T19:49Z",
-   "poslednee": "2026-12-24T19:49Z",
-   "ssylki": [
-    "https://www.elmundo.es/internacional/2026/12/24/6af2f183fdddff4c0a8b459c.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Dentro de la mayor cárcel de Japón, que se está convirtiendo en una residencia de ancianos",
-     "ssylka": "https://www.elmundo.es/internacional/2026/12/24/6af2f183fdddff4c0a8b459c.html",
-     "vremya": "2026-12-24T19:49Z"
-    }
-   ]
-  },
-  {
-   "tema": "Todo lo que subirá en 2027: alimentos, logística, hipotecas, SMI, telefonía...",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-24T19:49Z",
-   "poslednee": "2026-12-24T19:49Z",
-   "ssylki": [
-    "https://www.elmundo.es/economia/ahorro-y-consumo/2026/12/24/6a706817fdddff7f5a8b45a5.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Todo lo que subirá en 2027: alimentos, logística, hipotecas, SMI, telefonía...",
-     "ssylka": "https://www.elmundo.es/economia/ahorro-y-consumo/2026/12/24/6a706817fdddff7f5a8b45a5.html",
-     "vremya": "2026-12-24T19:49Z"
-    }
-   ]
-  },
-  {
-   "tema": "La doble okupación a M., ex funcionario de Hacienda de 75 años, en el centro de Madrid: \"Toda la vida trabajando para el Estado y ahora me lo paga así\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-24T19:41Z",
-   "poslednee": "2026-12-24T19:41Z",
-   "ssylki": [
-    "https://www.elmundo.es/madrid/2026/12/24/6b2cf7cefc6c83a37b8b4576.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La doble okupación a M., ex funcionario de Hacienda de 75 años, en el centro de Madrid: \"Toda la vida trabajando para el Estado y ahora me lo paga así\"",
-     "ssylka": "https://www.elmundo.es/madrid/2026/12/24/6b2cf7cefc6c83a37b8b4576.html",
-     "vremya": "2026-12-24T19:41Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno de Chile anuncia demanda contra Anglo American por contaminación del río Mapocho - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-24T19:31Z",
-   "poslednee": "2026-12-24T19:31Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdFoxTVF3LXhMUmhaYXBvaFZLY3FYS0tTRk1aalNZc3RsYUd3TzVwbkwwb0tYZmhfdi1oR0diQm1BUDRzb19BYzZZRk8wZjJ0c2NfN0VDcnJQZmRQZ0czdnhWa3pocGFVM0Y5T0EzWnR0bDY3WkY1Q1hCY3hpWkd0ZVN0TFFwbE11cTR4MFFTNnpVUDhQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno de Chile anuncia demanda contra Anglo American por contaminación del río Mapocho - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdFoxTVF3LXhMUmhaYXBvaFZLY3FYS0tTRk1aalNZc3RsYUd3TzVwbkwwb0tYZmhfdi1oR0diQm1BUDRzb19BYzZZRk8wZjJ0c2NfN0VDcnJQZmRQZ0czdnhWa3pocGFVM0Y5T0EzWnR0bDY3WkY1Q1hCY3hpWkd0ZVN0TFFwbE11cTR4MFFTNnpVUDhQ?oc=5",
-     "vremya": "2026-12-24T19:31Z"
-    }
-   ]
-  },
-  {
-   "tema": "Comprobar Bonoloto: resultados de hoy, jueves 24 de diciembre de 2026",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-24T19:00Z",
-   "poslednee": "2026-12-24T19:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-jueves-24-diciembre-2026_7077655_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Comprobar Bonoloto: resultados de hoy, jueves 24 de diciembre de 2026",
-     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-jueves-24-diciembre-2026_7077655_0.html",
-     "vremya": "2026-12-24T19:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Sorteo de la Lotería Bonoloto del 24/12/2026 - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-24T18:35Z",
-   "poslednee": "2026-12-24T18:35Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPamJvbTRYbTNMSlVDUlppMzQ3YlpQSnl2bUVzekhCd3BRR2dKWVlGcnlEb1g0N014MmgwUUx5NmpnQkFRd2JRcGV5ZG50cjFKR1ZqbjRGSlRhcFdCM0RIYThKNWZONi1hVVN6SkJoWWVMa3FkNHJUMmNrdno3NnQ4dWtHMnZSWm5Rd0RVREZRNA?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Sorteo de la Lotería Bonoloto del 24/12/2026 - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPamJvbTRYbTNMSlVDUlppMzQ3YlpQSnl2bUVzekhCd3BRR2dKWVlGcnlEb1g0N014MmgwUUx5NmpnQkFRd2JRcGV5ZG50cjFKR1ZqbjRGSlRhcFdCM0RIYThKNWZONi1hVVN6SkJoWWVMa3FkNHJUMmNrdno3NnQ4dWtHMnZSWm5Rd0RVREZRNA?oc=5",
-     "vremya": "2026-12-24T18:35Z"
-    }
-   ]
-  },
-  {
-   "tema": "La lluvia y la nieve regresan el domingo tras una Navidad casi primaveral",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-24T16:32Z",
-   "poslednee": "2026-12-24T16:32Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/lluvia-nieve-regresan-domingo-tras-una-navidad-casi-primaveral-una-dana-podria-dejar-fuertes-precipitaciones_7077643_0.html",
-    "https://www.20minutos.es/nacional/lluvia-nieve-regresan-domingo-tras-una-navidad-casi-primaveral-una-dana-podria-dejar-fuertes-precipitaciones_7077643_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La lluvia y la nieve regresan el domingo tras una Navidad casi primaveral: una DANA podría dejar fuertes precipitaciones",
-     "ssylka": "https://www.20minutos.es/nacional/lluvia-nieve-regresan-domingo-tras-una-navidad-casi-primaveral-una-dana-podria-dejar-fuertes-precipitaciones_7077643_0.html",
-     "vremya": "2026-12-24T16:32Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La lluvia y la nieve regresan el domingo tras una Navidad casi primaveral",
-     "ssylka": "https://www.20minutos.es/nacional/lluvia-nieve-regresan-domingo-tras-una-navidad-casi-primaveral-una-dana-podria-dejar-fuertes-precipitaciones_7077643_0.html",
-     "vremya": "2026-12-24T16:32Z"
-    }
-   ]
-  },
-  {
-   "tema": "Endesa alerta del robo de datos personales de sus clientes tras un ciberataque a un proveedor tecnológico - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-24T16:08Z",
-   "poslednee": "2026-12-24T16:08Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMm5YeGZUSmhNY3RUMEN3QWR3SUJKaW9wWmtCU1BTVXE5TEpQXzBESTQtMFE5YTNoY2hraWRxWVlrVHBMR3o0UmJwT2drNUNfeW1rRm81QVlPWVJsZVVxaTNRS2oxMHRDeUVtdkp5UHJMcV9fMmp3SFo5elVTUTNIemNzeTdPQ19WOGZrZEotcDBkWVJpUEVRRUh6N0lNbi0ydE1vVw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Endesa alerta del robo de datos personales de sus clientes tras un ciberataque a un proveedor tecnológico - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMm5YeGZUSmhNY3RUMEN3QWR3SUJKaW9wWmtCU1BTVXE5TEpQXzBESTQtMFE5YTNoY2hraWRxWVlrVHBMR3o0UmJwT2drNUNfeW1rRm81QVlPWVJsZVVxaTNRS2oxMHRDeUVtdkp5UHJMcV9fMmp3SFo5elVTUTNIemNzeTdPQ19WOGZrZEotcDBkWVJpUEVRRUh6N0lNbi0ydE1vVw?oc=5",
-     "vremya": "2026-12-24T16:08Z"
-    }
-   ]
-  },
-  {
-   "tema": "Netanyahu insta a los manifestantes a volver a las calles contra el nuevo Gobierno de Israel, pero pide que se evite la violencia",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-24T16:04Z",
-   "poslednee": "2026-12-24T16:04Z",
-   "ssylki": [
-    "https://www.20minutos.es/internacional/netanyahu-llama-los-manifestantes-volver-las-calles-contra-nuevo-gobierno-israel-pero-pide-evitar-violencia_7077633_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Netanyahu insta a los manifestantes a volver a las calles contra el nuevo Gobierno de Israel, pero pide que se evite la violencia",
-     "ssylka": "https://www.20minutos.es/internacional/netanyahu-llama-los-manifestantes-volver-las-calles-contra-nuevo-gobierno-israel-pero-pide-evitar-violencia_7077633_0.html",
-     "vremya": "2026-12-24T16:04Z"
+     "izd": "El País",
+     "zagolovok": "El deshumidificador de bajo consumo que ayuda a controlar la humedad en casa: compacto y silencioso",
+     "ssylka": "https://elpais.com/escaparate/estilo-de-vida/deshumidificador-bajo-consumo.html",
+     "vremya": "2026-12-25T05:45Z"
     }
    ]
   }
