@@ -5,6 +5,7 @@ const OG_FEST = 'off'; // святкове оформлення: 'auto' — за
 const OG_TG = 'https://t.me/+osaN6D0LEPBlNzA6';
 const OG_TEL1 = '+380503130002';
 const OG_TEL2 = '+380684580002';
+const OG_ROUTE = 'https://www.google.com/maps/dir/?api=1&amp;destination=49.9762605,36.25439733';
 const OG_NAMES = ['USD' => 'Долар', 'EUR' => 'Євро', 'PLN' => 'Злотий', 'EURUSD' => 'Крос-курс'];
 
 function og_t($ua, $ru) { return og_ru() ? $ru : $ua; }
@@ -52,7 +53,7 @@ function og_head() { ?>
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#215A43">
+<meta name="theme-color" content="#DFC48C">
 <link rel="preload" href="/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="<?= og_v('site.css') ?>">
 <?php }
@@ -69,13 +70,13 @@ function og_header() { $f = og_fest(); ?>
 
 function og_info($h1) { $t = $h1 ? 'h1' : 'p'; ?>
 <div class="info"><div class="w">
-<<?= $t ?> class="ad"><span class="a1">Обмін валют Харків</span> <a href="/#kontakty"><?= og_ico('map-pin') ?><span class="af">Аерокосмічний просп. (Гагаріна), 41/2</span><span class="as" data-noi18n="1"><?= og_t('Гагаріна, 41/2', 'Гагарина, 41/2') ?></span><span class="al" data-noi18n="1"><?= og_t('біля скляного переходу', 'возле стеклянного перехода') ?></span></a></<?= $t ?>>
+<<?= $t ?> class="ad"><span class="a1">Обмін валют Харків</span> <a href="<?= OG_ROUTE ?>" target="_blank" rel="noopener"><?= og_ico('map-pin') ?><span class="af">Аерокосмічний просп. (Гагаріна), 41/2</span><span class="as" data-noi18n="1"><?= og_t('Гагаріна, 41/2', 'Гагарина, 41/2') ?></span><span class="lm" data-noi18n="1"><?= og_t('біля скляного переходу', 'возле стеклянного перехода') ?></span></a></<?= $t ?>>
 <p class="st"><span class="hr"><span>Щодня</span> 09:00–18:45</span><span id="hours-status" class="stb" data-noi18n="1"></span></p>
 </div></div>
 <?php }
 
 // Табло курсу. $calc — рядок калькулятора
-function og_board($title = 'Курси валют') { $r = current_rates(); $p = og_prev(); ?>
+function og_board($title = 'Курси валют', $wk = 'USD') { $r = current_rates(); $p = og_prev(); ?>
 <section class="board" id="kurs">
 <div class="bh"><h2><?= $title ?></h2><span class="opt" data-noi18n="1"><?= og_t('курс від $500', 'курс от $500') ?></span><button type="button" class="shr" id="share-btn" aria-label="Поділитися курсом"><?= og_ico('share-2') ?></button></div>
 <p class="upd"><?= og_ico('refresh-cw') ?><span id="last-updated"><?= !empty($r['updated']) ? 'Оновлено: ' . e($r['updated']) : '' ?></span></p>
@@ -87,9 +88,23 @@ function og_board($title = 'Курси валют') { $r = current_rates(); $p =
 <?php endforeach; ?><td class="sk" data-noi18n="1"><?= og_spark($k) ?: ($k === 'EURUSD' ? '<small>' . og_t('Обмін євро на долар і долара на євро', 'Обмен евро на доллар и доллара на евро') . '</small>' : '') ?></td></tr>
 <?php endforeach; ?>
 </tbody></table>
-<p class="cond" data-noi18n="1"><?= og_t('Міняєте менше $500? Різниця лише 0,10 грн: купівля дешевше, продаж дорожче', 'Меняете меньше $500? Разница всего 0,10 грн: покупка дешевле, продажа дороже') ?></p>
+<?= og_week($wk, $r) ?><p class="cond" data-noi18n="1"><?= og_t('Міняєте менше $500? Різниця лише 0,10 грн: купівля дешевше, продаж дорожче', 'Меняете меньше $500? Разница всего 0,10 грн: покупка дешевле, продажа дороже') ?></p>
 </section>
 <?php }
+
+// Рядок «за тиждень»: продаж зараз проти останнього курсу сім днів тому і раніше. Далі рахує site.js
+function og_week($k, $r) {
+    $h = json_decode((string)@file_get_contents(__DIR__ . '/_data/rates_hist.json'), true); $to = date('Y-m-d', time() - 7 * 86400); $lo = date('Y-m-d', time() - 12 * 86400); $b = null;
+    foreach (is_array($h) ? $h : [] as $x) if (!empty($x['t']) && isset($x[$k][1]) && ($d = substr($x['t'], 0, 10)) <= $to && $d >= $lo) $b = (float)$x[$k][1];
+    $v = $r[$k]['sell'] ?? null; if ($b === null || $v === null) return '';
+    return '<p class="wk" data-noi18n="1" data-k="' . $k . '" data-w="' . $b . '">' . og_week_text($k, round($v - $b, 2)) . '</p>';
+}
+function og_week_text($k, $d) {
+    $n = ['USD' => ['долар', 'доллар'], 'EUR' => ['євро', 'евро'], 'PLN' => ['злотий', 'злотый']][$k]; $o = $k === 'EUR'; $s = number_format(abs($d), 2, ',', '');
+    if (!$d) return og_t('За тиждень ' . $n[0] . ($o ? ' не змінилося' : ' не змінився') . ' в ціні', 'За неделю ' . $n[1] . ($o ? ' не изменилось' : ' не изменился') . ' в цене');
+    $w = $d > 0 ? ($o ? ['подорожчало', 'подорожало'] : ['подорожчав', 'подорожал']) : ($o ? ['подешевшало', 'подешевело'] : ['подешевшав', 'подешевел']);
+    return '<b class="' . ($d > 0 ? 'up">▲' : 'dn">▼') . '</b> ' . og_t('За тиждень ' . $n[0] . ' ' . $w[0] . ' на ', 'За неделю ' . $n[1] . ' ' . $w[1] . ' на ') . '<b>' . $s . ' грн</b>';
+}
 
 // Калькулятор: на телефоні — рядок під табло, на компʼютері — окрема картка
 function og_calc() { ?>
@@ -123,7 +138,7 @@ function og_call() { ?>
 function og_vis() { ?>
 <aside class="vis"><img src="/foto/fasad.jpg" alt="" width="960" height="540">
 <div class="vb"><p class="vh"><?= og_ico('map-pin') ?><b>Аерокосмічний просп. (Гагаріна), 41/2</b></p><p>Район скляного переходу, поруч Нова пошта</p><p class="vh"><?= og_ico('clock') ?><b>Щодня 09:00–18:45</b></p><p>Без вихідних, зачинено лише 1 січня</p>
-<a class="btn line" href="https://www.google.com/maps/dir/?api=1&amp;destination=49.9762605,36.25439733" target="_blank" rel="noopener"><?= og_ico('navigation') ?><span>Прокласти маршрут</span></a></div></aside>
+<a class="btn line" href="<?= OG_ROUTE ?>" target="_blank" rel="noopener"><?= og_ico('navigation') ?><span>Прокласти маршрут</span></a></div></aside>
 <?php }
 
 // Смуга фактів під табло
@@ -152,7 +167,7 @@ function og_footer($ad = '') { ?>
 <p class="fl2"><span>© <?= date('Y') ?></span> <span>Обмін Валют на Гагаріна</span>. <span>Всі курси носять інформаційний характер</span>. <span>Працюємо лише з готівковою валютою. Операції з криптовалютою не здійснюємо</span></p>
 <?php if ($ad): ?><p class="adn"><?= e($ad) ?></p><?php endif; ?>
 </div></footer>
-<div class="bar"><a class="btn gold" href="tel:<?= OG_TEL1 ?>"><?= og_ico('phone') ?><span>Зателефонувати</span></a><a class="btn tgb" href="<?= OG_TG ?>" target="_blank" rel="noopener"><?= og_ico('tg') ?>Telegram</a></div>
+<div class="bar"><a class="btn gold" href="tel:<?= OG_TEL1 ?>"><?= og_ico('phone') ?><span data-noi18n="1"><?= og_t('Дзвонити', 'Позвонить') ?></span></a><a class="btn tgb" href="<?= OG_ROUTE ?>" target="_blank" rel="noopener"><?= og_ico('navigation') ?><span data-noi18n="1"><?= og_t('Як пройти', 'Как пройти') ?></span></a><a class="btn tgb" href="<?= OG_TG ?>" target="_blank" rel="noopener"><?= og_ico('tg') ?>Telegram</a></div>
 <script src="/track.js?v=3" defer></script>
 <script src="/i18n.js?v=4" defer></script>
 <script src="<?= og_v('site.js') ?>" defer></script>
