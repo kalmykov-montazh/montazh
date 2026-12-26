@@ -239,6 +239,13 @@ sys.path.insert(0, 'tools')
 import polezno_build as _pb
 for _z in ('Частые вопросы', 'Часті питання', 'Часті запитання', 'FAQ', 'Preguntas frecuentes'):
     if not _pb.faq_ld(f'## {_z}\n### Раз?\nДа\n### Два?\nНет'): bad.append(f'сборка статей не ставит FAQPage под «## {_z}»')
+# 26.12.2026: робот статей обменки берёт тему из robot/korysne_plan.md, отметка [x] должна двигать план дальше
+_kr = (ROOT / 'tools/korysne_robot.py').read_text('utf-8')
+_kp = (ROOT / 'robot/korysne_plan.md').read_text('utf-8')
+if r'^- \[ \] (.+)$' not in _kr or 'otmetit_plan(tema, slug)' not in _kr: bad.append('робот «Корисне» не читает или не отмечает план статей')
+if 'robot/korysne_plan.md' not in (ROOT / '.github/workflows/korysne-robot.yml').read_text('utf-8'): bad.append('план статей «Корисне» не сохраняется в хранилище, темы пойдут по кругу')
+for _l in re.findall(r'^- \[[ x]\] .+$', _kp, re.M):
+    if _l[6:].split('|')[0].strip() not in ('услуга', 'валюта', 'город') or _l.count('|') < 2: bad.append('план «Корисне», строка не по образцу: ' + _l[:60])
 print('файлов проверено:', len(files))
 print('НАЙДЕНО %d:\n%s' % (len(bad), '\n'.join(bad)) if bad else 'РОБОТЫ В ПОРЯДКЕ')
 sys.exit(1 if bad else 0)

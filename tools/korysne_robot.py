@@ -26,6 +26,7 @@ spec.loader.exec_module(nr)
 
 SRC = ROOT / "obmen-korysne" / "_src"
 ZHURNAL = ROOT / "robot" / "korysne_zhurnal.md"
+PLAN = ROOT / "robot" / "korysne_plan.md"
 OCHERED = ROOT / "robot" / "indeksaciya_ochered.md"
 DRY = "--dry" in sys.argv
 nr.METKA = "korysne" + ("-dry" if DRY else "")  # учёт расхода API
@@ -57,9 +58,10 @@ SSYLKI = """Партнёрские ссылки (только эти, адрес
 ROSSIYSKIE = r"aviasales|авіасейлс|авиасейлс|kiwitaxi|gettransfer|wegotrip|drimsim|compensair|economybookings|getrentacar|tripster|sputnik8|airhelp"
 
 OBMENKA = """Порядки обменника — ТОЛЬКО эти факты, ничего не выдумывать: щодня 9:00–18:45 без вихідних, USD/EUR/PLN,
-від $500 опт, курс тримаємо 1 годину після дзвінка, зношені купюри беремо з мінімальною комісією (комісія індивідуально),
+від $500 курс вигідніший (слова «опт», «оптовий» не писать), курс тримаємо 1 годину після дзвінка або повідомлення, зношені купюри беремо з мінімальною комісією (комісія індивідуально),
 перевірка на справжність, безкоштовне паркування, вхід без сходинок, лише готівка.
-Адреса: Аерокосмічний пр. (Гагаріна), 41/2, Харків. Телефони: 050 313-00-02, 068 458-00-02.
+Адреса: Аерокосмічний пр. (Гагаріна), 41/2, Харків. Телефони: 050 313-00-02, 068 458-00-02. На 050 313-00-02 можно написать в Telegram или WhatsApp.
+Курс и сумму клиент обсуждает по телефону или в переписке, на сайте ничего не бронируют.
 Курс цифрами не писать: «актуальний курс — на головній сторінці сайту, подзвоніть — зафіксуємо курс на 1 годину».
 Не писать: «у нас свій детектор», какие серии берём, комиссии цифрами, касиров, QR, таблички."""
 
@@ -144,6 +146,29 @@ VALYUTNYE = [
 RE_POEZDKA = re.compile(r"poyizdka|tyzhden|yidete|podorozh|-z-kharkova")
 
 
+def tema_plana():
+    """26.12.2026: первая открытая строка плана продающих статей. Пусто или файла нет, тему выбирает старое правило."""
+    if not PLAN.exists():
+        return None
+    m = re.search(r"^- \[ \] (.+)$", PLAN.read_text(encoding="utf-8"), re.M)
+    return m.group(1).strip() if m else None
+
+
+def otmetit_plan(tema, slug):
+    if DRY or not tema:
+        return
+    t = PLAN.read_text(encoding="utf-8")
+    PLAN.write_text(t.replace(f"- [ ] {tema}", f"- [x] {tema} | {NOW:%d.%m} {slug}", 1), encoding="utf-8")
+
+
+def zadanie_plana(tema):
+    chast = [x.strip() for x in tema.split("|")] + ["", ""]
+    return (f"ТЕМА СЕГОДНЯ ИЗ ПЛАНА, писать именно её: {chast[1]}.\nПо тексту к месту предложить: {chast[2]}. "
+            + ("Партнёрских ссылок 1–2 к месту, главное валюта и Харьков. В SLUG не ставь poyizdka и tyzhden.\n\n" if chast[0] == "валюта" else
+               "Каждая услуга там, где читателю она нужна по ходу поездки, одной фразой с пользой, без рекламного тона. "
+               "Обязательно 2 места про валюту для этой поездки со ссылкой на нужный курс и 2–3 ссылки на другие статьи из списка выше.\n\n"))
+
+
 def nuzhna_valyutnaya():
     daty = []
     for f in SRC.glob("*.md"):
@@ -205,6 +230,8 @@ def proverka(otvet):
         oshibki.append(f"сервисы с российскими корнями, убрать: {', '.join(rf)}")
     if re.search(r"nash\.php[^)\s]*[?&]l=ru", ua) or re.search(r"nash\.php(?![^)\s]*[?&]l=ru)", ru):
         oshibki.append("ссылки nash.php: в русской части нужен &l=ru, в украинской его быть не должно")
+    if re.search(r"(?<![а-яіїєґ])опт(?![а-яіїєґ])|оптов", fajl, re.I):
+        oshibki.append("слово «опт» или «оптовий» убрать, писать «від $500 курс вигідніший»")
     if re.search(r"автобус", fajl, re.I):
         oshibki.append("есть автобусы — убрать (партнёра нет)")
     for nazv, t, zag in (("UA", ua, "## Часті питання"), ("RU", ru, "## Частые вопросы")):
@@ -250,14 +277,16 @@ def v_ochered(adresa):
 def main():
     day = NOW.strftime("%Y-%m-%d")
     est = "\n".join(spisok_statej())
+    tema = tema_plana()
     user = (f"Сегодня {day}. Напиши одну НОВУЮ статью для раздела «Корисне».\n\n"
             f"Уже есть статьи (темы не повторять):\n{est}\n\n"
             + ("ТЕМА СЕГОДНЯ ОБЯЗАТЕЛЬНО ВАЛЮТНАЯ, не поездка в город. Возьми первую из списка, которой ещё нет среди статей:\n- "
                + "\n- ".join(VALYUTNYE) + "\nСмысл привяжи к Харькову, партнёрских ссылок хватит 1–2 к месту. "
-               "В SLUG не ставь слова poyizdka и tyzhden.\n\n" if nuzhna_valyutnaya() else "") +
+               "В SLUG не ставь слова poyizdka и tyzhden.\n\n" if not tema and nuzhna_valyutnaya() else "") +
+            (zadanie_plana(tema) if tema else "") +
             "Если тема выше не задана, выбери её сам: примерно 2 из 3 — про поездку харьковчан за границу (страна или город, сколько стоит, "
             "какую валюту брать, как добраться, что посмотреть), 1 из 3 — чисто валютная (перевірка купюр, зношені купюри, "
-            "опт, злотий, як обміняти великі суми, долар старого зразка). В статье про поездку ОБЯЗАТЕЛЬНО перелёты и отели (наш сайт) "
+            "злотий, як обміняти великі суми, долар старого зразка). В статье про поездку ОБЯЗАТЕЛЬНО перелёты и отели (наш сайт) "
             "+ аренда авто (DiscoverCars) + 1–3 сервиса по теме. Сначала найди свежие цифры поиском.\n\n"
             + FORMAT.format(day=day))
     model = MODEL
@@ -294,6 +323,7 @@ def main():
     nru = len((it.get("faq_ru") or {}).get("mainEntity", [])) if isinstance(it.get("faq_ru"), dict) else len(it.get("faq_ru") or [])
     _, ua, ru = chasti(fajl)
     zapisat_zhurnal(f"НОВАЯ | {title} | {slug} | UA {len(ua)} зн., RU {len(ru)} зн. | FAQ UA {nu}, RU {nru} | проверка скриптом чисто | {model}")
+    otmetit_plan(tema, slug)
     v_ochered([f"https://obmen-gagarina.site/korysne/{slug}", f"https://obmen-gagarina.site/ru/korysne/{slug}"])
     return 0
 
