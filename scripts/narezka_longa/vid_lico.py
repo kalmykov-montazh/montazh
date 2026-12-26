@@ -80,7 +80,33 @@ def main(N,P,TB,TT):
         im=cv2.imread(os.path.join(os.path.dirname(os.path.abspath(__file__)),f'../plashki_cifry/zagolovki/{zf}.webp')); im=cv2.resize(im,(1000,500),interpolation=cv2.INTER_AREA); ZP=np.dstack([im,cifry.ramka(1000,500,34)[0]]); print('заглавная плашка',zf)
     else: print('БЕЗ ЗАГЛАВНОЙ ПЛАШКИ: заказать у Muse, голые буквы не ставить')
     TL=rgba(shadowed(ti,0)); gr=(np.clip(1-np.arange(H)/760,0,1)*.5)[:,None,None].astype(np.float32)
+    EKR=C.get('ekran') or []; EO=None
+    if EKR:   # экран во весь кадр вместо лица, пока он показывает (26.12.2026)
+        import ekran_okno; EO=ekran_okno.Ekran(D,json.load(open(D+'.json')))
+        def ek_s(t): p=P[max([i for i,p in enumerate(P) if p['t0']<=t+1e-6] or [0])]; return EO.sek(min(p['b'],N.otkuda(p,(t-p['t0'])*N.SP)))
+        ES=[q[2] if len(q)>2 else {} for q in EKR]; EKR=[q[:2] for q in EKR]   # третье: sdvig (сек записи), okno=(x,y,ширина), lupa=(с,по,x,y,ш,в) в секундах шортса
+        ek0=ek_s
+        def ek_s(t): k=next((k for k,q in enumerate(EKR) if q[0]-.2<=t<q[1]+.2),None); return ek0(t)+(ES[k].get('sdvig',0) if k is not None else 0)
+        for (a,b),e in zip(EKR,ES):
+            if 'okno' in e: EO.okna.append((ek_s(a),ek_s(b))+tuple(e['okno']))
+            for l in ([e['lupa']] if 'lupa' in e else [])+list(e.get('lupy',[])): EO.lup.append((ek_s(l[0]),ek_s(l[1]))+tuple(l[2:]))
+            for z in e.get('zakr',[]): EO.zakr.append((ek_s(a),ek_s(b))+tuple(z))
+        for a,b in EKR:
+            assert not any(e[0]<b-.05 and e[1]>a+.05 for e in EV),('карточка на экране',a,b,[e[:3] for e in EV if e[0]<b and e[1]>a]); EO.put_myshi(int(ek_s(a)*30)-2,int(ek_s(b)*30)+2); print('экран вместо лица',a,b)
     def frame(t):
+        e=next((q for q in EKR if q[0]<=t<q[1]),None)
+        if not e: return frame0(t)
+        v=EO.kadr(ek_s(t)); al=ez(min((t-e[0])/.16,(e[1]-t)/.16))
+        if al<1: v=cv2.addWeighted(v,al,frame0(t),1-al,0)
+        return subt(v,t)
+    def subt(v,t):
+        for i,(s0,e0,ph) in enumerate(SUB):
+            if s0-.03<=t<e0:
+                cur=max([k for k,w in enumerate(ph) if w['s']-.03<=t] or [0]); k2=(i,cur)
+                if k2 not in SC: SC[k2]=rgba(subs_mix.sub_mix(ph,i,cur,KEY))
+                L=SC[k2]; blit(v,L,(W-L[1].shape[1])//2,int(min(C.get('sub_y',1430),1860-L[1].shape[0]))); break
+        return v
+    def frame0(t):
         f=N.body(min(t,TB-.06),P); f=posl[0] if f is None else f; posl[0]=f; kk=max([i for i,p in enumerate(P) if p['t0']<=t+1e-6] or [0]); cw=shir(t); k=W/cw; Y=H-778*k
         v=cv2.warpAffine(f,np.float32([[k,0,W/2-FX[kk]*k],[0,k,Y]]),(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE); v=cv2.addWeighted(v,1.45,cv2.GaussianBlur(v,(0,0),2.6),-.45,0)
         y0=int(Y)+130; q=cv2.resize(f[:46],(174,6),interpolation=cv2.INTER_AREA).astype(np.float32); x0=(FX[kk]-cw/2)/8; q=q[:,max(0,int(x0)):int(x0+cw/8)+1].mean(0,keepdims=True); q=cv2.GaussianBlur(q,(0,0),3); q=cv2.resize(q,(60,1)); q=q[None] if q.ndim==2 else q
