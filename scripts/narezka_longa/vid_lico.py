@@ -118,15 +118,25 @@ def main(N,P,TB,TT):
                 if k2 not in SC: SC[k2]=rgba(subs_mix.sub_mix(ph,i,cur,KEY))
                 L=SC[k2]; blit(v,L,(W-L[1].shape[1])//2,int(min(C.get('sub_y',1430),1860-L[1].shape[0]))); break
         return v
+    OKF=[None]
+    def okno_kadr(f):   # ЛИЦО В РАМКЕ (съёмка на две камеры, 27.12.2026): фон тёмный и чистый, без размытого лица; рамка золотая, стоит на месте, кадрирования нет
+        x,y,w,h=C['okno']; WW=1010; HH=int(round(WW*h/w)); X0,Y0=(W-WW)//2,C.get('okno_y',640)
+        if OKF[0] is None:
+            yy,xx=np.mgrid[0:H,0:W].astype(np.float32); g=np.clip(1-np.sqrt(((xx-540)/900)**2+((yy-1050)/1150)**2),0,1)**1.3; b=np.stack([10+16*g,12+26*g,14+38*g],-1)+np.random.default_rng(1).normal(0,1.2,(H,W,1)); b=np.clip(b,0,255).astype(np.uint8)
+            m=Image.new('L',(WW*2,HH*2),0); ImageDraw.Draw(m).rounded_rectangle((0,0,WW*2-1,HH*2-1),68,fill=255); m=np.array(m.resize((WW,HH),Image.LANCZOS)); r=np.zeros((H,W),np.uint8); q=Image.new('L',(W*2,H*2),0); ImageDraw.Draw(q).rounded_rectangle(((X0-6)*2,(Y0-6)*2,(X0+WW+6)*2,(Y0+HH+6)*2),80,fill=255); r=np.array(q.resize((W,H),Image.LANCZOS)).astype(np.float32)[:,:,None]/255
+            zo=np.linspace(0,1,W,dtype=np.float32)[None,:,None]; zo=np.array([70,170,225],np.float32)*(.72+.28*np.cos(zo*9.)); b=(b*(1-r)+zo*r).astype(np.uint8); OKF[0]=(b,m[:,:,None].astype(np.float32)/255)
+        b,m=OKF[0]; b=b.copy(); v=cv2.resize(f[y:y+h,x:x+w],(WW,HH),interpolation=cv2.INTER_LANCZOS4); v=N.warm(cv2.addWeighted(v,1.5,cv2.GaussianBlur(v,(0,0),2.4),-.5,0)); q=b[Y0:Y0+HH,X0:X0+WW]; b[Y0:Y0+HH,X0:X0+WW]=(v*m+q*(1-m)).astype(np.uint8); return b
     def frame0(t):
         f=N.body(min(t,TB-.06),P); f=posl[0] if f is None else f; posl[0]=f; kk=max([i for i,p in enumerate(P) if p['t0']<=t+1e-6] or [0]); cw=shir(t); k=W/cw; Y=H-778*k
-        v=cv2.warpAffine(f,np.float32([[k,0,W/2-FX[kk]*k],[0,k,Y]]),(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE); v=cv2.addWeighted(v,1.45,cv2.GaussianBlur(v,(0,0),2.6),-.45,0)
-        # верх кадра: стена продолжается ЧЁТКО, угол стены идёт дальше по своему наклону (Евгений 26.12.2026: угол над головой расплывался)
-        y0=int(Y)+130
-        if st[0] is None or st[0][0]!=kk: s=naklon(f); st[0]=(kk,stroka(f,s),s)
-        _,q,s=st[0]; q=q*.9+stroka(f,s)*.1; st[0]=(kk,q,s)
-        up=cv2.warpAffine(np.repeat(q,3,0),np.float32([[1/k,-s/k,-(W/2-FX[kk]*k)/k+s*Y/k],[0,0,1]]),(W,max(1,y0)),flags=cv2.INTER_LINEAR|cv2.WARP_INVERSE_MAP,borderMode=cv2.BORDER_REPLICATE)
-        up=up*np.linspace(.92,1,max(1,y0),dtype=np.float32)[:,None,None]; a=np.clip((y0-np.arange(y0))/125,0,1)[:,None,None].astype(np.float32); v[:y0]=(v[:y0]*(1-a)+up*a).clip(0,255).astype(np.uint8)
+        if C.get('okno'): v=okno_kadr(f)
+        else:
+            v=cv2.warpAffine(f,np.float32([[k,0,W/2-FX[kk]*k],[0,k,Y]]),(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE); v=cv2.addWeighted(v,1.45,cv2.GaussianBlur(v,(0,0),2.6),-.45,0)
+            # верх кадра: стена продолжается ЧЁТКО, угол стены идёт дальше по своему наклону (Евгений 26.12.2026: угол над головой расплывался)
+            y0=int(Y)+130
+            if st[0] is None or st[0][0]!=kk: s=naklon(f); st[0]=(kk,stroka(f,s),s)
+            _,q,s=st[0]; q=q*.9+stroka(f,s)*.1; st[0]=(kk,q,s)
+            up=cv2.warpAffine(np.repeat(q,3,0),np.float32([[1/k,-s/k,-(W/2-FX[kk]*k)/k+s*Y/k],[0,0,1]]),(W,max(1,y0)),flags=cv2.INTER_LINEAR|cv2.WARP_INVERSE_MAP,borderMode=cv2.BORDER_REPLICATE)
+            up=up*np.linspace(.92,1,max(1,y0),dtype=np.float32)[:,None,None]; a=np.clip((y0-np.arange(y0))/125,0,1)[:,None,None].astype(np.float32); v[:y0]=(v[:y0]*(1-a)+up*a).clip(0,255).astype(np.uint8)
         busy=False
         if t<tt+.25:
             al=ez((tt+.25-t)/.25)
@@ -158,4 +168,4 @@ def main(N,P,TB,TT):
     else: cov=cv2.resize(cov,(W,H),interpolation=cv2.INTER_AREA); cv2.imwrite(f'{D}/oblozhka.jpg',cov,[1,93])
     e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r','30','-i','-','-i',f'{D}/audio.wav','-map','0:v','-map','1:a','-vf','deband=1thr=0.03:2thr=0.03:3thr=0.03:range=24:blur=1,noise=alls=3:allf=t,format=yuv420p','-c:v','libx264','-preset','fast','-crf','18','-maxrate','10000k','-bufsize','20000k','-x264-params','aq-mode=3','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-map_metadata','-1','-movflags','+faststart','-t',f'{TT:.3f}',f'{D}/final.mp4'],stdin=subprocess.PIPE)
     for n in range(int(round(TT*30))): e.stdin.write((cov if cov is not None and n<4 else frame(n/30)).tobytes())
-    e.stdin.close(); e.wait(); print('кадрирование: волн',len(KT)); print('готово',os.path.getsize(f'{D}/final.mp4'))
+    e.stdin.close(); e.wait(); print('кадрирование: волн',len(KT)) if not C.get('okno') else print('кадрирование: НЕТ (лицо в окошке)'); print('готово',os.path.getsize(f'{D}/final.mp4'))
