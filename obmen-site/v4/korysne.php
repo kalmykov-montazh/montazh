@@ -40,7 +40,7 @@ $adNote = '';
 <?php endif; endif; og_head(); ?>
 </head>
 <body class="in">
-<?php og_header(); og_info(false); ?>
+<?php og_info(false); og_header(); ?>
 <main class="w">
 <?php if ($item): ?>
 <div class="low" style="margin-top:0"><div class="crumbs"><a href="/">Головна</a> › <a href="/korysne"><?= t('Корисне', 'Полезное') ?></a></div></div>
@@ -65,7 +65,7 @@ if ($other) { echo '<div class="low"><h2>' . t('Ще корисне', 'Ещё п
 <div class="lst"><?php if (!$all) echo '<p class="empty">' . t('Статті скоро з’являться', 'Статьи скоро появятся') . '</p>';
 foreach ($all as $n) echo '<a class="nc" href="/korysne/' . e($n['slug']) . '"><b>' . e($n['title']) . '</b><span>' . e($n['desc']) . '</span></a>'; ?></div>
 <?php endif; ?>
-<?php if (current_rates()): ?><div class="low"><?php og_board(false, 'Курс у нашому обміннику зараз'); ?><div class="call2"><a class="btn gold" href="tel:<?= OG_TEL1 ?>"><?= og_ico('phone') ?>+380 50 313 00 02</a><a class="btn line" href="tel:<?= OG_TEL2 ?>"><?= og_ico('phone') ?>+380 68 458 00 02</a></div></div><?php endif; ?>
+<?php if (current_rates()): ?><div class="low"><?php og_board('Курс у нашому обміннику зараз'); ?><div class="call2"><a class="btn gold" href="tel:<?= OG_TEL1 ?>"><?= og_ico('phone') ?>+380 50 313 00 02</a><a class="btn line" href="tel:<?= OG_TEL2 ?>"><?= og_ico('phone') ?>+380 68 458 00 02</a></div></div><?php endif; ?>
 </main>
 <?php og_footer($adNote); ?>
 </body>

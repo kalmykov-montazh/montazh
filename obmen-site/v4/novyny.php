@@ -47,7 +47,7 @@ if ($item) {
 <?php endif; og_head(); ?>
 </head>
 <body class="in">
-<?php og_header(); og_info(false); ?>
+<?php og_info(false); og_header(); ?>
 <main class="w">
 <?php if ($item): ?>
 <div class="low" style="margin-top:0"><div class="crumbs"><a href="/">Головна</a> › <a href="/novyny">Новини</a></div></div>
@@ -63,7 +63,7 @@ if ($o) { echo '<div class="low"><h2>Усі новини</h2><div class="lst" st
 <p class="date">Чому змінюється курс долара і євро — коротко і по суті</p>
 <div class="lst"><?php if (!$all) echo '<p class="empty">Новини скоро з’являться</p>'; og_news_cards($all); ?></div>
 <?php endif; ?>
-<?php if (current_rates()): ?><div class="low"><?php og_board(false, 'Курс у нашому обміннику зараз'); ?><div class="call2"><a class="btn gold" href="tel:<?= OG_TEL1 ?>"><?= og_ico('phone') ?>+380 50 313 00 02</a><a class="btn line" href="tel:<?= OG_TEL2 ?>"><?= og_ico('phone') ?>+380 68 458 00 02</a></div></div><?php endif; ?>
+<?php if (current_rates()): ?><div class="low"><?php og_board('Курс у нашому обміннику зараз'); ?><div class="call2"><a class="btn gold" href="tel:<?= OG_TEL1 ?>"><?= og_ico('phone') ?>+380 50 313 00 02</a><a class="btn line" href="tel:<?= OG_TEL2 ?>"><?= og_ico('phone') ?>+380 68 458 00 02</a></div></div><?php endif; ?>
 </main>
 <?php og_footer(); ?>
 </body>

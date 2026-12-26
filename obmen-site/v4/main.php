@@ -46,12 +46,14 @@ $ny = (int)date('n') === 1 && (int)date('j') === 1 ? (int)date('Y') : (int)date(
 <?php og_head(); ?>
 </head>
 <body class="home">
-<?php og_header(); og_info(true); ?>
+<?php og_info(true); og_header(); ?>
 <main class="w">
-<div class="top"><?php og_board(); og_call(); ?></div>
+<div class="top tri"><?php og_board(); og_calc(); og_call(); og_vis(); ?></div>
+<?php og_facts('h2'); ?>
 
 <section class="where" id="kontakty">
 <div class="ph"><figure class="p1"><img src="/foto/fasad.jpg" alt="Обмін валют на Гагаріна: фасад і паркування біля входу" width="960" height="540"><figcaption>Фасад. Авто можна поставити прямо біля входу</figcaption></figure>
+<figure class="p4"><img src="/foto/vhid.jpg" alt="Вхід до обміну валют на Гагаріна" width="720" height="540" loading="lazy"><figcaption>Вхід, поруч Нова пошта</figcaption></figure>
 <figure><img src="/foto/lichylnyk.jpg" alt="Лічильник банкнот" width="720" height="540" loading="lazy"><figcaption>Лічильник банкнот</figcaption></figure>
 <figure><img src="/foto/detektor.jpg" alt="Детектор для перевірки купюр" width="720" height="540" loading="lazy"><figcaption>Детектор для перевірки купюр</figcaption></figure></div>
 <div class="card cont"><h2>Як нас знайти</h2>
@@ -64,12 +66,15 @@ $ny = (int)date('n') === 1 && (int)date('j') === 1 ? (int)date('Y') : (int)date(
 
 <?php og_chart(); ?>
 
-<section class="part"><div class="sh"><h2>Корисне для подорожей</h2><a class="all" href="/poyizdky"><span>Усі сервіси для подорожей</span><?= og_ico('arrow-right') ?></a></div>
+<section class="part sec-alt"><div class="sh"><h2>Корисне для подорожей</h2><a class="all" href="/poyizdky"><span>Усі сервіси для подорожей</span><?= og_ico('arrow-right') ?></a></div>
 <div class="pg"><?php
-og_partner('p-avia.jpg', 'Trip.com', 'Авіаквитки та готелі', 'Рейси з Польщі та житло по всьому світу', '/t.php?s=trip&c=Ja5tTGGB&erid=2Vtzqwjgr3R', 'trip');
+$l = og_ru() ? '&l=ru' : '';
+og_partner('p-avia.jpg', 'Kalmykov Group', 'Авіаквитки', 'Сотні авіакомпаній в одному пошуку', '/nash.php?k=avia' . $l, 'nash-avia');
+og_partner('p-hotel.jpg', 'Kalmykov Group', 'Готелі та житло', 'Готелі й апартаменти по всьому світу', '/nash.php?k=hotel' . $l, 'nash-hotel');
 og_partner('p-esim.jpg', 'Airalo', 'eSIM за кордоном', 'Інтернет без роумінгу', '/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB', 'airalo');
 og_partner('p-transfer.jpg', 'Welcome Pickups', 'Трансфер з аеропорту', 'Ціна відома заздалегідь', '/t.php?s=_&c=aOxEJWVl&erid=2VtzqvbScDV', 'welcomepickups');
-og_partner('p-avto.jpg', 'DiscoverCars', 'Оренда авто в Європі', 'Сотні прокатів в одному пошуку', 'https://www.discovercars.com/?a_aid=kalmykovgroup', 'discovercars');
+og_partner('p-avto.jpg', 'DiscoverCars', 'Оренда авто в Європі', 'Сотні прокатів в одному пошуку', 'https://www.discovercars.com/' . (og_ru() ? 'ru' : '') . '?a_aid=kalmykovgroup', 'discovercars');
+og_partner('p-misto.jpg', 'GetYourGuide', 'Екскурсії та тури', 'Тури й квитки по всьому світу', '/t.php?s=getyourguide&c=phs4u9iX&erid=2VtzqwNw26b', 'getyourguide');
 ?></div></section>
 
 <section class="read"><div class="nw"><div class="sh"><h2>Чому змінюється курс</h2><a class="all" href="/novyny"><span>Усі новини</span><?= og_ico('arrow-right') ?></a></div><?php og_news_cards($news); ?></div>
@@ -83,13 +88,8 @@ og_partner('p-avto.jpg', 'DiscoverCars', 'Оренда авто в Європі'
 <li><a href="/korysne/poyizdka-do-krakova-z-kharkova">Поїздка до Кракова з Харкова</a></li>
 <li><a href="/korysne/skilky-koshtuye-tyzhden-u-polshchi">Скільки коштує тиждень у Польщі</a></li></ul></div></section>
 
-<section class="faq"><h2>Питання й відповіді</h2><div class="card fq"><?php foreach ($faq as $q) echo '<details><summary>' . e($q[0]) . '</summary><p>' . e($q[1]) . '</p></details>'; ?></div></section>
+<section class="faq sec-alt"><h2>Питання й відповіді</h2><div class="card fq"><?php foreach ($faq as $q) echo '<details><summary>' . e($q[0]) . '</summary><p>' . e($q[1]) . '</p></details>'; ?></div></section>
 
-<section class="facts"><h2>Обмін валют у Харкові на Гагаріна</h2><ul>
-<li><?= og_ico('door-open') ?><p><b>Окрема кімната</b><span>Окремий простір для обміну</span></p></li>
-<li><?= og_ico('scan-search') ?><p><b>Перевірка купюр</b><span>Лічильник банкнот і детектор валют</span></p></li>
-<li><?= og_ico('banknote') ?><p><b>Зношені купюри</b><span>Приймаємо, комісія залежить від стану купюри</span></p></li>
-<li><?= og_ico('car') ?><p><b>Паркування поруч</b><span>Велика парковка біля входу</span></p></li></ul></section>
 </main>
 <?php og_footer('Реклама. Партнерські посилання — для вас ціна як на сайті сервісу'); ?>
 </body>

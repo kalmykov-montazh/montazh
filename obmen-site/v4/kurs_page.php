@@ -36,12 +36,12 @@ $news = array_slice(news_all(), 0, 4);
 <?php og_head(); ?>
 </head>
 <body class="in">
-<?php og_header(); og_info(false); ?>
+<?php og_info(false); og_header(); ?>
 <main class="w">
 <div class="crumbs"><a href="/">Головна</a> <span>› Курс <?= $C[1] ?> в Харкові</span></div>
 <h1><?= $h1 ?></h1>
 <p class="date"><?= e($today) ?></p>
-<div class="top"><?php og_board(); og_call(); ?></div>
+<div class="top"><?php og_board(); og_calc(); og_call(); ?></div>
 <div class="pills"><a class="btn line" href="/kurs-dolara-kharkiv">Курс долара</a><a class="btn line" href="/kurs-yevro-kharkiv">Курс євро</a><a class="btn line" href="/kurs-zlotoho-kharkiv">Курс злотого</a></div>
 <?php og_chart($K); require_once __DIR__ . '/hist_lib.php'; echo kurs_hist_html($K); ?>
 <h2 class="s">Як зафіксувати курс</h2>
