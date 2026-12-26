@@ -25,7 +25,7 @@ def sections(lang):
         ('Hotels and flats', 'Hoteles y apartamentos', 'photo-1566073771259-6a8506099945', [
             ('ours', 'Our own hotel search: live prices with taxes, cancellation terms shown before you pay', 'Nuestro buscador de hoteles: precios reales con impuestos y condiciones de cancelación antes de pagar'),
             ('booking', 'Hotels and apartments, many with free cancellation', 'Hoteles y apartamentos, muchos con cancelación gratuita'),   # 17.12.2026: из отелей только Booking (+ Plan B, это не отельный поиск) 'Spanish booking site for hotels and flights, book both in one order', 'Web española de hoteles y vuelos, reserva los dos en un solo pedido'),
-            (('Plan B Rentals', '/go/planb?src=katalog-' + lang), 'Post your trip, dates and budget, and hosts send you their offers. Homeowners can rent out their place while they travel', 'Publica tu viaje, fechas y presupuesto, y los anfitriones te envían sus ofertas. Si tienes casa, puedes alquilarla mientras viajas')]),
+            (('Plan B Rentals', '/go/planb?src=katalog-' + lang), 'For homeowners: see which travellers are already looking to stay in your town and send them your offer', 'Para propietarios: mira qué viajeros ya buscan alojamiento en tu ciudad y envíales tu oferta')]),
         ('Trains and buses', 'Trenes y autobuses', 'photo-1544620347-c4fd4a3d5957', [
             ('trains', 'Trains and coaches across Spain and Europe in one search', 'Trenes y autobuses por España y Europa en una sola búsqueda'),
             (('Trainline', '/go/trainline?src=katalog-' + lang), 'Renfe, Iryo, Ouigo and European trains in one search, compare prices and journey times', 'Renfe, Iryo, Ouigo y trenes de Europa en una búsqueda, compara precios y duración')]),

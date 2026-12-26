@@ -59,11 +59,6 @@
   "status": "ок",
   "zagolovok": "eSIMs for international travel ⇒ Travel eSIM cards | Amigo"
  },
- "anker": {
-  "sait": "amazon.es",
-  "status": "ок",
-  "zagolovok": "Amazon.es"
- },
  "arendagaid": {
   "sait": "t.me",
   "status": "ок",
@@ -142,7 +137,7 @@
  "dropply": {
   "sait": "dropply.eu",
   "status": "ок",
-  "zagolovok": "Dropply — kosttillskott i EU"
+  "zagolovok": "Suplementos, proteínas y vitaminas online | Dropply"
  },
  "ecoflow": {
   "sait": "clk.tradedoubler.com",
@@ -172,7 +167,7 @@
  "esim": {
   "sait": "yesim.app",
   "status": "ок",
-  "zagolovok": "eSIM Service - Prepaid Virtual SIM Cards for Travelers - Yesim"
+  "zagolovok": "eSIM оператор — международные интернет-планы для путешествий - Yesim"
  },
  "espanole": {
   "sait": "kalmykovgroup.com",
@@ -294,7 +289,17 @@
   "status": "ок",
   "zagolovok": "Stripe Checkout"
  },
+ "https://buy.stripe.com/4gM8wI6Le4w51x86ym1wY0k": {
+  "sait": "buy.stripe.com",
+  "status": "ок",
+  "zagolovok": "Stripe Checkout"
+ },
  "https://buy.stripe.com/4gMdR24D6bYx3Fg7Cq1wY03": {
+  "sait": "buy.stripe.com",
+  "status": "ок",
+  "zagolovok": "Stripe Checkout"
+ },
+ "https://buy.stripe.com/5kQbIUc5yfaJb7IaOC1wY0m": {
   "sait": "buy.stripe.com",
   "status": "ок",
   "zagolovok": "Stripe Checkout"
@@ -325,6 +330,11 @@
   "zagolovok": "Stripe Checkout"
  },
  "https://buy.stripe.com/dRmfZa8TmbYx6Rs09Y1wY02": {
+  "sait": "buy.stripe.com",
+  "status": "ок",
+  "zagolovok": "Stripe Checkout"
+ },
+ "https://buy.stripe.com/fZu5kw2uY3s18ZA1e21wY0l": {
   "sait": "buy.stripe.com",
   "status": "ок",
   "zagolovok": "Stripe Checkout"
@@ -489,6 +499,11 @@
   "status": "403",
   "zagolovok": ""
  },
+ "https://tp.media/r?campaign_id=108&marker=809770&p=3965&trs=605856&u=https%3A%2F%2Fwww.getyourguide.com%2Fvalencia-l49%2F": {
+  "sait": "getyourguide.com",
+  "status": "403",
+  "zagolovok": ""
+ },
  "https://tp.media/r?campaign_id=108&marker=809770&p=3965&trs=605856&u=https%3A%2F%2Fwww.getyourguide.com%2Fvalencia-l49%2F-t965730%2F": {
   "sait": "getyourguide.com",
   "status": "403",
@@ -496,6 +511,11 @@
  },
  "https://tp.media/r?campaign_id=108&marker=809770&p=3965&trs=605856&u=https%3A%2F%2Fwww.getyourguide.com%2Fvalencia-l49%2F-t983684%2F": {
   "sait": "getyourguide.com",
+  "status": "403",
+  "zagolovok": ""
+ },
+ "https://tp.media/r?campaign_id=108&marker=809770&p=3965&trs=605857&u=https%3A%2F%2Fwww.getyourguide.es%2Fvalencia-l49%2F": {
+  "sait": "getyourguide.es",
   "status": "403",
   "zagolovok": ""
  },
@@ -542,12 +562,82 @@
  "https://tp.media/r?campaign_id=209&marker=809770.de&p=5867&trs=605856&u=https%3A%2F%2Fradicalstorage.com%2Fde%2Fgepaeckaufbewahrung%2Fvalencia": {
   "sait": "radicalstorage.com",
   "status": "ок",
-  "zagolovok": "Gepäckaufbewahrung Valencia ab 1,60 €/Tag | 99 Standorte"
+  "zagolovok": "Gepäckaufbewahrung Valencia ab 1,60 €/Tag | 98 Standorte"
  },
  "https://tp.media/r?campaign_id=209&marker=809770.nl&p=5867&trs=605856&u=https%3A%2F%2Fradicalstorage.com%2Fnl%2Fbagageopslag%2Fvalencia": {
   "sait": "radicalstorage.com",
   "status": "ок",
-  "zagolovok": "Bagageopslag Valencia vanaf € 1,60/dag | 99 locaties"
+  "zagolovok": "Bagageopslag Valencia vanaf € 1,60/dag | 98 locaties"
+ },
+ "https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605856&u=https%3A%2F%2Fwww.viator.com%2FValencia%2Fd811-ttd": {
+  "sait": "viator.com",
+  "status": "403",
+  "zagolovok": ""
+ },
+ "https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605856&u=https%3A%2F%2Fwww.viator.com%2Ftours%2FValencia%2FExcursion-to-Albufera-Natural-Pa": {
+  "sait": "viator.com",
+  "status": "403",
+  "zagolovok": ""
+ },
+ "https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605856&u=https%3A%2F%2Fwww.viator.com%2Ftours%2FValencia%2FFrom-Valencia-one-day-in-the-nat": {
+  "sait": "viator.com",
+  "status": "403",
+  "zagolovok": ""
+ },
+ "https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605856&u=https%3A%2F%2Fwww.viator.com%2Ftours%2FValencia%2FPaella-Cooking-Class-with-Valenc": {
+  "sait": "viator.com",
+  "status": "403",
+  "zagolovok": ""
+ },
+ "https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605856&u=https%3A%2F%2Fwww.viator.com%2Ftours%2FValencia%2FSan-Jose-Caves-Guided-Tour-from-": {
+  "sait": "viator.com",
+  "status": "403",
+  "zagolovok": ""
+ },
+ "https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605856&u=https%3A%2F%2Fwww.viator.com%2Ftours%2FValencia%2FValencia-Tour-Discover-the-Citys": {
+  "sait": "viator.com",
+  "status": "403",
+  "zagolovok": ""
+ },
+ "https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605856&u=https%3A%2F%2Fwww.viator.com%2Ftours%2FXativa%2FEssentials-of-Valencia-and-its-Wor": {
+  "sait": "viator.com",
+  "status": "403",
+  "zagolovok": ""
+ },
+ "https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605857&u=https%3A%2F%2Fwww.viator.com%2Fes-ES%2FValencia%2Fd811-ttd": {
+  "sait": "viator.com",
+  "status": "403",
+  "zagolovok": ""
+ },
+ "https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605857&u=https%3A%2F%2Fwww.viator.com%2Fes-ES%2Ftours%2FValencia%2FExcursion-to-Albufera-Na": {
+  "sait": "viator.com",
+  "status": "403",
+  "zagolovok": ""
+ },
+ "https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605857&u=https%3A%2F%2Fwww.viator.com%2Fes-ES%2Ftours%2FValencia%2FFrom-Valencia-one-day-in": {
+  "sait": "viator.com",
+  "status": "403",
+  "zagolovok": ""
+ },
+ "https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605857&u=https%3A%2F%2Fwww.viator.com%2Fes-ES%2Ftours%2FValencia%2FPaella-Cooking-Class-wit": {
+  "sait": "viator.com",
+  "status": "403",
+  "zagolovok": ""
+ },
+ "https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605857&u=https%3A%2F%2Fwww.viator.com%2Fes-ES%2Ftours%2FValencia%2FSan-Jose-Caves-Guided-To": {
+  "sait": "viator.com",
+  "status": "403",
+  "zagolovok": ""
+ },
+ "https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605857&u=https%3A%2F%2Fwww.viator.com%2Fes-ES%2Ftours%2FValencia%2FValencia-Tour-Discover-t": {
+  "sait": "viator.com",
+  "status": "403",
+  "zagolovok": ""
+ },
+ "https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605857&u=https%3A%2F%2Fwww.viator.com%2Fes-ES%2Ftours%2FXativa%2FEssentials-of-Valencia-and": {
+  "sait": "viator.com",
+  "status": "403",
+  "zagolovok": ""
  },
  "https://www.amazon.es/dp/B071D4CJM7?tag=kalmykovgroup-21": {
   "sait": "amazon.es",
@@ -566,27 +656,27 @@
  },
  "https://www.amazon.es/s?k=acumuladores+de+frio&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "503",
+  "status": "ок",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=botiquin+primeros+auxilios&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "503",
+  "status": "ок",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=cargador+solar+portatil&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "503",
+  "status": "ок",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=cortinas+opacas+blackout&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "503",
+  "status": "ок",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=deshumidificador&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "503",
+  "status": "ок",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=detector+humo&tag=kalmykovgroup-21": {
@@ -606,42 +696,42 @@
  },
  "https://www.amazon.es/s?k=juegos+de+mesa+familia&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "503",
+  "status": "ок",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=juguetes+construccion+ni%C3%B1os&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "503",
+  "status": "ок",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=lampara+camping+led+recargable&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "503",
+  "status": "ок",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=libros+infantiles+en+espa%C3%B1ol&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "503",
+  "status": "ок",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=linterna+frontal+led+recargable&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "503",
+  "status": "ок",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=orejeras+antiruido+ninos&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "503",
+  "status": "ок",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=pilas+alcalinas+aa+aaa&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "503",
+  "status": "ок",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=powerbank+20000mah&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "503",
+  "status": "ок",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=radiador+aceite+bajo+consumo&tag=kalmykovgroup-21": {
@@ -651,12 +741,12 @@
  },
  "https://www.amazon.es/s?k=radio+dinamo+solar+emergencia&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "503",
+  "status": "ок",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=regalos+tecnologia&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "503",
+  "status": "ок",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=regleta+enchufes+proteccion&tag=kalmykovgroup-21": {
@@ -666,12 +756,12 @@
  },
  "https://www.amazon.es/s?k=tapones+oidos+ruido&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "503",
+  "status": "ок",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=taza+termica&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "503",
+  "status": "ок",
   "zagolovok": ""
  },
  "https://www.amazon.es/shop/kalmykov.rieltor.valencia": {
@@ -717,7 +807,7 @@
  "https://www.discovercars.com/es/spain/valencia/vlc?a_aid=kalmykovgroup": {
   "sait": "discovercars.com",
   "status": "ок",
-  "zagolovok": "Alquiler de coches en el aeropuerto de Valencia desde 31€/día - cancelación GRATUITA"
+  "zagolovok": "Alquiler de coches en el aeropuerto de Valencia desde 6€/día - cancelación GRATUITA"
  },
  "https://www.discovercars.com/nl/spain/valencia/vlc/no-deposit?a_aid=kalmykovgroup": {
   "sait": "discovercars.com",
@@ -742,7 +832,7 @@
  "https://www.discovercars.com/ru/spain/valencia/vlc?a_aid=kalmykovgroup": {
   "sait": "discovercars.com",
   "status": "ок",
-  "zagolovok": "Аренда автомобилей в аэропорту Валенсии от 2779₽/день - БЕСПЛАТНАЯ отмена"
+  "zagolovok": "Аренда автомобилей в аэропорту Валенсии от 544₽/день - БЕСПЛАТНАЯ отмена"
  },
  "https://www.discovercars.com/ru?a_aid=kalmykovgroup": {
   "sait": "discovercars.com",
@@ -762,7 +852,7 @@
  "https://www.discovercars.com/spain/valencia/vlc?a_aid=kalmykovgroup": {
   "sait": "discovercars.com",
   "status": "ок",
-  "zagolovok": "Cheap Car Rental at Valencia Airport from $34 - FREE Cancellation"
+  "zagolovok": "Cheap Car Rental at Valencia Airport from $7 - FREE Cancellation"
  },
  "https://www.dpbolvw.net/click-101952002-15438560": {
   "sait": "surfshark.com",
@@ -868,11 +958,6 @@
   "sait": "kalmykovgroup.com",
   "status": "ок",
   "zagolovok": "Мебель на заказ в Валенсии: кухни и шкафы | Kalmykov Group"
- },
- "medicube": {
-  "sait": "amazon.es",
-  "status": "ок",
-  "zagolovok": ""
  },
  "montazh": {
   "sait": "kalmykovgroup.com",
@@ -1132,7 +1217,7 @@
  "tp/airalo/9SV4RThp": {
   "sait": "airalo.com",
   "status": "ок",
-  "zagolovok": "Spain eSIM, from $4.00 USD | World’s first eSIM store · Airalo"
+  "zagolovok": "Spain eSIM, from 4.00 € | World’s first eSIM store · Airalo"
  },
  "tp/airalo/TzviVL3v": {
   "sait": "airalo.com",
@@ -1142,7 +1227,7 @@
  "tp/airalo/VEBEeOcy": {
   "sait": "airalo.com",
   "status": "ок",
-  "zagolovok": "Spain eSIM, from $4.00 USD | World’s first eSIM store · Airalo"
+  "zagolovok": "Spain eSIM, from 4.00 € | World’s first eSIM store · Airalo"
  },
  "tp/autoeurope/JZXJeunA": {
   "sait": "autoeurope.eu",
@@ -1352,7 +1437,7 @@
  "tp/yesim/PINKVK34": {
   "sait": "yesim.app",
   "status": "ок",
-  "zagolovok": "eSIM Service - Prepaid Virtual SIM Cards for Travelers - Yesim"
+  "zagolovok": "eSIM оператор — международные интернет-планы для путешествий - Yesim"
  },
  "tp/yesim/Tg44P92E": {
   "sait": "yesim.tech",
@@ -1362,7 +1447,7 @@
  "tp/yesim/laKWgO1o": {
   "sait": "yesim.tech",
   "status": "ок",
-  "zagolovok": "eSIM Service - Prepaid Virtual SIM Cards for Travelers - Yesim"
+  "zagolovok": "Servicio eSIM: tarjetas SIM virtuales prepago para viajeros - Yesim"
  },
  "tp/yesim/ryGZk5gU": {
   "sait": "yesim.tech",
@@ -1401,7 +1486,7 @@
  },
  "v16": {
   "sait": "amazon.es",
-  "status": "503",
+  "status": "ок",
   "zagolovok": ""
  },
  "valenciagaid": {

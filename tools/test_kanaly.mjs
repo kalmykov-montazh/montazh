@@ -114,6 +114,12 @@ for (const key of keys) { const e = { BOT_KV: kv({}) }; const x = await GO.onReq
     ['https://www.awin1.com/cread.php?a=1&ued=https%3A%2F%2Fwww.viator.com%2Fes-ES%2F', '/es/guias/espana-en-10-dias-ruta-en-tren', 'https://www.awin1.com/cread.php?a=1&ued=https%3A%2F%2Fwww.viator.com%2Fes-ES%2FSpain%2Fd67-ttd'],
     ['https://tp.media/r?marker=809770&u=https%3A%2F%2Fwww.airalo.com%2F', '/en/guides/luggage-storage-valencia', 'https://tp.media/r?marker=809770&u=https%3A%2F%2Fwww.airalo.com%2F'],
     ['https://www.getyourguide.com/valencia-l49/-t965730/', '/en/guides/madrid', 'https://www.getyourguide.com/valencia-l49/-t965730/'],
+    ['https://airalo.pxf.io/c/1?u=https%3A%2F%2Fwww.airalo.com%2Fspain-esim', '/poezdki/ua', 'https://airalo.pxf.io/c/1?u=https%3A%2F%2Fwww.airalo.com%2Fuk%2Fspain-esim'],
+    ['https://airalo.pxf.io/c/1?u=https%3A%2F%2Fwww.airalo.com%2Fspain-esim', '/en/travel/', 'https://airalo.pxf.io/c/1?u=https%3A%2F%2Fwww.airalo.com%2Fspain-esim'],
+    ['https://www.welcomepickups.com/?aff_track_id=1', '/es/viajes/', 'https://www.welcomepickups.com/es/?aff_track_id=1'],
+    ['https://www.welcomepickups.com/?aff_track_id=1', '/es/guias/aeropuerto-de-madrid-al-centro', 'https://www.welcomepickups.com/es/madrid/?aff_track_id=1'],
+    ['https://www.compensair.com/?sub_id=1', '/en/guides/spain-strikes-calendar', 'https://www.compensair.com/en/?sub_id=1'],
+    ['https://www.economybookings.com/?btag=1', '/poezdki/', 'https://www.economybookings.com/ru?btag=1'],
     ['https://radicalstorage.com/?track_id=1', '', 'https://radicalstorage.com/?track_id=1'],
   ]) { const x = gorod(loc, ref && K + ref); ok(x === zhdu, 'город партнёра: ' + ref + ' → ' + x + ', ждали ' + zhdu); }
   ok(espanol('https://www.booking.com/dealspage.en-gb.html?a=1', 'GqE9VXhx') === 'https://www.booking.com/dealspage.es.html?a=1', 'Booking на испанских страницах открывается по-английски'); }

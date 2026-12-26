@@ -52,21 +52,21 @@ ZASHCHITA = {'401', '403', '429', '503', 'не ответил'}
 PARTN = re.compile(r'kalmykovgroup\.com/go/|tp\.media|awin1|addrevenue|tradedoubler|anrdoezrs|dpbolvw|tkqlhce|jdoqocy|discovercars|amazon\.|sovrn|stripe\.com|etsy\.com')
 chist = lambda e: re.sub(r'https?://(www\.)?', '', e).split('?')[0][:90]
 
-def odna(u):
+def odna(u, ref=''):
     for popytka in (1, 2):
         try:
             put_ = Put()
             op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()), put_)
-            r = op.open(urllib.request.Request(u, headers=UA), timeout=30)
+            r = op.open(urllib.request.Request(u, headers={**UA, 'Referer': ref} if ref else UA), timeout=30)
             b = r.read(300000).decode('utf-8', 'replace'); e = r.geturl()
             for _ in range(3):   # Tradedoubler переводит дальше скриптом на странице, обычный переход его не видит
                 if 'tradedoubler' not in e: break
                 m = re.search(r'''(?:location(?:\.href|\.replace)?\s*(?:=|\()\s*|url=|href=)["']?(https?:[^"'<>\s)]+)''', b.replace('\\/', '/').replace('&amp;', '&'), re.I)
                 if not m: return u, 'ДАЛЬШЕ НЕ ВИДНО', e, re.sub(r'\s+', ' ', b)[:200]
                 r = op.open(urllib.request.Request(m[1], headers=UA), timeout=30); b = r.read(300000).decode('utf-8', 'replace'); e = r.geturl()
-            if '/go/' in u: metki(u, put_.put, e, b)
+            if '/go/' in u and not ref: metki(u, put_.put, e, b)
             t = re.search(r'<title[^>]*>(.*?)</title>', b, re.S | re.I); t = html.unescape(re.sub(r'\s+', ' ', t[1])).strip() if t else ''
-            l = re.search(r'<html[^>]*\blang=["\']?([a-zA-Z-]{2,7})', b); LANG[u] = l[1].lower() if l else ''
+            l = re.search(r'<html[^>]*\blang=["\']?([a-zA-Z-]{2,7})', b); LANG[(u, ref) if ref else u] = l[1].lower() if l else ''
             if '/go/' in u and re.match(r'https?://([\w-]+\.)?tpk\.ro/', e): return u, 'ОСТАЛСЯ НА tpk.ro', e, t
             if re.search(r'\b404\b|no encontrad|not found|no existe|expired|inactive', t, re.I): return u, 'СТРАНИЦЫ НЕТ', e, t
             put = lambda x: re.sub(r'https?://[^/]+/?', '', x).split('?')[0]
@@ -77,6 +77,22 @@ def odna(u):
         except Exception as x: ans = (u, 'ошибка', '', str(x)[:90])
         if ans[1] in ('403', '404', '410', '429'): break
     return ans
+
+# 26.12.2026 (Евгений: «на тот ли язык, на ту ли экскурсию, постоянно контролировать»): открываем короткие ссылки так, как человек со страницы статьи
+# на каждом языке, и сверяем язык и город сайта партнёра. Партнёры, у которых нужного языка нет совсем, — в NET_YAZYKA
+OZHID = {'en': ('en',), 'es': ('es', 'ca'), 'ru': ('ru',), 'ua': ('uk', 'ru'), 'de': ('de',), 'nl': ('nl',)}
+NET_YAZYKA = {('autoeurope.eu', 'ru'), ('autoeurope.eu', 'ua'), ('es.qeeq.com', 'ru'), ('es.qeeq.com', 'ua'), ('kiwitaxi.com', 'ru'), ('trip.com', 'ru'), ('trip.com', 'ua'), ('aviasales.com', 'ru'), ('aviasales.com', 'ua')}
+def yazyk_i_gorod():
+    zad = []
+    for u in sorted(U):
+        if '/go/tp/' not in u: continue
+        for l in sorted(POD[u]):
+            if l not in OZHID: continue
+            est, g = {}, lambda f: (re.search(r'barcelon|madrid|alicante|malaga|valen[cs]|fallas|falyas|maskleta', f) or [''])[0][:5]
+            for f in sorted(U[u]):
+                if yaz(f) == l: est.setdefault(g(f), f)
+            zad += [(u, l, BASE + '/' + re.sub(r'(index)?\.html$', '', f)) for f in list(est.values())[:5]]
+    with cf.ThreadPoolExecutor(6) as p: return [(l, ref, odna(u, ref)) for (u, l, ref) in zad] if len(zad) < 3 else list(p.map(lambda z: (z[1], z[2], odna(z[0], z[2])), zad))
 
 if __name__ == '__main__':
     if '--baza' in sys.argv:   # после разбора: журнал запуска → база для сравнения в следующем месяце
@@ -92,7 +108,7 @@ if __name__ == '__main__':
     R = [povtor.get(x[0], x) for x in R]
     print('ссылок', len(R), dict(collections.Counter(x[1] for x in R)))
     staro = json.load(open(BAZA, encoding='utf-8')) if os.path.exists(BAZA) else {}
-    novo = {}
+    novo = {}; beda = []   # beda — то, о чём надо написать Евгению
     print('--- ПАРТНЁРЫ И НАШИ ТОВАРЫ: что | статус | куда пришли | язык сайта | заголовок | подписи')
     for u, s, e, t in R:
         if not PARTN.search(u): continue
@@ -101,13 +117,22 @@ if __name__ == '__main__':
         novo[k] = dict(sait=d, zagolovok=t[:120], status=s)
         b = staro.get(k); izm = ''
         if b is None: izm = 'НОВАЯ '
-        elif b['sait'] != d and s == 'ок' and b['status'] == 'ок': izm = f"ИЗМЕНИЛОСЬ (был {b['sait']}) "
+        elif b['sait'] != d and s == 'ок' and b['status'] == 'ок': izm = f"ИЗМЕНИЛОСЬ (был {b['sait']}) "; beda.append(f'{k}: раньше открывался {b["sait"]}, теперь {d}')
         elif s in ZASHCHITA or (b['status'] in ZASHCHITA and s == 'ок'): izm = ''   # сайт сегодня закрылся от робота, это не поломка
         elif b['status'] != s: izm = f"ИЗМЕНИЛОСЬ (было {b['status']}) "
         elif s == 'ок' and t and b['zagolovok'] and b['zagolovok'][:40] != t[:40]: izm = f"ЗАГОЛОВОК ДРУГОЙ (был «{b['zagolovok'][:60]}») "
+        if s in ('404', '410', 'СТРАНИЦЫ НЕТ', 'ОСТАЛСЯ НА tpk.ro') and (b or {}).get('status') != s: beda.append(f'{k}: {s}')
         pod = ' · '.join(f"{l}: {' / '.join(x for x, _ in c.most_common(2))}" for l, c in sorted(POD[u].items()))
         print(f"{izm}{k} | {s} | {chist(e)} | {LANG.get(u, '')} | {t[:120]} | {pod[:900]}")
     for k in sorted(set(staro) - set(novo)): print('ПРОПАЛА С САЙТА', k)
+    print('--- ЯЗЫК И ГОРОД: ссылка | язык нашей страницы | с какой страницы | куда пришли | язык партнёра')
+    for l, ref, (u, s, e, t) in yazyk_i_gorod():
+        est, dom = LANG.get((u, ref), ''), chist(e).split('/')[0]
+        ploho = s == 'ок' and est and not est.startswith(OZHID[l]) and (dom, l) not in NET_YAZYKA
+        if s in ('404', '410', 'СТРАНИЦЫ НЕТ'): ploho = True
+        stroka = f"{u.split('/go/')[1].split('?')[0]} | {l} | {ref.replace(BASE, '')} | {s} {chist(e)} | {est} | {t[:60]}"
+        print(('⚠ ' if ploho else '') + stroka)
+        if ploho: beda.append('не тот язык или страница: ' + stroka)
     print('--- МЕТКИ ПО ДОРОГЕ: ссылка | на каких языках стоит | что увидели')
     for u in sorted(METKI):
         print(u.split('kalmykovgroup.com')[-1].split('?chk')[0], '|', ','.join(sorted(POD[u])), '|', METKI[u][:2500])
@@ -121,4 +146,6 @@ if __name__ == '__main__':
     print('--- ИСТОЧНИКИ, КОТОРЫЕ НЕ ОТКРЫЛИСЬ')
     for u, s, e, t in R:
         if not PARTN.search(u) and s != 'ок': print(s, '|', u, '|', e[:80] if e != u else '', '|', t[:60], '|', len(U[u]), sorted(U[u])[0])
+    print('--- ЧИНИТЬ:', len(beda)); print(*beda, sep='\n')
+    open('/tmp/ssylki_beda.txt', 'w', encoding='utf-8').write('\n'.join(x[:170] for x in beda))
     print('BAZA', json.dumps(novo, ensure_ascii=False))

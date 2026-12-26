@@ -1,7 +1,10 @@
 name: Сайт — открываются ли сайты партнёров и источников
 
-# 24.12.2026, «да» Евгения: проверка внешних ссылок сайта. Только чтение, без ключей и без Диска. Запуск вручную или задачей «Сайт: все ссылки раз в месяц» 1-го числа.
+# 24.12.2026, «да» Евгения: проверка внешних ссылок сайта. Только чтение, без ключей и без Диска. Запуск вручную, задачей «Сайт: все ссылки раз в месяц» 1-го числа
+# и с 26.12.2026 сам каждый понедельник (Евгений: «постоянно контролировать»). Не тот язык, город или сайт партнёра — одно сообщение в Telegram.
 on:
+  schedule:
+    - cron: "17 3 * * 1"
   workflow_dispatch:
 
 permissions:
@@ -10,7 +13,7 @@ permissions:
 jobs:
   proverka:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
@@ -19,3 +22,13 @@ jobs:
         run: |
           python3 tools/vneshnie_ssylki.py > out.txt 2>&1 || echo "EXIT $?" >> out.txt
           cat out.txt
+      - name: Сообщить, если что-то сломалось
+        if: always() && github.event_name == 'schedule'
+        env:
+          TOK: ${{ secrets.TG_BOT_TOKEN }}
+          CHAT: ${{ secrets.TG_CHAT_ID || '8341379322' }}
+        run: |
+          if grep -q "^EXIT" out.txt || ! grep -q "^BAZA" out.txt; then echo "проверка ссылок не дошла до конца" > /tmp/ssylki_beda.txt; fi
+          [ -s /tmp/ssylki_beda.txt ] && [ -n "$TOK" ] || exit 0
+          { echo "🔴 ССЫЛКИ НА САЙТЕ: НАДО ЧИНИТЬ"; echo "Напишите Claude в чате проекта: «почини ссылки партнёров»"; echo; head -c 1500 /tmp/ssylki_beda.txt; } > /tmp/msg.txt
+          curl -s -o /dev/null --max-time 30 "https://api.telegram.org/bot${TOK}/sendMessage" --data-urlencode "chat_id=${CHAT}" --data-urlencode "text@/tmp/msg.txt" || true
