@@ -1,16 +1,56 @@
 {
- "obnovleno": "2026-12-26T08:05Z",
+ "obnovleno": "2026-12-26T08:25Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 2 подходящих из 6 свежих",
-  "RTVE: 0 подходящих из 23 свежих",
+  "RTVE: 0 подходящих из 30 свежих",
   "El País: 0 подходящих из 0 свежих",
-  "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 2 подходящих из 27 свежих",
-  "Europa Press: 0 подходящих из 0 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "El Mundo: 0 подходящих из 3 свежих",
+  "20minutos: 3 подходящих из 28 свежих",
+  "Europa Press: 1 подходящих из 1 свежих",
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Un acertante de la Bonoloto gana en Madrid más de 1,9 millones de euros",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-26T08:09Z",
+   "poslednee": "2026-12-26T08:09Z",
+   "ssylki": [
+    "https://www.20minutos.es/madrid/un-acertante-bonoloto-gana-madrid-mas-1-9-millones-euros_7077820_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Un acertante de la Bonoloto gana en Madrid más de 1,9 millones de euros",
+     "ssylka": "https://www.20minutos.es/madrid/un-acertante-bonoloto-gana-madrid-mas-1-9-millones-euros_7077820_0.html",
+     "vremya": "2026-12-26T08:09Z"
+    }
+   ]
+  },
+  {
+   "tema": "Las buenas noticias a nivel internacional en un 2026 marcado por los conflictos y la caída de la ayuda humanitaria",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-26T08:02Z",
+   "poslednee": "2026-12-26T08:02Z",
+   "ssylki": [
+    "https://www.europapress.es/internacional/noticia-buenas-noticias-nivel-internacional-2026-marcado-conflictos-caida-ayuda-humanitaria-20261226090250.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Las buenas noticias a nivel internacional en un 2026 marcado por los conflictos y la caída de la ayuda humanitaria",
+     "ssylka": "https://www.europapress.es/internacional/noticia-buenas-noticias-nivel-internacional-2026-marcado-conflictos-caida-ayuda-humanitaria-20261226090250.html",
+     "vremya": "2026-12-26T08:02Z"
+    }
+   ]
+  },
   {
    "tema": "Vox culmina en 2026 su 'salto' electoral al pasar del vacío institucional... a cuatro 'vices' autonómicos y un posible gobierno con Feijóo",
    "izdaniy": 1,
