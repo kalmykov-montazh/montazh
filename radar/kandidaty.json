@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-26T16:50Z",
+ "obnovleno": "2026-12-26T17:10Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 3 свежих",
-  "RTVE: 0 подходящих из 22 свежих",
-  "El País: 1 подходящих из 8 свежих",
-  "El Mundo: 1 подходящих из 3 свежих",
-  "20minutos: 3 подходящих из 19 свежих",
+  "EFE: 0 подходящих из 5 свежих",
+  "RTVE: 0 подходящих из 29 свежих",
+  "El País: 1 подходящих из 5 свежих",
+  "El Mundo: 1 подходящих из 2 свежих",
+  "20minutos: 3 подходящих из 15 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -188,66 +188,6 @@
      "zagolovok": "Fallece Horacio Umpiérrez, viceconsejero de Cultura del Gobierno de Canarias - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdGE2UlpLOFMwbmN3clNia2htelRkLXV0Mjg3MklCcTNTay1QSncxOGxRWkc5NGsxYko0VUNYOThJVmF0U0FHcm02TXhIUTM4VGxjTngxMElkallvNTVuNEZzeTBManhXcEZsWnRkR0JUWDZ0TXBfcHJuVEVUdmhzRExhM1pxYU9vUWN1TlBKZ0VQU09NYmFvU2RBbm93d1F5N1RJbTROWldHMmRsS09iSQ?oc=5",
      "vremya": "2026-12-26T12:11Z"
-    }
-   ]
-  },
-  {
-   "tema": "Andrés Millán, abogado, señala el impuesto más injusto en España: \"Es lo que más esfuerzo cuesta\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-26T11:09Z",
-   "poslednee": "2026-12-26T11:09Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/andres-millan-abogado-senala-impuesto-mas-injusto-espana-es-que-mas-esfuerzo-cuesta_7075593_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Andrés Millán, abogado, señala el impuesto más injusto en España: \"Es lo que más esfuerzo cuesta\"",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/andres-millan-abogado-senala-impuesto-mas-injusto-espana-es-que-mas-esfuerzo-cuesta_7075593_0.html",
-     "vremya": "2026-12-26T11:09Z"
-    }
-   ]
-  },
-  {
-   "tema": "Hacienda advierte a quienes compran productos de segunda mano para revenderlos",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-26T11:01Z",
-   "poslednee": "2026-12-26T11:01Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/hacienda-advierte-compran-productos-segunda-mano-revenderlos-justificante-pago-no-es-suficiente_7077861_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Hacienda advierte a quienes compran productos de segunda mano para revenderlos",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/hacienda-advierte-compran-productos-segunda-mano-revenderlos-justificante-pago-no-es-suficiente_7077861_0.html",
-     "vremya": "2026-12-26T11:01Z"
-    }
-   ]
-  },
-  {
-   "tema": "La DGT aclara la forma de actuar ante una orden de parada de los agentes de la Guardia Civil en carretera",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-26T11:00Z",
-   "poslednee": "2026-12-26T11:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/motor/movilidad/dgt-aclara-forma-actuar-ante-orden-parada-agentes-guardia-civil-carretera_7076325_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La DGT aclara la forma de actuar ante una orden de parada de los agentes de la Guardia Civil en carretera",
-     "ssylka": "https://www.20minutos.es/motor/movilidad/dgt-aclara-forma-actuar-ante-orden-parada-agentes-guardia-civil-carretera_7076325_0.html",
-     "vremya": "2026-12-26T11:00Z"
     }
    ]
   }
