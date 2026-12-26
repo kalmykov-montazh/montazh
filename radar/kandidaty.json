@@ -1,16 +1,36 @@
 {
- "obnovleno": "2026-12-26T09:26Z",
+ "obnovleno": "2026-12-26T09:46Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 7 свежих",
-  "RTVE: 0 подходящих из 63 свежих",
-  "El País: 0 подходящих из 0 свежих",
-  "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 1 подходящих из 10 свежих",
+  "EFE: 0 подходящих из 10 свежих",
+  "RTVE: 1 подходящих из 98 свежих",
+  "El País: 0 подходящих из 9 свежих",
+  "El Mundo: 0 подходящих из 5 свежих",
+  "20minutos: 1 подходящих из 13 свежих",
   "Europa Press: 1 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Danny Boyle alerta sobre la amenaza de la IA al periodismo - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-26T09:17Z",
+   "poslednee": "2026-12-26T09:17Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNjV6aFA4enVtd2tXaTJ5eHFleFhZWW5Cb0xNSGdlVHRhNXZyMUpCanNZQWhhMkJKNEhKWUw3V2xzQUNOUjE2WEdTUVdYdHVxTkg3dGUyeXFrSDFGSXA4RC1FYS1CcG9BYVVpcE5ZX1BsbF9PM3FpVWdlQjhoT05JSjBxaWc0Yk8zMmdvOWpITkF4eEtnSEpUMXVFcE1vQnJDY0lOSnhEa1pnR3FZTWhjSWF4ZDcwTE91SzhNRVRMUjhFUEVM?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Danny Boyle alerta sobre la amenaza de la IA al periodismo - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNjV6aFA4enVtd2tXaTJ5eHFleFhZWW5Cb0xNSGdlVHRhNXZyMUpCanNZQWhhMkJKNEhKWUw3V2xzQUNOUjE2WEdTUVdYdHVxTkg3dGUyeXFrSDFGSXA4RC1FYS1CcG9BYVVpcE5ZX1BsbF9PM3FpVWdlQjhoT05JSjBxaWc0Yk8zMmdvOWpITkF4eEtnSEpUMXVFcE1vQnJDY0lOSnhEa1pnR3FZTWhjSWF4ZDcwTE91SzhNRVRMUjhFUEVM?oc=5",
+     "vremya": "2026-12-26T09:17Z"
+    }
+   ]
+  },
   {
    "tema": "Un acertante de la Bonoloto gana en Madrid más de 1,9 millones de euros",
    "izdaniy": 1,
