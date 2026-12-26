@@ -48,13 +48,6 @@ async function run({ env, request }) {
   const KV = strogo(env); // отметки «вышло»: сбой хранилища останавливает публикацию
   const now = Date.now();
   const data = await (await fetch(RAW + 'ekonomika/_data.json?t=' + now, { cf: { cacheTtl: 0 } })).json().catch(() => []);
-  // РАЗОВОЕ 26.12.2026: фото в вышедший пост про свет, убрать сегодня же
-  if (new URL(request.url).searchParams.get('check') === 'foto2612') {
-    const x = data.find(y => y.file === '2026-12-26_2133_svet-reguliruemaya-chast-scheta-2027.txt'), id = Number(await KV.get('emsg:' + x.slug));
-    if (!id) return new Response('нет номера поста');
-    const r = await sFoto(p => tg(env, 'editMessageText', { chat_id: ECON, message_id: id, rich_message: { html: postHtml(x, p, pickAd('', '', 0, true, 'priehal')) } }), [RAW + x.img, zanovo(RAW + x.img)]);
-    return new Response(JSON.stringify({ id, ok: r.ok, d: r.description, err: r.err, img: x.img }));
-  }
   const day = new Date(now + 3600e3).toISOString().slice(0, 10); // день по Испании (зима)
   let done = parseInt(await KV.get('eday:' + day) || '0', 10);
   const lastAt = parseInt(await KV.get('elast') || '0', 10);
