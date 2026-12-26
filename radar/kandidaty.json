@@ -1,16 +1,36 @@
 {
- "obnovleno": "2026-12-26T15:49Z",
+ "obnovleno": "2026-12-26T16:10Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 7 свежих",
-  "RTVE: 0 подходящих из 49 свежих",
-  "El País: 1 подходящих из 5 свежих",
-  "El Mundo: 0 подходящих из 1 свежих",
-  "20minutos: 1 подходящих из 15 свежих",
+  "EFE: 0 подходящих из 4 свежих",
+  "RTVE: 0 подходящих из 47 свежих",
+  "El País: 1 подходящих из 7 свежих",
+  "El Mundo: 1 подходящих из 2 свежих",
+  "20minutos: 1 подходящих из 16 свежих",
   "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Rusia se niega a prolongar la tregua navideña y ataca Kiev con misiles balísticos",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-26T15:48Z",
+   "poslednee": "2026-12-26T15:48Z",
+   "ssylki": [
+    "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Rusia se niega a prolongar la tregua navideña y ataca Kiev con misiles balísticos",
+     "ssylka": "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html",
+     "vremya": "2026-12-26T15:48Z"
+    }
+   ]
+  },
   {
    "tema": "Tomar helado después de una operación no acelera la recuperación, pero podría ayudar contra las náuseas",
    "izdaniy": 1,
