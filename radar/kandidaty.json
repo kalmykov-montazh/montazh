@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-26T15:29Z",
+ "obnovleno": "2026-12-26T15:49Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 0 подходящих из 7 свежих",
-  "RTVE: 0 подходящих из 32 свежих",
-  "El País: 0 подходящих из 3 свежих",
-  "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 1 подходящих из 12 свежих",
-  "Europa Press: 0 подходящих из 1 свежих",
+  "RTVE: 0 подходящих из 49 свежих",
+  "El País: 1 подходящих из 5 свежих",
+  "El Mundo: 0 подходящих из 1 свежих",
+  "20minutos: 1 подходящих из 15 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -28,6 +28,26 @@
      "zagolovok": "Tomar helado después de una operación no acelera la recuperación, pero podría ayudar contra las náuseas",
      "ssylka": "https://www.20minutos.es/salud/tomar-helado-despues-una-operacion-no-acelera-recuperacion-pero-podria-ayudar-contra-las-nauseas_7077921_0.html",
      "vremya": "2026-12-26T15:20Z"
+    }
+   ]
+  },
+  {
+   "tema": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-26T15:19Z",
+   "poslednee": "2026-12-26T15:19Z",
+   "ssylki": [
+    "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
+     "ssylka": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
+     "vremya": "2026-12-26T15:19Z"
     }
    ]
   },
