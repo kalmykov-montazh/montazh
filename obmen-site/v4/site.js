@@ -62,7 +62,7 @@ if(ch)fetch('/history.php').then(function(r){return r.json()}).then(function(j){
  function tip(x){if(!X||A.length<2)return;var r=box.getBoundingClientRect(),q=r.width/box.offsetWidth||1,b=0,m=1e9;A.forEach(function(p,i){var z=Math.abs(X(i)-(x-r.left)/q);if(z<m){m=z;b=i}});var p=A[b],c=p[ccy],t=$('.tip',box);
   if(!t){t=document.createElement('div');t.className='tip';box.appendChild(t)}
   $('#ch-h').innerHTML='<path d="M'+X(b)+' 0V'+(box.clientHeight-22)+'" stroke="var(--mut)" stroke-dasharray="3 3"/><circle cx="'+X(b)+'" cy="'+Y(c[0])+'" r="4.5" fill="var(--ch1)" stroke="#fff" stroke-width="2"/><circle cx="'+X(b)+'" cy="'+Y(c[1])+'" r="4.5" fill="var(--ch2)" stroke="#fff" stroke-width="2"/>';
-  t.innerHTML='<b>'+fd(p.d)+'.'+p.d.slice(0,4)+'</b>'+T('Купівля ','Покупка ')+c[0].toFixed(2)+'<br>'+T('Продаж ','Продажа ')+c[1].toFixed(2);var w=t.offsetWidth;t.style.left=(X(b)+w+14>box.offsetWidth?X(b)-w-10:X(b)+10)+'px'}
+  t.innerHTML='<b>'+fd(p.d)+'.'+p.d.slice(0,4)+'</b>'+T('Продаж ','Продажа ')+c[1].toFixed(2)+'<br>'+T('Купівля ','Покупка ')+c[0].toFixed(2);var w=t.offsetWidth;t.style.left=(X(b)+w+14>box.offsetWidth?X(b)-w-10:X(b)+10)+'px'}
  box.onmousemove=function(e){tip(e.clientX)};box.onmouseleave=function(){var t=$('.tip',box);t&&t.remove();$('#ch-h')&&($('#ch-h').innerHTML='')};
  ['touchstart','touchmove'].forEach(function(n){box.addEventListener(n,function(e){tip(e.touches[0].clientX)},{passive:true})});
  function tabs(id,cur,cb){$$('#'+id+' button').forEach(function(b){if(id==='ch-ccy'&&j.days.filter(function(x){return x[b.dataset.v]}).length<2){b.remove();return}b.classList.toggle('on',b.dataset.v===String(cur));b.onclick=function(){$$('#'+id+' button').forEach(function(x){x.classList.toggle('on',x===b)});cb(b.dataset.v);draw()}})}
