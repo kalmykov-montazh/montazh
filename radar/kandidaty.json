@@ -1,16 +1,56 @@
 {
- "obnovleno": "2026-12-26T18:31Z",
+ "obnovleno": "2026-12-26T18:51Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 9 свежих",
-  "RTVE: 0 подходящих из 38 свежих",
+  "EFE: 1 подходящих из 10 свежих",
+  "RTVE: 0 подходящих из 41 свежих",
   "El País: 0 подходящих из 1 свежих",
-  "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 2 подходящих из 19 свежих",
+  "El Mundo: 1 подходящих из 4 свежих",
+  "20minutos: 1 подходящих из 18 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Eisenkot alerta de que las \"mentiras\" sobre su Gobierno se traducen en planes de asesinato - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-26T18:33Z",
+   "poslednee": "2026-12-26T18:33Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WUjZqcmw1SnlfR2FSdkNnUEtSZjA4ckszMlVuTGpUUzRZMFNxTHliWXVjQ1htdmdFWktnNVFIM2F6XzNaOWJKSjRVaTB1SVppVjY1MU4yU0hrYk9Ba2tHamJMbXc3aF9Kd3lZT015d1ltSVlsTVE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Eisenkot alerta de que las \"mentiras\" sobre su Gobierno se traducen en planes de asesinato - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WUjZqcmw1SnlfR2FSdkNnUEtSZjA4ckszMlVuTGpUUzRZMFNxTHliWXVjQ1htdmdFWktnNVFIM2F6XzNaOWJKSjRVaTB1SVppVjY1MU4yU0hrYk9Ba2tHamJMbXc3aF9Kd3lZT015d1ltSVlsTVE?oc=5",
+     "vremya": "2026-12-26T18:33Z"
+    }
+   ]
+  },
+  {
+   "tema": "El hombre que tiró por la ventana a dos bebés en Francia, imputado por homicidio mientras él niega los hechos",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-26T18:21Z",
+   "poslednee": "2026-12-26T18:21Z",
+   "ssylki": [
+    "https://www.elmundo.es/internacional/2026/12/26/6b300391e85ece5f708b4579.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El hombre que tiró por la ventana a dos bebés en Francia, imputado por homicidio mientras él niega los hechos",
+     "ssylka": "https://www.elmundo.es/internacional/2026/12/26/6b300391e85ece5f708b4579.html",
+     "vremya": "2026-12-26T18:21Z"
+    }
+   ]
+  },
   {
    "tema": "El BOE lo confirma: Transportes licita la rehabilitación de más de 60 kilómetros de la autovía A-6",
    "izdaniy": 1,
@@ -168,26 +208,6 @@
      "zagolovok": "La mascarada del Zangarrón persigue entre niebla y frío a los vecinos de Sanzoles (Zamora) - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGRm1GcUpkWTY2dVdaS0hnc2tSSGRZOEFFWWV0MUJEZUpxNDQ5R1VKMHg2RGFoVTdvMFNOMEJaQko1QnRxNFlOUEZQR2ExS0dTeEtVSFJ2T25MZTVWQnFBb0Y0NXBrVVNoZExCa3EyLXczdHRoNWpXWl9qcw?oc=5",
      "vremya": "2026-12-26T13:22Z"
-    }
-   ]
-  },
-  {
-   "tema": "Conceden 2,5 millones en ayudas a un récord de 1.594 universitarios que estudian en la UE - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-26T12:33Z",
-   "poslednee": "2026-12-26T12:33Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQldsME9wYlFEeGdrRy1HNldFRkZNMlRRdW41VTJkSlM3SGxVUm1zSFVXTVExamZsQnFwZ09SRlR2b0RXMGR6UFJORTdNWDRTRFdSMEJUaTBoUFc2UHR2NnJ3Yk0yd2xSc0NKckI5eFBNNThHZ2tXTEZ0SmUxblp5MTJVSi1UYjlkM1d6YXV3?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Conceden 2,5 millones en ayudas a un récord de 1.594 universitarios que estudian en la UE - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQldsME9wYlFEeGdrRy1HNldFRkZNMlRRdW41VTJkSlM3SGxVUm1zSFVXTVExamZsQnFwZ09SRlR2b0RXMGR6UFJORTdNWDRTRFdSMEJUaTBoUFc2UHR2NnJ3Yk0yd2xSc0NKckI5eFBNNThHZ2tXTEZ0SmUxblp5MTJVSi1UYjlkM1d6YXV3?oc=5",
-     "vremya": "2026-12-26T12:33Z"
     }
    ]
   }
