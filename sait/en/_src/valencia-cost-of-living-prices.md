@@ -1,5 +1,5 @@
 title: Cost of living in Valencia 2027: rent, food, electricity and transport prices
-description: What life in Valencia costs right now: rent by district, Mercadona food prices, electricity and transport. Updated every month, last checked 25 December 2026
+description: What life in Valencia costs right now: rent by district, Mercadona food prices, electricity and transport. Updated every month, last checked 26 December 2026
 date: 2026-12-26
 updated: 2026-12-26
 tema: Living in Valencia
@@ -89,7 +89,7 @@ We photographed these price tags in a Mercadona in Valencia. Whole salmon costs 
 | Month | Per kWh before tax |
 | October 2026 | €0.199 |
 | November 2026 | €0.211 |
-| December 2026 | €0.223 |
+| December 2026 | €0.221 |
 
 This is the regulated PVPC tariff, averaged over all hours. The current month covers the days so far. A typical bill for November 2026 came to €98.99 according to OCU, the highest since September 2022.
 
@@ -114,6 +114,6 @@ According to Idealista, Patraix is the cheapest at €13.8 per m² and the old t
 
 ### How often is this page updated?
 
-Once a month, in the first few days. The last check was on 25 December 2026.
+Once a month, in the first few days. The last check was on 26 December 2026.
 
 You are welcome to use these figures on your site or in an article with a link to this page

@@ -1,5 +1,5 @@
 title: Precios en Valencia 2027: alquiler, comida, luz y transporte
-description: Cuánto cuesta vivir en Valencia ahora: alquiler por distritos, comida en Mercadona, luz y transporte. Actualizado cada mes, última revisión el 25 de diciembre de 2026
+description: Cuánto cuesta vivir en Valencia ahora: alquiler por distritos, comida en Mercadona, luz y transporte. Actualizado cada mes, última revisión el 26 de diciembre de 2026
 date: 2026-12-26
 updated: 2026-12-26
 tema: Vivir en Valencia
@@ -89,7 +89,7 @@ Son precios que fotografiamos en una Mercadona de Valencia. El salmón entero cu
 | Mes | Por kWh sin impuestos |
 | octubre de 2026 | 0,199 € |
 | noviembre de 2026 | 0,211 € |
-| diciembre de 2026 | 0,223 € |
+| diciembre de 2026 | 0,221 € |
 
 Es la tarifa regulada PVPC, media de todas las horas. El mes en curso cuenta los días transcurridos. La factura tipo de noviembre de 2026 fue de 98,99 € según la OCU, la más alta desde septiembre de 2022.
 
@@ -114,6 +114,6 @@ Según Idealista, el más barato es Patraix, con 13,8 € por m², y el más car
 
 ### ¿Cada cuánto se actualiza esta página?
 
-Una vez al mes, en los primeros días. La última revisión fue el 25 de diciembre de 2026.
+Una vez al mes, en los primeros días. La última revisión fue el 26 de diciembre de 2026.
 
 Puedes usar estos datos en tu web o en un artículo con un enlace a esta página
