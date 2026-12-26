@@ -130,3 +130,4 @@
 - 26.12 17:50 | EN/ES: EN обновил «Spain flights and weather, 27 to 29 December, with fog, wind warnings and your rights» / ES «Vuelo cancelado por niebla, viento o nieve en España: qué te debe la aerolínea» | проверка: скрипт чисто
 - 26.12 19:11 | календарь забастовок: проверен, записей 6, изменилось: saerco-atc, road-january, road-december
 - 26.12 19:11 | EN/ES: EN «Ryanair strike in Portugal 27–28 December: are flights to and from Spain affected?» / ES обновил «Huelgas en Portugal: easyJet cancela 175 vuelos y Ryanair para el 27 y 28 de diciembre» | проверка: скрипт чисто
+- 26.12 21:33 | экономика ek4: 1 пост(ов): Регулируемую часть счёта за свет в 2027 году предлагают снизить | FB5 нет | проверка: скрипт чисто
