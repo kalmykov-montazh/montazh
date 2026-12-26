@@ -7,7 +7,8 @@ from PIL import Image,ImageDraw,ImageFont
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'../plashki_cifry')); import cifry
 import subs_mix
 W,H=1080,1920; PW,PH,PY=1000,400,205
-SHIR={'lico':463,'plashka':549,'ceny':700,'zagl':590}   # сколько точек камеры влезает в ширину: меньше — крупнее
+# КАДРИРОВАНИЕ УМЕНЬШЕНО НА ТРЕТЬ (Евгений 26.12.2026 23:10: «сильно бегает кадрирование»): от заглавной плашки к крупному лицу 17% (было 27), от плашки 12% (было 19), дыхание ±1,5% (было 2,2), переходы 0,8 и 1,2 с (были 0,55 и 0,9). Больше не увеличивать
+SHIR={'lico':488,'plashka':549,'ceny':700,'zagl':572}   # сколько точек камеры влезает в ширину: меньше — крупнее
 ez=lambda v:max(0.,min(1.,v))
 sm=lambda v:(lambda x:x*x*(3-2*x))(ez(v))
 def otskok(t): p=min(1,max(0,t/.34)); q=p-1; return 1+2.4*q**3+1.4*q**2
@@ -77,8 +78,8 @@ def main(N,P,TB,TT):
     def shir(t):
         w=SHIR[KT[0][1]]
         for a,k in KT[1:]:
-            if t>a: w=SHIR[k] if any(abs(a+.05-q['t0'])<.12 and t>=q['t0'] for q in P[1:]) else w+(SHIR[k]-w)*(0 if any(abs(a+.05-q['t0'])<.12 for q in P[1:]) else sm((t-a)/(.55 if k!='lico' else .9)))   # на склейке меняем сразу
-        return w/(1+.022*math.sin(2*math.pi*t/9.5))
+            if t>a: w=SHIR[k] if any(abs(a+.05-q['t0'])<.12 and t>=q['t0'] for q in P[1:]) else w+(SHIR[k]-w)*(0 if any(abs(a+.05-q['t0'])<.12 for q in P[1:]) else sm((t-a)/(.8 if k!='lico' else 1.2)))   # на склейке меняем сразу
+        return w/(1+.015*math.sin(2*math.pi*t/9.5))
     posl=[None]; st=[None]; logo=Image.open('/home/claude/p3/kg_big.png').convert('RGBA'); LS=rgba(logo.resize((84,84),Image.LANCZOS))
     ti=Image.new('RGBA',(W,360),(0,0,0,0)); d=ImageDraw.Draw(ti); y=110
     for s,c,z in((C['title'][0],(255,214,40,255),132),(C['title'][1],(255,255,255,255),84)):
