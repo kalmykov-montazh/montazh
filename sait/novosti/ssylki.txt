@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+26.12 Утечка данных Iberia и Ikea | https://kalmykovgroup.com/novosti/2026-12-26-za-rozhdestvo-srazu-2-utechki-kasaetsya-klientov-iberia-i-ik | полная
 25.12 НДС на туристические квартиры | https://kalmykovgroup.com/novosti/2026-12-25-turisticheskie-kvartiry-teper-s-nds-10-s-nedeli-za-700-eto-7 | полная
 25.12 Пенсия в 67 лет с января | https://kalmykovgroup.com/novosti/2026-12-25-na-pensiyu-s-1-yanvarya-v-67-let-a-v-65-pustyat-so-stazhem-3 | полная
 24.12 Оливковое масло у производителей подешевело на 41 | https://kalmykovgroup.com/novosti/2026-12-24-olivkovoe-maslo-u-proizvoditeley-podeshevelo-na-41-za-god | коротко
@@ -38,4 +39,3 @@
 16.12 Приговор по делу Kitchen | https://kalmykovgroup.com/novosti/2026-12-16-byvshemu-ministru-vnutrennih-del-ispanii-dali-12-let | полная
 15.12 ЕЦБ в четверг ждут с повышением ставки до 275 годо | https://kalmykovgroup.com/novosti/2026-12-15-etsb-v-chetverg-zhdut-s-povysheniem-stavki-do-2-75-godovyh-e | коротко
 15.12 Утечка карт Redsys | https://kalmykovgroup.com/novosti/2026-12-15-ataka-na-redsys-zadela-okolo-500-000-bankovskih-kart | полная
-15.12 Инфляция и аренда INE | https://kalmykovgroup.com/novosti/2026-12-15-inflyatsiya-v-ispanii-upala-do-4-pensii-vyrastut-na-3-5 | коротко
