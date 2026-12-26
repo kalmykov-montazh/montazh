@@ -128,3 +128,5 @@
 - 26.12 16:50 | вечер | 💶 26 декабря: С января взнос на пенсии вырастет до 1% с каждой зарплаты | деньги и работа | кошелёк, что изменится в расчётном листке, пример семьи | пункты 2, 3 | COPE, El Folio, Diario de Avisos, El Español | знаков 1846 | проверка: скрипт чисто
 - 26.12 17:30 | экономика ek3: 2 пост(ов): Пособие IMV с 1 января вырастет на 14,1%, для одного человека до 837 € в месяц / Свет в воскресенье 27 декабря оптом примерно вдвое дешевле, чем в субботу | FB5 нет | проверка: скрипт чисто
 - 26.12 17:50 | EN/ES: EN обновил «Spain flights and weather, 27 to 29 December, with fog, wind warnings and your rights» / ES «Vuelo cancelado por niebla, viento o nieve en España: qué te debe la aerolínea» | проверка: скрипт чисто
+- 26.12 19:11 | календарь забастовок: проверен, записей 6, изменилось: saerco-atc, road-january, road-december
+- 26.12 19:11 | EN/ES: EN «Ryanair strike in Portugal 27–28 December: are flights to and from Spain affected?» / ES обновил «Huelgas en Portugal: easyJet cancela 175 vuelos y Ryanair para el 27 y 28 de diciembre» | проверка: скрипт чисто

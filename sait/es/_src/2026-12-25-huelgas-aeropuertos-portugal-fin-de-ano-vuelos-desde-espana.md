@@ -1,25 +1,22 @@
-title: Huelgas en los aeropuertos de Portugal en fin de año: qué pasa si vuelas desde España
-description: Paros de handling de Ryanair el 27 y 28 de diciembre y de tripulantes de easyJet del 30 al 3 de enero. Qué revisar antes de viajar.
+title: Huelgas en Portugal: easyJet cancela 175 vuelos y Ryanair para el 27 y 28 de diciembre
+description: Paro del personal de tierra de Ryanair el 27 y 28 y de easyJet del 30 al 3 de enero. Qué hacer si vuelas desde España a Portugal.
 date: 2026-12-25
 tema: Travel
 kind: news
-cta: flights, car, claim
+cta: flights, claim, car
+updated: 2026-12-26
 ---
-Si vas a pasar el fin de año en Portugal o haces escala allí, revisa las fechas de tu vuelo. El personal de tierra que atiende a Ryanair, de la empresa Groundlink, tiene convocada una huelga el 27 y 28 de diciembre. Los tripulantes de cabina de easyJet con base en Portugal han anunciado paros del 30 de diciembre al 3 de enero.
+Si vas a volar entre España y Portugal en los próximos días, revisa hoy tu reserva en la aplicación de la aerolínea. De los 293 vuelos que easyJet tenía programados en las fechas de su huelga, 175 están cancelados. Ese paro de tripulantes de cabina va del 30 de diciembre al 3 de enero. Antes llega el de Ryanair, porque quienes atienden sus aviones en tierra en Portugal dejan de trabajar este domingo 27 y el lunes 28.
 
-Antes de salir hacia el aeropuerto, mira el estado de tu vuelo en la aplicación de la aerolínea. Si lo cancelan, puedes pedir otro vuelo o el reembolso. Para un viaje desde España, compara también el autobús o el coche, sobre todo si vas a Oporto desde Galicia o al Algarve desde Andalucía.
+Si tu vuelo aparece cancelado, pide otro vuelo o el reembolso, y compara antes de aceptar, porque en fin de año quedan menos plazas. El autobús o un coche de alquiler pueden servirte para llegar a Lisboa u Oporto. Si tienes una conexión a Latinoamérica desde Portugal, conviene viajar con un día de margen y reservar una noche de hotel.
 
-Las convocatorias afectan a los aeropuertos de Lisboa, Oporto y Faro. Además, los trabajadores de Groundlink prevén no hacer horas extra desde el 25 de diciembre hasta el 31 de enero, así que las molestias pueden ir más allá de los dos días de paro.
+El Gobierno portugués fijó servicios mínimos para las dos huelgas. En Ryanair están protegidos 86 vuelos en Lisboa, Oporto, Faro y Funchal, y en easyJet la cifra es de 118. Por su parte, Ryanair asegura que prevé operar con normalidad, aunque ha avisado a los pasajeros de posibles retrasos y cancelaciones.
 
 ## Qué significa para ti
 
-Una convocatoria de huelga no indica qué vuelos concretos se van a cancelar. Conserva tu reserva hasta que la aerolínea te confirme un cambio, porque si la anulas por tu cuenta puedes perder el dinero.
+Cuando una aerolínea cancela tu vuelo, tienes derecho a elegir entre recuperar el dinero o llegar a tu destino por otra vía. Si esperas al nuevo vuelo, te corresponden comida y, si hace falta, alojamiento. Guarda la tarjeta de embarque, los mensajes y los recibos.
 
-Cuando hay una cancelación, la compañía tiene que ofrecerte transporte alternativo o el reembolso. Mientras esperas otro vuelo, también debe darte comida y, si hace falta, hotel. En el caso de easyJet puede corresponder además una indemnización, ya que la huelga es de su propia plantilla, y depende de cuándo te avisen y a qué hora llegues. En los paros de una empresa externa como Groundlink ese pago es más dudoso.
-
-Guarda la tarjeta de embarque, los mensajes y los recibos. Tienes los pasos en nuestra guía sobre la [indemnización por vuelo retrasado](/es/guias/vuelo-retrasado-indemnizacion-600-euros) y el resto de paros en el [calendario de huelgas](/es/guias/huelgas-espana-calendario)
+La indemnización de 250 a 600 euros depende de quién haga la huelga y de cuándo te avisaron. En el caso de easyJet, donde para su propia tripulación, puedes tener derecho a ella si el aviso llegó con menos de 14 días. Los detalles están en nuestra [guía sobre indemnización por vuelo retrasado o cancelado](/es/guias/vuelo-retrasado-indemnizacion-600-euros), y las demás fechas en el [calendario de huelgas](/es/guias/huelgas-espana-calendario).
 
 Fuentes:
-[AirHelp](https://www.airhelp.com/en-int/flight-disruptions/easyjet-ryanair-groundlink-portugal-holiday-strikes-21122026/)
-[WOL](https://www.wol.com/2026/12/20/the-different-airport-strikes-that-will-disrupt-christmas-travel-in-spain/)
-[MyAirAdvocate](https://myairadvocate.com/strikes)
+[Air Journal](https://air-journal.fr/en/2026-12-26-strikes-in-portugal-175-easyjet-flights-already-cancelled-for-new-years-eve-ryanair-affected-from-27-december-5285244.html), [Aeroin](https://aeroin.net/greves-afetam-operacoes-de-empresas-aereas-de-baixo-custo-em-portugal-no-fim-de-ano/), [ECO](https://eco.sapo.pt/2026/12/24/ryanair-e-easyjet-obrigadas-a-fazer-204-voos-na-greve-sindicato-considera-despacho-vergonhoso/), [Hespress](https://en.hespress.com/151812-ryanair-warns-of-flight-disruptions-during-two-day-strike-in-portugal.html)
