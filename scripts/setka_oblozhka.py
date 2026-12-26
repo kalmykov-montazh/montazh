@@ -8,12 +8,21 @@ def maska(im):
     red=(S>200)&(V>185)&((H<5)|(H>172)); yel=(S>225)&(V>225)&(H>22)&(H<31); blu=(S>225)&(V>150)&(H>108)&(H<122)
     return red|yel|blu
 def verh(im):
+    # 26.12.2026: верх обложки теперь может быть с красивым фоном (небо, цветы, фонари). Чтобы яркий фон не приняли за надпись,
+    # идём от жёлтого мазка вверх, пока цвет сплошной, и росчерки ищем не выше 130 точек над главным мазком.
     k=maska(im); r=np.where(k[:900].sum(1)>330)[0]
     if not len(r): return None,None
     glav=int(r[0])                      # верх главного мазка
-    m=k[:glav+1].copy().astype(np.uint8); m=cv2.morphologyEx(m,cv2.MORPH_OPEN,np.ones((5,5)))
+    h=cv2.cvtColor(im,cv2.COLOR_BGR2HSV); yel=(h[...,1]>225)&(h[...,2]>225)&(h[...,0]>22)&(h[...,0]<31)
+    j=np.where(yel[:900].sum(1)>330)[0]
+    if len(j):                          # есть жёлтый мазок: берём только блок, который с ним слитный
+        i=int(np.searchsorted(r,j[len(j)//2]))
+        while i>0 and r[i]-r[i-1]<=45: i-=1
+        glav=int(r[i])
+    v0=max(0,glav-130)
+    m=k[v0:glav+1].copy().astype(np.uint8); m=cv2.morphologyEx(m,cv2.MORPH_OPEN,np.ones((5,5)))
     n,l,st,_=cv2.connectedComponentsWithStats(m)
-    y=[st[i][1] for i in range(1,n) if st[i][2]>70]   # росчерки над мазком
+    y=[v0+st[i][1] for i in range(1,n) if st[i][2]>70]   # росчерки над мазком
     return glav,min(y+[glav])
 def sdelat(im):
     im=cv2.resize(im,(1080,1920),interpolation=cv2.INTER_AREA) if im.shape[:2]!=(1920,1080) else im
