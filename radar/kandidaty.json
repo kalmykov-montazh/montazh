@@ -1,16 +1,36 @@
 {
- "obnovleno": "2026-12-26T18:11Z",
+ "obnovleno": "2026-12-26T18:31Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 7 свежих",
-  "RTVE: 0 подходящих из 35 свежих",
-  "El País: 0 подходящих из 2 свежих",
-  "El Mundo: 1 подходящих из 7 свежих",
-  "20minutos: 1 подходящих из 16 свежих",
+  "EFE: 0 подходящих из 9 свежих",
+  "RTVE: 0 подходящих из 38 свежих",
+  "El País: 0 подходящих из 1 свежих",
+  "El Mundo: 0 подходящих из 5 свежих",
+  "20minutos: 2 подходящих из 19 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "El BOE lo confirma: Transportes licita la rehabilitación de más de 60 kilómetros de la autovía A-6",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-26T18:00Z",
+   "poslednee": "2026-12-26T18:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/motor/actualidad/boe-confirma-transportes-licita-rehabilitacion-mas-60-kilometros-autovia-a6_7076228_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El BOE lo confirma: Transportes licita la rehabilitación de más de 60 kilómetros de la autovía A-6",
+     "ssylka": "https://www.20minutos.es/motor/actualidad/boe-confirma-transportes-licita-rehabilitacion-mas-60-kilometros-autovia-a6_7076228_0.html",
+     "vremya": "2026-12-26T18:00Z"
+    }
+   ]
+  },
   {
    "tema": "Un incendio provoca el derrumbe parcial del tejado de una vivienda en Mutxamel en Nochebuena",
    "izdaniy": 1,
