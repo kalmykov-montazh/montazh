@@ -35,6 +35,8 @@ const shir = u => u.replace('/novosti/img/', '/novosti/img-wide/'); // гори�
 // 24.12.2026: вид заголовка в канале. Дату «23 декабря:» убираем (Telegram сам показывает день, и она была не у всех), первая буква большая.
 // Вместо заголовка целый абзац (21.12, перец из El Corte Inglés) — заголовок первое предложение, остальное уходит в текст
 export function vid(it) {
+  const tg = it.extra && it.extra.tg; // 26.12.2026: Евгений утвердил отдельный текст для канала («@телеграм:» в файле «Новости сайт»), он идёт целиком
+  if (tg && tg.length > 1) return { ...it, title: tg[0], paras: tg.slice(1).map(x => [x]), svoy: true };
   let t = String(it.title || '').trim().replace(/^\d{1,2}\s+(января|февраля|марта|апреля|мая|июня|июля|августа|сентября|октября|ноября|декабря)\s*:\s*/i, ''), paras = it.paras || [];
   const m = t.length > 110 && t.match(/^(.{25,140}?[^\s.!?]{3,})[.!?]\s+([А-ЯЁA-Z«].*)$/s);
   if (m) { t = m[1]; paras = [[m[2]], ...paras]; }
@@ -130,7 +132,7 @@ async function run({ env }) {
     // 17.11.2026 (Евгений: «красивое название, как у Нестеренко»): rich-сообщение — крупный заголовок, фото, текст, ссылка
     const paras = [];
     let len = 0;
-    for (const p of (it.paras || [])) { const t = p.join(' ').trim(); if (!t) continue; if ((len + t.length > 1000 || paras.length >= 4) && paras.length) break; paras.push(t); len += t.length; }
+    for (const p of (it.paras || [])) { const t = p.join(' ').trim(); if (!t) continue; if (!it.svoy && (len + t.length > 1000 || paras.length >= 4) && paras.length) break; paras.push(t); len += t.length; }
     // 17.11.2026 (Евгений выбрал вариант 1): фото 16:9 на всю ширину, крупный заголовок, пустая строка, текст
     // 24.12.2026: только горизонтальная копия. Её нет — ждём или берём горизонтальную из архива, вертикальный оригинал не ставим никогда
     let pic = it.img ? SITE + shir(it.img) : '';

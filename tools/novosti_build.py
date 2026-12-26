@@ -144,11 +144,13 @@ def parse_extra(text):
         t = l.strip()
         low = t.lower()
         if low.startswith('@ua:'): continue   # 26.11.2026: украинский заголовок — не текст статьи
+        if low.startswith('@телеграм'): flush(); cur = []; sec = 'tg'; continue   # 26.12.2026: свой текст для Telegram-канала, первая строка — заголовок
         if low.startswith('@что делать'): flush(); cur = []; sec = 'todo'; continue
         if low.startswith('@подробнее'): flush(); cur = []; sec = 'more'; continue
         if low.startswith('@источники'): flush(); cur = []; sec = 'src'; continue
         if not t:
             flush(); cur = []; continue
+        if sec == 'tg': out.setdefault('tg', []).append(t); continue
         if sec == 'todo': out['todo'].append(t.lstrip('-•–— ').strip())
         elif sec == 'more': cur.append(t)
         elif sec == 'src':
