@@ -109,6 +109,7 @@ details+details{border-top:1px solid var(--line)}summary{cursor:pointer;list-sty
 .art .box{background:var(--bg);border-left:3px solid var(--gold);border-radius:4px;padding:12px 14px;margin-bottom:16px}.art .box p:last-child{margin:0}.art table{width:100%;border-collapse:collapse;margin-bottom:16px;font-size:15px;display:block;overflow-x:auto}.art td,.art th{border:1px solid var(--line);padding:8px 10px;text-align:left}
 .lst{display:grid;gap:12px}.lst .nc+.nc{margin-top:0}.low{max-width:840px;margin:24px auto 0}.low .al{margin-top:10px}.call2{display:grid;grid-template-columns:1fr;gap:8px;margin-top:12px}
 @media(min-width:600px){.lst{grid-template-columns:1fr 1fr}.call2{grid-template-columns:1fr 1fr}.nav.open{grid-template-columns:1fr 1fr 1fr}}
+@media(max-width:389px){.calc{grid-template-columns:68px 114px 1fr}.calc output{padding:0 8px;font-size:15px}}
 @media(max-width:374px){.n{font-size:24px}.calc{grid-template-columns:62px 114px 1fr}.calc output{padding:0 8px;font-size:15px}.bt tbody th,.bt td{padding:0 7px}.cn small{display:none}.opt{font-size:12px}}
 @media(min-width:768px){
 body{font-size:16px;padding-bottom:0}h2{font-size:26px}.hi{height:68px}.logo{font-size:20px}.burger,.bar{display:none}

@@ -69,7 +69,7 @@ $ny = (int)date('n') === 1 && (int)date('j') === 1 ? (int)date('Y') : (int)date(
 og_partner('p-avia.jpg', 'Trip.com', 'Авіаквитки та готелі', 'Рейси з Польщі та житло по всьому світу', '/t.php?s=trip&c=Ja5tTGGB&erid=2Vtzqwjgr3R', 'trip');
 og_partner('p-esim.jpg', 'Airalo', 'eSIM за кордоном', 'Інтернет без роумінгу', '/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB', 'airalo');
 og_partner('p-transfer.jpg', 'Welcome Pickups', 'Трансфер з аеропорту', 'Ціна відома заздалегідь', '/t.php?s=_&c=aOxEJWVl&erid=2VtzqvbScDV', 'welcomepickups');
-og_partner('p-reis.jpg', 'AirHelp', 'Затримали рейс', 'Перевірка компенсації за правилами ЄС', '/t.php?s=airhelp&c=KDGVliyA&erid=2VtzqvkLXuZ', 'airhelp');
+og_partner('p-avto.jpg', 'DiscoverCars', 'Оренда авто в Європі', 'Сотні прокатів в одному пошуку', 'https://www.discovercars.com/?a_aid=kalmykovgroup', 'discovercars');
 ?></div></section>
 
 <section class="read"><div class="nw"><div class="sh"><h2>Чому змінюється курс</h2><a class="all" href="/novyny"><span>Усі новини</span><?= og_ico('arrow-right') ?></a></div><?php og_news_cards($news); ?></div>
