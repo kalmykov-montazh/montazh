@@ -28,6 +28,7 @@ const sends = c => c.filter(x => /^send/.test(x[0])), dels = c => c.filter(x => 
 
 // 1. новости
 const n1 = { ...Object.values(news).filter(x => x.published && x.img).sort((a, b) => RealDate.parse(b.published) - RealDate.parse(a.published))[0], published: '2026-12-22T09:00:00+01:00' };
+if (n1.extra) { n1.extra = { ...n1.extra }; delete n1.extra.tg; } // 26.12.2026: у свежей новости бывает свой текст для канала, образцу он не нужен, проверяется отдельно ниже
 D_NEWS = { a: n1 }; clock('2026-12-22T14:00:00+01:00');
 let st = kv({}), r = await go(N, '/tg/news-sync', st); ok(sends(r.calls).length === 1, 'новость не вышла: ' + r.text);
 ok(dels(r.calls).length === 0, 'робот новостей что-то удаляет или правит сам');
@@ -38,6 +39,7 @@ for (const f of ['get', 'put', 'get put', 'list', 'get put del list']) { st = kv
   if (f !== 'list') ok(sends(r.calls).length === 0, `новости: сбой «${f}», а пост ушёл`); ok(dels(r.calls).length === 0, `новости: сбой «${f}», и робот удаляет посты`); }
 tgOk = false; st = kv({}); r = await go(N, '/tg/news-sync', st); ok(!st.m.has('news:' + n1.slug), 'новость не ушла, а отметка осталась'); tgOk = true;
 D_NEWS = { a: { ...n1, paras: [['@фото-тема: дом'], ...n1.paras] } }; r = await go(N, '/tg/news-sync', kv({})); ok(sends(r.calls).length === 0, 'вышла новость со служебной строкой');
+D_NEWS = { a: { ...n1, extra: { tg: ['Свой заголовок для канала', '@фото-тема: дом', 'Абзац для канала'] } } }; r = await go(N, '/tg/news-sync', kv({})); ok(sends(r.calls).length === 0, 'вышел свой текст для канала со служебной строкой');
 
 // 24.12.2026 (Евгений: «фотография идёт не на всю ширину»): в канал уходит только горизонтальная копия, даже когда своего фото нет
 const pics = c => [...JSON.stringify(sends(c)).matchAll(/<img src=\\"([^"\\]+)/g)].map(m => m[1]);
