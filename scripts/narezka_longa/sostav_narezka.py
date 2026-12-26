@@ -53,5 +53,8 @@ if not tolko_slova:
     else: bad.append('нет final.mp4')
 if not tolko_slova:   # СМЫСЛ (Евгений 23.12.2026 03:48): текст прочитан целиком Claude и вторым читателем
     sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'../smysl')); import smysl; q=smysl.proverit(os.path.basename(D),cfg=C); bad+=[q] if q else []
+if os.path.exists(D+'.json') and not tolko_slova:   # слово по живому на стыке кусков лонга (26.12.2026: «маршрут» → «марш»)
+    sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import rez_tiho; J=json.load(open(D+'.json'))
+    if J.get('kuski') and os.path.exists(J['long']+'/g2.wav'): bad+=rez_tiho.proverit(J)
 for q in vni: print('внимание:',q)
 print('СОСТАВ',os.path.basename(D),'ОК' if not bad else 'НЕ СДАВАТЬ: '+'; '.join(bad)); sys.exit(1 if bad else 0)

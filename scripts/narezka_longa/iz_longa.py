@@ -2,6 +2,8 @@
 # {"papka":"/home/claude/sh/p08","long":"/home/claude/vse","kuski":[[371.6,428.6]]} — секунды ГОТОВОГО лонга. На выходе cam.mp4 (1388×778), L_clean.wav, slova.json — всё в секундах нового куска.
 import sys,os,json,subprocess,numpy as np,soundfile as sf
 C=json.load(open(sys.argv[1]));V=C['long'];O=C['papka'];os.makedirs(O,exist_ok=True);os.chdir(V);sys.path.insert(0,V)
+sys.path.append(os.path.dirname(os.path.realpath(sys.argv[0])));import rez_tiho
+for _q in rez_tiho.proverit(C):sys.exit('СЛОВО СРЕЗАНО '+_q)
 R=json.load(open('rez.json'));TL=json.load(open('tl.json'));B0=TL['body']
 def syr(t):
     t=(t-B0)*1.2

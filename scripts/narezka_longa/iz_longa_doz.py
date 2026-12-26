@@ -4,6 +4,8 @@
 # В папке doz: b.wav, w.wav (звук OBS), rec/{b,w}.json (слова), otd/{b,w0..w3}.mp4 (камера после otd.py), otd/{b,w}cam.wav (звук камеры для сверки)
 import sys,os,json,subprocess,numpy as np,soundfile as sf,cv2
 C=json.load(open(sys.argv[1]));V=C['long'];O=C['papka'];Z=C['doz'];os.makedirs(O,exist_ok=True);os.chdir(V);sys.path.insert(0,V)
+sys.path.append(os.path.dirname(os.path.realpath(sys.argv[0])));import rez_tiho
+for _q in rez_tiho.proverit(C):sys.exit('СЛОВО СРЕЗАНО '+_q)
 R=json.load(open('rez.json'));B0=json.load(open('tl.json'))['body']
 def syr(t):
     t=(t-B0)*1.2
