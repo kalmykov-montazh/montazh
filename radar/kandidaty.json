@@ -1,44 +1,16 @@
 {
- "obnovleno": "2026-12-26T21:13Z",
+ "obnovleno": "2026-12-26T21:33Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 1 подходящих из 9 свежих",
-  "RTVE: 0 подходящих из 61 свежих",
-  "El País: 1 подходящих из 3 свежих",
+  "RTVE: 1 подходящих из 60 свежих",
+  "El País: 1 подходящих из 4 свежих",
   "El Mundo: 1 подходящих из 4 свежих",
-  "20minutos: 1 подходящих из 8 свежих",
+  "20minutos: 0 подходящих из 7 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
-  {
-   "tema": "Vivienda, salarios, cesta de la compra, electricidad... Qué sube y qué baja en 2027",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "El País"
-   ],
-   "pervoe": "2026-12-26T15:19Z",
-   "poslednee": "2026-12-26T19:32Z",
-   "ssylki": [
-    "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/vivienda-salarios-alimentos-electricidad-gas-que-sube-que-baja-2027_7077937_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
-     "ssylka": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
-     "vremya": "2026-12-26T15:19Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Vivienda, salarios, cesta de la compra, electricidad... Qué sube y qué baja en 2027",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/vivienda-salarios-alimentos-electricidad-gas-que-sube-que-baja-2027_7077937_0.html",
-     "vremya": "2026-12-26T19:32Z"
-    }
-   ]
-  },
   {
    "tema": "Netanyahu llama a luchar “hasta que caiga el Gobierno” en una protesta que acaba con disturbios y una autopista cortada en Tel Aviv",
    "izdaniy": 1,
@@ -80,6 +52,26 @@
    ]
   },
   {
+   "tema": "Sorteo de la Lotería Bonoloto del 26/12/2026 - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-26T20:36Z",
+   "poslednee": "2026-12-26T20:36Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS0s3M1Z2a0FtWWE3bTVndm5YSUVNS2ZPWEJvcHZmN1pyZUNucW1SaEl3X2ttU0xVeGdub19sZGN4bzBRNUwzT3lwa1JjNnhRWVVHS1lSd1NQZ1JHb3NiT01WcHFXWG5TbEMzc1NzbEtzUXU4NVhkcGRRUTVtRjdldW0xZXZ0RDZrWkJVa0t6TQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Sorteo de la Lotería Bonoloto del 26/12/2026 - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS0s3M1Z2a0FtWWE3bTVndm5YSUVNS2ZPWEJvcHZmN1pyZUNucW1SaEl3X2ttU0xVeGdub19sZGN4bzBRNUwzT3lwa1JjNnhRWVVHS1lSd1NQZ1JHb3NiT01WcHFXWG5TbEMzc1NzbEtzUXU4NVhkcGRRUTVtRjdldW0xZXZ0RDZrWkJVa0t6TQ?oc=5",
+     "vremya": "2026-12-26T20:36Z"
+    }
+   ]
+  },
+  {
    "tema": "Netanyahu arenga a sus seguidores contra el «Gobierno del engaño» de Eisenkot - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -103,6 +95,26 @@
      "zagolovok": "Netanyahu arenga a sus seguidores contra el «Gobierno del engaño» de Eisenkot - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT0hZdG1qTFJ5R2dOLUNLYlZudnpiZGJlaGx1bTVlak95Z0NuNk5ST0djdDJVeExPbEo0ajA3cnpfMTdGVkpjbXdVWHNpT1JwSlZQcDhlZlhnSWpPdzNfRHRfXzVvT21mNV9TeTQ4eDlMYVhLSWZlRURCck9EYU5GbmlOeXhvNXlBQkZ2RkpVR2JtcnJPMHB0MQ?oc=5",
      "vremya": "2026-12-26T20:03Z"
+    }
+   ]
+  },
+  {
+   "tema": "Vivienda, salarios, cesta de la compra, electricidad... Qué sube y qué baja en 2027",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-26T19:32Z",
+   "poslednee": "2026-12-26T19:32Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/vivienda-salarios-alimentos-electricidad-gas-que-sube-que-baja-2027_7077937_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Vivienda, salarios, cesta de la compra, electricidad... Qué sube y qué baja en 2027",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/vivienda-salarios-alimentos-electricidad-gas-que-sube-que-baja-2027_7077937_0.html",
+     "vremya": "2026-12-26T19:32Z"
     }
    ]
   },
@@ -243,26 +255,6 @@
      "zagolovok": "Rusia se niega a prolongar la tregua navideña y ataca Kiev con misiles balísticos",
      "ssylka": "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html",
      "vremya": "2026-12-26T15:48Z"
-    }
-   ]
-  },
-  {
-   "tema": "Tomar helado después de una operación no acelera la recuperación, pero podría ayudar contra las náuseas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-26T15:20Z",
-   "poslednee": "2026-12-26T15:20Z",
-   "ssylki": [
-    "https://www.20minutos.es/salud/tomar-helado-despues-una-operacion-no-acelera-recuperacion-pero-podria-ayudar-contra-las-nauseas_7077921_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Tomar helado después de una operación no acelera la recuperación, pero podría ayudar contra las náuseas",
-     "ssylka": "https://www.20minutos.es/salud/tomar-helado-despues-una-operacion-no-acelera-recuperacion-pero-podria-ayudar-contra-las-nauseas_7077921_0.html",
-     "vremya": "2026-12-26T15:20Z"
     }
    ]
   }
