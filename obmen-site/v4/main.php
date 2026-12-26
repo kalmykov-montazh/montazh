@@ -22,7 +22,7 @@ $ny = (int)date('n') === 1 && (int)date('j') === 1 ? (int)date('Y') : (int)date(
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title><?= $r ? '$ ' . og_num($r['USD']['buy'], 'USD') . ' / ' . og_num($r['USD']['sell'], 'USD') . ' — ' : '' ?>Обмін валют Харків на Гагаріна: курс долара, євро, злотого</title>
+<title><?= $r ? '$ ' . og_num($r['USD']['buy'], 'USD') . ' / ' . og_num($r['USD']['sell'], 'USD') . ' — ' : '' ?><?= og_t('Обмін валют Харків на Гагаріна: курс долара, євро, злотого', 'Обмен валют Харьков на Гагарина: курс доллара, евро, злотого') ?></title>
 <meta name="description" content="Обмін валют у Харкові на Гагаріна, 41/2: курс долара, євро і злотого онлайн, оптові курси від $500. Щодня 09:00–18:45, окрема кімната, паркування">
 <link rel="canonical" href="https://obmen-gagarina.site/">
 <link rel="alternate" hreflang="uk" href="https://obmen-gagarina.site/">
