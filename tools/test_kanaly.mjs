@@ -17,9 +17,10 @@ const clock = iso => { T0 = RealDate.parse(iso); globalThis.Date = class extends
 const kv = (init, fail = '') => { const m = new Map(Object.entries(init)); const f = op => { if (fail.includes(op)) throw new Error('KV ' + op); };
   return { m, get: async (k, t) => { f('get'); const v = m.get(k); return v == null ? null : t === 'json' ? JSON.parse(v) : v; }, put: async (k, v) => { f('put'); m.set(k, String(v)); }, delete: async k => { f('del'); m.delete(k); },
     getWithMetadata: async k => ({ value: m.get(k) ?? null }), list: async ({ prefix = '' } = {}) => { f('list'); return { keys: [...m.keys()].filter(k => k.startsWith(prefix)).map(name => ({ name })), list_complete: true }; } }; };
+globalThis.PAUZA_FOTO = 0; let bezFoto = () => false; // bezFoto(тело) — Telegram «не нашёл» фото
 let calls = [], tgOk = true, D_NEWS = news, D_ECON = econ, D_WEEK = {};
 globalThis.fetch = async (u, o = {}) => { u = String(u);
-  if (u.includes('api.telegram.org')) { calls.push([u.split('/').pop(), typeof o.body === 'string' ? JSON.parse(o.body) : {}]); return new Response(JSON.stringify(tgOk ? { ok: true, result: { message_id: 1000 + calls.length } } : { ok: false, description: 'проба' })); }
+  if (u.includes('api.telegram.org')) { calls.push([u.split('/').pop(), typeof o.body === 'string' ? JSON.parse(o.body) : {}]); if (/sendRich|sendPhoto/.test(u) && bezFoto(o.body)) return new Response(JSON.stringify({ ok: false, description: 'Bad Request: RICH_MESSAGE_PHOTO_NO_MEDIA_FOUND' })); return new Response(JSON.stringify(tgOk ? { ok: true, result: { message_id: 1000 + calls.length } } : { ok: false, description: 'проба' })); }
   if (o.method === 'HEAD') return new Response(''); if (u.includes('nedelya/_data')) return new Response(JSON.stringify(D_WEEK)); if (u.includes('ekonomika/_data')) return new Response(JSON.stringify(D_ECON)); if (u.includes('novosti/_data')) return new Response(JSON.stringify(D_NEWS)); return new Response('{}', { status: 404 }); };
 globalThis.caches = { default: { match: async () => null, put: async () => {} } };
 async function go(mod, url, store) { calls = []; const env = { TG_TOKEN: 'T', NEWS_CHANNEL: '@ispaniya_zakony', ADMIN_USERNAME: 'z', BOT_KV: store };
@@ -77,6 +78,16 @@ r = await go(E, '/tg/econ-sync?teaser=1', st); ok(sends(r.calls).length === 0, '
 for (const f of ['get', 'put', 'get put']) { r = await go(E, '/tg/econ-sync?teaser=1', kv({}, f)); ok(sends(r.calls).length === 0, `экономика: сбой «${f}», а пост ушёл`); }
 tgOk = false; st = kv({}); await go(E, '/tg/econ-sync', st); ok(!st.m.has('econ:' + e1.slug), 'экономика не ушла, а отметка осталась'); tgOk = true;
 D_ECON = [{ ...e1, paras: ['@фото-тема: дом', ...e1.paras] }]; r = await go(E, '/tg/econ-sync', kv({})); ok(sends(r.calls).length === 0, 'вышла экономика со служебной строкой');
+
+// 26.12.2026: пост про свет вышел без фото (картинка ещё не открылась у Telegram). Один сбой — вторая попытка, полный сбой — пост ждёт, текстом без фото не выходит
+const sFotom = c => sends(c).every(x => x[0] === 'sendPhoto' ? x[1].photo : /<img src=/.test((x[1].rich_message || {}).html || ''));
+for (const [imya, mod, url, klyuch] of [['экономика', E, '/tg/econ-sync', 'econ:' + e1.slug], ['новость', N, '/tg/news-sync', 'news:' + n1.slug]]) {
+  D_ECON = [e1]; D_NEWS = { a: n1 }; let raz = 0; bezFoto = () => raz++ === 0; st = kv({}); r = await go(mod, url, st);
+  ok(sends(r.calls).length === 2 && st.m.has(klyuch) && sFotom(r.calls), imya + ': после одного сбоя фото пост не вышел со второй попытки ' + r.text);
+  bezFoto = () => true; st = kv({}); r = await go(mod, url, st);
+  ok(!st.m.has(klyuch) && sFotom(r.calls), imya + ': фото нет совсем, а пост вышел без него ' + r.text);
+  bezFoto = () => false; r = await go(mod, url, st); ok(st.m.has(klyuch), imya + ': после сбоя фото пост не вышел на следующем заходе ' + r.text); }
+{ bezFoto = () => false; const e2 = { ...e1, slug: 'vtoroy' }; D_ECON = [e1, e2]; st = kv({ ['efail:' + e1.slug]: '1' }); await go(E, '/tg/econ-sync', st); ok(st.m.has('econ:vtoroy'), 'экономика: пост без фото держит всю очередь'); D_ECON = [e1]; }
 
 // 3. бот: напоминания людям
 clock('2026-12-22T11:00:00Z'); const chel = { 'u:1': JSON.stringify({ id: '1', guides: ['chek'], c1: T0 - 1000, first: '2026-12-01' }) };

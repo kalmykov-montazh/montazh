@@ -4,6 +4,21 @@
 // хранилище не ответило — ничего не публикуем, попробуем через 20 минут. Отметку ставим ДО отправки.
 export const strogo = env => (env.BOT_KV && env.BOT_KV.strict) || env.BOT_KV;
 export const stop = e => new Response('хранилище не ответило, ничего не публикую: ' + (e && e.message), { status: 503 });
+// 26.12.2026: пост про свет вышел в канал без фото. Telegram взял картинку сразу после выкладки и ответил NO_MEDIA_FOUND,
+// а запасной вариант отправил один текст. Теперь пробуем фото по очереди с паузой. Ни одно не прошло — ok:false, пост ждёт следующего захода.
+// poslat(адрес) → ответ Telegram. Ошибка не про фото — сразу выходим, другое фото не поможет
+export async function sFoto(poslat, pics, pauza = globalThis.PAUZA_FOTO ?? 5000) {
+  let r = { ok: false, description: 'нет ни одного фото' }; const err = [];
+  for (const p of pics.filter(Boolean)) {
+    if (err.length) await new Promise(f => setTimeout(f, pauza));
+    r = await poslat(p);
+    if (r.ok) break;
+    err.push(r.description);
+    if (!/photo|media|image|url|webpage/i.test(r.description || '')) break;
+  }
+  return { ...r, err };
+}
+export const zanovo = u => u && u + (u.includes('?') ? '&' : '?') + 'v=' + Date.now(); // тот же файл новым адресом: Telegram помнит неудачу по старому
 // Пост сломан? Возвращает причину или пустую строку. Проверка на всех прошлых постах — tools/test_kanaly.mjs
 export function slomano(title, paras) {
   const t = String(title || '').trim(), ps = (paras || []).map(p => String(Array.isArray(p) ? p.join(' ') : p || '').trim()).filter(Boolean);

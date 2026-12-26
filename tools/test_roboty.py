@@ -16,6 +16,20 @@ for n, dop in enumerate(['', '\nВторая строка.', '\nВторая.\n�
 m, t, p = e.parse('@значок: 🛒\n@тизер: Первая.\nВторая.\n\nЗаголовок поста\n\nПервый абзац.\n\nВторой абзац')
 if t != 'Заголовок поста' or m['тизер'] != 'Первая. Вторая.':
     bad.append(f'анонс последней строкой ломает пост: «{t}»')
+# 26.12.2026: пост про свет, просили «дома», а робот взял ночной велосипед с меткой «кража велосипеда»
+import tempfile  # noqa: E402
+_T = {'velo.jpg': ['валенсия', 'велосипед', 'кража велосипеда', 'ночь', 'улица'], 'more.jpg': ['валенсия', 'море', 'закат'], 'dom.jpg': ['дом']}
+_sp = Path(tempfile.mkdtemp()) / 'foto.txt'
+_run, _lt = e.subprocess.run, e._load_tags
+e._load_tags, e.subprocess.run = (lambda: _T), (lambda *a, **k: None)
+for _n in range(12):
+    if (_g := e.pick_photo(_sp if _sp.write_text('\n'.join(_T)) else _sp, [], {'фото-тема': 'дома'}, 'Счёт за свет предлагают снизить', ['x'])) is None or _g[0] == 'velo.jpg':
+        bad.append(f'экономика: к посту про свет выбрано фото {_g}'); break
+if e.pick_photo(_sp, [], {}, 'В Валенсии выросло число краж велосипедов', ['x'])[0] != 'velo.jpg':
+    bad.append('экономика: к новости про кражи не берётся фото с меткой «кража»')
+e._load_tags, e.subprocess.run = _lt, _run
+if not {'дом', 'улица', 'город', 'площадь'} <= e._metki('дома, улицы города, площади'):
+    bad.append('экономика: просьба «дома, улицы города» не превращается в метки фото')
 for f in sorted((ROOT / 'ekonomika/vhod').glob('*.txt')):
     m, t, p = e.parse(f.read_text('utf-8'))
     if not t or not p or t.startswith('@') or any(x.startswith('@') for x in p) or t in m.get('тизер', '').split('. ')[1:]:

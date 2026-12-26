@@ -1,5 +1,5 @@
 import { pickAd, channelFoot, READ_EMO } from '../../_kg/ads.js';
-import { strogo, stop, slomano } from '../../_kg/strogo.js';
+import { strogo, stop, slomano, sFoto, zanovo } from '../../_kg/strogo.js';
 import { livePrice, priceShown } from '../../_kg/bilety.js';
 // Новости сайта → Telegram-канал новостей (17.11.2026, решение Евгения: в канал идут ВСЕ новости, что вышли в Facebook и на сайт — обычно 2–3, бывает 4; по воскресеньям вечером — итог недели).
 // Вызывает задача novosti-sait.yml после каждой сборки сайта: GET https://kalmykovgroup.com/tg/news-sync
@@ -143,27 +143,17 @@ async function run({ env }) {
       pic = '';
     }
     if (!pic) pic = poolPic(data, it.slug) || SITE + '/og.jpg';
-    const html = (pic ? `<img src="${pic}"/>` : '') + `<h2>${rubric(it)} ${esc(it.title)}</h2><p>\u00a0</p>` +
+    const pics = [pic, zanovo(pic), poolPic(data, it.slug + '2')];
+    const htmlS = p => `<img src="${p}"/><h2>${rubric(it)} ${esc(it.title)}</h2><p>\u00a0</p>` +
       `<p>${paras.map(esc).join('<br/><br/>')}<br/><br/>${READ_EMO} <b>${link}</b><br/><br/>${channelFoot(svcAd, 'nov', LINKS)}</p>`;
     await KV.put('news:' + it.slug, 'идёт'); // отметка до отправки: не записалась — не публикуем
-    r = await (await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/sendRichMessage`, {
-      method: 'POST', headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ chat_id: env.NEWS_CHANNEL, rich_message: { html } }),
-    })).json();
-    if (!r.ok) posted.push('rich не вышел: ' + r.description);
-    if (r.ok) {} else if (pic) {
+    const tgs = (m, b) => fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/${m}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: env.NEWS_CHANNEL, ...b }) }).then(x => x.json());
+    r = await sFoto(p => tgs('sendRichMessage', { rich_message: { html: htmlS(p) } }), pics);
+    if (!r.ok) { // запасной вид тоже только с фото. Не вышло и так — новость ждёт следующего захода
+      posted.push('rich не вышел: ' + r.err.join(' | '));
       const head = `<b>${esc(it.title)}</b>\n\n`;
       const caption = head + esc(short(it.paras || [], 1000 - head.length - 70 - foot.length)) + '\n\n' + READ_EMO + ' <b>' + link + '</b>' + foot;
-      r = await (await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/sendPhoto`, {
-        method: 'POST', headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ chat_id: env.NEWS_CHANNEL, photo: pic, caption, parse_mode: 'HTML' }),
-      })).json();
-    } else {
-      const text = `<b>${esc(it.title)}</b>\n\n${esc(short(it.paras || []))}\n\n${READ_EMO} <b>${link}</b>${foot}`;
-      r = await (await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/sendMessage`, {
-        method: 'POST', headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ chat_id: env.NEWS_CHANNEL, text, parse_mode: 'HTML', link_preview_options: { is_disabled: true } }),
-      })).json();
+      r = await sFoto(p => tgs('sendPhoto', { photo: p, caption, parse_mode: 'HTML' }), [pics[2], pics[0]]);
     }
     if (r.ok) { if (!sad) { await env.BOT_KV.put('adlast', ad[3]); await env.BOT_KV.put('adrota', String(ad[2])); await priceShown(env, ad, 'nov'); } if (!isRedo) { lastAt = now; await env.BOT_KV.put('nlast', String(now), { expirationTtl: 2 * 86400 }); } await env.BOT_KV.put('news:' + it.slug, day); await env.BOT_KV.put('msg:' + it.slug, String(r.result.message_id), { expirationTtl: 60 * 86400 }); if (!isRedo) done++; await env.BOT_KV.put('nday:' + day, String(done), { expirationTtl: 3 * 86400 }); posted.push(it.slug); }
     else { await env.BOT_KV.delete('news:' + it.slug); posted.push('ошибка: ' + r.description); }
@@ -183,12 +173,12 @@ async function run({ env }) {
         const wide = shir(cand);
         if ((await fetch(wide, { method: 'HEAD' })).ok) { wpic = wide; break; }
       }
-      const html = nedelyaHtml(w, ad, wpic || SITE + '/og.jpg');
+      wpic = wpic || SITE + '/og.jpg';
       await KV.put('week:' + day, 'идёт', { expirationTtl: 8 * 86400 });
-      const r = await (await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/sendRichMessage`, {
+      const r = await sFoto(p => fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/sendRichMessage`, {
         method: 'POST', headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ chat_id: env.NEWS_CHANNEL, rich_message: { html } }),
-      })).json();
+        body: JSON.stringify({ chat_id: env.NEWS_CHANNEL, rich_message: { html: nedelyaHtml(w, ad, p) } }),
+      }).then(x => x.json()), [wpic, zanovo(wpic), poolPic(data, 'week4' + day)]);
       if (r.ok) {
         await env.BOT_KV.put('week:' + day, '1', { expirationTtl: 8 * 86400 });
         await env.BOT_KV.put('chan:last', String(now), { expirationTtl: 3 * 86400 });

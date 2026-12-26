@@ -1,5 +1,5 @@
 import { pickAd, channelFoot } from '../../_kg/ads.js';
-import { strogo, stop, slomano } from '../../_kg/strogo.js';
+import { strogo, stop, slomano, sFoto, zanovo } from '../../_kg/strogo.js';
 import { livePrice, priceShown } from '../../_kg/bilety.js';
 // Канал «Испания: экономика и цены | Kalmykov Group» — t.me/ispaniya_ekonomika (решение Евгения 28.11.2026).
 // Очередь — sait/ekonomika/_data.json (собирает .github/workflows/ekonomika.yml из постов задачи Claude).
@@ -48,14 +48,22 @@ async function run({ env, request }) {
   const KV = strogo(env); // отметки «вышло»: сбой хранилища останавливает публикацию
   const now = Date.now();
   const data = await (await fetch(RAW + 'ekonomika/_data.json?t=' + now, { cf: { cacheTtl: 0 } })).json().catch(() => []);
+  // РАЗОВОЕ 26.12.2026: фото в вышедший пост про свет, убрать сегодня же
+  if (new URL(request.url).searchParams.get('check') === 'foto2612') {
+    const x = data.find(y => y.file === '2026-12-26_2133_svet-reguliruemaya-chast-scheta-2027.txt'), id = Number(await KV.get('emsg:' + x.slug));
+    if (!id) return new Response('нет номера поста');
+    const r = await sFoto(p => tg(env, 'editMessageText', { chat_id: ECON, message_id: id, rich_message: { html: postHtml(x, p, pickAd('', '', 0, true, 'priehal')) } }), [RAW + x.img, zanovo(RAW + x.img)]);
+    return new Response(JSON.stringify({ id, ok: r.ok, d: r.description, err: r.err, img: x.img }));
+  }
   const day = new Date(now + 3600e3).toISOString().slice(0, 10); // день по Испании (зима)
   let done = parseInt(await KV.get('eday:' + day) || '0', 10);
   const lastAt = parseInt(await KV.get('elast') || '0', 10);
   const log = [];
   // Очередь: самый старый неопубликованный пост за последние 2 суток
   const queue = data.filter(it => now - Date.parse(it.added) < 48 * 3600e3);
-  let it = null;
-  for (const x of queue) { if (broken(x)) { log.push('сломан, не выпускаю: ' + x.slug + ' (' + broken(x) + ')'); continue; } if (!(await KV.get('econ:' + x.slug))) { it = x; break; } }
+  let it = null, zhdet = null; // zhdet — недавно не вышел (фото не загрузилось): пропускает вперёд остальных
+  for (const x of queue) { if (broken(x)) { log.push('сломан, не выпускаю: ' + x.slug + ' (' + broken(x) + ')'); continue; } if (await KV.get('econ:' + x.slug)) continue; if (await KV.get('efail:' + x.slug)) { zhdet = zhdet || x; continue; } it = x; break; }
+  it = it || zhdet;
   if (!it) log.push('очередь пуста');
   else if (now - lastAt < GAP) log.push('ждёт перерыв: ' + it.slug);
   else if (done >= PER_DAY) log.push('дневной предохранитель');
@@ -66,16 +74,14 @@ async function run({ env, request }) {
     const pic = it.img ? RAW + it.img : await poolPic(data, it.slug);
     // 20.12.2026 (Евгений): низ в две строки — реклама и «Новости · Экономика · Сайт»
     const foot = footEk(ad);
-    const html = postHtml(it, pic, ad);
     await KV.put('econ:' + it.slug, 'идёт', { expirationTtl: 30 * 86400 }); // отметка до отправки: не записалась — не публикуем
-    let r = await tg(env, 'sendRichMessage', { chat_id: ECON, rich_message: { html } });
+    const pics = [pic, zanovo(pic), await poolPic(data, it.slug + '2')];
+    let r = await sFoto(p => tg(env, 'sendRichMessage', { chat_id: ECON, rich_message: { html: postHtml(it, p, ad) } }), pics);
     if (!r.ok) {
-      log.push('rich не вышел: ' + r.description);
-      const footTxt = foot.replace(/<br\/>/g, '\n');
-      const text = `${emo} <b>${esc(it.title.toUpperCase())}</b>\n\n${(it.paras || []).map(md).join('\n\n')}\n\n${footTxt}`;
-      r = pic && text.length <= 1024
-        ? await tg(env, 'sendPhoto', { chat_id: ECON, photo: pic, caption: text, parse_mode: 'HTML' })
-        : await tg(env, 'sendMessage', { chat_id: ECON, text, parse_mode: 'HTML', link_preview_options: { is_disabled: true } });
+      log.push('rich не вышел: ' + r.err.join(' | '));
+      const text = `${emo} <b>${esc(it.title.toUpperCase())}</b>\n\n${(it.paras || []).map(md).join('\n\n')}\n\n${foot.replace(/<br\/>/g, '\n')}`;
+      // без фото не выпускаем никогда: длинный текст в подпись не влезает, тогда ждём следующего захода
+      if (text.replace(/<[^>]+>/g, '').length <= 1024) r = await sFoto(p => tg(env, 'sendPhoto', { chat_id: ECON, photo: p, caption: text, parse_mode: 'HTML' }), [pics[2], pics[0]]);
     }
     if (r.ok) {
       await env.BOT_KV.put('econ:' + it.slug, day, { expirationTtl: 30 * 86400 });
@@ -85,7 +91,7 @@ async function run({ env, request }) {
       await env.BOT_KV.put('eday:' + day, String(done + 1), { expirationTtl: 3 * 86400 });
       log.push('вышел: ' + it.slug);
       if (it.news && !(await KV.get('eteaser:' + day))) await env.BOT_KV.put('eteaser-wait', it.slug, { expirationTtl: 86400 });
-    } else { await env.BOT_KV.delete('econ:' + it.slug); log.push('ошибка: ' + r.description); }
+    } else { await env.BOT_KV.put('efail:' + it.slug, '1', { expirationTtl: 6 * 3600 }); await env.BOT_KV.delete('econ:' + it.slug); log.push('не вышел, ждёт следующего захода: ' + it.slug + ' (' + r.description + ')'); }
   }
   // Тизер в канал новостей: не чаще 1 в день и не ближе 40 минут к последней новости того канала
   const wait = await KV.get('eteaser-wait');
@@ -105,9 +111,8 @@ async function run({ env, request }) {
       // 30.11.2026 (Евгений): в канале новостей всё с фото — анонс с картинкой поста экономики, нет её — общая og.jpg
       let tpic = (await poolPic(data, t.slug)) || SITE + '/og.jpg';
       if (t.img && (await fetch(RAW + t.img, { method: 'HEAD' })).ok) tpic = RAW + t.img;
-      const html = teaserHtml(t, mid, tpic);
       await KV.put('eteaser:' + day, wait, { expirationTtl: 3 * 86400 });
-      let r = await tg(env, 'sendRichMessage', { chat_id: env.NEWS_CHANNEL, rich_message: { html } });
+      let r = await sFoto(p => tg(env, 'sendRichMessage', { chat_id: env.NEWS_CHANNEL, rich_message: { html: teaserHtml(t, mid, p) } }), [tpic, zanovo(tpic), await poolPic(data, t.slug + '2')]);
       if (!r.ok) r = await tg(env, 'sendPhoto', { chat_id: env.NEWS_CHANNEL, parse_mode: 'HTML', photo: tpic,
         caption: `${t.emo || '💶'} <b>${esc(t.title)}</b>\n\n${md(teaser)}\n\n${teaserLinks(mid).replace(/<br\/>/g, '\n')}` });
       if (r.ok) { await env.BOT_KV.put('eteaser:' + day, wait, { expirationTtl: 3 * 86400 }); await env.BOT_KV.put('eteaser-at', String(now), { expirationTtl: 30 * 86400 }); await env.BOT_KV.delete('eteaser-wait'); log.push('тизер в новости: ' + wait); }
