@@ -1,0 +1,147 @@
+<?php
+// Спільний вигляд сайту (26.12.2026, дизайн v4): шапка, табло, підвал, свята. Стилі — site.css, скрипт — site.js, іконки — ico.svg
+require_once __DIR__ . '/news_lib.php';
+const OG_FEST = 'auto'; // святкове оформлення: 'auto' — за датою, 'off' — вимкнено
+const OG_TG = 'https://t.me/+osaN6D0LEPBlNzA6';
+const OG_TEL1 = '+380503130002';
+const OG_TEL2 = '+380684580002';
+const OG_NAMES = ['USD' => 'Долар', 'EUR' => 'Євро', 'PLN' => 'Злотий', 'EURUSD' => 'Крос-курс'];
+
+function og_ru() { return defined('NEWS_LANG') && NEWS_LANG === 'ru'; }
+function og_v($f) { return '/' . $f . '?v=' . (int)@filemtime(__DIR__ . '/' . $f); }
+function og_ico($n, $c = '') { return '<svg class="i' . ($c ? ' ' . $c : '') . '" aria-hidden="true"><use href="' . og_v('ico.svg') . '#' . $n . '"/></svg>'; }
+function og_num($v, $k) { return number_format((float)$v, $k === 'EURUSD' ? 3 : 2, '.', ''); }
+
+function og_flag($k) {
+    if ($k === 'USD') return '<svg class="fl" viewBox="0 0 30 20" aria-hidden="true"><path fill="#fff" d="M0 0h30v20H0z"/><path stroke="#B22234" stroke-width="1.54" d="M0 .77h30M0 3.85h30M0 6.92h30M0 10h30M0 13.08h30M0 16.15h30M0 19.23h30"/><path fill="#3C3B6E" d="M0 0h12v10.77H0z"/></svg>';
+    if ($k === 'PLN') return '<svg class="fl" viewBox="0 0 30 20" aria-hidden="true"><path fill="#fff" d="M0 0h30v10H0z"/><path fill="#DC143C" d="M0 10h30v10H0z"/></svg>';
+    if ($k === 'EUR') { $s = ''; for ($i = 0; $i < 12; $i++) { $a = $i * M_PI / 6; $s .= '<circle cx="' . round(15 + 6 * sin($a), 2) . '" cy="' . round(10 - 6 * cos($a), 2) . '" r="1"/>'; }
+        return '<svg class="fl" viewBox="0 0 30 20" aria-hidden="true"><path fill="#039" d="M0 0h30v20H0z"/><g fill="#FC0">' . $s . '</g></svg>'; }
+    return '<svg class="fl" viewBox="0 0 30 20" aria-hidden="true"><path fill="#34465E" d="M0 0h30v20H0z"/><text x="15" y="14.4" font-size="11" font-weight="700" text-anchor="middle" fill="#fff" font-family="Arial">€/$</text></svg>';
+}
+
+// Останній курс попереднього дня — для стрілочок
+function og_prev() {
+    $h = json_decode((string)@file_get_contents(__DIR__ . '/_data/rates_hist.json'), true);
+    if (!is_array($h)) return [];
+    $today = date('Y-m-d'); $p = [];
+    foreach ($h as $x) { if (empty($x['t']) || substr($x['t'], 0, 10) >= $today) continue;
+        foreach (['USD', 'EUR', 'PLN', 'EURUSD'] as $k) if (isset($x[$k][1])) $p[$k] = [(float)$x[$k][0], (float)$x[$k][1]]; }
+    return $p;
+}
+
+function og_fest() {
+    if (OG_FEST === 'off') return null;
+    $m = (int)date('n'); $d = (int)date('j'); $k = '';
+    if ($m === 12 && $d >= 24 && $d <= 26) $k = 'xm';
+    elseif ($m === 12 || ($m === 11 && $d >= 28)) $k = 'ny1';
+    elseif ($m === 1 && $d <= 7) $k = 'ny2';
+    elseif ($m === 8 && ($d === 23 || $d === 24)) $k = 'ind';
+    else { $y = (int)date('Y'); $a = $y % 4; $b = $y % 7; $c = $y % 19; $e1 = (19 * $c + 15) % 30; $f = (2 * $a + 4 * $b - $e1 + 34) % 7;
+        $mm = intdiv($e1 + $f + 114, 31); $dd = ($e1 + $f + 114) % 31 + 1; $t = (int)round((strtotime(date('Y-m-d')) - mktime(0, 0, 0, $mm, $dd + 13, $y)) / 86400);
+        if ($t >= -1 && $t <= 1) $k = 'ea'; }
+    if (isset($_GET['fest']) && in_array($_GET['fest'], ['xm', 'ny1', 'ny2', 'ind', 'ea'], true)) $k = $_GET['fest'];
+    $T = ['xm' => ['Щасливого Різдва!', 'Счастливого Рождества!'], 'ny1' => ['З Наступаючим!', 'С Наступающим!'], 'ny2' => ['З Новим Роком!', 'С Новым Годом!'],
+          'ind' => ['З Днем Незалежності!', 'С Днём Независимости!'], 'ea' => ['Христос Воскрес!', 'Христос Воскресе!']];
+    return $k ? ['k' => $k, 't' => $T[$k][og_ru() ? 1 : 0], 'g' => in_array($k, ['xm', 'ny1', 'ny2'], true)] : null;
+}
+
+function og_head() { ?>
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#14243A">
+<link rel="preload" href="/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="<?= og_v('site.css') ?>">
+<?php }
+
+function og_header() { $f = og_fest(); ?>
+<header class="hd"><div class="w hi">
+<a class="logo" href="/"><b>ОБМІН</b> <span>ГАГАРІНА</span></a>
+<nav class="nav" id="nav"><a href="/kurs-dolara-kharkiv">Курс долара</a><a href="/kurs-yevro-kharkiv">Курс євро</a><a href="/kurs-zlotoho-kharkiv">Курс злотого</a><a href="/novyny">Новини</a><a href="/korysne">Корисне</a><a href="/poyizdky">Поїздки</a><a href="/#kontakty">Контакти</a></nav>
+<div class="hbtns"></div>
+<button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="nav"><?= og_ico('menu') ?></button>
+</div></header>
+<?php if ($f): ?><div class="fest" data-noi18n="1"><?php if ($f['g']): ?><div class="gil" aria-hidden="true"></div><?php endif; ?><p class="w"><span><?= e($f['t']) ?></span> <span class="mn"><?= og_ru() ? 'Мирного неба Харькову' : 'Мирного неба Харкову' ?></span></p></div>
+<?php endif; }
+
+function og_info($h1) { $t = $h1 ? 'h1' : 'p'; ?>
+<div class="info"><div class="w">
+<<?= $t ?> class="ad"><span class="a1">Обмін валют Харків</span> <a href="/#kontakty"><?= og_ico('map-pin') ?><span>Аерокосмічний просп. (Гагаріна), 41/2</span></a></<?= $t ?>>
+<p class="st"><span class="hr"><span>Щодня</span> 09:00–18:45</span><span id="hours-status" class="stb" data-noi18n="1"></span></p>
+</div></div>
+<?php }
+
+// Табло курсу. $calc — рядок калькулятора
+function og_board($calc = true, $title = 'Курси валют') { $r = current_rates(); $p = og_prev(); ?>
+<section class="board" id="kurs">
+<div class="bh"><h2><?= $title ?></h2><span class="opt">опт від $500</span><button type="button" class="shr" id="share-btn" aria-label="Поділитися курсом"><?= og_ico('share-2') ?></button></div>
+<p class="upd"><?= og_ico('refresh-cw') ?><span id="last-updated"><?= !empty($r['updated']) ? 'Оновлено: ' . e($r['updated']) : '' ?></span></p>
+<table class="bt"><thead><tr><th>Валюта</th><th>Купівля</th><th>Продаж</th></tr></thead><tbody>
+<?php foreach (OG_NAMES as $k => $nm): ?>
+<tr><th scope="row"><?= og_flag($k) ?><span class="cn"><b><?= $k === 'EURUSD' ? 'EUR/USD' : $k ?></b><small><?= $nm ?></small></span></th>
+<?php foreach (['buy', 'sell'] as $i => $s): $v = $r[$k][$s] ?? null; $pv = $p[$k][$i] ?? null; $d = ($v !== null && $pv !== null) ? round($v - $pv, 3) : 0; ?>
+<td data-k="<?= $k ?>" data-s="<?= $s ?>"<?= $pv !== null ? ' data-p="' . $pv . '"' : '' ?>><b class="n"><?= $v !== null ? og_num($v, $k) : '—' ?></b><small class="d<?= $d > 0 ? ' up' : ($d < 0 ? ' dn' : '') ?>"><?= $d ? ($d > 0 ? '▲ ' : '▼ ') . og_num(abs($d), $k) : '' ?></small></td>
+<?php endforeach; ?></tr>
+<?php endforeach; ?>
+</tbody></table>
+<p class="cond">Менше $500: купівля на 0,10 грн дешевше, продаж на 0,10 грн дорожче</p>
+<?php if ($calc): ?>
+<div class="calc"><input id="ca" type="text" inputmode="decimal" value="1000" aria-label="Сума"><select id="cf" aria-label="Напрямок обміну"><option value="USD_buy">USD → грн</option><option value="EUR_buy">EUR → грн</option><option value="PLN_buy">PLN → грн</option><option value="USD_sell">грн → USD</option><option value="EUR_sell">грн → EUR</option><option value="PLN_sell">грн → PLN</option></select><output id="cr" for="ca cf" data-noi18n="1">—</output></div>
+<?php endif; ?>
+</section>
+<?php }
+
+function og_call() { ?>
+<aside class="side">
+<div class="fix"><?= og_ico('lock') ?><p><b>Зафіксуємо курс на 1 годину</b><span>Зателефонуйте й приїжджайте за цей час</span></p></div>
+<ol class="fxs"><li>Подивіться курс у табло</li><li>Зателефонуйте й назвіть суму</li><li>Уточніть, чи є потрібна валюта</li><li>Приїжджайте протягом години</li></ol>
+<a class="btn gold" href="tel:<?= OG_TEL1 ?>"><?= og_ico('phone') ?><span>Зателефонувати</span> 050 313 00 02</a>
+<a class="tel2" href="tel:<?= OG_TEL2 ?>"><span>Другий номер:</span> 068 458 00 02</a>
+<a class="btn tgb" href="<?= OG_TG ?>" target="_blank" rel="noopener"><?= og_ico('tg') ?><span>Курс у Telegram</span></a>
+</aside>
+<?php }
+
+function og_chart($k = 'USD') { ?>
+<section class="card chart" id="chart" data-c="<?= $k ?>" hidden>
+<div class="sh"><h2>Як змінювався курс</h2><div class="tabs" id="ch-ccy"><button type="button" data-v="USD">Долар</button><button type="button" data-v="EUR">Євро</button><button type="button" data-v="PLN">Злотий</button></div><div class="tabs" id="ch-per"><button type="button" data-v="7">Тиждень</button><button type="button" data-v="31" class="on">Місяць</button><button type="button" data-v="366">Рік</button></div></div>
+<div class="cv" id="ch-box" data-noi18n="1"></div>
+<div class="lg" data-noi18n="1" id="ch-lg"></div>
+</section>
+<?php }
+
+function og_footer($ad = '') { ?>
+<footer class="ft"><div class="w">
+<div class="fc"><p class="logo"><b>ОБМІН</b> <span>ГАГАРІНА</span></p><p>Харків, Аерокосмічний просп. (Гагаріна), 41/2</p><p><a href="tel:<?= OG_TEL1 ?>">+380 50 313 00 02</a><br><a href="tel:<?= OG_TEL2 ?>">+380 68 458 00 02</a></p></div>
+<div class="fc"><p class="fh">Курс у Харкові сьогодні</p><a href="/kurs-dolara-kharkiv">Курс долара</a><a href="/kurs-yevro-kharkiv">Курс євро</a><a href="/kurs-zlotoho-kharkiv">Курс злотого</a></div>
+<div class="fc"><p class="fh">Корисне</p><a href="/novyny">Новини про курс</a><a href="/korysne">Усі статті</a><a href="/poyizdky">Сервіси для поїздок</a></div>
+<div class="fc"><p class="fh">Ми в соцмережах</p><a href="<?= OG_TG ?>" target="_blank" rel="noopener"><?= og_ico('tg') ?>Telegram</a><a href="https://www.instagram.com/obmen_gagarina/" target="_blank" rel="noopener"><?= og_ico('ig') ?>Instagram</a><a href="https://www.facebook.com/obmengagarina" target="_blank" rel="noopener"><?= og_ico('fb') ?>Facebook</a></div>
+<p class="fl2"><span>© <?= date('Y') ?></span> <span>Обмін Валют на Гагаріна</span>. <span>Всі курси носять інформаційний характер</span>. <span>Працюємо лише з готівковою валютою. Операції з криптовалютою не здійснюємо</span></p>
+<?php if ($ad): ?><p class="adn"><?= e($ad) ?></p><?php endif; ?>
+</div></footer>
+<div class="bar"><a class="btn gold" href="tel:<?= OG_TEL1 ?>"><?= og_ico('phone') ?><span>Зателефонувати</span></a><a class="btn tgb" href="<?= OG_TG ?>" target="_blank" rel="noopener"><?= og_ico('tg') ?>Telegram</a></div>
+<script src="/track.js?v=3" defer></script>
+<script src="/i18n.js?v=4" defer></script>
+<script src="<?= og_v('site.js') ?>" defer></script>
+<?php }
+
+// Новина: окремий заголовок за рухом курсу, щоб у списку не було трьох однакових
+function og_news_head($n) {
+    if (preg_match('/(Долар|Євро|Злотий|Доллар|Евро|Злотый):\s*([\d.,]+)\/([\d.,]+)\s*→\s*([\d.,]+)\/([\d.,]+)/u', $n['text'], $m)) {
+        $a = (float)str_replace(',', '.', $m[2]); $b = (float)str_replace(',', '.', $m[4]);
+        if ($a !== $b) { $neu = in_array($m[1], ['Євро', 'Евро'], true); $dn = $b < $a;
+            $w = og_ru() ? ($dn ? ($neu ? 'подешевело' : 'подешевел') : ($neu ? 'подорожало' : 'подорожал')) : ($dn ? ($neu ? 'подешевшало' : 'подешевшав') : ($neu ? 'подорожчало' : 'подорожчав'));
+            return $m[1] . ' ' . $w . (og_ru() ? ' с ' : ' з ') . $m[2] . ' до ' . $m[4] . ' грн'; }
+    }
+    return $n['title'];
+}
+function og_news_text($n, $len = 130) {
+    $t = preg_replace('/^[^\p{L}]*(Долар|Євро|Злотий|Доллар|Евро|Злотый):[^\n]*?(у нашому обміннику|в нашем обменнике)\s*/u', '', trim($n['text']));
+    return news_desc($t, $len);
+}
+function og_news_cards($list) { foreach ($list as $n) echo '<a class="nc" href="/novyny/' . e($n['slug']) . '"><small>' . e(news_date_ua($n['date'])) . '</small><b data-noi18n="1">' . e(og_news_head($n)) . '</b><span>' . e(og_news_text($n)) . '</span></a>'; }
+
+// Партнерська картка
+function og_partner($img, $brand, $what, $txt, $url, $track) { ?>
+<a class="pc" href="<?= e($url) ?>" target="_blank" rel="sponsored noopener" data-trip="<?= $track ?>"><img src="/foto/<?= $img ?>" alt="" width="480" height="270" loading="lazy"><span class="pb"><small><?= e($brand) ?></small><b><?= e($what) ?></b><span><?= e($txt) ?></span></span></a>
+<?php }
