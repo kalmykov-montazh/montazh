@@ -1,9 +1,9 @@
 {
- "obnovleno": "2026-12-26T14:08Z",
+ "obnovleno": "2026-12-26T14:29Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 13 свежих",
-  "RTVE: 0 подходящих из 94 свежих",
+  "EFE: 2 подходящих из 11 свежих",
+  "RTVE: 0 подходящих из 78 свежих",
   "El País: 0 подходящих из 1 свежих",
   "El Mundo: 0 подходящих из 3 свежих",
   "20minutos: 0 подходящих из 8 свежих",
@@ -148,26 +148,6 @@
      "zagolovok": "Danny Boyle alerta sobre la amenaza de la IA al periodismo - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNjV6aFA4enVtd2tXaTJ5eHFleFhZWW5Cb0xNSGdlVHRhNXZyMUpCanNZQWhhMkJKNEhKWUw3V2xzQUNOUjE2WEdTUVdYdHVxTkg3dGUyeXFrSDFGSXA4RC1FYS1CcG9BYVVpcE5ZX1BsbF9PM3FpVWdlQjhoT05JSjBxaWc0Yk8zMmdvOWpITkF4eEtnSEpUMXVFcE1vQnJDY0lOSnhEa1pnR3FZTWhjSWF4ZDcwTE91SzhNRVRMUjhFUEVM?oc=5",
      "vremya": "2026-12-26T09:17Z"
-    }
-   ]
-  },
-  {
-   "tema": "Un acertante de la Bonoloto gana en Madrid más de 1,9 millones de euros",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-26T08:09Z",
-   "poslednee": "2026-12-26T08:09Z",
-   "ssylki": [
-    "https://www.20minutos.es/madrid/un-acertante-bonoloto-gana-madrid-mas-1-9-millones-euros_7077820_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Un acertante de la Bonoloto gana en Madrid más de 1,9 millones de euros",
-     "ssylka": "https://www.20minutos.es/madrid/un-acertante-bonoloto-gana-madrid-mas-1-9-millones-euros_7077820_0.html",
-     "vremya": "2026-12-26T08:09Z"
     }
    ]
   }
