@@ -8,15 +8,15 @@ cta: fallas, hotels, flights, transfer, esim, storage, tours
 alt_ru: falyas-v-valensii-chto-eto-i-kak-ustroeno
 alt_es: que-son-las-fallas-de-valencia
 ---
-Las Fallas is Valencia's biggest festival: three weeks of gunpowder, brass bands and parades that peak on **15–19 March**, when hundreds of giant satirical sculptures stand in the streets. On the night of 19 March almost all of them are set on fire. In 2027 that night, the Cremà, falls on **Friday 19 March**, and the main festival days run from **Monday 15 to Friday 19 March**. Since 2016 Las Fallas has been on UNESCO's list of the Intangible Cultural Heritage of Humanity.
+Las Fallas is Valencia's biggest festival, with three weeks of gunpowder, brass bands and parades that peak on **15–19 March**, when hundreds of giant satirical sculptures stand in the streets. On the night of 19 March almost all of them are set on fire. In 2027 that night, the Cremà, falls on **Friday 19 March**, and the main festival days run from **Monday 15 to Friday 19 March**. Since 2016 Las Fallas has been on UNESCO's list of the Intangible Cultural Heritage of Humanity.
 
-This guide explains how it all works: what a falla and a ninot are, who builds them and what they cost, why everything burns, what happens on each of the big days, what you can see for free and how to plan a trip. There is a FAQ at the end.
+This guide explains how it all works, what a falla and a ninot are, who builds them and what they cost, why everything burns, what happens on each of the big days, what you can see for free and how to plan a trip. There is a FAQ at the end.
 
 > In short: the mascletà happens every day from 1 to 19 March at 2 pm in Plaza del Ayuntamiento. The fallas go up on the night of 15–16 March, the flower offering is on 17 and 18 March, and the Cremà runs from 8 pm to late night on 19 March. Almost everything is free; only grandstands, balconies and the ninot exhibition cost money
 
 ## Las Fallas 2027 dates at a glance
 
-The Junta Central Fallera approved the 2027 programme on 9 December 2026. These are the dates to plan around:
+The Junta Central Fallera approved the 2027 programme on 9 December 2026. These are the dates to plan around
 
 | Event | Date in 2027 |
 |---|---|
@@ -30,15 +30,15 @@ The Junta Central Fallera approved the 2027 programme on 9 December 2026. These 
 
 ## What is a falla?
 
-The word means two things. First, the monument: a huge composition of figures, from a couple of metres to over 20 metres tall, built in the middle of a street or square. Second, the neighbourhood association behind it, the falla commission. Its members pay fees all year, organise dinners and raffles, hire an artist and celebrate March together.
+The word means two things. First, the monument, which is a huge composition of figures, from a couple of metres to over 20 metres tall, built in the middle of a street or square. Second, the neighbourhood association behind it, the falla commission. Its members pay fees all year, organise dinners and raffles, hire an artist and celebrate March together.
 
-Each commission usually builds two monuments: a big one (falla gran) and a smaller children's one (falla infantil). According to local press, Valencia had **more than 380 commissions** in 2026, each with both a big and a children's falla. That is where the figure of over 700 monuments in travel guides comes from.
+Each commission usually builds two monuments, a big one (falla gran) and a smaller children's one (falla infantil). According to local press, Valencia had **more than 380 commissions** in 2026, each with both a big and a children's falla. That is where the figure of over 700 monuments in travel guides comes from.
 
 Fallas are almost always satirical. Artists poke fun at politicians, housing prices, tourists, social media, football and whatever Spain argued about that year. A small sign with verses in Valencian next to each scene explains the joke.
 
 ## What is a ninot?
 
-A ninot is a single figure inside a falla. A big falla is made of dozens of them: a central figure at the top and scenes around the base. They used to be made of wood, cloth and papier-mâché; today they are mostly polystyrene, wood and cardboard, painted by hand.
+A ninot is a single figure inside a falla. A big falla is made of dozens of them, with a central figure at the top and scenes around the base. They used to be made of wood, cloth and papier-mâché; today they are mostly polystyrene, wood and cardboard, painted by hand.
 
 Ninots are made by professional falla artists. They have their own guild (Gremio de Artistas Falleros) and a whole district of workshops, the Ciudad del Artista Fallero in the north of the city. Many workshops are family businesses passed from parent to child. A large falla takes almost a year to build.
 
@@ -68,7 +68,7 @@ That is why the Cremà is on 19 March, Saint Joseph's day. In Valencia it is als
 
 Every year one figure is saved from the fire. It is called the ninot indultat, the pardoned ninot. The tradition dates back to **1934**; the first one saved was a grandmother and granddaughter (Iaia i néta), according to visitvalencia.com and local press.
 
-How it works:
+How it works
 
 1. From early February to mid-March, ninots from every falla are shown at a large exhibition (Exposició del Ninot).
 2. Visitors vote for the figure they want to save.
@@ -89,7 +89,7 @@ The last Sunday of February, at the Serranos Towers. The Fallera Mayor (the fest
 
 ### The mascletà: every day at 2 pm
 
-From 1 to 19 March, every day at exactly 2 pm, a mascletà goes off in Plaza del Ayuntamiento. You hear and feel it more than you watch it: firecrackers explode in rhythm, the noise builds for five or six minutes, and at the end the ground shakes under your feet. A different pyrotechnics company performs each day.
+From 1 to 19 March, every day at exactly 2 pm, a mascletà goes off in Plaza del Ayuntamiento. You hear and feel it more than you watch it. Firecrackers explode in rhythm, the noise builds for five or six minutes, and at the end the ground shakes under your feet. A different pyrotechnics company performs each day.
 
 It is free, but the square fills up early. People take their spots an hour or more before, and even earlier on the main days. Bring earplugs or ear defenders for children; the volume is serious. Our guide [mascletà Valencia 2027: where to stand](/en/guides/mascleta-valencia-fallas-where-to-stand) lists the streets, arrival times and banned items.
 
@@ -124,12 +124,12 @@ Firefighters light the fallas and hose down the building fronts. You can feel th
 
 ## What you can see for free
 
-Almost the whole festival is free. The fallas stand in the streets, the offering parades through the city, and the mascletà and Cremà happen in open squares. You only pay for comfort:
+Almost the whole festival is free. The fallas stand in the streets, the offering parades through the city, and the mascletà and Cremà happen in open squares. You only pay for comfort
 
 - A grandstand seat or balcony for the mascletà in Plaza del Ayuntamiento, sold in advance by various organisers
 - Grandstands along the flower offering route, partly sold by the city council
 - The ninot exhibition, a few euros
-- Guided Fallas walks, useful if you want the satire and history of each monument explained. You can book them on [GetYourGuide](https://kalmykovgroup.com/go/tp/getyourguide/NcNMhyj4) or [Viator](https://kalmykovgroup.com/go/tp/viator/UFudzZpf)
+- Guided Fallas walks, useful if you want the satire and history of each monument explained. You can book them on [GetYourGuide](https://tp.media/r?campaign_id=108&marker=809770&p=3965&trs=605856&u=https%3A%2F%2Fwww.getyourguide.com%2Fvalencia-l49%2F) or [Viator](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605856&u=https%3A%2F%2Fwww.viator.com%2FValencia%2Fd811-ttd)
 
 The best-known Special Section fallas stand in the old town and the Ruzafa, Ensanche and Campanar neighbourhoods. A 3–4 hour walk covers most of the strongest monuments.
 
@@ -148,7 +148,7 @@ Fallas is the busiest time of the year in Valencia. Hotels get expensive and sel
 
 In central Valencia a car mostly gets in the way during the festival. Streets around the fallas are closed, car parks fill up, and on the evening of 19 March traffic in the centre almost stops.
 
-A car makes sense if you stay outside the city or want to combine the festival with the coast: the Albufera, Peñíscola, Alicante. Pick it up at the airport and leave it parked at a hotel outside the centre. [DiscoverCars](https://www.discovercars.com/spain/valencia/vlc?a_aid=kalmykovgroup) compares all the rental companies at Valencia Airport, with free cancellation up to 48 hours. If you don't have a credit card, read [car rental in Spain without a credit card](/en/guides/car-rental-spain-without-credit-card) first.
+A car makes sense if you stay outside the city or want to combine the festival with the coast, for example the Albufera, Peñíscola, Alicante. Pick it up at the airport and leave it parked at a hotel outside the centre. [DiscoverCars](https://www.discovercars.com/spain/valencia/vlc?a_aid=kalmykovgroup) compares all the rental companies at Valencia Airport, with free cancellation up to 48 hours. If you don't have a credit card, read [car rental in Spain without a credit card](/en/guides/car-rental-spain-without-credit-card) first.
 
 ## Safety and what to bring
 
@@ -177,7 +177,7 @@ The burning, the Cremà, is on Friday 19 March 2027. The children's fallas go fi
 
 ### Do you have to pay to see Las Fallas?
 
-No, almost everything is free: the fallas in the streets, the mascletà, the flower offering and the Cremà. You only pay for grandstands, balconies, the ninot exhibition (€4 in 2026) and the Fallas Museum (€2).
+No, almost everything is free, like the fallas in the streets, the mascletà, the flower offering and the Cremà. You only pay for grandstands, balconies, the ninot exhibition (€4 in 2026) and the Fallas Museum (€2).
 
 ### Why do they burn the fallas?
 
@@ -199,4 +199,4 @@ Yes, it is a family festival and every commission has a children's falla. Bring 
 
 As early as you can. Hotels near the centre for 15–19 March sell out months ahead and prices on those dates are well above normal. Choose options with free cancellation.
 
-Some links in this guide are affiliate links: if you book through them, we may earn a commission at no extra cost to you
+Some links in this guide are affiliate links, and if you book through them, we may earn a commission at no extra cost to you

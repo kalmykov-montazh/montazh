@@ -148,7 +148,7 @@ Right after the mascletà every café in the centre is full. Have lunch earlier,
 
 Many falla committees cook paella in the street for their own members, and it is generally not sold to visitors. On the main days book a restaurant table in advance.
 
-With a guide you can see the best fallas in 2–3 hours and understand what the figures show, since many jokes on the ninots are lost without one. Walking tours and museum tickets are on [GetYourGuide](https://kalmykovgroup.com/go/tp/getyourguide/NcNMhyj4) and [Viator](https://kalmykovgroup.com/go/tp/viator/UFudzZpf).
+With a guide you can see the best fallas in 2–3 hours and understand what the figures show, since many jokes on the ninots are lost without one. Walking tours and museum tickets are on [GetYourGuide](https://tp.media/r?campaign_id=108&marker=809770&p=3965&trs=605856&u=https%3A%2F%2Fwww.getyourguide.com%2Fvalencia-l49%2F) and [Viator](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605856&u=https%3A%2F%2Fwww.viator.com%2FValencia%2Fd811-ttd).
 
 For one clear plan with what to see each day, the strongest fallas and a route between them without extra kilometres, our [Las Fallas 2027 guide](https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05?utm_source=site&utm_medium=article_en&prefilled_promo_code=FALLAS2027) has a calendar and a walking route.
 

@@ -1,14 +1,14 @@
 title: Valencia Airport to the city centre 2026–2027: metro, bus, taxi or private transfer (prices and times)
 description: Metro lines 3 and 5, bus 150, taxis and fixed-price transfers — how long each takes, what it costs and which one to choose when you land in Valencia
 date: 2026-11-22
-updated: 2026-12-19
+updated: 2026-12-26
 kind: guide
 tema: Transport
 cta: transfer, car_vlc, esim, hotels
 alt_ru: kak-dobratsya-iz-aeroporta-valensii-v-tsentr
 alt_es: aeropuerto-de-valencia-al-centro
 ---
-Valencia Airport (Manises) is about 8 km from the city centre. The cheapest way into town is the metro: lines 3 and 5, about 20 minutes, **€4.80** plus a one-off card. A taxi costs roughly **€20–25**, the 150 bus is slower, and a pre-booked transfer is the calmest option at night or with kids. Below are prices for 2026, how to reach the main districts and what to do if you land late.
+Valencia Airport (Manises) is about 8 km from the city centre. The cheapest way into town is the metro. Lines 3 and 5 take about 20 minutes and cost **€4.80** plus a one-off card. A taxi costs roughly **€20–25**, the 150 bus is slower, and a pre-booked transfer is the calmest option at night or with kids. Below are prices for 2026, how to reach the main districts and what to do if you land late.
 
 ## Metro — fast and cheap
 
@@ -45,9 +45,13 @@ If you land late at night, travel with children or have lots of luggage, a pre-b
 
 ## Landing late at night
 
-The metro runs until about 23:30 on weekdays and a bit later at weekends. If your flight lands after 23:00, count on a taxi or a pre-booked transfer: the driver tracks your flight and waits even if it is delayed. Transfers to the centre start at around €40 for a standard car, so for 3–4 people with luggage it often costs about the same as a taxi.
+The metro runs until about 23:30 on weekdays and a bit later at weekends. If your flight lands after 23:00, count on a taxi or a pre-booked transfer. The driver tracks your flight and waits even if it is delayed. Transfers to the centre start at around €40 for a standard car, so for 3–4 people with luggage it often costs about the same as a taxi.
 
 > Need to leave your bags before check-in? Valencia has luggage lockers near the Nord station and in the old town, see [luggage storage in Valencia](/en/guides/luggage-storage-valencia)
+
+## Landed early and the room is not ready?
+
+Leave your bags at the hotel or in a locker and use the time. A [guided old town walk](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605856&u=https%3A%2F%2Fwww.viator.com%2Ftours%2FXativa%2FEssentials-of-Valencia-and-its-World-Heritage-sites%2Fd51260-109191P7) starts at the Nord station, next to the Xàtiva metro stop where the airport train arrives. It takes 2 hours and cost from €20 in December 2026. For the rest of the trip there is a [3-day plan with tours you can book at short notice](/en/guides/valencia-in-3-days-itinerary).
 
 ## Which one to choose
 

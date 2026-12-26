@@ -482,6 +482,11 @@ def shop_keys(slug):
         if re.search(rx, slug): return ks
     return []
 
+VLC_TOURS = {'tours': {'en': 'https://tp.media/r?campaign_id=108&marker=809770&p=3965&trs=605856&u=https%3A%2F%2Fwww.getyourguide.com%2Fvalencia-l49%2F',
+                       'es': 'https://tp.media/r?campaign_id=108&marker=809770&p=3965&trs=605857&u=https%3A%2F%2Fwww.getyourguide.es%2Fvalencia-l49%2F'},
+             'tours2': {'en': 'https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605856&u=https%3A%2F%2Fwww.viator.com%2FValencia%2Fd811-ttd',
+                        'es': 'https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605857&u=https%3A%2F%2Fwww.viator.com%2Fes-ES%2FValencia%2Fd811-ttd'}}
+
 def book_box(lang, cta, slug=''):
     P = partners(lang)
     keys = []
@@ -491,6 +496,8 @@ def book_box(lang, cta, slug=''):
     for k in topic_keys(slug.lower()) + shop_keys(slug.lower()):
         if k in P and k not in keys: keys.append(k)
     if not keys: return ''
+    if re.search(r'valencia|fallas|albufera|city-of-arts|ciudad-artes', slug) and not re.search(r'madrid|barcelona|road-trip|ruta-en-coche', slug):   # 26.12.2026: в статьях про Валенсию экскурсии открывают Валенсию (общая ссылка вела на главную Viator)
+        for k in ('tours', 'tours2'): P[k] = (P[k][0] + (' in Valencia' if lang == 'en' else ' en Valencia'), VLC_TOURS[k][lang], P[k][2])
     go = 'Open' if lang == 'en' else 'Ver'
     rows = ''.join(f'<a href="{esc(P[k][1])}" target="_blank" rel="sponsored noopener"><span><b>{esc(P[k][0])}</b><br><span>{esc(P[k][2])}</span></span><em>{go} →</em></a>' for k in keys)
     return f'<div class="book"><h2>{UI[lang]["book_h"]}</h2>{rows}</div>'

@@ -1,7 +1,7 @@
 title: Paseo en barca por la Albufera desde Valencia: precios desde 5 €, atardecer y paella
 description: Cuánto cuesta el paseo en barca por la Albufera, qué barca elegir al atardecer, cómo llegar en los autobuses 24 y 25 y dónde comer paella en El Palmar
 date: 2026-11-24
-updated: 2026-12-24
+updated: 2026-12-26
 tema: Viajes
 kind: guide
 cta: tours, car_vlc, hotels
@@ -22,6 +22,7 @@ Si vienes de Latinoamérica y la paella que conoces lleva mariscos, aquí te vas
 | [Paseo en barca con visita a una barraca](https://tp.media/r?campaign_id=108&marker=809770&p=3965&trs=605857&u=https%3A%2F%2Fwww.getyourguide.es%2Fvalencia-l49%2F-t965730%2F) | 5 € | llegas en autobús o en coche |
 | [Paseo al atardecer con barraca](https://tp.media/r?campaign_id=108&marker=809770&p=3965&trs=605857&u=https%3A%2F%2Fwww.getyourguide.es%2Fvalencia-l49%2F-t983684%2F) | 7 € | quieres fotos con la última luz |
 | Bus turístico desde Valencia con 30 minutos de barca | unos 15 € | una salida sencilla de dos horas |
+| [Excursión de 4 horas con guía local, transporte y barca eléctrica, sin comida](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605857&u=https%3A%2F%2Fwww.viator.com%2Fes-ES%2Ftours%2FValencia%2FExcursion-to-Albufera-Natural-Park%2Fd811-85805P11) | 59 € | quieres que te expliquen el parque |
 | Excursión con transporte, barca y comida en El Palmar | unos 25–55 € | no quieres organizar nada |
 
 Son precios de internet de diciembre de 2026, y el importe exacto depende de la fecha. Muchos paseos se pueden cancelar gratis hasta 24 horas antes.
@@ -33,7 +34,7 @@ A la Albufera llegan los autobuses urbanos EMT 24 y 25.
 - la línea 24 va del centro a El Palmar, el pueblo de los restaurantes
 - la línea 25 sigue la costa hacia El Perellonet y para cerca de los embarcaderos principales
 - el trayecto dura menos de una hora
-- el billete sencillo cuesta unos 1,50 € (noviembre de 2026) y entra en la Valencia Tourist Card
+- el billete sencillo cuesta 2 € (diciembre de 2026) y entra en la Valencia Tourist Card
 
 Pasan con menos frecuencia que dentro de la ciudad, sobre todo los fines de semana, así que mira la hora de vuelta en la app de EMT antes de salir.
 
@@ -91,7 +92,7 @@ Entre 30 y 45 minutos. Con el autobús y la comida en El Palmar, calcula medio d
 Durante el día muchas veces puedes subir directamente en el embarcadero. Para el atardecer y los fines de semana es más seguro reservar.
 
 ### ¿Cómo ir a la Albufera sin coche?
-Con el autobús EMT 24 hasta El Palmar o con el 25 hacia El Perellonet. Tarda menos de una hora y el billete cuesta alrededor de 1,50 €.
+Con el autobús EMT 24 hasta El Palmar o con el 25 hacia El Perellonet. Tarda menos de una hora y el billete cuesta 2 €.
 
 ### ¿Se puede comer paella y pasear en barca el mismo día?
 Sí, es el plan más habitual. Reserva mesa en El Palmar al mediodía y deja la barca para la tarde.

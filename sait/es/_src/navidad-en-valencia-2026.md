@@ -6,7 +6,7 @@ kind: guide
 cta: hotels, tours, transfer, esim, storage
 alt_en: christmas-in-valencia-2026
 alt_ru: rozhdestvo-i-novyy-god-v-valensii
-updated: 2026-12-18
+updated: 2026-12-26
 ---
 La Navidad en Valencia dura más de un mes. Las luces y el gran árbol de la plaza del Ayuntamiento se encendieron el viernes **4 de diciembre de 2026**, y la temporada termina el **6 de enero de 2027**, Día de Reyes, cuando los niños abren los regalos más importantes. Entre esas fechas hay fuegos gratis cada sábado a las 20:30, pista de hielo en la plaza, un belén enorme dentro del Ayuntamiento, mercadillos por el centro, la fiesta de Nochevieja frente al Ayuntamiento y la Cabalgata de Reyes la tarde del 5 de enero. Aquí tienes las fechas, horarios y precios que pudimos confirmar, además de dónde alojarte y cómo moverte cuando el centro está lleno.
 
@@ -98,13 +98,13 @@ Si te alojas en un apartamento y cocinas, 8Wines [envía vino y cava a toda Espa
 
 ## Nochevieja en la plaza del Ayuntamiento
 
-La Nochevieja en Valencia se celebra en la plaza del Ayuntamiento. El programa completo de 2026 se publica a finales de diciembre, así que te contamos cómo fue el año pasado y lo que ya está anunciado.
+El Ayuntamiento ya ha publicado el programa del jueves 31 de diciembre de 2026. La fiesta de la plaza es gratis, pero este año el aforo es de unas 30.000 personas.
 
-La mañana del 31 de diciembre hay **campanadas infantiles** en la plaza. El año pasado fueron de 10:30 a 13:00 y los niños recibieron el año a mediodía, con una cantante, pintacaras y espectáculos de circo. Es un buen plan si tus hijos no aguantan hasta medianoche.
+De 10:30 a 13:00 hay **fiesta infantil** con pintacaras, desfile y artistas de circo, y el reloj da las doce a mediodía. Va bien si tus hijos no aguantan hasta medianoche.
 
-Por la noche, el año pasado la plaza se desalojó a las 20:30 y se reabrió a las 22:00 por cinco accesos. En la entrada se repartieron vasos reutilizables de plástico, porque no se permiten botellas de vidrio. Hubo DJs en el balcón del Ayuntamiento, cuenta atrás a las 23:59 con luz y fuegos, y fiesta hasta la 01:45 más o menos.
+Por la noche la plaza se cierra a las 20:30 y se abre de nuevo a las **22:00**. Solo se entra por Marqués de Sotelo, Barcas, Ruzafa y María Cristina. La música empieza a las 22:30, las luces y las campanadas a las 23:59, y todo termina a la 01:30. No se puede pasar con alcohol, vidrio ni petardos.
 
-Para esta Nochevieja el Ayuntamiento ya anunció un espectáculo de Pirotecnia Vulcano desde varios puntos de la ciudad, justo después de las doce campanadas. Desde las 10:00 del 31 de diciembre hay restricciones de tráfico en el centro, mejor deja el coche.
+El espectáculo grande está junto a la Ciudad de las Artes. A las **23:52** vuelan 250 drones sobre el antiguo cauce del Turia, y tras las campanadas hay unos 8 minutos y medio de fuegos artificiales. Las restricciones de tráfico en el centro empiezan a las 10:00 del 31, mejor deja el coche. Los accesos, las salidas y dónde dormir están en la guía de [Nochevieja en Valencia](/es/guias/nochevieja-valencia-2026).
 
 > Para las uvas elige uvas pequeñas y sin pepitas, o no llegarás a tiempo. A finales de diciembre los supermercados venden tarrinas de 12 ya preparadas
 
@@ -130,7 +130,7 @@ Otras ideas para un día de lluvia se recogen aquí.
 - **Museo de las Ciencias**, con salas para tocarlo todo
 - **Bioparc**, el zoo sin jaulas del parque de Cabecera
 
-Para regalar algo distinto, puedes regalar una visita guiada, un paseo en barco o un taller, con [entradas en GetYourGuide](https://kalmykovgroup.com/go/tp/getyourguide/Aois9paS). La fecha se elige al reservar.
+Para regalar algo distinto, puedes regalar una visita guiada, un paseo en barco o un taller, con [entradas en GetYourGuide](https://tp.media/r?campaign_id=108&marker=809770&p=3965&trs=605857&u=https%3A%2F%2Fwww.getyourguide.es%2Fvalencia-l49%2F). La fecha se elige al reservar.
 
 ## Cómo moverte en fiestas
 
@@ -176,7 +176,7 @@ Según la agenda municipal, unos 10 € por 30 minutos, con patines incluidos y 
 
 ### ¿Dónde se celebra la Nochevieja en Valencia?
 
-La fiesta principal es en la plaza del Ayuntamiento. La entrada es libre, pero la plaza se desaloja por la tarde y se reabre antes de medianoche por varios accesos. No se permite vidrio y justo después de las campanadas hay fuegos.
+La fiesta principal es en la plaza del Ayuntamiento. Se entra gratis desde las 22:00 por cuatro calles hasta completar unas 30.000 personas, sin alcohol ni vidrio. Los drones y el castillo grande son junto a la Ciudad de las Artes desde las 23:52.
 
 ### ¿A qué hora sale la Cabalgata de Reyes de Valencia en 2027?
 

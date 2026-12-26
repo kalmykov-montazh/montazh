@@ -5,12 +5,13 @@ tema: Viajes
 kind: guide
 cta: tours, hotels, transfer
 alt_en: city-of-arts-and-sciences-oceanografic-tickets
+updated: 2026-12-26
 ---
-La Ciudad de las Artes y las Ciencias es ese conjunto blanco y futurista al final del jardín del Turia, y dentro está el Oceanogràfic, el acuario más grande de Europa. Pasear entre los edificios es gratis. Solo pagas para entrar: el Oceanogràfic cuesta desde unos 37 € por adulto y la entrada a los tres espacios principales, unos 45,55 € (precios oficiales, noviembre de 2026).
+La Ciudad de las Artes y las Ciencias es ese conjunto blanco y futurista al final del jardín del Turia, y dentro está el Oceanogràfic, el acuario más grande de Europa. Pasear entre los edificios es gratis. Solo pagas para entrar. El Oceanogràfic cuesta desde unos 37 € por adulto y la entrada a los tres espacios principales, unos 45,55 € (precios oficiales, noviembre de 2026).
 
 ## Qué hay exactamente
 
-El conjunto ocupa casi dos kilómetros del antiguo cauce del río, con estanques y jardines entre los edificios. Tres de ellos llevan entrada:
+El conjunto ocupa casi dos kilómetros del antiguo cauce del río, con estanques y jardines entre los edificios. Tres de ellos llevan entrada
 
 - **Oceanogràfic** — el acuario: tiburones, belugas, pingüinos, un delfinario y un túnel submarino larguísimo. Es lo que más buscan las familias
 - **Museu de les Ciències** — el museo de ciencias, para tocar y probar, ideal con niños. Al edificio se entra gratis, las exposiciones son de pago
@@ -31,7 +32,7 @@ Los menores de 3 años entran gratis en todo.
 
 > La entrada de los tres espacios no hay que gastarla de una vez. Puedes repartirla en dos o tres días seguidos, y con niños pequeños se agradece muchísimo
 
-Las entradas no se devuelven, pero normalmente puedes cambiar la fecha avisando con 48 horas de antelación. En puentes, Navidad y verano cómprala por internet unos días antes: la cola en la taquilla del Oceanogràfic se come media hora sin problema.
+Las entradas no se devuelven, pero normalmente puedes cambiar la fecha avisando con 48 horas de antelación. En puentes, Navidad y verano cómprala por internet unos días antes, porque en la taquilla del Oceanogràfic puedes esperar media hora.
 
 ## Cuánto tiempo dedicar
 
@@ -54,10 +55,10 @@ La dirección es Av. del Professor López Piñero 7, en el extremo sureste del j
 
 ## Dónde alojarse cerca
 
-Para familias tiene sentido dormir cerca: puedes volver al hotel a descansar entre un espacio y otro. Alrededor de la Ciudad de las Artes hay hoteles y apartamentos modernos, y la playa queda a un rato en bus o taxi. Compara varias webs antes de pagar, porque la misma habitación puede tener precios distintos.
+Para familias tiene sentido dormir cerca, porque puedes volver al hotel a descansar entre un espacio y otro. Alrededor de la Ciudad de las Artes hay hoteles y apartamentos modernos, y la playa queda a un rato en bus o taxi. Compara varias webs antes de pagar, porque la misma habitación puede tener precios distintos.
 
 ## Para completar el día
 
-El Oceanogràfic ocupa la mañana. Por la tarde, el parque del Turia te lleva de vuelta al casco antiguo o puedes escaparte a la [Albufera](/es/guias/albufera-paseo-en-barca-y-paella-desde-valencia) para dar un paseo en barca y comer paella. Una excursión de medio día te lo resuelve todo sin pelearte con los horarios del bus.
+El Oceanogràfic ocupa la mañana. Por la tarde, el parque del Turia te lleva de vuelta al casco antiguo o puedes escaparte a la [Albufera](/es/guias/albufera-paseo-en-barca-y-paella-desde-valencia) para dar un paseo en barca y comer paella. Hay una [excursión de medio día a la Albufera con guía y barca](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605857&u=https%3A%2F%2Fwww.viator.com%2Fes-ES%2Ftours%2FValencia%2FExcursion-to-Albufera-Natural-Park%2Fd811-85805P11) que dura unas 4 horas, en diciembre de 2026 costaba desde 59 € y te ahorra mirar los horarios del bus. Si prefieres quedarte en la ciudad, la [ruta en bici por 25 lugares](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605857&u=https%3A%2F%2Fwww.viator.com%2Fes-ES%2Ftours%2FValencia%2FValencia-Tour-Discover-the-Citys-Best-in-a-Sustainable-Way%2Fd811-465745P1) dura 2,5 horas y cuesta desde 32 €.
 
 Las mañanas entre semana son el mejor momento para ver los tiburones sin gente pegada al cristal

@@ -138,7 +138,7 @@ It happens every year. On 5 March 2026 heavy rain stopped the crew from even set
 4. The show starts at 14:00. Film the last 30 seconds, the strongest part.
 5. Stay where you are for 15 to 20 minutes afterwards, until the crowd thins and the metro clears.
 
-The afternoon is a good time to see the monuments. Our [Las Fallas 2027 guide](https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05?utm_source=site&utm_medium=article_en&prefilled_promo_code=FALLAS2027) has a day-by-day calendar and a walking route. Guided walks are on [GetYourGuide](https://kalmykovgroup.com/go/tp/getyourguide/NcNMhyj4) and [Viator](https://kalmykovgroup.com/go/tp/viator/UFudzZpf).
+The afternoon is a good time to see the monuments. Our [Las Fallas 2027 guide](https://buy.stripe.com/bJe9AMc5y6Ed5No8Gu1wY05?utm_source=site&utm_medium=article_en&prefilled_promo_code=FALLAS2027) has a day-by-day calendar and a walking route. Guided walks are on [GetYourGuide](https://tp.media/r?campaign_id=108&marker=809770&p=3965&trs=605856&u=https%3A%2F%2Fwww.getyourguide.com%2Fvalencia-l49%2F) and [Viator](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605856&u=https%3A%2F%2Fwww.viator.com%2FValencia%2Fd811-ttd).
 
 ## Where to stay to walk to the mascletà
 

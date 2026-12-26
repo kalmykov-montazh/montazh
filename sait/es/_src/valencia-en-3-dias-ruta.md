@@ -6,7 +6,7 @@ kind: guide
 cta: hotels, transfer, tours
 alt_ru: valensiya-za-3-dnya-marshrut
 alt_en: valencia-in-3-days-itinerary
-updated: 2026-12-18
+updated: 2026-12-26
 ---
 Valencia es llana, soleada y fácil de recorrer a pie, así que en 3 días puedes ver lo mejor sin coche y sin prisas. La mayoría de los sitios están a 15 o 25 minutos andando o a pocas paradas de metro. Los mejores meses para venir son de marzo a junio y de septiembre a noviembre, cuando hace calor pero no demasiado.
 
@@ -39,6 +39,21 @@ Después de comer alquila una bici en el Jardín del Turia. El parque mide 9 km 
 La Albufera está a 30 o 40 minutos en autobús al sur del centro. Es un parque natural con un gran lago y arrozales, y las barcas tradicionales te llevan por el agua. Aquí la paella se come a mediodía, y el mejor sitio es El Palmar, el pueblo donde nació la paella valenciana.
 
 Por la noche vuelve a la ciudad y ve a Ruzafa, un barrio con cafés, tiendas pequeñas y un mercado lleno de color. Los viernes y sábados reserva mesa.
+
+## ¿Ya estás en Valencia? Excursiones para reservar sobre la marcha
+
+Si has llegado sin plan, una salida con guía cabe en cualquiera de los tres días. Estas encajan con la ruta de arriba, con los precios mínimos que vimos en Viator el 26 de diciembre de 2026.
+
+| Excursión | Duración | Desde | Para quién |
+|---|---|---|---|
+| [Paseo guiado por el casco antiguo](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605857&u=https%3A%2F%2Fwww.viator.com%2Fes-ES%2Ftours%2FXativa%2FEssentials-of-Valencia-and-its-World-Heritage-sites%2Fd51260-109191P7) | 2 h | 20 € | la primera mañana, sale de la Estación del Norte |
+| [Ruta en bici por 25 lugares](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605857&u=https%3A%2F%2Fwww.viator.com%2Fes-ES%2Ftours%2FValencia%2FValencia-Tour-Discover-the-Citys-Best-in-a-Sustainable-Way%2Fd811-465745P1) | 2,5 h | 32 € | ver lo principal y Ruzafa de una vez |
+| [Taller de paella con visita al Mercado Central](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605857&u=https%3A%2F%2Fwww.viator.com%2Fes-ES%2Ftours%2FValencia%2FPaella-Cooking-Class-with-Valencia-Central-Market-Tour%2Fd811-37016P9) | 3,5 h | 70 € | un día de lluvia, la comida va incluida |
+| [Albufera con guía y paseo en barca](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605857&u=https%3A%2F%2Fwww.viator.com%2Fes-ES%2Ftours%2FValencia%2FExcursion-to-Albufera-Natural-Park%2Fd811-85805P11) | 4 h | 59 € | el día 3 sin pensar en autobuses |
+| [Cuevas de San José](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605857&u=https%3A%2F%2Fwww.viator.com%2Fes-ES%2Ftours%2FValencia%2FSan-Jose-Caves-Guided-Tour-from-Valencia-with-Local-Guide%2Fd811-85805P12) | 4 h | 69 € | familias, se recorre en barca un río subterráneo |
+| [Aguas termales de Montanejos](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605857&u=https%3A%2F%2Fwww.viator.com%2Fes-ES%2Ftours%2FValencia%2FFrom-Valencia-one-day-in-the-natural-paradise-of-Montanejos%2Fd811-405770P1) | 8 h | 42 € | un día entero en la naturaleza |
+
+Las seis se pueden cancelar con devolución completa hasta 24 horas antes. Si reservas para mañana, ese plazo puede haber pasado, así que mira la hora antes de pagar. La lista completa está en [Viator](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605857&u=https%3A%2F%2Fwww.viator.com%2Fes-ES%2FValencia%2Fd811-ttd).
 
 ## Transporte y dinero
 

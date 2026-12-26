@@ -35,7 +35,7 @@ def inline(s):
     def link(m):
         url = html.unescape(m.group(2))
         ext = url.startswith('http') and 'kalmykovgroup.com' not in url
-        if url.startswith('/go/'):  # 09.12.2026: партнёрские /go/ в тексте — новая вкладка и rel=sponsored
+        if url.startswith('/go/') or re.match(r'https://(?:tp\.media/|[a-z0-9-]+\.tpk\.ro/|(?:www\.)?kalmykovgroup\.com/go/|addrevenue\.io/|www\.awin1\.com/|(?:www\.)?aviasales\.com/|www\.discovercars\.com/)', url):  # 09.12.2026: партнёрские /go/ в тексте — новая вкладка и rel=sponsored
             return f'<a href="{esc(url)}" target="_blank" rel="sponsored noopener">{m.group(1)}</a>'
         return f'<a href="{esc(url)}"' + (' target="_blank" rel="noopener"' if ext else '') + f'>{m.group(1)}</a>'
     return re.sub(r'\[([^\]]+)\]\(([^)\s]+)\)', link, s)

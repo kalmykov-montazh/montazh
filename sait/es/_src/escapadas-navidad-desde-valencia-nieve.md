@@ -7,6 +7,7 @@ cta: hotels, car, insurance
 sources: Lugares de Nieve, 18.12.2026 | https://www.lugaresdenieve.com/?q=es%2Fnoticia%2Fapertura-estaciones-nieve-esqui-peninsula-2026; Enciende Cuenca, Navidad 2026-2027 | https://www.enciendecuenca.com/2026/12/04/consulta-el-programa-de-actividades-de-la-navidad-2026-2027-de-cuenca/; Festivales de España, Albarracín | https://www.festivalesdeespana.com/festival/programa-navideno-de-albarracin-albarracin
 alt_ru: kuda-poehat-na-prazdniki-iz-valensii-sneg
 alt_en: winter-day-trips-from-valencia-snow-christmas
+updated: 2026-12-26
 ---
 Si quieres ver la nieve sin irte lejos de Valencia, el 19 y 20 de diciembre de 2026 tienes una opción. Es la estación de Valdelinares, en Teruel, a unas dos horas en coche y con 7 kilómetros de pistas abiertos. Su vecina Javalambre sigue cerrada y tiene prevista la apertura para el 26 de diciembre.
 
@@ -43,6 +44,12 @@ El mejor día para ir con niños es el 30 de diciembre. A las 11:00 empieza la f
 Albarracín es un pueblo de casas rosadas detrás de una muralla medieval. Tiene mercado navideño en la Plaza Mayor, un concierto de cuerda el 27 de diciembre, la San Silvestre el 31 y la cabalgata el 5 de enero. Confirma los horarios en la oficina de turismo, porque el programa puede cambiar.
 
 Teruel está a media hora, así que puedes ver los dos en el mismo viaje. Las noches de diciembre allí pueden bajar a −5 °C, y viniendo de Valencia se nota mucho. Lleva gorro, guantes y un calzado que no resbale.
+
+## ¿Sin coche? Dos excursiones con transporte incluido
+
+La [excursión a las Cuevas de San José](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605857&u=https%3A%2F%2Fwww.viator.com%2Fes-ES%2Ftours%2FValencia%2FSan-Jose-Caves-Guided-Tour-from-Valencia-with-Local-Guide%2Fd811-85805P12) dura unas 4 horas y en diciembre de 2026 costaba desde 69 €, con la entrada incluida. La cueva se recorre en barca, así que la lluvia no estropea el día.
+
+La [excursión a Montanejos](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605857&u=https%3A%2F%2Fwww.viator.com%2Fes-ES%2Ftours%2FValencia%2FFrom-Valencia-one-day-in-the-natural-paradise-of-Montanejos%2Fd811-405770P1) dura unas 8 horas y cuesta desde 42 €. El agua del manantial está a unos 25 °C todo el año, en invierno se nota fresca, y hay una opción con ruta a pie guiada. Las dos se cancelan gratis hasta 24 horas antes.
 
 ## Qué mirar antes de salir
 

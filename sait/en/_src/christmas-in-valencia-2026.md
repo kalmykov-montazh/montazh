@@ -6,7 +6,7 @@ kind: guide
 cta: hotels, tours, transfer, esim, storage
 alt_es: navidad-en-valencia-2026
 alt_ru: rozhdestvo-i-novyy-god-v-valensii
-updated: 2026-12-18
+updated: 2026-12-26
 ---
 Christmas in Valencia runs for more than a month. The lights and the big tree in the City Hall square were switched on on Friday **4 December 2026**, and the season only ends on **6 January 2027**, Three Kings Day, which is when Spanish children open most of their presents. In between there is a free fireworks show every Saturday at 20:30, an ice rink in the main square, a huge nativity scene inside City Hall, craft markets around the old town, a New Year's Eve party in front of City Hall and a big evening parade on 5 January. Below you'll find the dates, times and prices we could confirm, plus where to stay and how to get around while the centre is busy.
 
@@ -100,13 +100,13 @@ If you're staying in an apartment and cooking, 8Wines [delivers wine and cava ac
 
 ## New Year's Eve in Plaza del Ayuntamiento
 
-New Year's Eve in Valencia happens in the City Hall square. The City Council publishes the full 2026 programme in late December, so here's what happened last year and what's already announced.
+The city has published the programme for Thursday 31 December 2026. The party in the City Hall square is free, but this year it is limited to about 30,000 people.
 
-On the morning of 31 December there's a **children's countdown** in the square. Last year it ran from 10:30 to 13:00 and the kids "rang in" the New Year at noon, with a singer, face painting and circus acts. It's a great option if your children won't last until midnight.
+From 10:30 to 13:00 there is a **children's party** with face painting, a parade and circus artists, and the clock strikes twelve at noon. It suits children who won't last until midnight.
 
-In the evening last year the square was cleared at 20:30 and reopened at 22:00 through five entrances. Reusable plastic cups were handed out at the gates, because glass bottles aren't allowed in. DJs played from the City Hall balcony, the countdown started at 23:59 with lights and fireworks, and the party ran until about 01:45.
+In the evening the square closes at 20:30 and reopens at **22:00**. You can only get in from Marqués de Sotelo, Barcas, Ruzafa and María Cristina. Music starts at 22:30, the light show and chimes at 23:59, and it all ends at 01:30. Alcohol, glass and firecrackers are not allowed in.
 
-For this New Year's Eve the City Council has already announced a fireworks show by Pirotecnia Vulcano, fired from several points in the city as soon as the twelve chimes end. Special traffic rules apply in the centre from 10:00 on 31 December, so leave the car behind.
+The big show is by the City of Arts and Sciences. At **23:52** 250 drones fly over the old Turia riverbed, and after the chimes there are about 8.5 minutes of fireworks. Traffic restrictions in the centre start at 10:00 on 31 December, so leave the car behind. Entrances, exits and places to stay are in our [New Year's Eve in Valencia guide](/en/guides/new-years-eve-valencia-2026).
 
 > In Spain you eat 12 grapes at midnight, one per chime. Choose small seedless grapes or you won't keep up. Supermarkets sell ready-made tubs of 12 in late December
 
@@ -132,7 +132,7 @@ More ideas for a rainy day are below.
 - **Science Museum** next door, with hands-on halls
 - **Bioparc**, a zoo without cages in Parque de Cabecera
 
-Shopping for someone who has everything? A guided tour, a boat trip or a workshop works well, and you can [book tickets on GetYourGuide](https://kalmykovgroup.com/go/tp/getyourguide/NcNMhyj4). You choose the date when you book.
+Shopping for someone who has everything? A guided tour, a boat trip or a workshop works well, and you can [book tickets on GetYourGuide](https://tp.media/r?campaign_id=108&marker=809770&p=3965&trs=605856&u=https%3A%2F%2Fwww.getyourguide.com%2Fvalencia-l49%2F). You choose the date when you book.
 
 ## Getting around during the holidays
 
@@ -178,7 +178,7 @@ According to the city listings, about €10 for 30 minutes, skates included and 
 
 ### Where do people celebrate New Year's Eve in Valencia?
 
-The main party is in Plaza del Ayuntamiento. Entry is free, but the square is cleared in the evening and reopened before midnight through several entrances. Glass isn't allowed, and fireworks go off right after the twelve chimes.
+The main party is in Plaza del Ayuntamiento. Entry is free from 22:00 through four streets until the square reaches about 30,000 people, and alcohol and glass aren't allowed. The drones and the big fireworks are by the City of Arts and Sciences from 23:52.
 
 ### What time is the Three Kings parade in Valencia on 5 January 2027?
 

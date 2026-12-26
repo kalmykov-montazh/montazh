@@ -148,7 +148,7 @@ Muchas comisiones cocinan paella en la calle para sus socios, y a los turistas n
 
 ## Tours y entradas
 
-Con un guía en 2 o 3 horas ves las mejores fallas y entiendes qué representan las figuras, porque sin contexto muchas bromas de los ninots se pierden. Tours a pie, entradas a museos y excursiones por la zona se encuentran en [GetYourGuide](https://kalmykovgroup.com/go/tp/getyourguide/Aois9paS) y en [Viator](https://kalmykovgroup.com/go/tp/viator/VGcVd3bS).
+Con un guía en 2 o 3 horas ves las mejores fallas y entiendes qué representan las figuras, porque sin contexto muchas bromas de los ninots se pierden. Tours a pie, entradas a museos y excursiones por la zona se encuentran en [GetYourGuide](https://tp.media/r?campaign_id=108&marker=809770&p=3965&trs=605857&u=https%3A%2F%2Fwww.getyourguide.es%2Fvalencia-l49%2F) y en [Viator](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605857&u=https%3A%2F%2Fwww.viator.com%2Fes-ES%2FValencia%2Fd811-ttd).
 
 Para tener un plan claro de qué ver cada día, qué fallas merecen la pena y cómo ir de una a otra sin kilómetros de más, tenemos una [guía Fallas 2027 en Valencia](https://buy.stripe.com/fZu8wI4D6geNcbMg8W1wY04?utm_source=site&utm_medium=article_es&prefilled_promo_code=FALLAS2027) con calendario y ruta.
 

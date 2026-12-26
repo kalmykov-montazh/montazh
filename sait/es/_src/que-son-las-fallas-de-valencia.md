@@ -8,15 +8,15 @@ cta: fallas, hotels, flights, transfer, esim, storage, tours
 alt_ru: falyas-v-valensii-chto-eto-i-kak-ustroeno
 alt_en: what-are-las-fallas-valencia-explained
 ---
-Las Fallas son la gran fiesta de Valencia: tres semanas de pólvora, bandas de música y desfiles que llegan a su punto máximo del **15 al 19 de marzo**, cuando cientos de monumentos satíricos gigantes ocupan las calles. La noche del 19 de marzo casi todos arden. En 2027 esa noche, la Cremà, cae en **viernes 19 de marzo**, y los días grandes van del **lunes 15 al viernes 19 de marzo**. Desde 2016 las Fallas forman parte del Patrimonio Cultural Inmaterial de la Humanidad de la UNESCO.
+Las Fallas son la gran fiesta de Valencia, tres semanas de pólvora, bandas de música y desfiles que llegan a su punto máximo del **15 al 19 de marzo**, cuando cientos de monumentos satíricos gigantes ocupan las calles. La noche del 19 de marzo casi todos arden. En 2027 esa noche, la Cremà, cae en **viernes 19 de marzo**, y los días grandes van del **lunes 15 al viernes 19 de marzo**. Desde 2016 las Fallas forman parte del Patrimonio Cultural Inmaterial de la Humanidad de la UNESCO.
 
-En esta guía tienes cómo funciona todo: qué es una falla y un ninot, quién los hace y cuánto cuestan, por qué se queman, qué pasa cada día grande, qué puedes ver gratis y cómo organizar el viaje. Al final, preguntas frecuentes.
+En esta guía tienes cómo funciona todo, qué es una falla y un ninot, quién los hace y cuánto cuestan, por qué se queman, qué pasa cada día grande, qué puedes ver gratis y cómo organizar el viaje. Al final, preguntas frecuentes.
 
 > En resumen: mascletà todos los días del 1 al 19 de marzo a las 14:00 en la Plaza del Ayuntamiento. Las fallas se plantan la noche del 15 al 16 de marzo, la Ofrenda es el 17 y el 18, y la Cremà va desde las 20:00 hasta bien entrada la noche del 19. Casi todo es gratis; solo se pagan gradas, balcones y la Exposición del Ninot
 
 ## Fechas de las Fallas 2027 de un vistazo
 
-La Junta Central Fallera aprobó el programa de 2027 el 9 de diciembre de 2026. Estas son las fechas para organizarte:
+La Junta Central Fallera aprobó el programa de 2027 el 9 de diciembre de 2026. Estas son las fechas para organizarte
 
 | Acto | Fecha en 2027 |
 |---|---|
@@ -30,15 +30,15 @@ El 19 de marzo es festivo en la Comunitat Valenciana, así que del 15 al 19 la c
 
 ## Qué es una falla
 
-La palabra significa dos cosas. Primero, el monumento: una composición enorme de figuras, desde un par de metros hasta más de 20 de altura, que se levanta en medio de una calle o plaza. Segundo, la asociación de vecinos que está detrás, la comisión fallera. Sus miembros pagan cuotas todo el año, organizan cenas y rifas, contratan a un artista y viven marzo juntos.
+La palabra significa dos cosas. Primero, el monumento, que es una composición enorme de figuras, desde un par de metros hasta más de 20 de altura, que se levanta en medio de una calle o plaza. Segundo, la asociación de vecinos que está detrás, la comisión fallera. Sus miembros pagan cuotas todo el año, organizan cenas y rifas, contratan a un artista y viven marzo juntos.
 
-Cada comisión suele plantar dos monumentos: uno grande (falla gran) y otro infantil, más pequeño y con temas para niños. Según la prensa local, en 2026 Valencia tenía **más de 380 comisiones**, cada una con su falla grande y su infantil. De ahí sale la cifra de más de 700 monumentos que repiten las guías.
+Cada comisión suele plantar dos monumentos, uno grande (falla gran) y otro infantil, más pequeño y con temas para niños. Según la prensa local, en 2026 Valencia tenía **más de 380 comisiones**, cada una con su falla grande y su infantil. De ahí sale la cifra de más de 700 monumentos que repiten las guías.
 
 Las fallas casi siempre son satíricas. Los artistas se ríen de los políticos, del precio de la vivienda, de los turistas, de las redes sociales, del fútbol y de todo lo que dio que hablar en España ese año. Junto a cada escena hay un cartel con versos en valenciano que explican el chiste.
 
 ## Qué es un ninot
 
-Un ninot es cada una de las figuras de una falla. Una falla grande tiene decenas: una figura central arriba y escenas alrededor de la base. Antes se hacían con madera, tela y cartón piedra; hoy son sobre todo de poliestireno, madera y cartón, pintados a mano.
+Un ninot es cada una de las figuras de una falla. Una falla grande tiene decenas, con una figura central arriba y escenas alrededor de la base. Antes se hacían con madera, tela y cartón piedra; hoy son sobre todo de poliestireno, madera y cartón, pintados a mano.
 
 Los ninots los hacen artistas falleros profesionales. Tienen su propio gremio (Gremio de Artistas Falleros) y un barrio entero de talleres, la Ciudad del Artista Fallero, al norte de la ciudad. Muchos talleres son familiares y pasan de padres a hijos. Una falla grande lleva casi un año de trabajo.
 
@@ -68,7 +68,7 @@ Por eso la Cremà es el 19 de marzo, día de San José, que en Valencia es festi
 
 Cada año se salva una figura del fuego: el ninot indultat. La tradición empezó en **1934**, y el primer indultado fue una abuela con su nieta (Iaia i néta), según visitvalencia.com y la prensa local.
 
-Cómo funciona:
+Cómo funciona
 
 1. Desde principios de febrero hasta mediados de marzo, los ninots de todas las fallas se exponen en la Exposició del Ninot.
 2. Los visitantes votan la figura que quieren salvar.
@@ -89,7 +89,7 @@ El último domingo de febrero, en las Torres de Serranos. La Fallera Mayor anunc
 
 ### La mascletà: todos los días a las 14:00
 
-Del 1 al 19 de marzo, cada día a las 14:00 en punto, se dispara una mascletà en la Plaza del Ayuntamiento. Se escucha y se siente en el cuerpo más de lo que se mira: los petardos estallan con ritmo, el estruendo crece durante cinco o seis minutos y al final tiembla el suelo. Cada día dispara una pirotecnia distinta.
+Del 1 al 19 de marzo, cada día a las 14:00 en punto, se dispara una mascletà en la Plaza del Ayuntamiento. Se escucha y se siente en el cuerpo más de lo que se mira. Los petardos estallan con ritmo, el estruendo crece durante cinco o seis minutos y al final tiembla el suelo. Cada día dispara una pirotecnia distinta.
 
 Es gratis, pero la plaza se llena pronto. La gente coge sitio una hora antes o más, y en los días grandes todavía antes. Para los niños, tapones o cascos antirruido: el volumen es serio. En [mascletà Fallas 2027: dónde verla](/es/guias/mascleta-valencia-fallas-donde-verla) tienes las calles, las horas y lo que está prohibido llevar.
 
@@ -124,12 +124,12 @@ Los bomberos prenden las fallas y mojan las fachadas. El calor de una falla gran
 
 ## Qué puedes ver gratis
 
-Casi toda la fiesta es gratis. Las fallas están en la calle, la Ofrenda recorre la ciudad y la mascletà y la Cremà son en plazas abiertas. Solo pagas por comodidad:
+Casi toda la fiesta es gratis. Las fallas están en la calle, la Ofrenda recorre la ciudad y la mascletà y la Cremà son en plazas abiertas. Solo pagas por comodidad
 
 - Grada o balcón para la mascletà en la Plaza del Ayuntamiento, a la venta con antelación por distintos organizadores
 - Gradas en el recorrido de la Ofrenda, una parte las vende el Ayuntamiento
 - La Exposición del Ninot, unos pocos euros
-- Rutas guiadas por las fallas, útiles si quieres que te expliquen la sátira y la historia de cada monumento. Las puedes reservar en [GetYourGuide](https://kalmykovgroup.com/go/tp/getyourguide/Aois9paS) o [Viator](https://kalmykovgroup.com/go/tp/viator/VGcVd3bS)
+- Rutas guiadas por las fallas, útiles si quieres que te expliquen la sátira y la historia de cada monumento. Las puedes reservar en [GetYourGuide](https://tp.media/r?campaign_id=108&marker=809770&p=3965&trs=605857&u=https%3A%2F%2Fwww.getyourguide.es%2Fvalencia-l49%2F) o [Viator](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605857&u=https%3A%2F%2Fwww.viator.com%2Fes-ES%2FValencia%2Fd811-ttd)
 
 Las fallas más conocidas de la Sección Especial están en el centro histórico y en los barrios de Ruzafa, Ensanche y Campanar. Un paseo de 3–4 horas cubre la mayoría de los mejores monumentos.
 
@@ -148,7 +148,7 @@ Las Fallas son la época de más gente del año en Valencia. Los hoteles suben d
 
 En el centro de Valencia, durante la fiesta, el coche estorba más que ayuda. Las calles alrededor de las fallas se cortan, los parkings se llenan y la noche del 19 de marzo el tráfico en el centro casi se detiene.
 
-El coche tiene sentido si te alojas fuera de la ciudad o quieres combinar la fiesta con la costa: la Albufera, Peñíscola, Alicante. Recógelo en el aeropuerto y déjalo aparcado en un alojamiento fuera del centro. [DiscoverCars](https://www.discovercars.com/es/spain/valencia/vlc?a_aid=kalmykovgroup) compara todas las empresas de alquiler del aeropuerto de Valencia, con cancelación gratuita hasta 48 horas. Si no tienes tarjeta de crédito, lee antes [alquilar coche en España sin tarjeta de crédito](/es/guias/alquilar-coche-en-espana-sin-tarjeta-de-credito).
+El coche tiene sentido si te alojas fuera de la ciudad o quieres combinar la fiesta con la costa, por ejemplo la Albufera, Peñíscola, Alicante. Recógelo en el aeropuerto y déjalo aparcado en un alojamiento fuera del centro. [DiscoverCars](https://www.discovercars.com/es/spain/valencia/vlc?a_aid=kalmykovgroup) compara todas las empresas de alquiler del aeropuerto de Valencia, con cancelación gratuita hasta 48 horas. Si no tienes tarjeta de crédito, lee antes [alquilar coche en España sin tarjeta de crédito](/es/guias/alquilar-coche-en-espana-sin-tarjeta-de-credito).
 
 ## Seguridad y qué llevar
 
@@ -177,7 +177,7 @@ La Cremà es el viernes 19 de marzo de 2027. Primero arden las fallas infantiles
 
 ### ¿Hay que pagar para ver las Fallas?
 
-No, casi todo es gratis: las fallas en la calle, la mascletà, la Ofrenda y la Cremà. Solo se pagan gradas, balcones, la Exposición del Ninot (4 € en 2026) y el Museo Fallero (2 €).
+No, casi todo es gratis, como las fallas en la calle, la mascletà, la Ofrenda y la Cremà. Solo se pagan gradas, balcones, la Exposición del Ninot (4 € en 2026) y el Museo Fallero (2 €).
 
 ### ¿Por qué se queman las fallas?
 
@@ -199,4 +199,4 @@ Sí, es una fiesta familiar y cada comisión tiene su falla infantil. Lleva casc
 
 Lo antes posible. Los hoteles cerca del centro para el 15–19 de marzo se agotan con meses de antelación y los precios de esas fechas son bastante más altos de lo normal. Elige opciones con cancelación gratuita.
 
-Algunos enlaces de esta guía son de afiliados: si reservas a través de ellos, podemos recibir una comisión sin coste extra para ti
+Algunos enlaces de esta guía son de afiliados, y si reservas a través de ellos, podemos recibir una comisión sin coste extra para ti

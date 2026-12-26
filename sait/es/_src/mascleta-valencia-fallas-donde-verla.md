@@ -138,7 +138,7 @@ Pasa todos los años. El 5 de marzo de 2026 la lluvia no dejó ni empezar el mon
 4. A las 14:00 empieza el disparo. Graba los últimos 30 segundos, la parte más fuerte.
 5. Al terminar espera 15 o 20 minutos, hasta que se despeje la gente y el metro.
 
-La tarde es buen momento para ver los monumentos. Nuestra [guía Fallas 2027 en Valencia](https://buy.stripe.com/fZu8wI4D6geNcbMg8W1wY04?utm_source=site&utm_medium=article_es&prefilled_promo_code=FALLAS2027) trae un calendario día a día y una ruta a pie. Hay visitas guiadas en [GetYourGuide](https://kalmykovgroup.com/go/tp/getyourguide/Aois9paS) y en [Viator](https://kalmykovgroup.com/go/tp/viator/VGcVd3bS).
+La tarde es buen momento para ver los monumentos. Nuestra [guía Fallas 2027 en Valencia](https://buy.stripe.com/fZu8wI4D6geNcbMg8W1wY04?utm_source=site&utm_medium=article_es&prefilled_promo_code=FALLAS2027) trae un calendario día a día y una ruta a pie. Hay visitas guiadas en [GetYourGuide](https://tp.media/r?campaign_id=108&marker=809770&p=3965&trs=605857&u=https%3A%2F%2Fwww.getyourguide.es%2Fvalencia-l49%2F) y en [Viator](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605857&u=https%3A%2F%2Fwww.viator.com%2Fes-ES%2FValencia%2Fd811-ttd).
 
 ## Dónde dormir para ir andando
 

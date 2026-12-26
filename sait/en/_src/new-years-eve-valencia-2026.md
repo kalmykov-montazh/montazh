@@ -1,43 +1,71 @@
-title: New Year's Eve in Valencia 2026: the 12 grapes, fireworks and where to stay
-description: How Valencia welcomes the new year: the party at Plaza del Ayuntamiento, two firework shows, the 12 grapes tradition, and which areas to book before prices jump
+title: New Year's Eve in Valencia 2026: programme, drones, fireworks and how to get into the square
+description: New Year's Eve in Valencia on 31 December 2026: party times in Plaza del Ayuntamiento, the four entrances, 250 drones and fireworks at the City of Arts and Sciences, and what you cannot bring
 date: 2026-11-24
 tema: Travel
 cta: hotels, transfer, tours, esim
 alt_es: nochevieja-valencia-2026
+updated: 2026-12-26
+kind: guide
+sources: Valencia Bonita, 23.12.2026 | https://www.valenciabonita.es/2026/12/23/nochevieja-2026-valencia-drones-fuegos-artificiales/; Official Press | https://officialpress.es/valencia-seguridad-nochevieja/; Valencia Noticias | https://valencianoticias.com/nochevieja-en-valencia-2026-donde-ver-los-drones-y-los-fuegos/
 ---
-Valencia doesn't do a quiet New Year's Eve. The city that burns giant statues every March sees in the new year with gunpowder, music and thousands of people packed into one square.
+Valencia sees in 2027 in two places at once on Thursday 31 December 2026. There is a free party with DJs and the midnight chimes in Plaza del Ayuntamiento, and a drone show with the big fireworks next to the City of Arts and Sciences. They happen at the same time, so you have to pick one.
 
-## Where the party is
+## Programme for 31 December 2026
 
-The heart of it is **Plaza del Ayuntamiento**, the big square in front of City Hall. Last year the night party ran from 22:30 to 01:45, with DJs, big screens and confetti.
+| Time | What happens | Where |
+|---|---|---|
+| 10:30 to 13:00 | children's party, with the chimes at 12:00 noon | Plaza del Ayuntamiento |
+| 20:30 | the square is closed off and cleared | Plaza del Ayuntamiento |
+| 22:00 | entrances open | Plaza del Ayuntamiento |
+| 22:30 | music starts | Plaza del Ayuntamiento |
+| 23:52 | 250 drones, about 8 minutes | old Turia riverbed by the City of Arts and Sciences |
+| 23:59 | light show, chimes and 78 seconds of fireworks | Plaza del Ayuntamiento |
+| after the chimes | main fireworks, about 8.5 minutes | old Turia riverbed by the City of Arts and Sciences |
+| 01:30 | the party ends | Plaza del Ayuntamiento |
 
-At midnight the City Hall clock strikes twelve, and on every strike you eat one grape. Twelve grapes, twelve wishes, one for each month. Locals buy small tins of peeled, seedless grapes in any supermarket from mid-December. Grab one: chewing whole grapes against the clock is harder than it sounds.
+> The city can still change details. Check the City Council's channels on the morning of 31 December
 
-## Two firework shows at once
+## How to get into Plaza del Ayuntamiento
 
-Last year Valencia ran two shows at the same moment:
+The square is limited to about 30,000 people this year. Once it is full nobody else gets in, so come close to 22:00 and check that it still has room before you set off.
 
-- a 90-second burst from the City Hall terrace, right over the square, timed with the chimes;
-- a 9-minute firework "castle" over the City of Arts and Sciences, the futuristic white buildings in the old riverbed.
+You can only enter from four streets, which are Marqués de Sotelo, Barcas, Ruzafa and María Cristina. After the chimes people leave by Barcelonina, En Llop, Cotanda, Ribera, Roger de Lauria and Correos. Agree on a meeting point outside the square, because phones struggle in a crowd that size.
 
-If crowds aren't your thing, the City of Arts and Sciences is the better pick: more space, a wider view, and the show is much longer. The 2026 programme is usually announced by the city in late December, so check the details closer to the date.
+Police will not let you in with
+
+- alcohol, and that includes cava
+- glass bottles or anything made of glass
+- firecrackers or other fireworks
+
+Bring your twelve grapes in a plastic tub. The clock strikes twelve times and you eat one grape per strike, so small seedless ones make it easier. Supermarkets sell them ready to eat.
+
+## Drones and fireworks at the City of Arts and Sciences
+
+The big show is here. The drones draw figures from Valencian culture, and the last one is the Miguelete bell tower, which leads into the chimes. The fireworks go up from the Turia gardens and the Monteolivete bridge along a front of more than 300 metres.
+
+The bridge itself is a launch site, so you cannot stand on it. When we updated this page on 26 December the city had not yet published the closed areas and viewing zones. Tram line 10 stops nearby at Ciutat Arts i Ciències–Justícia and Oceanogràfic.
 
 ## With kids
 
-On the morning of 31 December the square hosts "kids' chimes": a countdown at noon, confetti and music, so families get the whole experience without staying up till midnight.
+The morning party runs from 10:30 to 13:00 with face painting, a parade with stilt walkers and circus artists, and music. The City Hall clock strikes twelve at noon, so children get their own New Year without staying up. There are fireworks after those chimes too. A quiet tent with sensory support opens from 10:30 on the corner of the square and Calle Roger de Lauria.
+
+If a child gets lost in the evening, the meeting point is the back door of City Hall, on Calle Arzobispo Mayoral.
+
+## Getting there and back
+
+Traffic restrictions in the centre start at 10:00 on 31 December, so leave the car. The metro stops closest to the square are Xàtiva and Colón. Last year trains ran all night, but as of 26 December we have not found an official timetable for this year. Look it up on the Metrovalencia website before you go out and have a plan B for the way home.
+
+Flying in late on the 31st? Book the airport transfer in advance, because everyone needs a taxi at the same hour.
 
 ## Where to stay
 
-New Year's Eve plus the Christmas holidays is high season, and the closer you get the fewer central rooms are left.
+- **Ciutat Vella (old town)**. You walk to the square in minutes and walk back after the party. It is the most expensive area and it is noisy
+- **Ruzafa (Russafa)**. It is 10 to 15 minutes on foot from the square, with plenty of bars and restaurants
+- **Near the City of Arts and Sciences**. This is the area for the drones and the main fireworks
+- **Cabanyal and the beach**. Rooms are cheaper, and you need to plan the way back at night
 
-- **Ciutat Vella (old town)**: walk to the square in 5 minutes and back to bed after the party. The most expensive and the first to sell out.
-- **Ruzafa (Russafa)**: 10–15 minutes on foot, full of bars and restaurants, livelier and usually cheaper than the old town.
-- **Near the City of Arts and Sciences**: modern hotels, quieter streets, front-row seat for the big firework show.
-- **Cabanyal / the beach**: the cheapest option and lovely in the daytime, but plan your way back: after midnight taxis are scarce.
+## The days around New Year
 
+Many shops and museums close on 1 January, so it helps to plan that day. The [Turia gardens and the beach](/en/guides/valencia-in-3-days-itinerary) are open and free. For 30 December or 2 January you can book a [guided walk through the old town](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605856&u=https%3A%2F%2Fwww.viator.com%2Ftours%2FXativa%2FEssentials-of-Valencia-and-its-World-Heritage-sites%2Fd51260-109191P7) or an [Albufera boat trip with a guide](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605856&u=https%3A%2F%2Fwww.viator.com%2Ftours%2FValencia%2FExcursion-to-Albufera-Natural-Park%2Fd811-85805P11). See which dates are left on [Viator](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605856&u=https%3A%2F%2Fwww.viator.com%2FValencia%2Fd811-ttd).
 
-## Getting there and around
-
-From the airport to the centre is about 20–25 minutes by metro (lines 3 and 5) or taxi. Book a transfer in advance if you land late on the 31st: everyone is heading the same way. Get an eSIM before you fly so you have maps and messages the minute you land.
-
-The 12 grapes, two firework shows and a city that parties till nearly two in the morning — book the room now and pick your square later
+The rest of the holiday programme, with the ice rink, the markets and the Three Kings parade on 5 January, is in our [Christmas in Valencia guide](/en/guides/christmas-in-valencia-2026)

@@ -1,14 +1,14 @@
 title: Cómo llegar del aeropuerto de Valencia al centro 2026–2027: metro, autobús, taxi o traslado (precios y horarios)
 description: Metro líneas 3 y 5, autobús 150, taxi y traslado con precio cerrado: cuánto tarda, cuánto cuesta y qué elegir al aterrizar en Valencia
 date: 2026-11-22
-updated: 2026-12-19
+updated: 2026-12-26
 kind: guide
 tema: Transporte
 cta: transfer, car_vlc, esim, hotels
 alt_ru: kak-dobratsya-iz-aeroporta-valensii-v-tsentr
 alt_en: valencia-airport-to-city-centre
 ---
-El aeropuerto de Valencia (Manises) está a unos 8 km del centro. Lo más barato es el metro: líneas 3 y 5, unos 20 minutos y **4,80 €** más la tarjeta. Un taxi cuesta unos **20–25 €**, el autobús 150 es más lento y el traslado reservado es lo más cómodo de noche o con niños. Aquí tienes los precios de 2026, cómo llegar a cada barrio y qué hacer si aterrizas tarde.
+El aeropuerto de Valencia (Manises) está a unos 8 km del centro. Lo más barato es el metro. Las líneas 3 y 5 tardan unos 20 minutos y cuestan **4,80 €** más la tarjeta. Un taxi cuesta unos **20–25 €**, el autobús 150 es más lento y el traslado reservado es lo más cómodo de noche o con niños. Aquí tienes los precios de 2026, cómo llegar a cada barrio y qué hacer si aterrizas tarde.
 
 ## Metro: rápido y barato
 
@@ -45,9 +45,13 @@ Si llegas de noche, con niños o con mucho equipaje, lo más cómodo es reservar
 
 ## Si aterrizas tarde
 
-El metro funciona hasta las 23:30 más o menos entre semana y algo más tarde el fin de semana. Si tu vuelo llega después de las 23:00, cuenta con un taxi o un traslado reservado: el conductor sigue tu vuelo y te espera aunque se retrase. Los traslados al centro empiezan en unos 40 € con un coche estándar, así que para 3–4 personas con maletas suele salir parecido a un taxi.
+El metro funciona hasta las 23:30 más o menos entre semana y algo más tarde el fin de semana. Si tu vuelo llega después de las 23:00, cuenta con un taxi o un traslado reservado. El conductor sigue tu vuelo y te espera aunque se retrase. Los traslados al centro empiezan en unos 40 € con un coche estándar, así que para 3–4 personas con maletas suele salir parecido a un taxi.
 
 > ¿Quieres dejar las maletas antes de entrar al alojamiento? En Valencia hay consignas junto a la Estación del Norte y en el centro, mira [consigna de equipaje en Valencia](/es/guias/consigna-equipaje-valencia)
+
+## ¿Llegas pronto y la habitación no está lista?
+
+Deja las maletas en el hotel o en una consigna y aprovecha el rato. Hay un [paseo guiado por el casco antiguo](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605857&u=https%3A%2F%2Fwww.viator.com%2Fes-ES%2Ftours%2FXativa%2FEssentials-of-Valencia-and-its-World-Heritage-sites%2Fd51260-109191P7) que sale de la Estación del Norte, junto a la parada de metro Xàtiva, adonde llega el tren del aeropuerto. Dura 2 horas y en diciembre de 2026 costaba desde 20 €. Para el resto del viaje tienes un [plan de 3 días con excursiones para reservar sobre la marcha](/es/guias/valencia-en-3-dias-ruta).
 
 ## Qué elegir
 

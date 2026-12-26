@@ -1,7 +1,7 @@
 title: Albufera boat trip from Valencia: prices from €5, sunset rides, bus and paella
 description: How much an Albufera boat trip costs, which boat to pick for sunset, how to get there on EMT buses 24 and 25, where to eat paella and when to go
 date: 2026-11-24
-updated: 2026-12-24
+updated: 2026-12-26
 tema: Travel
 kind: guide
 cta: tours, car_vlc, hotels
@@ -20,6 +20,7 @@ The lagoon is the largest in Spain and the heart of a natural park with hundreds
 | [Boat ride with a visit to a barraca, an old fishing house](https://tp.media/r?campaign_id=108&marker=809770&p=3965&trs=605856&u=https%3A%2F%2Fwww.getyourguide.com%2Fvalencia-l49%2F-t965730%2F) | €5 | you get there by bus or car |
 | [Sunset boat ride with a barraca](https://tp.media/r?campaign_id=108&marker=809770&p=3965&trs=605856&u=https%3A%2F%2Fwww.getyourguide.com%2Fvalencia-l49%2F-t983684%2F) | €7 | photos in the evening light |
 | Tourist bus from Valencia with a 30-minute boat ride | about €15 | a simple two-hour outing |
+| [Four-hour tour with a local guide, transport and an electric boat, no lunch](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605856&u=https%3A%2F%2Fwww.viator.com%2Ftours%2FValencia%2FExcursion-to-Albufera-Natural-Park%2Fd811-85805P11) | €59 | you want the nature explained |
 | Guided tour with transport, boat and lunch | about €25–55 | nothing to organise yourself |
 
 These are online prices from December 2026, and the exact amount depends on the date. Many of the boat rides can be cancelled free of charge up to 24 hours before.
@@ -31,7 +32,7 @@ Valencia's city buses EMT 24 and 25 go to the park.
 - line 24 goes from the centre to El Palmar, the village with the restaurants
 - line 25 runs along the coast towards El Perellonet and stops near the main boat jetties
 - the ride takes under an hour
-- a single ticket costs about €1.50 (November 2026) and the Valencia Tourist Card covers it
+- a single ticket costs €2 (December 2026) and the Valencia Tourist Card covers it
 
 Buses are less frequent than inside the city, especially at weekends, so check the return times in the EMT app before you go.
 
@@ -89,7 +90,7 @@ Usually 30 to 45 minutes. With the bus ride and lunch in El Palmar, plan half a 
 During the day you can often get on a boat at the jetty. For sunset and for weekends it is safer to book online.
 
 ### How do I get from Valencia to the Albufera without a car?
-Take EMT bus 24 to El Palmar or bus 25 towards El Perellonet. The ride takes less than an hour and a single ticket costs about €1.50.
+Take EMT bus 24 to El Palmar or bus 25 towards El Perellonet. The ride takes less than an hour and a single ticket costs €2.
 
 ### Can you swim in the Albufera?
 No, the lagoon isn't a bathing area. The beach at El Saler is close by, with dunes and pine forest behind it.

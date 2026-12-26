@@ -7,6 +7,7 @@ cta: hotels, car, insurance
 sources: Lugares de Nieve, 18.12.2026 | https://www.lugaresdenieve.com/?q=es%2Fnoticia%2Fapertura-estaciones-nieve-esqui-peninsula-2026; Enciende Cuenca, Navidad 2026-2027 | https://www.enciendecuenca.com/2026/12/04/consulta-el-programa-de-actividades-de-la-navidad-2026-2027-de-cuenca/; Festivales de España, Albarracín | https://www.festivalesdeespana.com/festival/programa-navideno-de-albarracin-albarracin
 alt_ru: kuda-poehat-na-prazdniki-iz-valensii-sneg
 alt_es: escapadas-navidad-desde-valencia-nieve
+updated: 2026-12-26
 ---
 If you want to see snow without going far from Valencia, there is one option on 19 and 20 December 2026. It is the Valdelinares ski station in Teruel province, about two hours away by car, with 7 km of slopes open. Its neighbour Javalambre is still closed and plans to open on 26 December.
 
@@ -43,6 +44,12 @@ The best day for families is 30 December. A children's party starts at 11:00 on 
 Albarracín is a small town of pink houses behind a medieval wall. It has a Christmas market on Plaza Mayor, a string concert on 27 December, a fun run through the old streets on 31 December and the Three Kings parade on 5 January. Check the times with the tourist office, because the programme can change.
 
 Teruel is half an hour away, so you can see both towns in one trip. December nights there can drop to −5 °C, which is a shock after Valencia. Bring a hat, gloves and shoes with a good grip.
+
+## No car? Two trips with transport included
+
+The [San José caves tour](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605856&u=https%3A%2F%2Fwww.viator.com%2Ftours%2FValencia%2FSan-Jose-Caves-Guided-Tour-from-Valencia-with-Local-Guide%2Fd811-85805P12) takes about 4 hours and cost from €69 in December 2026, with the entrance ticket included. You go through the cave by boat, so rain does not spoil the day.
+
+The [Montanejos trip](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605856&u=https%3A%2F%2Fwww.viator.com%2Ftours%2FValencia%2FFrom-Valencia-one-day-in-the-natural-paradise-of-Montanejos%2Fd811-405770P1) takes about 8 hours and starts from €42. The spring water there stays at around 25 °C all year, which feels cool in winter, and there is an option with a guided hike. Both can be cancelled free up to 24 hours before.
 
 ## What to check before you drive
 

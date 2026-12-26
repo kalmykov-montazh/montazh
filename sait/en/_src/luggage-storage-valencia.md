@@ -4,7 +4,7 @@ date: 2026-11-30
 tema: Travel
 kind: guide
 cta: storage, transfer, esim, hotels, tours
-updated: 2026-12-12
+updated: 2026-12-26
 alt_ru: kamery-hraneniya-v-valensii
 alt_es: consigna-equipaje-valencia
 ---
@@ -144,7 +144,11 @@ A few things help.
 
 ## Making the most of a day without bags
 
-Once your bags are stored, a free afternoon in Valencia is easy to fill with the Old Town on foot, the Turia gardens, the beach, or a short tour. A boat ride and paella in the Albufera fits perfectly into half a day — see [Albufera boat trip and paella from Valencia](/en/guides/albufera-boat-trip-and-paella-from-valencia), or browse tours with free cancellation on [GetYourGuide](https://kalmykovgroup.com/go/tp/getyourguide/NcNMhyj4). Travelling on by train? Compare routes in [Valencia–Madrid–Barcelona by train, bus or car](/en/guides/valencia-madrid-barcelona-train-bus-car).
+Once your bags are stored, a free afternoon in Valencia is easy to fill with the Old Town on foot, the Turia gardens, the beach, or a short tour. A boat ride and paella in the Albufera fits perfectly into half a day — see [Albufera boat trip and paella from Valencia](/en/guides/albufera-boat-trip-and-paella-from-valencia), or browse Valencia tours on [GetYourGuide](https://tp.media/r?campaign_id=108&marker=809770&p=3965&trs=605856&u=https%3A%2F%2Fwww.getyourguide.com%2Fvalencia-l49%2F) and [Viator](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605856&u=https%3A%2F%2Fwww.viator.com%2FValencia%2Fd811-ttd).
+
+With only a few hours between trains, look at the [2-hour old town walk](https://tp.media/r?campaign_id=47&marker=809770&p=1922&trs=605856&u=https%3A%2F%2Fwww.viator.com%2Ftours%2FXativa%2FEssentials-of-Valencia-and-its-World-Heritage-sites%2Fd51260-109191P7). It meets at the Nord station itself and cost from €20 in December 2026.
+
+Travelling on by train? Compare routes in [Valencia–Madrid–Barcelona by train, bus or car](/en/guides/valencia-madrid-barcelona-train-bus-car).
 
 ## FAQ
 
