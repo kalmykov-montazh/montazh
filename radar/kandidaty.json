@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-26T20:53Z",
+ "obnovleno": "2026-12-26T21:13Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 1 подходящих из 9 свежих",
-  "RTVE: 0 подходящих из 69 свежих",
-  "El País: 2 подходящих из 3 свежих",
-  "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 3 подходящих из 13 свежих",
+  "RTVE: 0 подходящих из 61 свежих",
+  "El País: 1 подходящих из 3 свежих",
+  "El Mundo: 1 подходящих из 4 свежих",
+  "20minutos: 1 подходящих из 8 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -56,6 +56,26 @@
      "zagolovok": "Netanyahu llama a luchar “hasta que caiga el Gobierno” en una protesta que acaba con disturbios y una autopista cortada en Tel Aviv",
      "ssylka": "https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html",
      "vremya": "2026-12-26T20:44Z"
+    }
+   ]
+  },
+  {
+   "tema": "Miles de israelíes se manifiestan contra el Gobierno mientras se dispara la tensión interna",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-26T20:42Z",
+   "poslednee": "2026-12-26T20:42Z",
+   "ssylki": [
+    "https://www.elmundo.es/internacional/2026/12/26/6b30259621efa0e93c8b4589.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Miles de israelíes se manifiestan contra el Gobierno mientras se dispara la tensión interna",
+     "ssylka": "https://www.elmundo.es/internacional/2026/12/26/6b30259621efa0e93c8b4589.html",
+     "vremya": "2026-12-26T20:42Z"
     }
    ]
   },
