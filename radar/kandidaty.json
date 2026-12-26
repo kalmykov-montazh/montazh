@@ -1,16 +1,36 @@
 {
- "obnovleno": "2026-12-26T12:07Z",
+ "obnovleno": "2026-12-26T12:27Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 12 свежих",
-  "RTVE: 0 подходящих из 51 свежих",
+  "EFE: 1 подходящих из 14 свежих",
+  "RTVE: 0 подходящих из 45 свежих",
   "El País: 0 подходящих из 1 свежих",
-  "El Mundo: 0 подходящих из 1 свежих",
-  "20minutos: 3 подходящих из 29 свежих",
-  "Europa Press: 0 подходящих из 3 свежих",
+  "El Mundo: 0 подходящих из 3 свежих",
+  "20minutos: 3 подходящих из 26 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Fallece Horacio Umpiérrez, viceconsejero de Cultura del Gobierno de Canarias - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-26T12:11Z",
+   "poslednee": "2026-12-26T12:11Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdGE2UlpLOFMwbmN3clNia2htelRkLXV0Mjg3MklCcTNTay1QSncxOGxRWkc5NGsxYko0VUNYOThJVmF0U0FHcm02TXhIUTM4VGxjTngxMElkallvNTVuNEZzeTBManhXcEZsWnRkR0JUWDZ0TXBfcHJuVEVUdmhzRExhM1pxYU9vUWN1TlBKZ0VQU09NYmFvU2RBbm93d1F5N1RJbTROWldHMmRsS09iSQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Fallece Horacio Umpiérrez, viceconsejero de Cultura del Gobierno de Canarias - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdGE2UlpLOFMwbmN3clNia2htelRkLXV0Mjg3MklCcTNTay1QSncxOGxRWkc5NGsxYko0VUNYOThJVmF0U0FHcm02TXhIUTM4VGxjTngxMElkallvNTVuNEZzeTBManhXcEZsWnRkR0JUWDZ0TXBfcHJuVEVUdmhzRExhM1pxYU9vUWN1TlBKZ0VQU09NYmFvU2RBbm93d1F5N1RJbTROWldHMmRsS09iSQ?oc=5",
+     "vremya": "2026-12-26T12:11Z"
+    }
+   ]
+  },
   {
    "tema": "Andrés Millán, abogado, señala el impuesto más injusto en España: \"Es lo que más esfuerzo cuesta\"",
    "izdaniy": 1,
