@@ -124,3 +124,4 @@
 - 26.12 09:25 | экономика ek1: 1 пост(ов): Интернет и мобильная связь в 2027 году подорожают примерно на 3% | FB5 да, выйдет 26.12 14:20 | проверка: скрипт чисто
 - 26.12 12:47 | календарь забастовок: проверен, записей 6, изменилось: barcelona-security, saerco-atc, barajas-baggage, road-january, road-december
 - 26.12 12:47 | EN/ES: EN «Spain weather 27–29 December: wind warnings, mountain snow and a possible DANA» / ES «Iberia sufre una filtración de datos de clientes: qué hacer si vuelas estas fiestas» | проверка: скрипт чисто
+- 26.12 13:27 | экономика ek2: 1 пост(ов): С 1 января регулируемый газ снова подорожает, ждут около 11% к октябрю | FB5 нет | проверка: скрипт чисто
