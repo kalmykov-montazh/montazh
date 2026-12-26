@@ -67,6 +67,7 @@ h2,.facts .h{font-size:20px;line-height:1.25;font-weight:800;letter-spacing:-.01
 .calc input,.calc select{border:0;background:none;height:44px;padding:0 10px;font-size:16px;font-weight:700;min-width:0;width:100%;border-right:1px solid var(--line);border-radius:0}
 .calc select{appearance:none;padding-right:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23585858' stroke-width='2.4'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 6px center/14px;font-size:15px}
 .calc output{display:flex;align-items:center;justify-content:flex-end;padding:0 10px;font-weight:800;font-size:16px;white-space:nowrap;font-variant-numeric:tabular-nums;background:var(--sellbg)}
+.p4 img{object-position:76% 50%}
 /* «Їдете за кордон?» під калькулятором */
 .yd{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px}.yd p{grid-column:1/-1;font-size:14px;font-weight:700;line-height:18px}.yd a{display:flex;align-items:center;justify-content:center;gap:5px;min-height:44px;border:1px solid var(--fr);border-radius:6px;background:#fff;font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap}.yd a:hover{background:var(--alt)}.yd .i{width:17px;height:17px;color:var(--ac)}
 /* фіксація курсу */
