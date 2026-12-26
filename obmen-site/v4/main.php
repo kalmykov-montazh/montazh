@@ -92,6 +92,6 @@ og_partner('p-misto.jpg', 'GetYourGuide', 'Екскурсії та тури', '�
 <section class="faq sec-alt"><h2>Питання й відповіді</h2><div class="card fq"><?php foreach ($faq as $q) echo '<details><summary>' . e($q[0]) . '</summary><p>' . e($q[1]) . '</p></details>'; ?></div></section>
 
 </main>
-<?php og_footer('Реклама. Партнерські посилання — для вас ціна як на сайті сервісу'); ?>
+<?php og_footer(OG_AD); ?>
 </body>
 </html>

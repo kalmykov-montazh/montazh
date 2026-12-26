@@ -42,7 +42,7 @@ $news = array_slice(news_all(), 0, 4);
 <h1><?= $h1 ?></h1>
 <p class="date"><?= e($today) ?></p>
 <div class="top"><?php og_board('Курси валют', $K); og_calc(); og_call(); ?></div>
-<div class="pills"><a class="btn line" href="/kurs-dolara-kharkiv">Курс долара</a><a class="btn line" href="/kurs-yevro-kharkiv">Курс євро</a><a class="btn line" href="/kurs-zlotoho-kharkiv">Курс злотого</a></div>
+<div class="pills"><a class="btn line" href="/kurs-dolara-kharkiv">Курс долара</a><a class="btn line" href="/kurs-yevro-kharkiv">Курс євро</a><a class="btn line" href="/kurs-zlotoho-kharkiv">Курс злотого</a><a class="btn line" href="/obmin-dolariv-na-yevro" data-noi18n="1"><?= og_t('Долари на євро', 'Доллары на евро') ?></a></div>
 <?php og_chart($K); og_channel(); require_once __DIR__ . '/hist_lib.php'; echo kurs_hist_html($K); ?>
 <h2 class="s">Як зафіксувати курс</h2>
 <ol class="nl">
@@ -59,6 +59,6 @@ $news = array_slice(news_all(), 0, 4);
 <h2 class="s">Часті питання</h2>
 <div class="card fq"><?php foreach ($faq as $q) echo '<details><summary>' . e($q[0]) . '</summary><p>' . e($q[1]) . '</p></details>'; ?></div>
 </main>
-<?php og_footer(); ?>
+<?php og_footer(OG_AD); ?>
 </body>
 </html>

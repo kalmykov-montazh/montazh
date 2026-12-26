@@ -32,6 +32,7 @@ function load(){if(!$('.board'))return;fetch('/rates.json?t='+Date.now(),{cache:
 /* калькулятор: до $500 — різниця 0,10 грн, як написано під табло */
 function calc(){var a=$('#ca'),f=$('#cf'),o=$('#cr');if(!a||!R||!R.USD)return;
  var s=parseFloat(a.value.replace(/\s/g,'').replace(',','.')),x=f.value.split('_'),k=x[0],buy=x[1]==='buy',c=R[k];if(!c||!(s>0)){o.textContent='—';return}
+ if(k==='EURUSD'){var q=buy?s*c.buy:s/c.sell;o.title='';o.textContent=(buy?q:s)<499.995?T('подзвоніть','позвоните'):'≈ '+q.toFixed(q>=1000?0:2).replace(/\B(?=(\d{3})+(?!\d))/g,' ')+(buy?' USD':' EUR');return}
  var usd=buy?s*c.buy/R.USD.buy:s/R.USD.sell,small=usd<499.995,rate=buy?c.buy-(small?.1:0):c.sell+(small?.1:0),v=buy?s*rate:s/rate;
  o.textContent='≈ '+v.toFixed(v>=1000?0:2).replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' '+(buy?'грн':k);o.title=T('Курс ','Курс ')+rate.toFixed(2)}
 if($('#ca')){$('#ca').oninput=calc;$('#cf').onchange=calc;$('#ca').onfocus=function(){this.select()}}

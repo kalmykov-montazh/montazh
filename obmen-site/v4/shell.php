@@ -8,6 +8,7 @@ const OG_TEL2 = '+380684580002';
 const OG_WTG = 'https://t.me/+380503130002'; // написати на робочий номер
 const OG_WWA = 'https://wa.me/380503130002';
 const OG_ROUTE = 'https://www.google.com/maps/dir/?api=1&amp;destination=49.9762605,36.25439733';
+const OG_AD = 'Реклама. Партнерські посилання — для вас ціна як на сайті сервісу';
 const OG_NAMES = ['USD' => 'Долар', 'EUR' => 'Євро', 'PLN' => 'Злотий', 'EURUSD' => 'Крос-курс'];
 
 function og_t($ua, $ru) { return og_ru() ? $ru : $ua; }
@@ -109,9 +110,10 @@ function og_week_text($k, $d) {
 }
 
 // Калькулятор: на телефоні — рядок під табло, на компʼютері — окрема картка
-function og_calc() { ?>
+function og_calc($sel = 'USD_buy') { $o = ['USD_buy' => 'USD → грн', 'EUR_buy' => 'EUR → грн', 'PLN_buy' => 'PLN → грн', 'USD_sell' => 'грн → USD', 'EUR_sell' => 'грн → EUR', 'PLN_sell' => 'грн → PLN', 'EURUSD_sell' => 'USD → EUR', 'EURUSD_buy' => 'EUR → USD']; $l = og_ru() ? '&amp;l=ru' : ''; ?>
 <section class="calcb"><h2 data-noi18n="1"><?= og_t('Порахувати суму', 'Посчитать сумму') ?></h2>
-<div class="calc"><input id="ca" type="text" inputmode="decimal" value="1000" aria-label="Сума"><select id="cf" aria-label="Напрямок обміну"><option value="USD_buy">USD → грн</option><option value="EUR_buy">EUR → грн</option><option value="PLN_buy">PLN → грн</option><option value="USD_sell">грн → USD</option><option value="EUR_sell">грн → EUR</option><option value="PLN_sell">грн → PLN</option></select><output id="cr" for="ca cf" data-noi18n="1">—</output></div>
+<div class="calc"><input id="ca" type="text" inputmode="decimal" value="1000" aria-label="Сума"><select id="cf" aria-label="Напрямок обміну"><?php foreach ($o as $k => $v) echo '<option value="' . $k . '"' . ($k === $sel ? ' selected' : '') . '>' . $v . '</option>'; ?></select><output id="cr" for="ca cf" data-noi18n="1">—</output></div>
+<div class="yd" data-noi18n="1"><p><?= og_t('Їдете за кордон?', 'Едете за границу?') ?></p><a href="/nash.php?k=hotel<?= $l ?>" target="_blank" rel="sponsored noopener"><?= og_ico('bed-double') ?><?= og_t('Готелі', 'Отели') ?></a><a href="/orenda-avto"><?= og_ico('car') ?><?= og_t('Авто', 'Авто') ?></a><a href="/nash.php?k=avia<?= $l ?>" target="_blank" rel="sponsored noopener"><?= og_ico('plane') ?><?= og_t('Квитки', 'Билеты') ?></a><a href="/t.php?s=airalo&amp;c=hpwIoKAX&amp;erid=2VtzqveQanB" target="_blank" rel="sponsored noopener"><?= og_ico('smartphone') ?>eSIM</a></div>
 </section>
 <?php }
 
@@ -173,14 +175,14 @@ function og_chart($k = 'USD') { ?>
 function og_footer($ad = '') { ?>
 <footer class="ft"><div class="w">
 <div class="fc"><p class="logo"><b>ОБМІН</b> <span>ГАГАРІНА</span></p><p>Харків, Аерокосмічний просп. (Гагаріна), 41/2</p><p><a href="tel:<?= OG_TEL1 ?>">+380 50 313 00 02</a><br><a href="tel:<?= OG_TEL2 ?>">+380 68 458 00 02</a></p></div>
-<div class="fc"><p class="fh">Курс у Харкові сьогодні</p><a href="/kurs-dolara-kharkiv">Курс долара</a><a href="/kurs-yevro-kharkiv">Курс євро</a><a href="/kurs-zlotoho-kharkiv">Курс злотого</a></div>
+<div class="fc"><p class="fh">Курс у Харкові сьогодні</p><a href="/kurs-dolara-kharkiv">Курс долара</a><a href="/kurs-yevro-kharkiv">Курс євро</a><a href="/kurs-zlotoho-kharkiv">Курс злотого</a><a href="/obmin-dolariv-na-yevro" data-noi18n="1"><?= og_t('Долари на євро', 'Доллары на евро') ?></a></div>
 <div class="fc"><p class="fh">Корисне</p><a href="/novyny">Новини про курс</a><a href="/korysne">Усі статті</a><a href="/poyizdky">Сервіси для поїздок</a><a href="/orenda-avto" data-noi18n="1"><?= og_t('Оренда авто за кордоном', 'Аренда авто за границей') ?></a></div>
 <div class="fc"><p class="fh">Ми в соцмережах</p><a href="<?= OG_TG ?>" target="_blank" rel="noopener"><?= og_ico('tg') ?><span data-noi18n="1">Telegram-канал</span></a><a href="https://www.instagram.com/obmen_gagarina/" target="_blank" rel="noopener"><?= og_ico('ig') ?>Instagram</a><a href="https://www.facebook.com/obmengagarina" target="_blank" rel="noopener"><?= og_ico('fb') ?>Facebook</a></div>
 <p class="fl2"><span>© <?= date('Y') ?></span> <span>Обмін Валют на Гагаріна</span>. <span>Всі курси носять інформаційний характер</span>. <span>Працюємо лише з готівковою валютою. Операції з криптовалютою не здійснюємо</span></p>
 <?php if ($ad): ?><p class="adn"><?= e($ad) ?></p><?php endif; ?>
 </div></footer>
 <div class="bar" data-noi18n="1"><a class="btn gold" href="tel:<?= OG_TEL1 ?>"><?= og_ico('phone') ?><span><?= og_t('Дзвонити', 'Позвонить') ?></span></a><a class="btn tgb" href="<?= OG_WTG ?>" target="_blank" rel="noopener"><?= og_ico('tg') ?><span><small><?= og_t('Написати', 'Написать') ?></small>Telegram</span></a><a class="btn tgb" href="<?= OG_WWA ?>" target="_blank" rel="noopener"><?= og_ico('wa') ?><span><small><?= og_t('Написати', 'Написать') ?></small>WhatsApp</span></a><a class="btn tgb" href="<?= OG_ROUTE ?>" target="_blank" rel="noopener"><?= og_ico('navigation') ?><span><?= og_t('Як пройти', 'Как пройти') ?></span></a></div>
-<script src="/track.js?v=4" defer></script>
+<script src="/track.js?v=5" defer></script>
 <script src="/i18n.js?v=4" defer></script>
 <script src="<?= og_v('site.js') ?>" defer></script>
 <?php }

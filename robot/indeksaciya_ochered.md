@@ -231,3 +231,5 @@
 2026-12-26 | https://obmen-gagarina.site/ru/orenda-avto | 
 2026-12-26 | https://obmen-gagarina.site/korysne/vidklyuchennya-svitla-kharkiv-shcho-maty-vdoma | 
 2026-12-26 | https://obmen-gagarina.site/ru/korysne/vidklyuchennya-svitla-kharkiv-shcho-maty-vdoma | 
+2026-12-27 | https://obmen-gagarina.site/obmin-dolariv-na-yevro | 
+2026-12-27 | https://obmen-gagarina.site/ru/obmin-dolariv-na-yevro | 

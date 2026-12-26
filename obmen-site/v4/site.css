@@ -67,6 +67,8 @@ h2,.facts .h{font-size:20px;line-height:1.25;font-weight:800;letter-spacing:-.01
 .calc input,.calc select{border:0;background:none;height:44px;padding:0 10px;font-size:16px;font-weight:700;min-width:0;width:100%;border-right:1px solid var(--line);border-radius:0}
 .calc select{appearance:none;padding-right:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23585858' stroke-width='2.4'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 6px center/14px;font-size:15px}
 .calc output{display:flex;align-items:center;justify-content:flex-end;padding:0 10px;font-weight:800;font-size:16px;white-space:nowrap;font-variant-numeric:tabular-nums;background:var(--sellbg)}
+/* «Їдете за кордон?» під калькулятором */
+.yd{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px}.yd p{grid-column:1/-1;font-size:14px;font-weight:700;line-height:18px}.yd a{display:flex;align-items:center;justify-content:center;gap:5px;min-height:44px;border:1px solid var(--fr);border-radius:6px;background:#fff;font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap}.yd a:hover{background:var(--alt)}.yd .i{width:17px;height:17px;color:var(--ac)}
 /* фіксація курсу */
 .side{margin-top:14px;background:var(--card);border:2px solid var(--soft);border-radius:6px;overflow:hidden}.fix{display:flex;align-items:center;gap:12px;background:var(--cta);color:var(--ctat);padding:12px 14px}.fix .i{width:26px;height:26px}
 .fix b{display:block;font-size:17px;line-height:1.25;font-weight:800}.fix span{font-size:13px}
@@ -133,6 +135,7 @@ body{font-size:16px;padding-bottom:0}h2,.facts .h{font-size:26px}.bar{display:no
 .n{font-size:36px;line-height:38px}.d{font-size:14px;line-height:16px}.cond{padding:12px 20px;font-size:14px}.wk{padding:13px 20px 0;font-size:16px;line-height:20px}
 .calcb{grid-area:c;border:2px solid var(--fr)!important;border-radius:6px;padding:16px;clip-path:none!important;box-shadow:none!important}.calcb h2{display:block;font-size:20px;margin-bottom:10px}
 .calc{grid-template-columns:1fr 1.2fr;height:auto}.calc input,.calc select{height:52px;font-size:20px;padding-left:14px}.calc select{border-right:0;font-size:17px;background-position:right 10px center}.calc output{grid-column:1/-1;border-top:1px solid var(--line);font-size:28px;height:62px;padding:0 16px;letter-spacing:-.02em}
+.yd{margin-top:14px;gap:8px}.yd p{font-size:16px}.yd a{font-size:15px;gap:7px}.yd .i{width:20px;height:20px}
 .side{grid-area:s;margin:0;border-color:var(--fr);display:flex;flex-direction:column;padding-bottom:14px}.fix{padding:16px}.fix b{font-size:20px}.fix span{font-size:14px}.fxs{grid-template-columns:1fr;flex:1;align-content:space-evenly;padding:16px;gap:10px}.fxs li{font-size:16px;line-height:26px;padding-left:38px}.fxs li::before{top:0}
 .side .gold{display:flex;font-size:clamp(16px,1.12vw,18px);white-space:nowrap;padding:0 8px;min-height:56px;margin:0 16px}.side .wr{margin:0 16px}.wr p{font-size:15px}.chan{padding:18px 24px}.chan .btn{flex:0 0 220px}.chan b{font-size:20px}.chan p span{font-size:15px}.tel2{display:block;text-align:center;text-decoration:none;font-weight:700;font-size:16px;margin:8px 0}.tel2 span{color:var(--mut);font-weight:400}
 main>section,main>.chart{margin-top:36px}.sec-alt{padding:36px 0}.sec-alt+section{margin-top:36px}

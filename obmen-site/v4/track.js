@@ -14,8 +14,19 @@
     }catch(e){}
   }
   window.ogTrack=send;
+  // Партнерський клік: який сервіс і з якої сторінки (pk.php, 27.12.2026)
+  function partner(a){
+    try{
+      var h=a.getAttribute('href')||''; if(!/(^|\/)(nash|t|krm)\.php\?|discovercars\.com/.test(h)) return;
+      var q=new URLSearchParams(h.split('?')[1]||''), n=/discovercars/.test(h)?'discovercars':/nash\.php/.test(h)?'nash-'+q.get('k'):/krm\.php/.test(h)?'cj-'+q.get('k'):q.get('s')==='_'?'transfer':q.get('s');
+      var d=JSON.stringify({s:String(n).toLowerCase(), p:location.pathname, m:a.closest('.yd')?'calc':'page'});
+      if(navigator.sendBeacon) navigator.sendBeacon('/pk.php', new Blob([d],{type:'application/json'}));
+      else fetch('/pk.php',{method:'POST',body:d,keepalive:true});
+    }catch(e){}
+  }
   document.addEventListener('click', function(e){
     var a=e.target.closest&&e.target.closest('a,button'); if(!a) return;
+    if(a.tagName==='A') partner(a);
     var h=a.getAttribute('href')||'', k='';
     if(h.indexOf('tel:')===0) k='tel';
     else if(a.classList.contains('bb-call')) k='call-btn';
