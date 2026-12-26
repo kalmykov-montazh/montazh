@@ -13,5 +13,4 @@ end_seg=(0.2, 4.72)
 end_txt=('Хотите выучить испанский?', 'Языковые школы', 'на моём сайте')
 end_bg='/home/claude/nz/foto/shkola.png'
 cover='/home/claude/kl/k13/cover.png'
-blur=5
 brk=set()

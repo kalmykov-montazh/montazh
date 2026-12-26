@@ -15,7 +15,6 @@ end_seg=(0.74, 5.32)
 end_txt=('Летите куда-то?', 'Отели, билеты, связь', 'на моём сайте')
 end_bg='/home/claude/nz/foto/zhara.png'
 cover='/home/claude/kl/k07/cover.png'
-blur=5
 brk=set()
 kart_ok=1
 end_pl='polet'

@@ -12,5 +12,5 @@ def mk(out,id,cam,snd,sync,parts,title,te,cards,key,plate,end,bg,brk=(),**kw):
     C=[tuple(ph(x[1:]) if isinstance(x,str) and x[0]=='@' else x for x in c) for c in cards]
     s,t=E[end]; cov=d+'/cover.png'
     if not os.path.exists(cov): Image.new('RGB',(1080,1920),(60,60,60)).save(cov)
-    v=dict(cam=cam,snd=snd,sync=sync,parts=P,title=title,title_end=te,cards=C,nosub=(),key=set(key.split()),plate=plate,end_snd=f'/home/claude/w/e/{end}.mp4',end_seg=s,end_txt=t,end_bg=ph(bg),cover=cov,blur=5,brk=set(brk)); v.update(kw)
+    v=dict(cam=cam,snd=snd,sync=sync,parts=P,title=title,title_end=te,cards=C,nosub=(),key=set(key.split()),plate=plate,end_snd=f'/home/claude/w/e/{end}.mp4',end_seg=s,end_txt=t,end_bg=ph(bg),cover=cov,brk=set(brk)); v.update(kw)
     open(d+'/cfg.py','w').write(''.join(f'{k}={x!r}\n' for k,x in v.items()))

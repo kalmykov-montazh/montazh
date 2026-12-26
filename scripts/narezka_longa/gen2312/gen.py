@@ -43,7 +43,7 @@ if __name__=='__main__':
     c={'cam':old['cam'],'snd':old['snd'],'sync':old['sync'],'parts':[dict(a=a,b=b,t=t,z=1.0,tochno=1,**({'vyrez':vy} if vy else {}))],
        'mozhno':[(w,'неудачный дубль, он сам сказал «заново»') for w in {x[2] for x in CUT.get(n,())}],
        'title':old['title'],'title_end':(0,'~'),'cards':cards,'nosub':(),'key':old['key'],'plate':((0,pw),old['plate'][1],pd)}
-    for q in ('end_snd','end_seg','end_txt','end_bg','cover','blur','brk','shift','sub_y','okno'):
+    for q in ('end_snd','end_seg','end_txt','end_bg','cover','brk','shift','sub_y','okno'):
         if q in old: c[q]=old[q]
     c['kart_ok']=1; pl={'p30':'yuristy','p57':'yuristy','p38':'yuristy','k07':'polet'}.get(n)   # плашка в конце = то, что звучит
     if pl: c['end_pl']=pl

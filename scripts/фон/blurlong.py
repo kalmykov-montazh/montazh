@@ -1,3 +1,4 @@
+raise SystemExit("РАЗМЫТИЕ ФОНА ОТМЕНЕНО (Евгений 26.12.2026 17:02): фон во всех роликах чистый, как снят. Не запускать. Порядок: scripts/KARTA_MONTAZHA.md, правка цвета: scripts/long/otd.py")
 """Размытый фон в готовом лонге (7 финал). Режимы кадра по времени: хук, крупная камера, слайд с окном камеры, заставка."""
 import numpy as np, cv2, subprocess, onnxruntime as ort, sys, time
 SRC, OUT = sys.argv[1], sys.argv[2]

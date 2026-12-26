@@ -13,5 +13,4 @@ end_seg=(0.0, 5.3)
 end_txt=('Снимаете квартиру в первый раз?', 'Гайд по аренде', 'на моём сайте')
 end_bg='/home/claude/nz/foto/zhara.png'
 cover='/home/claude/kl/k06/cover.png'
-blur=5
 brk=set()

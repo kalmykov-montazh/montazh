@@ -13,5 +13,4 @@ end_seg=(0.55, 4.38)
 end_txt=('Едете в Валенсию?', 'Гайд по Валенсии', 'на моём сайте')
 end_bg='/home/claude/nz/foto/vecher.png'
 cover='/home/claude/kl/k10/cover.png'
-blur=5
 brk=set()

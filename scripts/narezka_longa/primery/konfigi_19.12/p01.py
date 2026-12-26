@@ -13,7 +13,6 @@ end_seg=(0.84, 4.9)
 end_txt=('Ищете юриста по ВНЖ?', 'Юристы', 'на моём сайте')
 end_bg='/home/claude/nz/foto/kalendar.jpg'
 cover='/home/claude/kl/p01/cover.png'
-blur=5
 brk=set()
 shift=110
 sub_y=1330

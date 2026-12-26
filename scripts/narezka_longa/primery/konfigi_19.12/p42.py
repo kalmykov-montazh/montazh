@@ -13,7 +13,6 @@ end_seg=(0.2, 4.4)
 end_txt=('Нужна декларация?', 'Налоговые специалисты', 'на моём сайте')
 end_bg='/home/claude/nz/foto/nalichnye.jpg'
 cover='/home/claude/kl/p42/cover.png'
-blur=5
 brk=set()
 shift=110
 sub_y=1330

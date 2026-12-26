@@ -1,5 +1,5 @@
 # ВИД «ЛИЦО ВО ВЕСЬ ЭКРАН» для шортсов из лонга (совещание 25.12.2026, образцы s01 и s08). Зовёт narezka.py, когда в cfg.py есть lico=(x лица,).
-# Камера лонга горизонтальная 1388×778: вырезаем лицо, стену сверху дотягиваем размытием. Плашки 1000×400 над головой, между ними только лицо крупнее.
+# Камера лонга горизонтальная 1388×778: вырезаем лицо, стену сверху дотягиваем чётко, по наклону угла (26.12.2026, фон чистый, без размытия). Плашки 1000×400 над головой, между ними только лицо крупнее.
 # cards: ('kart','beg:178 €|на Booking|foto=fasad'), ('ceny',[(слово,подпись,цена,цвет)…],(слово,'ДЕШЕВЛЕ НА 15 €')) — карточка цен, он чуть меньше.
 # end_plashki=[((кусок,слово),'zashita_vnzh'),…] — концовка: лицо и рекламная плашка с адресом до последнего кадра.
 import cv2,numpy as np,math,re,sys,os,json,subprocess
@@ -11,6 +11,11 @@ SHIR={'lico':463,'plashka':549,'ceny':700,'zagl':590}   # сколько точ�
 ez=lambda v:max(0.,min(1.,v))
 sm=lambda v:(lambda x:x*x*(3-2*x))(ez(v))
 def otskok(t): p=min(1,max(0,t/.34)); q=p-1; return 1+2.4*q**3+1.4*q**2
+def vyrov(f,s,n=40):   # верхние строки камеры, сдвинутые по наклону угла стены к строке 0
+    r=f[:n].astype(np.float32); return np.stack([cv2.warpAffine(r[i:i+1],np.float32([[1,0,s*i],[0,1,0]]),(f.shape[1],1),borderMode=cv2.BORDER_REPLICATE)[0] for i in range(n)])
+def stroka(f,s): return cv2.GaussianBlur(vyrov(f,s).mean(0,keepdims=True),(5,1),1.)
+def naklon(f):   # наклон угла стены: при каком сдвиге строк край самый резкий
+    g=cv2.GaussianBlur(f[:40],(5,1),1.); b=max(np.linspace(-.3,.3,61),key=lambda s:(lambda d:float((d**4).sum()))(np.diff(vyrov(g,s).mean((0,2))))); return float(b)
 def main(N,P,TB,TT):
     C,D=N.C,N.D; pt,rgba,blit,shadowed=N.pt,N.rgba,N.blit,N.shadowed; fx=C['lico'][0] if isinstance(C['lico'][0],(int,float)) else None; FX=[fx]*len(P) if fx else [q[0] for q in C['lico']]
     SUB=subs_mix.timed(N.chisla([{'w':w[0],'s':w[1],'e':w[2]} for p in P for w in p['words']]),None); KEY={subs_mix.norm(k) for k in C['key']}; SC={}
@@ -109,9 +114,12 @@ def main(N,P,TB,TT):
     def frame0(t):
         f=N.body(min(t,TB-.06),P); f=posl[0] if f is None else f; posl[0]=f; kk=max([i for i,p in enumerate(P) if p['t0']<=t+1e-6] or [0]); cw=shir(t); k=W/cw; Y=H-778*k
         v=cv2.warpAffine(f,np.float32([[k,0,W/2-FX[kk]*k],[0,k,Y]]),(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE); v=cv2.addWeighted(v,1.45,cv2.GaussianBlur(v,(0,0),2.6),-.45,0)
-        y0=int(Y)+130; q=cv2.resize(f[:46],(174,6),interpolation=cv2.INTER_AREA).astype(np.float32); x0=(FX[kk]-cw/2)/8; q=q[:,max(0,int(x0)):int(x0+cw/8)+1].mean(0,keepdims=True); q=cv2.GaussianBlur(q,(0,0),3); q=cv2.resize(q,(60,1)); q=q[None] if q.ndim==2 else q
-        if st[0] is None or st[0][0]!=kk: st[0]=(kk,q)
-        st[0]=(kk,st[0][1]*.9+q*.1); up=cv2.resize(st[0][1],(W,1),interpolation=cv2.INTER_CUBIC); up=np.repeat(up,max(1,y0),0); up*=np.linspace(.90,1,max(1,y0))[:,None,None]; a=np.clip((y0-np.arange(y0))/125,0,1)[:,None,None].astype(np.float32); v[:y0]=(v[:y0]*(1-a)+up*a).clip(0,255).astype(np.uint8)
+        # верх кадра: стена продолжается ЧЁТКО, угол стены идёт дальше по своему наклону (Евгений 26.12.2026: угол над головой расплывался)
+        y0=int(Y)+130
+        if st[0] is None or st[0][0]!=kk: s=naklon(f); st[0]=(kk,stroka(f,s),s)
+        _,q,s=st[0]; q=q*.9+stroka(f,s)*.1; st[0]=(kk,q,s)
+        up=cv2.warpAffine(np.repeat(q,3,0),np.float32([[1/k,-s/k,-(W/2-FX[kk]*k)/k+s*Y/k],[0,0,1]]),(W,max(1,y0)),flags=cv2.INTER_LINEAR|cv2.WARP_INVERSE_MAP,borderMode=cv2.BORDER_REPLICATE)
+        up=up*np.linspace(.92,1,max(1,y0),dtype=np.float32)[:,None,None]; a=np.clip((y0-np.arange(y0))/125,0,1)[:,None,None].astype(np.float32); v[:y0]=(v[:y0]*(1-a)+up*a).clip(0,255).astype(np.uint8)
         busy=False
         if t<tt+.25:
             al=ez((tt+.25-t)/.25)

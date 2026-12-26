@@ -13,7 +13,6 @@ end_seg=(0.2, 4.35)
 end_txt=('Нужна медстраховка?', 'Подобрать страховку', 'на моём сайте')
 end_bg='/home/claude/nz/foto/pensionery.png'
 cover='/home/claude/kl/m08/cover.png'
-blur=5
 brk=set()
 shift=110
 sub_y=1330

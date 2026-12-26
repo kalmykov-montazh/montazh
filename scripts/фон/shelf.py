@@ -1,3 +1,4 @@
+raise SystemExit("РАЗМЫТИЕ ФОНА ОТМЕНЕНО (Евгений 26.12.2026 17:02): фон во всех роликах чистый, как снят. Не запускать. Порядок: scripts/KARTA_MONTAZHA.md, правка цвета: scripts/long/otd.py")
 import numpy as np, cv2, random
 random.seed(7); np.random.seed(7)
 W, H = 1264, 772

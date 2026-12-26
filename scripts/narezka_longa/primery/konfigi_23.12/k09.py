@@ -15,6 +15,5 @@ end_seg=(1.25, 4.74)
 end_txt=('Переезжаете в Испанию?', 'Всё для переезда', 'на моём сайте')
 end_bg='/home/claude/nz/foto/plyazh.png'
 cover='/home/claude/kl/k09/cover.png'
-blur=5
 brk=set()
 kart_ok=1

@@ -1,3 +1,4 @@
+raise SystemExit("РАЗМЫТИЕ ФОНА ОТМЕНЕНО (Евгений 26.12.2026 17:02): фон во всех роликах чистый, как снят. Не запускать. Порядок: scripts/KARTA_MONTAZHA.md, правка цвета: scripts/long/otd.py")
 import numpy as np, cv2, subprocess, onnxruntime as ort
 SRC = '/home/claude/s/src.mp4'
 A, B, E0, E1 = 429.98, 453.06, 658.30, 659.30

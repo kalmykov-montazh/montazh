@@ -13,7 +13,6 @@ end_seg=(0.6, 5.35)
 end_txt=('Сдаёте квартиру?', 'Управление квартирой', 'на моём сайте')
 end_bg='/home/claude/nz/foto/pismo.png'
 cover='/home/claude/kl/l17/cover.png'
-blur=5
 brk=set()
 shift=110
 sub_y=1330

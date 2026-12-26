@@ -13,7 +13,6 @@ end_seg=(0.93, 4.75)
 end_txt=('Подписываете договор аренды?', 'Разбор договора', 'на моём сайте')
 end_bg='/home/claude/nz/foto/klyuchi.png'
 cover='/home/claude/kl/l16/cover.png'
-blur=5
 brk=set()
 shift=110
 sub_y=1330

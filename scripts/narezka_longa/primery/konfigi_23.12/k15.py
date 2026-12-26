@@ -15,6 +15,5 @@ end_seg=(1.2, 5.26)
 end_txt=('Переезд и документы', 'Всё в одном месте', 'на моём сайте')
 end_bg='/home/claude/nz/foto/sever.png'
 cover='/home/claude/kl/k15/cover.png'
-blur=5
 brk=set()
 kart_ok=1

@@ -271,15 +271,6 @@ def warm(f):
         x=np.arange(256)/255.; g=np.clip(x**C.get('gamma',0.9),0,1); g=g+0.06*np.sin(2*np.pi*(g-0.5))*0.5
         lut=np.stack([np.clip(g*k*255,0,255) for k in C.get('wb',(0.955,1.0,1.03))],1).astype(np.uint8)[:,None,:].transpose(1,0,2)
     return cv2.LUT(f,lut)
-seg=None
-def mask(f):
-    global seg
-    if seg is None:
-        from ai_edge_litert.interpreter import Interpreter
-        seg=Interpreter('/tmp/mp/mediapipe/modules/selfie_segmentation/selfie_segmentation.tflite',num_threads=2); seg.allocate_tensors()
-    i,o=seg.get_input_details()[0],seg.get_output_details()[0]; h,w=i['shape'][1:3]
-    seg.set_tensor(i['index'],(cv2.cvtColor(cv2.resize(f,(w,h),interpolation=cv2.INTER_AREA),4).astype(np.float32)/255)[None]); seg.invoke(); m=seg.get_tensor(o['index'])[0,:,:,0]; return m
-pm=None
 OK_=None
 def okno(f,z):
     global OK_
@@ -300,17 +291,12 @@ def kadr(t):
         t-=d; z0=z1
     return 1.0
 def body(t,P):
-    global pm
     k=max([i for i,p in enumerate(P) if p['t0']<=t+1e-6] or [0]); p=P[k]; st=min(p['b'],otkuda(p,(t-p['t0'])*SP))
     f=camframe(st+C['sync'])
     if C.get('lico'): return f
     if C.get('okno'): return okno(f,p.get('z',1.0))
     x0=C['cx']-304; f=f[:,x0:x0+608]
-    if C.get('blur'):
-        m=mask(f); pm=m if pm is None or body.k!=k else 0.5*pm+0.5*m; body.k=k
-        g=cv2.cvtColor(f,6).astype(np.float32)/255; a=cv2.resize(pm,(608,1080),interpolation=cv2.INTER_LINEAR); r=(14,14); mg,ma=cv2.blur(g,r),cv2.blur(a,r); A=(cv2.blur(g*a,r)-mg*ma)/(cv2.blur(g*g,r)-mg*mg+2e-3); a=cv2.blur(A,r)*g+cv2.blur(ma-A*mg,r); a=np.clip((a-0.25)/0.5,0,1)[:,:,None]
-        q=cv2.resize(f,(152,270),interpolation=cv2.INTER_AREA); aq=cv2.resize(a,(152,270))[:,:,None]; w=1-aq+0.02; num=cv2.GaussianBlur(q*w,(0,0),C['blur']); den=cv2.GaussianBlur(w.astype(np.float32),(0,0),C['blur'])
-        bg=cv2.resize((num/den[:,:,None] if den.ndim==2 else num/den).astype(np.float32),(608,1080)); f=(f*a+bg*(1-a)).clip(0,255).astype(np.uint8)
+    # РАЗМЫТИЕ ФОНА УБРАНО НАВСЕГДА (Евгений 26.12.2026 17:02): фон чистый, как снят, фигуру не вырезаем. Поле blur в старых cfg.py не действует, не возвращать
     # КАДРИРОВАНИЕ (Евгений 22.12.2026 20:08, обязательно): лёгкое плавное увеличение и уменьшение, без движения вбок и без рывков, опора — макушка. Как в montazh97/p3/compose4.py; скачки крупности 1,07 на стыках убраны
     z=kadr(t) if C.get('kadr',1) else 1.0; sx,sy,SH=1080/608,1920/1080,C.get('shift',0); ax=(C['fx']-x0)*sx; ay=max(0,C['top'])
     f=cv2.warpAffine(f,np.float32([[sx*z,0,ax*(1-z)],[0,sy*z,SH*z+ay*(1-z)]]),(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT_101)

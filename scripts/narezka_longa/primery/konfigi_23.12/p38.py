@@ -15,7 +15,6 @@ end_seg=(0.84, 5.02)
 end_txt=('Ищете юриста по ВНЖ?', 'Юристы', 'на моём сайте')
 end_bg='/home/claude/nz/foto/poezdka.png'
 cover='/home/claude/kl/p38/cover.png'
-blur=5
 brk=set()
 sub_y=1590
 okno=(1345, 646, 500, 430)

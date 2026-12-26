@@ -13,7 +13,6 @@ end_seg=(0.0, 4.32)
 end_txt=('Документы и жизнь в Испании', 'Бесплатные шпаргалки', 'на моём сайте')
 end_bg='/home/claude/o34/pereezd.png'
 cover='/home/claude/kl/p34/cover.png'
-blur=5
 brk={'до'}
 shift=110
 sub_y=1330

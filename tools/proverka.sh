@@ -11,6 +11,7 @@ shag "Бот: все кнопки, RU и UA" node tools/test_bot_ua.mjs
 shag "Бот: сроки документов" node tools/test_sroki.mjs
 shag "Заявки партнёрам не теряются" node tools/test_zayavki.mjs
 shag "Счётчики кликов в D1" node tools/test_schet.mjs
+shag "Монтаж: фон чистый, без размытия" bash -c '! grep -nE "segment|mediapipe|cv2\.blur|GaussianBlur" scripts/long/otd.py && ! grep -nE "C\.get\(.blur.\)|def mask" scripts/narezka_longa/narezka.py && ! grep -rnE "(^|; *)blur *=" scripts/narezka_longa/primery scripts/narezka_longa/gen.py'
 shag "Сайт: язык и подписи" python3 tools/ssylki_yazyk.py --check
 [ $rc = 0 ] && echo "ВСЁ В ПОРЯДКЕ" || echo "ЕСТЬ ОШИБКИ, НЕ ВЫКЛАДЫВАТЬ"
 exit $rc

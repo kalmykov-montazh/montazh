@@ -13,7 +13,6 @@ end_seg=(0.0, 4.02)
 end_txt=('Пригоняете машину в Испанию?', 'Растаможка', 'на моём сайте')
 end_bg='/home/claude/nz/sh/ukr.png'
 cover='/home/claude/kl/nm/cover.png'
-blur=5
 brk=set()
 shift=120
 sub_y=1330

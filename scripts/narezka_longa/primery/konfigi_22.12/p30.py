@@ -13,7 +13,6 @@ end_seg=(0.2, 5.75)
 end_txt=('С временной защиты на ВНЖ?', 'Юристы', 'на моём сайте')
 end_bg='/home/claude/nz/foto/semya.jpg'
 cover='/home/claude/kl/p30/cover.png'
-blur=5
 brk=set()
 okno=(1345, 646, 500, 430)
 okno_y=610

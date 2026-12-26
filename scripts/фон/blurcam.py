@@ -1,3 +1,4 @@
+raise SystemExit("РАЗМЫТИЕ ФОНА ОТМЕНЕНО (Евгений 26.12.2026 17:02): фон во всех роликах чистый, как снят. Не запускать. Порядок: scripts/KARTA_MONTAZHA.md, правка цвета: scripts/long/otd.py")
 """Размытый фон для окна камеры. python3 blurcam.py out.mp4 x y w h keepjson start:end [start:end ...]
 keepjson: [[y0,y1,x0,x1],...] — зоны, которые всегда остаются резкими (микрофон, стол)."""
 import numpy as np, cv2, subprocess, sys, json, onnxruntime as ort
