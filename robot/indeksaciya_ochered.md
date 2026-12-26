@@ -229,3 +229,5 @@
 2026-12-26 | https://obmen-gagarina.site/ru/korysne/yak-zabroniuvaty-hotel-za-kordonom | 
 2026-12-26 | https://obmen-gagarina.site/orenda-avto | 
 2026-12-26 | https://obmen-gagarina.site/ru/orenda-avto | 
+2026-12-26 | https://obmen-gagarina.site/korysne/vidklyuchennya-svitla-kharkiv-shcho-maty-vdoma | 
+2026-12-26 | https://obmen-gagarina.site/ru/korysne/vidklyuchennya-svitla-kharkiv-shcho-maty-vdoma | 

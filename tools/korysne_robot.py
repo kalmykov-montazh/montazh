@@ -45,6 +45,7 @@ SSYLKI = """Партнёрские ссылки (только эти, адрес
 - eSIM Saily: https://kalmykovgroup.com/go/saily?src=obmen
 - eSIM Yesim: https://obmen-gagarina.site/t.php?s=yesim&c=zUjs2mVk&erid=2VtzqvYUdeo
 - аренда авто DiscoverCars: https://www.discovercars.com/?a_aid=kalmykovgroup (в русской части https://www.discovercars.com/ru?a_aid=kalmykovgroup)
+- товары AliExpress (с 26.12.2026, решение Евгения; только в статьях, где товар помогает по теме): фонарь https://obmen-gagarina.site/krm.php?k=likhtar, лампа https://obmen-gagarina.site/krm.php?k=lampa, кабель для роутера https://obmen-gagarina.site/krm.php?k=kabel, дорожный адаптер https://obmen-gagarina.site/krm.php?k=adapter, сумка в самолёт https://obmen-gagarina.site/krm.php?k=valiza. Павербанки и аккумуляторы туда не предлагать, в Украину их часто не везут. Amazon и испанские магазины не ставить
 - аренда авто, наша страница со странами: https://obmen-gagarina.site/orenda-avto (в русской части https://obmen-gagarina.site/ru/orenda-avto), ставить первой, DiscoverCars второй
 - аренда авто AutoEurope: https://obmen-gagarina.site/t.php?s=autoeurope&c=xafmmmCE&erid=2VtzqvskUKH
 - трансфер Welcome Pickups: https://obmen-gagarina.site/t.php?s=_&c=aOxEJWVl&erid=2VtzqvbScDV
