@@ -5,6 +5,8 @@ const OG_FEST = 'off'; // святкове оформлення: 'auto' — за
 const OG_TG = 'https://t.me/+osaN6D0LEPBlNzA6';
 const OG_TEL1 = '+380503130002';
 const OG_TEL2 = '+380684580002';
+const OG_WTG = 'https://t.me/+380503130002'; // написати на робочий номер
+const OG_WWA = 'https://wa.me/380503130002';
 const OG_ROUTE = 'https://www.google.com/maps/dir/?api=1&amp;destination=49.9762605,36.25439733';
 const OG_NAMES = ['USD' => 'Долар', 'EUR' => 'Євро', 'PLN' => 'Злотий', 'EURUSD' => 'Крос-курс'];
 
@@ -124,14 +126,24 @@ function og_spark($k) {
     return '<svg class="spk" viewBox="0 0 144 40" aria-hidden="true"><path class="sf" d="M' . implode('L', $p) . 'V40H4Z"/><path class="sl" d="M' . implode('L', $p) . '"/><circle cx="136" cy="' . explode(' ', end($p))[1] . '" r="3.5"/></svg>';
 }
 
+// Написати на робочий номер: Telegram і WhatsApp
+function og_write() { ?>
+<div class="wr" data-noi18n="1"><p><?= og_t('Або напишіть нам, зафіксуємо курс у листуванні', 'Или напишите нам, зафиксируем курс в переписке') ?></p><a class="btn line" href="<?= OG_WTG ?>" target="_blank" rel="noopener"><?= og_ico('tg') ?><span><?= og_t('Написати в Telegram', 'Написать в Telegram') ?></span></a><a class="btn line" href="<?= OG_WWA ?>" target="_blank" rel="noopener"><?= og_ico('wa') ?><span><?= og_t('Написати у WhatsApp', 'Написать в WhatsApp') ?></span></a></div>
+<?php }
+
 function og_call() { ?>
 <aside class="side">
-<div class="fix"><?= og_ico('lock') ?><p><b>Зафіксуємо курс на 1 годину</b><span>Зателефонуйте й приїжджайте за цей час</span></p></div>
-<ol class="fxs"><li>Подивіться курс у табло</li><li>Зателефонуйте й назвіть суму</li><li>Уточніть, чи є потрібна валюта</li><li>Приїжджайте протягом години</li></ol>
+<div class="fix"><?= og_ico('lock') ?><p><b>Зафіксуємо курс на 1 годину</b><span data-noi18n="1"><?= og_t('Зателефонуйте або напишіть і приїжджайте за цей час', 'Позвоните или напишите и приезжайте за это время') ?></span></p></div>
+<ol class="fxs"><li>Подивіться курс у табло</li><li data-noi18n="1"><?= og_t('Зателефонуйте або напишіть суму', 'Позвоните или напишите сумму') ?></li><li>Уточніть, чи є потрібна валюта</li><li>Приїжджайте протягом години</li></ol>
 <a class="btn gold" href="tel:<?= OG_TEL1 ?>"><?= og_ico('phone') ?><span>Зателефонувати</span> 050 313 00 02</a>
 <a class="tel2" href="tel:<?= OG_TEL2 ?>"><span>Другий номер:</span> 068 458 00 02</a>
-<a class="btn tgb" href="<?= OG_TG ?>" target="_blank" rel="noopener"><?= og_ico('tg') ?><span>Курс у Telegram</span></a>
+<?php og_write(); ?>
 </aside>
+<?php }
+
+// Канал: окремо від кнопок звʼязку, щоб не плутали з робочим Telegram
+function og_channel() { ?>
+<section class="card chan" data-noi18n="1"><?= og_ico('tg') ?><p><b><?= og_t('Наш Telegram-канал', 'Наш Telegram-канал') ?></b><span><?= og_t('Курс протягом дня, новини та підсумки тижня', 'Курс в течение дня, новости и итоги недели') ?></span></p><a class="btn line" href="<?= OG_TG ?>" target="_blank" rel="noopener"><?= og_t('Відкрити канал', 'Открыть канал') ?></a></section>
 <?php }
 
 // Фото й адреса праворуч від табло, тільки на широкому моніторі
@@ -163,12 +175,12 @@ function og_footer($ad = '') { ?>
 <div class="fc"><p class="logo"><b>ОБМІН</b> <span>ГАГАРІНА</span></p><p>Харків, Аерокосмічний просп. (Гагаріна), 41/2</p><p><a href="tel:<?= OG_TEL1 ?>">+380 50 313 00 02</a><br><a href="tel:<?= OG_TEL2 ?>">+380 68 458 00 02</a></p></div>
 <div class="fc"><p class="fh">Курс у Харкові сьогодні</p><a href="/kurs-dolara-kharkiv">Курс долара</a><a href="/kurs-yevro-kharkiv">Курс євро</a><a href="/kurs-zlotoho-kharkiv">Курс злотого</a></div>
 <div class="fc"><p class="fh">Корисне</p><a href="/novyny">Новини про курс</a><a href="/korysne">Усі статті</a><a href="/poyizdky">Сервіси для поїздок</a></div>
-<div class="fc"><p class="fh">Ми в соцмережах</p><a href="<?= OG_TG ?>" target="_blank" rel="noopener"><?= og_ico('tg') ?>Telegram</a><a href="https://www.instagram.com/obmen_gagarina/" target="_blank" rel="noopener"><?= og_ico('ig') ?>Instagram</a><a href="https://www.facebook.com/obmengagarina" target="_blank" rel="noopener"><?= og_ico('fb') ?>Facebook</a></div>
+<div class="fc"><p class="fh">Ми в соцмережах</p><a href="<?= OG_TG ?>" target="_blank" rel="noopener"><?= og_ico('tg') ?><span data-noi18n="1">Telegram-канал</span></a><a href="https://www.instagram.com/obmen_gagarina/" target="_blank" rel="noopener"><?= og_ico('ig') ?>Instagram</a><a href="https://www.facebook.com/obmengagarina" target="_blank" rel="noopener"><?= og_ico('fb') ?>Facebook</a></div>
 <p class="fl2"><span>© <?= date('Y') ?></span> <span>Обмін Валют на Гагаріна</span>. <span>Всі курси носять інформаційний характер</span>. <span>Працюємо лише з готівковою валютою. Операції з криптовалютою не здійснюємо</span></p>
 <?php if ($ad): ?><p class="adn"><?= e($ad) ?></p><?php endif; ?>
 </div></footer>
-<div class="bar"><a class="btn gold" href="tel:<?= OG_TEL1 ?>"><?= og_ico('phone') ?><span data-noi18n="1"><?= og_t('Дзвонити', 'Позвонить') ?></span></a><a class="btn tgb" href="<?= OG_ROUTE ?>" target="_blank" rel="noopener"><?= og_ico('navigation') ?><span data-noi18n="1"><?= og_t('Як пройти', 'Как пройти') ?></span></a><a class="btn tgb" href="<?= OG_TG ?>" target="_blank" rel="noopener"><?= og_ico('tg') ?>Telegram</a></div>
-<script src="/track.js?v=3" defer></script>
+<div class="bar" data-noi18n="1"><a class="btn gold" href="tel:<?= OG_TEL1 ?>"><?= og_ico('phone') ?><span><?= og_t('Дзвонити', 'Позвонить') ?></span></a><a class="btn tgb" href="<?= OG_WTG ?>" target="_blank" rel="noopener"><?= og_ico('tg') ?><span><small><?= og_t('Написати', 'Написать') ?></small>Telegram</span></a><a class="btn tgb" href="<?= OG_WWA ?>" target="_blank" rel="noopener"><?= og_ico('wa') ?><span><small><?= og_t('Написати', 'Написать') ?></small>WhatsApp</span></a><a class="btn tgb" href="<?= OG_ROUTE ?>" target="_blank" rel="noopener"><?= og_ico('navigation') ?><span><?= og_t('Як пройти', 'Как пройти') ?></span></a></div>
+<script src="/track.js?v=4" defer></script>
 <script src="/i18n.js?v=4" defer></script>
 <script src="<?= og_v('site.js') ?>" defer></script>
 <?php }
