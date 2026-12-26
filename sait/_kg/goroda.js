@@ -24,7 +24,7 @@ const TIQ = { en: '/en/barcelona-attractions-c66342/', es: '/es/atracciones-barc
 export function put(host, lang, gorod) {
   host = host.replace(/^www\./, '');
   if (host === 'kiwitaxi.com') return KIWI[lang] ? KIWI[lang] + '/spain' + (gorod === 'spain' ? '' : '/' + gorod) : '';
-  if (host === 'radicalstorage.com') return gorod === 'spain' ? '' : RAD[lang] + (/ru|uk/.test(lang) && RAD_RU[gorod] || gorod);
+  if (host === 'radicalstorage.com') return gorod === 'spain' ? (/ru|uk/.test(lang) ? '/ru/' : '') : RAD[lang] + (/ru|uk/.test(lang) && RAD_RU[gorod] || gorod);
   if (host === 'getyourguide.es') return GYG_G[gorod] ? '/' + GYG_G[gorod] : '';
   if (host === 'getyourguide.com') return GYG_G[gorod] ? GYG[lang] + GYG_G[gorod] : lang === 'ru' || lang === 'uk' ? GYG[lang] : '';
   if (host === 'viator.com') return VIA[gorod] && /en|es/.test(lang) ? (lang === 'es' ? '/es-ES/' : '/') + VIA[gorod] : '';

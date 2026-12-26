@@ -107,6 +107,7 @@ for (const key of keys) { const e = { BOT_KV: kv({}) }; const x = await GO.onReq
     ['https://radicalstorage.com/?track_id=1-809770', '/en/guides/luggage-storage-valencia', 'https://radicalstorage.com/luggage-storage/valencia?track_id=1-809770'],
     ['https://radicalstorage.com/es?track_id=1', '/es/guias/aeropuerto-de-barcelona-al-centro', 'https://radicalstorage.com/es/consigna-equipaje/barcelona?track_id=1'],
     ['https://radicalstorage.com/?track_id=1', '/polezno/ua/kamery-hraneniya-v-valensii', 'https://radicalstorage.com/ru/kamery-hranenija/valensiya?track_id=1'],
+    ['https://radicalstorage.com/?track_id=1', '/poezdki/', 'https://radicalstorage.com/ru/?track_id=1'],
     ['https://kiwitaxi.com/?tpo=1', '/en/guides/alicante-airport-to-benidorm', 'https://kiwitaxi.com/en/spain/alicante?tpo=1'],
     ['https://kiwitaxi.com/?tpo=1', '/polezno/kak-dobratsya-iz-aeroporta-valensii-v-tsentr', 'https://kiwitaxi.com/?tpo=1'],
     ['https://www.getyourguide.com/?partner_id=1', '/polezno/maskleta-na-falyas-v-valensii-gde-vstat', 'https://www.getyourguide.com/ru-ru/valencia-l49/?partner_id=1'],

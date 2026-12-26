@@ -52,12 +52,13 @@ ZASHCHITA = {'401', '403', '429', '503', 'не ответил'}
 PARTN = re.compile(r'kalmykovgroup\.com/go/|tp\.media|awin1|addrevenue|tradedoubler|anrdoezrs|dpbolvw|tkqlhce|jdoqocy|discovercars|amazon\.|sovrn|stripe\.com|etsy\.com')
 chist = lambda e: re.sub(r'https?://(www\.)?', '', e).split('?')[0][:90]
 
+AL = {'en': 'en-GB,en;q=0.9', 'es': 'es-ES,es;q=0.9', 'ru': 'ru-RU,ru;q=0.9,en;q=0.5', 'ua': 'uk-UA,uk;q=0.9,ru;q=0.7,en;q=0.5', 'de': 'de-DE,de;q=0.9', 'nl': 'nl-NL,nl;q=0.9'}
 def odna(u, ref=''):
     for popytka in (1, 2):
         try:
             put_ = Put()
             op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()), put_)
-            r = op.open(urllib.request.Request(u, headers={**UA, 'Referer': ref} if ref else UA), timeout=30)
+            r = op.open(urllib.request.Request(u, headers={**UA, 'Referer': ref, 'Accept-Language': AL[yaz(ref.replace(BASE + '/', ''))]} if ref else UA), timeout=30)
             b = r.read(300000).decode('utf-8', 'replace'); e = r.geturl()
             for _ in range(3):   # Tradedoubler переводит дальше скриптом на странице, обычный переход его не видит
                 if 'tradedoubler' not in e: break
@@ -129,6 +130,8 @@ if __name__ == '__main__':
     for l, ref, (u, s, e, t) in yazyk_i_gorod():
         est, dom = LANG.get((u, ref), ''), chist(e).split('/')[0]
         ploho = s == 'ок' and est and not est.startswith(OZHID[l]) and (dom, l) not in NET_YAZYKA
+        # язык виден и в адресе: Kiwitaxi и Booking пишут в коде страницы «en», а сама страница испанская или украинская
+        if ploho and re.search({'es': r'/es(/|$)|\.es\.html', 'ua': r'/(ua|uk|ru)(/|$)', 'ru': r'/ru(/|$)'}.get(l, r'\.en-gb\.html'), chist(e)): ploho = False
         if s in ('404', '410', 'СТРАНИЦЫ НЕТ'): ploho = True
         stroka = f"{u.split('/go/')[1].split('?')[0]} | {l} | {ref.replace(BASE, '')} | {s} {chist(e)} | {est} | {t[:60]}"
         print(('⚠ ' if ploho else '') + stroka)
