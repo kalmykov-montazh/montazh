@@ -1,16 +1,36 @@
 {
- "obnovleno": "2026-12-26T16:10Z",
+ "obnovleno": "2026-12-26T16:30Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 4 свежих",
-  "RTVE: 0 подходящих из 47 свежих",
-  "El País: 1 подходящих из 7 свежих",
+  "EFE: 0 подходящих из 3 свежих",
+  "RTVE: 1 подходящих из 45 свежих",
+  "El País: 1 подходящих из 8 свежих",
   "El Mundo: 1 подходящих из 2 свежих",
-  "20minutos: 1 подходящих из 16 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "20minutos: 2 подходящих из 20 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Barcelona amplía hasta finales de 2027 las ayudas a comunidades de vecinos que prohíban los pisos turísticos",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-26T16:07Z",
+   "poslednee": "2026-12-26T16:07Z",
+   "ssylki": [
+    "https://www.20minutos.es/cataluna/barcelona/barcelona-amplia-hasta-finales-2027-las-ayudas-comunidades-vecinos-que-prohiban-los-pisos-turisticos_7077931_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Barcelona amplía hasta finales de 2027 las ayudas a comunidades de vecinos que prohíban los pisos turísticos",
+     "ssylka": "https://www.20minutos.es/cataluna/barcelona/barcelona-amplia-hasta-finales-2027-las-ayudas-comunidades-vecinos-que-prohiban-los-pisos-turisticos_7077931_0.html",
+     "vremya": "2026-12-26T16:07Z"
+    }
+   ]
+  },
   {
    "tema": "Rusia se niega a prolongar la tregua navideña y ataca Kiev con misiles balísticos",
    "izdaniy": 1,
@@ -68,6 +88,26 @@
      "zagolovok": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
      "ssylka": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
      "vremya": "2026-12-26T15:19Z"
+    }
+   ]
+  },
+  {
+   "tema": "🔸Estados Unidos mantiene su política de máxima presión sobre Cuba, donde la escasez de combustible, los apagones y la inflación agravan una crisis económica que golpea especialmente a la población. - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-26T14:40Z",
+   "poslednee": "2026-12-26T14:40Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNaDZEdU1jajVYbkJOdEx3dlNFbzFFQ2YwNUY4TTItd0V1UTVqRE5aWVdfV2dKenhsVEdGSUptclNoNVV6c1AwcDdXdzRqQWtXMWdCMGRaOGRjd1VsaHdwQS04Y0xSNDA0dlllNUFrQTVILWlWMVh2b3JUVXM4U0FuNGpkUHNiNmJHZnd0cnFhb0tOUzBqWjRzSmRqbGdxeXdwM2ZDZzIwd1hSd0dZWVZtY2lfdThla0RwVTZmTnZsMXJiS1RMQ3NucUM1QnJJeWt5blFSamt1VTFLZWk1STJjM0J3cklVSW4xUFB5SThMd1BQNmVvT3cxdlVfQkdkcGVxNG81Q3RrQzlFTjJBVHdYeEhHOWJjOHRJZE5kZGctbFJrWmI0NDl1WEdvZDhSN290Rk5jcVBYYmVSSWg3LVBuZFJPMnhMTmNEN3U4Y2Flby1LbS1qcFdXWg?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔸Estados Unidos mantiene su política de máxima presión sobre Cuba, donde la escasez de combustible, los apagones y la inflación agravan una crisis económica que golpea especialmente a la población. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNaDZEdU1jajVYbkJOdEx3dlNFbzFFQ2YwNUY4TTItd0V1UTVqRE5aWVdfV2dKenhsVEdGSUptclNoNVV6c1AwcDdXdzRqQWtXMWdCMGRaOGRjd1VsaHdwQS04Y0xSNDA0dlllNUFrQTVILWlWMVh2b3JUVXM4U0FuNGpkUHNiNmJHZnd0cnFhb0tOUzBqWjRzSmRqbGdxeXdwM2ZDZzIwd1hSd0dZWVZtY2lfdThla0RwVTZmTnZsMXJiS1RMQ3NucUM1QnJJeWt5blFSamt1VTFLZWk1STJjM0J3cklVSW4xUFB5SThMd1BQNmVvT3cxdlVfQkdkcGVxNG81Q3RrQzlFTjJBVHdYeEhHOWJjOHRJZE5kZGctbFJrWmI0NDl1WEdvZDhSN290Rk5jcVBYYmVSSWg3LVBuZFJPMnhMTmNEN3U4Y2Flby1LbS1qcFdXWg?oc=5",
+     "vremya": "2026-12-26T14:40Z"
     }
    ]
   },
