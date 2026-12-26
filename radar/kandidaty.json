@@ -1,16 +1,36 @@
 {
- "obnovleno": "2026-12-26T16:30Z",
+ "obnovleno": "2026-12-26T16:50Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 0 подходящих из 3 свежих",
-  "RTVE: 1 подходящих из 45 свежих",
+  "RTVE: 0 подходящих из 22 свежих",
   "El País: 1 подходящих из 8 свежих",
-  "El Mundo: 1 подходящих из 2 свежих",
-  "20minutos: 2 подходящих из 20 свежих",
+  "El Mundo: 1 подходящих из 3 свежих",
+  "20minutos: 3 подходящих из 19 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Un incendio provoca el derrumbe parcial del tejado de una vivienda en Mutxamel en Nochebuena",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-26T16:32Z",
+   "poslednee": "2026-12-26T16:32Z",
+   "ssylki": [
+    "https://www.20minutos.es/comunidad-valenciana/alicante/un-incendio-provoca-derrumbe-parcial-tejado-una-vivienda-mutxamel-nochebuena_7077936_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Un incendio provoca el derrumbe parcial del tejado de una vivienda en Mutxamel en Nochebuena",
+     "ssylka": "https://www.20minutos.es/comunidad-valenciana/alicante/un-incendio-provoca-derrumbe-parcial-tejado-una-vivienda-mutxamel-nochebuena_7077936_0.html",
+     "vremya": "2026-12-26T16:32Z"
+    }
+   ]
+  },
   {
    "tema": "Barcelona amplía hasta finales de 2027 las ayudas a comunidades de vecinos que prohíban los pisos turísticos",
    "izdaniy": 1,
