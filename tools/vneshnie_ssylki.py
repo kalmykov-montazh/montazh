@@ -82,7 +82,7 @@ def odna(u, ref=''):
 # 26.12.2026 (Евгений: «на тот ли язык, на ту ли экскурсию, постоянно контролировать»): открываем короткие ссылки так, как человек со страницы статьи
 # на каждом языке, и сверяем язык и город сайта партнёра. Партнёры, у которых нужного языка нет совсем, — в NET_YAZYKA
 OZHID = {'en': ('en',), 'es': ('es', 'ca'), 'ru': ('ru',), 'ua': ('uk', 'ru'), 'de': ('de',), 'nl': ('nl',)}
-NET_YAZYKA = {('autoeurope.eu', 'ru'), ('autoeurope.eu', 'ua'), ('es.qeeq.com', 'ru'), ('es.qeeq.com', 'ua'), ('kiwitaxi.com', 'ru'), ('trip.com', 'ru'), ('trip.com', 'ua'), ('aviasales.com', 'ru'), ('aviasales.com', 'ua')}
+NET_YAZYKA = {('autoeurope.eu', 'ru'), ('autoeurope.eu', 'ua'), ('qeeq.com', 'ru'), ('qeeq.com', 'ua'), ('kiwitaxi.com', 'ru'), ('trip.com', 'ru'), ('trip.com', 'ua'), ('aviasales.com', 'ru'), ('aviasales.com', 'ua')}
 def yazyk_i_gorod():
     zad = []
     for u in sorted(U):
