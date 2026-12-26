@@ -91,7 +91,7 @@ El último domingo de febrero, en las Torres de Serranos. La Fallera Mayor anunc
 
 Del 1 al 19 de marzo, cada día a las 14:00 en punto, se dispara una mascletà en la Plaza del Ayuntamiento. Se escucha y se siente en el cuerpo más de lo que se mira: los petardos estallan con ritmo, el estruendo crece durante cinco o seis minutos y al final tiembla el suelo. Cada día dispara una pirotecnia distinta.
 
-Es gratis, pero la plaza se llena pronto. La gente coge sitio una hora antes o más, y en los días grandes todavía antes. Para los niños, tapones o cascos antirruido: el volumen es serio.
+Es gratis, pero la plaza se llena pronto. La gente coge sitio una hora antes o más, y en los días grandes todavía antes. Para los niños, tapones o cascos antirruido: el volumen es serio. En [mascletà Fallas 2027: dónde verla](/es/guias/mascleta-valencia-fallas-donde-verla) tienes las calles, las horas y lo que está prohibido llevar.
 
 ### Los castillos de fuegos
 

@@ -112,7 +112,7 @@ How to watch it safely:
 3. Doctors suggest keeping your mouth slightly open during the blasts, which lowers the pressure on the eardrum.
 4. Bring ear defenders for children, while ordinary earplugs are enough for adults. Pack them at home before the trip.
 
-It pays to arrive early, because on the main days the spots around the square fill up an hour to an hour and a half before 14:00, and balconies around it are rented out to watch the mascletà.
+It pays to arrive early, because on the main days the spots around the square fill up an hour to an hour and a half before 14:00, and balconies around it are rented out to watch the mascletà. Streets and arrival times are in [where to stand for the mascletà](/en/guides/mascleta-valencia-fallas-where-to-stand).
 
 ## Fallas with kids
 
@@ -120,7 +120,7 @@ Children love the festival, as long as you have a plan. During the day, walk aro
 
 - Write your phone number on your child's arm or on a wristband, which is the simplest protection in a crowd
 - Agree that a lost child stays where they are and goes to a police officer
-- A pushchair barely moves in the centre at lunchtime and in the evening, so a baby carrier works better
+- A pushchair barely moves in the centre at lunchtime and in the evening, and in 2026 pushchairs were banned near the square from 12:30 to 15:00, so a baby carrier works better
 - The Cremà night is hard for little ones. The children's fallas burn at 20:00, so you can watch those and leave
 
 ## March weather and what to pack

@@ -91,7 +91,7 @@ The last Sunday of February, at the Serranos Towers. The Fallera Mayor (the fest
 
 From 1 to 19 March, every day at exactly 2 pm, a mascletà goes off in Plaza del Ayuntamiento. You hear and feel it more than you watch it: firecrackers explode in rhythm, the noise builds for five or six minutes, and at the end the ground shakes under your feet. A different pyrotechnics company performs each day.
 
-It is free, but the square fills up early. People take their spots an hour or more before, and even earlier on the main days. Bring earplugs or ear defenders for children; the volume is serious.
+It is free, but the square fills up early. People take their spots an hour or more before, and even earlier on the main days. Bring earplugs or ear defenders for children; the volume is serious. Our guide [mascletà Valencia 2027: where to stand](/en/guides/mascleta-valencia-fallas-where-to-stand) lists the streets, arrival times and banned items.
 
 ### Night fireworks
 
@@ -167,7 +167,7 @@ How to get around during the festival, which metro stations close for the mascle
 
 ## FAQ
 
-### When is Las Fallas in 2027?
+### When does Las Fallas take place in 2027?
 
 The festival runs through March up to the 19th. The mascletà is every day from 1 to 19 March, the opening Crida is on 28 February, the main days are 15–19 March and the Cremà is on Friday 19 March 2027.
 

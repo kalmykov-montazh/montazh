@@ -110,7 +110,7 @@ Cómo verla sin hacerte daño.
 3. Los médicos aconsejan abrir un poco la boca durante las explosiones, así el tímpano recibe menos presión.
 4. Para los niños lleva cascos antirruido, y a los adultos les bastan unos tapones normales.
 
-A la mascletà hay que llegar con tiempo. En los días grandes los sitios alrededor de la plaza se ocupan con una hora u hora y media de antelación, y desde los balcones de alrededor se ofrece verla pagando.
+A la mascletà hay que llegar con tiempo. En los días grandes los sitios alrededor de la plaza se ocupan con una hora u hora y media de antelación, y desde los balcones de alrededor se ofrece verla pagando. Las calles y las horas están en [dónde ver la mascletà](/es/guias/mascleta-valencia-fallas-donde-verla).
 
 ## Fallas con niños
 
@@ -118,7 +118,7 @@ Con niños la fiesta es preciosa, pero hace falta un plan. De día recorre barri
 
 - Escribe tu teléfono en el brazo del niño o en una pulsera, entre la multitud es la protección más fácil
 - Pactad que si se pierde se queda quieto y busca a un policía
-- El carrito apenas pasa por el centro a mediodía y por la tarde, va mejor una mochila portabebés
+- El carrito apenas pasa por el centro a mediodía y por la tarde, y en 2026 no se permitían carritos junto a la plaza de 12:30 a 15:00, así que va mejor una mochila portabebés
 - La noche de la Cremà es dura para los pequeños, las fallas infantiles arden a las 20:00, se pueden ver y volver al hotel
 
 ## El tiempo en marzo y qué llevar
