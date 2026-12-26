@@ -1,16 +1,36 @@
 {
- "obnovleno": "2026-12-26T12:27Z",
+ "obnovleno": "2026-12-26T12:47Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 14 свежих",
-  "RTVE: 0 подходящих из 45 свежих",
+  "EFE: 2 подходящих из 16 свежих",
+  "RTVE: 0 подходящих из 53 свежих",
   "El País: 0 подходящих из 1 свежих",
   "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 3 подходящих из 26 свежих",
+  "20minutos: 3 подходящих из 25 свежих",
   "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Conceden 2,5 millones en ayudas a un récord de 1.594 universitarios que estudian en la UE - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-26T12:33Z",
+   "poslednee": "2026-12-26T12:33Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQldsME9wYlFEeGdrRy1HNldFRkZNMlRRdW41VTJkSlM3SGxVUm1zSFVXTVExamZsQnFwZ09SRlR2b0RXMGR6UFJORTdNWDRTRFdSMEJUaTBoUFc2UHR2NnJ3Yk0yd2xSc0NKckI5eFBNNThHZ2tXTEZ0SmUxblp5MTJVSi1UYjlkM1d6YXV3?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Conceden 2,5 millones en ayudas a un récord de 1.594 universitarios que estudian en la UE - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQldsME9wYlFEeGdrRy1HNldFRkZNMlRRdW41VTJkSlM3SGxVUm1zSFVXTVExamZsQnFwZ09SRlR2b0RXMGR6UFJORTdNWDRTRFdSMEJUaTBoUFc2UHR2NnJ3Yk0yd2xSc0NKckI5eFBNNThHZ2tXTEZ0SmUxblp5MTJVSi1UYjlkM1d6YXV3?oc=5",
+     "vremya": "2026-12-26T12:33Z"
+    }
+   ]
+  },
   {
    "tema": "Fallece Horacio Umpiérrez, viceconsejero de Cultura del Gobierno de Canarias - EFE - Agencia de noticias",
    "izdaniy": 1,
@@ -148,73 +168,6 @@
      "zagolovok": "Las buenas noticias a nivel internacional en un 2026 marcado por los conflictos y la caída de la ayuda humanitaria",
      "ssylka": "https://www.europapress.es/internacional/noticia-buenas-noticias-nivel-internacional-2026-marcado-conflictos-caida-ayuda-humanitaria-20261226090250.html",
      "vremya": "2026-12-26T08:02Z"
-    }
-   ]
-  },
-  {
-   "tema": "Vox culmina en 2026 su 'salto' electoral al pasar del vacío institucional... a cuatro 'vices' autonómicos y un posible gobierno con Feijóo",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-26T06:41Z",
-   "poslednee": "2026-12-26T06:41Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/vox-culmina-2026-su-salto-electoral-pasar-vacio-institucional-cuatro-vices-autonomicos-un-posible-gobierno-con-feijoo_7076317_0.html",
-    "https://www.20minutos.es/nacional/vox-culmina-2026-su-salto-electoral-pasar-vacio-institucional-cuatro-vices-autonomicos-un-posible-gobierno-con-feijoo_7076317_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Vox culmina su 'salto' electoral al pasar del vacío institucional... a cuatro 'vices' autonómicos y un posible gobierno con Feijóo",
-     "ssylka": "https://www.20minutos.es/nacional/vox-culmina-2026-su-salto-electoral-pasar-vacio-institucional-cuatro-vices-autonomicos-un-posible-gobierno-con-feijoo_7076317_0.html",
-     "vremya": "2026-12-26T06:41Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Vox culmina en 2026 su 'salto' electoral al pasar del vacío institucional... a cuatro 'vices' autonómicos y un posible gobierno con Feijóo",
-     "ssylka": "https://www.20minutos.es/nacional/vox-culmina-2026-su-salto-electoral-pasar-vacio-institucional-cuatro-vices-autonomicos-un-posible-gobierno-con-feijoo_7076317_0.html",
-     "vremya": "2026-12-26T06:41Z"
-    }
-   ]
-  },
-  {
-   "tema": "36 positivos a alcohol y 27 a droga en la última campaña de tráfico de la DGT en La Rioja - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-26T06:33Z",
-   "poslednee": "2026-12-26T06:33Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVnhlMXRRem44VFhpVUpxUHR2cTZvUjV5dTlmZVJQTlA0ZlVxZGU2RTdlWkJtT2wwSElPT2Ywd3ZQLVgwN2tXVkdYSHNTVGp5ekhFc3NKTm02SXk1dWkzTTMydXhSVzJPX1BnMWFyS0U2aHgtV242OFBBeFJQbDJHbEo1NzVSQUFpSFZjQXlQdHIwSWRXZlUzQ0FJbGpnelZoek1nSHB6enNaMHEzcGFuTDBGVzE2MmRDRkctbHViTDJXclJL?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "36 positivos a alcohol y 27 a droga en la última campaña de tráfico de la DGT en La Rioja - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVnhlMXRRem44VFhpVUpxUHR2cTZvUjV5dTlmZVJQTlA0ZlVxZGU2RTdlWkJtT2wwSElPT2Ywd3ZQLVgwN2tXVkdYSHNTVGp5ekhFc3NKTm02SXk1dWkzTTMydXhSVzJPX1BnMWFyS0U2aHgtV242OFBBeFJQbDJHbEo1NzVSQUFpSFZjQXlQdHIwSWRXZlUzQ0FJbGpnelZoek1nSHB6enNaMHEzcGFuTDBGVzE2MmRDRkctbHViTDJXclJL?oc=5",
-     "vremya": "2026-12-26T06:33Z"
-    }
-   ]
-  },
-  {
-   "tema": "Navidad en un comedor social: muchas ganas, mucha ayuda y más de 300 personas atendidas - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-26T06:32Z",
-   "poslednee": "2026-12-26T06:32Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUXZrcjVDci1OZmlTblYtRWg1dFJtSWFpM25rOGFpRVpJWFdlcEtJUGlVT25kUU1JUXZCOGMzWFZRX3g3bExHZHZ2S09zc0lxNUV6d09Pa3lmbm5QN0VLd1VRSlY2ZjZsOC04MmR1YlI4dFM1cUtSdnFuTXRwV3luc0JwSEtwVjNhVGtjYUsyOGVYSDlfcWNZZkIyVWpyZnlTUHk5S1V1bkd5aU5TRmF2Ullka0RpZUQ5b0UwLWc2R0g?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Navidad en un comedor social: muchas ganas, mucha ayuda y más de 300 personas atendidas - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUXZrcjVDci1OZmlTblYtRWg1dFJtSWFpM25rOGFpRVpJWFdlcEtJUGlVT25kUU1JUXZCOGMzWFZRX3g3bExHZHZ2S09zc0lxNUV6d09Pa3lmbm5QN0VLd1VRSlY2ZjZsOC04MmR1YlI4dFM1cUtSdnFuTXRwV3luc0JwSEtwVjNhVGtjYUsyOGVYSDlfcWNZZkIyVWpyZnlTUHk5S1V1bkd5aU5TRmF2Ullka0RpZUQ5b0UwLWc2R0g?oc=5",
-     "vremya": "2026-12-26T06:32Z"
     }
    ]
   }
