@@ -1,16 +1,36 @@
 {
- "obnovleno": "2026-12-26T15:09Z",
+ "obnovleno": "2026-12-26T15:29Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 6 свежих",
-  "RTVE: 0 подходящих из 47 свежих",
-  "El País: 0 подходящих из 2 свежих",
-  "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 0 подходящих из 8 свежих",
+  "EFE: 0 подходящих из 7 свежих",
+  "RTVE: 0 подходящих из 32 свежих",
+  "El País: 0 подходящих из 3 свежих",
+  "El Mundo: 0 подходящих из 2 свежих",
+  "20minutos: 1 подходящих из 12 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Tomar helado después de una operación no acelera la recuperación, pero podría ayudar contra las náuseas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-26T15:20Z",
+   "poslednee": "2026-12-26T15:20Z",
+   "ssylki": [
+    "https://www.20minutos.es/salud/tomar-helado-despues-una-operacion-no-acelera-recuperacion-pero-podria-ayudar-contra-las-nauseas_7077921_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Tomar helado después de una operación no acelera la recuperación, pero podría ayudar contra las náuseas",
+     "ssylka": "https://www.20minutos.es/salud/tomar-helado-despues-una-operacion-no-acelera-recuperacion-pero-podria-ayudar-contra-las-nauseas_7077921_0.html",
+     "vremya": "2026-12-26T15:20Z"
+    }
+   ]
+  },
   {
    "tema": "La mascarada del Zangarrón persigue entre niebla y frío a los vecinos de Sanzoles (Zamora) - EFE - Agencia de noticias",
    "izdaniy": 1,
@@ -128,26 +148,6 @@
      "zagolovok": "La DGT aclara la forma de actuar ante una orden de parada de los agentes de la Guardia Civil en carretera",
      "ssylka": "https://www.20minutos.es/motor/movilidad/dgt-aclara-forma-actuar-ante-orden-parada-agentes-guardia-civil-carretera_7076325_0.html",
      "vremya": "2026-12-26T11:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Danny Boyle alerta sobre la amenaza de la IA al periodismo - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-26T09:17Z",
-   "poslednee": "2026-12-26T09:17Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNjV6aFA4enVtd2tXaTJ5eHFleFhZWW5Cb0xNSGdlVHRhNXZyMUpCanNZQWhhMkJKNEhKWUw3V2xzQUNOUjE2WEdTUVdYdHVxTkg3dGUyeXFrSDFGSXA4RC1FYS1CcG9BYVVpcE5ZX1BsbF9PM3FpVWdlQjhoT05JSjBxaWc0Yk8zMmdvOWpITkF4eEtnSEpUMXVFcE1vQnJDY0lOSnhEa1pnR3FZTWhjSWF4ZDcwTE91SzhNRVRMUjhFUEVM?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Danny Boyle alerta sobre la amenaza de la IA al periodismo - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNjV6aFA4enVtd2tXaTJ5eHFleFhZWW5Cb0xNSGdlVHRhNXZyMUpCanNZQWhhMkJKNEhKWUw3V2xzQUNOUjE2WEdTUVdYdHVxTkg3dGUyeXFrSDFGSXA4RC1FYS1CcG9BYVVpcE5ZX1BsbF9PM3FpVWdlQjhoT05JSjBxaWc0Yk8zMmdvOWpITkF4eEtnSEpUMXVFcE1vQnJDY0lOSnhEa1pnR3FZTWhjSWF4ZDcwTE91SzhNRVRMUjhFUEVM?oc=5",
-     "vremya": "2026-12-26T09:17Z"
     }
    ]
   }
