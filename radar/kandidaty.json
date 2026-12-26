@@ -1,26 +1,28 @@
 {
- "obnovleno": "2026-12-26T21:33Z",
+ "obnovleno": "2026-12-26T21:53Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 9 свежих",
-  "RTVE: 1 подходящих из 60 свежих",
+  "EFE: 1 подходящих из 8 свежих",
+  "RTVE: 1 подходящих из 73 свежих",
   "El País: 1 подходящих из 4 свежих",
   "El Mundo: 1 подходящих из 4 свежих",
-  "20minutos: 0 подходящих из 7 свежих",
+  "20minutos: 1 подходящих из 9 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Netanyahu llama a luchar “hasta que caiga el Gobierno” en una protesta que acaba con disturbios y una autopista cortada en Tel Aviv",
-   "izdaniy": 1,
+   "tema": "Violentos disturbios en Tel Aviv y Netanyahu alienta a los manifestantes: \"Hasta que caiga el Gobierno\"",
+   "izdaniy": 2,
    "izdaniya": [
+    "20minutos",
     "El País"
    ],
    "pervoe": "2026-12-26T20:44Z",
-   "poslednee": "2026-12-26T20:44Z",
+   "poslednee": "2026-12-26T21:34Z",
    "ssylki": [
-    "https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html"
+    "https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html",
+    "https://www.20minutos.es/internacional/nueva-jornada-violentos-disturbios-tel-aviv-netanyahu-alienta-los-manifestantes-seguir-hasta-que-caiga-gobierno_7077974_0.html"
    ],
    "zametki": [
     {
@@ -28,6 +30,12 @@
      "zagolovok": "Netanyahu llama a luchar “hasta que caiga el Gobierno” en una protesta que acaba con disturbios y una autopista cortada en Tel Aviv",
      "ssylka": "https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html",
      "vremya": "2026-12-26T20:44Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Violentos disturbios en Tel Aviv y Netanyahu alienta a los manifestantes: \"Hasta que caiga el Gobierno\"",
+     "ssylka": "https://www.20minutos.es/internacional/nueva-jornada-violentos-disturbios-tel-aviv-netanyahu-alienta-los-manifestantes-seguir-hasta-que-caiga-gobierno_7077974_0.html",
+     "vremya": "2026-12-26T21:34Z"
     }
    ]
   },
@@ -235,26 +243,6 @@
      "zagolovok": "Barcelona amplía hasta finales de 2027 las ayudas a comunidades de vecinos que prohíban los pisos turísticos",
      "ssylka": "https://www.20minutos.es/cataluna/barcelona/barcelona-amplia-hasta-finales-2027-las-ayudas-comunidades-vecinos-que-prohiban-los-pisos-turisticos_7077931_0.html",
      "vremya": "2026-12-26T16:07Z"
-    }
-   ]
-  },
-  {
-   "tema": "Rusia se niega a prolongar la tregua navideña y ataca Kiev con misiles balísticos",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-26T15:48Z",
-   "poslednee": "2026-12-26T15:48Z",
-   "ssylki": [
-    "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Rusia se niega a prolongar la tregua navideña y ataca Kiev con misiles balísticos",
-     "ssylka": "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html",
-     "vremya": "2026-12-26T15:48Z"
     }
    ]
   }
