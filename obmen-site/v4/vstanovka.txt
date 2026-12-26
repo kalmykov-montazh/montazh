@@ -1,0 +1,13 @@
+<?php
+// Одноразове встановлення дизайну v4 (26.12.2026), видаляє себе. __C__ — коміт
+set_time_limit(200); header('Content-Type: text/plain; charset=utf-8');
+$C='__C__'; $B="https://raw.githubusercontent.com/kalmykov-montazh/montazh/$C/obmen-site/v4/";
+function g($u){$c=curl_init($u);curl_setopt_array($c,[CURLOPT_RETURNTRANSFER=>1,CURLOPT_FOLLOWLOCATION=>1,CURLOPT_TIMEOUT=>40,CURLOPT_USERAGENT=>'obmen']);$r=curl_exec($c);$k=curl_getinfo($c,CURLINFO_HTTP_CODE);curl_close($c);return $k===200?$r:false;}
+@mkdir(__DIR__.'/foto',0755);@mkdir(__DIR__.'/fonts',0755);$ok=0;$bad=[];$L=[];
+foreach(['shell.php','kurs_page.php','site.css','site.js','kasa.js','ico.svg','gilka.svg','novyi.php','fonts/inter-cyrillic.woff2','fonts/inter-cyrillic-ext.woff2','fonts/inter-latin.woff2','fonts/inter-latin-ext.woff2','foto/fasad.jpg','foto/lichylnyk.jpg','foto/detektor.jpg','foto/vhid.jpg'] as $f)$L[$f]=$B.$f;
+foreach(['main','novyny','korysne','poyizdky','kurs-dolara-kharkiv','kurs-yevro-kharkiv','kurs-zlotoho-kharkiv'] as $f)$L["new_$f.php"]=$B."$f.php";
+foreach(['avia'=>'1436491865332-7a61a109cc05','esim'=>'1511707171634-5f897ff02aa9','esim2'=>'1526778548025-fa2f459cd5c1','transfer'=>'1449965408869-eaa3f722e40d','reis'=>'1530521954074-e64f6810b32d','hotel'=>'1566073771259-6a8506099945','basein'=>'1520250497591-112f2f40a3f4','avto'=>'1533473359331-0135ef1b58bf','kermo'=>'1502877338535-766e1452684a','doroha'=>'1469854523086-cc02fe5d8800','misto'=>'1467269204594-9661b134dd2b','muzei'=>'1518998053901-5348d3961a04','valiza'=>'1581553680321-4fffae59fccd'] as $n=>$i)if(!is_file(__DIR__."/foto/p-$n.jpg"))$L["foto/p-$n.jpg"]="https://images.unsplash.com/photo-$i?auto=format&fm=jpg&fit=crop&w=640&h=360&q=72";
+foreach($L as $f=>$u){$d=g($u);if($d&&file_put_contents(__DIR__.'/'.$f,$d))$ok++;else $bad[]=$f;}
+$dd=json_decode((string)g($B.'slovnyk_dod.json'),true);$F=__DIR__.'/i18n_dict.json';$D=json_decode(file_get_contents($F),true);
+if(is_array($dd)&&is_array($D)&&count($D['D'])>100){$bk=__DIR__.'/_backup_20261030/i18n_dict-20261226.json';if(!is_file($bk))copy($F,$bk);foreach($dd as $k=>$v)if(!isset($D['D'][$k]))$D['D'][$k]=$v;file_put_contents($F,json_encode($D,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES|JSON_PRETTY_PRINT));echo 'dict ',count($D['D']),' ';}
+echo "ok $ok bad ",implode(',',$bad),' php ',PHP_VERSION; @unlink(__FILE__);
