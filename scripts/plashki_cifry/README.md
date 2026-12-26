@@ -22,3 +22,5 @@
 Цифры Мус — w_cifry.webp, слова — w_slova, w_red, w_dol. Остальные слова («дней», «до», «месяцев») cifry.py рисует тем же золотом сам.
 
 Новые фото 25.12 (12 штук): ipoteka, dubai, avto, rim, vrach, diplom, niderlandy, perevod, karta_bank, gaidy, zont, otkaz_bank (красное).
+
+Новые фото 26.12 (16 штук, жильё и суд): vzlom (красное), obyav (телефон с квартирой и купюры, красное), pustaya, dacha, sud, parlament, klyuchi_ruka, dok_tel, sosedi, yaschik, svet_voda, semya_okno, signalka, reestr, policiya, kalk.
