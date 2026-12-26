@@ -1,141 +1,100 @@
 {
- "obnovleno": "2026-12-25T21:59Z",
+ "obnovleno": "2026-12-26T07:04Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 1 свежих",
-  "RTVE: 0 подходящих из 42 свежих",
+  "EFE: 2 подходящих из 7 свежих",
+  "RTVE: 1 подходящих из 34 свежих",
   "El País: 0 подходящих из 3 свежих",
-  "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 1 подходящих из 6 свежих",
+  "El Mundo: 0 подходящих из 1 свежих",
+  "20minutos: 2 подходящих из 18 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "Primer día de huelga nacional de 'riders' en Navidad: \"Estoy de acuerdo con todo, pero necesito trabajar para poder tener mi sueldo asegurado a fin de mes\"",
-   "izdaniy": 2,
+   "tema": "Vox culmina en 2026 su 'salto' electoral al pasar del vacío institucional... a cuatro 'vices' autonómicos y un posible gobierno con Feijóo",
+   "izdaniy": 1,
    "izdaniya": [
-    "El Mundo",
-    "RTVE"
+    "20minutos"
    ],
-   "pervoe": "2026-12-25T16:37Z",
-   "poslednee": "2026-12-25T17:08Z",
+   "pervoe": "2026-12-26T06:41Z",
+   "poslednee": "2026-12-26T06:41Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU3dMVmVIM2FCWEhydU5ja1VsejExaWlkVlE0OHhIVFExSUVyN21TTDMzRVhNdFFKc19hTGI4NzFpX2dRN2U4ZTVCVDhNTzFEY3Zpd3R2Z2VhSmtxTUVCdXZ0ZzVram5vd0FEcW1XWElGSmI2OHQ4em1tMXB6Vzh6ZTRsN1JOWnNSeGdTanZMNVViaUdmc1pMR2JwNkduV256Q3AtZUx6YzZnN2pndFBfNE1OUl9lcjZydGlPeXVJQ2FSZTBxU25BV2ZMUQ?oc=5",
-    "https://www.elmundo.es/economia/2026/12/25/6b2e83fbe85ece53778b458a.html"
+    "https://www.20minutos.es/nacional/vox-culmina-2026-su-salto-electoral-pasar-vacio-institucional-cuatro-vices-autonomicos-un-posible-gobierno-con-feijoo_7076317_0.html",
+    "https://www.20minutos.es/nacional/vox-culmina-2026-su-salto-electoral-pasar-vacio-institucional-cuatro-vices-autonomicos-un-posible-gobierno-con-feijoo_7076317_0.html"
    ],
    "zametki": [
     {
-     "izd": "RTVE",
-     "zagolovok": "Los 'riders' van a su primera huelga nacional el día de Navidad para denunciar la precariedad - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU3dMVmVIM2FCWEhydU5ja1VsejExaWlkVlE0OHhIVFExSUVyN21TTDMzRVhNdFFKc19hTGI4NzFpX2dRN2U4ZTVCVDhNTzFEY3Zpd3R2Z2VhSmtxTUVCdXZ0ZzVram5vd0FEcW1XWElGSmI2OHQ4em1tMXB6Vzh6ZTRsN1JOWnNSeGdTanZMNVViaUdmc1pMR2JwNkduV256Q3AtZUx6YzZnN2pndFBfNE1OUl9lcjZydGlPeXVJQ2FSZTBxU25BV2ZMUQ?oc=5",
-     "vremya": "2026-12-25T16:37Z"
+     "izd": "20minutos",
+     "zagolovok": "Vox culmina su 'salto' electoral al pasar del vacío institucional... a cuatro 'vices' autonómicos y un posible gobierno con Feijóo",
+     "ssylka": "https://www.20minutos.es/nacional/vox-culmina-2026-su-salto-electoral-pasar-vacio-institucional-cuatro-vices-autonomicos-un-posible-gobierno-con-feijoo_7076317_0.html",
+     "vremya": "2026-12-26T06:41Z"
     },
     {
-     "izd": "El Mundo",
-     "zagolovok": "Primer día de huelga nacional de 'riders' en Navidad: \"Estoy de acuerdo con todo, pero necesito trabajar para poder tener mi sueldo asegurado a fin de mes\"",
-     "ssylka": "https://www.elmundo.es/economia/2026/12/25/6b2e83fbe85ece53778b458a.html",
-     "vremya": "2026-12-25T17:08Z"
-    }
-   ]
-  },
-  {
-   "tema": "Nuevo millonario: un acertante de la Bonoloto gana más de 1,9 millones",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-25T21:43Z",
-   "poslednee": "2026-12-25T21:43Z",
-   "ssylki": [
-    "https://www.20minutos.es/madrid/nuevo-millonario-un-acertante-bonoloto-gana-mas-1-9-millones-euros_7077794_0.html"
-   ],
-   "zametki": [
-    {
      "izd": "20minutos",
-     "zagolovok": "Nuevo millonario: un acertante de la Bonoloto gana más de 1,9 millones",
-     "ssylka": "https://www.20minutos.es/madrid/nuevo-millonario-un-acertante-bonoloto-gana-mas-1-9-millones-euros_7077794_0.html",
-     "vremya": "2026-12-25T21:43Z"
+     "zagolovok": "Vox culmina en 2026 su 'salto' electoral al pasar del vacío institucional... a cuatro 'vices' autonómicos y un posible gobierno con Feijóo",
+     "ssylka": "https://www.20minutos.es/nacional/vox-culmina-2026-su-salto-electoral-pasar-vacio-institucional-cuatro-vices-autonomicos-un-posible-gobierno-con-feijoo_7076317_0.html",
+     "vremya": "2026-12-26T06:41Z"
     }
    ]
   },
   {
-   "tema": "Muere una bebé de un año después de caer a una piscina en una vivienda de Medina Sidonia",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-25T19:48Z",
-   "poslednee": "2026-12-25T19:48Z",
-   "ssylki": [
-    "https://www.20minutos.es/andalucia/cadiz/muere-una-bebe-un-ano-tras-caer-una-piscina-una-vivienda-medina-sidonia_7077787_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Muere una bebé de un año después de caer a una piscina en una vivienda de Medina Sidonia",
-     "ssylka": "https://www.20minutos.es/andalucia/cadiz/muere-una-bebe-un-ano-tras-caer-una-piscina-una-vivienda-medina-sidonia_7077787_0.html",
-     "vremya": "2026-12-25T19:48Z"
-    }
-   ]
-  },
-  {
-   "tema": "Leves retenciones en Madrid, Barcelona y Valencia y nieve en 12 carreteras - EFE - Agencia de noticias",
+   "tema": "36 positivos a alcohol y 27 a droga en la última campaña de tráfico de la DGT en La Rioja - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-25T19:26Z",
-   "poslednee": "2026-12-25T19:26Z",
+   "pervoe": "2026-12-26T06:33Z",
+   "poslednee": "2026-12-26T06:33Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOckhNeFBYb3RUTWphU1k0dFdJaUJ4dXdmaVZfdTcxYzN5R3F6Q2I5UFY5eVo1RUc3dFE2SU9vdlY2Y2N0S1ZnQ213TzlnQ25tYzdwVXFRdTREMWlLX2cxeHY0R0d6VFZXcDZwYkFtd2Y1Ym01dXlwTnJYSVRIOC11NzhVRQ?oc=5"
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVnhlMXRRem44VFhpVUpxUHR2cTZvUjV5dTlmZVJQTlA0ZlVxZGU2RTdlWkJtT2wwSElPT2Ywd3ZQLVgwN2tXVkdYSHNTVGp5ekhFc3NKTm02SXk1dWkzTTMydXhSVzJPX1BnMWFyS0U2aHgtV242OFBBeFJQbDJHbEo1NzVSQUFpSFZjQXlQdHIwSWRXZlUzQ0FJbGpnelZoek1nSHB6enNaMHEzcGFuTDBGVzE2MmRDRkctbHViTDJXclJL?oc=5"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "Leves retenciones en Madrid, Barcelona y Valencia y nieve en 12 carreteras - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOckhNeFBYb3RUTWphU1k0dFdJaUJ4dXdmaVZfdTcxYzN5R3F6Q2I5UFY5eVo1RUc3dFE2SU9vdlY2Y2N0S1ZnQ213TzlnQ25tYzdwVXFRdTREMWlLX2cxeHY0R0d6VFZXcDZwYkFtd2Y1Ym01dXlwTnJYSVRIOC11NzhVRQ?oc=5",
-     "vremya": "2026-12-25T19:26Z"
+     "zagolovok": "36 positivos a alcohol y 27 a droga en la última campaña de tráfico de la DGT en La Rioja - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVnhlMXRRem44VFhpVUpxUHR2cTZvUjV5dTlmZVJQTlA0ZlVxZGU2RTdlWkJtT2wwSElPT2Ywd3ZQLVgwN2tXVkdYSHNTVGp5ekhFc3NKTm02SXk1dWkzTTMydXhSVzJPX1BnMWFyS0U2aHgtV242OFBBeFJQbDJHbEo1NzVSQUFpSFZjQXlQdHIwSWRXZlUzQ0FJbGpnelZoek1nSHB6enNaMHEzcGFuTDBGVzE2MmRDRkctbHViTDJXclJL?oc=5",
+     "vremya": "2026-12-26T06:33Z"
     }
    ]
   },
   {
-   "tema": "Comprobar Bonoloto: resultados de hoy, viernes 25 de diciembre de 2026",
+   "tema": "Navidad en un comedor social: muchas ganas, mucha ayuda y más de 300 personas atendidas - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
-    "20minutos"
+    "EFE"
    ],
-   "pervoe": "2026-12-25T19:00Z",
-   "poslednee": "2026-12-25T19:00Z",
+   "pervoe": "2026-12-26T06:32Z",
+   "poslednee": "2026-12-26T06:32Z",
    "ssylki": [
-    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-viernes-25-diciembre-2026_7077780_0.html"
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUXZrcjVDci1OZmlTblYtRWg1dFJtSWFpM25rOGFpRVpJWFdlcEtJUGlVT25kUU1JUXZCOGMzWFZRX3g3bExHZHZ2S09zc0lxNUV6d09Pa3lmbm5QN0VLd1VRSlY2ZjZsOC04MmR1YlI4dFM1cUtSdnFuTXRwV3luc0JwSEtwVjNhVGtjYUsyOGVYSDlfcWNZZkIyVWpyZnlTUHk5S1V1bkd5aU5TRmF2Ullka0RpZUQ5b0UwLWc2R0g?oc=5"
    ],
    "zametki": [
     {
-     "izd": "20minutos",
-     "zagolovok": "Comprobar Bonoloto: resultados de hoy, viernes 25 de diciembre de 2026",
-     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-viernes-25-diciembre-2026_7077780_0.html",
-     "vremya": "2026-12-25T19:00Z"
+     "izd": "EFE",
+     "zagolovok": "Navidad en un comedor social: muchas ganas, mucha ayuda y más de 300 personas atendidas - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUXZrcjVDci1OZmlTblYtRWg1dFJtSWFpM25rOGFpRVpJWFdlcEtJUGlVT25kUU1JUXZCOGMzWFZRX3g3bExHZHZ2S09zc0lxNUV6d09Pa3lmbm5QN0VLd1VRSlY2ZjZsOC04MmR1YlI4dFM1cUtSdnFuTXRwV3luc0JwSEtwVjNhVGtjYUsyOGVYSDlfcWNZZkIyVWpyZnlTUHk5S1V1bkd5aU5TRmF2Ullka0RpZUQ5b0UwLWc2R0g?oc=5",
+     "vremya": "2026-12-26T06:32Z"
     }
    ]
   },
   {
-   "tema": "⚽ Con la ayuda de Hugo Sánchez construimos el delantero centro perfecto. - RTVE Stories",
+   "tema": "Un incendio en una residencia de mayores de Brasil deja al menos 14 muertos y ocho heridos - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-25T18:51Z",
-   "poslednee": "2026-12-25T18:51Z",
+   "pervoe": "2026-12-26T05:41Z",
+   "poslednee": "2026-12-26T05:41Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZGJyaThicU1sdnBVZHE4cTBhSmpwZ09HUWN3U2FBVGUwU282ZkRwc2pGNXZvUU5JOFZXMWR2S0lldF9GNVlKTWJRdWNjN3hLMEI0Z2RMRzNvaVVxdnF6UnpJQUIwQlFOWDJMWjFyQzBtWmRCSUdvMTdEcmw3Y2JNRklFSU1SVFV2eDJtdmVETnFWVGViRVZZb1BjUHdHLS03Z1lTbXZ4NW5nb2ozUEMtb1prMGItVV93Z1NpTHB5ZzVFeV93VnA4?oc=5"
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWndZOTZhMzZBeHRoS1NNWkJlUTZwMGZ2WFgxRi1OT2hZYU1oQmxVbnkyLVdWdkZITVJoZzJNdVFBX0gxSWFJTlZDbjFOOVgzS1h4UzRvTnJoWFJMX3NjV1lJTXdMcVYwSGtrc1l6RGlaQ2NUaXBjX3JmeHBCd1JPbkVNT0NwMVU2dkQxb3Mzd2tHTkpQR0dYb0FJTjlxXzF2MXNQbGlIR2ljUQ?oc=5"
    ],
    "zametki": [
     {
      "izd": "RTVE",
-     "zagolovok": "⚽ Con la ayuda de Hugo Sánchez construimos el delantero centro perfecto. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZGJyaThicU1sdnBVZHE4cTBhSmpwZ09HUWN3U2FBVGUwU282ZkRwc2pGNXZvUU5JOFZXMWR2S0lldF9GNVlKTWJRdWNjN3hLMEI0Z2RMRzNvaVVxdnF6UnpJQUIwQlFOWDJMWjFyQzBtWmRCSUdvMTdEcmw3Y2JNRklFSU1SVFV2eDJtdmVETnFWVGViRVZZb1BjUHdHLS03Z1lTbXZ4NW5nb2ozUEMtb1prMGItVV93Z1NpTHB5ZzVFeV93VnA4?oc=5",
-     "vremya": "2026-12-25T18:51Z"
+     "zagolovok": "Un incendio en una residencia de mayores de Brasil deja al menos 14 muertos y ocho heridos - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWndZOTZhMzZBeHRoS1NNWkJlUTZwMGZ2WFgxRi1OT2hZYU1oQmxVbnkyLVdWdkZITVJoZzJNdVFBX0gxSWFJTlZDbjFOOVgzS1h4UzRvTnJoWFJMX3NjV1lJTXdMcVYwSGtrc1l6RGlaQ2NUaXBjX3JmeHBCd1JPbkVNT0NwMVU2dkQxb3Mzd2tHTkpQR0dYb0FJTjlxXzF2MXNQbGlIR2ljUQ?oc=5",
+     "vremya": "2026-12-26T05:41Z"
     }
    ]
   }
