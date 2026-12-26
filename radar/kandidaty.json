@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-26T11:27Z",
+ "obnovleno": "2026-12-26T11:47Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 9 свежих",
-  "RTVE: 0 подходящих из 77 свежих",
-  "El País: 0 подходящих из 9 свежих",
-  "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 3 подходящих из 28 свежих",
-  "Europa Press: 0 подходящих из 4 свежих",
+  "EFE: 0 подходящих из 10 свежих",
+  "RTVE: 0 подходящих из 82 свежих",
+  "El País: 0 подходящих из 2 свежих",
+  "El Mundo: 0 подходящих из 1 свежих",
+  "20minutos: 3 подходящих из 26 свежих",
+  "Europa Press: 0 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -195,26 +195,6 @@
      "zagolovok": "Navidad en un comedor social: muchas ganas, mucha ayuda y más de 300 personas atendidas - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUXZrcjVDci1OZmlTblYtRWg1dFJtSWFpM25rOGFpRVpJWFdlcEtJUGlVT25kUU1JUXZCOGMzWFZRX3g3bExHZHZ2S09zc0lxNUV6d09Pa3lmbm5QN0VLd1VRSlY2ZjZsOC04MmR1YlI4dFM1cUtSdnFuTXRwV3luc0JwSEtwVjNhVGtjYUsyOGVYSDlfcWNZZkIyVWpyZnlTUHk5S1V1bkd5aU5TRmF2Ullka0RpZUQ5b0UwLWc2R0g?oc=5",
      "vremya": "2026-12-26T06:32Z"
-    }
-   ]
-  },
-  {
-   "tema": "Un incendio en una residencia de mayores de Brasil deja al menos 14 muertos y ocho heridos - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-26T05:41Z",
-   "poslednee": "2026-12-26T05:41Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWndZOTZhMzZBeHRoS1NNWkJlUTZwMGZ2WFgxRi1OT2hZYU1oQmxVbnkyLVdWdkZITVJoZzJNdVFBX0gxSWFJTlZDbjFOOVgzS1h4UzRvTnJoWFJMX3NjV1lJTXdMcVYwSGtrc1l6RGlaQ2NUaXBjX3JmeHBCd1JPbkVNT0NwMVU2dkQxb3Mzd2tHTkpQR0dYb0FJTjlxXzF2MXNQbGlIR2ljUQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Un incendio en una residencia de mayores de Brasil deja al menos 14 muertos y ocho heridos - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWndZOTZhMzZBeHRoS1NNWkJlUTZwMGZ2WFgxRi1OT2hZYU1oQmxVbnkyLVdWdkZITVJoZzJNdVFBX0gxSWFJTlZDbjFOOVgzS1h4UzRvTnJoWFJMX3NjV1lJTXdMcVYwSGtrc1l6RGlaQ2NUaXBjX3JmeHBCd1JPbkVNT0NwMVU2dkQxb3Mzd2tHTkpQR0dYb0FJTjlxXzF2MXNQbGlIR2ljUQ?oc=5",
-     "vremya": "2026-12-26T05:41Z"
     }
    ]
   }
