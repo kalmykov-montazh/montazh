@@ -7,8 +7,6 @@ const OG_TEL1 = '+380503130002';
 const OG_TEL2 = '+380684580002';
 const OG_NAMES = ['USD' => 'Долар', 'EUR' => 'Євро', 'PLN' => 'Злотий', 'EURUSD' => 'Крос-курс'];
 
-// Кольорова тема: a — смарагд, b — графіт і бурштин, c — бордо. У попередньому перегляді novyi.php?v=a|b|c
-function og_theme() { return defined('OG_THEME') ? OG_THEME : 'a'; }
 function og_t($ua, $ru) { return og_ru() ? $ru : $ua; }
 
 function og_ru() { return defined('NEWS_LANG') && NEWS_LANG === 'ru'; }
@@ -54,10 +52,9 @@ function og_head() { ?>
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="<?= ['a' => '#215A43', 'b' => '#292929', 'c' => '#7B3145'][og_theme()] ?>">
+<meta name="theme-color" content="#215A43">
 <link rel="preload" href="/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="<?= og_v('site.css') ?>">
-<script>document.documentElement.className = 't-<?= og_theme() ?>'</script>
 <?php }
 
 function og_header() { $f = og_fest(); ?>

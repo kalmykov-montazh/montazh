@@ -1,0 +1,23 @@
+<?php
+// Заміна живого сайту новим дизайном (26.12.2026). Одноразовий файл, видаляє себе. __C__ — коміт, замінити ВСЮДИ.
+// Спершу все завантажує і перевіряє, потім робить копії, потім ставить. Відкат: той самий файл з ?vidkat=1
+set_time_limit(200); header('Content-Type: text/plain; charset=utf-8');
+$B = getenv('OG_BASE') ?: 'https://raw.githubusercontent.com/kalmykov-montazh/montazh/__C__/obmen-site/v4/'; $D = __DIR__ . '/'; $K = $D . '_backup_20261030/pered-v5/';
+$pages = ['main.php', 'novyny.php', 'korysne.php', 'poyizdky.php', 'kurs-dolara-kharkiv.php', 'kurs-yevro-kharkiv.php', 'kurs-zlotoho-kharkiv.php'];
+$img = ['og.php', 'og_bg.png', 'og.png', 'icon-512.png', 'icon-192.png', 'apple-touch-icon.png', 'favicon-48.png', 'manifest.webmanifest'];
+$new = ['shell.php', 'kurs_page.php', 'site.css', 'site.js', 'kasa.js', 'ico.svg', 'gilosh.svg'];
+$old = array_merge($pages, $img, ['ru.php', '.htaccess', 'index.html']);
+if (isset($_GET['vidkat'])) { $n = 0; foreach ($old as $f) if (is_file($K . $f) && copy($K . $f, $D . $f)) $n++; echo "vidkat $n z " . count($old); @unlink(__FILE__); exit; }
+$X = []; foreach (array_merge($pages, $img, $new) as $f) { $c = strpos($B, 'http') === 0 ? curl_init($B . $f) : null;
+  if ($c) { curl_setopt_array($c, [CURLOPT_RETURNTRANSFER => 1, CURLOPT_TIMEOUT => 40, CURLOPT_USERAGENT => 'obmen']); $r = curl_exec($c); if (curl_getinfo($c, CURLINFO_HTTP_CODE) !== 200) $r = false; } else $r = @file_get_contents($B . $f);
+  if (!$r) { echo "STOP, ne zavantazhyvsia $f, nichoho ne zmineno"; @unlink(__FILE__); exit; } $X[$f] = $r; }
+$ru = file_get_contents($D . 'ru.php'); $ht = file_get_contents($D . '.htaccess');
+if (strpos($ru, "'poyizdky'") === false) $ru = str_replace("'korysne' => 'korysne.php'];", "'korysne' => 'korysne.php', 'poyizdky' => 'poyizdky.php'];", $ru);
+$ht = str_replace(['poyizdky.php?ru=1 [L,QSA]', '(auth|news_lib|i18n_lib|korysne_lib)\.php'], ['ru.php?p=poyizdky [L,QSA]', '(auth|news_lib|i18n_lib|korysne_lib|shell|kurs_page)\.php'], $ht);
+if (strpos($ru, "'poyizdky'") === false || strpos($ht, 'p=poyizdky') === false || strpos($ht, '|shell|') === false) { echo 'STOP, ru.php abo .htaccess inshi, nichoho ne zmineno'; @unlink(__FILE__); exit; }
+@mkdir($K, 0755, true); foreach ($old as $f) if (is_file($D . $f) && !is_file($K . $f) && !copy($D . $f, $K . $f)) { echo "STOP, kopiia $f"; @unlink(__FILE__); exit; }
+$X['ru.php'] = $ru; $X['.htaccess'] = $ht;
+$X['index.html'] = '<!DOCTYPE html><html lang="uk"><head><meta charset="UTF-8"><meta name="robots" content="noindex"><link rel="canonical" href="https://obmen-gagarina.site/"><meta http-equiv="refresh" content="0;url=/"><title>Обмін валют на Гагаріна</title></head><body><a href="/">Обмін валют на Гагаріна</a></body></html>';
+$n = 0; foreach (array_merge($new, $img, $pages, ['ru.php', 'index.html', '.htaccess']) as $f) if (file_put_contents($D . $f, $X[$f], LOCK_EX) === strlen($X[$f])) $n++; else echo "POMYLKA $f ";
+foreach (glob($D . 'new_*.php') as $f) unlink($f); foreach (['novyi.php', 'gilka.svg', '_data/og_cache.png', '_data/og_cache.key'] as $f) @unlink($D . $f);
+echo "zamineno $n z " . count($X); @unlink(__FILE__);
