@@ -23,13 +23,17 @@ def main(N,P,TB,TT):
     EV=[]
     for e in C['cards']: a=T(e[0])-.05; EV.append((a,T(e[1],a),e[2],e[3:]))
     pa=C['plate_t']-.05; EV.append((pa,min(TB-.05,pa+C['plate'][2]),'rek',(C['plate'][1],)))
-    ep=[(T(r)-.05,n) for r,n in C['end_plashki']]
+    ep=[(T(r)-.05,n) for r,n in C.get('end_plashki',())]; GOL=not C.get('end_cam'); TE=TB+.22 if GOL else TT   # GOL: концовка записана только голосом (26.12.2026) — после его последнего слова большая плашка на весь экран
     for i,(a,n) in enumerate(ep): EV.append((a,ep[i+1][0] if i+1<len(ep) else TT+1,'rek',(n,)))
     EV.sort(key=lambda e:e[0])
     for i in range(len(EV)-1):   # соседние карточки: прошлую убираем чуть раньше, но не короче 1,3 с
         a,b=EV[i],EV[i+1]
         if a[1]>b[0]-.12: EV[i]=(a[0],min(a[1],b[0]),*a[2:]); assert EV[i][1]-a[0]>1.3,('карточки налезли',a,b)
-    print('концовка: лицо и плашка',ep[-1][1]); print('концовка плашка',ep[-1][1])
+    EB=None
+    if GOL:
+        EK=C['end_pl']; b_=Image.open(f'/home/claude/p4/plashki_ves/{EK}.jpg').convert('RGB'); q_=b_.crop((40,40,1040,740)).resize((2743,1920),Image.LANCZOS).crop((830,0,1910,1920)); EB=(cv2.GaussianBlur(cv2.cvtColor(np.array(q_),cv2.COLOR_RGB2BGR),(0,0),24)*.5).astype(np.uint8)
+        h_=int(1600*1010/1080); E_=Image.new('RGBA',(W,H),(0,0,0,0)); m_=Image.new('L',(2020,h_*2),0); ImageDraw.Draw(m_).rounded_rectangle((0,0,2019,h_*2-1),104,fill=255); E_.paste(b_.resize((1010,h_),Image.LANCZOS),(35,110),m_.resize((1010,h_),Image.LANCZOS)); blit(EB,rgba(E_),0,0); print('концовка: крупная плашка',EK); print('концовка плашка',EK)
+    else: print('концовка: лицо и плашка',ep[-1][1]); print('концовка плашка',ep[-1][1])
     tt=min(T(C['title_end']),EV[0][0]-.3)
     SH=cv2.cvtColor(np.array(shadowed(Image.new('RGBA',(PW,PH),(0,0,0,255)),44,190)),cv2.COLOR_RGBA2BGRA)
     def plashka(im,x,y,al,fr,dx=0,sc=1.):   # im BGRA
@@ -99,6 +103,8 @@ def main(N,P,TB,TT):
         for a,b in EKR:
             assert not any(e[0]<b-.05 and e[1]>a+.05 for e in EV),('карточка на экране',a,b,[e[:3] for e in EV if e[0]<b and e[1]>a]); EO.put_myshi(int(ek_s(a)*30)-2,int(ek_s(b)*30)+2); print('экран вместо лица',a,b)
     def frame(t):
+        if EB is not None and t>=TE:
+            q=ez((t-TE)/.25); return EB.copy() if q>=1 else cv2.addWeighted(frame0(TE),1-q,EB,q,0)
         e=next((q for q in EKR if q[0]<=t<q[1]),None)
         if not e: return frame0(t)
         v=EO.kadr(ek_s(t)); al=ez(min((t-e[0])/.16,(e[1]-t)/.16))
@@ -140,7 +146,7 @@ def main(N,P,TB,TT):
                 L=SC[k2]; blit(v,L,(W-L[1].shape[1])//2,int(min(C.get('sub_y',1430),1860-L[1].shape[0]))); break
         return v
     for e in EV: print('карточка',round(e[0],2),round(e[1],2),e[2],e[3][0] if isinstance(e[3][0],str) else '')
-    print('заголовок до',round(tt,2),'субтитров',len(SUB)); json.dump({'P':[(p['t0'],p['t1'],p['t']) for p in P],'TT':TT,'TE':TT,'EV':[e[:3] for e in EV]},open(f'{D}/times.json','w'),ensure_ascii=False)
+    print('заголовок до',round(tt,2),'субтитров',len(SUB)); json.dump({'P':[(p['t0'],p['t1'],p['t']) for p in P],'TT':TT,'TE':TE,'EV':[e[:3] for e in EV]},open(f'{D}/times.json','w'),ensure_ascii=False)
     if len(sys.argv)>2 and sys.argv[2]=='still':
         ts=[float(v) for v in sys.argv[3:]] or list(np.arange(.5,TT,2)); L=[]
         for t in ts:
