@@ -53,7 +53,7 @@ $ny = (int)date('n') === 1 && (int)date('j') === 1 ? (int)date('Y') : (int)date(
 
 <section class="where" id="kontakty">
 <div class="ph"><figure class="p1"><img src="/foto/fasad.jpg" alt="Обмін валют на Гагаріна: фасад і паркування біля входу" width="960" height="540"><figcaption>Фасад. Авто можна поставити прямо біля входу</figcaption></figure>
-<figure class="p4"><img src="/foto/vhid.jpg" alt="Вхід до обміну валют на Гагаріна" width="720" height="540" loading="lazy"><figcaption>Вхід, поруч Нова пошта</figcaption></figure>
+<figure class="p4"><img src="/foto/nash-vhid.jpg" alt="Вхід до обміну валют на Гагаріна" width="720" height="540" loading="lazy"><figcaption>Вхід до обміну валют на Гагаріна</figcaption></figure>
 <figure><img src="/foto/lichylnyk.jpg" alt="Лічильник банкнот" width="720" height="540" loading="lazy"><figcaption>Лічильник банкнот</figcaption></figure>
 <figure><img src="/foto/detektor.jpg" alt="Детектор для перевірки купюр" width="720" height="540" loading="lazy"><figcaption>Детектор для перевірки купюр</figcaption></figure></div>
 <div class="card cont"><h2>Як нас знайти</h2>
