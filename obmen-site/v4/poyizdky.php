@@ -17,6 +17,7 @@ $S = [
   ['p-esim2.jpg', 'Yesim', t('eSIM для 200+ країн', 'eSIM для 200+ стран'), t('Ставиться через застосунок', 'Ставится через приложение'), '/t.php?s=yesim&c=zUjs2mVk&erid=2VtzqvYUdeo', 'yesim'],
   ['p-transfer.jpg', 'Welcome Pickups', t('Трансфер з аеропорту', 'Трансфер из аэропорта'), t('Водій зустріне, ціна відома заздалегідь', 'Водитель встретит, цена известна заранее'), '/t.php?s=_&c=aOxEJWVl&erid=2VtzqvbScDV', 'welcomepickups']]],
  [t('Оренда авто', 'Аренда авто'), [
+  ['p-kermo.jpg', t('Вибір країни', 'Выбор страны'), t('Авто по країнах', 'Авто по странам'), t('15 країн, документи, застава і платні дороги', '15 стран, документы, залог и платные дороги'), (og_ru() ? '/ru' : '') . '/orenda-avto', ''],
   ['p-avto.jpg', 'DiscoverCars', t('Порівняння прокатів', 'Сравнение прокатов'), t('В умовах видно, чи беруть дебетову картку', 'В условиях видно, берут ли дебетовую карту'), t('https://www.discovercars.com/?a_aid=kalmykovgroup', 'https://www.discovercars.com/ru?a_aid=kalmykovgroup'), 'discovercars'],
 
   ['p-doroha.jpg', 'AutoEurope', t('Оренда авто в Європі', 'Аренда авто в Европе'), t('Базова страховка зазвичай уже в ціні', 'Базовая страховка обычно уже в цене'), '/t.php?s=autoeurope&c=0rboGHqQ&erid=2VtzqvskUKH', 'autoeurope']]],
@@ -54,7 +55,7 @@ $S = [
 <div class="crumbs"><a href="/">Головна</a> › <?= t('Поїздки', 'Поездки') ?></div>
 <h1><?= t('Сервіси для поїздок', 'Сервисы для поездок') ?></h1>
 <p class="t"><?= t('Те, що знадобиться в дорозі за кордон: квитки, житло, інтернет, трансфер і авто. Ціни такі самі, як на сайтах сервісів', 'То, что пригодится в дороге за границу: билеты, жильё, интернет, трансфер и авто. Цены такие же, как на сайтах сервисов') ?></p>
-<?php foreach ($S as $c) { echo '<section class="cat"><h2>' . e($c[0]) . '</h2><div class="pg">'; foreach ($c[1] as $p) og_partner($p[0], $p[1], $p[2], $p[3], $p[4], $p[5]); echo '</div></section>'; } ?>
+<?php foreach ($S as $c) { echo '<section class="cat"><h2>' . e($c[0]) . '</h2><div class="pg">'; foreach ($c[1] as $p) if ($p[5] === '') echo '<a class="pc" href="' . $p[4] . '"><img src="/foto/' . $p[0] . '" alt="" width="480" height="270" loading="lazy"><span class="pb"><small>' . e($p[1]) . '</small><b>' . e($p[2]) . '</b><span>' . e($p[3]) . '</span></span></a>'; else og_partner($p[0], $p[1], $p[2], $p[3], $p[4], $p[5]); echo '</div></section>'; } ?>
 <h2 class="s"><?= t('Валюта в дорогу', 'Валюта в дорогу') ?></h2>
 <p class="t"><?= t('Долари, євро і злоті можна купити в нашому обміннику на Гагаріна щодня з 9:00 до 18:45, після дзвінка тримаємо курс годину', 'Доллары, евро и злотые можно купить в нашем обменнике на Гагарина ежедневно с 9:00 до 18:45, после звонка держим курс час') ?></p>
 <div class="pills"><a class="btn line" href="/kurs-yevro-kharkiv">Курс євро</a><a class="btn line" href="/kurs-zlotoho-kharkiv">Курс злотого</a><a class="btn line" href="/korysne/yidete-za-kordon-chek-lyst">Чек-лист перед поїздкою за кордон</a></div>

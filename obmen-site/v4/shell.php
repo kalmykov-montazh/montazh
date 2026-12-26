@@ -174,7 +174,7 @@ function og_footer($ad = '') { ?>
 <footer class="ft"><div class="w">
 <div class="fc"><p class="logo"><b>ОБМІН</b> <span>ГАГАРІНА</span></p><p>Харків, Аерокосмічний просп. (Гагаріна), 41/2</p><p><a href="tel:<?= OG_TEL1 ?>">+380 50 313 00 02</a><br><a href="tel:<?= OG_TEL2 ?>">+380 68 458 00 02</a></p></div>
 <div class="fc"><p class="fh">Курс у Харкові сьогодні</p><a href="/kurs-dolara-kharkiv">Курс долара</a><a href="/kurs-yevro-kharkiv">Курс євро</a><a href="/kurs-zlotoho-kharkiv">Курс злотого</a></div>
-<div class="fc"><p class="fh">Корисне</p><a href="/novyny">Новини про курс</a><a href="/korysne">Усі статті</a><a href="/poyizdky">Сервіси для поїздок</a></div>
+<div class="fc"><p class="fh">Корисне</p><a href="/novyny">Новини про курс</a><a href="/korysne">Усі статті</a><a href="/poyizdky">Сервіси для поїздок</a><a href="/orenda-avto" data-noi18n="1"><?= og_t('Оренда авто за кордоном', 'Аренда авто за границей') ?></a></div>
 <div class="fc"><p class="fh">Ми в соцмережах</p><a href="<?= OG_TG ?>" target="_blank" rel="noopener"><?= og_ico('tg') ?><span data-noi18n="1">Telegram-канал</span></a><a href="https://www.instagram.com/obmen_gagarina/" target="_blank" rel="noopener"><?= og_ico('ig') ?>Instagram</a><a href="https://www.facebook.com/obmengagarina" target="_blank" rel="noopener"><?= og_ico('fb') ?>Facebook</a></div>
 <p class="fl2"><span>© <?= date('Y') ?></span> <span>Обмін Валют на Гагаріна</span>. <span>Всі курси носять інформаційний характер</span>. <span>Працюємо лише з готівковою валютою. Операції з криптовалютою не здійснюємо</span></p>
 <?php if ($ad): ?><p class="adn"><?= e($ad) ?></p><?php endif; ?>

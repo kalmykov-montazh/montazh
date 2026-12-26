@@ -227,3 +227,5 @@
 2026-12-26 | https://obmen-gagarina.site/ru/korysne/orenda-avto-za-kordonom-bez-kredytnoi-kartky | 
 2026-12-26 | https://obmen-gagarina.site/korysne/yak-zabroniuvaty-hotel-za-kordonom | 
 2026-12-26 | https://obmen-gagarina.site/ru/korysne/yak-zabroniuvaty-hotel-za-kordonom | 
+2026-12-26 | https://obmen-gagarina.site/orenda-avto | 
+2026-12-26 | https://obmen-gagarina.site/ru/orenda-avto | 

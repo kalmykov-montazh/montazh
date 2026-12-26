@@ -58,7 +58,7 @@ date: 2026-12-26
 
 З великих аеропортів до центру зазвичай їде потяг або метро. Уночі, з дітьми чи з кількома валізами простіше замовити машину на [Welcome Pickups](https://obmen-gagarina.site/t.php?s=_&c=aOxEJWVl&erid=2VtzqvbScDV), водій стежить за рейсом і чекає з табличкою.
 
-Плануєте їздити країною, тоді беріть авто прямо в аеропорту. Ціни прокатів зручно дивитися на [DiscoverCars](https://www.discovercars.com/?a_aid=kalmykovgroup), а як обійтися без кредитки, ми написали у статті [про оренду авто за кордоном](https://obmen-gagarina.site/korysne/orenda-avto-za-kordonom-bez-kredytnoi-kartky).
+Плануєте їздити країною, тоді беріть авто прямо в аеропорту. Ціни прокатів по країнах є на нашій сторінці [оренда авто](https://obmen-gagarina.site/orenda-avto), а як обійтися без кредитки, ми написали у статті [про оренду авто за кордоном](https://obmen-gagarina.site/korysne/orenda-avto-za-kordonom-bez-kredytnoi-kartky).
 
 ## Яку валюту взяти в дорогу
 
@@ -141,7 +141,7 @@ date: 2026-12-26
 
 Из больших аэропортов в центр обычно едет поезд или метро. Ночью, с детьми или с несколькими чемоданами проще заказать машину на [Welcome Pickups](https://obmen-gagarina.site/t.php?s=_&c=aOxEJWVl&erid=2VtzqvbScDV), водитель следит за рейсом и ждёт с табличкой.
 
-Планируете ездить по стране, тогда берите авто прямо в аэропорту. Цены прокатов удобно смотреть на [DiscoverCars](https://www.discovercars.com/ru?a_aid=kalmykovgroup), а как обойтись без кредитки, мы написали в статье [об аренде авто за границей](https://obmen-gagarina.site/ru/korysne/orenda-avto-za-kordonom-bez-kredytnoi-kartky).
+Планируете ездить по стране, тогда берите авто прямо в аэропорту. Цены прокатов по странам есть на нашей странице [аренда авто](https://obmen-gagarina.site/ru/orenda-avto), а как обойтись без кредитки, мы написали в статье [об аренде авто за границей](https://obmen-gagarina.site/ru/korysne/orenda-avto-za-kordonom-bez-kredytnoi-kartky).
 
 ## Какую валюту взять в дорогу
 
