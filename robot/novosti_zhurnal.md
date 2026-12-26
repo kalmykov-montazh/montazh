@@ -125,3 +125,4 @@
 - 26.12 12:47 | календарь забастовок: проверен, записей 6, изменилось: barcelona-security, saerco-atc, barajas-baggage, road-january, road-december
 - 26.12 12:47 | EN/ES: EN «Spain weather 27–29 December: wind warnings, mountain snow and a possible DANA» / ES «Iberia sufre una filtración de datos de clientes: qué hacer si vuelas estas fiestas» | проверка: скрипт чисто
 - 26.12 13:27 | экономика ek2: 1 пост(ов): С 1 января регулируемый газ снова подорожает, ждут около 11% к октябрю | FB5 нет | проверка: скрипт чисто
+- 26.12 16:50 | вечер | 💶 26 декабря: С января взнос на пенсии вырастет до 1% с каждой зарплаты | деньги и работа | кошелёк, что изменится в расчётном листке, пример семьи | пункты 2, 3 | COPE, El Folio, Diario de Avisos, El Español | знаков 1846 | проверка: скрипт чисто
