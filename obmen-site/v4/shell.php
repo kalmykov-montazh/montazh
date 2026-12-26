@@ -69,7 +69,7 @@ function og_header() { $f = og_fest(); ?>
 
 function og_info($h1) { $t = $h1 ? 'h1' : 'p'; ?>
 <div class="info"><div class="w">
-<<?= $t ?> class="ad"><span class="a1">Обмін валют Харків</span> <a href="/#kontakty"><?= og_ico('map-pin') ?><span>Аерокосмічний просп. (Гагаріна), 41/2</span></a></<?= $t ?>>
+<<?= $t ?> class="ad"><span class="a1">Обмін валют Харків</span> <a href="/#kontakty"><?= og_ico('map-pin') ?><span class="af">Аерокосмічний просп. (Гагаріна), 41/2</span><span class="as" data-noi18n="1"><?= og_t('Гагаріна, 41/2', 'Гагарина, 41/2') ?></span><span class="al" data-noi18n="1"><?= og_t('біля скляного переходу', 'возле стеклянного перехода') ?></span></a></<?= $t ?>>
 <p class="st"><span class="hr"><span>Щодня</span> 09:00–18:45</span><span id="hours-status" class="stb" data-noi18n="1"></span></p>
 </div></div>
 <?php }
@@ -77,17 +77,17 @@ function og_info($h1) { $t = $h1 ? 'h1' : 'p'; ?>
 // Табло курсу. $calc — рядок калькулятора
 function og_board($title = 'Курси валют') { $r = current_rates(); $p = og_prev(); ?>
 <section class="board" id="kurs">
-<div class="bh"><h2><?= $title ?></h2><span class="opt">опт від $500</span><button type="button" class="shr" id="share-btn" aria-label="Поділитися курсом"><?= og_ico('share-2') ?></button></div>
+<div class="bh"><h2><?= $title ?></h2><span class="opt" data-noi18n="1"><?= og_t('курс від $500', 'курс от $500') ?></span><button type="button" class="shr" id="share-btn" aria-label="Поділитися курсом"><?= og_ico('share-2') ?></button></div>
 <p class="upd"><?= og_ico('refresh-cw') ?><span id="last-updated"><?= !empty($r['updated']) ? 'Оновлено: ' . e($r['updated']) : '' ?></span></p>
 <table class="bt"><thead><tr><th>Валюта</th><th>Купівля</th><th>Продаж</th><th class="sk" data-noi18n="1"><?= og_t('Продаж за 30 днів', 'Продажа за 30 дней') ?></th></tr></thead><tbody>
 <?php foreach (OG_NAMES as $k => $nm): ?>
-<tr class="r-<?= strtolower($k) ?>"><th scope="row"><?= og_flag($k) ?><span class="cn"><b><?= $k === 'EURUSD' ? 'EUR/USD' : $k ?></b><small><?= $nm ?></small></span></th>
+<tr class="r-<?= strtolower($k) ?>"><th scope="row"><?= og_flag($k) ?><span class="cn"><b><?= $k === 'EURUSD' ? 'EUR/USD' : $k ?></b><small<?= $k === 'EURUSD' ? ' data-noi18n="1"><span class="af">' . og_t('Євро на долари', 'Евро на доллары') . '</span><span class="as">€ на $</span>' : '>' . $nm ?></small></span></th>
 <?php foreach (['buy', 'sell'] as $i => $s): $v = $r[$k][$s] ?? null; $pv = $p[$k][$i] ?? null; $d = ($v !== null && $pv !== null) ? round($v - $pv, 3) : 0; ?>
 <td data-k="<?= $k ?>" data-s="<?= $s ?>"<?= $pv !== null ? ' data-p="' . $pv . '"' : '' ?>><b class="n"><?= $v !== null ? og_num($v, $k) : '—' ?></b><small class="d<?= $d > 0 ? ' up' : ($d < 0 ? ' dn' : '') ?>"><?= $d ? ($d > 0 ? '▲ ' : '▼ ') . og_num(abs($d), $k) : '' ?></small></td>
 <?php endforeach; ?><td class="sk" data-noi18n="1"><?= og_spark($k) ?: ($k === 'EURUSD' ? '<small>' . og_t('Обмін євро на долар і долара на євро', 'Обмен евро на доллар и доллара на евро') . '</small>' : '') ?></td></tr>
 <?php endforeach; ?>
 </tbody></table>
-<p class="cond">Менше $500: купівля на 0,10 грн дешевше, продаж на 0,10 грн дорожче</p>
+<p class="cond" data-noi18n="1"><?= og_t('Міняєте менше $500? Різниця лише 0,10 грн: купівля дешевше, продаж дорожче', 'Меняете меньше $500? Разница всего 0,10 грн: покупка дешевле, продажа дороже') ?></p>
 </section>
 <?php }
 

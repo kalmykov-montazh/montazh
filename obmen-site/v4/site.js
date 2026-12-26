@@ -13,7 +13,7 @@ document.addEventListener('click',function(e){if(nav&&nav.classList.contains('op
 function status(){var el=$('#hours-status');if(!el)return;
  var p={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Kyiv',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
  var m=+p.hour*60+ +p.minute,md=p.day+'/'+p.month,ny=md==='01/01'||(md==='31/12'&&m>=1125),o=!ny&&m>=540&&m<1125;
- el.className='stb '+(o?'open':'closed');el.textContent=ny?T('Зачинено до 2 січня','Закрыто до 2 января'):o?T('Відкрито до 18:45','Открыто до 18:45'):T('Зачинено до 9:00','Закрыто до 9:00')}
+ el.className='stb '+(o?'open':'closed');el.textContent=ny?T('Зачинено до 2 січня','Закрыто до 2 января'):o?T('Відкрито до 18:45','Открыто до 18:45'):(innerWidth<1000?T('Відкриємось о 9:00','Откроемся в 9:00'):innerWidth<1300?T('Зачинено, відкриємось о 9:00','Закрыто, откроемся в 9:00'):m<540?T('Зараз зачинено, відкриємось сьогодні о 9:00','Сейчас закрыто, откроемся сегодня в 9:00'):T('Зараз зачинено, відкриємось завтра о 9:00','Сейчас закрыто, откроемся завтра в 9:00'))}
 status();setInterval(status,60000);
 /* курс */
 var R=null,dec=function(k){return k==='EURUSD'?3:2};

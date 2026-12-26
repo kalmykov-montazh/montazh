@@ -4,7 +4,7 @@ date_default_timezone_set('Europe/Kyiv');
 $r = json_decode(@file_get_contents(__DIR__ . '/rates.json'), true);
 $cache = __DIR__ . '/_data/og_cache.png';
 $key = __DIR__ . '/_data/og_cache.key';
-$k = md5(json_encode($r) . '5');
+$k = md5(json_encode($r) . '6');
 header('Content-Type: image/png');
 header('Cache-Control: public, max-age=600');
 if (file_exists($cache) && @file_get_contents($key) === $k) { readfile($cache); exit; }
@@ -25,8 +25,8 @@ foreach ($rows as $i => $c) {
     rtext($im, 42, 720, $y, $green, $f8, number_format($r[$c]['buy'], 2, '.', ''));
     rtext($im, 42, 1090, $y, $white, $f8, number_format($r[$c]['sell'], 2, '.', ''));
 }
-$upd = !empty($r['updated']) ? 'Курс на ' . substr($r['updated'], 0, 5) . ' ' . substr($r['updated'], 11, 5) : 'Курс сьогодні';
-imagettftext($im, 18, 0, 88, 235, $mut, $f6, $upd . ' · опт від $500');
+$upd = !empty($r['updated']) ? 'Станом на ' . substr($r['updated'], 0, 5) . ' ' . substr($r['updated'], 11, 5) : 'Курс сьогодні';
+imagettftext($im, 18, 0, 88, 235, $mut, $f6, $upd . ' · курс від $500');
 ob_start(); imagepng($im); $png = ob_get_clean(); imagedestroy($im);
 @file_put_contents($cache, $png); @file_put_contents($key, $k);
 echo $png;

@@ -1,0 +1,8 @@
+<?php
+// Оновити кілька файлів на живому сайті з коміту __C__ (замінити ВСЮДИ). Одноразовий, видаляє себе. Відкат: ?vidkat=1
+set_time_limit(120); header('Content-Type: text/plain; charset=utf-8'); $D = __DIR__ . '/'; $c0 = '__C__'; $K = $D . '_backup_20261030/pered-' . substr($c0, 0, 8) . '/';
+$F = [__F__];
+if (isset($_GET['vidkat'])) { $n = 0; foreach ($F as $f) if (is_file($K . $f) && copy($K . $f, $D . $f)) $n++; echo "vidkat $n"; @unlink(__FILE__); exit; }
+$X = []; foreach ($F as $f) { $c = curl_init("https://raw.githubusercontent.com/kalmykov-montazh/montazh/$c0/obmen-site/v4/$f"); curl_setopt_array($c, [CURLOPT_RETURNTRANSFER => 1, CURLOPT_TIMEOUT => 40]); $r = curl_exec($c); if (curl_getinfo($c, CURLINFO_HTTP_CODE) !== 200 || !$r) { echo "STOP $f, nichoho ne zmineno"; @unlink(__FILE__); exit; } $X[$f] = $r; }
+@mkdir($K, 0755, true); foreach ($F as $f) if (is_file($D . $f) && !is_file($K . $f) && !copy($D . $f, $K . $f)) { echo "STOP kopiia $f"; @unlink(__FILE__); exit; }
+$n = 0; foreach ($F as $f) if (file_put_contents($D . $f, $X[$f], LOCK_EX) === strlen($X[$f])) $n++; foreach (['png', 'key'] as $e) @unlink($D . "_data/og_cache.$e"); echo "onovleno $n z " . count($F); @unlink(__FILE__);
