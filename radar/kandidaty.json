@@ -1,16 +1,36 @@
 {
- "obnovleno": "2026-12-26T13:08Z",
+ "obnovleno": "2026-12-26T13:28Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 16 свежих",
-  "RTVE: 0 подходящих из 47 свежих",
+  "EFE: 3 подходящих из 15 свежих",
+  "RTVE: 0 подходящих из 65 свежих",
   "El País: 0 подходящих из 1 свежих",
   "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 1 подходящих из 20 свежих",
+  "20minutos: 0 подходящих из 17 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "La mascarada del Zangarrón persigue entre niebla y frío a los vecinos de Sanzoles (Zamora) - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-26T13:22Z",
+   "poslednee": "2026-12-26T13:22Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGRm1GcUpkWTY2dVdaS0hnc2tSSGRZOEFFWWV0MUJEZUpxNDQ5R1VKMHg2RGFoVTdvMFNOMEJaQko1QnRxNFlOUEZQR2ExS0dTeEtVSFJ2T25MZTVWQnFBb0Y0NXBrVVNoZExCa3EyLXczdHRoNWpXWl9qcw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La mascarada del Zangarrón persigue entre niebla y frío a los vecinos de Sanzoles (Zamora) - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGRm1GcUpkWTY2dVdaS0hnc2tSSGRZOEFFWWV0MUJEZUpxNDQ5R1VKMHg2RGFoVTdvMFNOMEJaQko1QnRxNFlOUEZQR2ExS0dTeEtVSFJ2T25MZTVWQnFBb0Y0NXBrVVNoZExCa3EyLXczdHRoNWpXWl9qcw?oc=5",
+     "vremya": "2026-12-26T13:22Z"
+    }
+   ]
+  },
   {
    "tema": "Conceden 2,5 millones en ayudas a un récord de 1.594 universitarios que estudian en la UE - EFE - Agencia de noticias",
    "izdaniy": 1,
