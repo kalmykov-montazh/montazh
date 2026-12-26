@@ -18,7 +18,7 @@ $S = [
   ['p-transfer.jpg', 'Welcome Pickups', t('Трансфер з аеропорту', 'Трансфер из аэропорта'), t('Водій зустріне, ціна відома заздалегідь', 'Водитель встретит, цена известна заранее'), '/t.php?s=_&c=aOxEJWVl&erid=2VtzqvbScDV', 'welcomepickups']]],
  [t('Оренда авто', 'Аренда авто'), [
   ['p-avto.jpg', 'DiscoverCars', t('Порівняння прокатів', 'Сравнение прокатов'), t('В умовах видно, чи беруть дебетову картку', 'В условиях видно, берут ли дебетовую карту'), 'https://www.discovercars.com/?a_aid=kalmykovgroup', 'discovercars'],
-  ['p-kermo.jpg', 'Economybookings', t('Авто в аеропортах і містах', 'Авто в аэропортах и городах'), t('Порівнює ціни прокатників', 'Сравнивает цены прокатчиков'), '/t.php?s=economybookings&c=73XZkSEj', 'economybookings'],
+
   ['p-doroha.jpg', 'AutoEurope', t('Оренда авто в Європі', 'Аренда авто в Европе'), t('Базова страховка зазвичай уже в ціні', 'Базовая страховка обычно уже в цене'), '/t.php?s=autoeurope&c=0rboGHqQ&erid=2VtzqvskUKH', 'autoeurope']]],
  [t('На місці', 'На месте'), [
   ['p-misto.jpg', 'GetYourGuide', t('Екскурсії та тури', 'Экскурсии и туры'), t('Тури й квитки по всьому світу', 'Туры и билеты по всему миру'), '/t.php?s=getyourguide&c=phs4u9iX&erid=2VtzqwNw26b', 'getyourguide'],

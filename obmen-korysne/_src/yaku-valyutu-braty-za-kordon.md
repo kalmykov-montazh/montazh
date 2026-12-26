@@ -49,17 +49,17 @@ updated: 2026-12-10
 
 ## Що оформити ще вдома
 
-Квитки на літак дешевші, коли купуєте їх за кілька тижнів. Ціни всіх авіакомпаній з Жешува, Кракова, Варшави і Кишинева видно в календарі на [Aviasales](https://obmen-gagarina.site/t.php?s=aviasales&c=kqcuiFhL&erid=2VtzqvviSsy).
+Квитки на літак дешевші, коли купуєте їх за кілька тижнів. Рейси з Жешува, Кракова, Варшави і Кишинева можна порівняти на нашому сайті [Kalmykov Group](https://obmen-gagarina.site/nash.php?k=avia).
 
-Інтернет у роумінгу коштує дорого, тому eSIM краще купити заздалегідь. Вона вмикається одразу після приземлення, а звичайний номер лишається для дзвінків. Пакети на одну країну чи на всю Європу є в [Airalo](https://obmen-gagarina.site/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB), [Yesim](https://obmen-gagarina.site/t.php?s=yesim&c=zUjs2mVk&erid=2VtzqvYUdeo) і [Drimsim](https://obmen-gagarina.site/t.php?s=drimsim&c=cxhMMU1x&erid=2VtzqvhNZLs).
+Інтернет у роумінгу коштує дорого, тому eSIM краще купити заздалегідь. Вона вмикається одразу після приземлення, а звичайний номер лишається для дзвінків. Пакети на одну країну чи на всю Європу є в [Airalo](https://obmen-gagarina.site/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB), [Saily](https://kalmykovgroup.com/go/saily?src=obmen) і [Yesim](https://obmen-gagarina.site/t.php?s=yesim&c=zUjs2mVk&erid=2VtzqvYUdeo).
 
-Оренда авто на місці без бронювання майже завжди дорожча. Ціни прокатів в аеропортах і містах порівнюйте на [Economybookings](https://obmen-gagarina.site/t.php?s=economybookings&c=73XZkSEj) і [AutoEurope](https://obmen-gagarina.site/t.php?s=autoeurope&c=xafmmmCE&erid=2VtzqvskUKH). Великі прокати блокують заставу на кредитній картці. Якщо кредитки немає, шукайте машину на [GetRentacar](https://obmen-gagarina.site/t.php?s=getrentacar&c=oV2RzpxB&erid=2VtzqvirYdD), там багато місцевих прокатів з невеликою заставою.
+Оренда авто на місці без бронювання майже завжди дорожча. Ціни прокатів в аеропортах і містах порівнюйте на [DiscoverCars](https://www.discovercars.com/?a_aid=kalmykovgroup) і [AutoEurope](https://obmen-gagarina.site/t.php?s=autoeurope&c=xafmmmCE&erid=2VtzqvskUKH). Великі прокати блокують заставу на кредитній картці. Якщо кредитки немає, шукайте прокат, який приймає дебетову картку: розмір застави й вимоги до картки написані в умовах кожної пропозиції.
 
-Трансфер з аеропорту до готелю з фіксованою ціною і водієм, який зустріне з табличкою, можна замовити на [Kiwitaxi](https://obmen-gagarina.site/t.php?s=kiwitaxi&c=R6gWTNIb&erid=2VtzqvZxcw9) або [GetTransfer](https://obmen-gagarina.site/t.php?s=gettransfer&c=e5UqtfDN&erid=2Vtzqvfta4X). Готель з безкоштовним скасуванням шукайте на [Trip.com](https://obmen-gagarina.site/t.php?s=trip&c=1DeF1SSj&erid=2Vtzqwjgr3R), а ціну на той самий готель на різних сайтах порівнюйте на [Vio.com](https://obmen-gagarina.site/t.php?s=vio&c=Kv0gY6yp&erid=2VtzqwWLxWK).
+Трансфер з аеропорту до готелю з фіксованою ціною і водієм, який зустріне з табличкою, можна замовити на [Welcome Pickups](https://obmen-gagarina.site/t.php?s=_&c=aOxEJWVl&erid=2VtzqvbScDV). Готель з безкоштовним скасуванням шукайте на нашому сайті [Kalmykov Group](https://obmen-gagarina.site/nash.php?k=hotel), а ціну на той самий готель для порівняння дивіться на [Trip.com](https://obmen-gagarina.site/t.php?s=trip&c=1DeF1SSj&erid=2Vtzqwjgr3R).
 
 ## Якщо рейс затримали
 
-За правилами Євросоюзу при затримці рейсу на 3 години і більше чи при скасуванні пасажиру може належати компенсація. Сервіс [Compensair](https://obmen-gagarina.site/t.php?s=compensair&c=iHQIiKbQ&erid=2VtzqvygRSf) перевірить ваш рейс і сам подасть заявку авіакомпанії. Повний список речей і сервісів перед дорогою зібрано в [чек-листі для поїздки за кордон](https://obmen-gagarina.site/korysne/yidete-za-kordon-chek-lyst).
+За правилами Євросоюзу при затримці рейсу на 3 години і більше чи при скасуванні пасажиру може належати компенсація. Заявку подають на сайті авіакомпанії, і це безкоштовно. Повний список речей і сервісів перед дорогою зібрано в [чек-листі для поїздки за кордон](https://obmen-gagarina.site/korysne/yidete-za-kordon-chek-lyst).
 
 ## Де купити валюту в Харкові перед поїздкою
 
@@ -130,17 +130,17 @@ updated: 2026-12-10
 
 ## Что оформить ещё дома
 
-Билеты на самолёт дешевле, когда покупаете их за несколько недель. Цены всех авиакомпаний из Жешува, Кракова, Варшавы и Кишинёва видно в календаре на [Aviasales](https://obmen-gagarina.site/t.php?s=aviasales&c=kqcuiFhL&erid=2VtzqvviSsy).
+Билеты на самолёт дешевле, когда покупаете их за несколько недель. Рейсы из Жешува, Кракова, Варшавы и Кишинёва можно сравнить на нашем сайте [Kalmykov Group](https://obmen-gagarina.site/nash.php?k=avia&l=ru).
 
-Интернет в роуминге стоит дорого, поэтому eSIM лучше купить заранее. Она включается сразу после приземления, а обычный номер остаётся для звонков. Пакеты на одну страну или на всю Европу есть в [Airalo](https://obmen-gagarina.site/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB), [Yesim](https://obmen-gagarina.site/t.php?s=yesim&c=zUjs2mVk&erid=2VtzqvYUdeo) и [Drimsim](https://obmen-gagarina.site/t.php?s=drimsim&c=cxhMMU1x&erid=2VtzqvhNZLs).
+Интернет в роуминге стоит дорого, поэтому eSIM лучше купить заранее. Она включается сразу после приземления, а обычный номер остаётся для звонков. Пакеты на одну страну или на всю Европу есть в [Airalo](https://obmen-gagarina.site/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB), [Saily](https://kalmykovgroup.com/go/saily?src=obmen) и [Yesim](https://obmen-gagarina.site/t.php?s=yesim&c=zUjs2mVk&erid=2VtzqvYUdeo).
 
-Аренда авто на месте без бронирования почти всегда дороже. Цены прокатов в аэропортах и городах сравнивайте на [Economybookings](https://obmen-gagarina.site/t.php?s=economybookings&c=73XZkSEj) и [AutoEurope](https://obmen-gagarina.site/t.php?s=autoeurope&c=xafmmmCE&erid=2VtzqvskUKH). Крупные прокаты блокируют залог на кредитной карте. Если кредитки нет, ищите машину на [GetRentacar](https://obmen-gagarina.site/t.php?s=getrentacar&c=oV2RzpxB&erid=2VtzqvirYdD), там много местных прокатов с небольшим залогом.
+Аренда авто на месте без бронирования почти всегда дороже. Цены прокатов в аэропортах и городах сравнивайте на [DiscoverCars](https://www.discovercars.com/ru?a_aid=kalmykovgroup) и [AutoEurope](https://obmen-gagarina.site/t.php?s=autoeurope&c=xafmmmCE&erid=2VtzqvskUKH). Крупные прокаты блокируют залог на кредитной карте. Если кредитки нет, ищите прокат, который принимает дебетовую карту: размер залога и требования к карте написаны в условиях каждого предложения.
 
-Трансфер из аэропорта в отель с фиксированной ценой и водителем, который встретит с табличкой, можно заказать на [Kiwitaxi](https://obmen-gagarina.site/t.php?s=kiwitaxi&c=R6gWTNIb&erid=2VtzqvZxcw9) или [GetTransfer](https://obmen-gagarina.site/t.php?s=gettransfer&c=e5UqtfDN&erid=2Vtzqvfta4X). Отель с бесплатной отменой ищите на [Trip.com](https://obmen-gagarina.site/t.php?s=trip&c=1DeF1SSj&erid=2Vtzqwjgr3R), а цену на тот же отель на разных сайтах сравнивайте на [Vio.com](https://obmen-gagarina.site/t.php?s=vio&c=Kv0gY6yp&erid=2VtzqwWLxWK).
+Трансфер из аэропорта в отель с фиксированной ценой и водителем, который встретит с табличкой, можно заказать на [Welcome Pickups](https://obmen-gagarina.site/t.php?s=_&c=aOxEJWVl&erid=2VtzqvbScDV). Отель с бесплатной отменой ищите на нашем сайте [Kalmykov Group](https://obmen-gagarina.site/nash.php?k=hotel&l=ru), а цену на тот же отель для сравнения проверьте на [Trip.com](https://obmen-gagarina.site/t.php?s=trip&c=1DeF1SSj&erid=2Vtzqwjgr3R).
 
 ## Если рейс задержали
 
-По правилам Евросоюза при задержке рейса на 3 часа и больше или при отмене пассажиру может полагаться компенсация. Сервис [Compensair](https://obmen-gagarina.site/t.php?s=compensair&c=iHQIiKbQ&erid=2VtzqvygRSf) проверит ваш рейс и сам подаст заявку авиакомпании. Полный список вещей и сервисов перед дорогой собран в [чек-листе для поездки за границу](https://obmen-gagarina.site/ru/korysne/yidete-za-kordon-chek-lyst).
+По правилам Евросоюза при задержке рейса на 3 часа и больше или при отмене пассажиру может полагаться компенсация. Заявку подают на сайте авиакомпании, и это бесплатно. Полный список вещей и сервисов перед дорогой собран в [чек-листе для поездки за границу](https://obmen-gagarina.site/ru/korysne/yidete-za-kordon-chek-lyst).
 
 ## Где купить валюту в Харькове перед поездкой
 

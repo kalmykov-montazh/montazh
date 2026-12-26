@@ -35,20 +35,26 @@ NOW = nr.NOW
 MODEL = os.environ.get("KORYSNE_MODEL", "claude-opus-5-6")
 MODEL_ZAPAS = "claude-opus-5-5"  # если новая модель отклонит запрос, статья выйдет на прежней
 
-SSYLKI = """Партнёрские ссылки (только эти, только через наш адрес t.php; короткие tpk.ro не ставить никогда):
-- перелёты Aviasales: https://obmen-gagarina.site/t.php?s=aviasales&c=kqcuiFhL&erid=2VtzqvviSsy
-- отели Trip.com: https://obmen-gagarina.site/t.php?s=trip&c=1DeF1SSj&erid=2Vtzqwjgr3R
-- сравнение цен на отели Vio.com: https://obmen-gagarina.site/t.php?s=vio&c=Kv0gY6yp&erid=2VtzqwWLxWK
-- eSIM Yesim: https://obmen-gagarina.site/t.php?s=yesim&c=zUjs2mVk&erid=2VtzqvYUdeo
+SSYLKI = """Партнёрские ссылки (только эти, адреса копировать точно; короткие tpk.ro не ставить никогда):
+- перелёты, наш сайт Kalmykov Group: https://obmen-gagarina.site/nash.php?k=avia (в русской части в конец добавить &l=ru); сразу нужный рейс: https://obmen-gagarina.site/nash.php?k=avia&z=KRK&d=ROM (коды только из списка KRK WAW RZE BER BUD PRG ROM VIE VLC BCN MAD AGP ALC). Писать «на нашому сайті [Kalmykov Group](…)»
+- перелёты Trip.com, только как второй вариант для сравнения: https://obmen-gagarina.site/t.php?s=trip&c=Ja5tTGGB&erid=2Vtzqwjgr3R
+- отели, наш сайт Kalmykov Group: https://obmen-gagarina.site/nash.php?k=hotel (в русской части &l=ru); сразу город: &m= и одно из krakow warsaw berlin budapest prague rome vienna valencia barcelona madrid
+- отели Trip.com, второй вариант для сравнения: https://obmen-gagarina.site/t.php?s=trip&c=1DeF1SSj&erid=2Vtzqwjgr3R
 - eSIM Airalo: https://obmen-gagarina.site/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB
-- аренда авто Economybookings: https://obmen-gagarina.site/t.php?s=economybookings&c=73XZkSEj
-- аренда авто GetRentacar: https://obmen-gagarina.site/t.php?s=getrentacar&c=oV2RzpxB&erid=2VtzqvirYdD
-- трансфер Kiwitaxi: https://obmen-gagarina.site/t.php?s=kiwitaxi&c=R6gWTNIb&erid=2VtzqvZxcw9
+- eSIM Saily: https://kalmykovgroup.com/go/saily?src=obmen
+- eSIM Yesim: https://obmen-gagarina.site/t.php?s=yesim&c=zUjs2mVk&erid=2VtzqvYUdeo
+- аренда авто DiscoverCars: https://www.discovercars.com/?a_aid=kalmykovgroup (в русской части https://www.discovercars.com/ru?a_aid=kalmykovgroup)
+- аренда авто AutoEurope: https://obmen-gagarina.site/t.php?s=autoeurope&c=xafmmmCE&erid=2VtzqvskUKH
 - трансфер Welcome Pickups: https://obmen-gagarina.site/t.php?s=_&c=aOxEJWVl&erid=2VtzqvbScDV
 - экскурсии GetYourGuide: https://obmen-gagarina.site/t.php?s=getyourguide&c=phs4u9iX&erid=2VtzqwNw26b
-- компенсация за рейс Compensair: https://obmen-gagarina.site/t.php?s=compensair&c=iHQIiKbQ&erid=2VtzqvygRSf (писать «може належати компенсація за правилами ЄС, сервіс перевірить рейс», без суммы)
+- билеты в музеи Tiqets: https://obmen-gagarina.site/t.php?s=tiqets&c=a8zFSilw&erid=2VtzqvcvbVq
 - камеры хранения Radical Storage: https://obmen-gagarina.site/t.php?s=radicalstorage&c=GETely1E&erid=2VtzqvuETbd
+Задержка рейса: сервис не называть, писать, что заявку на компенсацию подают на сайте авиакомпании бесплатно.
+НЕЛЬЗЯ упоминать и ставить (российские корни, решение Евгения 26.12.2026): Aviasales, Kiwitaxi, GetTransfer, WeGoTrip, Drimsim, Compensair, Economybookings, GetRentacar, Tripster, Sputnik8, AirHelp.
 Автобусов нет (партнёра нет) — автобусные ссылки и тему автобусов не ставить."""
+
+# 26.12.2026 (Евгений: «всё, что с российскими корнями, снимай»). Тот же список проверяет tools/test_roboty.py
+ROSSIYSKIE = r"aviasales|авіасейлс|авиасейлс|kiwitaxi|gettransfer|wegotrip|drimsim|compensair|economybookings|getrentacar|tripster|sputnik8|airhelp"
 
 OBMENKA = """Порядки обменника — ТОЛЬКО эти факты, ничего не выдумывать: щодня 9:00–18:45 без вихідних, USD/EUR/PLN,
 від $500 опт, курс тримаємо 1 годину після дзвінка, зношені купюри беремо з мінімальною комісією (комісія індивідуально),
@@ -194,6 +200,11 @@ def proverka(otvet):
         oshibki.append("нужны украинская часть и после строки «=== RU ===» русская")
     if "tpk.ro" in fajl:
         oshibki.append("есть ссылка tpk.ro — только через obmen-gagarina.site/t.php")
+    rf = sorted(set(re.findall(ROSSIYSKIE, fajl, re.I)))
+    if rf:
+        oshibki.append(f"сервисы с российскими корнями, убрать: {', '.join(rf)}")
+    if re.search(r"nash\.php[^)\s]*[?&]l=ru", ua) or re.search(r"nash\.php(?![^)\s]*[?&]l=ru)", ru):
+        oshibki.append("ссылки nash.php: в русской части нужен &l=ru, в украинской его быть не должно")
     if re.search(r"автобус", fajl, re.I):
         oshibki.append("есть автобусы — убрать (партнёра нет)")
     for nazv, t, zag in (("UA", ua, "## Часті питання"), ("RU", ru, "## Частые вопросы")):
@@ -246,8 +257,8 @@ def main():
                "В SLUG не ставь слова poyizdka и tyzhden.\n\n" if nuzhna_valyutnaya() else "") +
             "Если тема выше не задана, выбери её сам: примерно 2 из 3 — про поездку харьковчан за границу (страна или город, сколько стоит, "
             "какую валюту брать, как добраться, что посмотреть), 1 из 3 — чисто валютная (перевірка купюр, зношені купюри, "
-            "опт, злотий, як обміняти великі суми, долар старого зразка). В статье про поездку ОБЯЗАТЕЛЬНО перелёты (Aviasales) "
-            "+ аренда авто (GetRentacar или Economybookings) + 1–3 сервиса по теме. Сначала найди свежие цифры поиском.\n\n"
+            "опт, злотий, як обміняти великі суми, долар старого зразка). В статье про поездку ОБЯЗАТЕЛЬНО перелёты и отели (наш сайт) "
+            "+ аренда авто (DiscoverCars) + 1–3 сервиса по теме. Сначала найди свежие цифры поиском.\n\n"
             + FORMAT.format(day=day))
     model = MODEL
     try:

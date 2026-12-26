@@ -20,6 +20,16 @@ for f in sorted((ROOT / 'ekonomika/vhod').glob('*.txt')):
     m, t, p = e.parse(f.read_text('utf-8'))
     if not t or not p or t.startswith('@') or any(x.startswith('@') for x in p) or t in m.get('тизер', '').split('. ')[1:]:
         bad.append(f'экономика, файл {f.name}: заголовок «{t}»')
+# 26.12.2026: на сайте обменки нет сервисов с российскими корнями, ссылки на наш сайт бронирования на языке статьи
+_RF = re.search(r'^ROSSIYSKIE = r"(.+)"$', (ROOT / 'tools/korysne_robot.py').read_text('utf-8'), re.M).group(1)
+for f in [*sorted((ROOT / 'obmen-korysne/_src').glob('*.md')), ROOT / 'obmen-site/trip.js', *sorted((ROOT / 'obmen-site/v4').glob('*.php'))]:
+    t = f.read_text('utf-8')
+    if r := set(re.findall(_RF, t, re.I)):
+        bad.append(f'обменка, {f.name}: российские сервисы {sorted(r)}')
+    if f.suffix == '.md':
+        ua, _, ru = t.partition('\n=== RU ===\n')
+        if re.search(r'nash\.php[^)\s]*[?&]l=ru', ua) or re.search(r'nash\.php(?![^)\s]*[?&]l=ru)', ru):
+            bad.append(f'обменка, {f.name}: ссылка nash.php не на том языке')
 ns = {'re': re}
 src = (ROOT / 'tools/novosti_robot.py').read_text('utf-8')
 for fn in ast.parse(src).body:

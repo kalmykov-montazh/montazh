@@ -3,16 +3,16 @@
   var ru = /^\/ru(\/|$)/.test(location.pathname) || document.documentElement.lang === 'ru';
   var U = 'https://images.unsplash.com/photo-';
   var L = [
-    ['aviasales','/t.php?s=aviasales&c=kqcuiFhL&erid=2VtzqvviSsy','1436491865332-7a61a109cc05','Дешеві авіаквитки','Дешёвые авиабилеты','Усі авіакомпанії, календар цін','Все авиакомпании, календарь цен'],
-    ['trip','/t.php?s=trip&c=1DeF1SSj&erid=2Vtzqwjgr3R','1566073771259-6a8506099945','Готелі та житло','Отели и жильё','Trip.com — готелі по всьому світу','Trip.com — отели по всему миру'],
-    ['vio','/t.php?s=vio&c=Kv0gY6yp&erid=2VtzqwWLxWK','1551882547-ff40c63fe5fa','Готелі дешевше','Отели дешевле','Порівнює ціни на той самий готель','Сравнивает цены на один отель'],
-    ['getrentacar','/t.php?s=getrentacar&c=oV2RzpxB&erid=2VtzqvirYdD','1503376780353-7e6692767b70','Авто без великої застави','Авто без большого залога','Місцеві прокати, застава менша','Местные прокаты, залог меньше'],   // 10.12.2026: замість Unitiki (Москва)
-    ['yesim','/t.php?s=yesim&c=zUjs2mVk&erid=2VtzqvYUdeo','1512941937669-90a1b58e7e9c','eSIM-інтернет','eSIM-интернет','Без роумінгу у 200 країнах','Без роуминга в 200 странах'],
+    ['nash-avia','/nash.php?k=avia'+(ru?'&l=ru':''),'1436491865332-7a61a109cc05','Авіаквитки','Авиабилеты','Сотні авіакомпаній в одному пошуку','Сотни авиакомпаний в одном поиске'],   // 26.12.2026: наш сайт, без російських сервісів
+    ['nash-hotel','/nash.php?k=hotel'+(ru?'&l=ru':''),'1566073771259-6a8506099945','Готелі та житло','Отели и жильё','Готелі й апартаменти по всьому світу','Отели и апартаменты по всему миру'],
+    ['trip','/t.php?s=trip&c=1DeF1SSj&erid=2Vtzqwjgr3R','1551882547-ff40c63fe5fa','Готелі Trip.com','Отели Trip.com','Порівняйте ціну на той самий готель','Сравните цену на тот же отель'],
+    ['discovercars','https://www.discovercars.com/'+(ru?'ru':'')+'?a_aid=kalmykovgroup','1503376780353-7e6692767b70','Оренда авто','Аренда авто','Порівняння прокатів у Європі','Сравнение прокатов в Европе'],
+    ['autoeurope','/t.php?s=autoeurope&c=xafmmmCE&erid=2VtzqvskUKH','1449965408869-eaa3f722e40d','Авто в аеропорту','Авто в аэропорту','Прокати по всій Європі','Прокаты по всей Европе'],
     ['airalo','/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB','1565967511849-76a60a516170','eSIM Airalo','eSIM Airalo','Пакети на тиждень чи місяць','Пакеты на неделю или месяц'],
-    ['economybookings','/t.php?s=economybookings&c=73XZkSEj','1449965408869-eaa3f722e40d','Оренда авто','Аренда авто','Порівняння всіх прокатів','Сравнение всех прокатов'],
-    ['kiwitaxi','/t.php?s=kiwitaxi&c=R6gWTNIb&erid=2VtzqvZxcw9','1556122071-e404eaedb77f','Трансфер з аеропорту','Трансфер из аэропорта','Фіксована ціна, з табличкою','Фиксированная цена, с табличкой'],
+    ['saily','https://kalmykovgroup.com/go/saily?src=obmen','1512941937669-90a1b58e7e9c','eSIM Saily','eSIM Saily','Інтернет без роумінгу','Интернет без роуминга'],
+    ['welcome','/t.php?s=_&c=aOxEJWVl&erid=2VtzqvbScDV','1556122071-e404eaedb77f','Трансфер з аеропорту','Трансфер из аэропорта','Водій зустріне, ціна відома заздалегідь','Водитель встретит, цена известна заранее'],
     ['gyg','/t.php?s=getyourguide&c=phs4u9iX&erid=2VtzqwNw26b','1511527661048-7fe73d85e9a4','Екскурсії та квитки','Экскурсии и билеты','Тури й музеї по всьому світу','Туры и музеи по всему миру'],
-    ['compensair','/t.php?s=compensair&c=iHQIiKbQ&erid=2VtzqvygRSf','1488085061387-422e29b40080','Затримали рейс','Задержали рейс','Компенсація за правилами ЄС','Компенсация по правилам ЕС'],
+    ['tiqets','/t.php?s=tiqets&c=a8zFSilw&erid=2VtzqvcvbVq','1488085061387-422e29b40080','Квитки в музеї','Билеты в музеи','Квиток одразу в телефоні','Билет сразу в телефоне'],
     ['radical','/t.php?s=radicalstorage&c=GETely1E&erid=2VtzqvuETbd','1530521954074-e64f6810b32d','Камера схову','Камера хранения','Залишити валізу в місті','Оставить чемодан в городе']
   ];
   var css = '.og-trip{margin:16px 0 18px;padding:20px 18px 14px;border-radius:20px;background:linear-gradient(180deg,#fffaf0,#f6ecd6);border:2px solid #d4af37;box-shadow:0 0 0 4px rgba(212,175,55,.15),0 10px 30px rgba(0,0,0,.35);color:#1c2333;box-sizing:border-box;position:relative}'

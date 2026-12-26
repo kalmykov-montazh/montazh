@@ -28,13 +28,13 @@ date: 2026-12-10
 
 ## 3. Квитки на літак
 
-Найближчі до кордону аеропорти це Жешув і Краків, найбільше рейсів з Варшави, а з півдня зручно летіти з Кишинева. Ціни всіх авіакомпаній з цих міст видно в календарі на [Aviasales](https://obmen-gagarina.site/t.php?s=aviasales&c=kqcuiFhL&erid=2VtzqvviSsy). Різниця між сусідніми днями на лоукостах буває в рази, тому дивіться весь місяць.
+Найближчі до кордону аеропорти це Жешув і Краків, найбільше рейсів з Варшави, а з півдня зручно летіти з Кишинева. Рейси з цих міст можна порівняти на нашому сайті [Kalmykov Group](https://obmen-gagarina.site/nash.php?k=avia), а для перевірки гляньте ще [Trip.com](https://obmen-gagarina.site/t.php?s=trip&c=Ja5tTGGB&erid=2Vtzqwjgr3R). Різниця між сусідніми днями на лоукостах буває в рази, тому перевірте кілька дат.
 
 Перед оплатою перевірте, що входить у квиток. На дешевих тарифах часто можна взяти лише маленьку сумку під сидіння, а за валізу і вибір місця доплата. Онлайн-реєстрацію в лоукостів краще пройти заздалегідь, у деяких авіакомпаній реєстрація в аеропорту платна.
 
 ## 4. Дорога до аеропорту і трансфер
 
-Від кордону до аеропорту Жешува чи Кракова можна доїхати потягом, а з валізами, дітьми чи вночі простіше замовити трансфер. Водій зустріне з табличкою, ціна фіксована і відома заздалегідь. Трансфери є на [Kiwitaxi](https://obmen-gagarina.site/t.php?s=kiwitaxi&c=R6gWTNIb&erid=2VtzqvZxcw9), [GetTransfer](https://obmen-gagarina.site/t.php?s=gettransfer&c=e5UqtfDN&erid=2Vtzqvfta4X) і [Welcome Pickups](https://obmen-gagarina.site/t.php?s=_&c=aOxEJWVl&erid=2VtzqvbScDV).
+Від кордону до аеропорту Жешува чи Кракова можна доїхати потягом, а з валізами, дітьми чи вночі простіше замовити трансфер. Водій зустріне з табличкою, ціна фіксована і відома заздалегідь. Трансфери є на [Welcome Pickups](https://obmen-gagarina.site/t.php?s=_&c=aOxEJWVl&erid=2VtzqvbScDV).
 
 Те саме працює і в місті прильоту. З аеропорту до готелю вночі таксі з вулиці часто дорожче за трансфер, замовлений удома.
 
@@ -42,23 +42,23 @@ date: 2026-12-10
 
 ## 5. Житло
 
-Готелі й апартаменти з безкоштовним скасуванням зручно шукати на [Trip.com](https://obmen-gagarina.site/t.php?s=trip&c=1DeF1SSj&erid=2Vtzqwjgr3R). Той самий готель на різних сайтах коштує по-різному, ціни кількох сайтів одразу показує [Vio.com](https://obmen-gagarina.site/t.php?s=vio&c=Kv0gY6yp&erid=2VtzqwWLxWK).
+Готелі й апартаменти з безкоштовним скасуванням зручно шукати на нашому сайті [Kalmykov Group](https://obmen-gagarina.site/nash.php?k=hotel). Той самий готель на різних сайтах коштує по-різному, тому для порівняння гляньте ціну на [Trip.com](https://obmen-gagarina.site/t.php?s=trip&c=1DeF1SSj&erid=2Vtzqwjgr3R).
 
 Зверніть увагу на туристичний збір. У багатьох містах Європи його платять окремо при поселенні, готівкою чи карткою, і в ціну бронювання він не входить.
 
 ## 6. Інтернет без роумінгу
 
-Мобільний інтернет у роумінгу коштує дорого. Краще заздалегідь купити eSIM з пакетом на тиждень чи місяць, вона вмикається одразу після приземлення, а ваш номер лишається для дзвінків. Пакети на одну країну чи на всю Європу є в [Airalo](https://obmen-gagarina.site/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB), [Yesim](https://obmen-gagarina.site/t.php?s=yesim&c=zUjs2mVk&erid=2VtzqvYUdeo) і [Drimsim](https://obmen-gagarina.site/t.php?s=drimsim&c=cxhMMU1x&erid=2VtzqvhNZLs). Перед покупкою перевірте, чи підтримує eSIM ваш телефон.
+Мобільний інтернет у роумінгу коштує дорого. Краще заздалегідь купити eSIM з пакетом на тиждень чи місяць, вона вмикається одразу після приземлення, а ваш номер лишається для дзвінків. Пакети на одну країну чи на всю Європу є в [Airalo](https://obmen-gagarina.site/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB), [Saily](https://kalmykovgroup.com/go/saily?src=obmen) і [Yesim](https://obmen-gagarina.site/t.php?s=yesim&c=zUjs2mVk&erid=2VtzqvYUdeo). Перед покупкою перевірте, чи підтримує eSIM ваш телефон.
 
 ## 7. Оренда авто
 
-Машину вигідніше бронювати вдома, на стійці в аеропорту без броні ціна майже завжди вища. Ціни великих прокатів порівнюйте на [Economybookings](https://obmen-gagarina.site/t.php?s=economybookings&c=73XZkSEj), [AutoEurope](https://obmen-gagarina.site/t.php?s=autoeurope&c=xafmmmCE&erid=2VtzqvskUKH) і [QEEQ](https://obmen-gagarina.site/t.php?s=qeeq&c=uLxHwRnG&erid=2VtzqvpnVkb).
+Машину вигідніше бронювати вдома, на стійці в аеропорту без броні ціна майже завжди вища. Ціни великих прокатів порівнюйте на [DiscoverCars](https://www.discovercars.com/?a_aid=kalmykovgroup) і [AutoEurope](https://obmen-gagarina.site/t.php?s=autoeurope&c=xafmmmCE&erid=2VtzqvskUKH).
 
-Великі прокати блокують заставу на кредитній картці. Якщо кредитки немає, дивіться місцеві прокати з невеликою заставою на [GetRentacar](https://obmen-gagarina.site/t.php?s=getrentacar&c=oV2RzpxB&erid=2VtzqvirYdD). В умовах перевірте, які права приймають, чи можна виїжджати в інші країни і яка страховка вже входить у ціну. Виїзд прокатного авто в Україну більшість прокатів забороняє.
+Великі прокати блокують заставу на кредитній картці. Якщо кредитки немає, шукайте прокат, який приймає дебетову картку. В умовах перевірте розмір застави, які права приймають, чи можна виїжджати в інші країни і яка страховка вже входить у ціну. Виїзд прокатного авто в Україну більшість прокатів забороняє.
 
 ## 8. Екскурсії та квитки в музеї
 
-На популярні місця в сезон квитки розбирають заздалегідь. Екскурсії з гідом є на [GetYourGuide](https://obmen-gagarina.site/t.php?s=getyourguide&c=phs4u9iX&erid=2VtzqwNw26b), квитки в музеї без черги на [Tiqets](https://obmen-gagarina.site/t.php?s=tiqets&c=a8zFSilw&erid=2VtzqvcvbVq), аудіоекскурсії в телефоні, з якими гуляєте у своєму темпі, на [WeGoTrip](https://obmen-gagarina.site/t.php?s=wegotrip&c=Ntqcvffp&erid=2VtzqvrGV2w).
+На популярні місця в сезон квитки розбирають заздалегідь. Екскурсії з гідом є на [GetYourGuide](https://obmen-gagarina.site/t.php?s=getyourguide&c=phs4u9iX&erid=2VtzqwNw26b), квитки в музеї без черги на [Tiqets](https://obmen-gagarina.site/t.php?s=tiqets&c=a8zFSilw&erid=2VtzqvcvbVq).
 
 ## 9. Валіза і камера схову
 
@@ -68,7 +68,7 @@ date: 2026-12-10
 
 ## 10. Якщо рейс затримали або скасували
 
-За правилами Євросоюзу при затримці рейсу на 3 години і більше чи при скасуванні пасажиру може належати компенсація. Збережіть посадковий талон і чеки за їжу, якщо довелося чекати. Сервіс [Compensair](https://obmen-gagarina.site/t.php?s=compensair&c=iHQIiKbQ&erid=2VtzqvygRSf) перевірить рейс і сам подасть заявку авіакомпанії.
+За правилами Євросоюзу при затримці рейсу на 3 години і більше чи при скасуванні пасажиру може належати компенсація. Збережіть посадковий талон і чеки за їжу, якщо довелося чекати. Заявку подають на сайті авіакомпанії, і це безкоштовно.
 
 ## 11. Страховка і документи на телефоні
 
@@ -133,13 +133,13 @@ date: 2026-12-10
 
 ## 3. Билеты на самолёт
 
-Ближайшие к границе аэропорты это Жешув и Краков, больше всего рейсов из Варшавы, а с юга удобно лететь из Кишинёва. Цены всех авиакомпаний из этих городов видно в календаре на [Aviasales](https://obmen-gagarina.site/t.php?s=aviasales&c=kqcuiFhL&erid=2VtzqvviSsy). Разница между соседними днями на лоукостах бывает в разы, поэтому проверяйте весь месяц.
+Ближайшие к границе аэропорты это Жешув и Краков, больше всего рейсов из Варшавы, а с юга удобно лететь из Кишинёва. Рейсы из этих городов можно сравнить на нашем сайте [Kalmykov Group](https://obmen-gagarina.site/nash.php?k=avia&l=ru), а для проверки гляньте ещё [Trip.com](https://obmen-gagarina.site/t.php?s=trip&c=Ja5tTGGB&erid=2Vtzqwjgr3R). Разница между соседними днями на лоукостах бывает в разы, поэтому проверьте несколько дат.
 
 Перед оплатой проверьте, что входит в билет. На дешёвых тарифах часто можно взять лишь маленькую сумку под сиденье, а за чемодан и выбор места доплата. Онлайн-регистрацию у лоукостов лучше пройти заранее, у некоторых авиакомпаний регистрация в аэропорту платная.
 
 ## 4. Дорога до аэропорта и трансфер
 
-От границы до аэропорта Жешува или Кракова можно доехать поездом, а с чемоданами, детьми или ночью проще заказать трансфер. Водитель встретит с табличкой, цена фиксированная и известна заранее. Трансферы есть на [Kiwitaxi](https://obmen-gagarina.site/t.php?s=kiwitaxi&c=R6gWTNIb&erid=2VtzqvZxcw9), [GetTransfer](https://obmen-gagarina.site/t.php?s=gettransfer&c=e5UqtfDN&erid=2Vtzqvfta4X) и [Welcome Pickups](https://obmen-gagarina.site/t.php?s=_&c=aOxEJWVl&erid=2VtzqvbScDV).
+От границы до аэропорта Жешува или Кракова можно доехать поездом, а с чемоданами, детьми или ночью проще заказать трансфер. Водитель встретит с табличкой, цена фиксированная и известна заранее. Трансферы есть на [Welcome Pickups](https://obmen-gagarina.site/t.php?s=_&c=aOxEJWVl&erid=2VtzqvbScDV).
 
 То же работает и в городе прилёта. Из аэропорта в отель ночью такси с улицы часто дороже трансфера, заказанного дома.
 
@@ -147,23 +147,23 @@ date: 2026-12-10
 
 ## 5. Жильё
 
-Отели и апартаменты с бесплатной отменой удобно искать на [Trip.com](https://obmen-gagarina.site/t.php?s=trip&c=1DeF1SSj&erid=2Vtzqwjgr3R). Один и тот же отель на разных сайтах стоит по-разному, цены нескольких сайтов сразу показывает [Vio.com](https://obmen-gagarina.site/t.php?s=vio&c=Kv0gY6yp&erid=2VtzqwWLxWK).
+Отели и апартаменты с бесплатной отменой удобно искать на нашем сайте [Kalmykov Group](https://obmen-gagarina.site/nash.php?k=hotel&l=ru). Один и тот же отель на разных сайтах стоит по-разному, поэтому для сравнения гляньте цену на [Trip.com](https://obmen-gagarina.site/t.php?s=trip&c=1DeF1SSj&erid=2Vtzqwjgr3R).
 
 Обратите внимание на туристический сбор. Во многих городах Европы его платят отдельно при заселении, наличными или картой, и в цену бронирования он не входит.
 
 ## 6. Интернет без роуминга
 
-Мобильный интернет в роуминге стоит дорого. Лучше заранее купить eSIM с пакетом на неделю или месяц, она включается сразу после приземления, а ваш номер остаётся для звонков. Пакеты на одну страну или на всю Европу есть в [Airalo](https://obmen-gagarina.site/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB), [Yesim](https://obmen-gagarina.site/t.php?s=yesim&c=zUjs2mVk&erid=2VtzqvYUdeo) и [Drimsim](https://obmen-gagarina.site/t.php?s=drimsim&c=cxhMMU1x&erid=2VtzqvhNZLs). Перед покупкой проверьте, поддерживает ли eSIM ваш телефон.
+Мобильный интернет в роуминге стоит дорого. Лучше заранее купить eSIM с пакетом на неделю или месяц, она включается сразу после приземления, а ваш номер остаётся для звонков. Пакеты на одну страну или на всю Европу есть в [Airalo](https://obmen-gagarina.site/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB), [Saily](https://kalmykovgroup.com/go/saily?src=obmen) и [Yesim](https://obmen-gagarina.site/t.php?s=yesim&c=zUjs2mVk&erid=2VtzqvYUdeo). Перед покупкой проверьте, поддерживает ли eSIM ваш телефон.
 
 ## 7. Аренда авто
 
-Машину выгоднее бронировать дома, на стойке в аэропорту без брони цена почти всегда выше. Цены крупных прокатов сравнивайте на [Economybookings](https://obmen-gagarina.site/t.php?s=economybookings&c=73XZkSEj), [AutoEurope](https://obmen-gagarina.site/t.php?s=autoeurope&c=xafmmmCE&erid=2VtzqvskUKH) и [QEEQ](https://obmen-gagarina.site/t.php?s=qeeq&c=uLxHwRnG&erid=2VtzqvpnVkb).
+Машину выгоднее бронировать дома, на стойке в аэропорту без брони цена почти всегда выше. Цены крупных прокатов сравнивайте на [DiscoverCars](https://www.discovercars.com/ru?a_aid=kalmykovgroup) и [AutoEurope](https://obmen-gagarina.site/t.php?s=autoeurope&c=xafmmmCE&erid=2VtzqvskUKH).
 
-Крупные прокаты блокируют залог на кредитной карте. Если кредитки нет, выбирайте местные прокаты с небольшим залогом на [GetRentacar](https://obmen-gagarina.site/t.php?s=getrentacar&c=oV2RzpxB&erid=2VtzqvirYdD). В условиях проверьте, какие права принимают, можно ли выезжать в другие страны и какая страховка уже входит в цену. Выезд прокатного авто в Украину большинство прокатов запрещает.
+Крупные прокаты блокируют залог на кредитной карте. Если кредитки нет, ищите прокат, который принимает дебетовую карту. В условиях проверьте размер залога, какие права принимают, можно ли выезжать в другие страны и какая страховка уже входит в цену. Выезд прокатного авто в Украину большинство прокатов запрещает.
 
 ## 8. Экскурсии и билеты в музеи
 
-На популярные места в сезон билеты разбирают заранее. Экскурсии с гидом есть на [GetYourGuide](https://obmen-gagarina.site/t.php?s=getyourguide&c=phs4u9iX&erid=2VtzqwNw26b), билеты в музеи без очереди на [Tiqets](https://obmen-gagarina.site/t.php?s=tiqets&c=a8zFSilw&erid=2VtzqvcvbVq), аудиоэкскурсии в телефоне, с которыми гуляете в своём темпе, на [WeGoTrip](https://obmen-gagarina.site/t.php?s=wegotrip&c=Ntqcvffp&erid=2VtzqvrGV2w).
+На популярные места в сезон билеты разбирают заранее. Экскурсии с гидом есть на [GetYourGuide](https://obmen-gagarina.site/t.php?s=getyourguide&c=phs4u9iX&erid=2VtzqwNw26b), билеты в музеи без очереди на [Tiqets](https://obmen-gagarina.site/t.php?s=tiqets&c=a8zFSilw&erid=2VtzqvcvbVq).
 
 ## 9. Чемодан и камера хранения
 
@@ -173,7 +173,7 @@ date: 2026-12-10
 
 ## 10. Если рейс задержали или отменили
 
-По правилам Евросоюза при задержке рейса на 3 часа и больше или при отмене пассажиру может полагаться компенсация. Сохраните посадочный талон и чеки за еду, если пришлось ждать. Сервис [Compensair](https://obmen-gagarina.site/t.php?s=compensair&c=iHQIiKbQ&erid=2VtzqvygRSf) проверит рейс и сам подаст заявку авиакомпании.
+По правилам Евросоюза при задержке рейса на 3 часа и больше или при отмене пассажиру может полагаться компенсация. Сохраните посадочный талон и чеки за еду, если пришлось ждать. Заявку подают на сайте авиакомпании, и это бесплатно.
 
 ## 11. Страховка и документы в телефоне
 
