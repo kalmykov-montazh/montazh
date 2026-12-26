@@ -8,7 +8,7 @@ const OG_TEL2 = '+380684580002';
 const OG_NAMES = ['USD' => 'Долар', 'EUR' => 'Євро', 'PLN' => 'Злотий', 'EURUSD' => 'Крос-курс'];
 
 // Кольорова тема: a — смарагд, b — графіт і бурштин, c — бордо. У попередньому перегляді novyi.php?v=a|b|c
-function og_theme() { return defined('OG_THEME') ? OG_THEME : 'b'; }
+function og_theme() { return defined('OG_THEME') ? OG_THEME : 'a'; }
 function og_t($ua, $ru) { return og_ru() ? $ru : $ua; }
 
 function og_ru() { return defined('NEWS_LANG') && NEWS_LANG === 'ru'; }
@@ -82,7 +82,7 @@ function og_board($title = 'Курси валют') { $r = current_rates(); $p =
 <section class="board" id="kurs">
 <div class="bh"><h2><?= $title ?></h2><span class="opt">опт від $500</span><button type="button" class="shr" id="share-btn" aria-label="Поділитися курсом"><?= og_ico('share-2') ?></button></div>
 <p class="upd"><?= og_ico('refresh-cw') ?><span id="last-updated"><?= !empty($r['updated']) ? 'Оновлено: ' . e($r['updated']) : '' ?></span></p>
-<table class="bt"><thead><tr><th>Валюта</th><th>Купівля</th><th>Продаж</th><th class="sk" data-noi18n="1"><?= og_t('За 30 днів', 'За 30 дней') ?></th></tr></thead><tbody>
+<table class="bt"><thead><tr><th>Валюта</th><th>Купівля</th><th>Продаж</th><th class="sk" data-noi18n="1"><?= og_t('Продаж за 30 днів', 'Продажа за 30 дней') ?></th></tr></thead><tbody>
 <?php foreach (OG_NAMES as $k => $nm): ?>
 <tr class="r-<?= strtolower($k) ?>"><th scope="row"><?= og_flag($k) ?><span class="cn"><b><?= $k === 'EURUSD' ? 'EUR/USD' : $k ?></b><small><?= $nm ?></small></span></th>
 <?php foreach (['buy', 'sell'] as $i => $s): $v = $r[$k][$s] ?? null; $pv = $p[$k][$i] ?? null; $d = ($v !== null && $pv !== null) ? round($v - $pv, 3) : 0; ?>

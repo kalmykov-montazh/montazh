@@ -2,7 +2,7 @@
 // Прихований перегляд нового дизайну (noindex): /novyi.php?p=, ?p=ru, ?p=kurs-dolara-kharkiv, ?p=ru/korysne/... Файли new_*.php ще не замінили живі сторінки
 header('X-Robots-Tag: noindex, nofollow');
 $q = trim(preg_replace('/[^a-z0-9\-\/]/', '', (string)($_GET['p'] ?? '')), '/');
-define('OG_THEME', in_array($_GET['v'] ?? '', ['a', 'b', 'c'], true) ? $_GET['v'] : 'b');
+define('OG_THEME', in_array($_GET['v'] ?? '', ['a', 'b', 'c'], true) ? $_GET['v'] : 'a');
 $ru = $q === 'ru' || strpos($q, 'ru/') === 0; if ($ru) $q = trim(substr($q, 2), '/');
 $sl = ''; if (preg_match('#^(korysne|novyny)/([a-z0-9\-]+)$#', $q, $m)) { $_GET['n'] = $m[2]; $q = $m[1]; $sl = '/' . $m[2]; }
 $pg = ['' => 'main', 'kurs-dolara-kharkiv' => 'kurs-dolara-kharkiv', 'kurs-yevro-kharkiv' => 'kurs-yevro-kharkiv', 'kurs-zlotoho-kharkiv' => 'kurs-zlotoho-kharkiv', 'novyny' => 'novyny', 'korysne' => 'korysne', 'poyizdky' => 'poyizdky'];
