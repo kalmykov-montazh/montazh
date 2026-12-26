@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-26T19:52Z",
+ "obnovleno": "2026-12-26T20:12Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 9 свежих",
-  "RTVE: 0 подходящих из 57 свежих",
-  "El País: 1 подходящих из 1 свежих",
-  "El Mundo: 2 подходящих из 3 свежих",
-  "20minutos: 3 подходящих из 13 свежих",
+  "EFE: 2 подходящих из 8 свежих",
+  "RTVE: 0 подходящих из 60 свежих",
+  "El País: 1 подходящих из 2 свежих",
+  "El Mundo: 2 подходящих из 4 свежих",
+  "20minutos: 3 подходящих из 14 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -36,6 +36,33 @@
      "zagolovok": "Vivienda, salarios, cesta de la compra, electricidad... Qué sube y qué baja en 2027",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/vivienda-salarios-alimentos-electricidad-gas-que-sube-que-baja-2027_7077937_0.html",
      "vremya": "2026-12-26T19:32Z"
+    }
+   ]
+  },
+  {
+   "tema": "Netanyahu arenga a sus seguidores contra el «Gobierno del engaño» de Eisenkot - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-26T18:33Z",
+   "poslednee": "2026-12-26T20:03Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WUjZqcmw1SnlfR2FSdkNnUEtSZjA4ckszMlVuTGpUUzRZMFNxTHliWXVjQ1htdmdFWktnNVFIM2F6XzNaOWJKSjRVaTB1SVppVjY1MU4yU0hrYk9Ba2tHamJMbXc3aF9Kd3lZT015d1ltSVlsTVE?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT0hZdG1qTFJ5R2dOLUNLYlZudnpiZGJlaGx1bTVlak95Z0NuNk5ST0djdDJVeExPbEo0ajA3cnpfMTdGVkpjbXdVWHNpT1JwSlZQcDhlZlhnSWpPdzNfRHRfXzVvT21mNV9TeTQ4eDlMYVhLSWZlRURCck9EYU5GbmlOeXhvNXlBQkZ2RkpVR2JtcnJPMHB0MQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Eisenkot alerta de que las \"mentiras\" sobre su Gobierno se traducen en planes de asesinato - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WUjZqcmw1SnlfR2FSdkNnUEtSZjA4ckszMlVuTGpUUzRZMFNxTHliWXVjQ1htdmdFWktnNVFIM2F6XzNaOWJKSjRVaTB1SVppVjY1MU4yU0hrYk9Ba2tHamJMbXc3aF9Kd3lZT015d1ltSVlsTVE?oc=5",
+     "vremya": "2026-12-26T18:33Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Netanyahu arenga a sus seguidores contra el «Gobierno del engaño» de Eisenkot - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT0hZdG1qTFJ5R2dOLUNLYlZudnpiZGJlaGx1bTVlak95Z0NuNk5ST0djdDJVeExPbEo0ajA3cnpfMTdGVkpjbXdVWHNpT1JwSlZQcDhlZlhnSWpPdzNfRHRfXzVvT21mNV9TeTQ4eDlMYVhLSWZlRURCck9EYU5GbmlOeXhvNXlBQkZ2RkpVR2JtcnJPMHB0MQ?oc=5",
+     "vremya": "2026-12-26T20:03Z"
     }
    ]
   },
@@ -76,26 +103,6 @@
      "zagolovok": "Comprobar Bonoloto: resultados de hoy, sábado 26 de diciembre de 2026",
      "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-sabado-26-diciembre-2026_7077960_0.html",
      "vremya": "2026-12-26T19:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Eisenkot alerta de que las \"mentiras\" sobre su Gobierno se traducen en planes de asesinato - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-26T18:33Z",
-   "poslednee": "2026-12-26T18:33Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WUjZqcmw1SnlfR2FSdkNnUEtSZjA4ckszMlVuTGpUUzRZMFNxTHliWXVjQ1htdmdFWktnNVFIM2F6XzNaOWJKSjRVaTB1SVppVjY1MU4yU0hrYk9Ba2tHamJMbXc3aF9Kd3lZT015d1ltSVlsTVE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Eisenkot alerta de que las \"mentiras\" sobre su Gobierno se traducen en planes de asesinato - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WUjZqcmw1SnlfR2FSdkNnUEtSZjA4ckszMlVuTGpUUzRZMFNxTHliWXVjQ1htdmdFWktnNVFIM2F6XzNaOWJKSjRVaTB1SVppVjY1MU4yU0hrYk9Ba2tHamJMbXc3aF9Kd3lZT015d1ltSVlsTVE?oc=5",
-     "vremya": "2026-12-26T18:33Z"
     }
    ]
   },
