@@ -34,8 +34,8 @@
 2026-12-13 | https://kalmykovgroup.com/polezno/ua/nie-i-tie-v-chem-raznitsa-i-kak-prodlit | 17.12
 2026-12-13 | https://kalmykovgroup.com/en/guides/nie-vs-tie-spain-difference-renew-tie-card | 19.12 уже в индексе
 2026-12-13 | https://kalmykovgroup.com/es/guias/nie-y-tie-diferencia-renovar-tarjeta | 19.12 уже в индексе
-2026-12-18 | https://kalmykovgroup.com/shkoly/euroace/ | 
-2026-12-18 | https://kalmykovgroup.com/kalkulyator/svet/ua | 
+2026-12-18 | https://kalmykovgroup.com/shkoly/euroace/ | 26.12 запрошено
+2026-12-18 | https://kalmykovgroup.com/kalkulyator/svet/ua | 26.12 запрошено
 2026-12-14 | https://kalmykovgroup.com/en/guides/temporary-protection-spain-ukrainians-where-to-apply | 19.12 уже в индексе
 2026-12-14 | https://kalmykovgroup.com/es/guias/proteccion-temporal-ucranianos-espana-donde-solicitar | 16.12 уже в индексе
 2026-12-15 | https://kalmykovgroup.com/polezno/kak-iskat-kvartiru-v-arendu-v-ispanii | 16.12
@@ -45,7 +45,7 @@
 2026-12-15 | https://kalmykovgroup.com/polezno/ua/arenda-avto-v-aeroportu-valensii | 17.12 уже в индексе
 2026-12-15 | https://kalmykovgroup.com/en/guides/car-rental-valencia-airport | 16.12 уже в индексе
 2026-12-15 | https://kalmykovgroup.com/es/guias/alquiler-coche-aeropuerto-valencia | 19.12 уже в индексе
-2026-12-18 | https://kalmykovgroup.com/kondicionery/ua | 
+2026-12-18 | https://kalmykovgroup.com/kondicionery/ua | 26.12 запрошено
 2026-12-18 | https://kalmykovgroup.com/mebel/ua | 25.12 уже в индексе
 2026-12-16 | https://kalmykovgroup.com/polezno/ua/strahovka-pri-arende-avto-v-ispanii | 17.12
 2026-12-16 | https://kalmykovgroup.com/en/guides/car-rental-insurance-spain-excess-deposit-full-coverage | 16.12 уже в индексе
@@ -59,8 +59,8 @@
 2026-12-17 | https://kalmykovgroup.com/es/guias/fallas-valencia-transporte-seguridad-consejos | 19.12 уже в индексе
 2026-12-17 | https://kalmykovgroup.com/polezno/vremennaya-zashchita-v-ispanii-chto-dalshe-varianty-vnzh | 18.12 уже в индексе
 2026-12-17 | https://kalmykovgroup.com/polezno/ua/vremennaya-zashchita-v-ispanii-chto-dalshe-varianty-vnzh | 18.12
-2026-12-18 | https://kalmykovgroup.com/oae/ua | 
-2026-12-18 | https://kalmykovgroup.com/perevod-deneg/ua | 
+2026-12-18 | https://kalmykovgroup.com/oae/ua | 26.12 запрошено
+2026-12-18 | https://kalmykovgroup.com/perevod-deneg/ua | 26.12 запрошено
 2026-12-18 | https://kalmykovgroup.com/polezno/skolko-stoit-uchitsya-9-mesyatsev-v-valensii | 18.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/skolko-stoit-uchitsya-9-mesyatsev-v-valensii | 18.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/en/guides/cost-of-studying-spanish-in-valencia-9-months | 19.12 уже в индексе
@@ -78,7 +78,7 @@
 2026-12-18 | https://kalmykovgroup.com/polezno/vremennaya-zashchita-v-ispanii-gde-podat-2026 | 18.12
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/vremennaya-zashchita-v-ispanii-gde-podat-2026 | 19.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/polezno/kak-vykladyvat-roliki-vo-vse-sotsseti-blotato | 21.12 уже в индексе
-2026-12-18 | https://kalmykovgroup.com/pokupki/ua | 
+2026-12-18 | https://kalmykovgroup.com/pokupki/ua | 26.12 запрошено
 2026-12-18 | https://kalmykovgroup.com/polezno/bazovyy-schet-v-banke-ispanii-3-evro | 18.12
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/bazovyy-schet-v-banke-ispanii-3-evro | 18.12
 2026-12-18 | https://kalmykovgroup.com/polezno/studencheskaya-viza-v-ispaniyu-cherez-kursy-ispanskogo | 18.12
@@ -217,7 +217,7 @@
 2026-12-25 | https://obmen-gagarina.site/ru/korysne/yak-pereviryty-dolar-na-spravzhnist | 
 2026-12-25 | https://obmen-gagarina.site/korysne/znosheni-kupiury-chy-prymut | 
 2026-12-25 | https://obmen-gagarina.site/ru/korysne/znosheni-kupiury-chy-prymut | 
-2026-12-26 | https://kalmykovgroup.com/polezno/maskleta-na-falyas-v-valensii-gde-vstat | 
-2026-12-26 | https://kalmykovgroup.com/polezno/ua/maskleta-na-falyas-v-valensii-gde-vstat | 
-2026-12-26 | https://kalmykovgroup.com/polezno/tseny-v-valensii | 
-2026-12-26 | https://kalmykovgroup.com/polezno/ua/tseny-v-valensii | 
+2026-12-26 | https://kalmykovgroup.com/polezno/maskleta-na-falyas-v-valensii-gde-vstat | 26.12 запрошено
+2026-12-26 | https://kalmykovgroup.com/polezno/ua/maskleta-na-falyas-v-valensii-gde-vstat | 26.12 запрошено
+2026-12-26 | https://kalmykovgroup.com/polezno/tseny-v-valensii | 26.12 запрошено
+2026-12-26 | https://kalmykovgroup.com/polezno/ua/tseny-v-valensii | 26.12 запрошено
