@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-26T20:32Z",
+ "obnovleno": "2026-12-26T20:53Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 8 свежих",
-  "RTVE: 0 подходящих из 61 свежих",
-  "El País: 1 подходящих из 2 свежих",
-  "El Mundo: 1 подходящих из 3 свежих",
-  "20minutos: 3 подходящих из 14 свежих",
+  "EFE: 1 подходящих из 9 свежих",
+  "RTVE: 0 подходящих из 69 свежих",
+  "El País: 2 подходящих из 3 свежих",
+  "El Mundo: 0 подходящих из 3 свежих",
+  "20minutos: 3 подходящих из 13 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -36,6 +36,26 @@
      "zagolovok": "Vivienda, salarios, cesta de la compra, electricidad... Qué sube y qué baja en 2027",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/vivienda-salarios-alimentos-electricidad-gas-que-sube-que-baja-2027_7077937_0.html",
      "vremya": "2026-12-26T19:32Z"
+    }
+   ]
+  },
+  {
+   "tema": "Netanyahu llama a luchar “hasta que caiga el Gobierno” en una protesta que acaba con disturbios y una autopista cortada en Tel Aviv",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-26T20:44Z",
+   "poslednee": "2026-12-26T20:44Z",
+   "ssylki": [
+    "https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Netanyahu llama a luchar “hasta que caiga el Gobierno” en una protesta que acaba con disturbios y una autopista cortada en Tel Aviv",
+     "ssylka": "https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html",
+     "vremya": "2026-12-26T20:44Z"
     }
    ]
   },
@@ -223,26 +243,6 @@
      "zagolovok": "Tomar helado después de una operación no acelera la recuperación, pero podría ayudar contra las náuseas",
      "ssylka": "https://www.20minutos.es/salud/tomar-helado-despues-una-operacion-no-acelera-recuperacion-pero-podria-ayudar-contra-las-nauseas_7077921_0.html",
      "vremya": "2026-12-26T15:20Z"
-    }
-   ]
-  },
-  {
-   "tema": "🔸Estados Unidos mantiene su política de máxima presión sobre Cuba, donde la escasez de combustible, los apagones y la inflación agravan una crisis económica que golpea especialmente a la población. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-26T14:40Z",
-   "poslednee": "2026-12-26T14:40Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNaDZEdU1jajVYbkJOdEx3dlNFbzFFQ2YwNUY4TTItd0V1UTVqRE5aWVdfV2dKenhsVEdGSUptclNoNVV6c1AwcDdXdzRqQWtXMWdCMGRaOGRjd1VsaHdwQS04Y0xSNDA0dlllNUFrQTVILWlWMVh2b3JUVXM4U0FuNGpkUHNiNmJHZnd0cnFhb0tOUzBqWjRzSmRqbGdxeXdwM2ZDZzIwd1hSd0dZWVZtY2lfdThla0RwVTZmTnZsMXJiS1RMQ3NucUM1QnJJeWt5blFSamt1VTFLZWk1STJjM0J3cklVSW4xUFB5SThMd1BQNmVvT3cxdlVfQkdkcGVxNG81Q3RrQzlFTjJBVHdYeEhHOWJjOHRJZE5kZGctbFJrWmI0NDl1WEdvZDhSN290Rk5jcVBYYmVSSWg3LVBuZFJPMnhMTmNEN3U4Y2Flby1LbS1qcFdXWg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔸Estados Unidos mantiene su política de máxima presión sobre Cuba, donde la escasez de combustible, los apagones y la inflación agravan una crisis económica que golpea especialmente a la población. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNaDZEdU1jajVYbkJOdEx3dlNFbzFFQ2YwNUY4TTItd0V1UTVqRE5aWVdfV2dKenhsVEdGSUptclNoNVV6c1AwcDdXdzRqQWtXMWdCMGRaOGRjd1VsaHdwQS04Y0xSNDA0dlllNUFrQTVILWlWMVh2b3JUVXM4U0FuNGpkUHNiNmJHZnd0cnFhb0tOUzBqWjRzSmRqbGdxeXdwM2ZDZzIwd1hSd0dZWVZtY2lfdThla0RwVTZmTnZsMXJiS1RMQ3NucUM1QnJJeWt5blFSamt1VTFLZWk1STJjM0J3cklVSW4xUFB5SThMd1BQNmVvT3cxdlVfQkdkcGVxNG81Q3RrQzlFTjJBVHdYeEhHOWJjOHRJZE5kZGctbFJrWmI0NDl1WEdvZDhSN290Rk5jcVBYYmVSSWg3LVBuZFJPMnhMTmNEN3U4Y2Flby1LbS1qcFdXWg?oc=5",
-     "vremya": "2026-12-26T14:40Z"
     }
    ]
   }
