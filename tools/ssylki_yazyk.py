@@ -13,6 +13,7 @@ run()   — правит готовые страницы sait/**/*.html, пов�
 import re, sys
 from pathlib import Path
 from functools import lru_cache
+from urllib.parse import parse_qs, urlparse
 SITE = Path(__file__).resolve().parent.parent / 'sait'
 SW = re.compile(r'\blang="|hreflang=')
 RU_TXT = re.compile(r'^\s*(RU|Російською|По-русски|Русский)\s*$', re.I)
@@ -165,6 +166,16 @@ def check():
             t2 = ' '.join(re.findall(r'<title>(.*?)</title>', s)) + ' ' + ' '.join(re.findall(r'<meta (?:name|property)="(?:description|og:title|og:description)" content="([^"]*)"', s)) + ' ' + txt
             w = sorted(set(x.lower() for x in RU_SLOVA.findall(t2)))
             if w: bad.append((rel, 'русские слова: ' + ', '.join(w[:8])))
+        # 26.12.2026 (Евгений: «на тот ли язык, на ту ли экскурсию»): полные ссылки Travelpayouts — проект, язык и город совпадают со страницей
+        if L in ('en', 'es', 'ru', 'uk'):
+            for q in set(re.findall(r'href="https://tp\.media/r\?([^"]*)"', chist)):
+                q = parse_qs(q.replace('&amp;', '&')); trs, u = q.get('trs', [''])[0], q.get('u', [''])[0]
+                if trs != {'en': '605856', 'es': '605857'}.get(L, '604874'): bad.append((rel, f'чужой проект Travelpayouts trs={trs}: {u[:90]}'))
+                if q.get('marker') != ['809770']: bad.append((rel, 'ссылка партнёра без нашей метки: ' + u[:90]))
+                ispan = bool(re.search(r'\.es/|/es-ES/|/es-es/|/es/', u))
+                if re.search(r'viator|getyourguide', u) and ispan != (L == 'es'): bad.append((rel, 'экскурсия на другом языке: ' + u[:90]))
+                if re.search(r'viator|getyourguide', u) and not urlparse(u).path.strip('/').replace('es-ES', ''): bad.append((rel, 'экскурсия ведёт на общую главную партнёра: ' + u[:90]))
+        if re.search(r'valens|valenc|falyas|fallas', rel) and re.search(r'href="(https://kalmykovgroup\.com)?/go/ekskursii', chist): bad.append((rel, 'в статье о Валенсии /go/ekskursii (Tripster) открывает всю Испанию, нужно /go/muzei'))
         # 24.12.2026: «Facebook» внизу EN/ES вёл на нашу же главную, YouTube — на несуществующий канал, снятый партнёр оставался в статьях
         for h, t in re.findall(r'<a\b[^>]*href="([^"]*)"[^>]*>\s*(?:<[^>]*>\s*)*(Facebook|Instagram|TikTok|YouTube)\b', chist):
             if re.match(r'(https://kalmykovgroup\.com)?/(fb|ig|tt|yt)$', h): bad.append((rel, f'«{t}» ведёт на нашу главную: {h}'))

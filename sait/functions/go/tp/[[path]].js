@@ -1,3 +1,4 @@
+import { gorod } from '../../../_kg/goroda.js'; // 26.12.2026: город и язык статьи
 import { bezKlika, zapomnit } from '../../../_kg/tp-limit.js'; // 24.12.2026: роботы и проверки не создают клики в Travelpayouts
 // /go/tp/<поддомен>/<код>?erid=… — партнёрские ссылки Travelpayouts без домена tpk.ro (10.12.2026).
 // Зачем: антивирус Avast (и AVG) внёс короткий домен Travelpayouts *.tpk.ro в чёрный список — у посетителей
@@ -13,7 +14,8 @@ export async function onRequestGet({ params, request }) {
   const short = `https://${sub === '_' ? '' : sub + '.'}tpk.ro/${code}` + (/^[A-Za-z0-9]{4,30}$/.test(erid) ? `?erid=${erid}` : '');
   const link = sub + '/' + code; // без erid: иначе робот обойдёт предел, меняя его в адресе
   const rt = sub === 'aviasales' ? new URL(request.url).searchParams.get('r') || '' : '';
-  const kuda = l => go(espanol(strana(flight(l, rt)), code, request.headers.get('Referer')));
+  const ref = request.headers.get('Referer');
+  const kuda = l => go(espanol(gorod(strana(flight(l, rt)), ref), code, ref));
   const gotov = await bezKlika(request, link);
   if (gotov) return kuda(gotov);
   let loc = '', url = short;
@@ -58,17 +60,17 @@ export function strana(loc) {
 
 // 24.12.2026: короткие ссылки испанских страниц открывали английский сайт, хотя у партнёра есть испанский. Меняем только путь, метки не трогаем
 // 24.12.2026 вечер: laKWgO1o (Yesim −20%, испанские страницы) тоже на испанский; общие ссылки RU/UA — по странице, с которой пришли: Yesim /ru/ или /uk/, Kiwitaxi украинский /ua (русский у него на другом домене, kiwitaxi.ru, не трогаем)
-const ES = { '4SiOYekY': ['kiwitaxi.com', '/es'], yAGmI4AL: ['yesim.app', '/es/'], laKWgO1o: ['yesim.tech', '/es/'] };
+const ES = { '4SiOYekY': ['kiwitaxi.com', '/es'], yAGmI4AL: ['yesim.app', '/es/'], laKWgO1o: ['yesim.tech', '/es/'], GqE9VXhx: ['booking.com', '/dealspage.es.html', '/dealspage.en-gb.html'] };
 const RUUA = { PINKVK34: ['yesim.app', { ru: '/ru/', uk: '/uk/' }], MxN3zjHJ: ['kiwitaxi.com', { uk: '/ua' }] };
 export const uaStranica = ref => { try { const u = new URL(ref || ''); return /(^|\.)kalmykovgroup\.(com|pages\.dev)$/.test(u.hostname) && /(^|\/)ua(\/|\.html|$)|-ua(\.html)?$/.test(u.pathname); } catch (e) { return false; } };
 export function espanol(loc, code, ref = '') {
   const r = RUUA[code], p = r && r[1][uaStranica(ref) ? 'uk' : 'ru'], para = ES[code] || (p && [r[0], p]);
   if (!para) return loc;
   try {
-    const [host, path] = para, nash = h => h.replace(/^www\./, '') === host;
+    const [host, path, bylo = '/'] = para, nash = h => h.replace(/^www\./, '') === host;
     const u = new URL(loc), direct = nash(u.hostname);
     const t = direct ? u : new URL(u.searchParams.get('u') || 'x:');
-    if (!nash(t.hostname) || t.pathname !== '/') return loc;
+    if (!nash(t.hostname) || t.pathname !== bylo) return loc;
     t.pathname = path;
     if (!direct) u.searchParams.set('u', t.toString());
     return u.toString();

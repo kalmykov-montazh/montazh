@@ -100,6 +100,23 @@ for (const key of keys) { const e = { BOT_KV: kv({}) }; const x = await GO.onReq
   ok(espanol('https://kiwitaxi.com/?tpo=1', '4SiOYekY') === 'https://kiwitaxi.com/es?tpo=1', 'Kiwitaxi ES не на испанском'); ok(espanol('https://x.sjv.io/c?u=https%3A%2F%2Fyesim.app%2F', 'yAGmI4AL').includes('yesim.app%2Fes%2F'), 'Yesim ES не на испанском'); ok(espanol('https://kiwitaxi.com/?tpo=1', 'MxN3zjHJ') === 'https://kiwitaxi.com/?tpo=1', 'чужой язык изменился');
   const ua = 'https://kalmykovgroup.com/ua', y = 'https://x.sjv.io/c?u=https%3A%2F%2Fyesim.app%2F';
   ok(espanol('https://yesim.tech/?pid=1', 'laKWgO1o') === 'https://yesim.tech/es/?pid=1', 'Yesim −20% ES не на испанском'); ok(espanol(y, 'PINKVK34').includes('yesim.app%2Fru%2F'), 'Yesim RU не на русском'); ok(espanol(y, 'PINKVK34', ua).includes('yesim.app%2Fuk%2F'), 'Yesim UA не на украинском'); ok(espanol('https://kiwitaxi.com/?tpo=1', 'MxN3zjHJ', ua) === 'https://kiwitaxi.com/ua?tpo=1', 'Kiwitaxi UA не на украинском'); }
+// 26.12.2026: общая ссылка партнёра открывает город и язык статьи, метки на месте
+{ const { gorod } = await import(D + '/_kg/goroda.js'); const { espanol } = await import(D + '/functions/go/tp/[[path]].js');
+  const K = 'https://kalmykovgroup.com';
+  for (const [loc, ref, zhdu] of [
+    ['https://radicalstorage.com/?track_id=1-809770', '/en/guides/luggage-storage-valencia', 'https://radicalstorage.com/luggage-storage/valencia?track_id=1-809770'],
+    ['https://radicalstorage.com/es?track_id=1', '/es/guias/aeropuerto-de-barcelona-al-centro', 'https://radicalstorage.com/es/consigna-equipaje/barcelona?track_id=1'],
+    ['https://radicalstorage.com/?track_id=1', '/polezno/ua/kamery-hraneniya-v-valensii', 'https://radicalstorage.com/ru/kamery-hranenija/valensiya?track_id=1'],
+    ['https://kiwitaxi.com/?tpo=1', '/en/guides/alicante-airport-to-benidorm', 'https://kiwitaxi.com/en/spain/alicante?tpo=1'],
+    ['https://kiwitaxi.com/?tpo=1', '/polezno/kak-dobratsya-iz-aeroporta-valensii-v-tsentr', 'https://kiwitaxi.com/?tpo=1'],
+    ['https://www.getyourguide.com/?partner_id=1', '/polezno/maskleta-na-falyas-v-valensii-gde-vstat', 'https://www.getyourguide.com/ru-ru/valencia-l49/?partner_id=1'],
+    ['https://www.getyourguide.es/?partner_id=1', '/es/guias/aeropuerto-de-barcelona-al-centro', 'https://www.getyourguide.es/barcelona-l45/?partner_id=1'],
+    ['https://www.awin1.com/cread.php?a=1&ued=https%3A%2F%2Fwww.viator.com%2Fes-ES%2F', '/es/guias/espana-en-10-dias-ruta-en-tren', 'https://www.awin1.com/cread.php?a=1&ued=https%3A%2F%2Fwww.viator.com%2Fes-ES%2FSpain%2Fd67-ttd'],
+    ['https://tp.media/r?marker=809770&u=https%3A%2F%2Fwww.airalo.com%2F', '/en/guides/luggage-storage-valencia', 'https://tp.media/r?marker=809770&u=https%3A%2F%2Fwww.airalo.com%2F'],
+    ['https://www.getyourguide.com/valencia-l49/-t965730/', '/en/guides/madrid', 'https://www.getyourguide.com/valencia-l49/-t965730/'],
+    ['https://radicalstorage.com/?track_id=1', '', 'https://radicalstorage.com/?track_id=1'],
+  ]) { const x = gorod(loc, ref && K + ref); ok(x === zhdu, 'город партнёра: ' + ref + ' → ' + x + ', ждали ' + zhdu); }
+  ok(espanol('https://www.booking.com/dealspage.en-gb.html?a=1', 'GqE9VXhx') === 'https://www.booking.com/dealspage.es.html?a=1', 'Booking на испанских страницах открывается по-английски'); }
 // 24.12.2026: Yesim обещали «код покажется после перехода» и срок до 28.02, на сайте партнёра этого нет. Код пишем сами
 for (const f of fs.readdirSync(S, { recursive: true })) if (/\.html$/.test(String(f)) && /code is shown after you click|código aparece al hacer clic/.test(fs.readFileSync(path.join(S, String(f)), 'utf8'))) bad.push('Yesim: код по ссылке не показывается, писать YESIMX: ' + f);
 for (const f of fs.readdirSync(S, { recursive: true })) if (/\.(html|json)$/.test(String(f)) && fs.statSync(path.join(S, String(f))).isFile() && fs.readFileSync(path.join(S, String(f)), 'utf8').includes('kiwitaxi/BZ25O3ly')) bad.push('ссылка остаётся на tpk.ro (Avast): ' + f);
