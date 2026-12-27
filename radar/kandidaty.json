@@ -1,9 +1,10 @@
 {
- "obnovleno": "2026-12-27T09:16Z",
+ "obnovleno": "2026-12-27T09:21Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 5 свежих",
-  "RTVE: 2 подходящих из 78 свежих",
+  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "EFE: 0 подходящих из 0 свежих",
+  "RTVE: 3 подходящих из 61 свежих",
   "El País: 0 подходящих из 1 свежих",
   "El Mundo: 0 подходящих из 2 свежих",
   "20minutos: 2 подходящих из 15 свежих",
@@ -11,6 +12,33 @@
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "La Lista de Estudiantes busca consagrar el cambio político en Serbia en las elecciones presidenciales - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-27T08:00Z",
+   "poslednee": "2026-12-27T09:02Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbU1meGNVOFBIemVlb0tIVDJfd2EyajloQ1JhWlZFSHg5OVVWNmJOUG5LMmZvWWRUMzdpWDRZVzQwS3A5dXI0elI4Z3RhOTNvY0dJVnJfeW1RS0ZPTTF0U2pPdFJoclF2WVE?oc=5",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOWlSZXA2dGFWd3JsMFBGRjBxNy05VXFaNTF1N3NzekRUS1gyWHBIX1owUGF3TTY1RWZQNVpSUTdxVkpjd1JYOEszQk9tWkpyNXZ4T29halg1ZENHeTVjVC05ZG1jVzNOMmV6T19maFlCQVUtZVhqYmtINmZKbFNmeE1BQmo2S3NvYk03ZlpYX3FUUWF4TDRQOU5NZlpJLUluVlhaNG1BczJnQlRNZEZ6Y2JRdVdkaTVlZ213cUsxUHpWaF85SU9WaGUxRk9Ia25E?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Elecciones presidenciales - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbU1meGNVOFBIemVlb0tIVDJfd2EyajloQ1JhWlZFSHg5OVVWNmJOUG5LMmZvWWRUMzdpWDRZVzQwS3A5dXI0elI4Z3RhOTNvY0dJVnJfeW1RS0ZPTTF0U2pPdFJoclF2WVE?oc=5",
+     "vremya": "2026-12-27T08:00Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "La Lista de Estudiantes busca consagrar el cambio político en Serbia en las elecciones presidenciales - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOWlSZXA2dGFWd3JsMFBGRjBxNy05VXFaNTF1N3NzekRUS1gyWHBIX1owUGF3TTY1RWZQNVpSUTdxVkpjd1JYOEszQk9tWkpyNXZ4T29halg1ZENHeTVjVC05ZG1jVzNOMmV6T19maFlCQVUtZVhqYmtINmZKbFNmeE1BQmo2S3NvYk03ZlpYX3FUUWF4TDRQOU5NZlpJLUluVlhaNG1BczJnQlRNZEZ6Y2JRdVdkaTVlZ213cUsxUHpWaF85SU9WaGUxRk9Ia25E?oc=5",
+     "vremya": "2026-12-27T09:02Z"
+    }
+   ]
+  },
   {
    "tema": "Tiene el ok de la DGT y es un patinete eléctrico sorprendentemente barato: apenas cuesta 219 euros",
    "izdaniy": 1,
@@ -75,26 +103,6 @@
      "zagolovok": "Raquel Martí (UNRWA) sobre Gaza: \"Eisenkot sigue sin dejar entrar ayuda humanitaria\" - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQ2ZlNW53NnFNVFdUeUpvV01wX3p5dFdpOUp0bXRGODV6TW9xcmtWOGd6T0Z1T1ZsSVZGWjNvN2ZRRXpGMGh3TkdEcWVnUUwtT0o0c0xVZklqaWFNRUREWHU3cU01NnlIWTZUSVM1RG5HcDdUNmlaRWs0ZHBWb1ZSekV5UHNtOUtsLU1iREJJWFdrc2ljbTVkQmFHaTBqemJUWUJSbGhFUE15aFdBV3g4dDhQTlFrTlNlamF4bm5na2pGWUdDUEVXS3hUX2lxY3ozRC1La3h1eVVONUp6?oc=5",
      "vremya": "2026-12-27T08:43Z"
-    }
-   ]
-  },
-  {
-   "tema": "Elecciones presidenciales - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-27T08:00Z",
-   "poslednee": "2026-12-27T08:00Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbU1meGNVOFBIemVlb0tIVDJfd2EyajloQ1JhWlZFSHg5OVVWNmJOUG5LMmZvWWRUMzdpWDRZVzQwS3A5dXI0elI4Z3RhOTNvY0dJVnJfeW1RS0ZPTTF0U2pPdFJoclF2WVE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Elecciones presidenciales - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbU1meGNVOFBIemVlb0tIVDJfd2EyajloQ1JhWlZFSHg5OVVWNmJOUG5LMmZvWWRUMzdpWDRZVzQwS3A5dXI0elI4Z3RhOTNvY0dJVnJfeW1RS0ZPTTF0U2pPdFJoclF2WVE?oc=5",
-     "vremya": "2026-12-27T08:00Z"
     }
    ]
   },
