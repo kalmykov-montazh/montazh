@@ -25,7 +25,7 @@ else:
     for (t0,f,ss,z0,z1),nx in zip(PL,PL[1:]):
         n=round(nx[0]*30)-round(t0*30); p=chitat(f'k/{f}.mp4',ss,vf=''); last=None
         for q in range(n):
-            g=kadr(p); last=g if g is not None else last; z=z0+(z1-z0)*q/n; cx,cy=(W*.62,H*.42) if z0>1.3 else (W/2,H*.5)
+            g=kadr(p); last=g if g is not None else last; z=z0+(z1-z0)*q/n; cx,cy=(W*.97,H*.62) if z0>1.3 else (W/2,H*.5)
             o.stdin.write(cv2.warpAffine(last,np.float32([[z,0,cx*(1-z)],[0,z,cy*(1-z)]]),(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE).tobytes()); i+=1
         p.kill()
     o.stdin.close(); o.wait(); print('evak',i)
