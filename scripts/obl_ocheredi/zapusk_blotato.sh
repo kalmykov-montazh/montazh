@@ -1,1 +1,2 @@
-cd /home/claude/montazh; gh api -X POST repos/kalmykov-montazh/montazh/actions/workflows/blotato-api.yml/dispatches -f ref=main -f "inputs[code]=$(base64 -w0 $1)"; sleep 8; r=$(gh run list -w blotato-api.yml -L 1 --json databaseId -q '.[0].databaseId'); gh run watch $r --interval 5 >/dev/null 2>&1; j=$(gh api repos/kalmykov-montazh/montazh/actions/runs/$r/jobs -q '.jobs[0].id'); gh api repos/kalmykov-montazh/montazh/check-runs/$j/annotations -q '.[]|select(.title|tostring|test("вывод"))|.message'
+# zapusk_blotato.sh файл.py — запрос в Blotato через робота; свой запуск ищется по метке, чужие не мешают (27.12.2026)
+W=blotato-api.yml exec bash /home/claude/montazh/scripts/obl_ocheredi/zapusk_ves.sh "$1"

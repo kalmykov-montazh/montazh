@@ -13,4 +13,4 @@ s=s.replace('spisok.tsv; wait','spisok.tsv; wait $(jobs -p)')
 s=s.replace('while IFS=','exec > >(tee zg.log) 2>&1\nwhile IFS=',1)+'\nsleep 2; echo "::notice::$(grep -E "ГОТОВО|НЕ |НЕТ|БРАК" zg.log | cut -c1-120 | tr \'\\n\' \';\')"\n'
 open('/tmp/zam_g.sh','w').write('cd $GITHUB_WORKSPACE\n'+s)
 P
-cd /home/claude/montazh; gh api -X POST repos/kalmykov-montazh/montazh/actions/workflows/ves-bash.yml/dispatches -f ref=main -f "inputs[code]=$(base64 -w0 /tmp/zam_g.sh)" -f "inputs[key]=x"; sleep 8; r=$(gh run list -w ves-bash.yml -L 1 --json databaseId -q ".[0].databaseId"); echo $r >> /tmp/zg_runs; gh run watch $r --interval 10 >/dev/null 2>&1; j=$(gh api repos/kalmykov-montazh/montazh/actions/runs/$r/jobs -q '.jobs[0].id'); gh api repos/kalmykov-montazh/montazh/check-runs/$j/annotations -q '.[].message' | grep -v Node | tr ';' '\n'
+bash /home/claude/montazh/scripts/obl_ocheredi/zapusk_ves.sh /tmp/zam_g.sh
