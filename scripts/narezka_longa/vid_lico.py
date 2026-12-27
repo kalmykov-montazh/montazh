@@ -36,6 +36,9 @@ def main(N,P,TB,TT):
         h_=int(1600*1010/1080); E_=Image.new('RGBA',(W,H),(0,0,0,0)); m_=Image.new('L',(2020,h_*2),0); ImageDraw.Draw(m_).rounded_rectangle((0,0,2019,h_*2-1),104,fill=255); E_.paste(b_.resize((1010,h_),Image.LANCZOS),(35,110),m_.resize((1010,h_),Image.LANCZOS)); blit(EB,rgba(E_),0,0); print('концовка: крупная плашка',EK); print('концовка плашка',EK)
     else: print('концовка: лицо и плашка',ep[-1][1]); print('концовка плашка',ep[-1][1])
     tt=min(T(C['title_end']),EV[0][0]-.3)
+    if C.get('okno'):   # ЛИЦО В РАМКЕ: плашки ВСТЫК от первой до последней секунды, пустого места над рамкой нет (Евгений 27.12.2026 01:42)
+        tt=EV[0][0]; EV=[(e[0],EV[i+1][0] if i+1<len(EV) else TB+.3,*e[2:]) for i,e in enumerate(EV)]; dl=max([tt]+[e[1]-e[0] for e in EV]); print('плашки встык:',len(EV),'самая долгая %.1f с'%dl)
+        if dl>5.5: print('ВНИМАНИЕ: плашка висит дольше 5,5 с, добавить ещё одну по смыслу')
     SH=cv2.cvtColor(np.array(shadowed(Image.new('RGBA',(PW,PH),(0,0,0,255)),44,190)),cv2.COLOR_RGBA2BGRA)
     def plashka(im,x,y,al,fr,dx=0,sc=1.):   # im BGRA
         h,w=im.shape[:2]; m=cv2.copyMakeBorder(im[:,:,3],50,50,50,50,cv2.BORDER_CONSTANT); s=cv2.GaussianBlur(m,(0,0),18)
@@ -69,16 +72,21 @@ def main(N,P,TB,TT):
         return np.dstack([o,m])
     # крупность: рядом с карточкой отъезжаем, между карточками ближе
     kind=lambda e:'ceny' if e[2]=='ceny' else 'plashka'
-    KT=[(0,'zagl' if C.get('zagolovok') else 'plashka')]; 
-    for i,e in enumerate(EV):
-        KT.append((e[0]-.30,kind(e))); nx=EV[i+1][0] if i+1<len(EV) else TT+9
-        if nx-e[1]>1.3: KT.append((e[1]-.05,'lico'))
-        elif kind(e)=='ceny': KT.append((e[1]-.05,'plashka'))
-    if EV[0][0]-tt>1.6: KT.insert(1,(tt+.05,'lico'))
+    # ПЛАВНОСТЬ (Евгений 27.12.2026 01:40: «вжик вырос, вжик уменьшился», переходы в 3 раза медленнее, больше НЕ УСКОРЯТЬ): к лицу 3,6 с, к плашке 2,4 с (были 1,2 и 0,8).
+    # К появлению плашки голова уже уменьшилась, на плашку не заходит. Пауза между плашками короче 6 с — приближаемся не до конца, а скорость та же. Скачков на склейках нет.
+    ROST,SPAD=3.6,2.4; w0=SHIR['zagl' if C.get('zagolovok') else 'plashka']; KT=[(0,w0)]; konec=tt; volny=0
+    for e in EV+[None]:
+        a=e[0]-.05 if e else TT+SPAD; w1=SHIR[kind(e)] if e else w0; g=a-konec
+        if g>=1.3:
+            d=min(1,g/(ROST+SPAD)); m=min(w0,w1); pik=m-(m-SHIR['lico'])*d; KT+=[(konec,w0),(konec+ROST*d,pik),(a-SPAD*d,pik),(a,w1)]; volny+=1
+        elif w1!=w0:   # плашки вплотную, а размер разный: меняем медленно, крупнее голова становится только после конца прошлой
+            KT+=[(max(KT[-1][0],a-SPAD),w0),(a,w1)] if w1>w0 else [(konec,w0),(konec+SPAD,w1)]
+        w0=w1; konec=e[1] if e else a
+    KT.sort(key=lambda q:q[0])
     def shir(t):
-        w=SHIR[KT[0][1]]
-        for a,k in KT[1:]:
-            if t>a: w=SHIR[k] if any(abs(a+.05-q['t0'])<.12 and t>=q['t0'] for q in P[1:]) else w+(SHIR[k]-w)*(0 if any(abs(a+.05-q['t0'])<.12 for q in P[1:]) else sm((t-a)/(.8 if k!='lico' else 1.2)))   # на склейке меняем сразу
+        w=KT[-1][1]
+        for (a,u),(b,v) in zip(KT,KT[1:]):
+            if a<=t<b: w=u+(v-u)*(.5-.5*math.cos(math.pi*(t-a)/(b-a))); break
         return w/(1+.015*math.sin(2*math.pi*t/9.5))
     posl=[None]; st=[None]; logo=Image.open('/home/claude/p3/kg_big.png').convert('RGBA'); LS=rgba(logo.resize((84,84),Image.LANCZOS))
     ti=Image.new('RGBA',(W,360),(0,0,0,0)); d=ImageDraw.Draw(ti); y=110
@@ -168,4 +176,4 @@ def main(N,P,TB,TT):
     else: cov=cv2.resize(cov,(W,H),interpolation=cv2.INTER_AREA); cv2.imwrite(f'{D}/oblozhka.jpg',cov,[1,93])
     e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r','30','-i','-','-i',f'{D}/audio.wav','-map','0:v','-map','1:a','-vf','deband=1thr=0.03:2thr=0.03:3thr=0.03:range=24:blur=1,noise=alls=3:allf=t,format=yuv420p','-c:v','libx264','-preset','fast','-crf','18','-maxrate','10000k','-bufsize','20000k','-x264-params','aq-mode=3','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-map_metadata','-1','-movflags','+faststart','-t',f'{TT:.3f}',f'{D}/final.mp4'],stdin=subprocess.PIPE)
     for n in range(int(round(TT*30))): e.stdin.write((cov if cov is not None and n<4 else frame(n/30)).tobytes())
-    e.stdin.close(); e.wait(); print('кадрирование: волн',len(KT)) if not C.get('okno') else print('кадрирование: НЕТ (лицо в окошке)'); print('готово',os.path.getsize(f'{D}/final.mp4'))
+    e.stdin.close(); e.wait(); print('кадрирование: волн',volny,'самый быстрый переход %.1f%% в секунду'%max(abs(shir(q/30+.1)/shir(q/30)-1)*1000 for q in range(int(TB*30)))) if not C.get('okno') else print('кадрирование: НЕТ (лицо в окошке)'); print('готово',os.path.getsize(f'{D}/final.mp4'))

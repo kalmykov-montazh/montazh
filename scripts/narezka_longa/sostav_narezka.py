@@ -30,6 +30,7 @@ if not tolko_slova:
     if 'шум: тело почищено' not in L or 'ПОЧИСТИТЬ НЕ ВЫШЛО' in L: bad.append('звук НЕ ПОЧИЩЕН от шума')
     if 'вдохи: убавлено' not in L or 'НЕ УБРАНЫ' in L: bad.append('ВДОХИ не убраны')
     if not re.search(r'кадрирование: волн \d+',L) and not C.get('okno'): bad.append('нет КАДРИРОВАНИЯ')
+    if C.get('okno') and C.get('lico') and 'плашки встык' not in L: bad.append('лицо в рамке, а плашки НЕ ВСТЫК')
     if 'заголовок до' not in L: bad.append('нет ЗАГОЛОВКА в начале')
     if 'плашка в паузе' not in L: bad.append('нет рекламной ПЛАШКИ или она не искала паузу')
     if C.get('end_cam'):
