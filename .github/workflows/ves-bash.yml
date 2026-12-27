@@ -52,7 +52,8 @@ jobs:
           [ -n "$(ls pics)" ] || exit 0
           tar czf p.tgz pics
           openssl enc -aes-256-cbc -pbkdf2 -salt -in p.tgz -out /tmp/p.enc -pass env:KEY
-          mkdir o && cd o && cp /tmp/p.enc . && git init -q && git checkout -q -b tmp-ves
+          # 27.12.2026: своя папка каждый раз — «o» совпадала с папкой из команды чата, и запуск падал
+          W="$(mktemp -d)"; cd "$W" && cp /tmp/p.enc . && git init -q && git checkout -q -b tmp-ves
           git config user.name bot; git config user.email bot@x
           git add -A; git commit -qm "ves $GITHUB_RUN_ID"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" tmp-ves
