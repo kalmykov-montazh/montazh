@@ -19,19 +19,19 @@ def png(name,lines,y,size,kind="b"):
         d.rectangle([x-px,y,x+w+px,y+lh],fill=(255,212,0,255) if kind=="y" else (15,15,18,225))
         d.text((W/2,y+lh/2),l,font=f,anchor="mm",fill=(15,15,18) if kind=="y" else (255,255,255)); y+=lh
     im.save(name)
-def sbor(kuski,nadp,out,cover=None):
+def sbor(kuski,nadp,out,cover=None,y=1230):
     """nadp: [(строки, с, по, цвет)] cover: (кусок, секунда в нём, строки)"""
     b=out[:-4]; inp=[]; n=0
     for i,(f,s,d) in enumerate(kuski): kus(f,s,d,f"_{i}.mp4")
     off=0
     if cover:
-        run("-ss",cover[1],"-i",f"_{cover[0]}.mp4","-frames:v",1,"_c.png"); png("_ct.png",cover[2],1180,92,"y")
+        run("-ss",cover[1],"-i",f"_{cover[0]}.mp4","-frames:v",1,"_c.png"); png("_ct.png",cover[2],1180 if y>900 else 290,92,"y")
         Image.alpha_composite(Image.open("_c.png").convert("RGBA"),Image.open("_ct.png")).convert("RGB").save(b+".jpg",quality=93)
         inp+=["-loop",1,"-framerate",30,"-t",4/30,"-i",b+".jpg"]; n=1; off=4/30
     for i in range(len(kuski)): inp+=["-i",f"_{i}.mp4"]; n+=1
     fc="".join(f"[{i}:v]fps=30,scale=1080:1920,setsar=1,format=yuv420p,setpts=PTS-STARTPTS[v{i}];" for i in range(n))+"".join(f"[v{i}]" for i in range(n))+f"concat=n={n}:v=1:a=0[b0]"
     for j,(l,a,z,k) in enumerate(nadp):
-        png(f"_t{j}.png",l,1230,58,k); inp+=["-i",f"_t{j}.png"]
+        png(f"_t{j}.png",l,y,58,k); inp+=["-i",f"_t{j}.png"]
         fc+=f";[b{j}][{n+j}:v]overlay=0:0:enable='between(t,{a+off:.3f},{z+off:.3f})'[b{j+1}]"
     T=sum(k[2] for k in kuski)+off; k=n+len(nadp); inp+=["-f","lavfi","-t",T,"-i","anullsrc=r=48000:cl=stereo"]
     run(*inp,"-filter_complex",fc,"-map",f"[b{len(nadp)}]","-map",f"{k}:a","-t",T,"-c:v","libx264","-preset","medium","-crf",18,"-maxrate","12M","-bufsize","18M","-pix_fmt","yuv420p","-c:a","aac","-b:a","96k","-map_metadata",-1,"-movflags","+faststart",out)
@@ -42,10 +42,10 @@ if __name__=="__main__":
     sbor([(O2,.2,3.4),(O1,56.0,2.4),(O1,70.5,2.0),(O1,79.6,4.0),(O1,91.8,1.6),(VID,5.0,3.6)],
       [(["Больше меня","с собой не бери"],0,5.8,"y"),(["На месте было","не страшно"],5.8,11.8,"b"),(["Страшно стало,","когда посмотрел видео"],11.8,99,"y")],"rolik1.mp4",(0,2.9,["БОЛЬШЕ МЕНЯ","С СОБОЙ","НЕ БЕРИ"]))
     sbor([(KOT,0,2.4),(KOT2,14.9,4.8),(KOT,15.2,4.5),(KOT,9.6,3.2)],
-      [(["Поднялся на гору,","а там живут они"],0,4.6,"y"),(["Высота почти","600 метров"],4.6,9.6,"b"),(["Гора Гарби,","45 минут от Валенсии"],9.6,99,"y")],"rolik2.mp4",(0,.6,["КОТЫ","НА КРАЮ","ОБРЫВА"]))
+      [(["Поднялся на гору,","а там живут они"],0,4.6,"y"),(["Высота почти","600 метров"],4.6,9.6,"b"),(["Гора Гарби,","45 минут от Валенсии"],9.6,99,"y")],"rolik2.mp4",(0,.6,["КОТЫ","НА КРАЮ","ОБРЫВА"]),y=320)
     sbor([(DOR,1.0,4.8)],[(["Воскресенье,","45 минут от Валенсии"],0,99,"y")],"Сторис 1 Едем в горы.mp4")
     sbor([(DAL,5.2,8.0)],[(["С горы видно","порт и море"],0,99,"y")],"Сторис 2 Порт и море.mp4")
-    sbor([(KOT,15.2,4.5),(KOT,0,2.4)],[(["А на скале","живут коты"],0,99,"y")],"Сторис 3 Коты на скале.mp4")
+    sbor([(KOT,15.2,4.5),(KOT,0,2.4)],[(["А на скале","живут коты"],0,99,"y")],"Сторис 3 Коты на скале.mp4",y=320)
     sbor([(LAZ,9.5,8.0)],[(["Видите их?"],0,3.2,"y"),(["Это скалолазы"],3.2,99,"y")],"Сторис 4 Скалолазы.mp4")
     sbor([(O1,79.6,4.0),(O2,.2,3.4)],[(["Больше меня","с собой не бери"],0,99,"y")],"Сторис 5 Не бери меня.mp4")
     im=ImageOps.exif_transpose(Image.open("v/nebo.jpg")).convert("RGB"); im=ImageOps.fit(im,(1620,2880),Image.LANCZOS,centering=(.5,.3)); im.save("_n.jpg",quality=95)
