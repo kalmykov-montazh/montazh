@@ -1,16 +1,56 @@
 {
- "obnovleno": "2026-12-27T15:25Z",
+ "obnovleno": "2026-12-27T15:45Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 6 свежих",
-  "RTVE: 1 подходящих из 46 свежих",
+  "EFE: 1 подходящих из 9 свежих",
+  "RTVE: 1 подходящих из 83 свежих",
   "El País: 0 подходящих из 1 свежих",
   "El Mundo: 0 подходящих из 0 свежих",
-  "20minutos: 3 подходящих из 12 свежих",
-  "Europa Press: 1 подходящих из 4 свежих",
+  "20minutos: 4 подходящих из 13 свежих",
+  "Europa Press: 1 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "¿Puede Trump ordenar un ataque a Cuba sin autorización del Congreso?",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-27T15:30Z",
+   "poslednee": "2026-12-27T15:30Z",
+   "ssylki": [
+    "https://www.20minutos.es/internacional/puede-trump-ordenar-un-ataque-cuba-sin-autorizacion-congreso_7078072_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "¿Puede Trump ordenar un ataque a Cuba sin autorización del Congreso?",
+     "ssylka": "https://www.20minutos.es/internacional/puede-trump-ordenar-un-ataque-cuba-sin-autorizacion-congreso_7078072_0.html",
+     "vremya": "2026-12-27T15:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno camerunés confirma 21 muertos en la estampida previa al concierto de un rapero - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-27T15:25Z",
+   "poslednee": "2026-12-27T15:25Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSG95V0tyenlEYWdoRnBLbHJRbVo3SUEwelRVcHdVdWZKemtQSGFxZzc2aGhWYWhoQ1J4MllMN0l4Tnc4NFlNTm5MZ0N6a29IaUh5N2NQblBOdEVsUmsyQ1BsNW1lcUlQZDlfemtZckRfWG9mMzliVEJKZXVUWE1QUQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno camerunés confirma 21 muertos en la estampida previa al concierto de un rapero - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSG95V0tyenlEYWdoRnBLbHJRbVo3SUEwelRVcHdVdWZKemtQSGFxZzc2aGhWYWhoQ1J4MllMN0l4Tnc4NFlNTm5MZ0N6a29IaUh5N2NQblBOdEVsUmsyQ1BsNW1lcUlQZDlfemtZckRfWG9mMzliVEJKZXVUWE1QUQ?oc=5",
+     "vremya": "2026-12-27T15:25Z"
+    }
+   ]
+  },
   {
    "tema": "Elecciones presidenciales - RTVE.es",
    "izdaniy": 1,
