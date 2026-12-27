@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-27T16:45Z",
+ "obnovleno": "2026-12-27T17:05Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 12 свежих",
-  "RTVE: 3 подходящих из 60 свежих",
+  "EFE: 1 подходящих из 14 свежих",
+  "RTVE: 3 подходящих из 72 свежих",
   "El País: 0 подходящих из 1 свежих",
-  "El Mundo: 1 подходящих из 5 свежих",
-  "20minutos: 7 подходящих из 19 свежих",
+  "El Mundo: 1 подходящих из 6 свежих",
+  "20minutos: 7 подходящих из 18 свежих",
   "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -318,26 +318,6 @@
      "zagolovok": "Mónica García alerta sobre la incidencia de la gripe: \"Se prevé que se alcance el pico en un par de semanas\"",
      "ssylka": "https://www.20minutos.es/salud/monica-garcia-alerta-sobre-incidencia-gripe-espana-se-preve-que-se-alcance-pico-un-par-semanas_7078010_0.html",
      "vremya": "2026-12-27T11:09Z"
-    }
-   ]
-  },
-  {
-   "tema": "España rural - Vivienda y notarios - 27/12/26 - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-27T11:05Z",
-   "poslednee": "2026-12-27T11:05Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVXczQ0dxSGZHQzZMTmd2ZVpKS1ZqRmFaeWdELVJ0aHlvSGlJVEFac1V0R2UyTndRVHNuMlNid3pvNUViX1dSallMenBzT3RnalNXNk5YYktFWV9KZ1lwSF95S2xKLTBMaERmZVc0d251Ty1Yb3NOYlI4WnV4dUJNYW8tVnR4d1dp?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "España rural - Vivienda y notarios - 27/12/26 - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVXczQ0dxSGZHQzZMTmd2ZVpKS1ZqRmFaeWdELVJ0aHlvSGlJVEFac1V0R2UyTndRVHNuMlNid3pvNUViX1dSallMenBzT3RnalNXNk5YYktFWV9KZ1lwSF95S2xKLTBMaERmZVc0d251Ty1Yb3NOYlI4WnV4dUJNYW8tVnR4d1dp?oc=5",
-     "vremya": "2026-12-27T11:05Z"
     }
    ]
   }
