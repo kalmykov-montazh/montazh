@@ -1,16 +1,63 @@
 {
- "obnovleno": "2026-12-27T08:40Z",
+ "obnovleno": "2026-12-27T09:01Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 2 свежих",
-  "RTVE: 1 подходящих из 30 свежих",
+  "EFE: 2 подходящих из 5 свежих",
+  "RTVE: 2 подходящих из 69 свежих",
   "El País: 0 подходящих из 1 свежих",
-  "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 1 подходящих из 22 свежих",
+  "El Mundo: 0 подходящих из 2 свежих",
+  "20minutos: 1 подходящих из 23 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Comienza la cuenta atrás para la investidura de Feijóo con la ronda de consultas del rey - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-27T07:32Z",
+   "poslednee": "2026-12-27T08:43Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbWFUa3pnRHhlYWhHOWJ5YzJ3SW40M2RJOEdHaHRBV3NTOV9ZWDJ1bGZvbW9wcDVQU0FGcVZhLUV6Mk9FODJ2MDFPbGhHSVlOUWV1M0stQ2x4UmdVeXpmcGxCVGFoTFpNc1VuNE1xeTdoY2FiVWJ5dUxBN1dUdFl1bWtPWENLUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VTWFwb0pJY3ZwMGlQWjdncDh4eGJqOWU2MU5yZVZfSE1KQmplY29LRHRXcVNTNUVEVF9zczlHVGxBaHJPV3NETXZWNWFWVWUzeklpa0FJVjhQTzRTQ3c4eFNnc1N2S0hjM2FtZEFqNWY?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El nuevo Congreso comienza su andadura con cambios en los grupos parlamentarios - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbWFUa3pnRHhlYWhHOWJ5YzJ3SW40M2RJOEdHaHRBV3NTOV9ZWDJ1bGZvbW9wcDVQU0FGcVZhLUV6Mk9FODJ2MDFPbGhHSVlOUWV1M0stQ2x4UmdVeXpmcGxCVGFoTFpNc1VuNE1xeTdoY2FiVWJ5dUxBN1dUdFl1bWtPWENLUQ?oc=5",
+     "vremya": "2026-12-27T07:32Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Comienza la cuenta atrás para la investidura de Feijóo con la ronda de consultas del rey - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VTWFwb0pJY3ZwMGlQWjdncDh4eGJqOWU2MU5yZVZfSE1KQmplY29LRHRXcVNTNUVEVF9zczlHVGxBaHJPV3NETXZWNWFWVWUzeklpa0FJVjhQTzRTQ3c4eFNnc1N2S0hjM2FtZEFqNWY?oc=5",
+     "vremya": "2026-12-27T08:43Z"
+    }
+   ]
+  },
+  {
+   "tema": "Raquel Martí (UNRWA) sobre Gaza: \"Eisenkot sigue sin dejar entrar ayuda humanitaria\" - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-27T08:43Z",
+   "poslednee": "2026-12-27T08:43Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQ2ZlNW53NnFNVFdUeUpvV01wX3p5dFdpOUp0bXRGODV6TW9xcmtWOGd6T0Z1T1ZsSVZGWjNvN2ZRRXpGMGh3TkdEcWVnUUwtT0o0c0xVZklqaWFNRUREWHU3cU01NnlIWTZUSVM1RG5HcDdUNmlaRWs0ZHBWb1ZSekV5UHNtOUtsLU1iREJJWFdrc2ljbTVkQmFHaTBqemJUWUJSbGhFUE15aFdBV3g4dDhQTlFrTlNlamF4bm5na2pGWUdDUEVXS3hUX2lxY3ozRC1La3h1eVVONUp6?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Raquel Martí (UNRWA) sobre Gaza: \"Eisenkot sigue sin dejar entrar ayuda humanitaria\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQ2ZlNW53NnFNVFdUeUpvV01wX3p5dFdpOUp0bXRGODV6TW9xcmtWOGd6T0Z1T1ZsSVZGWjNvN2ZRRXpGMGh3TkdEcWVnUUwtT0o0c0xVZklqaWFNRUREWHU3cU01NnlIWTZUSVM1RG5HcDdUNmlaRWs0ZHBWb1ZSekV5UHNtOUtsLU1iREJJWFdrc2ljbTVkQmFHaTBqemJUWUJSbGhFUE15aFdBV3g4dDhQTlFrTlNlamF4bm5na2pGWUdDUEVXS3hUX2lxY3ozRC1La3h1eVVONUp6?oc=5",
+     "vremya": "2026-12-27T08:43Z"
+    }
+   ]
+  },
   {
    "tema": "Elecciones presidenciales - RTVE.es",
    "izdaniy": 1,
@@ -28,26 +75,6 @@
      "zagolovok": "Elecciones presidenciales - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbU1meGNVOFBIemVlb0tIVDJfd2EyajloQ1JhWlZFSHg5OVVWNmJOUG5LMmZvWWRUMzdpWDRZVzQwS3A5dXI0elI4Z3RhOTNvY0dJVnJfeW1RS0ZPTTF0U2pPdFJoclF2WVE?oc=5",
      "vremya": "2026-12-27T08:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "El nuevo Congreso comienza su andadura con cambios en los grupos parlamentarios - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-27T07:32Z",
-   "poslednee": "2026-12-27T07:32Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbWFUa3pnRHhlYWhHOWJ5YzJ3SW40M2RJOEdHaHRBV3NTOV9ZWDJ1bGZvbW9wcDVQU0FGcVZhLUV6Mk9FODJ2MDFPbGhHSVlOUWV1M0stQ2x4UmdVeXpmcGxCVGFoTFpNc1VuNE1xeTdoY2FiVWJ5dUxBN1dUdFl1bWtPWENLUQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El nuevo Congreso comienza su andadura con cambios en los grupos parlamentarios - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbWFUa3pnRHhlYWhHOWJ5YzJ3SW40M2RJOEdHaHRBV3NTOV9ZWDJ1bGZvbW9wcDVQU0FGcVZhLUV6Mk9FODJ2MDFPbGhHSVlOUWV1M0stQ2x4UmdVeXpmcGxCVGFoTFpNc1VuNE1xeTdoY2FiVWJ5dUxBN1dUdFl1bWtPWENLUQ?oc=5",
-     "vremya": "2026-12-27T07:32Z"
     }
    ]
   },
