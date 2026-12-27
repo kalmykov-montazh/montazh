@@ -57,7 +57,7 @@ $ny = (int)date('n') === 1 && (int)date('j') === 1 ? (int)date('Y') : (int)date(
 <figure><img src="/foto/lichylnyk.jpg" alt="Лічильник банкнот" width="720" height="540" loading="lazy"><figcaption>Лічильник банкнот</figcaption></figure>
 <figure><img src="/foto/detektor.jpg" alt="Детектор для перевірки купюр" width="720" height="540" loading="lazy"><figcaption>Детектор для перевірки купюр</figcaption></figure></div>
 <div class="card cont"><h2>Як нас знайти</h2>
-<ul class="cl"><li><?= og_ico('map-pin') ?><p><b>Харків, Аерокосмічний просп. (Гагаріна), 41/2</b><span>Район скляного переходу, поруч Нова пошта</span></p></li>
+<ul class="cl"><li><?= og_ico('map-pin') ?><p><b>Харків, Аерокосмічний просп. (Гагаріна), 41/2</b><span data-noi18n="1"><?= og_t('Район скляного переходу, поруч Нова пошта, відділення №11', 'Район стеклянного перехода, рядом Новая почта, отделение №11') ?></span></p></li>
 <li><?= og_ico('phone') ?><p><a href="tel:<?= OG_TEL1 ?>">+380 50 313 00 02</a><a href="tel:<?= OG_TEL2 ?>">+380 68 458 00 02</a></p></li>
 <li><?= og_ico('clock') ?><p><b>Щодня 09:00–18:45</b><span>Без вихідних, зачинено лише 1 січня</span></p></li></ul>
 <?php og_write(); ?>

@@ -151,7 +151,7 @@ function og_channel() { ?>
 // Фото й адреса праворуч від табло, тільки на широкому моніторі
 function og_vis() { ?>
 <aside class="vis"><img src="/foto/fasad.jpg" alt="" width="960" height="540">
-<div class="vb"><p class="vh"><?= og_ico('map-pin') ?><b>Аерокосмічний просп. (Гагаріна), 41/2</b></p><p>Район скляного переходу, поруч Нова пошта</p><p class="vh"><?= og_ico('clock') ?><b>Щодня 09:00–18:45</b></p><p>Без вихідних, зачинено лише 1 січня</p>
+<div class="vb"><p class="vh"><?= og_ico('map-pin') ?><b>Аерокосмічний просп. (Гагаріна), 41/2</b></p><p data-noi18n="1"><?= og_t('Район скляного переходу, поруч Нова пошта, відділення №11', 'Район стеклянного перехода, рядом Новая почта, отделение №11') ?></p><p class="vh"><?= og_ico('clock') ?><b>Щодня 09:00–18:45</b></p><p>Без вихідних, зачинено лише 1 січня</p>
 <a class="btn line" href="<?= OG_ROUTE ?>" target="_blank" rel="noopener"><?= og_ico('navigation') ?><span>Прокласти маршрут</span></a></div></aside>
 <?php }
 
