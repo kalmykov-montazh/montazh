@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-27T21:28Z",
+ "obnovleno": "2026-12-27T21:49Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 1 подходящих из 6 свежих",
-  "RTVE: 1 подходящих из 48 свежих",
-  "El País: 0 подходящих из 1 свежих",
+  "RTVE: 1 подходящих из 74 свежих",
+  "El País: 0 подходящих из 2 свежих",
   "El Mundo: 0 подходящих из 1 свежих",
-  "20minutos: 0 подходящих из 11 свежих",
+  "20minutos: 0 подходящих из 9 свежих",
   "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -175,93 +175,6 @@
      "zagolovok": "La Aemet activa avisos por fuertes vientos en tres comunidades este lunes, con rachas superiores a los 70 km/h",
      "ssylka": "https://www.20minutos.es/nacional/aemet-activa-avisos-por-fuertes-vientos-tres-comunidades-este-lunes-con-rachas-superiores-los-70-km-h_7078077_0.html",
      "vremya": "2026-12-27T16:01Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PSOE acusa al PP de querer \"amordazar\" a la oposición por recortar recursos en el Congreso de los Diputados",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-27T15:49Z",
-   "poslednee": "2026-12-27T15:49Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/psoe-acusa-pp-querer-amordazar-oposicion-por-recortar-recursos-congreso-los-diputados_7078073_0.html",
-    "https://www.20minutos.es/nacional/psoe-acusa-pp-querer-amordazar-oposicion-por-recortar-recursos-congreso-los-diputados_7078073_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El PSOE acusa al PP de querer \"amordazar\" a la oposición por recortar recursos en el Congreso",
-     "ssylka": "https://www.20minutos.es/nacional/psoe-acusa-pp-querer-amordazar-oposicion-por-recortar-recursos-congreso-los-diputados_7078073_0.html",
-     "vremya": "2026-12-27T15:49Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El PSOE acusa al PP de querer \"amordazar\" a la oposición por recortar recursos en el Congreso de los Diputados",
-     "ssylka": "https://www.20minutos.es/nacional/psoe-acusa-pp-querer-amordazar-oposicion-por-recortar-recursos-congreso-los-diputados_7078073_0.html",
-     "vremya": "2026-12-27T15:49Z"
-    }
-   ]
-  },
-  {
-   "tema": "Barcelona multa a un fondo con medio millón de euros por el incumplimiento de la reserva del 30% en un bloque del Eixample",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-27T15:48Z",
-   "poslednee": "2026-12-27T15:48Z",
-   "ssylki": [
-    "https://www.20minutos.es/cataluna/barcelona/barcelona-multa-un-fondo-con-medio-millon-euros-por-incumplimiento-reserva-30-un-bloque-eixample_7078074_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Barcelona multa a un fondo con medio millón de euros por el incumplimiento de la reserva del 30% en un bloque del Eixample",
-     "ssylka": "https://www.20minutos.es/cataluna/barcelona/barcelona-multa-un-fondo-con-medio-millon-euros-por-incumplimiento-reserva-30-un-bloque-eixample_7078074_0.html",
-     "vremya": "2026-12-27T15:48Z"
-    }
-   ]
-  },
-  {
-   "tema": "¿Puede Trump ordenar un ataque a Cuba sin autorización del Congreso?",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-27T15:30Z",
-   "poslednee": "2026-12-27T15:30Z",
-   "ssylki": [
-    "https://www.20minutos.es/internacional/puede-trump-ordenar-un-ataque-cuba-sin-autorizacion-congreso_7078072_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "¿Puede Trump ordenar un ataque a Cuba sin autorización del Congreso?",
-     "ssylka": "https://www.20minutos.es/internacional/puede-trump-ordenar-un-ataque-cuba-sin-autorizacion-congreso_7078072_0.html",
-     "vremya": "2026-12-27T15:30Z"
-    }
-   ]
-  },
-  {
-   "tema": "Problemas informáticos de la DGT - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-27T15:30Z",
-   "poslednee": "2026-12-27T15:30Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV3hyc0hlTmFpZnJvVnJGeVpmcUQwdU5QSjNzVUowU2c4alUwZURQekd5M3c3azc1Qi1JSVI5NE5ld1lJZEFTTGRnQkVwNWtMMVlmbE5OMWxobDVoXzl4alVwcWUtM2ppZTJLTFZLVHh5VXJGRXhMc09abGRiellnOVp3OUVyYzFqdDhZNkgxbnNVaTlTQjhxYw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Problemas informáticos de la DGT - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV3hyc0hlTmFpZnJvVnJGeVpmcUQwdU5QSjNzVUowU2c4alUwZURQekd5M3c3azc1Qi1JSVI5NE5ld1lJZEFTTGRnQkVwNWtMMVlmbE5OMWxobDVoXzl4alVwcWUtM2ppZTJLTFZLVHh5VXJGRXhMc09abGRiellnOVp3OUVyYzFqdDhZNkgxbnNVaTlTQjhxYw?oc=5",
-     "vremya": "2026-12-27T15:30Z"
     }
    ]
   }
