@@ -9,6 +9,6 @@ class Src:
             ok,x=s.c.read();s.n+=1
             if ok:s.im=x
         return s.im
-SB=[Src(f'/home/claude/okl/otd/t{i:02d}.mp4',i*100) for i in range(8)]
+SB=[Src(f'/home/claude/okl/otd_n/k{i*100}.mp4',i*100) for i in range(8)]
 def kadr(s):
     s=max(0,s-2/30);q=SB[min(7,int(s//100))];return q.get(int(round((s-q.a)*30)))

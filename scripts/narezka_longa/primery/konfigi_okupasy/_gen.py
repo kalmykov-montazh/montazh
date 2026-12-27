@@ -26,10 +26,10 @@ R={
 [('прописка',2.7,'Прописка|только где он живёт|foto=dokumenty'),('право',2.6,'Квартира ваша|прописка права не даёт|foto=klyuchi_ruka'),('взносы',2.7,'Взносы|платит хозяин|red|foto=konverty'),('зарплаты',2.6,'Взять нечего|нет ни дохода, ни имущества|red|foto=monety')],
 ('Потом','reys_otmenili',2.6),[('Поэтому','shpargalki')]),
 }
-if __name__=='__main__':
+def sdelat():
     for n,(z,ti,te,t,C,pl,ep) in R.items():
         D=f'/home/claude/shc/{n}'; s=json.load(open(D+'/slova.json'))
-        u={'o01':['От'],'o02':['И'],'o10':['Как']}.get(n,[])
+        u={'o01':['От'],'o02':['И'],'o10':['Как'],'o05':['Есть'],'o06':['А'],'o11':['А']}.get(n,[])
         if s[-1][0] in u: s=s[:-1]
         pass
         s[0][1]=max(0,s[0][1]); json.dump(s,open(D+'/slova.json','w'),ensure_ascii=False)
@@ -38,3 +38,4 @@ if __name__=='__main__':
         key={w for a,d,k in C for w in re.findall('[а-яёa-z]+',k.split('|foto')[0].lower()) if len(w)>3 and w!='red'}|{'суд','часов','закон','штраф','договор','ключи','хозяин'}
         open(D+'/cfg.py','w').write(f"# шортс {n} из лонга «Окупасы 2027», создан gen.py 26.12.2026\nD='{D}'; cam=D+'/cam.mp4'; snd=D+'/L_clean.wav'; sync=0; sp=1.0\nlico=(590,); end_cam=1; title={ti!r}; title_end=(0,{te!r}); zagolovok={z!r}\nparts=[{{'a':0,'b':{fr:.3f},'tochno':1,'t':{t!r}}}]\ncards={cards!r}\nplate=((0,{pl[0]!r}),{pl[1]!r},{pl[2]})\nend_plashki={[((0,a),b) for a,b in ep]!r}\nkey={sorted(key)!r}\ncover=D+'/cover.png'\n")
         print(n,fr,s[0],s[-1])
+if __name__=='__main__': sdelat()
