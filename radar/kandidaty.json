@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-27T18:06Z",
+ "obnovleno": "2026-12-27T18:36Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 9 свежих",
-  "RTVE: 2 подходящих из 67 свежих",
-  "El País: 0 подходящих из 1 свежих",
-  "El Mundo: 2 подходящих из 9 свежих",
-  "20minutos: 1 подходящих из 16 свежих",
+  "EFE: 0 подходящих из 7 свежих",
+  "RTVE: 1 подходящих из 83 свежих",
+  "El País: 0 подходящих из 2 свежих",
+  "El Mundo: 1 подходящих из 9 свежих",
+  "20minutos: 1 подходящих из 17 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -258,26 +258,6 @@
      "zagolovok": "\"No hemos podido entregar tu paquete\": la Guardia Civil alerta de una estafa que puede amargarte las compras de Navidad",
      "ssylka": "https://www.20minutos.es/nacional/no-hemos-podido-entregar-tu-paquete-guardia-civil-alerta-una-estafa-que-puede-amargarte-las-compras-navidad_7078063_0.html",
      "vremya": "2026-12-27T14:39Z"
-    }
-   ]
-  },
-  {
-   "tema": "2026, un año de grandes cambios de la DGT: la baliza V16, los patinetes y las nuevas normas de circulación",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-27T12:10Z",
-   "poslednee": "2026-12-27T12:10Z",
-   "ssylki": [
-    "https://www.20minutos.es/motor/actualidad/2026-un-ano-grandes-cambios-dgt-baliza-v16-los-patinetes-las-nuevas-normas-circulacion_7078048_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "2026, un año de grandes cambios de la DGT: la baliza V16, los patinetes y las nuevas normas de circulación",
-     "ssylka": "https://www.20minutos.es/motor/actualidad/2026-un-ano-grandes-cambios-dgt-baliza-v16-los-patinetes-las-nuevas-normas-circulacion_7078048_0.html",
-     "vremya": "2026-12-27T12:10Z"
     }
    ]
   }
