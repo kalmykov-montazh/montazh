@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-27T20:28Z",
+ "obnovleno": "2026-12-27T20:48Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 3 свежих",
-  "RTVE: 2 подходящих из 45 свежих",
-  "El País: 0 подходящих из 3 свежих",
+  "EFE: 1 подходящих из 4 свежих",
+  "RTVE: 1 подходящих из 46 свежих",
+  "El País: 0 подходящих из 2 свежих",
   "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 1 подходящих из 17 свежих",
-  "Europa Press: 0 подходящих из 1 свежих",
+  "20minutos: 1 подходящих из 14 свежих",
+  "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -36,6 +36,26 @@
      "zagolovok": "Muere en la guerra a los 29 años el atleta ucraniano Víktor Solianov, uno de los mejores especialistas del país en vallas",
      "ssylka": "https://www.elmundo.es/deportes/2026/12/27/6b313af1e9cf4a2d438b458a.html",
      "vremya": "2026-12-27T16:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "Fujimori anuncia subsidio de combustible también para los transportistas fluviales - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-27T20:38Z",
+   "poslednee": "2026-12-27T20:38Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSnJMYUZCalNUT253LTdkU203dmEzM0ROY3RxNV80SUN4ZWNsQlJGZmNBcmhOQV8tSGhvangyamItdjhMMmlWeUNBQ0ZiSU9Cd2x0aWY4MjIzWTM1cEZOeVVZbi1oUExxd1RfajZTUW5WbTNIaGlIWUl4VGdHeC1lSllBUXpEb1pabTNGZ0N3VVc0dXZnbU9fTQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Fujimori anuncia subsidio de combustible también para los transportistas fluviales - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSnJMYUZCalNUT253LTdkU203dmEzM0ROY3RxNV80SUN4ZWNsQlJGZmNBcmhOQV8tSGhvangyamItdjhMMmlWeUNBQ0ZiSU9Cd2x0aWY4MjIzWTM1cEZOeVVZbi1oUExxd1RfajZTUW5WbTNIaGlIWUl4VGdHeC1lSllBUXpEb1pabTNGZ0N3VVc0dXZnbU9fTQ?oc=5",
+     "vremya": "2026-12-27T20:38Z"
     }
    ]
   },
@@ -270,26 +290,6 @@
      "zagolovok": "El Gobierno camerunés confirma 21 muertos en la estampida previa al concierto de un rapero - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSG95V0tyenlEYWdoRnBLbHJRbVo3SUEwelRVcHdVdWZKemtQSGFxZzc2aGhWYWhoQ1J4MllMN0l4Tnc4NFlNTm5MZ0N6a29IaUh5N2NQblBOdEVsUmsyQ1BsNW1lcUlQZDlfemtZckRfWG9mMzliVEJKZXVUWE1QUQ?oc=5",
      "vremya": "2026-12-27T15:25Z"
-    }
-   ]
-  },
-  {
-   "tema": "\"No hemos podido entregar tu paquete\": la Guardia Civil alerta de una estafa que puede amargarte las compras de Navidad",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-27T14:39Z",
-   "poslednee": "2026-12-27T14:39Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/no-hemos-podido-entregar-tu-paquete-guardia-civil-alerta-una-estafa-que-puede-amargarte-las-compras-navidad_7078063_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "\"No hemos podido entregar tu paquete\": la Guardia Civil alerta de una estafa que puede amargarte las compras de Navidad",
-     "ssylka": "https://www.20minutos.es/nacional/no-hemos-podido-entregar-tu-paquete-guardia-civil-alerta-una-estafa-que-puede-amargarte-las-compras-navidad_7078063_0.html",
-     "vremya": "2026-12-27T14:39Z"
     }
    ]
   }
