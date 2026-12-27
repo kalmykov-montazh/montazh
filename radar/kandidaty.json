@@ -1,16 +1,36 @@
 {
- "obnovleno": "2026-12-27T14:24Z",
+ "obnovleno": "2026-12-27T14:44Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 12 свежих",
+  "EFE: 0 подходящих из 10 свежих",
   "RTVE: 0 подходящих из 100 свежих",
   "El País: 0 подходящих из 1 свежих",
   "El Mundo: 0 подходящих из 0 свежих",
-  "20minutos: 0 подходящих из 11 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "20minutos: 0 подходящих из 9 свежих",
+  "Europa Press: 1 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Alertan de la desaparición de una patera con entre cinco y 12 personas rumbo a Baleares",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-27T14:05Z",
+   "poslednee": "2026-12-27T14:05Z",
+   "ssylki": [
+    "https://www.europapress.es/illes-balears/noticia-alertan-desaparicion-patera-cinco-12-personas-rumbo-baleares-20261227150533.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Alertan de la desaparición de una patera con entre cinco y 12 personas rumbo a Baleares",
+     "ssylka": "https://www.europapress.es/illes-balears/noticia-alertan-desaparicion-patera-cinco-12-personas-rumbo-baleares-20261227150533.html",
+     "vremya": "2026-12-27T14:05Z"
+    }
+   ]
+  },
   {
    "tema": "2026, un año de grandes cambios de la DGT: la baliza V16, los patinetes y las nuevas normas de circulación",
    "izdaniy": 1,
@@ -208,46 +228,6 @@
      "zagolovok": "Tiene el ok de la DGT y es un patinete eléctrico sorprendentemente barato: apenas cuesta 219 euros",
      "ssylka": "https://www.20minutos.es/ofertas-descuentos/comprar-patinete-electrico-cecotec-bongo-d20-xl_7077772_0.html",
      "vremya": "2026-12-27T09:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Comienza la cuenta atrás para la investidura de Feijóo con la ronda de consultas del rey - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-27T08:43Z",
-   "poslednee": "2026-12-27T08:43Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VTWFwb0pJY3ZwMGlQWjdncDh4eGJqOWU2MU5yZVZfSE1KQmplY29LRHRXcVNTNUVEVF9zczlHVGxBaHJPV3NETXZWNWFWVWUzeklpa0FJVjhQTzRTQ3c4eFNnc1N2S0hjM2FtZEFqNWY?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Comienza la cuenta atrás para la investidura de Feijóo con la ronda de consultas del rey - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VTWFwb0pJY3ZwMGlQWjdncDh4eGJqOWU2MU5yZVZfSE1KQmplY29LRHRXcVNTNUVEVF9zczlHVGxBaHJPV3NETXZWNWFWVWUzeklpa0FJVjhQTzRTQ3c4eFNnc1N2S0hjM2FtZEFqNWY?oc=5",
-     "vremya": "2026-12-27T08:43Z"
-    }
-   ]
-  },
-  {
-   "tema": "Raquel Martí (UNRWA) sobre Gaza: \"Eisenkot sigue sin dejar entrar ayuda humanitaria\" - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-27T08:43Z",
-   "poslednee": "2026-12-27T08:43Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQ2ZlNW53NnFNVFdUeUpvV01wX3p5dFdpOUp0bXRGODV6TW9xcmtWOGd6T0Z1T1ZsSVZGWjNvN2ZRRXpGMGh3TkdEcWVnUUwtT0o0c0xVZklqaWFNRUREWHU3cU01NnlIWTZUSVM1RG5HcDdUNmlaRWs0ZHBWb1ZSekV5UHNtOUtsLU1iREJJWFdrc2ljbTVkQmFHaTBqemJUWUJSbGhFUE15aFdBV3g4dDhQTlFrTlNlamF4bm5na2pGWUdDUEVXS3hUX2lxY3ozRC1La3h1eVVONUp6?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Raquel Martí (UNRWA) sobre Gaza: \"Eisenkot sigue sin dejar entrar ayuda humanitaria\" - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQ2ZlNW53NnFNVFdUeUpvV01wX3p5dFdpOUp0bXRGODV6TW9xcmtWOGd6T0Z1T1ZsSVZGWjNvN2ZRRXpGMGh3TkdEcWVnUUwtT0o0c0xVZklqaWFNRUREWHU3cU01NnlIWTZUSVM1RG5HcDdUNmlaRWs0ZHBWb1ZSekV5UHNtOUtsLU1iREJJWFdrc2ljbTVkQmFHaTBqemJUWUJSbGhFUE15aFdBV3g4dDhQTlFrTlNlamF4bm5na2pGWUdDUEVXS3hUX2lxY3ozRC1La3h1eVVONUp6?oc=5",
-     "vremya": "2026-12-27T08:43Z"
     }
    ]
   }
