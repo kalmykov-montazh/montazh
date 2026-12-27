@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-27T18:36Z",
+ "obnovleno": "2026-12-27T18:47Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 0 подходящих из 7 свежих",
-  "RTVE: 1 подходящих из 83 свежих",
-  "El País: 0 подходящих из 2 свежих",
-  "El Mundo: 1 подходящих из 9 свежих",
-  "20minutos: 1 подходящих из 17 свежих",
+  "RTVE: 2 подходящих из 89 свежих",
+  "El País: 0 подходящих из 4 свежих",
+  "El Mundo: 1 подходящих из 7 свежих",
+  "20minutos: 0 подходящих из 16 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -64,6 +64,26 @@
      "zagolovok": "Muere en la guerra a los 29 años el atleta ucraniano Víktor Solianov, uno de los mejores especialistas del país en vallas",
      "ssylka": "https://www.elmundo.es/deportes/2026/12/27/6b313af1e9cf4a2d438b458a.html",
      "vremya": "2026-12-27T16:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "El rey abre las consultas con los partidos para la investidura de Feijóo mientras PP y Vox negocian el futuro Gobierno - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-27T18:33Z",
+   "poslednee": "2026-12-27T18:33Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNm8yT2ZfR2pqUnFZdjhnaFR3d2VEX1pMLUVicHNUdFJYbHJISkZrRW00R2xqdWs5dUdTczhLazhWaFkyUTR0ZWVuMXlCQmtULXZpY3UwdE5pRkdZMnZQQ2hNa3FyN0NqMWdISlgta2dNVDVEMDRrX01aZ0RXdFJQbXV6dEVYZjM1SlRaRVlRT0JIX19YVGlPN2psaW0ySlA4VWhwZ0x5NExDUHJ4MEZZ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El rey abre las consultas con los partidos para la investidura de Feijóo mientras PP y Vox negocian el futuro Gobierno - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNm8yT2ZfR2pqUnFZdjhnaFR3d2VEX1pMLUVicHNUdFJYbHJISkZrRW00R2xqdWs5dUdTczhLazhWaFkyUTR0ZWVuMXlCQmtULXZpY3UwdE5pRkdZMnZQQ2hNa3FyN0NqMWdISlgta2dNVDVEMDRrX01aZ0RXdFJQbXV6dEVYZjM1SlRaRVlRT0JIX19YVGlPN2psaW0ySlA4VWhwZ0x5NExDUHJ4MEZZ?oc=5",
+     "vremya": "2026-12-27T18:33Z"
     }
    ]
   },
