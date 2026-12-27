@@ -1,18 +1,43 @@
 {
- "obnovleno": "2026-12-27T21:08Z",
+ "obnovleno": "2026-12-27T21:28Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "EFE: 0 подходящих из 0 свежих",
-  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "RTVE: 0 подходящих из 0 свежих",
+  "EFE: 1 подходящих из 6 свежих",
+  "RTVE: 1 подходящих из 48 свежих",
   "El País: 0 подходящих из 1 свежих",
-  "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 0 подходящих из 10 свежих",
-  "Europa Press: 0 подходящих из 1 свежих",
+  "El Mundo: 0 подходящих из 1 свежих",
+  "20minutos: 0 подходящих из 11 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Elecciones presidenciales - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-27T16:23Z",
+   "poslednee": "2026-12-27T20:56Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOWlSZXA2dGFWd3JsMFBGRjBxNy05VXFaNTF1N3NzekRUS1gyWHBIX1owUGF3TTY1RWZQNVpSUTdxVkpjd1JYOEszQk9tWkpyNXZ4T29halg1ZENHeTVjVC05ZG1jVzNOMmV6T19maFlCQVUtZVhqYmtINmZKbFNmeE1BQmo2S3NvYk03ZlpYX3FUUWF4TDRQOU5NZlpJLUluVlhaNG1BczJnQlRNZEZ6Y2JRdVdkaTVlZ213cUsxUHpWaF85SU9WaGUxRk9Ia25E?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbU1meGNVOFBIemVlb0tIVDJfd2EyajloQ1JhWlZFSHg5OVVWNmJOUG5LMmZvWWRUMzdpWDRZVzQwS3A5dXI0elI4Z3RhOTNvY0dJVnJfeW1RS0ZPTTF0U2pPdFJoclF2WVE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "La Lista de Estudiantes busca consagrar el cambio político en Serbia en las elecciones presidenciales - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOWlSZXA2dGFWd3JsMFBGRjBxNy05VXFaNTF1N3NzekRUS1gyWHBIX1owUGF3TTY1RWZQNVpSUTdxVkpjd1JYOEszQk9tWkpyNXZ4T29halg1ZENHeTVjVC05ZG1jVzNOMmV6T19maFlCQVUtZVhqYmtINmZKbFNmeE1BQmo2S3NvYk03ZlpYX3FUUWF4TDRQOU5NZlpJLUluVlhaNG1BczJnQlRNZEZ6Y2JRdVdkaTVlZ213cUsxUHpWaF85SU9WaGUxRk9Ia25E?oc=5",
+     "vremya": "2026-12-27T16:23Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Elecciones presidenciales - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbU1meGNVOFBIemVlb0tIVDJfd2EyajloQ1JhWlZFSHg5OVVWNmJOUG5LMmZvWWRUMzdpWDRZVzQwS3A5dXI0elI4Z3RhOTNvY0dJVnJfeW1RS0ZPTTF0U2pPdFJoclF2WVE?oc=5",
+     "vremya": "2026-12-27T20:56Z"
+    }
+   ]
+  },
   {
    "tema": "Fujimori anuncia subsidio de combustible también para los transportistas fluviales - EFE - Agencia de noticias",
    "izdaniy": 1,
@@ -110,26 +135,6 @@
      "zagolovok": "Alertan de la desaparición de una patera con hasta 12 personas a bordo que viajaba rumbo a Baleares",
      "ssylka": "https://www.20minutos.es/baleares/alertan-desaparicion-una-patera-con-hasta-12-personas-bordo-que-viajaba-rumbo-baleares_7078087_0.html",
      "vremya": "2026-12-27T16:37Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Lista de Estudiantes busca consagrar el cambio político en Serbia en las elecciones presidenciales - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-27T16:23Z",
-   "poslednee": "2026-12-27T16:23Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOWlSZXA2dGFWd3JsMFBGRjBxNy05VXFaNTF1N3NzekRUS1gyWHBIX1owUGF3TTY1RWZQNVpSUTdxVkpjd1JYOEszQk9tWkpyNXZ4T29halg1ZENHeTVjVC05ZG1jVzNOMmV6T19maFlCQVUtZVhqYmtINmZKbFNmeE1BQmo2S3NvYk03ZlpYX3FUUWF4TDRQOU5NZlpJLUluVlhaNG1BczJnQlRNZEZ6Y2JRdVdkaTVlZ213cUsxUHpWaF85SU9WaGUxRk9Ia25E?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "La Lista de Estudiantes busca consagrar el cambio político en Serbia en las elecciones presidenciales - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOWlSZXA2dGFWd3JsMFBGRjBxNy05VXFaNTF1N3NzekRUS1gyWHBIX1owUGF3TTY1RWZQNVpSUTdxVkpjd1JYOEszQk9tWkpyNXZ4T29halg1ZENHeTVjVC05ZG1jVzNOMmV6T19maFlCQVUtZVhqYmtINmZKbFNmeE1BQmo2S3NvYk03ZlpYX3FUUWF4TDRQOU5NZlpJLUluVlhaNG1BczJnQlRNZEZ6Y2JRdVdkaTVlZ213cUsxUHpWaF85SU9WaGUxRk9Ia25E?oc=5",
-     "vremya": "2026-12-27T16:23Z"
     }
    ]
   },
@@ -257,26 +262,6 @@
      "zagolovok": "Problemas informáticos de la DGT - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV3hyc0hlTmFpZnJvVnJGeVpmcUQwdU5QSjNzVUowU2c4alUwZURQekd5M3c3azc1Qi1JSVI5NE5ld1lJZEFTTGRnQkVwNWtMMVlmbE5OMWxobDVoXzl4alVwcWUtM2ppZTJLTFZLVHh5VXJGRXhMc09abGRiellnOVp3OUVyYzFqdDhZNkgxbnNVaTlTQjhxYw?oc=5",
      "vremya": "2026-12-27T15:30Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno camerunés confirma 21 muertos en la estampida previa al concierto de un rapero - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-27T15:25Z",
-   "poslednee": "2026-12-27T15:25Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSG95V0tyenlEYWdoRnBLbHJRbVo3SUEwelRVcHdVdWZKemtQSGFxZzc2aGhWYWhoQ1J4MllMN0l4Tnc4NFlNTm5MZ0N6a29IaUh5N2NQblBOdEVsUmsyQ1BsNW1lcUlQZDlfemtZckRfWG9mMzliVEJKZXVUWE1QUQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno camerunés confirma 21 muertos en la estampida previa al concierto de un rapero - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSG95V0tyenlEYWdoRnBLbHJRbVo3SUEwelRVcHdVdWZKemtQSGFxZzc2aGhWYWhoQ1J4MllMN0l4Tnc4NFlNTm5MZ0N6a29IaUh5N2NQblBOdEVsUmsyQ1BsNW1lcUlQZDlfemtZckRfWG9mMzliVEJKZXVUWE1QUQ?oc=5",
-     "vremya": "2026-12-27T15:25Z"
     }
    ]
   }
