@@ -34,7 +34,7 @@ cfg={"words":f"{d}/words_final.json","body":f"{d}/body.mp4","audio":f"{d}/audio.
 if IN.get('sait_img'): cfg['sait']['img']=IN['sait_img']
 if IN.get('end_pl'): cfg['end_pl']=IN['end_pl']
 cfg['face_end']=T.get('face_end',0)
-for q in ('kadr','zag','zag_t'):
+for q in ('kadr','zag','zag_t','bez_lica','obshiy_plan'):
     if q in IN: cfg[q]=IN[q]
 json.dump(cfg,open(f'{d}/cfg.json','w'),ensure_ascii=False,indent=1)
 print('вставки',bro,'сайт',round(sa,2))

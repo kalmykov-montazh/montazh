@@ -312,8 +312,8 @@ def main():
     imgs_raw = {k: cv2.imread(v) for k, v in CFG["images"].items()}
     logo = Image.open(CFG["logo"]).convert("RGBA")
     logo_s = rgba_from_pil(logo.resize((96, 96), Image.LANCZOS))
-    FB = face_box(CFG['body']); print('лицо',FB)
-    OKN = okna_po_vremeni(CFG['body']); OKN = OKN if sum(1 for q in OKN if q[1]) >= 4 else []
+    FB = None if CFG.get('bez_lica') else face_box(CFG['body']); print('лицо',FB)  # bez_lica 1 — в кадре улица, случайные прохожие не «лицо» (27.12.2026)
+    OKN = [] if CFG.get('bez_lica') or CFG.get('obshiy_plan') else okna_po_vremeni(CFG['body']); OKN = OKN if sum(1 for q in OKN if q[1]) >= 4 else []
     if OKN:
         print('ОКОШКО на', sum(1 for q in OKN if q[1]) / 2, 'с из', len(OKN) / 2)
         bsm = [q for q in OKN if q[1] is None]
@@ -500,7 +500,7 @@ def main():
                         pc, x_, y_ = pod_oknom(kartochki.make(k, st_, pr_) if kartochki.is_card(k) else photo_card(_do43(imgs_raw[k]), 760, ang), okb); print('карточка у окошка', pc.size, (x_, y_))
                     elif kartochki.is_card(k):  # карточка-цифра, срок, столбики, список
                         q_ = kartochki.place(k, int(FB[1] - FB[3] * 0.42) if FB else 520, step=st_, p=pr_)
-                        if FB and FB[2] < 300 and not 0.33 < (FB[0] + FB[2] / 2) / W < 0.64:  # лицо в маленьком окошке: карточка во всю величину под окошком (18.12.2026)
+                        if FB and not CFG.get('obshiy_plan') and FB[2] < 300 and not 0.33 < (FB[0] + FB[2] / 2) / W < 0.64:  # лицо в маленьком окошке: карточка во всю величину под окошком (18.12.2026)
                             im_ = kartochki.make(k, st_, pr_); im_ = im_.resize((int(im_.width * min(1, 1000 / im_.width)), int(im_.height * min(1, 1000 / im_.width)))); q_ = (im_, (W - im_.width) // 2, int(FB[1] + FB[3] * 1.95))
                         if q_ is None: print('карточка: места нет, пропуск', k); q_ = (None, 0, 0)
                         pc, x_, y_ = q_
