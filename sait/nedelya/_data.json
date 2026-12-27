@@ -1,0 +1,39 @@
+{
+ "day": "2026-12-27",
+ "title": "Бензин, магазины и дороги, что важно до 3 января",
+ "budet": [
+  {
+   "d": "30 декабря",
+   "t": "Тем, кто поедет на праздники на машине, лучше успеть до 16 часов, иначе до 22 часов можно застрять в больших пробках"
+  },
+  {
+   "d": "31 декабря",
+   "t": "Всем, кто накрывает новогодний стол, за продуктами в Mercadona и Consum надо успеть до 18 часов, а 1 января в Mercadona уже не попасть"
+  },
+  {
+   "d": "1 января",
+   "t": "Водители на бензине заплатят где-то на 3 € больше за бак в 50 литров, потому что скидка станет 15 центов за литр, а для дизеля в январе всё по-старому"
+  },
+  {
+   "d": "1 января",
+   "t": "Тем, кто заказывает еду через Glovo, Uber Eats или Just Eat, доставки можно не дождаться, потому что курьеры бастуют до 9 утра 2 января"
+  }
+ ],
+ "bylo": [
+  {
+   "slug": "2026-12-22-kongress-utverdil-rost-pensiy-na-3-5-v-2027-godu",
+   "t": "Конгресс утвердил рост пенсий на 3,5% в 2027 году, поэтому с января пенсионеры будут получать немножко больше"
+  },
+  {
+   "slug": "2026-12-24-iz-za-kiberataki-dgt-prodlila-sroki-po-shtrafam-i-voditelski",
+   "t": "После кибератаки дорожная служба ДГТ продлила сроки по штрафам, правам и оформлению машин, так что у водителей появилось больше времени"
+  },
+  {
+   "slug": "2026-12-25-turisticheskie-kvartiry-teper-s-nds-10-s-nedeli-za-700-eto-7",
+   "t": "Туристические квартиры теперь сдают с НДС 10%, поэтому семья, которая снимает жильё на неделю за 700 €, доплатит ещё 70 €"
+  }
+ ],
+ "img": "/novosti/img/2026-12-22-kongress-utverdil-rost-pensiy-na-3-5-v-2027-godu.jpg",
+ "ist": "30 декабря | https://www.eleconomista.es/motor/noticias/14037501/12/26/la-dgt-alerta-de-los-dias-y-horas-con-mas-atascos-en-navidad-y-de-dos-nuevas-normas-que-afectan-a-los-conductores.html | https://www.dgt.es/comunicacion/notas-de-prensa/20261217-operacion-especial-navidad-2026-2027/\n31 декабря | https://www.democrata.es/actualidad/horario-mercadona-31-diciembre-2026-nochevieja/ | https://mapalocal.es/actualidad/supermercados-abiertos-navidad-2026-horarios-mercadona-lidl-carrefour/\n1 января | https://donporque.com/gasolina-enero-2027-rebaja-cuanto-sube/ | https://www.eldiariodemadrid.es/economia/descuentos-gasolina-diesel-enero-2027-bono-social-ayudas/20261221172234150076.html\n1 января | https://www.eldebate.com/economia/20261225/riders-huelga-primera-vez-este-viernes-reclamar-mejoras-laborales_495234.html | https://www.eldiario.es/economia/primera-huelga-riders-espana-ccoo-llama-parar-25-diciembre-1-enero_1_13729239.html",
+ "pereshli": "Перешлите этот пост тем, кто едет к родным на Новый год или ещё не купил продукты к столу"
+}
