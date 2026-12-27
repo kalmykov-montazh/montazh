@@ -1,44 +1,18 @@
 {
- "obnovleno": "2026-12-27T20:53Z",
+ "obnovleno": "2026-12-27T21:08Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 4 свежих",
-  "RTVE: 1 подходящих из 46 свежих",
-  "El País: 0 подходящих из 2 свежих",
-  "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 1 подходящих из 15 свежих",
-  "Europa Press: 0 подходящих из 0 свежих",
+  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "EFE: 0 подходящих из 0 свежих",
+  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "RTVE: 0 подходящих из 0 свежих",
+  "El País: 0 подходящих из 1 свежих",
+  "El Mundo: 0 подходящих из 2 свежих",
+  "20minutos: 0 подходящих из 10 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
-  {
-   "tema": "Muere en la guerra a los 29 años el atleta ucraniano Víktor Solianov, uno de los mejores especialistas del país en vallas",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-27T14:57Z",
-   "poslednee": "2026-12-27T16:21Z",
-   "ssylki": [
-    "https://www.20minutos.es/deportes/muere-los-29-anos-viktor-solianov-campeon-ucraniano-atletismo-tras-un-ataque-ruso_7078070_0.html",
-    "https://www.elmundo.es/deportes/2026/12/27/6b313af1e9cf4a2d438b458a.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Muere a los 29 años Viktor Solianov, campeón ucraniano de atletismo, tras un ataque ruso",
-     "ssylka": "https://www.20minutos.es/deportes/muere-los-29-anos-viktor-solianov-campeon-ucraniano-atletismo-tras-un-ataque-ruso_7078070_0.html",
-     "vremya": "2026-12-27T14:57Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Muere en la guerra a los 29 años el atleta ucraniano Víktor Solianov, uno de los mejores especialistas del país en vallas",
-     "ssylka": "https://www.elmundo.es/deportes/2026/12/27/6b313af1e9cf4a2d438b458a.html",
-     "vremya": "2026-12-27T16:21Z"
-    }
-   ]
-  },
   {
    "tema": "Fujimori anuncia subsidio de combustible también para los transportistas fluviales - EFE - Agencia de noticias",
    "izdaniy": 1,
@@ -145,24 +119,37 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-27T14:57Z",
+   "pervoe": "2026-12-27T16:23Z",
    "poslednee": "2026-12-27T16:23Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbU1meGNVOFBIemVlb0tIVDJfd2EyajloQ1JhWlZFSHg5OVVWNmJOUG5LMmZvWWRUMzdpWDRZVzQwS3A5dXI0elI4Z3RhOTNvY0dJVnJfeW1RS0ZPTTF0U2pPdFJoclF2WVE?oc=5",
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOWlSZXA2dGFWd3JsMFBGRjBxNy05VXFaNTF1N3NzekRUS1gyWHBIX1owUGF3TTY1RWZQNVpSUTdxVkpjd1JYOEszQk9tWkpyNXZ4T29halg1ZENHeTVjVC05ZG1jVzNOMmV6T19maFlCQVUtZVhqYmtINmZKbFNmeE1BQmo2S3NvYk03ZlpYX3FUUWF4TDRQOU5NZlpJLUluVlhaNG1BczJnQlRNZEZ6Y2JRdVdkaTVlZ213cUsxUHpWaF85SU9WaGUxRk9Ia25E?oc=5"
    ],
    "zametki": [
     {
      "izd": "RTVE",
-     "zagolovok": "Elecciones presidenciales - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbU1meGNVOFBIemVlb0tIVDJfd2EyajloQ1JhWlZFSHg5OVVWNmJOUG5LMmZvWWRUMzdpWDRZVzQwS3A5dXI0elI4Z3RhOTNvY0dJVnJfeW1RS0ZPTTF0U2pPdFJoclF2WVE?oc=5",
-     "vremya": "2026-12-27T14:57Z"
-    },
-    {
-     "izd": "RTVE",
      "zagolovok": "La Lista de Estudiantes busca consagrar el cambio político en Serbia en las elecciones presidenciales - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOWlSZXA2dGFWd3JsMFBGRjBxNy05VXFaNTF1N3NzekRUS1gyWHBIX1owUGF3TTY1RWZQNVpSUTdxVkpjd1JYOEszQk9tWkpyNXZ4T29halg1ZENHeTVjVC05ZG1jVzNOMmV6T19maFlCQVUtZVhqYmtINmZKbFNmeE1BQmo2S3NvYk03ZlpYX3FUUWF4TDRQOU5NZlpJLUluVlhaNG1BczJnQlRNZEZ6Y2JRdVdkaTVlZ213cUsxUHpWaF85SU9WaGUxRk9Ia25E?oc=5",
      "vremya": "2026-12-27T16:23Z"
+    }
+   ]
+  },
+  {
+   "tema": "Muere en la guerra a los 29 años el atleta ucraniano Víktor Solianov, uno de los mejores especialistas del país en vallas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-27T16:21Z",
+   "poslednee": "2026-12-27T16:21Z",
+   "ssylki": [
+    "https://www.elmundo.es/deportes/2026/12/27/6b313af1e9cf4a2d438b458a.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Muere en la guerra a los 29 años el atleta ucraniano Víktor Solianov, uno de los mejores especialistas del país en vallas",
+     "ssylka": "https://www.elmundo.es/deportes/2026/12/27/6b313af1e9cf4a2d438b458a.html",
+     "vremya": "2026-12-27T16:21Z"
     }
    ]
   },
