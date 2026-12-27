@@ -1,16 +1,44 @@
 {
- "obnovleno": "2026-12-27T16:29Z",
+ "obnovleno": "2026-12-27T16:45Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 1 подходящих из 12 свежих",
-  "RTVE: 1 подходящих из 47 свежих",
-  "El País: 0 подходящих из 2 свежих",
-  "El Mundo: 1 подходящих из 3 свежих",
-  "20minutos: 8 подходящих из 17 свежих",
+  "RTVE: 3 подходящих из 60 свежих",
+  "El País: 0 подходящих из 1 свежих",
+  "El Mundo: 1 подходящих из 5 свежих",
+  "20minutos: 7 подходящих из 19 свежих",
   "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Alertan de la desaparición de una patera con hasta 12 personas a bordo que viajaba rumbo a Baleares",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-27T14:05Z",
+   "poslednee": "2026-12-27T16:37Z",
+   "ssylki": [
+    "https://www.europapress.es/illes-balears/noticia-alertan-desaparicion-patera-cinco-12-personas-rumbo-baleares-20261227150533.html",
+    "https://www.20minutos.es/baleares/alertan-desaparicion-una-patera-con-hasta-12-personas-bordo-que-viajaba-rumbo-baleares_7078087_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Alertan de la desaparición de una patera con entre cinco y 12 personas rumbo a Baleares",
+     "ssylka": "https://www.europapress.es/illes-balears/noticia-alertan-desaparicion-patera-cinco-12-personas-rumbo-baleares-20261227150533.html",
+     "vremya": "2026-12-27T14:05Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Alertan de la desaparición de una patera con hasta 12 personas a bordo que viajaba rumbo a Baleares",
+     "ssylka": "https://www.20minutos.es/baleares/alertan-desaparicion-una-patera-con-hasta-12-personas-bordo-que-viajaba-rumbo-baleares_7078087_0.html",
+     "vremya": "2026-12-27T16:37Z"
+    }
+   ]
+  },
   {
    "tema": "Muere en la guerra a los 29 años el atleta ucraniano Víktor Solianov, uno de los mejores especialistas del país en vallas",
    "izdaniy": 2,
@@ -36,6 +64,33 @@
      "zagolovok": "Muere en la guerra a los 29 años el atleta ucraniano Víktor Solianov, uno de los mejores especialistas del país en vallas",
      "ssylka": "https://www.elmundo.es/deportes/2026/12/27/6b313af1e9cf4a2d438b458a.html",
      "vremya": "2026-12-27T16:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Lista de Estudiantes busca consagrar el cambio político en Serbia en las elecciones presidenciales - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-27T14:57Z",
+   "poslednee": "2026-12-27T16:23Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbU1meGNVOFBIemVlb0tIVDJfd2EyajloQ1JhWlZFSHg5OVVWNmJOUG5LMmZvWWRUMzdpWDRZVzQwS3A5dXI0elI4Z3RhOTNvY0dJVnJfeW1RS0ZPTTF0U2pPdFJoclF2WVE?oc=5",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOWlSZXA2dGFWd3JsMFBGRjBxNy05VXFaNTF1N3NzekRUS1gyWHBIX1owUGF3TTY1RWZQNVpSUTdxVkpjd1JYOEszQk9tWkpyNXZ4T29halg1ZENHeTVjVC05ZG1jVzNOMmV6T19maFlCQVUtZVhqYmtINmZKbFNmeE1BQmo2S3NvYk03ZlpYX3FUUWF4TDRQOU5NZlpJLUluVlhaNG1BczJnQlRNZEZ6Y2JRdVdkaTVlZ213cUsxUHpWaF85SU9WaGUxRk9Ia25E?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Elecciones presidenciales - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbU1meGNVOFBIemVlb0tIVDJfd2EyajloQ1JhWlZFSHg5OVVWNmJOUG5LMmZvWWRUMzdpWDRZVzQwS3A5dXI0elI4Z3RhOTNvY0dJVnJfeW1RS0ZPTTF0U2pPdFJoclF2WVE?oc=5",
+     "vremya": "2026-12-27T14:57Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "La Lista de Estudiantes busca consagrar el cambio político en Serbia en las elecciones presidenciales - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOWlSZXA2dGFWd3JsMFBGRjBxNy05VXFaNTF1N3NzekRUS1gyWHBIX1owUGF3TTY1RWZQNVpSUTdxVkpjd1JYOEszQk9tWkpyNXZ4T29halg1ZENHeTVjVC05ZG1jVzNOMmV6T19maFlCQVUtZVhqYmtINmZKbFNmeE1BQmo2S3NvYk03ZlpYX3FUUWF4TDRQOU5NZlpJLUluVlhaNG1BczJnQlRNZEZ6Y2JRdVdkaTVlZ213cUsxUHpWaF85SU9WaGUxRk9Ia25E?oc=5",
+     "vremya": "2026-12-27T16:23Z"
     }
    ]
   },
@@ -127,6 +182,26 @@
    ]
   },
   {
+   "tema": "Problemas informáticos de la DGT - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-27T15:30Z",
+   "poslednee": "2026-12-27T15:30Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV3hyc0hlTmFpZnJvVnJGeVpmcUQwdU5QSjNzVUowU2c4alUwZURQekd5M3c3azc1Qi1JSVI5NE5ld1lJZEFTTGRnQkVwNWtMMVlmbE5OMWxobDVoXzl4alVwcWUtM2ppZTJLTFZLVHh5VXJGRXhMc09abGRiellnOVp3OUVyYzFqdDhZNkgxbnNVaTlTQjhxYw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Problemas informáticos de la DGT - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV3hyc0hlTmFpZnJvVnJGeVpmcUQwdU5QSjNzVUowU2c4alUwZURQekd5M3c3azc1Qi1JSVI5NE5ld1lJZEFTTGRnQkVwNWtMMVlmbE5OMWxobDVoXzl4alVwcWUtM2ppZTJLTFZLVHh5VXJGRXhMc09abGRiellnOVp3OUVyYzFqdDhZNkgxbnNVaTlTQjhxYw?oc=5",
+     "vremya": "2026-12-27T15:30Z"
+    }
+   ]
+  },
+  {
    "tema": "El Gobierno camerunés confirma 21 muertos en la estampida previa al concierto de un rapero - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -147,26 +222,6 @@
    ]
   },
   {
-   "tema": "Elecciones presidenciales - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-27T14:57Z",
-   "poslednee": "2026-12-27T14:57Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbU1meGNVOFBIemVlb0tIVDJfd2EyajloQ1JhWlZFSHg5OVVWNmJOUG5LMmZvWWRUMzdpWDRZVzQwS3A5dXI0elI4Z3RhOTNvY0dJVnJfeW1RS0ZPTTF0U2pPdFJoclF2WVE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Elecciones presidenciales - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbU1meGNVOFBIemVlb0tIVDJfd2EyajloQ1JhWlZFSHg5OVVWNmJOUG5LMmZvWWRUMzdpWDRZVzQwS3A5dXI0elI4Z3RhOTNvY0dJVnJfeW1RS0ZPTTF0U2pPdFJoclF2WVE?oc=5",
-     "vremya": "2026-12-27T14:57Z"
-    }
-   ]
-  },
-  {
    "tema": "\"No hemos podido entregar tu paquete\": la Guardia Civil alerta de una estafa que puede amargarte las compras de Navidad",
    "izdaniy": 1,
    "izdaniya": [
@@ -183,26 +238,6 @@
      "zagolovok": "\"No hemos podido entregar tu paquete\": la Guardia Civil alerta de una estafa que puede amargarte las compras de Navidad",
      "ssylka": "https://www.20minutos.es/nacional/no-hemos-podido-entregar-tu-paquete-guardia-civil-alerta-una-estafa-que-puede-amargarte-las-compras-navidad_7078063_0.html",
      "vremya": "2026-12-27T14:39Z"
-    }
-   ]
-  },
-  {
-   "tema": "Alertan de la desaparición de una patera con entre cinco y 12 personas rumbo a Baleares",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-27T14:05Z",
-   "poslednee": "2026-12-27T14:05Z",
-   "ssylki": [
-    "https://www.europapress.es/illes-balears/noticia-alertan-desaparicion-patera-cinco-12-personas-rumbo-baleares-20261227150533.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Alertan de la desaparición de una patera con entre cinco y 12 personas rumbo a Baleares",
-     "ssylka": "https://www.europapress.es/illes-balears/noticia-alertan-desaparicion-patera-cinco-12-personas-rumbo-baleares-20261227150533.html",
-     "vremya": "2026-12-27T14:05Z"
     }
    ]
   },
