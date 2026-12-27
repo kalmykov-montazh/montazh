@@ -1,16 +1,64 @@
 {
- "obnovleno": "2026-12-27T16:05Z",
+ "obnovleno": "2026-12-27T16:25Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 10 свежих",
-  "RTVE: 1 подходящих из 57 свежих",
+  "EFE: 1 подходящих из 11 свежих",
+  "RTVE: 1 подходящих из 61 свежих",
   "El País: 0 подходящих из 2 свежих",
-  "El Mundo: 0 подходящих из 0 свежих",
-  "20minutos: 7 подходящих из 16 свежих",
-  "Europa Press: 1 подходящих из 2 свежих",
+  "El Mundo: 1 подходящих из 3 свежих",
+  "20minutos: 8 подходящих из 17 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Muere en la guerra a los 29 años el atleta ucraniano Víktor Solianov, uno de los mejores especialistas del país en vallas",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-27T14:57Z",
+   "poslednee": "2026-12-27T16:21Z",
+   "ssylki": [
+    "https://www.20minutos.es/deportes/muere-los-29-anos-viktor-solianov-campeon-ucraniano-atletismo-tras-un-ataque-ruso_7078070_0.html",
+    "https://www.elmundo.es/deportes/2026/12/27/6b313af1e9cf4a2d438b458a.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Muere a los 29 años Viktor Solianov, campeón ucraniano de atletismo, tras un ataque ruso",
+     "ssylka": "https://www.20minutos.es/deportes/muere-los-29-anos-viktor-solianov-campeon-ucraniano-atletismo-tras-un-ataque-ruso_7078070_0.html",
+     "vremya": "2026-12-27T14:57Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Muere en la guerra a los 29 años el atleta ucraniano Víktor Solianov, uno de los mejores especialistas del país en vallas",
+     "ssylka": "https://www.elmundo.es/deportes/2026/12/27/6b313af1e9cf4a2d438b458a.html",
+     "vremya": "2026-12-27T16:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Aemet activa avisos por fuertes vientos en tres comunidades este lunes, con rachas superiores a los 70 km/h",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-27T16:01Z",
+   "poslednee": "2026-12-27T16:01Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/aemet-activa-avisos-por-fuertes-vientos-tres-comunidades-este-lunes-con-rachas-superiores-los-70-km-h_7078077_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La Aemet activa avisos por fuertes vientos en tres comunidades este lunes, con rachas superiores a los 70 km/h",
+     "ssylka": "https://www.20minutos.es/nacional/aemet-activa-avisos-por-fuertes-vientos-tres-comunidades-este-lunes-con-rachas-superiores-los-70-km-h_7078077_0.html",
+     "vremya": "2026-12-27T16:01Z"
+    }
+   ]
+  },
   {
    "tema": "El PSOE acusa al PP de querer \"amordazar\" a la oposición por recortar recursos en el Congreso de los Diputados",
    "izdaniy": 1,
@@ -114,26 +162,6 @@
      "izd": "RTVE",
      "zagolovok": "Elecciones presidenciales - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbU1meGNVOFBIemVlb0tIVDJfd2EyajloQ1JhWlZFSHg5OVVWNmJOUG5LMmZvWWRUMzdpWDRZVzQwS3A5dXI0elI4Z3RhOTNvY0dJVnJfeW1RS0ZPTTF0U2pPdFJoclF2WVE?oc=5",
-     "vremya": "2026-12-27T14:57Z"
-    }
-   ]
-  },
-  {
-   "tema": "Muere a los 29 años Viktor Solianov, campeón ucraniano de atletismo, tras un ataque ruso",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-27T14:57Z",
-   "poslednee": "2026-12-27T14:57Z",
-   "ssylki": [
-    "https://www.20minutos.es/deportes/muere-los-29-anos-viktor-solianov-campeon-ucraniano-atletismo-tras-un-ataque-ruso_7078070_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Muere a los 29 años Viktor Solianov, campeón ucraniano de atletismo, tras un ataque ruso",
-     "ssylka": "https://www.20minutos.es/deportes/muere-los-29-anos-viktor-solianov-campeon-ucraniano-atletismo-tras-un-ataque-ruso_7078070_0.html",
      "vremya": "2026-12-27T14:57Z"
     }
    ]
@@ -275,46 +303,6 @@
      "zagolovok": "España rural - Vivienda y notarios - 27/12/26 - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVXczQ0dxSGZHQzZMTmd2ZVpKS1ZqRmFaeWdELVJ0aHlvSGlJVEFac1V0R2UyTndRVHNuMlNid3pvNUViX1dSallMenBzT3RnalNXNk5YYktFWV9KZ1lwSF95S2xKLTBMaERmZVc0d251Ty1Yb3NOYlI4WnV4dUJNYW8tVnR4d1dp?oc=5",
      "vremya": "2026-12-27T11:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "Pujanza industrial y laboral en un año lastrado por el déficit de vivienda y eléctrico - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-27T10:17Z",
-   "poslednee": "2026-12-27T10:17Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSTZXS1NlYVpOb0pmc0puNkc1elQweTE4NmpXZVJzLWpQR0hWR09SaWJYMmxHTVp1dHFvXzFxZnRqZ2R2UWRoeHBuc0wzUVR2WnlWOHdUYl9Jek5KR3lTYmtKeExGVzBmcElNUFhWTzJjUXhiT2NMTlNKLUNKaUFRVjd5QzRZODhHWlZqRV82WFRocmxFdnJTMDc4ZElxNV9XMHVOOVdNb3FCdG84dWoza1p2ZnBMM2RUalN6aXR0VQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Pujanza industrial y laboral en un año lastrado por el déficit de vivienda y eléctrico - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSTZXS1NlYVpOb0pmc0puNkc1elQweTE4NmpXZVJzLWpQR0hWR09SaWJYMmxHTVp1dHFvXzFxZnRqZ2R2UWRoeHBuc0wzUVR2WnlWOHdUYl9Jek5KR3lTYmtKeExGVzBmcElNUFhWTzJjUXhiT2NMTlNKLUNKaUFRVjd5QzRZODhHWlZqRV82WFRocmxFdnJTMDc4ZElxNV9XMHVOOVdNb3FCdG84dWoza1p2ZnBMM2RUalN6aXR0VQ?oc=5",
-     "vremya": "2026-12-27T10:17Z"
-    }
-   ]
-  },
-  {
-   "tema": "Eisenkot promete \"tolerancia cero\" tras las nuevas protestas contra su gobierno en Israel - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-27T10:07Z",
-   "poslednee": "2026-12-27T10:07Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV0Y1eWRHTUw1dFA0TlFaeTVXLWlTZHcxd1FJSEFDbG56Y0l6ZUQzaUtOdFJHWEg1SHhOMWg0WlhUNExla1NoSHpOLTZSZnJzTkxnUkUwZHEyVWpBanB3R0FCaS0zaGlUMWdkbW1hSzVIN1Y5UWN3bEdranFxNWljVVdfRU0?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Eisenkot promete \"tolerancia cero\" tras las nuevas protestas contra su gobierno en Israel - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV0Y1eWRHTUw1dFA0TlFaeTVXLWlTZHcxd1FJSEFDbG56Y0l6ZUQzaUtOdFJHWEg1SHhOMWg0WlhUNExla1NoSHpOLTZSZnJzTkxnUkUwZHEyVWpBanB3R0FCaS0zaGlUMWdkbW1hSzVIN1Y5UWN3bEdranFxNWljVVdfRU0?oc=5",
-     "vremya": "2026-12-27T10:07Z"
     }
    ]
   }
