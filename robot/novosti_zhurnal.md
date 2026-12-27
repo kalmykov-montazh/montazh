@@ -136,3 +136,4 @@
 - 27.12 09:20 | экономика ek1: 1 пост(ов): Аренду в 2027 году можно поднять максимум на 2% за год | FB5 да, выйдет 27.12 14:20 | проверка: скрипт чисто
 - 27.12 12:42 | календарь забастовок: проверен, записей 6, изменилось: barcelona-security, saerco-atc, barajas-baggage, road-january
 - 27.12 12:42 | EN/ES: EN обновил «Spain weather and flights 27 to 29 December: strong wind, snow, fog and possible DANA» / ES обновил «Vuelo cancelado por viento, niebla o nieve en España hoy: qué te debe la aerolínea» | проверка: скрипт чисто
+- 27.12 13:23 | экономика ek2: 2 пост(ов): Euríbor за декабрь около 3,328% годовых, ипотека может подорожать на 85 € в месяц / С 1 января бензин может подорожать примерно на 6 центов за литр | FB5 нет | проверка: скрипт чисто
