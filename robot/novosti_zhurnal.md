@@ -137,3 +137,4 @@
 - 27.12 12:42 | календарь забастовок: проверен, записей 6, изменилось: barcelona-security, saerco-atc, barajas-baggage, road-january
 - 27.12 12:42 | EN/ES: EN обновил «Spain weather and flights 27 to 29 December: strong wind, snow, fog and possible DANA» / ES обновил «Vuelo cancelado por viento, niebla o nieve en España hoy: qué te debe la aerolínea» | проверка: скрипт чисто
 - 27.12 13:23 | экономика ek2: 2 пост(ов): Euríbor за декабрь около 3,328% годовых, ипотека может подорожать на 85 € в месяц / С 1 января бензин может подорожать примерно на 6 центов за литр | FB5 нет | проверка: скрипт чисто
+- 27.12 16:45 | вечер | 📄 27 декабря: На въезде в Сеуту просят показать больше 1 000 €, даже с визой | Сеута, документы | кошелёк, сколько денег готовить гостю из-за границы, расчёт для двоих родителей | пункты 3 и 4 (спорная тема, Сеута) | The Olive Press, Infobae, OKdiario, La Bandera, El Español | знаков 2097 | проверка: скрипт чисто
