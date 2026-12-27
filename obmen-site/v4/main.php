@@ -23,14 +23,14 @@ $ny = (int)date('n') === 1 && (int)date('j') === 1 ? (int)date('Y') : (int)date(
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title><?= $r ? '$ ' . og_num($r['USD']['buy'], 'USD') . ' / ' . og_num($r['USD']['sell'], 'USD') . ' — ' : '' ?><?= og_t('Обмін валют Харків на Гагаріна: курс долара, євро, злотого', 'Обмен валют Харьков на Гагарина: курс доллара, евро, злотого') ?></title>
-<meta name="description" content="Обмін валют у Харкові на Гагаріна, 41/2: курс долара, євро і злотого онлайн, оптові курси від $500. Щодня 09:00–18:45, окрема кімната, паркування">
+<meta name="description" content="<?= og_t('Обмін валют у Харкові на Гагаріна, 41/2: курс долара, євро і злотого онлайн, вигідніший курс від $500. Щодня 09:00–18:45, окрема кімната, паркування', 'Обмен валют в Харькове на Гагарина, 41/2: курс доллара, евро и злотого онлайн, более выгодный курс от $500. Ежедневно 09:00–18:45, отдельная комната, парковка') ?>">
 <link rel="canonical" href="https://obmen-gagarina.site/">
 <link rel="alternate" hreflang="uk" href="https://obmen-gagarina.site/">
 <link rel="alternate" hreflang="ru" href="https://obmen-gagarina.site/ru/">
 <link rel="alternate" hreflang="x-default" href="https://obmen-gagarina.site/">
 <meta name="google-site-verification" content="wafhROsnIe6nnw7P6noEa4XRCxk7DatYYnuSHOyoo10" />
 <meta property="og:title" content="Обмін валют Харків на Гагаріна: курс долара, євро, злотого">
-<meta property="og:description" content="Курс долара, євро і злотого онлайн. Оптові курси від $500. Щодня 09:00–18:45">
+<meta property="og:description" content="<?= og_t('Курс долара, євро і злотого онлайн. Вигідніший курс від $500. Щодня 09:00–18:45', 'Курс доллара, евро и злотого онлайн. Более выгодный курс от $500. Ежедневно 09:00–18:45') ?>">
 <meta property="og:url" content="https://obmen-gagarina.site/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="<?= $og ?>">
