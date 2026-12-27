@@ -171,3 +171,4 @@ main>section,main>.chart{margin-top:36px}.sec-alt{padding:36px 0}.sec-alt+sectio
 @media(min-width:2500px){body{zoom:1.3}}@media(min-width:3000px){body{zoom:1.5}}@media(min-width:3500px){body{zoom:1.75}}@media(min-width:4200px){body{zoom:2.1}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pc{transition:none}}
 @media(min-width:1000px){.af{display:inline}.as{display:none}}
+.vid{border-top:1px solid var(--soft);margin-top:12px}.vid video{display:block;width:100%;max-width:300px;height:auto;margin:4px auto 12px;border-radius:6px;background:var(--alt)}

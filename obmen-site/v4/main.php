@@ -61,6 +61,7 @@ $ny = (int)date('n') === 1 && (int)date('j') === 1 ? (int)date('Y') : (int)date(
 <li><?= og_ico('phone') ?><p><a href="tel:<?= OG_TEL1 ?>">+380 50 313 00 02</a><a href="tel:<?= OG_TEL2 ?>">+380 68 458 00 02</a></p></li>
 <li><?= og_ico('clock') ?><p><b>Щодня 09:00–18:45</b><span>Без вихідних, зачинено лише 1 січня</span></p></li></ul>
 <?php og_write(); ?>
+<details class="vid"><summary data-noi18n="1"><?= og_t('Відео: як нас знайти, 10 секунд', 'Видео: как нас найти, 10 секунд') ?></summary><video controls playsinline muted preload="none" width="720" height="1280" poster="/foto/yak-nas-znaity.jpg" src="/foto/yak-nas-znaity.mp4"></video></details>
 <div class="map" data-src="https://www.openstreetmap.org/export/embed.html?bbox=36.2494%2C49.9737%2C36.2594%2C49.9787&amp;layer=mapnik&amp;marker=49.9762605%2C36.25439733"></div>
 <a class="btn line" href="https://www.google.com/maps/dir/?api=1&amp;destination=49.9762605,36.25439733" target="_blank" rel="noopener"><?= og_ico('navigation') ?><span>Прокласти маршрут</span></a></div>
 </section>
