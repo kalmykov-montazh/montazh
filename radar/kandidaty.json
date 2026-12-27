@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-27T17:05Z",
+ "obnovleno": "2026-12-27T17:26Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 14 свежих",
-  "RTVE: 3 подходящих из 72 свежих",
+  "EFE: 0 подходящих из 12 свежих",
+  "RTVE: 3 подходящих из 69 свежих",
   "El País: 0 подходящих из 1 свежих",
   "El Mundo: 1 подходящих из 6 свежих",
-  "20minutos: 7 подходящих из 18 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "20minutos: 7 подходящих из 19 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -298,26 +298,6 @@
      "zagolovok": "Las elecciones presidenciales serbias discurren sin incidentes graves y con muy baja participación - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JUm1FeWhRVnBDdU5hckloLW5QSllPVXc4NFJHMmhyYUxUdDFOOUlnczRJYk9IdkdIc1pQWkJwTHdFSEI3V0dVVk90dG5Ub3FYb01vaEtsR1BhU2k3emNsUkc4X0FTRXdscEs1VlRGNGlaTEd4NFlMRVJiWnJ6UQ?oc=5",
      "vremya": "2026-12-27T11:45Z"
-    }
-   ]
-  },
-  {
-   "tema": "Mónica García alerta sobre la incidencia de la gripe: \"Se prevé que se alcance el pico en un par de semanas\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-27T11:09Z",
-   "poslednee": "2026-12-27T11:09Z",
-   "ssylki": [
-    "https://www.20minutos.es/salud/monica-garcia-alerta-sobre-incidencia-gripe-espana-se-preve-que-se-alcance-pico-un-par-semanas_7078010_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Mónica García alerta sobre la incidencia de la gripe: \"Se prevé que se alcance el pico en un par de semanas\"",
-     "ssylka": "https://www.20minutos.es/salud/monica-garcia-alerta-sobre-incidencia-gripe-espana-se-preve-que-se-alcance-pico-un-par-semanas_7078010_0.html",
-     "vremya": "2026-12-27T11:09Z"
     }
    ]
   }
