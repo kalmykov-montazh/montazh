@@ -1,30 +1,30 @@
-title: Vuelo cancelado por niebla, viento o nieve en España: qué te debe la aerolínea
-description: Avisos naranjas desde el domingo 27 y posible DANA. Qué hacer con tu viaje y qué tiene que darte la aerolínea si el mal tiempo cancela tu vuelo.
+title: Vuelo cancelado por viento, niebla o nieve en España hoy: qué te debe la aerolínea
+description: Frente frío el 27 de diciembre, con viento fuerte, nieve y niebla, y posible DANA después. Qué hacer con tu vuelo o tu viaje en coche.
 date: 2026-12-26
 tema: Travel
 kind: news
-cta: flights, hotels, claim
+cta: flights, hotels, car
+updated: 2026-12-27
 ---
-Si viajas entre el domingo 27 y el martes 29 de diciembre, revisa tu vuelo o tu ferry antes de salir de casa y deja margen para los enlaces. Este sábado un avión de Iberia que volaba de Madrid a San Sebastián acabó en Bilbao por la niebla, y para los próximos días se esperan viento fuerte, mala mar y nieve en la montaña.
+Un frente frío trae este domingo 27 de diciembre viento fuerte, un descenso de las temperaturas y nieve en las montañas del norte. Si vuelas, mira el estado de tu vuelo en la aplicación de la aerolínea antes de salir de casa y, si tienes una conexión muy justa, pregunta por otro vuelo. Si viajas en coche por zonas altas, intenta salir con luz, calcula más tiempo o cambia al tren cuando haya uno para tu trayecto.
 
-Si te cancelan el vuelo, puedes pedir otro o recuperar tu dinero, y en trayectos cortos conviene mirar el tren o un coche de alquiler. Cuando decides esperar al siguiente avión, la compañía debe encargarse de tu comida y, si hace falta, del hotel, también con temporal.
+La AEMET mantiene avisos naranjas por viento y oleaje el 27 y el 28 de diciembre en zonas de Tarragona, Castellón, Girona y Menorca. Para hoy se prevén rachas de hasta 100 km/h en el interior de Tarragona y Castellón, y olas muy altas frente a la costa de Girona. También pueden soplar rachas muy fuertes en el valle del Ebro, los Pirineos y el norte de Baleares, así que confirma tu ferry si tienes uno reservado.
 
-La AEMET mantiene para el domingo y el lunes avisos de nivel naranja por viento y oleaje en Tarragona, Castellón, Girona y Menorca. En zonas interiores de Tarragona y Castellón las rachas del domingo pueden llegar a 100 km/h, y la nieve aparecerá a partir de unos 1.200 a 1.400 metros. Entre el lunes y el martes podría formarse una DANA, aunque por ahora es poco probable.
+La nieve se espera a partir de unos 1.100 a 1.400 metros. En el interior puede haber heladas y bancos de niebla, y la provincia de Zamora tiene aviso por niebla hasta el mediodía del lunes 28.
+
+Para el lunes 28 y el martes 29 hay más dudas. La AEMET vigila la posible formación de una DANA, una bolsa de aire frío en altura que puede dejar lluvias intensas, por lo que conviene revisar la previsión cada mañana.
 
 ## Qué significa para ti
 
-- Consulta la aplicación de tu aerolínea y la previsión la misma mañana del viaje
-- Guarda las facturas si pagas comida o alojamiento porque la compañía no te los ha dado
-- Si eliges el reembolso, la aerolínea tiene 7 días para pagarlo y no puede imponerte un bono
-- Con mal tiempo normalmente no se cobra la indemnización de 250 a 600 €. Para librarse de ella, la empresa tiene que demostrar que no podía evitar la cancelación con medidas razonables
-- Si vuelas desde Latinoamérica hacia España, las normas europeas te cubren cuando la aerolínea es de la Unión Europea. En las salidas desde España cubren con cualquier compañía
+Si cancelan tu vuelo, la aerolínea tiene que darte a elegir entre el reembolso y un transporte alternativo hasta tu destino. Mientras esperas otro vuelo, también debe ofrecerte comida y, si toca pasar la noche, alojamiento. Guarda los recibos de todo lo que pagues de tu bolsillo.
 
-En nuestra guía tienes [cuándo corresponde la indemnización por un vuelo retrasado o cancelado](/es/guias/vuelo-retrasado-indemnizacion-600-euros)
+Cuando la causa real es el mal tiempo, normalmente no corresponde la indemnización en dinero, aunque la asistencia se mantiene. Pide que te confirmen el motivo por escrito. En nuestra guía sobre la [indemnización por vuelo retrasado](/es/guias/vuelo-retrasado-indemnizacion-600-euros) puedes ver en qué casos se cobra.
+
+Antes de reservar por tu cuenta un hotel o un tren, revisa las condiciones de cancelación, porque la previsión y los horarios pueden cambiar en pocas horas
 
 Fuentes:
-- [Demócrata: derechos si cancelan tu vuelo por mal tiempo](https://www.democrata.es/actualidad/que-tiene-que-pagarte-la-aerolinea-si-cancela-tu-vuelo-por-niebla-nieve-o-mal-tiempo/)
-- [Andalucía Informa: lo que indica AESA](https://andaluciainforma.es/tramites/se-cancela-tu-vuelo-desde-malaga-o-sevilla-por-mal-tiempo-y-esto-puedes-exigir-a-la-aerolinea/)
-- [Estrella Digital: avisos naranjas de la AEMET](https://www.estrelladigital.es/espana/aemet-aviso-naranja-viento-100-kmh-nieve-dana-nochevieja-zonas-afectadas/20261226094015455702.html)
-- [Infobae: previsión del domingo](https://www.infobae.com/america/agencias/2026/12/26/el-domingo-estara-marcado-por-el-frio-las-lluvias-en-el-norte-y-fuertes-rachas-de-viento-en-varias-zonas-del-pais/)
-- [Demócrata: posible DANA antes de Nochevieja](https://democrata.es/actualidad/aemet-dana-nieve-nochevieja-2026)
-- [Noticias de Gipuzkoa: vuelo desviado por la niebla](https://noticiasdegipuzkoa.eus/sucesos/2026/12/26/niebla-obliga-desviar-bilbao-vuelo-11893070.html)
+[Estrella Digital, avisos naranjas de la AEMET y posible DANA](https://www.estrelladigital.es/espana/aemet-aviso-naranja-viento-100-kmh-nieve-dana-nochevieja-zonas-afectadas/20261226094015455702.html)
+[Ecoticias, el tiempo del 27 de diciembre](https://www.ecoticias.com/medio-ambiente/el-tiempo-hoy-domingo-27-diciembre-2026-aemet)
+[DxT Adaptado, viento y heladas del 27 de diciembre](https://dxtadaptado.com/aemet-frio-viento-domingo-27-diciembre-pirineos-sanabria/)
+[Aviso por niebla en Zamora](https://www.za49.es/provincia/no-ve-cien-metros-niebla-engelante-pone-aviso-meseta-zamora-hasta-mediodia_1_6146173.html)
+[Your Europe sobre los derechos de los pasajeros aéreos](https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_es.htm)
