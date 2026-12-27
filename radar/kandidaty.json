@@ -1,16 +1,36 @@
 {
- "obnovleno": "2026-12-27T11:02Z",
+ "obnovleno": "2026-12-27T11:22Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 1 подходящих из 15 свежих",
-  "RTVE: 2 подходящих из 94 свежих",
+  "RTVE: 1 подходящих из 100 свежих",
   "El País: 0 подходящих из 1 свежих",
-  "El Mundo: 0 подходящих из 1 свежих",
-  "20minutos: 0 подходящих из 14 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "El Mundo: 0 подходящих из 3 свежих",
+  "20minutos: 1 подходящих из 16 свежих",
+  "Europa Press: 1 подходящих из 12 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Mónica García alerta sobre la incidencia de la gripe: \"Se prevé que se alcance el pico en un par de semanas\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-27T11:09Z",
+   "poslednee": "2026-12-27T11:09Z",
+   "ssylki": [
+    "https://www.20minutos.es/salud/monica-garcia-alerta-sobre-incidencia-gripe-espana-se-preve-que-se-alcance-pico-un-par-semanas_7078010_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Mónica García alerta sobre la incidencia de la gripe: \"Se prevé que se alcance el pico en un par de semanas\"",
+     "ssylka": "https://www.20minutos.es/salud/monica-garcia-alerta-sobre-incidencia-gripe-espana-se-preve-que-se-alcance-pico-un-par-semanas_7078010_0.html",
+     "vremya": "2026-12-27T11:09Z"
+    }
+   ]
+  },
   {
    "tema": "Pujanza industrial y laboral en un año lastrado por el déficit de vivienda y eléctrico - EFE - Agencia de noticias",
    "izdaniy": 1,
@@ -48,6 +68,26 @@
      "zagolovok": "Eisenkot promete \"tolerancia cero\" tras las nuevas protestas contra su gobierno en Israel - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV0Y1eWRHTUw1dFA0TlFaeTVXLWlTZHcxd1FJSEFDbG56Y0l6ZUQzaUtOdFJHWEg1SHhOMWg0WlhUNExla1NoSHpOLTZSZnJzTkxnUkUwZHEyVWpBanB3R0FCaS0zaGlUMWdkbW1hSzVIN1Y5UWN3bEdranFxNWljVVdfRU0?oc=5",
      "vremya": "2026-12-27T10:07Z"
+    }
+   ]
+  },
+  {
+   "tema": "El precio medio del suelo urbano aumentó un 22,7% en el tercer trimestre, según Vivienda",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-27T10:00Z",
+   "poslednee": "2026-12-27T10:00Z",
+   "ssylki": [
+    "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-precio-medio-suelo-urbano-aumento-227-tercer-trimestre-vivienda-20261227110050.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El precio medio del suelo urbano aumentó un 22,7% en el tercer trimestre, según Vivienda",
+     "ssylka": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-precio-medio-suelo-urbano-aumento-227-tercer-trimestre-vivienda-20261227110050.html",
+     "vremya": "2026-12-27T10:00Z"
     }
    ]
   },
