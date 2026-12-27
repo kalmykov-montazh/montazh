@@ -416,19 +416,7 @@ def main():
         return None
     # КАДРИРОВАНИЕ (Евгений 22.12.2026 20:06, обязательно): ЛЁГКОЕ, только плавное увеличение и уменьшение кадра. ВЛЕВО-ВПРАВО НЕ ДВИГАТЬ, НЕ ТРЯСТИ, резких рывков нет. В старом montage.py было, в формат 97 не перенесли
     # точка опоры — макушка: голова растёт вниз, карточки над головой не задеваются
-    VOLNY = [(5, 1.09), (3, 1.0), (8, 1.12), (4, 1.0), (6, 1.08), (3, 1.0), (7, 1.11), (4, 1.0)]  # как в утверждённом montage.py
     KADR = CFG.get('kadr', 1) and FB is not None and not OKN and (BIG or CFG.get('kadr', 1) == 2)  # kadr=2 — съёмка в полный рост, лицо мелкое, но не в окошке
-    if KADR:
-        KAX, KAY = FB[0] + FB[2] / 2, max(0, FB[1] - FB[3] * 0.42)
-        KZ_ = [(T_BODY0, 1.0)]; _i = 0
-        while KZ_[-1][0] < T_TOTAL + 1: _d, _m = VOLNY[_i % len(VOLNY)]; KZ_.append((KZ_[-1][0] + _d, _m)); _i += 1
-        def kadr_z(t):
-            z = 1.0
-            for (t0, z0), (t1, z1) in zip(KZ_, KZ_[1:]):
-                if t0 <= t <= t1: z = z0 + (z1 - z0) * (0.5 - 0.5 * np.cos(np.pi * (t - t0) / (t1 - t0))); break
-            return float(min(z, 1.18))
-        print('кадрирование: волн', len(KZ_) - 1)
-    else: print('кадрирование: НЕТ (лицо мелкое или в окошке)')
     # ЗАГОЛОВОК В НАЧАЛЕ (Евгений 22.12.2026 20:19 «заголовок возвращай», обязательно): ролик начинается с живого лица — первые 2–3 с над головой две короткие строки из title и sub
     ZAG = None
     if T_BODY0 < 0.05 and CFG.get('zag', 1) and ''.join(CFG['hook_title']).strip():
@@ -444,6 +432,28 @@ def main():
         if k_z < 1: zi = zi.resize((int(zi.width * k_z), int(zi.height * k_z)), Image.LANCZOS)
         okz = okno(T_BODY0, T_BODY0 + 3); y_z = okz[1] + 40 if okz and okz[0] < 300 else max(48, top_ - 12 - zi.height - 20)  # окошко с лицом вверху — заголовок под ним (23.12.2026)
         ZAG = (rgba_from_pil(zi), (W - zi.width) // 2, y_z, z1); print('заголовок в начале: до', round(z1, 2), 'с, размер', zi.size, 'y', ZAG[2])
+    # СКОРОСТЬ И РАЗМАХ УТВЕРЖДЕНЫ (Евгений 27.12.2026 02:01: «фиксирую вот эту скорость кадрирования во всех шортсах»), НЕ МЕНЯТЬ. То же самое в narezka_longa/vid_lico.py.
+    # к лицу 2,1 с, к плашке 1,4 с; под заголовком 1.0, под плашкой 1.04, лицо 1.17. К появлению плашки голова уже уменьшилась. Пауза короче 3,5 с — приближаемся не до конца
+    if KADR:
+        KAX, KAY = FB[0] + FB[2] / 2, max(0, FB[1] - FB[3] * 0.42); ROST, SPAD = 2.1, 1.4; Z_ZAG, Z_PL, Z_LICO = 1.0, 1.04, 1.17
+        ev_ = [(x[0] - 0.25, x[1] + 0.25) for x in CFG['broll']] + ([(S['t'], S['t'] + S['dur'])] if S['dur'] > 0 else []) + [(T_END0, T_TOTAL + 9)]
+        z0_ = Z_ZAG if ZAG else Z_PL; kon_ = ZAG[3] if ZAG else T_BODY0; KZ_ = [(0, z0_)]; volny = 0
+        for (a_, b_) in sorted(ev_):
+            chast = max(1, int((a_ - kon_) // 8))  # плашек долго нет — вместо одной волны несколько, лицо не застывает
+            for i_ in range(chast):
+                n_, e_ = kon_ + (a_ - kon_) * i_ / chast, kon_ + (a_ - kon_) * (i_ + 1) / chast; g_ = e_ - n_
+                if g_ < 1.3: continue
+                d_ = min(1, g_ / (ROST + SPAD)); pik = Z_PL + (Z_LICO - Z_PL) * d_
+                KZ_ += [(n_, z0_), (n_ + ROST * d_, pik), (e_ - SPAD * d_, pik), (e_, Z_PL)]; z0_ = Z_PL; volny += 1
+            kon_ = max(kon_, b_)
+        KZ_.append((T_TOTAL + 9, z0_)); KZ_.sort(key=lambda q: q[0])
+        def kadr_z(t):
+            z = KZ_[-1][1]
+            for (t0, z0), (t1, z1) in zip(KZ_, KZ_[1:]):
+                if t0 <= t < t1: z = z0 + (z1 - z0) * (0.5 - 0.5 * np.cos(np.pi * (t - t0) / (t1 - t0))); break
+            return float(min(z * (1 + 0.0075 * (1 - np.cos(2 * np.pi * t / 9.5))), 1.19))
+        print('кадрирование: волн', volny, 'самый быстрый переход %.1f%% в секунду' % max(abs(kadr_z(q / 30 + 0.1) / kadr_z(q / 30) - 1) * 1000 for q in range(int(T_BODY0 * 30), int(T_TOTAL * 30))))
+    else: print('кадрирование: НЕТ (лицо мелкое или в окошке)')
     for fi in range(nfr):
         t = fi / FPS
         SPLIT = False

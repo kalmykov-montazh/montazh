@@ -7,7 +7,7 @@ spec={}
 for p in('/home/claude/spec.json',os.path.join(os.path.dirname(os.path.abspath(__file__)),'spec.json')):
     if os.path.exists(p): spec=json.load(open(p)).get(n,{}); break
 m=re.findall(r'кадрирование: волн (\d+)',L)
-if not(m and int(m[-1])>=3) and 'ОКОШКО на' not in L and spec.get('kadr',1): bad.append('нет КАДРИРОВАНИЯ')
+if not(m and int(m[-1])>=1) and 'ОКОШКО на' not in L and spec.get('kadr',1): bad.append('нет КАДРИРОВАНИЯ')
 if (spec.get('nohook') and spec.get('zag',1)) and 'заголовок в начале' not in L: bad.append('нет ЗАГОЛОВКА в начале')
 if 'плашка y' not in L: bad.append('нет рекламной ПЛАШКИ')
 if 'концовка плашка' not in L: bad.append('нет КОНЦОВКИ с плашкой')
