@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-27T12:22Z",
+ "obnovleno": "2026-12-27T12:43Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 10 свежих",
-  "RTVE: 2 подходящих из 73 свежих",
+  "EFE: 1 подходящих из 10 свежих",
+  "RTVE: 2 подходящих из 54 свежих",
   "El País: 0 подходящих из 1 свежих",
-  "El Mundo: 0 подходящих из 8 свежих",
-  "20minutos: 2 подходящих из 20 свежих",
+  "El Mundo: 0 подходящих из 7 свежих",
+  "20minutos: 2 подходящих из 21 свежих",
   "Europa Press: 2 подходящих из 7 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -48,6 +48,26 @@
      "zagolovok": "El PSOE replica a Feijóo que \"sonroja\" que pida educación tras años de \"insulto y bulo\" y abrir el Gobierno a Vox",
      "ssylka": "https://www.europapress.es/nacional/noticia-psoe-replica-feijoo-sonroja-pida-educacion-anos-insulto-bulo-abrir-gobierno-vox-20261227124945.html",
      "vremya": "2026-12-27T11:49Z"
+    }
+   ]
+  },
+  {
+   "tema": "Las elecciones presidenciales serbias discurren sin incidentes graves y con muy baja participación - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-27T11:45Z",
+   "poslednee": "2026-12-27T11:45Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JUm1FeWhRVnBDdU5hckloLW5QSllPVXc4NFJHMmhyYUxUdDFOOUlnczRJYk9IdkdIc1pQWkJwTHdFSEI3V0dVVk90dG5Ub3FYb01vaEtsR1BhU2k3emNsUkc4X0FTRXdscEs1VlRGNGlaTEd4NFlMRVJiWnJ6UQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Las elecciones presidenciales serbias discurren sin incidentes graves y con muy baja participación - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JUm1FeWhRVnBDdU5hckloLW5QSllPVXc4NFJHMmhyYUxUdDFOOUlnczRJYk9IdkdIc1pQWkJwTHdFSEI3V0dVVk90dG5Ub3FYb01vaEtsR1BhU2k3emNsUkc4X0FTRXdscEs1VlRGNGlaTEd4NFlMRVJiWnJ6UQ?oc=5",
+     "vremya": "2026-12-27T11:45Z"
     }
    ]
   },
