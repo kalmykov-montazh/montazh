@@ -55,6 +55,43 @@
    "_prim": "на главной юристы — отдельный большой блок <!--lw--> (tools/yuristy_build.py)"
   },
   {
+   "id": "perevodchik",
+   "foto": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=240&h=240&q=70",
+   "kategoriya": "yuristy",
+   "kicker": "Переводчик",
+   "flag": "ЛИЧНО В ВАЛЕНСИИ",
+   "title": "Перевод и сопровождение",
+   "text": "К врачу, в больницу, страховую, банк, школу и на прописку. Специалист сама врач по образованию и знает медицинские термины",
+   "chips": [
+    "Врач",
+    "Банк",
+    "Прописка",
+    "Школа"
+   ],
+   "button": "Оставить заявку →",
+   "href": "/perevodchik/?src=katalog",
+   "glavnaya": false,
+   "_prim": "28.12.2026 Анастасия, заявки ПЕР-N. В рекламу не ставить до слова Евгения"
+  },
+  {
+   "id": "diplom",
+   "foto": "https://images.unsplash.com/photo-1627556704302-624286467c65?auto=format&fit=crop&w=240&h=240&q=70",
+   "kategoriya": "yuristy",
+   "kicker": "Диплом",
+   "flag": "УДАЛЁННО, ИЗ ЛЮБОЙ СТРАНЫ",
+   "title": "Помощь с омологацией диплома",
+   "text": "Помогут собрать документы и правильно подать заявление, даже если вы ещё не в Испании. Специалист сама подтвердила здесь диплом врача",
+   "chips": [
+    "Документы",
+    "Проверка",
+    "Подача"
+   ],
+   "button": "Оставить заявку →",
+   "href": "/diplom/?src=katalog",
+   "glavnaya": false,
+   "_prim": "28.12.2026 Анастасия, заявки ДИП-N. В рекламу не ставить до слова Евгения"
+  },
+  {
    "id": "espanole",
    "foto": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=240&h=240&q=70",
    "kategoriya": "obuchenie",

@@ -5,13 +5,15 @@ tema: Documentos
 kind: guide
 alt_ru: podtverzhdenie-diploma-v-ispanii-2027
 alt_en: degree-recognition-spain-2027-homologacion
+updated: 2026-12-28
+mesto: 2026-12-15
 ---
 Mucha gente llega a España con una carrera terminada y pasa años trabajando en otra cosa porque nadie le explicó cómo reconocer su título. El trámite tiene fama de lento, pero en 2027 cambian las reglas y conviene conocerlas antes de empezar.
 
 El 28 de noviembre de 2026 el BOE publicó el Real Decreto 1074/2026. Sustituye al Real Decreto 889/2022 y entra en vigor el 17 de enero de 2027.
 
 
-> Desde el 22 de octubre de 2026 el ministerio no admite solicitudes nuevas de homologación ni de equivalencia, porque está pasando a un nuevo sistema electrónico. Los expedientes que ya estaban en marcha siguen su curso. Mientras se abre el nuevo sistema, prepara el título, el certificado de notas con horas, las apostillas y las traducciones para presentar en cuanto se pueda.
+> Desde el 17 de diciembre de 2026 el ministerio vuelve a admitir solicitudes nuevas de homologación y de equivalencia, después de la pausa que empezó el 22 de octubre. Ahora se presentan en ciencia.sede.gob.es, y para entrar necesitas DNI electrónico o certificado digital, Cl@ve Permanente o eIDAS si eres de otro país de la Unión Europea.
 
 ## Homologación o equivalencia
 

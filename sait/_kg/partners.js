@@ -141,6 +141,30 @@ export const PARTNERS = {
       es: '¡Hola, Sergey! Busco vivienda en alquiler. Solicitud {num}',
     },
   },
+  // 28.12.2026: Анастасия (Валенсия), две услуги: перевод и сопровождение, помощь с омологацией диплома. Формы /perevodchik/ и /diplom/ (sait/_kg/zayavka_a.js).
+  // Одна таблица на обе услуги, бот один раз: start=reg_perevodchik. В рекламу пока НЕ ставим, решение Евгения: вместе с автотурами
+  perevodchik: {
+    prefix: 'ПЕР', who: 'Анастасия', topic: 'перевод и сопровождение', hidden: true,
+    sheet: 'Переводы и дипломы (Анастасия)', sheetKey: 'anastasiya',
+    wa: '34697729060', tg: 'https://t.me/analosicka',
+    wat: {
+      ru: 'Здравствуйте, Анастасия! Нужен переводчик. Заявка {num}',
+      ua: 'Добрий день, Анастасіє! Потрібен перекладач. Заявка {num}',
+      en: 'Hello Anastasia! I need an interpreter. Request {num}',
+      es: '¡Hola, Anastasia! Necesito un intérprete. Solicitud {num}',
+    },
+  },
+  diplom: {
+    prefix: 'ДИП', who: 'Анастасия', topic: 'омологация диплома', hidden: true,
+    sheet: 'Переводы и дипломы (Анастасия)', sheetKey: 'anastasiya',
+    wa: '34697729060', tg: 'https://t.me/analosicka',
+    wat: {
+      ru: 'Здравствуйте, Анастасия! Нужна помощь с омологацией диплома. Заявка {num}',
+      ua: 'Добрий день, Анастасіє! Потрібна допомога з омологацією диплома. Заявка {num}',
+      en: 'Hello Anastasia! I need help with degree recognition. Request {num}',
+      es: '¡Hola, Anastasia! Necesito ayuda con la homologación de mi título. Solicitud {num}',
+    },
+  },
   // 05.12.2026: языковые школы (решение Евгения 30.11, контакты 05.12 — «Языковые школы — контакты для заявок по трём школам»).
   // Заявки через форму kalmykovgroup.com/shkoly/ (functions/p/shkola-zayavka.js): письмо школе «Alumno de Kalmykov Group» со студентом
   // в копии + строка в таблицу школы (Apps Script «Школы — заявки»); Españolé — Любе в WhatsApp. Номер ШК-N общий на все школы.
@@ -185,7 +209,7 @@ export async function logLead(key, num, channel, client, src) {
   const p = PARTNERS[key]; if (!p) return;
   if (p.sheet) {
     const i = String(client || '').lastIndexOf(', ');
-    await sheetRow({ school: key, schoolName: p.sheet, num, name: i > 0 ? client.slice(0, i) : client, phone: i > 0 ? client.slice(i + 2) : '', how: channel, src: src === 'site' ? 'личка' : src, test: /ТЕСТ$/.test(num) });
+    await sheetRow({ school: p.sheetKey || key, schoolName: p.sheet, num, name: i > 0 ? client.slice(0, i) : client, phone: i > 0 ? client.slice(i + 2) : '', how: channel, src: src === 'site' ? 'личка' : src, test: /ТЕСТ$/.test(num) });
     return;
   }
   if (!p.form) return;

@@ -165,6 +165,8 @@ const SERVICES = {
   zhile: 'https://kalmykovgroup.com/zhile/', // 21.12.2026: снять, сдать, купить, продать — Сергей, заявки АР-N
   'arenda-s': 'https://kalmykovgroup.com/zhile/?src=lichka', // s = Сергей, ссылка для лички. Позже 'arenda-t' — Толик (Анатолий): своя запись в partners.js, свой номер и таблица
   arenda: 'https://kalmykovgroup.com/zhile/?src=lichka', // первая ссылка на Сергея, уже разослана людям — не убирать
+  perevodchik: 'https://kalmykovgroup.com/perevodchik/', // 28.12.2026: перевод и сопровождение, Анастасия, заявки ПЕР-N
+  diplom: 'https://kalmykovgroup.com/diplom/', // 28.12.2026: помощь с омологацией диплома, Анастасия, заявки ДИП-N
   upravlenie: 'https://kalmykovgroup.com/upravlenie/', // 13.12.2026: форма Сергея и Кристины, заявки УПР-N в их таблицу и бот
   razbor: WA('Здравствуйте! Нужен разбор договора'),
   bbva: 'https://kalmykovgroup.com/specialisty/', // 13.12.2026: BBVA снят с главной, код в каталоге
@@ -208,7 +210,7 @@ const PAGE_LANG = {
   '/shkoly/aip/': { uk: '/shkoly/aip/ua', en: '/en/schools/aip/', es: '/es/escuelas/aip/' },
   '/shkoly/euroace/': { uk: '/shkoly/euroace/ua', en: '/en/schools/euroace/', es: '/es/escuelas/euroace/' },
   '/rastamozhka/': { uk: '/rastamozhka/ua' }, '/oae/': { uk: '/oae/ua' }, '/mebel/': { uk: '/mebel/ua' }, '/kondicionery/': { uk: '/kondicionery/ua' },
-  '/perevod-deneg/': { uk: '/perevod-deneg/ua' }, '/upravlenie/': { uk: '/upravlenie/ua' }, '/zhile/': { uk: '/zhile/ua' }, '/specialisty/': { uk: '/specialisty/ua' },
+  '/perevod-deneg/': { uk: '/perevod-deneg/ua' }, '/upravlenie/': { uk: '/upravlenie/ua' }, '/zhile/': { uk: '/zhile/ua' }, '/perevodchik/': { uk: '/perevodchik/ua' }, '/diplom/': { uk: '/diplom/ua' }, '/specialisty/': { uk: '/specialisty/ua' },
 };
 const WA_UA = { razbor: 'Добрий день! Потрібен розбір договору', remont: 'Добрий день! Цікавить ремонт під ключ', investory: 'Добрий день! Цікавлять квартири з мешканцями та з торгів для інвестицій' };
 export function naYazyke(key, url, lang) {

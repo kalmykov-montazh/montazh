@@ -5,13 +5,15 @@ tema: Documents
 kind: guide
 alt_ru: podtverzhdenie-diploma-v-ispanii-2027
 alt_es: homologar-titulo-universitario-espana-2027
+updated: 2026-12-28
+mesto: 2026-12-15
 ---
 Many people move to Spain with a university degree and spend years working in another field because nobody explained how to get it recognised. The process has a reputation for being slow, and in 2027 the rules change, so it is worth knowing them before you start.
 
 On 28 November 2026 the official gazette BOE published Royal Decree 1074/2026. It replaces Royal Decree 889/2022 and comes into force on 17 January 2027.
 
 
-> Since 22 October 2026 the ministry has not been accepting new homologación or equivalencia applications, because it is moving to a new online system. Applications already in progress carry on as normal. While you wait, get your degree, your transcript with hours, the apostilles and the translations ready, so you can apply as soon as it reopens.
+> Since 17 December 2026 the ministry has been accepting new homologación and equivalencia applications again, after a pause that began on 22 October. You now apply at ciencia.sede.gob.es, and to log in you need a Spanish digital certificate, a permanent Cl@ve or an electronic ID from an EU country.
 
 ## Homologación or equivalencia
 
