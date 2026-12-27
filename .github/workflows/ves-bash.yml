@@ -50,6 +50,11 @@ jobs:
         run: |
           export KEY="$(jq -r '.inputs.key // ""' "$GITHUB_EVENT_PATH")"; echo "::add-mask::$KEY"
           [ -n "$(ls pics)" ] || exit 0
+          # 27.12.2026: GitHub не берёт файл больше 100 МБ, и запуск падал. Не влезает — самые большие файлы не посылаем, вместо них список
+          while [ "$(du -sm pics | cut -f1)" -gt 90 ]; do
+            B="$(find pics -type f -printf '%s\t%p\n' | sort -rn | head -1 | cut -f2-)"; [ -n "$B" ] || break
+            echo "НЕ ВЛЕЗЛО (посылка до 90 МБ): $B $(du -m "$B" | cut -f1) МБ. Положить на Диск или запросить частями" | tee -a pics/NE_VLEZLO.txt; rm -f "$B"
+          done
           tar czf p.tgz pics
           openssl enc -aes-256-cbc -pbkdf2 -salt -in p.tgz -out /tmp/p.enc -pass env:KEY
           # 27.12.2026: своя папка каждый раз — «o» совпадала с папкой из команды чата, и запуск падал
