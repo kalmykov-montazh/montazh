@@ -1,16 +1,63 @@
 {
- "obnovleno": "2026-12-27T15:45Z",
+ "obnovleno": "2026-12-27T16:05Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 9 свежих",
-  "RTVE: 1 подходящих из 83 свежих",
-  "El País: 0 подходящих из 1 свежих",
+  "EFE: 1 подходящих из 10 свежих",
+  "RTVE: 1 подходящих из 57 свежих",
+  "El País: 0 подходящих из 2 свежих",
   "El Mundo: 0 подходящих из 0 свежих",
-  "20minutos: 4 подходящих из 13 свежих",
+  "20minutos: 7 подходящих из 16 свежих",
   "Europa Press: 1 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "El PSOE acusa al PP de querer \"amordazar\" a la oposición por recortar recursos en el Congreso de los Diputados",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-27T15:49Z",
+   "poslednee": "2026-12-27T15:49Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/psoe-acusa-pp-querer-amordazar-oposicion-por-recortar-recursos-congreso-los-diputados_7078073_0.html",
+    "https://www.20minutos.es/nacional/psoe-acusa-pp-querer-amordazar-oposicion-por-recortar-recursos-congreso-los-diputados_7078073_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El PSOE acusa al PP de querer \"amordazar\" a la oposición por recortar recursos en el Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/psoe-acusa-pp-querer-amordazar-oposicion-por-recortar-recursos-congreso-los-diputados_7078073_0.html",
+     "vremya": "2026-12-27T15:49Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El PSOE acusa al PP de querer \"amordazar\" a la oposición por recortar recursos en el Congreso de los Diputados",
+     "ssylka": "https://www.20minutos.es/nacional/psoe-acusa-pp-querer-amordazar-oposicion-por-recortar-recursos-congreso-los-diputados_7078073_0.html",
+     "vremya": "2026-12-27T15:49Z"
+    }
+   ]
+  },
+  {
+   "tema": "Barcelona multa a un fondo con medio millón de euros por el incumplimiento de la reserva del 30% en un bloque del Eixample",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-27T15:48Z",
+   "poslednee": "2026-12-27T15:48Z",
+   "ssylki": [
+    "https://www.20minutos.es/cataluna/barcelona/barcelona-multa-un-fondo-con-medio-millon-euros-por-incumplimiento-reserva-30-un-bloque-eixample_7078074_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Barcelona multa a un fondo con medio millón de euros por el incumplimiento de la reserva del 30% en un bloque del Eixample",
+     "ssylka": "https://www.20minutos.es/cataluna/barcelona/barcelona-multa-un-fondo-con-medio-millon-euros-por-incumplimiento-reserva-30-un-bloque-eixample_7078074_0.html",
+     "vremya": "2026-12-27T15:48Z"
+    }
+   ]
+  },
   {
    "tema": "¿Puede Trump ordenar un ataque a Cuba sin autorización del Congreso?",
    "izdaniy": 1,
@@ -268,26 +315,6 @@
      "zagolovok": "Eisenkot promete \"tolerancia cero\" tras las nuevas protestas contra su gobierno en Israel - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV0Y1eWRHTUw1dFA0TlFaeTVXLWlTZHcxd1FJSEFDbG56Y0l6ZUQzaUtOdFJHWEg1SHhOMWg0WlhUNExla1NoSHpOLTZSZnJzTkxnUkUwZHEyVWpBanB3R0FCaS0zaGlUMWdkbW1hSzVIN1Y5UWN3bEdranFxNWljVVdfRU0?oc=5",
      "vremya": "2026-12-27T10:07Z"
-    }
-   ]
-  },
-  {
-   "tema": "El precio medio del suelo urbano aumentó un 22,7% en el tercer trimestre, según Vivienda",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-27T10:00Z",
-   "poslednee": "2026-12-27T10:00Z",
-   "ssylki": [
-    "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-precio-medio-suelo-urbano-aumento-227-tercer-trimestre-vivienda-20261227110050.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El precio medio del suelo urbano aumentó un 22,7% en el tercer trimestre, según Vivienda",
-     "ssylka": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-precio-medio-suelo-urbano-aumento-227-tercer-trimestre-vivienda-20261227110050.html",
-     "vremya": "2026-12-27T10:00Z"
     }
    ]
   }
