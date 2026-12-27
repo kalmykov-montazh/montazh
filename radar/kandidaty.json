@@ -1,16 +1,56 @@
 {
- "obnovleno": "2026-12-27T10:01Z",
+ "obnovleno": "2026-12-27T10:21Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 10 свежих",
-  "RTVE: 2 подходящих из 100 свежих",
+  "EFE: 2 подходящих из 13 свежих",
+  "RTVE: 4 подходящих из 61 свежих",
   "El País: 0 подходящих из 0 свежих",
   "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 1 подходящих из 14 свежих",
+  "20minutos: 1 подходящих из 15 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Pujanza industrial y laboral en un año lastrado por el déficit de vivienda y eléctrico - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-27T10:17Z",
+   "poslednee": "2026-12-27T10:17Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSTZXS1NlYVpOb0pmc0puNkc1elQweTE4NmpXZVJzLWpQR0hWR09SaWJYMmxHTVp1dHFvXzFxZnRqZ2R2UWRoeHBuc0wzUVR2WnlWOHdUYl9Jek5KR3lTYmtKeExGVzBmcElNUFhWTzJjUXhiT2NMTlNKLUNKaUFRVjd5QzRZODhHWlZqRV82WFRocmxFdnJTMDc4ZElxNV9XMHVOOVdNb3FCdG84dWoza1p2ZnBMM2RUalN6aXR0VQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Pujanza industrial y laboral en un año lastrado por el déficit de vivienda y eléctrico - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSTZXS1NlYVpOb0pmc0puNkc1elQweTE4NmpXZVJzLWpQR0hWR09SaWJYMmxHTVp1dHFvXzFxZnRqZ2R2UWRoeHBuc0wzUVR2WnlWOHdUYl9Jek5KR3lTYmtKeExGVzBmcElNUFhWTzJjUXhiT2NMTlNKLUNKaUFRVjd5QzRZODhHWlZqRV82WFRocmxFdnJTMDc4ZElxNV9XMHVOOVdNb3FCdG84dWoza1p2ZnBMM2RUalN6aXR0VQ?oc=5",
+     "vremya": "2026-12-27T10:17Z"
+    }
+   ]
+  },
+  {
+   "tema": "Eisenkot promete \"tolerancia cero\" tras las nuevas protestas contra su gobierno en Israel - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-27T10:07Z",
+   "poslednee": "2026-12-27T10:07Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV0Y1eWRHTUw1dFA0TlFaeTVXLWlTZHcxd1FJSEFDbG56Y0l6ZUQzaUtOdFJHWEg1SHhOMWg0WlhUNExla1NoSHpOLTZSZnJzTkxnUkUwZHEyVWpBanB3R0FCaS0zaGlUMWdkbW1hSzVIN1Y5UWN3bEdranFxNWljVVdfRU0?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Eisenkot promete \"tolerancia cero\" tras las nuevas protestas contra su gobierno en Israel - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV0Y1eWRHTUw1dFA0TlFaeTVXLWlTZHcxd1FJSEFDbG56Y0l6ZUQzaUtOdFJHWEg1SHhOMWg0WlhUNExla1NoSHpOLTZSZnJzTkxnUkUwZHEyVWpBanB3R0FCaS0zaGlUMWdkbW1hSzVIN1Y5UWN3bEdranFxNWljVVdfRU0?oc=5",
+     "vremya": "2026-12-27T10:07Z"
+    }
+   ]
+  },
   {
    "tema": "La Lista de Estudiantes busca consagrar el cambio político en Serbia en las elecciones presidenciales - RTVE.es",
    "izdaniy": 1,
