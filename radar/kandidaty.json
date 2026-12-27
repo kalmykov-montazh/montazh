@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-27T17:46Z",
+ "obnovleno": "2026-12-27T18:06Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 11 свежих",
-  "RTVE: 2 подходящих из 68 свежих",
+  "EFE: 0 подходящих из 9 свежих",
+  "RTVE: 2 подходящих из 67 свежих",
   "El País: 0 подходящих из 1 свежих",
-  "El Mundo: 1 подходящих из 7 свежих",
-  "20minutos: 6 подходящих из 20 свежих",
-  "Europa Press: 0 подходящих из 0 свежих",
+  "El Mundo: 2 подходящих из 9 свежих",
+  "20minutos: 1 подходящих из 16 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -64,6 +64,26 @@
      "zagolovok": "Muere en la guerra a los 29 años el atleta ucraniano Víktor Solianov, uno de los mejores especialistas del país en vallas",
      "ssylka": "https://www.elmundo.es/deportes/2026/12/27/6b313af1e9cf4a2d438b458a.html",
      "vremya": "2026-12-27T16:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "Las autoras que desenmascaran el machismo recalcitrante que Putin ha impuesto también a la guerra en Ucrania",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-27T17:49Z",
+   "poslednee": "2026-12-27T17:49Z",
+   "ssylki": [
+    "https://www.elmundo.es/yodona/actualidad/2026/12/27/6b2a5880fdddff13378b45bc.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Las autoras que desenmascaran el machismo recalcitrante que Putin ha impuesto también a la guerra en Ucrania",
+     "ssylka": "https://www.elmundo.es/yodona/actualidad/2026/12/27/6b2a5880fdddff13378b45bc.html",
+     "vremya": "2026-12-27T17:49Z"
     }
    ]
   },
@@ -258,26 +278,6 @@
      "zagolovok": "2026, un año de grandes cambios de la DGT: la baliza V16, los patinetes y las nuevas normas de circulación",
      "ssylka": "https://www.20minutos.es/motor/actualidad/2026-un-ano-grandes-cambios-dgt-baliza-v16-los-patinetes-las-nuevas-normas-circulacion_7078048_0.html",
      "vremya": "2026-12-27T12:10Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PSOE replica a Feijóo que \"sonroja\" que pida educación tras años de \"insulto y bulo\" y abrir el Gobierno a Vox",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-27T11:49Z",
-   "poslednee": "2026-12-27T11:49Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-psoe-replica-feijoo-sonroja-pida-educacion-anos-insulto-bulo-abrir-gobierno-vox-20261227124945.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El PSOE replica a Feijóo que \"sonroja\" que pida educación tras años de \"insulto y bulo\" y abrir el Gobierno a Vox",
-     "ssylka": "https://www.europapress.es/nacional/noticia-psoe-replica-feijoo-sonroja-pida-educacion-anos-insulto-bulo-abrir-gobierno-vox-20261227124945.html",
-     "vremya": "2026-12-27T11:49Z"
     }
    ]
   }
