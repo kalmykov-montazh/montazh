@@ -172,3 +172,4 @@ main>section,main>.chart{margin-top:36px}.sec-alt{padding:36px 0}.sec-alt+sectio
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pc{transition:none}}
 @media(min-width:1000px){.af{display:inline}.as{display:none}}
 .vid{border-top:1px solid var(--soft);margin-top:12px}.vid video{display:block;width:100%;max-width:300px;height:auto;margin:4px auto 12px;border-radius:6px;background:var(--alt)}
+.where:has(.vid[open]) .ph{align-self:start}
