@@ -11,6 +11,7 @@ import sys,json,os,re,datetime as D
 Z=os.path.dirname(os.path.abspath(__file__)); F=os.environ.get('OCH') or Z+'/ochered.json'; S=json.load(open(F)) if os.path.exists(F) else []
 SEG=D.date.fromisoformat(os.environ['SEGODNYA']) if os.environ.get('SEGODNYA') else (D.datetime.now(D.timezone(D.timedelta(hours=1)))).date(); CH=int(os.environ.get('CHAS') or D.datetime.now(D.timezone(D.timedelta(hours=1))).hour)
 STOIT=SEG+D.timedelta(3 if CH>=20 else 2)   # по эту дату всё уже в соцсетях: раскладка в 20:23 ставит сегодня+3, до неё стоит сегодня+2
+FS=F+'.stoit'; os.path.exists(FS) and (STOIT:=max(STOIT,D.date.fromisoformat(open(FS).read().strip())))   # раскладка через день ставит сегодня+4: последний занятый день пишет sverka
 d_=D.date.fromisoformat; HIT={'внж','деньги','здор'}; PIK=(2,5,6); N='ПН ВТ СР ЧТ ПТ СБ ВС'.split()
 def dt(t):
     q=[int(x) for x in t.split('.')]; r=D.date(q[2] if len(q)>2 else SEG.year,q[1],q[0]); return r if len(q)>2 or r>=SEG-D.timedelta(60) else r.replace(year=r.year+1)
@@ -69,14 +70,17 @@ def main(a):
         G={l.strip().rstrip('/') for l in open(a[1]) if l.strip()}; P={r['papka'] for r in S}; pl=0; NR={}
         for l in (open(a[2]) if len(a)>2 else []):   # «Папка/Название/НЕ РАНЬШЕ 01.03.2027.txt» — ждёт своей даты
             m=re.match(r'(.*)/НЕ РАНЬШЕ (\d\d\.\d\d\.\d{4})',l.strip()); m and NR.update({m[1]:dt(m[2])})
+        KP={re.sub(r'^\d+ ','',l.strip().rstrip('/')) for l in (open(a[3]) if len(a)>3 else [])}; stoit=STOIT   # «К публикации»: «353 37 Стало плохо»
         for r in [r for r in S if r['data'] and not r.get('ne_snyat')]:
             x=d_(r['data'])
             if r['papka'] in G and x<=SEG: r['data']=r['okno']=None; n=blizhajshee(r,SEG); print(f'НЕ ВЫШЕЛ {x:%d.%m}, снова в списке:',r['papka'],'→',n or 'МЕСТА НЕТ'); n and postavit(r,n); pl+=not n
+            elif r['papka'] not in G and r['papka'].split('/')[-1] in KP: S.remove(r); stoit=max(stoit,x)
             elif r['papka'] not in G and x<=STOIT: S.remove(r)   # ушёл в «К публикации» или вышел
             elif r['papka'] not in G: print('ПРОПАЛ из «Готовых», а дата',f'{x:%d.%m}:',r['papka']); pl+=1
         for g in sorted(G-P):
             if NR.get(g,SEG)>STOIT+D.timedelta(30): print('ждёт своей даты',f'{NR[g]:%d.%m.%Y}:',g); continue
             print('БЕЗ ДАТЫ:',g,'→ dobavit'); pl+=1
+        if stoit>STOIT: open(FS,'w').write(stoit.isoformat()); print(f'в соцсетях занято по {stoit:%d.%m} включительно')
         zapis(); print('СВЕРКА:',f'в «Готовых» {len(G)}, в списке {len(S)}, вопросов {pl}'); return 1 if pl else 0
     r=najti(a[1])
     if kom=='ubrat': S.remove(r); zapis(); print('убран'); return 0
