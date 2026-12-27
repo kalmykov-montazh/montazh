@@ -1,16 +1,36 @@
 {
- "obnovleno": "2026-12-27T09:01Z",
+ "obnovleno": "2026-12-27T09:16Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 2 подходящих из 5 свежих",
-  "RTVE: 2 подходящих из 69 свежих",
+  "RTVE: 2 подходящих из 78 свежих",
   "El País: 0 подходящих из 1 свежих",
   "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 1 подходящих из 23 свежих",
+  "20minutos: 2 подходящих из 15 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Tiene el ok de la DGT y es un patinete eléctrico sorprendentemente barato: apenas cuesta 219 euros",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-27T09:00Z",
+   "poslednee": "2026-12-27T09:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/ofertas-descuentos/comprar-patinete-electrico-cecotec-bongo-d20-xl_7077772_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Tiene el ok de la DGT y es un patinete eléctrico sorprendentemente barato: apenas cuesta 219 euros",
+     "ssylka": "https://www.20minutos.es/ofertas-descuentos/comprar-patinete-electrico-cecotec-bongo-d20-xl_7077772_0.html",
+     "vremya": "2026-12-27T09:00Z"
+    }
+   ]
+  },
   {
    "tema": "Comienza la cuenta atrás para la investidura de Feijóo con la ronda de consultas del rey - EFE - Agencia de noticias",
    "izdaniy": 1,
