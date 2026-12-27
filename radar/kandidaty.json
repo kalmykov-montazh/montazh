@@ -1,16 +1,76 @@
 {
- "obnovleno": "2026-12-27T14:44Z",
+ "obnovleno": "2026-12-27T15:04Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 10 свежих",
-  "RTVE: 0 подходящих из 100 свежих",
+  "EFE: 0 подходящих из 6 свежих",
+  "RTVE: 1 подходящих из 42 свежих",
   "El País: 0 подходящих из 1 свежих",
   "El Mundo: 0 подходящих из 0 свежих",
-  "20minutos: 0 подходящих из 9 свежих",
-  "Europa Press: 1 подходящих из 3 свежих",
+  "20minutos: 3 подходящих из 13 свежих",
+  "Europa Press: 1 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Elecciones presidenciales - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-27T14:57Z",
+   "poslednee": "2026-12-27T14:57Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbU1meGNVOFBIemVlb0tIVDJfd2EyajloQ1JhWlZFSHg5OVVWNmJOUG5LMmZvWWRUMzdpWDRZVzQwS3A5dXI0elI4Z3RhOTNvY0dJVnJfeW1RS0ZPTTF0U2pPdFJoclF2WVE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Elecciones presidenciales - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbU1meGNVOFBIemVlb0tIVDJfd2EyajloQ1JhWlZFSHg5OVVWNmJOUG5LMmZvWWRUMzdpWDRZVzQwS3A5dXI0elI4Z3RhOTNvY0dJVnJfeW1RS0ZPTTF0U2pPdFJoclF2WVE?oc=5",
+     "vremya": "2026-12-27T14:57Z"
+    }
+   ]
+  },
+  {
+   "tema": "Muere a los 29 años Viktor Solianov, campeón ucraniano de atletismo, tras un ataque ruso",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-27T14:57Z",
+   "poslednee": "2026-12-27T14:57Z",
+   "ssylki": [
+    "https://www.20minutos.es/deportes/muere-los-29-anos-viktor-solianov-campeon-ucraniano-atletismo-tras-un-ataque-ruso_7078070_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Muere a los 29 años Viktor Solianov, campeón ucraniano de atletismo, tras un ataque ruso",
+     "ssylka": "https://www.20minutos.es/deportes/muere-los-29-anos-viktor-solianov-campeon-ucraniano-atletismo-tras-un-ataque-ruso_7078070_0.html",
+     "vremya": "2026-12-27T14:57Z"
+    }
+   ]
+  },
+  {
+   "tema": "\"No hemos podido entregar tu paquete\": la Guardia Civil alerta de una estafa que puede amargarte las compras de Navidad",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-27T14:39Z",
+   "poslednee": "2026-12-27T14:39Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/no-hemos-podido-entregar-tu-paquete-guardia-civil-alerta-una-estafa-que-puede-amargarte-las-compras-navidad_7078063_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "\"No hemos podido entregar tu paquete\": la Guardia Civil alerta de una estafa que puede amargarte las compras de Navidad",
+     "ssylka": "https://www.20minutos.es/nacional/no-hemos-podido-entregar-tu-paquete-guardia-civil-alerta-una-estafa-que-puede-amargarte-las-compras-navidad_7078063_0.html",
+     "vremya": "2026-12-27T14:39Z"
+    }
+   ]
+  },
   {
    "tema": "Alertan de la desaparición de una patera con entre cinco y 12 personas rumbo a Baleares",
    "izdaniy": 1,
@@ -188,46 +248,6 @@
      "zagolovok": "El precio medio del suelo urbano aumentó un 22,7% en el tercer trimestre, según Vivienda",
      "ssylka": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-precio-medio-suelo-urbano-aumento-227-tercer-trimestre-vivienda-20261227110050.html",
      "vremya": "2026-12-27T10:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Lista de Estudiantes busca consagrar el cambio político en Serbia en las elecciones presidenciales - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-27T09:02Z",
-   "poslednee": "2026-12-27T09:02Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOWlSZXA2dGFWd3JsMFBGRjBxNy05VXFaNTF1N3NzekRUS1gyWHBIX1owUGF3TTY1RWZQNVpSUTdxVkpjd1JYOEszQk9tWkpyNXZ4T29halg1ZENHeTVjVC05ZG1jVzNOMmV6T19maFlCQVUtZVhqYmtINmZKbFNmeE1BQmo2S3NvYk03ZlpYX3FUUWF4TDRQOU5NZlpJLUluVlhaNG1BczJnQlRNZEZ6Y2JRdVdkaTVlZ213cUsxUHpWaF85SU9WaGUxRk9Ia25E?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "La Lista de Estudiantes busca consagrar el cambio político en Serbia en las elecciones presidenciales - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOWlSZXA2dGFWd3JsMFBGRjBxNy05VXFaNTF1N3NzekRUS1gyWHBIX1owUGF3TTY1RWZQNVpSUTdxVkpjd1JYOEszQk9tWkpyNXZ4T29halg1ZENHeTVjVC05ZG1jVzNOMmV6T19maFlCQVUtZVhqYmtINmZKbFNmeE1BQmo2S3NvYk03ZlpYX3FUUWF4TDRQOU5NZlpJLUluVlhaNG1BczJnQlRNZEZ6Y2JRdVdkaTVlZ213cUsxUHpWaF85SU9WaGUxRk9Ia25E?oc=5",
-     "vremya": "2026-12-27T09:02Z"
-    }
-   ]
-  },
-  {
-   "tema": "Tiene el ok de la DGT y es un patinete eléctrico sorprendentemente barato: apenas cuesta 219 euros",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-27T09:00Z",
-   "poslednee": "2026-12-27T09:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/ofertas-descuentos/comprar-patinete-electrico-cecotec-bongo-d20-xl_7077772_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Tiene el ok de la DGT y es un patinete eléctrico sorprendentemente barato: apenas cuesta 219 euros",
-     "ssylka": "https://www.20minutos.es/ofertas-descuentos/comprar-patinete-electrico-cecotec-bongo-d20-xl_7077772_0.html",
-     "vremya": "2026-12-27T09:00Z"
     }
    ]
   }
