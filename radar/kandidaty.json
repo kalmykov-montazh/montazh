@@ -1,44 +1,16 @@
 {
- "obnovleno": "2026-12-27T19:47Z",
+ "obnovleno": "2026-12-27T20:08Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 1 свежих",
-  "RTVE: 2 подходящих из 80 свежих",
-  "El País: 0 подходящих из 5 свежих",
-  "El Mundo: 1 подходящих из 7 свежих",
-  "20minutos: 0 подходящих из 13 свежих",
-  "Europa Press: 0 подходящих из 0 свежих",
+  "EFE: 0 подходящих из 2 свежих",
+  "RTVE: 1 подходящих из 99 свежих",
+  "El País: 0 подходящих из 4 свежих",
+  "El Mundo: 0 подходящих из 4 свежих",
+  "20minutos: 1 подходящих из 17 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
-  {
-   "tema": "Alertan de la desaparición de una patera con hasta 12 personas a bordo que viajaba rumbo a Baleares",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-27T14:05Z",
-   "poslednee": "2026-12-27T16:37Z",
-   "ssylki": [
-    "https://www.europapress.es/illes-balears/noticia-alertan-desaparicion-patera-cinco-12-personas-rumbo-baleares-20261227150533.html",
-    "https://www.20minutos.es/baleares/alertan-desaparicion-una-patera-con-hasta-12-personas-bordo-que-viajaba-rumbo-baleares_7078087_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Alertan de la desaparición de una patera con entre cinco y 12 personas rumbo a Baleares",
-     "ssylka": "https://www.europapress.es/illes-balears/noticia-alertan-desaparicion-patera-cinco-12-personas-rumbo-baleares-20261227150533.html",
-     "vremya": "2026-12-27T14:05Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Alertan de la desaparición de una patera con hasta 12 personas a bordo que viajaba rumbo a Baleares",
-     "ssylka": "https://www.20minutos.es/baleares/alertan-desaparicion-una-patera-con-hasta-12-personas-bordo-que-viajaba-rumbo-baleares_7078087_0.html",
-     "vremya": "2026-12-27T16:37Z"
-    }
-   ]
-  },
   {
    "tema": "Muere en la guerra a los 29 años el atleta ucraniano Víktor Solianov, uno de los mejores especialistas del país en vallas",
    "izdaniy": 2,
@@ -64,6 +36,26 @@
      "zagolovok": "Muere en la guerra a los 29 años el atleta ucraniano Víktor Solianov, uno de los mejores especialistas del país en vallas",
      "ssylka": "https://www.elmundo.es/deportes/2026/12/27/6b313af1e9cf4a2d438b458a.html",
      "vremya": "2026-12-27T16:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "Comprobar Bonoloto: resultados de hoy, domingo 27 de diciembre de 2026",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-27T19:00Z",
+   "poslednee": "2026-12-27T19:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-domingo-27-diciembre-2026_7078111_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Comprobar Bonoloto: resultados de hoy, domingo 27 de diciembre de 2026",
+     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-domingo-27-diciembre-2026_7078111_0.html",
+     "vremya": "2026-12-27T19:00Z"
     }
    ]
   },
@@ -104,6 +96,26 @@
      "zagolovok": "Las autoras que desenmascaran el machismo recalcitrante que Putin ha impuesto también a la guerra en Ucrania",
      "ssylka": "https://www.elmundo.es/yodona/actualidad/2026/12/27/6b2a5880fdddff13378b45bc.html",
      "vremya": "2026-12-27T17:49Z"
+    }
+   ]
+  },
+  {
+   "tema": "Alertan de la desaparición de una patera con hasta 12 personas a bordo que viajaba rumbo a Baleares",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-27T16:37Z",
+   "poslednee": "2026-12-27T16:37Z",
+   "ssylki": [
+    "https://www.20minutos.es/baleares/alertan-desaparicion-una-patera-con-hasta-12-personas-bordo-que-viajaba-rumbo-baleares_7078087_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Alertan de la desaparición de una patera con hasta 12 personas a bordo que viajaba rumbo a Baleares",
+     "ssylka": "https://www.20minutos.es/baleares/alertan-desaparicion-una-patera-con-hasta-12-personas-bordo-que-viajaba-rumbo-baleares_7078087_0.html",
+     "vremya": "2026-12-27T16:37Z"
     }
    ]
   },
