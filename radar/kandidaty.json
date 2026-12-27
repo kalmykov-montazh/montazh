@@ -1,16 +1,56 @@
 {
- "obnovleno": "2026-12-27T12:02Z",
+ "obnovleno": "2026-12-27T12:22Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 13 свежих",
-  "RTVE: 2 подходящих из 94 свежих",
+  "EFE: 0 подходящих из 10 свежих",
+  "RTVE: 2 подходящих из 73 свежих",
   "El País: 0 подходящих из 1 свежих",
-  "El Mundo: 0 подходящих из 6 свежих",
-  "20minutos: 1 подходящих из 21 свежих",
-  "Europa Press: 0 подходящих из 9 свежих",
+  "El Mundo: 0 подходящих из 8 свежих",
+  "20minutos: 2 подходящих из 20 свежих",
+  "Europa Press: 2 подходящих из 7 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "2026, un año de grandes cambios de la DGT: la baliza V16, los patinetes y las nuevas normas de circulación",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-27T12:10Z",
+   "poslednee": "2026-12-27T12:10Z",
+   "ssylki": [
+    "https://www.20minutos.es/motor/actualidad/2026-un-ano-grandes-cambios-dgt-baliza-v16-los-patinetes-las-nuevas-normas-circulacion_7078048_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "2026, un año de grandes cambios de la DGT: la baliza V16, los patinetes y las nuevas normas de circulación",
+     "ssylka": "https://www.20minutos.es/motor/actualidad/2026-un-ano-grandes-cambios-dgt-baliza-v16-los-patinetes-las-nuevas-normas-circulacion_7078048_0.html",
+     "vremya": "2026-12-27T12:10Z"
+    }
+   ]
+  },
+  {
+   "tema": "El PSOE replica a Feijóo que \"sonroja\" que pida educación tras años de \"insulto y bulo\" y abrir el Gobierno a Vox",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-27T11:49Z",
+   "poslednee": "2026-12-27T11:49Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-psoe-replica-feijoo-sonroja-pida-educacion-anos-insulto-bulo-abrir-gobierno-vox-20261227124945.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El PSOE replica a Feijóo que \"sonroja\" que pida educación tras años de \"insulto y bulo\" y abrir el Gobierno a Vox",
+     "ssylka": "https://www.europapress.es/nacional/noticia-psoe-replica-feijoo-sonroja-pida-educacion-anos-insulto-bulo-abrir-gobierno-vox-20261227124945.html",
+     "vremya": "2026-12-27T11:49Z"
+    }
+   ]
+  },
   {
    "tema": "Mónica García alerta sobre la incidencia de la gripe: \"Se prevé que se alcance el pico en un par de semanas\"",
    "izdaniy": 1,
@@ -28,6 +68,26 @@
      "zagolovok": "Mónica García alerta sobre la incidencia de la gripe: \"Se prevé que se alcance el pico en un par de semanas\"",
      "ssylka": "https://www.20minutos.es/salud/monica-garcia-alerta-sobre-incidencia-gripe-espana-se-preve-que-se-alcance-pico-un-par-semanas_7078010_0.html",
      "vremya": "2026-12-27T11:09Z"
+    }
+   ]
+  },
+  {
+   "tema": "España rural - Vivienda y notarios - 27/12/26 - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-27T11:05Z",
+   "poslednee": "2026-12-27T11:05Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVXczQ0dxSGZHQzZMTmd2ZVpKS1ZqRmFaeWdELVJ0aHlvSGlJVEFac1V0R2UyTndRVHNuMlNid3pvNUViX1dSallMenBzT3RnalNXNk5YYktFWV9KZ1lwSF95S2xKLTBMaERmZVc0d251Ty1Yb3NOYlI4WnV4dUJNYW8tVnR4d1dp?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "España rural - Vivienda y notarios - 27/12/26 - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVXczQ0dxSGZHQzZMTmd2ZVpKS1ZqRmFaeWdELVJ0aHlvSGlJVEFac1V0R2UyTndRVHNuMlNid3pvNUViX1dSallMenBzT3RnalNXNk5YYktFWV9KZ1lwSF95S2xKLTBMaERmZVc0d251Ty1Yb3NOYlI4WnV4dUJNYW8tVnR4d1dp?oc=5",
+     "vremya": "2026-12-27T11:05Z"
     }
    ]
   },
