@@ -248,8 +248,9 @@ COOLDOWN = {'испания': 4, 'общая': 1}   # через сколько 
 PROVEN, MEDIUM, TESTS = 5, 1, 3   # решение Евгения 25.10.2026: 5 сильных + 1 средняя + 3 на тест (темы «общая», «юмор»)
 # 01.12.2026, Евгений: ускоренный тест групп — посты про Испанию 2 сильные + 2 средние + 5 тестовых,
 # украинская версия (6 групп) — 2 + 1 + 3. Временно, пока не пройдём все живые испанские группы.
-MIX = {'новости': (3, 3, 3), 'испания': (3, 3, 3)}   # 21.12.2026, Евгений («если нужно включать, то включай»): тест почти пройден — 3 сильные + 3 средние + 3 тестовые. Копия до правки — textposts.py.bak-2112
-MIX_UA = (2, 1, 3)
+MIX = {'новости': (2, 2, 4, 1), 'испания': (2, 2, 4, 1)}   # 26.12.2026, Евгений («да»): 2 сильные + 2 средние + 4 малые + 1 тестовая. Малая — бывшая слабая с медианой 50–300. Копия до правки — textposts.py.bak-2612
+_MIX_OLD_2112 = {'новости': (3, 3, 3), 'испания': (3, 3, 3)}   # 21.12.2026, Евгений («если нужно включать, то включай»): тест почти пройден — 3 сильные + 3 средние + 3 тестовые. Копия до правки — textposts.py.bak-2112
+MIX_UA = (1, 1, 3, 1)                 # 26.12.2026, Евгений: украинская версия — 1 сильная + 1 средняя + 3 малые + 1 тестовая (было 2 + 1 + 3)
 SPAIN_MIN_COOLDOWN = 4               # 07.12.2026, Евгений: испанская (и украинская) группа — не чаще раза в 4 дня, без послаблений (было 5)
 # фоны-картинки из «Настройки фона» (Евгению нравятся не однотонные, а «небо/море»-подобные):
 # по порядку в окне «Выбор фона»: 0–21 «Декоративные», 22–29 «Градиентные», дальше «Сплошные» — их не берём.
@@ -374,17 +375,22 @@ def _next_text(kind, day=None):
     # 11.11.2026: запасной фото-пост для новости убран — пустая папка = ПРОПУСК
     return files[0] if files else None
 
+def _th_len(t):
+    """27.12.2026: Threads считает эмодзи по байтам UTF-8 (💶 = 4 знака), поэтому 498 знаков у нас были 501 у них."""
+    return sum(4 if ord(c) > 0xFFFF else 1 for c in t)
+
 def _threads_500(text):
-    """Threads — до 500 знаков: первые абзацы целиком, сколько влезет."""
+    """Threads — предел 500, держим запас: до 450 знаков (27.12.2026). Первые абзацы целиком, сколько влезет."""
+    lim = 450
     paras = [p.strip() for p in re.split(r'\n\s*\n', text.strip()) if p.strip()]
     out = ''
     for p in paras:
         cand = (out + '\n\n' + p) if out else p
-        if len(cand) > 500:
+        if _th_len(cand) > lim:
             break
         out = cand
     if not out:
-        out = text.strip()[:497].rsplit(' ', 1)[0] + '…'
+        out = text.strip()[:lim - 10].rsplit(' ', 1)[0] + '…'
     return out
 
 def _parse(path):
@@ -908,10 +914,10 @@ def choose_groups(available, topic, day, region=None, lang='ru', ua_skip=False):
     other = 'общая' if main == 'испания' else 'испания'
     quota = dict(rule['quota'])
     if lang == 'ua':
-        n_proven, n_medium, n_tests = (UA_LIMIT, 0, 0) if _HIT else MIX_UA
+        n_proven, n_medium, n_small, n_tests = (UA_LIMIT, 0, 0, 0) if _HIT else MIX_UA
     else:
-        n_proven, n_medium, n_tests = (9, 0, 0) if _HIT_RU else MIX.get(topic, (PROVEN, MEDIUM, TESTS))
-    size = n_proven + n_medium + n_tests
+        n_proven, n_medium, n_small, n_tests = (9, 0, 0, 0) if _HIT_RU else MIX.get(topic, (PROVEN, MEDIUM, 0, TESTS))
+    size = n_proven + n_medium + n_small + n_tests
     if sum(quota.values()) > size:           # квоты типов под размер набора (у новостей всё в «испания»)
         quota[main] = max(0, size - quota[other])
 
@@ -971,12 +977,13 @@ def choose_groups(available, topic, day, region=None, lang='ru', ua_skip=False):
     # 1) тестовые, 2) средние, 3) сильные (проверенные)
     take('тест', n_tests)
     take('средняя', n_medium)
+    take('малая', n_small)                   # 26.12.2026: малые группы (50–300 просмотров)
     take('проверенная', n_proven)
     if skip_old and len(picked) < HIT_MIN:     # новых сильных почти нет — берём и прошлые (Евгений: «даже если в те пройдёт, ничего страшного»)
         skip_old = set()
         take('проверенная', n_proven - len(picked))
     if len(picked) < size and not (_HIT if lang == 'ua' else _HIT_RU):   # какого-то уровня не хватило — добираем другими (перерыв испанских не ослабляется)
-        for status in ('проверенная', 'средняя', 'тест'):
+        for status in ('проверенная', 'средняя', 'малая', 'тест'):
             take(status, size - len(picked))
     if len(picked) < size:
         log(f'групп с перерывом {SPAIN_MIN_COOLDOWN} дней хватило на {len(picked)} из {size}')
@@ -1466,7 +1473,7 @@ def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip
     step, sent = 'выбор групп', False
     try:
         reg = _jload(GROUPS, {})
-        avail = [n for n, g in reg.items() if _status(g) in ('проверенная', 'средняя', 'тест')]
+        avail = [n for n, g in reg.items() if _status(g) in ('проверенная', 'средняя', 'малая', 'тест')]
         plan9 = choose_groups(avail, topic, j['day'], (j.get('_meta') or {}).get('регион'), lang, ua_skip)[:limit]
         if len(plan9) < (HIT_MIN if _HIT and lang == 'ua' else 2):
             if lang == 'ua':
@@ -1476,7 +1483,7 @@ def _headline_groups(page, j, kind, path, text, topic, photo, lang='ru', ua_skip
         step = 'ссылка первой группы'
         links = _group_links(page, plan9)
         reg = _jload(GROUPS, {})
-        order = {'проверенная': 0, 'средняя': 1, 'тест': 2}
+        order = {'проверенная': 0, 'средняя': 1, 'малая': 2, 'тест': 3}
         # 13.12.2026 (Евгений, сбой UA «Санчес и Фейхоо»): в группе «Українці в Іспанії (Робота / Оголошення)»
         # после «Добавить группы» окно поста закрывается — 4 раза подряд, повтор брал ту же первую группу.
         # Теперь при повторе первой ставим другую группу, та может попасть только в добавленные.
@@ -1791,7 +1798,7 @@ def _publish(page, j, kind, path, text, topic, photo, bg):
     groups = choose_groups(available, topic, j['day'], (j.get('_meta') or {}).get('регион'), ua_skip=ua_on)
     if kind == 'photo':                      # 07.11.2026: дневной фото-пост — 5 групп вместо 9 (место под рилс в группах)
         reg_ = _jload(GROUPS, {})
-        order = {'проверенная': 0, 'средняя': 1, 'тест': 2}
+        order = {'проверенная': 0, 'средняя': 1, 'малая': 2, 'тест': 3}
         groups = sorted(groups, key=lambda n: order.get(reg_.get(n, {}).get('статус'), 9))[:5]
     picked = []
     for n in groups:
@@ -2237,7 +2244,7 @@ def _group_comments(page, title, text, groups, lang='ru'):
             return
         money = lang == 'ru' and _is_money(title, text)
         reg = _jload(GROUPS, {})
-        order = {'проверенная': 0, 'средняя': 1, 'тест': 2}
+        order = {'проверенная': 0, 'средняя': 1, 'малая': 2, 'тест': 3}
         cands = [g for g in groups if reg.get(g, {}).get('ссылка') and not reg.get(g, {}).get('без ссылок')]
         cands.sort(key=lambda g: (order.get(reg[g].get('статус'), 9), groups.index(g)))
         limit = GC_PER_POST_UA if lang == 'ua' else GC_PER_POST

@@ -805,8 +805,8 @@ def schedule(key, s):
                 ptext = _ig_tags(ptext)
             if p == 'threads':
                 ptext = _threads_clean(ptext)
-            if p == 'threads' and len(ptext) > 500:            # у Threads лимит 500 знаков
-                ptext = ptext[:497].rsplit(' ', 1)[0] + '…'
+            if p == 'threads':                                 # у Threads лимит 500 знаков
+                ptext = _threads_fit(ptext)
             if caption_problems(ptext):                # 18.11.2026: служебные строки в подписи — не ставим
                 log(f"ОШИБКА в подписи {p} служебные строки ({' | '.join(caption_problems(ptext))}) — {name}, не ставлю")
                 e['posts'][p] = {'status': 'ошибка', 'error': 'служебные строки в подписи'}
@@ -1015,6 +1015,24 @@ def _threads_clean(text):
     txt = re.sub(r'(\n\s*⠀?\s*){3,}', '\n\n', txt)
     txt = re.sub(r'(\n[\s⠀]*)+$', '', txt).strip()
     return txt or (text or '').strip()
+
+def _th_len(t):
+    """27.12.2026: Threads считает эмодзи по байтам UTF-8 (💶 = 4 знака): 498 знаков у нас были 501 у них, ошибка 422."""
+    return sum(4 if ord(c) > 0xFFFF else 1 for c in t)
+
+def _threads_fit(text, lim=500, zapas=450):
+    """Влезает в 500 по счёту Threads — не трогаем. Не влезает — режем до 450 по концу фразы, нет такого — по слову."""
+    if _th_len(text) <= lim:
+        return text
+    out = ''
+    for c in text:
+        if _th_len(out + c) > zapas:
+            break
+        out += c
+    ends = [m.end() for m in re.finditer(r'[.!?…](?=\s)', out)]
+    if ends and ends[-1] > zapas // 2:
+        return out[:ends[-1]].strip()
+    return out[:-1].rsplit(' ', 1)[0] + '…'
 
 def _no_links(text):
     return re.sub(r'[ \t]*(https?://\S+|www\.\S+|t\.me/\S+)', '', text or '').strip()
@@ -1574,7 +1592,7 @@ def schedule_text(key, s):
                 x['tries'] = TEXT_TRIES; x['status'] = 'нет аккаунта'; continue
             text = (text or '').strip()
             if p == 'threads':
-                text = _threads_clean(text)
+                text = _threads_fit(_threads_clean(text))
             lim = TEXT_LIMITS.get(p, 500)
             if len(text) > lim:
                 text = text[:lim - 1].rsplit(' ', 1)[0] + '…'

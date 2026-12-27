@@ -94,6 +94,19 @@ for srok, zhdu in (('14 янв 2027\u202fг.', '2027-01-15'), ('25 дек 2026 �
         bad.append(f'немой режим: срок «{srok}» прочитан как {tn["_mute_until"](NEM.format(srok), SEG)}')
 if tn['_mute_until']('Пост в ленте: меня перевели в немой режим до 14 янв 2027 г.', SEG) is not None:
     bad.append('немой режим: обычный пост в ленте принят за плашку')
+# 27.12.2026: Threads считает эмодзи за 4 знака, пост из 498 знаков не вышел (422)
+for _f in ('robot/textposts.py', 'robot/blotato.py'):
+    _n = {'re': re}
+    for fn in ast.parse((ROOT / _f).read_text('utf-8')).body:
+        if isinstance(fn, ast.FunctionDef) and fn.name in ('_th_len', '_threads_500', '_threads_fit'):
+            exec(compile(ast.Module([fn], []), _f, 'exec'), _n)
+    _t = '💶 Заголовок\n\n' + 'Фраза новости. ' * 20 + '\n\n' + 'Ещё фраза тут. ' * 12
+    _t = (_t + 'я' * 500)[:498]
+    _r = _n.get('_threads_500', _n.get('_threads_fit'))(_t)
+    if _n['_th_len'](_t) != 501 or not 100 < _n['_th_len'](_r) <= 450:
+        bad.append(f'{_f}: текст для Threads длиннее предела с учётом эмодзи')
+    if '_threads_fit' in _n and _n['_threads_fit']('а' * 500) != 'а' * 500:
+        bad.append('blotato: текст ровно в 500 знаков зря обрезан')
 files = [x for x in subprocess.check_output(['git', '-c', 'core.quotepath=off', 'ls-files'], cwd=ROOT, text=True).split('\n') if x]
 KEY = re.compile(r'\b\d{8,10}:AA[\w-]{30,}|sk-ant-[\w-]{20}|sk_live_\w{10}|gh[pousr]_\w{30}|github_pat_\w{30}|AIza[\w-]{33}|whsec_\w{16}|GOCSPX-[\w-]{10}|-----BEGIN [A-Z ]*PRIVATE KEY')
 for x in files:
