@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-28T11:38Z",
+ "obnovleno": "2026-12-28T11:58Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 25 свежих",
-  "RTVE: 2 подходящих из 91 свежих",
-  "El País: 1 подходящих из 9 свежих",
-  "El Mundo: 0 подходящих из 10 свежих",
-  "20minutos: 0 подходящих из 19 свежих",
+  "EFE: 3 подходящих из 23 свежих",
+  "RTVE: 2 подходящих из 96 свежих",
+  "El País: 2 подходящих из 12 свежих",
+  "El Mundo: 0 подходящих из 13 свежих",
+  "20minutos: 1 подходящих из 24 свежих",
   "Europa Press: 0 подходящих из 6 свежих",
   "Expansión: 1 подходящих из 3 свежих"
  ],
@@ -32,7 +32,7 @@
     "https://elpais.com/internacional/2026-12-28/el-gobierno-de-cuba-condena-el-ataque-de-estados-unidos-patria-o-muerte.html",
     "https://www.20minutos.es/internacional/gobierno-cuba-califica-atentado-inaceptable-ataque-amenaza-eeuu-patria-muerte-venceremos_7078258_0.html",
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ1BxcUxBWkFVTGZpNW90STBPX2NPNnE4RWZYT1JKaG1fYzlTVkR5d3FySlBMY0Nxb2lfNWNQWDlpU0VMazRNWWRONVM2TFZ4WnJjWEc1dWo4bWJrRFY4OG9ZYXlOS09qYXRGM2hoTURkSVhHLXA4OEloalZETm5aT0xUdzdkbU1DYkk3RW9tTVF4YlY4djdsRzBtV0tfaENLNzZJ?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTXczaGxKbThET0dueGU4c3d0OE1vcWMxY1RtanN5WlZOTWxiR0Nva05TZzNpOWdrSHhyUDBaREtwTlBuZ0dkd05FcWxZQno2TzFjd2Vfby1LSnA3VHdNOVRDUHUtNndpazluZVBpTFZ0Q2RuT1hhWVZJR2NMV18zQ21ZaEFwQ3M?oc=5"
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ1BxcUxBWkFVTGZpNW90STBPX2NPNnE4RWZYT1JKaG1fYzlTVkR5d3FySlBMY0Nxb2lfNWNQWDlpU0VMazRNWWRONVM2TFZ4WnJjWEc1dWo4bWJrRFY4OG9ZYXlOS09qYXRGM2hoTURkSVhHLXA4OEloalZETm5aT0xUdzdkbU1DYkk3RW9tTVF4YlY4djdsRzBtV0tfaENLNzZJ?oc=5"
    ],
    "zametki": [
     {
@@ -78,6 +78,12 @@
      "vremya": "2026-12-28T11:06Z"
     },
     {
+     "izd": "RTVE",
+     "zagolovok": "El PSOE sigue \"con preocupación\" el ataque de Trump a Cuba y el Frente Amplio pide al Gobierno y a Feijóo que lo condenen - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ1BxcUxBWkFVTGZpNW90STBPX2NPNnE4RWZYT1JKaG1fYzlTVkR5d3FySlBMY0Nxb2lfNWNQWDlpU0VMazRNWWRONVM2TFZ4WnJjWEc1dWo4bWJrRFY4OG9ZYXlOS09qYXRGM2hoTURkSVhHLXA4OEloalZETm5aT0xUdzdkbU1DYkk3RW9tTVF4YlY4djdsRzBtV0tfaENLNzZJ?oc=5",
+     "vremya": "2026-12-28T11:06Z"
+    },
+    {
      "izd": "EFE",
      "zagolovok": "Trump asegura que el Gobierno de Cuba está «dispuesto a hablar» - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTXczaGxKbThET0dueGU4c3d0OE1vcWMxY1RtanN5WlZOTWxiR0Nva05TZzNpOWdrSHhyUDBaREtwTlBuZ0dkd05FcWxZQno2TzFjd2Vfby1LSnA3VHdNOVRDUHUtNndpazluZVBpTFZ0Q2RuT1hhWVZJR2NMV18zQ21ZaEFwQ3M?oc=5",
@@ -86,7 +92,7 @@
    ]
   },
   {
-   "tema": "Última hora de la actualidad política, en directo | Cristina Valido (Coalición Canaria) se reúne con Felipe VI en el marco de la ronda de consultas para la investidura de Feijóo",
+   "tema": "Última hora de la actualidad política, en directo | Teodoro Sosa (Primero Canarias) llega a su reunión con el Rey para la ronda de consultas para la investidura de Feijóo",
    "izdaniy": 3,
    "izdaniya": [
     "20minutos",
@@ -94,11 +100,12 @@
     "Europa Press"
    ],
    "pervoe": "2026-12-28T05:59Z",
-   "poslednee": "2026-12-28T10:52Z",
+   "poslednee": "2026-12-28T11:52Z",
    "ssylki": [
     "https://www.20minutos.es/nacional/cambio-gobierno-entra-hoy-su-recta-final-con-las-consultas-rey-que-daran-paso-investidura-feijoo_7078029_0.html",
     "https://www.europapress.es/nacional/noticia-rey-abre-ronda-consultas-partidos-investidura-feijoo-plenas-negociaciones-vox-20261228074540.html",
     "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html",
+    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html"
    ],
@@ -132,6 +139,12 @@
      "zagolovok": "Última hora de la actualidad política, en directo | Cristina Valido (Coalición Canaria) se reúne con Felipe VI en el marco de la ronda de consultas para la investidura de Feijóo",
      "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
      "vremya": "2026-12-28T10:52Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Teodoro Sosa (Primero Canarias) llega a su reunión con el Rey para la ronda de consultas para la investidura de Feijóo",
+     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-28T11:52Z"
     }
    ]
   },
@@ -160,6 +173,26 @@
      "zagolovok": "Al menos once desaparecidos en el derrumbe de un edificio de viviendas en Leverkusen - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02bVRTWWFBcnV0ZFBBUmpyYnRKRnlhVUZjbUFlMzBMcE9qdVBLR1lvUnUzRVMtcXRBQzVOenlfS1BpZnVNV3lHSGJYRU1nNS0yNW8zZVNrQklBNlI4VUNrQ205T1p3R3VLakNRWFk1cW5VRjBtZDFIM2ZoV2M?oc=5",
      "vremya": "2026-12-28T07:51Z"
+    }
+   ]
+  },
+  {
+   "tema": "Leo Harlem, sobre ser sancionado sin tener el carnet de conducir: \"Íbamos en una furgoneta y nos paró la Guardia Civil\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-28T11:00Z",
+   "poslednee": "2026-12-28T11:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/motor/movilidad/leo-harlem-64-anos-sobre-ser-sancionado-sin-tener-carnet-conducir-ibamos-furgoneta-nos-paro-guardia-civil_7076753_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Leo Harlem, sobre ser sancionado sin tener el carnet de conducir: \"Íbamos en una furgoneta y nos paró la Guardia Civil\"",
+     "ssylka": "https://www.20minutos.es/motor/movilidad/leo-harlem-64-anos-sobre-ser-sancionado-sin-tener-carnet-conducir-ibamos-furgoneta-nos-paro-guardia-civil_7076753_0.html",
+     "vremya": "2026-12-28T11:00Z"
     }
    ]
   },
