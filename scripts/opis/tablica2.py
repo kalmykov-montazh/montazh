@@ -15,7 +15,7 @@ fid = lambda s: (re.search(r"/d/([\w-]+)", str(s or "")) or [0, ""])[1]
 url = lambda i: f"https://drive.google.com/file/d/{i}/view"
 CH = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]"); s_ = lambda v: "" if v is None else CH.sub("", str(v))
 def cel(v):                                             # текст в ячейку: не длиннее предела и не формула
-    v = s_(v)[:49000]; return "'" + v if v[:1] in "=+@" else v
+    v = s_(v)[:49000]; return "'" + v if v[:1] in ("=", "+", "@") else v
 
 # ── что лежит на Диске сейчас
 files = {}
@@ -65,12 +65,20 @@ TEMY = [(a, re.compile(b, re.I)) for a, b in TEMY]
 tem = lambda t: ", ".join(a for a, b in TEMY if b.search(t))
 DET = re.compile(r"реб[её]н|подрост|мальчик|девочк|младен|\bдет(?:и|ей|ьми)\b|школьник|малыш", re.I); DOK = re.compile(r"документ|паспорт|переписк|скриншот|банковск\w+ карт|\bчек\b|удостоверен", re.I)
 SEM = re.compile(r"сын|родн|жена|реб[её]н|дет[ие]|Максим|семь", re.I); NET = re.compile(r"не публиковать|семейн|личное", re.I)
+GEO = {k.split("=")[0]: k.split("=")[1] for k in """Valencia=Валенсия|Ciutat Vella=Валенсия или Барселона, старый город|Alboraya=Альборайя|Meliana=Мельяна|Mislata=Мислата|Museros=Мусерос|Sedavi=Седави|Tavernes Blanques=Тавернес-Бланкес|Benitachell=Бенитачель|Sagunto=Сагунто|Cheste=Честе|Benimantell=Бенимантель|Cullera=Кульера|Canet d'En Berenguer=Канет|Montan=Монтан|Montanejos=Монтанехос|Almenara=Альменара|L'Eliana=Л'Элиана|Petres=Петрес|Albuixech=Альбуишек|Xirivella=Ширивелья|Alfafar=Альфафар|Lloret de Mar=Льорет-де-Мар|Tossa de Mar=Тосса-де-Мар|Horta-Guinardo=Барселона|Eixample=Барселона|Kharkiv=Харьков|Kulynychi=Харьков, Кулиничи|Bezlyudivka=Харьков, Безлюдовка|Khorosheve=Харьков, Хорошево|Pokotylivka=Харьков, Покотиловка|Korotych=Харьков, Коротыч|Mala Danylivka=Харьков, Малая Даниловка|Vysokyy=Харьков, Высокий|Slatyne=Слатино|Staryy Saltiv=Старый Салтов|Pechenihy=Печенеги|Kiev=Киев|Vyshhorod=Вышгород|Boryspil'=Борисполь|Yahotyn=Яготин|Odessa=Одесса|Usatove=Усатово|Serhiyivka=Сергеевка|Zatoka=Затока|Gaspra=Крым, Гаспра|Livadiya=Крым, Ливадия|Partenit=Крым, Партенит|Yalta=Крым, Ялта|Miskhor=Крым, Мисхор|Pereval'noe=Крым, Перевальное|Aviatorskoe=Днепр, аэропорт|Dnipropetrovsk=Днепр|Yablunytsya=Карпаты, Яблуница|Tatariv=Карпаты, Татаров|Yaremche=Карпаты, Яремче|Vorokhta=Карпаты, Ворохта|Yasinya=Карпаты, Ясиня|Ivano-Frankivs'k=Ивано-Франковск|Chernivtsi=Черновцы|Zhovkva=Жолква|Luhansk=Луганск|Rozkishne=Луганск, Роскошное|Horlivka=Горловка|Sharm el-Sheikh=Шарм-эль-Шейх|Al Jizah=Гиза, пирамиды|Goeynuek=Турция, Гёйнюк|Belek=Турция, Белек|Bodrum=Турция, Бодрум|Dalyan=Турция, Дальян|Kemer=Турция, Кемер|Mugla=Турция, Мугла|Kiulukioi=Турция|Kos=Кос|Hiliseu-Horia=Гилишеу-Хория|Brno=Брно|Zlatni Pyasatsi=Золотые Пески|Varna=Варна""".split("|")}
+STR = {"ES": "Испания", "UA": "Украина", "EG": "Египет", "TR": "Турция", "RO": "Румыния", "BG": "Болгария", "GR": "Греция", "CZ": "Чехия", "PL": "Польша", "FR": "Франция", "MD": "Молдова", "HU": "Венгрия", "DE": "Германия", "IT": "Италия"}
+def gde(o, geo):                                        # место по-русски, латинское имя в скобках, чтобы нашлось и так и так
+    if geo: a, b = geo[2], STR.get(geo[3], geo[3])
+    elif s_(o): a, _, b = s_(o).partition(", ")
+    else: return ""
+    return f"{GEO[a]} ({a}), {b}" if a in GEO else s_(o) or f"{a}, {b}"
 def mozhno(raz, staroe, opis, metki=()):
     """Можно ли брать в ролики и посты. Осторожно: сомневаемся — пишем «проверить»."""
     a = " ".join(s_(x) for x in staroe)
     if NET.search(a) or "не публиковать" in metki or "Максим" in metki or "семья" in metki: return "НЕТ, личное"
     if SEM.search(a): return "НЕТ, семья или дети в кадре"
     if raz.startswith("Видеогайд"): return "НЕТ, платный гайд"
+    if not opis.strip() and not a.strip(): return "ещё не описано"
     if DOK.search(opis): return "проверить: документ или экран"
     if DET.search(opis): return "проверить: ребёнок или подросток в кадре"
     return "да"
@@ -106,8 +114,7 @@ HV = ["Раздел", "Дата", "Время", "Где снято", "Длина
       "Рубрика", "Что вырезать или проверить", "В каком ролике звучало (само по словам)", RUCH, "Файл", "Ссылка"]
 video, ops, dlin = [], 0, []
 for f in V:
-    r, o = f["r"], f["o"] or [""] * 18; k = chisto(r.get("kadry")); mesto = s_(o[3]) or s_(o[4])
-    if not mesto and r.get("geo"): mesto = f"{r['geo'][2]}, {r['geo'][3]}"
+    r, o = f["r"], f["o"] or [""] * 18; k = chisto(r.get("kadry")); mesto = "; ".join(dict.fromkeys(x for x in (s_(o[3]), gde(o[4], r.get("geo"))) if x))
     m = re.search(r"(20\d\d)[-_]?(\d\d)[-_]?(\d\d)[-_ ]+(\d\d)[-_]?(\d\d)", os.path.basename(f["p"]))
     w = r.get("when") or (f"{m[1]}-{m[2]}-{m[3]} {m[4]}:{m[5]}" if m else "")
     sek = "\n".join(f"{ms(t)} {d}" for t, d in k); vk = s_(o[8]) or " ".join(d for _, d in k[:2])
@@ -129,7 +136,7 @@ for f in files.values():
     m = re.search(r"(20\d\d)[-_]?(\d\d)[-_]?(\d\d)[-_]?(\d\d)?(\d\d)?", nm); w = r.get("when") or (f"{m[1]}-{m[2]}-{m[3]} {m[4] or ''}:{m[5] or ''}" if m else "")
     on = "; ".join(dict.fromkeys(x for x in (r.get("foto"), s_(o[9]), ("Событие: " + s_(e[4])) if e[4] else "") if x)); raz = razd(f["p"])
     if on: opf += 1
-    foto.append([raz, s_(o[1]) or w[:10] or f["t"][:10], s_(o[2]) or w[11:16], s_(o[3]) or (f"{r['geo'][2]}, {r['geo'][3]}" if r.get("geo") else s_(e[2])), r.get("orient") or s_(o[4]),
+    foto.append([raz, s_(o[1]) or w[:10] or f["t"][:10], s_(o[2]) or w[11:16], gde(o[3], r.get("geo")) or gde(e[2], None), r.get("orient") or s_(o[4]),
                  mozhno(raz, [e[5] if s_(e[5]) not in ("нет", "—") else "", e[6]], s_(r.get("foto")), mt), on, "; ".join(x for x in (s_(e[6]), tem(on + " " + " ".join(map(str, mt)))) if x),
                  ", ".join(map(str, mt)) or s_(o[6]), ruch.get(f["id"], ""), f["p"], url(f["id"])])
 foto.sort(key=lambda x: (x[1], x[2]), reverse=True)
@@ -179,7 +186,7 @@ def zapros(l, last, sel, gde, mk):
     q = lambda s: s.replace('"', '""')
     u = " or ".join(f"lower({c}) contains '\"&LOWER($B$1)&\"'" for c in gde)
     return f"IF($B$1=\"\",\"\",IFERROR(QUERY('{l}'!A2:{last},\"select {sel} where ({u})\"&IF($B$2=\"да\",\" and {mk} = 'да'\",\"\")&\" order by B desc limit 400\",0),\"нет\"))"
-FV = zapros("Видео", "R", "B,A,D,E,G,H,I,J,O,P,Q,R", "BDHIJKLMQ", "G"); FP = zapros("Фото", "L", "B,A,D,F,G,H,K,L", "BDGHIK", "F")
+FV = zapros("Видео", f"R{len(video) + 1}", "B,A,D,E,G,H,I,J,O,P,Q,R", "BDHIJKLMQ", "G"); FP = zapros("Фото", f"L{len(foto) + 1}", "B,A,D,F,G,H,K,L", "BDGHIK", "F")
 def form(f):                                            # так Google сам выгружает свои функции, при загрузке он их узнаёт обратно
     f = f.replace('"', '""'); part = [f[i:i + 240] for i in range(0, len(f), 240)]
     for i in range(len(part) - 1):                      # пару кавычек между кусками не разрывать
