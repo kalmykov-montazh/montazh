@@ -253,6 +253,12 @@ export async function onRequestGet({ params, env, request, waitUntil }) {
     waitUntil(bump(env, request, ['go:sroki', 'go:sroki:' + src]));
     return Response.redirect('https://t.me/kalmykov_spain_bot?start=sroki' + (pageLang(request, src) === 'uk' ? 'ua' : '') + (params.key === 'sroki5' ? '-z' : '') + '_' + src, 302);
   }
+  // 28.12.2026: игра «Правда или миф» в боте
+  if (params.key === 'mif') {
+    const src = (new URL(request.url).searchParams.get('src') || 'go').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20) || 'go';
+    waitUntil(bump(env, request, ['go:mif', 'go:mif:' + src]));
+    return Response.redirect('https://t.me/kalmykov_spain_bot?start=mif' + (pageLang(request, src) === 'uk' ? 'ua' : '') + '_' + src, 302);
+  }
   // 18.12.2026 (Евгений: «Фальяс продаём уже сейчас»): /go/falyas — отели в Валенсии сразу на 15–20 марта 2027. Соцсети → подборка в боте, сайт → наш поиск с датами
   if (params.key === 'falyas') {
     const src = (new URL(request.url).searchParams.get('src') || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20);

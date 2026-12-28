@@ -5,6 +5,7 @@ import { srokiStart, srokiStep, srokiText } from '../../_kg/sroki.js'; // 18.12.
 import { hotelStep, hotelText, hotelDebug, askCity, askFallas } from '../../_kg/hotels.js'; // 16.12.2026: автоподборка отелей
 import { toUa, uaLink } from '../../_kg/ua.js'; // 22.12.2026: украинский режим бота
 import { segQuestion, segAnswer, guideRows, shareRow, humanRow, RAZBOR_TEXT, HUMAN_TEXT, vnzhStatusQ, vnzhStatusA } from '../../_kg/botplus.js'; // 03.12.2026: доработка бота
+import { MIF_ROW, mifStart, mifStep, mifOtchet } from '../../_kg/mif.js'; // 28.12.2026: игра «Правда или миф»
 // Публичный бот: выдаёт PDF-шпаргалки с сайта и запоминает людей (лиды).
 // Переменные в Cloudflare Pages: TG_TOKEN (секрет, вносит Евгений), ADMIN_USERNAME (Kalmykov_broker). Секрет вебхука выводится из токена.
 // Хранилище KV с привязкой BOT_KV.
@@ -52,12 +53,11 @@ async function hotelAsk(env, chat, from, src, fallas) {
   const admin = env.BOT_KV && await env.BOT_KV.get('admin');
   if (admin && String(chat) !== admin) await tg(env, 'sendMessage', { chat_id: admin, text: `🏨 Открыл подборку отелей${fallas ? ' на Фальяс' : ''}: ${[from.first_name, from.last_name].filter(Boolean).join(' ')}${from.username ? ' @' + from.username : ''}${src ? ', откуда: ' + src : ''}` });
 }
-function pick(rows, n, seed) { if (rows.length <= n) return rows; const out = []; for (let i = 0; i < n; i++) out.push(rows[(seed + i) % rows.length]); return out; }
 function shortMenu(chat, env) {
-  const seed = Math.floor(Date.now() / 86400000) + (Number(String(chat).slice(-3)) || 0);
   const paid = PAID_ROWS();
   // 18.12.2026 (Евгений: «опять огромный список»): не больше 5 строк — одна шпаргалка дня, две кнопки «все», отель, сроки, новости. Новое не добавлять строкой, а менять местами
-  return pick(freeRows(env), 1, seed).concat([[{ text: '📚 Шпаргалки (' + freeRows(env).length + ')', callback_data: 'allfree' }, { text: '🛒 Гайды (' + paid.length + ')', callback_data: 'allpaid' }]],
+  // 28.12.2026 («да» Евгения): на месте «шпаргалки дня» игра «Правда или миф», все шпаргалки за своей кнопкой
+  return [MIF_ROW].concat([[{ text: '📚 Шпаргалки (' + freeRows(env).length + ')', callback_data: 'allfree' }, { text: '🛒 Гайды (' + paid.length + ')', callback_data: 'allpaid' }]],
     [HOTEL_ROW, SROKI_ROW, LANG_ROW(env)]);
 }
 
@@ -207,6 +207,7 @@ async function langEnv(env, from, chat, pl) {
   if (uaLink(pl) || (u && u.ua)) e.UA = String(chat);
   return e;
 }
+const svoy = (env, f) => !!f && (f.username === env.ADMIN_USERNAME || OWN.includes((f.username || '').toLowerCase()));   // свои нажатия в счёт игры не идут
 export async function onRequestPost({ request, env }) {
   if (!env.TG_TOKEN || request.headers.get('x-telegram-bot-api-secret-token') !== await hookSecret(env)) return new Response('no', { status: 403 });
   const up = await request.json();
@@ -249,6 +250,7 @@ export async function onRequestPost({ request, env }) {
         const [sk = '', ssrc = ''] = pl.toLowerCase().split('_'); await remember(env, m.from, '', ssrc);
         await srokiStart({ tg, env, chat, from: m.from }, sk.split('-')[1] || '', sk.startsWith('srokiua') || !!env.UA);
       }
+      else if (/^mif(ua)?(_|$)/i.test(pl)) { await remember(env, m.from, '', pl.toLowerCase().split('_')[1] || ''); await mifStart({ tg, env, chat, svoy: svoy(env, m.from) }); }
       else if (/^hotel-fallas(_|$)/i.test(pl)) { await hotelAsk(env, chat, m.from, pl.split('_')[1] || '', true); }
       else if (/^hotel(_|$)/i.test(pl)) { await hotelAsk(env, chat, m.from, pl.split('_')[1] || ''); }
       else if (text.startsWith('/start')) {
@@ -313,6 +315,8 @@ export async function onRequestPost({ request, env }) {
         const out = [];
         for (const [id, src, name] of rows.slice(-40)) out.push(`youtu.be/${id} — ${({ nov: 'канал новостей', ek: 'канал экономики', kripto: 'крипто-канал' })[src] || src}: ${await env.BOT_KV.get(name) || 0}`);
         await tg(env, 'sendMessage', { chat_id: chat, disable_web_page_preview: true, text: 'Переходы на лонги YouTube из каналов\n\n' + (out.join('\n') || 'Пока пусто, считаем с 21.12.2026') });
+      } else if (text === '/mif' && svoy(env, m.from)) {
+        await tg(env, 'sendMessage', { chat_id: chat, text: await mifOtchet(env) });
       } else if (text === '/kliki' && m.from && (m.from.username === env.ADMIN_USERNAME || OWN.includes((m.from.username || '').toLowerCase()))) {
         // 26.12.2026: клики по ссылкам по дням, живые и подозрительные отдельно
         await tg(env, 'sendMessage', { chat_id: chat, text: env.STAT_DB ? await otchet(env.STAT_DB).catch(e => 'База не ответила: ' + e.message) : 'База D1 не подключена' });
@@ -406,6 +410,8 @@ export async function onRequestPost({ request, env }) {
         if (data === 'hotel' || data === 'hh') await hotelAsk(env, qc, q.from, 'menu');
         else if (data.endsWith(':x') && env.BOT_KV) { await env.BOT_KV.delete('ss:' + q.from.id); await hotelStep({ tg, env, chat: qc, from: q.from, admin, who }, data); }
         else await hotelStep({ tg, env, chat: qc, from: q.from, admin, who }, data);
+      } else if (data === 'mf' || data.startsWith('mf:')) {
+        await mifStep({ tg, env, chat: qc, svoy: svoy(env, q.from) }, data);   // remember не зовём: он пишет в KV, а там всего 1000 записей в сутки
       } else if (data === 'menu') {
         await sendMenu(env, qc);
       } else if (data === 'allfree') {

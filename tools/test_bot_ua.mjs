@@ -32,7 +32,7 @@ let n = 0;
 for (const ua of [false, true]) {
   const env = { TG_TOKEN: tok, ADMIN_USERNAME: 'z', BOT_KV: kv() }, seen = new Set(), todo = [];
   const step = async (up, who) => { const o = await run(env, up); n++; look(o, ua, (ua ? 'UA ' : 'RU ') + who); for (const b of o) for (const x of ((b.reply_markup || {}).inline_keyboard || []).flat()) if (x.callback_data && !seen.has(x.callback_data) && !/^lang:|^hh:.*:.*:.*:/.test(x.callback_data)) { seen.add(x.callback_data); todo.push(x.callback_data); } };
-  const starts = ['', ...Object.keys(W.GUIDES).filter(k => !!W.GUIDES[k].ua === ua).map(k => k + '_site'), ...Object.keys(PAID).filter(k => PAID[k].live).map(k => 'buy-' + k + (ua ? '_siteua' : '_site')), ua ? 'hotel_siteua' : 'hotel_site', ua ? 'srokiua_x' : 'sroki_x', 'paid'];
+  const starts = ['', ...Object.keys(W.GUIDES).filter(k => !!W.GUIDES[k].ua === ua).map(k => k + '_site'), ...Object.keys(PAID).filter(k => PAID[k].live).map(k => 'buy-' + k + (ua ? '_siteua' : '_site')), ua ? 'hotel_siteua' : 'hotel_site', ua ? 'srokiua_x' : 'sroki_x', ua ? 'mifua_x' : 'mif_x', 'paid'];
   if (ua) await step({ message: { from, chat: { id: 1 }, text: '/start chekua_site' } }, 'chekua');
   for (const s of starts) await step({ message: { from, chat: { id: 1 }, text: ('/start ' + s).trim() } }, '/start ' + s);
   await step({ message: { from, chat: { id: 1 }, text: 'привет' } }, 'текст');
