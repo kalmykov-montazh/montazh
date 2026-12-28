@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-28T17:42Z",
+ "obnovleno": "2026-12-28T18:02Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 20 свежих",
-  "RTVE: 0 подходящих из 94 свежих",
-  "El País: 2 подходящих из 13 свежих",
-  "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 3 подходящих из 33 свежих",
-  "Europa Press: 1 подходящих из 3 свежих",
+  "EFE: 2 подходящих из 22 свежих",
+  "RTVE: 0 подходящих из 89 свежих",
+  "El País: 1 подходящих из 12 свежих",
+  "El Mundo: 1 подходящих из 6 свежих",
+  "20minutos: 3 подходящих из 35 свежих",
+  "Europa Press: 2 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
@@ -55,6 +55,41 @@
    ]
   },
   {
+   "tema": "Las fuerzas minoritarias dan la espalda a Feijóo en su investidura mientras CC condiciona su voto a la política migratoria",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "El País"
+   ],
+   "pervoe": "2026-12-28T12:51Z",
+   "poslednee": "2026-12-28T17:42Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://www.20minutos.es/nacional/las-fuerzas-minoritarias-dan-espalda-feijoo-su-investidura-mientras-cc-condiciona-su-voto-politica-migratoria_7078384_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Maribel Vaquero (PNV) se reúne con Felipe VI en la ronda de contactos para la investidura de Feijóo",
+     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-28T12:51Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Maribel Vaquero (PNV) traslada al Rey su “preocupación” por el acceso de Vox al Gobierno y su negativa a una investidura de Feijóo",
+     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-28T14:06Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Las fuerzas minoritarias dan la espalda a Feijóo en su investidura mientras CC condiciona su voto a la política migratoria",
+     "ssylka": "https://www.20minutos.es/nacional/las-fuerzas-minoritarias-dan-espalda-feijoo-su-investidura-mientras-cc-condiciona-su-voto-politica-migratoria_7078384_0.html",
+     "vremya": "2026-12-28T17:42Z"
+    }
+   ]
+  },
+  {
    "tema": "UPN y CC piden que se reconsidere el recorte de subvenciones a los grupos del Congreso - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
@@ -86,6 +121,66 @@
      "zagolovok": "UPN y CC piden que se reconsidere el recorte de subvenciones a los grupos del Congreso - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdk9fejhNdXJWSGVSaHpLQk1BQTBJek9RRXRZME1qZXNUMTJEUWRPUXZiaGtUOUExdlNSU0tlb0dKV0szc1duaEhFaWpvUlB2TkM4TDF1Z0IxY044Q2cyQ1R5WkdsclFQN2JscEp1S3hoX3BBWmVNSFJXMWpxZWVuWnhtbkROQQ?oc=5",
      "vremya": "2026-12-28T14:02Z"
+    }
+   ]
+  },
+  {
+   "tema": "La niebla pone mañana en riesgo a 4 provincias y serán densas en la meseta norte, depresiones del nordeste y Galicia",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-28T17:57Z",
+   "poslednee": "2026-12-28T17:57Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/28/6b32a2fafc6c832c238b459e.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La niebla pone mañana en riesgo a 4 provincias y serán densas en la meseta norte, depresiones del nordeste y Galicia",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/28/6b32a2fafc6c832c238b459e.html",
+     "vremya": "2026-12-28T17:57Z"
+    }
+   ]
+  },
+  {
+   "tema": "Compromís desvela que el Rey entiende su petición de que no se revierta el uso de lenguas cooficiales en el Congreso",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-28T17:47Z",
+   "poslednee": "2026-12-28T17:47Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-compromis-desvela-rey-entiende-peticion-no-revierta-uso-lenguas-cooficiales-congreso-20261228184744.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Compromís desvela que el Rey entiende su petición de que no se revierta el uso de lenguas cooficiales en el Congreso",
+     "ssylka": "https://www.europapress.es/nacional/noticia-compromis-desvela-rey-entiende-peticion-no-revierta-uso-lenguas-cooficiales-congreso-20261228184744.html",
+     "vremya": "2026-12-28T17:47Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los docentes madrileños en huelga despiden el año con una cabalgata: “La lucha por la educación pública no descansa ni en vacaciones”",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-28T17:45Z",
+   "poslednee": "2026-12-28T17:45Z",
+   "ssylki": [
+    "https://elpais.com/educacion/2026-12-28/los-docentes-madrilenos-en-huelga-despiden-el-ano-con-una-cabalgata-la-lucha-por-la-educacion-publica-no-descansa-ni-en-vacaciones.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Los docentes madrileños en huelga despiden el año con una cabalgata: “La lucha por la educación pública no descansa ni en vacaciones”",
+     "ssylka": "https://elpais.com/educacion/2026-12-28/los-docentes-madrilenos-en-huelga-despiden-el-ano-con-una-cabalgata-la-lucha-por-la-educacion-publica-no-descansa-ni-en-vacaciones.html",
+     "vremya": "2026-12-28T17:45Z"
     }
    ]
   },
@@ -260,40 +355,6 @@
      "zagolovok": "El PNV subraya que no apoyará un Gobierno que dependa de Vox - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YZURmTVdHOWoxUEg3MnNxWklfUU9kX1RhSmlVblFCdG1tUy1LWDVoZlZBTEN3QlJpdTROY0VNLURHSy1kOVp6T2M4Z1RyV1czT3JnSEtsYnRCRGZRWE9tUVJzWjJQN2VMRFJUalJqUWE4bDM2WEFfeEFWOW16Zw?oc=5",
      "vremya": "2026-12-28T14:15Z"
-    }
-   ]
-  },
-  {
-   "tema": "Última hora de la actualidad política, en directo | Maribel Vaquero (PNV) traslada al Rey su “preocupación” por el acceso de Vox al Gobierno y su negativa a una investidura de Feijóo",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-28T11:52Z",
-   "poslednee": "2026-12-28T14:06Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Teodoro Sosa (Primero Canarias) llega a su reunión con el Rey para la ronda de consultas para la investidura de Feijóo",
-     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-28T11:52Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Maribel Vaquero (PNV) se reúne con Felipe VI en la ronda de contactos para la investidura de Feijóo",
-     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-28T12:51Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Maribel Vaquero (PNV) traslada al Rey su “preocupación” por el acceso de Vox al Gobierno y su negativa a una investidura de Feijóo",
-     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-28T14:06Z"
     }
    ]
   },
