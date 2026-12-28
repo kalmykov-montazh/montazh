@@ -52,4 +52,11 @@ partnerOk = false; await run(W.onRequestPost, upd, false); ok(admin().includes('
   ok(x.num === y.num && y.povtor && !z.povtor && !q.povtor && !w.povtor, 'nomer: ' + JSON.stringify([x, y, z, q, w]));
   const K = await import(D + '/functions/p/[key].js'), kk = kv(false), wa = async () => { tgc = []; const w = []; const r = await K.onRequestPost({ params: { key: 'yuristy-wa' }, request: new Request('https://kalmykovgroup.com/p/x', { method: 'POST', body: JSON.stringify({ name: 'Проверка', phone: '+34600000000' }) }), env: { TG_TOKEN: 'T', BOT_KV: kk }, waitUntil: p => w.push(p) }); await Promise.all(w); return [(await r.json()).url, tgc[0].text]; };
   const u1 = await wa(), u2 = await wa(); ok(u1[0] === u2[0] && u2[1].startsWith('🔁'), 'кнопка WhatsApp: повтор не узнан'); }
+// 28.12.2026: партнёр нажал «Старт» 2 раза — Евгению одно сообщение, подключение на месте; чужой аккаунт не перехватывает и виден Евгению
+{ partnerOk = tabOk = true; const kvv = kv(false); await kvv.put('pchat3:oae', '');
+  const reg = async id => { tgc = []; await W.onRequestPost({ request: new Request('https://kalmykovgroup.com/tg/webhook', { method: 'POST', headers: { 'x-telegram-bot-api-secret-token': sec }, body: JSON.stringify({ update_id: id, message: { message_id: 1, text: '/start reg_oae', chat: { id, type: 'private' }, from: { id, first_name: 'П' + id, username: 'p' + id } } }) }), env: { TG_TOKEN: 'T', BOT_KV: kvv }, params: {}, waitUntil: () => {} }); return { a: admin(), p: tgc.filter(b => String(b.chat_id) === String(id)).map(b => b.text).join() }; };
+  const r1 = await reg(71), r2 = await reg(71), r3 = await reg(72);
+  ok(r1.a.includes('подключился') && r1.p.includes('Готово'), 'партнёр подключился, Евгений не узнал');
+  ok(!r2.a && r2.p.includes('уже подключены'), 'повторный «Старт» партнёра: Евгению снова сообщение: ' + r2.a);
+  ok(r3.a.includes('с другого аккаунта') && r3.p.includes('уже подключён') && await kvv.get('pchat3:oae') === '71', 'чужой аккаунт перехватил заявки партнёра'); }
 console.log(bad.length ? '❌ ' + bad.join('\n❌ ') : 'Заявки: ' + files.length + ' форм и бот, всё доходит'); process.exit(bad.length ? 1 : 0);

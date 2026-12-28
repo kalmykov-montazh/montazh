@@ -195,7 +195,14 @@ async function partnerReg(env, m, key) {
   const admin = await env.BOT_KV.get('admin');
   if (admin && chat === admin) { await tg(env, 'sendMessage', { chat_id: chat, text: 'Ссылка работает. Это ссылка для партнёра — этот аккаунт не подключаю, сюда и так приходят копии заявок' }); return; }
   if (old && old !== chat) { await tg(env, 'sendMessage', { chat_id: chat, text: 'Этот раздел уже подключён. Если это ошибка — напишите Евгению' }); if (admin) await tg(env, 'sendMessage', { chat_id: admin, text: `⚠️ Попытка подключиться к заявкам «${key}» с другого аккаунта: ${f.first_name || ''} @${f.username || '—'}` }); return; }
-  await env.BOT_KV.put('pchat3:' + key, chat);
+  // 28.12.2026: Яна нажала «Старт» 2 раза, и Евгению пришло 2 одинаковых сообщения. Тот же партнёр ещё раз — отвечаем только ему.
+  // Хранилище до минуты может отвечать «пусто», поэтому свежее подключение помним ещё и в кэше
+  const metka = new Request('https://kalmykovgroup.com/__reg/' + key + '/' + chat);
+  let uzhe = old === chat;
+  try { uzhe = uzhe || !!(await caches.default.match(metka)); } catch (e) { /* кэша нет — хватит хранилища */ }
+  if (old !== chat) await env.BOT_KV.put('pchat3:' + key, chat);
+  if (uzhe) { await tg(env, 'sendMessage', { chat_id: chat, text: 'Вы уже подключены, всё работает. Заявки от Kalmykov Group будут приходить сюда' }); return; }
+  try { await caches.default.put(metka, new Response('1', { headers: { 'Cache-Control': 'max-age=300' } })); } catch (e) { /* молча дальше */ }
   await tg(env, 'sendMessage', { chat_id: chat, text: 'Готово! Сюда будут приходить заявки от Kalmykov Group с номером и контактом клиента' });
   if (admin) await tg(env, 'sendMessage', { chat_id: admin, text: `✅ К заявкам «${key}» подключился ${f.first_name || ''} @${f.username || '—'}` });
 }
