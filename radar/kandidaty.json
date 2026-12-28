@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-28T12:18Z",
+ "obnovleno": "2026-12-28T12:38Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 25 свежих",
-  "RTVE: 2 подходящих из 71 свежих",
-  "El País: 3 подходящих из 16 свежих",
-  "El Mundo: 0 подходящих из 13 свежих",
-  "20minutos: 1 подходящих из 26 свежих",
-  "Europa Press: 0 подходящих из 6 свежих",
+  "EFE: 5 подходящих из 28 свежих",
+  "RTVE: 3 подходящих из 65 свежих",
+  "El País: 3 подходящих из 17 свежих",
+  "El Mundo: 0 подходящих из 10 свежих",
+  "20minutos: 2 подходящих из 25 свежих",
+  "Europa Press: 0 подходящих из 7 свежих",
   "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
   {
-   "tema": "Los demócratas cargan contra Trump por su operación en Cuba sin el aval del Congreso",
+   "tema": "El Gobierno de Barbón culmina la legislatura con su octavo presupuesto consecutivo aprobado - EFE - Agencia de noticias",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -23,7 +23,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-28T08:17Z",
-   "poslednee": "2026-12-28T12:09Z",
+   "poslednee": "2026-12-28T12:36Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-frente-amplio-condena-ataque-cuba-iu-tilda-crimen-guerra-sumar-habla-terrorismo-estado-20261228091700.html",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XN1o4UGNEamZWMl9LcFJFQnNHcjZKaFdpR09BbXphRkJFeEUySDRCYnBYdkZuQjJSdHJ6TTNwbHd2eURNQnFPeEdxRGxianljZVRjNS00R2NUQzhJU0lRVkRHbWRzazdmc3VxQUN5YjdJUVZ6V3RZ?oc=5",
@@ -100,6 +100,12 @@
      "zagolovok": "Los demócratas cargan contra Trump por su operación en Cuba sin el aval del Congreso",
      "ssylka": "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html",
      "vremya": "2026-12-28T12:09Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno de Barbón culmina la legislatura con su octavo presupuesto consecutivo aprobado - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcl8yYWJOUTB1RDJ5ZkZoaFYyUkEwMTZTQ0NJeWVvZkswUURCNjFrN0haektCX3EyQTdkTmtub1hCTUhJd0pwa3FDY0ZLN1RfU1FNMm9Od0FtUzh3bUFTR1Z3WXpMaUdVQ2FGb1d1U1lEYWRVUHg1THo1b2FQQjlQZDA0UWp0VEJVMzZhdUNoZ0tZa29rMmNEVmNMUXJEbUFfM2NDcTNsYjlQaFU?oc=5",
+     "vremya": "2026-12-28T12:36Z"
     }
    ]
   },
@@ -170,6 +176,46 @@
      "zagolovok": "Al menos once desaparecidos en el derrumbe de un edificio de viviendas en Leverkusen - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02bVRTWWFBcnV0ZFBBUmpyYnRKRnlhVUZjbUFlMzBMcE9qdVBLR1lvUnUzRVMtcXRBQzVOenlfS1BpZnVNV3lHSGJYRU1nNS0yNW8zZVNrQklBNlI4VUNrQ205T1p3R3VLakNRWFk1cW5VRjBtZDFIM2ZoV2M?oc=5",
      "vremya": "2026-12-28T07:51Z"
+    }
+   ]
+  },
+  {
+   "tema": "Gasolina, híbridos y eléctricos: estos son todos los coches nuevos que llegan al mercado en 2027",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-28T12:21Z",
+   "poslednee": "2026-12-28T12:21Z",
+   "ssylki": [
+    "https://www.20minutos.es/motor/actualidad/coches-nuevos-llegan-mercado-2027_7078249_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Gasolina, híbridos y eléctricos: estos son todos los coches nuevos que llegan al mercado en 2027",
+     "ssylka": "https://www.20minutos.es/motor/actualidad/coches-nuevos-llegan-mercado-2027_7078249_0.html",
+     "vremya": "2026-12-28T12:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Gala 'Inocente 2026' ayudará a los niños con discapacidad y a sus familias - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-28T11:33Z",
+   "poslednee": "2026-12-28T11:33Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2M5aHNneHE4T0JIaTZ4Y244WGlUTXJTR3F3Zm5MR1BnQlN5UzA5azZoOGxoVHh0bS1lSGlZUkQ3OUVqd040a3ZIZjdrSGdtZlZsU0JhZUJYemNzY3dJYnZmVXZENnEyRDRHSWJGUDUwb3p0a0J0NmRTVXhSekZzcnA2cFVublN6SU1PNExEaHN0dXhFQllsT3VYNWJRMm9SZkc3TG5uWHkzNlVQSy14Sg?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "La Gala 'Inocente 2026' ayudará a los niños con discapacidad y a sus familias - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2M5aHNneHE4T0JIaTZ4Y244WGlUTXJTR3F3Zm5MR1BnQlN5UzA5azZoOGxoVHh0bS1lSGlZUkQ3OUVqd040a3ZIZjdrSGdtZlZsU0JhZUJYemNzY3dJYnZmVXZENnEyRDRHSWJGUDUwb3p0a0J0NmRTVXhSekZzcnA2cFVublN6SU1PNExEaHN0dXhFQllsT3VYNWJRMm9SZkc3TG5uWHkzNlVQSy14Sg?oc=5",
+     "vremya": "2026-12-28T11:33Z"
     }
    ]
   },
