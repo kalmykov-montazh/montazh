@@ -9,11 +9,11 @@ on:
       what: {description: "video, photo или all", default: "all"}
       only: {description: "регулярка по пути (пусто — всё)", default: ""}
       limit: {description: "проба: сколько файлов (0 — все)", default: "0"}
-      shards: {description: "сколько машин", default: "12"}
+      shards: {description: "сколько машин", default: "10"}
       dir: {description: "папка итогов внутри «Опись»", default: "_архив2"}
 
 concurrency: {group: opis2, cancel-in-progress: false}
-permissions: {contents: read}
+permissions: {contents: read, actions: write}
 
 jobs:
   spisok:
@@ -46,7 +46,7 @@ jobs:
     if: needs.spisok.outputs.m != '[]'
     runs-on: ubuntu-24.04
     timeout-minutes: 355
-    strategy: {fail-fast: false, max-parallel: 12, matrix: {shard: "${{ fromJSON(needs.spisok.outputs.m) }}"}}
+    strategy: {fail-fast: false, max-parallel: 10, matrix: {shard: "${{ fromJSON(needs.spisok.outputs.m) }}"}}
     steps:
       - uses: actions/checkout@v4
       - uses: ./.github/actions/rclone
@@ -79,3 +79,18 @@ jobs:
       - name: Описание
         env: {SHARD: "${{ matrix.shard }}", RUN: "${{ github.run_id }}", D: "montazh:Брокер/работа/Опись/${{ inputs.dir }}"}
         run: python3 -u scripts/opis/opis2.py
+  dalshe:   # осталось неописанное — запускает сам себя ещё раз, пока не кончится
+    needs: [spisok, opis]
+    if: always() && needs.spisok.outputs.m != '[]' && needs.spisok.outputs.m != '' && inputs.limit == '0'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/rclone
+        with: {token: "${{ secrets.RCLONE_TOKEN }}", client_id: "${{ secrets.RCLONE_CLIENT_ID }}", client_secret: "${{ secrets.RCLONE_CLIENT_SECRET }}"}
+      - env: {GH_TOKEN: "${{ github.token }}", P: "montazh:Брокер/работа/Опись/${{ inputs.dir }}"}
+        run: |
+          rclone copyto "$P/manifest_${{ github.run_id }}.json" m.json && mkdir -p r && rclone copy "$P" r --include "results_${{ github.run_id }}_*.jsonl" -q
+          N=$(python3 -c "import json;print(len(json.load(open('m.json'))))"); G=$(cat r/*.jsonl 2>/dev/null | wc -l); E=$(cat r/*.jsonl 2>/dev/null | grep -c '"error"' || true)
+          echo "::notice::в списке $N, описано $G, из них с ошибкой $E"
+          # ничего не продвинулось — не крутиться по кругу
+          if [ "$G" -lt "$N" ] && [ "$((G - E))" -gt 5 ]; then gh workflow run opis2.yml -f what="${{ inputs.what }}" -f only="${{ inputs.only }}" -f shards="${{ inputs.shards }}" -f dir="${{ inputs.dir }}"; fi

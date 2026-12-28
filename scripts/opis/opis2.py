@@ -75,6 +75,8 @@ def video(loc, rec, key):
         s = small(im)
         if last is None or float((s * last).mean()) < 0.72: keep.append((t, im)); last = s
     cap = 6 if d <= 20 else (10 if d <= 60 else (14 if d <= 180 else 20))
+    if len(rec.get("speech") or "") > 9 * d: cap = min(cap, 5)            # человек говорит в камеру: важны слова, хватит 5 кадров
+    if re.match(r"(Опубликованные|Готовые|К публикации|На проверке|На потом|Архив для|Хуки|Архив Telegram)", rec["path"]): cap = 3
     if len(keep) > cap: keep = [keep[round(i * (len(keep) - 1) / (cap - 1))] for i in range(cap)]
     rec["kadry"] = [[round(t), ask(im, Q_V)] for t, im in keep]
     c = [fr[round(i * (len(fr) - 1) / 7)] for i in range(8)] if len(fr) > 8 else fr

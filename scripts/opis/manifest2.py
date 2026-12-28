@@ -17,12 +17,15 @@ for x in json.load(open("all.json")):
     if ONLY and not re.search(ONLY, p): continue
     if f"{p}|{x['Size']}" in done: continue
     items.append({"path": p, "size": x["Size"], "fid": x.get("ID", ""), "kind": k, "mod": x["ModTime"][:19]})
-items.sort(key=lambda i: i["path"])
+PO = [r"^Сырые/", r"^Архив Google Фото/(2026/(11|12)|2025/12)", r"^(Хуки|Куски|Архив Telegram|Видеогайд)", r"^(Готовые|К публикации|На проверке|На потом|Архив для)", r"^Посты/Фото/",
+      r"^Опубликованные", r"^Архив Google Фото/202[56].*", r"^Архив Google Фото/.*\.(mp4|mov|3gp|m4v|mkv|avi)$", r"^Архив Google Фото"]   # сначала то, что нужнее монтажу
+pri = lambda p: next((n for n, r in enumerate(PO) if re.search(r, p, re.I)), 9)
+items.sort(key=lambda i: (pri(i["path"]), i["kind"] != "video", i["path"]))
 if LIM: items = items[:: max(1, len(items) // LIM)][:LIM]
 N = max(1, min(N, len(items)))
 load = [0.0] * N
 w = lambda i: i["size"] / 25e6 + (60 if i["kind"] == "video" else 12)   # секунды: скачать + описать
-for i in sorted(items, key=w, reverse=True):
+for i in items:                                         # по порядку важности, на самую свободную машину
     k = load.index(min(load)); i["shard"] = k; load[k] += w(i)
 json.dump(items, open("manifest.json", "w"), ensure_ascii=False)
 print(f"к описанию {len(items)}, уже было {len(done)}, машин {N}")
