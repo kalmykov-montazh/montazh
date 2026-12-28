@@ -1,20 +1,18 @@
 {
- "obnovleno": "2026-12-28T14:20Z",
+ "obnovleno": "2026-12-28T14:40Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "EFE: 0 подходящих из 0 свежих",
-  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "RTVE: 0 подходящих из 0 свежих",
-  "El País: 1 подходящих из 15 свежих",
-  "El Mundo: 0 подходящих из 10 свежих",
-  "20minutos: 4 подходящих из 33 свежих",
-  "Europa Press: 2 подходящих из 11 свежих",
+  "EFE: 6 подходящих из 28 свежих",
+  "RTVE: 0 подходящих из 47 свежих",
+  "El País: 1 подходящих из 11 свежих",
+  "El Mundo: 2 подходящих из 11 свежих",
+  "20minutos: 1 подходящих из 25 свежих",
+  "Europa Press: 4 подходящих из 12 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "Congresistas de EE.UU. cargan contra Trump por el ataque en Cuba sin contar con el aval del Congreso - EFE - Agencia de noticias",
+   "tema": "CC denuncia que los grupos pequeños del Congreso se quedarán casi sin personal con los recortes que planean PP y Vox",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -25,7 +23,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-28T09:00Z",
-   "poslednee": "2026-12-28T13:56Z",
+   "poslednee": "2026-12-28T14:23Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XN1o4UGNEamZWMl9LcFJFQnNHcjZKaFdpR09BbXphRkJFeEUySDRCYnBYdkZuQjJSdHJ6TTNwbHd2eURNQnFPeEdxRGxianljZVRjNS00R2NUQzhJU0lRVkRHbWRzazdmc3VxQUN5YjdJUVZ6V3RZ?oc=5",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdWxJMi00NGdMeDh1bzBYa3g4VXg4UUw2NElHUnVreU56OG1BakNkSnh0NWpJcmhRQmpHZVhTR04xMVI0czRkRmFSdFQtOUNLZkRkbmJZajZCWHlOWTdUUzBQbHgtSFBqQ0c0Q20wSU90MU5DLWVNMTdJTmFfWkkwT1lWNmlYWUFGa013NVh6dENMT2Jj?oc=5",
@@ -120,6 +118,50 @@
      "zagolovok": "Congresistas de EE.UU. cargan contra Trump por el ataque en Cuba sin contar con el aval del Congreso - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZGVSLVhMakJZbjBMZTU1eUIzQkxoMDBWYTBrRWNaRDYxWVVNMjJLSGUzZndoY2JfemY4ckN0UUljSEZ2d1FCQTY2WFFHRHU3SjREcGlIajJReExRUUZ1TWtmUjBiZl9sVlZmWGljRFNSMjNRUkR4UTN6Nm5ISVZISWdR?oc=5",
      "vremya": "2026-12-28T13:56Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "UPN y CC piden que se reconsidere el recorte de subvenciones a los grupos del Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdk9fejhNdXJWSGVSaHpLQk1BQTBJek9RRXRZME1qZXNUMTJEUWRPUXZiaGtUOUExdlNSU0tlb0dKV0szc1duaEhFaWpvUlB2TkM4TDF1Z0IxY044Q2cyQ1R5WkdsclFQN2JscEp1S3hoX3BBWmVNSFJXMWpxZWVuWnhtbkROQQ?oc=5",
+     "vremya": "2026-12-28T14:02Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El PNV subraya que no apoyará un Gobierno que dependa de Vox - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YZURmTVdHOWoxUEg3MnNxWklfUU9kX1RhSmlVblFCdG1tUy1LWDVoZlZBTEN3QlJpdTROY0VNLURHSy1kOVp6T2M4Z1RyV1czT3JnSEtsYnRCRGZRWE9tUVJzWjJQN2VMRFJUalJqUWE4bDM2WEFfeEFWOW16Zw?oc=5",
+     "vremya": "2026-12-28T14:15Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Feijóo sólo amarra por ahora el voto de UPN: el PNV rechaza apoyar un Gobierno que dependa de Vox y CC pone condiciones",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/28/6b324dfae85eceb02a8b458e.html",
+     "vremya": "2026-12-28T14:23Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "CC denuncia que los grupos pequeños del Congreso se quedarán casi sin personal con los recortes que planean PP y Vox",
+     "ssylka": "https://www.europapress.es/nacional/noticia-cc-denuncia-grupos-pequenos-congreso-quedaran-casi-personal-recortes-planean-pp-vox-20261228152313.html",
+     "vremya": "2026-12-28T14:23Z"
+    }
+   ]
+  },
+  {
+   "tema": "El PNV comunica al Rey su rechazo a un Gobierno de PP y Vox por temor a un \"retroceso\" en derechos y autogobierno vasco",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-28T14:25Z",
+   "poslednee": "2026-12-28T14:25Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-pnv-comunica-rey-rechazo-gobierno-pp-vox-temor-retroceso-derechos-autogobierno-vasco-20261228152552.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El PNV comunica al Rey su rechazo a un Gobierno de PP y Vox por temor a un \"retroceso\" en derechos y autogobierno vasco",
+     "ssylka": "https://www.europapress.es/nacional/noticia-pnv-comunica-rey-rechazo-gobierno-pp-vox-temor-retroceso-derechos-autogobierno-vasco-20261228152552.html",
+     "vremya": "2026-12-28T14:25Z"
     }
    ]
   },
@@ -388,26 +430,6 @@
      "zagolovok": "¿Hasta cuándo se mantienen los descuentos en la gasolina y diésel?",
      "ssylka": "https://www.expansion.com/economia/2026/12/28/mantienen-descuentos-gasolina-diesel.html",
      "vremya": "2026-12-28T10:16Z"
-    }
-   ]
-  },
-  {
-   "tema": "La UE ofrece ayuda al presidente electo de Serbia para combatir la corrupción - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-28T08:31Z",
-   "poslednee": "2026-12-28T08:31Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xaWlIaEt2ZVUyLVZVZERYeTV5dDdEUDdYV2NiQ1pFc0JhVEp6UGpwbzRyc2k2RW9VUzBVYlV2c09ZU2tmYTN1M0kxeHduUEtuU0h6SzlURzc3QlpYT2VRbnBocDFkNzdIcjVYcF9maGdzZmg0bURJNTMwc2NORHM?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La UE ofrece ayuda al presidente electo de Serbia para combatir la corrupción - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xaWlIaEt2ZVUyLVZVZERYeTV5dDdEUDdYV2NiQ1pFc0JhVEp6UGpwbzRyc2k2RW9VUzBVYlV2c09ZU2tmYTN1M0kxeHduUEtuU0h6SzlURzc3QlpYT2VRbnBocDFkNzdIcjVYcF9maGdzZmg0bURJNTMwc2NORHM?oc=5",
-     "vremya": "2026-12-28T08:31Z"
     }
    ]
   }
