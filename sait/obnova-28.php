@@ -1,7 +1,9 @@
 <?php
-// Разовая замена _sync.php на версию из GitHub (28.12.2026). Берёт только файл с известным отпечатком, потом удаляет себя
-$f = __DIR__ . '/_sync.php'; $d = @file_get_contents('https://raw.githubusercontent.com/kalmykov-montazh/montazh/main/hosting-netx/_sync.php');
-if (hash('sha256', (string)$d) !== '6b46cdb46cc63afacb54932ccaa6b0388234025e51adb38edb704f40f6ebb5a0') exit('GitHub: ne ta versiya');
-$c = hash_file('sha256', $f); if ($c === '6b46cdb46cc63afacb54932ccaa6b0388234025e51adb38edb704f40f6ebb5a0') { @unlink(__FILE__); exit('uzhe stoit'); }
-if ($c !== 'aeed26a36ad582302e7608948f3b22ff15c86d92dc05346dfc1bf6f2a0aeba89') exit('na servere drugaya versiya, nichego ne menyal: ' . substr($c, 0, 12));
-@copy($f, __DIR__ . '/_data/_sync-20261228.bak'); file_put_contents("$f.tmp", $d); rename("$f.tmp", $f); @unlink(__FILE__); echo 'gotovo';
+// Разовая сверка _sync.php с версией из GitHub (28.12.2026). Показывает только отличающиеся строки, длинные слова спрятаны. Удаляет себя
+header('Content-Type: text/plain; charset=utf-8');
+$a = preg_split('/\r?\n/', (string)@file_get_contents('https://raw.githubusercontent.com/kalmykov-montazh/montazh/dde6cac6/hosting-netx/_sync.php'));
+$t = file_get_contents(__DIR__ . '/_sync.php'); $b = preg_split('/\r?\n/', $t);
+$m = function ($s) { return preg_replace('/[A-Za-z0-9_\-]{24,}/', '[скрыто]', $s); };
+echo 'CRLF ', substr_count($t, "\r\n"), ', строк ', count($a), ' и ', count($b), "\n";
+foreach (array_diff($b, $a) as $i => $l) echo 'server ', $i + 1, ': ', $m($l), "\n"; foreach (array_diff($a, $b) as $i => $l) echo 'github ', $i + 1, ': ', $m($l), "\n";
+@unlink(__FILE__);
