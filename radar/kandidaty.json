@@ -1,180 +1,101 @@
 {
- "obnovleno": "2026-12-27T21:49Z",
+ "obnovleno": "2026-12-28T07:15Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 6 свежих",
-  "RTVE: 1 подходящих из 74 свежих",
-  "El País: 0 подходящих из 2 свежих",
-  "El Mundo: 0 подходящих из 1 свежих",
-  "20minutos: 0 подходящих из 9 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "EFE: 1 подходящих из 11 свежих",
+  "RTVE: 1 подходящих из 37 свежих",
+  "El País: 0 подходящих из 1 свежих",
+  "El Mundo: 0 подходящих из 0 свежих",
+  "20minutos: 3 подходящих из 27 свежих",
+  "Europa Press: 2 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "El Rey abre la ronda de consultas con los partidos para la investidura de Feijóo, en plenas negociaciones con Vox",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-28T05:59Z",
+   "poslednee": "2026-12-28T06:45Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/cambio-gobierno-entra-hoy-su-recta-final-con-las-consultas-rey-que-daran-paso-investidura-feijoo_7078029_0.html",
+    "https://www.europapress.es/nacional/noticia-rey-abre-ronda-consultas-partidos-investidura-feijoo-plenas-negociaciones-vox-20261228074540.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El cambio de Gobierno entra hoy en su recta final con las consultas del Rey que darán paso a la investidura de Feijóo",
+     "ssylka": "https://www.20minutos.es/nacional/cambio-gobierno-entra-hoy-su-recta-final-con-las-consultas-rey-que-daran-paso-investidura-feijoo_7078029_0.html",
+     "vremya": "2026-12-28T05:59Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Rey abre la ronda de consultas con los partidos para la investidura de Feijóo, en plenas negociaciones con Vox",
+     "ssylka": "https://www.europapress.es/nacional/noticia-rey-abre-ronda-consultas-partidos-investidura-feijoo-plenas-negociaciones-vox-20261228074540.html",
+     "vremya": "2026-12-28T06:45Z"
+    }
+   ]
+  },
   {
    "tema": "Elecciones presidenciales - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-27T16:23Z",
-   "poslednee": "2026-12-27T20:56Z",
+   "pervoe": "2026-12-28T06:53Z",
+   "poslednee": "2026-12-28T06:53Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOWlSZXA2dGFWd3JsMFBGRjBxNy05VXFaNTF1N3NzekRUS1gyWHBIX1owUGF3TTY1RWZQNVpSUTdxVkpjd1JYOEszQk9tWkpyNXZ4T29halg1ZENHeTVjVC05ZG1jVzNOMmV6T19maFlCQVUtZVhqYmtINmZKbFNmeE1BQmo2S3NvYk03ZlpYX3FUUWF4TDRQOU5NZlpJLUluVlhaNG1BczJnQlRNZEZ6Y2JRdVdkaTVlZ213cUsxUHpWaF85SU9WaGUxRk9Ia25E?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbU1meGNVOFBIemVlb0tIVDJfd2EyajloQ1JhWlZFSHg5OVVWNmJOUG5LMmZvWWRUMzdpWDRZVzQwS3A5dXI0elI4Z3RhOTNvY0dJVnJfeW1RS0ZPTTF0U2pPdFJoclF2WVE?oc=5"
    ],
    "zametki": [
     {
      "izd": "RTVE",
-     "zagolovok": "La Lista de Estudiantes busca consagrar el cambio político en Serbia en las elecciones presidenciales - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOWlSZXA2dGFWd3JsMFBGRjBxNy05VXFaNTF1N3NzekRUS1gyWHBIX1owUGF3TTY1RWZQNVpSUTdxVkpjd1JYOEszQk9tWkpyNXZ4T29halg1ZENHeTVjVC05ZG1jVzNOMmV6T19maFlCQVUtZVhqYmtINmZKbFNmeE1BQmo2S3NvYk03ZlpYX3FUUWF4TDRQOU5NZlpJLUluVlhaNG1BczJnQlRNZEZ6Y2JRdVdkaTVlZ213cUsxUHpWaF85SU9WaGUxRk9Ia25E?oc=5",
-     "vremya": "2026-12-27T16:23Z"
-    },
-    {
-     "izd": "RTVE",
      "zagolovok": "Elecciones presidenciales - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbU1meGNVOFBIemVlb0tIVDJfd2EyajloQ1JhWlZFSHg5OVVWNmJOUG5LMmZvWWRUMzdpWDRZVzQwS3A5dXI0elI4Z3RhOTNvY0dJVnJfeW1RS0ZPTTF0U2pPdFJoclF2WVE?oc=5",
-     "vremya": "2026-12-27T20:56Z"
+     "vremya": "2026-12-28T06:53Z"
     }
    ]
   },
   {
-   "tema": "Fujimori anuncia subsidio de combustible también para los transportistas fluviales - EFE - Agencia de noticias",
+   "tema": "Mejores hipotecas fijas de diciembre de 2026: desde el 2,75% TIN en Banco Sabadell e Ibercaja",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-28T06:46Z",
+   "poslednee": "2026-12-28T06:46Z",
+   "ssylki": [
+    "https://www.20minutos.es/finanzas-ahorro/mejores-hipotecas-fijas-diciembre-2026-desde-2-75-tin-banco-sabadell-ibercaja_7076569_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Mejores hipotecas fijas de diciembre de 2026: desde el 2,75% TIN en Banco Sabadell e Ibercaja",
+     "ssylka": "https://www.20minutos.es/finanzas-ahorro/mejores-hipotecas-fijas-diciembre-2026-desde-2-75-tin-banco-sabadell-ibercaja_7076569_0.html",
+     "vremya": "2026-12-28T06:46Z"
+    }
+   ]
+  },
+  {
+   "tema": "España despide otro año más sin haber solucionado el problema de la vivienda - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-27T20:38Z",
-   "poslednee": "2026-12-27T20:38Z",
+   "pervoe": "2026-12-28T06:00Z",
+   "poslednee": "2026-12-28T06:00Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSnJMYUZCalNUT253LTdkU203dmEzM0ROY3RxNV80SUN4ZWNsQlJGZmNBcmhOQV8tSGhvangyamItdjhMMmlWeUNBQ0ZiSU9Cd2x0aWY4MjIzWTM1cEZOeVVZbi1oUExxd1RfajZTUW5WbTNIaGlIWUl4VGdHeC1lSllBUXpEb1pabTNGZ0N3VVc0dXZnbU9fTQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtLWRJRFBpaW5OcGMwR2pTOTJWZmdiR041bmIzYWtMX1Y1RnNfemtubDJweGhtdXNlSVRzTmhvd1dIaEU4Z2FndmNIRHlobVpkV1hmRWJqekQtbHIwbkVIZ2pfWHQtblA1NWJ6bVc2TGxhR0xwNV9BbER3?oc=5"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "Fujimori anuncia subsidio de combustible también para los transportistas fluviales - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSnJMYUZCalNUT253LTdkU203dmEzM0ROY3RxNV80SUN4ZWNsQlJGZmNBcmhOQV8tSGhvangyamItdjhMMmlWeUNBQ0ZiSU9Cd2x0aWY4MjIzWTM1cEZOeVVZbi1oUExxd1RfajZTUW5WbTNIaGlIWUl4VGdHeC1lSllBUXpEb1pabTNGZ0N3VVc0dXZnbU9fTQ?oc=5",
-     "vremya": "2026-12-27T20:38Z"
-    }
-   ]
-  },
-  {
-   "tema": "Comprobar Bonoloto: resultados de hoy, domingo 27 de diciembre de 2026",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-27T19:00Z",
-   "poslednee": "2026-12-27T19:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-domingo-27-diciembre-2026_7078111_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Comprobar Bonoloto: resultados de hoy, domingo 27 de diciembre de 2026",
-     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-domingo-27-diciembre-2026_7078111_0.html",
-     "vremya": "2026-12-27T19:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "El rey abre las consultas con los partidos para la investidura de Feijóo mientras PP y Vox negocian el futuro Gobierno - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-27T18:33Z",
-   "poslednee": "2026-12-27T18:33Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNm8yT2ZfR2pqUnFZdjhnaFR3d2VEX1pMLUVicHNUdFJYbHJISkZrRW00R2xqdWs5dUdTczhLazhWaFkyUTR0ZWVuMXlCQmtULXZpY3UwdE5pRkdZMnZQQ2hNa3FyN0NqMWdISlgta2dNVDVEMDRrX01aZ0RXdFJQbXV6dEVYZjM1SlRaRVlRT0JIX19YVGlPN2psaW0ySlA4VWhwZ0x5NExDUHJ4MEZZ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El rey abre las consultas con los partidos para la investidura de Feijóo mientras PP y Vox negocian el futuro Gobierno - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNm8yT2ZfR2pqUnFZdjhnaFR3d2VEX1pMLUVicHNUdFJYbHJISkZrRW00R2xqdWs5dUdTczhLazhWaFkyUTR0ZWVuMXlCQmtULXZpY3UwdE5pRkdZMnZQQ2hNa3FyN0NqMWdISlgta2dNVDVEMDRrX01aZ0RXdFJQbXV6dEVYZjM1SlRaRVlRT0JIX19YVGlPN2psaW0ySlA4VWhwZ0x5NExDUHJ4MEZZ?oc=5",
-     "vremya": "2026-12-27T18:33Z"
-    }
-   ]
-  },
-  {
-   "tema": "Las autoras que desenmascaran el machismo recalcitrante que Putin ha impuesto también a la guerra en Ucrania",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-27T17:49Z",
-   "poslednee": "2026-12-27T17:49Z",
-   "ssylki": [
-    "https://www.elmundo.es/yodona/actualidad/2026/12/27/6b2a5880fdddff13378b45bc.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Las autoras que desenmascaran el machismo recalcitrante que Putin ha impuesto también a la guerra en Ucrania",
-     "ssylka": "https://www.elmundo.es/yodona/actualidad/2026/12/27/6b2a5880fdddff13378b45bc.html",
-     "vremya": "2026-12-27T17:49Z"
-    }
-   ]
-  },
-  {
-   "tema": "Alertan de la desaparición de una patera con hasta 12 personas a bordo que viajaba rumbo a Baleares",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-27T16:37Z",
-   "poslednee": "2026-12-27T16:37Z",
-   "ssylki": [
-    "https://www.20minutos.es/baleares/alertan-desaparicion-una-patera-con-hasta-12-personas-bordo-que-viajaba-rumbo-baleares_7078087_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Alertan de la desaparición de una patera con hasta 12 personas a bordo que viajaba rumbo a Baleares",
-     "ssylka": "https://www.20minutos.es/baleares/alertan-desaparicion-una-patera-con-hasta-12-personas-bordo-que-viajaba-rumbo-baleares_7078087_0.html",
-     "vremya": "2026-12-27T16:37Z"
-    }
-   ]
-  },
-  {
-   "tema": "Muere en la guerra a los 29 años el atleta ucraniano Víktor Solianov, uno de los mejores especialistas del país en vallas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-27T16:21Z",
-   "poslednee": "2026-12-27T16:21Z",
-   "ssylki": [
-    "https://www.elmundo.es/deportes/2026/12/27/6b313af1e9cf4a2d438b458a.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Muere en la guerra a los 29 años el atleta ucraniano Víktor Solianov, uno de los mejores especialistas del país en vallas",
-     "ssylka": "https://www.elmundo.es/deportes/2026/12/27/6b313af1e9cf4a2d438b458a.html",
-     "vremya": "2026-12-27T16:21Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Aemet activa avisos por fuertes vientos en tres comunidades este lunes, con rachas superiores a los 70 km/h",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-27T16:01Z",
-   "poslednee": "2026-12-27T16:01Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/aemet-activa-avisos-por-fuertes-vientos-tres-comunidades-este-lunes-con-rachas-superiores-los-70-km-h_7078077_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La Aemet activa avisos por fuertes vientos en tres comunidades este lunes, con rachas superiores a los 70 km/h",
-     "ssylka": "https://www.20minutos.es/nacional/aemet-activa-avisos-por-fuertes-vientos-tres-comunidades-este-lunes-con-rachas-superiores-los-70-km-h_7078077_0.html",
-     "vremya": "2026-12-27T16:01Z"
+     "zagolovok": "España despide otro año más sin haber solucionado el problema de la vivienda - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtLWRJRFBpaW5OcGMwR2pTOTJWZmdiR041bmIzYWtMX1Y1RnNfemtubDJweGhtdXNlSVRzTmhvd1dIaEU4Z2FndmNIRHlobVpkV1hmRWJqekQtbHIwbkVIZ2pfWHQtblA1NWJ6bVc2TGxhR0xwNV9BbER3?oc=5",
+     "vremya": "2026-12-28T06:00Z"
     }
    ]
   }
