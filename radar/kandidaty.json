@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-28T13:39Z",
+ "obnovleno": "2026-12-28T13:59Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 33 свежих",
-  "RTVE: 1 подходящих из 48 свежих",
-  "El País: 3 подходящих из 18 свежих",
-  "El Mundo: 0 подходящих из 7 свежих",
-  "20minutos: 4 подходящих из 30 свежих",
-  "Europa Press: 0 подходящих из 3 свежих",
+  "EFE: 5 подходящих из 28 свежих",
+  "RTVE: 1 подходящих из 55 свежих",
+  "El País: 3 подходящих из 19 свежих",
+  "El Mundo: 0 подходящих из 8 свежих",
+  "20minutos: 4 подходящих из 37 свежих",
+  "Europa Press: 2 подходящих из 5 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "El Gobierno de Barbón culmina la legislatura con su octavo presupuesto consecutivo aprobado - EFE - Agencia de noticias",
+   "tema": "Congresistas de EE.UU. cargan contra Trump por el ataque en Cuba sin contar con el aval del Congreso - EFE - Agencia de noticias",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -23,7 +23,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-28T08:17Z",
-   "poslednee": "2026-12-28T12:36Z",
+   "poslednee": "2026-12-28T13:56Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-frente-amplio-condena-ataque-cuba-iu-tilda-crimen-guerra-sumar-habla-terrorismo-estado-20261228091700.html",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XN1o4UGNEamZWMl9LcFJFQnNHcjZKaFdpR09BbXphRkJFeEUySDRCYnBYdkZuQjJSdHJ6TTNwbHd2eURNQnFPeEdxRGxianljZVRjNS00R2NUQzhJU0lRVkRHbWRzazdmc3VxQUN5YjdJUVZ6V3RZ?oc=5",
@@ -112,41 +112,18 @@
      "zagolovok": "El Gobierno de Barbón culmina la legislatura con su octavo presupuesto consecutivo aprobado - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcl8yYWJOUTB1RDJ5ZkZoaFYyUkEwMTZTQ0NJeWVvZkswUURCNjFrN0haektCX3EyQTdkTmtub1hCTUhJd0pwa3FDY0ZLN1RfU1FNMm9Od0FtUzh3bUFTR1Z3WXpMaUdVQ2FGb1d1U1lEYWRVUHg1THo1b2FQQjlQZDA0UWp0VEJVMzZhdUNoZ0tZa29rMmNEVmNMUXJEbUFfM2NDcTNsYjlQaFU?oc=5",
      "vremya": "2026-12-28T12:36Z"
-    }
-   ]
-  },
-  {
-   "tema": "Las viviendas son casi un 7 % más caras que hace un año en Andalucía, según Fotocasa - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "El País"
-   ],
-   "pervoe": "2026-12-28T07:42Z",
-   "poslednee": "2026-12-28T12:55Z",
-   "ssylki": [
-    "https://elpais.com/internacional/2026-12-28/varios-desaparecidos-tras-el-colapso-de-un-edificio-residencial-en-leverkusen.html",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE02bVRTWWFBcnV0ZFBBUmpyYnRKRnlhVUZjbUFlMzBMcE9qdVBLR1lvUnUzRVMtcXRBQzVOenlfS1BpZnVNV3lHSGJYRU1nNS0yNW8zZVNrQklBNlI4VUNrQ205T1p3R3VLakNRWFk1cW5VRjBtZDFIM2ZoV2M?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3dRNWh0d0dlUFExREF4R29ZUi03Q0MyZ0V4WFI1MXVEUWFBS0VoTThkTEc5MUx2OFhPUmRFRzJyZl9aZHR2SUVDWmhTeWxmOUtRSm9NaGRaaVhhbWNINWEtSk81MHhyNURuTHRpMTN0aDllRk5ZdlV4MGpIeDJIcHZaRGxCSzVSVmpSNEJOZGx3eE5NMmktQkJSTTIwTlE0SkFvbG5FSkRXVVRjZVl0cEtXWjJ0NnhqalRn?oc=5"
-   ],
-   "zametki": [
+    },
     {
-     "izd": "El País",
-     "zagolovok": "Al menos 11 desaparecidos tras el colapso de un edificio residencial en Leverkusen",
-     "ssylka": "https://elpais.com/internacional/2026-12-28/varios-desaparecidos-tras-el-colapso-de-un-edificio-residencial-en-leverkusen.html",
-     "vremya": "2026-12-28T07:42Z"
+     "izd": "Europa Press",
+     "zagolovok": "Feijóo pide contención y respeto al derecho internacional en Cuba y espera \"máxima información\" del Gobierno de Sánchez",
+     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-pide-contencion-respeto-derecho-internacional-cuba-espera-maxima-informacion-gobierno-sanchez-20261228143838.html",
+     "vremya": "2026-12-28T13:38Z"
     },
     {
      "izd": "EFE",
-     "zagolovok": "Al menos once desaparecidos en el derrumbe de un edificio de viviendas en Leverkusen - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02bVRTWWFBcnV0ZFBBUmpyYnRKRnlhVUZjbUFlMzBMcE9qdVBLR1lvUnUzRVMtcXRBQzVOenlfS1BpZnVNV3lHSGJYRU1nNS0yNW8zZVNrQklBNlI4VUNrQ205T1p3R3VLakNRWFk1cW5VRjBtZDFIM2ZoV2M?oc=5",
-     "vremya": "2026-12-28T07:51Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Las viviendas son casi un 7 % más caras que hace un año en Andalucía, según Fotocasa - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3dRNWh0d0dlUFExREF4R29ZUi03Q0MyZ0V4WFI1MXVEUWFBS0VoTThkTEc5MUx2OFhPUmRFRzJyZl9aZHR2SUVDWmhTeWxmOUtRSm9NaGRaaVhhbWNINWEtSk81MHhyNURuTHRpMTN0aDllRk5ZdlV4MGpIeDJIcHZaRGxCSzVSVmpSNEJOZGx3eE5NMmktQkJSTTIwTlE0SkFvbG5FSkRXVVRjZVl0cEtXWjJ0NnhqalRn?oc=5",
-     "vremya": "2026-12-28T12:55Z"
+     "zagolovok": "Congresistas de EE.UU. cargan contra Trump por el ataque en Cuba sin contar con el aval del Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZGVSLVhMakJZbjBMZTU1eUIzQkxoMDBWYTBrRWNaRDYxWVVNMjJLSGUzZndoY2JfemY4ckN0UUljSEZ2d1FCQTY2WFFHRHU3SjREcGlIajJReExRUUZ1TWtmUjBiZl9sVlZmWGljRFNSMjNRUkR4UTN6Nm5ISVZISWdR?oc=5",
+     "vremya": "2026-12-28T13:56Z"
     }
    ]
   },
@@ -207,6 +184,26 @@
      "zagolovok": "Brico Depôt alerta a sus clientes de una filtración de datos que podría incluir el DNI y sus direcciones",
      "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/brico-depot-alerta-sus-clientes-filtracion-datos-podria-incluir-dni-direccion_7078277_0.html",
      "vremya": "2026-12-28T13:04Z"
+    }
+   ]
+  },
+  {
+   "tema": "Las viviendas son casi un 7 % más caras que hace un año en Andalucía, según Fotocasa - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-28T12:55Z",
+   "poslednee": "2026-12-28T12:55Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3dRNWh0d0dlUFExREF4R29ZUi03Q0MyZ0V4WFI1MXVEUWFBS0VoTThkTEc5MUx2OFhPUmRFRzJyZl9aZHR2SUVDWmhTeWxmOUtRSm9NaGRaaVhhbWNINWEtSk81MHhyNURuTHRpMTN0aDllRk5ZdlV4MGpIeDJIcHZaRGxCSzVSVmpSNEJOZGx3eE5NMmktQkJSTTIwTlE0SkFvbG5FSkRXVVRjZVl0cEtXWjJ0NnhqalRn?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Las viviendas son casi un 7 % más caras que hace un año en Andalucía, según Fotocasa - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3dRNWh0d0dlUFExREF4R29ZUi03Q0MyZ0V4WFI1MXVEUWFBS0VoTThkTEc5MUx2OFhPUmRFRzJyZl9aZHR2SUVDWmhTeWxmOUtRSm9NaGRaaVhhbWNINWEtSk81MHhyNURuTHRpMTN0aDllRk5ZdlV4MGpIeDJIcHZaRGxCSzVSVmpSNEJOZGx3eE5NMmktQkJSTTIwTlE0SkFvbG5FSkRXVVRjZVl0cEtXWjJ0NnhqalRn?oc=5",
+     "vremya": "2026-12-28T12:55Z"
     }
    ]
   },
