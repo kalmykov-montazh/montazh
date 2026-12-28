@@ -1,20 +1,21 @@
 {
- "obnovleno": "2026-12-28T10:37Z",
+ "obnovleno": "2026-12-28T10:57Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 18 свежих",
-  "RTVE: 2 подходящих из 77 свежих",
+  "EFE: 1 подходящих из 21 свежих",
+  "RTVE: 2 подходящих из 100 свежих",
   "El País: 2 подходящих из 9 свежих",
-  "El Mundo: 1 подходящих из 7 свежих",
-  "20minutos: 0 подходящих из 24 свежих",
-  "Europa Press: 0 подходящих из 7 свежих",
+  "El Mundo: 1 подходящих из 10 свежих",
+  "20minutos: 1 подходящих из 24 свежих",
+  "Europa Press: 0 подходящих из 8 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "El Gobierno de Cuba condena el ataque de Estados Unidos: “¡Patria o muerte!\"",
-   "izdaniy": 5,
+   "tema": "El Gobierno de Cuba califica de \"atentado inaceptable\" el ataque y amenaza a EEUU: \"¡Patria o muerte, venceremos!\"",
+   "izdaniy": 6,
    "izdaniya": [
+    "20minutos",
     "EFE",
     "El Mundo",
     "El País",
@@ -22,13 +23,14 @@
     "RTVE"
    ],
    "pervoe": "2026-12-28T08:17Z",
-   "poslednee": "2026-12-28T09:27Z",
+   "poslednee": "2026-12-28T10:35Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-frente-amplio-condena-ataque-cuba-iu-tilda-crimen-guerra-sumar-habla-terrorismo-estado-20261228091700.html",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XN1o4UGNEamZWMl9LcFJFQnNHcjZKaFdpR09BbXphRkJFeEUySDRCYnBYdkZuQjJSdHJ6TTNwbHd2eURNQnFPeEdxRGxianljZVRjNS00R2NUQzhJU0lRVkRHbWRzazdmc3VxQUN5YjdJUVZ6V3RZ?oc=5",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdWxJMi00NGdMeDh1bzBYa3g4VXg4UUw2NElHUnVreU56OG1BakNkSnh0NWpJcmhRQmpHZVhTR04xMVI0czRkRmFSdFQtOUNLZkRkbmJZajZCWHlOWTdUUzBQbHgtSFBqQ0c0Q20wSU90MU5DLWVNMTdJTmFfWkkwT1lWNmlYWUFGa013NVh6dENMT2Jj?oc=5",
     "https://www.elmundo.es/internacional/2026/12/28/6b321f48fc6c83ea748b457e.html",
-    "https://elpais.com/internacional/2026-12-28/el-gobierno-de-cuba-condena-el-ataque-de-estados-unidos-patria-o-muerte.html"
+    "https://elpais.com/internacional/2026-12-28/el-gobierno-de-cuba-condena-el-ataque-de-estados-unidos-patria-o-muerte.html",
+    "https://www.20minutos.es/internacional/gobierno-cuba-califica-atentado-inaceptable-ataque-amenaza-eeuu-patria-muerte-venceremos_7078258_0.html"
    ],
    "zametki": [
     {
@@ -60,11 +62,17 @@
      "zagolovok": "El Gobierno de Cuba condena el ataque de Estados Unidos: “¡Patria o muerte!\"",
      "ssylka": "https://elpais.com/internacional/2026-12-28/el-gobierno-de-cuba-condena-el-ataque-de-estados-unidos-patria-o-muerte.html",
      "vremya": "2026-12-28T09:27Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno de Cuba califica de \"atentado inaceptable\" el ataque y amenaza a EEUU: \"¡Patria o muerte, venceremos!\"",
+     "ssylka": "https://www.20minutos.es/internacional/gobierno-cuba-califica-atentado-inaceptable-ataque-amenaza-eeuu-patria-muerte-venceremos_7078258_0.html",
+     "vremya": "2026-12-28T10:35Z"
     }
    ]
   },
   {
-   "tema": "Última hora de la actualidad política, en directo | Cristina Ibarrola (UPN) inicia la ronda de consultas con el Rey para la investidura de Feijóo",
+   "tema": "Última hora de la actualidad política, en directo | Cristina Valido (Coalición Canaria) se reúne con Felipe VI en el marco de la ronda de consultas para la investidura de Feijóo",
    "izdaniy": 3,
    "izdaniya": [
     "20minutos",
@@ -72,11 +80,12 @@
     "Europa Press"
    ],
    "pervoe": "2026-12-28T05:59Z",
-   "poslednee": "2026-12-28T09:59Z",
+   "poslednee": "2026-12-28T10:52Z",
    "ssylki": [
     "https://www.20minutos.es/nacional/cambio-gobierno-entra-hoy-su-recta-final-con-las-consultas-rey-que-daran-paso-investidura-feijoo_7078029_0.html",
     "https://www.europapress.es/nacional/noticia-rey-abre-ronda-consultas-partidos-investidura-feijoo-plenas-negociaciones-vox-20261228074540.html",
     "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html",
+    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html"
    ],
    "zametki": [
@@ -103,6 +112,12 @@
      "zagolovok": "Última hora de la actualidad política, en directo | Cristina Ibarrola (UPN) inicia la ronda de consultas con el Rey para la investidura de Feijóo",
      "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
      "vremya": "2026-12-28T09:59Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Cristina Valido (Coalición Canaria) se reúne con Felipe VI en el marco de la ronda de consultas para la investidura de Feijóo",
+     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-28T10:52Z"
     }
    ]
   },
@@ -131,6 +146,26 @@
      "zagolovok": "Al menos once desaparecidos en el derrumbe de un edificio de viviendas en Leverkusen - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02bVRTWWFBcnV0ZFBBUmpyYnRKRnlhVUZjbUFlMzBMcE9qdVBLR1lvUnUzRVMtcXRBQzVOenlfS1BpZnVNV3lHSGJYRU1nNS0yNW8zZVNrQklBNlI4VUNrQ205T1p3R3VLakNRWFk1cW5VRjBtZDFIM2ZoV2M?oc=5",
      "vremya": "2026-12-28T07:51Z"
+    }
+   ]
+  },
+  {
+   "tema": "Las cuotas de las hipotecas en España suben pese al \"alivio estadístico\" en el acceso por el alza de los salarios - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-28T10:45Z",
+   "poslednee": "2026-12-28T10:45Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aZnJFbncwSnBkQmlBTE1XM2kwaHFoX0lhS19zTEhCTzB3bGlkQVBjRnBzR24wY3lBT0lWNi0tZ1l6UmZmV0JxVHhwT1B4RU5xc0tuNGhHVVN6MW1GOGdrRGg3QVNIWGltV1BsTTNPSzZyWHZP?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Las cuotas de las hipotecas en España suben pese al \"alivio estadístico\" en el acceso por el alza de los salarios - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aZnJFbncwSnBkQmlBTE1XM2kwaHFoX0lhS19zTEhCTzB3bGlkQVBjRnBzR24wY3lBT0lWNi0tZ1l6UmZmV0JxVHhwT1B4RU5xc0tuNGhHVVN6MW1GOGdrRGg3QVNIWGltV1BsTTNPSzZyWHZP?oc=5",
+     "vremya": "2026-12-28T10:45Z"
     }
    ]
   },
