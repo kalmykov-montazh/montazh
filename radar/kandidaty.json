@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-28T11:58Z",
+ "obnovleno": "2026-12-28T12:18Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 23 свежих",
-  "RTVE: 2 подходящих из 96 свежих",
-  "El País: 2 подходящих из 12 свежих",
+  "EFE: 4 подходящих из 25 свежих",
+  "RTVE: 2 подходящих из 71 свежих",
+  "El País: 3 подходящих из 16 свежих",
   "El Mundo: 0 подходящих из 13 свежих",
-  "20minutos: 1 подходящих из 24 свежих",
+  "20minutos: 1 подходящих из 26 свежих",
   "Europa Press: 0 подходящих из 6 свежих",
-  "Expansión: 1 подходящих из 3 свежих"
+  "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
   {
-   "tema": "Trump asegura que el Gobierno de Cuba está «dispuesto a hablar» - EFE - Agencia de noticias",
+   "tema": "Los demócratas cargan contra Trump por su operación en Cuba sin el aval del Congreso",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -23,7 +23,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-28T08:17Z",
-   "poslednee": "2026-12-28T11:10Z",
+   "poslednee": "2026-12-28T12:09Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-frente-amplio-condena-ataque-cuba-iu-tilda-crimen-guerra-sumar-habla-terrorismo-estado-20261228091700.html",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XN1o4UGNEamZWMl9LcFJFQnNHcjZKaFdpR09BbXphRkJFeEUySDRCYnBYdkZuQjJSdHJ6TTNwbHd2eURNQnFPeEdxRGxianljZVRjNS00R2NUQzhJU0lRVkRHbWRzazdmc3VxQUN5YjdJUVZ6V3RZ?oc=5",
@@ -88,45 +88,42 @@
      "zagolovok": "Trump asegura que el Gobierno de Cuba está «dispuesto a hablar» - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTXczaGxKbThET0dueGU4c3d0OE1vcWMxY1RtanN5WlZOTWxiR0Nva05TZzNpOWdrSHhyUDBaREtwTlBuZ0dkd05FcWxZQno2TzFjd2Vfby1LSnA3VHdNOVRDUHUtNndpazluZVBpTFZ0Q2RuT1hhWVZJR2NMV18zQ21ZaEFwQ3M?oc=5",
      "vremya": "2026-12-28T11:10Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "UPN pedirá a Feijóo que reconsidere el recorte de subvenciones a los grupos del Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdk9fejhNdXJWSGVSaHpLQk1BQTBJek9RRXRZME1qZXNUMTJEUWRPUXZiaGtUOUExdlNSU0tlb0dKV0szc1duaEhFaWpvUlB2TkM4TDF1Z0IxY044Q2cyQ1R5WkdsclFQN2JscEp1S3hoX3BBWmVNSFJXMWpxZWVuWnhtbkROQQ?oc=5",
+     "vremya": "2026-12-28T12:08Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Los demócratas cargan contra Trump por su operación en Cuba sin el aval del Congreso",
+     "ssylka": "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html",
+     "vremya": "2026-12-28T12:09Z"
     }
    ]
   },
   {
    "tema": "Última hora de la actualidad política, en directo | Teodoro Sosa (Primero Canarias) llega a su reunión con el Rey para la ronda de consultas para la investidura de Feijóo",
-   "izdaniy": 3,
+   "izdaniy": 2,
    "izdaniya": [
-    "20minutos",
     "El País",
     "Europa Press"
    ],
-   "pervoe": "2026-12-28T05:59Z",
+   "pervoe": "2026-12-28T06:45Z",
    "poslednee": "2026-12-28T11:52Z",
    "ssylki": [
-    "https://www.20minutos.es/nacional/cambio-gobierno-entra-hoy-su-recta-final-con-las-consultas-rey-que-daran-paso-investidura-feijoo_7078029_0.html",
     "https://www.europapress.es/nacional/noticia-rey-abre-ronda-consultas-partidos-investidura-feijoo-plenas-negociaciones-vox-20261228074540.html",
-    "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html",
     "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html"
    ],
    "zametki": [
     {
-     "izd": "20minutos",
-     "zagolovok": "El cambio de Gobierno entra hoy en su recta final con las consultas del Rey que darán paso a la investidura de Feijóo",
-     "ssylka": "https://www.20minutos.es/nacional/cambio-gobierno-entra-hoy-su-recta-final-con-las-consultas-rey-que-daran-paso-investidura-feijoo_7078029_0.html",
-     "vremya": "2026-12-28T05:59Z"
-    },
-    {
      "izd": "Europa Press",
      "zagolovok": "El Rey abre la ronda de consultas con los partidos para la investidura de Feijóo, en plenas negociaciones con Vox",
      "ssylka": "https://www.europapress.es/nacional/noticia-rey-abre-ronda-consultas-partidos-investidura-feijoo-plenas-negociaciones-vox-20261228074540.html",
      "vremya": "2026-12-28T06:45Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Ronda de consultas con el Rey, en directo | El Rey Felipe VI inicia con UPN la ronda de consultas para proponer el candidato a presidente del Gobierno",
-     "ssylka": "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html",
-     "vremya": "2026-12-28T07:15Z"
     },
     {
      "izd": "El País",
@@ -304,6 +301,26 @@
    ]
   },
   {
+   "tema": "Ronda de consultas con el Rey, en directo | El Rey Felipe VI inicia con UPN la ronda de consultas para proponer el candidato a presidente del Gobierno",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-28T07:15Z",
+   "poslednee": "2026-12-28T07:15Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Ronda de consultas con el Rey, en directo | El Rey Felipe VI inicia con UPN la ronda de consultas para proponer el candidato a presidente del Gobierno",
+     "ssylka": "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html",
+     "vremya": "2026-12-28T07:15Z"
+    }
+   ]
+  },
+  {
    "tema": "Elecciones presidenciales - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
@@ -340,26 +357,6 @@
      "zagolovok": "Mejores hipotecas fijas de diciembre de 2026: desde el 2,75% TIN en Banco Sabadell e Ibercaja",
      "ssylka": "https://www.20minutos.es/finanzas-ahorro/mejores-hipotecas-fijas-diciembre-2026-desde-2-75-tin-banco-sabadell-ibercaja_7076569_0.html",
      "vremya": "2026-12-28T06:46Z"
-    }
-   ]
-  },
-  {
-   "tema": "España despide otro año más sin haber solucionado el problema de la vivienda - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-28T06:00Z",
-   "poslednee": "2026-12-28T06:00Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtLWRJRFBpaW5OcGMwR2pTOTJWZmdiR041bmIzYWtMX1Y1RnNfemtubDJweGhtdXNlSVRzTmhvd1dIaEU4Z2FndmNIRHlobVpkV1hmRWJqekQtbHIwbkVIZ2pfWHQtblA1NWJ6bVc2TGxhR0xwNV9BbER3?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "España despide otro año más sin haber solucionado el problema de la vivienda - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtLWRJRFBpaW5OcGMwR2pTOTJWZmdiR041bmIzYWtMX1Y1RnNfemtubDJweGhtdXNlSVRzTmhvd1dIaEU4Z2FndmNIRHlobVpkV1hmRWJqekQtbHIwbkVIZ2pfWHQtblA1NWJ6bVc2TGxhR0xwNV9BbER3?oc=5",
-     "vremya": "2026-12-28T06:00Z"
     }
    ]
   }
