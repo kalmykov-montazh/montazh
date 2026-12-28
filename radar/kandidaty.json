@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-28T16:41Z",
+ "obnovleno": "2026-12-28T17:01Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 16 свежих",
+  "EFE: 1 подходящих из 20 свежих",
   "RTVE: 0 подходящих из 100 свежих",
-  "El País: 3 подходящих из 14 свежих",
-  "El Mundo: 0 подходящих из 7 свежих",
-  "20minutos: 1 подходящих из 19 свежих",
+  "El País: 2 подходящих из 11 свежих",
+  "El Mundo: 0 подходящих из 8 свежих",
+  "20minutos: 3 подходящих из 26 свежих",
   "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
@@ -122,6 +122,46 @@
    ]
   },
   {
+   "tema": "El Supremo ordena a Yoigo y Telefónica a emitir la factura en papel salvo permiso expreso de los clientes",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-28T16:35Z",
+   "poslednee": "2026-12-28T16:35Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/supremo-ordena-telefonica-yoigo-emitir-factura-papel-salvo-permiso-expreso-los-clientes_7078421_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Supremo ordena a Yoigo y Telefónica a emitir la factura en papel salvo permiso expreso de los clientes",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/supremo-ordena-telefonica-yoigo-emitir-factura-papel-salvo-permiso-expreso-los-clientes_7078421_0.html",
+     "vremya": "2026-12-28T16:35Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Junta de Andalucía eleva hasta los cuatro millones las ayudas para el transporte escolar individualizado",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-28T16:27Z",
+   "poslednee": "2026-12-28T16:27Z",
+   "ssylki": [
+    "https://www.20minutos.es/andalucia/junta-andalucia-aumenta-hasta-los-cuatro-millones-euros-las-ayudas-transporte-escolar-individualizado_7078438_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La Junta de Andalucía eleva hasta los cuatro millones las ayudas para el transporte escolar individualizado",
+     "ssylka": "https://www.20minutos.es/andalucia/junta-andalucia-aumenta-hasta-los-cuatro-millones-euros-las-ayudas-transporte-escolar-individualizado_7078438_0.html",
+     "vremya": "2026-12-28T16:27Z"
+    }
+   ]
+  },
+  {
    "tema": "Al menos dos muertos y una decena de desaparecidos tras el derrumbe de un edificio de viviendas en el oeste de Alemania",
    "izdaniy": 1,
    "izdaniya": [
@@ -187,21 +227,14 @@
    "izdaniya": [
     "El País"
    ],
-   "pervoe": "2026-12-28T10:52Z",
+   "pervoe": "2026-12-28T11:52Z",
    "poslednee": "2026-12-28T14:06Z",
    "ssylki": [
-    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html"
    ],
    "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Cristina Valido (Coalición Canaria) se reúne con Felipe VI en el marco de la ronda de consultas para la investidura de Feijóo",
-     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-28T10:52Z"
-    },
     {
      "izd": "El País",
      "zagolovok": "Última hora de la actualidad política, en directo | Teodoro Sosa (Primero Canarias) llega a su reunión con el Rey para la ronda de consultas para la investidura de Feijóo",
@@ -359,66 +392,6 @@
      "zagolovok": "La Gala 'Inocente 2026' ayudará a los niños con discapacidad y a sus familias - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2M5aHNneHE4T0JIaTZ4Y244WGlUTXJTR3F3Zm5MR1BnQlN5UzA5azZoOGxoVHh0bS1lSGlZUkQ3OUVqd040a3ZIZjdrSGdtZlZsU0JhZUJYemNzY3dJYnZmVXZENnEyRDRHSWJGUDUwb3p0a0J0NmRTVXhSekZzcnA2cFVublN6SU1PNExEaHN0dXhFQllsT3VYNWJRMm9SZkc3TG5uWHkzNlVQSy14Sg?oc=5",
      "vremya": "2026-12-28T11:33Z"
-    }
-   ]
-  },
-  {
-   "tema": "Leo Harlem, sobre ser sancionado sin tener el carnet de conducir: \"Íbamos en una furgoneta y nos paró la Guardia Civil\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-28T11:00Z",
-   "poslednee": "2026-12-28T11:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/motor/movilidad/leo-harlem-64-anos-sobre-ser-sancionado-sin-tener-carnet-conducir-ibamos-furgoneta-nos-paro-guardia-civil_7076753_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Leo Harlem, sobre ser sancionado sin tener el carnet de conducir: \"Íbamos en una furgoneta y nos paró la Guardia Civil\"",
-     "ssylka": "https://www.20minutos.es/motor/movilidad/leo-harlem-64-anos-sobre-ser-sancionado-sin-tener-carnet-conducir-ibamos-furgoneta-nos-paro-guardia-civil_7076753_0.html",
-     "vremya": "2026-12-28T11:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Un estudio de la Universidad de León alerta de publicidad encubierta en bebidas sin alcohol - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-28T10:57Z",
-   "poslednee": "2026-12-28T10:57Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLXJfZV8wOHIwdDdUdGhiaGJfdFVvX085eG1yVzZRUTMyY0cySEdQX2JLekh6LTktYmpJTUdwUlpsNHIxaGdwVXZST0lCTlFRbWZITldtalZ2U3dMZlNVemtacXFmRzBIT0tFRmhqVmxVSG1ua1lGYmoyMGRVV2s4X0xXSzZ5NnVXcjdlcjVIYmE5eVdOdGU5WFBFNGstOWxYVHo2RGNYVkRvTklGTzhXVlR3b2dYTlU?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Un estudio de la Universidad de León alerta de publicidad encubierta en bebidas sin alcohol - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLXJfZV8wOHIwdDdUdGhiaGJfdFVvX085eG1yVzZRUTMyY0cySEdQX2JLekh6LTktYmpJTUdwUlpsNHIxaGdwVXZST0lCTlFRbWZITldtalZ2U3dMZlNVemtacXFmRzBIT0tFRmhqVmxVSG1ua1lGYmoyMGRVV2s4X0xXSzZ5NnVXcjdlcjVIYmE5eVdOdGU5WFBFNGstOWxYVHo2RGNYVkRvTklGTzhXVlR3b2dYTlU?oc=5",
-     "vremya": "2026-12-28T10:57Z"
-    }
-   ]
-  },
-  {
-   "tema": "Las cuotas de las hipotecas en España suben pese al \"alivio estadístico\" en el acceso por el alza de los salarios - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-28T10:45Z",
-   "poslednee": "2026-12-28T10:45Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aZnJFbncwSnBkQmlBTE1XM2kwaHFoX0lhS19zTEhCTzB3bGlkQVBjRnBzR24wY3lBT0lWNi0tZ1l6UmZmV0JxVHhwT1B4RU5xc0tuNGhHVVN6MW1GOGdrRGg3QVNIWGltV1BsTTNPSzZyWHZP?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Las cuotas de las hipotecas en España suben pese al \"alivio estadístico\" en el acceso por el alza de los salarios - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aZnJFbncwSnBkQmlBTE1XM2kwaHFoX0lhS19zTEhCTzB3bGlkQVBjRnBzR24wY3lBT0lWNi0tZ1l6UmZmV0JxVHhwT1B4RU5xc0tuNGhHVVN6MW1GOGdrRGg3QVNIWGltV1BsTTNPSzZyWHZP?oc=5",
-     "vremya": "2026-12-28T10:45Z"
     }
    ]
   }
