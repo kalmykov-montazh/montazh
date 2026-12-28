@@ -25,6 +25,9 @@ const P = {
   yuristy: { text: '⚖️ Юрист: бесплатная консультация', url: SITE + '/yuristy/zayavka/?src=bot' },
   ipoteka: { text: '🏦 Ипотека: бесплатная оценка', url: SITE + '/ipoteka/?src=bot' },
   rastamozhka: { text: '🚙 Растаможка и авто: оставить заявку', url: SITE + '/rastamozhka/?src=bot' }, // 03.12.2026 Дмитрий Поплавский
+  avtotur: { text: '🚗 Автотур за машиной в Нидерланды', url: SITE + '/avtotur/?src=bot' }, // 28.12.2026
+  perevodchik: { text: '🗣 Переводчик и сопровождение', url: SITE + '/perevodchik/?src=bot' }, // 28.12.2026
+  diplom:  { text: '🎓 Помощь с омологацией диплома', url: SITE + '/diplom/?src=bot' }, // 28.12.2026
   bbva:    { text: '💳 Счёт BBVA с бонусом до 450 €', url: SITE + '/go/bbva?src=bot' },
   avto:    { text: '🚗 Аренда авто по всему миру', url: SITE + '/go/avto?src=bot' },
   esim:    { text: '📶 Интернет в поездке (eSIM)', url: SITE + '/go/simbye?src=bot' },
@@ -63,8 +66,8 @@ export const BY_PAID = {
 };
 // украинские подписи для кнопок под украинскими шпаргалками
 const UA_TXT = { zhile: '🔑 Зняти, здати, купити або продати квартиру', yuristy: '⚖️ Юрист: безкоштовна консультація', priehal: '📗 Гайд «Приїхав до Іспанії»: захист, TIE, банк покроково', razbor: '📝 Розбір договору оренди — від 80 €', videogaid: '🎬 Відеогайд «Договір без пасток» — 29 €' };
-const BY_SEG = { rent: ['zhile', 'razbor', 'realty'], buy: ['zhile', 'ipoteka', 'yuristy'], move: ['yuristy', 'priehal', 'rastamozhka'], live: ['yuristy', 'iberdrola', 'bbva'], trip: ['oteli', 'avto', 'esim'],
-  learn: ['espanole', 'aip', 'shkoly'], car: ['calcrast', 'rastamozhka'] };   // 17.12.2026
+const BY_SEG = { rent: ['zhile', 'razbor', 'realty'], buy: ['zhile', 'ipoteka', 'yuristy'], move: ['yuristy', 'priehal', 'rastamozhka', 'diplom'], live: ['yuristy', 'perevodchik', 'iberdrola', 'bbva'], trip: ['oteli', 'avto', 'esim'],
+  learn: ['espanole', 'aip', 'shkoly'], car: ['calcrast', 'rastamozhka', 'avtotur'] };   // 17.12.2026
 
 export function partnerRows(keys) { return (keys || []).filter(k => P[k]).map(k => [P[k]]); }
 export function guideRows(key, ua) { return partnerRows(BY_GUIDE[key]).map(r => ua && UA_TXT[(BY_GUIDE[key] || []).find(k => P[k] === r[0])] ? [Object.assign({}, r[0], { text: UA_TXT[(BY_GUIDE[key] || []).find(k => P[k] === r[0])] })] : r); }
