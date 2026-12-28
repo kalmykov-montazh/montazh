@@ -34,5 +34,5 @@ for t, L in listy.items():
     for i, (x, fr) in enumerate(L):
         dr.text((4, i * 326 + 3), f"{x['name']}  ·  {x['d']} с", fill="black", font=font)
         for k, im in enumerate(fr): S.paste(im, (k * 170, i * 326 + 25))
-    S.save(f"{O}/{t}/_лист.jpg", quality=84)
+    N = os.path.basename(sys.argv[1]).replace("plan_", "").replace(".json", ""); S.save(f"{O}/{t}/_лист {N}.jpg", quality=84)
 sh("rclone", "copy", O, B + "Вставки/Живые кадры", "--transfers", "6"); print("нарезано", ok, "из", len(P))
