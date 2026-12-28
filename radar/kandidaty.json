@@ -1,13 +1,15 @@
 {
- "obnovleno": "2026-12-28T13:59Z",
+ "obnovleno": "2026-12-28T14:20Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 28 свежих",
-  "RTVE: 1 подходящих из 55 свежих",
-  "El País: 3 подходящих из 19 свежих",
-  "El Mundo: 0 подходящих из 8 свежих",
-  "20minutos: 4 подходящих из 37 свежих",
-  "Europa Press: 2 подходящих из 5 свежих",
+  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "EFE: 0 подходящих из 0 свежих",
+  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "RTVE: 0 подходящих из 0 свежих",
+  "El País: 1 подходящих из 15 свежих",
+  "El Mundo: 0 подходящих из 10 свежих",
+  "20minutos: 4 подходящих из 33 свежих",
+  "Europa Press: 2 подходящих из 11 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
@@ -22,25 +24,19 @@
     "Europa Press",
     "RTVE"
    ],
-   "pervoe": "2026-12-28T08:17Z",
+   "pervoe": "2026-12-28T09:00Z",
    "poslednee": "2026-12-28T13:56Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-frente-amplio-condena-ataque-cuba-iu-tilda-crimen-guerra-sumar-habla-terrorismo-estado-20261228091700.html",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XN1o4UGNEamZWMl9LcFJFQnNHcjZKaFdpR09BbXphRkJFeEUySDRCYnBYdkZuQjJSdHJ6TTNwbHd2eURNQnFPeEdxRGxianljZVRjNS00R2NUQzhJU0lRVkRHbWRzazdmc3VxQUN5YjdJUVZ6V3RZ?oc=5",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdWxJMi00NGdMeDh1bzBYa3g4VXg4UUw2NElHUnVreU56OG1BakNkSnh0NWpJcmhRQmpHZVhTR04xMVI0czRkRmFSdFQtOUNLZkRkbmJZajZCWHlOWTdUUzBQbHgtSFBqQ0c0Q20wSU90MU5DLWVNMTdJTmFfWkkwT1lWNmlYWUFGa013NVh6dENMT2Jj?oc=5",
     "https://www.elmundo.es/internacional/2026/12/28/6b321f48fc6c83ea748b457e.html",
     "https://elpais.com/internacional/2026-12-28/el-gobierno-de-cuba-condena-el-ataque-de-estados-unidos-patria-o-muerte.html",
     "https://www.20minutos.es/internacional/gobierno-cuba-califica-atentado-inaceptable-ataque-amenaza-eeuu-patria-muerte-venceremos_7078258_0.html",
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ1BxcUxBWkFVTGZpNW90STBPX2NPNnE4RWZYT1JKaG1fYzlTVkR5d3FySlBMY0Nxb2lfNWNQWDlpU0VMazRNWWRONVM2TFZ4WnJjWEc1dWo4bWJrRFY4OG9ZYXlOS09qYXRGM2hoTURkSVhHLXA4OEloalZETm5aT0xUdzdkbU1DYkk3RW9tTVF4YlY4djdsRzBtV0tfaENLNzZJ?oc=5",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ1BxcUxBWkFVTGZpNW90STBPX2NPNnE4RWZYT1JKaG1fYzlTVkR5d3FySlBMY0Nxb2lfNWNQWDlpU0VMazRNWWRONVM2TFZ4WnJjWEc1dWo4bWJrRFY4OG9ZYXlOS09qYXRGM2hoTURkSVhHLXA4OEloalZETm5aT0xUdzdkbU1DYkk3RW9tTVF4YlY4djdsRzBtV0tfaENLNzZJ?oc=5"
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ1BxcUxBWkFVTGZpNW90STBPX2NPNnE4RWZYT1JKaG1fYzlTVkR5d3FySlBMY0Nxb2lfNWNQWDlpU0VMazRNWWRONVM2TFZ4WnJjWEc1dWo4bWJrRFY4OG9ZYXlOS09qYXRGM2hoTURkSVhHLXA4OEloalZETm5aT0xUdzdkbU1DYkk3RW9tTVF4YlY4djdsRzBtV0tfaENLNzZJ?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTXczaGxKbThET0dueGU4c3d0OE1vcWMxY1RtanN5WlZOTWxiR0Nva05TZzNpOWdrSHhyUDBaREtwTlBuZ0dkd05FcWxZQno2TzFjd2Vfby1LSnA3VHdNOVRDUHUtNndpazluZVBpTFZ0Q2RuT1hhWVZJR2NMV18zQ21ZaEFwQ3M?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Frente Amplio censura el ataque de Trump a Cuba y exige tanto a Feijóo como al Gobierno saliente que lo condenen",
-     "ssylka": "https://www.europapress.es/nacional/noticia-frente-amplio-condena-ataque-cuba-iu-tilda-crimen-guerra-sumar-habla-terrorismo-estado-20261228091700.html",
-     "vremya": "2026-12-28T08:17Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "El Gobierno de Cuba exige «respeto a la soberanía cubana» tras el ataque de EEUU - EFE - Agencia de noticias",
@@ -128,6 +124,54 @@
    ]
   },
   {
+   "tema": "Última hora de la actualidad política, en directo | Maribel Vaquero (PNV) traslada al Rey su “preocupación” por el acceso de Vox al Gobierno y su negativa a una investidura de Feijóo",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-28T09:59Z",
+   "poslednee": "2026-12-28T14:06Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Cristina Ibarrola (UPN) inicia la ronda de consultas con el Rey para la investidura de Feijóo",
+     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-28T09:59Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Cristina Valido (Coalición Canaria) se reúne con Felipe VI en el marco de la ronda de consultas para la investidura de Feijóo",
+     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-28T10:52Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Teodoro Sosa (Primero Canarias) llega a su reunión con el Rey para la ronda de consultas para la investidura de Feijóo",
+     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-28T11:52Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Maribel Vaquero (PNV) se reúne con Felipe VI en la ronda de contactos para la investidura de Feijóo",
+     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-28T12:51Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Maribel Vaquero (PNV) traslada al Rey su “preocupación” por el acceso de Vox al Gobierno y su negativa a una investidura de Feijóo",
+     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-28T14:06Z"
+    }
+   ]
+  },
+  {
    "tema": "La Seguridad Social confirma que los padres pueden cobrar el complemento de la pensión por cada hijo sin demostrar que su carrera laboral se resintió",
    "izdaniy": 1,
    "izdaniya": [
@@ -204,47 +248,6 @@
      "zagolovok": "Las viviendas son casi un 7 % más caras que hace un año en Andalucía, según Fotocasa - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3dRNWh0d0dlUFExREF4R29ZUi03Q0MyZ0V4WFI1MXVEUWFBS0VoTThkTEc5MUx2OFhPUmRFRzJyZl9aZHR2SUVDWmhTeWxmOUtRSm9NaGRaaVhhbWNINWEtSk81MHhyNURuTHRpMTN0aDllRk5ZdlV4MGpIeDJIcHZaRGxCSzVSVmpSNEJOZGx3eE5NMmktQkJSTTIwTlE0SkFvbG5FSkRXVVRjZVl0cEtXWjJ0NnhqalRn?oc=5",
      "vremya": "2026-12-28T12:55Z"
-    }
-   ]
-  },
-  {
-   "tema": "Última hora de la actualidad política, en directo | Maribel Vaquero (PNV) se reúne con Felipe VI en la ronda de contactos para la investidura de Feijóo",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-28T09:59Z",
-   "poslednee": "2026-12-28T12:51Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Cristina Ibarrola (UPN) inicia la ronda de consultas con el Rey para la investidura de Feijóo",
-     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-28T09:59Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Cristina Valido (Coalición Canaria) se reúne con Felipe VI en el marco de la ronda de consultas para la investidura de Feijóo",
-     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-28T10:52Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Teodoro Sosa (Primero Canarias) llega a su reunión con el Rey para la ronda de consultas para la investidura de Feijóo",
-     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-28T11:52Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Maribel Vaquero (PNV) se reúne con Felipe VI en la ronda de contactos para la investidura de Feijóo",
-     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-28T12:51Z"
     }
    ]
   },
