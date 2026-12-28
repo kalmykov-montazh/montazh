@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-28T07:50Z",
+ "obnovleno": "2026-12-28T07:55Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 15 свежих",
-  "RTVE: 1 подходящих из 44 свежих",
-  "El País: 0 подходящих из 2 свежих",
+  "EFE: 3 подходящих из 17 свежих",
+  "RTVE: 1 подходящих из 47 свежих",
+  "El País: 0 подходящих из 3 свежих",
   "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 3 подходящих из 30 свежих",
-  "Europa Press: 1 подходящих из 3 свежих",
+  "20minutos: 4 подходящих из 30 свежих",
+  "Europa Press: 2 подходящих из 5 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -43,6 +43,26 @@
      "zagolovok": "Ronda de consultas con el Rey, en directo | El Rey Felipe VI inicia con UPN la ronda de consultas para proponer el candidato a presidente del Gobierno",
      "ssylka": "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html",
      "vremya": "2026-12-28T07:15Z"
+    }
+   ]
+  },
+  {
+   "tema": "Al menos once desaparecidos en el derrumbe de un edificio de viviendas en Leverkusen - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-28T07:51Z",
+   "poslednee": "2026-12-28T07:51Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE02bVRTWWFBcnV0ZFBBUmpyYnRKRnlhVUZjbUFlMzBMcE9qdVBLR1lvUnUzRVMtcXRBQzVOenlfS1BpZnVNV3lHSGJYRU1nNS0yNW8zZVNrQklBNlI4VUNrQ205T1p3R3VLakNRWFk1cW5VRjBtZDFIM2ZoV2M?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Al menos once desaparecidos en el derrumbe de un edificio de viviendas en Leverkusen - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02bVRTWWFBcnV0ZFBBUmpyYnRKRnlhVUZjbUFlMzBMcE9qdVBLR1lvUnUzRVMtcXRBQzVOenlfS1BpZnVNV3lHSGJYRU1nNS0yNW8zZVNrQklBNlI4VUNrQ205T1p3R3VLakNRWFk1cW5VRjBtZDFIM2ZoV2M?oc=5",
+     "vremya": "2026-12-28T07:51Z"
     }
    ]
   },
