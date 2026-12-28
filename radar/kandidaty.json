@@ -1,16 +1,44 @@
 {
- "obnovleno": "2026-12-28T09:16Z",
+ "obnovleno": "2026-12-28T09:36Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 11 свежих",
-  "RTVE: 1 подходящих из 81 свежих",
-  "El País: 1 подходящих из 9 свежих",
-  "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 1 подходящих из 18 свежих",
+  "EFE: 3 подходящих из 16 свежих",
+  "RTVE: 1 подходящих из 96 свежих",
+  "El País: 1 подходящих из 10 свежих",
+  "El Mundo: 1 подходящих из 5 свежих",
+  "20minutos: 0 подходящих из 24 свежих",
   "Europa Press: 0 подходящих из 7 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Primera reacción oficial del Gobierno cubano tras el ataque: \"Exigimos respeto a la soberanía. Esta agresión viola el derecho internacional\"",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-28T09:00Z",
+   "poslednee": "2026-12-28T09:22Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XN1o4UGNEamZWMl9LcFJFQnNHcjZKaFdpR09BbXphRkJFeEUySDRCYnBYdkZuQjJSdHJ6TTNwbHd2eURNQnFPeEdxRGxianljZVRjNS00R2NUQzhJU0lRVkRHbWRzazdmc3VxQUN5YjdJUVZ6V3RZ?oc=5",
+    "https://www.elmundo.es/internacional/2026/12/28/6b321f48fc6c83ea748b457e.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno de Cuba exige «respeto a la soberanía cubana» tras el ataque de EEUU - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XN1o4UGNEamZWMl9LcFJFQnNHcjZKaFdpR09BbXphRkJFeEUySDRCYnBYdkZuQjJSdHJ6TTNwbHd2eURNQnFPeEdxRGxianljZVRjNS00R2NUQzhJU0lRVkRHbWRzazdmc3VxQUN5YjdJUVZ6V3RZ?oc=5",
+     "vremya": "2026-12-28T09:00Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Primera reacción oficial del Gobierno cubano tras el ataque: \"Exigimos respeto a la soberanía. Esta agresión viola el derecho internacional\"",
+     "ssylka": "https://www.elmundo.es/internacional/2026/12/28/6b321f48fc6c83ea748b457e.html",
+     "vremya": "2026-12-28T09:22Z"
+    }
+   ]
+  },
   {
    "tema": "Al menos once desaparecidos en el derrumbe de un edificio de viviendas en Leverkusen - EFE - Agencia de noticias",
    "izdaniy": 2,
@@ -71,26 +99,6 @@
      "zagolovok": "Ronda de consultas con el Rey, en directo | El Rey Felipe VI inicia con UPN la ronda de consultas para proponer el candidato a presidente del Gobierno",
      "ssylka": "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html",
      "vremya": "2026-12-28T07:15Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno de Cuba exige «respeto a la soberanía cubana» tras el ataque de EEUU - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-28T09:00Z",
-   "poslednee": "2026-12-28T09:00Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XN1o4UGNEamZWMl9LcFJFQnNHcjZKaFdpR09BbXphRkJFeEUySDRCYnBYdkZuQjJSdHJ6TTNwbHd2eURNQnFPeEdxRGxianljZVRjNS00R2NUQzhJU0lRVkRHbWRzazdmc3VxQUN5YjdJUVZ6V3RZ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno de Cuba exige «respeto a la soberanía cubana» tras el ataque de EEUU - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XN1o4UGNEamZWMl9LcFJFQnNHcjZKaFdpR09BbXphRkJFeEUySDRCYnBYdkZuQjJSdHJ6TTNwbHd2eURNQnFPeEdxRGxianljZVRjNS00R2NUQzhJU0lRVkRHbWRzazdmc3VxQUN5YjdJUVZ6V3RZ?oc=5",
-     "vremya": "2026-12-28T09:00Z"
     }
    ]
   },
