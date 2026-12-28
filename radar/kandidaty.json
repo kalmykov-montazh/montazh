@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-28T11:17Z",
+ "obnovleno": "2026-12-28T11:37Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 22 свежих",
-  "RTVE: 1 подходящих из 100 свежих",
-  "El País: 2 подходящих из 9 свежих",
-  "El Mundo: 1 подходящих из 9 свежих",
-  "20minutos: 1 подходящих из 20 свежих",
-  "Europa Press: 0 подходящих из 8 свежих",
-  "Expansión: 1 подходящих из 2 свежих"
+  "EFE: 3 подходящих из 25 свежих",
+  "RTVE: 2 подходящих из 87 свежих",
+  "El País: 1 подходящих из 9 свежих",
+  "El Mundo: 0 подходящих из 10 свежих",
+  "20minutos: 0 подходящих из 19 свежих",
+  "Europa Press: 0 подходящих из 6 свежих",
+  "Expansión: 1 подходящих из 3 свежих"
  ],
  "temy": [
   {
@@ -31,6 +31,7 @@
     "https://www.elmundo.es/internacional/2026/12/28/6b321f48fc6c83ea748b457e.html",
     "https://elpais.com/internacional/2026-12-28/el-gobierno-de-cuba-condena-el-ataque-de-estados-unidos-patria-o-muerte.html",
     "https://www.20minutos.es/internacional/gobierno-cuba-califica-atentado-inaceptable-ataque-amenaza-eeuu-patria-muerte-venceremos_7078258_0.html",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ1BxcUxBWkFVTGZpNW90STBPX2NPNnE4RWZYT1JKaG1fYzlTVkR5d3FySlBMY0Nxb2lfNWNQWDlpU0VMazRNWWRONVM2TFZ4WnJjWEc1dWo4bWJrRFY4OG9ZYXlOS09qYXRGM2hoTURkSVhHLXA4OEloalZETm5aT0xUdzdkbU1DYkk3RW9tTVF4YlY4djdsRzBtV0tfaENLNzZJ?oc=5",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTXczaGxKbThET0dueGU4c3d0OE1vcWMxY1RtanN5WlZOTWxiR0Nva05TZzNpOWdrSHhyUDBaREtwTlBuZ0dkd05FcWxZQno2TzFjd2Vfby1LSnA3VHdNOVRDUHUtNndpazluZVBpTFZ0Q2RuT1hhWVZJR2NMV18zQ21ZaEFwQ3M?oc=5"
    ],
    "zametki": [
@@ -69,6 +70,12 @@
      "zagolovok": "El Gobierno de Cuba califica de \"atentado inaceptable\" el ataque y amenaza a EEUU: \"¡Patria o muerte, venceremos!\"",
      "ssylka": "https://www.20minutos.es/internacional/gobierno-cuba-califica-atentado-inaceptable-ataque-amenaza-eeuu-patria-muerte-venceremos_7078258_0.html",
      "vremya": "2026-12-28T10:35Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Ataque de EEUU a Cuba: reacciones del Gobierno y los partidos - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ1BxcUxBWkFVTGZpNW90STBPX2NPNnE4RWZYT1JKaG1fYzlTVkR5d3FySlBMY0Nxb2lfNWNQWDlpU0VMazRNWWRONVM2TFZ4WnJjWEc1dWo4bWJrRFY4OG9ZYXlOS09qYXRGM2hoTURkSVhHLXA4OEloalZETm5aT0xUdzdkbU1DYkk3RW9tTVF4YlY4djdsRzBtV0tfaENLNzZJ?oc=5",
+     "vremya": "2026-12-28T11:06Z"
     },
     {
      "izd": "EFE",
