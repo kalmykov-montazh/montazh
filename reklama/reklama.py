@@ -4,6 +4,7 @@
 #   python3 reklama/reklama.py dobavit reklama/novye/<ключ>.json    новая услуга сразу во все круги (образец — reklama/obrazec.json)
 #   python3 reklama/reklama.py snyat <ключ> "почему" [--na <ключ замены>]   убрать отовсюду; старые ссылки в постах ведут на замену или в каталог
 #   python3 reklama/reklama.py pauza <ключ> "почему"      убрать из кругов, ссылка, бот и карточка на сайте остаются
+#   python3 reklama/reklama.py tolko-sait <ключ> "почему" из всей рекламы убрать, на сайте и в статьях оставить (28.12.2026)
 #   python3 reklama/reklama.py vernut <ключ>              вернуть после паузы или снятия на те же места
 #   python3 reklama/reklama.py proverka                   всё ли сходится, доли кругов
 #   python3 reklama/reklama.py fbyt                       карта тем и круг для файла проекта (Facebook и YouTube)
@@ -23,6 +24,8 @@ KARTA_ID = {'legalizaciya': 'perevod'}          # ключ рекламы → id
 VID = {'poezdka': 'поездки и VPN', 'yurist': 'юристы', 'partner': 'партнёры', 'magazin': 'магазины', 'svoe': 'своё', 'kanal': 'каналы'}
 RAZ = {'poezdka': 3, 'yurist': 2, 'partner': 3, 'magazin': 1, 'svoe': 1, 'kanal': 1}   # сколько раз в круге каналов (200 мест)
 
+SAIT = 'только сайт'
+GDE = {'sait': 'только каталог на сайте', 'statyi': 'сайт и статьи', 'reklama': 'сайт, статьи и круг рекламы: Telegram, Threads, посты, комментарии', 'roliki': 'всё это и ещё ролики: плашка, концовка'}
 F = {}                                           # тексты файлов; пишем всё разом в конце, если проверка прошла
 def rd(p):
     if p not in F: F[p] = p.read_text(encoding='utf-8')
@@ -107,9 +110,9 @@ def karta_sait(k, ubrat):
     if not d['_snyatye']: del d['_snyatye']
     wj(SPEC, d); return True
 
-def ubrat(k, pochemu, pauza, na):
+def ubrat(k, pochemu, pauza, na, st='пауза'):
     R = js(REG); u = R['uslugi'].get(k) or stop(f'ключа «{k}» нет в списке, смотри spisok')
-    if u['status'] == 'снято' or (pauza and u['status'] == 'пауза'): stop(f'«{k}» уже: {u["status"]}')
+    if u['status'] == 'снято' or (pauza and u['status'] == st): stop(f'«{k}» уже: {u["status"]}')
     if na and (na not in R['uslugi'] or R['uslugi'][na]['status'] != 'работает'): stop(f'замены «{na}» нет среди работающих')
     if u['status'] == 'работает':
         u['mesta'] = {}
@@ -122,7 +125,7 @@ def ubrat(k, pochemu, pauza, na):
             if r['klyuch'] == k: r['snyato'] = True
         wj(FBYT, d); wj(PLA, sorted(set(js(PLA)) | set(u.get('plashki', []))))
     if not pauza: zakryt(BOT, k); zamena(k, na); u['kartochka_snyata'] = karta_sait(k, True)
-    u.update(status='пауза' if pauza else 'снято', data=segodnya(), pochemu=pochemu); wj(REG, R)
+    u.update(status=st if pauza else 'снято', data=segodnya(), pochemu=pochemu); wj(REG, R)
 
 def vernut(k):
     R = js(REG); u = R['uslugi'].get(k) or stop(f'ключа «{k}» нет в списке')
@@ -144,18 +147,24 @@ def vernut(k):
 def dobavit(f):
     n = json.loads(Path(f).read_text(encoding='utf-8')); k = n.get('klyuch', ''); R = js(REG)
     if not re.fullmatch(r'[a-z0-9-]{2,30}', k): stop('ключ — латиница, цифры, дефис')
+    # 28.12.2026, правило Евгения: где ставим нового партнёра, решаем вместе ДО добавления
+    if n.get('gde') not in GDE: stop('поле gde: где ставим — ' + '; '.join(f'{a} ({b})' for a, b in GDE.items()) + '. Решает Евгений: сначала предложить ему вариант со своим мнением')
+    if not n.get('resheno'): stop('поле resheno: когда и какими словами Евгений решил, где ставить')
     if k in R['uslugi']: stop(f'«{k}» уже есть ({R["uslugi"][k]["status"]}); снятую услугу возвращает vernut')
-    for p in ('nazvanie', 'ssylka', 'vid', 'tg', 'threads', 'facebook', 'fbyt_temy', 'fbyt_nachalo'):
+    tolko = n['gde'] in ('sait', 'statyi')
+    for p in ('nazvanie', 'ssylka', 'vid') if tolko else ('nazvanie', 'ssylka', 'vid', 'tg', 'threads', 'facebook', 'fbyt_temy', 'fbyt_nachalo'):
         if not n.get(p): stop(f'не заполнено поле «{p}»')
     if n['vid'] not in VID: stop('vid: ' + ', '.join(VID))
-    if '{u}' not in n['facebook']: stop('в поле facebook нужно место ссылки {u}')
+    if not tolko and '{u}' not in n['facebook']: stop('в поле facebook нужно место ссылки {u}')
     if not n['ssylka'].startswith('https://'): stop('ссылка должна начинаться с https://')
-    kor = n.get('tg_korotko') or n['tg']
+    kor = n.get('tg_korotko') or n.get('tg', '')
     if len(kor) > 46: stop(f'tg_korotko {len(kor)} знаков, нужно до 46')
     q = lambda t: "'" + t.replace('\\', '\\\\').replace("'", "\\'") + "'"
     c = f'// {segodnya()} reklama.py'
     if not ssylka_est(k):
         F[GO] = rd(GO).replace('const SERVICES = {\n', f"const SERVICES = {{\n  '{k}': {q(n['ssylka'])}, {c}\n", 1)
+    if tolko:   # в рекламу не идёт: ни каналы, ни Threads, ни посты, ни комментарии, ни ролики
+        R['uslugi'][k] = {'nazvanie': n['nazvanie'], 'vid': n['vid'], 'status': SAIT, 'data': segodnya(), 'plashki': [], 'pochemu': n['resheno'], 'gde': n['gde']}; wj(REG, R); return
     F[ADS] = rd(ADS).replace('const A = {\n', f"const A = {{\n  '{k}': {q(n['tg'])}, {c}\n", 1).replace('const SHORT = {\n', f"const SHORT = {{\n  '{k}': {q(kor)},\n", 1)
     F[BLO] = rd(BLO).replace('_TH_LBL = {\n', '_TH_LBL = {\n ' + json.dumps(k) + ': ' + json.dumps(n['threads'], ensure_ascii=False) + ',\n', 1)
     t = n.get('temy')
@@ -169,9 +178,8 @@ def dobavit(f):
     for i in KRUGI: zapisat_krug(i, vstavit(krug(i), k, n.get('raz', RAZ[n['vid']]) if i == 'tg' else 1))
     d = js(FBYT); d['krug'] = vstavit(d['krug'], k, 1) if not n.get('fbyt_tolko_po_teme') else d['krug']
     d['karta'].insert(0, {'temy': n['fbyt_temy'], 'klyuch': k, 'nachalo': n['fbyt_nachalo']}); wj(FBYT, d)
-    R['uslugi'][k] = {'nazvanie': n['nazvanie'], 'vid': n['vid'], 'status': 'работает', 'data': segodnya(), 'plashki': n.get('plashki', [])}
-    if n.get('v_rolikah'): R['uslugi'][k]['v_rolikah'] = n['v_rolikah']   # «нет, …»: в ролики не ставим, плашку не ждём
-    elif not n.get('plashki'): R['uslugi'][k]['zhdyot_plashku'] = True
+    R['uslugi'][k] = {'nazvanie': n['nazvanie'], 'vid': n['vid'], 'status': 'работает', 'data': segodnya(), 'plashki': n.get('plashki', []), 'gde': n['gde'], 'resheno': n['resheno']}
+    if n['gde'] == 'roliki' and not n.get('plashki'): R['uslugi'][k]['zhdyot_plashku'] = True
     wj(REG, R)
 
 # ——— проверка ———
@@ -212,7 +220,9 @@ def fbyt():
     im = {'ekonomika': 'канал экономики', 'novosti': 'канал новостей'}
     t += ['', f'## Полный круг, если темы нет ({len(l)} мест)', ' · '.join(f'{n} {im.get(k, k)}' for n, k in enumerate(l, 1)) + ' · снова 1', '',
           f"Мест в круге: " + ', '.join(f'{VID[v]} {n}' for v, n in sorted(c.items(), key=lambda x: -x[1]))]
-    off = [f"{u['nazvanie']} ({k})" for k, u in R.items() if u['status'] != 'работает']
+    off = [f"{u['nazvanie']} ({k})" for k, u in R.items() if u['status'] in ('пауза', 'снято')]
+    sa = [f"{u['nazvanie']} ({k})" for k, u in R.items() if u['status'] == SAIT]
+    t += ['', '## Только сайт и статьи, в рекламу и ролики не ставить', '; '.join(sa) or 'нет']
     t += ['', '## Снято и на паузе, не ставить нигде', '; '.join(off) or 'нет']
     return '\n'.join(t)
 
@@ -237,7 +247,7 @@ def main():
     a = sys.argv[1:] or ['spisok']; c = a[0]
     na = a[a.index('--na')+1] if '--na' in a else None
     if c == 'spisok':
-        for st in ('работает', 'пауза', 'снято'):
+        for st in ('работает', SAIT, 'пауза', 'снято'):
             print('\n' + st.upper())
             for k, u in js(REG)['uslugi'].items():
                 if u['status'] == st: print(f"  {k:18} {u['nazvanie']}" + (f" — {u['data']}: {u.get('pochemu', '')}" if st != 'работает' else ''))
@@ -249,6 +259,7 @@ def main():
     elif c == 'fbyt': print(fbyt())
     elif c == 'dobavit': dobavit(a[1]); sohranit()
     elif c in ('snyat', 'pauza'): ubrat(a[1], a[2] if len(a) > 2 and not a[2].startswith('--') else '', c == 'pauza', na); sohranit()
+    elif c == 'tolko-sait': ubrat(a[1], a[2], True, None, SAIT); sohranit()
     elif c == 'vernut': vernut(a[1]); sohranit()
-    else: stop('команды: spisok, dobavit, snyat, pauza, vernut, proverka, fbyt')
+    else: stop('команды: spisok, dobavit, snyat, pauza, tolko-sait, vernut, proverka, fbyt')
 if __name__ == '__main__': main()
