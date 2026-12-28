@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-28T12:38Z",
+ "obnovleno": "2026-12-28T12:59Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 28 свежих",
-  "RTVE: 3 подходящих из 65 свежих",
-  "El País: 3 подходящих из 17 свежих",
+  "EFE: 4 подходящих из 30 свежих",
+  "RTVE: 1 подходящих из 32 свежих",
+  "El País: 3 подходящих из 18 свежих",
   "El Mundo: 0 подходящих из 10 свежих",
-  "20minutos: 2 подходящих из 25 свежих",
+  "20minutos: 4 подходящих из 27 свежих",
   "Europa Press: 0 подходящих из 7 свежих",
   "Expansión: 0 подходящих из 2 свежих"
  ],
@@ -102,6 +102,12 @@
      "vremya": "2026-12-28T12:09Z"
     },
     {
+     "izd": "20minutos",
+     "zagolovok": "UPN apoyará a Feijóo en la investidura sin \"cheques en blanco\" y le pide que reconsidere el recorte a los grupos en el Congreso",
+     "ssylka": "https://www.20minutos.es/nacional/upn-apoyara-feijoo-investidura-sin-cheques-blanco-le-pide-que-reconsidere-recorte-los-grupos-congreso_7078327_0.html",
+     "vremya": "2026-12-28T12:28Z"
+    },
+    {
      "izd": "EFE",
      "zagolovok": "El Gobierno de Barbón culmina la legislatura con su octavo presupuesto consecutivo aprobado - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcl8yYWJOUTB1RDJ5ZkZoaFYyUkEwMTZTQ0NJeWVvZkswUURCNjFrN0haektCX3EyQTdkTmtub1hCTUhJd0pwa3FDY0ZLN1RfU1FNMm9Od0FtUzh3bUFTR1Z3WXpMaUdVQ2FGb1d1U1lEYWRVUHg1THo1b2FQQjlQZDA0UWp0VEJVMzZhdUNoZ0tZa29rMmNEVmNMUXJEbUFfM2NDcTNsYjlQaFU?oc=5",
@@ -110,26 +116,62 @@
    ]
   },
   {
-   "tema": "Última hora de la actualidad política, en directo | Teodoro Sosa (Primero Canarias) llega a su reunión con el Rey para la ronda de consultas para la investidura de Feijóo",
+   "tema": "Las viviendas son casi un 7 % más caras que hace un año en Andalucía, según Fotocasa - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
-    "El País",
-    "Europa Press"
+    "EFE",
+    "El País"
    ],
-   "pervoe": "2026-12-28T06:45Z",
-   "poslednee": "2026-12-28T11:52Z",
+   "pervoe": "2026-12-28T07:42Z",
+   "poslednee": "2026-12-28T12:55Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-rey-abre-ronda-consultas-partidos-investidura-feijoo-plenas-negociaciones-vox-20261228074540.html",
+    "https://elpais.com/internacional/2026-12-28/varios-desaparecidos-tras-el-colapso-de-un-edificio-residencial-en-leverkusen.html",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE02bVRTWWFBcnV0ZFBBUmpyYnRKRnlhVUZjbUFlMzBMcE9qdVBLR1lvUnUzRVMtcXRBQzVOenlfS1BpZnVNV3lHSGJYRU1nNS0yNW8zZVNrQklBNlI4VUNrQ205T1p3R3VLakNRWFk1cW5VRjBtZDFIM2ZoV2M?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3dRNWh0d0dlUFExREF4R29ZUi03Q0MyZ0V4WFI1MXVEUWFBS0VoTThkTEc5MUx2OFhPUmRFRzJyZl9aZHR2SUVDWmhTeWxmOUtRSm9NaGRaaVhhbWNINWEtSk81MHhyNURuTHRpMTN0aDllRk5ZdlV4MGpIeDJIcHZaRGxCSzVSVmpSNEJOZGx3eE5NMmktQkJSTTIwTlE0SkFvbG5FSkRXVVRjZVl0cEtXWjJ0NnhqalRn?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Al menos 11 desaparecidos tras el colapso de un edificio residencial en Leverkusen",
+     "ssylka": "https://elpais.com/internacional/2026-12-28/varios-desaparecidos-tras-el-colapso-de-un-edificio-residencial-en-leverkusen.html",
+     "vremya": "2026-12-28T07:42Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Al menos once desaparecidos en el derrumbe de un edificio de viviendas en Leverkusen - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02bVRTWWFBcnV0ZFBBUmpyYnRKRnlhVUZjbUFlMzBMcE9qdVBLR1lvUnUzRVMtcXRBQzVOenlfS1BpZnVNV3lHSGJYRU1nNS0yNW8zZVNrQklBNlI4VUNrQ205T1p3R3VLakNRWFk1cW5VRjBtZDFIM2ZoV2M?oc=5",
+     "vremya": "2026-12-28T07:51Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Las viviendas son casi un 7 % más caras que hace un año en Andalucía, según Fotocasa - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3dRNWh0d0dlUFExREF4R29ZUi03Q0MyZ0V4WFI1MXVEUWFBS0VoTThkTEc5MUx2OFhPUmRFRzJyZl9aZHR2SUVDWmhTeWxmOUtRSm9NaGRaaVhhbWNINWEtSk81MHhyNURuTHRpMTN0aDllRk5ZdlV4MGpIeDJIcHZaRGxCSzVSVmpSNEJOZGx3eE5NMmktQkJSTTIwTlE0SkFvbG5FSkRXVVRjZVl0cEtXWjJ0NnhqalRn?oc=5",
+     "vremya": "2026-12-28T12:55Z"
+    }
+   ]
+  },
+  {
+   "tema": "Última hora de la actualidad política, en directo | Maribel Vaquero (PNV) se reúne con Felipe VI en la ronda de contactos para la investidura de Feijóo",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "El País"
+   ],
+   "pervoe": "2026-12-28T07:15Z",
+   "poslednee": "2026-12-28T12:51Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html",
+    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html"
    ],
    "zametki": [
     {
-     "izd": "Europa Press",
-     "zagolovok": "El Rey abre la ronda de consultas con los partidos para la investidura de Feijóo, en plenas negociaciones con Vox",
-     "ssylka": "https://www.europapress.es/nacional/noticia-rey-abre-ronda-consultas-partidos-investidura-feijoo-plenas-negociaciones-vox-20261228074540.html",
-     "vremya": "2026-12-28T06:45Z"
+     "izd": "20minutos",
+     "zagolovok": "Ronda de consultas con el Rey, en directo | El Rey Felipe VI inicia con UPN la ronda de consultas para proponer el candidato a presidente del Gobierno",
+     "ssylka": "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html",
+     "vremya": "2026-12-28T07:15Z"
     },
     {
      "izd": "El País",
@@ -148,34 +190,12 @@
      "zagolovok": "Última hora de la actualidad política, en directo | Teodoro Sosa (Primero Canarias) llega a su reunión con el Rey para la ronda de consultas para la investidura de Feijóo",
      "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
      "vremya": "2026-12-28T11:52Z"
-    }
-   ]
-  },
-  {
-   "tema": "Al menos once desaparecidos en el derrumbe de un edificio de viviendas en Leverkusen - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "El País"
-   ],
-   "pervoe": "2026-12-28T07:42Z",
-   "poslednee": "2026-12-28T07:51Z",
-   "ssylki": [
-    "https://elpais.com/internacional/2026-12-28/varios-desaparecidos-tras-el-colapso-de-un-edificio-residencial-en-leverkusen.html",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE02bVRTWWFBcnV0ZFBBUmpyYnRKRnlhVUZjbUFlMzBMcE9qdVBLR1lvUnUzRVMtcXRBQzVOenlfS1BpZnVNV3lHSGJYRU1nNS0yNW8zZVNrQklBNlI4VUNrQ205T1p3R3VLakNRWFk1cW5VRjBtZDFIM2ZoV2M?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Al menos 11 desaparecidos tras el colapso de un edificio residencial en Leverkusen",
-     "ssylka": "https://elpais.com/internacional/2026-12-28/varios-desaparecidos-tras-el-colapso-de-un-edificio-residencial-en-leverkusen.html",
-     "vremya": "2026-12-28T07:42Z"
     },
     {
-     "izd": "EFE",
-     "zagolovok": "Al menos once desaparecidos en el derrumbe de un edificio de viviendas en Leverkusen - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02bVRTWWFBcnV0ZFBBUmpyYnRKRnlhVUZjbUFlMzBMcE9qdVBLR1lvUnUzRVMtcXRBQzVOenlfS1BpZnVNV3lHSGJYRU1nNS0yNW8zZVNrQklBNlI4VUNrQ205T1p3R3VLakNRWFk1cW5VRjBtZDFIM2ZoV2M?oc=5",
-     "vremya": "2026-12-28T07:51Z"
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Maribel Vaquero (PNV) se reúne con Felipe VI en la ronda de contactos para la investidura de Feijóo",
+     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-28T12:51Z"
     }
    ]
   },
@@ -343,66 +363,6 @@
      "zagolovok": "NACEX alerta de un ciberataque que ha podido exponer los DNI y las direcciones de sus clientes",
      "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/nacex-alerta-ciberataque-ha-podido-exponer-dni-direcciones-clientes_7078169_0.html",
      "vremya": "2026-12-28T07:30Z"
-    }
-   ]
-  },
-  {
-   "tema": "Ronda de consultas con el Rey, en directo | El Rey Felipe VI inicia con UPN la ronda de consultas para proponer el candidato a presidente del Gobierno",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-28T07:15Z",
-   "poslednee": "2026-12-28T07:15Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Ronda de consultas con el Rey, en directo | El Rey Felipe VI inicia con UPN la ronda de consultas para proponer el candidato a presidente del Gobierno",
-     "ssylka": "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html",
-     "vremya": "2026-12-28T07:15Z"
-    }
-   ]
-  },
-  {
-   "tema": "Elecciones presidenciales - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-28T06:53Z",
-   "poslednee": "2026-12-28T06:53Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbU1meGNVOFBIemVlb0tIVDJfd2EyajloQ1JhWlZFSHg5OVVWNmJOUG5LMmZvWWRUMzdpWDRZVzQwS3A5dXI0elI4Z3RhOTNvY0dJVnJfeW1RS0ZPTTF0U2pPdFJoclF2WVE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Elecciones presidenciales - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbU1meGNVOFBIemVlb0tIVDJfd2EyajloQ1JhWlZFSHg5OVVWNmJOUG5LMmZvWWRUMzdpWDRZVzQwS3A5dXI0elI4Z3RhOTNvY0dJVnJfeW1RS0ZPTTF0U2pPdFJoclF2WVE?oc=5",
-     "vremya": "2026-12-28T06:53Z"
-    }
-   ]
-  },
-  {
-   "tema": "Mejores hipotecas fijas de diciembre de 2026: desde el 2,75% TIN en Banco Sabadell e Ibercaja",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-28T06:46Z",
-   "poslednee": "2026-12-28T06:46Z",
-   "ssylki": [
-    "https://www.20minutos.es/finanzas-ahorro/mejores-hipotecas-fijas-diciembre-2026-desde-2-75-tin-banco-sabadell-ibercaja_7076569_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Mejores hipotecas fijas de diciembre de 2026: desde el 2,75% TIN en Banco Sabadell e Ibercaja",
-     "ssylka": "https://www.20minutos.es/finanzas-ahorro/mejores-hipotecas-fijas-diciembre-2026-desde-2-75-tin-banco-sabadell-ibercaja_7076569_0.html",
-     "vremya": "2026-12-28T06:46Z"
     }
    ]
   }
