@@ -1,12 +1,13 @@
 {
- "obnovleno": "2026-12-28T18:22Z",
+ "obnovleno": "2026-12-28T18:43Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 21 свежих",
-  "RTVE: 0 подходящих из 76 свежих",
+  "EFE: 2 подходящих из 17 свежих",
+  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "RTVE: 0 подходящих из 0 свежих",
   "El País: 1 подходящих из 8 свежих",
   "El Mundo: 4 подходящих из 9 свежих",
-  "20minutos: 3 подходящих из 29 свежих",
+  "20minutos: 3 подходящих из 27 свежих",
   "Europa Press: 2 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -23,6 +24,7 @@
    "poslednee": "2026-12-28T15:52Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZGVSLVhMakJZbjBMZTU1eUIzQkxoMDBWYTBrRWNaRDYxWVVNMjJLSGUzZndoY2JfemY4ckN0UUljSEZ2d1FCQTY2WFFHRHU3SjREcGlIajJReExRUUZ1TWtmUjBiZl9sVlZmWGljRFNSMjNRUkR4UTN6Nm5ISVZISWdR?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdk9fejhNdXJWSGVSaHpLQk1BQTBJek9RRXRZME1qZXNUMTJEUWRPUXZiaGtUOUExdlNSU0tlb0dKV0szc1duaEhFaWpvUlB2TkM4TDF1Z0IxY044Q2cyQ1R5WkdsclFQN2JscEp1S3hoX3BBWmVNSFJXMWpxZWVuWnhtbkROQQ?oc=5",
     "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html",
     "https://www.20minutos.es/internacional/lider-democrata-senado-acusa-trump-hacer-guerra-por-capricho-atacar-cuba-sin-informar-congreso_7078409_0.html"
    ],
@@ -32,6 +34,12 @@
      "zagolovok": "Congresistas de EE.UU. cargan contra Trump por el ataque en Cuba sin contar con el aval del Congreso - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZGVSLVhMakJZbjBMZTU1eUIzQkxoMDBWYTBrRWNaRDYxWVVNMjJLSGUzZndoY2JfemY4ckN0UUljSEZ2d1FCQTY2WFFHRHU3SjREcGlIajJReExRUUZ1TWtmUjBiZl9sVlZmWGljRFNSMjNRUkR4UTN6Nm5ISVZISWdR?oc=5",
      "vremya": "2026-12-28T13:56Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "UPN y CC piden que se reconsidere el recorte de subvenciones a los grupos del Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdk9fejhNdXJWSGVSaHpLQk1BQTBJek9RRXRZME1qZXNUMTJEUWRPUXZiaGtUOUExdlNSU0tlb0dKV0szc1duaEhFaWpvUlB2TkM4TDF1Z0IxY044Q2cyQ1R5WkdsclFQN2JscEp1S3hoX3BBWmVNSFJXMWpxZWVuWnhtbkROQQ?oc=5",
+     "vremya": "2026-12-28T14:02Z"
     },
     {
      "izd": "El País",
@@ -48,18 +56,19 @@
    ]
   },
   {
-   "tema": "Las fuerzas minoritarias dan la espalda a Feijóo en su investidura mientras CC condiciona su voto a la política migratoria",
+   "tema": "El comentado pin que ha llevado Ada Colau en la ronda de consultas con el rey Felipe VI para formar gobierno: \"Qué falta de respeto...\"",
    "izdaniy": 2,
    "izdaniya": [
     "20minutos",
     "El País"
    ],
    "pervoe": "2026-12-28T12:51Z",
-   "poslednee": "2026-12-28T17:42Z",
+   "poslednee": "2026-12-28T17:48Z",
    "ssylki": [
     "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://www.20minutos.es/nacional/las-fuerzas-minoritarias-dan-espalda-feijoo-su-investidura-mientras-cc-condiciona-su-voto-politica-migratoria_7078384_0.html"
+    "https://www.20minutos.es/nacional/las-fuerzas-minoritarias-dan-espalda-feijoo-su-investidura-mientras-cc-condiciona-su-voto-politica-migratoria_7078384_0.html",
+    "https://www.20minutos.es/nacional/comentado-pin-que-ha-llevado-ada-colau-ronda-consultas-con-rey-felipe-vi-para-formar-gobierno-que-falta-respeto_7078479_0.html"
    ],
    "zametki": [
     {
@@ -79,34 +88,12 @@
      "zagolovok": "Las fuerzas minoritarias dan la espalda a Feijóo en su investidura mientras CC condiciona su voto a la política migratoria",
      "ssylka": "https://www.20minutos.es/nacional/las-fuerzas-minoritarias-dan-espalda-feijoo-su-investidura-mientras-cc-condiciona-su-voto-politica-migratoria_7078384_0.html",
      "vremya": "2026-12-28T17:42Z"
-    }
-   ]
-  },
-  {
-   "tema": "UPN y CC piden que se reconsidere el recorte de subvenciones a los grupos del Congreso - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "EFE"
-   ],
-   "pervoe": "2026-12-28T12:28Z",
-   "poslednee": "2026-12-28T14:02Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/upn-apoyara-feijoo-investidura-sin-cheques-blanco-le-pide-que-reconsidere-recorte-los-grupos-congreso_7078327_0.html",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdk9fejhNdXJWSGVSaHpLQk1BQTBJek9RRXRZME1qZXNUMTJEUWRPUXZiaGtUOUExdlNSU0tlb0dKV0szc1duaEhFaWpvUlB2TkM4TDF1Z0IxY044Q2cyQ1R5WkdsclFQN2JscEp1S3hoX3BBWmVNSFJXMWpxZWVuWnhtbkROQQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "UPN apoyará a Feijóo en la investidura sin \"cheques en blanco\" y le pide que reconsidere el recorte a los grupos en el Congreso",
-     "ssylka": "https://www.20minutos.es/nacional/upn-apoyara-feijoo-investidura-sin-cheques-blanco-le-pide-que-reconsidere-recorte-los-grupos-congreso_7078327_0.html",
-     "vremya": "2026-12-28T12:28Z"
     },
     {
-     "izd": "EFE",
-     "zagolovok": "UPN y CC piden que se reconsidere el recorte de subvenciones a los grupos del Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdk9fejhNdXJWSGVSaHpLQk1BQTBJek9RRXRZME1qZXNUMTJEUWRPUXZiaGtUOUExdlNSU0tlb0dKV0szc1duaEhFaWpvUlB2TkM4TDF1Z0IxY044Q2cyQ1R5WkdsclFQN2JscEp1S3hoX3BBWmVNSFJXMWpxZWVuWnhtbkROQQ?oc=5",
-     "vremya": "2026-12-28T14:02Z"
+     "izd": "20minutos",
+     "zagolovok": "El comentado pin que ha llevado Ada Colau en la ronda de consultas con el rey Felipe VI para formar gobierno: \"Qué falta de respeto...\"",
+     "ssylka": "https://www.20minutos.es/nacional/comentado-pin-que-ha-llevado-ada-colau-ronda-consultas-con-rey-felipe-vi-para-formar-gobierno-que-falta-respeto_7078479_0.html",
+     "vremya": "2026-12-28T17:48Z"
     }
    ]
   },
@@ -323,19 +310,12 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-28T12:36Z",
+   "pervoe": "2026-12-28T14:15Z",
    "poslednee": "2026-12-28T14:15Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcl8yYWJOUTB1RDJ5ZkZoaFYyUkEwMTZTQ0NJeWVvZkswUURCNjFrN0haektCX3EyQTdkTmtub1hCTUhJd0pwa3FDY0ZLN1RfU1FNMm9Od0FtUzh3bUFTR1Z3WXpMaUdVQ2FGb1d1U1lEYWRVUHg1THo1b2FQQjlQZDA0UWp0VEJVMzZhdUNoZ0tZa29rMmNEVmNMUXJEbUFfM2NDcTNsYjlQaFU?oc=5",
     "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YZURmTVdHOWoxUEg3MnNxWklfUU9kX1RhSmlVblFCdG1tUy1LWDVoZlZBTEN3QlJpdTROY0VNLURHSy1kOVp6T2M4Z1RyV1czT3JnSEtsYnRCRGZRWE9tUVJzWjJQN2VMRFJUalJqUWE4bDM2WEFfeEFWOW16Zw?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno de Barbón culmina la legislatura con su octavo presupuesto consecutivo aprobado - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcl8yYWJOUTB1RDJ5ZkZoaFYyUkEwMTZTQ0NJeWVvZkswUURCNjFrN0haektCX3EyQTdkTmtub1hCTUhJd0pwa3FDY0ZLN1RfU1FNMm9Od0FtUzh3bUFTR1Z3WXpMaUdVQ2FGb1d1U1lEYWRVUHg1THo1b2FQQjlQZDA0UWp0VEJVMzZhdUNoZ0tZa29rMmNEVmNMUXJEbUFfM2NDcTNsYjlQaFU?oc=5",
-     "vremya": "2026-12-28T12:36Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "El PNV subraya que no apoyará un Gobierno que dependa de Vox - EFE - Agencia de noticias",
