@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-28T19:03Z",
+ "obnovleno": "2026-12-28T19:23Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 15 свежих",
-  "RTVE: 1 подходящих из 62 свежих",
-  "El País: 2 подходящих из 7 свежих",
-  "El Mundo: 4 подходящих из 10 свежих",
-  "20minutos: 3 подходящих из 22 свежих",
-  "Europa Press: 2 подходящих из 3 свежих",
+  "EFE: 1 подходящих из 14 свежих",
+  "RTVE: 1 подходящих из 82 свежих",
+  "El País: 2 подходящих из 8 свежих",
+  "El Mundo: 4 подходящих из 12 свежих",
+  "20minutos: 3 подходящих из 21 свежих",
+  "Europa Press: 1 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -165,7 +165,7 @@
    ]
   },
   {
-   "tema": "Los docentes madrileños en huelga despiden el año con una cabalgata: “La lucha por la educación pública no descansa ni en vacaciones”",
+   "tema": "Miles de docentes madrileños en huelga despiden el año con una cabalgata: “La lucha por la educación pública no descansa ni en vacaciones”",
    "izdaniy": 1,
    "izdaniya": [
     "El País"
@@ -173,12 +173,19 @@
    "pervoe": "2026-12-28T17:45Z",
    "poslednee": "2026-12-28T17:45Z",
    "ssylki": [
+    "https://elpais.com/educacion/2026-12-28/los-docentes-madrilenos-en-huelga-despiden-el-ano-con-una-cabalgata-la-lucha-por-la-educacion-publica-no-descansa-ni-en-vacaciones.html",
     "https://elpais.com/educacion/2026-12-28/los-docentes-madrilenos-en-huelga-despiden-el-ano-con-una-cabalgata-la-lucha-por-la-educacion-publica-no-descansa-ni-en-vacaciones.html"
    ],
    "zametki": [
     {
      "izd": "El País",
      "zagolovok": "Los docentes madrileños en huelga despiden el año con una cabalgata: “La lucha por la educación pública no descansa ni en vacaciones”",
+     "ssylka": "https://elpais.com/educacion/2026-12-28/los-docentes-madrilenos-en-huelga-despiden-el-ano-con-una-cabalgata-la-lucha-por-la-educacion-publica-no-descansa-ni-en-vacaciones.html",
+     "vremya": "2026-12-28T17:45Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Miles de docentes madrileños en huelga despiden el año con una cabalgata: “La lucha por la educación pública no descansa ni en vacaciones”",
      "ssylka": "https://elpais.com/educacion/2026-12-28/los-docentes-madrilenos-en-huelga-despiden-el-ano-con-una-cabalgata-la-lucha-por-la-educacion-publica-no-descansa-ni-en-vacaciones.html",
      "vremya": "2026-12-28T17:45Z"
     }
@@ -368,66 +375,6 @@
      "zagolovok": "Feijóo pide contención y respeto al derecho internacional en Cuba y espera \"máxima información\" del Gobierno de Sánchez",
      "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-pide-contencion-respeto-derecho-internacional-cuba-espera-maxima-informacion-gobierno-sanchez-20261228143838.html",
      "vremya": "2026-12-28T13:38Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Seguridad Social confirma que los padres pueden cobrar el complemento de la pensión por cada hijo sin demostrar que su carrera laboral se resintió",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-28T13:21Z",
-   "poslednee": "2026-12-28T13:21Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2026/12/28/seguridad-social-confirma-padres-cobrar-complemento-pension-hijo-demostrar-carrera-laboral-resintio.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "La Seguridad Social confirma que los padres pueden cobrar el complemento de la pensión por cada hijo sin demostrar que su carrera laboral se resintió",
-     "ssylka": "https://www.expansion.com/economia/2026/12/28/seguridad-social-confirma-padres-cobrar-complemento-pension-hijo-demostrar-carrera-laboral-resintio.html",
-     "vremya": "2026-12-28T13:21Z"
-    }
-   ]
-  },
-  {
-   "tema": "Detenciones de inmigrantes con permisos de trabajo marcaron el año migratorio en EE.UU. - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-28T13:06Z",
-   "poslednee": "2026-12-28T13:06Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdEpSMTBzWENEcVp3NHp5RzFna3l4d0k4cXBjMFFsblltZC16b1VZZk05QjJXaGY1ZmphQVBIaGMzRzJ0RmNKYW81MWQ1bjhXeHRyQlFpWXpKaHYzemMwVmktRE1LUTl1TjEwR2xVUW0tcnVkVV9vcXFjeE84MnpDdjdyWTRVeDI2WC1R?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Detenciones de inmigrantes con permisos de trabajo marcaron el año migratorio en EE.UU. - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdEpSMTBzWENEcVp3NHp5RzFna3l4d0k4cXBjMFFsblltZC16b1VZZk05QjJXaGY1ZmphQVBIaGMzRzJ0RmNKYW81MWQ1bjhXeHRyQlFpWXpKaHYzemMwVmktRE1LUTl1TjEwR2xVUW0tcnVkVV9vcXFjeE84MnpDdjdyWTRVeDI2WC1R?oc=5",
-     "vremya": "2026-12-28T13:06Z"
-    }
-   ]
-  },
-  {
-   "tema": "Brico Depôt alerta a sus clientes de una filtración de datos que podría incluir el DNI y sus direcciones",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-28T13:04Z",
-   "poslednee": "2026-12-28T13:04Z",
-   "ssylki": [
-    "https://www.20minutos.es/tecnologia/ciberseguridad/brico-depot-alerta-sus-clientes-filtracion-datos-podria-incluir-dni-direccion_7078277_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Brico Depôt alerta a sus clientes de una filtración de datos que podría incluir el DNI y sus direcciones",
-     "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/brico-depot-alerta-sus-clientes-filtracion-datos-podria-incluir-dni-direccion_7078277_0.html",
-     "vremya": "2026-12-28T13:04Z"
     }
    ]
   }
