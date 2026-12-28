@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-28T07:15Z",
+ "obnovleno": "2026-12-28T07:35Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 11 свежих",
-  "RTVE: 1 подходящих из 37 свежих",
-  "El País: 0 подходящих из 1 свежих",
-  "El Mundo: 0 подходящих из 0 свежих",
-  "20minutos: 3 подходящих из 27 свежих",
-  "Europa Press: 2 подходящих из 4 свежих",
+  "EFE: 2 подходящих из 13 свежих",
+  "RTVE: 1 подходящих из 50 свежих",
+  "El País: 0 подходящих из 2 свежих",
+  "El Mundo: 0 подходящих из 2 свежих",
+  "20minutos: 3 подходящих из 28 свежих",
+  "Europa Press: 1 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -36,6 +36,26 @@
      "zagolovok": "El Rey abre la ronda de consultas con los partidos para la investidura de Feijóo, en plenas negociaciones con Vox",
      "ssylka": "https://www.europapress.es/nacional/noticia-rey-abre-ronda-consultas-partidos-investidura-feijoo-plenas-negociaciones-vox-20261228074540.html",
      "vremya": "2026-12-28T06:45Z"
+    }
+   ]
+  },
+  {
+   "tema": "Cataluña, Castilla y León y Baleares, en aviso por nieblas o por olas de hasta 7 metros - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-28T07:15Z",
+   "poslednee": "2026-12-28T07:15Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wczhnXzFGZUlwcUF2TzVKMmE1Ui1uMXpmbFZfNVZGOWtGTWZzWUhrOEliNi1YTTkxV2VYc0ZlbzUwWTNGV3lDYXBPVmlOUTlORDVYWjFua2hKUGtQLVd2V3RDTllYVlVmak42Y2FoeXkwU3h5ekNjbktGdVZfdw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Cataluña, Castilla y León y Baleares, en aviso por nieblas o por olas de hasta 7 metros - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wczhnXzFGZUlwcUF2TzVKMmE1Ui1uMXpmbFZfNVZGOWtGTWZzWUhrOEliNi1YTTkxV2VYc0ZlbzUwWTNGV3lDYXBPVmlOUTlORDVYWjFua2hKUGtQLVd2V3RDTllYVlVmak42Y2FoeXkwU3h5ekNjbktGdVZfdw?oc=5",
+     "vremya": "2026-12-28T07:15Z"
     }
    ]
   },
