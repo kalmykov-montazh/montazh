@@ -1,0 +1,81 @@
+name: Опись 2 — видео по секундам, речь дословно, каждое фото (для Claude)
+
+# 28.12.2026, просьба Евгения: любой чат должен знать, что лежит на Диске, что в кадре и что сказано.
+# Запускать сколько угодно раз: описанное пропускает, берёт только новое. Итоги — «Брокер/работа/Опись/_архив2».
+# Репозиторий публичный: в журнал только числа.
+on:
+  workflow_dispatch:
+    inputs:
+      what: {description: "video, photo или all", default: "all"}
+      only: {description: "регулярка по пути (пусто — всё)", default: ""}
+      limit: {description: "проба: сколько файлов (0 — все)", default: "0"}
+      shards: {description: "сколько машин", default: "12"}
+      dir: {description: "папка итогов внутри «Опись»", default: "_архив2"}
+
+concurrency: {group: opis2, cancel-in-progress: false}
+permissions: {contents: read}
+
+jobs:
+  spisok:
+    runs-on: ubuntu-24.04
+    outputs: {m: "${{ steps.m.outputs.matrix }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/rclone
+        with: {token: "${{ secrets.RCLONE_TOKEN }}", client_id: "${{ secrets.RCLONE_CLIENT_ID }}", client_secret: "${{ secrets.RCLONE_CLIENT_SECRET }}"}
+      - id: m
+        env: {WHAT: "${{ inputs.what }}", ONLY: "${{ inputs.only }}", LIMIT: "${{ inputs.limit }}", SHARDS: "${{ inputs.shards }}", P: "montazh:Брокер/работа/Опись/${{ inputs.dir }}"}
+        run: |
+          rclone lsjson -R --files-only "montazh:Брокер" --exclude "работа/**" --exclude "На удаление/**" > all.json
+          mkdir -p done && rclone copy "$P" done --include "results_*.jsonl" -q || true
+          python3 - <<'PY'
+          import glob, json
+          d = set()
+          for f in glob.glob('done/*.jsonl'):
+              for l in open(f, encoding='utf-8'):
+                  try: r = json.loads(l)
+                  except Exception: continue
+                  if 'error' not in r: d.add(f"{r['path']}|{r['size']}")
+          json.dump(sorted(d), open('done.json', 'w'), ensure_ascii=False)
+          PY
+          python3 scripts/opis/manifest2.py | tee m.txt
+          grep '^matrix=' m.txt >> "$GITHUB_OUTPUT"; echo "::notice::$(head -1 m.txt)"
+          rclone copyto manifest.json "$P/manifest_${{ github.run_id }}.json"
+  opis:
+    needs: spisok
+    if: needs.spisok.outputs.m != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    strategy: {fail-fast: false, max-parallel: 12, matrix: {shard: "${{ fromJSON(needs.spisok.outputs.m) }}"}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/rclone
+        with: {token: "${{ secrets.RCLONE_TOKEN }}", client_id: "${{ secrets.RCLONE_CLIENT_ID }}", client_secret: "${{ secrets.RCLONE_CLIENT_SECRET }}"}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/cache@v4
+        with: {path: "models\nll", key: opis2-models-v1}
+      - name: Подготовка
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          (sudo apt-get -o Acquire::http::Timeout=20 update -qq; timeout 300 sudo apt-get install -y -qq ffmpeg libimage-exiftool-perl libgomp1) >/dev/null 2>&1 || true
+          command -v ffmpeg >/dev/null || bash scripts/bez_apt.sh
+          pip install -q faster-whisper reverse_geocoder pillow pillow-heif "numpy<3"
+          mkdir -p models ll
+          if [ -z "$(find ll -name llama-server | head -1)" ]; then
+            for T in $(gh release list -R ggml-org/llama.cpp -L 15 --json tagName --jq '.[].tagName'); do
+              gh release download "$T" -R ggml-org/llama.cpp -p '*bin-ubuntu-x64*' -D dl 2>/dev/null && break
+            done
+            for f in dl/*; do case "$f" in *.zip) unzip -q "$f" -d ll;; *) tar xzf "$f" -C ll;; esac; done
+          fi
+          R=https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct-GGUF/resolve/main
+          [ -s models/m.gguf ] || curl -sfL --retry 4 "$R/Qwen3VL-4B-Instruct-Q4_K_M.gguf" -o models/m.gguf
+          [ -s models/mm.gguf ] || curl -sfL --retry 4 "$R/mmproj-Qwen3VL-4B-Instruct-Q8_0.gguf" -o models/mm.gguf
+          S=$(realpath "$(find ll -name llama-server | head -1)"); export LD_LIBRARY_PATH=$(dirname "$S")
+          nohup "$S" -m models/m.gguf --mmproj models/mm.gguf -t 4 -c 4096 -np 1 --port 8080 > srv.log 2>&1 &
+          for k in $(seq 1 60); do curl -s 127.0.0.1:8080/health | grep -q ok && break; sleep 4; done
+          curl -s 127.0.0.1:8080/health | grep -q ok || { tail -5 srv.log; exit 1; }
+          rclone copyto "montazh:Брокер/работа/Опись/${{ inputs.dir }}/manifest_${{ github.run_id }}.json" manifest.json
+      - name: Описание
+        env: {SHARD: "${{ matrix.shard }}", RUN: "${{ github.run_id }}", D: "montazh:Брокер/работа/Опись/${{ inputs.dir }}"}
+        run: python3 -u scripts/opis/opis2.py
