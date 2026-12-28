@@ -920,6 +920,15 @@
    "plashki": [
     "perevodchik"
    ]
+  },
+  "diplom": {
+   "nazvanie": "Помощь с омологацией диплома в Испании",
+   "vid": "partner",
+   "status": "работает",
+   "data": "28.12.2026",
+   "plashki": [
+    "diplom"
+   ]
   }
  }
 }
