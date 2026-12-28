@@ -109,6 +109,7 @@ def _key():
 # 06.12.2026 (решение Евгения): в Threads ссылки в посте режут охват, а в ответах кликаются и там много просмотров.
 # Под каждым нашим постом Threads — ОДИН ответ-продолжение (additionalPosts) с рекламой: по теме ролика, иначе по кругу.
 _TH_LBL = {
+ "avtotur": "🚗 Хотите купить машину в Европе, а одному ехать страшновато? Автотур вместе со специалистом",
  "saily": "📶 eSIM Saily: интернет в поездке без роуминга",
  "axa": "🩺 Едете в отпуск? Страховка в поездку оформляется за пару минут, полис сразу на почту",
  "paromy": "⛴ Собираетесь на острова или в Марокко? Цены и рейсы всех паромов в одном месте",
@@ -185,6 +186,7 @@ _TH_URL = {'ekonomika': 'https://t.me/ispaniya_ekonomika', 'novosti': 'https://t
            'sait': 'https://kalmykovgroup.com/?src=th'}
 # Круг и темы — копия sait/_kg/ads.js (круг Telegram-каналов) на 06.12.2026 + наши два канала через каждые 9 позиций + сайт
 _TH_TOPIC = [
+    ('автотур|подержанн|пригон|пригна|машин\\S* из (европ|герман|нидерланд|голланд|бельг)|(цены на|рынок) (\\S+ )?(авто|машин)', 'avtotur'),
     ('европротокол|авари|\\bдтп\\b', 'strahovka'),
     ('испанск\\w* (язык|слов)|школ\\w* испанск|языков\\w* школ|españolé|espanole|(учить|учат|урок\\w*|курс\\w*) испанск', 'espanole'),
     ('фальяс|фалья|fallas|falles|масклет|mascl', 'falyas'),
@@ -239,10 +241,10 @@ _TH_TOPIC = [
     ('цен[аыу]|св[её]т\\b|зарплат|пенси|меркадон|деньг|\\bевро\\b', 'ekonomika'),
     ('закон|новост|забастов', 'novosti'),
 ]
-_TH_RING = ["avto", "yuristy", "oteli", "espanole", "bilety", "petgood", "vpn", "ipoteka", "transfer", "simbye", "kompensaciya", "zhile", "bagazh", "amazon", "trainline", "legalizaciya", "oteli", "novosti", "avto", "yuristy", "bilety", "aip", "muzei", "petplan", "paromy", "rastamozhka", "airalo", "priehal", "surfshark", "euroace", "welcome", "ekonomika", "oteli", "economybookings", "upravlenie", "axa", "wattcycle", "kompensaciya", "sroki", "avto", "espanole", "ekskursii", "tui", "ipoteka", "bilety", "vpn", "mebel", "fit2trip", "novosti", "falyas", "bbva", "esim", "transfer", "arendagaid", "simbye", "oae", "bagazh", "igry", "getrentacar", "zhile", "tiqets", "ekonomika", "saily"]  # 20.12.2026: та же концепция, калькулятора и разбора нет
+_TH_RING = ["avto", "yuristy", "oteli", "espanole", "bilety", "petgood", "vpn", "ipoteka", "transfer", "simbye", "kompensaciya", "zhile", "bagazh", "amazon", "trainline", "legalizaciya", "oteli", "novosti", "avto", "yuristy", "bilety", "aip", "muzei", "petplan", "paromy", "rastamozhka", "airalo", "priehal", "surfshark", "euroace", "welcome", "avtotur", "ekonomika", "oteli", "economybookings", "upravlenie", "axa", "wattcycle", "kompensaciya", "sroki", "avto", "espanole", "ekskursii", "tui", "ipoteka", "bilety", "vpn", "mebel", "fit2trip", "novosti", "falyas", "bbva", "esim", "transfer", "arendagaid", "simbye", "oae", "bagazh", "igry", "getrentacar", "zhile", "tiqets", "ekonomika", "saily"]  # 20.12.2026: та же концепция, калькулятора и разбора нет
 
 # 08.12.2026 (решение Евгения): текстовые посты в Threads залетают чаще роликов — под ними только денежная реклама (состав с 20.12.2026 — «Реклама и концовки — единая концепция»)
-_TH_MONEY = ["avto", "yuristy", "oteli", "espanole", "bilety", "ipoteka", "simbye", "vpn", "zhile", "kompensaciya", "yuristy", "avto", "rastamozhka", "transfer", "aip", "oteli", "legalizaciya", "bagazh", "euroace", "trainline", "yuristy", "bilety", "upravlenie", "axa", "zhile", "vpn", "oteli", "ipoteka", "falyas", "espanole"]  # 20.12.2026: единая концепция — половина поездки и VPN, юристы 10%, остальное партнёры, своё раз за круг
+_TH_MONEY = ["avto", "yuristy", "oteli", "espanole", "bilety", "ipoteka", "simbye", "vpn", "zhile", "kompensaciya", "yuristy", "avto", "rastamozhka", "transfer", "aip", "avtotur", "oteli", "legalizaciya", "bagazh", "euroace", "trainline", "yuristy", "bilety", "upravlenie", "axa", "zhile", "vpn", "oteli", "ipoteka", "falyas", "espanole"]  # 20.12.2026: единая концепция — половина поездки и VPN, юристы 10%, остальное партнёры, своё раз за круг
 
 def _th_is_text(c):
     m = [str(u).lower() for u in (c.get('mediaUrls') or [])]

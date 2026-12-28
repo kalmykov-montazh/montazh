@@ -8,6 +8,7 @@
 // Españolé дважды за круг (с ней дружим, снимаем ролики), AIP и Euroace по разу.
 
 const A = {
+  'avtotur': '🚗 Ищете машину в Европе? Автотур из Испании в Нидерланды и Бельгию вместе со специалистом', // 28.12.2026 reklama.py
   // поездки
   avto: '🚗 Аренда авто по Испании и Европе',
   bilety: '✈️ Дешёвые авиабилеты из Испании',
@@ -150,28 +151,30 @@ const ROTA_KEYS = [
   'avto', 'yuristy', 'oteli', 'ipoteka', 'bilety', 'amazon', 'simbye', 'espanole', 'vpn', 'oshibki',
   'kompensaciya', 'rastamozhka', 'transfer', 'alinovym', 'bagazh', 'zhile', 'trainline', 'yuristy', 'axa', 'arendagaid',
   'oteli', 'sroki', 'avto', 'aip', 'paromy', 'notino', 'falyas', 'legalizaciya', 'bilety', 'yuristy',
-  'surfshark', 'euroace', 'ekskursii', 'amazones', 'airalo', 'upravlenie', 'economybookings', 'yuristy', 'welcome', 'priehal',
-  'oteli', 'oshibki', 'avto', 'petplan', 'muzei', 'zaryad', 'fit2trip', 'espanole', 'bilety', 'yuristy',
-  'vpn', 'mebel', 'kompensaciya', 'petgood', 'getrentacar', 'bbva', 'planb', 'yuristy', 'tiqets', 'valenciagaid',
-  'bagazh', 'oshibki', 'simbye', 'ipoteka', 'trainline', 'amazonofertas', 'oteli', 'strahovka', 'tui', 'yuristy',
-  'transfer', 'rastamozhka', 'avto', 'philips', 'aviaapp', 'aip', 'saily', 'oshibki', 'gocity', 'cheklist',
-  'avto', 'yuristy', 'oteli', 'zhile', 'bilety', 'alidom', 'esim', 'oae', 'vpn', 'sroki',
-  'kompensaciya', 'espanole', 'transfer', 'tehnika', 'bagazh', 'legalizaciya', 'trainline', 'yuristy', 'iati', 'pokupkagaid',
-  'oteli', 'oshibki', 'avto', 'ipoteka', 'ferryhopper', 'falyas', 'espanole', 'bilety', 'yuristy', 'hidemy',
-  'rastamozhka', 'sputnik', 'kosmetika', 'amigo', 'zhile', 'qeeq', 'yuristy', 'welcome', 'ispanskiygaid', 'oteli',
-  'oshibki', 'avto', 'aip', 'audiogid', 'honor', 'axa', 'legalizaciya', 'bilety', 'yuristy', 'surfshark',
-  'euroace', 'kompensaciya', 'amazon', 'autoeurope', 'upravlenie', 'sailo', 'yuristy', 'kemping', 'priehal', 'avto',
-  'oshibki', 'oteli', 'petplan', 'bilety', 'odezhda', 'simbye', 'espanole', 'vpn', 'yuristy', 'kompensaciya',
-  'mebel', 'transfer', 'nordpass', 'bagazh', 'zhile', 'trainline', 'sroki', 'fit2trip', 'fallasgaid', 'oteli',
-  'yuristy', 'avto', 'ipoteka', 'paromy', 'tekstil', 'falyas', 'strahovka', 'bilety', 'yuristy', 'vpn',
-  'rastamozhka', 'ekskursii', 'alirasprodazha', 'airalo', 'aip', 'economybookings', 'oshibki', 'welcome', 'razbor', 'vosk',
-  'yuristy', 'oteli', 'remont', 'avto', 'amazones', 'axa', 'oae', 'bilety', 'yuristy', 'simbye',
-  'espanole', 'kompensaciya', 'dropply', 'getrentacar', 'legalizaciya', 'tiqets', 'oshibki', 'bagazh', 'poiskgaid',
+  'surfshark', 'euroace', 'ekskursii', 'avtotur', 'amazones', 'airalo', 'upravlenie', 'economybookings', 'yuristy', 'welcome',
+  'priehal', 'oteli', 'oshibki', 'avto', 'petplan', 'muzei', 'zaryad', 'fit2trip', 'espanole', 'bilety',
+  'yuristy', 'vpn', 'mebel', 'kompensaciya', 'petgood', 'getrentacar', 'bbva', 'planb', 'yuristy', 'tiqets',
+  'valenciagaid', 'bagazh', 'oshibki', 'simbye', 'ipoteka', 'trainline', 'amazonofertas', 'oteli', 'strahovka', 'tui',
+  'yuristy', 'transfer', 'rastamozhka', 'avto', 'philips', 'aviaapp', 'aip', 'saily', 'oshibki', 'gocity',
+  'cheklist', 'avto', 'yuristy', 'oteli', 'zhile', 'bilety', 'alidom', 'esim', 'oae', 'vpn',
+  'sroki', 'kompensaciya', 'espanole', 'transfer', 'tehnika', 'bagazh', 'legalizaciya', 'trainline', 'yuristy', 'iati',
+  'avtotur', 'pokupkagaid', 'oteli', 'oshibki', 'avto', 'ipoteka', 'ferryhopper', 'falyas', 'espanole', 'bilety',
+  'yuristy', 'hidemy', 'rastamozhka', 'sputnik', 'kosmetika', 'amigo', 'zhile', 'qeeq', 'yuristy', 'welcome',
+  'ispanskiygaid', 'oteli', 'oshibki', 'avto', 'aip', 'audiogid', 'honor', 'axa', 'legalizaciya', 'bilety',
+  'yuristy', 'surfshark', 'euroace', 'kompensaciya', 'amazon', 'autoeurope', 'upravlenie', 'sailo', 'yuristy', 'kemping',
+  'priehal', 'avto', 'oshibki', 'oteli', 'petplan', 'bilety', 'odezhda', 'simbye', 'espanole', 'vpn',
+  'yuristy', 'kompensaciya', 'mebel', 'transfer', 'nordpass', 'bagazh', 'zhile', 'trainline', 'sroki', 'fit2trip',
+  'fallasgaid', 'oteli', 'yuristy', 'avto', 'ipoteka', 'paromy', 'tekstil', 'avtotur', 'falyas', 'strahovka',
+  'bilety', 'yuristy', 'vpn', 'rastamozhka', 'ekskursii', 'alirasprodazha', 'airalo', 'aip', 'economybookings', 'oshibki',
+  'welcome', 'razbor', 'vosk', 'yuristy', 'oteli', 'remont', 'avto', 'amazones', 'axa', 'oae',
+  'bilety', 'yuristy', 'simbye', 'espanole', 'kompensaciya', 'dropply', 'getrentacar', 'legalizaciya', 'tiqets', 'oshibki',
+  'bagazh', 'poiskgaid',
 ];
 export const ROTA = ROTA_KEYS.map(k => [k, A[k]]);
 
 // По теме: первое совпадение, которое не повторяет прошлую рекламу
 export const TOPIC_NEWS = [
+  [/автотур|подержанн|пригон|пригна|машин\S* из (европ|герман|нидерланд|голланд|бельг)|(цены на|рынок) (\S+ )?(авто|машин)/, 'avtotur'], // 28.12.2026 reklama.py
   [/\bvpn\b|\bвпн\b|блокир\S* (сайт|доступ|приложен)|wi-?fi|вайфай|кибератак|хакер|утечк\S* данных|утекл\S* данн|взлом/, 'vpn'],
   [/эмират|\bоаэ\b|дуба[йея]|абу.даби|шарджа|\buae\b/, 'oae'],
   // 20.12.2026 (Евгений): сначала то, на чём зарабатываем, и словами про ситуацию человека (3-й элемент — своя надпись, до 44 знаков)
@@ -267,6 +270,7 @@ export const TOPIC_NEWS = [
   [/отпуск(?!\S* (по|из-за|без))|турист|туризм|путешеств|на праздники|длинн\S* выходн|пасх|\bмост(а|у|ом)?\b/, 'axa'],
 ];
 export const TOPIC_ECON = [
+  [/автотур|подержанн|пригон|пригна|машин\S* из (европ|герман|нидерланд|голланд|бельг)|(цены на|рынок) (\S+ )?(авто|машин)/, 'avtotur'], // 28.12.2026 reklama.py
   [/эмират|\bоаэ\b|дуба[йея]|абу.даби|шарджа|\buae\b/, 'oae'],
   // ПАУЗА 18.12.2026, ждём ответа Tradedoubler: [/сч[её]т\S* за (свет|газ|электр)|тариф\S* (на )?(свет|газ|электр)|цен\S* (на )?(свет|газ|электр)|электроэнерг|электричеств|поставщик\S* (света|газа|электр)|iberdrola|ибердрол/, 'iberdrola'],   // 16.12.2026 Iberdrola
   [/покупк\S* (квартир|жиль)|цены на жиль|жиль[её]\S*.{0,30}(подорож|дорож|подешев)|ипотек|\bitp\b/, 'ipoteka', '🏦 Покупаете квартиру? Брокер по ипотеке'],
@@ -331,6 +335,7 @@ export function pickAd(text, last, pos, econ, forced) {
 // Реклама в каналах короткая: хвост после тире, двоеточия, запятой или скобки отрезаем, если строка длиннее 44 знаков.
 // Пометку «партнёрская ссылка» у Amazon и цену гайда не теряем. Не нравится, как обрезалось, — своя надпись в SHORT
 const SHORT = {
+  'avtotur': '🚗 Автотур за машиной в Нидерланды и Бельгию',
   qeeq: "🚘 Нужна машина надолго? Прокат дешевле",
   autoeurope: "🚗 Прокат авто со страховкой в цене",
   economybookings: "🚙 Машина прямо в аэропорту: сравните цены",
