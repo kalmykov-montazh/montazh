@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-28T18:02Z",
+ "obnovleno": "2026-12-28T18:22Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 22 свежих",
-  "RTVE: 0 подходящих из 89 свежих",
-  "El País: 1 подходящих из 12 свежих",
-  "El Mundo: 1 подходящих из 6 свежих",
-  "20minutos: 3 подходящих из 35 свежих",
+  "EFE: 2 подходящих из 21 свежих",
+  "RTVE: 0 подходящих из 76 свежих",
+  "El País: 1 подходящих из 8 свежих",
+  "El Mundo: 4 подходящих из 9 свежих",
+  "20minutos: 3 подходящих из 29 свежих",
   "Europa Press: 2 подходящих из 3 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
@@ -19,21 +19,14 @@
     "EFE",
     "El País"
    ],
-   "pervoe": "2026-12-28T12:09Z",
+   "pervoe": "2026-12-28T13:56Z",
    "poslednee": "2026-12-28T15:52Z",
    "ssylki": [
-    "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZGVSLVhMakJZbjBMZTU1eUIzQkxoMDBWYTBrRWNaRDYxWVVNMjJLSGUzZndoY2JfemY4ckN0UUljSEZ2d1FCQTY2WFFHRHU3SjREcGlIajJReExRUUZ1TWtmUjBiZl9sVlZmWGljRFNSMjNRUkR4UTN6Nm5ISVZISWdR?oc=5",
     "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html",
     "https://www.20minutos.es/internacional/lider-democrata-senado-acusa-trump-hacer-guerra-por-capricho-atacar-cuba-sin-informar-congreso_7078409_0.html"
    ],
    "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Los demócratas cargan contra Trump por su operación en Cuba sin el aval del Congreso",
-     "ssylka": "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html",
-     "vremya": "2026-12-28T12:09Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Congresistas de EE.UU. cargan contra Trump por el ataque en Cuba sin contar con el aval del Congreso - EFE - Agencia de noticias",
@@ -96,20 +89,13 @@
     "20minutos",
     "EFE"
    ],
-   "pervoe": "2026-12-28T12:08Z",
+   "pervoe": "2026-12-28T12:28Z",
    "poslednee": "2026-12-28T14:02Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdk9fejhNdXJWSGVSaHpLQk1BQTBJek9RRXRZME1qZXNUMTJEUWRPUXZiaGtUOUExdlNSU0tlb0dKV0szc1duaEhFaWpvUlB2TkM4TDF1Z0IxY044Q2cyQ1R5WkdsclFQN2JscEp1S3hoX3BBWmVNSFJXMWpxZWVuWnhtbkROQQ?oc=5",
     "https://www.20minutos.es/nacional/upn-apoyara-feijoo-investidura-sin-cheques-blanco-le-pide-que-reconsidere-recorte-los-grupos-congreso_7078327_0.html",
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdk9fejhNdXJWSGVSaHpLQk1BQTBJek9RRXRZME1qZXNUMTJEUWRPUXZiaGtUOUExdlNSU0tlb0dKV0szc1duaEhFaWpvUlB2TkM4TDF1Z0IxY044Q2cyQ1R5WkdsclFQN2JscEp1S3hoX3BBWmVNSFJXMWpxZWVuWnhtbkROQQ?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "UPN pedirá a Feijóo que reconsidere el recorte de subvenciones a los grupos del Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdk9fejhNdXJWSGVSaHpLQk1BQTBJek9RRXRZME1qZXNUMTJEUWRPUXZiaGtUOUExdlNSU0tlb0dKV0szc1duaEhFaWpvUlB2TkM4TDF1Z0IxY044Q2cyQ1R5WkdsclFQN2JscEp1S3hoX3BBWmVNSFJXMWpxZWVuWnhtbkROQQ?oc=5",
-     "vremya": "2026-12-28T12:08Z"
-    },
     {
      "izd": "20minutos",
      "zagolovok": "UPN apoyará a Feijóo en la investidura sin \"cheques en blanco\" y le pide que reconsidere el recorte a los grupos en el Congreso",
@@ -455,46 +441,6 @@
      "zagolovok": "Las viviendas son casi un 7 % más caras que hace un año en Andalucía, según Fotocasa - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3dRNWh0d0dlUFExREF4R29ZUi03Q0MyZ0V4WFI1MXVEUWFBS0VoTThkTEc5MUx2OFhPUmRFRzJyZl9aZHR2SUVDWmhTeWxmOUtRSm9NaGRaaVhhbWNINWEtSk81MHhyNURuTHRpMTN0aDllRk5ZdlV4MGpIeDJIcHZaRGxCSzVSVmpSNEJOZGx3eE5NMmktQkJSTTIwTlE0SkFvbG5FSkRXVVRjZVl0cEtXWjJ0NnhqalRn?oc=5",
      "vremya": "2026-12-28T12:55Z"
-    }
-   ]
-  },
-  {
-   "tema": "Gasolina, híbridos y eléctricos: estos son todos los coches nuevos que llegan al mercado en 2027",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-28T12:21Z",
-   "poslednee": "2026-12-28T12:21Z",
-   "ssylki": [
-    "https://www.20minutos.es/motor/actualidad/coches-nuevos-llegan-mercado-2027_7078249_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Gasolina, híbridos y eléctricos: estos son todos los coches nuevos que llegan al mercado en 2027",
-     "ssylka": "https://www.20minutos.es/motor/actualidad/coches-nuevos-llegan-mercado-2027_7078249_0.html",
-     "vremya": "2026-12-28T12:21Z"
-    }
-   ]
-  },
-  {
-   "tema": "PAC: ayudas directas por los daños de las borrascas en Andalucía y Extremadura - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-28T12:20Z",
-   "poslednee": "2026-12-28T12:20Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYW5nZ3NBNjQ0TnpXU1F3NkU5cmVZRHVUb1pfMFBzT1RlcUNVSFNScE9mcTIwcXhELXJGeXZEd3hLY2Y5cWlKRVJHSHcwaG1QdTROMkpZVjdFXzhzV0lmSGhyaDRuLTFzMlBaM0VJSEk3N1FFRXcyZF9KQVVJSjNMQ3pNM3NuUHBnMHhSWDIteFl2cWM0ZE1Wd1JwT245ajE5MEhsRjg3N2ctTlpoNUJFQVhlWi1Hd0lYY2RWOFlwWHc?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "PAC: ayudas directas por los daños de las borrascas en Andalucía y Extremadura - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYW5nZ3NBNjQ0TnpXU1F3NkU5cmVZRHVUb1pfMFBzT1RlcUNVSFNScE9mcTIwcXhELXJGeXZEd3hLY2Y5cWlKRVJHSHcwaG1QdTROMkpZVjdFXzhzV0lmSGhyaDRuLTFzMlBaM0VJSEk3N1FFRXcyZF9KQVVJSjNMQ3pNM3NuUHBnMHhSWDIteFl2cWM0ZE1Wd1JwT245ajE5MEhsRjg3N2ctTlpoNUJFQVhlWi1Hd0lYY2RWOFlwWHc?oc=5",
-     "vremya": "2026-12-28T12:20Z"
     }
    ]
   }
