@@ -1,4 +1,4 @@
-// Apps Script «Школы — заявки» (05.12.2026). Аккаунт evgeniy030982@gmail.com — письма уходят от его имени.
+// Apps Script «Школы — заявки» (05.12.2026). Аккаунт evgeniy030982@gmail.com, письма уходят с hola@kalmykovgroup.com (с 28.12.2026).
 // Развернуть: Развернуть → Новое развёртывание → Веб-приложение, «Выполнять от имени: меня», «Доступ: все».
 // Адрес веб-приложения вписать в sait/functions/p/shkola-zayavka.js (SCRIPT_URL).
 // Что делает: принимает заявку с сайта, пишет строку в таблицу школы «Заявки — <школа> (Kalmykov Group)»
@@ -21,6 +21,26 @@ function sheetFor_(school, schoolName) {
   sh.getRange(2, 11, 999, 1).setDataValidation(rule);
   props.setProperty('sheet_' + school, ss.getId());
   return sh;
+}
+
+// 28.12.2026: письма уходят с hola@kalmykovgroup.com (второй адрес отправителя в Gmail, «Отправлять письма как»).
+// Адрес отключён или Gmail его не принял — письмо уходит по-старому с личного, заявка не теряется.
+var OT = 'hola@kalmykovgroup.com';
+function otpravit_(to, subj, body, opt) {
+  try {
+    if (GmailApp.getAliases().indexOf(OT) >= 0) {
+      GmailApp.sendEmail(to, subj, body, Object.assign({ from: OT }, opt));
+      return OT;
+    }
+    console.error('hola@ не подключён в Gmail, письмо с личного адреса');
+  } catch (err) { console.error('с hola@ не ушло, письмо с личного адреса: ' + err); }
+  GmailApp.sendEmail(to, subj, body, opt);
+  return 'личный';
+}
+
+// Проба отправки с hola@ на свою рабочую почту, школам ничего не уходит.
+function proba_hola() {
+  console.log('ушло с: ' + otpravit_('kalmykovgroup.es@gmail.com', 'Проба: письмо о заявке с hola@', 'Проверка отправки с hola@kalmykovgroup.com', { name: 'Kalmykov Group' }));
 }
 
 function doPost(e) {
@@ -47,7 +67,7 @@ function doPost(e) {
         'Un saludo,\nKalmykov Group\nhola@kalmykovgroup.com';
       var opt = { name: 'Kalmykov Group' };
       if (d.mail) opt.cc = d.mail;
-      GmailApp.sendEmail(d.to, 'Alumno de Kalmykov Group — ' + d.num + (povtor ? ' (datos añadidos)' : ''), body, opt);
+      otpravit_(d.to, 'Alumno de Kalmykov Group — ' + d.num + (povtor ? ' (datos añadidos)' : ''), body, opt);
     }
     return ContentService.createTextOutput(JSON.stringify({ ok: true })).setMimeType(ContentService.MimeType.JSON);
   } finally { lock.releaseLock(); }
