@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-28T10:57Z",
+ "obnovleno": "2026-12-28T11:17Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 21 свежих",
-  "RTVE: 2 подходящих из 100 свежих",
+  "EFE: 3 подходящих из 22 свежих",
+  "RTVE: 1 подходящих из 100 свежих",
   "El País: 2 подходящих из 9 свежих",
-  "El Mundo: 1 подходящих из 10 свежих",
-  "20minutos: 1 подходящих из 24 свежих",
+  "El Mundo: 1 подходящих из 9 свежих",
+  "20minutos: 1 подходящих из 20 свежих",
   "Europa Press: 0 подходящих из 8 свежих",
-  "Expansión: 1 подходящих из 1 свежих"
+  "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
   {
-   "tema": "El Gobierno de Cuba califica de \"atentado inaceptable\" el ataque y amenaza a EEUU: \"¡Patria o muerte, venceremos!\"",
+   "tema": "Trump asegura que el Gobierno de Cuba está «dispuesto a hablar» - EFE - Agencia de noticias",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -23,14 +23,15 @@
     "RTVE"
    ],
    "pervoe": "2026-12-28T08:17Z",
-   "poslednee": "2026-12-28T10:35Z",
+   "poslednee": "2026-12-28T11:10Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-frente-amplio-condena-ataque-cuba-iu-tilda-crimen-guerra-sumar-habla-terrorismo-estado-20261228091700.html",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XN1o4UGNEamZWMl9LcFJFQnNHcjZKaFdpR09BbXphRkJFeEUySDRCYnBYdkZuQjJSdHJ6TTNwbHd2eURNQnFPeEdxRGxianljZVRjNS00R2NUQzhJU0lRVkRHbWRzazdmc3VxQUN5YjdJUVZ6V3RZ?oc=5",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdWxJMi00NGdMeDh1bzBYa3g4VXg4UUw2NElHUnVreU56OG1BakNkSnh0NWpJcmhRQmpHZVhTR04xMVI0czRkRmFSdFQtOUNLZkRkbmJZajZCWHlOWTdUUzBQbHgtSFBqQ0c0Q20wSU90MU5DLWVNMTdJTmFfWkkwT1lWNmlYWUFGa013NVh6dENMT2Jj?oc=5",
     "https://www.elmundo.es/internacional/2026/12/28/6b321f48fc6c83ea748b457e.html",
     "https://elpais.com/internacional/2026-12-28/el-gobierno-de-cuba-condena-el-ataque-de-estados-unidos-patria-o-muerte.html",
-    "https://www.20minutos.es/internacional/gobierno-cuba-califica-atentado-inaceptable-ataque-amenaza-eeuu-patria-muerte-venceremos_7078258_0.html"
+    "https://www.20minutos.es/internacional/gobierno-cuba-califica-atentado-inaceptable-ataque-amenaza-eeuu-patria-muerte-venceremos_7078258_0.html",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTXczaGxKbThET0dueGU4c3d0OE1vcWMxY1RtanN5WlZOTWxiR0Nva05TZzNpOWdrSHhyUDBaREtwTlBuZ0dkd05FcWxZQno2TzFjd2Vfby1LSnA3VHdNOVRDUHUtNndpazluZVBpTFZ0Q2RuT1hhWVZJR2NMV18zQ21ZaEFwQ3M?oc=5"
    ],
    "zametki": [
     {
@@ -68,6 +69,12 @@
      "zagolovok": "El Gobierno de Cuba califica de \"atentado inaceptable\" el ataque y amenaza a EEUU: \"¡Patria o muerte, venceremos!\"",
      "ssylka": "https://www.20minutos.es/internacional/gobierno-cuba-califica-atentado-inaceptable-ataque-amenaza-eeuu-patria-muerte-venceremos_7078258_0.html",
      "vremya": "2026-12-28T10:35Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Trump asegura que el Gobierno de Cuba está «dispuesto a hablar» - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTXczaGxKbThET0dueGU4c3d0OE1vcWMxY1RtanN5WlZOTWxiR0Nva05TZzNpOWdrSHhyUDBaREtwTlBuZ0dkd05FcWxZQno2TzFjd2Vfby1LSnA3VHdNOVRDUHUtNndpazluZVBpTFZ0Q2RuT1hhWVZJR2NMV18zQ21ZaEFwQ3M?oc=5",
+     "vremya": "2026-12-28T11:10Z"
     }
    ]
   },
@@ -150,6 +157,33 @@
    ]
   },
   {
+   "tema": "Un estudio de la Universidad de León alerta de publicidad encubierta en bebidas sin alcohol - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-28T07:15Z",
+   "poslednee": "2026-12-28T10:57Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wczhnXzFGZUlwcUF2TzVKMmE1Ui1uMXpmbFZfNVZGOWtGTWZzWUhrOEliNi1YTTkxV2VYc0ZlbzUwWTNGV3lDYXBPVmlOUTlORDVYWjFua2hKUGtQLVd2V3RDTllYVlVmak42Y2FoeXkwU3h5ekNjbktGdVZfdw?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLXJfZV8wOHIwdDdUdGhiaGJfdFVvX085eG1yVzZRUTMyY0cySEdQX2JLekh6LTktYmpJTUdwUlpsNHIxaGdwVXZST0lCTlFRbWZITldtalZ2U3dMZlNVemtacXFmRzBIT0tFRmhqVmxVSG1ua1lGYmoyMGRVV2s4X0xXSzZ5NnVXcjdlcjVIYmE5eVdOdGU5WFBFNGstOWxYVHo2RGNYVkRvTklGTzhXVlR3b2dYTlU?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Cataluña, Castilla y León y Baleares, en aviso por nieblas o por olas de hasta 7 metros - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wczhnXzFGZUlwcUF2TzVKMmE1Ui1uMXpmbFZfNVZGOWtGTWZzWUhrOEliNi1YTTkxV2VYc0ZlbzUwWTNGV3lDYXBPVmlOUTlORDVYWjFua2hKUGtQLVd2V3RDTllYVlVmak42Y2FoeXkwU3h5ekNjbktGdVZfdw?oc=5",
+     "vremya": "2026-12-28T07:15Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Un estudio de la Universidad de León alerta de publicidad encubierta en bebidas sin alcohol - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLXJfZV8wOHIwdDdUdGhiaGJfdFVvX085eG1yVzZRUTMyY0cySEdQX2JLekh6LTktYmpJTUdwUlpsNHIxaGdwVXZST0lCTlFRbWZITldtalZ2U3dMZlNVemtacXFmRzBIT0tFRmhqVmxVSG1ua1lGYmoyMGRVV2s4X0xXSzZ5NnVXcjdlcjVIYmE5eVdOdGU5WFBFNGstOWxYVHo2RGNYVkRvTklGTzhXVlR3b2dYTlU?oc=5",
+     "vremya": "2026-12-28T10:57Z"
+    }
+   ]
+  },
+  {
    "tema": "Las cuotas de las hipotecas en España suben pese al \"alivio estadístico\" en el acceso por el alza de los salarios - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -226,26 +260,6 @@
      "zagolovok": "NACEX alerta de un ciberataque que ha podido exponer los DNI y las direcciones de sus clientes",
      "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/nacex-alerta-ciberataque-ha-podido-exponer-dni-direcciones-clientes_7078169_0.html",
      "vremya": "2026-12-28T07:30Z"
-    }
-   ]
-  },
-  {
-   "tema": "Cataluña, Castilla y León y Baleares, en aviso por nieblas o por olas de hasta 7 metros - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-28T07:15Z",
-   "poslednee": "2026-12-28T07:15Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wczhnXzFGZUlwcUF2TzVKMmE1Ui1uMXpmbFZfNVZGOWtGTWZzWUhrOEliNi1YTTkxV2VYc0ZlbzUwWTNGV3lDYXBPVmlOUTlORDVYWjFua2hKUGtQLVd2V3RDTllYVlVmak42Y2FoeXkwU3h5ekNjbktGdVZfdw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Cataluña, Castilla y León y Baleares, en aviso por nieblas o por olas de hasta 7 metros - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wczhnXzFGZUlwcUF2TzVKMmE1Ui1uMXpmbFZfNVZGOWtGTWZzWUhrOEliNi1YTTkxV2VYc0ZlbzUwWTNGV3lDYXBPVmlOUTlORDVYWjFua2hKUGtQLVd2V3RDTllYVlVmak42Y2FoeXkwU3h5ekNjbktGdVZfdw?oc=5",
-     "vremya": "2026-12-28T07:15Z"
     }
    ]
   },
