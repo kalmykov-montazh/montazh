@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+28.12 Король выбирает кандидата в премьеры | https://kalmykovgroup.com/novosti/2026-12-28-korol-2-dnya-vybiraet-kandidata-v-premery-5-partiy-ne-pridut | полная
 27.12 Сеута 1000 евро на границе | https://kalmykovgroup.com/novosti/2026-12-27-na-vezde-v-seutu-prosyat-pokazat-bolshe-1-000-dazhe-s-vizoy | полная
 27.12 Аренда в 2027 году дорожает максимум на 2 за год | https://kalmykovgroup.com/novosti/2026-12-27-arenda-v-2027-godu-dorozhaet-maksimum-na-2-za-god | коротко
 27.12 Прибавка бюджетникам с января | https://kalmykovgroup.com/novosti/2026-12-27-s-1-yanvarya-3-milliona-byudzhetnikov-poluchat-pribavku-do-4 | полная
@@ -38,4 +39,3 @@
 18.12 Рождественский режим на дорогах | https://kalmykovgroup.com/novosti/2026-12-18-do-6-yanvarya-po-dorogam-ispanii-zhdut-23-9-milliona-poezdok | полная
 18.12 Шторм Диана | https://kalmykovgroup.com/novosti/2026-12-18-na-vyhodnyh-po-ispanii-proydet-shtorm-diana-na-severe-volny | полная
 18.12 Рождественский ужин дороже всех в Европе | https://kalmykovgroup.com/novosti/2026-12-18-rozhdestvenskiy-uzhin-v-ispanii-samyy-dorogoy-v-evrope-89-na | полная
-17.12 Регуляризация полмиллиона новых работников | https://kalmykovgroup.com/novosti/2026-12-17-posle-regulyarizatsii-ofitsialno-rabotayut-544-810-chelovek | полная
