@@ -45,6 +45,7 @@ const SERVICES = {
   amazonofertas: 'https://www.amazon.es/deals?tag=kalmykovgroup-21', // 10.12.2026: скидки дня на Amazon   // 06.12.2026: витрина Amazon Influencer
   v16: 'https://www.amazon.es/s?k=baliza+v16+homologada+dgt&tag=kalmykovgroup-21', // 08.12.2026: балисы V16 под роликами про маячок (Евгений)
   yuristy: 'https://kalmykovgroup.com/yuristy/',   // 26.11.2026: юристы-партнёры (Алина, ProSpain)
+  sait: 'https://kalmykovgroup.com/', // 28.12.2026: сторис «Открыть сайт», метка ig-s11
   poezdki: 'https://kalmykovgroup.com/poezdki/',
   // 28.11.2026: Simbye eSIM через Awin (20%, промокод KALMYKOV −15%, засчитывается и без клика), HelloSafe — страховка в поездку (Awin)
   // 06.12.2026: Addrevenue (канал сайта 3472925, работают на всех языках): питомцы, страховка в поездку, eSIM, английский онлайн, музей восковых фигур Барселоны
