@@ -71,7 +71,7 @@ if(ch)fetch('/history.php').then(function(r){return r.json()}).then(function(j){
 /* кліки по партнерах */
 document.addEventListener('click',function(e){var a=e.target.closest('a[data-trip]');if(a&&window.ogTrack)window.ogTrack('trip-'+a.dataset.trip)});
 /* службове */
-function adm(){var s=document.createElement('script');s.src='/kasa.js?v=1';document.body.appendChild(s)}
+function adm(){var s=document.createElement('script');s.src='/kasa.js?v=2';document.body.appendChild(s)}
 function hash(){if(location.hash==='#admin-g7x9'){history.replaceState(null,'',location.pathname);adm()}}
 window.addEventListener('hashchange',hash);hash();
 function two(el){var t=0;el.addEventListener('click',function(){var n=Date.now();if(n-t<700){t=0;adm()}else t=n})}

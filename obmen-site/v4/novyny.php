@@ -13,7 +13,7 @@ $item = $slug ? news_get($slug) : null;
 if ($slug && !$item) { http_response_code(404); }
 $all = news_all();
 if ($item) {
-    $title = $item['title'] . ', ' . news_date_ua($item['date']) . ' — Обмін валют на Гагаріна, Харків';
+    $title = $item['title'] . ', ' . news_date_ua($item['date']) . ' — Обмін валют на Гагаріна';
     $desc = news_desc($item['text']);
     $canon = news_url($item);
 } else {
@@ -43,7 +43,7 @@ if ($item) {
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <?php if ($item): ?>
-<script type="application/ld+json"><?= json_encode(['@context' => 'https://schema.org', '@type' => 'NewsArticle', 'headline' => $item['title'], 'datePublished' => date('c', strtotime($item['date'])), 'dateModified' => date('c', strtotime($item['date'])), 'description' => $desc, 'mainEntityOfPage' => news_url($item), 'inLanguage' => 'uk', 'author' => ['@type' => 'Organization', 'name' => 'Обмін Валют на Гагаріна'], 'publisher' => ['@type' => 'Organization', 'name' => 'Обмін Валют на Гагаріна', 'url' => SITE_URL]], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?></script>
+<script type="application/ld+json"><?= json_encode(['@context' => 'https://schema.org', '@type' => 'NewsArticle', 'headline' => $item['title'], 'datePublished' => date('c', strtotime($item['date'])), 'dateModified' => date('c', strtotime($item['date'])), 'description' => $desc, 'mainEntityOfPage' => news_url($item), 'inLanguage' => 'uk', 'author' => ['@type' => 'Organization', 'name' => 'Обмін Валют на Гагаріна'], 'publisher' => ['@type' => 'Organization', 'name' => 'Обмін Валют на Гагаріна', 'url' => SITE_URL]], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) ?></script>
 <?php endif; og_head(); ?>
 </head>
 <body class="in">

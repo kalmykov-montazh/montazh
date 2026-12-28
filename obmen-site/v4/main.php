@@ -15,7 +15,7 @@ $faq = [
  ['Чи працюєте з криптовалютою?', 'Ні. Працюємо лише з готівковою валютою: долар, євро, злотий.'],
 ];
 $news = array_slice(news_all(), 0, 3);
-$J = JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES;
+$J = JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG;
 $ny = (int)date('n') === 1 && (int)date('j') === 1 ? (int)date('Y') : (int)date('Y') + 1;
 ?><!DOCTYPE html>
 <html lang="uk">

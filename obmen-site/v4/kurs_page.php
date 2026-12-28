@@ -32,7 +32,7 @@ $news = array_slice(news_all(), 0, 4);
 <meta property="og:url" content="<?= e($canon) ?>">
 <meta property="og:locale" content="uk_UA">
 <meta property="og:image" content="https://obmen-gagarina.site/og.php?v=<?= (int)@filemtime(__DIR__ . '/rates.json') ?>">
-<script type="application/ld+json"><?= json_encode(['@context' => 'https://schema.org', '@type' => 'FAQPage', 'mainEntity' => array_map(function ($q) { return ['@type' => 'Question', 'name' => $q[0], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $q[1]]]; }, $faq)], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?></script>
+<script type="application/ld+json"><?= json_encode(['@context' => 'https://schema.org', '@type' => 'FAQPage', 'mainEntity' => array_map(function ($q) { return ['@type' => 'Question', 'name' => $q[0], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $q[1]]]; }, $faq)], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) ?></script>
 <?php og_head(); ?>
 </head>
 <body class="in">

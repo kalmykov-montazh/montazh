@@ -35,8 +35,8 @@ $adNote = '';
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <?php if ($item): ?>
-<script type="application/ld+json"><?= json_encode(['@context' => 'https://schema.org', '@type' => 'Article', 'headline' => $item['title'], 'image' => SITE_URL . '/og.php', 'datePublished' => $item['date'], 'dateModified' => ($item['updated'] ?? $item['date']), 'description' => $desc, 'mainEntityOfPage' => korysne_url($item), 'inLanguage' => $ru ? 'ru' : 'uk', 'author' => ['@type' => 'Organization', 'name' => 'Обмін Валют на Гагаріна'], 'publisher' => ['@type' => 'Organization', 'name' => 'Обмін Валют на Гагаріна', 'url' => SITE_URL]], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?></script>
-<?php $fq = $ru ? ($item['faq_ru'] ?? null) : ($item['faq'] ?? null); if ($fq): ?><script type="application/ld+json"><?= json_encode($fq, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?></script>
+<script type="application/ld+json"><?= json_encode(['@context' => 'https://schema.org', '@type' => 'Article', 'headline' => $item['title'], 'image' => SITE_URL . '/og.php', 'datePublished' => $item['date'], 'dateModified' => ($item['updated'] ?? $item['date']), 'description' => $desc, 'mainEntityOfPage' => korysne_url($item), 'inLanguage' => $ru ? 'ru' : 'uk', 'author' => ['@type' => 'Organization', 'name' => 'Обмін Валют на Гагаріна'], 'publisher' => ['@type' => 'Organization', 'name' => 'Обмін Валют на Гагаріна', 'url' => SITE_URL]], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) ?></script>
+<?php $fq = $ru ? ($item['faq_ru'] ?? null) : ($item['faq'] ?? null); if ($fq): ?><script type="application/ld+json"><?= json_encode($fq, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) ?></script>
 <?php endif; endif; og_head(); ?>
 </head>
 <body class="in">

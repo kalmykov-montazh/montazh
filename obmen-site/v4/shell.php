@@ -1,6 +1,8 @@
 <?php
 // Спільний вигляд сайту (26.12.2026, дизайн v4): шапка, табло, підвал, свята. Стилі — site.css, скрипт — site.js, іконки — ico.svg
 require_once __DIR__ . '/news_lib.php';
+// 28.12.2026: чужі скрипти на сторінках не виконаються, навіть якщо хтось підкладе їх у статтю чи новину; сайт не вставити в чужу рамку
+if (!headers_sent()) { header("Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.openstreetmap.org; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'self'"); header_remove('X-Powered-By'); }
 const OG_FEST = 'off'; // святкове оформлення: 'auto' — за датою, 'off' — вимкнено
 const OG_TG = 'https://t.me/+osaN6D0LEPBlNzA6';
 const OG_TEL1 = '+380503130002';
@@ -183,7 +185,7 @@ function og_footer($ad = '') { ?>
 </div></footer>
 <div class="bar" data-noi18n="1"><a class="btn gold" href="tel:<?= OG_TEL1 ?>"><?= og_ico('phone') ?><span><?= og_t('Дзвонити', 'Позвонить') ?></span></a><a class="btn tgb" href="<?= OG_WTG ?>" target="_blank" rel="noopener"><?= og_ico('tg') ?><span><small><?= og_t('Написати', 'Написать') ?></small>Telegram</span></a><a class="btn tgb" href="<?= OG_WWA ?>" target="_blank" rel="noopener"><?= og_ico('wa') ?><span><small><?= og_t('Написати', 'Написать') ?></small>WhatsApp</span></a><a class="btn tgb" href="<?= OG_ROUTE ?>" target="_blank" rel="noopener"><?= og_ico('navigation') ?><span><?= og_t('Як пройти', 'Как пройти') ?></span></a></div>
 <script src="/track.js?v=5" defer></script>
-<script src="/i18n.js?v=4" defer></script>
+<script src="/i18n.js?v=5" defer></script>
 <script src="<?= og_v('site.js') ?>" defer></script>
 <?php }
 
