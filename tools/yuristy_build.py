@@ -192,7 +192,7 @@ def main():
     p = SITE / 'index.html'
     s = p.read_text(encoding='utf-8')
     s = insert(s, 'ru').replace('⚖️ ', '')
-    if '/kg.css' in s:
+    if '/kg.css' in s or '/glavnaya.css' in s:
         pass   # 06.12.2026: главная на дизайн-системе kg.css — старые стили блока юристов не добавляем
     elif '/* 26.11.2026: юристы-партнёры' not in s:
         s = s.replace('</head>', BLOCK_CSS + '\n</head>', 1)

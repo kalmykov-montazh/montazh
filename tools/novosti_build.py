@@ -358,15 +358,12 @@ def update_home(items):
     p = SITE / 'index.html'
     s = p.read_text(encoding='utf-8')
     a, b = '<!--novosti-->', '<!--/novosti-->'
-    rows = ''.join(f'<li><a href="/novosti/{it["slug"]}">{esc(it["title"])}</a></li>' for it in items[:5])
-    block = (f'{a}<section class="newsbox" style="background:var(--surface);border-radius:20px;padding:20px 24px">'
-             f'<h2 style="margin:0 0 10px;font-family:var(--display);font-size:20px">Новости Испании</h2>'
-             f'<ul style="margin:0;padding-left:20px;line-height:1.6">{rows}</ul>'
-             f'<p style="margin:12px 0 0"><a href="/novosti/" style="font-weight:700">Все новости →</a> · <a href="https://t.me/+Ow5lAwMxPdQ1MjVk" target="_blank" rel="noopener" style="font-weight:700">Новости каждый день в Telegram →</a> · <a href="https://t.me/+_gxh2mNrs7c3NmRk" target="_blank" rel="noopener" style="font-weight:700">Экономика и цены в Telegram →</a></p></section>{b}')
+    # 29.12.2026: новый вид главной — робот меняет только 3 заголовка, рамка, «Все →» и ссылка на Telegram стоят в самой странице
+    rows = ''.join(f'<li><a href="/novosti/{it["slug"]}">{esc(it["title"])}</a></li>' for it in items[:3])
+    block = f'{a}<ul>{rows}</ul>{b}'
     if a in s:
         s = re.sub(re.escape(a) + '.*?' + re.escape(b), lambda m: block, s, flags=re.S)
-    elif items:
-        s = s.replace('  <footer>', '  ' + block + '\n  <footer>', 1)
+    elif items: print('на главной нет метки <!--novosti--> — новости туда не встали')
     p.write_text(s, encoding='utf-8')
 
 def update_sitemap(items):

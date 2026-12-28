@@ -474,12 +474,10 @@ def index(items):
 def update_home(items):
     p = SITE / 'index.html'
     s = p.read_text(encoding='utf-8')
-    li = ''.join(f'<li><a href="/polezno/{x["slug"]}">{esc(x["title"])}</a></li>' for x in items[:5])
-    li += ''.join(f'<li><a href="{u}">{esc(t)}</a></li>' for u, t in GAIDY[:max(0, 5 - len(items))])
-    block = ('<!--gaidy--><section class="newsbox" style="background:var(--surface);border-radius:20px;padding:20px 24px;margin-top:16px">'
-             '<h2 style="margin:0 0 10px;font-family:var(--display);font-size:20px">Полезное о жизни в Испании</h2>'
-             f'<ul style="margin:0;padding-left:20px;line-height:1.6">{li}</ul>'
-             '<p style="margin:12px 0 0"><a href="/polezno/" style="font-weight:700">Все статьи →</a> · <a href="/gaidy/" style="font-weight:700">Гайды с PDF →</a></p></section><!--/gaidy-->')
+    # 29.12.2026: новый вид главной — робот меняет только 3 заголовка между метками
+    li = ''.join(f'<li><a href="/polezno/{x["slug"]}">{esc(x["title"])}</a></li>' for x in items[:3])
+    li += ''.join(f'<li><a href="{u}">{esc(t)}</a></li>' for u, t in GAIDY[:max(0, 3 - len(items))])
+    block = f'<!--gaidy--><ul>{li}</ul><!--/gaidy-->'
     s2 = re.sub(r'<!--gaidy-->.*?<!--/gaidy-->', lambda m: block, s, flags=re.S)
     if s2 != s: p.write_text(s2, encoding='utf-8')
 

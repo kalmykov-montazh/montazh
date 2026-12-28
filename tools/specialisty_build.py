@@ -3,8 +3,7 @@
 # Источник — sait/_kg/specialisty.json. Скрипт:
 #   1) собирает страницу sait/specialisty/index.html — все карточки, поиск, фильтр по направлениям,
 #      разделы по категориям (раздел появляется, только когда в нём есть карточки);
-#   2) пересобирает на главной ряд избранных карточек между <!--spec--> и <!--/spec--> —
-#      только карточки с "glavnaya": true, в порядке списка (главная не растёт сама);
+#   2) пересобирает на главной строку «Все N специалистов» между <!--spec--> и <!--/spec--> и число на плитке (<!--nspec-->);
 #   3) добавляет /specialisty/ в sitemap.xml и пересобирает украинскую главную.
 # Запуск: python3 tools/specialisty_build.py
 import json, re, html, datetime
@@ -14,20 +13,6 @@ SITE = Path(__file__).resolve().parent.parent / 'sait'
 DATA = json.loads((SITE / '_kg' / 'specialisty.json').read_text(encoding='utf-8'))
 esc = lambda x: html.escape(x, quote=False)
 attr = lambda x: html.escape(x, quote=True)
-
-
-def card_main(c):
-    """карточка на главной — та же разметка, что была вручную (классы .sp, скрипты кнопок работают)"""
-    ph = f'<span class="spph" style="background-image:url({attr(c["foto"])})" aria-hidden="true"></span>' if c.get('foto') else ''
-    head = ph + f'<span class="spk">{esc(c["kicker"])}</span><b class="spf">{esc(c["flag"])}</b>'
-    cl = ' hasph' if c.get('foto') else ''
-    if c.get('code'):
-        return (f'<div class="sp spbank{cl}">' + head + f'<b class="sph" id="h-bonus">{esc(c["title"])}</b>'
-                f'<span class="spp">{esc(c["text"])}</span><span class="spcode"><small>{esc(c["code_label"])}</small><b id="bbvacode">{esc(c["code"])}</b></span>'
-                f'<button type="button" class="spb" id="copybbva">{esc(c["button"])}</button><span class="spn">{esc(c["note"])}</span></div>')
-    chips = ''.join(f'<i>{esc(x)}</i>' for x in c.get('chips', []))
-    return (f'<a class="sp{cl}" href="{attr(c["href"])}">' + head + f'<b class="sph">{esc(c["title"])}</b>'
-            f'<span class="spp">{esc(c["text"])}</span><span class="spc">{chips}</span><span class="spb">{esc(c["button"])}</span></a>')
 
 
 def card_cat(c, kat):
@@ -87,40 +72,33 @@ document.querySelectorAll("[data-copy]").forEach(function(b){b.addEventListener(
 var m=location.hash.match(/^#k-(\\w+)/);if(m){var b=document.querySelector('.kat-bar button[data-k="'+m[1]+'"]');if(b)b.click()}})();</script>'''
 
 
-MCSS = """
-.sp.hasph .spk,.sp.hasph .sph,.sp.hasph .spf{margin-right:90px}
-.sp .spph{position:absolute;top:16px;right:16px;width:78px;height:78px;border-radius:14px;background:#E9EEF5 center/cover;border:2px solid #fff;box-shadow:0 6px 16px rgba(16,31,59,.18)}
-.kgm{margin:18px 0 0;padding:18px 20px;border-radius:18px;background:linear-gradient(165deg,#FFFBF1,#F6EEDB);border:1.5px solid rgba(214,177,92,.55);box-shadow:0 8px 22px rgba(16,31,59,.08)}
-.kgm-h b{display:block;font-size:19px;font-weight:800;color:var(--navy,#101F3B)}.kgm-h span{display:block;margin-top:3px;font-size:13.5px;color:var(--text-2,#4B5567)}
-.kgm-bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.kgm-bar button{height:40px;padding:0 15px;border-radius:999px;border:1.5px solid var(--gold,#D6B15C);background:#fff;color:var(--navy,#101F3B);font:700 14px var(--font,inherit);cursor:pointer;transition:background .2s,color .2s,transform .2s}
-.kgm-bar button:hover{transform:translateY(-1px);background:#FFF6DF}
-.kgm-bar button.on{background:var(--navy,#101F3B);border-color:var(--navy,#101F3B);color:#fff}
-.kgm-bar button i{font-style:normal;margin-left:6px;opacity:.6;font-weight:600}
-.kgm-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}.kgm-g[hidden]{display:none}
-@media (max-width:999px){.kgm-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:699px){.kgm{padding:14px}.kgm-g{grid-template-columns:1fr}.kgm-bar{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.kgm-bar button{flex:none}.sp .spph{width:64px;height:64px}.sp.hasph .spk,.sp.hasph .sph,.sp.hasph .spf{margin-right:74px}}
-"""
+KOROTKO = {'dengi': 'Деньги', 'drugoe': 'Другое'}   # на главной кнопки короче, чем в каталоге
+PORYADOK = ['yuristy', 'obuchenie', 'dengi', 'avto', 'nedvizhimost', 'dom', 'strahovanie', 'drugoe']
 
-MJS = """<script>(function(){var w=document.getElementById("kgm");if(!w)return;var g=w.querySelector(".kgm-g"),bs=w.querySelectorAll(".kgm-bar button"),cur="";
-bs.forEach(function(b){b.addEventListener("click",function(){var k=b.dataset.k;if(cur===k){cur="";g.hidden=true;bs.forEach(function(x){x.classList.remove("on")});return}
-cur=k;bs.forEach(function(x){x.classList.toggle("on",x===b)});g.hidden=false;g.querySelectorAll(".kc").forEach(function(c){c.hidden=!(k==="all"||c.dataset.k===k)});
-try{gtag("event","katalog_main",{k:k})}catch(e){}})});
-g.querySelectorAll("[data-copy]").forEach(function(b){b.addEventListener("click",function(){try{navigator.clipboard.writeText(b.dataset.copy);var t=b.textContent;b.textContent="Скопировано";setTimeout(function(){b.textContent=t},1800)}catch(e){}})})})();</script>"""
+
+def skolko(n): return 'специалист' if n % 10 == 1 and n % 100 != 11 else 'специалиста' if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14 else 'специалистов'
 
 
 def katm():
-    """13.12.2026 (Евгений): каталог специалистов прямо на главной под избранными карточками —
-    нажал направление, карточки раскрылись тут же; повторное нажатие сворачивает"""
-    kats = [k for k in DATA['kategorii'] if any(c['kategoriya'] == k['id'] for c in DATA['karty'])]
-    name = {k['id']: k['name'] for k in DATA['kategorii']}
-    cnt = lambda k: sum(1 for c in DATA['karty'] if c['kategoriya'] == k)
-    btns = f'<button type="button" data-k="all">Все<i>{len(DATA["karty"])}</i></button>' + ''.join(
-        f'<button type="button" data-k="{k["id"]}">{esc(k["name"])}<i>{cnt(k["id"])}</i></button>' for k in kats)
-    cards = ''.join(card_cat(c, name[c['kategoriya']]).replace('src=katalog', 'src=main-katalog') for c in DATA['karty'])
-    return (f'<style>{CSS}{MCSS}</style><div class="kgm" id="kgm"><div class="kgm-h"><b>Все специалисты по направлениям</b>'
-            f'<span>Выберите направление, и специалисты откроются прямо здесь</span></div><div class="kgm-bar">{btns}</div>'
-            f'<div class="kgm-g" hidden>{cards}</div></div>{MJS}')
+    """29.12.2026: каталог на новой главной — строка «Все 19 специалистов» с направлениями; нажал направление,
+    карточки раскрылись тут же, повторное нажатие сворачивает. Оформление — sait/glavnaya.css, скрипт — в index.html"""
+    kats = sorted((k for k in DATA['kategorii'] if any(c['kategoriya'] == k['id'] for c in DATA['karty'])),
+                  key=lambda k: PORYADOK.index(k['id']) if k['id'] in PORYADOK else 99)
+    n = len(DATA['karty'])
+    btns = ''.join(f'<button type="button" data-kat="{k["id"]}"><span>{esc(KOROTKO.get(k["id"], k["name"]))}</span> <i>{sum(1 for c in DATA["karty"] if c["kategoriya"] == k["id"])}</i></button>' for k in kats)
+    cards = ''
+    for k in kats:
+        for c in (x for x in DATA['karty'] if x['kategoriya'] == k['id']):
+            im = (f'<img class="lg0" src="{attr(c["logo"])}" alt="" loading="lazy">' if c.get('logo') else
+                  f'<img src="{attr(c["foto"])}" alt="" loading="lazy">' if c.get('foto') else '')
+            tx = f'<i>{esc(c["flag"])}</i><b>{esc(c["title"])}</b><small>{esc(c["text"])}</small>'
+            if c.get('code'):
+                cards += f'<div class="c" data-kat="{k["id"]}">{im}<span class="cx">{tx}<button type="button" class="kcode" data-copy="{attr(c["code"])}">{esc(c["button"])}</button></span></div>'
+            else:
+                href = c['href'].replace('src=main', 'src=main-katalog').replace('src=katalog', 'src=main-katalog')
+                cards += f'<a class="c" data-kat="{k["id"]}" href="{attr(href)}">{im}<span class="cx">{tx}<em>{esc(c["button"])}</em></span></a>'
+    return (f'<div class="all" id="vse"><b id="h-help"><span>Все</span> {n} <span>{skolko(n)}</span></b><div>{btns}</div></div>'
+            f'<div class="kgm-g" id="kgm" hidden>{cards}</div>')
 
 
 def page():
@@ -170,12 +148,9 @@ def main():
     (SITE / 'specialisty' / 'index.html').write_text(page(), encoding='utf-8')
     # ряд избранных на главной
     p = SITE / 'index.html'; s = p.read_text(encoding='utf-8')
-    fav = ''.join(card_main(c) for c in DATA['karty'] if c.get('glavnaya'))
-    block = f'<!--spec--><div class="spg">{fav}</div>{katm()}<!--/spec-->'
-    if '<!--spec-->' in s:
-        s = re.sub(r'<!--spec-->.*?<!--/spec-->', lambda m: block, s, count=1, flags=re.S)
-    else:
-        s = re.sub(r'<div class="spg">.*?</div>(?=</section>)', lambda m: block, s, count=1, flags=re.S)
+    if '<!--spec-->' not in s: raise SystemExit('на главной нет метки <!--spec-->')
+    s = re.sub(r'<!--spec-->.*?<!--/spec-->', lambda m: f'<!--spec-->{katm()}<!--/spec-->', s, count=1, flags=re.S)
+    s = re.sub(r'<!--nspec-->.*?<!--/nspec-->', f'<!--nspec-->{len(DATA["karty"])}<!--/nspec-->', s)
     p.write_text(s, encoding='utf-8')
     # карта сайта
     sm = SITE / 'sitemap.xml'; t = sm.read_text(encoding='utf-8')
@@ -183,7 +158,7 @@ def main():
         t = t.replace('</urlset>', f'  <url><loc>https://kalmykovgroup.com/specialisty/</loc><lastmod>{datetime.date.today()}</lastmod></url>\n</urlset>')
         sm.write_text(t, encoding='utf-8')
     import ua_build; ua_build.build()
-    print('специалистов в каталоге:', len(DATA['karty']), '· на главной:', sum(1 for c in DATA['karty'] if c.get('glavnaya')))
+    print('специалистов в каталоге:', len(DATA['karty']))
 
 
 if __name__ == '__main__':

@@ -537,7 +537,10 @@ def new_style(ru):
 
 def page(lang, items, ib):
     x = TX[lang]; u = ib.UI[lang]
-    ru = mark_trip((SITE / 'index.html').read_text(encoding='utf-8'))
+    # 29.12.2026: русская и украинская главные переехали на новый дизайн (glavnaya.css). EN/ES пока в прежнем виде,
+    # поэтому поездки, стили и скрипты для них берём из снимка прежней русской главной, пока не сделаем EN/ES в новом дизайне
+    snap = Path(__file__).resolve().parent / 'home_intl_src.html'
+    ru = mark_trip((snap if snap.exists() else SITE / 'index.html').read_text(encoding='utf-8'))
     alts = {'ru': '/', 'ua': '/ua', 'en': '/en/', 'es': '/es/'}
     ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "Kalmykov Group", "url": ib.BASE + f'/{lang}/', "inLanguage": lang}
     links = re.findall(r'<link rel="(?:preconnect|stylesheet)"[^>]*>', ru[:ru.index('</head>')])

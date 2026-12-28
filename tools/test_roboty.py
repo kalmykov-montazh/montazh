@@ -307,6 +307,18 @@ for _r, _n, _u, _z in (('ВНЖАРР', 'x', '', 'ВНЖАРР'), ('Аренда
 for _p in [*(ROOT / '.github/workflows').glob('*.yml'), *(ROOT / 'scripts').rglob('*.sh'), *(ROOT / 'dolg').rglob('*.sh')]:
     _t = _p.read_text('utf-8', errors='replace')
     if re.search(r'rclone (rcat|copyto|moveto) [^\n;|&]*/упаковка\.txt"\s*(?:$|[;&}])', _t, re.M) and 'plejlist/na_disk.sh' not in _t: bad.append(f'{_p.name}: кладёт упаковку на Диск, а «плейлист.txt» не проверяет (scripts/plejlist/na_disk.sh)')
+# 29.12.2026: новая главная RU и UA. Роботы вставляют новости, статьи и каталог по меткам, форма юристов и счётчик живут на именах полей
+for _n in ('index.html', 'ua.html'):
+    _h = (ROOT / 'sait' / _n).read_text('utf-8')
+    for _m in ('novosti', 'gaidy', 'spec', 'nspec'):
+        if _h.count(f'<!--{_m}-->') != 1 or _h.count(f'<!--/{_m}-->') != 1: bad.append(f'главная {_n}: нет метки <!--{_m}-->, робот не обновит блок')
+    for _i in ('vfF', 'vfSt', 'vfWk', 'vfQ', 'vfNm', 'vfTl', 'vfHow', 'vfTg', 'vfWs', 'vfOk', 'vfGo', 'kgm', 'naverh', 'kgck', 'razbor', 'h-ng', 'vse', 'hub'):
+        if f'id="{_i}"' not in _h: bad.append(f'главная {_n}: пропало поле или раздел {_i}')
+    if 'class="newsbox"' in _h or '/kg.css' in _h: bad.append(f'главная {_n}: робот вставил блок старого вида')
+    _ck = (ROOT / 'sait/functions/p/clk.js').read_text('utf-8')
+    for _k in set(re.findall(r'data-k="([^"]+)"', _h)):
+        if f"'{_k.removeprefix('gl-')}'" not in _ck: bad.append(f'главная {_n}: нажатие {_k} не считается, добавить в sait/functions/p/clk.js')
+if '<section class="v4trip"' not in (ROOT / 'tools/home_intl_src.html').read_text('utf-8'): bad.append('EN/ES главные остались без поездок: испорчен tools/home_intl_src.html')
 print('файлов проверено:', len(files))
 print('НАЙДЕНО %d:\n%s' % (len(bad), '\n'.join(bad)) if bad else 'РОБОТЫ В ПОРЯДКЕ')
 sys.exit(1 if bad else 0)

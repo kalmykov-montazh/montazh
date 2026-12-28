@@ -1,7 +1,10 @@
 // /p/clk?k=<кнопка> — счётчик нажатий на главной (03.12.2026): чек-лист против разбора договора.
 // Пишем в BOT_KV clk:<кнопка>:<дата>, смотреть в боте командой /stat (последние 7 дней)
 import { bump } from '../../_kg/count.js'; // 11.12.2026: только живые люди, один раз за 30 минут
-const OK = ['chek', 'chekm', 'razbor', 'razbortg'];
+const OK = ['chek', 'chekm', 'razbor', 'razbortg',
+  // 29.12.2026: новая главная — что нажимают. gl-p-… плитки вверху, остальные — карточки разделов
+  ...['p-vnzh', 'p-shkoly', 'p-ipoteka', 'p-perevod', 'p-zhile', 'p-dubai', 'p-avto', 'p-poezdki', 'p-vse', 'vnzh1', 'vnzhwa', 'shkoly', 'ipoteka', 'perevod', 'bbva', 'zhile', 'upr',
+    'dubai', 'avto', 'strah', 'poezdki', 'oteli', 'otel', 'bilety', 'arenda', 'transfer', 'esim', 'gaid', 'oshibki', 'tg', 'pokupki', 'video', 'reklama', 'bar'].map(x => 'gl-' + x)];
 export async function onRequest({ request, env, waitUntil }) {
   const k = new URL(request.url).searchParams.get('k') || '';
   if (env.BOT_KV && OK.includes(k)) {
