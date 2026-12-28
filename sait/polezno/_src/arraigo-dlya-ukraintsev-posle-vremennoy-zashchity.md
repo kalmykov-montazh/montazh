@@ -5,7 +5,7 @@ date: 2026-12-21
 tema: Документы
 partner: yuristy
 sources: Инструкция миграционной службы SEM 2/2026 | https://legalteam.es/pdf/instrucciones-extranjeria/2026/instruccion-sem-2-ucranianos.pdf; Регламент об иностранцах, Real Decreto 1155/2024 (BOE) | https://www.boe.es/eli/es/rd/2024/11/19/1155; Памятка министерства № 28, социальное арайго | https://www.inclusion.gob.es/web/migraciones/w/autorizacion-residencia-temporal-por-circunstancias-excepcionales.-arraigo-social; Памятка министерства № 29, трудовое арайго | https://www.inclusion.gob.es/web/migraciones/w/29.-autorizacion-de-residencia-temporal-por-circunstancias-excepcionales.-arraigo-sociolaboral.; Инструкция SEM 4/2025 об отчёте об интеграции | https://ciudadaniaexterior.inclusion.gob.es/documents/d/migraciones/report_250709-instrucciones-informe-arraigo-v-10-tras-clti.pdf; Дія, справка о несудимости с апостилем | https://diia.gov.ua/news/vytiah-pro-nesudymist-z-apostylem-teper-zamovliaite-i-na-portali-diia
-updated: 2026-12-24
+updated: 2026-12-28
 mesto: 2026-12-21
 ---
 Украинцы с временной защитой могут получить в Испании ВНЖ по оседлости, его называют арайго. Для этого нужно прожить в стране 2 года, и время на защите в этот срок засчитывают. Подают заявление прямо в Испании, а от защиты отказываются после того, как новый ВНЖ одобрили.
@@ -125,7 +125,7 @@ mesto: 2026-12-21
 
 ## Сколько ждать и что с защитой в это время
 
-На ответ отделу дают 3 месяца. Если ответа нет, по закону заявление можно считать отклонённым, хотя решение приходит и позже. Точный срок зависит от провинции.
+На ответ отделу дают 3 месяца. Если ответа нет, по закону заявление можно считать отклонённым, хотя решение приходит и позже. Точный срок зависит от провинции. Пошлины за арайго вместе с картой выходят 54,36 €, расчёт есть в статье [сколько стоит ВНЖ после временной защиты](/polezno/skolko-stoit-vnzh-posle-vremennoy-zashchity).
 
 Временная защита всё это время действует. Вы живёте и работаете по ней как раньше, поэтому ожидание арайго не оставляет вас без документов. В Евросоюзе защита продлена до 4 марта 2028 года, а испанские карты TIE пока до 4 марта 2027 года, нового приказа о картах на 21 декабря 2026 года ещё нет.
 
