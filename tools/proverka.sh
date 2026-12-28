@@ -19,5 +19,6 @@ shag "Счётчики кликов в D1" node tools/test_schet.mjs
 shag "Монтаж: фон чистый, без размытия" bash -c '! grep -nE "segment|mediapipe|cv2\.blur|GaussianBlur" scripts/long/otd.py && ! grep -nE "C\.get\(.blur.\)|def mask" scripts/narezka_longa/narezka.py && ! grep -rnE "(^|; *)blur *=" scripts/narezka_longa/primery scripts/narezka_longa/gen.py'
 shag "Сайт: язык и подписи" python3 tools/ssylki_yazyk.py --check
 shag "Обменка: в подсказке графика продажа сверху, как на линиях" grep -qF "T('Продаж ','Продажа ')+c[1].toFixed(2)+'<br>'+T('Купівля '" obmen-site/v4/site.js
+shag "Обменка: t.php, чужой erid и предел запросов" bash tools/test_obmen_t.sh
 [ $rc = 0 ] && echo "ВСЁ В ПОРЯДКЕ" || echo "ЕСТЬ ОШИБКИ, НЕ ВЫКЛАДЫВАТЬ"
 exit $rc

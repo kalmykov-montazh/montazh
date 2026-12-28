@@ -3,15 +3,23 @@
 // Avast/AVG внесли короткий домен Travelpayouts *.tpk.ro у чорний список — у відвідувачів з цим антивірусом кнопки
 // «Готелі», «Трансфер», eSIM тощо не відкривались. Сервер сам відкриває коротке посилання, бере повне tp.media/r?…
 // з нашим marker і проєктом і веде людину туди. Відповідь tp.media пам'ятаємо 7 днів (_data/tp-cache.json).
-$s = strtolower(preg_replace('/[^A-Za-z0-9_-]/', '', $_GET['s'] ?? ''));
-$c = preg_replace('/[^A-Za-z0-9]/', '', $_GET['c'] ?? '');
-$e = preg_replace('/[^A-Za-z0-9]/', '', $_GET['erid'] ?? '');
-if ($s === '' || $c === '' || strlen($s) > 40 || strlen($c) > 24) { http_response_code(404); exit('Not found'); }
+// ЗАХИСТ (28.12.2026): erid з адреси НЕ читаємо, його може підставити будь-хто. Свій erid беремо зі списку $ERID,
+// нове посилання працює і без рядка в списку. У кеші до 100 записів. Нових запитів до Travelpayouts за годину:
+// 15 з однієї адреси, 60 усього. Понад межу сервер не звертається, людину веде на коротке посилання.
+$ERID = [
+  '_/aOxEJWVl' => '2VtzqvbScDV', 'airalo/hpwIoKAX' => '2VtzqveQanB', 'autoeurope/0rboGHqQ' => '2VtzqvskUKH',
+  'autoeurope/xafmmmCE' => '2VtzqvskUKH', 'getyourguide/phs4u9iX' => '2VtzqwNw26b', 'radicalstorage/GETely1E' => '2VtzqvuETbd',
+  'tiqets/a8zFSilw' => '2VtzqvcvbVq', 'trip/1DeF1SSj' => '2Vtzqwjgr3R', 'trip/Ja5tTGGB' => '2Vtzqwjgr3R', 'yesim/zUjs2mVk' => '2VtzqvYUdeo',
+];
+const TP_KESH = 100, TP_IP = 15, TP_USI = 60;
+$s = strtolower(par('s')); $c = par('c');
+if (!preg_match('/^(_|[a-z0-9][a-z0-9-]{0,39})$/D', $s) || !preg_match('/^[A-Za-z0-9]{1,24}$/D', $c)) { http_response_code(404); exit('Not found'); }
+$key = "$s/$c"; $e = $ERID[$key] ?? '';
 $short = 'https://' . ($s === '_' ? '' : $s . '.') . 'tpk.ro/' . $c . ($e !== '' ? '?erid=' . $e : '');
 $cf = __DIR__ . '/_data/tp-cache.json';
 $cache = is_file($cf) ? (json_decode(@file_get_contents($cf), true) ?: []) : [];
-$key = "$s/$c/$e";
-if (!empty($cache[$key]) && time() - ($cache[$key]['t'] ?? 0) < 604800) go($cache[$key]['u']);
+if (!empty($cache[$key]['u']) && time() - ($cache[$key]['t'] ?? 0) < 604800) go($cache[$key]['u']);
+if (!mozhna()) go($cache[$key]['u'] ?? $short);
 $loc = ''; $url = $short;
 for ($i = 0; $i < 3; $i++) {
   $h = curl_init($url);
@@ -26,8 +34,22 @@ for ($i = 0; $i < 3; $i++) {
 }
 if ($loc === '') go($short);
 if (strpos($loc, 'https://tp.media/') === 0) {
-  $cache[$key] = ['u' => $loc, 't' => time()];
-  @file_put_contents($cf, json_encode($cache, JSON_UNESCAPED_SLASHES));
+  $cache = array_filter($cache, fn($z) => time() - ($z['t'] ?? 0) < 604800);
+  if (isset($ERID[$key]) || count($cache) < TP_KESH - count($ERID)) {
+    $cache[$key] = ['u' => $loc, 't' => time()];
+    @file_put_contents($cf, json_encode($cache, JSON_UNESCAPED_SLASHES), LOCK_EX);
+  }
 }
 go($loc);
+function par($n) { $v = $_GET[$n] ?? ''; return is_string($v) ? $v : ''; }
+// Лічильник запитів до Travelpayouts за поточну годину. Адреси зберігаємо відбитком, щогодини файл починається заново
+function mozhna() {
+  $f = @fopen(__DIR__ . '/_data/tp-limit.json', 'c+'); if (!$f || !flock($f, LOCK_EX)) return true;
+  $g = intdiv(time(), 3600); $d = json_decode(stream_get_contents($f), true);
+  if (!is_array($d) || ($d['g'] ?? 0) !== $g) $d = ['g' => $g, 'n' => 0, 'ip' => []];
+  $ip = substr(hash('sha256', $g . '|' . ($_SERVER['REMOTE_ADDR'] ?? '')), 0, 16);
+  $ok = $d['n'] < TP_USI && ($d['ip'][$ip] ?? 0) < TP_IP;
+  if ($ok) { $d['n']++; $d['ip'][$ip] = ($d['ip'][$ip] ?? 0) + 1; ftruncate($f, 0); rewind($f); fwrite($f, json_encode($d)); }
+  fclose($f); return $ok;
+}
 function go($u) { header('Cache-Control: no-store'); header('X-Robots-Tag: noindex, nofollow'); header('Location: ' . $u, true, 302); exit; }
