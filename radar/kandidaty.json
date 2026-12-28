@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-28T17:22Z",
+ "obnovleno": "2026-12-28T17:42Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 21 свежих",
+  "EFE: 2 подходящих из 20 свежих",
   "RTVE: 0 подходящих из 94 свежих",
-  "El País: 2 подходящих из 10 свежих",
-  "El Mundo: 0 подходящих из 7 свежих",
-  "20minutos: 3 подходящих из 34 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "El País: 2 подходящих из 13 свежих",
+  "El Mundo: 0 подходящих из 5 свежих",
+  "20minutos: 3 подходящих из 33 свежих",
+  "Europa Press: 1 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
@@ -86,6 +86,53 @@
      "zagolovok": "UPN y CC piden que se reconsidere el recorte de subvenciones a los grupos del Congreso - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdk9fejhNdXJWSGVSaHpLQk1BQTBJek9RRXRZME1qZXNUMTJEUWRPUXZiaGtUOUExdlNSU0tlb0dKV0szc1duaEhFaWpvUlB2TkM4TDF1Z0IxY044Q2cyQ1R5WkdsclFQN2JscEp1S3hoX3BBWmVNSFJXMWpxZWVuWnhtbkROQQ?oc=5",
      "vremya": "2026-12-28T14:02Z"
+    }
+   ]
+  },
+  {
+   "tema": "Partidos minoritarios denuncian ante el Rey del recorte en la asignación a los grupos del Congreso que planean PP y Vox",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-28T14:23Z",
+   "poslednee": "2026-12-28T17:20Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-cc-denuncia-grupos-pequenos-congreso-quedaran-casi-personal-recortes-planean-pp-vox-20261228152313.html",
+    "https://www.europapress.es/nacional/noticia-partidos-minoritarios-denuncian-rey-recorte-asignacion-grupos-congreso-planean-pp-vox-20261228182029.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "CC denuncia que los grupos pequeños del Congreso se quedarán casi sin personal con los recortes que planean PP y Vox",
+     "ssylka": "https://www.europapress.es/nacional/noticia-cc-denuncia-grupos-pequenos-congreso-quedaran-casi-personal-recortes-planean-pp-vox-20261228152313.html",
+     "vremya": "2026-12-28T14:23Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Partidos minoritarios denuncian ante el Rey del recorte en la asignación a los grupos del Congreso que planean PP y Vox",
+     "ssylka": "https://www.europapress.es/nacional/noticia-partidos-minoritarios-denuncian-rey-recorte-asignacion-grupos-congreso-planean-pp-vox-20261228182029.html",
+     "vremya": "2026-12-28T17:20Z"
+    }
+   ]
+  },
+  {
+   "tema": "Niebla densa el martes en el norte peninsular y viento fuerte en Estrecho, Ampurdán y Ebro - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-28T17:06Z",
+   "poslednee": "2026-12-28T17:06Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zNUZwUlpYZkxBOTk5Tl9LeFVtQjQ0SXZMc2IxRDNWYUY0d0F4cnhKeWEyYlk5Q2pLSVpLRlRyczVrenBTbTdkbUdIMzd6ZzBrSzBHSzcxT0dGMFU5eFlyM1pQX0FURG1tTk5DQnJKQjVWb01ZaFFaZ3Jaa0g?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Niebla densa el martes en el norte peninsular y viento fuerte en Estrecho, Ampurdán y Ebro - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zNUZwUlpYZkxBOTk5Tl9LeFVtQjQ0SXZMc2IxRDNWYUY0d0F4cnhKeWEyYlk5Q2pLSVpLRlRyczVrenBTbTdkbUdIMzd6ZzBrSzBHSzcxT0dGMFU5eFlyM1pQX0FURG1tTk5DQnJKQjVWb01ZaFFaZ3Jaa0g?oc=5",
+     "vremya": "2026-12-28T17:06Z"
     }
    ]
   },
@@ -185,26 +232,6 @@
      "izd": "El Mundo",
      "zagolovok": "Feijóo sólo amarra por ahora el voto de UPN: el PNV rechaza apoyar un Gobierno que dependa de Vox y CC pone condiciones",
      "ssylka": "https://www.elmundo.es/espana/2026/12/28/6b324dfae85eceb02a8b458e.html",
-     "vremya": "2026-12-28T14:23Z"
-    }
-   ]
-  },
-  {
-   "tema": "CC denuncia que los grupos pequeños del Congreso se quedarán casi sin personal con los recortes que planean PP y Vox",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-28T14:23Z",
-   "poslednee": "2026-12-28T14:23Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-cc-denuncia-grupos-pequenos-congreso-quedaran-casi-personal-recortes-planean-pp-vox-20261228152313.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "CC denuncia que los grupos pequeños del Congreso se quedarán casi sin personal con los recortes que planean PP y Vox",
-     "ssylka": "https://www.europapress.es/nacional/noticia-cc-denuncia-grupos-pequenos-congreso-quedaran-casi-personal-recortes-planean-pp-vox-20261228152313.html",
      "vremya": "2026-12-28T14:23Z"
     }
    ]
@@ -407,26 +434,6 @@
      "zagolovok": "PAC: ayudas directas por los daños de las borrascas en Andalucía y Extremadura - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYW5nZ3NBNjQ0TnpXU1F3NkU5cmVZRHVUb1pfMFBzT1RlcUNVSFNScE9mcTIwcXhELXJGeXZEd3hLY2Y5cWlKRVJHSHcwaG1QdTROMkpZVjdFXzhzV0lmSGhyaDRuLTFzMlBaM0VJSEk3N1FFRXcyZF9KQVVJSjNMQ3pNM3NuUHBnMHhSWDIteFl2cWM0ZE1Wd1JwT245ajE5MEhsRjg3N2ctTlpoNUJFQVhlWi1Hd0lYY2RWOFlwWHc?oc=5",
      "vremya": "2026-12-28T12:20Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Gala 'Inocente 2026' ayudará a los niños con discapacidad y a sus familias - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-28T11:33Z",
-   "poslednee": "2026-12-28T11:33Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2M5aHNneHE4T0JIaTZ4Y244WGlUTXJTR3F3Zm5MR1BnQlN5UzA5azZoOGxoVHh0bS1lSGlZUkQ3OUVqd040a3ZIZjdrSGdtZlZsU0JhZUJYemNzY3dJYnZmVXZENnEyRDRHSWJGUDUwb3p0a0J0NmRTVXhSekZzcnA2cFVublN6SU1PNExEaHN0dXhFQllsT3VYNWJRMm9SZkc3TG5uWHkzNlVQSy14Sg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "La Gala 'Inocente 2026' ayudará a los niños con discapacidad y a sus familias - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2M5aHNneHE4T0JIaTZ4Y244WGlUTXJTR3F3Zm5MR1BnQlN5UzA5azZoOGxoVHh0bS1lSGlZUkQ3OUVqd040a3ZIZjdrSGdtZlZsU0JhZUJYemNzY3dJYnZmVXZENnEyRDRHSWJGUDUwb3p0a0J0NmRTVXhSekZzcnA2cFVublN6SU1PNExEaHN0dXhFQllsT3VYNWJRMm9SZkc3TG5uWHkzNlVQSy14Sg?oc=5",
-     "vremya": "2026-12-28T11:33Z"
     }
    ]
   }
