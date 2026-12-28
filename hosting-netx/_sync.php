@@ -5,7 +5,7 @@ date_default_timezone_set('Europe/Madrid');
 // Функции (functions/) остаются на Cloudflare — их зовёт _proxy.php. Свои файлы (_sync, _proxy, _s, .htaccess, _data) не трогает.
 set_time_limit(280);
 $ROOT = __DIR__; $REPO = 'kalmykov-montazh/montazh'; $BR = 'main'; $PREFIX = 'sait';
-$SKIP = '#^(functions/|_kg/|netlify\.toml$|_redirects$|_headers$|_sync|_proxy|_s\.php$|\.htaccess$|_data/)#';
+$SKIP = '#^(functions/|_kg/|netlify\.toml$|_redirects$|_headers$|_sync|_proxy|_s\.php$|\.htaccess$|_data/|.*\.(php\d?|phtml|phar|htaccess|user\.ini)$)#i'; // 28.12.2026: программы с GitHub на сервер не ставим, даже если туда войдёт чужой
 @mkdir("$ROOT/_data", 0755, true);
 $lock = fopen("$ROOT/_data/sync.lock", 'c');
 if (!flock($lock, LOCK_EX | LOCK_NB)) exit("занято\n");
@@ -61,6 +61,9 @@ if ($code == 200) foreach (explode("\n", $red) as $l) {
 $https = is_file("$ROOT/_data/https.on");
 $ht = "# Сгенерировано _sync.php — руками не править\nOptions -Indexes\nDirectoryIndex index.html index.php\nAddDefaultCharset UTF-8\nAddCharset UTF-8 .txt .html .xml .vcf\nAddType application/manifest+json .webmanifest\nRewriteEngine On\n";
 if ($https) $ht .= "RewriteCond %{HTTPS} !=on\nRewriteCond %{HTTP:X-Forwarded-Proto} !https\nRewriteRule ^ https://kalmykovgroup.com%{REQUEST_URI} [L,R=301]\n";
+// 28.12.2026, защита посетителей: сайт нельзя вставить в чужую страницу-обманку, только https, чужим сайтам не отдаём полный адрес страницы
+$ht .= "Header always set X-Frame-Options \"SAMEORIGIN\"\nHeader always set X-Content-Type-Options \"nosniff\"\nHeader always set Referrer-Policy \"strict-origin-when-cross-origin\"\n";
+if ($https) $ht .= "Header always set Strict-Transport-Security \"max-age=15552000\"\n";
 $ht .= "RewriteCond %{HTTP_HOST} ^www\\. [NC]\nRewriteRule ^ https://kalmykovgroup.com%{REQUEST_URI} [L,R=301]\n";
 $ht .= "RewriteRule ^\\.well-known/ - [L]\nRewriteRule ^_data(/|$) - [F,L]\nRewriteRule ^(go|p|tg)/ _proxy.php [L]\nRewriteRule ^montazh/start/?$ _proxy.php [L]\n";
 $ht .= implode("\n", $short) . "\n";
