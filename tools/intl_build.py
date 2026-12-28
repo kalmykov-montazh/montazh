@@ -137,6 +137,8 @@ def partners(lang):
         'ferry': ('Direct Ferries', 'https://kalmykovgroup.com/go/paromy?src=art_' + lang,
                   'Compare ferry routes and prices to Mallorca, Ibiza, Morocco and Italy, with or without a car' if en else
                   'Compara rutas y precios de ferris a Mallorca, Ibiza, Marruecos e Italia, con o sin coche'),
+        'horeca': ('Expondo', 'https://kalmykovgroup.com/go/expondo?src=art_' + lang,
+                  'Equipment for cafés, workshops and salons, free delivery in Spain' if lang == 'en' else 'Equipamiento para hostelería, taller y estética, entrega gratuita en España'),   # 28.12.2026
         'lamps': ('Minspira', 'https://kalmykovgroup.com/go/lampy?src=art_' + lang,
                   'Ceiling, table and floor lamps delivered in Spain' if en else 'Lámparas de techo, mesa y pie con envío en España'),
         'linen': ('Resuinsa Home', 'https://kalmykovgroup.com/go/tekstil?src=art_' + lang,
@@ -456,6 +458,7 @@ ART_CSS = '''<style>
 SHOP_RULES = [   # 17.12.2026: границы слов, чтобы «car-rental» не ловил «rent», «flight» — «light», забастовки на Рождество — подарки
     (r'(^|-)(ferry|ferries|mallorca|majorca|ibiza|menorca|formentera|baleares|balearic|morocco|marruecos|tangier|tanger|ceuta|melilla)(-|$)', ['ferry']),
     (r'^(?!.*(car|coche|seguro-alquiler-coche)).*(^|-)(renting|alquilar-piso|alquiler-piso|piso|pisos|apartment|flat|flats|home|hogar|vivienda|moving|mudanza|first-steps|primeros-pasos|landlord|propietario)(-|$)', ['linen', 'lamps']),
+    (r'(^|-)(open|opening|start|abrir|montar)-(a-|un-|una-)?(cafe|bar|restaurant|restaurante|cafeteria|business|negocio|workshop|taller|salon)(-|$)', ['horeca']),
     (r'(^|-)(blackout|apagon|power|electric|esim|phone|movil|mobile)(-|$)', ['tech']),
     (r'^(?!.*(strike|huelga|airport|aeropuerto|flight|vuelo|vuelos|controladores|ave|renfe|snow|nieve|trips|escapadas)).*(^|-)(christmas|navidad|reyes|gift|gifts|regalo|regalos|black-friday|rebajas|shopping|compras)(-|$)', ['ali', 'clothes']),
 ]

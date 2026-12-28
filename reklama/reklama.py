@@ -170,7 +170,8 @@ def dobavit(f):
     d = js(FBYT); d['krug'] = vstavit(d['krug'], k, 1) if not n.get('fbyt_tolko_po_teme') else d['krug']
     d['karta'].insert(0, {'temy': n['fbyt_temy'], 'klyuch': k, 'nachalo': n['fbyt_nachalo']}); wj(FBYT, d)
     R['uslugi'][k] = {'nazvanie': n['nazvanie'], 'vid': n['vid'], 'status': 'работает', 'data': segodnya(), 'plashki': n.get('plashki', [])}
-    if not n.get('plashki'): R['uslugi'][k]['zhdyot_plashku'] = True
+    if n.get('v_rolikah'): R['uslugi'][k]['v_rolikah'] = n['v_rolikah']   # «нет, …»: в ролики не ставим, плашку не ждём
+    elif not n.get('plashki'): R['uslugi'][k]['zhdyot_plashku'] = True
     wj(REG, R)
 
 # ——— проверка ———
