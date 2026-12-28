@@ -549,7 +549,7 @@ def page(lang, items, ib):
             f'<link rel="canonical" href="{ib.BASE}/{lang}/">\n{ib.hreflang(alts)}\n'
             f'<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">'
             f'<meta property="og:type" content="website"><meta property="og:locale" content="{u["og"]}">'
-            f'<meta property="og:url" content="{ib.BASE}/{lang}/"><meta property="og:image" content="{ib.BASE}/og.jpg">'
+            f'<meta property="og:url" content="{ib.BASE}/{lang}/"><meta property="og:image" content="{ib.BASE}/og-{lang}.jpg">'
             '<meta name="twitter:card" content="summary_large_image">\n'
             '<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png">\n'
             + ''.join(links) + new_style(ru) + f'\n<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n</head>\n')

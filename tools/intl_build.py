@@ -402,7 +402,7 @@ def page_head(lang, title, desc, canon, alts, extra=''):
             f'<link rel="canonical" href="{BASE}{canon}">\n{hreflang(alts)}\n'
             f'<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">'
             f'<meta property="og:type" content="website"><meta property="og:locale" content="{UI[lang]["og"]}">'
-            f'<meta property="og:url" content="{BASE}{canon}"><meta property="og:image" content="{BASE}/og.jpg">'
+            f'<meta property="og:url" content="{BASE}{canon}"><meta property="og:image" content="{BASE}/og{"-" + lang if lang in ("en", "es") else ""}.jpg">'
             '<meta name="twitter:card" content="summary_large_image">\n'
             '<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png">\n'
             f'{links}\n{extra}</head>\n')

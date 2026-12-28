@@ -57,6 +57,7 @@ def build(check=False):
         ('<link rel="canonical" href="https://kalmykovgroup.com/">', '<link rel="canonical" href="https://kalmykovgroup.com/ua">'),
         ('hreflang="uk" href="https://kalmykovgroup.com/ua.html"', 'hreflang="uk" href="https://kalmykovgroup.com/ua"'),
         ('content="ru_RU"', 'content="uk_UA"'),
+        ('content="https://kalmykovgroup.com/og.jpg"', 'content="https://kalmykovgroup.com/og-ua.jpg"'),   # 28.12.2026: картинка ссылки на своём языке
         ('<meta property="og:url" content="https://kalmykovgroup.com/">', '<meta property="og:url" content="https://kalmykovgroup.com/ua">'),
         ('/go/chek"', '/go/chekua"'), ('start=chek_site', 'start=chekua_site'), ('start=oshibki_main', 'start=oshibkiua_main'),  # 13.12.2026 кнопка шпаргалки в бот
         ('chek-list-arenda.pdf', 'chek-list-arenda-ua.pdf'),

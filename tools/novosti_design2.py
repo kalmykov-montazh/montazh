@@ -309,7 +309,8 @@ def redesign_polezno(s):  # статья «Полезное» — переопр
     title = __import__('html').unescape(re.search(r'<h1>(.*?)</h1>', s).group(1))
     side = [promo_card(), help_card('Здравствуйте! Пишу с сайта, после статьи «' + title[:80] + '»', title='Остались вопросы? Нужна помощь?')]
     vm = re.search(r'youtube-nocookie\.com/embed/([\w-]+)', s[a1:a2])
-    side.append(video_card(vm.group(1), title) if vm else video_card())
+    vs = re.search(r'<!--video-sboku ([\w-]+)\|(.*?)-->', s[a1:a2])   # 28.12.2026: ключ шапки статьи video_sboku
+    side.append(video_card(vs.group(1), vs.group(2)) if vs else video_card(vm.group(1), title) if vm else video_card())
     m = re.search(r'<div class="card more">.*?</div>', rest, re.S)
     if m: side.append(m.group(0).replace(' style="margin-top:0"', ''))
     out = s[:a1] + '<div class="lay">' + s[a1:a2] + '<aside class="side">\n' + '\n'.join(side) + '\n</aside></div>\n' + s[end:]

@@ -148,7 +148,7 @@ def check():
             if x and not h.startswith('//'):
                 path = x.group(1); g = re.match(r'/go/([^/]+)', path)
                 if g:
-                    if g.group(1) != 'tp' and g.group(1) not in keys: bad.append((rel, f'нет ключа /go/{g.group(1)} «{t[:50]}»'))
+                    if g.group(1) != 'tp' and not re.fullmatch(r'yt-[\w-]{11}', g.group(1)) and g.group(1) not in keys: bad.append((rel, f'нет ключа /go/{g.group(1)} «{t[:50]}»'))
                 elif not path.startswith(('/p/', '/tg/', '/montazh/start')) and path not in red and path.rstrip('/') not in red:
                     f = naiti(path)
                     if not f: bad.append((rel, f'битая ссылка {path} «{t[:50]}»'))

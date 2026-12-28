@@ -171,7 +171,7 @@ def page(lang):
 @media(max-width:760px){.yhero,.ycats{grid-template-columns:1fr}.yhero h1{font-size:24px}}'''
     return (f'<!doctype html>\n<html lang="{d["html_lang"]}">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
             f'<title>{esc(d["title"])}</title>\n<meta name="description" content="{esc(d["desc"])}">\n<link rel="canonical" href="{BASE}{d["page"]}">\n{hl}\n'
-            f'<meta property="og:title" content="{esc(d["title"])}"><meta property="og:description" content="{esc(d["desc"])}"><meta property="og:image" content="{BASE}/og.jpg">\n'
+            f'<meta property="og:title" content="{esc(d["title"])}"><meta property="og:description" content="{esc(d["desc"])}"><meta property="og:image" content="{BASE}/og{chr(45) + lang if lang in ('en', 'es') else ''}.jpg">\n'
             '<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
             '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Unbounded:wght@700;800;900&display=swap">\n'
             f'<style>{css}</style>\n</head>\n<body><div class="yw">'

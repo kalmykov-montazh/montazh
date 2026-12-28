@@ -167,6 +167,7 @@ import kg_v2 as _kg
 for _z, _t2 in (('Автономы с оборотом до 85 000 € смогут сдавать НДС раз в год', 'dengi'), ('Рождественский ужин самый дорогой в Европе', 'zhizn'), ('Аренда авто в аэропорту', 'transport'), ('Кибератака на дорожную службу', 'transport')):
     if _kg.topic_by_text(_z)[0] != _t2: bad.append(f'рубрика не та: {_z} → {_kg.topic_by_text(_z)[0]}')
 # 24.12.2026: у каждой статьи на 4 языках своё фото, и оно же в разметке; у снимков есть файл и подпись на 4 языках
+import re as _re_og
 import foto_temy as _ft
 for _k, _v in _ft.PODPISI.items():
     if not _os.path.exists(f'sait/foto/tema/{_k}.jpg') or len(_v) != 4: bad.append(f'фото темы {_k}: нет файла или подписи')
@@ -174,7 +175,7 @@ for _r2, _f2 in _ft.PRAVILA:
     if _f2 not in _ft.PODPISI: bad.append(f'фото темы: правило ведёт на {_f2}, такого нет')
 for _p in [x for m in ('sait/en/guides', 'sait/es/guias', 'sait/polezno', 'sait/polezno/ua') for x in _gl.glob(m + '/*.html') if not x.endswith('index.html')]:
     _t = open(_p, encoding='utf-8').read()
-    if '"dateModified"' in _t and ('"image"' not in _t or 'content="https://kalmykovgroup.com/og.jpg"' in _t): bad.append(f'{_p}: нет своей картинки в разметке')
+    if '"dateModified"' in _t and ('"image"' not in _t or _re_og.search(r'content="https://kalmykovgroup\.com/og(-\w\w)?\.jpg"', _t)): bad.append(f'{_p}: нет своей картинки в разметке')
 # 24.12.2026: 6 страниц NL и DE: у каждой темы оба языка, кнопки на том же языке, нет кириллицы, английская страница на них ссылается
 import nl_de_build as _nd
 for _l in ('nl', 'de'):

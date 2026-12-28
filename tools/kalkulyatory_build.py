@@ -121,7 +121,7 @@ def head(lang, title, desc, canon, alts, ld):
     return (f'<!doctype html>\n<html lang="{hl}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<meta name="robots" content="index,follow,max-image-preview:large"><title>{esc(title)} | Kalmykov Group</title><meta name="description" content="{esc(desc)}">'
             f'<link rel="canonical" href="{BASE}{canon}">{al}<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">'
-            f'<meta property="og:image" content="{BASE}/og.jpg"><meta property="og:url" content="{BASE}{canon}"><link rel="icon" href="/favicon.svg" type="image/svg+xml">'
+            f'<meta property="og:image" content="{BASE}/og{chr(45) + lang if lang in ('en', 'es') else ''}.jpg"><meta property="og:url" content="{BASE}{canon}"><link rel="icon" href="/favicon.svg" type="image/svg+xml">'
             f'<style>{CSS}</style><script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head><body><div class="w">')
 
 def foot(lang, kind):

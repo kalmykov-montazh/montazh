@@ -73,7 +73,7 @@ def og_foto(fn):
         m = re.search(r'<figure class="foto"[^>]*><img src="([^"]+)"', s)
         if not m: return s
         # 24.12.2026: картинка и в разметке Article/NewsArticle, иначе Google её не берёт
-        s = s.replace(f'{BASE}/og.jpg', BASE + m.group(1), 1)
+        s = re.sub(re.escape(BASE) + r'/og(-en|-es|-ua)?\.jpg', BASE + m.group(1), s, count=1)
         return s if '"image"' in s else re.sub(r'("dateModified": )', lambda x: f'"image": ["{BASE}{m.group(1)}"], ' + x.group(1), s, count=1)
     return w
 
@@ -418,6 +418,7 @@ def article(a, items, lang='ru', ua_ok=False):
     fq = faq_ld(a['body'])
     if fq: ld = [ld, fq]
     video = f'<div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/{esc(a["video"])}" title="{esc(a["title"])}" loading="lazy" allowfullscreen></iframe></div>' if a.get('video') else ''
+    if a.get('video_sboku'): video += f'<!--video-sboku {esc(a["video_sboku"])}|{esc(a.get("video_nazvanie", a["title"]))}-->'   # 28.12.2026: своё видео в колонке «Видео по теме», без плеера в тексте
     btns = []
     p = a.get('partner', '').strip('/ ')
     if p and ((SITE / p).is_dir() or (SITE / f'{p}.html').exists()):
@@ -507,7 +508,7 @@ def build_ua(items, ua):
     for slug, u in ua.items():
         ru = next((x for x in items if x['slug'] == slug), None)
         if not ru: continue
-        a = {**ru, **{k: v for k, v in u.items() if k in ('title', 'description', 'body', 'updated', 'sources')}}
+        a = {**ru, **{k: v for k, v in u.items() if k in ('title', 'description', 'body', 'updated', 'sources', 'video_nazvanie')}}
         h = redesign_polezno(article(a, items, lang='uk', ua_ok=True))
         h, miss = ua_build.translate(h, d)
         h = h.replace('<html lang="ru"', '<html lang="uk"').replace('href="/polezno/"', 'href="/ua"')
