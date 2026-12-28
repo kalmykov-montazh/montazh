@@ -1,16 +1,44 @@
 {
- "obnovleno": "2026-12-28T07:55Z",
+ "obnovleno": "2026-12-28T08:16Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 17 свежих",
-  "RTVE: 1 подходящих из 47 свежих",
-  "El País: 0 подходящих из 3 свежих",
+  "EFE: 2 подходящих из 14 свежих",
+  "RTVE: 1 подходящих из 60 свежих",
+  "El País: 1 подходящих из 4 свежих",
   "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 4 подходящих из 30 свежих",
-  "Europa Press: 2 подходящих из 5 свежих",
+  "20minutos: 4 подходящих из 25 свежих",
+  "Europa Press: 2 подходящих из 6 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Al menos once desaparecidos en el derrumbe de un edificio de viviendas en Leverkusen - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "El País"
+   ],
+   "pervoe": "2026-12-28T07:42Z",
+   "poslednee": "2026-12-28T07:51Z",
+   "ssylki": [
+    "https://elpais.com/internacional/2026-12-28/varios-desaparecidos-tras-el-colapso-de-un-edificio-residencial-en-leverkusen.html",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE02bVRTWWFBcnV0ZFBBUmpyYnRKRnlhVUZjbUFlMzBMcE9qdVBLR1lvUnUzRVMtcXRBQzVOenlfS1BpZnVNV3lHSGJYRU1nNS0yNW8zZVNrQklBNlI4VUNrQ205T1p3R3VLakNRWFk1cW5VRjBtZDFIM2ZoV2M?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Al menos 11 desaparecidos tras el colapso de un edificio residencial en Leverkusen",
+     "ssylka": "https://elpais.com/internacional/2026-12-28/varios-desaparecidos-tras-el-colapso-de-un-edificio-residencial-en-leverkusen.html",
+     "vremya": "2026-12-28T07:42Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Al menos once desaparecidos en el derrumbe de un edificio de viviendas en Leverkusen - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02bVRTWWFBcnV0ZFBBUmpyYnRKRnlhVUZjbUFlMzBMcE9qdVBLR1lvUnUzRVMtcXRBQzVOenlfS1BpZnVNV3lHSGJYRU1nNS0yNW8zZVNrQklBNlI4VUNrQ205T1p3R3VLakNRWFk1cW5VRjBtZDFIM2ZoV2M?oc=5",
+     "vremya": "2026-12-28T07:51Z"
+    }
+   ]
+  },
   {
    "tema": "Ronda de consultas con el Rey, en directo | El Rey Felipe VI inicia con UPN la ronda de consultas para proponer el candidato a presidente del Gobierno",
    "izdaniy": 2,
@@ -47,22 +75,22 @@
    ]
   },
   {
-   "tema": "Al menos once desaparecidos en el derrumbe de un edificio de viviendas en Leverkusen - EFE - Agencia de noticias",
+   "tema": "NACEX alerta de un ciberataque que ha podido exponer los DNI y las direcciones de sus clientes",
    "izdaniy": 1,
    "izdaniya": [
-    "EFE"
+    "20minutos"
    ],
-   "pervoe": "2026-12-28T07:51Z",
-   "poslednee": "2026-12-28T07:51Z",
+   "pervoe": "2026-12-28T07:30Z",
+   "poslednee": "2026-12-28T07:30Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE02bVRTWWFBcnV0ZFBBUmpyYnRKRnlhVUZjbUFlMzBMcE9qdVBLR1lvUnUzRVMtcXRBQzVOenlfS1BpZnVNV3lHSGJYRU1nNS0yNW8zZVNrQklBNlI4VUNrQ205T1p3R3VLakNRWFk1cW5VRjBtZDFIM2ZoV2M?oc=5"
+    "https://www.20minutos.es/tecnologia/ciberseguridad/nacex-alerta-ciberataque-ha-podido-exponer-dni-direcciones-clientes_7078169_0.html"
    ],
    "zametki": [
     {
-     "izd": "EFE",
-     "zagolovok": "Al menos once desaparecidos en el derrumbe de un edificio de viviendas en Leverkusen - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02bVRTWWFBcnV0ZFBBUmpyYnRKRnlhVUZjbUFlMzBMcE9qdVBLR1lvUnUzRVMtcXRBQzVOenlfS1BpZnVNV3lHSGJYRU1nNS0yNW8zZVNrQklBNlI4VUNrQ205T1p3R3VLakNRWFk1cW5VRjBtZDFIM2ZoV2M?oc=5",
-     "vremya": "2026-12-28T07:51Z"
+     "izd": "20minutos",
+     "zagolovok": "NACEX alerta de un ciberataque que ha podido exponer los DNI y las direcciones de sus clientes",
+     "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/nacex-alerta-ciberataque-ha-podido-exponer-dni-direcciones-clientes_7078169_0.html",
+     "vremya": "2026-12-28T07:30Z"
     }
    ]
   },
