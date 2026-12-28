@@ -318,6 +318,9 @@ for _n in ('index.html', 'ua.html'):
     _ck = (ROOT / 'sait/functions/p/clk.js').read_text('utf-8')
     for _k in set(re.findall(r'data-k="([^"]+)"', _h)):
         if f"'{_k.removeprefix('gl-')}'" not in _ck: bad.append(f'главная {_n}: нажатие {_k} не считается, добавить в sait/functions/p/clk.js')
+_h = (ROOT / 'sait/specialisty/index.html').read_text('utf-8')   # 29.12.2026: сборка каталога уже теряла их
+for _w in ('G-6XKHV3W9L5', 'cloudflareinsights', '/vis.js', 'id="naverh"', 'id="kgck"'):
+    if _w not in _h: bad.append('каталог специалистов: пропало ' + _w)
 if '<section class="v4trip"' not in (ROOT / 'tools/home_intl_src.html').read_text('utf-8'): bad.append('EN/ES главные остались без поездок: испорчен tools/home_intl_src.html')
 print('файлов проверено:', len(files))
 print('НАЙДЕНО %d:\n%s' % (len(bad), '\n'.join(bad)) if bad else 'РОБОТЫ В ПОРЯДКЕ')

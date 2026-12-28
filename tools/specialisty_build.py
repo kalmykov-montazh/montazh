@@ -163,6 +163,8 @@ def main():
 
 if __name__ == '__main__':
     import sys; sys.path.insert(0, str(Path(__file__).resolve().parent)); main()
+    # 29.12.2026: сборка каталога теряла счётчики, согласие на cookies и кнопку «Наверх» — возвращаем сразу, не ждём intl_build
+    import beacon, naverh, ga; beacon.add_all(); naverh.add_all(); ga.add_all()
     try:  # 10.12.2026: единый вид v2 (tools/kg_v2.py)
         import kg_v2; kg_v2.run_all()
     except Exception as e: print('kg_v2:', e)
