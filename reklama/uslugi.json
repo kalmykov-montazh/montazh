@@ -929,6 +929,14 @@
    "plashki": [
     "diplom"
    ]
+  },
+  "expondo": {
+   "nazvanie": "Оборудование для кафе, мастерской и своего дела — Expondo",
+   "vid": "magazin",
+   "status": "работает",
+   "data": "28.12.2026",
+   "plashki": [],
+   "zhdyot_plashku": true
   }
  }
 }
