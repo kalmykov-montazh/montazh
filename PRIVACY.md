@@ -7,4 +7,4 @@ No data is shared with third parties, sold, or used for any other purpose.
 montazh — личный инструмент владельца для монтажа собственных видео.
 Он работает только с файлами в папке монтажа на Google Диске владельца и никому их не передаёт.
 
-Contact: evgeniy030982@gmail.com
+Contact: hola@kalmykovgroup.com

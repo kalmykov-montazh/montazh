@@ -1,4 +1,5 @@
 import { hotelSearchUrl } from '../../_kg/hotel-link.js'; // 20.12.2026
+import { chistaya } from '../../_kg/zashchita.js';
 import { bump } from '../../_kg/count.js'; // 11.12.2026: считаем только живых людей
 // /go/<ключ> — «скачать без Telegram»: считаем и отдаём PDF.
 const GUIDES = {
@@ -20,6 +21,7 @@ const GUIDES = {
   otkazy:   { slug: 'pochemu-slozhno-snyat-kvartiru-v-ispanii', title: 'Как снять квартиру в Испании: 7 причин отказов', rent: true },
   klimat:   { slug: 'gde-zhit-v-ispanii-klimat-i-arenda', title: 'Где жить в Испании: климат и аренда по регионам', rent: true },
 };
+chistaya(GUIDES); // без служебных имён JavaScript
 // 22.11.2026: короткие ссылки на услуги для постов и каналов — kalmykovgroup.com/go/<услуга>. Партнёра меняем здесь, старые посты не трогаем
 // WhatsApp Евгения с подставленным текстом
 const WA = t => 'https://wa.me/34624916605?text=' + encodeURIComponent(t);
@@ -27,6 +29,7 @@ const WA = t => 'https://wa.me/34624916605?text=' + encodeURIComponent(t);
 const SNYATO = {
   'vpechatleniya': 'podarok', // снято 24.12.2026
 };
+chistaya(SNYATO); // без служебных имён JavaScript
 const SERVICES = {
   avto: 'https://www.discovercars.com/?a_aid=kalmykovgroup',
   bilety: 'https://kalmykovgroup.com/go/tp/aviasales/Y9TqwkLa?erid=2VtzqvviSsy',
@@ -191,6 +194,7 @@ const SERVICES = {
   'gaid-es': 'https://kalmykovgroup.com/es/guias/nacionalidad-espanola-2-anos-latinoamericanos',
   'gaid-en': 'https://kalmykovgroup.com/en/guides/',
 };
+chistaya(SERVICES); // без служебных имён JavaScript
 const SITE = 'https://kalmykovgroup.com';
 // 29.11.2026 (решение Евгения): откуда клик — ?src=<метка> (nov — канал новостей, ek — канал экономики и т. п.).
 // Общий счётчик go:<ключ> как был, плюс отдельный go:<ключ>:<метка>
@@ -230,9 +234,9 @@ export async function onRequestGet({ params, env, request, waitUntil }) {
     return Response.redirect(SITE + (SNYATO[params.key] ? '/go/' + SNYATO[params.key] : '/specialisty/') + '?src=' + src, 302);
   }
   // 04.12.2026: платные гайды — в бот с меткой источника (?src=nov → start=buy-pervye_nov), счётчик go:<ключ> и go:<ключ>:<метка>
-  const BUY = { priehal: 'pervye', 'arendagaid': 'arenda', videogaid: 'video', fallasgaid: 'fallas', pokupkagaid: 'pokupka', poiskgaid: 'poisk', hozyaingaid: 'hozyain', ispanskiygaid: 'ispanskiy', valenciagaid: 'valencia' }; // 10.12.2026: +5 гайдов
+  const BUY = { priehal: 'pervye', 'arendagaid': 'arenda', videogaid: 'video', fallasgaid: 'fallas', pokupkagaid: 'pokupka', poiskgaid: 'poisk', hozyaingaid: 'hozyain', ispanskiygaid: 'ispanskiy', valenciagaid: 'valencia' }; chistaya(BUY); // 10.12.2026: +5 гайдов
   // 13.12.2026 (Евгений): шпаргалка «5 ошибок при переходе с защиты» — клик из рекламы ведёт НА САЙТ, на страницу шпаргалки (там бот, PDF и юристы)
-  const FREE = { oshibki: '/gaidy/oshibki-perehod-s-zashchity-na-vnzh', oshibkiua: '/gaidy/oshibki-perehod-s-zashchity-na-vnzh-ua' };
+  const FREE = { oshibki: '/gaidy/oshibki-perehod-s-zashchity-na-vnzh', oshibkiua: '/gaidy/oshibki-perehod-s-zashchity-na-vnzh-ua' }; chistaya(FREE);
   if (FREE[params.key]) {
     const src = (new URL(request.url).searchParams.get('src') || 'go').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20) || 'go';
     waitUntil(bump(env, request, ['go:' + params.key, 'go:' + params.key + ':' + src]));

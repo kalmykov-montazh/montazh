@@ -3,22 +3,21 @@
 // Контакты и поля — «Языковые школы — контакты для заявок по трём школам (05.12.2026)»:
 //   AIP      — письмо на reservas@aipidiomas.es, поля: имя, дата рождения, почта (Мартина 05.12.2026)
 //   Euroace  — письмо на escuela@euroace.net, поля пока те же, что у AIP (Марсела ещё не прислала; Евгений 05.12: «потом подкорректируем»)
-//   Españolé — Любе в WhatsApp +34 650 268 515 (её мобильный из переписки 23.11; Евгений 05.12: «вставляй пока её мобильный»),
+//   Españolé — Любе в WhatsApp,
 //              поля Любы: имя и фамилия, телефон, как связаться (Telegram / WhatsApp / звонок), по желанию возраст 16+
 // Заявка: номер ШК-N → Apps Script «Школы — заявки» (письмо школе «Alumno de Kalmykov Group» со студентом в копии + строка в таблицу школы)
 // → карточка админу в бот. Españolé с 08.12.2026: письмо уходит Любе на liuba@ihvalencia.com само; кнопка «Отправить Любе в WhatsApp» — запасная.
 // Имя, начинающееся с «ТЕСТ», — проба: номер ШК-ТЕСТ, школе письмо не уходит (скрипт пишет только в таблицу с пометкой), карточка админу.
 // Лежит в /p/, потому что NetX передаёт на Cloudflare только /p/, /go/, /tg/.
-import { nomer, kartochka } from '../../_kg/partners.js';
-
-// Адрес веб-приложения Apps Script «Школы — заявки» (аккаунт evgeniy030982). Пусто — пока не развёрнут: заявка только админу в бот.
-const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbx7YqbieDuLXDAb46pAXBXW7zHEKEcT71p8pVZWC10RoXV064SMiTWcc_mOeCq-uI518g/exec';
+import { nomer, kartochka, skriptu } from '../../_kg/partners.js';
+import { chistaya } from '../../_kg/zashchita.js';
 
 const SCHOOLS = {
   aip:      { name: 'AIP Language Institute', mail: 'reservas@aipidiomas.es' },
   euroace:  { name: 'Euroace', mail: 'escuela@euroace.net' },
   espanole: { name: 'Españolé International House', mail: 'liuba@ihvalencia.com', wa: '34650268515' }, // 08.12.2026 Евгений: заявки сразу Любе, не через меня
 };
+chistaya(SCHOOLS); // без служебных имён JavaScript
 const HOW = ['WhatsApp', 'Telegram', 'Звонок', 'Email'];
 // 08.12.2026: цель для школы (письмо и таблица) — по-испански с русским, в карточке админу — по-русски
 const GOAL_ES = {
@@ -65,8 +64,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   const bornRu = born ? born.split('-').reverse().join('.') : '';
 
   const row = { num, school: key, schoolName: s.name, to: s.mail || '', name, born: bornRu, mail, phone, how: howFull.replace('Звонок', 'Llamada / Звонок'), goal: GOAL_ES[goal] || goal, note, src: srcName, test };
-  const toScript = SCRIPT_URL ? fetch(SCRIPT_URL, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(row), redirect: 'follow' })
-    .then(r => r.ok).catch(() => false) : Promise.resolve(false);
+  const toScript = skriptu(row, env); // адрес скрипта и пропуск — в partners.js
 
   const card = kartochka(povtor, num, `🆕 Заявка ${num} — языковая школа\nШкола: ${s.name}\nИмя: ${name}${bornRu ? '\nДата рождения: ' + bornRu : ''}${mail ? '\nПочта: ' + mail : ''}${phone ? '\nТелефон: ' + phone : ''}${howFull ? '\nКак связаться: ' + howFull : ''}${goal ? '\nЦель: ' + goal : ''}${note ? '\nКомментарий: ' + note : ''}\nОткуда: ${srcName}`);
   const kb = [];

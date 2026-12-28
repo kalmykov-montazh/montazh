@@ -1,10 +1,11 @@
+import { take, chuzhoy, chistaya, OWN } from '../../_kg/zashchita.js'; // 28.12.2026: защита
 import { otchet } from '../../_kg/schet.js';
 import { PARTNERS, nomer, kartochka, logLead, NE_DOSHLO } from '../../_kg/partners.js';
 import { PAID, FILE_KEYS, offerMsg, sendPaid, btnText, payUrl, PREVIEW, PREVIEW_UA, previewUrl, curPrice } from '../../_kg/paid.js'; // 04.12.2026: платные гайды через Stripe
 import { srokiStart, srokiStep, srokiText } from '../../_kg/sroki.js'; // 18.12.2026: «Мои сроки в Испании» — даты и напоминания
 import { hotelStep, hotelText, hotelDebug, askCity, askFallas } from '../../_kg/hotels.js'; // 16.12.2026: автоподборка отелей
 import { toUa, uaLink } from '../../_kg/ua.js'; // 22.12.2026: украинский режим бота
-import { segQuestion, segAnswer, guideRows, shareRow, humanRow, RAZBOR_TEXT, HUMAN_TEXT, vnzhStatusQ, vnzhStatusA } from '../../_kg/botplus.js'; // 03.12.2026: доработка бота
+import { SEGS, segQuestion, segAnswer, guideRows, shareRow, humanRow, RAZBOR_TEXT, HUMAN_TEXT, vnzhStatusQ, vnzhStatusA } from '../../_kg/botplus.js'; // 03.12.2026: доработка бота
 import { MIF_ROW, mifStart, mifStep, mifOtchet } from '../../_kg/mif.js'; // 28.12.2026: игра «Правда или миф»
 // Публичный бот: выдаёт PDF-шпаргалки с сайта и запоминает людей (лиды).
 // Переменные в Cloudflare Pages: TG_TOKEN (секрет, вносит Евгений), ADMIN_USERNAME (Kalmykov_broker). Секрет вебхука выводится из токена.
@@ -32,9 +33,10 @@ export const GUIDES = {
   ucheba:   { slug: 'ucheba', title: 'Учёба в Испании через курс испанского', rent: false, nopage: true, btn: '🎓 Учёба и виза через курс испанского', text: "Учёба в Испании через курс испанского: шпаргалка\n\n1. Для визы нужен полный курс, 20 часов в неделю, в школе с аккредитацией Института Сервантеса\n2. Консульство просит показать 600 € на каждый месяц учёбы. За 9 месяцев это 5 400 €, за год 7 200 €\n3. Сам курс на 9 месяцев стоит примерно 5 000–5 300 €\n4. Комната в Валенсии 400–500 € в месяц, а всего на жизнь без курса уходит около 730–950 €\n5. Документы подают в консульстве своей страны минимум за 2 месяца до начала курса. Туристом из Испании подать под языковой курс нельзя\n6. Работать во время курса можно только с отдельным разрешением\n7. После языка обычно идут в колледж или университет, там уже разрешают работать до 30 часов в неделю\n\nЦифры на декабрь 2026 года. Весь расчёт по месяцам: https://kalmykovgroup.com/polezno/skolko-stoit-uchitsya-9-mesyatsev-v-valensii\n\nТочную цену на ваши даты назовёт специалист школы, заявка бесплатная: https://kalmykovgroup.com/shkoly/?src=bot" },
   zadatok:  { slug: 'pered-zadatkom', title: 'Покупка в Испании: 5 пунктов проверить до задатка', rent: false, nopage: true, btn: '🏠 Покупка: 5 пунктов до задатка', text: "Покупка квартиры в Испании: 5 пунктов проверить до задатка\n\n1. Выписка из реестра (nota simple). Кто реальный собственник, нет ли ипотеки, ареста или других обременений. Заказывается онлайн в Регистре собственности. Смотрите свежую, а не ту, что продавец принёс месяц назад\n\n2. Справка от общины дома, что долгов нет. Долги перед общиной за текущий год и 3 прошлых переходят вместе с квартирой на нового хозяина. Справку подписывает администратор или председатель общины\n\n3. Налог на недвижимость (IBI). Попросите последнюю квитанцию об оплате: неоплаченный налог тоже остаётся на квартире\n\n4. Документы на саму квартиру: энергетический сертификат и разрешение на заселение (в Валенсийском сообществе — лицензия второго заселения). Без них бывают проблемы и со сделкой, и с подключением воды и света\n\n5. Какой договор задатка подписываете. Чаще всего это arras penitenciales: передумали вы — задаток остаётся продавцу, передумал продавец — возвращает вам двойную сумму. В договоре должны быть цена, срок сделки, кто платит расходы и что будет, если банк не даст ипотеку\n\nДоговор задатка до подписи лучше показать юристу, потому что покупку я сам не разбираю. Первая консультация у юристов, с которыми я работаю, бесплатная: kalmykovgroup.com/yuristy/zayavka/?src=bot_zadatok" },
 };
+chistaya(GUIDES); // без служебных имён JavaScript
 const SITE = 'https://kalmykovgroup.com';
 // Прогрев (решение Евгения 18.11.2026): сразу после PDF — следующая шпаргалка по теме первой кнопкой
-export const NEXT = { chek: 'lovushki', lovushki: 'chek', otkazy: 'chek', klimat: 'otkazy', shtrafy: 'vnzh', vnzh: 'oshibki', oshibki: 'vnzh' };
+export const NEXT = { chek: 'lovushki', lovushki: 'chek', otkazy: 'chek', klimat: 'otkazy', shtrafy: 'vnzh', vnzh: 'oshibki', oshibki: 'vnzh' }; chistaya(NEXT);
 
 // 10.12.2026 (решение Евгения): меню короткое — 3 бесплатные шпаргалки и 2 платных гайда, чередуются по дням и людям; остальное за кнопками «Все…»
 const FREE_ROWS = Object.entries(GUIDES).filter(([k, g]) => !g.hidden).map(([k, g]) => [{ text: g.btn || g.title, callback_data: 'g:' + k }]);
@@ -162,6 +164,7 @@ const PL = {
   en: () => ['You are in touch with the specialist. Tap «Message the specialist» 👇', 'Message the specialist'],
   es: () => ['Ya estás con el especialista. Pulsa «Escribir al especialista» 👇', 'Escribir al especialista'],
 };
+chistaya(PL); // без служебных имён JavaScript
 async function partnerLead(env, m, key, src, lang) {
   lang = PL[lang] ? lang : 'ru';
   const p = PARTNERS[key]; const chat = m.chat.id; const f = m.from || {};
@@ -175,7 +178,7 @@ async function partnerLead(env, m, key, src, lang) {
   const { num, povtor } = await nomer(env, key, ['@' + (f.username || 'id' + f.id)]);
   const name = [f.first_name, f.last_name].filter(Boolean).join(' ');
   const who = name + (f.username ? ' @' + f.username : '');
-  await logLead(key, num, 'Telegram', who, lang === 'ru' ? src : src + '-' + lang);
+  await logLead(key, num, 'Telegram', who, lang === 'ru' ? src : src + '-' + lang, env);
   try { await remember(env, f, '', src); } catch (e) { /* хранилище не пишет — заявка важнее */ }
   const card = kartochka(povtor, num, `🆕 Заявка ${num} от Kalmykov Group\nТема: ${p.topic}${lang === 'ru' ? '' : '\nЯзык клиента: ' + lang.toUpperCase()}\nКлиент: ${who}\nОн сейчас напишет вам в Telegram${f.username ? '' : ' (ника нет — ждите его сообщения)'}`);
   const btn = f.username ? { reply_markup: { inline_keyboard: [[{ text: 'Написать клиенту', url: 'https://t.me/' + f.username }]] } } : {};
@@ -186,7 +189,6 @@ async function partnerLead(env, m, key, src, lang) {
   const [txt, bt] = PL[lang](num, p);
   await tg(env, 'sendMessage', { chat_id: chat, text: txt, reply_markup: { inline_keyboard: [[{ text: bt, url: p.tg }]] } });
 }
-const OWN = ['name_2016', 'kalmykov_broker'];
 async function partnerReg(env, m, key) {
   const chat = String(m.chat.id); const f = m.from || {};
   // 22.11.2026: второй аккаунт Евгения тоже не подключаем как партнёра
@@ -195,16 +197,25 @@ async function partnerReg(env, m, key) {
   const admin = await env.BOT_KV.get('admin');
   if (admin && chat === admin) { await tg(env, 'sendMessage', { chat_id: chat, text: 'Ссылка работает. Это ссылка для партнёра — этот аккаунт не подключаю, сюда и так приходят копии заявок' }); return; }
   if (old && old !== chat) { await tg(env, 'sendMessage', { chat_id: chat, text: 'Этот раздел уже подключён. Если это ошибка — напишите Евгению' }); if (admin) await tg(env, 'sendMessage', { chat_id: admin, text: `⚠️ Попытка подключиться к заявкам «${key}» с другого аккаунта: ${f.first_name || ''} @${f.username || '—'}` }); return; }
-  // 28.12.2026: Яна нажала «Старт» 2 раза, и Евгению пришло 2 одинаковых сообщения. Тот же партнёр ещё раз — отвечаем только ему.
-  // Хранилище до минуты может отвечать «пусто», поэтому свежее подключение помним ещё и в кэше
-  const metka = new Request('https://kalmykovgroup.com/__reg/' + key + '/' + chat);
-  let uzhe = old === chat;
-  try { uzhe = uzhe || !!(await caches.default.match(metka)); } catch (e) { /* кэша нет — хватит хранилища */ }
-  if (old !== chat) await env.BOT_KV.put('pchat3:' + key, chat);
-  if (uzhe) { await tg(env, 'sendMessage', { chat_id: chat, text: 'Вы уже подключены, всё работает. Заявки от Kalmykov Group будут приходить сюда' }); return; }
-  try { await caches.default.put(metka, new Response('1', { headers: { 'Cache-Control': 'max-age=300' } })); } catch (e) { /* молча дальше */ }
+  if (old === chat) { await tg(env, 'sendMessage', { chat_id: chat, text: 'Вы уже подключены, всё работает. Заявки от Kalmykov Group будут приходить сюда' }); return; }
+  // 28.12.2026: ссылка подключения видна в открытом коде, и посторонний мог подключиться вместо партнёра и получать телефоны клиентов.
+  // Теперь подключает только Евгений кнопкой. Партнёр нажал «Старт» несколько раз — Евгению один вопрос в 5 минут (повтор помним в кэше)
+  await tg(env, 'sendMessage', { chat_id: chat, text: 'Запрос отправлен. Как только Евгений подтвердит, сюда начнут приходить заявки от Kalmykov Group' });
+  if (!admin || !(await take('reg|' + key + '|' + chat, 1, 300))) return;
+  await tg(env, 'sendMessage', { chat_id: admin, text: `🔴 НУЖЕН ВАШ ОТВЕТ\nК заявкам «${PARTNERS[key].topic}» (${PARTNERS[key].who}) хочет подключиться ${[f.first_name, f.last_name].filter(Boolean).join(' ')}, ${f.username ? '@' + f.username : 'ника нет'}.\nОн будет получать имена и телефоны клиентов. Это ${PARTNERS[key].who}?`,
+    reply_markup: { inline_keyboard: [[{ text: '✅ Да, подключить', callback_data: `rg:${key}:${chat}:y` }, { text: '🚫 Нет, чужой', callback_data: `rg:${key}:${chat}:n` }]] } });
+}
+// ответ Евгения на запрос партнёра. Кнопку может прислать и чужая программа, поэтому проверяем, кто нажал
+async function regOtvet(env, q, data) {
+  const m = /^rg:([a-z]+):(\d+):([yn])$/.exec(data), qc = q.message.chat.id;
+  if (!m || !PARTNERS[m[1]] || !svoy(env, q.from) || !env.BOT_KV) return;
+  const [, key, chat, yn] = m;
+  if (yn === 'n') { await tg(env, 'sendMessage', { chat_id: qc, text: '🚫 Не подключил. Заявки этому человеку не пойдут' }); return; }
+  const old = await env.BOT_KV.get('pchat3:' + key);
+  if (old && old !== chat) { await tg(env, 'sendMessage', { chat_id: qc, text: `Раздел «${PARTNERS[key].topic}» уже подключён к другому аккаунту, ничего не менял. Партнёр сменил аккаунт — напишите Claude` }); return; }
+  await env.BOT_KV.put('pchat3:' + key, chat);
   await tg(env, 'sendMessage', { chat_id: chat, text: 'Готово! Сюда будут приходить заявки от Kalmykov Group с номером и контактом клиента' });
-  if (admin) await tg(env, 'sendMessage', { chat_id: admin, text: `✅ К заявкам «${key}» подключился ${f.first_name || ''} @${f.username || '—'}` });
+  await tg(env, 'sendMessage', { chat_id: qc, text: `✅ Подключил: ${PARTNERS[key].topic}, ${PARTNERS[key].who}` });
 }
 
 // 22.12.2026: язык человека. Украинская ссылка главнее, иначе — что запомнили. env общий на все запросы, поэтому кладём в свою копию
@@ -219,6 +230,15 @@ export async function onRequestPost({ request, env }) {
   if (!env.TG_TOKEN || request.headers.get('x-telegram-bot-api-secret-token') !== await hookSecret(env)) return new Response('no', { status: 403 });
   const up = await request.json();
   try {
+    // 28.12.2026: с одного аккаунта не больше 60 нажатий за 10 минут и 300 в сутки. Иначе один человек съел бы суточный лимит хранилища
+    // (1000 записей), и бот с каналами встали бы до утра. Чужой под именем Евгения прав не получает (zashchita.js)
+    const kto = (up.message || up.callback_query || {}).from;
+    if (kto) {
+      if (kto.is_bot) return new Response('ok');
+      const t = Date.now();
+      if (await chuzhoy(env, kto)) kto.username = '';
+      if (!svoy(env, kto) && (!(await take('bot|' + kto.id + '|' + Math.floor(t / 6e5), 60, 600)) || !(await take('botd|' + kto.id + '|' + Math.floor(t / 864e5), 300, 86400)))) return new Response('ok');
+    }
     // 14.12.2026 (Евгений): любой пост в канале новостей (анонс эфира, ручной пост) — запоминаем время, роботы ждут 2 часа
     if (up.channel_post && env.BOT_KV && env.NEWS_CHANNEL && ('@' + (up.channel_post.chat.username || '')).toLowerCase() === String(env.NEWS_CHANNEL).toLowerCase()) {
       await env.BOT_KV.put('chan:last', String(Date.now()), { expirationTtl: 3 * 86400 });
@@ -226,7 +246,7 @@ export async function onRequestPost({ request, env }) {
     }
     if (up.message) {
       const m = up.message, chat = m.chat.id, text = (m.text || '').trim();
-      if (m.from && env.ADMIN_USERNAME && m.from.username === env.ADMIN_USERNAME && env.BOT_KV) await env.BOT_KV.put('admin', String(chat));
+      if (m.from && env.ADMIN_USERNAME && m.from.username === env.ADMIN_USERNAME && env.BOT_KV && chat === m.from.id && await env.BOT_KV.get('admin') !== String(chat)) await env.BOT_KV.put('admin', String(chat)); // 28.12.2026: только из лички, не из группы
       // 04.12.2026: Евгений присылает PDF платного гайда с подписью «/setfile arenda» — бот запоминает файл
       if ((m.document || m.video) && m.from && (m.from.username === env.ADMIN_USERNAME || OWN.includes((m.from.username || '').toLowerCase())) && /^\/setfile\s+\w+/.test(m.caption || '')) {
         const k = (m.caption.split(/\s+/)[1] || '').toLowerCase();
@@ -368,6 +388,8 @@ export async function onRequestPost({ request, env }) {
         if (u && env.BOT_KV) { if (data === 'lang:ua') u.ua = 1; else delete u.ua; await env.BOT_KV.put('u:' + u.id, JSON.stringify(u)); }
         if (data === 'lang:ua') env.UA = String(qc); else env.UA = '';
         await sendMenu(env, qc);
+      } else if (data.startsWith('rg:')) {
+        await regOtvet(env, q, data);
       } else if (data.startsWith('vs:')) {
         // 16.12.2026: ответ на вопрос о статусе после шпаргалки «Защита → ВНЖ»
         const [, vk, vl] = data.split(':'), a = vnzhStatusA(vk, vl === 'ua' || !!env.UA);
@@ -377,7 +399,7 @@ export async function onRequestPost({ request, env }) {
       } else if (data.startsWith('seg:')) {
         // 03.12.2026: ответ на «Вы сейчас…»
         const seg = data.slice(4), u = await remember(env, q.from, '');
-        if (u && env.BOT_KV) { u.seg = seg; await env.BOT_KV.put('u:' + u.id, JSON.stringify(u)); }
+        if (u && SEGS[seg] && env.BOT_KV) { u.seg = seg; await env.BOT_KV.put('u:' + u.id, JSON.stringify(u)); }
         const a = segAnswer(seg, env.UA ? GUIDES_UA : GUIDES); if (a) await tg(env, 'sendMessage', Object.assign({ chat_id: qc }, a));
       } else if (data.startsWith('buy:')) {
         // 04.12.2026: платный гайд — описание и личная кнопка оплаты. Уже купил — присылаем ещё раз

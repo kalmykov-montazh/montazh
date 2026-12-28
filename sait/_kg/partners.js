@@ -7,6 +7,7 @@
 // ни в ответе бота, ни на странице («от Kalmykov Group», «заявка от Калмыкова», «партнёрская ссылка с пометкой»).
 // Человек просто попадает к специалисту. Номер заявки, источник и «от Kalmykov Group» — только в карточке партнёру/админу и в таблице.
 // Новый партнёр: wat без упоминания Kalmykov Group, ответ бота — общий PL в tg/webhook.js, окошко имя/телефон — waform.js (подключается само)
+import { propusk, chistaya } from './zashchita.js';
 export const PARTNERS = {
   strahovka: {
     prefix: 'СТР', who: 'Анна', topic: 'страхование',
@@ -62,7 +63,7 @@ export const PARTNERS = {
       es: '¡Hola, Dmitry! Me interesa la matriculación / servicios de coche. Solicitud {num}',
     },
   },
-  // 13.12.2026: перевод денег в Испанию — Даниил Лесняков (Telegram @lesnyakov, тел. +380 50 812 91 40, почта lesnyakov33@gmail.com).
+  // 13.12.2026: перевод денег в Испанию — Даниил Лесняков.
   // Заявки через форму kalmykovgroup.com/perevod-deneg/ (functions/p/perevod-zayavka.js) в таблицу «Заявки — Перевод денег в Испанию (Даниил)».
   // ДЕН-1…ДЕН-6 — клиенты, переданные Евгением раньше вручную (внесены в таблицу), поэтому новые идут с ДЕН-7 (start: 6). Подключение к боту: start=reg_perevod
   perevod: {
@@ -76,7 +77,7 @@ export const PARTNERS = {
       es: '¡Hola, Daniil! Me interesa transferir dinero a España. Solicitud {num}',
     },
   },
-  // 13.12.2026: недвижимость в ОАЭ — Яна Арно (Telegram @yana_arno, тел. +380 50 148 38 25, Real Estate Manager Dubai, 2088 Real Estate).
+  // 13.12.2026: недвижимость в ОАЭ — Яна Арно.
   // Заявки через форму kalmykovgroup.com/oae/ (functions/p/oae-zayavka.js) в таблицу «Заявки — Недвижимость в ОАЭ (Яна)». Номер ОАЭ-N с 1.
   // Подключение к боту: start=reg_oae. WhatsApp Яны не подтверждён — на странице только Telegram
   oae: {
@@ -89,7 +90,7 @@ export const PARTNERS = {
       es: '¡Hola, Yana! Me interesa una vivienda en los EAU. Solicitud {num}',
     },
   },
-  // 13.12.2026: мебель на заказ — Владимир Гой (Telegram @Volodymyr_Goy, тел. +380 66 942 29 76, Instagram vgoy.furniture), 5 % с заказа.
+  // 13.12.2026: мебель на заказ — Владимир Гой.
   // Заявки через форму kalmykovgroup.com/mebel/ (functions/p/mebel-zayavka.js) в таблицу «Заявки — Мебель на заказ (Владимир)». Номер МЕБ-N с 1. Бот: start=reg_mebel
   mebel: {
     prefix: 'МЕБ', who: 'Владимир', topic: 'мебель на заказ',
@@ -101,8 +102,7 @@ export const PARTNERS = {
       es: '¡Hola, Vladimir! Me interesan muebles a medida. Solicitud {num}',
     },
   },
-  // 16.12.2026: кондиционеры — Антон Илларионов (AIR-SERVICE, air-service.es, WhatsApp +34 662 614 810, info@air-service.es). 15 % с монтажа,
-  // чистки, обслуживания и ремонта без IVA, оборудования и материалов (договорились 14.12.2026), продажа техники отдельно.
+  // 16.12.2026: кондиционеры — Антон Илларионов
   // Заявки через форму kalmykovgroup.com/kondicionery/ (functions/p/kondicionery-zayavka.js) в таблицу «Заявки — Кондиционеры (Антон)». Номер КОН-N с 1. Бот: start=reg_kondicionery
   kondicionery: {
     prefix: 'КОН', who: 'Антон', topic: 'кондиционеры',
@@ -114,7 +114,7 @@ export const PARTNERS = {
       es: '¡Hola, Anton! Me interesa un aire acondicionado. Solicitud {num}',
     },
   },
-  // 13.12.2026: управление квартирой — Сергей и Кристина (Telegram @Scherk, тел. +7 910 478 9169, сайт ihost.homes), Евгению 10 % их чистой прибыли.
+  // 13.12.2026: управление квартирой — Сергей и Кристина
   // Заявки через форму kalmykovgroup.com/upravlenie/ (functions/p/upravlenie-zayavka.js) в таблицу «Заявки — Управление квартирой (Сергей)». Номер УПР-N с 1. Бот: start=reg_upravlenie
   upravlenie: {
     prefix: 'УПР', who: 'Сергей', topic: 'управление квартирой',
@@ -126,7 +126,7 @@ export const PARTNERS = {
       es: '¡Hola, Sergey! Me interesa la gestión de mi piso. Solicitud {num}',
     },
   },
-  // 21.12.2026: недвижимость — Сергей (Серж, Валенсия и Гандия, WhatsApp +34 643 25 62 58). 10 % с поселения, договорились устно.
+  // 21.12.2026: недвижимость — Сергей.
   // Берёт всех: снять, сдать, купить, продать. Страница и форма /zhile/ (functions/p/zhile-zayavka.js), она на сайте и в рекламе (ключ zhile);
   // ссылки в личку /go/arenda и /go/arenda-s ведут туда же. Прямой номер до заявки не светим (hidden). Номер АР-N с 1. Бот: start=reg_arenda
   arenda: {
@@ -190,6 +190,7 @@ export const PARTNERS = {
     prefix: 'ШК', who: 'Люба', topic: 'школа Españolé',
   },
 };
+chistaya(PARTNERS); // без служебных имён JavaScript
 
 // 24.12.2026: номер читаем и пишем строго (strict). Обычный env.BOT_KV прячет сбой, и в день с исчерпанным лимитом разные клиенты
 // получали бы одинаковый номер. Хранилище не ответило — номер по дате и времени, заявка уходит как обычно
@@ -226,17 +227,24 @@ export const NE_V_TABLICE = '\n🔴 В таблицу заявка НЕ запи
 
 // 21.12.2026: таблица без Google-формы. Скрипт «Школы — заявки» (scripts/shkoly/shkoly_zayavki.gs) сам создаёт таблицу по ключу и ставит новую строку сверху; поле to не шлём — письма не уходят
 const SHEET_SCRIPT = 'https://script.google.com/macros/s/AKfycbx7YqbieDuLXDAb46pAXBXW7zHEKEcT71p8pVZWC10RoXV064SMiTWcc_mOeCq-uI518g/exec';
+// 28.12.2026: вместе со строкой уходит пропуск (zashchita.js), ответ читаем: Google и при ошибке скрипта отвечает «200»
+export async function skriptu(row, env) {
+  try {
+    const r = await fetch(SHEET_SCRIPT, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ ...row, k: await propusk(env) }), redirect: 'follow' });
+    return r.ok && (await r.json()).ok === true;
+  } catch (e) { return false; }
+}
 // строки, которые начинаются с = + - @, таблица приняла бы за формулу — ставим апостроф
-export async function sheetRow(row) {
+export async function sheetRow(row, env) {
   const safe = {};
   for (const k in row) safe[k] = typeof row[k] === 'string' && /^[=+\-@]/.test(row[k]) ? "'" + row[k] : row[k];
-  try { return (await fetch(SHEET_SCRIPT, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(safe), redirect: 'follow' })).ok; } catch (e) { return false; }
+  return skriptu(safe, env);
 }
-export async function logLead(key, num, channel, client, src) {
+export async function logLead(key, num, channel, client, src, env) {
   const p = PARTNERS[key]; if (!p) return;
   if (p.sheet) {
     const i = String(client || '').lastIndexOf(', ');
-    await sheetRow({ school: p.sheetKey || key, schoolName: p.sheet, num, name: i > 0 ? client.slice(0, i) : client, phone: i > 0 ? client.slice(i + 2) : '', how: channel, src: src === 'site' ? 'личка' : src, test: /ТЕСТ$/.test(num) });
+    await sheetRow({ school: p.sheetKey || key, schoolName: p.sheet, num, name: i > 0 ? client.slice(0, i) : client, phone: i > 0 ? client.slice(i + 2) : '', how: channel, src: src === 'site' ? 'личка' : src, test: /ТЕСТ$/.test(num) }, env);
     return;
   }
   if (!p.form) return;

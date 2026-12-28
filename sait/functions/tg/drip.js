@@ -73,6 +73,7 @@ export async function onRequestGet({ env }) {
   do {
     const list = await env.BOT_KV.list({ prefix: 'u:', cursor });
     for (const k of list.keys) {
+      try { // 28.12.2026: сломанная запись одного человека не останавливает рассылку всем
       const u = await env.BOT_KV.get(k.name, 'json');
       if (!u) continue;
       // 03.12.2026: цепочка — день 1 (следующая шпаргалка) и день 3 (предложение по теме)
@@ -131,6 +132,7 @@ export async function onRequestGet({ env }) {
       await env.BOT_KV.put(k.name, JSON.stringify(u));
       if (r.ok) sent++;
       if (sent >= 25) break; // не больше 25 за проход
+      } catch (e) { console.log('drip ' + k.name + ': ' + (e && e.message)); }
     }
     cursor = list.list_complete ? null : list.cursor;
   } while (cursor && sent < 25);

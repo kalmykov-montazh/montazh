@@ -78,7 +78,7 @@ export async function onRequestPost({ params, request, env, waitUntil }) {
   // 21.12.2026: hidden (аренда) — имя «ТЕСТ…» даёт пробу: номер АР-ТЕСТ, строка ПРОБА в таблице, партнёра и админа не будим
   const test = p.hidden && /^тест/i.test(name);
   const { num, povtor } = await nomer(env, key, [phone], test);
-  const zapis = logLead(key, num, 'WhatsApp', client, lang === 'ru' ? src : src + '-' + lang);
+  const zapis = logLead(key, num, 'WhatsApp', client, lang === 'ru' ? src : src + '-' + lang, env);
   if (!p.sheet) await zapis; // скрипт таблицы отвечает несколько секунд — человека не держим
   if (p.hidden && !test && env.BOT_KV) await env.BOT_KV.put(`zayavka:${key}:${num}${povtor ? ':' + Date.now() : ''}`, JSON.stringify({ num, client, src, lang, t: new Date().toISOString() }));
   const n = Promise.all([zapis, test ? null : notifyWa(env, key, num, lang, client, povtor)]);

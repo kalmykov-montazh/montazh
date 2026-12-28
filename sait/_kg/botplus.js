@@ -5,6 +5,7 @@
 // 4) «Нужен живой человек» — уведомление Евгению с контактом
 // 5) «Переслать другу» — своя ссылка ?start=<шпаргалка>_ref<id>, счётчик приглашённых
 // 6) раз в неделю (вс) — 3 новости недели с сайта; пока Евгений не скажет /digest_on, приходит только ему превью
+import { chistaya } from './zashchita.js';
 const SITE = 'https://kalmykovgroup.com';
 const BOT = 'kalmykov_spain_bot';
 
@@ -18,6 +19,7 @@ export const SEGS = {
   learn: { btn: '🎓 Хочу учить испанский', guides: [] },
   car: { btn: '🚙 Везу или покупаю машину', guides: ['shtrafy'] },
 };
+chistaya(SEGS); // без служебных имён JavaScript
 
 // Кнопки партнёров (ссылки через /go/ — со счётчиком переходов)
 const P = {
@@ -59,11 +61,13 @@ const BY_GUIDE = {
   ucheba: ['aip', 'espanole'],
   oshibki: ['yuristy', 'priehal'], oshibkiua: ['yuristy', 'priehal'], shtrafy: ['rastamozhka', 'avto'],
 };
+chistaya(BY_GUIDE); // без служебных имён JavaScript
 // 13.12.2026: после выдачи платного гайда — сообщение «Пригодится по теме» с партнёрами по теме гайда
 export const BY_PAID = {
   arenda: ['razbor', 'zhile'], poisk: ['zhile', 'razbor'], video: ['razbor', 'strahovka'], pervye: ['yuristy', 'bbva', 'strahovka'],
   pokupka: ['ipoteka', 'zhile'], hozyain: ['upravlenie', 'zhile'], ispanskiy: ['espanole', 'aip'], valencia: ['oteli', 'transfer'], fallas: ['oteli', 'transfer'],
 };
+chistaya(BY_PAID); // без служебных имён JavaScript
 // украинские подписи для кнопок под украинскими шпаргалками
 const UA_TXT = { zhile: '🔑 Зняти, здати, купити або продати квартиру', yuristy: '⚖️ Юрист: безкоштовна консультація', priehal: '📗 Гайд «Приїхав до Іспанії»: захист, TIE, банк покроково', razbor: '📝 Розбір договору оренди — 80 €', videogaid: '🎬 Відеогайд «Договір без пасток» — 29 €' };
 const BY_SEG = { rent: ['zhile', 'razbor', 'realty'], buy: ['zhile', 'ipoteka', 'yuristy'], move: ['yuristy', 'priehal', 'rastamozhka', 'diplom'], live: ['yuristy', 'perevodchik', 'iberdrola', 'bbva'], trip: ['oteli', 'avto', 'esim'],

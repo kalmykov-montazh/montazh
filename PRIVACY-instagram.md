@@ -10,6 +10,6 @@ kalmykov-bot is a private tool used only by Ievgen Kalmykov (Kalmykov Group, Val
 
 **Storage.** The tool stores only technical identifiers of comments it has already processed. No profiles or personal databases are created.
 
-**Data deletion.** To request deletion of any data related to you, write a direct message to @kalmykov.rieltor.valencia on Instagram or email evgeniy03091982@gmail.com. Requests are handled within 30 days.
+**Data deletion.** To request deletion of any data related to you, write a direct message to @kalmykov.rieltor.valencia on Instagram or email hola@kalmykovgroup.com. Requests are handled within 30 days.
 
-**Contact:** evgeniy03091982@gmail.com
+**Contact:** hola@kalmykovgroup.com

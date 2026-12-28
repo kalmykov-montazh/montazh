@@ -5,6 +5,7 @@ const H = 'hola@kalmykovgroup.com'; let T = 1e12, sent, label, props, box, alias
 const D = class extends Date { static now() { return T; } };
 const c = vm.createContext({ console: { log() {}, error() {} }, Date: D,
   PropertiesService: { getScriptProperties: () => ({ getProperty: k => props[k] ?? null, setProperty: (k, v) => { props[k] = v; }, deleteProperty: k => { delete props[k]; } }) },
+  CacheService: { getScriptCache: () => ({ get: () => null, put() {} }) },
   GmailApp: { getAliases: () => alias, getUserLabelByName: () => label ? { deleteLabel() { label = false; } } : null, createLabel: () => { label = true; },
     sendEmail: (to, s, b, o = {}) => sent.push({ to, s, o }), search: () => box } });
 vm.runInContext(fs.readFileSync(R + '/scripts/zayavki/pochta_hola.gs', 'utf8') + fs.readFileSync(R + '/scripts/zayavki/storozh_hola.gs', 'utf8'), c);

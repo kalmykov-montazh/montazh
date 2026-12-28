@@ -35,6 +35,7 @@ jobs:
           IFS=';' read -ra ps <<< "$P"; : > all.txt
           for p in "${ps[@]}"; do rclone copyto "montazh:$p" f.txt || { echo "::error::нет $p"; continue; }
             echo "##### $p" >> all.txt; grep -nE -C "$C" -- "$R" f.txt >> all.txt || echo "(нет совпадений)" >> all.txt; done
+          python3 "$GITHUB_WORKSPACE/tools/skryt.py" all.txt  # 28.12.2026: журнал видят все
           python3 - <<'PY'
           t = open('all.txt', encoding='utf-8', errors='replace').read().replace('%', '%25').replace('\r', '').replace('\n', '%0A')
           for i in range(0, min(len(t), 30000), 3000):

@@ -4,6 +4,7 @@
 // клики одного человека по той же ссылке в течение 30 минут в счётчик не пишутся.
 // Переход к партнёру при этом работает всегда, счётчик пишется в фоне (waitUntil).
 
+import { adres } from './zashchita.js';
 import { schetPlus } from './schet.js'; // 26.12.2026: счётчики в D1, а не в KV
 
 // Роботы и программы: поисковики, превью соцсетей и мессенджеров, нейросети, скрипты, антивирусные сканеры
@@ -99,8 +100,7 @@ export function podozritelno(request) {
 
 export function clientIp(request) {
   // сайт идёт через хостинг NetX: настоящий адрес — первый в X-Forwarded-For
-  const xff = (request.headers.get('x-forwarded-for') || '').split(',')[0].trim();
-  return xff || request.headers.get('cf-connecting-ip') || '';
+  return adres(request); // 28.12.2026: заголовку x-forwarded-for верим только от нашего сервера
 }
 
 // Один человек + одна ссылка = один клик за 30 минут. Память — в самом обработчике и в кэше Cloudflare

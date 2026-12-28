@@ -1,5 +1,5 @@
 // /p/zhile-zayavka — форма «Снять, сдать, купить или продать квартиру» (Сергей, WhatsApp +34 643 25 62 58), 21.12.2026.
-// Решение Евгения 21.12.2026: Сергей берёт всех (снять, сдать, купить, продать), 10 % с поселения. Страница /zhile/, 5 плашек.
+// Решение Евгения 21.12.2026: Сергей берёт всех (снять, сдать, купить, продать). Страница /zhile/, 5 плашек.
 // Номер АР-N (общий со ссылкой в личку /go/arenda, /go/arenda-s) → таблица «Заявки — Аренда (Сергей)» → карточка Сергею в бот + копия админу + копия в BOT_KV.
 // Клиент связку с Kalmykov Group не видит (правило 26.11.2026). Имя на «ТЕСТ» — АР-ТЕСТ, только админу.
 import { PARTNERS, nomer, kartochka, sheetRow, NE_DOSHLO, NE_V_TABLICE } from '../../_kg/partners.js';
@@ -37,7 +37,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
     method: 'POST', headers: { 'content-type': 'application/json' },
     body: JSON.stringify({ chat_id: chat, text, reply_markup: { inline_keyboard: kb } }),
   }).then(r => r.ok).catch(() => false);
-  const log = sheetRow({ school: KEY, schoolName: p.sheet, num, name, phone, how: howFull, goal: svc.join(', '), note: sum + (note ? '. ' + note : ''), src, test });
+  const log = sheetRow({ school: KEY, schoolName: p.sheet, num, name, phone, how: howFull, goal: svc.join(', '), note: sum + (note ? '. ' + note : ''), src, test }, env);
   const notify = (async () => {
     const inTab = await log;
     if (!env.TG_TOKEN || !env.BOT_KV) return;

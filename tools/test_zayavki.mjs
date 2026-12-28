@@ -7,10 +7,10 @@ fs.cpSync(S + '/functions', D + '/functions', { recursive: true }); fs.cpSync(S 
 globalThis.crypto ??= wc;
 const bad = []; const ok = (c, t) => { if (!c) bad.push(t); };
 const { PARTNERS, nextNumber, nomer } = await import(D + '/_kg/partners.js');
-let tgc = [], tab = 0, partnerOk = true, tabOk = true;
+const propuska = []; let tgc = [], tab = 0, partnerOk = true, tabOk = true;
 globalThis.fetch = async (u, o = {}) => { u = String(u);
   if (u.includes('api.telegram.org')) { const b = JSON.parse(o.body); tgc.push(b); const good = String(b.chat_id) !== 'P' || partnerOk; return new Response(JSON.stringify({ ok: good, result: {} }), { status: good ? 200 : 403 }); }
-  if (u.includes('docs.google.com') || u.includes('script.google.com')) { tab++; return new Response('', { status: tabOk ? 200 : 500 }); }
+  if (u.includes('docs.google.com') || u.includes('script.google.com')) { tab++; if (u.includes('script.google')) { propuska.push(JSON.parse(o.body).k); return new Response(tabOk ? '{"ok":true}' : '<html>Ошибка скрипта</html>'); } return new Response('', { status: tabOk ? 200 : 500 }); }
   return new Response('{}'); };
 const kv = fail => { const m = new Map([['admin', 'A'], ...Object.keys(PARTNERS).map(k => ['pchat3:' + k, 'P'])]);
   return { get: async (k, t) => { const v = m.get(k); return v == null ? null : t === 'json' ? JSON.parse(v) : v; }, put: async (k, v) => { if (fail) throw new Error('KV put() limit exceeded'); m.set(k, v); }, delete: async () => {}, list: async () => ({ keys: [], list_complete: true }) }; };
@@ -52,11 +52,18 @@ partnerOk = false; await run(W.onRequestPost, upd, false); ok(admin().includes('
   ok(x.num === y.num && y.povtor && !z.povtor && !q.povtor && !w.povtor, 'nomer: ' + JSON.stringify([x, y, z, q, w]));
   const K = await import(D + '/functions/p/[key].js'), kk = kv(false), wa = async () => { tgc = []; const w = []; const r = await K.onRequestPost({ params: { key: 'yuristy-wa' }, request: new Request('https://kalmykovgroup.com/p/x', { method: 'POST', body: JSON.stringify({ name: 'Проверка', phone: '+34600000000' }) }), env: { TG_TOKEN: 'T', BOT_KV: kk }, waitUntil: p => w.push(p) }); await Promise.all(w); return [(await r.json()).url, tgc[0].text]; };
   const u1 = await wa(), u2 = await wa(); ok(u1[0] === u2[0] && u2[1].startsWith('🔁'), 'кнопка WhatsApp: повтор не узнан'); }
-// 28.12.2026: партнёр нажал «Старт» 2 раза — Евгению одно сообщение, подключение на месте; чужой аккаунт не перехватывает и виден Евгению
-{ partnerOk = tabOk = true; const kvv = kv(false); await kvv.put('pchat3:oae', '');
-  const reg = async id => { tgc = []; await W.onRequestPost({ request: new Request('https://kalmykovgroup.com/tg/webhook', { method: 'POST', headers: { 'x-telegram-bot-api-secret-token': sec }, body: JSON.stringify({ update_id: id, message: { message_id: 1, text: '/start reg_oae', chat: { id, type: 'private' }, from: { id, first_name: 'П' + id, username: 'p' + id } } }) }), env: { TG_TOKEN: 'T', BOT_KV: kvv }, params: {}, waitUntil: () => {} }); return { a: admin(), p: tgc.filter(b => String(b.chat_id) === String(id)).map(b => b.text).join() }; };
-  const r1 = await reg(71), r2 = await reg(71), r3 = await reg(72);
-  ok(r1.a.includes('подключился') && r1.p.includes('Готово'), 'партнёр подключился, Евгений не узнал');
-  ok(!r2.a && r2.p.includes('уже подключены'), 'повторный «Старт» партнёра: Евгению снова сообщение: ' + r2.a);
-  ok(r3.a.includes('с другого аккаунта') && r3.p.includes('уже подключён') && await kvv.get('pchat3:oae') === '71', 'чужой аккаунт перехватил заявки партнёра'); }
+// 28.12.2026: партнёра подключает только Евгений кнопкой; посторонний (или чужой под именем Евгения) подтвердить не может; чужой аккаунт не перехватывает
+{ partnerOk = tabOk = true; const kvv = kv(false); await kvv.put('admin', '900'); await kvv.put('pchat3:oae', '');
+  const post = async up => { tgc = []; await W.onRequestPost({ request: new Request('https://kalmykovgroup.com/tg/webhook', { method: 'POST', headers: { 'x-telegram-bot-api-secret-token': sec }, body: JSON.stringify({ update_id: 1, ...up }) }), env: { TG_TOKEN: 'T', BOT_KV: kvv, ADMIN_USERNAME: 'Kalmykov_broker' }, params: {}, waitUntil: () => {} }); const svoi = tgc, to = id => svoi.filter(b => String(b.chat_id) === String(id)); return { a: to(900).map(b => b.text).join('\n'), kn: JSON.stringify(to(900).map(b => b.reply_markup || 0)), to: id => to(id).map(b => b.text).join('\n') }; };
+  const reg = id => post({ message: { message_id: 1, text: '/start reg_oae', chat: { id, type: 'private' }, from: { id, first_name: 'П' + id, username: 'p' + id } } });
+  const zhmu = (id, username, data) => post({ callback_query: { id: '1', from: { id, username, first_name: 'x' }, data, message: { chat: { id } } } });
+  const r1 = await reg(71); ok(r1.a.includes('НУЖЕН ВАШ ОТВЕТ') && r1.kn.includes('rg:oae:71:y') && r1.to(71).includes('подтвердит') && !await kvv.get('pchat3:oae'), 'партнёр подключился без «да» Евгения');
+  await zhmu(71, 'p71', 'rg:oae:71:y'); ok(!await kvv.get('pchat3:oae'), 'партнёр подтвердил себя сам');
+  await zhmu(666, 'Kalmykov_broker', 'rg:oae:666:y'); ok(!await kvv.get('pchat3:oae'), 'чужой под именем Евгения подключил себя');
+  const n = await zhmu(900, 'Kalmykov_broker', 'rg:oae:71:n'); ok(n.a.includes('Не подключил') && !await kvv.get('pchat3:oae'), 'ответ «нет» не сработал');
+  const y = await zhmu(900, 'Kalmykov_broker', 'rg:oae:71:y'); ok(await kvv.get('pchat3:oae') === '71' && y.to(71).includes('Готово') && y.a.includes('Подключил'), 'ответ «да» не подключил партнёра');
+  const r2 = await reg(71), r3 = await reg(72); ok(!r2.a && r2.to(71).includes('уже подключены'), 'повторный «Старт» партнёра: Евгению снова сообщение: ' + r2.a);
+  ok(r3.a.includes('с другого аккаунта') && r3.to(72).includes('уже подключён') && await kvv.get('pchat3:oae') === '71', 'чужой аккаунт перехватил заявки партнёра');
+  const z = await zhmu(900, 'Kalmykov_broker', 'rg:oae:72:y'); ok(await kvv.get('pchat3:oae') === '71' && z.a.includes('ничего не менял'), 'второй «да» заменил партнёра'); }
+ok(propuska.length > 20 && propuska.every(x => /^[0-9a-f]{64}$/.test(x)), 'заявка ушла в скрипт Google без пропуска');
 console.log(bad.length ? '❌ ' + bad.join('\n❌ ') : 'Заявки: ' + files.length + ' форм и бот, всё доходит'); process.exit(bad.length ? 1 : 0);

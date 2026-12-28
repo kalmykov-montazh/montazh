@@ -1,3 +1,4 @@
+import { take, adres } from '../_kg/zashchita.js';
 import { kvSchet } from '../_kg/schet.js'; // 26.12.2026: счётчики кликов читаются из D1
 // 11.12.2026: страховка от лимита Cloudflare KV (бесплатно 1000 записей и 100 000 чтений в сутки).
 // Если лимит кончился или хранилище сбоит, бот, ссылки /go/ и заявки партнёрам продолжают работать:
@@ -22,31 +23,31 @@ function safeKV(kv) {
 const PAUZA = { '/tg/news-sync': 20, '/tg/econ-sync': 20, '/tg/drip': 20, '/tg/bilet-cena': 20, '/tg/setup': 600 };
 const ZAYAVKA = /^\/p\/[a-z-]+-zayavka\/?$/;
 const HOUR = 3600;
-async function take(id, max, ttl) { // true — ещё можно
+async function signal(env, text) {
   try {
-    const c = caches.default, key = new Request('https://kalmykovgroup.com/__lim/' + encodeURIComponent(id));
-    const r = await c.match(key); const n = r ? parseInt(await r.text(), 10) || 0 : 0;
-    if (n >= max) return false;
-    await c.put(key, new Response(String(n + 1), { headers: { 'Cache-Control': 'max-age=' + ttl } }));
-  } catch (e) { /* кэша нет — пропускаем, сайт важнее */ }
-  return true;
+    const admin = await env.BOT_KV.get('admin');
+    if (admin) await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: admin, text }) });
+  } catch (e) { /* сигнал не главное */ }
 }
-export async function stopLimit(request) {
+export async function stopLimit(request, env) {
   const p = new URL(request.url).pathname.replace(/\/$/, '');
   if (PAUZA[p]) {
     const s = PAUZA[p], w = Math.floor(Date.now() / 1000 / s);
     if (!(await take('srv|' + p + '|' + w, 1, s))) return new Response('рано', { status: 429, headers: { 'Retry-After': String(s), 'Cache-Control': 'no-store' } });
   } else if (request.method === 'POST' && ZAYAVKA.test(p)) {
-    const ip = (request.headers.get('x-forwarded-for') || '').split(',')[0].trim() || request.headers.get('cf-connecting-ip') || '';
+    const ip = adres(request);
     const h = Math.floor(Date.now() / 1000 / HOUR);
-    if (!(await take('z|' + ip + '|' + h, 6, HOUR)) || !(await take('zall|' + h, 60, HOUR)))
+    const svoi = await take('z|' + ip + '|' + h, 6, HOUR), vse = svoi && await take('zall|' + h, 60, HOUR);
+    // 28.12.2026: общий предел выбран — Евгению один сигнал в час, иначе настоящие заявки терялись бы молча
+    if (svoi && !vse && await take('zsig|' + h, 1, HOUR)) await signal(env, '🔴 ФОРМЫ САЙТА ЗАВАЛИВАЮТ ЗАЯВКАМИ\nЗа час больше 60 заявок, новые до конца часа не принимаются. Напишите Claude: «проверь атаку на формы»');
+    if (!svoi || !vse)
       return new Response(JSON.stringify({ error: 'limit' }), { status: 429, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
   }
   return null;
 }
 
 export async function onRequest(context) {
-  const stop = await stopLimit(context.request);
+  const stop = await stopLimit(context.request, context.env);
   if (stop) return stop;
   try { if (context.env && context.env.BOT_KV && !context.env.BOT_KV.__safe) context.env.BOT_KV = kvSchet(safeKV(context.env.BOT_KV), context.env.STAT_DB); } catch (e) { /* env только для чтения — работаем как раньше */ }
   return context.next();

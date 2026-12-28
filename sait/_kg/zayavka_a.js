@@ -34,7 +34,7 @@ export async function zayavka({ request, env, waitUntil }, o) {
     method: 'POST', headers: { 'content-type': 'application/json' },
     body: JSON.stringify({ chat_id: chat, text, reply_markup: { inline_keyboard: kb } }),
   }).then(r => r.ok).catch(() => false);
-  const log = sheetRow({ school: p.sheetKey, schoolName: p.sheet, num, name, phone, how: howFull, goal: o.topic + ': ' + svc.join(', '), note: sum + (note ? '. ' + note : ''), src, test });
+  const log = sheetRow({ school: p.sheetKey, schoolName: p.sheet, num, name, phone, how: howFull, goal: o.topic + ': ' + svc.join(', '), note: sum + (note ? '. ' + note : ''), src, test }, env);
   const notify = (async () => {
     const inTab = await log;
     if (!env.TG_TOKEN || !env.BOT_KV) return;

@@ -28,26 +28,44 @@ function sheetFor_(school, schoolName) {
 // иначе посторонний мог бы слать письма от нашего имени кому угодно. Новая школа — дописать сюда и в shkola-zayavka.js.
 var ADRESA = { aip: 'reservas@aipidiomas.es', euroace: 'escuela@euroace.net', espanole: 'liuba@ihvalencia.com' };
 
+// 28.12.2026 ЗАЩИТА. Адрес скрипта виден в открытом коде. Заявку принимаем только с пропуском, который присылает наш сайт (sait/_kg/zashchita.js).
+// Пропуск запоминается сам с первой заявки. Сменили ключ бота @kalmykov_spain_bot — запустить propusk_zanovo и сразу отправить пробную заявку «ТЕСТ».
+function propusk_(k) {
+  var P = PropertiesService.getScriptProperties(), nash = P.getProperty('propusk');
+  if (!/^[0-9a-f]{64}$/.test(String(k || ''))) return false;
+  if (!nash) { P.setProperty('propusk', String(k)); return true; }
+  return nash === String(k);
+}
+function propusk_zanovo() { PropertiesService.getScriptProperties().deleteProperty('propusk'); }
+// текст, похожий на формулу, таблица выполнила бы и отдала чужие данные наружу — пишем его как обычный текст
+function tekst_(v) { return typeof v === 'string' && /^[=+\-@\t]/.test(v) ? "'" + v : v; }
+// студент стоит в копии письма: через поле «Комментарий» мошенник мог бы разослать свою ссылку от нашего имени
+function bezSsylok_(v) {
+  return String(v || '').replace(/(https?:\/\/|www\.)\S+/gi, '[enlace]')
+    .replace(/(^|[^@\w.-])((?:[a-z0-9-]+\.)+(?:com|net|org|info|ru|ua|es|io|me|xyz|top|site|online|link|click|shop|app|dev|pro|biz|cc|ly|gl)(?:\/\S*)?)(?![\w@])/gi, '$1[enlace]');
+}
+
 function doPost(e) {
   var d = JSON.parse(e.postData.contents || '{}');
+  if (!propusk_(d.k)) return ContentService.createTextOutput(JSON.stringify({ ok: false, error: 'propusk' })).setMimeType(ContentService.MimeType.JSON);
   var lock = LockService.getScriptLock(); lock.waitLock(20000);
   try {
     var sh = sheetFor_(d.school, d.schoolName);
     var row = [new Date(), d.num, d.name, d.born, d.mail, d.phone, d.how, d.goal, d.note, d.src, d.test ? 'ПРОБА' : 'Новый', '', ''];
     sh.insertRowAfter(1);
-    sh.getRange(2, 1, 1, row.length).setValues([row]);
+    sh.getRange(2, 1, 1, row.length).setValues([row.map(tekst_)]);
     var nov = row.slice(0, 10).concat(['', '', '']), povtor = false; // 28.12.2026: тот же человек ещё раз — дописываем в его строку (povtor.gs)
     try { povtor = slitPovtor_(sh, 2, nov); } catch (err) { console.error('повтор: ' + err); }
     if (!d.test && d.to && ADRESA[d.school]) {
       var body = (povtor ? 'Hola:\n\nEste estudiante ya os había escrito y ha completado su solicitud. Es la misma persona, con el mismo número.\n\n' : 'Hola:\n\nOs enviamos un nuevo estudiante de Kalmykov Group.\n\n') +
         'Solicitud: ' + d.num + '\n' +
-        'Nombre: ' + d.name + '\n' +
+        'Nombre: ' + bezSsylok_(d.name) + '\n' +
         (d.born ? 'Fecha de nacimiento: ' + d.born + '\n' : '') +
         (d.mail ? 'Email: ' + d.mail + '\n' : '') +
-        (d.phone ? 'Teléfono: ' + d.phone + '\n' : '') +
+        (d.phone ? 'Teléfono: ' + String(d.phone).replace(/^'/, '') + '\n' : '') +
         (d.how ? 'Contacto preferido: ' + d.how + '\n' : '') +
         (d.goal ? 'Objetivo: ' + d.goal + '\n' : '') +
-        (d.note ? 'Comentario: ' + d.note + '\n' : '') +
+        (d.note ? 'Comentario: ' + bezSsylok_(d.note) + '\n' : '') +
         '\nEl estudiante está en copia. Por favor, contactad con él y actualizad su estado en la tabla compartida.\n\n' +
         'Un saludo,\nKalmykov Group\nhola@kalmykovgroup.com';
       var opt = { name: 'Kalmykov Group' };
@@ -60,5 +78,5 @@ function doPost(e) {
 
 // Запустить один раз вручную из редактора — даст разрешения (таблицы, почта) и создаст пробную строку AIP.
 function proba() {
-  doPost({ postData: { contents: JSON.stringify({ school: 'aip', schoolName: 'AIP Language Institute', num: 'ШК-ТЕСТ', name: 'ТЕСТ проба', test: true }) } });
+  doPost({ postData: { contents: JSON.stringify({ k: PropertiesService.getScriptProperties().getProperty('propusk'), school: 'aip', schoolName: 'AIP Language Institute', num: 'ШК-ТЕСТ', name: 'ТЕСТ проба', test: true }) } });
 }

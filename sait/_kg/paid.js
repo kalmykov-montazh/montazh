@@ -1,3 +1,4 @@
+import { chistaya } from './zashchita.js';
 import { toUa } from './ua.js'; // 22.12.2026
 import { paidRows } from './botplus.js'; // 13.12.2026
 // STRIPE_WHSEC вписан Евгением 04.12.2026 20:35
@@ -297,6 +298,7 @@ export const PAID = {
     file: 'Guia-Canje-carnet-de-conducir-2027-Kalmykov-Group.pdf',
   },
 };
+chistaya(PAID); // без служебных имён JavaScript
 
 // Все ключи файлов, которые можно загрузить через /setfile
 // wait: новый файл ещё не в продаже, но /setfile его уже принимает (24.12.2026). Загрузили — перенести ключ в files
