@@ -1,30 +1,25 @@
-updated: 2026-12-27
-title: Spain weather and flights 27 to 29 December: strong wind, snow, fog and possible DANA
-description: A cold front brings strong wind and mountain snow on 27 December, with fog and a possible DANA to follow. How to protect your flight or drive.
+updated: 2026-12-28
+title: Spain New Year weather 2027: rain and snow in the north from 30 December, DANA ruled out
+description: Spain's forecaster no longer expects a DANA. Atlantic fronts bring rain and mountain snow to the north from 30 December to 3 January.
 date: 2026-12-26
 tema: Travel
 kind: news
-cta: flights, hotels, car
+cta: car, hotels, claim
 ---
-A cold front is crossing northern Spain today, Sunday 27 December, bringing strong wind, colder afternoons and mountain snow. If you are flying, check your flight status in the airline's app before you set off, and if your connection is tight, ask the airline about a later or alternative flight. Drivers heading over high ground should leave in daylight, allow extra time or move the journey to a train where one serves the route.
+The weather outlook for New Year travel in Spain has changed. AEMET, the state forecaster, has dropped the DANA storm it was watching for 28 and 29 December, and now expects Atlantic fronts from Wednesday 30 December to Sunday 3 January. This matters if you are flying into the north or driving over the mountains. If your dates are flexible, make the long drive on Tuesday 29, or book a night near your departure point so that you are not crossing a mountain pass in a hurry.
 
-AEMET, the state weather agency, has orange wind and sea warnings for 27 and 28 December covering parts of Tarragona, Castellón, Girona and Menorca. Gusts of up to 100 km/h are forecast inland in Tarragona and Castellón today, and waves off the Girona coast could be very high. The Ebro valley, the Pyrenees and the northern Balearics are also exposed to very strong gusts. If you have a ferry or a coastal drive planned there, confirm it with the operator and be ready to change the time.
+Monday and Tuesday look fairly settled, with some light rain in the far north and the Balearics. Fog is the main nuisance inland on Monday, especially in parts of Castilla y León, so allow extra time for an early drive to the airport.
 
-Snow is expected from roughly 1,100 to 1,400 metres in the north. Frost and patches of fog can affect inland areas, and Zamora province has a fog warning until midday on Monday 28 December.
-
-The outlook for Monday 28 and Tuesday 29 December is less certain. AEMET is watching for a possible DANA, an isolated area of low pressure at high altitude that can bring intense rain, so look at the forecast again each morning.
+On Wednesday rain reaches Galicia, the Cantabrian coast and the western Pyrenees, with snow in the mountains. New Year's Eve stays wet in the north, and strong westerly winds are expected in Galicia and along the Cantabrian coast. Rain there could be heavy at times on New Year's Day, when it also turns colder and snow can fall lower down. The forecast for these later days may still change.
 
 ## What it means for you
 
-If your flight is cancelled, the airline must offer you a refund or another way to reach your destination. While you wait for a replacement flight, it should also provide meals and, if you have to stay overnight, a hotel. Keep your receipts if you end up paying yourself.
+Check AEMET warnings and your flight status on the morning you travel. If you are hiring a car, ask about snow chains before heading into the Pyrenees or the Cantabrian mountains, and look at the road situation before you set off.
 
-Cash compensation is usually not due when bad weather is the real cause, although your right to assistance still applies. Ask the airline to confirm the reason in writing. Our guide to [flight delay compensation in Spain](/en/guides/flight-delay-compensation-spain) explains when a payment is possible.
-
-If you book your own hotel or train, check the cancellation terms first, because forecasts and timetables can change within hours
+If bad weather delays or cancels your flight, the airline usually does not owe cash compensation, but under EU rules it still has to look after you with meals, a hotel if you are stranded overnight, and another flight or a refund if yours is cancelled. Keep your receipts. Our [guide to flight delay compensation in Spain](/en/guides/flight-delay-compensation-spain) explains when money is due
 
 Sources:
-[Estrella Digital, AEMET orange warnings and possible DANA](https://www.estrelladigital.es/espana/aemet-aviso-naranja-viento-100-kmh-nieve-dana-nochevieja-zonas-afectadas/20261226094015455702.html)
-[Ecoticias, weather in Spain on 27 December](https://www.ecoticias.com/medio-ambiente/el-tiempo-hoy-domingo-27-diciembre-2026-aemet)
-[DxT Adaptado, wind and frost on 27 December](https://dxtadaptado.com/aemet-frio-viento-domingo-27-diciembre-pirineos-sanabria/)
-[Zamora fog warning](https://www.za49.es/provincia/no-ve-cien-metros-niebla-engelante-pone-aviso-meseta-zamora-hasta-mediodia_1_6146173.html)
-[Your Europe on air passenger rights](https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm)
+- [Estrella Digital: AEMET rules out the DANA](https://www.estrelladigital.es/espana/aemet-descarta-dana-nieblas-heladas-lluvia-nochevieja-ano-nuevo/20261228064500455764.html)
+- [Público: forecast for New Year's Eve and New Year's Day](https://www.publico.es/sociedad/llovera-nochevieja-ano-nuevo-esto-dice-prevision.html)
+- [OKDiario: rain, snow and wind before New Year's Eve](https://okdiario.com/sociedad/aemet-avisa-nuevo-cambio-tiempo-espana-llegan-lluvias-fuertes-nieve-viento-antes-nochevieja-21475983)
+- [Ecoticias: weather on Monday 28 December](https://www.ecoticias.com/medio-ambiente/tiempo-lunes-28-diciembre-2026-espana)

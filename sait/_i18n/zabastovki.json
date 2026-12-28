@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27",
+ "checked": "2026-12-28",
  "list": [
   {
    "id": "barcelona-security",
@@ -68,9 +68,10 @@
    "where_es": "Aeropuerto de Madrid-Barajas",
    "who_en": "Baggage system maintenance staff (Outsmart, called by ASC), open-ended",
    "who_es": "Personal de mantenimiento del sistema de equipajes (Outsmart, convoca ASC), indefinida",
-   "note_en": "Stoppages are called on Mondays, Thursdays, Fridays, Saturdays and Sundays in short time slots, and reports differ on the exact hours. Checked bags may arrive late. Minimum service is 50%, set until 31 January 2027",
-   "note_es": "Hay paros convocados los lunes, jueves, viernes, sábados y domingos en franjas horarias cortas, y las informaciones difieren sobre los horarios exactos. Las maletas facturadas pueden llegar tarde. Los servicios mínimos son del 50 %, fijados hasta el 31 de enero de 2027",
+   "note_en": "Stoppages are called on Mondays, Thursdays, Fridays, Saturdays and Sundays from 6:00 to 7:00, from 14:00 to 15:00 and from 22:00 to 23:00. Checked bags may arrive late. Minimum services are set until 31 January 2027",
+   "note_es": "Hay paros convocados los lunes, jueves, viernes, sábados y domingos de 6:00 a 7:00, de 14:00 a 15:00 y de 22:00 a 23:00. Las maletas facturadas pueden llegar tarde. Los servicios mínimos están fijados hasta el 31 de enero de 2027",
    "src": [
+    "https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/2026/60_26-12-11%20--Resoluci%C3%B3n%20OUTSMART%20-SATE-MAD_vi.pdf",
     "https://reclamea.com/guias/huelga-barajas/",
     "https://reclamea.com/guias/huelga-vuelo-indemnizacion/",
     "https://www.aeropuertosenred.com/noticias/aeropuerto-barcelona/las-huelgas-que-afectan-a-los-aeropuertos-espanoles-esta-navidad/",
@@ -108,7 +109,8 @@
     "https://capital.es/actualidad/los-sindicatos-anuncian-una-huelga-indefinida-del-transporte-desde-el-15-de-enero-y-ccoo-cancela-los-paros-de-diciembre/242941",
     "https://transporte3.com/noticia/25006-jubilacion-anticipada-de-los-conductores-profesionales-huelga-indefinida-hasta-conseguir-los-coeficientes-reductores/",
     "https://www.pressdigital.es/articulo/economia/2026-12-16/6134535-transportistas-cancelan-huelga-23-24-diciembre-convocan-otra-indefinida-desde-15-enero",
-    "https://talent24h.okdiario.com/los-sindicatos-desconvocan-la-huelga-de-transporte-de-navidad-y-preparan-un-paro-indefinido-para-el-15-de-enero/"
+    "https://talent24h.okdiario.com/los-sindicatos-desconvocan-la-huelga-de-transporte-de-navidad-y-preparan-un-paro-indefinido-para-el-15-de-enero/",
+    "https://www.65ymas.com/economia/pensiones/transportistas-convocan-huelga-indefinida-15-enero-por-jubilacion-anticipada_88612_102.html"
    ]
   },
   {
