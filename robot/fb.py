@@ -46,7 +46,7 @@ def _publish(page, j, folder):
             warm_up(page, short=True)
     else:
         warm_up(page, short=False, profile=random.random() < 0.3)
-    page.goto('https://www.facebook.com/reels/create', wait_until='domcontentloaded')
+    _open_create(page)
     pause(3, 6) if style == 'быстро' else pause(5, 12)
     _upload_video(page, video)
     _wait_uploaded(page)
@@ -89,6 +89,24 @@ def _publish(page, j, folder):
     pause(15, 25)
     _debug(page, f"после планирования {folder.name[:30]}")
     _verify(page, text.split('\n')[0][:40], j['time_set'])
+
+def _open_create(page):
+    """28.12.2026: Facebook отдал «Sorry, something went wrong» и рилс 335 не вышел. Пробуем до 4 раз с паузой 1–2 мин.
+    До загрузки видео ещё ничего не сделано, поэтому повтор дубля не даёт."""
+    why = ''
+    for n in range(4):
+        try:
+            page.goto('https://www.facebook.com/reels/create', wait_until='domcontentloaded')
+            t = page.inner_text('body')[:600]
+            if 'something went wrong' not in t.lower():
+                return
+            why = 'страница «Sorry, something went wrong»'
+        except Exception as e:
+            why = str(e).splitlines()[0][:100] if str(e) else type(e).__name__
+        if n < 3:
+            log(f"FB не открылся ({why}) — попробую ещё раз ({n + 2} из 4)")
+            time.sleep(random.uniform(60, 120))
+    raise RuntimeError(f'Facebook не открылся: {why}')
 
 def _distract(page, stop_at, here):
     """«Отвлёкся» на 2–6 минут, иногда при этом мышь чуть уходит в сторону."""

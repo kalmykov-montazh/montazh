@@ -347,7 +347,9 @@ def run_jobs():
                     job.rename(job.with_suffix('.error'))
                     try:
                         if j.get('platform') == 'fbtext': textposts.mark(j, 'ошибка')
-                        else: planner.mark(j, 'ошибка')
+                        else:
+                            planner.mark(j, 'ошибка')
+                            planner.mark_closed(j, 'Facebook не открылся' in str(e))   # 28.12.2026: повтор в тот же день
                     except Exception: pass
                     log(f"ОШИБКА {job.name}: {str(e).splitlines()[0][:200]}")
                     # текст не ушёл (остался в очереди) — сам ставлю повтор через 20–30 минут, до 2 раз

@@ -278,6 +278,10 @@ def plan():
                     continue
             except Exception:
                 pass
+            t = _same_day(prev, name, now)        # 28.12.2026: Facebook не открылся — повтор сегодня же
+            if t:
+                _place(p, busy, name, now.date(), _slot_index(now.date(), t), t, now, prev)
+                continue
         while True:
             free = [(i, t) for i, t in enumerate(_slots(day)) if (day.isoformat(), i) not in busy and
                     datetime.datetime.combine(day, datetime.time(*map(int, t.split(':')))) >= earliest]
@@ -286,6 +290,32 @@ def plan():
             day += datetime.timedelta(days=1)
         _place(p, busy, name, day, si, t, now, prev)
     _save(p)
+
+def mark_closed(j, closed):
+    p = _load()
+    if j['folder'] in p:
+        p[j['folder']]['не_открылся'] = bool(closed)
+        _save(p)
+
+def _same_day(prev, name, now):
+    """28.12.2026: рилс не вышел, потому что Facebook не открылся (видео ещё не загружали, дубля не будет).
+    Раньше он уезжал на первый свободный день, 335-й с 28.12 на 01.01. Теперь — сегодня, через 30+ минут,
+    не ближе 35 минут к другим заданиям дня и не позже 22:40. Нет места — None, дальше как раньше."""
+    try:
+        if not prev.get('не_открылся') or prev.get('date') != now.date().isoformat():
+            return None
+        taken = []
+        for f in QUEUE.glob(f"{now.date().isoformat()}_[0-9][0-9][0-9][0-9]_*.json"):
+            if name[:12] in f.name: continue
+            hm = f.name[11:15]; taken.append(int(hm[:2]) * 60 + int(hm[2:]))
+        x = now.hour * 60 + now.minute + 30
+        while x <= 22 * 60 + 40:
+            if all(abs(x - b) >= 35 for b in taken):
+                return f"{x // 60:02d}:{x % 60:02d}"
+            x += 5
+    except Exception as e:
+        log(f"повтор в тот же день не подобран: {str(e)[:120]}")
+    return None
 
 def _place(p, busy, name, day, si, t, now, prev=None):
     ds = day.isoformat()
