@@ -161,23 +161,23 @@ const ROTA_KEYS = [
   'strahovka', 'tui', 'yuristy', 'transfer', 'rastamozhka', 'avto', 'philips', 'aviaapp', 'aip', 'saily',
   'oshibki', 'gocity', 'cheklist', 'avto', 'yuristy', 'oteli', 'zhile', 'bilety', 'alidom', 'esim',
   'oae', 'vpn', 'sroki', 'kompensaciya', 'espanole', 'transfer', 'tehnika', 'bagazh', 'legalizaciya', 'trainline',
-  'yuristy', 'iati', 'avtotur', 'diplom', 'expondo', 'perevodchik', 'pokupkagaid', 'oteli', 'oshibki', 'avto',
-  'ipoteka', 'ferryhopper', 'falyas', 'espanole', 'bilety', 'yuristy', 'hidemy', 'rastamozhka', 'sputnik', 'kosmetika',
-  'amigo', 'zhile', 'qeeq', 'yuristy', 'welcome', 'ispanskiygaid', 'oteli', 'oshibki', 'avto', 'aip',
-  'audiogid', 'honor', 'axa', 'legalizaciya', 'bilety', 'yuristy', 'surfshark', 'euroace', 'kompensaciya', 'amazon',
-  'autoeurope', 'upravlenie', 'sailo', 'yuristy', 'kemping', 'priehal', 'avto', 'oshibki', 'oteli', 'petplan',
-  'bilety', 'odezhda', 'simbye', 'espanole', 'vpn', 'yuristy', 'kompensaciya', 'mebel', 'transfer', 'nordpass',
-  'bagazh', 'zhile', 'trainline', 'sroki', 'fit2trip', 'fallasgaid', 'oteli', 'yuristy', 'avto', 'ipoteka',
-  'paromy', 'tekstil', 'avtotur', 'diplom', 'perevodchik', 'falyas', 'strahovka', 'bilety', 'yuristy', 'vpn',
-  'rastamozhka', 'ekskursii', 'alirasprodazha', 'airalo', 'aip', 'economybookings', 'oshibki', 'welcome', 'razbor', 'vosk',
-  'yuristy', 'oteli', 'remont', 'avto', 'amazones', 'axa', 'oae', 'bilety', 'yuristy', 'simbye',
-  'espanole', 'kompensaciya', 'dropply', 'getrentacar', 'legalizaciya', 'tiqets', 'oshibki', 'bagazh', 'poiskgaid',
+  'yuristy', 'iati', 'avtotur', 'diplom', 'perevodchik', 'pokupkagaid', 'oteli', 'oshibki', 'avto', 'ipoteka',
+  'ferryhopper', 'falyas', 'espanole', 'bilety', 'yuristy', 'hidemy', 'rastamozhka', 'sputnik', 'kosmetika', 'amigo',
+  'zhile', 'qeeq', 'yuristy', 'welcome', 'ispanskiygaid', 'oteli', 'oshibki', 'avto', 'aip', 'audiogid',
+  'honor', 'axa', 'legalizaciya', 'bilety', 'yuristy', 'surfshark', 'euroace', 'kompensaciya', 'amazon', 'autoeurope',
+  'upravlenie', 'sailo', 'yuristy', 'kemping', 'priehal', 'avto', 'oshibki', 'oteli', 'petplan', 'bilety',
+  'odezhda', 'simbye', 'espanole', 'vpn', 'yuristy', 'kompensaciya', 'mebel', 'transfer', 'nordpass', 'bagazh',
+  'zhile', 'trainline', 'sroki', 'fit2trip', 'fallasgaid', 'oteli', 'yuristy', 'avto', 'ipoteka', 'paromy',
+  'tekstil', 'avtotur', 'diplom', 'perevodchik', 'falyas', 'strahovka', 'bilety', 'yuristy', 'vpn', 'rastamozhka',
+  'ekskursii', 'alirasprodazha', 'airalo', 'aip', 'economybookings', 'oshibki', 'welcome', 'razbor', 'vosk', 'yuristy',
+  'oteli', 'remont', 'avto', 'amazones', 'axa', 'oae', 'bilety', 'yuristy', 'simbye', 'espanole',
+  'kompensaciya', 'dropply', 'getrentacar', 'legalizaciya', 'tiqets', 'oshibki', 'bagazh', 'poiskgaid',
 ];
 export const ROTA = ROTA_KEYS.map(k => [k, A[k]]);
 
 // По теме: первое совпадение, которое не повторяет прошлую рекламу
 export const TOPIC_NEWS = [
-  [/(откры(ть|ва\S*|л\S*)|оборудован\S*) (\S+ ){0,2}(кафе|ресторан|бар([^а-яё]|$)|кофейн|пекарн|салон красоты|мастерск)|оборудован\S* для (кухн|бизнес|мастерск)/, 'expondo'], // 28.12.2026 reklama.py
+// СНЯТО:expondo   [/(откры(ть|ва\S*|л\S*)|оборудован\S*) (\S+ ){0,2}(кафе|ресторан|бар([^а-яё]|$)|кофейн|пекарн|салон красоты|мастерск)|оборудован\S* для (кухн|бизнес|мастерск)/, 'expondo'], // 28.12.2026 reklama.py
   [/омологац|гомологац|(подтвер\S*|признан\S*) (\S+ )?диплом|диплом\S* (врач|медсест|инженер)|(врач|медсестр|инженер)\S* (\S+ )?(диплом|не хватает)/, 'diplom'], // 28.12.2026 reklama.py
   [/переводчик|(при[её]м\S*|запис\S*|сходить|пойти) (к|у) врач|языков\S* барьер/, 'perevodchik'], // 28.12.2026 reklama.py
   [/автотур|подержанн|пригон|пригна|машин\S* из (европ|герман|нидерланд|голланд|бельг)|(цены на|рынок) (\S+ )?(авто|машин)/, 'avtotur'], // 28.12.2026 reklama.py
@@ -276,7 +276,7 @@ export const TOPIC_NEWS = [
   [/отпуск(?!\S* (по|из-за|без))|турист|туризм|путешеств|на праздники|длинн\S* выходн|пасх|\bмост(а|у|ом)?\b/, 'axa'],
 ];
 export const TOPIC_ECON = [
-  [/(откры(ть|ва\S*|л\S*)|оборудован\S*) (\S+ ){0,2}(кафе|ресторан|бар([^а-яё]|$)|кофейн|пекарн|салон красоты|мастерск)|оборудован\S* для (кухн|бизнес|мастерск)/, 'expondo'], // 28.12.2026 reklama.py
+// СНЯТО:expondo   [/(откры(ть|ва\S*|л\S*)|оборудован\S*) (\S+ ){0,2}(кафе|ресторан|бар([^а-яё]|$)|кофейн|пекарн|салон красоты|мастерск)|оборудован\S* для (кухн|бизнес|мастерск)/, 'expondo'], // 28.12.2026 reklama.py
   [/омологац|гомологац|(подтвер\S*|признан\S*) (\S+ )?диплом|диплом\S* (врач|медсест|инженер)|(врач|медсестр|инженер)\S* (\S+ )?(диплом|не хватает)/, 'diplom'], // 28.12.2026 reklama.py
   [/переводчик|(при[её]м\S*|запис\S*|сходить|пойти) (к|у) врач|языков\S* барьер/, 'perevodchik'], // 28.12.2026 reklama.py
   [/автотур|подержанн|пригон|пригна|машин\S* из (европ|герман|нидерланд|голланд|бельг)|(цены на|рынок) (\S+ )?(авто|машин)/, 'avtotur'], // 28.12.2026 reklama.py

@@ -933,10 +933,25 @@
   "expondo": {
    "nazvanie": "Оборудование для кафе, мастерской и своего дела — Expondo",
    "vid": "magazin",
-   "status": "работает",
+   "status": "только сайт",
    "data": "28.12.2026",
    "plashki": [],
-   "gde": "statyi"
+   "gde": "statyi",
+   "mesta": {
+    "tg": [
+     104
+    ],
+    "threads_obshiy": [
+     33
+    ],
+    "threads_dengi": [
+     16
+    ],
+    "fb_yt": [
+     19
+    ]
+   },
+   "pochemu": "решение Евгения 28.12.2026 08:49: только сайт и статьи"
   },
   "corsica": {
    "nazvanie": "Паромы Corsica Ferries: Майорка и Менорка — Корсика, Сардиния, Тулон",
