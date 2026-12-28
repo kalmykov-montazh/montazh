@@ -1,68 +1,18 @@
 {
- "obnovleno": "2026-12-28T18:43Z",
+ "obnovleno": "2026-12-28T19:03Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 16 свежих",
-  "RTVE: 1 подходящих из 71 свежих",
-  "El País: 1 подходящих из 8 свежих",
-  "El Mundo: 4 подходящих из 9 свежих",
-  "20minutos: 1 подходящих из 25 свежих",
+  "EFE: 2 подходящих из 15 свежих",
+  "RTVE: 1 подходящих из 62 свежих",
+  "El País: 2 подходящих из 7 свежих",
+  "El Mundo: 4 подходящих из 10 свежих",
+  "20minutos: 3 подходящих из 22 свежих",
   "Europa Press: 2 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "El comentado pin que ha llevado Ada Colau en la ronda de consultas con el rey Felipe VI para formar gobierno: \"Qué falta de respeto...\"",
-   "izdaniy": 3,
-   "izdaniya": [
-    "20minutos",
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-28T12:51Z",
-   "poslednee": "2026-12-28T17:48Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://news.google.com/rss/articles/CBMixwJBVV95cUxOcDZvQTdRcVB5UTkyQjhienZKSTQza1M3eEs0dnNYM3V6WEdKdE1HMFB0YWJrZWo3ZEMxRWFMS0RSSVZ2ZmlzUzV0SU95cjBzd2ZZWkJUS2VmazZ3QmpSY1BsNktwY0hmWlYxd1pfc3luaFNBSm9waUJJZ0tzbzkyS2NpQ0tzTmF3NElvbG5iWEpKbURBUFJGeGxzbWdaOGR0aWdsN1ZCaUVNWWx0eUJzbTRPZGFvVnRxVW9ZUXAyTUN2Wlo5S2xRYjRlODVUU0pYV3pUQlV0QXZXNmdSR3g1M2Q1ekNIbjBiaUJnWjRnWEY1UlhwTkRlOWRVRVpKdXRRam1xUnh0WXZ5R0Z6Qk9GN0NwSzZYeGJZSkNueUlNYTFpX3RjZ3JvdkdtQUhDUFdnZjFfVTJRdlppQ2JYQ1VleWZUOGZyN28?oc=5",
-    "https://www.20minutos.es/nacional/las-fuerzas-minoritarias-dan-espalda-feijoo-su-investidura-mientras-cc-condiciona-su-voto-politica-migratoria_7078384_0.html",
-    "https://www.20minutos.es/nacional/comentado-pin-que-ha-llevado-ada-colau-ronda-consultas-con-rey-felipe-vi-para-formar-gobierno-que-falta-respeto_7078479_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Maribel Vaquero (PNV) se reúne con Felipe VI en la ronda de contactos para la investidura de Feijóo",
-     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-28T12:51Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Maribel Vaquero (PNV) traslada al Rey su “preocupación” por el acceso de Vox al Gobierno y su negativa a una investidura de Feijóo",
-     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-28T14:06Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔸El rey Felipe VI ha iniciado hoy la ronda de consultas con los partidos con representación parlamentaria antes de proponer un candidato a la Presidencia del Gobierno. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOcDZvQTdRcVB5UTkyQjhienZKSTQza1M3eEs0dnNYM3V6WEdKdE1HMFB0YWJrZWo3ZEMxRWFMS0RSSVZ2ZmlzUzV0SU95cjBzd2ZZWkJUS2VmazZ3QmpSY1BsNktwY0hmWlYxd1pfc3luaFNBSm9waUJJZ0tzbzkyS2NpQ0tzTmF3NElvbG5iWEpKbURBUFJGeGxzbWdaOGR0aWdsN1ZCaUVNWWx0eUJzbTRPZGFvVnRxVW9ZUXAyTUN2Wlo5S2xRYjRlODVUU0pYV3pUQlV0QXZXNmdSR3g1M2Q1ekNIbjBiaUJnWjRnWEY1UlhwTkRlOWRVRVpKdXRRam1xUnh0WXZ5R0Z6Qk9GN0NwSzZYeGJZSkNueUlNYTFpX3RjZ3JvdkdtQUhDUFdnZjFfVTJRdlppQ2JYQ1VleWZUOGZyN28?oc=5",
-     "vremya": "2026-12-28T17:33Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Las fuerzas minoritarias dan la espalda a Feijóo en su investidura mientras CC condiciona su voto a la política migratoria",
-     "ssylka": "https://www.20minutos.es/nacional/las-fuerzas-minoritarias-dan-espalda-feijoo-su-investidura-mientras-cc-condiciona-su-voto-politica-migratoria_7078384_0.html",
-     "vremya": "2026-12-28T17:42Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El comentado pin que ha llevado Ada Colau en la ronda de consultas con el rey Felipe VI para formar gobierno: \"Qué falta de respeto...\"",
-     "ssylka": "https://www.20minutos.es/nacional/comentado-pin-que-ha-llevado-ada-colau-ronda-consultas-con-rey-felipe-vi-para-formar-gobierno-que-falta-respeto_7078479_0.html",
-     "vremya": "2026-12-28T17:48Z"
-    }
-   ]
-  },
-  {
-   "tema": "El líder demócrata en el Senado acusa a Trump de \"hacer la guerra por capricho\" y atacar Cuba sin informar al Congreso",
+   "tema": "El ataque de Estados Unidos a Cuba provoca otro choque de poder entre Trump y el Congreso - EFE - Agencia de noticias",
    "izdaniy": 3,
    "izdaniya": [
     "20minutos",
@@ -70,12 +20,13 @@
     "El País"
    ],
    "pervoe": "2026-12-28T13:56Z",
-   "poslednee": "2026-12-28T15:52Z",
+   "poslednee": "2026-12-28T18:42Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZGVSLVhMakJZbjBMZTU1eUIzQkxoMDBWYTBrRWNaRDYxWVVNMjJLSGUzZndoY2JfemY4ckN0UUljSEZ2d1FCQTY2WFFHRHU3SjREcGlIajJReExRUUZ1TWtmUjBiZl9sVlZmWGljRFNSMjNRUkR4UTN6Nm5ISVZISWdR?oc=5",
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdk9fejhNdXJWSGVSaHpLQk1BQTBJek9RRXRZME1qZXNUMTJEUWRPUXZiaGtUOUExdlNSU0tlb0dKV0szc1duaEhFaWpvUlB2TkM4TDF1Z0IxY044Q2cyQ1R5WkdsclFQN2JscEp1S3hoX3BBWmVNSFJXMWpxZWVuWnhtbkROQQ?oc=5",
     "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html",
-    "https://www.20minutos.es/internacional/lider-democrata-senado-acusa-trump-hacer-guerra-por-capricho-atacar-cuba-sin-informar-congreso_7078409_0.html"
+    "https://www.20minutos.es/internacional/lider-democrata-senado-acusa-trump-hacer-guerra-por-capricho-atacar-cuba-sin-informar-congreso_7078409_0.html",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb2dPTkswbEc2Y3hIUG9kcWpWb0RuWHNaMnJ2d1F5YmNBTXNBNGZZS3FDYWpoVEV2Y0s4ZGUzaE5DMlZ2Nk9OYnRYenl6alNoYWVBT3F0dlVNNGlOZmxRYW1CeEk4MU1xU3Y3MG1ub0ZaZzNRNWxqdzVFaHE3Q3hET2tPX3BfVkpkc2RFeHc5aFdTS3dCZWIzem1n?oc=5"
    ],
    "zametki": [
     {
@@ -101,6 +52,75 @@
      "zagolovok": "El líder demócrata en el Senado acusa a Trump de \"hacer la guerra por capricho\" y atacar Cuba sin informar al Congreso",
      "ssylka": "https://www.20minutos.es/internacional/lider-democrata-senado-acusa-trump-hacer-guerra-por-capricho-atacar-cuba-sin-informar-congreso_7078409_0.html",
      "vremya": "2026-12-28T15:52Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El ataque de Estados Unidos a Cuba provoca otro choque de poder entre Trump y el Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb2dPTkswbEc2Y3hIUG9kcWpWb0RuWHNaMnJ2d1F5YmNBTXNBNGZZS3FDYWpoVEV2Y0s4ZGUzaE5DMlZ2Nk9OYnRYenl6alNoYWVBT3F0dlVNNGlOZmxRYW1CeEk4MU1xU3Y3MG1ub0ZaZzNRNWxqdzVFaHE3Q3hET2tPX3BfVkpkc2RFeHc5aFdTS3dCZWIzem1n?oc=5",
+     "vremya": "2026-12-28T18:42Z"
+    }
+   ]
+  },
+  {
+   "tema": "Última hora de la actualidad política, en directo | Ada Colau (Frente Amplio) trasladan al Rey su negativa a un Gobierno del PP con Vox por ser este una “amenaza para la democracia”",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "El País"
+   ],
+   "pervoe": "2026-12-28T14:06Z",
+   "poslednee": "2026-12-28T18:57Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://www.20minutos.es/nacional/las-fuerzas-minoritarias-dan-espalda-feijoo-su-investidura-mientras-cc-condiciona-su-voto-politica-migratoria_7078384_0.html",
+    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Maribel Vaquero (PNV) traslada al Rey su “preocupación” por el acceso de Vox al Gobierno y su negativa a una investidura de Feijóo",
+     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-28T14:06Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Las fuerzas minoritarias dan la espalda a Feijóo en su investidura mientras CC condiciona su voto a la política migratoria",
+     "ssylka": "https://www.20minutos.es/nacional/las-fuerzas-minoritarias-dan-espalda-feijoo-su-investidura-mientras-cc-condiciona-su-voto-politica-migratoria_7078384_0.html",
+     "vremya": "2026-12-28T17:42Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Ada Colau (Frente Amplio) trasladan al Rey su negativa a un Gobierno del PP con Vox por ser este una “amenaza para la democracia”",
+     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-28T18:57Z"
+    }
+   ]
+  },
+  {
+   "tema": "El comentado pin que ha llevado Ada Colau en la ronda de consultas con el rey Felipe VI para formar gobierno: \"Qué falta de respeto...\"",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-28T17:33Z",
+   "poslednee": "2026-12-28T17:48Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMixwJBVV95cUxOcDZvQTdRcVB5UTkyQjhienZKSTQza1M3eEs0dnNYM3V6WEdKdE1HMFB0YWJrZWo3ZEMxRWFMS0RSSVZ2ZmlzUzV0SU95cjBzd2ZZWkJUS2VmazZ3QmpSY1BsNktwY0hmWlYxd1pfc3luaFNBSm9waUJJZ0tzbzkyS2NpQ0tzTmF3NElvbG5iWEpKbURBUFJGeGxzbWdaOGR0aWdsN1ZCaUVNWWx0eUJzbTRPZGFvVnRxVW9ZUXAyTUN2Wlo5S2xRYjRlODVUU0pYV3pUQlV0QXZXNmdSR3g1M2Q1ekNIbjBiaUJnWjRnWEY1UlhwTkRlOWRVRVpKdXRRam1xUnh0WXZ5R0Z6Qk9GN0NwSzZYeGJZSkNueUlNYTFpX3RjZ3JvdkdtQUhDUFdnZjFfVTJRdlppQ2JYQ1VleWZUOGZyN28?oc=5",
+    "https://www.20minutos.es/nacional/comentado-pin-que-ha-llevado-ada-colau-ronda-consultas-con-rey-felipe-vi-para-formar-gobierno-que-falta-respeto_7078479_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔸El rey Felipe VI ha iniciado hoy la ronda de consultas con los partidos con representación parlamentaria antes de proponer un candidato a la Presidencia del Gobierno. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOcDZvQTdRcVB5UTkyQjhienZKSTQza1M3eEs0dnNYM3V6WEdKdE1HMFB0YWJrZWo3ZEMxRWFMS0RSSVZ2ZmlzUzV0SU95cjBzd2ZZWkJUS2VmazZ3QmpSY1BsNktwY0hmWlYxd1pfc3luaFNBSm9waUJJZ0tzbzkyS2NpQ0tzTmF3NElvbG5iWEpKbURBUFJGeGxzbWdaOGR0aWdsN1ZCaUVNWWx0eUJzbTRPZGFvVnRxVW9ZUXAyTUN2Wlo5S2xRYjRlODVUU0pYV3pUQlV0QXZXNmdSR3g1M2Q1ekNIbjBiaUJnWjRnWEY1UlhwTkRlOWRVRVpKdXRRam1xUnh0WXZ5R0Z6Qk9GN0NwSzZYeGJZSkNueUlNYTFpX3RjZ3JvdkdtQUhDUFdnZjFfVTJRdlppQ2JYQ1VleWZUOGZyN28?oc=5",
+     "vremya": "2026-12-28T17:33Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El comentado pin que ha llevado Ada Colau en la ronda de consultas con el rey Felipe VI para formar gobierno: \"Qué falta de respeto...\"",
+     "ssylka": "https://www.20minutos.es/nacional/comentado-pin-que-ha-llevado-ada-colau-ronda-consultas-con-rey-felipe-vi-para-formar-gobierno-que-falta-respeto_7078479_0.html",
+     "vremya": "2026-12-28T17:48Z"
     }
    ]
   },
@@ -408,26 +428,6 @@
      "zagolovok": "Brico Depôt alerta a sus clientes de una filtración de datos que podría incluir el DNI y sus direcciones",
      "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/brico-depot-alerta-sus-clientes-filtracion-datos-podria-incluir-dni-direccion_7078277_0.html",
      "vremya": "2026-12-28T13:04Z"
-    }
-   ]
-  },
-  {
-   "tema": "Las viviendas son casi un 7 % más caras que hace un año en Andalucía, según Fotocasa - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-28T12:55Z",
-   "poslednee": "2026-12-28T12:55Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3dRNWh0d0dlUFExREF4R29ZUi03Q0MyZ0V4WFI1MXVEUWFBS0VoTThkTEc5MUx2OFhPUmRFRzJyZl9aZHR2SUVDWmhTeWxmOUtRSm9NaGRaaVhhbWNINWEtSk81MHhyNURuTHRpMTN0aDllRk5ZdlV4MGpIeDJIcHZaRGxCSzVSVmpSNEJOZGx3eE5NMmktQkJSTTIwTlE0SkFvbG5FSkRXVVRjZVl0cEtXWjJ0NnhqalRn?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Las viviendas son casi un 7 % más caras que hace un año en Andalucía, según Fotocasa - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3dRNWh0d0dlUFExREF4R29ZUi03Q0MyZ0V4WFI1MXVEUWFBS0VoTThkTEc5MUx2OFhPUmRFRzJyZl9aZHR2SUVDWmhTeWxmOUtRSm9NaGRaaVhhbWNINWEtSk81MHhyNURuTHRpMTN0aDllRk5ZdlV4MGpIeDJIcHZaRGxCSzVSVmpSNEJOZGx3eE5NMmktQkJSTTIwTlE0SkFvbG5FSkRXVVRjZVl0cEtXWjJ0NnhqalRn?oc=5",
-     "vremya": "2026-12-28T12:55Z"
     }
    ]
   }
