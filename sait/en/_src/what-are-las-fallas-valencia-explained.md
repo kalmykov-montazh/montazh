@@ -1,7 +1,7 @@
 title: Las Fallas 2027 dates: 28 Feb–19 March, Cremà on Friday 19 March. What Fallas is, explained
 description: Las Fallas 2027 in Valencia: all the key dates (Crida 28 Feb, mascletà 1–19 March, plantà 15–16, Cremà 19 March), what a falla and ninot are and why they burn
 date: 2026-12-03
-updated: 2026-12-18
+updated: 2026-12-28
 tema: Travel
 kind: guide
 cta: fallas, hotels, flights, transfer, esim, storage, tours
@@ -81,11 +81,11 @@ The Fallas Museum displays every pardoned ninot since 1934. Tickets are **€2**
 
 ## The main Fallas events, in order
 
-The official 2027 programme will be published closer to February. The times below are from the 2026 programme and barely change from year to year; we recalculated the 2027 dates using the calendar.
+The official 2027 programme was approved on 22 December 2026. The order, dates and times below follow it.
 
 ### The Crida: opening night
 
-The last Sunday of February, at the Serranos Towers. The Fallera Mayor (the festival's queen) announces the start of Fallas from the top of the towers, followed by fireworks and a light show. In 2026 it began at 7:30 pm. Visitvalencia.com already lists **28 February** for 2027.
+The last Sunday of February, at the Serranos Towers. The Fallera Mayor (the festival's queen) announces the start of Fallas from the top of the towers, followed by fireworks and a light show. In 2027 it is on **28 February at 7:30 pm**, and the first mascletà is at 2 pm that day.
 
 ### The mascletà: every day at 2 pm
 
@@ -95,7 +95,7 @@ It is free, but the square fills up early. People take their spots an hour or mo
 
 ### Night fireworks
 
-During the main week there are fireworks at 11:59 pm. The biggest is the Nit del Foc (Night of Fire), on the night of **18 to 19 March**. In 2026 it was launched near the Monteolivete bridge, close to the City of Arts and Sciences. Check the 2027 location in the official programme.
+During the main week there are fireworks at 11:59 pm. The biggest is the Nit del Foc (Night of Fire), on the night of **18 to 19 March**. It is launched at the Monteolivete bridge, close to the City of Arts and Sciences, and there are fireworks there on 16 and 17 March too.
 
 ### The plantà: when the fallas appear
 
@@ -111,7 +111,7 @@ On the evening of 19 March at 7 pm the Cavalcada del Foc sets off, a parade of f
 
 ### The Cremà: the night of 19 March
 
-Times from the 2026 programme (visitvalencia.com, El Debate):
+Times from the official 2027 programme (visitvalencia.com):
 
 - **8:00 pm** children's fallas burn all over the city
 - **8:30 pm** the winning children's falla of the Special Section
@@ -189,7 +189,7 @@ It is the one figure saved from the fire. Visitors to the ninot exhibition vote,
 
 ### What time is the Cremà in Plaza del Ayuntamiento?
 
-In the 2026 programme the city council's falla burned at 11 pm, the last in the city. The 2027 time will appear in the official programme, but it usually stays the same.
+In the 2027 programme the city council's falla burns at 11 pm, the last in the city.
 
 ### Is Las Fallas suitable for children?
 

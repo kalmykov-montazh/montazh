@@ -1,7 +1,7 @@
 title: Fallas 2027: fechas, del 28 de febrero a la Cremà del 19 de marzo. Qué son y cómo vivirlas
 description: Fechas de las Fallas 2027 en Valencia (Crida 28 de febrero, mascletà del 1 al 19 de marzo, plantà 15 y 16, Cremà el 19), qué es una falla y por qué se quema
 date: 2026-12-03
-updated: 2026-12-18
+updated: 2026-12-28
 tema: Viajes
 kind: guide
 cta: fallas, hotels, flights, transfer, esim, storage, tours
@@ -81,11 +81,11 @@ El Museo Fallero guarda todos los ninots indultados desde 1934. La entrada cuest
 
 ## Los actos principales de las Fallas, en orden
 
-El programa oficial de 2027 se publicará cerca de febrero. Los horarios de abajo son del programa de 2026 y apenas cambian de un año a otro; las fechas de 2027 las hemos calculado con el calendario.
+El programa oficial de 2027 se aprobó el 22 de diciembre de 2026. El orden, las fechas y los horarios de abajo son los de ese programa.
 
 ### La Crida: el arranque
 
-El último domingo de febrero, en las Torres de Serranos. La Fallera Mayor anuncia desde lo alto de las torres el inicio de las Fallas, y después hay fuegos y un espectáculo de luz. En 2026 empezó a las 19:30. Visitvalencia.com ya marca el **28 de febrero** para 2027.
+El último domingo de febrero, en las Torres de Serranos. La Fallera Mayor anuncia desde lo alto de las torres el inicio de las Fallas, y después hay fuegos y un espectáculo de luz. En 2027 es el **28 de febrero a las 19:30**, y ese día a las 14:00 es la primera mascletà.
 
 ### La mascletà: todos los días a las 14:00
 
@@ -95,7 +95,7 @@ Es gratis, pero la plaza se llena pronto. La gente coge sitio una hora antes o m
 
 ### Los castillos de fuegos
 
-Durante la semana grande hay castillos a las 23:59. El más grande es la Nit del Foc, la noche del **18 al 19 de marzo**. En 2026 se disparó junto al puente de Monteolivete, cerca de la Ciudad de las Artes y las Ciencias. Comprueba el lugar de 2027 en el programa oficial.
+Durante la semana grande hay castillos a las 23:59. El más grande es la Nit del Foc, la noche del **18 al 19 de marzo**. Se dispara en el puente de Monteolivete, cerca de la Ciudad de las Artes y las Ciencias, y allí también hay castillos el 16 y el 17 de marzo.
 
 ### La plantà: cuando aparecen las fallas
 
@@ -111,7 +111,7 @@ La tarde del 19 de marzo, a las 19:00, sale la Cavalcada del Foc, un desfile de 
 
 ### La Cremà: la noche del 19 de marzo
 
-Horarios del programa de 2026 (visitvalencia.com, El Debate):
+Horarios del programa oficial de 2027 (visitvalencia.com):
 
 - **20:00** arden las fallas infantiles de toda la ciudad
 - **20:30** la falla infantil ganadora de la Sección Especial
@@ -189,7 +189,7 @@ Es la única figura que se salva del fuego. Los visitantes de la Exposición del
 
 ### ¿A qué hora se quema la falla de la Plaza del Ayuntamiento?
 
-En el programa de 2026 la falla municipal ardió a las 23:00, la última de la ciudad. El horario de 2027 saldrá en el programa oficial, aunque suele mantenerse.
+En el programa de 2027 la falla municipal arde a las 23:00, la última de la ciudad.
 
 ### ¿Se puede ir a las Fallas con niños?
 
