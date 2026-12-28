@@ -51,6 +51,8 @@ def metki(u, put, e, b):
 ZASHCHITA = {'401', '403', '429', '503', 'не ответил'}
 PARTN = re.compile(r'kalmykovgroup\.com/go/|tp\.media|awin1|addrevenue|tradedoubler|anrdoezrs|dpbolvw|tkqlhce|jdoqocy|discovercars|amazon\.|sovrn|stripe\.com|etsy\.com')
 chist = lambda e: re.sub(r'https?://(www\.)?', '', e).split('?')[0][:90]
+# 28.12.2026: AliExpress сам показывает роботу то aliexpress.us, то best., es. или .com — это один магазин, не поломка
+odin = lambda d: 'aliexpress' if re.fullmatch(r'([\w-]+\.)*aliexpress\.(com|us|es)', d) else d
 
 AL = {'en': 'en-GB,en;q=0.9', 'es': 'es-ES,es;q=0.9', 'ru': 'ru-RU,ru;q=0.9,en;q=0.5', 'ua': 'uk-UA,uk;q=0.9,ru;q=0.7,en;q=0.5', 'de': 'de-DE,de;q=0.9', 'nl': 'nl-NL,nl;q=0.9'}
 def odna(u, ref=''):
@@ -118,7 +120,7 @@ if __name__ == '__main__':
         novo[k] = dict(sait=d, zagolovok=t[:120], status=s)
         b = staro.get(k); izm = ''
         if b is None: izm = 'НОВАЯ '
-        elif b['sait'] != d and s == 'ок' and b['status'] == 'ок': izm = f"ИЗМЕНИЛОСЬ (был {b['sait']}) "; beda.append(f'{k}: раньше открывался {b["sait"]}, теперь {d}')
+        elif odin(b['sait']) != odin(d) and s == 'ок' and b['status'] == 'ок': izm = f"ИЗМЕНИЛОСЬ (был {b['sait']}) "; beda.append(f'{k}: раньше открывался {b["sait"]}, теперь {d}')
         elif s in ZASHCHITA or (b['status'] in ZASHCHITA and s == 'ок'): izm = ''   # сайт сегодня закрылся от робота, это не поломка
         elif b['status'] != s: izm = f"ИЗМЕНИЛОСЬ (было {b['status']}) "
         elif s == 'ок' and t and b['zagolovok'] and b['zagolovok'][:40] != t[:40]: izm = f"ЗАГОЛОВОК ДРУГОЙ (был «{b['zagolovok'][:60]}») "
