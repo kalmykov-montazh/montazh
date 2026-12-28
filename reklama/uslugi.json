@@ -911,6 +911,15 @@
    "plashki": [
     "avtotur"
    ]
+  },
+  "perevodchik": {
+   "nazvanie": "Переводчик и сопровождение: врач, банк, страховая, прописка",
+   "vid": "partner",
+   "status": "работает",
+   "data": "28.12.2026",
+   "plashki": [
+    "perevodchik"
+   ]
   }
  }
 }
