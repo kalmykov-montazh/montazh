@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-28T16:01Z",
+ "obnovleno": "2026-12-28T16:21Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 14 свежих",
-  "RTVE: 0 подходящих из 100 свежих",
-  "El País: 3 подходящих из 9 свежих",
-  "El Mundo: 2 подходящих из 9 свежих",
-  "20minutos: 0 подходящих из 10 свежих",
-  "Europa Press: 2 подходящих из 7 свежих",
+  "EFE: 0 подходящих из 15 свежих",
+  "RTVE: 0 подходящих из 83 свежих",
+  "El País: 3 подходящих из 12 свежих",
+  "El Mundo: 2 подходящих из 8 свежих",
+  "20minutos: 1 подходящих из 16 свежих",
+  "Europa Press: 2 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Los demócratas cargan contra Trump por su operación en Cuba sin el aval del Congreso: “EE UU no necesita otra guerra”",
+   "tema": "El líder demócrata en el Senado acusa a Trump de \"hacer la guerra por capricho\" y atacar Cuba sin informar al Congreso",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -23,7 +23,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-28T10:35Z",
-   "poslednee": "2026-12-28T14:53Z",
+   "poslednee": "2026-12-28T15:52Z",
    "ssylki": [
     "https://www.20minutos.es/internacional/gobierno-cuba-califica-atentado-inaceptable-ataque-amenaza-eeuu-patria-muerte-venceremos_7078258_0.html",
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ1BxcUxBWkFVTGZpNW90STBPX2NPNnE4RWZYT1JKaG1fYzlTVkR5d3FySlBMY0Nxb2lfNWNQWDlpU0VMazRNWWRONVM2TFZ4WnJjWEc1dWo4bWJrRFY4OG9ZYXlOS09qYXRGM2hoTURkSVhHLXA4OEloalZETm5aT0xUdzdkbU1DYkk3RW9tTVF4YlY4djdsRzBtV0tfaENLNzZJ?oc=5",
@@ -118,6 +118,12 @@
      "zagolovok": "Los demócratas cargan contra Trump por su operación en Cuba sin el aval del Congreso: “EE UU no necesita otra guerra”",
      "ssylka": "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html",
      "vremya": "2026-12-28T14:53Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El líder demócrata en el Senado acusa a Trump de \"hacer la guerra por capricho\" y atacar Cuba sin informar al Congreso",
+     "ssylka": "https://www.20minutos.es/internacional/lider-democrata-senado-acusa-trump-hacer-guerra-por-capricho-atacar-cuba-sin-informar-congreso_7078409_0.html",
+     "vremya": "2026-12-28T15:52Z"
     }
    ]
   },
@@ -419,26 +425,6 @@
      "zagolovok": "Las cuotas de las hipotecas en España suben pese al \"alivio estadístico\" en el acceso por el alza de los salarios - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aZnJFbncwSnBkQmlBTE1XM2kwaHFoX0lhS19zTEhCTzB3bGlkQVBjRnBzR24wY3lBT0lWNi0tZ1l6UmZmV0JxVHhwT1B4RU5xc0tuNGhHVVN6MW1GOGdrRGg3QVNIWGltV1BsTTNPSzZyWHZP?oc=5",
      "vremya": "2026-12-28T10:45Z"
-    }
-   ]
-  },
-  {
-   "tema": "¿Hasta cuándo se mantienen los descuentos en la gasolina y diésel?",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-28T10:16Z",
-   "poslednee": "2026-12-28T10:16Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2026/12/28/mantienen-descuentos-gasolina-diesel.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "¿Hasta cuándo se mantienen los descuentos en la gasolina y diésel?",
-     "ssylka": "https://www.expansion.com/economia/2026/12/28/mantienen-descuentos-gasolina-diesel.html",
-     "vremya": "2026-12-28T10:16Z"
     }
    ]
   }
