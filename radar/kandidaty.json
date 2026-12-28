@@ -1,16 +1,14 @@
 {
- "obnovleno": "2026-12-28T13:19Z",
+ "obnovleno": "2026-12-28T13:39Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "EFE: 0 подходящих из 0 свежих",
-  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "RTVE: 0 подходящих из 0 свежих",
-  "El País: 3 подходящих из 20 свежих",
-  "El Mundo: 0 подходящих из 9 свежих",
-  "20minutos: 3 подходящих из 26 свежих",
-  "Europa Press: 0 подходящих из 6 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "EFE: 4 подходящих из 33 свежих",
+  "RTVE: 1 подходящих из 48 свежих",
+  "El País: 3 подходящих из 18 свежих",
+  "El Mundo: 0 подходящих из 7 свежих",
+  "20minutos: 4 подходящих из 30 свежих",
+  "Europa Press: 0 подходящих из 3 свежих",
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
@@ -153,6 +151,66 @@
    ]
   },
   {
+   "tema": "La Seguridad Social confirma que los padres pueden cobrar el complemento de la pensión por cada hijo sin demostrar que su carrera laboral se resintió",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Expansión"
+   ],
+   "pervoe": "2026-12-28T13:21Z",
+   "poslednee": "2026-12-28T13:21Z",
+   "ssylki": [
+    "https://www.expansion.com/economia/2026/12/28/seguridad-social-confirma-padres-cobrar-complemento-pension-hijo-demostrar-carrera-laboral-resintio.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Expansión",
+     "zagolovok": "La Seguridad Social confirma que los padres pueden cobrar el complemento de la pensión por cada hijo sin demostrar que su carrera laboral se resintió",
+     "ssylka": "https://www.expansion.com/economia/2026/12/28/seguridad-social-confirma-padres-cobrar-complemento-pension-hijo-demostrar-carrera-laboral-resintio.html",
+     "vremya": "2026-12-28T13:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "Detenciones de inmigrantes con permisos de trabajo marcaron el año migratorio en EE.UU. - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-28T13:06Z",
+   "poslednee": "2026-12-28T13:06Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdEpSMTBzWENEcVp3NHp5RzFna3l4d0k4cXBjMFFsblltZC16b1VZZk05QjJXaGY1ZmphQVBIaGMzRzJ0RmNKYW81MWQ1bjhXeHRyQlFpWXpKaHYzemMwVmktRE1LUTl1TjEwR2xVUW0tcnVkVV9vcXFjeE84MnpDdjdyWTRVeDI2WC1R?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Detenciones de inmigrantes con permisos de trabajo marcaron el año migratorio en EE.UU. - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdEpSMTBzWENEcVp3NHp5RzFna3l4d0k4cXBjMFFsblltZC16b1VZZk05QjJXaGY1ZmphQVBIaGMzRzJ0RmNKYW81MWQ1bjhXeHRyQlFpWXpKaHYzemMwVmktRE1LUTl1TjEwR2xVUW0tcnVkVV9vcXFjeE84MnpDdjdyWTRVeDI2WC1R?oc=5",
+     "vremya": "2026-12-28T13:06Z"
+    }
+   ]
+  },
+  {
+   "tema": "Brico Depôt alerta a sus clientes de una filtración de datos que podría incluir el DNI y sus direcciones",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-28T13:04Z",
+   "poslednee": "2026-12-28T13:04Z",
+   "ssylki": [
+    "https://www.20minutos.es/tecnologia/ciberseguridad/brico-depot-alerta-sus-clientes-filtracion-datos-podria-incluir-dni-direccion_7078277_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Brico Depôt alerta a sus clientes de una filtración de datos que podría incluir el DNI y sus direcciones",
+     "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/brico-depot-alerta-sus-clientes-filtracion-datos-podria-incluir-dni-direccion_7078277_0.html",
+     "vremya": "2026-12-28T13:04Z"
+    }
+   ]
+  },
+  {
    "tema": "Última hora de la actualidad política, en directo | Maribel Vaquero (PNV) se reúne con Felipe VI en la ronda de contactos para la investidura de Feijóo",
    "izdaniy": 1,
    "izdaniya": [
@@ -210,6 +268,26 @@
      "zagolovok": "Gasolina, híbridos y eléctricos: estos son todos los coches nuevos que llegan al mercado en 2027",
      "ssylka": "https://www.20minutos.es/motor/actualidad/coches-nuevos-llegan-mercado-2027_7078249_0.html",
      "vremya": "2026-12-28T12:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "PAC: ayudas directas por los daños de las borrascas en Andalucía y Extremadura - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-28T12:20Z",
+   "poslednee": "2026-12-28T12:20Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYW5nZ3NBNjQ0TnpXU1F3NkU5cmVZRHVUb1pfMFBzT1RlcUNVSFNScE9mcTIwcXhELXJGeXZEd3hLY2Y5cWlKRVJHSHcwaG1QdTROMkpZVjdFXzhzV0lmSGhyaDRuLTFzMlBaM0VJSEk3N1FFRXcyZF9KQVVJSjNMQ3pNM3NuUHBnMHhSWDIteFl2cWM0ZE1Wd1JwT245ajE5MEhsRjg3N2ctTlpoNUJFQVhlWi1Hd0lYY2RWOFlwWHc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "PAC: ayudas directas por los daños de las borrascas en Andalucía y Extremadura - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYW5nZ3NBNjQ0TnpXU1F3NkU5cmVZRHVUb1pfMFBzT1RlcUNVSFNScE9mcTIwcXhELXJGeXZEd3hLY2Y5cWlKRVJHSHcwaG1QdTROMkpZVjdFXzhzV0lmSGhyaDRuLTFzMlBaM0VJSEk3N1FFRXcyZF9KQVVJSjNMQ3pNM3NuUHBnMHhSWDIteFl2cWM0ZE1Wd1JwT245ajE5MEhsRjg3N2ctTlpoNUJFQVhlWi1Hd0lYY2RWOFlwWHc?oc=5",
+     "vremya": "2026-12-28T12:20Z"
     }
    ]
   },
@@ -330,26 +408,6 @@
      "zagolovok": "La UE ofrece ayuda al presidente electo de Serbia para combatir la corrupción - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xaWlIaEt2ZVUyLVZVZERYeTV5dDdEUDdYV2NiQ1pFc0JhVEp6UGpwbzRyc2k2RW9VUzBVYlV2c09ZU2tmYTN1M0kxeHduUEtuU0h6SzlURzc3QlpYT2VRbnBocDFkNzdIcjVYcF9maGdzZmg0bURJNTMwc2NORHM?oc=5",
      "vremya": "2026-12-28T08:31Z"
-    }
-   ]
-  },
-  {
-   "tema": "NACEX alerta de un ciberataque que ha podido exponer los DNI y las direcciones de sus clientes",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-28T07:30Z",
-   "poslednee": "2026-12-28T07:30Z",
-   "ssylki": [
-    "https://www.20minutos.es/tecnologia/ciberseguridad/nacex-alerta-ciberataque-ha-podido-exponer-dni-direcciones-clientes_7078169_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "NACEX alerta de un ciberataque que ha podido exponer los DNI y las direcciones de sus clientes",
-     "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/nacex-alerta-ciberataque-ha-podido-exponer-dni-direcciones-clientes_7078169_0.html",
-     "vremya": "2026-12-28T07:30Z"
     }
    ]
   }
