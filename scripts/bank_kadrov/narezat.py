@@ -1,6 +1,6 @@
 # Банк живых кадров (28.12.2026): режет куски по плану, 1080x1920, 30 к/с, без звука, кладёт по темам и делает листы с картинками.
 # python3 narezat.py план.json  → «Брокер/Вставки/Живые кадры/<тема>/<имя>.mp4». Печатает только числа.
-import json, os, subprocess, sys
+import json, os, shutil, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
 P = json.load(open(sys.argv[1])); B = "montazh:Брокер/"; O = "bank"; os.makedirs("src", exist_ok=True)
 sh = lambda *a: subprocess.run(a, capture_output=True, text=True)
@@ -13,9 +13,17 @@ for x in P:
     if x["src"] != cur: sh("rclone", "copyto", B + x["src"], loc); cur = x["src"]
     d = f"{O}/{x['tema']}"; os.makedirs(d, exist_ok=True); out = f"{d}/{x['name']}.mp4"
     vf = f"scale='if(gt(a,9/16),-2,1080)':'if(gt(a,9/16),1920,-2)':flags=lanczos,crop=1080:1920:(iw-1080)*{x.get('cx') or .5}:(ih-1920)/2,fps=30"
+    if x.get("okno"):                                       # приблизить: [x, y угла в кадре 1080x1920, во сколько раз]
+        X, Y, z = x["okno"]; w, h = round(540 * z) * 2, round(960 * z) * 2
+        vf = f"scale='if(gt(a,9/16),-2,{w})':'if(gt(a,9/16),{h},-2)':flags=lanczos,crop=1080:1920:(iw-{w})/2+{int(X * z)}:{int(Y * z)},fps=30"
     if x.get("blur"): vf += "," + x["blur"]
     r = sh("ffmpeg", "-nostdin", "-v", "error", "-ss", str(x["s"]), "-i", loc, "-t", str(x["d"]), "-an", "-vf", vf, "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p", "-movflags", "+faststart", "-y", out)
     if r.returncode: print("сбой", ok, r.stderr[-200:]); continue
+    if x.get("nomer"):                                      # замазать номер машины
+        r = sh(sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "nomer.py"), out, "z.mp4", *x["nomer"].split())
+        if r.returncode: os.path.exists(out) and os.remove(out); print("сбой номера", ok); continue
+        shutil.move("z.mp4", out)
+    if len(sys.argv) > 2: sh("ffmpeg", "-nostdin", "-v", "error", "-i", out, "-vf", "fps=3,scale=150:-2,tile=12x3", "-frames:v", "1", "-y", f"{sys.argv[2]}/{ok:02d}.jpg")   # густая проверка глазами
     ok += 1; fr = []
     for k in range(6):
         sh("ffmpeg", "-nostdin", "-v", "error", "-ss", f"{x['d'] * (k + .5) / 6:.2f}", "-i", out, "-frames:v", "1", "-vf", "scale=168:-2", "-y", "k.jpg")
