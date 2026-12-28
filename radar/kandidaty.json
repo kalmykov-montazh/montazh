@@ -1,14 +1,16 @@
 {
- "obnovleno": "2026-12-28T12:59Z",
+ "obnovleno": "2026-12-28T13:19Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 30 свежих",
-  "RTVE: 1 подходящих из 32 свежих",
-  "El País: 3 подходящих из 18 свежих",
-  "El Mundo: 0 подходящих из 10 свежих",
-  "20minutos: 4 подходящих из 27 свежих",
-  "Europa Press: 0 подходящих из 7 свежих",
-  "Expansión: 0 подходящих из 2 свежих"
+  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "EFE: 0 подходящих из 0 свежих",
+  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "RTVE: 0 подходящих из 0 свежих",
+  "El País: 3 подходящих из 20 свежих",
+  "El Mundo: 0 подходящих из 9 свежих",
+  "20minutos: 3 подходящих из 26 свежих",
+  "Europa Press: 0 подходящих из 6 свежих",
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
@@ -152,27 +154,19 @@
   },
   {
    "tema": "Última hora de la actualidad política, en directo | Maribel Vaquero (PNV) se reúne con Felipe VI en la ronda de contactos para la investidura de Feijóo",
-   "izdaniy": 2,
+   "izdaniy": 1,
    "izdaniya": [
-    "20minutos",
     "El País"
    ],
-   "pervoe": "2026-12-28T07:15Z",
+   "pervoe": "2026-12-28T09:59Z",
    "poslednee": "2026-12-28T12:51Z",
    "ssylki": [
-    "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html",
     "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html"
    ],
    "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Ronda de consultas con el Rey, en directo | El Rey Felipe VI inicia con UPN la ronda de consultas para proponer el candidato a presidente del Gobierno",
-     "ssylka": "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html",
-     "vremya": "2026-12-28T07:15Z"
-    },
     {
      "izd": "El País",
      "zagolovok": "Última hora de la actualidad política, en directo | Cristina Ibarrola (UPN) inicia la ronda de consultas con el Rey para la investidura de Feijóo",
@@ -265,19 +259,12 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-28T07:15Z",
+   "pervoe": "2026-12-28T10:57Z",
    "poslednee": "2026-12-28T10:57Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wczhnXzFGZUlwcUF2TzVKMmE1Ui1uMXpmbFZfNVZGOWtGTWZzWUhrOEliNi1YTTkxV2VYc0ZlbzUwWTNGV3lDYXBPVmlOUTlORDVYWjFua2hKUGtQLVd2V3RDTllYVlVmak42Y2FoeXkwU3h5ekNjbktGdVZfdw?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLXJfZV8wOHIwdDdUdGhiaGJfdFVvX085eG1yVzZRUTMyY0cySEdQX2JLekh6LTktYmpJTUdwUlpsNHIxaGdwVXZST0lCTlFRbWZITldtalZ2U3dMZlNVemtacXFmRzBIT0tFRmhqVmxVSG1ua1lGYmoyMGRVV2s4X0xXSzZ5NnVXcjdlcjVIYmE5eVdOdGU5WFBFNGstOWxYVHo2RGNYVkRvTklGTzhXVlR3b2dYTlU?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Cataluña, Castilla y León y Baleares, en aviso por nieblas o por olas de hasta 7 metros - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wczhnXzFGZUlwcUF2TzVKMmE1Ui1uMXpmbFZfNVZGOWtGTWZzWUhrOEliNi1YTTkxV2VYc0ZlbzUwWTNGV3lDYXBPVmlOUTlORDVYWjFua2hKUGtQLVd2V3RDTllYVlVmak42Y2FoeXkwU3h5ekNjbktGdVZfdw?oc=5",
-     "vremya": "2026-12-28T07:15Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Un estudio de la Universidad de León alerta de publicidad encubierta en bebidas sin alcohol - EFE - Agencia de noticias",
