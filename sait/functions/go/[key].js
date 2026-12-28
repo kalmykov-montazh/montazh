@@ -103,6 +103,8 @@ const SERVICES = {
   // 14.12.2026 Webgains (сеть одобрила 14.12, площадка 1753132; домен ikhnaie.me — их обход блокировщиков, проверено в Chrome Евгения)
   tui: 'https://assets.ikhnaie.me/click.html?wgcampaignid=1753132&wgprogramid=307403', // TUI Musement ES — экскурсии, билеты, активности по всему миру, 7,5–16 %, кука 30 дней
   wattcycle: 'https://assets.ikhnaie.me/click.html?wgcampaignid=1753132&wgprogramid=310492', // WattCycle — аккумуляторы LiFePO4 для дома (свет при отключениях), автодома, лодки, солнечные панели; 6 %, кука 30 дней, средний чек ~580 €
+  expondo: 'https://assets.ikhnaie.me/click.html?wgcampaignid=1753132&wgprogramid=301530', // 28.12.2026 Expondo ES — оборудование для кафе, мастерских, салонов; 7 %, кука 30 дней. Нельзя: платная реклама на их сайт, сравнение цен (CSS), ремаркетинг
+  corsica: 'https://assets.ikhnaie.me/click.html?wgcampaignid=1753132&wgprogramid=309954', // 28.12.2026 Corsica Ferries ES — паромы Балеары, Корсика, Сардиния, Тулон; 2–5 %, кука 3 дня. Нельзя: платная реклама по их имени
   aliwg: 'https://assets.ikhnaie.me/click.html?wgcampaignid=1753132&wgprogramid=9289', // AliExpress через Webgains: 5 %, кука 30 дней (в CJ кука 3 дня) — главная AliExpress
   // 16.12.2026: Amazon — коды для аудитории до 20.12.2026 23:59 (ANKER10 −10 % Anker, ESMEDICUBE15 −15 % Medicube), код подставляется по ?src=
   anker: 'https://www.amazon.es/b?node=225232787031&tag=kalmykovgroup-21',

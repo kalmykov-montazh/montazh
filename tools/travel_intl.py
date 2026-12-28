@@ -31,7 +31,8 @@ def sections(lang):
             (('Trainline', '/go/trainline?src=katalog-' + lang), 'Renfe, Iryo, Ouigo and European trains in one search, compare prices and journey times', 'Renfe, Iryo, Ouigo y trenes de Europa en una búsqueda, compara precios y duración')]),
         ('Ferries', 'Ferris', 'photo-1500514966906-fe245eea9344', [
             ('ferry', 'Ferries to Mallorca, Ibiza, Menorca, Morocco, Italy and the Canaries, compare companies and take your car', 'Ferris a Mallorca, Ibiza, Menorca, Marruecos, Italia y Canarias, compara navieras y lleva tu coche'),
-            (('Ferryhopper', '/go/ferryhopper?src=katalog-' + lang), 'Another ferry site: Balearics, Greece, Italy, Morocco. Handy to compare prices', 'Otra web de ferris: Baleares, Grecia, Italia, Marruecos. Útil para comparar precios')]),
+            (('Ferryhopper', '/go/ferryhopper?src=katalog-' + lang), 'Another ferry site: Balearics, Greece, Italy, Morocco. Handy to compare prices', 'Otra web de ferris: Baleares, Grecia, Italia, Marruecos. Útil para comparar precios'),
+            (('Corsica Ferries', '/go/corsica?src=katalog-' + lang), 'Mallorca and Menorca to Corsica, Sardinia and Toulon in France, seasonal routes, you can take your car', 'De Mallorca y Menorca a Córcega, Cerdeña y Tolón (Francia), rutas de temporada, puedes llevar el coche')]),
         ('Car rental', 'Alquiler de coches', 'photo-1449965408869-eaa3f722e40d', [
             ('car', 'All rental companies in one search, free cancellation up to 48 h', 'Todas las empresas de alquiler en una búsqueda, cancelación gratuita hasta 48 h'),
             ('car2', 'Another rental comparison site, often cheaper for long rentals', 'Otro comparador de alquiler, a menudo más barato para alquileres largos')]),
