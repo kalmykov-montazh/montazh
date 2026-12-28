@@ -145,7 +145,7 @@ export const PARTNERS = {
   // Одна таблица на обе услуги, бот один раз: start=reg_perevodchik. В рекламу пока НЕ ставим, решение Евгения: вместе с автотурами
   perevodchik: {
     prefix: 'ПЕР', who: 'Анастасия', topic: 'перевод и сопровождение', hidden: true,
-    sheet: 'Перевод и сопровождение (Анастасия)', sheetKey: 'anastasiya',
+    sheet: 'Перевод и сопровождение (Анастасия)', sheetKey: 'anastasiya', chat: 'perevodchik',
     wa: '34697729060', tg: 'https://t.me/analosicka',
     wat: {
       ru: 'Здравствуйте, Анастасия! Нужен переводчик. Заявка {num}',
@@ -156,13 +156,25 @@ export const PARTNERS = {
   },
   diplom: {
     prefix: 'ДИП', who: 'Анастасия', topic: 'омологация диплома', hidden: true,
-    sheet: 'Омологация диплома (Анастасия)', sheetKey: 'diplom',
+    sheet: 'Омологация диплома (Анастасия)', sheetKey: 'diplom', chat: 'perevodchik',
     wa: '34697729060', tg: 'https://t.me/analosicka',
     wat: {
       ru: 'Здравствуйте, Анастасия! Нужна помощь с омологацией диплома. Заявка {num}',
       ua: 'Добрий день, Анастасіє! Потрібна допомога з омологацією диплома. Заявка {num}',
       en: 'Hello Anastasia! I need help with degree recognition. Request {num}',
       es: '¡Hola, Anastasia! Necesito ayuda con la homologación de mi título. Solicitud {num}',
+    },
+  },
+  // 28.12.2026: Александр (Малага), автотуры за машинами в Нидерланды и Бельгию. Форма /avtotur/ (sait/_kg/zayavka_a.js), бот start=reg_avtotur
+  avtotur: {
+    prefix: 'ТУР', who: 'Александр', topic: 'автотур за машиной', hidden: true,
+    sheet: 'Автотуры (Александр)', sheetKey: 'avtotur',
+    wa: '380932447778', tg: '',
+    wat: {
+      ru: 'Здравствуйте, Александр! Интересует автотур за машиной. Заявка {num}',
+      ua: 'Добрий день, Олександре! Цікавить автотур по машину. Заявка {num}',
+      en: 'Hello Alexander! I am interested in a car-buying trip. Request {num}',
+      es: '¡Hola, Alexander! Me interesa el viaje para comprar un coche. Solicitud {num}',
     },
   },
   // 05.12.2026: языковые школы (решение Евгения 30.11, контакты 05.12 — «Языковые школы — контакты для заявок по трём школам»).

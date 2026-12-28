@@ -1,10 +1,10 @@
 // 28.12.2026: две услуги Анастасии — перевод и сопровождение (/perevodchik/, ПЕР-N) и помощь с омологацией диплома (/diplom/, ДИП-N).
 // У каждой услуги своя таблица, sheet и sheetKey в partners.js (Apps Script SHEET_SCRIPT, новые сверху), чат бота общий:
 // Анастасия подключается один раз ссылкой start=reg_perevodchik (pchat3:perevodchik). Копия админу и в BOT_KV.
+// Автотур (/avtotur/, ТУР-N, Александр) идёт через этот же файл: чат бота берётся из поля chat в partners.js, без него — свой ключ услуги.
 import { PARTNERS, nextNumber, sheetRow, NE_DOSHLO, NE_V_TABLICE } from './partners.js';
 
 const HOW = ['Telegram', 'WhatsApp'];
-const CHAT = 'pchat3:perevodchik';
 const line = (s, n) => String(s || '').replace(/[\r\n\t]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, n);
 
 export async function zayavka({ request, env, waitUntil }, o) {
@@ -38,13 +38,13 @@ export async function zayavka({ request, env, waitUntil }, o) {
   const notify = (async () => {
     const inTab = await log;
     if (!env.TG_TOKEN || !env.BOT_KV) return;
-    const pchat = test ? null : await env.BOT_KV.get(CHAT);
+    const pchat = test ? null : await env.BOT_KV.get('pchat3:' + (p.chat || o.key));
     const got = pchat ? await send(pchat, card) : false;
     const admin = await env.BOT_KV.get('admin');
-    if (admin) await send(admin, card + (test ? '\n(проба — Анастасии не ушло)' : pchat ? (got ? '' : NE_DOSHLO) : '\n⚠️ Анастасия не подключена к боту, перешлите ей вручную') + (inTab ? '' : NE_V_TABLICE));
+    if (admin) await send(admin, card + (test ? `\n(проба — партнёру не ушло: ${p.who})` : pchat ? (got ? '' : NE_DOSHLO) : `\n⚠️ ${p.who}: ещё нет подключения к боту, перешлите заявку вручную`) + (inTab ? '' : NE_V_TABLICE));
   })();
   if (typeof waitUntil === 'function') waitUntil(notify); else await notify;
   const what = svc.filter(s => s !== 'Прочее').join(', ').toLowerCase();
   const hi = `Здравствуйте, ${p.who}! ${o.hello}${what ? ': ' + what : ''}. Заявка ${num}`;
-  return json({ ok: true, num, wa: `https://wa.me/${p.wa}?text=${encodeURIComponent(hi)}`, tg: `${p.tg}?text=${encodeURIComponent(hi)}` });
+  return json({ ok: true, num, wa: `https://wa.me/${p.wa}?text=${encodeURIComponent(hi)}`, tg: p.tg ? `${p.tg}?text=${encodeURIComponent(hi)}` : '' });
 }

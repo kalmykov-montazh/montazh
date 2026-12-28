@@ -60,6 +60,9 @@ R = {
     "poezda_m": ok("muse_poezda.png", "Едете поездом? Билеты по Испании и Европе"),
     "str_vnzh": ok("muse_strahovka_vnzh.png", "Нужна страховка для ВНЖ? Полисы на выбор"),
     "zhile": ok("muse_zhile.png", "Квартира в Валенсии? Снять, сдать, купить, продать"),
+    "avtotur": ok("muse_avtotur.png", "Нужна машина из Европы? Автотур со специалистом"),
+    "perevodchik": ok("muse_perevodchik.png", "Не хватает испанского? Переводчик пойдёт с вами"),
+    "diplom": ok("muse_diplom.png", "Диплом не испанский? Помощь с омологацией"),
     "vse": ok("muse_vse_dlya_zhizni.png", "Живёте в Испании? Всё для жизни в одном месте"),
 }
 
@@ -85,6 +88,9 @@ TEMY = [
     (r"ипотек", ["ipoteka"]),
     (r"(купить|продать|покупк\w*|продаж\w*) (квартир|жиль|дом)", ["zhile", "ipoteka"]),  # 21.12.2026 Сергей
     (r"сдать квартир|сда[юёе]\w* квартир|посуточн|туристическ\w* лиценз|хозяев\w* квартир", ["upravl", "zhile"]),
+    (r"автотур|подержанн|пригон|пригна|машин\w* из (европ|герман|нидерланд|бельг)", ["avtotur", "rastam"]),  # 28.12.2026 Александр
+    (r"переводчик|при[её]м\w* (к|у) врач|языков\w* барьер", ["perevodchik"]),  # 28.12.2026 Анастасия
+    (r"омологац|диплом", ["diplom"]),  # 28.12.2026 Анастасия
     (r"растамож|номера|\bitv\b|обмен\w* прав|водительск", ["rastam"]),
     (r"перевод\w* (денег|из украин)|банк спрос|происхожден\w* денег|сбережен|наличн", ["perevod"]),
     (r"мебел|кухн\w* на заказ|шкаф", ["mebel"]),
@@ -106,7 +112,7 @@ TEMY = [
 # Общий круг. Протеин, корм, кухни, ремонт, Дубай, кондиционеры — только в ролик ровно на эту тему
 # 20.12.2026 (Евгений, единая концепция): половина — поездки и VPN, юристы 3 из 20, остальное партнёры
 # 21.12.2026: круг 30, как в scripts/plashki_muse/vybor.py
-KRUG = ["oteli", "yuristy", "otel_p", "espanole", "bilety", "vpn_bank", "ipoteka", "reys_ot", "str_vnzh", "avto", "shpargalka", "rodnye", "esim", "perevod", "bagazh_v", "yuristy", "poezda", "rastam", "transfer", "vpn", "shk_viza", "avto_sv", "yuristy", "str_poezdka", "shpargalka", "paromy", "zhile", "poezdki", "yuristy", "vse"]
+KRUG = ["oteli", "yuristy", "otel_p", "espanole", "bilety", "avtotur", "vpn_bank", "ipoteka", "reys_ot", "str_vnzh", "avto", "shpargalka", "rodnye", "perevodchik", "esim", "perevod", "bagazh_v", "yuristy", "poezda", "rastam", "transfer", "vpn", "shk_viza", "avto_sv", "diplom", "yuristy", "str_poezdka", "shpargalka", "paromy", "zhile", "poezdki", "yuristy", "vse"]
 # скрин -> плашка Мус (hf/plashki_muse/<имя>.png). Нет пары — остаётся старый скрин
 MUSE = {"usl_yuristy.png": "yurist", "shpargalka_oshibki.png": "zashita_vnzh", "usl_ipoteka.png": "ipoteka", "usl_rastam.png": "avto", "usl_oae.png": "dubai", "usl_perevod.png": "perevod",
         "usl_upravl.png": "upravlenie", "usl_mebel.png": "kuhni", "usl_remont.png": "remont", "usl_kondic.png": "kond", "usl_strahovka.png": "strahovka", "usl_espanole.png": "shkoly",
@@ -114,7 +120,7 @@ MUSE = {"usl_yuristy.png": "yurist", "shpargalka_oshibki.png": "zashita_vnzh", "
         "razd_esim.png": "esim", "razd_vpn.png": "vpn", "razd_reys.png": "reys", "razd_bagazh.png": "bagazh", "razd_avto.png": "arenda_avto", "usl_avto.png": "arenda_avto", "razd_oteli.png": "oteli",
         "razd_transfer.png": "transfer", "razd_paromy.png": "paromy", "razd_poezda.png": "poezda", "razd_ekskursii.png": "ekskursii", "razd_strahovka.png": "strahovka_poezdka",
         "razd_bilety.png": "bilety", "razd_poezdki_vse.png": "polet", "puteshestviya.png": "polet", "plitki.png": "pereezd", "shapka.png": "pereezd",
-        "muse_otel_pervye.png": "otel_pervye", "muse_avto_svoey.png": "avto_svoey", "muse_rodnye.png": "rodnye", "muse_reys_otmenili.png": "reys_otmenili", "muse_bagazh_vecher.png": "bagazh_vecher", "muse_vpn_bank.png": "vpn_bank", "muse_shkoly_viza.png": "shkoly_viza", "muse_poezda.png": "poezda", "muse_strahovka_vnzh.png": "strahovka_vnzh", "muse_vse_dlya_zhizni.png": "vse_dlya_zhizni", "muse_zhile.png": "zhile"}
+        "muse_otel_pervye.png": "otel_pervye", "muse_avto_svoey.png": "avto_svoey", "muse_rodnye.png": "rodnye", "muse_reys_otmenili.png": "reys_otmenili", "muse_bagazh_vecher.png": "bagazh_vecher", "muse_vpn_bank.png": "vpn_bank", "muse_shkoly_viza.png": "shkoly_viza", "muse_poezda.png": "poezda", "muse_strahovka_vnzh.png": "strahovka_vnzh", "muse_vse_dlya_zhizni.png": "vse_dlya_zhizni", "muse_zhile.png": "zhile", "muse_avtotur.png": "avtotur", "muse_perevodchik.png": "perevodchik", "muse_diplom.png": "diplom"}
 def muse(img, text=""):
     if img == "usl_perevod.png" and re.search("украин", (text or "").lower()): return "perevod_ua"
     return MUSE.get(img)
