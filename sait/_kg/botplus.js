@@ -21,7 +21,7 @@ export const SEGS = {
 
 // Кнопки партнёров (ссылки через /go/ — со счётчиком переходов)
 const P = {
-  razbor:  { text: '📝 Разбор договора аренды — от 80 €', callback_data: 'razbor' },
+  razbor:  { text: '📝 Разбор договора аренды — 80 €', callback_data: 'razbor' },
   yuristy: { text: '⚖️ Юрист: бесплатная консультация', url: SITE + '/yuristy/zayavka/?src=bot' },
   ipoteka: { text: '🏦 Ипотека: бесплатная оценка', url: SITE + '/ipoteka/?src=bot' },
   rastamozhka: { text: '🚙 Растаможка и авто: оставить заявку', url: SITE + '/rastamozhka/?src=bot' }, // 03.12.2026 Дмитрий Поплавский
@@ -65,7 +65,7 @@ export const BY_PAID = {
   pokupka: ['ipoteka', 'zhile'], hozyain: ['upravlenie', 'zhile'], ispanskiy: ['espanole', 'aip'], valencia: ['oteli', 'transfer'], fallas: ['oteli', 'transfer'],
 };
 // украинские подписи для кнопок под украинскими шпаргалками
-const UA_TXT = { zhile: '🔑 Зняти, здати, купити або продати квартиру', yuristy: '⚖️ Юрист: безкоштовна консультація', priehal: '📗 Гайд «Приїхав до Іспанії»: захист, TIE, банк покроково', razbor: '📝 Розбір договору оренди — від 80 €', videogaid: '🎬 Відеогайд «Договір без пасток» — 29 €' };
+const UA_TXT = { zhile: '🔑 Зняти, здати, купити або продати квартиру', yuristy: '⚖️ Юрист: безкоштовна консультація', priehal: '📗 Гайд «Приїхав до Іспанії»: захист, TIE, банк покроково', razbor: '📝 Розбір договору оренди — 80 €', videogaid: '🎬 Відеогайд «Договір без пасток» — 29 €' };
 const BY_SEG = { rent: ['zhile', 'razbor', 'realty'], buy: ['zhile', 'ipoteka', 'yuristy'], move: ['yuristy', 'priehal', 'rastamozhka', 'diplom'], live: ['yuristy', 'perevodchik', 'iberdrola', 'bbva'], trip: ['oteli', 'avto', 'esim'],
   learn: ['espanole', 'aip', 'shkoly'], car: ['calcrast', 'rastamozhka', 'avtotur'] };   // 17.12.2026
 
