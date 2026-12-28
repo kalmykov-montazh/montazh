@@ -86,10 +86,14 @@ STRONG3_WINDOWS = STRONG_WINDOWS + [('news_day', '14:30', '15:30')]
 # Совпало: с 25.11 (третий слот) просмотры дня упали со 115–250 тыс. до 47–110 тыс., хиты месяца все 21:40–01:50.
 # Остаются: новость утро, новость вечер, сильный 21:30–22:30, длинный 01:30–02:45. Копия до правки — textposts.py.bak-0412s3off
 STRONG3_OFF_FROM = datetime.date(2026, 12, 4)
+# 28.12.2026 19:35, «да» Евгения: дневной сильный 14:30–15:30 ВОЗВРАЩАЕТСЯ с 29.12 (слот 4, «С-…» из «Новости день»).
+# Новостей в профиль с 29.12 не больше 3 в день (файл «FB — новости: рубрики…»), поэтому всего текстов в день столько же.
+# Разбор через неделю, ~05.01.2027. Копия до правки — textposts.py.bak2812s3
+STRONG3_ON_FROM = datetime.date(2026, 12, 29)
 TEXT_GAP = 120                            # минут минимум между двумя текстами
 
 def _windows(day):
-    if STRONG3_FROM <= day < STRONG3_OFF_FROM:
+    if day >= STRONG3_ON_FROM or STRONG3_FROM <= day < STRONG3_OFF_FROM:
         return STRONG3_WINDOWS
     if day >= STRONG_FROM:
         return STRONG_WINDOWS
@@ -209,7 +213,7 @@ def _drop_strong3_jobs(days, now):
             continue
         try: day = datetime.date.fromisoformat(j['day'])
         except Exception: continue
-        if day < STRONG3_OFF_FROM:
+        if day < STRONG3_OFF_FROM or day >= STRONG3_ON_FROM:
             continue
         key = f"{j['day']} 4"
         if days.get(key, {}).get('статус') not in (None, 'задание'):
@@ -1227,7 +1231,8 @@ def publish(page, j):
         return _ru_only(page, j)
     if kind == 'ua_only':                      # 28.11.2026: дослать только украинскую версию
         return _ua_only(page, j)
-    path = _next_text(kind, j.get('day'))
+    # 28.12.2026: повтор хита — только в вечерний слот 1, дневной слот 4 (14:30) повтор не трогает
+    path = _next_text(kind, j.get('day') if j.get('slot') != 4 else None)
     if not path:
         raise RuntimeError(f"нет текста в «Посты!\\{FOLDER_NAMES.get(kind, 'Длинные')}» — слот пропущен")
     meta, text = _parse(path)
