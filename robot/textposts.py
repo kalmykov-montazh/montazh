@@ -2042,6 +2042,47 @@ def _topic_service(title, text=''):
             return t.format(u=GO.format(k=k))
     return None
 
+# 28.12.2026 («да» Евгения 22:46): Facebook иногда показывает комментарий позже 6–9 секунд, и робот слал ложную ошибку
+# (пост про креветки, 22:42: комментарий стоял). Смотрим до 40 секунд, потом обновляем страницу и смотрим ещё раз.
+# Второй раз комментарий НЕ отправляем, дублей не будет. Поле ввода не считаем: текст в нём ещё не отправлен.
+# Копия до правки — textposts.py.bak-2812vidno
+SEEN_JS = """(mark) => {
+  const dec = t => { try { return decodeURIComponent(t); } catch (e) { return t; } };
+  const inBox = n => !!(n && n.closest && n.closest('[role="textbox"], [contenteditable="true"]'));
+  for (const a of document.querySelectorAll('a[href]'))
+    if (!inBox(a) && (dec(a.href).includes(mark) || (a.innerText || '').includes(mark))) return true;
+  const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  while (w.nextNode()) {
+    const p = w.currentNode.parentElement;
+    if (p && !['SCRIPT', 'STYLE'].includes(p.tagName) && !inBox(p) && w.currentNode.data.includes(mark)) return true;
+  }
+  return false;
+}"""
+
+def _comment_seen(page, line, href):
+    m = re.search(r'(/go/[a-z0-9-]+|t\.me/\+[\w-]+)', line)
+    mark = m.group(1) if m else line[:40]
+    def look(sec):
+        end = time.time() + sec
+        while True:
+            try:
+                if page.evaluate(SEEN_JS, mark):
+                    return True
+            except Exception:
+                pass                             # страница ещё перерисовывается
+            if time.time() >= end:
+                return False
+            time.sleep(2.5)
+    pause(4, 6)
+    if look(40):
+        return True
+    try:
+        page.goto(href, wait_until='domcontentloaded')
+    except Exception as e:
+        log(f'комментарий канал: страница не обновилась ({type(e).__name__}), смотрю, что есть')
+    pause(6, 9)
+    return look(30)
+
 def _channel_comment(page, title, kind, path, text='', meta=None):
     try:
         if kind not in NEWS_KINDS + ('long',):
@@ -2107,11 +2148,12 @@ def _channel_comment(page, title, kind, path, text='', meta=None):
             log(f"ОШИБКА комментарий канал: текст не встал в поле под «{key}» — не отправляю")
             return
         page.keyboard.press('Enter')
-        pause(6, 9)
-        if ('/go/' if svc else 't.me/+') in page.inner_text('body'):
+        if _comment_seen(page, lines[0], href):
             log(f"ГОТОВО комментарий канал: «{key}» ({'новость' if is_news else 'сильный пост'}, одна ссылка: {'сервис ' + svc.split('/go/')[1].split('?')[0] if svc else ('экономика' if money else 'канал')}) {href}")
         else:
-            log(f"ОШИБКА комментарий канал: после Enter ссылки не видно под «{key}» — проверит задача комментариев")
+            what = 'ссылкой на товар или услугу (' + svc.split('/go/')[1].split('?')[0] + ')' if svc else 'ссылкой на Telegram-канал'
+            log(f"ОШИБКА комментарий канал: пост в профиле Facebook «{norm(title)[:80]}» вышел, а наш комментарий с {what} "
+                f"под ним не появился, проверил дважды с обновлением страницы. От вас ничего не нужно, поставит задача комментариев. Пост: {href}")
     except Exception as e:
         log(f"ОШИБКА комментарий канал: {str(e).splitlines()[0][:150] if str(e) else type(e).__name__}")
 
