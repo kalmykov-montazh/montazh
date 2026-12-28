@@ -5,6 +5,8 @@
 #   python3 reklama/reklama.py snyat <ключ> "почему" [--na <ключ замены>]   убрать отовсюду; старые ссылки в постах ведут на замену или в каталог
 #   python3 reklama/reklama.py pauza <ключ> "почему"      убрать из кругов, ссылка, бот и карточка на сайте остаются
 #   python3 reklama/reklama.py tolko-sait <ключ> "почему" из всей рекламы убрать, на сайте и в статьях оставить (28.12.2026)
+#   python3 reklama/reklama.py tolko-tema <ключи> "почему" из общих кругов убрать, под постами на свою тему оставить (28.12.2026)
+#   python3 reklama/reklama.py mesta <круг> ключ=сколько,…  сколько раз услуга стоит в круге (tg, threads_obshiy, threads_dengi, fb_yt)
 #   python3 reklama/reklama.py vernut <ключ>              вернуть после паузы или снятия на те же места
 #   python3 reklama/reklama.py proverka                   всё ли сходится, доли кругов
 #   python3 reklama/reklama.py fbyt                       карта тем и круг для файла проекта (Facebook и YouTube)
@@ -127,6 +129,18 @@ def ubrat(k, pochemu, pauza, na, st='пауза'):
     if not pauza: zakryt(BOT, k); zamena(k, na); u['kartochka_snyata'] = karta_sait(k, True)
     u.update(status=st if pauza else 'снято', data=segodnya(), pochemu=pochemu); wj(REG, R)
 
+def tolko_tema(k, pochemu):
+    R = js(REG); u = R['uslugi'].get(k) or stop(f'ключа «{k}» нет в списке')
+    if u['status'] != 'работает': stop(f'«{k}»: {u["status"]}')
+    for i, l in vse_krugi().items():
+        if k in l: zapisat_krug(i, [x for x in l if x != k])
+    u['tolko_po_teme'] = f'{segodnya()}: {pochemu}'; wj(REG, R)
+
+def mesta(i, k, n):
+    u = js(REG)['uslugi'].get(k) or stop(f'ключа «{k}» нет в списке')
+    if u['status'] != 'работает' or u.get('tolko_po_teme'): stop(f'«{k}» в общий круг не ставим')
+    zapisat_krug(i, vstavit([x for x in vse_krugi()[i] if x != k], k, int(n)))
+
 def vernut(k):
     R = js(REG); u = R['uslugi'].get(k) or stop(f'ключа «{k}» нет в списке')
     if u['status'] == 'работает': stop(f'«{k}» и так работает')
@@ -197,6 +211,7 @@ def oshibki():
             if u and u['vid'] != 'kanal' and k != 'poezdki' and not ssylka_est(k): bad.append(f'{k}: нет ссылки /go/')
         if any(a == b for a, b in zip(l, l[1:] + l[:1])): bad.append(f'круг «{i}»: одна услуга дважды подряд')
     for k, u in R.items():
+        if u.get('tolko_po_teme') and any(k in l for l in kr.values()): bad.append(f'{k}: только по теме, а стоит в общем круге')
         if u['status'] != 'работает':
             for p in (ADS, BLO, TXT):
                 if stroki(p, k): bad.append(f'{k}: {u["status"]}, а тема открыта в {p.name}')
@@ -259,7 +274,15 @@ def main():
     elif c == 'fbyt': print(fbyt())
     elif c == 'dobavit': dobavit(a[1]); sohranit()
     elif c in ('snyat', 'pauza'): ubrat(a[1], a[2] if len(a) > 2 and not a[2].startswith('--') else '', c == 'pauza', na); sohranit()
-    elif c == 'tolko-sait': ubrat(a[1], a[2], True, None, SAIT); sohranit()
+    elif c == 'tolko-sait':   # можно несколько ключей через запятую
+        for k in a[1].split(','): ubrat(k, a[2], True, None, SAIT)
+        sohranit()
+    elif c == 'tolko-tema':   # из общих кругов убрать, под постами на свою тему оставить
+        for k in a[1].split(','): tolko_tema(k, a[2])
+        sohranit()
+    elif c == 'mesta':        # mesta tg avto=12,bilety=11 — сколько раз услуга стоит в круге
+        for x in a[2].split(','): mesta(a[1], *x.split('='))
+        sohranit()
     elif c == 'vernut': vernut(a[1]); sohranit()
-    else: stop('команды: spisok, dobavit, snyat, pauza, tolko-sait, vernut, proverka, fbyt')
+    else: stop('команды: spisok, dobavit, snyat, pauza, tolko-sait, tolko-tema, mesta, vernut, proverka, fbyt')
 if __name__ == '__main__': main()

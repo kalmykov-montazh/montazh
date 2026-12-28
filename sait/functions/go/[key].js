@@ -129,7 +129,7 @@ const SERVICES = {
   alidom: 'https://www.anrdoezrs.net/click-101952002-17242063',         // дом и мебель
   aliavto: 'https://www.anrdoezrs.net/click-101952002-17242069',        // автотовары
   alitech: 'https://www.anrdoezrs.net/click-101952002-17242082',        // телефоны, аксессуары, электроника
-  alirasprodazha: 'https://www.anrdoezrs.net/click-101952002-17242131', // распродажа до 90 %
+  alirasprodazha: 'https://assets.ikhnaie.me/click.html?wgcampaignid=1753132&wgprogramid=9289', // 28.12.2026: через Webgains, кука 30 дней (в CJ было 3 дня, click-101952002-17242131)
   // 07.12.2026: Rentcarla (Addrevenue, 12 % частичная оплата / 5 % полная) — только в статьи-сравнения проката, главный прокат остаётся DiscoverCars (/go/avto)
   rentcarla: 'https://addrevenue.io/t?a=988475&c=3472925',
   // 07.12.2026: English Army — духи, украшения и одежда известных марок (10 %), это не английский язык, только в товарные статьи

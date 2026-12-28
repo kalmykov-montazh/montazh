@@ -151,27 +151,25 @@ const A = {
 // Порядок двадцатки: П Ю П Пр П М П Пр П Ю П Пр П М П Пр П Ю П Св. Новый партнёр — заменить им строку того же вида, доли держать.
 // Не ставим: investory, iberdrola (пауза), автобусы, ситы. Круг до 20.12.2026 — в истории git
 const ROTA_KEYS = [
-  'avto', 'yuristy', 'oteli', 'ipoteka', 'bilety', 'amazon', 'simbye', 'espanole', 'vpn', 'oshibki',
-  'kompensaciya', 'rastamozhka', 'transfer', 'alinovym', 'bagazh', 'zhile', 'trainline', 'yuristy', 'axa', 'arendagaid',
-  'oteli', 'sroki', 'avto', 'aip', 'paromy', 'notino', 'falyas', 'legalizaciya', 'bilety', 'yuristy',
-  'surfshark', 'euroace', 'ekskursii', 'perevodchik', 'diplom', 'avtotur', 'amazones', 'airalo', 'upravlenie', 'economybookings',
-  'yuristy', 'welcome', 'priehal', 'oteli', 'oshibki', 'avto', 'petplan', 'muzei', 'zaryad', 'fit2trip',
-  'espanole', 'bilety', 'yuristy', 'vpn', 'mebel', 'kompensaciya', 'petgood', 'getrentacar', 'bbva', 'yuristy',
-  'tiqets', 'valenciagaid', 'bagazh', 'oshibki', 'simbye', 'ipoteka', 'trainline', 'amazonofertas', 'oteli', 'strahovka',
-  'tui', 'yuristy', 'transfer', 'rastamozhka', 'avto', 'philips', 'aviaapp', 'aip', 'saily', 'oshibki',
-  'gocity', 'cheklist', 'avto', 'yuristy', 'oteli', 'zhile', 'bilety', 'alidom', 'esim', 'oae',
-  'vpn', 'sroki', 'kompensaciya', 'espanole', 'transfer', 'tehnika', 'bagazh', 'legalizaciya', 'trainline', 'yuristy',
-  'iati', 'avtotur', 'diplom', 'perevodchik', 'pokupkagaid', 'oteli', 'oshibki', 'avto', 'ipoteka', 'ferryhopper',
-  'falyas', 'espanole', 'bilety', 'yuristy', 'hidemy', 'rastamozhka', 'sputnik', 'kosmetika', 'amigo', 'zhile',
-  'qeeq', 'yuristy', 'welcome', 'ispanskiygaid', 'oteli', 'oshibki', 'avto', 'aip', 'audiogid', 'honor',
-  'axa', 'legalizaciya', 'bilety', 'yuristy', 'surfshark', 'euroace', 'kompensaciya', 'amazon', 'autoeurope', 'upravlenie',
-  'sailo', 'yuristy', 'kemping', 'priehal', 'avto', 'oshibki', 'oteli', 'petplan', 'bilety', 'odezhda',
-  'simbye', 'espanole', 'vpn', 'yuristy', 'kompensaciya', 'mebel', 'transfer', 'nordpass', 'bagazh', 'zhile',
-  'trainline', 'sroki', 'fit2trip', 'fallasgaid', 'oteli', 'yuristy', 'avto', 'ipoteka', 'paromy', 'tekstil',
-  'avtotur', 'diplom', 'perevodchik', 'falyas', 'strahovka', 'bilety', 'yuristy', 'vpn', 'rastamozhka', 'ekskursii',
-  'alirasprodazha', 'airalo', 'aip', 'economybookings', 'oshibki', 'welcome', 'razbor', 'vosk', 'yuristy', 'oteli',
-  'remont', 'avto', 'amazones', 'axa', 'oae', 'bilety', 'yuristy', 'simbye', 'espanole', 'kompensaciya',
-  'dropply', 'getrentacar', 'legalizaciya', 'tiqets', 'oshibki', 'bagazh', 'poiskgaid',
+  'yuristy', 'ipoteka', 'amazon', 'avto', 'espanole', 'bilety', 'oteli', 'oshibki', 'kompensaciya', 'rastamozhka',
+  'simbye', 'alinovym', 'vpn', 'bagazh', 'trainline', 'transfer', 'zhile', 'axa', 'falyas', 'yuristy',
+  'arendagaid', 'avto', 'ekskursii', 'paromy', 'bilety', 'oteli', 'sroki', 'aip', 'muzei', 'legalizaciya',
+  'oae', 'yuristy', 'euroace', 'perevodchik', 'diplom', 'avto', 'avtotur', 'simbye', 'amazones', 'vpn',
+  'upravlenie', 'oteli', 'bilety', 'yuristy', 'priehal', 'transfer', 'trainline', 'oshibki', 'petplan', 'espanole',
+  'yuristy', 'avto', 'kompensaciya', 'bbva', 'yuristy', 'axa', 'falyas', 'valenciagaid', 'oteli', 'bilety',
+  'bagazh', 'oshibki', 'ipoteka', 'amazonofertas', 'simbye', 'strahovka', 'yuristy', 'vpn', 'avto', 'ekskursii',
+  'rastamozhka', 'paromy', 'aip', 'oshibki', 'oteli', 'bilety', 'cheklist', 'transfer', 'trainline', 'yuristy',
+  'zhile', 'alidom', 'avto', 'sroki', 'kompensaciya', 'espanole', 'bagazh', 'legalizaciya', 'bilety', 'simbye',
+  'muzei', 'axa', 'falyas', 'oae', 'vpn', 'oteli', 'yuristy', 'avtotur', 'diplom', 'perevodchik',
+  'pokupkagaid', 'avto', 'oshibki', 'ipoteka', 'espanole', 'yuristy', 'rastamozhka', 'bilety', 'transfer', 'trainline',
+  'oteli', 'zhile', 'yuristy', 'ispanskiygaid', 'oshibki', 'aip', 'ekskursii', 'paromy', 'avto', 'vpn',
+  'simbye', 'legalizaciya', 'yuristy', 'euroace', 'kompensaciya', 'amazon', 'upravlenie', 'bilety', 'oteli', 'yuristy',
+  'falyas', 'axa', 'priehal', 'oshibki', 'avto', 'petplan', 'espanole', 'yuristy', 'kompensaciya', 'bagazh',
+  'transfer', 'trainline', 'zhile', 'bilety', 'oteli', 'sroki', 'simbye', 'vpn', 'fallasgaid', 'avto',
+  'yuristy', 'ipoteka', 'avtotur', 'diplom', 'muzei', 'oae', 'perevodchik', 'strahovka', 'yuristy', 'bilety',
+  'oteli', 'ekskursii', 'rastamozhka', 'paromy', 'avto', 'alirasprodazha', 'aip', 'axa', 'falyas', 'oshibki',
+  'razbor', 'transfer', 'trainline', 'yuristy', 'vpn', 'amazones', 'simbye', 'yuristy', 'bilety', 'oteli',
+  'avto', 'espanole', 'kompensaciya', 'legalizaciya', 'oshibki', 'bagazh', 'poiskgaid',
 ];
 export const ROTA = ROTA_KEYS.map(k => [k, A[k]]);
 
@@ -201,36 +199,36 @@ export const TOPIC_NEWS = [
   [/фальяс|фалья|fallas|falles|масклет|mascl/, 'fallasgaid'],
   [/пмж|larga duraci|5 лет (легальн|прожив)|карт\S* tie|\btie\b/, 'sroki'],
   // 10.12.2026: паромы и дом
-  [/яхт|катамаран|парусник|морск\S* прогулк|(аренд|прокат)\S* (лодк|катер)|прав\S* на лодк/, 'sailo'],
-  [/спортзал|тренажёрн|тренажерн|тренировк|фитнес|протеин|креатин|спортпит|спортивн\S* питани|качалк|бодибилд|похуде|мышц|(^|[^а-яё])gym/, 'dropply'],
-  [/лыж|горнолыж|сноуборд|сьерра.невад|пирене|андорр|бакейр|baqueira|формигаль|снегопад/, 'soll'],
-  [/кофевар|кофемашин|блендер|мультиварк/, 'moulinex'],
+// СНЯТО:sailo   [/яхт|катамаран|парусник|морск\S* прогулк|(аренд|прокат)\S* (лодк|катер)|прав\S* на лодк/, 'sailo'],
+// СНЯТО:dropply   [/спортзал|тренажёрн|тренажерн|тренировк|фитнес|протеин|креатин|спортпит|спортивн\S* питани|качалк|бодибилд|похуде|мышц|(^|[^а-яё])gym/, 'dropply'],
+// СНЯТО:soll   [/лыж|горнолыж|сноуборд|сьерра.невад|пирене|андорр|бакейр|baqueira|формигаль|снегопад/, 'soll'],
+// СНЯТО:moulinex   [/кофевар|кофемашин|блендер|мультиварк/, 'moulinex'],
   [/паром|майорк|ибиц|менорк|форментер|балеарск\S* остров/, 'paromy'],
-  [/отключени\S* (свет|электрич)|без света|блэкаут|блекаут|apag[oó]n|зарядн\S* станц|пауэрбанк|павербанк|солнечн\S* панел/, 'zaryad'],
-  [/автодом|автокемпер|кемпер|отключени\S* (свет|электрич)|без света|блэкаут|блекаут|apag[oó]n|солнечн\S* панел|аккумулятор/, 'wattcycle'],   // 14.12.2026 WattCycle (Webgains)
+// СНЯТО:zaryad   [/отключени\S* (свет|электрич)|без света|блэкаут|блекаут|apag[oó]n|зарядн\S* станц|пауэрбанк|павербанк|солнечн\S* панел/, 'zaryad'],
+// СНЯТО:wattcycle   [/автодом|автокемпер|кемпер|отключени\S* (свет|электрич)|без света|блэкаут|блекаут|apag[oó]n|солнечн\S* панел|аккумулятор/, 'wattcycle'],   // 14.12.2026 WattCycle (Webgains)
   // ПАУЗА 18.12.2026, ждём ответа Tradedoubler: [/сч[её]т\S* за (свет|газ|электр)|тариф\S* (на )?(свет|газ|электр)|цен\S* (на )?(свет|газ|электр)|электроэнерг|электричеств|поставщик\S* (света|газа|электр)|iberdrola|ибердрол/, 'iberdrola'],   // 16.12.2026 Iberdrola (Tradedoubler)
-  [/видеоигр|компьютерн\S* игр|\bsteam\b|playstation|xbox|nintendo|геймер|игров\S* (приставк|консол)/, 'igry'],   // 16.12.2026 Fortuna Digital
-  [/(^|[^а-яё])ламп|освещени|люстр/, 'lampy'],
-  [/постельн\S* бель|полотенц|текстил\S* для дом/, 'tekstil'],
+// СНЯТО:igry   [/видеоигр|компьютерн\S* игр|\bsteam\b|playstation|xbox|nintendo|геймер|игров\S* (приставк|консол)/, 'igry'],   // 16.12.2026 Fortuna Digital
+// СНЯТО:lampy   [/(^|[^а-яё])ламп|освещени|люстр/, 'lampy'],
+// СНЯТО:tekstil   [/постельн\S* бель|полотенц|текстил\S* для дом/, 'tekstil'],
   // 07.12.2026: подарки к праздникам (Addrevenue)
 // СНЯТО:vpechatleniya   [/подар(?!и)|корол\S* маг|три корол|трёх корол|трех корол|\breyes\b/, 'vpechatleniya'],
-  [/\bвино\b|винодел|винодельн|\bcava\b/, 'vino'],
-  [/кемпинг|глэмпинг|палатк|автодом/, 'kemping'],
+// СНЯТО:vino   [/\bвино\b|винодел|винодельн|\bcava\b/, 'vino'],
+// СНЯТО:kemping   [/кемпинг|глэмпинг|палатк|автодом/, 'kemping'],
   // 10.12.2026 вечер: духи — NOTINO, поезда — Trainline, страховка в поездку — IATI
-  [/парфюм|(^|[^а-яё])духи|туалетн\S* вод/, 'notino'],
+// СНЯТО:notino   [/парфюм|(^|[^а-яё])духи|туалетн\S* вод/, 'notino'],
   [/поезд(?!к|ок)|электричк|renfe|iryo|ouigo|(^|[^а-яё])ave([^а-яё]|$)|железн\S* дорог/, 'trainline'],
   [/страховк\S* (в|для) поездк|туристическ\S* страховк|медицинск\S* страховк\S* для визы|круиз/, 'axa'],
   [/репетитор|английск\S* (язык|онлайн|урок)|учить английск|уроки онлайн/, 'preply'],
-  [/радиоприём|радиоприем|радиостанц/, 'radio'],
-  [/косметик|уход\S* за (кож|волос)|крем\S* для (лиц|рук)|шампун|парфюм|духи/, 'kosmetika'],
+// СНЯТО:radio   [/радиоприём|радиоприем|радиостанц/, 'radio'],
+// СНЯТО:kosmetika   [/косметик|уход\S* за (кож|волос)|крем\S* для (лиц|рук)|шампун|парфюм|духи/, 'kosmetika'],
   // 08.12.2026: AliExpress по теме
   [/aliexpress|алиэкспресс|алиэкспрес|temu|shein|посылк\S* из кита|покупк\S* в интернет|онлайн-покупк|чёрн\S* пятниц|черн\S* пятниц|распродаж/, 'alinovym'],
   [/отключени\S* (свет|электр)|блэкаут|апагон|apag[oó]n|пауэрбанк|зарядк/, 'alitech'],
-  [/смартфон|нов\S* телефон|купить телефон|honor|хонор|умн\S* час|ноутбук/, 'honor', '📱 Меняете телефон? Магазин HONOR'],   // 21.12.2026: раньше Gshopper
-  [/смартфон|телефон\S* (xiaomi|oppo|samsung)|xiaomi|гаджет|планшет|ноутбук|роутер|робот-пылесос|электроник|техник\S* (дешевл|подорож|цен)/, 'tehnika'],
-  [/одежд|платье|платья|блузк|куртк|пуховик|модн|\bzara\b|primark|распродаж\S* одежд|сезон\S* скид/, 'odezhda'],
+// СНЯТО:honor   [/смартфон|нов\S* телефон|купить телефон|honor|хонор|умн\S* час|ноутбук/, 'honor', '📱 Меняете телефон? Магазин HONOR'],   // 21.12.2026: раньше Gshopper
+// СНЯТО:tehnika   [/смартфон|телефон\S* (xiaomi|oppo|samsung)|xiaomi|гаджет|планшет|ноутбук|роутер|робот-пылесос|электроник|техник\S* (дешевл|подорож|цен)/, 'tehnika'],
+// СНЯТО:odezhda   [/одежд|платье|платья|блузк|куртк|пуховик|модн|\bzara\b|primark|распродаж\S* одежд|сезон\S* скид/, 'odezhda'],
   [/видеорегистратор|автотовар|держател\S* для телефон/, 'aliavto'],
-  [/парол|взлом\S* (аккаунт|почт)|фишинг/, 'nordpass'],
+// СНЯТО:nordpass   [/парол|взлом\S* (аккаунт|почт)|фишинг/, 'nordpass'],
   [/(отмен|задерж)\S*.{0,15}(рейс|вылет)|(рейс|вылет)\S*.{0,15}(отмен|задерж)|забаст\S*.{0,40}(аэропорт|авиа|пилот|ryanair|vueling|iberia)|(аэропорт|авиа|пилот|ryanair|vueling|iberia)\S*.{0,40}бастую?/, 'kompensaciya'],
   [/(забаст|бастую?)\S*.{0,60}(автобус|автотранспорт|метро|электрич|железн\S* дорог)|(автобус|автотранспорт|метро|электрич|железн\S* дорог)\S*.{0,40}(забаст|бастую?)/, 'avto'],   // 22.12.2026: транспорт стоит — нужна машина
   [/ипотек|eur[ií]bor|еврибор|ецб.{0,40}ставк/, 'ipoteka'],
@@ -260,17 +258,17 @@ export const TOPIC_NEWS = [
   [/испанск\S* (язык|курс)|курс\S* испанск|учить испанск|языков\S* школ|\bdele\b/, 'euroace'],
   [/монтаж\S* (видео|ролик)|блогер/, 'montazh'],
   [/собак|кошк|питом|ветеринар|животн|\bп[её]с\b|\bпс[ауо]\b/, 'petplan'],
-  [/собак|кошк|питом|корм\S* для (собак|кош|живот|питом)/, 'petgood'],
-  [/собак|кошк|питом|лакомств|ветеринар/, 'maikai'],   // 14.12.2026
-  [/страхов\S* (в поездк|путешеств|для визы)|шенген/, 'fit2trip'],
+// СНЯТО:petgood   [/собак|кошк|питом|корм\S* для (собак|кош|живот|питом)/, 'petgood'],
+// СНЯТО:maikai   [/собак|кошк|питом|лакомств|ветеринар/, 'maikai'],   // 14.12.2026
+// СНЯТО:fit2trip   [/страхов\S* (в поездк|путешеств|для визы)|шенген/, 'fit2trip'],
   [/страховк|страховани|страхов\S* компани/, 'strahovka'],
   [/рейс|самол[её]т|аэропорт|авиа|лоукост|ryanair|vueling|iberia|wizz/, 'bilety'],
   [/(?<!стиральн\S* |посудомоечн\S* |швейн\S* )машин(?!ист|ост)|автомоб|автопрокат|\bавто\b|водител|\bдтп\b|\bdgt\b|водительск\S* прав|обмен\S* прав|бензин|дизел|топлив|трасс|\bitv\b|техосмотр|парковк|парковат/, 'avto', '🚗 Своей машины пока нет? Аренда авто'],
   [/роуминг|мобильн\S* (интернет|связ|оператор|тариф)|сим-карт|\besim\b/, 'simbye'],
   [/музе|выставк|достопримечат/, 'muzei'],
-  [/парк развлечен|портавентур|portaventura|аквапарк|билет\S* в музе|без очеред|достопримечат/, 'tui'],   // 14.12.2026 TUI Musement
+// СНЯТО:tui   [/парк развлечен|портавентур|portaventura|аквапарк|билет\S* в музе|без очеред|достопримечат/, 'tui'],   // 14.12.2026 TUI Musement
   [/экскурс|\bгид(ы|а|ов|ом|ами)?\b/, 'ekskursii'],
-  [/экскурс|\bгид(ы|а|ов|ом|ами)?\b/, 'tui'],   // 14.12.2026: если Tripster был недавно — TUI Musement
+// СНЯТО:tui   [/экскурс|\bгид(ы|а|ов|ом|ами)?\b/, 'tui'],   // 14.12.2026: если Tripster был недавно — TUI Musement
   [/отпуск(?!\S* (по|из-за|без))|турист|туризм|цен\S* на отел|отел\S* (подорож|дорож|дешев)|путешеств|на праздники|длинн\S* выходн|пасх|\bмост(а|у|ом)?\b/, 'oteli'],
   [/отпуск(?!\S* (по|из-за|без))|турист|туризм|путешеств|на праздники|длинн\S* выходн|пасх|\bмост(а|у|ом)?\b/, 'bilety', '✈️ Родные летят в гости? Цены на билеты'],
   [/отпуск(?!\S* (по|из-за|без))|турист|туризм|путешеств|на праздники|длинн\S* выходн|пасх|\bмост(а|у|ом)?\b/, 'axa'],
@@ -286,7 +284,7 @@ export const TOPIC_ECON = [
   [/покупк\S* (квартир|жиль)|цены на жиль/, 'zhile', '🏠 Купить или продать квартиру: есть агент'],
   [/покупк\S* (квартир|жиль)|цены на жиль|ипотек|\bitp\b/, 'pokupkagaid'],
 // СНЯТО:vpechatleniya   [/подар(?!и)|корол\S* маг|три корол|трёх корол|трех корол|\breyes\b/, 'vpechatleniya'],
-  [/\bвино\b|винодел|винодельн/, 'vino'],
+// СНЯТО:vino   [/\bвино\b|винодел|винодельн/, 'vino'],
   [/фальяс|fallas/, 'falyas'],
   [/фальяс|fallas/, 'fallasgaid'],
   [/ипотек|eur[ií]bor|ецб.{0,40}ставк/, 'ipoteka'],
