@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-28T09:56Z",
+ "obnovleno": "2026-12-28T10:17Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 17 свежих",
-  "RTVE: 2 подходящих из 94 свежих",
-  "El País: 1 подходящих из 10 свежих",
+  "EFE: 2 подходящих из 18 свежих",
+  "RTVE: 2 подходящих из 40 свежих",
+  "El País: 2 подходящих из 10 свежих",
   "El Mundo: 1 подходящих из 7 свежих",
-  "20minutos: 0 подходящих из 29 свежих",
-  "Europa Press: 1 подходящих из 8 свежих",
+  "20minutos: 0 подходящих из 28 свежих",
+  "Europa Press: 0 подходящих из 8 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -64,6 +64,49 @@
    ]
   },
   {
+   "tema": "Última hora de la actualidad política, en directo | Cristina Ibarrola (UPN) inicia la ronda de consultas con el Rey para la investidura de Feijóo",
+   "izdaniy": 3,
+   "izdaniya": [
+    "20minutos",
+    "El País",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-28T05:59Z",
+   "poslednee": "2026-12-28T09:59Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/cambio-gobierno-entra-hoy-su-recta-final-con-las-consultas-rey-que-daran-paso-investidura-feijoo_7078029_0.html",
+    "https://www.europapress.es/nacional/noticia-rey-abre-ronda-consultas-partidos-investidura-feijoo-plenas-negociaciones-vox-20261228074540.html",
+    "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html",
+    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El cambio de Gobierno entra hoy en su recta final con las consultas del Rey que darán paso a la investidura de Feijóo",
+     "ssylka": "https://www.20minutos.es/nacional/cambio-gobierno-entra-hoy-su-recta-final-con-las-consultas-rey-que-daran-paso-investidura-feijoo_7078029_0.html",
+     "vremya": "2026-12-28T05:59Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Rey abre la ronda de consultas con los partidos para la investidura de Feijóo, en plenas negociaciones con Vox",
+     "ssylka": "https://www.europapress.es/nacional/noticia-rey-abre-ronda-consultas-partidos-investidura-feijoo-plenas-negociaciones-vox-20261228074540.html",
+     "vremya": "2026-12-28T06:45Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Ronda de consultas con el Rey, en directo | El Rey Felipe VI inicia con UPN la ronda de consultas para proponer el candidato a presidente del Gobierno",
+     "ssylka": "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html",
+     "vremya": "2026-12-28T07:15Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Cristina Ibarrola (UPN) inicia la ronda de consultas con el Rey para la investidura de Feijóo",
+     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-28T09:59Z"
+    }
+   ]
+  },
+  {
    "tema": "Al menos once desaparecidos en el derrumbe de un edificio de viviendas en Leverkusen - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
@@ -88,41 +131,6 @@
      "zagolovok": "Al menos once desaparecidos en el derrumbe de un edificio de viviendas en Leverkusen - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02bVRTWWFBcnV0ZFBBUmpyYnRKRnlhVUZjbUFlMzBMcE9qdVBLR1lvUnUzRVMtcXRBQzVOenlfS1BpZnVNV3lHSGJYRU1nNS0yNW8zZVNrQklBNlI4VUNrQ205T1p3R3VLakNRWFk1cW5VRjBtZDFIM2ZoV2M?oc=5",
      "vremya": "2026-12-28T07:51Z"
-    }
-   ]
-  },
-  {
-   "tema": "Ronda de consultas con el Rey, en directo | El Rey Felipe VI inicia con UPN la ronda de consultas para proponer el candidato a presidente del Gobierno",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-28T05:59Z",
-   "poslednee": "2026-12-28T07:15Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/cambio-gobierno-entra-hoy-su-recta-final-con-las-consultas-rey-que-daran-paso-investidura-feijoo_7078029_0.html",
-    "https://www.europapress.es/nacional/noticia-rey-abre-ronda-consultas-partidos-investidura-feijoo-plenas-negociaciones-vox-20261228074540.html",
-    "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El cambio de Gobierno entra hoy en su recta final con las consultas del Rey que darán paso a la investidura de Feijóo",
-     "ssylka": "https://www.20minutos.es/nacional/cambio-gobierno-entra-hoy-su-recta-final-con-las-consultas-rey-que-daran-paso-investidura-feijoo_7078029_0.html",
-     "vremya": "2026-12-28T05:59Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Rey abre la ronda de consultas con los partidos para la investidura de Feijóo, en plenas negociaciones con Vox",
-     "ssylka": "https://www.europapress.es/nacional/noticia-rey-abre-ronda-consultas-partidos-investidura-feijoo-plenas-negociaciones-vox-20261228074540.html",
-     "vremya": "2026-12-28T06:45Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Ronda de consultas con el Rey, en directo | El Rey Felipe VI inicia con UPN la ronda de consultas para proponer el candidato a presidente del Gobierno",
-     "ssylka": "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html",
-     "vremya": "2026-12-28T07:15Z"
     }
    ]
   },
