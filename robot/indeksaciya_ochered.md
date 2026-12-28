@@ -221,17 +221,17 @@
 2026-12-26 | https://kalmykovgroup.com/polezno/ua/maskleta-na-falyas-v-valensii-gde-vstat | 26.12 запрошено
 2026-12-26 | https://kalmykovgroup.com/polezno/tseny-v-valensii | 26.12 запрошено
 2026-12-26 | https://kalmykovgroup.com/polezno/ua/tseny-v-valensii | 26.12 запрошено
-2026-12-26 | https://obmen-gagarina.site/korysne/zvidky-letity-z-ukrainy-za-kordon | 
-2026-12-26 | https://obmen-gagarina.site/ru/korysne/zvidky-letity-z-ukrainy-za-kordon | 
+2026-12-26 | https://obmen-gagarina.site/korysne/zvidky-letity-z-ukrainy-za-kordon | 28.12 запрошено
+2026-12-26 | https://obmen-gagarina.site/ru/korysne/zvidky-letity-z-ukrainy-za-kordon | 28.12 запрошено
 2026-12-26 | https://obmen-gagarina.site/korysne/orenda-avto-za-kordonom-bez-kredytnoi-kartky | 
 2026-12-26 | https://obmen-gagarina.site/ru/korysne/orenda-avto-za-kordonom-bez-kredytnoi-kartky | 
 2026-12-26 | https://obmen-gagarina.site/korysne/yak-zabroniuvaty-hotel-za-kordonom | 
 2026-12-26 | https://obmen-gagarina.site/ru/korysne/yak-zabroniuvaty-hotel-za-kordonom | 
 2026-12-26 | https://obmen-gagarina.site/orenda-avto | 
 2026-12-26 | https://obmen-gagarina.site/ru/orenda-avto | 
-2026-12-26 | https://obmen-gagarina.site/korysne/vidklyuchennya-svitla-kharkiv-shcho-maty-vdoma | 
-2026-12-26 | https://obmen-gagarina.site/ru/korysne/vidklyuchennya-svitla-kharkiv-shcho-maty-vdoma | 
+2026-12-26 | https://obmen-gagarina.site/korysne/vidklyuchennya-svitla-kharkiv-shcho-maty-vdoma | 28.12 запрошено
+2026-12-26 | https://obmen-gagarina.site/ru/korysne/vidklyuchennya-svitla-kharkiv-shcho-maty-vdoma | 28.12 запрошено
 2026-12-27 | https://obmen-gagarina.site/obmin-dolariv-na-yevro | 
 2026-12-27 | https://obmen-gagarina.site/ru/obmin-dolariv-na-yevro | 
-2026-12-27 | https://obmen-gagarina.site/korysne/yak-obminyaty-velyku-sumu-valyuty-kharkiv | 
-2026-12-27 | https://obmen-gagarina.site/ru/korysne/yak-obminyaty-velyku-sumu-valyuty-kharkiv | 
+2026-12-27 | https://obmen-gagarina.site/korysne/yak-obminyaty-velyku-sumu-valyuty-kharkiv | 28.12 запрошено
+2026-12-27 | https://obmen-gagarina.site/ru/korysne/yak-obminyaty-velyku-sumu-valyuty-kharkiv | 28.12 запрошено
