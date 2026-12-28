@@ -47,7 +47,7 @@ $adNote = '';
 <article class="art">
 <h1><?= e($item['title']) ?></h1>
 <div class="date"><?= e(news_date_ua($item['date'])) ?></div>
-<?php $h = $item['html']; if (preg_match('~<p>\s*(Реклама[^<]*)</p>\s*$~u', $h, $mm)) { $adNote = $mm[1]; $h = substr($h, 0, -strlen($mm[0])); } echo $h; ?>
+<?php $h = $item['html']; if (preg_match('~<p>\s*(Реклама\. [^<]*)</p>\s*~u', $h, $mm)) { $adNote = $mm[1]; $h = str_replace($mm[0], '', $h); } echo $h; ?>
 </article>
 <?php $other = array_filter($all, function ($n) use ($item) { return $n['slug'] !== $item['slug']; });
 if ($other) { echo '<div class="low"><h2>' . t('Ще корисне', 'Ещё полезное') . '</h2><ul class="card al">';
