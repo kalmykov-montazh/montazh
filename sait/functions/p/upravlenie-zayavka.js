@@ -2,7 +2,7 @@
 // По образцу мебели: имя, телефон, Telegram или WhatsApp, как сдавать (5 вариантов + «Прочее») и где квартира.
 // Заявка: номер УПР-N → строка в таблицу «Заявки — Управление квартирой (Сергей)» → карточка Сергею в бот (после start=reg_upravlenie) + копия админу.
 // Клиент связку с Kalmykov Group не видит (правило 26.11.2026). Имя на «ТЕСТ» — УПР-ТЕСТ, без счётчика, только админу.
-import { nextNumber, NE_DOSHLO, NE_V_TABLICE } from '../../_kg/partners.js';
+import { nomer, kartochka, NE_DOSHLO, NE_V_TABLICE } from '../../_kg/partners.js';
 
 const FORM = '1FAIpQLSe2bUdzd-XQ_mtctrNjWqSxelkCTXwV5yT98TD0zOEpSwPLWQ'; // форма 1rgU3hnv5bIUnUrzl4XtURhUdD7Fbaexc6S6GIFd2Mw4, таблица 1Xj7zMY_wUS8_aIe_A2CR2Zoyim6pTEc5S0ikuzNU8f0
 const E = { num: '744127141', name: '1070701604', phone: '1763216325', how: '1445868189', svc: '1072425006', src: '1216089740' };
@@ -34,7 +34,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   if (name.length < 2 || phone.replace(/\D/g, '').length < 8 || !how || !svc.length || !sum || !d.ok) return json({ error: 'fields' }, 400);
 
   const test = /^тест/i.test(name);
-  const num = test ? 'УПР-ТЕСТ' : await nextNumber(env, 'upravlenie');
+  const { num, povtor } = await nomer(env, 'upravlenie', [phone, '@' + tgu], test);
   const howFull = how + (how === 'Telegram' && tgu ? ' @' + tgu : '');
   const svcTxt = svc.join('; ') + '. Где: ' + sum;
 
@@ -43,7 +43,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   b.set('entry.' + E.how, howFull); b.set('entry.' + E.svc, svcTxt); b.set('entry.' + E.src, src);
   const log = fetch(`https://docs.google.com/forms/d/e/${FORM}/formResponse`, { method: 'POST', body: b }).then(r => r.ok).catch(() => false);
 
-  const card = `🆕 Заявка ${num} от Kalmykov Group\nТема: управление квартирой\nИмя: ${name}\nТелефон: ${phone}\nСвязь: ${howFull}\nГде: ${sum}\nНужно: ${svc.map(s => '\n• ' + s).join('')}`;
+  const card = kartochka(povtor, num, `🆕 Заявка ${num} от Kalmykov Group\nТема: управление квартирой\nИмя: ${name}\nТелефон: ${phone}\nСвязь: ${howFull}\nГде: ${sum}\nНужно: ${svc.map(s => '\n• ' + s).join('')}`);
   const kb = [[{ text: 'WhatsApp', url: 'https://wa.me/' + phone.replace(/\D/g, '') }]];
   if (tgu) kb[0].push({ text: 'Telegram', url: 'https://t.me/' + tgu });
   else kb[0].push({ text: 'Telegram', url: 'https://t.me/+' + phone.replace(/\D/g, '') });

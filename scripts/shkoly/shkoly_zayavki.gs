@@ -31,8 +31,10 @@ function doPost(e) {
     var row = [new Date(), d.num, d.name, d.born, d.mail, d.phone, d.how, d.goal, d.note, d.src, d.test ? 'ПРОБА' : 'Новый', '', ''];
     sh.insertRowAfter(1);
     sh.getRange(2, 1, 1, row.length).setValues([row]);
+    var nov = row.slice(0, 10).concat(['', '', '']), povtor = false; // 28.12.2026: тот же человек ещё раз — дописываем в его строку (povtor.gs)
+    try { povtor = slitPovtor_(sh, 2, nov); } catch (err) { console.error('повтор: ' + err); }
     if (!d.test && d.to) {
-      var body = 'Hola:\n\nOs enviamos un nuevo estudiante de Kalmykov Group.\n\n' +
+      var body = (povtor ? 'Hola:\n\nEste estudiante ya os había escrito y ha completado su solicitud. Es la misma persona, con el mismo número.\n\n' : 'Hola:\n\nOs enviamos un nuevo estudiante de Kalmykov Group.\n\n') +
         'Solicitud: ' + d.num + '\n' +
         'Nombre: ' + d.name + '\n' +
         (d.born ? 'Fecha de nacimiento: ' + d.born + '\n' : '') +
@@ -45,7 +47,7 @@ function doPost(e) {
         'Un saludo,\nKalmykov Group\nhola@kalmykovgroup.com';
       var opt = { name: 'Kalmykov Group' };
       if (d.mail) opt.cc = d.mail;
-      GmailApp.sendEmail(d.to, 'Alumno de Kalmykov Group — ' + d.num, body, opt);
+      GmailApp.sendEmail(d.to, 'Alumno de Kalmykov Group — ' + d.num + (povtor ? ' (datos añadidos)' : ''), body, opt);
     }
     return ContentService.createTextOutput(JSON.stringify({ ok: true })).setMimeType(ContentService.MimeType.JSON);
   } finally { lock.releaseLock(); }

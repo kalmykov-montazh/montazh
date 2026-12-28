@@ -1,5 +1,5 @@
 import { otchet } from '../../_kg/schet.js';
-import { PARTNERS, nextNumber, logLead, NE_DOSHLO } from '../../_kg/partners.js';
+import { PARTNERS, nomer, kartochka, logLead, NE_DOSHLO } from '../../_kg/partners.js';
 import { PAID, FILE_KEYS, offerMsg, sendPaid, btnText, payUrl, PREVIEW, PREVIEW_UA, previewUrl, curPrice } from '../../_kg/paid.js'; // 04.12.2026: платные гайды через Stripe
 import { srokiStart, srokiStep, srokiText } from '../../_kg/sroki.js'; // 18.12.2026: «Мои сроки в Испании» — даты и напоминания
 import { hotelStep, hotelText, hotelDebug, askCity, askFallas } from '../../_kg/hotels.js'; // 16.12.2026: автоподборка отелей
@@ -172,12 +172,12 @@ async function partnerLead(env, m, key, src, lang) {
     await tg(env, 'sendMessage', { chat_id: chat, text: 'ТЕСТ: это ваш аккаунт — заявку не создаю, партнёру не отправляю' });
     return;
   }
-  const num = await nextNumber(env, key);
+  const { num, povtor } = await nomer(env, key, ['@' + (f.username || 'id' + f.id)]);
   const name = [f.first_name, f.last_name].filter(Boolean).join(' ');
   const who = name + (f.username ? ' @' + f.username : '');
   await logLead(key, num, 'Telegram', who, lang === 'ru' ? src : src + '-' + lang);
   try { await remember(env, f, '', src); } catch (e) { /* хранилище не пишет — заявка важнее */ }
-  const card = `🆕 Заявка ${num} от Kalmykov Group\nТема: ${p.topic}${lang === 'ru' ? '' : '\nЯзык клиента: ' + lang.toUpperCase()}\nКлиент: ${who}\nОн сейчас напишет вам в Telegram${f.username ? '' : ' (ника нет — ждите его сообщения)'}`;
+  const card = kartochka(povtor, num, `🆕 Заявка ${num} от Kalmykov Group\nТема: ${p.topic}${lang === 'ru' ? '' : '\nЯзык клиента: ' + lang.toUpperCase()}\nКлиент: ${who}\nОн сейчас напишет вам в Telegram${f.username ? '' : ' (ника нет — ждите его сообщения)'}`);
   const btn = f.username ? { reply_markup: { inline_keyboard: [[{ text: 'Написать клиенту', url: 'https://t.me/' + f.username }]] } } : {};
   const pchat = env.BOT_KV && await env.BOT_KV.get('pchat3:' + key);
   const got = pchat ? ((await tg(env, 'sendMessage', Object.assign({ chat_id: pchat, text: card }, btn))) || {}).ok : false;

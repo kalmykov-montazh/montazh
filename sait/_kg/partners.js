@@ -205,6 +205,21 @@ export async function nextNumber(env, key) {
   }
   return p.prefix + '-' + n;
 }
+// 28.12.2026 (Евгений: «если человек два-три раза перезаполнит, будет куча заявок», ЮР-21 и ЮР-22 — один человек): повторная заявка
+// тому же партнёру за сутки получает ТОТ ЖЕ номер. Узнаём по телефону (последние 9 цифр), почте или нику Telegram. Строки в таблице
+// складывают скрипты Google по одинаковому номеру (scripts/zayavki, scripts/shkoly). kto — контакты, razdel — если номер общий на нескольких (школы)
+export async function nomer(env, key, kto, test, razdel) {
+  const k = [...new Set((kto || []).map(x => { const t = String(x || '').trim().toLowerCase(); if (t.includes('@')) return t.length > 3 ? t : ''; const c = t.replace(/\D/g, ''); return c.length >= 7 ? c.slice(-9) : ''; }).filter(Boolean))]
+    .map(x => 'povtor:' + (razdel || key) + (test ? ':test' : '') + ':' + x);
+  let num = '';
+  if (env.BOT_KV) for (const x of k) { try { num = await env.BOT_KV.get(x) || ''; } catch (e) { /* не прочиталось — считаем новой, заявку не теряем */ } if (num) break; }
+  const povtor = !!num;
+  if (!num) num = test ? PARTNERS[key].prefix + '-ТЕСТ' : await nextNumber(env, key);
+  if (env.BOT_KV) for (const x of k) { try { await env.BOT_KV.put(x, num, { expirationTtl: 86400 }); } catch (e) { /* хранилище не пишет — заявка всё равно идёт дальше */ } }
+  return { num, povtor };
+}
+// карточка партнёру: повтор называем дополнением, чтобы он не принял человека за нового клиента
+export const kartochka = (povtor, num, card) => povtor ? card.replace(/^🆕 [^\n]*/, `🔁 Дополнение к заявке ${num} от Kalmykov Group\nЭто тот же человек, он обратился ещё раз. Номер прежний, в таблице одна строка`) : card;
 // 24.12.2026: приписки к карточке Евгению, если заявка по дороге потерялась (раньше сбой был молчаливый)
 export const NE_DOSHLO = '\n🔴 Партнёр эту карточку НЕ получил, перешлите ему вручную';
 export const NE_V_TABLICE = '\n🔴 В таблицу заявка НЕ записалась, внесите вручную';

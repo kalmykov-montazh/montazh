@@ -2,7 +2,7 @@
 // У каждой услуги своя таблица, sheet и sheetKey в partners.js (Apps Script SHEET_SCRIPT, новые сверху), чат бота общий:
 // Анастасия подключается один раз ссылкой start=reg_perevodchik (pchat3:perevodchik). Копия админу и в BOT_KV.
 // Автотур (/avtotur/, ТУР-N, Александр) идёт через этот же файл: чат бота берётся из поля chat в partners.js, без него — свой ключ услуги.
-import { PARTNERS, nextNumber, sheetRow, NE_DOSHLO, NE_V_TABLICE } from './partners.js';
+import { PARTNERS, nomer, kartochka, sheetRow, NE_DOSHLO, NE_V_TABLICE } from './partners.js';
 
 const HOW = ['Telegram', 'WhatsApp'];
 const line = (s, n) => String(s || '').replace(/[\r\n\t]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, n);
@@ -23,11 +23,11 @@ export async function zayavka({ request, env, waitUntil }, o) {
   if (name.length < 2 || phone.replace(/\D/g, '').length < 8 || !how || !svc.length || !sum || !d.ok) return json({ error: 'fields' }, 400);
 
   const test = /^тест/i.test(name);
-  const num = test ? p.prefix + '-ТЕСТ' : await nextNumber(env, o.key);
+  const { num, povtor } = await nomer(env, o.key, [phone, '@' + tgu], test);
   const howFull = how + (how === 'Telegram' && tgu ? ' @' + tgu : '');
-  if (!test && env.BOT_KV) { try { await env.BOT_KV.put(`zayavka:${o.key}:${num}`, JSON.stringify({ num, name, phone, how: howFull, svc, sum, note, src, t: new Date().toISOString() })); } catch (e) { /* хранилище не пишет — заявка всё равно идёт дальше */ } }
+  if (!test && env.BOT_KV) { try { await env.BOT_KV.put(`zayavka:${o.key}:${num}${povtor ? ':' + Date.now() : ''}`, JSON.stringify({ num, name, phone, how: howFull, svc, sum, note, src, t: new Date().toISOString() })); } catch (e) { /* хранилище не пишет — заявка всё равно идёт дальше */ } }
 
-  const card = `🆕 Заявка ${num} от Kalmykov Group\nТема: ${o.topic}\n👉 ${svc.join(', ')}\nГде: ${sum}${note ? '\nПодробности: ' + note : ''}\nИмя: ${name}\nТелефон: ${phone}\nСвязь: ${howFull}`;
+  const card = kartochka(povtor, num, `🆕 Заявка ${num} от Kalmykov Group\nТема: ${o.topic}\n👉 ${svc.join(', ')}\nГде: ${sum}${note ? '\nПодробности: ' + note : ''}\nИмя: ${name}\nТелефон: ${phone}\nСвязь: ${howFull}`);
   const digits = phone.replace(/\D/g, '');
   const kb = [[{ text: 'WhatsApp', url: 'https://wa.me/' + digits }, { text: 'Telegram', url: 'https://t.me/' + (tgu || '+' + digits) }]];
   const send = (chat, text) => fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/sendMessage`, {

@@ -6,7 +6,7 @@ const S = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'sait'),
 fs.cpSync(S + '/functions', D + '/functions', { recursive: true }); fs.cpSync(S + '/_kg', D + '/_kg', { recursive: true }); fs.writeFileSync(D + '/package.json', '{"type":"module"}');
 globalThis.crypto ??= wc;
 const bad = []; const ok = (c, t) => { if (!c) bad.push(t); };
-const { PARTNERS, nextNumber } = await import(D + '/_kg/partners.js');
+const { PARTNERS, nextNumber, nomer } = await import(D + '/_kg/partners.js');
 let tgc = [], tab = 0, partnerOk = true, tabOk = true;
 globalThis.fetch = async (u, o = {}) => { u = String(u);
   if (u.includes('api.telegram.org')) { const b = JSON.parse(o.body); tgc.push(b); const good = String(b.chat_id) !== 'P' || partnerOk; return new Response(JSON.stringify({ ok: good, result: {} }), { status: good ? 200 : 403 }); }
@@ -36,4 +36,20 @@ partnerOk = false; await run(W.onRequestPost, upd, false); ok(admin().includes('
 // лимит хранилища кончился, обёртка _middleware прячет сбой: у двух клиентов не должен быть один номер из общего счёта
 { const st = { get: async () => '20', put: async () => { throw new Error('limit'); } }, soft = { strict: st, get: st.get, put: async () => {} };
   const n = await nextNumber({ BOT_KV: soft }, 'yuristy'); ok(/^ЮР-\d{10}$/.test(n), 'при сбое хранилища номер из общего счёта, будет повтор: ' + n); }
+// 28.12.2026: тот же человек заполнил ещё раз — номер прежний, партнёру «Дополнение»; другой человек — новый номер
+{ partnerOk = tabOk = true;
+  for (const f of files) {
+    const src = fs.readFileSync(S + '/functions/p/' + f, 'utf8'), M = await import(D + '/functions/p/' + f), kvv = kv(false);
+    const zayav = async x => { tgc = []; const w = []; const b = { name: 'Проверка Кода', phone: '+34600000000', how: 'WhatsApp', ok: true, src: 'site', mail: 'a@b.es', svc: arr(src, 'SVC').slice(0, 1), sum: arr(src, 'SUM')[0], stage: arr(src, 'STAGES')[0], topic: 'Другое', school: 'espanole', born: '1990-01-01', ...x };
+      await M.onRequestPost({ request: new Request('https://kalmykovgroup.com/p/x', { method: 'POST', body: JSON.stringify(b) }), env: { TG_TOKEN: 'T', BOT_KV: kvv }, params: {}, waitUntil: p => w.push(p) }); await Promise.all(w);
+      const t = (tgc.find(z => String(z.chat_id) === 'P') || {}).text || ''; return { t, n: (t.match(/[А-Я]+-\d+/) || [])[0] }; };
+    const a = await zayav({}), b = await zayav({ name: 'Proverka', phone: '600 000 000', mail: 'drugaya@b.es' }), c = await zayav({ phone: '+34611111111', mail: 'c@b.es' });
+    ok(a.n && a.n === b.n && b.t.startsWith('🔁 Дополнение') && a.t.startsWith('🆕'), f + ': повтор не узнан: ' + a.n + ' и ' + b.n);
+    ok(c.n && c.n !== a.n && c.t.startsWith('🆕'), f + ': другой человек принят за повтор: ' + c.n);
+    if (f.startsWith('shkola')) { const e = await zayav({ school: 'aip' }); ok(tgc.some(z => /🆕/.test(z.text)), f + ': заявка во вторую школу принята за повтор'); }
+  }
+  const e = { BOT_KV: kv(false) }; const x = await nomer(e, 'yuristy', ['+34 614 77 86 99', '', '@']), y = await nomer(e, 'yuristy', ['0034614778699']), z = await nomer(e, 'strahovka', ['+34614778699']), q = await nomer(e, 'yuristy', ['@']), w = await nomer(e, 'yuristy', ['@']);
+  ok(x.num === y.num && y.povtor && !z.povtor && !q.povtor && !w.povtor, 'nomer: ' + JSON.stringify([x, y, z, q, w]));
+  const K = await import(D + '/functions/p/[key].js'), kk = kv(false), wa = async () => { tgc = []; const w = []; const r = await K.onRequestPost({ params: { key: 'yuristy-wa' }, request: new Request('https://kalmykovgroup.com/p/x', { method: 'POST', body: JSON.stringify({ name: 'Проверка', phone: '+34600000000' }) }), env: { TG_TOKEN: 'T', BOT_KV: kk }, waitUntil: p => w.push(p) }); await Promise.all(w); return [(await r.json()).url, tgc[0].text]; };
+  const u1 = await wa(), u2 = await wa(); ok(u1[0] === u2[0] && u2[1].startsWith('🔁'), 'кнопка WhatsApp: повтор не узнан'); }
 console.log(bad.length ? '❌ ' + bad.join('\n❌ ') : 'Заявки: ' + files.length + ' форм и бот, всё доходит'); process.exit(bad.length ? 1 : 0);

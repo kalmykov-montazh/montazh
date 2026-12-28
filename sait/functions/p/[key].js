@@ -3,14 +3,14 @@
 // Telegram: через бот @kalmykov_spain_bot (в личку текст не подставить) — бот сам даёт номер, пишет партнёру и в таблицу.
 // 26.11.2026 (решение Евгения): при нажатии WhatsApp бот сразу шлёт партнёру в Telegram «заявка №, сейчас напишет в WhatsApp, время» —
 // если человек сотрёт подставленный текст, партнёр всё равно сопоставит его по времени. Копия — админу, как у Telegram-заявок.
-import { PARTNERS, nextNumber, logLead, waText } from '../../_kg/partners.js';
+import { PARTNERS, nomer, kartochka, logLead, waText } from '../../_kg/partners.js';
 const BOT = 'kalmykov_spain_bot';
 
-async function notifyWa(env, key, num, lang, client) {
+async function notifyWa(env, key, num, lang, client, povtor) {
   if (!env.TG_TOKEN || !env.BOT_KV) return;
   const p = PARTNERS[key];
   const time = new Date().toLocaleTimeString('ru-RU', { timeZone: 'Europe/Madrid', hour: '2-digit', minute: '2-digit' });
-  const card = `🆕 Заявка ${num} от Kalmykov Group\nТема: ${p.topic}${lang === 'ru' ? '' : '\nЯзык клиента: ' + lang.toUpperCase()}${client ? '\nКлиент: ' + client : ''}\nКлиент нажал WhatsApp в ${time} и сейчас напишет вам туда.\nЕсли номера заявки в его сообщении не будет — это он, сверяйте по ${client ? 'телефону и ' : ''}времени`;
+  const card = kartochka(povtor, num, `🆕 Заявка ${num} от Kalmykov Group\nТема: ${p.topic}${lang === 'ru' ? '' : '\nЯзык клиента: ' + lang.toUpperCase()}${client ? '\nКлиент: ' + client : ''}\nКлиент нажал WhatsApp в ${time} и сейчас напишет вам туда.\nЕсли номера заявки в его сообщении не будет — это он, сверяйте по ${client ? 'телефону и ' : ''}времени`);
   const send = (chat, text) => fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/sendMessage`, {
     method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: chat, text }),
   }).then(r => r.ok).catch(() => false);
@@ -77,11 +77,11 @@ export async function onRequestPost({ params, request, env, waitUntil }) {
   const client = name + ', ' + phone;
   // 21.12.2026: hidden (аренда) — имя «ТЕСТ…» даёт пробу: номер АР-ТЕСТ, строка ПРОБА в таблице, партнёра и админа не будим
   const test = p.hidden && /^тест/i.test(name);
-  const num = test ? p.prefix + '-ТЕСТ' : await nextNumber(env, key);
+  const { num, povtor } = await nomer(env, key, [phone], test);
   const zapis = logLead(key, num, 'WhatsApp', client, lang === 'ru' ? src : src + '-' + lang);
   if (!p.sheet) await zapis; // скрипт таблицы отвечает несколько секунд — человека не держим
-  if (p.hidden && !test && env.BOT_KV) await env.BOT_KV.put(`zayavka:${key}:${num}`, JSON.stringify({ num, client, src, lang, t: new Date().toISOString() }));
-  const n = Promise.all([zapis, test ? null : notifyWa(env, key, num, lang, client)]);
+  if (p.hidden && !test && env.BOT_KV) await env.BOT_KV.put(`zayavka:${key}:${num}${povtor ? ':' + Date.now() : ''}`, JSON.stringify({ num, client, src, lang, t: new Date().toISOString() }));
+  const n = Promise.all([zapis, test ? null : notifyWa(env, key, num, lang, client, povtor)]);
   if (typeof waitUntil === 'function') waitUntil(n); else await n;
   return json({ url: `https://wa.me/${p.wa}?text=${encodeURIComponent(waText(key, num, lang))}` });
 }

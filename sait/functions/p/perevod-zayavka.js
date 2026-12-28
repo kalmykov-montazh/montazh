@@ -2,7 +2,7 @@
 // По образцу растаможки: имя, телефон, Telegram или WhatsApp, что нужно (5 услуг + «Прочее») и примерная сумма. Без цен.
 // Заявка: номер ДЕН-N (с ДЕН-7, первые 6 внесены вручную) → строка в таблицу «Заявки — Перевод денег в Испанию (Даниил)» → карточка Даниилу в бот + копия админу.
 // Клиент связку с Kalmykov Group не видит (правило 26.11.2026). Имя на «ТЕСТ» — ДЕН-ТЕСТ, без счётчика, только админу.
-import { nextNumber, NE_DOSHLO, NE_V_TABLICE } from '../../_kg/partners.js';
+import { nomer, kartochka, NE_DOSHLO, NE_V_TABLICE } from '../../_kg/partners.js';
 
 const FORM = '1FAIpQLSezRAkn42sj5YtTa3cAb_kbUNUkSyirKwJlKWQJeVLKEiGk_A';
 const E = { num: '744127141', name: '1070701604', phone: '1763216325', how: '1445868189', svc: '1072425006', src: '1216089740' };
@@ -34,7 +34,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   if (name.length < 2 || phone.replace(/\D/g, '').length < 8 || !how || !svc.length || !sum || !d.ok) return json({ error: 'fields' }, 400);
 
   const test = /^тест/i.test(name);
-  const num = test ? 'ДЕН-ТЕСТ' : await nextNumber(env, 'perevod');
+  const { num, povtor } = await nomer(env, 'perevod', [phone, '@' + tgu], test);
   const howFull = how + (how === 'Telegram' && tgu ? ' @' + tgu : '');
   const svcTxt = svc.join('; ') + '. Сумма: ' + sum;
 
@@ -43,7 +43,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   b.set('entry.' + E.how, howFull); b.set('entry.' + E.svc, svcTxt); b.set('entry.' + E.src, src);
   const log = fetch(`https://docs.google.com/forms/d/e/${FORM}/formResponse`, { method: 'POST', body: b }).then(r => r.ok).catch(() => false);
 
-  const card = `🆕 Заявка ${num} от Kalmykov Group\nТема: перевод денег в Испанию\nИмя: ${name}\nТелефон: ${phone}\nСвязь: ${howFull}\nСумма: ${sum}\nНужно: ${svc.map(s => '\n• ' + s).join('')}`;
+  const card = kartochka(povtor, num, `🆕 Заявка ${num} от Kalmykov Group\nТема: перевод денег в Испанию\nИмя: ${name}\nТелефон: ${phone}\nСвязь: ${howFull}\nСумма: ${sum}\nНужно: ${svc.map(s => '\n• ' + s).join('')}`);
   const kb = [[{ text: 'WhatsApp', url: 'https://wa.me/' + phone.replace(/\D/g, '') }]];
   if (tgu) kb[0].push({ text: 'Telegram', url: 'https://t.me/' + tgu });
   else kb[0].push({ text: 'Telegram', url: 'https://t.me/+' + phone.replace(/\D/g, '') });

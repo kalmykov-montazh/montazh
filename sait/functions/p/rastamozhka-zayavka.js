@@ -3,7 +3,7 @@
 // Заявка: номер АВТ-N → строка в таблицу «Заявки — Растаможка и авто (Дмитрий)» (Google-форма) → карточка Дмитрию в бот + копия админу.
 // Клиенту возвращаем номер — на экране «Заявка принята» кнопки Telegram/WhatsApp Дмитрия с этим номером.
 // Клиент связку с Kalmykov Group не видит (правило 26.11.2026). Имя, начинающееся с «ТЕСТ», — проба: АВТ-ТЕСТ, без счётчика, только админу.
-import { nextNumber, NE_DOSHLO, NE_V_TABLICE } from '../../_kg/partners.js';
+import { nomer, kartochka, NE_DOSHLO, NE_V_TABLICE } from '../../_kg/partners.js';
 
 const FORM = '1FAIpQLSckQtxSSaYJAkhcgmnzxyTyTFOGHVlcllmm1TIpBD3xZY1B9A';
 const E = { num: '744127141', name: '1070701604', phone: '1763216325', how: '1445868189', svc: '1072425006', src: '1216089740' };
@@ -34,7 +34,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   if (name.length < 2 || phone.replace(/\D/g, '').length < 8 || !how || !svc.length || !d.ok) return json({ error: 'fields' }, 400);
 
   const test = /^тест/i.test(name);
-  const num = test ? 'АВТ-ТЕСТ' : await nextNumber(env, 'rastamozhka');
+  const { num, povtor } = await nomer(env, 'rastamozhka', [phone, '@' + tgu], test);
   const howFull = how + (how === 'Telegram' && tgu ? ' @' + tgu : '');
   const svcTxt = svc.join('; ');
 
@@ -43,7 +43,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   b.set('entry.' + E.how, howFull); b.set('entry.' + E.svc, svcTxt); b.set('entry.' + E.src, src);
   const log = fetch(`https://docs.google.com/forms/d/e/${FORM}/formResponse`, { method: 'POST', body: b }).then(r => r.ok).catch(() => false);
 
-  const card = `🆕 Заявка ${num} от Kalmykov Group\nТема: растаможка и авто\nИмя: ${name}\nТелефон: ${phone}\nСвязь: ${howFull}\nНужно: ${svc.map(s => '\n• ' + s).join('')}`;
+  const card = kartochka(povtor, num, `🆕 Заявка ${num} от Kalmykov Group\nТема: растаможка и авто\nИмя: ${name}\nТелефон: ${phone}\nСвязь: ${howFull}\nНужно: ${svc.map(s => '\n• ' + s).join('')}`);
   const kb = [[{ text: 'WhatsApp', url: 'https://wa.me/' + phone.replace(/\D/g, '') }]];
   if (tgu) kb[0].push({ text: 'Telegram', url: 'https://t.me/' + tgu });
   else kb[0].push({ text: 'Telegram', url: 'https://t.me/+' + phone.replace(/\D/g, '') });

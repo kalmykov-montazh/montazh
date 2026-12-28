@@ -6,7 +6,7 @@
 // Почту Алине не шлём (решение 03.12.2026: ей хватит Telegram). Клиент связку с Kalmykov Group не видит.
 // Имя, начинающееся с «ТЕСТ», — проба: без номера, без таблицы, карточка только админу.
 // Лежит в /p/, потому что NetX передаёт на Cloudflare только /p/, /go/, /tg/.
-import { PARTNERS, nextNumber, NE_DOSHLO, NE_V_TABLICE } from '../../_kg/partners.js';
+import { PARTNERS, nomer, kartochka, NE_DOSHLO, NE_V_TABLICE } from '../../_kg/partners.js';
 
 const HOW = ['WhatsApp', 'Telegram'];
 const TOPICS = ['ВНЖ и модификация защиты', 'Аутономо и налоги', 'Покупка жилья', 'Открыть компанию', 'Наследство', 'Другое',
@@ -31,7 +31,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
       || (mail && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail))) return json({ error: 'fields' }, 400);
 
   const test = /^тест/i.test(name);
-  const num = test ? 'ЮР-ТЕСТ' : await nextNumber(env, 'yuristy');
+  const { num, povtor } = await nomer(env, 'yuristy', [phone, mail, '@' + tgu], test);
   const howFull = how + (how === 'Telegram' ? ' @' + tgu : '');
   const client = [name, phone, mail].filter(Boolean).join(', ');
   const p = PARTNERS.yuristy;
@@ -44,7 +44,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
     return fetch(`https://docs.google.com/forms/d/e/${p.form}/formResponse`, { method: 'POST', body: b }).then(r => r.ok).catch(() => false);
   })();
 
-  const card = `🆕 Заявка ${num} от Kalmykov Group\nТема: юристы${topic ? ' — ' + topic : ''}${lang === 'ru' ? '' : '\nЯзык клиента: ' + lang.toUpperCase()}\nИмя: ${name}\nТелефон: ${phone}${mail ? '\nПочта: ' + mail : ''}\nГде ответить: ${howFull}${note ? '\nСитуация: ' + note : ''}\nКлиент оставил заявку на сайте и ждёт ответа`;
+  const card = kartochka(povtor, num, `🆕 Заявка ${num} от Kalmykov Group\nТема: юристы${topic ? ' — ' + topic : ''}${lang === 'ru' ? '' : '\nЯзык клиента: ' + lang.toUpperCase()}\nИмя: ${name}\nТелефон: ${phone}${mail ? '\nПочта: ' + mail : ''}\nГде ответить: ${howFull}${note ? '\nСитуация: ' + note : ''}\nКлиент оставил заявку на сайте и ждёт ответа`);
   const kb = [[{ text: 'WhatsApp', url: 'https://wa.me/' + phone.replace(/\D/g, '') }]];
   if (tgu) kb[0].push({ text: 'Telegram', url: 'https://t.me/' + tgu });
   const send = (chat, text) => fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/sendMessage`, {

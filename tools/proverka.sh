@@ -12,6 +12,7 @@ shag "Бот: все кнопки, RU и UA" node tools/test_bot_ua.mjs
 shag "Бот: сроки документов" node tools/test_sroki.mjs
 shag "Бот: игра «Правда или миф»" node tools/test_mif.mjs
 shag "Заявки партнёрам не теряются" node tools/test_zayavki.mjs
+shag "Повторная заявка: одна строка в таблице" node tools/test_povtor_gs.mjs
 shag "Счётчики кликов в D1" node tools/test_schet.mjs
 shag "Монтаж: фон чистый, без размытия" bash -c '! grep -nE "segment|mediapipe|cv2\.blur|GaussianBlur" scripts/long/otd.py && ! grep -nE "C\.get\(.blur.\)|def mask" scripts/narezka_longa/narezka.py && ! grep -rnE "(^|; *)blur *=" scripts/narezka_longa/primery scripts/narezka_longa/gen.py'
 shag "Сайт: язык и подписи" python3 tools/ssylki_yazyk.py --check

@@ -9,7 +9,7 @@
 // → карточка админу в бот. Españolé с 08.12.2026: письмо уходит Любе на liuba@ihvalencia.com само; кнопка «Отправить Любе в WhatsApp» — запасная.
 // Имя, начинающееся с «ТЕСТ», — проба: номер ШК-ТЕСТ, школе письмо не уходит (скрипт пишет только в таблицу с пометкой), карточка админу.
 // Лежит в /p/, потому что NetX передаёт на Cloudflare только /p/, /go/, /tg/.
-import { nextNumber } from '../../_kg/partners.js';
+import { nomer, kartochka } from '../../_kg/partners.js';
 
 // Адрес веб-приложения Apps Script «Школы — заявки» (аккаунт evgeniy030982). Пусто — пока не развёрнут: заявка только админу в бот.
 const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbx7YqbieDuLXDAb46pAXBXW7zHEKEcT71p8pVZWC10RoXV064SMiTWcc_mOeCq-uI518g/exec';
@@ -60,7 +60,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
 
   const s = SCHOOLS[key];
   const test = /^тест/i.test(name);
-  const num = test ? 'ШК-ТЕСТ' : await nextNumber(env, 'shkoly');
+  const { num, povtor } = await nomer(env, 'shkoly', [phone, mail, '@' + tgu], test, 'shkoly:' + key);
   const howFull = how ? how + (how === 'Telegram' ? ' @' + tgu : '') : '';
   const bornRu = born ? born.split('-').reverse().join('.') : '';
 
@@ -68,7 +68,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   const toScript = SCRIPT_URL ? fetch(SCRIPT_URL, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(row), redirect: 'follow' })
     .then(r => r.ok).catch(() => false) : Promise.resolve(false);
 
-  const card = `🆕 Заявка ${num} — языковая школа\nШкола: ${s.name}\nИмя: ${name}${bornRu ? '\nДата рождения: ' + bornRu : ''}${mail ? '\nПочта: ' + mail : ''}${phone ? '\nТелефон: ' + phone : ''}${howFull ? '\nКак связаться: ' + howFull : ''}${goal ? '\nЦель: ' + goal : ''}${note ? '\nКомментарий: ' + note : ''}\nОткуда: ${srcName}`;
+  const card = kartochka(povtor, num, `🆕 Заявка ${num} — языковая школа\nШкола: ${s.name}\nИмя: ${name}${bornRu ? '\nДата рождения: ' + bornRu : ''}${mail ? '\nПочта: ' + mail : ''}${phone ? '\nТелефон: ' + phone : ''}${howFull ? '\nКак связаться: ' + howFull : ''}${goal ? '\nЦель: ' + goal : ''}${note ? '\nКомментарий: ' + note : ''}\nОткуда: ${srcName}`);
   const kb = [];
   if (s.wa) {
     const t = `Hola, Liuba! Новая заявка от Kalmykov Group ${num}\nИмя: ${name}\nТелефон: ${phone}${howFull ? '\nКак связаться: ' + howFull : ''}${goal ? '\nЦель: ' + goal : ''}${note ? '\n' + note : ''}`;
@@ -91,7 +91,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
     if (key === 'espanole' && !test) {
       const lchat = await env.BOT_KV.get('pchat3:espanole');
       if (lchat) {
-        const lcard = `🆕 Новый студент от Kalmykov Group — заявка ${num}\nИмя: ${name}${phone ? '\nТелефон: ' + phone : ''}${howFull ? '\nКак удобно связаться: ' + howFull : ''}${mail ? '\nПочта: ' + mail : ''}${goal ? '\nЦель: ' + goal : ''}${note ? '\nКомментарий: ' + note : ''}\nКопия заявки ушла вам на почту`;
+        const lcard = kartochka(povtor, num, `🆕 Новый студент от Kalmykov Group — заявка ${num}\nИмя: ${name}${phone ? '\nТелефон: ' + phone : ''}${howFull ? '\nКак удобно связаться: ' + howFull : ''}${mail ? '\nПочта: ' + mail : ''}${goal ? '\nЦель: ' + goal : ''}${note ? '\nКомментарий: ' + note : ''}\nКопия заявки ушла вам на почту`);
         const lkb = [];
         if (phone) lkb.push([{ text: 'WhatsApp студента', url: 'https://wa.me/' + phone.replace(/\D/g, '') }]);
         if (how === 'Telegram' && tgu) lkb.push([{ text: 'Telegram студента', url: 'https://t.me/' + tgu }]);
