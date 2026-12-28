@@ -1,28 +1,29 @@
 {
- "obnovleno": "2026-12-28T07:35Z",
+ "obnovleno": "2026-12-28T07:50Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 13 свежих",
-  "RTVE: 1 подходящих из 50 свежих",
+  "EFE: 2 подходящих из 15 свежих",
+  "RTVE: 1 подходящих из 44 свежих",
   "El País: 0 подходящих из 2 свежих",
   "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 3 подходящих из 28 свежих",
+  "20minutos: 3 подходящих из 30 свежих",
   "Europa Press: 1 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "El Rey abre la ronda de consultas con los partidos para la investidura de Feijóo, en plenas negociaciones con Vox",
+   "tema": "Ronda de consultas con el Rey, en directo | El Rey Felipe VI inicia con UPN la ronda de consultas para proponer el candidato a presidente del Gobierno",
    "izdaniy": 2,
    "izdaniya": [
     "20minutos",
     "Europa Press"
    ],
    "pervoe": "2026-12-28T05:59Z",
-   "poslednee": "2026-12-28T06:45Z",
+   "poslednee": "2026-12-28T07:15Z",
    "ssylki": [
     "https://www.20minutos.es/nacional/cambio-gobierno-entra-hoy-su-recta-final-con-las-consultas-rey-que-daran-paso-investidura-feijoo_7078029_0.html",
-    "https://www.europapress.es/nacional/noticia-rey-abre-ronda-consultas-partidos-investidura-feijoo-plenas-negociaciones-vox-20261228074540.html"
+    "https://www.europapress.es/nacional/noticia-rey-abre-ronda-consultas-partidos-investidura-feijoo-plenas-negociaciones-vox-20261228074540.html",
+    "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html"
    ],
    "zametki": [
     {
@@ -36,6 +37,12 @@
      "zagolovok": "El Rey abre la ronda de consultas con los partidos para la investidura de Feijóo, en plenas negociaciones con Vox",
      "ssylka": "https://www.europapress.es/nacional/noticia-rey-abre-ronda-consultas-partidos-investidura-feijoo-plenas-negociaciones-vox-20261228074540.html",
      "vremya": "2026-12-28T06:45Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Ronda de consultas con el Rey, en directo | El Rey Felipe VI inicia con UPN la ronda de consultas para proponer el candidato a presidente del Gobierno",
+     "ssylka": "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html",
+     "vremya": "2026-12-28T07:15Z"
     }
    ]
   },
