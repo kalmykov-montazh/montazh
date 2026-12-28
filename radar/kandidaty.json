@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-28T19:43Z",
+ "obnovleno": "2026-12-28T20:03Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 12 свежих",
-  "RTVE: 0 подходящих из 81 свежих",
+  "EFE: 1 подходящих из 7 свежих",
+  "RTVE: 0 подходящих из 72 свежих",
   "El País: 2 подходящих из 5 свежих",
-  "El Mundo: 4 подходящих из 9 свежих",
-  "20minutos: 2 подходящих из 23 свежих",
-  "Europa Press: 1 подходящих из 1 свежих",
+  "El Mundo: 2 подходящих из 6 свежих",
+  "20minutos: 1 подходящих из 19 свежих",
+  "Europa Press: 1 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -19,28 +19,14 @@
     "EFE",
     "El País"
    ],
-   "pervoe": "2026-12-28T13:56Z",
+   "pervoe": "2026-12-28T14:53Z",
    "poslednee": "2026-12-28T18:42Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZGVSLVhMakJZbjBMZTU1eUIzQkxoMDBWYTBrRWNaRDYxWVVNMjJLSGUzZndoY2JfemY4ckN0UUljSEZ2d1FCQTY2WFFHRHU3SjREcGlIajJReExRUUZ1TWtmUjBiZl9sVlZmWGljRFNSMjNRUkR4UTN6Nm5ISVZISWdR?oc=5",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdk9fejhNdXJWSGVSaHpLQk1BQTBJek9RRXRZME1qZXNUMTJEUWRPUXZiaGtUOUExdlNSU0tlb0dKV0szc1duaEhFaWpvUlB2TkM4TDF1Z0IxY044Q2cyQ1R5WkdsclFQN2JscEp1S3hoX3BBWmVNSFJXMWpxZWVuWnhtbkROQQ?oc=5",
     "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html",
     "https://www.20minutos.es/internacional/lider-democrata-senado-acusa-trump-hacer-guerra-por-capricho-atacar-cuba-sin-informar-congreso_7078409_0.html",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb2dPTkswbEc2Y3hIUG9kcWpWb0RuWHNaMnJ2d1F5YmNBTXNBNGZZS3FDYWpoVEV2Y0s4ZGUzaE5DMlZ2Nk9OYnRYenl6alNoYWVBT3F0dlVNNGlOZmxRYW1CeEk4MU1xU3Y3MG1ub0ZaZzNRNWxqdzVFaHE3Q3hET2tPX3BfVkpkc2RFeHc5aFdTS3dCZWIzem1n?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Congresistas de EE.UU. cargan contra Trump por el ataque en Cuba sin contar con el aval del Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZGVSLVhMakJZbjBMZTU1eUIzQkxoMDBWYTBrRWNaRDYxWVVNMjJLSGUzZndoY2JfemY4ckN0UUljSEZ2d1FCQTY2WFFHRHU3SjREcGlIajJReExRUUZ1TWtmUjBiZl9sVlZmWGljRFNSMjNRUkR4UTN6Nm5ISVZISWdR?oc=5",
-     "vremya": "2026-12-28T13:56Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "UPN y CC piden que se reconsidere el recorte de subvenciones a los grupos del Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdk9fejhNdXJWSGVSaHpLQk1BQTBJek9RRXRZME1qZXNUMTJEUWRPUXZiaGtUOUExdlNSU0tlb0dKV0szc1duaEhFaWpvUlB2TkM4TDF1Z0IxY044Q2cyQ1R5WkdsclFQN2JscEp1S3hoX3BBWmVNSFJXMWpxZWVuWnhtbkROQQ?oc=5",
-     "vremya": "2026-12-28T14:02Z"
-    },
     {
      "izd": "El País",
      "zagolovok": "Los demócratas cargan contra Trump por su operación en Cuba sin el aval del Congreso: “EE UU no necesita otra guerra”",
@@ -62,18 +48,19 @@
    ]
   },
   {
-   "tema": "Última hora de la actualidad política, en directo | Ada Colau (Frente Amplio) trasladan al Rey su negativa a un Gobierno del PP con Vox por ser este una “amenaza para la democracia”",
+   "tema": "Las fuerzas de izquierdas y el PNV trasladan al Rey su temor a un Gobierno con Vox",
    "izdaniy": 2,
    "izdaniya": [
     "20minutos",
     "El País"
    ],
    "pervoe": "2026-12-28T14:06Z",
-   "poslednee": "2026-12-28T18:57Z",
+   "poslednee": "2026-12-28T19:43Z",
    "ssylki": [
     "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://www.20minutos.es/nacional/las-fuerzas-minoritarias-dan-espalda-feijoo-su-investidura-mientras-cc-condiciona-su-voto-politica-migratoria_7078384_0.html",
-    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html"
+    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://elpais.com/espana/2026-12-28/las-fuerzas-de-izquierdas-y-el-pnv-trasladan-al-rey-su-temor-a-un-gobierno-con-vox.html"
    ],
    "zametki": [
     {
@@ -93,6 +80,12 @@
      "zagolovok": "Última hora de la actualidad política, en directo | Ada Colau (Frente Amplio) trasladan al Rey su negativa a un Gobierno del PP con Vox por ser este una “amenaza para la democracia”",
      "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
      "vremya": "2026-12-28T18:57Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Las fuerzas de izquierdas y el PNV trasladan al Rey su temor a un Gobierno con Vox",
+     "ssylka": "https://elpais.com/espana/2026-12-28/las-fuerzas-de-izquierdas-y-el-pnv-trasladan-al-rey-su-temor-a-un-gobierno-con-vox.html",
+     "vremya": "2026-12-28T19:43Z"
     }
    ]
   },
@@ -121,6 +114,26 @@
      "zagolovok": "El comentado pin que ha llevado Ada Colau en la ronda de consultas con el rey Felipe VI para formar gobierno: \"Qué falta de respeto...\"",
      "ssylka": "https://www.20minutos.es/nacional/comentado-pin-que-ha-llevado-ada-colau-ronda-consultas-con-rey-felipe-vi-para-formar-gobierno-que-falta-respeto_7078479_0.html",
      "vremya": "2026-12-28T17:48Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Rey cierra este martes las consultas para la investidura con Feijóo, al que se prevé que designe como candidato",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-28T19:42Z",
+   "poslednee": "2026-12-28T19:42Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-rey-cierra-martes-consultas-investidura-feijoo-preve-designe-candidato-20261228204204.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Rey cierra este martes las consultas para la investidura con Feijóo, al que se prevé que designe como candidato",
+     "ssylka": "https://www.europapress.es/nacional/noticia-rey-cierra-martes-consultas-investidura-feijoo-preve-designe-candidato-20261228204204.html",
+     "vremya": "2026-12-28T19:42Z"
     }
    ]
   },
