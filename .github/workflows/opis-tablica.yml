@@ -40,5 +40,6 @@ jobs:
             rclone copyto t/novaya.xlsx "$O/_ревизия 28.12/Пробная опись.xlsx" --drive-import-formats xlsx -q
           else
             python3 scripts/opis/zagruzit.py t/novaya.xlsx "$ID"
+            rclone copy t "$O/Текстом" --include "*.tsv" -q
             rclone copy t/rasshifrovki "$O/Расшифровки длинных" -q
           fi
