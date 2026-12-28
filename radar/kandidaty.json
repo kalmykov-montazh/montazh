@@ -1,52 +1,39 @@
 {
- "obnovleno": "2026-12-28T15:00Z",
+ "obnovleno": "2026-12-28T15:20Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 24 свежих",
-  "RTVE: 0 подходящих из 66 свежих",
+  "EFE: 3 подходящих из 15 свежих",
+  "RTVE: 0 подходящих из 89 свежих",
   "El País: 2 подходящих из 13 свежих",
   "El Mundo: 2 подходящих из 10 свежих",
-  "20minutos: 1 подходящих из 21 свежих",
+  "20minutos: 0 подходящих из 18 свежих",
   "Europa Press: 4 подходящих из 12 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
    "tema": "Los demócratas cargan contra Trump por su operación en Cuba sin el aval del Congreso: “EE UU no necesita otra guerra”",
-   "izdaniy": 6,
+   "izdaniy": 5,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El Mundo",
     "El País",
-    "Europa Press",
     "RTVE"
    ],
-   "pervoe": "2026-12-28T09:20Z",
+   "pervoe": "2026-12-28T09:27Z",
    "poslednee": "2026-12-28T14:53Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdWxJMi00NGdMeDh1bzBYa3g4VXg4UUw2NElHUnVreU56OG1BakNkSnh0NWpJcmhRQmpHZVhTR04xMVI0czRkRmFSdFQtOUNLZkRkbmJZajZCWHlOWTdUUzBQbHgtSFBqQ0c0Q20wSU90MU5DLWVNMTdJTmFfWkkwT1lWNmlYWUFGa013NVh6dENMT2Jj?oc=5",
-    "https://www.elmundo.es/internacional/2026/12/28/6b321f48fc6c83ea748b457e.html",
     "https://elpais.com/internacional/2026-12-28/el-gobierno-de-cuba-condena-el-ataque-de-estados-unidos-patria-o-muerte.html",
     "https://www.20minutos.es/internacional/gobierno-cuba-califica-atentado-inaceptable-ataque-amenaza-eeuu-patria-muerte-venceremos_7078258_0.html",
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ1BxcUxBWkFVTGZpNW90STBPX2NPNnE4RWZYT1JKaG1fYzlTVkR5d3FySlBMY0Nxb2lfNWNQWDlpU0VMazRNWWRONVM2TFZ4WnJjWEc1dWo4bWJrRFY4OG9ZYXlOS09qYXRGM2hoTURkSVhHLXA4OEloalZETm5aT0xUdzdkbU1DYkk3RW9tTVF4YlY4djdsRzBtV0tfaENLNzZJ?oc=5",
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ1BxcUxBWkFVTGZpNW90STBPX2NPNnE4RWZYT1JKaG1fYzlTVkR5d3FySlBMY0Nxb2lfNWNQWDlpU0VMazRNWWRONVM2TFZ4WnJjWEc1dWo4bWJrRFY4OG9ZYXlOS09qYXRGM2hoTURkSVhHLXA4OEloalZETm5aT0xUdzdkbU1DYkk3RW9tTVF4YlY4djdsRzBtV0tfaENLNzZJ?oc=5",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTXczaGxKbThET0dueGU4c3d0OE1vcWMxY1RtanN5WlZOTWxiR0Nva05TZzNpOWdrSHhyUDBaREtwTlBuZ0dkd05FcWxZQno2TzFjd2Vfby1LSnA3VHdNOVRDUHUtNndpazluZVBpTFZ0Q2RuT1hhWVZJR2NMV18zQ21ZaEFwQ3M?oc=5",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdk9fejhNdXJWSGVSaHpLQk1BQTBJek9RRXRZME1qZXNUMTJEUWRPUXZiaGtUOUExdlNSU0tlb0dKV0szc1duaEhFaWpvUlB2TkM4TDF1Z0IxY044Q2cyQ1R5WkdsclFQN2JscEp1S3hoX3BBWmVNSFJXMWpxZWVuWnhtbkROQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdk9fejhNdXJWSGVSaHpLQk1BQTBJek9RRXRZME1qZXNUMTJEUWRPUXZiaGtUOUExdlNSU0tlb0dKV0szc1duaEhFaWpvUlB2TkM4TDF1Z0IxY044Q2cyQ1R5WkdsclFQN2JscEp1S3hoX3BBWmVNSFJXMWpxZWVuWnhtbkROQQ?oc=5",
+    "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html",
+    "https://www.20minutos.es/nacional/upn-apoyara-feijoo-investidura-sin-cheques-blanco-le-pide-que-reconsidere-recorte-los-grupos-congreso_7078327_0.html"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno de Cuba exige respeto a su soberanía y denuncia que el ataque de EE.UU. \"viola\" el derecho internacional - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdWxJMi00NGdMeDh1bzBYa3g4VXg4UUw2NElHUnVreU56OG1BakNkSnh0NWpJcmhRQmpHZVhTR04xMVI0czRkRmFSdFQtOUNLZkRkbmJZajZCWHlOWTdUUzBQbHgtSFBqQ0c0Q20wSU90MU5DLWVNMTdJTmFfWkkwT1lWNmlYWUFGa013NVh6dENMT2Jj?oc=5",
-     "vremya": "2026-12-28T09:20Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Primera reacción oficial del Gobierno cubano tras el ataque: \"Exigimos respeto a la soberanía. Esta agresión viola el derecho internacional\"",
-     "ssylka": "https://www.elmundo.es/internacional/2026/12/28/6b321f48fc6c83ea748b457e.html",
-     "vremya": "2026-12-28T09:22Z"
-    },
     {
      "izd": "El País",
      "zagolovok": "El Gobierno de Cuba condena el ataque de Estados Unidos: “¡Patria o muerte!\"",
@@ -102,12 +89,6 @@
      "vremya": "2026-12-28T12:36Z"
     },
     {
-     "izd": "Europa Press",
-     "zagolovok": "Feijóo pide contención y respeto al derecho internacional en Cuba y espera \"máxima información\" del Gobierno de Sánchez",
-     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-pide-contencion-respeto-derecho-internacional-cuba-espera-maxima-informacion-gobierno-sanchez-20261228143838.html",
-     "vremya": "2026-12-28T13:38Z"
-    },
-    {
      "izd": "EFE",
      "zagolovok": "Congresistas de EE.UU. cargan contra Trump por el ataque en Cuba sin contar con el aval del Congreso - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZGVSLVhMakJZbjBMZTU1eUIzQkxoMDBWYTBrRWNaRDYxWVVNMjJLSGUzZndoY2JfemY4ckN0UUljSEZ2d1FCQTY2WFFHRHU3SjREcGlIajJReExRUUZ1TWtmUjBiZl9sVlZmWGljRFNSMjNRUkR4UTN6Nm5ISVZISWdR?oc=5",
@@ -132,16 +113,38 @@
      "vremya": "2026-12-28T14:23Z"
     },
     {
-     "izd": "Europa Press",
-     "zagolovok": "CC denuncia que los grupos pequeños del Congreso se quedarán casi sin personal con los recortes que planean PP y Vox",
-     "ssylka": "https://www.europapress.es/nacional/noticia-cc-denuncia-grupos-pequenos-congreso-quedaran-casi-personal-recortes-planean-pp-vox-20261228152313.html",
-     "vremya": "2026-12-28T14:23Z"
-    },
-    {
      "izd": "El País",
      "zagolovok": "Los demócratas cargan contra Trump por su operación en Cuba sin el aval del Congreso: “EE UU no necesita otra guerra”",
      "ssylka": "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html",
      "vremya": "2026-12-28T14:53Z"
+    }
+   ]
+  },
+  {
+   "tema": "Feijóo pide contención y respeto al derecho internacional en Cuba y espera \"máxima información\" del Gobierno de Sánchez",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-28T09:22Z",
+   "poslednee": "2026-12-28T13:38Z",
+   "ssylki": [
+    "https://www.elmundo.es/internacional/2026/12/28/6b321f48fc6c83ea748b457e.html",
+    "https://www.europapress.es/nacional/noticia-feijoo-pide-contencion-respeto-derecho-internacional-cuba-espera-maxima-informacion-gobierno-sanchez-20261228143838.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Primera reacción oficial del Gobierno cubano tras el ataque: \"Exigimos respeto a la soberanía. Esta agresión viola el derecho internacional\"",
+     "ssylka": "https://www.elmundo.es/internacional/2026/12/28/6b321f48fc6c83ea748b457e.html",
+     "vremya": "2026-12-28T09:22Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Feijóo pide contención y respeto al derecho internacional en Cuba y espera \"máxima información\" del Gobierno de Sánchez",
+     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-pide-contencion-respeto-derecho-internacional-cuba-espera-maxima-informacion-gobierno-sanchez-20261228143838.html",
+     "vremya": "2026-12-28T13:38Z"
     }
    ]
   },
@@ -162,6 +165,26 @@
      "zagolovok": "El PNV comunica al Rey su rechazo a un Gobierno de PP y Vox por temor a un \"retroceso\" en derechos y autogobierno vasco",
      "ssylka": "https://www.europapress.es/nacional/noticia-pnv-comunica-rey-rechazo-gobierno-pp-vox-temor-retroceso-derechos-autogobierno-vasco-20261228152552.html",
      "vremya": "2026-12-28T14:25Z"
+    }
+   ]
+  },
+  {
+   "tema": "CC denuncia que los grupos pequeños del Congreso se quedarán casi sin personal con los recortes que planean PP y Vox",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-28T14:23Z",
+   "poslednee": "2026-12-28T14:23Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-cc-denuncia-grupos-pequenos-congreso-quedaran-casi-personal-recortes-planean-pp-vox-20261228152313.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "CC denuncia que los grupos pequeños del Congreso se quedarán casi sin personal con los recortes que planean PP y Vox",
+     "ssylka": "https://www.europapress.es/nacional/noticia-cc-denuncia-grupos-pequenos-congreso-quedaran-casi-personal-recortes-planean-pp-vox-20261228152313.html",
+     "vremya": "2026-12-28T14:23Z"
     }
    ]
   },
