@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-28T19:23Z",
+ "obnovleno": "2026-12-28T19:43Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 14 свежих",
-  "RTVE: 1 подходящих из 82 свежих",
-  "El País: 2 подходящих из 8 свежих",
-  "El Mundo: 4 подходящих из 12 свежих",
-  "20minutos: 3 подходящих из 21 свежих",
-  "Europa Press: 1 подходящих из 2 свежих",
+  "EFE: 1 подходящих из 12 свежих",
+  "RTVE: 0 подходящих из 81 свежих",
+  "El País: 2 подходящих из 5 свежих",
+  "El Mundo: 4 подходящих из 9 свежих",
+  "20minutos: 2 подходящих из 23 свежих",
+  "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -121,6 +121,26 @@
      "zagolovok": "El comentado pin que ha llevado Ada Colau en la ronda de consultas con el rey Felipe VI para formar gobierno: \"Qué falta de respeto...\"",
      "ssylka": "https://www.20minutos.es/nacional/comentado-pin-que-ha-llevado-ada-colau-ronda-consultas-con-rey-felipe-vi-para-formar-gobierno-que-falta-respeto_7078479_0.html",
      "vremya": "2026-12-28T17:48Z"
+    }
+   ]
+  },
+  {
+   "tema": "Comprobar Bonoloto: resultados de hoy, lunes 28 de diciembre de 2026",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-28T19:00Z",
+   "poslednee": "2026-12-28T19:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-lunes-28-diciembre-2026_7078497_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Comprobar Bonoloto: resultados de hoy, lunes 28 de diciembre de 2026",
+     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-lunes-28-diciembre-2026_7078497_0.html",
+     "vremya": "2026-12-28T19:00Z"
     }
    ]
   },
@@ -355,26 +375,6 @@
      "zagolovok": "El PNV subraya que no apoyará un Gobierno que dependa de Vox - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YZURmTVdHOWoxUEg3MnNxWklfUU9kX1RhSmlVblFCdG1tUy1LWDVoZlZBTEN3QlJpdTROY0VNLURHSy1kOVp6T2M4Z1RyV1czT3JnSEtsYnRCRGZRWE9tUVJzWjJQN2VMRFJUalJqUWE4bDM2WEFfeEFWOW16Zw?oc=5",
      "vremya": "2026-12-28T14:15Z"
-    }
-   ]
-  },
-  {
-   "tema": "Feijóo pide contención y respeto al derecho internacional en Cuba y espera \"máxima información\" del Gobierno de Sánchez",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-28T13:38Z",
-   "poslednee": "2026-12-28T13:38Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-feijoo-pide-contencion-respeto-derecho-internacional-cuba-espera-maxima-informacion-gobierno-sanchez-20261228143838.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Feijóo pide contención y respeto al derecho internacional en Cuba y espera \"máxima información\" del Gobierno de Sánchez",
-     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-pide-contencion-respeto-derecho-internacional-cuba-espera-maxima-informacion-gobierno-sanchez-20261228143838.html",
-     "vremya": "2026-12-28T13:38Z"
     }
    ]
   }
