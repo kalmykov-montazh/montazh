@@ -1,7 +1,7 @@
 // 28.12.2026: складывание повторной заявки в одну строку (scripts/zayavki/povtor.gs). node tools/test_povtor_gs.mjs
 import fs from 'fs'; import vm from 'vm'; import path from 'path'; import { fileURLToPath } from 'url';
 const R = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'); const c = vm.createContext({ Date, console, Logger: {} });
-vm.runInContext(fs.readFileSync(R + '/scripts/zayavki/povtor.gs', 'utf8') + fs.readFileSync(R + '/scripts/shkoly/shkoly_zayavki.gs', 'utf8'), c);
+vm.runInContext(fs.readFileSync(R + '/scripts/zayavki/povtor.gs', 'utf8') + fs.readFileSync(R + '/scripts/zayavki/pochta_hola.gs', 'utf8') + fs.readFileSync(R + '/scripts/shkoly/shkoly_zayavki.gs', 'utf8'), c);
 const list = rows => ({ rows, getLastRow: () => rows.length, getLastColumn: () => rows[0].length, deleteRow: n => rows.splice(n - 1, 1), insertRowAfter: n => rows.splice(n, 0, rows[0].map(() => '')),
   getRange: (r, k, h = 1, w = 1) => ({ getValues: () => rows.slice(r - 1, r - 1 + h).map(x => x.slice(k - 1, k - 1 + w)), setValue: v => { rows[r - 1][k - 1] = v; }, setValues: v => v.forEach((x, i) => x.forEach((y, j) => { rows[r - 1 + i][k - 1 + j] = y; })) }) });
 const bad = [], ok = (x, t) => { if (!x) bad.push(t); };
@@ -19,5 +19,5 @@ ok(c.povtorForm_({ range: { getSheet: () => s }, namedValues: { 'Номер': ['
 const HH = vm.runInContext('HEAD', c); s = list([[...HH]]); const mail = []; c.sheetFor_ = () => s; c.LockService = { getScriptLock: () => ({ waitLock() {}, releaseLock() {} }) }; c.GmailApp = { sendEmail: (...a) => mail.push(a) }; c.ContentService = { MimeType: {}, createTextOutput: () => ({ setMimeType: () => 1 }) };
 const post = o => c.doPost({ postData: { contents: JSON.stringify({ school: 'aip', num: 'ШК-9', name: 'Ира', phone: '+34600000009', mail: 'i@b.es', goal: 'DELE', src: 'fb', to: 'x@y.es', ...o }) } });
 post({}); s.rows[1][10] = 'Связались'; post({ goal: 'Visado', name: 'Ирина Петрова' }); post({ num: 'ШК-10', phone: '+34600000010', mail: 'o@b.es' });
-ok(s.rows.length === 3 && s.rows[2][10] === 'Связались' && s.rows[2][7] === 'DELE\nДополнение: Visado' && s.rows[1][10] === 'Новый' && mail.length === 3 && /datos añadidos/.test(mail[1][1]) && !/datos/.test(mail[2][1]), 'школы: ' + JSON.stringify(s.rows) + mail.map(x => x[1]));
+ok(s.rows.length === 3 && s.rows[2][10] === 'Связались' && s.rows[2][7] === 'DELE\nДополнение: Visado' && s.rows[1][10] === 'Новый' && mail.length === 3 && /datos añadidos/.test(mail[1][1]) && !/datos/.test(mail[2][1]) && mail.every(x => x[0] === 'reservas@aipidiomas.es'), 'школы: ' + JSON.stringify(s.rows) + mail.map(x => x[1]));
 console.log(bad.length ? '❌ ' + bad.join('\n❌ ') : 'Повторы складываются в одну строку'); process.exit(bad.length ? 1 : 0);

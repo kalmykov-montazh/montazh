@@ -1,4 +1,5 @@
 // Apps Script «Школы — заявки» (05.12.2026). Аккаунт evgeniy030982@gmail.com, письма уходят с hola@kalmykovgroup.com (с 28.12.2026).
+// В конец этого скрипта в Google вставлены ещё scripts/zayavki/povtor.gs и scripts/zayavki/pochta_hola.gs.
 // Развернуть: Развернуть → Новое развёртывание → Веб-приложение, «Выполнять от имени: меня», «Доступ: все».
 // Адрес веб-приложения вписать в sait/functions/p/shkola-zayavka.js (SCRIPT_URL).
 // Что делает: принимает заявку с сайта, пишет строку в таблицу школы «Заявки — <школа> (Kalmykov Group)»
@@ -23,25 +24,9 @@ function sheetFor_(school, schoolName) {
   return sh;
 }
 
-// 28.12.2026: письма уходят с hola@kalmykovgroup.com (второй адрес отправителя в Gmail, «Отправлять письма как»).
-// Адрес отключён или Gmail его не принял — письмо уходит по-старому с личного, заявка не теряется.
-var OT = 'hola@kalmykovgroup.com';
-function otpravit_(to, subj, body, opt) {
-  try {
-    if (GmailApp.getAliases().indexOf(OT) >= 0) {
-      GmailApp.sendEmail(to, subj, body, Object.assign({ from: OT }, opt));
-      return OT;
-    }
-    console.error('hola@ не подключён в Gmail, письмо с личного адреса');
-  } catch (err) { console.error('с hola@ не ушло, письмо с личного адреса: ' + err); }
-  GmailApp.sendEmail(to, subj, body, opt);
-  return 'личный';
-}
-
-// Проба отправки с hola@ на свою рабочую почту, школам ничего не уходит.
-function proba_hola() {
-  console.log('ушло с: ' + otpravit_('kalmykovgroup.es@gmail.com', 'Проба: письмо о заявке с hola@', 'Проверка отправки с hola@kalmykovgroup.com', { name: 'Kalmykov Group' }));
-}
+// 28.12.2026: письмо уходит только на эти адреса. Адрес скрипта виден в открытом коде, и адрес получателя из запроса брать нельзя:
+// иначе посторонний мог бы слать письма от нашего имени кому угодно. Новая школа — дописать сюда и в shkola-zayavka.js.
+var ADRESA = { aip: 'reservas@aipidiomas.es', euroace: 'escuela@euroace.net', espanole: 'liuba@ihvalencia.com' };
 
 function doPost(e) {
   var d = JSON.parse(e.postData.contents || '{}');
@@ -53,7 +38,7 @@ function doPost(e) {
     sh.getRange(2, 1, 1, row.length).setValues([row]);
     var nov = row.slice(0, 10).concat(['', '', '']), povtor = false; // 28.12.2026: тот же человек ещё раз — дописываем в его строку (povtor.gs)
     try { povtor = slitPovtor_(sh, 2, nov); } catch (err) { console.error('повтор: ' + err); }
-    if (!d.test && d.to) {
+    if (!d.test && d.to && ADRESA[d.school]) {
       var body = (povtor ? 'Hola:\n\nEste estudiante ya os había escrito y ha completado su solicitud. Es la misma persona, con el mismo número.\n\n' : 'Hola:\n\nOs enviamos un nuevo estudiante de Kalmykov Group.\n\n') +
         'Solicitud: ' + d.num + '\n' +
         'Nombre: ' + d.name + '\n' +
@@ -67,7 +52,7 @@ function doPost(e) {
         'Un saludo,\nKalmykov Group\nhola@kalmykovgroup.com';
       var opt = { name: 'Kalmykov Group' };
       if (d.mail) opt.cc = d.mail;
-      otpravit_(d.to, 'Alumno de Kalmykov Group — ' + d.num + (povtor ? ' (datos añadidos)' : ''), body, opt);
+      otpravit_(ADRESA[d.school], 'Alumno de Kalmykov Group — ' + d.num + (povtor ? ' (datos añadidos)' : ''), body, opt);
     }
     return ContentService.createTextOutput(JSON.stringify({ ok: true })).setMimeType(ContentService.MimeType.JSON);
   } finally { lock.releaseLock(); }
