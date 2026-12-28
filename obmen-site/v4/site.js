@@ -74,5 +74,5 @@ document.addEventListener('click',function(e){var a=e.target.closest('a[data-tri
 function adm(){var s=document.createElement('script');s.src='/kasa.js?v=1';document.body.appendChild(s)}
 function hash(){if(location.hash==='#admin-g7x9'){history.replaceState(null,'',location.pathname);adm()}}
 window.addEventListener('hashchange',hash);hash();
-if($('.home')){var z=document.createElement('div');z.style.cssText='position:absolute;right:0;bottom:0;width:60px;height:60px';z.ondblclick=adm;var ft=$('.ft');if(ft){ft.style.position='relative';ft.appendChild(z)}}
+if($('.home')){var z=document.createElement('div');z.id='sl';z.style.cssText='position:absolute;right:0;bottom:0;width:110px;height:120px;z-index:2;touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent';var zt=0;z.onclick=function(){var n=Date.now();if(n-zt<700){zt=0;adm()}else zt=n};var ft=$('.ft');if(ft){ft.style.position='relative';ft.appendChild(z)}}
 })();
