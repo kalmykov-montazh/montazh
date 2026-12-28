@@ -36,7 +36,8 @@ for (const k of ['constructor', '__proto__', 'toString', 'hasOwnProperty']) {
 ok(!('seg' in JSON.parse(kv.m.get('u:555') || '{}')), 'чужое значение записалось в «кто вы»: оно ломало рассылку всем');
 ok(![...kv.m.keys()].some(k => /constructor|proto/.test(k)), 'мусорные ключи в хранилище: ' + [...kv.m.keys()].filter(k => /constructor|proto/.test(k)));
 // 6. В открытом коде нет личных почт, телефоны партнёров только в полях wa/tg
-{ const t = fs.readFileSync(S + '/_kg/partners.js', 'utf8').split('\n').filter(l => l.trim().startsWith('//')).join('\n'); ok(!/@gmail|\+\d{1,3}[ \d]{9,}/.test(t), 'в комментариях partners.js личные контакты'); }
+{ const t = fs.readFileSync(S + '/_kg/partners.js', 'utf8').split('\n').filter(l => l.trim().startsWith('//')).join('\n'); ok(!/@gmail|\+\d{1,3}[ \d]{9,}/.test(t), 'в комментариях partners.js личные контакты');
+  for (const f of fs.readdirSync(S + '/functions/p')) { const c = fs.readFileSync(S + '/functions/p/' + f, 'utf8').split('\n').filter(l => l.trim().startsWith('//')).join('\n'); ok(!/@gmail|\+\d{1,3}[ \d]{9,}/.test(c), 'в комментариях ' + f + ' телефон партнёра'); } }
 // 7. Скрипт Google «Школы — заявки»: пропуск, формулы, ссылки в письме, предел писем
 { let sheet, mails, props, cache; const nul = () => { sheet = [['H']]; mails = []; cache = {}; };
   const sh = { insertRowAfter: () => sheet.splice(1, 0, []), getRange: () => ({ setValues: v => { sheet[1] = v[0]; } }) };
