@@ -1,0 +1,30 @@
+# Банк живых кадров (28.12.2026): режет куски по плану, 1080x1920, 30 к/с, без звука, кладёт по темам и делает листы с картинками.
+# python3 narezat.py план.json  → «Брокер/Вставки/Живые кадры/<тема>/<имя>.mp4». Печатает только числа.
+import json, os, subprocess, sys
+from PIL import Image, ImageDraw, ImageFont
+P = json.load(open(sys.argv[1])); B = "montazh:Брокер/"; O = "bank"; os.makedirs("src", exist_ok=True)
+sh = lambda *a: subprocess.run(a, capture_output=True, text=True)
+FNT = next((f for f in ("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "fonts/Inter-Bold.ttf") if os.path.exists(f)), None)
+font = ImageFont.truetype(FNT, 17) if FNT else ImageFont.load_default()
+ok, listy = 0, {}
+P.sort(key=lambda x: (x["src"], x["s"])); cur = None
+for x in P:
+    loc = "src/f" + os.path.splitext(x["src"])[1]
+    if x["src"] != cur: sh("rclone", "copyto", B + x["src"], loc); cur = x["src"]
+    d = f"{O}/{x['tema']}"; os.makedirs(d, exist_ok=True); out = f"{d}/{x['name']}.mp4"
+    vf = f"scale='if(gt(a,9/16),-2,1080)':'if(gt(a,9/16),1920,-2)':flags=lanczos,crop=1080:1920:(iw-1080)*{x.get('cx') or .5}:(ih-1920)/2,fps=30"
+    if x.get("blur"): vf += "," + x["blur"]
+    r = sh("ffmpeg", "-nostdin", "-v", "error", "-ss", str(x["s"]), "-i", loc, "-t", str(x["d"]), "-an", "-vf", vf, "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p", "-movflags", "+faststart", "-y", out)
+    if r.returncode: print("сбой", ok, r.stderr[-200:]); continue
+    ok += 1; fr = []
+    for k in range(6):
+        sh("ffmpeg", "-nostdin", "-v", "error", "-ss", f"{x['d'] * (k + .5) / 6:.2f}", "-i", out, "-frames:v", "1", "-vf", "scale=168:-2", "-y", "k.jpg")
+        fr.append(Image.open("k.jpg").copy())
+    listy.setdefault(x["tema"], []).append((x, fr))
+for t, L in listy.items():
+    S = Image.new("RGB", (6 * 170, len(L) * 326), "white"); dr = ImageDraw.Draw(S)
+    for i, (x, fr) in enumerate(L):
+        dr.text((4, i * 326 + 3), f"{x['name']}  ·  {x['d']} с", fill="black", font=font)
+        for k, im in enumerate(fr): S.paste(im, (k * 170, i * 326 + 25))
+    S.save(f"{O}/{t}/_лист.jpg", quality=84)
+sh("rclone", "copy", O, B + "Вставки/Живые кадры", "--transfers", "6"); print("нарезано", ok, "из", len(P))
