@@ -156,6 +156,7 @@ jobs:
           rclone copyto "$W/final.mp4" "montazh:$DEST/!!! $FOLDER.mp4"
           rclone copyto "$W/обложка.jpg" "montazh:$DEST/обложка.jpg"
           rclone copy "$W" "montazh:Брокер/работа/ШОРТС $TOPIC/$FOLDER" --include words_out.json --include modes.json --include overlay.log --include кадры.jpg --include spec.json
+          bash scripts/plejlist/na_disk.sh "$DEST"
           echo "::notice::Готово: $DEST"
       - name: Превью в ветку
         env:

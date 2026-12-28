@@ -94,7 +94,8 @@ jobs:
           DEST: ${{ inputs.dest }}
         run: |
           D=${DEST:-$F}
-          if [ "$D" != "$F" ]; then rclone copyto "montazh:$F/обложка.jpg" "montazh:$D/обложка.jpg"; rclone copyto "montazh:$F/упаковка.txt" "montazh:$D/упаковка.txt"; fi
+          if [ "$D" != "$F" ]; then rclone copyto "montazh:$F/обложка.jpg" "montazh:$D/обложка.jpg"; rclone copyto "montazh:$F/упаковка.txt" "montazh:$D/упаковка.txt"; rclone copyto "montazh:$F/плейлист.txt" "montazh:$D/плейлист.txt" 2>/dev/null || true; fi
           rclone copyto w/out.mp4 "montazh:$D/$G"
           [ -n "$PACK" ] && printf '%s' "$PACK" | rclone rcat "montazh:$D/упаковка.txt"
+          bash scripts/plejlist/na_disk.sh "$D"
           echo "::notice::Готово: $D"

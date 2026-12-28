@@ -296,6 +296,17 @@ for _l in ('ru', 'ua'):
     if _gn['_gc_lines']('000 28.12 Самокаты.txt', _l) != _gn['GC_' + _l.upper() + '_NEWS']: bad.append('под новостью в группах стоит не та фраза')
     if not any(x.startswith(_gn['GC_MARKS']) for x in _gn['_gc_lines']('С-31.txt', _l)): bad.append('робот не узнаёт свой комментарий под рассказом, будут дубли')
 if len(re.findall(r"_group_comments\(page, .*'(?:ru|ua)', (?:ua_path\.name|path\.name|name)\)", _gt)) != 4: bad.append('комментарий в группах вызван без имени файла поста')
+# 29.12.2026: рилсы ложились в Facebook не в тот плейлист: сборщик не клал «плейлист.txt» или писал «НЕДВ», «БИЗ», «Налоги», а таких ключей у робота нет
+sys.path.insert(0, 'scripts/plejlist')
+import plejlist as _pp
+for _k in _pp.R.PL:
+    if _pp.veren(_k) != _k: bad.append(f'плейлист: робот читает свой же ключ {_k} как {_pp.veren(_k)}')
+for _r, _n, _u, _z in (('ВНЖАРР', 'x', '', 'ВНЖАРР'), ('Аренда', 'x', '', 'АРЕНДА'), ('Налоги', '113 Налоговый резидент', '', 'ДЕНЬГИ'), ('БИЗ', 'БИЗ Аутономо или SL', '', 'АВТОНОМО'),
+                       ('НЕДВ', '99 Первая линия моря', '', 'ПОКУПКА'), ('', '62 Машина на газу и страховка', '', 'АВТО'), ('', '46 Отель подешевел после брони', '', 'ПУТЕШ')):
+    if _pp.podobrat(_r, _n, _u)[0] != _z: bad.append(f'плейлист: «{_r}» у «{_n}» → {_pp.podobrat(_r, _n, _u)[0]}, должен быть {_z}')
+for _p in [*(ROOT / '.github/workflows').glob('*.yml'), *(ROOT / 'scripts').rglob('*.sh'), *(ROOT / 'dolg').rglob('*.sh')]:
+    _t = _p.read_text('utf-8', errors='replace')
+    if re.search(r'rclone (rcat|copyto|moveto) [^\n;|&]*/упаковка\.txt"\s*(?:$|[;&}])', _t, re.M) and 'plejlist/na_disk.sh' not in _t: bad.append(f'{_p.name}: кладёт упаковку на Диск, а «плейлист.txt» не проверяет (scripts/plejlist/na_disk.sh)')
 print('файлов проверено:', len(files))
 print('НАЙДЕНО %d:\n%s' % (len(bad), '\n'.join(bad)) if bad else 'РОБОТЫ В ПОРЯДКЕ')
 sys.exit(1 if bad else 0)

@@ -27,4 +27,5 @@ DST="Брокер/На проверке/Шортс Медицина в Испа�
 rclone copyto out.mp4 "montazh:$DST/!!! $ID $NAME — сцены v2.mp4"
 rclone copyto обложка.jpg "montazh:$DST/обложка.jpg"
 rclone copyto упаковка.txt "montazh:$DST/упаковка.txt"
+bash "$(git rev-parse --show-toplevel)/scripts/plejlist/na_disk.sh" "$DST"
 echo "::notice::$ID $NAME готов: $D с, $L LUFS → $DST"

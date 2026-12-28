@@ -11,5 +11,6 @@ for n in sys.argv[1:]:
     c.append(f'rclone copyto "$B/работа/Перемонтаж готовые/{n}/final.mp4" "$G/$D/$N" && rclone copyto cj/{n}.jpg "$G/$D/обложка.jpg"')
     u=f'/home/claude/w/upak/{n}.txt'
     if os.path.exists(u): c.append(f'rclone lsf "$G/$D/упаковка.txt" | grep -q упаковка || {{ echo {base64.b64encode(open(u,"rb").read()).decode()} | base64 -d > u.txt; rclone copyto u.txt "$G/$D/упаковка.txt"; }}')
+    c.append('bash scripts/plejlist/na_disk.sh "Брокер/Готовые/Шортсы/$D"')   # 29.12.2026: плейлист.txt с верным ключом
     c.append('rclone lsl "$G/$D"')
 r=subprocess.run(['gh','api','-X','POST','repos/kalmykov-montazh/montazh/actions/workflows/ves-bash.yml/dispatches','-f','ref=main','-f','inputs[code]='+base64.b64encode('\n'.join(c).encode()).decode()],capture_output=True,text=True); print(r.stderr or 'сдача ушла',len('\n'.join(c)))

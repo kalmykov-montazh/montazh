@@ -28,7 +28,7 @@ sob(){ n=$1; cd $N; python3 narezka.py $H/s/$n/cfg.py > $H/s/$n/log 2>&1 || { ec
   if [ $SK -ne 0 ]; then rclone copyto $H/s/$n/final.mp4 "$W/sborka2312/не прошёл/$n.mp4"; rclone copyto $P/$n.log.txt "$W/sborka2312/не прошёл/$n.txt"; echo "НЕ СДАВАТЬ $n"; return; fi
   # готовый и проверенный — сразу папкой в «На проверке» с обложкой, описанием и плейлистом из старой папки (Евгений 23.12.2026 02:54)
   D=$(cat $H/s/$n/papka); Z="$B/На проверке/Нарезки из лонгов 23.12/$(basename "$D")"; M=$(rclone lsf "$D" | grep '^!!!.*mp4$' | head -1); [ -n "$M" ] || M="!!! $(basename "$D").mp4"
-  rclone copyto $H/s/$n/final.mp4 "$Z/$M"; rclone copy "$D" "$Z" --include "обложка*.jpg" --include "упаковка.txt" --include "плейлист.txt"
+  rclone copyto $H/s/$n/final.mp4 "$Z/$M"; rclone copy "$D" "$Z" --include "обложка*.jpg" --include "упаковка.txt" --include "плейлист.txt"; bash $S/plejlist/na_disk.sh "${Z#montazh:}"
   F=$H/s/$n/final.mp4; rclone copyto $F "$W/sborka2312/$n.mp4"; cp $H/s/$n/times.json $P/$n.json; bash $S/legkaya_kopiya.sh $F $P/$n.mp4 >/dev/null; ffmpeg -v error -y -i $F -vn -ac 1 -c:a libopus -b:a 64k $P/$n.opus; ffmpeg -v error -y -i $F -vf "fps=1,scale=216:-2,tile=9x5" -frames:v 1 $P/$n.jpg; }
 P=$PWD/pics/k; export -f sob; export N H S W P B
 echo $ROLIKI | tr ' ' '\n' | xargs -P 2 -I{} bash -c 'sob {}'

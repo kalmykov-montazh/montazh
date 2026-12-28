@@ -26,7 +26,7 @@ sob(){ n=$1; cd $N; Z=$H/s/$n; python3 narezka.py $Z/cfg.py > $Z/log 2>&1 || { e
   python3 sostav_narezka.py $Z > $Z/sostav.txt 2>&1; SK=$?; tail -1 $Z/sostav.txt; cat $Z/log $Z/sostav.txt > $P/$n.log.txt; F=$Z/final.mp4; ffmpeg -v error -y -i $F -vf "fps=1/2,scale=216:-2,tile=9x7" -frames:v 1 $P/$n.jpg; ffmpeg -v error -y -i $F -vn -ac 1 -ar 16000 $Z/a16.wav
   [ $SK -eq 0 ] || { echo "НЕ СДАВАТЬ $n"; return; }
   D=$(cat $Z/papka); O="$B/На проверке/$KUDA/$(basename "$D")"; M=$(rclone lsf "$D" | grep '^!!!.*mp4$' | head -1); [ -n "$M" ] || M="!!! $(basename "$D").mp4"
-  rclone copyto $F "$O/$M" && rclone copyto $Z/cover.png "$O/обложка.jpg"; rclone copy "$D" "$O" --include "упаковка.txt" --include "плейлист.txt" --include "НЕ РАНЬШЕ*"; echo "$n $(stat -c %s $F) = $(rclone lsf --format s "$O/$M")"; }
+  rclone copyto $F "$O/$M" && rclone copyto $Z/cover.png "$O/обложка.jpg"; rclone copy "$D" "$O" --include "упаковка.txt" --include "плейлист.txt" --include "НЕ РАНЬШЕ*"; bash $S/plejlist/na_disk.sh "${O#montazh:}"; echo "$n $(stat -c %s $F) = $(rclone lsf --format s "$O/$M")"; }
 export -f sob; export N H S W P B KUDA
 echo $ROLIKI | tr ' ' '\n' | xargs -P 2 -I{} bash -c 'sob {}'
 cat > sv.py <<'Q'

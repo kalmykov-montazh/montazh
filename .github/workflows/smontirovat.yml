@@ -151,7 +151,7 @@ jobs:
           PACK: ${{ inputs.pack }}
         run: |
           if grep -q '^ПОВТОР' "$W/dups.txt" 2>/dev/null; then echo "::error::Найден повтор — ролик на Диск НЕ положен, вырезать дубль (fixes/trim) и перемонтировать"; exit 1; fi
-          if [ -n "$PACK" ]; then printf '%s' "$PACK" | rclone rcat "montazh:$DEST/упаковка.txt"; fi
+          if [ -n "$PACK" ]; then printf '%s' "$PACK" | rclone rcat "montazh:$DEST/упаковка.txt"; bash scripts/plejlist/na_disk.sh "$DEST"; fi
           # готовое видео = «!!! <название папки>.mp4» (06.10.2026), чтобы не путать с сырым
           rclone copyto "$W/ролик_B.mp4" "montazh:$DEST/!!! $(basename "$DEST").mp4"
           # перемонтаж старых роликов (07.10.2026): slova.json "keep_cover": true — готовую обложку не трогать, если она уже есть

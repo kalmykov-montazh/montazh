@@ -177,6 +177,7 @@ jobs:
           python3 ../scripts/proverka_oblozhki.py oblozhka.jpg > ob_chek.txt || { cp ob_chek.txt "ОБЛОЖКА — проверить.txt"; rclone copyto "ОБЛОЖКА — проверить.txt" "montazh:$DEST/ОБЛОЖКА — проверить.txt"; echo "::warning::$(cat ob_chek.txt)"; }
           rclone copyto упаковка.txt "montazh:$DEST/упаковка.txt"
           [ -s плейлист.txt ] && rclone copyto плейлист.txt "montazh:$DEST/плейлист.txt"
+          bash ../scripts/plejlist/na_disk.sh "$DEST"
           echo "::notice::Готово: $DEST ($D с)"
           mkdir -p pr; ffmpeg -v error -y -i final.mp4 -vf "fps=1,scale=216:-2,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='%{eif\:t\:d}':x=6:y=6:fontsize=22:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=6x5" -frames:v 9 pr/list_%d.jpg 2>/dev/null || ffmpeg -v error -y -i final.mp4 -vf "fps=1,scale=216:-2,tile=6x5" pr/list_%d.jpg
           cp oblozhka.jpg ../build.txt ../skleika.txt build.json words.json pr/ 2>/dev/null || true

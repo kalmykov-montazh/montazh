@@ -29,5 +29,5 @@ jobs:
             rclone lsf "$p" --files-only > ls.txt
             grep -qx "упаковка — сцены.txt" ls.txt || { echo "::notice::пропуск (нет новой): $d"; continue; }
             if grep -qx "упаковка.txt" ls.txt; then rclone deletefile "$p/упаковка.txt" --drive-use-trash=true || { echo "::error::не удалил: $d"; continue; }; fi
-            rclone moveto "$p/упаковка — сцены.txt" "$p/упаковка.txt" && echo "::notice::OK: $d" || echo "::error::не переименовал: $d"
+            rclone moveto "$p/упаковка — сцены.txt" "$p/упаковка.txt" && { bash scripts/plejlist/na_disk.sh "$F/$d" < /dev/null; echo "::notice::OK: $d"; } || echo "::error::не переименовал: $d"
           done
