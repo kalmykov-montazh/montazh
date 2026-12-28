@@ -1189,7 +1189,7 @@ def _ua_only(page, j):
     log(f"ШАПКА UA: дослал отдельно «{ua_path.name[:50]}»")
     try:
         _window(page, 'normal')
-        _group_comments(page, text.split('\n')[0], '', _groups_of_post(ua_path.name, [], ua=True), 'ua')
+        _group_comments(page, text.split('\n')[0], '', _groups_of_post(ua_path.name, [], ua=True), 'ua', ua_path.name)
     finally:
         _window(page, 'minimized')
 
@@ -1220,7 +1220,7 @@ def _ru_only(page, j):
             log('ДОСЛАТЬ RU: не ушло — см. строки «ШАПКА» выше, сам не повторяю')
             raise DryRun()
         log(f"ДОСЛАТЬ RU: «{name[:50]}» ушла в русские группы, профиль не трогал")
-        try: _group_comments(page, text.split('\n')[0], text, _groups_of_post(name, []), 'ru')
+        try: _group_comments(page, text.split('\n')[0], text, _groups_of_post(name, []), 'ru', name)
         except Exception as e: log(f"ДОСЛАТЬ RU: комментарии — сбой {str(e)[:120]}")
     finally:
         _window(page, 'minimized')
@@ -1872,7 +1872,7 @@ def _after_post(j, kind, path, text, photo, up, picked, bg, page, note=None, top
     # 09.12.2026: и в группах — комментарий с каналом под нашей копией поста (русские, потом украинские)
     if kind in NEWS_KINDS + ('long',) and not j.get('dry'):
         _gc_check(page)                            # 22.12.2026: сначала посмотреть, вышли ли прошлые комментарии
-        _group_comments(page, title, text, _groups_of_post(path.name, picked), 'ru')
+        _group_comments(page, title, text, _groups_of_post(path.name, picked), 'ru', path.name)
         ua_groups = _groups_of_post(path.name, [], ua=True)
         if ua_groups:
             ua_title = title                       # шапка украинской версии — из файла в «Опубликовано\UA»
@@ -1882,7 +1882,7 @@ def _after_post(j, kind, path, text, photo, up, picked, bg, page, note=None, top
                     ua_title = fb_clean(_parse(ua_files[-1])[1])[0].split('\n')[0]
             except Exception:
                 ua_title = title
-            _group_comments(page, ua_title, '', ua_groups, 'ua')
+            _group_comments(page, ua_title, '', ua_groups, 'ua', path.name)
 
 # ---------- ПЕРВЫЙ КОММЕНТАРИЙ С TELEGRAM-КАНАЛОМ (решение Евгения 19.11.2026 00:28–00:41) ----------
 # Сразу после выхода поста в профиле — наш комментарий. Новость (файл «000 …») — только канал новостей,
@@ -2142,7 +2142,11 @@ GC_RU_ECON = ('Цены, налоги, зарплаты и пенсии в Ис�
               'Если следите за ценами и деньгами в Испании, всё это каждый день в моём Telegram-канале: {u}')
 GC_UA_NEWS = ('Новини та зміни в законах Іспанії щодня збираю у своєму Telegram-каналі, посилання в моєму профілі',
               'Якщо хочете отримувати такі новини про Іспанію щодня, вони є в моєму Telegram-каналі, посилання у профілі')
-GC_MARKS = tuple(x[:45] for x in GC_RU_NEWS + GC_UA_NEWS) + ('t.me/+F_5P',)      # по началу фразы узнаём свой комментарий
+# 28.12.2026 («да» Евгения 22:27): под постом-рассказом (файл не «000 …») слов «такие новости» нет. Человек под «Первой зимой»
+# спросил «какие такие новости?», новостей в посте не было. Копия до правки — textposts.py.bak2812rasskaz
+GC_RU_STORY = ('О жизни в Испании пишу и в своём Telegram-канале, ссылка в моём профиле',)
+GC_UA_STORY = ('Про життя в Іспанії пишу і у своєму Telegram-каналі, посилання в моєму профілі',)
+GC_MARKS = tuple(x[:45] for x in GC_RU_NEWS + GC_UA_NEWS + GC_RU_STORY + GC_UA_STORY) + ('t.me/+F_5P',)      # по началу фразы узнаём свой комментарий
 GC_STOP_WORDS = ('Действие заблокировано', 'Вы временно заблокированы', 'Подтвердите, что это вы',
                  'подтвердите, что вы', 'Ваш комментарий не опубликован', 'Мы ограничиваем', 'Дія заблокована')
 
@@ -2261,7 +2265,12 @@ def _gc_check(page):
     except Exception as e:
         log(f"ГРУППЫ проверка: сбой {str(e).splitlines()[0][:120] if str(e) else type(e).__name__}")
 
-def _group_comments(page, title, text, groups, lang='ru'):
+def _gc_lines(name, lang='ru'):
+    if (name or '').startswith('000'):
+        return GC_UA_NEWS if lang == 'ua' else GC_RU_NEWS
+    return GC_UA_STORY if lang == 'ua' else GC_RU_STORY
+
+def _group_comments(page, title, text, groups, lang='ru', name='000'):
     """Комментарий с каналом под нашей копией поста в группах. Ошибка здесь ничего не ломает — только журнал."""
     try:
         groups = [g for g in (groups or []) if g]
@@ -2287,7 +2296,7 @@ def _group_comments(page, title, text, groups, lang='ru'):
             if econ:
                 line = random.choice(GC_RU_ECON).format(u=GC_ECON)
             else:
-                line = random.choice(GC_UA_NEWS if lang == 'ua' else GC_RU_NEWS)
+                line = random.choice(_gc_lines(name, lang))
             mark = 't.me/+F_5P' if econ else line[:45]
             url = reg[g]['ссылка'].split('?')[0].rstrip('/') + f'/user/{MY_FB_ID}/'
             try:

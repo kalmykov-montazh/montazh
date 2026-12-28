@@ -286,6 +286,16 @@ if r'^- \[ \] (.+)$' not in _kr or 'otmetit_plan(tema, slug)' not in _kr: bad.ap
 if 'robot/korysne_plan.md' not in (ROOT / '.github/workflows/korysne-robot.yml').read_text('utf-8'): bad.append('план статей «Корисне» не сохраняется в хранилище, темы пойдут по кругу')
 for _l in re.findall(r'^- \[[ x]\] .+$', _kp, re.M):
     if _l[6:].split('|')[0].strip() not in ('услуга', 'валюта', 'город') or _l.count('|') < 2: bad.append('план «Корисне», строка не по образцу: ' + _l[:60])
+# 28.12.2026: под рассказом робот написал «Такие новости про Испанию…», человек спросил «какие такие новости?»
+_gt = (ROOT / 'robot/textposts.py').read_text('utf-8'); _gn = {}
+for _s in ast.parse(_gt).body:
+    if (isinstance(_s, ast.Assign) and getattr(_s.targets[0], 'id', '') in ('GC_RU_NEWS', 'GC_UA_NEWS', 'GC_RU_STORY', 'GC_UA_STORY', 'GC_MARKS')) or (isinstance(_s, ast.FunctionDef) and _s.name == '_gc_lines'):
+        exec(compile(ast.Module([_s], []), 'gc', 'exec'), _gn)
+for _l in ('ru', 'ua'):
+    if any('новост' in x.lower() or 'новин' in x.lower() for x in _gn['_gc_lines']('С-31 Первая зима.txt', _l)): bad.append('под рассказом в группах снова «такие новости»')
+    if _gn['_gc_lines']('000 28.12 Самокаты.txt', _l) != _gn['GC_' + _l.upper() + '_NEWS']: bad.append('под новостью в группах стоит не та фраза')
+    if not any(x.startswith(_gn['GC_MARKS']) for x in _gn['_gc_lines']('С-31.txt', _l)): bad.append('робот не узнаёт свой комментарий под рассказом, будут дубли')
+if len(re.findall(r"_group_comments\(page, .*'(?:ru|ua)', (?:ua_path\.name|path\.name|name)\)", _gt)) != 4: bad.append('комментарий в группах вызван без имени файла поста')
 print('файлов проверено:', len(files))
 print('НАЙДЕНО %d:\n%s' % (len(bad), '\n'.join(bad)) if bad else 'РОБОТЫ В ПОРЯДКЕ')
 sys.exit(1 if bad else 0)
