@@ -145,7 +145,7 @@ export const PARTNERS = {
   // Одна таблица на обе услуги, бот один раз: start=reg_perevodchik. В рекламу пока НЕ ставим, решение Евгения: вместе с автотурами
   perevodchik: {
     prefix: 'ПЕР', who: 'Анастасия', topic: 'перевод и сопровождение', hidden: true,
-    sheet: 'Переводы и дипломы (Анастасия)', sheetKey: 'anastasiya',
+    sheet: 'Перевод и сопровождение (Анастасия)', sheetKey: 'anastasiya',
     wa: '34697729060', tg: 'https://t.me/analosicka',
     wat: {
       ru: 'Здравствуйте, Анастасия! Нужен переводчик. Заявка {num}',
@@ -156,7 +156,7 @@ export const PARTNERS = {
   },
   diplom: {
     prefix: 'ДИП', who: 'Анастасия', topic: 'омологация диплома', hidden: true,
-    sheet: 'Переводы и дипломы (Анастасия)', sheetKey: 'anastasiya',
+    sheet: 'Омологация диплома (Анастасия)', sheetKey: 'diplom',
     wa: '34697729060', tg: 'https://t.me/analosicka',
     wat: {
       ru: 'Здравствуйте, Анастасия! Нужна помощь с омологацией диплома. Заявка {num}',

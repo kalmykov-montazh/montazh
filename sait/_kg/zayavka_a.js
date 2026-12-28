@@ -1,5 +1,5 @@
 // 28.12.2026: две услуги Анастасии — перевод и сопровождение (/perevodchik/, ПЕР-N) и помощь с омологацией диплома (/diplom/, ДИП-N).
-// Обе пишут в одну таблицу «Заявки — Переводы и дипломы (Анастасия)» (Apps Script SHEET_SCRIPT, новые сверху) и в один чат бота:
+// У каждой услуги своя таблица, sheet и sheetKey в partners.js (Apps Script SHEET_SCRIPT, новые сверху), чат бота общий:
 // Анастасия подключается один раз ссылкой start=reg_perevodchik (pchat3:perevodchik). Копия админу и в BOT_KV.
 import { PARTNERS, nextNumber, sheetRow, NE_DOSHLO, NE_V_TABLICE } from './partners.js';
 
