@@ -1,0 +1,44 @@
+name: Опись 2 — собрать таблицу (для Claude)
+
+# Собирает «Архив — опись фото и видео» из итогов opis2.yml и кладёт на то же место. Запускается сам после каждой описи.
+# Репозиторий публичный: в журнал только числа.
+on:
+  workflow_dispatch:
+    inputs:
+      proba: {description: "1 — положить в пробную таблицу, основную не трогать", default: ""}
+
+concurrency: {group: opis-tablica, cancel-in-progress: false}
+permissions: {contents: read}
+
+jobs:
+  tablica:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/rclone
+        with: {token: "${{ secrets.RCLONE_TOKEN }}", client_id: "${{ secrets.RCLONE_CLIENT_ID }}", client_secret: "${{ secrets.RCLONE_CLIENT_SECRET }}"}
+      - env: {PROBA: "${{ inputs.proba }}", O: "montazh:Брокер/работа/Опись", ID: "1qKv5ERiY8LL74dSYSwZ7iVgO2hp2nfqpr3AHT7b2du4"}
+        run: |
+          set -e
+          pip install -q openpyxl; mkdir -p t
+          rclone lsjson -R --files-only "montazh:Брокер" --exclude "работа/**" --exclude "На удаление/**" > t/all.json
+          rclone lsjson -R --files-only "montazh:Брокер/Вставки/Живые кадры" > t/bank.json || echo "[]" > t/bank.json
+          rclone copy "$O/_архив2" t --include "results_*.jsonl" --include "osnova.xlsx" -q
+          rclone copyto "montazh:Брокер/Посты/Фото/_темы фото.json" t/temy.json -q || true
+          rclone copyto "$O/Архив — опись фото и видео.xlsx" t/tekushaya.xlsx --drive-export-formats xlsx -q
+          test -s t/osnova.xlsx && test -s t/tekushaya.xlsx
+          echo "::notice::$(python3 scripts/opis/tablica2.py t)"
+          # не затереть таблицу обрывком: строк должно быть не меньше 90% от нынешних
+          python3 - <<'PY'
+          import openpyxl
+          n = lambda f, l: sum(1 for _ in openpyxl.load_workbook(f, read_only=True)[l].iter_rows(max_col=1))
+          a, b = n("t/tekushaya.xlsx", "Видео"), n("t/novaya.xlsx", "Видео")
+          assert b >= .9 * a, f"в новой таблице видео {b}, в старой {a}, не заменяю"
+          PY
+          if [ -n "$PROBA" ]; then
+            rclone copyto t/novaya.xlsx "$O/_ревизия 28.12/Пробная опись.xlsx" --drive-import-formats xlsx -q
+          else
+            python3 scripts/opis/zagruzit.py t/novaya.xlsx "$ID"
+            rclone copy t/rasshifrovki "$O/Расшифровки длинных" -q
+          fi
