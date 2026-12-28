@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-28T08:16Z",
+ "obnovleno": "2026-12-28T08:36Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 14 свежих",
-  "RTVE: 1 подходящих из 60 свежих",
-  "El País: 1 подходящих из 4 свежих",
+  "EFE: 3 подходящих из 16 свежих",
+  "RTVE: 1 подходящих из 93 свежих",
+  "El País: 1 подходящих из 5 свежих",
   "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 4 подходящих из 25 свежих",
-  "Europa Press: 2 подходящих из 6 свежих",
+  "20minutos: 4 подходящих из 17 свежих",
+  "Europa Press: 2 подходящих из 8 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -71,6 +71,26 @@
      "zagolovok": "Ronda de consultas con el Rey, en directo | El Rey Felipe VI inicia con UPN la ronda de consultas para proponer el candidato a presidente del Gobierno",
      "ssylka": "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html",
      "vremya": "2026-12-28T07:15Z"
+    }
+   ]
+  },
+  {
+   "tema": "La UE ofrece ayuda al presidente electo de Serbia para combatir la corrupción - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-28T08:31Z",
+   "poslednee": "2026-12-28T08:31Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xaWlIaEt2ZVUyLVZVZERYeTV5dDdEUDdYV2NiQ1pFc0JhVEp6UGpwbzRyc2k2RW9VUzBVYlV2c09ZU2tmYTN1M0kxeHduUEtuU0h6SzlURzc3QlpYT2VRbnBocDFkNzdIcjVYcF9maGdzZmg0bURJNTMwc2NORHM?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La UE ofrece ayuda al presidente electo de Serbia para combatir la corrupción - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xaWlIaEt2ZVUyLVZVZERYeTV5dDdEUDdYV2NiQ1pFc0JhVEp6UGpwbzRyc2k2RW9VUzBVYlV2c09ZU2tmYTN1M0kxeHduUEtuU0h6SzlURzc3QlpYT2VRbnBocDFkNzdIcjVYcF9maGdzZmg0bURJNTMwc2NORHM?oc=5",
+     "vremya": "2026-12-28T08:31Z"
     }
    ]
   },
