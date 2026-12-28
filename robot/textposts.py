@@ -503,9 +503,18 @@ KEYWORDS = {
     'набережная': ['набережн', 'малварос', 'мальварос'],
 }
 
+# 28.12.2026, Евгений: в Telegram-канал ушло фото его сына. Семья — никогда, даже если имя файла указано в посте.
+# Лица крупно и дети — робот сам не берёт. Работает и для сторис: stories.py читает метки отсюда же
+SEMYA = {'Максим', 'семья'}
+LICA = SEMYA | {'лицо человека', 'дети'}
+
+def _zakryt(tags):
+    """К фото с семьёй, лицами и детьми добавляем «не публиковать»"""
+    return {k: (list(v) + ['не публиковать'] if set(v) & LICA and 'не публиковать' not in v else v) for k, v in tags.items()}
+
 def _photo_tags():
     try:
-        return json.loads(PHOTO_TAGS.read_text(encoding='utf-8'))
+        return _zakryt(json.loads(PHOTO_TAGS.read_text(encoding='utf-8')))
     except Exception:
         return {}
 
@@ -697,6 +706,9 @@ def _find_photo(name):
     if not name:
         return None
     base = re.split(r'[\\/]', name)[-1]
+    if set(_photo_tags().get(base, [])) & SEMYA:   # 28.12.2026
+        log(f"фото «{base}» с семьёй, не беру")
+        return None
     for p in (PHOTO / name, PHOTO / base, USED_PHOTO / base):
         if p.is_file():
             return p

@@ -27,6 +27,13 @@ for _n in range(12):
         bad.append(f'экономика: к посту про свет выбрано фото {_g}'); break
 if e.pick_photo(_sp, [], {}, 'В Валенсии выросло число краж велосипедов', ['x'])[0] != 'velo.jpg':
     bad.append('экономика: к новости про кражи не берётся фото с меткой «кража»')
+# 28.12.2026: в канал экономики ушло фото сына Евгения. Семью не берём ни сами, ни по «@фото»
+_T = {'syn.jpg': ['закат', 'небо', 'испания', 'лицо человека', 'Максим'], 'lico.jpg': ['город', 'лицо человека'], 'dom.jpg': ['дом']}
+_sp.write_text('\n'.join(_T))
+for _m in ({}, {'фото': 'syn.jpg'}, {'фото-тема': 'закат, небо, город'}):
+    for _n in range(8):
+        if (_g := e.pick_photo(_sp, [], _m, 'Euribor поднялся до максимума', ['x'])) and _g[0] != 'dom.jpg':
+            bad.append(f'экономика: взято фото с семьёй или лицом: {_g[0]}'); break
 e._load_tags, e.subprocess.run = _lt, _run
 if not {'дом', 'улица', 'город', 'площадь'} <= e._metki('дома, улицы города, площади'):
     bad.append('экономика: просьба «дома, улицы города» не превращается в метки фото')
@@ -95,6 +102,11 @@ for srok, zhdu in (('14 янв 2027\u202fг.', '2027-01-15'), ('25 дек 2026 �
 if tn['_mute_until']('Пост в ленте: меня перевели в немой режим до 14 янв 2027 г.', SEG) is not None:
     bad.append('немой режим: обычный пост в ленте принят за плашку')
 # 27.12.2026: Threads считает эмодзи за 4 знака, пост из 498 знаков не вышел (422)
+_tp = (ROOT / 'robot/textposts.py').read_text('utf-8')
+_z = {}
+exec(_tp[_tp.index("SEMYA = {"):_tp.index('def _photo_tags')], _z)
+if 'не публиковать' not in _z['_zakryt']({'a': ['Максим']})['a'] or 'не публиковать' in _z['_zakryt']({'a': ['горы']})['a'] or '_zakryt(json.loads(PHOTO_TAGS' not in _tp:
+    bad.append('Facebook-робот: фото с семьёй не закрыты')
 for _f in ('robot/textposts.py', 'robot/blotato.py'):
     _n = {'re': re}
     for fn in ast.parse((ROOT / _f).read_text('utf-8')).body:
