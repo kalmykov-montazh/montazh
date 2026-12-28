@@ -236,4 +236,6 @@
 2026-12-27 | https://obmen-gagarina.site/korysne/yak-obminyaty-velyku-sumu-valyuty-kharkiv | 28.12 запрошено
 2026-12-27 | https://obmen-gagarina.site/ru/korysne/yak-obminyaty-velyku-sumu-valyuty-kharkiv | 28.12 запрошено
 2026-12-28 | https://kalmykovgroup.com/polezno/skolko-stoit-vnzh-posle-vremennoy-zashchity | 28.12 запрошено
-2026-12-28 | https://kalmykovgroup.com/polezno/ua/skolko-stoit-vnzh-posle-vremennoy-zashchity | 
+2026-12-28 | https://kalmykovgroup.com/polezno/ua/skolko-stoit-vnzh-posle-vremennoy-zashchity | 28.12 запрошено
+2026-12-28 | https://kalmykovgroup.com/en/guides/2026-12-01-barcelona-airport-security-strike-3-december-7-january | 28.12 запрошено
+2026-12-28 | https://kalmykovgroup.com/es/guias/2026-12-01-huelga-seguridad-aeropuerto-barcelona-el-prat-navidad | 28.12 запрошено
