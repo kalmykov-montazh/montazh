@@ -4,7 +4,7 @@
 // Заявка: номер ИП-N → строка в таблицу «Заявки — Ипотека (Максим)» (Google-форма) → карточка Максиму в бот + копия админу.
 // Лежит в /p/, потому что сайт на NetX передаёт на Cloudflare только /p/, /go/, /tg/ (см. «Сайт на хостинге NetX»).
 // Клиент связку с Kalmykov Group не видит (правило 26.11.2026). Имя, начинающееся с «ТЕСТ», — проба: номер ИП-ТЕСТ, без счётчика, карточка только админу.
-import { nomer, kartochka, NE_DOSHLO, NE_V_TABLICE } from '../../_kg/partners.js';
+import { nomer, kartochka, NE_DOSHLO, NE_V_TABLICE, vFormu } from '../../_kg/partners.js';
 
 const FORM = '1FAIpQLSe5IkGJs8SVUV64qdAv_sGUyalnEXqAOzk5Obmjrg1G3pi1DQ';
 const E = { num: '2048081941', name: '1049196704', phone: '323642330', mail: '1765673987', how: '1560353282', stage: '1908617925', note: '1531919482', src: '568949582' };
@@ -49,7 +49,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   const b = new URLSearchParams();
   b.set('entry.' + E.num, num); b.set('entry.' + E.name, name); b.set('entry.' + E.phone, phone); b.set('entry.' + E.mail, mail);
   b.set('entry.' + E.how, howFull); b.set('entry.' + E.stage, stage); b.set('entry.' + E.note, note); b.set('entry.' + E.src, lang === 'ru' ? src : src + ' · ' + lang.toUpperCase());
-  const log = fetch(`https://docs.google.com/forms/d/e/${FORM}/formResponse`, { method: 'POST', body: b }).then(r => r.ok).catch(() => false);
+  const log = vFormu(FORM, b, E.src, env);
 
   const card = kartochka(povtor, num, `🆕 Заявка ${num} от Kalmykov Group\nТема: ипотека${lang === 'ru' ? '' : '\nЯзык клиента: ' + LN[lang]}\nИмя: ${name}\nТелефон: ${phone}\nПочта: ${mail}\nКак связаться: ${howFull}\nЭтап: ${stage}${note ? '\nКомментарий: ' + note : ''}`);
   const kb = [[{ text: 'WhatsApp', url: 'https://wa.me/' + phone.replace(/\D/g, '') }]];

@@ -240,6 +240,14 @@ export async function sheetRow(row, env) {
   for (const k in row) safe[k] = typeof row[k] === 'string' && /^[=+\-@]/.test(row[k]) ? "'" + row[k] : row[k];
   return skriptu(safe, env);
 }
+// 28.12.2026: Google-формы открыты всем, их номера видны в коде. Поэтому к «Откуда» дописываем пропуск: строку без него
+// скрипт «Заявки партнёров — новые сверху» (scripts/zayavki/propusk_form.gs) убирает из таблицы партнёра. Слать в форму только отсюда
+export async function vFormu(form, b, src, env) {
+  try {
+    b.set('entry.' + src, (b.get('entry.' + src) || '') + ' k:' + await propusk(env, 'formy'));
+    return (await fetch(`https://docs.google.com/forms/d/e/${form}/formResponse`, { method: 'POST', body: b })).ok;
+  } catch (e) { return false; }
+}
 export async function logLead(key, num, channel, client, src, env) {
   const p = PARTNERS[key]; if (!p) return;
   if (p.sheet) {
@@ -251,7 +259,7 @@ export async function logLead(key, num, channel, client, src, env) {
   const b = new URLSearchParams();
   b.set('entry.' + p.e.num, num); b.set('entry.' + p.e.ch, channel); b.set('entry.' + p.e.topic, p.topic);
   b.set('entry.' + p.e.client, client || ''); b.set('entry.' + p.e.src, src || '');
-  try { await fetch(`https://docs.google.com/forms/d/e/${p.form}/formResponse`, { method: 'POST', body: b }); } catch (e) {}
+  await vFormu(p.form, b, p.e.src, env);
 }
 
 export function waText(key, num, lang) {

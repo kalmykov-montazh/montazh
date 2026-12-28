@@ -6,7 +6,7 @@
 // Почту Алине не шлём (решение 03.12.2026: ей хватит Telegram). Клиент связку с Kalmykov Group не видит.
 // Имя, начинающееся с «ТЕСТ», — проба: без номера, без таблицы, карточка только админу.
 // Лежит в /p/, потому что NetX передаёт на Cloudflare только /p/, /go/, /tg/.
-import { PARTNERS, nomer, kartochka, NE_DOSHLO, NE_V_TABLICE } from '../../_kg/partners.js';
+import { PARTNERS, nomer, kartochka, NE_DOSHLO, NE_V_TABLICE, vFormu } from '../../_kg/partners.js';
 
 const HOW = ['WhatsApp', 'Telegram'];
 const TOPICS = ['ВНЖ и модификация защиты', 'Аутономо и налоги', 'Покупка жилья', 'Открыть компанию', 'Наследство', 'Другое',
@@ -41,7 +41,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
     b.set('entry.' + p.e.num, num); b.set('entry.' + p.e.ch, 'Форма → ' + howFull);
     b.set('entry.' + p.e.topic, (topic || 'юристы') + (note ? ' — ' + line(note, 600) : ''));
     b.set('entry.' + p.e.client, client); b.set('entry.' + p.e.src, lang === 'ru' ? src : src + '-' + lang);
-    return fetch(`https://docs.google.com/forms/d/e/${p.form}/formResponse`, { method: 'POST', body: b }).then(r => r.ok).catch(() => false);
+    return vFormu(p.form, b, p.e.src, env);
   })();
 
   const card = kartochka(povtor, num, `🆕 Заявка ${num} от Kalmykov Group\nТема: юристы${topic ? ' — ' + topic : ''}${lang === 'ru' ? '' : '\nЯзык клиента: ' + lang.toUpperCase()}\nИмя: ${name}\nТелефон: ${phone}${mail ? '\nПочта: ' + mail : ''}\nГде ответить: ${howFull}${note ? '\nСитуация: ' + note : ''}\nКлиент оставил заявку на сайте и ждёт ответа`);

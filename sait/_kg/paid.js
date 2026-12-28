@@ -63,9 +63,9 @@ export const PAID = {
     upd: 'Когда поменяется закон по аренде, пришлю сюда, что изменилось',
     after: 'Материалы к видеогайду:\n\n' +
       '📊 Таблица — лист разметки, калькулятор залога, чек-лист, словарик, образец. Откройте и нажмите «Сделать копию», копия будет ваша:\n' +
-      'https://docs.google.com/spreadsheets/d/1hifDc4F097ru9uRULVsLGHXhWi_Z6oP55pBHz01Yd4s/copy\n\n' +
+      '{{videotab}}\n\n' +
       '📝 Фразы хозяину на испанском и учебный договор с ответами:\n' +
-      'https://docs.google.com/document/d/1zpiyoTyP8GXx-1XqNRnsSpGemnSNyznbD8bjtOn89MQ/copy\n\n' +
+      '{{videofrazy}}\n\n' +
       'Как проходить: по порядку, с 1-го видео. Подписывать уже завтра? Короткий путь: видео 3, 5 и 6.\n\n' +
       'Остались пункты «Непонятно»? Письменный разбор вашего договора для вас — 40 € вместо 80 €, ответ по-русски. Пришлите договор сюда файлом или фото и напишите «разбор, видеогайд», я отвечу лично',
   },
@@ -103,8 +103,8 @@ export const PAID = {
       'Отдельно они стоят 24 €, в комплекте 21 €. Оплата картой, Apple Pay или Google Pay. Всё придёт сюда сразу после оплаты',
     upd: 'Когда поменяются законы по аренде, пришлю обновлённую версию сюда же',
     after: 'Таблица поиска квартиры. Откройте ссылку и нажмите «Создать копию», копия будет ваша.\n\n' +
-      'На русском:\nhttps://docs.google.com/spreadsheets/d/1r0cMMQg8sTrxWe7gMWVnpk3KVya8W8t1KevQUFY7l6I/copy\n\n' +
-      'На украинском:\nhttps://docs.google.com/spreadsheets/d/13Rh7u4bLmst8uOnmrrU2tbubJXTBO9qt3N4nEHZYaoA/copy',
+      'На русском:\n{{poisk}}\n\n' +
+      'На украинском:\n{{poiskua}}',
   },
   komplekt2: {
     title: 'Комплект «Приехал в Испанию + Испанский для жизни»',
@@ -191,8 +191,8 @@ export const PAID = {
       'Цена 19 €. Оплата картой, Apple Pay или Google Pay. Оба файла и ссылки на калькулятор придут сюда сразу после оплаты',
     upd: 'Когда поменяются ставки налогов, пришлю обновлённую версию сюда же',
     after: 'Калькулятор расходов к гайду. Откройте ссылку и нажмите «Создать копию», копия будет ваша.\n\n' +
-      'На русском:\nhttps://docs.google.com/spreadsheets/d/1fXVYhFEUQFJu7wiKcBY6IWilphNYWTPKXdT0Y6hqEk0/copy\n\n' +
-      'На украинском:\nhttps://docs.google.com/spreadsheets/d/1Azo34s9ZEwC0xdr9YTk5d9mHrpbsmqJcvI51x5LY81Q/copy',
+      'На русском:\n{{pokupka}}\n\n' +
+      'На украинском:\n{{pokupkaua}}',
   },
   // 10.12.2026: таблица поиска квартиры RU + UA. Файлы (PDF «как получить копию»): /setfile poisk (RU) и /setfile poiskua (UA)
   poisk: {
@@ -209,8 +209,8 @@ export const PAID = {
       'Цена 5 €. Оплата картой, Apple Pay или Google Pay. Ссылки на таблицу придут сюда сразу после оплаты',
     upd: '',
     after: 'Таблица поиска квартиры. Откройте ссылку и нажмите «Создать копию», копия будет ваша.\n\n' +
-      'На русском:\nhttps://docs.google.com/spreadsheets/d/1r0cMMQg8sTrxWe7gMWVnpk3KVya8W8t1KevQUFY7l6I/copy\n\n' +
-      'На украинском:\nhttps://docs.google.com/spreadsheets/d/13Rh7u4bLmst8uOnmrrU2tbubJXTBO9qt3N4nEHZYaoA/copy',
+      'На русском:\n{{poisk}}\n\n' +
+      'На украинском:\n{{poiskua}}',
   },
   // 10.12.2026: таблица хозяина квартиры RU + UA (Google Таблицы). Файлы (PDF доступа): /setfile hozyain (RU) и /setfile hozyainua (UA)
   hozyain: {
@@ -228,8 +228,8 @@ export const PAID = {
       'Цена 9 €. Оплата картой, Apple Pay или Google Pay. Ссылки на таблицу придут сюда сразу после оплаты',
     upd: 'Когда поменяются правила, пришлю обновлённую версию сюда же',
     after: 'Таблица хозяина квартиры. Откройте ссылку и нажмите «Создать копию», копия будет ваша.\n\n' +
-      'На русском:\nhttps://docs.google.com/spreadsheets/d/1HfTSeDun1UoYNw-uMTenxt8n0bvRGXBlOyXCuC3VgsE/copy\n\n' +
-      'На украинском:\nhttps://docs.google.com/spreadsheets/d/1JZmqK442ZT-cSXRzeIpl9cYGenlgsXBaC4wtH7nkSrU/copy',
+      'На русском:\n{{hozyain}}\n\n' +
+      'На украинском:\n{{hozyainua}}',
   },
   // 10.12.2026: разговорник «Испанский для жизни в Испании» RU + UA. Файлы: /setfile ispanskiy (RU) и /setfile ispanskiyua (UA)
   ispanskiy: {
@@ -352,6 +352,16 @@ export function offerMsg(key, tgId) {
   return { text, reply_markup: { inline_keyboard: kb } };
 }
 
+// 28.12.2026: ссылки на платные Google Таблицы в открытый код НЕ писать, их скачивали бы бесплатно. В тексте метка {{poisk}}, сами ссылки в KV,
+// ключ ssyl: {"poisk":"https://…/copy", …}. Сменили таблицу — поменять там же (dash.cloudflare.com → KV → kalmykov-bot → ssyl) и в PDF доступа.
+// Ссылки нет — ничего не отправляем, Евгений получит «НЕ ОТПРАВЛЕНО»
+export async function sSsylkami(env, text) {
+  if (!text.includes('{{')) return text;
+  const m = await env.BOT_KV.get('ssyl', 'json').catch(() => null) || {}; let net = false;
+  const t = text.replace(/\{\{(\w+)\}\}/g, (_, k) => Object.hasOwn(m, k) ? m[k] : (net = true, ''));
+  return net ? null : t;
+}
+
 // Отправить купленный гайд человеку (все его файлы). true — ушло всё
 export async function sendPaid(env, chat, key) {
   const p = PAID[key], keys = p.files || [key];
@@ -370,7 +380,10 @@ export async function sendPaid(env, chat, key) {
                   : await tg(env, 'sendDocument', Object.assign(body, { document: fid }));
     if (!(r && r.ok)) ok = false;
   }
-  if (p.after) { const r = await tg(env, 'sendMessage', { chat_id: chat, text: p.after, disable_web_page_preview: true }); if (!(r && r.ok)) ok = false; }
+  if (p.after) {
+    const t = await sSsylkami(env, p.after);
+    const r = t && await tg(env, 'sendMessage', { chat_id: chat, text: t, disable_web_page_preview: true }); if (!(r && r.ok)) ok = false;
+  }
   // 13.12.2026 (Евгений): под каждым гайдом — реклама по теме
   const rows = paidRows(key); if (rows.length) await tg(env, 'sendMessage', { chat_id: chat, text: 'Пригодится по теме гайда 👇', reply_markup: { inline_keyboard: rows } });
   return ok;

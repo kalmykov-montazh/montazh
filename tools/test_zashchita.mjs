@@ -50,4 +50,24 @@ ok(![...kv.m.keys()].some(k => /constructor|proto/.test(k)), 'мусорные �
   nul(); post({ name: '=IMPORTXML("http://zlo.es")', note: '-1+1' }); ok(sheet[1][2].startsWith("'=") && sheet[1][8].startsWith("'-"), 'формула попала в таблицу: ' + sheet[1]);
   nul(); post({ name: 'Анна zlo.xyz/a', note: 'срочно https://zlo.es/bank и www.zlo.com, почта a@gmail.com' }); ok(!/zlo/.test(mails[0].b) && mails[0].b.includes('a@gmail.com'), 'ссылка мошенника ушла в письме: ' + mails[0].b);
   nul(); for (let i = 0; i < 40; i++) post({}); const shk = mails.filter(m => m.to === 'liuba@ihvalencia.com').length; ok(shk === 20 && mails.length === 21 && /🔴/.test(mails.find(m => m.to !== 'liuba@ihvalencia.com').s), 'предел писем: школе ' + shk + ', всего ' + mails.length); }
+// 8. Платные таблицы: ссылок в открытом коде нет, покупатель их получает, без ссылки — «не отправлено»
+{ const t = fs.readFileSync(S + '/_kg/paid.js', 'utf8'); ok(!/docs\.google\.com\/(spreadsheets|document)\/d\//.test(t), 'в paid.js открытая ссылка на платную таблицу');
+  const { PAID, sendPaid } = await import(D + '/_kg/paid.js'), metki = [...new Set([...t.matchAll(/\{\{(\w+)\}\}/g)].map(m => m[1]))], ss = Object.fromEntries(metki.map(k => [k, 'https://t.example/' + k + '/copy']));
+  for (const [k, p] of Object.entries(PAID)) { if (!p.after) continue; const f = Object.fromEntries((p.files || [k]).map(x => ['pf:' + x, 'F']));
+    tgc = []; ok(await sendPaid({ TG_TOKEN: 'T', BOT_KV: mk({ ...f, ssyl: JSON.stringify(ss) }) }, 5, k) === true && !JSON.stringify(tgc).includes('{{'), k + ': покупка не ушла или ушла с меткой вместо ссылки');
+    if (p.after.includes('{{')) { ok(JSON.stringify(tgc).includes('t.example'), k + ': нет ссылки'); tgc = []; ok(await sendPaid({ TG_TOKEN: 'T', BOT_KV: mk(f) }, 5, k) === false && !JSON.stringify(tgc).includes('{{'), k + ': ссылок нет, а считается отправленным'); } } }
+// 9. Google-формы: без пропуска строка уходит из таблицы партнёра, с пропуском остаётся без него
+{ const pr = {}, ca = {}, pisma = [], mus = []; const c = vm.createContext({ console, Date, PropertiesService: { getScriptProperties: () => ({ getProperty: k => pr[k] ?? null, setProperty: (k, v) => { pr[k] = v; }, deleteProperty: k => { delete pr[k]; } }) }, CacheService: { getScriptCache: () => ({ get: k => ca[k] ?? null, put: (k, v) => { ca[k] = v; } }) }, GmailApp: { sendEmail: (...a) => pisma.push(a) },
+    SpreadsheetApp: { openById: () => ({ getSheets: () => [{ getLastRow: () => mus.length, appendRow: r => mus.push(r) }], getUrl: () => 'u' }), create: () => ({ getId: () => 'M', getSheets: () => [{ getLastRow: () => mus.length, appendRow: r => mus.push(r) }], getUrl: () => 'u' }) } });
+  vm.runInContext(fs.readFileSync(R + '/scripts/zayavki/propusk_form.gs', 'utf8'), c);
+  const H = ['Отметка времени', 'Номер', 'Имя', 'Откуда', 'Этап'], rows = [H, [new Date(1e12), 'АВТ-1', 'Старая', 'fb', 'в работе']];
+  const sh = { getName: () => 'Заявки', getParent: () => ({ getName: () => 'Дмитрий' }), getLastRow: () => rows.length, getLastColumn: () => 5, deleteRow: n => rows.splice(n - 1, 1), getRange: (r, k, h = 1, w = 1) => ({ getValues: () => rows.slice(r - 1, r - 1 + h).map(x => x.slice(k - 1, k - 1 + w)), setValue: v => { rows[r - 1][k - 1] = v; } }) };
+  const shlem = (num, imya, src) => { rows.push([new Date(), num, imya, src, '']); const e = { range: { getSheet: () => sh }, namedValues: { 'Номер': [num], 'Откуда': [src] } }; return [c.propuskForm_(e), e]; }, K = 'a'.repeat(64);
+  ok(shlem('АВТ-2', 'До пропуска', 'ig')[0] === true && rows.length === 3, 'до первого пропуска заявка потерялась');
+  const a = shlem('АВТ-3', 'Аня', 'ig k:' + K); ok(a[0] && rows[3][3] === 'ig' && a[1].namedValues['Откуда'][0] === 'ig' && pr.propusk_form === K, 'пропуск не стёрт или не запомнен: ' + rows[3]);
+  ok(shlem('АВТ-1', '=ЗЛО()', 'fb')[0] === false && rows.length === 4 && rows[1][2] === 'Старая' && mus.length === 1 && mus[0][3].startsWith("'="), 'мусор остался у партнёра или стёрта чужая строка: ' + JSON.stringify(rows));
+  ok(shlem('АВТ-4', 'Б', 'fb k:' + 'b'.repeat(64))[0] === false && rows.length === 4 && pisma.length === 1, 'чужой пропуск принят или писем больше одного');
+  const shl = []; const f0 = globalThis.fetch; globalThis.fetch = async (u, o) => { if (String(u).includes('formResponse')) shl.push(String(new URLSearchParams(o.body))); return new Response('{}'); };
+  const { logLead } = await import(D + '/_kg/partners.js'); await logLead('yuristy', 'ЮР-1', 'WhatsApp', 'А', 'fb', { TG_TOKEN: 'T' }); globalThis.fetch = f0; ok(shl.length === 1 && /k%3A[0-9a-f]{64}/.test(shl[0]), 'сайт шлёт в форму без пропуска');
+  const pryamo = fs.readdirSync(S + '/functions/p').filter(f => fs.readFileSync(S + '/functions/p/' + f, 'utf8').includes('formResponse')); ok(!pryamo.length, 'форма шлётся мимо vFormu: ' + pryamo); }
 console.log(bad.length ? '❌ ' + [...new Set(bad)].join('\n❌ ') : 'Защита на месте'); process.exit(bad.length ? 1 : 0);

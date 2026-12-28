@@ -3,7 +3,7 @@
 // Заявка: номер АВТ-N → строка в таблицу «Заявки — Растаможка и авто (Дмитрий)» (Google-форма) → карточка Дмитрию в бот + копия админу.
 // Клиенту возвращаем номер — на экране «Заявка принята» кнопки Telegram/WhatsApp Дмитрия с этим номером.
 // Клиент связку с Kalmykov Group не видит (правило 26.11.2026). Имя, начинающееся с «ТЕСТ», — проба: АВТ-ТЕСТ, без счётчика, только админу.
-import { nomer, kartochka, NE_DOSHLO, NE_V_TABLICE } from '../../_kg/partners.js';
+import { nomer, kartochka, NE_DOSHLO, NE_V_TABLICE, vFormu } from '../../_kg/partners.js';
 
 const FORM = '1FAIpQLSckQtxSSaYJAkhcgmnzxyTyTFOGHVlcllmm1TIpBD3xZY1B9A';
 const E = { num: '744127141', name: '1070701604', phone: '1763216325', how: '1445868189', svc: '1072425006', src: '1216089740' };
@@ -41,7 +41,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   const b = new URLSearchParams();
   b.set('entry.' + E.num, num); b.set('entry.' + E.name, name); b.set('entry.' + E.phone, phone);
   b.set('entry.' + E.how, howFull); b.set('entry.' + E.svc, svcTxt); b.set('entry.' + E.src, src);
-  const log = fetch(`https://docs.google.com/forms/d/e/${FORM}/formResponse`, { method: 'POST', body: b }).then(r => r.ok).catch(() => false);
+  const log = vFormu(FORM, b, E.src, env);
 
   const card = kartochka(povtor, num, `🆕 Заявка ${num} от Kalmykov Group\nТема: растаможка и авто\nИмя: ${name}\nТелефон: ${phone}\nСвязь: ${howFull}\nНужно: ${svc.map(s => '\n• ' + s).join('')}`);
   const kb = [[{ text: 'WhatsApp', url: 'https://wa.me/' + phone.replace(/\D/g, '') }]];

@@ -34,9 +34,10 @@ export async function chuzhoy(env, f) { // true — имя Евгения, а н
 }
 // 4) Пропуск к скрипту Google «Школы — заявки»: его адрес виден в открытом коде, без пропуска он заявку не примет.
 // Считается из ключа бота, сам ключ по нему не узнать. Сменили ключ бота — в скрипте Google один раз запустить propusk_zanovo
-export async function propusk(env) {
+// 28.12.2026: для Google-форм заявок свой пропуск ('formy'), он уезжает в поле «Откуда», скрипт «Заявки партнёров» его проверяет и стирает
+export async function propusk(env, kuda = 'shkoly') {
   if (!env || !env.TG_TOKEN) return '';
-  const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('kalmykov-shkoly:' + env.TG_TOKEN));
+  const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('kalmykov-' + kuda + ':' + env.TG_TOKEN));
   return [...new Uint8Array(h)].map(b => b.toString(16).padStart(2, '0')).join('');
 }
 // 5) Таблица без «служебных» имён: запрос /go/constructor или кнопка seg:constructor не должны находить встроенные свойства JavaScript

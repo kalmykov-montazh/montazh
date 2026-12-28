@@ -3,7 +3,7 @@
 // обслуживания и ремонта (без IVA, оборудования и материалов), продажа техники отдельно; Антон просил заявки в WhatsApp.
 // Заявка: номер КОН-N → строка в таблицу «Заявки — Кондиционеры (Антон)» → карточка Антону в бот (после start=reg_kondicionery) + копия админу.
 // Клиент связку с Kalmykov Group не видит (правило 26.11.2026). Имя на «ТЕСТ» — КОН-ТЕСТ, без счётчика, только админу.
-import { nomer, kartochka, NE_DOSHLO, NE_V_TABLICE } from '../../_kg/partners.js';
+import { nomer, kartochka, NE_DOSHLO, NE_V_TABLICE, vFormu } from '../../_kg/partners.js';
 
 const FORM = '1FAIpQLSeFT8ZMgqF7Rog7YUZIU4VzTCRHjq6gpeFUrxOskuCeXS2ZHw'; // форма 17RSbEMShK_jXHfvJO01BWOx4ZUSsbaRMS9JedQFnUec, таблица 11cJIDwTYw3ckelM74-mOeDyoV9uI_aYrJ3U0TI18BEg
 const E = { num: '744127141', name: '1070701604', phone: '1763216325', how: '1445868189', svc: '1072425006', src: '1216089740' };
@@ -42,7 +42,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   const b = new URLSearchParams();
   b.set('entry.' + E.num, num); b.set('entry.' + E.name, name); b.set('entry.' + E.phone, phone);
   b.set('entry.' + E.how, howFull); b.set('entry.' + E.svc, svcTxt); b.set('entry.' + E.src, src);
-  const log = fetch(`https://docs.google.com/forms/d/e/${FORM}/formResponse`, { method: 'POST', body: b }).then(r => r.ok).catch(() => false);
+  const log = vFormu(FORM, b, E.src, env);
 
   const card = kartochka(povtor, num, `🆕 Заявка ${num} от Kalmykov Group\nТема: кондиционеры\nИмя: ${name}\nТелефон: ${phone}\nСвязь: ${howFull}\nГде: ${sum}\nНужно: ${svc.map(s => '\n• ' + s).join('')}`);
   const kb = [[{ text: 'WhatsApp', url: 'https://wa.me/' + phone.replace(/\D/g, '') }]];
