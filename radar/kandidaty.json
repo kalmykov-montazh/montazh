@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-28T20:03Z",
+ "obnovleno": "2026-12-28T20:24Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 7 свежих",
-  "RTVE: 0 подходящих из 72 свежих",
-  "El País: 2 подходящих из 5 свежих",
-  "El Mundo: 2 подходящих из 6 свежих",
-  "20minutos: 1 подходящих из 19 свежих",
-  "Europa Press: 1 подходящих из 2 свежих",
+  "EFE: 1 подходящих из 9 свежих",
+  "RTVE: 0 подходящих из 71 свежих",
+  "El País: 2 подходящих из 6 свежих",
+  "El Mundo: 2 подходящих из 5 свежих",
+  "20minutos: 1 подходящих из 20 свежих",
+  "Europa Press: 1 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -48,48 +48,6 @@
    ]
   },
   {
-   "tema": "Las fuerzas de izquierdas y el PNV trasladan al Rey su temor a un Gobierno con Vox",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "El País"
-   ],
-   "pervoe": "2026-12-28T14:06Z",
-   "poslednee": "2026-12-28T19:43Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://www.20minutos.es/nacional/las-fuerzas-minoritarias-dan-espalda-feijoo-su-investidura-mientras-cc-condiciona-su-voto-politica-migratoria_7078384_0.html",
-    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://elpais.com/espana/2026-12-28/las-fuerzas-de-izquierdas-y-el-pnv-trasladan-al-rey-su-temor-a-un-gobierno-con-vox.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Maribel Vaquero (PNV) traslada al Rey su “preocupación” por el acceso de Vox al Gobierno y su negativa a una investidura de Feijóo",
-     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-28T14:06Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Las fuerzas minoritarias dan la espalda a Feijóo en su investidura mientras CC condiciona su voto a la política migratoria",
-     "ssylka": "https://www.20minutos.es/nacional/las-fuerzas-minoritarias-dan-espalda-feijoo-su-investidura-mientras-cc-condiciona-su-voto-politica-migratoria_7078384_0.html",
-     "vremya": "2026-12-28T17:42Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Ada Colau (Frente Amplio) trasladan al Rey su negativa a un Gobierno del PP con Vox por ser este una “amenaza para la democracia”",
-     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-28T18:57Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Las fuerzas de izquierdas y el PNV trasladan al Rey su temor a un Gobierno con Vox",
-     "ssylka": "https://elpais.com/espana/2026-12-28/las-fuerzas-de-izquierdas-y-el-pnv-trasladan-al-rey-su-temor-a-un-gobierno-con-vox.html",
-     "vremya": "2026-12-28T19:43Z"
-    }
-   ]
-  },
-  {
    "tema": "El comentado pin que ha llevado Ada Colau en la ronda de consultas con el rey Felipe VI para formar gobierno: \"Qué falta de respeto...\"",
    "izdaniy": 2,
    "izdaniya": [
@@ -114,6 +72,46 @@
      "zagolovok": "El comentado pin que ha llevado Ada Colau en la ronda de consultas con el rey Felipe VI para formar gobierno: \"Qué falta de respeto...\"",
      "ssylka": "https://www.20minutos.es/nacional/comentado-pin-que-ha-llevado-ada-colau-ronda-consultas-con-rey-felipe-vi-para-formar-gobierno-que-falta-respeto_7078479_0.html",
      "vremya": "2026-12-28T17:48Z"
+    }
+   ]
+  },
+  {
+   "tema": "Feijóo sólo amarra por ahora el voto de UPN: el PNV rechaza apoyar un Gobierno que dependa de Vox y CC pone condiciones",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-28T20:16Z",
+   "poslednee": "2026-12-28T20:16Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/28/6b324dfae85eceb02a8b458e.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Feijóo sólo amarra por ahora el voto de UPN: el PNV rechaza apoyar un Gobierno que dependa de Vox y CC pone condiciones",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/28/6b324dfae85eceb02a8b458e.html",
+     "vremya": "2026-12-28T20:16Z"
+    }
+   ]
+  },
+  {
+   "tema": "Las fuerzas de izquierdas y el PNV trasladan al Rey su temor a un Gobierno con Vox",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-28T19:43Z",
+   "poslednee": "2026-12-28T19:43Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-28/las-fuerzas-de-izquierdas-y-el-pnv-trasladan-al-rey-su-temor-a-un-gobierno-con-vox.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Las fuerzas de izquierdas y el PNV trasladan al Rey su temor a un Gobierno con Vox",
+     "ssylka": "https://elpais.com/espana/2026-12-28/las-fuerzas-de-izquierdas-y-el-pnv-trasladan-al-rey-su-temor-a-un-gobierno-con-vox.html",
+     "vremya": "2026-12-28T19:43Z"
     }
    ]
   },
@@ -154,6 +152,26 @@
      "zagolovok": "Comprobar Bonoloto: resultados de hoy, lunes 28 de diciembre de 2026",
      "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-lunes-28-diciembre-2026_7078497_0.html",
      "vremya": "2026-12-28T19:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "Última hora de la actualidad política, en directo | Ada Colau (Frente Amplio) trasladan al Rey su negativa a un Gobierno del PP con Vox por ser este una “amenaza para la democracia”",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-28T18:57Z",
+   "poslednee": "2026-12-28T18:57Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Ada Colau (Frente Amplio) trasladan al Rey su negativa a un Gobierno del PP con Vox por ser este una “amenaza para la democracia”",
+     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-28T18:57Z"
     }
    ]
   },
@@ -225,24 +243,37 @@
    ]
   },
   {
+   "tema": "Las fuerzas minoritarias dan la espalda a Feijóo en su investidura mientras CC condiciona su voto a la política migratoria",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-28T17:42Z",
+   "poslednee": "2026-12-28T17:42Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/las-fuerzas-minoritarias-dan-espalda-feijoo-su-investidura-mientras-cc-condiciona-su-voto-politica-migratoria_7078384_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Las fuerzas minoritarias dan la espalda a Feijóo en su investidura mientras CC condiciona su voto a la política migratoria",
+     "ssylka": "https://www.20minutos.es/nacional/las-fuerzas-minoritarias-dan-espalda-feijoo-su-investidura-mientras-cc-condiciona-su-voto-politica-migratoria_7078384_0.html",
+     "vremya": "2026-12-28T17:42Z"
+    }
+   ]
+  },
+  {
    "tema": "Partidos minoritarios denuncian ante el Rey del recorte en la asignación a los grupos del Congreso que planean PP y Vox",
    "izdaniy": 1,
    "izdaniya": [
     "Europa Press"
    ],
-   "pervoe": "2026-12-28T14:23Z",
+   "pervoe": "2026-12-28T17:20Z",
    "poslednee": "2026-12-28T17:20Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-cc-denuncia-grupos-pequenos-congreso-quedaran-casi-personal-recortes-planean-pp-vox-20261228152313.html",
     "https://www.europapress.es/nacional/noticia-partidos-minoritarios-denuncian-rey-recorte-asignacion-grupos-congreso-planean-pp-vox-20261228182029.html"
    ],
    "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "CC denuncia que los grupos pequeños del Congreso se quedarán casi sin personal con los recortes que planean PP y Vox",
-     "ssylka": "https://www.europapress.es/nacional/noticia-cc-denuncia-grupos-pequenos-congreso-quedaran-casi-personal-recortes-planean-pp-vox-20261228152313.html",
-     "vremya": "2026-12-28T14:23Z"
-    },
     {
      "izd": "Europa Press",
      "zagolovok": "Partidos minoritarios denuncian ante el Rey del recorte en la asignación a los grupos del Congreso que planean PP y Vox",
@@ -348,46 +379,6 @@
      "zagolovok": "El PNV comunica al Rey su rechazo a un Gobierno de PP y Vox por temor a un \"retroceso\" en derechos y autogobierno vasco",
      "ssylka": "https://www.europapress.es/nacional/noticia-pnv-comunica-rey-rechazo-gobierno-pp-vox-temor-retroceso-derechos-autogobierno-vasco-20261228152552.html",
      "vremya": "2026-12-28T14:25Z"
-    }
-   ]
-  },
-  {
-   "tema": "Feijóo sólo amarra por ahora el voto de UPN: el PNV rechaza apoyar un Gobierno que dependa de Vox y CC pone condiciones",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-28T14:23Z",
-   "poslednee": "2026-12-28T14:23Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/28/6b324dfae85eceb02a8b458e.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Feijóo sólo amarra por ahora el voto de UPN: el PNV rechaza apoyar un Gobierno que dependa de Vox y CC pone condiciones",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/28/6b324dfae85eceb02a8b458e.html",
-     "vremya": "2026-12-28T14:23Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PNV subraya que no apoyará un Gobierno que dependa de Vox - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-28T14:15Z",
-   "poslednee": "2026-12-28T14:15Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YZURmTVdHOWoxUEg3MnNxWklfUU9kX1RhSmlVblFCdG1tUy1LWDVoZlZBTEN3QlJpdTROY0VNLURHSy1kOVp6T2M4Z1RyV1czT3JnSEtsYnRCRGZRWE9tUVJzWjJQN2VMRFJUalJqUWE4bDM2WEFfeEFWOW16Zw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El PNV subraya que no apoyará un Gobierno que dependa de Vox - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YZURmTVdHOWoxUEg3MnNxWklfUU9kX1RhSmlVblFCdG1tUy1LWDVoZlZBTEN3QlJpdTROY0VNLURHSy1kOVp6T2M4Z1RyV1czT3JnSEtsYnRCRGZRWE9tUVJzWjJQN2VMRFJUalJqUWE4bDM2WEFfeEFWOW16Zw?oc=5",
-     "vremya": "2026-12-28T14:15Z"
     }
    ]
   }
