@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-28T10:17Z",
+ "obnovleno": "2026-12-28T10:37Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 18 свежих",
-  "RTVE: 2 подходящих из 40 свежих",
-  "El País: 2 подходящих из 10 свежих",
+  "EFE: 1 подходящих из 18 свежих",
+  "RTVE: 2 подходящих из 77 свежих",
+  "El País: 2 подходящих из 9 свежих",
   "El Mundo: 1 подходящих из 7 свежих",
-  "20minutos: 0 подходящих из 28 свежих",
-  "Europa Press: 0 подходящих из 8 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "20minutos: 0 подходящих из 24 свежих",
+  "Europa Press: 0 подходящих из 7 свежих",
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
@@ -131,6 +131,26 @@
      "zagolovok": "Al menos once desaparecidos en el derrumbe de un edificio de viviendas en Leverkusen - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02bVRTWWFBcnV0ZFBBUmpyYnRKRnlhVUZjbUFlMzBMcE9qdVBLR1lvUnUzRVMtcXRBQzVOenlfS1BpZnVNV3lHSGJYRU1nNS0yNW8zZVNrQklBNlI4VUNrQ205T1p3R3VLakNRWFk1cW5VRjBtZDFIM2ZoV2M?oc=5",
      "vremya": "2026-12-28T07:51Z"
+    }
+   ]
+  },
+  {
+   "tema": "¿Hasta cuándo se mantienen los descuentos en la gasolina y diésel?",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Expansión"
+   ],
+   "pervoe": "2026-12-28T10:16Z",
+   "poslednee": "2026-12-28T10:16Z",
+   "ssylki": [
+    "https://www.expansion.com/economia/2026/12/28/mantienen-descuentos-gasolina-diesel.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Expansión",
+     "zagolovok": "¿Hasta cuándo se mantienen los descuentos en la gasolina y diésel?",
+     "ssylka": "https://www.expansion.com/economia/2026/12/28/mantienen-descuentos-gasolina-diesel.html",
+     "vremya": "2026-12-28T10:16Z"
     }
    ]
   },
