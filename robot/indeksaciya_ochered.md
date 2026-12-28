@@ -235,3 +235,5 @@
 2026-12-27 | https://obmen-gagarina.site/ru/obmin-dolariv-na-yevro | 
 2026-12-27 | https://obmen-gagarina.site/korysne/yak-obminyaty-velyku-sumu-valyuty-kharkiv | 28.12 запрошено
 2026-12-27 | https://obmen-gagarina.site/ru/korysne/yak-obminyaty-velyku-sumu-valyuty-kharkiv | 28.12 запрошено
+2026-12-28 | https://kalmykovgroup.com/polezno/skolko-stoit-vnzh-posle-vremennoy-zashchity | 
+2026-12-28 | https://kalmykovgroup.com/polezno/ua/skolko-stoit-vnzh-posle-vremennoy-zashchity | 

@@ -7,3 +7,4 @@
 - 22.12.2026 | вышли из очереди: ispaniya-za-10-dney-marshrut | адресов 4
 - 23.12.2026 | вышли из очереди: chto-vzyat-v-ispaniyu-spisok-veshchey | адресов 4
 - 24.12.2026 | вышли из очереди: vnzh-po-rabote-posle-vremennoy-zashchity | адресов 2
+- 28.12.2026 | вышли из очереди: skolko-stoit-vnzh-posle-vremennoy-zashchity | адресов 2
