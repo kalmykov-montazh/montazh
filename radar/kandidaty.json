@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-29T10:13Z",
+ "obnovleno": "2026-12-29T10:33Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 21 свежих",
-  "RTVE: 0 подходящих из 91 свежих",
-  "El País: 2 подходящих из 10 свежих",
-  "El Mundo: 1 подходящих из 7 свежих",
-  "20minutos: 1 подходящих из 27 свежих",
-  "Europa Press: 0 подходящих из 5 свежих",
+  "EFE: 4 подходящих из 22 свежих",
+  "RTVE: 3 подходящих из 100 свежих",
+  "El País: 2 подходящих из 13 свежих",
+  "El Mundo: 3 подходящих из 8 свежих",
+  "20minutos: 0 подходящих из 26 свежих",
+  "Europa Press: 0 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "Última hora de la actualidad política, en directo | Santiago Abascal se reúne con Felipe VI para comunicarle que apoyará la investidura de Feijóo",
+   "tema": "Ronda de consultas de investidura con el rey, en directo: el rey recibe a Abascal en Zarzuela - RTVE.es",
    "izdaniy": 4,
    "izdaniya": [
     "20minutos",
@@ -21,14 +21,15 @@
     "RTVE"
    ],
    "pervoe": "2026-12-29T06:18Z",
-   "poslednee": "2026-12-29T09:24Z",
+   "poslednee": "2026-12-29T10:09Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
     "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
     "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
     "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
-    "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html"
+    "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5"
    ],
    "zametki": [
     {
@@ -66,6 +67,48 @@
      "zagolovok": "Última hora de la actualidad política, en directo | Santiago Abascal se reúne con Felipe VI para comunicarle que apoyará la investidura de Feijóo",
      "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
      "vremya": "2026-12-29T09:24Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Ronda de consultas de investidura con el rey, en directo: el rey recibe a Abascal en Zarzuela - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
+     "vremya": "2026-12-29T10:09Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Supremo avala las elecciones generales del 29N en Melilla y rechaza repetirlas como pedía Vox - RTVE.es",
+   "izdaniy": 3,
+   "izdaniya": [
+    "EFE",
+    "El Mundo",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-29T10:12Z",
+   "poslednee": "2026-12-29T10:25Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaUgyWURnX05RQ2RTeUJvV3FjNkZDUTNXRGcwU0pGYTJHT1JIYVNDczBTa3cyVlVfeEdpaUV4eGN1ZDY0Z0V1Rm1CN09ObUdueDNvLUNHdWZiTnBfcUZJMUdRcFBjb25IUlJDWmFFWGVxSkdRTEQ2TFJHbkpoS0NKZFFobXFVdDRkZHMwYmR3bw?oc=5",
+    "https://www.elmundo.es/espana/2026/12/29/6b3389dae85ece51208b4574.html",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS1RrZko0YzQ5bjRtYXNRUzh5VWI4ZW80dS0tRkJGdlRSWTlmcTVJZDRnT0NVYW9TN0tRbDVVV0lBS0hXWkRqbmhCcTZsUHdtd3lrYkx6eXR2NktaOGU4dThOYTc3enhwVW92Vm1jeG9QOG5pTHBWdURiZTdqdm9JRDZDRU1yUkhsOExhNE1CQjBjVnNPb1h5TA?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El Tribunal Supremo avala las elecciones generales en Melilla y rechaza repetirlas como pedía Vox - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaUgyWURnX05RQ2RTeUJvV3FjNkZDUTNXRGcwU0pGYTJHT1JIYVNDczBTa3cyVlVfeEdpaUV4eGN1ZDY0Z0V1Rm1CN09ObUdueDNvLUNHdWZiTnBfcUZJMUdRcFBjb25IUlJDWmFFWGVxSkdRTEQ2TFJHbkpoS0NKZFFobXFVdDRkZHMwYmR3bw?oc=5",
+     "vremya": "2026-12-29T10:12Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Supremo rechaza repetir las elecciones generales en Melilla como pedía Vox",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b3389dae85ece51208b4574.html",
+     "vremya": "2026-12-29T10:22Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Supremo avala las elecciones generales del 29N en Melilla y rechaza repetirlas como pedía Vox - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS1RrZko0YzQ5bjRtYXNRUzh5VWI4ZW80dS0tRkJGdlRSWTlmcTVJZDRnT0NVYW9TN0tRbDVVV0lBS0hXWkRqbmhCcTZsUHdtd3lrYkx6eXR2NktaOGU4dThOYTc3enhwVW92Vm1jeG9QOG5pTHBWdURiZTdqdm9JRDZDRU1yUkhsOExhNE1CQjBjVnNPb1h5TA?oc=5",
+     "vremya": "2026-12-29T10:25Z"
     }
    ]
   },
@@ -101,6 +144,26 @@
      "zagolovok": "La nueva ministra de Gibraltar advierte al próximo Gobierno: \"No vamos a sentarnos para negociar la soberanía\"",
      "ssylka": "https://www.20minutos.es/andalucia/cadiz/nueva-ministra-principal-gibraltar-se-niega-negociar-con-feijoo-soberania-penon-ni-siquiera-vamos-sentarnos_7078565_0.html",
      "vremya": "2026-12-29T08:09Z"
+    }
+   ]
+  },
+  {
+   "tema": "El arte que no pidió permiso. Arte urbano en Zaragoza - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-29T10:09Z",
+   "poslednee": "2026-12-29T10:09Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYUJKUGNSOU5GbTJRRmJIdklCb2YyR0JXWUlMeGJvb1pvWVVLcFgyUllqV09Hb0trTlVubW5uT0FtM2xVdnJmTDd5RnRQZWdxWEtOMGVEVl9NbnJKcVdqWWdmbjk5Rko1bXo2WVk3QWVwR245a1p0Uk9KUlFGVFdDSWhEYnZCWlB0UlM4aUFUNlFFcEpWblJrblpZQl84UVU?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El arte que no pidió permiso. Arte urbano en Zaragoza - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYUJKUGNSOU5GbTJRRmJIdklCb2YyR0JXWUlMeGJvb1pvWVVLcFgyUllqV09Hb0trTlVubW5uT0FtM2xVdnJmTDd5RnRQZWdxWEtOMGVEVl9NbnJKcVdqWWdmbjk5Rko1bXo2WVk3QWVwR245a1p0Uk9KUlFGVFdDSWhEYnZCWlB0UlM4aUFUNlFFcEpWblJrblpZQl84UVU?oc=5",
+     "vremya": "2026-12-29T10:09Z"
     }
    ]
   },
@@ -148,6 +211,26 @@
      "zagolovok": "La precio de la vivienda subió un 13 % interanual el cuarto trimestre y un 2,1 % respecto al tercero - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNa1lWOW9qcjR4S3gzY2ZkaTYwRFhxYk50OUgtam40UHBmdWJfMHBlR0g2VGlfVmpDbkk1cjhmeGxqMzYwZC1qNUFkWGtMRFpiMlktd1F6dzA1R2g5WkJjUjVIOUhiUDR2Tkx5VXA1SS1PR1h2Q0tSVXdqaGlKVkE?oc=5",
      "vremya": "2026-12-29T10:01Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Cercle d’Economia avisa al nuevo Gobierno de que “una tentación recentralizadora sería inaceptable”",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-29T09:59Z",
+   "poslednee": "2026-12-29T09:59Z",
+   "ssylki": [
+    "https://elpais.com/espana/catalunya/2026-12-29/el-cercle-deconomia-avisa-al-nuevo-gobierno-de-que-una-tentacion-recentralizadora-seria-inaceptable.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Cercle d’Economia avisa al nuevo Gobierno de que “una tentación recentralizadora sería inaceptable”",
+     "ssylka": "https://elpais.com/espana/catalunya/2026-12-29/el-cercle-deconomia-avisa-al-nuevo-gobierno-de-que-una-tentacion-recentralizadora-seria-inaceptable.html",
+     "vremya": "2026-12-29T09:59Z"
     }
    ]
   },
