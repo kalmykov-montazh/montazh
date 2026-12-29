@@ -536,6 +536,12 @@ def new_style(ru):
 
 
 def page(lang, items, ib):
+    """29.12.2026: главные EN/ES в новом дизайне собирает tools/glavnaya_intl.py (как RU и UA)."""
+    import glavnaya_intl
+    return glavnaya_intl.page(lang, items, ib), []
+
+
+def page_old(lang, items, ib):   # прежний вид до 29.12.2026, нигде не вызывается
     x = TX[lang]; u = ib.UI[lang]
     # 29.12.2026: русская и украинская главные переехали на новый дизайн (glavnaya.css). EN/ES пока в прежнем виде,
     # поэтому поездки, стили и скрипты для них берём из снимка прежней русской главной, пока не сделаем EN/ES в новом дизайне

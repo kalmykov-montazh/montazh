@@ -304,8 +304,9 @@ def main():
     p = SITE / 'index.html'
     s = p.read_text(encoding='utf-8')
     s2 = re.sub(r'<!--shop-->.*?<!--/shop-->', lambda m: home_block(), s, count=1, flags=re.S)
-    if s2 == s and '<!--shop-->' not in s: print('на главной нового вида нет блока магазинов — обновляю только /pokupki/ и EN/ES')   # 22.12.2026: раньше тут скрипт падал, и /pokupki/ не обновлялась
+    if s2 == s and '<!--shop-->' not in s: pass   # на новой главной блок ставит glavnaya_intl.ru_blok; 22.12.2026: раньше тут скрипт падал, и /pokupki/ не обновлялась
     p.write_text(s2, encoding='utf-8')
+    import glavnaya_intl; glavnaya_intl.ru_blok()   # 29.12.2026: магазины на новой главной
     d = SITE / 'pokupki'; d.mkdir(exist_ok=True)
     (d / 'index.html').write_text(catalog_page(), encoding='utf-8')
     sm = SITE / 'sitemap.xml'; t = sm.read_text(encoding='utf-8')
@@ -316,6 +317,7 @@ def main():
     n = len(SHOP); uj = SITE / '_i18n' / 'ua.json'; d = json.loads(uj.read_text(encoding='utf-8'))
     um = 'магазин' if n % 10 == 1 and n % 100 != 11 else ('магазини' if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14 else 'магазинів')
     d['Все ' + mag(n)] = 'Усі %d %s' % (n, um)
+    d['Все %s →' % mag(n)] = 'Усі %d %s →' % (n, um)
     d['Все %s →' % serv(n)] = 'Усі %d %s та сервіси →' % (n, um)
     # 22.12.2026: заголовок и строка страницы /pokupki/ua — тоже сами под текущее число (раньше после каждого нового магазина оставались по-русски)
     d['Покупки в Испании дешевле — %s | Kalmykov Group' % serv(n)] = 'Покупки в Іспанії дешевше — %d %s та сервіси | Kalmykov Group' % (n, um)
@@ -333,6 +335,8 @@ def main():
 
 if __name__ == '__main__':
     main()
+    # 29.12.2026: сборка магазинов теряла счётчики, согласие на cookies и «Наверх» — возвращаем сразу
+    import beacon, naverh, ga; beacon.add_all(); naverh.add_all(); ga.add_all()
     try:  # единый вид страниц (шапка, стиль) — tools/kg_v2.py
         import kg_v2; kg_v2.run_all()
     except Exception as e: print('kg_v2:', e)

@@ -760,7 +760,9 @@ def home_page(lang, items):
         import intl_home
         return intl_home.page(lang, items, sys.modules[__name__])
     except Exception as e:
-        print('intl_home:', lang, e)
+        print('ОШИБКА intl_home:', lang, repr(e))
+        old = SITE / lang / 'index.html'   # 29.12.2026: сборка упала — оставляем живую страницу как есть, старый вид не возвращаем
+        if old.exists() and 'glavnaya.css' in old.read_text(encoding='utf-8'): return old.read_text(encoding='utf-8'), []
     return home_page_legacy(lang, items)
 
 def home_page_legacy(lang, items):

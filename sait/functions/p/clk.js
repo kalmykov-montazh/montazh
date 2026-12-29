@@ -4,7 +4,8 @@ import { bump } from '../../_kg/count.js'; // 11.12.2026: только живы�
 const OK = ['chek', 'chekm', 'razbor', 'razbortg',
   // 29.12.2026: новая главная — что нажимают. gl-p-… плитки вверху, остальные — карточки разделов
   ...['p-vnzh', 'p-shkoly', 'p-ipoteka', 'p-perevod', 'p-zhile', 'p-dubai', 'p-avto', 'p-poezdki', 'p-vse', 'vnzh1', 'vnzhwa', 'shkoly', 'ipoteka', 'perevod', 'bbva', 'zhile', 'upr',
-    'dubai', 'avto', 'strah', 'poezdki', 'oteli', 'otel', 'bilety', 'arenda', 'transfer', 'esim', 'gaid', 'oshibki', 'tg', 'pokupki', 'video', 'reklama', 'bar'].map(x => 'gl-' + x)];
+    'dubai', 'avto', 'strah', 'poezdki', 'oteli', 'otel', 'bilety', 'arenda', 'transfer', 'esim', 'gaid', 'oshibki', 'tg', 'pokupki', 'm-ali', 'm-amz', 'm-svet', 'm-tech', 'm-home', 'm-clothes', 'm-beauty', 'm-pets', 'm-gifts',
+    'p-shops', 'p-oteli', 'p-strah', 'p-bbva', 'p-gaidy', 'video', 'reklama', 'bar'].map(x => 'gl-' + x)];
 export async function onRequest({ request, env, waitUntil }) {
   const k = new URL(request.url).searchParams.get('k') || '';
   if (env.BOT_KV && OK.includes(k)) {

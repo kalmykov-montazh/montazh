@@ -310,9 +310,9 @@ for _p in [*(ROOT / '.github/workflows').glob('*.yml'), *(ROOT / 'scripts').rglo
 # 29.12.2026: новая главная RU и UA. Роботы вставляют новости, статьи и каталог по меткам, форма юристов и счётчик живут на именах полей
 for _n in ('index.html', 'ua.html'):
     _h = (ROOT / 'sait' / _n).read_text('utf-8')
-    for _m in ('novosti', 'gaidy', 'spec', 'nspec'):
+    for _m in ('novosti', 'gaidy', 'spec', 'nspec', 'magaziny'):
         if _h.count(f'<!--{_m}-->') != 1 or _h.count(f'<!--/{_m}-->') != 1: bad.append(f'главная {_n}: нет метки <!--{_m}-->, робот не обновит блок')
-    for _i in ('vfF', 'vfSt', 'vfWk', 'vfQ', 'vfNm', 'vfTl', 'vfHow', 'vfTg', 'vfWs', 'vfOk', 'vfGo', 'kgm', 'naverh', 'kgck', 'razbor', 'h-ng', 'vse', 'hub'):
+    for _i in ('vfF', 'vfSt', 'vfWk', 'vfQ', 'vfNm', 'vfTl', 'vfHow', 'vfTg', 'vfWs', 'vfOk', 'vfGo', 'kgm', 'naverh', 'kgck', 'razbor', 'h-ng', 'vse', 'hub', 'shops'):
         if f'id="{_i}"' not in _h: bad.append(f'главная {_n}: пропало поле или раздел {_i}')
     if 'class="newsbox"' in _h or '/kg.css' in _h: bad.append(f'главная {_n}: робот вставил блок старого вида')
     _ck = (ROOT / 'sait/functions/p/clk.js').read_text('utf-8')
@@ -321,7 +321,21 @@ for _n in ('index.html', 'ua.html'):
 _h = (ROOT / 'sait/specialisty/index.html').read_text('utf-8')   # 29.12.2026: сборка каталога уже теряла их
 for _w in ('G-6XKHV3W9L5', 'cloudflareinsights', '/vis.js', 'id="naverh"', 'id="kgck"'):
     if _w not in _h: bad.append('каталог специалистов: пропало ' + _w)
-if '<section class="v4trip"' not in (ROOT / 'tools/home_intl_src.html').read_text('utf-8'): bad.append('EN/ES главные остались без поездок: испорчен tools/home_intl_src.html')
+for _n in ('pokupki', 'en/shopping', 'es/compras'):   # 29.12.2026: то же теряла сборка магазинов
+    _h = (ROOT / f'sait/{_n}/index.html').read_text('utf-8')
+    for _w in ('G-6XKHV3W9L5', 'cloudflareinsights', '/vis.js', 'id="naverh"', 'id="kgck"'):
+        if _w not in _h: bad.append(f'{_n}: пропало {_w}')
+# 29.12.2026: английская и испанская главные в новом виде (tools/glavnaya_intl.py)
+for _l, _go in (('en', 'home_en'), ('es', 'home_es')):
+    _h = (ROOT / f'sait/{_l}/index.html').read_text('utf-8')
+    for _i in ('vfF', 'vfSt', 'vfWk', 'vfQ', 'vfNm', 'vfTl', 'vfHow', 'vfTg', 'vfWs', 'vfOk', 'vfGo', 'naverh', 'kgck', 'shops', 'shkoly', 'dengi', 'poezdki', 'gaidy', 'hub', 'bbvacode'):
+        if _h.count(f'id="{_i}"') != 1: bad.append(f'главная {_l}: раздел или поле {_i} не на месте')
+    for _w in ('/glavnaya.css', 'G-6XKHV3W9L5', 'cloudflareinsights', '/vis.js', '/kg-hotels.js', f"lang:'{_l}'", f'/go/alinovym?src={_go}', 'hreflang="uk"'):
+        if _w not in _h: bad.append(f'главная {_l}: пропало {_w}')
+    for _k in set(re.findall(r'data-k="([^"]+)"', _h)):
+        if f"'{_k.removeprefix('gl-')}'" not in _ck: bad.append(f'главная {_l}: нажатие {_k} не считается')
+    _v = re.sub(r'<script.*?</script>|value="[^"]*"', '', _h[_h.index('<body'):], flags=re.S)
+    if re.search('[а-яё]', _v, re.I): bad.append(f'главная {_l}: русские слова на странице: {re.search("[^<>]*[а-яё][^<>]*", _v, re.I)[0][:60]}')
 print('файлов проверено:', len(files))
 print('НАЙДЕНО %d:\n%s' % (len(bad), '\n'.join(bad)) if bad else 'РОБОТЫ В ПОРЯДКЕ')
 sys.exit(1 if bad else 0)
