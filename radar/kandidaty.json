@@ -1,30 +1,34 @@
 {
- "obnovleno": "2026-12-29T09:12Z",
+ "obnovleno": "2026-12-29T09:32Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 25 свежих",
-  "RTVE: 1 подходящих из 90 свежих",
-  "El País: 1 подходящих из 6 свежих",
-  "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 4 подходящих из 20 свежих",
-  "Europa Press: 1 подходящих из 5 свежих",
+  "EFE: 2 подходящих из 24 свежих",
+  "RTVE: 0 подходящих из 100 свежих",
+  "El País: 2 подходящих из 7 свежих",
+  "El Mundo: 0 подходящих из 4 свежих",
+  "20minutos: 5 подходящих из 26 свежих",
+  "Europa Press: 0 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Abascal abre la última jornada de contactos con el rey Felipe VI, de la que Feijóo saldrá como candidato a la investidura",
-   "izdaniy": 3,
+   "tema": "Última hora de la actualidad política, en directo | Santiago Abascal se reúne con Felipe VI para comunicarle que apoyará la investidura de Feijóo",
+   "izdaniy": 4,
    "izdaniya": [
     "20minutos",
     "EFE",
+    "El País",
     "RTVE"
    ],
    "pervoe": "2026-12-29T06:18Z",
-   "poslednee": "2026-12-29T08:38Z",
+   "poslednee": "2026-12-29T09:24Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
-    "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html"
+    "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
+    "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
+    "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
+    "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html"
    ],
    "zametki": [
     {
@@ -44,6 +48,24 @@
      "zagolovok": "Abascal abre la última jornada de contactos con el rey Felipe VI, de la que Feijóo saldrá como candidato a la investidura",
      "ssylka": "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
      "vremya": "2026-12-29T08:38Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El rey recibe a Abascal en la última jornada de contactos, de la que Feijóo saldrá como candidato a la investidura",
+     "ssylka": "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
+     "vremya": "2026-12-29T08:38Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Ronda de consultas con el rey, en directo | Abascal abre la última jornada de contactos con el rey Felipe VI, de la que Feijóo saldrá como candidato a la investidura",
+     "ssylka": "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
+     "vremya": "2026-12-29T08:38Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Santiago Abascal se reúne con Felipe VI para comunicarle que apoyará la investidura de Feijóo",
+     "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-29T09:24Z"
     }
    ]
   },
