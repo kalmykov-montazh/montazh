@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-29T18:39Z",
+ "obnovleno": "2026-12-29T18:59Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 14 свежих",
-  "RTVE: 0 подходящих из 43 свежих",
-  "El País: 1 подходящих из 12 свежих",
+  "EFE: 2 подходящих из 12 свежих",
+  "RTVE: 1 подходящих из 52 свежих",
+  "El País: 1 подходящих из 11 свежих",
   "El Mundo: 1 подходящих из 5 свежих",
-  "20minutos: 0 подходящих из 25 свежих",
+  "20minutos: 0 подходящих из 18 свежих",
   "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -434,6 +434,33 @@
    ]
   },
   {
+   "tema": "Resultados Elecciones Generales 2016 al Congreso en Barr.Zona Norte - RTVE.es - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-29T15:23Z",
+   "poslednee": "2026-12-29T17:41Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFFyZk02MGhyMV9FWWRXck9fbElXQVM0T1JJU21zTG1NNUFuOU9FekpuZjhpdl9kR01kMFJyOFdrdlBfc3V6QTNvNzNfaW5KeWh4NFdCOXlvNDJLODAzTGNxUnVOUHQxVXJsQ0cycEpYUGN1am9HNW4ydWQxSzJGaXZsSGY0TzR5MDN3ZVE4UHVQR1Q3a05RSA?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaTVwYkxaVWxWMnlaV2VfWUdJdnNTUlEwRTRkbGlmVU1BbEt1dmJ2TWtjcllsVEVhVDJ5aW10cEt1N09od242RUtDTV95Q3FoRVMxbkJMRzZmdmd4UExxNEpBMmZDeVE2cTFSS3J4NlhZQ3BvV0NWUG9XQ0E3UjVBOE5tQ2Y5eEZBQTBVZw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Arganzuela - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFFyZk02MGhyMV9FWWRXck9fbElXQVM0T1JJU21zTG1NNUFuOU9FekpuZjhpdl9kR01kMFJyOFdrdlBfc3V6QTNvNzNfaW5KeWh4NFdCOXlvNDJLODAzTGNxUnVOUHQxVXJsQ0cycEpYUGN1am9HNW4ydWQxSzJGaXZsSGY0TzR5MDN3ZVE4UHVQR1Q3a05RSA?oc=5",
+     "vremya": "2026-12-29T15:23Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Barr.Zona Norte - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaTVwYkxaVWxWMnlaV2VfWUdJdnNTUlEwRTRkbGlmVU1BbEt1dmJ2TWtjcllsVEVhVDJ5aW10cEt1N09od242RUtDTV95Q3FoRVMxbkJMRzZmdmd4UExxNEpBMmZDeVE2cTFSS3J4NlhZQ3BvV0NWUG9XQ0E3UjVBOE5tQ2Y5eEZBQTBVZw?oc=5",
+     "vremya": "2026-12-29T17:41Z"
+    }
+   ]
+  },
+  {
    "tema": "La polémica marca el Concierto de Año Nuevo por el boicot ucraniano al maestro ruso Sójiev",
    "izdaniy": 1,
    "izdaniya": [
@@ -581,26 +608,6 @@
    ]
   },
   {
-   "tema": "Resultados Elecciones Generales 2016 al Congreso en Arganzuela - RTVE.es - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-29T15:23Z",
-   "poslednee": "2026-12-29T15:23Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFFyZk02MGhyMV9FWWRXck9fbElXQVM0T1JJU21zTG1NNUFuOU9FekpuZjhpdl9kR01kMFJyOFdrdlBfc3V6QTNvNzNfaW5KeWh4NFdCOXlvNDJLODAzTGNxUnVOUHQxVXJsQ0cycEpYUGN1am9HNW4ydWQxSzJGaXZsSGY0TzR5MDN3ZVE4UHVQR1Q3a05RSA?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Arganzuela - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFFyZk02MGhyMV9FWWRXck9fbElXQVM0T1JJU21zTG1NNUFuOU9FekpuZjhpdl9kR01kMFJyOFdrdlBfc3V6QTNvNzNfaW5KeWh4NFdCOXlvNDJLODAzTGNxUnVOUHQxVXJsQ0cycEpYUGN1am9HNW4ydWQxSzJGaXZsSGY0TzR5MDN3ZVE4UHVQR1Q3a05RSA?oc=5",
-     "vremya": "2026-12-29T15:23Z"
-    }
-   ]
-  },
-  {
    "tema": "Si te cuesta madrugar, este despertador te puede ayudar bastante a aliviar el sueño mañanero",
    "izdaniy": 1,
    "izdaniya": [
@@ -744,26 +751,6 @@
      "zagolovok": "Seis heridos, dos de ellos menores, en el incendio de una vivienda en Platja d'Aro",
      "ssylka": "https://www.20minutos.es/cataluna/girona/seis-heridos-dos-ellos-menores-incendio-una-vivienda-platja-d-aro_7078749_0.html",
      "vremya": "2026-12-29T13:15Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Ayuntamiento de Madrid convertirá la antigua fábrica de Alcatel de Villaverde en un nuevo barrio con 2.247 viviendas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-29T12:44Z",
-   "poslednee": "2026-12-29T12:44Z",
-   "ssylki": [
-    "https://elpais.com/espana/madrid/2026-12-29/el-ayuntamiento-de-madrid-convertira-la-antigua-fabrica-de-alcatel-de-villaverde-en-un-nuevo-barrio-con-2247-viviendas.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Ayuntamiento de Madrid convertirá la antigua fábrica de Alcatel de Villaverde en un nuevo barrio con 2.247 viviendas",
-     "ssylka": "https://elpais.com/espana/madrid/2026-12-29/el-ayuntamiento-de-madrid-convertira-la-antigua-fabrica-de-alcatel-de-villaverde-en-un-nuevo-barrio-con-2247-viviendas.html",
-     "vremya": "2026-12-29T12:44Z"
     }
    ]
   }
