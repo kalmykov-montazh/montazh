@@ -1,177 +1,18 @@
 {
- "obnovleno": "2026-12-29T16:58Z",
+ "obnovleno": "2026-12-29T17:18Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 15 свежих",
-  "RTVE: 1 подходящих из 44 свежих",
-  "El País: 2 подходящих из 9 свежих",
-  "El Mundo: 3 подходящих из 7 свежих",
-  "20minutos: 7 подходящих из 17 свежих",
+  "EFE: 3 подходящих из 16 свежих",
+  "RTVE: 1 подходящих из 58 свежих",
+  "El País: 2 подходящих из 10 свежих",
+  "El Mundo: 1 подходящих из 6 свежих",
+  "20minutos: 3 подходящих из 21 свежих",
   "Europa Press: 2 подходящих из 5 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
    "tema": "Feijóo pone fecha a su investidura para el 12 y 13 de enero y mantiene su apuesta de gobernar en coalición con Vox",
-   "izdaniy": 7,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "El Mundo",
-    "El País",
-    "Europa Press",
-    "Expansión",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-29T13:44Z",
-   "poslednee": "2026-12-29T16:17Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
-    "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNa3BPN0hnSnhyQ0N2cHRsQWdfdEZteFFrUkJqRmRVYXZoZUVlY19vakhpVUZMWTJnc2lRbXhWQTMwTWlIT1A3QkoyMTl2YkJXNUdKbGlhUGZoenVrekJIS0Q1MFgwamhDU24ySHRyZ2ZGUU9kNjA4Y002SWNKQ0VCdGpra1ZKeFBTRXM5R2JGUU1KVEVuMGUxa1VJaTlXQlBNY2N4dXZsQWFEZmFCLWZIOHhkSDFncE5Ibl94Ni1SSWVCcFc4ZWpQZ1FDV3N2T2c0MXpxVURaWnRhSDQzVm5fWkdWb1daUDBZbXkxY0lzZWM5X2Z5a3pkN2RnRDQwZ1dnVlNHemk1bkU1ZlFNQmdXbExUUkprTmYtNUxocFZtajJpWVpjRHBLNUtYbHNRaERWN0VnanNJaFpSZU82S3VoT3BGcUgwZENMZExMaWQ2dE1fY3BFMjhj?oc=5",
-    "https://www.elmundo.es/espana/2026/12/29/6b33bbaee85ece254e8b4578.html",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYXRPby03UGVzOENqb3E0cGo0YjEwMFVrMGN3MTdCcWVUWlgyS09FSGJHeTlrekJSX2xJT0VfUGlzSzNua2VLT3VyN0ZueE1tVEVsc3ZmTHhEekF1VjJ5azAtVWtzdlQ4aDBOVGNtQTBvMUdBdGo3SGpOOXh4NjNSOVhUTFN1VUU?oc=5",
-    "https://www.europapress.es/nacional/noticia-feijoo-dice-trabaja-tener-gobierno-coalicion-negociacion-vox-progresa-adecuadamente-20261229152657.html",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdmFEV0pPSFl3aXJHeFI2bHRRbW5kTXYzSmJPM3pCT0NzdTUzaXBZNy13LVdmQ1YwZ1ZjRUdVXzNtSWxLVzgtNGhJcy1VVUstQzYwRHBaX0E2QXlEbl9ldjE1a2NNazJFaG1EYmw4YkR6aFk3R1VFSXBQZ2QtZS13UUdlSVFRQQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Rey encarga la investidura a Alberto Núñez Feijóo",
-     "ssylka": "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
-     "vremya": "2026-12-29T13:44Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Ronda de consultas de investidura con el rey, en directo: El rey encarga formar Gobierno a Feijóo - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
-     "vremya": "2026-12-29T13:55Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Feijóo intentará someterse a una sesión de investidura en la semana del 11 de enero",
-     "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-29T14:14Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔶 La presidenta del Congreso, Cayetana Álvarez de Toledo (PP) se ha entrevistado con el rey, que este martes le ha propuesto que el candidato del PP, Alberto Núñez Feijóo, se presente a la investidura para intentar formar Gobierno, tras hablar con los grup - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNa3BPN0hnSnhyQ0N2cHRsQWdfdEZteFFrUkJqRmRVYXZoZUVlY19vakhpVUZMWTJnc2lRbXhWQTMwTWlIT1A3QkoyMTl2YkJXNUdKbGlhUGZoenVrekJIS0Q1MFgwamhDU24ySHRyZ2ZGUU9kNjA4Y002SWNKQ0VCdGpra1ZKeFBTRXM5R2JGUU1KVEVuMGUxa1VJaTlXQlBNY2N4dXZsQWFEZmFCLWZIOHhkSDFncE5Ibl94Ni1SSWVCcFc4ZWpQZ1FDV3N2T2c0MXpxVURaWnRhSDQzVm5fWkdWb1daUDBZbXkxY0lzZWM5X2Z5a3pkN2RnRDQwZ1dnVlNHemk1bkU1ZlFNQmdXbExUUkprTmYtNUxocFZtajJpWVpjRHBLNUtYbHNRaERWN0VnanNJaFpSZU82S3VoT3BGcUgwZENMZExMaWQ2dE1fY3BFMjhj?oc=5",
-     "vremya": "2026-12-29T14:15Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Feijóo plantea un debate de investidura para la semana del 11 de enero y que Vox entre en su Gobierno",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b33bbaee85ece254e8b4578.html",
-     "vremya": "2026-12-29T14:26Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Feijóo quiere una coalición de gobierno con Vox y la investidura del 11 al 15 de enero - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYXRPby03UGVzOENqb3E0cGo0YjEwMFVrMGN3MTdCcWVUWlgyS09FSGJHeTlrekJSX2xJT0VfUGlzSzNua2VLT3VyN0ZueE1tVEVsc3ZmTHhEekF1VjJ5azAtVWtzdlQ4aDBOVGNtQTBvMUdBdGo3SGpOOXh4NjNSOVhUTFN1VUU?oc=5",
-     "vremya": "2026-12-29T14:26Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Feijóo dice que trabaja para tener un Gobierno de coalición y que la negociación con Vox \"progresa adecuadamente\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-dice-trabaja-tener-gobierno-coalicion-negociacion-vox-progresa-adecuadamente-20261229152657.html",
-     "vremya": "2026-12-29T14:26Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Feijóo propone que la investidura sea la semana del 11 al 15 de enero - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdmFEV0pPSFl3aXJHeFI2bHRRbW5kTXYzSmJPM3pCT0NzdTUzaXBZNy13LVdmQ1YwZ1ZjRUdVXzNtSWxLVzgtNGhJcy1VVUstQzYwRHBaX0E2QXlEbl9ldjE1a2NNazJFaG1EYmw4YkR6aFk3R1VFSXBQZ2QtZS13UUdlSVFRQQ?oc=5",
-     "vremya": "2026-12-29T14:30Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Feijóo intentará cerrar un acuerdo con Vox para presentarse a la investidura la semana del 11 de enero",
-     "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-29T14:33Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Álvarez de Toledo confirma que propondrá eliminar las lenguas cooficiales en el Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWmpuVWlIb21MbzJ3MXdpQUpULXdrTUtvMHNDazVfSVQ1dHdmTjBNM1BRZ3E3V09PTmswRmVPS2F6d1F5S2d4UHI5c0J4cVVwQjVRMF9kNXlRMkRwYVZuNk90MVpoUVZlZEkyN1hibDYwc083VEg1dzRTVHhKcWN3NEFPdk51SXVKU0dLWVdnVGczU0Z2RjFKOElTNEdBeUFLZkE?oc=5",
-     "vremya": "2026-12-29T14:35Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Feijóo acepta con \"honor\" el encargo del rey para la investidura y propone celebrarla la semana del 11 de enero con Vox dentro del Gobierno - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1U0QUR3Y1pWdE4xRDU4REZGR2oyTUMxMGVxX2ZUSko4X2pRMUZaWnRJQ0NQemw3bGRmc1NDWkpSckZzelNIUU5jTkdvWlZUaXZKWXgzajVDTGlYdGNJaWpUSmgtZ1FfVzRoNjJhd21DNXpCWXhfeENVVjZzdmpxR0hsZlE5aERDRkgyMEZUcnNYSFl2QXpyVWpXXzZ0YXU1cHBwRGZNV0xpMVFuaGRDRV9lZzRnODY1TFdUSlJwM2o?oc=5",
-     "vremya": "2026-12-29T14:38Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Feijóo asegura que su \"prioridad\" es que Vox esté en el Gobierno - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1U0QUR3Y1pWdE4xRDU4REZGR2oyTUMxMGVxX2ZUSko4X2pRMUZaWnRJQ0NQemw3bGRmc1NDWkpSckZzelNIUU5jTkdvWlZUaXZKWXgzajVDTGlYdGNJaWpUSmgtZ1FfVzRoNjJhd21DNXpCWXhfeENVVjZzdmpxR0hsZlE5aERDRkgyMEZUcnNYSFl2QXpyVWpXXzZ0YXU1cHBwRGZNV0xpMVFuaGRDRV9lZzRnODY1TFdUSlJwM2o?oc=5",
-     "vremya": "2026-12-29T14:38Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔴 Feijóo aspira a someterse a la investidura la semana del 11 al 15 de enero. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOUZqLXFOWHlVTERGY3FUai1KWGdwd01pcDBZQ2ZCRmYxaUliVlE2bHctLTNQV1hqWTQ0NEN6SnJKNHlrazUxcXdsN2xzd0swbkRiUUhOeDVDU1QxaTlOUTJsODluMnBkVjJrZlZsT3FtZEVzZlZRZzBkeFRHc0VJQlVQWktxXzFkc1JmZExXVV9Wam5uRjhFb25VZFlXaXVlUnJvcEE0UFVtZzAyRXQ2RTNNS1BSSDZGMzE4LUtaYXRaMXZJNUN3NzBQR3lWUQ?oc=5",
-     "vremya": "2026-12-29T14:41Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El rey propone a Feijóo candidato a la investidura como presidente del Gobierno - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5",
-     "vremya": "2026-12-29T14:48Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Feijóo afirma que su \"prioridad\" es gobernar con Vox y que hablará con todos antes de la investidura menos con Bildu",
-     "ssylka": "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html",
-     "vremya": "2026-12-29T15:00Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Feijóo dice que su \"prioridad\" es gobernar con Vox y que hablará con todos los partidos antes de la investidura menos con Bildu",
-     "ssylka": "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html",
-     "vremya": "2026-12-29T15:00Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Feijóo se someterá a la investidura el 12 y 13 de enero y aboga por que Vox entre en el Gobierno",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b33bbaee85ece254e8b4578.html",
-     "vremya": "2026-12-29T15:52Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "Feijóo plantea su investidura la semana del 11 de enero y abrirá una ronda con partidos: \"La puerta está abierta\"",
-     "ssylka": "https://www.expansion.com/economia/politica/2026/12/29/feijoo-plantea-investidura-semana-11-enero-abrira-ronda-partidos-puerta-abierta.html",
-     "vremya": "2026-12-29T15:54Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | El debate de investidura de Núñez Feijóo se celebrará los días 12 y 13 de enero",
-     "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-29T15:57Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | El debate de investidura de Feijóo se celebrará los días 12 y 13 de enero",
-     "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-29T16:00Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Álvarez de Toledo fija el debate de investidura de Feijóo para los días 12 y 13 de enero",
-     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-fija-debate-investidura-feijoo-dias-12-13-enero-20261229170431.html",
-     "vremya": "2026-12-29T16:04Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Feijóo pone fecha a su investidura para el 12 y 13 de enero y mantiene su apuesta de gobernar en coalición con Vox",
-     "ssylka": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
-     "vremya": "2026-12-29T16:17Z"
-    }
-   ]
-  },
-  {
-   "tema": "Feijóo quita hierro a sus diferencias con Abascal sobre la situación en Cuba porque aún no hay pacto de gobierno",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -181,31 +22,19 @@
     "Europa Press",
     "RTVE"
    ],
-   "pervoe": "2026-12-29T11:12Z",
-   "poslednee": "2026-12-29T15:03Z",
+   "pervoe": "2026-12-29T11:21Z",
+   "poslednee": "2026-12-29T16:17Z",
    "ssylki": [
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCaG55VzlUUDVfX3BQMlhaamZLYldhVWZQbzhSbDNQa2NJQVNselI4U25YU21sQ0VtVEhNUVUycDBVMGNuS1MzaUt5bHVmbTQ3NkV2bXFmTkxoNHVNWGVENmlWd3dYUWlfSHdvQVZvUTU4R1lneDlyNA?oc=5",
+    "https://www.europapress.es/nacional/noticia-abascal-confirma-rey-apoyo-investidura-feijoo-mantiene-incognita-si-vox-entrara-gobierno-20261229122525.html",
+    "https://www.europapress.es/nacional/noticia-abascal-confirma-rey-apoyo-investidura-feijoo-mantiene-incognita-si-vox-entrara-gobierno-20261229122525.html",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCaG55VzlUUDVfX3BQMlhaamZLYldhVWZQbzhSbDNQa2NJQVNselI4U25YU21sQ0VtVEhNUVUycDBVMGNuS1MzaUt5bHVmbTQ3NkV2bXFmTkxoNHVNWGVENmlWd3dYUWlfSHdvQVZvUTU4R1lneDlyNA?oc=5",
+    "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5",
     "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html",
-    "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCaG55VzlUUDVfX3BQMlhaamZLYldhVWZQbzhSbDNQa2NJQVNselI4U25YU21sQ0VtVEhNUVUycDBVMGNuS1MzaUt5bHVmbTQ3NkV2bXFmTkxoNHVNWGVENmlWd3dYUWlfSHdvQVZvUTU4R1lneDlyNA?oc=5",
-    "https://www.europapress.es/nacional/noticia-abascal-confirma-rey-apoyo-investidura-feijoo-mantiene-incognita-si-vox-entrara-gobierno-20261229122525.html",
-    "https://www.europapress.es/nacional/noticia-abascal-confirma-rey-apoyo-investidura-feijoo-mantiene-incognita-si-vox-entrara-gobierno-20261229122525.html",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCaG55VzlUUDVfX3BQMlhaamZLYldhVWZQbzhSbDNQa2NJQVNselI4U25YU21sQ0VtVEhNUVUycDBVMGNuS1MzaUt5bHVmbTQ3NkV2bXFmTkxoNHVNWGVENmlWd3dYUWlfSHdvQVZvUTU4R1lneDlyNA?oc=5",
-    "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5"
+    "https://www.20minutos.es/internacional/abascal-apoyara-feijoo-pero-condiciona-su-presencia-gobierno-alcance-cambio-que-este-dispuesto-acometer-pp_7078711_0.html"
    ],
    "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Abascal confirma ante el Rey su apoyo a la investidura de Feijóo pero no desvela si Vox entrará en el Gobierno",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html",
-     "vremya": "2026-12-29T11:12Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Abascal informa a Felipe VI de que apoyará la investidura de Feijóo: “Estamos absolutamente comprometidos con el mandato de las urnas”",
-     "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-29T11:13Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Abascal confirma al rey su apoyo a Feijóo aunque aún no hay acuerdo sobre el Gobierno - EFE - Agencia de noticias",
@@ -327,10 +156,174 @@
      "vremya": "2026-12-29T13:50Z"
     },
     {
+     "izd": "20minutos",
+     "zagolovok": "Feijóo afirma que su \"prioridad\" es gobernar con Vox y que hablará con todos antes de la investidura menos con Bildu",
+     "ssylka": "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html",
+     "vremya": "2026-12-29T15:00Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Feijóo dice que su \"prioridad\" es gobernar con Vox y que hablará con todos los partidos antes de la investidura menos con Bildu",
+     "ssylka": "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html",
+     "vremya": "2026-12-29T15:00Z"
+    },
+    {
      "izd": "Europa Press",
      "zagolovok": "Feijóo quita hierro a sus diferencias con Abascal sobre la situación en Cuba porque aún no hay pacto de gobierno",
      "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-quita-hierro-diferencias-abascal-situacion-cuba-porque-aun-no-hay-pacto-gobierno-20261229160347.html",
      "vremya": "2026-12-29T15:03Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Zapico dice que Canteli «se equivoca» porque el mercado de vivienda «no se regula solo» - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMjlZeUdvY3B3UEU3R1F0S0VUalFwZUVyNS00NWYyTGpieHBRVXhWZ0kzZFQwMEV4cTUxVXNJUGdoUHVhOTEtaXV6OWpFTndJeXZPWTRUellvNVNMWElyUDNWN1dCUW44S3RsTVRZMVNndU9XUk8ybHZkY1c3bmRjZTlaUVFkVGtUTExPb2xFYzA?oc=5",
+     "vremya": "2026-12-29T16:05Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Feijóo pone fecha a su investidura para el 12 y 13 de enero y mantiene su apuesta de gobernar en coalición con Vox",
+     "ssylka": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
+     "vremya": "2026-12-29T16:17Z"
+    }
+   ]
+  },
+  {
+   "tema": "Álvarez de Toledo fija el debate de investidura de Feijóo para los días 12 y 13 de enero",
+   "izdaniy": 6,
+   "izdaniya": [
+    "EFE",
+    "El Mundo",
+    "El País",
+    "Europa Press",
+    "Expansión",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-29T13:44Z",
+   "poslednee": "2026-12-29T16:04Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
+    "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNa3BPN0hnSnhyQ0N2cHRsQWdfdEZteFFrUkJqRmRVYXZoZUVlY19vakhpVUZMWTJnc2lRbXhWQTMwTWlIT1A3QkoyMTl2YkJXNUdKbGlhUGZoenVrekJIS0Q1MFgwamhDU24ySHRyZ2ZGUU9kNjA4Y002SWNKQ0VCdGpra1ZKeFBTRXM5R2JGUU1KVEVuMGUxa1VJaTlXQlBNY2N4dXZsQWFEZmFCLWZIOHhkSDFncE5Ibl94Ni1SSWVCcFc4ZWpQZ1FDV3N2T2c0MXpxVURaWnRhSDQzVm5fWkdWb1daUDBZbXkxY0lzZWM5X2Z5a3pkN2RnRDQwZ1dnVlNHemk1bkU1ZlFNQmdXbExUUkprTmYtNUxocFZtajJpWVpjRHBLNUtYbHNRaERWN0VnanNJaFpSZU82S3VoT3BGcUgwZENMZExMaWQ2dE1fY3BFMjhj?oc=5",
+    "https://www.elmundo.es/espana/2026/12/29/6b33bbaee85ece254e8b4578.html",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYXRPby03UGVzOENqb3E0cGo0YjEwMFVrMGN3MTdCcWVUWlgyS09FSGJHeTlrekJSX2xJT0VfUGlzSzNua2VLT3VyN0ZueE1tVEVsc3ZmTHhEekF1VjJ5azAtVWtzdlQ4aDBOVGNtQTBvMUdBdGo3SGpOOXh4NjNSOVhUTFN1VUU?oc=5",
+    "https://www.europapress.es/nacional/noticia-feijoo-dice-trabaja-tener-gobierno-coalicion-negociacion-vox-progresa-adecuadamente-20261229152657.html",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdmFEV0pPSFl3aXJHeFI2bHRRbW5kTXYzSmJPM3pCT0NzdTUzaXBZNy13LVdmQ1YwZ1ZjRUdVXzNtSWxLVzgtNGhJcy1VVUstQzYwRHBaX0E2QXlEbl9ldjE1a2NNazJFaG1EYmw4YkR6aFk3R1VFSXBQZ2QtZS13UUdlSVFRQQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Rey encarga la investidura a Alberto Núñez Feijóo",
+     "ssylka": "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
+     "vremya": "2026-12-29T13:44Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Ronda de consultas de investidura con el rey, en directo: El rey encarga formar Gobierno a Feijóo - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
+     "vremya": "2026-12-29T13:55Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Feijóo intentará someterse a una sesión de investidura en la semana del 11 de enero",
+     "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-29T14:14Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔶 La presidenta del Congreso, Cayetana Álvarez de Toledo (PP) se ha entrevistado con el rey, que este martes le ha propuesto que el candidato del PP, Alberto Núñez Feijóo, se presente a la investidura para intentar formar Gobierno, tras hablar con los grup - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNa3BPN0hnSnhyQ0N2cHRsQWdfdEZteFFrUkJqRmRVYXZoZUVlY19vakhpVUZMWTJnc2lRbXhWQTMwTWlIT1A3QkoyMTl2YkJXNUdKbGlhUGZoenVrekJIS0Q1MFgwamhDU24ySHRyZ2ZGUU9kNjA4Y002SWNKQ0VCdGpra1ZKeFBTRXM5R2JGUU1KVEVuMGUxa1VJaTlXQlBNY2N4dXZsQWFEZmFCLWZIOHhkSDFncE5Ibl94Ni1SSWVCcFc4ZWpQZ1FDV3N2T2c0MXpxVURaWnRhSDQzVm5fWkdWb1daUDBZbXkxY0lzZWM5X2Z5a3pkN2RnRDQwZ1dnVlNHemk1bkU1ZlFNQmdXbExUUkprTmYtNUxocFZtajJpWVpjRHBLNUtYbHNRaERWN0VnanNJaFpSZU82S3VoT3BGcUgwZENMZExMaWQ2dE1fY3BFMjhj?oc=5",
+     "vremya": "2026-12-29T14:15Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Feijóo plantea un debate de investidura para la semana del 11 de enero y que Vox entre en su Gobierno",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b33bbaee85ece254e8b4578.html",
+     "vremya": "2026-12-29T14:26Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Feijóo quiere una coalición de gobierno con Vox y la investidura del 11 al 15 de enero - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYXRPby03UGVzOENqb3E0cGo0YjEwMFVrMGN3MTdCcWVUWlgyS09FSGJHeTlrekJSX2xJT0VfUGlzSzNua2VLT3VyN0ZueE1tVEVsc3ZmTHhEekF1VjJ5azAtVWtzdlQ4aDBOVGNtQTBvMUdBdGo3SGpOOXh4NjNSOVhUTFN1VUU?oc=5",
+     "vremya": "2026-12-29T14:26Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Feijóo dice que trabaja para tener un Gobierno de coalición y que la negociación con Vox \"progresa adecuadamente\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-dice-trabaja-tener-gobierno-coalicion-negociacion-vox-progresa-adecuadamente-20261229152657.html",
+     "vremya": "2026-12-29T14:26Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Feijóo propone que la investidura sea la semana del 11 al 15 de enero - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdmFEV0pPSFl3aXJHeFI2bHRRbW5kTXYzSmJPM3pCT0NzdTUzaXBZNy13LVdmQ1YwZ1ZjRUdVXzNtSWxLVzgtNGhJcy1VVUstQzYwRHBaX0E2QXlEbl9ldjE1a2NNazJFaG1EYmw4YkR6aFk3R1VFSXBQZ2QtZS13UUdlSVFRQQ?oc=5",
+     "vremya": "2026-12-29T14:30Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Feijóo intentará cerrar un acuerdo con Vox para presentarse a la investidura la semana del 11 de enero",
+     "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-29T14:33Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Álvarez de Toledo confirma que propondrá eliminar las lenguas cooficiales en el Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWmpuVWlIb21MbzJ3MXdpQUpULXdrTUtvMHNDazVfSVQ1dHdmTjBNM1BRZ3E3V09PTmswRmVPS2F6d1F5S2d4UHI5c0J4cVVwQjVRMF9kNXlRMkRwYVZuNk90MVpoUVZlZEkyN1hibDYwc083VEg1dzRTVHhKcWN3NEFPdk51SXVKU0dLWVdnVGczU0Z2RjFKOElTNEdBeUFLZkE?oc=5",
+     "vremya": "2026-12-29T14:35Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Feijóo acepta con \"honor\" el encargo del rey para la investidura y propone celebrarla la semana del 11 de enero con Vox dentro del Gobierno - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1U0QUR3Y1pWdE4xRDU4REZGR2oyTUMxMGVxX2ZUSko4X2pRMUZaWnRJQ0NQemw3bGRmc1NDWkpSckZzelNIUU5jTkdvWlZUaXZKWXgzajVDTGlYdGNJaWpUSmgtZ1FfVzRoNjJhd21DNXpCWXhfeENVVjZzdmpxR0hsZlE5aERDRkgyMEZUcnNYSFl2QXpyVWpXXzZ0YXU1cHBwRGZNV0xpMVFuaGRDRV9lZzRnODY1TFdUSlJwM2o?oc=5",
+     "vremya": "2026-12-29T14:38Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Feijóo asegura que su \"prioridad\" es que Vox esté en el Gobierno - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1U0QUR3Y1pWdE4xRDU4REZGR2oyTUMxMGVxX2ZUSko4X2pRMUZaWnRJQ0NQemw3bGRmc1NDWkpSckZzelNIUU5jTkdvWlZUaXZKWXgzajVDTGlYdGNJaWpUSmgtZ1FfVzRoNjJhd21DNXpCWXhfeENVVjZzdmpxR0hsZlE5aERDRkgyMEZUcnNYSFl2QXpyVWpXXzZ0YXU1cHBwRGZNV0xpMVFuaGRDRV9lZzRnODY1TFdUSlJwM2o?oc=5",
+     "vremya": "2026-12-29T14:38Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔴 Feijóo aspira a someterse a la investidura la semana del 11 al 15 de enero. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOUZqLXFOWHlVTERGY3FUai1KWGdwd01pcDBZQ2ZCRmYxaUliVlE2bHctLTNQV1hqWTQ0NEN6SnJKNHlrazUxcXdsN2xzd0swbkRiUUhOeDVDU1QxaTlOUTJsODluMnBkVjJrZlZsT3FtZEVzZlZRZzBkeFRHc0VJQlVQWktxXzFkc1JmZExXVV9Wam5uRjhFb25VZFlXaXVlUnJvcEE0UFVtZzAyRXQ2RTNNS1BSSDZGMzE4LUtaYXRaMXZJNUN3NzBQR3lWUQ?oc=5",
+     "vremya": "2026-12-29T14:41Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El rey propone a Feijóo candidato a la investidura como presidente del Gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5",
+     "vremya": "2026-12-29T14:48Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Feijóo se someterá a la investidura el 12 y 13 de enero y aboga por que Vox entre en el Gobierno",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b33bbaee85ece254e8b4578.html",
+     "vremya": "2026-12-29T15:52Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "Feijóo plantea su investidura la semana del 11 de enero y abrirá una ronda con partidos: \"La puerta está abierta\"",
+     "ssylka": "https://www.expansion.com/economia/politica/2026/12/29/feijoo-plantea-investidura-semana-11-enero-abrira-ronda-partidos-puerta-abierta.html",
+     "vremya": "2026-12-29T15:54Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | El debate de investidura de Núñez Feijóo se celebrará los días 12 y 13 de enero",
+     "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-29T15:57Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | El debate de investidura de Feijóo se celebrará los días 12 y 13 de enero",
+     "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-29T16:00Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Álvarez de Toledo fija el debate de investidura de Feijóo para los días 12 y 13 de enero",
+     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-fija-debate-investidura-feijoo-dias-12-13-enero-20261229170431.html",
+     "vremya": "2026-12-29T16:04Z"
     }
    ]
   },
@@ -377,32 +370,18 @@
     "20minutos",
     "EFE"
    ],
-   "pervoe": "2026-12-29T11:04Z",
+   "pervoe": "2026-12-29T15:51Z",
    "poslednee": "2026-12-29T16:21Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzNXM3ektYSUJrcFMyTHl3V04xV3RDWTRGaUpvQ3hLcEJLbmtENEpMOWZ2djN2VUFlM0lnVS14aS1QS0t3TVpVYXZ1RDNtcy1yWkRjVHVLREJ5M0ZtdGd6WWY2ZmxBVGRXVVpsTQ?oc=5",
     "https://www.20minutos.es/asturias/muere-un-hombre-incendio-su-vivienda-aviles_7078802_0.html",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMjlZeUdvY3B3UEU3R1F0S0VUalFwZUVyNS00NWYyTGpieHBRVXhWZ0kzZFQwMEV4cTUxVXNJUGdoUHVhOTEtaXV6OWpFTndJeXZPWTRUellvNVNMWElyUDNWN1dCUW44S3RsTVRZMVNndU9XUk8ybHZkY1c3bmRjZTlaUVFkVGtUTExPb2xFYzA?oc=5",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdjF5OXliamY5Q2lMa3p0czdZYklQLWZwTl8wVGw5N1MtS2ctYk1VTU1ldF9DMThXUWE4SXhubVNseDZUa1YzdXV1OGVpeVVfY0FtWnNUMnZTOE5DUDJsaDFCRE9yRFBRdVBGN2JEZ2d6QXJxMERxQ2E3SG40a3VZVGRXRXJCNUF1cGlrb3RnTzRCWlk?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Muere una mujer en el incendio de una vivienda en Badajoz - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzNXM3ektYSUJrcFMyTHl3V04xV3RDWTRGaUpvQ3hLcEJLbmtENEpMOWZ2djN2VUFlM0lnVS14aS1QS0t3TVpVYXZ1RDNtcy1yWkRjVHVLREJ5M0ZtdGd6WWY2ZmxBVGRXVVpsTQ?oc=5",
-     "vremya": "2026-12-29T11:04Z"
-    },
     {
      "izd": "20minutos",
      "zagolovok": "Muere un hombre de 63 años en el incendio de su vivienda en Avilés",
      "ssylka": "https://www.20minutos.es/asturias/muere-un-hombre-incendio-su-vivienda-aviles_7078802_0.html",
      "vremya": "2026-12-29T15:51Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Zapico dice que Canteli «se equivoca» porque el mercado de vivienda «no se regula solo» - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMjlZeUdvY3B3UEU3R1F0S0VUalFwZUVyNS00NWYyTGpieHBRVXhWZ0kzZFQwMEV4cTUxVXNJUGdoUHVhOTEtaXV6OWpFTndJeXZPWTRUellvNVNMWElyUDNWN1dCUW44S3RsTVRZMVNndU9XUk8ybHZkY1c3bmRjZTlaUVFkVGtUTExPb2xFYzA?oc=5",
-     "vremya": "2026-12-29T16:05Z"
     },
     {
      "izd": "EFE",
@@ -533,31 +512,18 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-29T11:01Z",
+   "pervoe": "2026-12-29T11:22Z",
    "poslednee": "2026-12-29T15:23Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVTVHd1NaX2NFWlhWOVlJLXZvOUViSGE3MXo2TzQwQVpkYXl5b0FBSVNTVXc5dnhXVGdBcUg3cEFEQm45RTlxazZGdTRLcDgyYW9ndlZEaFlKem1XbVRSWmtCQ1gtV01tRjVJVVN4bU1kSzhDYTc4Yi0tRzM1T0MtcWFFU2QySjI4VUJJYUdNWVhROFYyRnVnVDhjVUM4SzdsVklhenRwZzM?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSkVCWHpsZjZTMnh4ZzhDX3VIbjROLWUwNVlvd1U3OE1CU1paWExFd213THFtVl9YSGFtb3Q2eWt6WnNvdlpzSVpqaUV5Ui1wd0dPUGc2NXlpSTdEb3BtRjNCclNUV21OZC04UmE5NzN2RGNZdm9BS1JNSmJhbnJvQWVLQ3NHSGN5ZmxNU00zMUtaR1VLZ0pQSW1pOA?oc=5",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3dIQXJBTE1ESW1tNnpna1hNem5YaVlnYXdmLUlWZFJ1R2FmNFY4aHI4eG83WERGUEpuX3djd3dsaHlPM3FsUEFsd2JMQVhPcWk2Uk1HX3BIS3lYa0ZmZTN5LXZIeXVaVXRzRDRoTGNmU3RzdUV0SkszbWFYSzRXU2N5UWVGbXN6dzRrcFNEbTlXU3otSWFacmZWNFBIZVNfWnVQdFI4THgtZw?oc=5",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYW55TmFMcDdISThfbVhYNzZPbHdVOHZWU3JNV3Q2UW94MDUwd01pMGJRVjlhLU5ZRDg3ZXZiTzNMcnlHNGZ0R1AwLUVLd2tocl9JY1lyT0JyeEZvR3VZYkxkVFlaYTZJb1BDTUJrVW1XMjNJeU1vV2pFNldOUC03ZXlreE9QY3paVVVQeU9VcldvQXM?oc=5",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc1pGaDZDQXFWbThBSERFRVZyaUlQNmV2d3o0RzQtcGNNaEtBUVlZbFJyTURHSHliN3FwUFBqRzBuZVJtaEIySFpVak9ERzZvS3lkOVd5ZC01dGNTbFZzSnF2eEEtbmpZTGZicUtnRWFpRGtBVHRicGJ0TXlRaEhUU3pKRGlfSllFNU1iTEVwQQ?oc=5",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOEZTWjR3S25ub21MdDJYbXQtSFJDMHoyM1RmeWozMlhqbFpRNm9iLWtmTllQS21KbEFldW92ZWxSQktfUDdXNHlYNVgzbzlsenpQNzJTbDMyMHk4VlZMR1VjdUhEemVMU1RoUnYtMjhkQ0h4cmpHTU9vZDM5RFduLXFLVXZCX0ZScW80SE83eEowQ1BnNEtnQ0otbmQ?oc=5",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHRWS3pSS0VXQTZXX0lleGJHcWhQOThnQjlMakl0WjZQWFhpTXpRYXRoQ0dzM0JzbWFJMFQ3RjJHZGl1Z2ZCdTVhV3JyR3FkN3hmYm5kbkV6NXlhUl84UVo5Z3M4STZ3TGhqYTNSUUkwSl9iMFVWdE85SFZ0OFBueVp4UkEzdkRmeHBFY3pnQmEzc3E2SXlKYUhPZWtfaHJvd21sRXZmbmRBVlhheVFvcl8wZUdDUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxPLUVBQkdmczA4WDZ1T3l0eWhvTV9MYlBsby0zdlVaeEpwRXNGWUctTGg4bXhLTENxMV9Td1BmSjFsUC1SREVob1BnanJOM0I2eUhFNExaZ0dLbXpqQ2Q1RVlITDl4OXVHalBnRGhpS3JxaEZXTW9xaEJDamFhUVZKSmJQOEJVZTdGbWtpbV96ajBCWWlhTU5CVkFBeXh4UQ?oc=5"
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPLUVBQkdmczA4WDZ1T3l0eWhvTV9MYlBsby0zdlVaeEpwRXNGWUctTGg4bXhLTENxMV9Td1BmSjFsUC1SREVob1BnanJOM0I2eUhFNExaZ0dLbXpqQ2Q1RVlITDl4OXVHalBnRGhpS3JxaEZXTW9xaEJDamFhUVZKSmJQOEJVZTdGbWtpbV96ajBCWWlhTU5CVkFBeXh4UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFFyZk02MGhyMV9FWWRXck9fbElXQVM0T1JJU21zTG1NNUFuOU9FekpuZjhpdl9kR01kMFJyOFdrdlBfc3V6QTNvNzNfaW5KeWh4NFdCOXlvNDJLODAzTGNxUnVOUHQxVXJsQ0cycEpYUGN1am9HNW4ydWQxSzJGaXZsSGY0TzR5MDN3ZVE4UHVQR1Q3a05RSA?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Málaga-Oeste en Málaga-Norte: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVTVHd1NaX2NFWlhWOVlJLXZvOUViSGE3MXo2TzQwQVpkYXl5b0FBSVNTVXc5dnhXVGdBcUg3cEFEQm45RTlxazZGdTRLcDgyYW9ndlZEaFlKem1XbVRSWmtCQ1gtV01tRjVJVVN4bU1kSzhDYTc4Yi0tRzM1T0MtcWFFU2QySjI4VUJJYUdNWVhROFYyRnVnVDhjVUM4SzdsVklhenRwZzM?oc=5",
-     "vremya": "2026-12-29T11:01Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Uribarri - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSkVCWHpsZjZTMnh4ZzhDX3VIbjROLWUwNVlvd1U3OE1CU1paWExFd213THFtVl9YSGFtb3Q2eWt6WnNvdlpzSVpqaUV5Ui1wd0dPUGc2NXlpSTdEb3BtRjNCclNUV21OZC04UmE5NzN2RGNZdm9BS1JNSmJhbnJvQWVLQ3NHSGN5ZmxNU00zMUtaR1VLZ0pQSW1pOA?oc=5",
-     "vremya": "2026-12-29T11:12Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Chamberí - RTVE.es - RTVE.es",
@@ -755,19 +721,12 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-29T11:04Z",
+   "pervoe": "2026-12-29T11:45Z",
    "poslednee": "2026-12-29T11:45Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZFlNbUVKZVY1bHhzZE55VW1STVB6M2dqdEpLWUNZUFhwaDV4YkFJSWdubTN3VExoNFQ0U2NLMXk5TFdXUEQ5V194dXlNNVB5Yy1VYmNabnY5X3Jxbl81Mk5fYkNncVlNR1ZndVU4NllrbEhNVnROUUZUR2FPcUExd3ZpWEEtczJ1ZVJZYlJOdy1lWVl2UW9xdEsxTkNUSVNncW53b29TUFJkMmlKbDJLSFFVYmZhdXhlX21UYTBwTXpsUlBwX3BIc2tR?oc=5",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vWV9ZVmkzcFVfX25TQVNzS1ZaUUY0d2pZXzJCUkVScG9qbTdDLXpQRTBhOVpEOTJHODFja3Y0SmZjeVU3NndXbnY5TmZQa3c2Skpxb21DRm1iNnhaclJCNXNreUJLM3ZCZHR2VWt3?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Los 642.842 pensionistas de Castilla y León ingresaron en diciembre 888 millones, el 5,8 por ciento más - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZFlNbUVKZVY1bHhzZE55VW1STVB6M2dqdEpLWUNZUFhwaDV4YkFJSWdubTN3VExoNFQ0U2NLMXk5TFdXUEQ5V194dXlNNVB5Yy1VYmNabnY5X3Jxbl81Mk5fYkNncVlNR1ZndVU4NllrbEhNVnROUUZUR2FPcUExd3ZpWEEtczJ1ZVJZYlJOdy1lWVl2UW9xdEsxTkNUSVNncW53b29TUFJkMmlKbDJLSFFVYmZhdXhlX21UYTBwTXpsUlBwX3BIc2tR?oc=5",
-     "vremya": "2026-12-29T11:04Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "El euríbor cierra diciembre en el 3,33 % provisional, máximo desde julio de 2024 - EFE - Agencia de noticias",
@@ -833,26 +792,6 @@
      "zagolovok": "La pensión media de los nuevos jubilados se dispara un 13% en la última década hasta los 1.620 euros",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/pension-media-los-nuevos-jubilados-se-dispara-un-13-ultima-decada-hasta-los-1-620-euros_7078649_0.html",
      "vremya": "2026-12-29T11:33Z"
-    }
-   ]
-  },
-  {
-   "tema": "Alcohol al volante: la multa no es lo más caro - EFE Comunica",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-29T11:13Z",
-   "poslednee": "2026-12-29T11:13Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWekRMWmNmOVUxWnhGU0tDclo0d1AxTmJ3Vm5SdldZV09wTm1WcTRtNzc1TnduV1pZZVhYclFfbnpaMkFmUWxDZEllUUplbkctOTR2MFNFdjFKZEdBc3l2eHdLMDlWSGVidXJORHpsMjFJY3prSWJFR2xsM3Y1MDA?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Alcohol al volante: la multa no es lo más caro - EFE Comunica",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWekRMWmNmOVUxWnhGU0tDclo0d1AxTmJ3Vm5SdldZV09wTm1WcTRtNzc1TnduV1pZZVhYclFfbnpaMkFmUWxDZEllUUplbkctOTR2MFNFdjFKZEdBc3l2eHdLMDlWSGVidXJORHpsMjFJY3prSWJFR2xsM3Y1MDA?oc=5",
-     "vremya": "2026-12-29T11:13Z"
     }
    ]
   }
