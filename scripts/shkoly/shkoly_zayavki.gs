@@ -60,10 +60,15 @@ function pismoGaid_(d) {
     '\n\nIf the file does not open, reply to this email and I will sort it out.\n\nYour second guide is half price with the code VTOROY50, just enter it at checkout. All the guides are here:\nhttps://kalmykovgroup.com/en/#gaidy\n\nIevgen Kalmykov\nKalmykov Group' :
     'Hola' + im + ':\n\nSoy Ievgen, de Kalmykov Group. Acaba de comprar en mi web la guía ' + t + '. Aquí puede descargar el PDF siempre que lo necesite:\n' + link +
     '\n\nSi tiene algún problema para abrir el archivo, responda a este mensaje y lo soluciono.\n\nLa segunda guía le sale a mitad de precio con el código VTOROY50, solo tiene que escribirlo al pagar. Aquí están todas:\nhttps://kalmykovgroup.com/es/#gaidy\n\nIevgen Kalmykov\nKalmykov Group';
-  var r = otpravit_(to, en ? 'Your PDF: ' + t : 'Su guía en PDF: ' + t, body, { name: 'Kalmykov Group' });
+  var r = otpravit_(to, en ? 'Your PDF: ' + t : 'Su guía en PDF: ' + t, body, { name: 'Kalmykov Group', htmlBody: html_(body) });
   if (r === 'предел') return false;
   C.put(k, '1', 21600);
   return true;
+}
+// 29.12.2026: простой текст почта режет на короткие строки посреди фразы, поэтому рядом идёт то же письмо в HTML
+function html_(t) {
+  return '<div style="font:16px/1.5 Arial,sans-serif;color:#111">' + String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/https:\/\/[^\s]+/g, '<a href="$&">$&</a>').replace(/\n/g, '<br>') + '</div>';
 }
 // Проба письма на свою рабочую почту: ссылка в нём ненастоящая
 function proba_gaid() {

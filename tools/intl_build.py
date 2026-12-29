@@ -507,6 +507,10 @@ def book_box(lang, cta, slug=''):
     if not keys: return ''
     if re.search(r'valencia|fallas|albufera|city-of-arts|ciudad-artes', slug) and not re.search(r'madrid|barcelona|road-trip|ruta-en-coche', slug):   # 26.12.2026: в статьях про Валенсию экскурсии открывают Валенсию (общая ссылка вела на главную Viator)
         for k in ('tours', 'tours2'): P[k] = (P[k][0] + (' in Valencia' if lang == 'en' else ' en Valencia'), VLC_TOURS[k][lang], P[k][2])
+        if 'tours2' in keys:   # 29.12.2026 (Евгений): Klook третьей кнопкой, только EN/ES статьи про Валенсию, в рекламу и ролики не ставим. 12 % до 31.03.2027, проверить ставку 01.04
+            keys.insert(keys.index('tours2') + 1, 'klook')
+            P['klook'] = ('Klook in Valencia' if lang == 'en' else 'Klook en Valencia', 'https://klook.tpk.ro/' + ('eYLcqcYR' if lang == 'en' else 'F87LZS4s'),
+                          'Tickets for the Oceanogràfic, Bioparc and Hemisfèric, plus day trips' if lang == 'en' else 'Entradas para el Oceanogràfic, Bioparc y Hemisfèric, y excursiones de un día')
     go = 'Open' if lang == 'en' else 'Ver'
     rows = ''.join(f'<a href="{esc(P[k][1])}" target="_blank" rel="sponsored noopener"><span><b>{esc(P[k][0])}</b><br><span>{esc(P[k][2])}</span></span><em>{go} →</em></a>' for k in keys)
     return f'<div class="book"><h2>{UI[lang]["book_h"]}</h2>{rows}</div>'
