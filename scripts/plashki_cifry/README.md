@@ -24,3 +24,6 @@
 Новые фото 25.12 (12 штук): ipoteka, dubai, avto, rim, vrach, diplom, niderlandy, perevod, karta_bank, gaidy, zont, otkaz_bank (красное).
 
 Новые фото 26.12 (16 штук, жильё и суд): vzlom (красное), obyav (телефон с квартирой и купюры, красное), pustaya, dacha, sud, parlament, klyuchi_ruka, dok_tel, sosedi, yaschik, svet_voda, semya_okno, signalka, reestr, policiya, kalk.
+
+## Поменять число на плашке в ГОТОВОМ ролике, без пересборки (29.12.2026)
+Цифра устарела, слова Евгения не трогаем: zamena_plashki.py ставит новую плашку ровно на место старой, звук копируется, субтитры и обложка прежние. Задание — json, образцы zadaniya_reys_A.json (обычный шортс, старая плашка без фото) и zadaniya_reys_C.json (нарезка). Сначала проба на куске (--kuski), смотреть кадры появления и ухода, потом целиком роботом ves-bash. Результат — в «На проверке», после «ок» в «Готовые», старый файл в «Старые версии».
