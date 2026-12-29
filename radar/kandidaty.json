@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-29T17:59Z",
+ "obnovleno": "2026-12-29T18:19Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 18 свежих",
-  "RTVE: 0 подходящих из 52 свежих",
-  "El País: 3 подходящих из 14 свежих",
-  "El Mundo: 1 подходящих из 7 свежих",
-  "20minutos: 0 подходящих из 25 свежих",
-  "Europa Press: 2 подходящих из 2 свежих",
+  "EFE: 2 подходящих из 17 свежих",
+  "RTVE: 0 подходящих из 39 свежих",
+  "El País: 4 подходящих из 14 свежих",
+  "El Mundo: 0 подходящих из 5 свежих",
+  "20minutos: 0 подходящих из 24 свежих",
+  "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -423,6 +423,26 @@
    ]
   },
   {
+   "tema": "El PSOE prevé que sea Patxi López quien interrogue a Feijóo en las sesiones de control del Congreso",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-29T17:54Z",
+   "poslednee": "2026-12-29T17:54Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-psoe-preve-sea-patxi-lopez-quien-interrogue-feijoo-sesiones-control-congreso-20261229185422.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El PSOE prevé que sea Patxi López quien interrogue a Feijóo en las sesiones de control del Congreso",
+     "ssylka": "https://www.europapress.es/nacional/noticia-psoe-preve-sea-patxi-lopez-quien-interrogue-feijoo-sesiones-control-congreso-20261229185422.html",
+     "vremya": "2026-12-29T17:54Z"
+    }
+   ]
+  },
+  {
    "tema": "La polémica marca el Concierto de Año Nuevo por el boicot ucraniano al maestro ruso Sójiev",
    "izdaniy": 1,
    "izdaniya": [
@@ -459,6 +479,26 @@
      "zagolovok": "La Agencia Tributaria reconoce nuevos accesos no autorizados a datos de los contribuyentes 10 días después de la primera alerta",
      "ssylka": "https://elpais.com/economia/2026-12-29/la-agencia-tributaria-reconoce-nuevos-accesos-no-autorizados-a-datos-de-los-contribuyentes-10-dias-despues-de-la-primera-alerta.html",
      "vremya": "2026-12-29T17:17Z"
+    }
+   ]
+  },
+  {
+   "tema": "Detenido en Sevilla un tuitero acusado de alertar agresiones a extranjeros y musulmanes: “Las calles llenas de moros y africanos criminales”",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-29T16:41Z",
+   "poslednee": "2026-12-29T16:41Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-29/detenido-en-sevilla-un-tuitero-que-alentaba-agredir-a-extranjeros-y-musulmanes-las-calles-llenas-de-moros-y-africanos-criminales.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Detenido en Sevilla un tuitero acusado de alertar agresiones a extranjeros y musulmanes: “Las calles llenas de moros y africanos criminales”",
+     "ssylka": "https://elpais.com/espana/2026-12-29/detenido-en-sevilla-un-tuitero-que-alentaba-agredir-a-extranjeros-y-musulmanes-las-calles-llenas-de-moros-y-africanos-criminales.html",
+     "vremya": "2026-12-29T16:41Z"
     }
    ]
   },
@@ -575,20 +615,13 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-29T12:01Z",
+   "pervoe": "2026-12-29T12:26Z",
    "poslednee": "2026-12-29T15:23Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHRWS3pSS0VXQTZXX0lleGJHcWhQOThnQjlMakl0WjZQWFhpTXpRYXRoQ0dzM0JzbWFJMFQ3RjJHZGl1Z2ZCdTVhV3JyR3FkN3hmYm5kbkV6NXlhUl84UVo5Z3M4STZ3TGhqYTNSUUkwSl9iMFVWdE85SFZ0OFBueVp4UkEzdkRmeHBFY3pnQmEzc3E2SXlKYUhPZWtfaHJvd21sRXZmbmRBVlhheVFvcl8wZUdDUQ?oc=5",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxPLUVBQkdmczA4WDZ1T3l0eWhvTV9MYlBsby0zdlVaeEpwRXNGWUctTGg4bXhLTENxMV9Td1BmSjFsUC1SREVob1BnanJOM0I2eUhFNExaZ0dLbXpqQ2Q1RVlITDl4OXVHalBnRGhpS3JxaEZXTW9xaEJDamFhUVZKSmJQOEJVZTdGbWtpbV96ajBCWWlhTU5CVkFBeXh4UQ?oc=5",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFFyZk02MGhyMV9FWWRXck9fbElXQVM0T1JJU21zTG1NNUFuOU9FekpuZjhpdl9kR01kMFJyOFdrdlBfc3V6QTNvNzNfaW5KeWh4NFdCOXlvNDJLODAzTGNxUnVOUHQxVXJsQ0cycEpYUGN1am9HNW4ydWQxSzJGaXZsSGY0TzR5MDN3ZVE4UHVQR1Q3a05RSA?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Hortaleza en Puente-Vallecas: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHRWS3pSS0VXQTZXX0lleGJHcWhQOThnQjlMakl0WjZQWFhpTXpRYXRoQ0dzM0JzbWFJMFQ3RjJHZGl1Z2ZCdTVhV3JyR3FkN3hmYm5kbkV6NXlhUl84UVo5Z3M4STZ3TGhqYTNSUUkwSl9iMFVWdE85SFZ0OFBueVp4UkEzdkRmeHBFY3pnQmEzc3E2SXlKYUhPZWtfaHJvd21sRXZmbmRBVlhheVFvcl8wZUdDUQ?oc=5",
-     "vremya": "2026-12-29T12:01Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Villa-Vallecas - RTVE.es - RTVE.es",
@@ -716,19 +749,12 @@
    "izdaniya": [
     "Europa Press"
    ],
-   "pervoe": "2026-12-29T12:02Z",
+   "pervoe": "2026-12-29T13:28Z",
    "poslednee": "2026-12-29T13:28Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-vox-insiste-recorte-asignaciones-grupos-pequenos-congreso-no-pagamos-precios-politicos-20261229130227.html",
     "https://www.europapress.es/nacional/noticia-psoe-confia-poder-negociar-pp-frenar-recorte-asignacion-grupos-pequenos-congreso-20261229142806.html"
    ],
    "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Vox insiste en el recorte de asignaciones a los grupos pequeños del Congreso: \"No pagamos precios políticos\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-vox-insiste-recorte-asignaciones-grupos-pequenos-congreso-no-pagamos-precios-politicos-20261229130227.html",
-     "vremya": "2026-12-29T12:02Z"
-    },
     {
      "izd": "Europa Press",
      "zagolovok": "El PSOE confía en poder \"negociar\" con el PP para frenar el recorte de la asignación a los grupos pequeños del Congreso",
