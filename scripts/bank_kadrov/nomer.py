@@ -3,7 +3,7 @@
 import cv2, subprocess, sys
 src, out = sys.argv[1:3]; x, y, w, h = map(int, sys.argv[3:7])
 c = cv2.VideoCapture(src); W, H, F = int(c.get(3)), int(c.get(4)), c.get(5)
-p = subprocess.Popen(["ffmpeg", "-nostdin", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(F), "-i", "-", "-c:v", "libx264", "-crf", "17", "-pix_fmt", "yuv420p", "-movflags", "+faststart", "-y", out], stdin=subprocess.PIPE)
+p = subprocess.Popen(["ffmpeg", "-nostdin", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(F), "-i", "-", "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv", "-c:v", "libx264", "-crf", "17", "-pix_fmt", "yuv420p", "-movflags", "+faststart", "-y", out], stdin=subprocess.PIPE)
 T = list(map(int, sys.argv[7:11])) or [x - 45, y - 45, w + 90, h + 90]
 tx, ty, tw, th = T; dx, dy = x - tx, y - ty; t, low, Q = None, 1, 40
 while True:

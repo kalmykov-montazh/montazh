@@ -145,12 +145,13 @@ foto.sort(key=lambda x: (x[1], x[2]), reverse=True)
 # ── банк живых кадров
 HB = ["№", "Тема", "Кусок", "Длина, с", "Для каких роликов", RUCH, "Из какой записи", "Секунда", "Файл", "Ссылка"]
 bid = {x["Path"]: x for x in J("bank.json") or [] if x["Name"].endswith(".mp4")}; plan = {}
+ODOBRENO = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../bank_kadrov/odobreno.json"), encoding="utf-8"))   # планы, на которые Евгений сказал «ок»
 for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../bank_kadrov/plan_*.json"))):
-    for x in json.load(open(f, encoding="utf-8")): plan[f"{x['tema']}/{x['name']}.mp4"] = x
+    for x in json.load(open(f, encoding="utf-8")): plan[f"{x['tema']}/{x['name']}.mp4"] = {**x, "ok": os.path.basename(f) in ODOBRENO}
 bank = []
 for p in sorted(bid):
     x = plan.get(p, {}); i = bid[p]["ID"]
-    bank.append([len(bank) + 1, p.split("/")[0], os.path.basename(p)[:-4], x.get("d", ""), x.get("dlya", ""), ruch.get(i, ""), x.get("src", ""), x.get("s", ""), "Вставки/Живые кадры/" + p, url(i)])
+    bank.append([len(bank) + 1, p.split("/")[0], os.path.basename(p)[:-4], x.get("d", ""), ("" if x.get("ok") else "ЖДЁТ ОК ЕВГЕНИЯ, ПОКА НЕ СТАВИТЬ. ") + x.get("dlya", ""), ruch.get(i, ""), x.get("src", ""), x.get("s", ""), "Вставки/Живые кадры/" + p, url(i)])
 
 # ── карта по месяцам
 MK = collections.defaultdict(lambda: [0, 0.0, 0, [], [], 0]); LICH = ("Личный архив", "Сырьё без голоса", "Сырьё с голосом", "Фото для постов", "Фото цен", "Telegram-кружки")
