@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-29T15:37Z",
+ "obnovleno": "2026-12-29T15:57Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 15 свежих",
-  "RTVE: 4 подходящих из 61 свежих",
-  "El País: 3 подходящих из 13 свежих",
-  "El Mundo: 5 подходящих из 9 свежих",
-  "20minutos: 6 подходящих из 17 свежих",
-  "Europa Press: 5 подходящих из 9 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "EFE: 5 подходящих из 17 свежих",
+  "RTVE: 4 подходящих из 49 свежих",
+  "El País: 1 подходящих из 11 свежих",
+  "El Mundo: 4 подходящих из 8 свежих",
+  "20minutos: 5 подходящих из 15 свежих",
+  "Europa Press: 3 подходящих из 6 свежих",
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "Feijóo quita hierro a sus diferencias con Abascal sobre la situación en Cuba porque aún no hay pacto de gobierno",
+   "tema": "Última hora de la actualidad política, en directo | El debate de investidura de Núñez Feijóo se celebrará los días 12 y 13 de enero",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -23,7 +23,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-29T10:09Z",
-   "poslednee": "2026-12-29T15:03Z",
+   "poslednee": "2026-12-29T15:57Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
     "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
@@ -121,36 +121,45 @@
     },
     {
      "izd": "RTVE",
-     "zagolovok": "🔴 Feijóo aspira a someterse a la investidura la semana del 11 al 15 de enero. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOUZqLXFOWHlVTERGY3FUai1KWGdwd01pcDBZQ2ZCRmYxaUliVlE2bHctLTNQV1hqWTQ0NEN6SnJKNHlrazUxcXdsN2xzd0swbkRiUUhOeDVDU1QxaTlOUTJsODluMnBkVjJrZlZsT3FtZEVzZlZRZzBkeFRHc0VJQlVQWktxXzFkc1JmZExXVV9Wam5uRjhFb25VZFlXaXVlUnJvcEE0UFVtZzAyRXQ2RTNNS1BSSDZGMzE4LUtaYXRaMXZJNUN3NzBQR3lWUQ?oc=5",
-     "vremya": "2026-12-29T14:41Z"
+     "zagolovok": "Feijóo acepta con \"honor\" el encargo del rey para la investidura y propone celebrarla la semana del 11 de enero con Vox dentro del Gobierno - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1U0QUR3Y1pWdE4xRDU4REZGR2oyTUMxMGVxX2ZUSko4X2pRMUZaWnRJQ0NQemw3bGRmc1NDWkpSckZzelNIUU5jTkdvWlZUaXZKWXgzajVDTGlYdGNJaWpUSmgtZ1FfVzRoNjJhd21DNXpCWXhfeENVVjZzdmpxR0hsZlE5aERDRkgyMEZUcnNYSFl2QXpyVWpXXzZ0YXU1cHBwRGZNV0xpMVFuaGRDRV9lZzRnODY1TFdUSlJwM2o?oc=5",
+     "vremya": "2026-12-29T14:38Z"
     },
     {
      "izd": "Europa Press",
      "zagolovok": "Feijóo quita hierro a sus diferencias con Abascal sobre la situación en Cuba porque aún no hay pacto de gobierno",
      "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-quita-hierro-diferencias-abascal-situacion-cuba-porque-aun-no-hay-pacto-gobierno-20261229160347.html",
      "vremya": "2026-12-29T15:03Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | El debate de investidura de Núñez Feijóo se celebrará los días 12 y 13 de enero",
+     "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-29T15:57Z"
     }
    ]
   },
   {
-   "tema": "Feijóo dice que su \"prioridad\" es gobernar con Vox y que hablará con todos los partidos antes de la investidura menos con Bildu",
-   "izdaniy": 4,
+   "tema": "Feijóo plantea su investidura la semana del 11 de enero y abrirá una ronda con partidos: \"La puerta está abierta\"",
+   "izdaniy": 6,
    "izdaniya": [
     "20minutos",
     "EFE",
+    "El Mundo",
     "El País",
+    "Expansión",
     "RTVE"
    ],
    "pervoe": "2026-12-29T13:44Z",
-   "poslednee": "2026-12-29T15:00Z",
+   "poslednee": "2026-12-29T15:54Z",
    "ssylki": [
     "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
     "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNa3BPN0hnSnhyQ0N2cHRsQWdfdEZteFFrUkJqRmRVYXZoZUVlY19vakhpVUZMWTJnc2lRbXhWQTMwTWlIT1A3QkoyMTl2YkJXNUdKbGlhUGZoenVrekJIS0Q1MFgwamhDU24ySHRyZ2ZGUU9kNjA4Y002SWNKQ0VCdGpra1ZKeFBTRXM5R2JGUU1KVEVuMGUxa1VJaTlXQlBNY2N4dXZsQWFEZmFCLWZIOHhkSDFncE5Ibl94Ni1SSWVCcFc4ZWpQZ1FDV3N2T2c0MXpxVURaWnRhSDQzVm5fWkdWb1daUDBZbXkxY0lzZWM5X2Z5a3pkN2RnRDQwZ1dnVlNHemk1bkU1ZlFNQmdXbExUUkprTmYtNUxocFZtajJpWVpjRHBLNUtYbHNRaERWN0VnanNJaFpSZU82S3VoT3BGcUgwZENMZExMaWQ2dE1fY3BFMjhj?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWmpuVWlIb21MbzJ3MXdpQUpULXdrTUtvMHNDazVfSVQ1dHdmTjBNM1BRZ3E3V09PTmswRmVPS2F6d1F5S2d4UHI5c0J4cVVwQjVRMF9kNXlRMkRwYVZuNk90MVpoUVZlZEkyN1hibDYwc083VEg1dzRTVHhKcWN3NEFPdk51SXVKU0dLWVdnVGczU0Z2RjFKOElTNEdBeUFLZkE?oc=5",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1U0QUR3Y1pWdE4xRDU4REZGR2oyTUMxMGVxX2ZUSko4X2pRMUZaWnRJQ0NQemw3bGRmc1NDWkpSckZzelNIUU5jTkdvWlZUaXZKWXgzajVDTGlYdGNJaWpUSmgtZ1FfVzRoNjJhd21DNXpCWXhfeENVVjZzdmpxR0hsZlE5aERDRkgyMEZUcnNYSFl2QXpyVWpXXzZ0YXU1cHBwRGZNV0xpMVFuaGRDRV9lZzRnODY1TFdUSlJwM2o?oc=5",
-    "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOUZqLXFOWHlVTERGY3FUai1KWGdwd01pcDBZQ2ZCRmYxaUliVlE2bHctLTNQV1hqWTQ0NEN6SnJKNHlrazUxcXdsN2xzd0swbkRiUUhOeDVDU1QxaTlOUTJsODluMnBkVjJrZlZsT3FtZEVzZlZRZzBkeFRHc0VJQlVQWktxXzFkc1JmZExXVV9Wam5uRjhFb25VZFlXaXVlUnJvcEE0UFVtZzAyRXQ2RTNNS1BSSDZGMzE4LUtaYXRaMXZJNUN3NzBQR3lWUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5",
     "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html"
    ],
    "zametki": [
@@ -185,6 +194,18 @@
      "vremya": "2026-12-29T14:38Z"
     },
     {
+     "izd": "RTVE",
+     "zagolovok": "🔴 Feijóo aspira a someterse a la investidura la semana del 11 al 15 de enero. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOUZqLXFOWHlVTERGY3FUai1KWGdwd01pcDBZQ2ZCRmYxaUliVlE2bHctLTNQV1hqWTQ0NEN6SnJKNHlrazUxcXdsN2xzd0swbkRiUUhOeDVDU1QxaTlOUTJsODluMnBkVjJrZlZsT3FtZEVzZlZRZzBkeFRHc0VJQlVQWktxXzFkc1JmZExXVV9Wam5uRjhFb25VZFlXaXVlUnJvcEE0UFVtZzAyRXQ2RTNNS1BSSDZGMzE4LUtaYXRaMXZJNUN3NzBQR3lWUQ?oc=5",
+     "vremya": "2026-12-29T14:41Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El rey propone a Feijóo candidato a la investidura como presidente del Gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5",
+     "vremya": "2026-12-29T14:48Z"
+    },
+    {
      "izd": "20minutos",
      "zagolovok": "Feijóo afirma que su \"prioridad\" es gobernar con Vox y que hablará con todos antes de la investidura menos con Bildu",
      "ssylka": "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html",
@@ -195,6 +216,18 @@
      "zagolovok": "Feijóo dice que su \"prioridad\" es gobernar con Vox y que hablará con todos los partidos antes de la investidura menos con Bildu",
      "ssylka": "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html",
      "vremya": "2026-12-29T15:00Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Feijóo se someterá a la investidura el 12 y 13 de enero y aboga por que Vox entre en el Gobierno",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b33bbaee85ece254e8b4578.html",
+     "vremya": "2026-12-29T15:52Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "Feijóo plantea su investidura la semana del 11 de enero y abrirá una ronda con partidos: \"La puerta está abierta\"",
+     "ssylka": "https://www.expansion.com/economia/politica/2026/12/29/feijoo-plantea-investidura-semana-11-enero-abrira-ronda-partidos-puerta-abierta.html",
+     "vremya": "2026-12-29T15:54Z"
     }
    ]
   },
@@ -313,6 +346,42 @@
    ]
   },
   {
+   "tema": "Consumo eleva la alerta sobre semillas tóxicas a 20 marcas de sazonadores con pimientas",
+   "izdaniy": 3,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-29T14:38Z",
+   "poslednee": "2026-12-29T14:59Z",
+   "ssylki": [
+    "https://www.20minutos.es/salud/consumo-amplia-alerta-sobre-semillas-altamente-toxicas-20-marcas-sazonadores-con-pimientas_7078779_0.html",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTGEtblhvOExmRHhGVXR4ZUdwRkwwaWx2QnJ5aVFEYi1ab3Z0QlNzZkRZM1RlNGMxdlc3WVJXeHpjNmpzQnp1VUdrVWNJU2tUdmpzcUhZcldjYmlpeG1KRlA1OTA4OWt4SldxX3VZUlZtQXFTWWVWeGtNdDFMWmlRNExB?oc=5",
+    "https://www.elmundo.es/salud/2026/12/29/6b33c6dee85ecea3398b459e.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Consumo amplía la alerta sobre semillas altamente tóxicas a 20 marcas de sazonadores con pimientas",
+     "ssylka": "https://www.20minutos.es/salud/consumo-amplia-alerta-sobre-semillas-altamente-toxicas-20-marcas-sazonadores-con-pimientas_7078779_0.html",
+     "vremya": "2026-12-29T14:38Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Consumo amplía la alerta sobre semillas tóxicas a 20 marcas de sazonadores con pimientas - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTGEtblhvOExmRHhGVXR4ZUdwRkwwaWx2QnJ5aVFEYi1ab3Z0QlNzZkRZM1RlNGMxdlc3WVJXeHpjNmpzQnp1VUdrVWNJU2tUdmpzcUhZcldjYmlpeG1KRlA1OTA4OWt4SldxX3VZUlZtQXFTWWVWeGtNdDFMWmlRNExB?oc=5",
+     "vremya": "2026-12-29T14:45Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Consumo eleva la alerta sobre semillas tóxicas a 20 marcas de sazonadores con pimientas",
+     "ssylka": "https://www.elmundo.es/salud/2026/12/29/6b33c6dee85ecea3398b459e.html",
+     "vremya": "2026-12-29T14:59Z"
+    }
+   ]
+  },
+  {
    "tema": "El Supremo avala las elecciones generales del 29N en Melilla y rechaza repetirlas como pedía Vox - RTVE.es",
    "izdaniy": 3,
    "izdaniya": [
@@ -373,34 +442,6 @@
      "zagolovok": "Juan Vivas cifra en más de 150.000 las personas que entraron a Ceuta de forma ilegal y arremete contra el Gobierno por \"no hacer todo lo que debía\"",
      "ssylka": "https://www.20minutos.es/ceuta/vivas-cifra-150-000-las-personas-que-entraron-forma-irregular-ceuta-critica-gobierno-por-no-hacer-que-debia_7078781_0.html",
      "vremya": "2026-12-29T15:12Z"
-    }
-   ]
-  },
-  {
-   "tema": "Consumo amplía la alerta sobre semillas tóxicas a 20 marcas de sazonadores con pimientas - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "EFE"
-   ],
-   "pervoe": "2026-12-29T14:38Z",
-   "poslednee": "2026-12-29T14:45Z",
-   "ssylki": [
-    "https://www.20minutos.es/salud/consumo-amplia-alerta-sobre-semillas-altamente-toxicas-20-marcas-sazonadores-con-pimientas_7078779_0.html",
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTGEtblhvOExmRHhGVXR4ZUdwRkwwaWx2QnJ5aVFEYi1ab3Z0QlNzZkRZM1RlNGMxdlc3WVJXeHpjNmpzQnp1VUdrVWNJU2tUdmpzcUhZcldjYmlpeG1KRlA1OTA4OWt4SldxX3VZUlZtQXFTWWVWeGtNdDFMWmlRNExB?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Consumo amplía la alerta sobre semillas altamente tóxicas a 20 marcas de sazonadores con pimientas",
-     "ssylka": "https://www.20minutos.es/salud/consumo-amplia-alerta-sobre-semillas-altamente-toxicas-20-marcas-sazonadores-con-pimientas_7078779_0.html",
-     "vremya": "2026-12-29T14:38Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Consumo amplía la alerta sobre semillas tóxicas a 20 marcas de sazonadores con pimientas - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTGEtblhvOExmRHhGVXR4ZUdwRkwwaWx2QnJ5aVFEYi1ab3Z0QlNzZkRZM1RlNGMxdlc3WVJXeHpjNmpzQnp1VUdrVWNJU2tUdmpzcUhZcldjYmlpeG1KRlA1OTA4OWt4SldxX3VZUlZtQXFTWWVWeGtNdDFMWmlRNExB?oc=5",
-     "vremya": "2026-12-29T14:45Z"
     }
    ]
   },
@@ -904,26 +945,6 @@
      "zagolovok": "El Cercle d’Economia avisa al nuevo Gobierno de que “una tentación recentralizadora sería inaceptable”",
      "ssylka": "https://elpais.com/espana/catalunya/2026-12-29/el-cercle-deconomia-avisa-al-nuevo-gobierno-de-que-una-tentacion-recentralizadora-seria-inaceptable.html",
      "vremya": "2026-12-29T09:59Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Círculo de Economía pone deberes al nuevo Gobierno: compromiso europeo, reforma de la financiación autonómica y no usar la inmigración como arma política",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-29T09:40Z",
-   "poslednee": "2026-12-29T09:40Z",
-   "ssylki": [
-    "https://www.elmundo.es/cataluna/2026/12/29/6b337279fc6c83c8798b456e.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Círculo de Economía pone deberes al nuevo Gobierno: compromiso europeo, reforma de la financiación autonómica y no usar la inmigración como arma política",
-     "ssylka": "https://www.elmundo.es/cataluna/2026/12/29/6b337279fc6c83c8798b456e.html",
-     "vremya": "2026-12-29T09:40Z"
     }
    ]
   }
