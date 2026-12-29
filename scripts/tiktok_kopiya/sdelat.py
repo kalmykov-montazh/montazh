@@ -104,7 +104,7 @@ def main():
             if e > 9 and KK:           # не разгон compose4, а прыжок
                 K2 = [BUF[q].get(F + zn * (k + 1)) for k in range(int((.36 if zn < 0 else .2) * fps) + 1)]; K2 = [k for k in K2 if k is not None]
                 z, e2 = min((pryzhok(K2, F, zn, fps, b, st, al_, x, y) for b in fony), key=lambda q: q[1]); rezy[-1] += ('прыжок', round(e2, 1))
-                if e2 < e: D_.update({k: v for k, v in z.items() if v[0]}); hudr = max(hudr, e2); continue
+                if e2 < e: D_.update({k: v if e2 < 4 else (1, 0, 1) for k, v in z.items() if v[0]}); hudr = max(hudr, e2); continue   # e2 >= 4: новая плашка сразу непрозрачная, чтобы старая не просвечивала
             for k in range(nn):
                 al = 1 - (k + ph) / n3 if len(KK) else 0
                 if al > 0.01: D_[F + zn * (k + 1)] = (al, int(y - 40 * (1 - al)) - y)
