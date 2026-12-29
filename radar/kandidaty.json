@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-29T16:17Z",
+ "obnovleno": "2026-12-29T16:18Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 7 подходящих из 17 свежих",
-  "RTVE: 3 подходящих из 46 свежих",
+  "EFE: 7 подходящих из 16 свежих",
+  "RTVE: 4 подходящих из 53 свежих",
   "El País: 1 подходящих из 10 свежих",
   "El Mundo: 4 подходящих из 7 свежих",
-  "20minutos: 6 подходящих из 17 свежих",
+  "20minutos: 7 подходящих из 20 свежих",
   "Europa Press: 3 подходящих из 6 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
@@ -365,6 +365,76 @@
    ]
   },
   {
+   "tema": "Zapico dice que Canteli «se equivoca» porque el mercado de vivienda «no se regula solo» - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "EFE"
+   ],
+   "pervoe": "2026-12-29T11:04Z",
+   "poslednee": "2026-12-29T16:05Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzNXM3ektYSUJrcFMyTHl3V04xV3RDWTRGaUpvQ3hLcEJLbmtENEpMOWZ2djN2VUFlM0lnVS14aS1QS0t3TVpVYXZ1RDNtcy1yWkRjVHVLREJ5M0ZtdGd6WWY2ZmxBVGRXVVpsTQ?oc=5",
+    "https://www.20minutos.es/asturias/muere-un-hombre-incendio-su-vivienda-aviles_7078802_0.html",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMjlZeUdvY3B3UEU3R1F0S0VUalFwZUVyNS00NWYyTGpieHBRVXhWZ0kzZFQwMEV4cTUxVXNJUGdoUHVhOTEtaXV6OWpFTndJeXZPWTRUellvNVNMWElyUDNWN1dCUW44S3RsTVRZMVNndU9XUk8ybHZkY1c3bmRjZTlaUVFkVGtUTExPb2xFYzA?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Muere una mujer en el incendio de una vivienda en Badajoz - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzNXM3ektYSUJrcFMyTHl3V04xV3RDWTRGaUpvQ3hLcEJLbmtENEpMOWZ2djN2VUFlM0lnVS14aS1QS0t3TVpVYXZ1RDNtcy1yWkRjVHVLREJ5M0ZtdGd6WWY2ZmxBVGRXVVpsTQ?oc=5",
+     "vremya": "2026-12-29T11:04Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Muere un hombre de 63 años en el incendio de su vivienda en Avilés",
+     "ssylka": "https://www.20minutos.es/asturias/muere-un-hombre-incendio-su-vivienda-aviles_7078802_0.html",
+     "vremya": "2026-12-29T15:51Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Zapico dice que Canteli «se equivoca» porque el mercado de vivienda «no se regula solo» - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMjlZeUdvY3B3UEU3R1F0S0VUalFwZUVyNS00NWYyTGpieHBRVXhWZ0kzZFQwMEV4cTUxVXNJUGdoUHVhOTEtaXV6OWpFTndJeXZPWTRUellvNVNMWElyUDNWN1dCUW44S3RsTVRZMVNndU9XUk8ybHZkY1c3bmRjZTlaUVFkVGtUTExPb2xFYzA?oc=5",
+     "vremya": "2026-12-29T16:05Z"
+    }
+   ]
+  },
+  {
+   "tema": "Resultados Elecciones Generales 2016 al Congreso en Arganzuela - RTVE.es - RTVE.es",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-29T10:22Z",
+   "poslednee": "2026-12-29T15:23Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/29/6b3389dae85ece51208b4574.html",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS1RrZko0YzQ5bjRtYXNRUzh5VWI4ZW80dS0tRkJGdlRSWTlmcTVJZDRnT0NVYW9TN0tRbDVVV0lBS0hXWkRqbmhCcTZsUHdtd3lrYkx6eXR2NktaOGU4dThOYTc3enhwVW92Vm1jeG9QOG5pTHBWdURiZTdqdm9JRDZDRU1yUkhsOExhNE1CQjBjVnNPb1h5TA?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFFyZk02MGhyMV9FWWRXck9fbElXQVM0T1JJU21zTG1NNUFuOU9FekpuZjhpdl9kR01kMFJyOFdrdlBfc3V6QTNvNzNfaW5KeWh4NFdCOXlvNDJLODAzTGNxUnVOUHQxVXJsQ0cycEpYUGN1am9HNW4ydWQxSzJGaXZsSGY0TzR5MDN3ZVE4UHVQR1Q3a05RSA?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Supremo rechaza repetir las elecciones generales en Melilla como pedía Vox",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b3389dae85ece51208b4574.html",
+     "vremya": "2026-12-29T10:22Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Supremo avala las elecciones generales del 29N en Melilla y rechaza repetirlas como pedía Vox - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS1RrZko0YzQ5bjRtYXNRUzh5VWI4ZW80dS0tRkJGdlRSWTlmcTVJZDRnT0NVYW9TN0tRbDVVV0lBS0hXWkRqbmhCcTZsUHdtd3lrYkx6eXR2NktaOGU4dThOYTc3enhwVW92Vm1jeG9QOG5pTHBWdURiZTdqdm9JRDZDRU1yUkhsOExhNE1CQjBjVnNPb1h5TA?oc=5",
+     "vremya": "2026-12-29T10:25Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Arganzuela - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFFyZk02MGhyMV9FWWRXck9fbElXQVM0T1JJU21zTG1NNUFuOU9FekpuZjhpdl9kR01kMFJyOFdrdlBfc3V6QTNvNzNfaW5KeWh4NFdCOXlvNDJLODAzTGNxUnVOUHQxVXJsQ0cycEpYUGN1am9HNW4ydWQxSzJGaXZsSGY0TzR5MDN3ZVE4UHVQR1Q3a05RSA?oc=5",
+     "vremya": "2026-12-29T15:23Z"
+    }
+   ]
+  },
+  {
    "tema": "Juan Vivas cifra en más de 150.000 las personas que entraron a Ceuta de forma ilegal y arremete contra el Gobierno por \"no hacer todo lo que debía\"",
    "izdaniy": 2,
    "izdaniya": [
@@ -435,34 +505,6 @@
    ]
   },
   {
-   "tema": "El Supremo avala las elecciones generales del 29N en Melilla y rechaza repetirlas como pedía Vox - RTVE.es",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El Mundo",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-29T10:22Z",
-   "poslednee": "2026-12-29T10:25Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/29/6b3389dae85ece51208b4574.html",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS1RrZko0YzQ5bjRtYXNRUzh5VWI4ZW80dS0tRkJGdlRSWTlmcTVJZDRnT0NVYW9TN0tRbDVVV0lBS0hXWkRqbmhCcTZsUHdtd3lrYkx6eXR2NktaOGU4dThOYTc3enhwVW92Vm1jeG9QOG5pTHBWdURiZTdqdm9JRDZDRU1yUkhsOExhNE1CQjBjVnNPb1h5TA?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Supremo rechaza repetir las elecciones generales en Melilla como pedía Vox",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b3389dae85ece51208b4574.html",
-     "vremya": "2026-12-29T10:22Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Supremo avala las elecciones generales del 29N en Melilla y rechaza repetirlas como pedía Vox - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS1RrZko0YzQ5bjRtYXNRUzh5VWI4ZW80dS0tRkJGdlRSWTlmcTVJZDRnT0NVYW9TN0tRbDVVV0lBS0hXWkRqbmhCcTZsUHdtd3lrYkx6eXR2NktaOGU4dThOYTc3enhwVW92Vm1jeG9QOG5pTHBWdURiZTdqdm9JRDZDRU1yUkhsOExhNE1CQjBjVnNPb1h5TA?oc=5",
-     "vremya": "2026-12-29T10:25Z"
-    }
-   ]
-  },
-  {
    "tema": "El incremento del precio de la vivienda se modera en Asturias al 4,9 % interanual, según Tinsa - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -486,33 +528,6 @@
      "zagolovok": "El incremento del precio de la vivienda se modera en Asturias al 4,9 % interanual, según Tinsa - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOWVlbXFaVlpQTE9sWTRjb0RXZFc5dGRQUGo2Y1EtMVFvWm8tUUQtanJZZHdzRnVaWThtSW5DWjlvODNGMnN2V1NUNVotbmdyNHZwQVBGQ1NBcGtDSlQ2M1VndWxjZjJtbVBaSnBtRVZ0Qlhta09meVhxa2lDWl83RFZfVU4yQUdiY2VKM0NOLU1hdTlISW42MEVn?oc=5",
      "vremya": "2026-12-29T16:10Z"
-    }
-   ]
-  },
-  {
-   "tema": "Zapico dice que Canteli «se equivoca» porque el mercado de vivienda «no se regula solo» - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-29T11:04Z",
-   "poslednee": "2026-12-29T16:05Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzNXM3ektYSUJrcFMyTHl3V04xV3RDWTRGaUpvQ3hLcEJLbmtENEpMOWZ2djN2VUFlM0lnVS14aS1QS0t3TVpVYXZ1RDNtcy1yWkRjVHVLREJ5M0ZtdGd6WWY2ZmxBVGRXVVpsTQ?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMjlZeUdvY3B3UEU3R1F0S0VUalFwZUVyNS00NWYyTGpieHBRVXhWZ0kzZFQwMEV4cTUxVXNJUGdoUHVhOTEtaXV6OWpFTndJeXZPWTRUellvNVNMWElyUDNWN1dCUW44S3RsTVRZMVNndU9XUk8ybHZkY1c3bmRjZTlaUVFkVGtUTExPb2xFYzA?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Muere una mujer en el incendio de una vivienda en Badajoz - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzNXM3ektYSUJrcFMyTHl3V04xV3RDWTRGaUpvQ3hLcEJLbmtENEpMOWZ2djN2VUFlM0lnVS14aS1QS0t3TVpVYXZ1RDNtcy1yWkRjVHVLREJ5M0ZtdGd6WWY2ZmxBVGRXVVpsTQ?oc=5",
-     "vremya": "2026-12-29T11:04Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Zapico dice que Canteli «se equivoca» porque el mercado de vivienda «no se regula solo» - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMjlZeUdvY3B3UEU3R1F0S0VUalFwZUVyNS00NWYyTGpieHBRVXhWZ0kzZFQwMEV4cTUxVXNJUGdoUHVhOTEtaXV6OWpFTndJeXZPWTRUellvNVNMWElyUDNWN1dCUW44S3RsTVRZMVNndU9XUk8ybHZkY1c3bmRjZTlaUVFkVGtUTExPb2xFYzA?oc=5",
-     "vremya": "2026-12-29T16:05Z"
     }
    ]
   },
