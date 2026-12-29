@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Картинка поста «один отель, две цены»: живое фото города + две бирки Muse + цены. 29.12.2026
-python3 kartinka.py фото.jpg выход.jpg "399 €" "319 €" "Один и тот же номер в Валенсии" "2 ночи, 12–14 февраля, двое, с завтраком" [yarkie | spokoynye]
+python3 kartinka.py фото.jpg выход.jpg "119 €" "95 €" "Один и тот же номер в Валенсии" "1 ночь, 14–15 февраля, двое, без завтрака" [yarkie | spokoynye]
 """
 import sys, glob, os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageOps
