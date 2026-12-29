@@ -367,6 +367,8 @@ for _l, _go in (('en', 'home_en'), ('es', 'home_es')):
         if f"'{_k.removeprefix('gl-')}'" not in _ck: bad.append(f'главная {_l}: нажатие {_k} не считается')
     _v = re.sub(r'<script.*?</script>|value="[^"]*"', '', _h[_h.index('<body'):], flags=re.S)
     if re.search('[а-яё]', _v, re.I): bad.append(f'главная {_l}: русские слова на странице: {re.search("[^<>]*[а-яё][^<>]*", _v, re.I)[0][:60]}')
+for _l in ('en', 'es'):  # плашка cookies ведёт сюда (29.12.2026)
+    if 'id="cookies"' not in (ROOT / f'sait/{_l}/legal.html').read_text('utf-8'): bad.append(f'{_l}/legal.html: пропала метка cookies')
 print('файлов проверено:', len(files))
 print('НАЙДЕНО %d:\n%s' % (len(bad), '\n'.join(bad)) if bad else 'РОБОТЫ В ПОРЯДКЕ')
 sys.exit(1 if bad else 0)

@@ -841,7 +841,7 @@ def legal_page(lang):
     alts = {'en': '/en/legal', 'es': '/es/legal'}
     return (page_head(lang, t + ' — Kalmykov Group', t, f'/{lang}/legal', alts)
             + f'<body class="v-c"><div class="wrap"><p style="margin:14px 0 0"><a href="/{lang}/" style="font-weight:700;text-decoration:none">{UI[lang]["home"]}</a></p>'
-            f'<article class="art"><h1>{t}</h1>{render(body)}</article></div></body></html>\n')
+            f'<article class="art"><h1>{t}</h1>{render(body)}</article></div></body></html>\n').replace('<h2>Cookies</h2>', '<h2 id="cookies">Cookies</h2>')
 
 # ── sitemap ───────────────────────────────────────────────────────────────────────────────────
 def update_sitemap(all_urls):
