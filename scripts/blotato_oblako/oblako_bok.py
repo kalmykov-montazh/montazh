@@ -97,7 +97,7 @@ def main():
         if v.get('platform', 'fb') != 'fb' or not (today.isoformat() <= d <= last):
             continue
         dst = W / 'Брокер' / 'К публикации' / n
-        inc = ['--include', 'упаковка.txt']
+        inc = ['--include', 'упаковка.txt', '--include', 'плейлист.txt']
         if d not in (s.get('_x') or {}) or d not in (s.get('_bs') or {}):
             inc += ['--include', '!!!*.mp4']
         rc('copy', f'{PUBR}/{n}', str(dst), *inc, check=False)

@@ -430,6 +430,9 @@ _fi = lambda *x: _fn['_find'](list(x), 'youtube', _fe, _ft.format('ВНЖ в И�
 if _fi(_fp()) is None: bad.append('blotato: вышедший ролик с другой поисковой фразой не найден, будет ложная тревога')
 for _fx, _fc in ((_fp(20), 'другое время'), (_fp(acc='54914'), 'чужой канал'), (_fp(set_='tiktok'), 'другая сеть'), (_fp(t='Справка о прописке\nтекст'), 'другой ролик')):
     if _fi(_fx) is not None: bad.append('blotato: принят за вышедший не тот пост: ' + _fc)
+# 29.12.2026: облако не брало «плейлист.txt», и в подпись уходила общая фраза «жизнь в Испании» вместо фразы по теме
+for _of in ('oblako.py', 'oblako_bok.py'):
+    if "'--include', 'плейлист.txt'" not in (ROOT / 'scripts/blotato_oblako' / _of).read_text('utf-8'): bad.append(f'{_of}: не берёт плейлист.txt, поисковая фраза в подписи будет общей')
 print('файлов проверено:', len(files))
 print('НАЙДЕНО %d:\n%s' % (len(bad), '\n'.join(bad)) if bad else 'РОБОТЫ В ПОРЯДКЕ')
 sys.exit(1 if bad else 0)
