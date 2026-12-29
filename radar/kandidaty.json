@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-29T13:15Z",
+ "obnovleno": "2026-12-29T13:35Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 26 свежих",
-  "RTVE: 7 подходящих из 87 свежих",
+  "EFE: 5 подходящих из 28 свежих",
+  "RTVE: 3 подходящих из 87 свежих",
   "El País: 4 подходящих из 10 свежих",
-  "El Mundo: 3 подходящих из 9 свежих",
-  "20minutos: 3 подходящих из 24 свежих",
-  "Europa Press: 3 подходящих из 4 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "El Mundo: 4 подходящих из 9 свежих",
+  "20minutos: 4 подходящих из 26 свежих",
+  "Europa Press: 1 подходящих из 2 свежих",
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
@@ -132,6 +132,12 @@
      "vremya": "2026-12-29T12:28Z"
     },
     {
+     "izd": "20minutos",
+     "zagolovok": "Armengol confirma el voto del PSOE contra la investidura de Feijóo tras la consulta con el rey: \"No respaldaremos políticas retrógradas\"",
+     "ssylka": "https://www.20minutos.es/nacional/armengol-confirma-voto-psoe-contra-investidura-feijoo-tras-consulta-con-rey-no-respaldaremos-politicas-retrogradas_7078719_0.html",
+     "vremya": "2026-12-29T12:34Z"
+    },
+    {
      "izd": "EFE",
      "zagolovok": "Chivite pide por carta a Álvarez de Toledo que no limite el uso del euskera en el Congreso - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLWJiLW9mckl3OFJOTlRqbFFXRnFJbnRndkJQUm12SmZNem5rVEJyajIzSy0wTjRWd09xZ180Z2ROZy1FR2FwOHBmTHhINmllZjdBZGE1blc4Ry11WjRKMll1M20takNwUzhHMXNXbWI3WEJjcldZOEdYWGY0aUxIQWN3LXRKYmJVN3g4cUY5MENqZnNldktuSnVFZTgtSEJYdS1MR3ZzcXQ4UW5La1NrNnA0NUlxRnNpWWdnZXBHeThkM1c2?oc=5",
@@ -228,41 +234,6 @@
      "zagolovok": "El euríbor cierra diciembre en el 3,33 % provisional, máximo desde julio de 2024 - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vWV9ZVmkzcFVfX25TQVNzS1ZaUUY0d2pZXzJCUkVScG9qbTdDLXpQRTBhOVpEOTJHODFja3Y0SmZjeVU3NndXbnY5TmZQa3c2Skpxb21DRm1iNnhaclJCNXNreUJLM3ZCZHR2VWt3?oc=5",
      "vremya": "2026-12-29T11:45Z"
-    }
-   ]
-  },
-  {
-   "tema": "La nueva ministra de Gibraltar advierte al próximo Gobierno: \"No vamos a sentarnos para negociar la soberanía\"",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-29T07:26Z",
-   "poslednee": "2026-12-29T08:09Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-nueva-ministra-principal-gibraltar-niega-negociar-futuro-nuevo-gobierno-espanol-soberania-penon-20261229082656.html",
-    "https://www.20minutos.es/andalucia/cadiz/nueva-ministra-principal-gibraltar-se-niega-negociar-con-feijoo-soberania-penon-ni-siquiera-vamos-sentarnos_7078565_0.html",
-    "https://www.20minutos.es/andalucia/cadiz/nueva-ministra-principal-gibraltar-se-niega-negociar-con-feijoo-soberania-penon-ni-siquiera-vamos-sentarnos_7078565_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "La nueva ministra principal de Gibraltar se niega a negociar con el futuro Gobierno español la soberanía del Peñón",
-     "ssylka": "https://www.europapress.es/nacional/noticia-nueva-ministra-principal-gibraltar-niega-negociar-futuro-nuevo-gobierno-espanol-soberania-penon-20261229082656.html",
-     "vremya": "2026-12-29T07:26Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La nueva ministra principal de Gibraltar advierte al próximo Gobierno español: \"No vamos a sentarnos para negociar la soberanía\"",
-     "ssylka": "https://www.20minutos.es/andalucia/cadiz/nueva-ministra-principal-gibraltar-se-niega-negociar-con-feijoo-soberania-penon-ni-siquiera-vamos-sentarnos_7078565_0.html",
-     "vremya": "2026-12-29T08:09Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La nueva ministra de Gibraltar advierte al próximo Gobierno: \"No vamos a sentarnos para negociar la soberanía\"",
-     "ssylka": "https://www.20minutos.es/andalucia/cadiz/nueva-ministra-principal-gibraltar-se-niega-negociar-con-feijoo-soberania-penon-ni-siquiera-vamos-sentarnos_7078565_0.html",
-     "vremya": "2026-12-29T08:09Z"
     }
    ]
   },
@@ -637,6 +608,33 @@
      "zagolovok": "La vivienda sigue sin dar tregua con una subida media del 14,5% en 2026",
      "ssylka": "https://elpais.com/economia/vivienda/2026-12-29/la-vivienda-sigue-sin-dar-tregua-con-una-subida-media-del-145-en-2026.html",
      "vremya": "2026-12-29T08:15Z"
+    }
+   ]
+  },
+  {
+   "tema": "La nueva ministra de Gibraltar advierte al próximo Gobierno: \"No vamos a sentarnos para negociar la soberanía\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-29T08:09Z",
+   "poslednee": "2026-12-29T08:09Z",
+   "ssylki": [
+    "https://www.20minutos.es/andalucia/cadiz/nueva-ministra-principal-gibraltar-se-niega-negociar-con-feijoo-soberania-penon-ni-siquiera-vamos-sentarnos_7078565_0.html",
+    "https://www.20minutos.es/andalucia/cadiz/nueva-ministra-principal-gibraltar-se-niega-negociar-con-feijoo-soberania-penon-ni-siquiera-vamos-sentarnos_7078565_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La nueva ministra principal de Gibraltar advierte al próximo Gobierno español: \"No vamos a sentarnos para negociar la soberanía\"",
+     "ssylka": "https://www.20minutos.es/andalucia/cadiz/nueva-ministra-principal-gibraltar-se-niega-negociar-con-feijoo-soberania-penon-ni-siquiera-vamos-sentarnos_7078565_0.html",
+     "vremya": "2026-12-29T08:09Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "La nueva ministra de Gibraltar advierte al próximo Gobierno: \"No vamos a sentarnos para negociar la soberanía\"",
+     "ssylka": "https://www.20minutos.es/andalucia/cadiz/nueva-ministra-principal-gibraltar-se-niega-negociar-con-feijoo-soberania-penon-ni-siquiera-vamos-sentarnos_7078565_0.html",
+     "vremya": "2026-12-29T08:09Z"
     }
    ]
   },
