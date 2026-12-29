@@ -63,6 +63,7 @@ def sections(lang):
             (('IATI' if lang == 'es' else 'IATI Insurance', '/go/' + ('iati' if lang == 'es' else 'iatiglobal') + '?src=katalog-' + lang), 'Travel medical insurance, options for long trips and visas', 'Seguro médico de viaje, opciones para viajes largos y visados')]),
         ('Flight delayed or cancelled', 'Vuelo retrasado o cancelado', 'photo-1530521954074-e64f6810b32d', [
             ('claim', 'Under EU rules a delay of 3+ hours may entitle you to compensation. They check and claim for you', 'Con las normas de la UE, un retraso de 3 horas o más puede dar derecho a compensación. Lo revisan y reclaman por ti'),
+            ('claim2', 'Another service that checks your flight and files the claim', 'Otro servicio que revisa tu vuelo y presenta la reclamación'),
             ('travelpass', 'Automatic protection for delays on your trips', 'Protección automática ante retrasos en tus viajes')]),
         ('Luggage storage', 'Consigna de equipaje', 'photo-1553913861-c0fddf2619ee', [
             ('storage', 'Leave your suitcase in the city for a few hours', 'Deja la maleta en la ciudad unas horas')]),

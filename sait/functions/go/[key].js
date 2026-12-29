@@ -37,7 +37,10 @@ const SERVICES = {
   bilety: 'https://kalmykovgroup.com/go/tp/aviasales/Y9TqwkLa?erid=2VtzqvviSsy',
   oteli: 'https://hotels.kalmykovgroup.com/?language=ru&currency=EUR',   // 17.12.2026: наш сайт бронирования; было Trip.com. Обработка с меткой — выше в onRequestGet
   esim: 'https://kalmykovgroup.com/go/tp/yesim/PINKVK34?erid=2VtzqvYUdeo',
-  kompensaciya: 'https://kalmykovgroup.com/go/tp/compensair/lAi8i3Do?erid=2VtzqvygRSf',
+  // 29.12.2026 (Евгений): главный по компенсациям теперь AirHelp, язык ставит naYazyke; Compensair второй карточкой на страницах и по /go/compensair
+  // С 01.04.2027 ставка AirHelp снова ниже, тогда сравнить ещё раз
+  kompensaciya: 'https://tp.media/r?campaign_id=120&marker=809770&p=9139&trs=604874&u=https%3A%2F%2Fwww.airhelp.com.ru%2F&erid=2VtzqvkLXuZ',
+  compensair: 'https://kalmykovgroup.com/go/tp/compensair/lAi8i3Do?erid=2VtzqvygRSf',
   // 02.12.2026 (Евгений): автобусы НЕ ставим нигде (Unitiki открывает Москву), пока не договоримся с нормальным европейским перевозчиком (KLR Bus, FlixBus) — тогда вернуть. Старые посты со ссылкой /go/avtobus пока ведут на авиабилеты; был Unitiki: https://kalmykovgroup.com/go/tp/unitiki/AsxlAvk3?erid=2VtzqvWzeNT
   avtobus: 'https://kalmykovgroup.com/go/tp/aviasales/Y9TqwkLa?erid=2VtzqvviSsy',
   transfer: 'https://kalmykovgroup.com/go/tp/kiwitaxi/MxN3zjHJ?erid=2VtzqvZxcw9',
@@ -231,7 +234,13 @@ const PAGE_LANG = {
   '/perevod-deneg/': { uk: '/perevod-deneg/ua' }, '/upravlenie/': { uk: '/upravlenie/ua' }, '/zhile/': { uk: '/zhile/ua' }, '/perevodchik/': { uk: '/perevodchik/ua' }, '/diplom/': { uk: '/diplom/ua' }, '/avtotur/': { uk: '/avtotur/ua' }, '/specialisty/': { uk: '/specialisty/ua' },
 };
 const WA_UA = { razbor: 'Добрий день! Потрібен розбір договору', remont: 'Добрий день! Цікавить ремонт під ключ', investory: 'Добрий день! Цікавлять квартири з мешканцями та з торгів для інвестицій' };
+// Свой проект Travelpayouts у каждого языка: UA — русский проект 604874, EN 605856, ES 605857. Проверено в Chrome 29.12.2026
+const AIRHELP = Object.assign(Object.create(null), {
+  uk: 'https://tp.media/r?campaign_id=120&marker=809770&p=9139&trs=604874&u=https%3A%2F%2Fwww.airhelp.com%2Fua%2F&erid=2VtzqvkLXuZ',
+  en: 'https://tp.media/r?campaign_id=120&marker=809770&p=9139&trs=605856&u=https%3A%2F%2Fwww.airhelp.com%2Fen%2F',
+  es: 'https://tp.media/r?campaign_id=120&marker=809770&p=9139&trs=605857&u=https%3A%2F%2Fwww.airhelp.com%2Fes%2F' });
 export function naYazyke(key, url, lang) {
+  if (key === 'kompensaciya' && AIRHELP[lang]) return AIRHELP[lang];
   if (key === 'avto') return 'https://www.discovercars.com' + ({ en: '/', es: '/es/' }[lang] || '/ru') + '?a_aid=kalmykovgroup';
   if (lang === 'uk' && WA_UA[key]) return WA(WA_UA[key]);
   if (url.startsWith(SITE + '/')) { const t = PAGE_LANG[url.slice(SITE.length)]; if (t && t[lang]) return SITE + t[lang]; }

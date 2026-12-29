@@ -125,7 +125,7 @@ Si todavía no tienes el vuelo, en [Vuelos baratos de Latinoamérica a España](
 
 ## ¿Vuelo retrasado o cancelado?
 
-Si tu vuelo a o desde Barcelona llegó con más de 3 horas de retraso o se canceló con poco aviso, las normas europeas (Reglamento 261/2004) pueden darte derecho a una compensación de 250–600 € por pasajero según la distancia, salvo que la aerolínea demuestre circunstancias extraordinarias. Lo explicamos en [Vuelo retrasado: indemnización de hasta 600 €](/es/guias/vuelo-retrasado-indemnizacion-600-euros). Puedes revisar tu vuelo en un par de minutos en [Compensair](https://kalmykovgroup.com/go/tp/compensair/2RyQeKBg).
+Si tu vuelo a o desde Barcelona llegó con más de 3 horas de retraso o se canceló con poco aviso, las normas europeas (Reglamento 261/2004) pueden darte derecho a una compensación de 250–600 € por pasajero según la distancia, salvo que la aerolínea demuestre circunstancias extraordinarias. Lo explicamos en [Vuelo retrasado: indemnización de hasta 600 €](/es/guias/vuelo-retrasado-indemnizacion-600-euros). Puedes revisar tu vuelo en un par de minutos en [AirHelp](https://kalmykovgroup.com/go/kompensaciya?src=sitees).
 
 ## Errores frecuentes
 

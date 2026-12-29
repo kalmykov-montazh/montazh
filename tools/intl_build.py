@@ -99,7 +99,10 @@ def partners(lang):
                    'Tours and day trips from Tripadvisor\'s booking site' if en else 'Tours y excursiones de la plataforma de Tripadvisor'),
         'tours': ('GetYourGuide', 'https://kalmykovgroup.com/go/tp/getyourguide/YzOdxjGC?erid=2VtzqwNw26b',
                   'Tours, tickets and day trips with free cancellation' if en else 'Tours, entradas y excursiones con cancelación gratuita'),
-        'claim': ('Compensair', 'https://kalmykovgroup.com/go/tp/compensair/lAi8i3Do?erid=2VtzqvygRSf',
+        # 29.12.2026 (Евгений): по компенсациям первый AirHelp (адрес и язык — в sait/functions/go/[key].js), Compensair второй
+        'claim': ('AirHelp', f'https://kalmykovgroup.com/go/kompensaciya?src=site{lang}',
+                  'Free check: are you owed up to €600? The fee, 35%, is only taken if you win' if en else 'Comprueba gratis si te corresponden hasta 600 €. La comisión, un 35 %, solo se cobra si ganas'),
+        'claim2': ('Compensair', 'https://kalmykovgroup.com/go/tp/compensair/lAi8i3Do?erid=2VtzqvygRSf',
                   'Check in 2 minutes if you are owed up to €600' if en else 'Comprueba en 2 minutos si te corresponden hasta 600 €'),
         # 04.12.2026: AirHelp TravelPass (20,8 %, решение Евгения) — годовая защита поездок. Промокод −9 % до 31.12.2026
         # работает ТОЛЬКО через спецссылку из Tools → Promo codes (код TPO9 публично не показывать — правило Travelpayouts).
@@ -246,7 +249,7 @@ def travelpass_promo():
     return n
 
 CTA_ALIAS = {'hotels': ['ours', 'booking'], 'tours': ['tours', 'tours2'], 'esim': ['simbye', 'esim', 'esim2'], 'transfer': ['transfer', 'pickup'], 'car': ['car', 'car2'],
-             'car_vlc': ['car_vlc', 'car2'], 'claim': ['claim', 'travelpass'], 'vpn': ['vpn', 'vpn2'], 'pets': ['pets', 'pets2'], 'insurance': ['insurance2']}
+             'car_vlc': ['car_vlc', 'car2'], 'claim': ['claim', 'claim2', 'travelpass'], 'vpn': ['vpn', 'vpn2'], 'pets': ['pets', 'pets2'], 'insurance': ['insurance2']}
 
 # ── тексты интерфейса ─────────────────────────────────────────────────────────────────────────
 UI = {

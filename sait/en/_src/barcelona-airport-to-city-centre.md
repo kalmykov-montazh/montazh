@@ -123,7 +123,7 @@ All the big rental companies are at the airport. You can compare them in one sea
 
 ## Flight delayed or cancelled?
 
-If your flight to or from Barcelona arrived more than 3 hours late or was cancelled at short notice, EU rules (Regulation 261/2004) may entitle you to compensation of €250–600 per passenger, depending on the distance — unless the airline can prove extraordinary circumstances. How it works is explained in [Flight delay compensation in Spain](/en/guides/flight-delay-compensation-spain). You can check your flight in a couple of minutes on [Compensair](https://kalmykovgroup.com/go/tp/compensair/yNP2m9JU).
+If your flight to or from Barcelona arrived more than 3 hours late or was cancelled at short notice, EU rules (Regulation 261/2004) may entitle you to compensation of €250–600 per passenger, depending on the distance — unless the airline can prove extraordinary circumstances. How it works is explained in [Flight delay compensation in Spain](/en/guides/flight-delay-compensation-spain). You can check your flight in a couple of minutes on [AirHelp](https://kalmykovgroup.com/go/kompensaciya?src=siteen).
 
 ## Common mistakes
 
