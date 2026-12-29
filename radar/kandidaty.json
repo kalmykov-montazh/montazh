@@ -1,28 +1,29 @@
 {
- "obnovleno": "2026-12-29T11:14Z",
+ "obnovleno": "2026-12-29T11:34Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 20 свежих",
-  "RTVE: 4 подходящих из 100 свежих",
-  "El País: 2 подходящих из 12 свежих",
-  "El Mundo: 4 подходящих из 10 свежих",
-  "20minutos: 1 подходящих из 27 свежих",
-  "Europa Press: 0 подходящих из 3 свежих",
-  "Expansión: 0 подходящих из 2 свежих"
+  "EFE: 8 подходящих из 27 свежих",
+  "RTVE: 5 подходящих из 87 свежих",
+  "El País: 3 подходящих из 13 свежих",
+  "El Mundo: 5 подходящих из 12 свежих",
+  "20minutos: 2 подходящих из 27 свежих",
+  "Europa Press: 2 подходящих из 8 свежих",
+  "Expansión: 0 подходящих из 3 свежих"
  ],
  "temy": [
   {
-   "tema": "Última hora de la actualidad política, en directo | Abascal informa a Felipe VI de que apoyará la investidura de Feijóo: “Estamos absolutamente comprometidos con el mandato de las urnas”",
-   "izdaniy": 5,
+   "tema": "Última hora de la actualidad política, en directo | Abascal informa a Felipe VI de que apoyará a Feijóo: “La investidura va a producirse en cualquier circunstancia”",
+   "izdaniy": 6,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El Mundo",
     "El País",
+    "Europa Press",
     "RTVE"
    ],
    "pervoe": "2026-12-29T06:18Z",
-   "poslednee": "2026-12-29T11:13Z",
+   "poslednee": "2026-12-29T11:27Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
@@ -87,6 +88,24 @@
      "zagolovok": "Última hora de la actualidad política, en directo | Abascal informa a Felipe VI de que apoyará la investidura de Feijóo: “Estamos absolutamente comprometidos con el mandato de las urnas”",
      "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
      "vremya": "2026-12-29T11:13Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Abascal confirma al rey su apoyo a Feijóo aunque aún no hay acuerdo sobre el Gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCaG55VzlUUDVfX3BQMlhaamZLYldhVWZQbzhSbDNQa2NJQVNselI4U25YU21sQ0VtVEhNUVUycDBVMGNuS1MzaUt5bHVmbTQ3NkV2bXFmTkxoNHVNWGVENmlWd3dYUWlfSHdvQVZvUTU4R1lneDlyNA?oc=5",
+     "vremya": "2026-12-29T11:21Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Abascal confirma al Rey su apoyo a la investidura de Feijóo pero mantiene la incógnita de si Vox entrará en el Gobierno",
+     "ssylka": "https://www.europapress.es/nacional/noticia-abascal-confirma-rey-apoyo-investidura-feijoo-mantiene-incognita-si-vox-entrara-gobierno-20261229122525.html",
+     "vremya": "2026-12-29T11:25Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Abascal informa a Felipe VI de que apoyará a Feijóo: “La investidura va a producirse en cualquier circunstancia”",
+     "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-29T11:27Z"
     }
    ]
   },
@@ -162,6 +181,26 @@
    ]
   },
   {
+   "tema": "Alcohol al volante: la multa no es lo más caro - EFE Comunica",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-29T11:13Z",
+   "poslednee": "2026-12-29T11:13Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWekRMWmNmOVUxWnhGU0tDclo0d1AxTmJ3Vm5SdldZV09wTm1WcTRtNzc1TnduV1pZZVhYclFfbnpaMkFmUWxDZEllUUplbkctOTR2MFNFdjFKZEdBc3l2eHdLMDlWSGVidXJORHpsMjFJY3prSWJFR2xsM3Y1MDA?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Alcohol al volante: la multa no es lo más caro - EFE Comunica",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWekRMWmNmOVUxWnhGU0tDclo0d1AxTmJ3Vm5SdldZV09wTm1WcTRtNzc1TnduV1pZZVhYclFfbnpaMkFmUWxDZEllUUplbkctOTR2MFNFdjFKZEdBc3l2eHdLMDlWSGVidXJORHpsMjFJY3prSWJFR2xsM3Y1MDA?oc=5",
+     "vremya": "2026-12-29T11:13Z"
+    }
+   ]
+  },
+  {
    "tema": "Los 642.842 pensionistas de Castilla y León ingresaron en diciembre 888 millones, el 5,8 por ciento más - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -230,6 +269,46 @@
    ]
   },
   {
+   "tema": "La factura de las pensiones contributivas marca un nuevo récord y rebasa los 200.000 millones al año",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-29T10:55Z",
+   "poslednee": "2026-12-29T10:55Z",
+   "ssylki": [
+    "https://elpais.com/economia/2026-12-29/la-factura-de-las-pensiones-contributivas-marca-un-nuevo-record-y-rebasa-los-200000-millones-al-ano.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "La factura de las pensiones contributivas marca un nuevo récord y rebasa los 200.000 millones al año",
+     "ssylka": "https://elpais.com/economia/2026-12-29/la-factura-de-las-pensiones-contributivas-marca-un-nuevo-record-y-rebasa-los-200000-millones-al-ano.html",
+     "vremya": "2026-12-29T10:55Z"
+    }
+   ]
+  },
+  {
+   "tema": "La subida del precio de la vivienda se acelera más de tres puntos en un año hasta el 14,5%",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-29T10:38Z",
+   "poslednee": "2026-12-29T10:38Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/precio-vivienda-espana-apenas-levantado-pie-acelerador-2026_7078617_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La subida del precio de la vivienda se acelera más de tres puntos en un año hasta el 14,5%",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/precio-vivienda-espana-apenas-levantado-pie-acelerador-2026_7078617_0.html",
+     "vremya": "2026-12-29T10:38Z"
+    }
+   ]
+  },
+  {
    "tema": "Resultados Elecciones Generales 2016 al Congreso en Ciudad-Jardín - RTVE.es - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
@@ -240,6 +319,7 @@
    "ssylki": [
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNGUybUZMWVd4VkozTDFTanR4UE9UdmdFYklCU0ZwTnFmSTJ1ZzRWdXZjMXAxS0VodHd6bWltWlc4UVBvaS0xenpfMXpXSFVDcmo5bkY1Y0l3WHQ5WEJibmhZYjJDbWZtZEdWUWQyazhIQ2FKNk5VZlpKOE4wWk00MWRiUzkwclp0aVhPVmFiTQ?oc=5",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYUFCVVNOUEw1RklRTzBycTE5d1d6MGJ0UDlaZFlWdTU1b1p3WGpTVEhOWm9FRW1fUjZfZ25QNXRYQ1JRU0NwU3ZLWmZVYjAyaVRVUEtFbjVnODdoeF91UTF3dUtLLXN5cG5jQnoxamxhWHd4dWJXUXYySy1FYnR3aFlLa2J6azFaZkh0RDg0VQ?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX215Wm5EcW9LU2tzMEhzSUF3VlRRRUlsaUdKaXBMNVFJNkp3MTNmdnhBa2M3SkNKZktrWlZIX2VfLVF2RlB4cDlGdkp1SkdfUDc5cHhfVVlQcTFRNVJKLUFBamIwcW5jYVpiNnFUSHVON2V5cHE0YkV5MEhuWWZ6YjFkUlZmVjg0ZTI0M0J2U1FyeHNa?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ0RGX0V2NFRyVkFXTmIxMXQwUkpsTGg5QURJMW9oRTRTXy1xQUtqUWxzY2xadTlwNW11Vm4zQUxWNkNLb0hPOHNpTTlPLXdxcHk5N09HN2l1UGltWlNnaHRvWWpyZEx1OTdZNlpBLTAxVFBaZXB3N3l2LW11bVVsTU5vQWpfOUFzSW5DUllB?oc=5"
    ],
    "zametki": [
@@ -254,6 +334,12 @@
      "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Moncloa-Aravaca - RTVE.es - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYUFCVVNOUEw1RklRTzBycTE5d1d6MGJ0UDlaZFlWdTU1b1p3WGpTVEhOWm9FRW1fUjZfZ25QNXRYQ1JRU0NwU3ZLWmZVYjAyaVRVUEtFbjVnODdoeF91UTF3dUtLLXN5cG5jQnoxamxhWHd4dWJXUXYySy1FYnR3aFlLa2J6azFaZkh0RDg0VQ?oc=5",
      "vremya": "2026-12-29T07:02Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Listado de municipios de Ceuta en Elecciones Generales 2016 al Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX215Wm5EcW9LU2tzMEhzSUF3VlRRRUlsaUdKaXBMNVFJNkp3MTNmdnhBa2M3SkNKZktrWlZIX2VfLVF2RlB4cDlGdkp1SkdfUDc5cHhfVVlQcTFRNVJKLUFBamIwcW5jYVpiNnFUSHVON2V5cHE0YkV5MEhuWWZ6YjFkUlZmVjg0ZTI0M0J2U1FyeHNa?oc=5",
+     "vremya": "2026-12-29T10:21Z"
     },
     {
      "izd": "RTVE",
