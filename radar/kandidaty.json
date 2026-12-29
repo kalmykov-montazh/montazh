@@ -1,21 +1,22 @@
 {
- "obnovleno": "2026-12-29T21:01Z",
+ "obnovleno": "2026-12-29T21:21Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
   "EFE: 0 подходящих из 0 свежих",
-  "RTVE: 2 подходящих из 60 свежих",
-  "El País: 1 подходящих из 9 свежих",
-  "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 1 подходящих из 12 свежих",
-  "Europa Press: 1 подходящих из 1 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "RTVE: 1 подходящих из 70 свежих",
+  "El País: 1 подходящих из 5 свежих",
+  "El Mundo: 0 подходящих из 1 свежих",
+  "20minutos: 1 подходящих из 14 свежих",
+  "Europa Press: 0 подходящих из 0 свежих",
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Ronda de consultas de investidura con el rey, en directo: Feijóo se someterá a la investidura el 12 y 13 de enero - RTVE.es",
-   "izdaniy": 5,
+   "tema": "Feijóo quiere una coalición de gobierno con Vox y la investidura del 11 al 15 de enero - EFE - Agencia de noticias",
+   "izdaniy": 6,
    "izdaniya": [
+    "EFE",
     "El Mundo",
     "El País",
     "Europa Press",
@@ -23,7 +24,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-29T15:52Z",
-   "poslednee": "2026-12-29T19:57Z",
+   "poslednee": "2026-12-29T20:15Z",
    "ssylki": [
     "https://www.elmundo.es/espana/2026/12/29/6b33bbaee85ece254e8b4578.html",
     "https://www.expansion.com/economia/politica/2026/12/29/feijoo-plantea-investidura-semana-11-enero-abrira-ronda-partidos-puerta-abierta.html",
@@ -31,7 +32,8 @@
     "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://www.europapress.es/nacional/noticia-alvarez-toledo-fija-debate-investidura-feijoo-dias-12-13-enero-20261229170431.html",
     "https://www.europapress.es/nacional/noticia-alvarez-toledo-fija-debate-investidura-feijoo-dias-12-13-enero-20261229170431.html",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5"
+    "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
+    "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html"
    ],
    "zametki": [
     {
@@ -71,37 +73,6 @@
      "vremya": "2026-12-29T16:04Z"
     },
     {
-     "izd": "RTVE",
-     "zagolovok": "Ronda de consultas de investidura con el rey, en directo: Feijóo se someterá a la investidura el 12 y 13 de enero - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
-     "vremya": "2026-12-29T19:57Z"
-    }
-   ]
-  },
-  {
-   "tema": "Feijóo quiere una coalición de gobierno con Vox y la investidura del 11 al 15 de enero - EFE - Agencia de noticias",
-   "izdaniy": 3,
-   "izdaniya": [
-    "EFE",
-    "El País",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-29T15:03Z",
-   "poslednee": "2026-12-29T20:15Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-feijoo-quita-hierro-diferencias-abascal-situacion-cuba-porque-aun-no-hay-pacto-gobierno-20261229160347.html",
-    "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
-    "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYXRPby03UGVzOENqb3E0cGo0YjEwMFVrMGN3MTdCcWVUWlgyS09FSGJHeTlrekJSX2xJT0VfUGlzSzNua2VLT3VyN0ZueE1tVEVsc3ZmTHhEekF1VjJ5azAtVWtzdlQ4aDBOVGNtQTBvMUdBdGo3SGpOOXh4NjNSOVhUTFN1VUU?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Feijóo quita hierro a sus diferencias con Abascal sobre la situación en Cuba porque aún no hay pacto de gobierno",
-     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-quita-hierro-diferencias-abascal-situacion-cuba-porque-aun-no-hay-pacto-gobierno-20261229160347.html",
-     "vremya": "2026-12-29T15:03Z"
-    },
-    {
      "izd": "El País",
      "zagolovok": "Feijóo pone fecha a su investidura mientras Abascal deja en el aire el acuerdo de Gobierno",
      "ssylka": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
@@ -112,6 +83,12 @@
      "zagolovok": "Feijóo pone fecha a su investidura para el 12 y 13 de enero y mantiene su apuesta de gobernar en coalición con Vox",
      "ssylka": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
      "vremya": "2026-12-29T16:17Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Ronda de consultas de investidura con el rey, en directo: Feijóo se someterá a la investidura el 12 y 13 de enero - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
+     "vremya": "2026-12-29T19:57Z"
     },
     {
      "izd": "EFE",
@@ -522,26 +499,6 @@
      "zagolovok": "Un alcalde gallego se ofrece a viajar a Cuba para ayudar tras el \"atentado\": \"Llegó esta mala bestia que es Trump\"",
      "ssylka": "https://www.20minutos.es/galicia/coruna/alcalde-oleiros-se-ofrece-viajar-cuba-para-ayudar-tras-atentado-terrorista-eeuu-llego-esta-mala-bestia-que-es-trump_7078792_0.html",
      "vremya": "2026-12-29T15:48Z"
-    }
-   ]
-  },
-  {
-   "tema": "Juan Vivas cifra en más de 150.000 las personas que entraron a Ceuta de forma ilegal y arremete contra el Gobierno por \"no hacer todo lo que debía\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-29T15:12Z",
-   "poslednee": "2026-12-29T15:12Z",
-   "ssylki": [
-    "https://www.20minutos.es/ceuta/vivas-cifra-150-000-las-personas-que-entraron-forma-irregular-ceuta-critica-gobierno-por-no-hacer-que-debia_7078781_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Juan Vivas cifra en más de 150.000 las personas que entraron a Ceuta de forma ilegal y arremete contra el Gobierno por \"no hacer todo lo que debía\"",
-     "ssylka": "https://www.20minutos.es/ceuta/vivas-cifra-150-000-las-personas-que-entraron-forma-irregular-ceuta-critica-gobierno-por-no-hacer-que-debia_7078781_0.html",
-     "vremya": "2026-12-29T15:12Z"
     }
    ]
   }
