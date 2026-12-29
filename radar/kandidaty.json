@@ -1,16 +1,44 @@
 {
- "obnovleno": "2026-12-29T08:12Z",
+ "obnovleno": "2026-12-29T08:32Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 16 свежих",
-  "RTVE: 2 подходящих из 31 свежих",
-  "El País: 0 подходящих из 2 свежих",
+  "EFE: 1 подходящих из 20 свежих",
+  "RTVE: 2 подходящих из 55 свежих",
+  "El País: 1 подходящих из 4 свежих",
   "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 5 подходящих из 34 свежих",
-  "Europa Press: 1 подходящих из 2 свежих",
+  "20minutos: 3 подходящих из 32 свежих",
+  "Europa Press: 1 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "La nueva ministra principal de Gibraltar advierte al próximo Gobierno español: \"No vamos a sentarnos para negociar la soberanía\"",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-29T07:26Z",
+   "poslednee": "2026-12-29T08:09Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-nueva-ministra-principal-gibraltar-niega-negociar-futuro-nuevo-gobierno-espanol-soberania-penon-20261229082656.html",
+    "https://www.20minutos.es/andalucia/cadiz/nueva-ministra-principal-gibraltar-se-niega-negociar-con-feijoo-soberania-penon-ni-siquiera-vamos-sentarnos_7078565_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "La nueva ministra principal de Gibraltar se niega a negociar con el futuro Gobierno español la soberanía del Peñón",
+     "ssylka": "https://www.europapress.es/nacional/noticia-nueva-ministra-principal-gibraltar-niega-negociar-futuro-nuevo-gobierno-espanol-soberania-penon-20261229082656.html",
+     "vremya": "2026-12-29T07:26Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "La nueva ministra principal de Gibraltar advierte al próximo Gobierno español: \"No vamos a sentarnos para negociar la soberanía\"",
+     "ssylka": "https://www.20minutos.es/andalucia/cadiz/nueva-ministra-principal-gibraltar-se-niega-negociar-con-feijoo-soberania-penon-ni-siquiera-vamos-sentarnos_7078565_0.html",
+     "vremya": "2026-12-29T08:09Z"
+    }
+   ]
+  },
   {
    "tema": "Ronda de consultas de investidura con el rey, en directo: turno de Vox, PSOE y PP en la segunda jornada - RTVE.es",
    "izdaniy": 2,
@@ -36,6 +64,26 @@
      "zagolovok": "Ronda de consultas de investidura con el rey, en directo: turno de Vox, PSOE y PP en la segunda jornada - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
      "vremya": "2026-12-29T07:10Z"
+    }
+   ]
+  },
+  {
+   "tema": "La vivienda sigue sin dar tregua con una subida media del 14,5% en 2026",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-29T08:15Z",
+   "poslednee": "2026-12-29T08:15Z",
+   "ssylki": [
+    "https://elpais.com/economia/vivienda/2026-12-29/la-vivienda-sigue-sin-dar-tregua-con-una-subida-media-del-145-en-2026.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "La vivienda sigue sin dar tregua con una subida media del 14,5% en 2026",
+     "ssylka": "https://elpais.com/economia/vivienda/2026-12-29/la-vivienda-sigue-sin-dar-tregua-con-una-subida-media-del-145-en-2026.html",
+     "vremya": "2026-12-29T08:15Z"
     }
    ]
   },
@@ -96,26 +144,6 @@
      "zagolovok": "De Ceuta a las elecciones, las desinformación en 2026 - EFE Verifica",
      "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IQWdQeUJ1aEF2aXY3RThKYl90OGo3QnRiZkVGYkZpQjI0cVlObXBaQm52WlhFQ0lGbEFIT0piUkFsQk9pRWUzYkJFRnVIdVY0UWpaeXM3SzNyLTRJYm52eXRMd0xYOXh1RS1VaS1jSk1CenJJOHRwenp1RVFUbVU?oc=5",
      "vremya": "2026-12-29T07:44Z"
-    }
-   ]
-  },
-  {
-   "tema": "La nueva ministra principal de Gibraltar se niega a negociar con el futuro Gobierno español la soberanía del Peñón",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-29T07:26Z",
-   "poslednee": "2026-12-29T07:26Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-nueva-ministra-principal-gibraltar-niega-negociar-futuro-nuevo-gobierno-espanol-soberania-penon-20261229082656.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "La nueva ministra principal de Gibraltar se niega a negociar con el futuro Gobierno español la soberanía del Peñón",
-     "ssylka": "https://www.europapress.es/nacional/noticia-nueva-ministra-principal-gibraltar-niega-negociar-futuro-nuevo-gobierno-espanol-soberania-penon-20261229082656.html",
-     "vremya": "2026-12-29T07:26Z"
     }
    ]
   },
