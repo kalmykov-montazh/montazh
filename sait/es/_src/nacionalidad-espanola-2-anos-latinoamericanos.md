@@ -11,7 +11,7 @@ La regla general en España son 10 años de residencia legal para pedir la nacio
 - **2 años de residencia legal y continuada** en España, inmediatamente antes de la solicitud. Cuenta el tiempo con tarjeta de residencia en vigor; el tiempo como turista o en situación irregular no cuenta
 - **Buena conducta**: certificado de antecedentes penales de tu país y de España
 - **Examen CCSE** del Instituto Cervantes (conocimientos constitucionales y socioculturales de España): 25 preguntas tipo test, se aprueba con 15
-- **DELE A2**: los nacionales de países donde el español es lengua oficial están exentos
+- **DELE A2**: los nacionales de países donde el español es lengua oficial están exentos. Si tu pareja viene de otro país, aquí tienes [cómo es el examen DELE A2](/es/guias/examen-dele-a2-2027-nacionalidad)
 
 > Las salidas largas de España pueden romper la «residencia continuada». Si viajas mucho, revisa tus fechas antes de presentar la solicitud
 

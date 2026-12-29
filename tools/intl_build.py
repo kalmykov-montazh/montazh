@@ -542,6 +542,7 @@ PROMO_TX = {
              # 11.12.2026: 5 гайдов ES для латиноамериканцев (оплата Stripe, вторая кнопка Etsy)
              gl=dict(
                        nac=('🇪🇸 Guía PDF «La nacionalidad española en 2 años»', 'Para latinoamericanos: requisitos, CCSE y DELE, documentos por país, tasa, solicitud online y plazos reales', '19 € · Comprar', 'https://buy.stripe.com/aFa9AMfhK1jTejUbSG1wY0d?utm_source=site&utm_medium=art_es', 'https://kalmykovgroup.etsy.com/listing/4637494397'),
+                       dele=('🎓 Chuleta PDF «Examen DELE A2 2027» con audios', 'Examen de práctica completo con soluciones, plantillas de correos, 3 fotos con diálogos para la parte oral y plan de 28 días', '7 € · Comprar', 'https://buy.stripe.com/5kQ7sE3z20fP3Fg6ym1wY0n?utm_source=site&utm_medium=art_es'),   # 30.12.2026
                        ccse=('📝 Chuleta PDF «Examen CCSE 2027»', 'Cómo es el examen, datos que más se repiten, plan de estudio de 14 días, fechas de 2027 e inscripción', '7 € · Comprar', 'https://buy.stripe.com/7sY8wId9C0fPdfQf4S1wY0e?utm_source=site&utm_medium=art_es', 'https://kalmykovgroup.etsy.com/listing/4637494276'),
                        arr=('🏠 Guía PDF «Arraigo 2027, los 5 caminos»', 'Sociolaboral, social, socioformativo, familiar y segunda oportunidad: requisitos, cifras de 2026 y documentos', '15 € · Comprar', 'https://buy.stripe.com/6oUcMYb1u7IhfnY2i61wY0f?utm_source=site&utm_medium=art_es', 'https://kalmykovgroup.etsy.com/listing/4637495012'),
                        hom=('🎓 Guía PDF «Homologar tu título en España 2027»', 'Homologación o equivalencia, documentos, apostilla, tasas, plazos y el nuevo real decreto de 2027', '12 € · Comprar', 'https://buy.stripe.com/8x27sEfhK9Qp5No7Cq1wY0g?utm_source=site&utm_medium=art_es', 'https://kalmykovgroup.etsy.com/listing/4637496845'),
@@ -561,6 +562,7 @@ PROMO_TX = {
                        uk=('🇬🇧🇺🇸 Moving to Spain from the UK or USA 2027', 'Visa routes, documents from home, tax, pensions, healthcare and driving, step by step. Printable 16-page PDF', '€9.90 · On Etsy', 'https://kalmykovgroup.etsy.com/listing/4636346688')),
              gl=dict(
                        nac=('🇪🇸 PDF guide «Spanish citizenship in 2 years» (in Spanish)', 'For Latin Americans: who qualifies, CCSE and DELE, documents by country, fee, online application and real timelines', '€19 · Buy', 'https://buy.stripe.com/aFa9AMfhK1jTejUbSG1wY0d?utm_source=site&utm_medium=art_en', 'https://kalmykovgroup.etsy.com/listing/4637494397'),
+                       dele=('🎓 DELE A2 exam cheat sheet 2027 with audio', 'Full mock exam with answers, email templates, 3 photos with dialogues for the speaking part, vocabulary with translations and a 28-day plan. Explained in English', '€7 · Buy', 'https://buy.stripe.com/eVq28k7Pi7Ih1x85ui1wY0o?utm_source=site&utm_medium=art_en'),   # 30.12.2026
                        ccse=('📝 CCSE exam cheat sheet 2027 (in Spanish)', 'Exam format, the facts that come up most, a 14-day study plan, 2027 dates and registration', '€7 · Buy', 'https://buy.stripe.com/7sY8wId9C0fPdfQf4S1wY0e?utm_source=site&utm_medium=art_en', 'https://kalmykovgroup.etsy.com/listing/4637494276'),
                        arr=('🏠 PDF guide «Arraigo 2027, the 5 routes» (in Spanish)', 'Work, social, training, family and second chance arraigo: requirements, 2026 figures and documents', '€15 · Buy', 'https://buy.stripe.com/6oUcMYb1u7IhfnY2i61wY0f?utm_source=site&utm_medium=art_en', 'https://kalmykovgroup.etsy.com/listing/4637495012'),
                        hom=('🎓 PDF guide «Getting your degree recognised in Spain 2027» (in Spanish)', 'Homologación or equivalencia, documents, apostille, fees, timelines and the new 2027 decree', '€12 · Buy', 'https://buy.stripe.com/8x27sEfhK9Qp5No7Cq1wY0g?utm_source=site&utm_medium=art_en', 'https://kalmykovgroup.etsy.com/listing/4637496845'),
@@ -583,9 +585,9 @@ def promo_box(lang, a):
         return f'<a class="kg-etsy" href="{x[0]}" target="_blank" rel="noopener" style="display:inline-block;margin:-6px 0 14px;font-size:14px;font-weight:700;color:#F1641E;text-decoration:none">{x[1]}</a>'
     G = t.get('gl', {})  # 11.12.2026: гайды ES для латиноамериканцев
     ebtn = 'Prefer Etsy? Buy on Etsy →' if lang == 'en' else '¿Prefieres Etsy? Comprar en Etsy →'
-    for gk, rx in (('nac', r'nacionalidad|citizenship|ciudadan'), ('ccse', r'ccse|nacionalidad|citizenship'), ('arr', r'arraigo|regulariz'),
+    for gk, rx in (('dele', r'dele-a2|ccse|nacionalidad|citizenship|cursos-de-espanol|spanish-courses|frases|phrases'), ('nac', r'nacionalidad|citizenship|ciudadan'), ('ccse', r'ccse|nacionalidad|citizenship'), ('arr', r'arraigo|regulariz'),
                    ('hom', r'homolog|equivalencia|degree-recogn|recognis'), ('can', r'canje|carnet|driving-licen|driving licen|permiso de conducir')):
-        if gk in G and re.search(rx, key): out += card(G[gk], G[gk][3]) + elink((G[gk][4], ebtn))
+        if gk in G and re.search(rx, key): out += card(G[gk], G[gk][3]) + (elink((G[gk][4], ebtn)) if len(G[gk]) > 4 else '')
     if re.search(r'fall', key): out += card(t['fal'], t['fal'][3]) + (elink(E['fal']) if 'fal' in E else '')
     # 11.12.2026: новые товары Etsy — хозяин, Валенсия за 3 дня, испанские фразы
     if re.search(r'cost-of-buying|comprar-vivienda|buying a home|comprar una vivienda', key) and 'buy' in E: out += card(E['buy'], E['buy'][3])

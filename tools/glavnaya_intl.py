@@ -157,13 +157,24 @@ def guides(lang):
     l2 = g['live2']; e = g['etsy']
     p2, _, till = l2[4].partition(' until ' if l == 'en' else ' hasta ')
     till = ('until 31 January' if l == 'en' else 'hasta el 31 de enero') if till else ''
-    paid = [(f'c-{l}arenda', '', g['title'], g['d'].split('. ')[0].split(':')[0] + ('' if l == 'en' else ''), price, g['url'], ''),
-            (f'c-{l}fallas', '', l2[2], l2[3].split(', ')[0] + (', routes and where to stay' if l == 'en' else ', rutas y dónde dormir'), p2, l2[5], till),
-            (f'c-{l}etsy', '', e[2], (e[3].split(': ')[-1][:1].upper() + e[3].split(': ')[-1][1:]) if l == 'es' else e[3], e[4], e[5], '')]
-    pd = ''.join(book(c, tg, t, p, f'<strong>{pr}</strong>' + (f'<small class="till">{tl}</small>' if tl else ''), x['buy'], u) for c, tg, t, p, pr, u, tl in paid)
+    paid = [('arenda', f'c-{l}arenda', '', g['title'], g['d'].split('. ')[0].split(':')[0] + ('' if l == 'en' else ''), price, g['url'], ''),
+            ('fallas', f'c-{l}fallas', '', l2[2], l2[3].split(', ')[0] + (', routes and where to stay' if l == 'en' else ', rutas y dónde dormir'), p2, l2[5], till),
+            ('nac', f'c-{l}etsy', '', e[2], (e[3].split(': ')[-1][:1].upper() + e[3].split(': ')[-1][1:]) if l == 'es' else e[3], e[4], e[5], '')]
+    # 30.12.2026 (Евгений): DELE и CCSE по очереди, одна неделя с DELE, другая с CCSE. Кого сейчас нет в витрине, тот первым в списке «ещё»
+    med = f'?utm_source=site&utm_medium=home_{l}'
+    paid += [('dele', 'c-endele', '', 'DELE A2 exam 2027', 'Spanish for citizenship. Full mock exam with audio and answers', '€7', 'https://buy.stripe.com/eVq28k7Pi7Ih1x85ui1wY0o' + med, ''),
+             ('ccse', 'c-esccse', '', 'CCSE exam 2027', 'Questions about Spain for citizenship. Cheat sheet in Spanish', '€7', 'https://buy.stripe.com/7sY8wId9C0fPdfQf4S1wY0e' + med, '')] if l == 'en' else [
+             ('dele', 'c-esdele', '', 'Examen DELE A2 2027', 'Español para la nacionalidad. Examen completo con audios y soluciones', '7 €', 'https://buy.stripe.com/5kQ7sE3z20fP3Fg6ym1wY0n' + med, ''),
+             ('ccse', 'c-esccse', '', 'Examen CCSE 2027', 'Datos que más se repiten y plan de estudio de 14 días', '7 €', 'https://buy.stripe.com/7sY8wId9C0fPdfQf4S1wY0e' + med, '')]
+    N = [['dele', 'arenda', 'fallas'], ['ccse', 'arenda', 'nac']] if l == 'en' else [['dele', 'nac', 'fallas'], ['ccse', 'nac', 'arenda']]
+    kn = {k: book(c, tg, t, p, f'<strong>{pr}</strong>' + (f'<small class="till">{tl}</small>' if tl else ''), x['buy'], u).replace('<a class="bk"', f'<a class="bk" data-g="{k}"', 1) for k, c, tg, t, p, pr, u, tl in paid}
+    pd = ''.join(kn[k] for k in N[0]); rest = ''.join(v for k, v in kn.items() if k not in N[0])
+    krug = ('<script>(function(){var N=' + json.dumps(N, separators=(',', ':')) + ',s=document.getElementById("gaidy"),m=s.querySelector(".gb .pd"),e=s.querySelector("#ngm .pd"),'
+            't=N[Math.max(0,Math.floor((Date.now()-Date.UTC(2026,11,27,23))/6048e5))%N.length],c=function(k){return s.querySelector("[data-g="+k+"]")};'
+            'if(!t.every(c))return;[].slice.call(m.children).reverse().forEach(function(x){e.insertBefore(x,e.firstChild)});t.forEach(function(k){m.appendChild(c(k))})})()</script>')
     more = ''.join(book('', m[7].capitalize(), m[2], m[3], f'<strong>{m[4]}</strong>', x['buy'] + (' · Etsy' if 'etsy' in m[5] else ''), m[5]) for m in g['etsy_more'])
-    return (f'<section id="gaidy"><div class="h"><h2 id="h-ng">{x["gd"][0]}</h2><a href="#ngm" id="ngo">{x["gd"][1] % len(g["etsy_more"])}</a></div><div class="gb"><div class="fr">{free}</div><div class="pd">{pd}</div></div>'
-            f'<div class="ngm" id="ngm" hidden><div class="pd">{more}</div></div></section>')
+    return (f'<section id="gaidy"><div class="h"><h2 id="h-ng">{x["gd"][0]}</h2><a href="#ngm" id="ngo">{x["gd"][1] % (len(g["etsy_more"]) + len(paid) - 3)}</a></div><div class="gb"><div class="fr">{free}</div><div class="pd">{pd}</div></div>'
+            f'<div class="ngm" id="ngm" hidden><div class="pd">{rest}{more}</div></div></section>{krug}')
 
 
 def script(lang):

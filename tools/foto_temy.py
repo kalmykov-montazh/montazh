@@ -33,7 +33,7 @@ PRAVILA = [(re.compile(r), f) for r, f in (   # первое совпадени�
     (r'strike|huelga|paro-|flight|vuelo|airport|aeropuerto|airlines|esim|weather|frio|ees|etias', 'nebo'),
     (r'bank|cuenta|schet|cost-of|cuanto-cuesta|skolko-stoit-uchit|skolko-deneg|iva-|vat', 'bankomat'),
     (r'landlord|propietario|hozyain|zalog|fianza', 'balkony'),
-    (r'medicos|arraigo|vnzh|zashchit|protec|nie|tie|visa|visado|viza|ccse|nacional|citizen|degree|homolog|diplom|padron|propisk|pmzh|90-180|extranjer|itp|tax|nalog|poshlin|fees|tasas|register', 'flagi'),
+    (r'medicos|arraigo|vnzh|zashchit|protec|nie|tie|visa|visado|viza|ccse|dele-a2|grazhdanstv|nacional|citizen|degree|homolog|diplom|padron|propisk|pmzh|90-180|extranjer|itp|tax|nalog|poshlin|fees|tasas|register', 'flagi'),
     (r'rent|alquil|arend|flat|apartment|piso|kvartir|landlord|propietario|hozyain|zalog|fianza|home|vivienda|svet|luz|electric|damp|syrost|humedad|bed|sabanas|postel', 'balkony'),
     (r'packing|maleta|veshchey|moving|mudarse|pereezd|primeros|s-chego|outage|apagon|sveta', 'rynok'),
     (r'valencia|valensi|itinerary|marshrut|ruta|route|dias|barcelona', 'muzey'))]

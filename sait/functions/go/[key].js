@@ -253,7 +253,7 @@ export async function onRequestGet({ params, env, request, waitUntil }) {
     return Response.redirect(SITE + (SNYATO[params.key] ? '/go/' + SNYATO[params.key] : '/specialisty/') + '?src=' + src, 302);
   }
   // 04.12.2026: платные гайды — в бот с меткой источника (?src=nov → start=buy-pervye_nov), счётчик go:<ключ> и go:<ключ>:<метка>
-  const BUY = { priehal: 'pervye', 'arendagaid': 'arenda', videogaid: 'video', fallasgaid: 'fallas', pokupkagaid: 'pokupka', poiskgaid: 'poisk', hozyaingaid: 'hozyain', ispanskiygaid: 'ispanskiy', valenciagaid: 'valencia' }; chistaya(BUY); // 10.12.2026: +5 гайдов
+  const BUY = { priehal: 'pervye', 'arendagaid': 'arenda', videogaid: 'video', fallasgaid: 'fallas', pokupkagaid: 'pokupka', poiskgaid: 'poisk', hozyaingaid: 'hozyain', ispanskiygaid: 'ispanskiy', delegaid: 'dele', valenciagaid: 'valencia' }; chistaya(BUY); // 10.12.2026: +5 гайдов
   // 13.12.2026 (Евгений): шпаргалка «5 ошибок при переходе с защиты» — клик из рекламы ведёт НА САЙТ, на страницу шпаргалки (там бот, PDF и юристы)
   const FREE = { oshibki: '/gaidy/oshibki-perehod-s-zashchity-na-vnzh', oshibkiua: '/gaidy/oshibki-perehod-s-zashchity-na-vnzh-ua' }; chistaya(FREE);
   if (FREE[params.key]) {

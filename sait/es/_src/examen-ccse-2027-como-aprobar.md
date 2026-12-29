@@ -5,7 +5,7 @@ tema: Documentos
 kind: guide
 alt_ru: ekzamen-ccse-dlya-grazhdanstva-ispanii-2027
 alt_en: ccse-exam-spanish-citizenship-2027
-sources: Instituto Cervantes — prueba CCSE | https://examenes.cervantes.es/es/ccse/preparar-prueba
+sources: Instituto Cervantes — prueba CCSE | https://cervantes.org/es/examenes/ccse
 ---
 Si vas a pedir la nacionalidad española por residencia, casi seguro tendrás que aprobar el CCSE. Es el examen de conocimientos constitucionales y socioculturales de España, y lo organiza el Instituto Cervantes. Tiene fama de difícil, pero con el material oficial y un poco de orden se aprueba a la primera sin problema.
 
@@ -29,7 +29,7 @@ Todas las preguntas salen de un banco oficial de unas 300 preguntas que el Cerva
 
 ## Cómo inscribirte
 
-1. Entra en examenes.cervantes.es y crea tu cuenta
+1. Entra en tienda.cervantes.org y crea tu cuenta
 2. Elige el examen CCSE, la convocatoria y el centro más cercano
 3. Paga los 85 euros con tarjeta
 4. Espera en tu correo la confirmación y después la citación con la hora
@@ -46,6 +46,8 @@ Los errores más comunes son estudiar con el manual de otro año, dejar pregunta
 ## La chuleta en PDF
 
 Hemos preparado una chuleta de 6 páginas con la estructura del examen, los datos que más se repiten ordenados por temas, el plan de estudio día a día y la inscripción paso a paso. Te ayuda a estudiar con orden y a llegar tranquilo al examen.
+
+Quien viene de un país donde el español no es lengua oficial necesita también el [examen DELE A2](/es/guias/examen-dele-a2-2027-nacionalidad), que mide el nivel de español.
 
 Después del CCSE te queda el resto del trámite de la nacionalidad. Lo explicamos en nuestro artículo sobre la [nacionalidad española en 2 años para latinoamericanos](/es/guias/nacionalidad-espanola-2-anos-latinoamericanos)
 

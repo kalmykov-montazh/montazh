@@ -21,7 +21,7 @@ If you already work, evening groups, conversation courses or private lessons are
 
 Year-long courses for a student visa are a separate category. If you come from outside the EU and want to live in Spain as a student, you need a full course of 20 hours a week at an accredited school. We cover that route in our guide to the [Spanish student visa through a language course](/en/guides/spain-student-visa-spanish-language-course).
 
-There is also preparation for the DELE exam. DELE is the official Instituto Cervantes diploma, and you may be asked for it when applying for Spanish citizenship, for some jobs or for university. A course with a school that prepares specifically for DELE helps a lot before the exam.
+There is also preparation for the DELE exam. DELE is the official Instituto Cervantes diploma, and you may be asked for it when applying for Spanish citizenship (see our guide to the [DELE A2 exam](/en/guides/dele-a2-exam-spanish-citizenship-2027)), for some jobs or for university. A course with a school that prepares specifically for DELE helps a lot before the exam.
 
 ## How to check that a school is good
 

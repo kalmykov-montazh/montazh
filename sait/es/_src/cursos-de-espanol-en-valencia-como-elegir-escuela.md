@@ -21,7 +21,7 @@ Si ya trabajas, te resultarán más cómodos los grupos de tarde, los cursos de 
 
 Los cursos anuales para el visado de estudiante son otra categoría. Si vienes de un país de fuera de la Unión Europea y quieres vivir en España como estudiante, necesitas un curso completo de 20 horas semanales en una escuela acreditada. Lo explicamos en nuestra guía sobre el [visado de estudiante con un curso de español](/es/guias/visado-de-estudiante-espana-curso-de-espanol).
 
-Y está la preparación del examen DELE. Es el diploma oficial del Instituto Cervantes, y te lo pueden pedir para la nacionalidad, para algunos trabajos o para entrar en la universidad. Antes del examen ayuda mucho hacer un curso en una escuela que prepare justo para el DELE.
+Y está la preparación del examen DELE. Es el diploma oficial del Instituto Cervantes, y te lo pueden pedir para la nacionalidad (lo explicamos en la guía del [examen DELE A2](/es/guias/examen-dele-a2-2027-nacionalidad)), para algunos trabajos o para entrar en la universidad. Antes del examen ayuda mucho hacer un curso en una escuela que prepare justo para el DELE.
 
 ## Cómo saber si una escuela es buena
 

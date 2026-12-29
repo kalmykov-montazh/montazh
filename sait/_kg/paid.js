@@ -281,7 +281,7 @@ export const PAID = {
   dele: {
     title: 'Шпаргалка «Экзамен DELE A2 2027»',
     price: '7 €',
-    live: false,
+    live: true, // 30.12.2026 — «да» Евгения 29.12 23:42, файлы в боте
     plink: 'plink_1Us9ku3Ip4no8kRhvrY0Yy69',
     url: 'https://buy.stripe.com/7sY5kw3z22nXgs24qe1wY0p',
     btn: '🎓 Экзамен DELE A2 для гражданства — 7 €',
@@ -369,9 +369,9 @@ export function minus20(price) {
 }
 
 // 11.12.2026: бесплатный отрывок (3 страницы) — файлы sait/gaidy/otryvok-<ключ>.pdf, открытые, это реклама
-export const PREVIEW = { arenda: 'arenda', pervye: 'pervye', pokupka: 'pokupka', ispanskiy: 'ispanskiy', valencia: 'valencia', fallas: 'fallas', komplekt1: 'arenda', komplekt2: 'pervye' };
-export const PREVIEW_V = 28122; // 28.12.2026 (Фальяс, программа 2027): поменяли отрывки — поднять число, иначе Telegram отдаёт старый файл
-export const PREVIEW_UA = { arenda: 'arendaua', komplekt1: 'arendaua', pervye: 'pervyeua', komplekt2: 'pervyeua', pokupka: 'pokupkaua', ispanskiy: 'ispanskiyua', valencia: 'valenciaua', fallas: 'fallasua' }; // 24.12.2026: в украинском боте отдаём украинский отрывок
+export const PREVIEW = { dele: 'dele', arenda: 'arenda', pervye: 'pervye', pokupka: 'pokupka', ispanskiy: 'ispanskiy', valencia: 'valencia', fallas: 'fallas', komplekt1: 'arenda', komplekt2: 'pervye' };
+export const PREVIEW_V = 30121; // 28.12.2026 (Фальяс, программа 2027): поменяли отрывки — поднять число, иначе Telegram отдаёт старый файл
+export const PREVIEW_UA = { dele: 'deleua', arenda: 'arendaua', komplekt1: 'arendaua', pervye: 'pervyeua', komplekt2: 'pervyeua', pokupka: 'pokupkaua', ispanskiy: 'ispanskiyua', valencia: 'valenciaua', fallas: 'fallasua' }; // 24.12.2026: в украинском боте отдаём украинский отрывок
 export const previewUrl = (k, ua) => `https://kalmykovgroup.pages.dev/gaidy/otryvok-${(ua && PREVIEW_UA[k]) || PREVIEW[k]}.pdf?v=${PREVIEW_V}`;
 
 export function offerMsg(key, tgId) {

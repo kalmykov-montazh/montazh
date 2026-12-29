@@ -2,7 +2,7 @@
 // 29.12.2026: гайды по кругу. gl-g-<гайд> нажали в витрине недели, gl-ge-<гайд> в списке «ещё», gv-<гайд> витрину увидели. Отчёт — /gaidy в боте
 // Пишем в BOT_KV clk:<кнопка>:<дата>, смотреть в боте командой /stat (последние 7 дней)
 import { bump } from '../../_kg/count.js'; // 11.12.2026: только живые люди, один раз за 30 минут
-export const GAIDY = ['komplekt1', 'komplekt2', 'video', 'pokupka', 'pervye', 'arenda', 'hozyain', 'poisk', 'ispanskiy', 'valencia', 'fallas'];
+export const GAIDY = ['komplekt1', 'komplekt2', 'video', 'pokupka', 'pervye', 'arenda', 'hozyain', 'poisk', 'ispanskiy', 'valencia', 'fallas', 'dele', 'ccse'];
 const OK = [...GAIDY.flatMap(x => ['gl-g-' + x, 'gl-ge-' + x]), 'chek', 'chekm', 'razbor', 'razbortg',
   // 29.12.2026: новая главная — что нажимают. gl-p-… плитки вверху, остальные — карточки разделов
   ...['p-vnzh', 'p-shkoly', 'p-ipoteka', 'p-perevod', 'p-zhile', 'p-dubai', 'p-avto', 'p-poezdki', 'p-vse', 'vnzh1', 'vnzhwa', 'shkoly', 'ipoteka', 'perevod', 'bbva', 'zhile', 'upr',

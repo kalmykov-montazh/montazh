@@ -65,7 +65,7 @@ chistaya(BY_GUIDE); // без служебных имён JavaScript
 // 13.12.2026: после выдачи платного гайда — сообщение «Пригодится по теме» с партнёрами по теме гайда
 export const BY_PAID = {
   arenda: ['razbor', 'zhile'], poisk: ['zhile', 'razbor'], video: ['razbor', 'strahovka'], pervye: ['yuristy', 'bbva', 'strahovka'],
-  pokupka: ['ipoteka', 'zhile'], hozyain: ['upravlenie', 'zhile'], ispanskiy: ['espanole', 'aip'], valencia: ['oteli', 'transfer'], fallas: ['oteli', 'transfer'],
+  pokupka: ['ipoteka', 'zhile'], hozyain: ['upravlenie', 'zhile'], ispanskiy: ['espanole', 'aip'], dele: ['espanole', 'aip', 'yuristy'], valencia: ['oteli', 'transfer'], fallas: ['oteli', 'transfer'],
 };
 chistaya(BY_PAID); // без служебных имён JavaScript
 // украинские подписи для кнопок под украинскими шпаргалками

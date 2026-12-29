@@ -5,7 +5,7 @@ tema: Documents
 kind: guide
 alt_ru: ekzamen-ccse-dlya-grazhdanstva-ispanii-2027
 alt_es: examen-ccse-2027-como-aprobar
-sources: Instituto Cervantes — CCSE exam | https://examenes.cervantes.es/es/ccse/preparar-prueba
+sources: Instituto Cervantes — CCSE exam | https://cervantes.org/es/examenes/ccse
 ---
 If you plan to apply for Spanish citizenship by residence, you will almost certainly need to pass the CCSE. It is a test of constitutional and sociocultural knowledge of Spain, and the Instituto Cervantes runs it. It has a reputation for being hard, but with the official material and a bit of order most people pass it the first time.
 
@@ -29,7 +29,7 @@ All questions come from an official bank of about 300 questions that the Cervant
 
 ## How to register
 
-1. Go to examenes.cervantes.es and create an account
+1. Go to tienda.cervantes.org and create an account
 2. Choose the CCSE, the sitting and the nearest centre
 3. Pay the 85 euros by card
 4. Wait for the confirmation and later the invitation with your time by email
@@ -44,5 +44,7 @@ Many people need about two weeks of calm study. On day one take a practice test 
 ## The cheat sheet
 
 We have put together a 6-page cheat sheet in Spanish with the exam structure, the facts that come up most, a day-by-day study plan and registration step by step. It is a good companion to the official handbook.
+
+If Spanish is not an official language in your country, you also need the [DELE A2 exam](/en/guides/dele-a2-exam-spanish-citizenship-2027), which tests your level of Spanish.
 
 Checked against the Instituto Cervantes website and Royal Decree 1004/2015 in December 2026

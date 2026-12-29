@@ -339,10 +339,11 @@ for _n in ('index.html', 'ua.html'):
     _ck = (ROOT / 'sait/functions/p/clk.js').read_text('utf-8')
     _gd = re.findall(r"'(\w+)'", re.search(r"GAIDY = \[(.*?)\]", _ck)[1])   # гайды по кругу
     _tr = [re.findall(r"'(\w+)'", x) for x in re.findall(r"\[('\w+'(?:,'\w+'){2})\]", re.search(r'var N=\[(.*?)\],\n', _h)[1])]
-    if len(_tr) != 4 or {x for t in _tr for x in t} != set(_gd) or any(_h.count(f'data-k="gl-g-{x}"') != 1 for x in _gd): bad.append(f'главная {_n}: гайды по кругу — в тройках, на странице и в clk.js разные гайды')
+    if len(_tr) < 4 or any(len(set(x) & {'dele', 'ccse'}) > 1 for x in _tr) or {x for t in _tr for x in t} != set(_gd) or any(_h.count(f'data-k="gl-g-{x}"') != 1 for x in _gd): bad.append(f'главная {_n}: гайды по кругу — в тройках, на странице и в clk.js разные гайды')
     for _k in set(re.findall(r'data-k="([^"]+)"', _h)):
         if _k.removeprefix('gl-g-') in _gd: continue
         if f"'{_k.removeprefix('gl-')}'" not in _ck: bad.append(f'главная {_n}: нажатие {_k} не считается, добавить в sait/functions/p/clk.js')
+if len(list((ROOT / 'sait/dele-audio').glob('tarea-?.mp3'))) != 4 or not (ROOT / 'sait/dele-audio/index.html').exists(): bad.append('аудио к шпаргалке DELE пропало, адрес напечатан в проданных PDF')
 _h = (ROOT / 'sait/specialisty/index.html').read_text('utf-8')   # 29.12.2026: сборка каталога уже теряла их
 for _w in ('G-6XKHV3W9L5', 'cloudflareinsights', '/vis.js', 'id="naverh"', 'id="kgck"'):
     if _w not in _h: bad.append('каталог специалистов: пропало ' + _w)
@@ -390,6 +391,7 @@ for _l, _go in (('en', 'home_en'), ('es', 'home_es')):
         if _w not in _h: bad.append(f'главная {_l}: пропало {_w}')
     for _k in set(re.findall(r'data-k="([^"]+)"', _h)):
         if f"'{_k.removeprefix('gl-')}'" not in _ck: bad.append(f'главная {_l}: нажатие {_k} не считается')
+    if any(_h.count(f'data-g="{_k}"') != 1 for _k in ('dele', 'ccse')) or not re.search(r'var N=\[\["dele"[^\]]*\],\["ccse"', _h): bad.append(f'главная {_l}: DELE и CCSE не меняются по неделям')   # 30.12.2026
     _v = re.sub(r'<script.*?</script>|value="[^"]*"', '', _h[_h.index('<body'):], flags=re.S)
     if re.search('[а-яё]', _v, re.I): bad.append(f'главная {_l}: русские слова на странице: {re.search("[^<>]*[а-яё][^<>]*", _v, re.I)[0][:60]}')
 for _l in ('en', 'es'):  # плашка cookies ведёт сюда (29.12.2026)
