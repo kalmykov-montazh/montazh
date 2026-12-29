@@ -22,7 +22,7 @@ eSIM — це сім-карта без пластику. Її купують о�
 
 ## Де купити eSIM
 
-- [Simbye](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3169689&clickref=ua-esim-statya&ued=https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV) — eSIM для 190+ країн. За нашим промокодом **KALMYKOV** знижка 15% на всі пакети, за посиланням вона ставиться сама
+- [Simbye](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3169689&clickref=ua-esim-statya&ued=https%3A%2F%2Fsimbye.com%2Fdiscount%2FKALMYKOV%3Fredirect%3D%2Fru) — eSIM для 190+ країн. За нашим промокодом **KALMYKOV** знижка 15% на всі пакети, за посиланням вона ставиться сама
 - [Yesim](https://kalmykovgroup.com/go/tp/yesim/PINKVK34?erid=2VtzqvYUdeo) — пакети для Іспанії і для 200+ країн, є застосунок
 - [Airalo](https://kalmykovgroup.com/go/tp/airalo/VEBEeOcy?erid=2VtzqveQanB) — найвідоміший магазин eSIM: пакети на тиждень, на місяць, для однієї країни або для всієї Європи
 

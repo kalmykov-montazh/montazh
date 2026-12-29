@@ -60,7 +60,7 @@ def booking(lang):
     en = lang == 'en'
     if TODAY <= BOOKING_SALE_END:
         return ('Booking.com — Late Escape Deals' if en else 'Booking.com — Ofertas Late Escape',
-                'https://kalmykovgroup.com/go/tp/booking/vxhWYW6W' if en else 'https://kalmykovgroup.com/go/tp/booking/GqE9VXhx',
+                'https://kalmykovgroup.com/go/tp/booking/an89zfmG' if en else 'https://kalmykovgroup.com/go/tp/booking/HGflL3En',
                 ('From 15% off at hotels with the Late Escape Deal label, stays until 7 Jan 2027. '
                  'The discount is applied automatically') if en else
                 ('Desde un 15 % de descuento en alojamientos con la etiqueta Late Escape Deal, estancias hasta el 7 de enero de 2027. '

@@ -140,9 +140,15 @@ for (const key of keys) { const e = { BOT_KV: kv({}) }; const x = await GO.onReq
     ['https://www.welcomepickups.com/?aff_track_id=1', '/es/guias/aeropuerto-de-madrid-al-centro', 'https://www.welcomepickups.com/es/madrid/?aff_track_id=1'],
     ['https://www.compensair.com/?sub_id=1', '/en/guides/spain-strikes-calendar', 'https://www.compensair.com/en/?sub_id=1'],
     ['https://www.economybookings.com/?btag=1', '/poezdki/', 'https://www.economybookings.com/ru?btag=1'],
+    ['https://www.economybookings.com/?btag=1', '/en/travel/', 'https://www.economybookings.com/en?btag=1'],
+    ['https://www.economybookings.com/?btag=1', '/es/viajes/', 'https://www.economybookings.com/es?btag=1'],
     ['https://radicalstorage.com/?track_id=1', '', 'https://radicalstorage.com/?track_id=1'],
   ]) { const x = gorod(loc, ref && K + ref); ok(x === zhdu, 'город партнёра: ' + ref + ' → ' + x + ', ждали ' + zhdu); }
-  ok(espanol('https://www.booking.com/dealspage.en-gb.html?a=1', 'GqE9VXhx') === 'https://www.booking.com/dealspage.es.html?a=1', 'Booking на испанских страницах открывается по-английски'); }
+}
+// 29.12.2026: старые акционные ссылки Booking теряли нашу метку, на сайте только новые; украинские статьи не ведут на английский Simbye
+for (const f of fs.readdirSync(S, { recursive: true })) if (/\.(html|md)$/.test(String(f)) && fs.statSync(path.join(S, String(f))).isFile()) { const x = fs.readFileSync(path.join(S, String(f)), 'utf8');
+  if (/booking\/(GqE9VXhx|vxhWYW6W)/.test(x)) bad.push('Booking: старая ссылка без нашей метки: ' + f);
+  if (/^polezno\//.test(String(f)) && /simbye\.com%2Fdiscount%2FKALMYKOV(?!%3F)/.test(x)) bad.push('Simbye открывается по-английски, нужно ?redirect=/ru: ' + f); }
 // 24.12.2026: Yesim обещали «код покажется после перехода» и срок до 28.02, на сайте партнёра этого нет. Код пишем сами
 for (const f of fs.readdirSync(S, { recursive: true })) if (/\.html$/.test(String(f)) && /code is shown after you click|código aparece al hacer clic/.test(fs.readFileSync(path.join(S, String(f)), 'utf8'))) bad.push('Yesim: код по ссылке не показывается, писать YESIMX: ' + f);
 for (const f of fs.readdirSync(S, { recursive: true })) if (/\.(html|json)$/.test(String(f)) && fs.statSync(path.join(S, String(f))).isFile() && fs.readFileSync(path.join(S, String(f)), 'utf8').includes('kiwitaxi/BZ25O3ly')) bad.push('ссылка остаётся на tpk.ro (Avast): ' + f);

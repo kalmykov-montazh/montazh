@@ -130,7 +130,7 @@ Need to keep your bags somewhere on your last day? Many Benidorm hotels hold lug
 - day trips planned: **rental car from the airport**
 - no rush and want to see Alicante: **C-6 bus plus tram**
 
-Looking for a place to stay? Compare Benidorm hotels in [our hotel search](/go/oteli?src=siteen) or on [Booking.com](https://kalmykovgroup.com/go/tp/booking/vxhWYW6W). Flying into Valencia instead? See [Valencia Airport to the city centre](/en/guides/valencia-airport-to-city-centre).
+Looking for a place to stay? Compare Benidorm hotels in [our hotel search](/go/oteli?src=siteen) or on [Booking.com](https://kalmykovgroup.com/go/tp/booking/an89zfmG). Flying into Valencia instead? See [Valencia Airport to the city centre](/en/guides/valencia-airport-to-city-centre).
 
 ## FAQ
 

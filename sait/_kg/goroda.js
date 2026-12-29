@@ -19,7 +19,7 @@ const GYG = { en: '/', es: '/es-es/', ru: '/ru-ru/', uk: '/uk-ua/', de: '/de-de/
 const VIA = { valencia: 'Valencia/d811-ttd', barcelona: 'Barcelona/d562-ttd', madrid: 'Madrid/d566-ttd', spain: 'Spain/d67-ttd' };
 const YAZ = { // у этих партнёров важен только язык
   'compensair.com': { en: '/en/', es: '/es/', ru: '/ru/', uk: '/uk/' }, 'airalo.com': { ru: '/ru/spain-esim', uk: '/uk/spain-esim' },
-  'economybookings.com': { ru: '/ru', uk: '/ru' }, 'getrentacar.com': { ru: '/ru', uk: '/ru' } };
+  'economybookings.com': { en: '/en', es: '/es', ru: '/ru', uk: '/ru' }, 'getrentacar.com': { ru: '/ru', uk: '/ru' } };
 const TIQ = { en: '/en/barcelona-attractions-c66342/', es: '/es/atracciones-barcelona-c66342/', ru: '/ru/barcelona-attractions-c66342/', uk: '/ru/barcelona-attractions-c66342/', de: '/de/barcelona-sehenswuerdigkeiten-c66342/', nl: '/nl/barcelona-bezienswaardigheden-attracties-c66342/' };
 export function put(host, lang, gorod) {
   host = host.replace(/^www\./, '');
