@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-29T09:54Z",
+ "obnovleno": "2026-12-29T10:13Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 20 свежих",
-  "RTVE: 0 подходящих из 100 свежих",
-  "El País: 2 подходящих из 8 свежих",
+  "EFE: 3 подходящих из 21 свежих",
+  "RTVE: 0 подходящих из 91 свежих",
+  "El País: 2 подходящих из 10 свежих",
   "El Mundo: 1 подходящих из 7 свежих",
-  "20minutos: 4 подходящих из 25 свежих",
-  "Europa Press: 0 подходящих из 4 свежих",
+  "20minutos: 1 подходящих из 27 свежих",
+  "Europa Press: 0 подходящих из 5 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
@@ -105,6 +105,53 @@
    ]
   },
   {
+   "tema": "El futuro del trabajo y las pensiones, nuevo episodio del pódcast Finanzas con EFE - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-29T08:51Z",
+   "poslednee": "2026-12-29T10:07Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUHozOHcxTUJlVlNzakxFWGF0Yk52X0xKVkFrY1pvZkNrQTJmazNDd0NENWRJMk95T0ZoQ0pXTi1DMVJwVFVhaXJXS0VuLU1RNndBYUFQQm4tWHJ1OTZBMkJiRTJxZWpIUEdQUmMyYkNZR0xuT2g3U3ptR1VWSEhFRE1fRlh4N3Vyd25MTEZn?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTWkNxaDdLUXFLRFI4OEZEWHJvMlBEbmJWYUpXeUIydzFrcEd4LXNLT0hBNnhpZHlRb2tJRWxGVi1ZRW10RTlkQW12VmhvQ3l2TEF0OTRNR1JiSDlKYy1qUDA0TmtxQmw0Y2pMbEpQc0drbUdlWG5MLXZteWc5c28?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La nómina de las pensiones supera los 14.610 millones en diciembre, un 6,26 % más - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUHozOHcxTUJlVlNzakxFWGF0Yk52X0xKVkFrY1pvZkNrQTJmazNDd0NENWRJMk95T0ZoQ0pXTi1DMVJwVFVhaXJXS0VuLU1RNndBYUFQQm4tWHJ1OTZBMkJiRTJxZWpIUEdQUmMyYkNZR0xuT2g3U3ptR1VWSEhFRE1fRlh4N3Vyd25MTEZn?oc=5",
+     "vremya": "2026-12-29T08:51Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El futuro del trabajo y las pensiones, nuevo episodio del pódcast Finanzas con EFE - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTWkNxaDdLUXFLRFI4OEZEWHJvMlBEbmJWYUpXeUIydzFrcEd4LXNLT0hBNnhpZHlRb2tJRWxGVi1ZRW10RTlkQW12VmhvQ3l2TEF0OTRNR1JiSDlKYy1qUDA0TmtxQmw0Y2pMbEpQc0drbUdlWG5MLXZteWc5c28?oc=5",
+     "vremya": "2026-12-29T10:07Z"
+    }
+   ]
+  },
+  {
+   "tema": "La precio de la vivienda subió un 13 % interanual el cuarto trimestre y un 2,1 % respecto al tercero - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-29T10:01Z",
+   "poslednee": "2026-12-29T10:01Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNa1lWOW9qcjR4S3gzY2ZkaTYwRFhxYk50OUgtam40UHBmdWJfMHBlR0g2VGlfVmpDbkk1cjhmeGxqMzYwZC1qNUFkWGtMRFpiMlktd1F6dzA1R2g5WkJjUjVIOUhiUDR2Tkx5VXA1SS1PR1h2Q0tSVXdqaGlKVkE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La precio de la vivienda subió un 13 % interanual el cuarto trimestre y un 2,1 % respecto al tercero - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNa1lWOW9qcjR4S3gzY2ZkaTYwRFhxYk50OUgtam40UHBmdWJfMHBlR0g2VGlfVmpDbkk1cjhmeGxqMzYwZC1qNUFkWGtMRFpiMlktd1F6dzA1R2g5WkJjUjVIOUhiUDR2Tkx5VXA1SS1PR1h2Q0tSVXdqaGlKVkE?oc=5",
+     "vremya": "2026-12-29T10:01Z"
+    }
+   ]
+  },
+  {
    "tema": "El Círculo de Economía pone deberes al nuevo Gobierno: compromiso europeo, reforma de la financiación autonómica y no usar la inmigración como arma política",
    "izdaniy": 1,
    "izdaniya": [
@@ -121,26 +168,6 @@
      "zagolovok": "El Círculo de Economía pone deberes al nuevo Gobierno: compromiso europeo, reforma de la financiación autonómica y no usar la inmigración como arma política",
      "ssylka": "https://www.elmundo.es/cataluna/2026/12/29/6b337279fc6c83c8798b456e.html",
      "vremya": "2026-12-29T09:40Z"
-    }
-   ]
-  },
-  {
-   "tema": "La nómina de las pensiones supera los 14.610 millones en diciembre, un 6,26 % más - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-29T08:51Z",
-   "poslednee": "2026-12-29T08:51Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUHozOHcxTUJlVlNzakxFWGF0Yk52X0xKVkFrY1pvZkNrQTJmazNDd0NENWRJMk95T0ZoQ0pXTi1DMVJwVFVhaXJXS0VuLU1RNndBYUFQQm4tWHJ1OTZBMkJiRTJxZWpIUEdQUmMyYkNZR0xuT2g3U3ptR1VWSEhFRE1fRlh4N3Vyd25MTEZn?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La nómina de las pensiones supera los 14.610 millones en diciembre, un 6,26 % más - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUHozOHcxTUJlVlNzakxFWGF0Yk52X0xKVkFrY1pvZkNrQTJmazNDd0NENWRJMk95T0ZoQ0pXTi1DMVJwVFVhaXJXS0VuLU1RNndBYUFQQm4tWHJ1OTZBMkJiRTJxZWpIUEdQUmMyYkNZR0xuT2g3U3ptR1VWSEhFRE1fRlh4N3Vyd25MTEZn?oc=5",
-     "vremya": "2026-12-29T08:51Z"
     }
    ]
   },
