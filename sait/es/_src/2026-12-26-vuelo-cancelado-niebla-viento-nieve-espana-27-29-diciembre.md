@@ -1,30 +1,24 @@
-title: Vuelo cancelado por viento, niebla o nieve en España hoy: qué te debe la aerolínea
-description: Frente frío el 27 de diciembre, con viento fuerte, nieve y niebla, y posible DANA después. Qué hacer con tu vuelo o tu viaje en coche.
+updated: 2026-12-29
+title: Tiempo en Nochevieja 2026: nieve y viento en el norte y qué hacer si cancelan tu vuelo
+description: Llegan lluvia, nieve y viento al norte de España entre Nochevieja y Año Nuevo. Cómo organizar tu viaje y qué te debe la aerolínea.
 date: 2026-12-26
 tema: Travel
 kind: news
-cta: flights, hotels, car
-updated: 2026-12-27
+cta: claim, flights, car
 ---
-Un frente frío trae este domingo 27 de diciembre viento fuerte, un descenso de las temperaturas y nieve en las montañas del norte. Si vuelas, mira el estado de tu vuelo en la aplicación de la aerolínea antes de salir de casa y, si tienes una conexión muy justa, pregunta por otro vuelo. Si viajas en coche por zonas altas, intenta salir con luz, calcula más tiempo o cambia al tren cuando haya uno para tu trayecto.
+El cambio de año llega con peor tiempo en el norte de España, así que conviene revisar hoy tu vuelo, tren o ruta en coche si viajas entre el 30 de diciembre y el 1 de enero. A partir del miércoles se esperan frentes atlánticos, aire más frío, lluvias en el norte y nieve en las montañas. La buena noticia es que la AEMET ha retirado de su pronóstico la DANA que estaba vigilando.
 
-La AEMET mantiene avisos naranjas por viento y oleaje el 27 y el 28 de diciembre en zonas de Tarragona, Castellón, Girona y Menorca. Para hoy se prevén rachas de hasta 100 km/h en el interior de Tarragona y Castellón, y olas muy altas frente a la costa de Girona. También pueden soplar rachas muy fuertes en el valle del Ebro, los Pirineos y el norte de Baleares, así que confirma tu ferry si tienes uno reservado.
-
-La nieve se espera a partir de unos 1.100 a 1.400 metros. En el interior puede haber heladas y bancos de niebla, y la provincia de Zamora tiene aviso por niebla hasta el mediodía del lunes 28.
-
-Para el lunes 28 y el martes 29 hay más dudas. La AEMET vigila la posible formación de una DANA, una bolsa de aire frío en altura que puede dejar lluvias intensas, por lo que conviene revisar la previsión cada mañana.
+Si puedes mover el viaje por carretera, intenta cruzar las zonas de montaña antes de que empeore o elige el tren. En los Pirineos y la cordillera Cantábrica la nieve podría aparecer desde unos 1.000 o 1.200 metros. En las costas de Galicia y del Cantábrico hay que contar además con un oleaje que puede alcanzar los 7 metros y fuertes rachas de viento.
 
 ## Qué significa para ti
 
-Si cancelan tu vuelo, la aerolínea tiene que darte a elegir entre el reembolso y un transporte alternativo hasta tu destino. Mientras esperas otro vuelo, también debe ofrecerte comida y, si toca pasar la noche, alojamiento. Guarda los recibos de todo lo que pagues de tu bolsillo.
+Antes de salir hacia el aeropuerto, mira el estado de tu vuelo en la aplicación de la aerolínea. Si vas en coche, consulta las carreteras en la DGT y lleva el depósito con suficiente combustible, ropa de abrigo y el móvil cargado.
 
-Cuando la causa real es el mal tiempo, normalmente no corresponde la indemnización en dinero, aunque la asistencia se mantiene. Pide que te confirmen el motivo por escrito. En nuestra guía sobre la [indemnización por vuelo retrasado](/es/guias/vuelo-retrasado-indemnizacion-600-euros) puedes ver en qué casos se cobra.
+Cuando una aerolínea cancela un vuelo cubierto por las normas europeas, puedes elegir entre el reembolso y un transporte alternativo. Mientras esperas el nuevo vuelo, la compañía debe ofrecerte comida y bebida, y también alojamiento si tienes que pasar la noche. Estas reglas cubren las salidas desde la Unión Europea y las llegadas con aerolíneas europeas.
 
-Antes de reservar por tu cuenta un hotel o un tren, revisa las condiciones de cancelación, porque la previsión y los horarios pueden cambiar en pocas horas
+La indemnización de 250 a 600 € es un asunto distinto, porque la aerolínea puede quedar libre de pagarla si demuestra que la causa fue el mal tiempo y que no podía evitar la cancelación. Guarda la tarjeta de embarque, los mensajes y los recibos de tus gastos. Los casos en los que corresponde cobrar están explicados en nuestra [guía sobre vuelos retrasados e indemnización](/es/guias/vuelo-retrasado-indemnizacion-600-euros)
 
 Fuentes:
-[Estrella Digital, avisos naranjas de la AEMET y posible DANA](https://www.estrelladigital.es/espana/aemet-aviso-naranja-viento-100-kmh-nieve-dana-nochevieja-zonas-afectadas/20261226094015455702.html)
-[Ecoticias, el tiempo del 27 de diciembre](https://www.ecoticias.com/medio-ambiente/el-tiempo-hoy-domingo-27-diciembre-2026-aemet)
-[DxT Adaptado, viento y heladas del 27 de diciembre](https://dxtadaptado.com/aemet-frio-viento-domingo-27-diciembre-pirineos-sanabria/)
-[Aviso por niebla en Zamora](https://www.za49.es/provincia/no-ve-cien-metros-niebla-engelante-pone-aviso-meseta-zamora-hasta-mediodia_1_6146173.html)
-[Your Europe sobre los derechos de los pasajeros aéreos](https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_es.htm)
+[Cuadernos Manchegos](https://www.cuadernosmanchegos.com/mas/nacional/aemet-preve-un-cambio-de-tiempo-antes-de-nochevieja-con-frio-lluvias-nieve-y-un-temporal-maritimo-en-el-norte/)
+[Ecoticias](https://www.ecoticias.com/medio-ambiente/tiempo-29-diciembre-2026-espana-aemet)
+[Estrella Digital](https://www.estrelladigital.es/espana/aemet-descarta-dana-nieblas-heladas-lluvia-nochevieja-ano-nuevo/20261228064500455764.html)
