@@ -433,6 +433,11 @@ for _fx, _fc in ((_fp(20), 'другое время'), (_fp(acc='54914'), 'чу�
 # 29.12.2026: облако не брало «плейлист.txt», и в подпись уходила общая фраза «жизнь в Испании» вместо фразы по теме
 for _of in ('oblako.py', 'oblako_bok.py'):
     if "'--include', 'плейлист.txt'" not in (ROOT / 'scripts/blotato_oblako' / _of).read_text('utf-8'): bad.append(f'{_of}: не берёт плейлист.txt, поисковая фраза в подписи будет общей')
+# 29.12.2026: «Страховая тянет с выплатой» получала фразу «пособия в Испании» из-за слова «выплат»
+_co = (ROOT / 'robot/common.py').read_text('utf-8'); _cn = {'_re': re, 'Path': pathlib.Path if 'pathlib' in globals() else type(ROOT)}
+exec(_co[_co.index('_SEARCH_MAP = ['):_co.index('def _svoya_fraza')], _cn)
+for _ct, _cf in (('Страховая в Испании тянет с выплатой — какие сроки по закону', 'страховка в Испании'), ('Страховка на машину', 'машина в Испании'), ('Выплаты семьям', 'пособия в Испании')):
+    if _cn['search_phrase'](_ct) != _cf: bad.append(f'поисковая фраза: «{_ct}» получает «{_cn["search_phrase"](_ct)}», нужна «{_cf}»')
 print('файлов проверено:', len(files))
 print('НАЙДЕНО %d:\n%s' % (len(bad), '\n'.join(bad)) if bad else 'РОБОТЫ В ПОРЯДКЕ')
 sys.exit(1 if bad else 0)
