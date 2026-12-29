@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-29T07:31Z",
+ "obnovleno": "2026-12-29T07:51Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 14 свежих",
-  "RTVE: 2 подходящих из 40 свежих",
-  "El País: 0 подходящих из 4 свежих",
+  "EFE: 2 подходящих из 17 свежих",
+  "RTVE: 1 подходящих из 35 свежих",
+  "El País: 0 подходящих из 3 свежих",
   "El Mundo: 0 подходящих из 3 свежих",
   "20minutos: 3 подходящих из 33 свежих",
-  "Europa Press: 0 подходящих из 0 свежих",
+  "Europa Press: 1 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -36,6 +36,46 @@
      "zagolovok": "Ronda de consultas de investidura con el rey, en directo: turno de Vox, PSOE y PP en la segunda jornada - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
      "vremya": "2026-12-29T07:10Z"
+    }
+   ]
+  },
+  {
+   "tema": "De Ceuta a las elecciones, las desinformación en 2026 - EFE Verifica",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-29T07:44Z",
+   "poslednee": "2026-12-29T07:44Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IQWdQeUJ1aEF2aXY3RThKYl90OGo3QnRiZkVGYkZpQjI0cVlObXBaQm52WlhFQ0lGbEFIT0piUkFsQk9pRWUzYkJFRnVIdVY0UWpaeXM3SzNyLTRJYm52eXRMd0xYOXh1RS1VaS1jSk1CenJJOHRwenp1RVFUbVU?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "De Ceuta a las elecciones, las desinformación en 2026 - EFE Verifica",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IQWdQeUJ1aEF2aXY3RThKYl90OGo3QnRiZkVGYkZpQjI0cVlObXBaQm52WlhFQ0lGbEFIT0piUkFsQk9pRWUzYkJFRnVIdVY0UWpaeXM3SzNyLTRJYm52eXRMd0xYOXh1RS1VaS1jSk1CenJJOHRwenp1RVFUbVU?oc=5",
+     "vremya": "2026-12-29T07:44Z"
+    }
+   ]
+  },
+  {
+   "tema": "La nueva ministra principal de Gibraltar se niega a negociar con el futuro Gobierno español la soberanía del Peñón",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-29T07:26Z",
+   "poslednee": "2026-12-29T07:26Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-nueva-ministra-principal-gibraltar-niega-negociar-futuro-nuevo-gobierno-espanol-soberania-penon-20261229082656.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "La nueva ministra principal de Gibraltar se niega a negociar con el futuro Gobierno español la soberanía del Peñón",
+     "ssylka": "https://www.europapress.es/nacional/noticia-nueva-ministra-principal-gibraltar-niega-negociar-futuro-nuevo-gobierno-espanol-soberania-penon-20261229082656.html",
+     "vremya": "2026-12-29T07:26Z"
     }
    ]
   },
