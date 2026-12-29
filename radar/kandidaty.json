@@ -1,27 +1,28 @@
 {
- "obnovleno": "2026-12-29T10:54Z",
+ "obnovleno": "2026-12-29T11:14Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 21 свежих",
-  "RTVE: 3 подходящих из 100 свежих",
+  "EFE: 6 подходящих из 20 свежих",
+  "RTVE: 4 подходящих из 100 свежих",
   "El País: 2 подходящих из 12 свежих",
-  "El Mundo: 3 подходящих из 9 свежих",
-  "20minutos: 1 подходящих из 26 свежих",
+  "El Mundo: 4 подходящих из 10 свежих",
+  "20minutos: 1 подходящих из 27 свежих",
   "Europa Press: 0 подходящих из 3 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
   {
-   "tema": "Ronda de consultas de investidura con el rey, en directo: el rey recibe a Abascal en Zarzuela - RTVE.es",
-   "izdaniy": 4,
+   "tema": "Última hora de la actualidad política, en directo | Abascal informa a Felipe VI de que apoyará la investidura de Feijóo: “Estamos absolutamente comprometidos con el mandato de las urnas”",
+   "izdaniy": 5,
    "izdaniya": [
     "20minutos",
     "EFE",
+    "El Mundo",
     "El País",
     "RTVE"
    ],
    "pervoe": "2026-12-29T06:18Z",
-   "poslednee": "2026-12-29T10:09Z",
+   "poslednee": "2026-12-29T11:13Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
@@ -29,7 +30,8 @@
     "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
     "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
     "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5"
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
+    "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html"
    ],
    "zametki": [
     {
@@ -73,6 +75,18 @@
      "zagolovok": "Ronda de consultas de investidura con el rey, en directo: el rey recibe a Abascal en Zarzuela - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
      "vremya": "2026-12-29T10:09Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Abascal confirma ante el Rey su apoyo a la investidura de Feijóo pero no desvela si Vox entrará en el Gobierno",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html",
+     "vremya": "2026-12-29T11:12Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Abascal informa a Felipe VI de que apoyará la investidura de Feijóo: “Estamos absolutamente comprometidos con el mandato de las urnas”",
+     "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-29T11:13Z"
     }
    ]
   },
@@ -148,17 +162,18 @@
    ]
   },
   {
-   "tema": "La pensión media en Euskadi alcanza los 1.691 euros en diciembre, 312 más que en España - EFE - Agencia de noticias",
+   "tema": "Los 642.842 pensionistas de Castilla y León ingresaron en diciembre 888 millones, el 5,8 por ciento más - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
    "pervoe": "2026-12-29T08:51Z",
-   "poslednee": "2026-12-29T10:50Z",
+   "poslednee": "2026-12-29T11:04Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUHozOHcxTUJlVlNzakxFWGF0Yk52X0xKVkFrY1pvZkNrQTJmazNDd0NENWRJMk95T0ZoQ0pXTi1DMVJwVFVhaXJXS0VuLU1RNndBYUFQQm4tWHJ1OTZBMkJiRTJxZWpIUEdQUmMyYkNZR0xuT2g3U3ptR1VWSEhFRE1fRlh4N3Vyd25MTEZn?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTWkNxaDdLUXFLRFI4OEZEWHJvMlBEbmJWYUpXeUIydzFrcEd4LXNLT0hBNnhpZHlRb2tJRWxGVi1ZRW10RTlkQW12VmhvQ3l2TEF0OTRNR1JiSDlKYy1qUDA0TmtxQmw0Y2pMbEpQc0drbUdlWG5MLXZteWc5c28?oc=5",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MWk1sa2U0TXZBel84dDJpd2dXWjhyUE15ZGVvSzEyejJvLVJDRmNRNDU5N0J0RnZBVi1vMnRUanoxSGJFZU0tdXREejh5UWk5Q2ZIdTQ1LWhmZE90VXZSbUNWUWY?oc=5"
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MWk1sa2U0TXZBel84dDJpd2dXWjhyUE15ZGVvSzEyejJvLVJDRmNRNDU5N0J0RnZBVi1vMnRUanoxSGJFZU0tdXREejh5UWk5Q2ZIdTQ1LWhmZE90VXZSbUNWUWY?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZFlNbUVKZVY1bHhzZE55VW1STVB6M2dqdEpLWUNZUFhwaDV4YkFJSWdubTN3VExoNFQ0U2NLMXk5TFdXUEQ5V194dXlNNVB5Yy1VYmNabnY5X3Jxbl81Mk5fYkNncVlNR1ZndVU4NllrbEhNVnROUUZUR2FPcUExd3ZpWEEtczJ1ZVJZYlJOdy1lWVl2UW9xdEsxTkNUSVNncW53b29TUFJkMmlKbDJLSFFVYmZhdXhlX21UYTBwTXpsUlBwX3BIc2tR?oc=5"
    ],
    "zametki": [
     {
@@ -178,6 +193,73 @@
      "zagolovok": "La pensión media en Euskadi alcanza los 1.691 euros en diciembre, 312 más que en España - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MWk1sa2U0TXZBel84dDJpd2dXWjhyUE15ZGVvSzEyejJvLVJDRmNRNDU5N0J0RnZBVi1vMnRUanoxSGJFZU0tdXREejh5UWk5Q2ZIdTQ1LWhmZE90VXZSbUNWUWY?oc=5",
      "vremya": "2026-12-29T10:50Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Los 642.842 pensionistas de Castilla y León ingresaron en diciembre 888 millones, el 5,8 por ciento más - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZFlNbUVKZVY1bHhzZE55VW1STVB6M2dqdEpLWUNZUFhwaDV4YkFJSWdubTN3VExoNFQ0U2NLMXk5TFdXUEQ5V194dXlNNVB5Yy1VYmNabnY5X3Jxbl81Mk5fYkNncVlNR1ZndVU4NllrbEhNVnROUUZUR2FPcUExd3ZpWEEtczJ1ZVJZYlJOdy1lWVl2UW9xdEsxTkNUSVNncW53b29TUFJkMmlKbDJLSFFVYmZhdXhlX21UYTBwTXpsUlBwX3BIc2tR?oc=5",
+     "vremya": "2026-12-29T11:04Z"
+    }
+   ]
+  },
+  {
+   "tema": "Muere una mujer en el incendio de una vivienda en Badajoz - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-29T10:01Z",
+   "poslednee": "2026-12-29T11:04Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNa1lWOW9qcjR4S3gzY2ZkaTYwRFhxYk50OUgtam40UHBmdWJfMHBlR0g2VGlfVmpDbkk1cjhmeGxqMzYwZC1qNUFkWGtMRFpiMlktd1F6dzA1R2g5WkJjUjVIOUhiUDR2Tkx5VXA1SS1PR1h2Q0tSVXdqaGlKVkE?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzNXM3ektYSUJrcFMyTHl3V04xV3RDWTRGaUpvQ3hLcEJLbmtENEpMOWZ2djN2VUFlM0lnVS14aS1QS0t3TVpVYXZ1RDNtcy1yWkRjVHVLREJ5M0ZtdGd6WWY2ZmxBVGRXVVpsTQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La precio de la vivienda subió un 13 % interanual el cuarto trimestre y un 2,1 % respecto al tercero - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNa1lWOW9qcjR4S3gzY2ZkaTYwRFhxYk50OUgtam40UHBmdWJfMHBlR0g2VGlfVmpDbkk1cjhmeGxqMzYwZC1qNUFkWGtMRFpiMlktd1F6dzA1R2g5WkJjUjVIOUhiUDR2Tkx5VXA1SS1PR1h2Q0tSVXdqaGlKVkE?oc=5",
+     "vremya": "2026-12-29T10:01Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Muere una mujer en el incendio de una vivienda en Badajoz - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzNXM3ektYSUJrcFMyTHl3V04xV3RDWTRGaUpvQ3hLcEJLbmtENEpMOWZ2djN2VUFlM0lnVS14aS1QS0t3TVpVYXZ1RDNtcy1yWkRjVHVLREJ5M0ZtdGd6WWY2ZmxBVGRXVVpsTQ?oc=5",
+     "vremya": "2026-12-29T11:04Z"
+    }
+   ]
+  },
+  {
+   "tema": "Resultados Elecciones Generales 2016 al Congreso en Ciudad-Jardín - RTVE.es - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-29T05:46Z",
+   "poslednee": "2026-12-29T10:34Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNGUybUZMWVd4VkozTDFTanR4UE9UdmdFYklCU0ZwTnFmSTJ1ZzRWdXZjMXAxS0VodHd6bWltWlc4UVBvaS0xenpfMXpXSFVDcmo5bkY1Y0l3WHQ5WEJibmhZYjJDbWZtZEdWUWQyazhIQ2FKNk5VZlpKOE4wWk00MWRiUzkwclp0aVhPVmFiTQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYUFCVVNOUEw1RklRTzBycTE5d1d6MGJ0UDlaZFlWdTU1b1p3WGpTVEhOWm9FRW1fUjZfZ25QNXRYQ1JRU0NwU3ZLWmZVYjAyaVRVUEtFbjVnODdoeF91UTF3dUtLLXN5cG5jQnoxamxhWHd4dWJXUXYySy1FYnR3aFlLa2J6azFaZkh0RDg0VQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ0RGX0V2NFRyVkFXTmIxMXQwUkpsTGg5QURJMW9oRTRTXy1xQUtqUWxzY2xadTlwNW11Vm4zQUxWNkNLb0hPOHNpTTlPLXdxcHk5N09HN2l1UGltWlNnaHRvWWpyZEx1OTdZNlpBLTAxVFBaZXB3N3l2LW11bVVsTU5vQWpfOUFzSW5DUllB?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Vicálvaro - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNGUybUZMWVd4VkozTDFTanR4UE9UdmdFYklCU0ZwTnFmSTJ1ZzRWdXZjMXAxS0VodHd6bWltWlc4UVBvaS0xenpfMXpXSFVDcmo5bkY1Y0l3WHQ5WEJibmhZYjJDbWZtZEdWUWQyazhIQ2FKNk5VZlpKOE4wWk00MWRiUzkwclp0aVhPVmFiTQ?oc=5",
+     "vremya": "2026-12-29T05:46Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Moncloa-Aravaca - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYUFCVVNOUEw1RklRTzBycTE5d1d6MGJ0UDlaZFlWdTU1b1p3WGpTVEhOWm9FRW1fUjZfZ25QNXRYQ1JRU0NwU3ZLWmZVYjAyaVRVUEtFbjVnODdoeF91UTF3dUtLLXN5cG5jQnoxamxhWHd4dWJXUXYySy1FYnR3aFlLa2J6azFaZkh0RDg0VQ?oc=5",
+     "vremya": "2026-12-29T07:02Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Ciudad-Jardín - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ0RGX0V2NFRyVkFXTmIxMXQwUkpsTGg5QURJMW9oRTRTXy1xQUtqUWxzY2xadTlwNW11Vm4zQUxWNkNLb0hPOHNpTTlPLXdxcHk5N09HN2l1UGltWlNnaHRvWWpyZEx1OTdZNlpBLTAxVFBaZXB3N3l2LW11bVVsTU5vQWpfOUFzSW5DUllB?oc=5",
+     "vremya": "2026-12-29T10:34Z"
     }
    ]
   },
@@ -218,26 +300,6 @@
      "zagolovok": "El reencuentro de la madre de Belén Esteban con su nieta Andrea en EEUU: \"Mi momento más feliz\"",
      "ssylka": "https://www.20minutos.es/gente/las-imagenes-reencuentro-madre-belen-esteban-con-su-nieta-andrea-estados-unidos-mi-momento-mas-feliz_7078620_0.html",
      "vremya": "2026-12-29T10:06Z"
-    }
-   ]
-  },
-  {
-   "tema": "La precio de la vivienda subió un 13 % interanual el cuarto trimestre y un 2,1 % respecto al tercero - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-29T10:01Z",
-   "poslednee": "2026-12-29T10:01Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNa1lWOW9qcjR4S3gzY2ZkaTYwRFhxYk50OUgtam40UHBmdWJfMHBlR0g2VGlfVmpDbkk1cjhmeGxqMzYwZC1qNUFkWGtMRFpiMlktd1F6dzA1R2g5WkJjUjVIOUhiUDR2Tkx5VXA1SS1PR1h2Q0tSVXdqaGlKVkE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La precio de la vivienda subió un 13 % interanual el cuarto trimestre y un 2,1 % respecto al tercero - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNa1lWOW9qcjR4S3gzY2ZkaTYwRFhxYk50OUgtam40UHBmdWJfMHBlR0g2VGlfVmpDbkk1cjhmeGxqMzYwZC1qNUFkWGtMRFpiMlktd1F6dzA1R2g5WkJjUjVIOUhiUDR2Tkx5VXA1SS1PR1h2Q0tSVXdqaGlKVkE?oc=5",
-     "vremya": "2026-12-29T10:01Z"
     }
    ]
   },
@@ -358,33 +420,6 @@
      "zagolovok": "De Ceuta a las elecciones, las desinformación en 2026 - EFE Verifica",
      "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IQWdQeUJ1aEF2aXY3RThKYl90OGo3QnRiZkVGYkZpQjI0cVlObXBaQm52WlhFQ0lGbEFIT0piUkFsQk9pRWUzYkJFRnVIdVY0UWpaeXM3SzNyLTRJYm52eXRMd0xYOXh1RS1VaS1jSk1CenJJOHRwenp1RVFUbVU?oc=5",
      "vremya": "2026-12-29T07:44Z"
-    }
-   ]
-  },
-  {
-   "tema": "Resultados Elecciones Generales 2016 al Congreso en Moncloa-Aravaca - RTVE.es - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-29T05:46Z",
-   "poslednee": "2026-12-29T07:02Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNGUybUZMWVd4VkozTDFTanR4UE9UdmdFYklCU0ZwTnFmSTJ1ZzRWdXZjMXAxS0VodHd6bWltWlc4UVBvaS0xenpfMXpXSFVDcmo5bkY1Y0l3WHQ5WEJibmhZYjJDbWZtZEdWUWQyazhIQ2FKNk5VZlpKOE4wWk00MWRiUzkwclp0aVhPVmFiTQ?oc=5",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYUFCVVNOUEw1RklRTzBycTE5d1d6MGJ0UDlaZFlWdTU1b1p3WGpTVEhOWm9FRW1fUjZfZ25QNXRYQ1JRU0NwU3ZLWmZVYjAyaVRVUEtFbjVnODdoeF91UTF3dUtLLXN5cG5jQnoxamxhWHd4dWJXUXYySy1FYnR3aFlLa2J6azFaZkh0RDg0VQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Vicálvaro - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNGUybUZMWVd4VkozTDFTanR4UE9UdmdFYklCU0ZwTnFmSTJ1ZzRWdXZjMXAxS0VodHd6bWltWlc4UVBvaS0xenpfMXpXSFVDcmo5bkY1Y0l3WHQ5WEJibmhZYjJDbWZtZEdWUWQyazhIQ2FKNk5VZlpKOE4wWk00MWRiUzkwclp0aVhPVmFiTQ?oc=5",
-     "vremya": "2026-12-29T05:46Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Moncloa-Aravaca - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYUFCVVNOUEw1RklRTzBycTE5d1d6MGJ0UDlaZFlWdTU1b1p3WGpTVEhOWm9FRW1fUjZfZ25QNXRYQ1JRU0NwU3ZLWmZVYjAyaVRVUEtFbjVnODdoeF91UTF3dUtLLXN5cG5jQnoxamxhWHd4dWJXUXYySy1FYnR3aFlLa2J6azFaZkh0RDg0VQ?oc=5",
-     "vremya": "2026-12-29T07:02Z"
     }
    ]
   },
