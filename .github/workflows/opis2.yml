@@ -99,5 +99,6 @@ jobs:
           N=$(python3 -c "import json;print(len(json.load(open('m.json'))))"); G=$(cat r/*.jsonl 2>/dev/null | wc -l); E=$(cat r/*.jsonl 2>/dev/null | grep -c '"error"' || true)
           echo "::notice::в списке $N, описано $G, из них с ошибкой $E"
           gh workflow run opis-tablica.yml || true          # таблица всегда по последнему готовому
+          # 29.12.2026: файлы с ошибкой — тоже недоделанные, раньше робот считал их готовыми и останавливался
           # ничего не продвинулось — не крутиться по кругу
-          if [ "$G" -lt "$N" ] && [ "$((G - E))" -gt 5 ]; then gh workflow run opis2.yml -f what="${{ inputs.what || 'all' }}" -f only="${{ inputs.only }}" -f shards="${{ inputs.shards || '10' }}" -f dir="${{ inputs.dir || '_архив2' }}"; fi
+          if [ "$((G - E))" -lt "$N" ] && [ "$((G - E))" -gt 5 ]; then gh workflow run opis2.yml -f what="${{ inputs.what || 'all' }}" -f only="${{ inputs.only }}" -f shards="${{ inputs.shards || '10' }}" -f dir="${{ inputs.dir || '_архив2' }}"; fi
