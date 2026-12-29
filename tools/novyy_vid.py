@@ -8,7 +8,7 @@ import os, re, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent; SITE = ROOT.parent / 'sait'
 sys.path.insert(0, str(ROOT))
-CSS_V = '8'
+CSS_V = '9'
 HOME = {'ru': ('index.html', '/'), 'uk': ('ua.html', '/ua'), 'en': ('en/index.html', '/en/'), 'es': ('es/index.html', '/es/')}
 MENU = {'ru': ('Меню', 'Закрыть'), 'uk': ('Меню', 'Закрити'), 'en': ('Menu', 'Close'), 'es': ('Menú', 'Cerrar')}
 REL = {'ru': 'Читайте также', 'uk': 'Читайте також', 'en': 'Read next', 'es': 'Lee también'}
@@ -19,7 +19,7 @@ BTN = {'z': {'ru': 'Оставить заявку', 'uk': 'Залишити за
 USL = [
  ('svet', r'отключени\w* света|блэкаут|пауэрбанк|без света|відключенн\w* світла|павербанк|без світла|power (?:cut|outage)|blackout|apag[oó]n|corte de luz', '/img/g/m-svet.webp', 'v',
   {'ru': ('Зарядные станции и радио', '/polezno/chto-derzhat-doma-na-sluchay-otklyucheniya-sveta'), 'uk': ('Зарядні станції та радіо', '/polezno/ua/chto-derzhat-doma-na-sluchay-otklyucheniya-sveta'), 'en': ('Power stations and radios', '/en/guides/power-outage-emergency-kit-spain'), 'es': ('Estaciones de energía y radios', None)}),
- ('shkoly', r'испанск\w+ язык|учит\w* испанск|испанск\w+ для|курс\w* испанск|школ\w* испанск|языков\w+ школ|\bdele\b|\bccse\b|студенческ|учебн\w+ виз|іспанськ\w+ мов|курс\w* іспанськ|мовн\w+ школ|студентськ|навчальн\w+ віз|spanish (?:course|school|language|class)|student visa|learn spanish|curso\w* de español|escuela\w* de español|visado de estudi', '/img/g/shk-aip.webp', 's',
+ ('shkoly', r'испанск\w+ язык|учит\w* испанск|учить испанск|лагер\w* испанск|школ\w* испанск|табір іспанськ|вчити іспанськ|summer camp|campamento|фраз\w* для жизни|фраз\w* для життя|phrases|frases|испанск\w+ для|курс\w* испанск|школ\w* испанск|языков\w+ школ|\bdele\b|\bccse\b|студенческ|учебн\w+ виз|іспанськ\w+ мов|курс\w* іспанськ|мовн\w+ школ|студентськ|навчальн\w+ віз|spanish (?:course|school|language|class)|student visa|learn spanish|curso\w* de español|escuela\w* de español|visado de estudi', '/img/g/shk-aip.webp', 's',
   {'ru': ('Испанский в Валенсии', '/shkoly/?src=statya'), 'uk': ('Іспанська у Валенсії', '/shkoly/ua?src=statya'), 'en': ('Spanish courses in Valencia', '/en/schools/?src=statya'), 'es': ('Cursos de español en Valencia', '/es/escuelas/?src=statya')}),
  ('diplom', r'диплом|омологац|гомологац', '/img/g/diplom.webp', 'z', {'ru': ('Помощь с омологацией диплома', '/diplom/?src=statya'), 'uk': ('Допомога з омологацією диплома', '/diplom/ua?src=statya')}),
  ('strahovka', r'страхов|страхув|самокат|медицин|\bврач|больниц|поликлиник|аптек|лекарств|лікар|аптек|\bліки|затоп|наводнен|повін|собак|\bкош[ек]|insurance|health ?care|doctor|pharmac|hospital|scooter|seguro(?!s? social)|médic|farmacia|patinete', '/img/g/vrach.webp', 'n',
@@ -27,13 +27,13 @@ USL = [
  ('ipoteka', r'ипотек|іпотек|euribor|евribор|еврибор|купить квартир|покупк\w+ (?:жиль|квартир)|цен\w+ на (?:жиль|квартир)|купит\w* житл|купівл\w+ (?:житл|квартир)|ціни на (?:житл|квартир)|mortgage|buy(?:ing)? (?:a )?(?:home|house|flat|property)|hipoteca|compra\w* (?:de )?(?:vivienda|piso|una casa)', '/img/g/ipoteka.webp', 'z',
   {'ru': ('Ипотека в Испании', '/ipoteka/?src=statya'), 'uk': ('Іпотека в Іспанії', '/ipoteka/ua?src=statya'), 'en': ('Mortgage in Spain', '/en/mortgage/?src=statya'), 'es': ('Hipoteca en España', '/es/hipoteca/?src=statya')}),
  ('zhile', r'аренд\w* (?:квартир|жиль|комнат)|арендатор|арендодат|жильц|квартир|хозя[ие]|жиль[ёеяю]|оренд\w* (?:квартир|житл)|орендар|орендодав|\bжитл', '/img/g/snyat.webp', 'z', {'ru': ('Жильё в Валенсии и Гандии', '/zhile/?src=statya'), 'uk': ('Житло у Валенсії та Гандії', '/zhile/ua?src=statya')}),
- ('rastam', r'растамож|розмитн|автомобил|\bмашин|водител|\bitv\b|техосмотр|техогляд|\bдгт\b|\bdgt\b|водій|водіїв|водійськ|\bавто\b|автівк|бензин|радар', '/img/g/avto.webp', 'z', {'ru': ('Машина на испанских номерах', '/rastamozhka/?src=statya'), 'uk': ('Авто на іспанських номерах', '/rastamozhka/ua?src=statya')}),
- ('poezdki', r'рейс|аэропорт|аеропорт|самол[её]т|літак|поезд(?!к)|потяг|забастовк\w* (?:на )?(?:транспорт|renfe|авиа|автобус)|renfe|ryanair|паром|пором|отел[ьеи]|готел|турист|маршрут|фальяс|esim|путешеств|подорож(?!ан|ав|ч|а[лє])|flight|airport|train|ferry|hotel|car (?:rental|hire)|strike|beach|itinerary|fallas|vuelo|aeropuerto|\btren|huelga|alquiler de coche|playa|ruta', '/img/g/poezdki_den-t.webp', 'v',
+ ('poezdki', r'железн\w+ дорог|электричк|транспорт\w* бастует|забастовк|куда поехать|рождеств\w* и нов|лодк|салют|залізн\w+ дорог|електричк|страйк|куди поїхати|різдв\w* (?:і|та|й) нов|човн|christmas lights|masclet|packing|maleta|new year.s eve|boat|day trips?|etias|\bees\b|travell?er|visitors|luces de navidad|nochevieja|barco|excursi|escapada|рейс|аэропорт|аеропорт|самол[её]т|літак|поезд(?!к)|потяг|забастовк\w* (?:на )?(?:транспорт|renfe|авиа|автобус)|renfe|ryanair|паром|пором|отел[ьеи]|готел|турист|маршрут|фальяс|esim|путешеств|подорож(?!ан|ав|ч|а[лє])|flight|airport|train|ferry|hotel|car (?:rental|hire)|strike|beach|itinerary|fallas|vuelo|aeropuerto|\btren|huelga|alquiler de coche|playa|ruta', '/img/g/poezdki_den-t.webp', 'v',
   {'ru': ('Отели, билеты и авто', '/poezdki/?src=statya'), 'uk': ('Готелі, квитки та авто', '/poezdki/ua?src=statya'), 'en': ('Hotels, flights and car hire', '/en/travel/?src=statya'), 'es': ('Hoteles, vuelos y coches', '/es/viajes/?src=statya')}),
- ('yurist', r'\bвнж\b|\bпмж\b|временн\w+ защит|тимчасов\w+ захист|\bnie\b|\btie\b|arraigo|гражданств|громадянств|прописк|автоном|аутоном|налог|податк|наследств|спадщин|пенси[яию]|пенсі|миграц|міграц|паспорт|иностранц|іноземц|residen|citizen|\btax|autónom|self-employed|ciudadan|impuest|herencia|extranjer|empadron', '/img/g/yurist.webp', 'z',
+ ('rastam', r'растамож|розмитн|автомобил|\bмашин|водител|\bitv\b|техосмотр|техогляд|\bдгт\b|\bdgt\b|водій|водіїв|водійськ|\bавто\b|автівк|бензин|радар', '/img/g/avto.webp', 'z', {'ru': ('Машина на испанских номерах', '/rastamozhka/?src=statya'), 'uk': ('Авто на іспанських номерах', '/rastamozhka/ua?src=statya')}),
+ ('yurist', r'переезд в испани|переїзд до іспані|moving to spain|mudar\w* a españa|\bвнж\b|\bпмж\b|временн\w+ защит|тимчасов\w+ захист|\bnie\b|\btie\b|arraigo|гражданств|громадянств|прописк|автоном|аутоном|налог|податк|наследств|спадщин|пенси[яию]|пенсі|миграц|міграц|паспорт|иностранц|іноземц|residen|citizen|\btax|autónom|self-employed|ciudadan|impuest|herencia|extranjer|empadron', '/img/g/yurist.webp', 'z',
   {'ru': ('Консультация юриста', '/yuristy/zayavka/?src=statya'), 'uk': ('Консультація юриста', '/yuristy/zayavka/?lang=ua&src=statya'), 'en': ('Talk to a lawyer', '/yuristy/zayavka/?lang=en&src=statya'), 'es': ('Consulta con un abogado', '/yuristy/zayavka/?lang=es&src=statya')}),
- ('perevod', r'\bбанк|банковск|банківськ|перевод\w* денег|переказ\w* грош', '/img/g/perevod.webp', 'z', {'ru': ('Перевод денег в Испанию', '/perevod-deneg/?src=statya'), 'uk': ('Переказ грошей в Іспанію', '/perevod-deneg/ua?src=statya')}),
- ('magaz', r'скидк|распродаж|подар(?:ок|к)|чёрн\w+ пятниц|одежд|техник[аиу]\b|знижк|розпродаж|подарун|чорн\w+ п.ятниц|одяг|\bsales?\b|discount|gift|black friday|rebajas|descuent|regalo', '/img/g/p-shop.webp', 'v',
+ ('perevod', r'\bбанк(?:е|ов|ах|ам|ом|у|ами|ів)?\b|банковск|банківськ|перевод\w* денег|переказ\w* грош', '/img/g/perevod.webp', 'z', {'ru': ('Перевод денег в Испанию', '/perevod-deneg/?src=statya'), 'uk': ('Переказ грошей в Іспанію', '/perevod-deneg/ua?src=statya')}),
+ ('magaz', r'скидк\w*(?! на (?:электрич|бензин|свет|дизел))|распродаж|подар(?:ок|к)|что дарят|що дарують|чёрн\w+ пятниц|одежд|техник[аиу]\b|знижк\w*(?! на (?:електрич|бензин|світло|дизел))|розпродаж|подарун|чорн\w+ п.ятниц|одяг|\bsales?\b|discount|gift|black friday|rebajas|descuent|regalo', '/img/g/p-shop.webp', 'v',
   {'ru': ('Магазины со скидками', '/pokupki/?src=statya'), 'uk': ('Магазини зі знижками', '/pokupki/ua?src=statya'), 'en': ('Online shops with discounts', '/en/shopping/?src=statya'), 'es': ('Tiendas online con descuentos', '/es/compras/?src=statya')}),
 ]
 NAZAD = {'ru': 'На главную', 'uk': 'На головну', 'en': 'Home', 'es': 'Inicio'}
@@ -60,6 +60,7 @@ def usluga(s, rel, lang):
     """Одна услуга по теме статьи. Заголовок весит больше текста."""
     h1 = re.sub(r'<.*?>', '', (re.search(r'<h1[^>]*>(.*?)</h1>', s, re.S) or ['', ''])[1]).lower()
     if re.search(r'погиб|умер|смерт|теракт|загину|помер|\bdied|death|killed|muert|falleci', h1): return ''   # в новости о беде услуги не предлагаем
+    if re.search(r'выбор|голосу|лотере|гордо|парламент|конгресс|\bpp\b|\bvox\b|\bpsoe\b|корол[ья] |премьер|министр|прокурор|пучдемон|санчес|депутат|правительств|вибор|корол[ья] |прем.єр|міністр|уряд|пучдемон|election|to vote|elecciones|votar|congreso', h1) and (re.search(r'конгресс|конгрес|парламент|депутат|голос|голосу', h1) or not re.search(r'пенси|пенсі|внж|налог|подат', h1)): return ''   # политика: ничего не рекламируем
     h1 = re.sub(r'(?:аренд|оренд|прокат)\w* (?:авто|машин)\w*', 'отели', h1)
     m = re.search(r'<div class="kga-body">(.*?)<div class="kga-tags"|<article class="art">(.*?)(?:<div class="(?:book|trust)|</article>)', s, re.S)
     t = re.sub(r'<(script|style|nav).*?</\1>|<a class="kga-prod.*?</a>|<div class="usl".*?</div>', ' ', (m[1] or m[2] or '') if m else '', flags=re.S)
@@ -68,7 +69,8 @@ def usluga(s, rel, lang):
     for u in USL:
         x = u[4].get(lang)
         if not x: continue
-        n = 6 * len(re.findall(u[1], h1)) + min(5, len(re.findall(u[1], t)))
+        a, b = len(re.findall(u[1], h1)), len(re.findall(u[1], t)); n = 6 * a + min(5, b)
+        if not a and b < 5: continue   # слово мелькнуло в тексте пару раз — это ещё не тема
         if n > bn: best, bn = u, n
     if not best: return ''
     name, href = best[4][lang]
@@ -128,6 +130,21 @@ def polezno_ryadom(rel, lang):
             vid = {my} | {y[2] for y in out}
             if len(out) < 3 and x not in out and ok(x): out.append(x)
     return [x[1:] for x in out[:3]]
+
+
+def ryad_ua(s, rel):
+    """29.12.2026: часть новостей на украинский не переводится (правило новостей), их в «Читайте також» заменяем на свежие украинские."""
+    m = re.search(r'<section class="nv-rel".*?</section>', s, re.S)
+    if not m or '/ua/' not in '/' + rel: return s
+    rows = re.findall(r'<a href="([^"]+)"><img src="([^"]+)"[^>]*><b>(.*?)</b></a>', m[0], re.S); ok = [r for r in rows if '/ua/' in r[0] or r[0].endswith('/ua')]
+    if len(ok) == len(rows): return s
+    est = {r[0] for r in ok} | {'/' + rel[:-5]}
+    for f in sorted((SITE / 'novosti' / 'ua').glob('20*.html'), reverse=True):
+        u = f'/novosti/ua/{f.stem}'
+        if len(ok) >= 3: break
+        h = f.read_text(encoding='utf-8'); t = re.search(r'<h1[^>]*>(.*?)</h1>', h, re.S); i = foto_iz(u)
+        if u not in est and t and i: ok.append((u, i, re.sub(r'<.*?>', '', t[1]).strip())); est.add(u)
+    return s.replace(m[0], ryady(ok[:3], 'uk'), 1)
 
 
 def hero(fig):
@@ -204,6 +221,7 @@ def odet(rel):
     if '<!--kg-v2-->' not in s or '/zayavki.css' in s or '<header class="kg-top">' not in s: return False
     import kg_v2
     l0 = kg_v2.lang_of(rel, s); lang = l0 if l0 in HOME else 'en'
+    if rel in ('aviso-legal.html', 'privacidad.html', 'cookies.html'): lang = 'ru'   # испанский текст закона, но приходят сюда из русского и украинского подвала
     nav, foot = shapka(lang); a = razdel(rel); home = HOME[lang][1]
     if a: nav = nav.replace(f'<a href="{home}#{a}"', f'<a class="on" href="{home}#{a}"', 1)
     css = '<!--nvc--><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"><link rel="stylesheet" href="/novyy.css?v=%s"><!--/nvc-->' % CSS_V
@@ -214,8 +232,9 @@ def odet(rel):
     ly = dict((m[1], m[0]) for m in re.finditer(r'<a [^>]*lang="(\w+)"[^>]*>\w+</a>', ls)); alt = dict(re.findall(r'<link rel="alternate" hreflang="(\w+)" href="https://kalmykovgroup\.com([^"]+)"', s[:s.index('</head>')]))
     if set(HOME) - set(ly):   # не хватает языка — ведём на перевод, а если его нет, на главную
         ls = ls[:ls.index('>') + 1] + ''.join(ly.get(x) or f'<a href="{alt.get(x, HOME[x][1])}" lang="{x}">{t}</a>' for x, t in (('ru', 'RU'), ('uk', 'UA'), ('en', 'EN'), ('es', 'ES'))) + '</nav>'
-    s = s.replace(h, f'<header class="kg-top"><a class="kg-logo" href="{home}"><u>K<s>G</s></u><span>Kalmykov <i>Group</i></span></a><nav class="kg-nav" aria-label="Menu">{nav}</nav>{ls}<button type="button" id="nvb" aria-expanded="false" data-o="{o}" data-c="{c}"><i></i><span>{o}</span></button></header>', 1)
+    s = s.replace(h, f'<header class="kg-top"><a class="kg-logo" href="{home}"><u>K<s>G</s></u><span>Kalmykov <i>Group</i></span></a><nav class="kg-nav" aria-label="{o}">{nav}</nav>{ls}<button type="button" id="nvb" aria-expanded="false" data-o="{o}" data-c="{c}"><i></i><span>{o}</span></button></header>', 1)
     s = nazad(s, lang)
+    if lang == 'ru' and l0 == 'es': s = s.replace('<a class="on" href="/es/" lang="es">', '<a href="/es/" lang="es">', 1).replace('<a href="/" lang="ru">', '<a class="on" href="/" lang="ru">', 1)
     # новости и статьи: один раз переставить
     if '<!--nv1-->' not in s:
         n = None
@@ -223,6 +242,7 @@ def odet(rel):
         elif '<article class="art">' in s and '<h1' in s[s.index('<article class="art">'):] and ('/guides/' in '/' + rel or '/guias/' in '/' + rel or rel[:3] in ('de/', 'nl/')) and not rel.endswith('index.html'): n = statya_en(s, rel, lang)
         if n: s = n.replace('<!--kg-v2-->', '<!--kg-v2--><!--nv1-->', 1)
     s = re.sub(r'<!--nvu-->.*?<!--/nvu-->', lambda m: '<!--nvu-->' + usluga(s, rel, lang) + '<!--/nvu-->', s, count=1, flags=re.S)
+    if lang == 'uk': s = ryad_ua(s, rel)
     # подвал
     s = re.sub(r'<!--nvf-->.*?<!--/nvf-->', '', s, flags=re.S)
     f = f'<!--nvf--><footer class="nv-foot">{foot}</footer>{JS}<!--/nvf-->'

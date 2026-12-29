@@ -122,3 +122,4 @@ html body.nv button.btn:hover{background:#E5AC27!important}html body.nv .kga-bod
 /* выход на главную слева вверху */
 html body.nv .w:has(>.lay)>.back{display:inline-block!important}html body.kgs.nv .w:has(>.lay)>.back.nvh,html body.kgs.nv .back.nvh{margin-right:26px!important}html body.nv .topbar{justify-content:flex-start!important;align-items:center}html body.nv .topbar .nvh{margin:0 26px 0 0!important}
 html body.nv .wrap:has(>.nv-lay)>.topbar{display:flex!important}html body.nv .wrap:has(>.nv-lay)>.nvh{margin:14px 0 12px!important}
+/* кнопка «скопировать» под кодом не вылезает */

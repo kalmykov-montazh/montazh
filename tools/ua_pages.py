@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 # страницы нового вида собирают украинскую версию сами (tools/shkoly_build.py)
 NOVYE = ['shkoly', 'shkoly/aip', 'shkoly/espanole', 'shkoly/euroace']
 PAGES = ['strahovka', 'poezdki', 'pokupki', 'specialisty',
-         'oae', 'zhile', 'kondicionery', 'mebel', 'upravlenie', 'perevod-deneg', 'rastamozhka', 'perevodchik', 'diplom', 'avtotur']
+         'oae', 'zhile', 'kondicionery', 'mebel', 'upravlenie', 'perevod-deneg', 'rastamozhka', 'perevodchik', 'diplom', 'avtotur', 'montazh']
 
 def ua_url(path):
     """/shkoly/aip/ -> /shkoly/aip/ua, если украинская версия есть."""

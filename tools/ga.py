@@ -46,7 +46,7 @@ def banner(lang=None):
             '</span></div>'
             "<script>(function(){var b=document.getElementById('kgck');if(!b)return;var T=" + tx + ";"
             "var l=(document.documentElement.lang||'ru').slice(0,2);var t=T[l]||T.ru;"
-            "document.getElementById('kgckt').textContent=t[0];document.getElementById('kgckm').textContent=t[3];"
+            "document.getElementById('kgckt').textContent=t[0];document.getElementById('kgckm').textContent=t[3];if(l==='en'||l==='de'||l==='nl')document.getElementById('kgckm').href='/en/legal#cookies';"
             "var bs=b.querySelectorAll('button');bs[0].textContent=t[1];bs[1].textContent=t[2];"
             "var v=null;try{v=localStorage.getItem('kg_cookies')}catch(e){}"
             "if(!v)b.style.display='block';bs.forEach(function(x){x.addEventListener('click',function(){var a=x.dataset.v;"

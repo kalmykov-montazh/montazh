@@ -128,7 +128,7 @@ def foot(lang, kind):
     t = T[lang]
     li = ''.join(f'<li><a href="{esc(u)}" target="_blank" rel="noopener nofollow">{esc(n)}</a></li>' for n, u in SRC[kind])
     return (f'<div class="card"><h2>{t["src_h"]}</h2><p class="small" style="margin:0 0 6px"><b>{t["checked"]} {TODAY}.</b> {t["who"]}. {t["note"]}</p><ul class="src">{li}</ul></div>'
-            f'<p class="small">{t["ad"]} · <a href="/">kalmykovgroup.com</a></p></div></body></html>\n')
+            f'<p class="small">{t["ad"]} · <a href="{dict(ru='/', ua='/ua', en='/en/', es='/es/').get(lang, '/')}">kalmykovgroup.com</a></p></div></body></html>\n')
 
 def money_js(lang):
     loc = {'ru': 'ru-RU', 'uk': 'uk-UA', 'en': 'en-GB', 'es': 'es-ES'}[lang]
