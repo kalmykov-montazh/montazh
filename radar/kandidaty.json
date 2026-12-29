@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-29T14:16Z",
+ "obnovleno": "2026-12-29T14:36Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 24 свежих",
-  "RTVE: 2 подходящих из 78 свежих",
-  "El País: 5 подходящих из 10 свежих",
+  "EFE: 6 подходящих из 26 свежих",
+  "RTVE: 3 подходящих из 76 свежих",
+  "El País: 5 подходящих из 12 свежих",
   "El Mundo: 6 подходящих из 14 свежих",
-  "20minutos: 6 подходящих из 22 свежих",
-  "Europa Press: 7 подходящих из 10 свежих",
+  "20minutos: 5 подходящих из 17 свежих",
+  "Europa Press: 7 подходящих из 8 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "La presidenta del Congreso hablará con Feijóo y Abascal para fijar la investidura \"cuanto antes\" - EFE - Agencia de noticias",
+   "tema": "Álvarez de Toledo confirma que propondrá eliminar las lenguas cooficiales en el Congreso - EFE - Agencia de noticias",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -23,7 +23,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-29T08:38Z",
-   "poslednee": "2026-12-29T13:50Z",
+   "poslednee": "2026-12-29T14:35Z",
    "ssylki": [
     "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
     "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
@@ -144,8 +144,26 @@
      "vremya": "2026-12-29T13:04Z"
     },
     {
+     "izd": "RTVE",
+     "zagolovok": "Avance informativo - Feijóo, candidato a la investidura - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1CQWRWNzE2bnV3YmhtUGtBUUhPN3V1NkdaWm5WOW91dGd2MEdyZ1lUNjloSUNzaHJ0SWhwU2lzMVd5R0pnQlE?oc=5",
+     "vremya": "2026-12-29T13:20Z"
+    },
+    {
      "izd": "20minutos",
      "zagolovok": "El Rey designa a Feijóo candidato a la Presidencia del Gobierno",
+     "ssylka": "https://www.20minutos.es/nacional/rey-designa-feijoo-candidato-presidencia-gobierno_7078627_0.html",
+     "vremya": "2026-12-29T13:33Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Felipe VI designa como candidato a la Presidencia a Feijóo: el líder del PP propone la semana del 11 al 15 de enero para la investidura",
+     "ssylka": "https://www.20minutos.es/nacional/rey-designa-feijoo-candidato-presidencia-gobierno_7078627_0.html",
+     "vremya": "2026-12-29T13:33Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Rey designa como candidato a la Presidencia a Feijóo, que propone la semana del 11 al 15 de enero para la investidura",
      "ssylka": "https://www.20minutos.es/nacional/rey-designa-feijoo-candidato-presidencia-gobierno_7078627_0.html",
      "vremya": "2026-12-29T13:33Z"
     },
@@ -172,6 +190,77 @@
      "zagolovok": "La presidenta del Congreso hablará con Feijóo y Abascal para fijar la investidura \"cuanto antes\" - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmhGTHdQajZjRDBqcVA0dW5OTndwVHFxdHV1ZXdlVE5VRG9mYU5paFRnaHlvVU9sc0NfZHFDUmZsMlVvRmpseDRlVWlFaE0xY1Y2WGgzOUFZWExzVlQzdDlmOE1nQ3hPS2xDZjFfTEpMQUtYMW5LQkJUMjRzc1pPWDgyTHhBanVKeHcyUGJrdjE?oc=5",
      "vremya": "2026-12-29T13:50Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Álvarez de Toledo confirma que propondrá eliminar las lenguas cooficiales en el Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWmpuVWlIb21MbzJ3MXdpQUpULXdrTUtvMHNDazVfSVQ1dHdmTjBNM1BRZ3E3V09PTmswRmVPS2F6d1F5S2d4UHI5c0J4cVVwQjVRMF9kNXlRMkRwYVZuNk90MVpoUVZlZEkyN1hibDYwc083VEg1dzRTVHhKcWN3NEFPdk51SXVKU0dLWVdnVGczU0Z2RjFKOElTNEdBeUFLZkE?oc=5",
+     "vremya": "2026-12-29T14:35Z"
+    }
+   ]
+  },
+  {
+   "tema": "Última hora de la actualidad política, en directo | Feijóo intentará cerrar un acuerdo con Vox para presentarse a la investidura la semana del 11 de enero",
+   "izdaniy": 4,
+   "izdaniya": [
+    "EFE",
+    "El Mundo",
+    "El País",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-29T13:44Z",
+   "poslednee": "2026-12-29T14:33Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
+    "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYXRPby03UGVzOENqb3E0cGo0YjEwMFVrMGN3MTdCcWVUWlgyS09FSGJHeTlrekJSX2xJT0VfUGlzSzNua2VLT3VyN0ZueE1tVEVsc3ZmTHhEekF1VjJ5azAtVWtzdlQ4aDBOVGNtQTBvMUdBdGo3SGpOOXh4NjNSOVhUTFN1VUU?oc=5",
+    "https://www.elmundo.es/espana/2026/12/29/6b33bbaee85ece254e8b4578.html",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdmFEV0pPSFl3aXJHeFI2bHRRbW5kTXYzSmJPM3pCT0NzdTUzaXBZNy13LVdmQ1YwZ1ZjRUdVXzNtSWxLVzgtNGhJcy1VVUstQzYwRHBaX0E2QXlEbl9ldjE1a2NNazJFaG1EYmw4YkR6aFk3R1VFSXBQZ2QtZS13UUdlSVFRQQ?oc=5",
+    "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Rey encarga la investidura a Alberto Núñez Feijóo",
+     "ssylka": "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
+     "vremya": "2026-12-29T13:44Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Ronda de consultas de investidura con el rey, en directo: El rey encarga formar Gobierno a Feijóo - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
+     "vremya": "2026-12-29T13:55Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Feijóo intentará someterse a una sesión de investidura en la semana del 11 de enero",
+     "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-29T14:14Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Feijóo quiere una coalición de gobierno con Vox y la investidura del 11 al 15 de enero - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYXRPby03UGVzOENqb3E0cGo0YjEwMFVrMGN3MTdCcWVUWlgyS09FSGJHeTlrekJSX2xJT0VfUGlzSzNua2VLT3VyN0ZueE1tVEVsc3ZmTHhEekF1VjJ5azAtVWtzdlQ4aDBOVGNtQTBvMUdBdGo3SGpOOXh4NjNSOVhUTFN1VUU?oc=5",
+     "vremya": "2026-12-29T14:26Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Feijóo plantea un debate de investidura para la semana del 11 de enero y que Vox entre en su Gobierno",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b33bbaee85ece254e8b4578.html",
+     "vremya": "2026-12-29T14:26Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Feijóo propone que la investidura sea la semana del 11 al 15 de enero - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdmFEV0pPSFl3aXJHeFI2bHRRbW5kTXYzSmJPM3pCT0NzdTUzaXBZNy13LVdmQ1YwZ1ZjRUdVXzNtSWxLVzgtNGhJcy1VVUstQzYwRHBaX0E2QXlEbl9ldjE1a2NNazJFaG1EYmw4YkR6aFk3R1VFSXBQZ2QtZS13UUdlSVFRQQ?oc=5",
+     "vremya": "2026-12-29T14:30Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Feijóo intentará cerrar un acuerdo con Vox para presentarse a la investidura la semana del 11 de enero",
+     "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-29T14:33Z"
     }
    ]
   },
@@ -208,41 +297,6 @@
      "zagolovok": "El Supremo avala las elecciones generales del 29N en Melilla y rechaza repetirlas como pedía Vox - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS1RrZko0YzQ5bjRtYXNRUzh5VWI4ZW80dS0tRkJGdlRSWTlmcTVJZDRnT0NVYW9TN0tRbDVVV0lBS0hXWkRqbmhCcTZsUHdtd3lrYkx6eXR2NktaOGU4dThOYTc3enhwVW92Vm1jeG9QOG5pTHBWdURiZTdqdm9JRDZDRU1yUkhsOExhNE1CQjBjVnNPb1h5TA?oc=5",
      "vremya": "2026-12-29T10:25Z"
-    }
-   ]
-  },
-  {
-   "tema": "Última hora de la actualidad política, en directo | Feijóo intentará someterse a una sesión de investidura en la semana del 11 de enero",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-29T13:44Z",
-   "poslednee": "2026-12-29T14:14Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
-    "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Rey encarga la investidura a Alberto Núñez Feijóo",
-     "ssylka": "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
-     "vremya": "2026-12-29T13:44Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Ronda de consultas de investidura con el rey, en directo: El rey encarga formar Gobierno a Feijóo - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
-     "vremya": "2026-12-29T13:55Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Feijóo intentará someterse a una sesión de investidura en la semana del 11 de enero",
-     "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-29T14:14Z"
     }
    ]
   },
