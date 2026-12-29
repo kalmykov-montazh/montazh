@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-29T09:32Z",
+ "obnovleno": "2026-12-29T09:53Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 24 свежих",
+  "EFE: 1 подходящих из 22 свежих",
   "RTVE: 0 подходящих из 100 свежих",
-  "El País: 2 подходящих из 7 свежих",
-  "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 5 подходящих из 26 свежих",
+  "El País: 2 подходящих из 8 свежих",
+  "El Mundo: 1 подходящих из 7 свежих",
+  "20minutos: 4 подходящих из 25 свежих",
   "Europa Press: 0 подходящих из 4 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
@@ -101,6 +101,26 @@
      "zagolovok": "La nueva ministra de Gibraltar advierte al próximo Gobierno: \"No vamos a sentarnos para negociar la soberanía\"",
      "ssylka": "https://www.20minutos.es/andalucia/cadiz/nueva-ministra-principal-gibraltar-se-niega-negociar-con-feijoo-soberania-penon-ni-siquiera-vamos-sentarnos_7078565_0.html",
      "vremya": "2026-12-29T08:09Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Círculo de Economía pone deberes al nuevo Gobierno: compromiso europeo, reforma de la financiación autonómica y no usar la inmigración como arma política",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-29T09:40Z",
+   "poslednee": "2026-12-29T09:40Z",
+   "ssylki": [
+    "https://www.elmundo.es/cataluna/2026/12/29/6b337279fc6c83c8798b456e.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Círculo de Economía pone deberes al nuevo Gobierno: compromiso europeo, reforma de la financiación autonómica y no usar la inmigración como arma política",
+     "ssylka": "https://www.elmundo.es/cataluna/2026/12/29/6b337279fc6c83c8798b456e.html",
+     "vremya": "2026-12-29T09:40Z"
     }
    ]
   },
