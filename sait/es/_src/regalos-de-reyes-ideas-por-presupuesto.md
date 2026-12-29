@@ -1,11 +1,12 @@
-title: Regalos de Navidad y Reyes 2026–2027: ideas por menos de 20, 30 y 50 €, para niños, adultos y familia lejos, y cómo devolverlos
-description: Qué regalar en Navidad y Reyes en España: tradiciones, cuánto se gasta, ideas por presupuesto, perfumes, electrodomésticos, viajes, regalos para niños y mascotas, plazos y devoluciones
+title: Regalos de Reyes 2027: ideas por menos de 20, 30 y 50 €
+description: Ideas de última hora para Reyes, por presupuesto y por edad, qué puedes regalar si ya no llega el envío y cómo devolver un regalo con el ticket regalo
 date: 2026-12-07
 tema: Vida
 kind: guide
 cta: flights, hotels, esim
 alt_ru: podarki-na-den-koroley-6-yanvarya-v-ispanii
 alt_en: three-kings-day-gifts-spain
+updated: 2026-12-29
 ---
 En España los regalos importantes llegan el 6 de enero, Día de Reyes. La noche del 5 los niños dejan los zapatos junto al árbol y por la mañana encuentran ahí los regalos de Melchor, Gaspar y Baltasar. El 6 de enero es festivo en todo el país y la tarde del 5 cada ciudad tiene su Cabalgata. Según la encuesta de la OCU publicada en diciembre de 2025, en España se pensaba gastar de media unos **370 € por persona** en regalos de las fiestas, y alrededor de **192 €** de esa cifra en Reyes. En esta guía tienes cómo funciona la fiesta, qué se suele regalar, ideas por menos de 20, 30 y 50 €, regalos para niños, adultos, mascotas y familia que vive en otro país, cuándo pedir para que llegue a tiempo y cómo devolver o cambiar un regalo. Al final, preguntas frecuentes.
 
@@ -103,6 +104,17 @@ Antes de Reyes los envíos en España van tan cargados como antes de Navidad, as
 3. Ten en cuenta los festivos: el 25 de diciembre y el 1 de enero casi no hay repartos, y el 6 es festivo
 4. Si envías a otra comunidad o a las islas (Canarias, Baleares), suma unos días
 5. A partir del 20 de diciembre, lo más seguro es la tienda del barrio
+
+## Regalos de última hora para Reyes 2027
+
+En 2027 la Cabalgata sale el martes 5 de enero y el festivo cae en miércoles. El día 5 es laborable en casi toda España y las tiendas abren, aunque algunas cierran antes por el desfile. El 6 la mayoría no abre.
+
+Si el envío ya no llega a tiempo, todavía tienes buenas opciones:
+
+- **Una excursión, un paseo en barco o una entrada de museo** llega por correo electrónico: [actividades en GetYourGuide](https://kalmykovgroup.com/go/tp/getyourguide/Aois9paS)
+- **Una escapada de fin de semana.** Reservas la habitación, imprimes la confirmación y la metes en un sobre: [nuestro buscador de hoteles](/go/oteli?src=sitees)
+- **Un audiolibro o una tarjeta regalo** que puedes mandar por correo esa misma noche
+- **Algo de la tienda del barrio**, con ticket regalo para que la persona pueda cambiarlo
 
 ## Cómo devolver o cambiar un regalo
 

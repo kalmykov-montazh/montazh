@@ -1,7 +1,7 @@
-title: Spain packing list by season: what to wear and what to bring in spring, summer, autumn and winter
-description: What to pack for Spain in every season, with average temperatures in Madrid, Barcelona, Valencia and Seville, a checklist for each season, the plug type and what you can buy there
+title: Spain packing list: what to wear in winter, spring and summer
+description: What to pack for Spain by season, with average temperatures in Madrid, Barcelona, Valencia and Seville, the plug type and what is cheaper to buy there
 date: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-29
 tema: Travel
 kind: guide
 cta: esim, hotels, insurance2, storage, clothes

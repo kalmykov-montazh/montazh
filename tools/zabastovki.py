@@ -51,10 +51,11 @@ def tekst(l, D, segodnya):
     idut = sorted([x for x in Z if not proshlo(x) and x['status'] == 'active' and x['start'] <= segodnya], key=lambda x: x['end'] or '9999')
     zhdut = sorted([x for x in Z if not proshlo(x) and x not in idut], key=lambda x: x['start'])
     byli = sorted([x for x in Z if proshlo(x)], key=lambda x: x['end'] or x['start'], reverse=True)[:12]
-    dt = datetime.date.fromisoformat(D['checked']); mg = f'{MES[l][dt.month - 1]} {dt.year}'
-    t = (f'Strikes in Spain, {mg}: airport, train and bus dates' if en else f'Huelgas en España, {mg}: aeropuertos, trenes y autobuses')
-    ds = ('Which transport strikes are on in Spain now and which are announced, with dates, minimum services and what to do if your trip is affected' if en else
-          'Qué huelgas de transporte hay ahora en España y cuáles están convocadas, con fechas, servicios mínimos y qué hacer si te afectan')
+    dt = datetime.date.fromisoformat(D['checked']) + datetime.timedelta(days=6)   # 29.12.2026: в последние дни месяца в заголовке уже следующий месяц
+    mg = f'{MES[l][dt.month - 1]} {dt.year}'
+    t = (f'Strikes in Spain, {mg}: airport, train and bus dates' if en else f'Huelga de transporte en España, {mg}: cuándo hay y fechas')
+    ds = ('Airport, train and bus strikes in Spain with dates, for today and the coming weeks. Minimum services and what to do if your trip is affected. Checked several times a week' if en else
+          'Cuándo hay huelga de aeropuertos, trenes y autobuses en España, con las fechas de hoy y de las próximas semanas, servicios mínimos y qué hacer si te afecta')
     src = '; '.join(f'{re.sub(r"https://(www.)?|/.*", "", u)} | {u}' for u in dict.fromkeys(u for x in idut + zhdut for u in x['src']))
     h = [f'title: {t}', f'description: {ds}', 'date: 2026-12-22', f'updated: {D["checked"]}', f'tema: {"Travel" if en else "Viajes"}', 'kind: guide', 'cta: flights, claim, trains, car',
          f'{"alt_es" if en else "alt_en"}: {SLUG["es" if en else "en"]}', f'sources: {src}', '---']

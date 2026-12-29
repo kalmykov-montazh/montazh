@@ -1,11 +1,12 @@
-title: Spain student visa for a Spanish language course in 2026: who qualifies, which school, how much money, can you work
-description: How to come to Spain for a year on a student visa through a Spanish course in 2026: a school accredited by Instituto Cervantes, 20 hours a week, €600 per month of study, when to apply, work rules and what comes after the course
+title: Spain student visa through a Spanish course: money, school, work
+description: You can live in Spain for a year on a student visa by taking a Spanish course. Which schools count, why you show €600 a month, when to apply and whether you can work
 date: 2026-12-09
 tema: Study
 kind: guide
 cta: flights, esim
 alt_ru: studencheskaya-viza-v-ispaniyu-cherez-kursy-ispanskogo
 alt_es: visado-de-estudiante-espana-curso-de-espanol
+updated: 2026-12-29
 ---
 A Spanish language course is still one of the clearest legal ways to spend a year in Spain if you hold a non-EU passport and have no other basis to live here. If you enrol on a full-time course of **20 hours a week** at a school accredited by **Instituto Cervantes** and can show **€600 for every month of study**, you can apply for a student visa at the Spanish consulate in your country.
 

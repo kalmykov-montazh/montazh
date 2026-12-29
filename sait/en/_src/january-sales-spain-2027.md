@@ -1,11 +1,12 @@
-title: January sales in Spain 2027: when they start and where to find deals online
-description: The winter sales in Spain traditionally start on 7 January in shops and on the evening of 6 January online. How to spot a real discount and where to look
+title: January sales in Spain 2027: start dates and best online deals
+description: Sales in Spain start on 7 January 2027 in shops and on the evening of 6 January online. When they end, how to spot a real discount and where to look first
 date: 2026-12-22
 tema: Living
 kind: guide
 sources: BOE — Ley 7/1996 de Ordenación del Comercio Minorista | https://www.boe.es/eli/es/l/1996/01/15/7
 alt_ru: rasprodazhi-v-ispanii-yanvar-2027
 alt_es: rebajas-enero-2027-espana-cuando-empiezan
+updated: 2026-12-29
 ---
 The winter sales in Spain, called rebajas, traditionally start on 7 January, right after Three Kings' Day. Big chains such as Zara, Mango and El Corte Inglés usually open the discounts on their websites and apps on the evening of 6 January, and shops lower their prices the next morning.
 

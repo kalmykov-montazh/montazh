@@ -1,11 +1,12 @@
-title: Visado de estudiante en España con un curso de español en 2026: quién puede, qué escuela, cuánto dinero, si se puede trabajar
-description: Cómo venir a España un año con visado de estudiante a través de un curso de español en 2026: escuela acreditada por el Instituto Cervantes, 20 horas semanales, 600 € por mes de estudios, plazos, trabajo y qué hacer después del curso
+title: Visado de estudiante en España con un curso de español
+description: Con un curso de español puedes vivir un año en España con visado de estudiante. Qué escuela sirve, cuánto dinero demostrar, cuándo pedirlo y si se puede trabajar
 date: 2026-12-09
 tema: Estudios
 kind: guide
 cta: flights, esim
 alt_ru: studencheskaya-viza-v-ispaniyu-cherez-kursy-ispanskogo
 alt_en: spain-student-visa-spanish-language-course
+updated: 2026-12-29
 ---
 Un curso de español sigue siendo una de las formas más claras de vivir legalmente un año en España si tienes pasaporte de fuera de la Unión Europea y ningún otro motivo para residir aquí. Si te matriculas en un curso intensivo de **20 horas semanales** en una escuela acreditada por el **Instituto Cervantes** y puedes acreditar **600 € por cada mes de estudios**, puedes solicitar el visado de estudiante en el consulado de España en tu país.
 

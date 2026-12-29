@@ -1,5 +1,5 @@
-title: Strikes in Spain, December 2026: airport, train and bus dates
-description: Which transport strikes are on in Spain now and which are announced, with dates, minimum services and what to do if your trip is affected
+title: Strikes in Spain, January 2027: airport, train and bus dates
+description: Airport, train and bus strikes in Spain with dates, for today and the coming weeks. Minimum services and what to do if your trip is affected. Checked several times a week
 date: 2026-12-22
 updated: 2026-12-28
 tema: Travel

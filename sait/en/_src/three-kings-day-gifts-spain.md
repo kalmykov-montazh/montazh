@@ -1,7 +1,7 @@
-title: Three Kings Day in Spain, 6 January 2027: what kids get and gift ideas from €20
-description: How Spanish families do Día de Reyes on 6 January, what people spend on the Kings, gift ideas under €20, €30 and €50, last order dates and returns
+title: Three Kings Day in Spain 2027: when gifts are opened and ideas
+description: Three Kings Day is Wednesday 6 January 2027 and children in Spain open their presents that morning. What to give, last-minute ideas from €20 and what is open on 5 January
 date: 2026-12-07
-updated: 2026-12-18
+updated: 2026-12-29
 tema: Living
 kind: guide
 cta: flights, hotels, esim
@@ -106,6 +106,17 @@ Deliveries in Spain get as busy before the Kings as before Christmas, so it help
 3. Remember the holidays: there are almost no deliveries on 25 December and 1 January, and 6 January is a day off
 4. Add a few days for other regions and the islands (Canaries, Balearics)
 5. After 20 December, a shop near home is the safer bet
+
+## Last-minute presents for 6 January 2027
+
+In 2027 the parade is on Tuesday 5 January and the holiday itself falls on a Wednesday. The 5th is a normal working day in most of Spain, so shops are open, although some close early for the parade. On the 6th most of them stay shut.
+
+If a delivery will not make it, you still have good options:
+
+- **A tour, a boat trip or a museum ticket** arrives by email: [tours and tickets on GetYourGuide](https://kalmykovgroup.com/go/tp/getyourguide/NcNMhyj4)
+- **A weekend away.** Book the room, print the confirmation and put it in an envelope: [our hotel search](/go/oteli?src=siteen)
+- **An audiobook or a gift card** that you can send by email the same evening
+- **Something from the shop round the corner**, with a ticket regalo so the person can exchange it
 
 ## Returns and exchanges
 

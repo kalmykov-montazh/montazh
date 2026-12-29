@@ -1,5 +1,5 @@
-title: Huelgas en España, diciembre 2026: aeropuertos, trenes y autobuses
-description: Qué huelgas de transporte hay ahora en España y cuáles están convocadas, con fechas, servicios mínimos y qué hacer si te afectan
+title: Huelga de transporte en España, enero 2027: cuándo hay y fechas
+description: Cuándo hay huelga de aeropuertos, trenes y autobuses en España, con las fechas de hoy y de las próximas semanas, servicios mínimos y qué hacer si te afecta
 date: 2026-12-22
 updated: 2026-12-28
 tema: Viajes

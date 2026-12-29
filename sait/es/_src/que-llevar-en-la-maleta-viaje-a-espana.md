@@ -1,5 +1,5 @@
-title: Qué llevar en la maleta a España según la época: primavera, verano, otoño e invierno
-description: Qué meter en la maleta para viajar a España en cada época: temperaturas en Madrid, Barcelona, Valencia y Sevilla, ropa por estaciones, tipo de enchufe y qué es mejor comprar allí
+title: Qué llevar en la maleta a España en invierno, verano y otoño
+description: Qué ropa meter en la maleta para España en cada época, con las temperaturas de Madrid, Barcelona, Valencia y Sevilla, el tipo de enchufe y lo que conviene comprar allí
 date: 2026-12-23
 tema: Viajes
 kind: guide
@@ -7,6 +7,7 @@ cta: esim, hotels, insurance2, storage, clothes
 sources: Spain.info, temperaturas medias | https://www.spain.info/en/weather/
 alt_ru: chto-vzyat-v-ispaniyu-spisok-veshchey
 alt_en: spain-packing-list
+updated: 2026-12-29
 ---
 En julio hace mucho calor en España, y en enero puedes pasar más frío dentro de un piso que en la calle. Por eso la maleta depende del mes y de la ciudad. Madrid tiene invierno de verdad, Sevilla el verano más fuerte y en la costa el clima es suave la mayor parte del año. Primero va la lista básica para cualquier viaje y después lo que conviene añadir en cada estación.
 

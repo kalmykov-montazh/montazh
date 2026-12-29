@@ -1,11 +1,12 @@
-title: Rebajas de enero 2027 en España: cuándo empiezan y dónde buscar online
-description: Las rebajas de invierno empiezan por tradición el 7 de enero en tiendas y la tarde del 6 en las webs. Cómo saber si el descuento es real y dónde mirar
+title: Rebajas de enero 2027: cuándo empiezan y dónde comprar
+description: Las rebajas empiezan el 7 de enero de 2027 en tiendas y la tarde del 6 en las webs. Cuándo terminan, cómo saber si el descuento es real y dónde mirar primero
 date: 2026-12-22
 tema: Vida
 kind: guide
 sources: BOE — Ley 7/1996 de Ordenación del Comercio Minorista | https://www.boe.es/eli/es/l/1996/01/15/7
 alt_ru: rasprodazhi-v-ispanii-yanvar-2027
 alt_en: january-sales-spain-2027
+updated: 2026-12-29
 ---
 Las rebajas de invierno en España empiezan por tradición el 7 de enero, justo después de Reyes. Las grandes cadenas como Zara, Mango y El Corte Inglés suelen abrir los descuentos en la web y en la app la tarde del 6 de enero, y las tiendas bajan los precios a la mañana siguiente.
 
