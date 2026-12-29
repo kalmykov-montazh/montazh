@@ -1,52 +1,39 @@
 {
- "obnovleno": "2026-12-29T12:14Z",
+ "obnovleno": "2026-12-29T12:35Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 7 подходящих из 31 свежих",
-  "RTVE: 51 подходящих из 100 свежих",
-  "El País: 3 подходящих из 10 свежих",
-  "El Mundo: 5 подходящих из 11 свежих",
-  "20minutos: 2 подходящих из 15 свежих",
-  "Europa Press: 3 подходящих из 5 свежих",
+  "EFE: 7 подходящих из 26 свежих",
+  "RTVE: 31 подходящих из 97 свежих",
+  "El País: 3 подходящих из 9 свежих",
+  "El Mundo: 4 подходящих из 9 свежих",
+  "20minutos: 3 подходящих из 11 свежих",
+  "Europa Press: 3 подходящих из 6 свежих",
   "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
   {
-   "tema": "Abascal confirma ante el Rey su apoyo a la investidura de Feijóo pero admite que la entrada de Vox en el Gobierno \"está en duda\"",
-   "izdaniy": 6,
+   "tema": "Armengol traslada al rey que no apoyará un gobierno «retrógrado» - EFE - Agencia de noticias",
+   "izdaniy": 5,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El Mundo",
     "El País",
-    "Europa Press",
-    "RTVE"
+    "Europa Press"
    ],
-   "pervoe": "2026-12-29T06:18Z",
-   "poslednee": "2026-12-29T11:44Z",
+   "pervoe": "2026-12-29T08:38Z",
+   "poslednee": "2026-12-29T12:28Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
     "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
     "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
     "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
     "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
-    "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html"
+    "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html",
+    "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCaG55VzlUUDVfX3BQMlhaamZLYldhVWZQbzhSbDNQa2NJQVNselI4U25YU21sQ0VtVEhNUVUycDBVMGNuS1MzaUt5bHVmbTQ3NkV2bXFmTkxoNHVNWGVENmlWd3dYUWlfSHdvQVZvUTU4R1lneDlyNA?oc=5",
+    "https://www.europapress.es/nacional/noticia-abascal-confirma-rey-apoyo-investidura-feijoo-mantiene-incognita-si-vox-entrara-gobierno-20261229122525.html"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El rey cierra con Abascal, Armengol y Feijóo la ronda de consultas previa a la investidura - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5",
-     "vremya": "2026-12-29T06:18Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Ronda de consultas de investidura con el rey, en directo: turno de Vox, PSOE y PP en la segunda jornada - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
-     "vremya": "2026-12-29T07:10Z"
-    },
     {
      "izd": "20minutos",
      "zagolovok": "Abascal abre la última jornada de contactos con el rey Felipe VI, de la que Feijóo saldrá como candidato a la investidura",
@@ -70,12 +57,6 @@
      "zagolovok": "Última hora de la actualidad política, en directo | Santiago Abascal se reúne con Felipe VI para comunicarle que apoyará la investidura de Feijóo",
      "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
      "vremya": "2026-12-29T09:24Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Ronda de consultas de investidura con el rey, en directo: el rey recibe a Abascal en Zarzuela - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
-     "vremya": "2026-12-29T10:09Z"
     },
     {
      "izd": "El Mundo",
@@ -118,6 +99,18 @@
      "zagolovok": "Abascal confirma ante el Rey su apoyo a la investidura de Feijóo pero admite que la entrada de Vox en el Gobierno \"está en duda\"",
      "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html",
      "vremya": "2026-12-29T11:44Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Abascal apoyará a Feijóo pero condiciona su presencia en el Gobierno al \"alcance del cambio\" que esté dispuesto a acometer el PP",
+     "ssylka": "https://www.20minutos.es/internacional/abascal-apoyara-feijoo-pero-condiciona-su-presencia-gobierno-alcance-cambio-que-este-dispuesto-acometer-pp_7078711_0.html",
+     "vremya": "2026-12-29T11:55Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Armengol traslada al rey que no apoyará un gobierno «retrógrado» - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVE9vT1RNaWxBdVk3M0dhNWxzNTRJb1ZmWkpoWUs1cEk2QUZ5bnNZNWY1djdGUlpDdmtFY1JxU0ZSMnJRMFdUQUhEdl9mYTZkZVJ5dy1pamNLOUdUUmlwckl5R3V6UjBsazNBcTBsNmxnWmNUbXhqc0FuTzdXdF9wRURRd0tjRGdLeGVGZjQ0ZjdvZw?oc=5",
+     "vremya": "2026-12-29T12:28Z"
     }
    ]
   },
@@ -438,6 +431,33 @@
    ]
   },
   {
+   "tema": "Ronda de consultas de investidura con el rey, en directo: el rey recibe a Abascal en Zarzuela - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-29T07:10Z",
+   "poslednee": "2026-12-29T10:09Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Ronda de consultas de investidura con el rey, en directo: turno de Vox, PSOE y PP en la segunda jornada - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
+     "vremya": "2026-12-29T07:10Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Ronda de consultas de investidura con el rey, en directo: el rey recibe a Abascal en Zarzuela - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
+     "vremya": "2026-12-29T10:09Z"
+    }
+   ]
+  },
+  {
    "tema": "El arte que no pidió permiso. Arte urbano en Zaragoza - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
@@ -594,33 +614,6 @@
      "zagolovok": "De Ceuta a las elecciones, las desinformación en 2026 - EFE Verifica",
      "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IQWdQeUJ1aEF2aXY3RThKYl90OGo3QnRiZkVGYkZpQjI0cVlObXBaQm52WlhFQ0lGbEFIT0piUkFsQk9pRWUzYkJFRnVIdVY0UWpaeXM3SzNyLTRJYm52eXRMd0xYOXh1RS1VaS1jSk1CenJJOHRwenp1RVFUbVU?oc=5",
      "vremya": "2026-12-29T07:44Z"
-    }
-   ]
-  },
-  {
-   "tema": "Las dos Españas en Nochevieja: una despedirá el año inmersa en lluvias, nieblas y heladas... y la otra con una temperatura de 20 grados",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-29T06:17Z",
-   "poslednee": "2026-12-29T06:17Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/las-dos-espanas-nochevieja-una-despedira-ano-inmersa-lluvias-nieblas-heladas-otra-con-una-temperatura-20-grados_7078396_0.html",
-    "https://www.20minutos.es/nacional/las-dos-espanas-nochevieja-una-despedira-ano-inmersa-lluvias-nieblas-heladas-otra-con-una-temperatura-20-grados_7078396_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Dos Españas en Nochevieja: una dejará el año inmersa en lluvias, nieblas y heladas... y la otra con 20 grados",
-     "ssylka": "https://www.20minutos.es/nacional/las-dos-espanas-nochevieja-una-despedira-ano-inmersa-lluvias-nieblas-heladas-otra-con-una-temperatura-20-grados_7078396_0.html",
-     "vremya": "2026-12-29T06:17Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Las dos Españas en Nochevieja: una despedirá el año inmersa en lluvias, nieblas y heladas... y la otra con una temperatura de 20 grados",
-     "ssylka": "https://www.20minutos.es/nacional/las-dos-espanas-nochevieja-una-despedira-ano-inmersa-lluvias-nieblas-heladas-otra-con-una-temperatura-20-grados_7078396_0.html",
-     "vremya": "2026-12-29T06:17Z"
     }
    ]
   }
