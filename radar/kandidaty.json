@@ -1,364 +1,80 @@
 {
- "obnovleno": "2026-12-28T21:45Z",
+ "obnovleno": "2026-12-29T07:11Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 5 свежих",
-  "RTVE: 0 подходящих из 100 свежих",
-  "El País: 0 подходящих из 4 свежих",
-  "El Mundo: 2 подходящих из 6 свежих",
-  "20minutos: 0 подходящих из 13 свежих",
-  "Europa Press: 0 подходящих из 3 свежих",
+  "EFE: 1 подходящих из 12 свежих",
+  "RTVE: 1 подходящих из 79 свежих",
+  "El País: 0 подходящих из 6 свежих",
+  "El Mundo: 0 подходящих из 1 свежих",
+  "20minutos: 2 подходящих из 24 свежих",
+  "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "UPN y CC piden que se reconsidere el recorte de subvenciones a los grupos del Congreso - EFE - Agencia de noticias",
-   "izdaniy": 2,
+   "tema": "El rey cierra con Abascal, Armengol y Feijóo la ronda de consultas previa a la investidura - EFE - Agencia de noticias",
+   "izdaniy": 1,
    "izdaniya": [
-    "EFE",
-    "Europa Press"
+    "EFE"
    ],
-   "pervoe": "2026-12-28T17:20Z",
-   "poslednee": "2026-12-28T19:29Z",
+   "pervoe": "2026-12-29T06:18Z",
+   "poslednee": "2026-12-29T06:18Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-partidos-minoritarios-denuncian-rey-recorte-asignacion-grupos-congreso-planean-pp-vox-20261228182029.html",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdk9fejhNdXJWSGVSaHpLQk1BQTBJek9RRXRZME1qZXNUMTJEUWRPUXZiaGtUOUExdlNSU0tlb0dKV0szc1duaEhFaWpvUlB2TkM4TDF1Z0IxY044Q2cyQ1R5WkdsclFQN2JscEp1S3hoX3BBWmVNSFJXMWpxZWVuWnhtbkROQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5"
    ],
    "zametki": [
     {
-     "izd": "Europa Press",
-     "zagolovok": "Partidos minoritarios denuncian ante el Rey del recorte en la asignación a los grupos del Congreso que planean PP y Vox",
-     "ssylka": "https://www.europapress.es/nacional/noticia-partidos-minoritarios-denuncian-rey-recorte-asignacion-grupos-congreso-planean-pp-vox-20261228182029.html",
-     "vremya": "2026-12-28T17:20Z"
-    },
-    {
      "izd": "EFE",
-     "zagolovok": "UPN y CC piden que se reconsidere el recorte de subvenciones a los grupos del Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdk9fejhNdXJWSGVSaHpLQk1BQTBJek9RRXRZME1qZXNUMTJEUWRPUXZiaGtUOUExdlNSU0tlb0dKV0szc1duaEhFaWpvUlB2TkM4TDF1Z0IxY044Q2cyQ1R5WkdsclFQN2JscEp1S3hoX3BBWmVNSFJXMWpxZWVuWnhtbkROQQ?oc=5",
-     "vremya": "2026-12-28T19:29Z"
+     "zagolovok": "El rey cierra con Abascal, Armengol y Feijóo la ronda de consultas previa a la investidura - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5",
+     "vremya": "2026-12-29T06:18Z"
     }
    ]
   },
   {
-   "tema": "El ataque de Estados Unidos a Cuba provoca otro choque de poder entre Trump y el Congreso - EFE - Agencia de noticias",
-   "izdaniy": 2,
+   "tema": "Las dos Españas en Nochevieja: una despedirá el año inmersa en lluvias, nieblas y heladas... y la otra con una temperatura de 20 grados",
+   "izdaniy": 1,
    "izdaniya": [
-    "20minutos",
-    "EFE"
+    "20minutos"
    ],
-   "pervoe": "2026-12-28T15:52Z",
-   "poslednee": "2026-12-28T18:42Z",
+   "pervoe": "2026-12-29T06:17Z",
+   "poslednee": "2026-12-29T06:17Z",
    "ssylki": [
-    "https://www.20minutos.es/internacional/lider-democrata-senado-acusa-trump-hacer-guerra-por-capricho-atacar-cuba-sin-informar-congreso_7078409_0.html",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb2dPTkswbEc2Y3hIUG9kcWpWb0RuWHNaMnJ2d1F5YmNBTXNBNGZZS3FDYWpoVEV2Y0s4ZGUzaE5DMlZ2Nk9OYnRYenl6alNoYWVBT3F0dlVNNGlOZmxRYW1CeEk4MU1xU3Y3MG1ub0ZaZzNRNWxqdzVFaHE3Q3hET2tPX3BfVkpkc2RFeHc5aFdTS3dCZWIzem1n?oc=5"
+    "https://www.20minutos.es/nacional/las-dos-espanas-nochevieja-una-despedira-ano-inmersa-lluvias-nieblas-heladas-otra-con-una-temperatura-20-grados_7078396_0.html",
+    "https://www.20minutos.es/nacional/las-dos-espanas-nochevieja-una-despedira-ano-inmersa-lluvias-nieblas-heladas-otra-con-una-temperatura-20-grados_7078396_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
-     "zagolovok": "El líder demócrata en el Senado acusa a Trump de \"hacer la guerra por capricho\" y atacar Cuba sin informar al Congreso",
-     "ssylka": "https://www.20minutos.es/internacional/lider-democrata-senado-acusa-trump-hacer-guerra-por-capricho-atacar-cuba-sin-informar-congreso_7078409_0.html",
-     "vremya": "2026-12-28T15:52Z"
+     "zagolovok": "Dos Españas en Nochevieja: una dejará el año inmersa en lluvias, nieblas y heladas... y la otra con 20 grados",
+     "ssylka": "https://www.20minutos.es/nacional/las-dos-espanas-nochevieja-una-despedira-ano-inmersa-lluvias-nieblas-heladas-otra-con-una-temperatura-20-grados_7078396_0.html",
+     "vremya": "2026-12-29T06:17Z"
     },
     {
-     "izd": "EFE",
-     "zagolovok": "El ataque de Estados Unidos a Cuba provoca otro choque de poder entre Trump y el Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb2dPTkswbEc2Y3hIUG9kcWpWb0RuWHNaMnJ2d1F5YmNBTXNBNGZZS3FDYWpoVEV2Y0s4ZGUzaE5DMlZ2Nk9OYnRYenl6alNoYWVBT3F0dlVNNGlOZmxRYW1CeEk4MU1xU3Y3MG1ub0ZaZzNRNWxqdzVFaHE3Q3hET2tPX3BfVkpkc2RFeHc5aFdTS3dCZWIzem1n?oc=5",
-     "vremya": "2026-12-28T18:42Z"
+     "izd": "20minutos",
+     "zagolovok": "Las dos Españas en Nochevieja: una despedirá el año inmersa en lluvias, nieblas y heladas... y la otra con una temperatura de 20 grados",
+     "ssylka": "https://www.20minutos.es/nacional/las-dos-espanas-nochevieja-una-despedira-ano-inmersa-lluvias-nieblas-heladas-otra-con-una-temperatura-20-grados_7078396_0.html",
+     "vremya": "2026-12-29T06:17Z"
     }
    ]
   },
   {
-   "tema": "El comentado pin que ha llevado Ada Colau en la ronda de consultas con el rey Felipe VI para formar gobierno: \"Qué falta de respeto...\"",
-   "izdaniy": 2,
+   "tema": "Resultados Elecciones Generales 2016 al Congreso en Vicálvaro - RTVE.es - RTVE.es",
+   "izdaniy": 1,
    "izdaniya": [
-    "20minutos",
     "RTVE"
    ],
-   "pervoe": "2026-12-28T17:33Z",
-   "poslednee": "2026-12-28T17:48Z",
+   "pervoe": "2026-12-29T05:46Z",
+   "poslednee": "2026-12-29T05:46Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMixwJBVV95cUxOcDZvQTdRcVB5UTkyQjhienZKSTQza1M3eEs0dnNYM3V6WEdKdE1HMFB0YWJrZWo3ZEMxRWFMS0RSSVZ2ZmlzUzV0SU95cjBzd2ZZWkJUS2VmazZ3QmpSY1BsNktwY0hmWlYxd1pfc3luaFNBSm9waUJJZ0tzbzkyS2NpQ0tzTmF3NElvbG5iWEpKbURBUFJGeGxzbWdaOGR0aWdsN1ZCaUVNWWx0eUJzbTRPZGFvVnRxVW9ZUXAyTUN2Wlo5S2xRYjRlODVUU0pYV3pUQlV0QXZXNmdSR3g1M2Q1ekNIbjBiaUJnWjRnWEY1UlhwTkRlOWRVRVpKdXRRam1xUnh0WXZ5R0Z6Qk9GN0NwSzZYeGJZSkNueUlNYTFpX3RjZ3JvdkdtQUhDUFdnZjFfVTJRdlppQ2JYQ1VleWZUOGZyN28?oc=5",
-    "https://www.20minutos.es/nacional/comentado-pin-que-ha-llevado-ada-colau-ronda-consultas-con-rey-felipe-vi-para-formar-gobierno-que-falta-respeto_7078479_0.html"
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNGUybUZMWVd4VkozTDFTanR4UE9UdmdFYklCU0ZwTnFmSTJ1ZzRWdXZjMXAxS0VodHd6bWltWlc4UVBvaS0xenpfMXpXSFVDcmo5bkY1Y0l3WHQ5WEJibmhZYjJDbWZtZEdWUWQyazhIQ2FKNk5VZlpKOE4wWk00MWRiUzkwclp0aVhPVmFiTQ?oc=5"
    ],
    "zametki": [
     {
      "izd": "RTVE",
-     "zagolovok": "🔸El rey Felipe VI ha iniciado hoy la ronda de consultas con los partidos con representación parlamentaria antes de proponer un candidato a la Presidencia del Gobierno. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOcDZvQTdRcVB5UTkyQjhienZKSTQza1M3eEs0dnNYM3V6WEdKdE1HMFB0YWJrZWo3ZEMxRWFMS0RSSVZ2ZmlzUzV0SU95cjBzd2ZZWkJUS2VmazZ3QmpSY1BsNktwY0hmWlYxd1pfc3luaFNBSm9waUJJZ0tzbzkyS2NpQ0tzTmF3NElvbG5iWEpKbURBUFJGeGxzbWdaOGR0aWdsN1ZCaUVNWWx0eUJzbTRPZGFvVnRxVW9ZUXAyTUN2Wlo5S2xRYjRlODVUU0pYV3pUQlV0QXZXNmdSR3g1M2Q1ekNIbjBiaUJnWjRnWEY1UlhwTkRlOWRVRVpKdXRRam1xUnh0WXZ5R0Z6Qk9GN0NwSzZYeGJZSkNueUlNYTFpX3RjZ3JvdkdtQUhDUFdnZjFfVTJRdlppQ2JYQ1VleWZUOGZyN28?oc=5",
-     "vremya": "2026-12-28T17:33Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El comentado pin que ha llevado Ada Colau en la ronda de consultas con el rey Felipe VI para formar gobierno: \"Qué falta de respeto...\"",
-     "ssylka": "https://www.20minutos.es/nacional/comentado-pin-que-ha-llevado-ada-colau-ronda-consultas-con-rey-felipe-vi-para-formar-gobierno-que-falta-respeto_7078479_0.html",
-     "vremya": "2026-12-28T17:48Z"
-    }
-   ]
-  },
-  {
-   "tema": "Feijóo sólo amarra por ahora el voto de UPN: el PNV rechaza apoyar un Gobierno que dependa de Vox y CC pone condiciones",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-28T20:16Z",
-   "poslednee": "2026-12-28T20:16Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/28/6b324dfae85eceb02a8b458e.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Feijóo sólo amarra por ahora el voto de UPN: el PNV rechaza apoyar un Gobierno que dependa de Vox y CC pone condiciones",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/28/6b324dfae85eceb02a8b458e.html",
-     "vremya": "2026-12-28T20:16Z"
-    }
-   ]
-  },
-  {
-   "tema": "Las fuerzas de izquierdas y el PNV trasladan al Rey su temor a un Gobierno con Vox",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-28T19:43Z",
-   "poslednee": "2026-12-28T19:43Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-28/las-fuerzas-de-izquierdas-y-el-pnv-trasladan-al-rey-su-temor-a-un-gobierno-con-vox.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Las fuerzas de izquierdas y el PNV trasladan al Rey su temor a un Gobierno con Vox",
-     "ssylka": "https://elpais.com/espana/2026-12-28/las-fuerzas-de-izquierdas-y-el-pnv-trasladan-al-rey-su-temor-a-un-gobierno-con-vox.html",
-     "vremya": "2026-12-28T19:43Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Rey cierra este martes las consultas para la investidura con Feijóo, al que se prevé que designe como candidato",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-28T19:42Z",
-   "poslednee": "2026-12-28T19:42Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-rey-cierra-martes-consultas-investidura-feijoo-preve-designe-candidato-20261228204204.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Rey cierra este martes las consultas para la investidura con Feijóo, al que se prevé que designe como candidato",
-     "ssylka": "https://www.europapress.es/nacional/noticia-rey-cierra-martes-consultas-investidura-feijoo-preve-designe-candidato-20261228204204.html",
-     "vremya": "2026-12-28T19:42Z"
-    }
-   ]
-  },
-  {
-   "tema": "Comprobar Bonoloto: resultados de hoy, lunes 28 de diciembre de 2026",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-28T19:00Z",
-   "poslednee": "2026-12-28T19:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-lunes-28-diciembre-2026_7078497_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Comprobar Bonoloto: resultados de hoy, lunes 28 de diciembre de 2026",
-     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-lunes-28-diciembre-2026_7078497_0.html",
-     "vremya": "2026-12-28T19:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Última hora de la actualidad política, en directo | Ada Colau (Frente Amplio) trasladan al Rey su negativa a un Gobierno del PP con Vox por ser este una “amenaza para la democracia”",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-28T18:57Z",
-   "poslednee": "2026-12-28T18:57Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Ada Colau (Frente Amplio) trasladan al Rey su negativa a un Gobierno del PP con Vox por ser este una “amenaza para la democracia”",
-     "ssylka": "https://elpais.com/espana/2026-12-28/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-28T18:57Z"
-    }
-   ]
-  },
-  {
-   "tema": "La niebla pone mañana en riesgo a 4 provincias y serán densas en la meseta norte, depresiones del nordeste y Galicia",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-28T17:57Z",
-   "poslednee": "2026-12-28T17:57Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/28/6b32a2fafc6c832c238b459e.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La niebla pone mañana en riesgo a 4 provincias y serán densas en la meseta norte, depresiones del nordeste y Galicia",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/28/6b32a2fafc6c832c238b459e.html",
-     "vremya": "2026-12-28T17:57Z"
-    }
-   ]
-  },
-  {
-   "tema": "Compromís desvela que el Rey entiende su petición de que no se revierta el uso de lenguas cooficiales en el Congreso",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-28T17:47Z",
-   "poslednee": "2026-12-28T17:47Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-compromis-desvela-rey-entiende-peticion-no-revierta-uso-lenguas-cooficiales-congreso-20261228184744.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Compromís desvela que el Rey entiende su petición de que no se revierta el uso de lenguas cooficiales en el Congreso",
-     "ssylka": "https://www.europapress.es/nacional/noticia-compromis-desvela-rey-entiende-peticion-no-revierta-uso-lenguas-cooficiales-congreso-20261228184744.html",
-     "vremya": "2026-12-28T17:47Z"
-    }
-   ]
-  },
-  {
-   "tema": "Miles de docentes madrileños en huelga despiden el año con una cabalgata: “La lucha por la educación pública no descansa ni en vacaciones”",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-28T17:45Z",
-   "poslednee": "2026-12-28T17:45Z",
-   "ssylki": [
-    "https://elpais.com/educacion/2026-12-28/los-docentes-madrilenos-en-huelga-despiden-el-ano-con-una-cabalgata-la-lucha-por-la-educacion-publica-no-descansa-ni-en-vacaciones.html",
-    "https://elpais.com/educacion/2026-12-28/los-docentes-madrilenos-en-huelga-despiden-el-ano-con-una-cabalgata-la-lucha-por-la-educacion-publica-no-descansa-ni-en-vacaciones.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Los docentes madrileños en huelga despiden el año con una cabalgata: “La lucha por la educación pública no descansa ni en vacaciones”",
-     "ssylka": "https://elpais.com/educacion/2026-12-28/los-docentes-madrilenos-en-huelga-despiden-el-ano-con-una-cabalgata-la-lucha-por-la-educacion-publica-no-descansa-ni-en-vacaciones.html",
-     "vremya": "2026-12-28T17:45Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Miles de docentes madrileños en huelga despiden el año con una cabalgata: “La lucha por la educación pública no descansa ni en vacaciones”",
-     "ssylka": "https://elpais.com/educacion/2026-12-28/los-docentes-madrilenos-en-huelga-despiden-el-ano-con-una-cabalgata-la-lucha-por-la-educacion-publica-no-descansa-ni-en-vacaciones.html",
-     "vremya": "2026-12-28T17:45Z"
-    }
-   ]
-  },
-  {
-   "tema": "Las fuerzas minoritarias dan la espalda a Feijóo en su investidura mientras CC condiciona su voto a la política migratoria",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-28T17:42Z",
-   "poslednee": "2026-12-28T17:42Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/las-fuerzas-minoritarias-dan-espalda-feijoo-su-investidura-mientras-cc-condiciona-su-voto-politica-migratoria_7078384_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Las fuerzas minoritarias dan la espalda a Feijóo en su investidura mientras CC condiciona su voto a la política migratoria",
-     "ssylka": "https://www.20minutos.es/nacional/las-fuerzas-minoritarias-dan-espalda-feijoo-su-investidura-mientras-cc-condiciona-su-voto-politica-migratoria_7078384_0.html",
-     "vremya": "2026-12-28T17:42Z"
-    }
-   ]
-  },
-  {
-   "tema": "Niebla densa el martes en el norte peninsular y viento fuerte en Estrecho, Ampurdán y Ebro - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-28T17:06Z",
-   "poslednee": "2026-12-28T17:06Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zNUZwUlpYZkxBOTk5Tl9LeFVtQjQ0SXZMc2IxRDNWYUY0d0F4cnhKeWEyYlk5Q2pLSVpLRlRyczVrenBTbTdkbUdIMzd6ZzBrSzBHSzcxT0dGMFU5eFlyM1pQX0FURG1tTk5DQnJKQjVWb01ZaFFaZ3Jaa0g?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Niebla densa el martes en el norte peninsular y viento fuerte en Estrecho, Ampurdán y Ebro - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zNUZwUlpYZkxBOTk5Tl9LeFVtQjQ0SXZMc2IxRDNWYUY0d0F4cnhKeWEyYlk5Q2pLSVpLRlRyczVrenBTbTdkbUdIMzd6ZzBrSzBHSzcxT0dGMFU5eFlyM1pQX0FURG1tTk5DQnJKQjVWb01ZaFFaZ3Jaa0g?oc=5",
-     "vremya": "2026-12-28T17:06Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Supremo ordena a Yoigo y Telefónica a emitir la factura en papel salvo permiso expreso de los clientes",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-28T16:35Z",
-   "poslednee": "2026-12-28T16:35Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/supremo-ordena-telefonica-yoigo-emitir-factura-papel-salvo-permiso-expreso-los-clientes_7078421_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Supremo ordena a Yoigo y Telefónica a emitir la factura en papel salvo permiso expreso de los clientes",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/supremo-ordena-telefonica-yoigo-emitir-factura-papel-salvo-permiso-expreso-los-clientes_7078421_0.html",
-     "vremya": "2026-12-28T16:35Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Junta de Andalucía eleva hasta los cuatro millones las ayudas para el transporte escolar individualizado",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-28T16:27Z",
-   "poslednee": "2026-12-28T16:27Z",
-   "ssylki": [
-    "https://www.20minutos.es/andalucia/junta-andalucia-aumenta-hasta-los-cuatro-millones-euros-las-ayudas-transporte-escolar-individualizado_7078438_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La Junta de Andalucía eleva hasta los cuatro millones las ayudas para el transporte escolar individualizado",
-     "ssylka": "https://www.20minutos.es/andalucia/junta-andalucia-aumenta-hasta-los-cuatro-millones-euros-las-ayudas-transporte-escolar-individualizado_7078438_0.html",
-     "vremya": "2026-12-28T16:27Z"
-    }
-   ]
-  },
-  {
-   "tema": "Al menos dos muertos y una decena de desaparecidos tras el derrumbe de un edificio de viviendas en el oeste de Alemania",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-28T15:56Z",
-   "poslednee": "2026-12-28T15:56Z",
-   "ssylki": [
-    "https://elpais.com/internacional/2026-12-28/varios-desaparecidos-tras-el-colapso-de-un-edificio-residencial-en-leverkusen.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Al menos dos muertos y una decena de desaparecidos tras el derrumbe de un edificio de viviendas en el oeste de Alemania",
-     "ssylka": "https://elpais.com/internacional/2026-12-28/varios-desaparecidos-tras-el-colapso-de-un-edificio-residencial-en-leverkusen.html",
-     "vremya": "2026-12-28T15:56Z"
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Vicálvaro - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNGUybUZMWVd4VkozTDFTanR4UE9UdmdFYklCU0ZwTnFmSTJ1ZzRWdXZjMXAxS0VodHd6bWltWlc4UVBvaS0xenpfMXpXSFVDcmo5bkY1Y0l3WHQ5WEJibmhZYjJDbWZtZEdWUWQyazhIQ2FKNk5VZlpKOE4wWk00MWRiUzkwclp0aVhPVmFiTQ?oc=5",
+     "vremya": "2026-12-29T05:46Z"
     }
    ]
   }
