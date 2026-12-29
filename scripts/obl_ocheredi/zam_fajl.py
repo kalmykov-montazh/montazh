@@ -55,6 +55,7 @@ def odin(n):
     for i,it in P:
         t=it['draft']['target']['targetType'];m=(it['draft']['content'].get('mediaUrls') or [''])[0]
         if '.mp4' not in m: continue
+        if t=='tiktok' and R('lsf',Q+d+'/тикток.mp4').stdout.strip(): print(n,'TikTok не трогаю, там своя копия без юристов: удалить тикток.json и тикток.mp4, пересобрать (scripts/tiktok_kopiya/README.md)');continue
         v=ves(m)
         if not novyj and (v==sb or (t=='bluesky' and sb>95<<20)): continue
         if t=='bluesky' and sb>95<<20:
