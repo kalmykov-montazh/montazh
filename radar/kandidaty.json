@@ -1,46 +1,39 @@
 {
- "obnovleno": "2026-12-29T20:41Z",
+ "obnovleno": "2026-12-29T21:01Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 10 свежих",
-  "RTVE: 2 подходящих из 62 свежих",
-  "El País: 1 подходящих из 10 свежих",
+  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "EFE: 0 подходящих из 0 свежих",
+  "RTVE: 2 подходящих из 60 свежих",
+  "El País: 1 подходящих из 9 свежих",
   "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 1 подходящих из 17 свежих",
+  "20minutos: 1 подходящих из 12 свежих",
   "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
    "tema": "Ronda de consultas de investidura con el rey, en directo: Feijóo se someterá a la investidura el 12 y 13 de enero - RTVE.es",
-   "izdaniy": 6,
+   "izdaniy": 5,
    "izdaniya": [
-    "EFE",
     "El Mundo",
     "El País",
     "Europa Press",
     "Expansión",
     "RTVE"
    ],
-   "pervoe": "2026-12-29T14:48Z",
+   "pervoe": "2026-12-29T15:52Z",
    "poslednee": "2026-12-29T19:57Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5",
     "https://www.elmundo.es/espana/2026/12/29/6b33bbaee85ece254e8b4578.html",
     "https://www.expansion.com/economia/politica/2026/12/29/feijoo-plantea-investidura-semana-11-enero-abrira-ronda-partidos-puerta-abierta.html",
     "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://www.europapress.es/nacional/noticia-alvarez-toledo-fija-debate-investidura-feijoo-dias-12-13-enero-20261229170431.html",
     "https://www.europapress.es/nacional/noticia-alvarez-toledo-fija-debate-investidura-feijoo-dias-12-13-enero-20261229170431.html",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVE9vT1RNaWxBdVk3M0dhNWxzNTRJb1ZmWkpoWUs1cEk2QUZ5bnNZNWY1djdGUlpDdmtFY1JxU0ZSMnJRMFdUQUhEdl9mYTZkZVJ5dy1pamNLOUdUUmlwckl5R3V6UjBsazNBcTBsNmxnWmNUbXhqc0FuTzdXdF9wRURRd0tjRGdLeGVGZjQ0ZjdvZw?oc=5"
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El rey propone a Feijóo candidato a la investidura como presidente del Gobierno - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5",
-     "vremya": "2026-12-29T14:48Z"
-    },
     {
      "izd": "El Mundo",
      "zagolovok": "Feijóo se someterá a la investidura el 12 y 13 de enero y aboga por que Vox entre en el Gobierno",
@@ -76,30 +69,6 @@
      "zagolovok": "Álvarez de Toledo convoca el debate de investidura de Feijóo para el 12 y 13 de enero",
      "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-fija-debate-investidura-feijoo-dias-12-13-enero-20261229170431.html",
      "vremya": "2026-12-29T16:04Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Armengol traslada al rey que no apoyará un gobierno «retrógrado» - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVE9vT1RNaWxBdVk3M0dhNWxzNTRJb1ZmWkpoWUs1cEk2QUZ5bnNZNWY1djdGUlpDdmtFY1JxU0ZSMnJRMFdUQUhEdl9mYTZkZVJ5dy1pamNLOUdUUmlwckl5R3V6UjBsazNBcTBsNmxnWmNUbXhqc0FuTzdXdF9wRURRd0tjRGdLeGVGZjQ0ZjdvZw?oc=5",
-     "vremya": "2026-12-29T17:34Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Cuba manda al Gobierno colombiano \"al basurero de la historia\" tras justificar el ataque de EE.UU. - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeUV2NTNlMXdGOGtIejg3cVkyYTNac3JRcWo1Qnhpa282N20zYWNxbDlpUmJZYTZ1cWVUYXk1S3VfQ2tWTUFWRXVnRGhFbzRaVzhyY201WmNZeUZPaW5iWlVxcGNQQ3E2d2hhY1VIVTE5dFhLNVJ6aHR4Vm52dHcyWmZCY2Uxdw?oc=5",
-     "vremya": "2026-12-29T17:42Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Cuba niega tener armas para atacar EE.UU. ante la ONU en medio de condenas al ataque contra la isla - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNnpyQ1JZanR1TUllZkVnVkNZN2ltbDBwbnI4ZlFhLXpqdTIyWU1OWEpXclRfYWw4MmswLU1TVzkxR3Rndk41TVAzMUd0b0xwVVBZb2I1RVFQam5GZUdfTXNtMTNabXZrNXdyVDhvZk82ZktqZ0dNek1ERmoyUDZrMWY0bXlQeWM?oc=5",
-     "vremya": "2026-12-29T18:52Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Cuba niega tener armas para atacar a EE.UU. ante la ONU en medio de condenas al ataque contra la isla - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNnpyQ1JZanR1TUllZkVnVkNZN2ltbDBwbnI4ZlFhLXpqdTIyWU1OWEpXclRfYWw4MmswLU1TVzkxR3Rndk41TVAzMUd0b0xwVVBZb2I1RVFQam5GZUdfTXNtMTNabXZrNXdyVDhvZk82ZktqZ0dNek1ERmoyUDZrMWY0bXlQeWM?oc=5",
-     "vremya": "2026-12-29T19:45Z"
     },
     {
      "izd": "RTVE",
@@ -153,41 +122,6 @@
    ]
   },
   {
-   "tema": "Bildu dice que le \"llena de orgullo y satisfacción\" que Feijóo les excluya de los contactos previos a la investidura",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-29T15:00Z",
-   "poslednee": "2026-12-29T19:01Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html",
-    "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html",
-    "https://www.europapress.es/nacional/noticia-bildu-dice-le-llena-orgullo-satisfaccion-feijoo-les-excluya-contactos-previos-investidura-20261229200125.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Feijóo afirma que su \"prioridad\" es gobernar con Vox y que hablará con todos antes de la investidura menos con Bildu",
-     "ssylka": "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html",
-     "vremya": "2026-12-29T15:00Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Feijóo dice que su \"prioridad\" es gobernar con Vox y que hablará con todos los partidos antes de la investidura menos con Bildu",
-     "ssylka": "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html",
-     "vremya": "2026-12-29T15:00Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Bildu dice que le \"llena de orgullo y satisfacción\" que Feijóo les excluya de los contactos previos a la investidura",
-     "ssylka": "https://www.europapress.es/nacional/noticia-bildu-dice-le-llena-orgullo-satisfaccion-feijoo-les-excluya-contactos-previos-investidura-20261229200125.html",
-     "vremya": "2026-12-29T19:01Z"
-    }
-   ]
-  },
-  {
    "tema": "Fallece un hombre de 63 años en el incendio de una vivienda en Avilés - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
@@ -216,30 +150,103 @@
    ]
   },
   {
-   "tema": "Consumo eleva la alerta sobre semillas tóxicas a 20 marcas de sazonadores con pimientas",
-   "izdaniy": 2,
+   "tema": "El Gobierno cubano aumenta la vigilancia domiciliaria y las detenciones de activistas y opositores tras el ataque de Estados Unidos",
+   "izdaniy": 1,
    "izdaniya": [
-    "EFE",
-    "El Mundo"
+    "El País"
    ],
-   "pervoe": "2026-12-29T14:45Z",
-   "poslednee": "2026-12-29T14:59Z",
+   "pervoe": "2026-12-29T20:32Z",
+   "poslednee": "2026-12-29T20:32Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTGEtblhvOExmRHhGVXR4ZUdwRkwwaWx2QnJ5aVFEYi1ab3Z0QlNzZkRZM1RlNGMxdlc3WVJXeHpjNmpzQnp1VUdrVWNJU2tUdmpzcUhZcldjYmlpeG1KRlA1OTA4OWt4SldxX3VZUlZtQXFTWWVWeGtNdDFMWmlRNExB?oc=5",
-    "https://www.elmundo.es/salud/2026/12/29/6b33c6dee85ecea3398b459e.html"
+    "https://elpais.com/america/2026-12-29/el-gobierno-cubano-aumenta-la-vigilancia-domiciliaria-y-las-detenciones-de-activistas-y-opositores-tras-el-ataque-de-estados-unidos.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Gobierno cubano aumenta la vigilancia domiciliaria y las detenciones de activistas y opositores tras el ataque de Estados Unidos",
+     "ssylka": "https://elpais.com/america/2026-12-29/el-gobierno-cubano-aumenta-la-vigilancia-domiciliaria-y-las-detenciones-de-activistas-y-opositores-tras-el-ataque-de-estados-unidos.html",
+     "vremya": "2026-12-29T20:32Z"
+    }
+   ]
+  },
+  {
+   "tema": "Marta Peñate responde a las críticas por opinar sobre la vivienda: \"¿No puedo decir nada porque tengo dinero?\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-29T20:29Z",
+   "poslednee": "2026-12-29T20:29Z",
+   "ssylki": [
+    "https://www.20minutos.es/gente/marta-penate-responde-las-criticas-por-opinar-sobre-precio-vivienda-no-me-puedo-quejar-porque-tengo-dinero_7078895_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Marta Peñate responde a las críticas por opinar sobre la vivienda: \"¿No puedo decir nada porque tengo dinero?\"",
+     "ssylka": "https://www.20minutos.es/gente/marta-penate-responde-las-criticas-por-opinar-sobre-precio-vivienda-no-me-puedo-quejar-porque-tengo-dinero_7078895_0.html",
+     "vremya": "2026-12-29T20:29Z"
+    }
+   ]
+  },
+  {
+   "tema": "Cuba niega tener armas para atacar a EE.UU. ante la ONU en medio de condenas al ataque contra la isla - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-29T17:34Z",
+   "poslednee": "2026-12-29T19:45Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVE9vT1RNaWxBdVk3M0dhNWxzNTRJb1ZmWkpoWUs1cEk2QUZ5bnNZNWY1djdGUlpDdmtFY1JxU0ZSMnJRMFdUQUhEdl9mYTZkZVJ5dy1pamNLOUdUUmlwckl5R3V6UjBsazNBcTBsNmxnWmNUbXhqc0FuTzdXdF9wRURRd0tjRGdLeGVGZjQ0ZjdvZw?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeUV2NTNlMXdGOGtIejg3cVkyYTNac3JRcWo1Qnhpa282N20zYWNxbDlpUmJZYTZ1cWVUYXk1S3VfQ2tWTUFWRXVnRGhFbzRaVzhyY201WmNZeUZPaW5iWlVxcGNQQ3E2d2hhY1VIVTE5dFhLNVJ6aHR4Vm52dHcyWmZCY2Uxdw?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNnpyQ1JZanR1TUllZkVnVkNZN2ltbDBwbnI4ZlFhLXpqdTIyWU1OWEpXclRfYWw4MmswLU1TVzkxR3Rndk41TVAzMUd0b0xwVVBZb2I1RVFQam5GZUdfTXNtMTNabXZrNXdyVDhvZk82ZktqZ0dNek1ERmoyUDZrMWY0bXlQeWM?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNnpyQ1JZanR1TUllZkVnVkNZN2ltbDBwbnI4ZlFhLXpqdTIyWU1OWEpXclRfYWw4MmswLU1TVzkxR3Rndk41TVAzMUd0b0xwVVBZb2I1RVFQam5GZUdfTXNtMTNabXZrNXdyVDhvZk82ZktqZ0dNek1ERmoyUDZrMWY0bXlQeWM?oc=5"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "Consumo amplía la alerta sobre semillas tóxicas a 20 marcas de sazonadores con pimientas - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTGEtblhvOExmRHhGVXR4ZUdwRkwwaWx2QnJ5aVFEYi1ab3Z0QlNzZkRZM1RlNGMxdlc3WVJXeHpjNmpzQnp1VUdrVWNJU2tUdmpzcUhZcldjYmlpeG1KRlA1OTA4OWt4SldxX3VZUlZtQXFTWWVWeGtNdDFMWmlRNExB?oc=5",
-     "vremya": "2026-12-29T14:45Z"
+     "zagolovok": "Armengol traslada al rey que no apoyará un gobierno «retrógrado» - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVE9vT1RNaWxBdVk3M0dhNWxzNTRJb1ZmWkpoWUs1cEk2QUZ5bnNZNWY1djdGUlpDdmtFY1JxU0ZSMnJRMFdUQUhEdl9mYTZkZVJ5dy1pamNLOUdUUmlwckl5R3V6UjBsazNBcTBsNmxnWmNUbXhqc0FuTzdXdF9wRURRd0tjRGdLeGVGZjQ0ZjdvZw?oc=5",
+     "vremya": "2026-12-29T17:34Z"
     },
     {
-     "izd": "El Mundo",
-     "zagolovok": "Consumo eleva la alerta sobre semillas tóxicas a 20 marcas de sazonadores con pimientas",
-     "ssylka": "https://www.elmundo.es/salud/2026/12/29/6b33c6dee85ecea3398b459e.html",
-     "vremya": "2026-12-29T14:59Z"
+     "izd": "EFE",
+     "zagolovok": "Cuba manda al Gobierno colombiano \"al basurero de la historia\" tras justificar el ataque de EE.UU. - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeUV2NTNlMXdGOGtIejg3cVkyYTNac3JRcWo1Qnhpa282N20zYWNxbDlpUmJZYTZ1cWVUYXk1S3VfQ2tWTUFWRXVnRGhFbzRaVzhyY201WmNZeUZPaW5iWlVxcGNQQ3E2d2hhY1VIVTE5dFhLNVJ6aHR4Vm52dHcyWmZCY2Uxdw?oc=5",
+     "vremya": "2026-12-29T17:42Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Cuba niega tener armas para atacar EE.UU. ante la ONU en medio de condenas al ataque contra la isla - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNnpyQ1JZanR1TUllZkVnVkNZN2ltbDBwbnI4ZlFhLXpqdTIyWU1OWEpXclRfYWw4MmswLU1TVzkxR3Rndk41TVAzMUd0b0xwVVBZb2I1RVFQam5GZUdfTXNtMTNabXZrNXdyVDhvZk82ZktqZ0dNek1ERmoyUDZrMWY0bXlQeWM?oc=5",
+     "vremya": "2026-12-29T18:52Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Cuba niega tener armas para atacar a EE.UU. ante la ONU en medio de condenas al ataque contra la isla - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNnpyQ1JZanR1TUllZkVnVkNZN2ltbDBwbnI4ZlFhLXpqdTIyWU1OWEpXclRfYWw4MmswLU1TVzkxR3Rndk41TVAzMUd0b0xwVVBZb2I1RVFQam5GZUdfTXNtMTNabXZrNXdyVDhvZk82ZktqZ0dNek1ERmoyUDZrMWY0bXlQeWM?oc=5",
+     "vremya": "2026-12-29T19:45Z"
+    }
+   ]
+  },
+  {
+   "tema": "Bildu dice que le \"llena de orgullo y satisfacción\" que Feijóo les excluya de los contactos previos a la investidura",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-29T19:01Z",
+   "poslednee": "2026-12-29T19:01Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-bildu-dice-le-llena-orgullo-satisfaccion-feijoo-les-excluya-contactos-previos-investidura-20261229200125.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Bildu dice que le \"llena de orgullo y satisfacción\" que Feijóo les excluya de los contactos previos a la investidura",
+     "ssylka": "https://www.europapress.es/nacional/noticia-bildu-dice-le-llena-orgullo-satisfaccion-feijoo-les-excluya-contactos-previos-investidura-20261229200125.html",
+     "vremya": "2026-12-29T19:01Z"
     }
    ]
   },
@@ -535,26 +542,6 @@
      "zagolovok": "Juan Vivas cifra en más de 150.000 las personas que entraron a Ceuta de forma ilegal y arremete contra el Gobierno por \"no hacer todo lo que debía\"",
      "ssylka": "https://www.20minutos.es/ceuta/vivas-cifra-150-000-las-personas-que-entraron-forma-irregular-ceuta-critica-gobierno-por-no-hacer-que-debia_7078781_0.html",
      "vremya": "2026-12-29T15:12Z"
-    }
-   ]
-  },
-  {
-   "tema": "Si te cuesta madrugar, este despertador te puede ayudar bastante a aliviar el sueño mañanero",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-29T15:00Z",
-   "poslednee": "2026-12-29T15:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/ofertas-descuentos/si-te-cuesta-madrugar-este-despertador-te-puede-ayudar-bastante-aliviar-sueno-mananero_7078537_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Si te cuesta madrugar, este despertador te puede ayudar bastante a aliviar el sueño mañanero",
-     "ssylka": "https://www.20minutos.es/ofertas-descuentos/si-te-cuesta-madrugar-este-despertador-te-puede-ayudar-bastante-aliviar-sueno-mananero_7078537_0.html",
-     "vremya": "2026-12-29T15:00Z"
     }
    ]
   }
