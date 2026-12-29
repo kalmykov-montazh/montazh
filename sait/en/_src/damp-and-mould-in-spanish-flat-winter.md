@@ -41,7 +41,7 @@ If your air conditioner has a heating mode, try that first. It usually costs les
 
 ## When you need a dehumidifier
 
-If humidity stays above 60% after airing, get a [dehumidifier](https://www.amazon.es/s?k=deshumidificador&tag=kalmykovgroup-21). Decent home models in 2026 round-ups start at about €109.
+If humidity stays above 60% after airing, get a [dehumidifier](https://www.amazon.es/s?k=deshumidificador&tag=kalmykovgroup-21). Decent home models in 2026 round-ups start at about €109. The official [De'Longhi](/go/osushitel?src=st-en) shop is pricier, with the cheapest unit at €189.90 on 29 December 2026, but delivery and returns are free.
 
 - **Compressor** models use less power and work well in rooms above 15°C
 - **Desiccant** models suit cold rooms but use more electricity

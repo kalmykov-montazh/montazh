@@ -68,6 +68,7 @@ SHOP = [
     ('igry', 'Техника', 'Ключи к компьютерным играм', 'Steam, Epic, GOG со скидками · Fortuna Digital', 'photo-1542751371-adc38448a05e'),
     ('honor', 'Техника', 'Телефоны, ноутбуки и часы HONOR', 'Официальный магазин в Испании', 'photo-1511707171634-5f897ff02aa9'),   # 21.12.2026 Awin
     ('expondo', 'Для бизнеса', 'Оборудование для кафе и мастерской', 'Кухня, инструмент, уборка, мебель для офиса, доставка бесплатная · Expondo', 'photo-1577106263724-2c8e03bfe9cf'),   # 28.12.2026 Webgains 7 %
+    ('delonghi', 'Техника', 'Кофемашины и осушители воздуха', 'Официальный магазин De\'Longhi в Испании', 'photo-1510707577719-ae7c14805e3a'),   # 29.12.2026 Tradedoubler
     ('preply', 'Сервисы', 'Уроки языка онлайн с репетитором', 'Испанский, английский и другие · Preply', 'photo-1543269865-cbf427effbad'),
 ]
 
@@ -116,6 +117,7 @@ SHOP_X = {
     'iberdrola': ('For home', 'Electricity and gas from Iberdrola', 'Sign the contract online in minutes · Iberdrola', 'Para casa', 'Luz y gas de Iberdrola', 'Contrata online en pocos minutos · Iberdrola'),
     'igry': ('Tech', 'PC game keys', 'Steam, Epic, GOG on sale · Fortuna Digital', 'Tecnología', 'Claves de juegos para PC', 'Steam, Epic y GOG en oferta · Fortuna Digital'),
     'honor': ('Tech', 'HONOR phones, laptops and watches', 'Official shop in Spain', 'Tecnología', 'Móviles, portátiles y relojes HONOR', 'Tienda oficial en España'),
+    'delonghi': ('Tech', 'Coffee machines and dehumidifiers', "Official De'Longhi shop in Spain", 'Tecnología', 'Cafeteras y deshumidificadores', "Tienda oficial de De'Longhi en España"),
     'expondo': ('For business', 'Equipment for cafés and workshops', 'Kitchen, tools, cleaning, office furniture, free delivery · Expondo', 'Para tu negocio', 'Equipamiento para hostelería y taller', 'Cocina, herramientas, limpieza y oficina, entrega gratuita · Expondo'),
     'preply': ('Services', 'Online language lessons with a tutor', 'Spanish, English and more · Preply', 'Servicios', 'Clases de idiomas online con profesor', 'Español, inglés y más · Preply'),
     # 11.12.2026: Raisin убран с витрины по слову Евгения, ссылка /go/raisin осталась

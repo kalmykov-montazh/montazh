@@ -23,7 +23,7 @@ PODPISI = {  # ru, uk, en, es: только то, что на снимке
 PRAVILA = [(re.compile(r), f) for r, f in (   # первое совпадение по адресу статьи
     (r'fallas|falyas', 'meriya'),
     (r'christmas-in|navidad-en|rozhdest|new-years-eve|nochevieja|three-kings|reyes|korol|christmas-lights|winter-day|escapadas-navidad|prazdniki', 'katok'),
-    (r'sales|rebajas|rasprod|clothes|(^|-)ropa|odezhd|electronics|tecnologia|tehnik', 'obuv'),
+    (r'cafetera|coffee-machine|kofemashin|sales|rebajas|rasprod|clothes|(^|-)ropa|odezhd|electronics|tecnologia|tehnik', 'obuv'),
     (r'ferry|parom|boat|lodk|navegacion|ferris|borrasca|dana', 'more'),
     (r'airport-to|aeropuerto-de-.*-al|iz-aeroporta|train|(^|-)tren|(^|-)ave-|renfe|cercanias|high-speed|bus(es)?-|autobus', 'avtobus'),
     (r'(^|-)car-|coche|avto|v16|v-16|driving|carnet|voditelsk|prava-v|road|carretera|dgt|puente|long-weekend|na-mashine', 'doroga'),

@@ -188,6 +188,7 @@ ALI = {
 def ali_key(a):
     t = (a.get('slug', '') + ' ' + a.get('title', '')).lower()
     if re.search(r'otklyucheniya|kemping|svet|esim|fonar', t): return 'alitech'
+    if 'kofemashin' in t: return 'alidom'   # 29.12.2026: «mashin» ловило кофемашины и ставило автотовары
     if re.search(r'avto|mayachok|mashin|lodk', t): return 'aliavto'
     if re.search(r'podark|korol|rozhdestv|novyy-god', t): return 'alinovym'
     if a.get('tema', '') in {'Аренда', 'Оренда', 'Быт', 'Покупка'} or re.search(r'kvartir|hozyain|zalog|pereezd|propisk', t): return 'alidom'
@@ -210,6 +211,9 @@ def ali_box(a, lang='ru'):
 # нет темы — по адресу статьи (детерминированно), чтобы в разных статьях стояли разные партнёры. Ключ шапки «partner_box: <ключ>» перебивает выбор.
 # Ссылки — наши /go/<ключ> со счётчиком (sait/functions/go/[key].js)
 PBOX = {
+    # 29.12.2026: De'Longhi ES (Tradedoubler), только сайт и статьи
+    'delonghi': (('☕', "Кофемашины De'Longhi", "В официальном магазине De'Longhi в Испании есть автоматы на зёрнах, рожковые и капсульные кофемашины. Сайт на испанском, доставка бесплатная от 49 €, вернуть покупку можно в течение 30 дней", "Смотреть De'Longhi", "De'Longhi"),
+                 ('☕', "Кавомашини De'Longhi", "В офіційному магазині De'Longhi в Іспанії є автомати на зернах, ріжкові й капсульні кавомашини. Сайт іспанською, доставка безкоштовна від 49 €, повернути покупку можна протягом 30 днів", "Дивитися De'Longhi", "De'Longhi")),
     # 28.12.2026: Expondo ES (Webgains), 7 %
     'expondo': (('🍳', 'Оборудование для кафе, мастерской и салона', 'В магазине Expondo есть столы и техника для кухни, инструмент для мастерской, мебель для офиса и салона. Доставка по Испании бесплатная', 'Смотреть на Expondo', 'Expondo'),
                 ('🍳', 'Обладнання для кафе, майстерні та салону', 'У магазині Expondo є столи й техніка для кухні, інструмент для майстерні, меблі для офісу та салону. Доставка по Іспанії безкоштовна', 'Дивитися на Expondo', 'Expondo')),
@@ -242,6 +246,7 @@ PBOX = {
                 ('🛏', 'Постільна білизна й рушники', 'Квартири в Іспанії здають без постільної білизни, тому її купують одразу після переїзду. Іспанський виробник Resuinsa Home продає білизну, рушники й пледи з доставкою', 'Дивитися Resuinsa Home', 'Resuinsa Home')),
 }
 PBOX_RULES = [
+    (r'kofemashin|kofevark', 'delonghi'),   # 29.12.2026
     (r'(^|-)(kafe|restoran\w*|kofeyn\w*|pekarn\w*|masterskaya|masterskuyu)(-|$)|otkryt-(bar|salon|biznes)|svoy-biznes|svoe-delo', 'expondo'),   # 28.12.2026: в статьях про своё дело; в ролики не ставим
     (r'tehnik|telefon|smartfon|noutbuk|gadzhet', 'honor'),
     (r'parom|baleary|mayork|ibits|menork|marokko|seuta|melil|kanary', 'paromy'),

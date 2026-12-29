@@ -31,6 +31,8 @@ const SNYATO = {
 };
 chistaya(SNYATO); // без служебных имён JavaScript
 const SERVICES = {
+  'delonghi': 'https://clk.tradedoubler.com/click?p=305877&a=3512101', // 29.12.2026 reklama.py
+  osushitel: 'https://clk.tradedoubler.com/click?p=305877&a=3512101&url=https%3A%2F%2Fwww.delonghi.com%2Fes-es%2Fc%2Fmas-electrodomesticos%2Fconfort%2Ftratamiento-del-aire%2Fdeshumidificadores', // 29.12.2026 De'Longhi ES, раздел осушителей (Tradedoubler)
   avto: 'https://www.discovercars.com/?a_aid=kalmykovgroup',
   bilety: 'https://kalmykovgroup.com/go/tp/aviasales/Y9TqwkLa?erid=2VtzqvviSsy',
   oteli: 'https://hotels.kalmykovgroup.com/?language=ru&currency=EUR',   // 17.12.2026: наш сайт бронирования; было Trip.com. Обработка с меткой — выше в onRequestGet

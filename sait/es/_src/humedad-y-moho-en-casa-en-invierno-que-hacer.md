@@ -41,7 +41,7 @@ Si tu aire acondicionado tiene modo calor, prueba primero con él. Suele salir m
 
 ## Cuándo hace falta un deshumidificador
 
-Si ventilas y sigues por encima del 60 %, un [deshumidificador](https://www.amazon.es/s?k=deshumidificador&tag=kalmykovgroup-21) ayuda. En las comparativas de 2026 hay modelos domésticos desde unos 109 €.
+Si ventilas y sigues por encima del 60 %, un [deshumidificador](https://www.amazon.es/s?k=deshumidificador&tag=kalmykovgroup-21) ayuda. En las comparativas de 2026 hay modelos domésticos desde unos 109 €. En la tienda oficial de [De'Longhi](/go/osushitel?src=st-es) son más caros: el 29 de diciembre de 2026 el más barato costaba 189,90 €, con envío y devolución gratis.
 
 - **De compresor**: gasta menos y rinde bien a partir de 15 grados
 - **Desecante**: mejor en habitaciones frías, aunque consume más
