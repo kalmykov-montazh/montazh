@@ -52,4 +52,7 @@ for (const p of Object.values(PAID)) if (p.live) for (const t of [p.title, p.aft
   const dg = await B.digestText(true); globalThis.fetch = f0; if (dg) out.push(toUa({ text: dg, reply_markup: B.digestKeyboard() }));
   for (const b of out) { b._m = 'sendMessage'; look([b], true, 'прогрев'); }
   if (process.argv.includes('--teksty')) for (const t of new Set(out.map(b => b.text + '\n   [' + b.reply_markup.inline_keyboard.flat().map(x => x.text).join(' | ') + ']'))) console.log(t + '\n———'); }
+// 29.12.2026: цена отеля за 1 ночь и перевод её строки
+for (const t of ['💶 95 € за 1 ночь', '💶 около 70 € за ночь, 140 € за 2 ночи']) { if (/ноч[ьи]/.test(perevod(t))) bad.add('не переведена цена отеля: ' + t); }
+{ const p = (await import(D + '/_kg/hotels.js')).parseDates('16 февраля'); if (!p || (new Date(p[1]) - new Date(p[0])) !== 864e5) bad.add('одна дата в подборе отелей должна давать 1 ночь'); }
 console.log('шагов проверено:', n); console.log(bad.size ? [...bad].join('\n') : 'БОТ В ПОРЯДКЕ: все кнопки отвечают, в украинском режиме русского нет, ссылки живые'); process.exit(bad.size ? 1 : 0);

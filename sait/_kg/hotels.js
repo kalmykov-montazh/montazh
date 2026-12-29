@@ -47,11 +47,11 @@ function dateCode(c) {
   if (c === 'w0') return [fri, addDays(fri, 2)];
   if (c === 'w1') return [addDays(fri, 7), addDays(fri, 9)];
   if (c === 'w2') return [addDays(fri, 14), addDays(fri, 16)];
-  if (c === 'm1') { const d = addDays(today, 30); return [d, addDays(d, 2)]; }
+  if (c === 'm1') { const d = addDays(today, 30); return [d, addDays(d, 1)]; } // 1 ночь: решение Евгения 29.12.2026, людям проще считать
   return null;
 }
 
-// Свои даты словами: «16-18 февраля», «16.02-18.02», «16 февраля - 18 февраля», «16.02.2027-20.02.2027», «16 февраля» (тогда 2 ночи)
+// Свои даты словами: «16-18 февраля», «16.02-18.02», «16 февраля - 18 февраля», «16.02.2027-20.02.2027», «16 февраля» (тогда 1 ночь)
 const MONTHS = [['янв', 'січ', 'jan', 'ene'], ['фев', 'лют', 'feb'], ['мар', 'бер', 'mar'], ['апр', 'кві', 'apr', 'abr'], ['ма', 'тра', 'may'], ['июн', 'чер', 'jun'], ['июл', 'лип', 'jul'], ['авг', 'сер', 'aug', 'ago'], ['сен', 'вер', 'sep'], ['окт', 'жов', 'oct'], ['ноя', 'лис', 'nov'], ['дек', 'гру', 'dec', 'dic']];
 function monthOf(w) { w = w.toLowerCase(); for (let i = 0; i < 12; i++) if (MONTHS[i].some(p => w.startsWith(p))) return i + 1; return 0; }
 export function parseDates(text) {
@@ -62,8 +62,8 @@ export function parseDates(text) {
   if ((m = t.match(/(\d{1,2})[./](\d{1,2})(?:[./](\d{2,4}))?\s*(?:-|по|до)\s*(\d{1,2})[./](\d{1,2})(?:[./](\d{2,4}))?/))) { d1 = mk(+m[1], +m[2], m[3] && +m[3]); d2 = mk(+m[4], +m[5], m[6] && +m[6]); }
   else if ((m = t.match(/(\d{1,2})\s*(?:-|по|до)\s*(\d{1,2})\s+([a-zа-яіїєё]+)/))) { const mo = monthOf(m[3]); d1 = mk(+m[1], mo); d2 = mk(+m[2], mo); }
   else if ((m = t.match(/(\d{1,2})\s+([a-zа-яіїєё]+)\s*(?:-|по|до)\s*(\d{1,2})\s+([a-zа-яіїєё]+)/))) { d1 = mk(+m[1], monthOf(m[2])); d2 = mk(+m[3], monthOf(m[4])); }
-  else if ((m = t.match(/(\d{1,2})[./](\d{1,2})(?:[./](\d{2,4}))?/))) { d1 = mk(+m[1], +m[2], m[3] && +m[3]); d2 = d1 && addDays(d1, 2); }
-  else if ((m = t.match(/(\d{1,2})\s+([a-zа-яіїєё]+)/))) { d1 = mk(+m[1], monthOf(m[2])); d2 = d1 && addDays(d1, 2); }
+  else if ((m = t.match(/(\d{1,2})[./](\d{1,2})(?:[./](\d{2,4}))?/))) { d1 = mk(+m[1], +m[2], m[3] && +m[3]); d2 = d1 && addDays(d1, 1); }
+  else if ((m = t.match(/(\d{1,2})\s+([a-zа-яіїєё]+)/))) { d1 = mk(+m[1], monthOf(m[2])); d2 = d1 && addDays(d1, 1); }
   if (!d1 || !d2) return null;
   if (d2 <= d1) { const y = +d2.slice(0, 4) + 1; d2 = `${y}${d2.slice(4)}`; }
   const n = nights(d1, d2);
@@ -94,7 +94,7 @@ function askDates(c, cityName) {
   return { text: `${cityName}. Когда?`, reply_markup: { inline_keyboard: [
     [btn(`Эти выходные (${fmt(w0[0])}–${fmt(w0[1])})`, `hh:${c}:w0`)],
     [btn(`Следующие выходные (${fmt(w1[0])}–${fmt(w1[1])})`, `hh:${c}:w1`)],
-    [btn('Через 2 недели, выходные', `hh:${c}:w2`), btn('Через месяц, 2 ночи', `hh:${c}:m1`)],
+    [btn('Через 2 недели, выходные', `hh:${c}:w2`), btn('Через месяц, 1 ночь', `hh:${c}:m1`)],
     [btn('Через месяц, неделя', `hh:${c}:l7`), btn('Через месяц, 2 недели', `hh:${c}:l14`)],
     [btn('✍️ Свои даты', `hh:${c}:x`)]] } };
 }
@@ -247,7 +247,7 @@ async function runSearch(ctx, city, d1, d2, px, bud, c, d, p) {
   const labels = ['💚 Подешевле', '💛 Средний', '⭐ Лучший по отзывам'];
   for (let i = 0; i < pick.length; i++) {
     const h = pick[i];
-    const cap = `${labels[i] || ''}\n🏨 ${h.n}${h.s ? ' ' + '★'.repeat(Math.min(5, Math.round(h.s))) : ''}\n${h.r ? `Оценка гостей ${h.r}\n` : ''}${h.a ? h.a + '\n' : ''}💶 ${h.p} € за ${n} ${n === 1 ? 'ночь' : n < 5 ? 'ночи' : 'ночей'} (около ${Math.round(h.p / n)} € за ночь)`;
+    const cap = `${labels[i] || ''}\n🏨 ${h.n}${h.s ? ' ' + '★'.repeat(Math.min(5, Math.round(h.s))) : ''}\n${h.r ? `Оценка гостей ${h.r}\n` : ''}${h.a ? h.a + '\n' : ''}💶 ${n === 1 ? `${h.p} € за 1 ночь` : `около ${Math.round(h.p / n)} € за ночь, ${h.p} € за ${n} ${n < 5 ? 'ночи' : 'ночей'}`}`;
     const kb = { inline_keyboard: [[{ text: '👉 Посмотреть и забронировать', url: hotelUrl(h.id, city, d1, d2, px) }]] };
     const r = h.ph ? await tg(env, 'sendPhoto', { chat_id: chat, photo: h.ph, caption: cap, reply_markup: kb }) : null;
     if (!r || !r.ok) await tg(env, 'sendMessage', { chat_id: chat, text: cap, reply_markup: kb, link_preview_options: { is_disabled: true } });

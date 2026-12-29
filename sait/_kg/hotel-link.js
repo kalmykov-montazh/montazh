@@ -1,7 +1,7 @@
 // 20.12.2026 («да» Евгения): /go/oteli открывал пустую главную сайта бронирования, 14 из 15 человек уходили без поиска.
 // Теперь сразу поиск с городом и датами. Город и даты берём по адресу статьи, с которой пришёл человек (Referer, его передаёт и _proxy.php),
 // поэтому страницы и генераторы править не нужно. Вручную: /go/oteli?g=madrid&n=14
-// Нет темы → Валенсия, через 14 дней на 2 ночи. Острова → главная поиска (placeId островов у нас нет, Валенсия там неверна).
+// Нет темы → Валенсия, через 14 дней на 1 ночь. Острова → главная поиска (placeId островов у нас нет, Валенсия там неверна).
 import { CITIES, HOTELS_BASE } from './hotels.js';
 
 const G = { valencia: 'v', madrid: 'm', barcelona: 'b', malaga: 'g', alicante: 'a', sevilla: 's', benidorm: 'n', torrevieja: 't' };
@@ -42,7 +42,7 @@ export function hotelSearchUrl({ referer = '', lang = 'ru', g = '', n = 0, now =
   if (G[g]) city = G[g]; else { const r = CITY_RULES.find(([rx]) => rx.test(slug)); if (r) city = r[1]; }
   if (!city) return `${HOTELS_BASE}/?language=${lang}&currency=EUR`;
   const today = iso(now);
-  const nights = n >= 1 && n <= 30 ? n : LONG.test(slug) ? 14 : 2;
+  const nights = n >= 1 && n <= 30 ? n : LONG.test(slug) ? 14 : 1;
   const d1 = addDays(today, 14);
   const [a, b] = (!n && fixed(slug, today)) || [d1, addDays(d1, nights)];
   const c = CITIES[city];
