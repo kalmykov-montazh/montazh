@@ -344,6 +344,15 @@ for _p in _z.P:
         for _x in ['/zayavki.css', 'G-6XKHV3W9L5', 'cloudflareinsights', '/vis.js', 'id="naverh"', 'id="kgck"', 'id="zayavka"'] + _adr[:1] + ([f'id="{_i}"' for _i in ('frm', 'nm', 'tl', 'cc', 'ok', 'go', 'er', 'dn')] if _adr else ['class="mb"']):
             if _x not in _h: bad.append(f'заявка {_f}: пропало {_x}')
         if 'class="kg-top"' in _h: bad.append(f'заявка {_f}: вторая шапка старого вида')
+# 29.12.2026: новости, статьи и остальные страницы в новом виде (tools/novyy_vid.py)
+import novyy_vid as _nv, kg_v2 as _k2
+for _f in _k2.all_pages():
+    _h = (ROOT / 'sait' / _f).read_text('utf-8')
+    if '<!--kg-v2-->' not in _h: continue
+    for _x, _c in (('/novyy.css?v=' + _nv.CSS_V, 1), ('<header class="kg-top">', 1), ('class="nv-foot"', 1), ('id="nvb"', 1), ('id="naverh"', 1), ('id="kgck"', 1)):
+        if _h.count(_x) != _c: bad.append(f'новый вид {_f}: {_x} встречается {_h.count(_x)} раз вместо {_c}')
+    if ('class="kga-body"' in _h or '<!--nv1-->' in _h) and ('class="nv-rel"' not in _h or 'class="nv-lead"' not in _h): bad.append(f'новый вид {_f}: нет рамки с первым абзацем или «Читайте также»')
+    if len(re.findall(r'<div\b', _h)) != _h.count('</div>'): bad.append(f'новый вид {_f}: незакрытый блок')
 # 29.12.2026: английская и испанская главные в новом виде (tools/glavnaya_intl.py)
 for _l, _go in (('en', 'home_en'), ('es', 'home_es')):
     _h = (ROOT / f'sait/{_l}/index.html').read_text('utf-8')

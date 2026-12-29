@@ -12,7 +12,7 @@ SKIP_ROOT = {'index.html', 'ua.html', 'redesign.html'}
 
 
 def add(s):
-    if 'kg-pages.css' in s or '</head>' not in s:
+    if 'kg-pages.css' in s or '/zayavki.css' in s or '</head>' not in s:
         return s
     return s.replace('</head>', LINK + '</head>', 1)
 
