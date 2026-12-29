@@ -123,3 +123,14 @@ html body.nv button.btn:hover{background:#E5AC27!important}html body.nv .kga-bod
 html body.nv .w:has(>.lay)>.back{display:inline-block!important}html body.kgs.nv .w:has(>.lay)>.back.nvh,html body.kgs.nv .back.nvh{margin-right:26px!important}html body.nv .topbar{justify-content:flex-start!important;align-items:center}html body.nv .topbar .nvh{margin:0 26px 0 0!important}
 html body.nv .wrap:has(>.nv-lay)>.topbar{display:flex!important}html body.nv .wrap:has(>.nv-lay)>.nvh{margin:14px 0 12px!important}
 /* кнопка «скопировать» под кодом не вылезает */
+/* 29.12.2026, ревизия после редизайна */
+html body.nv #kgck{background:#FFFDF8!important;color:#2B2622!important;border:2px solid #F6C34A!important;box-shadow:0 10px 28px rgba(60,40,10,.25)!important}
+html body.nv #kgck a{color:#7A5200!important}
+html body.nv #kgck button[data-v=yes]{background:#F6C34A!important;color:#2B2622!important;border:0!important;border-radius:999px!important}
+html body.nv #kgck button[data-v=no]{background:#fff!important;color:#2B2622!important;border:1px solid #E3D5BF!important;border-radius:999px!important}
+html body.nv .card.cta{background:#FFF8E6!important;border:1px solid #F6C34A!important}html body.nv .card.cta,html body.nv .card.cta p,html body.nv .card.cta h2{color:#2B2622!important}
+html body.nv span[style*="#8a94a0"],html body.nv .lay>:not(article):not(.side):not(.main){color:#6F665C!important;font-size:12.5px!important}
+html body.nv .tiles>*:first-child{background:#F6C34A!important;outline:0!important}html body.nv .tiles>*:first-child b,html body.nv .tiles>*:first-child span{color:#2B2622!important}
+html body.nv .topbar{margin:0!important;min-height:0!important}html body.nv .topbar+.art,html body.nv .nvh+section.art{margin-top:10px!important}
+html body.nv .art ol.steps{list-style:decimal!important}html body.nv .art ol.steps b{display:inline!important;width:auto!important;height:auto!important;background:none!important;color:inherit!important;border-radius:0!important;font-size:inherit!important}html body.nv .art ol.steps span{color:inherit!important;font-size:inherit!important}
+html body.nv td.n{color:#6F665C!important}

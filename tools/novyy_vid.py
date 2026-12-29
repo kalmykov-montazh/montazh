@@ -8,7 +8,7 @@ import os, re, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent; SITE = ROOT.parent / 'sait'
 sys.path.insert(0, str(ROOT))
-CSS_V = '9'
+CSS_V = '11'
 HOME = {'ru': ('index.html', '/'), 'uk': ('ua.html', '/ua'), 'en': ('en/index.html', '/en/'), 'es': ('es/index.html', '/es/')}
 MENU = {'ru': ('Меню', 'Закрыть'), 'uk': ('Меню', 'Закрити'), 'en': ('Menu', 'Close'), 'es': ('Menú', 'Cerrar')}
 REL = {'ru': 'Читайте также', 'uk': 'Читайте також', 'en': 'Read next', 'es': 'Lee también'}
@@ -248,8 +248,16 @@ def odet(rel):
     f = f'<!--nvf--><footer class="nv-foot">{foot}</footer>{JS}<!--/nvf-->'
     k = [x for x in (s.rfind('<style>\n#naverh'), s.rfind('<button id="naverh"'), s.rfind('<!-- GA4 26.11.2026 --><div id="kgck"'), s.rfind('</body>')) if x > s.index('</header>')]
     i = min(k); s = s[:i] + f + s[i:]
+    s = bez_emodzi(s)
     if s == s0: return False
     fp.write_text(s, encoding='utf-8'); return True
+
+
+# 29.12.2026: эмодзи-значков на сайте нет (правило Евгения 03.12.2026). Снимаем их в начале подписей, флаги в телефонах и текст не трогаем
+_EMO = re.compile(r'(>\s*)(?:(?![\U0001F1E6-\U0001F1FF])[\U0001F300-\U0001FAFF\u2600-\u27BF\u2B50](?<![✓✔✗✕➜➔❯]))\uFE0F?\s+(?=[^\s<])')
+def bez_emodzi(s):
+    i = s.index('<body'); k = re.split(r'(<(?:script|style)\b.*?</(?:script|style)>)', s[i:], flags=re.S)
+    return s[:i] + ''.join(x if j % 2 else re.sub(r'<i>[\u2600-\u27BF\U0001F300-\U0001FAFF]\uFE0F?</i>', '', _EMO.sub(r'\1', x)) for j, x in enumerate(k))
 
 
 def ubrat(s):

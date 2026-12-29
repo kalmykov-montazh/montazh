@@ -178,6 +178,16 @@ for _r in Path('robot/statyi_ochered').glob('*/ru/*.md'):
 import kg_v2 as _kg
 for _z, _t2 in (('Автономы с оборотом до 85 000 € смогут сдавать НДС раз в год', 'dengi'), ('Рождественский ужин самый дорогой в Европе', 'zhizn'), ('Аренда авто в аэропорту', 'transport'), ('Кибератака на дорожную службу', 'transport')):
     if _kg.topic_by_text(_z)[0] != _t2: bad.append(f'рубрика не та: {_z} → {_kg.topic_by_text(_z)[0]}')
+# 29.12.2026, ревизия после редизайна: белый текст на белом в калькуляторах, кружки вместо жирных слов, чёрная плашка cookies, страница /otel без меню, эмодзи-значки
+_nc = open('sait/novyy.css', encoding='utf-8').read()
+for _x, _y in (('.card.cta p', 'текст в рекламном блоке калькулятора'), ('ol.steps b', 'жирные слова в списках EN и ES'), ('#kgck{background:#FFFDF8', 'светлая плашка cookies')):
+    if _x not in _nc: bad.append(f'novyy.css: пропало правило «{_y}»')
+for _p in ('sait/otel/index.html', 'sait/otel/ua.html'):
+    _t = open(_p, encoding='utf-8').read()
+    for _x in ('class="kg-top"', 'nv-foot', 'id="kgck"', 'novyy.css'):
+        if _x not in _t: bad.append(f'{_p}: нет {_x}, старый вид страницы')
+import novyy_vid as _nv
+if _nv.bez_emodzi('<body><h2>\U0001F6D2 Что купить</h2><span>\U0001F1EA\U0001F1F8 +34</span><i>\u2696\ufe0f</i>') != '<body><h2>Что купить</h2><span>\U0001F1EA\U0001F1F8 +34</span>': bad.append('novyy_vid.bez_emodzi: значки не снимаются или снялся флаг')
 # 24.12.2026: у каждой статьи на 4 языках своё фото, и оно же в разметке; у снимков есть файл и подпись на 4 языках
 import re as _re_og
 import foto_temy as _ft

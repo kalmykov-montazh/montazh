@@ -37,12 +37,12 @@ def banner(lang=None):
     import json
     tx = json.dumps({k: list(v) for k, v in TXT.items()}, ensure_ascii=False)
     return (MARK + '<div id="kgck" style="display:none;position:fixed;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:70;'
-            'max-width:520px;margin:0 auto;background:#0b1426;color:#fff;border:2px solid #d4a24c;border-radius:16px;padding:12px 14px;'
-            'font:14px/1.4 Inter,system-ui,sans-serif;box-shadow:0 10px 28px rgba(0,0,0,.35)">'
-            '<span><span id="kgckt"></span>. <a id="kgckm" href="/cookies" style="color:#ffd54a"></a></span>'
+            'max-width:520px;margin:0 auto;background:#FFFDF8;color:#2B2622;border:2px solid #F6C34A;border-radius:16px;padding:12px 14px;'
+            'font:14px/1.4 Inter,system-ui,sans-serif;box-shadow:0 10px 28px rgba(60,40,10,.25)">'
+            '<span><span id="kgckt"></span>. <a id="kgckm" href="/cookies" style="color:#7A5200"></a></span>'
             '<span style="display:flex;gap:8px;margin-top:10px">'
-            '<button type="button" data-v="yes" style="flex:1;padding:9px;border-radius:999px;border:2px solid #111;background:#ffd54a;color:#111;font-weight:800;cursor:pointer"></button>'
-            '<button type="button" data-v="no" style="flex:1;padding:9px;border-radius:999px;border:2px solid #ffd54a;background:transparent;color:#ffd54a;font-weight:700;cursor:pointer"></button>'
+            '<button type="button" data-v="yes" style="flex:1;padding:9px;border-radius:999px;border:0;background:#F6C34A;color:#2B2622;font-weight:800;cursor:pointer"></button>'
+            '<button type="button" data-v="no" style="flex:1;padding:9px;border-radius:999px;border:1px solid #E3D5BF;background:#fff;color:#2B2622;font-weight:700;cursor:pointer"></button>'
             '</span></div>'
             "<script>(function(){var b=document.getElementById('kgck');if(!b)return;var T=" + tx + ";"
             "var l=(document.documentElement.lang||'ru').slice(0,2);var t=T[l]||T.ru;"

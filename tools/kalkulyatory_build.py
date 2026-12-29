@@ -11,6 +11,7 @@ import json, re, html, pathlib, datetime
 SITE = pathlib.Path(__file__).resolve().parent.parent / 'sait'
 BASE = 'https://kalmykovgroup.com'
 TODAY = datetime.date.today().isoformat()
+PROVERENO = '17.12.2026'   # когда цифры сверяли с источниками; раньше сама подставлялась дата сборки, это неправда. Сверили заново — поменять здесь
 esc = lambda s: html.escape(s, quote=True)
 
 # адреса по языкам
@@ -111,7 +112,7 @@ label{display:block;font-weight:700;font-size:15px;margin:12px 0 4px}input[type=
 .chk{display:flex;gap:10px;align-items:flex-start;font-weight:600;margin-top:14px}.chk input{margin-top:5px;width:20px;height:20px}
 .btn{display:inline-block;margin-top:16px;background:#14263F;color:#FFD87A;border:2px solid #D6B15C;border-radius:14px;padding:13px 20px;font-weight:800;font-size:16px;text-decoration:none;cursor:pointer}
 table{width:100%;border-collapse:collapse;margin-top:6px}td{padding:9px 4px;border-bottom:1px solid #EFE4CB}td:last-child{text-align:right;font-weight:700;white-space:nowrap}tr.tot td{font-size:19px;border-bottom:0;color:#14263F}
-.cta{background:#14263F;color:#fff;border:2px solid #D6B15C}.cta h2{color:#FFD87A}.small{font-size:13.5px;color:#6B6B6B}.src li{margin:4px 0;font-size:14.5px}
+.cta{background:#FFF8E6;color:#2B2622;border:1px solid #F6C34A}.cta h2{color:#2B2622}.small{font-size:13.5px;color:#6B6B6B}.src li{margin:4px 0;font-size:14.5px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:600px){.two{grid-template-columns:1fr}h1{font-size:23px}}'''
 
 def head(lang, title, desc, canon, alts, ld):
@@ -127,7 +128,7 @@ def head(lang, title, desc, canon, alts, ld):
 def foot(lang, kind):
     t = T[lang]
     li = ''.join(f'<li><a href="{esc(u)}" target="_blank" rel="noopener nofollow">{esc(n)}</a></li>' for n, u in SRC[kind])
-    return (f'<div class="card"><h2>{t["src_h"]}</h2><p class="small" style="margin:0 0 6px"><b>{t["checked"]} {TODAY}.</b> {t["who"]}. {t["note"]}</p><ul class="src">{li}</ul></div>'
+    return (f'<div class="card"><h2>{t["src_h"]}</h2><p class="small" style="margin:0 0 6px"><b>{t["checked"]} {PROVERENO}.</b> {t["who"]}. {t["note"]}</p><ul class="src">{li}</ul></div>'
             f'<p class="small">{t["ad"]} · <a href="{dict(ru='/', ua='/ua', en='/en/', es='/es/').get(lang, '/')}">kalmykovgroup.com</a></p></div></body></html>\n')
 
 def money_js(lang):
@@ -138,7 +139,7 @@ def rast_page(lang):
     t = T[lang]; alts = {('uk' if k == 'uk' else k): v for k, v in URL['rast'].items()}
     ld = {"@context": "https://schema.org", "@type": "WebApplication", "name": t['rast_t'], "description": t['rast_d'], "applicationCategory": "FinanceApplication",
           "operatingSystem": "Any", "inLanguage": lang, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
-          "author": {"@type": "Person", "name": t['who'].split(',')[0], "url": BASE + '/'}, "dateModified": TODAY}
+          "author": {"@type": "Person", "name": t['who'].split(',')[0], "url": BASE + '/'}, "dateModified": "2026-12-17"}
     body = f'''<a class="back" href="{'/ua' if lang == 'uk' else ('/' + lang + '/' if lang in ('en', 'es') else '/')}">{t["home"]}</a>
 <div class="card"><h1>{esc(t["rast_h1"])}</h1><p class="lead">{esc(t["rast_lead"])}</p></div>
 <div class="card"><div class="two"><div><label for="v">{t["f_value"]}</label><input id="v" type="number" inputmode="decimal" value="12000"></div>
@@ -166,7 +167,7 @@ def svet_page(lang):
     t = T[lang]; alts = dict(URL['svet'])
     ld = {"@context": "https://schema.org", "@type": "WebApplication", "name": t['svet_t'], "description": t['svet_d'], "applicationCategory": "FinanceApplication",
           "operatingSystem": "Any", "inLanguage": lang, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
-          "author": {"@type": "Person", "name": t['who'].split(',')[0], "url": BASE + '/'}, "dateModified": TODAY}
+          "author": {"@type": "Person", "name": t['who'].split(',')[0], "url": BASE + '/'}, "dateModified": "2026-12-17"}
     body = f'''<a class="back" href="{'/ua' if lang == 'uk' else ('/' + lang + '/' if lang in ('en', 'es') else '/')}">{t["home"]}</a>
 <div class="card"><h1>{esc(t["svet_h1"])}</h1><p class="lead">{esc(t["svet_lead"])}</p></div>
 <div class="card"><div class="two"><div><label for="k">{t["s_kwh"]}</label><input id="k" type="number" inputmode="decimal" value="250"></div>

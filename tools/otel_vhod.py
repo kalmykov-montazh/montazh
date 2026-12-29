@@ -61,6 +61,12 @@ def stranica(dd, l):
         kart.append(f'''<a class="ok" data-o href="/go/{j['klyuch']}?src={'stranicaua' if uk else 'stranica'}" rel="nofollow"><img src="/otel/img/{j['data']}.jpg" alt="{e(g)}, {e(k)}: {j['nasha']} € и {j['booking']} €" width="800" height="800" loading="lazy">
 <div><h2>{e(g)}, {e(k)}</h2><p class="c"><b>{j['nasha']} €</b> {t['my']}<span>{j['booking']} € {t['bk']}</span></p><p>{e(pd)}</p><p class="m">{(t['z'] + '. ') if j.get('deshevle_booking') else ''}{t['pr']} {e(pv)}</p><i>{t['b']} →</i></div></a>''')
     G = (ROOT / 'sait/index.html').read_text('utf-8'); ga = re.search(r'<!-- GA4.*?</script>\s*<script async[^>]*></script>', G, re.S); ga = ga.group(0) if ga else ''
+    # 29.12.2026: шапка, меню и подвал те же, что на всём сайте
+    sys.path.insert(0, str(ROOT / 'tools')); import novyy_vid as NV, ga as GA
+    nav, foot = NV.shapka(l if l == 'uk' else 'ru'); om, cm = NV.MENU['uk' if uk else 'ru']; home = '/ua' if uk else '/'
+    CSS = f'<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"><link rel="stylesheet" href="/kg-article.css?v=3"><link rel="stylesheet" href="/novyy.css?v={NV.CSS_V}">'
+    yaz = ''.join(f'<a {"class=on " if (x == "uk") == uk and x in ("ru", "uk") else ""}href="{a}" lang="{x}">{n}</a>' for x, a, n in (('ru', '/otel/', 'RU'), ('uk', '/otel/ua', 'UA'), ('en', '/en/', 'EN'), ('es', '/es/', 'ES')))
+    shapka = f'<header class="kg-top"><a class="kg-logo" href="{home}"><u>K<s>G</s></u><span>Kalmykov <i>Group</i></span></a><nav class="kg-nav" aria-label="{om}">{nav}</nav><nav class="langsw">{yaz}</nav><button type="button" id="nvb" aria-expanded="false" data-o="{om}" data-c="{cm}"><i></i><span>{om}</span></button></header>'
     return f'''<!doctype html>
 <html lang="{t['lang']}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{t['t']}</title><meta name="description" content="{t['d']}">
@@ -68,18 +74,17 @@ def stranica(dd, l):
 <meta property="og:title" content="{t['t']}"><meta property="og:description" content="{t['d']}"><meta property="og:image" content="https://kalmykovgroup.com/otel/img/{dd[0]['data']}.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#FFFCF7">
 <style>*{{box-sizing:border-box}}body{{margin:0;background:#FFFCF7;color:#2B2622;font:400 17px/1.45 Inter,Manrope,"Segoe UI",system-ui,sans-serif}}a{{color:inherit;text-decoration:none}}h1,h2,p{{margin:0}}
-header{{display:flex;align-items:center;justify-content:space-between;height:62px;padding:0 max(16px,calc(50% - 550px));background:#fff;border-bottom:1px solid #EADFCD;font-weight:700}}header u{{text-decoration:none;display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;width:34px;height:34px;border-radius:9px;background:#111;border:1.5px solid #D6B15C;color:#fff;font-size:13px;margin-right:9px}}header s{{text-decoration:none;color:#D6B15C}}header nav{{display:flex;gap:16px;font-size:15px}}
 main{{max-width:1132px;margin:0 auto;padding:26px 16px 50px}}h1{{font-size:clamp(28px,5vw,40px);line-height:1.12;letter-spacing:-.02em}}.p{{margin-top:10px;color:#5C534A;max-width:680px}}
 .g{{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px;margin:24px 0 34px}}.ok{{display:flex;flex-direction:column;background:#fff;border:1px solid #EADFCD;border-radius:20px;overflow:hidden}}.ok:hover{{border-color:#E5AC27;box-shadow:0 8px 22px rgba(80,55,10,.14)}}.ok img{{display:block;width:100%;height:auto}}.ok div{{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}}
 h2{{font-size:21px;line-height:1.2}}.c{{margin:8px 0 6px}}.c b{{font-size:29px;background:#FFDD55;border-radius:8px;padding:0 8px}}.c span{{display:inline-block;margin-left:10px;color:#5C534A}}.m{{font-size:14.5px;color:#6A6057;margin:4px 0 14px}}.ok i,.n a{{font-style:normal;font-weight:800;background:#F6C34A;border-radius:12px;padding:13px 16px;text-align:center;margin-top:auto}}
 .n{{background:#FFF1DE;border-radius:20px;padding:24px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between}}.n a{{margin:0;padding:14px 26px}}:focus-visible{{outline:3px solid #B9780A;outline-offset:2px}}</style>
-{ga}</head><body>
-<header><a href="{'/ua' if uk else '/'}"><u>K<s>G</s></u>Kalmykov Group</a><nav><a href="/otel/">RU</a><a href="/otel/ua">UA</a></nav></header>
+{ga}{CSS}</head><body class="kgs nv">
+{shapka}
 <main><h1>{t['h']}</h1><p class="p">{t['p']}</p><div class="g">
 {chr(10).join(kart)}
 </div><div class="n"><div><h2>{t['i']}</h2><p>{t['ii']}</p></div><a data-o href="/go/oteli?src={'siteua' if uk else 'site'}" rel="nofollow">{t['ib']}</a></div></main>
 <script>/* счётчик помнит, из какой сети человек пришёл на страницу */(function(){{var s=(new URLSearchParams(location.search).get('src')||'').toLowerCase().replace(/[^a-z0-9]/g,'').slice(0,18);if(s)document.querySelectorAll('a.ok').forEach(function(a){{a.href=a.href.replace(/src=.*/,'src='+s{"+(/ua$/.test(s)?'':'ua')" if uk else ''})}})}})()</script>
-<script defer src='/vis.js?v=1'></script></body></html>
+<!--nvf--><footer class="nv-foot">{foot}</footer>{NV.JS}<!--/nvf-->{GA.banner()}<script defer src='/vis.js?v=1'></script></body></html>
 '''
 
 def polosa(dd):
