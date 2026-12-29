@@ -26,7 +26,7 @@ jobs:
       - uses: ./.github/actions/rclone
         with: {token: "${{ secrets.RCLONE_TOKEN }}", client_id: "${{ secrets.RCLONE_CLIENT_ID }}", client_secret: "${{ secrets.RCLONE_CLIENT_SECRET }}"}
       - id: m
-        env: {WHAT: "${{ inputs.what || 'all' }}", ONLY: "${{ inputs.only }}", LIMIT: "${{ inputs.limit || '0' }}", SHARDS: "${{ inputs.shards || '10' }}", P: "montazh:Брокер/работа/Опись/${{ inputs.dir || '_архив2' }}"}
+        env: {WHAT: "${{ inputs.what || 'all' }}", ONLY: "${{ inputs.only }}", LIMIT: "${{ inputs.limit || '0' }}", SHARDS: "${{ inputs.only && inputs.shards || '14' }}", P: "montazh:Брокер/работа/Опись/${{ inputs.dir || '_архив2' }}"}
         run: |
           rclone lsjson -R --files-only "montazh:Брокер" --exclude "работа/**" --exclude "На удаление/**" > all.json
           mkdir -p done && rclone copy "$P" done --include "results_*.jsonl" -q || true
@@ -48,7 +48,7 @@ jobs:
     if: needs.spisok.outputs.m != '[]'
     runs-on: ubuntu-24.04
     timeout-minutes: 355
-    strategy: {fail-fast: false, max-parallel: 10, matrix: {shard: "${{ fromJSON(needs.spisok.outputs.m) }}"}}
+    strategy: {fail-fast: false, max-parallel: 14, matrix: {shard: "${{ fromJSON(needs.spisok.outputs.m) }}"}}
     steps:
       - uses: actions/checkout@v4
       - uses: ./.github/actions/rclone
