@@ -16,3 +16,7 @@ while len(K) % 10: K.append(np.zeros((384, 216, 3), np.uint8))
 cv2.imwrite(L, np.vstack([np.hstack(K[n:n + 10]) for n in range(0, len(K), 10)]), [1, 82])
 m = subprocess.run(['ffmpeg', '-hide_banner', '-i', V, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
 print('громкость', [x.strip() for x in m.splitlines() if x.strip().startswith('I:')][-1:], 'кадров', i)
+from faster_whisper import WhisperModel
+zv = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-sseof', '-14', '-i', V, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True).stdout, np.float32)
+ss, _ = WhisperModel('small', device='cpu', compute_type='int8').transcribe(zv, language='ru', beam_size=2); r = ' '.join(s.text.strip() for s in ss)
+print('КОНЕЦ КОПИИ:', r); print('ОСТАЛОСЬ ЗАПРЕЩЁННОЕ В РЕЧИ:', P.slova(r)) if P.slova(r) else None
