@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-29T08:52Z",
+ "obnovleno": "2026-12-29T09:12Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 23 свежих",
-  "RTVE: 2 подходящих из 83 свежих",
-  "El País: 1 подходящих из 4 свежих",
-  "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 3 подходящих из 21 свежих",
+  "EFE: 2 подходящих из 25 свежих",
+  "RTVE: 1 подходящих из 90 свежих",
+  "El País: 1 подходящих из 6 свежих",
+  "El Mundo: 0 подходящих из 3 свежих",
+  "20minutos: 4 подходящих из 20 свежих",
   "Europa Press: 1 подходящих из 5 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -48,7 +48,7 @@
    ]
   },
   {
-   "tema": "La nueva ministra principal de Gibraltar advierte al próximo Gobierno español: \"No vamos a sentarnos para negociar la soberanía\"",
+   "tema": "La nueva ministra de Gibraltar advierte al próximo Gobierno: \"No vamos a sentarnos para negociar la soberanía\"",
    "izdaniy": 2,
    "izdaniya": [
     "20minutos",
@@ -58,6 +58,7 @@
    "poslednee": "2026-12-29T08:09Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-nueva-ministra-principal-gibraltar-niega-negociar-futuro-nuevo-gobierno-espanol-soberania-penon-20261229082656.html",
+    "https://www.20minutos.es/andalucia/cadiz/nueva-ministra-principal-gibraltar-se-niega-negociar-con-feijoo-soberania-penon-ni-siquiera-vamos-sentarnos_7078565_0.html",
     "https://www.20minutos.es/andalucia/cadiz/nueva-ministra-principal-gibraltar-se-niega-negociar-con-feijoo-soberania-penon-ni-siquiera-vamos-sentarnos_7078565_0.html"
    ],
    "zametki": [
@@ -72,6 +73,32 @@
      "zagolovok": "La nueva ministra principal de Gibraltar advierte al próximo Gobierno español: \"No vamos a sentarnos para negociar la soberanía\"",
      "ssylka": "https://www.20minutos.es/andalucia/cadiz/nueva-ministra-principal-gibraltar-se-niega-negociar-con-feijoo-soberania-penon-ni-siquiera-vamos-sentarnos_7078565_0.html",
      "vremya": "2026-12-29T08:09Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "La nueva ministra de Gibraltar advierte al próximo Gobierno: \"No vamos a sentarnos para negociar la soberanía\"",
+     "ssylka": "https://www.20minutos.es/andalucia/cadiz/nueva-ministra-principal-gibraltar-se-niega-negociar-con-feijoo-soberania-penon-ni-siquiera-vamos-sentarnos_7078565_0.html",
+     "vremya": "2026-12-29T08:09Z"
+    }
+   ]
+  },
+  {
+   "tema": "La nómina de las pensiones supera los 14.610 millones en diciembre, un 6,26 % más - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-29T08:51Z",
+   "poslednee": "2026-12-29T08:51Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUHozOHcxTUJlVlNzakxFWGF0Yk52X0xKVkFrY1pvZkNrQTJmazNDd0NENWRJMk95T0ZoQ0pXTi1DMVJwVFVhaXJXS0VuLU1RNndBYUFQQm4tWHJ1OTZBMkJiRTJxZWpIUEdQUmMyYkNZR0xuT2g3U3ptR1VWSEhFRE1fRlh4N3Vyd25MTEZn?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La nómina de las pensiones supera los 14.610 millones en diciembre, un 6,26 % más - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUHozOHcxTUJlVlNzakxFWGF0Yk52X0xKVkFrY1pvZkNrQTJmazNDd0NENWRJMk95T0ZoQ0pXTi1DMVJwVFVhaXJXS0VuLU1RNndBYUFQQm4tWHJ1OTZBMkJiRTJxZWpIUEdQUmMyYkNZR0xuT2g3U3ptR1VWSEhFRE1fRlh4N3Vyd25MTEZn?oc=5",
+     "vremya": "2026-12-29T08:51Z"
     }
    ]
   },
