@@ -246,3 +246,5 @@
 2026-12-26 | https://obmen-gagarina.site/ru/orenda-avto | 
 2026-12-27 | https://obmen-gagarina.site/obmin-dolariv-na-yevro | 
 2026-12-27 | https://obmen-gagarina.site/ru/obmin-dolariv-na-yevro | 
+2026-12-29 | https://obmen-gagarina.site/korysne/dolar-staroho-zrazka-bilyi-i-synii | 
+2026-12-29 | https://obmen-gagarina.site/ru/korysne/dolar-staroho-zrazka-bilyi-i-synii | 
