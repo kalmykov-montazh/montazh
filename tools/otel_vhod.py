@@ -122,7 +122,7 @@ def zagruzit(f):
 def cel(s, j):
     if s == 'threads': return {'targetType': s, 'replyControl': 'everyone'}
     if s == 'tiktok': return {'targetType': s, 'title': j.get('tt_nazvanie', f"Один номер, две цены: {j['gorod']}")[:90], 'privacyLevel': 'PUBLIC_TO_EVERYONE', 'disabledComments': False, 'disabledDuet': False, 'disabledStitch': False,
-        'isBrandedContent': False, 'isYourBrand': True, 'isAiGenerated': False, 'isDraft': False, 'autoAddMusic': True}  # свой бренд: это наша реклама
+        'isBrandedContent': False, 'isYourBrand': True, 'isAiGenerated': True, 'isDraft': False, 'autoAddMusic': True}  # свой бренд: это наша реклама; картинки рисует Мус, поэтому и пометка ИИ (30.12.2026, TikTok 29.12 поставил её сам)
     return {'targetType': s}
 def telo(s, j, acc, media, t):
     return {'post': {'accountId': acc, 'content': {'text': j['teksty'][s].strip(), 'mediaUrls': media, 'platform': s}, 'target': cel(s, j)}, 'scheduledTime': (t + datetime.timedelta(minutes=3)).isoformat(timespec='seconds')}

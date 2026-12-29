@@ -51,11 +51,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with: { name: spisok }
       - name: ffmpeg
-        run: |
-          which ffmpeg && exit 0
-          sudo rm -f /etc/apt/sources.list.d/microsoft*.list /etc/apt/sources.list.d/microsoft*.sources
-          sudo apt-get update -qq || true
-          sudo apt-get install -y -qq ffmpeg
+        run: bash scripts/bez_apt.sh
       - run: pip install -q --break-system-packages opencv-python-headless numpy pillow faster-whisper
       - env:
           N: ${{ matrix.n }}

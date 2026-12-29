@@ -22,6 +22,7 @@
 # Компьютер забирает записи из _blotato_облако.json (_adopt_cloud) и дальше проверяет, X/Bluesky/LinkedIn, архив. Копия до правки — blotato.py.bak1111.
 # С 23.10.2026 опубликованные папки — по месяцам: «!!!ШОРТЫ ОПУБЛИКОВАННЫЕ\Октябрь 2026», список роликов — один, в корне.
 import json, re, os, struct, time, random, datetime, shutil, subprocess, tempfile, glob, urllib.request, urllib.error, urllib.parse
+from pathlib import Path
 from common import HERE, PUB, QUEUE, ROOT, log, read_pack, pack_guard, caption_problems
 
 API = 'https://backend.blotato.com/v2'
@@ -452,6 +453,27 @@ def _ig_cover(name, cover_url, key):
         log(f"blotato {name}: обложка инста не загрузилась ({str(ex)[:100]}) — ставлю обычную")
         return cover_url
 
+TT_ZHDEM_CH = 12                 # за сколько часов до выхода больше не ждём «тикток.json»
+
+def _tt(name):
+    """30.12.2026 (решение Евгения): «тикток.json» рядом с роликом пишет робот scripts/tiktok_kopiya. В нём пометки TikTok
+    (brend — зовём на свой сайт, partner — услуга партнёра за комиссию, ii — нарисованная обложка), нужна ли своя копия
+    «тикток.mp4» без запрещённой рекламы (юристы, ипотека, страховки, переводы) и можно ли ставить вообще. Нет файла — None."""
+    try:
+        z = json.loads((PUB / name / 'тикток.json').read_text(encoding='utf-8-sig'))
+        return z if isinstance(z, dict) else None
+    except Exception:
+        return None
+
+def _tt_zhdat(name, date, hhmm, now):
+    """Ролик ещё не разобран для TikTok, а время есть — подождать: робот копий ходит раз в час."""
+    if _tt(name) is not None:
+        return False
+    try:
+        return datetime.datetime.fromisoformat(f'{date} {hhmm}') - now > datetime.timedelta(hours=TT_ZHDEM_CH)
+    except ValueError:
+        return False
+
 def _target(platform, title, cover_url, acc, folder):
     if platform == 'youtube':
         t = {'targetType': 'youtube', 'title': _yt_title(title), 'privacyStatus': 'public',
@@ -464,9 +486,10 @@ def _target(platform, title, cover_url, acc, folder):
         if cover_url: t['coverImageUrl'] = cover_url
         return t
     if platform == 'tiktok':
+        z = _tt(folder) or {}                      # не разобран — помечаем по полной: лишняя пометка безопаснее пропущенной
         return {'targetType': 'tiktok', 'privacyLevel': 'PUBLIC_TO_EVERYONE', 'disabledComments': False,
-                'disabledDuet': False, 'disabledStitch': False, 'isBrandedContent': False,
-                'isYourBrand': False, 'isAiGenerated': False, 'isDraft': False, 'videoCoverTimestamp': 0}
+                'disabledDuet': False, 'disabledStitch': False, 'isBrandedContent': bool(z.get('partner', True)),
+                'isYourBrand': bool(z.get('brend', True)), 'isAiGenerated': bool(z.get('ii', True)), 'isDraft': False, 'videoCoverTimestamp': 0}
     return {'targetType': 'threads', 'replyControl': 'everyone'}
 
 def _ffmpeg():
@@ -769,6 +792,8 @@ def schedule(key, s):
             continue
         if not pack_guard(folder):                 # 10.11.2026: без нормальной упаковки в Blotato не ставим
             continue
+        if _tt_zhdat(name, v['date'], v['time'], now):
+            print('жду разбор для TikTok:', name); continue
         acc = _accounts(key, s)
         e = s[name] = {'fb': f"{v['date']} {v['time']}", 'status': 'загрузка', 'posts': {}}
         _save(s)                                   # отметка до загрузки — второй запуск не задвоит
@@ -794,19 +819,30 @@ def schedule(key, s):
         except Exception as ex:
             log(f"blotato проверка дублей — {name}: {str(ex)[:150]}")
         tturl = vurl
-        if 'tiktok' in acc:
-            ttv = _tiktok_video(video, cover)
+        ttz = _tt(name) or {}
+        ttsvoya = folder / 'тикток.mp4' if ttz.get('video') else None
+        if ttsvoya and not ttsvoya.exists():       # копия обещана, а файла нет: обычный ролик с запрещённой рекламой в TikTok не отправляем
+            ttz = dict(ttz, ne_stavit=True, pochemu='нет файла тикток.mp4'); ttsvoya = None
+        if 'tiktok' in acc and not ttz.get('ne_stavit'):
+            ttv = _tiktok_video(ttsvoya or video, cover)
+            if ttsvoya and not ttv:
+                ttv = Path(tempfile.gettempdir()) / 'blotato_tiktok_kopiya.mp4'; shutil.copyfile(ttsvoya, ttv)
             if ttv:
                 try:
                     tturl = e['video_tt'] = _upload(ttv, key)
                 except Exception as ex:
-                    log(f"BLOTATO TikTok: копия с обложкой не загрузилась ({str(ex)[:150]}) — уходит обычное видео")
+                    if ttsvoya: ttz = dict(ttz, ne_stavit=True, pochemu='копия не загрузилась')
+                    log(f"BLOTATO TikTok: копия не загрузилась ({str(ex)[:150]}) — {'в TikTok не ставлю' if ttsvoya else 'уходит обычное видео'}")
                 try: ttv.unlink()
                 except Exception: pass
         for p in PLATFORMS:
             if p not in acc:
                 e['posts'][p] = {'status': 'нет аккаунта'}; continue
             if (e['posts'].get(p) or {}).get('status') == 'ошибка':
+                continue
+            if p == 'tiktok' and ttz.get('ne_stavit'):               # «вышел» — чтобы папка ушла в «Опубликованные»
+                e['posts'][p] = {'status': 'вышел', 'propusk': 'TikTok: ' + ttz.get('pochemu', '')}
+                log(f"ПРОПУСК: ролик не ставлю в TikTok, в остальные сети он идёт. {name}: {ttz.get('pochemu', '')}")
                 continue
             if p == 'threads' and _otel_vmesto(name, v['date'], s):   # «вышел» — чтобы папка ушла в «Опубликованные»
                 e['posts'][p] = {'status': 'вышел', 'propusk': 'вместо него пост про отель'}
@@ -1551,13 +1587,13 @@ TEXT_DIR = ROOT / 'Брокер' / 'Посты' / 'Соцсети'
 TEXT_LIMITS = {'threads': 500, 'twitter': 280, 'bluesky': 300, 'instagram': 2200, 'linkedin': 3000, 'tiktok': 2200}
 TEXT_TRIES = 3
 
-def _text_target(p):
+def _text_target(p, text=''):
     if p == 'threads':
         return {'targetType': 'threads', 'replyControl': 'everyone'}
     if p == 'tiktok':                      # 09.11.2026: фото-пост в TikTok (картинка обязательна)
         return {'targetType': 'tiktok', 'privacyLevel': 'PUBLIC_TO_EVERYONE', 'disabledComments': False,
-                'disabledDuet': False, 'disabledStitch': False, 'isBrandedContent': False,
-                'isYourBrand': False, 'isAiGenerated': False, 'isDraft': False}
+                'disabledDuet': False, 'disabledStitch': False, 'isBrandedContent': False,   # 30.12.2026: своя реклама — с пометкой «Ваш бренд»
+                'isYourBrand': bool(re.search(r'kalmykovgroup|мо[её]м сайте|шапк[еи] профиля|whatsapp|код объекта', text, re.I)), 'isAiGenerated': False, 'isDraft': False}
     return {'targetType': p}
 
 def _img_size(img):
@@ -1677,7 +1713,7 @@ def schedule_text(key, s):
                 x['tries'] = TEXT_TRIES; x['status'] = 'ошибка'; x['error'] = 'служебные строки в тексте'
                 log(f"ОШИБКА текст-пост {p} — {f.stem}: служебные строки ({' | '.join(caption_problems(text))}), не ставлю"); continue
             body = {'post': {'accountId': acc[p], 'content': {'text': text, 'mediaUrls': media, 'platform': p},
-                             'target': _text_target(p)},
+                             'target': _text_target(p, text)},
                     'scheduledTime': at.astimezone().isoformat(timespec='seconds')}
             x['tries'] += 1
             try:

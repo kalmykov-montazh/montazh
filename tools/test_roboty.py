@@ -408,7 +408,27 @@ if not _ov.pora(_oj, 'threads', {}, _ot) or _ov.pora(_oj, 'twitter', {}, _ot) or
 for _ox in ({'status': 'идёт'}, {'id': '1', 'status': 'ошибка'}, {'status': 'вышел'}, {'popytki': 3}):
     if _ov.pora(_oj, 'threads', {'2027-01-05': {'threads': _ox}}, _ot): bad.append(f'отель: будет дубль при {_ox}')
 _oc = _ov.cel('tiktok', _oj)
-if not (_oc['autoAddMusic'] and _oc['isYourBrand'] and _ov.KART['tiktok'] == ['tt1', 'tt2', 'tt3']): bad.append('отель: TikTok без музыки, пометки рекламы или 3 картинок')
+if not (_oc['autoAddMusic'] and _oc['isYourBrand'] and _oc['isAiGenerated'] and _ov.KART['tiktok'] == ['tt1', 'tt2', 'tt3']): bad.append('отель: TikTok без музыки, пометки рекламы или 3 картинок')
+# ---------- TikTok: пометки рекламы и ИИ, копия без запрещённой рекламы (30.12.2026) ----------
+import tempfile as _ttf
+_ttd = Path(_ttf.mkdtemp()); _ttn = {'json': json, 're': re, 'datetime': __import__('datetime'), 'PUB': _ttd, 'TT_ZHDEM_CH': 12}
+for fn in ast.parse((ROOT / 'robot/blotato.py').read_text('utf-8')).body:
+    if isinstance(fn, ast.FunctionDef) and fn.name in ('_tt', '_tt_zhdat', '_target', '_text_target'): exec(compile(ast.Module([fn], []), 'blotato', 'exec'), _ttn)
+(_ttd / 'a').mkdir(); (_ttd / 'b').mkdir()
+_tz = {'brend': True, 'partner': False, 'ii': False, 'video': True, 'ne_stavit': False}
+(_ttd / 'a' / 'тикток.json').write_text(json.dumps(_tz), 'utf-8')
+_ta, _tb = (_ttn['_target']('tiktok', '', None, {}, x) for x in 'ab')
+if (_ta['isYourBrand'], _ta['isBrandedContent'], _ta['isAiGenerated']) != (True, False, False): bad.append('TikTok: робот не берёт пометки из тикток.json')
+if not (_tb['isYourBrand'] and _tb['isBrandedContent'] and _tb['isAiGenerated']): bad.append('TikTok: неразобранный ролик уходит без пометок')
+_tn = _ttn['datetime'].datetime(2027, 1, 1, 8)
+if _ttn['_tt_zhdat']('a', '2027-01-03', '10:00', _tn) or not _ttn['_tt_zhdat']('b', '2027-01-03', '10:00', _tn) or _ttn['_tt_zhdat']('b', '2027-01-01', '10:00', _tn): bad.append('TikTok: ожидание разбора работает не так')
+if not _ttn['_text_target']('tiktok', 'Отели на моём сайте')['isYourBrand'] or _ttn['_text_target']('tiktok', 'Погода в Валенсии')['isYourBrand']: bad.append('TikTok: пометка «Ваш бренд» у фото-постов')
+if "'тикток.mp4'" not in (ROOT / 'scripts/blotato_oblako/oblako.py').read_text('utf-8'): bad.append('облако не берёт копию для TikTok, уйдёт ролик с запрещённой рекламой')
+sys.path.insert(0, str(ROOT / 'scripts/tiktok_kopiya')); import pravila as _pr
+_vse = {x['imya'] for x in json.loads((ROOT / 'scripts/plashki_muse/spisok.json').read_text('utf-8'))}
+if not {'yurist', 'yuristy', 'zashita_vnzh', 'nalogi', 'ipoteka', 'strahovka', 'perevod', 'perevod_ua'} <= _pr.NELZYA or (_pr.NELZYA | set(_pr.ZAMENY) | _pr.SVOI) - _vse or _pr.NELZYA & (set(_pr.ZAMENY) | set(_pr.KONCOVKI)): bad.append('TikTok: список запрещённых плашек или замен сломан')
+_nov = [x for x in _vse if re.search('юрист|ипотек|страхов|налог|перевод денег|внж', next(f"{y['krupno']} {y['vtoraya']}" for y in json.loads((ROOT / 'scripts/plashki_muse/spisok.json').read_text('utf-8')) if y['imya'] == x), re.I) and x not in _pr.NELZYA]
+if _nov: bad.append('TikTok: новая плашка на запрещённую тему, добавь в NELZYA (scripts/tiktok_kopiya/pravila.py): ' + ', '.join(_nov))
 _bs = (ROOT / 'robot/blotato.py').read_text('utf-8'); _bn = {'re': re, 'datetime': _odt, 'X_START': '2026-01-01', 'X_PLAN': [('9999', 4)]}
 exec(_bs[_bs.index("OTEL_START = "):_bs.index('def _x_text(')], _bn)
 _bd = {'01 Цены': {'fb': '2027-01-05 10:00', 'posts': {'threads': {'status': 'вышел', 'propusk': 'x'}}}}

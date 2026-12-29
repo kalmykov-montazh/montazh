@@ -18,13 +18,17 @@ def plashka(imya, g):    # (картинка, прозрачность, x, y) н
 def kusok(sl, x, y):     # часть картинки, попавшая в кадр
     h, w = sl.shape[:2]; y0, y1, x0, x1 = max(0, y), min(H, y + h), max(0, x), min(W, x + w)
     return (y0, y1, x0, x1), sl[y0 - y:y1 - y, x0 - x:x1 - x]
-def sila(f, fon, st, al_, x, y):   # насколько видна старая плашка в этом кадре: прозрачность и сдвиг
-    luch = (1e9, 0, 0)
-    for dy in range(-44, 5, 4):
-        (y0, y1, x0, x1), s = kusok(st, x, y + dy); _, a = kusok(al_, x, y + dy); g = f[y0:y1:3, x0:x1:3].astype(np.float32); b = fon[y0:y1:3, x0:x1:3].astype(np.float32); d = a[::3, ::3] * (s[::3, ::3] - b); r = g - b
-        k = float(np.clip((r * d).sum() / max(1, (d * d).sum()), 0, 1)); e = float(np.abs(r - k * d).mean())
-        if e < luch[0]: luch = (e, k, dy)
-    return luch
+def pohozh(f, st, al_, x, y):      # средняя разница с целиком стоящей старой плашкой
+    (y0, y1, x0, x1), so = kusok(st, x, y); a = kusok(al_, x, y)[1][::4, ::4, 0] > .98; return float(np.abs(f[y0:y1:4, x0:x1:4].astype(np.float32) - so[::4, ::4]).mean(2)[a].mean())
+def razgon(K, fony, st, al_, x, y, n):   # K — кадры разгона от полного к пустому; какая доля кадра прошла. Плашка въезжает и уходит за 0,3 с, сдвиг 40 точек (compose4.py)
+    luch = (1e9, 0.0)
+    for ph in np.arange(0, 1.01, .125):
+        e = 0
+        for i, f in enumerate(K):
+            al = max(0, 1 - (i + ph) / n); dy = int(y - 40 * (1 - al)); (y0, y1, x0, x1), so = kusok(st, x, dy); a = kusok(al_, x, dy)[1][::4, ::4] * al; g = f[y0:y1:4, x0:x1:4].astype(np.float32)
+            e += min(float(np.abs(g - (b[y0:y1:4, x0:x1:4] * (1 - a) + so[::4, ::4] * a)).mean()) for b in fony)
+        if e < luch[0]: luch = (e, float(ph))
+    return luch[1], luch[0] / max(1, len(K))
 def main():
     V, SK, OUT, KON = sys.argv[1:5]; nom = int(sys.argv[5]) if len(sys.argv) > 5 else 0; j = json.load(open(SK)); fps = j['fps']; T = j['dlina']
     pl = [s for s in j['plashki'] if s['n'] >= 120 and 0.4 < s['gde'][0] < 1.2]; ves = [s for s in pl if s['vid'] == 'ves' and s['do'] > T - 1.5]; mal = [s for s in pl if s['vid'] == 'pl']
@@ -54,23 +58,33 @@ def main():
             if i == b: fon[q, 1] = f
         if nk and i == k0: fon['e'] = f
         i += 1
-    N = i; c.set(1, 0); sil = [{} for _ in raz]; ke = {}; i = 0; posl = None; hud = 0
+    N = i; c.set(1, 0); sil = [{} for _ in raz]; ke = {}; i = 0; BUF = [{} for _ in raz]; hud = 0; n3 = 0.3 * fps
     while True:
         ok, f = c.read()
         if not ok: break
         for q, (a, b) in enumerate(okna):
-            if a <= i <= b:
-                s, st, al_, x, y, nv = raz[q]; sr = (s['ot'] + s['do']) / 2 * fps; e, k, dy = sila(f, fon.get((q, 0) if i < sr else (q, 1), f), st, al_, x, y); sil[q][i] = (0 if k < 0.05 else 1 if k > 0.95 else k, 0 if k > 0.95 else dy)
-                if k > 0.95: hud = max(hud, e)
+            if a <= i <= b: BUF[q][i] = f[:, :].copy() if i % 1 == 0 and (i < raz[q][0]['ot'] * fps + 25 or i > raz[q][0]['do'] * fps - 25) else None
+            if a <= i <= b: sil[q][i] = pohozh(f, *raz[q][1:3], *raz[q][3:5])
         if nk and i >= k0:
             d = starE[::6, ::6] - fon['e'][::6, ::6].astype(np.float32); r = f[::6, ::6].astype(np.float32) - fon['e'][::6, ::6]; ke[i] = float(np.clip((r * d).sum() / (d * d).sum(), 0, 1))
         i += 1
+    for q, (a, b) in enumerate(okna):
+        s, st, al_, x, y, nv = raz[q]; med = float(np.median([v for k, v in sil[q].items() if s['ot'] * fps + 6 <= k <= s['do'] * fps - 6] or [min(sil[q].values())])); por = med + 3; poln_ = [k for k, v in sil[q].items() if v < por]; F0, F1 = min(poln_), max(poln_)
+        fony = [fon[q, 0].astype(np.float32), fon[q, 1].astype(np.float32)]; nn = int(n3) + 1; rezy = []; D_ = {}
+        for zn, F in ((-1, F0), (1, F1)):
+            KK = [BUF[q].get(F + zn * (k + 1)) for k in range(nn)]; KK = [k for k in KK if k is not None]
+            ph, e = razgon(KK, fony, st, al_, x, y, n3); rezy.append((round(ph, 2), round(e, 1)))
+            for k in range(nn):
+                al = 1 - (k + ph) / n3 if len(KK) else 0
+                if al > 0.01: D_[F + zn * (k + 1)] = (al, int(y - 40 * (1 - al)) - y)
+        for k in range(F0, F1 + 1): D_[k] = (1, 0)
+        hud = max(hud, med); print('плашка', s['imya'], 'стоит', round(F0 / fps, 2), round(F1 / fps, 2), 'разница', round(med, 1), 'разгон', rezy); sil[q] = D_; BUF[q] = None
     ie = None
     if nk:
         poln = min(i for i, k in ke.items() if k > 0.93); ie = poln
         while ie - 1 in ke and ke[ie - 1] > 0.04 and poln - ie < fps * 0.5: ie -= 1
         print('концовка с', round(ie / fps, 2), 'полная с', round(poln / fps, 2))
-    if hud > 16: print('НЕ ТОЧНО легла замена, разница', round(hud, 1)); sys.exit(4)
+    if hud > 14: print('НЕ ТОЧНО легла замена, разница', round(hud, 1)); sys.exit(4)
     # звук: до концовки — как был, дальше готовый кусок
     if nk:
         zv = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', V, '-ac', '2', '-ar', '48000', '-f', 'f32le', '-'], capture_output=True, check=True).stdout, np.float32).reshape(-1, 2)
