@@ -111,3 +111,30 @@
 .zb{display:grid;place-items:center;position:fixed;z-index:15;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));min-height:54px;background:var(--g);border-radius:13px;font-weight:800;font-size:18px;box-shadow:0 6px 20px rgba(60,40,10,.28);transform:translateY(140%);transition:transform .2s}.zb.on{transform:none}}
 @media(min-width:2100px){.vnu .band:not(.trip)::before{inset:0 calc(50% - 50vw);border-radius:0}.sg ol{gap:74px}.sg li+li::before{left:-45px;width:16px;height:16px}}
 @media(min-width:2100px){.oa img{aspect-ratio:2.8}}
+/* страницы заявок старых форм (tools/zayavki_vid.py): те же поля, новый вид */
+.oa .lead{font-size:18.5px;line-height:1.5;color:var(--t2);margin-top:8px}
+.oa .kick{display:inline-block;margin-top:14px;font-weight:700;color:#9A6A00}
+.tx{background:#fff;border-radius:16px;padding:20px 26px 22px;box-shadow:0 2px 10px rgba(80,55,10,.07);font-size:17px;line-height:1.55}
+.tx+.tx{margin-top:16px}.tx p+p{margin-top:10px}.tx .muted,.zf .muted{color:var(--t2);font-size:15.5px}.vnu .tx h2{font-size:23px;margin-bottom:10px}.tx a{text-decoration:underline;text-underline-offset:2px}
+.tx .hs{padding:0;box-shadow:none;display:grid;grid-template-columns:1fr 1fr;gap:0 26px}.tx .hs li{gap:14px;font-size:16.5px;line-height:1.3;padding:9px 0}.tx .hs li:nth-child(2){border-top:0}
+.cena{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}.cena>div{border:1.5px solid #EDB52F;background:#FFF9EA;border-radius:13px;padding:14px 18px}.cena b{display:block;font-size:30px}.cena span{font-size:15.5px;color:var(--t2)}
+.zf label i{color:#B3160E;font-style:normal}.zf label .muted,.zf label .opt{font-weight:500;color:var(--t2);font-size:14.5px}
+.zf .tf{display:flex;gap:10px}.zf .tf select{flex:0 0 118px;padding:0 32px 0 12px;background-position:right 9px center}
+.zf .chips{display:grid;grid-template-columns:1fr 1fr;gap:10px 13px}.zf .chips button,.zf .svc button{min-height:50px;background:#fff;border:1.5px solid #EDB52F;border-radius:11px;font-size:16.5px;font-weight:600;padding:8px 14px;cursor:pointer;line-height:1.3}
+.zf .svc{display:grid;gap:9px}.zf .svc button{text-align:left;padding:11px 15px;min-height:46px}
+.zf .chips button:hover,.zf .svc button:hover{background:#FFF9EA}.zf .chips button.on,.zf .svc button.on{background:#FFEFC2;border-color:#C98F0C;box-shadow:inset 0 0 0 1px #C98F0C}
+.zf .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.zf label.ok{display:flex;gap:12px;align-items:flex-start;font-weight:500;font-size:15px;line-height:1.4;margin:16px 0 0;cursor:pointer;color:var(--t)}.zf label.ok a{text-decoration:underline;text-underline-offset:2px}
+.zf label.ok input{appearance:none;flex:none;width:24px;height:24px;margin:-1px 0 0;border:1.5px solid #D29A14;border-radius:6px;background:#fff;cursor:pointer}
+.zf label.ok input:checked{background:var(--g) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232B2622' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12.500 5 5 9-10.500'/%3E%3C/svg%3E") center/17px no-repeat}
+.zf .send{margin-top:18px}.zf .err{color:#B3160E;font-weight:700;font-size:15.5px;margin-top:9px}.zf .err:empty{display:none}
+.zf .done{text-align:center;padding:40px 0;font-size:17.5px;line-height:1.5}.zf .done>b{display:block;font-size:24px;margin-bottom:8px}
+.go2,.zf .mb{display:grid;gap:11px;margin-top:18px}.go2 a,.zf .mb a,.zf .or{display:flex;align-items:center;justify-content:center;gap:11px;min-height:54px;border:1.5px solid #EDB52F;border-radius:11px;font-weight:700;font-size:17px}.go2 a:hover,.zf .mb a:hover,.zf .or:hover{background:#FFF9EA}.zf .mb a:first-child{background:var(--g);border-color:var(--g);font-weight:800}.zf .mb svg{width:25px;height:25px;fill:currentColor}.zf .or{margin-top:12px}.zf .tz{font-size:17.5px;color:var(--t2);margin-top:6px;line-height:1.5}.zf .mb+.muted{margin-top:14px}
+.od:has(.mb) .zf{align-self:start}
+@media(min-width:2100px){.oa .lead,.tx,.zf .tz{font-size:23px}.vnu .tx h2{font-size:30px}.tx .muted,.zf .muted,.cena span{font-size:20px}.tx .hs li{font-size:22px}.tx{padding:28px 36px 30px}.zf .chips button,.zf .svc button,.go2 a,.zf .mb a,.zf .or{min-height:62px;font-size:21px}.zf .tf select{flex-basis:160px}.zf label.ok{font-size:19px}.zf .err{font-size:20px}.cena b{font-size:40px}}
+@media(max-width:700px){.oa .lead{font-size:16.5px;margin-top:5px}.tx{padding:16px 18px;font-size:16.5px}.vnu .tx h2{font-size:20.5px}.tx .hs{grid-template-columns:1fr;padding:0}.tx .hs li:nth-child(2){border-top:1px solid var(--l)}.zf .chips{gap:8px}.zf .chips button{font-size:15.5px;padding:8px}.zf .svc button{font-size:15.5px}.zf label.ok{font-size:14.5px}.cena{gap:9px}.cena>div{padding:11px 13px}.cena b{font-size:25px}.cena span{font-size:14.5px}.oa .kick{margin-top:9px;font-size:14.5px}}
+.zf .mb a,.zf .or{color:var(--t)}.zf .or{padding:6px 14px;text-align:center}.dr a{min-width:0}.dr b{min-width:0;overflow-wrap:anywhere;hyphens:auto}
+@media(min-width:1001px){.mf .oa img{aspect-ratio:1.5}}
+@media(max-width:700px){.dr img{width:46%}.dr a::after{margin-right:10px}.dr b{font-size:18.5px;line-height:1.2}}
+.zf{scroll-margin-top:84px}
+.zf .chips{grid-template-columns:repeat(2,minmax(0,1fr))}.zf .chips button{overflow-wrap:anywhere}@media(max-width:700px){.zf .chips button{padding:8px 6px;font-size:15px}}

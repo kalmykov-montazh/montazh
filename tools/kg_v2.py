@@ -288,6 +288,8 @@ def retp(s):
 
 def strip(s):
     """Убирает добавки v2 (шапку, стили, класс) — для сборщиков, которые берут русскую страницу как образец перевода."""
+    iz = re.search(r'<!--iz:([\w-]+) ', s)   # 29.12.2026: страница заявки в новом виде, образец лежит отдельно (tools/zayavki_vid.py)
+    if iz: s = open(os.path.join(ROOT, 'tools', 'zayavki_src', iz.group(1) + '.html'), encoding='utf-8').read()
     if MARK not in s: return s
     s = re.sub(r'<header class="kg-top">.*?</header>', '', s, count=1, flags=re.S)
     s = re.sub(r'<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2\?family=Manrope[^"]*"><link rel="stylesheet" href="/kg-article.css\?v=[^"]*">', '', s, count=1)
@@ -394,6 +396,9 @@ def run_all():
         import hreflang_fix; hreflang_fix.main()
     except Exception as e: print('hreflang_fix:', e)
     print('kg_v2: переключатель языков по переводам обновлён на страницах', langsw_all())
+    try:  # 29.12.2026: страницы заявок в новом виде (tools/zayavki_vid.py)
+        import zayavki_vid; zayavki_vid.run_all()
+    except Exception as e: print('ОШИБКА zayavki_vid:', repr(e))
     try:  # 18.12.2026: карта сайта по языкам и разделам (sait/sitemap-*.xml)
         import sitemap_razdely; sitemap_razdely.main()
     except Exception as e: print('sitemap_razdely:', e)

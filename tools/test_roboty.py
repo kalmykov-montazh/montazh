@@ -333,6 +333,17 @@ for _p in ('shkoly/{}index.html', 'shkoly/{}ua.html', 'en/schools/{}index.html',
         for _x in _w:
             if _x not in _h: bad.append(f'школы {_p.format(_s)}: пропало {_x}')
         if 'class="kg-top"' in _h: bad.append(f'школы {_p.format(_s)}: вторая шапка старого вида')
+# 29.12.2026: страницы заявок в новом виде (tools/zayavki_vid.py): форма, адрес приёма, язык, счётчики
+sys.path.insert(0, str(ROOT / 'tools')); import zayavki_vid as _z
+for _p in _z.P:
+    _src = (ROOT / 'tools/zayavki_src' / (_p.replace('/', '_') + '.html')).read_text('utf-8')
+    if '/zayavki.css' in _src: bad.append(f'zayavki_src/{_p}: вместо образца лежит готовая страница')
+    _adr = re.findall(r"/p/[\w-]+-zayavka", _src)
+    for _l, _f in _z.files(_p).items():
+        _h = (ROOT / 'sait' / _f).read_text('utf-8')
+        for _x in ['/zayavki.css', 'G-6XKHV3W9L5', 'cloudflareinsights', '/vis.js', 'id="naverh"', 'id="kgck"', 'id="zayavka"'] + _adr[:1] + ([f'id="{_i}"' for _i in ('frm', 'nm', 'tl', 'cc', 'ok', 'go', 'er', 'dn')] if _adr else ['class="mb"']):
+            if _x not in _h: bad.append(f'заявка {_f}: пропало {_x}')
+        if 'class="kg-top"' in _h: bad.append(f'заявка {_f}: вторая шапка старого вида')
 # 29.12.2026: английская и испанская главные в новом виде (tools/glavnaya_intl.py)
 for _l, _go in (('en', 'home_en'), ('es', 'home_es')):
     _h = (ROOT / f'sait/{_l}/index.html').read_text('utf-8')
