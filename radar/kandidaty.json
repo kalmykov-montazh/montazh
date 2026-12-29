@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-29T16:38Z",
+ "obnovleno": "2026-12-29T16:58Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 15 свежих",
-  "RTVE: 4 подходящих из 59 свежих",
-  "El País: 1 подходящих из 9 свежих",
+  "EFE: 3 подходящих из 15 свежих",
+  "RTVE: 1 подходящих из 44 свежих",
+  "El País: 2 подходящих из 9 свежих",
   "El Mundo: 3 подходящих из 7 свежих",
-  "20minutos: 8 подходящих из 21 свежих",
+  "20minutos: 7 подходящих из 17 свежих",
   "Europa Press: 2 подходящих из 5 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
@@ -441,44 +441,22 @@
    ]
   },
   {
-   "tema": "El euríbor cierra diciembre en el 3,33 % provisional, máximo desde julio de 2024 - EFE - Agencia de noticias",
-   "izdaniy": 2,
+   "tema": "Elena Bastidas se incorpora al séptimo Gobierno de la Generalitat Valenciana en tres años y medio",
+   "izdaniy": 1,
    "izdaniya": [
-    "20minutos",
-    "EFE"
+    "El País"
    ],
-   "pervoe": "2026-12-29T10:50Z",
-   "poslednee": "2026-12-29T11:45Z",
+   "pervoe": "2026-12-29T16:20Z",
+   "poslednee": "2026-12-29T16:20Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MWk1sa2U0TXZBel84dDJpd2dXWjhyUE15ZGVvSzEyejJvLVJDRmNRNDU5N0J0RnZBVi1vMnRUanoxSGJFZU0tdXREejh5UWk5Q2ZIdTQ1LWhmZE90VXZSbUNWUWY?oc=5",
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZFlNbUVKZVY1bHhzZE55VW1STVB6M2dqdEpLWUNZUFhwaDV4YkFJSWdubTN3VExoNFQ0U2NLMXk5TFdXUEQ5V194dXlNNVB5Yy1VYmNabnY5X3Jxbl81Mk5fYkNncVlNR1ZndVU4NllrbEhNVnROUUZUR2FPcUExd3ZpWEEtczJ1ZVJZYlJOdy1lWVl2UW9xdEsxTkNUSVNncW53b29TUFJkMmlKbDJLSFFVYmZhdXhlX21UYTBwTXpsUlBwX3BIc2tR?oc=5",
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/pension-media-los-nuevos-jubilados-se-dispara-un-13-ultima-decada-hasta-los-1-620-euros_7078649_0.html",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vWV9ZVmkzcFVfX25TQVNzS1ZaUUY0d2pZXzJCUkVScG9qbTdDLXpQRTBhOVpEOTJHODFja3Y0SmZjeVU3NndXbnY5TmZQa3c2Skpxb21DRm1iNnhaclJCNXNreUJLM3ZCZHR2VWt3?oc=5"
+    "https://elpais.com/espana/comunidad-valenciana/2026-12-29/elena-bastidas-se-incorpora-al-septimo-gobierno-de-la-generalitat-valenciana-en-tres-anos-y-medio.html"
    ],
    "zametki": [
     {
-     "izd": "EFE",
-     "zagolovok": "La pensión media en Euskadi alcanza los 1.691 euros en diciembre, 312 más que en España - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MWk1sa2U0TXZBel84dDJpd2dXWjhyUE15ZGVvSzEyejJvLVJDRmNRNDU5N0J0RnZBVi1vMnRUanoxSGJFZU0tdXREejh5UWk5Q2ZIdTQ1LWhmZE90VXZSbUNWUWY?oc=5",
-     "vremya": "2026-12-29T10:50Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Los 642.842 pensionistas de Castilla y León ingresaron en diciembre 888 millones, el 5,8 por ciento más - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZFlNbUVKZVY1bHhzZE55VW1STVB6M2dqdEpLWUNZUFhwaDV4YkFJSWdubTN3VExoNFQ0U2NLMXk5TFdXUEQ5V194dXlNNVB5Yy1VYmNabnY5X3Jxbl81Mk5fYkNncVlNR1ZndVU4NllrbEhNVnROUUZUR2FPcUExd3ZpWEEtczJ1ZVJZYlJOdy1lWVl2UW9xdEsxTkNUSVNncW53b29TUFJkMmlKbDJLSFFVYmZhdXhlX21UYTBwTXpsUlBwX3BIc2tR?oc=5",
-     "vremya": "2026-12-29T11:04Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La pensión media de los nuevos jubilados se dispara un 13% en la última década hasta los 1.620 euros",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/pension-media-los-nuevos-jubilados-se-dispara-un-13-ultima-decada-hasta-los-1-620-euros_7078649_0.html",
-     "vremya": "2026-12-29T11:33Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El euríbor cierra diciembre en el 3,33 % provisional, máximo desde julio de 2024 - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vWV9ZVmkzcFVfX25TQVNzS1ZaUUY0d2pZXzJCUkVScG9qbTdDLXpQRTBhOVpEOTJHODFja3Y0SmZjeVU3NndXbnY5TmZQa3c2Skpxb21DRm1iNnhaclJCNXNreUJLM3ZCZHR2VWt3?oc=5",
-     "vremya": "2026-12-29T11:45Z"
+     "izd": "El País",
+     "zagolovok": "Elena Bastidas se incorpora al séptimo Gobierno de la Generalitat Valenciana en tres años y medio",
+     "ssylka": "https://elpais.com/espana/comunidad-valenciana/2026-12-29/elena-bastidas-se-incorpora-al-septimo-gobierno-de-la-generalitat-valenciana-en-tres-anos-y-medio.html",
+     "vremya": "2026-12-29T16:20Z"
     }
    ]
   },
@@ -555,31 +533,19 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-29T10:56Z",
+   "pervoe": "2026-12-29T11:01Z",
    "poslednee": "2026-12-29T15:23Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQTdYZWxvdWtNa0l2T3ZqYncxMnZCSlpmbmZKQ0dPTTNLTFZ0VHNZNm5oT21zUlU4TG5ubGcxUWhsMDl0YkNCOGVKNHZyY2ZhT2owM21jRGtYZFlpeWJvSHctQmpoTEl1eDllUGxrOU51NEM2LTI4SU8zNDUzNTVielRKb2NvNzR0Um93b2R6ejREaEtqekdRYmpxdw?oc=5",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV0Fja2xKQXJneVl3X3RYT0llTzk1YmVmdUVCTGdxRzh3RkcwR0F2TDNlUWZCRzhGZkVOaFFMTzY1bkkzVERSdlFoLXVUdmZGajBDb0h1akNCN3ZjZ3l6MGpCdTA3dm9nWDAzMFJoY0VzZk5WNHVLd2MtbFdqNnR3eTZoWjlwX2ZDX2JQTWRIQkw5UC1aZW04V3FfWUJRNjhTRkZObWpLQS1xN0ZLUUFj?oc=5",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVTVHd1NaX2NFWlhWOVlJLXZvOUViSGE3MXo2TzQwQVpkYXl5b0FBSVNTVXc5dnhXVGdBcUg3cEFEQm45RTlxazZGdTRLcDgyYW9ndlZEaFlKem1XbVRSWmtCQ1gtV01tRjVJVVN4bU1kSzhDYTc4Yi0tRzM1T0MtcWFFU2QySjI4VUJJYUdNWVhROFYyRnVnVDhjVUM4SzdsVklhenRwZzM?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSkVCWHpsZjZTMnh4ZzhDX3VIbjROLWUwNVlvd1U3OE1CU1paWExFd213THFtVl9YSGFtb3Q2eWt6WnNvdlpzSVpqaUV5Ui1wd0dPUGc2NXlpSTdEb3BtRjNCclNUV21OZC04UmE5NzN2RGNZdm9BS1JNSmJhbnJvQWVLQ3NHSGN5ZmxNU00zMUtaR1VLZ0pQSW1pOA?oc=5",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3dIQXJBTE1ESW1tNnpna1hNem5YaVlnYXdmLUlWZFJ1R2FmNFY4aHI4eG83WERGUEpuX3djd3dsaHlPM3FsUEFsd2JMQVhPcWk2Uk1HX3BIS3lYa0ZmZTN5LXZIeXVaVXRzRDRoTGNmU3RzdUV0SkszbWFYSzRXU2N5UWVGbXN6dzRrcFNEbTlXU3otSWFacmZWNFBIZVNfWnVQdFI4THgtZw?oc=5",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYW55TmFMcDdISThfbVhYNzZPbHdVOHZWU3JNV3Q2UW94MDUwd01pMGJRVjlhLU5ZRDg3ZXZiTzNMcnlHNGZ0R1AwLUVLd2tocl9JY1lyT0JyeEZvR3VZYkxkVFlaYTZJb1BDTUJrVW1XMjNJeU1vV2pFNldOUC03ZXlreE9QY3paVVVQeU9VcldvQXM?oc=5",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc1pGaDZDQXFWbThBSERFRVZyaUlQNmV2d3o0RzQtcGNNaEtBUVlZbFJyTURHSHliN3FwUFBqRzBuZVJtaEIySFpVak9ERzZvS3lkOVd5ZC01dGNTbFZzSnF2eEEtbmpZTGZicUtnRWFpRGtBVHRicGJ0TXlRaEhUU3pKRGlfSllFNU1iTEVwQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOEZTWjR3S25ub21MdDJYbXQtSFJDMHoyM1RmeWozMlhqbFpRNm9iLWtmTllQS21KbEFldW92ZWxSQktfUDdXNHlYNVgzbzlsenpQNzJTbDMyMHk4VlZMR1VjdUhEemVMU1RoUnYtMjhkQ0h4cmpHTU9vZDM5RFduLXFLVXZCX0ZScW80SE83eEowQ1BnNEtnQ0otbmQ?oc=5"
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOEZTWjR3S25ub21MdDJYbXQtSFJDMHoyM1RmeWozMlhqbFpRNm9iLWtmTllQS21KbEFldW92ZWxSQktfUDdXNHlYNVgzbzlsenpQNzJTbDMyMHk4VlZMR1VjdUhEemVMU1RoUnYtMjhkQ0h4cmpHTU9vZDM5RFduLXFLVXZCX0ZScW80SE83eEowQ1BnNEtnQ0otbmQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHRWS3pSS0VXQTZXX0lleGJHcWhQOThnQjlMakl0WjZQWFhpTXpRYXRoQ0dzM0JzbWFJMFQ3RjJHZGl1Z2ZCdTVhV3JyR3FkN3hmYm5kbkV6NXlhUl84UVo5Z3M4STZ3TGhqYTNSUUkwSl9iMFVWdE85SFZ0OFBueVp4UkEzdkRmeHBFY3pnQmEzc3E2SXlKYUhPZWtfaHJvd21sRXZmbmRBVlhheVFvcl8wZUdDUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPLUVBQkdmczA4WDZ1T3l0eWhvTV9MYlBsby0zdlVaeEpwRXNGWUctTGg4bXhLTENxMV9Td1BmSjFsUC1SREVob1BnanJOM0I2eUhFNExaZ0dLbXpqQ2Q1RVlITDl4OXVHalBnRGhpS3JxaEZXTW9xaEJDamFhUVZKSmJQOEJVZTdGbWtpbV96ajBCWWlhTU5CVkFBeXh4UQ?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Fuencarral-Pardo - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQTdYZWxvdWtNa0l2T3ZqYncxMnZCSlpmbmZKQ0dPTTNLTFZ0VHNZNm5oT21zUlU4TG5ubGcxUWhsMDl0YkNCOGVKNHZyY2ZhT2owM21jRGtYZFlpeWJvSHctQmpoTEl1eDllUGxrOU51NEM2LTI4SU8zNDUzNTVielRKb2NvNzR0Um93b2R6ejREaEtqekdRYmpxdw?oc=5",
-     "vremya": "2026-12-29T10:56Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Sarrià-Sant Gervasi en Sarrià-Sant Gervasi: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV0Fja2xKQXJneVl3X3RYT0llTzk1YmVmdUVCTGdxRzh3RkcwR0F2TDNlUWZCRzhGZkVOaFFMTzY1bkkzVERSdlFoLXVUdmZGajBDb0h1akNCN3ZjZ3l6MGpCdTA3dm9nWDAzMFJoY0VzZk5WNHVLd2MtbFdqNnR3eTZoWjlwX2ZDX2JQTWRIQkw5UC1aZW04V3FfWUJRNjhTRkZObWpLQS1xN0ZLUUFj?oc=5",
-     "vremya": "2026-12-29T10:57Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Distrito Málaga-Oeste en Málaga-Norte: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
@@ -784,6 +750,33 @@
    ]
   },
   {
+   "tema": "El euríbor cierra diciembre en el 3,33 % provisional, máximo desde julio de 2024 - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-29T11:04Z",
+   "poslednee": "2026-12-29T11:45Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZFlNbUVKZVY1bHhzZE55VW1STVB6M2dqdEpLWUNZUFhwaDV4YkFJSWdubTN3VExoNFQ0U2NLMXk5TFdXUEQ5V194dXlNNVB5Yy1VYmNabnY5X3Jxbl81Mk5fYkNncVlNR1ZndVU4NllrbEhNVnROUUZUR2FPcUExd3ZpWEEtczJ1ZVJZYlJOdy1lWVl2UW9xdEsxTkNUSVNncW53b29TUFJkMmlKbDJLSFFVYmZhdXhlX21UYTBwTXpsUlBwX3BIc2tR?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vWV9ZVmkzcFVfX25TQVNzS1ZaUUY0d2pZXzJCUkVScG9qbTdDLXpQRTBhOVpEOTJHODFja3Y0SmZjeVU3NndXbnY5TmZQa3c2Skpxb21DRm1iNnhaclJCNXNreUJLM3ZCZHR2VWt3?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Los 642.842 pensionistas de Castilla y León ingresaron en diciembre 888 millones, el 5,8 por ciento más - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZFlNbUVKZVY1bHhzZE55VW1STVB6M2dqdEpLWUNZUFhwaDV4YkFJSWdubTN3VExoNFQ0U2NLMXk5TFdXUEQ5V194dXlNNVB5Yy1VYmNabnY5X3Jxbl81Mk5fYkNncVlNR1ZndVU4NllrbEhNVnROUUZUR2FPcUExd3ZpWEEtczJ1ZVJZYlJOdy1lWVl2UW9xdEsxTkNUSVNncW53b29TUFJkMmlKbDJLSFFVYmZhdXhlX21UYTBwTXpsUlBwX3BIc2tR?oc=5",
+     "vremya": "2026-12-29T11:04Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El euríbor cierra diciembre en el 3,33 % provisional, máximo desde julio de 2024 - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vWV9ZVmkzcFVfX25TQVNzS1ZaUUY0d2pZXzJCUkVScG9qbTdDLXpQRTBhOVpEOTJHODFja3Y0SmZjeVU3NndXbnY5TmZQa3c2Skpxb21DRm1iNnhaclJCNXNreUJLM3ZCZHR2VWt3?oc=5",
+     "vremya": "2026-12-29T11:45Z"
+    }
+   ]
+  },
+  {
    "tema": "Se jubila el número dos de Planifica Madrid, la empresa pública en el centro de la investigación del ‘caso ático’ del Gobierno de Ayuso",
    "izdaniy": 1,
    "izdaniya": [
@@ -824,6 +817,26 @@
    ]
   },
   {
+   "tema": "La pensión media de los nuevos jubilados se dispara un 13% en la última década hasta los 1.620 euros",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-29T11:33Z",
+   "poslednee": "2026-12-29T11:33Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/pension-media-los-nuevos-jubilados-se-dispara-un-13-ultima-decada-hasta-los-1-620-euros_7078649_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La pensión media de los nuevos jubilados se dispara un 13% en la última década hasta los 1.620 euros",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/pension-media-los-nuevos-jubilados-se-dispara-un-13-ultima-decada-hasta-los-1-620-euros_7078649_0.html",
+     "vremya": "2026-12-29T11:33Z"
+    }
+   ]
+  },
+  {
    "tema": "Alcohol al volante: la multa no es lo más caro - EFE Comunica",
    "izdaniy": 1,
    "izdaniya": [
@@ -840,26 +853,6 @@
      "zagolovok": "Alcohol al volante: la multa no es lo más caro - EFE Comunica",
      "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWekRMWmNmOVUxWnhGU0tDclo0d1AxTmJ3Vm5SdldZV09wTm1WcTRtNzc1TnduV1pZZVhYclFfbnpaMkFmUWxDZEllUUplbkctOTR2MFNFdjFKZEdBc3l2eHdLMDlWSGVidXJORHpsMjFJY3prSWJFR2xsM3Y1MDA?oc=5",
      "vremya": "2026-12-29T11:13Z"
-    }
-   ]
-  },
-  {
-   "tema": "La factura de las pensiones contributivas marca un nuevo récord y rebasa los 200.000 millones al año",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-29T10:55Z",
-   "poslednee": "2026-12-29T10:55Z",
-   "ssylki": [
-    "https://elpais.com/economia/2026-12-29/la-factura-de-las-pensiones-contributivas-marca-un-nuevo-record-y-rebasa-los-200000-millones-al-ano.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "La factura de las pensiones contributivas marca un nuevo récord y rebasa los 200.000 millones al año",
-     "ssylka": "https://elpais.com/economia/2026-12-29/la-factura-de-las-pensiones-contributivas-marca-un-nuevo-record-y-rebasa-los-200000-millones-al-ano.html",
-     "vremya": "2026-12-29T10:55Z"
     }
    ]
   }
