@@ -109,6 +109,8 @@ for (const key of keys) { const e = { BOT_KV: kv({}) }; const x = await GO.onReq
 { const x = await GO.onRequestGet({ params: { key: 'otel-lp214874-990212-2' }, env: { BOT_KV: kv({}) }, request: new Request('https://kalmykovgroup.com/go/otel-lp214874-990212-2?src=fbp1229n'), waitUntil() {} }); const l = x.headers.get('location') || '';
   ok(l.startsWith('https://hotels.kalmykovgroup.com/hotels/lp214874?checkin=2099-02-12&checkout=2099-02-14&'), 'ссылка на отель из поста: ' + l);
   ok(GO.otelUrl('lp1d813', '270205', 2, 'ru', new Date('2027-02-06T10:00:00Z')).includes('checkin=2027-02-20&checkout=2027-02-22'), 'ссылка на отель: прошедшая дата'); }
+{ const { pickAd, channelFoot } = await import(D + '/_kg/ads.js'); const f = channelFoot(pickAd('квартира', 'avto', '3', true, 'otel-lp214874-990212-1'), 'ek', []);
+  ok(f.includes('/go/otel-lp214874-990212-1?src=ek') && f.includes('Этот отель сразу с датами'), 'канал экономики: нет ссылки на отель из поста ' + f); }
 // 24.12.2026: Sputnik8 вёл на удалённую страницу Испании
 { const { strana } = await import(D + '/functions/go/tp/[[path]].js');
   { ok(/%2Fru%2Fvalencia/.test(strana('https://tp.media/r?marker=809770&u=https%3A%2F%2Fwww.sputnik8.com%2Fru%2Fspain')), 'Sputnik8 ведёт на удалённую страницу'); ok(strana('https://tp.media/r?marker=809770&u=https%3A%2F%2Fwww.airalo.com%2Fru%2Fspain').includes('spain'), 'чужая ссылка изменилась'); } }

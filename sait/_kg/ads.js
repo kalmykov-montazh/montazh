@@ -331,6 +331,7 @@ export function pickAd(text, last, pos, econ, forced) {
   const recent = String(last || '').split(',').filter(Boolean);
   const out = (k, p, own) => [k, own || A[k], p, [k, ...recent.filter(x => x !== k)].slice(0, 6).join(',')];
   if (forced && A[forced]) return out(forced, pos);
+  if (/^otel-lp[0-9a-f]+-\d{6}-1$/.test(forced || '')) return [forced, '🏨 Этот отель сразу с датами', pos, recent.join(',')]; // 29.12.2026: пост «один отель, две цены» по пятницам
   const t = String(text || '').toLowerCase();
   if (!BEZ_TEMY.test(t)) for (const [re, k, own] of (econ ? TOPIC_ECON : TOPIC_NEWS)) if (!recent.includes(k) && est(re, t)) return out(k, pos, own);
   let p = (parseInt(pos, 10) || 0) % ROTA.length;
