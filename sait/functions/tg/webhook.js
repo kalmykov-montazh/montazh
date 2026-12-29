@@ -6,6 +6,7 @@ import { srokiStart, srokiStep, srokiText } from '../../_kg/sroki.js'; // 18.12.
 import { hotelStep, hotelText, hotelDebug, askCity, askFallas } from '../../_kg/hotels.js'; // 16.12.2026: автоподборка отелей
 import { toUa, uaLink } from '../../_kg/ua.js'; // 22.12.2026: украинский режим бота
 import { SEGS, segQuestion, segAnswer, guideRows, shareRow, humanRow, RAZBOR_TEXT, HUMAN_TEXT, vnzhStatusQ, vnzhStatusA } from '../../_kg/botplus.js'; // 03.12.2026: доработка бота
+import { otelOtchet } from '../../_kg/otel.js'; // 29.12.2026: переходы на отели из постов
 import { otkryt, gaidyOtchet } from '../../_kg/gaidy.js'; // 29.12.2026: гайды на главной по кругу
 import { MIF_ROW, mifStart, mifStep, mifOtchet } from '../../_kg/mif.js'; // 28.12.2026: игра «Правда или миф»
 // Публичный бот: выдаёт PDF-шпаргалки с сайта и запоминает людей (лиды).
@@ -344,6 +345,8 @@ export async function onRequestPost({ request, env }) {
         const out = [];
         for (const [id, src, name] of rows.slice(-40)) out.push(`youtu.be/${id} — ${({ nov: 'канал новостей', ek: 'канал экономики', kripto: 'крипто-канал' })[src] || src}: ${await env.BOT_KV.get(name) || 0}`);
         await tg(env, 'sendMessage', { chat_id: chat, disable_web_page_preview: true, text: 'Переходы на лонги YouTube из каналов\n\n' + (out.join('\n') || 'Пока пусто, считаем с 21.12.2026') });
+      } else if (text === '/otel' && svoy(env, m.from)) {
+        await tg(env, 'sendMessage', { chat_id: chat, text: env.STAT_DB ? await otelOtchet(env.STAT_DB).catch(e => 'База не ответила: ' + e.message) : 'База D1 не подключена' });
       } else if (text === '/gaidy' && svoy(env, m.from)) {
         await tg(env, 'sendMessage', { chat_id: chat, text: await gaidyOtchet(env, PAID) });
       } else if (text === '/mif' && svoy(env, m.from)) {

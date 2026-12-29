@@ -373,6 +373,23 @@ for _l, _go in (('en', 'home_en'), ('es', 'home_es')):
     if re.search('[а-яё]', _v, re.I): bad.append(f'главная {_l}: русские слова на странице: {re.search("[^<>]*[а-яё][^<>]*", _v, re.I)[0][:60]}')
 for _l in ('en', 'es'):  # плашка cookies ведёт сюда (29.12.2026)
     if 'id="cookies"' not in (ROOT / f'sait/{_l}/legal.html').read_text('utf-8'): bad.append(f'{_l}/legal.html: пропала метка cookies')
+# 29.12.2026: пост «один отель, две цены» — пакет для соцсетей: 1 ночь, свои ссылки, без дублей
+import importlib.util as _iu, datetime as _odt
+_osp = _iu.spec_from_file_location('otel_vhod', ROOT / 'tools/otel_vhod.py'); _ov = _iu.module_from_spec(_osp); _osp.loader.exec_module(_ov)
+_ou = 'https://kalmykovgroup.com/go/otel-lp214874-270214-1?src='
+_oj = {'data': '2027-01-05', 'gorod': 'Валенсия', 'kogda': '14 февраля', 'klyuch': 'otel-lp214874-270214-1', 'booking': 119, 'nasha': 95, 'podpis': '1 ночь на двоих', 'proverka': '5 января',
+       'teksty': {'threads': 'Цена за 1 ночь', 'twitter': '1 ночь ' + _ou + 'x', 'tiktok': '1 ночь'}, 'vremya': {'threads': '20:15', 'twitter': '20:30', 'tiktok': '19:20'}}
+if _ov.oshibki(_oj): bad.append('отель: годный пакет не принят: ' + str(_ov.oshibki(_oj)))
+for _okl, _oz, _och in (('klyuch', 'otel-lp214874-270214-2', '2 ночи'), ('nasha', 130, 'мы дороже'), ('podpis', '2 ночи', 'подпись'), ('teksty', {'twitter': '1 ночь ' + _ou + 'th'}, 'чужая метка'), ('teksty', {'threads': '1 ночь ' + _ou + 'th'}, 'ссылка в Threads'), ('teksty', {'bluesky': '1 ночь ' + 'а' * 300}, 'длина')):
+    if not _ov.oshibki({**_oj, _okl: _oz}): bad.append('отель: сломанный пакет прошёл: ' + _och)
+_ot = _odt.datetime(2027, 1, 5, 20, 20)
+if not _ov.pora(_oj, 'threads', {}, _ot) or _ov.pora(_oj, 'twitter', {}, _ot) or _ov.pora(_oj, 'threads', {}, _ot + _odt.timedelta(days=1)): bad.append('отель: время выхода')
+for _ox in ({'status': 'идёт'}, {'id': '1', 'status': 'ошибка'}, {'status': 'вышел'}, {'popytki': 3}):
+    if _ov.pora(_oj, 'threads', {'2027-01-05': {'threads': _ox}}, _ot): bad.append(f'отель: будет дубль при {_ox}')
+_oc = _ov.cel('tiktok', _oj)
+if not (_oc['autoAddMusic'] and _oc['isYourBrand'] and _ov.KART['tiktok'] == ['tt1', 'tt2', 'tt3']): bad.append('отель: TikTok без музыки, пометки рекламы или 3 картинок')
+for _of in ('index.html', 'ua.html'):
+    if '/otel/polosa.js' not in (ROOT / 'sait' / _of).read_text('utf-8'): bad.append(f'{_of}: пропала полоска «Отели из моих постов»')
 print('файлов проверено:', len(files))
 print('НАЙДЕНО %d:\n%s' % (len(bad), '\n'.join(bad)) if bad else 'РОБОТЫ В ПОРЯДКЕ')
 sys.exit(1 if bad else 0)

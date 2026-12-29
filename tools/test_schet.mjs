@@ -26,6 +26,9 @@ for (const [i, t] of ['home', 'katalog-pokupki', 'home_es', 'st', 'st_top', 'mai
 for (const [i, t] of ['nov', 'ek', 'fbp1226n', 'fb', 'th', 'yt', 'bot', 'ig-s04', 'pdf', 'storis', 'sait', ''].entries()) { const p = row(db, 'go:avto'); await go('avto', t && '?src=' + t, '2.2.1.' + i); ok(row(db, 'go:avto').n === p.n + 1, 'живой клик извне помечен: ' + t); }
 { const p = row(db, 'go:avto'); await go('avto', '?src=nov', '2.3.1.1', { 'accept-language': '' }); ok(row(db, 'go:avto').s === p.s + 1, 'браузер без языка не помечен'); }
 ok(store.puts === 0, 'клик пишет в KV'); ok((await MO.onRequestGet({ env, request: rq('/montazh/start', '3.1.1.1'), waitUntil: p => mem.w = p })).status === 302, 'montazh/start сломан'); await mem.w; ok(row(db, 'dl:montazh').n === 1, 'dl:montazh не посчитан');
+// 29.12.2026: отчёт /otel в боте — переходы на отели из постов по сетям
+{ const { otelOtchet } = await import(D + '/_kg/otel.js'); for (const [i, t] of ['fbp0105n', 'x', 'igotel', 'ig-s31', 'ttotel', 'gm'].entries()) await go('otel-lp214874-990212-1', '?src=' + t, '2.4.1.' + i);
+  const o = await otelOtchet(db); for (const x of ['Facebook: 1 за 7', 'X: 1 за 7', 'Instagram, шапка: 1', 'Instagram, сторис: 1', 'TikTok, шапка: 1', 'Google-карточка: 1', 'Всего: 6']) ok(o.includes(x), 'отчёт /otel: нет «' + x + '» ' + o); }
 // робот по списку ссылок с одного адреса; накрутка со сменой адресов
 db = env.STAT_DB = base(); mem.clear(); for (let i = 0; i < 20; i++) await bump(env, rq('/go/x' + i, '4.4.4.4'), ['go:x' + i]);
 let q = db.s.prepare('SELECT SUM(n) n, SUM(s) s FROM kliki').get(); ok(q.n === 5 && q.s === 15, 'обход ссылок: ' + JSON.stringify(q));

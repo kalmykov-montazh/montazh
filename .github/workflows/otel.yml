@@ -1,0 +1,48 @@
+name: Отель из поста — страница /otel и соцсети
+
+# 29.12.2026, решение Евгения: пост «один отель, две цены» 2 раза в неделю во всех соцсетях. Пакет кладёт задача на Диск
+# «Брокер/Посты/Отели вход», порядок — tools/otel_vhod.py и scripts/otel_dve_ceny/README.md. Facebook выпускает робот на компьютере.
+on:
+  schedule:
+    - cron: "8,28,48 12-22 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: {group: otel, cancel-in-progress: false}
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      TZ: Europe/Madrid
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ github.ref_name }}"}
+      - uses: ./.github/actions/rclone
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - name: Пакеты с Диска
+        run: |
+          rclone mkdir "montazh:Брокер/Посты/Отели вход"
+          mkdir -p otv && rclone copy "montazh:Брокер/Посты/Отели вход" otv --max-depth 1 --max-age 4d --include "20*" --include "_sostoyanie.json"
+          # отметки нужны всегда, даже старые; файл есть на Диске, а не скачался — стоп, иначе дубли
+          if rclone lsf "montazh:Брокер/Посты/Отели вход" --files-only | grep -qx "_sostoyanie.json"; then rclone copyto "montazh:Брокер/Посты/Отели вход/_sostoyanie.json" otv/_sostoyanie.json; test -s otv/_sostoyanie.json; fi
+          ls otv
+      - name: Соцсети
+        run: |
+          export BLOTATO_KEY="$(rclone cat "montazh:Общее/Робот/blotato_ключ.txt")"
+          echo "::add-mask::$BLOTATO_KEY"
+          python3 tools/otel_vhod.py seti otv
+      - name: Страница
+        if: always()
+        run: |
+          ls otv/20*.json > /dev/null 2>&1 || exit 0
+          pip install -q pillow
+          python3 tools/otel_vhod.py sait otv
+          git add sait/otel
+          git diff --cached --quiet && exit 0
+          git config user.name "kalmykov-robot"; git config user.email "robot@kalmykovgroup.com"
+          git commit -qm "Отель из поста: страница /otel"
+          bash tools/otpravit.sh
