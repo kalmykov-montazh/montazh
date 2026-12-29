@@ -239,3 +239,6 @@
 2026-12-28 | https://kalmykovgroup.com/polezno/ua/skolko-stoit-vnzh-posle-vremennoy-zashchity | 28.12 запрошено
 2026-12-28 | https://kalmykovgroup.com/en/guides/2026-12-01-barcelona-airport-security-strike-3-december-7-january | 28.12 запрошено
 2026-12-28 | https://kalmykovgroup.com/es/guias/2026-12-01-huelga-seguridad-aeropuerto-barcelona-el-prat-navidad | 28.12 запрошено
+2026-12-29 | https://kalmykovgroup.com/en/guides/three-kings-day-gifts-spain | 29.12 запрошено (новый заголовок)
+2026-12-29 | https://kalmykovgroup.com/en/guides/january-sales-spain-2027 | 
+2026-12-29 | https://kalmykovgroup.com/es/guias/huelgas-espana-calendario | 
