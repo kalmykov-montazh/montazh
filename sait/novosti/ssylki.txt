@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+29.12 Минимальная зарплата и уборка 2027 | https://kalmykovgroup.com/novosti/2026-12-29-s-pyatnitsy-minimalnaya-zarplata-1-286-v-mesyats-i-chas-ubor | полная
 28.12 Самокаты без сертификата с января | https://kalmykovgroup.com/novosti/2026-12-28-cherez-25-dney-starye-samokaty-bez-sertifikata-okazhutsya-vn | полная
 28.12 Свет за январь может обойтись в 103  вместо 72  го | https://kalmykovgroup.com/novosti/2026-12-28-svet-za-yanvar-mozhet-oboytis-v-103-vmesto-72-god-nazad | коротко
 28.12 Король выбирает кандидата в премьеры | https://kalmykovgroup.com/novosti/2026-12-28-korol-2-dnya-vybiraet-kandidata-v-premery-5-partiy-ne-pridut | полная
@@ -38,4 +39,3 @@
 19.12 Шторм Диана дошёл | https://kalmykovgroup.com/novosti/2026-12-19-shtorm-diana-doshel-do-ispanii-v-galisii-zakryli-naberezhnye | полная
 19.12 Скидки на бензин и свет до 31 декабря | https://kalmykovgroup.com/novosti/2026-12-19-skidki-na-benzin-i-svet-mogut-zakonchitsya-cherez-12-dney | полная
 18.12 Ядовитые семена курица перец паштет | https://kalmykovgroup.com/novosti/2026-12-18-v-gotovoy-kuritse-iz-carrefour-mogut-byt-yadovitye-semena-ee | полная
-18.12 Рождественский режим на дорогах | https://kalmykovgroup.com/novosti/2026-12-18-do-6-yanvarya-po-dorogam-ispanii-zhdut-23-9-milliona-poezdok | полная
