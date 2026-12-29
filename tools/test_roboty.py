@@ -316,7 +316,11 @@ for _n in ('index.html', 'ua.html'):
         if f'id="{_i}"' not in _h: bad.append(f'главная {_n}: пропало поле или раздел {_i}')
     if 'class="newsbox"' in _h or '/kg.css' in _h: bad.append(f'главная {_n}: робот вставил блок старого вида')
     _ck = (ROOT / 'sait/functions/p/clk.js').read_text('utf-8')
+    _gd = re.findall(r"'(\w+)'", re.search(r"GAIDY = \[(.*?)\]", _ck)[1])   # гайды по кругу
+    _tr = [re.findall(r"'(\w+)'", x) for x in re.findall(r"\[('\w+'(?:,'\w+'){2})\]", re.search(r'var N=\[(.*?)\],\n', _h)[1])]
+    if len(_tr) != 4 or {x for t in _tr for x in t} != set(_gd) or any(_h.count(f'data-k="gl-g-{x}"') != 1 for x in _gd): bad.append(f'главная {_n}: гайды по кругу — в тройках, на странице и в clk.js разные гайды')
     for _k in set(re.findall(r'data-k="([^"]+)"', _h)):
+        if _k.removeprefix('gl-g-') in _gd: continue
         if f"'{_k.removeprefix('gl-')}'" not in _ck: bad.append(f'главная {_n}: нажатие {_k} не считается, добавить в sait/functions/p/clk.js')
 _h = (ROOT / 'sait/specialisty/index.html').read_text('utf-8')   # 29.12.2026: сборка каталога уже теряла их
 for _w in ('G-6XKHV3W9L5', 'cloudflareinsights', '/vis.js', 'id="naverh"', 'id="kgck"'):

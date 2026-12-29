@@ -123,11 +123,12 @@ async function firstTime(request, tag) {
 }
 
 // Прибавить 1 к счётчикам keys (например ['go:oteli', 'go:oteli:nov']), только для живого человека и один раз за 30 минут
-export async function bump(env, request, keys, ttl) {
+// pokaz = true: это показ, а не нажатие. В счёт «много разных ссылок подряд» не идёт, иначе живой человек быстрее попадёт в роботы
+export async function bump(env, request, keys, ttl, pokaz = false) {
   if (!keys.length || !isHuman(request)) return;
   if (env.STAT_DB) {
     if (!(await firstTime(request, keys[0]))) return;
-    let p = await tooFast(request, keys[0]) ? 'много разных ссылок подряд' : podozritelno(request);
+    let p = !pokaz && await tooFast(request, keys[0]) ? 'много разных ссылок подряд' : podozritelno(request);
     if (!p && await tooManyAll(100, 'z')) p = 'наплыв на весь сайт';
     if (p && await tooManyAll(100, 's')) return;
     try { await schetPlus(env.STAT_DB, keys, p); } catch (e) { console.log('D1 запись, ошибка: ' + (e && e.message)); }

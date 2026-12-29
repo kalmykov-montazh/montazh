@@ -423,3 +423,5 @@ dialog.vd{border:0;padding:0;background:none;max-width:none;overflow:visible}dia
 #ygm{display:none}
 @media(min-width:2100px){.yts{grid-row:12;grid-column:1/-1}.yh h2{font-size:38px}.yh a{font-size:21px;padding:18px 32px}.yg{grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}.yg b{font-size:21px}}
 @media(max-width:700px){.yh{display:block;margin-bottom:13px}.yh h2{font-size:23px}.yh a{display:block;text-align:center;margin-top:11px;padding:13px}.yg{grid-template-columns:minmax(0,1fr);gap:13px}.yg b{font-size:17px;padding:11px 14px 14px}.yg:not(.on) a:nth-child(n+3){display:none}#ygm{display:block;width:100%;margin-top:13px;min-height:50px;border:1.5px solid #EDB52F;border-radius:12px;background:#fff;font-weight:800;font-size:16.5px;cursor:pointer}}
+/* гайд в витрине недели: короткое описание, полное — в списке «ещё» */
+.gb .dl{display:none}

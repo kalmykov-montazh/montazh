@@ -6,6 +6,7 @@ import { srokiStart, srokiStep, srokiText } from '../../_kg/sroki.js'; // 18.12.
 import { hotelStep, hotelText, hotelDebug, askCity, askFallas } from '../../_kg/hotels.js'; // 16.12.2026: автоподборка отелей
 import { toUa, uaLink } from '../../_kg/ua.js'; // 22.12.2026: украинский режим бота
 import { SEGS, segQuestion, segAnswer, guideRows, shareRow, humanRow, RAZBOR_TEXT, HUMAN_TEXT, vnzhStatusQ, vnzhStatusA } from '../../_kg/botplus.js'; // 03.12.2026: доработка бота
+import { otkryt, gaidyOtchet } from '../../_kg/gaidy.js'; // 29.12.2026: гайды на главной по кругу
 import { MIF_ROW, mifStart, mifStep, mifOtchet } from '../../_kg/mif.js'; // 28.12.2026: игра «Правда или миф»
 // Публичный бот: выдаёт PDF-шпаргалки с сайта и запоминает людей (лиды).
 // Переменные в Cloudflare Pages: TG_TOKEN (секрет, вносит Евгений), ADMIN_USERNAME (Kalmykov_broker). Секрет вебхука выводится из токена.
@@ -261,6 +262,7 @@ export async function onRequestPost({ request, env }) {
         const k = PAID[(bm[1] || 'arenda').toLowerCase()] ? (bm[1] || 'arenda').toLowerCase() : 'arenda';
         const u = await remember(env, m.from, '', bm[2] || '');
         await tg(env, 'sendMessage', Object.assign({ chat_id: chat }, offerMsg(k, m.from.id)));
+        if (!svoy(env, m.from)) await otkryt(env, k, (bm[2] || '').toLowerCase());
         await paidView(env, u, m.from, k, bm[2] || 'link');
         return new Response('ok');
       }
@@ -342,6 +344,8 @@ export async function onRequestPost({ request, env }) {
         const out = [];
         for (const [id, src, name] of rows.slice(-40)) out.push(`youtu.be/${id} — ${({ nov: 'канал новостей', ek: 'канал экономики', kripto: 'крипто-канал' })[src] || src}: ${await env.BOT_KV.get(name) || 0}`);
         await tg(env, 'sendMessage', { chat_id: chat, disable_web_page_preview: true, text: 'Переходы на лонги YouTube из каналов\n\n' + (out.join('\n') || 'Пока пусто, считаем с 21.12.2026') });
+      } else if (text === '/gaidy' && svoy(env, m.from)) {
+        await tg(env, 'sendMessage', { chat_id: chat, text: await gaidyOtchet(env, PAID) });
       } else if (text === '/mif' && svoy(env, m.from)) {
         await tg(env, 'sendMessage', { chat_id: chat, text: await mifOtchet(env) });
       } else if (text === '/kliki' && m.from && (m.from.username === env.ADMIN_USERNAME || OWN.includes((m.from.username || '').toLowerCase()))) {
@@ -364,7 +368,7 @@ export async function onRequestPost({ request, env }) {
         for (const k of Object.keys(GUIDES)) dl[k] = (await env.BOT_KV.get('dl:' + k)) || 0;
         // 03.12.2026: нажатия на главной за 7 дней (/p/clk): chek — чек-лист, chekm — мобильная кнопка чек-листа, razbor — WhatsApp разбора, razbortg — Telegram разбора
         const ck = {}, since = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10), cl = await env.BOT_KV.list({ prefix: 'clk:' });
-        for (const k of cl.keys) { const [, bt, d] = k.name.split(':'); if (d >= since) ck[bt] = (ck[bt] || 0) + Number(await env.BOT_KV.get(k.name) || 0); }
+        for (const k of cl.keys) { const [, bt, d] = k.name.split(':'); if (d >= since && !/^(gv|gb|gl-ge?)-/.test(bt)) ck[bt] = (ck[bt] || 0) + Number(await env.BOT_KV.get(k.name) || 0); }
         await tg(env, 'sendMessage', { chat_id: chat, text: `Людей в боте: ${list.keys.length}\nПо шпаргалкам: ${JSON.stringify(cnt)}\nОткуда пришли: ${JSON.stringify(srcs)}\nКто они: ${JSON.stringify(segs)}\nУдалили бот (видно, когда бот пытался написать): ${blocked}\nОтписались от подборок: ${stopped}\nСкачали с сайта без бота: ${JSON.stringify(dl)}\nНажатия на главной за 7 дней: ${JSON.stringify(ck)}` });
       } else {
         // Любое сообщение человека — Евгению, чтобы ответил сам
