@@ -875,9 +875,8 @@ def main():
         urls += [(f'/{lang}/', TODAY), (f'/{lang}/{UI[lang]["art"]}/', TODAY)]
         report.append(f'{lang}: {len(items)} статей' + (f', без перевода в блоке «Поездки»: {miss}' if miss else ''))
     try:  # 06.12.2026: языковые школы на EN/ES (tools/shkoly_intl.py)
-        import shkoly_intl
-        for lang in ('en', 'es'): shkoly_intl.build(lang)
-        urls += [(f'/{shkoly_intl.DIR[l]}/{p}', TODAY) for l in ('en', 'es') for p in shkoly_intl.PAGES]
+        import shkoly_build; shkoly_build.build()   # 29.12.2026: новый вид, 4 языка сразу
+        urls += [(shkoly_build.URL[l](s), TODAY) for l in ('en', 'es') for s in ('',) + shkoly_build.SL]
     except Exception as e: print('shkoly_intl:', e)
     try:  # 07.12.2026: страховка (Анна) на EN/ES (tools/strahovka_intl.py)
         import strahovka_intl; strahovka_intl.main()

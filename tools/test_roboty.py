@@ -325,6 +325,14 @@ for _n in ('pokupki', 'en/shopping', 'es/compras'):   # 29.12.2026: то же т
     _h = (ROOT / f'sait/{_n}/index.html').read_text('utf-8')
     for _w in ('G-6XKHV3W9L5', 'cloudflareinsights', '/vis.js', 'id="naverh"', 'id="kgck"'):
         if _w not in _h: bad.append(f'{_n}: пропало {_w}')
+# 29.12.2026: языковые школы в новом виде (tools/shkoly_build.py), поля заявки стережём: сервер sait/functions/p/shkola-zayavka.js
+for _p in ('shkoly/{}index.html', 'shkoly/{}ua.html', 'en/schools/{}index.html', 'es/escuelas/{}index.html'):
+    for _s in ('', 'espanole/', 'aip/', 'euroace/'):
+        _h = (ROOT / 'sait' / _p.format(_s)).read_text('utf-8')
+        _w = ['/zayavki.css', 'G-6XKHV3W9L5', 'cloudflareinsights', '/vis.js', 'id="naverh"', 'id="kgck"', 'hreflang="uk"', 'hreflang="es"'] + (['/p/shkola-zayavka', 'id="nm"', 'id="ml"', 'id="tl"', 'id="how"', 'id="gl"', 'id="ok"', 'value="Экзамен DELE"', 'data-v="Звонок"'] if _s else ['class="sk"'])
+        for _x in _w:
+            if _x not in _h: bad.append(f'школы {_p.format(_s)}: пропало {_x}')
+        if 'class="kg-top"' in _h: bad.append(f'школы {_p.format(_s)}: вторая шапка старого вида')
 # 29.12.2026: английская и испанская главные в новом виде (tools/glavnaya_intl.py)
 for _l, _go in (('en', 'home_en'), ('es', 'home_es')):
     _h = (ROOT / f'sait/{_l}/index.html').read_text('utf-8')

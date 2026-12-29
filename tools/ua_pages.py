@@ -9,14 +9,16 @@ from pathlib import Path
 SITE = Path(__file__).resolve().parent.parent / 'sait'
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-PAGES = ['shkoly', 'shkoly/aip', 'shkoly/espanole', 'shkoly/euroace', 'strahovka', 'poezdki', 'pokupki', 'specialisty',
+# страницы нового вида собирают украинскую версию сами (tools/shkoly_build.py)
+NOVYE = ['shkoly', 'shkoly/aip', 'shkoly/espanole', 'shkoly/euroace']
+PAGES = ['strahovka', 'poezdki', 'pokupki', 'specialisty',
          'oae', 'zhile', 'kondicionery', 'mebel', 'upravlenie', 'perevod-deneg', 'rastamozhka', 'perevodchik', 'diplom', 'avtotur']
 
 def ua_url(path):
     """/shkoly/aip/ -> /shkoly/aip/ua, если украинская версия есть."""
     p = path.strip('/')
     if p == '': return '/ua'
-    if p in PAGES or p in ('yuristy', 'ipoteka'): return f'/{p}/ua'
+    if p in PAGES + NOVYE or p in ('yuristy', 'ipoteka'): return f'/{p}/ua'
     if p == 'novosti': return '/novosti/ua/'
     if p.startswith('novosti/') and (SITE / 'novosti' / 'ua' / (p.split('/', 1)[1] + '.html')).exists(): return '/novosti/ua/' + p.split('/', 1)[1]
     if p.startswith('polezno/') and (SITE / 'polezno' / 'ua' / (p.split('/', 1)[1] + '.html')).exists(): return '/polezno/ua/' + p.split('/', 1)[1]

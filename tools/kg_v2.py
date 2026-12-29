@@ -298,7 +298,7 @@ def strip(s):
 def process(rel):
     p = os.path.join(SAIT, rel)
     s = open(p, encoding='utf-8').read()
-    if MARK in s or '<body' not in s: return False
+    if MARK in s or '<body' not in s or '/zayavki.css' in s: return False   # zayavki.css — новый вид 29.12.2026, шапка своя
     if 'class="kga"' in s:  # пробная страница 10.12 — убрать старую шапку, собрать заново нельзя: исходник уже переставлен
         s = s.replace('<body class="kga">', '<body class="kgs kga">', 1)
         s = s.replace('/kg-article.css?v=1', '/kg-article.css?v=' + CSS_V)
