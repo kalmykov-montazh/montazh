@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-29T14:56Z",
+ "obnovleno": "2026-12-29T15:17Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 7 подходящих из 24 свежих",
-  "RTVE: 4 подходящих из 85 свежих",
-  "El País: 4 подходящих из 14 свежих",
-  "El Mundo: 7 подходящих из 13 свежих",
-  "20minutos: 6 подходящих из 21 свежих",
-  "Europa Press: 7 подходящих из 8 свежих",
+  "EFE: 5 подходящих из 18 свежих",
+  "RTVE: 4 подходящих из 75 свежих",
+  "El País: 3 подходящих из 12 свежих",
+  "El Mundo: 5 подходящих из 12 свежих",
+  "20minutos: 7 подходящих из 18 свежих",
+  "Europa Press: 8 подходящих из 9 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Álvarez de Toledo confirma que propondrá eliminar las lenguas cooficiales en el Congreso - EFE - Agencia de noticias",
+   "tema": "Feijóo quita hierro a sus diferencias con Abascal sobre la situación en Cuba porque aún no hay pacto de gobierno",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -23,7 +23,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-29T09:24Z",
-   "poslednee": "2026-12-29T14:35Z",
+   "poslednee": "2026-12-29T15:03Z",
    "ssylki": [
     "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
@@ -184,20 +184,27 @@
      "zagolovok": "Álvarez de Toledo confirma que propondrá eliminar las lenguas cooficiales en el Congreso - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWmpuVWlIb21MbzJ3MXdpQUpULXdrTUtvMHNDazVfSVQ1dHdmTjBNM1BRZ3E3V09PTmswRmVPS2F6d1F5S2d4UHI5c0J4cVVwQjVRMF9kNXlRMkRwYVZuNk90MVpoUVZlZEkyN1hibDYwc083VEg1dzRTVHhKcWN3NEFPdk51SXVKU0dLWVdnVGczU0Z2RjFKOElTNEdBeUFLZkE?oc=5",
      "vremya": "2026-12-29T14:35Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Feijóo quita hierro a sus diferencias con Abascal sobre la situación en Cuba porque aún no hay pacto de gobierno",
+     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-quita-hierro-diferencias-abascal-situacion-cuba-porque-aun-no-hay-pacto-gobierno-20261229160347.html",
+     "vremya": "2026-12-29T15:03Z"
     }
    ]
   },
   {
-   "tema": "Feijóo asegura que su \"prioridad\" es que Vox esté en el Gobierno - RTVE.es",
-   "izdaniy": 4,
+   "tema": "Feijóo afirma que su \"prioridad\" es gobernar con Vox y que hablará con todos antes de la investidura menos con Bildu",
+   "izdaniy": 5,
    "izdaniya": [
+    "20minutos",
     "EFE",
     "El Mundo",
     "El País",
     "RTVE"
    ],
    "pervoe": "2026-12-29T13:44Z",
-   "poslednee": "2026-12-29T14:38Z",
+   "poslednee": "2026-12-29T15:00Z",
    "ssylki": [
     "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
@@ -256,6 +263,12 @@
      "zagolovok": "Feijóo asegura que su \"prioridad\" es que Vox esté en el Gobierno - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1U0QUR3Y1pWdE4xRDU4REZGR2oyTUMxMGVxX2ZUSko4X2pRMUZaWnRJQ0NQemw3bGRmc1NDWkpSckZzelNIUU5jTkdvWlZUaXZKWXgzajVDTGlYdGNJaWpUSmgtZ1FfVzRoNjJhd21DNXpCWXhfeENVVjZzdmpxR0hsZlE5aERDRkgyMEZUcnNYSFl2QXpyVWpXXzZ0YXU1cHBwRGZNV0xpMVFuaGRDRV9lZzRnODY1TFdUSlJwM2o?oc=5",
      "vremya": "2026-12-29T14:38Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Feijóo afirma que su \"prioridad\" es gobernar con Vox y que hablará con todos antes de la investidura menos con Bildu",
+     "ssylka": "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html",
+     "vremya": "2026-12-29T15:00Z"
     }
    ]
   },
@@ -362,6 +375,26 @@
      "zagolovok": "El euríbor cierra diciembre en el 3,33 % provisional, máximo desde julio de 2024 - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vWV9ZVmkzcFVfX25TQVNzS1ZaUUY0d2pZXzJCUkVScG9qbTdDLXpQRTBhOVpEOTJHODFja3Y0SmZjeVU3NndXbnY5TmZQa3c2Skpxb21DRm1iNnhaclJCNXNreUJLM3ZCZHR2VWt3?oc=5",
      "vremya": "2026-12-29T11:45Z"
+    }
+   ]
+  },
+  {
+   "tema": "Si te cuesta madrugar, este despertador te puede ayudar bastante a aliviar el sueño mañanero",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-29T15:00Z",
+   "poslednee": "2026-12-29T15:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/ofertas-descuentos/si-te-cuesta-madrugar-este-despertador-te-puede-ayudar-bastante-aliviar-sueno-mananero_7078537_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Si te cuesta madrugar, este despertador te puede ayudar bastante a aliviar el sueño mañanero",
+     "ssylka": "https://www.20minutos.es/ofertas-descuentos/si-te-cuesta-madrugar-este-despertador-te-puede-ayudar-bastante-aliviar-sueno-mananero_7078537_0.html",
+     "vremya": "2026-12-29T15:00Z"
     }
    ]
   },
