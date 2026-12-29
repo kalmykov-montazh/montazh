@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-29T21:21Z",
+ "obnovleno": "2026-12-29T21:41Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "EFE: 0 подходящих из 0 свежих",
-  "RTVE: 1 подходящих из 70 свежих",
+  "EFE: 2 подходящих из 10 свежих",
+  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "RTVE: 0 подходящих из 0 свежих",
   "El País: 1 подходящих из 5 свежих",
-  "El Mundo: 0 подходящих из 1 свежих",
-  "20minutos: 1 подходящих из 14 свежих",
+  "El Mundo: 0 подходящих из 0 свежих",
+  "20minutos: 2 подходящих из 11 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -123,6 +123,26 @@
      "zagolovok": "Fallece un hombre de 63 años en el incendio de una vivienda en Avilés - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdjF5OXliamY5Q2lMa3p0czdZYklQLWZwTl8wVGw5N1MtS2ctYk1VTU1ldF9DMThXUWE4SXhubVNseDZUa1YzdXV1OGVpeVVfY0FtWnNUMnZTOE5DUDJsaDFCRE9yRFBRdVBGN2JEZ2d6QXJxMERxQ2E3SG40a3VZVGRXRXJCNUF1cGlrb3RnTzRCWlk?oc=5",
      "vremya": "2026-12-29T16:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "Las víctimas de la DANA despiden el año con \"mucho dolor y cada vez más rabia\" y exigen justicia",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-29T21:12Z",
+   "poslednee": "2026-12-29T21:12Z",
+   "ssylki": [
+    "https://www.20minutos.es/comunidad-valenciana/valencia/las-victimas-dana-despiden-ano-con-mucho-dolor-cada-vez-mas-rabia-exigen-justicia-lucha-continua_7078901_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Las víctimas de la DANA despiden el año con \"mucho dolor y cada vez más rabia\" y exigen justicia",
+     "ssylka": "https://www.20minutos.es/comunidad-valenciana/valencia/las-victimas-dana-despiden-ano-con-mucho-dolor-cada-vez-mas-rabia-exigen-justicia-lucha-continua_7078901_0.html",
+     "vremya": "2026-12-29T21:12Z"
     }
    ]
   },
@@ -273,22 +293,15 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-29T15:23Z",
+   "pervoe": "2026-12-29T17:41Z",
    "poslednee": "2026-12-29T18:31Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFFyZk02MGhyMV9FWWRXck9fbElXQVM0T1JJU21zTG1NNUFuOU9FekpuZjhpdl9kR01kMFJyOFdrdlBfc3V6QTNvNzNfaW5KeWh4NFdCOXlvNDJLODAzTGNxUnVOUHQxVXJsQ0cycEpYUGN1am9HNW4ydWQxSzJGaXZsSGY0TzR5MDN3ZVE4UHVQR1Q3a05RSA?oc=5",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaTVwYkxaVWxWMnlaV2VfWUdJdnNTUlEwRTRkbGlmVU1BbEt1dmJ2TWtjcllsVEVhVDJ5aW10cEt1N09od242RUtDTV95Q3FoRVMxbkJMRzZmdmd4UExxNEpBMmZDeVE2cTFSS3J4NlhZQ3BvV0NWUG9XQ0E3UjVBOE5tQ2Y5eEZBQTBVZw?oc=5",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWHAwb051ajVPaXZQeGxBXzZDYkNqWUZfWjlIdm1zczhWemZDREFCSFlmU19KZHo0QVUwYzNfYmduVG02NW5sZ0hQRmt2QlJMSk93Rl85eTdXOUQxM3NVME4xRWN2cWVoYXRuYnBrSjBXQ0NsQ0gtelIzWTJUZS1LWFdyM3BaNHd3TGdFS05HSWplRTNKdDNN?oc=5",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR3lxVVBQa3hKb1hWVzF2dkJIdVN4eGtOeVdYczJvLWlTVlA0RXMydkFXOWctc3VscGh2cGxyZUM1SDZPV3U2NWZOVGhJYnI2azdWZ3NiMENHeWdsbjQxSVJrbG9aUE1Pa18xd04yWEg2S1FCZXhnbER3ZHpjd1B3a3F4M1NKYU45eUxRaW1hZVJIU3lEZnphZnBoNjJaNVlrWFdvYQ?oc=5",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZmZ4b1NScW9ZMFRFUW9PWVdfcHlCVFN4NVZpWnJIWGd0MU1UT3YtMVA0OGU0WnpjT3dnaEotUVQ0WDdJbmlocU4wWWZQWGR2N0s1SnlpdVY2MXhKZXY2M0dULVAwb0NfU0dCZ1BHV3F3aWE2UkhHdUdyOHk0VGVKV2prYUJUbjdObFE5bA?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Arganzuela - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFFyZk02MGhyMV9FWWRXck9fbElXQVM0T1JJU21zTG1NNUFuOU9FekpuZjhpdl9kR01kMFJyOFdrdlBfc3V6QTNvNzNfaW5KeWh4NFdCOXlvNDJLODAzTGNxUnVOUHQxVXJsQ0cycEpYUGN1am9HNW4ydWQxSzJGaXZsSGY0TzR5MDN3ZVE4UHVQR1Q3a05RSA?oc=5",
-     "vremya": "2026-12-29T15:23Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Barr.Zona Norte - RTVE.es - RTVE.es",
