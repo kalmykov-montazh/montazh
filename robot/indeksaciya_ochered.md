@@ -111,13 +111,13 @@
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/zalog-i-propiska-pri-vyezde | 25.12 запрошено
 2026-12-18 | https://kalmykovgroup.com/polezno/avariynyy-mayachok-v-16-v-ispanii | 25.12 запрошено
 2026-12-18 | https://kalmykovgroup.com/rastamozhka/ua | 24.12 запрошено
-2026-12-18 | https://kalmykovgroup.com/polezno/gde-kupit-tehniku-deshevle-v-ispanii | 
+2026-12-18 | https://kalmykovgroup.com/polezno/gde-kupit-tehniku-deshevle-v-ispanii | 29.12 запрошено
 2026-12-18 | https://kalmykovgroup.com/shkoly/espanole/ua | 24.12 запрошено
-2026-12-18 | https://kalmykovgroup.com/polezno/kak-proverit-hozyaina-kvartiry-v-ispanii | 
+2026-12-18 | https://kalmykovgroup.com/polezno/kak-proverit-hozyaina-kvartiry-v-ispanii | 29.12 запрошено
 2026-12-18 | https://kalmykovgroup.com/upravlenie/ua | 24.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/gaidy/shtrafy-v-ispanii | 22.12
-2026-12-18 | https://kalmykovgroup.com/polezno/nalog-pri-pokupke-kvartiry-valensiya | 
-2026-12-18 | https://kalmykovgroup.com/polezno/sezd-so-semnoy-kvartiry-ranshe-sroka | 
+2026-12-18 | https://kalmykovgroup.com/polezno/nalog-pri-pokupke-kvartiry-valensiya | 29.12 запрошено
+2026-12-18 | https://kalmykovgroup.com/polezno/sezd-so-semnoy-kvartiry-ranshe-sroka | 29.12 запрошено
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/chto-derzhat-doma-na-sluchay-otklyucheniya-sveta | 
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/nalog-pri-pokupke-kvartiry-valensiya | 
 2026-12-18 | https://kalmykovgroup.com/polezno/rasprodazhi-v-ispanii-yanvar-2027 | 24.12 уже в индексе
