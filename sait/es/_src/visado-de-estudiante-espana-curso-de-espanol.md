@@ -10,6 +10,8 @@ updated: 2026-12-29
 ---
 Un curso de español sigue siendo una de las formas más claras de vivir legalmente un año en España si tienes pasaporte de fuera de la Unión Europea y ningún otro motivo para residir aquí. Si te matriculas en un curso intensivo de **20 horas semanales** en una escuela acreditada por el **Instituto Cervantes** y puedes acreditar **600 € por cada mes de estudios**, puedes solicitar el visado de estudiante en el consulado de España en tu país.
 
+> Para el visado necesitas la carta de matrícula de una escuela acreditada. En Valencia trabajamos con dos que tienen curso de 20 horas semanales, AIP y Españolé. [Comparar las escuelas y pedir precio](https://kalmykovgroup.com/es/escuelas/?src=visadoes). Si tu caso es complicado, [consulta antes con un abogado](https://kalmykovgroup.com/yuristy/zayavka/?src=studentes&lang=es), la primera consulta es gratuita
+
 En esta guía tienes para quién es este camino, qué escuela necesitas, cuánto dinero hay que acreditar, cuándo presentar la solicitud, si se puede trabajar mientras estudias y qué hace la gente cuando termina el curso. Al final, preguntas frecuentes.
 
 > Esta guía recoge los requisitos de los consulados y las normas vigentes en diciembre de 2026. Las normas cambian, así que revisa la lista de documentos en la web de tu consulado antes de presentar la solicitud. Solo el consulado decide sobre el visado, y ni la escuela ni un abogado pueden garantizarlo

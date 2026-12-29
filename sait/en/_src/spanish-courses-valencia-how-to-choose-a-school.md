@@ -1,7 +1,7 @@
 title: Spanish courses in Valencia 2027: schools, prices and how to choose
 description: What Spanish courses in Valencia cost: private schools from €133 a week, the University of Valencia, the state-run EOI and free classes. How to choose a school
 date: 2026-12-13
-updated: 2026-12-24
+updated: 2026-12-29
 tema: Study
 cta: schools, flights, esim
 kind: guide
@@ -10,6 +10,8 @@ alt_es: cursos-de-espanol-en-valencia-como-elegir-escuela
 sources: Centre d'Idiomes, University of Valencia, courses and prices | https://cursoscdi.uv.es/area/33; LanguageCourse, prices of Valencia schools | https://www.languagecourse.net/escuelas-cursos-valencia/curso-general
 ---
 If you have moved to Valencia or are planning to, Spanish becomes a practical question almost straight away. Without it, the health centre, your landlord, the bank and any job all get harder. The city has plenty of schools at very different prices, so this guide covers the types of course, how to tell a good school from a weak one and which option fits your situation.
+
+> Already know you want to study in Valencia? You can see the schools we work with on one page and ask for a price for your dates. [See the schools and send a request](/en/schools/?src=coursesen)
 
 ## Types of course
 

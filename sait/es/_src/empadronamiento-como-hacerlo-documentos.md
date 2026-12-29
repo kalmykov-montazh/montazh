@@ -1,7 +1,7 @@
 title: Qué necesito para empadronarme: documentos y pasos 2026–2027
 description: Para qué sirve el empadronamiento, qué documentos llevar al ayuntamiento, cuánto vale el certificado y qué hacer si el casero no te deja empadronarte
 date: 2026-12-12
-updated: 2026-12-19
+updated: 2026-12-29
 mesto: 2026-12-12
 tema: Documentos
 kind: guide
@@ -10,6 +10,8 @@ alt_ru: propiska-v-ispanii-empadronamiento-kak-sdelat
 alt_en: empadronamiento-spain-how-to-register
 ---
 El empadronamiento es el registro en el ayuntamiento que dice que vives en una dirección concreta. También se le llama padrón. Se hace en el ayuntamiento del municipio donde vives de verdad y casi siempre es gratis. Sin empadronamiento no puedes inscribir a un hijo en el colegio, no te dan la tarjeta sanitaria y te niegan muchas ayudas, así que conviene hacerlo en las primeras semanas tras la llegada. Si acabas de mudarte, mira también los [primeros pasos al llegar a España](/es/guias/primeros-pasos-al-llegar-a-espana).
+
+> Si te empadronas pensando en pedir la residencia, guarda el certificado, porque con él se demuestra cuánto tiempo llevas en España. La primera consulta con los abogados de extranjería con los que trabajamos es gratuita, y ahí te dicen qué permiso te corresponde. [Enviar mi caso a un abogado](https://kalmykovgroup.com/yuristy/zayavka/?src=padrones&lang=es)
 
 ## Quién tiene que empadronarse
 

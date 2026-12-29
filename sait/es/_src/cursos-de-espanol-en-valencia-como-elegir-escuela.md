@@ -1,7 +1,7 @@
 title: Cursos de español en Valencia 2027: escuelas, precios y cómo elegir
 description: Cuánto cuestan los cursos de español en Valencia: escuelas privadas desde 133 € a la semana, la Universitat, la EOI y clases gratis. Cómo elegir escuela
 date: 2026-12-13
-updated: 2026-12-24
+updated: 2026-12-29
 tema: Estudios
 cta: schools, flights, esim
 kind: guide
@@ -10,6 +10,8 @@ alt_en: spanish-courses-valencia-how-to-choose-a-school
 sources: Centre d'Idiomes de la Universitat de València, cursos y precios | https://cursoscdi.uv.es/area/33; LanguageCourse, precios de las escuelas de Valencia | https://www.languagecourse.net/escuelas-cursos-valencia/curso-general
 ---
 Si acabas de llegar a Valencia o estás pensando en venir y el español no es tu lengua materna, el idioma se convierte en una cuestión práctica casi desde el primer día. Sin él cuesta más ir al centro de salud, hablar con el casero, abrir una cuenta en el banco y trabajar. En la ciudad hay muchas escuelas con precios muy distintos, así que en esta guía verás qué tipos de curso hay, cómo reconocer una buena escuela y qué opción encaja con tu situación.
+
+> ¿Ya sabes que quieres estudiar en Valencia? En una sola página puedes ver las escuelas con las que trabajamos y pedir precio para tus fechas. [Ver las escuelas y enviar solicitud](/es/escuelas/?src=cursoses)
 
 ## Tipos de curso
 

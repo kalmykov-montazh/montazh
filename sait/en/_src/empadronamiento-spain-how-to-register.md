@@ -1,7 +1,7 @@
 title: Empadronamiento in Spain: How to Register, Documents and What If the Landlord Refuses
 description: What empadronamiento is, which documents to bring to the town hall, how long the certificate is valid and what to do if your landlord won't let you register
 date: 2026-12-12
-updated: 2026-12-19
+updated: 2026-12-29
 mesto: 2026-12-12
 tema: Documents
 kind: guide
@@ -10,6 +10,8 @@ alt_ru: propiska-v-ispanii-empadronamiento-kak-sdelat
 alt_es: empadronamiento-como-hacerlo-documentos
 ---
 Empadronamiento (also called the padrón) is a record at your town hall saying that you live at a particular address. You register at the town hall of the place where you actually live, and in most towns it is free. Without it you can't enrol a child in school, get a health card or claim many benefits, so it's best to do it in your first weeks after moving.
+
+> If you are registering because you plan to apply for residence, keep the certificate, since it helps to prove how long you have lived in Spain. The first consultation with the immigration lawyers we work with is free, and they will tell you which permit fits your case. [Send my case to a lawyer](https://kalmykovgroup.com/yuristy/zayavka/?src=padronen&lang=en)
 
 ## Who has to register
 

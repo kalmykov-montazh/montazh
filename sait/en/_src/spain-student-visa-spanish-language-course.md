@@ -10,6 +10,8 @@ updated: 2026-12-29
 ---
 A Spanish language course is still one of the clearest legal ways to spend a year in Spain if you hold a non-EU passport and have no other basis to live here. If you enrol on a full-time course of **20 hours a week** at a school accredited by **Instituto Cervantes** and can show **€600 for every month of study**, you can apply for a student visa at the Spanish consulate in your country.
 
+> For the visa you need an enrolment letter from an accredited school. In Valencia we work with two that run a 20-hour-a-week course, AIP and Españolé. [Compare the schools and ask for a price](https://kalmykovgroup.com/en/schools/?src=visaen). If your case is complicated, [ask a lawyer first](https://kalmykovgroup.com/yuristy/zayavka/?src=studenten&lang=en), the first consultation is free
+
 This guide covers who this route suits, which school you need, how much money to show, when to apply, whether you can work while studying and what people do once the course ends. There is a FAQ at the end.
 
 > This guide reflects consulate requirements and the rules in force in December 2026. Rules change, so check the document list on your own consulate's website before applying. Only the consulate decides on a visa, and neither a school nor a lawyer can guarantee it

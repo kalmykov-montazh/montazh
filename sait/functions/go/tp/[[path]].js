@@ -1,4 +1,5 @@
 import { gorod } from '../../../_kg/goroda.js'; // 26.12.2026: город и язык статьи
+import { bump } from '../../../_kg/count.js'; // 29.12.2026: считаем живых людей, кабинет Travelpayouts страну и людей не различает (клик создаёт наш сервер)
 import { bezKlika, zapomnit } from '../../../_kg/tp-limit.js'; // 24.12.2026: роботы и проверки не создают клики в Travelpayouts
 // /go/tp/<поддомен>/<код>?erid=… — партнёрские ссылки Travelpayouts без домена tpk.ro (10.12.2026).
 // Зачем: антивирус Avast (и AVG) внёс короткий домен Travelpayouts *.tpk.ro в чёрный список — у посетителей
@@ -6,10 +7,11 @@ import { bezKlika, zapomnit } from '../../../_kg/tp-limit.js'; // 24.12.2026: р
 // Здесь сервер сам открывает короткую ссылку, берёт адрес, куда она ведёт (полная ссылка tp.media/r?… с нашим
 // marker 809770 и проектом), и отправляет человека туда. Клик и бронь засчитываются Travelpayouts как обычно.
 // Новый клик создаём не на каждый заход, правила — sait/_kg/tp-limit.js. Если что-то пошло не так — ведём на исходную короткую ссылку.
-export async function onRequestGet({ params, request }) {
+export async function onRequestGet({ params, request, env, waitUntil }) {
   const p = Array.isArray(params.path) ? params.path : String(params.path || '').split('/');
   const sub = (p[0] || '').toLowerCase(), code = p[1] || '';
   if (!(sub === '_' || /^[a-z0-9-]{1,40}$/.test(sub)) || !/^[A-Za-z0-9]{3,24}$/.test(code)) return new Response('Not found', { status: 404 });
+  if (env && waitUntil && sub !== '_') waitUntil(bump(env, request, ['go:tp-' + sub])); // видно в боте, /stat
   const erid = new URL(request.url).searchParams.get('erid') || '';
   const short = `https://${sub === '_' ? '' : sub + '.'}tpk.ro/${code}` + (/^[A-Za-z0-9]{4,30}$/.test(erid) ? `?erid=${erid}` : '');
   const link = sub + '/' + code; // без erid: иначе робот обойдёт предел, меняя его в адресе

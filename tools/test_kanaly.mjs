@@ -153,7 +153,9 @@ for (const f of fs.readdirSync(S, { recursive: true })) if (/\.(html|json)$/.tes
   ok(kl === 2, 'Travelpayouts: проверка ?chk=1 или робот дали клик: ' + kl);
   for (let i = 0; i < 837; i++) est(await hod('10.0.' + (i >> 8) + '.' + (i & 255))); ok(kl <= 12, 'Travelpayouts: накрутка со сменой адреса прошла, кликов ' + kl);
   for (let i = 0; i < 30; i++) est(await hod('4.4.4.4', 'code' + i)); for (let i = 0; i < 30; i++) est(await hod('5.5.5.5', 'code' + i)); ok(kl <= 12 + 30 + 8, 'Travelpayouts: обход всех ссылок с одного адреса дал кликов ' + kl);
-  ok(vse, 'Travelpayouts: человек не попал к партнёру'); console.log('Travelpayouts: 837 заходов робота и обходы ссылок, новых кликов', kl);
+  ok(vse, 'Travelpayouts: человек не попал к партнёру');
+  { const zap = []; const zh = []; await TP.onRequestGet({ params: { path: ['omio', 'scakTqoP'] }, waitUntil: x => zh.push(x), env: { BOT_KV: { get: async () => '0', put: async k => { zap.push(k); } } }, request: new Request('https://kalmykovgroup.com/go/tp/omio/scakTqoP', { headers: { 'User-Agent': UA, 'X-Forwarded-For': '7.7.7.7' } }) }); await Promise.all(zh);
+    ok(zap.length === 1 && zap[0] === 'go:tp-omio', 'Travelpayouts: живой переход не попал в наш счётчик: ' + zap); } console.log('Travelpayouts: 837 заходов робота и обходы ссылок, новых кликов', kl);
   globalThis.caches = bylo; globalThis.fetch = f0; }
 const st2 = async (src, ua) => { let k = []; const x = await GO.onRequestGet({ params: { key: 'yuristy' }, env: { BOT_KV: kv({}) }, request: new Request('https://kalmykovgroup.com/go/yuristy?src=' + src, { headers: { 'User-Agent': ua } }), waitUntil() {} }); return x.headers.get('location'); };
 ok(/ig-?s03/.test(await st2('ig-s03', 'Instagram 300')), 'сторис Instagram: метка потерялась'); ok(/fb-?s03/.test(await st2('ig-s03', '[FB_IAB/FB4A;FBAV/490.0;]')), 'сторис Facebook: метка не поменялась');
