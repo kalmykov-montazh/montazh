@@ -199,6 +199,14 @@ const SITE = 'https://kalmykovgroup.com';
 // 29.11.2026 (решение Евгения): откуда клик — ?src=<метка> (nov — канал новостей, ek — канал экономики и т. п.).
 // Общий счётчик go:<ключ> как был, плюс отдельный go:<ключ>:<метка>
 // 18.12.2026 («да» Евгения): наш поиск отелей и на EN/ES — язык по концу метки: siteen → en, sitees → es, stua → uk
+export function otelUrl(id, ymd, n, lang = 'ru', now = new Date()) {
+  const iso = d => d.toISOString().slice(0, 10), day = 864e5;
+  let d = new Date(`20${ymd.slice(0, 2)}-${ymd.slice(2, 4)}-${ymd.slice(4)}T12:00:00Z`);
+  if (isNaN(d) || iso(d) <= iso(now)) d = new Date(now.getTime() + 14 * day);
+  n = n >= 1 && n <= 30 ? n : 2;
+  return `https://hotels.kalmykovgroup.com/hotels/${id}?` + new URLSearchParams({ checkin: iso(d), checkout: iso(new Date(d.getTime() + n * day)), rooms: '1', adults: '2',
+    occupancies: btoa(JSON.stringify([{ adults: 2, children: [] }])), language: lang, currency: 'EUR' });
+}
 const hotelLang = src => /ua$/.test(src) ? 'uk' : /en$/.test(src) ? 'en' : /es$/.test(src) ? 'es' : 'ru';
 // 20.12.2026 (Евгений: «чтобы язык и ссылки соответствовали»): язык человека — по странице, с которой пришёл, иначе по концу метки (…ua, siteen, sitees).
 // Наши страницы услуг открываем на этом языке, если такая версия есть; DiscoverCars — по-русски для RU/UA (украинской нет), /es для испанцев
@@ -273,6 +281,14 @@ export async function onRequestGet({ params, env, request, waitUntil }) {
     if (net) return Response.redirect('https://t.me/kalmykov_spain_bot?start=hotel-fallas_' + (src.startsWith('fbp') ? src : net), 302);
     const lang = hotelLang(src);
     return Response.redirect('https://hotels.kalmykovgroup.com/hotels?placeId=ChIJb7Dv8ExPYA0ROR1_HwFRo7Q&name=Valencia&checkin=2027-03-15&checkout=2027-03-20&rooms=1&adults=2&occupancies=W3siYWR1bHRzIjoyLCJjaGlsZHJlbiI6W119XQ%3D%3D&language=' + lang + '&currency=EUR', 302);
+  }
+  // 29.12.2026 (Евгений: посты «один отель, две цены» 2 раза в неделю): /go/otel-<код отеля>-<ГГММДД заезда>-<ночей>?src=<метка>
+  // открывает СРАЗУ этот отель на эти даты, из соцсетей тоже (не бот). Дата прошла — тот же отель через 2 недели. Вписывать сюда ничего не нужно.
+  const ot = /^otel-(lp[0-9a-f]{3,12})-(\d{6})-(\d{1,2})$/.exec(params.key);
+  if (ot) {
+    const src = (new URL(request.url).searchParams.get('src') || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20);
+    waitUntil(bump(env, request, src ? ['go:otel', 'go:otel:' + src] : ['go:otel']));
+    return Response.redirect(otelUrl(ot[1], ot[2], +ot[3], hotelLang(src)), 302);
   }
   if (params.key === 'oteli' || params.key === 'vio') {
     const src = (new URL(request.url).searchParams.get('src') || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20);
