@@ -8,7 +8,7 @@ from pathlib import Path
 SITE = Path(__file__).resolve().parent.parent / 'sait'
 BASE = 'https://kalmykovgroup.com'
 esc = lambda s: html.escape(s, quote=True)
-CSS_V = '5'
+CSS_V = '6'
 SL = ('espanole', 'aip', 'euroace')
 NAME = {'espanole': 'Españolé International House', 'aip': 'AIP Language Institute', 'euroace': 'Euroace'}
 SHORT = {'espanole': 'Españolé', 'aip': 'AIP', 'euroace': 'Euroace'}

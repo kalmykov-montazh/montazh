@@ -135,7 +135,10 @@ def yaz_zayavki():
 def odet(p, lang, f):
     fp = SITE / f; s = fp.read_text(encoding='utf-8')
     if '/zayavki.css' in s:
-        if lang != 'ru': return False   # чужие языки каждый раз пишут сборщики; раз не переписали, страница уже новая
+        if lang != 'ru':   # чужие языки каждый раз пишут сборщики; раз не переписали, страница уже новая, только номер стилей
+            o = re.sub(r'/zayavki\.css\?v=\w+', f'/zayavki.css?v={sb.CSS_V}', s)
+            if o != s: fp.write_text(o, encoding='utf-8')
+            return o != s
         s = (SRC / (p.replace('/', '_') + '.html')).read_text(encoding='utf-8')
     elif lang == 'ru':
         import kg_v2; s = kg_v2.strip(s); SRC.mkdir(exist_ok=True); (SRC / (p.replace('/', '_') + '.html')).write_text(s, encoding='utf-8')
