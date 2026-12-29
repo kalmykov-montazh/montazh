@@ -45,9 +45,35 @@ function bezSsylok_(v) {
     .replace(/(^|[^@\w.-])((?:[a-z0-9-]+\.)+(?:com|net|org|info|ru|ua|es|io|me|xyz|top|site|online|link|click|shop|app|dev|pro|biz|cc|ly|gl)(?:\/\S*)?)(?![\w@])/gi, '$1[enlace]');
 }
 
+// 29.12.2026 (да Евгения): письмо тому, кто купил гайд на сайте. Зовёт sait/functions/tg/stripe.js после оплаты.
+// Текст письма только здесь, а ссылка только на нашу страницу скачивания: чужое письмо через этот скрипт не отправить.
+function pismoGaid_(d) {
+  var to = String(d.to || '').trim(), link = String(d.link || ''), en = d.lang === 'en';
+  if (!/^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+$/.test(to) || !/^https:\/\/kalmykovgroup\.com\/dl\?l=(es|en)&s=cs_[A-Za-z0-9_]{10,250}$/.test(link)) return false;
+  var C = CacheService.getScriptCache(), k = 'gaid|' + link.slice(-60);
+  if (C.get(k)) return true; // Stripe повторил событие, письмо уже ушло
+  var im = bezSsylok_(d.name).replace(/[\r\n<>]/g, ' ').trim().split(/\s+/)[0].slice(0, 30), t = bezSsylok_(d.title).replace(/[\r\n<>]/g, ' ').slice(0, 120);
+  im = im && im.indexOf('[') < 0 ? ' ' + im.charAt(0).toUpperCase() + im.slice(1).toLowerCase() : '';
+  if (en) t = t.replace(/^(PDF )?guide /i, '').replace(/[“”]/g, '"'); else t = t.replace(/^Guía /, '');
+  var body = en ?
+    'Hello' + im + ',\n\nThis is Ievgen from Kalmykov Group. You have just bought ' + t + ' on my website. You can download the PDF here whenever you need it:\n' + link +
+    '\n\nIf the file does not open, reply to this email and I will sort it out.\n\nYour second guide is half price with the code VTOROY50, just enter it at checkout. All the guides are here:\nhttps://kalmykovgroup.com/en/#gaidy\n\nIevgen Kalmykov\nKalmykov Group' :
+    'Hola' + im + ':\n\nSoy Ievgen, de Kalmykov Group. Acaba de comprar en mi web la guía ' + t + '. Aquí puede descargar el PDF siempre que lo necesite:\n' + link +
+    '\n\nSi tiene algún problema para abrir el archivo, responda a este mensaje y lo soluciono.\n\nLa segunda guía le sale a mitad de precio con el código VTOROY50, solo tiene que escribirlo al pagar. Aquí están todas:\nhttps://kalmykovgroup.com/es/#gaidy\n\nIevgen Kalmykov\nKalmykov Group';
+  var r = otpravit_(to, en ? 'Your PDF: ' + t : 'Su guía en PDF: ' + t, body, { name: 'Kalmykov Group' });
+  if (r === 'предел') return false;
+  C.put(k, '1', 21600);
+  return true;
+}
+// Проба письма на свою рабочую почту: ссылка в нём ненастоящая
+function proba_gaid() {
+  console.log(pismoGaid_({ to: 'kalmykovgroup.es@gmail.com', name: 'MOHAMED Prueba', lang: 'es', title: 'Guía «Chuleta CCSE 2027»', link: 'https://kalmykovgroup.com/dl?l=es&s=cs_test_proba' + Date.now() }));
+}
+
 function doPost(e) {
   var d = JSON.parse(e.postData.contents || '{}');
   if (!propusk_(d.k)) return ContentService.createTextOutput(JSON.stringify({ ok: false, error: 'propusk' })).setMimeType(ContentService.MimeType.JSON);
+  if (d.gaid) return ContentService.createTextOutput(JSON.stringify({ ok: pismoGaid_(d) })).setMimeType(ContentService.MimeType.JSON);
   var lock = LockService.getScriptLock(); lock.waitLock(20000);
   try {
     var sh = sheetFor_(d.school, d.schoolName);

@@ -5,6 +5,17 @@
 // Адрес для Stripe: https://kalmykovgroup.pages.dev/tg/stripe (напрямую в Cloudflare, без NetX).
 // Переменная в Cloudflare: STRIPE_WHSEC — секрет подписи вебхука из Stripe (вносит Евгений).
 import { PAID, sendPaid } from '../../_kg/paid.js';
+import { skriptu } from '../../_kg/partners.js';
+import { otkuda } from '../../_kg/otkuda.js';
+
+// 29.12.2026 (да Евгения): купил на сайте — письмо со ссылкой на PDF сразу уходит с hola@ (скрипт Google «Школы — заявки», pismoGaid_).
+// Ссылка ведёт на ту же страницу /dl, файл можно скачать снова. Ждём ответа не больше 15 секунд, чтобы уведомление Евгению ушло в любом случае.
+export async function pismo(env, p, s, cd) {
+  if (!p.web || !cd.email || !/^cs_[A-Za-z0-9_]{10,}$/.test(s.id)) return false;
+  const l = p.lang === 'en' ? 'en' : 'es';
+  const row = { gaid: true, to: cd.email, name: cd.name || '', lang: l, title: p.title.replace(/\s*\((ES|EN)\)$/, ''), link: `https://kalmykovgroup.com/dl?l=${l}&s=${s.id}` };
+  return Promise.race([skriptu(row, env), new Promise(f => setTimeout(() => f(false), 15000))]);
+}
 
 async function tg(env, method, body) {
   const r = await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/${method}`, {
@@ -45,18 +56,20 @@ export async function onRequestPost({ request, env }) {
   const cd = s.customer_details || {};
   let sent = false;
   if (tgId) sent = await sendPaid(env, tgId, key);
-  await env.BOT_KV.put('sale:' + s.id, JSON.stringify({ key, tg: tgId, sum, email: cd.email || '', name: cd.name || '', at: new Date().toISOString(), sent }));
+  await env.BOT_KV.put('sale:' + s.id, JSON.stringify({ key, tg: tgId, sum, email: cd.email || '', name: cd.name || '', at: new Date().toISOString(), sent, ref: ref.slice(0, 200) }));
   if (tgId) {
     const u = (await env.BOT_KV.get('u:' + tgId, 'json')) || { id: tgId, guides: [] };
     u.bought = Array.from(new Set([...(u.bought || []), key, ...(PAID[key].parts || [])]));
     u.bt = Object.assign(u.bt || {}, { [key]: Date.now() }); // 11.12.2026: когда купил — через 3 дня бот спросит, пригодился ли гайд
     await env.BOT_KV.put('u:' + tgId, JSON.stringify(u));
   }
+  const mail = PAID[key].web ? await pismo(env, PAID[key], s, cd) : false;
+  const iz = otkuda(ref);
   const admin = await env.BOT_KV.get('admin');
   if (admin) await tg(env, 'sendMessage', {
     chat_id: admin,
-    text: `💶 Продажа: ${PAID[key].title}, ${sum}\nПокупатель: ${cd.name || '—'}, ${cd.email || '—'}\n` +
-      (PAID[key].web ? '✅ Покупка на сайте: PDF скачивается со страницы после оплаты' : tgId ? (sent ? '✅ Гайд ушёл ему в бот' : '🔴 НЕ ОТПРАВЛЕНО: гайд в бот не ушёл (нет файла в боте или человек закрыл бот) — отправьте вручную') : '🔴 Купил не через бота — пришлите гайд вручную на почту'),
+    text: `💶 Продажа: ${PAID[key].title}, ${sum}\nПокупатель: ${cd.name || '—'}, ${cd.email || '—'}\nОткуда: ${iz || 'метки нет'}\n` +
+      (PAID[key].web ? (mail ? '✅ Покупка на сайте: PDF открылся после оплаты, письмо со ссылкой на него ушло покупателю с hola@' : '🟡 Покупка на сайте: PDF открылся после оплаты, но письмо покупателю не подтвердилось. Напишите Claude: «проверь письмо покупателю»') : tgId ? (sent ? '✅ Гайд ушёл ему в бот' : '🔴 НЕ ОТПРАВЛЕНО: гайд в бот не ушёл (нет файла в боте или человек закрыл бот) — отправьте вручную') : '🔴 Купил не через бота — пришлите гайд вручную на почту'),
   });
   return new Response('ok');
 }

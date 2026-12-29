@@ -1,3 +1,4 @@
+import { otkuda, gruppaImya } from '../../_kg/otkuda.js'; // 29.12.2026: какая группа или сеть принесла продажу
 import { take, chuzhoy, chistaya, OWN } from '../../_kg/zashchita.js'; // 28.12.2026: защита
 import { otchet } from '../../_kg/schet.js';
 import { PARTNERS, nomer, kartochka, logLead, NE_DOSHLO } from '../../_kg/partners.js';
@@ -318,7 +319,7 @@ export async function onRequestPost({ request, env }) {
         await tg(env, 'sendMessage', { chat_id: chat, text: `Смотрели платные гайды за 7 дней и не купили: ${rows.length}\nКупили из смотревших: ${bought}\n\n${rows.sort().reverse().join('\n') || '—'}` });
       } else if (text === '/sales' && m.from && (m.from.username === env.ADMIN_USERNAME || OWN.includes((m.from.username || '').toLowerCase()))) {
         const sl = await env.BOT_KV.list({ prefix: 'sale:' }); const rows = [];
-        for (const k of sl.keys) { const x = await env.BOT_KV.get(k.name, 'json'); if (x) rows.push(`${x.at.slice(0, 10)} ${PAID[x.key] ? PAID[x.key].title : x.key} ${x.sum} ${x.name || ''} ${x.email || ''}${x.sent ? '' : PAID[x.key] && PAID[x.key].web ? ' (на сайте)' : ' (вручную)'}`); }
+        for (const k of sl.keys) { const x = await env.BOT_KV.get(k.name, 'json'); if (x) rows.push(`${x.at.slice(0, 10)} ${PAID[x.key] ? PAID[x.key].title : x.key} ${x.sum} ${x.name || ''} ${x.email || ''}${x.sent ? '' : PAID[x.key] && PAID[x.key].web ? ' (на сайте)' : ' (вручную)'}${otkuda(x.ref) ? '\n   откуда: ' + otkuda(x.ref) : ''}`); }
         const files = []; for (const k of FILE_KEYS) files.push(`${k}: ${(await env.BOT_KV.get('pf:' + k)) ? 'файл есть' : 'ФАЙЛА НЕТ'}`);
         await tg(env, 'sendMessage', { chat_id: chat, text: `Продаж: ${rows.length}\n${rows.sort().join('\n')}\n\nФайлы: ${files.join(', ')}` });
       } else if (text === '/posty' && m.from && (m.from.username === env.ADMIN_USERNAME || OWN.includes((m.from.username || '').toLowerCase()))) {
@@ -358,11 +359,11 @@ export async function onRequestPost({ request, env }) {
         // 21.12.2026: заходы на сайт по соцсетям (/p/vis), 7 и 30 дней
         const NM = { fb: 'Facebook', fbg: 'Группы Facebook', ig: 'Instagram', tt: 'TikTok', yt: 'YouTube', th: 'Threads', tg: 'Telegram', wa: 'WhatsApp', bot: 'Бот', x: 'X', bs: 'Bluesky', li: 'LinkedIn', pin: 'Pinterest', dm: 'Личка (ваши ссылки)', google: 'Google', bing: 'Другие поисковики', ai: 'Нейросети', other: 'Другие сайты', direct: 'Прямые и закладки' };
         const d7 = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10), d30 = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
-        const w = {}, mo = {}; let cur;
-        do { const l = await env.BOT_KV.list({ prefix: 'vis:', cursor: cur }); for (const k of l.keys) { const [, nt, d] = k.name.split(':'); if (d < d30) continue; const v = Number(await env.BOT_KV.get(k.name) || 0); mo[nt] = (mo[nt] || 0) + v; if (d >= d7) w[nt] = (w[nt] || 0) + v; } cur = l.list_complete ? null : l.cursor; } while (cur);
+        const w = {}, mo = {}, gr = {}; let cur;
+        do { const l = await env.BOT_KV.list({ prefix: 'vis:', cursor: cur }); for (const k of l.keys) { const [, nt, d] = k.name.split(':'); if (d < d30) continue; const v = Number(await env.BOT_KV.get(k.name) || 0); if (nt.includes('/')) { const g = nt.split('/')[1]; gr[g] = (gr[g] || 0) + v; continue; } mo[nt] = (mo[nt] || 0) + v; if (d >= d7) w[nt] = (w[nt] || 0) + v; } cur = l.list_complete ? null : l.cursor; } while (cur);
         const rows = Object.keys(mo).sort((x, y) => (mo[y] || 0) - (mo[x] || 0)).map(k => `${NM[k] || k}: ${w[k] || 0} за 7 дн., ${mo[k]} за 30 дн.`);
         const sw = Object.values(w).reduce((s, v) => s + v, 0), sm = Object.values(mo).reduce((s, v) => s + v, 0);
-        await tg(env, 'sendMessage', { chat_id: chat, text: `Заходы на сайт по соцсетям (считаем с 21.12.2026)\nВсего: ${sw} за 7 дн., ${sm} за 30 дн.\n\n` + (rows.join('\n') || 'Пока пусто') });
+        await tg(env, 'sendMessage', { chat_id: chat, text: `Заходы на сайт по соцсетям (считаем с 21.12.2026)\nВсего: ${sw} за 7 дн., ${sm} за 30 дн.\n\n` + (rows.join('\n') || 'Пока пусто') + (Object.keys(gr).length ? '\n\nИз каких групп Facebook, за 30 дн. (с 29.12.2026):\n' + Object.keys(gr).sort((x, y) => gr[y] - gr[x]).slice(0, 25).map(g => `${gruppaImya(g)}: ${gr[g]}`).join('\n') : '') });
       } else if (text === '/stat' && m.from && m.from.username === env.ADMIN_USERNAME) {
         const list = await env.BOT_KV.list({ prefix: 'u:' });
         const cnt = {}, srcs = {}, segs = {}; let blocked = 0, stopped = 0;

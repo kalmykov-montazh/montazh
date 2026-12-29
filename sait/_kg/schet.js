@@ -45,7 +45,7 @@ export async function otchet(db) {
     db.prepare("SELECT d, SUM(n) AS n, SUM(s) AS s FROM dni WHERE d>=?1 AND k>='go:' AND k<'go;' AND instr(substr(k,4),':')=0 GROUP BY d ORDER BY d DESC").bind(d7),
     db.prepare("SELECT substr(k,4) AS k, SUM(n) AS n FROM dni WHERE d>=?1 AND k>='go:' AND k<'go;' AND instr(substr(k,4),':')=0 GROUP BY k HAVING SUM(n)>0 ORDER BY 2 DESC, 1 LIMIT 15").bind(d7),
     db.prepare('SELECT r, SUM(n) AS n FROM prichiny WHERE d>=?1 GROUP BY r HAVING SUM(n)>0 ORDER BY 2 DESC').bind(d7),
-    db.prepare("SELECT d, SUM(n) AS n, SUM(s) AS s FROM dni WHERE d>=?1 AND NOT (k>='go:' AND k<'go;') GROUP BY d ORDER BY d DESC").bind(d7),
+    db.prepare("SELECT d, SUM(n) AS n, SUM(s) AS s FROM dni WHERE d>=?1 AND NOT (k>='go:' AND k<'go;') AND instr(k,'/')=0 GROUP BY d ORDER BY d DESC").bind(d7),
   ])).map(x => x.results);
   const dd = d => (d === d0 ? 'Сегодня' : d.slice(8) + '.' + d.slice(5, 7));
   return 'Клики по ссылкам за 7 дней (считаем по дням с 26.12.2026)\n\n' + (dni.map(x => `${dd(x.d)}: живых ${x.n}, подозрительных ${x.s}`).join('\n') || 'Пока пусто')
