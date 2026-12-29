@@ -333,7 +333,7 @@ def kontekst_novostei():
     opub = rclone_ls(f"{POSTY}/Опубликовано", "8d")
     opub = [x for x in opub if re.search(r"000 |С-|002-", x)][-60:]
     v_ocheredi = []
-    for d in ("Новости утро", "Новости вечер", "Новости день"):
+    for d in ("Новости утро", "Новости вечер", "Новости день", KANAL):
         v_ocheredi += [f"{d}/{x}" for x in rclone_ls(f"{POSTY}/{d}")]
     ek = []
     try:
@@ -448,12 +448,22 @@ def popolnit_zapasku(papka, lezhit):
     log(f"  запаска в «{papka}»: {nov}")
 
 
+KANAL = "Новости канал"  # новости мимо Facebook: только сайт и Telegram-канал, публикатор эту папку не читает
+
+
+def kuda_novost(slot, papka, lezhit):
+    """29.12.2026 (решение Евгения): вт и пт вечернее окно Facebook занимает пост «00 Отель…».
+    Лежит он в папке — вечерняя новость идёт в «Новости канал», иначе она вышла бы в Facebook на следующий день."""
+    return KANAL if slot == "vecher" and any(x.startswith("00 Отель") for x in lezhit) else papka
+
+
 def slot_novost(slot, st):
     papka = "Новости утро" if slot == "utro" else "Новости вечер"
     druga = "утро" if slot == "vecher" else "вечер"
     for p in ("Новости утро", "Новости вечер"):
         popolnit_zapasku(p, rclone_ls(f"{POSTY}/{p}"))
     lezhit = rclone_ls(f"{POSTY}/{papka}")
+    kuda = kuda_novost(slot, papka, lezhit)
     if any(x.startswith(f"000 {DM} ") for x in lezhit):
         zhurnal(f"{slot}: в «{papka}» уже есть новость за {DM} — пропуск")
         return "uzhe"
@@ -476,11 +486,11 @@ def slot_novost(slot, st):
     imya = re.sub(r"[^\w ёЁ-]", "", keys["ИМЯ"]).strip()[:60]
     post = chistka(bloki["ПОСТ"][0])
     sait = bloki.get("САЙТ", [""])[0].strip()
-    rclone_put(post + "\n", f"{POSTY}/{papka}/000 {DM} {imya}.txt")
+    rclone_put(post + "\n", f"{POSTY}/{kuda}/000 {DM} {imya}.txt")
     if sait:
         rclone_put(sait + "\n", f"{POSTY}/Новости сайт/{DM} {imya}.txt")
     shapka = bez_meta(post).split("\n", 1)[0]
-    zhurnal(f"{'утро' if slot == 'utro' else 'вечер'} | {shapka} | {keys.get('ЖУРНАЛ', '')} | "
+    zhurnal(f"{'утро' if slot == 'utro' else 'вечер'}{' (только сайт и канал, в Facebook отель)' if kuda == KANAL else ''} | {shapka} | {keys.get('ЖУРНАЛ', '')} | "
             f"знаков {len(bez_meta(post))} | проверка: скрипт чисто")
     return "ok"
 

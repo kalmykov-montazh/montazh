@@ -382,12 +382,48 @@ def update_sitemap(items):
 import subprocess
 LOG_RE = re.compile(r'ТЕКСТ \S+ \S+ «(.+)» \| фото: (.+?) →')
 def _norm(s): return re.sub(r'[^0-9a-zа-яё]+', '', clean_title(s).lower())
-def attach_photos(data, zhurnal='zhurnal.txt'):
-    if not Path(zhurnal).exists(): return False
+# 29.12.2026: новость мимо Facebook («Новости канал») раньше ждала фото из Facebook 4 часа. Берём фото сами, только спокойные виды:
+# все метки фото должны быть из этого списка, поэтому люди, лица, реклама, магазины, Украина и праздники сюда не попадают
+FOTO_MOZHNO = {'валенсия', 'испания', 'город', 'улица', 'архитектура', 'площадь', 'день', 'небо', 'пальмы', 'деревья', 'история',
+               'море', 'набережная', 'закат', 'природа', 'горы', 'парк', 'транспорт', 'дорога', 'ночь'}
+def foto_dlya_kanala(tags, est, tema, zanyato):
+    hochu = [t.strip().lower() for t in re.split(r'[,;]', tema or '') if t.strip()]
+    best = None
+    for n in sorted(est):
+        t = set(tags.get(n) or [])
+        if n in zanyato or not t or not t <= FOTO_MOZHNO or not t & {'город', 'улица', 'архитектура', 'площадь', 'море', 'природа', 'горы', 'транспорт'}: continue
+        s = sum(4 - min(i, 3) for i, h in enumerate(hochu) if h in t) + ('день' in t) + ('город' in t) * .5 - ('ночь' in t)
+        if best is None or s > best[0]: best = (s, n)
+    return best and best[1]
+
+def foto_kanal(data, src_dir, spisok='kanal.txt'):
+    """Отмечает новости из «Новости канал» и находит им фото. Имя → в пары для attach_photos, оригинал уезжает в «использованные», как у публикатора"""
+    if not Path(spisok).exists(): return []
+    F, pairs = 'montazh:Брокер/Посты/Фото', []
+    nado = [(k, n) for n in Path(spisok).read_text(encoding='utf-8').splitlines() if (k := key_of(n.strip())) in data and not data[k].get('img')]
+    if not nado: return []
+    try:
+        run = lambda *c: subprocess.run(['rclone', *c], check=True, capture_output=True, text=True, timeout=120).stdout
+        tags = json.loads(run('cat', F + '/_темы фото.json'))
+        est = [x for x in run('lsf', F, '--files-only').splitlines() if x.lower().endswith(('.jpg', '.jpeg'))]
+        zan = {it.get('photo') for it in data.values()}
+        for k, n in nado:
+            f = Path(src_dir) / n.strip()
+            tema = parse(f.read_text(encoding='utf-8', errors='replace'))[0].get('фото-тема', '') if f.exists() else ''
+            ph = foto_dlya_kanala(tags, est, tema, zan)
+            if not ph: print('для канала фото не нашлось', k); continue
+            run('moveto', f'{F}/{ph}', f'{F}/использованные/{ph}')
+            zan.add(ph); pairs.append((_norm(data[k]['title']), ph)); print('фото для канала', k, '←', ph)
+    except Exception as e: print('фото для канала:', str(e)[:160])
+    return pairs
+
+def attach_photos(data, zhurnal='zhurnal.txt', svoi=()):
+    if not Path(zhurnal).exists() and not svoi: return False
     pairs = []
-    for line in Path(zhurnal).read_text(encoding='utf-8', errors='replace').splitlines():
+    for line in (Path(zhurnal).read_text(encoding='utf-8', errors='replace').splitlines() if Path(zhurnal).exists() else []):
         m = LOG_RE.search(line)
         if m: pairs.append((_norm(m.group(1)), m.group(2).strip()))
+    pairs += svoi
     changed = False
     (NEWS / 'img').mkdir(exist_ok=True)
     for it in data.values():
@@ -507,7 +543,7 @@ def main(src_dir, removed_list, extra_dir=None):
         if ua_titles_api(sorted(data.values(), key=lambda x: x['published'], reverse=True)[:30]): changed = True
     except Exception as e: print('ua_titles_api:', e)
     save_ua_titles({it['title']: it['ua'] for it in data.values() if it.get('ua')})
-    if attach_photos(data): changed = True
+    if attach_photos(data, svoi=foto_kanal(data, src_dir)): changed = True
     items = sorted(data.values(), key=lambda x: x['published'], reverse=True)
     for it in items:
         _h = redesign(article_html(it))   # 23.11.2026: новый вид для всех новостей (tools/novosti_design2.py)

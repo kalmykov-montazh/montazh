@@ -37,6 +37,9 @@ jobs:
             rclone copy "montazh:Брокер/Посты/$d" n --include "000 *.txt" --max-depth 1 || true
           done
           rclone copy "montazh:Брокер/Посты/Опубликовано" n --include "* 000 *.txt" --max-depth 1 --max-age 10d || true
+          # 29.12.2026: новости мимо Facebook (политика, вечер вт и пт, когда в Facebook отель) — только сайт и канал, фото подбирает сборка
+          rclone copy "montazh:Брокер/Посты/Новости канал" n --include "000 *.txt" --max-depth 1 --max-age 10d || true
+          rclone lsf "montazh:Брокер/Посты/Новости канал" --include "000 *.txt" --max-age 10d > kanal.txt 2>/dev/null || true
           mkdir -p e
           rclone mkdir "montazh:Брокер/Посты/Новости сайт" || true
           rclone copy "montazh:Брокер/Посты/Новости сайт" e --include "*.txt" --max-depth 1 --max-age 12d || true

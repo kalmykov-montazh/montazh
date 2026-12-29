@@ -82,6 +82,17 @@ import novosti_robot as _nr  # noqa: E402
 _w = _nr.razbor_nedeli('ЗАГОЛОВОК: Пенсии, что важно до 3 января\nПЕРЕСЛАТЬ: Перешлите тем, кто едет на праздники.\n===БУДЕТ===\n29 декабря | х\n===БЫЛО===\na | х\n===КОНЕЦ===')
 if _w[4] != 'Перешлите тем, кто едет на праздники.':
     bad.append(f'пост недели: строка ПЕРЕСЛАТЬ не разбирается: {_w}')
+# 29.12.2026: пост про отель лежит в «Новости вечер» — новость идёт мимо Facebook, и фото ей даёт сборка сайта
+_ot = ['00 Отель две цены Валенсия 14 февраля.txt', 'С-41 запаска Рынок.txt']
+if _nr.kuda_novost('vecher', 'Новости вечер', _ot) != 'Новости канал' or _nr.kuda_novost('vecher', 'Новости вечер', _ot[1:]) != 'Новости вечер' \
+        or _nr.kuda_novost('utro', 'Новости утро', _ot) != 'Новости утро':
+    bad.append('вечерняя новость в день отеля идёт не туда')
+_ws = (ROOT / '.github/workflows/novosti-sait.yml').read_text('utf-8')
+if f'"montazh:Брокер/Посты/{_nr.KANAL}" n' not in _ws or '> kanal.txt' not in _ws or _nr.KANAL in (ROOT / 'robot/textposts.py').read_text('utf-8'):
+    bad.append('папку «Новости канал» не читает сайт или читает публикатор Facebook')
+_tg = {'a.jpg': ['город', 'день'], 'b.jpg': ['город', 'день', 'люди'], 'c.jpg': ['город', 'ночь'], 'd.jpg': ['море', 'день'], 'e.jpg': ['город', 'не публиковать']}
+if [nb.foto_dlya_kanala(_tg, list(_tg), t, z) for t, z in (('город', set()), ('город', {'a.jpg'}), ('море', set()), ('город', set(_tg)))] != ['a.jpg', 'c.jpg', 'd.jpg', None]:
+    bad.append('фото для канала подбирается неправильно')
 import ek_vhod  # noqa: E402
 CEL = '@значок: 💶\n@срочно: да\n@в_новости: нет\n@тизер: Коротко.\n@фото-тема: город\n\nЗаголовок срочного поста\n\n' + '\n\n'.join(['Абзац с фактом и цифрой. ' * 6] * 3)
 if ek_vhod.prichina(CEL) or not ek_vhod.prichina(CEL[:200]) or not ek_vhod.prichina('просто текст'):
