@@ -325,6 +325,8 @@ for _n in ('pokupki', 'en/shopping', 'es/compras'):   # 29.12.2026: то же т
     _h = (ROOT / f'sait/{_n}/index.html').read_text('utf-8')
     for _w in ('G-6XKHV3W9L5', 'cloudflareinsights', '/vis.js', 'id="naverh"', 'id="kgck"'):
         if _w not in _h: bad.append(f'{_n}: пропало {_w}')
+for _n in ('index.html', 'ua.html'):   # 29.12.2026: длинные видео уже терялись при смене главной
+    if (ROOT / 'sait' / _n).read_text('utf-8').count('/go/yt-') < 6: bad.append(f'главная {_n}: пропали длинные видео с YouTube')
 # 29.12.2026: языковые школы в новом виде (tools/shkoly_build.py), поля заявки стережём: сервер sait/functions/p/shkola-zayavka.js
 for _p in ('shkoly/{}index.html', 'shkoly/{}ua.html', 'en/schools/{}index.html', 'es/escuelas/{}index.html'):
     for _s in ('', 'espanole/', 'aip/', 'euroace/'):
