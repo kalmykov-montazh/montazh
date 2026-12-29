@@ -1,16 +1,52 @@
 {
- "obnovleno": "2026-12-29T08:32Z",
+ "obnovleno": "2026-12-29T08:52Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 20 свежих",
-  "RTVE: 2 подходящих из 55 свежих",
+  "EFE: 1 подходящих из 23 свежих",
+  "RTVE: 2 подходящих из 83 свежих",
   "El País: 1 подходящих из 4 свежих",
   "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 3 подходящих из 32 свежих",
-  "Europa Press: 1 подходящих из 3 свежих",
+  "20minutos: 3 подходящих из 21 свежих",
+  "Europa Press: 1 подходящих из 5 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Abascal abre la última jornada de contactos con el rey Felipe VI, de la que Feijóo saldrá como candidato a la investidura",
+   "izdaniy": 3,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-29T06:18Z",
+   "poslednee": "2026-12-29T08:38Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
+    "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El rey cierra con Abascal, Armengol y Feijóo la ronda de consultas previa a la investidura - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5",
+     "vremya": "2026-12-29T06:18Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Ronda de consultas de investidura con el rey, en directo: turno de Vox, PSOE y PP en la segunda jornada - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
+     "vremya": "2026-12-29T07:10Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Abascal abre la última jornada de contactos con el rey Felipe VI, de la que Feijóo saldrá como candidato a la investidura",
+     "ssylka": "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
+     "vremya": "2026-12-29T08:38Z"
+    }
+   ]
+  },
   {
    "tema": "La nueva ministra principal de Gibraltar advierte al próximo Gobierno español: \"No vamos a sentarnos para negociar la soberanía\"",
    "izdaniy": 2,
@@ -36,34 +72,6 @@
      "zagolovok": "La nueva ministra principal de Gibraltar advierte al próximo Gobierno español: \"No vamos a sentarnos para negociar la soberanía\"",
      "ssylka": "https://www.20minutos.es/andalucia/cadiz/nueva-ministra-principal-gibraltar-se-niega-negociar-con-feijoo-soberania-penon-ni-siquiera-vamos-sentarnos_7078565_0.html",
      "vremya": "2026-12-29T08:09Z"
-    }
-   ]
-  },
-  {
-   "tema": "Ronda de consultas de investidura con el rey, en directo: turno de Vox, PSOE y PP en la segunda jornada - RTVE.es",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-29T06:18Z",
-   "poslednee": "2026-12-29T07:10Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El rey cierra con Abascal, Armengol y Feijóo la ronda de consultas previa a la investidura - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5",
-     "vremya": "2026-12-29T06:18Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Ronda de consultas de investidura con el rey, en directo: turno de Vox, PSOE y PP en la segunda jornada - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
-     "vremya": "2026-12-29T07:10Z"
     }
    ]
   },
