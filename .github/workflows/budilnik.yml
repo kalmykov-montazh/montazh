@@ -40,6 +40,8 @@ jobs:
             hm=$(TZ=Europe/Madrid date +%-H%M)
             [ "$hm" -ge 1537 ] && [ "$hm" -lt 1602 ] && { gh workflow run kontrol-kanalov.yml --ref main || true; }
             [ "$hm" -ge 830 ] && [ "$hm" -lt 855 ] && { gh workflow run proverka-koda.yml --ref main || true; }
+            # 29.12.2026: пост про отель — по расписанию GitHub otel.yml за первый день не запустился ни разу
+            [ "$hm" -ge 1300 ] && [ "$hm" -lt 2330 ] && { gh workflow run otel.yml --ref main && echo "запущена otel.yml" || echo "::warning::не запустилась otel.yml"; }
             ost=$(( konec - $(date +%s) ))
             [ $ost -le 1200 ] && break
             sleep 1200

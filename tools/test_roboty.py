@@ -416,6 +416,8 @@ if (_bn['_x_per_day']('2027-01-05'), _bn['_x_per_day']('2027-01-06')) != (3, 4) 
     bad.append('blotato: в день отеля пропускаем не одно видео')
 for _of in ('index.html', 'ua.html'):
     if '/otel/polosa.js' not in (ROOT / 'sait' / _of).read_text('utf-8'): bad.append(f'{_of}: пропала полоска «Отели из моих постов»')
+# 29.12.2026: расписание GitHub не запускает otel.yml вовремя, его будит только будильник
+if 'gh workflow run otel.yml' not in (ROOT / '.github/workflows/budilnik.yml').read_text('utf-8'): bad.append('будильник не запускает otel.yml: пост про отель не выйдет в соцсети')
 print('файлов проверено:', len(files))
 print('НАЙДЕНО %d:\n%s' % (len(bad), '\n'.join(bad)) if bad else 'РОБОТЫ В ПОРЯДКЕ')
 sys.exit(1 if bad else 0)
