@@ -9,7 +9,7 @@ from pathlib import Path
 
 SITE = Path(__file__).resolve().parent.parent / 'sait'
 GA = 'G-6XKHV3W9L5'
-SKIP = {'tg-test', 'montazh'}
+SKIP = {'tg-test'}
 MARK = '<!-- GA4 26.11.2026 -->'
 
 TXT = {

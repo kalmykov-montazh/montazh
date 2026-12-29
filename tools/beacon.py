@@ -11,7 +11,7 @@ SNIPPET = ("<!-- Cloudflare Web Analytics --><script defer src='https://static.c
            f"data-cf-beacon='{{\"token\": \"{TOKEN}\"}}'></script><!-- End Cloudflare Web Analytics -->")
 # 21.12.2026: свой счётчик заходов по соцсетям (/vis.js → /p/vis), смотреть — /sait в боте
 VIS = "<script defer src='/vis.js?v=1'></script>"
-SKIP = {'tg-test', 'montazh'}  # служебные страницы не считаем
+SKIP = {'tg-test'}  # служебные страницы не считаем
 
 
 def add_all():

@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 
 SITE = Path(__file__).resolve().parent.parent / 'sait'
-SKIP = {'tg-test', 'montazh'}
+SKIP = {'tg-test'}
 LBL = {'uk': 'Вгору', 'en': 'Top', 'es': 'Arriba', 'nl': 'Omhoog', 'de': 'Nach oben'}
 ARIA = {'uk': 'Вгору', 'en': 'Back to top', 'es': 'Volver arriba', 'nl': 'Naar boven', 'de': 'Nach oben'}
 
