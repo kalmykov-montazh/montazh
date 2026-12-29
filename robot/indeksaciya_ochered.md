@@ -242,3 +242,7 @@
 2026-12-29 | https://kalmykovgroup.com/en/guides/three-kings-day-gifts-spain | 29.12 запрошено (новый заголовок)
 2026-12-29 | https://kalmykovgroup.com/en/guides/january-sales-spain-2027 | 
 2026-12-29 | https://kalmykovgroup.com/es/guias/huelgas-espana-calendario | 
+2026-12-29 | https://kalmykovgroup.com/polezno/syrost-i-plesen-v-kvartire-v-ispanii | 
+2026-12-29 | https://kalmykovgroup.com/polezno/ua/syrost-i-plesen-v-kvartire-v-ispanii | 
+2026-12-29 | https://kalmykovgroup.com/en/guides/damp-and-mould-in-spanish-flat-winter | 
+2026-12-29 | https://kalmykovgroup.com/es/guias/humedad-y-moho-en-casa-en-invierno-que-hacer | 
