@@ -1,83 +1,16 @@
 {
- "obnovleno": "2026-12-29T17:46Z",
+ "obnovleno": "2026-12-29T17:59Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 19 свежих",
+  "EFE: 4 подходящих из 18 свежих",
   "RTVE: 0 подходящих из 52 свежих",
-  "El País: 3 подходящих из 13 свежих",
-  "El Mundo: 2 подходящих из 7 свежих",
-  "20minutos: 3 подходящих из 28 свежих",
-  "Europa Press: 2 подходящих из 3 свежих",
-  "Expansión: 1 подходящих из 1 свежих"
+  "El País: 3 подходящих из 14 свежих",
+  "El Mundo: 1 подходящих из 7 свежих",
+  "20minutos: 0 подходящих из 25 свежих",
+  "Europa Press: 2 подходящих из 2 свежих",
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
-  {
-   "tema": "Feijóo pone fecha a su investidura mientras Abascal deja en el aire el acuerdo de Gobierno",
-   "izdaniy": 6,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "El Mundo",
-    "El País",
-    "Europa Press",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-29T13:20Z",
-   "poslednee": "2026-12-29T16:17Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1CQWRWNzE2bnV3YmhtUGtBUUhPN3V1NkdaWm5WOW91dGd2MEdyZ1lUNjloSUNzaHJ0SWhwU2lzMVd5R0pnQlE?oc=5",
-    "https://www.elmundo.es/espana/2026/12/29/6b33b269fdddff34458b4585.html",
-    "https://www.europapress.es/nacional/noticia-alvarez-toledo-quiere-investidura-cuanto-antes-fijara-fecha-acuerdo-feijoo-abascal-upn-20261229144625.html",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmhGTHdQajZjRDBqcVA0dW5OTndwVHFxdHV1ZXdlVE5VRG9mYU5paFRnaHlvVU9sc0NfZHFDUmZsMlVvRmpseDRlVWlFaE0xY1Y2WGgzOUFZWExzVlQzdDlmOE1nQ3hPS2xDZjFfTEpMQUtYMW5LQkJUMjRzc1pPWDgyTHhBanVKeHcyUGJrdjE?oc=5",
-    "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html",
-    "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html",
-    "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Avance informativo - Feijóo, candidato a la investidura - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1CQWRWNzE2bnV3YmhtUGtBUUhPN3V1NkdaWm5WOW91dGd2MEdyZ1lUNjloSUNzaHJ0SWhwU2lzMVd5R0pnQlE?oc=5",
-     "vremya": "2026-12-29T13:20Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La presidenta del Congreso anuncia la designación de Feijóo como candidato a la investidura aún sin fecha de celebración pero \"cuanto antes\"",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b33b269fdddff34458b4585.html",
-     "vremya": "2026-12-29T13:40Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Álvarez de Toledo quiere la investidura \"cuanto antes\" y fijará la fecha de acuerdo con Feijóo, Abascal y UPN",
-     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-quiere-investidura-cuanto-antes-fijara-fecha-acuerdo-feijoo-abascal-upn-20261229144625.html",
-     "vremya": "2026-12-29T13:46Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La presidenta del Congreso hablará con Feijóo y Abascal para fijar la investidura \"cuanto antes\" - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmhGTHdQajZjRDBqcVA0dW5OTndwVHFxdHV1ZXdlVE5VRG9mYU5paFRnaHlvVU9sc0NfZHFDUmZsMlVvRmpseDRlVWlFaE0xY1Y2WGgzOUFZWExzVlQzdDlmOE1nQ3hPS2xDZjFfTEpMQUtYMW5LQkJUMjRzc1pPWDgyTHhBanVKeHcyUGJrdjE?oc=5",
-     "vremya": "2026-12-29T13:50Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Feijóo afirma que su \"prioridad\" es gobernar con Vox y que hablará con todos antes de la investidura menos con Bildu",
-     "ssylka": "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html",
-     "vremya": "2026-12-29T15:00Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Feijóo dice que su \"prioridad\" es gobernar con Vox y que hablará con todos los partidos antes de la investidura menos con Bildu",
-     "ssylka": "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html",
-     "vremya": "2026-12-29T15:00Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Feijóo pone fecha a su investidura mientras Abascal deja en el aire el acuerdo de Gobierno",
-     "ssylka": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
-     "vremya": "2026-12-29T16:17Z"
-    }
-   ]
-  },
   {
    "tema": "Última hora de la actualidad política, en directo | El debate de investidura de Feijóo se celebrará los días 12 y 13 de enero",
    "izdaniy": 6,
@@ -183,11 +116,69 @@
    ]
   },
   {
+   "tema": "Feijóo dice que su \"prioridad\" es gobernar con Vox y que hablará con todos los partidos antes de la investidura menos con Bildu",
+   "izdaniy": 5,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El Mundo",
+    "Europa Press",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-29T13:20Z",
+   "poslednee": "2026-12-29T15:00Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1CQWRWNzE2bnV3YmhtUGtBUUhPN3V1NkdaWm5WOW91dGd2MEdyZ1lUNjloSUNzaHJ0SWhwU2lzMVd5R0pnQlE?oc=5",
+    "https://www.elmundo.es/espana/2026/12/29/6b33b269fdddff34458b4585.html",
+    "https://www.europapress.es/nacional/noticia-alvarez-toledo-quiere-investidura-cuanto-antes-fijara-fecha-acuerdo-feijoo-abascal-upn-20261229144625.html",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmhGTHdQajZjRDBqcVA0dW5OTndwVHFxdHV1ZXdlVE5VRG9mYU5paFRnaHlvVU9sc0NfZHFDUmZsMlVvRmpseDRlVWlFaE0xY1Y2WGgzOUFZWExzVlQzdDlmOE1nQ3hPS2xDZjFfTEpMQUtYMW5LQkJUMjRzc1pPWDgyTHhBanVKeHcyUGJrdjE?oc=5",
+    "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html",
+    "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Avance informativo - Feijóo, candidato a la investidura - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1CQWRWNzE2bnV3YmhtUGtBUUhPN3V1NkdaWm5WOW91dGd2MEdyZ1lUNjloSUNzaHJ0SWhwU2lzMVd5R0pnQlE?oc=5",
+     "vremya": "2026-12-29T13:20Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La presidenta del Congreso anuncia la designación de Feijóo como candidato a la investidura aún sin fecha de celebración pero \"cuanto antes\"",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b33b269fdddff34458b4585.html",
+     "vremya": "2026-12-29T13:40Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Álvarez de Toledo quiere la investidura \"cuanto antes\" y fijará la fecha de acuerdo con Feijóo, Abascal y UPN",
+     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-quiere-investidura-cuanto-antes-fijara-fecha-acuerdo-feijoo-abascal-upn-20261229144625.html",
+     "vremya": "2026-12-29T13:46Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La presidenta del Congreso hablará con Feijóo y Abascal para fijar la investidura \"cuanto antes\" - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmhGTHdQajZjRDBqcVA0dW5OTndwVHFxdHV1ZXdlVE5VRG9mYU5paFRnaHlvVU9sc0NfZHFDUmZsMlVvRmpseDRlVWlFaE0xY1Y2WGgzOUFZWExzVlQzdDlmOE1nQ3hPS2xDZjFfTEpMQUtYMW5LQkJUMjRzc1pPWDgyTHhBanVKeHcyUGJrdjE?oc=5",
+     "vremya": "2026-12-29T13:50Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Feijóo afirma que su \"prioridad\" es gobernar con Vox y que hablará con todos antes de la investidura menos con Bildu",
+     "ssylka": "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html",
+     "vremya": "2026-12-29T15:00Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Feijóo dice que su \"prioridad\" es gobernar con Vox y que hablará con todos los partidos antes de la investidura menos con Bildu",
+     "ssylka": "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html",
+     "vremya": "2026-12-29T15:00Z"
+    }
+   ]
+  },
+  {
    "tema": "Cuba manda al Gobierno colombiano \"al basurero de la historia\" tras justificar el ataque de EE.UU. - EFE - Agencia de noticias",
-   "izdaniy": 4,
+   "izdaniy": 3,
    "izdaniya": [
     "EFE",
-    "El País",
     "Europa Press",
     "RTVE"
    ],
@@ -201,7 +192,7 @@
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1U0QUR3Y1pWdE4xRDU4REZGR2oyTUMxMGVxX2ZUSko4X2pRMUZaWnRJQ0NQemw3bGRmc1NDWkpSckZzelNIUU5jTkdvWlZUaXZKWXgzajVDTGlYdGNJaWpUSmgtZ1FfVzRoNjJhd21DNXpCWXhfeENVVjZzdmpxR0hsZlE5aERDRkgyMEZUcnNYSFl2QXpyVWpXXzZ0YXU1cHBwRGZNV0xpMVFuaGRDRV9lZzRnODY1TFdUSlJwM2o?oc=5",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1U0QUR3Y1pWdE4xRDU4REZGR2oyTUMxMGVxX2ZUSko4X2pRMUZaWnRJQ0NQemw3bGRmc1NDWkpSckZzelNIUU5jTkdvWlZUaXZKWXgzajVDTGlYdGNJaWpUSmgtZ1FfVzRoNjJhd21DNXpCWXhfeENVVjZzdmpxR0hsZlE5aERDRkgyMEZUcnNYSFl2QXpyVWpXXzZ0YXU1cHBwRGZNV0xpMVFuaGRDRV9lZzRnODY1TFdUSlJwM2o?oc=5",
     "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOUZqLXFOWHlVTERGY3FUai1KWGdwd01pcDBZQ2ZCRmYxaUliVlE2bHctLTNQV1hqWTQ0NEN6SnJKNHlrazUxcXdsN2xzd0swbkRiUUhOeDVDU1QxaTlOUTJsODluMnBkVjJrZlZsT3FtZEVzZlZRZzBkeFRHc0VJQlVQWktxXzFkc1JmZExXVV9Wam5uRjhFb25VZFlXaXVlUnJvcEE0UFVtZzAyRXQ2RTNNS1BSSDZGMzE4LUtaYXRaMXZJNUN3NzBQR3lWUQ?oc=5",
-    "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html"
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeUV2NTNlMXdGOGtIejg3cVkyYTNac3JRcWo1Qnhpa282N20zYWNxbDlpUmJZYTZ1cWVUYXk1S3VfQ2tWTUFWRXVnRGhFbzRaVzhyY201WmNZeUZPaW5iWlVxcGNQQ3E2d2hhY1VIVTE5dFhLNVJ6aHR4Vm52dHcyWmZCY2Uxdw?oc=5"
    ],
    "zametki": [
     {
@@ -245,12 +236,6 @@
      "zagolovok": "🔴 Feijóo aspira a someterse a la investidura la semana del 11 al 15 de enero. - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOUZqLXFOWHlVTERGY3FUai1KWGdwd01pcDBZQ2ZCRmYxaUliVlE2bHctLTNQV1hqWTQ0NEN6SnJKNHlrazUxcXdsN2xzd0swbkRiUUhOeDVDU1QxaTlOUTJsODluMnBkVjJrZlZsT3FtZEVzZlZRZzBkeFRHc0VJQlVQWktxXzFkc1JmZExXVV9Wam5uRjhFb25VZFlXaXVlUnJvcEE0UFVtZzAyRXQ2RTNNS1BSSDZGMzE4LUtaYXRaMXZJNUN3NzBQR3lWUQ?oc=5",
      "vremya": "2026-12-29T14:41Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Feijóo pone fecha a su investidura para el 12 y 13 de enero y mantiene su apuesta de gobernar en coalición con Vox",
-     "ssylka": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
-     "vremya": "2026-12-29T16:17Z"
     },
     {
      "izd": "EFE",
@@ -375,6 +360,41 @@
    ]
   },
   {
+   "tema": "Feijóo pone fecha a su investidura para el 12 y 13 de enero y mantiene su apuesta de gobernar en coalición con Vox",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El País",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-29T15:03Z",
+   "poslednee": "2026-12-29T16:17Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-feijoo-quita-hierro-diferencias-abascal-situacion-cuba-porque-aun-no-hay-pacto-gobierno-20261229160347.html",
+    "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
+    "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Feijóo quita hierro a sus diferencias con Abascal sobre la situación en Cuba porque aún no hay pacto de gobierno",
+     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-quita-hierro-diferencias-abascal-situacion-cuba-porque-aun-no-hay-pacto-gobierno-20261229160347.html",
+     "vremya": "2026-12-29T15:03Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Feijóo pone fecha a su investidura mientras Abascal deja en el aire el acuerdo de Gobierno",
+     "ssylka": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
+     "vremya": "2026-12-29T16:17Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Feijóo pone fecha a su investidura para el 12 y 13 de enero y mantiene su apuesta de gobernar en coalición con Vox",
+     "ssylka": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
+     "vremya": "2026-12-29T16:17Z"
+    }
+   ]
+  },
+  {
    "tema": "Juan Vivas cifra en más de 150.000 las personas que entraron a Ceuta de forma ilegal y arremete contra el Gobierno por \"no hacer todo lo que debía\"",
    "izdaniy": 2,
    "izdaniya": [
@@ -399,34 +419,6 @@
      "zagolovok": "Juan Vivas cifra en más de 150.000 las personas que entraron a Ceuta de forma ilegal y arremete contra el Gobierno por \"no hacer todo lo que debía\"",
      "ssylka": "https://www.20minutos.es/ceuta/vivas-cifra-150-000-las-personas-que-entraron-forma-irregular-ceuta-critica-gobierno-por-no-hacer-que-debia_7078781_0.html",
      "vremya": "2026-12-29T15:12Z"
-    }
-   ]
-  },
-  {
-   "tema": "Feijóo quita hierro a sus diferencias con Abascal sobre la situación en Cuba porque aún no hay pacto de gobierno",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-29T11:55Z",
-   "poslednee": "2026-12-29T15:03Z",
-   "ssylki": [
-    "https://www.20minutos.es/internacional/abascal-apoyara-feijoo-pero-condiciona-su-presencia-gobierno-alcance-cambio-que-este-dispuesto-acometer-pp_7078711_0.html",
-    "https://www.europapress.es/nacional/noticia-feijoo-quita-hierro-diferencias-abascal-situacion-cuba-porque-aun-no-hay-pacto-gobierno-20261229160347.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Abascal apoyará a Feijóo pero condiciona su presencia en el Gobierno al \"alcance del cambio\" que esté dispuesto a acometer el PP",
-     "ssylka": "https://www.20minutos.es/internacional/abascal-apoyara-feijoo-pero-condiciona-su-presencia-gobierno-alcance-cambio-que-este-dispuesto-acometer-pp_7078711_0.html",
-     "vremya": "2026-12-29T11:55Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Feijóo quita hierro a sus diferencias con Abascal sobre la situación en Cuba porque aún no hay pacto de gobierno",
-     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-quita-hierro-diferencias-abascal-situacion-cuba-porque-aun-no-hay-pacto-gobierno-20261229160347.html",
-     "vremya": "2026-12-29T15:03Z"
     }
    ]
   },
@@ -583,21 +575,14 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-29T11:52Z",
+   "pervoe": "2026-12-29T12:01Z",
    "poslednee": "2026-12-29T15:23Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOEZTWjR3S25ub21MdDJYbXQtSFJDMHoyM1RmeWozMlhqbFpRNm9iLWtmTllQS21KbEFldW92ZWxSQktfUDdXNHlYNVgzbzlsenpQNzJTbDMyMHk4VlZMR1VjdUhEemVMU1RoUnYtMjhkQ0h4cmpHTU9vZDM5RFduLXFLVXZCX0ZScW80SE83eEowQ1BnNEtnQ0otbmQ?oc=5",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHRWS3pSS0VXQTZXX0lleGJHcWhQOThnQjlMakl0WjZQWFhpTXpRYXRoQ0dzM0JzbWFJMFQ3RjJHZGl1Z2ZCdTVhV3JyR3FkN3hmYm5kbkV6NXlhUl84UVo5Z3M4STZ3TGhqYTNSUUkwSl9iMFVWdE85SFZ0OFBueVp4UkEzdkRmeHBFY3pnQmEzc3E2SXlKYUhPZWtfaHJvd21sRXZmbmRBVlhheVFvcl8wZUdDUQ?oc=5",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxPLUVBQkdmczA4WDZ1T3l0eWhvTV9MYlBsby0zdlVaeEpwRXNGWUctTGg4bXhLTENxMV9Td1BmSjFsUC1SREVob1BnanJOM0I2eUhFNExaZ0dLbXpqQ2Q1RVlITDl4OXVHalBnRGhpS3JxaEZXTW9xaEJDamFhUVZKSmJQOEJVZTdGbWtpbV96ajBCWWlhTU5CVkFBeXh4UQ?oc=5",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFFyZk02MGhyMV9FWWRXck9fbElXQVM0T1JJU21zTG1NNUFuOU9FekpuZjhpdl9kR01kMFJyOFdrdlBfc3V6QTNvNzNfaW5KeWh4NFdCOXlvNDJLODAzTGNxUnVOUHQxVXJsQ0cycEpYUGN1am9HNW4ydWQxSzJGaXZsSGY0TzR5MDN3ZVE4UHVQR1Q3a05RSA?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Listado de municipios de Illes Balears en Elecciones Generales 2016 al Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOEZTWjR3S25ub21MdDJYbXQtSFJDMHoyM1RmeWozMlhqbFpRNm9iLWtmTllQS21KbEFldW92ZWxSQktfUDdXNHlYNVgzbzlsenpQNzJTbDMyMHk4VlZMR1VjdUhEemVMU1RoUnYtMjhkQ0h4cmpHTU9vZDM5RFduLXFLVXZCX0ZScW80SE83eEowQ1BnNEtnQ0otbmQ?oc=5",
-     "vremya": "2026-12-29T11:52Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Distrito Hortaleza en Puente-Vallecas: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
