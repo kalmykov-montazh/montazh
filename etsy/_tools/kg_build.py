@@ -10,6 +10,8 @@ python3 kg_build.py <папка товара>/src  <выходной.pdf>  [--fo
   1. нумерованный пункт
   [qr] Подпись | маленький текст | https://адрес   (подряд идущие qr строятся по два в ряд)
   [table] Колонка1 | Колонка2 | ...   затем строки  [row] a | b | ...
+  [cols] 1,3,2   ширины колонок следующей таблицы (доли), необязательно
+  [box] Заголовок рамки   затем абзацы, в конце [/box] (образец письма, пример)
   [pagebreak]
   остальное — абзацы (пустая строка между абзацами).
 """
@@ -27,6 +29,7 @@ from reportlab.graphics.shapes import Drawing
 F = '/usr/share/fonts/truetype/dejavu/'
 pdfmetrics.registerFont(TTFont('DejaVuSans', F + 'DejaVuSans.ttf'))
 pdfmetrics.registerFont(TTFont('DejaVuSans-Bold', F + 'DejaVuSans-Bold.ttf'))
+pdfmetrics.registerFontFamily('DejaVuSans', normal='DejaVuSans', bold='DejaVuSans-Bold', italic='DejaVuSans', boldItalic='DejaVuSans-Bold')  # иначе **жирный** не виден
 TXT = Color(0.1176, 0.1412, 0.1882); RED = Color(0.702, 0.0706, 0.1804)
 GOLD = Color(0.949, 0.7176, 0.0196); GREY = Color(0.502, 0.502, 0.502)
 BODY = ParagraphStyle('b', fontName='DejaVuSans', fontSize=10.8, leading=16, textColor=TXT, spaceAfter=7)
@@ -62,7 +65,7 @@ def build(src, out, foot):
         from PIL import Image as PI
         iw, ih = PI.open(cover).size; cw = W - 2 * 56.7
         story.extend([Image(cover, width=cw, height=cw * ih / iw), NextPageTemplate("body"), PageBreak()])
-    qrs = []; table = None
+    qrs = []; table = None; cols = None; box = None
 
     def flush_qr():
         nonlocal qrs
@@ -74,16 +77,17 @@ def build(src, out, foot):
         qrs = []
 
     def flush_table():
-        nonlocal table
+        nonlocal table, cols
         if table:
-            n = len(table[0]); cw = (W - 2 * M) / n
+            n = len(table[0]); d = cols or [1] * n; cols = None
+            cws = [(W - 2 * M) * x / sum(d) for x in d]
             data = [[Paragraph(esc(c), CELLH) for c in table[0]]] + [[Paragraph(esc(c), CELL) for c in r] for r in table[1:]]
-            t = Table(data, colWidths=[cw] * n, repeatRows=1)
+            t = Table(data, colWidths=cws, repeatRows=1)
             t.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, 0), RED), ('VALIGN', (0, 0), (-1, -1), 'TOP'),
                                    ('ROWBACKGROUNDS', (0, 1), (-1, -1), [white, Color(0.97, 0.95, 0.9)]),
                                    ('LINEBELOW', (0, 0), (-1, -1), 0.3, Color(0.85, 0.85, 0.85)),
                                    ('TOPPADDING', (0, 0), (-1, -1), 4), ('BOTTOMPADDING', (0, 0), (-1, -1), 4)]))
-            story.extend([t, Spacer(1, 9)])
+            story.extend([KeepTogether([t]) if len(data) <= 9 else t, Spacer(1, 9)])
         table = None
 
     for raw in lines:
@@ -97,6 +101,17 @@ def build(src, out, foot):
             table = [[x.strip() for x in s[7:].split('|')]]
         elif s.startswith('[row]'):
             table.append([x.strip() for x in s[5:].split('|')])
+        elif s.startswith('[cols]'):
+            cols = [float(x) for x in s[6:].split(',')]
+        elif s.startswith('[box]'):
+            box = len(story); story.extend([Paragraph(esc(s[5:].strip()), SMALLB), Spacer(1, 5)])
+        elif s == '[/box]':
+            inner = story[box:]; del story[box:]; box = None
+            t = Table([[inner]], colWidths=[W - 2 * M])
+            t.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, -1), Color(0.985, 0.965, 0.91)), ('LINEBEFORE', (0, 0), (0, -1), 3, GOLD),
+                                   ('LEFTPADDING', (0, 0), (-1, -1), 14), ('RIGHTPADDING', (0, 0), (-1, -1), 12),
+                                   ('TOPPADDING', (0, 0), (-1, -1), 8), ('BOTTOMPADDING', (0, 0), (-1, -1), 4)]))
+            story.extend([KeepTogether([t]), Spacer(1, 9)])
         elif s == '[pagebreak]':
             story.append(PageBreak())
         elif s.startswith('## '):
