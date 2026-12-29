@@ -146,7 +146,7 @@ Small dogs and cats travelling by train, bus or in an aircraft cabin need a soft
 
 Food, treats, beds, toys and tick protection delivered across Spain: [Petgood](https://addrevenue.io/t?a=985509&c=3472925). Leads, harnesses and gear for hiking with your dog: [Decathlon](https://sovrn.co/r3tl0kp).
 
-Flying abroad with your pet? Consider [Fit 2 Trip travel insurance](https://addrevenue.io/t?a=987640&c=3472925) for yourself and an eSIM so you have data on arrival, for example [Amigo eSIM](https://addrevenue.io/t?a=987928&c=3472925). We compared options in our guide to the [best eSIM for Spain](/en/guides/best-esim-for-spain). If you are driving instead, our guide to [car rental in Spain without a credit card](/en/guides/car-rental-spain-without-credit-card) explains how to avoid the big deposit.
+Flying abroad with your pet? Consider [Fit 2 Trip travel insurance](https://addrevenue.io/t?a=987640&c=3472925&u=https%3A%2F%2Fwww.fit2trip.es%2Fen) for yourself and an eSIM so you have data on arrival, for example [Amigo eSIM](https://addrevenue.io/t?a=987928&c=3472925). We compared options in our guide to the [best eSIM for Spain](/en/guides/best-esim-for-spain). If you are driving instead, our guide to [car rental in Spain without a credit card](/en/guides/car-rental-spain-without-credit-card) explains how to avoid the big deposit.
 
 ## FAQ
 

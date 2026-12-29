@@ -166,7 +166,7 @@ def partners(lang):
         'ali': ('AliExpress', 'https://kalmykovgroup.com/go/alinovym?src=art_' + lang,
                 'Chargers, cables, accessories and small items, discount on your first order' if en else 'Cargadores, cables, complementos y cosas pequeñas, descuento en el primer pedido'),
         # 06.12.2026: Addrevenue (канал 3472925, все языки) — для гайдов EN/ES
-        'insurance2': ('Fit 2 Trip', 'https://addrevenue.io/t?a=987640&c=3472925',
+        'insurance2': ('Fit 2 Trip', 'https://addrevenue.io/t?a=987640&c=3472925' + ('&u=https%3A%2F%2Fwww.fit2trip.es%2Fen' if en else ''),
                        'Travel insurance online in a couple of minutes' if en else 'Seguro de viaje online en un par de minutos'),
         'esim3': ('Amigo eSIM', 'https://addrevenue.io/t?a=987928&c=3472925',
                   'Mobile data abroad without roaming' if en else 'Datos móviles en el extranjero sin roaming'),

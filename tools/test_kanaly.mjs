@@ -147,6 +147,7 @@ for (const key of keys) { const e = { BOT_KV: kv({}) }; const x = await GO.onReq
 }
 // 29.12.2026: старые акционные ссылки Booking теряли нашу метку, на сайте только новые; украинские статьи не ведут на английский Simbye
 for (const f of fs.readdirSync(S, { recursive: true })) if (/\.(html|md)$/.test(String(f)) && fs.statSync(path.join(S, String(f))).isFile()) { const x = fs.readFileSync(path.join(S, String(f)), 'utf8');
+  if (/^en\//.test(String(f)) && /a=987640&(amp;)?c=3472925(?!&(amp;)?u=)/.test(x)) bad.push('Fit2Trip с английской страницы открывается по-испански, нужно &u=…/en: ' + f);
   if (/booking\/(GqE9VXhx|vxhWYW6W)/.test(x)) bad.push('Booking: старая ссылка без нашей метки: ' + f);
   if (/^polezno\//.test(String(f)) && /simbye\.com%2Fdiscount%2FKALMYKOV(?!%3F)/.test(x)) bad.push('Simbye открывается по-английски, нужно ?redirect=/ru: ' + f); }
 // 24.12.2026: Yesim обещали «код покажется после перехода» и срок до 28.02, на сайте партнёра этого нет. Код пишем сами
