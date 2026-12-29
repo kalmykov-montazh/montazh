@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-29T07:51Z",
+ "obnovleno": "2026-12-29T08:12Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 17 свежих",
-  "RTVE: 1 подходящих из 35 свежих",
-  "El País: 0 подходящих из 3 свежих",
-  "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 3 подходящих из 33 свежих",
-  "Europa Press: 1 подходящих из 3 свежих",
+  "EFE: 2 подходящих из 16 свежих",
+  "RTVE: 2 подходящих из 31 свежих",
+  "El País: 0 подходящих из 2 свежих",
+  "El Mundo: 0 подходящих из 4 свежих",
+  "20minutos: 5 подходящих из 34 свежих",
+  "Europa Press: 1 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -36,6 +36,46 @@
      "zagolovok": "Ronda de consultas de investidura con el rey, en directo: turno de Vox, PSOE y PP en la segunda jornada - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
      "vremya": "2026-12-29T07:10Z"
+    }
+   ]
+  },
+  {
+   "tema": "Díaz-Canel niega conversaciones con Estados Unidos tras los ataques contra Cuba: \"No dialogamos bajo presión\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-29T08:02Z",
+   "poslednee": "2026-12-29T08:02Z",
+   "ssylki": [
+    "https://www.20minutos.es/internacional/diaz-canel-niega-conversaciones-con-estados-unidos-tras-los-ataques-contra-cuba-no-dialogamos-bajo-presion_7078571_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Díaz-Canel niega conversaciones con Estados Unidos tras los ataques contra Cuba: \"No dialogamos bajo presión\"",
+     "ssylka": "https://www.20minutos.es/internacional/diaz-canel-niega-conversaciones-con-estados-unidos-tras-los-ataques-contra-cuba-no-dialogamos-bajo-presion_7078571_0.html",
+     "vremya": "2026-12-29T08:02Z"
+    }
+   ]
+  },
+  {
+   "tema": "Una semana después del ciberataque, la web de la DGT sigue caída y los concesionarios aún no pueden matricular coches",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-29T07:48Z",
+   "poslednee": "2026-12-29T07:48Z",
+   "ssylki": [
+    "https://www.20minutos.es/tecnologia/actualidad/ciberataque-dgt-una-semana-despues-web-caida-concesionarios-matricular-coches_7078559_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Una semana después del ciberataque, la web de la DGT sigue caída y los concesionarios aún no pueden matricular coches",
+     "ssylka": "https://www.20minutos.es/tecnologia/actualidad/ciberataque-dgt-una-semana-despues-web-caida-concesionarios-matricular-coches_7078559_0.html",
+     "vremya": "2026-12-29T07:48Z"
     }
    ]
   },
@@ -76,6 +116,33 @@
      "zagolovok": "La nueva ministra principal de Gibraltar se niega a negociar con el futuro Gobierno español la soberanía del Peñón",
      "ssylka": "https://www.europapress.es/nacional/noticia-nueva-ministra-principal-gibraltar-niega-negociar-futuro-nuevo-gobierno-espanol-soberania-penon-20261229082656.html",
      "vremya": "2026-12-29T07:26Z"
+    }
+   ]
+  },
+  {
+   "tema": "Resultados Elecciones Generales 2016 al Congreso en Moncloa-Aravaca - RTVE.es - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-29T05:46Z",
+   "poslednee": "2026-12-29T07:02Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNGUybUZMWVd4VkozTDFTanR4UE9UdmdFYklCU0ZwTnFmSTJ1ZzRWdXZjMXAxS0VodHd6bWltWlc4UVBvaS0xenpfMXpXSFVDcmo5bkY1Y0l3WHQ5WEJibmhZYjJDbWZtZEdWUWQyazhIQ2FKNk5VZlpKOE4wWk00MWRiUzkwclp0aVhPVmFiTQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYUFCVVNOUEw1RklRTzBycTE5d1d6MGJ0UDlaZFlWdTU1b1p3WGpTVEhOWm9FRW1fUjZfZ25QNXRYQ1JRU0NwU3ZLWmZVYjAyaVRVUEtFbjVnODdoeF91UTF3dUtLLXN5cG5jQnoxamxhWHd4dWJXUXYySy1FYnR3aFlLa2J6azFaZkh0RDg0VQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Vicálvaro - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNGUybUZMWVd4VkozTDFTanR4UE9UdmdFYklCU0ZwTnFmSTJ1ZzRWdXZjMXAxS0VodHd6bWltWlc4UVBvaS0xenpfMXpXSFVDcmo5bkY1Y0l3WHQ5WEJibmhZYjJDbWZtZEdWUWQyazhIQ2FKNk5VZlpKOE4wWk00MWRiUzkwclp0aVhPVmFiTQ?oc=5",
+     "vremya": "2026-12-29T05:46Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Moncloa-Aravaca - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYUFCVVNOUEw1RklRTzBycTE5d1d6MGJ0UDlaZFlWdTU1b1p3WGpTVEhOWm9FRW1fUjZfZ25QNXRYQ1JRU0NwU3ZLWmZVYjAyaVRVUEtFbjVnODdoeF91UTF3dUtLLXN5cG5jQnoxamxhWHd4dWJXUXYySy1FYnR3aFlLa2J6azFaZkh0RDg0VQ?oc=5",
+     "vremya": "2026-12-29T07:02Z"
     }
    ]
   },
@@ -123,26 +190,6 @@
      "zagolovok": "María Corazón relata su paso del paro a fotografiar cadáveres en 'A ver si esto lo aguantas': \"Un muerto puede ser algo bonito\"",
      "ssylka": "https://www.20minutos.es/libros/maria-corazon-relata-su-paso-paro-fotografiar-cadaveres-ver-si-esto-aguantas-un-muerto-puede-ser-algo-bonito_7075494_0.html",
      "vremya": "2026-12-29T06:13Z"
-    }
-   ]
-  },
-  {
-   "tema": "Resultados Elecciones Generales 2016 al Congreso en Vicálvaro - RTVE.es - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-29T05:46Z",
-   "poslednee": "2026-12-29T05:46Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNGUybUZMWVd4VkozTDFTanR4UE9UdmdFYklCU0ZwTnFmSTJ1ZzRWdXZjMXAxS0VodHd6bWltWlc4UVBvaS0xenpfMXpXSFVDcmo5bkY1Y0l3WHQ5WEJibmhZYjJDbWZtZEdWUWQyazhIQ2FKNk5VZlpKOE4wWk00MWRiUzkwclp0aVhPVmFiTQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Vicálvaro - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNGUybUZMWVd4VkozTDFTanR4UE9UdmdFYklCU0ZwTnFmSTJ1ZzRWdXZjMXAxS0VodHd6bWltWlc4UVBvaS0xenpfMXpXSFVDcmo5bkY1Y0l3WHQ5WEJibmhZYjJDbWZtZEdWUWQyazhIQ2FKNk5VZlpKOE4wWk00MWRiUzkwclp0aVhPVmFiTQ?oc=5",
-     "vremya": "2026-12-29T05:46Z"
     }
    ]
   }
