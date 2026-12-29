@@ -63,6 +63,9 @@ jobs:
         run: |
           (sudo apt-get -o Acquire::http::Timeout=20 update -qq; timeout 300 sudo apt-get install -y -qq ffmpeg libimage-exiftool-perl libgomp1) >/dev/null 2>&1 || true
           command -v ffmpeg >/dev/null || bash scripts/bez_apt.sh
+          # 29.12.2026: серверы Ubuntu не ответили, exiftool не поставился, и машина отдала 805 ошибок подряд. Берём его с GitHub
+          command -v exiftool >/dev/null || { git clone -q --depth 1 https://github.com/exiftool/exiftool "$RUNNER_TEMP/exif"; sudo ln -sf "$RUNNER_TEMP/exif/exiftool" /usr/local/bin/exiftool; }
+          exiftool -ver >/dev/null
           pip install -q faster-whisper reverse_geocoder pillow pillow-heif "numpy<3"
           mkdir -p models ll
           if [ -z "$(find ll -name llama-server | head -1)" ]; then

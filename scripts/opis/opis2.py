@@ -105,5 +105,6 @@ for it in man:
     for f in glob.glob("w/*"): os.remove(f)
     rec["sec"] = round(time.time() - t1, 1)
     fo.write(json.dumps(rec, ensure_ascii=False) + "\n"); fo.flush(); n += 1
+    if n == 20 and err == 20: print('::error::первые 20 файлов подряд с ошибкой, машина неисправна'); save(); sys.exit(1)   # не жечь всю долю впустую
     if n % 25 == 0: save(); print(f"машина {SHARD}: {n} из {len(man)}, ошибок {err}, {int(time.time() - t0)} с", flush=True)
 save(); print(f"::notice::машина {SHARD}: готово {n} из {len(man)}, ошибок {err}, {int(time.time() - t0)} с")
