@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+29.12 Налоговая утечка адресов | https://kalmykovgroup.com/novosti/2026-12-29-s-sayta-ispanskoy-nalogovoy-utekli-adresa-i-daty-rozhdeniya | полная
 29.12 Легализация 2026 итоги года | https://kalmykovgroup.com/novosti/2026-12-29-na-legalizatsiyu-podali-1-17-mln-zayavleniy-vdvoe-bolshe-che | полная
 29.12 Кандидат в премьеры | https://kalmykovgroup.com/novosti/2026-12-29-korol-predlozhil-feyhoo-v-premery-za-nego-mogut-progolosovat | полная
 29.12 Минимальная зарплата и уборка 2027 | https://kalmykovgroup.com/novosti/2026-12-29-s-pyatnitsy-minimalnaya-zarplata-1-286-v-mesyats-i-chas-ubor | полная
@@ -38,4 +39,3 @@
 20.12 Волна кибератак перед Рождеством | https://kalmykovgroup.com/novosti/2026-12-20-bolshe-20-kiberatak-za-nedelyu-u-gls-i-renfe-utekli-dannye-k | полная
 19.12 Поезда Мадрид Андалусия встали | https://kalmykovgroup.com/novosti/2026-12-19-poezda-madrid-andalusiya-snova-vstali-cherez-2-dnya-posle-ot | полная
 19.12 Забастовка курьеров на праздники | https://kalmykovgroup.com/novosti/2026-12-19-kurery-glovo-just-eat-i-uber-eats-bastuyut-25-dekabrya-i-1-y | полная
-19.12 Шторм Диана дошёл | https://kalmykovgroup.com/novosti/2026-12-19-shtorm-diana-doshel-do-ispanii-v-galisii-zakryli-naberezhnye | полная
