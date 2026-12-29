@@ -1,0 +1,63 @@
+name: TikTok — копия без запрещённой рекламы и пометки
+# Для Claude (29.12.2026): раз в час обходит «К публикации» и «Готовые»; у кого нет «тикток.json», делает копию (если нужна) и пометки. scripts/tiktok_kopiya/README.md
+on:
+  schedule:
+    - cron: "41 * * * *"
+  workflow_dispatch:
+    inputs:
+      papki:
+        description: "папки через ; (пусто — все новые)"
+        required: false
+        default: ""
+      zanovo:
+        description: "1 — пересобрать, даже если тикток.json есть"
+        required: false
+        default: ""
+concurrency: tiktok-kopiya
+jobs:
+  spisok:
+    runs-on: ubuntu-24.04
+    outputs: { est: "${{ steps.s.outputs.est }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/rclone
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - id: s
+        env:
+          P: ${{ inputs.papki }}
+        run: |
+          if [ -n "$P" ]; then printf '%s' "$P" | tr ';' '\n' > spisok.txt; echo >> spisok.txt; else bash scripts/tiktok_kopiya/novye.sh > spisok.txt; fi
+          echo "новых: $(grep -c . spisok.txt)"; echo "est=$([ -s spisok.txt ] && echo da)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with: { name: spisok, path: spisok.txt, retention-days: 1 }
+  kopiya:
+    needs: spisok
+    if: needs.spisok.outputs.est == 'da'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      matrix: { n: [0, 1, 2, 3, 4, 5] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/rclone
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - uses: actions/download-artifact@v4
+        with: { name: spisok }
+      - name: ffmpeg
+        run: |
+          which ffmpeg && exit 0
+          sudo rm -f /etc/apt/sources.list.d/microsoft*.list /etc/apt/sources.list.d/microsoft*.sources
+          sudo apt-get update -qq || true
+          sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q --break-system-packages opencv-python-headless numpy pillow faster-whisper
+      - env:
+          N: ${{ matrix.n }}
+          ZANOVO: ${{ inputs.zanovo }}
+        run: bash scripts/tiktok_kopiya/kopiya_robot.sh "$N" 6 spisok.txt

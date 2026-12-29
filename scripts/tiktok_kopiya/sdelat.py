@@ -27,7 +27,7 @@ def sila(f, fon, st, al_, x, y):   # насколько видна старая 
     return luch
 def main():
     V, SK, OUT, KON = sys.argv[1:5]; nom = int(sys.argv[5]) if len(sys.argv) > 5 else 0; j = json.load(open(SK)); fps = j['fps']; T = j['dlina']
-    pl = [s for s in j['plashki'] if s['n'] >= 14 or s['do'] > s['ot']]; ves = [s for s in pl if s['vid'] == 'ves' and s['do'] > T - 1.5]; mal = [s for s in pl if s['vid'] == 'pl']
+    pl = [s for s in j['plashki'] if s['n'] >= 120 and 0.4 < s['gde'][0] < 1.2]; ves = [s for s in pl if s['vid'] == 'ves' and s['do'] > T - 1.5]; mal = [s for s in pl if s['vid'] == 'pl']
     konec = ves[-1] if ves else None; hvost = ' '.join(w[2] for w in j['rech'] if w[0] > (konec['ot'] - 0.6 if konec else T - 9)); hv = P.slova(hvost)
     zam_konec = bool(konec and (konec['imya'] in P.NELZYA or hv)); lico = [s for s in mal if s['do'] > T - 1.6]
     if not konec and (hv or any(s['imya'] in P.NELZYA for s in lico)): print('НУЖЕН ЕВГЕНИЙ: концовка в камеру', [s['imya'] for s in lico], hv, '|', hvost); sys.exit(3)
