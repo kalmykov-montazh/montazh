@@ -29,6 +29,33 @@ def razgon(K, fony, st, al_, x, y, n):   # K — кадры разгона от 
             e += min(float(np.abs(g - (b[y0:y1:4, x0:x1:4] * (1 - a) + so[::4, ::4] * a)).mean()) for b in fony)
         if e < luch[0]: luch = (e, float(ph))
     return luch[1], luch[0] / max(1, len(K))
+def masht(st, al_, x, y, sc):       # плашка, увеличенная вокруг своей середины
+    if abs(sc - 1) < .004: return st, al_, x, y
+    h, w = st.shape[:2]; nw, nh = max(8, round(w * sc)), max(8, round(h * sc)); return cv2.resize(st, (nw, nh), interpolation=cv2.INTER_LINEAR), cv2.resize(al_, (nw, nh), interpolation=cv2.INTER_LINEAR)[:, :, None], x + (w - nw) // 2, y + (h - nh) // 2
+def otskok(t): p = min(1, max(0, t / .34)); q = p - 1; return 1 + 2.4 * q ** 3 + 1.4 * q ** 2
+def pryzhok(KK, F, zn, fps, fon, st, al_, x, y):   # нарезки (scripts/narezka_longa/vid_lico.py): появляется прыжком за 0,34 с, уходит за 0,18 с или сразу под следующую карточку
+    luch = (1e9, {}); var = []
+    for sh in np.arange(-.15, .5, 1 / 180):
+        z = {}
+        for k in range(len(KK)):
+            i = F + zn * (k + 1); t = i / fps
+            if zn < 0: s_ = t - (F / fps - sh); al, sc = min(1, max(0, s_ / .14)), .86 + .14 * otskok(s_)
+            else: al, sc = min(1, max(0, (F / fps + sh - t) / .18)), 1.0
+            z[i] = (al, 0, sc) if al > .004 else (0, 0, 1)
+        var.append(z)
+    if zn > 0: var.append({F + k + 1: (0, 0, 1) for k in range(len(KK))})
+    Y0, Y1, X0, X1 = max(0, y - 20), min(H, y + st.shape[0] + 20), max(0, x), min(W, x + st.shape[1])
+    for z in var:
+        e = 0
+        for k, f in enumerate(KK):
+            al, _, sc = z[F + zn * (k + 1)]; m = fon[Y0:Y1:4, X0:X1:4]
+            if al:
+                m = fon[Y0:Y1, X0:X1].copy(); so, a, x_, y_ = masht(st, al_, x, y, sc); (y0, y1, x0, x1), so = kusok(so, x_, y_); a = kusok(a, x_, y_)[1] * al
+                y0_, y1_, x0_, x1_ = max(y0, Y0), min(y1, Y1), max(x0, X0), min(x1, X1); so = so[y0_ - y0:y1_ - y0, x0_ - x0:x1_ - x0]; a = a[y0_ - y0:y1_ - y0, x0_ - x0:x1_ - x0]
+                q = m[y0_ - Y0:y1_ - Y0, x0_ - X0:x1_ - X0]; q[:] = q * (1 - a) + so * a; m = m[::4, ::4]
+            e += float(np.abs(f[Y0:Y1:4, X0:X1:4].astype(np.float32) - m).mean())
+        if e < luch[0]: luch = (e, z)
+    return luch[1], luch[0] / max(1, len(KK))
 def main():
     V, SK, OUT, KON = sys.argv[1:5]; nom = int(sys.argv[5]) if len(sys.argv) > 5 else 0; j = json.load(open(SK)); fps = j['fps']; T = j['dlina']
     pl = [s for s in j['plashki'] if s['n'] >= 120 and 0.4 < s['gde'][0] < 1.2]; ves = [s for s in pl if s['vid'] == 'ves' and s['do'] > T - 1.5]; mal = [s for s in pl if s['vid'] == 'pl']
@@ -58,7 +85,7 @@ def main():
             if i == b: fon[q, 1] = f
         if nk and i == k0: fon['e'] = f
         i += 1
-    N = i; c.set(1, 0); sil = [{} for _ in raz]; ke = {}; i = 0; BUF = [{} for _ in raz]; hud = 0; n3 = 0.3 * fps
+    N = i; c.set(1, 0); sil = [{} for _ in raz]; ke = {}; i = 0; BUF = [{} for _ in raz]; hud = hudr = 0; n3 = 0.3 * fps
     while True:
         ok, f = c.read()
         if not ok: break
@@ -74,6 +101,10 @@ def main():
         for zn, F in ((-1, F0), (1, F1)):
             KK = [BUF[q].get(F + zn * (k + 1)) for k in range(nn)]; KK = [k for k in KK if k is not None]
             ph, e = razgon(KK, fony, st, al_, x, y, n3); rezy.append((round(ph, 2), round(e, 1)))
+            if e > 9 and KK:           # не разгон compose4, а прыжок
+                K2 = [BUF[q].get(F + zn * (k + 1)) for k in range(int((.36 if zn < 0 else .2) * fps) + 1)]; K2 = [k for k in K2 if k is not None]
+                z, e2 = min((pryzhok(K2, F, zn, fps, b, st, al_, x, y) for b in fony), key=lambda q: q[1]); rezy[-1] += ('прыжок', round(e2, 1))
+                if e2 < e: D_.update({k: v for k, v in z.items() if v[0]}); hudr = max(hudr, e2); continue
             for k in range(nn):
                 al = 1 - (k + ph) / n3 if len(KK) else 0
                 if al > 0.01: D_[F + zn * (k + 1)] = (al, int(y - 40 * (1 - al)) - y)
@@ -84,7 +115,7 @@ def main():
         poln = min(i for i, k in ke.items() if k > 0.93); ie = poln
         while ie - 1 in ke and ke[ie - 1] > 0.04 and poln - ie < fps * 0.5: ie -= 1
         print('концовка с', round(ie / fps, 2), 'полная с', round(poln / fps, 2))
-    if hud > 14: print('НЕ ТОЧНО легла замена, разница', round(hud, 1)); sys.exit(4)
+    if hud > 14 or hudr > 16: print('НЕ ТОЧНО легла замена, разница', round(hud, 1)); sys.exit(4)
     # звук: до концовки — как был, дальше готовый кусок
     if nk:
         zv = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', V, '-ac', '2', '-ar', '48000', '-f', 'f32le', '-'], capture_output=True, check=True).stdout, np.float32).reshape(-1, 2)
@@ -103,9 +134,9 @@ def main():
             if not ok: f = posl.copy()
             posl = f
             for q, (a, b) in enumerate(okna):
-                k, dy = sil[q].get(i, (0, 0))
+                k, dy, sc = (*sil[q].get(i, (0, 0)), 1)[:3]
                 if k > 0:
-                    s, st, al_, x, y, nv = raz[q]; (y0, y1, x0, x1), so = kusok(st, x, y + dy); no = kusok(nv, x, y + dy)[1]; aa = kusok(al_, x, y + dy)[1]
+                    s, st, al_, x, y, nv = raz[q]; nv = masht(nv, al_, x, y, sc)[0]; st, al_, x, y = masht(st, al_, x, y, sc); (y0, y1, x0, x1), so = kusok(st, x, y + dy); no = kusok(nv, x, y + dy)[1]; aa = kusok(al_, x, y + dy)[1]
                     f = f.copy(); f[y0:y1, x0:x1] = np.clip(f[y0:y1, x0:x1] + k * aa * (no - so), 0, 255) if k < 1 else np.clip(f[y0:y1, x0:x1] * (1 - aa) + aa * no, 0, 255)
         enc.stdin.write(f.astype(np.uint8).tobytes())
     enc.stdin.close(); assert enc.wait() == 0; print('готово', OUT, round(NN / fps, 1), 'с вместо', T)
