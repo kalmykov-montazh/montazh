@@ -17,8 +17,8 @@ html body.kgs.nv .kg-top .langsw{display:flex;gap:3px;background:#FFF1DE!importa
 body.nv .kg-top .langsw a{min-width:0;height:auto;display:block;padding:5px 9px;border-radius:7px;color:#5C534A;font:700 13px/1.45 var(--f);background:none}
 body.nv .kg-top .langsw a.on{background:#F6C34A;color:#2B2622}
 #nvb{display:none}
-@media(max-width:1320px){body.nv .kg-top .kg-nav{gap:2px}body.nv .kg-top .kg-nav a{font-size:14px;padding:8px 6px}}
-@media(max-width:1130px){#nvb{display:flex;align-items:center;gap:8px;height:42px;border:0;border-radius:11px;background:#F6C34A;color:#2B2622;font:800 15.5px/1 var(--f);padding:0 14px;cursor:pointer;flex:none}
+@media(max-width:1460px){html body.kgs.nv .kg-top{gap:14px}body.nv .kg-top .kg-nav{gap:2px}body.nv .kg-top .kg-nav a{font-size:14px;padding:8px 6px}}
+@media(max-width:1290px){#nvb{display:flex;align-items:center;gap:8px;height:42px;border:0;border-radius:11px;background:#F6C34A;color:#2B2622;font:800 15.5px/1 var(--f);padding:0 14px;cursor:pointer;flex:none}
 #nvb i{width:16px;height:11px;border:solid;border-width:2px 0;position:relative}#nvb i::after{content:"";position:absolute;left:0;right:0;top:2.5px;height:2px;background:currentColor}
 #nvb.x i{border:0;transform:rotate(45deg)}#nvb.x i::after{top:4.5px}#nvb.x i::before{content:"";position:absolute;left:7px;top:-2.5px;width:2px;height:16px;background:currentColor}
 html body.kgs.nv .kg-top .langsw{margin-left:auto!important}

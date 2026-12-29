@@ -8,7 +8,7 @@ import os, re, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent; SITE = ROOT.parent / 'sait'
 sys.path.insert(0, str(ROOT))
-CSS_V = '5'
+CSS_V = '6'
 HOME = {'ru': ('index.html', '/'), 'uk': ('ua.html', '/ua'), 'en': ('en/index.html', '/en/'), 'es': ('es/index.html', '/es/')}
 MENU = {'ru': ('Меню', 'Закрыть'), 'uk': ('Меню', 'Закрити'), 'en': ('Menu', 'Close'), 'es': ('Menú', 'Cerrar')}
 REL = {'ru': 'Читайте также', 'uk': 'Читайте також', 'en': 'Read next', 'es': 'Lee también'}

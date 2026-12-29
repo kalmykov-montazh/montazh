@@ -198,10 +198,11 @@ h1{font-size:36px}
 .box{margin:-60px 40px 0;padding:20px 26px}
 .pd .bk img{height:170px}
 }
+@media(max-width:1440px){header{gap:14px}header #nav{gap:13px;font-size:14px;margin-left:4px}}
 @media(max-width:1260px){header #nav{gap:14px;font-size:14px}
 .fi{max-width:none}
 }
-@media(max-width:1080px){#mb{display:flex;align-items:center;gap:8px;height:42px;border:0;border-radius:11px;background:var(--g);font-weight:800;padding:0 14px;cursor:pointer}
+@media(max-width:1240px){.langsw{margin-left:auto}#mb{display:flex;align-items:center;gap:8px;height:42px;border:0;border-radius:11px;background:var(--g);font-weight:800;padding:0 14px;cursor:pointer}
 #mb i{width:16px;height:11px;border:solid;border-width:2px 0;position:relative}
 #mb i::after{content:"";position:absolute;left:0;right:0;top:2.5px;height:2px;background:currentColor}
 #mb.x i{border:0;transform:rotate(45deg)}
@@ -210,7 +211,8 @@ h1{font-size:36px}
 header #nav{display:none}
 header #nav.on{display:grid;position:absolute;left:0;right:0;top:62px;background:#fff;border-bottom:1px solid var(--l);box-shadow:0 18px 30px rgba(60,40,10,.16);gap:0;padding:6px 18px 14px;margin:0;font-size:17px}
 #nav.on a{padding:13px 0;border-bottom:1px solid #F3EADB}
-#nav.on .mw{display:block;color:#0A6B43;font-weight:800;border:0}
+#nav.on .mw{display:block;color:#0A6B43;font-weight:800;border:0}}
+@media(max-width:1080px){
 .fi{grid-template-columns:1fr;top:20px}
 .find{height:360px}
 .ts{grid-template-columns:repeat(4,minmax(0,1fr))}
