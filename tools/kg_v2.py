@@ -22,7 +22,7 @@ CSS_V = '3'   # 16.12.2026 песочный стиль: новая версия,
 MARK = '<!--kg-v2-->'
 
 SKIP = {'404.html', 'index.html', 'ua.html', 'en/index.html', 'es/index.html', 'googleff1495450774c840.html',
-        'yandex_e8fb6e7bd373e00e.html', 'montazh/index.html'}
+        'yandex_e8fb6e7bd373e00e.html'}
 SKIP_DIRS = ('_', 'functions', 'tg-test', 'soc', 'pins', 'escuelas-captura', 'prazdniki', 'img')
 
 WA_SVG = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5A9.4 9.4 0 0 0 3.9 16.6L2.5 21.5l5-1.3A9.4 9.4 0 1 0 12 2.5Zm5.5 13.3c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7a11.6 11.6 0 0 1-4.6-4.1c-.4-.5-1.1-1.5-1.1-2.9a3.1 3.1 0 0 1 1-2.3 1 1 0 0 1 .8-.4h.5c.2 0 .4 0 .6.5l.9 2c0 .2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6a8.7 8.7 0 0 0 1.6 2 7.9 7.9 0 0 0 2.3 1.4c.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3a2.4 2.4 0 0 1-.2 1.4Z"/></svg>')
