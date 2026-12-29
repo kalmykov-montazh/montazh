@@ -182,24 +182,28 @@
 2026-12-24 | https://kalmykovgroup.com/zhile/ua | 24.12 запрошено
 2026-12-24 | https://kalmykovgroup.com/polezno/vnzh-po-rabote-posle-vremennoy-zashchity | 25.12 уже в индексе
 2026-12-24 | https://kalmykovgroup.com/polezno/ua/vnzh-po-rabote-posle-vremennoy-zashchity | 25.12 запрошено
+2026-12-29 | https://kalmykovgroup.com/polezno/syrost-i-plesen-v-kvartire-v-ispanii | 
+2026-12-29 | https://kalmykovgroup.com/polezno/ua/syrost-i-plesen-v-kvartire-v-ispanii | 
+2026-12-29 | https://kalmykovgroup.com/en/guides/damp-and-mould-in-spanish-flat-winter | 
+2026-12-22 | https://obmen-gagarina.site/korysne/poyizdka-do-krakova-z-kharkova | 24.12 запрошено
+2026-12-29 | https://kalmykovgroup.com/es/guias/humedad-y-moho-en-casa-en-invierno-que-hacer | 
 2026-12-14 | https://obmen-gagarina.site/korysne/poyizdka-do-budapeshta-z-kharkova | 
 2026-12-14 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-budapeshta-z-kharkova | 
-2026-12-16 | https://obmen-gagarina.site/korysne/poyizdka-do-vidnya-z-kharkova | 
-2026-12-22 | https://obmen-gagarina.site/korysne/poyizdka-do-krakova-z-kharkova | 24.12 запрошено
-2026-12-16 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-vidnya-z-kharkova | 
-2026-12-17 | https://obmen-gagarina.site/korysne/poyizdka-do-berlina-z-kharkova | 
-2026-12-17 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-berlina-z-kharkova | 
 2026-12-20 | https://obmen-gagarina.site/korysne/poyizdka-do-rymu-z-kharkova | 25.12 запрошено
 2026-12-24 | https://kalmykovgroup.com/nl/boottocht-albufera-valencia | 24.12 уже в индексе
-2026-12-20 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-rymu-z-kharkova | 
+2026-12-16 | https://obmen-gagarina.site/korysne/poyizdka-do-vidnya-z-kharkova | 
 2026-12-24 | https://kalmykovgroup.com/nl/bagage-opslag-valencia | 24.12 уже в индексе
 2026-12-22 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-krakova-z-kharkova | 25.12 запрошено
 2026-12-24 | https://kalmykovgroup.com/nl/auto-huren-spanje-zonder-creditcard | 24.12 уже в индексе
 2026-12-24 | https://obmen-gagarina.site/ru/kurs-dolara-kharkiv | 25.12 запрошено
 2026-12-24 | https://obmen-gagarina.site/ru/kurs-yevro-kharkiv | 25.12 запрошено
-2026-12-24 | https://obmen-gagarina.site/ru/korysne/yaku-valyutu-braty-za-kordon | 
+2026-12-16 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-vidnya-z-kharkova | 
 2026-12-24 | https://obmen-gagarina.site/korysne/kurs-kupivli-i-prodazhu-valyuty | 25.12 запрошено
 2026-12-24 | https://obmen-gagarina.site/ru/korysne/kurs-kupivli-i-prodazhu-valyuty | 25.12 запрошено
+2026-12-17 | https://obmen-gagarina.site/korysne/poyizdka-do-berlina-z-kharkova | 
+2026-12-17 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-berlina-z-kharkova | 
+2026-12-20 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-rymu-z-kharkova | 
+2026-12-24 | https://obmen-gagarina.site/ru/korysne/yaku-valyutu-braty-za-kordon | 
 2026-12-25 | https://obmen-gagarina.site/korysne/poyizdka-do-prahy-z-kharkova | 
 2026-12-25 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-prahy-z-kharkova | 
 2026-12-25 | https://obmen-gagarina.site/korysne/yidete-za-kordon-chek-lyst | 
@@ -213,26 +217,22 @@
 2026-12-25 | https://obmen-gagarina.site/korysne/skilky-koshtuye-tyzhden-u-polshchi | 
 2026-12-25 | https://obmen-gagarina.site/ru/korysne/skilky-koshtuye-tyzhden-u-polshchi | 
 2026-12-25 | https://obmen-gagarina.site/korysne/yaku-valyutu-braty-za-kordon | 
-2026-12-25 | https://obmen-gagarina.site/korysne/yak-pereviryty-dolar-na-spravzhnist | 
-2026-12-25 | https://obmen-gagarina.site/ru/korysne/yak-pereviryty-dolar-na-spravzhnist | 
-2026-12-25 | https://obmen-gagarina.site/korysne/znosheni-kupiury-chy-prymut | 
-2026-12-25 | https://obmen-gagarina.site/ru/korysne/znosheni-kupiury-chy-prymut | 
 2026-12-26 | https://kalmykovgroup.com/polezno/maskleta-na-falyas-v-valensii-gde-vstat | 26.12 запрошено
 2026-12-26 | https://kalmykovgroup.com/polezno/ua/maskleta-na-falyas-v-valensii-gde-vstat | 26.12 запрошено
 2026-12-26 | https://kalmykovgroup.com/polezno/tseny-v-valensii | 26.12 запрошено
 2026-12-26 | https://kalmykovgroup.com/polezno/ua/tseny-v-valensii | 26.12 запрошено
 2026-12-26 | https://obmen-gagarina.site/korysne/zvidky-letity-z-ukrainy-za-kordon | 28.12 запрошено
 2026-12-26 | https://obmen-gagarina.site/ru/korysne/zvidky-letity-z-ukrainy-za-kordon | 28.12 запрошено
+2026-12-25 | https://obmen-gagarina.site/korysne/yak-pereviryty-dolar-na-spravzhnist | 
+2026-12-25 | https://obmen-gagarina.site/ru/korysne/yak-pereviryty-dolar-na-spravzhnist | 
+2026-12-25 | https://obmen-gagarina.site/korysne/znosheni-kupiury-chy-prymut | 
+2026-12-25 | https://obmen-gagarina.site/ru/korysne/znosheni-kupiury-chy-prymut | 
 2026-12-26 | https://obmen-gagarina.site/korysne/orenda-avto-za-kordonom-bez-kredytnoi-kartky | 
 2026-12-26 | https://obmen-gagarina.site/ru/korysne/orenda-avto-za-kordonom-bez-kredytnoi-kartky | 
-2026-12-26 | https://obmen-gagarina.site/korysne/yak-zabroniuvaty-hotel-za-kordonom | 
-2026-12-26 | https://obmen-gagarina.site/ru/korysne/yak-zabroniuvaty-hotel-za-kordonom | 
-2026-12-26 | https://obmen-gagarina.site/orenda-avto | 
-2026-12-26 | https://obmen-gagarina.site/ru/orenda-avto | 
 2026-12-26 | https://obmen-gagarina.site/korysne/vidklyuchennya-svitla-kharkiv-shcho-maty-vdoma | 28.12 запрошено
 2026-12-26 | https://obmen-gagarina.site/ru/korysne/vidklyuchennya-svitla-kharkiv-shcho-maty-vdoma | 28.12 запрошено
-2026-12-27 | https://obmen-gagarina.site/obmin-dolariv-na-yevro | 
-2026-12-27 | https://obmen-gagarina.site/ru/obmin-dolariv-na-yevro | 
+2026-12-26 | https://obmen-gagarina.site/korysne/yak-zabroniuvaty-hotel-za-kordonom | 
+2026-12-26 | https://obmen-gagarina.site/ru/korysne/yak-zabroniuvaty-hotel-za-kordonom | 
 2026-12-27 | https://obmen-gagarina.site/korysne/yak-obminyaty-velyku-sumu-valyuty-kharkiv | 28.12 запрошено
 2026-12-27 | https://obmen-gagarina.site/ru/korysne/yak-obminyaty-velyku-sumu-valyuty-kharkiv | 28.12 запрошено
 2026-12-28 | https://kalmykovgroup.com/polezno/skolko-stoit-vnzh-posle-vremennoy-zashchity | 28.12 запрошено
@@ -240,9 +240,9 @@
 2026-12-28 | https://kalmykovgroup.com/en/guides/2026-12-01-barcelona-airport-security-strike-3-december-7-january | 28.12 запрошено
 2026-12-28 | https://kalmykovgroup.com/es/guias/2026-12-01-huelga-seguridad-aeropuerto-barcelona-el-prat-navidad | 28.12 запрошено
 2026-12-29 | https://kalmykovgroup.com/en/guides/three-kings-day-gifts-spain | 29.12 запрошено (новый заголовок)
-2026-12-29 | https://kalmykovgroup.com/en/guides/january-sales-spain-2027 | 
-2026-12-29 | https://kalmykovgroup.com/es/guias/huelgas-espana-calendario | 
-2026-12-29 | https://kalmykovgroup.com/polezno/syrost-i-plesen-v-kvartire-v-ispanii | 
-2026-12-29 | https://kalmykovgroup.com/polezno/ua/syrost-i-plesen-v-kvartire-v-ispanii | 
-2026-12-29 | https://kalmykovgroup.com/en/guides/damp-and-mould-in-spanish-flat-winter | 
-2026-12-29 | https://kalmykovgroup.com/es/guias/humedad-y-moho-en-casa-en-invierno-que-hacer | 
+2026-12-29 | https://kalmykovgroup.com/en/guides/january-sales-spain-2027 | 29.12 уже в индексе
+2026-12-29 | https://kalmykovgroup.com/es/guias/huelgas-espana-calendario | 29.12 уже в индексе
+2026-12-26 | https://obmen-gagarina.site/orenda-avto | 
+2026-12-26 | https://obmen-gagarina.site/ru/orenda-avto | 
+2026-12-27 | https://obmen-gagarina.site/obmin-dolariv-na-yevro | 
+2026-12-27 | https://obmen-gagarina.site/ru/obmin-dolariv-na-yevro | 
