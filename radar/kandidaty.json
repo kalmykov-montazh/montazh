@@ -1,26 +1,28 @@
 {
- "obnovleno": "2026-12-29T07:11Z",
+ "obnovleno": "2026-12-29T07:31Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 12 свежих",
-  "RTVE: 1 подходящих из 79 свежих",
-  "El País: 0 подходящих из 6 свежих",
-  "El Mundo: 0 подходящих из 1 свежих",
-  "20minutos: 2 подходящих из 24 свежих",
+  "EFE: 1 подходящих из 14 свежих",
+  "RTVE: 2 подходящих из 40 свежих",
+  "El País: 0 подходящих из 4 свежих",
+  "El Mundo: 0 подходящих из 3 свежих",
+  "20minutos: 3 подходящих из 33 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "El rey cierra con Abascal, Armengol y Feijóo la ronda de consultas previa a la investidura - EFE - Agencia de noticias",
-   "izdaniy": 1,
+   "tema": "Ronda de consultas de investidura con el rey, en directo: turno de Vox, PSOE y PP en la segunda jornada - RTVE.es",
+   "izdaniy": 2,
    "izdaniya": [
-    "EFE"
+    "EFE",
+    "RTVE"
    ],
    "pervoe": "2026-12-29T06:18Z",
-   "poslednee": "2026-12-29T06:18Z",
+   "poslednee": "2026-12-29T07:10Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5"
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5"
    ],
    "zametki": [
     {
@@ -28,6 +30,12 @@
      "zagolovok": "El rey cierra con Abascal, Armengol y Feijóo la ronda de consultas previa a la investidura - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5",
      "vremya": "2026-12-29T06:18Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Ronda de consultas de investidura con el rey, en directo: turno de Vox, PSOE y PP en la segunda jornada - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
+     "vremya": "2026-12-29T07:10Z"
     }
    ]
   },
@@ -55,6 +63,26 @@
      "zagolovok": "Las dos Españas en Nochevieja: una despedirá el año inmersa en lluvias, nieblas y heladas... y la otra con una temperatura de 20 grados",
      "ssylka": "https://www.20minutos.es/nacional/las-dos-espanas-nochevieja-una-despedira-ano-inmersa-lluvias-nieblas-heladas-otra-con-una-temperatura-20-grados_7078396_0.html",
      "vremya": "2026-12-29T06:17Z"
+    }
+   ]
+  },
+  {
+   "tema": "María Corazón relata su paso del paro a fotografiar cadáveres en 'A ver si esto lo aguantas': \"Un muerto puede ser algo bonito\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-29T06:13Z",
+   "poslednee": "2026-12-29T06:13Z",
+   "ssylki": [
+    "https://www.20minutos.es/libros/maria-corazon-relata-su-paso-paro-fotografiar-cadaveres-ver-si-esto-aguantas-un-muerto-puede-ser-algo-bonito_7075494_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "María Corazón relata su paso del paro a fotografiar cadáveres en 'A ver si esto lo aguantas': \"Un muerto puede ser algo bonito\"",
+     "ssylka": "https://www.20minutos.es/libros/maria-corazon-relata-su-paso-paro-fotografiar-cadaveres-ver-si-esto-aguantas-un-muerto-puede-ser-algo-bonito_7075494_0.html",
+     "vremya": "2026-12-29T06:13Z"
     }
    ]
   },
