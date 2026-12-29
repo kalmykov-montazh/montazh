@@ -10,8 +10,11 @@ python3 kg_build.py <папка товара>/src  <выходной.pdf>  [--fo
   1. нумерованный пункт
   [qr] Подпись | маленький текст | https://адрес   (подряд идущие qr строятся по два в ряд)
   [table] Колонка1 | Колонка2 | ...   затем строки  [row] a | b | ...
+  ячейка _ — пустая клетка, чтобы вписать ответ от руки
   [cols] 1,3,2   ширины колонок следующей таблицы (доли), необязательно
   [box] Заголовок рамки   затем абзацы, в конце [/box] (образец письма, пример)
+  [img] файл.jpg | 60   картинка из src, ширина в процентах строки, по центру
+  [need] 200   если на странице осталось меньше 200 точек, начать новую
   [pagebreak]
   остальное — абзацы (пустая строка между абзацами).
 """
@@ -21,7 +24,7 @@ from reportlab.lib.colors import Color, white
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import (BaseDocTemplate, PageTemplate, Frame, Paragraph, Spacer, Table,
-                                TableStyle, PageBreak, KeepTogether, Image, NextPageTemplate)
+                                TableStyle, PageBreak, KeepTogether, CondPageBreak, Image, NextPageTemplate)
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.graphics.barcode.qr import QrCodeWidget
 from reportlab.graphics.shapes import Drawing
@@ -81,12 +84,13 @@ def build(src, out, foot):
         if table:
             n = len(table[0]); d = cols or [1] * n; cols = None
             cws = [(W - 2 * M) * x / sum(d) for x in d]
-            data = [[Paragraph(esc(c), CELLH) for c in table[0]]] + [[Paragraph(esc(c), CELL) for c in r] for r in table[1:]]
+            data = [[Paragraph(esc(c), CELLH) for c in table[0]]] + [[Spacer(1, 17) if c == '_' else Paragraph(esc(c), CELL) for c in r] for r in table[1:]]
             t = Table(data, colWidths=cws, repeatRows=1)
             t.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, 0), RED), ('VALIGN', (0, 0), (-1, -1), 'TOP'),
                                    ('ROWBACKGROUNDS', (0, 1), (-1, -1), [white, Color(0.97, 0.95, 0.9)]),
                                    ('LINEBELOW', (0, 0), (-1, -1), 0.3, Color(0.85, 0.85, 0.85)),
                                    ('TOPPADDING', (0, 0), (-1, -1), 4), ('BOTTOMPADDING', (0, 0), (-1, -1), 4)]))
+            if any('_' in r for r in table[1:]): t.setStyle(TableStyle([('GRID', (0, 0), (-1, -1), 0.5, Color(0.6, 0.6, 0.6))]))
             story.extend([KeepTogether([t]) if len(data) <= 9 else t, Spacer(1, 9)])
         table = None
 
@@ -112,6 +116,13 @@ def build(src, out, foot):
                                    ('LEFTPADDING', (0, 0), (-1, -1), 14), ('RIGHTPADDING', (0, 0), (-1, -1), 12),
                                    ('TOPPADDING', (0, 0), (-1, -1), 8), ('BOTTOMPADDING', (0, 0), (-1, -1), 4)]))
             story.extend([KeepTogether([t]), Spacer(1, 9)])
+        elif s.startswith('[img]'):
+            fn, pc = [x.strip() for x in (s[5:] + '|60').split('|')[:2]]
+            from PIL import Image as PI
+            iw, ih = PI.open(os.path.join(src, fn)).size; wi = (W - 2 * M) * float(pc) / 100
+            story.extend([Image(os.path.join(src, fn), width=wi, height=wi * ih / iw), Spacer(1, 9)])
+        elif s.startswith('[need]'):
+            story.append(CondPageBreak(float(s[6:])))
         elif s == '[pagebreak]':
             story.append(PageBreak())
         elif s.startswith('## '):

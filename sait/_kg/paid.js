@@ -276,6 +276,37 @@ export const PAID = {
     url: 'https://buy.stripe.com/7sY8wId9C0fPdfQf4S1wY0e',
     file: 'Chuleta-CCSE-2027-Kalmykov-Group.pdf',
   },
+  // 30.12.2026: шпаргалка DELE A2. Один товар в боте на два языка (RU и UA) и отдельно ES и EN на сайте. Аудио — страница /dele-audio/, ссылка внутри PDF.
+  // Файлы: /setfile dele, /setfile deleua, /setfile delees, /setfile deleen. Исходники на Диске, «Etsy — товары (текущие файлы и исходники)»
+  dele: {
+    title: 'Шпаргалка «Экзамен DELE A2 2027»',
+    price: '7 €',
+    live: false,
+    plink: 'plink_1Us9ku3Ip4no8kRhvrY0Yy69',
+    url: 'https://buy.stripe.com/7sY5kw3z22nXgs24qe1wY0p',
+    btn: '🎓 Экзамен DELE A2 для гражданства — 7 €',
+    files: ['dele', 'deleua'],
+    offer: 'Шпаргалка «Экзамен DELE A2 2027», на русском и украинском. Это экзамен по испанскому, который сдают для гражданства Испании.\n\n' +
+      'Внутри 32 страницы: сколько нужно баллов и все даты 2027 года, полный пробный экзамен на 50 вопросов с ответами и аудио, ' +
+      'шаблоны писем, рассказ в трёх вариантах с разбором, 3 фотографии с диалогами для устной части, грамматика, словарик с переводом и план на 28 дней.\n\n' +
+      'Ближайший экзамен 5 марта 2027 года, запись на него до 20 января.\n\n' +
+      'Цена 7 €. Оплата картой, Apple Pay или Google Pay. Оба файла придут сюда сразу после оплаты',
+    upd: 'Аудио к экзамену открывается по коду внутри файла',
+  },
+  delees: {
+    title: 'Guía «Chuleta DELE A2 2027» (ES)',
+    price: '7 €', live: false, web: true, lang: 'es',
+    plink: 'plink_1Us9gT3Ip4no8kRh8UMIZwdg',
+    url: 'https://buy.stripe.com/5kQ7sE3z20fP3Fg6ym1wY0n',
+    file: 'Chuleta-DELE-A2-2027-Kalmykov-Group.pdf',
+  },
+  deleen: {
+    title: 'Guide “DELE A2 Cheat Sheet 2027” (EN)',
+    price: '7 €', live: false, web: true, lang: 'en',
+    plink: 'plink_1Us9hu3Ip4no8kRhZiSxWlgR',
+    url: 'https://buy.stripe.com/eVq28k7Pi7Ih1x85ui1wY0o',
+    file: 'DELE-A2-Cheat-Sheet-2027-Kalmykov-Group.pdf',
+  },
   arraigoes: {
     title: 'Guía «Arraigo 2027, los 5 caminos» (ES)',
     price: '15 €', live: false, web: true, lang: 'es',
