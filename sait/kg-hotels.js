@@ -45,6 +45,10 @@
   function track(what) { try { if (window.kgEvent) window.kgEvent('hotels', what); } catch (e) {} }
 
   var today = new Date();
+  // 29.12.2026: на украинской странице подсказки городов были по-русски (value у option при переводе не трогаем)
+  if (LANG === 'uk') document.querySelectorAll('#kgh-cities option').forEach(function (o) {
+    o.value = { 'Валенсия': 'Валенсія', 'Аликанте': 'Аліканте', 'Севилья': 'Севілья', 'Бенидорм': 'Бенідорм', 'Торревьеха': "Торрев'єха" }[o.value] || o.value;
+  });
   document.querySelectorAll('form[data-kgh]').forEach(function (f) {
     var d1 = f.querySelector('[name=d1]'), d2 = f.querySelector('[name=d2]');
     var start = new Date(today); start.setDate(start.getDate() + 14);
@@ -55,7 +59,10 @@
     f.addEventListener('submit', function (e) {
       e.preventDefault();
       var g = (f.querySelector('[name=g]').value || '2-1').split('-');
-      var c = findCity(f.querySelector('[name=q]').value);
+      // 29.12.2026: поле города пустое — ищем город из серой подсказки (Валенсия) и вписываем его, чтобы человек видел, что ищем
+      var q = f.querySelector('[name=q]');
+      if (!q.value.trim()) q.value = q.placeholder;
+      var c = findCity(q.value);
       if (d2.value <= d1.value) d2.value = addDays(d1.value, 1);
       track(c ? 'search-' + norm(c.name) : 'search-other');
       window.open(url(c, d1.value, d2.value, +g[0], +g[1]), '_blank', 'noopener');
