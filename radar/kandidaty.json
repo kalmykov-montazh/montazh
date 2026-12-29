@@ -1,37 +1,38 @@
 {
- "obnovleno": "2026-12-29T12:55Z",
+ "obnovleno": "2026-12-29T13:15Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 7 подходящих из 28 свежих",
-  "RTVE: 11 подходящих из 82 свежих",
-  "El País: 3 подходящих из 9 свежих",
-  "El Mundo: 4 подходящих из 9 свежих",
-  "20minutos: 3 подходящих из 18 свежих",
-  "Europa Press: 3 подходящих из 5 свежих",
+  "EFE: 6 подходящих из 26 свежих",
+  "RTVE: 7 подходящих из 87 свежих",
+  "El País: 4 подходящих из 10 свежих",
+  "El Mundo: 3 подходящих из 9 свежих",
+  "20minutos: 3 подходящих из 24 свежих",
+  "Europa Press: 3 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "Armengol traslada al rey que no apoyará un gobierno «retrógrado» - EFE - Agencia de noticias",
-   "izdaniy": 5,
+   "tema": "Chivite pide por carta a Álvarez de Toledo que no limite el uso del euskera en el Congreso - EFE - Agencia de noticias",
+   "izdaniy": 6,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El Mundo",
     "El País",
-    "Europa Press"
+    "Europa Press",
+    "RTVE"
    ],
    "pervoe": "2026-12-29T08:38Z",
-   "poslednee": "2026-12-29T12:28Z",
+   "poslednee": "2026-12-29T13:04Z",
    "ssylki": [
     "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
     "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
     "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
     "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
     "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html",
     "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCaG55VzlUUDVfX3BQMlhaamZLYldhVWZQbzhSbDNQa2NJQVNselI4U25YU21sQ0VtVEhNUVUycDBVMGNuS1MzaUt5bHVmbTQ3NkV2bXFmTkxoNHVNWGVENmlWd3dYUWlfSHdvQVZvUTU4R1lneDlyNA?oc=5",
-    "https://www.europapress.es/nacional/noticia-abascal-confirma-rey-apoyo-investidura-feijoo-mantiene-incognita-si-vox-entrara-gobierno-20261229122525.html"
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCaG55VzlUUDVfX3BQMlhaamZLYldhVWZQbzhSbDNQa2NJQVNselI4U25YU21sQ0VtVEhNUVUycDBVMGNuS1MzaUt5bHVmbTQ3NkV2bXFmTkxoNHVNWGVENmlWd3dYUWlfSHdvQVZvUTU4R1lneDlyNA?oc=5"
    ],
    "zametki": [
     {
@@ -59,6 +60,12 @@
      "vremya": "2026-12-29T09:24Z"
     },
     {
+     "izd": "RTVE",
+     "zagolovok": "Ronda de consultas de investidura con el rey, en directo: el rey recibe a Abascal en Zarzuela - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
+     "vremya": "2026-12-29T10:09Z"
+    },
+    {
      "izd": "El Mundo",
      "zagolovok": "Abascal confirma ante el Rey su apoyo a la investidura de Feijóo pero no desvela si Vox entrará en el Gobierno",
      "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html",
@@ -83,6 +90,12 @@
      "vremya": "2026-12-29T11:25Z"
     },
     {
+     "izd": "Europa Press",
+     "zagolovok": "Abascal confirma al Rey su apoyo a Feijóo pero admite que la entrada de Vox en el Gobierno \"está en duda\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-abascal-confirma-rey-apoyo-investidura-feijoo-mantiene-incognita-si-vox-entrara-gobierno-20261229122525.html",
+     "vremya": "2026-12-29T11:25Z"
+    },
+    {
      "izd": "EFE",
      "zagolovok": "Abascal ve posiciones distantes con el PP y deja abierta la entrada de Vox en el Gobierno - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCaG55VzlUUDVfX3BQMlhaamZLYldhVWZQbzhSbDNQa2NJQVNselI4U25YU21sQ0VtVEhNUVUycDBVMGNuS1MzaUt5bHVmbTQ3NkV2bXFmTkxoNHVNWGVENmlWd3dYUWlfSHdvQVZvUTU4R1lneDlyNA?oc=5",
@@ -93,6 +106,12 @@
      "zagolovok": "Última hora de la actualidad política, en directo | Abascal informa a Felipe VI de que apoyará a Feijóo: “La investidura va a producirse en cualquier circunstancia”",
      "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
      "vremya": "2026-12-29T11:27Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El rey comunica a la presidenta del Congreso el candidato para presidir el Gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5",
+     "vremya": "2026-12-29T11:40Z"
     },
     {
      "izd": "El Mundo",
@@ -111,6 +130,12 @@
      "zagolovok": "Armengol traslada al rey que no apoyará un gobierno «retrógrado» - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVE9vT1RNaWxBdVk3M0dhNWxzNTRJb1ZmWkpoWUs1cEk2QUZ5bnNZNWY1djdGUlpDdmtFY1JxU0ZSMnJRMFdUQUhEdl9mYTZkZVJ5dy1pamNLOUdUUmlwckl5R3V6UjBsazNBcTBsNmxnWmNUbXhqc0FuTzdXdF9wRURRd0tjRGdLeGVGZjQ0ZjdvZw?oc=5",
      "vremya": "2026-12-29T12:28Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Chivite pide por carta a Álvarez de Toledo que no limite el uso del euskera en el Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLWJiLW9mckl3OFJOTlRqbFFXRnFJbnRndkJQUm12SmZNem5rVEJyajIzSy0wTjRWd09xZ180Z2ROZy1FR2FwOHBmTHhINmllZjdBZGE1blc4Ry11WjRKMll1M20takNwUzhHMXNXbWI3WEJjcldZOEdYWGY0aUxIQWN3LXRKYmJVN3g4cUY5MENqZnNldktuSnVFZTgtSEJYdS1MR3ZzcXQ4UW5La1NrNnA0NUlxRnNpWWdnZXBHeThkM1c2?oc=5",
+     "vremya": "2026-12-29T13:04Z"
     }
    ]
   },
@@ -242,70 +267,78 @@
    ]
   },
   {
-   "tema": "Vox insiste en el recorte de asignaciones a los grupos pequeños del Congreso: \"No pagamos precios políticos\"",
+   "tema": "Se prorroga al 30 de junio la reducción del precio del transporte y el abono gratuito dana - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
-    "Europa Press"
+    "EFE"
    ],
-   "pervoe": "2026-12-29T12:02Z",
-   "poslednee": "2026-12-29T12:02Z",
+   "pervoe": "2026-12-29T10:01Z",
+   "poslednee": "2026-12-29T13:00Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-vox-insiste-recorte-asignaciones-grupos-pequenos-congreso-no-pagamos-precios-politicos-20261229130227.html"
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNa1lWOW9qcjR4S3gzY2ZkaTYwRFhxYk50OUgtam40UHBmdWJfMHBlR0g2VGlfVmpDbkk1cjhmeGxqMzYwZC1qNUFkWGtMRFpiMlktd1F6dzA1R2g5WkJjUjVIOUhiUDR2Tkx5VXA1SS1PR1h2Q0tSVXdqaGlKVkE?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzNXM3ektYSUJrcFMyTHl3V04xV3RDWTRGaUpvQ3hLcEJLbmtENEpMOWZ2djN2VUFlM0lnVS14aS1QS0t3TVpVYXZ1RDNtcy1yWkRjVHVLREJ5M0ZtdGd6WWY2ZmxBVGRXVVpsTQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYm9GQXRXdk9FS1BKM2dXeFZuekNJc01LR1JheUdSZUlPb09vSGNSXzh4eWhjU1Z1Y094STlacXNtN25ZNHZXYkxTdTZkV0o4YXRTeXROLXZOZmZnU19QM1Y5enVRb3RIMEVyemlBZWxKa011NzVVNkZuUWpQQzQ1V2dPUEFTRXhnYW1Mb0JQM0RuZjBIbkdMdFNpNnhGOWplWkhQUExTYU1MdUxhN0RvRW9UbHZnVkY2cE9XdVRCcDRDVlBVWlUzODlUQTRkNVdCSVZZOE5R?oc=5"
    ],
    "zametki": [
     {
-     "izd": "Europa Press",
-     "zagolovok": "Vox insiste en el recorte de asignaciones a los grupos pequeños del Congreso: \"No pagamos precios políticos\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-vox-insiste-recorte-asignaciones-grupos-pequenos-congreso-no-pagamos-precios-politicos-20261229130227.html",
-     "vremya": "2026-12-29T12:02Z"
+     "izd": "EFE",
+     "zagolovok": "La precio de la vivienda subió un 13 % interanual el cuarto trimestre y un 2,1 % respecto al tercero - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNa1lWOW9qcjR4S3gzY2ZkaTYwRFhxYk50OUgtam40UHBmdWJfMHBlR0g2VGlfVmpDbkk1cjhmeGxqMzYwZC1qNUFkWGtMRFpiMlktd1F6dzA1R2g5WkJjUjVIOUhiUDR2Tkx5VXA1SS1PR1h2Q0tSVXdqaGlKVkE?oc=5",
+     "vremya": "2026-12-29T10:01Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Muere una mujer en el incendio de una vivienda en Badajoz - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzNXM3ektYSUJrcFMyTHl3V04xV3RDWTRGaUpvQ3hLcEJLbmtENEpMOWZ2djN2VUFlM0lnVS14aS1QS0t3TVpVYXZ1RDNtcy1yWkRjVHVLREJ5M0ZtdGd6WWY2ZmxBVGRXVVpsTQ?oc=5",
+     "vremya": "2026-12-29T11:04Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Se prorroga al 30 de junio la reducción del precio del transporte y el abono gratuito dana - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYm9GQXRXdk9FS1BKM2dXeFZuekNJc01LR1JheUdSZUlPb09vSGNSXzh4eWhjU1Z1Y094STlacXNtN25ZNHZXYkxTdTZkV0o4YXRTeXROLXZOZmZnU19QM1Y5enVRb3RIMEVyemlBZWxKa011NzVVNkZuUWpQQzQ1V2dPUEFTRXhnYW1Mb0JQM0RuZjBIbkdMdFNpNnhGOWplWkhQUExTYU1MdUxhN0RvRW9UbHZnVkY2cE9XdVRCcDRDVlBVWlUzODlUQTRkNVdCSVZZOE5R?oc=5",
+     "vremya": "2026-12-29T13:00Z"
     }
    ]
   },
   {
-   "tema": "Se jubila el número dos de Planifica Madrid, la empresa pública en el centro de la investigación del ‘caso ático’ del Gobierno de Ayuso",
+   "tema": "El Ayuntamiento de Madrid convertirá la antigua fábrica de Alcatel de Villaverde en un nuevo barrio con 2.247 viviendas",
    "izdaniy": 1,
    "izdaniya": [
     "El País"
    ],
-   "pervoe": "2026-12-29T11:44Z",
-   "poslednee": "2026-12-29T11:44Z",
+   "pervoe": "2026-12-29T12:44Z",
+   "poslednee": "2026-12-29T12:44Z",
    "ssylki": [
-    "https://elpais.com/espana/madrid/2026-12-29/se-jubila-el-numero-dos-de-planifica-madrid-la-empresa-publica-en-el-centro-de-la-investigacion-del-caso-atico-del-gobierno-de-ayuso.html"
+    "https://elpais.com/espana/madrid/2026-12-29/el-ayuntamiento-de-madrid-convertira-la-antigua-fabrica-de-alcatel-de-villaverde-en-un-nuevo-barrio-con-2247-viviendas.html"
    ],
    "zametki": [
     {
      "izd": "El País",
-     "zagolovok": "Se jubila el número dos de Planifica Madrid, la empresa pública en el centro de la investigación del ‘caso ático’ del Gobierno de Ayuso",
-     "ssylka": "https://elpais.com/espana/madrid/2026-12-29/se-jubila-el-numero-dos-de-planifica-madrid-la-empresa-publica-en-el-centro-de-la-investigacion-del-caso-atico-del-gobierno-de-ayuso.html",
-     "vremya": "2026-12-29T11:44Z"
+     "zagolovok": "El Ayuntamiento de Madrid convertirá la antigua fábrica de Alcatel de Villaverde en un nuevo barrio con 2.247 viviendas",
+     "ssylka": "https://elpais.com/espana/madrid/2026-12-29/el-ayuntamiento-de-madrid-convertira-la-antigua-fabrica-de-alcatel-de-villaverde-en-un-nuevo-barrio-con-2247-viviendas.html",
+     "vremya": "2026-12-29T12:44Z"
     }
    ]
   },
   {
-   "tema": "Resultados Elecciones Generales 2016 al Congreso en Sants-Montjuic - RTVE.es - RTVE.es",
+   "tema": "Resultados Elecciones Generales 2016 al Congreso en Villa-Vallecas - RTVE.es - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-29T07:02Z",
-   "poslednee": "2026-12-29T11:42Z",
+   "pervoe": "2026-12-29T10:21Z",
+   "poslednee": "2026-12-29T12:26Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYUFCVVNOUEw1RklRTzBycTE5d1d6MGJ0UDlaZFlWdTU1b1p3WGpTVEhOWm9FRW1fUjZfZ25QNXRYQ1JRU0NwU3ZLWmZVYjAyaVRVUEtFbjVnODdoeF91UTF3dUtLLXN5cG5jQnoxamxhWHd4dWJXUXYySy1FYnR3aFlLa2J6azFaZkh0RDg0VQ?oc=5",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX215Wm5EcW9LU2tzMEhzSUF3VlRRRUlsaUdKaXBMNVFJNkp3MTNmdnhBa2M3SkNKZktrWlZIX2VfLVF2RlB4cDlGdkp1SkdfUDc5cHhfVVlQcTFRNVJKLUFBamIwcW5jYVpiNnFUSHVON2V5cHE0YkV5MEhuWWZ6YjFkUlZmVjg0ZTI0M0J2U1FyeHNa?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ0RGX0V2NFRyVkFXTmIxMXQwUkpsTGg5QURJMW9oRTRTXy1xQUtqUWxzY2xadTlwNW11Vm4zQUxWNkNLb0hPOHNpTTlPLXdxcHk5N09HN2l1UGltWlNnaHRvWWpyZEx1OTdZNlpBLTAxVFBaZXB3N3l2LW11bVVsTU5vQWpfOUFzSW5DUllB?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQTdYZWxvdWtNa0l2T3ZqYncxMnZCSlpmbmZKQ0dPTTNLTFZ0VHNZNm5oT21zUlU4TG5ubGcxUWhsMDl0YkNCOGVKNHZyY2ZhT2owM21jRGtYZFlpeWJvSHctQmpoTEl1eDllUGxrOU51NEM2LTI4SU8zNDUzNTVielRKb2NvNzR0Um93b2R6ejREaEtqekdRYmpxdw?oc=5",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV0Fja2xKQXJneVl3X3RYT0llTzk1YmVmdUVCTGdxRzh3RkcwR0F2TDNlUWZCRzhGZkVOaFFMTzY1bkkzVERSdlFoLXVUdmZGajBDb0h1akNCN3ZjZ3l6MGpCdTA3dm9nWDAzMFJoY0VzZk5WNHVLd2MtbFdqNnR3eTZoWjlwX2ZDX2JQTWRIQkw5UC1aZW04V3FfWUJRNjhTRkZObWpLQS1xN0ZLUUFj?oc=5",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVTVHd1NaX2NFWlhWOVlJLXZvOUViSGE3MXo2TzQwQVpkYXl5b0FBSVNTVXc5dnhXVGdBcUg3cEFEQm45RTlxazZGdTRLcDgyYW9ndlZEaFlKem1XbVRSWmtCQ1gtV01tRjVJVVN4bU1kSzhDYTc4Yi0tRzM1T0MtcWFFU2QySjI4VUJJYUdNWVhROFYyRnVnVDhjVUM4SzdsVklhenRwZzM?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSkVCWHpsZjZTMnh4ZzhDX3VIbjROLWUwNVlvd1U3OE1CU1paWExFd213THFtVl9YSGFtb3Q2eWt6WnNvdlpzSVpqaUV5Ui1wd0dPUGc2NXlpSTdEb3BtRjNCclNUV21OZC04UmE5NzN2RGNZdm9BS1JNSmJhbnJvQWVLQ3NHSGN5ZmxNU00zMUtaR1VLZ0pQSW1pOA?oc=5",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3dIQXJBTE1ESW1tNnpna1hNem5YaVlnYXdmLUlWZFJ1R2FmNFY4aHI4eG83WERGUEpuX3djd3dsaHlPM3FsUEFsd2JMQVhPcWk2Uk1HX3BIS3lYa0ZmZTN5LXZIeXVaVXRzRDRoTGNmU3RzdUV0SkszbWFYSzRXU2N5UWVGbXN6dzRrcFNEbTlXU3otSWFacmZWNFBIZVNfWnVQdFI4THgtZw?oc=5"
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3dIQXJBTE1ESW1tNnpna1hNem5YaVlnYXdmLUlWZFJ1R2FmNFY4aHI4eG83WERGUEpuX3djd3dsaHlPM3FsUEFsd2JMQVhPcWk2Uk1HX3BIS3lYa0ZmZTN5LXZIeXVaVXRzRDRoTGNmU3RzdUV0SkszbWFYSzRXU2N5UWVGbXN6dzRrcFNEbTlXU3otSWFacmZWNFBIZVNfWnVQdFI4THgtZw?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYW55TmFMcDdISThfbVhYNzZPbHdVOHZWU3JNV3Q2UW94MDUwd01pMGJRVjlhLU5ZRDg3ZXZiTzNMcnlHNGZ0R1AwLUVLd2tocl9JY1lyT0JyeEZvR3VZYkxkVFlaYTZJb1BDTUJrVW1XMjNJeU1vV2pFNldOUC03ZXlreE9QY3paVVVQeU9VcldvQXM?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Moncloa-Aravaca - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYUFCVVNOUEw1RklRTzBycTE5d1d6MGJ0UDlaZFlWdTU1b1p3WGpTVEhOWm9FRW1fUjZfZ25QNXRYQ1JRU0NwU3ZLWmZVYjAyaVRVUEtFbjVnODdoeF91UTF3dUtLLXN5cG5jQnoxamxhWHd4dWJXUXYySy1FYnR3aFlLa2J6azFaZkh0RDg0VQ?oc=5",
-     "vremya": "2026-12-29T07:02Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Listado de municipios de Ceuta en Elecciones Generales 2016 al Congreso - RTVE.es",
@@ -350,9 +383,93 @@
     },
     {
      "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Moncloa-Aravaca - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYW55TmFMcDdISThfbVhYNzZPbHdVOHZWU3JNV3Q2UW94MDUwd01pMGJRVjlhLU5ZRDg3ZXZiTzNMcnlHNGZ0R1AwLUVLd2tocl9JY1lyT0JyeEZvR3VZYkxkVFlaYTZJb1BDTUJrVW1XMjNJeU1vV2pFNldOUC03ZXlreE9QY3paVVVQeU9VcldvQXM?oc=5",
+     "vremya": "2026-12-29T11:39Z"
+    },
+    {
+     "izd": "RTVE",
      "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Sants-Montjuic - RTVE.es - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc1pGaDZDQXFWbThBSERFRVZyaUlQNmV2d3o0RzQtcGNNaEtBUVlZbFJyTURHSHliN3FwUFBqRzBuZVJtaEIySFpVak9ERzZvS3lkOVd5ZC01dGNTbFZzSnF2eEEtbmpZTGZicUtnRWFpRGtBVHRicGJ0TXlRaEhUU3pKRGlfSllFNU1iTEVwQQ?oc=5",
      "vremya": "2026-12-29T11:42Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Listado de municipios de Illes Balears en Elecciones Generales 2016 al Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOEZTWjR3S25ub21MdDJYbXQtSFJDMHoyM1RmeWozMlhqbFpRNm9iLWtmTllQS21KbEFldW92ZWxSQktfUDdXNHlYNVgzbzlsenpQNzJTbDMyMHk4VlZMR1VjdUhEemVMU1RoUnYtMjhkQ0h4cmpHTU9vZDM5RFduLXFLVXZCX0ZScW80SE83eEowQ1BnNEtnQ0otbmQ?oc=5",
+     "vremya": "2026-12-29T11:52Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Hortaleza en Puente-Vallecas: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHRWS3pSS0VXQTZXX0lleGJHcWhQOThnQjlMakl0WjZQWFhpTXpRYXRoQ0dzM0JzbWFJMFQ3RjJHZGl1Z2ZCdTVhV3JyR3FkN3hmYm5kbkV6NXlhUl84UVo5Z3M4STZ3TGhqYTNSUUkwSl9iMFVWdE85SFZ0OFBueVp4UkEzdkRmeHBFY3pnQmEzc3E2SXlKYUhPZWtfaHJvd21sRXZmbmRBVlhheVFvcl8wZUdDUQ?oc=5",
+     "vremya": "2026-12-29T12:01Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Villa-Vallecas - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLUVBQkdmczA4WDZ1T3l0eWhvTV9MYlBsby0zdlVaeEpwRXNGWUctTGg4bXhLTENxMV9Td1BmSjFsUC1SREVob1BnanJOM0I2eUhFNExaZ0dLbXpqQ2Q1RVlITDl4OXVHalBnRGhpS3JxaEZXTW9xaEJDamFhUVZKSmJQOEJVZTdGbWtpbV96ajBCWWlhTU5CVkFBeXh4UQ?oc=5",
+     "vremya": "2026-12-29T12:26Z"
+    }
+   ]
+  },
+  {
+   "tema": "Vox insiste en el recorte de asignaciones a los grupos pequeños del Congreso: \"No pagamos precios políticos\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-29T12:02Z",
+   "poslednee": "2026-12-29T12:02Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-vox-insiste-recorte-asignaciones-grupos-pequenos-congreso-no-pagamos-precios-politicos-20261229130227.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Vox insiste en el recorte de asignaciones a los grupos pequeños del Congreso: \"No pagamos precios políticos\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-vox-insiste-recorte-asignaciones-grupos-pequenos-congreso-no-pagamos-precios-politicos-20261229130227.html",
+     "vremya": "2026-12-29T12:02Z"
+    }
+   ]
+  },
+  {
+   "tema": "Se jubila el número dos de Planifica Madrid, la empresa pública en el centro de la investigación del ‘caso ático’ del Gobierno de Ayuso",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-29T11:44Z",
+   "poslednee": "2026-12-29T11:44Z",
+   "ssylki": [
+    "https://elpais.com/espana/madrid/2026-12-29/se-jubila-el-numero-dos-de-planifica-madrid-la-empresa-publica-en-el-centro-de-la-investigacion-del-caso-atico-del-gobierno-de-ayuso.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Se jubila el número dos de Planifica Madrid, la empresa pública en el centro de la investigación del ‘caso ático’ del Gobierno de Ayuso",
+     "ssylka": "https://elpais.com/espana/madrid/2026-12-29/se-jubila-el-numero-dos-de-planifica-madrid-la-empresa-publica-en-el-centro-de-la-investigacion-del-caso-atico-del-gobierno-de-ayuso.html",
+     "vremya": "2026-12-29T11:44Z"
+    }
+   ]
+  },
+  {
+   "tema": "Quién es Sandro, el nieto de Fidel Castro, 'dueño' del ocio nocturno en La Habana e 'instagramer' de éxito",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-29T11:43Z",
+   "poslednee": "2026-12-29T11:43Z",
+   "ssylki": [
+    "https://www.20minutos.es/gente/quien-es-sandro-nieto-fidel-castro-dueno-ocio-nocturno-habana-instagramer-exito_7078660_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Quién es Sandro, el nieto de Fidel Castro, 'dueño' del ocio nocturno en La Habana e 'instagramer' de éxito",
+     "ssylka": "https://www.20minutos.es/gente/quien-es-sandro-nieto-fidel-castro-dueno-ocio-nocturno-habana-instagramer-exito_7078660_0.html",
+     "vremya": "2026-12-29T11:43Z"
     }
    ]
   },
@@ -373,33 +490,6 @@
      "zagolovok": "Alcohol al volante: la multa no es lo más caro - EFE Comunica",
      "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWekRMWmNmOVUxWnhGU0tDclo0d1AxTmJ3Vm5SdldZV09wTm1WcTRtNzc1TnduV1pZZVhYclFfbnpaMkFmUWxDZEllUUplbkctOTR2MFNFdjFKZEdBc3l2eHdLMDlWSGVidXJORHpsMjFJY3prSWJFR2xsM3Y1MDA?oc=5",
      "vremya": "2026-12-29T11:13Z"
-    }
-   ]
-  },
-  {
-   "tema": "Muere una mujer en el incendio de una vivienda en Badajoz - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-29T10:01Z",
-   "poslednee": "2026-12-29T11:04Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNa1lWOW9qcjR4S3gzY2ZkaTYwRFhxYk50OUgtam40UHBmdWJfMHBlR0g2VGlfVmpDbkk1cjhmeGxqMzYwZC1qNUFkWGtMRFpiMlktd1F6dzA1R2g5WkJjUjVIOUhiUDR2Tkx5VXA1SS1PR1h2Q0tSVXdqaGlKVkE?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzNXM3ektYSUJrcFMyTHl3V04xV3RDWTRGaUpvQ3hLcEJLbmtENEpMOWZ2djN2VUFlM0lnVS14aS1QS0t3TVpVYXZ1RDNtcy1yWkRjVHVLREJ5M0ZtdGd6WWY2ZmxBVGRXVVpsTQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La precio de la vivienda subió un 13 % interanual el cuarto trimestre y un 2,1 % respecto al tercero - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNa1lWOW9qcjR4S3gzY2ZkaTYwRFhxYk50OUgtam40UHBmdWJfMHBlR0g2VGlfVmpDbkk1cjhmeGxqMzYwZC1qNUFkWGtMRFpiMlktd1F6dzA1R2g5WkJjUjVIOUhiUDR2Tkx5VXA1SS1PR1h2Q0tSVXdqaGlKVkE?oc=5",
-     "vremya": "2026-12-29T10:01Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Muere una mujer en el incendio de una vivienda en Badajoz - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzNXM3ektYSUJrcFMyTHl3V04xV3RDWTRGaUpvQ3hLcEJLbmtENEpMOWZ2djN2VUFlM0lnVS14aS1QS0t3TVpVYXZ1RDNtcy1yWkRjVHVLREJ5M0ZtdGd6WWY2ZmxBVGRXVVpsTQ?oc=5",
-     "vremya": "2026-12-29T11:04Z"
     }
    ]
   },
@@ -447,33 +537,6 @@
      "zagolovok": "La subida del precio de la vivienda se acelera más de tres puntos en un año",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/precio-vivienda-espana-apenas-levantado-pie-acelerador-2026_7078617_0.html",
      "vremya": "2026-12-29T10:38Z"
-    }
-   ]
-  },
-  {
-   "tema": "Ronda de consultas de investidura con el rey, en directo: el rey recibe a Abascal en Zarzuela - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-29T07:10Z",
-   "poslednee": "2026-12-29T10:09Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Ronda de consultas de investidura con el rey, en directo: turno de Vox, PSOE y PP en la segunda jornada - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
-     "vremya": "2026-12-29T07:10Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Ronda de consultas de investidura con el rey, en directo: el rey recibe a Abascal en Zarzuela - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
-     "vremya": "2026-12-29T10:09Z"
     }
    ]
   },
