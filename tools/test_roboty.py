@@ -329,7 +329,7 @@ for _n in ('pokupki', 'en/shopping', 'es/compras'):   # 29.12.2026: то же т
 for _p in ('shkoly/{}index.html', 'shkoly/{}ua.html', 'en/schools/{}index.html', 'es/escuelas/{}index.html'):
     for _s in ('', 'espanole/', 'aip/', 'euroace/'):
         _h = (ROOT / 'sait' / _p.format(_s)).read_text('utf-8')
-        _w = ['/zayavki.css', 'G-6XKHV3W9L5', 'cloudflareinsights', '/vis.js', 'id="naverh"', 'id="kgck"', 'hreflang="uk"', 'hreflang="es"'] + (['/p/shkola-zayavka', 'id="nm"', 'id="ml"', 'id="tl"', 'id="how"', 'id="gl"', 'id="ok"', 'value="Экзамен DELE"', 'data-v="Звонок"'] if _s else ['class="sk"'])
+        _w = ['/zayavki.css', 'G-6XKHV3W9L5', 'cloudflareinsights', '/vis.js', 'id="naverh"', 'id="kgck"', 'hreflang="uk"', 'hreflang="es"'] + (['/p/shkola-zayavka', 'id="nm"', 'id="ml"', 'id="tl"', 'id="how"', 'id="gl"', 'id="ok"', 'value="Экзамен DELE"', 'data-v="Звонок"'] if _s else ['class="sk"']) + ['data-nz']
         for _x in _w:
             if _x not in _h: bad.append(f'школы {_p.format(_s)}: пропало {_x}')
         if 'class="kg-top"' in _h: bad.append(f'школы {_p.format(_s)}: вторая шапка старого вида')
@@ -352,6 +352,7 @@ for _f in _k2.all_pages():
     for _x, _c in (('/novyy.css?v=' + _nv.CSS_V, 1), ('<header class="kg-top">', 1), ('class="nv-foot"', 1), ('id="nvb"', 1), ('id="naverh"', 1), ('id="kgck"', 1)):
         if _h.count(_x) != _c: bad.append(f'новый вид {_f}: {_x} встречается {_h.count(_x)} раз вместо {_c}')
     if ('class="kga-body"' in _h or '<!--nv1-->' in _h) and ('class="nv-rel"' not in _h or 'class="nv-lead"' not in _h): bad.append(f'новый вид {_f}: нет рамки с первым абзацем или «Читайте также»')
+    if _f != 'zashchita/index.html' and not re.search(r'<a [^>]*href="(?:/|/ua|/en/|/es/)"[^>]*>← (?:На главную|На головну|Home|Inicio)</a>', _h): bad.append(f'новый вид {_f}: нет выхода на главную')
     if len(re.findall(r'<div\b', _h)) != _h.count('</div>'): bad.append(f'новый вид {_f}: незакрытый блок')
 # 29.12.2026: английская и испанская главные в новом виде (tools/glavnaya_intl.py)
 for _l, _go in (('en', 'home_en'), ('es', 'home_es')):

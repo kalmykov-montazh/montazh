@@ -119,3 +119,6 @@ html body.nv button.btn,html body.nv a.btn:not([href*="wa.me"]):not(.navy):not(.
 html body.nv button.btn:hover{background:#E5AC27!important}html body.nv .kga-body li a,html body.nv .card li a{color:#2B2622!important}
 @media(min-width:761px){html body.nv .yhero>div:first-child{grid-column:1!important;grid-row:1!important}html body.nv .yhero>.lw{grid-column:2!important;grid-row:1!important;height:100%}}
 @media(max-width:760px){html body.nv .yhero>div:first-child{order:1!important}html body.nv .yhero>.lw{order:2!important}}
+/* выход на главную слева вверху */
+html body.nv .w:has(>.lay)>.back{display:inline-block!important}html body.kgs.nv .w:has(>.lay)>.back.nvh,html body.kgs.nv .back.nvh{margin-right:26px!important}html body.nv .topbar{justify-content:flex-start!important;align-items:center}html body.nv .topbar .nvh{margin:0 26px 0 0!important}
+html body.nv .wrap:has(>.nv-lay)>.topbar{display:flex!important}html body.nv .wrap:has(>.nv-lay)>.nvh{margin:14px 0 12px!important}

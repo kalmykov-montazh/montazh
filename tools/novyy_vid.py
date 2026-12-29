@@ -8,7 +8,7 @@ import os, re, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent; SITE = ROOT.parent / 'sait'
 sys.path.insert(0, str(ROOT))
-CSS_V = '6'
+CSS_V = '8'
 HOME = {'ru': ('index.html', '/'), 'uk': ('ua.html', '/ua'), 'en': ('en/index.html', '/en/'), 'es': ('es/index.html', '/es/')}
 MENU = {'ru': ('Меню', 'Закрыть'), 'uk': ('Меню', 'Закрити'), 'en': ('Menu', 'Close'), 'es': ('Menú', 'Cerrar')}
 REL = {'ru': 'Читайте также', 'uk': 'Читайте також', 'en': 'Read next', 'es': 'Lee también'}
@@ -36,6 +36,7 @@ USL = [
  ('magaz', r'скидк|распродаж|подар(?:ок|к)|чёрн\w+ пятниц|одежд|техник[аиу]\b|знижк|розпродаж|подарун|чорн\w+ п.ятниц|одяг|\bsales?\b|discount|gift|black friday|rebajas|descuent|regalo', '/img/g/p-shop.webp', 'v',
   {'ru': ('Магазины со скидками', '/pokupki/?src=statya'), 'uk': ('Магазини зі знижками', '/pokupki/ua?src=statya'), 'en': ('Online shops with discounts', '/en/shopping/?src=statya'), 'es': ('Tiendas online con descuentos', '/es/compras/?src=statya')}),
 ]
+NAZAD = {'ru': 'На главную', 'uk': 'На головну', 'en': 'Home', 'es': 'Inicio'}
 _shapka = {}
 
 
@@ -183,6 +184,21 @@ JS = ('<script>(function(){var b=document.getElementById("nvb"),n=document.query
       'b.onclick=function(){m(n.classList.toggle("op"))};n.addEventListener("click",function(e){if(e.target.closest("a")){n.classList.remove("op");m(false)}});if(innerWidth<700)document.querySelectorAll(".kga-toc details").forEach(function(d){d.open=false})})()</script>')
 
 
+def nazad(s, lang):
+    """Слева вверху на каждой странице выход на главную (просьба Евгения 29.12.2026), рядом остаётся «Все новости» или «Все статьи»."""
+    s = re.sub(r'<!--nvh-->.*?<!--/nvh-->', '', s, flags=re.S)
+    home = HOME[lang][1]; i = s.index('</header>') + 9; b = s[i:i + 2000]; new = f'<a class="back nvh" href="{home}">← {NAZAD[lang]}</a>'
+    m = re.search(r'<a (?:class="back"|href="[^"]*")[^>]*>←.*?</a>', b, re.S)
+    if m:
+        a = m[0]; u = re.search(r'href="([^"]*)"', a)[1]
+        a2 = re.sub(r'>←.*?</a>', f'>← {NAZAD[lang]}</a>', a, flags=re.S).replace('href="index.html"', 'href="/"') if u in ('/', '/ua', '/en/', '/es/', 'index.html') else '<!--nvh-->' + new + '<!--/nvh-->' + a
+        b = b[:m.start()] + a2 + b[m.end():]
+    else:
+        m = re.search(r'<div class="(?:wrap|w)"[^>]*>', b)
+        if m: b = b[:m.end()] + '<!--nvh-->' + new + '<!--/nvh-->' + b[m.end():]
+    return s[:i] + b + s[i + 2000:]
+
+
 def odet(rel):
     fp = SITE / rel; s0 = s = fp.read_text(encoding='utf-8')
     if '<!--kg-v2-->' not in s or '/zayavki.css' in s or '<header class="kg-top">' not in s: return False
@@ -199,6 +215,7 @@ def odet(rel):
     if set(HOME) - set(ly):   # не хватает языка — ведём на перевод, а если его нет, на главную
         ls = ls[:ls.index('>') + 1] + ''.join(ly.get(x) or f'<a href="{alt.get(x, HOME[x][1])}" lang="{x}">{t}</a>' for x, t in (('ru', 'RU'), ('uk', 'UA'), ('en', 'EN'), ('es', 'ES'))) + '</nav>'
     s = s.replace(h, f'<header class="kg-top"><a class="kg-logo" href="{home}"><u>K<s>G</s></u><span>Kalmykov <i>Group</i></span></a><nav class="kg-nav" aria-label="Menu">{nav}</nav>{ls}<button type="button" id="nvb" aria-expanded="false" data-o="{o}" data-c="{c}"><i></i><span>{o}</span></button></header>', 1)
+    s = nazad(s, lang)
     # новости и статьи: один раз переставить
     if '<!--nv1-->' not in s:
         n = None

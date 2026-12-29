@@ -8,7 +8,7 @@ from pathlib import Path
 SITE = Path(__file__).resolve().parent.parent / 'sait'
 BASE = 'https://kalmykovgroup.com'
 esc = lambda s: html.escape(s, quote=True)
-CSS_V = '6'
+CSS_V = '7'
 SL = ('espanole', 'aip', 'euroace')
 NAME = {'espanole': 'Españolé International House', 'aip': 'AIP Language Institute', 'euroace': 'Euroace'}
 SHORT = {'espanole': 'Españolé', 'aip': 'AIP', 'euroace': 'Euroace'}
@@ -135,6 +135,8 @@ def ramka(lang, urls, title, desc, body, og_img=None):
             'function sc(){up.classList.toggle("on",scrollY>700)}addEventListener("scroll",sc,{passive:true});sc();up.onclick=function(){scrollTo({top:0,behavior:"smooth"})}})()</script>\n' + tail)
 
 
+NAZAD = {'ru': 'На главную', 'ua': 'На головну', 'en': 'Home', 'es': 'Inicio'}   # 29.12.2026, просьба Евгения: выход на главную слева вверху
+nazad = lambda l: f'<a class="nz" data-nz href="{HOME[l][1]}">← {NAZAD[l]}</a>'
 facts = lambda l: '<ul class="fk">' + ''.join(f'<li>{ico(k)}<span>{t}</span></li>' for k, t in l) + '</ul>'
 
 
@@ -149,7 +151,7 @@ def vse(lang):
     st = '<section class="sg band"><ol>' + ''.join(f'<li>{ico(k)}<b>{t}</b></li>' for k, t in zip(('cap', 'pen', 'head'), x['st'])) + '</ol></section>'
     fq = f'<section class="fv"><h2>{x["fq"][0]}</h2>' + ''.join(f'<details><summary>{a}</summary><p>{b}</p></details>' for a, b in x['fq'][1]) + '</section>'
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in x['fq'][1]]}
-    body = (f'<section class="vv"><picture><source media="(max-width:700px)" srcset="/img/g/shkoly-verh-t.webp"><img src="/img/g/shkoly-verh.webp" alt="{x["alt"]}" width="2004" height="720" fetchpriority="high"></picture><div class="vp"><h1>{x["h1"]}</h1><p>{x["sub"]}</p></div></section>\n'
+    body = (f'{nazad(lang)}\n<section class="vv"><picture><source media="(max-width:700px)" srcset="/img/g/shkoly-verh-t.webp"><img src="/img/g/shkoly-verh.webp" alt="{x["alt"]}" width="2004" height="720" fetchpriority="high"></picture><div class="vp"><h1>{x["h1"]}</h1><p>{x["sub"]}</p></div></section>\n'
             f'<div class="sk3">{cards}</div>\n{tab}\n{st}\n{fq}\n<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'
             # старые ссылки /shkoly/?school=aip ведут сразу к заявке; метку источника несём дальше
             '<script>(function(){var q=new URLSearchParams(location.search),s=(q.get("school")||"").toLowerCase(),r=q.get("src");document.querySelectorAll(".sk").forEach(function(a){if(r)a.href=a.getAttribute("href")+"?src="+encodeURIComponent(r);if(s&&a.pathname.split("/").indexOf(s)>0)location.replace(a.href)})})()</script>')
@@ -170,7 +172,7 @@ def odna(lang, s):
             f'<label class="sgl"><input type="checkbox" id="ok"><span>{x["ok"]}. <a href="{x["polu"]}" target="_blank">{x["pol"]}</a></span></label><p class="er" id="er" role="alert"></p><button class="go" type="submit" id="go">{x["send"]}</button><p class="sam">{x["self_"]}</p></form>'
             f'<p class="gt" id="dn" role="status" hidden><b>{x["done"]}</b>{x["done2"]}</p></section>')
     oth = ''.join(f'<a href="{U(o)}"><img src="/img/g/shk-{o}.webp" alt="" width="1084" height="541" loading="lazy"><b>{SHORT[o]}</b></a>' for o in SL if o != s)
-    body = (f'<a class="nz" href="{U("")}">← {x["back"]}</a>\n<div class="od"><div class="oa"><img src="/img/g/shk-{s}.webp" alt="" width="1084" height="541" fetchpriority="high"><h1>{NAME[s]}</h1><p>{d["who"]}</p></div>\n{form}\n'
+    body = (f'<div class="nzr">{nazad(lang)}<a class="nz" href="{U("")}">← {x["back"]}</a></div>\n<div class="od"><div class="oa"><img src="/img/g/shk-{s}.webp" alt="" width="1084" height="541" fetchpriority="high"><h1>{NAME[s]}</h1><p>{d["who"]}</p></div>\n{form}\n'
             f'<div class="ob">{facts(d["facts"])}<h2>{x["has"]}</h2><ul class="hs">' + ''.join(f'<li>{ico(k)}<span>{t}</span></li>' for k, t in d['has']) + f'</ul></div></div>\n<section class="dr"><h2>{x["oth"]}</h2><div>{oth}</div></section>\n<a class="zb" id="zb" href="#zayavka">{x["bar"]}</a>\n')
     e = {k: v for k, v in x['er'].items()}
     js = """<script>(function(){var S='@S',E=@E,esp=S==='espanole',how='',q=new URLSearchParams(location.search),src=@SRC.replace(/[^a-z0-9]/gi,'').slice(0,20)||'site',$=function(i){return document.getElementById(i)};
