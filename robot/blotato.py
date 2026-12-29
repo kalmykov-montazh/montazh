@@ -1163,8 +1163,13 @@ def _list_posts(key, at):
             break
     return items
 
+def _nazv(t):
+    """Название ролика (первая строка подписи) для сверки: без хэштегов, знаков и регистра."""
+    t = re.sub(r'#\S+', '', (t or '').replace('\u2800', ' ')).strip()
+    return re.sub(r'\W+', '', t.splitlines()[0]).lower() if t else ''
+
 def _find(items, p, e, text):
-    """Ищем пост ролика в списке: та же сеть и то же видео (или тот же текст)."""
+    """Ищем пост ролика в списке: та же сеть и то же видео, или тот же текст, или то же название и время выхода."""
     for it in items:
         if _plat(it.get('platform') or (it.get('account') or {}).get('platform')) != p:
             continue
@@ -1175,7 +1180,27 @@ def _find(items, p, e, text):
         if _plat(it.get('platform') or (it.get('account') or {}).get('platform')) == p and head \
                 and (it.get('text') or '').strip()[:60] == head:
             return it
-    return None
+    # 29.12.2026: после замены файла и при другой поисковой фразе («жизнь в Испании» из облака, «ВНЖ в Испании» на компьютере)
+    # не совпадали ни видео, ни текст, и была ложная тревога (№ 345). Название целиком и время выхода ±3 часа, ближайший пост.
+    nz, best = _nazv(text), None
+    try:
+        at = datetime.datetime.fromisoformat(e['at']).astimezone()
+    except Exception:
+        return None
+    if len(nz) < 10:
+        return None
+    for it in items:
+        if _plat(it.get('platform') or (it.get('account') or {}).get('platform')) != p or _nazv(it.get('text')) != nz:
+            continue
+        if p == 'youtube' and str((it.get('account') or {}).get('id') or YT_SPAIN) != YT_SPAIN:
+            continue
+        try:
+            d = abs((datetime.datetime.fromisoformat(str(it.get('postTime')).replace('Z', '+00:00')) - at).total_seconds())
+        except Exception:
+            continue
+        if d <= 3 * 3600 and (best is None or d < best[0]):
+            best = (d, it)
+    return best[1] if best else None
 
 BS_HANDLE = 'kalmykov-valencia.bsky.social'
 

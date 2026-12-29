@@ -418,6 +418,18 @@ for _of in ('index.html', 'ua.html'):
     if '/otel/polosa.js' not in (ROOT / 'sait' / _of).read_text('utf-8'): bad.append(f'{_of}: пропала полоска «Отели из моих постов»')
 # 29.12.2026: расписание GitHub не запускает otel.yml вовремя, его будит только будильник
 if 'gh workflow run otel.yml' not in (ROOT / '.github/workflows/budilnik.yml').read_text('utf-8'): bad.append('будильник не запускает otel.yml: пост про отель не выйдет в соцсети')
+# 29.12.2026: ролик 345 вышел, а робот прислал ОШИБКУ: файл заменили, поисковая фраза в подписи другая
+_fn = {'re': re, 'datetime': _odt, 'YT_SPAIN': '54490'}
+for fn in ast.parse(_bs).body:
+    if isinstance(fn, ast.FunctionDef) and fn.name in ('_plat', '_nazv', '_find'): exec(compile(ast.Module([fn], []), 'blotato', 'exec'), _fn)
+_fz = _odt.datetime(2026, 12, 29, 19, 19); _fe = {'at': _fz.isoformat(), 'video': 'a.mp4'}
+_ft = 'Справка о несудимости из Украины\n⠀\n{}\nЗаказываете в Дії'
+def _fp(chas=0, frz='жизнь в Испании', acc='54490', set_='youtube', t=None):
+    return {'platform': set_, 'account': {'id': acc}, 'mediaUrls': ['b.mp4'], 'text': t or _ft.format(frz), 'postTime': (_fz + _odt.timedelta(hours=chas)).astimezone(_odt.timezone.utc).isoformat().replace('+00:00', 'Z')}
+_fi = lambda *x: _fn['_find'](list(x), 'youtube', _fe, _ft.format('ВНЖ в Испании'))
+if _fi(_fp()) is None: bad.append('blotato: вышедший ролик с другой поисковой фразой не найден, будет ложная тревога')
+for _fx, _fc in ((_fp(20), 'другое время'), (_fp(acc='54914'), 'чужой канал'), (_fp(set_='tiktok'), 'другая сеть'), (_fp(t='Справка о прописке\nтекст'), 'другой ролик')):
+    if _fi(_fx) is not None: bad.append('blotato: принят за вышедший не тот пост: ' + _fc)
 print('файлов проверено:', len(files))
 print('НАЙДЕНО %d:\n%s' % (len(bad), '\n'.join(bad)) if bad else 'РОБОТЫ В ПОРЯДКЕ')
 sys.exit(1 if bad else 0)
