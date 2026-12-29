@@ -39,7 +39,19 @@ class Put(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         self.put.append(newurl); return super().redirect_request(req, fp, code, msg, headers, newurl)
 
+NASHA = {}   # 29.12.2026: ссылка → что не так с нашей меткой. Раньше метку только печатали, и Booking 5 дней ходил с чужой
+def nasha_metka(u, put):
+    if not ('/go/tp/' in u or 'tp.media/' in u): return ''
+    dalshe = [x for x in put if not re.match(r'https?://([\w-]+\.)?(tpk\.ro|tp\.media|kalmykovgroup\.com)/', x)]
+    if not dalshe: return ''
+    x = dalshe[0]
+    if '809770' not in x: return 'нашей метки нет: ' + x[:160]
+    m = re.search(r'[?&;]label=([^&;]*)', x)
+    if m and '809770' not in m[1]: return 'чужая метка label=' + m[1][:60]
+    if 'booking.com' in x and 'aid=' not in x: return 'у Booking нет aid: ' + x[:160]
+    return ''
 def metki(u, put, e, b):
+    if (n := nasha_metka(u, put)): NASHA[u] = n
     vse = ' '.join(put)
     r = ' '.join(f"{k}={','.join(sorted(set(v)))}" for k in ('trs', 'marker') if (v := re.findall(r'[?&]' + k + r'=([\w.]+)', vse)))
     if '/go/tp/' in u: r += ' путь: ' + ' → '.join(x[:260] for x in put[:3])
@@ -67,7 +79,7 @@ def odna(u, ref=''):
                 m = re.search(r'''(?:location(?:\.href|\.replace)?\s*(?:=|\()\s*|url=|href=)["']?(https?:[^"'<>\s)]+)''', b.replace('\\/', '/').replace('&amp;', '&'), re.I)
                 if not m: return u, 'ДАЛЬШЕ НЕ ВИДНО', e, re.sub(r'\s+', ' ', b)[:200]
                 r = op.open(urllib.request.Request(m[1], headers=UA), timeout=30); b = r.read(300000).decode('utf-8', 'replace'); e = r.geturl()
-            if '/go/' in u and not ref: metki(u, put_.put, e, b)
+            if ('/go/' in u or 'tp.media/' in u) and not ref: metki(u, put_.put, e, b)
             t = re.search(r'<title[^>]*>(.*?)</title>', b, re.S | re.I); t = html.unescape(re.sub(r'\s+', ' ', t[1])).strip() if t else ''
             l = re.search(r'<html[^>]*\blang=["\']?([a-zA-Z-]{2,7})', b); LANG[(u, ref) if ref else u] = l[1].lower() if l else ''
             if '/go/' in u and re.match(r'https?://([\w-]+\.)?tpk\.ro/', e): return u, 'ОСТАЛСЯ НА tpk.ro', e, t
@@ -75,7 +87,9 @@ def odna(u, ref=''):
             put = lambda x: re.sub(r'https?://[^/]+/?', '', x).split('?')[0]
             if '/go/' not in u and len(put(u)) > 12 and len(put(e)) < 4: return u, 'УВЕЛИ НА ГЛАВНУЮ', e, t
             return u, 'ок', e, t
-        except urllib.error.HTTPError as x: ans = (u, str(x.code), x.geturl() or '', '')
+        except urllib.error.HTTPError as x:
+            ans = (u, str(x.code), x.geturl() or '', '')
+            if ('/go/' in u or 'tp.media/' in u) and not ref: metki(u, put_.put, ans[2], '')   # сайт закрыт от робота, но дорогу до него видно
         except (socket.timeout, TimeoutError): ans = (u, 'не ответил', '', '')
         except Exception as x: ans = (u, 'ошибка', '', str(x)[:90])
         if ans[1] in ('403', '404', '410', '429'): break
@@ -85,10 +99,19 @@ def odna(u, ref=''):
 # на каждом языке, и сверяем язык и город сайта партнёра. Партнёры, у которых нужного языка нет совсем, — в NET_YAZYKA
 OZHID = {'en': ('en',), 'es': ('es', 'ca'), 'ru': ('ru',), 'ua': ('uk', 'ru'), 'de': ('de',), 'nl': ('nl',)}
 NET_YAZYKA = {('autoeurope.eu', 'ru'), ('autoeurope.eu', 'ua'), ('qeeq.com', 'ru'), ('qeeq.com', 'ua'), ('kiwitaxi.com', 'ru'), ('trip.com', 'ru'), ('trip.com', 'ua'), ('aviasales.com', 'ru'), ('aviasales.com', 'ua')}
+# 29.12.2026: сайт закрыт от робота (403) — язык сверяем по адресу. KOREN_EN: у этих партнёров английский без /en в адресе
+KOREN_EN = {'getyourguide.com', 'viator.com', 'sailo.com'}
+def yazyk_adresa(e, l):
+    p = chist(e); dom = p.split('/')[0]; m = re.match(r'[^/]+/([a-z]{2})(-[a-zA-Z]{2,3})?(/|$)', p)
+    if m: return m[1] in {'ua': ('uk', 'ua', 'ru')}.get(l, OZHID[l])
+    return dom in KOREN_EN if l == 'en' else dom.endswith('.' + l)
 def yazyk_i_gorod():
-    zad = []
+    zad, bylo = [], set()
     for u in sorted(U):
-        if '/go/tp/' not in u: continue
+        if not re.search(r'/go/tp/|tp\.media/|awin1\.com', u): continue
+        k = re.sub(r'&clickref=[^&]*', '', u)
+        if k in bylo and '/go/' not in u: continue
+        bylo.add(k)
         for l in sorted(POD[u]):
             if l not in OZHID: continue
             est, g = {}, lambda f: (re.search(r'barcelon|madrid|alicante|malaga|valen[cs]|fallas|falyas|maskleta', f) or [''])[0][:5]
@@ -134,13 +157,16 @@ if __name__ == '__main__':
         ploho = s == 'ок' and est and not est.startswith(OZHID[l]) and (dom, l) not in NET_YAZYKA
         # язык виден и в адресе: Kiwitaxi и Booking пишут в коде страницы «en», а сама страница испанская или украинская
         if ploho and re.search({'es': r'/es(/|$)|\.es\.html', 'ua': r'/(ua|uk|ru)(/|$)', 'ru': r'/ru(/|$)'}.get(l, r'\.en-gb\.html'), chist(e)): ploho = False
+        if s in ('403', '503') and dom and (dom, l) not in NET_YAZYKA and not yazyk_adresa(e, l): ploho = True
         if s in ('404', '410', 'СТРАНИЦЫ НЕТ'): ploho = True
-        stroka = f"{u.split('/go/')[1].split('?')[0]} | {l} | {ref.replace(BASE, '')} | {s} {chist(e)} | {est} | {t[:60]}"
+        stroka = f"{u.split('/go/')[1].split('?')[0] if '/go/' in u else u.split('//')[1][:90]} | {l} | {ref.replace(BASE, '')} | {s} {chist(e)} | {est} | {t[:60]}"
         print(('⚠ ' if ploho else '') + stroka)
         if ploho: beda.append('не тот язык или страница: ' + stroka)
     print('--- МЕТКИ ПО ДОРОГЕ: ссылка | на каких языках стоит | что увидели')
     for u in sorted(METKI):
         print(u.split('kalmykovgroup.com')[-1].split('?chk')[0], '|', ','.join(sorted(POD[u])), '|', METKI[u][:2500])
+    print('--- НАША МЕТКА ПОТЕРЯНА:', len(NASHA))
+    for u, x in sorted(NASHA.items()): k = u.split('kalmykovgroup.com')[-1].split('?chk')[0][:90]; print('⚠', k, '|', x); beda.append(f'комиссия может не прийти, {k}: {x}')
     print('--- СРОКИ, СКИДКИ И КОДЫ В ПОДПИСЯХ: сверить с сегодняшней датой и страницей партнёра')
     SR = re.compile(r'\d ?%|\b(до|until|hasta|bis|tot)\b.{0,12}\d|промокод|код[уом]* [A-Z]|\bcode\b|código', re.I)
     for u in sorted(POD):
