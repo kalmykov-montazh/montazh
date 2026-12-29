@@ -42,7 +42,8 @@ for s in seg: s['gde'] = [float(np.median([g[j] for g in s['gde']])) for j in ra
 while len(list_) % 10: list_.append(np.zeros_like(list_[0]))
 cv2.imwrite(O + '/list.jpg', np.vstack([np.hstack(list_[j:j + 10]) for j in range(0, len(list_), 10)]), [1, 80])
 from faster_whisper import WhisperModel
-w = WhisperModel('medium', device='cpu', compute_type='int8'); ss, _ = w.transcribe(V, language='ru', word_timestamps=True, beam_size=2, condition_on_previous_text=False)
+w = WhisperModel('medium', device='cpu', compute_type='int8'); zv = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', V, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True).stdout, np.float32)  # сами: новая версия av ломает чтение файла
+ss, _ = w.transcribe(zv, language='ru', word_timestamps=True, beam_size=2, condition_on_previous_text=False)
 rech = [[round(q.start, 2), round(q.end, 2), q.text.strip()] for s_ in ss for q in (s_.words or [])]
 json.dump({'dlina': round(dur, 2), 'fps': fps, 'plashki': seg, 'rech': rech}, open(O + '/skan.json', 'w'), ensure_ascii=False)
 print(os.path.basename(V), round(dur, 1), [(s['vid'], s['imya'], s['ot'], s['do'], s['n'], s['gde']) for s in seg], '|', ' '.join(q[2] for q in rech[-28:]))
