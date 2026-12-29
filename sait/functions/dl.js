@@ -41,7 +41,7 @@ export async function onRequestGet({ request, env }) {
   }
   const p = PAID[sale.key];
   if (u.searchParams.get('f') !== '1') {
-    return page(L, `<h1>${T.ok}</h1><p>${p.title}</p><a class="b" href="/dl?l=${L}&s=${s}&f=1">${T.btn}</a><p>${T.keep}</p><p>${T.second}</p><p><a href="https://kalmykovgroup.com/${L === 'es' ? 'es/' : 'en/'}">kalmykovgroup.com</a></p>`);
+    return page(L, `<h1>${T.ok}</h1><p>${p.title}</p><a class="b" href="${u.pathname}?l=${L}&s=${s}&f=1">${T.btn}</a><p>${T.keep}</p><p>${T.second}</p><p><a href="https://kalmykovgroup.com/${L === 'es' ? 'es/' : 'en/'}">kalmykovgroup.com</a></p>`);
   }
   // отдаём файл из Telegram
   const fid = await env.BOT_KV.get('pf:' + sale.key);

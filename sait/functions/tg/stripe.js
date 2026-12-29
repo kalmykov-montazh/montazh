@@ -13,7 +13,7 @@ import { otkuda } from '../../_kg/otkuda.js';
 export async function pismo(env, p, s, cd) {
   if (!p.web || !cd.email || !/^cs_[A-Za-z0-9_]{10,}$/.test(s.id)) return false;
   const l = p.lang === 'en' ? 'en' : 'es';
-  const row = { gaid: true, to: cd.email, name: cd.name || '', lang: l, title: p.title.replace(/\s*\((ES|EN)\)$/, ''), link: `https://kalmykovgroup.com/dl?l=${l}&s=${s.id}` };
+  const row = { gaid: true, to: cd.email, name: cd.name || '', lang: l, title: p.title.replace(/\s*\((ES|EN)\)$/, ''), link: `https://kalmykovgroup.com/p/dl?l=${l}&s=${s.id}` };
   return Promise.race([skriptu(row, env), new Promise(f => setTimeout(() => f(false), 15000))]);
 }
 

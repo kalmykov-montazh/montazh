@@ -49,7 +49,7 @@ function bezSsylok_(v) {
 // Текст письма только здесь, а ссылка только на нашу страницу скачивания: чужое письмо через этот скрипт не отправить.
 function pismoGaid_(d) {
   var to = String(d.to || '').trim(), link = String(d.link || ''), en = d.lang === 'en';
-  if (!/^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+$/.test(to) || !/^https:\/\/kalmykovgroup\.com\/dl\?l=(es|en)&s=cs_[A-Za-z0-9_]{10,250}$/.test(link)) return false;
+  if (!/^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+$/.test(to) || !/^https:\/\/kalmykovgroup\.com\/p\/dl\?l=(es|en)&s=cs_[A-Za-z0-9_]{10,250}$/.test(link)) return false;
   var C = CacheService.getScriptCache(), k = 'gaid|' + link.slice(-60);
   if (C.get(k)) return true; // Stripe повторил событие, письмо уже ушло
   var im = bezSsylok_(d.name).replace(/[\r\n<>]/g, ' ').trim().split(/\s+/)[0].slice(0, 30), t = bezSsylok_(d.title).replace(/[\r\n<>]/g, ' ').slice(0, 120);
@@ -67,7 +67,7 @@ function pismoGaid_(d) {
 }
 // Проба письма на свою рабочую почту: ссылка в нём ненастоящая
 function proba_gaid() {
-  console.log(pismoGaid_({ to: 'kalmykovgroup.es@gmail.com', name: 'MOHAMED Prueba', lang: 'es', title: 'Guía «Chuleta CCSE 2027»', link: 'https://kalmykovgroup.com/dl?l=es&s=cs_test_proba' + Date.now() }));
+  console.log(pismoGaid_({ to: 'kalmykovgroup.es@gmail.com', name: 'MOHAMED Prueba', lang: 'es', title: 'Guía «Chuleta CCSE 2027»', link: 'https://kalmykovgroup.com/p/dl?l=es&s=cs_test_proba' + Date.now() }));
 }
 
 function doPost(e) {

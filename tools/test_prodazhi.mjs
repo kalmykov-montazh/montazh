@@ -29,10 +29,13 @@ ok(gs.length === 1 && gs[0].gaid && gs[0].to === 'k@k.es' && gs[0].link.endsWith
 ok(await shlem({ id: ses, payment_link: PAID.ccsees.plink }) === 'dup' && !gs.length && !tgc.length, 'повтор события шлёт второе письмо');
 gsOk = false; await shlem({ id: ses + 'b', payment_link: PAID.fallasen.plink }); ok(tgc.length === 1 && /🟡/.test(tgc[0].text) && /метки нет/.test(tgc[0].text), 'сбой письма спрятан'); ok(gs[0].lang === 'en' && !/\(EN\)/.test(gs[0].title), 'английское письмо');
 await shlem({ id: ses + 'c', payment_link: PAID.arenda.plink, client_reference_id: 'tg5' }); ok(!gs.length, 'письмо ушло и покупателю в боте');
+// 3б. Ссылка из письма: NetX передаёт на Cloudflare только /go/, /p/ и /tg/, поэтому страница скачивания открывается по /p/dl (по /dl на kalmykovgroup.com — 404)
+{ await shlem({ id: ses + 'd', payment_link: PAID.ccsees.plink }); const l = new URL(gs[0].link); ok(l.hostname === 'kalmykovgroup.com' && /^\/(go|p|tg)\//.test(l.pathname), 'ссылка в письме мимо NetX: ' + l);
+  const { onRequestGet } = await import(D + '/functions' + l.pathname + '.js'), r = await onRequestGet({ request: new Request(l), env }), t = await r.text(); ok(/Pago recibido/.test(t) && t.includes(`href="${l.pathname}?l=es&s=${ses}d&f=1"`), 'страница скачивания: ' + t.slice(-600)); }
 // 4. Скрипт Google: текст письма и защита
 { let mails = [], cache = {}; const c = vm.createContext({ console, Date, CacheService: { getScriptCache: () => ({ get: k => cache[k] ?? null, put: (k, v) => { cache[k] = v; } }) }, GmailApp: { getAliases: () => ['hola@kalmykovgroup.com'], getUserLabelByName: () => null, sendEmail: (to, s, b, o) => mails.push({ to, s, b, o }) } });
   vm.runInContext(['shkoly/shkoly_zayavki.gs', 'zayavki/pochta_hola.gs'].map(f => fs.readFileSync(R + '/scripts/' + f, 'utf8')).join('\n'), c);
-  const d = { to: 'k@k.es', name: 'MOHAMED Hussein', lang: 'es', title: 'Guía «Chuleta CCSE 2027»', link: 'https://kalmykovgroup.com/dl?l=es&s=' + ses };
+  const d = { to: 'k@k.es', name: 'MOHAMED Hussein', lang: 'es', title: 'Guía «Chuleta CCSE 2027»', link: 'https://kalmykovgroup.com/p/dl?l=es&s=' + ses };
   ok(c.pismoGaid_(d) === true && mails.length === 1 && mails[0].o.from === 'hola@kalmykovgroup.com' && mails[0].b.startsWith('Hola Mohamed:') && mails[0].b.includes(d.link) && /la guía «Chuleta CCSE 2027»\./.test(mails[0].b), 'письмо ES: ' + JSON.stringify(mails)); if (process.argv[2] === 'pokaz') console.log(mails[0].s + '\n\n' + mails[0].b);
   ok(c.pismoGaid_(d) === true && mails.length === 1, 'второе письмо за ту же покупку');
   for (const x of [{ link: 'https://zlo.es/dl?l=es&s=' + ses }, { link: d.link + '&x=1' }, { to: 'a@b.es,c@d.es' }, { to: 'a@b.es\nBcc: c@d.es' }]) ok(c.pismoGaid_({ ...d, ...x }) === false && mails.length === 1, 'принял чужое: ' + JSON.stringify(x));
