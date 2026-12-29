@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-29T15:17Z",
+ "obnovleno": "2026-12-29T15:37Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 18 свежих",
-  "RTVE: 4 подходящих из 75 свежих",
-  "El País: 3 подходящих из 12 свежих",
-  "El Mundo: 5 подходящих из 12 свежих",
-  "20minutos: 7 подходящих из 18 свежих",
-  "Europa Press: 8 подходящих из 9 свежих",
+  "EFE: 5 подходящих из 15 свежих",
+  "RTVE: 4 подходящих из 61 свежих",
+  "El País: 3 подходящих из 13 свежих",
+  "El Mundo: 5 подходящих из 9 свежих",
+  "20minutos: 6 подходящих из 17 свежих",
+  "Europa Press: 5 подходящих из 9 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -22,36 +22,24 @@
     "Europa Press",
     "RTVE"
    ],
-   "pervoe": "2026-12-29T09:24Z",
+   "pervoe": "2026-12-29T10:09Z",
    "poslednee": "2026-12-29T15:03Z",
    "ssylki": [
-    "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
-    "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html",
     "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCaG55VzlUUDVfX3BQMlhaamZLYldhVWZQbzhSbDNQa2NJQVNselI4U25YU21sQ0VtVEhNUVUycDBVMGNuS1MzaUt5bHVmbTQ3NkV2bXFmTkxoNHVNWGVENmlWd3dYUWlfSHdvQVZvUTU4R1lneDlyNA?oc=5",
-    "https://www.europapress.es/nacional/noticia-abascal-confirma-rey-apoyo-investidura-feijoo-mantiene-incognita-si-vox-entrara-gobierno-20261229122525.html",
-    "https://www.europapress.es/nacional/noticia-abascal-confirma-rey-apoyo-investidura-feijoo-mantiene-incognita-si-vox-entrara-gobierno-20261229122525.html",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCaG55VzlUUDVfX3BQMlhaamZLYldhVWZQbzhSbDNQa2NJQVNselI4U25YU21sQ0VtVEhNUVUycDBVMGNuS1MzaUt5bHVmbTQ3NkV2bXFmTkxoNHVNWGVENmlWd3dYUWlfSHdvQVZvUTU4R1lneDlyNA?oc=5"
+    "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://www.20minutos.es/internacional/abascal-apoyara-feijoo-pero-condiciona-su-presencia-gobierno-alcance-cambio-que-este-dispuesto-acometer-pp_7078711_0.html",
+    "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1CQWRWNzE2bnV3YmhtUGtBUUhPN3V1NkdaWm5WOW91dGd2MEdyZ1lUNjloSUNzaHJ0SWhwU2lzMVd5R0pnQlE?oc=5",
+    "https://www.20minutos.es/nacional/rey-designa-feijoo-candidato-presidencia-gobierno_7078627_0.html",
+    "https://www.20minutos.es/nacional/rey-designa-feijoo-candidato-presidencia-gobierno_7078627_0.html",
+    "https://www.20minutos.es/nacional/rey-designa-feijoo-candidato-presidencia-gobierno_7078627_0.html"
    ],
    "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | Santiago Abascal se reúne con Felipe VI para comunicarle que apoyará la investidura de Feijóo",
-     "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-29T09:24Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Ronda de consultas de investidura con el rey, en directo: el rey recibe a Abascal en Zarzuela - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
      "vremya": "2026-12-29T10:09Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Abascal confirma ante el Rey su apoyo a la investidura de Feijóo pero no desvela si Vox entrará en el Gobierno",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html",
-     "vremya": "2026-12-29T11:12Z"
     },
     {
      "izd": "El País",
@@ -60,70 +48,16 @@
      "vremya": "2026-12-29T11:13Z"
     },
     {
-     "izd": "EFE",
-     "zagolovok": "Abascal confirma al rey su apoyo a Feijóo aunque aún no hay acuerdo sobre el Gobierno - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCaG55VzlUUDVfX3BQMlhaamZLYldhVWZQbzhSbDNQa2NJQVNselI4U25YU21sQ0VtVEhNUVUycDBVMGNuS1MzaUt5bHVmbTQ3NkV2bXFmTkxoNHVNWGVENmlWd3dYUWlfSHdvQVZvUTU4R1lneDlyNA?oc=5",
-     "vremya": "2026-12-29T11:21Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Abascal confirma al Rey su apoyo a la investidura de Feijóo pero mantiene la incógnita de si Vox entrará en el Gobierno",
-     "ssylka": "https://www.europapress.es/nacional/noticia-abascal-confirma-rey-apoyo-investidura-feijoo-mantiene-incognita-si-vox-entrara-gobierno-20261229122525.html",
-     "vremya": "2026-12-29T11:25Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Abascal confirma al Rey su apoyo a Feijóo pero admite que la entrada de Vox en el Gobierno \"está en duda\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-abascal-confirma-rey-apoyo-investidura-feijoo-mantiene-incognita-si-vox-entrara-gobierno-20261229122525.html",
-     "vremya": "2026-12-29T11:25Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Abascal ve posiciones distantes con el PP y deja abierta la entrada de Vox en el Gobierno - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCaG55VzlUUDVfX3BQMlhaamZLYldhVWZQbzhSbDNQa2NJQVNselI4U25YU21sQ0VtVEhNUVUycDBVMGNuS1MzaUt5bHVmbTQ3NkV2bXFmTkxoNHVNWGVENmlWd3dYUWlfSHdvQVZvUTU4R1lneDlyNA?oc=5",
-     "vremya": "2026-12-29T11:26Z"
-    },
-    {
      "izd": "El País",
      "zagolovok": "Última hora de la actualidad política, en directo | Abascal informa a Felipe VI de que apoyará a Feijóo: “La investidura va a producirse en cualquier circunstancia”",
      "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
      "vremya": "2026-12-29T11:27Z"
     },
     {
-     "izd": "EFE",
-     "zagolovok": "El rey comunica a la presidenta del Congreso el candidato para presidir el Gobierno - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5",
-     "vremya": "2026-12-29T11:40Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Abascal confirma ante el Rey su apoyo a la investidura de Feijóo pero admite que la entrada de Vox en el Gobierno \"está en duda\"",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html",
-     "vremya": "2026-12-29T11:44Z"
-    },
-    {
      "izd": "20minutos",
      "zagolovok": "Abascal apoyará a Feijóo pero condiciona su presencia en el Gobierno al \"alcance del cambio\" que esté dispuesto a acometer el PP",
      "ssylka": "https://www.20minutos.es/internacional/abascal-apoyara-feijoo-pero-condiciona-su-presencia-gobierno-alcance-cambio-que-este-dispuesto-acometer-pp_7078711_0.html",
      "vremya": "2026-12-29T11:55Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Armengol traslada al rey que no apoyará un gobierno «retrógrado» - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVE9vT1RNaWxBdVk3M0dhNWxzNTRJb1ZmWkpoWUs1cEk2QUZ5bnNZNWY1djdGUlpDdmtFY1JxU0ZSMnJRMFdUQUhEdl9mYTZkZVJ5dy1pamNLOUdUUmlwckl5R3V6UjBsazNBcTBsNmxnWmNUbXhqc0FuTzdXdF9wRURRd0tjRGdLeGVGZjQ0ZjdvZw?oc=5",
-     "vremya": "2026-12-29T12:28Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Armengol confirma el voto del PSOE contra la investidura de Feijóo tras la consulta con el rey: \"No respaldaremos políticas retrógradas\"",
-     "ssylka": "https://www.20minutos.es/nacional/armengol-confirma-voto-psoe-contra-investidura-feijoo-tras-consulta-con-rey-no-respaldaremos-politicas-retrogradas_7078719_0.html",
-     "vremya": "2026-12-29T12:34Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Chivite pide por carta a Álvarez de Toledo que no limite el uso del euskera en el Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLWJiLW9mckl3OFJOTlRqbFFXRnFJbnRndkJQUm12SmZNem5rVEJyajIzSy0wTjRWd09xZ180Z2ROZy1FR2FwOHBmTHhINmllZjdBZGE1blc4Ry11WjRKMll1M20takNwUzhHMXNXbWI3WEJjcldZOEdYWGY0aUxIQWN3LXRKYmJVN3g4cUY5MENqZnNldktuSnVFZTgtSEJYdS1MR3ZzcXQ4UW5La1NrNnA0NUlxRnNpWWdnZXBHeThkM1c2?oc=5",
-     "vremya": "2026-12-29T13:04Z"
     },
     {
      "izd": "RTVE",
@@ -162,83 +96,10 @@
      "vremya": "2026-12-29T13:35Z"
     },
     {
-     "izd": "El Mundo",
-     "zagolovok": "La presidenta del Congreso anuncia la designación de Feijóo como candidato a la investidura aún sin fecha de celebración pero \"cuanto antes\"",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b33b269fdddff34458b4585.html",
-     "vremya": "2026-12-29T13:40Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Álvarez de Toledo quiere la investidura \"cuanto antes\" y fijará la fecha de acuerdo con Feijóo, Abascal y UPN",
-     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-quiere-investidura-cuanto-antes-fijara-fecha-acuerdo-feijoo-abascal-upn-20261229144625.html",
-     "vremya": "2026-12-29T13:46Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La presidenta del Congreso hablará con Feijóo y Abascal para fijar la investidura \"cuanto antes\" - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmhGTHdQajZjRDBqcVA0dW5OTndwVHFxdHV1ZXdlVE5VRG9mYU5paFRnaHlvVU9sc0NfZHFDUmZsMlVvRmpseDRlVWlFaE0xY1Y2WGgzOUFZWExzVlQzdDlmOE1nQ3hPS2xDZjFfTEpMQUtYMW5LQkJUMjRzc1pPWDgyTHhBanVKeHcyUGJrdjE?oc=5",
-     "vremya": "2026-12-29T13:50Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Álvarez de Toledo confirma que propondrá eliminar las lenguas cooficiales en el Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWmpuVWlIb21MbzJ3MXdpQUpULXdrTUtvMHNDazVfSVQ1dHdmTjBNM1BRZ3E3V09PTmswRmVPS2F6d1F5S2d4UHI5c0J4cVVwQjVRMF9kNXlRMkRwYVZuNk90MVpoUVZlZEkyN1hibDYwc083VEg1dzRTVHhKcWN3NEFPdk51SXVKU0dLWVdnVGczU0Z2RjFKOElTNEdBeUFLZkE?oc=5",
-     "vremya": "2026-12-29T14:35Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Feijóo quita hierro a sus diferencias con Abascal sobre la situación en Cuba porque aún no hay pacto de gobierno",
-     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-quita-hierro-diferencias-abascal-situacion-cuba-porque-aun-no-hay-pacto-gobierno-20261229160347.html",
-     "vremya": "2026-12-29T15:03Z"
-    }
-   ]
-  },
-  {
-   "tema": "Feijóo afirma que su \"prioridad\" es gobernar con Vox y que hablará con todos antes de la investidura menos con Bildu",
-   "izdaniy": 5,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "El Mundo",
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-29T13:44Z",
-   "poslednee": "2026-12-29T15:00Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
-    "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYXRPby03UGVzOENqb3E0cGo0YjEwMFVrMGN3MTdCcWVUWlgyS09FSGJHeTlrekJSX2xJT0VfUGlzSzNua2VLT3VyN0ZueE1tVEVsc3ZmTHhEekF1VjJ5azAtVWtzdlQ4aDBOVGNtQTBvMUdBdGo3SGpOOXh4NjNSOVhUTFN1VUU?oc=5",
-    "https://www.elmundo.es/espana/2026/12/29/6b33bbaee85ece254e8b4578.html",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdmFEV0pPSFl3aXJHeFI2bHRRbW5kTXYzSmJPM3pCT0NzdTUzaXBZNy13LVdmQ1YwZ1ZjRUdVXzNtSWxLVzgtNGhJcy1VVUstQzYwRHBaX0E2QXlEbl9ldjE1a2NNazJFaG1EYmw4YkR6aFk3R1VFSXBQZ2QtZS13UUdlSVFRQQ?oc=5",
-    "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1U0QUR3Y1pWdE4xRDU4REZGR2oyTUMxMGVxX2ZUSko4X2pRMUZaWnRJQ0NQemw3bGRmc1NDWkpSckZzelNIUU5jTkdvWlZUaXZKWXgzajVDTGlYdGNJaWpUSmgtZ1FfVzRoNjJhd21DNXpCWXhfeENVVjZzdmpxR0hsZlE5aERDRkgyMEZUcnNYSFl2QXpyVWpXXzZ0YXU1cHBwRGZNV0xpMVFuaGRDRV9lZzRnODY1TFdUSlJwM2o?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Rey encarga la investidura a Alberto Núñez Feijóo",
-     "ssylka": "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
-     "vremya": "2026-12-29T13:44Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Ronda de consultas de investidura con el rey, en directo: El rey encarga formar Gobierno a Feijóo - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
-     "vremya": "2026-12-29T13:55Z"
-    },
-    {
      "izd": "El País",
      "zagolovok": "Última hora de la actualidad política, en directo | Feijóo intentará someterse a una sesión de investidura en la semana del 11 de enero",
      "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
      "vremya": "2026-12-29T14:14Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Feijóo quiere una coalición de gobierno con Vox y la investidura del 11 al 15 de enero - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYXRPby03UGVzOENqb3E0cGo0YjEwMFVrMGN3MTdCcWVUWlgyS09FSGJHeTlrekJSX2xJT0VfUGlzSzNua2VLT3VyN0ZueE1tVEVsc3ZmTHhEekF1VjJ5azAtVWtzdlQ4aDBOVGNtQTBvMUdBdGo3SGpOOXh4NjNSOVhUTFN1VUU?oc=5",
-     "vremya": "2026-12-29T14:26Z"
     },
     {
      "izd": "El Mundo",
@@ -260,6 +121,65 @@
     },
     {
      "izd": "RTVE",
+     "zagolovok": "🔴 Feijóo aspira a someterse a la investidura la semana del 11 al 15 de enero. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOUZqLXFOWHlVTERGY3FUai1KWGdwd01pcDBZQ2ZCRmYxaUliVlE2bHctLTNQV1hqWTQ0NEN6SnJKNHlrazUxcXdsN2xzd0swbkRiUUhOeDVDU1QxaTlOUTJsODluMnBkVjJrZlZsT3FtZEVzZlZRZzBkeFRHc0VJQlVQWktxXzFkc1JmZExXVV9Wam5uRjhFb25VZFlXaXVlUnJvcEE0UFVtZzAyRXQ2RTNNS1BSSDZGMzE4LUtaYXRaMXZJNUN3NzBQR3lWUQ?oc=5",
+     "vremya": "2026-12-29T14:41Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Feijóo quita hierro a sus diferencias con Abascal sobre la situación en Cuba porque aún no hay pacto de gobierno",
+     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-quita-hierro-diferencias-abascal-situacion-cuba-porque-aun-no-hay-pacto-gobierno-20261229160347.html",
+     "vremya": "2026-12-29T15:03Z"
+    }
+   ]
+  },
+  {
+   "tema": "Feijóo dice que su \"prioridad\" es gobernar con Vox y que hablará con todos los partidos antes de la investidura menos con Bildu",
+   "izdaniy": 4,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El País",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-29T13:44Z",
+   "poslednee": "2026-12-29T15:00Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
+    "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNa3BPN0hnSnhyQ0N2cHRsQWdfdEZteFFrUkJqRmRVYXZoZUVlY19vakhpVUZMWTJnc2lRbXhWQTMwTWlIT1A3QkoyMTl2YkJXNUdKbGlhUGZoenVrekJIS0Q1MFgwamhDU24ySHRyZ2ZGUU9kNjA4Y002SWNKQ0VCdGpra1ZKeFBTRXM5R2JGUU1KVEVuMGUxa1VJaTlXQlBNY2N4dXZsQWFEZmFCLWZIOHhkSDFncE5Ibl94Ni1SSWVCcFc4ZWpQZ1FDV3N2T2c0MXpxVURaWnRhSDQzVm5fWkdWb1daUDBZbXkxY0lzZWM5X2Z5a3pkN2RnRDQwZ1dnVlNHemk1bkU1ZlFNQmdXbExUUkprTmYtNUxocFZtajJpWVpjRHBLNUtYbHNRaERWN0VnanNJaFpSZU82S3VoT3BGcUgwZENMZExMaWQ2dE1fY3BFMjhj?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWmpuVWlIb21MbzJ3MXdpQUpULXdrTUtvMHNDazVfSVQ1dHdmTjBNM1BRZ3E3V09PTmswRmVPS2F6d1F5S2d4UHI5c0J4cVVwQjVRMF9kNXlRMkRwYVZuNk90MVpoUVZlZEkyN1hibDYwc083VEg1dzRTVHhKcWN3NEFPdk51SXVKU0dLWVdnVGczU0Z2RjFKOElTNEdBeUFLZkE?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1U0QUR3Y1pWdE4xRDU4REZGR2oyTUMxMGVxX2ZUSko4X2pRMUZaWnRJQ0NQemw3bGRmc1NDWkpSckZzelNIUU5jTkdvWlZUaXZKWXgzajVDTGlYdGNJaWpUSmgtZ1FfVzRoNjJhd21DNXpCWXhfeENVVjZzdmpxR0hsZlE5aERDRkgyMEZUcnNYSFl2QXpyVWpXXzZ0YXU1cHBwRGZNV0xpMVFuaGRDRV9lZzRnODY1TFdUSlJwM2o?oc=5",
+    "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html",
+    "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Rey encarga la investidura a Alberto Núñez Feijóo",
+     "ssylka": "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
+     "vremya": "2026-12-29T13:44Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Ronda de consultas de investidura con el rey, en directo: El rey encarga formar Gobierno a Feijóo - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
+     "vremya": "2026-12-29T13:55Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔶 La presidenta del Congreso, Cayetana Álvarez de Toledo (PP) se ha entrevistado con el rey, que este martes le ha propuesto que el candidato del PP, Alberto Núñez Feijóo, se presente a la investidura para intentar formar Gobierno, tras hablar con los grup - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNa3BPN0hnSnhyQ0N2cHRsQWdfdEZteFFrUkJqRmRVYXZoZUVlY19vakhpVUZMWTJnc2lRbXhWQTMwTWlIT1A3QkoyMTl2YkJXNUdKbGlhUGZoenVrekJIS0Q1MFgwamhDU24ySHRyZ2ZGUU9kNjA4Y002SWNKQ0VCdGpra1ZKeFBTRXM5R2JGUU1KVEVuMGUxa1VJaTlXQlBNY2N4dXZsQWFEZmFCLWZIOHhkSDFncE5Ibl94Ni1SSWVCcFc4ZWpQZ1FDV3N2T2c0MXpxVURaWnRhSDQzVm5fWkdWb1daUDBZbXkxY0lzZWM5X2Z5a3pkN2RnRDQwZ1dnVlNHemk1bkU1ZlFNQmdXbExUUkprTmYtNUxocFZtajJpWVpjRHBLNUtYbHNRaERWN0VnanNJaFpSZU82S3VoT3BGcUgwZENMZExMaWQ2dE1fY3BFMjhj?oc=5",
+     "vremya": "2026-12-29T14:15Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Álvarez de Toledo confirma que propondrá eliminar las lenguas cooficiales en el Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWmpuVWlIb21MbzJ3MXdpQUpULXdrTUtvMHNDazVfSVQ1dHdmTjBNM1BRZ3E3V09PTmswRmVPS2F6d1F5S2d4UHI5c0J4cVVwQjVRMF9kNXlRMkRwYVZuNk90MVpoUVZlZEkyN1hibDYwc083VEg1dzRTVHhKcWN3NEFPdk51SXVKU0dLWVdnVGczU0Z2RjFKOElTNEdBeUFLZkE?oc=5",
+     "vremya": "2026-12-29T14:35Z"
+    },
+    {
+     "izd": "RTVE",
      "zagolovok": "Feijóo asegura que su \"prioridad\" es que Vox esté en el Gobierno - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1U0QUR3Y1pWdE4xRDU4REZGR2oyTUMxMGVxX2ZUSko4X2pRMUZaWnRJQ0NQemw3bGRmc1NDWkpSckZzelNIUU5jTkdvWlZUaXZKWXgzajVDTGlYdGNJaWpUSmgtZ1FfVzRoNjJhd21DNXpCWXhfeENVVjZzdmpxR0hsZlE5aERDRkgyMEZUcnNYSFl2QXpyVWpXXzZ0YXU1cHBwRGZNV0xpMVFuaGRDRV9lZzRnODY1TFdUSlJwM2o?oc=5",
      "vremya": "2026-12-29T14:38Z"
@@ -269,6 +189,126 @@
      "zagolovok": "Feijóo afirma que su \"prioridad\" es gobernar con Vox y que hablará con todos antes de la investidura menos con Bildu",
      "ssylka": "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html",
      "vremya": "2026-12-29T15:00Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Feijóo dice que su \"prioridad\" es gobernar con Vox y que hablará con todos los partidos antes de la investidura menos con Bildu",
+     "ssylka": "https://www.20minutos.es/nacional/feijoo-dice-que-su-prioridad-es-gobernar-con-vox-que-hablara-con-todos-los-partidos-antes-investidura-menos-con-bildu_7078786_0.html",
+     "vremya": "2026-12-29T15:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "Feijóo dice que trabaja para tener un Gobierno de coalición y que la negociación con Vox \"progresa adecuadamente\"",
+   "izdaniy": 4,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "El Mundo",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-29T11:12Z",
+   "poslednee": "2026-12-29T14:26Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCaG55VzlUUDVfX3BQMlhaamZLYldhVWZQbzhSbDNQa2NJQVNselI4U25YU21sQ0VtVEhNUVUycDBVMGNuS1MzaUt5bHVmbTQ3NkV2bXFmTkxoNHVNWGVENmlWd3dYUWlfSHdvQVZvUTU4R1lneDlyNA?oc=5",
+    "https://www.europapress.es/nacional/noticia-abascal-confirma-rey-apoyo-investidura-feijoo-mantiene-incognita-si-vox-entrara-gobierno-20261229122525.html",
+    "https://www.europapress.es/nacional/noticia-abascal-confirma-rey-apoyo-investidura-feijoo-mantiene-incognita-si-vox-entrara-gobierno-20261229122525.html",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCaG55VzlUUDVfX3BQMlhaamZLYldhVWZQbzhSbDNQa2NJQVNselI4U25YU21sQ0VtVEhNUVUycDBVMGNuS1MzaUt5bHVmbTQ3NkV2bXFmTkxoNHVNWGVENmlWd3dYUWlfSHdvQVZvUTU4R1lneDlyNA?oc=5",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5",
+    "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVE9vT1RNaWxBdVk3M0dhNWxzNTRJb1ZmWkpoWUs1cEk2QUZ5bnNZNWY1djdGUlpDdmtFY1JxU0ZSMnJRMFdUQUhEdl9mYTZkZVJ5dy1pamNLOUdUUmlwckl5R3V6UjBsazNBcTBsNmxnWmNUbXhqc0FuTzdXdF9wRURRd0tjRGdLeGVGZjQ0ZjdvZw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Abascal confirma ante el Rey su apoyo a la investidura de Feijóo pero no desvela si Vox entrará en el Gobierno",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html",
+     "vremya": "2026-12-29T11:12Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Abascal confirma al rey su apoyo a Feijóo aunque aún no hay acuerdo sobre el Gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCaG55VzlUUDVfX3BQMlhaamZLYldhVWZQbzhSbDNQa2NJQVNselI4U25YU21sQ0VtVEhNUVUycDBVMGNuS1MzaUt5bHVmbTQ3NkV2bXFmTkxoNHVNWGVENmlWd3dYUWlfSHdvQVZvUTU4R1lneDlyNA?oc=5",
+     "vremya": "2026-12-29T11:21Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Abascal confirma al Rey su apoyo a la investidura de Feijóo pero mantiene la incógnita de si Vox entrará en el Gobierno",
+     "ssylka": "https://www.europapress.es/nacional/noticia-abascal-confirma-rey-apoyo-investidura-feijoo-mantiene-incognita-si-vox-entrara-gobierno-20261229122525.html",
+     "vremya": "2026-12-29T11:25Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Abascal confirma al Rey su apoyo a Feijóo pero admite que la entrada de Vox en el Gobierno \"está en duda\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-abascal-confirma-rey-apoyo-investidura-feijoo-mantiene-incognita-si-vox-entrara-gobierno-20261229122525.html",
+     "vremya": "2026-12-29T11:25Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Abascal ve posiciones distantes con el PP y deja abierta la entrada de Vox en el Gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCaG55VzlUUDVfX3BQMlhaamZLYldhVWZQbzhSbDNQa2NJQVNselI4U25YU21sQ0VtVEhNUVUycDBVMGNuS1MzaUt5bHVmbTQ3NkV2bXFmTkxoNHVNWGVENmlWd3dYUWlfSHdvQVZvUTU4R1lneDlyNA?oc=5",
+     "vremya": "2026-12-29T11:26Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El rey comunica a la presidenta del Congreso el candidato para presidir el Gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zT095dG5JUEl6d1pCYUVZME1JQnBGd3k2WU5HNldpdlpfdGIzWi1TYThXY1M4UnZrdDVmc2Z1bHdMUnUyN1JObFlxcnA2NkJ1bURMVWc0MF9UOFM3NFlzSkk4dFlON0RKQUNEc1c5TGJmbDUzczFKcWpUS3dKUQ?oc=5",
+     "vremya": "2026-12-29T11:40Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Abascal confirma ante el Rey su apoyo a la investidura de Feijóo pero admite que la entrada de Vox en el Gobierno \"está en duda\"",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html",
+     "vremya": "2026-12-29T11:44Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Armengol traslada al rey que no apoyará un gobierno «retrógrado» - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVE9vT1RNaWxBdVk3M0dhNWxzNTRJb1ZmWkpoWUs1cEk2QUZ5bnNZNWY1djdGUlpDdmtFY1JxU0ZSMnJRMFdUQUhEdl9mYTZkZVJ5dy1pamNLOUdUUmlwckl5R3V6UjBsazNBcTBsNmxnWmNUbXhqc0FuTzdXdF9wRURRd0tjRGdLeGVGZjQ0ZjdvZw?oc=5",
+     "vremya": "2026-12-29T12:28Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Armengol confirma el voto del PSOE contra la investidura de Feijóo tras la consulta con el rey: \"No respaldaremos políticas retrógradas\"",
+     "ssylka": "https://www.20minutos.es/nacional/armengol-confirma-voto-psoe-contra-investidura-feijoo-tras-consulta-con-rey-no-respaldaremos-politicas-retrogradas_7078719_0.html",
+     "vremya": "2026-12-29T12:34Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Chivite pide por carta a Álvarez de Toledo que no limite el uso del euskera en el Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLWJiLW9mckl3OFJOTlRqbFFXRnFJbnRndkJQUm12SmZNem5rVEJyajIzSy0wTjRWd09xZ180Z2ROZy1FR2FwOHBmTHhINmllZjdBZGE1blc4Ry11WjRKMll1M20takNwUzhHMXNXbWI3WEJjcldZOEdYWGY0aUxIQWN3LXRKYmJVN3g4cUY5MENqZnNldktuSnVFZTgtSEJYdS1MR3ZzcXQ4UW5La1NrNnA0NUlxRnNpWWdnZXBHeThkM1c2?oc=5",
+     "vremya": "2026-12-29T13:04Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La presidenta del Congreso anuncia la designación de Feijóo como candidato a la investidura aún sin fecha de celebración pero \"cuanto antes\"",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b33b269fdddff34458b4585.html",
+     "vremya": "2026-12-29T13:40Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Álvarez de Toledo quiere la investidura \"cuanto antes\" y fijará la fecha de acuerdo con Feijóo, Abascal y UPN",
+     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-quiere-investidura-cuanto-antes-fijara-fecha-acuerdo-feijoo-abascal-upn-20261229144625.html",
+     "vremya": "2026-12-29T13:46Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La presidenta del Congreso hablará con Feijóo y Abascal para fijar la investidura \"cuanto antes\" - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmhGTHdQajZjRDBqcVA0dW5OTndwVHFxdHV1ZXdlVE5VRG9mYU5paFRnaHlvVU9sc0NfZHFDUmZsMlVvRmpseDRlVWlFaE0xY1Y2WGgzOUFZWExzVlQzdDlmOE1nQ3hPS2xDZjFfTEpMQUtYMW5LQkJUMjRzc1pPWDgyTHhBanVKeHcyUGJrdjE?oc=5",
+     "vremya": "2026-12-29T13:50Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Feijóo quiere una coalición de gobierno con Vox y la investidura del 11 al 15 de enero - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYXRPby03UGVzOENqb3E0cGo0YjEwMFVrMGN3MTdCcWVUWlgyS09FSGJHeTlrekJSX2xJT0VfUGlzSzNua2VLT3VyN0ZueE1tVEVsc3ZmTHhEekF1VjJ5azAtVWtzdlQ4aDBOVGNtQTBvMUdBdGo3SGpOOXh4NjNSOVhUTFN1VUU?oc=5",
+     "vremya": "2026-12-29T14:26Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Feijóo dice que trabaja para tener un Gobierno de coalición y que la negociación con Vox \"progresa adecuadamente\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-dice-trabaja-tener-gobierno-coalicion-negociacion-vox-progresa-adecuadamente-20261229152657.html",
+     "vremya": "2026-12-29T14:26Z"
     }
    ]
   },
@@ -305,6 +345,34 @@
      "zagolovok": "El Supremo avala las elecciones generales del 29N en Melilla y rechaza repetirlas como pedía Vox - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS1RrZko0YzQ5bjRtYXNRUzh5VWI4ZW80dS0tRkJGdlRSWTlmcTVJZDRnT0NVYW9TN0tRbDVVV0lBS0hXWkRqbmhCcTZsUHdtd3lrYkx6eXR2NktaOGU4dThOYTc3enhwVW92Vm1jeG9QOG5pTHBWdURiZTdqdm9JRDZDRU1yUkhsOExhNE1CQjBjVnNPb1h5TA?oc=5",
      "vremya": "2026-12-29T10:25Z"
+    }
+   ]
+  },
+  {
+   "tema": "Juan Vivas cifra en más de 150.000 las personas que entraron a Ceuta de forma ilegal y arremete contra el Gobierno por \"no hacer todo lo que debía\"",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-29T13:59Z",
+   "poslednee": "2026-12-29T15:12Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-vivas-eleva-150000-personas-entraron-ceuta-julio-espera-futuro-gobierno-agilice-expedientes-20261229145907.html",
+    "https://www.20minutos.es/ceuta/vivas-cifra-150-000-las-personas-que-entraron-forma-irregular-ceuta-critica-gobierno-por-no-hacer-que-debia_7078781_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Vivas eleva a 150.000 las personas que entraron en Ceuta en julio y espera que el futuro Gobierno agilice expedientes",
+     "ssylka": "https://www.europapress.es/nacional/noticia-vivas-eleva-150000-personas-entraron-ceuta-julio-espera-futuro-gobierno-agilice-expedientes-20261229145907.html",
+     "vremya": "2026-12-29T13:59Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Juan Vivas cifra en más de 150.000 las personas que entraron a Ceuta de forma ilegal y arremete contra el Gobierno por \"no hacer todo lo que debía\"",
+     "ssylka": "https://www.20minutos.es/ceuta/vivas-cifra-150-000-las-personas-que-entraron-forma-irregular-ceuta-critica-gobierno-por-no-hacer-que-debia_7078781_0.html",
+     "vremya": "2026-12-29T15:12Z"
     }
    ]
   },
@@ -415,26 +483,6 @@
      "zagolovok": "Cayetano González Hermosilla: \"Feijóo tiene que prepararse. Si los herederos de ETA llegan al gobierno del País Vasco y de Navarra llevarán hasta el final sus objetivos...\"",
      "ssylka": "https://www.elmundo.es/cronica/2026/12/29/6b2cb295e9cf4a115b8b4572.html",
      "vremya": "2026-12-29T14:27Z"
-    }
-   ]
-  },
-  {
-   "tema": "Vivas eleva a 150.000 las personas que entraron en Ceuta en julio y espera que el futuro Gobierno agilice expedientes",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-29T13:59Z",
-   "poslednee": "2026-12-29T13:59Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-vivas-eleva-150000-personas-entraron-ceuta-julio-espera-futuro-gobierno-agilice-expedientes-20261229145907.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Vivas eleva a 150.000 las personas que entraron en Ceuta en julio y espera que el futuro Gobierno agilice expedientes",
-     "ssylka": "https://www.europapress.es/nacional/noticia-vivas-eleva-150000-personas-entraron-ceuta-julio-espera-futuro-gobierno-agilice-expedientes-20261229145907.html",
-     "vremya": "2026-12-29T13:59Z"
     }
    ]
   },
