@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-29T13:35Z",
+ "obnovleno": "2026-12-29T13:56Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 28 свежих",
-  "RTVE: 3 подходящих из 87 свежих",
-  "El País: 4 подходящих из 10 свежих",
-  "El Mundo: 4 подходящих из 9 свежих",
-  "20minutos: 4 подходящих из 26 свежих",
-  "Europa Press: 1 подходящих из 2 свежих",
+  "EFE: 4 подходящих из 23 свежих",
+  "RTVE: 2 подходящих из 95 свежих",
+  "El País: 4 подходящих из 9 свежих",
+  "El Mundo: 6 подходящих из 13 свежих",
+  "20minutos: 3 подходящих из 26 свежих",
+  "Europa Press: 6 подходящих из 9 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Chivite pide por carta a Álvarez de Toledo que no limite el uso del euskera en el Congreso - EFE - Agencia de noticias",
+   "tema": "La presidenta del Congreso hablará con Feijóo y Abascal para fijar la investidura \"cuanto antes\" - EFE - Agencia de noticias",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -23,7 +23,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-29T08:38Z",
-   "poslednee": "2026-12-29T13:04Z",
+   "poslednee": "2026-12-29T13:50Z",
    "ssylki": [
     "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
     "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
@@ -142,6 +142,36 @@
      "zagolovok": "Chivite pide por carta a Álvarez de Toledo que no limite el uso del euskera en el Congreso - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLWJiLW9mckl3OFJOTlRqbFFXRnFJbnRndkJQUm12SmZNem5rVEJyajIzSy0wTjRWd09xZ180Z2ROZy1FR2FwOHBmTHhINmllZjdBZGE1blc4Ry11WjRKMll1M20takNwUzhHMXNXbWI3WEJjcldZOEdYWGY0aUxIQWN3LXRKYmJVN3g4cUY5MENqZnNldktuSnVFZTgtSEJYdS1MR3ZzcXQ4UW5La1NrNnA0NUlxRnNpWWdnZXBHeThkM1c2?oc=5",
      "vremya": "2026-12-29T13:04Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Rey designa a Feijóo candidato a la Presidencia del Gobierno",
+     "ssylka": "https://www.20minutos.es/nacional/rey-designa-feijoo-candidato-presidencia-gobierno_7078627_0.html",
+     "vremya": "2026-12-29T13:33Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Rey propone a Feijóo como candidato a la investidura para ser designado presidente del Gobierno",
+     "ssylka": "https://www.europapress.es/nacional/noticia-rey-propone-feijoo-candidato-investidura-ser-designado-presidente-gobierno-20261229143515.html",
+     "vremya": "2026-12-29T13:35Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La presidenta del Congreso anuncia la designación de Feijóo como candidato a la investidura aún sin fecha de celebración pero \"cuanto antes\"",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b33b269fdddff34458b4585.html",
+     "vremya": "2026-12-29T13:40Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Álvarez de Toledo quiere la investidura \"cuanto antes\" y fijará la fecha de acuerdo con Feijóo, Abascal y UPN",
+     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-quiere-investidura-cuanto-antes-fijara-fecha-acuerdo-feijoo-abascal-upn-20261229144625.html",
+     "vremya": "2026-12-29T13:46Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La presidenta del Congreso hablará con Feijóo y Abascal para fijar la investidura \"cuanto antes\" - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmhGTHdQajZjRDBqcVA0dW5OTndwVHFxdHV1ZXdlVE5VRG9mYU5paFRnaHlvVU9sc0NfZHFDUmZsMlVvRmpseDRlVWlFaE0xY1Y2WGgzOUFZWExzVlQzdDlmOE1nQ3hPS2xDZjFfTEpMQUtYMW5LQkJUMjRzc1pPWDgyTHhBanVKeHcyUGJrdjE?oc=5",
+     "vremya": "2026-12-29T13:50Z"
     }
    ]
   },
@@ -234,6 +264,53 @@
      "zagolovok": "El euríbor cierra diciembre en el 3,33 % provisional, máximo desde julio de 2024 - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vWV9ZVmkzcFVfX25TQVNzS1ZaUUY0d2pZXzJCUkVScG9qbTdDLXpQRTBhOVpEOTJHODFja3Y0SmZjeVU3NndXbnY5TmZQa3c2Skpxb21DRm1iNnhaclJCNXNreUJLM3ZCZHR2VWt3?oc=5",
      "vremya": "2026-12-29T11:45Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Rey encarga la investidura a Alberto Núñez Feijóo",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-29T13:44Z",
+   "poslednee": "2026-12-29T13:44Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Rey encarga la investidura a Alberto Núñez Feijóo",
+     "ssylka": "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
+     "vremya": "2026-12-29T13:44Z"
+    }
+   ]
+  },
+  {
+   "tema": "El PSOE confía en poder \"negociar\" con el PP para frenar el recorte de la asignación a los grupos pequeños del Congreso",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-29T12:02Z",
+   "poslednee": "2026-12-29T13:28Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-vox-insiste-recorte-asignaciones-grupos-pequenos-congreso-no-pagamos-precios-politicos-20261229130227.html",
+    "https://www.europapress.es/nacional/noticia-psoe-confia-poder-negociar-pp-frenar-recorte-asignacion-grupos-pequenos-congreso-20261229142806.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Vox insiste en el recorte de asignaciones a los grupos pequeños del Congreso: \"No pagamos precios políticos\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-vox-insiste-recorte-asignaciones-grupos-pequenos-congreso-no-pagamos-precios-politicos-20261229130227.html",
+     "vremya": "2026-12-29T12:02Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El PSOE confía en poder \"negociar\" con el PP para frenar el recorte de la asignación a los grupos pequeños del Congreso",
+     "ssylka": "https://www.europapress.es/nacional/noticia-psoe-confia-poder-negociar-pp-frenar-recorte-asignacion-grupos-pequenos-congreso-20261229142806.html",
+     "vremya": "2026-12-29T13:28Z"
     }
    ]
   },
@@ -381,26 +458,6 @@
      "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Villa-Vallecas - RTVE.es - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLUVBQkdmczA4WDZ1T3l0eWhvTV9MYlBsby0zdlVaeEpwRXNGWUctTGg4bXhLTENxMV9Td1BmSjFsUC1SREVob1BnanJOM0I2eUhFNExaZ0dLbXpqQ2Q1RVlITDl4OXVHalBnRGhpS3JxaEZXTW9xaEJDamFhUVZKSmJQOEJVZTdGbWtpbV96ajBCWWlhTU5CVkFBeXh4UQ?oc=5",
      "vremya": "2026-12-29T12:26Z"
-    }
-   ]
-  },
-  {
-   "tema": "Vox insiste en el recorte de asignaciones a los grupos pequeños del Congreso: \"No pagamos precios políticos\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-29T12:02Z",
-   "poslednee": "2026-12-29T12:02Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-vox-insiste-recorte-asignaciones-grupos-pequenos-congreso-no-pagamos-precios-politicos-20261229130227.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Vox insiste en el recorte de asignaciones a los grupos pequeños del Congreso: \"No pagamos precios políticos\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-vox-insiste-recorte-asignaciones-grupos-pequenos-congreso-no-pagamos-precios-politicos-20261229130227.html",
-     "vremya": "2026-12-29T12:02Z"
     }
    ]
   },
@@ -655,46 +712,6 @@
      "zagolovok": "Díaz-Canel niega conversaciones con Estados Unidos tras los ataques contra Cuba: \"No dialogamos bajo presión\"",
      "ssylka": "https://www.20minutos.es/internacional/diaz-canel-niega-conversaciones-con-estados-unidos-tras-los-ataques-contra-cuba-no-dialogamos-bajo-presion_7078571_0.html",
      "vremya": "2026-12-29T08:02Z"
-    }
-   ]
-  },
-  {
-   "tema": "Una semana después del ciberataque, la web de la DGT sigue caída y los concesionarios aún no pueden matricular coches",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-29T07:48Z",
-   "poslednee": "2026-12-29T07:48Z",
-   "ssylki": [
-    "https://www.20minutos.es/tecnologia/actualidad/ciberataque-dgt-una-semana-despues-web-caida-concesionarios-matricular-coches_7078559_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Una semana después del ciberataque, la web de la DGT sigue caída y los concesionarios aún no pueden matricular coches",
-     "ssylka": "https://www.20minutos.es/tecnologia/actualidad/ciberataque-dgt-una-semana-despues-web-caida-concesionarios-matricular-coches_7078559_0.html",
-     "vremya": "2026-12-29T07:48Z"
-    }
-   ]
-  },
-  {
-   "tema": "De Ceuta a las elecciones, las desinformación en 2026 - EFE Verifica",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-29T07:44Z",
-   "poslednee": "2026-12-29T07:44Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IQWdQeUJ1aEF2aXY3RThKYl90OGo3QnRiZkVGYkZpQjI0cVlObXBaQm52WlhFQ0lGbEFIT0piUkFsQk9pRWUzYkJFRnVIdVY0UWpaeXM3SzNyLTRJYm52eXRMd0xYOXh1RS1VaS1jSk1CenJJOHRwenp1RVFUbVU?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "De Ceuta a las elecciones, las desinformación en 2026 - EFE Verifica",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IQWdQeUJ1aEF2aXY3RThKYl90OGo3QnRiZkVGYkZpQjI0cVlObXBaQm52WlhFQ0lGbEFIT0piUkFsQk9pRWUzYkJFRnVIdVY0UWpaeXM3SzNyLTRJYm52eXRMd0xYOXh1RS1VaS1jSk1CenJJOHRwenp1RVFUbVU?oc=5",
-     "vremya": "2026-12-29T07:44Z"
     }
    ]
   }
