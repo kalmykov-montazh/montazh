@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-29T11:54Z",
+ "obnovleno": "2026-12-29T12:14Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 9 подходящих из 31 свежих",
-  "RTVE: 14 подходящих из 100 свежих",
-  "El País: 4 подходящих из 15 свежих",
-  "El Mundo: 5 подходящих из 12 свежих",
-  "20minutos: 3 подходящих из 22 свежих",
-  "Europa Press: 2 подходящих из 6 свежих",
+  "EFE: 7 подходящих из 31 свежих",
+  "RTVE: 51 подходящих из 100 свежих",
+  "El País: 3 подходящих из 10 свежих",
+  "El Mundo: 5 подходящих из 11 свежих",
+  "20minutos: 2 подходящих из 15 свежих",
+  "Europa Press: 3 подходящих из 5 свежих",
   "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
@@ -245,6 +245,26 @@
      "zagolovok": "La nueva ministra de Gibraltar advierte al próximo Gobierno: \"No vamos a sentarnos para negociar la soberanía\"",
      "ssylka": "https://www.20minutos.es/andalucia/cadiz/nueva-ministra-principal-gibraltar-se-niega-negociar-con-feijoo-soberania-penon-ni-siquiera-vamos-sentarnos_7078565_0.html",
      "vremya": "2026-12-29T08:09Z"
+    }
+   ]
+  },
+  {
+   "tema": "Vox insiste en el recorte de asignaciones a los grupos pequeños del Congreso: \"No pagamos precios políticos\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-29T12:02Z",
+   "poslednee": "2026-12-29T12:02Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-vox-insiste-recorte-asignaciones-grupos-pequenos-congreso-no-pagamos-precios-politicos-20261229130227.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Vox insiste en el recorte de asignaciones a los grupos pequeños del Congreso: \"No pagamos precios políticos\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-vox-insiste-recorte-asignaciones-grupos-pequenos-congreso-no-pagamos-precios-politicos-20261229130227.html",
+     "vremya": "2026-12-29T12:02Z"
     }
    ]
   },
@@ -601,26 +621,6 @@
      "zagolovok": "Las dos Españas en Nochevieja: una despedirá el año inmersa en lluvias, nieblas y heladas... y la otra con una temperatura de 20 grados",
      "ssylka": "https://www.20minutos.es/nacional/las-dos-espanas-nochevieja-una-despedira-ano-inmersa-lluvias-nieblas-heladas-otra-con-una-temperatura-20-grados_7078396_0.html",
      "vremya": "2026-12-29T06:17Z"
-    }
-   ]
-  },
-  {
-   "tema": "María Corazón relata su paso del paro a fotografiar cadáveres en 'A ver si esto lo aguantas': \"Un muerto puede ser algo bonito\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-29T06:13Z",
-   "poslednee": "2026-12-29T06:13Z",
-   "ssylki": [
-    "https://www.20minutos.es/libros/maria-corazon-relata-su-paso-paro-fotografiar-cadaveres-ver-si-esto-aguantas-un-muerto-puede-ser-algo-bonito_7075494_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "María Corazón relata su paso del paro a fotografiar cadáveres en 'A ver si esto lo aguantas': \"Un muerto puede ser algo bonito\"",
-     "ssylka": "https://www.20minutos.es/libros/maria-corazon-relata-su-paso-paro-fotografiar-cadaveres-ver-si-esto-aguantas-un-muerto-puede-ser-algo-bonito_7075494_0.html",
-     "vremya": "2026-12-29T06:13Z"
     }
    ]
   }
