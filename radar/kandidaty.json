@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-29T14:36Z",
+ "obnovleno": "2026-12-29T14:56Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 26 свежих",
-  "RTVE: 3 подходящих из 76 свежих",
-  "El País: 5 подходящих из 12 свежих",
-  "El Mundo: 6 подходящих из 14 свежих",
-  "20minutos: 5 подходящих из 17 свежих",
+  "EFE: 7 подходящих из 24 свежих",
+  "RTVE: 4 подходящих из 85 свежих",
+  "El País: 4 подходящих из 14 свежих",
+  "El Mundo: 7 подходящих из 13 свежих",
+  "20minutos: 6 подходящих из 21 свежих",
   "Europa Press: 7 подходящих из 8 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -22,37 +22,19 @@
     "Europa Press",
     "RTVE"
    ],
-   "pervoe": "2026-12-29T08:38Z",
+   "pervoe": "2026-12-29T09:24Z",
    "poslednee": "2026-12-29T14:35Z",
    "ssylki": [
-    "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
-    "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
-    "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
     "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
     "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html",
     "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCaG55VzlUUDVfX3BQMlhaamZLYldhVWZQbzhSbDNQa2NJQVNselI4U25YU21sQ0VtVEhNUVUycDBVMGNuS1MzaUt5bHVmbTQ3NkV2bXFmTkxoNHVNWGVENmlWd3dYUWlfSHdvQVZvUTU4R1lneDlyNA?oc=5",
+    "https://www.europapress.es/nacional/noticia-abascal-confirma-rey-apoyo-investidura-feijoo-mantiene-incognita-si-vox-entrara-gobierno-20261229122525.html",
+    "https://www.europapress.es/nacional/noticia-abascal-confirma-rey-apoyo-investidura-feijoo-mantiene-incognita-si-vox-entrara-gobierno-20261229122525.html",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCaG55VzlUUDVfX3BQMlhaamZLYldhVWZQbzhSbDNQa2NJQVNselI4U25YU21sQ0VtVEhNUVUycDBVMGNuS1MzaUt5bHVmbTQ3NkV2bXFmTkxoNHVNWGVENmlWd3dYUWlfSHdvQVZvUTU4R1lneDlyNA?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Abascal abre la última jornada de contactos con el rey Felipe VI, de la que Feijóo saldrá como candidato a la investidura",
-     "ssylka": "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
-     "vremya": "2026-12-29T08:38Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El rey recibe a Abascal en la última jornada de contactos, de la que Feijóo saldrá como candidato a la investidura",
-     "ssylka": "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
-     "vremya": "2026-12-29T08:38Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Ronda de consultas con el rey, en directo | Abascal abre la última jornada de contactos con el rey Felipe VI, de la que Feijóo saldrá como candidato a la investidura",
-     "ssylka": "https://www.20minutos.es/nacional/directo-ronda-contactos-rey-felipe-vi-partidos-politicos-abascal-feijoo-armengol_7078583_6.html",
-     "vremya": "2026-12-29T08:38Z"
-    },
     {
      "izd": "El País",
      "zagolovok": "Última hora de la actualidad política, en directo | Santiago Abascal se reúne con Felipe VI para comunicarle que apoyará la investidura de Feijóo",
@@ -174,6 +156,12 @@
      "vremya": "2026-12-29T13:35Z"
     },
     {
+     "izd": "Europa Press",
+     "zagolovok": "El Rey propone a Feijóo que se someta al debate de investidura para ser designado presidente del Gobierno",
+     "ssylka": "https://www.europapress.es/nacional/noticia-rey-propone-feijoo-candidato-investidura-ser-designado-presidente-gobierno-20261229143515.html",
+     "vremya": "2026-12-29T13:35Z"
+    },
+    {
      "izd": "El Mundo",
      "zagolovok": "La presidenta del Congreso anuncia la designación de Feijóo como candidato a la investidura aún sin fecha de celebración pero \"cuanto antes\"",
      "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b33b269fdddff34458b4585.html",
@@ -200,7 +188,7 @@
    ]
   },
   {
-   "tema": "Última hora de la actualidad política, en directo | Feijóo intentará cerrar un acuerdo con Vox para presentarse a la investidura la semana del 11 de enero",
+   "tema": "Feijóo asegura que su \"prioridad\" es que Vox esté en el Gobierno - RTVE.es",
    "izdaniy": 4,
    "izdaniya": [
     "EFE",
@@ -209,7 +197,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-29T13:44Z",
-   "poslednee": "2026-12-29T14:33Z",
+   "poslednee": "2026-12-29T14:38Z",
    "ssylki": [
     "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
@@ -217,7 +205,8 @@
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYXRPby03UGVzOENqb3E0cGo0YjEwMFVrMGN3MTdCcWVUWlgyS09FSGJHeTlrekJSX2xJT0VfUGlzSzNua2VLT3VyN0ZueE1tVEVsc3ZmTHhEekF1VjJ5azAtVWtzdlQ4aDBOVGNtQTBvMUdBdGo3SGpOOXh4NjNSOVhUTFN1VUU?oc=5",
     "https://www.elmundo.es/espana/2026/12/29/6b33bbaee85ece254e8b4578.html",
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdmFEV0pPSFl3aXJHeFI2bHRRbW5kTXYzSmJPM3pCT0NzdTUzaXBZNy13LVdmQ1YwZ1ZjRUdVXzNtSWxLVzgtNGhJcy1VVUstQzYwRHBaX0E2QXlEbl9ldjE1a2NNazJFaG1EYmw4YkR6aFk3R1VFSXBQZ2QtZS13UUdlSVFRQQ?oc=5",
-    "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html"
+    "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1U0QUR3Y1pWdE4xRDU4REZGR2oyTUMxMGVxX2ZUSko4X2pRMUZaWnRJQ0NQemw3bGRmc1NDWkpSckZzelNIUU5jTkdvWlZUaXZKWXgzajVDTGlYdGNJaWpUSmgtZ1FfVzRoNjJhd21DNXpCWXhfeENVVjZzdmpxR0hsZlE5aERDRkgyMEZUcnNYSFl2QXpyVWpXXzZ0YXU1cHBwRGZNV0xpMVFuaGRDRV9lZzRnODY1TFdUSlJwM2o?oc=5"
    ],
    "zametki": [
     {
@@ -261,6 +250,12 @@
      "zagolovok": "Última hora de la actualidad política, en directo | Feijóo intentará cerrar un acuerdo con Vox para presentarse a la investidura la semana del 11 de enero",
      "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
      "vremya": "2026-12-29T14:33Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Feijóo asegura que su \"prioridad\" es que Vox esté en el Gobierno - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1U0QUR3Y1pWdE4xRDU4REZGR2oyTUMxMGVxX2ZUSko4X2pRMUZaWnRJQ0NQemw3bGRmc1NDWkpSckZzelNIUU5jTkdvWlZUaXZKWXgzajVDTGlYdGNJaWpUSmgtZ1FfVzRoNjJhd21DNXpCWXhfeENVVjZzdmpxR0hsZlE5aERDRkgyMEZUcnNYSFl2QXpyVWpXXzZ0YXU1cHBwRGZNV0xpMVFuaGRDRV9lZzRnODY1TFdUSlJwM2o?oc=5",
+     "vremya": "2026-12-29T14:38Z"
     }
    ]
   },
@@ -301,35 +296,49 @@
    ]
   },
   {
+   "tema": "Consumo amplía la alerta sobre semillas tóxicas a 20 marcas de sazonadores con pimientas - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "EFE"
+   ],
+   "pervoe": "2026-12-29T14:38Z",
+   "poslednee": "2026-12-29T14:45Z",
+   "ssylki": [
+    "https://www.20minutos.es/salud/consumo-amplia-alerta-sobre-semillas-altamente-toxicas-20-marcas-sazonadores-con-pimientas_7078779_0.html",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTGEtblhvOExmRHhGVXR4ZUdwRkwwaWx2QnJ5aVFEYi1ab3Z0QlNzZkRZM1RlNGMxdlc3WVJXeHpjNmpzQnp1VUdrVWNJU2tUdmpzcUhZcldjYmlpeG1KRlA1OTA4OWt4SldxX3VZUlZtQXFTWWVWeGtNdDFMWmlRNExB?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Consumo amplía la alerta sobre semillas altamente tóxicas a 20 marcas de sazonadores con pimientas",
+     "ssylka": "https://www.20minutos.es/salud/consumo-amplia-alerta-sobre-semillas-altamente-toxicas-20-marcas-sazonadores-con-pimientas_7078779_0.html",
+     "vremya": "2026-12-29T14:38Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Consumo amplía la alerta sobre semillas tóxicas a 20 marcas de sazonadores con pimientas - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTGEtblhvOExmRHhGVXR4ZUdwRkwwaWx2QnJ5aVFEYi1ab3Z0QlNzZkRZM1RlNGMxdlc3WVJXeHpjNmpzQnp1VUdrVWNJU2tUdmpzcUhZcldjYmlpeG1KRlA1OTA4OWt4SldxX3VZUlZtQXFTWWVWeGtNdDFMWmlRNExB?oc=5",
+     "vremya": "2026-12-29T14:45Z"
+    }
+   ]
+  },
+  {
    "tema": "El euríbor cierra diciembre en el 3,33 % provisional, máximo desde julio de 2024 - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
     "20minutos",
     "EFE"
    ],
-   "pervoe": "2026-12-29T08:51Z",
+   "pervoe": "2026-12-29T10:50Z",
    "poslednee": "2026-12-29T11:45Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUHozOHcxTUJlVlNzakxFWGF0Yk52X0xKVkFrY1pvZkNrQTJmazNDd0NENWRJMk95T0ZoQ0pXTi1DMVJwVFVhaXJXS0VuLU1RNndBYUFQQm4tWHJ1OTZBMkJiRTJxZWpIUEdQUmMyYkNZR0xuT2g3U3ptR1VWSEhFRE1fRlh4N3Vyd25MTEZn?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTWkNxaDdLUXFLRFI4OEZEWHJvMlBEbmJWYUpXeUIydzFrcEd4LXNLT0hBNnhpZHlRb2tJRWxGVi1ZRW10RTlkQW12VmhvQ3l2TEF0OTRNR1JiSDlKYy1qUDA0TmtxQmw0Y2pMbEpQc0drbUdlWG5MLXZteWc5c28?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MWk1sa2U0TXZBel84dDJpd2dXWjhyUE15ZGVvSzEyejJvLVJDRmNRNDU5N0J0RnZBVi1vMnRUanoxSGJFZU0tdXREejh5UWk5Q2ZIdTQ1LWhmZE90VXZSbUNWUWY?oc=5",
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZFlNbUVKZVY1bHhzZE55VW1STVB6M2dqdEpLWUNZUFhwaDV4YkFJSWdubTN3VExoNFQ0U2NLMXk5TFdXUEQ5V194dXlNNVB5Yy1VYmNabnY5X3Jxbl81Mk5fYkNncVlNR1ZndVU4NllrbEhNVnROUUZUR2FPcUExd3ZpWEEtczJ1ZVJZYlJOdy1lWVl2UW9xdEsxTkNUSVNncW53b29TUFJkMmlKbDJLSFFVYmZhdXhlX21UYTBwTXpsUlBwX3BIc2tR?oc=5",
     "https://www.20minutos.es/lainformacion/economia-y-finanzas/pension-media-los-nuevos-jubilados-se-dispara-un-13-ultima-decada-hasta-los-1-620-euros_7078649_0.html",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vWV9ZVmkzcFVfX25TQVNzS1ZaUUY0d2pZXzJCUkVScG9qbTdDLXpQRTBhOVpEOTJHODFja3Y0SmZjeVU3NndXbnY5TmZQa3c2Skpxb21DRm1iNnhaclJCNXNreUJLM3ZCZHR2VWt3?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La nómina de las pensiones supera los 14.610 millones en diciembre, un 6,26 % más - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUHozOHcxTUJlVlNzakxFWGF0Yk52X0xKVkFrY1pvZkNrQTJmazNDd0NENWRJMk95T0ZoQ0pXTi1DMVJwVFVhaXJXS0VuLU1RNndBYUFQQm4tWHJ1OTZBMkJiRTJxZWpIUEdQUmMyYkNZR0xuT2g3U3ptR1VWSEhFRE1fRlh4N3Vyd25MTEZn?oc=5",
-     "vremya": "2026-12-29T08:51Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El futuro del trabajo y las pensiones, nuevo episodio del pódcast Finanzas con EFE - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTWkNxaDdLUXFLRFI4OEZEWHJvMlBEbmJWYUpXeUIydzFrcEd4LXNLT0hBNnhpZHlRb2tJRWxGVi1ZRW10RTlkQW12VmhvQ3l2TEF0OTRNR1JiSDlKYy1qUDA0TmtxQmw0Y2pMbEpQc0drbUdlWG5MLXZteWc5c28?oc=5",
-     "vremya": "2026-12-29T10:07Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "La pensión media en Euskadi alcanza los 1.691 euros en diciembre, 312 más que en España - EFE - Agencia de noticias",
@@ -353,6 +362,26 @@
      "zagolovok": "El euríbor cierra diciembre en el 3,33 % provisional, máximo desde julio de 2024 - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vWV9ZVmkzcFVfX25TQVNzS1ZaUUY0d2pZXzJCUkVScG9qbTdDLXpQRTBhOVpEOTJHODFja3Y0SmZjeVU3NndXbnY5TmZQa3c2Skpxb21DRm1iNnhaclJCNXNreUJLM3ZCZHR2VWt3?oc=5",
      "vremya": "2026-12-29T11:45Z"
+    }
+   ]
+  },
+  {
+   "tema": "Cayetano González Hermosilla: \"Feijóo tiene que prepararse. Si los herederos de ETA llegan al gobierno del País Vasco y de Navarra llevarán hasta el final sus objetivos...\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-29T14:27Z",
+   "poslednee": "2026-12-29T14:27Z",
+   "ssylki": [
+    "https://www.elmundo.es/cronica/2026/12/29/6b2cb295e9cf4a115b8b4572.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Cayetano González Hermosilla: \"Feijóo tiene que prepararse. Si los herederos de ETA llegan al gobierno del País Vasco y de Navarra llevarán hasta el final sus objetivos...\"",
+     "ssylka": "https://www.elmundo.es/cronica/2026/12/29/6b2cb295e9cf4a115b8b4572.html",
+     "vremya": "2026-12-29T14:27Z"
     }
    ]
   },
@@ -734,6 +763,26 @@
      "zagolovok": "El arte que no pidió permiso. Arte urbano en Zaragoza - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYUJKUGNSOU5GbTJRRmJIdklCb2YyR0JXWUlMeGJvb1pvWVVLcFgyUllqV09Hb0trTlVubW5uT0FtM2xVdnJmTDd5RnRQZWdxWEtOMGVEVl9NbnJKcVdqWWdmbjk5Rko1bXo2WVk3QWVwR245a1p0Uk9KUlFGVFdDSWhEYnZCWlB0UlM4aUFUNlFFcEpWblJrblpZQl84UVU?oc=5",
      "vremya": "2026-12-29T10:09Z"
+    }
+   ]
+  },
+  {
+   "tema": "El futuro del trabajo y las pensiones, nuevo episodio del pódcast Finanzas con EFE - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-29T10:07Z",
+   "poslednee": "2026-12-29T10:07Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTWkNxaDdLUXFLRFI4OEZEWHJvMlBEbmJWYUpXeUIydzFrcEd4LXNLT0hBNnhpZHlRb2tJRWxGVi1ZRW10RTlkQW12VmhvQ3l2TEF0OTRNR1JiSDlKYy1qUDA0TmtxQmw0Y2pMbEpQc0drbUdlWG5MLXZteWc5c28?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El futuro del trabajo y las pensiones, nuevo episodio del pódcast Finanzas con EFE - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTWkNxaDdLUXFLRFI4OEZEWHJvMlBEbmJWYUpXeUIydzFrcEd4LXNLT0hBNnhpZHlRb2tJRWxGVi1ZRW10RTlkQW12VmhvQ3l2TEF0OTRNR1JiSDlKYy1qUDA0TmtxQmw0Y2pMbEpQc0drbUdlWG5MLXZteWc5c28?oc=5",
+     "vremya": "2026-12-29T10:07Z"
     }
    ]
   },
