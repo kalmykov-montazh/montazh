@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-29T13:56Z",
+ "obnovleno": "2026-12-29T14:16Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 23 свежих",
-  "RTVE: 2 подходящих из 95 свежих",
-  "El País: 4 подходящих из 9 свежих",
-  "El Mundo: 6 подходящих из 13 свежих",
-  "20minutos: 3 подходящих из 26 свежих",
-  "Europa Press: 6 подходящих из 9 свежих",
+  "EFE: 4 подходящих из 24 свежих",
+  "RTVE: 2 подходящих из 78 свежих",
+  "El País: 5 подходящих из 10 свежих",
+  "El Mundo: 6 подходящих из 14 свежих",
+  "20minutos: 6 подходящих из 22 свежих",
+  "Europa Press: 7 подходящих из 10 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -212,6 +212,41 @@
    ]
   },
   {
+   "tema": "Última hora de la actualidad política, en directo | Feijóo intentará someterse a una sesión de investidura en la semana del 11 de enero",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El País",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-29T13:44Z",
+   "poslednee": "2026-12-29T14:14Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
+    "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Rey encarga la investidura a Alberto Núñez Feijóo",
+     "ssylka": "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
+     "vremya": "2026-12-29T13:44Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Ronda de consultas de investidura con el rey, en directo: El rey encarga formar Gobierno a Feijóo - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
+     "vremya": "2026-12-29T13:55Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Última hora de la actualidad política, en directo | Feijóo intentará someterse a una sesión de investidura en la semana del 11 de enero",
+     "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "vremya": "2026-12-29T14:14Z"
+    }
+   ]
+  },
+  {
    "tema": "El euríbor cierra diciembre en el 3,33 % provisional, máximo desde julio de 2024 - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
@@ -268,22 +303,62 @@
    ]
   },
   {
-   "tema": "El Rey encarga la investidura a Alberto Núñez Feijóo",
+   "tema": "Vivas eleva a 150.000 las personas que entraron en Ceuta en julio y espera que el futuro Gobierno agilice expedientes",
    "izdaniy": 1,
    "izdaniya": [
-    "El País"
+    "Europa Press"
    ],
-   "pervoe": "2026-12-29T13:44Z",
-   "poslednee": "2026-12-29T13:44Z",
+   "pervoe": "2026-12-29T13:59Z",
+   "poslednee": "2026-12-29T13:59Z",
    "ssylki": [
-    "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html"
+    "https://www.europapress.es/nacional/noticia-vivas-eleva-150000-personas-entraron-ceuta-julio-espera-futuro-gobierno-agilice-expedientes-20261229145907.html"
    ],
    "zametki": [
     {
-     "izd": "El País",
-     "zagolovok": "El Rey encarga la investidura a Alberto Núñez Feijóo",
-     "ssylka": "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
-     "vremya": "2026-12-29T13:44Z"
+     "izd": "Europa Press",
+     "zagolovok": "Vivas eleva a 150.000 las personas que entraron en Ceuta en julio y espera que el futuro Gobierno agilice expedientes",
+     "ssylka": "https://www.europapress.es/nacional/noticia-vivas-eleva-150000-personas-entraron-ceuta-julio-espera-futuro-gobierno-agilice-expedientes-20261229145907.html",
+     "vremya": "2026-12-29T13:59Z"
+    }
+   ]
+  },
+  {
+   "tema": "La serie revelación de 2026 pone en alerta a sus fans: la temporada 2 llegará, pero habrá que esperar más",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-29T13:46Z",
+   "poslednee": "2026-12-29T13:46Z",
+   "ssylki": [
+    "https://www.20minutos.es/cinemania/series/serie-revelacion-2026-pone-alerta-sus-fans-temporada-2-llegara-pero-habra-que-esperar-mas-previsto_7078323_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La serie revelación de 2026 pone en alerta a sus fans: la temporada 2 llegará, pero habrá que esperar más",
+     "ssylka": "https://www.20minutos.es/cinemania/series/serie-revelacion-2026-pone-alerta-sus-fans-temporada-2-llegara-pero-habra-que-esperar-mas-previsto_7078323_0.html",
+     "vremya": "2026-12-29T13:46Z"
+    }
+   ]
+  },
+  {
+   "tema": "Gonzalo Bernardos compara las pensiones de España y Alemania: \"Aquí se cobra el 83% del sueldo y allí...\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-29T13:35Z",
+   "poslednee": "2026-12-29T13:35Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/gonzalo-bernardos-economista-compara-las-pensiones-espana-alemania-aqui-se-cobra-83-ultimo-sueldo-alli-49_7078751_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Gonzalo Bernardos compara las pensiones de España y Alemania: \"Aquí se cobra el 83% del sueldo y allí...\"",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gonzalo-bernardos-economista-compara-las-pensiones-espana-alemania-aqui-se-cobra-83-ultimo-sueldo-alli-49_7078751_0.html",
+     "vremya": "2026-12-29T13:35Z"
     }
    ]
   },
@@ -311,6 +386,26 @@
      "zagolovok": "El PSOE confía en poder \"negociar\" con el PP para frenar el recorte de la asignación a los grupos pequeños del Congreso",
      "ssylka": "https://www.europapress.es/nacional/noticia-psoe-confia-poder-negociar-pp-frenar-recorte-asignacion-grupos-pequenos-congreso-20261229142806.html",
      "vremya": "2026-12-29T13:28Z"
+    }
+   ]
+  },
+  {
+   "tema": "Seis heridos, dos de ellos menores, en el incendio de una vivienda en Platja d'Aro",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-29T13:15Z",
+   "poslednee": "2026-12-29T13:15Z",
+   "ssylki": [
+    "https://www.20minutos.es/cataluna/girona/seis-heridos-dos-ellos-menores-incendio-una-vivienda-platja-d-aro_7078749_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Seis heridos, dos de ellos menores, en el incendio de una vivienda en Platja d'Aro",
+     "ssylka": "https://www.20minutos.es/cataluna/girona/seis-heridos-dos-ellos-menores-incendio-una-vivienda-platja-d-aro_7078749_0.html",
+     "vremya": "2026-12-29T13:15Z"
     }
    ]
   },
@@ -645,73 +740,6 @@
      "zagolovok": "El Círculo de Economía pone deberes al nuevo Gobierno: compromiso europeo, reforma de la financiación autonómica y no usar la inmigración como arma política",
      "ssylka": "https://www.elmundo.es/cataluna/2026/12/29/6b337279fc6c83c8798b456e.html",
      "vremya": "2026-12-29T09:40Z"
-    }
-   ]
-  },
-  {
-   "tema": "La vivienda sigue sin dar tregua con una subida media del 14,5% en 2026",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-29T08:15Z",
-   "poslednee": "2026-12-29T08:15Z",
-   "ssylki": [
-    "https://elpais.com/economia/vivienda/2026-12-29/la-vivienda-sigue-sin-dar-tregua-con-una-subida-media-del-145-en-2026.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "La vivienda sigue sin dar tregua con una subida media del 14,5% en 2026",
-     "ssylka": "https://elpais.com/economia/vivienda/2026-12-29/la-vivienda-sigue-sin-dar-tregua-con-una-subida-media-del-145-en-2026.html",
-     "vremya": "2026-12-29T08:15Z"
-    }
-   ]
-  },
-  {
-   "tema": "La nueva ministra de Gibraltar advierte al próximo Gobierno: \"No vamos a sentarnos para negociar la soberanía\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-29T08:09Z",
-   "poslednee": "2026-12-29T08:09Z",
-   "ssylki": [
-    "https://www.20minutos.es/andalucia/cadiz/nueva-ministra-principal-gibraltar-se-niega-negociar-con-feijoo-soberania-penon-ni-siquiera-vamos-sentarnos_7078565_0.html",
-    "https://www.20minutos.es/andalucia/cadiz/nueva-ministra-principal-gibraltar-se-niega-negociar-con-feijoo-soberania-penon-ni-siquiera-vamos-sentarnos_7078565_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La nueva ministra principal de Gibraltar advierte al próximo Gobierno español: \"No vamos a sentarnos para negociar la soberanía\"",
-     "ssylka": "https://www.20minutos.es/andalucia/cadiz/nueva-ministra-principal-gibraltar-se-niega-negociar-con-feijoo-soberania-penon-ni-siquiera-vamos-sentarnos_7078565_0.html",
-     "vremya": "2026-12-29T08:09Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La nueva ministra de Gibraltar advierte al próximo Gobierno: \"No vamos a sentarnos para negociar la soberanía\"",
-     "ssylka": "https://www.20minutos.es/andalucia/cadiz/nueva-ministra-principal-gibraltar-se-niega-negociar-con-feijoo-soberania-penon-ni-siquiera-vamos-sentarnos_7078565_0.html",
-     "vremya": "2026-12-29T08:09Z"
-    }
-   ]
-  },
-  {
-   "tema": "Díaz-Canel niega conversaciones con Estados Unidos tras los ataques contra Cuba: \"No dialogamos bajo presión\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-29T08:02Z",
-   "poslednee": "2026-12-29T08:02Z",
-   "ssylki": [
-    "https://www.20minutos.es/internacional/diaz-canel-niega-conversaciones-con-estados-unidos-tras-los-ataques-contra-cuba-no-dialogamos-bajo-presion_7078571_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Díaz-Canel niega conversaciones con Estados Unidos tras los ataques contra Cuba: \"No dialogamos bajo presión\"",
-     "ssylka": "https://www.20minutos.es/internacional/diaz-canel-niega-conversaciones-con-estados-unidos-tras-los-ataques-contra-cuba-no-dialogamos-bajo-presion_7078571_0.html",
-     "vremya": "2026-12-29T08:02Z"
     }
    ]
   }
