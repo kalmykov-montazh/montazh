@@ -808,6 +808,10 @@ def schedule(key, s):
                 e['posts'][p] = {'status': 'нет аккаунта'}; continue
             if (e['posts'].get(p) or {}).get('status') == 'ошибка':
                 continue
+            if p == 'threads' and _otel_vmesto(name, v['date'], s):   # «вышел» — чтобы папка ушла в «Опубликованные»
+                e['posts'][p] = {'status': 'вышел', 'propusk': 'вместо него пост про отель'}
+                log(f"BLOTATO threads — {name}: не ставлю, вместо него сегодня пост про отель")
+                continue
             ptext = read_pack(folder, raw=True) if p == 'youtube' else text   # YouTube — упаковка как есть, со строкой про полное видео (решение 25.10.2026)
             if p == 'instagram':
                 ptext = _ig_tags(ptext)
@@ -872,13 +876,25 @@ def _duration(path):
         return None
     return None
 
+# 29.12.2026 (решение Евгения): вторник и пятница — пост «один отель, две цены» (ставит otel.yml) ВМЕСТО одного видео
+OTEL_START = '2027-01-01'
+OTEL_HIT = re.compile(r'внж|гражданств|прописк|налог|залог|пенси|защит|хит', re.I)   # сильные темы не пропускаем
+def _otel_den(date):
+    return date >= OTEL_START and datetime.date.fromisoformat(date).weekday() in (1, 4)
+
+def _otel_vmesto(name, date, s):
+    """Threads: в день отеля один ролик без сильной темы не ставим. True — пропустить этот."""
+    if not _otel_den(date) or OTEL_HIT.search(name):
+        return False
+    return not any(isinstance(v, dict) and str(v.get('fb', ''))[:10] == date and (v.get('posts') or {}).get('threads', {}).get('propusk') for v in s.values())
+
 def _x_per_day(date, start=None, plan=None):
     start, plan = start or X_START, plan or X_PLAN
     if date < start:
         return 0
     for until, n in plan:
         if date <= until:
-            return n
+            return n - 1 if n > 1 and _otel_den(date) else n
     return 0
 
 def _x_text(pack, folder, limit=None):
@@ -1069,6 +1085,8 @@ def schedule_li(key, s):
         if date < LI_DAILY and datetime.date.fromisoformat(date).weekday() not in LI_DAYS:
             continue
         per_day = 2 if date >= LI_TWO else LI_PER_DAY
+        if per_day > 1 and _otel_den(date):
+            per_day -= 1
         items.sort()
         first = datetime.datetime.fromisoformat(f"{date} {items[0][0]}")
         if len(items) < 4 and now < first - datetime.timedelta(hours=3):   # 4 ролика в день с 27.10.2026

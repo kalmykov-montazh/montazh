@@ -388,6 +388,11 @@ for _ox in ({'status': 'идёт'}, {'id': '1', 'status': 'ошибка'}, {'sta
     if _ov.pora(_oj, 'threads', {'2027-01-05': {'threads': _ox}}, _ot): bad.append(f'отель: будет дубль при {_ox}')
 _oc = _ov.cel('tiktok', _oj)
 if not (_oc['autoAddMusic'] and _oc['isYourBrand'] and _ov.KART['tiktok'] == ['tt1', 'tt2', 'tt3']): bad.append('отель: TikTok без музыки, пометки рекламы или 3 картинок')
+_bs = (ROOT / 'robot/blotato.py').read_text('utf-8'); _bn = {'re': re, 'datetime': _odt, 'X_START': '2026-01-01', 'X_PLAN': [('9999', 4)]}
+exec(_bs[_bs.index("OTEL_START = "):_bs.index('def _x_text(')], _bn)
+_bd = {'01 Цены': {'fb': '2027-01-05 10:00', 'posts': {'threads': {'status': 'вышел', 'propusk': 'x'}}}}
+if (_bn['_x_per_day']('2027-01-05'), _bn['_x_per_day']('2027-01-06')) != (3, 4) or not _bn['_otel_vmesto']('02 Пляж', '2027-01-05', {}) or _bn['_otel_vmesto']('02 Пляж', '2027-01-05', _bd) or _bn['_otel_vmesto']('03 ВНЖ', '2027-01-05', {}) or _bn['_otel_vmesto']('02 Пляж', '2027-01-06', {}):
+    bad.append('blotato: в день отеля пропускаем не одно видео')
 for _of in ('index.html', 'ua.html'):
     if '/otel/polosa.js' not in (ROOT / 'sait' / _of).read_text('utf-8'): bad.append(f'{_of}: пропала полоска «Отели из моих постов»')
 print('файлов проверено:', len(files))
