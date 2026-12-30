@@ -16,6 +16,6 @@ if ($g('k') === 'hotel') {
 } elseif ($g('k') === 'avia') {
   $u = isset($A[$z], $A[$d]) && $z !== $d ? '/flights/journeys?' . http_build_query($c + ['adults' => 1, 'children' => 0, 'infants' => 0, 'maxStops' => -1, 'tripType' => 'round-trip',
     'outOrigin' => $z, 'outOriginName' => $A[$z], 'outDestination' => $d, 'outDestinationName' => $A[$d], 'outDate' => $d1,
-    'inOrigin' => $d, 'inOriginName' => $A[$d], 'inDestination' => $z, 'inDestinationName' => $A[$z], 'inDate' => $d2]) : '/flights?' . http_build_query($c);
+    'inOrigin' => $d, 'inOriginName' => $A[$d], 'inDestination' => $z, 'inDestinationName' => $A[$z], 'inDate' => $d2]) : '/flights?' . http_build_query($c + ['outOrigin' => 'KRK', 'outOriginName' => 'Krakow']); // без цього форма ставить звідки Валенсію
 } else { http_response_code(404); exit('Not found'); }
 header('Cache-Control: no-store'); header('X-Robots-Tag: noindex, nofollow'); header('Location: ' . $B . $u, true, 302);
