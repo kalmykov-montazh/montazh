@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parent; SITE = ROOT.parent / 'sait'; sys.path.in
 SHARE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M8 7l4-4 4 4"/><path d="M7 10H5v11h14V10h-2"/></svg>'
 PLUS = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M12 8v8M8 12h8"/></svg>'
 DOTS = '<svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg>'
+DOWN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M6 14l6 6 6-6"/></svg>'
 KG = '<img src="/icon-192.png" alt="" width="44" height="44">'
 T = {
  'ru': dict(f='index.html', lang='ru', man='/manifest.webmanifest', can='/prilozhenie/',
@@ -16,7 +17,8 @@ T = {
   ins_h='Вы открыли страницу внутри другого приложения', ins_p='Отсюда значок может не поставиться. Откройте эту страницу в Chrome на Android или в Safari на iPhone', ins_a='Открыть в Chrome', ins_c='Скопировать ссылку', ins_ok='Скопировал, вставьте в Safari',
   a='Android', i='iPhone', btn='Поставить на телефон', done='Готово, значок KG уже на экране телефона',
   A=[(KG, 'Откройте эту страницу в Chrome', 'Нажмите жёлтую кнопку «Поставить на телефон». Если она здесь есть, больше ничего делать не нужно'),
-     (DOTS, 'Кнопки нет? Нажмите три точки', 'Они справа вверху в Chrome. Выберите «Установить приложение» или «Добавить на главный экран»'),
+     (DOTS, 'Кнопки нет? Нажмите три точки', 'Они в самом верху экрана справа', 'tri-tochki', 341),
+     (DOWN, 'Пролистайте меню вниз', 'Ниже строки «Перевести» будет «Добавить на главный экран» или «Установить приложение», нажмите туда. «Поделиться» и «Отправить на своё устройство» не подходят, они только пересылают ссылку', 'vniz', 407),
      (PLUS, 'Подтвердите', 'Нажмите «Установить». Значок KG появится рядом с остальными приложениями')],
   I=[(SHARE, 'Откройте эту страницу в Safari и нажмите «Поделиться»', 'Это квадрат со стрелкой вверх. Если его не видно, сначала нажмите три точки внизу экрана'),
      (PLUS, 'Выберите «На экран “Домой”»', 'Пролистайте список вниз, этот пункт ниже. Если его нет, нажмите «Ещё»'),
@@ -33,7 +35,8 @@ T = {
   ins_h='Ви відкрили сторінку всередині іншого застосунку', ins_p='Звідси значок може не поставитися. Відкрийте цю сторінку в Chrome на Android або в Safari на iPhone', ins_a='Відкрити в Chrome', ins_c='Скопіювати посилання', ins_ok='Скопійовано, вставте в Safari',
   a='Android', i='iPhone', btn='Поставити на телефон', done='Готово, значок KG уже на екрані телефона',
   A=[(KG, 'Відкрийте цю сторінку в Chrome', 'Натисніть жовту кнопку «Поставити на телефон». Якщо вона тут є, більше нічого робити не потрібно'),
-     (DOTS, 'Кнопки немає? Натисніть три крапки', 'Вони праворуч угорі в Chrome. Виберіть «Встановити додаток» або «Додати на головний екран»'),
+     (DOTS, 'Кнопки немає? Натисніть три крапки', 'Вони на самому верху екрана праворуч', 'tri-tochki', 341),
+     (DOWN, 'Прогорніть меню вниз', 'Нижче рядка «Перекласти» буде «Додати на головний екран» або «Встановити додаток», натисніть туди. «Поділитися» і «Надіслати на свій пристрій» не підходять, вони лише пересилають посилання', 'vniz', 407),
      (PLUS, 'Підтвердьте', 'Натисніть «Встановити». Значок KG з’явиться поруч з іншими застосунками')],
   I=[(SHARE, 'Відкрийте цю сторінку в Safari і натисніть «Поширити»', 'Це квадрат зі стрілкою вгору. Якщо його не видно, спочатку натисніть три крапки внизу екрана'),
      (PLUS, 'Виберіть «На початковий екран»', 'Прогорніть список униз, цей пункт нижче. Якщо його немає, натисніть «Більше»'),
@@ -54,7 +57,7 @@ CSS = '''<style id="pr-css">
 .pr-t{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:18px}.pr .pr-t button{background:#F5EEE0}.pr .pr-t button[aria-selected=true]{background:#2B2622;color:#fff}
 .pr-st{list-style:none;margin:0;padding:0;counter-reset:s}.pr-st li{display:grid;grid-template-columns:64px 1fr;gap:16px;align-items:start;padding:14px 0;border-top:1px solid #EFE6D6;counter-increment:s}.pr-st li:first-child{border-top:0}
 .pr-st i{position:relative;width:64px;height:64px;border-radius:16px;background:#F5EEE0;display:grid;place-items:center}.pr-st i svg{width:34px;height:34px}.pr-st i img{border-radius:10px}.pr-st i::before{content:counter(s);position:absolute;left:-6px;top:-6px;width:26px;height:26px;border-radius:50%;background:#F6C34A;font:800 14px/26px Inter,sans-serif;text-align:center}
-.pr-st b{display:block;font-size:18px;line-height:1.3;margin-bottom:3px}.pr-m{font-weight:700;margin-top:12px!important}.pr-n button{margin-top:14px}.pr details{border-top:1px solid #EFE6D6;padding:12px 0}.pr details:first-of-type{border-top:0}.pr summary{font-weight:700;cursor:pointer}.pr details p{margin-top:6px}
+.pr-st b{display:block;font-size:18px;line-height:1.3;margin-bottom:3px}.pr-sk{display:block;width:100%;max-width:420px;height:auto;margin-top:10px;border:1px solid #DCCFB6;border-radius:14px}.pr-m{font-weight:700;margin-top:12px!important}.pr-n button{margin-top:14px}.pr details{border-top:1px solid #EFE6D6;padding:12px 0}.pr details:first-of-type{border-top:0}.pr summary{font-weight:700;cursor:pointer}.pr details p{margin-top:6px}
 @media(max-width:600px){.pr-top{padding:16px;gap:14px;align-items:flex-start}.pr-top>img{width:64px;height:64px;border-radius:16px}.pr h1{font-size:25px}.pr{padding-left:10px;padding-right:10px}.pr-c{padding:16px}}
 </style>'''
 JS = '''<script>(function(){var D=document,$=function(i){return D.getElementById(i)},U=navigator.userAgent||'',ios=/iPhone|iPad|iPod/.test(U)||(/Macintosh/.test(U)&&navigator.maxTouchPoints>1),
@@ -73,7 +76,7 @@ addEventListener('load',function(){bip();var P=window.kgPush;if(!P)return vid('n
 on.onclick=function(){on.disabled=true;P.on().then(vid,function(){vid('off');m.textContent=m.dataset.err}).then(function(){on.disabled=false})};off.onclick=function(){P.off().then(vid)}})})()</script>'''
 
 
-def shagi(x): return '<ol class="pr-st">' + ''.join(f'<li><i>{i}</i><div><b>{b}</b><p>{p}</p></div></li>' for i, b, p in x) + '</ol>'
+def shagi(x): return '<ol class="pr-st">' + ''.join(f'<li><i>{i}</i><div><b>{b}</b><p>{p}</p>' + (f'<img class="pr-sk" src="/prilozhenie/img/{k[0]}.webp" alt="" width="720" height="{k[1]}" loading="lazy">' if k else '') + '</div></li>' for i, b, p, *k in x) + '</ol>'
 
 
 def stranica(t):
