@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-30T18:16Z",
+ "obnovleno": "2026-12-30T18:36Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 20 свежих",
-  "RTVE: 4 подходящих из 86 свежих",
-  "El País: 0 подходящих из 6 свежих",
-  "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 2 подходящих из 27 свежих",
+  "EFE: 5 подходящих из 19 свежих",
+  "RTVE: 5 подходящих из 82 свежих",
+  "El País: 0 подходящих из 5 свежих",
+  "El Mundo: 0 подходящих из 9 свежих",
+  "20minutos: 2 подходящих из 22 свежих",
   "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "⛓Detenido el presunto hacker del ciberataque a la DGT. - RTVE Stories",
+   "tema": "🚨 ¡Cae el presunto hacker que puso en jaque a la DGT! - RTVE Stories",
    "izdaniy": 4,
    "izdaniya": [
     "El Mundo",
@@ -21,12 +21,13 @@
     "RTVE"
    ],
    "pervoe": "2026-12-30T12:40Z",
-   "poslednee": "2026-12-30T15:39Z",
+   "poslednee": "2026-12-30T18:23Z",
    "ssylki": [
     "https://www.europapress.es/catalunya/noticia-prision-provisional-joven-detenido-presunto-autor-ciberataque-dgt-20261230134039.html",
     "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html",
     "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2JUN0JFeFR0SUpNSWVKZ2l6SFV4MWdMVFdCYTdGeFdURnE3NFhwZ3RjSXRwQXFnTGVzMnBYSV8xYlNSeHhkRl9ueUJLZU1WRENBUlpjbmctRUgzaHQzSi03UGxHSGszZVJVNnR6Ml9OTkJCZFlMWHdLb2FNa05FcWxXbS1VX2Zn?oc=5"
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2JUN0JFeFR0SUpNSWVKZ2l6SFV4MWdMVFdCYTdGeFdURnE3NFhwZ3RjSXRwQXFnTGVzMnBYSV8xYlNSeHhkRl9ueUJLZU1WRENBUlpjbmctRUgzaHQzSi03UGxHSGszZVJVNnR6Ml9OTkJCZFlMWHdLb2FNa05FcWxXbS1VX2Zn?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGR0cVRhTjd4UV9saTJhV1NVcHFtODk4bFFEUFExa0RGNUNSSFhMc2dkaHRPc3U1ZTBsTktkaHBHV0FyWHV0VjFFTjZZWDdBaFo2clR6LVhkZkNVS09XclNvNDl2ekZnWWxSeURLZDVkVzFmbTRsQzBiT0xNWnJ6aTRqRG8?oc=5"
    ],
    "zametki": [
     {
@@ -52,6 +53,12 @@
      "zagolovok": "⛓Detenido el presunto hacker del ciberataque a la DGT. - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2JUN0JFeFR0SUpNSWVKZ2l6SFV4MWdMVFdCYTdGeFdURnE3NFhwZ3RjSXRwQXFnTGVzMnBYSV8xYlNSeHhkRl9ueUJLZU1WRENBUlpjbmctRUgzaHQzSi03UGxHSGszZVJVNnR6Ml9OTkJCZFlMWHdLb2FNa05FcWxXbS1VX2Zn?oc=5",
      "vremya": "2026-12-30T15:39Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🚨 ¡Cae el presunto hacker que puso en jaque a la DGT! - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGR0cVRhTjd4UV9saTJhV1NVcHFtODk4bFFEUFExa0RGNUNSSFhMc2dkaHRPc3U1ZTBsTktkaHBHV0FyWHV0VjFFTjZZWDdBaFo2clR6LVhkZkNVS09XclNvNDl2ekZnWWxSeURLZDVkVzFmbTRsQzBiT0xNWnJ6aTRqRG8?oc=5",
+     "vremya": "2026-12-30T18:23Z"
     }
    ]
   },
@@ -193,26 +200,12 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-30T12:26Z",
+   "pervoe": "2026-12-30T17:55Z",
    "poslednee": "2026-12-30T17:55Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQm85ZUw1TTJVT2xxT2RFVUxNRTY1cHh3RFhaQkI0bUNsWHpOMkRqVVVTNzQ4aXp0MDJUNnh6bUdGNHNKNU50bEVZREVWZEotV3dybmpKVVdRelRGVzN2SFZRc281VXFhVVRaX01tS3dhTUxkMVlNb2VvZXVES0NkZGpSdWlQeWR4RlI0dk5sWQ?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZXFLR3liS18tWUV2RGdxMkZiV3RISjU0THZfb3hTdGdoblJnNkh0WmFEb3Q5QlY5by1BMzRmamdjdmZDY0t0MmM2X1ItNC0yRFExdWJtM0lYNTNkQS1UZ0t5cUNwbHoyVzFrd0J0bzFkNUdVQ0FqTjkyMVBDY29MendtQ2dNYU5ENncwUg?oc=5",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YbUJQMHRnU1FTRmpBUlpvVDQ2UGlZYXZYZnRxWFZqdzRWS1JvOE9haW5hVXNIZWRkUTZiWk01S3psUm9uQW1qRkhmMHhKbXFldHJMRklYaVpLTEtpcE5fWTdPSkROQkVvQVRaOVpaeV9STUY2X29Z?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Amnistía Internacional alerta sobre las denuncias de \"hostigamiento\" a opositores cubanos tras el ataque de EE.UU. - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQm85ZUw1TTJVT2xxT2RFVUxNRTY1cHh3RFhaQkI0bUNsWHpOMkRqVVVTNzQ4aXp0MDJUNnh6bUdGNHNKNU50bEVZREVWZEotV3dybmpKVVdRelRGVzN2SFZRc281VXFhVVRaX01tS3dhTUxkMVlNb2VvZXVES0NkZGpSdWlQeWR4RlI0dk5sWQ?oc=5",
-     "vremya": "2026-12-30T12:26Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Doris Salcedo alerta sobre el riesgo de cerrar un monumento hecho con las armas de las FARC - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZXFLR3liS18tWUV2RGdxMkZiV3RISjU0THZfb3hTdGdoblJnNkh0WmFEb3Q5QlY5by1BMzRmamdjdmZDY0t0MmM2X1ItNC0yRFExdWJtM0lYNTNkQS1UZ0t5cUNwbHoyVzFrd0J0bzFkNUdVQ0FqTjkyMVBDY29MendtQ2dNYU5ENncwUg?oc=5",
-     "vremya": "2026-12-30T13:07Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "EE.UU. deportará a inmigrantes cubanos a otros países si La Habana se niega a recibirlos - EFE - Agencia de noticias",
@@ -652,6 +645,26 @@
    ]
   },
   {
+   "tema": "Doris Salcedo alerta sobre el riesgo de cerrar un monumento hecho con las armas de las FARC - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-30T13:07Z",
+   "poslednee": "2026-12-30T13:07Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZXFLR3liS18tWUV2RGdxMkZiV3RISjU0THZfb3hTdGdoblJnNkh0WmFEb3Q5QlY5by1BMzRmamdjdmZDY0t0MmM2X1ItNC0yRFExdWJtM0lYNTNkQS1UZ0t5cUNwbHoyVzFrd0J0bzFkNUdVQ0FqTjkyMVBDY29MendtQ2dNYU5ENncwUg?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Doris Salcedo alerta sobre el riesgo de cerrar un monumento hecho con las armas de las FARC - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZXFLR3liS18tWUV2RGdxMkZiV3RISjU0THZfb3hTdGdoblJnNkh0WmFEb3Q5QlY5by1BMzRmamdjdmZDY0t0MmM2X1ItNC0yRFExdWJtM0lYNTNkQS1UZ0t5cUNwbHoyVzFrd0J0bzFkNUdVQ0FqTjkyMVBDY29MendtQ2dNYU5ENncwUg?oc=5",
+     "vremya": "2026-12-30T13:07Z"
+    }
+   ]
+  },
+  {
    "tema": "Alana Moceri: \"Trump ha atacado Cuba sin consultar al Congreso y esto ha enfadado a muchos republicanos\" - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
@@ -735,73 +748,6 @@
      "zagolovok": "El juez deja al borde del banquillo a un capitán de la Guardia Civil acusado de ayudar a colar alijos de cocaína por el puerto de Valencia",
      "ssylka": "https://elpais.com/espana/2026-12-30/el-juez-deja-al-borde-del-banquillo-a-un-capitan-de-la-guardia-civil-que-ayudo-a-colar-grandes-alijos-de-cocaina-por-el-puerto-de-valencia.html",
      "vremya": "2026-12-30T12:47Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PSOE recurrirá a vías jurídicas para mantener las lenguas cooficiales en el Congreso - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-30T12:33Z",
-   "poslednee": "2026-12-30T12:33Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSm9NM2JBaGdtc3JYdGNJQzJLd3JHdTg4VlBXX0lwWUNtc0NIZTVZcHdZRlhxdjRWUGlzd0NwX0NVcmxPY2lqQ2pWNWk0R2tkRnB6SktqaEtMQkFjZER4ejdqVWtWdEtUSk9sVldqb1QxaFhFLVZna2hJMmN1M210NEpsMnIxNlowY2lkdTV0aVBGTXh4SkRVV2hrc2thMHJsV3BtYg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El PSOE recurrirá a vías jurídicas para mantener las lenguas cooficiales en el Congreso - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSm9NM2JBaGdtc3JYdGNJQzJLd3JHdTg4VlBXX0lwWUNtc0NIZTVZcHdZRlhxdjRWUGlzd0NwX0NVcmxPY2lqQ2pWNWk0R2tkRnB6SktqaEtMQkFjZER4ejdqVWtWdEtUSk9sVldqb1QxaFhFLVZna2hJMmN1M210NEpsMnIxNlowY2lkdTV0aVBGTXh4SkRVV2hrc2thMHJsV3BtYg?oc=5",
-     "vremya": "2026-12-30T12:33Z"
-    }
-   ]
-  },
-  {
-   "tema": "Sanidad alerta del riesgo de lesiones en la piel y sobrecalentamiento con ciertos modelos de las gafas Meta",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-30T12:24Z",
-   "poslednee": "2026-12-30T12:24Z",
-   "ssylki": [
-    "https://www.20minutos.es/salud/sanidad-alerta-riesgo-lesiones-piel-sobrecalentamiento-con-ciertos-modelos-las-gafas-inteligentes-meta_7079125_0.html",
-    "https://www.20minutos.es/salud/sanidad-alerta-riesgo-lesiones-piel-sobrecalentamiento-con-ciertos-modelos-las-gafas-inteligentes-meta_7079125_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Sanidad alerta del riesgo de lesiones en la piel y sobrecalentamiento con ciertos modelos de las gafas inteligentes Meta",
-     "ssylka": "https://www.20minutos.es/salud/sanidad-alerta-riesgo-lesiones-piel-sobrecalentamiento-con-ciertos-modelos-las-gafas-inteligentes-meta_7079125_0.html",
-     "vremya": "2026-12-30T12:24Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Sanidad alerta del riesgo de lesiones en la piel y sobrecalentamiento con ciertos modelos de las gafas Meta",
-     "ssylka": "https://www.20minutos.es/salud/sanidad-alerta-riesgo-lesiones-piel-sobrecalentamiento-con-ciertos-modelos-las-gafas-inteligentes-meta_7079125_0.html",
-     "vremya": "2026-12-30T12:24Z"
-    }
-   ]
-  },
-  {
-   "tema": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-30T12:18Z",
-   "poslednee": "2026-12-30T12:18Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html",
-     "vremya": "2026-12-30T12:18Z"
     }
    ]
   }
