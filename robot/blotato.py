@@ -461,13 +461,17 @@ def _tt(name):
     «тикток.mp4» без запрещённой рекламы (юристы, ипотека, страховки, переводы) и можно ли ставить вообще. Нет файла — None."""
     try:
         z = json.loads((PUB / name / 'тикток.json').read_text(encoding='utf-8-sig'))
-        return z if isinstance(z, dict) else None
+        if not isinstance(z, dict): return None
+        if z.get('video') and not z.get('provereno') and not z.get('ne_stavit'):      # Евгений 30.12.2026 15:00: копии не на автомате, каждую сначала проверяет Claude
+            z = dict(z, ne_stavit=True, zhdet=True, pochemu='копию для TikTok ещё не проверили')
+        return z
     except Exception:
         return None
 
 def _tt_zhdat(name, date, hhmm, now):
     """Ролик ещё не разобран для TikTok, а время есть — подождать: робот копий ходит раз в час."""
-    if _tt(name) is not None:
+    z = _tt(name)
+    if z is not None and not z.get('zhdet'):
         return False
     try:
         return datetime.datetime.fromisoformat(f'{date} {hhmm}') - now > datetime.timedelta(hours=TT_ZHDEM_CH)

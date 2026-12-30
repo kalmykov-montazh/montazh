@@ -422,13 +422,15 @@ _ttd = Path(_ttf.mkdtemp()); _ttn = {'json': json, 're': re, 'datetime': __impor
 for fn in ast.parse((ROOT / 'robot/blotato.py').read_text('utf-8')).body:
     if isinstance(fn, ast.FunctionDef) and fn.name in ('_tt', '_tt_zhdat', '_target', '_text_target'): exec(compile(ast.Module([fn], []), 'blotato', 'exec'), _ttn)
 (_ttd / 'a').mkdir(); (_ttd / 'b').mkdir()
-_tz = {'brend': True, 'partner': False, 'ii': False, 'video': True, 'ne_stavit': False}
+_tz = {'brend': True, 'partner': False, 'ii': False, 'video': True, 'ne_stavit': False, 'provereno': '30.12'}
 (_ttd / 'a' / 'тикток.json').write_text(json.dumps(_tz), 'utf-8')
 _ta, _tb = (_ttn['_target']('tiktok', '', None, {}, x) for x in 'ab')
 if (_ta['isYourBrand'], _ta['isBrandedContent'], _ta['isAiGenerated']) != (True, False, False): bad.append('TikTok: робот не берёт пометки из тикток.json')
 if not (_tb['isYourBrand'] and _tb['isBrandedContent'] and _tb['isAiGenerated']): bad.append('TikTok: неразобранный ролик уходит без пометок')
 _tn = _ttn['datetime'].datetime(2027, 1, 1, 8)
 if _ttn['_tt_zhdat']('a', '2027-01-03', '10:00', _tn) or not _ttn['_tt_zhdat']('b', '2027-01-03', '10:00', _tn) or _ttn['_tt_zhdat']('b', '2027-01-01', '10:00', _tn): bad.append('TikTok: ожидание разбора работает не так')
+(_ttd / 'v').mkdir(); (_ttd / 'v' / 'тикток.json').write_text(json.dumps(dict(_tz, provereno='')), 'utf-8')
+if not _ttn['_tt']('v')['ne_stavit'] or not _ttn['_tt_zhdat']('v', '2027-01-03', '10:00', _tn) or _ttn['_tt']('a').get('ne_stavit'): bad.append('TikTok: непроверенная копия уходит сама (решение Евгения 30.12.2026)')
 if not _ttn['_text_target']('tiktok', 'Отели на моём сайте')['isYourBrand'] or _ttn['_text_target']('tiktok', 'Погода в Валенсии')['isYourBrand']: bad.append('TikTok: пометка «Ваш бренд» у фото-постов')
 if "'тикток.mp4'" not in (ROOT / 'scripts/blotato_oblako/oblako.py').read_text('utf-8'): bad.append('облако не берёт копию для TikTok, уйдёт ролик с запрещённой рекламой')
 sys.path.insert(0, str(ROOT / 'scripts/tiktok_kopiya')); import pravila as _pr
