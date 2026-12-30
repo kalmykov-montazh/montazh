@@ -17,7 +17,7 @@ for (const o of ['fb', 'yt', 'th']) ok(brauzer(st + `?src=${o}k`, '').sent[0] ==
 ok(brauzer(st + '?src=fb', '').sent[0] === '/p/vis?n=fb', 'обычная метка fb');
 // 30.12.2026: откуда пришёл человек — всё, что раньше терялось в «прямых» и «других сайтах»
 const G = 'https://kalmykovgroup.com';
-for (const [adr, ref, zhdu, UA] of [['/novosti/x?src=nov', '', 'tg'], ['/ekonomika/?src=ek', '', 'tg'], ['/ob', '', 'tg'], ['/nz', '', 'tg'], ['/gm', '', 'gm'], ['/cx', '', 'kat'], ['/hf', '', 'kat'], ['/ig-ua', '', 'ig'], ['/x', '', 'x'], ['/li', '', 'li'],
+for (const [adr, ref, zhdu, UA] of [['/novosti/x?src=nov', '', 'tg'], ['/ekonomika/?src=ek', '', 'tg'], ['/ob', '', 'tg'], ['/nz', '', 'tg'], ['/ek', '', 'tg'], ['/gm', '', 'gm'], ['/cx', '', 'kat'], ['/hf', '', 'kat'], ['/ig-ua', '', 'ig'], ['/x', '', 'x'], ['/li', '', 'li'],
   ['/?src=bot_zadatok', '', 'bot'], ['/?src=botsroki', '', 'bot'], ['/?src=botua', '', 'bot'], ['/?src=igdm', '', 'ig'], ['/?src=ms', '', 'dm'], ['/?src=gm', '', 'gm'], ['/?src=threads', '', 'th'], ['/?src=pdf', '', 'pdf'], ['/?src=tgmlm', '', 'tg'],
   ['/?utm_source=chatgpt.com', '', 'ai'], ['/?utm_source=facebook', '', 'fb'], ['/', 'android-app://org.telegram.messenger/', 'tg'], ['/', 'https://mail.google.com/', 'mail'], ['/', 'https://www.google.com/', 'google'], ['/', 'https://l.threads.com/', 'th'], ['/', 'https://t.co/a', 'x'], ['/', 'https://yandex.ru/', 'bing'],
   ['/?fbclid=1', '', 'fb'], ['/', '', 'ig', 'Mozilla/5.0 (iPhone) Instagram 400.0'], ['/', '', 'tt', 'Mozilla/5.0 (Linux; Android) musical_ly_2027'], ['/', '', 'fb', 'Mozilla/5.0 [FB_IAB/FB4A;FBAV/490.0;]'], ['/', '', 'direct', 'Mozilla/5.0 (Windows NT 10.0) Chrome/159'], ['/', 'https://www.idealista.com/', 'other']])
