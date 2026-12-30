@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-30T13:32Z",
+ "obnovleno": "2026-12-30T13:52Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 12 подходящих из 26 свежих",
-  "RTVE: 3 подходящих из 92 свежих",
-  "El País: 2 подходящих из 10 свежих",
+  "EFE: 10 подходящих из 22 свежих",
+  "RTVE: 1 подходящих из 88 свежих",
+  "El País: 3 подходящих из 10 свежих",
   "El Mundo: 5 подходящих из 14 свежих",
-  "20minutos: 6 подходящих из 29 свежих",
-  "Europa Press: 1 подходящих из 3 свежих",
+  "20minutos: 6 подходящих из 25 свежих",
+  "Europa Press: 2 подходящих из 5 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -143,6 +143,34 @@
    ]
   },
   {
+   "tema": "El TS archiva una querella contra fiscal y magistrados del TSJCV que rechazaron investigar a Mazón por la dana",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-30T13:28Z",
+   "poslednee": "2026-12-30T13:42Z",
+   "ssylki": [
+    "https://www.elmundo.es/comunidad-valenciana/2026/12/30/6b34f99ae85ece741d8b4594.html",
+    "https://www.europapress.es/comunitat-valenciana/noticia-ts-archiva-querella-contra-fiscal-magistrados-tsjcv-rechazaron-investigar-mazon-dana-20261230144205.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Supremo archiva una querella contra los jueces que rechazaron investigar a Carlos Mazón por la dana",
+     "ssylka": "https://www.elmundo.es/comunidad-valenciana/2026/12/30/6b34f99ae85ece741d8b4594.html",
+     "vremya": "2026-12-30T13:28Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El TS archiva una querella contra fiscal y magistrados del TSJCV que rechazaron investigar a Mazón por la dana",
+     "ssylka": "https://www.europapress.es/comunitat-valenciana/noticia-ts-archiva-querella-contra-fiscal-magistrados-tsjcv-rechazaron-investigar-mazon-dana-20261230144205.html",
+     "vremya": "2026-12-30T13:42Z"
+    }
+   ]
+  },
+  {
    "tema": "Doris Salcedo alerta sobre el riesgo de cerrar un monumento hecho con las armas de las FARC - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
@@ -213,22 +241,22 @@
    ]
   },
   {
-   "tema": "El Supremo archiva una querella contra los jueces que rechazaron investigar a Carlos Mazón por la dana",
+   "tema": "Netanyahu se niega a abandonar la residencia destinada al primer ministro Eisenkot",
    "izdaniy": 1,
    "izdaniya": [
-    "El Mundo"
+    "El País"
    ],
-   "pervoe": "2026-12-30T13:28Z",
-   "poslednee": "2026-12-30T13:28Z",
+   "pervoe": "2026-12-30T13:42Z",
+   "poslednee": "2026-12-30T13:42Z",
    "ssylki": [
-    "https://www.elmundo.es/comunidad-valenciana/2026/12/30/6b34f99ae85ece741d8b4594.html"
+    "https://elpais.com/internacional/2026-12-30/netanyahu-se-niega-a-abandonar-la-residencia-destinada-al-primer-ministro-eisenkot.html"
    ],
    "zametki": [
     {
-     "izd": "El Mundo",
-     "zagolovok": "El Supremo archiva una querella contra los jueces que rechazaron investigar a Carlos Mazón por la dana",
-     "ssylka": "https://www.elmundo.es/comunidad-valenciana/2026/12/30/6b34f99ae85ece741d8b4594.html",
-     "vremya": "2026-12-30T13:28Z"
+     "izd": "El País",
+     "zagolovok": "Netanyahu se niega a abandonar la residencia destinada al primer ministro Eisenkot",
+     "ssylka": "https://elpais.com/internacional/2026-12-30/netanyahu-se-niega-a-abandonar-la-residencia-destinada-al-primer-ministro-eisenkot.html",
+     "vremya": "2026-12-30T13:42Z"
     }
    ]
   },
@@ -527,19 +555,12 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-30T07:39Z",
+   "pervoe": "2026-12-30T11:45Z",
    "poslednee": "2026-12-30T11:45Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FbEswLWdraEpkQVczRDVsMVlvb2dzWFByX1ZjYXJlT2JKMmtDX1dIQzFSdGdFMzNXTkRpMl9WX25IcHFDSk1MM0ttMUY2ai1jcGJ1SVNZVWlmQXhVbWMwRTNxTm83YV83b3NvejdhTHdYdVMtcjFoaFROSThGQQ?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RQWYyMmJkQXl4djBOa255am5KdGdBQzI3Yk5RRHJack5TcnNUU0JtRlR4ZWF0SnNNbktBR2ktWG9sZFVZY0ZLN3ZDUEIxZHo4Y1ZCQXp0dkRKS0g1RVZsQklXSzRUQWY3U0NHWVlXdWpxNU95Y3FvQThTUXFva0U?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Feijóo y Abascal aseguran la investidura sin atar la entrada de Vox en el Gobierno - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FbEswLWdraEpkQVczRDVsMVlvb2dzWFByX1ZjYXJlT2JKMmtDX1dIQzFSdGdFMzNXTkRpMl9WX25IcHFDSk1MM0ttMUY2ai1jcGJ1SVNZVWlmQXhVbWMwRTNxTm83YV83b3NvejdhTHdYdVMtcjFoaFROSThGQQ?oc=5",
-     "vremya": "2026-12-30T07:39Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Armengol ve «alucinante» que Feijóo vaya a la investidura sin un acuerdo previo con Vox - EFE - Agencia de noticias",
@@ -574,22 +595,15 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-30T07:40Z",
+   "pervoe": "2026-12-30T08:53Z",
    "poslednee": "2026-12-30T11:06Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZjVucDlsazl1T09LeXVyY1RqVlpDOWVPbWVZekhscTBJQ0YxSEVvUVcwOHd0emFZLWR6Q0tFVGMyRDhFbk0zeVM1SlFGeXFHa1UxVFJYRlk3Wm1IZ0hJSUxwMWRrNW1aV3FvUXpzSHlRczZoRXBORm1UR2J0TDl2Q0JJMXQtcnJnUHQ1aQ?oc=5",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWZsUFUxVE5fWTc1VFZfUTZtdzNXRUlCR0laVzU2Wnd0TjhvMjNvbVd2dWU3WDNFNFhTbDdKUGoxMzBxQ3lMejZtWVEyOWIwWUcycnlsem5VZTd4Z3hWUDlvZ1VybXlJTGtGWkRXS1JfclNscVk1dmNaTUMyU0ZYMWN4N2tqQUU2a2lyOA?oc=5",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXBodUVCRU5EbzlMU05qOV8yZ0hvbUYtRTlVMVFFOUN1bmY5OEF3T3ZHb0JQOExmUllheHA4cUFGMDFMazY1NkRlRjJ3bjZoOF9HZXl2cVNRYmYwSmY4TzkwWkRzQ28wT3FDYW1lUVhiN2NsOTNkUUQ1ZUtFWlUyYmV1MFAxQ2xnendWbGlzMA?oc=5",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWw5dG1zSEdtUlctUWJLVE1QZnc0a1k1VGUxaDRsUm5VN3ktczYwc2poaWlQOTNuLVJPTnVNU3RCWVVVRG1Oek51WTJQS2dwY2RleWhSRWdQX0Z5X3B1X1p4ODR5d2FLdm85YlpXckltNm9UUjNncU40YWFoNXJDLUtVWFBwY0lVWVFJ?oc=5",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxORnZvVTE1RVV5M2w5RkcwaWNMQ3plLXlYb3RHaElpYUMyZGwzUUM0MmNWWUktY1hGS29BMGo5SXFIcmwwYlBfS3FGanNyQjZoaV9OLUZzZ1VPMGViOW91MkRzeFFxVFJBNUZYMUlhcTdCRGMzS3dmWjBqem9iVW5HbmtDZTZtZDRBelRCNWJFN0pqd1lSTVNHM0NvNkhYQnd4cXRVLQ?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Málaga-Este - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZjVucDlsazl1T09LeXVyY1RqVlpDOWVPbWVZekhscTBJQ0YxSEVvUVcwOHd0emFZLWR6Q0tFVGMyRDhFbk0zeVM1SlFGeXFHa1UxVFJYRlk3Wm1IZ0hJSUxwMWRrNW1aV3FvUXpzSHlRczZoRXBORm1UR2J0TDl2Q0JJMXQtcnJnUHQ1aQ?oc=5",
-     "vremya": "2026-12-30T07:40Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Carret y Alamos - RTVE.es - RTVE.es",
@@ -840,26 +854,6 @@
      "zagolovok": "El Gobierno cree que Feijóo desvía la atención con el traspaso de poderes ante la negociación \"clandestina\" con Vox",
      "ssylka": "https://www.europapress.es/nacional/noticia-saiz-cree-feijoo-desvia-atencion-traspaso-poderes-no-hablar-vox-no-hay-quejas-internas-20261230085605.html",
      "vremya": "2026-12-30T07:56Z"
-    }
-   ]
-  },
-  {
-   "tema": "Niebla, olas y frío ponen este miércoles en riesgo a una docena de provincias españolas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-30T07:49Z",
-   "poslednee": "2026-12-30T07:49Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/30/6b34b78221efa0d12c8b456f.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Niebla, olas y frío ponen este miércoles en riesgo a una docena de provincias españolas",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/30/6b34b78221efa0d12c8b456f.html",
-     "vremya": "2026-12-30T07:49Z"
     }
    ]
   }
