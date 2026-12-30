@@ -1,45 +1,34 @@
 {
- "obnovleno": "2026-12-30T17:55Z",
+ "obnovleno": "2026-12-30T18:16Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 21 свежих",
-  "RTVE: 3 подходящих из 97 свежих",
-  "El País: 0 подходящих из 5 свежих",
-  "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 1 подходящих из 31 свежих",
+  "EFE: 5 подходящих из 20 свежих",
+  "RTVE: 4 подходящих из 86 свежих",
+  "El País: 0 подходящих из 6 свежих",
+  "El Mundo: 0 подходящих из 5 свежих",
+  "20minutos: 2 подходящих из 27 свежих",
   "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Patti Smith, la artista que casó literatura con Rock & roll, cumple 80 años en plena lucidez creativa",
-   "izdaniy": 6,
+   "tema": "⛓Detenido el presunto hacker del ciberataque a la DGT. - RTVE Stories",
+   "izdaniy": 4,
    "izdaniya": [
-    "20minutos",
-    "EFE",
     "El Mundo",
     "El País",
     "Europa Press",
     "RTVE"
    ],
-   "pervoe": "2026-12-30T11:59Z",
-   "poslednee": "2026-12-30T17:42Z",
+   "pervoe": "2026-12-30T12:40Z",
+   "poslednee": "2026-12-30T15:39Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxPVFJDOXdJRHVveVJERmx6eEQ0NU11RjFNcERZT0xjbm5lTU82bWtJZERXYzZ6T2RDcElIeHByVDByc04ySHRGcDRjWnRQQ1NnR0V5SWNBWGNKYThrV3dkajJ0N21nbXVDVWJOamtfcjhSaDZSX1FVaDd5ZkQ4MmZCQmNVTnQ4dnMwdUhuRHpyWndsWGhfWGNUazg5WWZJUQ?oc=5",
     "https://www.europapress.es/catalunya/noticia-prision-provisional-joven-detenido-presunto-autor-ciberataque-dgt-20261230134039.html",
     "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html",
     "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2JUN0JFeFR0SUpNSWVKZ2l6SFV4MWdMVFdCYTdGeFdURnE3NFhwZ3RjSXRwQXFnTGVzMnBYSV8xYlNSeHhkRl9ueUJLZU1WRENBUlpjbmctRUgzaHQzSi03UGxHSGszZVJVNnR6Ml9OTkJCZFlMWHdLb2FNa05FcWxXbS1VX2Zn?oc=5",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYWHFqOFZNdUMxYmE2UjhlMEtIMVdMY2xGTlVWOWVwOUN5YzFNQUdYcGhISUJZdjJaTUd5eV9Kd0tKT0FVRUlHM1l2Sjg1NjZ1THk1VFhQbGJxdm9ZUFAwRkZkZlVYclhJMHRidDc1Zw?oc=5",
-    "https://www.20minutos.es/gente/patti-smith-artista-que-caso-literatura-con-rock-roll-cumple-80-anos-plena-lucidez-creativa_7079255_0.html"
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2JUN0JFeFR0SUpNSWVKZ2l6SFV4MWdMVFdCYTdGeFdURnE3NFhwZ3RjSXRwQXFnTGVzMnBYSV8xYlNSeHhkRl9ueUJLZU1WRENBUlpjbmctRUgzaHQzSi03UGxHSGszZVJVNnR6Ml9OTkJCZFlMWHdLb2FNa05FcWxXbS1VX2Zn?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Prisión sin fianza para el detenido en Barcelona por el ciberataque a la DGT - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVFJDOXdJRHVveVJERmx6eEQ0NU11RjFNcERZT0xjbm5lTU82bWtJZERXYzZ6T2RDcElIeHByVDByc04ySHRGcDRjWnRQQ1NnR0V5SWNBWGNKYThrV3dkajJ0N21nbXVDVWJOamtfcjhSaDZSX1FVaDd5ZkQ4MmZCQmNVTnQ4dnMwdUhuRHpyWndsWGhfWGNUazg5WWZJUQ?oc=5",
-     "vremya": "2026-12-30T11:59Z"
-    },
     {
      "izd": "Europa Press",
      "zagolovok": "Prisión provisional para el joven detenido como presunto autor del ciberataque a la DGT",
@@ -63,7 +52,23 @@
      "zagolovok": "⛓Detenido el presunto hacker del ciberataque a la DGT. - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2JUN0JFeFR0SUpNSWVKZ2l6SFV4MWdMVFdCYTdGeFdURnE3NFhwZ3RjSXRwQXFnTGVzMnBYSV8xYlNSeHhkRl9ueUJLZU1WRENBUlpjbmctRUgzaHQzSi03UGxHSGszZVJVNnR6Ml9OTkJCZFlMWHdLb2FNa05FcWxXbS1VX2Zn?oc=5",
      "vremya": "2026-12-30T15:39Z"
-    },
+    }
+   ]
+  },
+  {
+   "tema": "Patti Smith, la artista que casó literatura con Rock & roll, cumple 80 años en plena lucidez creativa",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "EFE"
+   ],
+   "pervoe": "2026-12-30T17:26Z",
+   "poslednee": "2026-12-30T17:42Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYWHFqOFZNdUMxYmE2UjhlMEtIMVdMY2xGTlVWOWVwOUN5YzFNQUdYcGhISUJZdjJaTUd5eV9Kd0tKT0FVRUlHM1l2Sjg1NjZ1THk1VFhQbGJxdm9ZUFAwRkZkZlVYclhJMHRidDc1Zw?oc=5",
+    "https://www.20minutos.es/gente/patti-smith-artista-que-caso-literatura-con-rock-roll-cumple-80-anos-plena-lucidez-creativa_7079255_0.html"
+   ],
+   "zametki": [
     {
      "izd": "EFE",
      "zagolovok": "Patti Smith, ‘la madrina del punk’, cumple 80 años de poesía, arte y rock ‘n’ roll - EFE - Agencia de noticias",
@@ -159,6 +164,60 @@
      "zagolovok": "El TS archiva una querella contra fiscal y magistrados del TSJCV que rechazaron investigar a Mazón por la dana",
      "ssylka": "https://www.europapress.es/comunitat-valenciana/noticia-ts-archiva-querella-contra-fiscal-magistrados-tsjcv-rechazaron-investigar-mazon-dana-20261230144205.html",
      "vremya": "2026-12-30T13:42Z"
+    }
+   ]
+  },
+  {
+   "tema": "Consumo amplía la alerta sobre presencia de semillas tóxicas a otras dos marcas de sazonadores con pimientas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-30T18:02Z",
+   "poslednee": "2026-12-30T18:02Z",
+   "ssylki": [
+    "https://www.20minutos.es/salud/consumo-amplia-alerta-sobre-semillas-toxicas-mas-marcas-sazonadores-con-pimientas_7079260_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Consumo amplía la alerta sobre presencia de semillas tóxicas a otras dos marcas de sazonadores con pimientas",
+     "ssylka": "https://www.20minutos.es/salud/consumo-amplia-alerta-sobre-semillas-toxicas-mas-marcas-sazonadores-con-pimientas_7079260_0.html",
+     "vremya": "2026-12-30T18:02Z"
+    }
+   ]
+  },
+  {
+   "tema": "EE.UU. deportará a inmigrantes cubanos a otros países si La Habana se niega a recibirlos - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-30T12:26Z",
+   "poslednee": "2026-12-30T17:55Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQm85ZUw1TTJVT2xxT2RFVUxNRTY1cHh3RFhaQkI0bUNsWHpOMkRqVVVTNzQ4aXp0MDJUNnh6bUdGNHNKNU50bEVZREVWZEotV3dybmpKVVdRelRGVzN2SFZRc281VXFhVVRaX01tS3dhTUxkMVlNb2VvZXVES0NkZGpSdWlQeWR4RlI0dk5sWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZXFLR3liS18tWUV2RGdxMkZiV3RISjU0THZfb3hTdGdoblJnNkh0WmFEb3Q5QlY5by1BMzRmamdjdmZDY0t0MmM2X1ItNC0yRFExdWJtM0lYNTNkQS1UZ0t5cUNwbHoyVzFrd0J0bzFkNUdVQ0FqTjkyMVBDY29MendtQ2dNYU5ENncwUg?oc=5",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YbUJQMHRnU1FTRmpBUlpvVDQ2UGlZYXZYZnRxWFZqdzRWS1JvOE9haW5hVXNIZWRkUTZiWk01S3psUm9uQW1qRkhmMHhKbXFldHJMRklYaVpLTEtpcE5fWTdPSkROQkVvQVRaOVpaeV9STUY2X29Z?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Amnistía Internacional alerta sobre las denuncias de \"hostigamiento\" a opositores cubanos tras el ataque de EE.UU. - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQm85ZUw1TTJVT2xxT2RFVUxNRTY1cHh3RFhaQkI0bUNsWHpOMkRqVVVTNzQ4aXp0MDJUNnh6bUdGNHNKNU50bEVZREVWZEotV3dybmpKVVdRelRGVzN2SFZRc281VXFhVVRaX01tS3dhTUxkMVlNb2VvZXVES0NkZGpSdWlQeWR4RlI0dk5sWQ?oc=5",
+     "vremya": "2026-12-30T12:26Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Doris Salcedo alerta sobre el riesgo de cerrar un monumento hecho con las armas de las FARC - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZXFLR3liS18tWUV2RGdxMkZiV3RISjU0THZfb3hTdGdoblJnNkh0WmFEb3Q5QlY5by1BMzRmamdjdmZDY0t0MmM2X1ItNC0yRFExdWJtM0lYNTNkQS1UZ0t5cUNwbHoyVzFrd0J0bzFkNUdVQ0FqTjkyMVBDY29MendtQ2dNYU5ENncwUg?oc=5",
+     "vremya": "2026-12-30T13:07Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "EE.UU. deportará a inmigrantes cubanos a otros países si La Habana se niega a recibirlos - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YbUJQMHRnU1FTRmpBUlpvVDQ2UGlZYXZYZnRxWFZqdzRWS1JvOE9haW5hVXNIZWRkUTZiWk01S3psUm9uQW1qRkhmMHhKbXFldHJMRklYaVpLTEtpcE5fWTdPSkROQkVvQVRaOVpaeV9STUY2X29Z?oc=5",
+     "vremya": "2026-12-30T17:55Z"
     }
    ]
   },
@@ -284,18 +343,19 @@
    ]
   },
   {
-   "tema": "Resultados Elecciones Generales 2016 al Congreso en San Pablo-Santa Justa - RTVE.es - RTVE.es",
+   "tema": "Resultados Elecciones Generales 2016 al Congreso en Casco Antiguo - RTVE.es - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
    ],
    "pervoe": "2026-12-30T13:24Z",
-   "poslednee": "2026-12-30T15:30Z",
+   "poslednee": "2026-12-30T16:47Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVm9jbmpoR2d3YS1vWlRjZWMwVmsyUHhjYUZGOF9wTjZWbzFLdlVvWVhaQk94aVhBbVJQWFdldkJVZk5TZTgwekhIcVV0ektTUVU5N2ZtVEI5NW5uTnhDeGxBRnMxQUZURGZzakh4TWsydlBOZUNPWmx5NWY1eml2MmYyTEtWRG9BM1Ntc0pn?oc=5",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSXJaVUhDWThtMDFLcGo4Rnl1eWJTUjZaellaa0NDRW9DNDc0czZaYXRBNGduY0ZWa3poOWVhX1g2Q2tlNDlxVmxpa2VxYVM0YlU2N0RUZ2RydExxYkpEcTgtd1hkVDBpN0VsQ2RCWG01UEVOMk12SGpUTTF0RS1RZXpvdGZWbkhnTUdPMVMzZ202d0lKUTBqcDBYdnI?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXowM0hJRnFRcGpNM2g4TE5qTklYV0R2NUp1Y3I5VkxkV0h5WVBMUzI4NE1ocFFGemoyeGNSMS1uaXU4QXU5QzVDVmlSZzFJalM4c1l4Z0xVcTMzTlpuY3gyanItalpncjBvLUlvZXpRYlZZWGprdUcxLV9fckF3amdSQ1IwWFg1WmVkRFB3?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPamZRMF92cXQ2bWhuR0ZoZFNBckgxMFVFMDkxVk00WjNiQ0VLNU9yaHpDczRuS0pnd2owSHdVWDMxQ0gyalk1U3N1ZEJZYjRYMEJYc0I0aV9OVHZXbFpUQmJQQVpyeUVLVG5tLXBnak8yS1hMYWhmb3Z2MG5wYmNzMVR0NW0tX3BnN1E?oc=5"
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPamZRMF92cXQ2bWhuR0ZoZFNBckgxMFVFMDkxVk00WjNiQ0VLNU9yaHpDczRuS0pnd2owSHdVWDMxQ0gyalk1U3N1ZEJZYjRYMEJYc0I0aV9OVHZXbFpUQmJQQVpyeUVLVG5tLXBnak8yS1hMYWhmb3Z2MG5wYmNzMVR0NW0tX3BnN1E?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdkNkV2VpZllTVTRwbjNpZFY5bl9FVFhTLW1CQWlpSXlXelVON0hoTFhUNkpLMHNGU190Qm1ITVlKajdQcExDWEQ2SlFSWW9VazB2T0ZPUzFrN011WXA4ZVZRZFppaFZhVF9kNXV5aHVjelZETEdEU0JoSy00QUJ0dWNEajFlZGhNX2JqcXFleEd1cG5DVnNKeVlNbUFDU0U?oc=5"
    ],
    "zametki": [
     {
@@ -321,6 +381,12 @@
      "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en San Pablo-Santa Justa - RTVE.es - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPamZRMF92cXQ2bWhuR0ZoZFNBckgxMFVFMDkxVk00WjNiQ0VLNU9yaHpDczRuS0pnd2owSHdVWDMxQ0gyalk1U3N1ZEJZYjRYMEJYc0I0aV9OVHZXbFpUQmJQQVpyeUVLVG5tLXBnak8yS1hMYWhmb3Z2MG5wYmNzMVR0NW0tX3BnN1E?oc=5",
      "vremya": "2026-12-30T15:30Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Casco Antiguo - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdkNkV2VpZllTVTRwbjNpZFY5bl9FVFhTLW1CQWlpSXlXelVON0hoTFhUNkpLMHNGU190Qm1ITVlKajdQcExDWEQ2SlFSWW9VazB2T0ZPUzFrN011WXA4ZVZRZFppaFZhVF9kNXV5aHVjelZETEdEU0JoSy00QUJ0dWNEajFlZGhNX2JqcXFleEd1cG5DVnNKeVlNbUFDU0U?oc=5",
+     "vremya": "2026-12-30T16:47Z"
     }
    ]
   },
@@ -390,42 +456,14 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-30T11:57Z",
+   "pervoe": "2026-12-30T12:44Z",
    "poslednee": "2026-12-30T14:53Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUExmeU9GTnM5VjVPN3NTOUlsXzRLaFQ1YXhiZ3NBYjRLMXktTzJOSFNmWHZXaTgwSHI3RGpvRlZ1V2ZxMlNuQjBibV9GbGxGRDBWanQweDhuQ0JNUldNQ3F4UEVTbnpmUGRMMkRYM1JpTzNQVnRwcnJ1cGZyVXQ4eF9NakRFNTU0OGhMOFZXMGMxcFZNd2tDWGxWbFJVOHEyUjdwRHE0ekstQ1o0cXAxLS1yZG9MNTBqMGhyZmFmVQ?oc=5",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQTdJSlpQNzJ3VlNDMkhNZHo0REtmWUpfa3ZyLUY5bk5OOFhnU2tfUnFWMmhCcW5ZWHNQMzNzU0QxaDBLQUdLcllhZzAzNUtYeEJUSGhTaER2TTJxREE4REFicXJmY0hKX2tmdjRHSDZLN256b3doZnNkcHdmZHdDZVpRUF8tbzl6ZzlQX0J1VnlGbjNsaUdNS2ZFekZVZDg0UVNWM0NTNmhWSVZvV0dqbnpQNjIwQXZqbHh3LThXeXdGZk9vZ0E?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1YtWnZsd1hxZDFLeDUxNzB0T283Y0ZUZl81TnVYS2VaUGFZQzVpOVNUUllqUjdLdmd4bXFDbUlQX3RiZmlKNVVCRmJjeUllN1ZZMmYyNm9ZODAyU1lNbFcwVC01bW56Mko1eE02WlJsUEtQeWpzTFQtVVdvZlJIRFB6TURYampOdzBnWmtnRGtCM0RBcjI2cHE2dmFWZVBLNFE?oc=5",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbG14cTd1bFRQRUEzREZ2YVRXNjRPVkk2cVEyc2N5N1N2VFY0bll4elJ1ZXFnWm5JQ2VQQXF1RGlydEFyeGxLVF94WUlZSURBQUktem1QLUt3SXNjaWFLbm42YzZDY3Z3bmk1VUtITHNCTnozWGhVVFBjQ3RFaTNwTTJ3VERQSkFrMndHMVQxM0hmRk9tcmx1bGlWVVBiSGhkRUV0VjVmVklOTHBaQURyTzg2MWlnYUtyZmFhd3JGZw?oc=5",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM2RXbmM0R2ZiOGVrZXZSTGxCbzQ3bVFLWGw4aEt1cFZwbnhCX29xSU9JQkJDYzdqN0xwczZwWmlBeWwwakRqOFBZWWo4X2pEaEtNNkk0NXdnVzRpOWtGRHU5MmtvLW9qc1ljaFNwVjNKS1B5MGFQVVN6SjJjZ0xTN05BRlFvYmJqS0t4cDlWLUZPQzg?oc=5",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3lqVE5VRmp1alF0MkxHWHpQMVZVRUxWOE9QcmVQbW5UNXFlekNTc01xdDZ5U1FwZDFJRWgzV0VRYWNzc21EVG51b2l3OHJSQ25JVm1aTkU2VUxEaF9NUkVIclA0R1dHazRpdnRNLXRadzNXa2VwcnlmclJjd2Q4Ymk0SmFFbF80alVNazJTbDQ4RDRHeTJVR29QYnp2V0liVjJLcDVJcmJXZG9DdFR1YXFFaWVVcm9DUEVKaVlzVHM?oc=5",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRnp0b0UzRnhSWWdaejBGV1pZNXlXTnVxUnVfZEppMWRsdWp0Wng2b25FeVRBQTZkdUw5cXAxakp6V29IdlhqV29rbE51NHRKRmVQSlpJaS1VT2t4bWtfOGxoN2RmX2hpdzFLNEtER2k4R05ZaklrUTg0am5YelBjQ09KbEdjcWtBZHVfcWJaYU5iUl9XR0VwQUZwZ0dONjlUc3ZRanhuU3RoSHhObjY4WEFBT2hHZw?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La vivienda se encarece en Castilla y León el 19 por ciento en noviembre hasta 1.490 euros por metro cuadrado - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUExmeU9GTnM5VjVPN3NTOUlsXzRLaFQ1YXhiZ3NBYjRLMXktTzJOSFNmWHZXaTgwSHI3RGpvRlZ1V2ZxMlNuQjBibV9GbGxGRDBWanQweDhuQ0JNUldNQ3F4UEVTbnpmUGRMMkRYM1JpTzNQVnRwcnJ1cGZyVXQ4eF9NakRFNTU0OGhMOFZXMGMxcFZNd2tDWGxWbFJVOHEyUjdwRHE0ekstQ1o0cXAxLS1yZG9MNTBqMGhyZmFmVQ?oc=5",
-     "vremya": "2026-12-30T11:57Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Córdoba, Almería y Sevilla lideran la rentabilidad para comprar una vivienda para alquilar - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQTdJSlpQNzJ3VlNDMkhNZHo0REtmWUpfa3ZyLUY5bk5OOFhnU2tfUnFWMmhCcW5ZWHNQMzNzU0QxaDBLQUdLcllhZzAzNUtYeEJUSGhTaER2TTJxREE4REFicXJmY0hKX2tmdjRHSDZLN256b3doZnNkcHdmZHdDZVpRUF8tbzl6ZzlQX0J1VnlGbjNsaUdNS2ZFekZVZDg0UVNWM0NTNmhWSVZvV0dqbnpQNjIwQXZqbHh3LThXeXdGZk9vZ0E?oc=5",
-     "vremya": "2026-12-30T12:01Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Castilla y León cierra por \"parón organizativo\" un centro de lobos - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1YtWnZsd1hxZDFLeDUxNzB0T283Y0ZUZl81TnVYS2VaUGFZQzVpOVNUUllqUjdLdmd4bXFDbUlQX3RiZmlKNVVCRmJjeUllN1ZZMmYyNm9ZODAyU1lNbFcwVC01bW56Mko1eE02WlJsUEtQeWpzTFQtVVdvZlJIRFB6TURYampOdzBnWmtnRGtCM0RBcjI2cHE2dmFWZVBLNFE?oc=5",
-     "vremya": "2026-12-30T12:01Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La vivienda se encarece un 21,2% en noviembre en Canarias y las operaciones caen un 15,9% - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbG14cTd1bFRQRUEzREZ2YVRXNjRPVkk2cVEyc2N5N1N2VFY0bll4elJ1ZXFnWm5JQ2VQQXF1RGlydEFyeGxLVF94WUlZSURBQUktem1QLUt3SXNjaWFLbm42YzZDY3Z3bmk1VUtITHNCTnozWGhVVFBjQ3RFaTNwTTJ3VERQSkFrMndHMVQxM0hmRk9tcmx1bGlWVVBiSGhkRUV0VjVmVklOTHBaQURyTzg2MWlnYUtyZmFhd3JGZw?oc=5",
-     "vremya": "2026-12-30T12:12Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Madrid recurre ante el Tribunal Constitucional el decreto estatal de vivienda por invadir competencias - EFE - Agencia de noticias",
@@ -614,33 +652,6 @@
    ]
   },
   {
-   "tema": "Doris Salcedo alerta sobre el riesgo de cerrar un monumento hecho con las armas de las FARC - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-30T12:26Z",
-   "poslednee": "2026-12-30T13:07Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQm85ZUw1TTJVT2xxT2RFVUxNRTY1cHh3RFhaQkI0bUNsWHpOMkRqVVVTNzQ4aXp0MDJUNnh6bUdGNHNKNU50bEVZREVWZEotV3dybmpKVVdRelRGVzN2SFZRc281VXFhVVRaX01tS3dhTUxkMVlNb2VvZXVES0NkZGpSdWlQeWR4RlI0dk5sWQ?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZXFLR3liS18tWUV2RGdxMkZiV3RISjU0THZfb3hTdGdoblJnNkh0WmFEb3Q5QlY5by1BMzRmamdjdmZDY0t0MmM2X1ItNC0yRFExdWJtM0lYNTNkQS1UZ0t5cUNwbHoyVzFrd0J0bzFkNUdVQ0FqTjkyMVBDY29MendtQ2dNYU5ENncwUg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Amnistía Internacional alerta sobre las denuncias de \"hostigamiento\" a opositores cubanos tras el ataque de EE.UU. - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQm85ZUw1TTJVT2xxT2RFVUxNRTY1cHh3RFhaQkI0bUNsWHpOMkRqVVVTNzQ4aXp0MDJUNnh6bUdGNHNKNU50bEVZREVWZEotV3dybmpKVVdRelRGVzN2SFZRc281VXFhVVRaX01tS3dhTUxkMVlNb2VvZXVES0NkZGpSdWlQeWR4RlI0dk5sWQ?oc=5",
-     "vremya": "2026-12-30T12:26Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Doris Salcedo alerta sobre el riesgo de cerrar un monumento hecho con las armas de las FARC - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZXFLR3liS18tWUV2RGdxMkZiV3RISjU0THZfb3hTdGdoblJnNkh0WmFEb3Q5QlY5by1BMzRmamdjdmZDY0t0MmM2X1ItNC0yRFExdWJtM0lYNTNkQS1UZ0t5cUNwbHoyVzFrd0J0bzFkNUdVQ0FqTjkyMVBDY29MendtQ2dNYU5ENncwUg?oc=5",
-     "vremya": "2026-12-30T13:07Z"
-    }
-   ]
-  },
-  {
    "tema": "Alana Moceri: \"Trump ha atacado Cuba sin consultar al Congreso y esto ha enfadado a muchos republicanos\" - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
@@ -791,33 +802,6 @@
      "zagolovok": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
      "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html",
      "vremya": "2026-12-30T12:18Z"
-    }
-   ]
-  },
-  {
-   "tema": "Varapalo del Tribunal de Cuentas al bono cultural de 400 euros: se compran productos no subvencionables y faltan \"justificantes\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-30T12:10Z",
-   "poslednee": "2026-12-30T12:10Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/varapalo-tribunal-cuentas-bono-cultural-400-euros-se-compran-productos-no-subvencionables-faltan-justificantes_7079111_0.html",
-    "https://www.20minutos.es/nacional/varapalo-tribunal-cuentas-bono-cultural-400-euros-se-compran-productos-no-subvencionables-faltan-justificantes_7079111_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Varapalo del Tribunal de Cuentas al bono cultural de 400€: se compran productos no subvencionables y faltan \"justificantes\"",
-     "ssylka": "https://www.20minutos.es/nacional/varapalo-tribunal-cuentas-bono-cultural-400-euros-se-compran-productos-no-subvencionables-faltan-justificantes_7079111_0.html",
-     "vremya": "2026-12-30T12:10Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Varapalo del Tribunal de Cuentas al bono cultural de 400 euros: se compran productos no subvencionables y faltan \"justificantes\"",
-     "ssylka": "https://www.20minutos.es/nacional/varapalo-tribunal-cuentas-bono-cultural-400-euros-se-compran-productos-no-subvencionables-faltan-justificantes_7079111_0.html",
-     "vremya": "2026-12-30T12:10Z"
     }
    ]
   }
