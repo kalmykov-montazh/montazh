@@ -27,9 +27,9 @@ ok "сверх предела известная ссылка работает" 
 ok "сверх предела новая ведёт на короткую" "$(get 's=yesim&c=zUjs2mVk')" "302 http://127.0.0.1:$B/yesim/hqDJ19GF"
 php -r '$d=["g"=>intdiv(time(),3600),"n"=>60,"ip"=>[]];file_put_contents($argv[1],json_encode($d));' "$T/s/_data/tp-limit.json"
 get 's=yesim&c=zUjs2mVk' >/dev/null; ok "общий предел 60 в час держит" "$(zap)" 15
-php -r '$k=[];for($i=0;$i<90;$i++)$k["x/k$i"]=["u"=>"https://tp.media/x","t"=>time()];file_put_contents($argv[1],json_encode($k));' "$T/s/_data/tp-cache.json"
+php -r '$k=[];for($i=0;$i<94;$i++)$k["x/k$i"]=["u"=>"https://tp.media/x","t"=>time()];file_put_contents($argv[1],json_encode($k));' "$T/s/_data/tp-cache.json"
 rm "$T/s/_data/tp-limit.json"; get 's=x&c=novyi' >/dev/null; get 's=yesim&c=zUjs2mVk' >/dev/null
-ok "полный кэш: чужое не пишем, наше пишем" "$(php -r '$k=json_decode(file_get_contents($argv[1]),true);echo count($k),isset($k["x/novyi"])?"+":"-",isset($k["yesim/hqDJ19GF"])?"+":"-";' "$T/s/_data/tp-cache.json")" "91-+"
+ok "полный кэш: чужое не пишем, наше пишем" "$(php -r '$k=json_decode(file_get_contents($argv[1]),true);echo count($k),isset($k["x/novyi"])?"+":"-",isset($k["yesim/hqDJ19GF"])?"+":"-";' "$T/s/_data/tp-cache.json")" "95-+"
 rm -f "$T/s/_data/"*; touch "$T/m/inshe"; : > "$T/m/log"
 for i in $(seq 40); do get 's=yesim&c=zUjs2mVk' >/dev/null; done
 ok "ответ без tp.media (кэша нет): всё равно 15 запросов" "$(zap)" 15
