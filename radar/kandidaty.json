@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-30T18:56Z",
+ "obnovleno": "2026-12-30T19:10Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 20 свежих",
-  "RTVE: 4 подходящих из 95 свежих",
-  "El País: 0 подходящих из 5 свежих",
-  "El Mundo: 0 подходящих из 8 свежих",
-  "20minutos: 3 подходящих из 25 свежих",
-  "Europa Press: 1 подходящих из 1 свежих",
+  "EFE: 4 подходящих из 17 свежих",
+  "RTVE: 3 подходящих из 73 свежих",
+  "El País: 0 подходящих из 3 свежих",
+  "El Mundo: 0 подходящих из 7 свежих",
+  "20minutos: 4 подходящих из 20 свежих",
+  "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -152,6 +152,26 @@
    ]
   },
   {
+   "tema": "El significado de que un motorista se ponga la palma de la mano sobre el casco: te puede salvar de una multa",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-30T19:00Z",
+   "poslednee": "2026-12-30T19:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/motor/movilidad/significado-que-un-motorista-se-ponga-palma-mano-sobre-casco-te-puede-salvar-una-multa-un-accidente_7078286_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El significado de que un motorista se ponga la palma de la mano sobre el casco: te puede salvar de una multa",
+     "ssylka": "https://www.20minutos.es/motor/movilidad/significado-que-un-motorista-se-ponga-palma-mano-sobre-casco-te-puede-salvar-una-multa-un-accidente_7078286_0.html",
+     "vremya": "2026-12-30T19:00Z"
+    }
+   ]
+  },
+  {
    "tema": "🚨 ¡Cae el presunto hacker que puso en jaque a la DGT! - RTVE Stories",
    "izdaniy": 1,
    "izdaniya": [
@@ -270,6 +290,26 @@
      "zagolovok": "EE.UU. deportará a inmigrantes cubanos a otros países si La Habana se niega a recibirlos - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YbUJQMHRnU1FTRmpBUlpvVDQ2UGlZYXZYZnRxWFZqdzRWS1JvOE9haW5hVXNIZWRkUTZiWk01S3psUm9uQW1qRkhmMHhKbXFldHJMRklYaVpLTEtpcE5fWTdPSkROQkVvQVRaOVpaeV9STUY2X29Z?oc=5",
      "vremya": "2026-12-30T17:55Z"
+    }
+   ]
+  },
+  {
+   "tema": "⚖️ La derogación de la Ley de Memoria Democrática podría poner en riesgo exhumaciones, ayudas y procedimientos abiertos en Cuelgamuros. - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-30T17:39Z",
+   "poslednee": "2026-12-30T17:39Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd1dYVVZFWG5kMzBNWUw1ZlQ2M0NQUUxIM3gtRFRFOWNUbkxTdU1ybkNxM2pBMDBXbzM2WHd0elpOc3Nja1lRLUJpZHJRN0szcTR3TGZiUTRXc2c2ck1LRHB5amN1b1NOcS1VZ0k4aFZxRUF2NHVwYUl2NDlKaDBNSkJHSy0?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "⚖️ La derogación de la Ley de Memoria Democrática podría poner en riesgo exhumaciones, ayudas y procedimientos abiertos en Cuelgamuros. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd1dYVVZFWG5kMzBNWUw1ZlQ2M0NQUUxIM3gtRFRFOWNUbkxTdU1ybkNxM2pBMDBXbzM2WHd0elpOc3Nja1lRLUJpZHJRN0szcTR3TGZiUTRXc2c2ck1LRHB5amN1b1NOcS1VZ0k4aFZxRUF2NHVwYUl2NDlKaDBNSkJHSy0?oc=5",
+     "vremya": "2026-12-30T17:39Z"
     }
    ]
   },
@@ -625,73 +665,6 @@
      "zagolovok": "El desempleo en Chile marca un 9,7 % y más de un millón de personas siguen sin trabajo - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84RV9sNUg1OGp0SjZzV2Y4ZUJuNV8wRUJjQUVseUltY0xGNElucEZtTG1HX1JKS2dzQTQ5WDhtdmlXdnRnVjhHemM3TElRc0ZWY3Q0X3ZJMGtfQ3VtN0k2R3FJWWFMa0Y3UklpdVZGdVF4VUF1ZnFaaG9jLTBUdw?oc=5",
      "vremya": "2026-12-30T13:12Z"
-    }
-   ]
-  },
-  {
-   "tema": "Doris Salcedo alerta sobre el riesgo de cerrar un monumento hecho con las armas de las FARC - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-30T13:07Z",
-   "poslednee": "2026-12-30T13:07Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZXFLR3liS18tWUV2RGdxMkZiV3RISjU0THZfb3hTdGdoblJnNkh0WmFEb3Q5QlY5by1BMzRmamdjdmZDY0t0MmM2X1ItNC0yRFExdWJtM0lYNTNkQS1UZ0t5cUNwbHoyVzFrd0J0bzFkNUdVQ0FqTjkyMVBDY29MendtQ2dNYU5ENncwUg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Doris Salcedo alerta sobre el riesgo de cerrar un monumento hecho con las armas de las FARC - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZXFLR3liS18tWUV2RGdxMkZiV3RISjU0THZfb3hTdGdoblJnNkh0WmFEb3Q5QlY5by1BMzRmamdjdmZDY0t0MmM2X1ItNC0yRFExdWJtM0lYNTNkQS1UZ0t5cUNwbHoyVzFrd0J0bzFkNUdVQ0FqTjkyMVBDY29MendtQ2dNYU5ENncwUg?oc=5",
-     "vremya": "2026-12-30T13:07Z"
-    }
-   ]
-  },
-  {
-   "tema": "Alana Moceri: \"Trump ha atacado Cuba sin consultar al Congreso y esto ha enfadado a muchos republicanos\" - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-30T13:02Z",
-   "poslednee": "2026-12-30T13:02Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRzQ4dVo5YlcyN3VYTVh0aFN1V0FsQjBNTlVJZWxHZnVqV1ZJN2N3YWl2bkM4aVlOSDF2VjE1U05QaTNDdGx6ZlVqU0pocF81aUZTZHUwTndHU1o0X2ZFME4xVlNiZ2xwLWZKeGtuOExsNFRFSTBMeUp6SDJocUg0QS1qQ3g0SGgzNWhXaFNsbWEyRXVIQ3RFaXZieUVWODJrb0txZlFpdE1nUmRlRXNJUEZBZE5YcERGOEJ5U21SaGF1amN4WnRmcGhNd2M5QU9YMHBWSUxhamlUbVpQRzhmcktGT3JIMmJJd2xDTGdraEpLSHh2OUZyeUdn?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Alana Moceri: \"Trump ha atacado Cuba sin consultar al Congreso y esto ha enfadado a muchos republicanos\" - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRzQ4dVo5YlcyN3VYTVh0aFN1V0FsQjBNTlVJZWxHZnVqV1ZJN2N3YWl2bkM4aVlOSDF2VjE1U05QaTNDdGx6ZlVqU0pocF81aUZTZHUwTndHU1o0X2ZFME4xVlNiZ2xwLWZKeGtuOExsNFRFSTBMeUp6SDJocUg0QS1qQ3g0SGgzNWhXaFNsbWEyRXVIQ3RFaXZieUVWODJrb0txZlFpdE1nUmRlRXNJUEZBZE5YcERGOEJ5U21SaGF1amN4WnRmcGhNd2M5QU9YMHBWSUxhamlUbVpQRzhmcktGT3JIMmJJd2xDTGdraEpLSHh2OUZyeUdn?oc=5",
-     "vremya": "2026-12-30T13:02Z"
-    }
-   ]
-  },
-  {
-   "tema": "El 36% de las personas en alquiler sufren un deterioro de su calidad de vida",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-30T13:01Z",
-   "poslednee": "2026-12-30T13:01Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/personas-viven-alquiler-deteriorado-nivel-vida_7079085_0.html",
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/personas-viven-alquiler-deteriorado-nivel-vida_7079085_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El 36% las personas en alquiler sufren un deterioro de su calidad de vida",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/personas-viven-alquiler-deteriorado-nivel-vida_7079085_0.html",
-     "vremya": "2026-12-30T13:01Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El 36% de las personas en alquiler sufren un deterioro de su calidad de vida",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/personas-viven-alquiler-deteriorado-nivel-vida_7079085_0.html",
-     "vremya": "2026-12-30T13:01Z"
     }
    ]
   }
