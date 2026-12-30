@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-30T12:31Z",
+ "obnovleno": "2026-12-30T12:51Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 8 подходящих из 24 свежих",
-  "RTVE: 88 подходящих из 100 свежих",
-  "El País: 0 подходящих из 8 свежих",
-  "El Mundo: 1 подходящих из 10 свежих",
-  "20minutos: 0 подходящих из 24 свежих",
+  "EFE: 10 подходящих из 25 свежих",
+  "RTVE: 82 подходящих из 100 свежих",
+  "El País: 0 подходящих из 6 свежих",
+  "El Mundo: 2 подходящих из 13 свежих",
+  "20minutos: 3 подходящих из 30 свежих",
   "Europa Press: 1 подходящих из 7 свежих",
-  "Expansión: 1 подходящих из 1 свежих"
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Detenido en Barcelona un veinteañero como presunto autor del ciberataque que afectó a la DGT",
+   "tema": "Prisión provisional para el joven detenido como presunto autor del ciberataque a la DGT",
    "izdaniy": 6,
    "izdaniya": [
     "20minutos",
@@ -23,7 +23,7 @@
     "RTVE"
    ],
    "pervoe": "2026-12-30T07:01Z",
-   "poslednee": "2026-12-30T09:19Z",
+   "poslednee": "2026-12-30T12:40Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-detenido-barcelona-presunto-autor-ciberataque-afectado-servicios-dgt-20261230080102.html",
     "https://www.20minutos.es/cataluna/barcelona/detenido-barcelona-presunto-autor-ciberataque-los-servicios-dgt_7078953_0.html",
@@ -94,6 +94,12 @@
      "zagolovok": "Detenido en Barcelona un veinteañero como presunto autor del ciberataque que afectó a la DGT",
      "ssylka": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
      "vremya": "2026-12-30T09:19Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Prisión provisional para el joven detenido como presunto autor del ciberataque a la DGT",
+     "ssylka": "https://www.europapress.es/catalunya/noticia-prision-provisional-joven-detenido-presunto-autor-ciberataque-dgt-20261230134039.html",
+     "vremya": "2026-12-30T12:40Z"
     }
    ]
   },
@@ -241,39 +247,20 @@
    ]
   },
   {
-   "tema": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-30T12:18Z",
-   "poslednee": "2026-12-30T12:18Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html",
-     "vremya": "2026-12-30T12:18Z"
-    }
-   ]
-  },
-  {
-   "tema": "La vivienda se encarece un 21,2% en noviembre en Canarias y las operaciones caen un 15,9% - EFE - Agencia de noticias",
+   "tema": "Madrid recurre ante el Tribunal Constitucional el decreto estatal de vivienda por invadir competencias - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
    "pervoe": "2026-12-30T11:32Z",
-   "poslednee": "2026-12-30T12:12Z",
+   "poslednee": "2026-12-30T12:44Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE10ME9Ib09PeTAxTUhRRG9EbGdqYnRVRGxUbVNndVRBWUZhbUtDa3JyX2lZUDBPRWItQUlWM0tkc1JaZ2lXcnVVWUp5RlNQemFNZlNMR0Q3V3d0Y2FFOTRCSnhkamNfZGNQS0VhT0VwOA?oc=5",
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUExmeU9GTnM5VjVPN3NTOUlsXzRLaFQ1YXhiZ3NBYjRLMXktTzJOSFNmWHZXaTgwSHI3RGpvRlZ1V2ZxMlNuQjBibV9GbGxGRDBWanQweDhuQ0JNUldNQ3F4UEVTbnpmUGRMMkRYM1JpTzNQVnRwcnJ1cGZyVXQ4eF9NakRFNTU0OGhMOFZXMGMxcFZNd2tDWGxWbFJVOHEyUjdwRHE0ekstQ1o0cXAxLS1yZG9MNTBqMGhyZmFmVQ?oc=5",
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQTdJSlpQNzJ3VlNDMkhNZHo0REtmWUpfa3ZyLUY5bk5OOFhnU2tfUnFWMmhCcW5ZWHNQMzNzU0QxaDBLQUdLcllhZzAzNUtYeEJUSGhTaER2TTJxREE4REFicXJmY0hKX2tmdjRHSDZLN256b3doZnNkcHdmZHdDZVpRUF8tbzl6ZzlQX0J1VnlGbjNsaUdNS2ZFekZVZDg0UVNWM0NTNmhWSVZvV0dqbnpQNjIwQXZqbHh3LThXeXdGZk9vZ0E?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1YtWnZsd1hxZDFLeDUxNzB0T283Y0ZUZl81TnVYS2VaUGFZQzVpOVNUUllqUjdLdmd4bXFDbUlQX3RiZmlKNVVCRmJjeUllN1ZZMmYyNm9ZODAyU1lNbFcwVC01bW56Mko1eE02WlJsUEtQeWpzTFQtVVdvZlJIRFB6TURYampOdzBnWmtnRGtCM0RBcjI2cHE2dmFWZVBLNFE?oc=5",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbG14cTd1bFRQRUEzREZ2YVRXNjRPVkk2cVEyc2N5N1N2VFY0bll4elJ1ZXFnWm5JQ2VQQXF1RGlydEFyeGxLVF94WUlZSURBQUktem1QLUt3SXNjaWFLbm42YzZDY3Z3bmk1VUtITHNCTnozWGhVVFBjQ3RFaTNwTTJ3VERQSkFrMndHMVQxM0hmRk9tcmx1bGlWVVBiSGhkRUV0VjVmVklOTHBaQURyTzg2MWlnYUtyZmFhd3JGZw?oc=5"
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbG14cTd1bFRQRUEzREZ2YVRXNjRPVkk2cVEyc2N5N1N2VFY0bll4elJ1ZXFnWm5JQ2VQQXF1RGlydEFyeGxLVF94WUlZSURBQUktem1QLUt3SXNjaWFLbm42YzZDY3Z3bmk1VUtITHNCTnozWGhVVFBjQ3RFaTNwTTJ3VERQSkFrMndHMVQxM0hmRk9tcmx1bGlWVVBiSGhkRUV0VjVmVklOTHBaQURyTzg2MWlnYUtyZmFhd3JGZw?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM2RXbmM0R2ZiOGVrZXZSTGxCbzQ3bVFLWGw4aEt1cFZwbnhCX29xSU9JQkJDYzdqN0xwczZwWmlBeWwwakRqOFBZWWo4X2pEaEtNNkk0NXdnVzRpOWtGRHU5MmtvLW9qc1ljaFNwVjNKS1B5MGFQVVN6SjJjZ0xTN05BRlFvYmJqS0t4cDlWLUZPQzg?oc=5"
    ],
    "zametki": [
     {
@@ -305,6 +292,99 @@
      "zagolovok": "La vivienda se encarece un 21,2% en noviembre en Canarias y las operaciones caen un 15,9% - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbG14cTd1bFRQRUEzREZ2YVRXNjRPVkk2cVEyc2N5N1N2VFY0bll4elJ1ZXFnWm5JQ2VQQXF1RGlydEFyeGxLVF94WUlZSURBQUktem1QLUt3SXNjaWFLbm42YzZDY3Z3bmk1VUtITHNCTnozWGhVVFBjQ3RFaTNwTTJ3VERQSkFrMndHMVQxM0hmRk9tcmx1bGlWVVBiSGhkRUV0VjVmVklOTHBaQURyTzg2MWlnYUtyZmFhd3JGZw?oc=5",
      "vremya": "2026-12-30T12:12Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Madrid recurre ante el Tribunal Constitucional el decreto estatal de vivienda por invadir competencias - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM2RXbmM0R2ZiOGVrZXZSTGxCbzQ3bVFLWGw4aEt1cFZwbnhCX29xSU9JQkJDYzdqN0xwczZwWmlBeWwwakRqOFBZWWo4X2pEaEtNNkk0NXdnVzRpOWtGRHU5MmtvLW9qc1ljaFNwVjNKS1B5MGFQVVN6SjJjZ0xTN05BRlFvYmJqS0t4cDlWLUZPQzg?oc=5",
+     "vremya": "2026-12-30T12:44Z"
+    }
+   ]
+  },
+  {
+   "tema": "El PSOE recurrirá a vías jurídicas para mantener las lenguas cooficiales en el Congreso - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-30T12:33Z",
+   "poslednee": "2026-12-30T12:33Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSm9NM2JBaGdtc3JYdGNJQzJLd3JHdTg4VlBXX0lwWUNtc0NIZTVZcHdZRlhxdjRWUGlzd0NwX0NVcmxPY2lqQ2pWNWk0R2tkRnB6SktqaEtMQkFjZER4ejdqVWtWdEtUSk9sVldqb1QxaFhFLVZna2hJMmN1M210NEpsMnIxNlowY2lkdTV0aVBGTXh4SkRVV2hrc2thMHJsV3BtYg?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El PSOE recurrirá a vías jurídicas para mantener las lenguas cooficiales en el Congreso - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSm9NM2JBaGdtc3JYdGNJQzJLd3JHdTg4VlBXX0lwWUNtc0NIZTVZcHdZRlhxdjRWUGlzd0NwX0NVcmxPY2lqQ2pWNWk0R2tkRnB6SktqaEtMQkFjZER4ejdqVWtWdEtUSk9sVldqb1QxaFhFLVZna2hJMmN1M210NEpsMnIxNlowY2lkdTV0aVBGTXh4SkRVV2hrc2thMHJsV3BtYg?oc=5",
+     "vremya": "2026-12-30T12:33Z"
+    }
+   ]
+  },
+  {
+   "tema": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-30T12:18Z",
+   "poslednee": "2026-12-30T12:18Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html",
+     "vremya": "2026-12-30T12:18Z"
+    }
+   ]
+  },
+  {
+   "tema": "Varapalo del Tribunal de Cuentas al bono cultural de 400 euros: se compran productos no subvencionables y faltan \"justificantes\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-30T12:10Z",
+   "poslednee": "2026-12-30T12:10Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/varapalo-tribunal-cuentas-bono-cultural-400-euros-se-compran-productos-no-subvencionables-faltan-justificantes_7079111_0.html",
+    "https://www.20minutos.es/nacional/varapalo-tribunal-cuentas-bono-cultural-400-euros-se-compran-productos-no-subvencionables-faltan-justificantes_7079111_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Varapalo del Tribunal de Cuentas al bono cultural de 400€: se compran productos no subvencionables y faltan \"justificantes\"",
+     "ssylka": "https://www.20minutos.es/nacional/varapalo-tribunal-cuentas-bono-cultural-400-euros-se-compran-productos-no-subvencionables-faltan-justificantes_7079111_0.html",
+     "vremya": "2026-12-30T12:10Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Varapalo del Tribunal de Cuentas al bono cultural de 400 euros: se compran productos no subvencionables y faltan \"justificantes\"",
+     "ssylka": "https://www.20minutos.es/nacional/varapalo-tribunal-cuentas-bono-cultural-400-euros-se-compran-productos-no-subvencionables-faltan-justificantes_7079111_0.html",
+     "vremya": "2026-12-30T12:10Z"
+    }
+   ]
+  },
+  {
+   "tema": "Un Boeing 737 con capacidad para 228 pasajeros... El avión que llegará a Ryanair en 2027",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-30T11:54Z",
+   "poslednee": "2026-12-30T11:54Z",
+   "ssylki": [
+    "https://www.20minutos.es/viajes/actualidad/boeing-737-capacidad-228-pasajeros-asi-avion-llegara-ryanair-2027_7078834_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Un Boeing 737 con capacidad para 228 pasajeros... El avión que llegará a Ryanair en 2027",
+     "ssylka": "https://www.20minutos.es/viajes/actualidad/boeing-737-capacidad-228-pasajeros-asi-avion-llegara-ryanair-2027_7078834_0.html",
+     "vremya": "2026-12-30T11:54Z"
     }
    ]
   },
@@ -363,35 +443,22 @@
    ]
   },
   {
-   "tema": "Resultados Elecciones Generales 2016 al Congreso en Centro - RTVE.es - RTVE.es",
+   "tema": "Resultados Elecciones Generales 2016 al Congreso en Abando - RTVE.es - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-30T06:36Z",
-   "poslednee": "2026-12-30T10:58Z",
+   "pervoe": "2026-12-30T06:58Z",
+   "poslednee": "2026-12-30T11:06Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzYzRGVjT1FqelJiZFZJZFhzVHp0RGk5NnNmdnd4c3Q3WjFXNy1XUFhaeERjQkdtQ1F2cy1LZzg1SFRIUXJ1UDFlMGtuMFBNcDBjdlEtbzM0dkwtODdSWGhEcHVVUWNSbW5uVWpFSjNWSWJySnJ5NzJRc1J6NXcwTk5oVzN1dkJrU0haeE5PSm9fQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnZWeFF0QWVqVEVVUDZLeTNYT2tucHBjOFY0MWxkSFhnc3VOV0RRU0Y5dFU0emc3U01VTElRVUUtMUJBOFlVeW51M0JxT0ZmczUxVlVTVkpLXzBEYS1SSXJTNXdsdW9MaUVUdkhQS0ZkTmpMTXBWMUJZY0ptUVFDOXV4OU5ESDUwSVBJQjlBQVlfQ1VWLWc?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLW5JRnBqb191cXpjVkx5N09FcUFlWEV3Y016QlVuOTZkWEFYMDgyR2ZPcjFlanpIT3VBSWhKRUhhSFlfazJSX1YwZDFPUzJGbmRmZnBMT1d4VkxHdEJpMmRTZnZNbVhGVTZrR2lUclpiMGNlU01PNUY2ZjNSaXZsTU5SeXVNMnBxRFFIX19n?oc=5",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZjVucDlsazl1T09LeXVyY1RqVlpDOWVPbWVZekhscTBJQ0YxSEVvUVcwOHd0emFZLWR6Q0tFVGMyRDhFbk0zeVM1SlFGeXFHa1UxVFJYRlk3Wm1IZ0hJSUxwMWRrNW1aV3FvUXpzSHlRczZoRXBORm1UR2J0TDl2Q0JJMXQtcnJnUHQ1aQ?oc=5",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWZsUFUxVE5fWTc1VFZfUTZtdzNXRUlCR0laVzU2Wnd0TjhvMjNvbVd2dWU3WDNFNFhTbDdKUGoxMzBxQ3lMejZtWVEyOWIwWUcycnlsem5VZTd4Z3hWUDlvZ1VybXlJTGtGWkRXS1JfclNscVk1dmNaTUMyU0ZYMWN4N2tqQUU2a2lyOA?oc=5",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXBodUVCRU5EbzlMU05qOV8yZ0hvbUYtRTlVMVFFOUN1bmY5OEF3T3ZHb0JQOExmUllheHA4cUFGMDFMazY1NkRlRjJ3bjZoOF9HZXl2cVNRYmYwSmY4TzkwWkRzQ28wT3FDYW1lUVhiN2NsOTNkUUQ1ZUtFWlUyYmV1MFAxQ2xnendWbGlzMA?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWw5dG1zSEdtUlctUWJLVE1QZnc0a1k1VGUxaDRsUm5VN3ktczYwc2poaWlQOTNuLVJPTnVNU3RCWVVVRG1Oek51WTJQS2dwY2RleWhSRWdQX0Z5X3B1X1p4ODR5d2FLdm85YlpXckltNm9UUjNncU40YWFoNXJDLUtVWFBwY0lVWVFJ?oc=5"
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWw5dG1zSEdtUlctUWJLVE1QZnc0a1k1VGUxaDRsUm5VN3ktczYwc2poaWlQOTNuLVJPTnVNU3RCWVVVRG1Oek51WTJQS2dwY2RleWhSRWdQX0Z5X3B1X1p4ODR5d2FLdm85YlpXckltNm9UUjNncU40YWFoNXJDLUtVWFBwY0lVWVFJ?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxORnZvVTE1RVV5M2w5RkcwaWNMQ3plLXlYb3RHaElpYUMyZGwzUUM0MmNWWUktY1hGS29BMGo5SXFIcmwwYlBfS3FGanNyQjZoaV9OLUZzZ1VPMGViOW91MkRzeFFxVFJBNUZYMUlhcTdCRGMzS3dmWjBqem9iVW5HbmtDZTZtZDRBelRCNWJFN0pqd1lSTVNHM0NvNkhYQnd4cXRVLQ?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Listado de municipios de Las Palmas en Elecciones Generales 2016 al Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzYzRGVjT1FqelJiZFZJZFhzVHp0RGk5NnNmdnd4c3Q3WjFXNy1XUFhaeERjQkdtQ1F2cy1LZzg1SFRIUXJ1UDFlMGtuMFBNcDBjdlEtbzM0dkwtODdSWGhEcHVVUWNSbW5uVWpFSjNWSWJySnJ5NzJRc1J6NXcwTk5oVzN1dkJrU0haeE5PSm9fQQ?oc=5",
-     "vremya": "2026-12-30T06:36Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Listado de municipios de Araba/Álava en Elecciones Generales 2016 al Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnZWeFF0QWVqVEVVUDZLeTNYT2tucHBjOFY0MWxkSFhnc3VOV0RRU0Y5dFU0emc3U01VTElRVUUtMUJBOFlVeW51M0JxT0ZmczUxVlVTVkpLXzBEYS1SSXJTNXdsdW9MaUVUdkhQS0ZkTmpMTXBWMUJZY0ptUVFDOXV4OU5ESDUwSVBJQjlBQVlfQ1VWLWc?oc=5",
-     "vremya": "2026-12-30T06:38Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Latina - RTVE.es - RTVE.es",
@@ -421,6 +488,12 @@
      "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Centro - RTVE.es - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWw5dG1zSEdtUlctUWJLVE1QZnc0a1k1VGUxaDRsUm5VN3ktczYwc2poaWlQOTNuLVJPTnVNU3RCWVVVRG1Oek51WTJQS2dwY2RleWhSRWdQX0Z5X3B1X1p4ODR5d2FLdm85YlpXckltNm9UUjNncU40YWFoNXJDLUtVWFBwY0lVWVFJ?oc=5",
      "vremya": "2026-12-30T10:58Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Abando - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORnZvVTE1RVV5M2w5RkcwaWNMQ3plLXlYb3RHaElpYUMyZGwzUUM0MmNWWUktY1hGS29BMGo5SXFIcmwwYlBfS3FGanNyQjZoaV9OLUZzZ1VPMGViOW91MkRzeFFxVFJBNUZYMUlhcTdCRGMzS3dmWjBqem9iVW5HbmtDZTZtZDRBelRCNWJFN0pqd1lSTVNHM0NvNkhYQnd4cXRVLQ?oc=5",
+     "vremya": "2026-12-30T11:06Z"
     }
    ]
   },
