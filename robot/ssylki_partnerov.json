@@ -2,7 +2,7 @@
  "aip": {
   "sait": "kalmykovgroup.com",
   "status": "ок",
-  "zagolovok": "AIP Language Institute в Валенсии — испанский для учебной визы и DELE | Kalmykov Group"
+  "zagolovok": "AIP Language Institute в Валенсии: испанский для учебной визы и DELE | Kalmykov Group"
  },
  "airalo": {
   "sait": "airalo.com",
@@ -59,6 +59,11 @@
   "status": "ок",
   "zagolovok": "eSIMs for international travel ⇒ Travel eSIM cards | Amigo"
  },
+ "anker": {
+  "sait": "amazon.es",
+  "status": "ок",
+  "zagolovok": ""
+ },
  "arendagaid": {
   "sait": "t.me",
   "status": "ок",
@@ -88,6 +93,11 @@
   "sait": "discovercars.com",
   "status": "ок",
   "zagolovok": "Аренда автомобилей со скидками | Discover Cars"
+ },
+ "avtotur": {
+  "sait": "kalmykovgroup.com",
+  "status": "ок",
+  "zagolovok": "Автотур за машиной в Нидерланды и Бельгию из Испании | Kalmykov Group"
  },
  "axa": {
   "sait": "clk.tradedoubler.com",
@@ -134,6 +144,26 @@
   "status": "ок",
   "zagolovok": "Telegram: Launch @kalmykov_spain_bot"
  },
+ "corsica": {
+  "sait": "corsica-ferries.es",
+  "status": "403",
+  "zagolovok": ""
+ },
+ "delegaid": {
+  "sait": "t.me",
+  "status": "ок",
+  "zagolovok": "Telegram: Launch @kalmykov_spain_bot"
+ },
+ "delonghi": {
+  "sait": "clk.tradedoubler.com",
+  "status": "ДАЛЬШЕ НЕ ВИДНО",
+  "zagolovok": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html> <he"
+ },
+ "diplom": {
+  "sait": "kalmykovgroup.com",
+  "status": "ок",
+  "zagolovok": "Помощь с омологацией диплома в Испании: документы и подача | Kalmykov Group"
+ },
  "dropply": {
   "sait": "dropply.eu",
   "status": "ок",
@@ -172,12 +202,17 @@
  "espanole": {
   "sait": "kalmykovgroup.com",
   "status": "ок",
-  "zagolovok": "Españolé International House в Валенсии — курсы испанского, жильё, лагерь, DELE | Kalmykov Group"
+  "zagolovok": "Españolé International House в Валенсии: курсы испанского, жильё, лагерь, DELE | Kalmykov Group"
  },
  "euroace": {
   "sait": "kalmykovgroup.com",
   "status": "ок",
-  "zagolovok": "Euroace в Валенсии — разговорный испанский, частные уроки, занятия вечером | Kalmykov Group"
+  "zagolovok": "Euroace в Валенсии: разговорный испанский и частные уроки | Kalmykov Group"
+ },
+ "expondo": {
+  "sait": "expondo.es",
+  "status": "ок",
+  "zagolovok": "Maquinaria hostelería, todo para taller e industria | expondo.es"
  },
  "fallasgaid": {
   "sait": "t.me",
@@ -249,6 +284,11 @@
   "status": "ок",
   "zagolovok": "Seguro para viajeros | Fit 2 Trip"
  },
+ "https://addrevenue.io/t?a=987640&c=3472925&u=https%3A%2F%2Fwww.fit2trip.es%2Fen": {
+  "sait": "fit2trip.es",
+  "status": "ок",
+  "zagolovok": "Insurance for Travellers | Fit 2 Trip"
+ },
  "https://addrevenue.io/t?a=987700&c=3472925": {
   "sait": "tickets.museocerabcn.com",
   "status": "ок",
@@ -299,6 +339,11 @@
   "status": "ок",
   "zagolovok": "Stripe Checkout"
  },
+ "https://buy.stripe.com/5kQ7sE3z20fP3Fg6ym1wY0n": {
+  "sait": "buy.stripe.com",
+  "status": "ок",
+  "zagolovok": "Stripe Checkout"
+ },
  "https://buy.stripe.com/5kQbIUc5yfaJb7IaOC1wY0m": {
   "sait": "buy.stripe.com",
   "status": "ок",
@@ -334,6 +379,11 @@
   "status": "ок",
   "zagolovok": "Stripe Checkout"
  },
+ "https://buy.stripe.com/eVq28k7Pi7Ih1x85ui1wY0o": {
+  "sait": "buy.stripe.com",
+  "status": "ок",
+  "zagolovok": "Stripe Checkout"
+ },
  "https://buy.stripe.com/fZu5kw2uY3s18ZA1e21wY0l": {
   "sait": "buy.stripe.com",
   "status": "ок",
@@ -343,11 +393,6 @@
   "sait": "buy.stripe.com",
   "status": "ок",
   "zagolovok": "Stripe Checkout"
- },
- "https://kalmykovgroup.etsy.com": {
-  "sait": "etsy.com",
-  "status": "403",
-  "zagolovok": ""
  },
  "https://kalmykovgroup.etsy.com/listing/4634068799": {
   "sait": "etsy.com",
@@ -656,27 +701,42 @@
  },
  "https://www.amazon.es/s?k=acumuladores+de+frio&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
+  "zagolovok": ""
+ },
+ "https://www.amazon.es/s?k=alfombra+salon&tag=kalmykovgroup-21": {
+  "sait": "amazon.es",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=botiquin+primeros+auxilios&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
+  "zagolovok": ""
+ },
+ "https://www.amazon.es/s?k=burlete+ventanas&tag=kalmykovgroup-21": {
+  "sait": "amazon.es",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=cargador+solar+portatil&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=cortinas+opacas+blackout&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
+  "zagolovok": ""
+ },
+ "https://www.amazon.es/s?k=cortinas+termicas&tag=kalmykovgroup-21": {
+  "sait": "amazon.es",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=deshumidificador&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=detector+humo&tag=kalmykovgroup-21": {
@@ -689,6 +749,11 @@
   "status": "ок",
   "zagolovok": "Amazon.es : estacion de energia portatil"
  },
+ "https://www.amazon.es/s?k=higrometro+digital&tag=kalmykovgroup-21": {
+  "sait": "amazon.es",
+  "status": "ок",
+  "zagolovok": "Amazon.es : higrometro digital"
+ },
  "https://www.amazon.es/s?k=hornillo+gas+camping&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
   "status": "ок",
@@ -697,41 +762,51 @@
  "https://www.amazon.es/s?k=juegos+de+mesa+familia&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
   "status": "ок",
-  "zagolovok": ""
+  "zagolovok": "Amazon.es : juegos de mesa familia"
  },
  "https://www.amazon.es/s?k=juguetes+construccion+ni%C3%B1os&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=lampara+camping+led+recargable&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=libros+infantiles+en+espa%C3%B1ol&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
+  "zagolovok": ""
+ },
+ "https://www.amazon.es/s?k=limpiador+antimoho&tag=kalmykovgroup-21": {
+  "sait": "amazon.es",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=linterna+frontal+led+recargable&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
+  "zagolovok": ""
+ },
+ "https://www.amazon.es/s?k=manta+electrica&tag=kalmykovgroup-21": {
+  "sait": "amazon.es",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=orejeras+antiruido+ninos&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=pilas+alcalinas+aa+aaa&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=powerbank+20000mah&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=radiador+aceite+bajo+consumo&tag=kalmykovgroup-21": {
@@ -741,13 +816,13 @@
  },
  "https://www.amazon.es/s?k=radio+dinamo+solar+emergencia&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=regalos+tecnologia&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
   "status": "ок",
-  "zagolovok": ""
+  "zagolovok": "Amazon.es : regalos tecnologia"
  },
  "https://www.amazon.es/s?k=regleta+enchufes+proteccion&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
@@ -756,12 +831,12 @@
  },
  "https://www.amazon.es/s?k=tapones+oidos+ruido&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/s?k=taza+termica&tag=kalmykovgroup-21": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "https://www.amazon.es/shop/kalmykov.rieltor.valencia": {
@@ -792,7 +867,7 @@
  "https://www.discovercars.com/de/spain?a_aid=kalmykovgroup": {
   "sait": "discovercars.com",
   "status": "ок",
-  "zagolovok": "Mietwagen in Spanien ab 5€/Tag - KOSTENLOSE Stornierung"
+  "zagolovok": "Mietwagen in Spanien ab 1€/Tag - KOSTENLOSE Stornierung"
  },
  "https://www.discovercars.com/es/?a_aid=kalmykovgroup": {
   "sait": "discovercars.com",
@@ -807,7 +882,7 @@
  "https://www.discovercars.com/es/spain/valencia/vlc?a_aid=kalmykovgroup": {
   "sait": "discovercars.com",
   "status": "ок",
-  "zagolovok": "Alquiler de coches en el aeropuerto de Valencia desde 6€/día - cancelación GRATUITA"
+  "zagolovok": "Alquiler de coches en el aeropuerto de Valencia desde 5€/día - cancelación GRATUITA"
  },
  "https://www.discovercars.com/nl/spain/valencia/vlc/no-deposit?a_aid=kalmykovgroup": {
   "sait": "discovercars.com",
@@ -832,7 +907,7 @@
  "https://www.discovercars.com/ru/spain/valencia/vlc?a_aid=kalmykovgroup": {
   "sait": "discovercars.com",
   "status": "ок",
-  "zagolovok": "Аренда автомобилей в аэропорту Валенсии от 544₽/день - БЕСПЛАТНАЯ отмена"
+  "zagolovok": "Аренда автомобилей в аэропорту Валенсии от 328₽/день - БЕСПЛАТНАЯ отмена"
  },
  "https://www.discovercars.com/ru?a_aid=kalmykovgroup": {
   "sait": "discovercars.com",
@@ -852,7 +927,7 @@
  "https://www.discovercars.com/spain/valencia/vlc?a_aid=kalmykovgroup": {
   "sait": "discovercars.com",
   "status": "ок",
-  "zagolovok": "Cheap Car Rental at Valencia Airport from $7 - FREE Cancellation"
+  "zagolovok": "Cheap Car Rental at Valencia Airport from $4 - FREE Cancellation"
  },
  "https://www.dpbolvw.net/click-101952002-15438560": {
   "sait": "surfshark.com",
@@ -959,6 +1034,11 @@
   "status": "ок",
   "zagolovok": "Мебель на заказ в Валенсии: кухни и шкафы | Kalmykov Group"
  },
+ "medicube": {
+  "sait": "amazon.es",
+  "status": "ок",
+  "zagolovok": "Amazon.es"
+ },
  "montazh": {
   "sait": "kalmykovgroup.com",
   "status": "ок",
@@ -1009,6 +1089,16 @@
   "status": "ок",
   "zagolovok": "Перехід з тимчасового захисту на ВНЖ в Іспанії: 5 помилок, на яких втрачають місяці"
  },
+ "osushitel": {
+  "sait": "clk.tradedoubler.com",
+  "status": "ДАЛЬШЕ НЕ ВИДНО",
+  "zagolovok": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html> <he"
+ },
+ "otel-lp214874-270214-1": {
+  "sait": "hotels.kalmykovgroup.com",
+  "status": "ок",
+  "zagolovok": "Casual Socarrat Valencia by Casual Hoteles - Kalmykov Group - Incredible hotel deals"
+ },
  "oteli": {
   "sait": "hotels.kalmykovgroup.com",
   "status": "ок",
@@ -1028,6 +1118,11 @@
   "sait": "clk.tradedoubler.com",
   "status": "ДАЛЬШЕ НЕ ВИДНО",
   "zagolovok": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html> <he"
+ },
+ "perevodchik": {
+  "sait": "kalmykovgroup.com",
+  "status": "ок",
+  "zagolovok": "Переводчик в Валенсии: к врачу, в банк, на прописку | Kalmykov Group"
  },
  "petgood": {
   "sait": "petgood.com",
@@ -1122,12 +1217,12 @@
  "sait": {
   "sait": "kalmykovgroup.com",
   "status": "ок",
-  "zagolovok": "Гайды по жизни в Испании — ВНЖ, аренда, штрафы, где жить"
+  "zagolovok": "Kalmykov Group — всё для жизни, переезда и поездок в Испании"
  },
  "shkoly": {
   "sait": "kalmykovgroup.com",
   "status": "ок",
-  "zagolovok": "Языковые школы в Валенсии — испанский, учебная виза, DELE | Kalmykov Group"
+  "zagolovok": "Языковые школы в Валенсии: испанский, учебная виза, DELE | Kalmykov Group"
  },
  "shtrafy": {
   "sait": "kalmykovgroup.com",
@@ -1217,7 +1312,7 @@
  "tp/airalo/9SV4RThp": {
   "sait": "airalo.com",
   "status": "ок",
-  "zagolovok": "Spain eSIM, from 4.00 € | World’s first eSIM store · Airalo"
+  "zagolovok": "Spain eSIM, from $4.00 USD | World’s first eSIM store · Airalo"
  },
  "tp/airalo/TzviVL3v": {
   "sait": "airalo.com",
@@ -1227,7 +1322,7 @@
  "tp/airalo/VEBEeOcy": {
   "sait": "airalo.com",
   "status": "ок",
-  "zagolovok": "Spain eSIM, from 4.00 € | World’s first eSIM store · Airalo"
+  "zagolovok": "Spain eSIM, from $4.00 USD | World’s first eSIM store · Airalo"
  },
  "tp/autoeurope/JZXJeunA": {
   "sait": "autoeurope.eu",
@@ -1333,6 +1428,16 @@
   "sait": "kiwitaxi.com",
   "status": "ок",
   "zagolovok": "Book Airport Transfers in Advance at Affordable Prices | Kiwitaxi"
+ },
+ "tp/klook/F87LZS4s": {
+  "sait": "klook.com",
+  "status": "403",
+  "zagolovok": ""
+ },
+ "tp/klook/eYLcqcYR": {
+  "sait": "klook.com",
+  "status": "403",
+  "zagolovok": ""
  },
  "tp/klook/ft6zyxhP": {
   "sait": "klook.com",
@@ -1486,7 +1591,7 @@
  },
  "v16": {
   "sait": "amazon.es",
-  "status": "ок",
+  "status": "503",
   "zagolovok": ""
  },
  "valenciagaid": {
@@ -1538,6 +1643,41 @@
   "sait": "welcomepickups.com",
   "status": "ок",
   "zagolovok": "Welcome - Making travel easy, friendly, personal"
+ },
+ "yt-6a1WSjx0vUY": {
+  "sait": "youtube.com",
+  "status": "ок",
+  "zagolovok": ""
+ },
+ "yt-C5Y5ka8njw8": {
+  "sait": "youtube.com",
+  "status": "ок",
+  "zagolovok": ""
+ },
+ "yt-GFh4QCWANTo": {
+  "sait": "youtube.com",
+  "status": "ок",
+  "zagolovok": ""
+ },
+ "yt-G_K6PE4DJ90": {
+  "sait": "youtube.com",
+  "status": "ок",
+  "zagolovok": ""
+ },
+ "yt-VP49P-ni6iY": {
+  "sait": "youtube.com",
+  "status": "ок",
+  "zagolovok": ""
+ },
+ "yt-W5e1uClZmE4": {
+  "sait": "youtube.com",
+  "status": "ок",
+  "zagolovok": ""
+ },
+ "yt-n4-DJCyKB9k": {
+  "sait": "youtube.com",
+  "status": "ок",
+  "zagolovok": ""
  },
  "yuristy": {
   "sait": "kalmykovgroup.com",
