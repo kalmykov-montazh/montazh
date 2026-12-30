@@ -9,7 +9,7 @@ alt_en: where-to-buy-cheap-electronics-in-spain
 ---
 La tecnología en las tiendas físicas de España suele salir más cara de lo necesario, y se nota en cuanto comparas precios. Si compras un móvil, un portátil, un router o un robot aspirador en un centro comercial, normalmente pagas de más. Los mismos modelos en internet cuestan a menudo un 20–30 % menos, y a veces todavía menos. Aquí te cuento dónde compra tecnología en España la gente que mira cada euro, en qué se diferencian estas tiendas y cómo evitar un móvil que luego no funciona bien.
 
-> En resumen, Amazon España es lo mejor cuando quieres entrega rápida y devolución sin problemas. Gshopper es útil cuando el modelo de Xiaomi u OPPO que buscas no se vende en las tiendas de España, pero hay que mirar la versión del móvil. Las cosas pequeñas como cargadores, cables y fundas salen más baratas en AliExpress
+> En resumen, Amazon España es lo mejor cuando quieres entrega rápida y devolución sin problemas. Los móviles y portátiles HONOR con garantía española se compran bien en la tienda de la propia marca. Gshopper es útil cuando el modelo de Xiaomi u OPPO que buscas no se vende en las tiendas de España, pero hay que mirar la versión del móvil. Las cosas pequeñas como cargadores, cables y fundas salen más baratas en AliExpress
 
 ## Por qué en las tiendas es más caro
 

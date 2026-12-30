@@ -9,7 +9,7 @@ alt_es: donde-comprar-tecnologia-mas-barata-en-espana
 ---
 Electronics in Spain often cost more than people expect, and many newcomers notice it the first time they shop for a phone or a laptop. If you buy a phone, laptop, router or robot vacuum in a shopping centre, you usually pay more than you need to. The same models online are often 20–30% cheaper, sometimes more. Below I explain where people in Spain who watch their money buy electronics, how these shops differ and how to avoid a phone that won't work properly here.
 
-> In short, Amazon Spain is best when you want fast delivery and easy returns. Gshopper helps when the Xiaomi or OPPO model you want isn't sold in Spanish shops, but you need to check the phone version. Small things like chargers, cables and cases are cheapest on AliExpress
+> In short, Amazon Spain is best when you want fast delivery and easy returns. HONOR phones and laptops with a Spanish guarantee are easy to buy from the brand itself. Gshopper helps when the Xiaomi or OPPO model you want isn't sold in Spanish shops, but you need to check the phone version. Small things like chargers, cables and cases are cheapest on AliExpress
 
 ## Why shops are more expensive
 
