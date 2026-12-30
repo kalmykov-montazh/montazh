@@ -1,9 +1,9 @@
 {
- "obnovleno": "2026-12-30T20:57Z",
+ "obnovleno": "2026-12-30T20:58Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 0 подходящих из 7 свежих",
-  "RTVE: 10 подходящих из 94 свежих",
+  "RTVE: 4 подходящих из 84 свежих",
   "El País: 0 подходящих из 5 свежих",
   "El Mundo: 0 подходящих из 7 свежих",
   "20minutos: 4 подходящих из 15 свежих",
@@ -100,13 +100,13 @@
    ]
   },
   {
-   "tema": "Listado de municipios de Madrid en Elecciones Generales 2016 al Congreso - RTVE.es",
+   "tema": "Distrito Horta-Guinardo en Sants-Montjuïc: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
    ],
    "pervoe": "2026-12-30T15:27Z",
-   "poslednee": "2026-12-30T19:50Z",
+   "poslednee": "2026-12-30T19:57Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXowM0hJRnFRcGpNM2g4TE5qTklYV0R2NUp1Y3I5VkxkV0h5WVBMUzI4NE1ocFFGemoyeGNSMS1uaXU4QXU5QzVDVmlSZzFJalM4c1l4Z0xVcTMzTlpuY3gyanItalpncjBvLUlvZXpRYlZZWGprdUcxLV9fckF3amdSQ1IwWFg1WmVkRFB3?oc=5",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxPamZRMF92cXQ2bWhuR0ZoZFNBckgxMFVFMDkxVk00WjNiQ0VLNU9yaHpDczRuS0pnd2owSHdVWDMxQ0gyalk1U3N1ZEJZYjRYMEJYc0I0aV9OVHZXbFpUQmJQQVpyeUVLVG5tLXBnak8yS1hMYWhmb3Z2MG5wYmNzMVR0NW0tX3BnN1E?oc=5",
@@ -114,7 +114,8 @@
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYy1QTjN5el9uU096Q3FvaFpGdm9yY2p5bGpERWV0Uk5qMVNFbWlwWXhfX1otbVZXamdaei04Y0d5a0NkS3VDMUxXODNSNVE2UlIxemNfWTkyZzdPcUUzMl9hRDBkYVBLLUVTdXk3MkF5VUxUOG1CclhrMFF4VnBnVjZmRTJoeGpuSW50dGx0REhJdw?oc=5",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNODJocDBTbFRENmJUQjBYSXFyZldQaWN0ZGpLLUZoYjB1M3BpV19jVmppQ2xCVUdRTlFka1BSMV8zdEZ2dGtEeWZ5UVFBSS1uN1pCWlNCVTVaUTFVQVRxSDV6TU9mMTEzUlVOX2FqVU1PVXpBcFFZejB3QzN6TVlFU2hCU1dCa3VvNEpj?oc=5",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU0ktUjR2MUNITHQ0RVVYVDJLdG9fZnJDcE1BX0t1SHpEVmdvSTNSdE5kZVVFZmxEUU5PcjFPRDBoMVBSTW03R0JxSnZsQjdoTWM0ZFExQkVVOEVFU1J6MXFyTWoxcml5Wi1EMGpUaHgzdHpDRzRXRHAyVHppRVZPTFlmajE2U0pObDM3S19BclMwZw?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTc5Y01sWTNpb2lDNGQ1RWpQZTlYblhiQ0NVMkR1SGlpOElVVTJuRTk3bWkxVExEUGt4aVR1UEY4U3ZYUnk2eVpzMGZHZVl3dmZQRUtBU25scG1mWnBMeEEzazFBYTllam5neXFWV3RDc2I3NnRINUNNNXVNTHlCcWdpTUkzTDk2dFVMT0NyZHluV1Fhc05FX3FMYw?oc=5"
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTc5Y01sWTNpb2lDNGQ1RWpQZTlYblhiQ0NVMkR1SGlpOElVVTJuRTk3bWkxVExEUGt4aVR1UEY4U3ZYUnk2eVpzMGZHZVl3dmZQRUtBU25scG1mWnBMeEEzazFBYTllam5neXFWV3RDc2I3NnRINUNNNXVNTHlCcWdpTUkzTDk2dFVMT0NyZHluV1Fhc05FX3FMYw?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNazJ6UlJZUVlmaFo5Rjhvd1l5eFBzYXgzeTA0X3ZDQk4wYm1Cd3JhRXQ4Z2Rqak9KcnptdTJuRmlncV9CbWdLSjlVU1VqTTBrdXNqN2tMS1h4ZVlWS2hXZmpyeGl6el9zeFFRNXllWFhjalhlOVpaRGNocEdIQ2YwdEwxOXRtSmhycmx2SGN3Zy0xOVA4WE5walJBZ1dCRUg2UVE?oc=5"
    ],
    "zametki": [
     {
@@ -158,6 +159,12 @@
      "zagolovok": "Listado de municipios de Madrid en Elecciones Generales 2016 al Congreso - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTc5Y01sWTNpb2lDNGQ1RWpQZTlYblhiQ0NVMkR1SGlpOElVVTJuRTk3bWkxVExEUGt4aVR1UEY4U3ZYUnk2eVpzMGZHZVl3dmZQRUtBU25scG1mWnBMeEEzazFBYTllam5neXFWV3RDc2I3NnRINUNNNXVNTHlCcWdpTUkzTDk2dFVMT0NyZHluV1Fhc05FX3FMYw?oc=5",
      "vremya": "2026-12-30T19:50Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Horta-Guinardo en Sants-Montjuïc: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNazJ6UlJZUVlmaFo5Rjhvd1l5eFBzYXgzeTA0X3ZDQk4wYm1Cd3JhRXQ4Z2Rqak9KcnptdTJuRmlncV9CbWdLSjlVU1VqTTBrdXNqN2tMS1h4ZVlWS2hXZmpyeGl6el9zeFFRNXllWFhjalhlOVpaRGNocEdIQ2YwdEwxOXRtSmhycmx2SGN3Zy0xOVA4WE5walJBZ1dCRUg2UVE?oc=5",
+     "vremya": "2026-12-30T19:57Z"
     }
    ]
   },
