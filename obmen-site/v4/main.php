@@ -76,7 +76,7 @@ og_partner('p-hotel.jpg', 'Kalmykov Group', 'Готелі та житло', 'Г�
 og_partner('p-esim.jpg', 'Airalo', 'eSIM за кордоном', 'Інтернет без роумінгу', '/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB', 'airalo');
 og_partner('p-transfer.jpg', 'Welcome Pickups', 'Трансфер з аеропорту', 'Ціна відома заздалегідь', '/t.php?s=_&c=aOxEJWVl&erid=2VtzqvbScDV', 'welcomepickups');
 og_partner('p-avto.jpg', 'DiscoverCars', 'Оренда авто в Європі', 'Сотні прокатів в одному пошуку', 'https://www.discovercars.com/' . (og_ru() ? 'ru' : '') . '?a_aid=kalmykovgroup', 'discovercars');
-og_partner('p-misto.jpg', 'GetYourGuide', 'Екскурсії та тури', 'Тури й квитки по всьому світу', '/t.php?s=getyourguide&c=phs4u9iX&erid=2VtzqwNw26b', 'getyourguide');
+og_partner('p-muzei.jpg', 'Tiqets', og_t('Квитки в музеї', 'Билеты в музеи'), og_t('Музеї та пам’ятки, квиток у телефоні', 'Музеи и достопримечательности, билет в телефоне'), '/t.php?s=tiqets&c=a8zFSilw&erid=2VtzqvcvbVq', 'tiqets');
 ?></div></section>
 
 <section class="read"><div class="nw"><div class="sh"><h2>Чому змінюється курс</h2><a class="all" href="/novyny"><span>Усі новини</span><?= og_ico('arrow-right') ?></a></div><?php og_news_cards($news); ?></div>

@@ -38,21 +38,18 @@ MODEL_ZAPAS = "claude-opus-5-5"  # если новая модель отклон
 
 SSYLKI = """Партнёрские ссылки (только эти, адреса копировать точно; короткие tpk.ro не ставить никогда):
 - перелёты, наш сайт Kalmykov Group: https://obmen-gagarina.site/nash.php?k=avia (в русской части в конец добавить &l=ru); сразу нужный рейс: https://obmen-gagarina.site/nash.php?k=avia&z=KRK&d=ROM (коды только из списка KRK WAW RZE BER BUD PRG ROM VIE VLC BCN MAD AGP ALC). Писать «на нашому сайті [Kalmykov Group](…)»
-- перелёты Trip.com, только как второй вариант для сравнения: https://obmen-gagarina.site/t.php?s=trip&c=Ja5tTGGB&erid=2Vtzqwjgr3R
 - отели, наш сайт Kalmykov Group: https://obmen-gagarina.site/nash.php?k=hotel (в русской части &l=ru); сразу город: &m= и одно из krakow warsaw berlin budapest prague rome vienna valencia barcelona madrid
-- отели Trip.com, второй вариант для сравнения: https://obmen-gagarina.site/t.php?s=trip&c=1DeF1SSj&erid=2Vtzqwjgr3R
 - eSIM Airalo: https://obmen-gagarina.site/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB
-- eSIM Saily: https://kalmykovgroup.com/go/saily?src=obmen
 - eSIM Yesim: https://obmen-gagarina.site/t.php?s=yesim&c=zUjs2mVk&erid=2VtzqvYUdeo
 - аренда авто DiscoverCars: https://www.discovercars.com/?a_aid=kalmykovgroup (в русской части https://www.discovercars.com/ru?a_aid=kalmykovgroup)
 - аренда авто, наша страница со странами: https://obmen-gagarina.site/orenda-avto (в русской части https://obmen-gagarina.site/ru/orenda-avto), ставить первой, DiscoverCars второй
 - аренда авто AutoEurope: https://obmen-gagarina.site/t.php?s=autoeurope&c=xafmmmCE&erid=2VtzqvskUKH
 - трансфер Welcome Pickups: https://obmen-gagarina.site/t.php?s=_&c=aOxEJWVl&erid=2VtzqvbScDV
-- экскурсии GetYourGuide: https://obmen-gagarina.site/t.php?s=getyourguide&c=phs4u9iX&erid=2VtzqwNw26b
 - билеты в музеи Tiqets: https://obmen-gagarina.site/t.php?s=tiqets&c=a8zFSilw&erid=2VtzqvcvbVq
 - камеры хранения Radical Storage: https://obmen-gagarina.site/t.php?s=radicalstorage&c=GETely1E&erid=2VtzqvuETbd
 Задержка рейса: сервис не называть, писать, что заявку на компенсацию подают на сайте авиакомпании бесплатно.
 НЕЛЬЗЯ упоминать и ставить (российские корни, решение Евгения 26.12.2026): Aviasales, Kiwitaxi, GetTransfer, WeGoTrip, Drimsim, Compensair, Economybookings, GetRentacar, Tripster, Sputnik8, AirHelp.
+НЕ СТАВИТЬ и не называть (30.12.2026, для сайта обменки программы не подтверждены, оплаты может не быть): Trip.com, GetYourGuide, Saily, Vio, Booking. Для сравнения цены советовать сайт самого отеля или авиакомпании.
 Автобусов нет (партнёра нет) — автобусные ссылки и тему автобусов не ставить."""
 
 # 26.12.2026 (Евгений: «всё, что с российскими корнями, снимай»). Тот же список проверяет tools/test_roboty.py

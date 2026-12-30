@@ -51,11 +51,11 @@ updated: 2026-12-10
 
 Квитки на літак дешевші, коли купуєте їх за кілька тижнів. Рейси з Жешува, Кракова, Варшави і Кишинева можна порівняти на нашому сайті [Kalmykov Group](https://obmen-gagarina.site/nash.php?k=avia).
 
-Інтернет у роумінгу коштує дорого, тому eSIM краще купити заздалегідь. Вона вмикається одразу після приземлення, а звичайний номер лишається для дзвінків. Пакети на одну країну чи на всю Європу є в [Airalo](https://obmen-gagarina.site/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB), [Saily](https://kalmykovgroup.com/go/saily?src=obmen) і [Yesim](https://obmen-gagarina.site/t.php?s=yesim&c=zUjs2mVk&erid=2VtzqvYUdeo).
+Інтернет у роумінгу коштує дорого, тому eSIM краще купити заздалегідь. Вона вмикається одразу після приземлення, а звичайний номер лишається для дзвінків. Пакети на одну країну чи на всю Європу є в [Airalo](https://obmen-gagarina.site/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB) і [Yesim](https://obmen-gagarina.site/t.php?s=yesim&c=zUjs2mVk&erid=2VtzqvYUdeo).
 
 Оренда авто на місці без бронювання майже завжди дорожча. Ціни прокатів в аеропортах і містах порівнюйте на [DiscoverCars](https://www.discovercars.com/?a_aid=kalmykovgroup) і [AutoEurope](https://obmen-gagarina.site/t.php?s=autoeurope&c=xafmmmCE&erid=2VtzqvskUKH). Великі прокати блокують заставу на кредитній картці. Якщо кредитки немає, шукайте прокат, який приймає дебетову картку: розмір застави й вимоги до картки написані в умовах кожної пропозиції.
 
-Трансфер з аеропорту до готелю з фіксованою ціною і водієм, який зустріне з табличкою, можна замовити на [Welcome Pickups](https://obmen-gagarina.site/t.php?s=_&c=aOxEJWVl&erid=2VtzqvbScDV). Готель з безкоштовним скасуванням шукайте на нашому сайті [Kalmykov Group](https://obmen-gagarina.site/nash.php?k=hotel), а ціну на той самий готель для порівняння дивіться на [Trip.com](https://obmen-gagarina.site/t.php?s=trip&c=1DeF1SSj&erid=2Vtzqwjgr3R).
+Трансфер з аеропорту до готелю з фіксованою ціною і водієм, який зустріне з табличкою, можна замовити на [Welcome Pickups](https://obmen-gagarina.site/t.php?s=_&c=aOxEJWVl&erid=2VtzqvbScDV). Готель з безкоштовним скасуванням шукайте на нашому сайті [Kalmykov Group](https://obmen-gagarina.site/nash.php?k=hotel), а ціну на той самий готель для порівняння дивіться на його власному сайті.
 
 ## Якщо рейс затримали
 
@@ -132,11 +132,11 @@ updated: 2026-12-10
 
 Билеты на самолёт дешевле, когда покупаете их за несколько недель. Рейсы из Жешува, Кракова, Варшавы и Кишинёва можно сравнить на нашем сайте [Kalmykov Group](https://obmen-gagarina.site/nash.php?k=avia&l=ru).
 
-Интернет в роуминге стоит дорого, поэтому eSIM лучше купить заранее. Она включается сразу после приземления, а обычный номер остаётся для звонков. Пакеты на одну страну или на всю Европу есть в [Airalo](https://obmen-gagarina.site/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB), [Saily](https://kalmykovgroup.com/go/saily?src=obmen) и [Yesim](https://obmen-gagarina.site/t.php?s=yesim&c=zUjs2mVk&erid=2VtzqvYUdeo).
+Интернет в роуминге стоит дорого, поэтому eSIM лучше купить заранее. Она включается сразу после приземления, а обычный номер остаётся для звонков. Пакеты на одну страну или на всю Европу есть в [Airalo](https://obmen-gagarina.site/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB) и [Yesim](https://obmen-gagarina.site/t.php?s=yesim&c=zUjs2mVk&erid=2VtzqvYUdeo).
 
 Аренда авто на месте без бронирования почти всегда дороже. Цены прокатов в аэропортах и городах сравнивайте на [DiscoverCars](https://www.discovercars.com/ru?a_aid=kalmykovgroup) и [AutoEurope](https://obmen-gagarina.site/t.php?s=autoeurope&c=xafmmmCE&erid=2VtzqvskUKH). Крупные прокаты блокируют залог на кредитной карте. Если кредитки нет, ищите прокат, который принимает дебетовую карту: размер залога и требования к карте написаны в условиях каждого предложения.
 
-Трансфер из аэропорта в отель с фиксированной ценой и водителем, который встретит с табличкой, можно заказать на [Welcome Pickups](https://obmen-gagarina.site/t.php?s=_&c=aOxEJWVl&erid=2VtzqvbScDV). Отель с бесплатной отменой ищите на нашем сайте [Kalmykov Group](https://obmen-gagarina.site/nash.php?k=hotel&l=ru), а цену на тот же отель для сравнения проверьте на [Trip.com](https://obmen-gagarina.site/t.php?s=trip&c=1DeF1SSj&erid=2Vtzqwjgr3R).
+Трансфер из аэропорта в отель с фиксированной ценой и водителем, который встретит с табличкой, можно заказать на [Welcome Pickups](https://obmen-gagarina.site/t.php?s=_&c=aOxEJWVl&erid=2VtzqvbScDV). Отель с бесплатной отменой ищите на нашем сайте [Kalmykov Group](https://obmen-gagarina.site/nash.php?k=hotel&l=ru), а цену на тот же отель для сравнения проверьте на его собственном сайте.
 
 ## Если рейс задержали
 
