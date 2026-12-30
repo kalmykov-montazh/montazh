@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-30T07:28Z",
+ "obnovleno": "2026-12-30T07:48Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 5 подходящих из 20 свежих",
-  "RTVE: 4 подходящих из 92 свежих",
-  "El País: 1 подходящих из 5 свежих",
+  "RTVE: 4 подходящих из 100 свежих",
+  "El País: 1 подходящих из 3 свежих",
   "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 3 подходящих из 26 свежих",
+  "20minutos: 3 подходящих из 28 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
@@ -48,15 +48,16 @@
    ]
   },
   {
-   "tema": "La intensa agenda política en 2027: de la investidura a la nueva cita con las urnas - EFE - Agencia de noticias",
+   "tema": "Feijóo y Abascal aseguran la investidura sin atar la entrada de Vox en el Gobierno - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
    "pervoe": "2026-12-30T07:18Z",
-   "poslednee": "2026-12-30T07:18Z",
+   "poslednee": "2026-12-30T07:39Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45RS1kUWNTYjFGUXZDYzJ6OTdvN21LMUpiS2hPdG14MzdtRnd5UUtQUVpXeS1MTk50emk3aF9NUlVDUXh5Tzg1aTVtMG0xcHRvMHlBeGw4Y3FqN0tVNFVrQ1F2Y1oxZw?oc=5"
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45RS1kUWNTYjFGUXZDYzJ6OTdvN21LMUpiS2hPdG14MzdtRnd5UUtQUVpXeS1MTk50emk3aF9NUlVDUXh5Tzg1aTVtMG0xcHRvMHlBeGw4Y3FqN0tVNFVrQ1F2Y1oxZw?oc=5",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FbEswLWdraEpkQVczRDVsMVlvb2dzWFByX1ZjYXJlT2JKMmtDX1dIQzFSdGdFMzNXTkRpMl9WX25IcHFDSk1MM0ttMUY2ai1jcGJ1SVNZVWlmQXhVbWMwRTNxTm83YV83b3NvejdhTHdYdVMtcjFoaFROSThGQQ?oc=5"
    ],
    "zametki": [
     {
@@ -64,6 +65,12 @@
      "zagolovok": "La intensa agenda política en 2027: de la investidura a la nueva cita con las urnas - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45RS1kUWNTYjFGUXZDYzJ6OTdvN21LMUpiS2hPdG14MzdtRnd5UUtQUVpXeS1MTk50emk3aF9NUlVDUXh5Tzg1aTVtMG0xcHRvMHlBeGw4Y3FqN0tVNFVrQ1F2Y1oxZw?oc=5",
      "vremya": "2026-12-30T07:18Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Feijóo y Abascal aseguran la investidura sin atar la entrada de Vox en el Gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FbEswLWdraEpkQVczRDVsMVlvb2dzWFByX1ZjYXJlT2JKMmtDX1dIQzFSdGdFMzNXTkRpMl9WX25IcHFDSk1MM0ttMUY2ai1jcGJ1SVNZVWlmQXhVbWMwRTNxTm83YV83b3NvejdhTHdYdVMtcjFoaFROSThGQQ?oc=5",
+     "vremya": "2026-12-30T07:39Z"
     }
    ]
   },
@@ -125,6 +132,7 @@
    "ssylki": [
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzMtZGpNbTBnc2RhZkRQaUJVUHNJbW1UcFl0MjlhUGNFN3RYWWhldGd3WjNoT3BpV1prc0VCY0hjZ2FOanZwTUlCcHd2aGM0YWNGRktxRkZkT3ZJSWtjZFFEakg1VGZ3eXFsZWxPQWlFaVJIbmUzT0xXbWdEUWJYZTA3R1RiWGEwVUFvZUhpMnRfZw?oc=5",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzYzRGVjT1FqelJiZFZJZFhzVHp0RGk5NnNmdnd4c3Q3WjFXNy1XUFhaeERjQkdtQ1F2cy1LZzg1SFRIUXJ1UDFlMGtuMFBNcDBjdlEtbzM0dkwtODdSWGhEcHVVUWNSbW5uVWpFSjNWSWJySnJ5NzJRc1J6NXcwTk5oVzN1dkJrU0haeE5PSm9fQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnZWeFF0QWVqVEVVUDZLeTNYT2tucHBjOFY0MWxkSFhnc3VOV0RRU0Y5dFU0emc3U01VTElRVUUtMUJBOFlVeW51M0JxT0ZmczUxVlVTVkpLXzBEYS1SSXJTNXdsdW9MaUVUdkhQS0ZkTmpMTXBWMUJZY0ptUVFDOXV4OU5ESDUwSVBJQjlBQVlfQ1VWLWc?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLW5JRnBqb191cXpjVkx5N09FcUFlWEV3Y016QlVuOTZkWEFYMDgyR2ZPcjFlanpIT3VBSWhKRUhhSFlfazJSX1YwZDFPUzJGbmRmZnBMT1d4VkxHdEJpMmRTZnZNbVhGVTZrR2lUclpiMGNlU01PNUY2ZjNSaXZsTU5SeXVNMnBxRFFIX19n?oc=5"
    ],
    "zametki": [
@@ -139,6 +147,12 @@
      "zagolovok": "Listado de municipios de Las Palmas en Elecciones Generales 2016 al Congreso - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzYzRGVjT1FqelJiZFZJZFhzVHp0RGk5NnNmdnd4c3Q3WjFXNy1XUFhaeERjQkdtQ1F2cy1LZzg1SFRIUXJ1UDFlMGtuMFBNcDBjdlEtbzM0dkwtODdSWGhEcHVVUWNSbW5uVWpFSjNWSWJySnJ5NzJRc1J6NXcwTk5oVzN1dkJrU0haeE5PSm9fQQ?oc=5",
      "vremya": "2026-12-30T06:36Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Listado de municipios de Araba/Álava en Elecciones Generales 2016 al Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnZWeFF0QWVqVEVVUDZLeTNYT2tucHBjOFY0MWxkSFhnc3VOV0RRU0Y5dFU0emc3U01VTElRVUUtMUJBOFlVeW51M0JxT0ZmczUxVlVTVkpLXzBEYS1SSXJTNXdsdW9MaUVUdkhQS0ZkTmpMTXBWMUJZY0ptUVFDOXV4OU5ESDUwSVBJQjlBQVlfQ1VWLWc?oc=5",
+     "vremya": "2026-12-30T06:38Z"
     },
     {
      "izd": "RTVE",
