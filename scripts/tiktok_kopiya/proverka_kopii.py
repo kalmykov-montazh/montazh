@@ -13,7 +13,7 @@ while True:
     if i in nuz: q = cv2.resize(f, (216, 384), interpolation=cv2.INTER_AREA); cv2.putText(q, f'{i / fps:.2f}', (4, 376), 0, .7, (0, 255, 255), 2); K.append(q)
     i += 1
 while len(K) % 10: K.append(np.zeros((384, 216, 3), np.uint8))
-cv2.imwrite(L, np.vstack([np.hstack(K[n:n + 10]) for n in range(0, len(K), 10)]), [1, 82])
+if K: cv2.imwrite(L, np.vstack([np.hstack(K[n:n + 10]) for n in range(0, len(K), 10)]), [1, 82])
 m = subprocess.run(['ffmpeg', '-hide_banner', '-i', V, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
 print('громкость', [x.strip() for x in m.splitlines() if x.strip().startswith('I:')][-1:], 'кадров', i)
 from faster_whisper import WhisperModel
