@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-30T11:10Z",
+ "obnovleno": "2026-12-30T11:30Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 13 свежих",
-  "RTVE: 4 подходящих из 92 свежих",
-  "El País: 2 подходящих из 11 свежих",
-  "El Mundo: 1 подходящих из 6 свежих",
-  "20minutos: 2 подходящих из 26 свежих",
-  "Europa Press: 3 подходящих из 6 свежих",
+  "EFE: 1 подходящих из 19 свежих",
+  "RTVE: 5 подходящих из 100 свежих",
+  "El País: 0 подходящих из 11 свежих",
+  "El Mundo: 1 подходящих из 8 свежих",
+  "20minutos: 2 подходящих из 27 свежих",
+  "Europa Press: 3 подходящих из 8 свежих",
   "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
@@ -213,6 +213,68 @@
    ]
   },
   {
+   "tema": "Resultados Elecciones Generales 2016 al Congreso en Centro - RTVE.es - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-30T06:36Z",
+   "poslednee": "2026-12-30T10:58Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzYzRGVjT1FqelJiZFZJZFhzVHp0RGk5NnNmdnd4c3Q3WjFXNy1XUFhaeERjQkdtQ1F2cy1LZzg1SFRIUXJ1UDFlMGtuMFBNcDBjdlEtbzM0dkwtODdSWGhEcHVVUWNSbW5uVWpFSjNWSWJySnJ5NzJRc1J6NXcwTk5oVzN1dkJrU0haeE5PSm9fQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnZWeFF0QWVqVEVVUDZLeTNYT2tucHBjOFY0MWxkSFhnc3VOV0RRU0Y5dFU0emc3U01VTElRVUUtMUJBOFlVeW51M0JxT0ZmczUxVlVTVkpLXzBEYS1SSXJTNXdsdW9MaUVUdkhQS0ZkTmpMTXBWMUJZY0ptUVFDOXV4OU5ESDUwSVBJQjlBQVlfQ1VWLWc?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLW5JRnBqb191cXpjVkx5N09FcUFlWEV3Y016QlVuOTZkWEFYMDgyR2ZPcjFlanpIT3VBSWhKRUhhSFlfazJSX1YwZDFPUzJGbmRmZnBMT1d4VkxHdEJpMmRTZnZNbVhGVTZrR2lUclpiMGNlU01PNUY2ZjNSaXZsTU5SeXVNMnBxRFFIX19n?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZjVucDlsazl1T09LeXVyY1RqVlpDOWVPbWVZekhscTBJQ0YxSEVvUVcwOHd0emFZLWR6Q0tFVGMyRDhFbk0zeVM1SlFGeXFHa1UxVFJYRlk3Wm1IZ0hJSUxwMWRrNW1aV3FvUXpzSHlRczZoRXBORm1UR2J0TDl2Q0JJMXQtcnJnUHQ1aQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWZsUFUxVE5fWTc1VFZfUTZtdzNXRUlCR0laVzU2Wnd0TjhvMjNvbVd2dWU3WDNFNFhTbDdKUGoxMzBxQ3lMejZtWVEyOWIwWUcycnlsem5VZTd4Z3hWUDlvZ1VybXlJTGtGWkRXS1JfclNscVk1dmNaTUMyU0ZYMWN4N2tqQUU2a2lyOA?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXBodUVCRU5EbzlMU05qOV8yZ0hvbUYtRTlVMVFFOUN1bmY5OEF3T3ZHb0JQOExmUllheHA4cUFGMDFMazY1NkRlRjJ3bjZoOF9HZXl2cVNRYmYwSmY4TzkwWkRzQ28wT3FDYW1lUVhiN2NsOTNkUUQ1ZUtFWlUyYmV1MFAxQ2xnendWbGlzMA?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWw5dG1zSEdtUlctUWJLVE1QZnc0a1k1VGUxaDRsUm5VN3ktczYwc2poaWlQOTNuLVJPTnVNU3RCWVVVRG1Oek51WTJQS2dwY2RleWhSRWdQX0Z5X3B1X1p4ODR5d2FLdm85YlpXckltNm9UUjNncU40YWFoNXJDLUtVWFBwY0lVWVFJ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Listado de municipios de Las Palmas en Elecciones Generales 2016 al Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzYzRGVjT1FqelJiZFZJZFhzVHp0RGk5NnNmdnd4c3Q3WjFXNy1XUFhaeERjQkdtQ1F2cy1LZzg1SFRIUXJ1UDFlMGtuMFBNcDBjdlEtbzM0dkwtODdSWGhEcHVVUWNSbW5uVWpFSjNWSWJySnJ5NzJRc1J6NXcwTk5oVzN1dkJrU0haeE5PSm9fQQ?oc=5",
+     "vremya": "2026-12-30T06:36Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Listado de municipios de Araba/Álava en Elecciones Generales 2016 al Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnZWeFF0QWVqVEVVUDZLeTNYT2tucHBjOFY0MWxkSFhnc3VOV0RRU0Y5dFU0emc3U01VTElRVUUtMUJBOFlVeW51M0JxT0ZmczUxVlVTVkpLXzBEYS1SSXJTNXdsdW9MaUVUdkhQS0ZkTmpMTXBWMUJZY0ptUVFDOXV4OU5ESDUwSVBJQjlBQVlfQ1VWLWc?oc=5",
+     "vremya": "2026-12-30T06:38Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Latina - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLW5JRnBqb191cXpjVkx5N09FcUFlWEV3Y016QlVuOTZkWEFYMDgyR2ZPcjFlanpIT3VBSWhKRUhhSFlfazJSX1YwZDFPUzJGbmRmZnBMT1d4VkxHdEJpMmRTZnZNbVhGVTZrR2lUclpiMGNlU01PNUY2ZjNSaXZsTU5SeXVNMnBxRFFIX19n?oc=5",
+     "vremya": "2026-12-30T06:58Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Málaga-Este - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZjVucDlsazl1T09LeXVyY1RqVlpDOWVPbWVZekhscTBJQ0YxSEVvUVcwOHd0emFZLWR6Q0tFVGMyRDhFbk0zeVM1SlFGeXFHa1UxVFJYRlk3Wm1IZ0hJSUxwMWRrNW1aV3FvUXpzSHlRczZoRXBORm1UR2J0TDl2Q0JJMXQtcnJnUHQ1aQ?oc=5",
+     "vremya": "2026-12-30T07:40Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Carret y Alamos - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWZsUFUxVE5fWTc1VFZfUTZtdzNXRUlCR0laVzU2Wnd0TjhvMjNvbVd2dWU3WDNFNFhTbDdKUGoxMzBxQ3lMejZtWVEyOWIwWUcycnlsem5VZTd4Z3hWUDlvZ1VybXlJTGtGWkRXS1JfclNscVk1dmNaTUMyU0ZYMWN4N2tqQUU2a2lyOA?oc=5",
+     "vremya": "2026-12-30T08:53Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Listado de municipios de La Rioja en Elecciones Generales 2016 al Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXBodUVCRU5EbzlMU05qOV8yZ0hvbUYtRTlVMVFFOUN1bmY5OEF3T3ZHb0JQOExmUllheHA4cUFGMDFMazY1NkRlRjJ3bjZoOF9HZXl2cVNRYmYwSmY4TzkwWkRzQ28wT3FDYW1lUVhiN2NsOTNkUUQ1ZUtFWlUyYmV1MFAxQ2xnendWbGlzMA?oc=5",
+     "vremya": "2026-12-30T10:42Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Centro - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWw5dG1zSEdtUlctUWJLVE1QZnc0a1k1VGUxaDRsUm5VN3ktczYwc2poaWlQOTNuLVJPTnVNU3RCWVVVRG1Oek51WTJQS2dwY2RleWhSRWdQX0Z5X3B1X1p4ODR5d2FLdm85YlpXckltNm9UUjNncU40YWFoNXJDLUtVWFBwY0lVWVFJ?oc=5",
+     "vremya": "2026-12-30T10:58Z"
+    }
+   ]
+  },
+  {
    "tema": "La vivienda no admite más experimentos",
    "izdaniy": 1,
    "izdaniya": [
@@ -229,6 +291,26 @@
      "zagolovok": "La vivienda no admite más experimentos",
      "ssylka": "https://www.expansion.com/opinion/2026/12/30/vivienda-admite-experimentos.html",
      "vremya": "2026-12-30T10:51Z"
+    }
+   ]
+  },
+  {
+   "tema": "Armengol pide a la militancia del PSOE defender el legado de Sánchez y movilizarse ya para ganar las elecciones de mayo",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-30T10:38Z",
+   "poslednee": "2026-12-30T10:38Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-armengol-pide-militancia-psoe-defender-legado-sanchez-movilizarse-ya-ganar-elecciones-mayo-20261230113841.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Armengol pide a la militancia del PSOE defender el legado de Sánchez y movilizarse ya para ganar las elecciones de mayo",
+     "ssylka": "https://www.europapress.es/nacional/noticia-armengol-pide-militancia-psoe-defender-legado-sanchez-movilizarse-ya-ganar-elecciones-mayo-20261230113841.html",
+     "vremya": "2026-12-30T10:38Z"
     }
    ]
   },
@@ -356,54 +438,6 @@
      "zagolovok": "El SMI sube un 5,3% a partir de este viernes, hasta los 1.286 euros mensuales",
      "ssylka": "https://www.europapress.es/economia/laboral-00346/noticia-smi-sube-53-partir-viernes-1286-euros-mensuales-20261230101149.html",
      "vremya": "2026-12-30T09:11Z"
-    }
-   ]
-  },
-  {
-   "tema": "Resultados Elecciones Generales 2016 al Congreso en Carret y Alamos - RTVE.es - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-30T06:36Z",
-   "poslednee": "2026-12-30T08:53Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzYzRGVjT1FqelJiZFZJZFhzVHp0RGk5NnNmdnd4c3Q3WjFXNy1XUFhaeERjQkdtQ1F2cy1LZzg1SFRIUXJ1UDFlMGtuMFBNcDBjdlEtbzM0dkwtODdSWGhEcHVVUWNSbW5uVWpFSjNWSWJySnJ5NzJRc1J6NXcwTk5oVzN1dkJrU0haeE5PSm9fQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnZWeFF0QWVqVEVVUDZLeTNYT2tucHBjOFY0MWxkSFhnc3VOV0RRU0Y5dFU0emc3U01VTElRVUUtMUJBOFlVeW51M0JxT0ZmczUxVlVTVkpLXzBEYS1SSXJTNXdsdW9MaUVUdkhQS0ZkTmpMTXBWMUJZY0ptUVFDOXV4OU5ESDUwSVBJQjlBQVlfQ1VWLWc?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLW5JRnBqb191cXpjVkx5N09FcUFlWEV3Y016QlVuOTZkWEFYMDgyR2ZPcjFlanpIT3VBSWhKRUhhSFlfazJSX1YwZDFPUzJGbmRmZnBMT1d4VkxHdEJpMmRTZnZNbVhGVTZrR2lUclpiMGNlU01PNUY2ZjNSaXZsTU5SeXVNMnBxRFFIX19n?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZjVucDlsazl1T09LeXVyY1RqVlpDOWVPbWVZekhscTBJQ0YxSEVvUVcwOHd0emFZLWR6Q0tFVGMyRDhFbk0zeVM1SlFGeXFHa1UxVFJYRlk3Wm1IZ0hJSUxwMWRrNW1aV3FvUXpzSHlRczZoRXBORm1UR2J0TDl2Q0JJMXQtcnJnUHQ1aQ?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWZsUFUxVE5fWTc1VFZfUTZtdzNXRUlCR0laVzU2Wnd0TjhvMjNvbVd2dWU3WDNFNFhTbDdKUGoxMzBxQ3lMejZtWVEyOWIwWUcycnlsem5VZTd4Z3hWUDlvZ1VybXlJTGtGWkRXS1JfclNscVk1dmNaTUMyU0ZYMWN4N2tqQUU2a2lyOA?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Listado de municipios de Las Palmas en Elecciones Generales 2016 al Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzYzRGVjT1FqelJiZFZJZFhzVHp0RGk5NnNmdnd4c3Q3WjFXNy1XUFhaeERjQkdtQ1F2cy1LZzg1SFRIUXJ1UDFlMGtuMFBNcDBjdlEtbzM0dkwtODdSWGhEcHVVUWNSbW5uVWpFSjNWSWJySnJ5NzJRc1J6NXcwTk5oVzN1dkJrU0haeE5PSm9fQQ?oc=5",
-     "vremya": "2026-12-30T06:36Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Listado de municipios de Araba/Álava en Elecciones Generales 2016 al Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnZWeFF0QWVqVEVVUDZLeTNYT2tucHBjOFY0MWxkSFhnc3VOV0RRU0Y5dFU0emc3U01VTElRVUUtMUJBOFlVeW51M0JxT0ZmczUxVlVTVkpLXzBEYS1SSXJTNXdsdW9MaUVUdkhQS0ZkTmpMTXBWMUJZY0ptUVFDOXV4OU5ESDUwSVBJQjlBQVlfQ1VWLWc?oc=5",
-     "vremya": "2026-12-30T06:38Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Latina - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLW5JRnBqb191cXpjVkx5N09FcUFlWEV3Y016QlVuOTZkWEFYMDgyR2ZPcjFlanpIT3VBSWhKRUhhSFlfazJSX1YwZDFPUzJGbmRmZnBMT1d4VkxHdEJpMmRTZnZNbVhGVTZrR2lUclpiMGNlU01PNUY2ZjNSaXZsTU5SeXVNMnBxRFFIX19n?oc=5",
-     "vremya": "2026-12-30T06:58Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Málaga-Este - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZjVucDlsazl1T09LeXVyY1RqVlpDOWVPbWVZekhscTBJQ0YxSEVvUVcwOHd0emFZLWR6Q0tFVGMyRDhFbk0zeVM1SlFGeXFHa1UxVFJYRlk3Wm1IZ0hJSUxwMWRrNW1aV3FvUXpzSHlRczZoRXBORm1UR2J0TDl2Q0JJMXQtcnJnUHQ1aQ?oc=5",
-     "vremya": "2026-12-30T07:40Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Carret y Alamos - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWZsUFUxVE5fWTc1VFZfUTZtdzNXRUlCR0laVzU2Wnd0TjhvMjNvbVd2dWU3WDNFNFhTbDdKUGoxMzBxQ3lMejZtWVEyOWIwWUcycnlsem5VZTd4Z3hWUDlvZ1VybXlJTGtGWkRXS1JfclNscVk1dmNaTUMyU0ZYMWN4N2tqQUU2a2lyOA?oc=5",
-     "vremya": "2026-12-30T08:53Z"
     }
    ]
   },
