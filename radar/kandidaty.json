@@ -1,96 +1,16 @@
 {
- "obnovleno": "2026-12-30T13:52Z",
+ "obnovleno": "2026-12-30T14:12Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 10 подходящих из 22 свежих",
-  "RTVE: 1 подходящих из 88 свежих",
-  "El País: 3 подходящих из 10 свежих",
-  "El Mundo: 5 подходящих из 14 свежих",
-  "20minutos: 6 подходящих из 25 свежих",
-  "Europa Press: 2 подходящих из 5 свежих",
+  "EFE: 5 подходящих из 19 свежих",
+  "RTVE: 1 подходящих из 60 свежих",
+  "El País: 4 подходящих из 11 свежих",
+  "El Mundo: 5 подходящих из 15 свежих",
+  "20minutos: 4 подходящих из 25 свежих",
+  "Europa Press: 2 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
-  {
-   "tema": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
-   "izdaniy": 6,
-   "izdaniya": [
-    "EFE",
-    "El Mundo",
-    "El País",
-    "Europa Press",
-    "Expansión",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-30T08:00Z",
-   "poslednee": "2026-12-30T08:44Z",
-   "ssylki": [
-    "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
-    "https://www.europapress.es/economia/macroeconomia-00338/noticia-ipc-modera-cinco-decimas-diciembre-cierra-ano-35-bajada-carburantes-20261230090126.html",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxPdERuaHA4OEVDVE1HZU1KU2I2Y0g0UjdpWVBrZ2tpaWdjOVFwbDgxZk9VUnA3YVFJeDBGM3EybHVMTFQxOE14NU1yZTYtNUlKZVBBcUlMTmZyTzVYXzlDMlpfbkZQaHRmOURtV1o4YXhWMGhZWkt0Q3lMOHdyMGxTSWhBU3JEaGc4cW9OeVUwTGIyNU5aOHYxeTJxb2s1QQ?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxPdERuaHA4OEVDVE1HZU1KU2I2Y0g0UjdpWVBrZ2tpaWdjOVFwbDgxZk9VUnA3YVFJeDBGM3EybHVMTFQxOE14NU1yZTYtNUlKZVBBcUlMTmZyTzVYXzlDMlpfbkZQaHRmOURtV1o4YXhWMGhZWkt0Q3lMOHdyMGxTSWhBU3JEaGc4cW9OeVUwTGIyNU5aOHYxeTJxb2s1QQ?oc=5",
-    "https://www.expansion.com/economia/2026/12/30/ipc-modera-cinco-decimas-cierra-ano-3-5-descenso-carburantes.html",
-    "https://www.elmundo.es/economia/macroeconomia/2026/12/30/6b34bbd3e4d4d8a3408b4580.html",
-    "https://www.elmundo.es/economia/macroeconomia/2026/12/30/6b34bbd3e4d4d8a3408b4580.html",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oRDF1NGJoR3dxY0p1UnBFWFRwVEpyUS00N3lxaHZRUXdEazhXbldtQndIV0NlNUtfXy00Yl9EcmRZakhZTjhVcElSdzJyaUhsNmpmYmhmNnkxOU1RNlcxRm1SRDlHOUdFN1ZiSWlBbWFfblBLR0E?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "La inflación cae al 3,5% en diciembre por la bajada del precio de los carburantes",
-     "ssylka": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
-     "vremya": "2026-12-30T08:00Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El IPC se modera cinco décimas en diciembre y cierra el año en el 3,5% por la bajada de los carburantes",
-     "ssylka": "https://www.europapress.es/economia/macroeconomia-00338/noticia-ipc-modera-cinco-decimas-diciembre-cierra-ano-35-bajada-carburantes-20261230090126.html",
-     "vremya": "2026-12-30T08:01Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "La inflación se modera al 3,5% por la tregua de los carburantes pero cierra el año en el nivel más alto desde 2022 - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdERuaHA4OEVDVE1HZU1KU2I2Y0g0UjdpWVBrZ2tpaWdjOVFwbDgxZk9VUnA3YVFJeDBGM3EybHVMTFQxOE14NU1yZTYtNUlKZVBBcUlMTmZyTzVYXzlDMlpfbkZQaHRmOURtV1o4YXhWMGhZWkt0Q3lMOHdyMGxTSWhBU3JEaGc4cW9OeVUwTGIyNU5aOHYxeTJxb2s1QQ?oc=5",
-     "vremya": "2026-12-30T08:02Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "La inflación se modera al 3,5% por la tregua de los carburantes pero cierra el año en su nivel más alto desde 2022 - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdERuaHA4OEVDVE1HZU1KU2I2Y0g0UjdpWVBrZ2tpaWdjOVFwbDgxZk9VUnA3YVFJeDBGM3EybHVMTFQxOE14NU1yZTYtNUlKZVBBcUlMTmZyTzVYXzlDMlpfbkZQaHRmOURtV1o4YXhWMGhZWkt0Q3lMOHdyMGxTSWhBU3JEaGc4cW9OeVUwTGIyNU5aOHYxeTJxb2s1QQ?oc=5",
-     "vremya": "2026-12-30T08:02Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "El IPC se modera cinco décimas y cierra el año en el 3,5% por el descenso de los carburantes",
-     "ssylka": "https://www.expansion.com/economia/2026/12/30/ipc-modera-cinco-decimas-cierra-ano-3-5-descenso-carburantes.html",
-     "vremya": "2026-12-30T08:05Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El IPC se modera cinco décimas en diciembre y cierra el año en el 3,5% por la bajada de los carburantes",
-     "ssylka": "https://www.elmundo.es/economia/macroeconomia/2026/12/30/6b34bbd3e4d4d8a3408b4580.html",
-     "vremya": "2026-12-30T08:07Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Los precios se moderan al 3,5% por el freno de los carburantes en el diciembre más caro desde 2022",
-     "ssylka": "https://www.elmundo.es/economia/macroeconomia/2026/12/30/6b34bbd3e4d4d8a3408b4580.html",
-     "vremya": "2026-12-30T08:07Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La inflación se modera al 3,5 % en diciembre por los carburantes - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oRDF1NGJoR3dxY0p1UnBFWFRwVEpyUS00N3lxaHZRUXdEazhXbldtQndIV0NlNUtfXy00Yl9EcmRZakhZTjhVcElSdzJyaUhsNmpmYmhmNnkxOU1RNlcxRm1SRDlHOUdFN1ZiSWlBbWFfblBLR0E?oc=5",
-     "vremya": "2026-12-30T08:14Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
-     "ssylka": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
-     "vremya": "2026-12-30T08:44Z"
-    }
-   ]
-  },
   {
    "tema": "Prisión para el joven detenido como presunto autor del ciberataque que afectó a la DGT",
    "izdaniy": 4,
@@ -237,6 +157,54 @@
      "zagolovok": "La DGT comienza a retomar sus servicios telemáticos tras el ciberataque y ya está matriculando vehículos - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV3RTelI2V2FCZVVvRnFHSzh4ZDRvTXh3TFdGSU5CX0YwOHl4Sjd0Z3pWQmJCWXMxWXFpYW5yOGZWZUhURmxuYTVJdXhXWDYwUWFnVHpJYlFXV212ZEhKLVZDbGJ0a3AwQWNTLWFsU2hLakIzRXRmMHliXzV4azBvLVF4X1hMTDZTblFZSDIzTnUwaUZaY29RVGNFWnVnZkhVaHRMYnJsOGVvQ2Rk?oc=5",
      "vremya": "2026-12-30T09:45Z"
+    }
+   ]
+  },
+  {
+   "tema": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "El País"
+   ],
+   "pervoe": "2026-12-30T08:14Z",
+   "poslednee": "2026-12-30T08:44Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oRDF1NGJoR3dxY0p1UnBFWFRwVEpyUS00N3lxaHZRUXdEazhXbldtQndIV0NlNUtfXy00Yl9EcmRZakhZTjhVcElSdzJyaUhsNmpmYmhmNnkxOU1RNlcxRm1SRDlHOUdFN1ZiSWlBbWFfblBLR0E?oc=5",
+    "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La inflación se modera al 3,5 % en diciembre por los carburantes - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oRDF1NGJoR3dxY0p1UnBFWFRwVEpyUS00N3lxaHZRUXdEazhXbldtQndIV0NlNUtfXy00Yl9EcmRZakhZTjhVcElSdzJyaUhsNmpmYmhmNnkxOU1RNlcxRm1SRDlHOUdFN1ZiSWlBbWFfblBLR0E?oc=5",
+     "vremya": "2026-12-30T08:14Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
+     "ssylka": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
+     "vremya": "2026-12-30T08:44Z"
+    }
+   ]
+  },
+  {
+   "tema": "Hacienda lanza una estadística sobre empleo público a quince días del cambio de gobierno con un alza del 1,89% en las contrataciones",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-30T13:51Z",
+   "poslednee": "2026-12-30T13:51Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/hacienda-lanza-una-estadistica-sobre-empleo-publico-quince-dias-cambio-gobierno-con-un-alza-1-89-las-contrataciones_7079146_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Hacienda lanza una estadística sobre empleo público a quince días del cambio de gobierno con un alza del 1,89% en las contrataciones",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/hacienda-lanza-una-estadistica-sobre-empleo-publico-quince-dias-cambio-gobierno-con-un-alza-1-89-las-contrataciones_7079146_0.html",
+     "vremya": "2026-12-30T13:51Z"
     }
    ]
   },
@@ -388,6 +356,26 @@
    ]
   },
   {
+   "tema": "El juez deja al borde del banquillo a un capitán de la Guardia Civil acusado de ayudar a colar alijos de cocaína por el puerto de Valencia",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-30T12:47Z",
+   "poslednee": "2026-12-30T12:47Z",
+   "ssylki": [
+    "https://elpais.com/espana/2026-12-30/el-juez-deja-al-borde-del-banquillo-a-un-capitan-de-la-guardia-civil-que-ayudo-a-colar-grandes-alijos-de-cocaina-por-el-puerto-de-valencia.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El juez deja al borde del banquillo a un capitán de la Guardia Civil acusado de ayudar a colar alijos de cocaína por el puerto de Valencia",
+     "ssylka": "https://elpais.com/espana/2026-12-30/el-juez-deja-al-borde-del-banquillo-a-un-capitan-de-la-guardia-civil-que-ayudo-a-colar-grandes-alijos-de-cocaina-por-el-puerto-de-valencia.html",
+     "vremya": "2026-12-30T12:47Z"
+    }
+   ]
+  },
+  {
    "tema": "Madrid recurre ante el Tribunal Constitucional el decreto estatal de vivienda por invadir competencias - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -463,7 +451,7 @@
    ]
   },
   {
-   "tema": "Sanidad alerta del riesgo de lesiones en la piel y sobrecalentamiento con ciertos modelos de las gafas inteligentes Meta",
+   "tema": "Sanidad alerta del riesgo de lesiones en la piel y sobrecalentamiento con ciertos modelos de las gafas Meta",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -471,12 +459,19 @@
    "pervoe": "2026-12-30T12:24Z",
    "poslednee": "2026-12-30T12:24Z",
    "ssylki": [
+    "https://www.20minutos.es/salud/sanidad-alerta-riesgo-lesiones-piel-sobrecalentamiento-con-ciertos-modelos-las-gafas-inteligentes-meta_7079125_0.html",
     "https://www.20minutos.es/salud/sanidad-alerta-riesgo-lesiones-piel-sobrecalentamiento-con-ciertos-modelos-las-gafas-inteligentes-meta_7079125_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "Sanidad alerta del riesgo de lesiones en la piel y sobrecalentamiento con ciertos modelos de las gafas inteligentes Meta",
+     "ssylka": "https://www.20minutos.es/salud/sanidad-alerta-riesgo-lesiones-piel-sobrecalentamiento-con-ciertos-modelos-las-gafas-inteligentes-meta_7079125_0.html",
+     "vremya": "2026-12-30T12:24Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Sanidad alerta del riesgo de lesiones en la piel y sobrecalentamiento con ciertos modelos de las gafas Meta",
      "ssylka": "https://www.20minutos.es/salud/sanidad-alerta-riesgo-lesiones-piel-sobrecalentamiento-con-ciertos-modelos-las-gafas-inteligentes-meta_7079125_0.html",
      "vremya": "2026-12-30T12:24Z"
     }
@@ -814,46 +809,6 @@
      "zagolovok": "Dime cómo vas al trabajo y te diré cuánto te ha afectado la inflación: el combustible marca la diferencia en 2026 - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU1NNMy1JMTVWVkZIRFAzbFliV2ZaSDJLYkVnbTJFWlNTNzcwVnhqb05DSUM1VGM3YmYzUDRrV3VkOWc2YVNmbUxKQWlkQWhPU3hQNUpHN1NnZ2JRNUVqc3g2dUdVT3hoWU5hQ284ZFc0cFJxTHF0YkszalpIaXlRekJONE93cW5CaHZFd0ViYzdTN1Nk?oc=5",
      "vremya": "2026-12-30T08:47Z"
-    }
-   ]
-  },
-  {
-   "tema": "La inflación cerrará en el 3,6% este año tras el shock energético provocado por la guerra en Irán",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-30T08:00Z",
-   "poslednee": "2026-12-30T08:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/inflacion-cerrara-media-3-6-este-ano-por-shock-energetico-provocado-por-guerra-iran_7078954_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La inflación cerrará en el 3,6% este año tras el shock energético provocado por la guerra en Irán",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/inflacion-cerrara-media-3-6-este-ano-por-shock-energetico-provocado-por-guerra-iran_7078954_0.html",
-     "vremya": "2026-12-30T08:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno cree que Feijóo desvía la atención con el traspaso de poderes ante la negociación \"clandestina\" con Vox",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-30T07:56Z",
-   "poslednee": "2026-12-30T07:56Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-saiz-cree-feijoo-desvia-atencion-traspaso-poderes-no-hablar-vox-no-hay-quejas-internas-20261230085605.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Gobierno cree que Feijóo desvía la atención con el traspaso de poderes ante la negociación \"clandestina\" con Vox",
-     "ssylka": "https://www.europapress.es/nacional/noticia-saiz-cree-feijoo-desvia-atencion-traspaso-poderes-no-hablar-vox-no-hay-quejas-internas-20261230085605.html",
-     "vremya": "2026-12-30T07:56Z"
     }
    ]
   }
