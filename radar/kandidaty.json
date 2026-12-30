@@ -1,11 +1,11 @@
 {
- "obnovleno": "2026-12-30T11:38Z",
+ "obnovleno": "2026-12-30T11:50Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 19 свежих",
-  "RTVE: 5 подходящих из 86 свежих",
+  "EFE: 3 подходящих из 22 свежих",
+  "RTVE: 2 подходящих из 68 свежих",
   "El País: 0 подходящих из 12 свежих",
-  "El Mundo: 1 подходящих из 8 свежих",
+  "El Mundo: 0 подходящих из 9 свежих",
   "20minutos: 1 подходящих из 26 свежих",
   "Europa Press: 3 подходящих из 8 свежих",
   "Expansión: 1 подходящих из 2 свежих"
@@ -209,6 +209,40 @@
      "zagolovok": "La DGT comienza a retomar sus servicios telemáticos tras el ciberataque y ya está matriculando vehículos - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV3RTelI2V2FCZVVvRnFHSzh4ZDRvTXh3TFdGSU5CX0YwOHl4Sjd0Z3pWQmJCWXMxWXFpYW5yOGZWZUhURmxuYTVJdXhXWDYwUWFnVHpJYlFXV212ZEhKLVZDbGJ0a3AwQWNTLWFsU2hLakIzRXRmMHliXzV4azBvLVF4X1hMTDZTblFZSDIzTnUwaUZaY29RVGNFWnVnZkhVaHRMYnJsOGVvQ2Rk?oc=5",
      "vremya": "2026-12-30T09:45Z"
+    }
+   ]
+  },
+  {
+   "tema": "Armengol ve «alucinante» que Feijóo vaya a la investidura sin un acuerdo previo con Vox - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-30T07:18Z",
+   "poslednee": "2026-12-30T11:45Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45RS1kUWNTYjFGUXZDYzJ6OTdvN21LMUpiS2hPdG14MzdtRnd5UUtQUVpXeS1MTk50emk3aF9NUlVDUXh5Tzg1aTVtMG0xcHRvMHlBeGw4Y3FqN0tVNFVrQ1F2Y1oxZw?oc=5",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FbEswLWdraEpkQVczRDVsMVlvb2dzWFByX1ZjYXJlT2JKMmtDX1dIQzFSdGdFMzNXTkRpMl9WX25IcHFDSk1MM0ttMUY2ai1jcGJ1SVNZVWlmQXhVbWMwRTNxTm83YV83b3NvejdhTHdYdVMtcjFoaFROSThGQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RQWYyMmJkQXl4djBOa255am5KdGdBQzI3Yk5RRHJack5TcnNUU0JtRlR4ZWF0SnNNbktBR2ktWG9sZFVZY0ZLN3ZDUEIxZHo4Y1ZCQXp0dkRKS0g1RVZsQklXSzRUQWY3U0NHWVlXdWpxNU95Y3FvQThTUXFva0U?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La intensa agenda política en 2027: de la investidura a la nueva cita con las urnas - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45RS1kUWNTYjFGUXZDYzJ6OTdvN21LMUpiS2hPdG14MzdtRnd5UUtQUVpXeS1MTk50emk3aF9NUlVDUXh5Tzg1aTVtMG0xcHRvMHlBeGw4Y3FqN0tVNFVrQ1F2Y1oxZw?oc=5",
+     "vremya": "2026-12-30T07:18Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Feijóo y Abascal aseguran la investidura sin atar la entrada de Vox en el Gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FbEswLWdraEpkQVczRDVsMVlvb2dzWFByX1ZjYXJlT2JKMmtDX1dIQzFSdGdFMzNXTkRpMl9WX25IcHFDSk1MM0ttMUY2ai1jcGJ1SVNZVWlmQXhVbWMwRTNxTm83YV83b3NvejdhTHdYdVMtcjFoaFROSThGQQ?oc=5",
+     "vremya": "2026-12-30T07:39Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Armengol ve «alucinante» que Feijóo vaya a la investidura sin un acuerdo previo con Vox - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RQWYyMmJkQXl4djBOa255am5KdGdBQzI3Yk5RRHJack5TcnNUU0JtRlR4ZWF0SnNNbktBR2ktWG9sZFVZY0ZLN3ZDUEIxZHo4Y1ZCQXp0dkRKS0g1RVZsQklXSzRUQWY3U0NHWVlXdWpxNU95Y3FvQThTUXFva0U?oc=5",
+     "vremya": "2026-12-30T11:45Z"
     }
    ]
   },
@@ -538,33 +572,6 @@
      "zagolovok": "Niebla, olas y frío ponen este miércoles en riesgo a una docena de provincias españolas",
      "ssylka": "https://www.elmundo.es/espana/2026/12/30/6b34b78221efa0d12c8b456f.html",
      "vremya": "2026-12-30T07:49Z"
-    }
-   ]
-  },
-  {
-   "tema": "Feijóo y Abascal aseguran la investidura sin atar la entrada de Vox en el Gobierno - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-30T07:18Z",
-   "poslednee": "2026-12-30T07:39Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45RS1kUWNTYjFGUXZDYzJ6OTdvN21LMUpiS2hPdG14MzdtRnd5UUtQUVpXeS1MTk50emk3aF9NUlVDUXh5Tzg1aTVtMG0xcHRvMHlBeGw4Y3FqN0tVNFVrQ1F2Y1oxZw?oc=5",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FbEswLWdraEpkQVczRDVsMVlvb2dzWFByX1ZjYXJlT2JKMmtDX1dIQzFSdGdFMzNXTkRpMl9WX25IcHFDSk1MM0ttMUY2ai1jcGJ1SVNZVWlmQXhVbWMwRTNxTm83YV83b3NvejdhTHdYdVMtcjFoaFROSThGQQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La intensa agenda política en 2027: de la investidura a la nueva cita con las urnas - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45RS1kUWNTYjFGUXZDYzJ6OTdvN21LMUpiS2hPdG14MzdtRnd5UUtQUVpXeS1MTk50emk3aF9NUlVDUXh5Tzg1aTVtMG0xcHRvMHlBeGw4Y3FqN0tVNFVrQ1F2Y1oxZw?oc=5",
-     "vremya": "2026-12-30T07:18Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Feijóo y Abascal aseguran la investidura sin atar la entrada de Vox en el Gobierno - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FbEswLWdraEpkQVczRDVsMVlvb2dzWFByX1ZjYXJlT2JKMmtDX1dIQzFSdGdFMzNXTkRpMl9WX25IcHFDSk1MM0ttMUY2ai1jcGJ1SVNZVWlmQXhVbWMwRTNxTm83YV83b3NvejdhTHdYdVMtcjFoaFROSThGQQ?oc=5",
-     "vremya": "2026-12-30T07:39Z"
     }
    ]
   },
