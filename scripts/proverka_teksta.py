@@ -21,7 +21,7 @@ def cnt(pat, flags=re.I):
 
 n = cnt(r"\s[—–]\s")
 if n > K: stop.append(f"тире {n} (можно {K})")
-n = text.count(":")
+n = len(re.findall(r"(?<!\d):(?!\d\d)", text))  # время 20:30 не считаем (правка 10.12.2026)
 if n > K: stop.append(f"двоеточий {n} (можно {K})")
 n = text.count("«") + text.count('"')
 if n > K: stop.append(f"кавычек {n} (только прямая речь, максимум {K} пар)")
