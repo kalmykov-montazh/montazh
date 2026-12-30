@@ -1,24 +1,28 @@
-updated: 2026-12-29
-title: Tiempo en Nochevieja 2026: nieve y viento en el norte y qué hacer si cancelan tu vuelo
-description: Llegan lluvia, nieve y viento al norte de España entre Nochevieja y Año Nuevo. Cómo organizar tu viaje y qué te debe la aerolínea.
+updated: 2026-12-30
+title: Tiempo en Nochevieja 2026: aviso naranja en el norte y qué hacer si viajas
+description: Lluvia, nieve en montaña y mala mar en el norte el 31 de diciembre. Madrid y Barcelona, sin lluvia. Qué revisar antes de viajar.
 date: 2026-12-26
 tema: Travel
 kind: news
-cta: claim, flights, car
+cta: flights, hotels, car
 ---
-El cambio de año llega con peor tiempo en el norte de España, así que conviene revisar hoy tu vuelo, tren o ruta en coche si viajas entre el 30 de diciembre y el 1 de enero. A partir del miércoles se esperan frentes atlánticos, aire más frío, lluvias en el norte y nieve en las montañas. La buena noticia es que la AEMET ha retirado de su pronóstico la DANA que estaba vigilando.
+Si viajas por el norte de España para celebrar el Año Nuevo, sal con más margen desde hoy, miércoles 30 de diciembre. Los frentes del Atlántico traen lluvia a Galicia y al Cantábrico, además de nieve en las montañas, y el jueves 31 hay aviso naranja por mala mar en Galicia, Asturias, Cantabria y el País Vasco. Si vas en coche y tienes que cruzar un puerto, viaja de día y mira antes el estado de la carretera. Si tu vuelo o tu ferry sale del norte o llega allí, comprueba cómo va antes de salir, y valora dormir cerca del aeropuerto si tienes un trayecto largo y un vuelo temprano.
 
-Si puedes mover el viaje por carretera, intenta cruzar las zonas de montaña antes de que empeore o elige el tren. En los Pirineos y la cordillera Cantábrica la nieve podría aparecer desde unos 1.000 o 1.200 metros. En las costas de Galicia y del Cantábrico hay que contar además con un oleaje que puede alcanzar los 7 metros y fuertes rachas de viento.
+En buena parte del país la noche se presenta más tranquila. En Madrid, Barcelona, Sevilla y Valencia se espera una Nochevieja sin lluvia, así que podrás tomar las uvas en la calle sin paraguas. Eso sí, abrígate bien, porque en Madrid las temperaturas irán de unos 3 a 10 °C y habrá heladas en muchas zonas del interior.
+
+El 1 de enero seguirá inestable en el extremo norte. Entre el sábado 2 y el lunes 4 se esperan lluvias en gran parte de la península y en Baleares, algo a tener en cuenta si vuelves a casa ese fin de semana.
 
 ## Qué significa para ti
 
-Antes de salir hacia el aeropuerto, mira el estado de tu vuelo en la aplicación de la aerolínea. Si vas en coche, consulta las carreteras en la DGT y lleva el depósito con suficiente combustible, ropa de abrigo y el móvil cargado.
-
-Cuando una aerolínea cancela un vuelo cubierto por las normas europeas, puedes elegir entre el reembolso y un transporte alternativo. Mientras esperas el nuevo vuelo, la compañía debe ofrecerte comida y bebida, y también alojamiento si tienes que pasar la noche. Estas reglas cubren las salidas desde la Unión Europea y las llegadas con aerolíneas europeas.
-
-La indemnización de 250 a 600 € es un asunto distinto, porque la aerolínea puede quedar libre de pagarla si demuestra que la causa fue el mal tiempo y que no podía evitar la cancelación. Guarda la tarjeta de embarque, los mensajes y los recibos de tus gastos. Los casos en los que corresponde cobrar están explicados en nuestra [guía sobre vuelos retrasados e indemnización](/es/guias/vuelo-retrasado-indemnizacion-600-euros)
+- Revisa los avisos de la AEMET el mismo día del viaje, porque la cota de nieve y los horarios pueden cambiar
+- En la costa norte, aléjate de espigones y paseos marítimos mientras dure el aviso por oleaje
+- Para rutas de montaña, lleva agua, ropa de abrigo y el móvil cargado
+- Cuando una aerolínea cancela tu vuelo, debe ofrecerte el reembolso u otro transporte, y también comida y hotel si te toca esperar
+- Si la causa es el mal tiempo, normalmente no hay indemnización en dinero; en nuestra [guía sobre vuelos retrasados](/es/guias/vuelo-retrasado-indemnizacion-600-euros) verás cuándo sí corresponde
 
 Fuentes:
-[Cuadernos Manchegos](https://www.cuadernosmanchegos.com/mas/nacional/aemet-preve-un-cambio-de-tiempo-antes-de-nochevieja-con-frio-lluvias-nieve-y-un-temporal-maritimo-en-el-norte/)
-[Ecoticias](https://www.ecoticias.com/medio-ambiente/tiempo-29-diciembre-2026-espana-aemet)
-[Estrella Digital](https://www.estrelladigital.es/espana/aemet-descarta-dana-nieblas-heladas-lluvia-nochevieja-ano-nuevo/20261228064500455764.html)
+- [Infobae: previsión de la AEMET para Nochevieja](https://www.infobae.com/espana/2026/12/28/la-aemet-avisa-del-descenso-de-las-temperaturas-para-nochevieja-con-heladas-en-el-interior-y-nieve-desde-800-metros/)
+- [El Independiente: el tiempo en Nochevieja](https://www.elindependiente.com/futuro/meteorologia/2026/12/29/tiempo-nochevieja-prevision-aemet/)
+- [Ecoticias: previsión ciudad a ciudad y avisos](https://www.ecoticias.com/medio-ambiente/tiempo-nochevieja-2026-espana-aemet-lluvia-olas-ano-nuevo)
+- [Qué!: lluvia, nieve y oleaje desde el 30 de diciembre](https://www.que.es/2026/12/30/aviso-aemet-nochevieja-2026/)
+- [Ifomo: previsión del 2 al 4 de enero](https://www.ifomo.es/cantabria/2026-terminara-lluvias-tercio-norte-descenso-temperaturas/20261228130649369524.html)

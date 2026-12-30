@@ -1,25 +1,28 @@
-updated: 2026-12-28
-title: Spain New Year weather 2027: rain and snow in the north from 30 December, DANA ruled out
-description: Spain's forecaster no longer expects a DANA. Atlantic fronts bring rain and mountain snow to the north from 30 December to 3 January.
+updated: 2026-12-30
+title: Spain New Year's Eve weather 2026: rough seas and rain in the north, dry in Madrid
+description: Orange sea warnings in northern Spain on 31 December, mountain snow and a wet turn from 2 January. What to check before you travel.
 date: 2026-12-26
 tema: Travel
 kind: news
-cta: car, hotels, claim
+cta: flights, car, hotels
 ---
-The weather outlook for New Year travel in Spain has changed. AEMET, the state forecaster, has dropped the DANA storm it was watching for 28 and 29 December, and now expects Atlantic fronts from Wednesday 30 December to Sunday 3 January. This matters if you are flying into the north or driving over the mountains. If your dates are flexible, make the long drive on Tuesday 29, or book a night near your departure point so that you are not crossing a mountain pass in a hurry.
+Anyone travelling through northern Spain for New Year should allow extra time from today, Wednesday 30 December. Atlantic fronts are bringing rain to Galicia and the Cantabrian coast, with snow in the mountains, and on Thursday 31 December there is an orange warning for rough seas in Galicia, Asturias, Cantabria and the Basque Country. If you are driving over a mountain pass, set off in daylight and check the road first. If your flight or ferry serves the north, look at its status before leaving, and consider a hotel near your departure point if you have a long drive to an early connection.
 
-Monday and Tuesday look fairly settled, with some light rain in the far north and the Balearics. Fog is the main nuisance inland on Monday, especially in parts of Castilla y León, so allow extra time for an early drive to the airport.
+The picture is much calmer elsewhere. Madrid, Barcelona, Seville and Valencia are expected to stay dry on New Year's Eve, so outdoor plans for midnight look safe from rain. You will need a warm coat in the centre, where Madrid is forecast to reach about 10°C by day and drop to around 3°C. Frost is also likely in many inland areas.
 
-On Wednesday rain reaches Galicia, the Cantabrian coast and the western Pyrenees, with snow in the mountains. New Year's Eve stays wet in the north, and strong westerly winds are expected in Galicia and along the Cantabrian coast. Rain there could be heavy at times on New Year's Day, when it also turns colder and snow can fall lower down. The forecast for these later days may still change.
+Unsettled weather continues in the far north on 1 January. From Saturday 2 to Monday 4 January, rain is expected to spread across much of mainland Spain and the Balearic Islands, which matters if you are heading home that weekend.
 
 ## What it means for you
 
-Check AEMET warnings and your flight status on the morning you travel. If you are hiring a car, ask about snow chains before heading into the Pyrenees or the Cantabrian mountains, and look at the road situation before you set off.
-
-If bad weather delays or cancels your flight, the airline usually does not owe cash compensation, but under EU rules it still has to look after you with meals, a hotel if you are stranded overnight, and another flight or a refund if yours is cancelled. Keep your receipts. Our [guide to flight delay compensation in Spain](/en/guides/flight-delay-compensation-spain) explains when money is due
+- Check the latest AEMET warnings on the day you travel, as snow levels and timings can change
+- Keep well back from breakwaters and seafront paths on the north coast while the sea warning is active
+- Carry water, warm layers and a charged phone in the car for mountain routes
+- If your flight is cancelled, the airline must offer you a refund or another route, plus meals and a hotel when you are stuck waiting
+- Cash compensation is usually not due when weather causes the problem, and our [guide to flight delay compensation in Spain](/en/guides/flight-delay-compensation-spain) explains when it is
 
 Sources:
-- [Estrella Digital: AEMET rules out the DANA](https://www.estrelladigital.es/espana/aemet-descarta-dana-nieblas-heladas-lluvia-nochevieja-ano-nuevo/20261228064500455764.html)
-- [Público: forecast for New Year's Eve and New Year's Day](https://www.publico.es/sociedad/llovera-nochevieja-ano-nuevo-esto-dice-prevision.html)
-- [OKDiario: rain, snow and wind before New Year's Eve](https://okdiario.com/sociedad/aemet-avisa-nuevo-cambio-tiempo-espana-llegan-lluvias-fuertes-nieve-viento-antes-nochevieja-21475983)
-- [Ecoticias: weather on Monday 28 December](https://www.ecoticias.com/medio-ambiente/tiempo-lunes-28-diciembre-2026-espana)
+- [Infobae: AEMET forecast for New Year's Eve](https://www.infobae.com/espana/2026/12/28/la-aemet-avisa-del-descenso-de-las-temperaturas-para-nochevieja-con-heladas-en-el-interior-y-nieve-desde-800-metros/)
+- [El Independiente: New Year's Eve forecast](https://www.elindependiente.com/futuro/meteorologia/2026/12/29/tiempo-nochevieja-prevision-aemet/)
+- [Ecoticias: city by city forecast and sea warnings](https://www.ecoticias.com/medio-ambiente/tiempo-nochevieja-2026-espana-aemet-lluvia-olas-ano-nuevo)
+- [Qué!: rain, snow and waves from 30 December](https://www.que.es/2026/12/30/aviso-aemet-nochevieja-2026/)
+- [Ifomo: outlook for 2 to 4 January](https://www.ifomo.es/cantabria/2026-terminara-lluvias-tercio-norte-descenso-temperaturas/20261228130649369524.html)
