@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-30T20:17Z",
+ "obnovleno": "2026-12-30T20:37Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 9 свежих",
-  "RTVE: 2 подходящих из 81 свежих",
-  "El País: 0 подходящих из 3 свежих",
+  "EFE: 0 подходящих из 7 свежих",
+  "RTVE: 17 подходящих из 100 свежих",
+  "El País: 0 подходящих из 5 свежих",
   "El Mundo: 0 подходящих из 8 свежих",
-  "20minutos: 3 подходящих из 16 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "20minutos: 3 подходящих из 14 свежих",
+  "Europa Press: 1 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -64,6 +64,46 @@
      "zagolovok": "El euríbor cierra 2026 en el 3,33%, su nivel más alto desde julio de 2024 - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWjNaWnF4ZnBqS2lZaE9OVENDWmUzTjlCcldwZ2xzRkE5UzU0WGd6NTFJazhFbkhRTGZfWXJtS096eFdaWVEtZ3JhajctXzFhOTB5bjdsOFo1LVZFSlV5U2JRODY3dTQ5YjNTUFV2blpoUFlHd3lDTWd5MmxmRWNaVTlCSEJnVG1SaUU5a2lxOTFlSGw1Ny04MzdnVTVkYWc?oc=5",
      "vremya": "2026-12-30T17:05Z"
+    }
+   ]
+  },
+  {
+   "tema": "Evacuadas varias viviendas de La Algaba tras un escape de gas por la rotura de una tubería de la vía pública",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-30T20:32Z",
+   "poslednee": "2026-12-30T20:32Z",
+   "ssylki": [
+    "https://www.20minutos.es/andalucia/sevilla/evacuadas-varias-viviendas-municipio-sevillano-algaba-tras-un-escape-gas-por-rotura-una-tuberia-via-publica_7079313_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Evacuadas varias viviendas de La Algaba tras un escape de gas por la rotura de una tubería de la vía pública",
+     "ssylka": "https://www.20minutos.es/andalucia/sevilla/evacuadas-varias-viviendas-municipio-sevillano-algaba-tras-un-escape-gas-por-rotura-una-tuberia-via-publica_7079313_0.html",
+     "vremya": "2026-12-30T20:32Z"
+    }
+   ]
+  },
+  {
+   "tema": "Trump notificó al Congreso del ataque a Cuba un día después del bombardeo pero dentro del tiempo estipulado por ley",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-30T20:23Z",
+   "poslednee": "2026-12-30T20:23Z",
+   "ssylki": [
+    "https://www.europapress.es/internacional/noticia-trump-notifico-congreso-ataque-cuba-dia-despues-bombardeo-dentro-tiempo-estipulado-ley-20261230212319.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Trump notificó al Congreso del ataque a Cuba un día después del bombardeo pero dentro del tiempo estipulado por ley",
+     "ssylka": "https://www.europapress.es/internacional/noticia-trump-notifico-congreso-ataque-cuba-dia-despues-bombardeo-dentro-tiempo-estipulado-ley-20261230212319.html",
+     "vremya": "2026-12-30T20:23Z"
     }
    ]
   },
@@ -507,26 +547,6 @@
      "zagolovok": "Siete detenidos en Badalona por entrar en una vivienda para echar a quienes se encontraban en su interior",
      "ssylka": "https://www.20minutos.es/cataluna/barcelona/siete-detenidos-badalona-por-entrar-un-piso-para-echar-quienes-estaban-dentro_7079179_0.html",
      "vremya": "2026-12-30T14:39Z"
-    }
-   ]
-  },
-  {
-   "tema": "Alertan del peligro del paso de la Cabalgata de Sevilla en Asunción: \"Puede poner en riesgo la vida\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-30T14:23Z",
-   "poslednee": "2026-12-30T14:23Z",
-   "ssylki": [
-    "https://www.20minutos.es/andalucia/sevilla/los-bomberos-sevilla-alertan-peligro-paso-cabalgata-asuncion-puede-poner-riesgo-vida-las-personas_7079149_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Alertan del peligro del paso de la Cabalgata de Sevilla en Asunción: \"Puede poner en riesgo la vida\"",
-     "ssylka": "https://www.20minutos.es/andalucia/sevilla/los-bomberos-sevilla-alertan-peligro-paso-cabalgata-asuncion-puede-poner-riesgo-vida-las-personas_7079149_0.html",
-     "vremya": "2026-12-30T14:23Z"
     }
    ]
   }
