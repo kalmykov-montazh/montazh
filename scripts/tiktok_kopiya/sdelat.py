@@ -133,12 +133,12 @@ def main():
         else:
             ok, f = c.read()
             if not ok: f = posl.copy()
-            posl = f
             for q, (a, b) in enumerate(okna):
                 k, dy, sc = (*sil[q].get(i, (0, 0)), 1)[:3]
                 if k > 0:
                     s, st, al_, x, y, nv = raz[q]; nv = masht(nv, al_, x, y, sc)[0]; st, al_, x, y = masht(st, al_, x, y, sc); (y0, y1, x0, x1), so = kusok(st, x, y + dy); no = kusok(nv, x, y + dy)[1]; aa = kusok(al_, x, y + dy)[1]
                     f = f.copy(); f[y0:y1, x0:x1] = np.clip(f[y0:y1, x0:x1] + k * aa * (no - so), 0, 255) if k < 1 else np.clip(f[y0:y1, x0:x1] * (1 - aa) + aa * no, 0, 255)
+            posl = f   # уже с заменой: иначе старая плашка просвечивает при переходе в концовку (30.12.2026)
         enc.stdin.write(f.astype(np.uint8).tobytes())
     enc.stdin.close(); assert enc.wait() == 0; print('готово', OUT, round(NN / fps, 1), 'с вместо', T)
 main()
