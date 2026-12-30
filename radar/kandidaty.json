@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-30T16:34Z",
+ "obnovleno": "2026-12-30T16:55Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 17 свежих",
-  "RTVE: 6 подходящих из 99 свежих",
-  "El País: 1 подходящих из 8 свежих",
+  "EFE: 2 подходящих из 12 свежих",
+  "RTVE: 5 подходящих из 100 свежих",
+  "El País: 0 подходящих из 7 свежих",
   "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 2 подходящих из 19 свежих",
+  "20minutos: 1 подходящих из 21 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -203,6 +203,26 @@
    ]
   },
   {
+   "tema": "Nieve en Pirineos y Cantábrica en Nochevieja, viento muy fuerte en noroeste y Mediterráneo - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-30T16:50Z",
+   "poslednee": "2026-12-30T16:50Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE90WU5NOWFWVVVLTlJLOElhOS1yckhGeUxOR1c4U0hLall5V2xjTF9Ua2hpdG5LZkRTR3Bodkx2MHotZGZ0OGtaaklsdU1PemNEcWp3YXlkUkUza0l4djMxXzVUdjFQb0hRanc4WFVHYUJmYWU5REE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Nieve en Pirineos y Cantábrica en Nochevieja, viento muy fuerte en noroeste y Mediterráneo - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90WU5NOWFWVVVLTlJLOElhOS1yckhGeUxOR1c4U0hLall5V2xjTF9Ua2hpdG5LZkRTR3Bodkx2MHotZGZ0OGtaaklsdU1PemNEcWp3YXlkUkUza0l4djMxXzVUdjFQb0hRanc4WFVHYUJmYWU5REE?oc=5",
+     "vremya": "2026-12-30T16:50Z"
+    }
+   ]
+  },
+  {
    "tema": "El Gobierno de Colombia ofrece hasta 2,8 millones de dólares por información sobre alias Iván Márquez - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -228,10 +248,9 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-30T10:42Z",
+   "pervoe": "2026-12-30T10:58Z",
    "poslednee": "2026-12-30T15:30Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXBodUVCRU5EbzlMU05qOV8yZ0hvbUYtRTlVMVFFOUN1bmY5OEF3T3ZHb0JQOExmUllheHA4cUFGMDFMazY1NkRlRjJ3bjZoOF9HZXl2cVNRYmYwSmY4TzkwWkRzQ28wT3FDYW1lUVhiN2NsOTNkUUQ1ZUtFWlUyYmV1MFAxQ2xnendWbGlzMA?oc=5",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWw5dG1zSEdtUlctUWJLVE1QZnc0a1k1VGUxaDRsUm5VN3ktczYwc2poaWlQOTNuLVJPTnVNU3RCWVVVRG1Oek51WTJQS2dwY2RleWhSRWdQX0Z5X3B1X1p4ODR5d2FLdm85YlpXckltNm9UUjNncU40YWFoNXJDLUtVWFBwY0lVWVFJ?oc=5",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxORnZvVTE1RVV5M2w5RkcwaWNMQ3plLXlYb3RHaElpYUMyZGwzUUM0MmNWWUktY1hGS29BMGo5SXFIcmwwYlBfS3FGanNyQjZoaV9OLUZzZ1VPMGViOW91MkRzeFFxVFJBNUZYMUlhcTdCRGMzS3dmWjBqem9iVW5HbmtDZTZtZDRBelRCNWJFN0pqd1lSTVNHM0NvNkhYQnd4cXRVLQ?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVm9jbmpoR2d3YS1vWlRjZWMwVmsyUHhjYUZGOF9wTjZWbzFLdlVvWVhaQk94aVhBbVJQWFdldkJVZk5TZTgwekhIcVV0ektTUVU5N2ZtVEI5NW5uTnhDeGxBRnMxQUZURGZzakh4TWsydlBOZUNPWmx5NWY1eml2MmYyTEtWRG9BM1Ntc0pn?oc=5",
@@ -239,12 +258,6 @@
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxPamZRMF92cXQ2bWhuR0ZoZFNBckgxMFVFMDkxVk00WjNiQ0VLNU9yaHpDczRuS0pnd2owSHdVWDMxQ0gyalk1U3N1ZEJZYjRYMEJYc0I0aV9OVHZXbFpUQmJQQVpyeUVLVG5tLXBnak8yS1hMYWhmb3Z2MG5wYmNzMVR0NW0tX3BnN1E?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Listado de municipios de La Rioja en Elecciones Generales 2016 al Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXBodUVCRU5EbzlMU05qOV8yZ0hvbUYtRTlVMVFFOUN1bmY5OEF3T3ZHb0JQOExmUllheHA4cUFGMDFMazY1NkRlRjJ3bjZoOF9HZXl2cVNRYmYwSmY4TzkwWkRzQ28wT3FDYW1lUVhiN2NsOTNkUUQ1ZUtFWlUyYmV1MFAxQ2xnendWbGlzMA?oc=5",
-     "vremya": "2026-12-30T10:42Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Centro - RTVE.es - RTVE.es",
@@ -789,46 +802,6 @@
      "zagolovok": "Ascienden a 10 muertos y 27 heridos tras el ataque ucraniano contra una región fronteriza rusa - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJb3NSVWlnVGZxY253QVZPSzU3al80VEJYODV5QjBrbXFOY2tOOEEtdkVrVE42WXE0bk5PcmhrWmwwWVljUG9yNUhLdEZkOF81d2J2V2laOG1rZjZGaS1uOVVWNXFPZmVXaFNHTmtIaGhpdw?oc=5",
      "vremya": "2026-12-30T11:07Z"
-    }
-   ]
-  },
-  {
-   "tema": "La vivienda no admite más experimentos",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-30T10:51Z",
-   "poslednee": "2026-12-30T10:51Z",
-   "ssylki": [
-    "https://www.expansion.com/opinion/2026/12/30/vivienda-admite-experimentos.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "La vivienda no admite más experimentos",
-     "ssylka": "https://www.expansion.com/opinion/2026/12/30/vivienda-admite-experimentos.html",
-     "vremya": "2026-12-30T10:51Z"
-    }
-   ]
-  },
-  {
-   "tema": "Armengol pide a la militancia del PSOE defender el legado de Sánchez y movilizarse ya para ganar las elecciones de mayo",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-30T10:38Z",
-   "poslednee": "2026-12-30T10:38Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-armengol-pide-militancia-psoe-defender-legado-sanchez-movilizarse-ya-ganar-elecciones-mayo-20261230113841.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Armengol pide a la militancia del PSOE defender el legado de Sánchez y movilizarse ya para ganar las elecciones de mayo",
-     "ssylka": "https://www.europapress.es/nacional/noticia-armengol-pide-militancia-psoe-defender-legado-sanchez-movilizarse-ya-ganar-elecciones-mayo-20261230113841.html",
-     "vremya": "2026-12-30T10:38Z"
     }
    ]
   }
