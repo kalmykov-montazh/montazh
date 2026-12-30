@@ -63,8 +63,8 @@ export function nedelyaHtml(w, ad, pic) {
   const li = x => `<li>${x}</li>`;
   return `<img src="${pic}"/><h2>🗓 ${esc(w.title)}</h2><p>\u00a0</p><p><b>📅 Что впереди</b></p><ul>` +
     w.budet.map(x => li(`<b>${esc(x.d)}.</b> ${esc(x.t)}`)).join('') + '</ul><p><b>📌 Что было важного</b></p><ul>' +
-    w.bylo.map(x => li(`${esc(x.t)} <a href="${SITE}/novosti/${x.slug}">Подробнее</a>`)).join('') +
-    `</ul><p>📨 <b>${esc(String(w.pereshli || PERESHLI).trim().replace(/\.$/, ''))}</b></p><p>${READ_EMO} <b><a href="${SITE}/novosti/">Читать все новости на сайте</a></b><br/><br/>${channelFoot(ad, 'nov', LINKS)}</p>`;
+    w.bylo.map(x => li(`${esc(x.t)} <a href="${SITE}/novosti/${x.slug}?src=nov">Подробнее</a>`)).join('') +
+    `</ul><p>📨 <b>${esc(String(w.pereshli || PERESHLI).trim().replace(/\.$/, ''))}</b></p><p>${READ_EMO} <b><a href="${SITE}/novosti/?src=nov">Читать все новости на сайте</a></b><br/><br/>${channelFoot(ad, 'nov', LINKS)}</p>`;
 }
 export async function onRequestGet(ctx) { try { return await run(ctx); } catch (e) { return stop(e); } }
 async function run({ env }) {
@@ -120,7 +120,7 @@ async function run({ env }) {
     if (!isRedo && hMad % 24 < 8 && !/🚨/.test((it.title || '') + (it.emo || ''))) { posted.push('ждёт утра: ' + it.slug); continue; }
     const url = `${SITE}/novosti/${it.slug}`;
     // 14.12.2026 (Евгений: «бредовая концовка»): «что делать» подходит не к каждой новости — нейтральная ссылка
-    const link = `<a href="${url}">Читать полностью на сайте</a>`;
+    const link = `<a href="${url}?src=nov">Читать полностью на сайте</a>`;
     // 14.12.2026: под новостью о смерти, гибели, трагедии рекламу услуг не ставим
     const sad = /умер|умерл|скончал|ушёл из жизни|ушел из жизни|ушла из жизни|погиб|траур|соболезн|прощани|трагеди|жертв|смерт(?!ност)/i.test(it.title + ' ' + (it.desc || '') + ' ' + (it.paras || []).map(p => p.join(' ')).join(' '));
     const was = await env.BOT_KV.get('adrota');

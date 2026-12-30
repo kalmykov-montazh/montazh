@@ -398,5 +398,5 @@ export const READ_EMO = '🌐'; // «Читать полностью на сай
 export function channelFoot(ad, src, links) {
   const site = 'https://kalmykovgroup.com';
   return (ad ? `<b><a href="${site}/go/${ad[0]}?src=${src}${ad[4] ? '&amp;r=' + ad[4].r + '&amp;d=' + ad[4].d : ''}">${adShort(ad[0], ad[1])}</a></b><br/><br/>` : '') +
-    links.map(([n, u]) => `${FOOT_EMO[n] ? FOOT_EMO[n] + ' ' : ''}<b><a href="${u}">${n}</a></b>`).join(' · ');
+    links.map(([n, u]) => `${FOOT_EMO[n] ? FOOT_EMO[n] + ' ' : ''}<b><a href="${u === site ? site + '/?src=' + src : u}">${n}</a></b>`).join(' · ');
 }

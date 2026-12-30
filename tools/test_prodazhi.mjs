@@ -4,8 +4,8 @@ const R = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'), S = R +
 fs.cpSync(S + '/functions', D + '/functions', { recursive: true }); fs.cpSync(S + '/_kg', D + '/_kg', { recursive: true }); fs.writeFileSync(D + '/package.json', '{"type":"module"}');
 globalThis.crypto ??= wc; const bad = [], ok = (c, t) => { if (!c) bad.push(t); };
 // 1. vis.js в браузере: метка группы доходит до кнопки оплаты и до счётчика
-const brauzer = (href, ref, store = {}) => { let h, a = { href: 'https://buy.stripe.com/x1?utm_source=site' }; const sent = [], u = new URL(href);
-  const c = vm.createContext({ URL, URLSearchParams, location: { search: u.search, pathname: u.pathname, hostname: u.hostname }, document: { referrer: ref, addEventListener: (t, f) => { h = f; } }, sessionStorage: { getItem: k => store[k] ?? null, setItem: (k, v) => { store[k] = v; } }, navigator: { sendBeacon: z => sent.push(z) } });
+const brauzer = (href, ref, store = {}, UA = '') => { let h, a = { href: 'https://buy.stripe.com/x1?utm_source=site' }; const sent = [], u = new URL(href);
+  const c = vm.createContext({ URL, URLSearchParams, location: { search: u.search, pathname: u.pathname, hostname: u.hostname }, document: { referrer: ref, addEventListener: (t, f) => { h = f; } }, sessionStorage: { getItem: k => store[k] ?? null, setItem: (k, v) => { store[k] = v; } }, navigator: { userAgent: UA, sendBeacon: z => sent.push(z) } });
   vm.runInContext(fs.readFileSync(S + '/vis.js', 'utf8'), c); h({ target: { closest: () => a } }); return { sent, id: new URL(a.href).searchParams.get('client_reference_id'), utm: new URL(a.href).searchParams.get('utm_source'), store }; };
 const st = 'https://kalmykovgroup.com/es/guias/examen-ccse-2027-como-aprobar';
 let b = brauzer(st + '?src=fbg-nacion&fbclid=1', 'https://m.facebook.com/'); ok(b.id === 'web__fbg-nacion__examen-ccse-2027-como-aprobar' && b.utm === 'site' && b.sent[0] === '/p/vis?n=fbg&g=nacion', 'метка группы: ' + JSON.stringify(b));
@@ -15,6 +15,14 @@ ok(brauzer(st + '?src=fbgroup', '').sent[0] === '/p/vis?n=fbg', 'старая м
 // 30.12.2026: ссылка в нашем ответе под комментарием — своя сеть плюс отдельная строка
 for (const o of ['fb', 'yt', 'th']) ok(brauzer(st + `?src=${o}k`, '').sent[0] === `/p/vis?n=${o}&k=1`, 'метка ответа под комментарием ' + o);
 ok(brauzer(st + '?src=fb', '').sent[0] === '/p/vis?n=fb', 'обычная метка fb');
+// 30.12.2026: откуда пришёл человек — всё, что раньше терялось в «прямых» и «других сайтах»
+const G = 'https://kalmykovgroup.com';
+for (const [adr, ref, zhdu, UA] of [['/novosti/x?src=nov', '', 'tg'], ['/ekonomika/?src=ek', '', 'tg'], ['/ob', '', 'tg'], ['/nz', '', 'tg'], ['/gm', '', 'gm'], ['/cx', '', 'kat'], ['/hf', '', 'kat'], ['/ig-ua', '', 'ig'], ['/x', '', 'x'], ['/li', '', 'li'],
+  ['/?src=bot_zadatok', '', 'bot'], ['/?src=botsroki', '', 'bot'], ['/?src=botua', '', 'bot'], ['/?src=igdm', '', 'ig'], ['/?src=ms', '', 'dm'], ['/?src=gm', '', 'gm'], ['/?src=threads', '', 'th'], ['/?src=pdf', '', 'pdf'], ['/?src=tgmlm', '', 'tg'],
+  ['/?utm_source=chatgpt.com', '', 'ai'], ['/?utm_source=facebook', '', 'fb'], ['/', 'android-app://org.telegram.messenger/', 'tg'], ['/', 'https://mail.google.com/', 'mail'], ['/', 'https://www.google.com/', 'google'], ['/', 'https://l.threads.com/', 'th'], ['/', 'https://t.co/a', 'x'], ['/', 'https://yandex.ru/', 'bing'],
+  ['/?fbclid=1', '', 'fb'], ['/', '', 'ig', 'Mozilla/5.0 (iPhone) Instagram 400.0'], ['/', '', 'tt', 'Mozilla/5.0 (Linux; Android) musical_ly_2027'], ['/', '', 'fb', 'Mozilla/5.0 [FB_IAB/FB4A;FBAV/490.0;]'], ['/', '', 'direct', 'Mozilla/5.0 (Windows NT 10.0) Chrome/159'], ['/', 'https://www.idealista.com/', 'other']])
+  ok(brauzer(G + adr, ref, {}, UA).sent[0] === '/p/vis?n=' + zhdu, `откуда: ${adr} ${ref} ${UA || ''} → ${brauzer(G + adr, ref, {}, UA).sent[0]}, ждали ${zhdu}`);
+ok(brauzer(G + '/?src=novayaset', '').sent[0] === '/p/vis?n=other&m=novayaset', 'незнакомая метка видна в /sait'); ok(!brauzer(G + '/es/', G + '/').sent.length, 'переход внутри сайта не заход');
 { const zap = new Map(), kv = { get: async k => zap.get(k) ?? null, put: async (k, v) => { zap.set(k, v); }, list: async () => ({ keys: [], list_complete: true }) }, zhd = [];
   const { onRequest } = await import(D + '/functions/p/vis.js');
   await onRequest({ request: new Request('https://kalmykovgroup.com/p/vis?n=fb&k=1', { method: 'POST', headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/159.0 Safari/537.36', 'Accept-Language': 'ru', 'Sec-Fetch-Mode': 'no-cors', 'CF-Connecting-IP': '203.0.113.9', Referer: st } }), env: { BOT_KV: kv }, waitUntil: p => zhd.push(p) });

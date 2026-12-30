@@ -187,7 +187,7 @@ export async function digestText(ua) {
   const items = Object.values(d).filter(x => x && x.slug && (!ua || (x.ua_site && x.ua_site.title)) && Date.parse(x.published) > week)
     .sort((a, b) => Date.parse(b.published) - Date.parse(a.published)).slice(0, 3);
   if (!items.length) return null;
-  const lines = items.map((x, i) => ua ? `${i + 1}. ${x.ua_site.title}\n${SITE}/novosti/ua/${x.slug}` : `${i + 1}. ${x.title}\n${SITE}/novosti/${x.slug}`);
+  const lines = items.map((x, i) => ua ? `${i + 1}. ${x.ua_site.title}\n${SITE}/novosti/ua/${x.slug}?src=bot` : `${i + 1}. ${x.title}\n${SITE}/novosti/${x.slug}?src=bot`);
   return 'Главное за неделю в Испании\n\n' + lines.join('\n\n') + '\n\nВсе новости каждый день — в канале https://t.me/+DF-daga43CM5MzVk';
 }
 export const digestKeyboard = () => ({ inline_keyboard: [partnerRows(['bbva'])[0], [{ text: '🔕 Не присылать новости недели', callback_data: 'stop' }]] });
