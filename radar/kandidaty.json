@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-30T20:58Z",
+ "obnovleno": "2026-12-30T21:19Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 7 свежих",
-  "RTVE: 4 подходящих из 84 свежих",
+  "EFE: 0 подходящих из 6 свежих",
+  "RTVE: 20 подходящих из 100 свежих",
   "El País: 0 подходящих из 5 свежих",
-  "El Mundo: 0 подходящих из 7 свежих",
-  "20minutos: 4 подходящих из 15 свежих",
+  "El Mundo: 0 подходящих из 5 свежих",
+  "20minutos: 2 подходящих из 12 свежих",
   "Europa Press: 1 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -466,46 +466,6 @@
      "zagolovok": "💡Nochebuena a oscuras y apagones diarios, los vecinos de La Bachillera, en Sevilla, denuncian cortes de luz constantes y largas jornadas sin suministro. - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWmJoT20xUDN5R3RTdDBjVjdMTFlkc1VkeGtOT1I0NHZlU2ktTW5xMHRqWndsbFlCYXhGV3hJanB0cU93RzdWLUlnRlRaWFlrSDdXc2hRdU0xRXhWYXZSamRBWWp4ZGtOaDdZWjRpQjNyd0VkeVhnYjE0N2k2a2tCVnhubGxjcFlF?oc=5",
      "vremya": "2026-12-30T15:23Z"
-    }
-   ]
-  },
-  {
-   "tema": "💥Explosión por la detonación de un aerosol por la acción calórica de un quemador de incienso ha dejado grandes daños en una vivienda de A Coruña. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-30T15:11Z",
-   "poslednee": "2026-12-30T15:11Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeGdZcEppWWJxWE1UTGJndlFyQUZ5clJUQXZoRFU0MEFTbE45YmEwdkZqbEZ2ZjQydVUzSEtNVExiLXJOd09IZDVqZDVsR1BJZDNBS3hyLXdhZmp0V0RMR0didlpCSnVaejBROWVwVkU2SmVwamQtQi1XNENUZmdPOTRFbnloVmZF?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "💥Explosión por la detonación de un aerosol por la acción calórica de un quemador de incienso ha dejado grandes daños en una vivienda de A Coruña. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeGdZcEppWWJxWE1UTGJndlFyQUZ5clJUQXZoRFU0MEFTbE45YmEwdkZqbEZ2ZjQydVUzSEtNVExiLXJOd09IZDVqZDVsR1BJZDNBS3hyLXdhZmp0V0RMR0didlpCSnVaejBROWVwVkU2SmVwamQtQi1XNENUZmdPOTRFbnloVmZF?oc=5",
-     "vremya": "2026-12-30T15:11Z"
-    }
-   ]
-  },
-  {
-   "tema": "Alemania ocultó un plan militar secreto ante la llegada de la AfD al Gobierno por el temor a que terminase en manos de Rusia",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-30T15:01Z",
-   "poslednee": "2026-12-30T15:01Z",
-   "ssylki": [
-    "https://www.20minutos.es/internacional/gobierno-aleman-oculto-un-plan-militar-secreto-ante-llegada-afd-gobierno-por-temor-que-terminase-manos-rusia_7079178_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Alemania ocultó un plan militar secreto ante la llegada de la AfD al Gobierno por el temor a que terminase en manos de Rusia",
-     "ssylka": "https://www.20minutos.es/internacional/gobierno-aleman-oculto-un-plan-militar-secreto-ante-llegada-afd-gobierno-por-temor-que-terminase-manos-rusia_7079178_0.html",
-     "vremya": "2026-12-30T15:01Z"
     }
    ]
   }
