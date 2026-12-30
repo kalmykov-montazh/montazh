@@ -33,7 +33,9 @@ def linkify(t):
     def f(x):
         x = re.sub(r'(?<![\w@./-])((?:[a-z0-9-]+\.)+(?:com|es|eu|org)(?:/[\w\-./?=]*[\w/])?)(?![\w@])', r'<a class="l" href="https://\1">\1</a>', x)
         return x.replace('@Kalmykov_broker', '<a class="l" href="https://t.me/Kalmykov_broker">@Kalmykov_broker</a>')
-    return ''.join(p if p.startswith('<') else f(p) for p in parts).replace('https://registradores.org', 'https://www.registradores.org').replace('https://fallas.com', 'https://www.fallas.com')
+    # 30.12.2026: наши адреса в PDF несут метку pdf, чтобы заход был виден в /sait
+    metka = lambda h: re.sub(r'href="(https://kalmykovgroup\.com[^"?]*)"', r'href="\1?src=pdf"', h)
+    return metka(''.join(p if p.startswith('<') else f(p) for p in parts)).replace('https://registradores.org', 'https://www.registradores.org').replace('https://fallas.com', 'https://www.fallas.com')
 
 
 def tables(t):
