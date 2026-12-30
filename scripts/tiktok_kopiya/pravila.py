@@ -14,3 +14,20 @@ def slova(t): return sorted({m.group(0).lower() for m in SLOVA.finditer(t or '')
 def pometki(plashki, prizyv=True, ii=True):
     """Пометки TikTok: бренд — зовём на свой сайт, partner — в ролике услуга партнёра за комиссию, ii — обложка или вставки нарисованы."""
     return {'brend': bool(prizyv or plashki), 'partner': any(p not in SVOI for p in plashki), 'ii': bool(ii)}
+
+# Концовка в камеру (решение Евгения 30.12.2026 14:36): в копии для TikTok фразу с приглашением вырезаем, в других сетях ролик полный
+ZOVET = re.compile(r'мо[её]м сайте|шапк\w+ профил|личк[уе]|промокод', re.I)
+SAM = re.compile(r'сотруднича|брокер, с которым|лицензирова', re.I)          # весь ролик рассказывает про партнёра — вырезать концовку мало
+RESHENO = {'деньги из Украины в Испанию': 'rezat', 'ипотека после отказов': 'ne_stavit'}   # решено отдельно, по концу имени папки
+def rez_v_kameru(rech, T):
+    """Секунда, с которой начинается приглашение в конце ролика, или None. Вопрос прямо перед приглашением уходит вместе с ним."""
+    fr = [[]]
+    for w in rech:
+        fr[-1].append(w)
+        if w[2].rstrip()[-1:] in '.?!…': fr.append([])
+    fr = [f for f in fr if f]; t = [' '.join(w[2] for w in f) for f in fr]
+    for k, f in enumerate(fr):
+        if f[0][0] > T - 14 and ZOVET.search(t[k]):
+            if k and t[k - 1].rstrip().endswith('?') and fr[k - 1][0][0] > T - 16: k -= 1
+            return fr[k][0][0] if slova(' '.join(t[k:])) or 'договор' in ' '.join(t[k:]) else None
+    return None
