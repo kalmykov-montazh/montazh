@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-30T17:15Z",
+ "obnovleno": "2026-12-30T17:35Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 13 свежих",
-  "RTVE: 3 подходящих из 100 свежих",
-  "El País: 0 подходящих из 6 свежих",
+  "EFE: 5 подходящих из 18 свежих",
+  "RTVE: 4 подходящих из 100 свежих",
+  "El País: 0 подходящих из 5 свежих",
   "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 0 подходящих из 30 свежих",
+  "20minutos: 0 подходящих из 29 свежих",
   "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "⛓Detenido el presunto hacker del ciberataque a la DGT. - RTVE Stories",
+   "tema": "Patti Smith, ‘la madrina del punk’, cumple 80 años de poesía, arte y rock ‘n’ roll - EFE - Agencia de noticias",
    "izdaniy": 5,
    "izdaniya": [
     "EFE",
@@ -22,13 +22,14 @@
     "RTVE"
    ],
    "pervoe": "2026-12-30T11:59Z",
-   "poslednee": "2026-12-30T15:39Z",
+   "poslednee": "2026-12-30T17:26Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMingFBVV95cUxPVFJDOXdJRHVveVJERmx6eEQ0NU11RjFNcERZT0xjbm5lTU82bWtJZERXYzZ6T2RDcElIeHByVDByc04ySHRGcDRjWnRQQ1NnR0V5SWNBWGNKYThrV3dkajJ0N21nbXVDVWJOamtfcjhSaDZSX1FVaDd5ZkQ4MmZCQmNVTnQ4dnMwdUhuRHpyWndsWGhfWGNUazg5WWZJUQ?oc=5",
     "https://www.europapress.es/catalunya/noticia-prision-provisional-joven-detenido-presunto-autor-ciberataque-dgt-20261230134039.html",
     "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html",
     "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2JUN0JFeFR0SUpNSWVKZ2l6SFV4MWdMVFdCYTdGeFdURnE3NFhwZ3RjSXRwQXFnTGVzMnBYSV8xYlNSeHhkRl9ueUJLZU1WRENBUlpjbmctRUgzaHQzSi03UGxHSGszZVJVNnR6Ml9OTkJCZFlMWHdLb2FNa05FcWxXbS1VX2Zn?oc=5"
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2JUN0JFeFR0SUpNSWVKZ2l6SFV4MWdMVFdCYTdGeFdURnE3NFhwZ3RjSXRwQXFnTGVzMnBYSV8xYlNSeHhkRl9ueUJLZU1WRENBUlpjbmctRUgzaHQzSi03UGxHSGszZVJVNnR6Ml9OTkJCZFlMWHdLb2FNa05FcWxXbS1VX2Zn?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYWHFqOFZNdUMxYmE2UjhlMEtIMVdMY2xGTlVWOWVwOUN5YzFNQUdYcGhISUJZdjJaTUd5eV9Kd0tKT0FVRUlHM1l2Sjg1NjZ1THk1VFhQbGJxdm9ZUFAwRkZkZlVYclhJMHRidDc1Zw?oc=5"
    ],
    "zametki": [
     {
@@ -60,65 +61,57 @@
      "zagolovok": "⛓Detenido el presunto hacker del ciberataque a la DGT. - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2JUN0JFeFR0SUpNSWVKZ2l6SFV4MWdMVFdCYTdGeFdURnE3NFhwZ3RjSXRwQXFnTGVzMnBYSV8xYlNSeHhkRl9ueUJLZU1WRENBUlpjbmctRUgzaHQzSi03UGxHSGszZVJVNnR6Ml9OTkJCZFlMWHdLb2FNa05FcWxXbS1VX2Zn?oc=5",
      "vremya": "2026-12-30T15:39Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Patti Smith, ‘la madrina del punk’, cumple 80 años de poesía, arte y rock ‘n’ roll - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYWHFqOFZNdUMxYmE2UjhlMEtIMVdMY2xGTlVWOWVwOUN5YzFNQUdYcGhISUJZdjJaTUd5eV9Kd0tKT0FVRUlHM1l2Sjg1NjZ1THk1VFhQbGJxdm9ZUFAwRkZkZlVYclhJMHRidDc1Zw?oc=5",
+     "vremya": "2026-12-30T17:26Z"
     }
    ]
   },
   {
-   "tema": "La vivienda se encarece casi el 40 % en noviembre en La Rioja, con 1.743 euros/m2 - EFE - Agencia de noticias",
+   "tema": "Clavijo señala que Feijóo no le ha pedido apoyo y espera a conocer su programa de gobierno - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
     "EFE",
-    "El País"
+    "Europa Press"
    ],
-   "pervoe": "2026-12-30T11:32Z",
-   "poslednee": "2026-12-30T14:53Z",
+   "pervoe": "2026-12-30T14:16Z",
+   "poslednee": "2026-12-30T17:20Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE10ME9Ib09PeTAxTUhRRG9EbGdqYnRVRGxUbVNndVRBWUZhbUtDa3JyX2lZUDBPRWItQUlWM0tkc1JaZ2lXcnVVWUp5RlNQemFNZlNMR0Q3V3d0Y2FFOTRCSnhkamNfZGNQS0VhT0VwOA?oc=5",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUExmeU9GTnM5VjVPN3NTOUlsXzRLaFQ1YXhiZ3NBYjRLMXktTzJOSFNmWHZXaTgwSHI3RGpvRlZ1V2ZxMlNuQjBibV9GbGxGRDBWanQweDhuQ0JNUldNQ3F4UEVTbnpmUGRMMkRYM1JpTzNQVnRwcnJ1cGZyVXQ4eF9NakRFNTU0OGhMOFZXMGMxcFZNd2tDWGxWbFJVOHEyUjdwRHE0ekstQ1o0cXAxLS1yZG9MNTBqMGhyZmFmVQ?oc=5",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQTdJSlpQNzJ3VlNDMkhNZHo0REtmWUpfa3ZyLUY5bk5OOFhnU2tfUnFWMmhCcW5ZWHNQMzNzU0QxaDBLQUdLcllhZzAzNUtYeEJUSGhTaER2TTJxREE4REFicXJmY0hKX2tmdjRHSDZLN256b3doZnNkcHdmZHdDZVpRUF8tbzl6ZzlQX0J1VnlGbjNsaUdNS2ZFekZVZDg0UVNWM0NTNmhWSVZvV0dqbnpQNjIwQXZqbHh3LThXeXdGZk9vZ0E?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1YtWnZsd1hxZDFLeDUxNzB0T283Y0ZUZl81TnVYS2VaUGFZQzVpOVNUUllqUjdLdmd4bXFDbUlQX3RiZmlKNVVCRmJjeUllN1ZZMmYyNm9ZODAyU1lNbFcwVC01bW56Mko1eE02WlJsUEtQeWpzTFQtVVdvZlJIRFB6TURYampOdzBnWmtnRGtCM0RBcjI2cHE2dmFWZVBLNFE?oc=5",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbG14cTd1bFRQRUEzREZ2YVRXNjRPVkk2cVEyc2N5N1N2VFY0bll4elJ1ZXFnWm5JQ2VQQXF1RGlydEFyeGxLVF94WUlZSURBQUktem1QLUt3SXNjaWFLbm42YzZDY3Z3bmk1VUtITHNCTnozWGhVVFBjQ3RFaTNwTTJ3VERQSkFrMndHMVQxM0hmRk9tcmx1bGlWVVBiSGhkRUV0VjVmVklOTHBaQURyTzg2MWlnYUtyZmFhd3JGZw?oc=5",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM2RXbmM0R2ZiOGVrZXZSTGxCbzQ3bVFLWGw4aEt1cFZwbnhCX29xSU9JQkJDYzdqN0xwczZwWmlBeWwwakRqOFBZWWo4X2pEaEtNNkk0NXdnVzRpOWtGRHU5MmtvLW9qc1ljaFNwVjNKS1B5MGFQVVN6SjJjZ0xTN05BRlFvYmJqS0t4cDlWLUZPQzg?oc=5",
-    "https://elpais.com/economia/2026-12-30/el-euribor-cierra-2026-con-su-mayor-subida-en-cuatro-anos-y-encarece-mas-las-hipotecas-variables.html",
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3lqVE5VRmp1alF0MkxHWHpQMVZVRUxWOE9QcmVQbW5UNXFlekNTc01xdDZ5U1FwZDFJRWgzV0VRYWNzc21EVG51b2l3OHJSQ25JVm1aTkU2VUxEaF9NUkVIclA0R1dHazRpdnRNLXRadzNXa2VwcnlmclJjd2Q4Ymk0SmFFbF80alVNazJTbDQ4RDRHeTJVR29QYnp2V0liVjJLcDVJcmJXZG9DdFR1YXFFaWVVcm9DUEVKaVlzVHM?oc=5"
+    "https://www.europapress.es/islas-canarias/noticia-clavijo-dice-feijoo-aun-no-pedido-apoyo-cc-investidura-celebra-haya-nuevo-gobierno-pronto-20261230151629.html",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZkZuRURDbFVqWEhTSUpBdmJpdmVjUXRLZk5ycTZhU09LeWFMbWlKZVlBNVpJcUxHc0tPX1A1U25xZVZzN3Z5S3FBRkJHcEJ6a080QmpYTnZyRG5CX3M5Q0FyeHh3Mm1hM3ZFYUpIdURsZUVPM0VDVVR2V2o4SFF5NGJSZUtwQmtlRURDNUY1cUlRenppZGZtVjFWbXI2blRtSXp2dnM3RXNaX2tZTzdiUWZLTTBNWTVfWTZpZWJTLWFvMU13akE?oc=5"
    ],
    "zametki": [
     {
-     "izd": "EFE",
-     "zagolovok": "La vivienda se encarece un 14,5% en noviembre y las operaciones caen un 16,9%, su mayor caída - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10ME9Ib09PeTAxTUhRRG9EbGdqYnRVRGxUbVNndVRBWUZhbUtDa3JyX2lZUDBPRWItQUlWM0tkc1JaZ2lXcnVVWUp5RlNQemFNZlNMR0Q3V3d0Y2FFOTRCSnhkamNfZGNQS0VhT0VwOA?oc=5",
-     "vremya": "2026-12-30T11:32Z"
+     "izd": "Europa Press",
+     "zagolovok": "Clavijo dice que Feijóo aún no ha pedido el apoyo de CC para su investidura y celebra que haya nuevo gobierno \"pronto\"",
+     "ssylka": "https://www.europapress.es/islas-canarias/noticia-clavijo-dice-feijoo-aun-no-pedido-apoyo-cc-investidura-celebra-haya-nuevo-gobierno-pronto-20261230151629.html",
+     "vremya": "2026-12-30T14:16Z"
     },
     {
      "izd": "EFE",
-     "zagolovok": "La vivienda se encarece en Castilla y León el 19 por ciento en noviembre hasta 1.490 euros por metro cuadrado - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUExmeU9GTnM5VjVPN3NTOUlsXzRLaFQ1YXhiZ3NBYjRLMXktTzJOSFNmWHZXaTgwSHI3RGpvRlZ1V2ZxMlNuQjBibV9GbGxGRDBWanQweDhuQ0JNUldNQ3F4UEVTbnpmUGRMMkRYM1JpTzNQVnRwcnJ1cGZyVXQ4eF9NakRFNTU0OGhMOFZXMGMxcFZNd2tDWGxWbFJVOHEyUjdwRHE0ekstQ1o0cXAxLS1yZG9MNTBqMGhyZmFmVQ?oc=5",
-     "vremya": "2026-12-30T11:57Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Córdoba, Almería y Sevilla lideran la rentabilidad para comprar una vivienda para alquilar - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQTdJSlpQNzJ3VlNDMkhNZHo0REtmWUpfa3ZyLUY5bk5OOFhnU2tfUnFWMmhCcW5ZWHNQMzNzU0QxaDBLQUdLcllhZzAzNUtYeEJUSGhTaER2TTJxREE4REFicXJmY0hKX2tmdjRHSDZLN256b3doZnNkcHdmZHdDZVpRUF8tbzl6ZzlQX0J1VnlGbjNsaUdNS2ZFekZVZDg0UVNWM0NTNmhWSVZvV0dqbnpQNjIwQXZqbHh3LThXeXdGZk9vZ0E?oc=5",
-     "vremya": "2026-12-30T12:01Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Castilla y León cierra por \"parón organizativo\" un centro de lobos - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1YtWnZsd1hxZDFLeDUxNzB0T283Y0ZUZl81TnVYS2VaUGFZQzVpOVNUUllqUjdLdmd4bXFDbUlQX3RiZmlKNVVCRmJjeUllN1ZZMmYyNm9ZODAyU1lNbFcwVC01bW56Mko1eE02WlJsUEtQeWpzTFQtVVdvZlJIRFB6TURYampOdzBnWmtnRGtCM0RBcjI2cHE2dmFWZVBLNFE?oc=5",
-     "vremya": "2026-12-30T12:01Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La vivienda se encarece un 21,2% en noviembre en Canarias y las operaciones caen un 15,9% - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbG14cTd1bFRQRUEzREZ2YVRXNjRPVkk2cVEyc2N5N1N2VFY0bll4elJ1ZXFnWm5JQ2VQQXF1RGlydEFyeGxLVF94WUlZSURBQUktem1QLUt3SXNjaWFLbm42YzZDY3Z3bmk1VUtITHNCTnozWGhVVFBjQ3RFaTNwTTJ3VERQSkFrMndHMVQxM0hmRk9tcmx1bGlWVVBiSGhkRUV0VjVmVklOTHBaQURyTzg2MWlnYUtyZmFhd3JGZw?oc=5",
-     "vremya": "2026-12-30T12:12Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Madrid recurre ante el Tribunal Constitucional el decreto estatal de vivienda por invadir competencias - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM2RXbmM0R2ZiOGVrZXZSTGxCbzQ3bVFLWGw4aEt1cFZwbnhCX29xSU9JQkJDYzdqN0xwczZwWmlBeWwwakRqOFBZWWo4X2pEaEtNNkk0NXdnVzRpOWtGRHU5MmtvLW9qc1ljaFNwVjNKS1B5MGFQVVN6SjJjZ0xTN05BRlFvYmJqS0t4cDlWLUZPQzg?oc=5",
-     "vremya": "2026-12-30T12:44Z"
-    },
+     "zagolovok": "Clavijo señala que Feijóo no le ha pedido apoyo y espera a conocer su programa de gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZkZuRURDbFVqWEhTSUpBdmJpdmVjUXRLZk5ycTZhU09LeWFMbWlKZVlBNVpJcUxHc0tPX1A1U25xZVZzN3Z5S3FBRkJHcEJ6a080QmpYTnZyRG5CX3M5Q0FyeHh3Mm1hM3ZFYUpIdURsZUVPM0VDVVR2V2o4SFF5NGJSZUtwQmtlRURDNUY1cUlRenppZGZtVjFWbXI2blRtSXp2dnM3RXNaX2tZTzdiUWZLTTBNWTVfWTZpZWJTLWFvMU13akE?oc=5",
+     "vremya": "2026-12-30T17:20Z"
+    }
+   ]
+  },
+  {
+   "tema": "El euríbor cierra 2026 en el 3,33%, su nivel más alto desde julio de 2024 - RTVE.es",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El País",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-30T14:43Z",
+   "poslednee": "2026-12-30T17:05Z",
+   "ssylki": [
+    "https://elpais.com/economia/2026-12-30/el-euribor-cierra-2026-con-su-mayor-subida-en-cuatro-anos-y-encarece-mas-las-hipotecas-variables.html",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWjNaWnF4ZnBqS2lZaE9OVENDWmUzTjlCcldwZ2xzRkE5UzU0WGd6NTFJazhFbkhRTGZfWXJtS096eFdaWVEtZ3JhajctXzFhOTB5bjdsOFo1LVZFSlV5U2JRODY3dTQ5YjNTUFV2blpoUFlHd3lDTWd5MmxmRWNaVTlCSEJnVG1SaUU5a2lxOTFlSGw1Ny04MzdnVTVkYWc?oc=5"
+   ],
+   "zametki": [
     {
      "izd": "El País",
      "zagolovok": "El euríbor cierra 2026 con su mayor subida en cuatro años y encarece más las hipotecas variables",
@@ -126,16 +119,10 @@
      "vremya": "2026-12-30T14:43Z"
     },
     {
-     "izd": "EFE",
-     "zagolovok": "Escobar asegura que en 2026 se han atendido problemas como vivienda y las Cien Tiendas - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3lqVE5VRmp1alF0MkxHWHpQMVZVRUxWOE9QcmVQbW5UNXFlekNTc01xdDZ5U1FwZDFJRWgzV0VRYWNzc21EVG51b2l3OHJSQ25JVm1aTkU2VUxEaF9NUkVIclA0R1dHazRpdnRNLXRadzNXa2VwcnlmclJjd2Q4Ymk0SmFFbF80alVNazJTbDQ4RDRHeTJVR29QYnp2V0liVjJLcDVJcmJXZG9DdFR1YXFFaWVVcm9DUEVKaVlzVHM?oc=5",
-     "vremya": "2026-12-30T14:45Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La vivienda se encarece casi el 40 % en noviembre en La Rioja, con 1.743 euros/m2 - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRnp0b0UzRnhSWWdaejBGV1pZNXlXTnVxUnVfZEppMWRsdWp0Wng2b25FeVRBQTZkdUw5cXAxakp6V29IdlhqV29rbE51NHRKRmVQSlpJaS1VT2t4bWtfOGxoN2RmX2hpdzFLNEtER2k4R05ZaklrUTg0am5YelBjQ09KbEdjcWtBZHVfcWJaYU5iUl9XR0VwQUZwZ0dONjlUc3ZRanhuU3RoSHhObjY4WEFBT2hHZw?oc=5",
-     "vremya": "2026-12-30T14:53Z"
+     "izd": "RTVE",
+     "zagolovok": "El euríbor cierra 2026 en el 3,33%, su nivel más alto desde julio de 2024 - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWjNaWnF4ZnBqS2lZaE9OVENDWmUzTjlCcldwZ2xzRkE5UzU0WGd6NTFJazhFbkhRTGZfWXJtS096eFdaWVEtZ3JhajctXzFhOTB5bjdsOFo1LVZFSlV5U2JRODY3dTQ5YjNTUFV2blpoUFlHd3lDTWd5MmxmRWNaVTlCSEJnVG1SaUU5a2lxOTFlSGw1Ny04MzdnVTVkYWc?oc=5",
+     "vremya": "2026-12-30T17:05Z"
     }
    ]
   },
@@ -203,6 +190,67 @@
    ]
   },
   {
+   "tema": "Gobierno y Cabildo impulsan con 40 millones el futuro centro sociosanitario de La Gomera - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-30T16:07Z",
+   "poslednee": "2026-12-30T17:13Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOakZvNEJlN0xSc1o1MFRhLUhrV09idmFna0pTUnNiSmM2ZlJpTjJvZW5ta3ltS2laUV9Fa3ZfTEhYUmU0S0R2Vk05NTBQeklvUVlVNVlLd3VjbXFHUzA0MzZnc2dQUWtydkd2TGJOWGZvLWpHU0IxU3VNZk5OWU1RSXpIRQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVFdlUHpwc2VvSlVRRkdBcEUwaWczdUlTd09RaGRmanhOQWxuckoxMTFBNVNja0lEdmo0aDFRWkxscl9GWnlxcGh3SnYxc291R21Db0l1ZzViTlJTb0hwb1piN3RRRG1xSUoxRDVQYktudXdYSjN6bzEwUUxmTTJnbG03OUV4cEhDX1BVVGpwOWpLbDJNV3dFRUNoV3BGMnlNbW1HOTZSd0hWNzBqSVBWWTVwVS03U2NmcTFxWXJWTmZPblE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno de Colombia ofrece hasta 2,8 millones de dólares por información sobre alias Iván Márquez - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOakZvNEJlN0xSc1o1MFRhLUhrV09idmFna0pTUnNiSmM2ZlJpTjJvZW5ta3ltS2laUV9Fa3ZfTEhYUmU0S0R2Vk05NTBQeklvUVlVNVlLd3VjbXFHUzA0MzZnc2dQUWtydkd2TGJOWGZvLWpHU0IxU3VNZk5OWU1RSXpIRQ?oc=5",
+     "vremya": "2026-12-30T16:07Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Gobierno y Cabildo impulsan con 40 millones el futuro centro sociosanitario de La Gomera - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVFdlUHpwc2VvSlVRRkdBcEUwaWczdUlTd09RaGRmanhOQWxuckoxMTFBNVNja0lEdmo0aDFRWkxscl9GWnlxcGh3SnYxc291R21Db0l1ZzViTlJTb0hwb1piN3RRRG1xSUoxRDVQYktudXdYSjN6bzEwUUxmTTJnbG03OUV4cEhDX1BVVGpwOWpLbDJNV3dFRUNoV3BGMnlNbW1HOTZSd0hWNzBqSVBWWTVwVS03U2NmcTFxWXJWTmZPblE?oc=5",
+     "vremya": "2026-12-30T17:13Z"
+    }
+   ]
+  },
+  {
+   "tema": "🤝 Feijóo necesita saber si Vox entrará en el futuro Consejo de Ministros, pero las negociaciones siguen sin arrojar luz sobre el acuerdo. - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-30T14:15Z",
+   "poslednee": "2026-12-30T17:06Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yNmJOdkNBV195eHBzQUNzY0Y3VUp4ZmxOaWFEdS1JT01qMmc0cWVYOHpabWk5UXkwMjFWRGc2SmVsaUIyYXRMeWdqWEVzMnkwbWw2dGcwbGpqamJ0Y0x6dXpxd0tHYUZSWGF1UEticGtfaWl0S0JmN25n?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE12bWllYlFhQWtNRzFTTTM2S1c2Tm1LOFNsMGxJRWsxZTM4b1IxNWp3djNBckNTbWxaQWRyaUQtdl8wdG9hcExWTUxyY0dpLXdLTFh0MWJ1T2NDS2JUeUhfUEFqb3JZZkZEMEdjU0NhS19CR1VHSVdRbkVR?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQnljSFdwWTlnQ0pLSEJLN3VCNVN4SGowU204MEpoZWdOX0Y0dTcyd1ZZMXBrNkJVYTJIVjlyeERVOGczbXJMYUZvTGZHOUFHTVBxNGZYUTdrd0RYall1cDNHRERpOFpWaTBlc1dlb2NJemhzNEEzZFh0WEY4cHZQQ3Fzc3U?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔸Alberto Núñez Feijóo será investido presidente del Gobierno el próximo 13 de enero. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yNmJOdkNBV195eHBzQUNzY0Y3VUp4ZmxOaWFEdS1JT01qMmc0cWVYOHpabWk5UXkwMjFWRGc2SmVsaUIyYXRMeWdqWEVzMnkwbWw2dGcwbGpqamJ0Y0x6dXpxd0tHYUZSWGF1UEticGtfaWl0S0JmN25n?oc=5",
+     "vremya": "2026-12-30T14:15Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔸El presidente del Gobierno en funciones, Pedro Sánchez, ha viajado este miércoles a Francia para rendir homenaje a Manuel Azaña en el cementerio de Montauban. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12bWllYlFhQWtNRzFTTTM2S1c2Tm1LOFNsMGxJRWsxZTM4b1IxNWp3djNBckNTbWxaQWRyaUQtdl8wdG9hcExWTUxyY0dpLXdLTFh0MWJ1T2NDS2JUeUhfUEFqb3JZZkZEMEdjU0NhS19CR1VHSVdRbkVR?oc=5",
+     "vremya": "2026-12-30T14:17Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🤝 Feijóo necesita saber si Vox entrará en el futuro Consejo de Ministros, pero las negociaciones siguen sin arrojar luz sobre el acuerdo. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQnljSFdwWTlnQ0pLSEJLN3VCNVN4SGowU204MEpoZWdOX0Y0dTcyd1ZZMXBrNkJVYTJIVjlyeERVOGczbXJMYUZvTGZHOUFHTVBxNGZYUTdrd0RYall1cDNHRERpOFpWaTBlc1dlb2NJemhzNEEzZFh0WEY4cHZQQ3Fzc3U?oc=5",
+     "vremya": "2026-12-30T17:06Z"
+    }
+   ]
+  },
+  {
    "tema": "Cuba acusa a Trump de intentar \"comprar la complicidad\" de gobiernos de Latinoamérica con la reunión de Mar-a-Lago",
    "izdaniy": 1,
    "izdaniya": [
@@ -223,6 +271,26 @@
    ]
   },
   {
+   "tema": "🧨Analizamos los petardos, revisamos las recomendaciones, advertimos de los peligros y vemos como las multas si se incumplen las normas pueden ascender hasta los 30.000€. - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-30T16:53Z",
+   "poslednee": "2026-12-30T16:53Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNFhWdXZEM1FmSGczTE5aVGpmR2l2YWNYeHEzUFZrY0lMUzVtUElTLUhpMDJQeTFOSXpIQ00zYWlDbWZuMFZSR0kzTzZDSDJaZm11dElIUklfY0l6em9FcGg1MklnaUkxOEZQSFVzcVNBZy0xcGlPX1U5ZmtuUF9LTlNvYklmSkVx?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "🧨Analizamos los petardos, revisamos las recomendaciones, advertimos de los peligros y vemos como las multas si se incumplen las normas pueden ascender hasta los 30.000€. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNFhWdXZEM1FmSGczTE5aVGpmR2l2YWNYeHEzUFZrY0lMUzVtUElTLUhpMDJQeTFOSXpIQ00zYWlDbWZuMFZSR0kzTzZDSDJaZm11dElIUklfY0l6em9FcGg1MklnaUkxOEZQSFVzcVNBZy0xcGlPX1U5ZmtuUF9LTlNvYklmSkVx?oc=5",
+     "vremya": "2026-12-30T16:53Z"
+    }
+   ]
+  },
+  {
    "tema": "Nieve en Pirineos y Cantábrica en Nochevieja, viento muy fuerte en noroeste y Mediterráneo - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -239,26 +307,6 @@
      "zagolovok": "Nieve en Pirineos y Cantábrica en Nochevieja, viento muy fuerte en noroeste y Mediterráneo - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90WU5NOWFWVVVLTlJLOElhOS1yckhGeUxOR1c4U0hLall5V2xjTF9Ua2hpdG5LZkRTR3Bodkx2MHotZGZ0OGtaaklsdU1PemNEcWp3YXlkUkUza0l4djMxXzVUdjFQb0hRanc4WFVHYUJmYWU5REE?oc=5",
      "vremya": "2026-12-30T16:50Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno de Colombia ofrece hasta 2,8 millones de dólares por información sobre alias Iván Márquez - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-30T16:07Z",
-   "poslednee": "2026-12-30T16:07Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOakZvNEJlN0xSc1o1MFRhLUhrV09idmFna0pTUnNiSmM2ZlJpTjJvZW5ta3ltS2laUV9Fa3ZfTEhYUmU0S0R2Vk05NTBQeklvUVlVNVlLd3VjbXFHUzA0MzZnc2dQUWtydkd2TGJOWGZvLWpHU0IxU3VNZk5OWU1RSXpIRQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno de Colombia ofrece hasta 2,8 millones de dólares por información sobre alias Iván Márquez - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOakZvNEJlN0xSc1o1MFRhLUhrV09idmFna0pTUnNiSmM2ZlJpTjJvZW5ta3ltS2laUV9Fa3ZfTEhYUmU0S0R2Vk05NTBQeklvUVlVNVlLd3VjbXFHUzA0MzZnc2dQUWtydkd2TGJOWGZvLWpHU0IxU3VNZk5OWU1RSXpIRQ?oc=5",
-     "vremya": "2026-12-30T16:07Z"
     }
    ]
   },
@@ -364,6 +412,68 @@
    ]
   },
   {
+   "tema": "La vivienda se encarece casi el 40 % en noviembre en La Rioja, con 1.743 euros/m2 - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-30T11:57Z",
+   "poslednee": "2026-12-30T14:53Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUExmeU9GTnM5VjVPN3NTOUlsXzRLaFQ1YXhiZ3NBYjRLMXktTzJOSFNmWHZXaTgwSHI3RGpvRlZ1V2ZxMlNuQjBibV9GbGxGRDBWanQweDhuQ0JNUldNQ3F4UEVTbnpmUGRMMkRYM1JpTzNQVnRwcnJ1cGZyVXQ4eF9NakRFNTU0OGhMOFZXMGMxcFZNd2tDWGxWbFJVOHEyUjdwRHE0ekstQ1o0cXAxLS1yZG9MNTBqMGhyZmFmVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQTdJSlpQNzJ3VlNDMkhNZHo0REtmWUpfa3ZyLUY5bk5OOFhnU2tfUnFWMmhCcW5ZWHNQMzNzU0QxaDBLQUdLcllhZzAzNUtYeEJUSGhTaER2TTJxREE4REFicXJmY0hKX2tmdjRHSDZLN256b3doZnNkcHdmZHdDZVpRUF8tbzl6ZzlQX0J1VnlGbjNsaUdNS2ZFekZVZDg0UVNWM0NTNmhWSVZvV0dqbnpQNjIwQXZqbHh3LThXeXdGZk9vZ0E?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1YtWnZsd1hxZDFLeDUxNzB0T283Y0ZUZl81TnVYS2VaUGFZQzVpOVNUUllqUjdLdmd4bXFDbUlQX3RiZmlKNVVCRmJjeUllN1ZZMmYyNm9ZODAyU1lNbFcwVC01bW56Mko1eE02WlJsUEtQeWpzTFQtVVdvZlJIRFB6TURYampOdzBnWmtnRGtCM0RBcjI2cHE2dmFWZVBLNFE?oc=5",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbG14cTd1bFRQRUEzREZ2YVRXNjRPVkk2cVEyc2N5N1N2VFY0bll4elJ1ZXFnWm5JQ2VQQXF1RGlydEFyeGxLVF94WUlZSURBQUktem1QLUt3SXNjaWFLbm42YzZDY3Z3bmk1VUtITHNCTnozWGhVVFBjQ3RFaTNwTTJ3VERQSkFrMndHMVQxM0hmRk9tcmx1bGlWVVBiSGhkRUV0VjVmVklOTHBaQURyTzg2MWlnYUtyZmFhd3JGZw?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM2RXbmM0R2ZiOGVrZXZSTGxCbzQ3bVFLWGw4aEt1cFZwbnhCX29xSU9JQkJDYzdqN0xwczZwWmlBeWwwakRqOFBZWWo4X2pEaEtNNkk0NXdnVzRpOWtGRHU5MmtvLW9qc1ljaFNwVjNKS1B5MGFQVVN6SjJjZ0xTN05BRlFvYmJqS0t4cDlWLUZPQzg?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3lqVE5VRmp1alF0MkxHWHpQMVZVRUxWOE9QcmVQbW5UNXFlekNTc01xdDZ5U1FwZDFJRWgzV0VRYWNzc21EVG51b2l3OHJSQ25JVm1aTkU2VUxEaF9NUkVIclA0R1dHazRpdnRNLXRadzNXa2VwcnlmclJjd2Q4Ymk0SmFFbF80alVNazJTbDQ4RDRHeTJVR29QYnp2V0liVjJLcDVJcmJXZG9DdFR1YXFFaWVVcm9DUEVKaVlzVHM?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRnp0b0UzRnhSWWdaejBGV1pZNXlXTnVxUnVfZEppMWRsdWp0Wng2b25FeVRBQTZkdUw5cXAxakp6V29IdlhqV29rbE51NHRKRmVQSlpJaS1VT2t4bWtfOGxoN2RmX2hpdzFLNEtER2k4R05ZaklrUTg0am5YelBjQ09KbEdjcWtBZHVfcWJaYU5iUl9XR0VwQUZwZ0dONjlUc3ZRanhuU3RoSHhObjY4WEFBT2hHZw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La vivienda se encarece en Castilla y León el 19 por ciento en noviembre hasta 1.490 euros por metro cuadrado - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUExmeU9GTnM5VjVPN3NTOUlsXzRLaFQ1YXhiZ3NBYjRLMXktTzJOSFNmWHZXaTgwSHI3RGpvRlZ1V2ZxMlNuQjBibV9GbGxGRDBWanQweDhuQ0JNUldNQ3F4UEVTbnpmUGRMMkRYM1JpTzNQVnRwcnJ1cGZyVXQ4eF9NakRFNTU0OGhMOFZXMGMxcFZNd2tDWGxWbFJVOHEyUjdwRHE0ekstQ1o0cXAxLS1yZG9MNTBqMGhyZmFmVQ?oc=5",
+     "vremya": "2026-12-30T11:57Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Córdoba, Almería y Sevilla lideran la rentabilidad para comprar una vivienda para alquilar - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQTdJSlpQNzJ3VlNDMkhNZHo0REtmWUpfa3ZyLUY5bk5OOFhnU2tfUnFWMmhCcW5ZWHNQMzNzU0QxaDBLQUdLcllhZzAzNUtYeEJUSGhTaER2TTJxREE4REFicXJmY0hKX2tmdjRHSDZLN256b3doZnNkcHdmZHdDZVpRUF8tbzl6ZzlQX0J1VnlGbjNsaUdNS2ZFekZVZDg0UVNWM0NTNmhWSVZvV0dqbnpQNjIwQXZqbHh3LThXeXdGZk9vZ0E?oc=5",
+     "vremya": "2026-12-30T12:01Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Castilla y León cierra por \"parón organizativo\" un centro de lobos - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1YtWnZsd1hxZDFLeDUxNzB0T283Y0ZUZl81TnVYS2VaUGFZQzVpOVNUUllqUjdLdmd4bXFDbUlQX3RiZmlKNVVCRmJjeUllN1ZZMmYyNm9ZODAyU1lNbFcwVC01bW56Mko1eE02WlJsUEtQeWpzTFQtVVdvZlJIRFB6TURYampOdzBnWmtnRGtCM0RBcjI2cHE2dmFWZVBLNFE?oc=5",
+     "vremya": "2026-12-30T12:01Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La vivienda se encarece un 21,2% en noviembre en Canarias y las operaciones caen un 15,9% - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbG14cTd1bFRQRUEzREZ2YVRXNjRPVkk2cVEyc2N5N1N2VFY0bll4elJ1ZXFnWm5JQ2VQQXF1RGlydEFyeGxLVF94WUlZSURBQUktem1QLUt3SXNjaWFLbm42YzZDY3Z3bmk1VUtITHNCTnozWGhVVFBjQ3RFaTNwTTJ3VERQSkFrMndHMVQxM0hmRk9tcmx1bGlWVVBiSGhkRUV0VjVmVklOTHBaQURyTzg2MWlnYUtyZmFhd3JGZw?oc=5",
+     "vremya": "2026-12-30T12:12Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Madrid recurre ante el Tribunal Constitucional el decreto estatal de vivienda por invadir competencias - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM2RXbmM0R2ZiOGVrZXZSTGxCbzQ3bVFLWGw4aEt1cFZwbnhCX29xSU9JQkJDYzdqN0xwczZwWmlBeWwwakRqOFBZWWo4X2pEaEtNNkk0NXdnVzRpOWtGRHU5MmtvLW9qc1ljaFNwVjNKS1B5MGFQVVN6SjJjZ0xTN05BRlFvYmJqS0t4cDlWLUZPQzg?oc=5",
+     "vremya": "2026-12-30T12:44Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Escobar asegura que en 2026 se han atendido problemas como vivienda y las Cien Tiendas - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3lqVE5VRmp1alF0MkxHWHpQMVZVRUxWOE9QcmVQbW5UNXFlekNTc01xdDZ5U1FwZDFJRWgzV0VRYWNzc21EVG51b2l3OHJSQ25JVm1aTkU2VUxEaF9NUkVIclA0R1dHazRpdnRNLXRadzNXa2VwcnlmclJjd2Q4Ymk0SmFFbF80alVNazJTbDQ4RDRHeTJVR29QYnp2V0liVjJLcDVJcmJXZG9DdFR1YXFFaWVVcm9DUEVKaVlzVHM?oc=5",
+     "vremya": "2026-12-30T14:45Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La vivienda se encarece casi el 40 % en noviembre en La Rioja, con 1.743 euros/m2 - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRnp0b0UzRnhSWWdaejBGV1pZNXlXTnVxUnVfZEppMWRsdWp0Wng2b25FeVRBQTZkdUw5cXAxakp6V29IdlhqV29rbE51NHRKRmVQSlpJaS1VT2t4bWtfOGxoN2RmX2hpdzFLNEtER2k4R05ZaklrUTg0am5YelBjQ09KbEdjcWtBZHVfcWJaYU5iUl9XR0VwQUZwZ0dONjlUc3ZRanhuU3RoSHhObjY4WEFBT2hHZw?oc=5",
+     "vremya": "2026-12-30T14:53Z"
+    }
+   ]
+  },
+  {
    "tema": "El PP quiere que Vox entre en el futuro Gobierno - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
@@ -420,53 +530,6 @@
      "zagolovok": "Alertan del peligro del paso de la Cabalgata de Sevilla en Asunción: \"Puede poner en riesgo la vida\"",
      "ssylka": "https://www.20minutos.es/andalucia/sevilla/los-bomberos-sevilla-alertan-peligro-paso-cabalgata-asuncion-puede-poner-riesgo-vida-las-personas_7079149_0.html",
      "vremya": "2026-12-30T14:23Z"
-    }
-   ]
-  },
-  {
-   "tema": "🔸El presidente del Gobierno en funciones, Pedro Sánchez, ha viajado este miércoles a Francia para rendir homenaje a Manuel Azaña en el cementerio de Montauban. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-30T14:15Z",
-   "poslednee": "2026-12-30T14:17Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yNmJOdkNBV195eHBzQUNzY0Y3VUp4ZmxOaWFEdS1JT01qMmc0cWVYOHpabWk5UXkwMjFWRGc2SmVsaUIyYXRMeWdqWEVzMnkwbWw2dGcwbGpqamJ0Y0x6dXpxd0tHYUZSWGF1UEticGtfaWl0S0JmN25n?oc=5",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE12bWllYlFhQWtNRzFTTTM2S1c2Tm1LOFNsMGxJRWsxZTM4b1IxNWp3djNBckNTbWxaQWRyaUQtdl8wdG9hcExWTUxyY0dpLXdLTFh0MWJ1T2NDS2JUeUhfUEFqb3JZZkZEMEdjU0NhS19CR1VHSVdRbkVR?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔸Alberto Núñez Feijóo será investido presidente del Gobierno el próximo 13 de enero. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yNmJOdkNBV195eHBzQUNzY0Y3VUp4ZmxOaWFEdS1JT01qMmc0cWVYOHpabWk5UXkwMjFWRGc2SmVsaUIyYXRMeWdqWEVzMnkwbWw2dGcwbGpqamJ0Y0x6dXpxd0tHYUZSWGF1UEticGtfaWl0S0JmN25n?oc=5",
-     "vremya": "2026-12-30T14:15Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔸El presidente del Gobierno en funciones, Pedro Sánchez, ha viajado este miércoles a Francia para rendir homenaje a Manuel Azaña en el cementerio de Montauban. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12bWllYlFhQWtNRzFTTTM2S1c2Tm1LOFNsMGxJRWsxZTM4b1IxNWp3djNBckNTbWxaQWRyaUQtdl8wdG9hcExWTUxyY0dpLXdLTFh0MWJ1T2NDS2JUeUhfUEFqb3JZZkZEMEdjU0NhS19CR1VHSVdRbkVR?oc=5",
-     "vremya": "2026-12-30T14:17Z"
-    }
-   ]
-  },
-  {
-   "tema": "Clavijo dice que Feijóo aún no ha pedido el apoyo de CC para su investidura y celebra que haya nuevo gobierno \"pronto\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-30T14:16Z",
-   "poslednee": "2026-12-30T14:16Z",
-   "ssylki": [
-    "https://www.europapress.es/islas-canarias/noticia-clavijo-dice-feijoo-aun-no-pedido-apoyo-cc-investidura-celebra-haya-nuevo-gobierno-pronto-20261230151629.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Clavijo dice que Feijóo aún no ha pedido el apoyo de CC para su investidura y celebra que haya nuevo gobierno \"pronto\"",
-     "ssylka": "https://www.europapress.es/islas-canarias/noticia-clavijo-dice-feijoo-aun-no-pedido-apoyo-cc-investidura-celebra-haya-nuevo-gobierno-pronto-20261230151629.html",
-     "vremya": "2026-12-30T14:16Z"
     }
    ]
   },
