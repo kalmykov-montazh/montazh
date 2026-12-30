@@ -344,6 +344,11 @@ for _n in ('index.html', 'ua.html'):
         if _k.removeprefix('gl-g-') in _gd: continue
         if f"'{_k.removeprefix('gl-')}'" not in _ck: bad.append(f'главная {_n}: нажатие {_k} не считается, добавить в sait/functions/p/clk.js')
 if len(list((ROOT / 'sait/dele-audio').glob('tarea-?.mp3'))) != 4 or not (ROOT / 'sait/dele-audio/index.html').exists(): bad.append('аудио к шпаргалке DELE пропало, адрес напечатан в проданных PDF')
+for _f in (ROOT / 'sait').rglob('*.html'):   # 30.12.2026: на страницах юристов счётчиков не было вообще, и этого никто не видел
+    _h = _f.read_text('utf-8', 'ignore')
+    if '</body>' in _h and _f.name != '404.html' and 'tg-test' not in _f.parts and not {'_src', '_i18n'} & set(_f.parts):
+        for _w in ('/vis.js', 'cloudflareinsights'):
+            if _w not in _h: bad.append(f'нет счётчика {_w}: {_f.relative_to(ROOT)} (tools/beacon.py)')
 _h = (ROOT / 'sait/specialisty/index.html').read_text('utf-8')   # 29.12.2026: сборка каталога уже теряла их
 for _w in ('G-6XKHV3W9L5', 'cloudflareinsights', '/vis.js', 'id="naverh"', 'id="kgck"'):
     if _w not in _h: bad.append('каталог специалистов: пропало ' + _w)

@@ -210,6 +210,9 @@ def main():
         if f'<loc>{BASE}{u}</loc>' not in t:
             t = t.replace('</urlset>', f'<url><loc>{BASE}{u}</loc></url>\n</urlset>')
     sm.write_text(t, encoding='utf-8')
+    try:  # 30.12.2026: страницы юристов собираются ПОСЛЕ общего beacon.add_all() в intl_build, поэтому на всех 4 языках не было счётчиков
+        import beacon; beacon.add_all()
+    except Exception as e: print('beacon:', e)
     print('юристы: блок RU обновлён, страницы', ', '.join(str(f.relative_to(SITE)) for f in out.values()))
 
 
