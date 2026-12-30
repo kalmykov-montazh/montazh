@@ -34,6 +34,12 @@ md=lambda f:subprocess.run(['ffmpeg','-v','error','-i',f,'-map','0:a','-c','copy
 def kadry(f):
     c=cv2.VideoCapture(f);k=[cv2.resize(c.read()[1],(270,480)).astype(float) for _ in range(9)];return k,int(c.get(7)),(c.get(3),c.get(4))
 E=lambda a,b:round(float(np.abs(a-b).mean()),1)
+def pauza(f,cover):
+    # 30.12.2026: в TikTok обложка стоит 0,3 с до голоса. Правило одно, берём функцию из robot/blotato.py. Возвращает путь к файлу
+    import ast,shutil;W=os.environ.get('GITHUB_WORKSPACE','.');ns={'re':re,'os':os,'subprocess':subprocess}
+    for x in ast.parse(open(W+'/robot/blotato.py',encoding='utf-8').read()).body:
+        if isinstance(x,ast.FunctionDef) and x.name=='_tt_pauza': exec(compile(ast.Module([x],[]),'blotato','exec'),ns)
+    o=f[:-4]+'_tt.mp4';return o if ns['_tt_pauza'](shutil.which('ffmpeg'),f,cover,o)=='готово' else f
 D=[x.rstrip('/') for x in R('lsf',Q,'--dirs-only').stdout.splitlines()]
 def odin(n):
     d=[x for x in D if x.startswith(n+' ')]
@@ -56,6 +62,7 @@ def odin(n):
         t=it['draft']['target']['targetType'];m=(it['draft']['content'].get('mediaUrls') or [''])[0]
         if '.mp4' not in m: continue
         if t=='tiktok' and R('lsf',Q+d+'/тикток.mp4').stdout.strip(): print(n,'TikTok не трогаю, там своя копия без юристов: удалить тикток.json и тикток.mp4, пересобрать (scripts/tiktok_kopiya/README.md)');continue
+        if t=='tiktok' and not novyj: continue      # там свой файл с паузой 0,3 с, размер другой
         v=ves(m)
         if not novyj and (v==sb or (t=='bluesky' and sb>95<<20)): continue
         if t=='bluesky' and sb>95<<20:
@@ -64,6 +71,7 @@ def odin(n):
                 subprocess.run(['ffmpeg','-v','error','-y','-i',b,'-c:v','libx264','-preset','veryfast','-b:v',f'{k}k','-maxrate',f'{int(k*1.3)}k','-bufsize',f'{k*2}k','-pix_fmt','yuv420p','-c:a','aac','-b:a','128k','-movflags','+faststart',c],check=True)
                 assert os.path.getsize(c)<100e6 and E(kadry(c)[0][0],O)<9;ub=up(c)
             nu=ub
+        elif t=='tiktok': nu=up(pauza(b,o))
         else: u=u or up(b);nu=u
         z=copy.deepcopy(it['draft']);z['content']['mediaUrls']=[nu]
         try: api('PATCH','/schedules/'+i,{'patch':{'draft':z}});Z[i]=nu

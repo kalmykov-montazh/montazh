@@ -515,8 +515,54 @@ def _ffmpeg():
             return hit[0]
     return None
 
+def _tt_pauza(ff, video, cover, out, sek=0.3, flags=0):
+    """30.12.2026 (решение Евгения 17:14): в TikTok обложка стоит 0,3 с в тишине, потом голос. Тогда в сетке профиля она не мигает
+    и закреплять её руками не надо (у роликов с рекламной пометкой TikTok кнопку правки убрал), а первое слово не теряется при перелистывании.
+    Речь не режется, конец не меняется. Возвращает 'готово' (файл в out) или 'уже стоит'. Не вышло — исключение.
+    Эту функцию берут и scripts/obl_ocheredi/zam_fajl.py, scripts/tiktok_kopiya/zam_tt.py, pauza_ocheredi.py: имя и порядок параметров не менять."""
+    run = lambda *a: subprocess.run([ff, '-hide_banner', *a], capture_output=True, timeout=1800, creationflags=flags)
+    t = lambda b: (b or b'').decode('utf-8', 'replace')
+    inf = t(run('-i', str(video)).stderr)
+    m = re.search(r'Video: .*?(\d{3,5})x(\d{3,5}).*?([\d.]+) fps', inf)
+    d = re.search(r'Duration: (\d+):(\d+):([\d.]+)', inf)
+    if not m or not d or 'Audio:' not in inf:
+        raise RuntimeError('не прочитал ролик')
+    w, h, f = int(m.group(1)), int(m.group(2)), round(float(m.group(3)))
+    dlina = int(d.group(1)) * 3600 + int(d.group(2)) * 60 + float(d.group(3))
+    nado = round(sek * f)
+    r = run('-i', str(video), '-loop', '1', '-framerate', str(f), '-i', str(cover), '-filter_complex',
+            f'[0:v]fps={f},trim=end_frame={nado},scale=270:480,setsar=1,format=yuv420p,setpts=N/{f}/TB[a];'
+            f'[1:v]trim=end_frame={nado},scale=270:480,setsar=1,format=yuv420p,setpts=N/{f}/TB[b];[a][b]ssim=stats_file=-', '-f', 'null', '-')
+    vsh = 0                                                     # сколько первых кадров уже обложка
+    for x in re.findall(r'All:([\d.]+)', t(r.stdout)):
+        if float(x) < 0.9: break
+        vsh += 1
+    if vsh >= nado - 1:
+        return 'уже стоит'
+    x = t(run('-i', str(video), '-t', '2', '-af', 'silencedetect=n=-38dB:d=0.03', '-vn', '-f', 'null', '-').stderr)
+    g = re.search(r'silence_start: (-?[\d.]+)[\s\S]*?silence_end: ([\d.]+)', x)
+    tish = float(g.group(2)) if g and float(g.group(1)) < 0.02 else 0.0
+    n = max(nado - int(tish * f), nado - vsh)
+    if vsh:
+        ob = f'[0:v]fps={f},setsar=1,format=yuv420p,split=2[p][q];[q]trim=end_frame=1,loop={n - 1}:1:0,setpts=N/{f}/TB[s];[p]setpts=PTS-STARTPTS[v];'
+        vhod = ['-i', str(video)]
+    else:
+        ob = (f'[0:v]fps={f},setsar=1,format=yuv420p,setpts=PTS-STARTPTS[v];[1:v]scale={w}:{h}:out_color_matrix=bt709:out_range=tv,setsar=1,format=yuv420p,'
+              f'trim=end_frame={n},setpts=N/{f}/TB[s];')
+        vhod = ['-i', str(video), '-loop', '1', '-framerate', str(f), '-i', str(cover)]
+    r = run('-v', 'error', '-y', *vhod, '-filter_complex', ob + f'[s][v]concat=n=2:v=1:a=0[o];[0:a]adelay={round(n / f * 1000)}:all=1[u]',
+            '-map', '[o]', '-map', '[u]', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-maxrate', '14000k', '-bufsize', '28000k',
+            '-x264-params', 'aq-mode=3', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', str(out))
+    if r.returncode != 0 or not os.path.exists(out):
+        raise RuntimeError(t(r.stderr)[-200:])
+    d = re.search(r'Duration: (\d+):(\d+):([\d.]+)', t(run('-i', str(out)).stderr))
+    stalo = int(d.group(1)) * 3600 + int(d.group(2)) * 60 + float(d.group(3)) if d else 0
+    if abs(stalo - dlina - n / f) > 0.15:                        # ролик обрезался или растянулся — такой не отдаём
+        raise RuntimeError(f'длина {stalo:.2f} вместо {dlina + n / f:.2f}')
+    return 'готово'
+
 def _tiktok_video(video, cover):
-    """Копия ролика для TikTok: обложка первым кадром (1/30 с). Не вышло — None (уйдёт обычное видео)."""
+    """Копия ролика для TikTok: обложка первые 0,3 с (_tt_pauza). Уже стоит или не вышло — None (уйдёт обычное видео)."""
     ff = _ffmpeg()
     if not ff:
         today = datetime.date.today().isoformat()
@@ -527,36 +573,14 @@ def _tiktok_video(video, cover):
         return None
     if not cover.exists():
         return None
-    flags = 0x08000000 if os.name == 'nt' else 0              # без чёрного окна
-    try:                                                        # монтаж уже вшил обложку первым кадром — копия не нужна
-        r = subprocess.run([ff, '-v', 'info', '-i', str(video), '-i', str(cover), '-filter_complex',
-                            '[0:v]trim=end_frame=1,setpts=PTS-STARTPTS[a];[1:v][a]scale2ref[c][m];[m][c]ssim',
-                            '-frames:v', '1', '-f', 'null', '-'], capture_output=True, timeout=120, creationflags=flags)
-        m = re.search(r'All:([0-9.]+)', (r.stderr or b'').decode('utf-8', 'replace'))
-        if m and float(m.group(1)) >= 0.9:
-            return None
-    except Exception:
-        pass
     out = os.path.join(tempfile.gettempdir(), 'blotato_tiktok.mp4')
-    fc = ("[0:v][2:v]scale2ref[c][m];"
-          "[c]setsar=1,fps=30,format=yuv420p,trim=end_frame=1,setpts=PTS-STARTPTS[c1];"
-          "[m]setsar=1,fps=30,format=yuv420p[m1];"
-          "[1:a]aformat=sample_rates=48000:channel_layouts=stereo[s];"
-          "[2:a]aresample=48000,aformat=sample_rates=48000:channel_layouts=stereo[a];"
-          "[c1][s][m1][a]concat=n=2:v=1:a=1[v][aa]")
-    cmd = [ff, '-v', 'error', '-y', '-loop', '1', '-framerate', '30', '-t', '0.0334', '-i', str(cover),
-           '-f', 'lavfi', '-t', '0.0334', '-i', 'anullsrc=r=48000:cl=stereo', '-i', str(video),
-           '-filter_complex', fc, '-map', '[v]', '-map', '[aa]', '-c:v', 'libx264', '-preset', 'veryfast',
-           '-crf', '19', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', out]
     try:
-        r = subprocess.run(cmd, capture_output=True, timeout=1800, creationflags=flags)
-        if r.returncode != 0 or not os.path.exists(out) or os.path.getsize(out) < 100000:
-            log(f"BLOTATO TikTok: обложку вшить не вышло ({(r.stderr or b'').decode('utf-8', 'replace')[-200:]}) — уходит обычное видео")
+        if _tt_pauza(ff, video, cover, out, flags=0x08000000 if os.name == 'nt' else 0) != 'готово':   # 0x08000000 — без чёрного окна
             return None
         from pathlib import Path
         return Path(out)
     except Exception as ex:
-        log(f"BLOTATO TikTok: обложку вшить не вышло ({str(ex)[:150]}) — уходит обычное видео")
+        log(f"BLOTATO TikTok: паузу с обложкой поставить не вышло ({str(ex)[:150]}) — уходит обычное видео")
         return None
 
 def _bs_video(nm):

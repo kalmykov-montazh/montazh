@@ -433,6 +433,23 @@ if _ttn['_tt_zhdat']('a', '2027-01-03', '10:00', _tn) or not _ttn['_tt_zhdat']('
 if not _ttn['_tt']('v')['ne_stavit'] or not _ttn['_tt_zhdat']('v', '2027-01-03', '10:00', _tn) or _ttn['_tt']('a').get('ne_stavit'): bad.append('TikTok: непроверенная копия уходит сама (решение Евгения 30.12.2026)')
 if not _ttn['_text_target']('tiktok', 'Отели на моём сайте')['isYourBrand'] or _ttn['_text_target']('tiktok', 'Погода в Валенсии')['isYourBrand']: bad.append('TikTok: пометка «Ваш бренд» у фото-постов')
 if "'тикток.mp4'" not in (ROOT / 'scripts/blotato_oblako/oblako.py').read_text('utf-8'): bad.append('облако не берёт копию для TikTok, уйдёт ролик с запрещённой рекламой')
+# 30.12.2026: в TikTok обложка стоит 0,3 с в тишине до голоса — иначе в сетке профиля она мигает (решение Евгения)
+import shutil as _sh, subprocess as _sp
+_pn = {'re': re, 'os': __import__('os'), 'subprocess': _sp}
+for fn in ast.parse((ROOT / 'robot/blotato.py').read_text('utf-8')).body:
+    if isinstance(fn, ast.FunctionDef) and fn.name == '_tt_pauza': exec(compile(ast.Module([fn], []), 'blotato', 'exec'), _pn)
+    if isinstance(fn, ast.FunctionDef) and fn.name == '_tiktok_video' and '_tt_pauza(' not in ast.unparse(fn): bad.append('TikTok: робот не ставит паузу 0,3 с с обложкой')
+if '_tt_pauza' not in _pn: bad.append('TikTok: пропала функция _tt_pauza')
+elif _sh.which('ffmpeg'):
+    _pf = _sh.which('ffmpeg'); _pd = str(_ttd) + '/'
+    _pg = lambda *a: _sp.run([_pf, '-v', 'error', '-y', *a], check=True)
+    _pg('-f', 'lavfi', '-i', 'testsrc=s=270x480', '-frames:v', '1', _pd + 'o.jpg')
+    _pg('-f', 'lavfi', '-i', 'color=c=gray:s=270x480:r=30:d=2', '-f', 'lavfi', '-i', 'sine=d=2', '-pix_fmt', 'yuv420p', _pd + 'bez.mp4')
+    _pg('-i', _pd + 'bez.mp4', '-i', _pd + 'o.jpg', '-filter_complex', "[0][1]overlay=enable='lt(n,4)',format=yuv420p", '-c:a', 'copy', _pd + 's4.mp4')
+    for _pi in ('bez', 's4'):
+        try:
+            if _pn['_tt_pauza'](_pf, _pd + _pi + '.mp4', _pd + 'o.jpg', _pd + _pi + '2.mp4') != 'готово' or _pn['_tt_pauza'](_pf, _pd + _pi + '2.mp4', _pd + 'o.jpg', _pd + 'x.mp4') != 'уже стоит': bad.append('TikTok: пауза с обложкой не ставится или ставится дважды: ' + _pi)
+        except Exception as _pe: bad.append(f'TikTok: пауза с обложкой, {_pi}: {_pe}')
 sys.path.insert(0, str(ROOT / 'scripts/tiktok_kopiya')); import pravila as _pr
 _vse = {x['imya'] for x in json.loads((ROOT / 'scripts/plashki_muse/spisok.json').read_text('utf-8'))}
 if not {'yurist', 'yuristy', 'zashita_vnzh', 'nalogi', 'ipoteka', 'strahovka', 'perevod', 'perevod_ua'} <= _pr.NELZYA or (_pr.NELZYA | set(_pr.ZAMENY) | _pr.SVOI) - _vse or _pr.NELZYA & (set(_pr.ZAMENY) | set(_pr.KONCOVKI)): bad.append('TikTok: список запрещённых плашек или замен сломан')

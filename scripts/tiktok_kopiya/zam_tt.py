@@ -13,7 +13,7 @@ def odin(n):
     i, it = P[0]; q = copy.deepcopy(it['draft']); q['target'].update(isYourBrand=bool(z['brend']), isBrandedContent=bool(z['partner']), isAiGenerated=bool(z['ii']))
     if z.get('ne_stavit'): print(n, 'РЕШАЕТ ЕВГЕНИЙ, файл прежний:', z.get('pochemu'))
     if z.get('video'):
-        f = f'/tmp/{n}t.mp4'; assert R('copyto', Q + d + '/тикток.mp4', f).returncode == 0; q['content']['mediaUrls'] = [up(f)]; os.remove(f)
+        f = f'/tmp/{n}t.mp4'; assert R('copyto', Q + d + '/тикток.mp4', f).returncode == 0; assert R('copyto', Q + d + '/обложка.jpg', f'/tmp/{n}t.jpg').returncode == 0; q['content']['mediaUrls'] = [up(pauza(f, f'/tmp/{n}t.jpg'))]; os.remove(f)
     api('PATCH', '/schedules/' + i, {'patch': {'draft': q}}); S2 = spisok(); y = S2.get(i); g = y and y['draft']['target']
     ok = y and y['scheduledAt'] == it['scheduledAt'] and y['draft']['content'] == q['content'] and all(g.get(k) == q['target'][k] for k in ('isYourBrand', 'isBrandedContent', 'isAiGenerated')) and len(S2) >= len(S)
     print(n, 'ГОТОВО' if ok else 'ПРОВЕРИТЬ', d, '| выход', it['scheduledAt'], '| бренд', g.get('isYourBrand'), 'партнёр', g.get('isBrandedContent'), 'ИИ', g.get('isAiGenerated'), '| копия' if z.get('video') else '| файл прежний')
