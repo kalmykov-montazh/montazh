@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-30T19:57Z",
+ "obnovleno": "2026-12-30T20:17Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 8 свежих",
-  "RTVE: 42 подходящих из 100 свежих",
+  "EFE: 0 подходящих из 9 свежих",
+  "RTVE: 2 подходящих из 81 свежих",
   "El País: 0 подходящих из 3 свежих",
-  "El Mundo: 0 подходящих из 10 свежих",
-  "20minutos: 4 подходящих из 21 свежих",
-  "Europa Press: 0 подходящих из 1 свежих",
+  "El Mundo: 0 подходящих из 8 свежих",
+  "20minutos: 3 подходящих из 16 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -36,34 +36,6 @@
      "zagolovok": "Patti Smith, la artista que casó literatura con Rock & roll, cumple 80 años en plena lucidez creativa",
      "ssylka": "https://www.20minutos.es/gente/patti-smith-artista-que-caso-literatura-con-rock-roll-cumple-80-anos-plena-lucidez-creativa_7079255_0.html",
      "vremya": "2026-12-30T17:42Z"
-    }
-   ]
-  },
-  {
-   "tema": "Clavijo señala que Feijóo no le ha pedido apoyo y espera a conocer su programa de gobierno - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-30T14:16Z",
-   "poslednee": "2026-12-30T17:20Z",
-   "ssylki": [
-    "https://www.europapress.es/islas-canarias/noticia-clavijo-dice-feijoo-aun-no-pedido-apoyo-cc-investidura-celebra-haya-nuevo-gobierno-pronto-20261230151629.html",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZkZuRURDbFVqWEhTSUpBdmJpdmVjUXRLZk5ycTZhU09LeWFMbWlKZVlBNVpJcUxHc0tPX1A1U25xZVZzN3Z5S3FBRkJHcEJ6a080QmpYTnZyRG5CX3M5Q0FyeHh3Mm1hM3ZFYUpIdURsZUVPM0VDVVR2V2o4SFF5NGJSZUtwQmtlRURDNUY1cUlRenppZGZtVjFWbXI2blRtSXp2dnM3RXNaX2tZTzdiUWZLTTBNWTVfWTZpZWJTLWFvMU13akE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Clavijo dice que Feijóo aún no ha pedido el apoyo de CC para su investidura y celebra que haya nuevo gobierno \"pronto\"",
-     "ssylka": "https://www.europapress.es/islas-canarias/noticia-clavijo-dice-feijoo-aun-no-pedido-apoyo-cc-investidura-celebra-haya-nuevo-gobierno-pronto-20261230151629.html",
-     "vremya": "2026-12-30T14:16Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Clavijo señala que Feijóo no le ha pedido apoyo y espera a conocer su programa de gobierno - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZkZuRURDbFVqWEhTSUpBdmJpdmVjUXRLZk5ycTZhU09LeWFMbWlKZVlBNVpJcUxHc0tPX1A1U25xZVZzN3Z5S3FBRkJHcEJ6a080QmpYTnZyRG5CX3M5Q0FyeHh3Mm1hM3ZFYUpIdURsZUVPM0VDVVR2V2o4SFF5NGJSZUtwQmtlRURDNUY1cUlRenppZGZtVjFWbXI2blRtSXp2dnM3RXNaX2tZTzdiUWZLTTBNWTVfWTZpZWJTLWFvMU13akE?oc=5",
-     "vremya": "2026-12-30T17:20Z"
     }
    ]
   },
@@ -298,16 +270,17 @@
    ]
   },
   {
-   "tema": "Gobierno y Cabildo impulsan con 40 millones el futuro centro sociosanitario de La Gomera - EFE - Agencia de noticias",
+   "tema": "Clavijo señala que Feijóo no le ha pedido apoyo y espera a conocer su programa de gobierno - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
    "pervoe": "2026-12-30T16:07Z",
-   "poslednee": "2026-12-30T17:13Z",
+   "poslednee": "2026-12-30T17:20Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxOakZvNEJlN0xSc1o1MFRhLUhrV09idmFna0pTUnNiSmM2ZlJpTjJvZW5ta3ltS2laUV9Fa3ZfTEhYUmU0S0R2Vk05NTBQeklvUVlVNVlLd3VjbXFHUzA0MzZnc2dQUWtydkd2TGJOWGZvLWpHU0IxU3VNZk5OWU1RSXpIRQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVFdlUHpwc2VvSlVRRkdBcEUwaWczdUlTd09RaGRmanhOQWxuckoxMTFBNVNja0lEdmo0aDFRWkxscl9GWnlxcGh3SnYxc291R21Db0l1ZzViTlJTb0hwb1piN3RRRG1xSUoxRDVQYktudXdYSjN6bzEwUUxmTTJnbG03OUV4cEhDX1BVVGpwOWpLbDJNV3dFRUNoV3BGMnlNbW1HOTZSd0hWNzBqSVBWWTVwVS03U2NmcTFxWXJWTmZPblE?oc=5"
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVFdlUHpwc2VvSlVRRkdBcEUwaWczdUlTd09RaGRmanhOQWxuckoxMTFBNVNja0lEdmo0aDFRWkxscl9GWnlxcGh3SnYxc291R21Db0l1ZzViTlJTb0hwb1piN3RRRG1xSUoxRDVQYktudXdYSjN6bzEwUUxmTTJnbG03OUV4cEhDX1BVVGpwOWpLbDJNV3dFRUNoV3BGMnlNbW1HOTZSd0hWNzBqSVBWWTVwVS03U2NmcTFxWXJWTmZPblE?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZkZuRURDbFVqWEhTSUpBdmJpdmVjUXRLZk5ycTZhU09LeWFMbWlKZVlBNVpJcUxHc0tPX1A1U25xZVZzN3Z5S3FBRkJHcEJ6a080QmpYTnZyRG5CX3M5Q0FyeHh3Mm1hM3ZFYUpIdURsZUVPM0VDVVR2V2o4SFF5NGJSZUtwQmtlRURDNUY1cUlRenppZGZtVjFWbXI2blRtSXp2dnM3RXNaX2tZTzdiUWZLTTBNWTVfWTZpZWJTLWFvMU13akE?oc=5"
    ],
    "zametki": [
     {
@@ -321,6 +294,12 @@
      "zagolovok": "Gobierno y Cabildo impulsan con 40 millones el futuro centro sociosanitario de La Gomera - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVFdlUHpwc2VvSlVRRkdBcEUwaWczdUlTd09RaGRmanhOQWxuckoxMTFBNVNja0lEdmo0aDFRWkxscl9GWnlxcGh3SnYxc291R21Db0l1ZzViTlJTb0hwb1piN3RRRG1xSUoxRDVQYktudXdYSjN6bzEwUUxmTTJnbG03OUV4cEhDX1BVVGpwOWpLbDJNV3dFRUNoV3BGMnlNbW1HOTZSd0hWNzBqSVBWWTVwVS03U2NmcTFxWXJWTmZPblE?oc=5",
      "vremya": "2026-12-30T17:13Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Clavijo señala que Feijóo no le ha pedido apoyo y espera a conocer su programa de gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZkZuRURDbFVqWEhTSUpBdmJpdmVjUXRLZk5ycTZhU09LeWFMbWlKZVlBNVpJcUxHc0tPX1A1U25xZVZzN3Z5S3FBRkJHcEJ6a080QmpYTnZyRG5CX3M5Q0FyeHh3Mm1hM3ZFYUpIdURsZUVPM0VDVVR2V2o4SFF5NGJSZUtwQmtlRURDNUY1cUlRenppZGZtVjFWbXI2blRtSXp2dnM3RXNaX2tZTzdiUWZLTTBNWTVfWTZpZWJTLWFvMU13akE?oc=5",
+     "vremya": "2026-12-30T17:20Z"
     }
    ]
   },
@@ -330,26 +309,12 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-30T14:15Z",
+   "pervoe": "2026-12-30T17:06Z",
    "poslednee": "2026-12-30T17:06Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yNmJOdkNBV195eHBzQUNzY0Y3VUp4ZmxOaWFEdS1JT01qMmc0cWVYOHpabWk5UXkwMjFWRGc2SmVsaUIyYXRMeWdqWEVzMnkwbWw2dGcwbGpqamJ0Y0x6dXpxd0tHYUZSWGF1UEticGtfaWl0S0JmN25n?oc=5",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE12bWllYlFhQWtNRzFTTTM2S1c2Tm1LOFNsMGxJRWsxZTM4b1IxNWp3djNBckNTbWxaQWRyaUQtdl8wdG9hcExWTUxyY0dpLXdLTFh0MWJ1T2NDS2JUeUhfUEFqb3JZZkZEMEdjU0NhS19CR1VHSVdRbkVR?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQnljSFdwWTlnQ0pLSEJLN3VCNVN4SGowU204MEpoZWdOX0Y0dTcyd1ZZMXBrNkJVYTJIVjlyeERVOGczbXJMYUZvTGZHOUFHTVBxNGZYUTdrd0RYall1cDNHRERpOFpWaTBlc1dlb2NJemhzNEEzZFh0WEY4cHZQQ3Fzc3U?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔸Alberto Núñez Feijóo será investido presidente del Gobierno el próximo 13 de enero. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yNmJOdkNBV195eHBzQUNzY0Y3VUp4ZmxOaWFEdS1JT01qMmc0cWVYOHpabWk5UXkwMjFWRGc2SmVsaUIyYXRMeWdqWEVzMnkwbWw2dGcwbGpqamJ0Y0x6dXpxd0tHYUZSWGF1UEticGtfaWl0S0JmN25n?oc=5",
-     "vremya": "2026-12-30T14:15Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔸El presidente del Gobierno en funciones, Pedro Sánchez, ha viajado este miércoles a Francia para rendir homenaje a Manuel Azaña en el cementerio de Montauban. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12bWllYlFhQWtNRzFTTTM2S1c2Tm1LOFNsMGxJRWsxZTM4b1IxNWp3djNBckNTbWxaQWRyaUQtdl8wdG9hcExWTUxyY0dpLXdLTFh0MWJ1T2NDS2JUeUhfUEFqb3JZZkZEMEdjU0NhS19CR1VHSVdRbkVR?oc=5",
-     "vremya": "2026-12-30T14:17Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "🤝 Feijóo necesita saber si Vox entrará en el futuro Consejo de Ministros, pero las negociaciones siguen sin arrojar luz sobre el acuerdo. - RTVE Stories",
