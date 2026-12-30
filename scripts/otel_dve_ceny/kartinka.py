@@ -29,11 +29,20 @@ def tablichka(w, adres='kalmykovgroup.com'):
     s = round(h * .70); ik = Image.open(os.path.join(H, '..', '..', 'sait', 'icon-512.png')).convert('RGBA').resize((s, s), Image.LANCZOS); x = round(h * .17); t.alpha_composite(ik, (x, (h - s) // 2))
     x0 = x + s + round(h * .13); m = Image.new('L', (W, h), 0); d = ImageDraw.Draw(m); d.text((x0, h * .5), adres, font=fit(d, adres, round(h * .5), 800, W - x0 - round(h * .2)), fill=255, anchor='lm')
     t.paste(zoloto((W, h)), (0, 0), m); return t.resize((w, round(h / K)), Image.LANCZOS)
+def tablichka2(w, h=0):
+    """Табличка НА БИРКЕ: адрес в 2 строки, KALMYKOV белым и GROUP.COM золотом, чтобы читался в сетке Instagram не хуже слова Booking (Евгений 30.12.2026 03:26)"""
+    K = 3; W = round(w * K); h = round(h * K) if h else round(W * .46); t = Image.new('RGBA', (W, h), (0, 0, 0, 0)); r = round(h * .14); o = round(h * .03)
+    m = Image.new('L', (W, h), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, W - 1, h - 1), r, fill=255); t.paste(zoloto((W, h)), (0, 0), m)
+    d = ImageDraw.Draw(t); d.rounded_rectangle((o, o, W - 1 - o, h - 1 - o), r - o, fill='#0a0a0d')
+    d.text((W / 2, h * .30), 'KALMYKOV', font=fit(d, 'KALMYKOV', round(h * .42), 800, W * .90), fill='white', anchor='mm')
+    m = Image.new('L', (W, h), 0); ImageDraw.Draw(m).text((W / 2, h * .71), 'GROUP.COM', font=fit(d, 'GROUP.COM', round(h * .42), 800, W * .90), fill=255, anchor='mm')
+    t.paste(zoloto((W, h)), (0, 0), m); return t.resize((round(W / K), round(h / K)), Image.LANCZOS)
 def birka(png, name, cena, cn, cc, shir, ugol):
     b = Image.open(os.path.join(H, png)).convert('RGBA'); k = shir / b.width; b = b.resize((shir, round(b.height * k)), Image.LANCZOS)
     d = ImageDraw.Draw(b); cx = b.width * .497; mx = b.width * .80
     if name == 'kalmykovgroup.com':
-        t = tablichka(round(shir * .86)); b.alpha_composite(t, (round(cx - t.width / 2), round(b.height * .50 - t.height / 2)))
+        t = tablichka2(shir * .86); b.alpha_composite(t, (round(cx - t.width / 2), round(b.height * .485 - t.height / 2)))
+        d.text((cx, b.height * .80), cena, font=fit(d, cena, round(shir * .27), 800, mx), fill=cc, anchor='mm'); return b.rotate(ugol, Image.BICUBIC, expand=True)
     else: d.text((cx, b.height * .49), name, font=fit(d, name, round(shir * .14), 800, mx), fill=cn, anchor='mm')
     d.text((cx, b.height * .735), cena, font=fit(d, cena, round(shir * .30), 800, mx), fill=cc, anchor='mm')
     return b.rotate(ugol, Image.BICUBIC, expand=True)
