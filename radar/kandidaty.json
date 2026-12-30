@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-30T08:48Z",
+ "obnovleno": "2026-12-30T09:09Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 11 свежих",
-  "RTVE: 3 подходящих из 44 свежих",
-  "El País: 3 подходящих из 6 свежих",
+  "EFE: 4 подходящих из 12 свежих",
+  "RTVE: 3 подходящих из 41 свежих",
+  "El País: 3 подходящих из 5 свежих",
   "El Mundo: 4 подходящих из 4 свежих",
-  "20minutos: 1 подходящих из 17 свежих",
-  "Europa Press: 2 подходящих из 5 свежих",
-  "Expansión: 2 подходящих из 2 свежих"
+  "20minutos: 1 подходящих из 15 свежих",
+  "Europa Press: 1 подходящих из 5 свежих",
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
@@ -102,6 +102,7 @@
     "https://www.europapress.es/nacional/noticia-detenido-barcelona-presunto-autor-ciberataque-afectado-servicios-dgt-20261230080102.html",
     "https://www.20minutos.es/cataluna/barcelona/detenido-barcelona-presunto-autor-ciberataque-los-servicios-dgt_7078953_0.html",
     "https://www.20minutos.es/cataluna/barcelona/detenido-barcelona-presunto-autor-ciberataque-los-servicios-dgt_7078953_0.html",
+    "https://www.20minutos.es/cataluna/barcelona/detenido-barcelona-presunto-autor-ciberataque-los-servicios-dgt_7078953_0.html",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxPVFJDOXdJRHVveVJERmx6eEQ0NU11RjFNcERZT0xjbm5lTU82bWtJZERXYzZ6T2RDcElIeHByVDByc04ySHRGcDRjWnRQQ1NnR0V5SWNBWGNKYThrV3dkajJ0N21nbXVDVWJOamtfcjhSaDZSX1FVaDd5ZkQ4MmZCQmNVTnQ4dnMwdUhuRHpyWndsWGhfWGNUazg5WWZJUQ?oc=5",
     "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxORmlWdHItZ25CTlU4U2lXRmJRX05Lc19tUVVZRThibGtFRGxKS0R2V2NsWVU3RzdHcmhRQ0s4ejBEZS1SWjRCdmE3V1J5ZXR3ZHJLQTE0OUZaLXNXa2dZcnpHbXFMRzRuaENlZG5zVmwtY2hxcWNuMHNoQXdDaVMxZ1doZzdhVDE4REZtSWdUTS1YelRDcVBBblJuLXBGNG05SmVtMEVXd2R5OTcx?oc=5",
@@ -123,6 +124,12 @@
     {
      "izd": "20minutos",
      "zagolovok": "Detenido en Barcelona el presunto autor del 'hackeo' a la DGT, que aún paraliza las matriculaciones",
+     "ssylka": "https://www.20minutos.es/cataluna/barcelona/detenido-barcelona-presunto-autor-ciberataque-los-servicios-dgt_7078953_0.html",
+     "vremya": "2026-12-30T07:10Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Detenido en Barcelona un 'hacker' chino por el ciberataque a la DGT, que paralizó las matriculaciones",
      "ssylka": "https://www.20minutos.es/cataluna/barcelona/detenido-barcelona-presunto-autor-ciberataque-los-servicios-dgt_7078953_0.html",
      "vremya": "2026-12-30T07:10Z"
     },
@@ -189,6 +196,54 @@
      "zagolovok": "Niebla, olas y frío ponen este miércoles en riesgo a una docena de provincias españolas",
      "ssylka": "https://www.elmundo.es/espana/2026/12/30/6b34b78221efa0d12c8b456f.html",
      "vremya": "2026-12-30T07:49Z"
+    }
+   ]
+  },
+  {
+   "tema": "Resultados Elecciones Generales 2016 al Congreso en Málaga-Este - RTVE.es - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-30T05:07Z",
+   "poslednee": "2026-12-30T07:40Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzMtZGpNbTBnc2RhZkRQaUJVUHNJbW1UcFl0MjlhUGNFN3RYWWhldGd3WjNoT3BpV1prc0VCY0hjZ2FOanZwTUlCcHd2aGM0YWNGRktxRkZkT3ZJSWtjZFFEakg1VGZ3eXFsZWxPQWlFaVJIbmUzT0xXbWdEUWJYZTA3R1RiWGEwVUFvZUhpMnRfZw?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzYzRGVjT1FqelJiZFZJZFhzVHp0RGk5NnNmdnd4c3Q3WjFXNy1XUFhaeERjQkdtQ1F2cy1LZzg1SFRIUXJ1UDFlMGtuMFBNcDBjdlEtbzM0dkwtODdSWGhEcHVVUWNSbW5uVWpFSjNWSWJySnJ5NzJRc1J6NXcwTk5oVzN1dkJrU0haeE5PSm9fQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnZWeFF0QWVqVEVVUDZLeTNYT2tucHBjOFY0MWxkSFhnc3VOV0RRU0Y5dFU0emc3U01VTElRVUUtMUJBOFlVeW51M0JxT0ZmczUxVlVTVkpLXzBEYS1SSXJTNXdsdW9MaUVUdkhQS0ZkTmpMTXBWMUJZY0ptUVFDOXV4OU5ESDUwSVBJQjlBQVlfQ1VWLWc?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLW5JRnBqb191cXpjVkx5N09FcUFlWEV3Y016QlVuOTZkWEFYMDgyR2ZPcjFlanpIT3VBSWhKRUhhSFlfazJSX1YwZDFPUzJGbmRmZnBMT1d4VkxHdEJpMmRTZnZNbVhGVTZrR2lUclpiMGNlU01PNUY2ZjNSaXZsTU5SeXVNMnBxRFFIX19n?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZjVucDlsazl1T09LeXVyY1RqVlpDOWVPbWVZekhscTBJQ0YxSEVvUVcwOHd0emFZLWR6Q0tFVGMyRDhFbk0zeVM1SlFGeXFHa1UxVFJYRlk3Wm1IZ0hJSUxwMWRrNW1aV3FvUXpzSHlRczZoRXBORm1UR2J0TDl2Q0JJMXQtcnJnUHQ1aQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en San José - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzMtZGpNbTBnc2RhZkRQaUJVUHNJbW1UcFl0MjlhUGNFN3RYWWhldGd3WjNoT3BpV1prc0VCY0hjZ2FOanZwTUlCcHd2aGM0YWNGRktxRkZkT3ZJSWtjZFFEakg1VGZ3eXFsZWxPQWlFaVJIbmUzT0xXbWdEUWJYZTA3R1RiWGEwVUFvZUhpMnRfZw?oc=5",
+     "vremya": "2026-12-30T05:07Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Listado de municipios de Las Palmas en Elecciones Generales 2016 al Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzYzRGVjT1FqelJiZFZJZFhzVHp0RGk5NnNmdnd4c3Q3WjFXNy1XUFhaeERjQkdtQ1F2cy1LZzg1SFRIUXJ1UDFlMGtuMFBNcDBjdlEtbzM0dkwtODdSWGhEcHVVUWNSbW5uVWpFSjNWSWJySnJ5NzJRc1J6NXcwTk5oVzN1dkJrU0haeE5PSm9fQQ?oc=5",
+     "vremya": "2026-12-30T06:36Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Listado de municipios de Araba/Álava en Elecciones Generales 2016 al Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnZWeFF0QWVqVEVVUDZLeTNYT2tucHBjOFY0MWxkSFhnc3VOV0RRU0Y5dFU0emc3U01VTElRVUUtMUJBOFlVeW51M0JxT0ZmczUxVlVTVkpLXzBEYS1SSXJTNXdsdW9MaUVUdkhQS0ZkTmpMTXBWMUJZY0ptUVFDOXV4OU5ESDUwSVBJQjlBQVlfQ1VWLWc?oc=5",
+     "vremya": "2026-12-30T06:38Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Latina - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLW5JRnBqb191cXpjVkx5N09FcUFlWEV3Y016QlVuOTZkWEFYMDgyR2ZPcjFlanpIT3VBSWhKRUhhSFlfazJSX1YwZDFPUzJGbmRmZnBMT1d4VkxHdEJpMmRTZnZNbVhGVTZrR2lUclpiMGNlU01PNUY2ZjNSaXZsTU5SeXVNMnBxRFFIX19n?oc=5",
+     "vremya": "2026-12-30T06:58Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Málaga-Este - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZjVucDlsazl1T09LeXVyY1RqVlpDOWVPbWVZekhscTBJQ0YxSEVvUVcwOHd0emFZLWR6Q0tFVGMyRDhFbk0zeVM1SlFGeXFHa1UxVFJYRlk3Wm1IZ0hJSUxwMWRrNW1aV3FvUXpzSHlRczZoRXBORm1UR2J0TDl2Q0JJMXQtcnJnUHQ1aQ?oc=5",
+     "vremya": "2026-12-30T07:40Z"
     }
    ]
   },
@@ -263,47 +318,6 @@
      "zagolovok": "Seis provincias en aviso por nieblas y el litoral norte por olas de hasta 5 metros - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Cd2VXMlM0dDJObGJnVFF1TDlEdkFWSTZLSGtJbC1HT29ZVjlNNmZLNElhb1NBN3JpVmNrU0JoY0FQWGx3d3N0cnh6em9pU3lpZ2VxanhkTTRKeXV5azlJdlFmTVRQcE0?oc=5",
      "vremya": "2026-12-30T07:07Z"
-    }
-   ]
-  },
-  {
-   "tema": "Resultados Elecciones Generales 2016 al Congreso en Latina - RTVE.es - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-30T05:07Z",
-   "poslednee": "2026-12-30T06:58Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzMtZGpNbTBnc2RhZkRQaUJVUHNJbW1UcFl0MjlhUGNFN3RYWWhldGd3WjNoT3BpV1prc0VCY0hjZ2FOanZwTUlCcHd2aGM0YWNGRktxRkZkT3ZJSWtjZFFEakg1VGZ3eXFsZWxPQWlFaVJIbmUzT0xXbWdEUWJYZTA3R1RiWGEwVUFvZUhpMnRfZw?oc=5",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzYzRGVjT1FqelJiZFZJZFhzVHp0RGk5NnNmdnd4c3Q3WjFXNy1XUFhaeERjQkdtQ1F2cy1LZzg1SFRIUXJ1UDFlMGtuMFBNcDBjdlEtbzM0dkwtODdSWGhEcHVVUWNSbW5uVWpFSjNWSWJySnJ5NzJRc1J6NXcwTk5oVzN1dkJrU0haeE5PSm9fQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnZWeFF0QWVqVEVVUDZLeTNYT2tucHBjOFY0MWxkSFhnc3VOV0RRU0Y5dFU0emc3U01VTElRVUUtMUJBOFlVeW51M0JxT0ZmczUxVlVTVkpLXzBEYS1SSXJTNXdsdW9MaUVUdkhQS0ZkTmpMTXBWMUJZY0ptUVFDOXV4OU5ESDUwSVBJQjlBQVlfQ1VWLWc?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLW5JRnBqb191cXpjVkx5N09FcUFlWEV3Y016QlVuOTZkWEFYMDgyR2ZPcjFlanpIT3VBSWhKRUhhSFlfazJSX1YwZDFPUzJGbmRmZnBMT1d4VkxHdEJpMmRTZnZNbVhGVTZrR2lUclpiMGNlU01PNUY2ZjNSaXZsTU5SeXVNMnBxRFFIX19n?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en San José - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzMtZGpNbTBnc2RhZkRQaUJVUHNJbW1UcFl0MjlhUGNFN3RYWWhldGd3WjNoT3BpV1prc0VCY0hjZ2FOanZwTUlCcHd2aGM0YWNGRktxRkZkT3ZJSWtjZFFEakg1VGZ3eXFsZWxPQWlFaVJIbmUzT0xXbWdEUWJYZTA3R1RiWGEwVUFvZUhpMnRfZw?oc=5",
-     "vremya": "2026-12-30T05:07Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Listado de municipios de Las Palmas en Elecciones Generales 2016 al Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzYzRGVjT1FqelJiZFZJZFhzVHp0RGk5NnNmdnd4c3Q3WjFXNy1XUFhaeERjQkdtQ1F2cy1LZzg1SFRIUXJ1UDFlMGtuMFBNcDBjdlEtbzM0dkwtODdSWGhEcHVVUWNSbW5uVWpFSjNWSWJySnJ5NzJRc1J6NXcwTk5oVzN1dkJrU0haeE5PSm9fQQ?oc=5",
-     "vremya": "2026-12-30T06:36Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Listado de municipios de Araba/Álava en Elecciones Generales 2016 al Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnZWeFF0QWVqVEVVUDZLeTNYT2tucHBjOFY0MWxkSFhnc3VOV0RRU0Y5dFU0emc3U01VTElRVUUtMUJBOFlVeW51M0JxT0ZmczUxVlVTVkpLXzBEYS1SSXJTNXdsdW9MaUVUdkhQS0ZkTmpMTXBWMUJZY0ptUVFDOXV4OU5ESDUwSVBJQjlBQVlfQ1VWLWc?oc=5",
-     "vremya": "2026-12-30T06:38Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Latina - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLW5JRnBqb191cXpjVkx5N09FcUFlWEV3Y016QlVuOTZkWEFYMDgyR2ZPcjFlanpIT3VBSWhKRUhhSFlfazJSX1YwZDFPUzJGbmRmZnBMT1d4VkxHdEJpMmRTZnZNbVhGVTZrR2lUclpiMGNlU01PNUY2ZjNSaXZsTU5SeXVNMnBxRFFIX19n?oc=5",
-     "vremya": "2026-12-30T06:58Z"
     }
    ]
   },
