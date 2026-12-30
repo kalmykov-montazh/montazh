@@ -25,9 +25,11 @@ for f in glob.glob('sait/**/*.html', recursive=True):
             U[u].add(f[5:])
             t = html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', vnutri))).strip()
             if t: POD[u][yaz(f[5:])][t[:110]] += 1
+# 30.12.2026: и «только сайт», и паузы: их ссылки /go/ стоят в старых постах. Раньше после перевода в «только сайт» 15 ссылок выпали из проверки
 for k, x in json.load(open('reklama/uslugi.json', encoding='utf-8'))['uslugi'].items() if os.path.exists('reklama/uslugi.json') else []:   # реклама в каналах и комментариях, даже если на сайте кнопки нет
-    if isinstance(x, dict) and x.get('status') == 'работает' and k not in ('novosti', 'ekonomika'):
-        u = f'{BASE}/go/{k}?chk=1'; U[u].add('реклама'); POD[u]['реклама'][x.get('nazvanie', '')[:110]] += 1
+    if isinstance(x, dict) and x.get('status') in ('работает', 'только сайт', 'пауза') and k not in ('novosti', 'ekonomika'):
+        kto = 'реклама' if x.get('status') == 'работает' else 'старые посты'
+        u = f'{BASE}/go/{k}?chk=1'; U[u].add(kto); POD[u][kto][x.get('nazvanie', '')[:110]] += 1
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36',
       'Accept': 'text/html,application/xhtml+xml,*/*;q=0.8', 'Accept-Language': 'es-ES,es;q=0.9,en;q=0.8'}
 
