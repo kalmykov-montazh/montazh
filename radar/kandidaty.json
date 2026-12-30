@@ -1,18 +1,18 @@
 {
- "obnovleno": "2026-12-30T08:28Z",
+ "obnovleno": "2026-12-30T08:48Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 15 свежих",
-  "RTVE: 4 подходящих из 37 свежих",
+  "EFE: 6 подходящих из 11 свежих",
+  "RTVE: 3 подходящих из 44 свежих",
   "El País: 3 подходящих из 6 свежих",
   "El Mundo: 4 подходящих из 4 свежих",
-  "20minutos: 4 подходящих из 28 свежих",
-  "Europa Press: 1 подходящих из 4 свежих",
+  "20minutos: 1 подходящих из 17 свежих",
+  "Europa Press: 2 подходящих из 5 свежих",
   "Expansión: 2 подходящих из 2 свежих"
  ],
  "temy": [
   {
-   "tema": "La inflación se modera al 3,5 % en diciembre por los carburantes - EFE - Agencia de noticias",
+   "tema": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
    "izdaniy": 6,
    "izdaniya": [
     "EFE",
@@ -23,14 +23,16 @@
     "RTVE"
    ],
    "pervoe": "2026-12-30T08:00Z",
-   "poslednee": "2026-12-30T08:14Z",
+   "poslednee": "2026-12-30T08:44Z",
    "ssylki": [
     "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
     "https://www.europapress.es/economia/macroeconomia-00338/noticia-ipc-modera-cinco-decimas-diciembre-cierra-ano-35-bajada-carburantes-20261230090126.html",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxPdERuaHA4OEVDVE1HZU1KU2I2Y0g0UjdpWVBrZ2tpaWdjOVFwbDgxZk9VUnA3YVFJeDBGM3EybHVMTFQxOE14NU1yZTYtNUlKZVBBcUlMTmZyTzVYXzlDMlpfbkZQaHRmOURtV1o4YXhWMGhZWkt0Q3lMOHdyMGxTSWhBU3JEaGc4cW9OeVUwTGIyNU5aOHYxeTJxb2s1QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPdERuaHA4OEVDVE1HZU1KU2I2Y0g0UjdpWVBrZ2tpaWdjOVFwbDgxZk9VUnA3YVFJeDBGM3EybHVMTFQxOE14NU1yZTYtNUlKZVBBcUlMTmZyTzVYXzlDMlpfbkZQaHRmOURtV1o4YXhWMGhZWkt0Q3lMOHdyMGxTSWhBU3JEaGc4cW9OeVUwTGIyNU5aOHYxeTJxb2s1QQ?oc=5",
     "https://www.expansion.com/economia/2026/12/30/ipc-modera-cinco-decimas-cierra-ano-3-5-descenso-carburantes.html",
     "https://www.elmundo.es/economia/macroeconomia/2026/12/30/6b34bbd3e4d4d8a3408b4580.html",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oRDF1NGJoR3dxY0p1UnBFWFRwVEpyUS00N3lxaHZRUXdEazhXbldtQndIV0NlNUtfXy00Yl9EcmRZakhZTjhVcElSdzJyaUhsNmpmYmhmNnkxOU1RNlcxRm1SRDlHOUdFN1ZiSWlBbWFfblBLR0E?oc=5"
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oRDF1NGJoR3dxY0p1UnBFWFRwVEpyUS00N3lxaHZRUXdEazhXbldtQndIV0NlNUtfXy00Yl9EcmRZakhZTjhVcElSdzJyaUhsNmpmYmhmNnkxOU1RNlcxRm1SRDlHOUdFN1ZiSWlBbWFfblBLR0E?oc=5",
+    "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html"
    ],
    "zametki": [
     {
@@ -52,6 +54,12 @@
      "vremya": "2026-12-30T08:02Z"
     },
     {
+     "izd": "RTVE",
+     "zagolovok": "La inflación se modera al 3,5% por la tregua de los carburantes pero cierra el año en su nivel más alto desde 2022 - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdERuaHA4OEVDVE1HZU1KU2I2Y0g0UjdpWVBrZ2tpaWdjOVFwbDgxZk9VUnA3YVFJeDBGM3EybHVMTFQxOE14NU1yZTYtNUlKZVBBcUlMTmZyTzVYXzlDMlpfbkZQaHRmOURtV1o4YXhWMGhZWkt0Q3lMOHdyMGxTSWhBU3JEaGc4cW9OeVUwTGIyNU5aOHYxeTJxb2s1QQ?oc=5",
+     "vremya": "2026-12-30T08:02Z"
+    },
+    {
      "izd": "Expansión",
      "zagolovok": "El IPC se modera cinco décimas y cierra el año en el 3,5% por el descenso de los carburantes",
      "ssylka": "https://www.expansion.com/economia/2026/12/30/ipc-modera-cinco-decimas-cierra-ano-3-5-descenso-carburantes.html",
@@ -68,22 +76,30 @@
      "zagolovok": "La inflación se modera al 3,5 % en diciembre por los carburantes - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oRDF1NGJoR3dxY0p1UnBFWFRwVEpyUS00N3lxaHZRUXdEazhXbldtQndIV0NlNUtfXy00Yl9EcmRZakhZTjhVcElSdzJyaUhsNmpmYmhmNnkxOU1RNlcxRm1SRDlHOUdFN1ZiSWlBbWFfblBLR0E?oc=5",
      "vremya": "2026-12-30T08:14Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
+     "ssylka": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
+     "vremya": "2026-12-30T08:44Z"
     }
    ]
   },
   {
    "tema": "Detenido en Barcelona un joven de 21 años por el hackeo a la DGT",
-   "izdaniy": 5,
+   "izdaniy": 6,
    "izdaniya": [
     "20minutos",
     "EFE",
     "El Mundo",
     "El País",
+    "Europa Press",
     "RTVE"
    ],
-   "pervoe": "2026-12-30T07:10Z",
+   "pervoe": "2026-12-30T07:01Z",
    "poslednee": "2026-12-30T08:23Z",
    "ssylki": [
+    "https://www.europapress.es/nacional/noticia-detenido-barcelona-presunto-autor-ciberataque-afectado-servicios-dgt-20261230080102.html",
     "https://www.20minutos.es/cataluna/barcelona/detenido-barcelona-presunto-autor-ciberataque-los-servicios-dgt_7078953_0.html",
     "https://www.20minutos.es/cataluna/barcelona/detenido-barcelona-presunto-autor-ciberataque-los-servicios-dgt_7078953_0.html",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxPVFJDOXdJRHVveVJERmx6eEQ0NU11RjFNcERZT0xjbm5lTU82bWtJZERXYzZ6T2RDcElIeHByVDByc04ySHRGcDRjWnRQQ1NnR0V5SWNBWGNKYThrV3dkajJ0N21nbXVDVWJOamtfcjhSaDZSX1FVaDd5ZkQ4MmZCQmNVTnQ4dnMwdUhuRHpyWndsWGhfWGNUazg5WWZJUQ?oc=5",
@@ -92,6 +108,12 @@
     "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html"
    ],
    "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Detenido en Barcelona el presunto autor del ciberataque que ha afectado a los servicios de la DGT",
+     "ssylka": "https://www.europapress.es/nacional/noticia-detenido-barcelona-presunto-autor-ciberataque-afectado-servicios-dgt-20261230080102.html",
+     "vremya": "2026-12-30T07:01Z"
+    },
     {
      "izd": "20minutos",
      "zagolovok": "Detenido en Barcelona el presunto autor del ciberataque a la DGT",
