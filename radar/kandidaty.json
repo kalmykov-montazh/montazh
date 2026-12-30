@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-30T20:37Z",
+ "obnovleno": "2026-12-30T20:57Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 0 подходящих из 7 свежих",
-  "RTVE: 17 подходящих из 100 свежих",
+  "RTVE: 10 подходящих из 94 свежих",
   "El País: 0 подходящих из 5 свежих",
-  "El Mundo: 0 подходящих из 8 свежих",
-  "20minutos: 3 подходящих из 14 свежих",
+  "El Mundo: 0 подходящих из 7 свежих",
+  "20minutos: 4 подходящих из 15 свежих",
   "Europa Press: 1 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -36,34 +36,6 @@
      "zagolovok": "Patti Smith, la artista que casó literatura con Rock & roll, cumple 80 años en plena lucidez creativa",
      "ssylka": "https://www.20minutos.es/gente/patti-smith-artista-que-caso-literatura-con-rock-roll-cumple-80-anos-plena-lucidez-creativa_7079255_0.html",
      "vremya": "2026-12-30T17:42Z"
-    }
-   ]
-  },
-  {
-   "tema": "El euríbor cierra 2026 en el 3,33%, su nivel más alto desde julio de 2024 - RTVE.es",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El País",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-30T14:43Z",
-   "poslednee": "2026-12-30T17:05Z",
-   "ssylki": [
-    "https://elpais.com/economia/2026-12-30/el-euribor-cierra-2026-con-su-mayor-subida-en-cuatro-anos-y-encarece-mas-las-hipotecas-variables.html",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWjNaWnF4ZnBqS2lZaE9OVENDWmUzTjlCcldwZ2xzRkE5UzU0WGd6NTFJazhFbkhRTGZfWXJtS096eFdaWVEtZ3JhajctXzFhOTB5bjdsOFo1LVZFSlV5U2JRODY3dTQ5YjNTUFV2blpoUFlHd3lDTWd5MmxmRWNaVTlCSEJnVG1SaUU5a2lxOTFlSGw1Ny04MzdnVTVkYWc?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El euríbor cierra 2026 con su mayor subida en cuatro años y encarece más las hipotecas variables",
-     "ssylka": "https://elpais.com/economia/2026-12-30/el-euribor-cierra-2026-con-su-mayor-subida-en-cuatro-anos-y-encarece-mas-las-hipotecas-variables.html",
-     "vremya": "2026-12-30T14:43Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "El euríbor cierra 2026 en el 3,33%, su nivel más alto desde julio de 2024 - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWjNaWnF4ZnBqS2lZaE9OVENDWmUzTjlCcldwZ2xzRkE5UzU0WGd6NTFJazhFbkhRTGZfWXJtS096eFdaWVEtZ3JhajctXzFhOTB5bjdsOFo1LVZFSlV5U2JRODY3dTQ5YjNTUFV2blpoUFlHd3lDTWd5MmxmRWNaVTlCSEJnVG1SaUU5a2lxOTFlSGw1Ny04MzdnVTVkYWc?oc=5",
-     "vremya": "2026-12-30T17:05Z"
     }
    ]
   },
@@ -108,20 +80,41 @@
    ]
   },
   {
-   "tema": "Listado de municipios de Cantabria en Elecciones Generales 2016 al Congreso - RTVE.es",
+   "tema": "Pattie Boyd, ex de George Harrison, posa con la actriz de los filmes de los Beatles: \"Pensé que era tu nieta\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-30T20:18Z",
+   "poslednee": "2026-12-30T20:18Z",
+   "ssylki": [
+    "https://www.20minutos.es/cinemania/noticias/pattie-boyd-ex-esposa-beatle-george-harrison-junto-aimee-lou-wood_7079272_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Pattie Boyd, ex de George Harrison, posa con la actriz de los filmes de los Beatles: \"Pensé que era tu nieta\"",
+     "ssylka": "https://www.20minutos.es/cinemania/noticias/pattie-boyd-ex-esposa-beatle-george-harrison-junto-aimee-lou-wood_7079272_0.html",
+     "vremya": "2026-12-30T20:18Z"
+    }
+   ]
+  },
+  {
+   "tema": "Listado de municipios de Madrid en Elecciones Generales 2016 al Congreso - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
    ],
    "pervoe": "2026-12-30T15:27Z",
-   "poslednee": "2026-12-30T19:25Z",
+   "poslednee": "2026-12-30T19:50Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXowM0hJRnFRcGpNM2g4TE5qTklYV0R2NUp1Y3I5VkxkV0h5WVBMUzI4NE1ocFFGemoyeGNSMS1uaXU4QXU5QzVDVmlSZzFJalM4c1l4Z0xVcTMzTlpuY3gyanItalpncjBvLUlvZXpRYlZZWGprdUcxLV9fckF3amdSQ1IwWFg1WmVkRFB3?oc=5",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxPamZRMF92cXQ2bWhuR0ZoZFNBckgxMFVFMDkxVk00WjNiQ0VLNU9yaHpDczRuS0pnd2owSHdVWDMxQ0gyalk1U3N1ZEJZYjRYMEJYc0I0aV9OVHZXbFpUQmJQQVpyeUVLVG5tLXBnak8yS1hMYWhmb3Z2MG5wYmNzMVR0NW0tX3BnN1E?oc=5",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdkNkV2VpZllTVTRwbjNpZFY5bl9FVFhTLW1CQWlpSXlXelVON0hoTFhUNkpLMHNGU190Qm1ITVlKajdQcExDWEQ2SlFSWW9VazB2T0ZPUzFrN011WXA4ZVZRZFppaFZhVF9kNXV5aHVjelZETEdEU0JoSy00QUJ0dWNEajFlZGhNX2JqcXFleEd1cG5DVnNKeVlNbUFDU0U?oc=5",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYy1QTjN5el9uU096Q3FvaFpGdm9yY2p5bGpERWV0Uk5qMVNFbWlwWXhfX1otbVZXamdaei04Y0d5a0NkS3VDMUxXODNSNVE2UlIxemNfWTkyZzdPcUUzMl9hRDBkYVBLLUVTdXk3MkF5VUxUOG1CclhrMFF4VnBnVjZmRTJoeGpuSW50dGx0REhJdw?oc=5",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNODJocDBTbFRENmJUQjBYSXFyZldQaWN0ZGpLLUZoYjB1M3BpV19jVmppQ2xCVUdRTlFka1BSMV8zdEZ2dGtEeWZ5UVFBSS1uN1pCWlNCVTVaUTFVQVRxSDV6TU9mMTEzUlVOX2FqVU1PVXpBcFFZejB3QzN6TVlFU2hCU1dCa3VvNEpj?oc=5",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU0ktUjR2MUNITHQ0RVVYVDJLdG9fZnJDcE1BX0t1SHpEVmdvSTNSdE5kZVVFZmxEUU5PcjFPRDBoMVBSTW03R0JxSnZsQjdoTWM0ZFExQkVVOEVFU1J6MXFyTWoxcml5Wi1EMGpUaHgzdHpDRzRXRHAyVHppRVZPTFlmajE2U0pObDM3S19BclMwZw?oc=5"
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU0ktUjR2MUNITHQ0RVVYVDJLdG9fZnJDcE1BX0t1SHpEVmdvSTNSdE5kZVVFZmxEUU5PcjFPRDBoMVBSTW03R0JxSnZsQjdoTWM0ZFExQkVVOEVFU1J6MXFyTWoxcml5Wi1EMGpUaHgzdHpDRzRXRHAyVHppRVZPTFlmajE2U0pObDM3S19BclMwZw?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTc5Y01sWTNpb2lDNGQ1RWpQZTlYblhiQ0NVMkR1SGlpOElVVTJuRTk3bWkxVExEUGt4aVR1UEY4U3ZYUnk2eVpzMGZHZVl3dmZQRUtBU25scG1mWnBMeEEzazFBYTllam5neXFWV3RDc2I3NnRINUNNNXVNTHlCcWdpTUkzTDk2dFVMT0NyZHluV1Fhc05FX3FMYw?oc=5"
    ],
    "zametki": [
     {
@@ -159,6 +152,12 @@
      "zagolovok": "Listado de municipios de Cantabria en Elecciones Generales 2016 al Congreso - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU0ktUjR2MUNITHQ0RVVYVDJLdG9fZnJDcE1BX0t1SHpEVmdvSTNSdE5kZVVFZmxEUU5PcjFPRDBoMVBSTW03R0JxSnZsQjdoTWM0ZFExQkVVOEVFU1J6MXFyTWoxcml5Wi1EMGpUaHgzdHpDRzRXRHAyVHppRVZPTFlmajE2U0pObDM3S19BclMwZw?oc=5",
      "vremya": "2026-12-30T19:25Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Listado de municipios de Madrid en Elecciones Generales 2016 al Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTc5Y01sWTNpb2lDNGQ1RWpQZTlYblhiQ0NVMkR1SGlpOElVVTJuRTk3bWkxVExEUGt4aVR1UEY4U3ZYUnk2eVpzMGZHZVl3dmZQRUtBU25scG1mWnBMeEEzazFBYTllam5neXFWV3RDc2I3NnRINUNNNXVNTHlCcWdpTUkzTDk2dFVMT0NyZHluV1Fhc05FX3FMYw?oc=5",
+     "vremya": "2026-12-30T19:50Z"
     }
    ]
   },
@@ -364,6 +363,26 @@
    ]
   },
   {
+   "tema": "El euríbor cierra 2026 en el 3,33%, su nivel más alto desde julio de 2024 - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-30T17:05Z",
+   "poslednee": "2026-12-30T17:05Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWjNaWnF4ZnBqS2lZaE9OVENDWmUzTjlCcldwZ2xzRkE5UzU0WGd6NTFJazhFbkhRTGZfWXJtS096eFdaWVEtZ3JhajctXzFhOTB5bjdsOFo1LVZFSlV5U2JRODY3dTQ5YjNTUFV2blpoUFlHd3lDTWd5MmxmRWNaVTlCSEJnVG1SaUU5a2lxOTFlSGw1Ny04MzdnVTVkYWc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El euríbor cierra 2026 en el 3,33%, su nivel más alto desde julio de 2024 - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWjNaWnF4ZnBqS2lZaE9OVENDWmUzTjlCcldwZ2xzRkE5UzU0WGd6NTFJazhFbkhRTGZfWXJtS096eFdaWVEtZ3JhajctXzFhOTB5bjdsOFo1LVZFSlV5U2JRODY3dTQ5YjNTUFV2blpoUFlHd3lDTWd5MmxmRWNaVTlCSEJnVG1SaUU5a2lxOTFlSGw1Ny04MzdnVTVkYWc?oc=5",
+     "vremya": "2026-12-30T17:05Z"
+    }
+   ]
+  },
+  {
    "tema": "Cuba acusa a Trump de intentar \"comprar la complicidad\" de gobiernos de Latinoamérica con la reunión de Mar-a-Lago",
    "izdaniy": 1,
    "izdaniya": [
@@ -480,73 +499,6 @@
      "zagolovok": "Alemania ocultó un plan militar secreto ante la llegada de la AfD al Gobierno por el temor a que terminase en manos de Rusia",
      "ssylka": "https://www.20minutos.es/internacional/gobierno-aleman-oculto-un-plan-militar-secreto-ante-llegada-afd-gobierno-por-temor-que-terminase-manos-rusia_7079178_0.html",
      "vremya": "2026-12-30T15:01Z"
-    }
-   ]
-  },
-  {
-   "tema": "La vivienda se encarece casi el 40 % en noviembre en La Rioja, con 1.743 euros/m2 - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-30T14:45Z",
-   "poslednee": "2026-12-30T14:53Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3lqVE5VRmp1alF0MkxHWHpQMVZVRUxWOE9QcmVQbW5UNXFlekNTc01xdDZ5U1FwZDFJRWgzV0VRYWNzc21EVG51b2l3OHJSQ25JVm1aTkU2VUxEaF9NUkVIclA0R1dHazRpdnRNLXRadzNXa2VwcnlmclJjd2Q4Ymk0SmFFbF80alVNazJTbDQ4RDRHeTJVR29QYnp2V0liVjJLcDVJcmJXZG9DdFR1YXFFaWVVcm9DUEVKaVlzVHM?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRnp0b0UzRnhSWWdaejBGV1pZNXlXTnVxUnVfZEppMWRsdWp0Wng2b25FeVRBQTZkdUw5cXAxakp6V29IdlhqV29rbE51NHRKRmVQSlpJaS1VT2t4bWtfOGxoN2RmX2hpdzFLNEtER2k4R05ZaklrUTg0am5YelBjQ09KbEdjcWtBZHVfcWJaYU5iUl9XR0VwQUZwZ0dONjlUc3ZRanhuU3RoSHhObjY4WEFBT2hHZw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Escobar asegura que en 2026 se han atendido problemas como vivienda y las Cien Tiendas - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3lqVE5VRmp1alF0MkxHWHpQMVZVRUxWOE9QcmVQbW5UNXFlekNTc01xdDZ5U1FwZDFJRWgzV0VRYWNzc21EVG51b2l3OHJSQ25JVm1aTkU2VUxEaF9NUkVIclA0R1dHazRpdnRNLXRadzNXa2VwcnlmclJjd2Q4Ymk0SmFFbF80alVNazJTbDQ4RDRHeTJVR29QYnp2V0liVjJLcDVJcmJXZG9DdFR1YXFFaWVVcm9DUEVKaVlzVHM?oc=5",
-     "vremya": "2026-12-30T14:45Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La vivienda se encarece casi el 40 % en noviembre en La Rioja, con 1.743 euros/m2 - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRnp0b0UzRnhSWWdaejBGV1pZNXlXTnVxUnVfZEppMWRsdWp0Wng2b25FeVRBQTZkdUw5cXAxakp6V29IdlhqV29rbE51NHRKRmVQSlpJaS1VT2t4bWtfOGxoN2RmX2hpdzFLNEtER2k4R05ZaklrUTg0am5YelBjQ09KbEdjcWtBZHVfcWJaYU5iUl9XR0VwQUZwZ0dONjlUc3ZRanhuU3RoSHhObjY4WEFBT2hHZw?oc=5",
-     "vremya": "2026-12-30T14:53Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PP quiere que Vox entre en el futuro Gobierno - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-30T14:52Z",
-   "poslednee": "2026-12-30T14:52Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVnJmc2V5eHdRZnk5RGlHeDlQaE9VYm5ONjgxTnZRVF8zVmVRNE9OVEczcXdjRVl0LVVDbE1UTC1WekQ3Mi0yX29teHRsMDJmMG5VVVJtVXJiT2dsY0tkeGcxejE0SHh4MXJKaFVrb0Z0cHlLRmJleXdKSHJjRThGTnVlT1F2Z09lZUZRaFJKOHJkRUJN?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El PP quiere que Vox entre en el futuro Gobierno - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVnJmc2V5eHdRZnk5RGlHeDlQaE9VYm5ONjgxTnZRVF8zVmVRNE9OVEczcXdjRVl0LVVDbE1UTC1WekQ3Mi0yX29teHRsMDJmMG5VVVJtVXJiT2dsY0tkeGcxejE0SHh4MXJKaFVrb0Z0cHlLRmJleXdKSHJjRThGTnVlT1F2Z09lZUZRaFJKOHJkRUJN?oc=5",
-     "vremya": "2026-12-30T14:52Z"
-    }
-   ]
-  },
-  {
-   "tema": "Siete detenidos en Badalona por entrar en una vivienda para echar a quienes se encontraban en su interior",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-30T14:39Z",
-   "poslednee": "2026-12-30T14:39Z",
-   "ssylki": [
-    "https://www.20minutos.es/cataluna/barcelona/siete-detenidos-badalona-por-entrar-un-piso-para-echar-quienes-estaban-dentro_7079179_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Siete detenidos en Badalona por entrar en una vivienda para echar a quienes se encontraban en su interior",
-     "ssylka": "https://www.20minutos.es/cataluna/barcelona/siete-detenidos-badalona-por-entrar-un-piso-para-echar-quienes-estaban-dentro_7079179_0.html",
-     "vremya": "2026-12-30T14:39Z"
     }
    ]
   }
