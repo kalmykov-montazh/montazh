@@ -85,7 +85,7 @@ def main():
             if i == b: fon[q, 1] = f
         if nk and i == k0: fon['e'] = f
         i += 1
-    N = i; c.set(1, 0); sil = [{} for _ in raz]; ke = {}; i = 0; BUF = [{} for _ in raz]; hud = hudr = 0; n3 = 0.3 * fps
+    N = i; c.set(1, 0); sil = [{} for _ in raz]; ke = {}; i = 0; BUF = [{} for _ in raz]; hud = 0; n3 = 0.3 * fps
     while True:
         ok, f = c.read()
         if not ok: break
@@ -104,7 +104,8 @@ def main():
             if e > 9 and KK:           # не разгон compose4, а прыжок
                 K2 = [BUF[q].get(F + zn * (k + 1)) for k in range(int((.36 if zn < 0 else .2) * fps) + 1)]; K2 = [k for k in K2 if k is not None]
                 z, e2 = min((pryzhok(K2, F, zn, fps, b, st, al_, x, y) for b in fony), key=lambda q: q[1]); rezy[-1] += ('прыжок', round(e2, 1))
-                if e2 < e: D_.update({k: v if e2 < 4 else (1, 0, 1) for k, v in z.items() if v[0]}); hudr = max(hudr, e2); continue   # e2 >= 4: новая плашка сразу непрозрачная, чтобы старая не просвечивала
+                # e2 >= 4: формула не подошла (так у «Страховки в поездку», 30.12.2026) — новая плашка сразу непрозрачная на все кадры появления или ухода, старая не просвечивает
+                D_.update({k: v for k, v in z.items() if v[0]} if e2 < 4 else {F + zn * (k + 1): (1, 0, 1) for k in range(len(K2))}); continue
             for k in range(nn):
                 al = 1 - (k + ph) / n3 if len(KK) else 0
                 if al > 0.01: D_[F + zn * (k + 1)] = (al, int(y - 40 * (1 - al)) - y)
@@ -115,7 +116,7 @@ def main():
         poln = min(i for i, k in ke.items() if k > 0.93); ie = poln
         while ie - 1 in ke and ke[ie - 1] > 0.04 and poln - ie < fps * 0.5: ie -= 1
         print('концовка с', round(ie / fps, 2), 'полная с', round(poln / fps, 2))
-    if hud > 14 or hudr > 16: print('НЕ ТОЧНО легла замена, разница', round(hud, 1)); sys.exit(4)
+    if hud > 14: print('НЕ ТОЧНО легла замена, разница', round(hud, 1)); sys.exit(4)
     # звук: до концовки — как был, дальше готовый кусок
     if nk:
         zv = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', V, '-ac', '2', '-ar', '48000', '-f', 'f32le', '-'], capture_output=True, check=True).stdout, np.float32).reshape(-1, 2)
