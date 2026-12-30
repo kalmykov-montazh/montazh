@@ -1,64 +1,41 @@
 {
- "obnovleno": "2026-12-30T18:36Z",
+ "obnovleno": "2026-12-30T18:56Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 19 свежих",
-  "RTVE: 5 подходящих из 82 свежих",
+  "EFE: 4 подходящих из 20 свежих",
+  "RTVE: 4 подходящих из 95 свежих",
   "El País: 0 подходящих из 5 свежих",
-  "El Mundo: 0 подходящих из 9 свежих",
-  "20minutos: 2 подходящих из 22 свежих",
+  "El Mundo: 0 подходящих из 8 свежих",
+  "20minutos: 3 подходящих из 25 свежих",
   "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "🚨 ¡Cae el presunto hacker que puso en jaque a la DGT! - RTVE Stories",
-   "izdaniy": 4,
+   "tema": "Netanyahu se niega a dejar la residencia oficial en Jerusalén y obliga a Eisenkot a alojarse en un piso provisional",
+   "izdaniy": 2,
    "izdaniya": [
-    "El Mundo",
-    "El País",
-    "Europa Press",
-    "RTVE"
+    "20minutos",
+    "El País"
    ],
-   "pervoe": "2026-12-30T12:40Z",
-   "poslednee": "2026-12-30T18:23Z",
+   "pervoe": "2026-12-30T13:42Z",
+   "poslednee": "2026-12-30T18:30Z",
    "ssylki": [
-    "https://www.europapress.es/catalunya/noticia-prision-provisional-joven-detenido-presunto-autor-ciberataque-dgt-20261230134039.html",
-    "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html",
-    "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2JUN0JFeFR0SUpNSWVKZ2l6SFV4MWdMVFdCYTdGeFdURnE3NFhwZ3RjSXRwQXFnTGVzMnBYSV8xYlNSeHhkRl9ueUJLZU1WRENBUlpjbmctRUgzaHQzSi03UGxHSGszZVJVNnR6Ml9OTkJCZFlMWHdLb2FNa05FcWxXbS1VX2Zn?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGR0cVRhTjd4UV9saTJhV1NVcHFtODk4bFFEUFExa0RGNUNSSFhMc2dkaHRPc3U1ZTBsTktkaHBHV0FyWHV0VjFFTjZZWDdBaFo2clR6LVhkZkNVS09XclNvNDl2ekZnWWxSeURLZDVkVzFmbTRsQzBiT0xNWnJ6aTRqRG8?oc=5"
+    "https://elpais.com/internacional/2026-12-30/netanyahu-se-niega-a-abandonar-la-residencia-destinada-al-primer-ministro-eisenkot.html",
+    "https://www.20minutos.es/internacional/gadi-eisenkot-alojado-una-vivienda-provisional-porque-netanyahu-se-niega-abandonar-residencia-oficial-jerusalen_7079276_0.html"
    ],
    "zametki": [
     {
-     "izd": "Europa Press",
-     "zagolovok": "Prisión provisional para el joven detenido como presunto autor del ciberataque a la DGT",
-     "ssylka": "https://www.europapress.es/catalunya/noticia-prision-provisional-joven-detenido-presunto-autor-ciberataque-dgt-20261230134039.html",
-     "vremya": "2026-12-30T12:40Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Prisión provisional y sin fianza para el detenido de 21 años en Barcelona por el hackeo a la DGT",
-     "ssylka": "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html",
-     "vremya": "2026-12-30T12:51Z"
-    },
-    {
      "izd": "El País",
-     "zagolovok": "Prisión para el joven detenido como presunto autor del ciberataque que afectó a la DGT",
-     "ssylka": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
-     "vremya": "2026-12-30T12:53Z"
+     "zagolovok": "Netanyahu se niega a abandonar la residencia destinada al primer ministro Eisenkot",
+     "ssylka": "https://elpais.com/internacional/2026-12-30/netanyahu-se-niega-a-abandonar-la-residencia-destinada-al-primer-ministro-eisenkot.html",
+     "vremya": "2026-12-30T13:42Z"
     },
     {
-     "izd": "RTVE",
-     "zagolovok": "⛓Detenido el presunto hacker del ciberataque a la DGT. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2JUN0JFeFR0SUpNSWVKZ2l6SFV4MWdMVFdCYTdGeFdURnE3NFhwZ3RjSXRwQXFnTGVzMnBYSV8xYlNSeHhkRl9ueUJLZU1WRENBUlpjbmctRUgzaHQzSi03UGxHSGszZVJVNnR6Ml9OTkJCZFlMWHdLb2FNa05FcWxXbS1VX2Zn?oc=5",
-     "vremya": "2026-12-30T15:39Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "🚨 ¡Cae el presunto hacker que puso en jaque a la DGT! - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGR0cVRhTjd4UV9saTJhV1NVcHFtODk4bFFEUFExa0RGNUNSSFhMc2dkaHRPc3U1ZTBsTktkaHBHV0FyWHV0VjFFTjZZWDdBaFo2clR6LVhkZkNVS09XclNvNDl2ekZnWWxSeURLZDVkVzFmbTRsQzBiT0xNWnJ6aTRqRG8?oc=5",
-     "vremya": "2026-12-30T18:23Z"
+     "izd": "20minutos",
+     "zagolovok": "Netanyahu se niega a dejar la residencia oficial en Jerusalén y obliga a Eisenkot a alojarse en un piso provisional",
+     "ssylka": "https://www.20minutos.es/internacional/gadi-eisenkot-alojado-una-vivienda-provisional-porque-netanyahu-se-niega-abandonar-residencia-oficial-jerusalen_7079276_0.html",
+     "vremya": "2026-12-30T18:30Z"
     }
    ]
   },
@@ -171,6 +148,88 @@
      "zagolovok": "El TS archiva una querella contra fiscal y magistrados del TSJCV que rechazaron investigar a Mazón por la dana",
      "ssylka": "https://www.europapress.es/comunitat-valenciana/noticia-ts-archiva-querella-contra-fiscal-magistrados-tsjcv-rechazaron-investigar-mazon-dana-20261230144205.html",
      "vremya": "2026-12-30T13:42Z"
+    }
+   ]
+  },
+  {
+   "tema": "🚨 ¡Cae el presunto hacker que puso en jaque a la DGT! - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-30T15:39Z",
+   "poslednee": "2026-12-30T18:23Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2JUN0JFeFR0SUpNSWVKZ2l6SFV4MWdMVFdCYTdGeFdURnE3NFhwZ3RjSXRwQXFnTGVzMnBYSV8xYlNSeHhkRl9ueUJLZU1WRENBUlpjbmctRUgzaHQzSi03UGxHSGszZVJVNnR6Ml9OTkJCZFlMWHdLb2FNa05FcWxXbS1VX2Zn?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGR0cVRhTjd4UV9saTJhV1NVcHFtODk4bFFEUFExa0RGNUNSSFhMc2dkaHRPc3U1ZTBsTktkaHBHV0FyWHV0VjFFTjZZWDdBaFo2clR6LVhkZkNVS09XclNvNDl2ekZnWWxSeURLZDVkVzFmbTRsQzBiT0xNWnJ6aTRqRG8?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "⛓Detenido el presunto hacker del ciberataque a la DGT. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2JUN0JFeFR0SUpNSWVKZ2l6SFV4MWdMVFdCYTdGeFdURnE3NFhwZ3RjSXRwQXFnTGVzMnBYSV8xYlNSeHhkRl9ueUJLZU1WRENBUlpjbmctRUgzaHQzSi03UGxHSGszZVJVNnR6Ml9OTkJCZFlMWHdLb2FNa05FcWxXbS1VX2Zn?oc=5",
+     "vremya": "2026-12-30T15:39Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🚨 ¡Cae el presunto hacker que puso en jaque a la DGT! - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGR0cVRhTjd4UV9saTJhV1NVcHFtODk4bFFEUFExa0RGNUNSSFhMc2dkaHRPc3U1ZTBsTktkaHBHV0FyWHV0VjFFTjZZWDdBaFo2clR6LVhkZkNVS09XclNvNDl2ekZnWWxSeURLZDVkVzFmbTRsQzBiT0xNWnJ6aTRqRG8?oc=5",
+     "vremya": "2026-12-30T18:23Z"
+    }
+   ]
+  },
+  {
+   "tema": "Resultados Elecciones Generales 2016 al Congreso en Este-Alcosa-Torreblanca - RTVE.es - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-30T13:24Z",
+   "poslednee": "2026-12-30T18:10Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVm9jbmpoR2d3YS1vWlRjZWMwVmsyUHhjYUZGOF9wTjZWbzFLdlVvWVhaQk94aVhBbVJQWFdldkJVZk5TZTgwekhIcVV0ektTUVU5N2ZtVEI5NW5uTnhDeGxBRnMxQUZURGZzakh4TWsydlBOZUNPWmx5NWY1eml2MmYyTEtWRG9BM1Ntc0pn?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSXJaVUhDWThtMDFLcGo4Rnl1eWJTUjZaellaa0NDRW9DNDc0czZaYXRBNGduY0ZWa3poOWVhX1g2Q2tlNDlxVmxpa2VxYVM0YlU2N0RUZ2RydExxYkpEcTgtd1hkVDBpN0VsQ2RCWG01UEVOMk12SGpUTTF0RS1RZXpvdGZWbkhnTUdPMVMzZ202d0lKUTBqcDBYdnI?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXowM0hJRnFRcGpNM2g4TE5qTklYV0R2NUp1Y3I5VkxkV0h5WVBMUzI4NE1ocFFGemoyeGNSMS1uaXU4QXU5QzVDVmlSZzFJalM4c1l4Z0xVcTMzTlpuY3gyanItalpncjBvLUlvZXpRYlZZWGprdUcxLV9fckF3amdSQ1IwWFg1WmVkRFB3?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPamZRMF92cXQ2bWhuR0ZoZFNBckgxMFVFMDkxVk00WjNiQ0VLNU9yaHpDczRuS0pnd2owSHdVWDMxQ0gyalk1U3N1ZEJZYjRYMEJYc0I0aV9OVHZXbFpUQmJQQVpyeUVLVG5tLXBnak8yS1hMYWhmb3Z2MG5wYmNzMVR0NW0tX3BnN1E?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdkNkV2VpZllTVTRwbjNpZFY5bl9FVFhTLW1CQWlpSXlXelVON0hoTFhUNkpLMHNGU190Qm1ITVlKajdQcExDWEQ2SlFSWW9VazB2T0ZPUzFrN011WXA4ZVZRZFppaFZhVF9kNXV5aHVjelZETEdEU0JoSy00QUJ0dWNEajFlZGhNX2JqcXFleEd1cG5DVnNKeVlNbUFDU0U?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNODJocDBTbFRENmJUQjBYSXFyZldQaWN0ZGpLLUZoYjB1M3BpV19jVmppQ2xCVUdRTlFka1BSMV8zdEZ2dGtEeWZ5UVFBSS1uN1pCWlNCVTVaUTFVQVRxSDV6TU9mMTEzUlVOX2FqVU1PVXpBcFFZejB3QzN6TVlFU2hCU1dCa3VvNEpj?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Churriana - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVm9jbmpoR2d3YS1vWlRjZWMwVmsyUHhjYUZGOF9wTjZWbzFLdlVvWVhaQk94aVhBbVJQWFdldkJVZk5TZTgwekhIcVV0ektTUVU5N2ZtVEI5NW5uTnhDeGxBRnMxQUZURGZzakh4TWsydlBOZUNPWmx5NWY1eml2MmYyTEtWRG9BM1Ntc0pn?oc=5",
+     "vremya": "2026-12-30T13:24Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Triana en Macarena: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSXJaVUhDWThtMDFLcGo4Rnl1eWJTUjZaellaa0NDRW9DNDc0czZaYXRBNGduY0ZWa3poOWVhX1g2Q2tlNDlxVmxpa2VxYVM0YlU2N0RUZ2RydExxYkpEcTgtd1hkVDBpN0VsQ2RCWG01UEVOMk12SGpUTTF0RS1RZXpvdGZWbkhnTUdPMVMzZ202d0lKUTBqcDBYdnI?oc=5",
+     "vremya": "2026-12-30T13:26Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Bellavista-La Palmera - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXowM0hJRnFRcGpNM2g4TE5qTklYV0R2NUp1Y3I5VkxkV0h5WVBMUzI4NE1ocFFGemoyeGNSMS1uaXU4QXU5QzVDVmlSZzFJalM4c1l4Z0xVcTMzTlpuY3gyanItalpncjBvLUlvZXpRYlZZWGprdUcxLV9fckF3amdSQ1IwWFg1WmVkRFB3?oc=5",
+     "vremya": "2026-12-30T15:27Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en San Pablo-Santa Justa - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPamZRMF92cXQ2bWhuR0ZoZFNBckgxMFVFMDkxVk00WjNiQ0VLNU9yaHpDczRuS0pnd2owSHdVWDMxQ0gyalk1U3N1ZEJZYjRYMEJYc0I0aV9OVHZXbFpUQmJQQVpyeUVLVG5tLXBnak8yS1hMYWhmb3Z2MG5wYmNzMVR0NW0tX3BnN1E?oc=5",
+     "vremya": "2026-12-30T15:30Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Casco Antiguo - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdkNkV2VpZllTVTRwbjNpZFY5bl9FVFhTLW1CQWlpSXlXelVON0hoTFhUNkpLMHNGU190Qm1ITVlKajdQcExDWEQ2SlFSWW9VazB2T0ZPUzFrN011WXA4ZVZRZFppaFZhVF9kNXV5aHVjelZETEdEU0JoSy00QUJ0dWNEajFlZGhNX2JqcXFleEd1cG5DVnNKeVlNbUFDU0U?oc=5",
+     "vremya": "2026-12-30T16:47Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Este-Alcosa-Torreblanca - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNODJocDBTbFRENmJUQjBYSXFyZldQaWN0ZGpLLUZoYjB1M3BpV19jVmppQ2xCVUdRTlFka1BSMV8zdEZ2dGtEeWZ5UVFBSS1uN1pCWlNCVTVaUTFVQVRxSDV6TU9mMTEzUlVOX2FqVU1PVXpBcFFZejB3QzN6TVlFU2hCU1dCa3VvNEpj?oc=5",
+     "vremya": "2026-12-30T18:10Z"
     }
    ]
   },
@@ -336,54 +395,6 @@
    ]
   },
   {
-   "tema": "Resultados Elecciones Generales 2016 al Congreso en Casco Antiguo - RTVE.es - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-30T13:24Z",
-   "poslednee": "2026-12-30T16:47Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVm9jbmpoR2d3YS1vWlRjZWMwVmsyUHhjYUZGOF9wTjZWbzFLdlVvWVhaQk94aVhBbVJQWFdldkJVZk5TZTgwekhIcVV0ektTUVU5N2ZtVEI5NW5uTnhDeGxBRnMxQUZURGZzakh4TWsydlBOZUNPWmx5NWY1eml2MmYyTEtWRG9BM1Ntc0pn?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSXJaVUhDWThtMDFLcGo4Rnl1eWJTUjZaellaa0NDRW9DNDc0czZaYXRBNGduY0ZWa3poOWVhX1g2Q2tlNDlxVmxpa2VxYVM0YlU2N0RUZ2RydExxYkpEcTgtd1hkVDBpN0VsQ2RCWG01UEVOMk12SGpUTTF0RS1RZXpvdGZWbkhnTUdPMVMzZ202d0lKUTBqcDBYdnI?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXowM0hJRnFRcGpNM2g4TE5qTklYV0R2NUp1Y3I5VkxkV0h5WVBMUzI4NE1ocFFGemoyeGNSMS1uaXU4QXU5QzVDVmlSZzFJalM4c1l4Z0xVcTMzTlpuY3gyanItalpncjBvLUlvZXpRYlZZWGprdUcxLV9fckF3amdSQ1IwWFg1WmVkRFB3?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPamZRMF92cXQ2bWhuR0ZoZFNBckgxMFVFMDkxVk00WjNiQ0VLNU9yaHpDczRuS0pnd2owSHdVWDMxQ0gyalk1U3N1ZEJZYjRYMEJYc0I0aV9OVHZXbFpUQmJQQVpyeUVLVG5tLXBnak8yS1hMYWhmb3Z2MG5wYmNzMVR0NW0tX3BnN1E?oc=5",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdkNkV2VpZllTVTRwbjNpZFY5bl9FVFhTLW1CQWlpSXlXelVON0hoTFhUNkpLMHNGU190Qm1ITVlKajdQcExDWEQ2SlFSWW9VazB2T0ZPUzFrN011WXA4ZVZRZFppaFZhVF9kNXV5aHVjelZETEdEU0JoSy00QUJ0dWNEajFlZGhNX2JqcXFleEd1cG5DVnNKeVlNbUFDU0U?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Churriana - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVm9jbmpoR2d3YS1vWlRjZWMwVmsyUHhjYUZGOF9wTjZWbzFLdlVvWVhaQk94aVhBbVJQWFdldkJVZk5TZTgwekhIcVV0ektTUVU5N2ZtVEI5NW5uTnhDeGxBRnMxQUZURGZzakh4TWsydlBOZUNPWmx5NWY1eml2MmYyTEtWRG9BM1Ntc0pn?oc=5",
-     "vremya": "2026-12-30T13:24Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Triana en Macarena: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSXJaVUhDWThtMDFLcGo4Rnl1eWJTUjZaellaa0NDRW9DNDc0czZaYXRBNGduY0ZWa3poOWVhX1g2Q2tlNDlxVmxpa2VxYVM0YlU2N0RUZ2RydExxYkpEcTgtd1hkVDBpN0VsQ2RCWG01UEVOMk12SGpUTTF0RS1RZXpvdGZWbkhnTUdPMVMzZ202d0lKUTBqcDBYdnI?oc=5",
-     "vremya": "2026-12-30T13:26Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Bellavista-La Palmera - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXowM0hJRnFRcGpNM2g4TE5qTklYV0R2NUp1Y3I5VkxkV0h5WVBMUzI4NE1ocFFGemoyeGNSMS1uaXU4QXU5QzVDVmlSZzFJalM4c1l4Z0xVcTMzTlpuY3gyanItalpncjBvLUlvZXpRYlZZWGprdUcxLV9fckF3amdSQ1IwWFg1WmVkRFB3?oc=5",
-     "vremya": "2026-12-30T15:27Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en San Pablo-Santa Justa - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPamZRMF92cXQ2bWhuR0ZoZFNBckgxMFVFMDkxVk00WjNiQ0VLNU9yaHpDczRuS0pnd2owSHdVWDMxQ0gyalk1U3N1ZEJZYjRYMEJYc0I0aV9OVHZXbFpUQmJQQVpyeUVLVG5tLXBnak8yS1hMYWhmb3Z2MG5wYmNzMVR0NW0tX3BnN1E?oc=5",
-     "vremya": "2026-12-30T15:30Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Casco Antiguo - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdkNkV2VpZllTVTRwbjNpZFY5bl9FVFhTLW1CQWlpSXlXelVON0hoTFhUNkpLMHNGU190Qm1ITVlKajdQcExDWEQ2SlFSWW9VazB2T0ZPUzFrN011WXA4ZVZRZFppaFZhVF9kNXV5aHVjelZETEdEU0JoSy00QUJ0dWNEajFlZGhNX2JqcXFleEd1cG5DVnNKeVlNbUFDU0U?oc=5",
-     "vremya": "2026-12-30T16:47Z"
-    }
-   ]
-  },
-  {
    "tema": "💡Nochebuena a oscuras y apagones diarios, los vecinos de La Bachillera, en Sevilla, denuncian cortes de luz constantes y largas jornadas sin suministro. - RTVE Stories",
    "izdaniy": 1,
    "izdaniya": [
@@ -449,20 +460,13 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-30T12:44Z",
+   "pervoe": "2026-12-30T14:45Z",
    "poslednee": "2026-12-30T14:53Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM2RXbmM0R2ZiOGVrZXZSTGxCbzQ3bVFLWGw4aEt1cFZwbnhCX29xSU9JQkJDYzdqN0xwczZwWmlBeWwwakRqOFBZWWo4X2pEaEtNNkk0NXdnVzRpOWtGRHU5MmtvLW9qc1ljaFNwVjNKS1B5MGFQVVN6SjJjZ0xTN05BRlFvYmJqS0t4cDlWLUZPQzg?oc=5",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3lqVE5VRmp1alF0MkxHWHpQMVZVRUxWOE9QcmVQbW5UNXFlekNTc01xdDZ5U1FwZDFJRWgzV0VRYWNzc21EVG51b2l3OHJSQ25JVm1aTkU2VUxEaF9NUkVIclA0R1dHazRpdnRNLXRadzNXa2VwcnlmclJjd2Q4Ymk0SmFFbF80alVNazJTbDQ4RDRHeTJVR29QYnp2V0liVjJLcDVJcmJXZG9DdFR1YXFFaWVVcm9DUEVKaVlzVHM?oc=5",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRnp0b0UzRnhSWWdaejBGV1pZNXlXTnVxUnVfZEppMWRsdWp0Wng2b25FeVRBQTZkdUw5cXAxakp6V29IdlhqV29rbE51NHRKRmVQSlpJaS1VT2t4bWtfOGxoN2RmX2hpdzFLNEtER2k4R05ZaklrUTg0am5YelBjQ09KbEdjcWtBZHVfcWJaYU5iUl9XR0VwQUZwZ0dONjlUc3ZRanhuU3RoSHhObjY4WEFBT2hHZw?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Madrid recurre ante el Tribunal Constitucional el decreto estatal de vivienda por invadir competencias - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM2RXbmM0R2ZiOGVrZXZSTGxCbzQ3bVFLWGw4aEt1cFZwbnhCX29xSU9JQkJDYzdqN0xwczZwWmlBeWwwakRqOFBZWWo4X2pEaEtNNkk0NXdnVzRpOWtGRHU5MmtvLW9qc1ljaFNwVjNKS1B5MGFQVVN6SjJjZ0xTN05BRlFvYmJqS0t4cDlWLUZPQzg?oc=5",
-     "vremya": "2026-12-30T12:44Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Escobar asegura que en 2026 se han atendido problemas como vivienda y las Cien Tiendas - EFE - Agencia de noticias",
@@ -585,26 +589,6 @@
    ]
   },
   {
-   "tema": "Netanyahu se niega a abandonar la residencia destinada al primer ministro Eisenkot",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-30T13:42Z",
-   "poslednee": "2026-12-30T13:42Z",
-   "ssylki": [
-    "https://elpais.com/internacional/2026-12-30/netanyahu-se-niega-a-abandonar-la-residencia-destinada-al-primer-ministro-eisenkot.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Netanyahu se niega a abandonar la residencia destinada al primer ministro Eisenkot",
-     "ssylka": "https://elpais.com/internacional/2026-12-30/netanyahu-se-niega-a-abandonar-la-residencia-destinada-al-primer-ministro-eisenkot.html",
-     "vremya": "2026-12-30T13:42Z"
-    }
-   ]
-  },
-  {
    "tema": "Rueda apela a la unidad ante el cambio de Gobierno en su discurso de Navidad: \"Seré defensor de todos los gallegos, piensen como piensen\"",
    "izdaniy": 1,
    "izdaniya": [
@@ -708,46 +692,6 @@
      "zagolovok": "El 36% de las personas en alquiler sufren un deterioro de su calidad de vida",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/personas-viven-alquiler-deteriorado-nivel-vida_7079085_0.html",
      "vremya": "2026-12-30T13:01Z"
-    }
-   ]
-  },
-  {
-   "tema": "Hallados dos hombres muertos en una vivienda de Collado Villalba",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-30T12:54Z",
-   "poslednee": "2026-12-30T12:54Z",
-   "ssylki": [
-    "https://www.20minutos.es/madrid/hallados-dos-hombres-muertos-una-vivienda-collado-villalba-madrid_7079137_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Hallados dos hombres muertos en una vivienda de Collado Villalba",
-     "ssylka": "https://www.20minutos.es/madrid/hallados-dos-hombres-muertos-una-vivienda-collado-villalba-madrid_7079137_0.html",
-     "vremya": "2026-12-30T12:54Z"
-    }
-   ]
-  },
-  {
-   "tema": "El juez deja al borde del banquillo a un capitán de la Guardia Civil acusado de ayudar a colar alijos de cocaína por el puerto de Valencia",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-30T12:47Z",
-   "poslednee": "2026-12-30T12:47Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-30/el-juez-deja-al-borde-del-banquillo-a-un-capitan-de-la-guardia-civil-que-ayudo-a-colar-grandes-alijos-de-cocaina-por-el-puerto-de-valencia.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El juez deja al borde del banquillo a un capitán de la Guardia Civil acusado de ayudar a colar alijos de cocaína por el puerto de Valencia",
-     "ssylka": "https://elpais.com/espana/2026-12-30/el-juez-deja-al-borde-del-banquillo-a-un-capitan-de-la-guardia-civil-que-ayudo-a-colar-grandes-alijos-de-cocaina-por-el-puerto-de-valencia.html",
-     "vremya": "2026-12-30T12:47Z"
     }
    ]
   }
