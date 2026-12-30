@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-30T15:13Z",
+ "obnovleno": "2026-12-30T15:34Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 17 свежих",
-  "RTVE: 4 подходящих из 95 свежих",
+  "EFE: 2 подходящих из 18 свежих",
+  "RTVE: 1 подходящих из 86 свежих",
   "El País: 2 подходящих из 8 свежих",
-  "El Mundo: 2 подходящих из 9 свежих",
-  "20minutos: 2 подходящих из 13 свежих",
-  "Europa Press: 2 подходящих из 4 свежих",
+  "El Mundo: 0 подходящих из 7 свежих",
+  "20minutos: 4 подходящих из 16 свежих",
+  "Europa Press: 2 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -20,22 +20,15 @@
     "El País",
     "Europa Press"
    ],
-   "pervoe": "2026-12-30T09:19Z",
+   "pervoe": "2026-12-30T11:59Z",
    "poslednee": "2026-12-30T12:53Z",
    "ssylki": [
-    "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxPVFJDOXdJRHVveVJERmx6eEQ0NU11RjFNcERZT0xjbm5lTU82bWtJZERXYzZ6T2RDcElIeHByVDByc04ySHRGcDRjWnRQQ1NnR0V5SWNBWGNKYThrV3dkajJ0N21nbXVDVWJOamtfcjhSaDZSX1FVaDd5ZkQ4MmZCQmNVTnQ4dnMwdUhuRHpyWndsWGhfWGNUazg5WWZJUQ?oc=5",
     "https://www.europapress.es/catalunya/noticia-prision-provisional-joven-detenido-presunto-autor-ciberataque-dgt-20261230134039.html",
     "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html",
     "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html"
    ],
    "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Detenido en Barcelona un veinteañero como presunto autor del ciberataque que afectó a la DGT",
-     "ssylka": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
-     "vremya": "2026-12-30T09:19Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Prisión sin fianza para el detenido en Barcelona por el ciberataque a la DGT - EFE - Agencia de noticias",
@@ -202,37 +195,22 @@
    ]
   },
   {
-   "tema": "La DGT comienza a retomar sus servicios telemáticos tras el ciberataque y ya está matriculando vehículos - RTVE.es",
-   "izdaniy": 2,
+   "tema": "Alemania ocultó un plan militar secreto ante la llegada de la AfD al Gobierno por el temor a que terminase en manos de Rusia",
+   "izdaniy": 1,
    "izdaniya": [
-    "20minutos",
-    "RTVE"
+    "20minutos"
    ],
-   "pervoe": "2026-12-30T09:30Z",
-   "poslednee": "2026-12-30T09:45Z",
+   "pervoe": "2026-12-30T15:01Z",
+   "poslednee": "2026-12-30T15:01Z",
    "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/dgt-recupera-parte-matriculacion-vehiculos-tras-ciberataque-pero-mantiene-limitados-sus-servicios-telematicos_7078992_0.html",
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/dgt-recupera-parte-matriculacion-vehiculos-tras-ciberataque-pero-mantiene-limitados-sus-servicios-telematicos_7078992_0.html",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV3RTelI2V2FCZVVvRnFHSzh4ZDRvTXh3TFdGSU5CX0YwOHl4Sjd0Z3pWQmJCWXMxWXFpYW5yOGZWZUhURmxuYTVJdXhXWDYwUWFnVHpJYlFXV212ZEhKLVZDbGJ0a3AwQWNTLWFsU2hLakIzRXRmMHliXzV4azBvLVF4X1hMTDZTblFZSDIzTnUwaUZaY29RVGNFWnVnZkhVaHRMYnJsOGVvQ2Rk?oc=5"
+    "https://www.20minutos.es/internacional/gobierno-aleman-oculto-un-plan-militar-secreto-ante-llegada-afd-gobierno-por-temor-que-terminase-manos-rusia_7079178_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
-     "zagolovok": "La DGT comienza a recuperar la matriculación de vehículos tras el 'hackeo', pero mantiene limitados sus servicios telemáticos",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/dgt-recupera-parte-matriculacion-vehiculos-tras-ciberataque-pero-mantiene-limitados-sus-servicios-telematicos_7078992_0.html",
-     "vremya": "2026-12-30T09:30Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La DGT comienza a recuperar parte de la matriculación de vehículos tras el ciberataque, pero limita algunos servicios",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/dgt-recupera-parte-matriculacion-vehiculos-tras-ciberataque-pero-mantiene-limitados-sus-servicios-telematicos_7078992_0.html",
-     "vremya": "2026-12-30T09:30Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "La DGT comienza a retomar sus servicios telemáticos tras el ciberataque y ya está matriculando vehículos - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV3RTelI2V2FCZVVvRnFHSzh4ZDRvTXh3TFdGSU5CX0YwOHl4Sjd0Z3pWQmJCWXMxWXFpYW5yOGZWZUhURmxuYTVJdXhXWDYwUWFnVHpJYlFXV212ZEhKLVZDbGJ0a3AwQWNTLWFsU2hLakIzRXRmMHliXzV4azBvLVF4X1hMTDZTblFZSDIzTnUwaUZaY29RVGNFWnVnZkhVaHRMYnJsOGVvQ2Rk?oc=5",
-     "vremya": "2026-12-30T09:45Z"
+     "zagolovok": "Alemania ocultó un plan militar secreto ante la llegada de la AfD al Gobierno por el temor a que terminase en manos de Rusia",
+     "ssylka": "https://www.20minutos.es/internacional/gobierno-aleman-oculto-un-plan-militar-secreto-ante-llegada-afd-gobierno-por-temor-que-terminase-manos-rusia_7079178_0.html",
+     "vremya": "2026-12-30T15:01Z"
     }
    ]
   },
@@ -253,6 +231,26 @@
      "zagolovok": "El PP quiere que Vox entre en el futuro Gobierno - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVnJmc2V5eHdRZnk5RGlHeDlQaE9VYm5ONjgxTnZRVF8zVmVRNE9OVEczcXdjRVl0LVVDbE1UTC1WekQ3Mi0yX29teHRsMDJmMG5VVVJtVXJiT2dsY0tkeGcxejE0SHh4MXJKaFVrb0Z0cHlLRmJleXdKSHJjRThGTnVlT1F2Z09lZUZRaFJKOHJkRUJN?oc=5",
      "vremya": "2026-12-30T14:52Z"
+    }
+   ]
+  },
+  {
+   "tema": "Siete detenidos en Badalona por entrar en una vivienda para echar a quienes se encontraban en su interior",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-30T14:39Z",
+   "poslednee": "2026-12-30T14:39Z",
+   "ssylki": [
+    "https://www.20minutos.es/cataluna/barcelona/siete-detenidos-badalona-por-entrar-un-piso-para-echar-quienes-estaban-dentro_7079179_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Siete detenidos en Badalona por entrar en una vivienda para echar a quienes se encontraban en su interior",
+     "ssylka": "https://www.20minutos.es/cataluna/barcelona/siete-detenidos-badalona-por-entrar-un-piso-para-echar-quienes-estaban-dentro_7079179_0.html",
+     "vremya": "2026-12-30T14:39Z"
     }
    ]
   },
@@ -304,7 +302,7 @@
    ]
   },
   {
-   "tema": "El Gobierno cifra en 2.151 los menores migrantes reubicados en comunidades autónomas entre 2025 y 2026",
+   "tema": "El Gobierno cifra en 2.151 los menores inmigrantes reubicados en comunidades autónomas entre 2025 y 2026",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -312,12 +310,19 @@
    "pervoe": "2026-12-30T13:56Z",
    "poslednee": "2026-12-30T13:56Z",
    "ssylki": [
+    "https://www.20minutos.es/nacional/gobierno-cifra-2-151-los-menores-migrantes-reubicados-comunidades-autonomas-entre-2025-2026_7079169_0.html",
     "https://www.20minutos.es/nacional/gobierno-cifra-2-151-los-menores-migrantes-reubicados-comunidades-autonomas-entre-2025-2026_7079169_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "El Gobierno cifra en 2.151 los menores migrantes reubicados en comunidades autónomas entre 2025 y 2026",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-cifra-2-151-los-menores-migrantes-reubicados-comunidades-autonomas-entre-2025-2026_7079169_0.html",
+     "vremya": "2026-12-30T13:56Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno cifra en 2.151 los menores inmigrantes reubicados en comunidades autónomas entre 2025 y 2026",
      "ssylka": "https://www.20minutos.es/nacional/gobierno-cifra-2-151-los-menores-migrantes-reubicados-comunidades-autonomas-entre-2025-2026_7079169_0.html",
      "vremya": "2026-12-30T13:56Z"
     }
@@ -809,6 +814,26 @@
      "zagolovok": "La DGT lanza un plan para reactivar las 60.000 matriculaciones pendientes por el ciberataque",
      "ssylka": "https://www.elmundo.es/motor/2026/12/30/6b34d0cee4d4d8825a8b4579.html",
      "vremya": "2026-12-30T09:48Z"
+    }
+   ]
+  },
+  {
+   "tema": "La DGT comienza a retomar sus servicios telemáticos tras el ciberataque y ya está matriculando vehículos - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-30T09:45Z",
+   "poslednee": "2026-12-30T09:45Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV3RTelI2V2FCZVVvRnFHSzh4ZDRvTXh3TFdGSU5CX0YwOHl4Sjd0Z3pWQmJCWXMxWXFpYW5yOGZWZUhURmxuYTVJdXhXWDYwUWFnVHpJYlFXV212ZEhKLVZDbGJ0a3AwQWNTLWFsU2hLakIzRXRmMHliXzV4azBvLVF4X1hMTDZTblFZSDIzTnUwaUZaY29RVGNFWnVnZkhVaHRMYnJsOGVvQ2Rk?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "La DGT comienza a retomar sus servicios telemáticos tras el ciberataque y ya está matriculando vehículos - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV3RTelI2V2FCZVVvRnFHSzh4ZDRvTXh3TFdGSU5CX0YwOHl4Sjd0Z3pWQmJCWXMxWXFpYW5yOGZWZUhURmxuYTVJdXhXWDYwUWFnVHpJYlFXV212ZEhKLVZDbGJ0a3AwQWNTLWFsU2hLakIzRXRmMHliXzV4azBvLVF4X1hMTDZTblFZSDIzTnUwaUZaY29RVGNFWnVnZkhVaHRMYnJsOGVvQ2Rk?oc=5",
+     "vremya": "2026-12-30T09:45Z"
     }
    ]
   }
