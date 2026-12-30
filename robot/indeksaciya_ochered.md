@@ -248,3 +248,5 @@
 2026-12-27 | https://obmen-gagarina.site/ru/obmin-dolariv-na-yevro | 
 2026-12-29 | https://obmen-gagarina.site/korysne/dolar-staroho-zrazka-bilyi-i-synii | 30.12 запрошено
 2026-12-29 | https://obmen-gagarina.site/ru/korysne/dolar-staroho-zrazka-bilyi-i-synii | 30.12 запрошено
+2026-12-30 | https://kalmykovgroup.com/en/guides/arraigo-refused-spain-reasons-deadlines | 
+2026-12-30 | https://kalmykovgroup.com/es/guias/arraigo-denegado-motivos-plazos-que-hacer | 

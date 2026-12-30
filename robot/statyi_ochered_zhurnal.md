@@ -9,3 +9,4 @@
 - 24.12.2026 | вышли из очереди: vnzh-po-rabote-posle-vremennoy-zashchity | адресов 2
 - 28.12.2026 | вышли из очереди: skolko-stoit-vnzh-posle-vremennoy-zashchity | адресов 2
 - 29.12.2026 | вышли из очереди: syrost-i-plesen-v-kvartire-v-ispanii | адресов 4
+- 30.12.2026 | вышли из очереди: — | адресов 2
