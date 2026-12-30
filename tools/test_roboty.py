@@ -440,6 +440,17 @@ if (_bn['_x_per_day']('2027-01-05'), _bn['_x_per_day']('2027-01-06')) != (3, 4) 
     bad.append('blotato: в день отеля пропускаем не одно видео')
 for _of in ('index.html', 'ua.html'):
     if '/otel/polosa.js' not in (ROOT / 'sait' / _of).read_text('utf-8'): bad.append(f'{_of}: пропала полоска «Отели из моих постов»')
+# 30.12.2026: 29.12 пост про отель чуть не вышел в Threads дважды: робот Facebook копировал его сам, а otel.yml ставил своё
+import tempfile as _tf
+with _tf.TemporaryDirectory() as _td:
+    _tl = []; _tn = {'CROSS': {'news_evening': ['threads']}, 'NEWS_KINDS': ('news_evening',), 'SOCIAL': Path(_td), 'datetime': _odt, 'json': json, 'random': None, 'Path': Path,
+                     'threads_text': lambda t, m: t, '_threads_500': lambda t: t, 'log': _tl.append}
+    for _fn in ast.parse((ROOT / 'robot/textposts.py').read_text('utf-8')).body:
+        if isinstance(_fn, ast.FunctionDef) and _fn.name == '_crosspost': exec(compile(ast.Module([_fn], []), 'crosspost', 'exec'), _tn)
+    _tn['_crosspost']('news_evening', 'текст', Path('00 Отель две цены Мадрид.txt'), {})
+    if list(Path(_td).iterdir()): bad.append('отель: робот Facebook снова копирует пост в Threads, выйдет дубль')
+    _tn['_crosspost']('news_evening', 'текст', Path('Обычная новость.txt'), {})
+    if len(list(Path(_td).iterdir())) != 1: bad.append('обычные новости перестали копироваться в Threads')
 # 29.12.2026: расписание GitHub не запускает otel.yml вовремя, его будит только будильник
 if 'gh workflow run otel.yml' not in (ROOT / '.github/workflows/budilnik.yml').read_text('utf-8'): bad.append('будильник не запускает otel.yml: пост про отель не выйдет в соцсети')
 # 29.12.2026: ролик 345 вышел, а робот прислал ОШИБКУ: файл заменили, поисковая фраза в подписи другая

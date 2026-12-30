@@ -2417,6 +2417,11 @@ def _crosspost(kind, text, path, meta):
         nets = CROSS.get(kind)
         if not nets or meta.get('соцсети', '').lower().startswith('нет'):
             return
+        # 30.12.2026 (Евгений: «чтобы больше такого не было»): пост «один отель, две цены» в Threads ставит otel.yml
+        # с картинкой и ссылкой. Копия отсюда давала второй такой же пост
+        if path.stem.startswith('00 Отель'):
+            log(f"СОЦСЕТИ: «{path.stem[:40]}» не копирую, соцсети у отеля ставит otel.yml")
+            return
         SOCIAL.mkdir(parents=True, exist_ok=True)
         stamp = f'{datetime.datetime.now():%Y-%m-%d_%H%M}'
         task = {'name': f'{kind} {path.stem}',
