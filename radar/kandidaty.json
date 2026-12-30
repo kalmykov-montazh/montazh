@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-30T09:49Z",
+ "obnovleno": "2026-12-30T10:09Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 10 свежих",
-  "RTVE: 5 подходящих из 81 свежих",
-  "El País: 3 подходящих из 7 свежих",
+  "EFE: 1 подходящих из 14 свежих",
+  "RTVE: 5 подходящих из 89 свежих",
+  "El País: 3 подходящих из 5 свежих",
   "El Mundo: 2 подходящих из 5 свежих",
-  "20minutos: 1 подходящих из 20 свежих",
-  "Europa Press: 2 подходящих из 5 свежих",
-  "Expansión: 1 подходящих из 1 свежих"
+  "20minutos: 1 подходящих из 26 свежих",
+  "Europa Press: 3 подходящих из 6 свежих",
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
@@ -178,15 +178,17 @@
    ]
   },
   {
-   "tema": "La DGT comienza a recuperar la matriculación de vehículos tras el 'hackeo', pero mantiene limitados sus servicios telemáticos",
-   "izdaniy": 1,
+   "tema": "La DGT comienza a retomar sus servicios telemáticos tras el ciberataque y ya está matriculando vehículos - RTVE.es",
+   "izdaniy": 2,
    "izdaniya": [
-    "20minutos"
+    "20minutos",
+    "RTVE"
    ],
    "pervoe": "2026-12-30T09:30Z",
-   "poslednee": "2026-12-30T09:30Z",
+   "poslednee": "2026-12-30T09:45Z",
    "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/dgt-recupera-parte-matriculacion-vehiculos-tras-ciberataque-pero-mantiene-limitados-sus-servicios-telematicos_7078992_0.html"
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/dgt-recupera-parte-matriculacion-vehiculos-tras-ciberataque-pero-mantiene-limitados-sus-servicios-telematicos_7078992_0.html",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV3RTelI2V2FCZVVvRnFHSzh4ZDRvTXh3TFdGSU5CX0YwOHl4Sjd0Z3pWQmJCWXMxWXFpYW5yOGZWZUhURmxuYTVJdXhXWDYwUWFnVHpJYlFXV212ZEhKLVZDbGJ0a3AwQWNTLWFsU2hLakIzRXRmMHliXzV4azBvLVF4X1hMTDZTblFZSDIzTnUwaUZaY29RVGNFWnVnZkhVaHRMYnJsOGVvQ2Rk?oc=5"
    ],
    "zametki": [
     {
@@ -194,6 +196,92 @@
      "zagolovok": "La DGT comienza a recuperar la matriculación de vehículos tras el 'hackeo', pero mantiene limitados sus servicios telemáticos",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/dgt-recupera-parte-matriculacion-vehiculos-tras-ciberataque-pero-mantiene-limitados-sus-servicios-telematicos_7078992_0.html",
      "vremya": "2026-12-30T09:30Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "La DGT comienza a retomar sus servicios telemáticos tras el ciberataque y ya está matriculando vehículos - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV3RTelI2V2FCZVVvRnFHSzh4ZDRvTXh3TFdGSU5CX0YwOHl4Sjd0Z3pWQmJCWXMxWXFpYW5yOGZWZUhURmxuYTVJdXhXWDYwUWFnVHpJYlFXV212ZEhKLVZDbGJ0a3AwQWNTLWFsU2hLakIzRXRmMHliXzV4azBvLVF4X1hMTDZTblFZSDIzTnUwaUZaY29RVGNFWnVnZkhVaHRMYnJsOGVvQ2Rk?oc=5",
+     "vremya": "2026-12-30T09:45Z"
+    }
+   ]
+  },
+  {
+   "tema": "La DGT restablecerá todos sus servicios de forma progresiva tras el ciberataque y amplía el plazo para pagar multas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-30T10:06Z",
+   "poslednee": "2026-12-30T10:06Z",
+   "ssylki": [
+    "https://www.europapress.es/sociedad/noticia-dgt-restablecera-todos-servicios-forma-progresiva-ciberataque-amplia-plazo-pagar-multas-20261230110614.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "La DGT restablecerá todos sus servicios de forma progresiva tras el ciberataque y amplía el plazo para pagar multas",
+     "ssylka": "https://www.europapress.es/sociedad/noticia-dgt-restablecera-todos-servicios-forma-progresiva-ciberataque-amplia-plazo-pagar-multas-20261230110614.html",
+     "vremya": "2026-12-30T10:06Z"
+    }
+   ]
+  },
+  {
+   "tema": "La DGT recuerda que no solicita el pago de multas por email o SMS ante un fraude de phishing y smishing",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-30T10:06Z",
+   "poslednee": "2026-12-30T10:06Z",
+   "ssylki": [
+    "https://www.europapress.es/sociedad/noticia-dgt-recuerda-no-solicita-pago-multas-email-sms-fraude-phishing-smishing-20261230110633.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "La DGT recuerda que no solicita el pago de multas por email o SMS ante un fraude de phishing y smishing",
+     "ssylka": "https://www.europapress.es/sociedad/noticia-dgt-recuerda-no-solicita-pago-multas-email-sms-fraude-phishing-smishing-20261230110633.html",
+     "vremya": "2026-12-30T10:06Z"
+    }
+   ]
+  },
+  {
+   "tema": "La DGT lanza un plan para reactivar las 60.000 matriculaciones pendientes por el ciberataque",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-30T09:48Z",
+   "poslednee": "2026-12-30T09:48Z",
+   "ssylki": [
+    "https://www.elmundo.es/motor/2026/12/30/6b34d0cee4d4d8825a8b4579.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La DGT lanza un plan para reactivar las 60.000 matriculaciones pendientes por el ciberataque",
+     "ssylka": "https://www.elmundo.es/motor/2026/12/30/6b34d0cee4d4d8825a8b4579.html",
+     "vremya": "2026-12-30T09:48Z"
+    }
+   ]
+  },
+  {
+   "tema": "El SMI sube un 5,3% a partir de este viernes, hasta los 1.286 euros mensuales",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-30T09:11Z",
+   "poslednee": "2026-12-30T09:11Z",
+   "ssylki": [
+    "https://www.europapress.es/economia/laboral-00346/noticia-smi-sube-53-partir-viernes-1286-euros-mensuales-20261230101149.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El SMI sube un 5,3% a partir de este viernes, hasta los 1.286 euros mensuales",
+     "ssylka": "https://www.europapress.es/economia/laboral-00346/noticia-smi-sube-53-partir-viernes-1286-euros-mensuales-20261230101149.html",
+     "vremya": "2026-12-30T09:11Z"
     }
    ]
   },
