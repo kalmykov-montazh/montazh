@@ -62,7 +62,7 @@ def stranica(dd, l):
 <div><h2>{e(g)}, {e(k)}</h2><p class="c"><b>{j['nasha']} €</b> {t['my']}<span>{j['booking']} € {t['bk']}</span></p><p>{e(pd)}</p><p class="m">{(t['z'] + '. ') if j.get('deshevle_booking') else ''}{t['pr']} {e(pv)}</p><i>{t['b']} →</i></div></a>''')
     G = (ROOT / 'sait/index.html').read_text('utf-8'); ga = re.search(r'<!-- GA4.*?</script>\s*<script async[^>]*></script>', G, re.S); ga = ga.group(0) if ga else ''
     # 29.12.2026: шапка, меню и подвал те же, что на всём сайте
-    sys.path.insert(0, str(ROOT / 'tools')); import novyy_vid as NV, ga as GA
+    sys.path.insert(0, str(ROOT / 'tools')); import novyy_vid as NV, ga as GA, beacon as BC
     nav, foot = NV.shapka(l if l == 'uk' else 'ru'); om, cm = NV.MENU['uk' if uk else 'ru']; home = '/ua' if uk else '/'
     CSS = f'<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"><link rel="stylesheet" href="/kg-article.css?v=3"><link rel="stylesheet" href="/novyy.css?v={NV.CSS_V}">'
     yaz = ''.join(f'<a {"class=on " if (x == "uk") == uk and x in ("ru", "uk") else ""}href="{a}" lang="{x}">{n}</a>' for x, a, n in (('ru', '/otel/', 'RU'), ('uk', '/otel/ua', 'UA'), ('en', '/en/', 'EN'), ('es', '/es/', 'ES')))
@@ -84,7 +84,7 @@ h2{{font-size:21px;line-height:1.2}}.c{{margin:8px 0 6px}}.c b{{font-size:29px;b
 {chr(10).join(kart)}
 </div><div class="n"><div><h2>{t['i']}</h2><p>{t['ii']}</p></div><a data-o href="/go/oteli?src={'siteua' if uk else 'site'}" rel="nofollow">{t['ib']}</a></div></main>
 <script>/* счётчик помнит, из какой сети человек пришёл на страницу */(function(){{var s=(new URLSearchParams(location.search).get('src')||'').toLowerCase().replace(/[^a-z0-9]/g,'').slice(0,18);if(s)document.querySelectorAll('a.ok').forEach(function(a){{a.href=a.href.replace(/src=.*/,'src='+s{"+(/ua$/.test(s)?'':'ua')" if uk else ''})}})}})()</script>
-<!--nvf--><footer class="nv-foot">{foot}</footer>{NV.JS}<!--/nvf-->{GA.banner()}<script defer src='/vis.js?v=1'></script></body></html>
+<!--nvf--><footer class="nv-foot">{foot}</footer>{NV.JS}<!--/nvf-->{GA.banner()}{BC.VIS}{BC.SNIPPET}</body></html>
 '''
 
 def polosa(dd):
