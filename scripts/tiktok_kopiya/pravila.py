@@ -29,5 +29,5 @@ def rez_v_kameru(rech, T):
     for k, f in enumerate(fr):
         if f[0][0] > T - 14 and ZOVET.search(t[k]):
             if k and t[k - 1].rstrip().endswith('?') and fr[k - 1][0][0] > T - 16: k -= 1
-            return fr[k][0][0] if slova(' '.join(t[k:])) or 'договор' in ' '.join(t[k:]) else None
+            return fr[k][0][0] if slova(' '.join(t[k:])) else None   # разбор договора — своя услуга, её оставляем
     return None

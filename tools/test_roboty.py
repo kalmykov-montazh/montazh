@@ -436,6 +436,8 @@ _vse = {x['imya'] for x in json.loads((ROOT / 'scripts/plashki_muse/spisok.json'
 if not {'yurist', 'yuristy', 'zashita_vnzh', 'nalogi', 'ipoteka', 'strahovka', 'perevod', 'perevod_ua'} <= _pr.NELZYA or (_pr.NELZYA | set(_pr.ZAMENY) | _pr.SVOI) - _vse or _pr.NELZYA & (set(_pr.ZAMENY) | set(_pr.KONCOVKI)): bad.append('TikTok: список запрещённых плашек или замен сломан')
 _nov = [x for x in _vse if re.search('юрист|ипотек|страхов|налог|перевод денег|внж', next(f"{y['krupno']} {y['vtoraya']}" for y in json.loads((ROOT / 'scripts/plashki_muse/spisok.json').read_text('utf-8')) if y['imya'] == x), re.I) and x not in _pr.NELZYA]
 if _nov: bad.append('TikTok: новая плашка на запрещённую тему, добавь в NELZYA (scripts/tiktok_kopiya/pravila.py): ' + ', '.join(_nov))
+_rk = [[1.0, 1.5, 'Дело'], [1.5, 2, 'долгое.'], [20, 20.4, 'Юристы'], [20.5, 21, 'есть'], [21, 21.5, 'на'], [21.5, 22, 'моем'], [22, 22.5, 'сайте.'], [23, 23.4, 'Ссылка'], [23.5, 24, 'ниже.']]
+if _pr.rez_v_kameru(_rk, 24.5) != 20 or _pr.rez_v_kameru(_rk[:2] + [[20, 20.4, 'Юристы'], [21, 22, 'спорят.']], 24.5) is not None or _pr.rez_v_kameru([[20, 21, 'Отели'], [21, 21.5, 'на'], [21.5, 22, 'моем'], [22, 22.5, 'сайте.']], 24.5) is not None: bad.append('TikTok: приглашение в камеру режется не там (scripts/tiktok_kopiya/pravila.py)')
 _kr = (ROOT / "scripts/tiktok_kopiya/kopiya_robot.sh").read_text(encoding="utf-8")
 if "-gt 240" not in _kr or "timeout 1200" not in _kr: bad.append("TikTok: копия без предела времени и длины, лонг снова повесит робота (30.12.2026)")
 _bs = (ROOT / 'robot/blotato.py').read_text('utf-8'); _bn = {'re': re, 'datetime': _odt, 'X_START': '2026-01-01', 'X_PLAN': [('9999', 4)]}
