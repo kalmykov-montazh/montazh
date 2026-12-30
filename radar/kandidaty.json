@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-30T21:19Z",
+ "obnovleno": "2026-12-30T21:38Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 6 свежих",
-  "RTVE: 20 подходящих из 100 свежих",
-  "El País: 0 подходящих из 5 свежих",
-  "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 2 подходящих из 12 свежих",
-  "Europa Press: 1 подходящих из 3 свежих",
+  "EFE: 0 подходящих из 7 свежих",
+  "RTVE: 50 подходящих из 100 свежих",
+  "El País: 0 подходящих из 4 свежих",
+  "El Mundo: 0 подходящих из 1 свежих",
+  "20minutos: 2 подходящих из 11 свежих",
+  "Europa Press: 1 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -100,36 +100,24 @@
    ]
   },
   {
-   "tema": "Distrito Horta-Guinardo en Sants-Montjuïc: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
+   "tema": "Resultados Elecciones Generales 2016 al Congreso en Bellavista-La Palmera - RTVE.es - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-30T15:27Z",
-   "poslednee": "2026-12-30T19:57Z",
+   "pervoe": "2026-12-30T16:47Z",
+   "poslednee": "2026-12-30T20:03Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXowM0hJRnFRcGpNM2g4TE5qTklYV0R2NUp1Y3I5VkxkV0h5WVBMUzI4NE1ocFFGemoyeGNSMS1uaXU4QXU5QzVDVmlSZzFJalM4c1l4Z0xVcTMzTlpuY3gyanItalpncjBvLUlvZXpRYlZZWGprdUcxLV9fckF3amdSQ1IwWFg1WmVkRFB3?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPamZRMF92cXQ2bWhuR0ZoZFNBckgxMFVFMDkxVk00WjNiQ0VLNU9yaHpDczRuS0pnd2owSHdVWDMxQ0gyalk1U3N1ZEJZYjRYMEJYc0I0aV9OVHZXbFpUQmJQQVpyeUVLVG5tLXBnak8yS1hMYWhmb3Z2MG5wYmNzMVR0NW0tX3BnN1E?oc=5",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdkNkV2VpZllTVTRwbjNpZFY5bl9FVFhTLW1CQWlpSXlXelVON0hoTFhUNkpLMHNGU190Qm1ITVlKajdQcExDWEQ2SlFSWW9VazB2T0ZPUzFrN011WXA4ZVZRZFppaFZhVF9kNXV5aHVjelZETEdEU0JoSy00QUJ0dWNEajFlZGhNX2JqcXFleEd1cG5DVnNKeVlNbUFDU0U?oc=5",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYy1QTjN5el9uU096Q3FvaFpGdm9yY2p5bGpERWV0Uk5qMVNFbWlwWXhfX1otbVZXamdaei04Y0d5a0NkS3VDMUxXODNSNVE2UlIxemNfWTkyZzdPcUUzMl9hRDBkYVBLLUVTdXk3MkF5VUxUOG1CclhrMFF4VnBnVjZmRTJoeGpuSW50dGx0REhJdw?oc=5",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNODJocDBTbFRENmJUQjBYSXFyZldQaWN0ZGpLLUZoYjB1M3BpV19jVmppQ2xCVUdRTlFka1BSMV8zdEZ2dGtEeWZ5UVFBSS1uN1pCWlNCVTVaUTFVQVRxSDV6TU9mMTEzUlVOX2FqVU1PVXpBcFFZejB3QzN6TVlFU2hCU1dCa3VvNEpj?oc=5",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU0ktUjR2MUNITHQ0RVVYVDJLdG9fZnJDcE1BX0t1SHpEVmdvSTNSdE5kZVVFZmxEUU5PcjFPRDBoMVBSTW03R0JxSnZsQjdoTWM0ZFExQkVVOEVFU1J6MXFyTWoxcml5Wi1EMGpUaHgzdHpDRzRXRHAyVHppRVZPTFlmajE2U0pObDM3S19BclMwZw?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTc5Y01sWTNpb2lDNGQ1RWpQZTlYblhiQ0NVMkR1SGlpOElVVTJuRTk3bWkxVExEUGt4aVR1UEY4U3ZYUnk2eVpzMGZHZVl3dmZQRUtBU25scG1mWnBMeEEzazFBYTllam5neXFWV3RDc2I3NnRINUNNNXVNTHlCcWdpTUkzTDk2dFVMT0NyZHluV1Fhc05FX3FMYw?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNazJ6UlJZUVlmaFo5Rjhvd1l5eFBzYXgzeTA0X3ZDQk4wYm1Cd3JhRXQ4Z2Rqak9KcnptdTJuRmlncV9CbWdLSjlVU1VqTTBrdXNqN2tMS1h4ZVlWS2hXZmpyeGl6el9zeFFRNXllWFhjalhlOVpaRGNocEdIQ2YwdEwxOXRtSmhycmx2SGN3Zy0xOVA4WE5walJBZ1dCRUg2UVE?oc=5"
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaVU1YmhVMVcwQkhxdTktd1NqcWRSM2l2WGtJRmFUcmY0TVFGRzh6YjVLU2YwSzEzcVBQLTFfcVhfdExGNWhSU1kxQmpVejJLUFJmTEZfS2pVSmZ4OU5oUWdKa01Uc29JLVBfNU14Q013dlZGbzgyLVFMSWMzX1QwbDBWMUQ3RTBvX3hOSzBB?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNazJ6UlJZUVlmaFo5Rjhvd1l5eFBzYXgzeTA0X3ZDQk4wYm1Cd3JhRXQ4Z2Rqak9KcnptdTJuRmlncV9CbWdLSjlVU1VqTTBrdXNqN2tMS1h4ZVlWS2hXZmpyeGl6el9zeFFRNXllWFhjalhlOVpaRGNocEdIQ2YwdEwxOXRtSmhycmx2SGN3Zy0xOVA4WE5walJBZ1dCRUg2UVE?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbUZPMVh1cXM3elRIeTIySzFxQ3JqbE9qSlg5NHhTbjV0SWtyaTZtVWM1elJuMTk0dWFRdFZqZnRUYmtyc19sOUl3VU1vN05vVVN6bnA3ZkRXZUZ2R0x5STUxQjVyLXJHYVpqSGh2T3dLQ21RcnhjUkhmcVlibGhHeVA5cEVlVXNB?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Bellavista-La Palmera - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXowM0hJRnFRcGpNM2g4TE5qTklYV0R2NUp1Y3I5VkxkV0h5WVBMUzI4NE1ocFFGemoyeGNSMS1uaXU4QXU5QzVDVmlSZzFJalM4c1l4Z0xVcTMzTlpuY3gyanItalpncjBvLUlvZXpRYlZZWGprdUcxLV9fckF3amdSQ1IwWFg1WmVkRFB3?oc=5",
-     "vremya": "2026-12-30T15:27Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en San Pablo-Santa Justa - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPamZRMF92cXQ2bWhuR0ZoZFNBckgxMFVFMDkxVk00WjNiQ0VLNU9yaHpDczRuS0pnd2owSHdVWDMxQ0gyalk1U3N1ZEJZYjRYMEJYc0I0aV9OVHZXbFpUQmJQQVpyeUVLVG5tLXBnak8yS1hMYWhmb3Z2MG5wYmNzMVR0NW0tX3BnN1E?oc=5",
-     "vremya": "2026-12-30T15:30Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Casco Antiguo - RTVE.es - RTVE.es",
@@ -162,9 +150,21 @@
     },
     {
      "izd": "RTVE",
+     "zagolovok": "Listado de municipios de A Coruña en Elecciones Generales 2016 al Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaVU1YmhVMVcwQkhxdTktd1NqcWRSM2l2WGtJRmFUcmY0TVFGRzh6YjVLU2YwSzEzcVBQLTFfcVhfdExGNWhSU1kxQmpVejJLUFJmTEZfS2pVSmZ4OU5oUWdKa01Uc29JLVBfNU14Q013dlZGbzgyLVFMSWMzX1QwbDBWMUQ3RTBvX3hOSzBB?oc=5",
+     "vremya": "2026-12-30T19:50Z"
+    },
+    {
+     "izd": "RTVE",
      "zagolovok": "Distrito Horta-Guinardo en Sants-Montjuïc: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNazJ6UlJZUVlmaFo5Rjhvd1l5eFBzYXgzeTA0X3ZDQk4wYm1Cd3JhRXQ4Z2Rqak9KcnptdTJuRmlncV9CbWdLSjlVU1VqTTBrdXNqN2tMS1h4ZVlWS2hXZmpyeGl6el9zeFFRNXllWFhjalhlOVpaRGNocEdIQ2YwdEwxOXRtSmhycmx2SGN3Zy0xOVA4WE5walJBZ1dCRUg2UVE?oc=5",
      "vremya": "2026-12-30T19:57Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Bellavista-La Palmera - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbUZPMVh1cXM3elRIeTIySzFxQ3JqbE9qSlg5NHhTbjV0SWtyaTZtVWM1elJuMTk0dWFRdFZqZnRUYmtyc19sOUl3VU1vN05vVVN6bnA3ZkRXZUZ2R0x5STUxQjVyLXJHYVpqSGh2T3dLQ21RcnhjUkhmcVlibGhHeVA5cEVlVXNB?oc=5",
+     "vremya": "2026-12-30T20:03Z"
     }
    ]
   },
@@ -446,26 +446,6 @@
      "zagolovok": "Nieve en Pirineos y Cantábrica en Nochevieja, viento muy fuerte en noroeste y Mediterráneo - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90WU5NOWFWVVVLTlJLOElhOS1yckhGeUxOR1c4U0hLall5V2xjTF9Ua2hpdG5LZkRTR3Bodkx2MHotZGZ0OGtaaklsdU1PemNEcWp3YXlkUkUza0l4djMxXzVUdjFQb0hRanc4WFVHYUJmYWU5REE?oc=5",
      "vremya": "2026-12-30T16:50Z"
-    }
-   ]
-  },
-  {
-   "tema": "💡Nochebuena a oscuras y apagones diarios, los vecinos de La Bachillera, en Sevilla, denuncian cortes de luz constantes y largas jornadas sin suministro. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-30T15:23Z",
-   "poslednee": "2026-12-30T15:23Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWmJoT20xUDN5R3RTdDBjVjdMTFlkc1VkeGtOT1I0NHZlU2ktTW5xMHRqWndsbFlCYXhGV3hJanB0cU93RzdWLUlnRlRaWFlrSDdXc2hRdU0xRXhWYXZSamRBWWp4ZGtOaDdZWjRpQjNyd0VkeVhnYjE0N2k2a2tCVnhubGxjcFlF?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "💡Nochebuena a oscuras y apagones diarios, los vecinos de La Bachillera, en Sevilla, denuncian cortes de luz constantes y largas jornadas sin suministro. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWmJoT20xUDN5R3RTdDBjVjdMTFlkc1VkeGtOT1I0NHZlU2ktTW5xMHRqWndsbFlCYXhGV3hJanB0cU93RzdWLUlnRlRaWFlrSDdXc2hRdU0xRXhWYXZSamRBWWp4ZGtOaDdZWjRpQjNyd0VkeVhnYjE0N2k2a2tCVnhubGxjcFlF?oc=5",
-     "vremya": "2026-12-30T15:23Z"
     }
    ]
   }
