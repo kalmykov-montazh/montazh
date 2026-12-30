@@ -4,7 +4,7 @@
 // 29.12.2026: у каждой группы Facebook своя метка (?src=fbg-<код>), её заходы ещё и отдельно: vis:fbg/<код>:<дата>. В общую сумму не входят.
 // 30.12.2026: заход из нашего ответа под комментарием (?src=fbk, ytk, thk) — ещё и vis:<сеть>/k:<дата>, в общую сумму тоже не входит.
 import { bump } from '../../_kg/count.js'; // только живые люди, без роботов и наших проверок
-const NETS = ['fb', 'fbg', 'ig', 'tt', 'yt', 'th', 'tg', 'wa', 'bot', 'x', 'bs', 'li', 'pin', 'dm', 'gm', 'kat', 'pdf', 'mail', 'etsy', 'google', 'bing', 'ai', 'partner', 'other', 'direct'];
+const NETS = ['fb', 'fbg', 'ig', 'tt', 'yt', 'th', 'tg', 'wa', 'bot', 'x', 'bs', 'li', 'pin', 'dm', 'gm', 'kat', 'pdf', 'mail', 'etsy', 'app', 'push', 'google', 'bing', 'ai', 'partner', 'other', 'direct'];
 export async function onRequest({ request, env, waitUntil }) {
   const q = new URL(request.url).searchParams, n = q.get('n') || '', g = q.get('g') || '';
   if (env.BOT_KV && NETS.includes(n)) {

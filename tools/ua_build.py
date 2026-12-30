@@ -56,6 +56,7 @@ def build(check=False):
         ('<html lang="ru"', '<html lang="uk"'),
         ('<link rel="canonical" href="https://kalmykovgroup.com/">', '<link rel="canonical" href="https://kalmykovgroup.com/ua">'),
         ('hreflang="uk" href="https://kalmykovgroup.com/ua.html"', 'hreflang="uk" href="https://kalmykovgroup.com/ua"'),
+        ('href="/manifest.webmanifest"', 'href="/manifest-ua.webmanifest"'), ('href="/prilozhenie/', 'href="/prilozhenie/ua'),   # 30.12.2026: значок на телефон
         ('content="ru_RU"', 'content="uk_UA"'),
         ('content="https://kalmykovgroup.com/og.jpg"', 'content="https://kalmykovgroup.com/og-ua.jpg"'),   # 28.12.2026: картинка ссылки на своём языке
         ('<meta property="og:url" content="https://kalmykovgroup.com/">', '<meta property="og:url" content="https://kalmykovgroup.com/ua">'),

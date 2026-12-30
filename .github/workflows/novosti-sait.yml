@@ -99,3 +99,5 @@ jobs:
           curl -s --max-time 60 https://kalmykovgroup.com/tg/drip || echo "::warning::прогрев не ответил"
           # 28.11.2026: канал «Испания: экономика и цены» (t.me/ispaniya_ekonomika) — по одному посту из очереди, перерыв 75 минут (sait/functions/tg/econ-sync.js)
           curl -s --max-time 60 "https://kalmykovgroup.com/tg/econ-sync?teaser=1" || echo "::warning::канал экономики не ответил"
+          # 30.12.2026: уведомления на телефон — досылаем остаток, если людей больше одной пачки (sait/functions/tg/push-sync.js)
+          for i in $(seq 60); do r=$(curl -s --max-time 60 https://kalmykovgroup.com/tg/push-sync); [ "$r" = "ещё" ] || break; sleep 3; done; echo "уведомления: $r"

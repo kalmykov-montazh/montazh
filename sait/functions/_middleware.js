@@ -20,7 +20,7 @@ function safeKV(kv) {
 // 22.12.2026 (да Евгения, «все максимальные защиты»): ограничители. Память — кэш Cloudflare, лимит KV не тратят.
 // 1) Служебные адреса (их каждые 20 минут зовут роботы GitHub) нельзя дёргать подряд: повтор раньше срока сразу получает «рано».
 // 2) Формы заявок: с одного адреса не больше 6 в час, со всех вместе не больше 60 в час.
-const PAUZA = { '/tg/news-sync': 20, '/tg/econ-sync': 20, '/tg/drip': 20, '/tg/bilet-cena': 20, '/tg/setup': 600 };
+const PAUZA = { '/tg/news-sync': 20, '/tg/econ-sync': 20, '/tg/drip': 20, '/tg/bilet-cena': 20, '/tg/push-sync': 2, '/tg/setup': 600 };
 const ZAYAVKA = /^\/p\/[a-z-]+-zayavka\/?$/;
 const HOUR = 3600;
 async function signal(env, text) {

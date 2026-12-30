@@ -7,10 +7,11 @@
 (function(){try{
 var q=new URLSearchParams(location.search),s=(q.get('src')||q.get('utm_source')||'').toLowerCase(),p=location.pathname.replace(/\/$/,''),r='',n='',M=/^fbg-[a-z0-9]{2,20}$/;
 try{r=document.referrer?new URL(document.referrer).hostname:''}catch(e){}
-var S={fbg:'fbg',fb:'fb',ig:'ig',tt:'tt',yt:'yt',th:'th',nov:'tg',ek:'tg',tg:'tg',tgnews:'tg',tgeko:'tg',kripto:'tg',wa:'wa',bot:'bot',x:'x',bs:'bs',li:'li',pin:'pin',lichka:'dm',dm:'dm',ms:'dm',gm:'gm',gbp:'gm',cx:'kat',hf:'kat',kat:'kat',pdf:'pdf',mail:'mail',firma:'mail',etsy:'etsy'};
+var S={fbg:'fbg',fb:'fb',ig:'ig',tt:'tt',yt:'yt',th:'th',nov:'tg',ek:'tg',tg:'tg',tgnews:'tg',tgeko:'tg',kripto:'tg',wa:'wa',bot:'bot',x:'x',bs:'bs',li:'li',pin:'pin',lichka:'dm',dm:'dm',ms:'dm',gm:'gm',gbp:'gm',cx:'kat',hf:'kat',kat:'kat',pdf:'pdf',mail:'mail',firma:'mail',etsy:'etsy',push:'push'};
 var P={'/ig':'ig','/fb':'fb','/fbg':'fbg','/tt':'tt','/yt':'yt','/th':'th','/tg':'tg','/wa':'wa','/x':'x','/bs':'bs','/li':'li','/pin':'pin','/ob':'tg','/nz':'tg','/ek':'tg','/kr':'tg','/tg-ua':'tg','/ig-ua':'ig','/fb-ua':'fb','/gm':'gm','/cx':'kat','/hf':'kat'};
 function H(r){return /telegram|t\.me/.test(r)?'tg':/^mail\.|android\.gm$|outlook/.test(r)?'mail':/facebook|fb\.com|fb\.me|messenger/.test(r)?'fb':/instagram/.test(r)?'ig':/threads/.test(r)?'th':/tiktok/.test(r)?'tt':/youtube|youtu\.be/.test(r)?'yt':/whatsapp/.test(r)?'wa':/pinterest/.test(r)?'pin':/linkedin/.test(r)?'li':/^(t\.co|x\.com|twitter(\.com)?)$/.test(r)?'x':/bsky|bluesky/.test(r)?'bs':/chatgpt|openai|perplexity|claude|gemini|copilot/.test(r)?'ai':/google/.test(r)?'google':/bing|duckduckgo|yahoo|yandex|ecosia/.test(r)?'bing':/etsy/.test(r)?'etsy':/awin|tradedoubler|webgains|travelpayouts|cj\.com|addrevenue|linkshare/.test(r)?'partner':''}
 if(s){n=S[s]||(/^fbp/.test(s)?'fb':H(s)||(s.match(/^(ig|tt|yt|th|fbg|fb|pin|li|x|bs|bot|tg|wa|gm|pdf|mail)/)||[])[1]||'')}
+if(!n&&(navigator.standalone||(typeof matchMedia=='function'&&matchMedia('(display-mode: standalone)').matches)))n='app'; /* 30.12.2026: открыли со значка на телефоне */
 if(!n&&P[p])n=P[p];
 if(!n&&r&&r!=location.hostname)n=H(r)||'other';
 if(!n){var U=navigator.userAgent||'';n=/Instagram/.test(U)?'ig':/Barcelona/.test(U)?'th':/musical_ly|BytedanceWebview|TikTok/i.test(U)?'tt':/FBAN|FBAV|FB_IAB|FBIOS/.test(U)||q.get('fbclid')?'fb':/Telegram/i.test(U)?'tg':q.get('gclid')?'google':''}

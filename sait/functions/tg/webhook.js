@@ -9,6 +9,7 @@ import { toUa, uaLink } from '../../_kg/ua.js'; // 22.12.2026: украинск�
 import { SEGS, segQuestion, segAnswer, guideRows, shareRow, humanRow, RAZBOR_TEXT, HUMAN_TEXT, vnzhStatusQ, vnzhStatusA } from '../../_kg/botplus.js'; // 03.12.2026: доработка бота
 import { otelOtchet } from '../../_kg/otel.js'; // 29.12.2026: переходы на отели из постов
 import { otkryt, gaidyOtchet } from '../../_kg/gaidy.js'; // 29.12.2026: гайды на главной по кругу
+import { pushMenu, pushStep } from '../../_kg/push.js'; // 30.12.2026: уведомления на телефон
 import { MIF_ROW, mifStart, mifStep, mifOtchet } from '../../_kg/mif.js'; // 28.12.2026: игра «Правда или миф»
 // Публичный бот: выдаёт PDF-шпаргалки с сайта и запоминает людей (лиды).
 // Переменные в Cloudflare Pages: TG_TOKEN (секрет, вносит Евгений), ADMIN_USERNAME (Kalmykov_broker). Секрет вебхука выводится из токена.
@@ -48,7 +49,7 @@ const GUIDES_UA = Object.fromEntries(Object.keys(GUIDES).filter(k => GUIDES[k + 
 const freeRows = env => env.UA ? FREE_ROWS_UA : FREE_ROWS;
 const PAID_ROWS = () => Object.entries(PAID).filter(([k, p]) => p.live).map(([k, p]) => [{ text: btnText(p), callback_data: 'buy:' + k }]);
 const NEWS_ROW = [{ text: '📰 Новости Испании каждый день', url: 'https://t.me/+DF-daga43CM5MzVk' }];
-const LANG_ROW = env => [{ text: '📰 Новости', url: 'https://t.me/+DF-daga43CM5MzVk' }, env.UA ? { text: 'По-русски', callback_data: 'lang:ru' } : { text: 'Українською', callback_data: 'lang:ua' }]; // 22.12.2026: язык — в той же строке, меню не длиннее
+const LANG_ROW = env => [{ text: '📰 Новости', url: 'https://t.me/+DF-daga43CM5MzVk' }, { text: '📲 На телефон', url: SITE + '/prilozhenie/' + (env.UA ? 'ua' : '') + '?src=bot' }, env.UA ? { text: 'По-русски', callback_data: 'lang:ru' } : { text: 'Українською', callback_data: 'lang:ua' }]; // 22.12.2026: язык — в той же строке, меню не длиннее
 // 16.12.2026 (Евгений): автоподборка отелей — кнопками город, даты, люди, бюджет; бот сам ищет в LiteAPI (sait/_kg/hotels.js)
 const HOTEL_ROW = [{ text: '🏨 Подобрать отель на ваши даты', callback_data: 'hh' }];
 const SROKI_ROW = [{ text: '📅 Мои сроки: напомню заранее', callback_data: 'sr:' }];
@@ -352,12 +353,14 @@ export async function onRequestPost({ request, env }) {
         await tg(env, 'sendMessage', { chat_id: chat, text: await gaidyOtchet(env, PAID) });
       } else if (text === '/mif' && svoy(env, m.from)) {
         await tg(env, 'sendMessage', { chat_id: chat, text: await mifOtchet(env) });
+      } else if (text === '/push' && svoy(env, m.from)) {
+        await pushMenu({ tg, env, chat });
       } else if (text === '/kliki' && m.from && (m.from.username === env.ADMIN_USERNAME || OWN.includes((m.from.username || '').toLowerCase()))) {
         // 26.12.2026: клики по ссылкам по дням, живые и подозрительные отдельно
         await tg(env, 'sendMessage', { chat_id: chat, text: env.STAT_DB ? await otchet(env.STAT_DB).catch(e => 'База не ответила: ' + e.message) : 'База D1 не подключена' });
       } else if (text === '/sait' && m.from && m.from.username === env.ADMIN_USERNAME) {
         // 21.12.2026: заходы на сайт по соцсетям (/p/vis), 7 и 30 дней
-        const NM = { fb: 'Facebook', fbg: 'Группы Facebook', ig: 'Instagram', tt: 'TikTok', yt: 'YouTube', th: 'Threads', tg: 'Telegram', wa: 'WhatsApp', bot: 'Бот', x: 'X', bs: 'Bluesky', li: 'LinkedIn', pin: 'Pinterest', dm: 'Личка (ваши ссылки)', gm: 'Google-карточка', kat: 'Каталоги (Cylex, Hotfrog)', pdf: 'Наши PDF', mail: 'Письма', etsy: 'Etsy', google: 'Google', bing: 'Другие поисковики', ai: 'Нейросети', other: 'Другие сайты', direct: 'Прямые и закладки' };
+        const NM = { fb: 'Facebook', fbg: 'Группы Facebook', ig: 'Instagram', tt: 'TikTok', yt: 'YouTube', th: 'Threads', tg: 'Telegram', wa: 'WhatsApp', bot: 'Бот', x: 'X', bs: 'Bluesky', li: 'LinkedIn', pin: 'Pinterest', dm: 'Личка (ваши ссылки)', gm: 'Google-карточка', kat: 'Каталоги (Cylex, Hotfrog)', pdf: 'Наши PDF', mail: 'Письма', etsy: 'Etsy', app: 'Значок на телефоне', push: 'Уведомления на телефон', google: 'Google', bing: 'Другие поисковики', ai: 'Нейросети', other: 'Другие сайты', direct: 'Прямые и закладки' };
         const d7 = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10), d30 = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
         const w = {}, mo = {}, gr = {}, ot = {}, kp = {}, nm = {}; let cur;
         do { const l = await env.BOT_KV.list({ prefix: 'vis:', cursor: cur }); for (const k of l.keys) { const [, nt, d] = k.name.split(':'); if (d < d30) continue; const v = Number(await env.BOT_KV.get(k.name) || 0); if (/^(fb|yt|th)\/k$/.test(nt)) { const o = nt.slice(0, -2); ot[o] = (ot[o] || 0) + v; continue; } if (nt.startsWith('other/')) { nm[nt.slice(6)] = (nm[nt.slice(6)] || 0) + v; continue; } if (nt.includes('/')) { const g = nt.split('/')[1]; gr[g] = (gr[g] || 0) + v; continue; } mo[nt] = (mo[nt] || 0) + v; if (d >= d7) w[nt] = (w[nt] || 0) + v; } cur = l.list_complete ? null : l.cursor; } while (cur);
@@ -451,6 +454,8 @@ export async function onRequestPost({ request, env }) {
         else await hotelStep({ tg, env, chat: qc, from: q.from, admin, who }, data);
       } else if (data === 'mf' || data.startsWith('mf:')) {
         await mifStep({ tg, env, chat: qc, svoy: svoy(env, q.from) }, data);   // remember не зовём: он пишет в KV, а там всего 1000 записей в сутки
+      } else if (data.startsWith('pu:')) {
+        if (svoy(env, q.from)) await pushStep({ tg, env, chat: qc }, data);
       } else if (data === 'menu') {
         await sendMenu(env, qc);
       } else if (data === 'allfree') {
