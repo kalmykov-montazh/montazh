@@ -1,517 +1,113 @@
 {
- "obnovleno": "2026-12-29T21:41Z",
+ "obnovleno": "2026-12-30T07:07Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 10 свежих",
-  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "RTVE: 0 подходящих из 0 свежих",
-  "El País: 1 подходящих из 5 свежих",
-  "El Mundo: 0 подходящих из 0 свежих",
-  "20minutos: 2 подходящих из 11 свежих",
+  "EFE: 2 подходящих из 17 свежих",
+  "RTVE: 2 подходящих из 59 свежих",
+  "El País: 0 подходящих из 5 свежих",
+  "El Mundo: 0 подходящих из 2 свежих",
+  "20minutos: 2 подходящих из 25 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Feijóo quiere una coalición de gobierno con Vox y la investidura del 11 al 15 de enero - EFE - Agencia de noticias",
-   "izdaniy": 6,
-   "izdaniya": [
-    "EFE",
-    "El Mundo",
-    "El País",
-    "Europa Press",
-    "Expansión",
-    "RTVE"
-   ],
-   "pervoe": "2026-12-29T15:52Z",
-   "poslednee": "2026-12-29T20:15Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/29/6b33bbaee85ece254e8b4578.html",
-    "https://www.expansion.com/economia/politica/2026/12/29/feijoo-plantea-investidura-semana-11-enero-abrira-ronda-partidos-puerta-abierta.html",
-    "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "https://www.europapress.es/nacional/noticia-alvarez-toledo-fija-debate-investidura-feijoo-dias-12-13-enero-20261229170431.html",
-    "https://www.europapress.es/nacional/noticia-alvarez-toledo-fija-debate-investidura-feijoo-dias-12-13-enero-20261229170431.html",
-    "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
-    "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Feijóo se someterá a la investidura el 12 y 13 de enero y aboga por que Vox entre en el Gobierno",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b33bbaee85ece254e8b4578.html",
-     "vremya": "2026-12-29T15:52Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "Feijóo plantea su investidura la semana del 11 de enero y abrirá una ronda con partidos: \"La puerta está abierta\"",
-     "ssylka": "https://www.expansion.com/economia/politica/2026/12/29/feijoo-plantea-investidura-semana-11-enero-abrira-ronda-partidos-puerta-abierta.html",
-     "vremya": "2026-12-29T15:54Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | El debate de investidura de Núñez Feijóo se celebrará los días 12 y 13 de enero",
-     "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-29T15:57Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Última hora de la actualidad política, en directo | El debate de investidura de Feijóo se celebrará los días 12 y 13 de enero",
-     "ssylka": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "vremya": "2026-12-29T16:00Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Álvarez de Toledo fija el debate de investidura de Feijóo para los días 12 y 13 de enero",
-     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-fija-debate-investidura-feijoo-dias-12-13-enero-20261229170431.html",
-     "vremya": "2026-12-29T16:04Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Álvarez de Toledo convoca el debate de investidura de Feijóo para el 12 y 13 de enero",
-     "ssylka": "https://www.europapress.es/nacional/noticia-alvarez-toledo-fija-debate-investidura-feijoo-dias-12-13-enero-20261229170431.html",
-     "vremya": "2026-12-29T16:04Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Feijóo pone fecha a su investidura mientras Abascal deja en el aire el acuerdo de Gobierno",
-     "ssylka": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
-     "vremya": "2026-12-29T16:17Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Feijóo pone fecha a su investidura para el 12 y 13 de enero y mantiene su apuesta de gobernar en coalición con Vox",
-     "ssylka": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
-     "vremya": "2026-12-29T16:17Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Ronda de consultas de investidura con el rey, en directo: Feijóo se someterá a la investidura el 12 y 13 de enero - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkxLWXZNNkY1aENHVVJaQnk3ZHl3TWVfN00wZzNzNFVodjRuV2FjWmxhZXZQMDB4em93aDM0a1NZQ0RBaGZkcUI4dlBXem1FcjBXMXNiZmNOeEVybXJhNGhHTTN1bWhGSXRrQ3hFeUt2WGl1SzlwSFRlWDBmck5ZY2tCUGtEdkpkOVY0TXN0LW9VMldUQ0w5dFZocEJabThjLUdHYzZkcw?oc=5",
-     "vremya": "2026-12-29T19:57Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Feijóo quiere una coalición de gobierno con Vox y la investidura del 11 al 15 de enero - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYXRPby03UGVzOENqb3E0cGo0YjEwMFVrMGN3MTdCcWVUWlgyS09FSGJHeTlrekJSX2xJT0VfUGlzSzNua2VLT3VyN0ZueE1tVEVsc3ZmTHhEekF1VjJ5azAtVWtzdlQ4aDBOVGNtQTBvMUdBdGo3SGpOOXh4NjNSOVhUTFN1VUU?oc=5",
-     "vremya": "2026-12-29T20:15Z"
-    }
-   ]
-  },
-  {
-   "tema": "Fallece un hombre de 63 años en el incendio de una vivienda en Avilés - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "EFE"
-   ],
-   "pervoe": "2026-12-29T15:51Z",
-   "poslednee": "2026-12-29T16:21Z",
-   "ssylki": [
-    "https://www.20minutos.es/asturias/muere-un-hombre-incendio-su-vivienda-aviles_7078802_0.html",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdjF5OXliamY5Q2lMa3p0czdZYklQLWZwTl8wVGw5N1MtS2ctYk1VTU1ldF9DMThXUWE4SXhubVNseDZUa1YzdXV1OGVpeVVfY0FtWnNUMnZTOE5DUDJsaDFCRE9yRFBRdVBGN2JEZ2d6QXJxMERxQ2E3SG40a3VZVGRXRXJCNUF1cGlrb3RnTzRCWlk?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Muere un hombre de 63 años en el incendio de su vivienda en Avilés",
-     "ssylka": "https://www.20minutos.es/asturias/muere-un-hombre-incendio-su-vivienda-aviles_7078802_0.html",
-     "vremya": "2026-12-29T15:51Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Fallece un hombre de 63 años en el incendio de una vivienda en Avilés - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdjF5OXliamY5Q2lMa3p0czdZYklQLWZwTl8wVGw5N1MtS2ctYk1VTU1ldF9DMThXUWE4SXhubVNseDZUa1YzdXV1OGVpeVVfY0FtWnNUMnZTOE5DUDJsaDFCRE9yRFBRdVBGN2JEZ2d6QXJxMERxQ2E3SG40a3VZVGRXRXJCNUF1cGlrb3RnTzRCWlk?oc=5",
-     "vremya": "2026-12-29T16:21Z"
-    }
-   ]
-  },
-  {
-   "tema": "Las víctimas de la DANA despiden el año con \"mucho dolor y cada vez más rabia\" y exigen justicia",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-29T21:12Z",
-   "poslednee": "2026-12-29T21:12Z",
-   "ssylki": [
-    "https://www.20minutos.es/comunidad-valenciana/valencia/las-victimas-dana-despiden-ano-con-mucho-dolor-cada-vez-mas-rabia-exigen-justicia-lucha-continua_7078901_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Las víctimas de la DANA despiden el año con \"mucho dolor y cada vez más rabia\" y exigen justicia",
-     "ssylka": "https://www.20minutos.es/comunidad-valenciana/valencia/las-victimas-dana-despiden-ano-con-mucho-dolor-cada-vez-mas-rabia-exigen-justicia-lucha-continua_7078901_0.html",
-     "vremya": "2026-12-29T21:12Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno cubano aumenta la vigilancia domiciliaria y las detenciones de activistas y opositores tras el ataque de Estados Unidos",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-29T20:32Z",
-   "poslednee": "2026-12-29T20:32Z",
-   "ssylki": [
-    "https://elpais.com/america/2026-12-29/el-gobierno-cubano-aumenta-la-vigilancia-domiciliaria-y-las-detenciones-de-activistas-y-opositores-tras-el-ataque-de-estados-unidos.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Gobierno cubano aumenta la vigilancia domiciliaria y las detenciones de activistas y opositores tras el ataque de Estados Unidos",
-     "ssylka": "https://elpais.com/america/2026-12-29/el-gobierno-cubano-aumenta-la-vigilancia-domiciliaria-y-las-detenciones-de-activistas-y-opositores-tras-el-ataque-de-estados-unidos.html",
-     "vremya": "2026-12-29T20:32Z"
-    }
-   ]
-  },
-  {
-   "tema": "Marta Peñate responde a las críticas por opinar sobre la vivienda: \"¿No puedo decir nada porque tengo dinero?\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-29T20:29Z",
-   "poslednee": "2026-12-29T20:29Z",
-   "ssylki": [
-    "https://www.20minutos.es/gente/marta-penate-responde-las-criticas-por-opinar-sobre-precio-vivienda-no-me-puedo-quejar-porque-tengo-dinero_7078895_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Marta Peñate responde a las críticas por opinar sobre la vivienda: \"¿No puedo decir nada porque tengo dinero?\"",
-     "ssylka": "https://www.20minutos.es/gente/marta-penate-responde-las-criticas-por-opinar-sobre-precio-vivienda-no-me-puedo-quejar-porque-tengo-dinero_7078895_0.html",
-     "vremya": "2026-12-29T20:29Z"
-    }
-   ]
-  },
-  {
-   "tema": "Cuba niega tener armas para atacar a EE.UU. ante la ONU en medio de condenas al ataque contra la isla - EFE - Agencia de noticias",
+   "tema": "Rusia derriba 69 drones ucranianos sobre seis regiones y los mares Negro y Azov - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-29T17:34Z",
-   "poslednee": "2026-12-29T19:45Z",
+   "pervoe": "2026-12-30T06:59Z",
+   "poslednee": "2026-12-30T06:59Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVE9vT1RNaWxBdVk3M0dhNWxzNTRJb1ZmWkpoWUs1cEk2QUZ5bnNZNWY1djdGUlpDdmtFY1JxU0ZSMnJRMFdUQUhEdl9mYTZkZVJ5dy1pamNLOUdUUmlwckl5R3V6UjBsazNBcTBsNmxnWmNUbXhqc0FuTzdXdF9wRURRd0tjRGdLeGVGZjQ0ZjdvZw?oc=5",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeUV2NTNlMXdGOGtIejg3cVkyYTNac3JRcWo1Qnhpa282N20zYWNxbDlpUmJZYTZ1cWVUYXk1S3VfQ2tWTUFWRXVnRGhFbzRaVzhyY201WmNZeUZPaW5iWlVxcGNQQ3E2d2hhY1VIVTE5dFhLNVJ6aHR4Vm52dHcyWmZCY2Uxdw?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNnpyQ1JZanR1TUllZkVnVkNZN2ltbDBwbnI4ZlFhLXpqdTIyWU1OWEpXclRfYWw4MmswLU1TVzkxR3Rndk41TVAzMUd0b0xwVVBZb2I1RVFQam5GZUdfTXNtMTNabXZrNXdyVDhvZk82ZktqZ0dNek1ERmoyUDZrMWY0bXlQeWM?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNnpyQ1JZanR1TUllZkVnVkNZN2ltbDBwbnI4ZlFhLXpqdTIyWU1OWEpXclRfYWw4MmswLU1TVzkxR3Rndk41TVAzMUd0b0xwVVBZb2I1RVFQam5GZUdfTXNtMTNabXZrNXdyVDhvZk82ZktqZ0dNek1ERmoyUDZrMWY0bXlQeWM?oc=5"
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBJb3NSVWlnVGZxY253QVZPSzU3al80VEJYODV5QjBrbXFOY2tOOEEtdkVrVE42WXE0bk5PcmhrWmwwWVljUG9yNUhLdEZkOF81d2J2V2laOG1rZjZGaS1uOVVWNXFPZmVXaFNHTmtIaGhpdw?oc=5"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "Armengol traslada al rey que no apoyará un gobierno «retrógrado» - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVE9vT1RNaWxBdVk3M0dhNWxzNTRJb1ZmWkpoWUs1cEk2QUZ5bnNZNWY1djdGUlpDdmtFY1JxU0ZSMnJRMFdUQUhEdl9mYTZkZVJ5dy1pamNLOUdUUmlwckl5R3V6UjBsazNBcTBsNmxnWmNUbXhqc0FuTzdXdF9wRURRd0tjRGdLeGVGZjQ0ZjdvZw?oc=5",
-     "vremya": "2026-12-29T17:34Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Cuba manda al Gobierno colombiano \"al basurero de la historia\" tras justificar el ataque de EE.UU. - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeUV2NTNlMXdGOGtIejg3cVkyYTNac3JRcWo1Qnhpa282N20zYWNxbDlpUmJZYTZ1cWVUYXk1S3VfQ2tWTUFWRXVnRGhFbzRaVzhyY201WmNZeUZPaW5iWlVxcGNQQ3E2d2hhY1VIVTE5dFhLNVJ6aHR4Vm52dHcyWmZCY2Uxdw?oc=5",
-     "vremya": "2026-12-29T17:42Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Cuba niega tener armas para atacar EE.UU. ante la ONU en medio de condenas al ataque contra la isla - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNnpyQ1JZanR1TUllZkVnVkNZN2ltbDBwbnI4ZlFhLXpqdTIyWU1OWEpXclRfYWw4MmswLU1TVzkxR3Rndk41TVAzMUd0b0xwVVBZb2I1RVFQam5GZUdfTXNtMTNabXZrNXdyVDhvZk82ZktqZ0dNek1ERmoyUDZrMWY0bXlQeWM?oc=5",
-     "vremya": "2026-12-29T18:52Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Cuba niega tener armas para atacar a EE.UU. ante la ONU en medio de condenas al ataque contra la isla - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNnpyQ1JZanR1TUllZkVnVkNZN2ltbDBwbnI4ZlFhLXpqdTIyWU1OWEpXclRfYWw4MmswLU1TVzkxR3Rndk41TVAzMUd0b0xwVVBZb2I1RVFQam5GZUdfTXNtMTNabXZrNXdyVDhvZk82ZktqZ0dNek1ERmoyUDZrMWY0bXlQeWM?oc=5",
-     "vremya": "2026-12-29T19:45Z"
+     "zagolovok": "Rusia derriba 69 drones ucranianos sobre seis regiones y los mares Negro y Azov - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJb3NSVWlnVGZxY253QVZPSzU3al80VEJYODV5QjBrbXFOY2tOOEEtdkVrVE42WXE0bk5PcmhrWmwwWVljUG9yNUhLdEZkOF81d2J2V2laOG1rZjZGaS1uOVVWNXFPZmVXaFNHTmtIaGhpdw?oc=5",
+     "vremya": "2026-12-30T06:59Z"
     }
    ]
   },
   {
-   "tema": "Bildu dice que le \"llena de orgullo y satisfacción\" que Feijóo les excluya de los contactos previos a la investidura",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-29T19:01Z",
-   "poslednee": "2026-12-29T19:01Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-bildu-dice-le-llena-orgullo-satisfaccion-feijoo-les-excluya-contactos-previos-investidura-20261229200125.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Bildu dice que le \"llena de orgullo y satisfacción\" que Feijóo les excluya de los contactos previos a la investidura",
-     "ssylka": "https://www.europapress.es/nacional/noticia-bildu-dice-le-llena-orgullo-satisfaccion-feijoo-les-excluya-contactos-previos-investidura-20261229200125.html",
-     "vremya": "2026-12-29T19:01Z"
-    }
-   ]
-  },
-  {
-   "tema": "Comprobar Bonoloto: resultados de hoy, martes 29 de diciembre de 2026",
+   "tema": "El año en el que la crisis de la vivienda estalló en las calles: precios récord, hipotecas más caras y frenazo en las compras",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
    ],
-   "pervoe": "2026-12-29T19:00Z",
-   "poslednee": "2026-12-29T19:00Z",
+   "pervoe": "2026-12-30T06:31Z",
+   "poslednee": "2026-12-30T06:31Z",
    "ssylki": [
-    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-martes-29-diciembre-2026_7078876_0.html"
+    "https://www.20minutos.es/nacional/ano-que-crisis-vivienda-estallo-las-calles-precios-record-hipotecas-mas-caras-frenazo-las-compras_7074989_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
-     "zagolovok": "Comprobar Bonoloto: resultados de hoy, martes 29 de diciembre de 2026",
-     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-martes-29-diciembre-2026_7078876_0.html",
-     "vremya": "2026-12-29T19:00Z"
+     "zagolovok": "El año en el que la crisis de la vivienda estalló en las calles: precios récord, hipotecas más caras y frenazo en las compras",
+     "ssylka": "https://www.20minutos.es/nacional/ano-que-crisis-vivienda-estallo-las-calles-precios-record-hipotecas-mas-caras-frenazo-las-compras_7074989_0.html",
+     "vremya": "2026-12-30T06:31Z"
     }
    ]
   },
   {
-   "tema": "El nuevo Congreso de EE UU cita a Zuckerberg, Musk, Altman, Amodei y Pichai para abordar la seguridad de la IA",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-29T18:41Z",
-   "poslednee": "2026-12-29T18:41Z",
-   "ssylki": [
-    "https://elpais.com/us/2026-12-29/el-nuevo-congreso-de-ee-uu-cita-a-zuckerberg-musk-altman-amodei-y-pichai-para-abordar-la-seguridad-de-la-ia.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El nuevo Congreso de EE UU cita a Zuckerberg, Musk, Altman, Amodei y Pichai para abordar la seguridad de la IA",
-     "ssylka": "https://elpais.com/us/2026-12-29/el-nuevo-congreso-de-ee-uu-cita-a-zuckerberg-musk-altman-amodei-y-pichai-para-abordar-la-seguridad-de-la-ia.html",
-     "vremya": "2026-12-29T18:41Z"
-    }
-   ]
-  },
-  {
-   "tema": "Resultados Elecciones Generales 2016 al Congreso en Málaga-Oeste - RTVE.es - RTVE.es",
+   "tema": "La futura investidura de Feijóo obliga a despejar la incógnita del papel de Vox: así pactaron los Gobiernos autonómicos - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-29T17:41Z",
-   "poslednee": "2026-12-29T18:31Z",
+   "pervoe": "2026-12-30T06:03Z",
+   "poslednee": "2026-12-30T06:03Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaTVwYkxaVWxWMnlaV2VfWUdJdnNTUlEwRTRkbGlmVU1BbEt1dmJ2TWtjcllsVEVhVDJ5aW10cEt1N09od242RUtDTV95Q3FoRVMxbkJMRzZmdmd4UExxNEpBMmZDeVE2cTFSS3J4NlhZQ3BvV0NWUG9XQ0E3UjVBOE5tQ2Y5eEZBQTBVZw?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWHAwb051ajVPaXZQeGxBXzZDYkNqWUZfWjlIdm1zczhWemZDREFCSFlmU19KZHo0QVUwYzNfYmduVG02NW5sZ0hQRmt2QlJMSk93Rl85eTdXOUQxM3NVME4xRWN2cWVoYXRuYnBrSjBXQ0NsQ0gtelIzWTJUZS1LWFdyM3BaNHd3TGdFS05HSWplRTNKdDNN?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR3lxVVBQa3hKb1hWVzF2dkJIdVN4eGtOeVdYczJvLWlTVlA0RXMydkFXOWctc3VscGh2cGxyZUM1SDZPV3U2NWZOVGhJYnI2azdWZ3NiMENHeWdsbjQxSVJrbG9aUE1Pa18xd04yWEg2S1FCZXhnbER3ZHpjd1B3a3F4M1NKYU45eUxRaW1hZVJIU3lEZnphZnBoNjJaNVlrWFdvYQ?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZmZ4b1NScW9ZMFRFUW9PWVdfcHlCVFN4NVZpWnJIWGd0MU1UT3YtMVA0OGU0WnpjT3dnaEotUVQ0WDdJbmlocU4wWWZQWGR2N0s1SnlpdVY2MXhKZXY2M0dULVAwb0NfU0dCZ1BHV3F3aWE2UkhHdUdyOHk0VGVKV2prYUJUbjdObFE5bA?oc=5"
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTjFTMzZOdEFCY0VmaFZNWXBiS0dLVmFZY3p1MVUwNG5aeXViZS02Y1JqZnQyQjB1S1lyZDN6bGV0N3VNeTdscHVqOHh6Q0Z1VDlwRGlicmFBTlRIQWNjRmh6Um1GU202Z19DX3lYbm1MMGhmTW1DMU1kbjhhc0dQVUQ3LUVFNTB2OHVPYWp4dXJHeVVjSDdEc29HVkFldW9XZHVLTTJJY0h5YTBpb0J1Znl6LUdxaVcxWVQ1U1RFUkk0emhJ?oc=5"
    ],
    "zametki": [
     {
      "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Barr.Zona Norte - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaTVwYkxaVWxWMnlaV2VfWUdJdnNTUlEwRTRkbGlmVU1BbEt1dmJ2TWtjcllsVEVhVDJ5aW10cEt1N09od242RUtDTV95Q3FoRVMxbkJMRzZmdmd4UExxNEpBMmZDeVE2cTFSS3J4NlhZQ3BvV0NWUG9XQ0E3UjVBOE5tQ2Y5eEZBQTBVZw?oc=5",
-     "vremya": "2026-12-29T17:41Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Centro - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWHAwb051ajVPaXZQeGxBXzZDYkNqWUZfWjlIdm1zczhWemZDREFCSFlmU19KZHo0QVUwYzNfYmduVG02NW5sZ0hQRmt2QlJMSk93Rl85eTdXOUQxM3NVME4xRWN2cWVoYXRuYnBrSjBXQ0NsQ0gtelIzWTJUZS1LWFdyM3BaNHd3TGdFS05HSWplRTNKdDNN?oc=5",
-     "vremya": "2026-12-29T17:44Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Retiro - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR3lxVVBQa3hKb1hWVzF2dkJIdVN4eGtOeVdYczJvLWlTVlA0RXMydkFXOWctc3VscGh2cGxyZUM1SDZPV3U2NWZOVGhJYnI2azdWZ3NiMENHeWdsbjQxSVJrbG9aUE1Pa18xd04yWEg2S1FCZXhnbER3ZHpjd1B3a3F4M1NKYU45eUxRaW1hZVJIU3lEZnphZnBoNjJaNVlrWFdvYQ?oc=5",
-     "vremya": "2026-12-29T17:48Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Málaga-Oeste - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZmZ4b1NScW9ZMFRFUW9PWVdfcHlCVFN4NVZpWnJIWGd0MU1UT3YtMVA0OGU0WnpjT3dnaEotUVQ0WDdJbmlocU4wWWZQWGR2N0s1SnlpdVY2MXhKZXY2M0dULVAwb0NfU0dCZ1BHV3F3aWE2UkhHdUdyOHk0VGVKV2prYUJUbjdObFE5bA?oc=5",
-     "vremya": "2026-12-29T18:31Z"
+     "zagolovok": "La futura investidura de Feijóo obliga a despejar la incógnita del papel de Vox: así pactaron los Gobiernos autonómicos - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTjFTMzZOdEFCY0VmaFZNWXBiS0dLVmFZY3p1MVUwNG5aeXViZS02Y1JqZnQyQjB1S1lyZDN6bGV0N3VNeTdscHVqOHh6Q0Z1VDlwRGlicmFBTlRIQWNjRmh6Um1GU202Z19DX3lYbm1MMGhmTW1DMU1kbjhhc0dQVUQ3LUVFNTB2OHVPYWp4dXJHeVVjSDdEc29HVkFldW9XZHVLTTJJY0h5YTBpb0J1Znl6LUdxaVcxWVQ1U1RFUkk0emhJ?oc=5",
+     "vremya": "2026-12-30T06:03Z"
     }
    ]
   },
   {
-   "tema": "Una mujer mata en una vivienda a su madre de 66 años en Bollullos Par del Condado (Huelva) y lo grita en plena calle",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-29T18:29Z",
-   "poslednee": "2026-12-29T18:29Z",
-   "ssylki": [
-    "https://www.elmundo.es/andalucia/2026/12/29/6b33f2ece4d4d8320c8b45bb.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Una mujer mata en una vivienda a su madre de 66 años en Bollullos Par del Condado (Huelva) y lo grita en plena calle",
-     "ssylka": "https://www.elmundo.es/andalucia/2026/12/29/6b33f2ece4d4d8320c8b45bb.html",
-     "vremya": "2026-12-29T18:29Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PSOE prevé que sea Patxi López quien interrogue a Feijóo en las sesiones de control del Congreso",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-29T17:54Z",
-   "poslednee": "2026-12-29T17:54Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-psoe-preve-sea-patxi-lopez-quien-interrogue-feijoo-sesiones-control-congreso-20261229185422.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El PSOE prevé que sea Patxi López quien interrogue a Feijóo en las sesiones de control del Congreso",
-     "ssylka": "https://www.europapress.es/nacional/noticia-psoe-preve-sea-patxi-lopez-quien-interrogue-feijoo-sesiones-control-congreso-20261229185422.html",
-     "vremya": "2026-12-29T17:54Z"
-    }
-   ]
-  },
-  {
-   "tema": "La polémica marca el Concierto de Año Nuevo por el boicot ucraniano al maestro ruso Sójiev",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-29T17:23Z",
-   "poslednee": "2026-12-29T17:23Z",
-   "ssylki": [
-    "https://www.elmundo.es/cultura/2026/12/29/6b33ec8ce9cf4af23f8b45a8.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La polémica marca el Concierto de Año Nuevo por el boicot ucraniano al maestro ruso Sójiev",
-     "ssylka": "https://www.elmundo.es/cultura/2026/12/29/6b33ec8ce9cf4af23f8b45a8.html",
-     "vremya": "2026-12-29T17:23Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Agencia Tributaria reconoce nuevos accesos no autorizados a datos de los contribuyentes 10 días después de la primera alerta",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-29T17:17Z",
-   "poslednee": "2026-12-29T17:17Z",
-   "ssylki": [
-    "https://elpais.com/economia/2026-12-29/la-agencia-tributaria-reconoce-nuevos-accesos-no-autorizados-a-datos-de-los-contribuyentes-10-dias-despues-de-la-primera-alerta.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "La Agencia Tributaria reconoce nuevos accesos no autorizados a datos de los contribuyentes 10 días después de la primera alerta",
-     "ssylka": "https://elpais.com/economia/2026-12-29/la-agencia-tributaria-reconoce-nuevos-accesos-no-autorizados-a-datos-de-los-contribuyentes-10-dias-despues-de-la-primera-alerta.html",
-     "vremya": "2026-12-29T17:17Z"
-    }
-   ]
-  },
-  {
-   "tema": "Detenido en Sevilla un tuitero acusado de alertar agresiones a extranjeros y musulmanes: “Las calles llenas de moros y africanos criminales”",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-29T16:41Z",
-   "poslednee": "2026-12-29T16:41Z",
-   "ssylki": [
-    "https://elpais.com/espana/2026-12-29/detenido-en-sevilla-un-tuitero-que-alentaba-agredir-a-extranjeros-y-musulmanes-las-calles-llenas-de-moros-y-africanos-criminales.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Detenido en Sevilla un tuitero acusado de alertar agresiones a extranjeros y musulmanes: “Las calles llenas de moros y africanos criminales”",
-     "ssylka": "https://elpais.com/espana/2026-12-29/detenido-en-sevilla-un-tuitero-que-alentaba-agredir-a-extranjeros-y-musulmanes-las-calles-llenas-de-moros-y-africanos-criminales.html",
-     "vremya": "2026-12-29T16:41Z"
-    }
-   ]
-  },
-  {
-   "tema": "Elena Bastidas se incorpora al séptimo Gobierno de la Generalitat Valenciana en tres años y medio",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-29T16:20Z",
-   "poslednee": "2026-12-29T16:20Z",
-   "ssylki": [
-    "https://elpais.com/espana/comunidad-valenciana/2026-12-29/elena-bastidas-se-incorpora-al-septimo-gobierno-de-la-generalitat-valenciana-en-tres-anos-y-medio.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Elena Bastidas se incorpora al séptimo Gobierno de la Generalitat Valenciana en tres años y medio",
-     "ssylka": "https://elpais.com/espana/comunidad-valenciana/2026-12-29/elena-bastidas-se-incorpora-al-septimo-gobierno-de-la-generalitat-valenciana-en-tres-anos-y-medio.html",
-     "vremya": "2026-12-29T16:20Z"
-    }
-   ]
-  },
-  {
-   "tema": "El incremento del precio de la vivienda se modera en Asturias al 4,9 % interanual, según Tinsa - EFE - Agencia de noticias",
+   "tema": "EE.UU. emite una alerta de seguridad para sus ciudadanos en Cuba y nuevas restricciones de viaje - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-29T16:05Z",
-   "poslednee": "2026-12-29T16:10Z",
+   "pervoe": "2026-12-30T05:38Z",
+   "poslednee": "2026-12-30T05:38Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMjlZeUdvY3B3UEU3R1F0S0VUalFwZUVyNS00NWYyTGpieHBRVXhWZ0kzZFQwMEV4cTUxVXNJUGdoUHVhOTEtaXV6OWpFTndJeXZPWTRUellvNVNMWElyUDNWN1dCUW44S3RsTVRZMVNndU9XUk8ybHZkY1c3bmRjZTlaUVFkVGtUTExPb2xFYzA?oc=5",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOWVlbXFaVlpQTE9sWTRjb0RXZFc5dGRQUGo2Y1EtMVFvWm8tUUQtanJZZHdzRnVaWThtSW5DWjlvODNGMnN2V1NUNVotbmdyNHZwQVBGQ1NBcGtDSlQ2M1VndWxjZjJtbVBaSnBtRVZ0Qlhta09meVhxa2lDWl83RFZfVU4yQUdiY2VKM0NOLU1hdTlISW42MEVn?oc=5"
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wd1FTYzdNa1pKN0dKUHNkOWJiU1BaeUNsbnJjRXZLTUdPN09sbVN3VTI4NW9Xc3VjMUNPdEo5NS1INW1aOVpwZmNneXp5VkFXMUVOZXlpZ3JkLW01TGppNlpoNVZWM0VHMnUxenZNYjQ0QlNC?oc=5"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "Zapico dice que Canteli «se equivoca» porque el mercado de vivienda «no se regula solo» - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMjlZeUdvY3B3UEU3R1F0S0VUalFwZUVyNS00NWYyTGpieHBRVXhWZ0kzZFQwMEV4cTUxVXNJUGdoUHVhOTEtaXV6OWpFTndJeXZPWTRUellvNVNMWElyUDNWN1dCUW44S3RsTVRZMVNndU9XUk8ybHZkY1c3bmRjZTlaUVFkVGtUTExPb2xFYzA?oc=5",
-     "vremya": "2026-12-29T16:05Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El incremento del precio de la vivienda se modera en Asturias al 4,9 % interanual, según Tinsa - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOWVlbXFaVlpQTE9sWTRjb0RXZFc5dGRQUGo2Y1EtMVFvWm8tUUQtanJZZHdzRnVaWThtSW5DWjlvODNGMnN2V1NUNVotbmdyNHZwQVBGQ1NBcGtDSlQ2M1VndWxjZjJtbVBaSnBtRVZ0Qlhta09meVhxa2lDWl83RFZfVU4yQUdiY2VKM0NOLU1hdTlISW42MEVn?oc=5",
-     "vremya": "2026-12-29T16:10Z"
+     "zagolovok": "EE.UU. emite una alerta de seguridad para sus ciudadanos en Cuba y nuevas restricciones de viaje - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wd1FTYzdNa1pKN0dKUHNkOWJiU1BaeUNsbnJjRXZLTUdPN09sbVN3VTI4NW9Xc3VjMUNPdEo5NS1INW1aOVpwZmNneXp5VkFXMUVOZXlpZ3JkLW01TGppNlpoNVZWM0VHMnUxenZNYjQ0QlNC?oc=5",
+     "vremya": "2026-12-30T05:38Z"
     }
    ]
   },
   {
-   "tema": "Las matriculaciones se paralizan por el 'hackeo' a la DGT en pleno cierre de año y dejan en el aire las ayudas",
+   "tema": "Resultados Elecciones Generales 2016 al Congreso en San José - RTVE.es - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
-    "20minutos"
+    "RTVE"
    ],
-   "pervoe": "2026-12-29T15:58Z",
-   "poslednee": "2026-12-29T15:58Z",
+   "pervoe": "2026-12-30T05:07Z",
+   "poslednee": "2026-12-30T05:07Z",
    "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/matriculaciones-paralizan-ciberataque-dgt-aire-ayudas_7078793_0.html"
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzMtZGpNbTBnc2RhZkRQaUJVUHNJbW1UcFl0MjlhUGNFN3RYWWhldGd3WjNoT3BpV1prc0VCY0hjZ2FOanZwTUlCcHd2aGM0YWNGRktxRkZkT3ZJSWtjZFFEakg1VGZ3eXFsZWxPQWlFaVJIbmUzT0xXbWdEUWJYZTA3R1RiWGEwVUFvZUhpMnRfZw?oc=5"
    ],
    "zametki": [
     {
-     "izd": "20minutos",
-     "zagolovok": "Las matriculaciones se paralizan por el 'hackeo' a la DGT en pleno cierre de año y dejan en el aire las ayudas",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/matriculaciones-paralizan-ciberataque-dgt-aire-ayudas_7078793_0.html",
-     "vremya": "2026-12-29T15:58Z"
-    }
-   ]
-  },
-  {
-   "tema": "Un alcalde gallego se ofrece a viajar a Cuba para ayudar tras el \"atentado\": \"Llegó esta mala bestia que es Trump\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-29T15:48Z",
-   "poslednee": "2026-12-29T15:48Z",
-   "ssylki": [
-    "https://www.20minutos.es/galicia/coruna/alcalde-oleiros-se-ofrece-viajar-cuba-para-ayudar-tras-atentado-terrorista-eeuu-llego-esta-mala-bestia-que-es-trump_7078792_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Un alcalde gallego se ofrece a viajar a Cuba para ayudar tras el \"atentado\": \"Llegó esta mala bestia que es Trump\"",
-     "ssylka": "https://www.20minutos.es/galicia/coruna/alcalde-oleiros-se-ofrece-viajar-cuba-para-ayudar-tras-atentado-terrorista-eeuu-llego-esta-mala-bestia-que-es-trump_7078792_0.html",
-     "vremya": "2026-12-29T15:48Z"
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en San José - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzMtZGpNbTBnc2RhZkRQaUJVUHNJbW1UcFl0MjlhUGNFN3RYWWhldGd3WjNoT3BpV1prc0VCY0hjZ2FOanZwTUlCcHd2aGM0YWNGRktxRkZkT3ZJSWtjZFFEakg1VGZ3eXFsZWxPQWlFaVJIbmUzT0xXbWdEUWJYZTA3R1RiWGEwVUFvZUhpMnRfZw?oc=5",
+     "vremya": "2026-12-30T05:07Z"
     }
    ]
   }
