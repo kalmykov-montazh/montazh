@@ -366,7 +366,7 @@ export function storisSet(request) {
 function netOf(src) {
   if (/^fbp/.test(src)) return 'fb';
   const st = /^(ig|fb)(?:s\d+|stories|kanal)$/.exec(src); if (st) return st[1]; // 23.12.2026: сторис и каналы «Третий раз с нуля»
-  return { nov: 'tg', ek: 'tg', tgnews: 'tg', tgeko: 'tg', tg: 'tg', fb: 'fb', fbg: 'fb', yt: 'yt', ig: 'ig', tt: 'tt', th: 'th' }[src];
+  return { nov: 'tg', ek: 'tg', tgnews: 'tg', tgeko: 'tg', tg: 'tg', fb: 'fb', fbg: 'fb', yt: 'yt', ig: 'ig', tt: 'tt', th: 'th', fbk: 'fb', ytk: 'yt', thk: 'th' }[src]; // …k — наш ответ под комментарием (30.12.2026)
 }
 // 18.12.2026 («метка у каждого поста» — да Евгения): метка едет дальше, к партнёру и в заявку, чтобы видеть, какой пост дал продажу.
 // Наши формы — ?src=; Awin и Webgains — clickref; Tradedoubler — epi; CJ — sid. Где параметр сети не подтверждён (Addrevenue, DiscoverCars), ссылку не трогаем
@@ -386,7 +386,8 @@ function amazonTag(src) {
   if (/^fbp/.test(src)) return 'kalmykovfb-21';   // 18.12.2026: метки постов Facebook
   const m = { fb: 'kalmykovfb', fbg: 'kalmykovfbg', yt: 'kalmykovyt', ig: 'kalmykovig', tt: 'kalmykovtt', th: 'kalmykovth',
     nov: 'kalmykovtgn', tgnews: 'kalmykovtgn', ek: 'kalmykovtge', tgeko: 'kalmykovtge', bot: 'kalmykovbot', wa: 'kalmykovbot' };
-  if (m[src]) return m[src] + '-21';
+  const s = src.replace(/^(fb|yt|th)k$/, '$1'); // 30.12.2026: ответы под комментариями
+  if (m[s]) return m[s] + '-21';
   if (/^(home|katalog|sait|site|web|statya|polezno|blog|pokupki|compras|shopping|novosti|news)/.test(src)) return 'kalmykovweb-21';
   return 'kalmykovgroup-21';
 }

@@ -12,7 +12,7 @@ export const GRUPPY = Object.setPrototypeOf({
   newval: 'New in Valencia', britval: 'Brits in Valencia', expfor: 'Expats & Foreigners in Spain', movesp: 'Moving to Spain', moveuk: 'Moving to Spain from UK', amermov4: 'Americans moving to Spain (4k)', amermov31: 'Americans Moving To Spain (31k)',
   britmov: 'British moving to Spain', expjobs: 'Expats, jobs and services in Madrid', expand: 'Expats and Internationals in Andalusia', expali27: 'Expats Foreigners Valencia Alicante (27k)', expali18: 'Expats Living in Spain Alicante', expalm: 'Expats in Almeria', madexp: 'Madrid expats',
 }, null);
-const SETI = Object.setPrototypeOf({ fbg: 'группы Facebook', fbgroup: 'группы Facebook (общая метка до 29.12)', fb: 'Facebook', ig: 'Instagram', tt: 'TikTok', yt: 'YouTube', th: 'Threads', tg: 'Telegram', nov: 'Telegram, новости', ek: 'Telegram, экономика', wa: 'WhatsApp',
+const SETI = Object.setPrototypeOf({ fbg: 'группы Facebook', fbgroup: 'группы Facebook (общая метка до 29.12)', fb: 'Facebook', fbk: 'Facebook, ответ под комментарием', ytk: 'YouTube, ответ под комментарием', thk: 'Threads, ответ под комментарием', ig: 'Instagram', tt: 'TikTok', yt: 'YouTube', th: 'Threads', tg: 'Telegram', nov: 'Telegram, новости', ek: 'Telegram, экономика', wa: 'WhatsApp',
   bot: 'бот', x: 'X', bs: 'Bluesky', li: 'LinkedIn', pin: 'Pinterest', dm: 'личка', google: 'Google', bing: 'другой поисковик', ai: 'нейросеть', other: 'другой сайт', partner: 'сайт партнёра', direct: 'прямой заход, источник не виден', quora: 'Quora' }, null);
 export const gruppaImya = kod => GRUPPY[kod] ? `группа Facebook «${GRUPPY[kod]}»` : `группа Facebook с меткой ${kod}`;
 export function otkuda(ref) {

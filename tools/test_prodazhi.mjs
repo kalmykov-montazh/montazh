@@ -12,6 +12,13 @@ let b = brauzer(st + '?src=fbg-nacion&fbclid=1', 'https://m.facebook.com/'); ok(
 b = brauzer('https://kalmykovgroup.com/es/', st, b.store); ok(b.id === 'web__fbg-nacion__es' && !b.sent.length, 'метка потерялась при переходе по сайту: ' + b.id);
 ok(brauzer(st, 'https://www.google.com/').id === 'web__google__examen-ccse-2027-como-aprobar', 'Google'); ok(brauzer(st, '').id === 'web__direct__examen-ccse-2027-como-aprobar', 'прямой заход');
 ok(brauzer(st + '?src=fbgroup', '').sent[0] === '/p/vis?n=fbg', 'старая метка групп'); ok(brauzer(st, '', { kg_pin: 'v1' }).id === null, 'метку Pinterest ставит pin.js');
+// 30.12.2026: ссылка в нашем ответе под комментарием — своя сеть плюс отдельная строка
+for (const o of ['fb', 'yt', 'th']) ok(brauzer(st + `?src=${o}k`, '').sent[0] === `/p/vis?n=${o}&k=1`, 'метка ответа под комментарием ' + o);
+ok(brauzer(st + '?src=fb', '').sent[0] === '/p/vis?n=fb', 'обычная метка fb');
+{ const zap = new Map(), kv = { get: async k => zap.get(k) ?? null, put: async (k, v) => { zap.set(k, v); }, list: async () => ({ keys: [], list_complete: true }) }, zhd = [];
+  const { onRequest } = await import(D + '/functions/p/vis.js');
+  await onRequest({ request: new Request('https://kalmykovgroup.com/p/vis?n=fb&k=1', { method: 'POST', headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/159.0 Safari/537.36', 'Accept-Language': 'ru', 'Sec-Fetch-Mode': 'no-cors', 'CF-Connecting-IP': '203.0.113.9', Referer: st } }), env: { BOT_KV: kv }, waitUntil: p => zhd.push(p) });
+  await Promise.all(zhd); const k = [...zap.keys()].filter(x => x.startsWith('vis:')).map(x => x.slice(0, -11)).sort().join(); ok(k === 'vis:fb,vis:fb/k', 'счётчик ответа под комментарием: ' + k); }
 // 2. Метка → слова для Евгения
 const { otkuda } = await import(D + '/_kg/otkuda.js');
 ok(/nacionalidad española por residencia \(49k\)», страница examen-ccse/.test(otkuda('web__fbg-nacion__examen-ccse-2027-como-aprobar')), 'имя группы: ' + otkuda('web__fbg-nacion__x'));

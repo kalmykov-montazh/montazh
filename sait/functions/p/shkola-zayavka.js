@@ -45,7 +45,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   const goal = GOALS.includes(d.goal) ? d.goal : '';
   const note = String(d.note || '').replace(/\r/g, '').trim().slice(0, 1000);
   const src = String(d.src || 'site').replace(/[^a-z0-9]/gi, '').slice(0, 20) || 'site';
-  const SRC = { site: 'сайт', main: 'главная сайта', tg: 'Telegram', tgnews: 'Telegram — новости', tgeko: 'Telegram — экономика', tgmlm: 'Telegram — «Третий раз с нуля»', bot: 'бот @kalmykov_spain_bot', fb: 'Facebook', fbg: 'Facebook — группы', ig: 'Instagram', igdm: 'Instagram — личка', tt: 'TikTok', yt: 'YouTube', th: 'Threads', wa: 'WhatsApp', ms: 'Messenger', dm: 'личка' };
+  const SRC = { site: 'сайт', main: 'главная сайта', tg: 'Telegram', tgnews: 'Telegram — новости', tgeko: 'Telegram — экономика', tgmlm: 'Telegram — «Третий раз с нуля»', bot: 'бот @kalmykov_spain_bot', fb: 'Facebook', fbg: 'Facebook — группы', fbk: 'Facebook — ответ под комментарием', ytk: 'YouTube — ответ под комментарием', thk: 'Threads — ответ под комментарием', ig: 'Instagram', igdm: 'Instagram — личка', tt: 'TikTok', yt: 'YouTube', th: 'Threads', wa: 'WhatsApp', ms: 'Messenger', dm: 'личка' };
   const srcName = (SRC[src.toLowerCase()] || src) + (SRC[src.toLowerCase()] ? ' (' + src + ')' : '');
   const okMail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail);
   const okPhone = phone.replace(/\D/g, '').length >= 8;
