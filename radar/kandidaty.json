@@ -2,9 +2,9 @@
  "obnovleno": "2026-12-30T15:13Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 18 свежих",
-  "RTVE: 2 подходящих из 80 свежих",
-  "El País: 2 подходящих из 7 свежих",
+  "EFE: 2 подходящих из 17 свежих",
+  "RTVE: 4 подходящих из 95 свежих",
+  "El País: 2 подходящих из 8 свежих",
   "El Mundo: 2 подходящих из 9 свежих",
   "20minutos: 2 подходящих из 13 свежих",
   "Europa Press: 2 подходящих из 4 свежих",
@@ -257,6 +257,33 @@
    ]
   },
   {
+   "tema": "🔸El presidente del Gobierno en funciones, Pedro Sánchez, ha viajado este miércoles a Francia para rendir homenaje a Manuel Azaña en el cementerio de Montauban. - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-30T09:45Z",
+   "poslednee": "2026-12-30T14:17Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNYjR4RFpsQWljUlVUU1RrUDVNd1UxTFlrVEdfR0lSUlFMM21XLWhXSTdaYkN6U2lUb0tZZGNOSkJfY2xEYUhIM1ZMYWNVMzA4U29IQmhaMkczWERKalhFZkpXaVFxbjhfVjdENGVqYnJpem5nNTNJcUhJdXlTWnZPeGJZUjhSclBuNzV1TkFCMjF0VjB5TWdseEFsVjNXVFVzcFZEakRzdmNaRE5ONEpXR3FoMTgyNFRHZ3pjUUdyb3ctX2hFYUpkTmsyRXRhZUlTcHpUb3B1TF9hR00yVEFZSkJVdTVZYUhSdEUxT2tWRFJrNWJSemF4ZjZmQjNTVE45NjFhMWR6WlVMR3FveEpUY25JNzVNNWJhQ3ZfRUZkcnpDTWFPVUt0ZzI4ZlZLMHA3Z1FmQ01weGxUVHJkcmNadkFzNmR1S1hWZ3RLWGo2ckVPeUll?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE12bWllYlFhQWtNRzFTTTM2S1c2Tm1LOFNsMGxJRWsxZTM4b1IxNWp3djNBckNTbWxaQWRyaUQtdl8wdG9hcExWTUxyY0dpLXdLTFh0MWJ1T2NDS2JUeUhfUEFqb3JZZkZEMEdjU0NhS19CR1VHSVdRbkVR?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno en funciones confirma que habrá un último consejo de ministros a principios de año mientras critica la clandestinidad con la que asegura que están negociando PP y VOX el acuerdo programatico para la legislatura - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNYjR4RFpsQWljUlVUU1RrUDVNd1UxTFlrVEdfR0lSUlFMM21XLWhXSTdaYkN6U2lUb0tZZGNOSkJfY2xEYUhIM1ZMYWNVMzA4U29IQmhaMkczWERKalhFZkpXaVFxbjhfVjdENGVqYnJpem5nNTNJcUhJdXlTWnZPeGJZUjhSclBuNzV1TkFCMjF0VjB5TWdseEFsVjNXVFVzcFZEakRzdmNaRE5ONEpXR3FoMTgyNFRHZ3pjUUdyb3ctX2hFYUpkTmsyRXRhZUlTcHpUb3B1TF9hR00yVEFZSkJVdTVZYUhSdEUxT2tWRFJrNWJSemF4ZjZmQjNTVE45NjFhMWR6WlVMR3FveEpUY25JNzVNNWJhQ3ZfRUZkcnpDTWFPVUt0ZzI4ZlZLMHA3Z1FmQ01weGxUVHJkcmNadkFzNmR1S1hWZ3RLWGo2ckVPeUll?oc=5",
+     "vremya": "2026-12-30T09:45Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔸El presidente del Gobierno en funciones, Pedro Sánchez, ha viajado este miércoles a Francia para rendir homenaje a Manuel Azaña en el cementerio de Montauban. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12bWllYlFhQWtNRzFTTTM2S1c2Tm1LOFNsMGxJRWsxZTM4b1IxNWp3djNBckNTbWxaQWRyaUQtdl8wdG9hcExWTUxyY0dpLXdLTFh0MWJ1T2NDS2JUeUhfUEFqb3JZZkZEMEdjU0NhS19CR1VHSVdRbkVR?oc=5",
+     "vremya": "2026-12-30T14:17Z"
+    }
+   ]
+  },
+  {
    "tema": "Clavijo dice que Feijóo aún no ha pedido el apoyo de CC para su investidura y celebra que haya nuevo gobierno \"pronto\"",
    "izdaniy": 1,
    "izdaniya": [
@@ -337,38 +364,19 @@
    ]
   },
   {
-   "tema": "Rueda apela a la unidad ante el cambio de Gobierno en su discurso de Navidad: \"Seré defensor de todos los gallegos, piensen como piensen\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-30T13:25Z",
-   "poslednee": "2026-12-30T13:25Z",
-   "ssylki": [
-    "https://www.elmundo.es/galicia/2026/12/30/6b34df36fc6c8361568b458c.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Rueda apela a la unidad ante el cambio de Gobierno en su discurso de Navidad: \"Seré defensor de todos los gallegos, piensen como piensen\"",
-     "ssylka": "https://www.elmundo.es/galicia/2026/12/30/6b34df36fc6c8361568b458c.html",
-     "vremya": "2026-12-30T13:25Z"
-    }
-   ]
-  },
-  {
-   "tema": "Resultados Elecciones Generales 2016 al Congreso en Churriana - RTVE.es - RTVE.es",
+   "tema": "Distrito Triana en Macarena: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
    ],
    "pervoe": "2026-12-30T10:42Z",
-   "poslednee": "2026-12-30T13:24Z",
+   "poslednee": "2026-12-30T13:26Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXBodUVCRU5EbzlMU05qOV8yZ0hvbUYtRTlVMVFFOUN1bmY5OEF3T3ZHb0JQOExmUllheHA4cUFGMDFMazY1NkRlRjJ3bjZoOF9HZXl2cVNRYmYwSmY4TzkwWkRzQ28wT3FDYW1lUVhiN2NsOTNkUUQ1ZUtFWlUyYmV1MFAxQ2xnendWbGlzMA?oc=5",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWw5dG1zSEdtUlctUWJLVE1QZnc0a1k1VGUxaDRsUm5VN3ktczYwc2poaWlQOTNuLVJPTnVNU3RCWVVVRG1Oek51WTJQS2dwY2RleWhSRWdQX0Z5X3B1X1p4ODR5d2FLdm85YlpXckltNm9UUjNncU40YWFoNXJDLUtVWFBwY0lVWVFJ?oc=5",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxORnZvVTE1RVV5M2w5RkcwaWNMQ3plLXlYb3RHaElpYUMyZGwzUUM0MmNWWUktY1hGS29BMGo5SXFIcmwwYlBfS3FGanNyQjZoaV9OLUZzZ1VPMGViOW91MkRzeFFxVFJBNUZYMUlhcTdCRGMzS3dmWjBqem9iVW5HbmtDZTZtZDRBelRCNWJFN0pqd1lSTVNHM0NvNkhYQnd4cXRVLQ?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVm9jbmpoR2d3YS1vWlRjZWMwVmsyUHhjYUZGOF9wTjZWbzFLdlVvWVhaQk94aVhBbVJQWFdldkJVZk5TZTgwekhIcVV0ektTUVU5N2ZtVEI5NW5uTnhDeGxBRnMxQUZURGZzakh4TWsydlBOZUNPWmx5NWY1eml2MmYyTEtWRG9BM1Ntc0pn?oc=5"
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVm9jbmpoR2d3YS1vWlRjZWMwVmsyUHhjYUZGOF9wTjZWbzFLdlVvWVhaQk94aVhBbVJQWFdldkJVZk5TZTgwekhIcVV0ektTUVU5N2ZtVEI5NW5uTnhDeGxBRnMxQUZURGZzakh4TWsydlBOZUNPWmx5NWY1eml2MmYyTEtWRG9BM1Ntc0pn?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSXJaVUhDWThtMDFLcGo4Rnl1eWJTUjZaellaa0NDRW9DNDc0czZaYXRBNGduY0ZWa3poOWVhX1g2Q2tlNDlxVmxpa2VxYVM0YlU2N0RUZ2RydExxYkpEcTgtd1hkVDBpN0VsQ2RCWG01UEVOMk12SGpUTTF0RS1RZXpvdGZWbkhnTUdPMVMzZ202d0lKUTBqcDBYdnI?oc=5"
    ],
    "zametki": [
     {
@@ -394,6 +402,32 @@
      "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Churriana - RTVE.es - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVm9jbmpoR2d3YS1vWlRjZWMwVmsyUHhjYUZGOF9wTjZWbzFLdlVvWVhaQk94aVhBbVJQWFdldkJVZk5TZTgwekhIcVV0ektTUVU5N2ZtVEI5NW5uTnhDeGxBRnMxQUZURGZzakh4TWsydlBOZUNPWmx5NWY1eml2MmYyTEtWRG9BM1Ntc0pn?oc=5",
      "vremya": "2026-12-30T13:24Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Triana en Macarena: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSXJaVUhDWThtMDFLcGo4Rnl1eWJTUjZaellaa0NDRW9DNDc0czZaYXRBNGduY0ZWa3poOWVhX1g2Q2tlNDlxVmxpa2VxYVM0YlU2N0RUZ2RydExxYkpEcTgtd1hkVDBpN0VsQ2RCWG01UEVOMk12SGpUTTF0RS1RZXpvdGZWbkhnTUdPMVMzZ202d0lKUTBqcDBYdnI?oc=5",
+     "vremya": "2026-12-30T13:26Z"
+    }
+   ]
+  },
+  {
+   "tema": "Rueda apela a la unidad ante el cambio de Gobierno en su discurso de Navidad: \"Seré defensor de todos los gallegos, piensen como piensen\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-30T13:25Z",
+   "poslednee": "2026-12-30T13:25Z",
+   "ssylki": [
+    "https://www.elmundo.es/galicia/2026/12/30/6b34df36fc6c8361568b458c.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Rueda apela a la unidad ante el cambio de Gobierno en su discurso de Navidad: \"Seré defensor de todos los gallegos, piensen como piensen\"",
+     "ssylka": "https://www.elmundo.es/galicia/2026/12/30/6b34df36fc6c8361568b458c.html",
+     "vremya": "2026-12-30T13:25Z"
     }
    ]
   },
@@ -775,26 +809,6 @@
      "zagolovok": "La DGT lanza un plan para reactivar las 60.000 matriculaciones pendientes por el ciberataque",
      "ssylka": "https://www.elmundo.es/motor/2026/12/30/6b34d0cee4d4d8825a8b4579.html",
      "vremya": "2026-12-30T09:48Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno en funciones confirma que habrá un último consejo de ministros a principios de año mientras critica la clandestinidad con la que asegura que están negociando PP y VOX el acuerdo programatico para la legislatura - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-30T09:45Z",
-   "poslednee": "2026-12-30T09:45Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNYjR4RFpsQWljUlVUU1RrUDVNd1UxTFlrVEdfR0lSUlFMM21XLWhXSTdaYkN6U2lUb0tZZGNOSkJfY2xEYUhIM1ZMYWNVMzA4U29IQmhaMkczWERKalhFZkpXaVFxbjhfVjdENGVqYnJpem5nNTNJcUhJdXlTWnZPeGJZUjhSclBuNzV1TkFCMjF0VjB5TWdseEFsVjNXVFVzcFZEakRzdmNaRE5ONEpXR3FoMTgyNFRHZ3pjUUdyb3ctX2hFYUpkTmsyRXRhZUlTcHpUb3B1TF9hR00yVEFZSkJVdTVZYUhSdEUxT2tWRFJrNWJSemF4ZjZmQjNTVE45NjFhMWR6WlVMR3FveEpUY25JNzVNNWJhQ3ZfRUZkcnpDTWFPVUt0ZzI4ZlZLMHA3Z1FmQ01weGxUVHJkcmNadkFzNmR1S1hWZ3RLWGo2ckVPeUll?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno en funciones confirma que habrá un último consejo de ministros a principios de año mientras critica la clandestinidad con la que asegura que están negociando PP y VOX el acuerdo programatico para la legislatura - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNYjR4RFpsQWljUlVUU1RrUDVNd1UxTFlrVEdfR0lSUlFMM21XLWhXSTdaYkN6U2lUb0tZZGNOSkJfY2xEYUhIM1ZMYWNVMzA4U29IQmhaMkczWERKalhFZkpXaVFxbjhfVjdENGVqYnJpem5nNTNJcUhJdXlTWnZPeGJZUjhSclBuNzV1TkFCMjF0VjB5TWdseEFsVjNXVFVzcFZEakRzdmNaRE5ONEpXR3FoMTgyNFRHZ3pjUUdyb3ctX2hFYUpkTmsyRXRhZUlTcHpUb3B1TF9hR00yVEFZSkJVdTVZYUhSdEUxT2tWRFJrNWJSemF4ZjZmQjNTVE45NjFhMWR6WlVMR3FveEpUY25JNzVNNWJhQ3ZfRUZkcnpDTWFPVUt0ZzI4ZlZLMHA3Z1FmQ01weGxUVHJkcmNadkFzNmR1S1hWZ3RLWGo2ckVPeUll?oc=5",
-     "vremya": "2026-12-30T09:45Z"
     }
    ]
   }
