@@ -1,9 +1,9 @@
 {
- "obnovleno": "2026-12-30T19:10Z",
+ "obnovleno": "2026-12-30T19:16Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 17 свежих",
-  "RTVE: 3 подходящих из 73 свежих",
+  "EFE: 3 подходящих из 17 свежих",
+  "RTVE: 4 подходящих из 80 свежих",
   "El País: 0 подходящих из 3 свежих",
   "El Mundo: 0 подходящих из 7 свежих",
   "20minutos: 4 подходящих из 20 свежих",
@@ -212,6 +212,7 @@
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXowM0hJRnFRcGpNM2g4TE5qTklYV0R2NUp1Y3I5VkxkV0h5WVBMUzI4NE1ocFFGemoyeGNSMS1uaXU4QXU5QzVDVmlSZzFJalM4c1l4Z0xVcTMzTlpuY3gyanItalpncjBvLUlvZXpRYlZZWGprdUcxLV9fckF3amdSQ1IwWFg1WmVkRFB3?oc=5",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxPamZRMF92cXQ2bWhuR0ZoZFNBckgxMFVFMDkxVk00WjNiQ0VLNU9yaHpDczRuS0pnd2owSHdVWDMxQ0gyalk1U3N1ZEJZYjRYMEJYc0I0aV9OVHZXbFpUQmJQQVpyeUVLVG5tLXBnak8yS1hMYWhmb3Z2MG5wYmNzMVR0NW0tX3BnN1E?oc=5",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdkNkV2VpZllTVTRwbjNpZFY5bl9FVFhTLW1CQWlpSXlXelVON0hoTFhUNkpLMHNGU190Qm1ITVlKajdQcExDWEQ2SlFSWW9VazB2T0ZPUzFrN011WXA4ZVZRZFppaFZhVF9kNXV5aHVjelZETEdEU0JoSy00QUJ0dWNEajFlZGhNX2JqcXFleEd1cG5DVnNKeVlNbUFDU0U?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYy1QTjN5el9uU096Q3FvaFpGdm9yY2p5bGpERWV0Uk5qMVNFbWlwWXhfX1otbVZXamdaei04Y0d5a0NkS3VDMUxXODNSNVE2UlIxemNfWTkyZzdPcUUzMl9hRDBkYVBLLUVTdXk3MkF5VUxUOG1CclhrMFF4VnBnVjZmRTJoeGpuSW50dGx0REhJdw?oc=5",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNODJocDBTbFRENmJUQjBYSXFyZldQaWN0ZGpLLUZoYjB1M3BpV19jVmppQ2xCVUdRTlFka1BSMV8zdEZ2dGtEeWZ5UVFBSS1uN1pCWlNCVTVaUTFVQVRxSDV6TU9mMTEzUlVOX2FqVU1PVXpBcFFZejB3QzN6TVlFU2hCU1dCa3VvNEpj?oc=5"
    ],
    "zametki": [
@@ -244,6 +245,12 @@
      "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Casco Antiguo - RTVE.es - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdkNkV2VpZllTVTRwbjNpZFY5bl9FVFhTLW1CQWlpSXlXelVON0hoTFhUNkpLMHNGU190Qm1ITVlKajdQcExDWEQ2SlFSWW9VazB2T0ZPUzFrN011WXA4ZVZRZFppaFZhVF9kNXV5aHVjelZETEdEU0JoSy00QUJ0dWNEajFlZGhNX2JqcXFleEd1cG5DVnNKeVlNbUFDU0U?oc=5",
      "vremya": "2026-12-30T16:47Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Listado de municipios de Badajoz en Elecciones Generales 2016 al Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYy1QTjN5el9uU096Q3FvaFpGdm9yY2p5bGpERWV0Uk5qMVNFbWlwWXhfX1otbVZXamdaei04Y0d5a0NkS3VDMUxXODNSNVE2UlIxemNfWTkyZzdPcUUzMl9hRDBkYVBLLUVTdXk3MkF5VUxUOG1CclhrMFF4VnBnVjZmRTJoeGpuSW50dGx0REhJdw?oc=5",
+     "vremya": "2026-12-30T18:05Z"
     },
     {
      "izd": "RTVE",
@@ -645,26 +652,6 @@
      "zagolovok": "Rueda apela a la unidad ante el cambio de Gobierno en su discurso de Navidad: \"Seré defensor de todos los gallegos, piensen como piensen\"",
      "ssylka": "https://www.elmundo.es/galicia/2026/12/30/6b34df36fc6c8361568b458c.html",
      "vremya": "2026-12-30T13:25Z"
-    }
-   ]
-  },
-  {
-   "tema": "El desempleo en Chile marca un 9,7 % y más de un millón de personas siguen sin trabajo - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-30T13:12Z",
-   "poslednee": "2026-12-30T13:12Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE84RV9sNUg1OGp0SjZzV2Y4ZUJuNV8wRUJjQUVseUltY0xGNElucEZtTG1HX1JKS2dzQTQ5WDhtdmlXdnRnVjhHemM3TElRc0ZWY3Q0X3ZJMGtfQ3VtN0k2R3FJWWFMa0Y3UklpdVZGdVF4VUF1ZnFaaG9jLTBUdw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El desempleo en Chile marca un 9,7 % y más de un millón de personas siguen sin trabajo - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84RV9sNUg1OGp0SjZzV2Y4ZUJuNV8wRUJjQUVseUltY0xGNElucEZtTG1HX1JKS2dzQTQ5WDhtdmlXdnRnVjhHemM3TElRc0ZWY3Q0X3ZJMGtfQ3VtN0k2R3FJWWFMa0Y3UklpdVZGdVF4VUF1ZnFaaG9jLTBUdw?oc=5",
-     "vremya": "2026-12-30T13:12Z"
     }
    ]
   }
