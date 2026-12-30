@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-30T13:12Z",
+ "obnovleno": "2026-12-30T13:32Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 10 подходящих из 29 свежих",
-  "RTVE: 10 подходящих из 92 свежих",
-  "El País: 2 подходящих из 9 свежих",
-  "El Mundo: 3 подходящих из 14 свежих",
-  "20minutos: 5 подходящих из 30 свежих",
-  "Europa Press: 1 подходящих из 6 свежих",
+  "EFE: 12 подходящих из 26 свежих",
+  "RTVE: 3 подходящих из 92 свежих",
+  "El País: 2 подходящих из 10 свежих",
+  "El Mundo: 5 подходящих из 14 свежих",
+  "20minutos: 6 подходящих из 29 свежих",
+  "Europa Press: 1 подходящих из 3 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -93,35 +93,23 @@
   },
   {
    "tema": "Prisión para el joven detenido como presunto autor del ciberataque que afectó a la DGT",
-   "izdaniy": 3,
+   "izdaniy": 4,
    "izdaniya": [
+    "EFE",
     "El País",
     "Europa Press",
     "RTVE"
    ],
-   "pervoe": "2026-12-30T07:16Z",
+   "pervoe": "2026-12-30T08:59Z",
    "poslednee": "2026-12-30T12:53Z",
    "ssylki": [
-    "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxORmlWdHItZ25CTlU4U2lXRmJRX05Lc19tUVVZRThibGtFRGxKS0R2V2NsWVU3RzdHcmhRQ0s4ejBEZS1SWjRCdmE3V1J5ZXR3ZHJLQTE0OUZaLXNXa2dZcnpHbXFMRzRuaENlZG5zVmwtY2hxcWNuMHNoQXdDaVMxZ1doZzdhVDE4REZtSWdUTS1YelRDcVBBblJuLXBGNG05SmVtMEVXd2R5OTcx?oc=5",
     "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNaW9WY1BMYWxNYlVVaVM3WUIxMkQ0elpGb0hPNi1PQnhIMF9XNnIwQnhGdGY4ZzdTOXNKZ2dQVWp1RENyYjhnX1Iwblo3UUwtY2FMcWhhMG1tRFZMaGxNdFZmcVd6SFplRm5iZXpBcFdEc1dGREROa0JIend0Vmg0SV9MZ1ZrVmZ1R2MzMnpTbDJtUUhCS29fRk42MlltY1ZvaXhZeGRLalVmazREVTM5c3gybDdPNGtka1c1UmFNU1c2TmNiRlJvR2FKQ2pVUlJSNlAyYXMyTmVNVDJxeGh1WXRoSS1HVnNSVHpzbmI0bF9RWUZDYmdVVlprLXJxVzFFVDlMRWhjN3dlQlpzWEJyaW03YU5ZX1phZk9oVFBXZ2VTZ1h1MEgyTmFNZGlhZDFjdDRITVMwMWlMTk9xY1pwM0VfT2MyMHB4cS1DNW1oby1WRkJMdzFz?oc=5",
     "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPVFJDOXdJRHVveVJERmx6eEQ0NU11RjFNcERZT0xjbm5lTU82bWtJZERXYzZ6T2RDcElIeHByVDByc04ySHRGcDRjWnRQQ1NnR0V5SWNBWGNKYThrV3dkajJ0N21nbXVDVWJOamtfcjhSaDZSX1FVaDd5ZkQ4MmZCQmNVTnQ4dnMwdUhuRHpyWndsWGhfWGNUazg5WWZJUQ?oc=5",
     "https://www.europapress.es/catalunya/noticia-prision-provisional-joven-detenido-presunto-autor-ciberataque-dgt-20261230134039.html",
     "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html"
    ],
    "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Detenido en Barcelona el presunto autor del ciberataque que afectó a la DGT",
-     "ssylka": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
-     "vremya": "2026-12-30T07:16Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Detenido en Barcelona el presunto autor del ciberataque a la DGT - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORmlWdHItZ25CTlU4U2lXRmJRX05Lc19tUVVZRThibGtFRGxKS0R2V2NsWVU3RzdHcmhRQ0s4ejBEZS1SWjRCdmE3V1J5ZXR3ZHJLQTE0OUZaLXNXa2dZcnpHbXFMRzRuaENlZG5zVmwtY2hxcWNuMHNoQXdDaVMxZ1doZzdhVDE4REZtSWdUTS1YelRDcVBBblJuLXBGNG05SmVtMEVXd2R5OTcx?oc=5",
-     "vremya": "2026-12-30T07:26Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "🔶 La Guardia Civil, en el marco de la operación Gridlock, ha detenido este miércoles en Barcelona a un hombre por su presunta relación con el reciente ciberataque sufrido por la DGT. - RTVE Stories",
@@ -133,6 +121,12 @@
      "zagolovok": "Detenido en Barcelona un veinteañero como presunto autor del ciberataque que afectó a la DGT",
      "ssylka": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
      "vremya": "2026-12-30T09:19Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Prisión sin fianza para el detenido en Barcelona por el ciberataque a la DGT - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVFJDOXdJRHVveVJERmx6eEQ0NU11RjFNcERZT0xjbm5lTU82bWtJZERXYzZ6T2RDcElIeHByVDByc04ySHRGcDRjWnRQQ1NnR0V5SWNBWGNKYThrV3dkajJ0N21nbXVDVWJOamtfcjhSaDZSX1FVaDd5ZkQ4MmZCQmNVTnQ4dnMwdUhuRHpyWndsWGhfWGNUazg5WWZJUQ?oc=5",
+     "vremya": "2026-12-30T11:59Z"
     },
     {
      "izd": "Europa Press",
@@ -215,6 +209,106 @@
      "zagolovok": "La DGT comienza a retomar sus servicios telemáticos tras el ciberataque y ya está matriculando vehículos - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV3RTelI2V2FCZVVvRnFHSzh4ZDRvTXh3TFdGSU5CX0YwOHl4Sjd0Z3pWQmJCWXMxWXFpYW5yOGZWZUhURmxuYTVJdXhXWDYwUWFnVHpJYlFXV212ZEhKLVZDbGJ0a3AwQWNTLWFsU2hLakIzRXRmMHliXzV4azBvLVF4X1hMTDZTblFZSDIzTnUwaUZaY29RVGNFWnVnZkhVaHRMYnJsOGVvQ2Rk?oc=5",
      "vremya": "2026-12-30T09:45Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Supremo archiva una querella contra los jueces que rechazaron investigar a Carlos Mazón por la dana",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-30T13:28Z",
+   "poslednee": "2026-12-30T13:28Z",
+   "ssylki": [
+    "https://www.elmundo.es/comunidad-valenciana/2026/12/30/6b34f99ae85ece741d8b4594.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Supremo archiva una querella contra los jueces que rechazaron investigar a Carlos Mazón por la dana",
+     "ssylka": "https://www.elmundo.es/comunidad-valenciana/2026/12/30/6b34f99ae85ece741d8b4594.html",
+     "vremya": "2026-12-30T13:28Z"
+    }
+   ]
+  },
+  {
+   "tema": "Rueda apela a la unidad ante el cambio de Gobierno en su discurso de Navidad: \"Seré defensor de todos los gallegos, piensen como piensen\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-30T13:25Z",
+   "poslednee": "2026-12-30T13:25Z",
+   "ssylki": [
+    "https://www.elmundo.es/galicia/2026/12/30/6b34df36fc6c8361568b458c.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Rueda apela a la unidad ante el cambio de Gobierno en su discurso de Navidad: \"Seré defensor de todos los gallegos, piensen como piensen\"",
+     "ssylka": "https://www.elmundo.es/galicia/2026/12/30/6b34df36fc6c8361568b458c.html",
+     "vremya": "2026-12-30T13:25Z"
+    }
+   ]
+  },
+  {
+   "tema": "El desempleo en Chile marca un 9,7 % y más de un millón de personas siguen sin trabajo - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-30T13:12Z",
+   "poslednee": "2026-12-30T13:12Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE84RV9sNUg1OGp0SjZzV2Y4ZUJuNV8wRUJjQUVseUltY0xGNElucEZtTG1HX1JKS2dzQTQ5WDhtdmlXdnRnVjhHemM3TElRc0ZWY3Q0X3ZJMGtfQ3VtN0k2R3FJWWFMa0Y3UklpdVZGdVF4VUF1ZnFaaG9jLTBUdw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El desempleo en Chile marca un 9,7 % y más de un millón de personas siguen sin trabajo - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84RV9sNUg1OGp0SjZzV2Y4ZUJuNV8wRUJjQUVseUltY0xGNElucEZtTG1HX1JKS2dzQTQ5WDhtdmlXdnRnVjhHemM3TElRc0ZWY3Q0X3ZJMGtfQ3VtN0k2R3FJWWFMa0Y3UklpdVZGdVF4VUF1ZnFaaG9jLTBUdw?oc=5",
+     "vremya": "2026-12-30T13:12Z"
+    }
+   ]
+  },
+  {
+   "tema": "Alana Moceri: \"Trump ha atacado Cuba sin consultar al Congreso y esto ha enfadado a muchos republicanos\" - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-30T13:02Z",
+   "poslednee": "2026-12-30T13:02Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRzQ4dVo5YlcyN3VYTVh0aFN1V0FsQjBNTlVJZWxHZnVqV1ZJN2N3YWl2bkM4aVlOSDF2VjE1U05QaTNDdGx6ZlVqU0pocF81aUZTZHUwTndHU1o0X2ZFME4xVlNiZ2xwLWZKeGtuOExsNFRFSTBMeUp6SDJocUg0QS1qQ3g0SGgzNWhXaFNsbWEyRXVIQ3RFaXZieUVWODJrb0txZlFpdE1nUmRlRXNJUEZBZE5YcERGOEJ5U21SaGF1amN4WnRmcGhNd2M5QU9YMHBWSUxhamlUbVpQRzhmcktGT3JIMmJJd2xDTGdraEpLSHh2OUZyeUdn?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Alana Moceri: \"Trump ha atacado Cuba sin consultar al Congreso y esto ha enfadado a muchos republicanos\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRzQ4dVo5YlcyN3VYTVh0aFN1V0FsQjBNTlVJZWxHZnVqV1ZJN2N3YWl2bkM4aVlOSDF2VjE1U05QaTNDdGx6ZlVqU0pocF81aUZTZHUwTndHU1o0X2ZFME4xVlNiZ2xwLWZKeGtuOExsNFRFSTBMeUp6SDJocUg0QS1qQ3g0SGgzNWhXaFNsbWEyRXVIQ3RFaXZieUVWODJrb0txZlFpdE1nUmRlRXNJUEZBZE5YcERGOEJ5U21SaGF1amN4WnRmcGhNd2M5QU9YMHBWSUxhamlUbVpQRzhmcktGT3JIMmJJd2xDTGdraEpLSHh2OUZyeUdn?oc=5",
+     "vremya": "2026-12-30T13:02Z"
+    }
+   ]
+  },
+  {
+   "tema": "El 36% las personas en alquiler sufren un deterioro de su calidad de vida",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-30T13:01Z",
+   "poslednee": "2026-12-30T13:01Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/personas-viven-alquiler-deteriorado-nivel-vida_7079085_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El 36% las personas en alquiler sufren un deterioro de su calidad de vida",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/personas-viven-alquiler-deteriorado-nivel-vida_7079085_0.html",
+     "vremya": "2026-12-30T13:01Z"
     }
    ]
   },
@@ -433,20 +527,13 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-30T07:18Z",
+   "pervoe": "2026-12-30T07:39Z",
    "poslednee": "2026-12-30T11:45Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45RS1kUWNTYjFGUXZDYzJ6OTdvN21LMUpiS2hPdG14MzdtRnd5UUtQUVpXeS1MTk50emk3aF9NUlVDUXh5Tzg1aTVtMG0xcHRvMHlBeGw4Y3FqN0tVNFVrQ1F2Y1oxZw?oc=5",
     "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FbEswLWdraEpkQVczRDVsMVlvb2dzWFByX1ZjYXJlT2JKMmtDX1dIQzFSdGdFMzNXTkRpMl9WX25IcHFDSk1MM0ttMUY2ai1jcGJ1SVNZVWlmQXhVbWMwRTNxTm83YV83b3NvejdhTHdYdVMtcjFoaFROSThGQQ?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RQWYyMmJkQXl4djBOa255am5KdGdBQzI3Yk5RRHJack5TcnNUU0JtRlR4ZWF0SnNNbktBR2ktWG9sZFVZY0ZLN3ZDUEIxZHo4Y1ZCQXp0dkRKS0g1RVZsQklXSzRUQWY3U0NHWVlXdWpxNU95Y3FvQThTUXFva0U?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La intensa agenda política en 2027: de la investidura a la nueva cita con las urnas - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45RS1kUWNTYjFGUXZDYzJ6OTdvN21LMUpiS2hPdG14MzdtRnd5UUtQUVpXeS1MTk50emk3aF9NUlVDUXh5Tzg1aTVtMG0xcHRvMHlBeGw4Y3FqN0tVNFVrQ1F2Y1oxZw?oc=5",
-     "vremya": "2026-12-30T07:18Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Feijóo y Abascal aseguran la investidura sin atar la entrada de Vox en el Gobierno - EFE - Agencia de noticias",
