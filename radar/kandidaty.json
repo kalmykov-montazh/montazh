@@ -1,12 +1,14 @@
 {
- "obnovleno": "2026-12-30T19:16Z",
+ "obnovleno": "2026-12-30T19:37Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 17 свежих",
-  "RTVE: 4 подходящих из 80 свежих",
-  "El País: 0 подходящих из 3 свежих",
-  "El Mundo: 0 подходящих из 7 свежих",
-  "20minutos: 4 подходящих из 20 свежих",
+  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "EFE: 0 подходящих из 0 свежих",
+  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "RTVE: 0 подходящих из 0 свежих",
+  "El País: 0 подходящих из 4 свежих",
+  "El Mundo: 0 подходящих из 9 свежих",
+  "20minutos: 4 подходящих из 19 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -124,34 +126,6 @@
    ]
   },
   {
-   "tema": "El TS archiva una querella contra fiscal y magistrados del TSJCV que rechazaron investigar a Mazón por la dana",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El Mundo",
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-30T13:28Z",
-   "poslednee": "2026-12-30T13:42Z",
-   "ssylki": [
-    "https://www.elmundo.es/comunidad-valenciana/2026/12/30/6b34f99ae85ece741d8b4594.html",
-    "https://www.europapress.es/comunitat-valenciana/noticia-ts-archiva-querella-contra-fiscal-magistrados-tsjcv-rechazaron-investigar-mazon-dana-20261230144205.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Supremo archiva una querella contra los jueces que rechazaron investigar a Carlos Mazón por la dana",
-     "ssylka": "https://www.elmundo.es/comunidad-valenciana/2026/12/30/6b34f99ae85ece741d8b4594.html",
-     "vremya": "2026-12-30T13:28Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El TS archiva una querella contra fiscal y magistrados del TSJCV que rechazaron investigar a Mazón por la dana",
-     "ssylka": "https://www.europapress.es/comunitat-valenciana/noticia-ts-archiva-querella-contra-fiscal-magistrados-tsjcv-rechazaron-investigar-mazon-dana-20261230144205.html",
-     "vremya": "2026-12-30T13:42Z"
-    }
-   ]
-  },
-  {
    "tema": "El significado de que un motorista se ponga la palma de la mano sobre el casco: te puede salvar de una multa",
    "izdaniy": 1,
    "izdaniya": [
@@ -204,11 +178,9 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-30T13:24Z",
+   "pervoe": "2026-12-30T15:27Z",
    "poslednee": "2026-12-30T18:10Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVm9jbmpoR2d3YS1vWlRjZWMwVmsyUHhjYUZGOF9wTjZWbzFLdlVvWVhaQk94aVhBbVJQWFdldkJVZk5TZTgwekhIcVV0ektTUVU5N2ZtVEI5NW5uTnhDeGxBRnMxQUZURGZzakh4TWsydlBOZUNPWmx5NWY1eml2MmYyTEtWRG9BM1Ntc0pn?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSXJaVUhDWThtMDFLcGo4Rnl1eWJTUjZaellaa0NDRW9DNDc0czZaYXRBNGduY0ZWa3poOWVhX1g2Q2tlNDlxVmxpa2VxYVM0YlU2N0RUZ2RydExxYkpEcTgtd1hkVDBpN0VsQ2RCWG01UEVOMk12SGpUTTF0RS1RZXpvdGZWbkhnTUdPMVMzZ202d0lKUTBqcDBYdnI?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXowM0hJRnFRcGpNM2g4TE5qTklYV0R2NUp1Y3I5VkxkV0h5WVBMUzI4NE1ocFFGemoyeGNSMS1uaXU4QXU5QzVDVmlSZzFJalM4c1l4Z0xVcTMzTlpuY3gyanItalpncjBvLUlvZXpRYlZZWGprdUcxLV9fckF3amdSQ1IwWFg1WmVkRFB3?oc=5",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxPamZRMF92cXQ2bWhuR0ZoZFNBckgxMFVFMDkxVk00WjNiQ0VLNU9yaHpDczRuS0pnd2owSHdVWDMxQ0gyalk1U3N1ZEJZYjRYMEJYc0I0aV9OVHZXbFpUQmJQQVpyeUVLVG5tLXBnak8yS1hMYWhmb3Z2MG5wYmNzMVR0NW0tX3BnN1E?oc=5",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdkNkV2VpZllTVTRwbjNpZFY5bl9FVFhTLW1CQWlpSXlXelVON0hoTFhUNkpLMHNGU190Qm1ITVlKajdQcExDWEQ2SlFSWW9VazB2T0ZPUzFrN011WXA4ZVZRZFppaFZhVF9kNXV5aHVjelZETEdEU0JoSy00QUJ0dWNEajFlZGhNX2JqcXFleEd1cG5DVnNKeVlNbUFDU0U?oc=5",
@@ -216,18 +188,6 @@
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNODJocDBTbFRENmJUQjBYSXFyZldQaWN0ZGpLLUZoYjB1M3BpV19jVmppQ2xCVUdRTlFka1BSMV8zdEZ2dGtEeWZ5UVFBSS1uN1pCWlNCVTVaUTFVQVRxSDV6TU9mMTEzUlVOX2FqVU1PVXpBcFFZejB3QzN6TVlFU2hCU1dCa3VvNEpj?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Churriana - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVm9jbmpoR2d3YS1vWlRjZWMwVmsyUHhjYUZGOF9wTjZWbzFLdlVvWVhaQk94aVhBbVJQWFdldkJVZk5TZTgwekhIcVV0ektTUVU5N2ZtVEI5NW5uTnhDeGxBRnMxQUZURGZzakh4TWsydlBOZUNPWmx5NWY1eml2MmYyTEtWRG9BM1Ntc0pn?oc=5",
-     "vremya": "2026-12-30T13:24Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Triana en Macarena: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSXJaVUhDWThtMDFLcGo4Rnl1eWJTUjZaellaa0NDRW9DNDc0czZaYXRBNGduY0ZWa3poOWVhX1g2Q2tlNDlxVmxpa2VxYVM0YlU2N0RUZ2RydExxYkpEcTgtd1hkVDBpN0VsQ2RCWG01UEVOMk12SGpUTTF0RS1RZXpvdGZWbkhnTUdPMVMzZ202d0lKUTBqcDBYdnI?oc=5",
-     "vremya": "2026-12-30T13:26Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Bellavista-La Palmera - RTVE.es - RTVE.es",
@@ -636,22 +596,22 @@
    ]
   },
   {
-   "tema": "Rueda apela a la unidad ante el cambio de Gobierno en su discurso de Navidad: \"Seré defensor de todos los gallegos, piensen como piensen\"",
+   "tema": "El TS archiva una querella contra fiscal y magistrados del TSJCV que rechazaron investigar a Mazón por la dana",
    "izdaniy": 1,
    "izdaniya": [
-    "El Mundo"
+    "Europa Press"
    ],
-   "pervoe": "2026-12-30T13:25Z",
-   "poslednee": "2026-12-30T13:25Z",
+   "pervoe": "2026-12-30T13:42Z",
+   "poslednee": "2026-12-30T13:42Z",
    "ssylki": [
-    "https://www.elmundo.es/galicia/2026/12/30/6b34df36fc6c8361568b458c.html"
+    "https://www.europapress.es/comunitat-valenciana/noticia-ts-archiva-querella-contra-fiscal-magistrados-tsjcv-rechazaron-investigar-mazon-dana-20261230144205.html"
    ],
    "zametki": [
     {
-     "izd": "El Mundo",
-     "zagolovok": "Rueda apela a la unidad ante el cambio de Gobierno en su discurso de Navidad: \"Seré defensor de todos los gallegos, piensen como piensen\"",
-     "ssylka": "https://www.elmundo.es/galicia/2026/12/30/6b34df36fc6c8361568b458c.html",
-     "vremya": "2026-12-30T13:25Z"
+     "izd": "Europa Press",
+     "zagolovok": "El TS archiva una querella contra fiscal y magistrados del TSJCV que rechazaron investigar a Mazón por la dana",
+     "ssylka": "https://www.europapress.es/comunitat-valenciana/noticia-ts-archiva-querella-contra-fiscal-magistrados-tsjcv-rechazaron-investigar-mazon-dana-20261230144205.html",
+     "vremya": "2026-12-30T13:42Z"
     }
    ]
   }
