@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-30T12:11Z",
+ "obnovleno": "2026-12-30T12:31Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 6 подходящих из 24 свежих",
-  "RTVE: 69 подходящих из 100 свежих",
-  "El País: 0 подходящих из 9 свежих",
-  "El Mundo: 0 подходящих из 8 свежих",
-  "20minutos: 0 подходящих из 30 свежих",
-  "Europa Press: 1 подходящих из 5 свежих",
+  "EFE: 8 подходящих из 24 свежих",
+  "RTVE: 88 подходящих из 100 свежих",
+  "El País: 0 подходящих из 8 свежих",
+  "El Mundo: 1 подходящих из 10 свежих",
+  "20minutos: 0 подходящих из 24 свежих",
+  "Europa Press: 1 подходящих из 7 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
@@ -178,6 +178,34 @@
    ]
   },
   {
+   "tema": "Amnistía Internacional alerta sobre las denuncias de \"hostigamiento\" a opositores cubanos tras el ataque de EE.UU. - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "RTVE"
+   ],
+   "pervoe": "2026-12-30T11:43Z",
+   "poslednee": "2026-12-30T12:26Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTTE0NU9nbWdJUkJUNGRfaTFVTmVGZEpjbUNiZ0F5Vjc2aHZvdmRDSmxJaFNseXVJZ2V3ZzRnX0h4UEFRQjVoWUZBbUFPcXRRVFNMbTk4aTBkQjJTVnNqcmZZTG41YUI5YzVicWdnY0lSMDQ2eWpLX2txNmUtV3ZsX3NJRF9YOXFPQnZRcjZqQlJ3MjdmNHM2Y2lkRUJhMWxPdExfY3prQnlHTDZJenhBWkQ4aGxjcENwd3Axd2tGbTRwWU9RQ00xbVF2alk?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQm85ZUw1TTJVT2xxT2RFVUxNRTY1cHh3RFhaQkI0bUNsWHpOMkRqVVVTNzQ4aXp0MDJUNnh6bUdGNHNKNU50bEVZREVWZEotV3dybmpKVVdRelRGVzN2SFZRc281VXFhVVRaX01tS3dhTUxkMVlNb2VvZXVES0NkZGpSdWlQeWR4RlI0dk5sWQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Aministía Internacional alerta del incremento de la represión y las detenciones de opositores en Cuba - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTTE0NU9nbWdJUkJUNGRfaTFVTmVGZEpjbUNiZ0F5Vjc2aHZvdmRDSmxJaFNseXVJZ2V3ZzRnX0h4UEFRQjVoWUZBbUFPcXRRVFNMbTk4aTBkQjJTVnNqcmZZTG41YUI5YzVicWdnY0lSMDQ2eWpLX2txNmUtV3ZsX3NJRF9YOXFPQnZRcjZqQlJ3MjdmNHM2Y2lkRUJhMWxPdExfY3prQnlHTDZJenhBWkQ4aGxjcENwd3Axd2tGbTRwWU9RQ00xbVF2alk?oc=5",
+     "vremya": "2026-12-30T11:43Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Amnistía Internacional alerta sobre las denuncias de \"hostigamiento\" a opositores cubanos tras el ataque de EE.UU. - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQm85ZUw1TTJVT2xxT2RFVUxNRTY1cHh3RFhaQkI0bUNsWHpOMkRqVVVTNzQ4aXp0MDJUNnh6bUdGNHNKNU50bEVZREVWZEotV3dybmpKVVdRelRGVzN2SFZRc281VXFhVVRaX01tS3dhTUxkMVlNb2VvZXVES0NkZGpSdWlQeWR4RlI0dk5sWQ?oc=5",
+     "vremya": "2026-12-30T12:26Z"
+    }
+   ]
+  },
+  {
    "tema": "La DGT comienza a retomar sus servicios telemáticos tras el ciberataque y ya está matriculando vehículos - RTVE.es",
    "izdaniy": 2,
    "izdaniya": [
@@ -213,18 +241,39 @@
    ]
   },
   {
-   "tema": "Castilla y León cierra por \"parón organizativo\" un centro de lobos - EFE - Agencia de noticias",
+   "tema": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-30T12:18Z",
+   "poslednee": "2026-12-30T12:18Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html",
+     "vremya": "2026-12-30T12:18Z"
+    }
+   ]
+  },
+  {
+   "tema": "La vivienda se encarece un 21,2% en noviembre en Canarias y las operaciones caen un 15,9% - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
    "pervoe": "2026-12-30T11:32Z",
-   "poslednee": "2026-12-30T12:01Z",
+   "poslednee": "2026-12-30T12:12Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE10ME9Ib09PeTAxTUhRRG9EbGdqYnRVRGxUbVNndVRBWUZhbUtDa3JyX2lZUDBPRWItQUlWM0tkc1JaZ2lXcnVVWUp5RlNQemFNZlNMR0Q3V3d0Y2FFOTRCSnhkamNfZGNQS0VhT0VwOA?oc=5",
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUExmeU9GTnM5VjVPN3NTOUlsXzRLaFQ1YXhiZ3NBYjRLMXktTzJOSFNmWHZXaTgwSHI3RGpvRlZ1V2ZxMlNuQjBibV9GbGxGRDBWanQweDhuQ0JNUldNQ3F4UEVTbnpmUGRMMkRYM1JpTzNQVnRwcnJ1cGZyVXQ4eF9NakRFNTU0OGhMOFZXMGMxcFZNd2tDWGxWbFJVOHEyUjdwRHE0ekstQ1o0cXAxLS1yZG9MNTBqMGhyZmFmVQ?oc=5",
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQTdJSlpQNzJ3VlNDMkhNZHo0REtmWUpfa3ZyLUY5bk5OOFhnU2tfUnFWMmhCcW5ZWHNQMzNzU0QxaDBLQUdLcllhZzAzNUtYeEJUSGhTaER2TTJxREE4REFicXJmY0hKX2tmdjRHSDZLN256b3doZnNkcHdmZHdDZVpRUF8tbzl6ZzlQX0J1VnlGbjNsaUdNS2ZFekZVZDg0UVNWM0NTNmhWSVZvV0dqbnpQNjIwQXZqbHh3LThXeXdGZk9vZ0E?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1YtWnZsd1hxZDFLeDUxNzB0T283Y0ZUZl81TnVYS2VaUGFZQzVpOVNUUllqUjdLdmd4bXFDbUlQX3RiZmlKNVVCRmJjeUllN1ZZMmYyNm9ZODAyU1lNbFcwVC01bW56Mko1eE02WlJsUEtQeWpzTFQtVVdvZlJIRFB6TURYampOdzBnWmtnRGtCM0RBcjI2cHE2dmFWZVBLNFE?oc=5"
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1YtWnZsd1hxZDFLeDUxNzB0T283Y0ZUZl81TnVYS2VaUGFZQzVpOVNUUllqUjdLdmd4bXFDbUlQX3RiZmlKNVVCRmJjeUllN1ZZMmYyNm9ZODAyU1lNbFcwVC01bW56Mko1eE02WlJsUEtQeWpzTFQtVVdvZlJIRFB6TURYampOdzBnWmtnRGtCM0RBcjI2cHE2dmFWZVBLNFE?oc=5",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbG14cTd1bFRQRUEzREZ2YVRXNjRPVkk2cVEyc2N5N1N2VFY0bll4elJ1ZXFnWm5JQ2VQQXF1RGlydEFyeGxLVF94WUlZSURBQUktem1QLUt3SXNjaWFLbm42YzZDY3Z3bmk1VUtITHNCTnozWGhVVFBjQ3RFaTNwTTJ3VERQSkFrMndHMVQxM0hmRk9tcmx1bGlWVVBiSGhkRUV0VjVmVklOTHBaQURyTzg2MWlnYUtyZmFhd3JGZw?oc=5"
    ],
    "zametki": [
     {
@@ -250,6 +299,12 @@
      "zagolovok": "Castilla y León cierra por \"parón organizativo\" un centro de lobos - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1YtWnZsd1hxZDFLeDUxNzB0T283Y0ZUZl81TnVYS2VaUGFZQzVpOVNUUllqUjdLdmd4bXFDbUlQX3RiZmlKNVVCRmJjeUllN1ZZMmYyNm9ZODAyU1lNbFcwVC01bW56Mko1eE02WlJsUEtQeWpzTFQtVVdvZlJIRFB6TURYampOdzBnWmtnRGtCM0RBcjI2cHE2dmFWZVBLNFE?oc=5",
      "vremya": "2026-12-30T12:01Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La vivienda se encarece un 21,2% en noviembre en Canarias y las operaciones caen un 15,9% - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbG14cTd1bFRQRUEzREZ2YVRXNjRPVkk2cVEyc2N5N1N2VFY0bll4elJ1ZXFnWm5JQ2VQQXF1RGlydEFyeGxLVF94WUlZSURBQUktem1QLUt3SXNjaWFLbm42YzZDY3Z3bmk1VUtITHNCTnozWGhVVFBjQ3RFaTNwTTJ3VERQSkFrMndHMVQxM0hmRk9tcmx1bGlWVVBiSGhkRUV0VjVmVklOTHBaQURyTzg2MWlnYUtyZmFhd3JGZw?oc=5",
+     "vremya": "2026-12-30T12:12Z"
     }
    ]
   },
@@ -284,6 +339,26 @@
      "zagolovok": "Armengol ve «alucinante» que Feijóo vaya a la investidura sin un acuerdo previo con Vox - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RQWYyMmJkQXl4djBOa255am5KdGdBQzI3Yk5RRHJack5TcnNUU0JtRlR4ZWF0SnNNbktBR2ktWG9sZFVZY0ZLN3ZDUEIxZHo4Y1ZCQXp0dkRKS0g1RVZsQklXSzRUQWY3U0NHWVlXdWpxNU95Y3FvQThTUXFva0U?oc=5",
      "vremya": "2026-12-30T11:45Z"
+    }
+   ]
+  },
+  {
+   "tema": "Ascienden a 10 muertos y 27 heridos tras el ataque ucraniano contra una región fronteriza rusa - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-30T11:07Z",
+   "poslednee": "2026-12-30T11:07Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBJb3NSVWlnVGZxY253QVZPSzU3al80VEJYODV5QjBrbXFOY2tOOEEtdkVrVE42WXE0bk5PcmhrWmwwWVljUG9yNUhLdEZkOF81d2J2V2laOG1rZjZGaS1uOVVWNXFPZmVXaFNHTmtIaGhpdw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Ascienden a 10 muertos y 27 heridos tras el ataque ucraniano contra una región fronteriza rusa - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJb3NSVWlnVGZxY253QVZPSzU3al80VEJYODV5QjBrbXFOY2tOOEEtdkVrVE42WXE0bk5PcmhrWmwwWVljUG9yNUhLdEZkOF81d2J2V2laOG1rZjZGaS1uOVVWNXFPZmVXaFNHTmtIaGhpdw?oc=5",
+     "vremya": "2026-12-30T11:07Z"
     }
    ]
   },
@@ -640,26 +715,6 @@
      "zagolovok": "Seis provincias en aviso por nieblas y el litoral norte por olas de hasta 5 metros - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Cd2VXMlM0dDJObGJnVFF1TDlEdkFWSTZLSGtJbC1HT29ZVjlNNmZLNElhb1NBN3JpVmNrU0JoY0FQWGx3d3N0cnh6em9pU3lpZ2VxanhkTTRKeXV5azlJdlFmTVRQcE0?oc=5",
      "vremya": "2026-12-30T07:07Z"
-    }
-   ]
-  },
-  {
-   "tema": "El año en el que la crisis de la vivienda estalló en las calles: precios récord, hipotecas más caras y frenazo en las compras",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-30T06:31Z",
-   "poslednee": "2026-12-30T06:31Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/ano-que-crisis-vivienda-estallo-las-calles-precios-record-hipotecas-mas-caras-frenazo-las-compras_7074989_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El año en el que la crisis de la vivienda estalló en las calles: precios récord, hipotecas más caras y frenazo en las compras",
-     "ssylka": "https://www.20minutos.es/nacional/ano-que-crisis-vivienda-estallo-las-calles-precios-record-hipotecas-mas-caras-frenazo-las-compras_7074989_0.html",
-     "vremya": "2026-12-30T06:31Z"
     }
    ]
   }
