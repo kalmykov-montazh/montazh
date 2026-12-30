@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-30T14:32Z",
+ "obnovleno": "2026-12-30T14:53Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 19 свежих",
-  "RTVE: 2 подходящих из 83 свежих",
-  "El País: 4 подходящих из 11 свежих",
-  "El Mundo: 3 подходящих из 11 свежих",
-  "20minutos: 3 подходящих из 19 свежих",
-  "Europa Press: 3 подходящих из 5 свежих",
+  "EFE: 3 подходящих из 19 свежих",
+  "RTVE: 2 подходящих из 71 свежих",
+  "El País: 3 подходящих из 9 свежих",
+  "El Mundo: 2 подходящих из 8 свежих",
+  "20minutos: 4 подходящих из 16 свежих",
+  "Europa Press: 2 подходящих из 4 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -169,6 +169,68 @@
    ]
   },
   {
+   "tema": "Escobar asegura que en 2026 se han atendido problemas como vivienda y las Cien Tiendas - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-30T11:32Z",
+   "poslednee": "2026-12-30T14:45Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE10ME9Ib09PeTAxTUhRRG9EbGdqYnRVRGxUbVNndVRBWUZhbUtDa3JyX2lZUDBPRWItQUlWM0tkc1JaZ2lXcnVVWUp5RlNQemFNZlNMR0Q3V3d0Y2FFOTRCSnhkamNfZGNQS0VhT0VwOA?oc=5",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUExmeU9GTnM5VjVPN3NTOUlsXzRLaFQ1YXhiZ3NBYjRLMXktTzJOSFNmWHZXaTgwSHI3RGpvRlZ1V2ZxMlNuQjBibV9GbGxGRDBWanQweDhuQ0JNUldNQ3F4UEVTbnpmUGRMMkRYM1JpTzNQVnRwcnJ1cGZyVXQ4eF9NakRFNTU0OGhMOFZXMGMxcFZNd2tDWGxWbFJVOHEyUjdwRHE0ekstQ1o0cXAxLS1yZG9MNTBqMGhyZmFmVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQTdJSlpQNzJ3VlNDMkhNZHo0REtmWUpfa3ZyLUY5bk5OOFhnU2tfUnFWMmhCcW5ZWHNQMzNzU0QxaDBLQUdLcllhZzAzNUtYeEJUSGhTaER2TTJxREE4REFicXJmY0hKX2tmdjRHSDZLN256b3doZnNkcHdmZHdDZVpRUF8tbzl6ZzlQX0J1VnlGbjNsaUdNS2ZFekZVZDg0UVNWM0NTNmhWSVZvV0dqbnpQNjIwQXZqbHh3LThXeXdGZk9vZ0E?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1YtWnZsd1hxZDFLeDUxNzB0T283Y0ZUZl81TnVYS2VaUGFZQzVpOVNUUllqUjdLdmd4bXFDbUlQX3RiZmlKNVVCRmJjeUllN1ZZMmYyNm9ZODAyU1lNbFcwVC01bW56Mko1eE02WlJsUEtQeWpzTFQtVVdvZlJIRFB6TURYampOdzBnWmtnRGtCM0RBcjI2cHE2dmFWZVBLNFE?oc=5",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbG14cTd1bFRQRUEzREZ2YVRXNjRPVkk2cVEyc2N5N1N2VFY0bll4elJ1ZXFnWm5JQ2VQQXF1RGlydEFyeGxLVF94WUlZSURBQUktem1QLUt3SXNjaWFLbm42YzZDY3Z3bmk1VUtITHNCTnozWGhVVFBjQ3RFaTNwTTJ3VERQSkFrMndHMVQxM0hmRk9tcmx1bGlWVVBiSGhkRUV0VjVmVklOTHBaQURyTzg2MWlnYUtyZmFhd3JGZw?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM2RXbmM0R2ZiOGVrZXZSTGxCbzQ3bVFLWGw4aEt1cFZwbnhCX29xSU9JQkJDYzdqN0xwczZwWmlBeWwwakRqOFBZWWo4X2pEaEtNNkk0NXdnVzRpOWtGRHU5MmtvLW9qc1ljaFNwVjNKS1B5MGFQVVN6SjJjZ0xTN05BRlFvYmJqS0t4cDlWLUZPQzg?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3lqVE5VRmp1alF0MkxHWHpQMVZVRUxWOE9QcmVQbW5UNXFlekNTc01xdDZ5U1FwZDFJRWgzV0VRYWNzc21EVG51b2l3OHJSQ25JVm1aTkU2VUxEaF9NUkVIclA0R1dHazRpdnRNLXRadzNXa2VwcnlmclJjd2Q4Ymk0SmFFbF80alVNazJTbDQ4RDRHeTJVR29QYnp2V0liVjJLcDVJcmJXZG9DdFR1YXFFaWVVcm9DUEVKaVlzVHM?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La vivienda se encarece un 14,5% en noviembre y las operaciones caen un 16,9%, su mayor caída - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10ME9Ib09PeTAxTUhRRG9EbGdqYnRVRGxUbVNndVRBWUZhbUtDa3JyX2lZUDBPRWItQUlWM0tkc1JaZ2lXcnVVWUp5RlNQemFNZlNMR0Q3V3d0Y2FFOTRCSnhkamNfZGNQS0VhT0VwOA?oc=5",
+     "vremya": "2026-12-30T11:32Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La vivienda se encarece en Castilla y León el 19 por ciento en noviembre hasta 1.490 euros por metro cuadrado - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUExmeU9GTnM5VjVPN3NTOUlsXzRLaFQ1YXhiZ3NBYjRLMXktTzJOSFNmWHZXaTgwSHI3RGpvRlZ1V2ZxMlNuQjBibV9GbGxGRDBWanQweDhuQ0JNUldNQ3F4UEVTbnpmUGRMMkRYM1JpTzNQVnRwcnJ1cGZyVXQ4eF9NakRFNTU0OGhMOFZXMGMxcFZNd2tDWGxWbFJVOHEyUjdwRHE0ekstQ1o0cXAxLS1yZG9MNTBqMGhyZmFmVQ?oc=5",
+     "vremya": "2026-12-30T11:57Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Córdoba, Almería y Sevilla lideran la rentabilidad para comprar una vivienda para alquilar - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQTdJSlpQNzJ3VlNDMkhNZHo0REtmWUpfa3ZyLUY5bk5OOFhnU2tfUnFWMmhCcW5ZWHNQMzNzU0QxaDBLQUdLcllhZzAzNUtYeEJUSGhTaER2TTJxREE4REFicXJmY0hKX2tmdjRHSDZLN256b3doZnNkcHdmZHdDZVpRUF8tbzl6ZzlQX0J1VnlGbjNsaUdNS2ZFekZVZDg0UVNWM0NTNmhWSVZvV0dqbnpQNjIwQXZqbHh3LThXeXdGZk9vZ0E?oc=5",
+     "vremya": "2026-12-30T12:01Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Castilla y León cierra por \"parón organizativo\" un centro de lobos - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1YtWnZsd1hxZDFLeDUxNzB0T283Y0ZUZl81TnVYS2VaUGFZQzVpOVNUUllqUjdLdmd4bXFDbUlQX3RiZmlKNVVCRmJjeUllN1ZZMmYyNm9ZODAyU1lNbFcwVC01bW56Mko1eE02WlJsUEtQeWpzTFQtVVdvZlJIRFB6TURYampOdzBnWmtnRGtCM0RBcjI2cHE2dmFWZVBLNFE?oc=5",
+     "vremya": "2026-12-30T12:01Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La vivienda se encarece un 21,2% en noviembre en Canarias y las operaciones caen un 15,9% - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbG14cTd1bFRQRUEzREZ2YVRXNjRPVkk2cVEyc2N5N1N2VFY0bll4elJ1ZXFnWm5JQ2VQQXF1RGlydEFyeGxLVF94WUlZSURBQUktem1QLUt3SXNjaWFLbm42YzZDY3Z3bmk1VUtITHNCTnozWGhVVFBjQ3RFaTNwTTJ3VERQSkFrMndHMVQxM0hmRk9tcmx1bGlWVVBiSGhkRUV0VjVmVklOTHBaQURyTzg2MWlnYUtyZmFhd3JGZw?oc=5",
+     "vremya": "2026-12-30T12:12Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Madrid recurre ante el Tribunal Constitucional el decreto estatal de vivienda por invadir competencias - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM2RXbmM0R2ZiOGVrZXZSTGxCbzQ3bVFLWGw4aEt1cFZwbnhCX29xSU9JQkJDYzdqN0xwczZwWmlBeWwwakRqOFBZWWo4X2pEaEtNNkk0NXdnVzRpOWtGRHU5MmtvLW9qc1ljaFNwVjNKS1B5MGFQVVN6SjJjZ0xTN05BRlFvYmJqS0t4cDlWLUZPQzg?oc=5",
+     "vremya": "2026-12-30T12:44Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Escobar asegura que en 2026 se han atendido problemas como vivienda y las Cien Tiendas - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3lqVE5VRmp1alF0MkxHWHpQMVZVRUxWOE9QcmVQbW5UNXFlekNTc01xdDZ5U1FwZDFJRWgzV0VRYWNzc21EVG51b2l3OHJSQ25JVm1aTkU2VUxEaF9NUkVIclA0R1dHazRpdnRNLXRadzNXa2VwcnlmclJjd2Q4Ymk0SmFFbF80alVNazJTbDQ4RDRHeTJVR29QYnp2V0liVjJLcDVJcmJXZG9DdFR1YXFFaWVVcm9DUEVKaVlzVHM?oc=5",
+     "vremya": "2026-12-30T14:45Z"
+    }
+   ]
+  },
+  {
    "tema": "Clavijo dice que Feijóo aún no ha pedido el apoyo de CC para su investidura y celebra que haya nuevo gobierno \"pronto\"",
    "izdaniy": 1,
    "izdaniya": [
@@ -185,6 +247,26 @@
      "zagolovok": "Clavijo dice que Feijóo aún no ha pedido el apoyo de CC para su investidura y celebra que haya nuevo gobierno \"pronto\"",
      "ssylka": "https://www.europapress.es/islas-canarias/noticia-clavijo-dice-feijoo-aun-no-pedido-apoyo-cc-investidura-celebra-haya-nuevo-gobierno-pronto-20261230151629.html",
      "vremya": "2026-12-30T14:16Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno cifra en 2.151 los menores migrantes reubicados en comunidades autónomas entre 2025 y 2026",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-30T13:56Z",
+   "poslednee": "2026-12-30T13:56Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/gobierno-cifra-2-151-los-menores-migrantes-reubicados-comunidades-autonomas-entre-2025-2026_7079169_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno cifra en 2.151 los menores migrantes reubicados en comunidades autónomas entre 2025 y 2026",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-cifra-2-151-los-menores-migrantes-reubicados-comunidades-autonomas-entre-2025-2026_7079169_0.html",
+     "vremya": "2026-12-30T13:56Z"
     }
    ]
   },
@@ -254,22 +336,15 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-30T08:53Z",
+   "pervoe": "2026-12-30T10:42Z",
    "poslednee": "2026-12-30T13:24Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWZsUFUxVE5fWTc1VFZfUTZtdzNXRUlCR0laVzU2Wnd0TjhvMjNvbVd2dWU3WDNFNFhTbDdKUGoxMzBxQ3lMejZtWVEyOWIwWUcycnlsem5VZTd4Z3hWUDlvZ1VybXlJTGtGWkRXS1JfclNscVk1dmNaTUMyU0ZYMWN4N2tqQUU2a2lyOA?oc=5",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXBodUVCRU5EbzlMU05qOV8yZ0hvbUYtRTlVMVFFOUN1bmY5OEF3T3ZHb0JQOExmUllheHA4cUFGMDFMazY1NkRlRjJ3bjZoOF9HZXl2cVNRYmYwSmY4TzkwWkRzQ28wT3FDYW1lUVhiN2NsOTNkUUQ1ZUtFWlUyYmV1MFAxQ2xnendWbGlzMA?oc=5",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWw5dG1zSEdtUlctUWJLVE1QZnc0a1k1VGUxaDRsUm5VN3ktczYwc2poaWlQOTNuLVJPTnVNU3RCWVVVRG1Oek51WTJQS2dwY2RleWhSRWdQX0Z5X3B1X1p4ODR5d2FLdm85YlpXckltNm9UUjNncU40YWFoNXJDLUtVWFBwY0lVWVFJ?oc=5",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxORnZvVTE1RVV5M2w5RkcwaWNMQ3plLXlYb3RHaElpYUMyZGwzUUM0MmNWWUktY1hGS29BMGo5SXFIcmwwYlBfS3FGanNyQjZoaV9OLUZzZ1VPMGViOW91MkRzeFFxVFJBNUZYMUlhcTdCRGMzS3dmWjBqem9iVW5HbmtDZTZtZDRBelRCNWJFN0pqd1lSTVNHM0NvNkhYQnd4cXRVLQ?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVm9jbmpoR2d3YS1vWlRjZWMwVmsyUHhjYUZGOF9wTjZWbzFLdlVvWVhaQk94aVhBbVJQWFdldkJVZk5TZTgwekhIcVV0ektTUVU5N2ZtVEI5NW5uTnhDeGxBRnMxQUZURGZzakh4TWsydlBOZUNPWmx5NWY1eml2MmYyTEtWRG9BM1Ntc0pn?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Carret y Alamos - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWZsUFUxVE5fWTc1VFZfUTZtdzNXRUlCR0laVzU2Wnd0TjhvMjNvbVd2dWU3WDNFNFhTbDdKUGoxMzBxQ3lMejZtWVEyOWIwWUcycnlsem5VZTd4Z3hWUDlvZ1VybXlJTGtGWkRXS1JfclNscVk1dmNaTUMyU0ZYMWN4N2tqQUU2a2lyOA?oc=5",
-     "vremya": "2026-12-30T08:53Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Listado de municipios de La Rioja en Elecciones Generales 2016 al Congreso - RTVE.es",
@@ -400,61 +475,6 @@
      "zagolovok": "El juez deja al borde del banquillo a un capitán de la Guardia Civil acusado de ayudar a colar alijos de cocaína por el puerto de Valencia",
      "ssylka": "https://elpais.com/espana/2026-12-30/el-juez-deja-al-borde-del-banquillo-a-un-capitan-de-la-guardia-civil-que-ayudo-a-colar-grandes-alijos-de-cocaina-por-el-puerto-de-valencia.html",
      "vremya": "2026-12-30T12:47Z"
-    }
-   ]
-  },
-  {
-   "tema": "Madrid recurre ante el Tribunal Constitucional el decreto estatal de vivienda por invadir competencias - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-30T11:32Z",
-   "poslednee": "2026-12-30T12:44Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE10ME9Ib09PeTAxTUhRRG9EbGdqYnRVRGxUbVNndVRBWUZhbUtDa3JyX2lZUDBPRWItQUlWM0tkc1JaZ2lXcnVVWUp5RlNQemFNZlNMR0Q3V3d0Y2FFOTRCSnhkamNfZGNQS0VhT0VwOA?oc=5",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUExmeU9GTnM5VjVPN3NTOUlsXzRLaFQ1YXhiZ3NBYjRLMXktTzJOSFNmWHZXaTgwSHI3RGpvRlZ1V2ZxMlNuQjBibV9GbGxGRDBWanQweDhuQ0JNUldNQ3F4UEVTbnpmUGRMMkRYM1JpTzNQVnRwcnJ1cGZyVXQ4eF9NakRFNTU0OGhMOFZXMGMxcFZNd2tDWGxWbFJVOHEyUjdwRHE0ekstQ1o0cXAxLS1yZG9MNTBqMGhyZmFmVQ?oc=5",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQTdJSlpQNzJ3VlNDMkhNZHo0REtmWUpfa3ZyLUY5bk5OOFhnU2tfUnFWMmhCcW5ZWHNQMzNzU0QxaDBLQUdLcllhZzAzNUtYeEJUSGhTaER2TTJxREE4REFicXJmY0hKX2tmdjRHSDZLN256b3doZnNkcHdmZHdDZVpRUF8tbzl6ZzlQX0J1VnlGbjNsaUdNS2ZFekZVZDg0UVNWM0NTNmhWSVZvV0dqbnpQNjIwQXZqbHh3LThXeXdGZk9vZ0E?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1YtWnZsd1hxZDFLeDUxNzB0T283Y0ZUZl81TnVYS2VaUGFZQzVpOVNUUllqUjdLdmd4bXFDbUlQX3RiZmlKNVVCRmJjeUllN1ZZMmYyNm9ZODAyU1lNbFcwVC01bW56Mko1eE02WlJsUEtQeWpzTFQtVVdvZlJIRFB6TURYampOdzBnWmtnRGtCM0RBcjI2cHE2dmFWZVBLNFE?oc=5",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbG14cTd1bFRQRUEzREZ2YVRXNjRPVkk2cVEyc2N5N1N2VFY0bll4elJ1ZXFnWm5JQ2VQQXF1RGlydEFyeGxLVF94WUlZSURBQUktem1QLUt3SXNjaWFLbm42YzZDY3Z3bmk1VUtITHNCTnozWGhVVFBjQ3RFaTNwTTJ3VERQSkFrMndHMVQxM0hmRk9tcmx1bGlWVVBiSGhkRUV0VjVmVklOTHBaQURyTzg2MWlnYUtyZmFhd3JGZw?oc=5",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM2RXbmM0R2ZiOGVrZXZSTGxCbzQ3bVFLWGw4aEt1cFZwbnhCX29xSU9JQkJDYzdqN0xwczZwWmlBeWwwakRqOFBZWWo4X2pEaEtNNkk0NXdnVzRpOWtGRHU5MmtvLW9qc1ljaFNwVjNKS1B5MGFQVVN6SjJjZ0xTN05BRlFvYmJqS0t4cDlWLUZPQzg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La vivienda se encarece un 14,5% en noviembre y las operaciones caen un 16,9%, su mayor caída - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10ME9Ib09PeTAxTUhRRG9EbGdqYnRVRGxUbVNndVRBWUZhbUtDa3JyX2lZUDBPRWItQUlWM0tkc1JaZ2lXcnVVWUp5RlNQemFNZlNMR0Q3V3d0Y2FFOTRCSnhkamNfZGNQS0VhT0VwOA?oc=5",
-     "vremya": "2026-12-30T11:32Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La vivienda se encarece en Castilla y León el 19 por ciento en noviembre hasta 1.490 euros por metro cuadrado - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUExmeU9GTnM5VjVPN3NTOUlsXzRLaFQ1YXhiZ3NBYjRLMXktTzJOSFNmWHZXaTgwSHI3RGpvRlZ1V2ZxMlNuQjBibV9GbGxGRDBWanQweDhuQ0JNUldNQ3F4UEVTbnpmUGRMMkRYM1JpTzNQVnRwcnJ1cGZyVXQ4eF9NakRFNTU0OGhMOFZXMGMxcFZNd2tDWGxWbFJVOHEyUjdwRHE0ekstQ1o0cXAxLS1yZG9MNTBqMGhyZmFmVQ?oc=5",
-     "vremya": "2026-12-30T11:57Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Córdoba, Almería y Sevilla lideran la rentabilidad para comprar una vivienda para alquilar - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQTdJSlpQNzJ3VlNDMkhNZHo0REtmWUpfa3ZyLUY5bk5OOFhnU2tfUnFWMmhCcW5ZWHNQMzNzU0QxaDBLQUdLcllhZzAzNUtYeEJUSGhTaER2TTJxREE4REFicXJmY0hKX2tmdjRHSDZLN256b3doZnNkcHdmZHdDZVpRUF8tbzl6ZzlQX0J1VnlGbjNsaUdNS2ZFekZVZDg0UVNWM0NTNmhWSVZvV0dqbnpQNjIwQXZqbHh3LThXeXdGZk9vZ0E?oc=5",
-     "vremya": "2026-12-30T12:01Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Castilla y León cierra por \"parón organizativo\" un centro de lobos - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1YtWnZsd1hxZDFLeDUxNzB0T283Y0ZUZl81TnVYS2VaUGFZQzVpOVNUUllqUjdLdmd4bXFDbUlQX3RiZmlKNVVCRmJjeUllN1ZZMmYyNm9ZODAyU1lNbFcwVC01bW56Mko1eE02WlJsUEtQeWpzTFQtVVdvZlJIRFB6TURYampOdzBnWmtnRGtCM0RBcjI2cHE2dmFWZVBLNFE?oc=5",
-     "vremya": "2026-12-30T12:01Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La vivienda se encarece un 21,2% en noviembre en Canarias y las operaciones caen un 15,9% - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbG14cTd1bFRQRUEzREZ2YVRXNjRPVkk2cVEyc2N5N1N2VFY0bll4elJ1ZXFnWm5JQ2VQQXF1RGlydEFyeGxLVF94WUlZSURBQUktem1QLUt3SXNjaWFLbm42YzZDY3Z3bmk1VUtITHNCTnozWGhVVFBjQ3RFaTNwTTJ3VERQSkFrMndHMVQxM0hmRk9tcmx1bGlWVVBiSGhkRUV0VjVmVklOTHBaQURyTzg2MWlnYUtyZmFhd3JGZw?oc=5",
-     "vremya": "2026-12-30T12:12Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Madrid recurre ante el Tribunal Constitucional el decreto estatal de vivienda por invadir competencias - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM2RXbmM0R2ZiOGVrZXZSTGxCbzQ3bVFLWGw4aEt1cFZwbnhCX29xSU9JQkJDYzdqN0xwczZwWmlBeWwwakRqOFBZWWo4X2pEaEtNNkk0NXdnVzRpOWtGRHU5MmtvLW9qc1ljaFNwVjNKS1B5MGFQVVN6SjJjZ0xTN05BRlFvYmJqS0t4cDlWLUZPQzg?oc=5",
-     "vremya": "2026-12-30T12:44Z"
     }
    ]
   },
@@ -738,19 +758,12 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-30T08:52Z",
+   "pervoe": "2026-12-30T09:45Z",
    "poslednee": "2026-12-30T09:45Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxQLTFwZzdZTTcxeThBb2prQjA1RUpKSVhQajJjYVNEQ0gwYjNKR05uWHhSN2owNHNFV3IteU5RV0xRdVBMOUJJY1QxVF9KWlNiNEMwODZHR0hpTDZrWkVqYlJDS1RzUndMN2FXOUhZanFxZ2dFZjQ4bV9XclpSRTJ1Ujh3T3VWT1FRd01RUjlXVmJRLTNBWEFfSll2eFhGdw?oc=5",
     "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNYjR4RFpsQWljUlVUU1RrUDVNd1UxTFlrVEdfR0lSUlFMM21XLWhXSTdaYkN6U2lUb0tZZGNOSkJfY2xEYUhIM1ZMYWNVMzA4U29IQmhaMkczWERKalhFZkpXaVFxbjhfVjdENGVqYnJpem5nNTNJcUhJdXlTWnZPeGJZUjhSclBuNzV1TkFCMjF0VjB5TWdseEFsVjNXVFVzcFZEakRzdmNaRE5ONEpXR3FoMTgyNFRHZ3pjUUdyb3ctX2hFYUpkTmsyRXRhZUlTcHpUb3B1TF9hR00yVEFZSkJVdTVZYUhSdEUxT2tWRFJrNWJSemF4ZjZmQjNTVE45NjFhMWR6WlVMR3FveEpUY25JNzVNNWJhQ3ZfRUZkcnpDTWFPVUt0ZzI4ZlZLMHA3Z1FmQ01weGxUVHJkcmNadkFzNmR1S1hWZ3RLWGo2ckVPeUll?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno en funciones ve \"clandestinas\" las negociaciones de PP y Vox - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLTFwZzdZTTcxeThBb2prQjA1RUpKSVhQajJjYVNEQ0gwYjNKR05uWHhSN2owNHNFV3IteU5RV0xRdVBMOUJJY1QxVF9KWlNiNEMwODZHR0hpTDZrWkVqYlJDS1RzUndMN2FXOUhZanFxZ2dFZjQ4bV9XclpSRTJ1Ujh3T3VWT1FRd01RUjlXVmJRLTNBWEFfSll2eFhGdw?oc=5",
-     "vremya": "2026-12-30T08:52Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "El Gobierno en funciones confirma que habrá un último consejo de ministros a principios de año mientras critica la clandestinidad con la que asegura que están negociando PP y VOX el acuerdo programatico para la legislatura - RTVE Stories",
@@ -776,46 +789,6 @@
      "zagolovok": "El SMI sube un 5,3% a partir de este viernes, hasta los 1.286 euros mensuales",
      "ssylka": "https://www.europapress.es/economia/laboral-00346/noticia-smi-sube-53-partir-viernes-1286-euros-mensuales-20261230101149.html",
      "vremya": "2026-12-30T09:11Z"
-    }
-   ]
-  },
-  {
-   "tema": "Dime cómo vas al trabajo y te diré cuánto te ha afectado la inflación: el combustible marca la diferencia en 2026 - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-30T08:47Z",
-   "poslednee": "2026-12-30T08:47Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU1NNMy1JMTVWVkZIRFAzbFliV2ZaSDJLYkVnbTJFWlNTNzcwVnhqb05DSUM1VGM3YmYzUDRrV3VkOWc2YVNmbUxKQWlkQWhPU3hQNUpHN1NnZ2JRNUVqc3g2dUdVT3hoWU5hQ284ZFc0cFJxTHF0YkszalpIaXlRekJONE93cW5CaHZFd0ViYzdTN1Nk?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Dime cómo vas al trabajo y te diré cuánto te ha afectado la inflación: el combustible marca la diferencia en 2026 - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU1NNMy1JMTVWVkZIRFAzbFliV2ZaSDJLYkVnbTJFWlNTNzcwVnhqb05DSUM1VGM3YmYzUDRrV3VkOWc2YVNmbUxKQWlkQWhPU3hQNUpHN1NnZ2JRNUVqc3g2dUdVT3hoWU5hQ284ZFc0cFJxTHF0YkszalpIaXlRekJONE93cW5CaHZFd0ViYzdTN1Nk?oc=5",
-     "vremya": "2026-12-30T08:47Z"
-    }
-   ]
-  },
-  {
-   "tema": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-30T08:44Z",
-   "poslednee": "2026-12-30T08:44Z",
-   "ssylki": [
-    "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
-     "ssylka": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
-     "vremya": "2026-12-30T08:44Z"
     }
    ]
   }
