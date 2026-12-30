@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+30.12 Газ по регулируемому тарифу с 1 января дороже на 0 | https://kalmykovgroup.com/novosti/2026-12-30-gaz-po-reguliruemomu-tarifu-s-1-yanvarya-dorozhe-na-0-54-tse | коротко
 30.12 Задержан за взлом ДГТ | https://kalmykovgroup.com/novosti/2026-12-30-zaderzhan-podozrevaemyy-v-atake-na-dgt-u-nego-nashli-dannye | полная
 30.12 Инфляция декабрь | https://kalmykovgroup.com/novosti/2026-12-30-inflyatsiya-v-ispanii-snizilas-do-3-5-za-god-pomoglo-toplivo | полная
 30.12 Новые квартиры рекорд цены | https://kalmykovgroup.com/novosti/2026-12-30-novaya-kvartira-80-m-podorozhala-primerno-na-27-000-za-god | полная
@@ -38,4 +39,3 @@
 21.12 Скидка на бензин в январе 15 центов вместо 20 на д | https://kalmykovgroup.com/novosti/2026-12-21-skidka-na-benzin-v-yanvare-15-tsentov-vmesto-20-na-dizel-ost | коротко
 21.12 Перец и семена, список вырос | https://kalmykovgroup.com/novosti/2026-12-21-spisok-produktov-s-yadovitymi-semenami-v-ispanii-snova-vyros | коротко
 21.12 Последний Совет министров Санчеса | https://kalmykovgroup.com/novosti/2026-12-21-pravitelstvo-pomiluet-byvshego-genprokurora-osuzhdennogo-na | полная
-20.12 Пять декретов во вторник | https://kalmykovgroup.com/novosti/2026-12-20-vo-vtornik-69-deputatov-reshat-sudbu-pensiy-3-5-i-esche-4-de | полная
