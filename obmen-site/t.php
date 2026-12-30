@@ -8,6 +8,7 @@
 // 15 з однієї адреси, 60 усього. Понад межу сервер не звертається, людину веде на коротке посилання.
 $ERID = [
   '_/JL1aw7I4' => '', 'airalo/yewyypFS' => '', 'autoeurope/xafmmmCE' => '2VtzqvskUKH', 'radicalstorage/8vQuy2Yy' => '', 'tiqets/RYnUEmyx' => '', 'yesim/hqDJ19GF' => '',
+  '_/3NLcGGnd' => '', 'airalo/NmyLtxze' => '', 'airalo/PgwbtcYW' => '', 'radicalstorage/sGwhMNxa' => '', 'tiqets/PzFHbXTy' => '', 'yesim/BI0dV1Hy' => '', 'yesim/PXE3l8no' => '',
 ];
 // 30.12.2026: у статтях старі коди, які могли бути створені від іншого проєкту. Міняємо на посилання проєкту Obmen-gagarina (605560),
 // бо Travelpayouts рахує кожен сайт окремим проєктом. Trip.com і GetYourGuide для цього сайту не схвалені, з сайту прибрані.
@@ -15,10 +16,17 @@ $ZAMINA = [
   '_/aOxEJWVl' => 'JL1aw7I4', 'airalo/hpwIoKAX' => 'yewyypFS', 'autoeurope/0rboGHqQ' => 'xafmmmCE',
   'radicalstorage/GETely1E' => '8vQuy2Yy', 'tiqets/a8zFSilw' => 'RYnUEmyx', 'yesim/zUjs2mVk' => 'hqDJ19GF',
 ];
+// 31.12.2026: сторінка партнера мовою нашої сторінки. l=ru у посиланні або людина прийшла з /ru/. Немає рядка — у партнера цієї мови немає
+$MOVA = [
+  'uk' => ['airalo/yewyypFS' => 'NmyLtxze', 'yesim/hqDJ19GF' => 'BI0dV1Hy'],
+  'ru' => ['airalo/yewyypFS' => 'PgwbtcYW', 'yesim/hqDJ19GF' => 'PXE3l8no', 'tiqets/RYnUEmyx' => 'PzFHbXTy', '_/JL1aw7I4' => '3NLcGGnd', 'radicalstorage/8vQuy2Yy' => 'sGwhMNxa'],
+];
 const TP_KESH = 100, TP_IP = 15, TP_USI = 60;
 $s = strtolower(par('s')); $c = par('c');
 if (!preg_match('/^(_|[a-z0-9][a-z0-9-]{0,39})$/D', $s) || !preg_match('/^[A-Za-z0-9]{1,24}$/D', $c)) { http_response_code(404); exit('Not found'); }
-$c = $ZAMINA["$s/$c"] ?? $c; $key = "$s/$c"; $e = $ERID[$key] ?? '';
+$c = $ZAMINA["$s/$c"] ?? $c;
+$mova = par('l') === 'ru' || preg_match('~^https://obmen-gagarina\.site/ru(/|$)~', (string)($_SERVER['HTTP_REFERER'] ?? '')) ? 'ru' : 'uk';
+$c = $MOVA[$mova]["$s/$c"] ?? $c; $key = "$s/$c"; $e = $ERID[$key] ?? '';
 $short = 'https://' . ($s === '_' ? '' : $s . '.') . 'tpk.ro/' . $c . ($e !== '' ? '?erid=' . $e : '');
 $cf = __DIR__ . '/_data/tp-cache.json';
 $cache = is_file($cf) ? (json_decode(@file_get_contents($cf), true) ?: []) : [];

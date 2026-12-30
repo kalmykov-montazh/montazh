@@ -115,7 +115,7 @@ function og_week_text($k, $d) {
 function og_calc($sel = 'USD_buy') { $o = ['USD_buy' => 'USD → грн', 'EUR_buy' => 'EUR → грн', 'PLN_buy' => 'PLN → грн', 'USD_sell' => 'грн → USD', 'EUR_sell' => 'грн → EUR', 'PLN_sell' => 'грн → PLN', 'EURUSD_sell' => 'USD → EUR', 'EURUSD_buy' => 'EUR → USD']; $l = og_ru() ? '&amp;l=ru' : ''; ?>
 <section class="calcb"><h2 data-noi18n="1"><?= og_t('Порахувати суму', 'Посчитать сумму') ?></h2>
 <div class="calc"><input id="ca" type="text" inputmode="decimal" value="1000" aria-label="Сума"><select id="cf" aria-label="Напрямок обміну"><?php foreach ($o as $k => $v) echo '<option value="' . $k . '"' . ($k === $sel ? ' selected' : '') . '>' . $v . '</option>'; ?></select><output id="cr" for="ca cf" data-noi18n="1">—</output></div>
-<div class="yd" data-noi18n="1"><p><?= og_t('Їдете за кордон?', 'Едете за границу?') ?></p><a href="/nash.php?k=hotel<?= $l ?>" target="_blank" rel="sponsored noopener"><?= og_ico('bed-double') ?><?= og_t('Готелі', 'Отели') ?></a><a href="/orenda-avto"><?= og_ico('car') ?><?= og_t('Авто', 'Авто') ?></a><a href="/nash.php?k=avia<?= $l ?>" target="_blank" rel="sponsored noopener"><?= og_ico('plane') ?><?= og_t('Квитки', 'Билеты') ?></a><a href="/t.php?s=airalo&amp;c=hpwIoKAX&amp;erid=2VtzqveQanB" target="_blank" rel="sponsored noopener"><?= og_ico('smartphone') ?>eSIM</a></div>
+<div class="yd" data-noi18n="1"><p><?= og_t('Їдете за кордон?', 'Едете за границу?') ?></p><a href="/nash.php?k=hotel<?= $l ?>" target="_blank" rel="sponsored noopener"><?= og_ico('bed-double') ?><?= og_t('Готелі', 'Отели') ?></a><a href="/orenda-avto"><?= og_ico('car') ?><?= og_t('Авто', 'Авто') ?></a><a href="/nash.php?k=avia<?= $l ?>" target="_blank" rel="sponsored noopener"><?= og_ico('plane') ?><?= og_t('Квитки', 'Билеты') ?></a><a href="/t.php?s=airalo&amp;c=hpwIoKAX&amp;erid=2VtzqveQanB<?= $l ?>" target="_blank" rel="sponsored noopener"><?= og_ico('smartphone') ?>eSIM</a></div>
 </section>
 <?php }
 
@@ -206,6 +206,6 @@ function og_news_text($n, $len = 130) {
 function og_news_cards($list) { foreach ($list as $n) echo '<a class="nc" href="/novyny/' . e($n['slug']) . '"><small>' . e(news_date_ua($n['date'])) . '</small><b data-noi18n="1">' . e(og_news_head($n)) . '</b><span>' . e(og_news_text($n)) . '</span></a>'; }
 
 // Партнерська картка
-function og_partner($img, $brand, $what, $txt, $url, $track) { ?>
+function og_partner($img, $brand, $what, $txt, $url, $track) { if (og_ru() && strpos($url, '/t.php?') === 0) $url .= '&l=ru'; ?>
 <a class="pc" href="<?= e($url) ?>" target="_blank" rel="sponsored noopener" data-trip="<?= $track ?>"><img src="/foto/<?= $img ?>" alt="" width="480" height="270" loading="lazy"><span class="pb"><small><?= e($brand) ?></small><b><?= e($what) ?></b><span><?= e($txt) ?></span></span></a>
 <?php }

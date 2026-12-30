@@ -47,7 +47,11 @@ $adNote = '';
 <article class="art">
 <h1><?= e($item['title']) ?></h1>
 <div class="date"><?= e(news_date_ua($item['date'])) ?></div>
-<?php $h = $item['html']; if (preg_match('~<p>\s*(Реклама\. [^<]*)</p>\s*~u', $h, $mm)) { $adNote = $mm[1]; $h = str_replace($mm[0], '', $h); } echo $h; ?>
+<?php $h = $item['html']; if (preg_match('~<p>\s*(Реклама\. [^<]*)</p>\s*~u', $h, $mm)) { $adNote = $mm[1]; $h = str_replace($mm[0], '', $h); }
+// Партнерські посилання: позначка sponsored для Google, у російській статті сторінка партнера російською (31.12.2026)
+echo preg_replace_callback('~<a href="([^"]*(?:/t\.php\?|/krm\.php\?|discovercars\.com/)[^"]*)"([^>]*)>~', function ($m) use ($ru) {
+  $u = $m[1] . ($ru && strpos($m[1], '/t.php?') !== false ? '&amp;l=ru' : '');
+  return '<a href="' . $u . '"' . preg_replace('~ rel="[^"]*"~', '', $m[2]) . ' rel="sponsored noopener">'; }, $h); ?>
 </article>
 <?php $other = array_filter($all, function ($n) use ($item) { return $n['slug'] !== $item['slug']; });
 if ($other) { echo '<div class="low"><h2>' . t('Ще корисне', 'Ещё полезное') . '</h2><ul class="card al">';

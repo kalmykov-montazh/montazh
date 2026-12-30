@@ -24,14 +24,16 @@ ok "в кэше одна запись" "$(php -r 'echo count(json_decode(file_ge
 for i in $(seq 40); do get "s=airalo&c=kod$i" >/dev/null; done
 ok "40 чужих кодов с одного адреса: всего 15 запросов" "$(zap)" 15
 ok "сверх предела известная ссылка работает" "$(get 's=autoeurope&c=xafmmmCE' | cut -c1-25)" "302 https://tp.media/r?u="
-ok "сверх предела новая ведёт на короткую" "$(get 's=yesim&c=zUjs2mVk')" "302 http://127.0.0.1:$B/yesim/hqDJ19GF"
+ok "сверх предела новая ведёт на короткую" "$(get 's=yesim&c=zUjs2mVk')" "302 http://127.0.0.1:$B/yesim/BI0dV1Hy"
 php -r '$d=["g"=>intdiv(time(),3600),"n"=>60,"ip"=>[]];file_put_contents($argv[1],json_encode($d));' "$T/s/_data/tp-limit.json"
 get 's=yesim&c=zUjs2mVk' >/dev/null; ok "общий предел 60 в час держит" "$(zap)" 15
 php -r '$k=[];for($i=0;$i<94;$i++)$k["x/k$i"]=["u"=>"https://tp.media/x","t"=>time()];file_put_contents($argv[1],json_encode($k));' "$T/s/_data/tp-cache.json"
 rm "$T/s/_data/tp-limit.json"; get 's=x&c=novyi' >/dev/null; get 's=yesim&c=zUjs2mVk' >/dev/null
-ok "полный кэш: чужое не пишем, наше пишем" "$(php -r '$k=json_decode(file_get_contents($argv[1]),true);echo count($k),isset($k["x/novyi"])?"+":"-",isset($k["yesim/hqDJ19GF"])?"+":"-";' "$T/s/_data/tp-cache.json")" "95-+"
+ok "полный кэш: чужое не пишем, наше пишем" "$(php -r '$k=json_decode(file_get_contents($argv[1]),true);echo count($k),isset($k["x/novyi"])?"+":"-",isset($k["yesim/BI0dV1Hy"])?"+":"-";' "$T/s/_data/tp-cache.json")" "95-+"
 rm -f "$T/s/_data/"*; touch "$T/m/inshe"; : > "$T/m/log"
 for i in $(seq 40); do get 's=yesim&c=zUjs2mVk' >/dev/null; done
 ok "ответ без tp.media (кэша нет): всё равно 15 запросов" "$(zap)" 15
+rm -f "$T/s/_data/"*; : > "$T/m/log"; get 's=tiqets&c=a8zFSilw&l=ru' >/dev/null; get 's=tiqets&c=a8zFSilw' >/dev/null; get 's=airalo&c=hpwIoKAX' >/dev/null; get 's=airalo&c=hpwIoKAX&l=ru' >/dev/null
+ok "язык страницы партнёра: ru, без языка, uk, ru" "$(tr '\n' ' ' < "$T/m/log")" "/tiqets/PzFHbXTy /tiqets/RYnUEmyx /airalo/NmyLtxze /airalo/PgwbtcYW "
 ok "мусор в адресе: 404" "$(get 's=a.b/c&c=1' | cut -c1-3)$(get 's[]=a&c=1' | cut -c1-3)" "404404"
 exit $rc
