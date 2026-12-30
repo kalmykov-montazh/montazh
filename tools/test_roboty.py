@@ -431,6 +431,8 @@ _vse = {x['imya'] for x in json.loads((ROOT / 'scripts/plashki_muse/spisok.json'
 if not {'yurist', 'yuristy', 'zashita_vnzh', 'nalogi', 'ipoteka', 'strahovka', 'perevod', 'perevod_ua'} <= _pr.NELZYA or (_pr.NELZYA | set(_pr.ZAMENY) | _pr.SVOI) - _vse or _pr.NELZYA & (set(_pr.ZAMENY) | set(_pr.KONCOVKI)): bad.append('TikTok: список запрещённых плашек или замен сломан')
 _nov = [x for x in _vse if re.search('юрист|ипотек|страхов|налог|перевод денег|внж', next(f"{y['krupno']} {y['vtoraya']}" for y in json.loads((ROOT / 'scripts/plashki_muse/spisok.json').read_text('utf-8')) if y['imya'] == x), re.I) and x not in _pr.NELZYA]
 if _nov: bad.append('TikTok: новая плашка на запрещённую тему, добавь в NELZYA (scripts/tiktok_kopiya/pravila.py): ' + ', '.join(_nov))
+_kr = (ROOT / "scripts/tiktok_kopiya/kopiya_robot.sh").read_text(encoding="utf-8")
+if "-gt 240" not in _kr or "timeout 1200" not in _kr: bad.append("TikTok: копия без предела времени и длины, лонг снова повесит робота (30.12.2026)")
 _bs = (ROOT / 'robot/blotato.py').read_text('utf-8'); _bn = {'re': re, 'datetime': _odt, 'X_START': '2026-01-01', 'X_PLAN': [('9999', 4)]}
 exec(_bs[_bs.index("OTEL_START = "):_bs.index('def _x_text(')], _bn)
 _bd = {'01 Цены': {'fb': '2027-01-05 10:00', 'posts': {'threads': {'status': 'вышел', 'propusk': 'x'}}}}
