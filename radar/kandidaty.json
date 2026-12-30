@@ -1,21 +1,22 @@
 {
- "obnovleno": "2026-12-30T14:12Z",
+ "obnovleno": "2026-12-30T14:32Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 19 свежих",
-  "RTVE: 1 подходящих из 60 свежих",
+  "EFE: 4 подходящих из 19 свежих",
+  "RTVE: 2 подходящих из 83 свежих",
   "El País: 4 подходящих из 11 свежих",
-  "El Mundo: 5 подходящих из 15 свежих",
-  "20minutos: 4 подходящих из 25 свежих",
-  "Europa Press: 2 подходящих из 3 свежих",
+  "El Mundo: 3 подходящих из 11 свежих",
+  "20minutos: 3 подходящих из 19 свежих",
+  "Europa Press: 3 подходящих из 5 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
    "tema": "Prisión para el joven detenido como presunto autor del ciberataque que afectó a la DGT",
-   "izdaniy": 4,
+   "izdaniy": 5,
    "izdaniya": [
     "EFE",
+    "El Mundo",
     "El País",
     "Europa Press",
     "RTVE"
@@ -27,6 +28,7 @@
     "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxPVFJDOXdJRHVveVJERmx6eEQ0NU11RjFNcERZT0xjbm5lTU82bWtJZERXYzZ6T2RDcElIeHByVDByc04ySHRGcDRjWnRQQ1NnR0V5SWNBWGNKYThrV3dkajJ0N21nbXVDVWJOamtfcjhSaDZSX1FVaDd5ZkQ4MmZCQmNVTnQ4dnMwdUhuRHpyWndsWGhfWGNUazg5WWZJUQ?oc=5",
     "https://www.europapress.es/catalunya/noticia-prision-provisional-joven-detenido-presunto-autor-ciberataque-dgt-20261230134039.html",
+    "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html",
     "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html"
    ],
    "zametki": [
@@ -53,6 +55,12 @@
      "zagolovok": "Prisión provisional para el joven detenido como presunto autor del ciberataque a la DGT",
      "ssylka": "https://www.europapress.es/catalunya/noticia-prision-provisional-joven-detenido-presunto-autor-ciberataque-dgt-20261230134039.html",
      "vremya": "2026-12-30T12:40Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Prisión provisional y sin fianza para el detenido de 21 años en Barcelona por el hackeo a la DGT",
+     "ssylka": "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html",
+     "vremya": "2026-12-30T12:51Z"
     },
     {
      "izd": "El País",
@@ -161,30 +169,22 @@
    ]
   },
   {
-   "tema": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
-   "izdaniy": 2,
+   "tema": "Clavijo dice que Feijóo aún no ha pedido el apoyo de CC para su investidura y celebra que haya nuevo gobierno \"pronto\"",
+   "izdaniy": 1,
    "izdaniya": [
-    "EFE",
-    "El País"
+    "Europa Press"
    ],
-   "pervoe": "2026-12-30T08:14Z",
-   "poslednee": "2026-12-30T08:44Z",
+   "pervoe": "2026-12-30T14:16Z",
+   "poslednee": "2026-12-30T14:16Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oRDF1NGJoR3dxY0p1UnBFWFRwVEpyUS00N3lxaHZRUXdEazhXbldtQndIV0NlNUtfXy00Yl9EcmRZakhZTjhVcElSdzJyaUhsNmpmYmhmNnkxOU1RNlcxRm1SRDlHOUdFN1ZiSWlBbWFfblBLR0E?oc=5",
-    "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html"
+    "https://www.europapress.es/islas-canarias/noticia-clavijo-dice-feijoo-aun-no-pedido-apoyo-cc-investidura-celebra-haya-nuevo-gobierno-pronto-20261230151629.html"
    ],
    "zametki": [
     {
-     "izd": "EFE",
-     "zagolovok": "La inflación se modera al 3,5 % en diciembre por los carburantes - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oRDF1NGJoR3dxY0p1UnBFWFRwVEpyUS00N3lxaHZRUXdEazhXbldtQndIV0NlNUtfXy00Yl9EcmRZakhZTjhVcElSdzJyaUhsNmpmYmhmNnkxOU1RNlcxRm1SRDlHOUdFN1ZiSWlBbWFfblBLR0E?oc=5",
-     "vremya": "2026-12-30T08:14Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
-     "ssylka": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
-     "vremya": "2026-12-30T08:44Z"
+     "izd": "Europa Press",
+     "zagolovok": "Clavijo dice que Feijóo aún no ha pedido el apoyo de CC para su investidura y celebra que haya nuevo gobierno \"pronto\"",
+     "ssylka": "https://www.europapress.es/islas-canarias/noticia-clavijo-dice-feijoo-aun-no-pedido-apoyo-cc-investidura-celebra-haya-nuevo-gobierno-pronto-20261230151629.html",
+     "vremya": "2026-12-30T14:16Z"
     }
    ]
   },
@@ -249,6 +249,54 @@
    ]
   },
   {
+   "tema": "Resultados Elecciones Generales 2016 al Congreso en Churriana - RTVE.es - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-30T08:53Z",
+   "poslednee": "2026-12-30T13:24Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWZsUFUxVE5fWTc1VFZfUTZtdzNXRUlCR0laVzU2Wnd0TjhvMjNvbVd2dWU3WDNFNFhTbDdKUGoxMzBxQ3lMejZtWVEyOWIwWUcycnlsem5VZTd4Z3hWUDlvZ1VybXlJTGtGWkRXS1JfclNscVk1dmNaTUMyU0ZYMWN4N2tqQUU2a2lyOA?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXBodUVCRU5EbzlMU05qOV8yZ0hvbUYtRTlVMVFFOUN1bmY5OEF3T3ZHb0JQOExmUllheHA4cUFGMDFMazY1NkRlRjJ3bjZoOF9HZXl2cVNRYmYwSmY4TzkwWkRzQ28wT3FDYW1lUVhiN2NsOTNkUUQ1ZUtFWlUyYmV1MFAxQ2xnendWbGlzMA?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWw5dG1zSEdtUlctUWJLVE1QZnc0a1k1VGUxaDRsUm5VN3ktczYwc2poaWlQOTNuLVJPTnVNU3RCWVVVRG1Oek51WTJQS2dwY2RleWhSRWdQX0Z5X3B1X1p4ODR5d2FLdm85YlpXckltNm9UUjNncU40YWFoNXJDLUtVWFBwY0lVWVFJ?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxORnZvVTE1RVV5M2w5RkcwaWNMQ3plLXlYb3RHaElpYUMyZGwzUUM0MmNWWUktY1hGS29BMGo5SXFIcmwwYlBfS3FGanNyQjZoaV9OLUZzZ1VPMGViOW91MkRzeFFxVFJBNUZYMUlhcTdCRGMzS3dmWjBqem9iVW5HbmtDZTZtZDRBelRCNWJFN0pqd1lSTVNHM0NvNkhYQnd4cXRVLQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVm9jbmpoR2d3YS1vWlRjZWMwVmsyUHhjYUZGOF9wTjZWbzFLdlVvWVhaQk94aVhBbVJQWFdldkJVZk5TZTgwekhIcVV0ektTUVU5N2ZtVEI5NW5uTnhDeGxBRnMxQUZURGZzakh4TWsydlBOZUNPWmx5NWY1eml2MmYyTEtWRG9BM1Ntc0pn?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Carret y Alamos - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWZsUFUxVE5fWTc1VFZfUTZtdzNXRUlCR0laVzU2Wnd0TjhvMjNvbVd2dWU3WDNFNFhTbDdKUGoxMzBxQ3lMejZtWVEyOWIwWUcycnlsem5VZTd4Z3hWUDlvZ1VybXlJTGtGWkRXS1JfclNscVk1dmNaTUMyU0ZYMWN4N2tqQUU2a2lyOA?oc=5",
+     "vremya": "2026-12-30T08:53Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Listado de municipios de La Rioja en Elecciones Generales 2016 al Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXBodUVCRU5EbzlMU05qOV8yZ0hvbUYtRTlVMVFFOUN1bmY5OEF3T3ZHb0JQOExmUllheHA4cUFGMDFMazY1NkRlRjJ3bjZoOF9HZXl2cVNRYmYwSmY4TzkwWkRzQ28wT3FDYW1lUVhiN2NsOTNkUUQ1ZUtFWlUyYmV1MFAxQ2xnendWbGlzMA?oc=5",
+     "vremya": "2026-12-30T10:42Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Centro - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWw5dG1zSEdtUlctUWJLVE1QZnc0a1k1VGUxaDRsUm5VN3ktczYwc2poaWlQOTNuLVJPTnVNU3RCWVVVRG1Oek51WTJQS2dwY2RleWhSRWdQX0Z5X3B1X1p4ODR5d2FLdm85YlpXckltNm9UUjNncU40YWFoNXJDLUtVWFBwY0lVWVFJ?oc=5",
+     "vremya": "2026-12-30T10:58Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Abando - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORnZvVTE1RVV5M2w5RkcwaWNMQ3plLXlYb3RHaElpYUMyZGwzUUM0MmNWWUktY1hGS29BMGo5SXFIcmwwYlBfS3FGanNyQjZoaV9OLUZzZ1VPMGViOW91MkRzeFFxVFJBNUZYMUlhcTdCRGMzS3dmWjBqem9iVW5HbmtDZTZtZDRBelRCNWJFN0pqd1lSTVNHM0NvNkhYQnd4cXRVLQ?oc=5",
+     "vremya": "2026-12-30T11:06Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Churriana - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVm9jbmpoR2d3YS1vWlRjZWMwVmsyUHhjYUZGOF9wTjZWbzFLdlVvWVhaQk94aVhBbVJQWFdldkJVZk5TZTgwekhIcVV0ektTUVU5N2ZtVEI5NW5uTnhDeGxBRnMxQUZURGZzakh4TWsydlBOZUNPWmx5NWY1eml2MmYyTEtWRG9BM1Ntc0pn?oc=5",
+     "vremya": "2026-12-30T13:24Z"
+    }
+   ]
+  },
+  {
    "tema": "El desempleo en Chile marca un 9,7 % y más de un millón de personas siguen sin trabajo - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -289,7 +337,7 @@
    ]
   },
   {
-   "tema": "El 36% las personas en alquiler sufren un deterioro de su calidad de vida",
+   "tema": "El 36% de las personas en alquiler sufren un deterioro de su calidad de vida",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -297,12 +345,19 @@
    "pervoe": "2026-12-30T13:01Z",
    "poslednee": "2026-12-30T13:01Z",
    "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/personas-viven-alquiler-deteriorado-nivel-vida_7079085_0.html",
     "https://www.20minutos.es/lainformacion/economia-y-finanzas/personas-viven-alquiler-deteriorado-nivel-vida_7079085_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "El 36% las personas en alquiler sufren un deterioro de su calidad de vida",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/personas-viven-alquiler-deteriorado-nivel-vida_7079085_0.html",
+     "vremya": "2026-12-30T13:01Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El 36% de las personas en alquiler sufren un deterioro de su calidad de vida",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/personas-viven-alquiler-deteriorado-nivel-vida_7079085_0.html",
      "vremya": "2026-12-30T13:01Z"
     }
@@ -325,33 +380,6 @@
      "zagolovok": "Hallados dos hombres muertos en una vivienda de Collado Villalba",
      "ssylka": "https://www.20minutos.es/madrid/hallados-dos-hombres-muertos-una-vivienda-collado-villalba-madrid_7079137_0.html",
      "vremya": "2026-12-30T12:54Z"
-    }
-   ]
-  },
-  {
-   "tema": "Prisión provisional y sin fianza para el detenido de 21 años en Barcelona por el hackeo a la DGT",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-30T08:23Z",
-   "poslednee": "2026-12-30T12:51Z",
-   "ssylki": [
-    "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html",
-    "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Detenido en Barcelona un joven de 21 años por el hackeo a la DGT",
-     "ssylka": "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html",
-     "vremya": "2026-12-30T08:23Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Prisión provisional y sin fianza para el detenido de 21 años en Barcelona por el hackeo a la DGT",
-     "ssylka": "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html",
-     "vremya": "2026-12-30T12:51Z"
     }
    ]
   },
@@ -585,47 +613,6 @@
    ]
   },
   {
-   "tema": "Resultados Elecciones Generales 2016 al Congreso en Abando - RTVE.es - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-30T08:53Z",
-   "poslednee": "2026-12-30T11:06Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWZsUFUxVE5fWTc1VFZfUTZtdzNXRUlCR0laVzU2Wnd0TjhvMjNvbVd2dWU3WDNFNFhTbDdKUGoxMzBxQ3lMejZtWVEyOWIwWUcycnlsem5VZTd4Z3hWUDlvZ1VybXlJTGtGWkRXS1JfclNscVk1dmNaTUMyU0ZYMWN4N2tqQUU2a2lyOA?oc=5",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXBodUVCRU5EbzlMU05qOV8yZ0hvbUYtRTlVMVFFOUN1bmY5OEF3T3ZHb0JQOExmUllheHA4cUFGMDFMazY1NkRlRjJ3bjZoOF9HZXl2cVNRYmYwSmY4TzkwWkRzQ28wT3FDYW1lUVhiN2NsOTNkUUQ1ZUtFWlUyYmV1MFAxQ2xnendWbGlzMA?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWw5dG1zSEdtUlctUWJLVE1QZnc0a1k1VGUxaDRsUm5VN3ktczYwc2poaWlQOTNuLVJPTnVNU3RCWVVVRG1Oek51WTJQS2dwY2RleWhSRWdQX0Z5X3B1X1p4ODR5d2FLdm85YlpXckltNm9UUjNncU40YWFoNXJDLUtVWFBwY0lVWVFJ?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxORnZvVTE1RVV5M2w5RkcwaWNMQ3plLXlYb3RHaElpYUMyZGwzUUM0MmNWWUktY1hGS29BMGo5SXFIcmwwYlBfS3FGanNyQjZoaV9OLUZzZ1VPMGViOW91MkRzeFFxVFJBNUZYMUlhcTdCRGMzS3dmWjBqem9iVW5HbmtDZTZtZDRBelRCNWJFN0pqd1lSTVNHM0NvNkhYQnd4cXRVLQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Carret y Alamos - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWZsUFUxVE5fWTc1VFZfUTZtdzNXRUlCR0laVzU2Wnd0TjhvMjNvbVd2dWU3WDNFNFhTbDdKUGoxMzBxQ3lMejZtWVEyOWIwWUcycnlsem5VZTd4Z3hWUDlvZ1VybXlJTGtGWkRXS1JfclNscVk1dmNaTUMyU0ZYMWN4N2tqQUU2a2lyOA?oc=5",
-     "vremya": "2026-12-30T08:53Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Listado de municipios de La Rioja en Elecciones Generales 2016 al Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXBodUVCRU5EbzlMU05qOV8yZ0hvbUYtRTlVMVFFOUN1bmY5OEF3T3ZHb0JQOExmUllheHA4cUFGMDFMazY1NkRlRjJ3bjZoOF9HZXl2cVNRYmYwSmY4TzkwWkRzQ28wT3FDYW1lUVhiN2NsOTNkUUQ1ZUtFWlUyYmV1MFAxQ2xnendWbGlzMA?oc=5",
-     "vremya": "2026-12-30T10:42Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Centro - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWw5dG1zSEdtUlctUWJLVE1QZnc0a1k1VGUxaDRsUm5VN3ktczYwc2poaWlQOTNuLVJPTnVNU3RCWVVVRG1Oek51WTJQS2dwY2RleWhSRWdQX0Z5X3B1X1p4ODR5d2FLdm85YlpXckltNm9UUjNncU40YWFoNXJDLUtVWFBwY0lVWVFJ?oc=5",
-     "vremya": "2026-12-30T10:58Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Abando - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORnZvVTE1RVV5M2w5RkcwaWNMQ3plLXlYb3RHaElpYUMyZGwzUUM0MmNWWUktY1hGS29BMGo5SXFIcmwwYlBfS3FGanNyQjZoaV9OLUZzZ1VPMGViOW91MkRzeFFxVFJBNUZYMUlhcTdCRGMzS3dmWjBqem9iVW5HbmtDZTZtZDRBelRCNWJFN0pqd1lSTVNHM0NvNkhYQnd4cXRVLQ?oc=5",
-     "vremya": "2026-12-30T11:06Z"
-    }
-   ]
-  },
-  {
    "tema": "La vivienda no admite más experimentos",
    "izdaniy": 1,
    "izdaniya": [
@@ -809,6 +796,26 @@
      "zagolovok": "Dime cómo vas al trabajo y te diré cuánto te ha afectado la inflación: el combustible marca la diferencia en 2026 - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU1NNMy1JMTVWVkZIRFAzbFliV2ZaSDJLYkVnbTJFWlNTNzcwVnhqb05DSUM1VGM3YmYzUDRrV3VkOWc2YVNmbUxKQWlkQWhPU3hQNUpHN1NnZ2JRNUVqc3g2dUdVT3hoWU5hQ284ZFc0cFJxTHF0YkszalpIaXlRekJONE93cW5CaHZFd0ViYzdTN1Nk?oc=5",
      "vremya": "2026-12-30T08:47Z"
+    }
+   ]
+  },
+  {
+   "tema": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-30T08:44Z",
+   "poslednee": "2026-12-30T08:44Z",
+   "ssylki": [
+    "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
+     "ssylka": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
+     "vremya": "2026-12-30T08:44Z"
     }
    ]
   }
