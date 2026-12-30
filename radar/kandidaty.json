@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-30T11:30Z",
+ "obnovleno": "2026-12-30T11:38Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 19 свежих",
-  "RTVE: 5 подходящих из 100 свежих",
-  "El País: 0 подходящих из 11 свежих",
+  "EFE: 2 подходящих из 19 свежих",
+  "RTVE: 5 подходящих из 86 свежих",
+  "El País: 0 подходящих из 12 свежих",
   "El Mundo: 1 подходящих из 8 свежих",
-  "20minutos: 2 подходящих из 27 свежих",
+  "20minutos: 1 подходящих из 26 свежих",
   "Europa Press: 3 подходящих из 8 свежих",
   "Expansión: 1 подходящих из 2 свежих"
  ],
@@ -209,6 +209,26 @@
      "zagolovok": "La DGT comienza a retomar sus servicios telemáticos tras el ciberataque y ya está matriculando vehículos - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV3RTelI2V2FCZVVvRnFHSzh4ZDRvTXh3TFdGSU5CX0YwOHl4Sjd0Z3pWQmJCWXMxWXFpYW5yOGZWZUhURmxuYTVJdXhXWDYwUWFnVHpJYlFXV212ZEhKLVZDbGJ0a3AwQWNTLWFsU2hLakIzRXRmMHliXzV4azBvLVF4X1hMTDZTblFZSDIzTnUwaUZaY29RVGNFWnVnZkhVaHRMYnJsOGVvQ2Rk?oc=5",
      "vremya": "2026-12-30T09:45Z"
+    }
+   ]
+  },
+  {
+   "tema": "La vivienda se encarece un 14,5% en noviembre y las operaciones caen un 16,9%, su mayor caída - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-30T11:32Z",
+   "poslednee": "2026-12-30T11:32Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE10ME9Ib09PeTAxTUhRRG9EbGdqYnRVRGxUbVNndVRBWUZhbUtDa3JyX2lZUDBPRWItQUlWM0tkc1JaZ2lXcnVVWUp5RlNQemFNZlNMR0Q3V3d0Y2FFOTRCSnhkamNfZGNQS0VhT0VwOA?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "La vivienda se encarece un 14,5% en noviembre y las operaciones caen un 16,9%, su mayor caída - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10ME9Ib09PeTAxTUhRRG9EbGdqYnRVRGxUbVNndVRBWUZhbUtDa3JyX2lZUDBPRWItQUlWM0tkc1JaZ2lXcnVVWUp5RlNQemFNZlNMR0Q3V3d0Y2FFOTRCSnhkamNfZGNQS0VhT0VwOA?oc=5",
+     "vremya": "2026-12-30T11:32Z"
     }
    ]
   },
@@ -632,26 +652,6 @@
      "zagolovok": "La futura investidura de Feijóo obliga a despejar la incógnita del papel de Vox: así pactaron los Gobiernos autonómicos - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTjFTMzZOdEFCY0VmaFZNWXBiS0dLVmFZY3p1MVUwNG5aeXViZS02Y1JqZnQyQjB1S1lyZDN6bGV0N3VNeTdscHVqOHh6Q0Z1VDlwRGlicmFBTlRIQWNjRmh6Um1GU202Z19DX3lYbm1MMGhmTW1DMU1kbjhhc0dQVUQ3LUVFNTB2OHVPYWp4dXJHeVVjSDdEc29HVkFldW9XZHVLTTJJY0h5YTBpb0J1Znl6LUdxaVcxWVQ1U1RFUkk0emhJ?oc=5",
      "vremya": "2026-12-30T06:03Z"
-    }
-   ]
-  },
-  {
-   "tema": "EE.UU. emite una alerta de seguridad para sus ciudadanos en Cuba y nuevas restricciones de viaje - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-30T05:38Z",
-   "poslednee": "2026-12-30T05:38Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wd1FTYzdNa1pKN0dKUHNkOWJiU1BaeUNsbnJjRXZLTUdPN09sbVN3VTI4NW9Xc3VjMUNPdEo5NS1INW1aOVpwZmNneXp5VkFXMUVOZXlpZ3JkLW01TGppNlpoNVZWM0VHMnUxenZNYjQ0QlNC?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "EE.UU. emite una alerta de seguridad para sus ciudadanos en Cuba y nuevas restricciones de viaje - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wd1FTYzdNa1pKN0dKUHNkOWJiU1BaeUNsbnJjRXZLTUdPN09sbVN3VTI4NW9Xc3VjMUNPdEo5NS1INW1aOVpwZmNneXp5VkFXMUVOZXlpZ3JkLW01TGppNlpoNVZWM0VHMnUxenZNYjQ0QlNC?oc=5",
-     "vremya": "2026-12-30T05:38Z"
     }
    ]
   }
