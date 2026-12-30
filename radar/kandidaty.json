@@ -1,46 +1,16 @@
 {
- "obnovleno": "2026-12-30T19:37Z",
+ "obnovleno": "2026-12-30T19:57Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "EFE: 0 подходящих из 0 свежих",
-  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "RTVE: 0 подходящих из 0 свежих",
-  "El País: 0 подходящих из 4 свежих",
-  "El Mundo: 0 подходящих из 9 свежих",
-  "20minutos: 4 подходящих из 19 свежих",
-  "Europa Press: 0 подходящих из 0 свежих",
+  "EFE: 0 подходящих из 8 свежих",
+  "RTVE: 42 подходящих из 100 свежих",
+  "El País: 0 подходящих из 3 свежих",
+  "El Mundo: 0 подходящих из 10 свежих",
+  "20minutos: 4 подходящих из 21 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
-  {
-   "tema": "Netanyahu se niega a dejar la residencia oficial en Jerusalén y obliga a Eisenkot a alojarse en un piso provisional",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "El País"
-   ],
-   "pervoe": "2026-12-30T13:42Z",
-   "poslednee": "2026-12-30T18:30Z",
-   "ssylki": [
-    "https://elpais.com/internacional/2026-12-30/netanyahu-se-niega-a-abandonar-la-residencia-destinada-al-primer-ministro-eisenkot.html",
-    "https://www.20minutos.es/internacional/gadi-eisenkot-alojado-una-vivienda-provisional-porque-netanyahu-se-niega-abandonar-residencia-oficial-jerusalen_7079276_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Netanyahu se niega a abandonar la residencia destinada al primer ministro Eisenkot",
-     "ssylka": "https://elpais.com/internacional/2026-12-30/netanyahu-se-niega-a-abandonar-la-residencia-destinada-al-primer-ministro-eisenkot.html",
-     "vremya": "2026-12-30T13:42Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Netanyahu se niega a dejar la residencia oficial en Jerusalén y obliga a Eisenkot a alojarse en un piso provisional",
-     "ssylka": "https://www.20minutos.es/internacional/gadi-eisenkot-alojado-una-vivienda-provisional-porque-netanyahu-se-niega-abandonar-residencia-oficial-jerusalen_7079276_0.html",
-     "vremya": "2026-12-30T18:30Z"
-    }
-   ]
-  },
   {
    "tema": "Patti Smith, la artista que casó literatura con Rock & roll, cumple 80 años en plena lucidez creativa",
    "izdaniy": 2,
@@ -126,66 +96,20 @@
    ]
   },
   {
-   "tema": "El significado de que un motorista se ponga la palma de la mano sobre el casco: te puede salvar de una multa",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-30T19:00Z",
-   "poslednee": "2026-12-30T19:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/motor/movilidad/significado-que-un-motorista-se-ponga-palma-mano-sobre-casco-te-puede-salvar-una-multa-un-accidente_7078286_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El significado de que un motorista se ponga la palma de la mano sobre el casco: te puede salvar de una multa",
-     "ssylka": "https://www.20minutos.es/motor/movilidad/significado-que-un-motorista-se-ponga-palma-mano-sobre-casco-te-puede-salvar-una-multa-un-accidente_7078286_0.html",
-     "vremya": "2026-12-30T19:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "🚨 ¡Cae el presunto hacker que puso en jaque a la DGT! - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-30T15:39Z",
-   "poslednee": "2026-12-30T18:23Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2JUN0JFeFR0SUpNSWVKZ2l6SFV4MWdMVFdCYTdGeFdURnE3NFhwZ3RjSXRwQXFnTGVzMnBYSV8xYlNSeHhkRl9ueUJLZU1WRENBUlpjbmctRUgzaHQzSi03UGxHSGszZVJVNnR6Ml9OTkJCZFlMWHdLb2FNa05FcWxXbS1VX2Zn?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGR0cVRhTjd4UV9saTJhV1NVcHFtODk4bFFEUFExa0RGNUNSSFhMc2dkaHRPc3U1ZTBsTktkaHBHV0FyWHV0VjFFTjZZWDdBaFo2clR6LVhkZkNVS09XclNvNDl2ekZnWWxSeURLZDVkVzFmbTRsQzBiT0xNWnJ6aTRqRG8?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "⛓Detenido el presunto hacker del ciberataque a la DGT. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2JUN0JFeFR0SUpNSWVKZ2l6SFV4MWdMVFdCYTdGeFdURnE3NFhwZ3RjSXRwQXFnTGVzMnBYSV8xYlNSeHhkRl9ueUJLZU1WRENBUlpjbmctRUgzaHQzSi03UGxHSGszZVJVNnR6Ml9OTkJCZFlMWHdLb2FNa05FcWxXbS1VX2Zn?oc=5",
-     "vremya": "2026-12-30T15:39Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "🚨 ¡Cae el presunto hacker que puso en jaque a la DGT! - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGR0cVRhTjd4UV9saTJhV1NVcHFtODk4bFFEUFExa0RGNUNSSFhMc2dkaHRPc3U1ZTBsTktkaHBHV0FyWHV0VjFFTjZZWDdBaFo2clR6LVhkZkNVS09XclNvNDl2ekZnWWxSeURLZDVkVzFmbTRsQzBiT0xNWnJ6aTRqRG8?oc=5",
-     "vremya": "2026-12-30T18:23Z"
-    }
-   ]
-  },
-  {
-   "tema": "Resultados Elecciones Generales 2016 al Congreso en Este-Alcosa-Torreblanca - RTVE.es - RTVE.es",
+   "tema": "Listado de municipios de Cantabria en Elecciones Generales 2016 al Congreso - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
    ],
    "pervoe": "2026-12-30T15:27Z",
-   "poslednee": "2026-12-30T18:10Z",
+   "poslednee": "2026-12-30T19:25Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXowM0hJRnFRcGpNM2g4TE5qTklYV0R2NUp1Y3I5VkxkV0h5WVBMUzI4NE1ocFFGemoyeGNSMS1uaXU4QXU5QzVDVmlSZzFJalM4c1l4Z0xVcTMzTlpuY3gyanItalpncjBvLUlvZXpRYlZZWGprdUcxLV9fckF3amdSQ1IwWFg1WmVkRFB3?oc=5",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxPamZRMF92cXQ2bWhuR0ZoZFNBckgxMFVFMDkxVk00WjNiQ0VLNU9yaHpDczRuS0pnd2owSHdVWDMxQ0gyalk1U3N1ZEJZYjRYMEJYc0I0aV9OVHZXbFpUQmJQQVpyeUVLVG5tLXBnak8yS1hMYWhmb3Z2MG5wYmNzMVR0NW0tX3BnN1E?oc=5",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdkNkV2VpZllTVTRwbjNpZFY5bl9FVFhTLW1CQWlpSXlXelVON0hoTFhUNkpLMHNGU190Qm1ITVlKajdQcExDWEQ2SlFSWW9VazB2T0ZPUzFrN011WXA4ZVZRZFppaFZhVF9kNXV5aHVjelZETEdEU0JoSy00QUJ0dWNEajFlZGhNX2JqcXFleEd1cG5DVnNKeVlNbUFDU0U?oc=5",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYy1QTjN5el9uU096Q3FvaFpGdm9yY2p5bGpERWV0Uk5qMVNFbWlwWXhfX1otbVZXamdaei04Y0d5a0NkS3VDMUxXODNSNVE2UlIxemNfWTkyZzdPcUUzMl9hRDBkYVBLLUVTdXk3MkF5VUxUOG1CclhrMFF4VnBnVjZmRTJoeGpuSW50dGx0REhJdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNODJocDBTbFRENmJUQjBYSXFyZldQaWN0ZGpLLUZoYjB1M3BpV19jVmppQ2xCVUdRTlFka1BSMV8zdEZ2dGtEeWZ5UVFBSS1uN1pCWlNCVTVaUTFVQVRxSDV6TU9mMTEzUlVOX2FqVU1PVXpBcFFZejB3QzN6TVlFU2hCU1dCa3VvNEpj?oc=5"
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNODJocDBTbFRENmJUQjBYSXFyZldQaWN0ZGpLLUZoYjB1M3BpV19jVmppQ2xCVUdRTlFka1BSMV8zdEZ2dGtEeWZ5UVFBSS1uN1pCWlNCVTVaUTFVQVRxSDV6TU9mMTEzUlVOX2FqVU1PVXpBcFFZejB3QzN6TVlFU2hCU1dCa3VvNEpj?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU0ktUjR2MUNITHQ0RVVYVDJLdG9fZnJDcE1BX0t1SHpEVmdvSTNSdE5kZVVFZmxEUU5PcjFPRDBoMVBSTW03R0JxSnZsQjdoTWM0ZFExQkVVOEVFU1J6MXFyTWoxcml5Wi1EMGpUaHgzdHpDRzRXRHAyVHppRVZPTFlmajE2U0pObDM3S19BclMwZw?oc=5"
    ],
    "zametki": [
     {
@@ -217,6 +141,99 @@
      "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Este-Alcosa-Torreblanca - RTVE.es - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNODJocDBTbFRENmJUQjBYSXFyZldQaWN0ZGpLLUZoYjB1M3BpV19jVmppQ2xCVUdRTlFka1BSMV8zdEZ2dGtEeWZ5UVFBSS1uN1pCWlNCVTVaUTFVQVRxSDV6TU9mMTEzUlVOX2FqVU1PVXpBcFFZejB3QzN6TVlFU2hCU1dCa3VvNEpj?oc=5",
      "vremya": "2026-12-30T18:10Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Listado de municipios de Cantabria en Elecciones Generales 2016 al Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU0ktUjR2MUNITHQ0RVVYVDJLdG9fZnJDcE1BX0t1SHpEVmdvSTNSdE5kZVVFZmxEUU5PcjFPRDBoMVBSTW03R0JxSnZsQjdoTWM0ZFExQkVVOEVFU1J6MXFyTWoxcml5Wi1EMGpUaHgzdHpDRzRXRHAyVHppRVZPTFlmajE2U0pObDM3S19BclMwZw?oc=5",
+     "vremya": "2026-12-30T19:25Z"
+    }
+   ]
+  },
+  {
+   "tema": "El significado de que un motorista se ponga la palma de la mano sobre el casco: te puede salvar de una multa",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-30T19:00Z",
+   "poslednee": "2026-12-30T19:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/motor/movilidad/significado-que-un-motorista-se-ponga-palma-mano-sobre-casco-te-puede-salvar-una-multa-un-accidente_7078286_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El significado de que un motorista se ponga la palma de la mano sobre el casco: te puede salvar de una multa",
+     "ssylka": "https://www.20minutos.es/motor/movilidad/significado-que-un-motorista-se-ponga-palma-mano-sobre-casco-te-puede-salvar-una-multa-un-accidente_7078286_0.html",
+     "vremya": "2026-12-30T19:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "Comprobar Bonoloto: resultados de hoy, miércoles 30 de diciembre de 2026",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-30T19:00Z",
+   "poslednee": "2026-12-30T19:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-miercoles-30-diciembre-2026_7079288_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Comprobar Bonoloto: resultados de hoy, miércoles 30 de diciembre de 2026",
+     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-miercoles-30-diciembre-2026_7079288_0.html",
+     "vremya": "2026-12-30T19:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "Netanyahu se niega a dejar la residencia oficial en Jerusalén y obliga a Eisenkot a alojarse en un piso provisional",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-30T18:30Z",
+   "poslednee": "2026-12-30T18:30Z",
+   "ssylki": [
+    "https://www.20minutos.es/internacional/gadi-eisenkot-alojado-una-vivienda-provisional-porque-netanyahu-se-niega-abandonar-residencia-oficial-jerusalen_7079276_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Netanyahu se niega a dejar la residencia oficial en Jerusalén y obliga a Eisenkot a alojarse en un piso provisional",
+     "ssylka": "https://www.20minutos.es/internacional/gadi-eisenkot-alojado-una-vivienda-provisional-porque-netanyahu-se-niega-abandonar-residencia-oficial-jerusalen_7079276_0.html",
+     "vremya": "2026-12-30T18:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "🚨 ¡Cae el presunto hacker que puso en jaque a la DGT! - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-30T15:39Z",
+   "poslednee": "2026-12-30T18:23Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2JUN0JFeFR0SUpNSWVKZ2l6SFV4MWdMVFdCYTdGeFdURnE3NFhwZ3RjSXRwQXFnTGVzMnBYSV8xYlNSeHhkRl9ueUJLZU1WRENBUlpjbmctRUgzaHQzSi03UGxHSGszZVJVNnR6Ml9OTkJCZFlMWHdLb2FNa05FcWxXbS1VX2Zn?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGR0cVRhTjd4UV9saTJhV1NVcHFtODk4bFFEUFExa0RGNUNSSFhMc2dkaHRPc3U1ZTBsTktkaHBHV0FyWHV0VjFFTjZZWDdBaFo2clR6LVhkZkNVS09XclNvNDl2ekZnWWxSeURLZDVkVzFmbTRsQzBiT0xNWnJ6aTRqRG8?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "⛓Detenido el presunto hacker del ciberataque a la DGT. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2JUN0JFeFR0SUpNSWVKZ2l6SFV4MWdMVFdCYTdGeFdURnE3NFhwZ3RjSXRwQXFnTGVzMnBYSV8xYlNSeHhkRl9ueUJLZU1WRENBUlpjbmctRUgzaHQzSi03UGxHSGszZVJVNnR6Ml9OTkJCZFlMWHdLb2FNa05FcWxXbS1VX2Zn?oc=5",
+     "vremya": "2026-12-30T15:39Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🚨 ¡Cae el presunto hacker que puso en jaque a la DGT! - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGR0cVRhTjd4UV9saTJhV1NVcHFtODk4bFFEUFExa0RGNUNSSFhMc2dkaHRPc3U1ZTBsTktkaHBHV0FyWHV0VjFFTjZZWDdBaFo2clR6LVhkZkNVS09XclNvNDl2ekZnWWxSeURLZDVkVzFmbTRsQzBiT0xNWnJ6aTRqRG8?oc=5",
+     "vremya": "2026-12-30T18:23Z"
     }
    ]
   },
@@ -545,73 +562,6 @@
      "zagolovok": "Alertan del peligro del paso de la Cabalgata de Sevilla en Asunción: \"Puede poner en riesgo la vida\"",
      "ssylka": "https://www.20minutos.es/andalucia/sevilla/los-bomberos-sevilla-alertan-peligro-paso-cabalgata-asuncion-puede-poner-riesgo-vida-las-personas_7079149_0.html",
      "vremya": "2026-12-30T14:23Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno cifra en 2.151 los menores inmigrantes reubicados en comunidades autónomas entre 2025 y 2026",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-30T13:56Z",
-   "poslednee": "2026-12-30T13:56Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/gobierno-cifra-2-151-los-menores-migrantes-reubicados-comunidades-autonomas-entre-2025-2026_7079169_0.html",
-    "https://www.20minutos.es/nacional/gobierno-cifra-2-151-los-menores-migrantes-reubicados-comunidades-autonomas-entre-2025-2026_7079169_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno cifra en 2.151 los menores migrantes reubicados en comunidades autónomas entre 2025 y 2026",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-cifra-2-151-los-menores-migrantes-reubicados-comunidades-autonomas-entre-2025-2026_7079169_0.html",
-     "vremya": "2026-12-30T13:56Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno cifra en 2.151 los menores inmigrantes reubicados en comunidades autónomas entre 2025 y 2026",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-cifra-2-151-los-menores-migrantes-reubicados-comunidades-autonomas-entre-2025-2026_7079169_0.html",
-     "vremya": "2026-12-30T13:56Z"
-    }
-   ]
-  },
-  {
-   "tema": "Hacienda lanza una estadística sobre empleo público a quince días del cambio de gobierno con un alza del 1,89% en las contrataciones",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-30T13:51Z",
-   "poslednee": "2026-12-30T13:51Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/hacienda-lanza-una-estadistica-sobre-empleo-publico-quince-dias-cambio-gobierno-con-un-alza-1-89-las-contrataciones_7079146_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Hacienda lanza una estadística sobre empleo público a quince días del cambio de gobierno con un alza del 1,89% en las contrataciones",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/hacienda-lanza-una-estadistica-sobre-empleo-publico-quince-dias-cambio-gobierno-con-un-alza-1-89-las-contrataciones_7079146_0.html",
-     "vremya": "2026-12-30T13:51Z"
-    }
-   ]
-  },
-  {
-   "tema": "El TS archiva una querella contra fiscal y magistrados del TSJCV que rechazaron investigar a Mazón por la dana",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-30T13:42Z",
-   "poslednee": "2026-12-30T13:42Z",
-   "ssylki": [
-    "https://www.europapress.es/comunitat-valenciana/noticia-ts-archiva-querella-contra-fiscal-magistrados-tsjcv-rechazaron-investigar-mazon-dana-20261230144205.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El TS archiva una querella contra fiscal y magistrados del TSJCV que rechazaron investigar a Mazón por la dana",
-     "ssylka": "https://www.europapress.es/comunitat-valenciana/noticia-ts-archiva-querella-contra-fiscal-magistrados-tsjcv-rechazaron-investigar-mazon-dana-20261230144205.html",
-     "vremya": "2026-12-30T13:42Z"
     }
    ]
   }
