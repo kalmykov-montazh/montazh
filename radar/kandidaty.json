@@ -1,30 +1,32 @@
 {
- "obnovleno": "2026-12-30T07:48Z",
+ "obnovleno": "2026-12-30T08:08Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 20 свежих",
-  "RTVE: 4 подходящих из 100 свежих",
-  "El País: 1 подходящих из 3 свежих",
-  "El Mundo: 0 подходящих из 2 свежих",
+  "EFE: 5 подходящих из 15 свежих",
+  "RTVE: 3 подходящих из 100 свежих",
+  "El País: 3 подходящих из 4 свежих",
+  "El Mundo: 2 подходящих из 4 свежих",
   "20minutos: 3 подходящих из 28 свежих",
-  "Europa Press: 0 подходящих из 0 свежих",
+  "Europa Press: 1 подходящих из 4 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "Detenido en Barcelona el presunto autor del ciberataque que afectó a la DGT",
-   "izdaniy": 3,
+   "tema": "Detenido en Barcelona el presunto autor del ciberataque a la DGT - RTVE.es",
+   "izdaniy": 4,
    "izdaniya": [
     "20minutos",
     "EFE",
-    "El País"
+    "El País",
+    "RTVE"
    ],
    "pervoe": "2026-12-30T07:10Z",
-   "poslednee": "2026-12-30T07:16Z",
+   "poslednee": "2026-12-30T07:26Z",
    "ssylki": [
     "https://www.20minutos.es/cataluna/barcelona/detenido-barcelona-presunto-autor-ciberataque-los-servicios-dgt_7078953_0.html",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxPVFJDOXdJRHVveVJERmx6eEQ0NU11RjFNcERZT0xjbm5lTU82bWtJZERXYzZ6T2RDcElIeHByVDByc04ySHRGcDRjWnRQQ1NnR0V5SWNBWGNKYThrV3dkajJ0N21nbXVDVWJOamtfcjhSaDZSX1FVaDd5ZkQ4MmZCQmNVTnQ4dnMwdUhuRHpyWndsWGhfWGNUazg5WWZJUQ?oc=5",
-    "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html"
+    "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxORmlWdHItZ25CTlU4U2lXRmJRX05Lc19tUVVZRThibGtFRGxKS0R2V2NsWVU3RzdHcmhRQ0s4ejBEZS1SWjRCdmE3V1J5ZXR3ZHJLQTE0OUZaLXNXa2dZcnpHbXFMRzRuaENlZG5zVmwtY2hxcWNuMHNoQXdDaVMxZ1doZzdhVDE4REZtSWdUTS1YelRDcVBBblJuLXBGNG05SmVtMEVXd2R5OTcx?oc=5"
    ],
    "zametki": [
     {
@@ -44,6 +46,60 @@
      "zagolovok": "Detenido en Barcelona el presunto autor del ciberataque que afectó a la DGT",
      "ssylka": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
      "vremya": "2026-12-30T07:16Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Detenido en Barcelona el presunto autor del ciberataque a la DGT - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORmlWdHItZ25CTlU4U2lXRmJRX05Lc19tUVVZRThibGtFRGxKS0R2V2NsWVU3RzdHcmhRQ0s4ejBEZS1SWjRCdmE3V1J5ZXR3ZHJLQTE0OUZaLXNXa2dZcnpHbXFMRzRuaENlZG5zVmwtY2hxcWNuMHNoQXdDaVMxZ1doZzdhVDE4REZtSWdUTS1YelRDcVBBblJuLXBGNG05SmVtMEVXd2R5OTcx?oc=5",
+     "vremya": "2026-12-30T07:26Z"
+    }
+   ]
+  },
+  {
+   "tema": "El IPC se modera cinco décimas en diciembre y cierra el año en el 3,5% por la bajada de los carburantes",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El País",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-30T08:00Z",
+   "poslednee": "2026-12-30T08:01Z",
+   "ssylki": [
+    "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
+    "https://www.europapress.es/economia/macroeconomia-00338/noticia-ipc-modera-cinco-decimas-diciembre-cierra-ano-35-bajada-carburantes-20261230090126.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "La inflación cae al 3,5% en diciembre por la bajada del precio de los carburantes",
+     "ssylka": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
+     "vremya": "2026-12-30T08:00Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El IPC se modera cinco décimas en diciembre y cierra el año en el 3,5% por la bajada de los carburantes",
+     "ssylka": "https://www.europapress.es/economia/macroeconomia-00338/noticia-ipc-modera-cinco-decimas-diciembre-cierra-ano-35-bajada-carburantes-20261230090126.html",
+     "vremya": "2026-12-30T08:01Z"
+    }
+   ]
+  },
+  {
+   "tema": "Niebla, olas y frío ponen este miércoles en riesgo a una docena de provincias españolas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-30T07:49Z",
+   "poslednee": "2026-12-30T07:49Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/30/6b34b78221efa0d12c8b456f.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Niebla, olas y frío ponen este miércoles en riesgo a una docena de provincias españolas",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/30/6b34b78221efa0d12c8b456f.html",
+     "vremya": "2026-12-30T07:49Z"
     }
    ]
   },
