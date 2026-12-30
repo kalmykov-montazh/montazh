@@ -1,32 +1,34 @@
 {
- "obnovleno": "2026-12-30T15:54Z",
+ "obnovleno": "2026-12-30T16:14Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 17 свежих",
-  "RTVE: 2 подходящих из 73 свежих",
-  "El País: 1 подходящих из 7 свежих",
+  "EFE: 3 подходящих из 16 свежих",
+  "RTVE: 7 подходящих из 100 свежих",
+  "El País: 1 подходящих из 8 свежих",
   "El Mundo: 0 подходящих из 6 свежих",
-  "20minutos: 4 подходящих из 16 свежих",
+  "20minutos: 3 подходящих из 16 свежих",
   "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Prisión para el joven detenido como presunto autor del ciberataque que afectó a la DGT",
-   "izdaniy": 4,
+   "tema": "⛓Detenido el presunto hacker del ciberataque a la DGT. - RTVE Stories",
+   "izdaniy": 5,
    "izdaniya": [
     "EFE",
     "El Mundo",
     "El País",
-    "Europa Press"
+    "Europa Press",
+    "RTVE"
    ],
    "pervoe": "2026-12-30T11:59Z",
-   "poslednee": "2026-12-30T12:53Z",
+   "poslednee": "2026-12-30T15:39Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMingFBVV95cUxPVFJDOXdJRHVveVJERmx6eEQ0NU11RjFNcERZT0xjbm5lTU82bWtJZERXYzZ6T2RDcElIeHByVDByc04ySHRGcDRjWnRQQ1NnR0V5SWNBWGNKYThrV3dkajJ0N21nbXVDVWJOamtfcjhSaDZSX1FVaDd5ZkQ4MmZCQmNVTnQ4dnMwdUhuRHpyWndsWGhfWGNUazg5WWZJUQ?oc=5",
     "https://www.europapress.es/catalunya/noticia-prision-provisional-joven-detenido-presunto-autor-ciberataque-dgt-20261230134039.html",
     "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html",
-    "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html"
+    "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2JUN0JFeFR0SUpNSWVKZ2l6SFV4MWdMVFdCYTdGeFdURnE3NFhwZ3RjSXRwQXFnTGVzMnBYSV8xYlNSeHhkRl9ueUJLZU1WRENBUlpjbmctRUgzaHQzSi03UGxHSGszZVJVNnR6Ml9OTkJCZFlMWHdLb2FNa05FcWxXbS1VX2Zn?oc=5"
    ],
    "zametki": [
     {
@@ -52,6 +54,12 @@
      "zagolovok": "Prisión para el joven detenido como presunto autor del ciberataque que afectó a la DGT",
      "ssylka": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
      "vremya": "2026-12-30T12:53Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "⛓Detenido el presunto hacker del ciberataque a la DGT. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2JUN0JFeFR0SUpNSWVKZ2l6SFV4MWdMVFdCYTdGeFdURnE3NFhwZ3RjSXRwQXFnTGVzMnBYSV8xYlNSeHhkRl9ueUJLZU1WRENBUlpjbmctRUgzaHQzSi03UGxHSGszZVJVNnR6Ml9OTkJCZFlMWHdLb2FNa05FcWxXbS1VX2Zn?oc=5",
+     "vremya": "2026-12-30T15:39Z"
     }
    ]
   },
@@ -195,6 +203,121 @@
    ]
   },
   {
+   "tema": "El Gobierno de Colombia ofrece hasta 2,8 millones de dólares por información sobre alias Iván Márquez - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-30T16:07Z",
+   "poslednee": "2026-12-30T16:07Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOakZvNEJlN0xSc1o1MFRhLUhrV09idmFna0pTUnNiSmM2ZlJpTjJvZW5ta3ltS2laUV9Fa3ZfTEhYUmU0S0R2Vk05NTBQeklvUVlVNVlLd3VjbXFHUzA0MzZnc2dQUWtydkd2TGJOWGZvLWpHU0IxU3VNZk5OWU1RSXpIRQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El Gobierno de Colombia ofrece hasta 2,8 millones de dólares por información sobre alias Iván Márquez - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOakZvNEJlN0xSc1o1MFRhLUhrV09idmFna0pTUnNiSmM2ZlJpTjJvZW5ta3ltS2laUV9Fa3ZfTEhYUmU0S0R2Vk05NTBQeklvUVlVNVlLd3VjbXFHUzA0MzZnc2dQUWtydkd2TGJOWGZvLWpHU0IxU3VNZk5OWU1RSXpIRQ?oc=5",
+     "vremya": "2026-12-30T16:07Z"
+    }
+   ]
+  },
+  {
+   "tema": "Resultados Elecciones Generales 2016 al Congreso en San Pablo-Santa Justa - RTVE.es - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-30T10:42Z",
+   "poslednee": "2026-12-30T15:30Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXBodUVCRU5EbzlMU05qOV8yZ0hvbUYtRTlVMVFFOUN1bmY5OEF3T3ZHb0JQOExmUllheHA4cUFGMDFMazY1NkRlRjJ3bjZoOF9HZXl2cVNRYmYwSmY4TzkwWkRzQ28wT3FDYW1lUVhiN2NsOTNkUUQ1ZUtFWlUyYmV1MFAxQ2xnendWbGlzMA?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWw5dG1zSEdtUlctUWJLVE1QZnc0a1k1VGUxaDRsUm5VN3ktczYwc2poaWlQOTNuLVJPTnVNU3RCWVVVRG1Oek51WTJQS2dwY2RleWhSRWdQX0Z5X3B1X1p4ODR5d2FLdm85YlpXckltNm9UUjNncU40YWFoNXJDLUtVWFBwY0lVWVFJ?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxORnZvVTE1RVV5M2w5RkcwaWNMQ3plLXlYb3RHaElpYUMyZGwzUUM0MmNWWUktY1hGS29BMGo5SXFIcmwwYlBfS3FGanNyQjZoaV9OLUZzZ1VPMGViOW91MkRzeFFxVFJBNUZYMUlhcTdCRGMzS3dmWjBqem9iVW5HbmtDZTZtZDRBelRCNWJFN0pqd1lSTVNHM0NvNkhYQnd4cXRVLQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVm9jbmpoR2d3YS1vWlRjZWMwVmsyUHhjYUZGOF9wTjZWbzFLdlVvWVhaQk94aVhBbVJQWFdldkJVZk5TZTgwekhIcVV0ektTUVU5N2ZtVEI5NW5uTnhDeGxBRnMxQUZURGZzakh4TWsydlBOZUNPWmx5NWY1eml2MmYyTEtWRG9BM1Ntc0pn?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSXJaVUhDWThtMDFLcGo4Rnl1eWJTUjZaellaa0NDRW9DNDc0czZaYXRBNGduY0ZWa3poOWVhX1g2Q2tlNDlxVmxpa2VxYVM0YlU2N0RUZ2RydExxYkpEcTgtd1hkVDBpN0VsQ2RCWG01UEVOMk12SGpUTTF0RS1RZXpvdGZWbkhnTUdPMVMzZ202d0lKUTBqcDBYdnI?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPamZRMF92cXQ2bWhuR0ZoZFNBckgxMFVFMDkxVk00WjNiQ0VLNU9yaHpDczRuS0pnd2owSHdVWDMxQ0gyalk1U3N1ZEJZYjRYMEJYc0I0aV9OVHZXbFpUQmJQQVpyeUVLVG5tLXBnak8yS1hMYWhmb3Z2MG5wYmNzMVR0NW0tX3BnN1E?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Listado de municipios de La Rioja en Elecciones Generales 2016 al Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXBodUVCRU5EbzlMU05qOV8yZ0hvbUYtRTlVMVFFOUN1bmY5OEF3T3ZHb0JQOExmUllheHA4cUFGMDFMazY1NkRlRjJ3bjZoOF9HZXl2cVNRYmYwSmY4TzkwWkRzQ28wT3FDYW1lUVhiN2NsOTNkUUQ1ZUtFWlUyYmV1MFAxQ2xnendWbGlzMA?oc=5",
+     "vremya": "2026-12-30T10:42Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Centro - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWw5dG1zSEdtUlctUWJLVE1QZnc0a1k1VGUxaDRsUm5VN3ktczYwc2poaWlQOTNuLVJPTnVNU3RCWVVVRG1Oek51WTJQS2dwY2RleWhSRWdQX0Z5X3B1X1p4ODR5d2FLdm85YlpXckltNm9UUjNncU40YWFoNXJDLUtVWFBwY0lVWVFJ?oc=5",
+     "vremya": "2026-12-30T10:58Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Abando - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORnZvVTE1RVV5M2w5RkcwaWNMQ3plLXlYb3RHaElpYUMyZGwzUUM0MmNWWUktY1hGS29BMGo5SXFIcmwwYlBfS3FGanNyQjZoaV9OLUZzZ1VPMGViOW91MkRzeFFxVFJBNUZYMUlhcTdCRGMzS3dmWjBqem9iVW5HbmtDZTZtZDRBelRCNWJFN0pqd1lSTVNHM0NvNkhYQnd4cXRVLQ?oc=5",
+     "vremya": "2026-12-30T11:06Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Churriana - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVm9jbmpoR2d3YS1vWlRjZWMwVmsyUHhjYUZGOF9wTjZWbzFLdlVvWVhaQk94aVhBbVJQWFdldkJVZk5TZTgwekhIcVV0ektTUVU5N2ZtVEI5NW5uTnhDeGxBRnMxQUZURGZzakh4TWsydlBOZUNPWmx5NWY1eml2MmYyTEtWRG9BM1Ntc0pn?oc=5",
+     "vremya": "2026-12-30T13:24Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Distrito Triana en Macarena: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSXJaVUhDWThtMDFLcGo4Rnl1eWJTUjZaellaa0NDRW9DNDc0czZaYXRBNGduY0ZWa3poOWVhX1g2Q2tlNDlxVmxpa2VxYVM0YlU2N0RUZ2RydExxYkpEcTgtd1hkVDBpN0VsQ2RCWG01UEVOMk12SGpUTTF0RS1RZXpvdGZWbkhnTUdPMVMzZ202d0lKUTBqcDBYdnI?oc=5",
+     "vremya": "2026-12-30T13:26Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en San Pablo-Santa Justa - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPamZRMF92cXQ2bWhuR0ZoZFNBckgxMFVFMDkxVk00WjNiQ0VLNU9yaHpDczRuS0pnd2owSHdVWDMxQ0gyalk1U3N1ZEJZYjRYMEJYc0I0aV9OVHZXbFpUQmJQQVpyeUVLVG5tLXBnak8yS1hMYWhmb3Z2MG5wYmNzMVR0NW0tX3BnN1E?oc=5",
+     "vremya": "2026-12-30T15:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "💡Nochebuena a oscuras y apagones diarios, los vecinos de La Bachillera, en Sevilla, denuncian cortes de luz constantes y largas jornadas sin suministro. - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-30T15:23Z",
+   "poslednee": "2026-12-30T15:23Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWmJoT20xUDN5R3RTdDBjVjdMTFlkc1VkeGtOT1I0NHZlU2ktTW5xMHRqWndsbFlCYXhGV3hJanB0cU93RzdWLUlnRlRaWFlrSDdXc2hRdU0xRXhWYXZSamRBWWp4ZGtOaDdZWjRpQjNyd0VkeVhnYjE0N2k2a2tCVnhubGxjcFlF?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "💡Nochebuena a oscuras y apagones diarios, los vecinos de La Bachillera, en Sevilla, denuncian cortes de luz constantes y largas jornadas sin suministro. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWmJoT20xUDN5R3RTdDBjVjdMTFlkc1VkeGtOT1I0NHZlU2ktTW5xMHRqWndsbFlCYXhGV3hJanB0cU93RzdWLUlnRlRaWFlrSDdXc2hRdU0xRXhWYXZSamRBWWp4ZGtOaDdZWjRpQjNyd0VkeVhnYjE0N2k2a2tCVnhubGxjcFlF?oc=5",
+     "vremya": "2026-12-30T15:23Z"
+    }
+   ]
+  },
+  {
+   "tema": "💥Explosión por la detonación de un aerosol por la acción calórica de un quemador de incienso ha dejado grandes daños en una vivienda de A Coruña. - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-30T15:11Z",
+   "poslednee": "2026-12-30T15:11Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeGdZcEppWWJxWE1UTGJndlFyQUZ5clJUQXZoRFU0MEFTbE45YmEwdkZqbEZ2ZjQydVUzSEtNVExiLXJOd09IZDVqZDVsR1BJZDNBS3hyLXdhZmp0V0RMR0didlpCSnVaejBROWVwVkU2SmVwamQtQi1XNENUZmdPOTRFbnloVmZF?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "💥Explosión por la detonación de un aerosol por la acción calórica de un quemador de incienso ha dejado grandes daños en una vivienda de A Coruña. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeGdZcEppWWJxWE1UTGJndlFyQUZ5clJUQXZoRFU0MEFTbE45YmEwdkZqbEZ2ZjQydVUzSEtNVExiLXJOd09IZDVqZDVsR1BJZDNBS3hyLXdhZmp0V0RMR0didlpCSnVaejBROWVwVkU2SmVwamQtQi1XNENUZmdPOTRFbnloVmZF?oc=5",
+     "vremya": "2026-12-30T15:11Z"
+    }
+   ]
+  },
+  {
    "tema": "Alemania ocultó un plan militar secreto ante la llegada de la AfD al Gobierno por el temor a que terminase en manos de Rusia",
    "izdaniy": 1,
    "izdaniya": [
@@ -251,6 +374,26 @@
      "zagolovok": "Siete detenidos en Badalona por entrar en una vivienda para echar a quienes se encontraban en su interior",
      "ssylka": "https://www.20minutos.es/cataluna/barcelona/siete-detenidos-badalona-por-entrar-un-piso-para-echar-quienes-estaban-dentro_7079179_0.html",
      "vremya": "2026-12-30T14:39Z"
+    }
+   ]
+  },
+  {
+   "tema": "Alertan del peligro del paso de la Cabalgata de Sevilla en Asunción: \"Puede poner en riesgo la vida\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-30T14:23Z",
+   "poslednee": "2026-12-30T14:23Z",
+   "ssylki": [
+    "https://www.20minutos.es/andalucia/sevilla/los-bomberos-sevilla-alertan-peligro-paso-cabalgata-asuncion-puede-poner-riesgo-vida-las-personas_7079149_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Alertan del peligro del paso de la Cabalgata de Sevilla en Asunción: \"Puede poner en riesgo la vida\"",
+     "ssylka": "https://www.20minutos.es/andalucia/sevilla/los-bomberos-sevilla-alertan-peligro-paso-cabalgata-asuncion-puede-poner-riesgo-vida-las-personas_7079149_0.html",
+     "vremya": "2026-12-30T14:23Z"
     }
    ]
   },
@@ -365,54 +508,6 @@
      "zagolovok": "Netanyahu se niega a abandonar la residencia destinada al primer ministro Eisenkot",
      "ssylka": "https://elpais.com/internacional/2026-12-30/netanyahu-se-niega-a-abandonar-la-residencia-destinada-al-primer-ministro-eisenkot.html",
      "vremya": "2026-12-30T13:42Z"
-    }
-   ]
-  },
-  {
-   "tema": "Distrito Triana en Macarena: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-30T10:42Z",
-   "poslednee": "2026-12-30T13:26Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXBodUVCRU5EbzlMU05qOV8yZ0hvbUYtRTlVMVFFOUN1bmY5OEF3T3ZHb0JQOExmUllheHA4cUFGMDFMazY1NkRlRjJ3bjZoOF9HZXl2cVNRYmYwSmY4TzkwWkRzQ28wT3FDYW1lUVhiN2NsOTNkUUQ1ZUtFWlUyYmV1MFAxQ2xnendWbGlzMA?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWw5dG1zSEdtUlctUWJLVE1QZnc0a1k1VGUxaDRsUm5VN3ktczYwc2poaWlQOTNuLVJPTnVNU3RCWVVVRG1Oek51WTJQS2dwY2RleWhSRWdQX0Z5X3B1X1p4ODR5d2FLdm85YlpXckltNm9UUjNncU40YWFoNXJDLUtVWFBwY0lVWVFJ?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxORnZvVTE1RVV5M2w5RkcwaWNMQ3plLXlYb3RHaElpYUMyZGwzUUM0MmNWWUktY1hGS29BMGo5SXFIcmwwYlBfS3FGanNyQjZoaV9OLUZzZ1VPMGViOW91MkRzeFFxVFJBNUZYMUlhcTdCRGMzS3dmWjBqem9iVW5HbmtDZTZtZDRBelRCNWJFN0pqd1lSTVNHM0NvNkhYQnd4cXRVLQ?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVm9jbmpoR2d3YS1vWlRjZWMwVmsyUHhjYUZGOF9wTjZWbzFLdlVvWVhaQk94aVhBbVJQWFdldkJVZk5TZTgwekhIcVV0ektTUVU5N2ZtVEI5NW5uTnhDeGxBRnMxQUZURGZzakh4TWsydlBOZUNPWmx5NWY1eml2MmYyTEtWRG9BM1Ntc0pn?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSXJaVUhDWThtMDFLcGo4Rnl1eWJTUjZaellaa0NDRW9DNDc0czZaYXRBNGduY0ZWa3poOWVhX1g2Q2tlNDlxVmxpa2VxYVM0YlU2N0RUZ2RydExxYkpEcTgtd1hkVDBpN0VsQ2RCWG01UEVOMk12SGpUTTF0RS1RZXpvdGZWbkhnTUdPMVMzZ202d0lKUTBqcDBYdnI?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Listado de municipios de La Rioja en Elecciones Generales 2016 al Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXBodUVCRU5EbzlMU05qOV8yZ0hvbUYtRTlVMVFFOUN1bmY5OEF3T3ZHb0JQOExmUllheHA4cUFGMDFMazY1NkRlRjJ3bjZoOF9HZXl2cVNRYmYwSmY4TzkwWkRzQ28wT3FDYW1lUVhiN2NsOTNkUUQ1ZUtFWlUyYmV1MFAxQ2xnendWbGlzMA?oc=5",
-     "vremya": "2026-12-30T10:42Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Centro - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWw5dG1zSEdtUlctUWJLVE1QZnc0a1k1VGUxaDRsUm5VN3ktczYwc2poaWlQOTNuLVJPTnVNU3RCWVVVRG1Oek51WTJQS2dwY2RleWhSRWdQX0Z5X3B1X1p4ODR5d2FLdm85YlpXckltNm9UUjNncU40YWFoNXJDLUtVWFBwY0lVWVFJ?oc=5",
-     "vremya": "2026-12-30T10:58Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Abando - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORnZvVTE1RVV5M2w5RkcwaWNMQ3plLXlYb3RHaElpYUMyZGwzUUM0MmNWWUktY1hGS29BMGo5SXFIcmwwYlBfS3FGanNyQjZoaV9OLUZzZ1VPMGViOW91MkRzeFFxVFJBNUZYMUlhcTdCRGMzS3dmWjBqem9iVW5HbmtDZTZtZDRBelRCNWJFN0pqd1lSTVNHM0NvNkhYQnd4cXRVLQ?oc=5",
-     "vremya": "2026-12-30T11:06Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Churriana - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVm9jbmpoR2d3YS1vWlRjZWMwVmsyUHhjYUZGOF9wTjZWbzFLdlVvWVhaQk94aVhBbVJQWFdldkJVZk5TZTgwekhIcVV0ektTUVU5N2ZtVEI5NW5uTnhDeGxBRnMxQUZURGZzakh4TWsydlBOZUNPWmx5NWY1eml2MmYyTEtWRG9BM1Ntc0pn?oc=5",
-     "vremya": "2026-12-30T13:24Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Triana en Macarena: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSXJaVUhDWThtMDFLcGo4Rnl1eWJTUjZaellaa0NDRW9DNDc0czZaYXRBNGduY0ZWa3poOWVhX1g2Q2tlNDlxVmxpa2VxYVM0YlU2N0RUZ2RydExxYkpEcTgtd1hkVDBpN0VsQ2RCWG01UEVOMk12SGpUTTF0RS1RZXpvdGZWbkhnTUdPMVMzZ202d0lKUTBqcDBYdnI?oc=5",
-     "vremya": "2026-12-30T13:26Z"
     }
    ]
   },
@@ -734,46 +829,6 @@
      "zagolovok": "Armengol pide a la militancia del PSOE defender el legado de Sánchez y movilizarse ya para ganar las elecciones de mayo",
      "ssylka": "https://www.europapress.es/nacional/noticia-armengol-pide-militancia-psoe-defender-legado-sanchez-movilizarse-ya-ganar-elecciones-mayo-20261230113841.html",
      "vremya": "2026-12-30T10:38Z"
-    }
-   ]
-  },
-  {
-   "tema": "La DGT restablecerá todos sus servicios de forma progresiva tras el ciberataque y amplía el plazo para pagar multas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-30T10:06Z",
-   "poslednee": "2026-12-30T10:06Z",
-   "ssylki": [
-    "https://www.europapress.es/sociedad/noticia-dgt-restablecera-todos-servicios-forma-progresiva-ciberataque-amplia-plazo-pagar-multas-20261230110614.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "La DGT restablecerá todos sus servicios de forma progresiva tras el ciberataque y amplía el plazo para pagar multas",
-     "ssylka": "https://www.europapress.es/sociedad/noticia-dgt-restablecera-todos-servicios-forma-progresiva-ciberataque-amplia-plazo-pagar-multas-20261230110614.html",
-     "vremya": "2026-12-30T10:06Z"
-    }
-   ]
-  },
-  {
-   "tema": "La DGT recuerda que no solicita el pago de multas por email o SMS ante un fraude de phishing y smishing",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-30T10:06Z",
-   "poslednee": "2026-12-30T10:06Z",
-   "ssylki": [
-    "https://www.europapress.es/sociedad/noticia-dgt-recuerda-no-solicita-pago-multas-email-sms-fraude-phishing-smishing-20261230110633.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "La DGT recuerda que no solicita el pago de multas por email o SMS ante un fraude de phishing y smishing",
-     "ssylka": "https://www.europapress.es/sociedad/noticia-dgt-recuerda-no-solicita-pago-multas-email-sms-fraude-phishing-smishing-20261230110633.html",
-     "vremya": "2026-12-30T10:06Z"
     }
    ]
   }
