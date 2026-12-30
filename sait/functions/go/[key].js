@@ -74,7 +74,7 @@ const SERVICES = {
   blotato: 'https://blotato.com/?ref=ievgen',
   // 07.12.2026 вечер: Vixxar (Addrevenue, одобрен на всех 6 площадках) — веганская косметика и подарочные наборы, доставка по Европе
   kosmetika: 'https://addrevenue.io/t?a=988331&c=3472925',
-  // 09.12.2026: Addrevenue одобрил сразу. Gshopper — техника Xiaomi, OPPO, гаджеты, 5 %; Newchic — одежда, обувь, дом, 20 %, кука 45 дней, рынок ES
+  // 09.12.2026: Addrevenue одобрил сразу. Gshopper — техника Xiaomi, OPPO, гаджеты, 5 %, с 02.01.2027 только 2 %, поэтому на сайте последний; Newchic — одежда, обувь, дом, 20 %, кука 45 дней, рынок ES
   tehnika: 'https://addrevenue.io/t?a=988135&c=3472925',
   odezhda: 'https://addrevenue.io/t?a=984764&c=3472925',
   // 08.12.2026: AliExpress через CJ (CID 7711902). Диплинков на любой товар CJ не даёт — только готовые ссылки AliExpress (id после 101952002-).

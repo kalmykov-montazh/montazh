@@ -3,7 +3,7 @@ description: Where to buy phones, laptops and gadgets in Spain for less, how Ama
 date: 2026-12-09
 tema: Living
 kind: guide
-cta: tech,ali
+cta: honor,ali
 alt_ru: gde-kupit-tehniku-deshevle-v-ispanii
 alt_es: donde-comprar-tecnologia-mas-barata-en-espana
 ---
@@ -19,12 +19,6 @@ The price in a shopping centre includes rent, staff and 21% VAT. An online shop 
 
 Amazon delivers in 1–2 days, and you can return most items within 30 days without giving a reason. If something breaks, Spanish law gives you a 3-year guarantee on electronics bought from an EU seller. So expensive things you can't afford to lose, like a laptop or a washing machine, are safer to buy there. The price can be higher than in Chinese shops, but you get peace of mind.
 
-## Gshopper when you want Xiaomi or OPPO for less
-
-[Gshopper](/go/tehnika?src=st) sells phones, tablets, routers, action cameras and robot vacuums from Xiaomi, OPPO, Vivo and other Chinese brands. It has models you won't find in Spanish shops, and many items have a promo code right on the product page.
-
-If you buy a phone there, check one thing in the product name. When it says Global Version, it's the international model with Google services and English and Spanish menus. When it says CN Version, it's the Chinese domestic model, and the apps you're used to may be missing. For life in Spain, choose the global version and the phone will work straight out of the box.
-
 ## HONOR when you want a phone with a Spanish guarantee
 
 The [official HONOR shop](/go/honor?src=sten) sells the brand's phones, tablets, laptops, smartwatches and earbuds with delivery across Spain. HONOR used to belong to Huawei, but it has been a separate company since 2020, so Google services work on its new phones. The shop sells for the Spanish market, so you get the same 3-year guarantee as on Amazon, and discounts and promo codes change about once a month.
@@ -32,6 +26,12 @@ The [official HONOR shop](/go/honor?src=sten) sells the brand's phones, tablets,
 ## AliExpress for small things
 
 Chargers, cables, cases, car phone holders, bulbs and extension leads on [AliExpress](/go/alitech?src=st) are usually two or three times cheaper than in shops. Some items are stored in Spanish warehouses and arrive in a few days, while the rest ships from China in about two weeks. Expensive electronics are risky there because returns to China take a long time, but small things are a good buy.
+
+## Gshopper when you want Xiaomi or OPPO for less
+
+[Gshopper](/go/tehnika?src=st) sells phones, tablets, routers, action cameras and robot vacuums from Xiaomi, OPPO, Vivo and other Chinese brands. It has models you won't find in Spanish shops, and many items have a promo code right on the product page.
+
+If you buy a phone there, check one thing in the product name. When it says Global Version, it's the international model with Google services and English and Spanish menus. When it says CN Version, it's the Chinese domestic model, and the apps you're used to may be missing. For life in Spain, choose the global version and the phone will work straight out of the box.
 
 ## We compared prices on 9 December 2026
 

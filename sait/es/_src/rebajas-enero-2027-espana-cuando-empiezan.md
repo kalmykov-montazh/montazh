@@ -16,7 +16,7 @@ La ley no fija una fecha única, así que cada tienda decide cuándo empieza y c
 
 Si no quieres hacer cola, puedes pedir muchas cosas a casa. En Amazon hay en estas fechas muchas ofertas de tecnología, hogar y ropa, y se ven mejor en las [ofertas del día](/go/amazonofertas?src=sitees). Las cosas pequeñas para casa, cargadores y accesorios suelen salir más baratos en [AliExpress](/go/alinovym?src=sitees), que da un descuento a los nuevos clientes en el primer pedido.
 
-Si llevas tiempo mirando un móvil Xiaomi o un robot aspirador, compara [Gshopper](/go/tehnika?src=sitees) con las tiendas españolas. Para perfumes y cosmética merece la pena mirar [Notino](/go/notino?src=sitees).
+La [tienda oficial de HONOR](/go/honor?src=sitees) vende móviles, portátiles y relojes con garantía española, y los descuentos cambian más o menos cada mes. Si llevas tiempo mirando un móvil Xiaomi o un robot aspirador, compara [Gshopper](/go/tehnika?src=sitees) con las tiendas españolas. Para perfumes y cosmética merece la pena mirar [Notino](/go/notino?src=sitees).
 
 ## Cómo no pagar de más
 

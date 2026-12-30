@@ -16,7 +16,7 @@ The law doesn't set one date, so every shop decides when to start and how long t
 
 If you don't want to queue, you can get a lot delivered to your home. Amazon Spain has many offers on electronics, household items and clothes at this time of year, and they are easiest to see in the [deals of the day](/go/amazonofertas?src=siteen). Small things for the home, chargers and accessories are often cheapest on [AliExpress](/go/alinovym?src=siteen), which gives new customers a discount on the first order.
 
-If you have been thinking about a Xiaomi phone or a robot vacuum, compare [Gshopper](/go/tehnika?src=siteen) with Spanish shops. Perfume and cosmetics are worth checking on [Notino](/go/notino?src=siteen).
+The [official HONOR shop](/go/honor?src=siteen) sells phones, laptops and smartwatches with a Spanish guarantee, and its discounts change about once a month. If you have been thinking about a Xiaomi phone or a robot vacuum, compare [Gshopper](/go/tehnika?src=siteen) with Spanish shops. Perfume and cosmetics are worth checking on [Notino](/go/notino?src=siteen).
 
 ## How to avoid overpaying
 

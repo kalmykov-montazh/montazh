@@ -254,14 +254,14 @@ PBOX_RULES = [
     (r'sobak|koshk|pitom|zhivotn', 'petgood'),
     (r'podark|korol|rozhdestv|novyy-god', 'kosmetika'),
     (r'aeroport|dobratsya|arenda-avto|strahovka-pri-arende|kamery', 'fit2trip'),
-    (r'esim|otklyucheniya|svet|mayachok|hozyain', 'tehnika'),
+    (r'esim|otklyucheniya|svet|mayachok|hozyain', 'honor'),   # 30.12.2026: было Gshopper, он с 02.01.2027 платит 2 %, HONOR 5 %
     (r'arenda-kvartiry|zalog', 'tekstil'),   # 17.12.2026: было «одежда» — не по теме
     (r'studencheskaya|kurs', 'tekstil'),   # 10.12.2026: раньше тут был Talkual как «английский» — ошибка
     (r'nie-i-tie|propiska|vremennaya-zashchita|bazovyy-schet', 'nordpass'),
     (r'falyas', 'odezhda'),
     (r'pereezd|vyezd|kvartir', 'tekstil'),
 ]
-PBOX_POOL = ['tehnika', 'odezhda', 'kosmetika', 'nordpass', 'lampy', 'tekstil', 'englisharmy']
+PBOX_POOL = ['honor', 'odezhda', 'kosmetika', 'nordpass', 'lampy', 'tekstil', 'englisharmy']
 def pbox_key(a):
     k = a.get('partner_box', '').strip()
     if k in PBOX: return k

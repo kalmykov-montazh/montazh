@@ -11,6 +11,7 @@ esc = lambda s: html.escape(s, quote=True)
 WA = 'https://wa.me/34624916605'
 TP = 'https://kalmykovgroup.com/go/tp/'
 
+V_KONEC = {'tehnika'}   # 30.12.2026: платят меньше всех в разделе, показываем последними (Gshopper 2 %)
 # разделы магазинов: ключ, фото, разделы из shop_build.SHOP, дополнительные ключи
 RAZ = [('tech', ['Техника'], ['alitech', 'audible', 'nordpass']), ('home', ['Для дома'], ['alidom', 'talkual']), ('clothes', ['Одежда', 'Спорт'], []),
        ('beauty', ['Красота'], []), ('pets', ['Питомцы'], []), ('gifts', ['Подарки', 'Еда'], [])]
@@ -133,7 +134,7 @@ def shops(lang):
     r = ''.join(f'<button type="button" data-raz="{k}" data-k="gl-m-{k}" aria-expanded="false">{img("r-" + k, 260, 146)}<b>{t}</b></button>' for (k, _, _), t in zip(RAZ, x['r']))
     spis = ''
     for k, secs, extra in RAZ:
-        for key in [s[0] for s in sb.SHOP if s[1] in secs] + extra:
+        for key in sorted([s[0] for s in sb.SHOP if s[1] in secs] + extra, key=lambda z: z in V_KONEC):
             t, p = tx(key)
             spis += f'<a href="{go(key)}" data-raz="{k}" target="_blank" rel="sponsored noopener" hidden><b>{esc(t)}</b><small>{esc(p)}</small></a>'
     return (f'<!--magaziny--><section class="shp band" id="shops"><div class="h"><h2 id="h-shop">{x["h"]}</h2><a href="{x["dir"]}" data-k="gl-pokupki">{x["all"] % (sb.mag(n) if lang == "ru" else n)} →</a></div>'

@@ -134,6 +134,10 @@ def partners(lang):
         'tech': ('Gshopper', 'https://kalmykovgroup.com/go/tehnika?src=art_' + lang,
                  'Xiaomi, OPPO and Vivo phones, tablets and robot vacuums, including models not sold in Spain. Choose Global Version and compare prices first' if en else
                  'Móviles Xiaomi, OPPO y Vivo, tablets y robots aspiradores, incluso modelos que no se venden en España. Elige Global Version y compara precios'),
+        # 30.12.2026: HONOR 5 % вместо Gshopper (с 02.01.2027 платит 2 %)
+        'honor': ('HONOR', 'https://kalmykovgroup.com/go/honor?src=art_' + lang,
+                  'Official HONOR shop in Spain: phones, tablets, laptops and smartwatches with a Spanish guarantee' if en else
+                  'Tienda oficial de HONOR en España: móviles, tablets, portátiles y relojes con garantía española'),
         'clothes': ('Newchic', 'https://kalmykovgroup.com/go/odezhda?src=art_' + lang,
                     "Affordable women's clothing, about $14–42 per item, delivered to Spain" if en else 'Ropa de mujer a buen precio, unos 14–42 dólares por prenda, con envío a España'),
         # 10.12.2026: Tradedoubler — паромы Direct Ferries; cta: ferry, lamps, linen
@@ -465,10 +469,10 @@ SHOP_RULES = [   # 17.12.2026: границы слов, чтобы «car-rental�
     (r'^(?!.*(car|coche|seguro-alquiler-coche)).*(^|-)(renting|alquilar-piso|alquiler-piso|piso|pisos|apartment|flat|flats|home|hogar|vivienda|moving|mudanza|first-steps|primeros-pasos|landlord|propietario)(-|$)', ['linen', 'lamps']),
     (r'(^|-)(coffee-machine|coffee-machines|cafetera|cafeteras)(-|$)', ['coffee']),   # 29.12.2026 De'Longhi
     (r'(^|-)(open|opening|start|abrir|montar)-(a-|un-|una-)?(cafe|bar|restaurant|restaurante|cafeteria|business|negocio|workshop|taller|salon)(-|$)', ['horeca']),
-    (r'(^|-)(blackout|apagon|power|electric|esim|phone|movil|mobile)(-|$)', ['tech']),
+    (r'(^|-)(blackout|apagon|power|electric|esim|phone|movil|mobile)(-|$)', ['honor']),
     (r'^(?!.*(strike|huelga|airport|aeropuerto|flight|vuelo|vuelos|controladores|ave|renfe|snow|nieve|trips|escapadas)).*(^|-)(christmas|navidad|reyes|gift|gifts|regalo|regalos|black-friday|rebajas|shopping|compras)(-|$)', ['ali', 'clothes']),
 ]
-SHOP_POOL = ['tech', 'clothes', 'ali', 'linen', 'lamps']
+SHOP_POOL = ['honor', 'clothes', 'ali', 'linen', 'lamps']
 
 # 17.12.2026 (совещание): сначала партнёр по ТЕМЕ статьи (юристы, ипотека, школы, свет), потом магазин, только если тема подходит.
 # Случайный магазин «из пула» больше не ставим: в статье про arraigo висела женская одежда
