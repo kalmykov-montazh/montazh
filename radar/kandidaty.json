@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-30T10:30Z",
+ "obnovleno": "2026-12-30T10:50Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 12 свежих",
-  "RTVE: 5 подходящих из 100 свежих",
-  "El País: 3 подходящих из 6 свежих",
-  "El Mundo: 2 подходящих из 7 свежих",
-  "20minutos: 1 подходящих из 24 свежих",
+  "EFE: 0 подходящих из 15 свежих",
+  "RTVE: 7 подходящих из 98 свежих",
+  "El País: 2 подходящих из 7 свежих",
+  "El Mundo: 2 подходящих из 5 свежих",
+  "20minutos: 2 подходящих из 24 свежих",
   "Europa Press: 3 подходящих из 7 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
@@ -188,12 +188,19 @@
    "poslednee": "2026-12-30T09:45Z",
    "ssylki": [
     "https://www.20minutos.es/lainformacion/economia-y-finanzas/dgt-recupera-parte-matriculacion-vehiculos-tras-ciberataque-pero-mantiene-limitados-sus-servicios-telematicos_7078992_0.html",
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/dgt-recupera-parte-matriculacion-vehiculos-tras-ciberataque-pero-mantiene-limitados-sus-servicios-telematicos_7078992_0.html",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV3RTelI2V2FCZVVvRnFHSzh4ZDRvTXh3TFdGSU5CX0YwOHl4Sjd0Z3pWQmJCWXMxWXFpYW5yOGZWZUhURmxuYTVJdXhXWDYwUWFnVHpJYlFXV212ZEhKLVZDbGJ0a3AwQWNTLWFsU2hLakIzRXRmMHliXzV4azBvLVF4X1hMTDZTblFZSDIzTnUwaUZaY29RVGNFWnVnZkhVaHRMYnJsOGVvQ2Rk?oc=5"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "La DGT comienza a recuperar la matriculación de vehículos tras el 'hackeo', pero mantiene limitados sus servicios telemáticos",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/dgt-recupera-parte-matriculacion-vehiculos-tras-ciberataque-pero-mantiene-limitados-sus-servicios-telematicos_7078992_0.html",
+     "vremya": "2026-12-30T09:30Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "La DGT comienza a recuperar parte de la matriculación de vehículos tras el ciberataque, pero limita algunos servicios",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/dgt-recupera-parte-matriculacion-vehiculos-tras-ciberataque-pero-mantiene-limitados-sus-servicios-telematicos_7078992_0.html",
      "vremya": "2026-12-30T09:30Z"
     },
@@ -246,6 +253,26 @@
    ]
   },
   {
+   "tema": "¿Lloverá en Nochevieja? Esta es la predicción de la AEMET para el último día del año",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-30T09:54Z",
+   "poslednee": "2026-12-30T09:54Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/llovera-nochevieja-prediccion-aemet-ultimo-dia-ano_7079036_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "¿Lloverá en Nochevieja? Esta es la predicción de la AEMET para el último día del año",
+     "ssylka": "https://www.20minutos.es/nacional/llovera-nochevieja-prediccion-aemet-ultimo-dia-ano_7079036_0.html",
+     "vremya": "2026-12-30T09:54Z"
+    }
+   ]
+  },
+  {
    "tema": "La DGT lanza un plan para reactivar las 60.000 matriculaciones pendientes por el ciberataque",
    "izdaniy": 1,
    "izdaniya": [
@@ -262,6 +289,33 @@
      "zagolovok": "La DGT lanza un plan para reactivar las 60.000 matriculaciones pendientes por el ciberataque",
      "ssylka": "https://www.elmundo.es/motor/2026/12/30/6b34d0cee4d4d8825a8b4579.html",
      "vremya": "2026-12-30T09:48Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno en funciones confirma que habrá un último consejo de ministros a principios de año mientras critica la clandestinidad con la que asegura que están negociando PP y VOX el acuerdo programatico para la legislatura - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-30T08:52Z",
+   "poslednee": "2026-12-30T09:45Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxQLTFwZzdZTTcxeThBb2prQjA1RUpKSVhQajJjYVNEQ0gwYjNKR05uWHhSN2owNHNFV3IteU5RV0xRdVBMOUJJY1QxVF9KWlNiNEMwODZHR0hpTDZrWkVqYlJDS1RzUndMN2FXOUhZanFxZ2dFZjQ4bV9XclpSRTJ1Ujh3T3VWT1FRd01RUjlXVmJRLTNBWEFfSll2eFhGdw?oc=5",
+    "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNYjR4RFpsQWljUlVUU1RrUDVNd1UxTFlrVEdfR0lSUlFMM21XLWhXSTdaYkN6U2lUb0tZZGNOSkJfY2xEYUhIM1ZMYWNVMzA4U29IQmhaMkczWERKalhFZkpXaVFxbjhfVjdENGVqYnJpem5nNTNJcUhJdXlTWnZPeGJZUjhSclBuNzV1TkFCMjF0VjB5TWdseEFsVjNXVFVzcFZEakRzdmNaRE5ONEpXR3FoMTgyNFRHZ3pjUUdyb3ctX2hFYUpkTmsyRXRhZUlTcHpUb3B1TF9hR00yVEFZSkJVdTVZYUhSdEUxT2tWRFJrNWJSemF4ZjZmQjNTVE45NjFhMWR6WlVMR3FveEpUY25JNzVNNWJhQ3ZfRUZkcnpDTWFPVUt0ZzI4ZlZLMHA3Z1FmQ01weGxUVHJkcmNadkFzNmR1S1hWZ3RLWGo2ckVPeUll?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno en funciones ve \"clandestinas\" las negociaciones de PP y Vox - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLTFwZzdZTTcxeThBb2prQjA1RUpKSVhQajJjYVNEQ0gwYjNKR05uWHhSN2owNHNFV3IteU5RV0xRdVBMOUJJY1QxVF9KWlNiNEMwODZHR0hpTDZrWkVqYlJDS1RzUndMN2FXOUhZanFxZ2dFZjQ4bV9XclpSRTJ1Ujh3T3VWT1FRd01RUjlXVmJRLTNBWEFfSll2eFhGdw?oc=5",
+     "vremya": "2026-12-30T08:52Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El Gobierno en funciones confirma que habrá un último consejo de ministros a principios de año mientras critica la clandestinidad con la que asegura que están negociando PP y VOX el acuerdo programatico para la legislatura - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNYjR4RFpsQWljUlVUU1RrUDVNd1UxTFlrVEdfR0lSUlFMM21XLWhXSTdaYkN6U2lUb0tZZGNOSkJfY2xEYUhIM1ZMYWNVMzA4U29IQmhaMkczWERKalhFZkpXaVFxbjhfVjdENGVqYnJpem5nNTNJcUhJdXlTWnZPeGJZUjhSclBuNzV1TkFCMjF0VjB5TWdseEFsVjNXVFVzcFZEakRzdmNaRE5ONEpXR3FoMTgyNFRHZ3pjUUdyb3ctX2hFYUpkTmsyRXRhZUlTcHpUb3B1TF9hR00yVEFZSkJVdTVZYUhSdEUxT2tWRFJrNWJSemF4ZjZmQjNTVE45NjFhMWR6WlVMR3FveEpUY25JNzVNNWJhQ3ZfRUZkcnpDTWFPVUt0ZzI4ZlZLMHA3Z1FmQ01weGxUVHJkcmNadkFzNmR1S1hWZ3RLWGo2ckVPeUll?oc=5",
+     "vremya": "2026-12-30T09:45Z"
     }
    ]
   },
@@ -337,26 +391,6 @@
      "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Carret y Alamos - RTVE.es - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWZsUFUxVE5fWTc1VFZfUTZtdzNXRUlCR0laVzU2Wnd0TjhvMjNvbVd2dWU3WDNFNFhTbDdKUGoxMzBxQ3lMejZtWVEyOWIwWUcycnlsem5VZTd4Z3hWUDlvZ1VybXlJTGtGWkRXS1JfclNscVk1dmNaTUMyU0ZYMWN4N2tqQUU2a2lyOA?oc=5",
      "vremya": "2026-12-30T08:53Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno en funciones ve \"clandestinas\" las negociaciones de PP y Vox - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-30T08:52Z",
-   "poslednee": "2026-12-30T08:52Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxQLTFwZzdZTTcxeThBb2prQjA1RUpKSVhQajJjYVNEQ0gwYjNKR05uWHhSN2owNHNFV3IteU5RV0xRdVBMOUJJY1QxVF9KWlNiNEMwODZHR0hpTDZrWkVqYlJDS1RzUndMN2FXOUhZanFxZ2dFZjQ4bV9XclpSRTJ1Ujh3T3VWT1FRd01RUjlXVmJRLTNBWEFfSll2eFhGdw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El Gobierno en funciones ve \"clandestinas\" las negociaciones de PP y Vox - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLTFwZzdZTTcxeThBb2prQjA1RUpKSVhQajJjYVNEQ0gwYjNKR05uWHhSN2owNHNFV3IteU5RV0xRdVBMOUJJY1QxVF9KWlNiNEMwODZHR0hpTDZrWkVqYlJDS1RzUndMN2FXOUhZanFxZ2dFZjQ4bV9XclpSRTJ1Ujh3T3VWT1FRd01RUjlXVmJRLTNBWEFfSll2eFhGdw?oc=5",
-     "vremya": "2026-12-30T08:52Z"
     }
    ]
   },
