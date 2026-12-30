@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-30T16:55Z",
+ "obnovleno": "2026-12-30T17:15Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 12 свежих",
-  "RTVE: 5 подходящих из 100 свежих",
-  "El País: 0 подходящих из 7 свежих",
-  "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 1 подходящих из 21 свежих",
-  "Europa Press: 0 подходящих из 0 свежих",
+  "EFE: 2 подходящих из 13 свежих",
+  "RTVE: 3 подходящих из 100 свежих",
+  "El País: 0 подходящих из 6 свежих",
+  "El Mundo: 0 подходящих из 4 свежих",
+  "20minutos: 0 подходящих из 30 свежих",
+  "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -203,6 +203,26 @@
    ]
   },
   {
+   "tema": "Cuba acusa a Trump de intentar \"comprar la complicidad\" de gobiernos de Latinoamérica con la reunión de Mar-a-Lago",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-30T16:59Z",
+   "poslednee": "2026-12-30T16:59Z",
+   "ssylki": [
+    "https://www.europapress.es/internacional/noticia-cuba-acusa-trump-intentar-comprar-complicidad-gobiernos-latinoamerica-reunion-mar-lago-20261230175919.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Cuba acusa a Trump de intentar \"comprar la complicidad\" de gobiernos de Latinoamérica con la reunión de Mar-a-Lago",
+     "ssylka": "https://www.europapress.es/internacional/noticia-cuba-acusa-trump-intentar-comprar-complicidad-gobiernos-latinoamerica-reunion-mar-lago-20261230175919.html",
+     "vremya": "2026-12-30T16:59Z"
+    }
+   ]
+  },
+  {
    "tema": "Nieve en Pirineos y Cantábrica en Nochevieja, viento muy fuerte en noroeste y Mediterráneo - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -248,28 +268,15 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-30T10:58Z",
+   "pervoe": "2026-12-30T13:24Z",
    "poslednee": "2026-12-30T15:30Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWw5dG1zSEdtUlctUWJLVE1QZnc0a1k1VGUxaDRsUm5VN3ktczYwc2poaWlQOTNuLVJPTnVNU3RCWVVVRG1Oek51WTJQS2dwY2RleWhSRWdQX0Z5X3B1X1p4ODR5d2FLdm85YlpXckltNm9UUjNncU40YWFoNXJDLUtVWFBwY0lVWVFJ?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxORnZvVTE1RVV5M2w5RkcwaWNMQ3plLXlYb3RHaElpYUMyZGwzUUM0MmNWWUktY1hGS29BMGo5SXFIcmwwYlBfS3FGanNyQjZoaV9OLUZzZ1VPMGViOW91MkRzeFFxVFJBNUZYMUlhcTdCRGMzS3dmWjBqem9iVW5HbmtDZTZtZDRBelRCNWJFN0pqd1lSTVNHM0NvNkhYQnd4cXRVLQ?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVm9jbmpoR2d3YS1vWlRjZWMwVmsyUHhjYUZGOF9wTjZWbzFLdlVvWVhaQk94aVhBbVJQWFdldkJVZk5TZTgwekhIcVV0ektTUVU5N2ZtVEI5NW5uTnhDeGxBRnMxQUZURGZzakh4TWsydlBOZUNPWmx5NWY1eml2MmYyTEtWRG9BM1Ntc0pn?oc=5",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSXJaVUhDWThtMDFLcGo4Rnl1eWJTUjZaellaa0NDRW9DNDc0czZaYXRBNGduY0ZWa3poOWVhX1g2Q2tlNDlxVmxpa2VxYVM0YlU2N0RUZ2RydExxYkpEcTgtd1hkVDBpN0VsQ2RCWG01UEVOMk12SGpUTTF0RS1RZXpvdGZWbkhnTUdPMVMzZ202d0lKUTBqcDBYdnI?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXowM0hJRnFRcGpNM2g4TE5qTklYV0R2NUp1Y3I5VkxkV0h5WVBMUzI4NE1ocFFGemoyeGNSMS1uaXU4QXU5QzVDVmlSZzFJalM4c1l4Z0xVcTMzTlpuY3gyanItalpncjBvLUlvZXpRYlZZWGprdUcxLV9fckF3amdSQ1IwWFg1WmVkRFB3?oc=5",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxPamZRMF92cXQ2bWhuR0ZoZFNBckgxMFVFMDkxVk00WjNiQ0VLNU9yaHpDczRuS0pnd2owSHdVWDMxQ0gyalk1U3N1ZEJZYjRYMEJYc0I0aV9OVHZXbFpUQmJQQVpyeUVLVG5tLXBnak8yS1hMYWhmb3Z2MG5wYmNzMVR0NW0tX3BnN1E?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Centro - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWw5dG1zSEdtUlctUWJLVE1QZnc0a1k1VGUxaDRsUm5VN3ktczYwc2poaWlQOTNuLVJPTnVNU3RCWVVVRG1Oek51WTJQS2dwY2RleWhSRWdQX0Z5X3B1X1p4ODR5d2FLdm85YlpXckltNm9UUjNncU40YWFoNXJDLUtVWFBwY0lVWVFJ?oc=5",
-     "vremya": "2026-12-30T10:58Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Abando - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORnZvVTE1RVV5M2w5RkcwaWNMQ3plLXlYb3RHaElpYUMyZGwzUUM0MmNWWUktY1hGS29BMGo5SXFIcmwwYlBfS3FGanNyQjZoaV9OLUZzZ1VPMGViOW91MkRzeFFxVFJBNUZYMUlhcTdCRGMzS3dmWjBqem9iVW5HbmtDZTZtZDRBelRCNWJFN0pqd1lSTVNHM0NvNkhYQnd4cXRVLQ?oc=5",
-     "vremya": "2026-12-30T11:06Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Churriana - RTVE.es - RTVE.es",
@@ -281,6 +288,12 @@
      "zagolovok": "Distrito Triana en Macarena: Resultados Elecciones Generales 2026 | Congreso - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSXJaVUhDWThtMDFLcGo4Rnl1eWJTUjZaellaa0NDRW9DNDc0czZaYXRBNGduY0ZWa3poOWVhX1g2Q2tlNDlxVmxpa2VxYVM0YlU2N0RUZ2RydExxYkpEcTgtd1hkVDBpN0VsQ2RCWG01UEVOMk12SGpUTTF0RS1RZXpvdGZWbkhnTUdPMVMzZ202d0lKUTBqcDBYdnI?oc=5",
      "vremya": "2026-12-30T13:26Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Bellavista-La Palmera - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXowM0hJRnFRcGpNM2g4TE5qTklYV0R2NUp1Y3I5VkxkV0h5WVBMUzI4NE1ocFFGemoyeGNSMS1uaXU4QXU5QzVDVmlSZzFJalM4c1l4Z0xVcTMzTlpuY3gyanItalpncjBvLUlvZXpRYlZZWGprdUcxLV9fckF3amdSQ1IwWFg1WmVkRFB3?oc=5",
+     "vremya": "2026-12-30T15:27Z"
     },
     {
      "izd": "RTVE",
@@ -782,26 +795,6 @@
      "zagolovok": "Armengol ve «alucinante» que Feijóo vaya a la investidura sin un acuerdo previo con Vox - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RQWYyMmJkQXl4djBOa255am5KdGdBQzI3Yk5RRHJack5TcnNUU0JtRlR4ZWF0SnNNbktBR2ktWG9sZFVZY0ZLN3ZDUEIxZHo4Y1ZCQXp0dkRKS0g1RVZsQklXSzRUQWY3U0NHWVlXdWpxNU95Y3FvQThTUXFva0U?oc=5",
      "vremya": "2026-12-30T11:45Z"
-    }
-   ]
-  },
-  {
-   "tema": "Ascienden a 10 muertos y 27 heridos tras el ataque ucraniano contra una región fronteriza rusa - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-30T11:07Z",
-   "poslednee": "2026-12-30T11:07Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFBJb3NSVWlnVGZxY253QVZPSzU3al80VEJYODV5QjBrbXFOY2tOOEEtdkVrVE42WXE0bk5PcmhrWmwwWVljUG9yNUhLdEZkOF81d2J2V2laOG1rZjZGaS1uOVVWNXFPZmVXaFNHTmtIaGhpdw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Ascienden a 10 muertos y 27 heridos tras el ataque ucraniano contra una región fronteriza rusa - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJb3NSVWlnVGZxY253QVZPSzU3al80VEJYODV5QjBrbXFOY2tOOEEtdkVrVE42WXE0bk5PcmhrWmwwWVljUG9yNUhLdEZkOF81d2J2V2laOG1rZjZGaS1uOVVWNXFPZmVXaFNHTmtIaGhpdw?oc=5",
-     "vremya": "2026-12-30T11:07Z"
     }
    ]
   }
