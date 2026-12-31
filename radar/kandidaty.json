@@ -1,16 +1,57 @@
 {
- "obnovleno": "2026-12-31T08:25Z",
+ "obnovleno": "2026-12-31T08:46Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 15 свежих",
-  "RTVE: 0 подходящих из 45 свежих",
-  "El País: 0 подходящих из 2 свежих",
+  "EFE: 1 подходящих из 14 свежих",
+  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "RTVE: 0 подходящих из 0 свежих",
+  "El País: 0 подходящих из 3 свежих",
   "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 5 подходящих из 36 свежих",
+  "20minutos: 3 подходящих из 33 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Feijóo abrirá el jueves 7 de enero una ronda de contactos con todos los grupos para su investidura y dejará fuera a Bildu",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-31T08:40Z",
+   "poslednee": "2026-12-31T08:40Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Feijóo abrirá el jueves 7 de enero una ronda de contactos con todos los grupos para su investidura y dejará fuera a Bildu",
+     "ssylka": "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
+     "vremya": "2026-12-31T08:40Z"
+    }
+   ]
+  },
+  {
+   "tema": "Aumenta a 19 el número de muertos por ataques ucranianos en la región rusa de Kursk - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-31T08:35Z",
+   "poslednee": "2026-12-31T08:35Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xYms3eXBDWVpqN1E0THowcGllSWNxLXFmUm1KZ1RtSDFoYy1qSTEyNkhKQzFfY2hmZktITmJYb1RkWkdQLTdERmhCUDhXYlJ3UlZackRVSEJIaUUzUklxVmVxYkpOTUdEOEdQcS10eVRlMUhfRXVjVA?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Aumenta a 19 el número de muertos por ataques ucranianos en la región rusa de Kursk - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xYms3eXBDWVpqN1E0THowcGllSWNxLXFmUm1KZ1RtSDFoYy1qSTEyNkhKQzFfY2hmZktITmJYb1RkWkdQLTdERmhCUDhXYlJ3UlZackRVSEJIaUUzUklxVmVxYkpOTUdEOEdQcS10eVRlMUhfRXVjVA?oc=5",
+     "vremya": "2026-12-31T08:35Z"
+    }
+   ]
+  },
   {
    "tema": "Los profesores en huelga pintan de verde un toro de Osborne para reivindicar la educación pública en Madrid",
    "izdaniy": 1,
