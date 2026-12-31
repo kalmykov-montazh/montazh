@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-31T15:10Z",
+ "obnovleno": "2026-12-31T15:30Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 14 свежих",
-  "RTVE: 1 подходящих из 69 свежих",
+  "EFE: 0 подходящих из 13 свежих",
+  "RTVE: 2 подходящих из 69 свежих",
   "El País: 0 подходящих из 4 свежих",
-  "El Mundo: 1 подходящих из 6 свежих",
-  "20minutos: 4 подходящих из 21 свежих",
-  "Europa Press: 0 подходящих из 1 свежих",
+  "El Mundo: 1 подходящих из 3 свежих",
+  "20minutos: 4 подходящих из 20 свежих",
+  "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
@@ -171,6 +171,33 @@
    ]
   },
   {
+   "tema": "Resultados Elecciones Generales 2016 al Congreso en Sarriá-S.Gerv. - RTVE.es - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-31T12:08Z",
+   "poslednee": "2026-12-31T14:01Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFV2WEFzcnBpRE1HemVyWFFSa3dFeFVFR2s1ZENzVmZEZHFQV0toY1BOUEl0NFMtVE9CanlCbmNtYzR6NWRjY3h6Y0duX09zdkZRb1VVTlZxYWVfb0I0UVdVMElmLVhvSUNjVldDMnprMEw2OEVUQ2tlSUpxM3FtOF9NNExLeGltQ0Z5MVZYSVNMbWZGTktkS2pvQU1IY2RsRnBEeTAwRWdLMVQtQm1J?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTHVBUW9XRWR5QlZhbU1YUHFBMFNNbWFma3VZU3V1SGZhOTZXZDJNTFloSDhIZlVfZTMwMlV4ZGxCcElRd05aZ3E2R0xUN3Y0eERzaVYyX0Q0cjJCdHU5NGhkLWQtVFBjelU1aDJweFlDQW1ScXNGenBrOElrWlNQQVc2ZzZzZW9n?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Bellavista-La Palmera - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFV2WEFzcnBpRE1HemVyWFFSa3dFeFVFR2s1ZENzVmZEZHFQV0toY1BOUEl0NFMtVE9CanlCbmNtYzR6NWRjY3h6Y0duX09zdkZRb1VVTlZxYWVfb0I0UVdVMElmLVhvSUNjVldDMnprMEw2OEVUQ2tlSUpxM3FtOF9NNExLeGltQ0Z5MVZYSVNMbWZGTktkS2pvQU1IY2RsRnBEeTAwRWdLMVQtQm1J?oc=5",
+     "vremya": "2026-12-31T12:08Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Sarriá-S.Gerv. - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTHVBUW9XRWR5QlZhbU1YUHFBMFNNbWFma3VZU3V1SGZhOTZXZDJNTFloSDhIZlVfZTMwMlV4ZGxCcElRd05aZ3E2R0xUN3Y0eERzaVYyX0Q0cjJCdHU5NGhkLWQtVFBjelU1aDJweFlDQW1ScXNGenBrOElrWlNQQVc2ZzZzZW9n?oc=5",
+     "vremya": "2026-12-31T14:01Z"
+    }
+   ]
+  },
+  {
    "tema": "De las transparencias a los flecos: las tendencias que te ayudarán a brillar en Fin de Año",
    "izdaniy": 1,
    "izdaniya": [
@@ -287,26 +314,6 @@
      "zagolovok": "La gasolina rompe su racha de bajadas y repunta hasta los 1,4 euros por litro",
      "ssylka": "https://elpais.com/economia/2026-12-31/la-gasolina-rompe-su-racha-de-bajadas-y-repunta-hasta-los-14-euros-por-litro.html",
      "vremya": "2026-12-31T12:14Z"
-    }
-   ]
-  },
-  {
-   "tema": "Resultados Elecciones Generales 2016 al Congreso en Bellavista-La Palmera - RTVE.es - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-31T12:08Z",
-   "poslednee": "2026-12-31T12:08Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFV2WEFzcnBpRE1HemVyWFFSa3dFeFVFR2s1ZENzVmZEZHFQV0toY1BOUEl0NFMtVE9CanlCbmNtYzR6NWRjY3h6Y0duX09zdkZRb1VVTlZxYWVfb0I0UVdVMElmLVhvSUNjVldDMnprMEw2OEVUQ2tlSUpxM3FtOF9NNExLeGltQ0Z5MVZYSVNMbWZGTktkS2pvQU1IY2RsRnBEeTAwRWdLMVQtQm1J?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Bellavista-La Palmera - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFV2WEFzcnBpRE1HemVyWFFSa3dFeFVFR2s1ZENzVmZEZHFQV0toY1BOUEl0NFMtVE9CanlCbmNtYzR6NWRjY3h6Y0duX09zdkZRb1VVTlZxYWVfb0I0UVdVMElmLVhvSUNjVldDMnprMEw2OEVUQ2tlSUpxM3FtOF9NNExLeGltQ0Z5MVZYSVNMbWZGTktkS2pvQU1IY2RsRnBEeTAwRWdLMVQtQm1J?oc=5",
-     "vremya": "2026-12-31T12:08Z"
     }
    ]
   },
@@ -622,26 +629,6 @@
      "zagolovok": "Torres augura una intervención \"clara y rotunda\" de Armengol en la investidura de un nuevo Gobierno \"que no ilusiona\"",
      "ssylka": "https://www.europapress.es/nacional/noticia-torres-augura-intervencion-clara-rotunda-armengol-investidura-nuevo-gobierno-no-ilusiona-20261231104837.html",
      "vremya": "2026-12-31T09:48Z"
-    }
-   ]
-  },
-  {
-   "tema": "El año arranca con subidas de pensiones y SMI, y con ayudas para transporte y carburantes - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-31T09:25Z",
-   "poslednee": "2026-12-31T09:25Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBodUNPRXBCbE5SMnlmWFRtdWNMVTNGVmVVVDdmd094cDFMenJTclgtc2xZcTRjcmpySWh2WFF0NFZNOW9CeUNLeU1Mc2NwYUtvUDhoN09zOEFfa1paRU5CU0hDX19hTDBLMnpPVVhB?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El año arranca con subidas de pensiones y SMI, y con ayudas para transporte y carburantes - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBodUNPRXBCbE5SMnlmWFRtdWNMVTNGVmVVVDdmd094cDFMenJTclgtc2xZcTRjcmpySWh2WFF0NFZNOW9CeUNLeU1Mc2NwYUtvUDhoN09zOEFfa1paRU5CU0hDX19hTDBLMnpPVVhB?oc=5",
-     "vremya": "2026-12-31T09:25Z"
     }
    ]
   }
