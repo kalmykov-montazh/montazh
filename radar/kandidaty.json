@@ -1,16 +1,51 @@
 {
- "obnovleno": "2026-12-31T10:47Z",
+ "obnovleno": "2026-12-31T11:07Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 15 свежих",
-  "RTVE: 0 подходящих из 47 свежих",
-  "El País: 2 подходящих из 10 свежих",
-  "El Mundo: 0 подходящих из 10 свежих",
-  "20minutos: 3 подходящих из 17 свежих",
+  "EFE: 4 подходящих из 13 свежих",
+  "RTVE: 1 подходящих из 95 свежих",
+  "El País: 2 подходящих из 9 свежих",
+  "El Mundo: 2 подходящих из 10 свежих",
+  "20minutos: 2 подходящих из 14 свежих",
   "Europa Press: 1 подходящих из 7 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Decenas de muertos por un alud de nieve en la Cachemira India",
+   "izdaniy": 2,
+   "izdaniya": [
+    "El Mundo",
+    "El País"
+   ],
+   "pervoe": "2026-12-31T08:58Z",
+   "poslednee": "2026-12-31T10:57Z",
+   "ssylki": [
+    "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
+    "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
+    "https://www.elmundo.es/internacional/2026/12/31/6b3633affc6c83dc318b4591.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Al menos 60 muertos en una avalancha de nieve en Cachemira",
+     "ssylka": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
+     "vremya": "2026-12-31T08:58Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Al menos 65 muertos en una avalancha de nieve en Cachemira",
+     "ssylka": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
+     "vremya": "2026-12-31T10:45Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Decenas de muertos por un alud de nieve en la Cachemira India",
+     "ssylka": "https://www.elmundo.es/internacional/2026/12/31/6b3633affc6c83dc318b4591.html",
+     "vremya": "2026-12-31T10:57Z"
+    }
+   ]
+  },
   {
    "tema": "Feijóo abrirá una ronda de contactos el 7 de enero con todos los grupos para buscar \"puntos de encuentro\" antes de su investidura",
    "izdaniy": 2,
@@ -54,42 +89,16 @@
    ]
   },
   {
-   "tema": "Al menos 65 muertos en una avalancha de nieve en Cachemira",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-31T08:58Z",
-   "poslednee": "2026-12-31T10:45Z",
-   "ssylki": [
-    "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
-    "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Al menos 60 muertos en una avalancha de nieve en Cachemira",
-     "ssylka": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
-     "vremya": "2026-12-31T08:58Z"
-    },
-    {
-     "izd": "El País",
-     "zagolovok": "Al menos 65 muertos en una avalancha de nieve en Cachemira",
-     "ssylka": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
-     "vremya": "2026-12-31T10:45Z"
-    }
-   ]
-  },
-  {
-   "tema": "Barbón ofrece diálogo al Gobierno desde la defensa innegociable del estado del bienestar - EFE - Agencia de noticias",
+   "tema": "Torres advierte de que con el nuevo Gobierno los inmigrantes no retornarán automáticamente - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
    "pervoe": "2026-12-31T10:23Z",
-   "poslednee": "2026-12-31T10:23Z",
+   "poslednee": "2026-12-31T10:51Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbDB3bmlVel9Obm9xTENRQXY3anVRU0RQMFNidmljTlZjdlhmb0Vub1UwVGpULVp5UGtZd21GR0pzT09ZaGtSM0pTeVBHZGJGRjhkaVpVVWdkd2ZqODJFTDN5eWEwZS1odFE?oc=5"
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbDB3bmlVel9Obm9xTENRQXY3anVRU0RQMFNidmljTlZjdlhmb0Vub1UwVGpULVp5UGtZd21GR0pzT09ZaGtSM0pTeVBHZGJGRjhkaVpVVWdkd2ZqODJFTDN5eWEwZS1odFE?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1S0ZfbUdEOXUtV2xrUTRtbzFmRXkza1BhcjRqUllFQ3laTm1XSk5kTGFfWmdSckVkaEhFV1k5UXpLSEFfam5hT09CUjhqTkgwdnVzallPYUtUXzU5VDNVeGg1aTVLcGRmNTdBVjFVWUZMbnBrRlplWjBSYks2c1U?oc=5"
    ],
    "zametki": [
     {
@@ -97,11 +106,37 @@
      "zagolovok": "Barbón ofrece diálogo al Gobierno desde la defensa innegociable del estado del bienestar - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbDB3bmlVel9Obm9xTENRQXY3anVRU0RQMFNidmljTlZjdlhmb0Vub1UwVGpULVp5UGtZd21GR0pzT09ZaGtSM0pTeVBHZGJGRjhkaVpVVWdkd2ZqODJFTDN5eWEwZS1odFE?oc=5",
      "vremya": "2026-12-31T10:23Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Torres advierte de que con el nuevo Gobierno los inmigrantes no retornarán automáticamente - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1S0ZfbUdEOXUtV2xrUTRtbzFmRXkza1BhcjRqUllFQ3laTm1XSk5kTGFfWmdSckVkaEhFV1k5UXpLSEFfam5hT09CUjhqTkgwdnVzallPYUtUXzU5VDNVeGg1aTVLcGRmNTdBVjFVWUZMbnBrRlplWjBSYks2c1U?oc=5",
+     "vremya": "2026-12-31T10:51Z"
     }
    ]
   },
   {
-   "tema": "El Gobierno señala que trabaja para \"despejar todos los espacios\" de inmigrantes en Ceuta, pero advierte que \"siempre\" van a llegar",
+   "tema": "Gran apagón en Río de Janeiro para dar la bienvenida al año nuevo",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-31T10:44Z",
+   "poslednee": "2026-12-31T10:44Z",
+   "ssylki": [
+    "https://www.elmundo.es/internacional/2026/12/31/6b351b71e85ece0c158b4583.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Gran apagón en Río de Janeiro para dar la bienvenida al año nuevo",
+     "ssylka": "https://www.elmundo.es/internacional/2026/12/31/6b351b71e85ece0c158b4583.html",
+     "vremya": "2026-12-31T10:44Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno señala que trabaja para \"despejar todos los espacios\" de migrantes en Ceuta, pero advierte que \"siempre\" van a llegar",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -109,12 +144,19 @@
    "pervoe": "2026-12-31T10:10Z",
    "poslednee": "2026-12-31T10:10Z",
    "ssylki": [
+    "https://www.20minutos.es/nacional/gobierno-senala-que-trabaja-para-despejar-todos-los-espacios-migrante-ceuta-pero-advierte-que-siempre-van-llegar_7079407_0.html",
     "https://www.20minutos.es/nacional/gobierno-senala-que-trabaja-para-despejar-todos-los-espacios-migrante-ceuta-pero-advierte-que-siempre-van-llegar_7079407_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "El Gobierno señala que trabaja para \"despejar todos los espacios\" de inmigrantes en Ceuta, pero advierte que \"siempre\" van a llegar",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-senala-que-trabaja-para-despejar-todos-los-espacios-migrante-ceuta-pero-advierte-que-siempre-van-llegar_7079407_0.html",
+     "vremya": "2026-12-31T10:10Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno señala que trabaja para \"despejar todos los espacios\" de migrantes en Ceuta, pero advierte que \"siempre\" van a llegar",
      "ssylka": "https://www.20minutos.es/nacional/gobierno-senala-que-trabaja-para-despejar-todos-los-espacios-migrante-ceuta-pero-advierte-que-siempre-van-llegar_7079407_0.html",
      "vremya": "2026-12-31T10:10Z"
     }
