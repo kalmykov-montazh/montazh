@@ -1,484 +1,214 @@
 {
- "obnovleno": "2026-12-30T21:58Z",
+ "obnovleno": "2026-12-31T07:04Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 7 свежих",
-  "RTVE: 89 подходящих из 100 свежих",
+  "EFE: 1 подходящих из 11 свежих",
+  "RTVE: 2 подходящих из 54 свежих",
   "El País: 0 подходящих из 4 свежих",
   "El Mundo: 0 подходящих из 0 свежих",
-  "20minutos: 3 подходящих из 10 свежих",
-  "Europa Press: 1 подходящих из 2 свежих",
+  "20minutos: 9 подходящих из 22 свежих",
+  "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Patti Smith, la artista que casó literatura con Rock & roll, cumple 80 años en plena lucidez creativa",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "EFE"
-   ],
-   "pervoe": "2026-12-30T17:26Z",
-   "poslednee": "2026-12-30T17:42Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYWHFqOFZNdUMxYmE2UjhlMEtIMVdMY2xGTlVWOWVwOUN5YzFNQUdYcGhISUJZdjJaTUd5eV9Kd0tKT0FVRUlHM1l2Sjg1NjZ1THk1VFhQbGJxdm9ZUFAwRkZkZlVYclhJMHRidDc1Zw?oc=5",
-    "https://www.20minutos.es/gente/patti-smith-artista-que-caso-literatura-con-rock-roll-cumple-80-anos-plena-lucidez-creativa_7079255_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Patti Smith, ‘la madrina del punk’, cumple 80 años de poesía, arte y rock ‘n’ roll - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYWHFqOFZNdUMxYmE2UjhlMEtIMVdMY2xGTlVWOWVwOUN5YzFNQUdYcGhISUJZdjJaTUd5eV9Kd0tKT0FVRUlHM1l2Sjg1NjZ1THk1VFhQbGJxdm9ZUFAwRkZkZlVYclhJMHRidDc1Zw?oc=5",
-     "vremya": "2026-12-30T17:26Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Patti Smith, la artista que casó literatura con Rock & roll, cumple 80 años en plena lucidez creativa",
-     "ssylka": "https://www.20minutos.es/gente/patti-smith-artista-que-caso-literatura-con-rock-roll-cumple-80-anos-plena-lucidez-creativa_7079255_0.html",
-     "vremya": "2026-12-30T17:42Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Supremo archiva una denuncia contra los jueces que rechazaron la investigación a Mazón por la DANA del 29O",
+   "tema": "Mañanita de niebla, tarde de paseo",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
    ],
-   "pervoe": "2026-12-30T21:42Z",
-   "poslednee": "2026-12-30T21:42Z",
+   "pervoe": "2026-12-31T06:53Z",
+   "poslednee": "2026-12-31T06:53Z",
    "ssylki": [
-    "https://www.20minutos.es/comunidad-valenciana/supremo-archiva-una-denuncia-contra-los-jueces-que-rechazaron-investigar-carlos-mazon-por-dana_7079331_0.html"
+    "https://www.20minutos.es/nacional/mananita-niebla-tarde-paseo_7079220_3.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
-     "zagolovok": "El Supremo archiva una denuncia contra los jueces que rechazaron la investigación a Mazón por la DANA del 29O",
-     "ssylka": "https://www.20minutos.es/comunidad-valenciana/supremo-archiva-una-denuncia-contra-los-jueces-que-rechazaron-investigar-carlos-mazon-por-dana_7079331_0.html",
-     "vremya": "2026-12-30T21:42Z"
+     "zagolovok": "Mañanita de niebla, tarde de paseo",
+     "ssylka": "https://www.20minutos.es/nacional/mananita-niebla-tarde-paseo_7079220_3.html",
+     "vremya": "2026-12-31T06:53Z"
     }
    ]
   },
   {
-   "tema": "Sorteo de la Lotería Bonoloto del 30/12/2026 - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-30T20:38Z",
-   "poslednee": "2026-12-30T20:38Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSjhmRnBCa1M1ZFA0elZIU2lLemJOTERWbmNVSGhXZjZ3WUFscy1oU0JkRnBObHpXLWFhckpqb0x0MmlwV3FaQ2VFNkxmWGlNWUZPZGE5M01NX0lMUWJLNk5WaU10V3BNVjIyRUdBR0xGZmdxR05EYXBBOHZ1ZUJRVmxZdTY4elBabFF5ZHNvUQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Sorteo de la Lotería Bonoloto del 30/12/2026 - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSjhmRnBCa1M1ZFA0elZIU2lLemJOTERWbmNVSGhXZjZ3WUFscy1oU0JkRnBObHpXLWFhckpqb0x0MmlwV3FaQ2VFNkxmWGlNWUZPZGE5M01NX0lMUWJLNk5WaU10V3BNVjIyRUdBR0xGZmdxR05EYXBBOHZ1ZUJRVmxZdTY4elBabFF5ZHNvUQ?oc=5",
-     "vremya": "2026-12-30T20:38Z"
-    }
-   ]
-  },
-  {
-   "tema": "Evacuadas varias viviendas de La Algaba tras un escape de gas por la rotura de una tubería de la vía pública",
+   "tema": "La borrasca Eric despide 2026 con ocho comunidades en aviso por nieve, viento y olas de hasta ocho metros",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
    ],
-   "pervoe": "2026-12-30T20:32Z",
-   "poslednee": "2026-12-30T20:32Z",
+   "pervoe": "2026-12-31T06:31Z",
+   "poslednee": "2026-12-31T06:31Z",
    "ssylki": [
-    "https://www.20minutos.es/andalucia/sevilla/evacuadas-varias-viviendas-municipio-sevillano-algaba-tras-un-escape-gas-por-rotura-una-tuberia-via-publica_7079313_0.html"
+    "https://www.20minutos.es/nacional/borrasca-eric-despide-2026-con-ocho-comunidades-aviso-por-nieve-viento-olas-hasta-ocho-metros_7079246_0.html",
+    "https://www.20minutos.es/nacional/borrasca-eric-despide-2026-con-ocho-comunidades-aviso-por-nieve-viento-olas-hasta-ocho-metros_7079246_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
-     "zagolovok": "Evacuadas varias viviendas de La Algaba tras un escape de gas por la rotura de una tubería de la vía pública",
-     "ssylka": "https://www.20minutos.es/andalucia/sevilla/evacuadas-varias-viviendas-municipio-sevillano-algaba-tras-un-escape-gas-por-rotura-una-tuberia-via-publica_7079313_0.html",
-     "vremya": "2026-12-30T20:32Z"
-    }
-   ]
-  },
-  {
-   "tema": "Trump notificó al Congreso del ataque a Cuba un día después del bombardeo pero dentro del tiempo estipulado por ley",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-30T20:23Z",
-   "poslednee": "2026-12-30T20:23Z",
-   "ssylki": [
-    "https://www.europapress.es/internacional/noticia-trump-notifico-congreso-ataque-cuba-dia-despues-bombardeo-dentro-tiempo-estipulado-ley-20261230212319.html"
-   ],
-   "zametki": [
+     "zagolovok": "La borrasca Eric despide 2026 con ocho comunidades en aviso por nieve y viento",
+     "ssylka": "https://www.20minutos.es/nacional/borrasca-eric-despide-2026-con-ocho-comunidades-aviso-por-nieve-viento-olas-hasta-ocho-metros_7079246_0.html",
+     "vremya": "2026-12-31T06:31Z"
+    },
     {
-     "izd": "Europa Press",
-     "zagolovok": "Trump notificó al Congreso del ataque a Cuba un día después del bombardeo pero dentro del tiempo estipulado por ley",
-     "ssylka": "https://www.europapress.es/internacional/noticia-trump-notifico-congreso-ataque-cuba-dia-despues-bombardeo-dentro-tiempo-estipulado-ley-20261230212319.html",
-     "vremya": "2026-12-30T20:23Z"
+     "izd": "20minutos",
+     "zagolovok": "La borrasca Eric despide 2026 con ocho comunidades en aviso por nieve, viento y olas de hasta ocho metros",
+     "ssylka": "https://www.20minutos.es/nacional/borrasca-eric-despide-2026-con-ocho-comunidades-aviso-por-nieve-viento-olas-hasta-ocho-metros_7079246_0.html",
+     "vremya": "2026-12-31T06:31Z"
     }
    ]
   },
   {
-   "tema": "Pattie Boyd, ex de George Harrison, posa con la actriz de los filmes de los Beatles: \"Pensé que era tu nieta\"",
+   "tema": "Alerta por una explosión e incendio en una vivienda de Carabanchel: 9 personas atendidas, 4 de ellas policías",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
    ],
-   "pervoe": "2026-12-30T20:18Z",
-   "poslednee": "2026-12-30T20:18Z",
+   "pervoe": "2026-12-31T06:25Z",
+   "poslednee": "2026-12-31T06:25Z",
    "ssylki": [
-    "https://www.20minutos.es/cinemania/noticias/pattie-boyd-ex-esposa-beatle-george-harrison-junto-aimee-lou-wood_7079272_0.html"
+    "https://www.20minutos.es/madrid/nueve-personas-atendidas-cuatro-ellas-policias-tras-explosion-posterior-incendio-una-vivienda-carabanchel_7079343_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
-     "zagolovok": "Pattie Boyd, ex de George Harrison, posa con la actriz de los filmes de los Beatles: \"Pensé que era tu nieta\"",
-     "ssylka": "https://www.20minutos.es/cinemania/noticias/pattie-boyd-ex-esposa-beatle-george-harrison-junto-aimee-lou-wood_7079272_0.html",
-     "vremya": "2026-12-30T20:18Z"
+     "zagolovok": "Alerta por una explosión e incendio en una vivienda de Carabanchel: 9 personas atendidas, 4 de ellas policías",
+     "ssylka": "https://www.20minutos.es/madrid/nueve-personas-atendidas-cuatro-ellas-policias-tras-explosion-posterior-incendio-una-vivienda-carabanchel_7079343_0.html",
+     "vremya": "2026-12-31T06:25Z"
     }
    ]
   },
   {
-   "tema": "Resultados Elecciones Generales 2016 al Congreso en Bellavista-La Palmera - RTVE.es - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-30T16:47Z",
-   "poslednee": "2026-12-30T20:03Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdkNkV2VpZllTVTRwbjNpZFY5bl9FVFhTLW1CQWlpSXlXelVON0hoTFhUNkpLMHNGU190Qm1ITVlKajdQcExDWEQ2SlFSWW9VazB2T0ZPUzFrN011WXA4ZVZRZFppaFZhVF9kNXV5aHVjelZETEdEU0JoSy00QUJ0dWNEajFlZGhNX2JqcXFleEd1cG5DVnNKeVlNbUFDU0U?oc=5",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYy1QTjN5el9uU096Q3FvaFpGdm9yY2p5bGpERWV0Uk5qMVNFbWlwWXhfX1otbVZXamdaei04Y0d5a0NkS3VDMUxXODNSNVE2UlIxemNfWTkyZzdPcUUzMl9hRDBkYVBLLUVTdXk3MkF5VUxUOG1CclhrMFF4VnBnVjZmRTJoeGpuSW50dGx0REhJdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNODJocDBTbFRENmJUQjBYSXFyZldQaWN0ZGpLLUZoYjB1M3BpV19jVmppQ2xCVUdRTlFka1BSMV8zdEZ2dGtEeWZ5UVFBSS1uN1pCWlNCVTVaUTFVQVRxSDV6TU9mMTEzUlVOX2FqVU1PVXpBcFFZejB3QzN6TVlFU2hCU1dCa3VvNEpj?oc=5",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU0ktUjR2MUNITHQ0RVVYVDJLdG9fZnJDcE1BX0t1SHpEVmdvSTNSdE5kZVVFZmxEUU5PcjFPRDBoMVBSTW03R0JxSnZsQjdoTWM0ZFExQkVVOEVFU1J6MXFyTWoxcml5Wi1EMGpUaHgzdHpDRzRXRHAyVHppRVZPTFlmajE2U0pObDM3S19BclMwZw?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTc5Y01sWTNpb2lDNGQ1RWpQZTlYblhiQ0NVMkR1SGlpOElVVTJuRTk3bWkxVExEUGt4aVR1UEY4U3ZYUnk2eVpzMGZHZVl3dmZQRUtBU25scG1mWnBMeEEzazFBYTllam5neXFWV3RDc2I3NnRINUNNNXVNTHlCcWdpTUkzTDk2dFVMT0NyZHluV1Fhc05FX3FMYw?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaVU1YmhVMVcwQkhxdTktd1NqcWRSM2l2WGtJRmFUcmY0TVFGRzh6YjVLU2YwSzEzcVBQLTFfcVhfdExGNWhSU1kxQmpVejJLUFJmTEZfS2pVSmZ4OU5oUWdKa01Uc29JLVBfNU14Q013dlZGbzgyLVFMSWMzX1QwbDBWMUQ3RTBvX3hOSzBB?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNazJ6UlJZUVlmaFo5Rjhvd1l5eFBzYXgzeTA0X3ZDQk4wYm1Cd3JhRXQ4Z2Rqak9KcnptdTJuRmlncV9CbWdLSjlVU1VqTTBrdXNqN2tMS1h4ZVlWS2hXZmpyeGl6el9zeFFRNXllWFhjalhlOVpaRGNocEdIQ2YwdEwxOXRtSmhycmx2SGN3Zy0xOVA4WE5walJBZ1dCRUg2UVE?oc=5",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbUZPMVh1cXM3elRIeTIySzFxQ3JqbE9qSlg5NHhTbjV0SWtyaTZtVWM1elJuMTk0dWFRdFZqZnRUYmtyc19sOUl3VU1vN05vVVN6bnA3ZkRXZUZ2R0x5STUxQjVyLXJHYVpqSGh2T3dLQ21RcnhjUkhmcVlibGhHeVA5cEVlVXNB?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Casco Antiguo - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdkNkV2VpZllTVTRwbjNpZFY5bl9FVFhTLW1CQWlpSXlXelVON0hoTFhUNkpLMHNGU190Qm1ITVlKajdQcExDWEQ2SlFSWW9VazB2T0ZPUzFrN011WXA4ZVZRZFppaFZhVF9kNXV5aHVjelZETEdEU0JoSy00QUJ0dWNEajFlZGhNX2JqcXFleEd1cG5DVnNKeVlNbUFDU0U?oc=5",
-     "vremya": "2026-12-30T16:47Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Listado de municipios de Badajoz en Elecciones Generales 2016 al Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYy1QTjN5el9uU096Q3FvaFpGdm9yY2p5bGpERWV0Uk5qMVNFbWlwWXhfX1otbVZXamdaei04Y0d5a0NkS3VDMUxXODNSNVE2UlIxemNfWTkyZzdPcUUzMl9hRDBkYVBLLUVTdXk3MkF5VUxUOG1CclhrMFF4VnBnVjZmRTJoeGpuSW50dGx0REhJdw?oc=5",
-     "vremya": "2026-12-30T18:05Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Este-Alcosa-Torreblanca - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNODJocDBTbFRENmJUQjBYSXFyZldQaWN0ZGpLLUZoYjB1M3BpV19jVmppQ2xCVUdRTlFka1BSMV8zdEZ2dGtEeWZ5UVFBSS1uN1pCWlNCVTVaUTFVQVRxSDV6TU9mMTEzUlVOX2FqVU1PVXpBcFFZejB3QzN6TVlFU2hCU1dCa3VvNEpj?oc=5",
-     "vremya": "2026-12-30T18:10Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Listado de municipios de Cantabria en Elecciones Generales 2016 al Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU0ktUjR2MUNITHQ0RVVYVDJLdG9fZnJDcE1BX0t1SHpEVmdvSTNSdE5kZVVFZmxEUU5PcjFPRDBoMVBSTW03R0JxSnZsQjdoTWM0ZFExQkVVOEVFU1J6MXFyTWoxcml5Wi1EMGpUaHgzdHpDRzRXRHAyVHppRVZPTFlmajE2U0pObDM3S19BclMwZw?oc=5",
-     "vremya": "2026-12-30T19:25Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Listado de municipios de Madrid en Elecciones Generales 2016 al Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTc5Y01sWTNpb2lDNGQ1RWpQZTlYblhiQ0NVMkR1SGlpOElVVTJuRTk3bWkxVExEUGt4aVR1UEY4U3ZYUnk2eVpzMGZHZVl3dmZQRUtBU25scG1mWnBMeEEzazFBYTllam5neXFWV3RDc2I3NnRINUNNNXVNTHlCcWdpTUkzTDk2dFVMT0NyZHluV1Fhc05FX3FMYw?oc=5",
-     "vremya": "2026-12-30T19:50Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Listado de municipios de A Coruña en Elecciones Generales 2016 al Congreso - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaVU1YmhVMVcwQkhxdTktd1NqcWRSM2l2WGtJRmFUcmY0TVFGRzh6YjVLU2YwSzEzcVBQLTFfcVhfdExGNWhSU1kxQmpVejJLUFJmTEZfS2pVSmZ4OU5oUWdKa01Uc29JLVBfNU14Q013dlZGbzgyLVFMSWMzX1QwbDBWMUQ3RTBvX3hOSzBB?oc=5",
-     "vremya": "2026-12-30T19:50Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Distrito Horta-Guinardo en Sants-Montjuïc: Resultados Elecciones Generales 2026 | Senado - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNazJ6UlJZUVlmaFo5Rjhvd1l5eFBzYXgzeTA0X3ZDQk4wYm1Cd3JhRXQ4Z2Rqak9KcnptdTJuRmlncV9CbWdLSjlVU1VqTTBrdXNqN2tMS1h4ZVlWS2hXZmpyeGl6el9zeFFRNXllWFhjalhlOVpaRGNocEdIQ2YwdEwxOXRtSmhycmx2SGN3Zy0xOVA4WE5walJBZ1dCRUg2UVE?oc=5",
-     "vremya": "2026-12-30T19:57Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Bellavista-La Palmera - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbUZPMVh1cXM3elRIeTIySzFxQ3JqbE9qSlg5NHhTbjV0SWtyaTZtVWM1elJuMTk0dWFRdFZqZnRUYmtyc19sOUl3VU1vN05vVVN6bnA3ZkRXZUZ2R0x5STUxQjVyLXJHYVpqSGh2T3dLQ21RcnhjUkhmcVlibGhHeVA5cEVlVXNB?oc=5",
-     "vremya": "2026-12-30T20:03Z"
-    }
-   ]
-  },
-  {
-   "tema": "El significado de que un motorista se ponga la palma de la mano sobre el casco: te puede salvar de una multa",
+   "tema": "Desde la detención de Maduro hasta las elecciones del 29N: lo más destacado de 2026, en fotos",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
    ],
-   "pervoe": "2026-12-30T19:00Z",
-   "poslednee": "2026-12-30T19:00Z",
+   "pervoe": "2026-12-31T06:13Z",
+   "poslednee": "2026-12-31T06:13Z",
    "ssylki": [
-    "https://www.20minutos.es/motor/movilidad/significado-que-un-motorista-se-ponga-palma-mano-sobre-casco-te-puede-salvar-una-multa-un-accidente_7078286_0.html"
+    "https://www.20minutos.es/nacional/desde-detencion-maduro-hasta-las-elecciones-29n-mas-destacado-2026-fotos_7072427_1.html",
+    "https://www.20minutos.es/nacional/desde-detencion-maduro-hasta-las-elecciones-29n-mas-destacado-2026-fotos_7072427_1.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
-     "zagolovok": "El significado de que un motorista se ponga la palma de la mano sobre el casco: te puede salvar de una multa",
-     "ssylka": "https://www.20minutos.es/motor/movilidad/significado-que-un-motorista-se-ponga-palma-mano-sobre-casco-te-puede-salvar-una-multa-un-accidente_7078286_0.html",
-     "vremya": "2026-12-30T19:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "Comprobar Bonoloto: resultados de hoy, miércoles 30 de diciembre de 2026",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-30T19:00Z",
-   "poslednee": "2026-12-30T19:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-miercoles-30-diciembre-2026_7079288_0.html"
-   ],
-   "zametki": [
+     "zagolovok": "De la detención de Maduro a las elecciones del 29N: lo más destacado de 2026, en fotos",
+     "ssylka": "https://www.20minutos.es/nacional/desde-detencion-maduro-hasta-las-elecciones-29n-mas-destacado-2026-fotos_7072427_1.html",
+     "vremya": "2026-12-31T06:13Z"
+    },
     {
      "izd": "20minutos",
-     "zagolovok": "Comprobar Bonoloto: resultados de hoy, miércoles 30 de diciembre de 2026",
-     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-miercoles-30-diciembre-2026_7079288_0.html",
-     "vremya": "2026-12-30T19:00Z"
+     "zagolovok": "Desde la detención de Maduro hasta las elecciones del 29N: lo más destacado de 2026, en fotos",
+     "ssylka": "https://www.20minutos.es/nacional/desde-detencion-maduro-hasta-las-elecciones-29n-mas-destacado-2026-fotos_7072427_1.html",
+     "vremya": "2026-12-31T06:13Z"
     }
    ]
   },
   {
-   "tema": "Netanyahu se niega a dejar la residencia oficial en Jerusalén y obliga a Eisenkot a alojarse en un piso provisional",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-30T18:30Z",
-   "poslednee": "2026-12-30T18:30Z",
-   "ssylki": [
-    "https://www.20minutos.es/internacional/gadi-eisenkot-alojado-una-vivienda-provisional-porque-netanyahu-se-niega-abandonar-residencia-oficial-jerusalen_7079276_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Netanyahu se niega a dejar la residencia oficial en Jerusalén y obliga a Eisenkot a alojarse en un piso provisional",
-     "ssylka": "https://www.20minutos.es/internacional/gadi-eisenkot-alojado-una-vivienda-provisional-porque-netanyahu-se-niega-abandonar-residencia-oficial-jerusalen_7079276_0.html",
-     "vremya": "2026-12-30T18:30Z"
-    }
-   ]
-  },
-  {
-   "tema": "🚨 ¡Cae el presunto hacker que puso en jaque a la DGT! - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-30T18:23Z",
-   "poslednee": "2026-12-30T18:23Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGR0cVRhTjd4UV9saTJhV1NVcHFtODk4bFFEUFExa0RGNUNSSFhMc2dkaHRPc3U1ZTBsTktkaHBHV0FyWHV0VjFFTjZZWDdBaFo2clR6LVhkZkNVS09XclNvNDl2ekZnWWxSeURLZDVkVzFmbTRsQzBiT0xNWnJ6aTRqRG8?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🚨 ¡Cae el presunto hacker que puso en jaque a la DGT! - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGR0cVRhTjd4UV9saTJhV1NVcHFtODk4bFFEUFExa0RGNUNSSFhMc2dkaHRPc3U1ZTBsTktkaHBHV0FyWHV0VjFFTjZZWDdBaFo2clR6LVhkZkNVS09XclNvNDl2ekZnWWxSeURLZDVkVzFmbTRsQzBiT0xNWnJ6aTRqRG8?oc=5",
-     "vremya": "2026-12-30T18:23Z"
-    }
-   ]
-  },
-  {
-   "tema": "Consumo amplía la alerta sobre presencia de semillas tóxicas a otras dos marcas de sazonadores con pimientas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-30T18:02Z",
-   "poslednee": "2026-12-30T18:02Z",
-   "ssylki": [
-    "https://www.20minutos.es/salud/consumo-amplia-alerta-sobre-semillas-toxicas-mas-marcas-sazonadores-con-pimientas_7079260_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Consumo amplía la alerta sobre presencia de semillas tóxicas a otras dos marcas de sazonadores con pimientas",
-     "ssylka": "https://www.20minutos.es/salud/consumo-amplia-alerta-sobre-semillas-toxicas-mas-marcas-sazonadores-con-pimientas_7079260_0.html",
-     "vremya": "2026-12-30T18:02Z"
-    }
-   ]
-  },
-  {
-   "tema": "EE.UU. deportará a inmigrantes cubanos a otros países si La Habana se niega a recibirlos - EFE - Agencia de noticias",
+   "tema": "La economía española avanza el doble que la europea, con retos pendientes como la vivienda - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-30T17:55Z",
-   "poslednee": "2026-12-30T17:55Z",
+   "pervoe": "2026-12-31T06:05Z",
+   "poslednee": "2026-12-31T06:05Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YbUJQMHRnU1FTRmpBUlpvVDQ2UGlZYXZYZnRxWFZqdzRWS1JvOE9haW5hVXNIZWRkUTZiWk01S3psUm9uQW1qRkhmMHhKbXFldHJMRklYaVpLTEtpcE5fWTdPSkROQkVvQVRaOVpaeV9STUY2X29Z?oc=5"
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQei1LQkJsLVlMUUEyX1JGYVNXRUY0bnV5bnJrQUt0R3ZUdEp6ZkZ6d2JBZTlWVXU1b18wZExiaWRFcUpEeEdqZWtnNlRKdFMwalQ2eXlHXzMxR2VxYUh5TWItRzAwVlk2dUVnU0NSNVhFUl9JeU9Kd2VReUJGRWxoazBqOEN1SWhwNGhYY3dUSjNEaTNUV3NOS25XN1pvS2JiSmZJc0ZjbFI3Zw?oc=5"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "EE.UU. deportará a inmigrantes cubanos a otros países si La Habana se niega a recibirlos - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YbUJQMHRnU1FTRmpBUlpvVDQ2UGlZYXZYZnRxWFZqdzRWS1JvOE9haW5hVXNIZWRkUTZiWk01S3psUm9uQW1qRkhmMHhKbXFldHJMRklYaVpLTEtpcE5fWTdPSkROQkVvQVRaOVpaeV9STUY2X29Z?oc=5",
-     "vremya": "2026-12-30T17:55Z"
+     "zagolovok": "La economía española avanza el doble que la europea, con retos pendientes como la vivienda - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQei1LQkJsLVlMUUEyX1JGYVNXRUY0bnV5bnJrQUt0R3ZUdEp6ZkZ6d2JBZTlWVXU1b18wZExiaWRFcUpEeEdqZWtnNlRKdFMwalQ2eXlHXzMxR2VxYUh5TWItRzAwVlk2dUVnU0NSNVhFUl9JeU9Kd2VReUJGRWxoazBqOEN1SWhwNGhYY3dUSjNEaTNUV3NOS25XN1pvS2JiSmZJc0ZjbFI3Zw?oc=5",
+     "vremya": "2026-12-31T06:05Z"
     }
    ]
   },
   {
-   "tema": "⚖️ La derogación de la Ley de Memoria Democrática podría poner en riesgo exhumaciones, ayudas y procedimientos abiertos en Cuelgamuros. - RTVE Stories",
+   "tema": "Las ayudas al combustible en enero: la gasolina pierde cinco céntimos de descuento y el diésel mantiene los 20 - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-30T17:39Z",
-   "poslednee": "2026-12-30T17:39Z",
+   "pervoe": "2026-12-31T06:02Z",
+   "poslednee": "2026-12-31T06:02Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd1dYVVZFWG5kMzBNWUw1ZlQ2M0NQUUxIM3gtRFRFOWNUbkxTdU1ybkNxM2pBMDBXbzM2WHd0elpOc3Nja1lRLUJpZHJRN0szcTR3TGZiUTRXc2c2ck1LRHB5amN1b1NOcS1VZ0k4aFZxRUF2NHVwYUl2NDlKaDBNSkJHSy0?oc=5"
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbHFKazRXX1owOXFDREw5Vjd5STM1WWZjRjBETHBrdlFVVURRLUNucFVjcUpJQmMzdGtNSWR0WFpxTHREQ004RjdkaWV5Y210Mm9BemlhdDVLTmlCRnE5Z2xod05pZHVDYUVydDE1NDlUeFlOdFh0SDNWUVY1MlJEOUNLemtPSl9DLWlBVGxRSWZ4dEFuSmhnM2hERnlUR0FGWlhsM25QeTdISUlMNmtNWGRNRDlaSkVDVGdkcTR1d3AyejNPa2tYbzVHaG9hampfZy1v?oc=5"
    ],
    "zametki": [
     {
      "izd": "RTVE",
-     "zagolovok": "⚖️ La derogación de la Ley de Memoria Democrática podría poner en riesgo exhumaciones, ayudas y procedimientos abiertos en Cuelgamuros. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd1dYVVZFWG5kMzBNWUw1ZlQ2M0NQUUxIM3gtRFRFOWNUbkxTdU1ybkNxM2pBMDBXbzM2WHd0elpOc3Nja1lRLUJpZHJRN0szcTR3TGZiUTRXc2c2ck1LRHB5amN1b1NOcS1VZ0k4aFZxRUF2NHVwYUl2NDlKaDBNSkJHSy0?oc=5",
-     "vremya": "2026-12-30T17:39Z"
+     "zagolovok": "Las ayudas al combustible en enero: la gasolina pierde cinco céntimos de descuento y el diésel mantiene los 20 - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbHFKazRXX1owOXFDREw5Vjd5STM1WWZjRjBETHBrdlFVVURRLUNucFVjcUpJQmMzdGtNSWR0WFpxTHREQ004RjdkaWV5Y210Mm9BemlhdDVLTmlCRnE5Z2xod05pZHVDYUVydDE1NDlUeFlOdFh0SDNWUVY1MlJEOUNLemtPSl9DLWlBVGxRSWZ4dEFuSmhnM2hERnlUR0FGWlhsM25QeTdISUlMNmtNWGRNRDlaSkVDVGdkcTR1d3AyejNPa2tYbzVHaG9hampfZy1v?oc=5",
+     "vremya": "2026-12-31T06:02Z"
     }
    ]
   },
   {
-   "tema": "Clavijo señala que Feijóo no le ha pedido apoyo y espera a conocer su programa de gobierno - EFE - Agencia de noticias",
+   "tema": "La solución ideal para dejar de procastinar: este temporizador visual te ayuda a no posponer tareas",
    "izdaniy": 1,
    "izdaniya": [
-    "EFE"
+    "20minutos"
    ],
-   "pervoe": "2026-12-30T16:07Z",
-   "poslednee": "2026-12-30T17:20Z",
+   "pervoe": "2026-12-31T06:00Z",
+   "poslednee": "2026-12-31T06:00Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOakZvNEJlN0xSc1o1MFRhLUhrV09idmFna0pTUnNiSmM2ZlJpTjJvZW5ta3ltS2laUV9Fa3ZfTEhYUmU0S0R2Vk05NTBQeklvUVlVNVlLd3VjbXFHUzA0MzZnc2dQUWtydkd2TGJOWGZvLWpHU0IxU3VNZk5OWU1RSXpIRQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVFdlUHpwc2VvSlVRRkdBcEUwaWczdUlTd09RaGRmanhOQWxuckoxMTFBNVNja0lEdmo0aDFRWkxscl9GWnlxcGh3SnYxc291R21Db0l1ZzViTlJTb0hwb1piN3RRRG1xSUoxRDVQYktudXdYSjN6bzEwUUxmTTJnbG03OUV4cEhDX1BVVGpwOWpLbDJNV3dFRUNoV3BGMnlNbW1HOTZSd0hWNzBqSVBWWTVwVS03U2NmcTFxWXJWTmZPblE?oc=5",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZkZuRURDbFVqWEhTSUpBdmJpdmVjUXRLZk5ycTZhU09LeWFMbWlKZVlBNVpJcUxHc0tPX1A1U25xZVZzN3Z5S3FBRkJHcEJ6a080QmpYTnZyRG5CX3M5Q0FyeHh3Mm1hM3ZFYUpIdURsZUVPM0VDVVR2V2o4SFF5NGJSZUtwQmtlRURDNUY1cUlRenppZGZtVjFWbXI2blRtSXp2dnM3RXNaX2tZTzdiUWZLTTBNWTVfWTZpZWJTLWFvMU13akE?oc=5"
+    "https://www.20minutos.es/ofertas-descuentos/solucion-ideal-para-dejar-procastinar-este-temporizador-visual-te-ayuda-no-posponer-tareas_7078928_0.html"
    ],
    "zametki": [
     {
-     "izd": "EFE",
-     "zagolovok": "El Gobierno de Colombia ofrece hasta 2,8 millones de dólares por información sobre alias Iván Márquez - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOakZvNEJlN0xSc1o1MFRhLUhrV09idmFna0pTUnNiSmM2ZlJpTjJvZW5ta3ltS2laUV9Fa3ZfTEhYUmU0S0R2Vk05NTBQeklvUVlVNVlLd3VjbXFHUzA0MzZnc2dQUWtydkd2TGJOWGZvLWpHU0IxU3VNZk5OWU1RSXpIRQ?oc=5",
-     "vremya": "2026-12-30T16:07Z"
+     "izd": "20minutos",
+     "zagolovok": "La solución ideal para dejar de procastinar: este temporizador visual te ayuda a no posponer tareas",
+     "ssylka": "https://www.20minutos.es/ofertas-descuentos/solucion-ideal-para-dejar-procastinar-este-temporizador-visual-te-ayuda-no-posponer-tareas_7078928_0.html",
+     "vremya": "2026-12-31T06:00Z"
+    }
+   ]
+  },
+  {
+   "tema": "El año en que Feijóo llevó de nuevo al poder nacional al PP tras haber teñido España de azul en cuatro elecciones autonómicas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-31T05:55Z",
+   "poslednee": "2026-12-31T05:55Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/ano-que-feijoo-llevo-nuevo-poder-nacional-pp-tras-haber-tenido-espana-azul-cuatro-elecciones-autonomicas_7074494_0.html",
+    "https://www.20minutos.es/nacional/ano-que-feijoo-llevo-nuevo-poder-nacional-pp-tras-haber-tenido-espana-azul-cuatro-elecciones-autonomicas_7074494_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El año en que Feijóo llevó de nuevo al poder nacional al PP tras haber teñido España de azul en cuatro elecciones",
+     "ssylka": "https://www.20minutos.es/nacional/ano-que-feijoo-llevo-nuevo-poder-nacional-pp-tras-haber-tenido-espana-azul-cuatro-elecciones-autonomicas_7074494_0.html",
+     "vremya": "2026-12-31T05:55Z"
     },
     {
-     "izd": "EFE",
-     "zagolovok": "Gobierno y Cabildo impulsan con 40 millones el futuro centro sociosanitario de La Gomera - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVFdlUHpwc2VvSlVRRkdBcEUwaWczdUlTd09RaGRmanhOQWxuckoxMTFBNVNja0lEdmo0aDFRWkxscl9GWnlxcGh3SnYxc291R21Db0l1ZzViTlJTb0hwb1piN3RRRG1xSUoxRDVQYktudXdYSjN6bzEwUUxmTTJnbG03OUV4cEhDX1BVVGpwOWpLbDJNV3dFRUNoV3BGMnlNbW1HOTZSd0hWNzBqSVBWWTVwVS03U2NmcTFxWXJWTmZPblE?oc=5",
-     "vremya": "2026-12-30T17:13Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Clavijo señala que Feijóo no le ha pedido apoyo y espera a conocer su programa de gobierno - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZkZuRURDbFVqWEhTSUpBdmJpdmVjUXRLZk5ycTZhU09LeWFMbWlKZVlBNVpJcUxHc0tPX1A1U25xZVZzN3Z5S3FBRkJHcEJ6a080QmpYTnZyRG5CX3M5Q0FyeHh3Mm1hM3ZFYUpIdURsZUVPM0VDVVR2V2o4SFF5NGJSZUtwQmtlRURDNUY1cUlRenppZGZtVjFWbXI2blRtSXp2dnM3RXNaX2tZTzdiUWZLTTBNWTVfWTZpZWJTLWFvMU13akE?oc=5",
-     "vremya": "2026-12-30T17:20Z"
+     "izd": "20minutos",
+     "zagolovok": "El año en que Feijóo llevó de nuevo al poder nacional al PP tras haber teñido España de azul en cuatro elecciones autonómicas",
+     "ssylka": "https://www.20minutos.es/nacional/ano-que-feijoo-llevo-nuevo-poder-nacional-pp-tras-haber-tenido-espana-azul-cuatro-elecciones-autonomicas_7074494_0.html",
+     "vremya": "2026-12-31T05:55Z"
     }
    ]
   },
   {
-   "tema": "🤝 Feijóo necesita saber si Vox entrará en el futuro Consejo de Ministros, pero las negociaciones siguen sin arrojar luz sobre el acuerdo. - RTVE Stories",
+   "tema": "Resultados Elecciones Generales 2016 al Congreso en Centro - RTVE.es - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-30T17:06Z",
-   "poslednee": "2026-12-30T17:06Z",
+   "pervoe": "2026-12-31T05:43Z",
+   "poslednee": "2026-12-31T05:43Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQnljSFdwWTlnQ0pLSEJLN3VCNVN4SGowU204MEpoZWdOX0Y0dTcyd1ZZMXBrNkJVYTJIVjlyeERVOGczbXJMYUZvTGZHOUFHTVBxNGZYUTdrd0RYall1cDNHRERpOFpWaTBlc1dlb2NJemhzNEEzZFh0WEY4cHZQQ3Fzc3U?oc=5"
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc1c3VXpuTGFmUkUyQjVtWW5fakJXNGVfSXlHMWphLW56bmJhNXpEQ1ZFbFZVRl9wb1E5RzFlNGF4d09YMHU3RUo5emdDamdkRWl4T0FYTWRKNWhCaEx2N2JxV1I0azdXOWRjWnh4dVJtR0owMmR0TXhaZHZCSlhJZm1RRFJJbnhPbmppeUl3?oc=5"
    ],
    "zametki": [
     {
      "izd": "RTVE",
-     "zagolovok": "🤝 Feijóo necesita saber si Vox entrará en el futuro Consejo de Ministros, pero las negociaciones siguen sin arrojar luz sobre el acuerdo. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQnljSFdwWTlnQ0pLSEJLN3VCNVN4SGowU204MEpoZWdOX0Y0dTcyd1ZZMXBrNkJVYTJIVjlyeERVOGczbXJMYUZvTGZHOUFHTVBxNGZYUTdrd0RYall1cDNHRERpOFpWaTBlc1dlb2NJemhzNEEzZFh0WEY4cHZQQ3Fzc3U?oc=5",
-     "vremya": "2026-12-30T17:06Z"
-    }
-   ]
-  },
-  {
-   "tema": "El euríbor cierra 2026 en el 3,33%, su nivel más alto desde julio de 2024 - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-30T17:05Z",
-   "poslednee": "2026-12-30T17:05Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWjNaWnF4ZnBqS2lZaE9OVENDWmUzTjlCcldwZ2xzRkE5UzU0WGd6NTFJazhFbkhRTGZfWXJtS096eFdaWVEtZ3JhajctXzFhOTB5bjdsOFo1LVZFSlV5U2JRODY3dTQ5YjNTUFV2blpoUFlHd3lDTWd5MmxmRWNaVTlCSEJnVG1SaUU5a2lxOTFlSGw1Ny04MzdnVTVkYWc?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El euríbor cierra 2026 en el 3,33%, su nivel más alto desde julio de 2024 - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWjNaWnF4ZnBqS2lZaE9OVENDWmUzTjlCcldwZ2xzRkE5UzU0WGd6NTFJazhFbkhRTGZfWXJtS096eFdaWVEtZ3JhajctXzFhOTB5bjdsOFo1LVZFSlV5U2JRODY3dTQ5YjNTUFV2blpoUFlHd3lDTWd5MmxmRWNaVTlCSEJnVG1SaUU5a2lxOTFlSGw1Ny04MzdnVTVkYWc?oc=5",
-     "vremya": "2026-12-30T17:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "Cuba acusa a Trump de intentar \"comprar la complicidad\" de gobiernos de Latinoamérica con la reunión de Mar-a-Lago",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-30T16:59Z",
-   "poslednee": "2026-12-30T16:59Z",
-   "ssylki": [
-    "https://www.europapress.es/internacional/noticia-cuba-acusa-trump-intentar-comprar-complicidad-gobiernos-latinoamerica-reunion-mar-lago-20261230175919.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Cuba acusa a Trump de intentar \"comprar la complicidad\" de gobiernos de Latinoamérica con la reunión de Mar-a-Lago",
-     "ssylka": "https://www.europapress.es/internacional/noticia-cuba-acusa-trump-intentar-comprar-complicidad-gobiernos-latinoamerica-reunion-mar-lago-20261230175919.html",
-     "vremya": "2026-12-30T16:59Z"
-    }
-   ]
-  },
-  {
-   "tema": "🧨Analizamos los petardos, revisamos las recomendaciones, advertimos de los peligros y vemos como las multas si se incumplen las normas pueden ascender hasta los 30.000€. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-30T16:53Z",
-   "poslednee": "2026-12-30T16:53Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNFhWdXZEM1FmSGczTE5aVGpmR2l2YWNYeHEzUFZrY0lMUzVtUElTLUhpMDJQeTFOSXpIQ00zYWlDbWZuMFZSR0kzTzZDSDJaZm11dElIUklfY0l6em9FcGg1MklnaUkxOEZQSFVzcVNBZy0xcGlPX1U5ZmtuUF9LTlNvYklmSkVx?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🧨Analizamos los petardos, revisamos las recomendaciones, advertimos de los peligros y vemos como las multas si se incumplen las normas pueden ascender hasta los 30.000€. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNFhWdXZEM1FmSGczTE5aVGpmR2l2YWNYeHEzUFZrY0lMUzVtUElTLUhpMDJQeTFOSXpIQ00zYWlDbWZuMFZSR0kzTzZDSDJaZm11dElIUklfY0l6em9FcGg1MklnaUkxOEZQSFVzcVNBZy0xcGlPX1U5ZmtuUF9LTlNvYklmSkVx?oc=5",
-     "vremya": "2026-12-30T16:53Z"
-    }
-   ]
-  },
-  {
-   "tema": "Nieve en Pirineos y Cantábrica en Nochevieja, viento muy fuerte en noroeste y Mediterráneo - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-30T16:50Z",
-   "poslednee": "2026-12-30T16:50Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE90WU5NOWFWVVVLTlJLOElhOS1yckhGeUxOR1c4U0hLall5V2xjTF9Ua2hpdG5LZkRTR3Bodkx2MHotZGZ0OGtaaklsdU1PemNEcWp3YXlkUkUza0l4djMxXzVUdjFQb0hRanc4WFVHYUJmYWU5REE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Nieve en Pirineos y Cantábrica en Nochevieja, viento muy fuerte en noroeste y Mediterráneo - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90WU5NOWFWVVVLTlJLOElhOS1yckhGeUxOR1c4U0hLall5V2xjTF9Ua2hpdG5LZkRTR3Bodkx2MHotZGZ0OGtaaklsdU1PemNEcWp3YXlkUkUza0l4djMxXzVUdjFQb0hRanc4WFVHYUJmYWU5REE?oc=5",
-     "vremya": "2026-12-30T16:50Z"
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Centro - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc1c3VXpuTGFmUkUyQjVtWW5fakJXNGVfSXlHMWphLW56bmJhNXpEQ1ZFbFZVRl9wb1E5RzFlNGF4d09YMHU3RUo5emdDamdkRWl4T0FYTWRKNWhCaEx2N2JxV1I0azdXOWRjWnh4dVJtR0owMmR0TXhaZHZCSlhJZm1RRFJJbnhPbmppeUl3?oc=5",
+     "vremya": "2026-12-31T05:43Z"
     }
    ]
   }
