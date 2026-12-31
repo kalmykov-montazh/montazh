@@ -345,8 +345,8 @@ export async function onRequestPost({ request, env }) {
         const rows = []; let cur;
         do { const l = await env.BOT_KV.list({ prefix: 'go:yt-', cursor: cur }); for (const k of l.keys) { const x = k.name.match(/^go:yt-([A-Za-z0-9_-]{11}):([a-z0-9]+)$/); if (x) rows.push([x[1], x[2], k.name]); } cur = l.list_complete ? null : l.cursor; } while (cur);
         const out = [];
-        for (const [id, src, name] of rows.slice(-40)) out.push(`youtu.be/${id} — ${({ nov: 'канал новостей', ek: 'канал экономики', kripto: 'крипто-канал' })[src] || src}: ${await env.BOT_KV.get(name) || 0}`);
-        await tg(env, 'sendMessage', { chat_id: chat, disable_web_page_preview: true, text: 'Переходы на лонги YouTube из каналов\n\n' + (out.join('\n') || 'Пока пусто, считаем с 21.12.2026') });
+        for (const [id, src, name] of rows.slice(-40)) out.push(`youtu.be/${id} — ${({ nov: 'канал новостей', ek: 'канал экономики', kripto: 'крипто-канал', main: 'главная страница сайта', st: 'статья на сайте' })[src] || src}: ${await env.BOT_KV.get(name) || 0}`);
+        await tg(env, 'sendMessage', { chat_id: chat, disable_web_page_preview: true, text: 'Переходы на лонги YouTube из каналов и с сайта\n\n' + (out.join('\n') || 'Пока пусто, считаем с 21.12.2026') });
       } else if (text === '/otel' && svoy(env, m.from)) {
         await tg(env, 'sendMessage', { chat_id: chat, text: env.STAT_DB ? await otelOtchet(env.STAT_DB).catch(e => 'База не ответила: ' + e.message) : 'База D1 не подключена' });
       } else if (text === '/gaidy' && svoy(env, m.from)) {
