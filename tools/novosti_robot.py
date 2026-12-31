@@ -328,6 +328,64 @@ def s_proverkoi(system, user, proverka, tries=3, model=None, poiskov=6):
     return otvet, False
 
 
+# ---------- повторы, проценты, свет (31.12.2026, решение Евгения) ----------
+# В 29 новостях подряд «Знаете, …» было 12 раз, «Дело в том» 12, «С одной стороны» 11. Оборот был в 2 из 10 прошлых постов — в новом нельзя
+OBOROTY = {
+    "«Представьте…»": r"(?i)(?<![а-яё])представьте",
+    "«Знаете, …?»": r"(?i)(?<![а-яё])знаете,",
+    "«Дело в том, что»": r"(?i)дело в том",
+    "«То есть получается» / «Получается, что»": r"(?i)то есть получается|получается, что",
+    "«С одной стороны… с другой стороны»": r"(?i)с одной стороны",
+    "«набегает»": r"(?i)набега|набеж",
+    "«деньги живые»": r"(?i)деньги живые|живые деньги",
+    "«Почему так?»": r"(?i)почему (выходит )?так\?",
+    "первый абзац с «Тем, кто…», «Тем, у кого…», «Для тех…»": r"(?i)\A\s*(тем,|для тех)",
+    "«В деньгах это выглядит так»": r"(?i)в деньгах это",
+}
+MUSOR_PROC = r"(?i)%\S* за (тот|этот) же (год|месяц)|за тот же (год|месяц)[^.\n]{0,40}%|равн\S* 0\s?%"
+
+
+def primelkalis(teksty):
+    """Какие обороты были хотя бы в 2 из последних 10 текстов"""
+    return [n for n, r in OBOROTY.items() if sum(bool(re.search(r, t)) for t in teksty[-10:]) >= 2]
+
+
+def povtory(telo, zanyato):
+    r = [f"  - оборот {n} был в прошлых постах, скажи это по-другому, прямыми словами" for n in zanyato if re.search(OBOROTY[n], telo)]
+    if re.search(MUSOR_PROC, telo):
+        r.append("  - корявый процент («за тот же год», «равно 0%»): убери лишний период или скажи словами")
+    return r
+
+
+def proshlye_teksty(kanal):
+    """Тексты прошлых постов, старые первыми. kanal: novosti или ekonomika"""
+    try:
+        d = json.loads((ROOT / f"sait/{kanal}/_data.json").read_text(encoding="utf-8"))
+    except Exception as e:
+        log(f"::warning::не прочитал прошлые посты {kanal}: {e}")
+        return []
+    if kanal == "novosti":
+        return ["\n\n".join(" ".join(p) for p in x.get("paras", [])) for x in sorted(d.values(), key=lambda x: x.get("published", ""))][-10:]
+    return ["\n\n".join(x.get("paras", [])) for x in sorted(d, key=lambda x: x.get("added", ""))][-10:]
+
+
+def zapret_stroka(zanyato):
+    return ("\n\nОБОРОТЫ, КОТОРЫЕ ПРИЕЛИСЬ (были в прошлых постах, в этот раз НЕЛЬЗЯ): " + "; ".join(zanyato)) if zanyato else ""
+
+
+SVET_LIMIT = 2  # постов про свет за 7 дней. Евгений 31.12.2026: «за свет уже задолбали… не больше 2 в неделю»
+
+
+def pro_svet(zag):
+    z = zag.lower()
+    return bool(re.search(r"(?<![а-яё])свет(а|у|ом|е)?(?![а-яё])|электричеств|электроэнерг|pvpc|киловатт", z)) and not re.search(r"отключ|авари|бл[эе]каут|без света", z)
+
+
+def svet_ostalos(data, now=None):
+    granica = ((now or NOW) - datetime.timedelta(days=7)).strftime("%Y%m%d")
+    return max(0, SVET_LIMIT - sum(pro_svet(x.get("title", "")) for x in data if x.get("slug", "")[:8] > granica))
+
+
 # ---------- общий контекст ----------
 def kontekst_novostei():
     opub = rclone_ls(f"{POSTY}/Опубликовано", "8d")
@@ -390,6 +448,10 @@ NEWS_RULES = """
 https://реальный-адрес | Название источника
 (только реальные адреса из твоего поиска, 2–4 штуки)
 
+ТЕКСТ ДЛЯ TELEGRAM-КАНАЛА (отдельный блок, 31.12.2026): короткий самостоятельный пересказ той же новости, 600–1 000 знаков, 3–5 абзацев через
+пустую строку. Первая строка — заголовок с сутью и цифрой до 90 знаков, без даты, без эмодзи, без точки. Каждая тема из заголовка есть в тексте.
+Обязательно самое полезное: кого касается, с какой даты, сколько денег, что будет дальше. Не копировать начало поста. Последняя строка без точки.
+
 ФОРМАТ ОТВЕТА (строго, без markdown и пояснений):
 РЕШЕНИЕ: НОВОСТЬ   (или РЕШЕНИЕ: НЕТ, если сильной новости нет — тогда больше ничего не писать, кроме строки ПРИЧИНА: …)
 ИМЯ: 3–5 слов темы по-русски, без знаков препинания
@@ -409,11 +471,37 @@ https://реальный-адрес | Название источника
 …
 @источники:
 …
+===ТЕЛЕГРАМ===
+Заголовок
+
+Абзацы
 ===КОНЕЦ===
 """
 
 
-def proverka_novosti(otvet):
+TEMY = ("бензин", "дизел", "пенси", "зарплат", "аренд", "ипотек", "внж", "налог", "штраф", "пособи", "ндс", "метро", "страхов", "забаст|бастую", "поезд|электричк")
+
+
+def proverka_telegram(t, zanyato=()):
+    """31.12.2026: свой текст для канала. Раньше робот канала брал начало поста, и польза оставалась за обрезом"""
+    zag, _, telo = t.strip().partition("\n")
+    telo = telo.strip()
+    abz = [a for a in re.split(r"\n\s*\n", telo) if a.strip()]
+    r = []
+    if not 12 <= len(zag) <= 95 or zag.startswith("@") or re.match(r"\d{1,2} [а-я]+:", zag):
+        r.append("  - заголовок: до 90 знаков, без даты впереди")
+    if not 3 <= len(abz) <= 6 or not 450 <= len(telo) <= 1250:
+        r.append(f"  - нужно 3–5 абзацев и 600–1 000 знаков, сейчас абзацев {len(abz)}, знаков {len(telo)}")
+    for tema in TEMY:
+        if re.search(tema, zag, re.I) and not re.search(tema, telo, re.I):
+            r.append(f"  - в заголовке есть «{tema.split('|')[0]}…», а в тексте об этом ничего")
+    ok, o = proverit(chistka(telo))
+    if not ok:
+        r.append(o)
+    return r + povtory(telo, zanyato)
+
+
+def proverka_novosti(otvet, zanyato=()):
     bloki, keys = sekcii(otvet)
     if keys.get("РЕШЕНИЕ", "").upper().startswith("НЕТ"):
         return True, ""
@@ -427,12 +515,18 @@ def proverka_novosti(otvet):
     ok1, o1 = proverit(chistka(telo))
     if not ok1:
         otchet.append("ПОСТ:\n" + o1)
+    pv = povtory(telo.strip(), zanyato)
+    if pv:
+        otchet.append("ПОСТ, СТОП (исправить):\n" + "\n".join(pv))
+    kan = proverka_telegram((bloki.get("ТЕЛЕГРАМ") or [""])[0], zanyato)
+    if kan:
+        otchet.append("ТЕЛЕГРАМ, СТОП (исправить):\n" + "\n".join(kan))
     if len(shapka) > 95:
         otchet.append(f"ПОСТ: шапка длиннее 90 знаков ({len(shapka)})")
     ok2, o2 = proverit(re.sub(r"(?m)^@\S+:\s*$", "", sait), statya=True)
     if not ok2:
         otchet.append("САЙТ:\n" + o2)
-    return (ok1 and ok2 and len(shapka) <= 95), "\n".join(otchet)
+    return (ok1 and ok2 and not pv and not kan and len(shapka) <= 95), "\n".join(otchet)
 
 
 def popolnit_zapasku(papka, lezhit):
@@ -472,9 +566,11 @@ def slot_novost(slot, st):
             f"(вторая новость дня — {druga}, темы должны быть разными).\n\n{kont}\n\n"
             "Найди поиском главные новости Испании за сегодня и вчера (до 4 запросов: сначала главные полосы крупных изданий, потом по темам "
             "деньги, жильё, документы и ВНЖ, транспорт и забастовки, цены, налоги, пенсии). Отбери 3–5 кандидатов, оцени по планке, возьми самого "
-            "сильного, которого у нас ещё не было. Напиши новость по правилам и ответь строго в формате.")
+            "сильного, которого у нас ещё не было. Напиши новость по правилам и ответь строго в формате. "
+            "Цены на свет по дням и часам не брать совсем.")
+    zanyato = primelkalis(proshlye_teksty("novosti"))
     system = GOLOS + "\n" + NEWS_RULES
-    otvet, ok = s_proverkoi(system, user, proverka_novosti, poiskov=4)
+    otvet, ok = s_proverkoi(system, user + zapret_stroka(zanyato), lambda o: proverka_novosti(o, zanyato), poiskov=4)
     bloki, keys = sekcii(otvet)
     if keys.get("РЕШЕНИЕ", "").upper().startswith("НЕТ"):
         zapaska(papka, lezhit, keys.get("ПРИЧИНА", ""))
@@ -487,6 +583,9 @@ def slot_novost(slot, st):
     post = chistka(bloki["ПОСТ"][0])
     sait = bloki.get("САЙТ", [""])[0].strip()
     rclone_put(post + "\n", f"{POSTY}/{kuda}/000 {DM} {imya}.txt")
+    kan = chistka((bloki.get("ТЕЛЕГРАМ") or [""])[0])
+    if kan:  # строку «@телеграм:» читает tools/novosti_build.py, в канал её ставит news-sync.js целиком
+        sait = (sait + "\n\n@телеграм:\n" + kan).strip()
     if sait:
         rclone_put(sait + "\n", f"{POSTY}/Новости сайт/{DM} {imya}.txt")
     shapka = bez_meta(post).split("\n", 1)[0]
@@ -518,7 +617,9 @@ EK_RULES = """
 ОТБОР — 3 из 4: кошелёк; касается многих; свежее и с цифрой; понятно, что изменится и что делать. Сколько сильных — столько постов,
 обычно 0–3 за заход, не больше 4. Нет сильных — 0 постов, это нормально.
 Крипта и мировые рынки — только со связкой на Испанию («нефть выросла — бензин может подорожать»), крипты не больше одного поста в день,
-без советов покупать или продавать. Не берём войну и Россию, повтор темы за 7 дней без новой цифры, тот же факт, что уже есть у новостей дня.
+без советов покупать или продавать. СВЕТ — не больше 2 постов за 7 дней (31.12.2026, Евгений: людям надоело). Цены по дням и часам («завтра дешевле на 20%», «дешёвый час с 14 до 15») не берём
+совсем. Берём только то, что меняет счёт надолго: новый тариф, налог, скидка, рекорд за год.
+Не берём войну и Россию, повтор темы за 7 дней без новой цифры, тот же факт, что уже есть у новостей дня.
 Каждую цифру — минимум по двум источникам (INE, BOE, Banco de España, Moncloa, CNMC, El Economista, Expansión, Cinco Días, El País, Idealista, OCU).
 
 ТЕКСТ: заголовок одной строкой до 90 знаков без точки. Тело 500–1100 знаков, 4–7 коротких абзацев через пустую строку. Как Евгений рассказал бы
@@ -569,7 +670,7 @@ def slomano_ek(p):
     return ""
 
 
-def proverka_ek(otvet):
+def proverka_ek(otvet, zanyato=()):
     bloki, _ = sekcii(otvet)
     otchet, ok = [], True
     for i, p in enumerate(bloki.get("ПОСТ", [])):
@@ -583,6 +684,10 @@ def proverka_ek(otvet):
         if not g:
             ok = False
             otchet.append(f"ПОСТ {i + 1}:\n{o}")
+        pv = povtory(telo.strip(), zanyato) + povtory(p[:p.find(zag)] + zag, ())
+        if pv:
+            ok = False
+            otchet.append(f"ПОСТ {i + 1}, СТОП (исправить):\n" + "\n".join(pv))
         if len(zag) > 95:
             ok = False
             otchet.append(f"ПОСТ {i + 1}: заголовок длиннее 90 знаков")
@@ -612,7 +717,10 @@ def slot_ek(slot, st):
             f"Тизер в канал новостей сегодня {'УЖЕ БЫЛ — у всех постов @в_новости: нет' if news_segodnya else 'ещё не было'}. "
             f"Пятая новость в Facebook (FB5) сегодня {'УЖЕ БЫЛА — блок FB5 не делать' if fb5_bylo else 'ещё не была — можно одну, для самого сильного поста; тогда у этого поста @в_новости: нет'}.\n"
             "Ответь строго в формате.")
-    otvet, ok = s_proverkoi(GOLOS + "\n" + EK_RULES, user, proverka_ek, model=MODEL_DESHEVLE, poiskov=5)
+    ostalos = svet_ostalos(data)
+    user += (f"\n\nПро свет за 7 дней можно ещё постов: {ostalos}." if ostalos else "\n\nЛИМИТ ПОСТОВ ПРО СВЕТ ИСЧЕРПАН: про электричество сейчас ничего не писать, ищи другие темы.")
+    zanyato = primelkalis(proshlye_teksty("ekonomika"))
+    otvet, ok = s_proverkoi(GOLOS + "\n" + EK_RULES, user + zapret_stroka(zanyato), lambda o: proverka_ek(o, zanyato), model=MODEL_DESHEVLE, poiskov=5)
     bloki, keys = sekcii(otvet)
     posty = bloki.get("ПОСТ", [])
     if not posty:
@@ -621,6 +729,21 @@ def slot_ek(slot, st):
     if not ok:
         zhurnal(f"экономика {slot}: тексты не прошли проверку за 3 раза — не публикую")
         return "stop"
+    godnye = []
+    for p in posty:  # модель могла не послушаться: лишний свет не выпускаем
+        zag = bez_meta(tizer_v_stroku("\n".join(l for l in p.splitlines() if not l.startswith("ФАЙЛ:")).strip())).split("\n", 1)[0]
+        if pro_svet(zag):
+            if ostalos <= 0:
+                log(f"  лишний пост про свет убран: {zag}")
+                continue
+            ostalos -= 1
+        godnye.append(p)
+    if len(godnye) < len(posty) and any(pro_svet(f.split("\n", 1)[0]) for f in bloki.get("FB5", [])):
+        bloki.pop("FB5")
+    posty = godnye
+    if not posty:
+        zhurnal(f"экономика {slot}: были посты только про свет, лимит {SVET_LIMIT} в неделю исчерпан")
+        return "net"
     vhod = ROOT / "ekonomika" / "vhod"
     vhod.mkdir(parents=True, exist_ok=True)
     news_dano = news_segodnya

@@ -50,6 +50,18 @@ function poolPic(data, seed) {
   let h = 0; for (const ch of String(seed)) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
   return SITE + pool[h % pool.length];
 }
+// 31.12.2026: в канал шли первые 3–4 абзаца, и «С 1 января… бензин подорожает» вышла без слова о бензине. Свой текст для канала (@телеграм) идёт целиком.
+// Без него берём начало и добавляем абзац по каждой теме из заголовка, до которой начало не дошло (не больше 2)
+const TEMY = [/бензин|дизел|топлив/i, /пенси/i, /зарплат/i, /электрич|(^|[^а-яё])свет/i, /(^|[^а-яё])газ/i, /аренд/i, /ипотек/i, /внж|вид\S* на жительство/i, /налог/i, /штраф/i, /пособи/i, /ндс/i, /метро/i, /поезд|электричк/i, /рейс|самол[её]т/i, /страхов/i];
+export function vyborka(it) {
+  const vse = (it.paras || []).map(p => p.join(' ').trim()).filter(Boolean);
+  if (it.svoy) return vse;
+  const vzyal = []; let len = 0;
+  for (let i = 0; i < vse.length; i++) { if ((len + vse[i].length > 1000 || vzyal.length >= 4) && vzyal.length) break; vzyal.push(i); len += vse[i].length; }
+  let esche = 2;
+  for (const re of TEMY) if (esche && re.test(it.title || '') && !vzyal.some(i => re.test(vse[i]))) { const i = vse.findIndex(x => re.test(x)); if (i >= 0) { vzyal.push(i); esche--; } }
+  return vzyal.sort((a, b) => a - b).map(i => vse[i]);
+}
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 // 02.12.2026 (решение Евгения): реклама под новостью — сначала по теме, иначе по большому кругу. Список и темы — sait/_kg/ads.js
@@ -130,9 +142,7 @@ async function run({ env }) {
     const foot = '\n\n' + channelFoot(svcAd, 'nov', LINKS).replace(/<br\/>/g, '\n');
     let r;
     // 17.11.2026 (Евгений: «красивое название, как у Нестеренко»): rich-сообщение — крупный заголовок, фото, текст, ссылка
-    const paras = [];
-    let len = 0;
-    for (const p of (it.paras || [])) { const t = p.join(' ').trim(); if (!t) continue; if (!it.svoy && (len + t.length > 1000 || paras.length >= 4) && paras.length) break; paras.push(t); len += t.length; }
+    const paras = vyborka(it);
     // 17.11.2026 (Евгений выбрал вариант 1): фото 16:9 на всю ширину, крупный заголовок, пустая строка, текст
     // 24.12.2026: только горизонтальная копия. Её нет — ждём или берём горизонтальную из архива, вертикальный оригинал не ставим никогда
     let pic = it.img ? SITE + shir(it.img) : '';
