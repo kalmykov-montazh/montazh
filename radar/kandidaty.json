@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-31T18:12Z",
+ "obnovleno": "2026-12-31T18:32Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 1 подходящих из 12 свежих",
-  "RTVE: 1 подходящих из 53 свежих",
-  "El País: 0 подходящих из 5 свежих",
+  "RTVE: 1 подходящих из 33 свежих",
+  "El País: 0 подходящих из 2 свежих",
   "El Mundo: 2 подходящих из 10 свежих",
-  "20minutos: 0 подходящих из 9 свежих",
+  "20minutos: 0 подходящих из 8 свежих",
   "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -348,26 +348,6 @@
      "zagolovok": "El Gobierno cubano libera al líder opositor Manuel Costa Morúa",
      "ssylka": "https://www.elmundo.es/internacional/2026/12/31/6b364c9821efa039548b456e.html",
      "vremya": "2026-12-31T12:42Z"
-    }
-   ]
-  },
-  {
-   "tema": "La gasolina rompe su racha de bajadas y repunta hasta los 1,4 euros por litro",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-31T12:14Z",
-   "poslednee": "2026-12-31T12:14Z",
-   "ssylki": [
-    "https://elpais.com/economia/2026-12-31/la-gasolina-rompe-su-racha-de-bajadas-y-repunta-hasta-los-14-euros-por-litro.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "La gasolina rompe su racha de bajadas y repunta hasta los 1,4 euros por litro",
-     "ssylka": "https://elpais.com/economia/2026-12-31/la-gasolina-rompe-su-racha-de-bajadas-y-repunta-hasta-los-14-euros-por-litro.html",
-     "vremya": "2026-12-31T12:14Z"
     }
    ]
   }
