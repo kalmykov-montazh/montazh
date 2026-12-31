@@ -74,7 +74,7 @@ def main(a):
         for r in [r for r in S if r['data'] and not r.get('ne_snyat')]:
             x=d_(r['data'])
             if r['papka'] in G and x<=SEG: r['data']=r['okno']=None; n=blizhajshee(r,SEG); print(f'НЕ ВЫШЕЛ {x:%d.%m}, снова в списке:',r['papka'],'→',n or 'МЕСТА НЕТ'); n and postavit(r,n); pl+=not n
-            elif r['papka'] not in G and r['papka'].split('/')[-1] in KP: S.remove(r); stoit=max(stoit,x)
+            elif r['papka'] not in G and r['papka'].split('/')[-1] in KP: S.remove(r); stoit=max(stoit,x) if x<=SEG+D.timedelta(5) else stoit   # ролик поставили раньше его даты в списке: дальше сегодня+5 соцсети занятыми не бывают (31.12.2026)
             elif r['papka'] not in G and x<=STOIT: S.remove(r)   # ушёл в «К публикации» или вышел
             elif r['papka'] not in G: print('ПРОПАЛ из «Готовых», а дата',f'{x:%d.%m}:',r['papka']); pl+=1
         for g in sorted(G-P):
