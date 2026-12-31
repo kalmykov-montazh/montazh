@@ -44,4 +44,6 @@ mix=f"[0:a]volume={10**(eg/20):.3f}:enable='gte(t,{c['end_start']})'[v0];"+wh+("
 subprocess.run(['ffmpeg','-v','error','-y','-i',f'{v}/out.mp4','-i','/home/claude/p4/vzhih.wav','-filter_complex',mix,'-map','0:v','-map','[a]','-c:v','copy','-c:a','aac','-b:a','192k',f'{v}/out_w.mp4'],check=True)
 os.replace(f'{v}/out_w.mp4',f'{v}/out.mp4')
 subprocess.run(['ffmpeg','-v','error','-y','-i',f'{v}/out.mp4','-c','copy','-movflags','+faststart',f'{v}/final.mp4'],check=True)
+_g='/home/claude/repo/scripts/montazh97/p3/gromko.py'
+if os.path.exists(_g): subprocess.run([sys.executable,_g,f'{v}/final.mp4'],check=True)  # −14 LUFS, пик до −1
 print('готово',n)
