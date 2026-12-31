@@ -5,6 +5,8 @@ date: 2026-12-28
 tema: Документы
 partner: yuristy
 sources: Памятка министерства № 55 о переходе на ВНЖ с работой | https://www.inclusion.gob.es/web/migraciones/w/55.-modificacion-desde-situaciones-de-autorizaciones-de-residencia-temporal-que-habilitan-a-trabajar; Таблица пошлин 790-052 | https://aproba-software.com/tasas/790-052; Инструкция миграционной службы SEM 2/2026 | https://legalteam.es/pdf/instrucciones-extranjeria/2026/instruccion-sem-2-ucranianos.pdf
+updated: 2026-12-31
+mesto: 2026-12-28
 ---
 Переход с временной защиты на ВНЖ стоит недорого, если считать только государственные пошлины. По работе выходит около 30 € на человека, по арайго 54,36 €, за ПМЖ 43,74 €. Остальные расходы зависят от вас. Это переводы, апостиль и юрист, если вы решили идти с ним.
 
@@ -50,6 +52,8 @@ sources: Памятка министерства № 55 о переходе на
 Сначала поставьте апостиль, потом отдавайте документ на перевод. Иначе апостиль придётся переводить отдельно, а это ещё один заказ.
 
 Какие бумаги нужны именно для оседлости, написано в статье [арайго для украинцев после временной защиты](/polezno/arraigo-dlya-ukraintsev-posle-vremennoy-zashchity).
+
+Отдельно считают [ВНЖ без права на работу](/polezno/vnzh-bez-prava-na-rabotu-posle-vremennoy-zashchity). Кроме пошлин, там нужно показать доход от 2 400 € в месяц на одного человека.
 
 ## Сколько ждать решения
 
