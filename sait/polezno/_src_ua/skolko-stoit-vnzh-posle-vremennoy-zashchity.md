@@ -48,7 +48,7 @@ updated: 2026-12-31
 
 Які папери потрібні саме для осілості, написано в статті [арайго для українців після тимчасового захисту](/polezno/ua/arraigo-dlya-ukraintsev-posle-vremennoy-zashchity).
 
-Окремо рахують [ВНЖ без права на роботу](/polezno/ua/vnzh-bez-prava-na-rabotu-posle-vremennoy-zashchity). Крім зборів, там треба показати дохід від 2 400 € на місяць на одну людину.
+Окремо рахують [ВНЖ без права на роботу](/polezno/ua/vnzh-bez-prava-na-rabotu-posle-vremennoy-zashchity). Крім зборів, там треба показати кошти від 2 400 € на місяць на одну людину.
 
 ## Скільки чекати рішення
 
