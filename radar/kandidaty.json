@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-31T17:11Z",
+ "obnovleno": "2026-12-31T17:31Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 1 подходящих из 11 свежих",
-  "RTVE: 1 подходящих из 75 свежих",
-  "El País: 0 подходящих из 7 свежих",
+  "RTVE: 2 подходящих из 58 свежих",
+  "El País: 0 подходящих из 5 свежих",
   "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 2 подходящих из 12 свежих",
-  "Europa Press: 0 подходящих из 0 свежих",
+  "20minutos: 2 подходящих из 13 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -86,6 +86,33 @@
      "zagolovok": "2027 arranca con lluvia, nieve y viento en el norte y poco nuboso en el resto de España - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DS2ZyQlVReV81UUE0TW92RzcydmMwdXJfZEVaejFEVUQwSEZRTVFHeXpmNkpJYllxSjlKYkZRcDgzdWZkNUhfUWVkUWJaUFlFUFRfOFdkdWJ4Wl8xM2RfY24xV3BiRVFKOU9VWXdGUmZXaUtsc0ZqWVd3?oc=5",
      "vremya": "2026-12-31T17:07Z"
+    }
+   ]
+  },
+  {
+   "tema": "El futuro cambio de Gobierno en España marca los discursos de los presidentes autonómicos de fin de año - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-31T14:05Z",
+   "poslednee": "2026-12-31T16:57Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanlSM2NOUG5scWwzbUFIWkl6dkZqeHZPNUkzak9GTjRlcFE3QmxpQjA1YzR3bGdCbUFwQzRiVmVxQ1BDOVNKb0I2TzREY0NaWVNCZEh0UmNlNTM4RmRrcTBUQkp5bm9aSFlsdHBxM3dwUEdNTWFpVVpKa3M3dXBha2FPMnpkcmdlOU05RjJ2TlVJVnNWbC0xbzdFU0c3NkVncENCcGx2WVd6RzlUMm9LTG1MaG8xMXlYT1ZOOVlySTdGX3kyTk9QdWd0bGNIU1FfTkN4NGk1QXNnX09VdXM1TzFRaXNkdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVHVIbXFiQjJNMDRGYjQ4cmN4YWFNVjhEQ0I4Z3REN1ZhRy1hWXBWNFZjdTF1RVhERHdvQTg3ZUlMYzhrUWFvenZpVEZMX01hMExnRXVmU3p6NUtoSzJMRXdud29BV0owdS1ZbF9UR3U1WTVDRF9SX2lXLTZHS08yU0V1TnNDQ0xBTmxXYTNkU1ZBTi1iX0VfcjFLa1dWa0JwUEx0Zk92NGdFcXJxWHBWcjEta05IdlphaHFNN3JOMG1ITDVhSnV3SUdn?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Recuerdo para Urda y advertencia al futuro Gobierno nacional en el discurso de fin de año de Page - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanlSM2NOUG5scWwzbUFIWkl6dkZqeHZPNUkzak9GTjRlcFE3QmxpQjA1YzR3bGdCbUFwQzRiVmVxQ1BDOVNKb0I2TzREY0NaWVNCZEh0UmNlNTM4RmRrcTBUQkp5bm9aSFlsdHBxM3dwUEdNTWFpVVpKa3M3dXBha2FPMnpkcmdlOU05RjJ2TlVJVnNWbC0xbzdFU0c3NkVncENCcGx2WVd6RzlUMm9LTG1MaG8xMXlYT1ZOOVlySTdGX3kyTk9QdWd0bGNIU1FfTkN4NGk1QXNnX09VdXM1TzFRaXNkdw?oc=5",
+     "vremya": "2026-12-31T14:05Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "El futuro cambio de Gobierno en España marca los discursos de los presidentes autonómicos de fin de año - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVHVIbXFiQjJNMDRGYjQ4cmN4YWFNVjhEQ0I4Z3REN1ZhRy1hWXBWNFZjdTF1RVhERHdvQTg3ZUlMYzhrUWFvenZpVEZMX01hMExnRXVmU3p6NUtoSzJMRXdud29BV0owdS1ZbF9UR3U1WTVDRF9SX2lXLTZHS08yU0V1TnNDQ0xBTmxXYTNkU1ZBTi1iX0VfcjFLa1dWa0JwUEx0Zk92NGdFcXJxWHBWcjEta05IdlphaHFNN3JOMG1ITDVhSnV3SUdn?oc=5",
+     "vremya": "2026-12-31T16:57Z"
     }
    ]
   },
@@ -200,26 +227,6 @@
      "zagolovok": "Un autónomo de 67 años pide la jubilación con deudas con la Seguridad Social: tiene 30 días para pagarlas o no cobrará la pensión desde el primer día",
      "ssylka": "https://www.expansion.com/economia/2026/12/31/autonomo-67-anos-pide-jubilacion-deudas-seguridad-social-30-dias-pagarlas-cobrara-pension-primer-dia.html",
      "vremya": "2026-12-31T14:27Z"
-    }
-   ]
-  },
-  {
-   "tema": "Recuerdo para Urda y advertencia al futuro Gobierno nacional en el discurso de fin de año de Page - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-31T14:05Z",
-   "poslednee": "2026-12-31T14:05Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanlSM2NOUG5scWwzbUFIWkl6dkZqeHZPNUkzak9GTjRlcFE3QmxpQjA1YzR3bGdCbUFwQzRiVmVxQ1BDOVNKb0I2TzREY0NaWVNCZEh0UmNlNTM4RmRrcTBUQkp5bm9aSFlsdHBxM3dwUEdNTWFpVVpKa3M3dXBha2FPMnpkcmdlOU05RjJ2TlVJVnNWbC0xbzdFU0c3NkVncENCcGx2WVd6RzlUMm9LTG1MaG8xMXlYT1ZOOVlySTdGX3kyTk9QdWd0bGNIU1FfTkN4NGk1QXNnX09VdXM1TzFRaXNkdw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Recuerdo para Urda y advertencia al futuro Gobierno nacional en el discurso de fin de año de Page - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanlSM2NOUG5scWwzbUFIWkl6dkZqeHZPNUkzak9GTjRlcFE3QmxpQjA1YzR3bGdCbUFwQzRiVmVxQ1BDOVNKb0I2TzREY0NaWVNCZEh0UmNlNTM4RmRrcTBUQkp5bm9aSFlsdHBxM3dwUEdNTWFpVVpKa3M3dXBha2FPMnpkcmdlOU05RjJ2TlVJVnNWbC0xbzdFU0c3NkVncENCcGx2WVd6RzlUMm9LTG1MaG8xMXlYT1ZOOVlySTdGX3kyTk9QdWd0bGNIU1FfTkN4NGk1QXNnX09VdXM1TzFRaXNkdw?oc=5",
-     "vremya": "2026-12-31T14:05Z"
     }
    ]
   },
@@ -420,66 +427,6 @@
      "zagolovok": "El ministro de Hacienda en funciones admite que hay que \"correr más\" para prevenir los ciberataques",
      "ssylka": "https://www.elmundo.es/espana/2026/12/31/6b3553b9e4d4d84a0c8b456f.html",
      "vremya": "2026-12-31T11:50Z"
-    }
-   ]
-  },
-  {
-   "tema": "⭕ Feijóo prefiere que Vox entre en su gobierno; Abascal insiste en el programa. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-31T11:31Z",
-   "poslednee": "2026-12-31T11:31Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VX29DN1A4MU9kRmpQb3dyQWRjVkhvVmxjVThWRXhUQXAtakZkeTV1SE4tX3c0LTQybXlVNVZHaFNVVnhzNGk5cThRRHFYdkQ2eGRIVXF4Um0ydDBLdVc5NUJaamFXU2UwZVRRTmw4QnNhNVJSa0xGZ3V3eG1YdjQ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "⭕ Feijóo prefiere que Vox entre en su gobierno; Abascal insiste en el programa. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VX29DN1A4MU9kRmpQb3dyQWRjVkhvVmxjVThWRXhUQXAtakZkeTV1SE4tX3c0LTQybXlVNVZHaFNVVnhzNGk5cThRRHFYdkQ2eGRIVXF4Um0ydDBLdVc5NUJaamFXU2UwZVRRTmw4QnNhNVJSa0xGZ3V3eG1YdjQ?oc=5",
-     "vremya": "2026-12-31T11:31Z"
-    }
-   ]
-  },
-  {
-   "tema": "Santiago abre su Puerta Santa a un Xacobeo de récords con los vecinos alerta por la turistificación",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-31T11:27Z",
-   "poslednee": "2026-12-31T11:27Z",
-   "ssylki": [
-    "https://elpais.com/espana/galicia/2026-12-31/santiago-abre-su-puerta-santa-a-un-xacobeo-de-records-con-los-vecinos-alerta-por-la-turistificacion.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Santiago abre su Puerta Santa a un Xacobeo de récords con los vecinos alerta por la turistificación",
-     "ssylka": "https://elpais.com/espana/galicia/2026-12-31/santiago-abre-su-puerta-santa-a-un-xacobeo-de-records-con-los-vecinos-alerta-por-la-turistificacion.html",
-     "vremya": "2026-12-31T11:27Z"
-    }
-   ]
-  },
-  {
-   "tema": "La gasolina repunta tras 12 semanas a la baja a punto de concluir el descuento",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-31T11:15Z",
-   "poslednee": "2026-12-31T11:15Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/gasolina-repuntar-12-semanas-baja-descuento-20-centimos_7079442_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La gasolina repunta tras 12 semanas a la baja a punto de concluir el descuento",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gasolina-repuntar-12-semanas-baja-descuento-20-centimos_7079442_0.html",
-     "vremya": "2026-12-31T11:15Z"
     }
    ]
   }
