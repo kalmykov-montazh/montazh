@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-31T12:28Z",
+ "obnovleno": "2026-12-31T12:48Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 12 свежих",
-  "RTVE: 1 подходящих из 100 свежих",
-  "El País: 2 подходящих из 11 свежих",
-  "El Mundo: 4 подходящих из 12 свежих",
-  "20minutos: 2 подходящих из 25 свежих",
-  "Europa Press: 0 подходящих из 4 свежих",
+  "EFE: 1 подходящих из 14 свежих",
+  "RTVE: 2 подходящих из 92 свежих",
+  "El País: 2 подходящих из 14 свежих",
+  "El Mundo: 3 подходящих из 12 свежих",
+  "20minutos: 2 подходящих из 24 свежих",
+  "Europa Press: 0 подходящих из 3 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
@@ -89,6 +89,46 @@
    ]
   },
   {
+   "tema": "El Gobierno cubano libera al líder opositor Manuel Costa Morúa",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-31T12:42Z",
+   "poslednee": "2026-12-31T12:42Z",
+   "ssylki": [
+    "https://www.elmundo.es/internacional/2026/12/31/6b364c9821efa039548b456e.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El Gobierno cubano libera al líder opositor Manuel Costa Morúa",
+     "ssylka": "https://www.elmundo.es/internacional/2026/12/31/6b364c9821efa039548b456e.html",
+     "vremya": "2026-12-31T12:42Z"
+    }
+   ]
+  },
+  {
+   "tema": "La gasolina rompe su racha de bajadas y repunta hasta los 1,4 euros por litro",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-31T12:14Z",
+   "poslednee": "2026-12-31T12:14Z",
+   "ssylki": [
+    "https://elpais.com/economia/2026-12-31/la-gasolina-rompe-su-racha-de-bajadas-y-repunta-hasta-los-14-euros-por-litro.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "La gasolina rompe su racha de bajadas y repunta hasta los 1,4 euros por litro",
+     "ssylka": "https://elpais.com/economia/2026-12-31/la-gasolina-rompe-su-racha-de-bajadas-y-repunta-hasta-los-14-euros-por-litro.html",
+     "vremya": "2026-12-31T12:14Z"
+    }
+   ]
+  },
+  {
    "tema": "Hacienda garantiza que los ciberataques no han afectado a los datos de los contribuyentes y pide cautela a los ciudadanos",
    "izdaniy": 1,
    "izdaniya": [
@@ -109,37 +149,18 @@
    ]
   },
   {
-   "tema": "El ministro de Hacienda en funciones admite que hay que \"correr más\" para prevenir los ciberataques",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-31T11:50Z",
-   "poslednee": "2026-12-31T11:50Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/31/6b3553b9e4d4d84a0c8b456f.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El ministro de Hacienda en funciones admite que hay que \"correr más\" para prevenir los ciberataques",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/31/6b3553b9e4d4d84a0c8b456f.html",
-     "vremya": "2026-12-31T11:50Z"
-    }
-   ]
-  },
-  {
-   "tema": "⭕ Feijóo prefiere que Vox entre en su gobierno; Abascal insiste en el programa. - RTVE Stories",
+   "tema": "🔴 \"La apuesta de Ayuso es crear viviendas, un parque de viviendas importante y aplicar el 'Plan Vive'\", afirma Trigueros. - RTVE Stories",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
    ],
    "pervoe": "2026-12-31T10:05Z",
-   "poslednee": "2026-12-31T11:31Z",
+   "poslednee": "2026-12-31T11:52Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zNW0tOTVoY0pmSzllZFFhRGhjWUJFR3lTTm8tSlJWTlE4X21hYzZab3d5TzJMQjFFLWFLdnFfYTVNUlktRDN0Q1BGQmcwdTVEOTlPWkZ0OExaSjlRVDN5LWxEZW5fREdsU3Y4cVp0bHlCakZvRWpyR3lIT05Mcmc?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uT2I5MS1lYjJQczJ5RTAyaHNfckl2U1FDQ3NqSDRaX2d4aEt3Vzd0VVVJQzE4UDU4NUxkWHBXUUxYWV9nWHAxM2I2VEl5bVpmSjVUX1RySF9Ha0JXanIzZUZSbFhBSFdUNnZWckdKTV94Z2RUSzZDU1psRUFZZkE?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VX29DN1A4MU9kRmpQb3dyQWRjVkhvVmxjVThWRXhUQXAtakZkeTV1SE4tX3c0LTQybXlVNVZHaFNVVnhzNGk5cThRRHFYdkQ2eGRIVXF4Um0ydDBLdVc5NUJaamFXU2UwZVRRTmw4QnNhNVJSa0xGZ3V3eG1YdjQ?oc=5"
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VX29DN1A4MU9kRmpQb3dyQWRjVkhvVmxjVThWRXhUQXAtakZkeTV1SE4tX3c0LTQybXlVNVZHaFNVVnhzNGk5cThRRHFYdkQ2eGRIVXF4Um0ydDBLdVc5NUJaamFXU2UwZVRRTmw4QnNhNVJSa0xGZ3V3eG1YdjQ?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YUW9sOENKSldlaW9zVkZIWm8zNkUtdGpHb3FiWkQtVVU2NWJMcnBYTkFjTkkwWWh1UkpDWTc0RUItbDloOFlnMzByZkdkVGxzZHlka3hIeDF4YWJWdW02c1ctQ0szN3VWNHMtUkpqN2x6RFpRU19NZ1lnNFdvQk0?oc=5"
    ],
    "zametki": [
     {
@@ -159,6 +180,32 @@
      "zagolovok": "⭕ Feijóo prefiere que Vox entre en su gobierno; Abascal insiste en el programa. - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VX29DN1A4MU9kRmpQb3dyQWRjVkhvVmxjVThWRXhUQXAtakZkeTV1SE4tX3c0LTQybXlVNVZHaFNVVnhzNGk5cThRRHFYdkQ2eGRIVXF4Um0ydDBLdVc5NUJaamFXU2UwZVRRTmw4QnNhNVJSa0xGZ3V3eG1YdjQ?oc=5",
      "vremya": "2026-12-31T11:31Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔴 \"La apuesta de Ayuso es crear viviendas, un parque de viviendas importante y aplicar el 'Plan Vive'\", afirma Trigueros. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YUW9sOENKSldlaW9zVkZIWm8zNkUtdGpHb3FiWkQtVVU2NWJMcnBYTkFjTkkwWWh1UkpDWTc0RUItbDloOFlnMzByZkdkVGxzZHlka3hIeDF4YWJWdW02c1ctQ0szN3VWNHMtUkpqN2x6RFpRU19NZ1lnNFdvQk0?oc=5",
+     "vremya": "2026-12-31T11:52Z"
+    }
+   ]
+  },
+  {
+   "tema": "El ministro de Hacienda en funciones admite que hay que \"correr más\" para prevenir los ciberataques",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-31T11:50Z",
+   "poslednee": "2026-12-31T11:50Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/31/6b3553b9e4d4d84a0c8b456f.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El ministro de Hacienda en funciones admite que hay que \"correr más\" para prevenir los ciberataques",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/31/6b3553b9e4d4d84a0c8b456f.html",
+     "vremya": "2026-12-31T11:50Z"
     }
    ]
   },
@@ -520,33 +567,6 @@
      "zagolovok": "Mañanita de niebla, tarde de paseo",
      "ssylka": "https://www.20minutos.es/nacional/mananita-niebla-tarde-paseo_7079220_3.html",
      "vremya": "2026-12-31T06:53Z"
-    }
-   ]
-  },
-  {
-   "tema": "La borrasca Eric despide 2026 con ocho comunidades en aviso por nieve, viento y olas de hasta ocho metros",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-31T06:31Z",
-   "poslednee": "2026-12-31T06:31Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/borrasca-eric-despide-2026-con-ocho-comunidades-aviso-por-nieve-viento-olas-hasta-ocho-metros_7079246_0.html",
-    "https://www.20minutos.es/nacional/borrasca-eric-despide-2026-con-ocho-comunidades-aviso-por-nieve-viento-olas-hasta-ocho-metros_7079246_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La borrasca Eric despide 2026 con ocho comunidades en aviso por nieve y viento",
-     "ssylka": "https://www.20minutos.es/nacional/borrasca-eric-despide-2026-con-ocho-comunidades-aviso-por-nieve-viento-olas-hasta-ocho-metros_7079246_0.html",
-     "vremya": "2026-12-31T06:31Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La borrasca Eric despide 2026 con ocho comunidades en aviso por nieve, viento y olas de hasta ocho metros",
-     "ssylka": "https://www.20minutos.es/nacional/borrasca-eric-despide-2026-con-ocho-comunidades-aviso-por-nieve-viento-olas-hasta-ocho-metros_7079246_0.html",
-     "vremya": "2026-12-31T06:31Z"
     }
    ]
   }
