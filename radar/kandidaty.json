@@ -1,13 +1,12 @@
 {
- "obnovleno": "2026-12-31T16:51Z",
+ "obnovleno": "2026-12-31T17:11Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 9 свежих",
-  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "RTVE: 0 подходящих из 0 свежих",
+  "EFE: 1 подходящих из 11 свежих",
+  "RTVE: 1 подходящих из 75 свежих",
   "El País: 0 подходящих из 7 свежих",
-  "El Mundo: 1 подходящих из 2 свежих",
-  "20minutos: 3 подходящих из 16 свежих",
+  "El Mundo: 0 подходящих из 2 свежих",
+  "20minutos: 2 подходящих из 12 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -49,18 +48,19 @@
    ]
   },
   {
-   "tema": "Pradales pide confianza en su mensaje de Año Nuevo y promete resultados en vivienda y en seguridad",
+   "tema": "2027 arranca con lluvia, nieve y viento en el norte y poco nuboso en el resto de España - EFE - Agencia de noticias",
    "izdaniy": 2,
    "izdaniya": [
     "20minutos",
     "EFE"
    ],
    "pervoe": "2026-12-31T13:22Z",
-   "poslednee": "2026-12-31T13:36Z",
+   "poslednee": "2026-12-31T17:07Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yMVRmd3BrZUpQdUNFZkdZMjhTR1llZTZpTXF3N1pENnNocDdqN09UZUFHcWZJMmotZXV4RktDc2pPQ1N1eUl2blZQQmlsVlZneTZVVGI4OGxaZnBVTkJSUEItd21iTm9teWQzQS12Zw?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3WUVRN3l2OTJzM18xbzRVSDZmb0hnSmVFdUdfd3lHWlp2RUdMc2dIcVVOd3l1YnZvaldUNW9xLUl3dW1jdFMtOW1mNkVfZkpKYzhnR2MtM3YzM09JdzVYbFlrbGliUlZPS0lWRg?oc=5",
-    "https://www.20minutos.es/pais-vasco/pradales-pide-confianza-su-mensaje-ano-nuevo-promete-resultados-vivienda-seguridad-2027_7079511_0.html"
+    "https://www.20minutos.es/pais-vasco/pradales-pide-confianza-su-mensaje-ano-nuevo-promete-resultados-vivienda-seguridad-2027_7079511_0.html",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DS2ZyQlVReV81UUE0TW92RzcydmMwdXJfZEVaejFEVUQwSEZRTVFHeXpmNkpJYllxSjlKYkZRcDgzdWZkNUhfUWVkUWJaUFlFUFRfOFdkdWJ4Wl8xM2RfY24xV3BiRVFKOU9VWXdGUmZXaUtsc0ZqWVd3?oc=5"
    ],
    "zametki": [
     {
@@ -80,6 +80,46 @@
      "zagolovok": "Pradales pide confianza en su mensaje de Año Nuevo y promete resultados en vivienda y en seguridad",
      "ssylka": "https://www.20minutos.es/pais-vasco/pradales-pide-confianza-su-mensaje-ano-nuevo-promete-resultados-vivienda-seguridad-2027_7079511_0.html",
      "vremya": "2026-12-31T13:36Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "2027 arranca con lluvia, nieve y viento en el norte y poco nuboso en el resto de España - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DS2ZyQlVReV81UUE0TW92RzcydmMwdXJfZEVaejFEVUQwSEZRTVFHeXpmNkpJYllxSjlKYkZRcDgzdWZkNUhfUWVkUWJaUFlFUFRfOFdkdWJ4Wl8xM2RfY24xV3BiRVFKOU9VWXdGUmZXaUtsc0ZqWVd3?oc=5",
+     "vremya": "2026-12-31T17:07Z"
+    }
+   ]
+  },
+  {
+   "tema": "Resultados Elecciones Generales 2016 al Congreso en San Blas - RTVE.es - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-31T12:08Z",
+   "poslednee": "2026-12-31T15:58Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFV2WEFzcnBpRE1HemVyWFFSa3dFeFVFR2s1ZENzVmZEZHFQV0toY1BOUEl0NFMtVE9CanlCbmNtYzR6NWRjY3h6Y0duX09zdkZRb1VVTlZxYWVfb0I0UVdVMElmLVhvSUNjVldDMnprMEw2OEVUQ2tlSUpxM3FtOF9NNExLeGltQ0Z5MVZYSVNMbWZGTktkS2pvQU1IY2RsRnBEeTAwRWdLMVQtQm1J?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTHVBUW9XRWR5QlZhbU1YUHFBMFNNbWFma3VZU3V1SGZhOTZXZDJNTFloSDhIZlVfZTMwMlV4ZGxCcElRd05aZ3E2R0xUN3Y0eERzaVYyX0Q0cjJCdHU5NGhkLWQtVFBjelU1aDJweFlDQW1ScXNGenBrOElrWlNQQVc2ZzZzZW9n?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9JaFVkazN5ZFFDYkxvaENVVmhoSDdnaU1aWUU5N1hzX0NjcEFNUmpET01xUWNhT2lpZXAzWV9zR0F0WHpnTFllQ0lRZFdVV2NsY04ybnlVYWdHOVM0OWtwTzk4WmNLNzRVSjRlZld0bjA4Nkd1NWpla2l3ZEl6NnNKMFJ4RWtyd2hiVlhUeEpWcUk4cEZXUw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Bellavista-La Palmera - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFV2WEFzcnBpRE1HemVyWFFSa3dFeFVFR2s1ZENzVmZEZHFQV0toY1BOUEl0NFMtVE9CanlCbmNtYzR6NWRjY3h6Y0duX09zdkZRb1VVTlZxYWVfb0I0UVdVMElmLVhvSUNjVldDMnprMEw2OEVUQ2tlSUpxM3FtOF9NNExLeGltQ0Z5MVZYSVNMbWZGTktkS2pvQU1IY2RsRnBEeTAwRWdLMVQtQm1J?oc=5",
+     "vremya": "2026-12-31T12:08Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Sarriá-S.Gerv. - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTHVBUW9XRWR5QlZhbU1YUHFBMFNNbWFma3VZU3V1SGZhOTZXZDJNTFloSDhIZlVfZTMwMlV4ZGxCcElRd05aZ3E2R0xUN3Y0eERzaVYyX0Q0cjJCdHU5NGhkLWQtVFBjelU1aDJweFlDQW1ScXNGenBrOElrWlNQQVc2ZzZzZW9n?oc=5",
+     "vremya": "2026-12-31T14:01Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en San Blas - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9JaFVkazN5ZFFDYkxvaENVVmhoSDdnaU1aWUU5N1hzX0NjcEFNUmpET01xUWNhT2lpZXAzWV9zR0F0WHpnTFllQ0lRZFdVV2NsY04ybnlVYWdHOVM0OWtwTzk4WmNLNzRVSjRlZld0bjA4Nkd1NWpla2l3ZEl6NnNKMFJ4RWtyd2hiVlhUeEpWcUk4cEZXUw?oc=5",
+     "vremya": "2026-12-31T15:58Z"
     }
    ]
   },
@@ -180,33 +220,6 @@
      "zagolovok": "Recuerdo para Urda y advertencia al futuro Gobierno nacional en el discurso de fin de año de Page - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanlSM2NOUG5scWwzbUFIWkl6dkZqeHZPNUkzak9GTjRlcFE3QmxpQjA1YzR3bGdCbUFwQzRiVmVxQ1BDOVNKb0I2TzREY0NaWVNCZEh0UmNlNTM4RmRrcTBUQkp5bm9aSFlsdHBxM3dwUEdNTWFpVVpKa3M3dXBha2FPMnpkcmdlOU05RjJ2TlVJVnNWbC0xbzdFU0c3NkVncENCcGx2WVd6RzlUMm9LTG1MaG8xMXlYT1ZOOVlySTdGX3kyTk9QdWd0bGNIU1FfTkN4NGk1QXNnX09VdXM1TzFRaXNkdw?oc=5",
      "vremya": "2026-12-31T14:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "Resultados Elecciones Generales 2016 al Congreso en Sarriá-S.Gerv. - RTVE.es - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-31T12:08Z",
-   "poslednee": "2026-12-31T14:01Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFV2WEFzcnBpRE1HemVyWFFSa3dFeFVFR2s1ZENzVmZEZHFQV0toY1BOUEl0NFMtVE9CanlCbmNtYzR6NWRjY3h6Y0duX09zdkZRb1VVTlZxYWVfb0I0UVdVMElmLVhvSUNjVldDMnprMEw2OEVUQ2tlSUpxM3FtOF9NNExLeGltQ0Z5MVZYSVNMbWZGTktkS2pvQU1IY2RsRnBEeTAwRWdLMVQtQm1J?oc=5",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTHVBUW9XRWR5QlZhbU1YUHFBMFNNbWFma3VZU3V1SGZhOTZXZDJNTFloSDhIZlVfZTMwMlV4ZGxCcElRd05aZ3E2R0xUN3Y0eERzaVYyX0Q0cjJCdHU5NGhkLWQtVFBjelU1aDJweFlDQW1ScXNGenBrOElrWlNQQVc2ZzZzZW9n?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Bellavista-La Palmera - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFV2WEFzcnBpRE1HemVyWFFSa3dFeFVFR2s1ZENzVmZEZHFQV0toY1BOUEl0NFMtVE9CanlCbmNtYzR6NWRjY3h6Y0duX09zdkZRb1VVTlZxYWVfb0I0UVdVMElmLVhvSUNjVldDMnprMEw2OEVUQ2tlSUpxM3FtOF9NNExLeGltQ0Z5MVZYSVNMbWZGTktkS2pvQU1IY2RsRnBEeTAwRWdLMVQtQm1J?oc=5",
-     "vremya": "2026-12-31T12:08Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Sarriá-S.Gerv. - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTHVBUW9XRWR5QlZhbU1YUHFBMFNNbWFma3VZU3V1SGZhOTZXZDJNTFloSDhIZlVfZTMwMlV4ZGxCcElRd05aZ3E2R0xUN3Y0eERzaVYyX0Q0cjJCdHU5NGhkLWQtVFBjelU1aDJweFlDQW1ScXNGenBrOElrWlNQQVc2ZzZzZW9n?oc=5",
-     "vremya": "2026-12-31T14:01Z"
     }
    ]
   },
@@ -467,46 +480,6 @@
      "zagolovok": "La gasolina repunta tras 12 semanas a la baja a punto de concluir el descuento",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gasolina-repuntar-12-semanas-baja-descuento-20-centimos_7079442_0.html",
      "vremya": "2026-12-31T11:15Z"
-    }
-   ]
-  },
-  {
-   "tema": "Decenas de muertos por un alud de nieve en la Cachemira India",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-31T10:57Z",
-   "poslednee": "2026-12-31T10:57Z",
-   "ssylki": [
-    "https://www.elmundo.es/internacional/2026/12/31/6b3633affc6c83dc318b4591.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Decenas de muertos por un alud de nieve en la Cachemira India",
-     "ssylka": "https://www.elmundo.es/internacional/2026/12/31/6b3633affc6c83dc318b4591.html",
-     "vremya": "2026-12-31T10:57Z"
-    }
-   ]
-  },
-  {
-   "tema": "Muere un hombre en el incendio de una vivienda en la localidad de Xàtiva",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-31T10:53Z",
-   "poslednee": "2026-12-31T10:53Z",
-   "ssylki": [
-    "https://www.20minutos.es/comunidad-valenciana/valencia/muere-un-hombre-incendio-una-vivienda-localidad-valenciana-xativa_7079429_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Muere un hombre en el incendio de una vivienda en la localidad de Xàtiva",
-     "ssylka": "https://www.20minutos.es/comunidad-valenciana/valencia/muere-un-hombre-incendio-una-vivienda-localidad-valenciana-xativa_7079429_0.html",
-     "vremya": "2026-12-31T10:53Z"
     }
    ]
   }
