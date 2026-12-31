@@ -1,10 +1,10 @@
 {
- "obnovleno": "2026-12-31T21:34Z",
+ "obnovleno": "2026-12-31T21:49Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 8 свежих",
-  "RTVE: 0 подходящих из 72 свежих",
-  "El País: 1 подходящих из 7 свежих",
+  "EFE: 0 подходящих из 7 свежих",
+  "RTVE: 1 подходящих из 79 свежих",
+  "El País: 1 подходящих из 5 свежих",
   "El Mundo: 0 подходящих из 5 свежих",
   "20minutos: 0 подходящих из 3 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
@@ -12,30 +12,29 @@
  ],
  "temy": [
   {
-   "tema": "Los nacionalistas torpedean la ronda de Feijóo tras el cambio de 'veto' para la investidura: de Vox a Bildu",
-   "izdaniy": 2,
+   "tema": "Sorteo de la Lotería Nacional, Bonoloto, Primitiva y Jóker del 31/12/2026 - RTVE.es",
+   "izdaniy": 1,
    "izdaniya": [
-    "20minutos",
-    "El Mundo"
+    "RTVE"
    ],
-   "pervoe": "2026-12-31T15:42Z",
-   "poslednee": "2026-12-31T18:09Z",
+   "pervoe": "2026-12-31T18:37Z",
+   "poslednee": "2026-12-31T20:49Z",
    "ssylki": [
-    "https://www.20minutos.es/nacional/frente-amplio-decidira-su-proxima-reunion-si-acude-ronda-contactos-que-plantea-feijoo-antes-su-investidura_7079550_0.html",
-    "https://www.elmundo.es/espana/2026/12/31/6b369581fc6c83935a8b45d4.html"
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWXlrdkpWNU1JUVZEejJiTHJ6bE1PXzROVnRIaDFkdjlIMnNhc2UzMU9ET3hEYkFHdWtMeWFTT25DSGEybjVOVUZ6cHg5RzVNZnQzY1ZmeUN5TGQ5TGZsMkpBOWdIYXNXeU9tT1FydWsxbXVZOXV5NnYwcDQzM0VWYS0yZkcwR3JqMHRzM0hRaw?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQXFHOHM1WmZlYV9CWE9NMEM4bktXNzdFeVZEZUx0elBtNEFSdG1vZ1VXUE1EWmV0azNpUzRQeG9fVGp1M0I0T1FtQ1B1ampRQmZLRURNallyaUd3cVRrOWZlU2xWNFIxSWZTcTMtZE1ZM0FzeDlzV05sS1I1OXhxRHNiWWVpc0ZPYnU2SEZGd1Q4Q2FDMVpuSUo2THFBTnhkMlQtckVn?oc=5"
    ],
    "zametki": [
     {
-     "izd": "20minutos",
-     "zagolovok": "Frente Amplio decidirá en su próxima reunión si acude a la ronda de contactos que plantea Feijóo antes de su investidura",
-     "ssylka": "https://www.20minutos.es/nacional/frente-amplio-decidira-su-proxima-reunion-si-acude-ronda-contactos-que-plantea-feijoo-antes-su-investidura_7079550_0.html",
-     "vremya": "2026-12-31T15:42Z"
+     "izd": "RTVE",
+     "zagolovok": "Sorteo de la Lotería Bonoloto del 31/12/2026 - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWXlrdkpWNU1JUVZEejJiTHJ6bE1PXzROVnRIaDFkdjlIMnNhc2UzMU9ET3hEYkFHdWtMeWFTT25DSGEybjVOVUZ6cHg5RzVNZnQzY1ZmeUN5TGQ5TGZsMkpBOWdIYXNXeU9tT1FydWsxbXVZOXV5NnYwcDQzM0VWYS0yZkcwR3JqMHRzM0hRaw?oc=5",
+     "vremya": "2026-12-31T18:37Z"
     },
     {
-     "izd": "El Mundo",
-     "zagolovok": "Los nacionalistas torpedean la ronda de Feijóo tras el cambio de 'veto' para la investidura: de Vox a Bildu",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/31/6b369581fc6c83935a8b45d4.html",
-     "vremya": "2026-12-31T18:09Z"
+     "izd": "RTVE",
+     "zagolovok": "Sorteo de la Lotería Nacional, Bonoloto, Primitiva y Jóker del 31/12/2026 - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQXFHOHM1WmZlYV9CWE9NMEM4bktXNzdFeVZEZUx0elBtNEFSdG1vZ1VXUE1EWmV0azNpUzRQeG9fVGp1M0I0T1FtQ1B1ampRQmZLRURNallyaUd3cVRrOWZlU2xWNFIxSWZTcTMtZE1ZM0FzeDlzV05sS1I1OXhxRHNiWWVpc0ZPYnU2SEZGd1Q4Q2FDMVpuSUo2THFBTnhkMlQtckVn?oc=5",
+     "vremya": "2026-12-31T20:49Z"
     }
    ]
   },
@@ -147,22 +146,22 @@
    ]
   },
   {
-   "tema": "Sorteo de la Lotería Bonoloto del 31/12/2026 - RTVE.es",
+   "tema": "Los nacionalistas torpedean la ronda de Feijóo tras el cambio de 'veto' para la investidura: de Vox a Bildu",
    "izdaniy": 1,
    "izdaniya": [
-    "RTVE"
+    "El Mundo"
    ],
-   "pervoe": "2026-12-31T18:37Z",
-   "poslednee": "2026-12-31T18:37Z",
+   "pervoe": "2026-12-31T18:09Z",
+   "poslednee": "2026-12-31T18:09Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWXlrdkpWNU1JUVZEejJiTHJ6bE1PXzROVnRIaDFkdjlIMnNhc2UzMU9ET3hEYkFHdWtMeWFTT25DSGEybjVOVUZ6cHg5RzVNZnQzY1ZmeUN5TGQ5TGZsMkpBOWdIYXNXeU9tT1FydWsxbXVZOXV5NnYwcDQzM0VWYS0yZkcwR3JqMHRzM0hRaw?oc=5"
+    "https://www.elmundo.es/espana/2026/12/31/6b369581fc6c83935a8b45d4.html"
    ],
    "zametki": [
     {
-     "izd": "RTVE",
-     "zagolovok": "Sorteo de la Lotería Bonoloto del 31/12/2026 - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWXlrdkpWNU1JUVZEejJiTHJ6bE1PXzROVnRIaDFkdjlIMnNhc2UzMU9ET3hEYkFHdWtMeWFTT25DSGEybjVOVUZ6cHg5RzVNZnQzY1ZmeUN5TGQ5TGZsMkpBOWdIYXNXeU9tT1FydWsxbXVZOXV5NnYwcDQzM0VWYS0yZkcwR3JqMHRzM0hRaw?oc=5",
-     "vremya": "2026-12-31T18:37Z"
+     "izd": "El Mundo",
+     "zagolovok": "Los nacionalistas torpedean la ronda de Feijóo tras el cambio de 'veto' para la investidura: de Vox a Bildu",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/31/6b369581fc6c83935a8b45d4.html",
+     "vremya": "2026-12-31T18:09Z"
     }
    ]
   },
@@ -223,26 +222,6 @@
      "zagolovok": "El futuro cambio de Gobierno en España marca los discursos de los presidentes autonómicos de fin de año - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVHVIbXFiQjJNMDRGYjQ4cmN4YWFNVjhEQ0I4Z3REN1ZhRy1hWXBWNFZjdTF1RVhERHdvQTg3ZUlMYzhrUWFvenZpVEZMX01hMExnRXVmU3p6NUtoSzJMRXdud29BV0owdS1ZbF9UR3U1WTVDRF9SX2lXLTZHS08yU0V1TnNDQ0xBTmxXYTNkU1ZBTi1iX0VfcjFLa1dWa0JwUEx0Zk92NGdFcXJxWHBWcjEta05IdlphaHFNN3JOMG1ITDVhSnV3SUdn?oc=5",
      "vremya": "2026-12-31T16:57Z"
-    }
-   ]
-  },
-  {
-   "tema": "Barbón ofrece diálogo al nuevo Gobierno desde la defensa innegociable del estado del bienestar en su discurso de fin de año",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-31T15:42Z",
-   "poslednee": "2026-12-31T15:42Z",
-   "ssylki": [
-    "https://www.20minutos.es/asturias/barbon-ofrece-dialogo-nuevo-gobierno-desde-defensa-innegociable-estado-bienestar-su-discurso-fin-ano_7079548_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Barbón ofrece diálogo al nuevo Gobierno desde la defensa innegociable del estado del bienestar en su discurso de fin de año",
-     "ssylka": "https://www.20minutos.es/asturias/barbon-ofrece-dialogo-nuevo-gobierno-desde-defensa-innegociable-estado-bienestar-su-discurso-fin-ano_7079548_0.html",
-     "vremya": "2026-12-31T15:42Z"
     }
    ]
   }
