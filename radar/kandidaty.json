@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-31T17:31Z",
+ "obnovleno": "2026-12-31T17:51Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 11 свежих",
-  "RTVE: 2 подходящих из 58 свежих",
-  "El País: 0 подходящих из 5 свежих",
-  "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 2 подходящих из 13 свежих",
-  "Europa Press: 0 подходящих из 1 свежих",
+  "EFE: 1 подходящих из 12 свежих",
+  "RTVE: 2 подходящих из 63 свежих",
+  "El País: 0 подходящих из 4 свежих",
+  "El Mundo: 0 подходящих из 7 свежих",
+  "20minutos: 0 подходящих из 10 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -407,26 +407,6 @@
      "zagolovok": "🔴 \"La apuesta de Ayuso es crear viviendas, un parque de viviendas importante y aplicar el 'Plan Vive'\", afirma Trigueros. - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YUW9sOENKSldlaW9zVkZIWm8zNkUtdGpHb3FiWkQtVVU2NWJMcnBYTkFjTkkwWWh1UkpDWTc0RUItbDloOFlnMzByZkdkVGxzZHlka3hIeDF4YWJWdW02c1ctQ0szN3VWNHMtUkpqN2x6RFpRU19NZ1lnNFdvQk0?oc=5",
      "vremya": "2026-12-31T11:52Z"
-    }
-   ]
-  },
-  {
-   "tema": "El ministro de Hacienda en funciones admite que hay que \"correr más\" para prevenir los ciberataques",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-31T11:50Z",
-   "poslednee": "2026-12-31T11:50Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/31/6b3553b9e4d4d84a0c8b456f.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El ministro de Hacienda en funciones admite que hay que \"correr más\" para prevenir los ciberataques",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/31/6b3553b9e4d4d84a0c8b456f.html",
-     "vremya": "2026-12-31T11:50Z"
     }
    ]
   }
