@@ -40,6 +40,7 @@ SHOP = [
     ('englisharmy', 'Красота', 'Духи, украшения и одежда', 'Известные марки с доставкой по ЕС · English Army', 'photo-1588405748880-12d1d2a59f75'),   # 10.12.2026: это магазин духов, серёжек и одежды, НЕ английский (проверено на english.army)
     # 10.12.2026: Tradedoubler — Minspira 8 %, Resuinsa Home 10 %
     ('tekstil', 'Для дома', 'Постельное бельё и полотенца', 'Испанский производитель · Resuinsa Home', 'photo-1522771739844-6a9f6d5f14af'),
+    ('nubbon', 'Для дома', 'Мебель и декор для дома', 'С доставкой по Испании · Nubbon', 'photo-1555041469-a586c61ea9bc'),   # 31.12.2026 Addrevenue, 10 %, кука 45 дней
     ('lampy', 'Для дома', 'Лампы и свет для дома', 'С доставкой по Испании · Minspira', 'photo-1507473885765-e6ed057f782c'),
     # 10.12.2026: Awin — ALLPOWERS 5 %, кука 30 дней
     ('zaryad', 'Для дома', 'Зарядные станции на случай отключения света', 'Свет, роутер и телефоны без электричества · ALLPOWERS', 'photo-1509391366360-2e959784a276'),
@@ -98,6 +99,7 @@ SHOP_X = {
     'petplan': ('Pets', 'Dog or cat insurance', 'Vet care and mandatory liability · Petplan', 'Mascotas', 'Seguro para perro o gato', 'Veterinario y responsabilidad obligatoria · Petplan'),
     'englisharmy': ('Beauty', 'Perfume, jewellery and fashion', 'Big brands delivered across the EU · English Army', 'Belleza', 'Perfumes, joyas y moda', 'Grandes marcas con envío a la UE · English Army'),
     'tekstil': ('For home', 'Bed linen and towels', 'Spanish maker · Resuinsa Home', 'Para casa', 'Ropa de cama y toallas', 'Fabricante español · Resuinsa Home'),
+    'nubbon': ('For home', 'Furniture and home decor', 'Delivered across Spain · Nubbon', 'Para casa', 'Muebles y decoración', 'Envío a toda España · Nubbon'),
     'lampy': ('For home', 'Lamps and lighting for your home', 'Delivered across Spain · Minspira', 'Para casa', 'Lámparas e iluminación para casa', 'Envío a toda España · Minspira'),
     'zaryad': ('For home', 'Portable power stations for power cuts', 'Lights, router and phones without mains power · ALLPOWERS', 'Para casa', 'Estaciones de energía para un apagón', 'Luz, router y móviles sin corriente · ALLPOWERS'),
     'notino': ('Beauty', 'NOTINO perfume and cosmetics', 'Over 80,000 products, delivery across Spain', 'Belleza', 'Perfumes y cosmética NOTINO', 'Más de 80 000 productos, envío a toda España'),

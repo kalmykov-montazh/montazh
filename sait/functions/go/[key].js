@@ -31,6 +31,7 @@ const SNYATO = {
 };
 chistaya(SNYATO); // без служебных имён JavaScript
 const SERVICES = {
+  'nubbon': 'https://addrevenue.io/t?a=988812&c=3472925', // 31.12.2026 reklama.py
   'delonghi': 'https://clk.tradedoubler.com/click?p=305877&a=3512101', // 29.12.2026 reklama.py
   osushitel: 'https://clk.tradedoubler.com/click?p=305877&a=3512101&url=https%3A%2F%2Fwww.delonghi.com%2Fes-es%2Fc%2Fmas-electrodomesticos%2Fconfort%2Ftratamiento-del-aire%2Fdeshumidificadores', // 29.12.2026 De'Longhi ES, раздел осушителей (Tradedoubler)
   avto: 'https://www.discovercars.com/?a_aid=kalmykovgroup',
