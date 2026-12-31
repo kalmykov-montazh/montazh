@@ -146,6 +146,12 @@ def take_inbox():
         except Exception as e:
             log(f"входящие Claude: не смог перенести {f.name} ({str(e)[:100]})")
 
+def na_pauze(j):
+    """31.12.2026: задание на паузе робот не берёт. 20.11 подборку «Переезд в Испанию» сняли с Facebook пометкой
+    «ПАУЗА» и датой 31.12, пометку робот не читал и 31.12 начал её публиковать вместо лонга про окупасов.
+    Пауза: "pause": true или note, которое начинается с «ПАУЗА» или «СНЯТО»."""
+    return bool(j.get('pause')) or str(j.get('note') or '').strip().upper().startswith(('ПАУЗА', 'СНЯТО'))
+
 def run_jobs():
     QUEUE.mkdir(parents=True, exist_ok=True)
     try: pulse()
@@ -173,6 +179,8 @@ def run_jobs():
     for f in sorted(f for f in QUEUE.glob('*.json') if not f.name.startswith('_')):
         try: j = json.loads(f.read_text(encoding='utf-8-sig'))
         except Exception: continue
+        if na_pauze(j):                                # 31.12.2026
+            continue
         if j.get('platform') == 'fbtext':
             d = textposts.due(j)
             if d is None:
@@ -273,6 +281,9 @@ def run_jobs():
                 _delete_scheduled(page, dele)
             batch = jobs[:MAX_PER_RUN]
             for i, job in enumerate(batch):
+                if page.is_closed():                  # 31.12.2026: окно закрыл Евгений — остальные задания не портим, ждут следующего запуска
+                    log(f"окно робота закрыто — {len(batch) - i} заданий остались в очереди")
+                    break
                 for _ in range(3):                    # Facebook после прошлого ролика ещё сам перебрасывает страницу
                     try:
                         page.goto('about:blank'); break

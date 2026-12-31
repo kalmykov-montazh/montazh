@@ -499,6 +499,12 @@ _co = (ROOT / 'robot/common.py').read_text('utf-8'); _cn = {'_re': re, 'Path': p
 exec(_co[_co.index('_SEARCH_MAP = ['):_co.index('def _svoya_fraza')], _cn)
 for _ct, _cf in (('Страховая в Испании тянет с выплатой — какие сроки по закону', 'страховка в Испании'), ('Страховка на машину', 'машина в Испании'), ('Выплаты семьям', 'пособия в Испании')):
     if _cn['search_phrase'](_ct) != _cf: bad.append(f'поисковая фраза: «{_ct}» получает «{_cn["search_phrase"](_ct)}», нужна «{_cf}»')
+# 31.12.2026: робот Facebook не читал пометку «ПАУЗА» и начал публиковать снятую подборку вместо лонга про окупасов
+_po = (ROOT / 'robot/publish.py').read_text('utf-8'); _pn = {}
+exec(_po[_po.index('def na_pauze('):_po.index('def run_jobs()')], _pn)
+for _pj, _pw in (({'note': 'ПАУЗА 20.11 19:20: ждём решения'}, True), ({'note': 'СНЯТО 31.12'}, True), ({'pause': True}, True), ({}, False), ({'note': None}, False), ({'note': 'обычная заметка'}, False)):
+    if _pn['na_pauze'](_pj) is not _pw: bad.append(f'робот Facebook: пауза понята неверно: {_pj}')
+if _po.count('if na_pauze(j):') != 1: bad.append('робот Facebook: пауза заданий не проверяется')
 print('файлов проверено:', len(files))
 print('НАЙДЕНО %d:\n%s' % (len(bad), '\n'.join(bad)) if bad else 'РОБОТЫ В ПОРЯДКЕ')
 sys.exit(1 if bad else 0)

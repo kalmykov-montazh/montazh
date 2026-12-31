@@ -198,6 +198,8 @@ def _wait_uploaded(page):
     import time
     t0 = time.time()
     while time.time() - t0 < 20 * 60:
+        if page.is_closed():                          # 31.12.2026: окно закрыли — не ждём 20 минут впустую
+            raise RuntimeError('окно робота закрыто во время загрузки')
         try:
             if page.get_by_text('можно публиковать').count():
                 pause(3, 6); return
