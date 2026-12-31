@@ -256,6 +256,8 @@ def _press_next(page, folder, step):
     После 3 неудач — закрываем окно и даём ошибку: слот остаётся свободным, planner поставит повтор."""
     import time
     for attempt in range(1, NEXT_TRIES + 1):
+        if page.is_closed():                          # 31.12.2026: окно закрыли — не ждём «Далее» 15 минут
+            raise RuntimeError('окно робота закрыто, ролик не поставлен')
         if _on_text_screen(page):                  # уже экран описания — «Далее» больше не нужна
             return
         t0 = time.time()
