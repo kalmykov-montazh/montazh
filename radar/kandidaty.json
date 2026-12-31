@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-31T14:09Z",
+ "obnovleno": "2026-12-31T14:29Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 19 свежих",
-  "RTVE: 0 подходящих из 70 свежих",
-  "El País: 3 подходящих из 12 свежих",
-  "El Mundo: 2 подходящих из 9 свежих",
-  "20minutos: 0 подходящих из 18 свежих",
+  "EFE: 4 подходящих из 21 свежих",
+  "RTVE: 1 подходящих из 68 свежих",
+  "El País: 2 подходящих из 11 свежих",
+  "El Mundo: 1 подходящих из 7 свежих",
+  "20minutos: 1 подходящих из 11 свежих",
   "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -113,6 +113,46 @@
      "zagolovok": "Feijóo abrirá una ronda de contactos el 7 de enero con todos los grupos para buscar \"puntos de encuentro\" antes de su investidura",
      "ssylka": "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
      "vremya": "2026-12-31T08:40Z"
+    }
+   ]
+  },
+  {
+   "tema": "Recuerdo para Urda y advertencia al futuro Gobierno nacional en el discurso de fin de año de Page - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-31T14:05Z",
+   "poslednee": "2026-12-31T14:05Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanlSM2NOUG5scWwzbUFIWkl6dkZqeHZPNUkzak9GTjRlcFE3QmxpQjA1YzR3bGdCbUFwQzRiVmVxQ1BDOVNKb0I2TzREY0NaWVNCZEh0UmNlNTM4RmRrcTBUQkp5bm9aSFlsdHBxM3dwUEdNTWFpVVpKa3M3dXBha2FPMnpkcmdlOU05RjJ2TlVJVnNWbC0xbzdFU0c3NkVncENCcGx2WVd6RzlUMm9LTG1MaG8xMXlYT1ZOOVlySTdGX3kyTk9QdWd0bGNIU1FfTkN4NGk1QXNnX09VdXM1TzFRaXNkdw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Recuerdo para Urda y advertencia al futuro Gobierno nacional en el discurso de fin de año de Page - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanlSM2NOUG5scWwzbUFIWkl6dkZqeHZPNUkzak9GTjRlcFE3QmxpQjA1YzR3bGdCbUFwQzRiVmVxQ1BDOVNKb0I2TzREY0NaWVNCZEh0UmNlNTM4RmRrcTBUQkp5bm9aSFlsdHBxM3dwUEdNTWFpVVpKa3M3dXBha2FPMnpkcmdlOU05RjJ2TlVJVnNWbC0xbzdFU0c3NkVncENCcGx2WVd6RzlUMm9LTG1MaG8xMXlYT1ZOOVlySTdGX3kyTk9QdWd0bGNIU1FfTkN4NGk1QXNnX09VdXM1TzFRaXNkdw?oc=5",
+     "vremya": "2026-12-31T14:05Z"
+    }
+   ]
+  },
+  {
+   "tema": "De las transparencias a los flecos: las tendencias que te ayudarán a brillar en Fin de Año",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-31T13:41Z",
+   "poslednee": "2026-12-31T13:41Z",
+   "ssylki": [
+    "https://www.20minutos.es/mujer/moda/los-flecos-las-transparencias-las-tendencias-que-te-ayudaran-brillar-fin-ano_7077904_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "De las transparencias a los flecos: las tendencias que te ayudarán a brillar en Fin de Año",
+     "ssylka": "https://www.20minutos.es/mujer/moda/los-flecos-las-transparencias-las-tendencias-que-te-ayudaran-brillar-fin-ano_7077904_0.html",
+     "vremya": "2026-12-31T13:41Z"
     }
    ]
   },
@@ -249,19 +289,12 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-31T08:29Z",
+   "pervoe": "2026-12-31T12:08Z",
    "poslednee": "2026-12-31T12:08Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX0lzT1RSTG4wUDlhS3d0VlBrYTNCNHQyaDdxSWhHd2Q1aXZBOVN0S0RKem5mRnRZUW1OZEQyLTNYZTBVbUNKOXQxdm1nVDdIX0k3TlMxSkdJQ2R1b2JjXzc1VG5TWG53eG5xcDB5a2hJQXVxejJvVHJhVWJuSExZbEw2NmxKWVgySUh5LVNB?oc=5",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFV2WEFzcnBpRE1HemVyWFFSa3dFeFVFR2s1ZENzVmZEZHFQV0toY1BOUEl0NFMtVE9CanlCbmNtYzR6NWRjY3h6Y0duX09zdkZRb1VVTlZxYWVfb0I0UVdVMElmLVhvSUNjVldDMnprMEw2OEVUQ2tlSUpxM3FtOF9NNExLeGltQ0Z5MVZYSVNMbWZGTktkS2pvQU1IY2RsRnBEeTAwRWdLMVQtQm1J?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Casco Viejo - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX0lzT1RSTG4wUDlhS3d0VlBrYTNCNHQyaDdxSWhHd2Q1aXZBOVN0S0RKem5mRnRZUW1OZEQyLTNYZTBVbUNKOXQxdm1nVDdIX0k3TlMxSkdJQ2R1b2JjXzc1VG5TWG53eG5xcDB5a2hJQXVxejJvVHJhVWJuSExZbEw2NmxKWVgySUh5LVNB?oc=5",
-     "vremya": "2026-12-31T08:29Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Bellavista-La Palmera - RTVE.es - RTVE.es",
