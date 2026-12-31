@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-31T11:07Z",
+ "obnovleno": "2026-12-31T11:27Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 13 свежих",
-  "RTVE: 1 подходящих из 95 свежих",
+  "EFE: 3 подходящих из 12 свежих",
+  "RTVE: 2 подходящих из 75 свежих",
   "El País: 2 подходящих из 9 свежих",
-  "El Mundo: 2 подходящих из 10 свежих",
-  "20minutos: 2 подходящих из 14 свежих",
+  "El Mundo: 2 подходящих из 9 свежих",
+  "20minutos: 3 подходящих из 18 свежих",
   "Europa Press: 1 подходящих из 7 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -132,6 +132,53 @@
      "zagolovok": "Gran apagón en Río de Janeiro para dar la bienvenida al año nuevo",
      "ssylka": "https://www.elmundo.es/internacional/2026/12/31/6b351b71e85ece0c158b4583.html",
      "vremya": "2026-12-31T10:44Z"
+    }
+   ]
+  },
+  {
+   "tema": "Jorge Rey pronóstica más frío en España por \"una tremenda borrasca que dejará mucha nieve y frío en el este de Europa\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-31T10:16Z",
+   "poslednee": "2026-12-31T10:16Z",
+   "ssylki": [
+    "https://www.20minutos.es/gonzoo/jorge-rey-pronostica-mas-frio-espana-tremenda-borrasca-dejara-mucha-nieve-frio-este-europa_7079399_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Jorge Rey pronóstica más frío en España por \"una tremenda borrasca que dejará mucha nieve y frío en el este de Europa\"",
+     "ssylka": "https://www.20minutos.es/gonzoo/jorge-rey-pronostica-mas-frio-espana-tremenda-borrasca-dejara-mucha-nieve-frio-este-europa_7079399_0.html",
+     "vremya": "2026-12-31T10:16Z"
+    }
+   ]
+  },
+  {
+   "tema": "🔴 El Gobierno de Ayuso recurre al Constitucional el último decreto de Vivienda: este año, el alquiler, en máximos en la Comunidad de Madrid. - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-31T10:05Z",
+   "poslednee": "2026-12-31T10:11Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zNW0tOTVoY0pmSzllZFFhRGhjWUJFR3lTTm8tSlJWTlE4X21hYzZab3d5TzJMQjFFLWFLdnFfYTVNUlktRDN0Q1BGQmcwdTVEOTlPWkZ0OExaSjlRVDN5LWxEZW5fREdsU3Y4cVp0bHlCakZvRWpyR3lIT05Mcmc?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uT2I5MS1lYjJQczJ5RTAyaHNfckl2U1FDQ3NqSDRaX2d4aEt3Vzd0VVVJQzE4UDU4NUxkWHBXUUxYWV9nWHAxM2I2VEl5bVpmSjVUX1RySF9Ha0JXanIzZUZSbFhBSFdUNnZWckdKTV94Z2RUSzZDU1psRUFZZkE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "⭕ El PP aboga por un gobierno de coalición con Vox para \"darle estabilidad a la legislatura\". - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zNW0tOTVoY0pmSzllZFFhRGhjWUJFR3lTTm8tSlJWTlE4X21hYzZab3d5TzJMQjFFLWFLdnFfYTVNUlktRDN0Q1BGQmcwdTVEOTlPWkZ0OExaSjlRVDN5LWxEZW5fREdsU3Y4cVp0bHlCakZvRWpyR3lIT05Mcmc?oc=5",
+     "vremya": "2026-12-31T10:05Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔴 El Gobierno de Ayuso recurre al Constitucional el último decreto de Vivienda: este año, el alquiler, en máximos en la Comunidad de Madrid. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uT2I5MS1lYjJQczJ5RTAyaHNfckl2U1FDQ3NqSDRaX2d4aEt3Vzd0VVVJQzE4UDU4NUxkWHBXUUxYWV9nWHAxM2I2VEl5bVpmSjVUX1RySF9Ha0JXanIzZUZSbFhBSFdUNnZWckdKTV94Z2RUSzZDU1psRUFZZkE?oc=5",
+     "vremya": "2026-12-31T10:11Z"
     }
    ]
   },
