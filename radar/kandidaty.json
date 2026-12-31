@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-31T10:27Z",
+ "obnovleno": "2026-12-31T10:47Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 17 свежих",
-  "RTVE: 1 подходящих из 67 свежих",
-  "El País: 2 подходящих из 11 свежих",
+  "EFE: 3 подходящих из 15 свежих",
+  "RTVE: 0 подходящих из 47 свежих",
+  "El País: 2 подходящих из 10 свежих",
   "El Mundo: 0 подходящих из 10 свежих",
-  "20minutos: 4 подходящих из 14 свежих",
-  "Europa Press: 3 подходящих из 9 свежих",
+  "20minutos: 3 подходящих из 17 свежих",
+  "Europa Press: 1 подходящих из 7 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -54,6 +54,33 @@
    ]
   },
   {
+   "tema": "Al menos 65 muertos en una avalancha de nieve en Cachemira",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-31T08:58Z",
+   "poslednee": "2026-12-31T10:45Z",
+   "ssylki": [
+    "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
+    "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Al menos 60 muertos en una avalancha de nieve en Cachemira",
+     "ssylka": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
+     "vremya": "2026-12-31T08:58Z"
+    },
+    {
+     "izd": "El País",
+     "zagolovok": "Al menos 65 muertos en una avalancha de nieve en Cachemira",
+     "ssylka": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
+     "vremya": "2026-12-31T10:45Z"
+    }
+   ]
+  },
+  {
    "tema": "Barbón ofrece diálogo al Gobierno desde la defensa innegociable del estado del bienestar - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -70,6 +97,26 @@
      "zagolovok": "Barbón ofrece diálogo al Gobierno desde la defensa innegociable del estado del bienestar - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbDB3bmlVel9Obm9xTENRQXY3anVRU0RQMFNidmljTlZjdlhmb0Vub1UwVGpULVp5UGtZd21GR0pzT09ZaGtSM0pTeVBHZGJGRjhkaVpVVWdkd2ZqODJFTDN5eWEwZS1odFE?oc=5",
      "vremya": "2026-12-31T10:23Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Gobierno señala que trabaja para \"despejar todos los espacios\" de inmigrantes en Ceuta, pero advierte que \"siempre\" van a llegar",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-31T10:10Z",
+   "poslednee": "2026-12-31T10:10Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/gobierno-senala-que-trabaja-para-despejar-todos-los-espacios-migrante-ceuta-pero-advierte-que-siempre-van-llegar_7079407_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Gobierno señala que trabaja para \"despejar todos los espacios\" de inmigrantes en Ceuta, pero advierte que \"siempre\" van a llegar",
+     "ssylka": "https://www.20minutos.es/nacional/gobierno-senala-que-trabaja-para-despejar-todos-los-espacios-migrante-ceuta-pero-advierte-que-siempre-van-llegar_7079407_0.html",
+     "vremya": "2026-12-31T10:10Z"
     }
    ]
   },
@@ -174,27 +221,7 @@
    ]
   },
   {
-   "tema": "Al menos 60 muertos en una avalancha de nieve en Cachemira",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-31T08:58Z",
-   "poslednee": "2026-12-31T08:58Z",
-   "ssylki": [
-    "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Al menos 60 muertos en una avalancha de nieve en Cachemira",
-     "ssylka": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
-     "vremya": "2026-12-31T08:58Z"
-    }
-   ]
-  },
-  {
-   "tema": "Anthony Hopkins celebra 50 años de sobriedad: \"Logré dejar de beber con ayuda; celebrad la vida\"",
+   "tema": "Anthony Hopkins celebra 50 años de sobriedad: \"Logré dejar de beber con ayuda\"",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -202,12 +229,19 @@
    "pervoe": "2026-12-31T08:57Z",
    "poslednee": "2026-12-31T08:57Z",
    "ssylki": [
+    "https://www.20minutos.es/gente/anthony-hopkins-celebra-50-anos-sobriedad-eso-me-podria-haber-matado_7079363_0.html",
     "https://www.20minutos.es/gente/anthony-hopkins-celebra-50-anos-sobriedad-eso-me-podria-haber-matado_7079363_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "Anthony Hopkins celebra 50 años de sobriedad: \"Logré dejar de beber con ayuda; celebrad la vida\"",
+     "ssylka": "https://www.20minutos.es/gente/anthony-hopkins-celebra-50-anos-sobriedad-eso-me-podria-haber-matado_7079363_0.html",
+     "vremya": "2026-12-31T08:57Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Anthony Hopkins celebra 50 años de sobriedad: \"Logré dejar de beber con ayuda\"",
      "ssylka": "https://www.20minutos.es/gente/anthony-hopkins-celebra-50-anos-sobriedad-eso-me-podria-haber-matado_7079363_0.html",
      "vremya": "2026-12-31T08:57Z"
     }
