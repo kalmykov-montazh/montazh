@@ -17,7 +17,7 @@ $S = [
   ['p-transfer.jpg', 'Welcome Pickups', t('Трансфер з аеропорту', 'Трансфер из аэропорта'), t('Водій зустріне, ціна відома заздалегідь', 'Водитель встретит, цена известна заранее'), '/t.php?s=_&c=aOxEJWVl&erid=2VtzqvbScDV', 'welcomepickups']]],
  [t('Оренда авто', 'Аренда авто'), [
   ['p-kermo.jpg', t('Вибір країни', 'Выбор страны'), t('Авто по країнах', 'Авто по странам'), t('15 країн, документи, застава і платні дороги', '15 стран, документы, залог и платные дороги'), (og_ru() ? '/ru' : '') . '/orenda-avto', ''],
-  ['p-avto.jpg', 'DiscoverCars', t('Порівняння прокатів', 'Сравнение прокатов'), t('В умовах видно, чи беруть дебетову картку', 'В условиях видно, берут ли дебетовую карту'), t('https://www.discovercars.com/?a_aid=kalmykovgroup', 'https://www.discovercars.com/ru?a_aid=kalmykovgroup'), 'discovercars'],
+  ['p-avto.jpg', 'DiscoverCars', t('Порівняння прокатів', 'Сравнение прокатов'), t('В умовах видно, чи беруть дебетову картку', 'В условиях видно, берут ли дебетовую карту'), t('https://www.discovercars.com/ru?a_aid=kalmykovgroup', 'https://www.discovercars.com/ru?a_aid=kalmykovgroup'), 'discovercars'],
 
   ['p-doroha.jpg', 'AutoEurope', t('Оренда авто в Європі', 'Аренда авто в Европе'), t('Базова страховка зазвичай уже в ціні', 'Базовая страховка обычно уже в цене'), '/t.php?s=autoeurope&c=0rboGHqQ&erid=2VtzqvskUKH', 'autoeurope']]],
  [t('На місці', 'На месте'), [

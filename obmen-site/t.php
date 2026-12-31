@@ -16,9 +16,9 @@ $ZAMINA = [
   '_/aOxEJWVl' => 'JL1aw7I4', 'airalo/hpwIoKAX' => 'yewyypFS', 'autoeurope/0rboGHqQ' => 'xafmmmCE',
   'radicalstorage/GETely1E' => '8vQuy2Yy', 'tiqets/a8zFSilw' => 'RYnUEmyx', 'yesim/zUjs2mVk' => 'hqDJ19GF',
 ];
-// 31.12.2026: сторінка партнера мовою нашої сторінки. l=ru у посиланні або людина прийшла з /ru/. Немає рядка — у партнера цієї мови немає
+// 31.12.2026: сторінка партнера мовою нашої сторінки. l=ru у посиланні або людина прийшла з /ru/. Немає у партнера української — ведемо на російську, не на англійську (рішення Євгена 31.12.2026)
 $MOVA = [
-  'uk' => ['airalo/yewyypFS' => 'NmyLtxze', 'yesim/hqDJ19GF' => 'BI0dV1Hy'],
+  'uk' => ['airalo/yewyypFS' => 'NmyLtxze', 'yesim/hqDJ19GF' => 'BI0dV1Hy', 'tiqets/RYnUEmyx' => 'PzFHbXTy', '_/JL1aw7I4' => '3NLcGGnd', 'radicalstorage/8vQuy2Yy' => 'sGwhMNxa'],
   'ru' => ['airalo/yewyypFS' => 'PgwbtcYW', 'yesim/hqDJ19GF' => 'PXE3l8no', 'tiqets/RYnUEmyx' => 'PzFHbXTy', '_/JL1aw7I4' => '3NLcGGnd', 'radicalstorage/8vQuy2Yy' => 'sGwhMNxa'],
 ];
 const TP_KESH = 100, TP_IP = 15, TP_USI = 60;

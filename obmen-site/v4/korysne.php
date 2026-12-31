@@ -51,6 +51,7 @@ $adNote = '';
 // Партнерські посилання: позначка sponsored для Google, у російській статті сторінка партнера російською (31.12.2026)
 echo preg_replace_callback('~<a href="([^"]*(?:/t\.php\?|/krm\.php\?|discovercars\.com/)[^"]*)"([^>]*)>~', function ($m) use ($ru) {
   $u = $m[1] . ($ru && strpos($m[1], '/t.php?') !== false ? '&amp;l=ru' : '');
+  $u = preg_replace('~discovercars\.com/(?!ru[/?])~', 'discovercars.com/ru/', $u); $u = str_replace('/ru/?', '/ru?', $u); // української в DiscoverCars немає
   return '<a href="' . $u . '"' . preg_replace('~ rel="[^"]*"~', '', $m[2]) . ' rel="sponsored noopener">'; }, $h); ?>
 </article>
 <?php $other = array_filter($all, function ($n) use ($item) { return $n['slug'] !== $item['slug']; });

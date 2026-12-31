@@ -75,7 +75,7 @@ og_partner('p-avia.jpg', 'Kalmykov Group', 'Авіаквитки', 'Сотні �
 og_partner('p-hotel.jpg', 'Kalmykov Group', 'Готелі та житло', 'Готелі й апартаменти по всьому світу', '/nash.php?k=hotel' . $l, 'nash-hotel');
 og_partner('p-esim.jpg', 'Airalo', 'eSIM за кордоном', 'Інтернет без роумінгу', '/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB', 'airalo');
 og_partner('p-transfer.jpg', 'Welcome Pickups', 'Трансфер з аеропорту', 'Ціна відома заздалегідь', '/t.php?s=_&c=aOxEJWVl&erid=2VtzqvbScDV', 'welcomepickups');
-og_partner('p-avto.jpg', 'DiscoverCars', 'Оренда авто в Європі', 'Сотні прокатів в одному пошуку', 'https://www.discovercars.com/' . (og_ru() ? 'ru' : '') . '?a_aid=kalmykovgroup', 'discovercars');
+og_partner('p-avto.jpg', 'DiscoverCars', 'Оренда авто в Європі', 'Сотні прокатів в одному пошуку', 'https://www.discovercars.com/ru' . (og_ru() ? 'ru' : '') . '?a_aid=kalmykovgroup', 'discovercars');
 og_partner('p-muzei.jpg', 'Tiqets', og_t('Квитки в музеї', 'Билеты в музеи'), og_t('Музеї та пам’ятки, квиток у телефоні', 'Музеи и достопримечательности, билет в телефоне'), '/t.php?s=tiqets&c=a8zFSilw&erid=2VtzqvcvbVq', 'tiqets');
 ?></div></section>
 

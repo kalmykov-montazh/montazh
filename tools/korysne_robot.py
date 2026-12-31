@@ -41,7 +41,7 @@ SSYLKI = """Партнёрские ссылки (только эти, адрес
 - отели, наш сайт Kalmykov Group: https://obmen-gagarina.site/nash.php?k=hotel (в русской части &l=ru); сразу город: &m= и одно из krakow warsaw berlin budapest prague rome vienna valencia barcelona madrid
 - eSIM Airalo: https://obmen-gagarina.site/t.php?s=airalo&c=hpwIoKAX&erid=2VtzqveQanB
 - eSIM Yesim: https://obmen-gagarina.site/t.php?s=yesim&c=zUjs2mVk&erid=2VtzqvYUdeo
-- аренда авто DiscoverCars: https://www.discovercars.com/?a_aid=kalmykovgroup (в русской части https://www.discovercars.com/ru?a_aid=kalmykovgroup)
+- аренда авто DiscoverCars: https://www.discovercars.com/ru?a_aid=kalmykovgroup (в обеих частях, украинского у них нет)
 - аренда авто, наша страница со странами: https://obmen-gagarina.site/orenda-avto (в русской части https://obmen-gagarina.site/ru/orenda-avto), ставить первой, DiscoverCars второй
 - аренда авто AutoEurope: https://obmen-gagarina.site/t.php?s=autoeurope&c=xafmmmCE&erid=2VtzqvskUKH
 - трансфер Welcome Pickups: https://obmen-gagarina.site/t.php?s=_&c=aOxEJWVl&erid=2VtzqvbScDV

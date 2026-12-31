@@ -34,6 +34,6 @@ rm -f "$T/s/_data/"*; touch "$T/m/inshe"; : > "$T/m/log"
 for i in $(seq 40); do get 's=yesim&c=zUjs2mVk' >/dev/null; done
 ok "ответ без tp.media (кэша нет): всё равно 15 запросов" "$(zap)" 15
 rm -f "$T/s/_data/"*; : > "$T/m/log"; get 's=tiqets&c=a8zFSilw&l=ru' >/dev/null; get 's=tiqets&c=a8zFSilw' >/dev/null; get 's=airalo&c=hpwIoKAX' >/dev/null; get 's=airalo&c=hpwIoKAX&l=ru' >/dev/null
-ok "язык страницы партнёра: ru, без языка, uk, ru" "$(tr '\n' ' ' < "$T/m/log")" "/tiqets/PzFHbXTy /tiqets/RYnUEmyx /airalo/NmyLtxze /airalo/PgwbtcYW "
+ok "язык страницы партнёра: tiqets всегда ru, airalo uk и ru" "$(tr '\n' ' ' < "$T/m/log")" "/tiqets/PzFHbXTy /tiqets/PzFHbXTy /airalo/NmyLtxze /airalo/PgwbtcYW "
 ok "мусор в адресе: 404" "$(get 's=a.b/c&c=1' | cut -c1-3)$(get 's[]=a&c=1' | cut -c1-3)" "404404"
 exit $rc
