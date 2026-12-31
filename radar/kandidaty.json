@@ -1,19 +1,18 @@
 {
- "obnovleno": "2026-12-31T08:46Z",
+ "obnovleno": "2026-12-31T09:06Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 14 свежих",
-  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "RTVE: 0 подходящих из 0 свежих",
-  "El País: 0 подходящих из 3 свежих",
-  "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 3 подходящих из 33 свежих",
+  "EFE: 1 подходящих из 16 свежих",
+  "RTVE: 1 подходящих из 100 свежих",
+  "El País: 0 подходящих из 7 свежих",
+  "El Mundo: 0 подходящих из 7 свежих",
+  "20minutos: 2 подходящих из 22 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Feijóo abrirá el jueves 7 de enero una ronda de contactos con todos los grupos para su investidura y dejará fuera a Bildu",
+   "tema": "Feijóo abre el 7 de enero una ronda de contactos con todos los grupos para buscar \"puntos de encuentro\" antes de su investidura",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -21,12 +20,19 @@
    "pervoe": "2026-12-31T08:40Z",
    "poslednee": "2026-12-31T08:40Z",
    "ssylki": [
+    "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
     "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "Feijóo abrirá el jueves 7 de enero una ronda de contactos con todos los grupos para su investidura y dejará fuera a Bildu",
+     "ssylka": "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
+     "vremya": "2026-12-31T08:40Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Feijóo abre el 7 de enero una ronda de contactos con todos los grupos para buscar \"puntos de encuentro\" antes de su investidura",
      "ssylka": "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
      "vremya": "2026-12-31T08:40Z"
     }
@@ -49,6 +55,47 @@
      "zagolovok": "Aumenta a 19 el número de muertos por ataques ucranianos en la región rusa de Kursk - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xYms3eXBDWVpqN1E0THowcGllSWNxLXFmUm1KZ1RtSDFoYy1qSTEyNkhKQzFfY2hmZktITmJYb1RkWkdQLTdERmhCUDhXYlJ3UlZackRVSEJIaUUzUklxVmVxYkpOTUdEOEdQcS10eVRlMUhfRXVjVA?oc=5",
      "vremya": "2026-12-31T08:35Z"
+    }
+   ]
+  },
+  {
+   "tema": "Resultados Elecciones Generales 2016 al Congreso en Casco Viejo - RTVE.es - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-31T05:43Z",
+   "poslednee": "2026-12-31T08:29Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc1c3VXpuTGFmUkUyQjVtWW5fakJXNGVfSXlHMWphLW56bmJhNXpEQ1ZFbFZVRl9wb1E5RzFlNGF4d09YMHU3RUo5emdDamdkRWl4T0FYTWRKNWhCaEx2N2JxV1I0azdXOWRjWnh4dVJtR0owMmR0TXhaZHZCSlhJZm1RRFJJbnhPbmppeUl3?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeHVhdnpUZ2VBd1U4cS1HR21mMWVVYzdwTTNDNU9iWWxhTkdEOGpHbWtzQVJDbDVrRk5yeVZJYzNtUERlbmNMdGhZaEVCaE00NEUzR19YVHVnM0IwNXFJYVczUWxYU0JyWDNWRlJRdElObFItOFMwdUd4dDY2bFo3T1ZweWk5RmtWSGc?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU3BFOS1HYUo4ZFh1b0txQ29EemRLMzNMcUlKSVI3bzFlRllRYk5FS1dOMlBNWDdRVmxOZGpUV1Q4OEZPcnJhY19SSnEtQnhWb0FBQnJYMms0cHQyTmZKelAwUkMxTWdka21sZ0hucXNFTFpZMTZseGVWTnlTRXJWdEFfN2ZHeTRGZDdsMlN6Q0dDdF9DLW1sY213UzdEZDR5dEUyTkkzZmt5Zjg?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX0lzT1RSTG4wUDlhS3d0VlBrYTNCNHQyaDdxSWhHd2Q1aXZBOVN0S0RKem5mRnRZUW1OZEQyLTNYZTBVbUNKOXQxdm1nVDdIX0k3TlMxSkdJQ2R1b2JjXzc1VG5TWG53eG5xcDB5a2hJQXVxejJvVHJhVWJuSExZbEw2NmxKWVgySUh5LVNB?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Centro - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc1c3VXpuTGFmUkUyQjVtWW5fakJXNGVfSXlHMWphLW56bmJhNXpEQ1ZFbFZVRl9wb1E5RzFlNGF4d09YMHU3RUo5emdDamdkRWl4T0FYTWRKNWhCaEx2N2JxV1I0azdXOWRjWnh4dVJtR0owMmR0TXhaZHZCSlhJZm1RRFJJbnhPbmppeUl3?oc=5",
+     "vremya": "2026-12-31T05:43Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Casco Antiguo - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeHVhdnpUZ2VBd1U4cS1HR21mMWVVYzdwTTNDNU9iWWxhTkdEOGpHbWtzQVJDbDVrRk5yeVZJYzNtUERlbmNMdGhZaEVCaE00NEUzR19YVHVnM0IwNXFJYVczUWxYU0JyWDNWRlJRdElObFItOFMwdUd4dDY2bFo3T1ZweWk5RmtWSGc?oc=5",
+     "vremya": "2026-12-31T06:05Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Este-Alcosa-Torreblanca - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU3BFOS1HYUo4ZFh1b0txQ29EemRLMzNMcUlKSVI3bzFlRllRYk5FS1dOMlBNWDdRVmxOZGpUV1Q4OEZPcnJhY19SSnEtQnhWb0FBQnJYMms0cHQyTmZKelAwUkMxTWdka21sZ0hucXNFTFpZMTZseGVWTnlTRXJWdEFfN2ZHeTRGZDdsMlN6Q0dDdF9DLW1sY213UzdEZDR5dEUyTkkzZmt5Zjg?oc=5",
+     "vremya": "2026-12-31T06:17Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Casco Viejo - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX0lzT1RSTG4wUDlhS3d0VlBrYTNCNHQyaDdxSWhHd2Q1aXZBOVN0S0RKem5mRnRZUW1OZEQyLTNYZTBVbUNKOXQxdm1nVDdIX0k3TlMxSkdJQ2R1b2JjXzc1VG5TWG53eG5xcDB5a2hJQXVxejJvVHJhVWJuSExZbEw2NmxKWVgySUh5LVNB?oc=5",
+     "vremya": "2026-12-31T08:29Z"
     }
    ]
   },
@@ -136,40 +183,6 @@
      "zagolovok": "Alerta por una explosión e incendio en una vivienda de Carabanchel: 9 personas atendidas, 4 de ellas policías",
      "ssylka": "https://www.20minutos.es/madrid/nueve-personas-atendidas-cuatro-ellas-policias-tras-explosion-posterior-incendio-una-vivienda-carabanchel_7079343_0.html",
      "vremya": "2026-12-31T06:25Z"
-    }
-   ]
-  },
-  {
-   "tema": "Resultados Elecciones Generales 2016 al Congreso en Este-Alcosa-Torreblanca - RTVE.es - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-31T05:43Z",
-   "poslednee": "2026-12-31T06:17Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc1c3VXpuTGFmUkUyQjVtWW5fakJXNGVfSXlHMWphLW56bmJhNXpEQ1ZFbFZVRl9wb1E5RzFlNGF4d09YMHU3RUo5emdDamdkRWl4T0FYTWRKNWhCaEx2N2JxV1I0azdXOWRjWnh4dVJtR0owMmR0TXhaZHZCSlhJZm1RRFJJbnhPbmppeUl3?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeHVhdnpUZ2VBd1U4cS1HR21mMWVVYzdwTTNDNU9iWWxhTkdEOGpHbWtzQVJDbDVrRk5yeVZJYzNtUERlbmNMdGhZaEVCaE00NEUzR19YVHVnM0IwNXFJYVczUWxYU0JyWDNWRlJRdElObFItOFMwdUd4dDY2bFo3T1ZweWk5RmtWSGc?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU3BFOS1HYUo4ZFh1b0txQ29EemRLMzNMcUlKSVI3bzFlRllRYk5FS1dOMlBNWDdRVmxOZGpUV1Q4OEZPcnJhY19SSnEtQnhWb0FBQnJYMms0cHQyTmZKelAwUkMxTWdka21sZ0hucXNFTFpZMTZseGVWTnlTRXJWdEFfN2ZHeTRGZDdsMlN6Q0dDdF9DLW1sY213UzdEZDR5dEUyTkkzZmt5Zjg?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Centro - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc1c3VXpuTGFmUkUyQjVtWW5fakJXNGVfSXlHMWphLW56bmJhNXpEQ1ZFbFZVRl9wb1E5RzFlNGF4d09YMHU3RUo5emdDamdkRWl4T0FYTWRKNWhCaEx2N2JxV1I0azdXOWRjWnh4dVJtR0owMmR0TXhaZHZCSlhJZm1RRFJJbnhPbmppeUl3?oc=5",
-     "vremya": "2026-12-31T05:43Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Casco Antiguo - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeHVhdnpUZ2VBd1U4cS1HR21mMWVVYzdwTTNDNU9iWWxhTkdEOGpHbWtzQVJDbDVrRk5yeVZJYzNtUERlbmNMdGhZaEVCaE00NEUzR19YVHVnM0IwNXFJYVczUWxYU0JyWDNWRlJRdElObFItOFMwdUd4dDY2bFo3T1ZweWk5RmtWSGc?oc=5",
-     "vremya": "2026-12-31T06:05Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Este-Alcosa-Torreblanca - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU3BFOS1HYUo4ZFh1b0txQ29EemRLMzNMcUlKSVI3bzFlRllRYk5FS1dOMlBNWDdRVmxOZGpUV1Q4OEZPcnJhY19SSnEtQnhWb0FBQnJYMms0cHQyTmZKelAwUkMxTWdka21sZ0hucXNFTFpZMTZseGVWTnlTRXJWdEFfN2ZHeTRGZDdsMlN6Q0dDdF9DLW1sY213UzdEZDR5dEUyTkkzZmt5Zjg?oc=5",
-     "vremya": "2026-12-31T06:17Z"
     }
    ]
   },
