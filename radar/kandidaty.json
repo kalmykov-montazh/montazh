@@ -1,16 +1,78 @@
 {
- "obnovleno": "2026-12-31T10:06Z",
+ "obnovleno": "2026-12-31T10:27Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 15 свежих",
-  "RTVE: 1 подходящих из 73 свежих",
-  "El País: 1 подходящих из 11 свежих",
-  "El Mundo: 0 подходящих из 13 свежих",
-  "20minutos: 4 подходящих из 25 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "EFE: 4 подходящих из 17 свежих",
+  "RTVE: 1 подходящих из 67 свежих",
+  "El País: 2 подходящих из 11 свежих",
+  "El Mundo: 0 подходящих из 10 свежих",
+  "20minutos: 4 подходящих из 14 свежих",
+  "Europa Press: 3 подходящих из 9 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Feijóo abrirá una ronda de contactos el 7 de enero con todos los grupos para buscar \"puntos de encuentro\" antes de su investidura",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-31T08:37Z",
+   "poslednee": "2026-12-31T08:40Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-feijoo-iniciara-ronda-contactos-grupos-parlamentarios-cara-investidura-enero-20261231093701.html",
+    "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
+    "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
+    "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Feijóo iniciará la ronda de contactos con los grupos parlamentarios de cara a la investidura el 7 de enero",
+     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-iniciara-ronda-contactos-grupos-parlamentarios-cara-investidura-enero-20261231093701.html",
+     "vremya": "2026-12-31T08:37Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Feijóo abrirá el jueves 7 de enero una ronda de contactos con todos los grupos para su investidura y dejará fuera a Bildu",
+     "ssylka": "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
+     "vremya": "2026-12-31T08:40Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Feijóo abre el 7 de enero una ronda de contactos con todos los grupos para buscar \"puntos de encuentro\" antes de su investidura",
+     "ssylka": "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
+     "vremya": "2026-12-31T08:40Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Feijóo abrirá una ronda de contactos el 7 de enero con todos los grupos para buscar \"puntos de encuentro\" antes de su investidura",
+     "ssylka": "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
+     "vremya": "2026-12-31T08:40Z"
+    }
+   ]
+  },
+  {
+   "tema": "Barbón ofrece diálogo al Gobierno desde la defensa innegociable del estado del bienestar - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-31T10:23Z",
+   "poslednee": "2026-12-31T10:23Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbDB3bmlVel9Obm9xTENRQXY3anVRU0RQMFNidmljTlZjdlhmb0Vub1UwVGpULVp5UGtZd21GR0pzT09ZaGtSM0pTeVBHZGJGRjhkaVpVVWdkd2ZqODJFTDN5eWEwZS1odFE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Barbón ofrece diálogo al Gobierno desde la defensa innegociable del estado del bienestar - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbDB3bmlVel9Obm9xTENRQXY3anVRU0RQMFNidmljTlZjdlhmb0Vub1UwVGpULVp5UGtZd21GR0pzT09ZaGtSM0pTeVBHZGJGRjhkaVpVVWdkd2ZqODJFTDN5eWEwZS1odFE?oc=5",
+     "vremya": "2026-12-31T10:23Z"
+    }
+   ]
+  },
   {
    "tema": "Rusia denuncia más de 400 violaciones ucranianas de la tregua por Año Nuevo - EFE - Agencia de noticias",
    "izdaniy": 1,
@@ -28,6 +90,46 @@
      "zagolovok": "Rusia denuncia más de 400 violaciones ucranianas de la tregua por Año Nuevo - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcURRTlExSzZaRFI0dWpjOGF4TEIzV2dMVi1xaHI2WmlGOENaaHJWYVh6ZWVkUkpPVlZnVjFZbnlyYnBKN01zeklKTE9ZZEFoRldEM0R5MVNBNTNMQ3Itel92RHlERkZnR1AyTEhaaERSTlJKUlpoREM4QWR3THdlZUFR?oc=5",
      "vremya": "2026-12-31T09:58Z"
+    }
+   ]
+  },
+  {
+   "tema": "La primera ministra de Japón alerta de mensajes “fraudulentos” mandados en su nombre a gobiernos extranjeros",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-31T09:52Z",
+   "poslednee": "2026-12-31T09:52Z",
+   "ssylki": [
+    "https://elpais.com/internacional/2026-12-31/la-primera-ministra-de-japon-alerta-de-mensajes-fraudulentos-mandados-en-su-nombre-a-gobiernos-extranjeros.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "La primera ministra de Japón alerta de mensajes “fraudulentos” mandados en su nombre a gobiernos extranjeros",
+     "ssylka": "https://elpais.com/internacional/2026-12-31/la-primera-ministra-de-japon-alerta-de-mensajes-fraudulentos-mandados-en-su-nombre-a-gobiernos-extranjeros.html",
+     "vremya": "2026-12-31T09:52Z"
+    }
+   ]
+  },
+  {
+   "tema": "Torres augura una intervención \"clara y rotunda\" de Armengol en la investidura de un nuevo Gobierno \"que no ilusiona\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2026-12-31T09:48Z",
+   "poslednee": "2026-12-31T09:48Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-torres-augura-intervencion-clara-rotunda-armengol-investidura-nuevo-gobierno-no-ilusiona-20261231104837.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Torres augura una intervención \"clara y rotunda\" de Armengol en la investidura de un nuevo Gobierno \"que no ilusiona\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-torres-augura-intervencion-clara-rotunda-armengol-investidura-nuevo-gobierno-no-ilusiona-20261231104837.html",
+     "vremya": "2026-12-31T09:48Z"
     }
    ]
   },
@@ -108,40 +210,6 @@
      "zagolovok": "Anthony Hopkins celebra 50 años de sobriedad: \"Logré dejar de beber con ayuda; celebrad la vida\"",
      "ssylka": "https://www.20minutos.es/gente/anthony-hopkins-celebra-50-anos-sobriedad-eso-me-podria-haber-matado_7079363_0.html",
      "vremya": "2026-12-31T08:57Z"
-    }
-   ]
-  },
-  {
-   "tema": "Feijóo abrirá una ronda de contactos el 7 de enero con todos los grupos para buscar \"puntos de encuentro\" antes de su investidura",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-31T08:40Z",
-   "poslednee": "2026-12-31T08:40Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
-    "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
-    "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Feijóo abrirá el jueves 7 de enero una ronda de contactos con todos los grupos para su investidura y dejará fuera a Bildu",
-     "ssylka": "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
-     "vremya": "2026-12-31T08:40Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Feijóo abre el 7 de enero una ronda de contactos con todos los grupos para buscar \"puntos de encuentro\" antes de su investidura",
-     "ssylka": "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
-     "vremya": "2026-12-31T08:40Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Feijóo abrirá una ronda de contactos el 7 de enero con todos los grupos para buscar \"puntos de encuentro\" antes de su investidura",
-     "ssylka": "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
-     "vremya": "2026-12-31T08:40Z"
     }
    ]
   },
