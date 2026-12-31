@@ -81,6 +81,7 @@ def build(check=False):
     s = re.sub(r'/img/d/(c-[a-z0-9]+(?:-t)?)\.webp', lambda m: f'/img/d/{m.group(1)}-ua.webp' if (SITE / 'img/d' / (m.group(1) + '-ua.webp')).exists() else m.group(0), s)
     # 24.12.2026: ссылки от корня сайта, иначе по адресу /ua/ (с чертой на конце) они вели в /ua/… и давали ошибку
     s = re.sub(r'(href|src)="(aviso-legal\.html|cookies\.html|index\.html|kalmykov\.vcf|privacidad\.html|photo\.jpeg|otzyvy/)', r'\1="/\2', s)
+    import ssylki_yazyk; s = ssylki_yazyk.pravka(s, 'uk')   # 31.12.2026: украинские метки и ссылки сразу, даже если скрипт запустили отдельно
     (SITE / 'ua.html').write_text(s, encoding='utf-8')
     miss = list(dict.fromkeys(miss))
     if check:

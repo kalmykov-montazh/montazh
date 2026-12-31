@@ -3,6 +3,7 @@
 
 run()   — правит готовые страницы sait/**/*.html, повторный запуск безопасен:
           · на украинских страницах ссылка на русскую страницу → на украинскую, если она есть (переключатель языка не трогаем)
+          · метка ?src= у ссылок /go/ на украинских страницах кончается на ua: home → homeua, st → stua
           · заявка юристам с украинской страницы → &lang=ua, с EN/ES → &lang=en / es
           · рубрики новостей и подписи источников, оставшиеся по-русски на украинских страницах, → по-украински
           · DiscoverCars: RU и UA → русская версия сайта (украинской у них нет, /uk — это Великобритания), ES → /es
@@ -64,6 +65,8 @@ def _href(h, L):
         if path.rstrip('/') == '/yuristy/zayavka':
             if L != 'ru' and 'lang=' not in q: q = (q + '&amp;' if q else '?') + 'lang=' + {'uk': 'ua'}.get(L, L)
             return host + path + q + anc
+        if L == 'uk' and path.startswith('/go/'):   # 31.12.2026 («да» Евгения): у украинских страниц своя метка (homeua, stua…), иначе их клики складывались с русскими
+            return host + path + re.sub(r'(\bsrc=)([\w-]+)', lambda x: x.group(0) if x.group(2).endswith('ua') else x.group(0) + 'ua', q, count=1) + anc
         if L == 'uk' and not path.startswith(('/go/', '/p/', '/tg/', '/img/')):
             u = ua_url(path)
             if u: return host + u + q + anc
