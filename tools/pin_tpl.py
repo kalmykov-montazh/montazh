@@ -94,3 +94,67 @@ def answer(src, title, sub, badge='', color=WARM, center=(.5, .4)):
     for l in sl: d.text((M, y), l, font=fs, fill=WHITE); y += int(ss * 1.22)
     d.line([M, y + 18, W - M, y + 18], fill=GREY, width=2); site(d, y + 42, WHITE)
     return im
+
+# 31.12.2026 (Евгений «запускаем» 18:13): ещё три вида. Они же лучшие по обходу Pinterest: план по дням, фото во весь пин, цены списком
+def plan(src, title, sub, days, center=(.5, .5)):
+    """days = [('Day 1', 'Old town', 'Mercado Central, La Lonja, …'), …] до 5 блоков"""
+    im = Image.new('RGB', (W, H), LIGHT); d = ImageDraw.Draw(im)
+    days = days[:5]; ph = 470 if len(days) < 4 else 330
+    photo(im, src, (0, 0, W, ph), center)
+    f, ls, s = fit(d, title, 86, 56, W - 2 * M, 2); fs, sl, ss = fit(d, sub, 40, 30, W - 2 * M, 1)
+    low = ph + 40 + int(s * 1.14) * len(ls) + ss + 44
+    d.rectangle([0, ph, W, low], fill=NAVY); y = ph + 26
+    for l in ls: d.text((M, y), l, font=f, fill=WHITE); y += int(s * 1.14)
+    d.text((M, y + 8), sl[0], font=fs, fill=GOLD)
+    y = low; bh = (H - 88 - y) // len(days)
+    for i, (a, b, c) in enumerate(days):
+        if i: d.line([M, y, W - M, y], fill=LINE, width=3)
+        size = 40
+        while True:
+            ft = font(size, 500); tl = wrap(d, c, ft, W - 2 * M)
+            if 74 + len(tl) * int(size * 1.3) <= bh - 26 or size <= 26: break
+            size -= 1
+        block = 74 + len(tl) * int(size * 1.3); yy = y + (bh - block) // 2 - 2
+        fb = font(34); w = d.textlength(a, font=fb)
+        d.rounded_rectangle([M, yy + 4, M + w + 36, yy + 58], 12, fill=GOLD); d.text((M + 18, yy + 7), a, font=fb, fill=NAVY)
+        fr, lr, sr = fit(d, b, 46, 32, W - 2 * M - w - 62, 1); d.text((M + w + 62, yy + 2 + (46 - sr) // 2), lr[0], font=fr, fill=NAVY)
+        yy += 74
+        for l in tl: d.text((M, yy), l, font=ft, fill=GREY); yy += int(size * 1.3)
+        y += bh
+    d.rectangle([0, H - 88, W, H], fill=NAVY); site(d, H - 68, WHITE)
+    return im
+
+def big(src, title, kicker='', center=(.5, .5)):
+    """Фото во весь пин, внизу 1–3 крупные строки"""
+    im = Image.new('RGB', (W, H), NAVY); photo(im, src, (0, 0, W, H), center); d = ImageDraw.Draw(im)
+    f, ls, s = fit(d, title, 112, 68, W - 2 * M, 3); lh = int(s * 1.12)
+    top = H - 120 - lh * len(ls) - (70 if kicker else 0)
+    m = Image.new('L', (1, H), 0); a0 = max(0, top - 330)
+    for y in range(a0, H): m.putpixel((0, y), min(225, int(235 * ((y - a0) / max(1, top - a0)) ** 1.25)))
+    im = Image.composite(Image.new('RGB', (W, H), NAVY), im, m.resize((W, H))); d = ImageDraw.Draw(im); y = top
+    if kicker:
+        fk, kl, _ = fit(d, kicker, 46, 32, W - 2 * M, 1); d.text((M, y), kl[0], font=fk, fill=GOLD); y += 70
+    for l in ls: d.text((M, y), l, font=f, fill=WHITE); y += lh
+    d.text((M, H - 78), SITE, font=font(34), fill=WHITE)
+    return im
+
+def prices(src, title, rows, total=None, note='', center=(.5, .5)):
+    """rows = [('Milk, 1 litre', '€0.83'), …] до 8 строк, total = ('Whole basket', '€25.98')"""
+    im = Image.new('RGB', (W, H), LIGHT); d = ImageDraw.Draw(im); rows = rows[:8]
+    f, ls, s = fit(d, title, 82, 54, W - 2 * M, 2)
+    ph = min(720, max(380, H - 88 - 64 - (118 if total else 0) - 104 * len(rows) - int(s * 1.14) * len(ls) - 58))   # мало строк — больше фото
+    photo(im, src, (0, 0, W, ph), center); d.rectangle([0, ph, W, ph + 8], fill=GOLD); y = ph + 32
+    for l in ls: d.text((M, y), l, font=f, fill=NAVY); y += int(s * 1.14)
+    y += 18; end = H - 88 - (56 if note else 14) - (118 if total else 0); rh = min(106, (end - y) // len(rows))
+    for i, (a, b) in enumerate(rows):
+        if i: d.line([M, y, W - M, y], fill=LINE, width=3)
+        fb = font(46, 800); w = d.textlength(b, font=fb); cy = y + rh // 2
+        fr, lr, sr = fit(d, a, 44, 30, W - 2 * M - w - 30, 1); fr.set_variation_by_axes([600])
+        d.text((M, cy - int(sr * .68)), lr[0], font=fr, fill=NAVY); d.text((W - M - w, cy - 31), b, font=fb, fill=NAVY); y += rh
+    if total:
+        y += 10; d.rounded_rectangle([M - 20, y, W - M + 20, y + 98], 14, fill=GOLD); ft = font(50); w = d.textlength(total[1], font=ft)
+        d.text((M + 6, y + 15), total[0], font=ft, fill=NAVY); d.text((W - M - 6 - w, y + 15), total[1], font=ft, fill=NAVY)
+    if note:
+        fn, nl, _ = fit(d, note, 30, 24, W - 2 * M, 1); fn.set_variation_by_axes([500]); d.text((M, H - 88 - 48), nl[0], font=fn, fill=GREY)
+    d.rectangle([0, H - 88, W, H], fill=NAVY); site(d, H - 68, WHITE)
+    return im

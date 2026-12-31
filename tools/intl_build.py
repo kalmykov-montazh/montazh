@@ -589,6 +589,11 @@ def promo_box(lang, a):
         return f'<a class="kg-etsy" href="{x[0]}" target="_blank" rel="noopener" style="display:inline-block;margin:-6px 0 14px;font-size:14px;font-weight:700;color:#F1641E;text-decoration:none">{x[1]}</a>'
     G = t.get('gl', {})  # 11.12.2026: гайды ES для латиноамериканцев
     ebtn = 'Prefer Etsy? Buy on Etsy →' if lang == 'en' else '¿Prefieres Etsy? Comprar en Etsy →'
+    # 31.12.2026 (план Pinterest, «да» 18:13): первая кнопка — то, что обещал пин
+    sp1 = lang == 'en' and 'phrases' in key and 'sp' in E
+    if sp1: out += ecard(E['sp'])
+    mov0 = lang == 'en' and 'cost-of-living' in key and 'mov' in E
+    if mov0: out += ecard(E['mov'])
     for gk, rx in (('dele', r'dele-a2|ccse|nacionalidad|citizenship|cursos-de-espanol|spanish-courses|frases|phrases'), ('nac', r'nacionalidad|citizenship|ciudadan'), ('ccse', r'ccse|nacionalidad|citizenship'), ('arr', r'arraigo|regulariz'),
                    ('hom', r'homolog|equivalencia|degree-recogn|recognis'), ('can', r'canje|carnet|driving-licen|driving licen|permiso de conducir')):
         if gk in G and re.search(rx, key): out += card(G[gk], G[gk][3]) + (elink((G[gk][4], ebtn)) if len(G[gk]) > 4 else '')
@@ -598,12 +603,12 @@ def promo_box(lang, a):
     if re.search(r'apartment-hunting|buscar-piso', key) and 'hunt' in E: out += card(E['hunt'], E['hunt'][3])
     if re.search(r'landlord|propietario|casero', key) and 'll' in E: out += card(E['ll'], E['ll'][3])
     if re.search(r'3-days|3-dias|in 3 days|en 3 d' + (r'|10-days|road-trip' if lang == 'en' else ''), key) and 'vl' in E: out += ecard(E['vl'])
-    if re.search(r'phrases|frases' + (r'|packing|spanish-courses|studying-spanish' if lang == 'en' else ''), key) and 'sp' in E: out += ecard(E['sp'])
+    if re.search(r'phrases|frases' + (r'|packing|spanish-courses|studying-spanish' if lang == 'en' else ''), key) and 'sp' in E and not sp1: out += ecard(E['sp'])
     mov1 = lang == 'en' and 'moving-to-spain-checklist' in key and 'mov' in E   # 24.12.2026: в статье про чек-лист первым стоит сам чек-лист
     if mov1: out += ecard(E['mov'])
     if re.search(r'\buk\b|brit|brexit|american|usa|\bus\b|90-180|etias|ees', key) and 'uk' in E:
         out += card(E['uk'], E['uk'][3])
-    if re.search(r'mudan|moving|move-to|primeros|first-steps|\bnie\b|\btie\b|padron|empadron|visa\b|visado|residen|nomad|tramit|paperwork', key) and 'mov' in E and not mov1:
+    if re.search(r'mudan|moving|move-to|primeros|first-steps|\bnie\b|\btie\b|padron|empadron|visa\b|visado|residen|nomad|tramit|paperwork', key) and 'mov' in E and not mov1 and not mov0:
         out += ecard(E['mov'])
     if re.search(r'alquil|rent|piso|flat|home|vivienda|mudan|moving|primeros|first-steps|dog|perro', key):
         out += card(t['ren'], t['ren'][3]) + (elink(E['ren']) if 'ren' in E else '')
@@ -614,7 +619,15 @@ def promo_box(lang, a):
 def promo_top(lang, a):  # 11.12.2026: первая карточка гайда ещё и сразу после первого абзаца
     m = re.search(r'<a href="[^"]*"[^>]*style="display:block;background:#fff.*?</a>', promo_box(lang, a), re.S)
     if not m: return ''
-    return m.group(0).replace('margin:14px 0', 'margin:4px 0 18px').replace('background:#fff;border:1px solid #E3E8EF', 'background:#FFF8DB;border:1px solid #E8D29A', 1)
+    k = m.group(0).replace('margin:14px 0', 'margin:4px 0 18px').replace('background:#fff;border:1px solid #E3E8EF', 'background:#FFF8DB;border:1px solid #E8D29A', 1)
+    o = next((v for u, v in OBRAZEC.items() if u in k), None)   # обложка и страница из самого PDF, чтобы было видно, что покупаешь
+    if o:
+        alt = 'Cover and a sample page from the PDF' if lang == 'en' else 'Portada y una página del PDF'
+        k = k.replace('<span style="display:inline-block;margin-top:10px', f'<img src="/img/pdf/{o}.webp" width="{862}" height="{560}" loading="lazy" alt="{alt}" style="display:block;width:100%;max-width:430px;height:auto;margin-top:12px;border-radius:8px"><span style="display:inline-block;margin-top:10px', 1)
+    return k
+# 31.12.2026: картинки sait/img/pdf (обложка + одна страница), ключ — номер кнопки Stripe
+OBRAZEC = {'4gM8wI6Le4w51x86ym1wY0k': 'en-mov', 'fZu5kw2uY3s18ZA1e21wY0l': 'en-sp', '5kQbIUc5yfaJb7IaOC1wY0m': 'en-vl',
+           'bJe9AMc5y6Ed5No8Gu1wY05': 'en-fal', 'fZu8wI4D6geNcbMg8W1wY04': 'es-fal'}
 
 # 16.12.2026 (решение Евгения, Google): новости EN/ES стоят в топе Google — с каждой новости ссылки на вечные гайды,
 # чтобы их сила переходила на eSIM, компенсации, аэропорты и Фальяс

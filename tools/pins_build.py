@@ -8,13 +8,16 @@
 # Картинка пина: фото (у новости — её фото, у статьи — одно из фото Валенсии по очереди), затемнение,
 # крупный заголовок, внизу kalmykovgroup.com. Готовые картинки не пересоздаются.
 # Запуск: python3 tools/pins_build.py  (робот .github/workflows/pins.yml)
-import html, json, re, hashlib, datetime
+import html, json, re, hashlib, datetime, sys
 from pathlib import Path
 from email.utils import format_datetime
 from zoneinfo import ZoneInfo
 from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageFilter
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / 'tools'))
+import pin_foto            # 31.12.2026: фото из архива по темам
+from pins_data import PINY  # 31.12.2026: пины, написанные руками
 SITE = ROOT / 'sait'
 OUT = SITE / 'pins'
 IMG = OUT / 'img'
@@ -159,7 +162,9 @@ TEMY = [   # первая подошедшая по адресу статьи
     ('rynok', r'cheap|barat|deshev|kupit-teh|odezhd|shopping|emergency|apagon|otklyuch'),
     ('more', r'packing|maleta|veshchey|esim'),
 ]
-def foto(slug, n):
+def foto(slug, n):      # с 31.12.2026: фото подбирает pin_foto, старые списки FOTO/TEMY ниже остаются только для уже вышедших
+    return pin_foto.vybrat(pin_foto.tema(slug), f'{slug}-v{n + 1}', ROOT / 'tools' / 'pin_src')
+def foto_staroe(slug, n):
     th = next((t for t, rx in TEMY if re.search(rx, slug)), None)
     pool = FOTO[th] if th else FOTO['gorod'] + VIEWS
     if re.search(r'valencia|valensiya|city-of-arts|ciudad-artes', slug) and th in (None, 'zhilyo') and not re.search('arts|artes', slug): pool = FOTO['gorod'] + VIEWS[:3]
@@ -211,7 +216,6 @@ def new_pin(slug, title, desc, src, out, n=0):
     import pin_tpl as T
     sp = SPECIAL.get(slug)
     if sp:
-        src = foto(slug, n)
         im = T.route(src, *sp[1:]) if sp[0] == 'route' else T.checklist(src, *sp[1:], center=(.5, .5))
     else:
         h = int(hashlib.md5(f'{slug}{n}'.encode()).hexdigest(), 16)
@@ -249,9 +253,11 @@ def make_pin(title, src, out):
 def utm(board, name):
     return f"&utm_source=pinterest&utm_medium=social&utm_campaign={board}&utm_content={name}"
 
+NOVYE = set()      # что выпущено в этот запуск
 def pin_row(key, it, v, pool, when):
     name = it['slug'] + (f'-v{v + 1}' if v else '')
     out = IMG / key / f"{name}.jpg"
+    if f"{key}/{it['slug']}#{v + 1}" in NOVYE: out.unlink(missing_ok=True)      # картинка осталась от старого вида — рисуем заново
     if not out.exists():
         src = None
         if key == 'news' and not v:
@@ -384,24 +390,64 @@ def zapros_row(z):
             f"<enclosure url=\"{img}\" type=\"image/jpeg\" length=\"{out.stat().st_size}\"/>"
             f"<media:content url=\"{img}\" medium=\"image\" type=\"image/jpeg\" width=\"{W}\" height=\"{H}\"/></item>")
 
+PINY_KOGDA = datetime.datetime(2026, 12, 31, 18, 0, tzinfo=datetime.timezone.utc)
+# где на фото главное по высоте: 0 — верх, 1 — низ
+FOKUS = {'fallas_20260313_130010.jpg': .12, 'fallas_20260313_224200.jpg': .22, 'fallas_20260311_234119.jpg': .15, 'n_cafe2.jpg': .85, 'n_cafe.jpg': .75,
+         'fallas_20260313_230422.jpg': .42, 'fallas_20260319_221651.jpg': .4, 'f_b0.jpg': .4, 'n_naranjo.jpg': .4, 'n_ayunt.jpg': .4}
+def piny_kartinka(z, src):
+    import pin_tpl as T
+    kind, a = z[3], z[5:-1]
+    return {'plan': T.plan, 'big': T.big, 'prices': T.prices, 'check': T.checklist}[kind](src, *a, center=(.5, FOKUS.get(Path(src).name, .5)))
+def cifry_net(z):
+    """Цифры с картинки, которых нет на странице. Цены на сайте обновились — пин со старыми ценами не выходит"""
+    p = SITE / (z[2] + '.html')
+    if not p.exists(): return ['нет страницы']
+    t = re.sub(r'<(script|style).*?</\1>', ' ', p.read_text(encoding='utf-8'), flags=re.S); t = html.unescape(re.sub(r'<[^>]+>', ' ', t))
+    est = set(re.findall(r'\d+(?:[.,]\d+)*', t)) | {str(v) for k, v in {'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5}.items() if re.search(k, t, re.I)}
+    return sorted(set(re.findall(r'\d+(?:[.,]\d+)*', str(z[5:]))) - est)
+def piny_row(z):
+    key, mk, path, kind, src = z[:5]; title, desc = z[5], z[-1]
+    out = IMG / key / f'p-{mk}.jpg'
+    if not out.exists():
+        src = pin_foto.vybrat(src[5:], f'p-{mk}', ROOT / 'tools' / 'pin_src') if src.startswith('тема:') else ROOT / 'tools' / 'pin_src' / src
+        out.parent.mkdir(parents=True, exist_ok=True)
+        piny_kartinka(z, src).save(out, 'JPEG', quality=84, optimize=True)
+    img = f"{BASE}/pins/img/{key}/{out.name}"
+    link = f"{BASE}/{path}?src=pin&v={mk}" + utm(key, f'p-{mk}')
+    return (f"<item><title>{html.escape(title)}</title><link>{html.escape(link)}</link>"
+            f"<guid isPermaLink=\"false\">piny-{mk}</guid><pubDate>{format_datetime(PINY_KOGDA)}</pubDate>"
+            f"<description>{html.escape(desc)}</description>"
+            f"<enclosure url=\"{img}\" type=\"image/jpeg\" length=\"{out.stat().st_size}\"/>"
+            f"<media:content url=\"{img}\" medium=\"image\" type=\"image/jpeg\" width=\"{W}\" height=\"{H}\"/></item>")
+
 # 18.12.2026 (Евгений «да», срочно): потолок — не больше DAY_MAX новых пинов в день на ВЕСЬ аккаунт.
 # Раньше выходило около 75 в день, новому аккаунту это грозит блокировкой домена за спам.
 #   — что и когда вышло, хранит sait/pins/queue.json (ключ «лента/имя картинки»)
 #   — на одну и ту же страницу не чаще раза в URL_GAP дней
 #   — в ленте лежит только вышедшее за KEEP дней, чтобы Pinterest не делал старое повторно
 # Поменять темп — DAY_MAX и SLOTS.
-DAY_MAX = 5
+# 31.12.2026 (Евгений «да» 18:13): было 5, стало 3 в день, каждый день, вдолгую. Суд в конце июня 2027
+DAY_MAX = 3
 # 24.12.2026 (Евгений «да» 23:20, после совещания с GPT и Muse): места дня раздаются по темам.
 # 2 поездки и Фальяс, 1 чек-листы и наши PDF, 1 испанский и школы, 1 документы на испанском. Русских пинов больше нет:
 # русских подписчиков в Pinterest мало, а язык сбивает алгоритм. Лента rss-ru.xml остаётся, новое в неё не идёт.
 # Место = (лента, что искать в адресе страницы); None — любая страница ленты
+# 31.12.2026: 1) Фальяс (после праздника — поездки), 2) Валенсия и что взять с собой, 3) по дням недели: переезд, цены, фразы, документы на испанском
 R = re.compile
-SLOTS = [('en', None),
-         ('en', R(r'moving-to-spain-checklist|packing|valencia-in-3-days|phrases|/en/$')),
-         ('fallas', None),
-         ('en', R(r'spanish-(?!phrases|citiz)|learn-spanish|studying-spanish|summer-camp|student-visa')),
-         ('es', R(r'/(?:arraigo|nacional|homolog|canje|examen-ccse|nie-|empadron|protec|visado|mudarse|que-llevar|primeros|como-va-lo-mio)|/es/$'))]
-SPARE = [('en', None), ('es', None), ('fallas', None)]      # кто берёт место, если по теме дать нечего
+POEZD = R(r'valencia-in|itinerary|road-trip|packing|albufera|city-of-arts|day-trips|ferry')
+PEREEZD = R(r'moving-to-spain-checklist|cost-of-living|spanish-phrases')
+DOKUM = R(r'/(?:arraigo|nacional|homolog|canje|examen-|nie-|empadron|visado|mudarse|que-llevar|como-va-lo-mio|valencia-en|precios|cursos-de)|/es/$')
+SHKOLY = R(r'spanish-(?!phrases|citiz|flat)|learn-spanish|studying-spanish|summer-camp|student-visa')
+TRETIY = [PEREEZD, DOKUM, PEREEZD, SHKOLY, DOKUM, PEREEZD, DOKUM]      # пн … вс
+FALLAS_DO = datetime.date(2027, 3, 17)
+def slots(den):
+    t = TRETIY[den.weekday()]
+    return [('fallas', None) if den <= FALLAS_DO else ('en', POEZD), ('en', POEZD), ('es' if t is DOKUM else 'en', t)]
+SPARE = [('en', PEREEZD), ('en', POEZD), ('es', DOKUM), ('fallas', None), ('en', None), ('es', None)]      # кто берёт место, если по теме дать нечего
+# что вообще пиним: темы, которые ищут в Pinterest и под которые есть товар. Барселона и Мадрид отдельно — нет, своих фото оттуда нет
+MOZHNO = {'en': R(POEZD.pattern + '|' + PEREEZD.pattern + '|' + SHKOLY.pattern + r'|dele-a2|ccse|degree-|nie-|empadron|renting-apartment|student|/en/$'),
+          'es': R(DOKUM.pattern + r'|dele-a2|ciudad-artes|albufera|campamento|3-dias')}
+CHUZHIE = R(r'barcelona|madrid|sevill?|alicante')
 URL_GAP = 7
 # 24.12.2026: было 3 дня. Pinterest читает ленту раз в сутки и часть пинов на той же доске делал заново (2–3 раза).
 # 30 часов хватает на одно чтение, повтору взяться неоткуда
@@ -425,7 +471,7 @@ SEASON_END = datetime.datetime(2027, 1, 4, tzinfo=datetime.timezone.utc)
 TOPICS = {
     'spanish':  ('en', 'Learn Spanish in Spain', re.compile(r'spanish-(course|summer|school|lesson|phrases)|learn-spanish|studying-spanish')),
     'routes':   ('en', 'Spain Itineraries and Road Trips', re.compile(r'10-days|road-trip|-train|car-rental|ferry|packing')),
-    'moving':   ('en', 'Moving to Spain Checklist', re.compile(r'moving|-visa|renting|apartment|landlord|mortgage|buying-a-home|nie-|arraigo|empadron|degree-|ccse|citizenship|90-180|driving-in|health|-bank')),
+    'moving':   ('en', 'Moving to Spain Checklist', re.compile(r'moving|cost-of-living|-visa|renting|apartment|landlord|mortgage|buying-a-home|nie-|arraigo|empadron|degree-|ccse|citizenship|90-180|driving-in|health|-bank')),
     'valencia': ('en', 'Valencia Travel Guide', re.compile(r'valencia|albufera')),
     'vervlc':   ('es', 'Qué ver en Valencia', re.compile(r'valencia|albufera')),
 }
@@ -437,7 +483,7 @@ def topic_of(key, slug, only_on=True):
             return t if (t in TOPICS_ON or not only_on) else None
     return None
 
-def candidates(now):
+def candidates(now, vyshlo=()):
     """Всё, что уже могло бы выйти: {лента: [dict(id, url, when, v, row)]}; картинка рисуется только при вызове row()."""
     pool = photo_pool()
     cand = {k: [] for k in [*FEEDS, 'fallas']}
@@ -453,14 +499,15 @@ def candidates(now):
             it['slug'] = p.stem
             items.append(it)
         items.sort(key=lambda x: x['date'], reverse=True)
-        for it in PRODUCTS.get(key, []) + items[:LIMIT]:
+        if key in ('ru', 'news'): items = items[:LIMIT]
+        for it in PRODUCTS.get(key, []) + items:
             dt = to_dt(it['date'])
             for v in range(VARIANTS if key != 'news' else 1):
                 when = dt + datetime.timedelta(days=STEP * v)
                 if v and now < when: continue
                 cand[key].append(dict(id=f"{key}/{it['slug']}#{v + 1}", url=it['url'], when=when, v=v,
                                       row=lambda key=key, it=it, v=v, when=when: pin_row(key, it, v, pool, when)))
-            if key != 'news' and FALLAS.search(it['slug'] + ' ' + it['title']):
+            if key not in ('news', 'ru') and FALLAS.search(it['slug'] + ' ' + it['title']):
                 def frow(key=key, it=it, dt=dt):
                     r = pin_row(key, it, 0, pool, dt)
                     return r and r.replace('</guid>', '-fallas</guid>')
@@ -470,6 +517,9 @@ def candidates(now):
         if now < when: continue
         cand['fallas'].append(dict(id=f'fallas/extra-{i + 1}', url=f'{BASE}/{path}', when=when, v=0,
                                    row=lambda i=i: fallas_extra_row(i)))
+    for i, z in enumerate(PINY):      # написанные руками идут первыми, внутри темы по порядку списка
+        if f'piny/{z[1]}' not in vyshlo and cifry_net(z): print('::warning::пин', z[1], 'пропущен, на странице другие цифры'); continue
+        cand[z[0]].append(dict(id=f'piny/{z[1]}', url=f'{BASE}/{z[2]}', when=PINY_KOGDA, v=0, first=1000 - i, row=lambda z=z: piny_row(z)))
     for z in ZAPROS:
         if now >= ZAPROS_KOGDA:
             cand[z[0]].append(dict(id=f'zapros/{z[1]}', url=f'{BASE}/{z[2]}', when=ZAPROS_KOGDA, v=0, first=1, row=lambda z=z: zapros_row(z)))
@@ -492,6 +542,7 @@ def release(cand, q, now):
         for c in cand[key]:
             if c['id'] in out or (rx and not rx.search(c['url'])): continue
             if key == 'news' and now - c['when'] > datetime.timedelta(days=NEWS_FRESH): continue
+            if key in MOZHNO and not c.get('first') and (CHUZHIE.search(c['url']) or not MOZHNO[key].search(c['url'])): continue
             t = last.get(c['url'])
             if t and now - datetime.datetime.fromisoformat(t) < datetime.timedelta(days=URL_GAP): continue
             rank = (c.get('first', 0), poezdka(key, c['url']), c['v'] == 0, c['when'])   # сначала поездки (EN), потом новые статьи, потом новые картинки старых
@@ -499,7 +550,7 @@ def release(cand, q, now):
         return best and best[1]
 
     n = 0
-    for slot in SLOTS[DAY_MAX - left:] if left > 0 else []:
+    for slot in slots(today)[DAY_MAX - left:] if left > 0 else []:
         for s in [slot] + [k for k in SPARE if k != slot]:
             c = pick(s)
             if not c: continue
@@ -507,22 +558,22 @@ def release(cand, q, now):
             out[c['id']] = {'t': t, 'url': c['url']}
             last[c['url']] = t
             n += 1
-            print('вышел', c['id'])
+            print('вышел', c['id']); NOVYE.add(c['id'])
             break
     return n
 
 def build(now=None):
     OUT.mkdir(exist_ok=True)
     now = now or datetime.datetime.now(datetime.timezone.utc)
-    cand = candidates(now)
-    if QUEUE.exists():
-        q = json.loads(QUEUE.read_text(encoding='utf-8'))
-    else:   # первый запуск: всё, что уже было в лентах, считаем вышедшим раньше; сегодняшний день полон
+    q = json.loads(QUEUE.read_text(encoding='utf-8')) if QUEUE.exists() else None
+    cand = candidates(now, (q or {}).get('out', ()))
+    if q is None:   # первый запуск: всё, что уже было в лентах, считаем вышедшим раньше; сегодняшний день полон
         q = {'full_day': now.astimezone(MADRID).date().isoformat(), 'out': {}}
         for lst in cand.values():
             for c in lst:
                 t = min(c['when'], now).isoformat(timespec='seconds')
                 q['out'][c['id']] = {'t': t, 'url': c['url'], 'old': 1}
+    pin_foto.USED = q.setdefault('foto', {}); NOVYE.clear()
     release(cand, q, now)
     QUEUE.write_text(json.dumps(q, ensure_ascii=False, indent=0), encoding='utf-8')
     heads = {**{k: (t, l) for k, (_, t, l) in FEEDS.items()}, 'fallas': ('Fallas 2027 Valencia — Kalmykov Group', 'en')}
@@ -540,6 +591,7 @@ def build(now=None):
                f'<language>{lang}</language>' + ''.join(rows) + '</channel></rss>\n')
         (OUT / f'rss-{key}.xml').write_text(xml, encoding='utf-8')
         print(key, len(rows))
+    QUEUE.write_text(json.dumps(q, ensure_ascii=False, indent=0), encoding='utf-8')      # какие фото уже взяты
 
 if __name__ == '__main__':
     build()

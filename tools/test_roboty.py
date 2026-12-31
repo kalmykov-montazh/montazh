@@ -519,6 +519,37 @@ exec(_po[_po.index('def na_pauze('):_po.index('def run_jobs()')], _pn)
 for _pj, _pw in (({'note': 'ПАУЗА 20.11 19:20: ждём решения'}, True), ({'note': 'СНЯТО 31.12'}, True), ({'pause': True}, True), ({}, False), ({'note': None}, False), ({'note': 'обычная заметка'}, False)):
     if _pn['na_pauze'](_pj) is not _pw: bad.append(f'робот Facebook: пауза понята неверно: {_pj}')
 if _po.count('if na_pauze(j):') != 1: bad.append('робот Facebook: пауза заданий не проверяется')
+# 31.12.2026: пины Pinterest. Цифры на картинке обязаны стоять на странице, фото — быть на месте, 3 в день, без русских,
+# запретные теги (сын, лица, «не публиковать») не проходят, новое описанное фото подхватывается само
+def _piny():
+    import importlib, datetime as D, html as Hh, os as O, tempfile, json as J
+    sys.path.insert(0, str(ROOT / 'tools'))
+    PB, PF, PD = (importlib.import_module(x) for x in ('pins_build', 'pin_foto', 'pins_data'))
+    if not PB.cifry_net((*PD.PINY[0][:5], 'Fallas 98765')): bad.append('пины: чужая цифра не замечена')
+    if len({z[1] for z in PD.PINY}) != len(PD.PINY): bad.append('пины: повторилась метка в pins_data.py')
+    for z in PD.PINY:
+        net = PB.cifry_net(z)      # страницы с ценами обновляет робот раз в месяц: там старый пин просто не выйдет
+        if net and not re.search('cost-of-living|precios', z[2]): bad.append(f'пин {z[1]}: на странице {z[2]} нет: {net}')
+        if not z[4].startswith('тема:') and not (ROOT / 'tools/pin_src' / z[4]).exists(): bad.append(f'пин {z[1]}: нет фото {z[4]}')
+    for t, (_, _, zap) in PF.TEMY.items():
+        for x in zap:
+            if not (ROOT / 'tools/pin_src' / x).exists(): bad.append(f'пины: нет запасного фото {x}')
+    for teg in ('Максим', 'лицо человека', 'не публиковать', 'дети', 'номера машин', 'люди'):
+        if PF.goditsya(['площадь', 'валенсия', 'день', teg], 'gorod'): bad.append(f'пины: фото с тегом «{teg}» проходит')
+    if PB.DAY_MAX != 3 or any(len(PB.slots(D.date(2027, 1, 4) + D.timedelta(days=i))) != 3 for i in range(100)): bad.append('пины: мест в дне не 3')
+    now = D.datetime(2027, 1, 15, tzinfo=D.timezone.utc); c = PB.candidates(now)
+    if any('/polezno/' in x['url'] or '/novosti/' in x['url'] for x in c['fallas'] + c['en'] + c['es']): bad.append('пины: русская страница попала в очередь')
+    q = {'out': {}}
+    if PB.release(c, q, now) != 3 or PB.release(c, q, now): bad.append('пины: за день выходит не 3')
+    d = tempfile.mkdtemp(); star = (dict(O.environ), dict(PF._kesh))
+    try:
+        J.dump({'20270101_120000.jpg': ['море', 'день'], '20270101_120001.jpg': ['море', 'Максим']}, open(d + '/t.json', 'w'))
+        open(d + '/f.txt', 'w').write('20270101_120000.jpg\n20270101_120001.jpg\n20270101_120002.jpg\n')
+        O.environ.update(FOTO_SPISOK=d + '/f.txt', FOTO_TEMY=d + '/t.json'); PF._kesh.clear()
+        if PF.kandidaty('more', 'x') != ['20270101_120000.jpg']: bad.append('пины: новое описанное фото не подхватилось или взято фото без описания')
+    finally: O.environ.clear(); O.environ.update(star[0]); PF._kesh.clear(); PF._kesh.update(star[1])
+try: _piny()
+except ImportError as _pe: print('пины: проверка пропущена,', _pe)
 print('файлов проверено:', len(files))
 print('НАЙДЕНО %d:\n%s' % (len(bad), '\n'.join(bad)) if bad else 'РОБОТЫ В ПОРЯДКЕ')
 sys.exit(1 if bad else 0)
