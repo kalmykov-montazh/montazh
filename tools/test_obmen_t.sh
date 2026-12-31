@@ -36,4 +36,6 @@ ok "ответ без tp.media (кэша нет): всё равно 15 запр�
 rm -f "$T/s/_data/"*; : > "$T/m/log"; get 's=tiqets&c=a8zFSilw&l=ru' >/dev/null; get 's=tiqets&c=a8zFSilw' >/dev/null; get 's=airalo&c=hpwIoKAX' >/dev/null; get 's=airalo&c=hpwIoKAX&l=ru' >/dev/null
 ok "язык страницы партнёра: tiqets всегда ru, airalo uk и ru" "$(tr '\n' ' ' < "$T/m/log")" "/tiqets/PzFHbXTy /tiqets/PzFHbXTy /airalo/NmyLtxze /airalo/PgwbtcYW "
 ok "мусор в адресе: 404" "$(get 's=a.b/c&c=1' | cut -c1-3)$(get 's[]=a&c=1' | cut -c1-3)" "404404"
+# 31.12.2026: DiscoverCars всегда на русском (украинского нет). Чуть не вышла ссылка /ruru на главной
+ok "DiscoverCars на главной, поездках, авто: только /ru" "$(cat obmen-site/v4/main.php obmen-site/v4/poyizdky.php obmen-site/v4/orenda-avto.php | grep -oE "discovercars\.com/[^?]{0,6}" | grep -vcE "/ru($|/?')" )" 0
 exit $rc
