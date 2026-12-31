@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-31T19:13Z",
+ "obnovleno": "2026-12-31T19:33Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 12 свежих",
-  "RTVE: 0 подходящих из 54 свежих",
-  "El País: 0 подходящих из 3 свежих",
-  "El Mundo: 2 подходящих из 5 свежих",
-  "20minutos: 0 подходящих из 6 свежих",
+  "EFE: 2 подходящих из 9 свежих",
+  "RTVE: 1 подходящих из 80 свежих",
+  "El País: 0 подходящих из 4 свежих",
+  "El Mundo: 2 подходящих из 3 свежих",
+  "20minutos: 0 подходящих из 4 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -36,76 +36,6 @@
      "zagolovok": "Los nacionalistas torpedean la ronda de Feijóo tras el cambio de 'veto' para la investidura: de Vox a Bildu",
      "ssylka": "https://www.elmundo.es/espana/2026/12/31/6b369581fc6c83935a8b45d4.html",
      "vremya": "2026-12-31T18:09Z"
-    }
-   ]
-  },
-  {
-   "tema": "2027 arranca con lluvia, nieve y viento en el norte y poco nuboso en el resto de España - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "EFE"
-   ],
-   "pervoe": "2026-12-31T13:22Z",
-   "poslednee": "2026-12-31T17:07Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yMVRmd3BrZUpQdUNFZkdZMjhTR1llZTZpTXF3N1pENnNocDdqN09UZUFHcWZJMmotZXV4RktDc2pPQ1N1eUl2blZQQmlsVlZneTZVVGI4OGxaZnBVTkJSUEItd21iTm9teWQzQS12Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3WUVRN3l2OTJzM18xbzRVSDZmb0hnSmVFdUdfd3lHWlp2RUdMc2dIcVVOd3l1YnZvaldUNW9xLUl3dW1jdFMtOW1mNkVfZkpKYzhnR2MtM3YzM09JdzVYbFlrbGliUlZPS0lWRg?oc=5",
-    "https://www.20minutos.es/pais-vasco/pradales-pide-confianza-su-mensaje-ano-nuevo-promete-resultados-vivienda-seguridad-2027_7079511_0.html",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DS2ZyQlVReV81UUE0TW92RzcydmMwdXJfZEVaejFEVUQwSEZRTVFHeXpmNkpJYllxSjlKYkZRcDgzdWZkNUhfUWVkUWJaUFlFUFRfOFdkdWJ4Wl8xM2RfY24xV3BiRVFKOU9VWXdGUmZXaUtsc0ZqWVd3?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El lehendakari pide confianza y promete un 2027 de resultados en vivienda y seguridad - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yMVRmd3BrZUpQdUNFZkdZMjhTR1llZTZpTXF3N1pENnNocDdqN09UZUFHcWZJMmotZXV4RktDc2pPQ1N1eUl2blZQQmlsVlZneTZVVGI4OGxaZnBVTkJSUEItd21iTm9teWQzQS12Zw?oc=5",
-     "vremya": "2026-12-31T13:22Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "El lehendakari promete en su mensaje un 2027 de resultados en vivienda y seguridad - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3WUVRN3l2OTJzM18xbzRVSDZmb0hnSmVFdUdfd3lHWlp2RUdMc2dIcVVOd3l1YnZvaldUNW9xLUl3dW1jdFMtOW1mNkVfZkpKYzhnR2MtM3YzM09JdzVYbFlrbGliUlZPS0lWRg?oc=5",
-     "vremya": "2026-12-31T13:25Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Pradales pide confianza en su mensaje de Año Nuevo y promete resultados en vivienda y en seguridad",
-     "ssylka": "https://www.20minutos.es/pais-vasco/pradales-pide-confianza-su-mensaje-ano-nuevo-promete-resultados-vivienda-seguridad-2027_7079511_0.html",
-     "vremya": "2026-12-31T13:36Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "2027 arranca con lluvia, nieve y viento en el norte y poco nuboso en el resto de España - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DS2ZyQlVReV81UUE0TW92RzcydmMwdXJfZEVaejFEVUQwSEZRTVFHeXpmNkpJYllxSjlKYkZRcDgzdWZkNUhfUWVkUWJaUFlFUFRfOFdkdWJ4Wl8xM2RfY24xV3BiRVFKOU9VWXdGUmZXaUtsc0ZqWVd3?oc=5",
-     "vremya": "2026-12-31T17:07Z"
-    }
-   ]
-  },
-  {
-   "tema": "Pérez Llorca afirma en su discurso de Año Nuevo que pedirá al próximo Gobierno \"agua e infraestructuras\"",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "EFE"
-   ],
-   "pervoe": "2026-12-31T13:24Z",
-   "poslednee": "2026-12-31T14:56Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOUtIM3VQaXoxbDlVc3V4dDhBZlFQOTZRaGVyQ012RXJCbnE2R3RuMnhBaDJXUWtVeHVvOFQzMWtXdG16TUxxM1ZOUWNIRWpscGRIUEVOUHhFamMwVW9paGw2R3k4eVYwcVFCdGhKWTYyc3Jrc2k2cVl4eGpZZEE1MXdXYzgwR01zNUNTcmxsVEZYX0FOSUpOd0dMSlRaOVRPZ3VKakVpdTBIX0tsRWlIOHhjWjVoeE9nZXlyMHlYeE9LczNkRVpyZmtPTy1tbGljS0FB?oc=5",
-    "https://www.20minutos.es/comunidad-valenciana/perez-llorca-afirma-su-discurso-ano-nuevo-que-exigira-proximo-gobierno-agua-financiacion-infraestructuras_7079540_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Pérez Llorca seguirá reivindicado agua, financiación e infraestructuras al nuevo Gobierno - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOUtIM3VQaXoxbDlVc3V4dDhBZlFQOTZRaGVyQ012RXJCbnE2R3RuMnhBaDJXUWtVeHVvOFQzMWtXdG16TUxxM1ZOUWNIRWpscGRIUEVOUHhFamMwVW9paGw2R3k4eVYwcVFCdGhKWTYyc3Jrc2k2cVl4eGpZZEE1MXdXYzgwR01zNUNTcmxsVEZYX0FOSUpOd0dMSlRaOVRPZ3VKakVpdTBIX0tsRWlIOHhjWjVoeE9nZXlyMHlYeE9LczNkRVpyZmtPTy1tbGljS0FB?oc=5",
-     "vremya": "2026-12-31T13:24Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Pérez Llorca afirma en su discurso de Año Nuevo que pedirá al próximo Gobierno \"agua e infraestructuras\"",
-     "ssylka": "https://www.20minutos.es/comunidad-valenciana/perez-llorca-afirma-su-discurso-ano-nuevo-que-exigira-proximo-gobierno-agua-financiacion-infraestructuras_7079540_0.html",
-     "vremya": "2026-12-31T14:56Z"
     }
    ]
   },
@@ -166,6 +96,26 @@
      "zagolovok": "El PSOE azuza al PNV y Coalición Canaria contra el nuevo Gobierno por el \"desprecio absoluto\" y la \"falta de respeto\" del PP",
      "ssylka": "https://www.elmundo.es/espana/2026/12/31/6b3697d7e85ece6c1b8b456f.html",
      "vremya": "2026-12-31T18:06Z"
+    }
+   ]
+  },
+  {
+   "tema": "2027 arranca con lluvia, nieve y viento en el norte y poco nuboso en el resto de España - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-31T17:07Z",
+   "poslednee": "2026-12-31T17:07Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DS2ZyQlVReV81UUE0TW92RzcydmMwdXJfZEVaejFEVUQwSEZRTVFHeXpmNkpJYllxSjlKYkZRcDgzdWZkNUhfUWVkUWJaUFlFUFRfOFdkdWJ4Wl8xM2RfY24xV3BiRVFKOU9VWXdGUmZXaUtsc0ZqWVd3?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "2027 arranca con lluvia, nieve y viento en el norte y poco nuboso en el resto de España - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DS2ZyQlVReV81UUE0TW92RzcydmMwdXJfZEVaejFEVUQwSEZRTVFHeXpmNkpJYllxSjlKYkZRcDgzdWZkNUhfUWVkUWJaUFlFUFRfOFdkdWJ4Wl8xM2RfY24xV3BiRVFKOU9VWXdGUmZXaUtsc0ZqWVd3?oc=5",
+     "vremya": "2026-12-31T17:07Z"
     }
    ]
   },
@@ -244,6 +194,26 @@
    ]
   },
   {
+   "tema": "Pérez Llorca afirma en su discurso de Año Nuevo que pedirá al próximo Gobierno \"agua e infraestructuras\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-31T14:56Z",
+   "poslednee": "2026-12-31T14:56Z",
+   "ssylki": [
+    "https://www.20minutos.es/comunidad-valenciana/perez-llorca-afirma-su-discurso-ano-nuevo-que-exigira-proximo-gobierno-agua-financiacion-infraestructuras_7079540_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Pérez Llorca afirma en su discurso de Año Nuevo que pedirá al próximo Gobierno \"agua e infraestructuras\"",
+     "ssylka": "https://www.20minutos.es/comunidad-valenciana/perez-llorca-afirma-su-discurso-ano-nuevo-que-exigira-proximo-gobierno-agua-financiacion-infraestructuras_7079540_0.html",
+     "vremya": "2026-12-31T14:56Z"
+    }
+   ]
+  },
+  {
    "tema": "Seis menores intoxicados por la mala combustión de una caldera de butano en una vivienda en Ciudad Real",
    "izdaniy": 1,
    "izdaniya": [
@@ -300,6 +270,26 @@
      "zagolovok": "De las transparencias a los flecos: las tendencias que te ayudarán a brillar en Fin de Año",
      "ssylka": "https://www.20minutos.es/mujer/moda/los-flecos-las-transparencias-las-tendencias-que-te-ayudaran-brillar-fin-ano_7077904_0.html",
      "vremya": "2026-12-31T13:41Z"
+    }
+   ]
+  },
+  {
+   "tema": "Pradales pide confianza en su mensaje de Año Nuevo y promete resultados en vivienda y en seguridad",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-31T13:36Z",
+   "poslednee": "2026-12-31T13:36Z",
+   "ssylki": [
+    "https://www.20minutos.es/pais-vasco/pradales-pide-confianza-su-mensaje-ano-nuevo-promete-resultados-vivienda-seguridad-2027_7079511_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Pradales pide confianza en su mensaje de Año Nuevo y promete resultados en vivienda y en seguridad",
+     "ssylka": "https://www.20minutos.es/pais-vasco/pradales-pide-confianza-su-mensaje-ano-nuevo-promete-resultados-vivienda-seguridad-2027_7079511_0.html",
+     "vremya": "2026-12-31T13:36Z"
     }
    ]
   }
