@@ -1,14 +1,14 @@
 {
- "obnovleno": "2026-12-31T14:29Z",
+ "obnovleno": "2026-12-31T14:49Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 21 свежих",
-  "RTVE: 1 подходящих из 68 свежих",
-  "El País: 2 подходящих из 11 свежих",
+  "EFE: 4 подходящих из 18 свежих",
+  "RTVE: 2 подходящих из 74 свежих",
+  "El País: 2 подходящих из 6 свежих",
   "El Mundo: 1 подходящих из 7 свежих",
-  "20minutos: 1 подходящих из 11 свежих",
+  "20minutos: 1 подходящих из 13 свежих",
   "Europa Press: 0 подходящих из 2 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
@@ -75,44 +75,22 @@
    ]
   },
   {
-   "tema": "Feijóo abrirá una ronda de contactos el 7 de enero con todos los grupos para buscar \"puntos de encuentro\" antes de su investidura",
-   "izdaniy": 2,
+   "tema": "Un autónomo de 67 años pide la jubilación con deudas con la Seguridad Social: tiene 30 días para pagarlas o no cobrará la pensión desde el primer día",
+   "izdaniy": 1,
    "izdaniya": [
-    "20minutos",
-    "Europa Press"
+    "Expansión"
    ],
-   "pervoe": "2026-12-31T08:37Z",
-   "poslednee": "2026-12-31T08:40Z",
+   "pervoe": "2026-12-31T14:27Z",
+   "poslednee": "2026-12-31T14:27Z",
    "ssylki": [
-    "https://www.europapress.es/nacional/noticia-feijoo-iniciara-ronda-contactos-grupos-parlamentarios-cara-investidura-enero-20261231093701.html",
-    "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
-    "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
-    "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html"
+    "https://www.expansion.com/economia/2026/12/31/autonomo-67-anos-pide-jubilacion-deudas-seguridad-social-30-dias-pagarlas-cobrara-pension-primer-dia.html"
    ],
    "zametki": [
     {
-     "izd": "Europa Press",
-     "zagolovok": "Feijóo iniciará la ronda de contactos con los grupos parlamentarios de cara a la investidura el 7 de enero",
-     "ssylka": "https://www.europapress.es/nacional/noticia-feijoo-iniciara-ronda-contactos-grupos-parlamentarios-cara-investidura-enero-20261231093701.html",
-     "vremya": "2026-12-31T08:37Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Feijóo abrirá el jueves 7 de enero una ronda de contactos con todos los grupos para su investidura y dejará fuera a Bildu",
-     "ssylka": "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
-     "vremya": "2026-12-31T08:40Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Feijóo abre el 7 de enero una ronda de contactos con todos los grupos para buscar \"puntos de encuentro\" antes de su investidura",
-     "ssylka": "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
-     "vremya": "2026-12-31T08:40Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Feijóo abrirá una ronda de contactos el 7 de enero con todos los grupos para buscar \"puntos de encuentro\" antes de su investidura",
-     "ssylka": "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
-     "vremya": "2026-12-31T08:40Z"
+     "izd": "Expansión",
+     "zagolovok": "Un autónomo de 67 años pide la jubilación con deudas con la Seguridad Social: tiene 30 días para pagarlas o no cobrará la pensión desde el primer día",
+     "ssylka": "https://www.expansion.com/economia/2026/12/31/autonomo-67-anos-pide-jubilacion-deudas-seguridad-social-30-dias-pagarlas-cobrara-pension-primer-dia.html",
+     "vremya": "2026-12-31T14:27Z"
     }
    ]
   },
@@ -329,19 +307,12 @@
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-31T08:35Z",
+   "pervoe": "2026-12-31T11:54Z",
    "poslednee": "2026-12-31T11:54Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xYms3eXBDWVpqN1E0THowcGllSWNxLXFmUm1KZ1RtSDFoYy1qSTEyNkhKQzFfY2hmZktITmJYb1RkWkdQLTdERmhCUDhXYlJ3UlZackRVSEJIaUUzUklxVmVxYkpOTUdEOEdQcS10eVRlMUhfRXVjVA?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xYms3eXBDWVpqN1E0THowcGllSWNxLXFmUm1KZ1RtSDFoYy1qSTEyNkhKQzFfY2hmZktITmJYb1RkWkdQLTdERmhCUDhXYlJ3UlZackRVSEJIaUUzUklxVmVxYkpOTUdEOEdQcS10eVRlMUhfRXVjVA?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Aumenta a 19 el número de muertos por ataques ucranianos en la región rusa de Kursk - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xYms3eXBDWVpqN1E0THowcGllSWNxLXFmUm1KZ1RtSDFoYy1qSTEyNkhKQzFfY2hmZktITmJYb1RkWkdQLTdERmhCUDhXYlJ3UlZackRVSEJIaUUzUklxVmVxYkpOTUdEOEdQcS10eVRlMUhfRXVjVA?oc=5",
-     "vremya": "2026-12-31T08:35Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "Declaran jornada de duelo en Kursk tras ascender a 21 los muertos por los ataques ucranianos - EFE - Agencia de noticias",
