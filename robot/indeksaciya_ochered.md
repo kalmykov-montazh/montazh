@@ -126,7 +126,7 @@
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/sezd-so-semnoy-kvartiry-ranshe-sroka | 25.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/kak-proverit-hozyaina-kvartiry-v-ispanii | 24.12 запрошено
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/shkola-ispanskogo-gde-govoryat-po-russki | 26.12 уже в индексе
-2026-12-22 | https://kalmykovgroup.com/polezno/ispaniya-za-10-dney-marshrut | 
+2026-12-22 | https://kalmykovgroup.com/polezno/ispaniya-za-10-dney-marshrut | 31.12 уже в индексе
 2026-12-23 | https://kalmykovgroup.com/polezno/ua/chto-vzyat-v-ispaniyu-spisok-veshchey | 25.12 уже в индексе
 2026-12-23 | https://kalmykovgroup.com/es/guias/que-llevar-en-la-maleta-viaje-a-espana | 25.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/skolko-deneg-nuzhno-chtoby-zaehat-v-kvartiru-valensiya | 24.12 уже в индексе
@@ -187,7 +187,7 @@
 2026-12-29 | https://kalmykovgroup.com/en/guides/damp-and-mould-in-spanish-flat-winter | 30.12 уже в индексе
 2026-12-22 | https://obmen-gagarina.site/korysne/poyizdka-do-krakova-z-kharkova | 24.12 запрошено
 2026-12-29 | https://kalmykovgroup.com/es/guias/humedad-y-moho-en-casa-en-invierno-que-hacer | 30.12 уже в индексе
-2026-12-30 | https://kalmykovgroup.com/en/guides/arraigo-refused-spain-reasons-deadlines | 
+2026-12-30 | https://kalmykovgroup.com/en/guides/arraigo-refused-spain-reasons-deadlines | 31.12 уже в индексе
 2026-12-14 | https://obmen-gagarina.site/korysne/poyizdka-do-budapeshta-z-kharkova | 
 2026-12-20 | https://obmen-gagarina.site/korysne/poyizdka-do-rymu-z-kharkova | 25.12 запрошено
 2026-12-24 | https://kalmykovgroup.com/nl/boottocht-albufera-valencia | 24.12 уже в индексе
