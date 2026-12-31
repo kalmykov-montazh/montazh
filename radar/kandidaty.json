@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-31T17:51Z",
+ "obnovleno": "2026-12-31T18:12Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 1 подходящих из 12 свежих",
-  "RTVE: 2 подходящих из 63 свежих",
-  "El País: 0 подходящих из 4 свежих",
-  "El Mundo: 0 подходящих из 7 свежих",
-  "20minutos: 0 подходящих из 10 свежих",
+  "RTVE: 1 подходящих из 53 свежих",
+  "El País: 0 подходящих из 5 свежих",
+  "El Mundo: 2 подходящих из 10 свежих",
+  "20minutos: 0 подходящих из 9 свежих",
   "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -44,6 +44,34 @@
      "zagolovok": "Pérez Llorca afirma en su discurso de Año Nuevo que pedirá al próximo Gobierno \"agua e infraestructuras\"",
      "ssylka": "https://www.20minutos.es/comunidad-valenciana/perez-llorca-afirma-su-discurso-ano-nuevo-que-exigira-proximo-gobierno-agua-financiacion-infraestructuras_7079540_0.html",
      "vremya": "2026-12-31T14:56Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los nacionalistas torpedean la ronda de Feijóo tras el cambio de 'veto' para la investidura: de Vox a Bildu",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-31T15:42Z",
+   "poslednee": "2026-12-31T18:09Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/frente-amplio-decidira-su-proxima-reunion-si-acude-ronda-contactos-que-plantea-feijoo-antes-su-investidura_7079550_0.html",
+    "https://www.elmundo.es/espana/2026/12/31/6b369581fc6c83935a8b45d4.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Frente Amplio decidirá en su próxima reunión si acude a la ronda de contactos que plantea Feijóo antes de su investidura",
+     "ssylka": "https://www.20minutos.es/nacional/frente-amplio-decidira-su-proxima-reunion-si-acude-ronda-contactos-que-plantea-feijoo-antes-su-investidura_7079550_0.html",
+     "vremya": "2026-12-31T15:42Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Los nacionalistas torpedean la ronda de Feijóo tras el cambio de 'veto' para la investidura: de Vox a Bildu",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/31/6b369581fc6c83935a8b45d4.html",
+     "vremya": "2026-12-31T18:09Z"
     }
    ]
   },
@@ -90,6 +118,26 @@
    ]
   },
   {
+   "tema": "El PSOE azuza al PNV y Coalición Canaria contra el nuevo Gobierno por el \"desprecio absoluto\" y la \"falta de respeto\" del PP",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-31T18:06Z",
+   "poslednee": "2026-12-31T18:06Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/31/6b3697d7e85ece6c1b8b456f.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El PSOE azuza al PNV y Coalición Canaria contra el nuevo Gobierno por el \"desprecio absoluto\" y la \"falta de respeto\" del PP",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/31/6b3697d7e85ece6c1b8b456f.html",
+     "vremya": "2026-12-31T18:06Z"
+    }
+   ]
+  },
+  {
    "tema": "El futuro cambio de Gobierno en España marca los discursos de los presidentes autonómicos de fin de año - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
@@ -122,20 +170,13 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-31T12:08Z",
+   "pervoe": "2026-12-31T14:01Z",
    "poslednee": "2026-12-31T15:58Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFV2WEFzcnBpRE1HemVyWFFSa3dFeFVFR2s1ZENzVmZEZHFQV0toY1BOUEl0NFMtVE9CanlCbmNtYzR6NWRjY3h6Y0duX09zdkZRb1VVTlZxYWVfb0I0UVdVMElmLVhvSUNjVldDMnprMEw2OEVUQ2tlSUpxM3FtOF9NNExLeGltQ0Z5MVZYSVNMbWZGTktkS2pvQU1IY2RsRnBEeTAwRWdLMVQtQm1J?oc=5",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTHVBUW9XRWR5QlZhbU1YUHFBMFNNbWFma3VZU3V1SGZhOTZXZDJNTFloSDhIZlVfZTMwMlV4ZGxCcElRd05aZ3E2R0xUN3Y0eERzaVYyX0Q0cjJCdHU5NGhkLWQtVFBjelU1aDJweFlDQW1ScXNGenBrOElrWlNQQVc2ZzZzZW9n?oc=5",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9JaFVkazN5ZFFDYkxvaENVVmhoSDdnaU1aWUU5N1hzX0NjcEFNUmpET01xUWNhT2lpZXAzWV9zR0F0WHpnTFllQ0lRZFdVV2NsY04ybnlVYWdHOVM0OWtwTzk4WmNLNzRVSjRlZld0bjA4Nkd1NWpla2l3ZEl6NnNKMFJ4RWtyd2hiVlhUeEpWcUk4cEZXUw?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Bellavista-La Palmera - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFV2WEFzcnBpRE1HemVyWFFSa3dFeFVFR2s1ZENzVmZEZHFQV0toY1BOUEl0NFMtVE9CanlCbmNtYzR6NWRjY3h6Y0duX09zdkZRb1VVTlZxYWVfb0I0UVdVMElmLVhvSUNjVldDMnprMEw2OEVUQ2tlSUpxM3FtOF9NNExLeGltQ0Z5MVZYSVNMbWZGTktkS2pvQU1IY2RsRnBEeTAwRWdLMVQtQm1J?oc=5",
-     "vremya": "2026-12-31T12:08Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Sarriá-S.Gerv. - RTVE.es - RTVE.es",
@@ -166,26 +207,6 @@
      "izd": "20minutos",
      "zagolovok": "Barbón ofrece diálogo al nuevo Gobierno desde la defensa innegociable del estado del bienestar en su discurso de fin de año",
      "ssylka": "https://www.20minutos.es/asturias/barbon-ofrece-dialogo-nuevo-gobierno-desde-defensa-innegociable-estado-bienestar-su-discurso-fin-ano_7079548_0.html",
-     "vremya": "2026-12-31T15:42Z"
-    }
-   ]
-  },
-  {
-   "tema": "Frente Amplio decidirá en su próxima reunión si acude a la ronda de contactos que plantea Feijóo antes de su investidura",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-31T15:42Z",
-   "poslednee": "2026-12-31T15:42Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/frente-amplio-decidira-su-proxima-reunion-si-acude-ronda-contactos-que-plantea-feijoo-antes-su-investidura_7079550_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Frente Amplio decidirá en su próxima reunión si acude a la ronda de contactos que plantea Feijóo antes de su investidura",
-     "ssylka": "https://www.20minutos.es/nacional/frente-amplio-decidira-su-proxima-reunion-si-acude-ronda-contactos-que-plantea-feijoo-antes-su-investidura_7079550_0.html",
      "vremya": "2026-12-31T15:42Z"
     }
    ]
@@ -347,66 +368,6 @@
      "zagolovok": "La gasolina rompe su racha de bajadas y repunta hasta los 1,4 euros por litro",
      "ssylka": "https://elpais.com/economia/2026-12-31/la-gasolina-rompe-su-racha-de-bajadas-y-repunta-hasta-los-14-euros-por-litro.html",
      "vremya": "2026-12-31T12:14Z"
-    }
-   ]
-  },
-  {
-   "tema": "Hacienda garantiza que los ciberataques no han afectado a los datos de los contribuyentes y pide cautela a los ciudadanos",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-31T11:55Z",
-   "poslednee": "2026-12-31T11:55Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2026/12/31/hacienda-garantiza-ciberataques-han-afectado-datos-contribuyentes-pide-cautela-ciudadanos.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "Hacienda garantiza que los ciberataques no han afectado a los datos de los contribuyentes y pide cautela a los ciudadanos",
-     "ssylka": "https://www.expansion.com/economia/2026/12/31/hacienda-garantiza-ciberataques-han-afectado-datos-contribuyentes-pide-cautela-ciudadanos.html",
-     "vremya": "2026-12-31T11:55Z"
-    }
-   ]
-  },
-  {
-   "tema": "Declaran jornada de duelo en Kursk tras ascender a 21 los muertos por los ataques ucranianos - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-31T11:54Z",
-   "poslednee": "2026-12-31T11:54Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xYms3eXBDWVpqN1E0THowcGllSWNxLXFmUm1KZ1RtSDFoYy1qSTEyNkhKQzFfY2hmZktITmJYb1RkWkdQLTdERmhCUDhXYlJ3UlZackRVSEJIaUUzUklxVmVxYkpOTUdEOEdQcS10eVRlMUhfRXVjVA?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Declaran jornada de duelo en Kursk tras ascender a 21 los muertos por los ataques ucranianos - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xYms3eXBDWVpqN1E0THowcGllSWNxLXFmUm1KZ1RtSDFoYy1qSTEyNkhKQzFfY2hmZktITmJYb1RkWkdQLTdERmhCUDhXYlJ3UlZackRVSEJIaUUzUklxVmVxYkpOTUdEOEdQcS10eVRlMUhfRXVjVA?oc=5",
-     "vremya": "2026-12-31T11:54Z"
-    }
-   ]
-  },
-  {
-   "tema": "🔴 \"La apuesta de Ayuso es crear viviendas, un parque de viviendas importante y aplicar el 'Plan Vive'\", afirma Trigueros. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-31T11:52Z",
-   "poslednee": "2026-12-31T11:52Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YUW9sOENKSldlaW9zVkZIWm8zNkUtdGpHb3FiWkQtVVU2NWJMcnBYTkFjTkkwWWh1UkpDWTc0RUItbDloOFlnMzByZkdkVGxzZHlka3hIeDF4YWJWdW02c1ctQ0szN3VWNHMtUkpqN2x6RFpRU19NZ1lnNFdvQk0?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔴 \"La apuesta de Ayuso es crear viviendas, un parque de viviendas importante y aplicar el 'Plan Vive'\", afirma Trigueros. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YUW9sOENKSldlaW9zVkZIWm8zNkUtdGpHb3FiWkQtVVU2NWJMcnBYTkFjTkkwWWh1UkpDWTc0RUItbDloOFlnMzByZkdkVGxzZHlka3hIeDF4YWJWdW02c1ctQ0szN3VWNHMtUkpqN2x6RFpRU19NZ1lnNFdvQk0?oc=5",
-     "vremya": "2026-12-31T11:52Z"
     }
    ]
   }
