@@ -1,16 +1,36 @@
 {
- "obnovleno": "2026-12-31T09:06Z",
+ "obnovleno": "2026-12-31T09:26Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 16 свежих",
-  "RTVE: 1 подходящих из 100 свежих",
-  "El País: 0 подходящих из 7 свежих",
-  "El Mundo: 0 подходящих из 7 свежих",
-  "20minutos: 2 подходящих из 22 свежих",
+  "EFE: 1 подходящих из 19 свежих",
+  "RTVE: 0 подходящих из 100 свежих",
+  "El País: 1 подходящих из 10 свежих",
+  "El Mundo: 0 подходящих из 13 свежих",
+  "20minutos: 2 подходящих из 27 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Al menos 60 muertos en una avalancha de nieve en Cachemira",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-31T08:58Z",
+   "poslednee": "2026-12-31T08:58Z",
+   "ssylki": [
+    "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Al menos 60 muertos en una avalancha de nieve en Cachemira",
+     "ssylka": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
+     "vremya": "2026-12-31T08:58Z"
+    }
+   ]
+  },
   {
    "tema": "Feijóo abre el 7 de enero una ronda de contactos con todos los grupos para buscar \"puntos de encuentro\" antes de su investidura",
    "izdaniy": 1,
