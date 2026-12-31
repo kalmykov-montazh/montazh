@@ -1,11 +1,11 @@
 {
- "obnovleno": "2026-12-31T20:14Z",
+ "obnovleno": "2026-12-31T20:34Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 9 свежих",
-  "RTVE: 2 подходящих из 99 свежих",
-  "El País: 0 подходящих из 6 свежих",
-  "El Mundo: 0 подходящих из 2 свежих",
+  "EFE: 2 подходящих из 12 свежих",
+  "RTVE: 2 подходящих из 73 свежих",
+  "El País: 1 подходящих из 7 свежих",
+  "El Mundo: 0 подходящих из 7 свежих",
   "20minutos: 1 подходящих из 8 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
@@ -36,6 +36,53 @@
      "zagolovok": "Los nacionalistas torpedean la ronda de Feijóo tras el cambio de 'veto' para la investidura: de Vox a Bildu",
      "ssylka": "https://www.elmundo.es/espana/2026/12/31/6b369581fc6c83935a8b45d4.html",
      "vremya": "2026-12-31T18:09Z"
+    }
+   ]
+  },
+  {
+   "tema": "Macron invoca la “resistencia” ante el auge ultra en las próximas elecciones de Francia",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-31T20:21Z",
+   "poslednee": "2026-12-31T20:21Z",
+   "ssylki": [
+    "https://elpais.com/internacional/2026-12-31/macron-invoca-la-resistencia-ante-el-auge-ultra-en-las-proximas-elecciones-de-francia.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Macron invoca la “resistencia” ante el auge ultra en las próximas elecciones de Francia",
+     "ssylka": "https://elpais.com/internacional/2026-12-31/macron-invoca-la-resistencia-ante-el-auge-ultra-en-las-proximas-elecciones-de-francia.html",
+     "vremya": "2026-12-31T20:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "Resultados Elecciones Generales 2016 al Congreso en Sarriá-S.Gerv. - RTVE.es - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-31T15:58Z",
+   "poslednee": "2026-12-31T19:26Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9JaFVkazN5ZFFDYkxvaENVVmhoSDdnaU1aWUU5N1hzX0NjcEFNUmpET01xUWNhT2lpZXAzWV9zR0F0WHpnTFllQ0lRZFdVV2NsY04ybnlVYWdHOVM0OWtwTzk4WmNLNzRVSjRlZld0bjA4Nkd1NWpla2l3ZEl6NnNKMFJ4RWtyd2hiVlhUeEpWcUk4cEZXUw?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU2xaejcxbFBRbXJPekZZSU1iQ09rWWhPQzZydE5xcFpwTWtMMEdURS1KdUFzRW5rSENhMWVvcUQ5RUx5WmJmN1g5Z25XWlhKeFYtaWJoNk9HeTBQeWRoU1d5MUFxRkdQNVAtdmExcWZFTExyR2Y1XzBnVHJQakdPTkZ0U0tFblZFZ2ZNMzZBbUc0RWR2eFdZ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en San Blas - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9JaFVkazN5ZFFDYkxvaENVVmhoSDdnaU1aWUU5N1hzX0NjcEFNUmpET01xUWNhT2lpZXAzWV9zR0F0WHpnTFllQ0lRZFdVV2NsY04ybnlVYWdHOVM0OWtwTzk4WmNLNzRVSjRlZld0bjA4Nkd1NWpla2l3ZEl6NnNKMFJ4RWtyd2hiVlhUeEpWcUk4cEZXUw?oc=5",
+     "vremya": "2026-12-31T15:58Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Sarriá-S.Gerv. - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU2xaejcxbFBRbXJPekZZSU1iQ09rWWhPQzZydE5xcFpwTWtMMEdURS1KdUFzRW5rSENhMWVvcUQ5RUx5WmJmN1g5Z25XWlhKeFYtaWJoNk9HeTBQeWRoU1d5MUFxRkdQNVAtdmExcWZFTExyR2Y1XzBnVHJQakdPTkZ0U0tFblZFZ2ZNMzZBbUc0RWR2eFdZ?oc=5",
+     "vremya": "2026-12-31T19:26Z"
     }
    ]
   },
@@ -180,26 +227,6 @@
    ]
   },
   {
-   "tema": "Resultados Elecciones Generales 2016 al Congreso en San Blas - RTVE.es - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-31T15:58Z",
-   "poslednee": "2026-12-31T15:58Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9JaFVkazN5ZFFDYkxvaENVVmhoSDdnaU1aWUU5N1hzX0NjcEFNUmpET01xUWNhT2lpZXAzWV9zR0F0WHpnTFllQ0lRZFdVV2NsY04ybnlVYWdHOVM0OWtwTzk4WmNLNzRVSjRlZld0bjA4Nkd1NWpla2l3ZEl6NnNKMFJ4RWtyd2hiVlhUeEpWcUk4cEZXUw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en San Blas - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9JaFVkazN5ZFFDYkxvaENVVmhoSDdnaU1aWUU5N1hzX0NjcEFNUmpET01xUWNhT2lpZXAzWV9zR0F0WHpnTFllQ0lRZFdVV2NsY04ybnlVYWdHOVM0OWtwTzk4WmNLNzRVSjRlZld0bjA4Nkd1NWpla2l3ZEl6NnNKMFJ4RWtyd2hiVlhUeEpWcUk4cEZXUw?oc=5",
-     "vremya": "2026-12-31T15:58Z"
-    }
-   ]
-  },
-  {
    "tema": "Barbón ofrece diálogo al nuevo Gobierno desde la defensa innegociable del estado del bienestar en su discurso de fin de año",
    "izdaniy": 1,
    "izdaniya": [
@@ -256,26 +283,6 @@
      "zagolovok": "Seis menores intoxicados por la mala combustión de una caldera de butano en una vivienda en Ciudad Real",
      "ssylka": "https://www.20minutos.es/castilla-la-mancha/ciudadreal/seis-menores-intoxicados-por-mala-combustion-una-caldera-butano-una-vivienda-ciudad-real_7079534_0.html",
      "vremya": "2026-12-31T14:41Z"
-    }
-   ]
-  },
-  {
-   "tema": "Un autónomo de 67 años pide la jubilación con deudas con la Seguridad Social: tiene 30 días para pagarlas o no cobrará la pensión desde el primer día",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2026-12-31T14:27Z",
-   "poslednee": "2026-12-31T14:27Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2026/12/31/autonomo-67-anos-pide-jubilacion-deudas-seguridad-social-30-dias-pagarlas-cobrara-pension-primer-dia.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "Un autónomo de 67 años pide la jubilación con deudas con la Seguridad Social: tiene 30 días para pagarlas o no cobrará la pensión desde el primer día",
-     "ssylka": "https://www.expansion.com/economia/2026/12/31/autonomo-67-anos-pide-jubilacion-deudas-seguridad-social-30-dias-pagarlas-cobrara-pension-primer-dia.html",
-     "vremya": "2026-12-31T14:27Z"
     }
    ]
   }
