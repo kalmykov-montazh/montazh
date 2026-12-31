@@ -1,14 +1,15 @@
 {
- "obnovleno": "2026-12-31T11:47Z",
+ "obnovleno": "2026-12-31T12:08Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 14 свежих",
-  "RTVE: 3 подходящих из 99 свежих",
-  "El País: 3 подходящих из 8 свежих",
-  "El Mundo: 2 подходящих из 11 свежих",
-  "20minutos: 5 подходящих из 22 свежих",
-  "Europa Press: 1 подходящих из 5 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "EFE: 2 подходящих из 14 свежих",
+  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "RTVE: 0 подходящих из 0 свежих",
+  "El País: 2 подходящих из 8 свежих",
+  "El Mundo: 4 подходящих из 13 свежих",
+  "20minutos: 5 подходящих из 24 свежих",
+  "Europa Press: 0 подходящих из 0 свежих",
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
@@ -85,6 +86,46 @@
      "zagolovok": "Feijóo abrirá una ronda de contactos el 7 de enero con todos los grupos para buscar \"puntos de encuentro\" antes de su investidura",
      "ssylka": "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
      "vremya": "2026-12-31T08:40Z"
+    }
+   ]
+  },
+  {
+   "tema": "Hacienda garantiza que los ciberataques no han afectado a los datos de los contribuyentes y pide cautela a los ciudadanos",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Expansión"
+   ],
+   "pervoe": "2026-12-31T11:55Z",
+   "poslednee": "2026-12-31T11:55Z",
+   "ssylki": [
+    "https://www.expansion.com/economia/2026/12/31/hacienda-garantiza-ciberataques-han-afectado-datos-contribuyentes-pide-cautela-ciudadanos.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Expansión",
+     "zagolovok": "Hacienda garantiza que los ciberataques no han afectado a los datos de los contribuyentes y pide cautela a los ciudadanos",
+     "ssylka": "https://www.expansion.com/economia/2026/12/31/hacienda-garantiza-ciberataques-han-afectado-datos-contribuyentes-pide-cautela-ciudadanos.html",
+     "vremya": "2026-12-31T11:55Z"
+    }
+   ]
+  },
+  {
+   "tema": "El ministro de Hacienda en funciones admite que hay que \"correr más\" para prevenir los ciberataques",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-31T11:50Z",
+   "poslednee": "2026-12-31T11:50Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2026/12/31/6b3553b9e4d4d84a0c8b456f.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El ministro de Hacienda en funciones admite que hay que \"correr más\" para prevenir los ciberataques",
+     "ssylka": "https://www.elmundo.es/espana/2026/12/31/6b3553b9e4d4d84a0c8b456f.html",
+     "vremya": "2026-12-31T11:50Z"
     }
    ]
   },
@@ -422,20 +463,13 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-31T06:05Z",
+   "pervoe": "2026-12-31T06:17Z",
    "poslednee": "2026-12-31T08:29Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeHVhdnpUZ2VBd1U4cS1HR21mMWVVYzdwTTNDNU9iWWxhTkdEOGpHbWtzQVJDbDVrRk5yeVZJYzNtUERlbmNMdGhZaEVCaE00NEUzR19YVHVnM0IwNXFJYVczUWxYU0JyWDNWRlJRdElObFItOFMwdUd4dDY2bFo3T1ZweWk5RmtWSGc?oc=5",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU3BFOS1HYUo4ZFh1b0txQ29EemRLMzNMcUlKSVI3bzFlRllRYk5FS1dOMlBNWDdRVmxOZGpUV1Q4OEZPcnJhY19SSnEtQnhWb0FBQnJYMms0cHQyTmZKelAwUkMxTWdka21sZ0hucXNFTFpZMTZseGVWTnlTRXJWdEFfN2ZHeTRGZDdsMlN6Q0dDdF9DLW1sY213UzdEZDR5dEUyTkkzZmt5Zjg?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX0lzT1RSTG4wUDlhS3d0VlBrYTNCNHQyaDdxSWhHd2Q1aXZBOVN0S0RKem5mRnRZUW1OZEQyLTNYZTBVbUNKOXQxdm1nVDdIX0k3TlMxSkdJQ2R1b2JjXzc1VG5TWG53eG5xcDB5a2hJQXVxejJvVHJhVWJuSExZbEw2NmxKWVgySUh5LVNB?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Casco Antiguo - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeHVhdnpUZ2VBd1U4cS1HR21mMWVVYzdwTTNDNU9iWWxhTkdEOGpHbWtzQVJDbDVrRk5yeVZJYzNtUERlbmNMdGhZaEVCaE00NEUzR19YVHVnM0IwNXFJYVczUWxYU0JyWDNWRlJRdElObFItOFMwdUd4dDY2bFo3T1ZweWk5RmtWSGc?oc=5",
-     "vremya": "2026-12-31T06:05Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Este-Alcosa-Torreblanca - RTVE.es - RTVE.es",
@@ -561,93 +595,6 @@
      "zagolovok": "Desde la detención de Maduro hasta las elecciones del 29N: lo más destacado de 2026, en fotos",
      "ssylka": "https://www.20minutos.es/nacional/desde-detencion-maduro-hasta-las-elecciones-29n-mas-destacado-2026-fotos_7072427_1.html",
      "vremya": "2026-12-31T06:13Z"
-    }
-   ]
-  },
-  {
-   "tema": "La economía española avanza el doble que la europea, con retos pendientes como la vivienda - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-31T06:05Z",
-   "poslednee": "2026-12-31T06:05Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQei1LQkJsLVlMUUEyX1JGYVNXRUY0bnV5bnJrQUt0R3ZUdEp6ZkZ6d2JBZTlWVXU1b18wZExiaWRFcUpEeEdqZWtnNlRKdFMwalQ2eXlHXzMxR2VxYUh5TWItRzAwVlk2dUVnU0NSNVhFUl9JeU9Kd2VReUJGRWxoazBqOEN1SWhwNGhYY3dUSjNEaTNUV3NOS25XN1pvS2JiSmZJc0ZjbFI3Zw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La economía española avanza el doble que la europea, con retos pendientes como la vivienda - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQei1LQkJsLVlMUUEyX1JGYVNXRUY0bnV5bnJrQUt0R3ZUdEp6ZkZ6d2JBZTlWVXU1b18wZExiaWRFcUpEeEdqZWtnNlRKdFMwalQ2eXlHXzMxR2VxYUh5TWItRzAwVlk2dUVnU0NSNVhFUl9JeU9Kd2VReUJGRWxoazBqOEN1SWhwNGhYY3dUSjNEaTNUV3NOS25XN1pvS2JiSmZJc0ZjbFI3Zw?oc=5",
-     "vremya": "2026-12-31T06:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "Las ayudas al combustible en enero: la gasolina pierde cinco céntimos de descuento y el diésel mantiene los 20 - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-31T06:02Z",
-   "poslednee": "2026-12-31T06:02Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbHFKazRXX1owOXFDREw5Vjd5STM1WWZjRjBETHBrdlFVVURRLUNucFVjcUpJQmMzdGtNSWR0WFpxTHREQ004RjdkaWV5Y210Mm9BemlhdDVLTmlCRnE5Z2xod05pZHVDYUVydDE1NDlUeFlOdFh0SDNWUVY1MlJEOUNLemtPSl9DLWlBVGxRSWZ4dEFuSmhnM2hERnlUR0FGWlhsM25QeTdISUlMNmtNWGRNRDlaSkVDVGdkcTR1d3AyejNPa2tYbzVHaG9hampfZy1v?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Las ayudas al combustible en enero: la gasolina pierde cinco céntimos de descuento y el diésel mantiene los 20 - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbHFKazRXX1owOXFDREw5Vjd5STM1WWZjRjBETHBrdlFVVURRLUNucFVjcUpJQmMzdGtNSWR0WFpxTHREQ004RjdkaWV5Y210Mm9BemlhdDVLTmlCRnE5Z2xod05pZHVDYUVydDE1NDlUeFlOdFh0SDNWUVY1MlJEOUNLemtPSl9DLWlBVGxRSWZ4dEFuSmhnM2hERnlUR0FGWlhsM25QeTdISUlMNmtNWGRNRDlaSkVDVGdkcTR1d3AyejNPa2tYbzVHaG9hampfZy1v?oc=5",
-     "vremya": "2026-12-31T06:02Z"
-    }
-   ]
-  },
-  {
-   "tema": "La solución ideal para dejar de procastinar: este temporizador visual te ayuda a no posponer tareas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-31T06:00Z",
-   "poslednee": "2026-12-31T06:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/ofertas-descuentos/solucion-ideal-para-dejar-procastinar-este-temporizador-visual-te-ayuda-no-posponer-tareas_7078928_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La solución ideal para dejar de procastinar: este temporizador visual te ayuda a no posponer tareas",
-     "ssylka": "https://www.20minutos.es/ofertas-descuentos/solucion-ideal-para-dejar-procastinar-este-temporizador-visual-te-ayuda-no-posponer-tareas_7078928_0.html",
-     "vremya": "2026-12-31T06:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "El año en que Feijóo llevó de nuevo al poder nacional al PP tras haber teñido España de azul en cuatro elecciones autonómicas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-31T05:55Z",
-   "poslednee": "2026-12-31T05:55Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/ano-que-feijoo-llevo-nuevo-poder-nacional-pp-tras-haber-tenido-espana-azul-cuatro-elecciones-autonomicas_7074494_0.html",
-    "https://www.20minutos.es/nacional/ano-que-feijoo-llevo-nuevo-poder-nacional-pp-tras-haber-tenido-espana-azul-cuatro-elecciones-autonomicas_7074494_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El año en que Feijóo llevó de nuevo al poder nacional al PP tras haber teñido España de azul en cuatro elecciones",
-     "ssylka": "https://www.20minutos.es/nacional/ano-que-feijoo-llevo-nuevo-poder-nacional-pp-tras-haber-tenido-espana-azul-cuatro-elecciones-autonomicas_7074494_0.html",
-     "vremya": "2026-12-31T05:55Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El año en que Feijóo llevó de nuevo al poder nacional al PP tras haber teñido España de azul en cuatro elecciones autonómicas",
-     "ssylka": "https://www.20minutos.es/nacional/ano-que-feijoo-llevo-nuevo-poder-nacional-pp-tras-haber-tenido-espana-azul-cuatro-elecciones-autonomicas_7074494_0.html",
-     "vremya": "2026-12-31T05:55Z"
     }
    ]
   }
