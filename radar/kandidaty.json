@@ -1,16 +1,56 @@
 {
- "obnovleno": "2026-12-31T09:26Z",
+ "obnovleno": "2026-12-31T09:46Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 19 свежих",
-  "RTVE: 0 подходящих из 100 свежих",
+  "EFE: 2 подходящих из 17 свежих",
+  "RTVE: 1 подходящих из 100 свежих",
   "El País: 1 подходящих из 10 свежих",
-  "El Mundo: 0 подходящих из 13 свежих",
-  "20minutos: 2 подходящих из 27 свежих",
+  "El Mundo: 0 подходящих из 12 свежих",
+  "20minutos: 4 подходящих из 26 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "El año arranca con subidas de pensiones y SMI, y con ayudas para transporte y carburantes - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-31T09:25Z",
+   "poslednee": "2026-12-31T09:25Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBodUNPRXBCbE5SMnlmWFRtdWNMVTNGVmVVVDdmd094cDFMenJTclgtc2xZcTRjcmpySWh2WFF0NFZNOW9CeUNLeU1Mc2NwYUtvUDhoN09zOEFfa1paRU5CU0hDX19hTDBLMnpPVVhB?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El año arranca con subidas de pensiones y SMI, y con ayudas para transporte y carburantes - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBodUNPRXBCbE5SMnlmWFRtdWNMVTNGVmVVVDdmd094cDFMenJTclgtc2xZcTRjcmpySWh2WFF0NFZNOW9CeUNLeU1Mc2NwYUtvUDhoN09zOEFfa1paRU5CU0hDX19hTDBLMnpPVVhB?oc=5",
+     "vremya": "2026-12-31T09:25Z"
+    }
+   ]
+  },
+  {
+   "tema": "Alerta para los usuarios de iPhone en España: un malware usa logotipos de Nike, Telegram y Facebook para robar tus datos",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-31T09:05Z",
+   "poslednee": "2026-12-31T09:05Z",
+   "ssylki": [
+    "https://www.20minutos.es/tecnologia/ciberseguridad/alerta-usuarios-iphone-espana-malware-utiliza-logotipos-nike-telegram-facebook-robar-datos_7079378_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Alerta para los usuarios de iPhone en España: un malware usa logotipos de Nike, Telegram y Facebook para robar tus datos",
+     "ssylka": "https://www.20minutos.es/tecnologia/ciberseguridad/alerta-usuarios-iphone-espana-malware-utiliza-logotipos-nike-telegram-facebook-robar-datos_7079378_0.html",
+     "vremya": "2026-12-31T09:05Z"
+    }
+   ]
+  },
   {
    "tema": "Al menos 60 muertos en una avalancha de nieve en Cachemira",
    "izdaniy": 1,
@@ -28,6 +68,26 @@
      "zagolovok": "Al menos 60 muertos en una avalancha de nieve en Cachemira",
      "ssylka": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
      "vremya": "2026-12-31T08:58Z"
+    }
+   ]
+  },
+  {
+   "tema": "Anthony Hopkins celebra 50 años de sobriedad: \"Logré dejar de beber con ayuda; celebrad la vida\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-31T08:57Z",
+   "poslednee": "2026-12-31T08:57Z",
+   "ssylki": [
+    "https://www.20minutos.es/gente/anthony-hopkins-celebra-50-anos-sobriedad-eso-me-podria-haber-matado_7079363_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Anthony Hopkins celebra 50 años de sobriedad: \"Logré dejar de beber con ayuda; celebrad la vida\"",
+     "ssylka": "https://www.20minutos.es/gente/anthony-hopkins-celebra-50-anos-sobriedad-eso-me-podria-haber-matado_7079363_0.html",
+     "vremya": "2026-12-31T08:57Z"
     }
    ]
   },
