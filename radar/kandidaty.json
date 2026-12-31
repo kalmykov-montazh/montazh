@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-31T15:50Z",
+ "obnovleno": "2026-12-31T16:03Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 11 свежих",
-  "RTVE: 2 подходящих из 77 свежих",
+  "EFE: 0 подходящих из 12 свежих",
+  "RTVE: 1 подходящих из 81 свежих",
   "El País: 0 подходящих из 6 свежих",
   "El Mundo: 1 подходящих из 3 свежих",
-  "20minutos: 3 подходящих из 17 свежих",
+  "20minutos: 4 подходящих из 19 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
@@ -142,6 +142,26 @@
      "zagolovok": "Decenas de muertos por un alud de nieve en la Cachemira India",
      "ssylka": "https://www.elmundo.es/internacional/2026/12/31/6b3633affc6c83dc318b4591.html",
      "vremya": "2026-12-31T10:57Z"
+    }
+   ]
+  },
+  {
+   "tema": "Frente Amplio decidirá en su próxima reunión si acude a la ronda de contactos que plantea Feijóo antes de su investidura",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-31T15:42Z",
+   "poslednee": "2026-12-31T15:42Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/frente-amplio-decidira-su-proxima-reunion-si-acude-ronda-contactos-que-plantea-feijoo-antes-su-investidura_7079550_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Frente Amplio decidirá en su próxima reunión si acude a la ronda de contactos que plantea Feijóo antes de su investidura",
+     "ssylka": "https://www.20minutos.es/nacional/frente-amplio-decidira-su-proxima-reunion-si-acude-ronda-contactos-que-plantea-feijoo-antes-su-investidura_7079550_0.html",
+     "vremya": "2026-12-31T15:42Z"
     }
    ]
   },
@@ -577,46 +597,6 @@
      "zagolovok": "El Gobierno señala que trabaja para \"despejar todos los espacios\" de migrantes en Ceuta, pero advierte que \"siempre\" van a llegar",
      "ssylka": "https://www.20minutos.es/nacional/gobierno-senala-que-trabaja-para-despejar-todos-los-espacios-migrante-ceuta-pero-advierte-que-siempre-van-llegar_7079407_0.html",
      "vremya": "2026-12-31T10:10Z"
-    }
-   ]
-  },
-  {
-   "tema": "Rusia denuncia más de 400 violaciones ucranianas de la tregua por Año Nuevo - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-31T09:58Z",
-   "poslednee": "2026-12-31T09:58Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcURRTlExSzZaRFI0dWpjOGF4TEIzV2dMVi1xaHI2WmlGOENaaHJWYVh6ZWVkUkpPVlZnVjFZbnlyYnBKN01zeklKTE9ZZEFoRldEM0R5MVNBNTNMQ3Itel92RHlERkZnR1AyTEhaaERSTlJKUlpoREM4QWR3THdlZUFR?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Rusia denuncia más de 400 violaciones ucranianas de la tregua por Año Nuevo - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcURRTlExSzZaRFI0dWpjOGF4TEIzV2dMVi1xaHI2WmlGOENaaHJWYVh6ZWVkUkpPVlZnVjFZbnlyYnBKN01zeklKTE9ZZEFoRldEM0R5MVNBNTNMQ3Itel92RHlERkZnR1AyTEhaaERSTlJKUlpoREM4QWR3THdlZUFR?oc=5",
-     "vremya": "2026-12-31T09:58Z"
-    }
-   ]
-  },
-  {
-   "tema": "La primera ministra de Japón alerta de mensajes “fraudulentos” mandados en su nombre a gobiernos extranjeros",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-31T09:52Z",
-   "poslednee": "2026-12-31T09:52Z",
-   "ssylki": [
-    "https://elpais.com/internacional/2026-12-31/la-primera-ministra-de-japon-alerta-de-mensajes-fraudulentos-mandados-en-su-nombre-a-gobiernos-extranjeros.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "La primera ministra de Japón alerta de mensajes “fraudulentos” mandados en su nombre a gobiernos extranjeros",
-     "ssylka": "https://elpais.com/internacional/2026-12-31/la-primera-ministra-de-japon-alerta-de-mensajes-fraudulentos-mandados-en-su-nombre-a-gobiernos-extranjeros.html",
-     "vremya": "2026-12-31T09:52Z"
     }
    ]
   }
