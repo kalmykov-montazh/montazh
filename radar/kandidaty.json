@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-31T20:54Z",
+ "obnovleno": "2026-12-31T21:14Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 10 свежих",
+  "EFE: 0 подходящих из 8 свежих",
   "RTVE: 1 подходящих из 100 свежих",
-  "El País: 1 подходящих из 7 свежих",
+  "El País: 1 подходящих из 8 свежих",
   "El Mundo: 0 подходящих из 7 свежих",
-  "20minutos: 1 подходящих из 10 свежих",
+  "20minutos: 0 подходящих из 4 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -243,26 +243,6 @@
      "zagolovok": "Barbón ofrece diálogo al nuevo Gobierno desde la defensa innegociable del estado del bienestar en su discurso de fin de año",
      "ssylka": "https://www.20minutos.es/asturias/barbon-ofrece-dialogo-nuevo-gobierno-desde-defensa-innegociable-estado-bienestar-su-discurso-fin-ano_7079548_0.html",
      "vremya": "2026-12-31T15:42Z"
-    }
-   ]
-  },
-  {
-   "tema": "Pérez Llorca afirma en su discurso de Año Nuevo que pedirá al próximo Gobierno \"agua e infraestructuras\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-31T14:56Z",
-   "poslednee": "2026-12-31T14:56Z",
-   "ssylki": [
-    "https://www.20minutos.es/comunidad-valenciana/perez-llorca-afirma-su-discurso-ano-nuevo-que-exigira-proximo-gobierno-agua-financiacion-infraestructuras_7079540_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Pérez Llorca afirma en su discurso de Año Nuevo que pedirá al próximo Gobierno \"agua e infraestructuras\"",
-     "ssylka": "https://www.20minutos.es/comunidad-valenciana/perez-llorca-afirma-su-discurso-ano-nuevo-que-exigira-proximo-gobierno-agua-financiacion-infraestructuras_7079540_0.html",
-     "vremya": "2026-12-31T14:56Z"
     }
    ]
   }
