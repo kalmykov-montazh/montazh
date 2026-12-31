@@ -1,16 +1,44 @@
 {
- "obnovleno": "2026-12-31T13:28Z",
+ "obnovleno": "2026-12-31T13:48Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 5 подходящих из 23 свежих",
-  "RTVE: 2 подходящих из 81 свежих",
-  "El País: 2 подходящих из 14 свежих",
+  "EFE: 5 подходящих из 21 свежих",
+  "RTVE: 3 подходящих из 79 свежих",
+  "El País: 3 подходящих из 17 свежих",
   "El Mundo: 3 подходящих из 10 свежих",
-  "20minutos: 0 подходящих из 28 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "20minutos: 0 подходящих из 24 свежих",
+  "Europa Press: 0 подходящих из 3 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "Pérez Llorca seguirá reivindicado agua, financiación e infraestructuras al nuevo Gobierno - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "El País"
+   ],
+   "pervoe": "2026-12-31T13:07Z",
+   "poslednee": "2026-12-31T13:24Z",
+   "ssylki": [
+    "https://elpais.com/espana/comunidad-valenciana/2026-12-31/perez-llorca-asegura-que-seguira-firme-en-sus-reivindicaciones-al-gobierno-de-feijoo.html",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOUtIM3VQaXoxbDlVc3V4dDhBZlFQOTZRaGVyQ012RXJCbnE2R3RuMnhBaDJXUWtVeHVvOFQzMWtXdG16TUxxM1ZOUWNIRWpscGRIUEVOUHhFamMwVW9paGw2R3k4eVYwcVFCdGhKWTYyc3Jrc2k2cVl4eGpZZEE1MXdXYzgwR01zNUNTcmxsVEZYX0FOSUpOd0dMSlRaOVRPZ3VKakVpdTBIX0tsRWlIOHhjWjVoeE9nZXlyMHlYeE9LczNkRVpyZmtPTy1tbGljS0FB?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Pérez Llorca asegura que seguirá firme en sus demandas al gobierno de Feijóo",
+     "ssylka": "https://elpais.com/espana/comunidad-valenciana/2026-12-31/perez-llorca-asegura-que-seguira-firme-en-sus-reivindicaciones-al-gobierno-de-feijoo.html",
+     "vremya": "2026-12-31T13:07Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Pérez Llorca seguirá reivindicado agua, financiación e infraestructuras al nuevo Gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOUtIM3VQaXoxbDlVc3V4dDhBZlFQOTZRaGVyQ012RXJCbnE2R3RuMnhBaDJXUWtVeHVvOFQzMWtXdG16TUxxM1ZOUWNIRWpscGRIUEVOUHhFamMwVW9paGw2R3k4eVYwcVFCdGhKWTYyc3Jrc2k2cVl4eGpZZEE1MXdXYzgwR01zNUNTcmxsVEZYX0FOSUpOd0dMSlRaOVRPZ3VKakVpdTBIX0tsRWlIOHhjWjVoeE9nZXlyMHlYeE9LczNkRVpyZmtPTy1tbGljS0FB?oc=5",
+     "vremya": "2026-12-31T13:24Z"
+    }
+   ]
+  },
   {
    "tema": "Decenas de muertos por un alud de nieve en la Cachemira India",
    "izdaniy": 2,
@@ -116,40 +144,6 @@
    ]
   },
   {
-   "tema": "Pérez Llorca seguirá reivindicado agua, financiación e infraestructuras al nuevo Gobierno - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-31T10:23Z",
-   "poslednee": "2026-12-31T13:24Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbDB3bmlVel9Obm9xTENRQXY3anVRU0RQMFNidmljTlZjdlhmb0Vub1UwVGpULVp5UGtZd21GR0pzT09ZaGtSM0pTeVBHZGJGRjhkaVpVVWdkd2ZqODJFTDN5eWEwZS1odFE?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1S0ZfbUdEOXUtV2xrUTRtbzFmRXkza1BhcjRqUllFQ3laTm1XSk5kTGFfWmdSckVkaEhFV1k5UXpLSEFfam5hT09CUjhqTkgwdnVzallPYUtUXzU5VDNVeGg1aTVLcGRmNTdBVjFVWUZMbnBrRlplWjBSYks2c1U?oc=5",
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOUtIM3VQaXoxbDlVc3V4dDhBZlFQOTZRaGVyQ012RXJCbnE2R3RuMnhBaDJXUWtVeHVvOFQzMWtXdG16TUxxM1ZOUWNIRWpscGRIUEVOUHhFamMwVW9paGw2R3k4eVYwcVFCdGhKWTYyc3Jrc2k2cVl4eGpZZEE1MXdXYzgwR01zNUNTcmxsVEZYX0FOSUpOd0dMSlRaOVRPZ3VKakVpdTBIX0tsRWlIOHhjWjVoeE9nZXlyMHlYeE9LczNkRVpyZmtPTy1tbGljS0FB?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Barbón ofrece diálogo al Gobierno desde la defensa innegociable del estado del bienestar - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbDB3bmlVel9Obm9xTENRQXY3anVRU0RQMFNidmljTlZjdlhmb0Vub1UwVGpULVp5UGtZd21GR0pzT09ZaGtSM0pTeVBHZGJGRjhkaVpVVWdkd2ZqODJFTDN5eWEwZS1odFE?oc=5",
-     "vremya": "2026-12-31T10:23Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Torres advierte de que con el nuevo Gobierno los inmigrantes no retornarán automáticamente - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1S0ZfbUdEOXUtV2xrUTRtbzFmRXkza1BhcjRqUllFQ3laTm1XSk5kTGFfWmdSckVkaEhFV1k5UXpLSEFfam5hT09CUjhqTkgwdnVzallPYUtUXzU5VDNVeGg1aTVLcGRmNTdBVjFVWUZMbnBrRlplWjBSYks2c1U?oc=5",
-     "vremya": "2026-12-31T10:51Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Pérez Llorca seguirá reivindicado agua, financiación e infraestructuras al nuevo Gobierno - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOUtIM3VQaXoxbDlVc3V4dDhBZlFQOTZRaGVyQ012RXJCbnE2R3RuMnhBaDJXUWtVeHVvOFQzMWtXdG16TUxxM1ZOUWNIRWpscGRIUEVOUHhFamMwVW9paGw2R3k4eVYwcVFCdGhKWTYyc3Jrc2k2cVl4eGpZZEE1MXdXYzgwR01zNUNTcmxsVEZYX0FOSUpOd0dMSlRaOVRPZ3VKakVpdTBIX0tsRWlIOHhjWjVoeE9nZXlyMHlYeE9LczNkRVpyZmtPTy1tbGljS0FB?oc=5",
-     "vremya": "2026-12-31T13:24Z"
-    }
-   ]
-  },
-  {
    "tema": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
    "izdaniy": 1,
    "izdaniya": [
@@ -166,6 +160,26 @@
      "zagolovok": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
      "ssylka": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
      "vremya": "2026-12-31T13:03Z"
+    }
+   ]
+  },
+  {
+   "tema": "⭕ Pirotecnia: pólvora bajo ordenanza, multas de hasta 600.000 euros. - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-31T12:54Z",
+   "poslednee": "2026-12-31T12:54Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oQVdBT1A2SlZDY1RrVXp2OVFKWHk1c1ZhTUNDMzBaS3hIWHFWbzdlT1hHQUVkMlJzTGpzRE12TnRlWEtpcVpqQk51OWNLZUNnRURCcG1Cb1VpYjJpVFd0SEFEaWNzNUUxTngzXzEtQlRQbm9sYjl3Tmd0aE5KY0E?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "⭕ Pirotecnia: pólvora bajo ordenanza, multas de hasta 600.000 euros. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oQVdBT1A2SlZDY1RrVXp2OVFKWHk1c1ZhTUNDMzBaS3hIWHFWbzdlT1hHQUVkMlJzTGpzRE12TnRlWEtpcVpqQk51OWNLZUNnRURCcG1Cb1VpYjJpVFd0SEFEaWNzNUUxTngzXzEtQlRQbm9sYjl3Tmd0aE5KY0E?oc=5",
+     "vremya": "2026-12-31T12:54Z"
     }
    ]
   },
@@ -226,6 +240,33 @@
      "zagolovok": "La gasolina rompe su racha de bajadas y repunta hasta los 1,4 euros por litro",
      "ssylka": "https://elpais.com/economia/2026-12-31/la-gasolina-rompe-su-racha-de-bajadas-y-repunta-hasta-los-14-euros-por-litro.html",
      "vremya": "2026-12-31T12:14Z"
+    }
+   ]
+  },
+  {
+   "tema": "Resultados Elecciones Generales 2016 al Congreso en Bellavista-La Palmera - RTVE.es - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-31T08:29Z",
+   "poslednee": "2026-12-31T12:08Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX0lzT1RSTG4wUDlhS3d0VlBrYTNCNHQyaDdxSWhHd2Q1aXZBOVN0S0RKem5mRnRZUW1OZEQyLTNYZTBVbUNKOXQxdm1nVDdIX0k3TlMxSkdJQ2R1b2JjXzc1VG5TWG53eG5xcDB5a2hJQXVxejJvVHJhVWJuSExZbEw2NmxKWVgySUh5LVNB?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFV2WEFzcnBpRE1HemVyWFFSa3dFeFVFR2s1ZENzVmZEZHFQV0toY1BOUEl0NFMtVE9CanlCbmNtYzR6NWRjY3h6Y0duX09zdkZRb1VVTlZxYWVfb0I0UVdVMElmLVhvSUNjVldDMnprMEw2OEVUQ2tlSUpxM3FtOF9NNExLeGltQ0Z5MVZYSVNMbWZGTktkS2pvQU1IY2RsRnBEeTAwRWdLMVQtQm1J?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Casco Viejo - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX0lzT1RSTG4wUDlhS3d0VlBrYTNCNHQyaDdxSWhHd2Q1aXZBOVN0S0RKem5mRnRZUW1OZEQyLTNYZTBVbUNKOXQxdm1nVDdIX0k3TlMxSkdJQ2R1b2JjXzc1VG5TWG53eG5xcDB5a2hJQXVxejJvVHJhVWJuSExZbEw2NmxKWVgySUh5LVNB?oc=5",
+     "vremya": "2026-12-31T08:29Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Bellavista-La Palmera - RTVE.es - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFV2WEFzcnBpRE1HemVyWFFSa3dFeFVFR2s1ZENzVmZEZHFQV0toY1BOUEl0NFMtVE9CanlCbmNtYzR6NWRjY3h6Y0duX09zdkZRb1VVTlZxYWVfb0I0UVdVMElmLVhvSUNjVldDMnprMEw2OEVUQ2tlSUpxM3FtOF9NNExLeGltQ0Z5MVZYSVNMbWZGTktkS2pvQU1IY2RsRnBEeTAwRWdLMVQtQm1J?oc=5",
+     "vremya": "2026-12-31T12:08Z"
     }
    ]
   },
@@ -394,6 +435,33 @@
      "zagolovok": "Muere un hombre en el incendio de una vivienda en la localidad de Xàtiva",
      "ssylka": "https://www.20minutos.es/comunidad-valenciana/valencia/muere-un-hombre-incendio-una-vivienda-localidad-valenciana-xativa_7079429_0.html",
      "vremya": "2026-12-31T10:53Z"
+    }
+   ]
+  },
+  {
+   "tema": "Torres advierte de que con el nuevo Gobierno los inmigrantes no retornarán automáticamente - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-31T10:23Z",
+   "poslednee": "2026-12-31T10:51Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbDB3bmlVel9Obm9xTENRQXY3anVRU0RQMFNidmljTlZjdlhmb0Vub1UwVGpULVp5UGtZd21GR0pzT09ZaGtSM0pTeVBHZGJGRjhkaVpVVWdkd2ZqODJFTDN5eWEwZS1odFE?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1S0ZfbUdEOXUtV2xrUTRtbzFmRXkza1BhcjRqUllFQ3laTm1XSk5kTGFfWmdSckVkaEhFV1k5UXpLSEFfam5hT09CUjhqTkgwdnVzallPYUtUXzU5VDNVeGg1aTVLcGRmNTdBVjFVWUZMbnBrRlplWjBSYks2c1U?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Barbón ofrece diálogo al Gobierno desde la defensa innegociable del estado del bienestar - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbDB3bmlVel9Obm9xTENRQXY3anVRU0RQMFNidmljTlZjdlhmb0Vub1UwVGpULVp5UGtZd21GR0pzT09ZaGtSM0pTeVBHZGJGRjhkaVpVVWdkd2ZqODJFTDN5eWEwZS1odFE?oc=5",
+     "vremya": "2026-12-31T10:23Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Torres advierte de que con el nuevo Gobierno los inmigrantes no retornarán automáticamente - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1S0ZfbUdEOXUtV2xrUTRtbzFmRXkza1BhcjRqUllFQ3laTm1XSk5kTGFfWmdSckVkaEhFV1k5UXpLSEFfam5hT09CUjhqTkgwdnVzallPYUtUXzU5VDNVeGg1aTVLcGRmNTdBVjFVWUZMbnBrRlplWjBSYks2c1U?oc=5",
+     "vremya": "2026-12-31T10:51Z"
     }
    ]
   },
@@ -588,46 +656,6 @@
      "zagolovok": "Anthony Hopkins celebra 50 años de sobriedad: \"Logré dejar de beber con ayuda\"",
      "ssylka": "https://www.20minutos.es/gente/anthony-hopkins-celebra-50-anos-sobriedad-eso-me-podria-haber-matado_7079363_0.html",
      "vremya": "2026-12-31T08:57Z"
-    }
-   ]
-  },
-  {
-   "tema": "Resultados Elecciones Generales 2016 al Congreso en Casco Viejo - RTVE.es - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-31T08:29Z",
-   "poslednee": "2026-12-31T08:29Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX0lzT1RSTG4wUDlhS3d0VlBrYTNCNHQyaDdxSWhHd2Q1aXZBOVN0S0RKem5mRnRZUW1OZEQyLTNYZTBVbUNKOXQxdm1nVDdIX0k3TlMxSkdJQ2R1b2JjXzc1VG5TWG53eG5xcDB5a2hJQXVxejJvVHJhVWJuSExZbEw2NmxKWVgySUh5LVNB?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Casco Viejo - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX0lzT1RSTG4wUDlhS3d0VlBrYTNCNHQyaDdxSWhHd2Q1aXZBOVN0S0RKem5mRnRZUW1OZEQyLTNYZTBVbUNKOXQxdm1nVDdIX0k3TlMxSkdJQ2R1b2JjXzc1VG5TWG53eG5xcDB5a2hJQXVxejJvVHJhVWJuSExZbEw2NmxKWVgySUh5LVNB?oc=5",
-     "vremya": "2026-12-31T08:29Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los profesores en huelga pintan de verde un toro de Osborne para reivindicar la educación pública en Madrid",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-31T07:43Z",
-   "poslednee": "2026-12-31T07:43Z",
-   "ssylki": [
-    "https://www.20minutos.es/madrid/los-profesores-huelga-pintan-verde-toro-osborne-1-para-reivindicar-educacion-publica-madrid_7079353_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Los profesores en huelga pintan de verde un toro de Osborne para reivindicar la educación pública en Madrid",
-     "ssylka": "https://www.20minutos.es/madrid/los-profesores-huelga-pintan-verde-toro-osborne-1-para-reivindicar-educacion-publica-madrid_7079353_0.html",
-     "vremya": "2026-12-31T07:43Z"
     }
    ]
   }
