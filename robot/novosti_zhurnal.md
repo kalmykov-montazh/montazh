@@ -169,3 +169,4 @@
 - 30.12 19:16 | календарь забастовок: проверен, записей 6, изменилось: ничего
 - 30.12 19:16 | EN/ES: EN «Malaga Airport fog: flights diverted on 30 December, what to do if you fly on New Year's Eve» / ES «Operación salida de Año Nuevo 2027: las peores horas para viajar en coche según la DGT» | проверка: скрипт чисто
 - 30.12 21:37 | экономика ek4: 1 пост(ов): 31 декабря свет по регулируемому тарифу дешевеет на 29% за сутки | FB5 нет | проверка: скрипт чисто
+- 31.12 08:45 | утро | 🛵 31 декабря: Курьеры Glovo, Uber Eats и Just Eat бастуют с полуночи 33 часа | работа и сервисы | как встретить 1 января без доставки, что просят курьеры и что это меняет для клиента | пункты 2, 3, 4 | Demócrata, Forbes España, Merca2, El Salto | знаков 2027 | проверка: скрипт чисто
