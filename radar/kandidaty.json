@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-31T15:30Z",
+ "obnovleno": "2026-12-31T15:50Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 13 свежих",
-  "RTVE: 2 подходящих из 69 свежих",
-  "El País: 0 подходящих из 4 свежих",
+  "EFE: 0 подходящих из 11 свежих",
+  "RTVE: 2 подходящих из 77 свежих",
+  "El País: 0 подходящих из 6 свежих",
   "El Mundo: 1 подходящих из 3 свежих",
-  "20minutos: 4 подходящих из 20 свежих",
+  "20minutos: 3 подходящих из 17 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
@@ -44,6 +44,41 @@
      "zagolovok": "Pérez Llorca afirma en su discurso de Año Nuevo que pedirá al próximo Gobierno \"agua e infraestructuras\"",
      "ssylka": "https://www.20minutos.es/comunidad-valenciana/perez-llorca-afirma-su-discurso-ano-nuevo-que-exigira-proximo-gobierno-agua-financiacion-infraestructuras_7079540_0.html",
      "vremya": "2026-12-31T14:56Z"
+    }
+   ]
+  },
+  {
+   "tema": "Barbón ofrece diálogo al nuevo Gobierno desde la defensa innegociable del estado del bienestar en su discurso de fin de año",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "EFE"
+   ],
+   "pervoe": "2026-12-31T10:23Z",
+   "poslednee": "2026-12-31T15:42Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbDB3bmlVel9Obm9xTENRQXY3anVRU0RQMFNidmljTlZjdlhmb0Vub1UwVGpULVp5UGtZd21GR0pzT09ZaGtSM0pTeVBHZGJGRjhkaVpVVWdkd2ZqODJFTDN5eWEwZS1odFE?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1S0ZfbUdEOXUtV2xrUTRtbzFmRXkza1BhcjRqUllFQ3laTm1XSk5kTGFfWmdSckVkaEhFV1k5UXpLSEFfam5hT09CUjhqTkgwdnVzallPYUtUXzU5VDNVeGg1aTVLcGRmNTdBVjFVWUZMbnBrRlplWjBSYks2c1U?oc=5",
+    "https://www.20minutos.es/asturias/barbon-ofrece-dialogo-nuevo-gobierno-desde-defensa-innegociable-estado-bienestar-su-discurso-fin-ano_7079548_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Barbón ofrece diálogo al Gobierno desde la defensa innegociable del estado del bienestar - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbDB3bmlVel9Obm9xTENRQXY3anVRU0RQMFNidmljTlZjdlhmb0Vub1UwVGpULVp5UGtZd21GR0pzT09ZaGtSM0pTeVBHZGJGRjhkaVpVVWdkd2ZqODJFTDN5eWEwZS1odFE?oc=5",
+     "vremya": "2026-12-31T10:23Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Torres advierte de que con el nuevo Gobierno los inmigrantes no retornarán automáticamente - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1S0ZfbUdEOXUtV2xrUTRtbzFmRXkza1BhcjRqUllFQ3laTm1XSk5kTGFfWmdSckVkaEhFV1k5UXpLSEFfam5hT09CUjhqTkgwdnVzallPYUtUXzU5VDNVeGg1aTVLcGRmNTdBVjFVWUZMbnBrRlplWjBSYks2c1U?oc=5",
+     "vremya": "2026-12-31T10:51Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Barbón ofrece diálogo al nuevo Gobierno desde la defensa innegociable del estado del bienestar en su discurso de fin de año",
+     "ssylka": "https://www.20minutos.es/asturias/barbon-ofrece-dialogo-nuevo-gobierno-desde-defensa-innegociable-estado-bienestar-su-discurso-fin-ano_7079548_0.html",
+     "vremya": "2026-12-31T15:42Z"
     }
    ]
   },
@@ -479,33 +514,6 @@
    ]
   },
   {
-   "tema": "Torres advierte de que con el nuevo Gobierno los inmigrantes no retornarán automáticamente - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-31T10:23Z",
-   "poslednee": "2026-12-31T10:51Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbDB3bmlVel9Obm9xTENRQXY3anVRU0RQMFNidmljTlZjdlhmb0Vub1UwVGpULVp5UGtZd21GR0pzT09ZaGtSM0pTeVBHZGJGRjhkaVpVVWdkd2ZqODJFTDN5eWEwZS1odFE?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1S0ZfbUdEOXUtV2xrUTRtbzFmRXkza1BhcjRqUllFQ3laTm1XSk5kTGFfWmdSckVkaEhFV1k5UXpLSEFfam5hT09CUjhqTkgwdnVzallPYUtUXzU5VDNVeGg1aTVLcGRmNTdBVjFVWUZMbnBrRlplWjBSYks2c1U?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Barbón ofrece diálogo al Gobierno desde la defensa innegociable del estado del bienestar - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbDB3bmlVel9Obm9xTENRQXY3anVRU0RQMFNidmljTlZjdlhmb0Vub1UwVGpULVp5UGtZd21GR0pzT09ZaGtSM0pTeVBHZGJGRjhkaVpVVWdkd2ZqODJFTDN5eWEwZS1odFE?oc=5",
-     "vremya": "2026-12-31T10:23Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Torres advierte de que con el nuevo Gobierno los inmigrantes no retornarán automáticamente - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1S0ZfbUdEOXUtV2xrUTRtbzFmRXkza1BhcjRqUllFQ3laTm1XSk5kTGFfWmdSckVkaEhFV1k5UXpLSEFfam5hT09CUjhqTkgwdnVzallPYUtUXzU5VDNVeGg1aTVLcGRmNTdBVjFVWUZMbnBrRlplWjBSYks2c1U?oc=5",
-     "vremya": "2026-12-31T10:51Z"
-    }
-   ]
-  },
-  {
    "tema": "Gran apagón en Río de Janeiro para dar la bienvenida al año nuevo",
    "izdaniy": 1,
    "izdaniya": [
@@ -609,26 +617,6 @@
      "zagolovok": "La primera ministra de Japón alerta de mensajes “fraudulentos” mandados en su nombre a gobiernos extranjeros",
      "ssylka": "https://elpais.com/internacional/2026-12-31/la-primera-ministra-de-japon-alerta-de-mensajes-fraudulentos-mandados-en-su-nombre-a-gobiernos-extranjeros.html",
      "vremya": "2026-12-31T09:52Z"
-    }
-   ]
-  },
-  {
-   "tema": "Torres augura una intervención \"clara y rotunda\" de Armengol en la investidura de un nuevo Gobierno \"que no ilusiona\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2026-12-31T09:48Z",
-   "poslednee": "2026-12-31T09:48Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-torres-augura-intervencion-clara-rotunda-armengol-investidura-nuevo-gobierno-no-ilusiona-20261231104837.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Torres augura una intervención \"clara y rotunda\" de Armengol en la investidura de un nuevo Gobierno \"que no ilusiona\"",
-     "ssylka": "https://www.europapress.es/nacional/noticia-torres-augura-intervencion-clara-rotunda-armengol-investidura-nuevo-gobierno-no-ilusiona-20261231104837.html",
-     "vremya": "2026-12-31T09:48Z"
     }
    ]
   }
