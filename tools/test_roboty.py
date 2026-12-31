@@ -494,6 +494,29 @@ with _tf.TemporaryDirectory() as _td:
     if list(Path(_td).iterdir()): bad.append('отель: робот Facebook снова копирует пост в Threads, выйдет дубль')
     _tn['_crosspost']('news_evening', 'текст', Path('Обычная новость.txt'), {})
     if len(list(Path(_td).iterdir())) != 1: bad.append('обычные новости перестали копироваться в Threads')
+# 31.12.2026: пост про отель ждёт час после другого поста в Facebook, но не дольше 70 минут
+_tt = (ROOT / 'robot/textposts.py').read_text('utf-8'); _zl = []
+class _Log:
+    t = ''
+    def read_text(self, **k): return self.t
+class _Chas(_odt.datetime):
+    n = None
+    @classmethod
+    def now(cls, tz=None): return cls.n
+import types as _ty
+_zn = {'re': re, 'datetime': _ty.SimpleNamespace(datetime=_Chas, timedelta=_odt.timedelta), 'LATE_MIN': 90, 'log': _zl.append, 'LOG': _Log(), '_next_text': lambda k: Path('00 Отель две цены Мадрид.txt')}
+exec(_tt[_tt.index('def due(j):'):_tt.index('def mark(')], _zn)
+def _zhdet(vremya, zhurnal, vid='news_evening'):
+    _Chas.n = _Chas(2027, 1, 5, *map(int, vremya.split(':'))); _zn['LOG'].t = zhurnal
+    return _zn['due']({'at': '2027-01-05 18:00', 'kind': vid})
+for _zi, _zv, _zw in ((_zhdet('18:10', '2027-01-05 17:47 СРОЧНО: профиль опубликован первым, дальше группы'), None, 'через 23 минуты после срочной новости'),
+                      (_zhdet('18:10', '2027-01-05 17:30 ГОТОВО fb 2027-01-05 17:29 — ролик'), None, 'через 40 минут после ролика'),
+                      (_zhdet('18:10', '2027-01-05 17:05 ГОТОВО fb 2027-01-05 17:04 — ролик'), True, 'через 65 минут'),
+                      (_zhdet('18:10', '2027-01-05 18:05 ГОТОВО текст ua_only 2027-01-05 18:00'), True, 'украинский пост только в группах'),
+                      (_zhdet('19:12', '2027-01-05 18:44 ГОТОВО fb 2027-01-05 18:43 — ролик'), True, 'ждём не дольше 70 минут'),
+                      (_zhdet('18:10', '2027-01-05 17:47 СРОЧНО: профиль опубликован первым', 'news'), True, 'обычная новость не ждёт')):
+    if _zi is not _zv: bad.append(f'отель, пауза после другого поста: {_zw} — вышло {_zi}')
+if any('не проверил' in x for x in _zl): bad.append('отель, пауза: ошибка внутри проверки ' + _zl[-1])
 # 29.12.2026: расписание GitHub не запускает otel.yml вовремя, его будит только будильник
 if 'gh workflow run otel.yml' not in (ROOT / '.github/workflows/budilnik.yml').read_text('utf-8'): bad.append('будильник не запускает otel.yml: пост про отель не выйдет в соцсети')
 # 29.12.2026: ролик 345 вышел, а робот прислал ОШИБКУ: файл заменили, поисковая фраза в подписи другая

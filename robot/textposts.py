@@ -18,7 +18,7 @@
 # Публикуем СРАЗУ, не отложкой: в отложке Facebook выключает «Поделиться в группах».
 import json, random, re, shutil, datetime, time
 from pathlib import Path
-from common import ROOT, QUEUE, log, pause, human_click, human_type, warm_up, fb_clean, fb_note_comment
+from common import ROOT, QUEUE, LOG, log, pause, human_click, human_type, warm_up, fb_clean, fb_note_comment
 
 POSTS = ROOT / 'Брокер' / 'Посты'
 SHORT, LONG, PHOTO, DONE = POSTS / 'Коротыши', POSTS / 'Длинные', POSTS / 'Фото', POSTS / 'Опубликовано'
@@ -323,7 +323,31 @@ def due(j):
     now = datetime.datetime.now()
     if now < at:
         return None
+    if j.get('kind') == 'news_evening' and _otel_rano(at, now):
+        return None
     return (now - at).total_seconds() <= LATE_MIN * 60
+
+# 31.12.2026 (решение Евгения): пост «00 Отель…» выходит не раньше чем через час после другого поста или ролика в профиле.
+# 29.12 он вышел через 23 минуты после срочной новости и собрал мало. Ждём не дольше 70 минут, иначе due() сочтёт его опоздавшим
+OTEL_PAUZA, OTEL_ZHDAT = 60, 70
+_VYSHLO = re.compile(r'^(\d{4}-\d\d-\d\d \d\d:\d\d) (?:ГОТОВО (?:fb|лонг) |СРОЧНО: профиль опубликован|ТЕКСТ (?!.*\(срочно\)))')
+
+def _posledniy_post(text):
+    t = [m.group(1) for m in map(_VYSHLO.match, text.splitlines()[-300:]) if m]
+    return datetime.datetime.strptime(max(t), '%Y-%m-%d %H:%M') if t else None
+
+def _otel_rano(at, now):
+    try:
+        f = _next_text('news_evening')
+        if not f or not f.stem.startswith('00 Отель') or (now - at).total_seconds() >= OTEL_ZHDAT * 60:
+            return False
+        last = _posledniy_post(LOG.read_text(encoding='utf-8-sig', errors='replace'))
+        if last and 0 <= (now - last).total_seconds() < OTEL_PAUZA * 60:
+            log(f'отель ждёт: другой пост вышел в {last:%H:%M}, нужен час паузы')
+            return True
+    except Exception as e:
+        log(f'отель: паузу не проверил ({str(e)[:100]}), публикую как обычно')
+    return False
 
 def mark(j, status):
     days = _jload(DAYPLAN, {})
