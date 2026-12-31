@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-31T19:53Z",
+ "obnovleno": "2026-12-31T20:14Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 2 подходящих из 9 свежих",
-  "RTVE: 1 подходящих из 62 свежих",
+  "RTVE: 2 подходящих из 99 свежих",
   "El País: 0 подходящих из 6 свежих",
-  "El Mundo: 2 подходящих из 5 свежих",
-  "20minutos: 1 подходящих из 10 свежих",
+  "El Mundo: 0 подходящих из 2 свежих",
+  "20minutos: 1 подходящих из 8 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -165,19 +165,12 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-31T14:05Z",
+   "pervoe": "2026-12-31T16:57Z",
    "poslednee": "2026-12-31T16:57Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanlSM2NOUG5scWwzbUFIWkl6dkZqeHZPNUkzak9GTjRlcFE3QmxpQjA1YzR3bGdCbUFwQzRiVmVxQ1BDOVNKb0I2TzREY0NaWVNCZEh0UmNlNTM4RmRrcTBUQkp5bm9aSFlsdHBxM3dwUEdNTWFpVVpKa3M3dXBha2FPMnpkcmdlOU05RjJ2TlVJVnNWbC0xbzdFU0c3NkVncENCcGx2WVd6RzlUMm9LTG1MaG8xMXlYT1ZOOVlySTdGX3kyTk9QdWd0bGNIU1FfTkN4NGk1QXNnX09VdXM1TzFRaXNkdw?oc=5",
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVHVIbXFiQjJNMDRGYjQ4cmN4YWFNVjhEQ0I4Z3REN1ZhRy1hWXBWNFZjdTF1RVhERHdvQTg3ZUlMYzhrUWFvenZpVEZMX01hMExnRXVmU3p6NUtoSzJMRXdud29BV0owdS1ZbF9UR3U1WTVDRF9SX2lXLTZHS08yU0V1TnNDQ0xBTmxXYTNkU1ZBTi1iX0VfcjFLa1dWa0JwUEx0Zk92NGdFcXJxWHBWcjEta05IdlphaHFNN3JOMG1ITDVhSnV3SUdn?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Recuerdo para Urda y advertencia al futuro Gobierno nacional en el discurso de fin de año de Page - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanlSM2NOUG5scWwzbUFIWkl6dkZqeHZPNUkzak9GTjRlcFE3QmxpQjA1YzR3bGdCbUFwQzRiVmVxQ1BDOVNKb0I2TzREY0NaWVNCZEh0UmNlNTM4RmRrcTBUQkp5bm9aSFlsdHBxM3dwUEdNTWFpVVpKa3M3dXBha2FPMnpkcmdlOU05RjJ2TlVJVnNWbC0xbzdFU0c3NkVncENCcGx2WVd6RzlUMm9LTG1MaG8xMXlYT1ZOOVlySTdGX3kyTk9QdWd0bGNIU1FfTkN4NGk1QXNnX09VdXM1TzFRaXNkdw?oc=5",
-     "vremya": "2026-12-31T14:05Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "El futuro cambio de Gobierno en España marca los discursos de los presidentes autonómicos de fin de año - RTVE.es",
@@ -192,19 +185,12 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-31T14:01Z",
+   "pervoe": "2026-12-31T15:58Z",
    "poslednee": "2026-12-31T15:58Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTHVBUW9XRWR5QlZhbU1YUHFBMFNNbWFma3VZU3V1SGZhOTZXZDJNTFloSDhIZlVfZTMwMlV4ZGxCcElRd05aZ3E2R0xUN3Y0eERzaVYyX0Q0cjJCdHU5NGhkLWQtVFBjelU1aDJweFlDQW1ScXNGenBrOElrWlNQQVc2ZzZzZW9n?oc=5",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9JaFVkazN5ZFFDYkxvaENVVmhoSDdnaU1aWUU5N1hzX0NjcEFNUmpET01xUWNhT2lpZXAzWV9zR0F0WHpnTFllQ0lRZFdVV2NsY04ybnlVYWdHOVM0OWtwTzk4WmNLNzRVSjRlZld0bjA4Nkd1NWpla2l3ZEl6NnNKMFJ4RWtyd2hiVlhUeEpWcUk4cEZXUw?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Sarriá-S.Gerv. - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTHVBUW9XRWR5QlZhbU1YUHFBMFNNbWFma3VZU3V1SGZhOTZXZDJNTFloSDhIZlVfZTMwMlV4ZGxCcElRd05aZ3E2R0xUN3Y0eERzaVYyX0Q0cjJCdHU5NGhkLWQtVFBjelU1aDJweFlDQW1ScXNGenBrOElrWlNQQVc2ZzZzZW9n?oc=5",
-     "vremya": "2026-12-31T14:01Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en San Blas - RTVE.es - RTVE.es",
