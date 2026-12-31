@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-31T18:32Z",
+ "obnovleno": "2026-12-31T18:52Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 12 свежих",
-  "RTVE: 1 подходящих из 33 свежих",
+  "EFE: 1 подходящих из 11 свежих",
+  "RTVE: 1 подходящих из 45 свежих",
   "El País: 0 подходящих из 2 свежих",
-  "El Mundo: 2 подходящих из 10 свежих",
-  "20minutos: 0 подходящих из 8 свежих",
+  "El Mundo: 2 подходящих из 8 свежих",
+  "20minutos: 0 подходящих из 9 свежих",
   "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -308,46 +308,6 @@
      "zagolovok": "⭕ Pirotecnia: pólvora bajo ordenanza, multas de hasta 600.000 euros. - RTVE Stories",
      "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oQVdBT1A2SlZDY1RrVXp2OVFKWHk1c1ZhTUNDMzBaS3hIWHFWbzdlT1hHQUVkMlJzTGpzRE12TnRlWEtpcVpqQk51OWNLZUNnRURCcG1Cb1VpYjJpVFd0SEFEaWNzNUUxTngzXzEtQlRQbm9sYjl3Tmd0aE5KY0E?oc=5",
      "vremya": "2026-12-31T12:54Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PSOE ve «increíble» que Feijóo vaya a la investidura sin conocerse el acuerdo con Vox - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-31T12:52Z",
-   "poslednee": "2026-12-31T12:52Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zZFVESXFOaERVX0RmRGRDbUo5WDZuU18zVVQ2QWhhRURycnR0RFZYYWZ1V2I3elBOZmpHTGZaX19HZ1BydHA1Sl96Z2F1THBrNm5IejJUWVBqcmxod0RpY1MwaUVraWNaX1A1b2dUenNqdFFlRFYtLW9B?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El PSOE ve «increíble» que Feijóo vaya a la investidura sin conocerse el acuerdo con Vox - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zZFVESXFOaERVX0RmRGRDbUo5WDZuU18zVVQ2QWhhRURycnR0RFZYYWZ1V2I3elBOZmpHTGZaX19HZ1BydHA1Sl96Z2F1THBrNm5IejJUWVBqcmxod0RpY1MwaUVraWNaX1A1b2dUenNqdFFlRFYtLW9B?oc=5",
-     "vremya": "2026-12-31T12:52Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno cubano libera al líder opositor Manuel Costa Morúa",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-31T12:42Z",
-   "poslednee": "2026-12-31T12:42Z",
-   "ssylki": [
-    "https://www.elmundo.es/internacional/2026/12/31/6b364c9821efa039548b456e.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El Gobierno cubano libera al líder opositor Manuel Costa Morúa",
-     "ssylka": "https://www.elmundo.es/internacional/2026/12/31/6b364c9821efa039548b456e.html",
-     "vremya": "2026-12-31T12:42Z"
     }
    ]
   }
