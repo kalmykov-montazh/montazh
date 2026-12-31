@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-31T20:34Z",
+ "obnovleno": "2026-12-31T20:54Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 12 свежих",
-  "RTVE: 2 подходящих из 73 свежих",
+  "EFE: 1 подходящих из 10 свежих",
+  "RTVE: 1 подходящих из 100 свежих",
   "El País: 1 подходящих из 7 свежих",
   "El Mundo: 0 подходящих из 7 свежих",
-  "20minutos: 1 подходящих из 8 свежих",
+  "20minutos: 1 подходящих из 10 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -263,26 +263,6 @@
      "zagolovok": "Pérez Llorca afirma en su discurso de Año Nuevo que pedirá al próximo Gobierno \"agua e infraestructuras\"",
      "ssylka": "https://www.20minutos.es/comunidad-valenciana/perez-llorca-afirma-su-discurso-ano-nuevo-que-exigira-proximo-gobierno-agua-financiacion-infraestructuras_7079540_0.html",
      "vremya": "2026-12-31T14:56Z"
-    }
-   ]
-  },
-  {
-   "tema": "Seis menores intoxicados por la mala combustión de una caldera de butano en una vivienda en Ciudad Real",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-31T14:41Z",
-   "poslednee": "2026-12-31T14:41Z",
-   "ssylki": [
-    "https://www.20minutos.es/castilla-la-mancha/ciudadreal/seis-menores-intoxicados-por-mala-combustion-una-caldera-butano-una-vivienda-ciudad-real_7079534_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Seis menores intoxicados por la mala combustión de una caldera de butano en una vivienda en Ciudad Real",
-     "ssylka": "https://www.20minutos.es/castilla-la-mancha/ciudadreal/seis-menores-intoxicados-por-mala-combustion-una-caldera-butano-una-vivienda-ciudad-real_7079534_0.html",
-     "vremya": "2026-12-31T14:41Z"
     }
    ]
   }
