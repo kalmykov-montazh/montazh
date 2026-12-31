@@ -99,8 +99,8 @@
 2026-12-18 | https://kalmykovgroup.com/polezno/propiska-v-ispanii-empadronamiento-kak-sdelat | 19.12 запрошен
 2026-12-18 | https://kalmykovgroup.com/polezno/ukrainskie-prava-v-ispanii-kogda-menyat | 19.12 запрошен
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/arenda-kvartiry-v-ispanii-polnyy-gayd | 22.12
-2026-12-18 | https://kalmykovgroup.com/shkoly/euroace/ua | 
-2026-12-24 | https://kalmykovgroup.com/kondicionery/ | 
+2026-12-18 | https://kalmykovgroup.com/shkoly/euroace/ua | 31.12 запрошено
+2026-12-24 | https://kalmykovgroup.com/kondicionery/ | 31.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/kalkulyator/rastamozhka/ | 21.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/shkoly/espanole/ | 24.12 запрошено
 2026-12-24 | https://kalmykovgroup.com/mebel/ | 25.12 уже в индексе
@@ -118,8 +118,8 @@
 2026-12-18 | https://kalmykovgroup.com/gaidy/shtrafy-v-ispanii | 22.12
 2026-12-18 | https://kalmykovgroup.com/polezno/nalog-pri-pokupke-kvartiry-valensiya | 29.12 запрошено
 2026-12-18 | https://kalmykovgroup.com/polezno/sezd-so-semnoy-kvartiry-ranshe-sroka | 29.12 запрошено
-2026-12-18 | https://kalmykovgroup.com/polezno/ua/chto-derzhat-doma-na-sluchay-otklyucheniya-sveta | 
-2026-12-18 | https://kalmykovgroup.com/polezno/ua/nalog-pri-pokupke-kvartiry-valensiya | 
+2026-12-18 | https://kalmykovgroup.com/polezno/ua/chto-derzhat-doma-na-sluchay-otklyucheniya-sveta | 31.12 запрошено
+2026-12-18 | https://kalmykovgroup.com/polezno/ua/nalog-pri-pokupke-kvartiry-valensiya | 31.12 запрошено
 2026-12-18 | https://kalmykovgroup.com/polezno/rasprodazhi-v-ispanii-yanvar-2027 | 24.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/polezno/ua/podarki-na-den-koroley-6-yanvarya-v-ispanii | 30.12 уже в индексе
 2026-12-18 | https://kalmykovgroup.com/polezno/skolko-deneg-nuzhno-chtoby-zaehat-v-kvartiru-valensiya | 24.12 запрошено
@@ -250,5 +250,5 @@
 2026-12-29 | https://obmen-gagarina.site/ru/korysne/dolar-staroho-zrazka-bilyi-i-synii | 30.12 запрошено
 2026-12-27 | https://obmen-gagarina.site/ru/obmin-dolariv-na-yevro | 
 2026-12-30 | https://kalmykovgroup.com/es/guias/arraigo-denegado-motivos-plazos-que-hacer | 30.12 уже в индексе
-2026-12-31 | https://kalmykovgroup.com/polezno/vnzh-bez-prava-na-rabotu-posle-vremennoy-zashchity | 
-2026-12-31 | https://kalmykovgroup.com/polezno/ua/vnzh-bez-prava-na-rabotu-posle-vremennoy-zashchity | 
+2026-12-31 | https://kalmykovgroup.com/polezno/vnzh-bez-prava-na-rabotu-posle-vremennoy-zashchity | 31.12 запрошено
+2026-12-31 | https://kalmykovgroup.com/polezno/ua/vnzh-bez-prava-na-rabotu-posle-vremennoy-zashchity | 31.12 запрошено
