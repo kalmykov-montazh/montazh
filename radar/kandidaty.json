@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-31T12:48Z",
+ "obnovleno": "2026-12-31T13:08Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 14 свежих",
-  "RTVE: 2 подходящих из 92 свежих",
-  "El País: 2 подходящих из 14 свежих",
-  "El Mundo: 3 подходящих из 12 свежих",
-  "20minutos: 2 подходящих из 24 свежих",
+  "EFE: 1 подходящих из 19 свежих",
+  "RTVE: 2 подходящих из 75 свежих",
+  "El País: 3 подходящих из 15 свежих",
+  "El Mundo: 3 подходящих из 10 свежих",
+  "20minutos: 1 подходящих из 27 свежих",
   "Europa Press: 0 подходящих из 3 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
@@ -85,6 +85,46 @@
      "zagolovok": "Feijóo abrirá una ronda de contactos el 7 de enero con todos los grupos para buscar \"puntos de encuentro\" antes de su investidura",
      "ssylka": "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
      "vremya": "2026-12-31T08:40Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2026-12-31T13:03Z",
+   "poslednee": "2026-12-31T13:03Z",
+   "ssylki": [
+    "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
+     "ssylka": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
+     "vremya": "2026-12-31T13:03Z"
+    }
+   ]
+  },
+  {
+   "tema": "El PSOE ve «increíble» que Feijóo vaya a la investidura sin conocerse el acuerdo con Vox - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-31T12:52Z",
+   "poslednee": "2026-12-31T12:52Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zZFVESXFOaERVX0RmRGRDbUo5WDZuU18zVVQ2QWhhRURycnR0RFZYYWZ1V2I3elBOZmpHTGZaX19HZ1BydHA1Sl96Z2F1THBrNm5IejJUWVBqcmxod0RpY1MwaUVraWNaX1A1b2dUenNqdFFlRFYtLW9B?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El PSOE ve «increíble» que Feijóo vaya a la investidura sin conocerse el acuerdo con Vox - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zZFVESXFOaERVX0RmRGRDbUo5WDZuU18zVVQ2QWhhRURycnR0RFZYYWZ1V2I3elBOZmpHTGZaX19HZ1BydHA1Sl96Z2F1THBrNm5IejJUWVBqcmxod0RpY1MwaUVraWNaX1A1b2dUenNqdFFlRFYtLW9B?oc=5",
+     "vremya": "2026-12-31T12:52Z"
     }
    ]
   },
@@ -547,26 +587,6 @@
      "zagolovok": "Los profesores en huelga pintan de verde un toro de Osborne para reivindicar la educación pública en Madrid",
      "ssylka": "https://www.20minutos.es/madrid/los-profesores-huelga-pintan-verde-toro-osborne-1-para-reivindicar-educacion-publica-madrid_7079353_0.html",
      "vremya": "2026-12-31T07:43Z"
-    }
-   ]
-  },
-  {
-   "tema": "Mañanita de niebla, tarde de paseo",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-31T06:53Z",
-   "poslednee": "2026-12-31T06:53Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/mananita-niebla-tarde-paseo_7079220_3.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Mañanita de niebla, tarde de paseo",
-     "ssylka": "https://www.20minutos.es/nacional/mananita-niebla-tarde-paseo_7079220_3.html",
-     "vremya": "2026-12-31T06:53Z"
     }
    ]
   }
