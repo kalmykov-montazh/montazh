@@ -1,9 +1,9 @@
 {
- "obnovleno": "2026-12-31T16:03Z",
+ "obnovleno": "2026-12-31T16:10Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 12 свежих",
-  "RTVE: 1 подходящих из 81 свежих",
+  "EFE: 0 подходящих из 13 свежих",
+  "RTVE: 0 подходящих из 81 свежих",
   "El País: 0 подходящих из 6 свежих",
   "El Mundo: 1 подходящих из 3 свежих",
   "20minutos: 4 подходящих из 19 свежих",
@@ -418,21 +418,14 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-31T10:05Z",
+   "pervoe": "2026-12-31T10:11Z",
    "poslednee": "2026-12-31T11:52Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zNW0tOTVoY0pmSzllZFFhRGhjWUJFR3lTTm8tSlJWTlE4X21hYzZab3d5TzJMQjFFLWFLdnFfYTVNUlktRDN0Q1BGQmcwdTVEOTlPWkZ0OExaSjlRVDN5LWxEZW5fREdsU3Y4cVp0bHlCakZvRWpyR3lIT05Mcmc?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uT2I5MS1lYjJQczJ5RTAyaHNfckl2U1FDQ3NqSDRaX2d4aEt3Vzd0VVVJQzE4UDU4NUxkWHBXUUxYWV9nWHAxM2I2VEl5bVpmSjVUX1RySF9Ha0JXanIzZUZSbFhBSFdUNnZWckdKTV94Z2RUSzZDU1psRUFZZkE?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VX29DN1A4MU9kRmpQb3dyQWRjVkhvVmxjVThWRXhUQXAtakZkeTV1SE4tX3c0LTQybXlVNVZHaFNVVnhzNGk5cThRRHFYdkQ2eGRIVXF4Um0ydDBLdVc5NUJaamFXU2UwZVRRTmw4QnNhNVJSa0xGZ3V3eG1YdjQ?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YUW9sOENKSldlaW9zVkZIWm8zNkUtdGpHb3FiWkQtVVU2NWJMcnBYTkFjTkkwWWh1UkpDWTc0RUItbDloOFlnMzByZkdkVGxzZHlka3hIeDF4YWJWdW02c1ctQ0szN3VWNHMtUkpqN2x6RFpRU19NZ1lnNFdvQk0?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "⭕ El PP aboga por un gobierno de coalición con Vox para \"darle estabilidad a la legislatura\". - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zNW0tOTVoY0pmSzllZFFhRGhjWUJFR3lTTm8tSlJWTlE4X21hYzZab3d5TzJMQjFFLWFLdnFfYTVNUlktRDN0Q1BGQmcwdTVEOTlPWkZ0OExaSjlRVDN5LWxEZW5fREdsU3Y4cVp0bHlCakZvRWpyR3lIT05Mcmc?oc=5",
-     "vremya": "2026-12-31T10:05Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "🔴 El Gobierno de Ayuso recurre al Constitucional el último decreto de Vivienda: este año, el alquiler, en máximos en la Comunidad de Madrid. - RTVE Stories",
@@ -570,33 +563,6 @@
      "zagolovok": "Jorge Rey pronóstica más frío en España por \"una tremenda borrasca que dejará mucha nieve y frío en el este de Europa\"",
      "ssylka": "https://www.20minutos.es/gonzoo/jorge-rey-pronostica-mas-frio-espana-tremenda-borrasca-dejara-mucha-nieve-frio-este-europa_7079399_0.html",
      "vremya": "2026-12-31T10:16Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Gobierno señala que trabaja para \"despejar todos los espacios\" de migrantes en Ceuta, pero advierte que \"siempre\" van a llegar",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-31T10:10Z",
-   "poslednee": "2026-12-31T10:10Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/gobierno-senala-que-trabaja-para-despejar-todos-los-espacios-migrante-ceuta-pero-advierte-que-siempre-van-llegar_7079407_0.html",
-    "https://www.20minutos.es/nacional/gobierno-senala-que-trabaja-para-despejar-todos-los-espacios-migrante-ceuta-pero-advierte-que-siempre-van-llegar_7079407_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno señala que trabaja para \"despejar todos los espacios\" de inmigrantes en Ceuta, pero advierte que \"siempre\" van a llegar",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-senala-que-trabaja-para-despejar-todos-los-espacios-migrante-ceuta-pero-advierte-que-siempre-van-llegar_7079407_0.html",
-     "vremya": "2026-12-31T10:10Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Gobierno señala que trabaja para \"despejar todos los espacios\" de migrantes en Ceuta, pero advierte que \"siempre\" van a llegar",
-     "ssylka": "https://www.20minutos.es/nacional/gobierno-senala-que-trabaja-para-despejar-todos-los-espacios-migrante-ceuta-pero-advierte-que-siempre-van-llegar_7079407_0.html",
-     "vremya": "2026-12-31T10:10Z"
     }
    ]
   }
