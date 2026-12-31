@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+31.12 Святой год в Сантьяго 2027 | https://kalmykovgroup.com/novosti/2026-12-31-v-santyago-otkryli-svyatuyu-dver-v-2027-godu-zhdut-million-p | полная
 31.12 С 1 января платные автострады дорожают до 567 за г | https://kalmykovgroup.com/novosti/2026-12-31-s-1-yanvarya-platnye-avtostrady-dorozhayut-do-5-67-za-god | коротко
 31.12 01 Что меняется с 1 января | https://kalmykovgroup.com/novosti/2026-12-31-s-1-yanvarya-minimalnaya-zarplata-1-286-pensii-vyrastut-benz | полная
 31.12 Забастовка курьеров на Новый год | https://kalmykovgroup.com/novosti/2026-12-31-kurery-glovo-uber-eats-i-just-eat-bastuyut-s-polunochi-33-ch | полная
@@ -38,4 +39,3 @@
 22.12 Гордо лотерея | https://kalmykovgroup.com/novosti/2026-12-22-gordo-dostalsya-nomeru-11076-po-400-000-na-desyatuyu | полная
 22.12 Рождественская лотерея сегодня розыгрыш | https://kalmykovgroup.com/novosti/2026-12-22-lotereya-razdaet-segodnya-2-870-mln-gordo-platit-400-000-na | полная
 21.12 Кибератака на дорожную службу | https://kalmykovgroup.com/novosti/2026-12-21-kiberataka-na-dorozhnuyu-sluzhbu-ispanii-prava-v-telefone-mo | полная
-21.12 Забастовка транспорта перенесена на январь | https://kalmykovgroup.com/novosti/2026-12-21-zabastovku-23-i-24-dekabrya-otmenili-s-15-yanvarya-grozit-be | полная
