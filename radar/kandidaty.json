@@ -1,14 +1,13 @@
 {
- "obnovleno": "2026-12-31T12:08Z",
+ "obnovleno": "2026-12-31T12:28Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 14 свежих",
-  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "RTVE: 0 подходящих из 0 свежих",
-  "El País: 2 подходящих из 8 свежих",
-  "El Mundo: 4 подходящих из 13 свежих",
-  "20minutos: 5 подходящих из 24 свежих",
-  "Europa Press: 0 подходящих из 0 свежих",
+  "EFE: 1 подходящих из 12 свежих",
+  "RTVE: 1 подходящих из 100 свежих",
+  "El País: 2 подходящих из 11 свежих",
+  "El Mundo: 4 подходящих из 12 свежих",
+  "20minutos: 2 подходящих из 25 свежих",
+  "Europa Press: 0 подходящих из 4 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
@@ -126,6 +125,40 @@
      "zagolovok": "El ministro de Hacienda en funciones admite que hay que \"correr más\" para prevenir los ciberataques",
      "ssylka": "https://www.elmundo.es/espana/2026/12/31/6b3553b9e4d4d84a0c8b456f.html",
      "vremya": "2026-12-31T11:50Z"
+    }
+   ]
+  },
+  {
+   "tema": "⭕ Feijóo prefiere que Vox entre en su gobierno; Abascal insiste en el programa. - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-31T10:05Z",
+   "poslednee": "2026-12-31T11:31Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zNW0tOTVoY0pmSzllZFFhRGhjWUJFR3lTTm8tSlJWTlE4X21hYzZab3d5TzJMQjFFLWFLdnFfYTVNUlktRDN0Q1BGQmcwdTVEOTlPWkZ0OExaSjlRVDN5LWxEZW5fREdsU3Y4cVp0bHlCakZvRWpyR3lIT05Mcmc?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uT2I5MS1lYjJQczJ5RTAyaHNfckl2U1FDQ3NqSDRaX2d4aEt3Vzd0VVVJQzE4UDU4NUxkWHBXUUxYWV9nWHAxM2I2VEl5bVpmSjVUX1RySF9Ha0JXanIzZUZSbFhBSFdUNnZWckdKTV94Z2RUSzZDU1psRUFZZkE?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VX29DN1A4MU9kRmpQb3dyQWRjVkhvVmxjVThWRXhUQXAtakZkeTV1SE4tX3c0LTQybXlVNVZHaFNVVnhzNGk5cThRRHFYdkQ2eGRIVXF4Um0ydDBLdVc5NUJaamFXU2UwZVRRTmw4QnNhNVJSa0xGZ3V3eG1YdjQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "⭕ El PP aboga por un gobierno de coalición con Vox para \"darle estabilidad a la legislatura\". - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zNW0tOTVoY0pmSzllZFFhRGhjWUJFR3lTTm8tSlJWTlE4X21hYzZab3d5TzJMQjFFLWFLdnFfYTVNUlktRDN0Q1BGQmcwdTVEOTlPWkZ0OExaSjlRVDN5LWxEZW5fREdsU3Y4cVp0bHlCakZvRWpyR3lIT05Mcmc?oc=5",
+     "vremya": "2026-12-31T10:05Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔴 El Gobierno de Ayuso recurre al Constitucional el último decreto de Vivienda: este año, el alquiler, en máximos en la Comunidad de Madrid. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uT2I5MS1lYjJQczJ5RTAyaHNfckl2U1FDQ3NqSDRaX2d4aEt3Vzd0VVVJQzE4UDU4NUxkWHBXUUxYWV9nWHAxM2I2VEl5bVpmSjVUX1RySF9Ha0JXanIzZUZSbFhBSFdUNnZWckdKTV94Z2RUSzZDU1psRUFZZkE?oc=5",
+     "vremya": "2026-12-31T10:11Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "⭕ Feijóo prefiere que Vox entre en su gobierno; Abascal insiste en el programa. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VX29DN1A4MU9kRmpQb3dyQWRjVkhvVmxjVThWRXhUQXAtakZkeTV1SE4tX3c0LTQybXlVNVZHaFNVVnhzNGk5cThRRHFYdkQ2eGRIVXF4Um0ydDBLdVc5NUJaamFXU2UwZVRRTmw4QnNhNVJSa0xGZ3V3eG1YdjQ?oc=5",
+     "vremya": "2026-12-31T11:31Z"
     }
    ]
   },
@@ -253,33 +286,6 @@
      "zagolovok": "Jorge Rey pronóstica más frío en España por \"una tremenda borrasca que dejará mucha nieve y frío en el este de Europa\"",
      "ssylka": "https://www.20minutos.es/gonzoo/jorge-rey-pronostica-mas-frio-espana-tremenda-borrasca-dejara-mucha-nieve-frio-este-europa_7079399_0.html",
      "vremya": "2026-12-31T10:16Z"
-    }
-   ]
-  },
-  {
-   "tema": "🔴 El Gobierno de Ayuso recurre al Constitucional el último decreto de Vivienda: este año, el alquiler, en máximos en la Comunidad de Madrid. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-31T10:05Z",
-   "poslednee": "2026-12-31T10:11Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zNW0tOTVoY0pmSzllZFFhRGhjWUJFR3lTTm8tSlJWTlE4X21hYzZab3d5TzJMQjFFLWFLdnFfYTVNUlktRDN0Q1BGQmcwdTVEOTlPWkZ0OExaSjlRVDN5LWxEZW5fREdsU3Y4cVp0bHlCakZvRWpyR3lIT05Mcmc?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uT2I5MS1lYjJQczJ5RTAyaHNfckl2U1FDQ3NqSDRaX2d4aEt3Vzd0VVVJQzE4UDU4NUxkWHBXUUxYWV9nWHAxM2I2VEl5bVpmSjVUX1RySF9Ha0JXanIzZUZSbFhBSFdUNnZWckdKTV94Z2RUSzZDU1psRUFZZkE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "⭕ El PP aboga por un gobierno de coalición con Vox para \"darle estabilidad a la legislatura\". - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zNW0tOTVoY0pmSzllZFFhRGhjWUJFR3lTTm8tSlJWTlE4X21hYzZab3d5TzJMQjFFLWFLdnFfYTVNUlktRDN0Q1BGQmcwdTVEOTlPWkZ0OExaSjlRVDN5LWxEZW5fREdsU3Y4cVp0bHlCakZvRWpyR3lIT05Mcmc?oc=5",
-     "vremya": "2026-12-31T10:05Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "🔴 El Gobierno de Ayuso recurre al Constitucional el último decreto de Vivienda: este año, el alquiler, en máximos en la Comunidad de Madrid. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uT2I5MS1lYjJQczJ5RTAyaHNfckl2U1FDQ3NqSDRaX2d4aEt3Vzd0VVVJQzE4UDU4NUxkWHBXUUxYWV9nWHAxM2I2VEl5bVpmSjVUX1RySF9Ha0JXanIzZUZSbFhBSFdUNnZWckdKTV94Z2RUSzZDU1psRUFZZkE?oc=5",
-     "vremya": "2026-12-31T10:11Z"
     }
    ]
   },
@@ -463,19 +469,12 @@
    "izdaniya": [
     "RTVE"
    ],
-   "pervoe": "2026-12-31T06:17Z",
+   "pervoe": "2026-12-31T08:29Z",
    "poslednee": "2026-12-31T08:29Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU3BFOS1HYUo4ZFh1b0txQ29EemRLMzNMcUlKSVI3bzFlRllRYk5FS1dOMlBNWDdRVmxOZGpUV1Q4OEZPcnJhY19SSnEtQnhWb0FBQnJYMms0cHQyTmZKelAwUkMxTWdka21sZ0hucXNFTFpZMTZseGVWTnlTRXJWdEFfN2ZHeTRGZDdsMlN6Q0dDdF9DLW1sY213UzdEZDR5dEUyTkkzZmt5Zjg?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX0lzT1RSTG4wUDlhS3d0VlBrYTNCNHQyaDdxSWhHd2Q1aXZBOVN0S0RKem5mRnRZUW1OZEQyLTNYZTBVbUNKOXQxdm1nVDdIX0k3TlMxSkdJQ2R1b2JjXzc1VG5TWG53eG5xcDB5a2hJQXVxejJvVHJhVWJuSExZbEw2NmxKWVgySUh5LVNB?oc=5"
    ],
    "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Este-Alcosa-Torreblanca - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU3BFOS1HYUo4ZFh1b0txQ29EemRLMzNMcUlKSVI3bzFlRllRYk5FS1dOMlBNWDdRVmxOZGpUV1Q4OEZPcnJhY19SSnEtQnhWb0FBQnJYMms0cHQyTmZKelAwUkMxTWdka21sZ0hucXNFTFpZMTZseGVWTnlTRXJWdEFfN2ZHeTRGZDdsMlN6Q0dDdF9DLW1sY213UzdEZDR5dEUyTkkzZmt5Zjg?oc=5",
-     "vremya": "2026-12-31T06:17Z"
-    },
     {
      "izd": "RTVE",
      "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Casco Viejo - RTVE.es - RTVE.es",
@@ -548,53 +547,6 @@
      "zagolovok": "La borrasca Eric despide 2026 con ocho comunidades en aviso por nieve, viento y olas de hasta ocho metros",
      "ssylka": "https://www.20minutos.es/nacional/borrasca-eric-despide-2026-con-ocho-comunidades-aviso-por-nieve-viento-olas-hasta-ocho-metros_7079246_0.html",
      "vremya": "2026-12-31T06:31Z"
-    }
-   ]
-  },
-  {
-   "tema": "Alerta por una explosión e incendio en una vivienda de Carabanchel: 9 personas atendidas, 4 de ellas policías",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-31T06:25Z",
-   "poslednee": "2026-12-31T06:25Z",
-   "ssylki": [
-    "https://www.20minutos.es/madrid/nueve-personas-atendidas-cuatro-ellas-policias-tras-explosion-posterior-incendio-una-vivienda-carabanchel_7079343_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Alerta por una explosión e incendio en una vivienda de Carabanchel: 9 personas atendidas, 4 de ellas policías",
-     "ssylka": "https://www.20minutos.es/madrid/nueve-personas-atendidas-cuatro-ellas-policias-tras-explosion-posterior-incendio-una-vivienda-carabanchel_7079343_0.html",
-     "vremya": "2026-12-31T06:25Z"
-    }
-   ]
-  },
-  {
-   "tema": "Desde la detención de Maduro hasta las elecciones del 29N: lo más destacado de 2026, en fotos",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-31T06:13Z",
-   "poslednee": "2026-12-31T06:13Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/desde-detencion-maduro-hasta-las-elecciones-29n-mas-destacado-2026-fotos_7072427_1.html",
-    "https://www.20minutos.es/nacional/desde-detencion-maduro-hasta-las-elecciones-29n-mas-destacado-2026-fotos_7072427_1.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "De la detención de Maduro a las elecciones del 29N: lo más destacado de 2026, en fotos",
-     "ssylka": "https://www.20minutos.es/nacional/desde-detencion-maduro-hasta-las-elecciones-29n-mas-destacado-2026-fotos_7072427_1.html",
-     "vremya": "2026-12-31T06:13Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Desde la detención de Maduro hasta las elecciones del 29N: lo más destacado de 2026, en fotos",
-     "ssylka": "https://www.20minutos.es/nacional/desde-detencion-maduro-hasta-las-elecciones-29n-mas-destacado-2026-fotos_7072427_1.html",
-     "vremya": "2026-12-31T06:13Z"
     }
    ]
   }
