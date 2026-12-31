@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+31.12 С 1 января платные автострады дорожают до 567 за г | https://kalmykovgroup.com/novosti/2026-12-31-s-1-yanvarya-platnye-avtostrady-dorozhayut-do-5-67-za-god | коротко
 31.12 01 Что меняется с 1 января | https://kalmykovgroup.com/novosti/2026-12-31-s-1-yanvarya-minimalnaya-zarplata-1-286-pensii-vyrastut-benz | полная
 31.12 Забастовка курьеров на Новый год | https://kalmykovgroup.com/novosti/2026-12-31-kurery-glovo-uber-eats-i-just-eat-bastuyut-s-polunochi-33-ch | полная
 30.12 Премьера выбирают 13 января | https://kalmykovgroup.com/novosti/2026-12-30-novogo-premera-vybirayut-13-yanvarya-za-feyhoo-zhdut-186-gol | полная
@@ -38,4 +39,3 @@
 22.12 Рождественская лотерея сегодня розыгрыш | https://kalmykovgroup.com/novosti/2026-12-22-lotereya-razdaet-segodnya-2-870-mln-gordo-platit-400-000-na | полная
 21.12 Кибератака на дорожную службу | https://kalmykovgroup.com/novosti/2026-12-21-kiberataka-na-dorozhnuyu-sluzhbu-ispanii-prava-v-telefone-mo | полная
 21.12 Забастовка транспорта перенесена на январь | https://kalmykovgroup.com/novosti/2026-12-21-zabastovku-23-i-24-dekabrya-otmenili-s-15-yanvarya-grozit-be | полная
-21.12 Фейхоо и Vox договор о парламенте | https://kalmykovgroup.com/novosti/2026-12-21-pp-i-vox-dogovorilis-kto-vozglavit-novyy-parlament-ispanii | полная
