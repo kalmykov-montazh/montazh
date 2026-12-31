@@ -1,12 +1,12 @@
 {
- "obnovleno": "2026-12-31T19:33Z",
+ "obnovleno": "2026-12-31T19:53Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 2 подходящих из 9 свежих",
-  "RTVE: 1 подходящих из 80 свежих",
-  "El País: 0 подходящих из 4 свежих",
-  "El Mundo: 2 подходящих из 3 свежих",
-  "20minutos: 0 подходящих из 4 свежих",
+  "RTVE: 1 подходящих из 66 свежих",
+  "El País: 0 подходящих из 6 свежих",
+  "El Mundo: 2 подходящих из 5 свежих",
+  "20minutos: 1 подходящих из 10 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -60,6 +60,26 @@
    ]
   },
   {
+   "tema": "Comprobar Bonoloto: resultados de hoy, jueves 31 de diciembre de 2026",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2026-12-31T19:00Z",
+   "poslednee": "2026-12-31T19:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-jueves-31-diciembre-2026_7079568_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Comprobar Bonoloto: resultados de hoy, jueves 31 de diciembre de 2026",
+     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-jueves-31-diciembre-2026_7079568_0.html",
+     "vremya": "2026-12-31T19:00Z"
+    }
+   ]
+  },
+  {
    "tema": "El desempleo en Colombia cae al 8,2 % en noviembre, 0,2 puntos menos que en octubre - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
@@ -76,6 +96,26 @@
      "zagolovok": "El desempleo en Colombia cae al 8,2 % en noviembre, 0,2 puntos menos que en octubre - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HYmpHZlZoWDNrNVd1TFNMRmpHYUVLRUNoVlAtQTQwZEhxblNXeVVGM0U0bVNjajNyNkhFLUNhS3BESFhqVXE1cUo4aTV2Z3BMTDdMS2ZIRVAtNkFFTEF1MU0ySDE0V0Jac0VHMkc4WmhxZmtTTkZaOXlZU1k?oc=5",
      "vremya": "2026-12-31T18:54Z"
+    }
+   ]
+  },
+  {
+   "tema": "Sorteo de la Lotería Bonoloto del 31/12/2026 - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2026-12-31T18:37Z",
+   "poslednee": "2026-12-31T18:37Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWXlrdkpWNU1JUVZEejJiTHJ6bE1PXzROVnRIaDFkdjlIMnNhc2UzMU9ET3hEYkFHdWtMeWFTT25DSGEybjVOVUZ6cHg5RzVNZnQzY1ZmeUN5TGQ5TGZsMkpBOWdIYXNXeU9tT1FydWsxbXVZOXV5NnYwcDQzM0VWYS0yZkcwR3JqMHRzM0hRaw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Sorteo de la Lotería Bonoloto del 31/12/2026 - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWXlrdkpWNU1JUVZEejJiTHJ6bE1PXzROVnRIaDFkdjlIMnNhc2UzMU9ET3hEYkFHdWtMeWFTT25DSGEybjVOVUZ6cHg5RzVNZnQzY1ZmeUN5TGQ5TGZsMkpBOWdIYXNXeU9tT1FydWsxbXVZOXV5NnYwcDQzM0VWYS0yZkcwR3JqMHRzM0hRaw?oc=5",
+     "vremya": "2026-12-31T18:37Z"
     }
    ]
   },
@@ -250,46 +290,6 @@
      "zagolovok": "Un autónomo de 67 años pide la jubilación con deudas con la Seguridad Social: tiene 30 días para pagarlas o no cobrará la pensión desde el primer día",
      "ssylka": "https://www.expansion.com/economia/2026/12/31/autonomo-67-anos-pide-jubilacion-deudas-seguridad-social-30-dias-pagarlas-cobrara-pension-primer-dia.html",
      "vremya": "2026-12-31T14:27Z"
-    }
-   ]
-  },
-  {
-   "tema": "De las transparencias a los flecos: las tendencias que te ayudarán a brillar en Fin de Año",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-31T13:41Z",
-   "poslednee": "2026-12-31T13:41Z",
-   "ssylki": [
-    "https://www.20minutos.es/mujer/moda/los-flecos-las-transparencias-las-tendencias-que-te-ayudaran-brillar-fin-ano_7077904_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "De las transparencias a los flecos: las tendencias que te ayudarán a brillar en Fin de Año",
-     "ssylka": "https://www.20minutos.es/mujer/moda/los-flecos-las-transparencias-las-tendencias-que-te-ayudaran-brillar-fin-ano_7077904_0.html",
-     "vremya": "2026-12-31T13:41Z"
-    }
-   ]
-  },
-  {
-   "tema": "Pradales pide confianza en su mensaje de Año Nuevo y promete resultados en vivienda y en seguridad",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-31T13:36Z",
-   "poslednee": "2026-12-31T13:36Z",
-   "ssylki": [
-    "https://www.20minutos.es/pais-vasco/pradales-pide-confianza-su-mensaje-ano-nuevo-promete-resultados-vivienda-seguridad-2027_7079511_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Pradales pide confianza en su mensaje de Año Nuevo y promete resultados en vivienda y en seguridad",
-     "ssylka": "https://www.20minutos.es/pais-vasco/pradales-pide-confianza-su-mensaje-ano-nuevo-promete-resultados-vivienda-seguridad-2027_7079511_0.html",
-     "vremya": "2026-12-31T13:36Z"
     }
    ]
   }
