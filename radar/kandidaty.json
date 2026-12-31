@@ -1,12 +1,13 @@
 {
- "obnovleno": "2026-12-31T16:31Z",
+ "obnovleno": "2026-12-31T16:51Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 11 свежих",
-  "RTVE: 0 подходящих из 69 свежих",
-  "El País: 0 подходящих из 6 свежих",
-  "El Mundo: 1 подходящих из 1 свежих",
-  "20minutos: 4 подходящих из 17 свежих",
+  "EFE: 0 подходящих из 9 свежих",
+  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "RTVE: 0 подходящих из 0 свежих",
+  "El País: 0 подходящих из 7 свежих",
+  "El Mundo: 1 подходящих из 2 свежих",
+  "20minutos: 3 подходящих из 16 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -79,34 +80,6 @@
      "zagolovok": "Pradales pide confianza en su mensaje de Año Nuevo y promete resultados en vivienda y en seguridad",
      "ssylka": "https://www.20minutos.es/pais-vasco/pradales-pide-confianza-su-mensaje-ano-nuevo-promete-resultados-vivienda-seguridad-2027_7079511_0.html",
      "vremya": "2026-12-31T13:36Z"
-    }
-   ]
-  },
-  {
-   "tema": "Decenas de muertos por un alud de nieve en la Cachemira India",
-   "izdaniy": 2,
-   "izdaniya": [
-    "El Mundo",
-    "El País"
-   ],
-   "pervoe": "2026-12-31T10:45Z",
-   "poslednee": "2026-12-31T10:57Z",
-   "ssylki": [
-    "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
-    "https://www.elmundo.es/internacional/2026/12/31/6b3633affc6c83dc318b4591.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Al menos 65 muertos en una avalancha de nieve en Cachemira",
-     "ssylka": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
-     "vremya": "2026-12-31T10:45Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Decenas de muertos por un alud de nieve en la Cachemira India",
-     "ssylka": "https://www.elmundo.es/internacional/2026/12/31/6b3633affc6c83dc318b4591.html",
-     "vremya": "2026-12-31T10:57Z"
     }
    ]
   },
@@ -498,6 +471,26 @@
    ]
   },
   {
+   "tema": "Decenas de muertos por un alud de nieve en la Cachemira India",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2026-12-31T10:57Z",
+   "poslednee": "2026-12-31T10:57Z",
+   "ssylki": [
+    "https://www.elmundo.es/internacional/2026/12/31/6b3633affc6c83dc318b4591.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Decenas de muertos por un alud de nieve en la Cachemira India",
+     "ssylka": "https://www.elmundo.es/internacional/2026/12/31/6b3633affc6c83dc318b4591.html",
+     "vremya": "2026-12-31T10:57Z"
+    }
+   ]
+  },
+  {
    "tema": "Muere un hombre en el incendio de una vivienda en la localidad de Xàtiva",
    "izdaniy": 1,
    "izdaniya": [
@@ -514,46 +507,6 @@
      "zagolovok": "Muere un hombre en el incendio de una vivienda en la localidad de Xàtiva",
      "ssylka": "https://www.20minutos.es/comunidad-valenciana/valencia/muere-un-hombre-incendio-una-vivienda-localidad-valenciana-xativa_7079429_0.html",
      "vremya": "2026-12-31T10:53Z"
-    }
-   ]
-  },
-  {
-   "tema": "Torres advierte de que con el nuevo Gobierno los inmigrantes no retornarán automáticamente - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-31T10:51Z",
-   "poslednee": "2026-12-31T10:51Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1S0ZfbUdEOXUtV2xrUTRtbzFmRXkza1BhcjRqUllFQ3laTm1XSk5kTGFfWmdSckVkaEhFV1k5UXpLSEFfam5hT09CUjhqTkgwdnVzallPYUtUXzU5VDNVeGg1aTVLcGRmNTdBVjFVWUZMbnBrRlplWjBSYks2c1U?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Torres advierte de que con el nuevo Gobierno los inmigrantes no retornarán automáticamente - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1S0ZfbUdEOXUtV2xrUTRtbzFmRXkza1BhcjRqUllFQ3laTm1XSk5kTGFfWmdSckVkaEhFV1k5UXpLSEFfam5hT09CUjhqTkgwdnVzallPYUtUXzU5VDNVeGg1aTVLcGRmNTdBVjFVWUZMbnBrRlplWjBSYks2c1U?oc=5",
-     "vremya": "2026-12-31T10:51Z"
-    }
-   ]
-  },
-  {
-   "tema": "Gran apagón en Río de Janeiro para dar la bienvenida al año nuevo",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-31T10:44Z",
-   "poslednee": "2026-12-31T10:44Z",
-   "ssylki": [
-    "https://www.elmundo.es/internacional/2026/12/31/6b351b71e85ece0c158b4583.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Gran apagón en Río de Janeiro para dar la bienvenida al año nuevo",
-     "ssylka": "https://www.elmundo.es/internacional/2026/12/31/6b351b71e85ece0c158b4583.html",
-     "vremya": "2026-12-31T10:44Z"
     }
    ]
   }
