@@ -980,6 +980,8 @@ def choose_groups(available, topic, day, region=None, lang='ru', ua_skip=False):
     def take(status, need):
         """Взять need групп статуса status: сначала основной тип, потом другой; перерыв ослабляется только у общих."""
         got = 0
+        if status == 'проверенная' and reserve:   # 31.12.2026: в день повтора хита сильные группы держим для него
+            return 0
         for typ in (main, other):
             for relax in (0, 1, 2):
                 k = min(need - got, room(typ))
@@ -993,6 +995,14 @@ def choose_groups(available, topic, day, region=None, lang='ru', ua_skip=False):
         return got
 
     skip_old = set(_OLD_GROUPS) if (_HIT_RU and lang != 'ua') else set()
+    # 31.12.2026: 30.12 повтор «Друзья» ушёл в 0 групп — сильные русские группы до вечера разобрали новости дня.
+    # Пока в «Повторы» лежит файл на сегодня, обычные русские посты сильные группы не берут. Копия — textposts.py.bak-3112reserve
+    try:
+        _rf = _repeat_for(day) if (lang != 'ua' and not _HIT_RU) else None
+        reserve = bool(_rf) and bool(re.search(r'\bХИТ\b', _rf.name))   # только повтор хита, обычные посты с датой не держат группы
+    except Exception: reserve = False
+    if reserve:
+        log('сильные группы оставляю для повтора хита сегодня')
     picked = []
     # 1) тестовые, 2) средние, 3) сильные (проверенные)
     take('тест', n_tests)
