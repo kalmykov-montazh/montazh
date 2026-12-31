@@ -1,20 +1,23 @@
-title: Vuelos Madrid-La Habana cancelados el 30 de diciembre: qué hacer con tu billete
-description: Air Europa y Air China cancelan sus vuelos del miércoles a Cuba. Mira tus opciones para el 30 y 31 de diciembre y el 3 de enero.
+title: Vuelos Madrid-La Habana cancelados hasta el 4 de enero: qué hacer con tu billete
+description: Air Europa cancela los vuelos entre Madrid y La Habana del 30 de diciembre al 4 de enero. Puedes cambiar la fecha, la ruta o pedir el reembolso.
 date: 2026-12-29
 tema: Travel
 kind: news
 cta: flights, hotels
+updated: 2026-12-31
 ---
-Si tenías previsto volar de Madrid a La Habana este miércoles 30 de diciembre, no vayas a Barajas sin haber hablado antes con tu aerolínea o agencia. Ni Air Europa ni Air China operarán ese día su conexión con Cuba. Pide una nueva fecha o la devolución del dinero, y reserva una noche de hotel en Madrid si venías de otra ciudad y te has quedado a mitad de camino.
+Air Europa ha cancelado todos sus vuelos entre Madrid y La Habana desde el 30 de diciembre hasta el 4 de enero, ambos incluidos. Si tienes billete para esos días, también para hoy, revisa tus opciones con la aerolínea antes de salir hacia el aeropuerto. Puedes cambiar la fecha sin coste, con plazo hasta el 28 de febrero, o recuperar el dinero.
 
-Para quienes viajan con Air Europa el 31 de diciembre o el 3 de enero, el martes esos vuelos seguían sin cancelar. Aun así, la compañía permite moverlos sin coste, en la misma cabina, a cualquier fecha hasta el 31 de enero. También ofrece guardar el importe como crédito, aunque ese saldo no se puede recuperar en dinero.
+La compañía ofrece además cambiar la ruta y volar con ella a Miami, Punta Cana, Santo Domingo, Honduras o Panamá. Como esos destinos están fuera de Cuba, antes de aceptar pregunta cómo llegarías a La Habana y quién paga ese tramo. Para pasar por Miami necesitas permiso de entrada a Estados Unidos, y las aerolíneas de ese país también han cancelado vuelos a Cuba esta semana.
 
-El motivo es el ataque militar de Estados Unidos en Cuba del 28 de diciembre. La agencia europea de seguridad aérea aconseja a las aerolíneas no cruzar el cielo cubano hasta el 4 de enero de 2027.
+La medida responde a la recomendación de la Agencia de la Unión Europea para la Seguridad Aérea de evitar el espacio aéreo cubano hasta el 4 de enero, tras los ataques de Estados Unidos en La Habana del lunes.
 
 ## Qué significa para ti
 
-Revisa tu reserva antes de salir de casa, incluido el vuelo de vuelta. Si te cancelan, las normas europeas te dejan elegir entre el reembolso y un transporte alternativo. Si eliges el transporte alternativo, la aerolínea debe cubrir comida y alojamiento mientras esperas. Es poco probable que cobres una indemnización adicional, porque un riesgo de seguridad suele considerarse una circunstancia extraordinaria. En nuestra [guía sobre indemnizaciones por vuelos](/es/guias/vuelo-retrasado-indemnizacion-600-euros) tienes los detalles.
+Busca el número de vuelo en tu reserva. Las cancelaciones afectan a los vuelos UX51, UX52 y UX54. Si compraste en una agencia, escríbele también y guarda todos los mensajes.
 
-Si compraste el billete en una agencia, gestiona el cambio con ella. Buscar otra compañía puede ser difícil, ya que Iberia mantiene parados sus vuelos a la isla al menos hasta julio de 2027. Antes de comprar otro billete por tu cuenta, confirma que el primero te lo devuelven.
+Las normas europeas te permiten elegir entre el reembolso y un transporte alternativo. Mientras esperas otro vuelo, también si estás en La Habana para volver a Madrid, la aerolínea debe darte comida y, si hace falta, alojamiento. Cuando tengas que pagarlo tú, guarda las facturas. Es poco probable que corresponda una indemnización adicional, porque la causa es un riesgo de seguridad. En nuestra [guía sobre retrasos y cancelaciones](/es/guias/vuelo-retrasado-indemnizacion-600-euros) tienes cómo funcionan estos derechos.
 
-Fuentes: [Hosteltur](https://www.hosteltur.com/180805_air-europa-cancela-su-vuelo-a-la-habana-del-miercoles-ante-la-incertidumbre-sobre-cuba.html), [Infobae](https://www.infobae.com/america/agencias/2026/12/29/air-europa-y-air-china-cancelan-sus-vuelos-entre-madrid-la-habana-de-este-miercoles/), [Aviacionline](https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/centroamerica-y-el-caribe/caribe/cuba/air-europa-cancela-durante-dos-dias-sus-vuelos-a-cuba_a6b32b0d981a76202177abf3b), [Última Hora](https://www.ultimahora.es/noticias/internacional/2026/12/29/2778923/air-europa-cancela-vuelo-madrid-habana-este-miercoles-por-situacion-cuba.html)
+Si vuelas después del 4 de enero, vuelve a mirar el estado del vuelo antes de viajar. Para esos primeros días te conviene reservar hoteles y conexiones que se puedan cancelar, porque la situación todavía puede cambiar.
+
+Fuentes: [Euronews](https://es.euronews.com/2026/12/30/air-europa-cancela-vuelos-madrid-la-habana-4-enero-ataque-cuba), [Avion Revue](https://avionrevue.com/aviacion-comercial/la-ue-recomienda-evitar-el-espacio-aereo-cubano-hasta-el-4-de-enero), [SWI swissinfo](https://www.swissinfo.ch/spa/la-espa%C3%B1ola-air-europa-extiende-la-cancelaci%C3%B3n-de-sus-vuelos-a-cuba-hasta-el-4-de-enero/92615613), [Diario Las Américas](https://www.diariolasamericas.com/eeuu/grandes-aerolineas-mantienen-cancelacion-vuelos-cuba-miami-y-tampa-n5407562)

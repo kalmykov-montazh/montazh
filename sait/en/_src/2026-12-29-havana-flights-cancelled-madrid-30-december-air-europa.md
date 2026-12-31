@@ -1,20 +1,23 @@
-title: Madrid to Havana flights cancelled on 30 December: what Air Europa passengers can do
-description: Air Europa and Air China have dropped Wednesday's Havana flights. Check your options for 30 December, 31 December and 3 January.
+title: Madrid to Havana flights cancelled until 4 January: what Air Europa passengers can do
+description: Air Europa has cancelled Madrid–Havana flights from 30 December to 4 January. Check your options for a new date, another route or a refund.
 date: 2026-12-29
 tema: Travel
 kind: news
 cta: flights, hotels
+updated: 2026-12-31
 ---
-If you are due to fly from Madrid to Havana on Wednesday 30 December, stay away from Barajas until you have a new booking. Air Europa has now scrapped that service, having already grounded its Monday and Tuesday flights, and FlightAware data show Air China's flight gone from the same day's schedule. Ask your airline or travel agent for a refund or a new date, and book a night in Madrid if you are stranded between connections.
+Air Europa has cancelled its flights between Madrid and Havana from 30 December to 4 January inclusive, in both directions. If you are booked on one of them, including today's service, check your options with the airline before setting off for the airport. You can move your trip to a later date free of charge, up to 28 February, or ask for your money back.
 
-Passengers holding Air Europa tickets for 31 December or 3 January face a choice, although those flights had not been cancelled on Tuesday. You can switch for free to another of the airline's own flights in the same cabin, travelling by 31 January 2027. A voucher is also available, but you cannot turn that one back into cash, so think twice before accepting it.
+The airline is also offering a change of route to Miami, Punta Cana, Santo Domingo, Honduras or Panama on its own flights. These places are outside Cuba, so ask how you would reach Havana and who pays for that leg before you accept. A trip through Miami also requires permission to enter the United States, and American carriers have had their own Cuba cancellations this week.
 
-The disruption follows US military strikes on Cuba on 28 December. Europe's air safety agency wants airlines to keep out of Cuban airspace until 4 January, a date it may revise. British travellers should also know that the Foreign Office now advises against all travel to the island.
+The decision follows advice from the European Union Aviation Safety Agency to avoid Cuban airspace until 4 January, after the US strikes on Havana on Monday.
 
 ## What it means for you
 
-Check your booking before leaving for the airport, and check the return leg too. If your flight is cancelled, EU rules let you choose between your money back and another route, with meals and a hotel while you wait for that new flight. Extra cash compensation is unlikely, because a security risk normally counts as an extraordinary circumstance. Our [guide to flight compensation in Spain](/en/guides/flight-delay-compensation-spain) explains how the rules work.
+Look for your flight number in your booking. The cancellations cover UX51, UX52 and UX54. If you bought through an agency, contact it as well, and keep every message you receive.
 
-Call your travel insurer before changing hotels or tours, since a government warning can affect your cover. Finding another carrier may be hard, as Iberia's Havana flights are suspended until at least July 2027.
+European passenger rules give you a choice between a refund and another route. If you are waiting for a new flight, including in Havana for your journey back to Madrid, the airline should provide meals and, where needed, a hotel. Keep your receipts if you have to pay yourself. Extra cash compensation is unlikely when a cancellation is caused by a security risk. Our [guide to flight delays and cancellations](/en/guides/flight-delay-compensation-spain) explains how these rules work.
 
-Sources: [Spain in English](https://www.spainenglish.com/2026/12/29/air-europa-cancels-madrid-havana-flights-after-us-strikes-on-cuba/), [Última Hora](https://www.ultimahora.es/noticias/internacional/2026/12/29/2778923/air-europa-cancela-vuelo-madrid-habana-este-miercoles-por-situacion-cuba.html), [TravelDailyNews](https://www.traveldailynews.com/aviation/cuba-airspace-restrictions-airlines/), [Travel Gossip](https://travelgossip.co.uk/latestnews/foreign-office-warns-against-all-travel-to-cuba-after-us-air-strikes/)
+If you are due to fly after 4 January, check the flight status again before you travel. Think twice before booking non-refundable hotels or connections around those first days, because the situation can still change.
+
+Sources: [Euronews](https://es.euronews.com/2026/12/30/air-europa-cancela-vuelos-madrid-la-habana-4-enero-ataque-cuba), [Avion Revue](https://avionrevue.com/aviacion-comercial/la-ue-recomienda-evitar-el-espacio-aereo-cubano-hasta-el-4-de-enero), [SWI swissinfo](https://www.swissinfo.ch/spa/la-espa%C3%B1ola-air-europa-extiende-la-cancelaci%C3%B3n-de-sus-vuelos-a-cuba-hasta-el-4-de-enero/92615613), [Diario Las Américas](https://www.diariolasamericas.com/eeuu/grandes-aerolineas-mantienen-cancelacion-vuelos-cuba-miami-y-tampa-n5407562)

@@ -174,3 +174,4 @@
 - 31.12 12:47 | календарь забастовок: проверен, записей 6, изменилось: ничего
 - 31.12 12:47 | EN/ES: EN «Barcelona New Year's Eve 2026: Montjuïc show time, Metro all night and road closures» / ES «Horarios de Nochevieja en Madrid 2026: Metro, autobuses, Cercanías y búhos» | проверка: скрипт чисто
 - 31.12 13:28 | экономика ek2: 1 пост(ов): С 1 января платные автострады дорожают до 5,67% за год | FB5 да, выйдет 31.12 14:20 | проверка: скрипт чисто
+- 31.12 13:48 | EN/ES: EN обновил «Madrid to Havana flights cancelled until 4 January: what Air Europa passengers can do» / ES обновил «Vuelos Madrid-La Habana cancelados hasta el 4 de enero: qué hacer con tu billete» | проверка: скрипт чисто
