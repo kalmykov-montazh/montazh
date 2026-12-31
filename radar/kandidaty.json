@@ -1,52 +1,16 @@
 {
- "obnovleno": "2026-12-31T18:52Z",
+ "obnovleno": "2026-12-31T19:13Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 11 свежих",
-  "RTVE: 1 подходящих из 45 свежих",
-  "El País: 0 подходящих из 2 свежих",
-  "El Mundo: 2 подходящих из 8 свежих",
-  "20minutos: 0 подходящих из 9 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "EFE: 2 подходящих из 12 свежих",
+  "RTVE: 0 подходящих из 54 свежих",
+  "El País: 0 подходящих из 3 свежих",
+  "El Mundo: 2 подходящих из 5 свежих",
+  "20minutos: 0 подходящих из 6 свежих",
+  "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
-  {
-   "tema": "Pérez Llorca afirma en su discurso de Año Nuevo que pedirá al próximo Gobierno \"agua e infraestructuras\"",
-   "izdaniy": 3,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "El País"
-   ],
-   "pervoe": "2026-12-31T13:07Z",
-   "poslednee": "2026-12-31T14:56Z",
-   "ssylki": [
-    "https://elpais.com/espana/comunidad-valenciana/2026-12-31/perez-llorca-asegura-que-seguira-firme-en-sus-reivindicaciones-al-gobierno-de-feijoo.html",
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOUtIM3VQaXoxbDlVc3V4dDhBZlFQOTZRaGVyQ012RXJCbnE2R3RuMnhBaDJXUWtVeHVvOFQzMWtXdG16TUxxM1ZOUWNIRWpscGRIUEVOUHhFamMwVW9paGw2R3k4eVYwcVFCdGhKWTYyc3Jrc2k2cVl4eGpZZEE1MXdXYzgwR01zNUNTcmxsVEZYX0FOSUpOd0dMSlRaOVRPZ3VKakVpdTBIX0tsRWlIOHhjWjVoeE9nZXlyMHlYeE9LczNkRVpyZmtPTy1tbGljS0FB?oc=5",
-    "https://www.20minutos.es/comunidad-valenciana/perez-llorca-afirma-su-discurso-ano-nuevo-que-exigira-proximo-gobierno-agua-financiacion-infraestructuras_7079540_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Pérez Llorca asegura que seguirá firme en sus demandas al gobierno de Feijóo",
-     "ssylka": "https://elpais.com/espana/comunidad-valenciana/2026-12-31/perez-llorca-asegura-que-seguira-firme-en-sus-reivindicaciones-al-gobierno-de-feijoo.html",
-     "vremya": "2026-12-31T13:07Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Pérez Llorca seguirá reivindicado agua, financiación e infraestructuras al nuevo Gobierno - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOUtIM3VQaXoxbDlVc3V4dDhBZlFQOTZRaGVyQ012RXJCbnE2R3RuMnhBaDJXUWtVeHVvOFQzMWtXdG16TUxxM1ZOUWNIRWpscGRIUEVOUHhFamMwVW9paGw2R3k4eVYwcVFCdGhKWTYyc3Jrc2k2cVl4eGpZZEE1MXdXYzgwR01zNUNTcmxsVEZYX0FOSUpOd0dMSlRaOVRPZ3VKakVpdTBIX0tsRWlIOHhjWjVoeE9nZXlyMHlYeE9LczNkRVpyZmtPTy1tbGljS0FB?oc=5",
-     "vremya": "2026-12-31T13:24Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Pérez Llorca afirma en su discurso de Año Nuevo que pedirá al próximo Gobierno \"agua e infraestructuras\"",
-     "ssylka": "https://www.20minutos.es/comunidad-valenciana/perez-llorca-afirma-su-discurso-ano-nuevo-que-exigira-proximo-gobierno-agua-financiacion-infraestructuras_7079540_0.html",
-     "vremya": "2026-12-31T14:56Z"
-    }
-   ]
-  },
   {
    "tema": "Los nacionalistas torpedean la ronda de Feijóo tras el cambio de 'veto' para la investidura: de Vox a Bildu",
    "izdaniy": 2,
@@ -114,6 +78,74 @@
      "zagolovok": "2027 arranca con lluvia, nieve y viento en el norte y poco nuboso en el resto de España - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DS2ZyQlVReV81UUE0TW92RzcydmMwdXJfZEVaejFEVUQwSEZRTVFHeXpmNkpJYllxSjlKYkZRcDgzdWZkNUhfUWVkUWJaUFlFUFRfOFdkdWJ4Wl8xM2RfY24xV3BiRVFKOU9VWXdGUmZXaUtsc0ZqWVd3?oc=5",
      "vremya": "2026-12-31T17:07Z"
+    }
+   ]
+  },
+  {
+   "tema": "Pérez Llorca afirma en su discurso de Año Nuevo que pedirá al próximo Gobierno \"agua e infraestructuras\"",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "EFE"
+   ],
+   "pervoe": "2026-12-31T13:24Z",
+   "poslednee": "2026-12-31T14:56Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOUtIM3VQaXoxbDlVc3V4dDhBZlFQOTZRaGVyQ012RXJCbnE2R3RuMnhBaDJXUWtVeHVvOFQzMWtXdG16TUxxM1ZOUWNIRWpscGRIUEVOUHhFamMwVW9paGw2R3k4eVYwcVFCdGhKWTYyc3Jrc2k2cVl4eGpZZEE1MXdXYzgwR01zNUNTcmxsVEZYX0FOSUpOd0dMSlRaOVRPZ3VKakVpdTBIX0tsRWlIOHhjWjVoeE9nZXlyMHlYeE9LczNkRVpyZmtPTy1tbGljS0FB?oc=5",
+    "https://www.20minutos.es/comunidad-valenciana/perez-llorca-afirma-su-discurso-ano-nuevo-que-exigira-proximo-gobierno-agua-financiacion-infraestructuras_7079540_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Pérez Llorca seguirá reivindicado agua, financiación e infraestructuras al nuevo Gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOUtIM3VQaXoxbDlVc3V4dDhBZlFQOTZRaGVyQ012RXJCbnE2R3RuMnhBaDJXUWtVeHVvOFQzMWtXdG16TUxxM1ZOUWNIRWpscGRIUEVOUHhFamMwVW9paGw2R3k4eVYwcVFCdGhKWTYyc3Jrc2k2cVl4eGpZZEE1MXdXYzgwR01zNUNTcmxsVEZYX0FOSUpOd0dMSlRaOVRPZ3VKakVpdTBIX0tsRWlIOHhjWjVoeE9nZXlyMHlYeE9LczNkRVpyZmtPTy1tbGljS0FB?oc=5",
+     "vremya": "2026-12-31T13:24Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Pérez Llorca afirma en su discurso de Año Nuevo que pedirá al próximo Gobierno \"agua e infraestructuras\"",
+     "ssylka": "https://www.20minutos.es/comunidad-valenciana/perez-llorca-afirma-su-discurso-ano-nuevo-que-exigira-proximo-gobierno-agua-financiacion-infraestructuras_7079540_0.html",
+     "vremya": "2026-12-31T14:56Z"
+    }
+   ]
+  },
+  {
+   "tema": "California eleva al máximo la alerta por el temporal para Año Nuevo - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-31T19:07Z",
+   "poslednee": "2026-12-31T19:07Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORVk5dUdPR2xSSWJPLWktYXoxUVZTZGFHeHRUbkNTNGt5X1R1Z0dyTDk2cEhkYkNuTVFMX05RZ09qTm5jY09VYUItVHhtd1RlVDlsWVRVNU9QLUhFMFhOczh5RTlqVl9VdmFOeWlGYWo0YTF5eTk4eklGZUV4aVk3clgxYl80bkNGR2ZZ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "California eleva al máximo la alerta por el temporal para Año Nuevo - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORVk5dUdPR2xSSWJPLWktYXoxUVZTZGFHeHRUbkNTNGt5X1R1Z0dyTDk2cEhkYkNuTVFMX05RZ09qTm5jY09VYUItVHhtd1RlVDlsWVRVNU9QLUhFMFhOczh5RTlqVl9VdmFOeWlGYWo0YTF5eTk4eklGZUV4aVk3clgxYl80bkNGR2ZZ?oc=5",
+     "vremya": "2026-12-31T19:07Z"
+    }
+   ]
+  },
+  {
+   "tema": "El desempleo en Colombia cae al 8,2 % en noviembre, 0,2 puntos menos que en octubre - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-31T18:54Z",
+   "poslednee": "2026-12-31T18:54Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HYmpHZlZoWDNrNVd1TFNMRmpHYUVLRUNoVlAtQTQwZEhxblNXeVVGM0U0bVNjajNyNkhFLUNhS3BESFhqVXE1cUo4aTV2Z3BMTDdMS2ZIRVAtNkFFTEF1MU0ySDE0V0Jac0VHMkc4WmhxZmtTTkZaOXlZU1k?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El desempleo en Colombia cae al 8,2 % en noviembre, 0,2 puntos menos que en octubre - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HYmpHZlZoWDNrNVd1TFNMRmpHYUVLRUNoVlAtQTQwZEhxblNXeVVGM0U0bVNjajNyNkhFLUNhS3BESFhqVXE1cUo4aTV2Z3BMTDdMS2ZIRVAtNkFFTEF1MU0ySDE0V0Jac0VHMkc4WmhxZmtTTkZaOXlZU1k?oc=5",
+     "vremya": "2026-12-31T18:54Z"
     }
    ]
   },
@@ -268,46 +300,6 @@
      "zagolovok": "De las transparencias a los flecos: las tendencias que te ayudarán a brillar en Fin de Año",
      "ssylka": "https://www.20minutos.es/mujer/moda/los-flecos-las-transparencias-las-tendencias-que-te-ayudaran-brillar-fin-ano_7077904_0.html",
      "vremya": "2026-12-31T13:41Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-31T13:03Z",
-   "poslednee": "2026-12-31T13:03Z",
-   "ssylki": [
-    "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
-     "ssylka": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
-     "vremya": "2026-12-31T13:03Z"
-    }
-   ]
-  },
-  {
-   "tema": "⭕ Pirotecnia: pólvora bajo ordenanza, multas de hasta 600.000 euros. - RTVE Stories",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-31T12:54Z",
-   "poslednee": "2026-12-31T12:54Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oQVdBT1A2SlZDY1RrVXp2OVFKWHk1c1ZhTUNDMzBaS3hIWHFWbzdlT1hHQUVkMlJzTGpzRE12TnRlWEtpcVpqQk51OWNLZUNnRURCcG1Cb1VpYjJpVFd0SEFEaWNzNUUxTngzXzEtQlRQbm9sYjl3Tmd0aE5KY0E?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "⭕ Pirotecnia: pólvora bajo ordenanza, multas de hasta 600.000 euros. - RTVE Stories",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oQVdBT1A2SlZDY1RrVXp2OVFKWHk1c1ZhTUNDMzBaS3hIWHFWbzdlT1hHQUVkMlJzTGpzRE12TnRlWEtpcVpqQk51OWNLZUNnRURCcG1Cb1VpYjJpVFd0SEFEaWNzNUUxTngzXzEtQlRQbm9sYjl3Tmd0aE5KY0E?oc=5",
-     "vremya": "2026-12-31T12:54Z"
     }
    ]
   }
