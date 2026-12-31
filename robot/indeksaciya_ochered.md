@@ -250,3 +250,5 @@
 2026-12-29 | https://obmen-gagarina.site/ru/korysne/dolar-staroho-zrazka-bilyi-i-synii | 30.12 запрошено
 2026-12-27 | https://obmen-gagarina.site/ru/obmin-dolariv-na-yevro | 
 2026-12-30 | https://kalmykovgroup.com/es/guias/arraigo-denegado-motivos-plazos-que-hacer | 30.12 уже в индексе
+2026-12-31 | https://kalmykovgroup.com/polezno/vnzh-bez-prava-na-rabotu-posle-vremennoy-zashchity | 
+2026-12-31 | https://kalmykovgroup.com/polezno/ua/vnzh-bez-prava-na-rabotu-posle-vremennoy-zashchity | 
