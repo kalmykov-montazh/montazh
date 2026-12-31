@@ -1,13 +1,13 @@
 {
- "obnovleno": "2026-12-31T13:08Z",
+ "obnovleno": "2026-12-31T13:28Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 19 свежих",
-  "RTVE: 2 подходящих из 75 свежих",
-  "El País: 3 подходящих из 15 свежих",
+  "EFE: 5 подходящих из 23 свежих",
+  "RTVE: 2 подходящих из 81 свежих",
+  "El País: 2 подходящих из 14 свежих",
   "El Mundo: 3 подходящих из 10 свежих",
-  "20minutos: 1 подходящих из 27 свежих",
-  "Europa Press: 0 подходящих из 3 свежих",
+  "20minutos: 0 подходящих из 28 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
@@ -85,6 +85,67 @@
      "zagolovok": "Feijóo abrirá una ronda de contactos el 7 de enero con todos los grupos para buscar \"puntos de encuentro\" antes de su investidura",
      "ssylka": "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
      "vremya": "2026-12-31T08:40Z"
+    }
+   ]
+  },
+  {
+   "tema": "El lehendakari promete en su mensaje un 2027 de resultados en vivienda y seguridad - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-31T13:22Z",
+   "poslednee": "2026-12-31T13:25Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yMVRmd3BrZUpQdUNFZkdZMjhTR1llZTZpTXF3N1pENnNocDdqN09UZUFHcWZJMmotZXV4RktDc2pPQ1N1eUl2blZQQmlsVlZneTZVVGI4OGxaZnBVTkJSUEItd21iTm9teWQzQS12Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3WUVRN3l2OTJzM18xbzRVSDZmb0hnSmVFdUdfd3lHWlp2RUdMc2dIcVVOd3l1YnZvaldUNW9xLUl3dW1jdFMtOW1mNkVfZkpKYzhnR2MtM3YzM09JdzVYbFlrbGliUlZPS0lWRg?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "El lehendakari pide confianza y promete un 2027 de resultados en vivienda y seguridad - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yMVRmd3BrZUpQdUNFZkdZMjhTR1llZTZpTXF3N1pENnNocDdqN09UZUFHcWZJMmotZXV4RktDc2pPQ1N1eUl2blZQQmlsVlZneTZVVGI4OGxaZnBVTkJSUEItd21iTm9teWQzQS12Zw?oc=5",
+     "vremya": "2026-12-31T13:22Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "El lehendakari promete en su mensaje un 2027 de resultados en vivienda y seguridad - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3WUVRN3l2OTJzM18xbzRVSDZmb0hnSmVFdUdfd3lHWlp2RUdMc2dIcVVOd3l1YnZvaldUNW9xLUl3dW1jdFMtOW1mNkVfZkpKYzhnR2MtM3YzM09JdzVYbFlrbGliUlZPS0lWRg?oc=5",
+     "vremya": "2026-12-31T13:25Z"
+    }
+   ]
+  },
+  {
+   "tema": "Pérez Llorca seguirá reivindicado agua, financiación e infraestructuras al nuevo Gobierno - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-31T10:23Z",
+   "poslednee": "2026-12-31T13:24Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbDB3bmlVel9Obm9xTENRQXY3anVRU0RQMFNidmljTlZjdlhmb0Vub1UwVGpULVp5UGtZd21GR0pzT09ZaGtSM0pTeVBHZGJGRjhkaVpVVWdkd2ZqODJFTDN5eWEwZS1odFE?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1S0ZfbUdEOXUtV2xrUTRtbzFmRXkza1BhcjRqUllFQ3laTm1XSk5kTGFfWmdSckVkaEhFV1k5UXpLSEFfam5hT09CUjhqTkgwdnVzallPYUtUXzU5VDNVeGg1aTVLcGRmNTdBVjFVWUZMbnBrRlplWjBSYks2c1U?oc=5",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOUtIM3VQaXoxbDlVc3V4dDhBZlFQOTZRaGVyQ012RXJCbnE2R3RuMnhBaDJXUWtVeHVvOFQzMWtXdG16TUxxM1ZOUWNIRWpscGRIUEVOUHhFamMwVW9paGw2R3k4eVYwcVFCdGhKWTYyc3Jrc2k2cVl4eGpZZEE1MXdXYzgwR01zNUNTcmxsVEZYX0FOSUpOd0dMSlRaOVRPZ3VKakVpdTBIX0tsRWlIOHhjWjVoeE9nZXlyMHlYeE9LczNkRVpyZmtPTy1tbGljS0FB?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Barbón ofrece diálogo al Gobierno desde la defensa innegociable del estado del bienestar - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbDB3bmlVel9Obm9xTENRQXY3anVRU0RQMFNidmljTlZjdlhmb0Vub1UwVGpULVp5UGtZd21GR0pzT09ZaGtSM0pTeVBHZGJGRjhkaVpVVWdkd2ZqODJFTDN5eWEwZS1odFE?oc=5",
+     "vremya": "2026-12-31T10:23Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Torres advierte de que con el nuevo Gobierno los inmigrantes no retornarán automáticamente - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1S0ZfbUdEOXUtV2xrUTRtbzFmRXkza1BhcjRqUllFQ3laTm1XSk5kTGFfWmdSckVkaEhFV1k5UXpLSEFfam5hT09CUjhqTkgwdnVzallPYUtUXzU5VDNVeGg1aTVLcGRmNTdBVjFVWUZMbnBrRlplWjBSYks2c1U?oc=5",
+     "vremya": "2026-12-31T10:51Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Pérez Llorca seguirá reivindicado agua, financiación e infraestructuras al nuevo Gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOUtIM3VQaXoxbDlVc3V4dDhBZlFQOTZRaGVyQ012RXJCbnE2R3RuMnhBaDJXUWtVeHVvOFQzMWtXdG16TUxxM1ZOUWNIRWpscGRIUEVOUHhFamMwVW9paGw2R3k4eVYwcVFCdGhKWTYyc3Jrc2k2cVl4eGpZZEE1MXdXYzgwR01zNUNTcmxsVEZYX0FOSUpOd0dMSlRaOVRPZ3VKakVpdTBIX0tsRWlIOHhjWjVoeE9nZXlyMHlYeE9LczNkRVpyZmtPTy1tbGljS0FB?oc=5",
+     "vremya": "2026-12-31T13:24Z"
     }
    ]
   },
@@ -185,6 +246,33 @@
      "zagolovok": "Hacienda garantiza que los ciberataques no han afectado a los datos de los contribuyentes y pide cautela a los ciudadanos",
      "ssylka": "https://www.expansion.com/economia/2026/12/31/hacienda-garantiza-ciberataques-han-afectado-datos-contribuyentes-pide-cautela-ciudadanos.html",
      "vremya": "2026-12-31T11:55Z"
+    }
+   ]
+  },
+  {
+   "tema": "Declaran jornada de duelo en Kursk tras ascender a 21 los muertos por los ataques ucranianos - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2026-12-31T08:35Z",
+   "poslednee": "2026-12-31T11:54Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xYms3eXBDWVpqN1E0THowcGllSWNxLXFmUm1KZ1RtSDFoYy1qSTEyNkhKQzFfY2hmZktITmJYb1RkWkdQLTdERmhCUDhXYlJ3UlZackRVSEJIaUUzUklxVmVxYkpOTUdEOEdQcS10eVRlMUhfRXVjVA?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xYms3eXBDWVpqN1E0THowcGllSWNxLXFmUm1KZ1RtSDFoYy1qSTEyNkhKQzFfY2hmZktITmJYb1RkWkdQLTdERmhCUDhXYlJ3UlZackRVSEJIaUUzUklxVmVxYkpOTUdEOEdQcS10eVRlMUhfRXVjVA?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Aumenta a 19 el número de muertos por ataques ucranianos en la región rusa de Kursk - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xYms3eXBDWVpqN1E0THowcGllSWNxLXFmUm1KZ1RtSDFoYy1qSTEyNkhKQzFfY2hmZktITmJYb1RkWkdQLTdERmhCUDhXYlJ3UlZackRVSEJIaUUzUklxVmVxYkpOTUdEOEdQcS10eVRlMUhfRXVjVA?oc=5",
+     "vremya": "2026-12-31T08:35Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Declaran jornada de duelo en Kursk tras ascender a 21 los muertos por los ataques ucranianos - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xYms3eXBDWVpqN1E0THowcGllSWNxLXFmUm1KZ1RtSDFoYy1qSTEyNkhKQzFfY2hmZktITmJYb1RkWkdQLTdERmhCUDhXYlJ3UlZackRVSEJIaUUzUklxVmVxYkpOTUdEOEdQcS10eVRlMUhfRXVjVA?oc=5",
+     "vremya": "2026-12-31T11:54Z"
     }
    ]
   },
@@ -306,33 +394,6 @@
      "zagolovok": "Muere un hombre en el incendio de una vivienda en la localidad de Xàtiva",
      "ssylka": "https://www.20minutos.es/comunidad-valenciana/valencia/muere-un-hombre-incendio-una-vivienda-localidad-valenciana-xativa_7079429_0.html",
      "vremya": "2026-12-31T10:53Z"
-    }
-   ]
-  },
-  {
-   "tema": "Torres advierte de que con el nuevo Gobierno los inmigrantes no retornarán automáticamente - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-31T10:23Z",
-   "poslednee": "2026-12-31T10:51Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbDB3bmlVel9Obm9xTENRQXY3anVRU0RQMFNidmljTlZjdlhmb0Vub1UwVGpULVp5UGtZd21GR0pzT09ZaGtSM0pTeVBHZGJGRjhkaVpVVWdkd2ZqODJFTDN5eWEwZS1odFE?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1S0ZfbUdEOXUtV2xrUTRtbzFmRXkza1BhcjRqUllFQ3laTm1XSk5kTGFfWmdSckVkaEhFV1k5UXpLSEFfam5hT09CUjhqTkgwdnVzallPYUtUXzU5VDNVeGg1aTVLcGRmNTdBVjFVWUZMbnBrRlplWjBSYks2c1U?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Barbón ofrece diálogo al Gobierno desde la defensa innegociable del estado del bienestar - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbDB3bmlVel9Obm9xTENRQXY3anVRU0RQMFNidmljTlZjdlhmb0Vub1UwVGpULVp5UGtZd21GR0pzT09ZaGtSM0pTeVBHZGJGRjhkaVpVVWdkd2ZqODJFTDN5eWEwZS1odFE?oc=5",
-     "vremya": "2026-12-31T10:23Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Torres advierte de que con el nuevo Gobierno los inmigrantes no retornarán automáticamente - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1S0ZfbUdEOXUtV2xrUTRtbzFmRXkza1BhcjRqUllFQ3laTm1XSk5kTGFfWmdSckVkaEhFV1k5UXpLSEFfam5hT09CUjhqTkgwdnVzallPYUtUXzU5VDNVeGg1aTVLcGRmNTdBVjFVWUZMbnBrRlplWjBSYks2c1U?oc=5",
-     "vremya": "2026-12-31T10:51Z"
     }
    ]
   },
@@ -527,26 +588,6 @@
      "zagolovok": "Anthony Hopkins celebra 50 años de sobriedad: \"Logré dejar de beber con ayuda\"",
      "ssylka": "https://www.20minutos.es/gente/anthony-hopkins-celebra-50-anos-sobriedad-eso-me-podria-haber-matado_7079363_0.html",
      "vremya": "2026-12-31T08:57Z"
-    }
-   ]
-  },
-  {
-   "tema": "Aumenta a 19 el número de muertos por ataques ucranianos en la región rusa de Kursk - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-31T08:35Z",
-   "poslednee": "2026-12-31T08:35Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xYms3eXBDWVpqN1E0THowcGllSWNxLXFmUm1KZ1RtSDFoYy1qSTEyNkhKQzFfY2hmZktITmJYb1RkWkdQLTdERmhCUDhXYlJ3UlZackRVSEJIaUUzUklxVmVxYkpOTUdEOEdQcS10eVRlMUhfRXVjVA?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Aumenta a 19 el número de muertos por ataques ucranianos en la región rusa de Kursk - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xYms3eXBDWVpqN1E0THowcGllSWNxLXFmUm1KZ1RtSDFoYy1qSTEyNkhKQzFfY2hmZktITmJYb1RkWkdQLTdERmhCUDhXYlJ3UlZackRVSEJIaUUzUklxVmVxYkpOTUdEOEdQcS10eVRlMUhfRXVjVA?oc=5",
-     "vremya": "2026-12-31T08:35Z"
     }
    ]
   },
