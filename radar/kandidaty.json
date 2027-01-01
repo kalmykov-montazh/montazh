@@ -1,12 +1,12 @@
 {
- "obnovleno": "2027-01-01T18:08Z",
+ "obnovleno": "2027-01-01T18:28Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 2 подходящих из 9 свежих",
-  "RTVE: 1 подходящих из 45 свежих",
-  "El País: 1 подходящих из 6 свежих",
+  "RTVE: 2 подходящих из 58 свежих",
+  "El País: 0 подходящих из 4 свежих",
   "El Mundo: 0 подходящих из 6 свежих",
-  "20minutos: 3 подходящих из 15 свежих",
+  "20minutos: 3 подходящих из 14 свежих",
   "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -43,6 +43,26 @@
      "zagolovok": "Millones de personas en alerta máxima por fuertes lluvias e inundaciones en California - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaXdaZ25QOGIzRmprUWlOeUlEekRRbXBZT2VFamRjWUlOV3JCSXdEbUFkVm13MFVlRjZpbEF1Q29VNDl5SU4tdV9OMEJlVThvZUpuNEw4UGhfV0xsU19wN25vRVNXbTVtT1g1dEZYcF9oWTZoTXNiNFdqdWxZRk80bjd6MkVPTTNH?oc=5",
      "vremya": "2027-01-01T17:28Z"
+    }
+   ]
+  },
+  {
+   "tema": "Cuba reconoce que fabricaba drones en el complejo atacado por EE.UU. pero niega su carácter \"ofensivo\" - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2027-01-01T18:02Z",
+   "poslednee": "2027-01-01T18:02Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ3B5NVpVWjZQcUU1U181em8zeVpaVG9qRHZSMzZpWVF5UUNxa2R5dzNzdElKdWg3UmtfR2V2dTdtN1dmYWl6bm5VMDBuTkdXTTBNNU5PYmFSa19nSHd6Z0VSSDZ3dTVjMDBfd3NUdEpzZWktU3dHT0JwN0IzdzNSLUVydzFSaFllMUQzdTU2YWJlRTEySndaQmdzTkU4eS05VmtGdWlRcWlSQVlPZzI5T0pjU1lRUQ?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Cuba reconoce que fabricaba drones en el complejo atacado por EE.UU. pero niega su carácter \"ofensivo\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ3B5NVpVWjZQcUU1U181em8zeVpaVG9qRHZSMzZpWVF5UUNxa2R5dzNzdElKdWg3UmtfR2V2dTdtN1dmYWl6bm5VMDBuTkdXTTBNNU5PYmFSa19nSHd6Z0VSSDZ3dTVjMDBfd3NUdEpzZWktU3dHT0JwN0IzdzNSLUVydzFSaFllMUQzdTU2YWJlRTEySndaQmdzTkU4eS05VmtGdWlRcWlSQVlPZzI5T0pjU1lRUQ?oc=5",
+     "vremya": "2027-01-01T18:02Z"
     }
    ]
   },
@@ -257,66 +277,6 @@
      "zagolovok": "Una persona muere el día de Año Nuevo en el incendio de una vivienda de Sanlúcar",
      "ssylka": "https://www.20minutos.es/andalucia/cadiz/una-persona-muere-dia-ano-nuevo-incendio-una-vivienda-sanlucar_7079633_0.html",
      "vremya": "2027-01-01T12:29Z"
-    }
-   ]
-  },
-  {
-   "tema": "Casa 47 sólo ha cerrado en 2026 contratos de alquiler asequible para 125 viviendas de las casi 1.600 que ha ofertado en un año",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2027-01-01T12:24Z",
-   "poslednee": "2027-01-01T12:24Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/casa-47-solo-ha-cerrado-2026-contratos-alquiler-asequible-para-125-viviendas-las-casi-1-600-que-ha-ofertado-un-ano_7079632_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Casa 47 sólo ha cerrado en 2026 contratos de alquiler asequible para 125 viviendas de las casi 1.600 que ha ofertado en un año",
-     "ssylka": "https://www.20minutos.es/nacional/casa-47-solo-ha-cerrado-2026-contratos-alquiler-asequible-para-125-viviendas-las-casi-1-600-que-ha-ofertado-un-ano_7079632_0.html",
-     "vremya": "2027-01-01T12:24Z"
-    }
-   ]
-  },
-  {
-   "tema": "La tormenta Eric causa grandes estragos en Francia con más de 60 departamentos en alerta naranja",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2027-01-01T12:19Z",
-   "poslednee": "2027-01-01T12:19Z",
-   "ssylki": [
-    "https://www.elmundo.es/internacional/2027/01/01/6b3797e3e4d4d82f178b4580.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "La tormenta Eric causa grandes estragos en Francia con más de 60 departamentos en alerta naranja",
-     "ssylka": "https://www.elmundo.es/internacional/2027/01/01/6b3797e3e4d4d82f178b4580.html",
-     "vremya": "2027-01-01T12:19Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los trabajadores que se jubilen en 2027 podrán descartar cuatro meses de cotización para calcular su pensión",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2027-01-01T12:15Z",
-   "poslednee": "2027-01-01T12:15Z",
-   "ssylki": [
-    "https://www.elmundo.es/economia/2027/01/01/6b3793bee4d4d8d8448b458f.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Los trabajadores que se jubilen en 2027 podrán descartar cuatro meses de cotización para calcular su pensión",
-     "ssylka": "https://www.elmundo.es/economia/2027/01/01/6b3793bee4d4d8d8448b458f.html",
-     "vremya": "2027-01-01T12:15Z"
     }
    ]
   }
