@@ -1,18 +1,18 @@
 {
- "obnovleno": "2027-01-01T10:23Z",
+ "obnovleno": "2027-01-01T10:43Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 3 подходящих из 15 свежих",
-  "RTVE: 1 подходящих из 60 свежих",
-  "El País: 0 подходящих из 8 свежих",
-  "El Mundo: 3 подходящих из 7 свежих",
-  "20minutos: 1 подходящих из 9 свежих",
-  "Europa Press: 1 подходящих из 3 свежих",
-  "Expansión: 3 подходящих из 3 свежих"
+  "EFE: 4 подходящих из 15 свежих",
+  "RTVE: 1 подходящих из 69 свежих",
+  "El País: 0 подходящих из 9 свежих",
+  "El Mundo: 4 подходящих из 7 свежих",
+  "20minutos: 0 подходящих из 12 свежих",
+  "Europa Press: 2 подходящих из 6 свежих",
+  "Expansión: 2 подходящих из 3 свежих"
  ],
  "temy": [
   {
-   "tema": "El 2027 arranca con diez CCAA en aviso por olas, nieve y viento, con nivel naranja en el Cantábrico y Galicia",
+   "tema": "La Aemet activa avisos por viento, nieve y lluvia en 11 comunidades, 4 en naranja por oleaje - EFE - Agencia de noticias",
    "izdaniy": 3,
    "izdaniya": [
     "20minutos",
@@ -20,12 +20,13 @@
     "El Mundo"
    ],
    "pervoe": "2027-01-01T07:12Z",
-   "poslednee": "2027-01-01T10:15Z",
+   "poslednee": "2027-01-01T10:25Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMiekFVX3lxTE50bmJ1RVU0dkxobkxxcFBTVkZUZUhTR3BmMFpJQWhyWmhxNXl4TGdMMDR2Rm5fV2JIQWR1S0VjbVhaTWpscVRmbUJlV2NscHQxc2Y4azZORjByeDMzeHJZOGxMUjNLa2RHRFNqSVZOcjd6VFdhamxOdWpR?oc=5",
     "https://www.20minutos.es/nacional/ano-nuevo-arranca-con-diez-comunidades-alerta-por-olas-lluvia-nieve-viento_7079556_0.html",
     "https://www.20minutos.es/nacional/ano-nuevo-arranca-con-diez-comunidades-alerta-por-olas-lluvia-nieve-viento_7079556_0.html",
-    "https://www.elmundo.es/espana/2027/01/01/6b375b06e4d4d859588b4581.html"
+    "https://www.elmundo.es/espana/2027/01/01/6b375b06e4d4d859588b4581.html",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWJndExuNlBtSkQ5OE5oSnpiVHFhLVVXSXlHa1BkSlhrdlVCZUR5MzlZa0FiVm1GLWhWOU1NUnFzQkdPMjhSSzhDdUY4NGdfaF9fdFUzZ25fNnVIazlXcGhQWS1xa2tFZ0JUclNXNWoycHhaMFdHN05PRENMdmVjUUpNeDFYVzdlbFE?oc=5"
    ],
    "zametki": [
     {
@@ -51,6 +52,12 @@
      "zagolovok": "El 2027 arranca con diez CCAA en aviso por olas, nieve y viento, con nivel naranja en el Cantábrico y Galicia",
      "ssylka": "https://www.elmundo.es/espana/2027/01/01/6b375b06e4d4d859588b4581.html",
      "vremya": "2027-01-01T10:15Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La Aemet activa avisos por viento, nieve y lluvia en 11 comunidades, 4 en naranja por oleaje - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWJndExuNlBtSkQ5OE5oSnpiVHFhLVVXSXlHa1BkSlhrdlVCZUR5MzlZa0FiVm1GLWhWOU1NUnFzQkdPMjhSSzhDdUY4NGdfaF9fdFUzZ25fNnVIazlXcGhQWS1xa2tFZ0JUclNXNWoycHhaMFdHN05PRENMdmVjUUpNeDFYVzdlbFE?oc=5",
+     "vremya": "2027-01-01T10:25Z"
     }
    ]
   },
@@ -79,6 +86,26 @@
      "zagolovok": "Muere un hombre en un incendio en una vivienda en Peal de Becerro (Jaén)",
      "ssylka": "https://www.elmundo.es/andalucia/2027/01/01/6b376a7321efa068238b4571.html",
      "vremya": "2027-01-01T09:03Z"
+    }
+   ]
+  },
+  {
+   "tema": "SMI sin IRPF, IVA anual para autónomos o prórroga del impuesto a banca, entre las novedades fiscales de 2027",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2027-01-01T10:19Z",
+   "poslednee": "2027-01-01T10:19Z",
+   "ssylki": [
+    "https://www.europapress.es/economia/fiscal-00347/noticia-smi-irpf-iva-anual-autonomos-prorroga-impuesto-banca-novedades-fiscales-2027-20270101111951.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "SMI sin IRPF, IVA anual para autónomos o prórroga del impuesto a banca, entre las novedades fiscales de 2027",
+     "ssylka": "https://www.europapress.es/economia/fiscal-00347/noticia-smi-irpf-iva-anual-autonomos-prorroga-impuesto-banca-novedades-fiscales-2027-20270101111951.html",
+     "vremya": "2027-01-01T10:19Z"
     }
    ]
   },
