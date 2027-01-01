@@ -1,102 +1,29 @@
 {
- "obnovleno": "2027-01-01T17:48Z",
+ "obnovleno": "2027-01-01T18:06Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 2 подходящих из 9 свежих",
-  "RTVE: 1 подходящих из 44 свежих",
-  "El País: 1 подходящих из 5 свежих",
-  "El Mundo: 0 подходящих из 9 свежих",
-  "20minutos: 2 подходящих из 14 свежих",
+  "RTVE: 1 подходящих из 50 свежих",
+  "El País: 1 подходящих из 6 свежих",
+  "El Mundo: 0 подходящих из 6 свежих",
+  "20minutos: 3 подходящих из 15 свежих",
   "Europa Press: 0 подходящих из 2 свежих",
-  "Expansión: 1 подходящих из 1 свежих"
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "CCOO destaca un \"amplio\" seguimiento en la segunda huelga de 'riders' pese a las denuncias de \"represalias\"",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "EFE"
-   ],
-   "pervoe": "2027-01-01T12:03Z",
-   "poslednee": "2027-01-01T13:58Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJUm9EM1JRSzFqX1JNdU5oVi0wMFZUZ2hBYng1WHNoQ1BaRk5NT3pQN1JsRlozV3hFWnVlUHBteUNxbVB2T0JpXzdSSHd0QjF6VXZGRDRaRURKRTI5RWU2WjhKZmhwNTBpWC1JVm9qYWprYXJ1?oc=5",
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/ccoo-destaca-un-amplio-seguimiento-segunda-huelga-riders-pese-las-denuncias-represalias_7079645_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "La huelga de repartidores a domicilio de este viernes tiene amplio seguimiento, según CCOO - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJUm9EM1JRSzFqX1JNdU5oVi0wMFZUZ2hBYng1WHNoQ1BaRk5NT3pQN1JsRlozV3hFWnVlUHBteUNxbVB2T0JpXzdSSHd0QjF6VXZGRDRaRURKRTI5RWU2WjhKZmhwNTBpWC1JVm9qYWprYXJ1?oc=5",
-     "vremya": "2027-01-01T12:03Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "CCOO destaca un \"amplio\" seguimiento en la segunda huelga de 'riders' pese a las denuncias de \"represalias\"",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ccoo-destaca-un-amplio-seguimiento-segunda-huelga-riders-pese-las-denuncias-represalias_7079645_0.html",
-     "vremya": "2027-01-01T13:58Z"
-    }
-   ]
-  },
-  {
-   "tema": "Casa 47 sólo ha cerrado en 2026 contratos de alquiler asequible para 125 viviendas de las casi 1.600 que ha ofertado en un año",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "Europa Press"
-   ],
-   "pervoe": "2027-01-01T11:59Z",
-   "poslednee": "2027-01-01T12:24Z",
-   "ssylki": [
-    "https://www.europapress.es/economia/noticia-casa-47-solo-logro-alquilar-125-casi-1600-viviendas-oferto-precios-asequibles-2026-20270101125948.html",
-    "https://www.20minutos.es/nacional/casa-47-solo-ha-cerrado-2026-contratos-alquiler-asequible-para-125-viviendas-las-casi-1-600-que-ha-ofertado-un-ano_7079632_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Casa 47 sólo logró alquilar 125 de las casi 1.600 viviendas que ofertó a precios asequibles en 2026",
-     "ssylka": "https://www.europapress.es/economia/noticia-casa-47-solo-logro-alquilar-125-casi-1600-viviendas-oferto-precios-asequibles-2026-20270101125948.html",
-     "vremya": "2027-01-01T11:59Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Casa 47 sólo ha cerrado en 2026 contratos de alquiler asequible para 125 viviendas de las casi 1.600 que ha ofertado en un año",
-     "ssylka": "https://www.20minutos.es/nacional/casa-47-solo-ha-cerrado-2026-contratos-alquiler-asequible-para-125-viviendas-las-casi-1-600-que-ha-ofertado-un-ano_7079632_0.html",
-     "vremya": "2027-01-01T12:24Z"
-    }
-   ]
-  },
-  {
    "tema": "Millones de personas en alerta máxima por fuertes lluvias e inundaciones en California - EFE - Agencia de noticias",
-   "izdaniy": 1,
+   "izdaniy": 2,
    "izdaniya": [
+    "20minutos",
     "EFE"
-   ],
-   "pervoe": "2027-01-01T17:28Z",
-   "poslednee": "2027-01-01T17:28Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaXdaZ25QOGIzRmprUWlOeUlEekRRbXBZT2VFamRjWUlOV3JCSXdEbUFkVm13MFVlRjZpbEF1Q29VNDl5SU4tdV9OMEJlVThvZUpuNEw4UGhfV0xsU19wN25vRVNXbTVtT1g1dEZYcF9oWTZoTXNiNFdqdWxZRk80bjd6MkVPTTNH?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Millones de personas en alerta máxima por fuertes lluvias e inundaciones en California - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaXdaZ25QOGIzRmprUWlOeUlEekRRbXBZT2VFamRjWUlOV3JCSXdEbUFkVm13MFVlRjZpbEF1Q29VNDl5SU4tdV9OMEJlVThvZUpuNEw4UGhfV0xsU19wN25vRVNXbTVtT1g1dEZYcF9oWTZoTXNiNFdqdWxZRk80bjd6MkVPTTNH?oc=5",
-     "vremya": "2027-01-01T17:28Z"
-    }
-   ]
-  },
-  {
-   "tema": "Nevadas, vientos y lluvias intensas este fin de semana por un frente que pondrá en alerta a casi toda España",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
    ],
    "pervoe": "2027-01-01T17:14Z",
-   "poslednee": "2027-01-01T17:14Z",
+   "poslednee": "2027-01-01T17:28Z",
    "ssylki": [
-    "https://www.20minutos.es/nacional/nevadas-copiosas-fuertes-vientos-lluvias-intensas-este-fin-semana-por-un-frente-frio-que-pondra-alerta-casi-toda-espana_7079664_0.html"
+    "https://www.20minutos.es/nacional/nevadas-copiosas-fuertes-vientos-lluvias-intensas-este-fin-semana-por-un-frente-frio-que-pondra-alerta-casi-toda-espana_7079664_0.html",
+    "https://www.20minutos.es/nacional/nevadas-copiosas-fuertes-vientos-lluvias-intensas-este-fin-semana-por-un-frente-frio-que-pondra-alerta-casi-toda-espana_7079664_0.html",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaXdaZ25QOGIzRmprUWlOeUlEekRRbXBZT2VFamRjWUlOV3JCSXdEbUFkVm13MFVlRjZpbEF1Q29VNDl5SU4tdV9OMEJlVThvZUpuNEw4UGhfV0xsU19wN25vRVNXbTVtT1g1dEZYcF9oWTZoTXNiNFdqdWxZRk80bjd6MkVPTTNH?oc=5"
    ],
    "zametki": [
     {
@@ -104,6 +31,18 @@
      "zagolovok": "Nevadas, vientos y lluvias intensas este fin de semana por un frente que pondrá en alerta a casi toda España",
      "ssylka": "https://www.20minutos.es/nacional/nevadas-copiosas-fuertes-vientos-lluvias-intensas-este-fin-semana-por-un-frente-frio-que-pondra-alerta-casi-toda-espana_7079664_0.html",
      "vremya": "2027-01-01T17:14Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Nevadas copiosas, fuertes vientos y lluvias intensas este fin de semana por un frente frío que pondrá en alerta a casi toda España",
+     "ssylka": "https://www.20minutos.es/nacional/nevadas-copiosas-fuertes-vientos-lluvias-intensas-este-fin-semana-por-un-frente-frio-que-pondra-alerta-casi-toda-espana_7079664_0.html",
+     "vremya": "2027-01-01T17:14Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Millones de personas en alerta máxima por fuertes lluvias e inundaciones en California - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaXdaZ25QOGIzRmprUWlOeUlEekRRbXBZT2VFamRjWUlOV3JCSXdEbUFkVm13MFVlRjZpbEF1Q29VNDl5SU4tdV9OMEJlVThvZUpuNEw4UGhfV0xsU19wN25vRVNXbTVtT1g1dEZYcF9oWTZoTXNiNFdqdWxZRk80bjd6MkVPTTNH?oc=5",
+     "vremya": "2027-01-01T17:28Z"
     }
    ]
   },
@@ -262,6 +201,26 @@
    ]
   },
   {
+   "tema": "CCOO destaca un \"amplio\" seguimiento en la segunda huelga de 'riders' pese a las denuncias de \"represalias\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2027-01-01T13:58Z",
+   "poslednee": "2027-01-01T13:58Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/ccoo-destaca-un-amplio-seguimiento-segunda-huelga-riders-pese-las-denuncias-represalias_7079645_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "CCOO destaca un \"amplio\" seguimiento en la segunda huelga de 'riders' pese a las denuncias de \"represalias\"",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ccoo-destaca-un-amplio-seguimiento-segunda-huelga-riders-pese-las-denuncias-represalias_7079645_0.html",
+     "vremya": "2027-01-01T13:58Z"
+    }
+   ]
+  },
+  {
    "tema": "Cuánto suben las pensiones y el salario mínimo en 2027",
    "izdaniy": 1,
    "izdaniya": [
@@ -298,6 +257,26 @@
      "zagolovok": "Una persona muere el día de Año Nuevo en el incendio de una vivienda de Sanlúcar",
      "ssylka": "https://www.20minutos.es/andalucia/cadiz/una-persona-muere-dia-ano-nuevo-incendio-una-vivienda-sanlucar_7079633_0.html",
      "vremya": "2027-01-01T12:29Z"
+    }
+   ]
+  },
+  {
+   "tema": "Casa 47 sólo ha cerrado en 2026 contratos de alquiler asequible para 125 viviendas de las casi 1.600 que ha ofertado en un año",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2027-01-01T12:24Z",
+   "poslednee": "2027-01-01T12:24Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/casa-47-solo-ha-cerrado-2026-contratos-alquiler-asequible-para-125-viviendas-las-casi-1-600-que-ha-ofertado-un-ano_7079632_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Casa 47 sólo ha cerrado en 2026 contratos de alquiler asequible para 125 viviendas de las casi 1.600 que ha ofertado en un año",
+     "ssylka": "https://www.20minutos.es/nacional/casa-47-solo-ha-cerrado-2026-contratos-alquiler-asequible-para-125-viviendas-las-casi-1-600-que-ha-ofertado-un-ano_7079632_0.html",
+     "vremya": "2027-01-01T12:24Z"
     }
    ]
   },
