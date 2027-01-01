@@ -255,7 +255,7 @@ _TH_TOPIC = [
 _TH_RING = ["avto", "yuristy", "oteli", "espanole", "bilety", "vpn", "ipoteka", "transfer", "simbye", "kompensaciya", "zhile", "bagazh", "amazon", "trainline", "legalizaciya", "oteli", "novosti", "avto", "yuristy", "bilety", "aip", "muzei", "petplan", "paromy", "rastamozhka", "priehal", "euroace", "avtotur", "diplom", "perevodchik", "ekonomika", "oteli", "upravlenie", "axa", "kompensaciya", "sroki", "avto", "espanole", "ekskursii", "ipoteka", "bilety", "vpn", "novosti", "falyas", "bbva", "transfer", "arendagaid", "simbye", "oae", "bagazh", "zhile", "ekonomika"]  # 20.12.2026: та же концепция, калькулятора и разбора нет
 
 # 08.12.2026 (решение Евгения): текстовые посты в Threads залетают чаще роликов — под ними только денежная реклама (состав с 20.12.2026 — «Реклама и концовки — единая концепция»)
-_TH_MONEY = ["novosti", "avto", "oteli", "ekonomika", "yuristy", "bilety", "novosti", "vpn", "espanole", "ekonomika", "kompensaciya", "oteli", "novosti", "zhile", "transfer", "ekonomika", "amazon", "simbye", "novosti", "bilety", "ipoteka", "ekonomika", "yuristy", "trainline", "novosti", "oteli", "rastamozhka", "ekonomika", "avto", "amazon", "novosti", "vpn", "aip", "ekonomika", "bilety", "legalizaciya", "novosti", "bagazh", "yuristy", "oteli", "ekonomika", "euroace", "strahovka", "novosti", "avto", "amazon", "ekonomika", "oteli", "diplom", "kompensaciya", "novosti", "vpn", "upravlenie", "ekonomika", "bilety", "yuristy", "novosti", "transfer", "perevodchik", "simbye", "ekonomika", "oteli", "amazon", "novosti", "avtotur", "trainline", "yuristy", "ekonomika", "falyas", "axa"]  # 01.01.2027 (решение Евгения): перелив в Telegram, каналы почти треть круга, дальше поездки и VPN, партнёры, юристы, Amazon
+_TH_MONEY = ["avto", "oteli", "yuristy", "ekonomika", "novosti", "bilety", "vpn", "espanole", "kompensaciya", "oteli", "zhile", "transfer", "amazon", "ekonomika", "novosti", "simbye", "bilety", "ipoteka", "yuristy", "trainline", "oteli", "rastamozhka", "avto", "ekonomika", "novosti", "amazon", "vpn", "aip", "bilety", "legalizaciya", "bagazh", "yuristy", "oteli", "ekonomika", "novosti", "euroace", "strahovka", "avto", "amazon", "oteli", "diplom", "kompensaciya", "vpn", "ekonomika", "novosti", "upravlenie", "bilety", "yuristy", "transfer", "perevodchik", "simbye", "oteli", "amazon", "ekonomika", "novosti", "avtotur", "trainline", "yuristy", "falyas", "axa"]  # 01.01.2027 (решение Евгения): каналы 20 %, дальше поездки и VPN, партнёры, юристы, Amazon
 
 def _th_is_text(c):
     m = [str(u).lower() for u in (c.get('mediaUrls') or [])]
@@ -270,12 +270,12 @@ def _th_slovo(pat, low):
     return False
 
 # 01.01.2027 (решение Евгения): реклама ответом под текстами Threads, X и Bluesky. Из соцсетей зовём только в Telegram-каналы и на услуги.
-# Порядок: тема поста → если эта услуга уже стояла под одним из 2 прошлых постов, вместо неё Telegram-канал → темы нет, следующая по кругу.
+# Порядок: тема поста → если эта услуга уже стояла под одним из 2 прошлых постов или темы нет, следующая по кругу. Каналов не больше 2 из 10.
 _TH_VAR = {
- 'novosti': ["📰 Новости и законы Испании я каждый день коротко разбираю в Telegram, подписывайтесь",
+ 'novosti': ["📰 Что меняется в законах Испании, кого касается и с какой даты, каждый день пишу в Telegram",
              "📰 Если вы живёте в Испании и не хотите пропустить новый закон или забастовку, подпишитесь на мой Telegram-канал",
              "📰 Штрафы, документы и новые правила в Испании каждый день простыми словами в моём Telegram-канале"],
- 'ekonomika': ["💶 Цены, налоги и пенсии в Испании каждый день простыми словами в моём Telegram-канале",
+ 'ekonomika': ["💶 Реальные цены в Испании, налоги и пенсии каждый день простыми словами в моём Telegram-канале",
                "💶 Если хотите понимать, что в Испании дорожает и что будет с налогами, подпишитесь на мой Telegram-канал",
                "💶 Про свет, бензин, ипотеку и зарплаты в Испании коротко пишу каждый день в Telegram, подписывайтесь"],
 }
@@ -284,24 +284,32 @@ _AMAZON_SEZON = [((11, 12, 1, 2), 'osushitel', "🛒 Зимой в испанс�
                  ((5, 6, 7, 8, 9), 'ventilyator', "🛒 Ночью жарко спать, а кондиционера нет? Тихие вентиляторы на Amazon, ссылка партнёрская"),
                  ((3, 4, 10), 'pauerbank', "🛒 Телефон садится в дороге или дома отключили свет? Пауэрбанки на Amazon, ссылка партнёрская")]
 _BEZ_REKLAMY = re.compile(r'\b(умер(ла|ли)?|смерт\S*|скончал\S*|погиб\S*|жертв\S*|траур\S*|теракт\S*|убит\S*|убийств\S*|похорон\S*|соцслужб\S*|изъя\S* (дет|реб)\S*|войн\S*)\b', re.I)
-_DENGI = re.compile(r'цен[аыу]|зарплат|пенси|меркадон|евро|€|налог|ипотек|euribor|дорож|дешев', re.I)
+_KANALY = ('novosti', 'ekonomika')
 
 def _rekl_klyuch(text, ring, u):
-    """Ключ рекламы под пост. u — учёт сети {'i': место в круге, 'posl': [2 последних]}; None — под этим постом рекламы нет."""
+    """Ключ рекламы под пост. u — учёт сети {'i': место в круге, 'posl': [9 последних]}; None — под этим постом рекламы нет.
+    01.01.2027 (решение Евгения): Telegram-каналам 20 % — не больше 2 из каждых 10 комментариев, остальное услугам."""
     low = (text or '').lower()
     if _BEZ_REKLAMY.search(low):
         return None
     posl = u.setdefault('posl', [])
+    nelzya = set(posl[-2:])
+    if sum(k in _KANALY for k in posl[-9:]) >= 2:
+        nelzya |= set(_KANALY)
     key = next((k for pat, k in _TH_TOPIC if k in ring and _th_slovo(pat, low[:400])), None)
-    if key in posl:
-        kan = ['ekonomika', 'novosti'] if _DENGI.search(low) else ['novosti', 'ekonomika']
-        key = next((k for k in kan if k not in posl), None)
+    if key in nelzya:
+        key = None                                  # услуга только что стояла или каналов уже 2 из 10 — следующая по кругу
+    if not key and len(posl) >= 4 and not any(k in _KANALY for k in posl[-4:]):
+        k = next((x for x in reversed(posl) if x in _KANALY), 'ekonomika')
+        key = 'novosti' if k == 'ekonomika' else 'ekonomika'      # 4 комментария подряд без канала — ставим канал, по очереди
+        if key not in ring or key in nelzya:
+            key = None
     for _ in range(len(ring)):
         if key:
             break
         k = ring[u.get('i', 0) % len(ring)]; u['i'] = u.get('i', 0) + 1
-        key = k if k not in posl else None
-    u['posl'] = (posl + [key])[-2:]
+        key = k if k not in nelzya else None
+    u['posl'] = (posl + [key])[-9:]
     return key
 
 def _rekl_tekst(key, src, u=None, now=None):

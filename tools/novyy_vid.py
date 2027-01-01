@@ -262,7 +262,7 @@ def bez_emodzi(s):
 
 def ubrat(s):
     """Для сборщиков, которые берут готовую страницу как образец: снять новую обёртку."""
-    s = re.sub(r'<!--nvc-->.*?<!--/nvc-->|<!--nvf-->.*?<!--/nvf-->', '', s, flags=re.S)
+    s = re.sub(r'<!--nvc-->.*?<!--/nvc-->|<!--nvk-->.*?<!--/nvk-->|<!--nvf-->.*?<!--/nvf-->', '', s, flags=re.S)
     return s.replace('<body class="kgs nv', '<body class="kgs', 1).replace('<body class="kgs kga nv', '<body class="kgs kga', 1)
 
 

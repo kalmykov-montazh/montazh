@@ -546,14 +546,16 @@ if (_sl['р']['posts']['linkedin']['status'], _sl['р']['posts']['threads']['sta
 _rn = {'re': re, 'datetime': _odt, '_otel_den': lambda d: d == '2027-01-05'}
 for _x in ast.parse(_bs).body:
     _im = [getattr(_q, 'id', '') for _q in _x.targets] if isinstance(_x, ast.Assign) else [getattr(_x, 'name', '')]
-    if set(_im) & {'_TH_LBL', '_TH_URL', '_TH_TOPIC', '_TH_MONEY', '_TH_VAR', '_AMAZON_SEZON', '_BEZ_REKLAMY', '_DENGI', '_th_slovo', '_rekl_klyuch', '_rekl_tekst', '_rekl_otvet', 'REKL_V_DEN', 'REKL_S', 'REKL_SRC', 'REKL_CHAS'}: exec(compile(ast.Module([_x], []), 'rekl', 'exec'), _rn)
+    if set(_im) & {'_TH_LBL', '_TH_URL', '_TH_TOPIC', '_TH_MONEY', '_TH_VAR', '_AMAZON_SEZON', '_BEZ_REKLAMY', '_KANALY', '_th_slovo', '_rekl_klyuch', '_rekl_tekst', '_rekl_otvet', 'REKL_V_DEN', 'REKL_S', 'REKL_SRC', 'REKL_CHAS'}: exec(compile(ast.Module([_x], []), 'rekl', 'exec'), _rn)
 _go = (ROOT / 'sait/functions/go/[key].js').read_text('utf-8')
 if any(not re.search(rf"^  {k}: '", _go, re.M) for k in ['novosti', 'ekonomika'] + [z[1] for z in _rn['_AMAZON_SEZON']]): bad.append('реклама в Threads: нет ссылки /go/ у канала или товара')
 if sorted(m for z in _rn['_AMAZON_SEZON'] for m in z[0]) != list(range(1, 13)): bad.append('реклама: у Amazon не все месяцы')
 _u = {}; _kl = [_rn['_rekl_klyuch']('ничего особенного', _rn['_TH_MONEY'], _u) for _ in range(70)]
-if sum(k in ('novosti', 'ekonomika') for k in _kl) < 18 or any(a == b for a, b in zip(_kl, _kl[1:])): bad.append('реклама: каналов меньше четверти или повтор подряд')
+if not 11 <= sum(k in ('novosti', 'ekonomika') for k in _kl) <= 15 or any(sum(k in ('novosti', 'ekonomika') for k in _kl[i:i + 10]) > 2 for i in range(61)) or any(a == b for a, b in zip(_kl, _kl[1:])): bad.append('реклама: каналов не 20 % или повтор подряд')
+_u = {}; _kl = [_rn['_rekl_klyuch']('цены и новый закон', _rn['_TH_MONEY'], _u) for _ in range(50)]
+if sum(k in ('novosti', 'ekonomika') for k in _kl) > 10: bad.append('реклама: темы про цены и законы снова поднимают каналы выше 20 %')
 if _rn['_rekl_klyuch']('погибли два человека', _rn['_TH_MONEY'], {}) is not None: bad.append('реклама стоит под трагедией')
-if _rn['_rekl_klyuch']('продление ВНЖ', _rn['_TH_MONEY'], {'posl': ['yuristy']}) != 'novosti': bad.append('реклама: второй раз подряд юристы вместо канала')
+if _rn['_rekl_klyuch']('продление ВНЖ', _rn['_TH_MONEY'], {'posl': ['yuristy']}) in ('yuristy', None): bad.append('реклама: второй раз подряд юристы')
 for _p, _l in (('threads', 500), ('twitter', 280), ('bluesky', 300)):
     if any(len(_rn['_rekl_tekst'](k, _rn['REKL_SRC'][_p], {'v': v}, _odt.datetime(2027, m, 1))) > _l for k in set(_rn['_TH_MONEY']) for v in range(3) for m in (1, 4, 7)): bad.append(f'реклама {_p}: не влезает в лимит')
 _rs = {}; _rk = [_rn['_rekl_otvet'](_rs, 'twitter', 'текст', _odt.datetime(2027, 1, 4, h)) for h in (8, 13, 16, 20)]

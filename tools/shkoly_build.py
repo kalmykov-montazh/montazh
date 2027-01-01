@@ -203,6 +203,7 @@ def build():
             p = SITE / FILE[lang](s); p.parent.mkdir(parents=True, exist_ok=True)
             p.write_text(odna(lang, s) if s else vse(lang), encoding='utf-8'); n += 1
     print('школы: страниц', n)
+    import kanaly_niz; kanaly_niz.run_all()   # 01.01.2027: карточка Telegram-канала внизу и после заявки
 
 
 if __name__ == '__main__': build()

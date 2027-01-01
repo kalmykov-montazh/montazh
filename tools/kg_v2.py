@@ -404,6 +404,9 @@ def run_all():
     try:  # 29.12.2026: новости, статьи и все остальные страницы в новом виде (tools/novyy_vid.py)
         import novyy_vid; novyy_vid.run_all()
     except Exception as e: print('ОШИБКА novyy_vid:', repr(e))
+    try:  # 01.01.2027: Telegram-каналы внизу страниц услуг и после заявки (tools/kanaly_niz.py), всегда последним
+        import kanaly_niz; kanaly_niz.run_all()
+    except Exception as e: print('ОШИБКА kanaly_niz:', repr(e))
     try:  # 18.12.2026: карта сайта по языкам и разделам (sait/sitemap-*.xml)
         import sitemap_razdely; sitemap_razdely.main()
     except Exception as e: print('sitemap_razdely:', e)

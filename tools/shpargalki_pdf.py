@@ -22,7 +22,7 @@ table{width:100%;border-collapse:collapse;margin:0 0 3mm}th{background:#eef2fb;t
 td.n{color:#7a86a5;font-weight:700;width:7mm}td.sum{font-weight:700;white-space:nowrap}td.k{font-weight:700;width:34mm}
 ul,ol{margin:0 0 3mm;padding-left:5mm}li{margin:0 0 1.1mm;break-inside:avoid}ul.chk{list-style:none;padding:0}ul.chk li{padding-left:6mm;position:relative}ul.chk li:before{content:'';position:absolute;left:0;top:.6mm;width:3.2mm;height:3.2mm;border:.4mm solid #2b5fb8;border-radius:.6mm}
 .box{background:#eaf1fd;border-left:1mm solid #2b5fb8;padding:2.6mm 3.5mm;margin:0 0 3mm;break-inside:avoid}.box.red{background:#fdeeee;border-color:#c60b1e}.box b.t{display:block;margin-bottom:1mm}.box ul{margin:0}.box table{margin:0}
-.src,.muted{font-size:7.6pt;color:#5b6780}.cta{background:#fff7da;border:.4mm solid #f5c518;border-radius:2mm;padding:2.6mm 3.5mm;margin:3mm 0;break-inside:avoid}a{color:inherit}a.l{color:#1d4ea3;text-decoration:underline;text-decoration-thickness:.5px}thead{display:table-header-group}
+.src,.muted{font-size:7.6pt;color:#5b6780}.cta{background:#fff7da;border:.4mm solid #f5c518;border-radius:2mm;padding:2.6mm 3.5mm;margin:3mm 0;break-inside:avoid}.tgk{margin:2mm 0 0;break-inside:avoid}a{color:inherit}a.l{color:#1d4ea3;text-decoration:underline;text-decoration-thickness:.5px}thead{display:table-header-group}
 .chek{font-size:9.9pt;line-height:1.34}.chek p{margin-bottom:2mm}.chek td{padding:1.55mm 2mm}.chek td.k{width:42mm}.chek .muted{font-size:8.6pt}.chek .box{margin:3mm 0 2.4mm}.chek .cta{margin:2.4mm 0 0}.big{font-size:10pt;line-height:1.42}
 .tight{font-size:8.75pt;line-height:1.33}.tight h2{margin:3.4mm 0 1.6mm}.tight td{padding:1mm 2mm}.tight li{margin:0 0 .8mm}"""
 
@@ -67,6 +67,15 @@ ZAYAV = {'vnzh': ('Бесплатная консультация юриста п
          'shtrafy': ('Машина на украинских номерах? Заявка на расчёт растаможки', 'Машина на українських номерах? Заявка на розрахунок розмитнення', '/rastamozhka/'), 'gde': ('Юристы, жильё, ипотека, растаможка: все специалисты', 'Юристи, житло, іпотека, розмитнення: усі фахівці', '/specialisty/')}
 
 
+# 01.01.2027 (решение Евгения): одна строка с Telegram-каналом в бесплатных шпаргалках, каналы чередуем по теме. Только RU и UA, каналы на русском
+KANAL = {'novosti': ('Что меняется в законах Испании, кого касается и с какой даты, пишу в Telegram', 'Що змінюється в законах Іспанії, кого стосується і з якої дати, пишу в Telegram', 't.me/ispaniya_zakony'),
+         'ekonomika': ('Сколько всё стоит в Испании на самом деле, каждый день пишу в Telegram', 'Скільки все коштує в Іспанії насправді, щодня пишу в Telegram', 't.me/ispaniya_ekonomika')}
+def kanal(slug, lang):
+    if lang not in ('ru', 'uk'): return ''
+    k = 'ekonomika' if slug.startswith(('lovushki', 'pochemu', 'gde')) else 'novosti'; t = KANAL[k]
+    return f'<p class="tgk">{t[lang == "uk"]}: <a class="l" href="https://kalmykovgroup.com/go/{k}?src=pdf">{t[2]}</a></p>'
+
+
 def gaid(slug, lang):
     f = G / (slug + ('-ua' if lang == 'uk' else '') + '.html'); s = f.read_text(encoding='utf-8')
     a = s[s.index('<article'):s.index('</article>')]
@@ -78,7 +87,7 @@ def gaid(slug, lang):
     a = re.sub(r'\sstyle="[^"]*"', '', a)
     a = re.sub(r'<div class="num">(\d+)</div>\s*<div>\s*<h2>', r'<div><h2>\1. ', a)  # 24.12.2026: номер ошибки в заголовке
     z = next(v for k, v in ZAYAV.items() if slug.startswith(k)); url = 'kalmykovgroup.com' + z[2] + (('&lang=ua' if '?' in z[2] else 'ua') if lang == 'uk' else '')
-    cta = f'<div class="cta"><b>{z[1] if lang == "uk" else z[0]}</b><br><a href="https://{html.escape(url)}">{html.escape(url.split("?")[0])}</a></div>'
+    cta = f'<div class="cta"><b>{z[1] if lang == "uk" else z[0]}</b><br><a href="https://{html.escape(url)}">{html.escape(url.split("?")[0])}</a></div>' + kanal(slug, lang)
     a = a.replace('<div class="src">', cta + '<div class="src">', 1) if '<div class="src">' in a else a + cta
     m = re.match(r'(.*?[:?])(.*)', h1) or re.match(r'(.*?\.)( .*)', h1) or re.match(r'(\S+ \S+)(.*)', h1)
     pdf(G / f.name.replace('.html', '.pdf'), lang, f'<b>{m.group(1)}</b>{m.group(2)}', date, a, 'tight' if slug.startswith(('vnzh', 'gde')) else 'big')
@@ -145,7 +154,7 @@ CTA = {'ru': ('Подробно о каждом шаге, с примерами'
 def chek(lang):
     name, h1, sub, lead, rows, note, src = CHEK[lang]
     t = ''.join(f'<tr><td class="n">{i}</td><td class="k">{a}</td><td>{b}</td></tr>' for i, (a, b) in enumerate(rows, 1))
-    pdf(G / (name + '.pdf'), lang, h1, sub, f'<p>{lead}</p><table>{t}</table><div class="box">{note}</div><p class="muted">{src}</p><div class="cta"><b>{CTA[lang][0]}</b><br><a class="l" href="https://{CTA[lang][1]}">{CTA[lang][1]}</a></div>', 'chek')
+    pdf(G / (name + '.pdf'), lang, h1, sub, f'<p>{lead}</p><table>{t}</table><div class="box">{note}</div><p class="muted">{src}</p><div class="cta"><b>{CTA[lang][0]}</b><br><a class="l" href="https://{CTA[lang][1]}">{CTA[lang][1]}</a></div>' + kanal(name, lang), 'chek')
 
 
 if __name__ == '__main__':
