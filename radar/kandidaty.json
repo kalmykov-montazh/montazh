@@ -1,14 +1,14 @@
 {
- "obnovleno": "2027-01-01T08:22Z",
+ "obnovleno": "2027-01-01T08:42Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 11 свежих",
-  "RTVE: 2 подходящих из 32 свежих",
+  "EFE: 1 подходящих из 10 свежих",
+  "RTVE: 2 подходящих из 38 свежих",
   "El País: 0 подходящих из 1 свежих",
-  "El Mundo: 0 подходящих из 1 свежих",
-  "20minutos: 4 подходящих из 13 свежих",
+  "El Mundo: 0 подходящих из 5 свежих",
+  "20minutos: 4 подходящих из 16 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
   {
@@ -43,6 +43,26 @@
      "zagolovok": "El Año Nuevo arranca con diez comunidades en alerta por olas, lluvia, nieve y viento",
      "ssylka": "https://www.20minutos.es/nacional/ano-nuevo-arranca-con-diez-comunidades-alerta-por-olas-lluvia-nieve-viento_7079556_0.html",
      "vremya": "2027-01-01T07:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "La pensión de viudedad se puede seguir cobrando aunque vuelvas a trabajar y tengas un buen sueldo",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Expansión"
+   ],
+   "pervoe": "2027-01-01T08:33Z",
+   "poslednee": "2027-01-01T08:33Z",
+   "ssylki": [
+    "https://www.expansion.com/economia/2027/01/01/pension-viudedad-seguir-cobrando-vuelvas-trabajar-tengas-buen-sueldo.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Expansión",
+     "zagolovok": "La pensión de viudedad se puede seguir cobrando aunque vuelvas a trabajar y tengas un buen sueldo",
+     "ssylka": "https://www.expansion.com/economia/2027/01/01/pension-viudedad-seguir-cobrando-vuelvas-trabajar-tengas-buen-sueldo.html",
+     "vremya": "2027-01-01T08:33Z"
     }
    ]
   },
