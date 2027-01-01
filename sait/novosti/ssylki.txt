@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+01.01 Шторм Эрик ветер в Валенсии | https://kalmykovgroup.com/novosti/2027-01-01-zavtra-v-valensiyskom-soobschestve-zhdut-veter-do-100-km-ch | полная
 01.01 Страховка на машину может подорожать на 56 | https://kalmykovgroup.com/novosti/2027-01-01-strahovka-na-mashinu-mozhet-podorozhat-na-5-6 | коротко
 01.01 Табличка о налоге на заправках | https://kalmykovgroup.com/novosti/2027-01-01-tablichka-obeschaet-minus-15-tsentov-na-benzin-hotya-nalog-v | полная
 31.12 Святой год в Сантьяго 2027 | https://kalmykovgroup.com/novosti/2026-12-31-v-santyago-otkryli-svyatuyu-dver-v-2027-godu-zhdut-million-p | полная
@@ -38,4 +39,3 @@
 22.12 Автономы с оборотом до 85 000  смогут сдавать НДС | https://kalmykovgroup.com/novosti/2026-12-22-avtonomy-s-oborotom-do-85-000-smogut-sdavat-nds-raz-v-god-vm | коротко
 22.12 Суд остановил приоритет местных | https://kalmykovgroup.com/novosti/2026-12-22-sud-priostanovil-19-statey-zakona-valensii-vklyuchaya-priori | полная
 22.12 Пенсии и проездные 2027 утвердили | https://kalmykovgroup.com/novosti/2026-12-22-kongress-utverdil-rost-pensiy-na-3-5-v-2027-godu | полная
-22.12 Гордо лотерея | https://kalmykovgroup.com/novosti/2026-12-22-gordo-dostalsya-nomeru-11076-po-400-000-na-desyatuyu | полная
