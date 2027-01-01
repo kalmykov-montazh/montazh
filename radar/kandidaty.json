@@ -1,94 +1,16 @@
 {
- "obnovleno": "2027-01-01T13:05Z",
+ "obnovleno": "2027-01-01T13:25Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 15 свежих",
-  "RTVE: 0 подходящих из 48 свежих",
-  "El País: 0 подходящих из 5 свежих",
-  "El Mundo: 2 подходящих из 12 свежих",
-  "20minutos: 3 подходящих из 21 свежих",
+  "EFE: 1 подходящих из 16 свежих",
+  "RTVE: 0 подходящих из 67 свежих",
+  "El País: 0 подходящих из 6 свежих",
+  "El Mundo: 2 подходящих из 9 свежих",
+  "20minutos: 3 подходящих из 18 свежих",
   "Europa Press: 3 подходящих из 6 свежих",
   "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
-  {
-   "tema": "La Aemet activa avisos por viento, nieve y lluvia en 11 comunidades, 4 en naranja por oleaje - EFE - Agencia de noticias",
-   "izdaniy": 3,
-   "izdaniya": [
-    "20minutos",
-    "EFE",
-    "El Mundo"
-   ],
-   "pervoe": "2027-01-01T07:12Z",
-   "poslednee": "2027-01-01T10:25Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE50bmJ1RVU0dkxobkxxcFBTVkZUZUhTR3BmMFpJQWhyWmhxNXl4TGdMMDR2Rm5fV2JIQWR1S0VjbVhaTWpscVRmbUJlV2NscHQxc2Y4azZORjByeDMzeHJZOGxMUjNLa2RHRFNqSVZOcjd6VFdhamxOdWpR?oc=5",
-    "https://www.20minutos.es/nacional/ano-nuevo-arranca-con-diez-comunidades-alerta-por-olas-lluvia-nieve-viento_7079556_0.html",
-    "https://www.20minutos.es/nacional/ano-nuevo-arranca-con-diez-comunidades-alerta-por-olas-lluvia-nieve-viento_7079556_0.html",
-    "https://www.elmundo.es/espana/2027/01/01/6b375b06e4d4d859588b4581.html",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWJndExuNlBtSkQ5OE5oSnpiVHFhLVVXSXlHa1BkSlhrdlVCZUR5MzlZa0FiVm1GLWhWOU1NUnFzQkdPMjhSSzhDdUY4NGdfaF9fdFUzZ25fNnVIazlXcGhQWS1xa2tFZ0JUclNXNWoycHhaMFdHN05PRENMdmVjUUpNeDFYVzdlbFE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "2027 arranca con lluvia, nieve y viento en el norte y poco nuboso en el resto de España - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50bmJ1RVU0dkxobkxxcFBTVkZUZUhTR3BmMFpJQWhyWmhxNXl4TGdMMDR2Rm5fV2JIQWR1S0VjbVhaTWpscVRmbUJlV2NscHQxc2Y4azZORjByeDMzeHJZOGxMUjNLa2RHRFNqSVZOcjd6VFdhamxOdWpR?oc=5",
-     "vremya": "2027-01-01T07:12Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Año Nuevo arranca con diez comunidades en alerta por olas, lluvia y nieve",
-     "ssylka": "https://www.20minutos.es/nacional/ano-nuevo-arranca-con-diez-comunidades-alerta-por-olas-lluvia-nieve-viento_7079556_0.html",
-     "vremya": "2027-01-01T07:21Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Año Nuevo arranca con diez comunidades en alerta por olas, lluvia, nieve y viento",
-     "ssylka": "https://www.20minutos.es/nacional/ano-nuevo-arranca-con-diez-comunidades-alerta-por-olas-lluvia-nieve-viento_7079556_0.html",
-     "vremya": "2027-01-01T07:21Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El 2027 arranca con diez CCAA en aviso por olas, nieve y viento, con nivel naranja en el Cantábrico y Galicia",
-     "ssylka": "https://www.elmundo.es/espana/2027/01/01/6b375b06e4d4d859588b4581.html",
-     "vremya": "2027-01-01T10:15Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La Aemet activa avisos por viento, nieve y lluvia en 11 comunidades, 4 en naranja por oleaje - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWJndExuNlBtSkQ5OE5oSnpiVHFhLVVXSXlHa1BkSlhrdlVCZUR5MzlZa0FiVm1GLWhWOU1NUnFzQkdPMjhSSzhDdUY4NGdfaF9fdFUzZ25fNnVIazlXcGhQWS1xa2tFZ0JUclNXNWoycHhaMFdHN05PRENMdmVjUUpNeDFYVzdlbFE?oc=5",
-     "vremya": "2027-01-01T10:25Z"
-    }
-   ]
-  },
-  {
-   "tema": "Cuánto suben las pensiones y el salario mínimo en 2027",
-   "izdaniy": 2,
-   "izdaniya": [
-    "Expansión",
-    "RTVE"
-   ],
-   "pervoe": "2027-01-01T07:23Z",
-   "poslednee": "2027-01-01T12:44Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR2M2VWp6SG03ei1Ia0R0eXVfdUVDMzJ1WkpvWVdPbEhDeUk3b3M2S3IxOFY3N3pXbWRnU1FEUTF6eHI0bXppNFJtNk5RdGJjQUVzQ1RxSzRvbG50NkhkMW9JVzNYckVIZUVRU1ZZVVVQYzJHb1RtRzJEX09XMFo1bjJBQTNkQWYtMktTSDZjb2o4V2Y4a0VGbFM0VEo5NXBLdFhJNDlydXJCOHRXUDBQMnhSaw?oc=5",
-    "https://www.expansion.com/economia/2027/01/01/cuanto-suben-pensiones-salario-minimo-2027.html"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Claves del salario mínimo en 2027: cuánto sube, quién no pagará IRPF y qué proponen PP y Vox - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR2M2VWp6SG03ei1Ia0R0eXVfdUVDMzJ1WkpvWVdPbEhDeUk3b3M2S3IxOFY3N3pXbWRnU1FEUTF6eHI0bXppNFJtNk5RdGJjQUVzQ1RxSzRvbG50NkhkMW9JVzNYckVIZUVRU1ZZVVVQYzJHb1RtRzJEX09XMFo1bjJBQTNkQWYtMktTSDZjb2o4V2Y4a0VGbFM0VEo5NXBLdFhJNDlydXJCOHRXUDBQMnhSaw?oc=5",
-     "vremya": "2027-01-01T07:23Z"
-    },
-    {
-     "izd": "Expansión",
-     "zagolovok": "Cuánto suben las pensiones y el salario mínimo en 2027",
-     "ssylka": "https://www.expansion.com/economia/2027/01/01/cuanto-suben-pensiones-salario-minimo-2027.html",
-     "vremya": "2027-01-01T12:44Z"
-    }
-   ]
-  },
   {
    "tema": "Una persona muere el día de Año Nuevo en el incendio de una vivienda de Sanlúcar",
    "izdaniy": 2,
@@ -184,6 +106,54 @@
      "zagolovok": "Los Presupuestos de 2023 se prorrogan hoy 'de facto' por cuarta vez a la espera de las cuentas del nuevo Gobierno",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-presupuestos-2023-se-prorrogan-este-viernes-facto-por-cuarta-vez-espera-las-cuentas-nuevo-gobierno_7079608_0.html",
      "vremya": "2027-01-01T10:51Z"
+    }
+   ]
+  },
+  {
+   "tema": "La Aemet activa avisos por viento, nieve y lluvia en 11 comunidades, 4 en naranja por oleaje - EFE - Agencia de noticias",
+   "izdaniy": 2,
+   "izdaniya": [
+    "EFE",
+    "El Mundo"
+   ],
+   "pervoe": "2027-01-01T10:15Z",
+   "poslednee": "2027-01-01T10:25Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2027/01/01/6b375b06e4d4d859588b4581.html",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWJndExuNlBtSkQ5OE5oSnpiVHFhLVVXSXlHa1BkSlhrdlVCZUR5MzlZa0FiVm1GLWhWOU1NUnFzQkdPMjhSSzhDdUY4NGdfaF9fdFUzZ25fNnVIazlXcGhQWS1xa2tFZ0JUclNXNWoycHhaMFdHN05PRENMdmVjUUpNeDFYVzdlbFE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El 2027 arranca con diez CCAA en aviso por olas, nieve y viento, con nivel naranja en el Cantábrico y Galicia",
+     "ssylka": "https://www.elmundo.es/espana/2027/01/01/6b375b06e4d4d859588b4581.html",
+     "vremya": "2027-01-01T10:15Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La Aemet activa avisos por viento, nieve y lluvia en 11 comunidades, 4 en naranja por oleaje - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWJndExuNlBtSkQ5OE5oSnpiVHFhLVVXSXlHa1BkSlhrdlVCZUR5MzlZa0FiVm1GLWhWOU1NUnFzQkdPMjhSSzhDdUY4NGdfaF9fdFUzZ25fNnVIazlXcGhQWS1xa2tFZ0JUclNXNWoycHhaMFdHN05PRENMdmVjUUpNeDFYVzdlbFE?oc=5",
+     "vremya": "2027-01-01T10:25Z"
+    }
+   ]
+  },
+  {
+   "tema": "Cuánto suben las pensiones y el salario mínimo en 2027",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Expansión"
+   ],
+   "pervoe": "2027-01-01T12:44Z",
+   "poslednee": "2027-01-01T12:44Z",
+   "ssylki": [
+    "https://www.expansion.com/economia/2027/01/01/cuanto-suben-pensiones-salario-minimo-2027.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Expansión",
+     "zagolovok": "Cuánto suben las pensiones y el salario mínimo en 2027",
+     "ssylka": "https://www.expansion.com/economia/2027/01/01/cuanto-suben-pensiones-salario-minimo-2027.html",
+     "vremya": "2027-01-01T12:44Z"
     }
    ]
   },
@@ -451,46 +421,6 @@
      "zagolovok": "La pensión de viudedad se puede seguir cobrando aunque vuelvas a trabajar y tengas un buen sueldo",
      "ssylka": "https://www.expansion.com/economia/2027/01/01/pension-viudedad-seguir-cobrando-vuelvas-trabajar-tengas-buen-sueldo.html",
      "vremya": "2027-01-01T08:33Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los 'riders' están llamados a la huelga este 1 de enero: por qué protestan, qué reclama el colectivo y cómo te afecta",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2027-01-01T07:20Z",
-   "poslednee": "2027-01-01T07:20Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-riders-estan-llamados-huelga-este-viernes-1-enero-dia-ano-nuevo-por-que-protestan-que-reclama-colectivo-como-te-afecta_7079360_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Los 'riders' están llamados a la huelga este 1 de enero: por qué protestan, qué reclama el colectivo y cómo te afecta",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-riders-estan-llamados-huelga-este-viernes-1-enero-dia-ano-nuevo-por-que-protestan-que-reclama-colectivo-como-te-afecta_7079360_0.html",
-     "vremya": "2027-01-01T07:20Z"
-    }
-   ]
-  },
-  {
-   "tema": "El petróleo venezolano en la era post-Maduro: cómo controla EEUU su producción y cuánto dinero deja al gobierno de Delcy Rodríguez",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2027-01-01T07:16Z",
-   "poslednee": "2027-01-01T07:16Z",
-   "ssylki": [
-    "https://www.20minutos.es/internacional/petroleo-venezolano-era-post-maduro-como-controla-eeuu-su-produccion-cuanto-dinero-deja-gobierno-delcy-rodriguez_7079076_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "El petróleo venezolano en la era post-Maduro: cómo controla EEUU su producción y cuánto dinero deja al gobierno de Delcy Rodríguez",
-     "ssylka": "https://www.20minutos.es/internacional/petroleo-venezolano-era-post-maduro-como-controla-eeuu-su-produccion-cuanto-dinero-deja-gobierno-delcy-rodriguez_7079076_0.html",
-     "vremya": "2027-01-01T07:16Z"
     }
    ]
   }
