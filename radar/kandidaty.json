@@ -1,51 +1,16 @@
 {
- "obnovleno": "2027-01-01T17:27Z",
+ "obnovleno": "2027-01-01T17:48Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 9 свежих",
-  "RTVE: 0 подходящих из 53 свежих",
-  "El País: 1 подходящих из 4 свежих",
-  "El Mundo: 0 подходящих из 7 свежих",
-  "20minutos: 3 подходящих из 16 свежих",
-  "Europa Press: 1 подходящих из 3 свежих",
+  "EFE: 2 подходящих из 9 свежих",
+  "RTVE: 1 подходящих из 44 свежих",
+  "El País: 1 подходящих из 5 свежих",
+  "El Mundo: 0 подходящих из 9 свежих",
+  "20minutos: 2 подходящих из 14 свежих",
+  "Europa Press: 0 подходящих из 2 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
-  {
-   "tema": "El Congreso prepara la cuenta atrás de la investidura de Feijóo, que encara su ronda de contactos con críticas del PSOE y el 'desaire' de los nacionalistas",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "Europa Press"
-   ],
-   "pervoe": "2027-01-01T11:29Z",
-   "poslednee": "2027-01-01T15:09Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-congreso-prepara-investidura-constitucion-grupos-distribucion-escanos-hemiciclo-20270101122950.html",
-    "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html",
-    "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Congreso se prepara para la investidura con la constitución de grupos y la distribución de escaños en el hemiciclo",
-     "ssylka": "https://www.europapress.es/nacional/noticia-congreso-prepara-investidura-constitucion-grupos-distribucion-escanos-hemiciclo-20270101122950.html",
-     "vremya": "2027-01-01T11:29Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La cuenta atrás del Congreso para investir a Feijóo: constitución de los grupos el 4 de enero, consultas de candidato el 7 y voto el 13",
-     "ssylka": "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html",
-     "vremya": "2027-01-01T15:09Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Congreso prepara la cuenta atrás de la investidura de Feijóo, que encara su ronda de contactos con críticas del PSOE y el 'desaire' de los nacionalistas",
-     "ssylka": "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html",
-     "vremya": "2027-01-01T15:09Z"
-    }
-   ]
-  },
   {
    "tema": "CCOO destaca un \"amplio\" seguimiento en la segunda huelga de 'riders' pese a las denuncias de \"represalias\"",
    "izdaniy": 2,
@@ -99,6 +64,26 @@
      "zagolovok": "Casa 47 sólo ha cerrado en 2026 contratos de alquiler asequible para 125 viviendas de las casi 1.600 que ha ofertado en un año",
      "ssylka": "https://www.20minutos.es/nacional/casa-47-solo-ha-cerrado-2026-contratos-alquiler-asequible-para-125-viviendas-las-casi-1-600-que-ha-ofertado-un-ano_7079632_0.html",
      "vremya": "2027-01-01T12:24Z"
+    }
+   ]
+  },
+  {
+   "tema": "Millones de personas en alerta máxima por fuertes lluvias e inundaciones en California - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2027-01-01T17:28Z",
+   "poslednee": "2027-01-01T17:28Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaXdaZ25QOGIzRmprUWlOeUlEekRRbXBZT2VFamRjWUlOV3JCSXdEbUFkVm13MFVlRjZpbEF1Q29VNDl5SU4tdV9OMEJlVThvZUpuNEw4UGhfV0xsU19wN25vRVNXbTVtT1g1dEZYcF9oWTZoTXNiNFdqdWxZRk80bjd6MkVPTTNH?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Millones de personas en alerta máxima por fuertes lluvias e inundaciones en California - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaXdaZ25QOGIzRmprUWlOeUlEekRRbXBZT2VFamRjWUlOV3JCSXdEbUFkVm13MFVlRjZpbEF1Q29VNDl5SU4tdV9OMEJlVThvZUpuNEw4UGhfV0xsU19wN25vRVNXbTVtT1g1dEZYcF9oWTZoTXNiNFdqdWxZRk80bjd6MkVPTTNH?oc=5",
+     "vremya": "2027-01-01T17:28Z"
     }
    ]
   },
@@ -170,6 +155,26 @@
    ]
   },
   {
+   "tema": "El suizo Gregor Deschwanden se ha impuesto en la segunda prueba del 75.º Torneo de los Cuatro Trampolines, disputada en Garmisch-Partenkirchen (Alemania), en los tradicionales saltos de Año Nuevo. - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2027-01-01T16:37Z",
+   "poslednee": "2027-01-01T16:37Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMWUQ2WElqd2UyeFg0dENmRVRYR3NnOWU5alhOTGdmUHlZZjNYNVE0XzRmUVRVYm56b0ttMFVoeGxKMHJUREhwUjBEb1p5VTJnYUc5U1pNVjB4emxSbjNOaFNkLUx5QjhveXhrTVY4Vkc?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "El suizo Gregor Deschwanden se ha impuesto en la segunda prueba del 75.º Torneo de los Cuatro Trampolines, disputada en Garmisch-Partenkirchen (Alemania), en los tradicionales saltos de Año Nuevo. - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMWUQ2WElqd2UyeFg0dENmRVRYR3NnOWU5alhOTGdmUHlZZjNYNVE0XzRmUVRVYm56b0ttMFVoeGxKMHJUREhwUjBEb1p5VTJnYUc5U1pNVjB4emxSbjNOaFNkLUx5QjhveXhrTVY4Vkc?oc=5",
+     "vremya": "2027-01-01T16:37Z"
+    }
+   ]
+  },
+  {
    "tema": "Valencia suspende actividades navideñas y cierra parques ante la alerta naranja por viento",
    "izdaniy": 1,
    "izdaniya": [
@@ -226,6 +231,33 @@
      "zagolovok": "La borrasca Eric pone en aviso a casi toda España por viento, oleaje, lluvia y nieve",
      "ssylka": "https://www.europapress.es/sociedad/noticia-borrasca-eric-pone-aviso-casi-toda-espana-viento-oleaje-lluvia-nieve-20270101162948.html",
      "vremya": "2027-01-01T15:29Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Congreso prepara la cuenta atrás de la investidura de Feijóo, que encara su ronda de contactos con críticas del PSOE y el 'desaire' de los nacionalistas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2027-01-01T15:09Z",
+   "poslednee": "2027-01-01T15:09Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html",
+    "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La cuenta atrás del Congreso para investir a Feijóo: constitución de los grupos el 4 de enero, consultas de candidato el 7 y voto el 13",
+     "ssylka": "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html",
+     "vremya": "2027-01-01T15:09Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Congreso prepara la cuenta atrás de la investidura de Feijóo, que encara su ronda de contactos con críticas del PSOE y el 'desaire' de los nacionalistas",
+     "ssylka": "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html",
+     "vremya": "2027-01-01T15:09Z"
     }
    ]
   },
