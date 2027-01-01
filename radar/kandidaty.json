@@ -1,12 +1,12 @@
 {
- "obnovleno": "2027-01-01T20:50Z",
+ "obnovleno": "2027-01-01T21:10Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 5 свежих",
-  "RTVE: 0 подходящих из 70 свежих",
-  "El País: 0 подходящих из 4 свежих",
-  "El Mundo: 1 подходящих из 3 свежих",
-  "20minutos: 3 подходящих из 12 свежих",
+  "EFE: 0 подходящих из 3 свежих",
+  "RTVE: 0 подходящих из 64 свежих",
+  "El País: 1 подходящих из 4 свежих",
+  "El Mundo: 1 подходящих из 2 свежих",
+  "20minutos: 0 подходящих из 7 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -87,6 +87,26 @@
      "zagolovok": "Millones de personas en alerta máxima por fuertes lluvias e inundaciones en California - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaXdaZ25QOGIzRmprUWlOeUlEekRRbXBZT2VFamRjWUlOV3JCSXdEbUFkVm13MFVlRjZpbEF1Q29VNDl5SU4tdV9OMEJlVThvZUpuNEw4UGhfV0xsU19wN25vRVNXbTVtT1g1dEZYcF9oWTZoTXNiNFdqdWxZRk80bjd6MkVPTTNH?oc=5",
      "vremya": "2027-01-01T17:28Z"
+    }
+   ]
+  },
+  {
+   "tema": "Trump intensifica la presión comercial en vísperas de perder el control del Congreso",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2027-01-01T20:52Z",
+   "poslednee": "2027-01-01T20:52Z",
+   "ssylki": [
+    "https://elpais.com/us/2027-01-01/trump-intensifica-la-presion-comercial-en-visperas-de-perder-el-control-del-congreso.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Trump intensifica la presión comercial en vísperas de perder el control del Congreso",
+     "ssylka": "https://elpais.com/us/2027-01-01/trump-intensifica-la-presion-comercial-en-visperas-de-perder-el-control-del-congreso.html",
+     "vremya": "2027-01-01T20:52Z"
     }
    ]
   },
@@ -288,33 +308,6 @@
      "zagolovok": "La borrasca Eric pone en aviso a casi toda España por viento, oleaje, lluvia y nieve",
      "ssylka": "https://www.europapress.es/sociedad/noticia-borrasca-eric-pone-aviso-casi-toda-espana-viento-oleaje-lluvia-nieve-20270101162948.html",
      "vremya": "2027-01-01T15:29Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Congreso prepara la cuenta atrás de la investidura de Feijóo, que encara su ronda de contactos con críticas del PSOE y el 'desaire' de los nacionalistas",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2027-01-01T15:09Z",
-   "poslednee": "2027-01-01T15:09Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html",
-    "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La cuenta atrás del Congreso para investir a Feijóo: constitución de los grupos el 4 de enero, consultas de candidato el 7 y voto el 13",
-     "ssylka": "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html",
-     "vremya": "2027-01-01T15:09Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "El Congreso prepara la cuenta atrás de la investidura de Feijóo, que encara su ronda de contactos con críticas del PSOE y el 'desaire' de los nacionalistas",
-     "ssylka": "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html",
-     "vremya": "2027-01-01T15:09Z"
     }
    ]
   }
