@@ -1,14 +1,14 @@
 {
- "obnovleno": "2027-01-01T09:42Z",
+ "obnovleno": "2027-01-01T10:03Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 3 подходящих из 14 свежих",
-  "RTVE: 1 подходящих из 91 свежих",
-  "El País: 0 подходящих из 3 свежих",
-  "El Mundo: 1 подходящих из 7 свежих",
-  "20minutos: 1 подходящих из 12 свежих",
-  "Europa Press: 1 подходящих из 1 свежих",
-  "Expansión: 1 подходящих из 2 свежих"
+  "RTVE: 1 подходящих из 65 свежих",
+  "El País: 0 подходящих из 6 свежих",
+  "El Mundo: 2 подходящих из 7 свежих",
+  "20minutos: 1 подходящих из 10 свежих",
+  "Europa Press: 1 подходящих из 3 свежих",
+  "Expansión: 2 подходящих из 3 свежих"
  ],
  "temy": [
   {
@@ -71,6 +71,46 @@
      "zagolovok": "El Año Nuevo arranca con diez comunidades en alerta por olas, lluvia, nieve y viento",
      "ssylka": "https://www.20minutos.es/nacional/ano-nuevo-arranca-con-diez-comunidades-alerta-por-olas-lluvia-nieve-viento_7079556_0.html",
      "vremya": "2027-01-01T07:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los 'riders' van a la huelga otra vez en Año Nuevo para forzar a la patronal a escuchar sus demandas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2027-01-01T09:54Z",
+   "poslednee": "2027-01-01T09:54Z",
+   "ssylki": [
+    "https://www.elmundo.es/economia/2027/01/01/6b3775d421efa0054e8b45a0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Los 'riders' van a la huelga otra vez en Año Nuevo para forzar a la patronal a escuchar sus demandas",
+     "ssylka": "https://www.elmundo.es/economia/2027/01/01/6b3775d421efa0054e8b45a0.html",
+     "vremya": "2027-01-01T09:54Z"
+    }
+   ]
+  },
+  {
+   "tema": "La edad de jubilación llega a los 67 años: ¿Cómo jubilarse a los 65 con el 100% de la pensión?",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Expansión"
+   ],
+   "pervoe": "2027-01-01T09:53Z",
+   "poslednee": "2027-01-01T09:53Z",
+   "ssylki": [
+    "https://www.expansion.com/economia/2027/01/01/edad-jubilacion-llega-67-anos-jubilarse-65-100-pension.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Expansión",
+     "zagolovok": "La edad de jubilación llega a los 67 años: ¿Cómo jubilarse a los 65 con el 100% de la pensión?",
+     "ssylka": "https://www.expansion.com/economia/2027/01/01/edad-jubilacion-llega-67-anos-jubilarse-65-100-pension.html",
+     "vremya": "2027-01-01T09:53Z"
     }
    ]
   },
