@@ -1,16 +1,51 @@
 {
- "obnovleno": "2027-01-01T14:05Z",
+ "obnovleno": "2027-01-01T14:26Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 16 свежих",
-  "RTVE: 0 подходящих из 57 свежих",
+  "EFE: 0 подходящих из 14 свежих",
+  "RTVE: 0 подходящих из 31 свежих",
   "El País: 0 подходящих из 9 свежих",
-  "El Mundo: 2 подходящих из 7 свежих",
-  "20minutos: 3 подходящих из 14 свежих",
-  "Europa Press: 0 подходящих из 3 свежих",
+  "El Mundo: 0 подходящих из 5 свежих",
+  "20minutos: 2 подходящих из 12 свежих",
+  "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "CCOO destaca un \"amplio\" seguimiento en la segunda huelga de 'riders' pese a las denuncias de \"represalias\"",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "EFE"
+   ],
+   "pervoe": "2027-01-01T09:33Z",
+   "poslednee": "2027-01-01T13:58Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkVnRkc3WFI2alR1Y19hM0xJSnVYN3ZlbVRJZ2dTcXoxd29DSVpmUXNOeGd6eEdTUWR0VEZYY1UwRUFiaHhEV0p3TElqSVlHVFhndlhYb19QWjhfNk9fOGp5aXlhazNJUlJFSUtpSDlJSjZEQ0VBb0ZoM2h4WnhYa1IwVktvVndXSXZScFhZMjBwNmJVdk5yR1d5MA?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJUm9EM1JRSzFqX1JNdU5oVi0wMFZUZ2hBYng1WHNoQ1BaRk5NT3pQN1JsRlozV3hFWnVlUHBteUNxbVB2T0JpXzdSSHd0QjF6VXZGRDRaRURKRTI5RWU2WjhKZmhwNTBpWC1JVm9qYWprYXJ1?oc=5",
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/ccoo-destaca-un-amplio-seguimiento-segunda-huelga-riders-pese-las-denuncias-represalias_7079645_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "En huelga los trabajadores de los filtros de seguridad del aeropuerto de Barcelona - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkVnRkc3WFI2alR1Y19hM0xJSnVYN3ZlbVRJZ2dTcXoxd29DSVpmUXNOeGd6eEdTUWR0VEZYY1UwRUFiaHhEV0p3TElqSVlHVFhndlhYb19QWjhfNk9fOGp5aXlhazNJUlJFSUtpSDlJSjZEQ0VBb0ZoM2h4WnhYa1IwVktvVndXSXZScFhZMjBwNmJVdk5yR1d5MA?oc=5",
+     "vremya": "2027-01-01T09:33Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La huelga de repartidores a domicilio de este viernes tiene amplio seguimiento, según CCOO - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJUm9EM1JRSzFqX1JNdU5oVi0wMFZUZ2hBYng1WHNoQ1BaRk5NT3pQN1JsRlozV3hFWnVlUHBteUNxbVB2T0JpXzdSSHd0QjF6VXZGRDRaRURKRTI5RWU2WjhKZmhwNTBpWC1JVm9qYWprYXJ1?oc=5",
+     "vremya": "2027-01-01T12:03Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "CCOO destaca un \"amplio\" seguimiento en la segunda huelga de 'riders' pese a las denuncias de \"represalias\"",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ccoo-destaca-un-amplio-seguimiento-segunda-huelga-riders-pese-las-denuncias-represalias_7079645_0.html",
+     "vremya": "2027-01-01T13:58Z"
+    }
+   ]
+  },
   {
    "tema": "Una persona muere el día de Año Nuevo en el incendio de una vivienda de Sanlúcar",
    "izdaniy": 2,
@@ -194,33 +229,6 @@
      "zagolovok": "Los trabajadores que se jubilen en 2027 podrán descartar cuatro meses de cotización para calcular su pensión",
      "ssylka": "https://www.elmundo.es/economia/2027/01/01/6b3793bee4d4d8d8448b458f.html",
      "vremya": "2027-01-01T12:15Z"
-    }
-   ]
-  },
-  {
-   "tema": "La huelga de repartidores a domicilio de este viernes tiene amplio seguimiento, según CCOO - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2027-01-01T09:33Z",
-   "poslednee": "2027-01-01T12:03Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkVnRkc3WFI2alR1Y19hM0xJSnVYN3ZlbVRJZ2dTcXoxd29DSVpmUXNOeGd6eEdTUWR0VEZYY1UwRUFiaHhEV0p3TElqSVlHVFhndlhYb19QWjhfNk9fOGp5aXlhazNJUlJFSUtpSDlJSjZEQ0VBb0ZoM2h4WnhYa1IwVktvVndXSXZScFhZMjBwNmJVdk5yR1d5MA?oc=5",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJUm9EM1JRSzFqX1JNdU5oVi0wMFZUZ2hBYng1WHNoQ1BaRk5NT3pQN1JsRlozV3hFWnVlUHBteUNxbVB2T0JpXzdSSHd0QjF6VXZGRDRaRURKRTI5RWU2WjhKZmhwNTBpWC1JVm9qYWprYXJ1?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "En huelga los trabajadores de los filtros de seguridad del aeropuerto de Barcelona - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkVnRkc3WFI2alR1Y19hM0xJSnVYN3ZlbVRJZ2dTcXoxd29DSVpmUXNOeGd6eEdTUWR0VEZYY1UwRUFiaHhEV0p3TElqSVlHVFhndlhYb19QWjhfNk9fOGp5aXlhazNJUlJFSUtpSDlJSjZEQ0VBb0ZoM2h4WnhYa1IwVktvVndXSXZScFhZMjBwNmJVdk5yR1d5MA?oc=5",
-     "vremya": "2027-01-01T09:33Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La huelga de repartidores a domicilio de este viernes tiene amplio seguimiento, según CCOO - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJUm9EM1JRSzFqX1JNdU5oVi0wMFZUZ2hBYng1WHNoQ1BaRk5NT3pQN1JsRlozV3hFWnVlUHBteUNxbVB2T0JpXzdSSHd0QjF6VXZGRDRaRURKRTI5RWU2WjhKZmhwNTBpWC1JVm9qYWprYXJ1?oc=5",
-     "vremya": "2027-01-01T12:03Z"
     }
    ]
   },
