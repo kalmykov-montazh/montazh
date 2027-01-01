@@ -1,12 +1,12 @@
 {
- "obnovleno": "2027-01-01T19:29Z",
+ "obnovleno": "2027-01-01T19:49Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 4 свежих",
-  "RTVE: 2 подходящих из 56 свежих",
-  "El País: 0 подходящих из 5 свежих",
-  "El Mundo: 1 подходящих из 4 свежих",
-  "20minutos: 1 подходящих из 14 свежих",
+  "EFE: 1 подходящих из 5 свежих",
+  "RTVE: 2 подходящих из 60 свежих",
+  "El País: 0 подходящих из 3 свежих",
+  "El Mundo: 1 подходящих из 3 свежих",
+  "20minutos: 2 подходящих из 15 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -87,6 +87,26 @@
      "zagolovok": "Millones de personas en alerta máxima por fuertes lluvias e inundaciones en California - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaXdaZ25QOGIzRmprUWlOeUlEekRRbXBZT2VFamRjWUlOV3JCSXdEbUFkVm13MFVlRjZpbEF1Q29VNDl5SU4tdV9OMEJlVThvZUpuNEw4UGhfV0xsU19wN25vRVNXbTVtT1g1dEZYcF9oWTZoTXNiNFdqdWxZRk80bjd6MkVPTTNH?oc=5",
      "vremya": "2027-01-01T17:28Z"
+    }
+   ]
+  },
+  {
+   "tema": "Comprobar Bonoloto: resultados de hoy, viernes 1 de enero de 2027",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2027-01-01T19:00Z",
+   "poslednee": "2027-01-01T19:00Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-viernes-1-enero-2027_7079687_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Comprobar Bonoloto: resultados de hoy, viernes 1 de enero de 2027",
+     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-viernes-1-enero-2027_7079687_0.html",
+     "vremya": "2027-01-01T19:00Z"
     }
    ]
   },
