@@ -1,227 +1,33 @@
 {
- "obnovleno": "2026-12-31T21:55Z",
+ "obnovleno": "2027-01-01T07:01Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 11 свежих",
-  "RTVE: 1 подходящих из 71 свежих",
-  "El País: 1 подходящих из 4 свежих",
-  "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 0 подходящих из 3 свежих",
+  "EFE: 1 подходящих из 8 свежих",
+  "RTVE: 0 подходящих из 29 свежих",
+  "El País: 0 подходящих из 4 свежих",
+  "El Mundo: 0 подходящих из 0 свежих",
+  "20minutos: 0 подходящих из 2 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Sorteo de la Lotería Nacional, Bonoloto, Primitiva y Jóker del 31/12/2026 - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-31T18:37Z",
-   "poslednee": "2026-12-31T20:49Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWXlrdkpWNU1JUVZEejJiTHJ6bE1PXzROVnRIaDFkdjlIMnNhc2UzMU9ET3hEYkFHdWtMeWFTT25DSGEybjVOVUZ6cHg5RzVNZnQzY1ZmeUN5TGQ5TGZsMkpBOWdIYXNXeU9tT1FydWsxbXVZOXV5NnYwcDQzM0VWYS0yZkcwR3JqMHRzM0hRaw?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQXFHOHM1WmZlYV9CWE9NMEM4bktXNzdFeVZEZUx0elBtNEFSdG1vZ1VXUE1EWmV0azNpUzRQeG9fVGp1M0I0T1FtQ1B1ampRQmZLRURNallyaUd3cVRrOWZlU2xWNFIxSWZTcTMtZE1ZM0FzeDlzV05sS1I1OXhxRHNiWWVpc0ZPYnU2SEZGd1Q4Q2FDMVpuSUo2THFBTnhkMlQtckVn?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Sorteo de la Lotería Bonoloto del 31/12/2026 - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWXlrdkpWNU1JUVZEejJiTHJ6bE1PXzROVnRIaDFkdjlIMnNhc2UzMU9ET3hEYkFHdWtMeWFTT25DSGEybjVOVUZ6cHg5RzVNZnQzY1ZmeUN5TGQ5TGZsMkpBOWdIYXNXeU9tT1FydWsxbXVZOXV5NnYwcDQzM0VWYS0yZkcwR3JqMHRzM0hRaw?oc=5",
-     "vremya": "2026-12-31T18:37Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Sorteo de la Lotería Nacional, Bonoloto, Primitiva y Jóker del 31/12/2026 - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQXFHOHM1WmZlYV9CWE9NMEM4bktXNzdFeVZEZUx0elBtNEFSdG1vZ1VXUE1EWmV0azNpUzRQeG9fVGp1M0I0T1FtQ1B1ampRQmZLRURNallyaUd3cVRrOWZlU2xWNFIxSWZTcTMtZE1ZM0FzeDlzV05sS1I1OXhxRHNiWWVpc0ZPYnU2SEZGd1Q4Q2FDMVpuSUo2THFBTnhkMlQtckVn?oc=5",
-     "vremya": "2026-12-31T20:49Z"
-    }
-   ]
-  },
-  {
-   "tema": "Macron invoca la “resistencia” ante el auge ultra en las próximas elecciones de Francia",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El País"
-   ],
-   "pervoe": "2026-12-31T20:21Z",
-   "poslednee": "2026-12-31T20:21Z",
-   "ssylki": [
-    "https://elpais.com/internacional/2026-12-31/macron-invoca-la-resistencia-ante-el-auge-ultra-en-las-proximas-elecciones-de-francia.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El País",
-     "zagolovok": "Macron invoca la “resistencia” ante el auge ultra en las próximas elecciones de Francia",
-     "ssylka": "https://elpais.com/internacional/2026-12-31/macron-invoca-la-resistencia-ante-el-auge-ultra-en-las-proximas-elecciones-de-francia.html",
-     "vremya": "2026-12-31T20:21Z"
-    }
-   ]
-  },
-  {
-   "tema": "Resultados Elecciones Generales 2016 al Congreso en Sarriá-S.Gerv. - RTVE.es - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-31T15:58Z",
-   "poslednee": "2026-12-31T19:26Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9JaFVkazN5ZFFDYkxvaENVVmhoSDdnaU1aWUU5N1hzX0NjcEFNUmpET01xUWNhT2lpZXAzWV9zR0F0WHpnTFllQ0lRZFdVV2NsY04ybnlVYWdHOVM0OWtwTzk4WmNLNzRVSjRlZld0bjA4Nkd1NWpla2l3ZEl6NnNKMFJ4RWtyd2hiVlhUeEpWcUk4cEZXUw?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU2xaejcxbFBRbXJPekZZSU1iQ09rWWhPQzZydE5xcFpwTWtMMEdURS1KdUFzRW5rSENhMWVvcUQ5RUx5WmJmN1g5Z25XWlhKeFYtaWJoNk9HeTBQeWRoU1d5MUFxRkdQNVAtdmExcWZFTExyR2Y1XzBnVHJQakdPTkZ0U0tFblZFZ2ZNMzZBbUc0RWR2eFdZ?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en San Blas - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9JaFVkazN5ZFFDYkxvaENVVmhoSDdnaU1aWUU5N1hzX0NjcEFNUmpET01xUWNhT2lpZXAzWV9zR0F0WHpnTFllQ0lRZFdVV2NsY04ybnlVYWdHOVM0OWtwTzk4WmNLNzRVSjRlZld0bjA4Nkd1NWpla2l3ZEl6NnNKMFJ4RWtyd2hiVlhUeEpWcUk4cEZXUw?oc=5",
-     "vremya": "2026-12-31T15:58Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Resultados Elecciones Generales 2016 al Congreso en Sarriá-S.Gerv. - RTVE.es - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU2xaejcxbFBRbXJPekZZSU1iQ09rWWhPQzZydE5xcFpwTWtMMEdURS1KdUFzRW5rSENhMWVvcUQ5RUx5WmJmN1g5Z25XWlhKeFYtaWJoNk9HeTBQeWRoU1d5MUFxRkdQNVAtdmExcWZFTExyR2Y1XzBnVHJQakdPTkZ0U0tFblZFZ2ZNMzZBbUc0RWR2eFdZ?oc=5",
-     "vremya": "2026-12-31T19:26Z"
-    }
-   ]
-  },
-  {
-   "tema": "California eleva al máximo la alerta por el temporal para Año Nuevo - EFE - Agencia de noticias",
+   "tema": "Una luminosa Cristina Pedroche, sin miedo a un apagón, compite con el glamur de Silvia Abril - EFE - Agencia de noticias",
    "izdaniy": 1,
    "izdaniya": [
     "EFE"
    ],
-   "pervoe": "2026-12-31T19:07Z",
-   "poslednee": "2026-12-31T19:07Z",
+   "pervoe": "2027-01-01T06:29Z",
+   "poslednee": "2027-01-01T06:29Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORVk5dUdPR2xSSWJPLWktYXoxUVZTZGFHeHRUbkNTNGt5X1R1Z0dyTDk2cEhkYkNuTVFMX05RZ09qTm5jY09VYUItVHhtd1RlVDlsWVRVNU9QLUhFMFhOczh5RTlqVl9VdmFOeWlGYWo0YTF5eTk4eklGZUV4aVk3clgxYl80bkNGR2ZZ?oc=5"
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiN0VpMGluZTdzTDBiQkVQbDBvUXd5S3BPc0UtWGp2YXpleV9jUGxHMjBYVGFUZmV3NjZMM0JXb3VLRDBRZ09CSG85X1ROOTlwcWNZeGJyTzRpbkNjWjJSeV9tRTduVFZ1TExGRmlNRWw?oc=5"
    ],
    "zametki": [
     {
      "izd": "EFE",
-     "zagolovok": "California eleva al máximo la alerta por el temporal para Año Nuevo - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORVk5dUdPR2xSSWJPLWktYXoxUVZTZGFHeHRUbkNTNGt5X1R1Z0dyTDk2cEhkYkNuTVFMX05RZ09qTm5jY09VYUItVHhtd1RlVDlsWVRVNU9QLUhFMFhOczh5RTlqVl9VdmFOeWlGYWo0YTF5eTk4eklGZUV4aVk3clgxYl80bkNGR2ZZ?oc=5",
-     "vremya": "2026-12-31T19:07Z"
-    }
-   ]
-  },
-  {
-   "tema": "Comprobar Bonoloto: resultados de hoy, jueves 31 de diciembre de 2026",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2026-12-31T19:00Z",
-   "poslednee": "2026-12-31T19:00Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-jueves-31-diciembre-2026_7079568_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Comprobar Bonoloto: resultados de hoy, jueves 31 de diciembre de 2026",
-     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-jueves-31-diciembre-2026_7079568_0.html",
-     "vremya": "2026-12-31T19:00Z"
-    }
-   ]
-  },
-  {
-   "tema": "El desempleo en Colombia cae al 8,2 % en noviembre, 0,2 puntos menos que en octubre - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-31T18:54Z",
-   "poslednee": "2026-12-31T18:54Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HYmpHZlZoWDNrNVd1TFNMRmpHYUVLRUNoVlAtQTQwZEhxblNXeVVGM0U0bVNjajNyNkhFLUNhS3BESFhqVXE1cUo4aTV2Z3BMTDdMS2ZIRVAtNkFFTEF1MU0ySDE0V0Jac0VHMkc4WmhxZmtTTkZaOXlZU1k?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "El desempleo en Colombia cae al 8,2 % en noviembre, 0,2 puntos menos que en octubre - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HYmpHZlZoWDNrNVd1TFNMRmpHYUVLRUNoVlAtQTQwZEhxblNXeVVGM0U0bVNjajNyNkhFLUNhS3BESFhqVXE1cUo4aTV2Z3BMTDdMS2ZIRVAtNkFFTEF1MU0ySDE0V0Jac0VHMkc4WmhxZmtTTkZaOXlZU1k?oc=5",
-     "vremya": "2026-12-31T18:54Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los nacionalistas torpedean la ronda de Feijóo tras el cambio de 'veto' para la investidura: de Vox a Bildu",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-31T18:09Z",
-   "poslednee": "2026-12-31T18:09Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/31/6b369581fc6c83935a8b45d4.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Los nacionalistas torpedean la ronda de Feijóo tras el cambio de 'veto' para la investidura: de Vox a Bildu",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/31/6b369581fc6c83935a8b45d4.html",
-     "vremya": "2026-12-31T18:09Z"
-    }
-   ]
-  },
-  {
-   "tema": "El PSOE azuza al PNV y Coalición Canaria contra el nuevo Gobierno por el \"desprecio absoluto\" y la \"falta de respeto\" del PP",
-   "izdaniy": 1,
-   "izdaniya": [
-    "El Mundo"
-   ],
-   "pervoe": "2026-12-31T18:06Z",
-   "poslednee": "2026-12-31T18:06Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2026/12/31/6b3697d7e85ece6c1b8b456f.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El PSOE azuza al PNV y Coalición Canaria contra el nuevo Gobierno por el \"desprecio absoluto\" y la \"falta de respeto\" del PP",
-     "ssylka": "https://www.elmundo.es/espana/2026/12/31/6b3697d7e85ece6c1b8b456f.html",
-     "vremya": "2026-12-31T18:06Z"
-    }
-   ]
-  },
-  {
-   "tema": "2027 arranca con lluvia, nieve y viento en el norte y poco nuboso en el resto de España - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2026-12-31T17:07Z",
-   "poslednee": "2026-12-31T17:07Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DS2ZyQlVReV81UUE0TW92RzcydmMwdXJfZEVaejFEVUQwSEZRTVFHeXpmNkpJYllxSjlKYkZRcDgzdWZkNUhfUWVkUWJaUFlFUFRfOFdkdWJ4Wl8xM2RfY24xV3BiRVFKOU9VWXdGUmZXaUtsc0ZqWVd3?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "2027 arranca con lluvia, nieve y viento en el norte y poco nuboso en el resto de España - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DS2ZyQlVReV81UUE0TW92RzcydmMwdXJfZEVaejFEVUQwSEZRTVFHeXpmNkpJYllxSjlKYkZRcDgzdWZkNUhfUWVkUWJaUFlFUFRfOFdkdWJ4Wl8xM2RfY24xV3BiRVFKOU9VWXdGUmZXaUtsc0ZqWVd3?oc=5",
-     "vremya": "2026-12-31T17:07Z"
-    }
-   ]
-  },
-  {
-   "tema": "El futuro cambio de Gobierno en España marca los discursos de los presidentes autonómicos de fin de año - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2026-12-31T16:57Z",
-   "poslednee": "2026-12-31T16:57Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVHVIbXFiQjJNMDRGYjQ4cmN4YWFNVjhEQ0I4Z3REN1ZhRy1hWXBWNFZjdTF1RVhERHdvQTg3ZUlMYzhrUWFvenZpVEZMX01hMExnRXVmU3p6NUtoSzJMRXdud29BV0owdS1ZbF9UR3U1WTVDRF9SX2lXLTZHS08yU0V1TnNDQ0xBTmxXYTNkU1ZBTi1iX0VfcjFLa1dWa0JwUEx0Zk92NGdFcXJxWHBWcjEta05IdlphaHFNN3JOMG1ITDVhSnV3SUdn?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "El futuro cambio de Gobierno en España marca los discursos de los presidentes autonómicos de fin de año - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVHVIbXFiQjJNMDRGYjQ4cmN4YWFNVjhEQ0I4Z3REN1ZhRy1hWXBWNFZjdTF1RVhERHdvQTg3ZUlMYzhrUWFvenZpVEZMX01hMExnRXVmU3p6NUtoSzJMRXdud29BV0owdS1ZbF9UR3U1WTVDRF9SX2lXLTZHS08yU0V1TnNDQ0xBTmxXYTNkU1ZBTi1iX0VfcjFLa1dWa0JwUEx0Zk92NGdFcXJxWHBWcjEta05IdlphaHFNN3JOMG1ITDVhSnV3SUdn?oc=5",
-     "vremya": "2026-12-31T16:57Z"
+     "zagolovok": "Una luminosa Cristina Pedroche, sin miedo a un apagón, compite con el glamur de Silvia Abril - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiN0VpMGluZTdzTDBiQkVQbDBvUXd5S3BPc0UtWGp2YXpleV9jUGxHMjBYVGFUZmV3NjZMM0JXb3VLRDBRZ09CSG85X1ROOTlwcWNZeGJyTzRpbkNjWjJSeV9tRTduVFZ1TExGRmlNRWw?oc=5",
+     "vremya": "2027-01-01T06:29Z"
     }
    ]
   }
