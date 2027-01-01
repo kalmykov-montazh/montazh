@@ -184,3 +184,4 @@
 - 01.01 09:42 | EN/ES: EN обновил «Barcelona airport security strike on 1, 5, 6 and 7 January: what to do» / ES обновил «Huelga de seguridad en El Prat el 1, 5, 6 y 7 de enero: qué hacer con tu vuelo» | проверка: скрипт чисто
 - 01.01 12:44 | календарь забастовок: проверен, записей 6, изменилось: barcelona-security, road-january
 - 01.01 12:44 | EN/ES: EN обновил «Barcelona airport security strike on today and still set for 5, 6 and 7 January» / ES обновил «Huelga de seguridad en El Prat hoy 1 de enero, y se mantiene el 5, 6 y 7» | проверка: скрипт чисто
+- 01.01 13:24 | экономика ek2: 1 пост(ов): Бензин 1 января стоит около 1,47 € за литр, дизель около 1,60 € | FB5 нет | проверка: скрипт чисто
