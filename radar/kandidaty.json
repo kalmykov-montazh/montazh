@@ -1,12 +1,12 @@
 {
- "obnovleno": "2027-01-01T19:49Z",
+ "obnovleno": "2027-01-01T20:10Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 5 свежих",
-  "RTVE: 2 подходящих из 60 свежих",
+  "EFE: 1 подходящих из 4 свежих",
+  "RTVE: 1 подходящих из 51 свежих",
   "El País: 0 подходящих из 3 свежих",
   "El Mundo: 1 подходящих из 3 свежих",
-  "20minutos: 2 подходящих из 15 свежих",
+  "20minutos: 3 подходящих из 18 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -91,7 +91,7 @@
    ]
   },
   {
-   "tema": "Comprobar Bonoloto: resultados de hoy, viernes 1 de enero de 2027",
+   "tema": "Comprobar Bonoloto: resultados de hoy, viernes 1 de enero",
    "izdaniy": 1,
    "izdaniya": [
     "20minutos"
@@ -99,12 +99,19 @@
    "pervoe": "2027-01-01T19:00Z",
    "poslednee": "2027-01-01T19:00Z",
    "ssylki": [
+    "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-viernes-1-enero-2027_7079687_0.html",
     "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-viernes-1-enero-2027_7079687_0.html"
    ],
    "zametki": [
     {
      "izd": "20minutos",
      "zagolovok": "Comprobar Bonoloto: resultados de hoy, viernes 1 de enero de 2027",
+     "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-viernes-1-enero-2027_7079687_0.html",
+     "vremya": "2027-01-01T19:00Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Comprobar Bonoloto: resultados de hoy, viernes 1 de enero",
      "ssylka": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-viernes-1-enero-2027_7079687_0.html",
      "vremya": "2027-01-01T19:00Z"
     }
@@ -308,26 +315,6 @@
      "zagolovok": "El Congreso prepara la cuenta atrás de la investidura de Feijóo, que encara su ronda de contactos con críticas del PSOE y el 'desaire' de los nacionalistas",
      "ssylka": "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html",
      "vremya": "2027-01-01T15:09Z"
-    }
-   ]
-  },
-  {
-   "tema": "CCOO destaca un \"amplio\" seguimiento en la segunda huelga de 'riders' pese a las denuncias de \"represalias\"",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2027-01-01T13:58Z",
-   "poslednee": "2027-01-01T13:58Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/ccoo-destaca-un-amplio-seguimiento-segunda-huelga-riders-pese-las-denuncias-represalias_7079645_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "CCOO destaca un \"amplio\" seguimiento en la segunda huelga de 'riders' pese a las denuncias de \"represalias\"",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ccoo-destaca-un-amplio-seguimiento-segunda-huelga-riders-pese-las-denuncias-represalias_7079645_0.html",
-     "vremya": "2027-01-01T13:58Z"
     }
    ]
   }
