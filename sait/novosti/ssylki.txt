@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+01.01 Табличка о налоге на заправках | https://kalmykovgroup.com/novosti/2027-01-01-tablichka-obeschaet-minus-15-tsentov-na-benzin-hotya-nalog-v | полная
 31.12 Святой год в Сантьяго 2027 | https://kalmykovgroup.com/novosti/2026-12-31-v-santyago-otkryli-svyatuyu-dver-v-2027-godu-zhdut-million-p | полная
 31.12 С 1 января платные автострады дорожают до 567 за г | https://kalmykovgroup.com/novosti/2026-12-31-s-1-yanvarya-platnye-avtostrady-dorozhayut-do-5-67-za-god | коротко
 31.12 01 Что меняется с 1 января | https://kalmykovgroup.com/novosti/2026-12-31-s-1-yanvarya-minimalnaya-zarplata-1-286-pensii-vyrastut-benz | полная
@@ -38,4 +39,3 @@
 22.12 Пенсии и проездные 2027 утвердили | https://kalmykovgroup.com/novosti/2026-12-22-kongress-utverdil-rost-pensiy-na-3-5-v-2027-godu | полная
 22.12 Гордо лотерея | https://kalmykovgroup.com/novosti/2026-12-22-gordo-dostalsya-nomeru-11076-po-400-000-na-desyatuyu | полная
 22.12 Рождественская лотерея сегодня розыгрыш | https://kalmykovgroup.com/novosti/2026-12-22-lotereya-razdaet-segodnya-2-870-mln-gordo-platit-400-000-na | полная
-21.12 Кибератака на дорожную службу | https://kalmykovgroup.com/novosti/2026-12-21-kiberataka-na-dorozhnuyu-sluzhbu-ispanii-prava-v-telefone-mo | полная
