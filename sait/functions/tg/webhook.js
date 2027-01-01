@@ -10,6 +10,7 @@ import { SEGS, segQuestion, segAnswer, guideRows, shareRow, humanRow, RAZBOR_TEX
 import { otelOtchet } from '../../_kg/otel.js'; // 29.12.2026: переходы на отели из постов
 import { otkryt, gaidyOtchet } from '../../_kg/gaidy.js'; // 29.12.2026: гайды на главной по кругу
 import { pushMenu, pushStep } from '../../_kg/push.js'; // 30.12.2026: уведомления на телефон
+import { kodKarmen } from '../../_kg/karmen.js'; // 02.01.2027: закрытая проба «Позвони Кармен»
 import { MIF_ROW, mifStart, mifStep, mifOtchet } from '../../_kg/mif.js'; // 28.12.2026: игра «Правда или миф»
 // Публичный бот: выдаёт PDF-шпаргалки с сайта и запоминает людей (лиды).
 // Переменные в Cloudflare Pages: TG_TOKEN (секрет, вносит Евгений), ADMIN_USERNAME (Kalmykov_broker). Секрет вебхука выводится из токена.
@@ -353,6 +354,8 @@ export async function onRequestPost({ request, env }) {
         await tg(env, 'sendMessage', { chat_id: chat, text: await gaidyOtchet(env, PAID) });
       } else if (text === '/mif' && svoy(env, m.from)) {
         await tg(env, 'sendMessage', { chat_id: chat, text: await mifOtchet(env) });
+      } else if (text === '/karmen' && svoy(env, m.from)) { // ссылка только Евгению: по ней тратятся деньги на голос
+        await tg(env, 'sendMessage', { chat_id: chat, disable_web_page_preview: true, text: `Проба «Позвони Кармен». Откройте в Chrome, внутри Telegram микрофон может не включиться. Ссылку никому не пересылайте, по ней тратятся ваши деньги\n\n${SITE}/karmen-proba/#k=${await kodKarmen(env)}` });
       } else if (text === '/push' && svoy(env, m.from)) {
         await pushMenu({ tg, env, chat });
       } else if (text === '/kliki' && m.from && (m.from.username === env.ADMIN_USERNAME || OWN.includes((m.from.username || '').toLowerCase()))) {
