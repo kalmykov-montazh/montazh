@@ -11,8 +11,8 @@
    "where_es": "Aeropuerto de Barcelona-El Prat",
    "who_en": "Security screening staff (I-SEC, called by CSIF)",
    "who_es": "Vigilantes de los controles de seguridad (I-SEC, convoca CSIF)",
-   "note_en": "Stoppages resumed on 1 January and are also called for 5, 6 and 7 January. Minimum services are set at 90%, but there may be queues at security, so allow extra time and check again before you fly",
-   "note_es": "Los paros se reanudaron el 1 de enero y también están convocados para el 5, el 6 y el 7 de enero. Los servicios mínimos son del 90 %, pero puede haber colas en los controles, así que conviene ir con tiempo y volver a mirar antes de volar",
+   "note_en": "Stoppages resumed on 1 January and are also called for 5, 6 and 7 January. Minimum services are set at 90%, but there may be queues at security, so allow extra time. Talks are continuing, so check again before you fly",
+   "note_es": "Los paros se reanudaron el 1 de enero y también están convocados para el 5, el 6 y el 7 de enero. Los servicios mínimos son del 90 %, pero puede haber colas en los controles, así que conviene ir con tiempo. Las negociaciones siguen abiertas, por lo que conviene volver a mirar antes de volar",
    "src": [
     "https://es.ara.cat/economia/aerolineas/vuelve-huelga-aeropuerto-barcelona-1-enero_1_5958250.html",
     "https://theobjective.com/economia/transporte/2027-01-01/huelga-seguridad-aeropuerto-barcelona/",
@@ -34,7 +34,9 @@
     "https://www.aeropuertosenred.com/noticias/aeropuerto-barcelona/las-huelgas-que-afectan-a-los-aeropuertos-espanoles-esta-navidad/",
     "https://capital.es/actualidad/i-sec-y-csif-suspenden-tres-jornadas-de-huelga-en-el-prat-tras-pactar-una-revision-de-sanciones/244261",
     "https://www.actualidadviajes.com/la-huelga-de-los-600-vigilantes-de-el-prat-se-alarga-hasta-el-7-de-enero-servicios-minimos-del-90-y-colas-en-los-filtros/",
-    "https://www.elliberal.cat/2026/12/04/los-vigilantes-de-seguridad-de-el-prat-inician-una-huelga-en-pleno-puente-de-diciembre/"
+    "https://www.elliberal.cat/2026/12/04/los-vigilantes-de-seguridad-de-el-prat-inician-una-huelga-en-pleno-puente-de-diciembre/",
+    "https://www.infobae.com/america/agencias/2027/01/01/nueva-huelga-de-vigilantes-de-seguridad-del-aeropuerto-espanol-de-barcelona/",
+    "https://www.eltriangle.eu/es/2027/01/01/los-vigilantes-de-seguridad-del-prat-mantienen-cuatro-jornadas-de-huelga-en-enero-a-pesar-de-los-acuerdos-con-i-sec/"
    ]
   },
   {
@@ -62,7 +64,8 @@
     "https://diariodeavisos.elespanol.com/2026/12/vuelos-canarias-navidad-huelga-controladores/",
     "https://reclamea.com/guias/huelga-controladores-aereos/",
     "https://eldiario.es/canariasahora/sociedad/retrasos-moderados-aeropuertos-canarias-sabado_1_13760026.html",
-    "https://www.absolutviajes.com/espana/aena-preve-133-648-vuelos-en-navidad-en-plena-huelga-de-controladores-de-saerco-mas-de-34-millones-de-afectados/"
+    "https://www.absolutviajes.com/espana/aena-preve-133-648-vuelos-en-navidad-en-plena-huelga-de-controladores-de-saerco-mas-de-34-millones-de-afectados/",
+    "https://pixidia.com/en/spain-air-traffic-controllers-strike-saerco-january-2027/"
    ]
   },
   {
@@ -90,7 +93,8 @@
     "https://robindesairs.eu/en/blog/spain-airport-strikes-barcelona-madrid-canaries-christmas-2026.html",
     "https://airkarma.fr/es/calendario-huelgas-aereas",
     "https://www.volclaim.com/en/air-travel-news/madrid-barajas-strikes-baggage-cleaning-december-2026-january-2027.html",
-    "https://aqui.madrid/agenda-practica-madrid-26-diciembre-2026"
+    "https://aqui.madrid/agenda-practica-madrid-26-diciembre-2026",
+    "https://twoscotsabroad.com/madrid-airport-baggage-strike-january-2027/"
    ]
   },
   {
@@ -121,7 +125,8 @@
     "https://www.pressdigital.es/articulo/economia/2026-12-16/6134535-transportistas-cancelan-huelga-23-24-diciembre-convocan-otra-indefinida-desde-15-enero",
     "https://talent24h.okdiario.com/los-sindicatos-desconvocan-la-huelga-de-transporte-de-navidad-y-preparan-un-paro-indefinido-para-el-15-de-enero/",
     "https://www.65ymas.com/economia/pensiones/transportistas-convocan-huelga-indefinida-15-enero-por-jubilacion-anticipada_88612_102.html",
-    "https://www.transnovaavanza.com/huelga-indefinida-transporte-15-enero-2027/"
+    "https://www.transnovaavanza.com/huelga-indefinida-transporte-15-enero-2027/",
+    "https://www.merca2.es/2026/12/17/huelga-transportistas-enero-2027-2579503/"
    ]
   },
   {
@@ -159,7 +164,8 @@
     "https://elfolio.es/huelga-aeropuerto-barcelona-navidad-2026/",
     "https://www.aeropuertosenred.com/noticias/aeropuerto-barcelona/las-huelgas-que-afectan-a-los-aeropuertos-espanoles-esta-navidad/",
     "https://airkarma.fr/es/calendario-huelgas-aereas",
-    "https://reclamea.com/guias/huelga-aeropuerto-barcelona/"
+    "https://reclamea.com/guias/huelga-aeropuerto-barcelona/",
+    "https://reclamea.com/guias/huelga-vuelo-indemnizacion/"
    ]
   }
  ]
