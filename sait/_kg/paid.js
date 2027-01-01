@@ -393,6 +393,11 @@ export async function sSsylkami(env, text) {
   return net ? null : t;
 }
 
+// 01.01.2027 (да Евгения): одна строка с Telegram-каналом после покупки. Только RU и UA гайды (у них есть кнопки по теме),
+// покупателям на испанском и английском канал на русском не нужен. Перевод строк на украинский — ua.js, меняешь здесь — меняй и там
+export const kanalStroka = key => ['arenda', 'pokupka', 'hozyain', 'poisk', 'video', 'valencia'].includes(key)
+  ? 'Сколько всё стоит в Испании на самом деле, каждый день пишу в Telegram: https://kalmykovgroup.com/go/ekonomika?src=gaid'
+  : 'Что меняется в законах Испании и с какой даты, каждый день пишу в Telegram: https://kalmykovgroup.com/go/novosti?src=gaid';
 // Отправить купленный гайд человеку (все его файлы). true — ушло всё
 export async function sendPaid(env, chat, key) {
   const p = PAID[key], keys = p.files || [key];
@@ -416,6 +421,6 @@ export async function sendPaid(env, chat, key) {
     const r = t && await tg(env, 'sendMessage', { chat_id: chat, text: t, disable_web_page_preview: true }); if (!(r && r.ok)) ok = false;
   }
   // 13.12.2026 (Евгений): под каждым гайдом — реклама по теме
-  const rows = paidRows(key); if (rows.length) await tg(env, 'sendMessage', { chat_id: chat, text: 'Пригодится по теме гайда 👇', reply_markup: { inline_keyboard: rows } });
+  const rows = paidRows(key); if (rows.length) await tg(env, 'sendMessage', { chat_id: chat, text: kanalStroka(key) + '\n\nПригодится по теме гайда 👇', link_preview_options: { is_disabled: true }, reply_markup: { inline_keyboard: rows } });
   return ok;
 }

@@ -57,6 +57,11 @@ ok(![...kv.m.keys()].some(k => /constructor|proto/.test(k)), 'мусорные �
   for (const [k, p] of Object.entries(PAID)) { if (!p.after) continue; const f = Object.fromEntries((p.files || [k]).map(x => ['pf:' + x, 'F']));
     tgc = []; ok(await sendPaid({ TG_TOKEN: 'T', BOT_KV: mk({ ...f, ssyl: JSON.stringify(ss) }) }, 5, k) === true && !JSON.stringify(tgc).includes('{{'), k + ': покупка не ушла или ушла с меткой вместо ссылки');
     if (p.after.includes('{{')) { ok(JSON.stringify(tgc).includes('t.example'), k + ': нет ссылки'); tgc = []; ok(await sendPaid({ TG_TOKEN: 'T', BOT_KV: mk(f) }, 5, k) === false && !JSON.stringify(tgc).includes('{{'), k + ': ссылок нет, а считается отправленным'); } } }
+// 8а. 01.01.2027: канал после покупки ровно один раз, на RU и UA; покупателям ES и EN его нет
+{ const { PAID, sendPaid, kanalStroka } = await import(D + '/_kg/paid.js'), { toUa } = await import(D + '/_kg/ua.js'), { BY_PAID } = await import(D + '/_kg/botplus.js');
+  for (const k of Object.keys(PAID)) { tgc = []; await sendPaid({ TG_TOKEN: 'T', BOT_KV: mk(Object.fromEntries((PAID[k].files || [k]).map(x => ['pf:' + x, 'F']))) }, 5, k);
+    const n = (JSON.stringify(tgc).match(/\/go\/(novosti|ekonomika)\?src=gaid/g) || []).length; ok(n === (BY_PAID[k] ? 1 : 0), k + ': строк с каналом после покупки ' + n);
+    ok(/щодня пишу/.test(toUa({ text: kanalStroka(k) }).text), k + ': строка с каналом не переводится'); } }
 // 8б. Во всём репозитории нет ссылок на Google Таблицы и Документы с доступом /copy (28.12.2026: ссылки на товары Etsy лежали в etsy/sheets.txt)
 { const { execSync } = await import('child_process'); const n = execSync('git grep -lE "(docs\\.google\\.com/(spreadsheets|document)/d/[A-Za-z0-9_-]{30,}/copy|(таблиц|calculator|Calculadora|search|piso|Landlord|propietario)[^:]{0,40}: ?1[A-Za-z0-9_-]{43})" -- . ":!tools/test_zashchita.mjs" || true', { cwd: R }).toString().trim(); ok(!n, 'ссылка на платную таблицу в открытом коде: ' + n); }
 // 9. Google-формы: без пропуска строка уходит из таблицы партнёра, с пропуском остаётся без него
