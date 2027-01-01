@@ -1,12 +1,12 @@
 {
- "obnovleno": "2027-01-01T14:46Z",
+ "obnovleno": "2027-01-01T15:06Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 0 подходящих из 13 свежих",
-  "RTVE: 0 подходящих из 37 свежих",
+  "RTVE: 0 подходящих из 20 свежих",
   "El País: 0 подходящих из 6 свежих",
   "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 1 подходящих из 7 свежих",
+  "20minutos: 1 подходящих из 6 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
@@ -47,34 +47,6 @@
    ]
   },
   {
-   "tema": "Una persona muere el día de Año Nuevo en el incendio de una vivienda de Sanlúcar",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "El Mundo"
-   ],
-   "pervoe": "2027-01-01T09:03Z",
-   "poslednee": "2027-01-01T12:29Z",
-   "ssylki": [
-    "https://www.elmundo.es/andalucia/2027/01/01/6b376a7321efa068238b4571.html",
-    "https://www.20minutos.es/andalucia/cadiz/una-persona-muere-dia-ano-nuevo-incendio-una-vivienda-sanlucar_7079633_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Muere un hombre en un incendio en una vivienda en Peal de Becerro (Jaén)",
-     "ssylka": "https://www.elmundo.es/andalucia/2027/01/01/6b376a7321efa068238b4571.html",
-     "vremya": "2027-01-01T09:03Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Una persona muere el día de Año Nuevo en el incendio de una vivienda de Sanlúcar",
-     "ssylka": "https://www.20minutos.es/andalucia/cadiz/una-persona-muere-dia-ano-nuevo-incendio-una-vivienda-sanlucar_7079633_0.html",
-     "vremya": "2027-01-01T12:29Z"
-    }
-   ]
-  },
-  {
    "tema": "Casa 47 sólo ha cerrado en 2026 contratos de alquiler asequible para 125 viviendas de las casi 1.600 que ha ofertado en un año",
    "izdaniy": 2,
    "izdaniya": [
@@ -99,41 +71,6 @@
      "zagolovok": "Casa 47 sólo ha cerrado en 2026 contratos de alquiler asequible para 125 viviendas de las casi 1.600 que ha ofertado en un año",
      "ssylka": "https://www.20minutos.es/nacional/casa-47-solo-ha-cerrado-2026-contratos-alquiler-asequible-para-125-viviendas-las-casi-1-600-que-ha-ofertado-un-ano_7079632_0.html",
      "vremya": "2027-01-01T12:24Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los Presupuestos de 2023 se prorrogan hoy 'de facto' por cuarta vez a la espera de las cuentas del nuevo Gobierno",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "EFE"
-   ],
-   "pervoe": "2027-01-01T08:48Z",
-   "poslednee": "2027-01-01T10:51Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNF9wMl8tT3piXy15dWZSMVpXamVuODA4dzhZT0M3MzZCcHFaUXRHb2hYazlXS0g5Smdzdi1mVmQ4RTB6cDE4SGpqWEgzNmdTa0I4RkUtQ2RnbThPYTVpMDE4dEtwdmItSDVlVFdoOFF6RHdhdFc2ekFlR1E4UjZzMlFKWFFzVVlsaVpzb2NHWG9fUHVyWW5nV1JpN1VUbzdYTnFXWllSNXdjUkJ2MWJBZzZ2RmQ2ME9mQXc2b2t1ZUlfUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUZBNlg5elZudnhTcHJQOVhQeDVnUVQ3Q1N5dW9KQ29DSEVpdjhnMmxkVzRmSDJRRjh6TlNLR1haQmplejBtN1RJY2xzVXNua0piZFhWdERkRlkxTGs1QTJXRzdhdlBWRU9UTXZrMGlfajZNV2Vid1ptNU51WjlYczhrU2dmbEE?oc=5",
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-presupuestos-2023-se-prorrogan-este-viernes-facto-por-cuarta-vez-espera-las-cuentas-nuevo-gobierno_7079608_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Moreno apela a la concordia y promete exigir «lo justo para Andalucía» al nuevo Gobierno - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNF9wMl8tT3piXy15dWZSMVpXamVuODA4dzhZT0M3MzZCcHFaUXRHb2hYazlXS0g5Smdzdi1mVmQ4RTB6cDE4SGpqWEgzNmdTa0I4RkUtQ2RnbThPYTVpMDE4dEtwdmItSDVlVFdoOFF6RHdhdFc2ekFlR1E4UjZzMlFKWFFzVVlsaVpzb2NHWG9fUHVyWW5nV1JpN1VUbzdYTnFXWllSNXdjUkJ2MWJBZzZ2RmQ2ME9mQXc2b2t1ZUlfUQ?oc=5",
-     "vremya": "2027-01-01T08:48Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Los presupuestos de 2023 encadenan su cuarta prórroga a la espera del nuevo Gobierno - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUZBNlg5elZudnhTcHJQOVhQeDVnUVQ3Q1N5dW9KQ29DSEVpdjhnMmxkVzRmSDJRRjh6TlNLR1haQmplejBtN1RJY2xzVXNua0piZFhWdERkRlkxTGs1QTJXRzdhdlBWRU9UTXZrMGlfajZNV2Vid1ptNU51WjlYczhrU2dmbEE?oc=5",
-     "vremya": "2027-01-01T08:51Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "Los Presupuestos de 2023 se prorrogan hoy 'de facto' por cuarta vez a la espera de las cuentas del nuevo Gobierno",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-presupuestos-2023-se-prorrogan-este-viernes-facto-por-cuarta-vez-espera-las-cuentas-nuevo-gobierno_7079608_0.html",
-     "vremya": "2027-01-01T10:51Z"
     }
    ]
   },
@@ -182,6 +119,26 @@
      "zagolovok": "Cuánto suben las pensiones y el salario mínimo en 2027",
      "ssylka": "https://www.expansion.com/economia/2027/01/01/cuanto-suben-pensiones-salario-minimo-2027.html",
      "vremya": "2027-01-01T12:44Z"
+    }
+   ]
+  },
+  {
+   "tema": "Una persona muere el día de Año Nuevo en el incendio de una vivienda de Sanlúcar",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2027-01-01T12:29Z",
+   "poslednee": "2027-01-01T12:29Z",
+   "ssylki": [
+    "https://www.20minutos.es/andalucia/cadiz/una-persona-muere-dia-ano-nuevo-incendio-una-vivienda-sanlucar_7079633_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Una persona muere el día de Año Nuevo en el incendio de una vivienda de Sanlúcar",
+     "ssylka": "https://www.20minutos.es/andalucia/cadiz/una-persona-muere-dia-ano-nuevo-incendio-una-vivienda-sanlucar_7079633_0.html",
+     "vremya": "2027-01-01T12:29Z"
     }
    ]
   },
@@ -262,6 +219,26 @@
      "zagolovok": "ACNUR alerta de 4.400 migrantes muertos o desaparecidos en el mar en 2026 pese al descenso de llegadas",
      "ssylka": "https://www.europapress.es/internacional/noticia-acnur-alerta-4400-migrantes-muertos-desaparecidos-mar-2026-pese-descenso-llegadas-20270101121908.html",
      "vremya": "2027-01-01T11:19Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los Presupuestos de 2023 se prorrogan hoy 'de facto' por cuarta vez a la espera de las cuentas del nuevo Gobierno",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2027-01-01T10:51Z",
+   "poslednee": "2027-01-01T10:51Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-presupuestos-2023-se-prorrogan-este-viernes-facto-por-cuarta-vez-espera-las-cuentas-nuevo-gobierno_7079608_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Los Presupuestos de 2023 se prorrogan hoy 'de facto' por cuarta vez a la espera de las cuentas del nuevo Gobierno",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-presupuestos-2023-se-prorrogan-este-viernes-facto-por-cuarta-vez-espera-las-cuentas-nuevo-gobierno_7079608_0.html",
+     "vremya": "2027-01-01T10:51Z"
     }
    ]
   },
@@ -382,26 +359,6 @@
      "zagolovok": "El sueldo de los funcionarios y las indemnizaciones por razón de residencia suben un 4,5% con el nuevo año",
      "ssylka": "https://www.europapress.es/economia/laboral-00346/noticia-sueldo-funcionarios-indemnizaciones-razon-residencia-suben-45-nuevo-ano-20270101103049.html",
      "vremya": "2027-01-01T09:30Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los 'riders' vuelven a la huelga en Año Nuevo para reclamar condiciones laborales dignas - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2027-01-01T09:04Z",
-   "poslednee": "2027-01-01T09:04Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWUMtRUtSNHJCaDZEd0FFMGs2Wi1HR3BCdk5vS3QyaldQZlJ6YkphdDFLYUtUZnFlWkU2aHdOWnExNjFzdGdzMng1X0pmaG5QRnBhM0RxMk9maXpDOTNhYXE1XzE3VTEwemF6WWxBMDJkX2V0NnhraDdrZXBXYnhfOV9rb3k5MURfVEFRa1dmM2JHQlJsOHBlTTB6cVlmbENpYUhVNk9TcS0?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Los 'riders' vuelven a la huelga en Año Nuevo para reclamar condiciones laborales dignas - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWUMtRUtSNHJCaDZEd0FFMGs2Wi1HR3BCdk5vS3QyaldQZlJ6YkphdDFLYUtUZnFlWkU2aHdOWnExNjFzdGdzMng1X0pmaG5QRnBhM0RxMk9maXpDOTNhYXE1XzE3VTEwemF6WWxBMDJkX2V0NnhraDdrZXBXYnhfOV9rb3k5MURfVEFRa1dmM2JHQlJsOHBlTTB6cVlmbENpYUhVNk9TcS0?oc=5",
-     "vremya": "2027-01-01T09:04Z"
     }
    ]
   }
