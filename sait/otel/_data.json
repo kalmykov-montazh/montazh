@@ -1,5 +1,22 @@
 [
  {
+  "data": "2027-01-01",
+  "otel": "Grupotel Gran Via 678",
+  "gorod": "Барселона",
+  "kogda": "26 марта",
+  "klyuch": "otel-lp59f70-270326-1",
+  "booking": 253,
+  "nasha": 188,
+  "podpis": "1 ночь на двоих, без завтрака",
+  "proverka": "1 января",
+  "uk": {
+   "gorod": "Барселона",
+   "kogda": "26 березня",
+   "podpis": "1 ніч на двох, без сніданку",
+   "proverka": "1 січня"
+  }
+ },
+ {
   "data": "2026-12-29",
   "otel": "Casual Socarrat",
   "gorod": "Валенсия",
