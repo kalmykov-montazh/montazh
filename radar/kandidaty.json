@@ -1,13 +1,13 @@
 {
- "obnovleno": "2027-01-01T09:22Z",
+ "obnovleno": "2027-01-01T09:42Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 12 свежих",
-  "RTVE: 1 подходящих из 81 свежих",
-  "El País: 0 подходящих из 2 свежих",
+  "EFE: 3 подходящих из 14 свежих",
+  "RTVE: 1 подходящих из 91 свежих",
+  "El País: 0 подходящих из 3 свежих",
   "El Mundo: 1 подходящих из 7 свежих",
   "20minutos: 1 подходящих из 12 свежих",
-  "Europa Press: 0 подходящих из 0 свежих",
+  "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
@@ -71,6 +71,66 @@
      "zagolovok": "El Año Nuevo arranca con diez comunidades en alerta por olas, lluvia, nieve y viento",
      "ssylka": "https://www.20minutos.es/nacional/ano-nuevo-arranca-con-diez-comunidades-alerta-por-olas-lluvia-nieve-viento_7079556_0.html",
      "vremya": "2027-01-01T07:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "En huelga los trabajadores de los filtros de seguridad del aeropuerto de Barcelona - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2027-01-01T09:33Z",
+   "poslednee": "2027-01-01T09:33Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkVnRkc3WFI2alR1Y19hM0xJSnVYN3ZlbVRJZ2dTcXoxd29DSVpmUXNOeGd6eEdTUWR0VEZYY1UwRUFiaHhEV0p3TElqSVlHVFhndlhYb19QWjhfNk9fOGp5aXlhazNJUlJFSUtpSDlJSjZEQ0VBb0ZoM2h4WnhYa1IwVktvVndXSXZScFhZMjBwNmJVdk5yR1d5MA?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "En huelga los trabajadores de los filtros de seguridad del aeropuerto de Barcelona - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkVnRkc3WFI2alR1Y19hM0xJSnVYN3ZlbVRJZ2dTcXoxd29DSVpmUXNOeGd6eEdTUWR0VEZYY1UwRUFiaHhEV0p3TElqSVlHVFhndlhYb19QWjhfNk9fOGp5aXlhazNJUlJFSUtpSDlJSjZEQ0VBb0ZoM2h4WnhYa1IwVktvVndXSXZScFhZMjBwNmJVdk5yR1d5MA?oc=5",
+     "vremya": "2027-01-01T09:33Z"
+    }
+   ]
+  },
+  {
+   "tema": "El sueldo de los funcionarios y las indemnizaciones por razón de residencia suben un 4,5% con el nuevo año",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2027-01-01T09:30Z",
+   "poslednee": "2027-01-01T09:30Z",
+   "ssylki": [
+    "https://www.europapress.es/economia/laboral-00346/noticia-sueldo-funcionarios-indemnizaciones-razon-residencia-suben-45-nuevo-ano-20270101103049.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El sueldo de los funcionarios y las indemnizaciones por razón de residencia suben un 4,5% con el nuevo año",
+     "ssylka": "https://www.europapress.es/economia/laboral-00346/noticia-sueldo-funcionarios-indemnizaciones-razon-residencia-suben-45-nuevo-ano-20270101103049.html",
+     "vremya": "2027-01-01T09:30Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los 'riders' vuelven a la huelga en Año Nuevo para reclamar condiciones laborales dignas - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2027-01-01T09:04Z",
+   "poslednee": "2027-01-01T09:04Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWUMtRUtSNHJCaDZEd0FFMGs2Wi1HR3BCdk5vS3QyaldQZlJ6YkphdDFLYUtUZnFlWkU2aHdOWnExNjFzdGdzMng1X0pmaG5QRnBhM0RxMk9maXpDOTNhYXE1XzE3VTEwemF6WWxBMDJkX2V0NnhraDdrZXBXYnhfOV9rb3k5MURfVEFRa1dmM2JHQlJsOHBlTTB6cVlmbENpYUhVNk9TcS0?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Los 'riders' vuelven a la huelga en Año Nuevo para reclamar condiciones laborales dignas - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWUMtRUtSNHJCaDZEd0FFMGs2Wi1HR3BCdk5vS3QyaldQZlJ6YkphdDFLYUtUZnFlWkU2aHdOWnExNjFzdGdzMng1X0pmaG5QRnBhM0RxMk9maXpDOTNhYXE1XzE3VTEwemF6WWxBMDJkX2V0NnhraDdrZXBXYnhfOV9rb3k5MURfVEFRa1dmM2JHQlJsOHBlTTB6cVlmbENpYUhVNk9TcS0?oc=5",
+     "vremya": "2027-01-01T09:04Z"
     }
    ]
   },
