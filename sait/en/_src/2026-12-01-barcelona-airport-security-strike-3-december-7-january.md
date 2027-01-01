@@ -1,25 +1,28 @@
 updated: 2027-01-01
-title: Barcelona airport security strike on 1, 5, 6 and 7 January: what to do
-description: Security guards at Barcelona El Prat are keeping their strike on 1, 5, 6 and 7 January. Who is affected and how to protect your flight.
+title: Barcelona airport security strike on today and still set for 5, 6 and 7 January
+description: El Prat security staff are striking on 1 January and plan to again on 5, 6 and 7 January. What to do if you're flying from Barcelona.
 date: 2026-12-01
 tema: Travel
 kind: news
-cta: flights, transfer, hotels
+cta: hotels, transfer, flights
 ---
-Security guards at Barcelona El Prat are keeping their strike today, 1 January, and on 5, 6 and 7 January. It matters if you are flying out of Barcelona on any of those days, because these guards work for the contractor I-SEC at the security checks. If your flight leaves today, go to the airport now with extra time and head to security as soon as your bags are checked in.
+Security screening staff at Barcelona El Prat are on strike today, Friday 1 January, and their walkouts on 5, 6 and 7 January are still planned. If you're flying out on any of these dates, keep your booking, get to the airport earlier than usual and head for security as soon as you arrive. We suggest allowing at least three hours before your flight.
 
-If you are travelling on 5, 6 or 7 January, keep your booking for now and plan an earlier ride to the airport, or a night nearby before a morning flight. For trips within Spain, you can also compare the train, which lets you avoid the airport security queue.
+For an early departure, a night near the airport or a pre-booked transfer gives you more room. If you're only going as far as Madrid, the high-speed train lets you skip the airport queue altogether.
 
-The two sides reached an agreement on 22 December, and the stoppages planned for 23, 24 and 31 December were suspended. The January dates depended on the company keeping its side of the deal. The strike committee says there has been progress but is maintaining all four days. I-SEC says most issues have been settled and it still hopes to get the 5 to 7 January stoppages called off.
+Law requires 90% minimum cover during the stoppage. According to I-SEC, the company that runs the checkpoints, waits early this morning were no longer than 15 minutes. That can change as the day gets busier, and earlier strike days in December brought long queues.
 
-Minimum service levels for this dispute were set at 90%, yet passengers still faced long queues in December, at times more than two hours. That does not tell us how long you will wait this time.
+The union and the company reached a partial deal on 22 December, which removed the strike dates of 23, 24 and 31 December. The January dates stayed in place while the two sides worked through the remaining issues, including disciplinary action against some staff. I-SEC says it will keep negotiating to get the 5, 6 and 7 January walkouts called off.
 
 ## What it means for you
 
-Check your airline's app before you set off and ask at the airport about priority or fast track security if your departure is close. If you miss your flight, speak to the airline straight away and keep your boarding pass and receipts.
+Check your airline's app before you set off and have your boarding pass ready on your phone. Pack liquids and electronics so you can get through screening quickly, and leave time for bag drop if you're checking luggage.
 
-Our guide to [getting between Barcelona airport and the city](/en/guides/barcelona-airport-to-city-centre) helps you plan the journey, and the [Spain strikes calendar](/en/guides/spain-strikes-calendar) shows other dates to watch.
+If the queue is moving slowly and your departure is close, tell airport or airline staff straight away. Missing a flight because of security queues usually doesn't bring airline compensation, so check what your travel insurance covers and keep your receipts. If your airline cancels the flight, you can ask for a refund or another way to travel, and our [guide to flight compensation in Spain](/en/guides/flight-delay-compensation-spain) explains your rights.
 
-If you only land in Barcelona and leave the airport, you do not need to pass through departure security, so this strike should have little effect on your arrival
+Other walkouts that could affect your trip are listed in our [Spain strikes calendar](/en/guides/spain-strikes-calendar)
 
-Sources: [betevé](https://beteve.cat/economia/vigilants-aeroport-prat-mantenen-vaga-gener-2027/), [ElNacional.cat](https://www.elnacional.cat/es/sociedad/empresa-vigilantes-seguridad-prat-lamenta-mantenga-huelga-5-6-7-enero_1747152_102.html), [Catalunya Press](https://www.catalunyapress.cat/article/politica-catalunya/2027-01-01/6151140-continua-vaga-laeroport-barcelona), [Actualidad Viajes](https://www.actualidadviajes.com/la-huelga-de-los-600-vigilantes-de-el-prat-se-alarga-hasta-el-7-de-enero-servicios-minimos-del-90-y-colas-en-los-filtros/), [Moncloa](https://www.moncloa.com/2026/12/21/huelga-vigilantes-el-prat-3491276/)
+Sources:
+[Infobae (EFE), security staff on strike on 1 January](https://www.infobae.com/espana/agencias/2027/01/01/en-huelga-los-trabajadores-de-los-filtros-de-seguridad-del-aeropuerto-de-barcelona/)
+[Diari de Tarragona, January strike dates confirmed](https://www.diaridetarragona.com/catalunya/279344/vigilantes-filtros-seguridad-prat-mantienen-huelga-1-5-6-7-enero.html)
+[betevé, El Prat guards keep the January strike](https://beteve.cat/economia/vigilants-aeroport-prat-mantenen-vaga-gener-2027)

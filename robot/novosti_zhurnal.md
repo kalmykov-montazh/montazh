@@ -182,3 +182,5 @@
 - 01.01 09:22 | экономика ek1: 2 пост(ов): Бутан в январе остаётся по 19,32 € за баллон / Страховки на машину и жильё могут подорожать на 5–6% | FB5 да, выйдет 01.01 14:20 | проверка: скрипт чисто
 - 01.01 09:42 | календарь забастовок: проверен, записей 6, изменилось: barajas-baggage
 - 01.01 09:42 | EN/ES: EN обновил «Barcelona airport security strike on 1, 5, 6 and 7 January: what to do» / ES обновил «Huelga de seguridad en El Prat el 1, 5, 6 y 7 de enero: qué hacer con tu vuelo» | проверка: скрипт чисто
+- 01.01 12:44 | календарь забастовок: проверен, записей 6, изменилось: barcelona-security, road-january
+- 01.01 12:44 | EN/ES: EN обновил «Barcelona airport security strike on today and still set for 5, 6 and 7 January» / ES обновил «Huelga de seguridad en El Prat hoy 1 de enero, y se mantiene el 5, 6 y 7» | проверка: скрипт чисто

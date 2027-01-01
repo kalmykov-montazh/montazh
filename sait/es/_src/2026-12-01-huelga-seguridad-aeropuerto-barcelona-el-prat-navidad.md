@@ -1,25 +1,28 @@
 updated: 2027-01-01
-title: Huelga de seguridad en El Prat el 1, 5, 6 y 7 de enero: qué hacer con tu vuelo
-description: Los vigilantes de El Prat mantienen la huelga el 1, 5, 6 y 7 de enero. A quién afecta y cómo organizarte para no perder tu vuelo.
+title: Huelga de seguridad en El Prat hoy 1 de enero, y se mantiene el 5, 6 y 7
+description: Los vigilantes de los controles de El Prat paran hoy y mantienen la huelga el 5, 6 y 7 de enero. Qué hacer si vuelas desde Barcelona.
 date: 2026-12-01
 tema: Travel
 kind: news
-cta: flights, transfer, hotels
+cta: hotels, transfer, flights
 ---
-La huelga de los vigilantes de seguridad del aeropuerto de Barcelona-El Prat sigue en pie hoy, 1 de enero, y también los días 5, 6 y 7. Te afecta si sales desde Barcelona en alguna de esas fechas, por ejemplo para volver a Latinoamérica después de las fiestas. Si vuelas hoy, ve al aeropuerto con más margen y pasa el control en cuanto hayas facturado.
+Si vuelves a casa o regresas de las fiestas por el aeropuerto de Barcelona, cuenta con la huelga en los controles de seguridad. Los vigilantes paran hoy, viernes 1 de enero, y mantienen la convocatoria para el martes 5, el miércoles 6 y el jueves 7. Conserva tu billete, sal hacia El Prat con más margen y pasa el control nada más llegar. Te recomendamos estar allí al menos tres horas antes, sobre todo si tu vuelo cruza el Atlántico.
 
-Si tu vuelo es el 5, el 6 o el 7, de momento conserva tu reserva y organiza un traslado más temprano, o una noche cerca del aeropuerto si sales por la mañana. Para viajar dentro de España puedes comparar el tren, con el que te ahorras la cola del control aéreo.
+Cuando el avión sale muy temprano, dormir cerca del aeropuerto o reservar un traslado te puede ahorrar carreras. Para ir a Madrid, el AVE es una alternativa sin la cola de El Prat.
 
-La empresa I-SEC y el comité de huelga llegaron a un acuerdo el 22 de diciembre, y gracias a él se suspendieron los paros del 23, 24 y 31. Las fechas de enero quedaron condicionadas a que la empresa cumpliera lo pactado. El comité reconoce avances, pero mantiene las cuatro jornadas. Por su parte, I-SEC asegura que la mayoría de las incidencias están resueltas y confía en que se desconvoquen los paros del 5 al 7.
+Los servicios mínimos obligan a mantener el 90 % de la plantilla prevista. La empresa I-SEC asegura que a primera hora de hoy la espera no pasaba de 15 minutos, aunque la situación puede cambiar a lo largo del día. En jornadas anteriores de diciembre hubo colas largas.
 
-Los servicios mínimos fijados para este conflicto fueron del 90%, y aun así en diciembre hubo colas que en algunos momentos pasaron de las dos horas. Eso no permite saber cuánto tendrás que esperar esta vez.
+El 22 de diciembre, la empresa y el sindicato CSIF pactaron la retirada de los paros del 23, 24 y 31 de diciembre. Las fechas de enero quedaron pendientes del cumplimiento de ese acuerdo y siguen en pie. I-SEC dice que continuará negociando para que se desconvoquen los días 5, 6 y 7.
 
 ## Qué significa para ti
 
-Revisa la aplicación de tu aerolínea antes de salir y, si llegas con el tiempo justo, pregunta en el aeropuerto por el acceso prioritario o rápido al control. En caso de perder el vuelo, habla enseguida con la aerolínea y guarda la tarjeta de embarque y los recibos.
+Antes de salir, revisa el estado del vuelo en la aplicación de tu aerolínea y lleva la tarjeta de embarque en el móvil. Si facturas maleta, suma ese tiempo al del control.
 
-Para planear el trayecto tienes nuestra guía sobre [cómo moverte entre el aeropuerto de Barcelona y el centro](/es/guias/aeropuerto-de-barcelona-al-centro), y en el [calendario de huelgas en España](/es/guias/huelgas-espana-calendario) puedes ver otras fechas.
+Si la fila avanza despacio y se acerca tu hora de embarque, avisa enseguida al personal del aeropuerto o de la aerolínea. Perder el vuelo por las colas de seguridad normalmente no da derecho a una compensación de la compañía, así que mira qué cubre tu seguro de viaje y guarda los recibos. Cuando es la aerolínea la que cancela, puedes pedir el reembolso u otro transporte hasta tu destino.
 
-Si solo aterrizas en Barcelona y sales del aeropuerto, no tienes que pasar el control de salidas, así que esta huelga no debería cambiar mucho tu llegada
+Para llegar desde la ciudad, consulta nuestra [guía del aeropuerto de Barcelona al centro](/es/guias/aeropuerto-de-barcelona-al-centro), que te sirve también para el camino de ida. El resto de paros previstos está en el [calendario de huelgas en España](/es/guias/huelgas-espana-calendario)
 
-Fuentes: [betevé](https://beteve.cat/economia/vigilants-aeroport-prat-mantenen-vaga-gener-2027/), [ElNacional.cat](https://www.elnacional.cat/es/sociedad/empresa-vigilantes-seguridad-prat-lamenta-mantenga-huelga-5-6-7-enero_1747152_102.html), [Catalunya Press](https://www.catalunyapress.cat/article/politica-catalunya/2027-01-01/6151140-continua-vaga-laeroport-barcelona), [Actualidad Viajes](https://www.actualidadviajes.com/la-huelga-de-los-600-vigilantes-de-el-prat-se-alarga-hasta-el-7-de-enero-servicios-minimos-del-90-y-colas-en-los-filtros/), [Moncloa](https://www.moncloa.com/2026/12/21/huelga-vigilantes-el-prat-3491276/)
+Fuentes:
+[Infobae (EFE), huelga en los filtros de seguridad este 1 de enero](https://www.infobae.com/espana/agencias/2027/01/01/en-huelga-los-trabajadores-de-los-filtros-de-seguridad-del-aeropuerto-de-barcelona/)
+[Diari de Tarragona, los vigilantes mantienen las fechas de enero](https://www.diaridetarragona.com/catalunya/279344/vigilantes-filtros-seguridad-prat-mantienen-huelga-1-5-6-7-enero.html)
+[La Ciutat, la huelga sigue el 1, 5, 6 y 7 de enero](https://laciutat.cat/es/laciutatdebarcelona/huelga-vigilantes-seguridad-prat-se-mantiene-este-dia-1-tambien-5-6-7-enero_909041_102.html)
