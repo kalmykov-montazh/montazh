@@ -1,16 +1,52 @@
 {
- "obnovleno": "2027-01-01T18:49Z",
+ "obnovleno": "2027-01-01T19:09Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 2 подходящих из 6 свежих",
-  "RTVE: 1 подходящих из 41 свежих",
-  "El País: 0 подходящих из 4 свежих",
+  "RTVE: 2 подходящих из 52 свежих",
+  "El País: 0 подходящих из 6 свежих",
   "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 2 подходящих из 19 свежих",
+  "20minutos: 2 подходящих из 17 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano - EFE - Agencia de noticias",
+   "izdaniy": 3,
+   "izdaniya": [
+    "20minutos",
+    "EFE",
+    "RTVE"
+   ],
+   "pervoe": "2027-01-01T18:36Z",
+   "poslednee": "2027-01-01T19:01Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd2t2aWZpZUE4SDFTd2oycW1oY01HRmFsOHNUN3JWQXZPM28xRTJJQUd0cUlqMUxMOWs1cGFyVzd4T2UwLV95c21Sa2R3NF83YWpUb0VEdjNsQ0hEdXpqSlZMTXliY2lCZzU4TW4waU1Za1ZRQ2lIMFo5T2k0aUppaTE5X0dsMjM2bEpHdHdPWTNMRkpjdFpMVi1VbGxZcnZ6Y2x0Q0JoajktS3pUOHZ3MG5iUTl4R2M?oc=5",
+    "https://www.20minutos.es/internacional/mueren-menos-29-paramilitares-un-bombardeo-gobierno-colombiano_7079685_0.html",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFRYRURQN0tGQWhoemRwQmowd1BSSjBhT0dsTWJLOTFUSGgzZlJ3MURDY3ZTR0hYV1FnTVF5bXZhUngyYnV5OVE3djFyRWNRQUNrUTRoRHdRSTRHblVvbkFwZ0hGakQ3UU5mV3MxUEhNcWZhd2Z2R3Uyd01tUTdvTndYeW1RUHNuQ0Ew?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd2t2aWZpZUE4SDFTd2oycW1oY01HRmFsOHNUN3JWQXZPM28xRTJJQUd0cUlqMUxMOWs1cGFyVzd4T2UwLV95c21Sa2R3NF83YWpUb0VEdjNsQ0hEdXpqSlZMTXliY2lCZzU4TW4waU1Za1ZRQ2lIMFo5T2k0aUppaTE5X0dsMjM2bEpHdHdPWTNMRkpjdFpMVi1VbGxZcnZ6Y2x0Q0JoajktS3pUOHZ3MG5iUTl4R2M?oc=5",
+     "vremya": "2027-01-01T18:36Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Mueren al menos 29 paramilitares en un bombardeo del Gobierno colombiano",
+     "ssylka": "https://www.20minutos.es/internacional/mueren-menos-29-paramilitares-un-bombardeo-gobierno-colombiano_7079685_0.html",
+     "vremya": "2027-01-01T18:51Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFRYRURQN0tGQWhoemRwQmowd1BSSjBhT0dsTWJLOTFUSGgzZlJ3MURDY3ZTR0hYV1FnTVF5bXZhUngyYnV5OVE3djFyRWNRQUNrUTRoRHdRSTRHblVvbkFwZ0hGakQ3UU5mV3MxUEhNcWZhd2Z2R3Uyd01tUTdvTndYeW1RUHNuQ0Ew?oc=5",
+     "vremya": "2027-01-01T19:01Z"
+    }
+   ]
+  },
   {
    "tema": "Millones de personas en alerta máxima por fuertes lluvias e inundaciones en California - EFE - Agencia de noticias",
    "izdaniy": 2,
