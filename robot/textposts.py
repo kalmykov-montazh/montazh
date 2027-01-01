@@ -2117,34 +2117,6 @@ def _comment_seen(page, line, href):
     pause(6, 9)
     return look(30)
 
-# 01.01.2027 (решение Евгения: «20 % каналам, не только Threads, а во все комментарии»): раньше без темы всегда шёл канал,
-# и каналы стояли под 3 постами из 4. Теперь без темы берём следующую услугу из общего круга (_TH_MONEY в blotato.py),
-# каналов не больше 2 из каждых 10. Трагедия, строка «@реклама: нет» и обещанная в тексте ссылка на канал — канал, как раньше.
-# Учёт — _реклама_фб.json рядом. Любая ошибка здесь — старое поведение. Копия до правки — *.bak0101dolya
-_FB_KRUG = Path(__file__).with_name('_реклама_фб.json')
-_OBESHAN_KANAL = re.compile(r'канал[^.\n]{0,60}коммент|коммент[^.\n]{0,60}канал', re.I)
-
-def _krug_20(title, text, svc):
-    """(готовый комментарий с услугой или None, 'novosti'/'ekonomika' или None)"""
-    try:
-        import blotato as B
-        head = (title or '') + '. ' + (text or '')[:300]
-        if TRAGEDY_RE.search(head) or B._BEZ_REKLAMY.search(head) or _OBESHAN_KANAL.search(text or ''):
-            return None, None
-        try: u = json.loads(_FB_KRUG.read_text(encoding='utf-8'))
-        except Exception: u = {}
-        if svc:                                   # тема понятна — услуга по теме, в учёт её всё равно пишем
-            u['posl'] = (u.get('posl', []) + [svc.split('/go/')[1].split('?')[0]])[-9:]
-            out = svc, None
-        else:
-            k = B._rekl_klyuch(head, B._TH_MONEY, u)
-            out = (None, k) if k in B._KANALY or not k else (B._rekl_tekst(k, 'fbpost', u), None)
-        _FB_KRUG.write_text(json.dumps(u, ensure_ascii=False), encoding='utf-8')
-        return out
-    except Exception as e:
-        log(f'круг рекламы под постом: {type(e).__name__}, ставлю как раньше')
-        return svc, None
-
 def _channel_comment(page, title, kind, path, text='', meta=None):
     try:
         if kind not in NEWS_KINDS + ('long',):
@@ -2158,9 +2130,6 @@ def _channel_comment(page, title, kind, path, text='', meta=None):
         svc = _own_ad(meta)                     # 18.12.2026: строка «@реклама: …» в файле поста главнее темы
         if svc is None:
             svc = None if TRAGEDY_RE.search((title or '') + ' ' + (text or '')[:300]) else _topic_service(title, text)
-            svc, kan = _krug_20(title, text, svc)      # 01.01.2027: каналы не больше 2 из 10, остальное по кругу услуг
-            if kan:
-                money = kan == 'ekonomika'
         if svc:
             svc = svc.replace('?src=fbpost', '?src=' + _post_tag(kind, path, title, svc.split('/go/')[1].split('?')[0]))
             lines = [svc]
