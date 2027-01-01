@@ -121,6 +121,7 @@ def ua_titles_api(items):
     req = urllib.request.Request('https://api.anthropic.com/v1/messages', data=body, headers={
         'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json'})
     out = json.loads(urllib.request.urlopen(req, timeout=120).read())
+    import rashod_ua; rashod_ua.zapisat('ua-zagolovki', os.environ.get('PEREVOD_MODEL', 'claude-opus-5-6'), out)
     text = ''.join(b.get('text', '') for b in out.get('content', []))
     got = {}
     for line in text.splitlines():

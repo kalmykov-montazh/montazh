@@ -15,12 +15,13 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write   # 01.01.2027: пишет расход API
 
 concurrency: {group: perevod-ua, cancel-in-progress: false}
 
 env:
   KUDA: "Брокер/Посты/Новости UA"
+  UA_RASHOD: api_rashod_ua_posty.csv
 
 jobs:
   run:
@@ -28,6 +29,7 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with: {ref: "${{ github.ref_name }}"}
       - uses: ./.github/actions/rclone
         with:
           token: ${{ secrets.RCLONE_TOKEN }}
@@ -55,3 +57,11 @@ jobs:
           [ -d out ] && [ -n "$(ls -A out)" ] || { echo "новых переводов нет"; exit 0; }
           rclone copy out "montazh:$KUDA" --max-depth 1
           ls out
+      - name: Расход
+        if: always()
+        continue-on-error: true
+        run: |
+          git add robot/api_rashod_ua_posty.csv 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git config user.name "kalmykov-robot"; git config user.email "robot@kalmykovgroup.com"
+          git commit -qm "Переводы UA: расход [skip ci]" && bash tools/otpravit.sh

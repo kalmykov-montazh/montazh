@@ -11,7 +11,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: "${{ github.ref_name }}"}
-      - run: python3 tools/api_svodka.py
+      # 01.01.2027: расход ботов (Instagram, крипта, обменка) лежит на Диске, его туда кладёт crypto.yml из instagram-bot
+      - uses: ./.github/actions/rclone
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - run: rclone copy "montazh:api_rashod_bots" /tmp/api_rashod_bots --include "api_rashod_*.csv" || echo "::warning::расход ботов не скачался"
+      - run: python3 tools/api_svodka.py /tmp/api_rashod_bots
       - run: |
           git add robot/api_rashod_nedelya.md
           git diff --cached --quiet && exit 0

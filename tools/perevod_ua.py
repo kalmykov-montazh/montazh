@@ -19,6 +19,9 @@ import time
 import urllib.error
 import urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import rashod_ua
+
 MODEL = os.environ.get("PEREVOD_MODEL", "claude-opus-5-6")
 API = "https://api.anthropic.com/v1/messages"
 
@@ -57,6 +60,7 @@ def perevesti(tekst: str, kluch: str) -> str:
         try:
             with urllib.request.urlopen(req, timeout=300) as r:
                 otvet = json.load(r)
+            rashod_ua.zapisat("ua-posty", MODEL, otvet)
             chasti = [c.get("text", "") for c in otvet.get("content", []) if c.get("type") == "text"]
             isp = otvet.get("usage", {})
             print(f"  токены: вход {isp.get('input_tokens')}, выход {isp.get('output_tokens')}")
