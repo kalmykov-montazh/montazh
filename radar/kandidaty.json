@@ -1,15 +1,14 @@
 {
- "obnovleno": "2027-01-01T08:02Z",
+ "obnovleno": "2027-01-01T08:22Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: https://news.google.com/rss/search?q=site:efe.com+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "EFE: 0 подходящих из 0 свежих",
-  "RTVE: 2 подходящих из 28 свежих",
-  "El País: 0 подходящих из 2 свежих",
+  "EFE: 2 подходящих из 11 свежих",
+  "RTVE: 2 подходящих из 32 свежих",
+  "El País: 0 подходящих из 1 свежих",
   "El Mundo: 0 подходящих из 1 свежих",
-  "20minutos: 3 подходящих из 13 свежих",
+  "20minutos: 4 подходящих из 13 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
@@ -91,6 +90,26 @@
      "zagolovok": "Los 'riders' están llamados a la huelga este 1 de enero: por qué protestan, qué reclama el colectivo y cómo te afecta",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-riders-estan-llamados-huelga-este-viernes-1-enero-dia-ano-nuevo-por-que-protestan-que-reclama-colectivo-como-te-afecta_7079360_0.html",
      "vremya": "2027-01-01T07:20Z"
+    }
+   ]
+  },
+  {
+   "tema": "El petróleo venezolano en la era post-Maduro: cómo controla EEUU su producción y cuánto dinero deja al gobierno de Delcy Rodríguez",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2027-01-01T07:16Z",
+   "poslednee": "2027-01-01T07:16Z",
+   "ssylki": [
+    "https://www.20minutos.es/internacional/petroleo-venezolano-era-post-maduro-como-controla-eeuu-su-produccion-cuanto-dinero-deja-gobierno-delcy-rodriguez_7079076_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "El petróleo venezolano en la era post-Maduro: cómo controla EEUU su producción y cuánto dinero deja al gobierno de Delcy Rodríguez",
+     "ssylka": "https://www.20minutos.es/internacional/petroleo-venezolano-era-post-maduro-como-controla-eeuu-su-produccion-cuanto-dinero-deja-gobierno-delcy-rodriguez_7079076_0.html",
+     "vremya": "2027-01-01T07:16Z"
     }
    ]
   },
