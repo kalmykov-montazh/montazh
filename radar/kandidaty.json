@@ -1,13 +1,13 @@
 {
- "obnovleno": "2027-01-01T10:43Z",
+ "obnovleno": "2027-01-01T11:03Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 4 подходящих из 15 свежих",
-  "RTVE: 1 подходящих из 69 свежих",
+  "EFE: 2 подходящих из 11 свежих",
+  "RTVE: 1 подходящих из 47 свежих",
   "El País: 0 подходящих из 9 свежих",
-  "El Mundo: 4 подходящих из 7 свежих",
-  "20minutos: 0 подходящих из 12 свежих",
-  "Europa Press: 2 подходящих из 6 свежих",
+  "El Mundo: 3 подходящих из 6 свежих",
+  "20minutos: 1 подходящих из 17 свежих",
+  "Europa Press: 2 подходящих из 7 свежих",
   "Expansión: 2 подходящих из 3 свежих"
  ],
  "temy": [
@@ -62,6 +62,41 @@
    ]
   },
   {
+   "tema": "Los Presupuestos de 2023 se prorrogan hoy 'de facto' por cuarta vez a la espera de las cuentas del nuevo Gobierno",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "EFE"
+   ],
+   "pervoe": "2027-01-01T08:48Z",
+   "poslednee": "2027-01-01T10:51Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNF9wMl8tT3piXy15dWZSMVpXamVuODA4dzhZT0M3MzZCcHFaUXRHb2hYazlXS0g5Smdzdi1mVmQ4RTB6cDE4SGpqWEgzNmdTa0I4RkUtQ2RnbThPYTVpMDE4dEtwdmItSDVlVFdoOFF6RHdhdFc2ekFlR1E4UjZzMlFKWFFzVVlsaVpzb2NHWG9fUHVyWW5nV1JpN1VUbzdYTnFXWllSNXdjUkJ2MWJBZzZ2RmQ2ME9mQXc2b2t1ZUlfUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUZBNlg5elZudnhTcHJQOVhQeDVnUVQ3Q1N5dW9KQ29DSEVpdjhnMmxkVzRmSDJRRjh6TlNLR1haQmplejBtN1RJY2xzVXNua0piZFhWdERkRlkxTGs1QTJXRzdhdlBWRU9UTXZrMGlfajZNV2Vid1ptNU51WjlYczhrU2dmbEE?oc=5",
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-presupuestos-2023-se-prorrogan-este-viernes-facto-por-cuarta-vez-espera-las-cuentas-nuevo-gobierno_7079608_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Moreno apela a la concordia y promete exigir «lo justo para Andalucía» al nuevo Gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNF9wMl8tT3piXy15dWZSMVpXamVuODA4dzhZT0M3MzZCcHFaUXRHb2hYazlXS0g5Smdzdi1mVmQ4RTB6cDE4SGpqWEgzNmdTa0I4RkUtQ2RnbThPYTVpMDE4dEtwdmItSDVlVFdoOFF6RHdhdFc2ekFlR1E4UjZzMlFKWFFzVVlsaVpzb2NHWG9fUHVyWW5nV1JpN1VUbzdYTnFXWllSNXdjUkJ2MWJBZzZ2RmQ2ME9mQXc2b2t1ZUlfUQ?oc=5",
+     "vremya": "2027-01-01T08:48Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Los presupuestos de 2023 encadenan su cuarta prórroga a la espera del nuevo Gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUZBNlg5elZudnhTcHJQOVhQeDVnUVQ3Q1N5dW9KQ29DSEVpdjhnMmxkVzRmSDJRRjh6TlNLR1haQmplejBtN1RJY2xzVXNua0piZFhWdERkRlkxTGs1QTJXRzdhdlBWRU9UTXZrMGlfajZNV2Vid1ptNU51WjlYczhrU2dmbEE?oc=5",
+     "vremya": "2027-01-01T08:51Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Los Presupuestos de 2023 se prorrogan hoy 'de facto' por cuarta vez a la espera de las cuentas del nuevo Gobierno",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-presupuestos-2023-se-prorrogan-este-viernes-facto-por-cuarta-vez-espera-las-cuentas-nuevo-gobierno_7079608_0.html",
+     "vremya": "2027-01-01T10:51Z"
+    }
+   ]
+  },
+  {
    "tema": "Muere un hombre en un incendio en una vivienda en Peal de Becerro (Jaén)",
    "izdaniy": 2,
    "izdaniya": [
@@ -86,6 +121,26 @@
      "zagolovok": "Muere un hombre en un incendio en una vivienda en Peal de Becerro (Jaén)",
      "ssylka": "https://www.elmundo.es/andalucia/2027/01/01/6b376a7321efa068238b4571.html",
      "vremya": "2027-01-01T09:03Z"
+    }
+   ]
+  },
+  {
+   "tema": "La comunidad educativa pide para 2027 que el nuevo Gobierno recupere el diálogo y mejore la financiación",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2027-01-01T10:44Z",
+   "poslednee": "2027-01-01T10:44Z",
+   "ssylki": [
+    "https://www.europapress.es/sociedad/noticia-comunidad-educativa-pide-2027-nuevo-gobierno-recupere-dialogo-mejore-financiacion-20270101114452.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "La comunidad educativa pide para 2027 que el nuevo Gobierno recupere el diálogo y mejore la financiación",
+     "ssylka": "https://www.europapress.es/sociedad/noticia-comunidad-educativa-pide-2027-nuevo-gobierno-recupere-dialogo-mejore-financiacion-20270101114452.html",
+     "vremya": "2027-01-01T10:44Z"
     }
    ]
   },
@@ -226,33 +281,6 @@
      "zagolovok": "Los 'riders' vuelven a la huelga en Año Nuevo para reclamar condiciones laborales dignas - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWUMtRUtSNHJCaDZEd0FFMGs2Wi1HR3BCdk5vS3QyaldQZlJ6YkphdDFLYUtUZnFlWkU2aHdOWnExNjFzdGdzMng1X0pmaG5QRnBhM0RxMk9maXpDOTNhYXE1XzE3VTEwemF6WWxBMDJkX2V0NnhraDdrZXBXYnhfOV9rb3k5MURfVEFRa1dmM2JHQlJsOHBlTTB6cVlmbENpYUhVNk9TcS0?oc=5",
      "vremya": "2027-01-01T09:04Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los presupuestos de 2023 encadenan su cuarta prórroga a la espera del nuevo Gobierno - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2027-01-01T08:48Z",
-   "poslednee": "2027-01-01T08:51Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNF9wMl8tT3piXy15dWZSMVpXamVuODA4dzhZT0M3MzZCcHFaUXRHb2hYazlXS0g5Smdzdi1mVmQ4RTB6cDE4SGpqWEgzNmdTa0I4RkUtQ2RnbThPYTVpMDE4dEtwdmItSDVlVFdoOFF6RHdhdFc2ekFlR1E4UjZzMlFKWFFzVVlsaVpzb2NHWG9fUHVyWW5nV1JpN1VUbzdYTnFXWllSNXdjUkJ2MWJBZzZ2RmQ2ME9mQXc2b2t1ZUlfUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUZBNlg5elZudnhTcHJQOVhQeDVnUVQ3Q1N5dW9KQ29DSEVpdjhnMmxkVzRmSDJRRjh6TlNLR1haQmplejBtN1RJY2xzVXNua0piZFhWdERkRlkxTGs1QTJXRzdhdlBWRU9UTXZrMGlfajZNV2Vid1ptNU51WjlYczhrU2dmbEE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Moreno apela a la concordia y promete exigir «lo justo para Andalucía» al nuevo Gobierno - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNF9wMl8tT3piXy15dWZSMVpXamVuODA4dzhZT0M3MzZCcHFaUXRHb2hYazlXS0g5Smdzdi1mVmQ4RTB6cDE4SGpqWEgzNmdTa0I4RkUtQ2RnbThPYTVpMDE4dEtwdmItSDVlVFdoOFF6RHdhdFc2ekFlR1E4UjZzMlFKWFFzVVlsaVpzb2NHWG9fUHVyWW5nV1JpN1VUbzdYTnFXWllSNXdjUkJ2MWJBZzZ2RmQ2ME9mQXc2b2t1ZUlfUQ?oc=5",
-     "vremya": "2027-01-01T08:48Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "Los presupuestos de 2023 encadenan su cuarta prórroga a la espera del nuevo Gobierno - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUZBNlg5elZudnhTcHJQOVhQeDVnUVQ3Q1N5dW9KQ29DSEVpdjhnMmxkVzRmSDJRRjh6TlNLR1haQmplejBtN1RJY2xzVXNua0piZFhWdERkRlkxTGs1QTJXRzdhdlBWRU9UTXZrMGlfajZNV2Vid1ptNU51WjlYczhrU2dmbEE?oc=5",
-     "vremya": "2027-01-01T08:51Z"
     }
    ]
   },
