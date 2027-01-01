@@ -1,16 +1,63 @@
 {
- "obnovleno": "2027-01-01T07:21Z",
+ "obnovleno": "2027-01-01T07:41Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 12 свежих",
-  "RTVE: 0 подходящих из 20 свежих",
-  "El País: 0 подходящих из 2 свежих",
-  "El Mundo: 0 подходящих из 0 свежих",
-  "20minutos: 0 подходящих из 3 свежих",
+  "EFE: 2 подходящих из 13 свежих",
+  "RTVE: 2 подходящих из 28 свежих",
+  "El País: 0 подходящих из 1 свежих",
+  "El Mundo: 0 подходящих из 1 свежих",
+  "20minutos: 1 подходящих из 7 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Claves del salario mínimo en 2027: cuánto sube, quién no pagará IRPF y qué proponen PP y Vox - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2027-01-01T07:00Z",
+   "poslednee": "2027-01-01T07:23Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYkdydmRuUEtNb0lpeFp1MXRkazBndVhRaWFTbUxxVTViRzdwUW9lOHVsLTJtWmQ0R084Vi1mSkszdDNpd3o1ZGhDSUFER2MyUjlJSUJ0MjdncmFpcTJTR1B3ZTNHV0J1WWNQWnhGWHNVazREX1hnS0t3R0NwcGIxQ2Z2ZWc3bHh2MVZaLUJ0Yw?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR2M2VWp6SG03ei1Ia0R0eXVfdUVDMzJ1WkpvWVdPbEhDeUk3b3M2S3IxOFY3N3pXbWRnU1FEUTF6eHI0bXppNFJtNk5RdGJjQUVzQ1RxSzRvbG50NkhkMW9JVzNYckVIZUVRU1ZZVVVQYzJHb1RtRzJEX09XMFo1bjJBQTNkQWYtMktTSDZjb2o4V2Y4a0VGbFM0VEo5NXBLdFhJNDlydXJCOHRXUDBQMnhSaw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Qué sube y qué baja en 2027: de las pensiones y los salarios a las hipotecas y el transporte - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYkdydmRuUEtNb0lpeFp1MXRkazBndVhRaWFTbUxxVTViRzdwUW9lOHVsLTJtWmQ0R084Vi1mSkszdDNpd3o1ZGhDSUFER2MyUjlJSUJ0MjdncmFpcTJTR1B3ZTNHV0J1WWNQWnhGWHNVazREX1hnS0t3R0NwcGIxQ2Z2ZWc3bHh2MVZaLUJ0Yw?oc=5",
+     "vremya": "2027-01-01T07:00Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Claves del salario mínimo en 2027: cuánto sube, quién no pagará IRPF y qué proponen PP y Vox - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR2M2VWp6SG03ei1Ia0R0eXVfdUVDMzJ1WkpvWVdPbEhDeUk3b3M2S3IxOFY3N3pXbWRnU1FEUTF6eHI0bXppNFJtNk5RdGJjQUVzQ1RxSzRvbG50NkhkMW9JVzNYckVIZUVRU1ZZVVVQYzJHb1RtRzJEX09XMFo1bjJBQTNkQWYtMktTSDZjb2o4V2Y4a0VGbFM0VEo5NXBLdFhJNDlydXJCOHRXUDBQMnhSaw?oc=5",
+     "vremya": "2027-01-01T07:23Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los 'riders' están llamados a la huelga este 1 de enero: por qué protestan, qué reclama el colectivo y cómo te afecta",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2027-01-01T07:20Z",
+   "poslednee": "2027-01-01T07:20Z",
+   "ssylki": [
+    "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-riders-estan-llamados-huelga-este-viernes-1-enero-dia-ano-nuevo-por-que-protestan-que-reclama-colectivo-como-te-afecta_7079360_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Los 'riders' están llamados a la huelga este 1 de enero: por qué protestan, qué reclama el colectivo y cómo te afecta",
+     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-riders-estan-llamados-huelga-este-viernes-1-enero-dia-ano-nuevo-por-que-protestan-que-reclama-colectivo-como-te-afecta_7079360_0.html",
+     "vremya": "2027-01-01T07:20Z"
+    }
+   ]
+  },
   {
    "tema": "2027 arranca con lluvia, nieve y viento en el norte y poco nuboso en el resto de España - EFE - Agencia de noticias",
    "izdaniy": 1,
