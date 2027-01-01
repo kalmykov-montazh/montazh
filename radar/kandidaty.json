@@ -1,13 +1,13 @@
 {
- "obnovleno": "2027-01-01T16:27Z",
+ "obnovleno": "2027-01-01T16:47Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 7 свежих",
-  "RTVE: 0 подходящих из 20 свежих",
-  "El País: 0 подходящих из 1 свежих",
-  "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 1 подходящих из 8 свежих",
-  "Europa Press: 1 подходящих из 1 свежих",
+  "EFE: 0 подходящих из 8 свежих",
+  "RTVE: 0 подходящих из 22 свежих",
+  "El País: 0 подходящих из 3 свежих",
+  "El Mundo: 0 подходящих из 7 свежих",
+  "20minutos: 1 подходящих из 11 свежих",
+  "Europa Press: 1 подходящих из 3 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
@@ -252,26 +252,6 @@
      "zagolovok": "Los Presupuestos de 2023 se prorrogan hoy 'de facto' por cuarta vez a la espera de las cuentas del nuevo Gobierno",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-presupuestos-2023-se-prorrogan-este-viernes-facto-por-cuarta-vez-espera-las-cuentas-nuevo-gobierno_7079608_0.html",
      "vremya": "2027-01-01T10:51Z"
-    }
-   ]
-  },
-  {
-   "tema": "La comunidad educativa pide para 2027 que el nuevo Gobierno recupere el diálogo y mejore la financiación",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2027-01-01T10:44Z",
-   "poslednee": "2027-01-01T10:44Z",
-   "ssylki": [
-    "https://www.europapress.es/sociedad/noticia-comunidad-educativa-pide-2027-nuevo-gobierno-recupere-dialogo-mejore-financiacion-20270101114452.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "La comunidad educativa pide para 2027 que el nuevo Gobierno recupere el diálogo y mejore la financiación",
-     "ssylka": "https://www.europapress.es/sociedad/noticia-comunidad-educativa-pide-2027-nuevo-gobierno-recupere-dialogo-mejore-financiacion-20270101114452.html",
-     "vremya": "2027-01-01T10:44Z"
     }
    ]
   }
