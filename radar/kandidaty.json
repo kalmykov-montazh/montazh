@@ -1,16 +1,36 @@
 {
- "obnovleno": "2027-01-01T07:01Z",
+ "obnovleno": "2027-01-01T07:21Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 8 свежих",
-  "RTVE: 0 подходящих из 29 свежих",
-  "El País: 0 подходящих из 4 свежих",
+  "EFE: 2 подходящих из 12 свежих",
+  "RTVE: 0 подходящих из 22 свежих",
+  "El País: 0 подходящих из 2 свежих",
   "El Mundo: 0 подходящих из 0 свежих",
-  "20minutos: 0 подходящих из 2 свежих",
+  "20minutos: 0 подходящих из 3 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "2027 arranca con lluvia, nieve y viento en el norte y poco nuboso en el resto de España - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2027-01-01T07:12Z",
+   "poslednee": "2027-01-01T07:12Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE50bmJ1RVU0dkxobkxxcFBTVkZUZUhTR3BmMFpJQWhyWmhxNXl4TGdMMDR2Rm5fV2JIQWR1S0VjbVhaTWpscVRmbUJlV2NscHQxc2Y4azZORjByeDMzeHJZOGxMUjNLa2RHRFNqSVZOcjd6VFdhamxOdWpR?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "2027 arranca con lluvia, nieve y viento en el norte y poco nuboso en el resto de España - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50bmJ1RVU0dkxobkxxcFBTVkZUZUhTR3BmMFpJQWhyWmhxNXl4TGdMMDR2Rm5fV2JIQWR1S0VjbVhaTWpscVRmbUJlV2NscHQxc2Y4azZORjByeDMzeHJZOGxMUjNLa2RHRFNqSVZOcjd6VFdhamxOdWpR?oc=5",
+     "vremya": "2027-01-01T07:12Z"
+    }
+   ]
+  },
   {
    "tema": "Una luminosa Cristina Pedroche, sin miedo a un apagón, compite con el glamur de Silvia Abril - EFE - Agencia de noticias",
    "izdaniy": 1,
