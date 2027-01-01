@@ -10,7 +10,7 @@ alt_es: cuanto-cuesta-estudiar-espanol-en-valencia-9-meses
 ---
 Nine months of Spanish in Valencia cost one person roughly **€11,600 to €13,900**. That covers a 20-hour-a-week course, a room in a shared flat, bills, food, transport and a phone. Flights, health insurance and visa fees come on top, because they depend on where you are from.
 
-Below is the full breakdown, so you can swap in your own numbers before you commit.
+You can work out your own stay and send a request on our [year in Spain](/en/year-in-spain/?src=st) page. Below is the full breakdown, so you can swap in your own numbers before you commit.
 
 > Prices were collected in December 2026. Schools update their rates once a year, so ask the school adviser for the exact figure for your dates
 
@@ -37,7 +37,7 @@ If you already live in Spain and do not need a visa, you can skip the full-time 
 HousingAnywhere put the average furnished room in Valencia at **€425 a month** in the second quarter of 2026. Local outlet Official Press quotes €400–500 plus about €50 for bills. Rooms near the centre and the universities sit at the top of that range.
 
 - **Room in a shared flat**: €400–500 a month, bills usually extra
-- **Student residence**: €600–700 a month, often with cleaning, laundry and meals
+- **Student residence**: about €850–1,150 a month with meals, cleaning and bills, less without meals
 - **Host family**: handy for the first weeks. The school arranges it, and you speak Spanish at home from day one
 
 Do not pay for a year-long flat from photos. Book [somewhere for the first two or three weeks](/go/oteli?src=siteen), then view rooms in person. Our [guide to comparing flats](/en/guides/apartment-hunting-in-spain-how-to-compare-flats) covers what to check before paying.

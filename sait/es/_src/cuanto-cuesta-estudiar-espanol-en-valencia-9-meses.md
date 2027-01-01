@@ -10,7 +10,7 @@ alt_en: cost-of-studying-spanish-in-valencia-9-months
 ---
 Estudiar español nueve meses en Valencia le cuesta a una persona entre **11.600 y 13.900 €**, más o menos. Ahí entran un curso de 20 horas semanales, una habitación en piso compartido, los suministros, la comida, el transporte y el móvil. El vuelo, el seguro médico y los trámites del visado van aparte, porque dependen de tu país.
 
-Aquí tienes el cálculo por partes, para que pongas tus propias cifras antes de decidir.
+Puedes calcular tu estancia y enviar la solicitud en la página [un año en España](/es/un-ano-en-espana/?src=st). Aquí tienes el cálculo por partes, para que pongas tus propias cifras antes de decidir.
 
 > Precios recogidos en diciembre de 2026. Las escuelas cambian tarifas una vez al año, así que pide a su asesor el importe exacto para tus fechas
 
@@ -37,7 +37,7 @@ Si ya vives en España y no necesitas visado, puedes elegir clases de tarde o de
 Según HousingAnywhere, una habitación amueblada en Valencia costaba de media **425 € al mes** en el segundo trimestre de 2026. Official Press habla de 400 a 500 € y unos 50 € más de gastos. Cerca del centro y de las universidades se paga la parte alta.
 
 - **Habitación en piso compartido**: 400–500 € al mes, con los gastos casi siempre aparte
-- **Residencia de estudiantes**: 600–700 € al mes, a menudo con limpieza, lavandería y comedor
+- **Residencia de estudiantes**: unos 850–1.150 € al mes con comidas, limpieza y gastos incluidos, menos sin comidas
 - **Familia española**: práctica para las primeras semanas. La busca la escuela y hablas español en casa desde el primer día
 
 No pagues un piso para todo el año viendo solo fotos. Reserva [alojamiento para las dos o tres primeras semanas](/go/oteli?src=sitees) y visita las habitaciones en persona. Qué mirar antes de pagar está en la [guía para comparar pisos](/es/guias/buscar-piso-de-alquiler-en-espana-como-comparar).

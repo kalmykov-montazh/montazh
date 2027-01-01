@@ -116,6 +116,8 @@ POISK = {
 }
 
 
+GOD = {'en': ('/en/year-in-spain/', 'What a year of study costs →'), 'es': ('/es/un-ano-en-espana/', 'Cuánto cuesta un año →')}   # 01.01.2027: страница «Год в Испании» (tools/god_build.py)
+
 def img(n, w, h, alt='', lazy=True): return f'<img src="/img/g/{n}.webp" alt="{esc(alt)}" width="{w}" height="{h}"' + (' loading="lazy"' if lazy else '') + '>'
 def pano(n, alt, lazy=True, c=''): return f'<picture><source media="(max-width:700px)" srcset="/img/g/{n}-t.webp"><img src="/img/g/{n}.webp" alt="{esc(alt)}" width="2400" height="773"' + (' loading="lazy"' if lazy else ' fetchpriority="high"') + (f' class="{c}"' if c else '') + '></picture>'
 def card(ph, k, t, p, cta, href, dk, c=''): return f'<a class="c{" " + c if c else ""}" href="{href}" data-k="{dk}">{img(ph, 800, 543)}<span class="cx">{f"<i>{k}</i>" if k else ""}<b>{t}</b><small>{p}</small><em>{cta}</em></span></a>'
@@ -225,7 +227,7 @@ def page(lang, items, ib):
            f'<div id="s2" hidden><div class="vf"><label>{x["fn"]}<input type="text" id="vfNm" autocomplete="name" placeholder="{x["fnp"]}"></label><label>{x["ft"]}<input type="tel" id="vfTl" autocomplete="tel" placeholder="+34 600 000 000"></label><label>{x["fh"]}<select id="vfHow"><option>WhatsApp</option><option>Telegram</option></select></label><button class="go" type="submit" id="vfGo">{x["send"]}</button><label class="vtg" id="vfTgW" hidden>{x["fg"]}<input type="text" id="vfTg" placeholder="{x["fgp"]}"></label></div>'
            f'<input type="text" id="vfWs" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true"><div class="vo"><div><label class="ok"><input type="checkbox" id="vfOk"> {x["ok"]}</label><p class="vf-er" id="vfEr" role="alert"></p></div><button class="bk0" type="button" id="bk">{x["back"]}</button></div></div></form><p class="vdn" id="vfDn" role="status">{x["done"]}</p></section>')
     S = x['sch']
-    sch = f'<section id="shkoly" class="sea"><div class="h"><h2 id="h-shk">{S[0]}</h2><a href="{S[2]}?src=main">{S[1]}</a></div><div class="g3">' + ''.join(card(p, k, t, d, S[3], f'{S[2]}{u}/?src=main', 'gl-shkoly') for p, k, t, d, u in S[4]) + '</div></section>'
+    sch = f'<section id="shkoly" class="sea"><div class="h"><h2 id="h-shk">{S[0]}</h2><span class="h2l"><a href="{GOD[lang][0]}?src=main" data-k="gl-shkoly">{GOD[lang][1]}</a><a href="{S[2]}?src=main">{S[1]}</a></span></div><div class="g3">' + ''.join(card(p, k, t, d, S[3], f'{S[2]}{u}/?src=main', 'gl-shkoly') for p, k, t, d, u in S[4]) + '</div></section>'
     b = x['bb']
     den = (f'<section id="dengi"><div class="h"><h2>{x["den"]}</h2></div><div class="mny">' + card('ipoteka', *x['mo'], 'gl-ipoteka', 'btn') + card('vrach', *x['ins'], 'gl-strah', 'btn')
            + f'<div class="bb">{img("bank", 800, 543)}<div class="cx"><b id="h-bonus">{b[0]}</b><p class="bn">{b[1]}<small>{b[2]}</small></p><small>{b[3]}</small><button type="button" id="cc" data-k="gl-bbva">{b[4]} <b id="bbvacode">14C70020F574B9</b><span>{b[5]}</span></button></div></div></div></section>')

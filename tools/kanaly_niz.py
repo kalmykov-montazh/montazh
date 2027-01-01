@@ -9,7 +9,7 @@ SITE = Path(__file__).resolve().parent.parent / 'sait'
 N, E = 'novosti', 'ekonomika'
 STR = {'poezdki': N, 'yuristy': N, 'specialisty': N, 'otel': E, 'pokupki': E, 'yuristy/zayavka': N, 'ipoteka': E, 'strahovka': N, 'perevod-deneg': E,
        'rastamozhka': N, 'avtotur': E, 'perevodchik': N, 'diplom': N, 'oae': E, 'zhile': E, 'upravlenie': E, 'kondicionery': E, 'mebel': E,
-       'shkoly': N, 'shkoly/aip': N, 'shkoly/euroace': N, 'shkoly/espanole': N}
+       'shkoly': N, 'shkoly/aip': N, 'shkoly/euroace': N, 'shkoly/espanole': N, 'god-v-ispanii': N}
 T = {'ru': {N: ('Новости и законы Испании', 'Пишу в Telegram, что меняется, кого это касается и с какой даты'),
             E: ('Цены и деньги в Испании', 'Пишу в Telegram, сколько всё стоит на самом деле и что дорожает'),
             'z': {N: 'Пока ждёте ответа, загляните в мой Telegram-канал. Там я пишу, что меняется в законах Испании и с какой даты',

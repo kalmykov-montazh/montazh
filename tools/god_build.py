@@ -84,7 +84,7 @@ T = {
       ('What happens after a year?', 'A language course can be extended once. A common next step is a Spanish university, where the rules are softer'),
       ('How much do you charge?', 'Nothing. The course costs the same as booking with the school directly')]),
   uh='A tricky case?', ut='You were refused before, you are over 35 or you need help with the paperwork. Ask a lawyer first, the first consultation is free', ub='Ask a lawyer',
-  more=[('/en/insurance/?src=god', 'Insurance for the visa'), ('https://hotels.kalmykovgroup.com/flights?language=en&currency=EUR', 'Flights to Valencia'), ('https://hotels.kalmykovgroup.com/?language=en&currency=EUR', 'Somewhere to stay at first'), ('/en/schools/?src=god', 'All schools and summer camp')],
+  more=[('/en/insurance/?src=god', 'Insurance for the visa'), ('https://hotels.kalmykovgroup.com/flights?language=en&currency=EUR', 'Flights to Valencia'), ('/go/oteli?src=siteen', 'Somewhere to stay at first'), ('/en/schools/?src=god', 'All schools and summer camp')],
   rek='Advertising. The schools and lawyers on this page are my partners'),
 'es': dict(
   title='Un año de español en España: cuánto cuesta y cómo ir | Kalmykov Group',
@@ -108,7 +108,7 @@ T = {
       ('¿Qué pasa después de un año?', 'El curso de idiomas se puede prorrogar una vez. Un paso habitual es entrar en la universidad, donde las reglas son más flexibles'),
       ('¿Cuánto cobráis?', 'Nada. El curso cuesta lo mismo que directamente en la escuela')]),
   uh='¿Un caso complicado?', ut='Te denegaron un visado, tienes más de 35 años o necesitas ayuda con los papeles. Pregunta primero a un abogado, la primera consulta es gratis', ub='Preguntar a un abogado',
-  more=[('/es/seguros/?src=god', 'Seguro para el visado'), ('https://hotels.kalmykovgroup.com/flights?language=es&currency=EUR', 'Vuelos a Valencia'), ('https://hotels.kalmykovgroup.com/?language=es&currency=EUR', 'Alojamiento para las primeras semanas'), ('/es/escuelas/?src=god', 'Todas las escuelas y campamento')],
+  more=[('/es/seguros/?src=god', 'Seguro para el visado'), ('https://hotels.kalmykovgroup.com/flights?language=es&currency=EUR', 'Vuelos a Valencia'), ('/go/oteli?src=sitees', 'Alojamiento para las primeras semanas'), ('/es/escuelas/?src=god', 'Todas las escuelas y campamento')],
   rek='Publicidad. Las escuelas y los abogados de esta página son mis socios'),
 }
 

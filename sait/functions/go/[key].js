@@ -195,6 +195,7 @@ const SERVICES = {
   aip: 'https://kalmykovgroup.com/shkoly/aip/',
   euroace: 'https://kalmykovgroup.com/shkoly/euroace/',
   shkoly: 'https://kalmykovgroup.com/shkoly/',
+  god: 'https://kalmykovgroup.com/god-v-ispanii/', // 01.01.2027: «Год в Испании», расчёт и заявка в школу
   cheklist: 'https://t.me/kalmykov_spain_bot?start=chek_kanal',
   // 04.12.2026: вебинар ProSpain 15.12.2026 (налоги и ВНЖ), реферальная ссылка Евгения
   vebinar: 'https://prospainconsult.com/tax?utm_source=kalmykov-realty&utm_term=webinar_15.12.2026_tax',
@@ -233,6 +234,7 @@ function pageLang(request, src) {
 const PAGE_LANG = {
   '/yuristy/': { uk: '/yuristy/ua', en: '/en/lawyers/', es: '/es/abogados/' }, '/ipoteka/': { uk: '/ipoteka/ua', en: '/en/mortgage/', es: '/es/hipoteca/' },
   '/strahovka/': { uk: '/strahovka/ua', en: '/en/insurance/', es: '/es/seguros/' }, '/poezdki/': { uk: '/poezdki/ua', en: '/en/travel/', es: '/es/viajes/' },
+  '/god-v-ispanii/': { uk: '/god-v-ispanii/ua', en: '/en/year-in-spain/', es: '/es/un-ano-en-espana/' },
   '/shkoly/': { uk: '/shkoly/ua', en: '/en/schools/', es: '/es/escuelas/' },
   '/shkoly/espanole/': { uk: '/shkoly/espanole/ua', en: '/en/schools/espanole/', es: '/es/escuelas/espanole/' },
   '/shkoly/aip/': { uk: '/shkoly/aip/ua', en: '/en/schools/aip/', es: '/es/escuelas/aip/' },

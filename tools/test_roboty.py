@@ -380,6 +380,11 @@ for _p in ('shkoly/{}index.html', 'shkoly/{}ua.html', 'en/schools/{}index.html',
         for _x in _w:
             if _x not in _h: bad.append(f'школы {_p.format(_s)}: пропало {_x}')
         if 'class="kg-top"' in _h: bad.append(f'школы {_p.format(_s)}: вторая шапка старого вида')
+# 01.01.2027: «Год в Испании» (tools/god_build.py): расчёт, заявка в тот же сервер школ, 4 языка
+for _p in ('god-v-ispanii/index.html', 'god-v-ispanii/ua.html', 'en/year-in-spain/index.html', 'es/un-ano-en-espana/index.html'):
+    _h = (ROOT / 'sait' / _p).read_text('utf-8')
+    for _x in ('/zayavki.css', 'G-6XKHV3W9L5', 'cloudflareinsights', '/vis.js', 'hreflang="uk"', 'hreflang="es"', '/p/shkola-zayavka', 'id="nm"', 'id="ml"', 'id="tl"', 'id="how"', 'id="ok"'):
+        if _x not in _h: bad.append(f'год в Испании {_p}: пропало {_x}')
 # 29.12.2026: страницы заявок в новом виде (tools/zayavki_vid.py): форма, адрес приёма, язык, счётчики
 sys.path.insert(0, str(ROOT / 'tools')); import zayavki_vid as _z
 for _p in _z.P:
