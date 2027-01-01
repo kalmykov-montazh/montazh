@@ -1,18 +1,18 @@
 {
- "obnovleno": "2027-01-01T16:47Z",
+ "obnovleno": "2027-01-01T17:07Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 8 свежих",
-  "RTVE: 0 подходящих из 22 свежих",
-  "El País: 0 подходящих из 3 свежих",
-  "El Mundo: 0 подходящих из 7 свежих",
-  "20minutos: 1 подходящих из 11 свежих",
+  "EFE: 1 подходящих из 8 свежих",
+  "RTVE: 0 подходящих из 25 свежих",
+  "El País: 1 подходящих из 4 свежих",
+  "El Mundo: 0 подходящих из 6 свежих",
+  "20minutos: 3 подходящих из 16 свежих",
   "Europa Press: 1 подходящих из 3 свежих",
   "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
   {
-   "tema": "La cuenta atrás del Congreso para investir a Feijóo: constitución de los grupos el 4 de enero, consultas de candidato el 7 y voto el 13",
+   "tema": "El Congreso prepara la cuenta atrás de la investidura de Feijóo, que encara su ronda de contactos con críticas del PSOE y el 'desaire' de los nacionalistas",
    "izdaniy": 2,
    "izdaniya": [
     "20minutos",
@@ -22,6 +22,7 @@
    "poslednee": "2027-01-01T15:09Z",
    "ssylki": [
     "https://www.europapress.es/nacional/noticia-congreso-prepara-investidura-constitucion-grupos-distribucion-escanos-hemiciclo-20270101122950.html",
+    "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html",
     "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html"
    ],
    "zametki": [
@@ -34,6 +35,12 @@
     {
      "izd": "20minutos",
      "zagolovok": "La cuenta atrás del Congreso para investir a Feijóo: constitución de los grupos el 4 de enero, consultas de candidato el 7 y voto el 13",
+     "ssylka": "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html",
+     "vremya": "2027-01-01T15:09Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El Congreso prepara la cuenta atrás de la investidura de Feijóo, que encara su ronda de contactos con críticas del PSOE y el 'desaire' de los nacionalistas",
      "ssylka": "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html",
      "vremya": "2027-01-01T15:09Z"
     }
@@ -92,6 +99,66 @@
      "zagolovok": "Casa 47 sólo ha cerrado en 2026 contratos de alquiler asequible para 125 viviendas de las casi 1.600 que ha ofertado en un año",
      "ssylka": "https://www.20minutos.es/nacional/casa-47-solo-ha-cerrado-2026-contratos-alquiler-asequible-para-125-viviendas-las-casi-1-600-que-ha-ofertado-un-ano_7079632_0.html",
      "vremya": "2027-01-01T12:24Z"
+    }
+   ]
+  },
+  {
+   "tema": "Perú cierra el 2026 con una inflación de 7,10 %, la más alta desde 2022 - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2027-01-01T16:59Z",
+   "poslednee": "2027-01-01T16:59Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFVGZ0ellxdUJzTEtZNUJDcmF2VERBaWZIa1ZnMGtIbUw5bWdtYVRNanFDUmZSWjQ0WHhCZlg4YWYxUnVpUjJld0pBNFNJLXhzWjZPWHhMM2lFaXFTamRPLWRHblNZTkRxRUI1T0JOa3Q?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Perú cierra el 2026 con una inflación de 7,10 %, la más alta desde 2022 - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFVGZ0ellxdUJzTEtZNUJDcmF2VERBaWZIa1ZnMGtIbUw5bWdtYVRNanFDUmZSWjQ0WHhCZlg4YWYxUnVpUjJld0pBNFNJLXhzWjZPWHhMM2lFaXFTamRPLWRHblNZTkRxRUI1T0JOa3Q?oc=5",
+     "vremya": "2027-01-01T16:59Z"
+    }
+   ]
+  },
+  {
+   "tema": "Un aparatoso incendio en un rascacielos de Benidorm daña dos viviendas en un piso 17 antes de ser extinguido sin daños personales",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2027-01-01T16:47Z",
+   "poslednee": "2027-01-01T16:47Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/un-aparatoso-incendio-un-rascacielos-benidorm-dana-dos-viviendas-un-piso-17-antes-ser-extinguido-sin-danos-personales_7079669_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Un aparatoso incendio en un rascacielos de Benidorm daña dos viviendas en un piso 17 antes de ser extinguido sin daños personales",
+     "ssylka": "https://www.20minutos.es/nacional/un-aparatoso-incendio-un-rascacielos-benidorm-dana-dos-viviendas-un-piso-17-antes-ser-extinguido-sin-danos-personales_7079669_0.html",
+     "vremya": "2027-01-01T16:47Z"
+    }
+   ]
+  },
+  {
+   "tema": "Valencia suspende actividades navideñas y cierra parques ante la alerta naranja por viento",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2027-01-01T16:25Z",
+   "poslednee": "2027-01-01T16:25Z",
+   "ssylki": [
+    "https://elpais.com/espana/comunidad-valenciana/2027-01-01/valencia-suspende-actividades-navidenas-y-cierra-parques-ante-la-alerta-naranja-por-viento.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Valencia suspende actividades navideñas y cierra parques ante la alerta naranja por viento",
+     "ssylka": "https://elpais.com/espana/comunidad-valenciana/2027-01-01/valencia-suspende-actividades-navidenas-y-cierra-parques-ante-la-alerta-naranja-por-viento.html",
+     "vremya": "2027-01-01T16:25Z"
     }
    ]
   },
@@ -232,26 +299,6 @@
      "zagolovok": "ACNUR alerta de 4.400 migrantes muertos o desaparecidos en el mar en 2026 pese al descenso de llegadas",
      "ssylka": "https://www.europapress.es/internacional/noticia-acnur-alerta-4400-migrantes-muertos-desaparecidos-mar-2026-pese-descenso-llegadas-20270101121908.html",
      "vremya": "2027-01-01T11:19Z"
-    }
-   ]
-  },
-  {
-   "tema": "Los Presupuestos de 2023 se prorrogan hoy 'de facto' por cuarta vez a la espera de las cuentas del nuevo Gobierno",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2027-01-01T10:51Z",
-   "poslednee": "2027-01-01T10:51Z",
-   "ssylki": [
-    "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-presupuestos-2023-se-prorrogan-este-viernes-facto-por-cuarta-vez-espera-las-cuentas-nuevo-gobierno_7079608_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Los Presupuestos de 2023 se prorrogan hoy 'de facto' por cuarta vez a la espera de las cuentas del nuevo Gobierno",
-     "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-presupuestos-2023-se-prorrogan-este-viernes-facto-por-cuarta-vez-espera-las-cuentas-nuevo-gobierno_7079608_0.html",
-     "vremya": "2027-01-01T10:51Z"
     }
    ]
   }
