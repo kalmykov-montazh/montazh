@@ -1,7 +1,7 @@
 title: Precios en Valencia 2027: alquiler, comida, luz y transporte
-description: Cuánto cuesta vivir en Valencia ahora: alquiler por distritos, comida en Mercadona, luz y transporte. Actualizado cada mes, última revisión el 26 de diciembre de 2026
+description: Cuánto cuesta vivir en Valencia ahora: alquiler por distritos, comida en Mercadona, luz y transporte. Actualizado cada mes, última revisión el 1 de enero de 2027
 date: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 tema: Vivir en Valencia
 kind: guide
 cta: hotels, car
@@ -56,21 +56,23 @@ Además del primer mes se paga la fianza y a veces una garantía extra. El cálc
 
 ## Comida en Mercadona
 
-| Producto | diciembre de 2026 |
-| Leche, 1 l | 0,83 € |
-| Huevos L, 12 unidades | 3,05 € |
-| Barra de pan, 250 g | 0,50 € |
-| Aceite de oliva virgen extra, 1 l | 4,00 € |
-| Arroz, 1 kg | 1,15 € |
-| Pechuga de pollo, 1 kg | 7,70 € |
-| Patatas, 1 kg | 1,40 € |
-| Tomates, 1 kg | 2,00 € |
-| Bananas, 1 kg | 1,55 € |
-| Café molido, 250 g | 2,50 € |
-| Agua, 6 l | 1,30 € |
-| **Cesta completa** | **25,98 €** |
+| Producto | diciembre de 2026 | enero de 2027 |
+| Leche, 1 l | 0,83 € | 0,83 € |
+| Huevos L, 12 unidades | 3,05 € | 3,05 € |
+| Barra de pan, 250 g | 0,50 € | 0,50 € |
+| Aceite de oliva virgen extra, 1 l | 4,00 € | 4,00 € |
+| Arroz, 1 kg | 1,15 € | 1,15 € |
+| Pechuga de pollo, 1 kg | 7,70 € | 7,70 € |
+| Patatas, 1 kg | 1,40 € | 1,40 € |
+| Tomates, 1 kg | 2,00 € | 2,00 € |
+| Bananas, 1 kg | 1,55 € | 1,55 € |
+| Café molido, 250 g | 2,50 € | 2,50 € |
+| Agua, 6 l | 1,30 € | 1,30 € |
+| **Cesta completa** | **25,98 €** | **25,98 €** |
 
 Son precios de la tienda online de Mercadona para Valencia, con la marca Hacendado cuando existe. En la tienda física puede haber pequeñas diferencias.
+
+Ningún precio cambió en un mes
 
 ### Pescadería, noviembre de 2026
 
@@ -89,7 +91,7 @@ Son precios que fotografiamos en una Mercadona de Valencia. El salmón entero cu
 | Mes | Por kWh sin impuestos |
 | octubre de 2026 | 0,199 € |
 | noviembre de 2026 | 0,211 € |
-| diciembre de 2026 | 0,221 € |
+| diciembre de 2026 | 0,213 € |
 
 Es la tarifa regulada PVPC, media de todas las horas. El mes en curso cuenta los días transcurridos. La factura tipo de noviembre de 2026 fue de 98,99 € según la OCU, la más alta desde septiembre de 2022.
 
@@ -100,7 +102,7 @@ Es la tarifa regulada PVPC, media de todas las horas. El mes en curso cuenta los
 | SUMA mensual, una zona | 21,00 € |
 | Menú del día, media de la Comunitat | 15,20 € |
 
-El transporte incluye el descuento vigente hasta el 31 de diciembre de 2026. Sin él, SUMA 10 cuesta 9 € y el mensual 35 €. Está previsto mantener los descuentos en 2027 y revisaremos el precio en enero.
+
 
 ## Preguntas frecuentes
 
@@ -114,6 +116,6 @@ Según Idealista, el más barato es Patraix, con 13,8 € por m², y el más car
 
 ### ¿Cada cuánto se actualiza esta página?
 
-Una vez al mes, en los primeros días. La última revisión fue el 26 de diciembre de 2026.
+Una vez al mes, en los primeros días. La última revisión fue el 1 de enero de 2027.
 
 Puedes usar estos datos en tu web o en un artículo con un enlace a esta página

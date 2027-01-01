@@ -1,7 +1,7 @@
 title: Cost of living in Valencia 2027: rent, food, electricity and transport prices
-description: What life in Valencia costs right now: rent by district, Mercadona food prices, electricity and transport. Updated every month, last checked 26 December 2026
+description: What life in Valencia costs right now: rent by district, Mercadona food prices, electricity and transport. Updated every month, last checked 1 January 2027
 date: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 tema: Living in Valencia
 kind: guide
 cta: hotels, car
@@ -56,21 +56,23 @@ On top of the first month you pay a deposit and sometimes an extra guarantee. Th
 
 ## Food at Mercadona
 
-| Product | December 2026 |
-| Milk, 1 litre | €0.83 |
-| Eggs, size L, 12 | €3.05 |
-| Baguette, 250 g | €0.50 |
-| Extra virgin olive oil, 1 litre | €4.00 |
-| Rice, 1 kg | €1.15 |
-| Chicken breast, 1 kg | €7.70 |
-| Potatoes, 1 kg | €1.40 |
-| Tomatoes, 1 kg | €2.00 |
-| Bananas, 1 kg | €1.55 |
-| Ground coffee, 250 g | €2.50 |
-| Water, 6 litres | €1.30 |
-| **Whole basket** | **€25.98** |
+| Product | December 2026 | January 2027 |
+| Milk, 1 litre | €0.83 | €0.83 |
+| Eggs, size L, 12 | €3.05 | €3.05 |
+| Baguette, 250 g | €0.50 | €0.50 |
+| Extra virgin olive oil, 1 litre | €4.00 | €4.00 |
+| Rice, 1 kg | €1.15 | €1.15 |
+| Chicken breast, 1 kg | €7.70 | €7.70 |
+| Potatoes, 1 kg | €1.40 | €1.40 |
+| Tomatoes, 1 kg | €2.00 | €2.00 |
+| Bananas, 1 kg | €1.55 | €1.55 |
+| Ground coffee, 250 g | €2.50 | €2.50 |
+| Water, 6 litres | €1.30 | €1.30 |
+| **Whole basket** | **€25.98** | **€25.98** |
 
 Prices come from the Mercadona online shop for Valencia, using its own Hacendado brand where there is one. Shelf prices can be slightly different.
+
+No price changed over the month
 
 ### Fish counter, November 2026
 
@@ -89,7 +91,7 @@ We photographed these price tags in a Mercadona in Valencia. Whole salmon costs 
 | Month | Per kWh before tax |
 | October 2026 | €0.199 |
 | November 2026 | €0.211 |
-| December 2026 | €0.221 |
+| December 2026 | €0.213 |
 
 This is the regulated PVPC tariff, averaged over all hours. The current month covers the days so far. A typical bill for November 2026 came to €98.99 according to OCU, the highest since September 2022.
 
@@ -100,7 +102,7 @@ This is the regulated PVPC tariff, averaged over all hours. The current month co
 | SUMA monthly, one zone | €21.00 |
 | Menú del día, regional average | €15.20 |
 
-Transport prices include the discount valid until 31 December 2026. Without it SUMA 10 costs €9 and the monthly pass €35. The discounts are due to continue in 2027, and we will check the price in January.
+
 
 ## Frequently asked questions
 
@@ -114,6 +116,6 @@ According to Idealista, Patraix is the cheapest at €13.8 per m² and the old t
 
 ### How often is this page updated?
 
-Once a month, in the first few days. The last check was on 26 December 2026.
+Once a month, in the first few days. The last check was on 1 January 2027.
 
 You are welcome to use these figures on your site or in an article with a link to this page
