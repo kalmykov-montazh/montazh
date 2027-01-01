@@ -1,16 +1,80 @@
 {
- "obnovleno": "2027-01-01T15:26Z",
+ "obnovleno": "2027-01-01T15:46Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 12 свежих",
-  "RTVE: 0 подходящих из 27 свежих",
-  "El País: 0 подходящих из 4 свежих",
-  "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 1 подходящих из 5 свежих",
-  "Europa Press: 0 подходящих из 0 свежих",
+  "EFE: 0 подходящих из 8 свежих",
+  "RTVE: 0 подходящих из 17 свежих",
+  "El País: 0 подходящих из 3 свежих",
+  "El Mundo: 0 подходящих из 1 свежих",
+  "20minutos: 2 подходящих из 5 свежих",
+  "Europa Press: 1 подходящих из 1 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "La borrasca Eric pone en aviso a casi toda España por viento, oleaje, lluvia y nieve",
+   "izdaniy": 3,
+   "izdaniya": [
+    "EFE",
+    "El Mundo",
+    "Europa Press"
+   ],
+   "pervoe": "2027-01-01T10:15Z",
+   "poslednee": "2027-01-01T15:29Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/2027/01/01/6b375b06e4d4d859588b4581.html",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWJndExuNlBtSkQ5OE5oSnpiVHFhLVVXSXlHa1BkSlhrdlVCZUR5MzlZa0FiVm1GLWhWOU1NUnFzQkdPMjhSSzhDdUY4NGdfaF9fdFUzZ25fNnVIazlXcGhQWS1xa2tFZ0JUclNXNWoycHhaMFdHN05PRENMdmVjUUpNeDFYVzdlbFE?oc=5",
+    "https://www.europapress.es/sociedad/noticia-borrasca-eric-pone-aviso-casi-toda-espana-viento-oleaje-lluvia-nieve-20270101162948.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El 2027 arranca con diez CCAA en aviso por olas, nieve y viento, con nivel naranja en el Cantábrico y Galicia",
+     "ssylka": "https://www.elmundo.es/espana/2027/01/01/6b375b06e4d4d859588b4581.html",
+     "vremya": "2027-01-01T10:15Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La Aemet activa avisos por viento, nieve y lluvia en 11 comunidades, 4 en naranja por oleaje - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWJndExuNlBtSkQ5OE5oSnpiVHFhLVVXSXlHa1BkSlhrdlVCZUR5MzlZa0FiVm1GLWhWOU1NUnFzQkdPMjhSSzhDdUY4NGdfaF9fdFUzZ25fNnVIazlXcGhQWS1xa2tFZ0JUclNXNWoycHhaMFdHN05PRENMdmVjUUpNeDFYVzdlbFE?oc=5",
+     "vremya": "2027-01-01T10:25Z"
+    },
+    {
+     "izd": "Europa Press",
+     "zagolovok": "La borrasca Eric pone en aviso a casi toda España por viento, oleaje, lluvia y nieve",
+     "ssylka": "https://www.europapress.es/sociedad/noticia-borrasca-eric-pone-aviso-casi-toda-espana-viento-oleaje-lluvia-nieve-20270101162948.html",
+     "vremya": "2027-01-01T15:29Z"
+    }
+   ]
+  },
+  {
+   "tema": "La cuenta atrás del Congreso para investir a Feijóo: constitución de los grupos el 4 de enero, consultas de candidato el 7 y voto el 13",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "Europa Press"
+   ],
+   "pervoe": "2027-01-01T11:29Z",
+   "poslednee": "2027-01-01T15:09Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-congreso-prepara-investidura-constitucion-grupos-distribucion-escanos-hemiciclo-20270101122950.html",
+    "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Congreso se prepara para la investidura con la constitución de grupos y la distribución de escaños en el hemiciclo",
+     "ssylka": "https://www.europapress.es/nacional/noticia-congreso-prepara-investidura-constitucion-grupos-distribucion-escanos-hemiciclo-20270101122950.html",
+     "vremya": "2027-01-01T11:29Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "La cuenta atrás del Congreso para investir a Feijóo: constitución de los grupos el 4 de enero, consultas de candidato el 7 y voto el 13",
+     "ssylka": "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html",
+     "vremya": "2027-01-01T15:09Z"
+    }
+   ]
+  },
   {
    "tema": "CCOO destaca un \"amplio\" seguimiento en la segunda huelga de 'riders' pese a las denuncias de \"represalias\"",
    "izdaniy": 2,
@@ -18,20 +82,13 @@
     "20minutos",
     "EFE"
    ],
-   "pervoe": "2027-01-01T09:33Z",
+   "pervoe": "2027-01-01T12:03Z",
    "poslednee": "2027-01-01T13:58Z",
    "ssylki": [
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkVnRkc3WFI2alR1Y19hM0xJSnVYN3ZlbVRJZ2dTcXoxd29DSVpmUXNOeGd6eEdTUWR0VEZYY1UwRUFiaHhEV0p3TElqSVlHVFhndlhYb19QWjhfNk9fOGp5aXlhazNJUlJFSUtpSDlJSjZEQ0VBb0ZoM2h4WnhYa1IwVktvVndXSXZScFhZMjBwNmJVdk5yR1d5MA?oc=5",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJUm9EM1JRSzFqX1JNdU5oVi0wMFZUZ2hBYng1WHNoQ1BaRk5NT3pQN1JsRlozV3hFWnVlUHBteUNxbVB2T0JpXzdSSHd0QjF6VXZGRDRaRURKRTI5RWU2WjhKZmhwNTBpWC1JVm9qYWprYXJ1?oc=5",
     "https://www.20minutos.es/lainformacion/economia-y-finanzas/ccoo-destaca-un-amplio-seguimiento-segunda-huelga-riders-pese-las-denuncias-represalias_7079645_0.html"
    ],
    "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "En huelga los trabajadores de los filtros de seguridad del aeropuerto de Barcelona - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkVnRkc3WFI2alR1Y19hM0xJSnVYN3ZlbVRJZ2dTcXoxd29DSVpmUXNOeGd6eEdTUWR0VEZYY1UwRUFiaHhEV0p3TElqSVlHVFhndlhYb19QWjhfNk9fOGp5aXlhazNJUlJFSUtpSDlJSjZEQ0VBb0ZoM2h4WnhYa1IwVktvVndXSXZScFhZMjBwNmJVdk5yR1d5MA?oc=5",
-     "vremya": "2027-01-01T09:33Z"
-    },
     {
      "izd": "EFE",
      "zagolovok": "La huelga de repartidores a domicilio de este viernes tiene amplio seguimiento, según CCOO - EFE - Agencia de noticias",
@@ -71,34 +128,6 @@
      "zagolovok": "Casa 47 sólo ha cerrado en 2026 contratos de alquiler asequible para 125 viviendas de las casi 1.600 que ha ofertado en un año",
      "ssylka": "https://www.20minutos.es/nacional/casa-47-solo-ha-cerrado-2026-contratos-alquiler-asequible-para-125-viviendas-las-casi-1-600-que-ha-ofertado-un-ano_7079632_0.html",
      "vremya": "2027-01-01T12:24Z"
-    }
-   ]
-  },
-  {
-   "tema": "La Aemet activa avisos por viento, nieve y lluvia en 11 comunidades, 4 en naranja por oleaje - EFE - Agencia de noticias",
-   "izdaniy": 2,
-   "izdaniya": [
-    "EFE",
-    "El Mundo"
-   ],
-   "pervoe": "2027-01-01T10:15Z",
-   "poslednee": "2027-01-01T10:25Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2027/01/01/6b375b06e4d4d859588b4581.html",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWJndExuNlBtSkQ5OE5oSnpiVHFhLVVXSXlHa1BkSlhrdlVCZUR5MzlZa0FiVm1GLWhWOU1NUnFzQkdPMjhSSzhDdUY4NGdfaF9fdFUzZ25fNnVIazlXcGhQWS1xa2tFZ0JUclNXNWoycHhaMFdHN05PRENMdmVjUUpNeDFYVzdlbFE?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El 2027 arranca con diez CCAA en aviso por olas, nieve y viento, con nivel naranja en el Cantábrico y Galicia",
-     "ssylka": "https://www.elmundo.es/espana/2027/01/01/6b375b06e4d4d859588b4581.html",
-     "vremya": "2027-01-01T10:15Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La Aemet activa avisos por viento, nieve y lluvia en 11 comunidades, 4 en naranja por oleaje - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWJndExuNlBtSkQ5OE5oSnpiVHFhLVVXSXlHa1BkSlhrdlVCZUR5MzlZa0FiVm1GLWhWOU1NUnFzQkdPMjhSSzhDdUY4NGdfaF9fdFUzZ25fNnVIazlXcGhQWS1xa2tFZ0JUclNXNWoycHhaMFdHN05PRENMdmVjUUpNeDFYVzdlbFE?oc=5",
-     "vremya": "2027-01-01T10:25Z"
     }
    ]
   },
@@ -179,26 +208,6 @@
      "zagolovok": "Los trabajadores que se jubilen en 2027 podrán descartar cuatro meses de cotización para calcular su pensión",
      "ssylka": "https://www.elmundo.es/economia/2027/01/01/6b3793bee4d4d8d8448b458f.html",
      "vremya": "2027-01-01T12:15Z"
-    }
-   ]
-  },
-  {
-   "tema": "El Congreso se prepara para la investidura con la constitución de grupos y la distribución de escaños en el hemiciclo",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2027-01-01T11:29Z",
-   "poslednee": "2027-01-01T11:29Z",
-   "ssylki": [
-    "https://www.europapress.es/nacional/noticia-congreso-prepara-investidura-constitucion-grupos-distribucion-escanos-hemiciclo-20270101122950.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El Congreso se prepara para la investidura con la constitución de grupos y la distribución de escaños en el hemiciclo",
-     "ssylka": "https://www.europapress.es/nacional/noticia-congreso-prepara-investidura-constitucion-grupos-distribucion-escanos-hemiciclo-20270101122950.html",
-     "vremya": "2027-01-01T11:29Z"
     }
    ]
   },
@@ -339,26 +348,6 @@
      "zagolovok": "La edad de jubilación llega a los 67 años: ¿Cómo jubilarse a los 65 con el 100% de la pensión?",
      "ssylka": "https://www.expansion.com/economia/2027/01/01/edad-jubilacion-llega-67-anos-jubilarse-65-100-pension.html",
      "vremya": "2027-01-01T09:53Z"
-    }
-   ]
-  },
-  {
-   "tema": "El sueldo de los funcionarios y las indemnizaciones por razón de residencia suben un 4,5% con el nuevo año",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2027-01-01T09:30Z",
-   "poslednee": "2027-01-01T09:30Z",
-   "ssylki": [
-    "https://www.europapress.es/economia/laboral-00346/noticia-sueldo-funcionarios-indemnizaciones-razon-residencia-suben-45-nuevo-ano-20270101103049.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "El sueldo de los funcionarios y las indemnizaciones por razón de residencia suben un 4,5% con el nuevo año",
-     "ssylka": "https://www.europapress.es/economia/laboral-00346/noticia-sueldo-funcionarios-indemnizaciones-razon-residencia-suben-45-nuevo-ano-20270101103049.html",
-     "vremya": "2027-01-01T09:30Z"
     }
    ]
   }
