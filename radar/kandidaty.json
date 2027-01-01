@@ -1,14 +1,14 @@
 {
- "obnovleno": "2027-01-01T12:04Z",
+ "obnovleno": "2027-01-01T12:24Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 10 свежих",
-  "RTVE: 0 подходящих из 67 свежих",
-  "El País: 0 подходящих из 7 свежих",
-  "El Mundo: 2 подходящих из 10 свежих",
-  "20minutos: 1 подходящих из 27 свежих",
-  "Europa Press: 5 подходящих из 9 свежих",
-  "Expansión: 1 подходящих из 3 свежих"
+  "EFE: 2 подходящих из 13 свежих",
+  "RTVE: 0 подходящих из 62 свежих",
+  "El País: 0 подходящих из 4 свежих",
+  "El Mundo: 2 подходящих из 13 свежих",
+  "20minutos: 1 подходящих из 26 свежих",
+  "Europa Press: 4 подходящих из 8 свежих",
+  "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
   {
@@ -121,6 +121,93 @@
      "zagolovok": "Muere un hombre en un incendio en una vivienda en Peal de Becerro (Jaén)",
      "ssylka": "https://www.elmundo.es/andalucia/2027/01/01/6b376a7321efa068238b4571.html",
      "vremya": "2027-01-01T09:03Z"
+    }
+   ]
+  },
+  {
+   "tema": "La tormenta Eric causa grandes estragos en Francia con más de 60 departamentos en alerta naranja",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2027-01-01T12:19Z",
+   "poslednee": "2027-01-01T12:19Z",
+   "ssylki": [
+    "https://www.elmundo.es/internacional/2027/01/01/6b3797e3e4d4d82f178b4580.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La tormenta Eric causa grandes estragos en Francia con más de 60 departamentos en alerta naranja",
+     "ssylka": "https://www.elmundo.es/internacional/2027/01/01/6b3797e3e4d4d82f178b4580.html",
+     "vremya": "2027-01-01T12:19Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los trabajadores que se jubilen en 2027 podrán descartar cuatro meses de cotización para calcular su pensión",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2027-01-01T12:15Z",
+   "poslednee": "2027-01-01T12:15Z",
+   "ssylki": [
+    "https://www.elmundo.es/economia/2027/01/01/6b3793bee4d4d8d8448b458f.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Los trabajadores que se jubilen en 2027 podrán descartar cuatro meses de cotización para calcular su pensión",
+     "ssylka": "https://www.elmundo.es/economia/2027/01/01/6b3793bee4d4d8d8448b458f.html",
+     "vremya": "2027-01-01T12:15Z"
+    }
+   ]
+  },
+  {
+   "tema": "La huelga de repartidores a domicilio de este viernes tiene amplio seguimiento, según CCOO - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2027-01-01T09:33Z",
+   "poslednee": "2027-01-01T12:03Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkVnRkc3WFI2alR1Y19hM0xJSnVYN3ZlbVRJZ2dTcXoxd29DSVpmUXNOeGd6eEdTUWR0VEZYY1UwRUFiaHhEV0p3TElqSVlHVFhndlhYb19QWjhfNk9fOGp5aXlhazNJUlJFSUtpSDlJSjZEQ0VBb0ZoM2h4WnhYa1IwVktvVndXSXZScFhZMjBwNmJVdk5yR1d5MA?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJUm9EM1JRSzFqX1JNdU5oVi0wMFZUZ2hBYng1WHNoQ1BaRk5NT3pQN1JsRlozV3hFWnVlUHBteUNxbVB2T0JpXzdSSHd0QjF6VXZGRDRaRURKRTI5RWU2WjhKZmhwNTBpWC1JVm9qYWprYXJ1?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "En huelga los trabajadores de los filtros de seguridad del aeropuerto de Barcelona - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkVnRkc3WFI2alR1Y19hM0xJSnVYN3ZlbVRJZ2dTcXoxd29DSVpmUXNOeGd6eEdTUWR0VEZYY1UwRUFiaHhEV0p3TElqSVlHVFhndlhYb19QWjhfNk9fOGp5aXlhazNJUlJFSUtpSDlJSjZEQ0VBb0ZoM2h4WnhYa1IwVktvVndXSXZScFhZMjBwNmJVdk5yR1d5MA?oc=5",
+     "vremya": "2027-01-01T09:33Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "La huelga de repartidores a domicilio de este viernes tiene amplio seguimiento, según CCOO - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJUm9EM1JRSzFqX1JNdU5oVi0wMFZUZ2hBYng1WHNoQ1BaRk5NT3pQN1JsRlozV3hFWnVlUHBteUNxbVB2T0JpXzdSSHd0QjF6VXZGRDRaRURKRTI5RWU2WjhKZmhwNTBpWC1JVm9qYWprYXJ1?oc=5",
+     "vremya": "2027-01-01T12:03Z"
+    }
+   ]
+  },
+  {
+   "tema": "Casa 47 sólo logró alquilar 125 de las casi 1.600 viviendas que ofertó a precios asequibles en 2026",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2027-01-01T11:59Z",
+   "poslednee": "2027-01-01T11:59Z",
+   "ssylki": [
+    "https://www.europapress.es/economia/noticia-casa-47-solo-logro-alquilar-125-casi-1600-viviendas-oferto-precios-asequibles-2026-20270101125948.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Casa 47 sólo logró alquilar 125 de las casi 1.600 viviendas que ofertó a precios asequibles en 2026",
+     "ssylka": "https://www.europapress.es/economia/noticia-casa-47-solo-logro-alquilar-125-casi-1600-viviendas-oferto-precios-asequibles-2026-20270101125948.html",
+     "vremya": "2027-01-01T11:59Z"
     }
    ]
   },
@@ -261,26 +348,6 @@
      "zagolovok": "La edad de jubilación llega a los 67 años: ¿Cómo jubilarse a los 65 con el 100% de la pensión?",
      "ssylka": "https://www.expansion.com/economia/2027/01/01/edad-jubilacion-llega-67-anos-jubilarse-65-100-pension.html",
      "vremya": "2027-01-01T09:53Z"
-    }
-   ]
-  },
-  {
-   "tema": "En huelga los trabajadores de los filtros de seguridad del aeropuerto de Barcelona - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2027-01-01T09:33Z",
-   "poslednee": "2027-01-01T09:33Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkVnRkc3WFI2alR1Y19hM0xJSnVYN3ZlbVRJZ2dTcXoxd29DSVpmUXNOeGd6eEdTUWR0VEZYY1UwRUFiaHhEV0p3TElqSVlHVFhndlhYb19QWjhfNk9fOGp5aXlhazNJUlJFSUtpSDlJSjZEQ0VBb0ZoM2h4WnhYa1IwVktvVndXSXZScFhZMjBwNmJVdk5yR1d5MA?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "En huelga los trabajadores de los filtros de seguridad del aeropuerto de Barcelona - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkVnRkc3WFI2alR1Y19hM0xJSnVYN3ZlbVRJZ2dTcXoxd29DSVpmUXNOeGd6eEdTUWR0VEZYY1UwRUFiaHhEV0p3TElqSVlHVFhndlhYb19QWjhfNk9fOGp5aXlhazNJUlJFSUtpSDlJSjZEQ0VBb0ZoM2h4WnhYa1IwVktvVndXSXZScFhZMjBwNmJVdk5yR1d5MA?oc=5",
-     "vremya": "2027-01-01T09:33Z"
     }
    ]
   },
