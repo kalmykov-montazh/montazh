@@ -1,11 +1,11 @@
 {
- "obnovleno": "2027-01-01T21:31Z",
+ "obnovleno": "2027-01-01T21:51Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 4 свежих",
-  "RTVE: 0 подходящих из 51 свежих",
-  "El País: 1 подходящих из 4 свежих",
-  "El Mundo: 0 подходящих из 1 свежих",
+  "EFE: 0 подходящих из 3 свежих",
+  "RTVE: 1 подходящих из 65 свежих",
+  "El País: 1 подходящих из 3 свежих",
+  "El Mundo: 4 подходящих из 6 свежих",
   "20minutos: 0 подходящих из 7 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
@@ -91,6 +91,66 @@
    ]
   },
   {
+   "tema": "La inmigración preocupa más a los votantes de PP y Vox que el acceso a la vivienda",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2027-01-01T21:43Z",
+   "poslednee": "2027-01-01T21:43Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/encuestas/2027/01/01/6b379334fdddffdb0e8b459f.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "La inmigración preocupa más a los votantes de PP y Vox que el acceso a la vivienda",
+     "ssylka": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b379334fdddffdb0e8b459f.html",
+     "vremya": "2027-01-01T21:43Z"
+    }
+   ]
+  },
+  {
+   "tema": "Tres de cada cuatro votantes de Abascal piden que Vox entre en el Gobierno del PP",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2027-01-01T21:43Z",
+   "poslednee": "2027-01-01T21:43Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/encuestas/2027/01/01/6b3791b4fc6c83435d8b456e.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Tres de cada cuatro votantes de Abascal piden que Vox entre en el Gobierno del PP",
+     "ssylka": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b3791b4fc6c83435d8b456e.html",
+     "vremya": "2027-01-01T21:43Z"
+    }
+   ]
+  },
+  {
+   "tema": "Más del 85% de los votantes de PP y Vox confían en Álvarez de Toledo para presidir el Congreso",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2027-01-01T21:41Z",
+   "poslednee": "2027-01-01T21:41Z",
+   "ssylki": [
+    "https://www.elmundo.es/espana/encuestas/2027/01/01/6b3793adfdddffe12c8b45c3.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Más del 85% de los votantes de PP y Vox confían en Álvarez de Toledo para presidir el Congreso",
+     "ssylka": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b3793adfdddffe12c8b45c3.html",
+     "vremya": "2027-01-01T21:41Z"
+    }
+   ]
+  },
+  {
    "tema": "Trump intensifica la presión comercial en vísperas de perder el control del Congreso",
    "izdaniy": 1,
    "izdaniya": [
@@ -107,6 +167,46 @@
      "zagolovok": "Trump intensifica la presión comercial en vísperas de perder el control del Congreso",
      "ssylka": "https://elpais.com/us/2027-01-01/trump-intensifica-la-presion-comercial-en-visperas-de-perder-el-control-del-congreso.html",
      "vremya": "2027-01-01T20:52Z"
+    }
+   ]
+  },
+  {
+   "tema": "Sorteo de la Lotería Bonoloto y Euromillones del 01/01/2027 - RTVE.es",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2027-01-01T20:40Z",
+   "poslednee": "2027-01-01T20:40Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWmU3aVZaQ1FFNXFxQWF1ZjdOSjlneXJTV294MEVGVU53NlpZcmZmZVk4S1pZS3F6SkRwUzdDc0NfUG9nNXFYSk9kNlg1MjZmc29GdkZRTGk1X0xEci1obWxQNWo1M1VWUzYwYkxWZkEtUXFndjRhdFM4MV80QjFRMk85U1VlVENWZU5uWE43Y2JldkRSRzA4Z2ZuTUxwaXRP?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Sorteo de la Lotería Bonoloto y Euromillones del 01/01/2027 - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWmU3aVZaQ1FFNXFxQWF1ZjdOSjlneXJTV294MEVGVU53NlpZcmZmZVk4S1pZS3F6SkRwUzdDc0NfUG9nNXFYSk9kNlg1MjZmc29GdkZRTGk1X0xEci1obWxQNWo1M1VWUzYwYkxWZkEtUXFndjRhdFM4MV80QjFRMk85U1VlVENWZU5uWE43Y2JldkRSRzA4Z2ZuTUxwaXRP?oc=5",
+     "vremya": "2027-01-01T20:40Z"
+    }
+   ]
+  },
+  {
+   "tema": "Un Plan Nacional del Agua en los 100 días del nuevo Gobierno, \"con rigor y criterios técnicos\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2027-01-01T20:33Z",
+   "poslednee": "2027-01-01T20:33Z",
+   "ssylki": [
+    "https://www.elmundo.es/comunidad-valenciana/2027/01/01/6b37d219e4d4d8cf398b45aa.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Un Plan Nacional del Agua en los 100 días del nuevo Gobierno, \"con rigor y criterios técnicos\"",
+     "ssylka": "https://www.elmundo.es/comunidad-valenciana/2027/01/01/6b37d219e4d4d8cf398b45aa.html",
+     "vremya": "2027-01-01T20:33Z"
     }
    ]
   },
