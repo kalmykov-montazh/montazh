@@ -208,7 +208,7 @@
 2026-12-25 | https://obmen-gagarina.site/korysne/poyizdka-do-prahy-z-kharkova | 
 2026-12-25 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-prahy-z-kharkova | 
 2026-12-25 | https://obmen-gagarina.site/korysne/yidete-za-kordon-chek-lyst | 
-2026-12-25 | https://obmen-gagarina.site/ru/korysne/yidete-za-kordon-chek-lyst | 
+2026-12-25 | https://obmen-gagarina.site/ru/korysne/yidete-za-kordon-chek-lyst | 01.01 уже в индексе
 2026-12-25 | https://obmen-gagarina.site/korysne/yak-pereviryty-zlotyi-na-spravzhnist | 
 2026-12-25 | https://obmen-gagarina.site/ru/korysne/yak-pereviryty-zlotyi-na-spravzhnist | 
 2026-12-25 | https://obmen-gagarina.site/korysne/skilky-koshtuye-tyzhden-v-ispanii | 
@@ -243,14 +243,14 @@
 2026-12-29 | https://kalmykovgroup.com/en/guides/january-sales-spain-2027 | 29.12 уже в индексе
 2026-12-29 | https://kalmykovgroup.com/es/guias/huelgas-espana-calendario | 29.12 уже в индексе
 2026-12-25 | https://obmen-gagarina.site/ru/korysne/znosheni-kupiury-chy-prymut | 
-2026-12-26 | https://obmen-gagarina.site/orenda-avto | 
-2026-12-26 | https://obmen-gagarina.site/ru/orenda-avto | 
-2026-12-27 | https://obmen-gagarina.site/obmin-dolariv-na-yevro | 
+2026-12-26 | https://obmen-gagarina.site/orenda-avto | 01.01 запрошено
+2026-12-26 | https://obmen-gagarina.site/ru/orenda-avto | 01.01 запрошено
+2026-12-27 | https://obmen-gagarina.site/obmin-dolariv-na-yevro | 01.01 запрошено
 2026-12-29 | https://obmen-gagarina.site/korysne/dolar-staroho-zrazka-bilyi-i-synii | 30.12 запрошено
 2026-12-29 | https://obmen-gagarina.site/ru/korysne/dolar-staroho-zrazka-bilyi-i-synii | 30.12 запрошено
-2026-12-27 | https://obmen-gagarina.site/ru/obmin-dolariv-na-yevro | 
+2026-12-27 | https://obmen-gagarina.site/ru/obmin-dolariv-na-yevro | 01.01 запрошено
 2026-12-30 | https://kalmykovgroup.com/es/guias/arraigo-denegado-motivos-plazos-que-hacer | 30.12 уже в индексе
 2026-12-31 | https://kalmykovgroup.com/polezno/vnzh-bez-prava-na-rabotu-posle-vremennoy-zashchity | 31.12 запрошено
 2026-12-31 | https://kalmykovgroup.com/polezno/ua/vnzh-bez-prava-na-rabotu-posle-vremennoy-zashchity | 31.12 запрошено
-2026-12-31 | https://obmen-gagarina.site/korysne/hotivka-chy-kartka-za-kordonom | 
-2026-12-31 | https://obmen-gagarina.site/ru/korysne/hotivka-chy-kartka-za-kordonom | 
+2026-12-31 | https://obmen-gagarina.site/korysne/hotivka-chy-kartka-za-kordonom | 01.01 запрошено
+2026-12-31 | https://obmen-gagarina.site/ru/korysne/hotivka-chy-kartka-za-kordonom | 01.01 запрошено
