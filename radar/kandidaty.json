@@ -1,12 +1,12 @@
 {
- "obnovleno": "2027-01-01T08:42Z",
+ "obnovleno": "2027-01-01T09:02Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 10 свежих",
-  "RTVE: 2 подходящих из 38 свежих",
-  "El País: 0 подходящих из 1 свежих",
-  "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 4 подходящих из 16 свежих",
+  "EFE: 3 подходящих из 13 свежих",
+  "RTVE: 1 подходящих из 71 свежих",
+  "El País: 0 подходящих из 2 свежих",
+  "El Mundo: 0 подходящих из 6 свежих",
+  "20minutos: 5 подходящих из 17 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 1 подходящих из 2 свежих"
  ],
@@ -43,6 +43,53 @@
      "zagolovok": "El Año Nuevo arranca con diez comunidades en alerta por olas, lluvia, nieve y viento",
      "ssylka": "https://www.20minutos.es/nacional/ano-nuevo-arranca-con-diez-comunidades-alerta-por-olas-lluvia-nieve-viento_7079556_0.html",
      "vremya": "2027-01-01T07:21Z"
+    }
+   ]
+  },
+  {
+   "tema": "Los presupuestos de 2023 encadenan su cuarta prórroga a la espera del nuevo Gobierno - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2027-01-01T08:48Z",
+   "poslednee": "2027-01-01T08:51Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNF9wMl8tT3piXy15dWZSMVpXamVuODA4dzhZT0M3MzZCcHFaUXRHb2hYazlXS0g5Smdzdi1mVmQ4RTB6cDE4SGpqWEgzNmdTa0I4RkUtQ2RnbThPYTVpMDE4dEtwdmItSDVlVFdoOFF6RHdhdFc2ekFlR1E4UjZzMlFKWFFzVVlsaVpzb2NHWG9fUHVyWW5nV1JpN1VUbzdYTnFXWllSNXdjUkJ2MWJBZzZ2RmQ2ME9mQXc2b2t1ZUlfUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUZBNlg5elZudnhTcHJQOVhQeDVnUVQ3Q1N5dW9KQ29DSEVpdjhnMmxkVzRmSDJRRjh6TlNLR1haQmplejBtN1RJY2xzVXNua0piZFhWdERkRlkxTGs1QTJXRzdhdlBWRU9UTXZrMGlfajZNV2Vid1ptNU51WjlYczhrU2dmbEE?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Moreno apela a la concordia y promete exigir «lo justo para Andalucía» al nuevo Gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNF9wMl8tT3piXy15dWZSMVpXamVuODA4dzhZT0M3MzZCcHFaUXRHb2hYazlXS0g5Smdzdi1mVmQ4RTB6cDE4SGpqWEgzNmdTa0I4RkUtQ2RnbThPYTVpMDE4dEtwdmItSDVlVFdoOFF6RHdhdFc2ekFlR1E4UjZzMlFKWFFzVVlsaVpzb2NHWG9fUHVyWW5nV1JpN1VUbzdYTnFXWllSNXdjUkJ2MWJBZzZ2RmQ2ME9mQXc2b2t1ZUlfUQ?oc=5",
+     "vremya": "2027-01-01T08:48Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Los presupuestos de 2023 encadenan su cuarta prórroga a la espera del nuevo Gobierno - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUZBNlg5elZudnhTcHJQOVhQeDVnUVQ3Q1N5dW9KQ29DSEVpdjhnMmxkVzRmSDJRRjh6TlNLR1haQmplejBtN1RJY2xzVXNua0piZFhWdERkRlkxTGs1QTJXRzdhdlBWRU9UTXZrMGlfajZNV2Vid1ptNU51WjlYczhrU2dmbEE?oc=5",
+     "vremya": "2027-01-01T08:51Z"
+    }
+   ]
+  },
+  {
+   "tema": "Muere un anciano con movilidad reducida en el incendio de una vivienda en un municipio de Jaén",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2027-01-01T08:42Z",
+   "poslednee": "2027-01-01T08:42Z",
+   "ssylki": [
+    "https://www.20minutos.es/andalucia/jaen/fallece-un-hombre-incendio-una-vivienda-peal-becerro_7079594_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Muere un anciano con movilidad reducida en el incendio de una vivienda en un municipio de Jaén",
+     "ssylka": "https://www.20minutos.es/andalucia/jaen/fallece-un-hombre-incendio-una-vivienda-peal-becerro_7079594_0.html",
+     "vremya": "2027-01-01T08:42Z"
     }
    ]
   },
