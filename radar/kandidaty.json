@@ -1,13 +1,13 @@
 {
- "obnovleno": "2027-01-01T11:23Z",
+ "obnovleno": "2027-01-01T11:43Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 9 свежих",
-  "RTVE: 0 подходящих из 60 свежих",
-  "El País: 0 подходящих из 12 свежих",
-  "El Mundo: 3 подходящих из 7 свежих",
-  "20minutos: 1 подходящих из 19 свежих",
-  "Europa Press: 2 подходящих из 8 свежих",
+  "EFE: 1 подходящих из 7 свежих",
+  "RTVE: 0 подходящих из 75 свежих",
+  "El País: 0 подходящих из 8 свежих",
+  "El Mundo: 2 подходящих из 8 свежих",
+  "20minutos: 1 подходящих из 18 свежих",
+  "Europa Press: 5 подходящих из 9 свежих",
   "Expansión: 2 подходящих из 3 свежих"
  ],
  "temy": [
@@ -121,6 +121,46 @@
      "zagolovok": "Muere un hombre en un incendio en una vivienda en Peal de Becerro (Jaén)",
      "ssylka": "https://www.elmundo.es/andalucia/2027/01/01/6b376a7321efa068238b4571.html",
      "vremya": "2027-01-01T09:03Z"
+    }
+   ]
+  },
+  {
+   "tema": "El Congreso se prepara para la investidura con la constitución de grupos y la distribución de escaños en el hemiciclo",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2027-01-01T11:29Z",
+   "poslednee": "2027-01-01T11:29Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-congreso-prepara-investidura-constitucion-grupos-distribucion-escanos-hemiciclo-20270101122950.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "El Congreso se prepara para la investidura con la constitución de grupos y la distribución de escaños en el hemiciclo",
+     "ssylka": "https://www.europapress.es/nacional/noticia-congreso-prepara-investidura-constitucion-grupos-distribucion-escanos-hemiciclo-20270101122950.html",
+     "vremya": "2027-01-01T11:29Z"
+    }
+   ]
+  },
+  {
+   "tema": "ACNUR alerta de 4.400 migrantes muertos o desaparecidos en el mar en 2026 pese al descenso de llegadas",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2027-01-01T11:19Z",
+   "poslednee": "2027-01-01T11:19Z",
+   "ssylki": [
+    "https://www.europapress.es/internacional/noticia-acnur-alerta-4400-migrantes-muertos-desaparecidos-mar-2026-pese-descenso-llegadas-20270101121908.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "ACNUR alerta de 4.400 migrantes muertos o desaparecidos en el mar en 2026 pese al descenso de llegadas",
+     "ssylka": "https://www.europapress.es/internacional/noticia-acnur-alerta-4400-migrantes-muertos-desaparecidos-mar-2026-pese-descenso-llegadas-20270101121908.html",
+     "vremya": "2027-01-01T11:19Z"
     }
    ]
   },
