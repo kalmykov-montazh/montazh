@@ -1,27 +1,25 @@
-updated: 2026-12-24
-title: Barcelona airport security strike called off: no stoppages on 24 or 31 December
-description: El Prat security guards have dropped the Christmas Eve and New Year's Eve strikes. Keep your flight and allow a sensible margin at the airport.
+updated: 2027-01-01
+title: Barcelona airport security strike on 1, 5, 6 and 7 January: what to do
+description: Security guards at Barcelona El Prat are keeping their strike on 1, 5, 6 and 7 January. Who is affected and how to protect your flight.
 date: 2026-12-01
 tema: Travel
 kind: news
-cta: transfer, flights, hotels
+cta: flights, transfer, hotels
 ---
-If you are flying from Barcelona El Prat today or on New Year's Eve, you can keep your flight. The security guards' union CSIF and their employer, I-SEC, reached a deal on Wednesday 23 December that removes the stoppages planned for 23, 24 and 31 December. This matters after a week in which passengers faced long queues at the security filters.
+Security guards at Barcelona El Prat are keeping their strike today, 1 January, and on 5, 6 and 7 January. It matters if you are flying out of Barcelona on any of those days, because these guards work for the contractor I-SEC at the security checks. If your flight leaves today, go to the airport now with extra time and head to security as soon as your bags are checked in.
 
-There is no need to change to another flight or swap to the train because of this strike. For today, travel to the airport with your usual Christmas margin and check your terminal before you set off. Our guide to [getting between Barcelona airport and the city centre](/en/guides/barcelona-airport-to-city-centre) compares the ways to make that journey.
+If you are travelling on 5, 6 or 7 January, keep your booking for now and plan an earlier ride to the airport, or a night nearby before a morning flight. For trips within Spain, you can also compare the train, which lets you avoid the airport security queue.
 
-The original strike call ran until 7 January. The January dates depend on the company keeping its promises on staff rosters, shift rotations and new holiday dates, with a deadline of 29 December. A further mediation meeting is set for 30 December if disagreements remain.
+The two sides reached an agreement on 22 December, and the stoppages planned for 23, 24 and 31 December were suspended. The January dates depended on the company keeping its side of the deal. The strike committee says there has been progress but is maintaining all four days. I-SEC says most issues have been settled and it still hopes to get the 5 to 7 January stoppages called off.
+
+Minimum service levels for this dispute were set at 90%, yet passengers still faced long queues in December, at times more than two hours. That does not tell us how long you will wait this time.
 
 ## What it means for you
 
-For flights on 24 and 31 December, plan your day as you normally would at a busy time of year. Holiday crowds can still mean a wait at security, so have liquids and electronics easy to reach.
+Check your airline's app before you set off and ask at the airport about priority or fast track security if your departure is close. If you miss your flight, speak to the airline straight away and keep your boarding pass and receipts.
 
-Those flying in early January can leave their booking as it is for now. Look at the news again after 30 December, when it should be clearer whether the strike is closed for good.
+Our guide to [getting between Barcelona airport and the city](/en/guides/barcelona-airport-to-city-centre) helps you plan the journey, and the [Spain strikes calendar](/en/guides/spain-strikes-calendar) shows other dates to watch.
 
-With a very early departure and a place to stay far from El Prat, sort out your transfer the day before or consider a night near the airport. Other stoppages that can affect a trip are listed in our [Spain strikes calendar](/en/guides/spain-strikes-calendar).
+If you only land in Barcelona and leave the airport, you do not need to pass through departure security, so this strike should have little effect on your arrival
 
-Sources:
-- [Última Hora](https://ultimahora.es/noticias/comunidades/2026/12/23/2775779/desconvocan-huelga-vigilantes-del-aeropuerto-barcelona-tras-acuerdo-entre-partes.html)
-- [Telecinco](https://www.telecinco.es/noticias/catalunya/20261223/fin-huelga-vigilantes-aeropuerto-barcelona_18_021039429.html)
-- [Público](https://www.publico.es/economia/desconvocada-huelga-trabajadores-filtros-seguridad-aeropuerto-barcelona.html)
-- [Qué!](https://www.que.es/2026/12/23/huelga-aeropuerto-el-prat-desconvocada)
+Sources: [betevé](https://beteve.cat/economia/vigilants-aeroport-prat-mantenen-vaga-gener-2027/), [ElNacional.cat](https://www.elnacional.cat/es/sociedad/empresa-vigilantes-seguridad-prat-lamenta-mantenga-huelga-5-6-7-enero_1747152_102.html), [Catalunya Press](https://www.catalunyapress.cat/article/politica-catalunya/2027-01-01/6151140-continua-vaga-laeroport-barcelona), [Actualidad Viajes](https://www.actualidadviajes.com/la-huelga-de-los-600-vigilantes-de-el-prat-se-alarga-hasta-el-7-de-enero-servicios-minimos-del-90-y-colas-en-los-filtros/), [Moncloa](https://www.moncloa.com/2026/12/21/huelga-vigilantes-el-prat-3491276/)

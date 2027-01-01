@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "list": [
   {
    "id": "barcelona-security",
@@ -71,8 +71,8 @@
    "where_es": "Aeropuerto de Madrid-Barajas",
    "who_en": "Baggage system maintenance staff (Outsmart, called by ASC), open-ended",
    "who_es": "Personal de mantenimiento del sistema de equipajes (Outsmart, convoca ASC), indefinida",
-   "note_en": "Stoppages are called on Mondays, Thursdays, Fridays, Saturdays and Sundays from 6:00 to 7:00, from 14:00 to 15:00 and from 22:00 to 23:00. Checked bags may arrive late. Minimum services are set until 31 January 2027",
-   "note_es": "Hay paros convocados los lunes, jueves, viernes, sábados y domingos de 6:00 a 7:00, de 14:00 a 15:00 y de 22:00 a 23:00. Las maletas facturadas pueden llegar tarde. Los servicios mínimos están fijados hasta el 31 de enero de 2027",
+   "note_en": "Stoppages are called on Mondays, Thursdays, Fridays, Saturdays and Sundays from 6:00 to 7:00, from 14:00 to 15:00 and from 22:00 to 23:00. Checked bags may arrive late. Minimum services are set at 50% until 31 January 2027",
+   "note_es": "Hay paros convocados los lunes, jueves, viernes, sábados y domingos de 6:00 a 7:00, de 14:00 a 15:00 y de 22:00 a 23:00. Las maletas facturadas pueden llegar tarde. Los servicios mínimos son del 50 % y están fijados hasta el 31 de enero de 2027",
    "src": [
     "https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/2026/60_26-12-11%20--Resoluci%C3%B3n%20OUTSMART%20-SATE-MAD_vi.pdf",
     "https://reclamea.com/guias/huelga-barajas/",
