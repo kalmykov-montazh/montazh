@@ -1,14 +1,14 @@
 {
- "obnovleno": "2027-01-01T12:24Z",
+ "obnovleno": "2027-01-01T12:44Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 13 свежих",
-  "RTVE: 0 подходящих из 62 свежих",
-  "El País: 0 подходящих из 4 свежих",
+  "EFE: 1 подходящих из 12 свежих",
+  "RTVE: 0 подходящих из 41 свежих",
+  "El País: 0 подходящих из 6 свежих",
   "El Mundo: 2 подходящих из 13 свежих",
-  "20minutos: 1 подходящих из 26 свежих",
-  "Europa Press: 4 подходящих из 8 свежих",
-  "Expansión: 0 подходящих из 2 свежих"
+  "20minutos: 2 подходящих из 29 свежих",
+  "Europa Press: 4 подходящих из 7 свежих",
+  "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
   {
@@ -58,6 +58,34 @@
      "zagolovok": "La Aemet activa avisos por viento, nieve y lluvia en 11 comunidades, 4 en naranja por oleaje - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWJndExuNlBtSkQ5OE5oSnpiVHFhLVVXSXlHa1BkSlhrdlVCZUR5MzlZa0FiVm1GLWhWOU1NUnFzQkdPMjhSSzhDdUY4NGdfaF9fdFUzZ25fNnVIazlXcGhQWS1xa2tFZ0JUclNXNWoycHhaMFdHN05PRENMdmVjUUpNeDFYVzdlbFE?oc=5",
      "vremya": "2027-01-01T10:25Z"
+    }
+   ]
+  },
+  {
+   "tema": "Casa 47 sólo ha cerrado en 2026 contratos de alquiler asequible para 125 viviendas de las casi 1.600 que ha ofertado en un año",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "Europa Press"
+   ],
+   "pervoe": "2027-01-01T11:59Z",
+   "poslednee": "2027-01-01T12:24Z",
+   "ssylki": [
+    "https://www.europapress.es/economia/noticia-casa-47-solo-logro-alquilar-125-casi-1600-viviendas-oferto-precios-asequibles-2026-20270101125948.html",
+    "https://www.20minutos.es/nacional/casa-47-solo-ha-cerrado-2026-contratos-alquiler-asequible-para-125-viviendas-las-casi-1-600-que-ha-ofertado-un-ano_7079632_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Casa 47 sólo logró alquilar 125 de las casi 1.600 viviendas que ofertó a precios asequibles en 2026",
+     "ssylka": "https://www.europapress.es/economia/noticia-casa-47-solo-logro-alquilar-125-casi-1600-viviendas-oferto-precios-asequibles-2026-20270101125948.html",
+     "vremya": "2027-01-01T11:59Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Casa 47 sólo ha cerrado en 2026 contratos de alquiler asequible para 125 viviendas de las casi 1.600 que ha ofertado en un año",
+     "ssylka": "https://www.20minutos.es/nacional/casa-47-solo-ha-cerrado-2026-contratos-alquiler-asequible-para-125-viviendas-las-casi-1-600-que-ha-ofertado-un-ano_7079632_0.html",
+     "vremya": "2027-01-01T12:24Z"
     }
    ]
   },
@@ -188,26 +216,6 @@
      "zagolovok": "La huelga de repartidores a domicilio de este viernes tiene amplio seguimiento, según CCOO - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJUm9EM1JRSzFqX1JNdU5oVi0wMFZUZ2hBYng1WHNoQ1BaRk5NT3pQN1JsRlozV3hFWnVlUHBteUNxbVB2T0JpXzdSSHd0QjF6VXZGRDRaRURKRTI5RWU2WjhKZmhwNTBpWC1JVm9qYWprYXJ1?oc=5",
      "vremya": "2027-01-01T12:03Z"
-    }
-   ]
-  },
-  {
-   "tema": "Casa 47 sólo logró alquilar 125 de las casi 1.600 viviendas que ofertó a precios asequibles en 2026",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2027-01-01T11:59Z",
-   "poslednee": "2027-01-01T11:59Z",
-   "ssylki": [
-    "https://www.europapress.es/economia/noticia-casa-47-solo-logro-alquilar-125-casi-1600-viviendas-oferto-precios-asequibles-2026-20270101125948.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "Casa 47 sólo logró alquilar 125 de las casi 1.600 viviendas que ofertó a precios asequibles en 2026",
-     "ssylka": "https://www.europapress.es/economia/noticia-casa-47-solo-logro-alquilar-125-casi-1600-viviendas-oferto-precios-asequibles-2026-20270101125948.html",
-     "vremya": "2027-01-01T11:59Z"
     }
    ]
   },
@@ -475,26 +483,6 @@
      "zagolovok": "El petróleo venezolano en la era post-Maduro: cómo controla EEUU su producción y cuánto dinero deja al gobierno de Delcy Rodríguez",
      "ssylka": "https://www.20minutos.es/internacional/petroleo-venezolano-era-post-maduro-como-controla-eeuu-su-produccion-cuanto-dinero-deja-gobierno-delcy-rodriguez_7079076_0.html",
      "vremya": "2027-01-01T07:16Z"
-    }
-   ]
-  },
-  {
-   "tema": "Una luminosa Cristina Pedroche, sin miedo a un apagón, compite con el glamur de Silvia Abril - EFE - Agencia de noticias",
-   "izdaniy": 1,
-   "izdaniya": [
-    "EFE"
-   ],
-   "pervoe": "2027-01-01T06:29Z",
-   "poslednee": "2027-01-01T06:29Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiN0VpMGluZTdzTDBiQkVQbDBvUXd5S3BPc0UtWGp2YXpleV9jUGxHMjBYVGFUZmV3NjZMM0JXb3VLRDBRZ09CSG85X1ROOTlwcWNZeGJyTzRpbkNjWjJSeV9tRTduVFZ1TExGRmlNRWw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "EFE",
-     "zagolovok": "Una luminosa Cristina Pedroche, sin miedo a un apagón, compite con el glamur de Silvia Abril - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiN0VpMGluZTdzTDBiQkVQbDBvUXd5S3BPc0UtWGp2YXpleV9jUGxHMjBYVGFUZmV3NjZMM0JXb3VLRDBRZ09CSG85X1ROOTlwcWNZeGJyTzRpbkNjWjJSeV9tRTduVFZ1TExGRmlNRWw?oc=5",
-     "vremya": "2027-01-01T06:29Z"
     }
    ]
   }
