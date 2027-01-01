@@ -477,9 +477,9 @@ for _t3, _z3 in (('Какой подходит, можно спросить у �
 _kr = (ROOT / "scripts/tiktok_kopiya/kopiya_robot.sh").read_text(encoding="utf-8")
 if "-gt 240" not in _kr or "timeout 1200" not in _kr: bad.append("TikTok: копия без предела времени и длины, лонг снова повесит робота (30.12.2026)")
 _bs = (ROOT / 'robot/blotato.py').read_text('utf-8'); _bn = {'re': re, 'datetime': _odt, 'X_START': '2026-01-01', 'X_PLAN': [('9999', 4)]}
-exec(_bs[_bs.index("OTEL_START = "):_bs.index('def _x_text(')], _bn)
+exec(_bs[_bs.index("TEKST_S = "):_bs.index('def _x_text(')], _bn)
 _bd = {'01 Цены': {'fb': '2027-01-05 10:00', 'posts': {'threads': {'status': 'вышел', 'propusk': 'x'}}}}
-if (_bn['_x_per_day']('2027-01-05'), _bn['_x_per_day']('2027-01-06')) != (3, 4) or not _bn['_otel_vmesto']('02 Пляж', '2027-01-05', {}) or _bn['_otel_vmesto']('02 Пляж', '2027-01-05', _bd) or _bn['_otel_vmesto']('03 ВНЖ', '2027-01-05', {}) or _bn['_otel_vmesto']('02 Пляж', '2027-01-06', {}):
+if (_bn['_x_per_day']('2027-01-01'), _bn['_x_per_day']('2027-01-02'), _bn['_x_per_day']('2027-01-05')) != (3, 0, 0) or not _bn['_otel_vmesto']('02 Пляж', '2027-01-05', {}) or _bn['_otel_vmesto']('02 Пляж', '2027-01-05', _bd) or _bn['_otel_vmesto']('03 ВНЖ', '2027-01-05', {}) or _bn['_otel_vmesto']('02 Пляж', '2027-01-06', {}):
     bad.append('blotato: в день отеля пропускаем не одно видео')
 # 01.01.2027: в день отеля в Threads выпадает ролик с самой слабой темой, сильные темы и реклама с ценами остаются
 sys.path.insert(0, str(ROOT / 'robot')); import threads_temy as _tt, tempfile as _ttf
@@ -511,7 +511,35 @@ with _tf.TemporaryDirectory() as _td:
     _tn['_crosspost']('news_evening', 'текст', Path('00 Отель две цены Мадрид.txt'), {})
     if list(Path(_td).iterdir()): bad.append('отель: робот Facebook снова копирует пост в Threads, выйдет дубль')
     _tn['_crosspost']('news_evening', 'текст', Path('Обычная новость.txt'), {})
-    if len(list(Path(_td).iterdir())) != 1: bad.append('обычные новости перестали копироваться в Threads')
+    _zd = list((Path(_td) / '_ждёт').glob('*.json'))
+    if len(_zd) != 1 or json.loads(_zd[0].read_text('utf-8')).get('polnyy') != 'текст': bad.append('обычные новости перестали уходить на выжимку для Threads, X и Bluesky')
+# 01.01.2027: выжимки вместо роликов. Файл пишет textposts.py, читает tools/vyzhimka.py, отправляет blotato.py
+if "'long'" not in (ROOT / 'robot/textposts.py').read_text('utf-8').split('CROSS = ')[1][:140]: bad.append('ночной длинный пост не уходит в Threads, X и Bluesky')
+sys.path.insert(0, str(ROOT / 'tools')); import vyzhimka as _vz
+_ish = 'Квартира за год подорожала на 27 000 €, до 291.000 €. Своих нужно 58 000 €, три года копить.'
+_dob = 'Новая квартира подорожала за год на 27 000 €, сейчас она стоит 291 000 €. ' + 'Своих денег нужно 58 000 €, и копить их придётся 3 года. ' * 2
+_kor = 'Новая квартира подорожала за год на 27 000 € и стоит 291 000 €. Своих денег нужно 58 000 €, копить 3 года\n\n#испания #жильё'
+if _vz.oshibki(_dob.strip(), _kor, _ish): bad.append(f'выжимка: хороший текст не прошёл {_vz.oshibki(_dob.strip(), _kor, _ish)}')
+for _t1, _t2, _che in ((_dob.replace('58', '87'), _kor, 'чужая цифра'), (_dob * 4, _kor, 'длинный Threads'), (_dob, _kor * 3, 'длинный X'), (_dob + 'Ссылка в шапке профиля', _kor, 'реклама')):
+    if not _vz.oshibki(_t1, _t2, _ish): bad.append('выжимка: пропустил — ' + _che)
+if _vz.dlina('€🏠а', False) != 5: bad.append('выжимка: X считает € и эмодзи за 2 знака')
+_pl6 = {f'{_i} р': {'date': '2027-01-05', 'time': f'{9 + _i:02d}:00'} for _i in range(6)}
+_dr = _vz.den_rolikov(_pl6, '2027-01-05')
+if [n for n, _ in _dr] != list(_pl6) or [v for _, v in _dr] != sorted(_vz.SLOTY[:6]) or len(_vz.den_rolikov({**_pl6, '7 р': {'date': '2027-01-05', 'time': '20:00'}}, '2027-01-05')) != 7: bad.append(f'выжимка: не все ролики дня получили время {_dr}')
+_ns = {'datetime': _odt, 'TEXT_ROLIK_LATE': 8, 'TEXT_ROLIK_GAP': 40, 'TEXT_WAIT': 3, 'json': json, 'shutil': __import__('shutil'), 'log': lambda m: None}
+for _fn in ast.parse(_bs).body:
+    if isinstance(_fn, ast.FunctionDef) and _fn.name in ('_rolik_zhdet', '_zapasnye'): exec(compile(ast.Module([_fn], []), 'tekst', 'exec'), _ns)
+_nw = _odt.datetime(2027, 1, 5, 13, 30); _tsx = {'a': {'posts': {'threads': {'at': '2027-01-05 13:10'}}}}
+if (_ns['_rolik_zhdet'](_tsx, _nw, _nw), _ns['_rolik_zhdet']({}, _nw, _nw), _ns['_rolik_zhdet']({}, _nw - _odt.timedelta(hours=9), _nw)) != ('пауза', '', 'поздно'): bad.append('выжимка ролика: пауза или опоздание считаются неверно')
+with _tf.TemporaryDirectory() as _td:
+    _ns['TEXT_DIR'] = Path(_td); (Path(_td) / '_ждёт').mkdir()
+    for _n, _h in (('старый', 4), ('новый', 1)): (Path(_td) / '_ждёт' / f'{_n}.json').write_text(json.dumps({'name': _n, 'zapas': {'threads': 'т'}, 'sozdan': f'{_nw - _odt.timedelta(hours=_h):%Y-%m-%d %H:%M}'}), 'utf-8')
+    _ns['_zapasnye']({}, _nw); _ns['_zapasnye']({}, _nw)
+    if [f.name for f in Path(_td).glob('*.json')] != ['старый.json'] or [f.name for f in (Path(_td) / '_ждёт').glob('*.json')] != ['новый.json']: bad.append('запасной текст: ушёл не тот или не один раз')
+_sb = {'р': {'fb': '2027-01-03 10:00', 'posts': {'threads': {'id': 1, 'status': 'запланирован'}, 'youtube': {'id': 2, 'status': 'запланирован'}}}, 'с': {'fb': '2027-01-01 10:00', 'posts': {'threads': {'id': 1, 'status': 'запланирован'}}}}
+_bn['_bez_rolikov'](_sb)
+if (_sb['р']['posts']['threads']['status'], _sb['р']['posts']['youtube']['status'], _sb['с']['posts']['threads']['status']) != ('вышел', 'запланирован', 'запланирован'): bad.append('ролики в Threads закрылись не те')
+if 'vyzhimka.yml' not in (ROOT / '.github/workflows/budilnik.yml').read_text('utf-8'): bad.append('будильник не запускает vyzhimka.yml')
 # 31.12.2026: пост про отель ждёт час после другого поста в Facebook, но не дольше 70 минут
 _tt = (ROOT / 'robot/textposts.py').read_text('utf-8'); _zl = []
 class _Log:

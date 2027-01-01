@@ -1,0 +1,40 @@
+name: Выжимки для Threads, X и Bluesky
+
+# 01.01.2027 (решение Евгения): вместо роликов в Threads, X и Bluesky идёт короткий текст, и каждый пост из Facebook туда же выжимкой.
+# Пишет tools/vyzhimka.py (Claude API, бонусные кредиты), отправляет blotato.py на компьютере. Будит budilnik.yml каждые 20 минут.
+on:
+  schedule:
+    - cron: "11,41 * * * *"
+  workflow_dispatch:
+    inputs:
+      proba: {description: "проба, в сети не уходит: да или нет", default: "нет"}
+
+permissions:
+  contents: write
+
+concurrency: {group: vyzhimka, cancel-in-progress: false}
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ github.ref_name }}"}
+      - uses: ./.github/actions/rclone
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - name: Написать
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          python3 -c "import numpy" 2>/dev/null || pip install -q --break-system-packages numpy
+          python3 tools/vyzhimka.py ${{ github.event.inputs.proba == 'да' && '--proba' || '' }}
+      - name: Расход
+        if: always()
+        run: |
+          git add robot/api_rashod.csv; git diff --cached --quiet && exit 0
+          git config user.name "kalmykov-robot"; git config user.email "robot@kalmykovgroup.com"
+          git commit -qm "Выжимки: расход [skip ci]" && bash tools/otpravit.sh

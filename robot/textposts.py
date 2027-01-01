@@ -57,8 +57,8 @@ FOLDERS = {'short': SHORT, 'long': LONG, 'photo': PHOTOPOST, 'news': NEWS_AM, 'n
 FOLDER_NAMES = {'short': 'Коротыши', 'long': 'Длинные', 'photo': 'Фото-посты', 'news': 'Новости утро',
                 'news_day': 'Новости день', 'news_evening': 'Новости вечер'}
 # куда копировать после выхода в Facebook (решение Евгения 25.10.2026)
-CROSS = {'short': ['threads', 'twitter', 'bluesky'], 'photo': ['threads'], 'news': ['threads'],
-         'news_day': ['threads'], 'news_evening': ['threads']}
+# 01.01.2027 (решение Евгения): всё, что выходит в Facebook, идёт выжимкой во все три текстовые сети, ночной длинный тоже
+CROSS = {k: ['threads', 'twitter', 'bluesky'] for k in ('short', 'photo', 'long', 'news', 'news_day', 'news_evening')}
 USED_PHOTO = PHOTO / 'использованные'
 SYS = POSTS / '_служебное'
 GROUPS = SYS / 'группы.json'
@@ -2456,20 +2456,16 @@ def _crosspost(kind, text, path, meta):
         if path.stem.startswith('00 Отель'):
             log(f"СОЦСЕТИ: «{path.stem[:40]}» не копирую, соцсети у отеля ставит otel.yml")
             return
-        SOCIAL.mkdir(parents=True, exist_ok=True)
+        zhdet = SOCIAL / '_ждёт'              # 01.01.2027: выжимку пишет tools/vyzhimka.py на GitHub, через 3 ч без неё blotato.py шлёт запасной
+        zhdet.mkdir(parents=True, exist_ok=True)
         stamp = f'{datetime.datetime.now():%Y-%m-%d_%H%M}'
-        task = {'name': f'{kind} {path.stem}',
-                'texts': {n: (threads_text(text, meta) if n == 'threads' else text) for n in nets}}
-        if kind in NEWS_KINDS and 'threads' in task['texts']:     # 10.11.2026: Threads до 500 знаков — первые абзацы
-            task['texts']['threads'] = _threads_500(task['texts']['threads'])
-        if kind == 'photo' and False:          # 11.11.2026: вечерний выход фото-поста в Threads убран (фото-постов больше нет)
-            now = datetime.datetime.now()
-            a = datetime.datetime.combine(now.date(), datetime.time(18, 10))
-            lo = max(a, now + datetime.timedelta(minutes=5))
-            hi = datetime.datetime.combine(now.date(), datetime.time(19, 50))
-            at = lo + datetime.timedelta(seconds=random.randint(0, max(0, int((hi - lo).total_seconds()))))
-            task['at'] = f'{at:%Y-%m-%d %H:%M}'
-        (SOCIAL / f'{stamp} {kind} {path.stem[:40]}.json').write_text(
+        polnyy = threads_text(text, meta)
+        korotko = _threads_500(polnyy)
+        zapas = {'threads': korotko}
+        if len(text) <= 260:                  # короткий пост целиком влезает и в X, и в Bluesky
+            zapas.update(twitter=text, bluesky=text)
+        task = {'name': f'{kind} {path.stem}', 'sozdan': f'{datetime.datetime.now():%Y-%m-%d %H:%M}', 'polnyy': polnyy, 'zapas': zapas}
+        (zhdet / f'{stamp} {kind} {path.stem[:40]}.json').write_text(
             json.dumps(task, ensure_ascii=False, indent=1), encoding='utf-8')
         log(f"СОЦСЕТИ: {kind} «{path.stem[:40]}» → {', '.join(nets)}")
     except Exception as e:

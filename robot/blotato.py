@@ -872,6 +872,9 @@ def schedule(key, s):
                 e['posts'][p] = {'status': 'вышел', 'propusk': 'TikTok: ' + ttz.get('pochemu', '')}
                 log(f"ПРОПУСК: ролик не ставлю в TikTok, в остальные сети он идёт. {name}: {ttz.get('pochemu', '')}")
                 continue
+            if p in TEKST_SETI and v['date'] >= TEKST_S:             # «вышел» — чтобы папка ушла в «Опубликованные»
+                e['posts'][p] = {'status': 'вышел', 'propusk': 'вместо ролика выжимка текстом'}
+                continue
             if p == 'threads' and _otel_vmesto(name, v['date'], s, fb):   # «вышел» — чтобы папка ушла в «Опубликованные»
                 e['posts'][p] = {'status': 'вышел', 'propusk': 'вместо него пост про отель'}
                 log(f"BLOTATO threads — {name}: не ставлю, вместо него сегодня пост про отель")
@@ -940,6 +943,20 @@ def _duration(path):
         return None
     return None
 
+# 01.01.2027 (решение Евгения): в Threads, X и Bluesky роликов больше нет, вместо каждого идёт выжимка текстом
+# (пишет tools/vyzhimka.py на GitHub, отправляет schedule_text). Видео там почти не смотрели: от 1000 просмотров 2 из 358, в X медиана 3.
+TEKST_S = '2027-01-02'
+TEKST_SETI = ('threads', 'twitter', 'bluesky')
+def _bez_rolikov(s):
+    """Ролики, которые уже стояли в эти сети до решения: помечаю закрытыми, чтобы их не ждали и не ставили заново."""
+    for n, e in s.items():
+        if n.startswith('_') or not isinstance(e, dict) or str(e.get('fb', ''))[:10] < TEKST_S:
+            continue
+        for p in TEKST_SETI:
+            x = (e.get('posts') or {}).get(p)
+            if x and not x.get('propusk') and x.get('status') not in ('вышел', 'вышел?'):
+                e['posts'][p] = {'status': 'вышел', 'propusk': 'вместо ролика выжимка текстом'}
+
 # 29.12.2026 (решение Евгения): вторник и пятница — пост «один отель, две цены» (ставит otel.yml) ВМЕСТО одного видео
 OTEL_START = '2027-01-01'
 OTEL_HIT = re.compile(r'внж|гражданств|прописк|налог|залог|пенси|защит|хит', re.I)   # сильные темы не пропускаем
@@ -979,7 +996,7 @@ def _otel_vmesto(name, date, s, fb=None):
 
 def _x_per_day(date, start=None, plan=None):
     start, plan = start or X_START, plan or X_PLAN
-    if date < start:
+    if date < start or date >= TEKST_S:               # 01.01.2027: в X и Bluesky теперь тексты
         return 0
     for until, n in plan:
         if date <= until:
@@ -1704,9 +1721,41 @@ def _ig_image(img):
     except Exception:
         return None
 
+TEXT_WAIT = 3                # часов ждём выжимку от GitHub, потом уходит запасной текст
+TEXT_ROLIK_GAP = 40          # минут между выжимкой ролика и любым другим текстом в Threads
+TEXT_ROLIK_LATE = 8          # компьютер был выключен: выжимку ролика старше 8 ч не догоняем, чтобы не выпалить пачкой
+
+def _zapasnye(s, now):
+    """«Соцсети/_ждёт»: пост вышел в Facebook, а выжимки нет больше 3 часов — ставлю запасной текст (первые абзацы)."""
+    d = TEXT_DIR / '_ждёт'
+    for f in (sorted(d.glob('*.json')) if d.exists() else []):
+        try:
+            j = json.loads(f.read_text(encoding='utf-8-sig'))
+            if now - datetime.datetime.fromisoformat(j['sozdan']) < datetime.timedelta(hours=TEXT_WAIT):
+                continue
+            (d / 'готово').mkdir(exist_ok=True)
+            shutil.move(str(f), str(d / 'готово' / f.name))      # сначала убрать, потом ставить: вторая выжимка уже не придёт
+            if f.stem in s.get('_text', {}) or (TEXT_DIR / f.name).exists():
+                continue
+            (TEXT_DIR / f.name).write_text(json.dumps({'name': j['name'], 'texts': j['zapas']}, ensure_ascii=False, indent=1), encoding='utf-8')
+            log(f"СОЦСЕТИ: выжимки для «{j['name'][:40]}» нет {TEXT_WAIT} ч, отправляю запасной текст")
+        except Exception as ex:
+            log(f"соцсети: запасной текст {f.name[:40]}: {str(ex)[:120]}")
+
+def _rolik_zhdet(ts, at, now):
+    """Выжимка ролика: 'поздно' — не догонять, 'пауза' — недавно был другой текст, '' — можно."""
+    if now - at > datetime.timedelta(hours=TEXT_ROLIK_LATE):
+        return 'поздно'
+    for e in ts.values():
+        a = ((e.get('posts') or {}).get('threads') or {}).get('at')
+        if a and abs(now - datetime.datetime.fromisoformat(a)) < datetime.timedelta(minutes=TEXT_ROLIK_GAP):
+            return 'пауза'
+    return ''
+
 def schedule_text(key, s):
     if not TEXT_DIR.exists():
         return
+    _zapasnye(s, datetime.datetime.now())
     tasks = sorted(f for f in TEXT_DIR.glob('*.json') if not f.name.startswith('_'))
     if not tasks:
         return
@@ -1720,6 +1769,15 @@ def schedule_text(key, s):
             log(f"ОШИБКА текст-пост {f.name}: не читается ({str(ex)[:120]})"); f.rename(f.with_suffix('.bad')); continue
         if j.get('at') and datetime.datetime.fromisoformat(j['at']) > now:
             continue
+        if j.get('rolik') and f.stem not in ts:
+            z = _rolik_zhdet(ts, datetime.datetime.fromisoformat(j['at']), now)
+            if z == 'пауза':
+                continue
+            if z:
+                (TEXT_DIR / 'отправлено').mkdir(exist_ok=True)
+                shutil.move(str(f), str(TEXT_DIR / 'отправлено' / f"не вышло {f.name}"))
+                log(f"СОЦСЕТИ: «{j.get('name', '')[:40]}» опоздал больше чем на {TEXT_ROLIK_LATE} ч, не догоняю")
+                continue
         e = ts.setdefault(f.stem, {'posts': {}, 'sent': f"{now:%Y-%m-%d %H:%M}"})
         img_url = e.get('image_url')
         img = TEXT_DIR / j['image'] if j.get('image') else None
@@ -1997,6 +2055,7 @@ def run():
         try: cloud = _adopt_cloud(s)
         except Exception as ex: cloud = {}; log(f"blotato облако: {str(ex)[:150]}")
         if _cloud_on():
+            _bez_rolikov(s)
             _save(s)                                   # постановку делает облако (11.11.2026)
         else:
             try:
@@ -2007,6 +2066,7 @@ def run():
         except Exception as ex: log(f"ОШИБКА blotato повтор после полной очереди: {str(ex)[:200]}")
         try: _adopt_side(s)
         except Exception as ex: log(f"blotato облако X/Bluesky/LinkedIn: {str(ex)[:150]}")
+        _bez_rolikov(s)
         if not _side_cloud_on():                       # 21.11.2026: X/Bluesky/LinkedIn может ставить облако
             try: schedule_x(key, s)
             except Exception as ex: log(f"ОШИБКА blotato X: {str(ex)[:200]}")

@@ -29,7 +29,7 @@ jobs:
         run: |
           konec=$(( $(date +%s) + 350*60 ))
           while [ $(date +%s) -lt $konec ]; do
-            for w in novosti-sait.yml blotato-oblako.yml vremya-shortsov.yml karusel-storozh.yml raspoznat.yml perevod-ua.yml novosti-robot.yml; do
+            for w in novosti-sait.yml blotato-oblako.yml vremya-shortsov.yml karusel-storozh.yml raspoznat.yml perevod-ua.yml novosti-robot.yml vyzhimka.yml; do
               gh workflow run "$w" --ref main && echo "$(date -u +%H:%M) запущена $w" || echo "::warning::не запустилась $w"
             done
             # 12.12.2026: радар срочных новостей (сам пропускает ночь: vsegda=нет — проверка часа 8–22 по Мадриду)
