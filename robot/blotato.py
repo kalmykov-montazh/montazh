@@ -872,7 +872,7 @@ def schedule(key, s):
                 e['posts'][p] = {'status': 'вышел', 'propusk': 'TikTok: ' + ttz.get('pochemu', '')}
                 log(f"ПРОПУСК: ролик не ставлю в TikTok, в остальные сети он идёт. {name}: {ttz.get('pochemu', '')}")
                 continue
-            if p == 'threads' and _otel_vmesto(name, v['date'], s):   # «вышел» — чтобы папка ушла в «Опубликованные»
+            if p == 'threads' and _otel_vmesto(name, v['date'], s, fb):   # «вышел» — чтобы папка ушла в «Опубликованные»
                 e['posts'][p] = {'status': 'вышел', 'propusk': 'вместо него пост про отель'}
                 log(f"BLOTATO threads — {name}: не ставлю, вместо него сегодня пост про отель")
                 continue
@@ -946,11 +946,36 @@ OTEL_HIT = re.compile(r'внж|гражданств|прописк|налог|з
 def _otel_den(date):
     return date >= OTEL_START and datetime.date.fromisoformat(date).weekday() in (1, 4)
 
-def _otel_vmesto(name, date, s):
-    """Threads: в день отеля один ролик без сильной темы не ставим. True — пропустить этот."""
-    if not _otel_den(date) or OTEL_HIT.search(name):
+# 01.01.2027: ролики со сравнением цен — наша прямая реклама (решение Евгения 31.12.2026), их тоже не пропускаем
+OTEL_REKLAMA = re.compile(r'booking|expedia|airbnb|букинг|отел|авиабилет', re.I)
+def _otel_kandidaty(name, date, s, fb):
+    """Ролики дня, которые ещё можно пропустить: [(папка, подпись)] по времени выхода."""
+    out = []
+    for n, v in sorted((fb or {}).items(), key=lambda kv: kv[1].get('time', '')):
+        if v.get('platform', 'fb') != 'fb' or v.get('date') != date or OTEL_HIT.search(n) or OTEL_REKLAMA.search(n) or (n != name and n in s):
+            continue
+        if n != name and not any(f.name.startswith('!!!') for f in (PUB / n).glob('*.mp4')):
+            continue                                   # без видео он никуда не встанет, место отелю не освободит
+        out.append((n, read_pack(PUB / n)))
+    return out
+
+def _otel_vmesto(name, date, s, fb=None):
+    """Threads: в день отеля один ролик без сильной темы не ставим, с 01.01.2027 самый слабый по теме. True — пропустить этот."""
+    if not _otel_den(date) or OTEL_HIT.search(name) or OTEL_REKLAMA.search(name):
         return False
-    return not any(isinstance(v, dict) and str(v.get('fb', ''))[:10] == date and (v.get('posts') or {}).get('threads', {}).get('propusk') for v in s.values())
+    if any(isinstance(v, dict) and str(v.get('fb', ''))[:10] == date and (v.get('posts') or {}).get('threads', {}).get('propusk') for v in s.values()):
+        return False
+    if not fb:
+        return True
+    try:
+        import threads_temy
+        kto, t = threads_temy.slabyj(_otel_kandidaty(name, date, s, fb), _load(HERE / 'threads_temy.json', {}))
+    except Exception as ex:                            # модуль не доехал или сломан — старое правило, публикацию не держим
+        log(f"blotato: слабую тему для Threads не посчитал ({str(ex)[:100]}), беру первый ролик дня")
+        return True
+    if kto == name and t:
+        log(f"BLOTATO threads — {name}: самая слабая тема дня, {t}")
+    return kto == name
 
 def _x_per_day(date, start=None, plan=None):
     start, plan = start or X_START, plan or X_PLAN

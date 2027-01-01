@@ -1,0 +1,24 @@
+name: Threads — какие темы слабее (раз в неделю)
+
+# 01.01.2027 (да Евгения): просмотры наших роликов в Threads из Blotato → «Общее/Робот/threads_temy.json» на Диске.
+# По ним blotato.py во вторник и пятницу решает, какой ролик уступает место посту про отель. Цифры в журнал не печатаем, он открытый.
+on:
+  schedule:
+    - cron: "23 4 * * 1"
+  workflow_dispatch:
+
+jobs:
+  temy:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/rclone
+        with:
+          token: ${{ secrets.RCLONE_TOKEN }}
+          client_id: ${{ secrets.RCLONE_CLIENT_ID }}
+          client_secret: ${{ secrets.RCLONE_CLIENT_SECRET }}
+      - run: |
+          rclone copyto "montazh:Общее/Робот/blotato_ключ.txt" key.txt
+          python3 robot/threads_temy.py key.txt threads_temy.json
+          rclone copyto threads_temy.json "montazh:Общее/Робот/threads_temy.json"

@@ -481,6 +481,24 @@ exec(_bs[_bs.index("OTEL_START = "):_bs.index('def _x_text(')], _bn)
 _bd = {'01 Цены': {'fb': '2027-01-05 10:00', 'posts': {'threads': {'status': 'вышел', 'propusk': 'x'}}}}
 if (_bn['_x_per_day']('2027-01-05'), _bn['_x_per_day']('2027-01-06')) != (3, 4) or not _bn['_otel_vmesto']('02 Пляж', '2027-01-05', {}) or _bn['_otel_vmesto']('02 Пляж', '2027-01-05', _bd) or _bn['_otel_vmesto']('03 ВНЖ', '2027-01-05', {}) or _bn['_otel_vmesto']('02 Пляж', '2027-01-06', {}):
     bad.append('blotato: в день отеля пропускаем не одно видео')
+# 01.01.2027: в день отеля в Threads выпадает ролик с самой слабой темой, сильные темы и реклама с ценами остаются
+sys.path.insert(0, str(ROOT / 'robot')); import threads_temy as _tt, tempfile as _ttf
+with _ttf.TemporaryDirectory() as _td:
+    _d = {'snyato': _odt.date.today().isoformat(), 'mediana': 80, 'temy': {'школа и язык': {'n': 16, 'mediana': 33}, 'авто': {'n': 29, 'mediana': 102}, 'жильё': {'n': 87, 'mediana': 75}, 'работа': {'n': 2, 'mediana': 1}}}
+    _imena = ['11 Машина', '12 Школа', '13 ВНЖ школа', '14 Booking школа', '15 Аренда', '16 Работа']
+    for _n in _imena: (Path(_td) / _n).mkdir(); (Path(_td) / _n / '!!! v.mp4').touch()
+    _fbp = {_n: {'date': '2027-01-05', 'time': f'{10 + _i}:00'} for _i, _n in enumerate(_imena)}
+    _bn.update(PUB=Path(_td), HERE=Path(_td), _load=lambda p, z: _d, read_pack=lambda f, raw=False: f.name[3:], log=lambda m: None)
+    def _otel_progon(imena):
+        _s = {}; _vyp = []
+        for _n in imena:                               # как в schedule(): запись появляется до решения
+            _s[_n] = {'fb': '2027-01-05 10:00', 'posts': {}}
+            if _bn['_otel_vmesto'](_n, '2027-01-05', _s, _fbp): _s[_n]['posts']['threads'] = {'propusk': 'x'}; _vyp.append(_n)
+        return _vyp
+    _r1 = _otel_progon(_imena); _staroe = _d['snyato']; _d['snyato'] = '2026-01-01'; _r2 = _otel_progon(_imena); _d['snyato'] = _staroe
+    (Path(_td) / '12 Школа' / '!!! v.mp4').unlink(); _r3 = _otel_progon([n for n in _imena if n != '12 Школа'])
+    if (_r1, _r2, _r3) != (['12 Школа'], ['11 Машина'], ['15 Аренда']): bad.append(f'Threads в день отеля: выпал не тот ролик {_r1} {_r2} {_r3}')
+if "'threads_temy.py', 'threads_temy.json'" not in (ROOT / 'scripts/blotato_oblako/oblako.py').read_text('utf-8'): bad.append('облако не берёт с Диска threads_temy.py')
 for _of in ('index.html', 'ua.html'):
     if '/otel/polosa.js' not in (ROOT / 'sait' / _of).read_text('utf-8'): bad.append(f'{_of}: пропала полоска «Отели из моих постов»')
 # 30.12.2026: 29.12 пост про отель чуть не вышел в Threads дважды: робот Facebook копировал его сам, а otel.yml ставил своё

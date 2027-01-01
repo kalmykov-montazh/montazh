@@ -40,7 +40,7 @@ def main():
         print('время подтверждения не прочитал:', ex)
 
     R = W / 'Общее' / 'Робот'; R.mkdir(parents=True, exist_ok=True)
-    for f in ('blotato.py', 'common.py', 'telegram_ключ.txt.txt'):
+    for f in ('blotato.py', 'common.py', 'threads_temy.py', 'threads_temy.json', 'telegram_ключ.txt.txt'):
         rc('copyto', f'montazh:Общее/Робот/{f}', str(R / f), check=False)
     (R / 'blotato_ключ.txt').write_text(open('key.txt', encoding='utf-8-sig').read().strip(), encoding='utf-8')
     QL = W / 'Брокер' / 'К публикации' / '_задания'; QL.mkdir(parents=True, exist_ok=True)
