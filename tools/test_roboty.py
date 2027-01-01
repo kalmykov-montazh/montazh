@@ -542,6 +542,22 @@ if (_sb['р']['posts']['threads']['status'], _sb['р']['posts']['youtube']['stat
 _sl = {'р': {'fb': '2027-01-01 21:39', 'at': '2027-01-01 21:44', 'posts': {'linkedin': {'id': 1, 'status': 'запланирован'}, 'threads': {'id': 2, 'status': 'запланирован'}}}}
 _bn['_bez_rolikov'](_sl)
 if (_sl['р']['posts']['linkedin']['status'], _sl['р']['posts']['threads']['status']) != ('вышел', 'запланирован') or _ov.pora(_oj, 'linkedin', {}, _ot.replace(hour=23, minute=0)): bad.append('LinkedIn отключён от Blotato, а робот его ждёт или ставит')
+# 01.01.2027: реклама ответом под текстами Threads, X и Bluesky, перелив в Telegram
+_rn = {'re': re, 'datetime': _odt, '_otel_den': lambda d: d == '2027-01-05'}
+for _x in ast.parse(_bs).body:
+    _im = [getattr(_q, 'id', '') for _q in _x.targets] if isinstance(_x, ast.Assign) else [getattr(_x, 'name', '')]
+    if set(_im) & {'_TH_LBL', '_TH_URL', '_TH_TOPIC', '_TH_MONEY', '_TH_VAR', '_AMAZON_SEZON', '_BEZ_REKLAMY', '_DENGI', '_th_slovo', '_rekl_klyuch', '_rekl_tekst', '_rekl_otvet', 'REKL_V_DEN', 'REKL_S', 'REKL_SRC', 'REKL_CHAS'}: exec(compile(ast.Module([_x], []), 'rekl', 'exec'), _rn)
+_go = (ROOT / 'sait/functions/go/[key].js').read_text('utf-8')
+if any(not re.search(rf"^  {k}: '", _go, re.M) for k in ['novosti', 'ekonomika'] + [z[1] for z in _rn['_AMAZON_SEZON']]): bad.append('реклама в Threads: нет ссылки /go/ у канала или товара')
+if sorted(m for z in _rn['_AMAZON_SEZON'] for m in z[0]) != list(range(1, 13)): bad.append('реклама: у Amazon не все месяцы')
+_u = {}; _kl = [_rn['_rekl_klyuch']('ничего особенного', _rn['_TH_MONEY'], _u) for _ in range(70)]
+if sum(k in ('novosti', 'ekonomika') for k in _kl) < 18 or any(a == b for a, b in zip(_kl, _kl[1:])): bad.append('реклама: каналов меньше четверти или повтор подряд')
+if _rn['_rekl_klyuch']('погибли два человека', _rn['_TH_MONEY'], {}) is not None: bad.append('реклама стоит под трагедией')
+if _rn['_rekl_klyuch']('продление ВНЖ', _rn['_TH_MONEY'], {'posl': ['yuristy']}) != 'novosti': bad.append('реклама: второй раз подряд юристы вместо канала')
+for _p, _l in (('threads', 500), ('twitter', 280), ('bluesky', 300)):
+    if any(len(_rn['_rekl_tekst'](k, _rn['REKL_SRC'][_p], {'v': v}, _odt.datetime(2027, m, 1))) > _l for k in set(_rn['_TH_MONEY']) for v in range(3) for m in (1, 4, 7)): bad.append(f'реклама {_p}: не влезает в лимит')
+_rs = {}; _rk = [_rn['_rekl_otvet'](_rs, 'twitter', 'текст', _odt.datetime(2027, 1, 4, h)) for h in (8, 13, 16, 20)]
+if [bool(x) for x in _rk] != [False, True, False, False] or _rn['_rekl_otvet'](_rs, 'twitter', 'текст', _odt.datetime(2027, 1, 5, 14)) or _rn['_rekl_otvet']({}, 'linkedin', 'т', _odt.datetime(2027, 1, 6, 14)): bad.append('реклама в X: не одна в день, стоит в день отеля или ушла в чужую сеть')
 if 'vyzhimka.yml' not in (ROOT / '.github/workflows/budilnik.yml').read_text('utf-8'): bad.append('будильник не запускает vyzhimka.yml')
 # 31.12.2026: пост про отель ждёт час после другого поста в Facebook, но не дольше 70 минут
 _tt = (ROOT / 'robot/textposts.py').read_text('utf-8'); _zl = []

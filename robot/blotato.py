@@ -189,10 +189,11 @@ _TH_LBL = {
  "novosti": "📰 Новости и законы Испании коротко в моём канале",
  "sait": "🏠 Аренда, покупка и все мои контакты"
 }
-_TH_URL = {'ekonomika': 'https://t.me/ispaniya_ekonomika', 'novosti': 'https://t.me/ispaniya_zakony',
-           'sait': 'https://kalmykovgroup.com/?src=th'}
+_TH_URL = {'sait': 'https://kalmykovgroup.com/?src='}   # 01.01.2027: каналы теперь через /go/novosti и /go/ekonomika, чтобы видеть нажатия по сетям
 # Круг и темы — копия sait/_kg/ads.js (круг Telegram-каналов) на 06.12.2026 + наши два канала через каждые 9 позиций + сайт
 _TH_TOPIC = [
+    ('бензин|дизел|автострад|платн\\S* дорог', 'avto'),   # 01.01.2027: «налог на бензин» — это не к юристам
+    ('легализац(?!\\S* (денег|средств|капитал))', 'yuristy'),   # легализация людей — юристы, денег — перевод денег (31.12.2026)
 # СНЯТО:expondo     ('(откры(ть|ва\\S*|л\\S*)|оборудован\\S*) (\\S+ ){0,2}(кафе|ресторан|бар([^а-яё]|$)|кофейн|пекарн|салон красоты|мастерск)|оборудован\\S* для (кухн|бизнес|мастерск)', 'expondo'),
     ('омологац|гомологац|(подтвер\\S*|признан\\S*) (\\S+ )?диплом|диплом\\S* (врач|медсест|инженер)|(врач|медсестр|инженер)\\S* (\\S+ )?(диплом|не хватает)', 'diplom'),
     ('переводчик|(при[её]м\\S*|запис\\S*|сходить|пойти) (к|у) врач|языков\\S* барьер', 'perevodchik'),
@@ -254,7 +255,7 @@ _TH_TOPIC = [
 _TH_RING = ["avto", "yuristy", "oteli", "espanole", "bilety", "vpn", "ipoteka", "transfer", "simbye", "kompensaciya", "zhile", "bagazh", "amazon", "trainline", "legalizaciya", "oteli", "novosti", "avto", "yuristy", "bilety", "aip", "muzei", "petplan", "paromy", "rastamozhka", "priehal", "euroace", "avtotur", "diplom", "perevodchik", "ekonomika", "oteli", "upravlenie", "axa", "kompensaciya", "sroki", "avto", "espanole", "ekskursii", "ipoteka", "bilety", "vpn", "novosti", "falyas", "bbva", "transfer", "arendagaid", "simbye", "oae", "bagazh", "zhile", "ekonomika"]  # 20.12.2026: та же концепция, калькулятора и разбора нет
 
 # 08.12.2026 (решение Евгения): текстовые посты в Threads залетают чаще роликов — под ними только денежная реклама (состав с 20.12.2026 — «Реклама и концовки — единая концепция»)
-_TH_MONEY = ["avto", "yuristy", "oteli", "espanole", "bilety", "ipoteka", "simbye", "vpn", "zhile", "kompensaciya", "yuristy", "avto", "rastamozhka", "transfer", "aip", "perevodchik", "diplom", "avtotur", "oteli", "legalizaciya", "bagazh", "euroace", "trainline", "yuristy", "bilety", "upravlenie", "axa", "zhile", "vpn", "oteli", "ipoteka", "falyas", "espanole"]  # 20.12.2026: единая концепция — половина поездки и VPN, юристы 10%, остальное партнёры, своё раз за круг
+_TH_MONEY = ["novosti", "avto", "oteli", "ekonomika", "yuristy", "bilety", "novosti", "vpn", "espanole", "ekonomika", "kompensaciya", "oteli", "novosti", "zhile", "transfer", "ekonomika", "amazon", "simbye", "novosti", "bilety", "ipoteka", "ekonomika", "yuristy", "trainline", "novosti", "oteli", "rastamozhka", "ekonomika", "avto", "amazon", "novosti", "vpn", "aip", "ekonomika", "bilety", "legalizaciya", "novosti", "bagazh", "yuristy", "oteli", "ekonomika", "euroace", "strahovka", "novosti", "avto", "amazon", "ekonomika", "oteli", "diplom", "kompensaciya", "novosti", "vpn", "upravlenie", "ekonomika", "bilety", "yuristy", "novosti", "transfer", "perevodchik", "simbye", "ekonomika", "oteli", "amazon", "novosti", "avtotur", "trainline", "yuristy", "ekonomika", "falyas", "axa"]  # 01.01.2027 (решение Евгения): перелив в Telegram, каналы почти треть круга, дальше поездки и VPN, партнёры, юристы, Amazon
 
 def _th_is_text(c):
     m = [str(u).lower() for u in (c.get('mediaUrls') or [])]
@@ -268,28 +269,81 @@ def _th_slovo(pat, low):
             return True
     return False
 
-def _th_ad(text, money=False):
-    key = None
-    low = (text or '').lower()[:400]
-    for pat, k in _TH_TOPIC:
-        if _th_slovo(pat, low):
-            key = k; break
-    if money and key not in _TH_MONEY:
-        key = None
-    if not key:
-        p = QUEUE / ('_threads_krug_money.txt' if money else '_threads_krug.txt')
-        ring = _TH_MONEY if money else _TH_RING
-        try:
-            i = int(p.read_text(encoding='utf-8').strip() or 0)
-        except Exception:
-            i = 0
-        key = ring[i % len(ring)]
-        try:
-            p.write_text(str(i + 1), encoding='utf-8')
-        except Exception:
-            pass
-    url = _TH_URL.get(key) or f'https://kalmykovgroup.com/go/{key}?src=th'
+# 01.01.2027 (решение Евгения): реклама ответом под текстами Threads, X и Bluesky. Из соцсетей зовём только в Telegram-каналы и на услуги.
+# Порядок: тема поста → если эта услуга уже стояла под одним из 2 прошлых постов, вместо неё Telegram-канал → темы нет, следующая по кругу.
+_TH_VAR = {
+ 'novosti': ["📰 Новости и законы Испании я каждый день коротко разбираю в Telegram, подписывайтесь",
+             "📰 Если вы живёте в Испании и не хотите пропустить новый закон или забастовку, подпишитесь на мой Telegram-канал",
+             "📰 Штрафы, документы и новые правила в Испании каждый день простыми словами в моём Telegram-канале"],
+ 'ekonomika': ["💶 Цены, налоги и пенсии в Испании каждый день простыми словами в моём Telegram-канале",
+               "💶 Если хотите понимать, что в Испании дорожает и что будет с налогами, подпишитесь на мой Telegram-канал",
+               "💶 Про свет, бензин, ипотеку и зарплаты в Испании коротко пишу каждый день в Telegram, подписывайтесь"],
+}
+# Amazon под текстами — вещь по сезону, а не общая витрина (ключи есть в sait/functions/go/[key].js)
+_AMAZON_SEZON = [((11, 12, 1, 2), 'osushitel', "🛒 Зимой в испанских квартирах бывает сыро и холодно. Осушители воздуха на Amazon, ссылка партнёрская"),
+                 ((5, 6, 7, 8, 9), 'ventilyator', "🛒 Ночью жарко спать, а кондиционера нет? Тихие вентиляторы на Amazon, ссылка партнёрская"),
+                 ((3, 4, 10), 'pauerbank', "🛒 Телефон садится в дороге или дома отключили свет? Пауэрбанки на Amazon, ссылка партнёрская")]
+_BEZ_REKLAMY = re.compile(r'\b(умер(ла|ли)?|смерт\S*|скончал\S*|погиб\S*|жертв\S*|траур\S*|теракт\S*|убит\S*|убийств\S*|похорон\S*|соцслужб\S*|изъя\S* (дет|реб)\S*|войн\S*)\b', re.I)
+_DENGI = re.compile(r'цен[аыу]|зарплат|пенси|меркадон|евро|€|налог|ипотек|euribor|дорож|дешев', re.I)
+
+def _rekl_klyuch(text, ring, u):
+    """Ключ рекламы под пост. u — учёт сети {'i': место в круге, 'posl': [2 последних]}; None — под этим постом рекламы нет."""
+    low = (text or '').lower()
+    if _BEZ_REKLAMY.search(low):
+        return None
+    posl = u.setdefault('posl', [])
+    key = next((k for pat, k in _TH_TOPIC if k in ring and _th_slovo(pat, low[:400])), None)
+    if key in posl:
+        kan = ['ekonomika', 'novosti'] if _DENGI.search(low) else ['novosti', 'ekonomika']
+        key = next((k for k in kan if k not in posl), None)
+    for _ in range(len(ring)):
+        if key:
+            break
+        k = ring[u.get('i', 0) % len(ring)]; u['i'] = u.get('i', 0) + 1
+        key = k if k not in posl else None
+    u['posl'] = (posl + [key])[-2:]
+    return key
+
+def _rekl_tekst(key, src, u=None, now=None):
+    if key == 'amazon':
+        m = (now or datetime.datetime.now()).month
+        _, k, lbl = next(x for x in _AMAZON_SEZON if m in x[0])
+        return f"{lbl}: https://kalmykovgroup.com/go/{k}?src={src}"
+    if key in _TH_VAR:
+        n = (u or {}).get('v', 0)
+        if u is not None:
+            u['v'] = n + 1
+        return f"{_TH_VAR[key][n % len(_TH_VAR[key])]}: https://kalmykovgroup.com/go/{key}?src={src}"
+    url = _TH_URL[key] + src if key in _TH_URL else f'https://kalmykovgroup.com/go/{key}?src={src}'
     return f"{_TH_LBL[key]}: {url}"
+
+# Сколько ответов с рекламой в день ставит робот. Threads: 3 на пробу 02.01.2027 (07.12 Blotato давал «Fatal»), вышли чисто — поднять до 99.
+# X: 1, весной аккаунт блокировали, похоже, из-за ссылок; в день поста «один отель» (там своя ссылка) ноль. Bluesky: 2, в день отеля 1.
+REKL_V_DEN = {'threads': 3, 'twitter': 1, 'bluesky': 2}
+REKL_S = '2027-01-02'
+REKL_SRC = {'threads': 'th', 'twitter': 'x', 'bluesky': 'bs'}
+REKL_CHAS = {'twitter': (12,), 'bluesky': (9, 18)}        # с какого часа можно первую, вторую
+def _rekl_otvet(s, p, text, now):
+    """Ответ-реклама под текстовый пост или None. Учёт «_rekl» в _blotato.json."""
+    den = f"{now:%Y-%m-%d}"
+    if p not in REKL_V_DEN or den < REKL_S:
+        return None
+    u = s.setdefault('_rekl', {}).setdefault(p, {})
+    if u.get('den') != den:
+        u.update(den=den, n=0)
+    lim = REKL_V_DEN[p] - (1 if p != 'threads' and _otel_den(den) else 0)
+    if u['n'] >= lim or (p in REKL_CHAS and now.hour < REKL_CHAS[p][u['n']]):
+        return None
+    key = _rekl_klyuch(text, _TH_MONEY, u)
+    if not key:
+        return None
+    u['n'] += 1
+    return key, _rekl_tekst(key, REKL_SRC[p], u, now)
+
+def _th_ad(text, money=False):
+    """Старый путь (ролики), выключен вместе с TH_ADS_ON."""
+    u = {}
+    return _rekl_tekst(_rekl_klyuch(text, _TH_MONEY if money else _TH_RING, u) or 'novosti', 'th', u)
 
 # 08.12.2026: ответ-реклама через Blotato выключен — с ним Threads отвечал «Fatal» (07.12: 4 ошибки, все у постов с рекламой, без рекламы — ни одной),
 # робот перевыкладывал и мог задвоить. Рекламу под постами ставит задача «Threads: реклама под постами» через браузер. Включить — True
@@ -1836,9 +1890,20 @@ def schedule_text(key, s):
                              'target': _text_target(p, text)},
                     'scheduledTime': at.astimezone().isoformat(timespec='seconds')}
             x['tries'] += 1
+            rekl = None
+            if x['tries'] == 1 and not re.search(r'kalmykovgroup|t\.me/|whatsapp', text, re.I):      # своя ссылка в посте — вторую не ставим; повтор после ошибки без рекламы
+                try:
+                    rekl = _rekl_otvet(s, p, text, now)
+                except Exception as ex:
+                    log(f"реклама ответом {p}: {str(ex)[:120]}")
+            if rekl:
+                body['post']['content']['additionalPosts'] = [{'text': rekl[1], 'mediaUrls': []}]
             try:
                 r = _req('POST', '/posts', body, key)
                 x.update(id=r.get('postSubmissionId'), status='отправлен', at=f"{at:%Y-%m-%d %H:%M}")
+                if rekl:
+                    x['reklama'] = rekl[0]
+                    log(f"BLOTATO реклама ответом {p} — {f.stem}: {rekl[0]}")
                 if p == 'threads':
                     x['head'] = text[:200]      # 07.12.2026: для проверки профиля при «Fatal»
                 x.pop('error', None)
