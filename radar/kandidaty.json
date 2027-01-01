@@ -1,13 +1,13 @@
 {
- "obnovleno": "2027-01-01T18:28Z",
+ "obnovleno": "2027-01-01T18:48Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 9 свежих",
-  "RTVE: 2 подходящих из 58 свежих",
+  "EFE: 2 подходящих из 6 свежих",
+  "RTVE: 1 подходящих из 40 свежих",
   "El País: 0 подходящих из 4 свежих",
-  "El Mundo: 0 подходящих из 6 свежих",
-  "20minutos: 3 подходящих из 14 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "El Mundo: 0 подходящих из 4 свежих",
+  "20minutos: 2 подходящих из 19 свежих",
+  "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
@@ -47,7 +47,7 @@
    ]
   },
   {
-   "tema": "Cuba reconoce que fabricaba drones en el complejo atacado por EE.UU. pero niega su carácter \"ofensivo\" - RTVE.es",
+   "tema": "Cuba reconoce que fabricaba drones en el complejo atacado por EE.UU, pero niega su carácter \"ofensivo\" - RTVE.es",
    "izdaniy": 1,
    "izdaniya": [
     "RTVE"
@@ -55,6 +55,7 @@
    "pervoe": "2027-01-01T18:02Z",
    "poslednee": "2027-01-01T18:02Z",
    "ssylki": [
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ3B5NVpVWjZQcUU1U181em8zeVpaVG9qRHZSMzZpWVF5UUNxa2R5dzNzdElKdWg3UmtfR2V2dTdtN1dmYWl6bm5VMDBuTkdXTTBNNU5PYmFSa19nSHd6Z0VSSDZ3dTVjMDBfd3NUdEpzZWktU3dHT0JwN0IzdzNSLUVydzFSaFllMUQzdTU2YWJlRTEySndaQmdzTkU4eS05VmtGdWlRcWlSQVlPZzI5T0pjU1lRUQ?oc=5",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ3B5NVpVWjZQcUU1U181em8zeVpaVG9qRHZSMzZpWVF5UUNxa2R5dzNzdElKdWg3UmtfR2V2dTdtN1dmYWl6bm5VMDBuTkdXTTBNNU5PYmFSa19nSHd6Z0VSSDZ3dTVjMDBfd3NUdEpzZWktU3dHT0JwN0IzdzNSLUVydzFSaFllMUQzdTU2YWJlRTEySndaQmdzTkU4eS05VmtGdWlRcWlSQVlPZzI5T0pjU1lRUQ?oc=5"
    ],
    "zametki": [
@@ -63,6 +64,32 @@
      "zagolovok": "Cuba reconoce que fabricaba drones en el complejo atacado por EE.UU. pero niega su carácter \"ofensivo\" - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ3B5NVpVWjZQcUU1U181em8zeVpaVG9qRHZSMzZpWVF5UUNxa2R5dzNzdElKdWg3UmtfR2V2dTdtN1dmYWl6bm5VMDBuTkdXTTBNNU5PYmFSa19nSHd6Z0VSSDZ3dTVjMDBfd3NUdEpzZWktU3dHT0JwN0IzdzNSLUVydzFSaFllMUQzdTU2YWJlRTEySndaQmdzTkU4eS05VmtGdWlRcWlSQVlPZzI5T0pjU1lRUQ?oc=5",
      "vremya": "2027-01-01T18:02Z"
+    },
+    {
+     "izd": "RTVE",
+     "zagolovok": "Cuba reconoce que fabricaba drones en el complejo atacado por EE.UU, pero niega su carácter \"ofensivo\" - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ3B5NVpVWjZQcUU1U181em8zeVpaVG9qRHZSMzZpWVF5UUNxa2R5dzNzdElKdWg3UmtfR2V2dTdtN1dmYWl6bm5VMDBuTkdXTTBNNU5PYmFSa19nSHd6Z0VSSDZ3dTVjMDBfd3NUdEpzZWktU3dHT0JwN0IzdzNSLUVydzFSaFllMUQzdTU2YWJlRTEySndaQmdzTkU4eS05VmtGdWlRcWlSQVlPZzI5T0pjU1lRUQ?oc=5",
+     "vremya": "2027-01-01T18:02Z"
+    }
+   ]
+  },
+  {
+   "tema": "Un lotero de Alhaurín de la Torre reparte un premio de la Bonoloto el día de su cumpleaños",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2027-01-01T17:01Z",
+   "poslednee": "2027-01-01T17:01Z",
+   "ssylki": [
+    "https://www.20minutos.es/andalucia/malaga/un-lotero-alhaurin-torre-reparte-un-premio-bonoloto-42-576-euros-dia-su-cumpleanos_7079672_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Un lotero de Alhaurín de la Torre reparte un premio de la Bonoloto el día de su cumpleaños",
+     "ssylka": "https://www.20minutos.es/andalucia/malaga/un-lotero-alhaurin-torre-reparte-un-premio-bonoloto-42-576-euros-dia-su-cumpleanos_7079672_0.html",
+     "vremya": "2027-01-01T17:01Z"
     }
    ]
   },
@@ -237,46 +264,6 @@
      "zagolovok": "CCOO destaca un \"amplio\" seguimiento en la segunda huelga de 'riders' pese a las denuncias de \"represalias\"",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ccoo-destaca-un-amplio-seguimiento-segunda-huelga-riders-pese-las-denuncias-represalias_7079645_0.html",
      "vremya": "2027-01-01T13:58Z"
-    }
-   ]
-  },
-  {
-   "tema": "Cuánto suben las pensiones y el salario mínimo en 2027",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2027-01-01T12:44Z",
-   "poslednee": "2027-01-01T12:44Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2027/01/01/cuanto-suben-pensiones-salario-minimo-2027.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "Cuánto suben las pensiones y el salario mínimo en 2027",
-     "ssylka": "https://www.expansion.com/economia/2027/01/01/cuanto-suben-pensiones-salario-minimo-2027.html",
-     "vremya": "2027-01-01T12:44Z"
-    }
-   ]
-  },
-  {
-   "tema": "Una persona muere el día de Año Nuevo en el incendio de una vivienda de Sanlúcar",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2027-01-01T12:29Z",
-   "poslednee": "2027-01-01T12:29Z",
-   "ssylki": [
-    "https://www.20minutos.es/andalucia/cadiz/una-persona-muere-dia-ano-nuevo-incendio-una-vivienda-sanlucar_7079633_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Una persona muere el día de Año Nuevo en el incendio de una vivienda de Sanlúcar",
-     "ssylka": "https://www.20minutos.es/andalucia/cadiz/una-persona-muere-dia-ano-nuevo-incendio-una-vivienda-sanlucar_7079633_0.html",
-     "vremya": "2027-01-01T12:29Z"
     }
    ]
   }
