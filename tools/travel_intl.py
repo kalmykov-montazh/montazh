@@ -59,8 +59,9 @@ def sections(lang):
             (('SAILO', '/go/sailo?src=katalog-' + lang), 'Rent a boat or a yacht for a day or a week, with or without a skipper, in Valencia, the Balearics and 1000 places worldwide', 'Alquila un barco o un velero por un día o una semana, con o sin patrón, en Valencia, Baleares y 1000 destinos del mundo')]),
         ('Travel insurance', 'Seguro de viaje', 'photo-1527631746610-bca00a040d60', [
             ('insurance2', 'Travel medical insurance online in a couple of minutes', 'Seguro médico de viaje online en un par de minutos'),
-            (('AXA', '/go/axa?src=katalog-' + lang), 'Travel insurance from a big insurer, policy by email right after payment', 'Seguro de viaje de una gran aseguradora, la póliza llega por email al pagar'),
-            (('IATI' if lang == 'es' else 'IATI Insurance', '/go/' + ('iati' if lang == 'es' else 'iatiglobal') + '?src=katalog-' + lang), 'Travel medical insurance, options for long trips and visas', 'Seguro médico de viaje, opciones para viajes largos y visados')]),
+            # 01.01.2027 (Евгений): IATI первой, пока Avast блокирует сайт AXA (URL:Blacklist). Разблокируют — вернуть AXA выше
+            (('IATI' if lang == 'es' else 'IATI Insurance', '/go/' + ('iati' if lang == 'es' else 'iatiglobal') + '?src=katalog-' + lang), 'Travel medical insurance, options for long trips and visas', 'Seguro médico de viaje, opciones para viajes largos y visados'),
+            (('AXA', '/go/axa?src=katalog-' + lang), 'Travel insurance from a big insurer, policy by email right after payment', 'Seguro de viaje de una gran aseguradora, la póliza llega por email al pagar')]),
         ('Flight delayed or cancelled', 'Vuelo retrasado o cancelado', 'photo-1530521954074-e64f6810b32d', [
             ('claim', 'Under EU rules a delay of 3+ hours may entitle you to compensation. They check and claim for you', 'Con las normas de la UE, un retraso de 3 horas o más puede dar derecho a compensación. Lo revisan y reclaman por ti'),
             ('claim2', 'Another service that checks your flight and files the claim', 'Otro servicio que revisa tu vuelo y presenta la reclamación'),
