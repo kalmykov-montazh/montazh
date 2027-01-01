@@ -1,53 +1,16 @@
 {
- "obnovleno": "2027-01-01T16:06Z",
+ "obnovleno": "2027-01-01T16:27Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 8 свежих",
-  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
-  "RTVE: 0 подходящих из 0 свежих",
+  "EFE: 0 подходящих из 7 свежих",
+  "RTVE: 0 подходящих из 20 свежих",
   "El País: 0 подходящих из 1 свежих",
-  "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 1 подходящих из 4 свежих",
+  "El Mundo: 0 подходящих из 4 свежих",
+  "20minutos: 1 подходящих из 8 свежих",
   "Europa Press: 1 подходящих из 1 свежих",
-  "Expansión: 0 подходящих из 0 свежих"
+  "Expansión: 1 подходящих из 1 свежих"
  ],
  "temy": [
-  {
-   "tema": "La borrasca Eric pone en aviso a casi toda España por viento, oleaje, lluvia y nieve",
-   "izdaniy": 3,
-   "izdaniya": [
-    "EFE",
-    "El Mundo",
-    "Europa Press"
-   ],
-   "pervoe": "2027-01-01T10:15Z",
-   "poslednee": "2027-01-01T15:29Z",
-   "ssylki": [
-    "https://www.elmundo.es/espana/2027/01/01/6b375b06e4d4d859588b4581.html",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWJndExuNlBtSkQ5OE5oSnpiVHFhLVVXSXlHa1BkSlhrdlVCZUR5MzlZa0FiVm1GLWhWOU1NUnFzQkdPMjhSSzhDdUY4NGdfaF9fdFUzZ25fNnVIazlXcGhQWS1xa2tFZ0JUclNXNWoycHhaMFdHN05PRENMdmVjUUpNeDFYVzdlbFE?oc=5",
-    "https://www.europapress.es/sociedad/noticia-borrasca-eric-pone-aviso-casi-toda-espana-viento-oleaje-lluvia-nieve-20270101162948.html"
-   ],
-   "zametki": [
-    {
-     "izd": "El Mundo",
-     "zagolovok": "El 2027 arranca con diez CCAA en aviso por olas, nieve y viento, con nivel naranja en el Cantábrico y Galicia",
-     "ssylka": "https://www.elmundo.es/espana/2027/01/01/6b375b06e4d4d859588b4581.html",
-     "vremya": "2027-01-01T10:15Z"
-    },
-    {
-     "izd": "EFE",
-     "zagolovok": "La Aemet activa avisos por viento, nieve y lluvia en 11 comunidades, 4 en naranja por oleaje - EFE - Agencia de noticias",
-     "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWJndExuNlBtSkQ5OE5oSnpiVHFhLVVXSXlHa1BkSlhrdlVCZUR5MzlZa0FiVm1GLWhWOU1NUnFzQkdPMjhSSzhDdUY4NGdfaF9fdFUzZ25fNnVIazlXcGhQWS1xa2tFZ0JUclNXNWoycHhaMFdHN05PRENMdmVjUUpNeDFYVzdlbFE?oc=5",
-     "vremya": "2027-01-01T10:25Z"
-    },
-    {
-     "izd": "Europa Press",
-     "zagolovok": "La borrasca Eric pone en aviso a casi toda España por viento, oleaje, lluvia y nieve",
-     "ssylka": "https://www.europapress.es/sociedad/noticia-borrasca-eric-pone-aviso-casi-toda-espana-viento-oleaje-lluvia-nieve-20270101162948.html",
-     "vremya": "2027-01-01T15:29Z"
-    }
-   ]
-  },
   {
    "tema": "La cuenta atrás del Congreso para investir a Feijóo: constitución de los grupos el 4 de enero, consultas de candidato el 7 y voto el 13",
    "izdaniy": 2,
@@ -129,6 +92,46 @@
      "zagolovok": "Casa 47 sólo ha cerrado en 2026 contratos de alquiler asequible para 125 viviendas de las casi 1.600 que ha ofertado en un año",
      "ssylka": "https://www.20minutos.es/nacional/casa-47-solo-ha-cerrado-2026-contratos-alquiler-asequible-para-125-viviendas-las-casi-1-600-que-ha-ofertado-un-ano_7079632_0.html",
      "vremya": "2027-01-01T12:24Z"
+    }
+   ]
+  },
+  {
+   "tema": "SMI, IVA para autónomos e impuesto a banca: las novedades fiscales de 2027",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Expansión"
+   ],
+   "pervoe": "2027-01-01T16:05Z",
+   "poslednee": "2027-01-01T16:05Z",
+   "ssylki": [
+    "https://www.expansion.com/economia/2027/01/01/smi-iva-autonomos-e-impuesto-banca-novedades-fiscales-2027.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Expansión",
+     "zagolovok": "SMI, IVA para autónomos e impuesto a banca: las novedades fiscales de 2027",
+     "ssylka": "https://www.expansion.com/economia/2027/01/01/smi-iva-autonomos-e-impuesto-banca-novedades-fiscales-2027.html",
+     "vremya": "2027-01-01T16:05Z"
+    }
+   ]
+  },
+  {
+   "tema": "La borrasca Eric pone en aviso a casi toda España por viento, oleaje, lluvia y nieve",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2027-01-01T15:29Z",
+   "poslednee": "2027-01-01T15:29Z",
+   "ssylki": [
+    "https://www.europapress.es/sociedad/noticia-borrasca-eric-pone-aviso-casi-toda-espana-viento-oleaje-lluvia-nieve-20270101162948.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "La borrasca Eric pone en aviso a casi toda España por viento, oleaje, lluvia y nieve",
+     "ssylka": "https://www.europapress.es/sociedad/noticia-borrasca-eric-pone-aviso-casi-toda-espana-viento-oleaje-lluvia-nieve-20270101162948.html",
+     "vremya": "2027-01-01T15:29Z"
     }
    ]
   },
@@ -269,46 +272,6 @@
      "zagolovok": "La comunidad educativa pide para 2027 que el nuevo Gobierno recupere el diálogo y mejore la financiación",
      "ssylka": "https://www.europapress.es/sociedad/noticia-comunidad-educativa-pide-2027-nuevo-gobierno-recupere-dialogo-mejore-financiacion-20270101114452.html",
      "vremya": "2027-01-01T10:44Z"
-    }
-   ]
-  },
-  {
-   "tema": "SMI sin IRPF, IVA anual para autónomos o prórroga del impuesto a banca, entre las novedades fiscales de 2027",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2027-01-01T10:19Z",
-   "poslednee": "2027-01-01T10:19Z",
-   "ssylki": [
-    "https://www.europapress.es/economia/fiscal-00347/noticia-smi-irpf-iva-anual-autonomos-prorroga-impuesto-banca-novedades-fiscales-2027-20270101111951.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "SMI sin IRPF, IVA anual para autónomos o prórroga del impuesto a banca, entre las novedades fiscales de 2027",
-     "ssylka": "https://www.europapress.es/economia/fiscal-00347/noticia-smi-irpf-iva-anual-autonomos-prorroga-impuesto-banca-novedades-fiscales-2027-20270101111951.html",
-     "vremya": "2027-01-01T10:19Z"
-    }
-   ]
-  },
-  {
-   "tema": "Cuota de autónomos en 2027: cuánto pagarán este año a la Seguridad Social",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2027-01-01T10:18Z",
-   "poslednee": "2027-01-01T10:18Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2027/01/01/cuota-autonomos-2027-cuanto-pagaran-ano-seguridad-social.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "Cuota de autónomos en 2027: cuánto pagarán este año a la Seguridad Social",
-     "ssylka": "https://www.expansion.com/economia/2027/01/01/cuota-autonomos-2027-cuanto-pagaran-ano-seguridad-social.html",
-     "vremya": "2027-01-01T10:18Z"
     }
    ]
   }
