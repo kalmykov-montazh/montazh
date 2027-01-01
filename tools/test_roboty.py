@@ -549,6 +549,8 @@ for _x in ast.parse(_bs).body:
     if set(_im) & {'_TH_LBL', '_TH_URL', '_TH_TOPIC', '_TH_MONEY', '_TH_VAR', '_AMAZON_SEZON', '_BEZ_REKLAMY', '_KANALY', '_th_slovo', '_rekl_klyuch', '_rekl_tekst', '_rekl_otvet', 'REKL_V_DEN', 'REKL_S', 'REKL_SRC', 'REKL_CHAS'}: exec(compile(ast.Module([_x], []), 'rekl', 'exec'), _rn)
 _go = (ROOT / 'sait/functions/go/[key].js').read_text('utf-8')
 if any(not re.search(rf"^  {k}: '", _go, re.M) for k in ['novosti', 'ekonomika'] + [z[1] for z in _rn['_AMAZON_SEZON']]): bad.append('реклама в Threads: нет ссылки /go/ у канала или товара')
+_srv = re.search(r'^const SERVICES = \{(.*?)^\};', _go, re.M | re.S)[1]; _kk = re.findall(r"^  '?([a-z0-9-]+)'?: ", _srv, re.M)
+if len(_kk) != len(set(_kk)): bad.append('ссылки /go/: один ключ записан дважды, второй молча перебивает первый: ' + ', '.join(sorted({k for k in _kk if _kk.count(k) > 1})))
 if sorted(m for z in _rn['_AMAZON_SEZON'] for m in z[0]) != list(range(1, 13)): bad.append('реклама: у Amazon не все месяцы')
 _u = {}; _kl = [_rn['_rekl_klyuch']('ничего особенного', _rn['_TH_MONEY'], _u) for _ in range(70)]
 if not 11 <= sum(k in ('novosti', 'ekonomika') for k in _kl) <= 15 or any(sum(k in ('novosti', 'ekonomika') for k in _kl[i:i + 10]) > 2 for i in range(61)) or any(a == b for a, b in zip(_kl, _kl[1:])): bad.append('реклама: каналов не 20 % или повтор подряд')

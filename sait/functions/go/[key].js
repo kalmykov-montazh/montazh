@@ -57,7 +57,7 @@ const SERVICES = {
   // 01.01.2027 (Евгений: перелив из Threads, X и Bluesky в Telegram): каналы через сайт, чтобы видеть нажатия по ?src=th|x|bs
   novosti: 'https://t.me/ispaniya_zakony',
   ekonomika: 'https://t.me/ispaniya_ekonomika',
-  osushitel: 'https://www.amazon.es/s?k=deshumidificador+casa+silencioso&tag=kalmykovgroup-21', // 01.01.2027: Amazon по сезону под текстами (robot/blotato.py, _AMAZON_SEZON)
+  osushitelamz: 'https://www.amazon.es/s?k=deshumidificador+casa+silencioso&tag=kalmykovgroup-21', // 01.01.2027: Amazon по сезону под текстами (robot/blotato.py, _AMAZON_SEZON)
   ventilyator: 'https://www.amazon.es/s?k=ventilador+silencioso+dormitorio&tag=kalmykovgroup-21',
   pauerbank: 'https://www.amazon.es/s?k=bateria+externa+carga+rapida&tag=kalmykovgroup-21',
   sait: 'https://kalmykovgroup.com/', // 28.12.2026: сторис «Открыть сайт», метка ig-s11
@@ -158,7 +158,6 @@ const SERVICES = {
   // 01.01.2027 (Евгений): временно IATI, сайт AXA блокирует Avast (URL:Blacklist). Разблокируют — вернуть p=343758
   'strahovka-poezdka': 'https://clk.tradedoubler.com/click?p=403039&a=3512101', // 11.12.2026 02:00 Евгений: главная страховка в поездку — AXA (10 %, кука 30 дней; у IATI кука 7 дней), IATI вторая кнопка
   // 02.12.2026 (решение Евгения): весь большой круг рекламы под постами каналов (sait/_kg/ads.js). Поездки — партнёрские ссылки Travelpayouts.
-  muzei: 'https://kalmykovgroup.com/go/tp/getyourguide/uFPhTm0U?erid=2VtzqwNw26b',
   tiqets: 'https://kalmykovgroup.com/go/tp/tiqets/jCDU7hSV?erid=2VtzqvcvbVq',
   audiogid: 'https://kalmykovgroup.com/go/tp/wegotrip/c3P0dkTd?erid=2VtzqvrGV2w',
   sputnik: 'https://kalmykovgroup.com/go/tp/sputnik8/Ynxcbe82?erid=2Vtzqw76MrP',
