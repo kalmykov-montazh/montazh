@@ -1,14 +1,14 @@
 {
- "obnovleno": "2027-01-01T14:26Z",
+ "obnovleno": "2027-01-01T14:46Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 14 свежих",
-  "RTVE: 0 подходящих из 31 свежих",
-  "El País: 0 подходящих из 9 свежих",
-  "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 2 подходящих из 12 свежих",
+  "EFE: 0 подходящих из 13 свежих",
+  "RTVE: 0 подходящих из 37 свежих",
+  "El País: 0 подходящих из 6 свежих",
+  "El Mundo: 0 подходящих из 3 свежих",
+  "20minutos: 1 подходящих из 7 свежих",
   "Europa Press: 0 подходящих из 1 свежих",
-  "Expansión: 1 подходящих из 1 свежих"
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
@@ -53,20 +53,13 @@
     "20minutos",
     "El Mundo"
    ],
-   "pervoe": "2027-01-01T08:42Z",
+   "pervoe": "2027-01-01T09:03Z",
    "poslednee": "2027-01-01T12:29Z",
    "ssylki": [
-    "https://www.20minutos.es/andalucia/jaen/fallece-un-hombre-incendio-una-vivienda-peal-becerro_7079594_0.html",
     "https://www.elmundo.es/andalucia/2027/01/01/6b376a7321efa068238b4571.html",
     "https://www.20minutos.es/andalucia/cadiz/una-persona-muere-dia-ano-nuevo-incendio-una-vivienda-sanlucar_7079633_0.html"
    ],
    "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Muere un anciano con movilidad reducida en el incendio de una vivienda en un municipio de Jaén",
-     "ssylka": "https://www.20minutos.es/andalucia/jaen/fallece-un-hombre-incendio-una-vivienda-peal-becerro_7079594_0.html",
-     "vremya": "2027-01-01T08:42Z"
-    },
     {
      "izd": "El Mundo",
      "zagolovok": "Muere un hombre en un incendio en una vivienda en Peal de Becerro (Jaén)",
@@ -409,26 +402,6 @@
      "zagolovok": "Los 'riders' vuelven a la huelga en Año Nuevo para reclamar condiciones laborales dignas - RTVE.es",
      "ssylka": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWUMtRUtSNHJCaDZEd0FFMGs2Wi1HR3BCdk5vS3QyaldQZlJ6YkphdDFLYUtUZnFlWkU2aHdOWnExNjFzdGdzMng1X0pmaG5QRnBhM0RxMk9maXpDOTNhYXE1XzE3VTEwemF6WWxBMDJkX2V0NnhraDdrZXBXYnhfOV9rb3k5MURfVEFRa1dmM2JHQlJsOHBlTTB6cVlmbENpYUhVNk9TcS0?oc=5",
      "vremya": "2027-01-01T09:04Z"
-    }
-   ]
-  },
-  {
-   "tema": "La pensión de viudedad se puede seguir cobrando aunque vuelvas a trabajar y tengas un buen sueldo",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Expansión"
-   ],
-   "pervoe": "2027-01-01T08:33Z",
-   "poslednee": "2027-01-01T08:33Z",
-   "ssylki": [
-    "https://www.expansion.com/economia/2027/01/01/pension-viudedad-seguir-cobrando-vuelvas-trabajar-tengas-buen-sueldo.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Expansión",
-     "zagolovok": "La pensión de viudedad se puede seguir cobrando aunque vuelvas a trabajar y tengas un buen sueldo",
-     "ssylka": "https://www.expansion.com/economia/2027/01/01/pension-viudedad-seguir-cobrando-vuelvas-trabajar-tengas-buen-sueldo.html",
-     "vremya": "2027-01-01T08:33Z"
     }
    ]
   }
