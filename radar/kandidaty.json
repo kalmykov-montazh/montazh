@@ -1,14 +1,14 @@
 {
- "obnovleno": "2027-01-01T12:44Z",
+ "obnovleno": "2027-01-01T13:04Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 1 подходящих из 12 свежих",
-  "RTVE: 0 подходящих из 41 свежих",
-  "El País: 0 подходящих из 6 свежих",
-  "El Mundo: 2 подходящих из 13 свежих",
-  "20minutos: 2 подходящих из 29 свежих",
-  "Europa Press: 4 подходящих из 7 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "EFE: 1 подходящих из 15 свежих",
+  "RTVE: 0 подходящих из 48 свежих",
+  "El País: 0 подходящих из 5 свежих",
+  "El Mundo: 2 подходящих из 12 свежих",
+  "20minutos: 3 подходящих из 21 свежих",
+  "Europa Press: 3 подходящих из 6 свежих",
+  "Expansión: 1 подходящих из 2 свежих"
  ],
  "temy": [
   {
@@ -58,6 +58,69 @@
      "zagolovok": "La Aemet activa avisos por viento, nieve y lluvia en 11 comunidades, 4 en naranja por oleaje - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWJndExuNlBtSkQ5OE5oSnpiVHFhLVVXSXlHa1BkSlhrdlVCZUR5MzlZa0FiVm1GLWhWOU1NUnFzQkdPMjhSSzhDdUY4NGdfaF9fdFUzZ25fNnVIazlXcGhQWS1xa2tFZ0JUclNXNWoycHhaMFdHN05PRENMdmVjUUpNeDFYVzdlbFE?oc=5",
      "vremya": "2027-01-01T10:25Z"
+    }
+   ]
+  },
+  {
+   "tema": "Cuánto suben las pensiones y el salario mínimo en 2027",
+   "izdaniy": 2,
+   "izdaniya": [
+    "Expansión",
+    "RTVE"
+   ],
+   "pervoe": "2027-01-01T07:23Z",
+   "poslednee": "2027-01-01T12:44Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR2M2VWp6SG03ei1Ia0R0eXVfdUVDMzJ1WkpvWVdPbEhDeUk3b3M2S3IxOFY3N3pXbWRnU1FEUTF6eHI0bXppNFJtNk5RdGJjQUVzQ1RxSzRvbG50NkhkMW9JVzNYckVIZUVRU1ZZVVVQYzJHb1RtRzJEX09XMFo1bjJBQTNkQWYtMktTSDZjb2o4V2Y4a0VGbFM0VEo5NXBLdFhJNDlydXJCOHRXUDBQMnhSaw?oc=5",
+    "https://www.expansion.com/economia/2027/01/01/cuanto-suben-pensiones-salario-minimo-2027.html"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "Claves del salario mínimo en 2027: cuánto sube, quién no pagará IRPF y qué proponen PP y Vox - RTVE.es",
+     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR2M2VWp6SG03ei1Ia0R0eXVfdUVDMzJ1WkpvWVdPbEhDeUk3b3M2S3IxOFY3N3pXbWRnU1FEUTF6eHI0bXppNFJtNk5RdGJjQUVzQ1RxSzRvbG50NkhkMW9JVzNYckVIZUVRU1ZZVVVQYzJHb1RtRzJEX09XMFo1bjJBQTNkQWYtMktTSDZjb2o4V2Y4a0VGbFM0VEo5NXBLdFhJNDlydXJCOHRXUDBQMnhSaw?oc=5",
+     "vremya": "2027-01-01T07:23Z"
+    },
+    {
+     "izd": "Expansión",
+     "zagolovok": "Cuánto suben las pensiones y el salario mínimo en 2027",
+     "ssylka": "https://www.expansion.com/economia/2027/01/01/cuanto-suben-pensiones-salario-minimo-2027.html",
+     "vremya": "2027-01-01T12:44Z"
+    }
+   ]
+  },
+  {
+   "tema": "Una persona muere el día de Año Nuevo en el incendio de una vivienda de Sanlúcar",
+   "izdaniy": 2,
+   "izdaniya": [
+    "20minutos",
+    "El Mundo"
+   ],
+   "pervoe": "2027-01-01T08:42Z",
+   "poslednee": "2027-01-01T12:29Z",
+   "ssylki": [
+    "https://www.20minutos.es/andalucia/jaen/fallece-un-hombre-incendio-una-vivienda-peal-becerro_7079594_0.html",
+    "https://www.elmundo.es/andalucia/2027/01/01/6b376a7321efa068238b4571.html",
+    "https://www.20minutos.es/andalucia/cadiz/una-persona-muere-dia-ano-nuevo-incendio-una-vivienda-sanlucar_7079633_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "Muere un anciano con movilidad reducida en el incendio de una vivienda en un municipio de Jaén",
+     "ssylka": "https://www.20minutos.es/andalucia/jaen/fallece-un-hombre-incendio-una-vivienda-peal-becerro_7079594_0.html",
+     "vremya": "2027-01-01T08:42Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Muere un hombre en un incendio en una vivienda en Peal de Becerro (Jaén)",
+     "ssylka": "https://www.elmundo.es/andalucia/2027/01/01/6b376a7321efa068238b4571.html",
+     "vremya": "2027-01-01T09:03Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "Una persona muere el día de Año Nuevo en el incendio de una vivienda de Sanlúcar",
+     "ssylka": "https://www.20minutos.es/andalucia/cadiz/una-persona-muere-dia-ano-nuevo-incendio-una-vivienda-sanlucar_7079633_0.html",
+     "vremya": "2027-01-01T12:29Z"
     }
    ]
   },
@@ -121,34 +184,6 @@
      "zagolovok": "Los Presupuestos de 2023 se prorrogan hoy 'de facto' por cuarta vez a la espera de las cuentas del nuevo Gobierno",
      "ssylka": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-presupuestos-2023-se-prorrogan-este-viernes-facto-por-cuarta-vez-espera-las-cuentas-nuevo-gobierno_7079608_0.html",
      "vremya": "2027-01-01T10:51Z"
-    }
-   ]
-  },
-  {
-   "tema": "Muere un hombre en un incendio en una vivienda en Peal de Becerro (Jaén)",
-   "izdaniy": 2,
-   "izdaniya": [
-    "20minutos",
-    "El Mundo"
-   ],
-   "pervoe": "2027-01-01T08:42Z",
-   "poslednee": "2027-01-01T09:03Z",
-   "ssylki": [
-    "https://www.20minutos.es/andalucia/jaen/fallece-un-hombre-incendio-una-vivienda-peal-becerro_7079594_0.html",
-    "https://www.elmundo.es/andalucia/2027/01/01/6b376a7321efa068238b4571.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "Muere un anciano con movilidad reducida en el incendio de una vivienda en un municipio de Jaén",
-     "ssylka": "https://www.20minutos.es/andalucia/jaen/fallece-un-hombre-incendio-una-vivienda-peal-becerro_7079594_0.html",
-     "vremya": "2027-01-01T08:42Z"
-    },
-    {
-     "izd": "El Mundo",
-     "zagolovok": "Muere un hombre en un incendio en una vivienda en Peal de Becerro (Jaén)",
-     "ssylka": "https://www.elmundo.es/andalucia/2027/01/01/6b376a7321efa068238b4571.html",
-     "vremya": "2027-01-01T09:03Z"
     }
    ]
   },
@@ -416,33 +451,6 @@
      "zagolovok": "La pensión de viudedad se puede seguir cobrando aunque vuelvas a trabajar y tengas un buen sueldo",
      "ssylka": "https://www.expansion.com/economia/2027/01/01/pension-viudedad-seguir-cobrando-vuelvas-trabajar-tengas-buen-sueldo.html",
      "vremya": "2027-01-01T08:33Z"
-    }
-   ]
-  },
-  {
-   "tema": "Claves del salario mínimo en 2027: cuánto sube, quién no pagará IRPF y qué proponen PP y Vox - RTVE.es",
-   "izdaniy": 1,
-   "izdaniya": [
-    "RTVE"
-   ],
-   "pervoe": "2027-01-01T07:00Z",
-   "poslednee": "2027-01-01T07:23Z",
-   "ssylki": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYkdydmRuUEtNb0lpeFp1MXRkazBndVhRaWFTbUxxVTViRzdwUW9lOHVsLTJtWmQ0R084Vi1mSkszdDNpd3o1ZGhDSUFER2MyUjlJSUJ0MjdncmFpcTJTR1B3ZTNHV0J1WWNQWnhGWHNVazREX1hnS0t3R0NwcGIxQ2Z2ZWc3bHh2MVZaLUJ0Yw?oc=5",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR2M2VWp6SG03ei1Ia0R0eXVfdUVDMzJ1WkpvWVdPbEhDeUk3b3M2S3IxOFY3N3pXbWRnU1FEUTF6eHI0bXppNFJtNk5RdGJjQUVzQ1RxSzRvbG50NkhkMW9JVzNYckVIZUVRU1ZZVVVQYzJHb1RtRzJEX09XMFo1bjJBQTNkQWYtMktTSDZjb2o4V2Y4a0VGbFM0VEo5NXBLdFhJNDlydXJCOHRXUDBQMnhSaw?oc=5"
-   ],
-   "zametki": [
-    {
-     "izd": "RTVE",
-     "zagolovok": "Qué sube y qué baja en 2027: de las pensiones y los salarios a las hipotecas y el transporte - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYkdydmRuUEtNb0lpeFp1MXRkazBndVhRaWFTbUxxVTViRzdwUW9lOHVsLTJtWmQ0R084Vi1mSkszdDNpd3o1ZGhDSUFER2MyUjlJSUJ0MjdncmFpcTJTR1B3ZTNHV0J1WWNQWnhGWHNVazREX1hnS0t3R0NwcGIxQ2Z2ZWc3bHh2MVZaLUJ0Yw?oc=5",
-     "vremya": "2027-01-01T07:00Z"
-    },
-    {
-     "izd": "RTVE",
-     "zagolovok": "Claves del salario mínimo en 2027: cuánto sube, quién no pagará IRPF y qué proponen PP y Vox - RTVE.es",
-     "ssylka": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR2M2VWp6SG03ei1Ia0R0eXVfdUVDMzJ1WkpvWVdPbEhDeUk3b3M2S3IxOFY3N3pXbWRnU1FEUTF6eHI0bXppNFJtNk5RdGJjQUVzQ1RxSzRvbG50NkhkMW9JVzNYckVIZUVRU1ZZVVVQYzJHb1RtRzJEX09XMFo1bjJBQTNkQWYtMktTSDZjb2o4V2Y4a0VGbFM0VEo5NXBLdFhJNDlydXJCOHRXUDBQMnhSaw?oc=5",
-     "vremya": "2027-01-01T07:23Z"
     }
    ]
   },
