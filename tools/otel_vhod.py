@@ -127,6 +127,7 @@ def cel(s, j):
 def telo(s, j, acc, media, t):
     return {'post': {'accountId': acc, 'content': {'text': j['teksty'][s].strip(), 'mediaUrls': media, 'platform': s}, 'target': cel(s, j)}, 'scheduledTime': (t + datetime.timedelta(minutes=3)).isoformat(timespec='seconds')}
 def pora(j, s, st, t):
+    if s == 'linkedin': return False      # 01.01.2027: LinkedIn отключён от Blotato (решение Евгения), текст в пакете можно не писать
     x = st.get(j['data'], {}).get(s) or {}
     if x.get('id') or x.get('status') in ('идёт', 'вышел', 'стоп') or x.get('popytki', 0) >= 3: return False
     return j['data'] == f'{t:%Y-%m-%d}' and j['vremya'][s] <= f'{t:%H:%M}' <= '23:30'

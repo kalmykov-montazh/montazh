@@ -58,6 +58,9 @@ LI_TOPIC = re.compile(r'недвиж|аренд|квартир|жиль|ипот
                       r'внж|пмж|документ|штраф|закон|пенси|выплат|\bнедв\b|\bск\b|\bбиз\b', re.I)
 LI_SKIP = ('ПАЛЬМА', 'ПУТЕШ')     # ролики про путешествия в LinkedIn не ставим
 LI_MAX_TEXT = 3000
+# 01.01.2027 (решение Евгения): LinkedIn отключён от Blotato, за 90 дней 187 показов на ~100 роликов. Дальше там только
+# тексты на испанском для партнёров, их ставят руками из браузера. Включить обратно: вернуть аккаунт в Blotato и убрать LI_STOP
+LI_STOP = '2027-01-01 16:00'
 
 # Bluesky: новый аккаунт (23.10.2026) — 1 ролик в день две недели, потом 2, потом 3
 BS_START = '2026-10-24'
@@ -397,7 +400,7 @@ def _full_log(s, what):
         print('blotato: очередь полна —', what)
 
 def _accounts(key, s):
-    if s.get('_accounts') and s['_accounts'].get('_v') == 4:
+    if s.get('_accounts') and s['_accounts'].get('_v') == 5:
         return s['_accounts']
     items = _req('GET', '/users/me/accounts', key=key).get('items', [])
     acc = {a['platform']: a['id'] for a in items if a['platform'] in PLATFORMS}
@@ -410,7 +413,7 @@ def _accounts(key, s):
             acc['bluesky'] = a['id']
     if 'youtube' in acc:
         acc['youtube'] = YT_SPAIN                     # два YouTube в Blotato — испанские ролики только на свой канал
-    acc['_v'] = 4
+    acc['_v'] = 5
     if 'youtube' in acc:
         pl = _req('GET', f"/users/me/accounts/{acc['youtube']}/subaccounts", key=key).get('items', [])
         acc['_playlists'] = {p['name']: p['id'] for p in pl}
@@ -950,7 +953,11 @@ TEKST_SETI = ('threads', 'twitter', 'bluesky')
 def _bez_rolikov(s):
     """Ролики, которые уже стояли в эти сети до решения: помечаю закрытыми, чтобы их не ждали и не ставили заново."""
     for n, e in s.items():
-        if n.startswith('_') or not isinstance(e, dict) or str(e.get('fb', ''))[:10] < TEKST_S:
+        if n.startswith('_') or not isinstance(e, dict):
+            continue
+        if ((e.get('posts') or {}).get('linkedin') or {}).get('status') in ('запланирован', 'очередь полна') and str(e.get('at', ''))[:16] >= LI_STOP:
+            e['posts']['linkedin'] = {'status': 'вышел', 'propusk': 'LinkedIn отключён от Blotato'}
+        if str(e.get('fb', ''))[:10] < TEKST_S:
             continue
         for p in TEKST_SETI:
             x = (e.get('posts') or {}).get(p)
@@ -1169,6 +1176,8 @@ def _no_links(text):
 
 def schedule_li(key, s):
     """LinkedIn: вт, чт, сб — 1 ролик (вечер → обед → утро), путешествия пропускаем."""
+    if LI_STOP:
+        return
     fb = _load(FBPLAN, {})
     acc = s.get('_accounts') or {}
     if 'linkedin' not in acc:

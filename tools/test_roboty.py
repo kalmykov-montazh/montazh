@@ -476,7 +476,7 @@ for _t3, _z3 in (('Какой подходит, можно спросить у �
     if _pr.rez_v_kameru(_f3(_t3), 26) != _z3: bad.append('TikTok: приглашение голосом режется не там: ' + _t3)
 _kr = (ROOT / "scripts/tiktok_kopiya/kopiya_robot.sh").read_text(encoding="utf-8")
 if "-gt 240" not in _kr or "timeout 1200" not in _kr: bad.append("TikTok: копия без предела времени и длины, лонг снова повесит робота (30.12.2026)")
-_bs = (ROOT / 'robot/blotato.py').read_text('utf-8'); _bn = {'re': re, 'datetime': _odt, 'X_START': '2026-01-01', 'X_PLAN': [('9999', 4)]}
+_bs = (ROOT / 'robot/blotato.py').read_text('utf-8'); _bn = {'re': re, 'datetime': _odt, 'LI_STOP': '2027-01-01 16:00', 'X_START': '2026-01-01', 'X_PLAN': [('9999', 4)]}
 exec(_bs[_bs.index("TEKST_S = "):_bs.index('def _x_text(')], _bn)
 _bd = {'01 Цены': {'fb': '2027-01-05 10:00', 'posts': {'threads': {'status': 'вышел', 'propusk': 'x'}}}}
 if (_bn['_x_per_day']('2027-01-01'), _bn['_x_per_day']('2027-01-02'), _bn['_x_per_day']('2027-01-05')) != (3, 0, 0) or not _bn['_otel_vmesto']('02 Пляж', '2027-01-05', {}) or _bn['_otel_vmesto']('02 Пляж', '2027-01-05', _bd) or _bn['_otel_vmesto']('03 ВНЖ', '2027-01-05', {}) or _bn['_otel_vmesto']('02 Пляж', '2027-01-06', {}):
@@ -539,6 +539,9 @@ with _tf.TemporaryDirectory() as _td:
 _sb = {'р': {'fb': '2027-01-03 10:00', 'posts': {'threads': {'id': 1, 'status': 'запланирован'}, 'youtube': {'id': 2, 'status': 'запланирован'}}}, 'с': {'fb': '2027-01-01 10:00', 'posts': {'threads': {'id': 1, 'status': 'запланирован'}}}}
 _bn['_bez_rolikov'](_sb)
 if (_sb['р']['posts']['threads']['status'], _sb['р']['posts']['youtube']['status'], _sb['с']['posts']['threads']['status']) != ('вышел', 'запланирован', 'запланирован'): bad.append('ролики в Threads закрылись не те')
+_sl = {'р': {'fb': '2027-01-01 21:39', 'at': '2027-01-01 21:44', 'posts': {'linkedin': {'id': 1, 'status': 'запланирован'}, 'threads': {'id': 2, 'status': 'запланирован'}}}}
+_bn['_bez_rolikov'](_sl)
+if (_sl['р']['posts']['linkedin']['status'], _sl['р']['posts']['threads']['status']) != ('вышел', 'запланирован') or _ov.pora(_oj, 'linkedin', {}, _ot.replace(hour=23, minute=0)): bad.append('LinkedIn отключён от Blotato, а робот его ждёт или ставит')
 if 'vyzhimka.yml' not in (ROOT / '.github/workflows/budilnik.yml').read_text('utf-8'): bad.append('будильник не запускает vyzhimka.yml')
 # 31.12.2026: пост про отель ждёт час после другого поста в Facebook, но не дольше 70 минут
 _tt = (ROOT / 'robot/textposts.py').read_text('utf-8'); _zl = []
