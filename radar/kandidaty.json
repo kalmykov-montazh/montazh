@@ -1,11 +1,11 @@
 {
- "obnovleno": "2027-01-01T21:10Z",
+ "obnovleno": "2027-01-01T21:31Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 3 свежих",
-  "RTVE: 0 подходящих из 64 свежих",
+  "EFE: 0 подходящих из 4 свежих",
+  "RTVE: 0 подходящих из 51 свежих",
   "El País: 1 подходящих из 4 свежих",
-  "El Mundo: 1 подходящих из 2 свежих",
+  "El Mundo: 0 подходящих из 1 свежих",
   "20minutos: 0 подходящих из 7 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
@@ -288,26 +288,6 @@
      "zagolovok": "SMI, IVA para autónomos e impuesto a banca: las novedades fiscales de 2027",
      "ssylka": "https://www.expansion.com/economia/2027/01/01/smi-iva-autonomos-e-impuesto-banca-novedades-fiscales-2027.html",
      "vremya": "2027-01-01T16:05Z"
-    }
-   ]
-  },
-  {
-   "tema": "La borrasca Eric pone en aviso a casi toda España por viento, oleaje, lluvia y nieve",
-   "izdaniy": 1,
-   "izdaniya": [
-    "Europa Press"
-   ],
-   "pervoe": "2027-01-01T15:29Z",
-   "poslednee": "2027-01-01T15:29Z",
-   "ssylki": [
-    "https://www.europapress.es/sociedad/noticia-borrasca-eric-pone-aviso-casi-toda-espana-viento-oleaje-lluvia-nieve-20270101162948.html"
-   ],
-   "zametki": [
-    {
-     "izd": "Europa Press",
-     "zagolovok": "La borrasca Eric pone en aviso a casi toda España por viento, oleaje, lluvia y nieve",
-     "ssylka": "https://www.europapress.es/sociedad/noticia-borrasca-eric-pone-aviso-casi-toda-espana-viento-oleaje-lluvia-nieve-20270101162948.html",
-     "vremya": "2027-01-01T15:29Z"
     }
    ]
   }
