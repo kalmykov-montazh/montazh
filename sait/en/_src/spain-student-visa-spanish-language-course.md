@@ -34,6 +34,8 @@ In Valencia we work with two Cervantes-accredited schools that offer visa course
 
 The amount is based on IPREM, the Spanish public income index. A student needs **100% of IPREM for each month of study**. In 2026 IPREM is **€600 a month**, unchanged since 2023, so a full year of study means showing **€7,200**.
 
+To see what the whole stay costs with housing, use the calculator on our [year in Spain](/en/year-in-spain/?src=st) page.
+
 - €600 for each month you will be in Spain
 - €7,200 for a one-year course
 - Accommodation paid in advance usually counts towards this amount, so include the contract or proof of payment

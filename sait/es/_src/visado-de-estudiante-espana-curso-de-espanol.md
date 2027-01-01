@@ -34,6 +34,8 @@ En Valencia trabajamos con dos escuelas acreditadas por el Instituto Cervantes q
 
 La cantidad se calcula sobre el IPREM. Para el visado de estudiante se pide el **100 % del IPREM por cada mes de estudios**. En 2026 el IPREM es de **600 € al mes**, sin cambios desde 2023, así que para un año de estudios hay que acreditar **7 200 €**.
 
+Para saber cuánto cuesta toda la estancia con alojamiento, usa la calculadora de [un año en España](/es/un-ano-en-espana/?src=st).
+
 - 600 € por cada mes que vas a estar en España
 - 7 200 € para un curso de un año
 - El alojamiento pagado por adelantado normalmente se descuenta, así que conviene adjuntar el contrato o el justificante de pago
