@@ -1,30 +1,32 @@
 {
- "obnovleno": "2027-01-01T19:09Z",
+ "obnovleno": "2027-01-01T19:29Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 2 подходящих из 6 свежих",
-  "RTVE: 2 подходящих из 52 свежих",
-  "El País: 0 подходящих из 6 свежих",
-  "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 2 подходящих из 17 свежих",
+  "EFE: 1 подходящих из 4 свежих",
+  "RTVE: 2 подходящих из 56 свежих",
+  "El País: 0 подходящих из 5 свежих",
+  "El Mundo: 1 подходящих из 4 свежих",
+  "20minutos: 1 подходящих из 14 свежих",
   "Europa Press: 0 подходящих из 0 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
   {
-   "tema": "Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano - EFE - Agencia de noticias",
-   "izdaniy": 3,
+   "tema": "Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano",
+   "izdaniy": 4,
    "izdaniya": [
     "20minutos",
     "EFE",
+    "El Mundo",
     "RTVE"
    ],
    "pervoe": "2027-01-01T18:36Z",
-   "poslednee": "2027-01-01T19:01Z",
+   "poslednee": "2027-01-01T19:24Z",
    "ssylki": [
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd2t2aWZpZUE4SDFTd2oycW1oY01HRmFsOHNUN3JWQXZPM28xRTJJQUd0cUlqMUxMOWs1cGFyVzd4T2UwLV95c21Sa2R3NF83YWpUb0VEdjNsQ0hEdXpqSlZMTXliY2lCZzU4TW4waU1Za1ZRQ2lIMFo5T2k0aUppaTE5X0dsMjM2bEpHdHdPWTNMRkpjdFpMVi1VbGxZcnZ6Y2x0Q0JoajktS3pUOHZ3MG5iUTl4R2M?oc=5",
     "https://www.20minutos.es/internacional/mueren-menos-29-paramilitares-un-bombardeo-gobierno-colombiano_7079685_0.html",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFRYRURQN0tGQWhoemRwQmowd1BSSjBhT0dsTWJLOTFUSGgzZlJ3MURDY3ZTR0hYV1FnTVF5bXZhUngyYnV5OVE3djFyRWNRQUNrUTRoRHdRSTRHblVvbkFwZ0hGakQ3UU5mV3MxUEhNcWZhd2Z2R3Uyd01tUTdvTndYeW1RUHNuQ0Ew?oc=5"
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFRYRURQN0tGQWhoemRwQmowd1BSSjBhT0dsTWJLOTFUSGgzZlJ3MURDY3ZTR0hYV1FnTVF5bXZhUngyYnV5OVE3djFyRWNRQUNrUTRoRHdRSTRHblVvbkFwZ0hGakQ3UU5mV3MxUEhNcWZhd2Z2R3Uyd01tUTdvTndYeW1RUHNuQ0Ew?oc=5",
+    "https://www.elmundo.es/internacional/2027/01/01/6b37fd26fc6c839f6e8b4588.html"
    ],
    "zametki": [
     {
@@ -44,6 +46,12 @@
      "zagolovok": "Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano - EFE - Agencia de noticias",
      "ssylka": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFRYRURQN0tGQWhoemRwQmowd1BSSjBhT0dsTWJLOTFUSGgzZlJ3MURDY3ZTR0hYV1FnTVF5bXZhUngyYnV5OVE3djFyRWNRQUNrUTRoRHdRSTRHblVvbkFwZ0hGakQ3UU5mV3MxUEhNcWZhd2Z2R3Uyd01tUTdvTndYeW1RUHNuQ0Ew?oc=5",
      "vremya": "2027-01-01T19:01Z"
+    },
+    {
+     "izd": "El Mundo",
+     "zagolovok": "Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano",
+     "ssylka": "https://www.elmundo.es/internacional/2027/01/01/6b37fd26fc6c839f6e8b4588.html",
+     "vremya": "2027-01-01T19:24Z"
     }
    ]
   },
