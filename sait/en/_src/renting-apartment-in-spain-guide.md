@@ -1,4 +1,4 @@
-title: Renting an Apartment in Spain: Prices, Documents, Contract, Deposit and Scams (2026–2027)
+title: Renting an Apartment in Spain: Prices, Documents, Contract, Deposit and Scams (2027)
 description: How to rent a flat in Spain: 2026 prices by city, documents, the 5-year contract, legal deposit, the 2% rent cap and how to spot rental scams.
 date: 2026-12-11
 tema: Housing

@@ -208,15 +208,11 @@ PROMOS = [
         'ru': ('AliExpress', 'До −70% на первый заказ', 'Скидка для тех, кто ещё не покупал на AliExpress', 'Получить'),
         'en': ('AliExpress', 'Up to −70% on your first order', 'For customers who have never ordered on AliExpress', 'Get it'),
         'es': ('AliExpress', 'Hasta −70 % en tu primer pedido', 'Para quien aún no ha comprado en AliExpress', 'Obtener')}),
-    # 16.12.2026: коды Amazon для аудитории до 20.12 (карточки прячутся сами после даты)
-    ('anker', 'kp-amz', 'photo-1609091839311-d5365f9ff1c5', '2026-12-20', {
-        'ru': ('Amazon <i>· до 20 декабря</i>', 'Anker −10% по коду ANKER10', 'Пауэрбанки, наушники и зарядки, код вводится при оплате', 'Смотреть'),
-        'en': ('Amazon <i>· until 20 Dec</i>', 'Anker −10% with code ANKER10', 'Power banks, earbuds and chargers, enter the code at checkout', 'View'),
-        'es': ('Amazon <i>· hasta el 20 dic</i>', 'Anker −10 % con el código ANKER10', 'Powerbanks, auriculares y cargadores, código al pagar', 'Ver')}),
-    ('medicube', 'kp-amz', 'photo-1596462502278-27bfdc403348', '2026-12-20', {
-        'ru': ('Amazon <i>· до 20 декабря</i>', 'Medicube −15% по коду ESMEDICUBE15', 'Корейская косметика, код вводится при оплате', 'Смотреть'),
-        'en': ('Amazon <i>· until 20 Dec</i>', 'Medicube −15% with code ESMEDICUBE15', 'Korean skincare, enter the code at checkout', 'View'),
-        'es': ('Amazon <i>· hasta el 20 dic</i>', 'Medicube −15 % con el código ESMEDICUBE15', 'Cosmética coreana, código al pagar', 'Ver')}),
+    # 02.01.2027: подписка Maikai, подтверждено в Addrevenue → Campañas (до 31.03.2027). Карточки Anker и Medicube сняты, акции кончились 20.12
+    ('maikai', 'kp-ali', 'photo-1548199973-03cce0bbc87b', '2027-03-31', {
+        'ru': ('Maikai Pets <i>· до 31 марта</i>', 'До −15% на лакомства и добавки по подписке', 'Для собак и кошек, скидка на каждую доставку по Испании', 'Смотреть'),
+        'en': ('Maikai Pets <i>· until 31 Mar</i>', 'Up to −15% on pet snacks by subscription', 'For dogs and cats, a discount on every delivery in Spain', 'View'),
+        'es': ('Maikai Pets <i>· hasta el 31 mar</i>', 'Hasta −15 % en cada envío con suscripción', 'Snacks y suplementos para perros y gatos', 'Ver')}),
     # 13.12.2026 (Евгений): eSIM на главной хватает в «Поездках», здесь — маячок V-16 (обязателен в машине с 2026)
     ('v16', 'kp-esim', 'photo-1494976388531-d1058494cdd8', '', {
         'ru': ('Для машины <i>· Amazon</i>', 'Маячок V-16 вместо треугольников', 'С 2026 года в машине нужен подключённый маячок V-16', 'Выбрать'),

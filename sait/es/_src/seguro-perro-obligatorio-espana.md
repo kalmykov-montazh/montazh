@@ -1,4 +1,4 @@
-title: Seguro de perro en España 2026–2027: si es obligatorio, qué cubre y cuánto cuesta
+title: Seguro de perro en España 2027: si es obligatorio, qué cubre y cuánto cuesta
 description: Si tu perro necesita seguro en España: Ley 7/2023, perros potencialmente peligrosos, Valencia y Madrid, responsabilidad civil o salud, precios desde 2 € al mes
 date: 2026-12-06
 tema: Vida

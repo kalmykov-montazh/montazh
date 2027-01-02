@@ -1,7 +1,7 @@
-title: Ferry from Valencia to Ibiza and Mallorca 2026–2027: times and prices
+title: Ferry from Valencia to Ibiza and Mallorca 2027: times and prices
 description: Ferries from Valencia to the Balearic Islands: which companies sail to Mallorca, Ibiza and Menorca, how long the crossing takes, when it is cheaper, travelling with a car or a dog
 date: 2026-12-10
-updated: 2026-12-19
+updated: 2027-01-02
 mesto: 2026-12-10
 tema: Travel
 kind: guide
@@ -34,6 +34,16 @@ Ferry timetables change with the seasons. There are more sailings in summer and 
 ## Valencia to Ibiza ferry: how many sailings and from which port
 
 Baleària sails from Valencia to Ibiza about once a day all year. GNV and Trasmed add five or six sailings a week each, so on many days you can choose between two or three ferries. Most of them leave at around 22:00 and reach Ibiza between 3:30 and 5:15 in the morning. According to Ferryhopper, the cheapest one-way fares on this route in December 2026 were about €15.
+
+## Ferry from Valencia to Formentera
+
+**There is no direct ferry.** You sail from Valencia to Ibiza with Baleària, Trasmed or GNV, and change in Ibiza port to one of the boats that cross to La Savina.
+
+- According to Ferryhopper, the whole trip takes from about 8 and a half hours with the stop, and a combined ticket starts at around €55
+- Boats between Ibiza and Formentera run all year with Baleària, Trasmapi, Aquabus and Formentera Lines. They take from 30 minutes to an hour
+- You can bring a car, but check the second boat, because Formentera Lines doesn't carry vehicles. In summer the island limits the number of cars and asks for a permit in advance
+
+The night ferry reaches Ibiza in the small hours and the first boats to Formentera leave in the morning. Plan for a few hours in the port or a night in Ibiza.
 
 ## Is there a high-speed ferry from Valencia to Mallorca
 
@@ -101,6 +111,9 @@ About 5 hours on most sailings. Some take longer, so compare the arrival time be
 
 ### Which terminal does the ferry from Valencia leave from?
 Baleària uses Moll de la Túria, Trasmed uses Muelle de Poniente and GNV uses Muelle Perfecto Palacio.
+
+### Is there a direct ferry from Valencia to Formentera?
+No, you change boats in Ibiza. The whole trip takes about 8 and a half hours or more, depending on the wait.
 
 ### Do I need a passport or ID to board?
 Yes, they check the document you entered when booking. It can be a passport, a national ID card or a Spanish residence card (TIE). The details on the ticket must match the document.

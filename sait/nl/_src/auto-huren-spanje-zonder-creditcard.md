@@ -1,9 +1,10 @@
-title: Auto huren in Spanje zonder creditcard: zo lukt het met pinpas of zonder borg
+title: Auto huren in Spanje zonder creditcard: Mallorca, Málaga, Murcia en meer
 description: Geen creditcard en toch een auto huren in Spanje? Hoe huren zonder borg werkt, wanneer een debitcard genoeg is en waar het aan de balie misgaat
 date: 2026-12-24
 par: avto
 btn: avto
 foto: doroga
+updated: 2027-01-02
 ---
 Ja, je kunt in Spanje een auto huren zonder creditcard. De eenvoudigste manier is een aanbieding **zonder borg**. Je betaalt de huur vooraf online, ook met een debitcard, en laat aan de balie alleen je rijbewijs, paspoort en voucher zien. De tweede manier is een verhuurder die een **debitcard voor de borg** accepteert, vaak op voorwaarde dat je daar ook de volledige verzekering neemt.
 
@@ -29,6 +30,33 @@ Je blijft wel verantwoordelijk voor schade en boetes. Daarom nemen veel mensen e
 ## Huren met een debitcard
 
 Zoek in de voorwaarden naar de zin dat een debitcard wordt geaccepteerd en kijk hoe hoog de borg is. De kaart moet op naam van de hoofdbestuurder staan. Kaarten met Maestro of V PAY en prepaid kaarten worden vaak geweigerd, ook als je er thuis overal mee betaalt.
+
+## Zonder creditcard huren per regio
+
+De regels zijn overal in Spanje hetzelfde, maar het aanbod verschilt per luchthaven. Zoek daarom op de luchthaven waar je landt en niet op de badplaats, want daar staan de meeste auto's zonder borg.
+
+| Je gaat naar | Zoek op deze luchthaven |
+|---|---|
+| Marbella, Estepona, Fuengirola, Torremolinos | Málaga (AGP) |
+| Mallorca, Palma, Alcúdia | Palma de Mallorca (PMI) |
+| Murcia, Cartagena, Mar Menor | Murcia Corvera (RMU) of Alicante (ALC) |
+| Torrevieja, Benidorm, Jávea, Cala Blanca | Alicante (ALC), voor Jávea ook Valencia (VLC) |
+| Sevilla, Huelva | Sevilla (SVQ) |
+| Madrid | Madrid-Barajas (MAD) |
+| La Palma | La Palma (SPC) |
+| Menorca | Menorca Mahón (MAH) |
+
+### Auto huren in Málaga, Marbella, Estepona of Fuengirola zonder creditcard
+Alle plaatsen aan de Costa del Sol haal je op vanaf Málaga Airport. Dat is een van de drukste huurluchthavens van Spanje, dus er is keuze genoeg, ook zonder borg of met een debitcard.
+
+### Auto huren op Mallorca zonder creditcard
+Op Palma zitten naast de grote merken ook lokale verhuurders. Kijk in de voorwaarden of een debitcard mag en of je dan de volledige verzekering moet nemen. Wil je met de auto op de boot naar Menorca of Ibiza, vraag dan vooraf toestemming.
+
+### Auto huren in Murcia zonder creditcard
+Vergelijk de luchthaven van Murcia met die van Alicante. Alicante heeft meer vluchten en meer verhuurders, dus meestal is de keuze daar groter.
+
+### Auto huren in Sevilla en Huelva zonder creditcard
+Huelva heeft geen luchthaven. De meeste mensen landen in Sevilla en rijden daarna door. Kom je via Faro in Portugal, vraag dan vooraf of je met de auto de grens over mag en wat dat kost.
 
 ## Verschil in één overzicht
 

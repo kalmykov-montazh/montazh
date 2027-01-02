@@ -1,7 +1,7 @@
-title: Ferry Valencia–Mallorca e Ibiza 2026–2027: duración, precios y coche
+title: Ferry Valencia–Mallorca e Ibiza 2027: duración, precios y coche
 description: Ferris de Valencia a las Islas Baleares: qué navieras van a Mallorca, Ibiza y Menorca, cuánto dura el trayecto, cuándo es más barato y cómo viajar con coche o con perro
 date: 2026-12-10
-updated: 2026-12-19
+updated: 2027-01-02
 mesto: 2026-12-10
 tema: Viajes
 kind: guide
@@ -34,6 +34,16 @@ Los horarios de los ferris cambian según la temporada. En verano hay más salid
 ## Ferry de Valencia a Ibiza: cuántas salidas hay
 
 Baleària sale de Valencia a Ibiza aproximadamente una vez al día todo el año. GNV y Trasmed suman cinco o seis salidas por semana cada una, así que muchos días puedes elegir entre dos o tres ferris. La mayoría zarpa sobre las 22:00 y llega a Ibiza entre las 3:30 y las 5:15. Según Ferryhopper, los billetes de ida más baratos de esta ruta costaban unos 15 € en diciembre de 2026.
+
+## Ferry de Valencia a Formentera
+
+**No hay ferry directo.** Formentera no tiene aeropuerto ni barcos grandes desde la península, así que el viaje se hace con escala en Ibiza. Primero tomas el ferry de Valencia a Ibiza con Baleària, Trasmed o GNV, y en el puerto de Ibiza cambias a uno de los barcos que cruzan a La Savina.
+
+- Según Ferryhopper, el trayecto completo dura desde unas 8 horas y media con la escala, y el billete conjunto empieza en unos 55 €
+- Entre Ibiza y Formentera hay barcos todo el año con Baleària, Trasmapi, Aquabus y Formentera Lines. Tardan de 30 minutos a 1 hora
+- Puedes llevar el coche, pero comprueba el segundo barco, porque Formentera Lines no transporta vehículos. En verano la isla limita los coches que entran y pide un permiso previo
+
+El ferry nocturno llega a Ibiza de madrugada y los primeros barcos a Formentera salen por la mañana. Cuenta con unas horas de espera en el puerto o duerme una noche en Ibiza. En [Direct Ferries](/go/paromy?src=st_es) ves los dos trayectos con sus horarios.
 
 ## Hay ferry rápido de Valencia a Mallorca
 
@@ -101,6 +111,9 @@ Entre 7 horas y cuarto y 8 horas y media en la mayoría de las salidas.
 
 ### ¿De qué terminal sale el ferry en Valencia?
 Baleària usa el Moll de la Túria, Trasmed el Muelle de Poniente y GNV el Muelle Perfecto Palacio.
+
+### ¿Hay ferry directo de Valencia a Formentera?
+No, el viaje se hace con cambio de barco en Ibiza. En total son unas 8 horas y media o más, según la espera.
 
 ### ¿Necesito DNI o pasaporte para embarcar?
 Sí, en el embarque revisan el documento que pusiste al comprar. Puede ser DNI, pasaporte o tarjeta de residencia (TIE). Los datos del billete tienen que coincidir con el documento.

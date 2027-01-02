@@ -1,4 +1,4 @@
-title: Consigna de equipaje en Valencia 2026–2027: dónde dejar las maletas (estación, aeropuerto, centro, puerto y playa)
+title: Consigna de equipaje en Valencia 2027: dónde dejar las maletas (estación, aeropuerto, centro, puerto y playa)
 description: ¿Hay consigna en las estaciones de tren o en el aeropuerto de Valencia? Dónde dejar las maletas cerca de Joaquín Sorolla, Nord, el puerto y la playa, precios y cómo funciona
 date: 2026-11-30
 tema: Viajes
@@ -6,7 +6,8 @@ kind: guide
 cta: storage, transfer, esim, hotels, tours
 alt_ru: kamery-hraneniya-v-valensii
 alt_en: luggage-storage-valencia
-updated: 2026-12-26
+updated: 2027-01-02
+mesto: 2026-11-30
 ---
 La forma más fácil de dejar las maletas en Valencia es una **consigna reservada por internet**, que es una tienda, una cafetería o una pequeña oficina cerca de las estaciones, en el centro o junto al puerto que te guarda el equipaje por unos **3–5 € por maleta al día**. Reservas, enseñas la confirmación en el móvil, entregas la maleta y te vas a pasear sin peso. Según las guías de tren y de aeropuertos, ninguna de las dos estaciones principales (Joaquín Sorolla y Nord) tiene consigna oficial dentro, y **el aeropuerto de Valencia no tiene consigna**. Por eso lo práctico es elegir un punto de consigna en tu ruta antes de llegar.
 
@@ -152,6 +153,9 @@ No. El aeropuerto no tiene consigna ni taquillas. Deja las maletas en la ciudad,
 ### ¿Cuánto cuesta una consigna en Valencia?
 
 Normalmente 3–5 € por maleta al día. Los puntos más baratos empiezan en 1,50–1,60 € y las taquillas rondan los 6 €. Cada maleta se cobra aparte.
+
+### ¿Hay taquillas en el puerto de Valencia?
+No encontramos taquillas ni consigna en la terminal de cruceros, y ni el puerto ni la oficina de turismo las mencionan. Radical Storage tiene dos puntos cerca, junto al metro Marítim-Serrería y junto a la iglesia de Santa María del Mar, desde 3,40 € por bulto y día más 1,99 € de gestión por bulto (revisado el 2 de enero de 2027). Mira el horario, porque el de Marítim solo abría de 10:00 a 14:00.
 
 ### ¿Es seguro dejar las maletas en una tienda o cafetería?
 

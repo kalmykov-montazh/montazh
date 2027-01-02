@@ -9,7 +9,7 @@ sources: Order PJC/617/2025, official fees (BOE) | https://www.boe.es/eli/es/o/2
 ---
 A first Spanish residence permit costs between €27 and €231 per person in government fees, including the TIE card. Family, employee and study permits are the cheapest, and the self-employed permit costs the most.
 
-The tables use the official fees in force on 22 December 2026. No new table for 2027 had been published by that date, so check the amount shown on the form before you pay.
+The tables use the official fees, which did not change on 1 January 2027. We checked them on 2 January, and they can still move during the year, so check the amount shown on the form before you pay.
 
 ## What a first permit costs
 

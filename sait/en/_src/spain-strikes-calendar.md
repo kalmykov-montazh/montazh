@@ -54,6 +54,10 @@ Spanish authorities set a share of flights, trains or buses that must run even d
 
 Yes, it happens often. Unions and companies may reach an agreement the day before, so check again shortly before you leave.
 
+### When is the next transport strike in Spain?
+
+The next one on our list starts on 15 January 2027: Buses and road haulage across Spain. Strikes already under way are in the first table.
+
 ## Finished or called off
 
 - 23 December – 24 December 2026: Buses and road haulage across Spain. This strike was called off on 16 December and a new date of 15 January was set

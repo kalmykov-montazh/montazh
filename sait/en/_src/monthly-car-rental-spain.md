@@ -1,70 +1,110 @@
-title: Monthly Car Rental in Spain: Long Rental, Car Subscription or Renting
-description: How to get a car for a month or longer in Spain: long-term rental, car subscription and renting compared, plus what to check in the terms and how to save.
+title: Monthly car rental in Spain 2027: from €235 for 30 days
+description: What a car costs for a month in Spain, with prices checked in January 2027. Long rental, subscription and leasing compared, documents, deposit and mileage
 date: 2026-12-17
 tema: Transport
 kind: guide
 cta: car
 alt_ru: arenda-avto-na-mesyats-v-ispanii
 alt_es: alquiler-coche-un-mes-espana-renting-suscripcion
+updated: 2027-01-02
+mesto: 2026-12-17
+sources: coches.com, barómetro de renting Q4 2026 | https://noticias.coches.com/informes/barometro-renting-q4-2026/580082; Carwow, coches por suscripción | https://www.carwow.es/coches-nuevos/coches-suscripcion
 ---
-You often need a car for a month: you've just arrived and are looking for a flat, family is visiting, your own car is in the garage, or you're working in another city for the season. Buying one for that makes no sense, and paying by the day is expensive. In Spain you have three options.
+Renting a car for a month in Spain costs **from about €235** if you pick up a small car at Valencia Airport in winter, and about €320 for a medium one. A car subscription runs at roughly €300–500 a month with insurance and maintenance included. A long-term lease, called renting in Spain, averages about €340 a month but ties you in for at least a year.
 
-## 1. Long rental from a car hire company
+You may need a car for a month because you have just arrived and are looking for a flat, family is visiting, your own car is in the garage or you work in another city for the season. Buying one for that makes no sense. This guide compares the three options with prices, documents and conditions.
 
-This is normal car hire, just for 30 days or more. Many companies count 31 days or more as a long rental, and the daily price is then lower than for a one-week rental.
+> In short, take a long rental for one month. For 3–12 months look at a subscription. Leasing only pays off from a year
 
-The upsides: you can pick up the car at the airport or in the city, there is no year-long contract, and cancellation is free.
+## Monthly rental, subscription or leasing at a glance
 
-What to check:
+| | Monthly rental | Subscription | Leasing (renting) |
+|---|---|---|---|
+| Length | days to several months | usually 1 to 12 months | from 12 months |
+| Typical price | from €235 for 30 days in winter | about €300–500 a month | €339 a month on average for private customers |
+| Insurance | basic, with an excess | included | included |
+| Maintenance | the company's job | included | included |
+| What they ask for | licence, passport and card | licence, Spanish ID or NIE, bank account and income details | the same plus a credit check |
+| Leaving early | return the car, check the rate | easy after the minimum term | penalty |
 
-- Mileage limit. Some offers are unlimited, others cap you at, for example, 1,500 km a month, with a charge for every extra kilometre
-- Deposit. For a month-long rental it stays blocked on your card for the whole period
-- Whether you can extend the rental and at what price
+Rental prices come from a search on 2 January 2027, subscription prices from Carwow Spain and leasing prices from the [coches.com barometer](https://noticias.coches.com/informes/barometro-renting-q4-2026/580082) for the last quarter of 2026.
 
-> The easiest way to compare 30-day prices from all rental companies at once is [DiscoverCars](https://www.discovercars.com/?a_aid=kalmykovgroup): enter a month-long date range and you see the total price, mileage and deposit for every offer
+## How much a car costs for 30 days
 
-## 2. Car subscription
+On 2 January 2027 we searched [DiscoverCars](https://www.discovercars.com/spain/valencia/vlc?a_aid=kalmykovgroup) for a car from 4 January to 3 February, picked up at Valencia Airport by a driver aged 30–65. There were 496 offers, and these were the lowest totals for the 30 days.
 
-You pay a fixed amount per month, and insurance, maintenance and taxes are already included. The minimum term is one month, and you can usually cancel when you want without a penalty.
+| Type of car or condition | Total for 30 days |
+|---|---|
+| Small | from €235 |
+| Automatic | from €286 |
+| Medium | from €319 |
+| SUV | from €420 |
+| More than 7 seats | from €823 |
+| Low deposit | from €517 |
+| Debit card for the deposit | from €528 |
+| No deposit | from €778 |
 
-It suits you if you need a car for 2–6 months and don't want to deal with insurance and repairs. The downside is that subscriptions are usually offered to residents of Spain, so you need the right documents and a local bank account.
+Prices climb a lot at Easter and in summer, so run the same search for your own dates.
 
-## 3. Renting
+## What to check before you book a long rental
 
-This is a long lease of a new car under a contract, usually for 12 months or more. Everything is included, but leaving early is expensive. It doesn't work for one or two months and only makes sense if you need the car for a long time.
+It is normal car hire, just for 30 days or more, and the daily price drops compared with a week. You can collect the car at the airport or in the city, there is no year-long contract and many offers have free cancellation.
 
-## Which one to choose
+- **Mileage.** Some offers are unlimited and some stop at, for example, 1,500 km a month, with a charge for every extra kilometre
+- **Deposit.** On a month-long rental it stays blocked on your card the whole time
+- **Excess.** This is what you pay if the car is damaged, and over 30 days the risk is higher
+- **Extension.** Ask what it would cost, because extending at the desk tends to be dearer than a new booking
 
-- Up to 1–2 months, and you're a tourist or have just arrived: long rental from a car hire company
-- 2–6 months, and you have a residence permit and a local bank account: subscription
-- A year or more: renting or buying
+## Car subscription in Spain
 
-## How to save on a monthly rental
+You pay a fixed monthly fee, and insurance, maintenance, taxes and the technical inspection are part of it. According to Carwow, prices start at around €300 and can go over €500. The usual allowance is about 1,200 km a month, with no down payment and a refundable deposit.
 
-1. Book in advance. Prices go up in high season, especially in summer
-2. Pick up the car away from the airport if you don't need it right away. City branches are sometimes cheaper
-3. Compare the price for 30 days and for 31 days. Sometimes the monthly rate kicks in from the next day and the total comes out lower
-4. If you don't have a credit card, look in advance for a company that accepts a debit card. More in our guide [Car rental in Spain without a credit card](/en/guides/car-rental-spain-without-credit-card)
-5. Over a month, the excess is a serious risk. How to cover it without overpaying is in [Car rental insurance in Spain: excess, deposit and full coverage](/en/guides/car-rental-insurance-spain-excess-deposit-full-coverage)
+Each company sets its own minimum. Some accept a single month and others want three. They ask for a licence held for more than a year, an ID document and bank details.
 
-> For a monthly rental, try [DiscoverCars](https://www.discovercars.com/?a_aid=kalmykovgroup): it lists hundreds of rental companies in Spain and worldwide, shows the mileage and deposit terms for each, and has reviews and free cancellation
+It suits you if you already live in Spain, need the car for several months and don't want to deal with insurance or breakdowns. Somebody who has just landed without a NIE or a Spanish bank account will find it hard to sign up.
 
-Ad. The links in this article are affiliate links: the price is the same for you as on the service's website
+## Renting a car for a year
+
+What Spaniards call renting is a long lease, normally of a new car and for 12 months or more. In the last quarter of 2026 private customers asked for fees of €339 a month on average. A 12-month contract came to about €348 and a 24-month one to about €319.
+
+Everything is included, but leaving early costs money. Check in the contract what you would pay if you moved away after six months. The company will look at your income too.
+
+## Which option fits you
+
+- **You are visiting or have just arrived:** monthly rental, because a licence, a passport and a card are enough
+- **Your car is in the garage:** monthly rental, and ask your insurer first whether a replacement car is included
+- **You need a car for 3 to 9 months and have a NIE and a bank account:** subscription
+- **You will use it for a year or more:** leasing, or buying if you drive a lot
+
+## How to pay less for a 30-day rental
+
+1. Compare the totals for 28, 30 and 31 days. Sometimes the monthly rate starts a day later and the total falls
+2. Look at city offices too, which are at times cheaper than the airport
+3. Book early with free cancellation and search again a week before
+4. Choose the full-to-full fuel policy
+5. Check your licence. With one from outside the EU you may need an International Driving Permit, as we explain in [driving in Spain with a UK or US licence](/en/guides/driving-in-spain-uk-us-licence)
+6. No credit card? Start with our guide to [car rental in Spain without a credit card](/en/guides/car-rental-spain-without-credit-card)
+7. To cover the excess without overpaying, read [car rental insurance in Spain](/en/guides/car-rental-insurance-spain-excess-deposit-full-coverage)
+
+> Enter your dates and compare the 30-day total, the mileage and the deposit of each offer on [DiscoverCars](https://www.discovercars.com/?a_aid=kalmykovgroup). Filter by automatic gearbox or low deposit before you look at prices
+
+If you fly in, our guide to [car rental at Valencia Airport](/en/guides/car-rental-valencia-airport) shows where the desks are.
+
+Ad. The links in this article are affiliate links and the price for you is the same as on the service's website
 
 ## FAQ
 
-### Is it cheaper to rent a car for a month than for a week?
+### How much does it cost to rent a car for a month in Spain?
+In winter from about €235 for 30 days for a small car in Valencia, according to a search on 2 January 2027. A medium car started at €319. Summer is much more expensive.
 
-Usually yes, per day. Many companies lower the daily price from 30 or 31 days. Always compare the total price for your exact dates.
+### Is it cheaper to rent a car for a month than for a week?
+Per day, yes, in most cases. Compare the total for your exact dates, because the monthly rate doesn't always start on the same day.
 
 ### Can I rent a car in Spain for a month as a tourist?
+Yes. You need a driving licence, a passport and a card for the deposit.
 
-Yes. A long rental from a car hire company is the simplest option: you need a driving licence, a passport and a card for the deposit.
+### Can I get a car subscription in Spain as a non-resident?
+It is difficult. Companies ask for an ID document and bank details, and many expect you to live in Spain.
 
-### Can I get a car subscription in Spain if I'm not a resident?
-
-Usually not. Subscriptions are mostly offered to residents, and they ask for Spanish documents and a local bank account.
-
-### What is the difference between a subscription and renting?
-
-A subscription starts from one month and you can leave without a penalty. Renting is a contract for 12 months or more, and leaving early costs a lot
+### What is the difference between a subscription and renting in Spain?
+A subscription can start from one to three months and is easy to leave after that. Renting is a contract for 12 months or more, and leaving early costs money

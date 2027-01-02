@@ -1,12 +1,13 @@
-title: Luggage storage in Valencia 2026–2027: where to leave your bags (train station, airport, Old Town, cruise port, beach)
+title: Luggage storage in Valencia 2027: where to leave your bags (train station, airport, Old Town, cruise port, beach)
 description: Is there left luggage at Valencia's train stations or airport? Where to store bags near Joaquín Sorolla, Nord, the cruise port and the beach, prices per bag and how it works
 date: 2026-11-30
 tema: Travel
 kind: guide
 cta: storage, transfer, esim, hotels, tours
-updated: 2026-12-26
+updated: 2027-01-02
 alt_ru: kamery-hraneniya-v-valensii
 alt_es: consigna-equipaje-valencia
+mesto: 2026-11-30
 ---
 The easiest way to store luggage in Valencia is a **bag storage point booked online**, such as a shop, café or small office near the train stations, in the Old Town or by the port that keeps your bags for roughly **€3–5 per bag per day**. You book, show the confirmation on your phone, hand over the bag and walk off hands-free. According to rail and airport guides, neither of Valencia's main train stations (Joaquín Sorolla and Nord) has official left-luggage lockers inside, and **Valencia Airport has no left-luggage office at all**. So the practical move is to pick a storage point on your route before you arrive.
 
@@ -167,6 +168,12 @@ No. Valencia Airport has no left-luggage office or lockers. Store your bags in t
 ### How much is luggage storage in Valencia?
 
 Usually €3–5 per bag per day. The cheapest points start around €1.50–1.60, and lockers cost about €6. Each bag is charged separately.
+
+### Are there lockers at the port of Valencia?
+We found no lockers or left-luggage office in the cruise terminal, and neither the port nor the tourist board mentions any. Radical Storage lists two points near the port, by Marítim-Serrería metro and next to Santa María del Mar church, from €3.40 per bag per day plus a €1.99 booking fee per bag (checked on 2 January 2027). Check the hours, because the Marítim one opened only from 10:00 to 14:00.
+
+### Is there left luggage at Valencia bus station?
+Ticket seller Movelia mentions left luggage and lockers there, without prices. If your bus leaves late, a booked storage point nearby is the safer plan.
 
 ### Is it safe to leave bags in a shop or café?
 

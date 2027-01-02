@@ -9,7 +9,7 @@ sources: Orden PJC/617/2025, importes oficiales (BOE) | https://www.boe.es/eli/e
 ---
 Una primera autorización de residencia en España cuesta entre 27 y 231 € por persona en tasas, con la tarjeta TIE incluida. Un arraigo sale por 54,36 €, y el permiso más caro es el de trabajo por cuenta propia.
 
-Las tablas recogen los importes oficiales vigentes el 22 de diciembre de 2026. A esa fecha no había una tabla nueva para 2027, así que mira la cantidad que aparece en el impreso antes de pagar.
+Las tablas recogen los importes oficiales, que no cambiaron el 1 de enero de 2027. Los revisamos el 2 de enero y pueden moverse durante el año, así que mira la cantidad que aparece en el impreso antes de pagar.
 
 ## Cuánto cuesta la primera autorización
 

@@ -64,6 +64,8 @@ The law gives you one month from the notification to ask the same office to revi
 
 The clock runs while you are still collecting papers, so show the decision to a lawyer in the first few days. You can [send your case here](https://kalmykovgroup.com/yuristy/zayavka/?src=arraigoenno&lang=en), and the first consultation is free.
 
+The most common reasons and the deadlines for each step are in our guide to an [arraigo refusal in Spain](/en/guides/arraigo-refused-spain-reasons-deadlines).
+
 ## Common mistakes
 
 - Following old rules from the internet

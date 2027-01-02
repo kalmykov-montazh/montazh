@@ -1,4 +1,4 @@
-title: eSIM vs roaming in Spain: what 7 and 14 days really cost from the US and UK (2026–2027)
+title: eSIM vs roaming in Spain: what 7 and 14 days really cost from the US and UK (2027)
 description: Spain eSIM prices by gigabytes and days next to AT&T, Verizon, T-Mobile, EE and Vodafone roaming, checked in December 2026. Plus how much data you need
 date: 2026-11-22
 updated: 2026-12-18

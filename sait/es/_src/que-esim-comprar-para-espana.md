@@ -1,4 +1,4 @@
-title: eSIM para España: precio por gigas y días, y cuántos datos necesitas (2026–2027)
+title: eSIM para España: precio por gigas y días, y cuántos datos necesitas (2027)
 description: Tabla de precios de eSIM para España por gigas y días, revisada en diciembre de 2026. Cuántos datos necesitas, cómo instalarla y cuándo conviene una SIM española
 date: 2026-11-22
 updated: 2026-12-18

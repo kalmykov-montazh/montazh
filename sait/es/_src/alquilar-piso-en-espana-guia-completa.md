@@ -1,4 +1,4 @@
-title: Alquilar piso en España 2026–2027: precios, documentos, contrato, fianza y trampas
+title: Alquilar piso en España 2027: precios, documentos, contrato, fianza y trampas
 description: Cómo alquilar piso en España: precios por ciudad, documentos, contrato de 5 años, fianza legal, tope de subida del 2 % y cómo evitar estafas
 date: 2026-12-11
 tema: Vivienda

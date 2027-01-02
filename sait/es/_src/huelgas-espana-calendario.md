@@ -54,6 +54,10 @@ Las autoridades fijan una parte de vuelos, trenes o autobuses que tiene que func
 
 Sí, pasa a menudo. Los sindicatos y la empresa pueden llegar a un acuerdo el día antes, así que vuelve a mirar poco antes de salir.
 
+### ¿Cuándo es la próxima huelga de transporte en España?
+
+La próxima de nuestra lista empieza el 15 de enero de 2027: Autobuses y transporte por carretera en toda España. Las que ya están en marcha aparecen en la primera tabla.
+
 ## Terminadas o desconvocadas
 
 - 23 de diciembre – 24 de diciembre de 2026: Autobuses y transporte por carretera en toda España. Esta huelga se desconvocó el 16 de diciembre y se fijó una nueva fecha, el 15 de enero

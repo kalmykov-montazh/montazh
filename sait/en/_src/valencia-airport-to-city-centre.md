@@ -1,4 +1,4 @@
-title: Valencia Airport to the city centre 2026–2027: metro, bus, taxi or private transfer (prices and times)
+title: Valencia Airport to the city centre 2027: metro, bus, taxi or private transfer (prices and times)
 description: Metro lines 3 and 5, bus 150, taxis and fixed-price transfers — how long each takes, what it costs and which one to choose when you land in Valencia
 date: 2026-11-22
 updated: 2026-12-26
@@ -8,7 +8,7 @@ cta: transfer, car_vlc, esim, hotels
 alt_ru: kak-dobratsya-iz-aeroporta-valensii-v-tsentr
 alt_es: aeropuerto-de-valencia-al-centro
 ---
-Valencia Airport (Manises) is about 8 km from the city centre. The cheapest way into town is the metro. Lines 3 and 5 take about 20 minutes and cost **€4.80** plus a one-off card. A taxi costs roughly **€20–25**, the 150 bus is slower, and a pre-booked transfer is the calmest option at night or with kids. Below are prices for 2026, how to reach the main districts and what to do if you land late.
+Valencia Airport (Manises) is about 8 km from the city centre. The cheapest way into town is the metro. Lines 3 and 5 take about 20 minutes and cost **€4.80** plus a one-off card. A taxi costs roughly **€20–25**, the 150 bus is slower, and a pre-booked transfer is the calmest option at night or with kids. Below are prices checked in January 2027, how to reach the main districts and what to do if you land late.
 
 ## Metro — fast and cheap
 
@@ -18,7 +18,7 @@ Metro lines 3 and 5 run from the airport into the city. The station is on the lo
 - about 20 minutes to the centre
 - handy stops in the centre: Xàtiva (next to the Nord railway station) and Colón
 - a single ticket to or from the airport (zones A + B+) costs **€4.80**, plus the rechargeable card itself: €1.10 for the paper one or around €2 for the plastic one, so your first ride is about €6–7
-- a SUMA 10 pass for zone AB+ costs €12.60 for 10 rides and works at the airport, while the one-zone SUMA 10 for €5.40 does not (December 2026)
+- a SUMA 10 pass for zone AB+ costs €12.60 for 10 rides and works at the airport, while the one-zone SUMA 10 for €5.40 does not (reduced price, in force until 30 June 2027)
 - the Valencia Tourist Card includes the airport metro, worth a look if you plan to use public transport for 2–3 days
 
 > The airport is a separate fare zone, so the ticket costs more than a normal city ride. Check the price at the ticket machine — fares change

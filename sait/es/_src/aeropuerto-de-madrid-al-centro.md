@@ -1,13 +1,13 @@
-title: Del aeropuerto de Madrid al centro 2026–2027: metro, tren, bus y taxi
-description: Bus Exprés 24 horas por 5 €, Cercanías por 2,60 €, metro por 4,50–5 € y taxi a 33 €. Qué te conviene según la terminal, la hora y las maletas
+title: Del aeropuerto de Madrid al centro 2027: metro, tren, bus y taxi
+description: Bus Exprés 24 horas por 5 €, Cercanías por 2,60 €, metro por 4,50–5 € y taxi a 34 €. Qué te conviene según la terminal, la hora y las maletas
 date: 2026-11-23
-updated: 2026-12-19
+updated: 2027-01-02
 mesto: 2026-11-23
 tema: Transporte
 kind: guide
 cta: transfer, esim, hotels, citypass
 ---
-Para ir del aeropuerto de Madrid-Barajas al centro tienes cuatro opciones. El **tren de Cercanías** cuesta 2,60 € y sale solo de la T4. El **metro** cuesta entre 4,50 y 5 €. El **bus Exprés** cuesta 5 € y funciona las 24 horas, y el **taxi** tiene una tarifa fija de 33 € hasta cualquier dirección dentro de la M-30.
+Para ir del aeropuerto de Madrid-Barajas al centro tienes cuatro opciones. El **tren de Cercanías** cuesta 2,60 € y sale solo de la T4. El **metro** cuesta entre 4,50 y 5 €. El **bus Exprés** cuesta 5 € y funciona las 24 horas, y el **taxi** tiene una tarifa fija de 34 € hasta cualquier dirección dentro de la M-30.
 
 Si llegas de un vuelo largo con maletas grandes, el taxi o un traslado reservado te dejan en la puerta. Con equipaje ligero te basta el tren o el autobús. Los precios están comprobados en diciembre de 2026.
 
@@ -20,7 +20,7 @@ Si llegas de un vuelo largo con maletas grandes, el taxi o un traslado reservado
 | Cercanías | 2,60 € | 25–30 min hasta Atocha o Recoletos | T4 |
 | Metro, línea 8 | 4,50–5 € | 35–45 min hasta Sol, con transbordo | T1, T2, T3 y T4 |
 | Bus Exprés 203 | 5 € | 30–40 min hasta Atocha | T1, T2 y T4 |
-| Taxi | 33 € fijos dentro de la M-30 | 20–35 min, más en hora punta | todas |
+| Taxi | 34 € fijos dentro de la M-30 | 20–35 min, más en hora punta | todas |
 
 ## Primero mira en qué terminal aterrizas
 
@@ -73,9 +73,9 @@ Para los vuelos que aterrizan de madrugada es la opción más barata, porque el 
 
 ## Taxi con tarifa fija
 
-Del aeropuerto a cualquier punto dentro de la M-30, el anillo que rodea el centro, el taxi cuesta **33 €**. El precio es el mismo de noche y en fin de semana, e incluye el equipaje. Fuera de la M-30 se paga por taxímetro.
+Del aeropuerto a cualquier punto dentro de la M-30, el anillo que rodea el centro, el taxi cuesta **34 €**. El precio es el mismo de noche y en fin de semana, e incluye el equipaje. Fuera de la M-30 se paga por taxímetro.
 
-Toma el taxi en la parada oficial de tu terminal y rechaza a quien te ofrezca un coche dentro del edificio. Si viajáis tres o cuatro personas, cada una paga entre 8 y 11 €, y os deja en la puerta.
+Toma el taxi en la parada oficial de tu terminal y rechaza a quien te ofrezca un coche dentro del edificio. Si viajáis tres o cuatro personas, cada una paga entre 8,50 y 11,50 €, y os deja en la puerta.
 
 ## Traslado reservado
 
@@ -101,7 +101,7 @@ Quien continúa hacia la costa puede comparar el viaje en [tren, autobús y coch
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta ir del aeropuerto de Madrid al centro?
-El Cercanías cuesta 2,60 €, el metro entre 4,50 y 5 €, el bus Exprés 5 € y el taxi 33 € dentro de la M-30.
+El Cercanías cuesta 2,60 €, el metro entre 4,50 y 5 €, el bus Exprés 5 € y el taxi 34 € dentro de la M-30.
 
 ### ¿Cómo voy de Barajas a Atocha?
 Desde la T4 en Cercanías, por 2,60 €. Desde la T1 o la T2 en el bus Exprés 203, por 5 €.
@@ -110,7 +110,7 @@ Desde la T4 en Cercanías, por 2,60 €. Desde la T1 o la T2 en el bus Exprés 2
 Sí. El bus Exprés 203 funciona toda la noche y llega hasta Cibeles. También hay taxis en todas las terminales.
 
 ### ¿El taxi cobra extra por las maletas?
-No. La tarifa fija de 33 € incluye el equipaje cuando el destino está dentro de la M-30.
+No. La tarifa fija de 34 € incluye el equipaje cuando el destino está dentro de la M-30.
 
 ### ¿Cómo paso de la T1 a la T4?
 En el autobús lanzadera gratuito, que pasa cada 5 minutos de día y cada 20 por la noche.

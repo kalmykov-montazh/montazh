@@ -1,4 +1,4 @@
-title: Alquiler de coche sin fianza y sin tarjeta de crédito con DiscoverCars: cómo funciona en 2026–2027
+title: Alquiler de coche sin fianza y sin tarjeta de crédito con DiscoverCars: cómo funciona en 2027
 description: Cómo alquilar un coche en España y Europa sin fianza y sin tarjeta en el mostrador: el filtro No Deposit de DiscoverCars, qué te piden al recogerlo y quién paga daños, combustible y multas
 date: 2026-11-26
 tema: Transporte

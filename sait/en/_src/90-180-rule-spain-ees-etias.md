@@ -1,4 +1,4 @@
-title: 90/180 rule in Spain: how to count your days with EES (2026–2027)
+title: 90/180 rule in Spain: how to count your days with EES (2027)
 description: How long UK and US visitors can stay in Spain without a visa, worked examples of the 90/180 count, what EES records and why ETIAS is not needed yet
 date: 2026-11-22
 updated: 2026-12-19

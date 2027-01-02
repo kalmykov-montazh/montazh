@@ -88,6 +88,10 @@ def tekst(l, D, segodnya):
         '- La indemnización depende de quién hace la huelga. Si es el personal de la propia aerolínea, muchas veces corresponde, y si son controladores o vigilantes del aeropuerto, normalmente no. Lo explicamos en la guía de [indemnización por vuelo retrasado](/es/guias/vuelo-retrasado-indemnizacion-600-euros)', '',
         '## Preguntas frecuentes', '', '### ¿Qué son los servicios mínimos?', '', 'Las autoridades fijan una parte de vuelos, trenes o autobuses que tiene que funcionar aunque haya huelga. Por eso muchos viajes salen, a veces con retraso.', '',
         '### ¿Pueden desconvocar una huelga a última hora?', '', 'Sí, pasa a menudo. Los sindicatos y la empresa pueden llegar a un acuerdo el día antes, así que vuelve a mirar poco antes de salir.', ''])
+    # 02.01.2027: прямой ответ на самый частый запрос («cuando hay huelga de transporte en españa», место 5–7), собирается из данных
+    sled = next((x for x in zhdut if x['start'] > segodnya), None)
+    if sled: b.extend([f'### When is the next transport strike in Spain?', '', f'The next one on our list starts on {data(l, sled["start"], True)}: {sled["where_en"]}. Strikes already under way are in the first table.', ''] if en else
+                      ['### ¿Cuándo es la próxima huelga de transporte en España?', '', f'La próxima de nuestra lista empieza el {data(l, sled["start"], True)}: {sled["where_es"]}. Las que ya están en marcha aparecen en la primera tabla.', ''])
     if byli: b.extend(['## Finished or called off' if en else '## Terminadas o desconvocadas', ''] + [f'- {srok(l, x)}: {x["where_" + l]}. {x["note_" + l] if x["status"] == "off" else ("Finished" if en else "Terminada")}' for x in byli] + [''])
     return '\n'.join(h) + '\n' + '\n'.join(b).strip() + '\n'
 

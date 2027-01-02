@@ -1,4 +1,4 @@
-title: Cómo llegar del aeropuerto de Valencia al centro 2026–2027: metro, autobús, taxi o traslado (precios y horarios)
+title: Cómo llegar del aeropuerto de Valencia al centro 2027: metro, autobús, taxi o traslado (precios y horarios)
 description: Metro líneas 3 y 5, autobús 150, taxi y traslado con precio cerrado: cuánto tarda, cuánto cuesta y qué elegir al aterrizar en Valencia
 date: 2026-11-22
 updated: 2026-12-26
@@ -8,7 +8,7 @@ cta: transfer, car_vlc, esim, hotels
 alt_ru: kak-dobratsya-iz-aeroporta-valensii-v-tsentr
 alt_en: valencia-airport-to-city-centre
 ---
-El aeropuerto de Valencia (Manises) está a unos 8 km del centro. Lo más barato es el metro. Las líneas 3 y 5 tardan unos 20 minutos y cuestan **4,80 €** más la tarjeta. Un taxi cuesta unos **20–25 €**, el autobús 150 es más lento y el traslado reservado es lo más cómodo de noche o con niños. Aquí tienes los precios de 2026, cómo llegar a cada barrio y qué hacer si aterrizas tarde.
+El aeropuerto de Valencia (Manises) está a unos 8 km del centro. Lo más barato es el metro. Las líneas 3 y 5 tardan unos 20 minutos y cuestan **4,80 €** más la tarjeta. Un taxi cuesta unos **20–25 €**, el autobús 150 es más lento y el traslado reservado es lo más cómodo de noche o con niños. Aquí tienes los precios revisados en enero de 2027, cómo llegar a cada barrio y qué hacer si aterrizas tarde.
 
 ## Metro: rápido y barato
 
@@ -18,7 +18,7 @@ Las líneas 3 y 5 de metro unen el aeropuerto con la ciudad. La estación está 
 - unos 20 minutos hasta el centro
 - paradas cómodas en el centro: Xàtiva (junto a la Estación del Norte) y Colón
 - el billete sencillo desde o hacia el aeropuerto (zonas A + B+) cuesta **4,80 €**, más la tarjeta recargable: 1,10 € la de cartón o unos 2 € la de plástico, así que el primer viaje sale por unos 6–7 €
-- el bono SUMA 10 de zona AB+ cuesta 12,60 € por 10 viajes y sirve en el aeropuerto, mientras que el SUMA 10 de una zona, de 5,40 €, no llega (diciembre de 2026)
+- el bono SUMA 10 de zona AB+ cuesta 12,60 € por 10 viajes y sirve en el aeropuerto, mientras que el SUMA 10 de una zona, de 5,40 €, no llega (precio rebajado, vigente hasta el 30 de junio de 2027)
 - la Valencia Tourist Card incluye el metro al aeropuerto, te conviene si vas a moverte en transporte público 2–3 días
 
 > El aeropuerto es una zona tarifaria aparte, por eso el billete es más caro que un viaje normal por la ciudad. Comprueba el precio en la máquina de la estación: las tarifas cambian

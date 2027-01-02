@@ -1,4 +1,4 @@
-title: No deposit car rental without a credit card with DiscoverCars: how it works (2026–2027)
+title: No deposit car rental without a credit card with DiscoverCars: how it works (2027)
 description: How to rent a car in Spain and Europe with no security deposit and no card at the desk: the DiscoverCars No Deposit filter, what to bring, and who pays for damage, fuel and fines
 date: 2026-11-26
 tema: Transport

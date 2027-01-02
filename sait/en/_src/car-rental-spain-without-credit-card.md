@@ -1,4 +1,4 @@
-title: Car rental in Spain without a credit card 2026–2027: debit card, no deposit and Madrid Airport
+title: Car rental in Spain without a credit card 2027: debit card, no deposit and Madrid Airport
 description: Can you rent a car in Spain without a credit card? Which companies take a debit card, how big the deposit is, how no deposit rentals work and what to know at Madrid Barajas
 date: 2026-11-22
 updated: 2026-12-12

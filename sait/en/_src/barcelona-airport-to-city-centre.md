@@ -1,10 +1,12 @@
-title: Barcelona Airport to the city centre 2026–2027: Aerobús, metro, train, taxi or private transfer
+title: Barcelona Airport to the city centre 2027: Aerobús, metro, train, taxi or private transfer
 description: Aerobús, metro L9, the R2 Nord train, bus 46, night buses, taxis and private transfers from Barcelona El Prat: prices, journey times and which one suits you
 date: 2026-11-26
 tema: Transport
 kind: guide
 cta: transfer, car, esim, tours, citypass, claim
 alt_es: aeropuerto-de-barcelona-al-centro
+updated: 2027-01-02
+mesto: 2026-11-26
 ---
 The quickest simple way from Barcelona Airport (El Prat) to the city centre is the **Aerobús**: about **€7.75** one way and roughly **35 minutes** to Plaça de Catalunya, straight from both terminals. The cheapest is the **R2 Nord train** from Terminal 2 (around **€4.60–4.90**, 19 minutes to Sants) or **bus 46** to Plaça d'Espanya. A **taxi** costs about **€30–45** to the centre, and a **private transfer** booked in advance starts at roughly €40–50 per car with a driver waiting at arrivals.
 
@@ -26,9 +28,9 @@ A free shuttle bus links T1 and T2. It runs every few minutes and takes about 10
 | Option | Price (one way, approx.) | Time to centre | From |
 |---|---|---|---|
 | Aerobús | €7.75 | ~35 min | T1 and T2 |
-| Metro L9 Sud | €5.90 (airport ticket) | 40–55 min, with a change | T1 and T2 |
+| Metro L9 Sud | €6.15 (airport ticket) | 40–55 min, with a change | T1 and T2 |
 | Train R2 Nord | €4.60–4.90 | 19 min to Sants, 26 min to Passeig de Gràcia | T2 only |
-| Bus 46 | €2.55–2.90 | 45–60 min | T1 and T2 |
+| Bus 46 | €3.00 | 45–60 min | T1 and T2 |
 | Night buses N16, N17, N18 | standard bus fare | 40–60 min | T1 and/or T2 |
 | Taxi | €30–45 | 20–35 min | T1 and T2 |
 | Private transfer | from ~€40–50 per car | 20–35 min | T1 and T2 |
@@ -50,7 +52,7 @@ The Aerobús makes sense if your hotel is near Plaça de Catalunya, the Gothic Q
 
 Metro line L9 Sud has stations at both terminals, but it **does not go directly into the centre**. You change at Zona Universitària (or at other interchanges along the line) to lines that reach the middle of town.
 
-- **Price:** the special **airport ticket costs €5.90**. The standard T-casual 10-trip card is **not** valid for the airport stations. Travel passes such as the Hola Barcelona card, the T-dia or the T-usual do include the airport
+- **Price:** the special **airport ticket costs €6.15**. The standard T-casual 10-trip card is **not** valid for the airport stations. Travel passes such as the Hola Barcelona card, the T-dia or the T-usual do include the airport
 - **Time:** 40–55 minutes to Plaça de Catalunya, including the change
 - **Frequency:** roughly every 7 minutes
 
@@ -69,7 +71,7 @@ If you are catching a high-speed train onwards (to Madrid, Valencia, Seville or 
 
 ## Bus 46 and the night buses
 
-**Bus 46** is a regular city bus from both terminals to **Plaça d'Espanya**. It is the cheapest option (about €2.55–2.90), but slow: 45–60 minutes, every 15–20 minutes, from about 5:30 until around midnight. It is fine with a backpack, less fun with two suitcases.
+**Bus 46** is a regular city bus from both terminals to **Plaça d'Espanya**. It is the cheapest option (€3.00 from 1 January 2027), but slow: 45–60 minutes, every 15–20 minutes, from about 5:30 until around midnight. It is fine with a backpack, less fun with two suitcases.
 
 At night, when the train and most metro trains have stopped, there are **night buses** to Plaça de Catalunya:
 
@@ -127,7 +129,7 @@ If your flight to or from Barcelona arrived more than 3 hours late or was cancel
 
 ## Common mistakes
 
-- **Buying a T-casual for the airport metro.** It doesn't work at the airport stations — you need the €5.90 airport ticket or a pass that includes the airport
+- **Buying a T-casual for the airport metro.** It doesn't work at the airport stations — you need the €6.15 airport ticket or a pass that includes the airport
 - **Waiting for the train at Terminal 1.** The R2 Nord leaves only from Terminal 2
 - **Taking the metro to the Gothic Quarter with big bags.** L9 needs a change and long walks between platforms; the Aerobús is simpler
 - **Getting on the wrong Aerobús on the way back.** A1 is for T1, A2 for T2
@@ -154,7 +156,7 @@ No. The R2 Nord train leaves only from Terminal 2. From Terminal 1, take the fre
 
 ### Can I use the T-casual card to get to the airport?
 
-Not on the metro: the airport stations need the special €5.90 airport ticket. Passes such as Hola Barcelona, T-dia and T-usual do include the airport.
+Not on the metro: the airport stations need the special €6.15 airport ticket. Passes such as Hola Barcelona, T-dia and T-usual do include the airport.
 
 ### How much is a taxi from Barcelona Airport to the city centre?
 

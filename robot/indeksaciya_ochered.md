@@ -188,16 +188,16 @@
 2026-12-22 | https://obmen-gagarina.site/korysne/poyizdka-do-krakova-z-kharkova | 24.12 запрошено
 2026-12-29 | https://kalmykovgroup.com/es/guias/humedad-y-moho-en-casa-en-invierno-que-hacer | 30.12 уже в индексе
 2026-12-30 | https://kalmykovgroup.com/en/guides/arraigo-refused-spain-reasons-deadlines | 31.12 уже в индексе
-2027-01-02 | https://kalmykovgroup.com/polezno/poshliny-na-vnzh-v-ispanii-tablitsa | 
+2027-01-02 | https://kalmykovgroup.com/polezno/poshliny-na-vnzh-v-ispanii-tablitsa | в индексе 02.01
 2026-12-20 | https://obmen-gagarina.site/korysne/poyizdka-do-rymu-z-kharkova | 25.12 запрошено
 2026-12-24 | https://kalmykovgroup.com/nl/boottocht-albufera-valencia | 24.12 уже в индексе
-2027-01-02 | https://kalmykovgroup.com/polezno/ua/poshliny-na-vnzh-v-ispanii-tablitsa | 
+2027-01-02 | https://kalmykovgroup.com/polezno/ua/poshliny-na-vnzh-v-ispanii-tablitsa | в индексе 02.01
 2026-12-24 | https://kalmykovgroup.com/nl/bagage-opslag-valencia | 24.12 уже в индексе
 2026-12-22 | https://obmen-gagarina.site/ru/korysne/poyizdka-do-krakova-z-kharkova | 25.12 запрошено
 2026-12-24 | https://kalmykovgroup.com/nl/auto-huren-spanje-zonder-creditcard | 24.12 уже в индексе
 2026-12-24 | https://obmen-gagarina.site/ru/kurs-dolara-kharkiv | 25.12 запрошено
 2026-12-24 | https://obmen-gagarina.site/ru/kurs-yevro-kharkiv | 25.12 запрошено
-2027-01-02 | https://kalmykovgroup.com/en/guides/spain-residence-permit-fees | 
+2027-01-02 | https://kalmykovgroup.com/en/guides/spain-residence-permit-fees | в индексе 02.01
 2026-12-24 | https://obmen-gagarina.site/korysne/kurs-kupivli-i-prodazhu-valyuty | 25.12 запрошено
 2026-12-24 | https://obmen-gagarina.site/ru/korysne/kurs-kupivli-i-prodazhu-valyuty | 25.12 запрошено
 2027-01-02 | https://kalmykovgroup.com/es/guias/tasas-extranjeria-tabla-precios | 
@@ -258,3 +258,13 @@
 2026-12-25 | https://obmen-gagarina.site/ru/korysne/yak-pereviryty-dolar-na-spravzhnist | 
 2026-12-25 | https://obmen-gagarina.site/korysne/znosheni-kupiury-chy-prymut | 
 2026-12-25 | https://obmen-gagarina.site/ru/korysne/znosheni-kupiury-chy-prymut | 
+2027-01-02 | https://kalmykovgroup.com/es/escuelas/aip/ | 02.01 запрошено
+2027-01-02 | https://kalmykovgroup.com/es/escuelas/espanole/ | 02.01 запрошено
+2027-01-02 | https://kalmykovgroup.com/es/escuelas/euroace/ | 02.01 запрошено
+2027-01-02 | https://kalmykovgroup.com/montazh/ua | 02.01 запрошено
+2027-01-02 | https://kalmykovgroup.com/novosti/2026-12-07-radar-kotoryy-vypisal-bolshe-vseh-shtrafov-v-ispanii-stoit-p | 02.01 запрошено
+2027-01-02 | https://kalmykovgroup.com/novosti/ua/2026-12-24-u-klientov-endesa-ukrali-imena-telefony-i-nomera-dokumentov | 02.01 запрошено
+2027-01-02 | https://kalmykovgroup.com/novosti/ua/2026-12-28-cherez-25-dney-starye-samokaty-bez-sertifikata-okazhutsya-vn | 02.01 запрошено
+2027-01-02 | https://kalmykovgroup.com/polezno/ua/arraigo-dlya-ukraintsev-posle-vremennoy-zashchity | 02.01 запрошено
+2027-01-02 | https://kalmykovgroup.com/polezno/ua/vnzh-po-rabote-posle-vremennoy-zashchity | 02.01 запрошено
+2027-01-02 | https://kalmykovgroup.com/prilozhenie/ | 02.01 запрошено

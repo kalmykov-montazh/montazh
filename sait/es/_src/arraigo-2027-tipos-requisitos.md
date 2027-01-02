@@ -70,7 +70,7 @@ Revisa tu buzón electrónico cada pocos días. Una notificación electrónica q
 
 Lee primero el motivo, porque de él depende el siguiente paso. A veces falta un documento que se puede conseguir, y otras veces no se cumple un requisito y conviene preparar una solicitud nueva.
 
-La ley da un mes desde la notificación para presentar un recurso de reposición ante la misma oficina. Es voluntario. La otra vía que prevé la ley es la judicial, con un plazo de dos meses. Las dos vías no se usan a la vez.
+La ley da un mes desde la notificación para presentar un recurso de reposición ante la misma oficina. Es voluntario. La otra vía que prevé la ley es la judicial, con un plazo de dos meses. Las dos vías no se usan a la vez. Los motivos más habituales y los plazos de cada paso están en la guía [arraigo denegado](/es/guias/arraigo-denegado-motivos-plazos-que-hacer).
 
 El plazo corre aunque todavía estés buscando papeles, por eso lo mejor es enseñar la resolución a un abogado en los primeros días. Puedes [enviar tu caso aquí](https://kalmykovgroup.com/yuristy/zayavka/?src=arraigoesno&lang=es) y la primera consulta es gratuita.
 

@@ -1,4 +1,4 @@
-title: Qué necesito para empadronarme: documentos y pasos 2026–2027
+title: Qué necesito para empadronarme: documentos y pasos 2027
 description: Para qué sirve el empadronamiento, qué documentos llevar al ayuntamiento, cuánto vale el certificado y qué hacer si el casero no te deja empadronarte
 date: 2026-12-12
 updated: 2026-12-29

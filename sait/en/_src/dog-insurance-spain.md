@@ -1,4 +1,4 @@
-title: Dog insurance in Spain 2026–2027: is it mandatory, what it covers and how much it costs
+title: Dog insurance in Spain 2027: is it mandatory, what it covers and how much it costs
 description: Do dogs need insurance in Spain? Law 7/2023, dangerous breeds, Valencia and Madrid rules, liability vs vet cover, prices from about €2 a month and how to choose
 date: 2026-12-06
 tema: Living

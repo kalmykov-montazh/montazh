@@ -1,10 +1,12 @@
-title: Cómo ir del aeropuerto de Barcelona al centro 2026–2027: Aerobús, metro, tren, taxi o traslado privado
+title: Cómo ir del aeropuerto de Barcelona al centro 2027: Aerobús, metro, tren, taxi o traslado privado
 description: Aerobús, metro L9, tren R2 Nord, bus 46, buses nocturnos, taxi y traslados desde El Prat: precios, tiempos y qué opción te conviene al llegar a Barcelona
 date: 2026-11-26
 tema: Transporte
 kind: guide
 cta: transfer, car, esim, tours, citypass, claim
 alt_en: barcelona-airport-to-city-centre
+updated: 2027-01-02
+mesto: 2026-11-26
 ---
 La forma más sencilla de ir del aeropuerto de Barcelona (El Prat) al centro es el **Aerobús**: cuesta unos **7,75 €** por trayecto y tarda unos **35 minutos** hasta la plaza de Catalunya, desde las dos terminales. La más barata es el **tren R2 Nord** desde la Terminal 2 (unos **4,60–4,90 €**, 19 minutos hasta Sants) o el **bus 46** hasta la plaza de Espanya. Un **taxi** al centro sale por unos **30–45 €**, y un **traslado privado** reservado con antelación empieza en unos 40–50 € por coche, con el conductor esperándote en la salida.
 
@@ -26,9 +28,9 @@ Un autobús lanzadera gratuito une la T1 y la T2. Pasa cada pocos minutos y tard
 | Opción | Precio (ida, aprox.) | Tiempo al centro | Desde |
 |---|---|---|---|
 | Aerobús | 7,75 € | ~35 min | T1 y T2 |
-| Metro L9 Sud | 5,90 € (billete aeropuerto) | 40–55 min, con transbordo | T1 y T2 |
+| Metro L9 Sud | 6,15 € (billete aeropuerto) | 40–55 min, con transbordo | T1 y T2 |
 | Tren R2 Nord | 4,60–4,90 € | 19 min a Sants, 26 min a Passeig de Gràcia | solo T2 |
-| Bus 46 | 2,55–2,90 € | 45–60 min | T1 y T2 |
+| Bus 46 | 3 € | 45–60 min | T1 y T2 |
 | Buses nocturnos N16, N17, N18 | tarifa normal de bus | 40–60 min | T1 y/o T2 |
 | Taxi | 30–45 € | 20–35 min | T1 y T2 |
 | Traslado privado | desde ~40–50 € por coche | 20–35 min | T1 y T2 |
@@ -50,7 +52,7 @@ Te conviene si tu alojamiento está cerca de plaza de Catalunya, el Barrio Góti
 
 La línea L9 Sud tiene estación en las dos terminales, pero **no llega directamente al centro**. Hay que cambiar en Zona Universitària (u otros transbordos de la línea) a las líneas que van al centro.
 
-- **Precio:** el **billete especial de aeropuerto cuesta 5,90 €**. La T-casual de 10 viajes **no** vale en las estaciones del aeropuerto. Los abonos como Hola Barcelona, T-dia o T-usual sí incluyen el aeropuerto
+- **Precio:** el **billete especial de aeropuerto cuesta 6,15 €**. La T-casual de 10 viajes **no** vale en las estaciones del aeropuerto. Los abonos como Hola Barcelona, T-dia o T-usual sí incluyen el aeropuerto
 - **Tiempo:** 40–55 minutos hasta plaza de Catalunya, con el transbordo
 - **Frecuencia:** más o menos cada 7 minutos
 
@@ -69,7 +71,7 @@ Si sigues viaje en AVE (a Madrid, Valencia, Sevilla o Francia), el R2 Nord hasta
 
 ## Bus 46 y buses nocturnos
 
-El **bus 46** es un autobús urbano normal desde las dos terminales hasta la **plaza de Espanya**. Es lo más barato (unos 2,55–2,90 €), pero lento: 45–60 minutos, cada 15–20 minutos, de 5:30 a medianoche aproximadamente. Con mochila va bien; con dos maletas, menos.
+El **bus 46** es un autobús urbano normal desde las dos terminales hasta la **plaza de Espanya**. Es lo más barato (3 € desde el 1 de enero de 2027), pero lento: 45–60 minutos, cada 15–20 minutos, de 5:30 a medianoche aproximadamente. Con mochila va bien; con dos maletas, menos.
 
 De noche, cuando ya no hay tren, salen **buses nocturnos** hacia plaza de Catalunya:
 
@@ -129,7 +131,7 @@ Si tu vuelo a o desde Barcelona llegó con más de 3 horas de retraso o se cance
 
 ## Errores frecuentes
 
-- **Comprar la T-casual para el metro del aeropuerto.** No vale en esas estaciones: necesitas el billete de aeropuerto de 5,90 € o un abono que lo incluya
+- **Comprar la T-casual para el metro del aeropuerto.** No vale en esas estaciones: necesitas el billete de aeropuerto de 6,15 € o un abono que lo incluya
 - **Esperar el tren en la Terminal 1.** El R2 Nord sale solo de la Terminal 2
 - **Ir en metro al Gótico con maletas grandes.** La L9 obliga a cambiar y a caminar mucho entre andenes; el Aerobús es más simple
 - **Subir al Aerobús equivocado al volver.** A1 para la T1, A2 para la T2
@@ -156,7 +158,7 @@ No. El tren R2 Nord sale solo de la Terminal 2. Desde la Terminal 1 toma primero
 
 ### ¿Sirve la T-casual para ir al aeropuerto?
 
-En el metro no: las estaciones del aeropuerto piden el billete especial de 5,90 €. Abonos como Hola Barcelona, T-dia y T-usual sí incluyen el aeropuerto.
+En el metro no: las estaciones del aeropuerto piden el billete especial de 6,15 €. Abonos como Hola Barcelona, T-dia y T-usual sí incluyen el aeropuerto.
 
 ### ¿Cuánto cuesta un taxi del aeropuerto de Barcelona al centro?
 
