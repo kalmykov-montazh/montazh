@@ -254,3 +254,7 @@
 2026-12-31 | https://kalmykovgroup.com/polezno/ua/vnzh-bez-prava-na-rabotu-posle-vremennoy-zashchity | 31.12 запрошено
 2026-12-31 | https://obmen-gagarina.site/korysne/hotivka-chy-kartka-za-kordonom | 01.01 запрошено
 2026-12-31 | https://obmen-gagarina.site/ru/korysne/hotivka-chy-kartka-za-kordonom | 01.01 запрошено
+2027-01-02 | https://kalmykovgroup.com/polezno/poshliny-na-vnzh-v-ispanii-tablitsa | 
+2027-01-02 | https://kalmykovgroup.com/polezno/ua/poshliny-na-vnzh-v-ispanii-tablitsa | 
+2027-01-02 | https://kalmykovgroup.com/en/guides/spain-residence-permit-fees | 
+2027-01-02 | https://kalmykovgroup.com/es/guias/tasas-extranjeria-tabla-precios | 

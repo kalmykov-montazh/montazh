@@ -11,3 +11,4 @@
 - 29.12.2026 | вышли из очереди: syrost-i-plesen-v-kvartire-v-ispanii | адресов 4
 - 30.12.2026 | вышли из очереди: — | адресов 2
 - 31.12.2026 | вышли из очереди: vnzh-bez-prava-na-rabotu-posle-vremennoy-zashchity | адресов 2
+- 02.01.2027 | вышли из очереди: poshliny-na-vnzh-v-ispanii-tablitsa | адресов 4
