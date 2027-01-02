@@ -49,8 +49,8 @@ else if(m.type==='output_audio_buffer.stopped'||m.type==='output_audio_buffer.cl
 else if(m.type==='input_audio_buffer.committed')strok(m.item_id,1).textContent='…';
 else if(m.type==='conversation.item.input_audio_transcription.completed')strok(m.item_id,1).textContent=m.transcript||'…';
 else if(m.type==='response.output_audio_transcript.delta')strok(m.item_id).textContent+=m.delta;
-else if(m.type==='response.done'){var r=m.response||{},t=(r.metadata||{}).tema;if(!t){if(r.status!=='cancelled'&&(V.u==='n'||V.u==='a'))podskaz();return}
-var s='';(r.output||[]).forEach(function(o){(o.content||[]).forEach(function(c){s+=c.text||''})});s=s.replace(/\*\*/g,'').trim();
+else if(m.type==='response.done'){var r=m.response||{},t=(r.metadata||{}).tema;var s='';(r.output||[]).forEach(function(o){(o.content||[]).forEach(function(c){s+=c.text||c.transcript||''})});s=s.replace(/\*\*/g,'').trim();
+if(!t){if(r.status==='cancelled')return;var f=s.split(/Скажите:|Повторите:/);if(f.length>1&&f[f.length-1].trim()){$('pd').hidden=false;$('pd').textContent='Скажите: '+f[f.length-1].trim()}else if(V.u==='n'||V.u==='a')podskaz();return}
 $('ps').disabled=false;if(s){$('pd').hidden=false;$('pd').textContent=s}}
 else if(m.type==='error')console.log('karmen',m.error&&m.error.code)}
 function zakryt(){clearInterval(tik);if(mic)mic.getTracks().forEach(function(x){x.stop()});if(pc)pc.close();pc=dc=mic=null}

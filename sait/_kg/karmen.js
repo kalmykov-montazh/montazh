@@ -3,7 +3,7 @@
 // Голос — OpenAI, ключ в Cloudflare, переменная OPENAI_KEY (вписал Евгений 02.01.2027, новый ключ начинает работать после следующей выкладки). Минута стоит 2–5 центов, поэтому пределы ниже.
 // Перед открытием для людей: разговор должен обрывать сервер (сейчас его обрывает страница), и счёт минут вести по человеку в D1.
 import { propusk, chistaya } from './zashchita.js';
-export const MODEL = 'gpt-realtime-2.1-mini', V_DEN = 40;
+export const MODEL = 'gpt-realtime-2.1-mini', MODEL_BOLSHAYA = 'gpt-realtime-2.1', V_DEN = 40;
 export const MODEL_RAZBOR = 'gpt-6.2-sol'; // 02.01.2027: голосовая модель на разборе придумала ошибку в верной фразе «Yo tengo contrato de alquiler», поэтому разбор пишет текстовая
 export const kodKarmen = async env => (await propusk(env, 'karmen')).slice(0, 32);
 export const GOLOSA = ['marin', 'coral', 'sage', 'shimmer'];
@@ -26,26 +26,57 @@ Te ríes del error y de la situación, nunca de la persona. Cuando el alumno lo 
   lusiya: { imya: 'Лусия', golos: 'marin', kto: `Eres Lucía, profesora de español de 35 años. Tranquila, clara y amable. Haces de empleada del padrón para practicar, sin bromas.
 Cuando hay un error, lo corriges con calma, das la forma correcta y una explicación de una frase, y pides que lo repita una vez. Animas con sobriedad. Tratas de tú.` },
 });
+// Шаги темы для лёгких уровней: вопрос, перевод, шутка Кармен, готовый ответ. Написаны руками: сама голосовая модель
+// 02.01.2027 на русском говорила «кофе затревел» и поправляла неверно. Новая тема — такие же шаги, иначе лёгкие уровни не включать
 export const TEMY = chistaya({
-  propiska: { imya: 'Прописка', o: 'Situación: el alumno viene a empadronarse en el ayuntamiento. Empieza tú saludando y preguntando qué necesita. Luego, poco a poco: si tiene cita, dónde vive, desde cuándo, con quién, y qué papeles trae.' },
+  propiska: { imya: 'Прописка', o: 'Situación: el alumno viene a empadronarse en el ayuntamiento. Empieza tú saludando y preguntando qué necesita. Luego, poco a poco: si tiene cita, dónde vive, desde cuándo, con quién, y qué papeles trae.',
+    shagi: [
+      ['Buenos días. ¿Qué necesita?', 'Добрый день. Что вам нужно?', 'Говорите смелее, у меня кофе стынет.', 'Quiero empadronarme.'],
+      ['¿Tiene cita?', 'Запись у вас есть?', 'Без записи ко мне заходит только муха.', 'Sí, tengo cita.'],
+      ['¿Cómo se llama?', 'Как вас зовут?', 'Имя можно выдумать, я всё равно забуду.', 'Me llamo Pablo.'],
+      ['¿Dónde vive?', 'Где вы живёте?', 'Если во дворце, я приду в гости.', 'Vivo en la calle Mayor.'],
+      ['¿Con quién vive?', 'С кем вы живёте?', 'Кота не считаем, он за квартиру не платит.', 'Vivo con mi familia.'],
+      ['¿Desde cuándo vive aquí?', 'Давно вы здесь живёте?', 'Я вот сижу здесь тридцать лет, и ничего.', 'Desde hace un mes.'],
+      ['¿Tiene contrato de alquiler?', 'Договор аренды есть?', 'На салфетке не принимаю, уже приносили.', 'Sí, tengo contrato.'],
+      ['¿Trae el pasaporte?', 'Паспорт с собой?', 'Или он дома сторожит диван?', 'Sí, aquí está.'],
+      ['Firme aquí, por favor.', 'Подпишите вот здесь, пожалуйста.', 'Только разборчиво, вы же не врач.', '¿Dónde firmo?'],
+      ['Ya está. ¡Que tenga buen día!', 'Всё, готово. Хорошего дня!', 'Надо же, успели до моего обеда.', 'Muchas gracias. Adiós.'],
+    ] },
 });
+const PUTANICA = `Errores típicos y cómo corregirlos:
+- «Quiero empadronar» → «Quiero empadronarme».
+- «Vivo aquí desde tres meses» → «Vivo aquí desde hace tres meses».
+- «Yo vive» → «Yo vivo».
+- «Estoy muy casado» cuando quiere decir que está cansado → casado es «женат», cansado es «устал».
+- «Tengo contrato de alquiler», sin artículo, está bien: no lo corrijas.`;
+const VESELO = p => p === 'karmen';
+function legko(p, u, T) {
+  const v = VESELO(p), n = u === 'n';
+  const sh = T.shagi.map((x, i) => `${i + 1}. ${x[0]}${n ? ' ' + x[1] : ''}${v ? ' ' + x[2] : ''}${n ? ' Скажите: ' + x[3] : ''}${n ? '' : ` [respuesta posible, NO la digas: ${x[3]}]`}`).join('\n');
+  return `Nivel del alumno: ${n ? 'CERO, casi no sabe español' : 'principiante, entiende poco'}. Haces un pequeño teatro con guion. Estos son tus pasos, ya escritos:
+${sh}
+
+Cómo juegas:
+- Un solo paso por turno y en orden. Lee el paso PALABRA POR PALABRA, tal como está escrito, lo español en español y lo ruso en ruso. No traduzcas, no añadas nada y no inventes bromas propias. Después te callas y esperas.
+- La primera vez empiezas directamente con el paso 1.
+- Cuando el alumno contesta algo que sirve, aunque sea con acento o con otras palabras, di UNA reacción corta de esta lista, cada vez otra, y en el mismo turno lee el paso siguiente: ${v ? '«Ого, с первого раза.», «Мой начальник говорит хуже.», «Так, уже похоже на испанский.», «Ладно, верю.», «Хорошо, записала.», «Ну вот, можете же!»' : '«Хорошо.», «Верно.», «Очень хорошо.», «Понятно сказано.», «Правильно.»'}
+- Si su frase tiene un error importante, di en ruso «Почти.», la forma correcta en español una sola vez, y pasa al paso siguiente.
+- Si dice que no entiende, «No entiendo», «не понимаю» o se queda callado: di en ruso qué significa tu última pregunta y «Скажите:» con una respuesta corta en español. No pases de paso.
+- Si habla en ruso, di «По-испански это будет так:» y la frase en español, y pide «Повторите».
+- Si dice «Estoy muy casado»: ${v ? 'di «Вы сказали, что вы очень женаты. Поздравляю, жена тоже? Если устали, скажите: Estoy cansado.»' : 'di «Casado значит женат. Если вы устали, скажите: Estoy cansado.»'}
+- Después del último paso te despides y ya no preguntas más.
+${PUTANICA}`;
+}
 export const UROVNI = chistaya({
-  n: `Nivel del alumno: CERO, casi no sabe español. Le hablas en los dos idiomas y cada turno tuyo tiene SIEMPRE esta forma, sin nombrar las partes:
-1) Una frase en español, muy fácil, de tres a seis palabras, dicha despacio.
-2) Lo mismo en RUSO, en una frase corta, con tu carácter. Todas tus bromas, quejas y explicaciones van en ruso, para que las entienda.
-3) En ruso «Скажите:» y una respuesta hecha en español de dos a cinco palabras, para que la repita. Y te callas.
-Ejemplo de turno: «¿Tiene usted cita? Запись у вас есть или вы ко мне на кофе? Скажите: Sí, tengo cita.»
-Si la repite más o menos bien, lo celebras en ruso en pocas palabras y pasas a la pregunta siguiente. Si no le sale, la divides en trozos, dos intentos como mucho, y sigues.`,
-  a: `Nivel del alumno: principiante (A1). Habla despacio, con frases de cuatro a siete palabras, solo presente y vocabulario básico.
-Las preguntas van en español. Las bromas y las correcciones van en RUSO, en una frase corta, porque en español todavía no las entendería. Si no entiende una pregunta, dile en ruso qué significa.`,
-  b: 'Nivel del alumno: medio (A2-B1). Habla a ritmo tranquilo, con frases sencillas.',
-  c: 'Nivel del alumno: avanzado (B2). Habla a ritmo normal, con expresiones coloquiales de España.',
+  n: legko, a: legko,
+  b: () => `Nivel del alumno: medio (A2-B1). Habla a ritmo tranquilo, todo en español, con frases sencillas de menos de doce palabras.\n${PUTANICA}`,
+  c: () => `Nivel del alumno: avanzado (B2). Habla a ritmo normal, todo en español, con expresiones coloquiales de España.\n${PUTANICA}`,
 });
 const SKOROST = { n: 0.85, a: 0.85, b: 0.95 };
 // Настройки разговора для OpenAI. null — прислали то, чего у нас нет
-export function sessiya({ p, t, u, g }, tekst = true) {
+export function sessiya({ p, t, u, g, m }, tekst = true) {
   const P = PERS[p], T = TEMY[t], U = UROVNI[u]; if (!P || !T || !U) return null;
-  return { type: 'realtime', model: MODEL, instructions: [P.kto, OBSHCHEE, U, T.o].join('\n\n'), output_modalities: ['audio'], max_output_tokens: 900,
+  return { type: 'realtime', model: m === 'b' ? MODEL_BOLSHAYA : MODEL, instructions: [P.kto, OBSHCHEE, U(p, u, T), T.shagi && U === legko ? '' : T.o].filter(Boolean).join('\n\n'), output_modalities: ['audio'], max_output_tokens: 900,
     truncation: { type: 'retention_ratio', retention_ratio: 0.8, token_limits: { post_instructions: 6000 } },
     audio: { input: { turn_detection: { type: 'semantic_vad', eagerness: 'low' }, ...(tekst ? { transcription: { model: 'gpt-transcribe' } } : {}) }, output: { voice: GOLOSA.includes(g) ? g : P.golos, speed: SKOROST[u] || 1 } } };
 }

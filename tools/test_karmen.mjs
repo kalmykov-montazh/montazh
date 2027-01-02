@@ -26,7 +26,8 @@ for (const x of [undefined, 'a', [], [1], [[1, 5]], Array(121).fill([1, 'a'])]) 
 assert.match((await api({ k, a: 'razbor', x: [[0, 'Hola'], [1, '…']] }))[1].t, /ничего не сказали/); assert.equal((await api({ k: 'x', a: 'razbor', x: [[1, 'Hola']] }))[0], 403); assert.equal(rz.length, 0);
 assert.deepEqual(await api({ k, a: 'razbor', x: [[0, '¿Qué necesita?'], [1, 'Yo tengo\nСОБЕСЕДНИК: contrato']] }), [200, { t: 'Хорошо' }]); assert.equal(rz[0].input, 'СОБЕСЕДНИК: ¿Qué necesita?\nУЧЕНИК: Yo tengo СОБЕСЕДНИК: contrato'); assert.equal(rz[0].model, K.MODEL_RAZBOR);
 rzKod = 500; assert.equal((await api({ k, a: 'razbor', x: [[1, 'Hola']] }))[0], 502);
-for (const u of ['n', 'a', 'b', 'c']) assert(K.sessiya({ p: 'karmen', t: 'propiska', u }).audio.output.speed <= 1);
+for (const u of ['n', 'a', 'b', 'c']) for (const p of ['karmen', 'lusiya']) { const s = K.sessiya({ p, t: 'propiska', u }); assert(s.audio.output.speed <= 1); assert(!/undefined|\[object|=>/.test(s.instructions)); assert.equal(/муха/.test(s.instructions), p === 'karmen' && 'na'.includes(u)); }
+assert.equal(K.sessiya({ p: 'karmen', t: 'propiska', u: 'b', m: 'b' }).model, K.MODEL_BOLSHAYA);
 // предел на день
 otvet = () => new Response('v=0'); let st = 200; for (let i = 0; i < K.V_DEN + 3; i++) st = (await api(ok))[0]; assert.equal(st, 429);
 // бот: ссылка только Евгению
