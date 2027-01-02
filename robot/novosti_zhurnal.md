@@ -190,3 +190,4 @@
 - 01.01 19:28 | календарь забастовок: проверен, записей 6, изменилось: barcelona-security, saerco-atc, barajas-baggage, road-january, barcelona-facilities
 - 01.01 19:28 | EN/ES: EN обновил «Barcelona airport security strike: 5, 6 and 7 January still on, short queues on 1 January» / ES «Tiempo 2 y 3 de enero de 2027: viento de 100 km/h, olas y nieve en España» | проверка: скрипт чисто
 - 01.01 21:28 | экономика ek4: 3 пост(ов): За аренду жилья можно вычесть из налога до 1 163 € / Autónomos будут отдавать авансом 19% вместо 20% / С минимальной зарплаты в 2027 году не удерживают подоходный налог | FB5 нет | проверка: скрипт чисто
+- 02.01 08:58 | утро | 🚌 2 января: Через 13 дней автобусы и грузовики могут встать по всей Испании | транспорт и работа | что успеть до 15 января и расчёт для семьи | пункты 2, 3, 4 | elDiario.es, Info Bierzo, Transnova Avanza, Treneamos | знаков 1912 | проверка: скрипт чисто
