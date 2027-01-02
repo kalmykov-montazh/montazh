@@ -1,14 +1,35 @@
 {
- "obnovleno": "2027-01-02T08:58Z",
+ "obnovleno": "2027-01-02T09:18Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 5 свежих",
-  "RTVE: 0 подходящих из 46 свежих",
+  "EFE: 0 подходящих из 4 свежих",
+  "RTVE: 0 подходящих из 50 свежих",
   "El País: 0 подходящих из 4 свежих",
   "El Mundo: 0 подходящих из 2 свежих",
-  "20minutos: 0 подходящих из 16 свежих",
-  "Europa Press: 0 подходящих из 2 свежих",
+  "20minutos: 0 подходящих из 11 свежих",
+  "Europa Press: 2 подходящих из 5 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
- "temy": []
+ "temy": [
+  {
+   "tema": "Madrid, País Vasco y Galicia lideran el ranking de inversión en vivienda en los Presupuestos autonómicos de 2027",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2027-01-02T09:14Z",
+   "poslednee": "2027-01-02T09:14Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-madrid-pais-vasco-galicia-lideran-ranking-inversion-vivienda-presupuestos-autonomicos-2027-20270102101447.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "Madrid, País Vasco y Galicia lideran el ranking de inversión en vivienda en los Presupuestos autonómicos de 2027",
+     "ssylka": "https://www.europapress.es/nacional/noticia-madrid-pais-vasco-galicia-lideran-ranking-inversion-vivienda-presupuestos-autonomicos-2027-20270102101447.html",
+     "vremya": "2027-01-02T09:14Z"
+    }
+   ]
+  }
+ ]
 }
