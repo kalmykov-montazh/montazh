@@ -1,16 +1,36 @@
 {
- "obnovleno": "2027-01-02T11:20Z",
+ "obnovleno": "2027-01-02T11:40Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 7 свежих",
-  "RTVE: 0 подходящих из 47 свежих",
-  "El País: 0 подходящих из 7 свежих",
+  "EFE: 0 подходящих из 6 свежих",
+  "RTVE: 1 подходящих из 44 свежих",
+  "El País: 1 подходящих из 8 свежих",
   "El Mundo: 1 подходящих из 8 свежих",
-  "20minutos: 2 подходящих из 16 свежих",
-  "Europa Press: 0 подходящих из 5 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "20minutos: 2 подходящих из 14 свежих",
+  "Europa Press: 0 подходящих из 3 свежих",
+  "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
+  {
+   "tema": "Cash Warren, exmarido de Jessica Alba, recibirá una parte la pensión de la actriz de por vida tras obtener tres millones en su divorcio",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El País"
+   ],
+   "pervoe": "2027-01-02T11:11Z",
+   "poslednee": "2027-01-02T11:11Z",
+   "ssylki": [
+    "https://elpais.com/gente/2027-01-02/cash-warren-exmarido-de-jessica-alba-recibira-una-parte-la-pension-de-la-actriz-de-por-vida-tras-obtener-tres-millones-en-su-divorcio.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El País",
+     "zagolovok": "Cash Warren, exmarido de Jessica Alba, recibirá una parte la pensión de la actriz de por vida tras obtener tres millones en su divorcio",
+     "ssylka": "https://elpais.com/gente/2027-01-02/cash-warren-exmarido-de-jessica-alba-recibira-una-parte-la-pension-de-la-actriz-de-por-vida-tras-obtener-tres-millones-en-su-divorcio.html",
+     "vremya": "2027-01-02T11:11Z"
+    }
+   ]
+  },
   {
    "tema": "El nuevo ataque a Irán reactiva el pulso político entre Trump y el Congreso",
    "izdaniy": 1,
@@ -55,6 +75,26 @@
      "zagolovok": "La borrasca Eric pone en alerta a casi toda España por viento, oleaje, lluvia y nieve: estas son las zonas con avisos",
      "ssylka": "https://www.20minutos.es/nacional/borrasca-eric-pone-alerta-casi-toda-espana-por-viento-oleaje-lluvia-nieve-estas-son-las-zonas-con-avisos_7079741_0.html",
      "vremya": "2027-01-02T10:06Z"
+    }
+   ]
+  },
+  {
+   "tema": "🔸Cuba reconoce que fabricaba drones en el complejo atacado por EE.UU, pero niega su carácter \"ofensivo\" - RTVE Stories",
+   "izdaniy": 1,
+   "izdaniya": [
+    "RTVE"
+   ],
+   "pervoe": "2027-01-02T09:59Z",
+   "poslednee": "2027-01-02T09:59Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNDkyZWI1OTdOZnhuVTVZMGpXZHJNQWdSdjdDWmE3WHNsQzZKWnJiemREVjdzMnVZYlZqN3lHLUw5Rk9lbE80Y1VFc0wycmdMZkpGLVdjTzVYLVNOVFFIWE5MdTk5elBfYkFBUTdnempDMFY2U09qcGJ4LVdoMFFiVjEzYlU4eGhRaURJVm15anlEOXFpWEpEalotSThPM2RtQmZiTTNYNHpNOGMtMWFMdTZZUXZ5b3k5QU5hOVBQTmNzWUJ2dFhqb0xKTjd3U2hGRXJxWmRyWVlSc2hqYkdMTlBOT1BOZXNjRk9wSVJkZw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "RTVE",
+     "zagolovok": "🔸Cuba reconoce que fabricaba drones en el complejo atacado por EE.UU, pero niega su carácter \"ofensivo\" - RTVE Stories",
+     "ssylka": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNDkyZWI1OTdOZnhuVTVZMGpXZHJNQWdSdjdDWmE3WHNsQzZKWnJiemREVjdzMnVZYlZqN3lHLUw5Rk9lbE80Y1VFc0wycmdMZkpGLVdjTzVYLVNOVFFIWE5MdTk5elBfYkFBUTdnempDMFY2U09qcGJ4LVdoMFFiVjEzYlU4eGhRaURJVm15anlEOXFpWEpEalotSThPM2RtQmZiTTNYNHpNOGMtMWFMdTZZUXZ5b3k5QU5hOVBQTmNzWUJ2dFhqb0xKTjd3U2hGRXJxWmRyWVlSc2hqYkdMTlBOT1BOZXNjRk9wSVJkZw?oc=5",
+     "vremya": "2027-01-02T09:59Z"
     }
    ]
   },
