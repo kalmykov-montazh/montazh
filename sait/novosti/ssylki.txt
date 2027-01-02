@@ -1,4 +1,5 @@
 формат: ключ файла (ДД.ММ тема) | адрес статьи на сайте | полная (есть источники и «что делать») или коротко
+02.01 Забастовка автобусов и грузовиков 15 января | https://kalmykovgroup.com/novosti/2027-01-02-cherez-13-dney-avtobusy-i-gruzoviki-mogut-vstat-po-vsey-ispa | полная
 01.01 Родитель с двумя детьми многодетный | https://kalmykovgroup.com/novosti/2027-01-01-roditelya-odinochku-s-2-detmi-v-ispanii-priravnyali-k-mnogod | полная
 01.01 Шторм Эрик ветер в Валенсии | https://kalmykovgroup.com/novosti/2027-01-01-zavtra-v-valensiyskom-soobschestve-zhdut-veter-do-100-km-ch | полная
 01.01 Страховка на машину может подорожать на 56 | https://kalmykovgroup.com/novosti/2027-01-01-strahovka-na-mashinu-mozhet-podorozhat-na-5-6 | коротко
@@ -38,4 +39,3 @@
 23.12 Новый Конгресс | https://kalmykovgroup.com/novosti/2026-12-23-kongress-ispanii-vozglavila-kaetana-alvares-de-toledo-186-go | полная
 23.12 Галисия деревни 9 миллионов | https://kalmykovgroup.com/novosti/2026-12-23-galisiya-potratit-9-millionov-evro-na-zhizn-v-derevnyah-no-z | полная
 22.12 Автономы с оборотом до 85 000  смогут сдавать НДС | https://kalmykovgroup.com/novosti/2026-12-22-avtonomy-s-oborotom-do-85-000-smogut-sdavat-nds-raz-v-god-vm | коротко
-22.12 Суд остановил приоритет местных | https://kalmykovgroup.com/novosti/2026-12-22-sud-priostanovil-19-statey-zakona-valensii-vklyuchaya-priori | полная
