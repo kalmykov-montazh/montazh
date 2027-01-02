@@ -1,16 +1,36 @@
 {
- "obnovleno": "2027-01-02T09:59Z",
+ "obnovleno": "2027-01-02T10:19Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
   "EFE: 0 подходящих из 7 свежих",
-  "RTVE: 0 подходящих из 88 свежих",
+  "RTVE: 0 подходящих из 92 свежих",
   "El País: 0 подходящих из 6 свежих",
   "El Mundo: 0 подходящих из 4 свежих",
-  "20minutos: 1 подходящих из 12 свежих",
+  "20minutos: 2 подходящих из 14 свежих",
   "Europa Press: 2 подходящих из 6 свежих",
   "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "La borrasca Eric pone en alerta a casi toda España por viento, oleaje, lluvia y nieve",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2027-01-02T10:06Z",
+   "poslednee": "2027-01-02T10:06Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/borrasca-eric-pone-alerta-casi-toda-espana-por-viento-oleaje-lluvia-nieve-estas-son-las-zonas-con-avisos_7079741_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La borrasca Eric pone en alerta a casi toda España por viento, oleaje, lluvia y nieve",
+     "ssylka": "https://www.20minutos.es/nacional/borrasca-eric-pone-alerta-casi-toda-espana-por-viento-oleaje-lluvia-nieve-estas-son-las-zonas-con-avisos_7079741_0.html",
+     "vremya": "2027-01-02T10:06Z"
+    }
+   ]
+  },
   {
    "tema": "La Casa Blanca alerta del aumento de planes iraníes para atentar contra Trump, su familia y altos cargos de EEUU",
    "izdaniy": 1,
