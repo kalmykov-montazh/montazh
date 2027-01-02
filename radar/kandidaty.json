@@ -1,16 +1,37 @@
 {
- "obnovleno": "2027-01-02T12:01Z",
+ "obnovleno": "2027-01-02T12:21Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 6 свежих",
-  "RTVE: 0 подходящих из 39 свежих",
-  "El País: 1 подходящих из 6 свежих",
+  "EFE: 0 подходящих из 7 свежих",
+  "RTVE: https://news.google.com/rss/search?q=site:rtve.es+when:2h&hl=es&gl=ES&ceid=ES:es — ошибка HTTPError",
+  "RTVE: 0 подходящих из 0 свежих",
+  "El País: 1 подходящих из 5 свежих",
   "El Mundo: 1 подходящих из 7 свежих",
-  "20minutos: 2 подходящих из 17 свежих",
-  "Europa Press: 0 подходящих из 3 свежих",
+  "20minutos: 0 подходящих из 17 свежих",
+  "Europa Press: 1 подходящих из 6 свежих",
   "Expansión: 0 подходящих из 2 свежих"
  ],
  "temy": [
+  {
+   "tema": "PSOE pide a Feijóo saber cuánto \"ideario ultra\" irá al BOE: \"Seremos impecables en las formas e implacables en el fondo\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "Europa Press"
+   ],
+   "pervoe": "2027-01-02T11:43Z",
+   "poslednee": "2027-01-02T11:43Z",
+   "ssylki": [
+    "https://www.europapress.es/nacional/noticia-psoe-pide-feijoo-saber-cuanto-ideario-ultra-ira-boe-seremos-impecables-formas-implacables-fondo-20270102124351.html"
+   ],
+   "zametki": [
+    {
+     "izd": "Europa Press",
+     "zagolovok": "PSOE pide a Feijóo saber cuánto \"ideario ultra\" irá al BOE: \"Seremos impecables en las formas e implacables en el fondo\"",
+     "ssylka": "https://www.europapress.es/nacional/noticia-psoe-pide-feijoo-saber-cuanto-ideario-ultra-ira-boe-seremos-impecables-formas-implacables-fondo-20270102124351.html",
+     "vremya": "2027-01-02T11:43Z"
+    }
+   ]
+  },
   {
    "tema": "Cash Warren, exmarido de Jessica Alba, recibirá una parte la pensión de la actriz de por vida tras obtener tres millones en su divorcio",
    "izdaniy": 1,
