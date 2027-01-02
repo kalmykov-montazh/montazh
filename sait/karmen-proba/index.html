@@ -5,9 +5,9 @@
 body{margin:0;background:#FBF6EC;color:#2B2622;font:17px/1.5 Inter,system-ui,sans-serif}
 main{max-width:560px;margin:0 auto;padding:22px 16px 60px}
 h1{font-size:28px;line-height:1.15;margin:0 0 6px;font-weight:900}h2{font-size:17px;margin:22px 0 8px}p{margin:0 0 10px}
-.v{display:grid;grid-template-columns:1fr 1fr;gap:10px}.v3{grid-template-columns:repeat(3,1fr)}
+.v{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .v button{min-height:52px;padding:12px 10px;border:2px solid #E3D7C0;border-radius:16px;background:#fff;color:inherit;font:inherit;text-align:left;cursor:pointer}
-.v3 button{text-align:center;font-size:15px}.v button b{display:block;font-size:19px}.v button span{font-size:14px;line-height:1.35;display:block;color:#6B6157}
+.v button b{display:block;font-size:19px}.v button span{font-size:14px;line-height:1.35;display:block;color:#6B6157}
 .v button[aria-pressed=true]{border-color:#C8102E;background:#FFF3F1}
 select{width:100%;min-height:48px;padding:8px 12px;border:2px solid #E3D7C0;border-radius:14px;background:#fff;font:inherit}
 .big{width:100%;min-height:64px;margin-top:22px;border:0;border-radius:999px;background:#C8102E;color:#fff;font:800 20px/1.2 Inter,system-ui,sans-serif;cursor:pointer}
@@ -23,14 +23,14 @@ select{width:100%;min-height:48px;padding:8px 12px;border:2px solid #E3D7C0;bord
 <section id="zk"><h1>Страница пока закрыта</h1><p>Идёт проба. Откройте её по ссылке из бота</p></section>
 <section id="vb" hidden><h1>Поговорите по-испански</h1><p>Вы пришли оформить прописку. Собеседника играет искусственный интеллект. Говорите вслух, ошибаться можно</p>
 <h2>С кем говорить</h2><div class="v" id="p"><button type="button" data-v="karmen" aria-pressed="true"><b>Кармен</b><span>Ворчит и подкалывает, но помогает</span></button><button type="button" data-v="lusiya" aria-pressed="false"><b>Лусия</b><span>Спокойно поправляет и объясняет</span></button></div>
-<h2>Ваш испанский</h2><div class="v v3" id="u"><button type="button" data-v="a" aria-pressed="true">Начинаю</button><button type="button" data-v="b" aria-pressed="false">Средний</button><button type="button" data-v="c" aria-pressed="false">Уверенный</button></div>
+<h2>Ваш испанский</h2><div class="v" id="u"><button type="button" data-v="n" aria-pressed="true"><b>С нуля</b><span>Говорит по-испански и сразу по-русски, даёт готовый ответ</span></button><button type="button" data-v="a" aria-pressed="false"><b>Немного знаю</b><span>Медленно и просто, перевод на экране</span></button><button type="button" data-v="b" aria-pressed="false"><b>Понимаю</b><span>Обычные простые фразы</span></button><button type="button" data-v="c" aria-pressed="false"><b>Говорю</b><span>Как с испанцем, без скидок</span></button></div>
 <h2><label for="g">Голос, только для пробы</label></h2><select id="g"><option value="">Тот, что выбран для персонажа</option><option value="coral">Голос 1</option><option value="marin">Голос 2</option><option value="sage">Голос 3</option><option value="shimmer">Голос 4</option></select>
 <button type="button" class="big" id="go">Поговорить</button><p class="m c" style="margin-top:12px">Телефон спросит про микрофон, нажмите «Разрешить». Разговор идёт до 5 минут</p></section>
-<section id="rg" hidden class="c"><div class="lik" id="lk"></div><h1 id="im"></h1><p id="st" role="status"></p><p class="m" id="tm"></p><div class="kn"><button type="button" class="big sv" id="ps">Подскажи</button><button type="button" class="big" id="kc">Закончить</button></div><div class="pd" id="pd" hidden style="text-align:left"></div><div id="tx" style="text-align:left"></div></section>
-<section id="it" hidden><h1>Разбор</h1><div class="rz" id="rz">Смотрю, что получилось…</div><p class="m" id="cn" style="margin-top:12px"></p><button type="button" class="big" id="ew">Поговорить ещё</button></section>
+<section id="rg" hidden class="c"><div class="lik" id="lk"></div><h1 id="im"></h1><p id="st" role="status"></p><p class="m" id="tm"></p><div class="kn"><button type="button" class="big sv" id="ps">Подскажи</button><button type="button" class="big sv" id="md">Помедленнее</button><button type="button" class="big" id="kc" style="grid-column:1/-1">Закончить</button></div><div class="pd" id="pd" hidden style="text-align:left"></div><div id="tx" style="text-align:left"></div></section>
+<section id="it" hidden><h1>Разбор</h1><div class="rz" id="rz">Смотрю, что получилось…</div><button type="button" class="big" id="ew">Поговорить ещё</button></section>
 <div class="er" id="er" hidden role="alert"></div><audio id="au" autoplay playsinline></audio>
 </main><script>(function(){
-var D=document,$=function(i){return D.getElementById(i)},K=(location.hash.match(/k=([a-f0-9]{32})/)||[])[1]||'',V={p:'karmen',u:'a'},IM={karmen:'Кармен',lusiya:'Лусия'},U=navigator.userAgent||'',pc,dc,mic,tik,nach,cena,itog,zhdem,stroki,MAX=300;
+var D=document,$=function(i){return D.getElementById(i)},K=(location.hash.match(/k=([a-f0-9]{32})/)||[])[1]||'',V={p:'karmen',u:'n'},IM={karmen:'Кармен',lusiya:'Лусия'},U=navigator.userAgent||'',pc,dc,mic,tik,nach,stroki,MAX=300;
 var ER={kod:'Ссылка устарела. Возьмите новую в боте командой /karmen',klyuch:'Страница готова, но ключ OpenAI ещё не подключён',limit:'На сегодня разговоры закончились, стоит предел на день',openai:'OpenAI не принял разговор',sboy:'Связь с OpenAI не получилась, попробуйте ещё раз',mik:'Микрофон не включился. Разрешите его в настройках браузера и нажмите ещё раз',app:'Страница открыта внутри другого приложения, и микрофон здесь не работает. Откройте её в Chrome или Safari',net:'Нет связи, попробуйте ещё раз'};
 /* код из адреса сразу убираем, чтобы счётчики посещений его не видели; до закрытия вкладки помним */
 try{if(K){sessionStorage.setItem('karm',K);history.replaceState(null,'',location.pathname)}else K=sessionStorage.getItem('karm')||''}catch(e){}
@@ -41,9 +41,6 @@ function api(b){b.k=K;return fetch('/p/karmen',{method:'POST',headers:{'content-
 function skazat(o){if(dc&&dc.readyState==='open')dc.send(JSON.stringify(o))}
 function tekst(tema,i){skazat({type:'response.create',response:{conversation:'none',metadata:{tema:tema},output_modalities:['text'],instructions:i}})}
 function strok(id,kto){if(!stroki[id]){var d=D.createElement('div');if(kto)d.className='ya';$('tx').appendChild(d);stroki[id]=d}return stroki[id]}
-/* цена разговора по ценам OpenAI на 02.01.2027 за 1 млн: звук 10 / из памяти 0,30 / ответ 20, текст 0,60 / 0,06 / 2,40 */
-function schet(u){if(!u)return;var i=u.input_token_details||{},c=i.cached_tokens_details||{},o=u.output_token_details||{},a=c.audio_tokens||0,t=c.text_tokens||0;
-cena+=(((i.audio_tokens||0)-a)*10+a*.3+((i.text_tokens||0)-t)*.6+t*.06+(o.audio_tokens||0)*20+(o.text_tokens||0)*2.4)/1e6}
 function sob(e){var m;try{m=JSON.parse(e.data)}catch(x){return}
 if(m.type==='input_audio_buffer.speech_started')$('st').textContent='Слушаю вас';
 else if(m.type==='input_audio_buffer.speech_stopped')$('st').textContent='Думает…';
@@ -52,17 +49,18 @@ else if(m.type==='output_audio_buffer.stopped'||m.type==='output_audio_buffer.cl
 else if(m.type==='input_audio_buffer.committed')strok(m.item_id,1).textContent='…';
 else if(m.type==='conversation.item.input_audio_transcription.completed')strok(m.item_id,1).textContent=m.transcript||'…';
 else if(m.type==='response.output_audio_transcript.delta')strok(m.item_id).textContent+=m.delta;
-else if(m.type==='response.done'){var r=m.response||{},t=(r.metadata||{}).tema;schet(r.usage);if(!t)return;
+else if(m.type==='response.done'){var r=m.response||{},t=(r.metadata||{}).tema;if(!t){if(r.status!=='cancelled'&&(V.u==='n'||V.u==='a'))podskaz();return}
 var s='';(r.output||[]).forEach(function(o){(o.content||[]).forEach(function(c){s+=c.text||''})});s=s.replace(/\*\*/g,'').trim();
-if(t==='podskaz'){$('ps').disabled=false;$('pd').hidden=false;$('pd').textContent=s||'Подсказка не получилась, нажмите ещё раз'}
-if(t==='razbor'){$('rz').textContent=s||'Разбор не получился';zakryt()}}
+$('ps').disabled=false;if(s){$('pd').hidden=false;$('pd').textContent=s}}
 else if(m.type==='error')console.log('karmen',m.error&&m.error.code)}
-function zakryt(){clearTimeout(zhdem);clearInterval(tik);if(mic)mic.getTracks().forEach(function(x){x.stop()});if(pc)pc.close();pc=dc=mic=null;
-if(!$('it').hidden){var s=Math.round(itog/1000);$('cn').textContent='Говорили '+Math.floor(s/60)+' мин '+s%60+' с. Голос стоил примерно '+(cena*100).toFixed(1).replace('.',',')+' цента США, без распознавания ваших слов'}}
-function konec(){if(!pc||!$('it').hidden)return;itog=Date.now()-nach;clearInterval(tik);mic.getTracks().forEach(function(x){x.enabled=false});$('au').muted=true;$('rz').textContent='Смотрю, что получилось…';$('cn').textContent='';vid('it');skazat({type:'response.cancel'});skazat({type:'output_audio_buffer.clear'});
-tekst('razbor','Разговор закончен. Ты преподаватель испанского. Напиши разбор по-русски простыми словами, на «вы», обычным текстом без звёздочек и таблиц. Сначала одно предложение, что у ученика получилось. Потом до пяти ошибок из его реальных фраз: «Вы сказали: …», с новой строки «Правильно: …», с новой строки одно предложение почему. Бери только то, что ученик действительно сказал, ничего не выдумывай. Если ошибок мало или ученик почти не говорил, так и напиши. В конце одна фраза, которую стоит выучить, с переводом.');
-zhdem=setTimeout(function(){$('rz').textContent='Разбор не пришёл, попробуйте поговорить ещё раз';zakryt()},30000)}
-function start(){osh();cena=0;stroki={};$('tx').textContent='';$('pd').hidden=true;$('au').muted=false;var go=$('go');go.disabled=true;go.textContent='Соединяю…';
+function zakryt(){clearInterval(tik);if(mic)mic.getTracks().forEach(function(x){x.stop()});if(pc)pc.close();pc=dc=mic=null}
+function podskaz(){tekst('podskaz','Ученик не знает, что ответить на твою последнюю реплику. Ответь строго тремя короткими строками, без звёздочек. Первая: «Вас спросили: » и перевод последней реплики на русский. Вторая: «Можно ответить: » и одна простая фраза по-испански под его уровень. Третья: «Это значит: » и перевод этой фразы на русский.')}
+/* конец: секунду ждём последние слова ученика, закрываем связь (деньги больше не идут), разбор пишет сервер */
+function konec(){if(!pc||!$('it').hidden)return;clearInterval(tik);mic.getTracks().forEach(function(x){x.enabled=false});$('au').muted=true;$('rz').textContent='Смотрю, что получилось…';vid('it');scrollTo(0,0);skazat({type:'response.cancel'});
+setTimeout(function(){var x=[].map.call($('tx').children,function(d){return[d.className==='ya'?1:0,d.textContent]});zakryt();
+if(!x.length)return $('rz').textContent='Разговора не получилось, попробуйте ещё раз';
+api({a:'razbor',x:x.slice(-120)}).then(function(r){$('rz').textContent=r.t||'Разбор не получился, попробуйте поговорить ещё раз'},function(){$('rz').textContent='Нет связи, разбор не пришёл'})},1500)}
+function start(){osh();stroki={};$('tx').textContent='';$('pd').hidden=true;$('au').muted=false;var go=$('go');go.disabled=true;go.textContent='Соединяю…';
 function nazad(k,d){if(mic)mic.getTracks().forEach(function(x){x.stop()});if(pc)pc.close();pc=mic=dc=null;vid('vb');go.disabled=false;go.textContent='Поговорить';osh(k,d)}
 var vn=/FBAN|FBAV|FB_IAB|Instagram|TikTok|musical_ly|BytedanceWebview|Telegram|; wv\)/i.test(U)||!!window.TelegramWebviewProxy;
 if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia)return nazad(vn?'app':'mik');
@@ -74,7 +72,8 @@ tik=setInterval(function(){var o=MAX-Math.floor((Date.now()-nach)/1000);$('tm').
 return pc.createOffer().then(function(o){return pc.setLocalDescription(o).then(function(){return api({p:V.p,t:'propiska',u:V.u,g:$('g').value,sdp:o.sdp})})}).then(function(r){if(!r.sdp)return nazad(r.error,r.prichina||r.kod);return pc.setRemoteDescription({type:'answer',sdp:r.sdp})}).catch(function(){nazad('net')})},
 function(){nazad(vn?'app':'mik')})}
 $('go').onclick=start;$('kc').onclick=konec;$('ew').onclick=function(){zakryt();vid('vb')};
-$('ps').onclick=function(){$('ps').disabled=true;setTimeout(function(){$('ps').disabled=false},9000);tekst('podskaz','Ученик не знает, что ответить на твою последнюю реплику. Ответь строго тремя короткими строками, без звёздочек. Первая: «Вас спросили: » и перевод последней реплики на русский. Вторая: «Можно ответить: » и одна простая фраза по-испански под его уровень. Третья: «Это значит: » и перевод этой фразы на русский.')};
+$('ps').onclick=function(){$('ps').disabled=true;setTimeout(function(){$('ps').disabled=false},9000);podskaz()};
+$('md').onclick=function(){skazat({type:'response.cancel'});skazat({type:'output_audio_buffer.clear'});skazat({type:'response.create',response:{instructions:'Sigues siendo el mismo personaje. El alumno no te ha entendido. Repite tu última frase en español mucho más despacio y con palabras más fáciles, y después di en RUSO, en una frase corta, qué significa. No añadas ninguna pregunta nueva.'}})};
 addEventListener('pagehide',function(){if(pc)pc.close()});
 if(K)api({a:'kod'}).then(function(r){if(r.ok){vid('vb');if(!r.klyuch)osh('klyuch')}else osh(r.error)},function(){osh('net')});
 })()</script><!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ef679be80f984a5b876121ecba20c470"}'></script><!-- End Cloudflare Web Analytics --><script defer src='/vis.js?v=1'></script></body></html>

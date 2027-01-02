@@ -1,7 +1,7 @@
 // 02.01.2027: начало разговора с Кармен. Страница присылает {k,p,t,u,g,sdp}, сервер добавляет ключ и отдаёт ответ OpenAI.
 // Ключ на страницу не попадает. Персонажа и правила задаёт сервер, со страницы их не поменять.
 import { take } from '../../_kg/zashchita.js';
-import { sessiya, kodKarmen, V_DEN } from '../../_kg/karmen.js';
+import { sessiya, kodKarmen, V_DEN, razborVopros, RAZBOR, MODEL_RAZBOR } from '../../_kg/karmen.js';
 const J = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
 export async function onRequest({ request, env }) {
   if (request.method !== 'POST') return J({ error: 'method' }, 405);
@@ -12,6 +12,18 @@ export async function onRequest({ request, env }) {
   if (!kod || q.k !== kod) return J({ error: 'kod' }, 403);
   if (q.a === 'kod') return J({ ok: true, klyuch: !!env.OPENAI_KEY });
   if (!env.OPENAI_KEY) return J({ error: 'klyuch' }, 503);
+  if (q.a === 'razbor') {
+    const v = razborVopros(q.x); if (v === null) return J({ error: 'x' }, 400);
+    if (!v) return J({ t: 'Вы пока ничего не сказали по-испански, разбирать нечего. Попробуйте ещё раз, ошибаться можно' });
+    if (!(await take('karmr|' + den, V_DEN, 86400))) return J({ error: 'limit' }, 429);
+    try {
+      const r = await fetch('https://api.openai.com/v1/responses', { method: 'POST', headers: { Authorization: 'Bearer ' + env.OPENAI_KEY, 'content-type': 'application/json' },
+        body: JSON.stringify({ model: MODEL_RAZBOR, reasoning: { effort: 'low' }, max_output_tokens: 2500, store: false, instructions: RAZBOR, input: v }) });
+      const d = await r.json().catch(() => ({})); if (!r.ok) { console.log('karmen razbor: ' + r.status + ' ' + String((d.error && d.error.code) || '')); return J({ error: 'openai' }, 502); }
+      const t = (d.output || []).flatMap(o => o.content || []).filter(c => c.type === 'output_text').map(c => c.text).join('').replace(/\*\*/g, '').trim();
+      return t ? J({ t }) : J({ error: 'openai' }, 502);
+    } catch (e) { console.log('karmen razbor: ' + (e && e.message)); return J({ error: 'sboy' }, 503); }
+  }
   if (typeof q.sdp !== 'string' || !q.sdp.startsWith('v=0')) return J({ error: 'sdp' }, 400);
   if (!sessiya(q)) return J({ error: 'vybor' }, 400);
   if (!(await take('karm|' + den, V_DEN, 86400))) return J({ error: 'limit' }, 429);
