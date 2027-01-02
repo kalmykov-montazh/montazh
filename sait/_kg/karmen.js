@@ -55,20 +55,26 @@ const PUTANICA = `Errores típicos y cómo corregirlos:
 - «Estoy muy casado» cuando quiere decir que está cansado → casado es «женат», cansado es «устал».
 - «Tengo contrato de alquiler», sin artículo, está bien: no lo corrijas.`;
 const VESELO = p => p === 'karmen';
+// Похвала и её перевод: вслух по-испански, перевод показывает страница
+export const REAK = chistaya({
+  karmen: { 'Vaya, a la primera.': 'Ого, с первого раза.', 'Mi jefe lo dice peor.': 'Мой начальник говорит хуже.', 'Bueno, le creo.': 'Ладно, верю.', 'Vale, lo apunto.': 'Хорошо, записываю.', 'Muy bien, hombre.': 'Ну вот, можете же!' },
+  lusiya: { 'Muy bien.': 'Очень хорошо.', 'Perfecto.': 'Отлично.', 'Eso es.': 'Именно так.', 'Correcto.': 'Верно.' },
+});
 // Русский на экране: персонаж вслух говорит только по-испански, перевод, шутку и готовый ответ показывает страница
 function ekran(p, u, T) {
-  return `Nivel del alumno: ${u === 'n' ? 'CERO, casi no sabe español' : 'principiante, entiende poco'}. Haces un pequeño teatro con guion. En la pantalla el alumno ve la traducción al ruso, así que tú hablas en voz alta SOLO EN ESPAÑOL, nunca en ruso. Estos son tus pasos, ya escritos:
+  return `Nivel del alumno: ${u === 'n' ? 'CERO, casi no sabe español' : 'principiante, entiende poco'}. Haces un pequeño teatro con guion. En la pantalla el alumno ve la traducción al ruso, así que tú hablas en voz alta SOLO EN ESPAÑOL, salvo cuando no te entiende o te pide ruso (abajo). Estos son tus pasos, ya escritos:
 ${T.shagi.map((x, i) => `${i + 1}. ${x[0]} [respuesta posible: ${x[3]}]`).join('\n')}
 
 Cómo juegas:
 - Un solo paso por turno y en orden. Di el paso PALABRA POR PALABRA, despacio y claro. No leas lo que va entre corchetes. No añadas nada más. Después te callas y esperas.
 - La primera vez empiezas directamente con el paso 1.
-- Cuando el alumno contesta algo que sirve, aunque sea con acento o con otras palabras, di UNA reacción corta de esta lista, cada vez otra, y en el mismo turno di el paso siguiente: ${VESELO(p) ? '«Vaya, a la primera.», «Mi jefe lo dice peor.», «Bueno, le creo.», «Vale, lo apunto.», «Muy bien, hombre.»' : '«Muy bien.», «Perfecto.», «Eso es.», «Correcto.»'}
-- Si su frase tiene un error importante, di «Casi.», la forma correcta una sola vez, y pasa al paso siguiente.
-- Si no entiende o se queda callado, di «Más despacio.» y repite la pregunta del mismo paso muy despacio. No pases de paso.
-- Si pregunta qué significa algo, di «Mire la pantalla.» y repite la pregunta del mismo paso. No pases de paso.
-- Si contesta en ruso, di «En español:» y su misma frase en español, y pide «Repita». No pases de paso.
-- Después del último paso te despides y ya no preguntas más.
+- Cuando el alumno contesta algo que sirve, aunque sea con acento o con otras palabras, di UNA reacción corta de esta lista, cada vez otra, y en el mismo turno di el paso siguiente: ${Object.keys(REAK[VESELO(p) ? 'karmen' : 'lusiya']).map(x => `«${x}»`).join(', ')}
+- Si su frase tiene un error importante, di «Casi.», SU frase bien dicha una sola vez, y pasa al paso siguiente. Conserva lo que él quería decir, sus datos y sus fechas; no la cambies por la respuesta posible. Ejemplo: «Hasta julio veinticinco» → «Casi. Desde julio de dos mil veinticinco.»
+- Si no entiende, pregunta qué significa algo o te pide que hables en ruso («no entiendo», «не понял», «как это по-русски», «а по-русски»): contesta EN RUSO, con una frase corta que diga qué significa lo que pregunta o tu última frase, y repite en español la pregunta del mismo paso. No pases de paso. Nunca le mandes mirar la pantalla.
+- Si pregunta en ruso por otra cosa (cómo terminar, por qué algo no funciona), contéstale EN RUSO en una frase corta. Para terminar basta con decir «Adiós» o pulsar el botón «Закончить».
+- Si contesta en ruso a tu pregunta, di «En español:» y su misma frase en español, y pide «Repita». No pases de paso.
+- Si se despide en cualquier momento, despídete con una frase muy corta y nada más.
+- Después del último paso, si contesta, di solo «Adiós.» y nada más.
 ${PUTANICA}`;
 }
 function legko(p, u, T) {
@@ -94,13 +100,16 @@ export const UROVNI = chistaya({
   c: () => `Si pregunta qué significa algo, explícaselo EN RUSO en una frase corta y sigue en español.\nNivel del alumno: avanzado (B2). Habla a ritmo normal, todo en español, con expresiones coloquiales de España.\n${PUTANICA}`,
 });
 const SKOROST = { n: 0.85, a: 0.85, b: 0.95 };
+// Подсказка распознаванию: без неё испанские слова с русским акцентом писались кириллицей («Йо биваки», «Мияма Евгеньев», скрины Евгения 02.01.2027)
+const PODSK_SLOV = 'Учебный разговор в мэрии Испании про прописку (empadronamiento). Ученик с сильным русским акцентом отвечает по-испански, иногда говорит по-русски. Испанские слова записаны испанской орфографией, латиницей: Me llamo Yevgueni. Yo vivo en Valencia. Yo vivo aquí desde julio de 2025. Русские фразы записаны кириллицей.';
+const KLYUCHI = T => [...(T.shagi || []).map(x => x[3]), 'Yo vivo aquí', 'Me llamo', 'Valencia', 'desde julio', 'empadronamiento', 'No entiendo', 'Adiós'];
 // Настройки разговора для OpenAI. null — прислали то, чего у нас нет
 export const shagiEkrana = ({ p, t, u, r }) => UROVNI[u] === legko && r !== 'g' ? TEMY[t].shagi.map(x => VESELO(p) ? x : [x[0], x[1], '', x[3]]) : undefined;
 export function sessiya({ p, t, u, g, m, r }, tekst = true) {
   const P = PERS[p], T = TEMY[t], U = UROVNI[u]; if (!P || !T || !U) return null;
   return { type: 'realtime', model: m === 'm' ? MODEL : MODEL_BOLSHAYA, instructions: [P.kto, OBSHCHEE, (U === legko && r !== 'g' ? ekran : U)(p, u, T), T.shagi && U === legko ? '' : T.o].filter(Boolean).join('\n\n'), output_modalities: ['audio'], max_output_tokens: 900,
     truncation: { type: 'retention_ratio', retention_ratio: 0.8, token_limits: { post_instructions: 6000 } },
-    audio: { input: { turn_detection: { type: 'semantic_vad', eagerness: 'low' }, ...(tekst ? { transcription: { model: 'gpt-transcribe' } } : {}) }, output: { voice: GOLOSA.includes(g) ? g : P.golos, speed: SKOROST[u] || 1 } } };
+    audio: { input: { turn_detection: { type: 'semantic_vad', eagerness: 'low' }, ...(tekst ? { transcription: { model: 'gpt-transcribe', languages: ['es', 'ru'], prompt: PODSK_SLOV, keywords: KLYUCHI(T) } } : {}) }, output: { voice: GOLOSA.includes(g) ? g : P.golos, speed: SKOROST[u] || 1 } } };
 }
 // Послушать голос до разговора: одна готовая фраза, микрофон не нужен
 export const obrazec = g => GOLOSA.includes(g) ? { type: 'realtime', model: MODEL_BOLSHAYA, output_modalities: ['audio'], max_output_tokens: 600,
@@ -119,9 +128,10 @@ export const RAZBOR = `Ты опытный преподаватель испан
 - Ошибка — только то, что испанец действительно счёл бы неправильным. Если сомневаешься, не называй это ошибкой. Верные фразы ошибкой не называй: «Tengo contrato de alquiler» без артикля и «yo» перед глаголом допустимы.
 - Одну и ту же ошибку называй один раз. Не больше трёх ошибок, самые важные.
 - Запись сделана с голоса: знаки препинания, заглавные буквы и ударения ученик не писал, их не разбирай. Странное слово могло быть неверно услышано, тогда не разбирай и его.
-- Если ученик говорил по-русски, подскажи, как это сказать по-испански.
+- Реплики про саму программу (как закончить, почему не закрывается, как это по-русски) не разбирай и ничего по ним не советуй.
+- Если ученик отвечал на вопросы по-русски, подскажи, как это сказать по-испански.
 Вид ответа, обычный текст без звёздочек, решёток, таблиц и длинных тире:
 Первая строка: одно предложение, что именно получилось, с фразой ученика.
 Потом пустая строка и ошибки, каждая тремя строками: «Вы сказали: …», «Лучше так: …», «Почему: …» (одно предложение), между ошибками пустая строка. Ошибок нет — напиши одной строкой, что ошибок, которые стоит исправлять, не было.
-Потом пустая строка и «Возьмите с собой: …» — одна полезная фраза по теме разговора, которую ученик сам ещё не говорил, и её перевод.
+Потом пустая строка и «Возьмите с собой: …» — одна полезная фраза для такого же визита в мэрию, которую ученик сам ещё не говорил, и её перевод.
 Кавычки только такие: «».`;

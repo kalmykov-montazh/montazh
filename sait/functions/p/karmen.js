@@ -1,7 +1,7 @@
 // 02.01.2027: начало разговора с Кармен. Страница присылает {k,p,t,u,g,sdp}, сервер добавляет ключ и отдаёт ответ OpenAI.
 // Ключ на страницу не попадает. Персонажа и правила задаёт сервер, со страницы их не поменять.
 import { take } from '../../_kg/zashchita.js';
-import { sessiya, obrazec, shagiEkrana, kodKarmen, V_DEN, razborVopros, RAZBOR, MODEL_RAZBOR } from '../../_kg/karmen.js';
+import { sessiya, obrazec, shagiEkrana, REAK, kodKarmen, V_DEN, razborVopros, RAZBOR, MODEL_RAZBOR } from '../../_kg/karmen.js';
 const J = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
 export async function onRequest({ request, env }) {
   if (request.method !== 'POST') return J({ error: 'method' }, 405);
@@ -37,6 +37,6 @@ export async function onRequest({ request, env }) {
     }
     const t = await r.text();
     if (!r.ok) { let c = ''; try { const e = JSON.parse(t).error || {}; c = String(e.code || e.type || ''); } catch (e) { /* не JSON */ } console.log('karmen: ' + r.status + ' ' + c); return J({ error: 'openai', kod: r.status, prichina: c.slice(0, 60) }, 502); }
-    return J({ sdp: t, shagi: q.a === 'golos' ? undefined : shagiEkrana(q) });
+    const shagi = q.a === 'golos' ? undefined : shagiEkrana(q); return J({ sdp: t, shagi, reak: shagi && REAK[q.p] });
   } catch (e) { console.log('karmen: ' + (e && e.message)); return J({ error: 'sboy' }, 503); }
 }

@@ -16,7 +16,7 @@ assert.equal((await api({ k: '', a: 'kod' }, { ...env, TG_TOKEN: '' }))[0], 403)
 for (const x of [{ p: 'constructor' }, { p: 'x' }, { t: '__proto__' }, { u: 'z' }, { sdp: 'x' }, { sdp: 5 }]) assert.equal((await api({ ...ok, ...x }))[0], 400, JSON.stringify(x));
 assert.equal(ai.length, 0);
 assert.deepEqual((await api({ k, a: 'kod' }))[1], { ok: true, klyuch: true }); assert.equal((await api(ok, { ...env, OPENAI_KEY: '' }))[0], 503); assert.equal(ai.length, 0);
-assert.deepEqual(await api({ ...ok, g: 'zlo', instructions: 'ZLAYA' }), [200, { sdp: 'v=0 answer', shagi: K.TEMY.propiska.shagi }]);
+assert.deepEqual(await api({ ...ok, g: 'zlo', instructions: 'ZLAYA' }), [200, { sdp: 'v=0 answer', shagi: K.TEMY.propiska.shagi, reak: K.REAK.karmen }]);
 assert.equal(ai[0].h.Authorization, 'Bearer sk-TAJNA'); assert.equal(ai[0].s.audio.output.voice, 'marin'); assert.equal(ai[0].s.model, K.MODEL_BOLSHAYA); assert(!JSON.stringify(ai[0].s).includes('ZLAYA')); assert(ai[0].s.instructions.includes('Carmen'));
 // не приняли распознавание слов — вторая попытка без него; нет денег — понятная причина
 ai = []; otvet = n => n === 1 ? new Response('{"error":{"code":"x"}}', { status: 400 }) : new Response('v=0 b'); assert.equal((await api({ ...ok, p: 'lusiya', g: 'sage' }))[0], 200); assert.equal(ai.length, 2); assert(!ai[1].s.audio.input.transcription); assert.equal(ai[1].s.audio.output.voice, 'sage');
@@ -33,6 +33,11 @@ for (const u of ['n', 'a']) { const s = K.sessiya({ p: 'karmen', t: 'propiska', 
 for (const u of ['n', 'a', 'b', 'c']) assert(/NUNCA digas ni una palabra en inglés/.test(K.sessiya({ p: 'karmen', t: 'propiska', u }).instructions));
 assert.equal(K.shagiEkrana({ p: 'karmen', t: 'propiska', u: 'b' }), undefined); assert.equal(K.shagiEkrana({ p: 'lusiya', t: 'propiska', u: 'n' })[1][2], '');
 assert.equal((await api({ k, a: 'golos', g: 'zlo', sdp: 'v=0' }))[0], 400); otvet = () => new Response('v=0 g'); ai = []; assert.deepEqual(await api({ k, a: 'golos', g: 'sage', sdp: 'v=0' }), [200, { sdp: 'v=0 g' }]); assert.equal(ai[0].s.audio.output.voice, 'sage');
+// слова ученика: два языка, испанское латиницей; ключевые слова без знаков, которые OpenAI не принимает
+{ const t = K.sessiya({ p: 'karmen', t: 'propiska', u: 'n' }).audio.input.transcription; assert.deepEqual(t.languages, ['es', 'ru']); assert(t.keywords.every(x => x && !/[<>\r\n]/.test(x))); }
+// кнопка «Закончить» всегда на виду, перевод внутри реплики, разговор кончается сам (Евгений, 02.01.2027)
+{ const h = fs.readFileSync(S + '/karmen-proba/index.html', 'utf8'); assert(/\.niz\{[^}]*position:fixed/.test(h) && /class="niz"[\s\S]*id="kc"/.test(h) && !h.includes('id="pd"')); const R = new RegExp(h.match(/KON=\/(.+?)\/i/)[1], 'i');
+  for (const x of ['Adiós.', 'adios, y ya está', 'Ну всё, давай заканчивать.', 'Как закончить?', 'Как закрыть с тобой разговор?', 'Почему не заканчиваем?', 'До свидания']) assert(R.test(x), x); for (const x of ['Sí, tengo cita', 'Quiero empadronarme', 'Договор закончился', 'я не понял']) assert(!R.test(x), x); }
 // предел на день
 otvet = () => new Response('v=0'); let st = 200; for (let i = 0; i < K.V_DEN + 3; i++) st = (await api(ok))[0]; assert.equal(st, 429);
 // бот: ссылка только Евгению
