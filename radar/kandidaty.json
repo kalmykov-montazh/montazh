@@ -1,16 +1,36 @@
 {
- "obnovleno": "2027-01-02T09:39Z",
+ "obnovleno": "2027-01-02T09:59Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 6 свежих",
+  "EFE: 0 подходящих из 7 свежих",
   "RTVE: 0 подходящих из 88 свежих",
-  "El País: 0 подходящих из 5 свежих",
-  "El Mundo: 0 подходящих из 3 свежих",
-  "20minutos: 0 подходящих из 11 свежих",
-  "Europa Press: 2 подходящих из 5 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "El País: 0 подходящих из 6 свежих",
+  "El Mundo: 0 подходящих из 4 свежих",
+  "20minutos: 1 подходящих из 12 свежих",
+  "Europa Press: 2 подходящих из 6 свежих",
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "La Casa Blanca alerta del aumento de planes iraníes para atentar contra Trump, su familia y altos cargos de EEUU",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2027-01-02T09:15Z",
+   "poslednee": "2027-01-02T09:15Z",
+   "ssylki": [
+    "https://www.20minutos.es/internacional/casa-blanca-alerta-aumento-planes-iranies-atentar-contra-trump-familia-altos-cargos-eeuu_7079731_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La Casa Blanca alerta del aumento de planes iraníes para atentar contra Trump, su familia y altos cargos de EEUU",
+     "ssylka": "https://www.20minutos.es/internacional/casa-blanca-alerta-aumento-planes-iranies-atentar-contra-trump-familia-altos-cargos-eeuu_7079731_0.html",
+     "vremya": "2027-01-02T09:15Z"
+    }
+   ]
+  },
   {
    "tema": "Madrid, País Vasco y Galicia lideran el ranking de inversión en vivienda en los Presupuestos autonómicos de 2027",
    "izdaniy": 1,
