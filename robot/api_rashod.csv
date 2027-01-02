@@ -336,3 +336,6 @@ vremya,metka,model,vhod,kesh_chtenie,kesh_zapis,vyhod,poiskov,usd
 2027-01-02 08:59,novosti-utro,claude-opus-5-6,6647,47363,48266,5122,4,0.4293
 2027-01-02 09:26,novosti-ek1,claude-sonnet-5-6,6638,85332,58850,5392,5,0.2814
 2027-01-02 12:00,vyzhimka,claude-sonnet-5-6,812,0,3782,829,0,0.0194
+2027-01-02 12:41,novosti-enes,claude-sonnet-5-6,8468,84580,52035,6602,4,0.2700
+2027-01-02 12:41,novosti-enes,claude-sonnet-5-6,2575,0,4588,2565,0,0.0423
+2027-01-02 12:42,novosti-enes,claude-sonnet-5-6,6475,3373,62954,9715,6,0.3282

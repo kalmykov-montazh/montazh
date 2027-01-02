@@ -1,24 +1,26 @@
-title: Tiempo 2 y 3 de enero de 2027: viento de 100 km/h, olas y nieve en España
-description: Aviso naranja por viento en Valencia y Almería, mala mar en el norte y nieve el domingo. Qué hacer si viajas este fin de semana.
+title: Borrasca Eric hoy 2 de enero: 15 comunidades en aviso por viento, olas y nieve
+description: Eric deja avisos en 15 comunidades y Melilla este 2 de enero. Qué hacer si vuelas, conduces o viajas en barco este fin de semana.
 date: 2027-01-01
 tema: Travel
 kind: news
 cta: hotels, flights, car
+updated: 2027-01-02
 ---
-Si este sábado 2 de enero pensabas viajar en coche por la Comunidad Valenciana o por Almería, lo más prudente es mirar los trenes o dejar el trayecto para cuando baje el viento. La AEMET prevé en zonas de Alicante, Valencia y Castellón rachas que pueden llegar a 100 km/h, con niveles naranja o amarillo según el lugar y la hora. En Almería el temporal de poniente puede superar los 90 km/h.
+Si viajas este fin de semana, sal con más margen y valora el tren o una noche más de hotel cuando tu ruta en coche pase por la costa expuesta o por la montaña. La borrasca Eric tiene este sábado 2 de enero a 15 comunidades y Melilla bajo aviso por viento, oleaje, lluvia o nieve.
 
-Antes de salir hacia el aeropuerto o el puerto, confirma tu vuelo o tu ferry en la aplicación de la compañía. Si te toca cruzar una zona de montaña el domingo, valora salir en otro momento o reservar una noche más.
-
-El frente de la borrasca Eric recorrerá la Península desde el noroeste hacia el sudeste durante el sábado. En la costa norte la mala mar mantiene el aviso naranja al menos hasta el mediodía, y en los Pirineos de Huesca y Lleida se espera nieve. El domingo hará más frío en la mitad norte y la nieve puede aparecer en Ávila, Segovia, Soria y Teruel.
+En Valencia, Alicante y Castellón el aviso por viento es naranja, el segundo nivel más alto, y en algunas zonas de España las rachas pueden llegar a 100 km/h. En el norte preocupa el mar, con olas que pueden alcanzar los 7 metros, además de lluvias muy intensas en partes de Galicia.
 
 ## Qué significa para ti
 
-Consulta el aviso de tu zona en la web de la AEMET la misma mañana del viaje, porque las horas y los niveles pueden cambiar. Con viento fuerte, sujeta el volante con las dos manos, reduce la velocidad y evita aparcar bajo árboles o andamios.
+Mira el estado de tu vuelo o de tu ferry en la aplicación de la compañía antes de salir de casa. Si cancelan tu vuelo por el temporal, la aerolínea tiene que ofrecerte otro o devolverte el dinero, y atenderte mientras esperas el nuevo. La indemnización en efectivo no suele corresponder cuando la causa es el tiempo, y en la guía sobre [vuelos retrasados e indemnización](/es/guias/vuelo-retrasado-indemnizacion-600-euros) puedes ver cuándo sí.
 
-Si tu vuelo se cancela por el temporal, la aerolínea tiene que ofrecerte el reembolso u otro vuelo, además de atención durante la espera. La indemnización en dinero no suele corresponder cuando la causa es el mal tiempo. Los detalles están en nuestra guía sobre [vuelos retrasados y cancelados](/es/guias/vuelo-retrasado-indemnizacion-600-euros)
+Para volver en coche, revisa las carreteras antes de arrancar. El domingo 3 entra aire más frío y la nieve puede bajar hasta los 800 o 1.000 metros en las montañas de la mitad norte. En la costa, mantente lejos de los espigones y de los puntos donde rompen las olas.
+
+En Baleares el aviso amarillo por viento y mar sigue el domingo, así que confirma tu barco si vas a moverte entre islas. La situación debería mejorar a partir del lunes 4, que es un día más cómodo para viajar si puedes cambiar tus planes
 
 Fuentes:
-- [Diario de Alicante: avisos por viento el 2 de enero](https://diariodealicante.net/aviso-naranja-viento-alicante-valencia-castellon/)
-- [La Voz de Almería: alerta naranja por viento y olas](https://www.lavozdealmeria.com/sociedad/el-tiempo/742201/aemet-pone-alerta-naranja-parte-provincia-rachas-90-km-h-olas-7-metros.html)
-- [Ecoticias: la borrasca Eric este fin de semana](https://www.ecoticias.com/medio-ambiente/tiempo-fin-de-semana-espana-borrasca-eric-lluvia-nieve)
-- [Tutiempo: previsión del sábado 2 de enero](https://www.tutiempo.net/noticias/sabado-2-de-enero-de-2027-lluvias-el-norte-y-fuerte-viento.html)
+[Avisos por la borrasca Eric, El Folio](https://elfolio.es/borrasca-eric-en-espana/)
+[Avisos del 2 de enero, Meteorología en Red](https://www.meteorologiaenred.com/la-borrasca-eric-activa-este-sabado-avisos-en-15-comunidades-y-melilla-olas-de-7-metros-y-vientos-de-100-km-h.html)
+[Oleaje y lluvias este sábado, El Debate](https://www.eldebate.com/sociedad/sociedad-medio-ambiente/20270102/borrasca-eric-dejara-sabado-marcado-inestabilidad-precipitaciones-gran-parte-peninsula_497301.html)
+[Previsión del fin de semana, El Cotidiano](https://elcotidiano.es/borrasca-eric-avisos-lluvia-nieve-fin-de-semana-enero-2027/)
+[Avisos en Baleares, Periódico de Ibiza](https://www.periodicodeibiza.es/pitiusas/ibiza/2027/01/01/2780447/borrasca-eric-deja-ibiza-formentera-aviso-amarillo-por-vientos-fenomenos-costeros.html)
