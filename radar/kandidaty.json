@@ -1,16 +1,77 @@
 {
- "obnovleno": "2027-01-02T13:01Z",
+ "obnovleno": "2027-01-02T13:21Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 9 свежих",
-  "RTVE: 0 подходящих из 45 свежих",
-  "El País: 1 подходящих из 8 свежих",
-  "El Mundo: 1 подходящих из 7 свежих",
-  "20minutos: 0 подходящих из 12 свежих",
-  "Europa Press: 1 подходящих из 3 свежих",
-  "Expansión: 0 подходящих из 1 свежих"
+  "EFE: 2 подходящих из 9 свежих",
+  "RTVE: 0 подходящих из 43 свежих",
+  "El País: 0 подходящих из 7 свежих",
+  "El Mundo: 0 подходящих из 5 свежих",
+  "20minutos: 1 подходящих из 15 свежих",
+  "Europa Press: 1 подходящих из 2 свежих",
+  "Expansión: 0 подходящих из 0 свежих"
  ],
  "temy": [
+  {
+   "tema": "Trump se enfrenta al Congreso de mayoría demócrata, al apelar a su derecho a vetar leyes - EFE - Agencia de noticias",
+   "izdaniy": 1,
+   "izdaniya": [
+    "EFE"
+   ],
+   "pervoe": "2027-01-02T13:03Z",
+   "poslednee": "2027-01-02T13:03Z",
+   "ssylki": [
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd1ZTMlZNSVUxZFFHbEJzYmZ0NEJqZi1lanNqVzA4TGlVbDlrRllsUDRKN1Qwb2VvLWNTV2pVdm1YSEtqX3h0VTBlM3c5XzAwNElmYzJrU25iY04xV3BnMjl6M3Z6OHhJUDQwc2p6dDNuNkJKV24yeUsyMnY2WTZqMDdnVllWYlhuRkVRQ1RWemRORmpFS2ZpV1pXVTRuUDFxQnpHeW56eFR5Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zTnVEXzBhVVV3S0thazlITXVCakFoQ0ZEc1JWX2JlcWY1QVNZLUNkZ0JjMUdxMDNnUFFpQ1J4V2w1WDF0aFhQTmZXdDlrNGZYNUhDZHRPZks0SzlEdFJ3T2tadTE0NVFONUg1N3VZVEp2Wm9nOVZUdXd3THk1Zw?oc=5"
+   ],
+   "zametki": [
+    {
+     "izd": "EFE",
+     "zagolovok": "Un año de tutela de Trump en Venezuela: con control del petróleo pero sin fecha de elecciones - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd1ZTMlZNSVUxZFFHbEJzYmZ0NEJqZi1lanNqVzA4TGlVbDlrRllsUDRKN1Qwb2VvLWNTV2pVdm1YSEtqX3h0VTBlM3c5XzAwNElmYzJrU25iY04xV3BnMjl6M3Z6OHhJUDQwc2p6dDNuNkJKV24yeUsyMnY2WTZqMDdnVllWYlhuRkVRQ1RWemRORmpFS2ZpV1pXVTRuUDFxQnpHeW56eFR5Zw?oc=5",
+     "vremya": "2027-01-02T13:03Z"
+    },
+    {
+     "izd": "EFE",
+     "zagolovok": "Trump se enfrenta al Congreso de mayoría demócrata, al apelar a su derecho a vetar leyes - EFE - Agencia de noticias",
+     "ssylka": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zTnVEXzBhVVV3S0thazlITXVCakFoQ0ZEc1JWX2JlcWY1QVNZLUNkZ0JjMUdxMDNnUFFpQ1J4V2w1WDF0aFhQTmZXdDlrNGZYNUhDZHRPZks0SzlEdFJ3T2tadTE0NVFONUg1N3VZVEp2Wm9nOVZUdXd3THk1Zw?oc=5",
+     "vremya": "2027-01-02T13:03Z"
+    }
+   ]
+  },
+  {
+   "tema": "El 112 alerta a los madrileños por el viento y la lluvia: \"No es día para subir a la sierra\"",
+   "izdaniy": 1,
+   "izdaniya": [
+    "20minutos"
+   ],
+   "pervoe": "2027-01-02T10:06Z",
+   "poslednee": "2027-01-02T12:57Z",
+   "ssylki": [
+    "https://www.20minutos.es/nacional/borrasca-eric-pone-alerta-casi-toda-espana-por-viento-oleaje-lluvia-nieve-estas-son-las-zonas-con-avisos_7079741_0.html",
+    "https://www.20minutos.es/nacional/borrasca-eric-pone-alerta-casi-toda-espana-por-viento-oleaje-lluvia-nieve-estas-son-las-zonas-con-avisos_7079741_0.html",
+    "https://www.20minutos.es/madrid/112-alerta-madrilenos-viento-lluvia-no-dia-subir-sierra_7079774_0.html"
+   ],
+   "zametki": [
+    {
+     "izd": "20minutos",
+     "zagolovok": "La borrasca Eric pone en alerta a casi toda España por viento, oleaje, lluvia y nieve",
+     "ssylka": "https://www.20minutos.es/nacional/borrasca-eric-pone-alerta-casi-toda-espana-por-viento-oleaje-lluvia-nieve-estas-son-las-zonas-con-avisos_7079741_0.html",
+     "vremya": "2027-01-02T10:06Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "La borrasca Eric pone en alerta a casi toda España por viento, oleaje, lluvia y nieve: estas son las zonas con avisos",
+     "ssylka": "https://www.20minutos.es/nacional/borrasca-eric-pone-alerta-casi-toda-espana-por-viento-oleaje-lluvia-nieve-estas-son-las-zonas-con-avisos_7079741_0.html",
+     "vremya": "2027-01-02T10:06Z"
+    },
+    {
+     "izd": "20minutos",
+     "zagolovok": "El 112 alerta a los madrileños por el viento y la lluvia: \"No es día para subir a la sierra\"",
+     "ssylka": "https://www.20minutos.es/madrid/112-alerta-madrilenos-viento-lluvia-no-dia-subir-sierra_7079774_0.html",
+     "vremya": "2027-01-02T12:57Z"
+    }
+   ]
+  },
   {
    "tema": "PSOE pide a Feijóo saber cuánto \"ideario ultra\" irá al BOE: \"Seremos impecables en las formas e implacables en el fondo\"",
    "izdaniy": 1,
@@ -68,33 +129,6 @@
      "zagolovok": "El nuevo ataque a Irán reactiva el pulso político entre Trump y el Congreso",
      "ssylka": "https://www.elmundo.es/internacional/2027/01/02/6b38d63ce9cf4ace5d8b4571.html",
      "vremya": "2027-01-02T11:07Z"
-    }
-   ]
-  },
-  {
-   "tema": "La borrasca Eric pone en alerta a casi toda España por viento, oleaje, lluvia y nieve: estas son las zonas con avisos",
-   "izdaniy": 1,
-   "izdaniya": [
-    "20minutos"
-   ],
-   "pervoe": "2027-01-02T10:06Z",
-   "poslednee": "2027-01-02T10:06Z",
-   "ssylki": [
-    "https://www.20minutos.es/nacional/borrasca-eric-pone-alerta-casi-toda-espana-por-viento-oleaje-lluvia-nieve-estas-son-las-zonas-con-avisos_7079741_0.html",
-    "https://www.20minutos.es/nacional/borrasca-eric-pone-alerta-casi-toda-espana-por-viento-oleaje-lluvia-nieve-estas-son-las-zonas-con-avisos_7079741_0.html"
-   ],
-   "zametki": [
-    {
-     "izd": "20minutos",
-     "zagolovok": "La borrasca Eric pone en alerta a casi toda España por viento, oleaje, lluvia y nieve",
-     "ssylka": "https://www.20minutos.es/nacional/borrasca-eric-pone-alerta-casi-toda-espana-por-viento-oleaje-lluvia-nieve-estas-son-las-zonas-con-avisos_7079741_0.html",
-     "vremya": "2027-01-02T10:06Z"
-    },
-    {
-     "izd": "20minutos",
-     "zagolovok": "La borrasca Eric pone en alerta a casi toda España por viento, oleaje, lluvia y nieve: estas son las zonas con avisos",
-     "ssylka": "https://www.20minutos.es/nacional/borrasca-eric-pone-alerta-casi-toda-espana-por-viento-oleaje-lluvia-nieve-estas-son-las-zonas-con-avisos_7079741_0.html",
-     "vremya": "2027-01-02T10:06Z"
     }
    ]
   },
