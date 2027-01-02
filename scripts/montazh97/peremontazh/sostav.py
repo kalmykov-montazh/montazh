@@ -38,6 +38,12 @@ if os.path.exists(f):
     if a is None or b is None or np.abs(cv2.resize(a,(90,160)).astype(int)-cv2.resize(b,(90,160))).mean()<8: bad.append('нет ОБЛОЖКИ первыми кадрами')
     mb=os.path.getsize(f)*8/1e6/max(1,N/fps)
     if mb<3: vni.append(f'слабое качество {mb:.1f} Мбит/с')
+    try:  # ЦВЕТ ЛИЦА (02.01.2027): у 13 роликов лицо вышло белым, у 6 красным, потому что поле cc стояло наоборот
+        sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'../p3') if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../p3/cvet.py')) else '/home/claude/repo/scripts/montazh97/p3'); import cvet
+        k_=cvet.zamer(f); o_=cvet.otvet(k_); print('цвет лица готового:',o_,None if k_ is None else [round(float(x),1) for x in k_])
+        if o_=='БЛЕДНОЕ' and spec.get('cc'): bad.append('лицо БЕЛОЕ: убрать поле cc')
+        elif o_ in('БЛЕДНОЕ','КРАСНОЕ','ТЁМНОЕ'): (bad if spec.get('cvet') else vni).append(f'лицо {o_}: посмотреть кадры, красное лечит поле cvet, белое — убрать cc')
+    except Exception as e_: vni.append(f'цвет лица не измерен: {e_}')
 else: bad.append('нет final.mp4')
 print('СОСТАВ',n,'ОК' if not bad else 'НЕ СДАВАТЬ: '+'; '.join(bad),'| внимание: '+'; '.join(vni) if vni else '')
 sys.exit(1 if bad else 0)

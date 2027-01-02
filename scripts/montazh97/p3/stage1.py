@@ -78,13 +78,15 @@ def mklut(k):  # тёплый цвет сразу нужной силы одно
         open(o,'w').write('\n'.join(out)+'\n')
     return f',lut3d={o}'
 if not WO and not os.environ.get('NOBODY'):
-    parts=[]
+    parts=[]; CV=''
+    if IN.get('cvet'):  # красная (HDR) запись телефона — лицо к тону обычной записи (02.01.2027)
+        sys.path.insert(0,'/home/claude/repo/scripts/montazh97/p3'); import cvet; CV=cvet.dlya(f'{d}/osnova.mp4',mklut(IN.get('lut',0.35)),d)
     for i,(a,b) in enumerate(body):
         pad=f",tpad=stop_mode=clone:stop_duration={G}" if i<len(body)-1 else ""
         o=f'{d}/_b{i}.mp4'; parts.append(os.path.abspath(o))
-        run('ffmpeg','-v','error','-y','-ss',str(a),'-to',str(b),'-i',f'{d}/osnova.mp4','-filter_complex',f"[0:v]setpts=PTS-STARTPTS{pad}{mklut(IN.get('lut',0.35))},deband,fps=30[vo]",'-map','[vo]','-c:v','libx264','-preset','veryfast','-crf','16','-pix_fmt','yuv420p','-threads','2',o)
+        run('ffmpeg','-v','error','-y','-ss',str(a),'-to',str(b),'-i',f'{d}/osnova.mp4','-filter_complex',f"[0:v]setpts=PTS-STARTPTS{pad}{mklut(IN.get('lut',0.35))}{CV},deband,fps=30[vo]",'-map','[vo]','-c:v','libx264','-preset','veryfast','-crf','16','-pix_fmt','yuv420p','-threads','2',o)
     if FE:
-        o=f'{d}/_be.mp4'; parts.append(os.path.abspath(o)); run('ffmpeg','-v','error','-y','-i',f'{d}/endraw.mkv','-vf',f"null{mklut(IN.get('lut',0.35))},deband,fps=30",'-c:v','libx264','-preset','veryfast','-crf','16','-pix_fmt','yuv420p','-threads','2',o); print('концовка: лицо в кадре')
+        o=f'{d}/_be.mp4'; parts.append(os.path.abspath(o)); run('ffmpeg','-v','error','-y','-i',f'{d}/endraw.mkv','-vf',f"null{mklut(IN.get('lut',0.35))}{CV},deband,fps=30",'-c:v','libx264','-preset','veryfast','-crf','16','-pix_fmt','yuv420p','-threads','2',o); print('концовка: лицо в кадре')
     open(f'{d}/_b.txt','w').write(''.join(f"file '{p}'\n" for p in parts))
     run('ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',f'{d}/_b.txt','-c','copy',f'{d}/body.mp4')
 # --- слова для субтитров: правильный текст (in.json texts) по времени слов whisper.cpp
