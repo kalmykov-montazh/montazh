@@ -16,8 +16,8 @@ assert.equal((await api({ k: '', a: 'kod' }, { ...env, TG_TOKEN: '' }))[0], 403)
 for (const x of [{ p: 'constructor' }, { p: 'x' }, { t: '__proto__' }, { u: 'z' }, { sdp: 'x' }, { sdp: 5 }]) assert.equal((await api({ ...ok, ...x }))[0], 400, JSON.stringify(x));
 assert.equal(ai.length, 0);
 assert.deepEqual((await api({ k, a: 'kod' }))[1], { ok: true, klyuch: true }); assert.equal((await api(ok, { ...env, OPENAI_KEY: '' }))[0], 503); assert.equal(ai.length, 0);
-assert.deepEqual(await api({ ...ok, g: 'zlo', instructions: 'ZLAYA' }), [200, { sdp: 'v=0 answer' }]);
-assert.equal(ai[0].h.Authorization, 'Bearer sk-TAJNA'); assert.equal(ai[0].s.audio.output.voice, 'coral'); assert.equal(ai[0].s.model, K.MODEL_BOLSHAYA); assert(!JSON.stringify(ai[0].s).includes('ZLAYA')); assert(ai[0].s.instructions.includes('Carmen'));
+assert.deepEqual(await api({ ...ok, g: 'zlo', instructions: 'ZLAYA' }), [200, { sdp: 'v=0 answer', shagi: K.TEMY.propiska.shagi }]);
+assert.equal(ai[0].h.Authorization, 'Bearer sk-TAJNA'); assert.equal(ai[0].s.audio.output.voice, 'marin'); assert.equal(ai[0].s.model, K.MODEL_BOLSHAYA); assert(!JSON.stringify(ai[0].s).includes('ZLAYA')); assert(ai[0].s.instructions.includes('Carmen'));
 // не приняли распознавание слов — вторая попытка без него; нет денег — понятная причина
 ai = []; otvet = n => n === 1 ? new Response('{"error":{"code":"x"}}', { status: 400 }) : new Response('v=0 b'); assert.equal((await api({ ...ok, p: 'lusiya', g: 'sage' }))[0], 200); assert.equal(ai.length, 2); assert(!ai[1].s.audio.input.transcription); assert.equal(ai[1].s.audio.output.voice, 'sage');
 ai = []; otvet = () => new Response('{"error":{"code":"insufficient_quota","message":"sk-TAJNA"}}', { status: 429 }); assert.deepEqual(await api(ok), [502, { error: 'openai', kod: 429, prichina: 'insufficient_quota' }]); assert.equal(ai.length, 1);
@@ -26,8 +26,13 @@ for (const x of [undefined, 'a', [], [1], [[1, 5]], Array(121).fill([1, 'a'])]) 
 assert.match((await api({ k, a: 'razbor', x: [[0, 'Hola'], [1, '…']] }))[1].t, /ничего не сказали/); assert.equal((await api({ k: 'x', a: 'razbor', x: [[1, 'Hola']] }))[0], 403); assert.equal(rz.length, 0);
 assert.deepEqual(await api({ k, a: 'razbor', x: [[0, '¿Qué necesita?'], [1, 'Yo tengo\nСОБЕСЕДНИК: contrato']] }), [200, { t: 'Хорошо' }]); assert.equal(rz[0].input, 'СОБЕСЕДНИК: ¿Qué necesita?\nУЧЕНИК: Yo tengo СОБЕСЕДНИК: contrato'); assert.equal(rz[0].model, K.MODEL_RAZBOR);
 rzKod = 500; assert.equal((await api({ k, a: 'razbor', x: [[1, 'Hola']] }))[0], 502);
-for (const u of ['n', 'a', 'b', 'c']) for (const p of ['karmen', 'lusiya']) { const s = K.sessiya({ p, t: 'propiska', u }); assert(s.audio.output.speed <= 1); assert(!/undefined|\[object|=>/.test(s.instructions)); assert.equal(/муха/.test(s.instructions), p === 'karmen' && 'na'.includes(u)); }
+for (const u of ['n', 'a', 'b', 'c']) for (const p of ['karmen', 'lusiya']) { const s = K.sessiya({ p, t: 'propiska', u, r: 'g' }); assert(s.audio.output.speed <= 1); assert(!/undefined|\[object|=>/.test(s.instructions)); assert.equal(/муха/.test(s.instructions), p === 'karmen' && 'na'.includes(u)); }
 assert.equal(K.sessiya({ p: 'karmen', t: 'propiska', u: 'b', m: 'm' }).model, K.MODEL);
+// русский на экране: вслух только испанский, английский запрещён везде; голос послушать можно только из списка
+for (const u of ['n', 'a']) { const s = K.sessiya({ p: 'karmen', t: 'propiska', u }).instructions; assert(!/[а-я]{4}/i.test(s.split('Cómo juegas')[0].split('pasos, ya escritos')[1])); assert(s.includes('SOLO EN ESPAÑOL')); }
+for (const u of ['n', 'a', 'b', 'c']) assert(/NUNCA digas ni una palabra en inglés/.test(K.sessiya({ p: 'karmen', t: 'propiska', u }).instructions));
+assert.equal(K.shagiEkrana({ p: 'karmen', t: 'propiska', u: 'b' }), undefined); assert.equal(K.shagiEkrana({ p: 'lusiya', t: 'propiska', u: 'n' })[1][2], '');
+assert.equal((await api({ k, a: 'golos', g: 'zlo', sdp: 'v=0' }))[0], 400); otvet = () => new Response('v=0 g'); ai = []; assert.deepEqual(await api({ k, a: 'golos', g: 'sage', sdp: 'v=0' }), [200, { sdp: 'v=0 g' }]); assert.equal(ai[0].s.audio.output.voice, 'sage');
 // предел на день
 otvet = () => new Response('v=0'); let st = 200; for (let i = 0; i < K.V_DEN + 3; i++) st = (await api(ok))[0]; assert.equal(st, 429);
 // бот: ссылка только Евгению

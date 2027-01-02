@@ -1,7 +1,7 @@
 // 02.01.2027: начало разговора с Кармен. Страница присылает {k,p,t,u,g,sdp}, сервер добавляет ключ и отдаёт ответ OpenAI.
 // Ключ на страницу не попадает. Персонажа и правила задаёт сервер, со страницы их не поменять.
 import { take } from '../../_kg/zashchita.js';
-import { sessiya, kodKarmen, V_DEN, razborVopros, RAZBOR, MODEL_RAZBOR } from '../../_kg/karmen.js';
+import { sessiya, obrazec, shagiEkrana, kodKarmen, V_DEN, razborVopros, RAZBOR, MODEL_RAZBOR } from '../../_kg/karmen.js';
 const J = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
 export async function onRequest({ request, env }) {
   if (request.method !== 'POST') return J({ error: 'method' }, 405);
@@ -25,17 +25,18 @@ export async function onRequest({ request, env }) {
     } catch (e) { console.log('karmen razbor: ' + (e && e.message)); return J({ error: 'sboy' }, 503); }
   }
   if (typeof q.sdp !== 'string' || !q.sdp.startsWith('v=0')) return J({ error: 'sdp' }, 400);
-  if (!sessiya(q)) return J({ error: 'vybor' }, 400);
+  const nastr = tekst => q.a === 'golos' ? obrazec(q.g) : sessiya(q, tekst);
+  if (!nastr(true)) return J({ error: 'vybor' }, 400);
   if (!(await take('karm|' + den, V_DEN, 86400))) return J({ error: 'limit' }, 429);
   try {
     let r;
     for (const tekst of [true, false]) { // настройку текста слов ученика не приняли — разговариваем без него
-      const f = new FormData(); f.set('sdp', q.sdp); f.set('session', JSON.stringify(sessiya(q, tekst)));
+      const f = new FormData(); f.set('sdp', q.sdp); f.set('session', JSON.stringify(nastr(tekst)));
       r = await fetch('https://api.openai.com/v1/realtime/calls', { method: 'POST', headers: { Authorization: 'Bearer ' + env.OPENAI_KEY }, body: f });
       if (r.status !== 400) break;
     }
     const t = await r.text();
     if (!r.ok) { let c = ''; try { const e = JSON.parse(t).error || {}; c = String(e.code || e.type || ''); } catch (e) { /* не JSON */ } console.log('karmen: ' + r.status + ' ' + c); return J({ error: 'openai', kod: r.status, prichina: c.slice(0, 60) }, 502); }
-    return J({ sdp: t });
+    return J({ sdp: t, shagi: q.a === 'golos' ? undefined : shagiEkrana(q) });
   } catch (e) { console.log('karmen: ' + (e && e.message)); return J({ error: 'sboy' }, 503); }
 }
