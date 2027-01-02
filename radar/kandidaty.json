@@ -1,16 +1,36 @@
 {
- "obnovleno": "2027-01-02T10:59Z",
+ "obnovleno": "2027-01-02T11:20Z",
  "kak_chitat": "izdaniy 4+ = вся страна пишет; 1 = одно издание. Решает задача Claude «Срочные новости: радар».",
  "lenty": [
-  "EFE: 0 подходящих из 5 свежих",
-  "RTVE: 0 подходящих из 82 свежих",
+  "EFE: 0 подходящих из 7 свежих",
+  "RTVE: 0 подходящих из 47 свежих",
   "El País: 0 подходящих из 7 свежих",
-  "El Mundo: 0 подходящих из 5 свежих",
-  "20minutos: 3 подходящих из 13 свежих",
-  "Europa Press: 2 подходящих из 5 свежих",
+  "El Mundo: 1 подходящих из 8 свежих",
+  "20minutos: 2 подходящих из 16 свежих",
+  "Europa Press: 0 подходящих из 5 свежих",
   "Expansión: 0 подходящих из 1 свежих"
  ],
  "temy": [
+  {
+   "tema": "El nuevo ataque a Irán reactiva el pulso político entre Trump y el Congreso",
+   "izdaniy": 1,
+   "izdaniya": [
+    "El Mundo"
+   ],
+   "pervoe": "2027-01-02T11:07Z",
+   "poslednee": "2027-01-02T11:07Z",
+   "ssylki": [
+    "https://www.elmundo.es/internacional/2027/01/02/6b38d63ce9cf4ace5d8b4571.html"
+   ],
+   "zametki": [
+    {
+     "izd": "El Mundo",
+     "zagolovok": "El nuevo ataque a Irán reactiva el pulso político entre Trump y el Congreso",
+     "ssylka": "https://www.elmundo.es/internacional/2027/01/02/6b38d63ce9cf4ace5d8b4571.html",
+     "vremya": "2027-01-02T11:07Z"
+    }
+   ]
+  },
   {
    "tema": "La borrasca Eric pone en alerta a casi toda España por viento, oleaje, lluvia y nieve: estas son las zonas con avisos",
    "izdaniy": 1,
